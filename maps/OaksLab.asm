@@ -183,9 +183,10 @@ OaksLabPlayerStepsInMovement:
 	step_end
 
 OaksLabOakThisIsTheOneText:
-	text "大木：來，<PLAYER>。"
-	line "這就是剛才那隻"
-	para "皮卡丘。"
+	text "大木：來，"
+	line "<PLAYER>。"
+	para "這就是剛才那隻"
+	line "皮卡丘。"
 	done
 
 OaksLabOakTakePikachuText:
@@ -235,7 +236,8 @@ OaksLabOakBeforeStarterText:
 	done
 
 OaksLabDeliverParcelText1:
-	text "大木：哦，<PLAYER>！"
+	text "大木：哦，"
+	line "<PLAYER>！"
 
 	para "我的老夥伴看起來"
 	line "很喜歡你呢。"
@@ -307,8 +309,9 @@ OaksLabRivalWaitingText:
 	done
 
 OaksLabRivalAfterText:
-	text "<RIVAL>：我的寶可夢"
-	line "看起來更強！"
+	text "<RIVAL>："
+	line "我的寶可夢"
+	cont "看起來更強！"
 	done
 
 OaksAssistant1Text:
@@ -350,7 +353,8 @@ OaksLabTrashcanText:
 	done
 
 OaksLabPCText:
-	text "電腦上有一封電子郵件。"
+	text "電腦上有一封"
+	line "電子郵件。"
 
 	para "……"
 

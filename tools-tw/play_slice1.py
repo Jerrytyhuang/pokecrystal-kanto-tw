@@ -171,6 +171,8 @@ def orphans():
             if _slot_of(t, at) is not None and t % 4 == 0 \
                     and tm[y * 20 + x + 1] == t + 1 and tm[(y + 1) * 20 + x] == t + 2:
                 covered |= {(x, y), (x + 1, y), (x, y + 1), (x + 1, y + 1)}
+            elif _slot_of(t, at) is not None and t % 4 == 0 and tm[(y + 1) * 20 + x] == t + 2:
+                covered |= {(x, y), (x, y + 1)}  # half-width glyph (punctuation)
     return [(x, y, tm[y * 20 + x]) for y in range(18) for x in range(20)
             if 0x80 <= tm[y * 20 + x] < 0xE0 and not am[y * 20 + x] & 0x08 and (x, y) not in covered]
 
@@ -341,6 +343,7 @@ def seg_player_name():
         g, n, *_ = v.loc()
         if (g, n) == (v.GROUP_PALLET, v.MAP_REDS_HOUSE_2F):
             break
+        note_dialogue("seg")
         pb.button("a", 4); v.tick(20)
     else:
         v.fail("bedroom")
@@ -404,6 +407,7 @@ def seg_lab():
             continue
         if v.mem("wPartyCount") and not nick_done:
             # slow down near the nickname question
+            note_dialogue("seg")
             pb.button("a", 1); v.tick(24)
             continue
         if nick_done and not rival_done:
@@ -413,8 +417,10 @@ def seg_lab():
                 v.tick(2)
             if v.name_menu_visible():
                 continue
+            note_dialogue("seg")
             pb.button("a", 1); v.tick(24)
             continue
+        note_dialogue("seg")
         pb.button("a", 3); v.tick(8)
         if i % 1600 == 0:
             print(f"  lab wait {i} loc={v.loc()}", flush=True)
@@ -491,6 +497,7 @@ def seg_mart():
             pass
         if i > 200 and script_idle():
             break
+        note_dialogue("seg")
         pb.button("a", 3)
         v.tick(10)
         if i in (300, 900) :
@@ -515,6 +522,20 @@ def walk_off_robust(edge, prefer_x=None, tries=6):
     return v.loc()[0:2] != key
 
 
+DIALOGUE = {}
+
+
+def note_dialogue(tag):
+    """Record textbox lines and any stray (non-glyph) tiles inside the box."""
+    rows = screen_text()
+    box = [r.strip() for r in rows[-4:] if r.strip()]
+    for line in box:
+        DIALOGUE.setdefault(line, tag)
+    bad = [o for o in orphans() if o[1] >= 12]
+    if bad:
+        ORPHANS.append((f"dialogue {tag}", bad[:6]))
+
+
 def mash_until_idle(max_frames=4000, shots=(), tag="t", min_frames=120):
     i = 0
     while i < max_frames:
@@ -524,6 +545,7 @@ def mash_until_idle(max_frames=4000, shots=(), tag="t", min_frames=120):
                 return True
         if v.yes_no_visible():
             v.fail(f"unexpected yes/no in {tag}")
+        note_dialogue(tag)
         pb.button("a", 3)
         v.tick(12)
         i += 15
@@ -767,3 +789,7 @@ def seg_menus():
 
 if __name__ == "__main__":
     globals()[sys.argv[1]]()
+    for line, tag in DIALOGUE.items():
+        print(f"  [dialogue {tag}] {line}")
+    if ORPHANS:
+        print("  stray tiles:", ORPHANS)

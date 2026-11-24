@@ -106,7 +106,7 @@ PalletTownOakCloseText:
 
 PalletTownOakCaughtText:
 	text "大木：呼……"
-	line "剛剛出現的是皮卡丘。"
+	line "剛才是皮卡丘。"
 
 	para "我先用寶貝球"
 	line "捉住它了。"
