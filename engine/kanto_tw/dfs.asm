@@ -671,6 +671,12 @@ TW_DisableAltRing::
 	ld hl, wTWSlotGlyph + TW_RING_SLOTS * 2
 	ld bc, TW_ALT_SLOTS * 2
 	call ByteFill
+	; every bank-1 glyph cell is gone now; forget them so the attr fix-up
+	; cannot mark overworld tiles that happen to share a tile id
+	xor a
+	ld hl, wTWCellTile
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+	call ByteFill
 	pop af
 	ldh [rWBK], a
 	ret
@@ -839,6 +845,9 @@ TW_RecordCells:
 ; Before wAttrmap is pushed to VRAM: put the VRAM-bank-1 bit back on cells
 ; that still show a bank-1 glyph tile (CGB layouts rebuild wAttrmap).
 TW_FixGlyphAttrs::
+	ld a, [wTWAltOK]
+	and a
+	ret z
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wTWCellTile)

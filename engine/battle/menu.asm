@@ -30,20 +30,21 @@ CommonBattleMenu:
 
 BattleMenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 8, 12, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	menu_coords 6, 12, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
-	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
+; Kanto TW: glyphs are two rows tall, so start one row higher
+	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
 	dn 2, 2 ; rows, columns
-	db 6 ; spacing
+	db 5 ; spacing
 	dba .Text
 	dbw BANK(@), NULL
 
 .Text:
 	db "戰鬥@"
-	db "<PKMN>@"
+	db "寶可夢@"
 	db "背包@"
 	db "逃走@"
 
@@ -80,7 +81,7 @@ ContestBattleMenuHeader:
 	db 1 ; default option
 
 .MenuData:
-	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
+	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
 	dn 2, 2 ; rows, columns
 	db 12 ; spacing
 	dba .Text
@@ -88,12 +89,12 @@ ContestBattleMenuHeader:
 
 .Text:
 	db "戰鬥@"
-	db "<PKMN>@"
+	db "寶可夢@"
 	db "園林球×  @"
 	db "逃走@"
 
 .PrintParkBallsRemaining:
-	hlcoord 13, 16
+	hlcoord 13, 15
 	ld de, wParkBallsRemaining
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNum

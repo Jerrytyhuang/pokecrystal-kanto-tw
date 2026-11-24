@@ -278,7 +278,7 @@ BattleMonMenu:
 
 .MenuHeader:
 	db 0 ; flags
-	menu_coords 11, 11, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	menu_coords 11, 10, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1 ; Kanto TW: room for 2-row glyphs
 	dw .MenuData
 	db 1 ; default option
 

@@ -19,8 +19,8 @@ BATTLES = []
 
 
 def battle_menu_visible():
-    # BattleMenuHeader box: (8,12)-(19,17)
-    return v.tile_at(8, 12) == 0x79 and v.tile_at(19, 17) == 0x7e
+    # BattleMenuHeader box: (6,12)-(19,17)
+    return v.tile_at(6, 12) == 0x79 and v.tile_at(19, 17) == 0x7e
 
 
 def handle_battle(timeout=6000):
@@ -45,12 +45,17 @@ def handle_battle(timeout=6000):
             v.tick(10)
             if len(BATTLES) == 1 and tries == 0:
                 v.shot("p_battle_menu")
-            v.tap("down", 3, 6)
-            v.tap("right", 3, 6)
+            # drive the 2x2 cursor to 逃走 (row 2, col 2) from wherever it is
+            for _ in range(4):
+                cy, cx = pb.memory[v.addr("wMenuCursorY")], pb.memory[v.addr("wMenuCursorX")]
+                if (cy, cx) == (2, 2):
+                    break
+                v.tap("down" if cy != 2 else "right", 3, 8)
             v.tap("a", 3, 20)
             tries += 1
             continue
-        v.tap("a", 3, 8)
+        # never wander into the party/pack screens: B backs out of them
+        v.tap("b" if screen_has("取消") else "a", 3, 8)
     v.shot("fail_battle")
     v.fail("could not leave battle")
 
