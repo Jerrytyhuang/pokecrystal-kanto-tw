@@ -50,16 +50,17 @@ def write_ips(src: bytes, dst: bytes, path: Path) -> None:
 
 
 def encode_varint(n: int) -> bytes:
+    """BPS number encoding (beat/Flips spec): the LAST byte has bit 7 set,
+    continuation bytes have it clear, with the usual "minus one" carry."""
     out = bytearray()
     while True:
-        byte = n & 0x7F
+        x = n & 0x7F
         n >>= 7
-        if n:
-            out.append(byte | 0x80)
-            n -= 1  # BPS varint "off by one" continuation
-        else:
-            out.append(byte)
+        if n == 0:
+            out.append(0x80 | x)
             return bytes(out)
+        out.append(x)
+        n -= 1
 
 
 def write_bps(src: bytes, dst: bytes, path: Path, metadata: bytes = b"") -> None:

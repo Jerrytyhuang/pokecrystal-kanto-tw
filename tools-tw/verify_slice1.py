@@ -877,9 +877,9 @@ def main():
         if i in (15, 30, 44):
             shot(f"slice1_03_oak_{i}")
 
-    # Custom 新名字 grid still hangs (LCD-off PlaceString can trap in
-    # PrintLetterDelay). Verify the walk / parcel flow with real joypad
-    # preset selection (DOWN then A = 赤紅 / 青綠).
+    # Legacy preset-only pass (DOWN then A = 赤紅 / 青綠). The 新名字 grid
+    # hang is fixed; play_slice1.py / run_slice1.sh type custom names on
+    # the grid and are the authoritative slice-1 playthrough.
     if not pick_preset_down("slice1_03b_player"):
         fail("player preset")
     RESULTS["player_name"] = decode_name("wPlayerName")
@@ -937,7 +937,7 @@ def main():
         if yes_no_visible() and not nicknamed:
             shot("slice1_08_nickname_prompt")
             # DOWN+A = 否. Give the menu time to settle so we do not pick 是
-            # (which opens the still-hanging 新名字 grid).
+            # (this legacy pass keeps the default name).
             tick(30)
             tap("down", 8, 24)
             shot("slice1_08_nickname_no")
@@ -955,7 +955,7 @@ def main():
             named_rival = True
             continue
         if naming_screen_visible():
-            # 新名字 grid still hangs — should not reach here.
+            # legacy preset pass never opens the grid
             shot("fail_unexpected_naming_grid")
             fail("unexpected 新名字 grid (lab)")
         # After the nickname question, advance slowly so we do not confirm

@@ -448,11 +448,13 @@ TW_PokeBGMap:
 
 .pair
 	; [hl] = b, [hl+1] = b+1 in VRAM bank e
+	; di before touching rVBK: a VBlank BG-map transfer that runs while
+	; VBK=1 would write tile ids into the attribute map
+	di
 	ldh a, [rVBK]
 	push af
 	ld a, e
 	ldh [rVBK], a
-	di
 .w1
 	ldh a, [rSTAT]
 	and STAT_BUSY
@@ -466,17 +468,17 @@ TW_PokeBGMap:
 	ld a, b
 	inc a
 	ld [hl], a
-	ei
 	pop af
 	ldh [rVBK], a
+	ei
 	ret
 
 .pair_attr
+	di
 	ldh a, [rVBK]
 	push af
 	ld a, e
 	ldh [rVBK], a
-	di
 .w3
 	ldh a, [rSTAT]
 	and STAT_BUSY
@@ -488,9 +490,9 @@ TW_PokeBGMap:
 	and STAT_BUSY
 	jr nz, .w4
 	ld [hl], c
-	ei
 	pop af
 	ldh [rVBK], a
+	ei
 	ret
 
 ; b = slot (0-53) -> b = slot within its ring, de = VRAM tile base,
@@ -761,20 +763,11 @@ TW_BuildTile:
 
 ; Copy 16 bytes at wTWTileBuf to VRAM dest bc (bank from wTWTileAttr).
 TW_CopyTileToVRAM:
-	ldh a, [rVBK]
-	ld [wTWSavedVBK], a
-	ld a, [wTWTileAttr]
-	and OAM_BANK1
-	jr z, .vbk
-	ld a, 1
-.vbk
-	ldh [rVBK], a
-	ld hl, wTWTileBuf
-	ld e, 16
 	ldh a, [rLCDC]
 	add a
-	jr nc, .copy ; LCD off: VRAM is always accessible
-	di
+	jr nc, .lcd_off
+	di ; keep VBlank (which assumes VBK=0) out while VBK may be 1
+	call .set_vbk
 .loop
 	ldh a, [rSTAT]
 	and STAT_BUSY
@@ -788,6 +781,8 @@ TW_CopyTileToVRAM:
 	ldh [rVBK], a
 	ei
 	ret
+.lcd_off
+	call .set_vbk ; LCD off: VRAM is always accessible
 .copy
 	ld a, [hli]
 	ld [bc], a
@@ -796,6 +791,19 @@ TW_CopyTileToVRAM:
 	jr nz, .copy
 	ld a, [wTWSavedVBK]
 	ldh [rVBK], a
+	ret
+
+.set_vbk
+	ldh a, [rVBK]
+	ld [wTWSavedVBK], a
+	ld a, [wTWTileAttr]
+	and OAM_BANK1
+	jr z, .vbk
+	ld a, 1
+.vbk
+	ldh [rVBK], a
+	ld hl, wTWTileBuf
+	ld e, 16
 	ret
 
 ; Remember which cells hold bank-1 glyph tiles (see wTWCellTile).
