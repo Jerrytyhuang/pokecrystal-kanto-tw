@@ -419,6 +419,8 @@
 	charmap "８", $fe
 	charmap "９", $ff
 
+INCLUDE "data/kanto_tw/charmap_zh.asm"
+
 ; Unown charmap, for Unown words (see gfx/tilesets/ruins_of_alph.png)
 pushc
 	newcharmap unown

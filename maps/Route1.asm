@@ -2,11 +2,17 @@
 	const ROUTE1_YOUNGSTER
 	const ROUTE1_COOLTRAINER_F
 	const ROUTE1_FRUIT_TREE
+	const ROUTE1_PIKACHU
 
 Route1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_OBJECTS, Route1FollowPikachuCallback
+
+Route1FollowPikachuCallback:
+	special InitFollowerPikachu
+	endcallback
 
 TrainerSchoolboyDanny:
 	trainer SCHOOLBOY, DANNY, EVENT_BEAT_SCHOOLBOY_DANNY, SchoolboyDannySeenText, SchoolboyDannyBeatenText, 0, .Script
@@ -37,45 +43,42 @@ Route1FruitTree:
 	fruittree FRUITTREE_ROUTE_1
 
 SchoolboyDannySeenText:
-	text "If trainers meet,"
-	line "the first thing to"
-	cont "do is battle."
+	text "訓練家碰面時，"
+	line "第一件事就是對戰！"
 	done
 
 SchoolboyDannyBeatenText:
-	text "Awww… I've got a"
-	line "losing record…"
+	text "啊嗚……我的戰績"
+	line "又輸了……"
 	done
 
 SchoolboyDannyAfterBattleText:
-	text "For trainers, it's"
-	line "a given that we'll"
-
-	para "battle whenever we"
-	line "meet."
+	text "對訓練家來說，"
+	line "見面就對戰是"
+	para "理所當然的。"
 	done
 
 CooltrainerfQuinnSeenText:
-	text "You there!"
-	line "Want to battle?"
+	text "喂，就是你！"
+	line "要對戰嗎？"
 	done
 
 CooltrainerfQuinnBeatenText:
-	text "Down and out…"
+	text "徹底輸掉了……"
 	done
 
 CooltrainerfQuinnAfterBattleText:
-	text "You're strong."
+	text "你很強。"
 
-	para "You obviously must"
-	line "have trained hard."
+	para "一定是努力訓練過"
+	line "了吧。"
 	done
 
 Route1SignText:
-	text "ROUTE 1"
+	text "1號道路"
 
-	para "PALLET TOWN -"
-	line "VIRIDIAN CITY"
+	para "真新鎮　——"
+	line "常青市"
 	done
 
 Route1_MapEvents:
@@ -92,3 +95,4 @@ Route1_MapEvents:
 	object_event  4, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerSchoolboyDanny, -1
 	object_event  9, 25, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerCooltrainerfQuinn, -1
 	object_event  3,  7, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route1FruitTree, -1
+	object_event  5, 16, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

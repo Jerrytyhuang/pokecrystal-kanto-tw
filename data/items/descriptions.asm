@@ -25,7 +25,7 @@ ItemDescriptions:
 	dw FireStoneDesc
 	dw ThunderStoneDesc
 	dw WaterStoneDesc
-	dw TeruSama2Desc
+	dw OaksParcelDesc
 	dw HPUpDesc
 	dw ProteinDesc
 	dw IronDesc
@@ -353,6 +353,11 @@ ThunderStoneDesc:
 WaterStoneDesc:
 	db   "Evolves certain"
 	next "kinds of #MON.@"
+
+OaksParcelDesc:
+	db   "大木博士訂的包裹。"
+	next "請送到他的研究所。"
+	next "@"
 
 TeruSama2Desc:
 	db   "?@"

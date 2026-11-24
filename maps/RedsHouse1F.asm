@@ -1,27 +1,28 @@
 	object_const_def
 	const REDSHOUSE1F_REDS_MOM
+	const REDSHOUSE1F_PIKACHU
 
 RedsHouse1F_MapScripts:
 	def_scene_scripts
-	scene_script RedHouse1FNoopScene ; unusable
 
 	def_callbacks
+	callback MAPCALLBACK_OBJECTS, RedsHouse1FFollowPikachuCallback
 
-RedHouse1FNoopScene:
-	end
+RedsHouse1FFollowPikachuCallback:
+	special InitFollowerPikachu
+	endcallback
 
 RedsMom:
 	faceplayer
 	opentext
-	checkevent EVENT_MET_REDS_MOM
-	iftrue .MetAlready
-	writetext RedsMomText1
+	checkevent EVENT_GOT_STARTER_PIKACHU
+	iftrue .GotMon
+	writetext RedsMomBeforeText
 	waitbutton
 	closetext
-	setevent EVENT_MET_REDS_MOM
 	end
-.MetAlready:
-	writetext RedsMomText2
+.GotMon:
+	writetext RedsMomAfterText
 	waitbutton
 	closetext
 	end
@@ -32,44 +33,29 @@ RedsHouse1FTV:
 RedsHouse1FBookshelf:
 	jumpstd PictureBookshelfScript
 
-RedsMomText1:
-	text "Hi!"
+RedsMomBeforeText:
+	text "媽媽：對了。"
+	line "電視上也說，"
+	para "男孩總有一天"
+	line "要離家。"
 
-	para "RED's been away"
-	line "for a long time."
-
-	para "He hasn't called"
-	line "either, so I have"
-
-	para "no idea where he"
-	line "is or what he's"
-	cont "been doing."
-
-	para "They say that no"
-	line "word is proof that"
-
-	para "he's doing fine,"
-	line "but I do worry"
-	cont "about him."
+	para "隔壁的大木博士"
+	line "正在找你呢。"
 	done
 
-RedsMomText2:
-	text "I worry about RED"
-	line "getting hurt or"
+RedsMomAfterText:
+	text "媽媽：<PLAYER>，"
+	line "要加油喔。"
 
-	para "sick, but he's a"
-	line "boy. I'm proud"
-
-	para "that he is doing"
-	line "what he wants to"
-
-	para "do."
+	para "你的皮卡丘看起來"
+	line "也充滿精神！"
 	done
 
 RedsHouse1FTVText:
-	text "They have programs"
-	line "that aren't shown"
-	cont "in JOHTO…"
+	text "有些節目是城都地區"
+	line "看不到的……"
+
+	para "先出門比較重要！"
 	done
 
 RedsHouse1F_MapEvents:
@@ -89,3 +75,4 @@ RedsHouse1F_MapEvents:
 
 	def_object_events
 	object_event  5,  3, SPRITE_REDS_MOM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, RedsMom, -1
+	object_event  3,  6, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,28 +1,26 @@
 _OakText6::
-	text "Now, what did you"
-	line "say your name was?"
+	text "那麼，你叫什麼"
+	line "名字呢？"
 	prompt
 
 _OakText7::
-	text "<PLAYER>, are you"
-	line "ready?"
+	text "<PLAYER>，"
+	line "準備好了嗎？"
 
-	para "Your very own"
-	line "#MON story is"
-	cont "about to unfold."
+	para "屬於你自己的"
+	line "寶可夢故事，"
+	para "現在就要開始了。"
 
-	para "You'll face fun"
-	line "times and tough"
-	cont "challenges."
+	para "你會遇到開心的事，"
+	line "也會面對艱難的"
+	para "挑戰。"
 
-	para "A world of dreams"
-	line "and adventures"
+	para "充滿夢想和冒險的"
+	line "寶可夢世界，"
+	para "正等著你！"
 
-	para "with #MON"
-	line "awaits! Let's go!"
-
-	para "I'll be seeing you"
-	line "later!"
+	para "出發吧！"
+	line "我們稍後見！"
 	done
 
 _ClockTimeMayBeWrongText::
@@ -34,20 +32,18 @@ _ClockTimeMayBeWrongText::
 	prompt
 
 _ClockSetWithControlPadText::
-	text "Set with the"
-	line "Control Pad."
+	text "請用方向鍵設定。"
 
-	para "Confirm: A Button"
-	line "Cancel:  B Button"
+	para "確定：Ａ鍵"
+	line "取消：Ｂ鍵"
 	done
 
 _ClockIsThisOKText::
-	text "Is this OK?"
+	text "這樣可以嗎？"
 	done
 
 _ClockHasResetText::
-	text "The clock has been"
-	line "reset."
+	text "時鐘已重新設定。"
 	done
 
 _LinkTimeoutText::

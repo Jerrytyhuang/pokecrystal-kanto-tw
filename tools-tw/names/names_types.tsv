@@ -1,0 +1,22 @@
+# Official Nintendo Traditional Chinese names from 52poke (CC BY-NC-SA 3.0).
+# Source pages and date: see tools-tw/sources/52poke/ATTRIBUTION.txt
+# Licensee / 台湾代理商 / italic names are not used.
+# columns: sc	tw	en	key	notes
+# No 52poke ‘在其他语言中’ type list was found; names follow current Nintendo official 屬性 terms (also what OpenCC s2twp produces).
+sc	tw	en	key	notes
+一般	一般	NORMAL	type	script-identical official name
+格斗	格鬥	FIGHTING	type	official 屬性
+飞行	飛行	FLYING	type	official 屬性
+毒	毒	POISON	type	script-identical official name
+火	火	FIRE	type	script-identical official name
+水	水	WATER	type	script-identical official name
+草	草	GRASS	type	script-identical official name
+电	電	ELECTRIC	type	official 屬性
+超能力	超能力	PSYCHIC	type	script-identical official name
+冰	冰	ICE	type	script-identical official name
+地面	地面	GROUND	type	script-identical official name
+岩石	岩石	ROCK	type	script-identical official name
+虫	蟲	BUG	type	official 屬性
+幽灵	幽靈	GHOST	type	official 屬性
+龙	龍	DRAGON	type	official 屬性
+鸟	鳥	BIRD	type	unused Gen 1 ??? type

@@ -157,6 +157,8 @@ PrintTextboxText::
 	ret
 
 SetUpTextbox::
+	xor a
+	ld [wTWFontSlot], a
 	push hl
 	call SpeechTextbox
 	call UpdateSprites
@@ -171,11 +173,16 @@ PlaceString::
 PlaceNextChar::
 	ld a, [de]
 	cp '@'
-	jr nz, CheckDict
+	jr nz, .not_term
 	ld b, h
 	ld c, l
 	pop hl
 	ret
+
+.not_term
+	call TW_CheckCJK
+	jr nc, CheckDict
+	jp PlaceNextChar
 
 DummyChar:: ; unreferenced
 	pop de

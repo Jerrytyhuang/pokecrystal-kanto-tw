@@ -127,7 +127,8 @@ wDebugFlags:: db
 wGameLogicPaused:: db
 wSpriteUpdatesEnabled:: db
 
-wUnusedScriptByte:: db
+wUnusedScriptByte::
+wTWFontSlot:: db
 
 wMapTimeOfDay:: db
 
@@ -868,10 +869,18 @@ ENDU
 
 SECTION "Unused Map Buffer", WRAM0
 
-; This was a buffer for map-related pointers in the 1997 G/S prototype.
-; See wMapBuffer in pokegold-spaceworld's wram.asm.
-wUnusedMapBuffer:: ds 24
+; Reused as DFS scratch (was unused prototype map-pointer buffer).
+wUnusedMapBuffer::
+wTWDestHL::     ds 2
+wTWHandled::    ds 1
+wTWByte0::      ds 1
+wTWByte1::      ds 1
+wTWSlot::       db
+wTWTileIdx::    db
+wTWSavedVBK::   db
+wTWTileBuf::    ds 16
 wUnusedMapBufferEnd::
+	assert wUnusedMapBufferEnd - wUnusedMapBuffer == 24
 
 
 SECTION UNION "Overworld Map", WRAM0

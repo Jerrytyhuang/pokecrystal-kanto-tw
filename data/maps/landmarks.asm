@@ -132,8 +132,8 @@ MtMortarName:        db "MT.MORTAR@"
 DragonsDenName:      db "DRAGON'S<BSP>DEN@"
 IcePathName:         db "ICE PATH@"
 NotApplicableName:   db "N/A@" ; unreferenced ; "オバケやしき" ("HAUNTED HOUSE") in Japanese
-PalletTownName:      db "PALLET TOWN@"
-ViridianCityName:    db "VIRIDIAN<BSP>CITY@"
+PalletTownName:      db "真新鎮@"
+ViridianCityName:    db "常青市@"
 PewterCityName:      db "PEWTER CITY@"
 CeruleanCityName:    db "CERULEAN<BSP>CITY@"
 LavenderTownName:    db "LAVENDER<BSP>TOWN@"
@@ -152,7 +152,7 @@ SafariZoneName:      db "SAFARI ZONE@" ; unreferenced
 SeafoamIslandsName:  db "SEAFOAM<BSP>ISLANDS@"
 PokemonMansionName:  db "#MON<BSP>MANSION@" ; unreferenced
 CeruleanCaveName:    db "CERULEAN<BSP>CAVE@" ; unreferenced
-Route1Name:          db "ROUTE 1@"
+Route1Name:          db "1號道路@"
 Route2Name:          db "ROUTE 2@"
 Route3Name:          db "ROUTE 3@"
 Route4Name:          db "ROUTE 4@"

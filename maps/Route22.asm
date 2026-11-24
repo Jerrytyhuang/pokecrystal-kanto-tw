@@ -7,10 +7,10 @@ VictoryRoadEntranceSign:
 	jumptext VictoryRoadEntranceSignText
 
 VictoryRoadEntranceSignText:
-	text "#MON LEAGUE"
+	text "寶可夢聯盟"
 
-	para "VICTORY ROAD"
-	line "ENTRANCE"
+	para "冠軍之路"
+	line "入口"
 	done
 
 Route22_MapEvents:

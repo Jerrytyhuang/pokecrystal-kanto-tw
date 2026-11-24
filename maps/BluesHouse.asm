@@ -64,82 +64,74 @@ DaisyScript:
 	end
 
 DaisyHelloText:
-	text "DAISY: Hi! My kid"
-	line "brother is the GYM"
+	text "奈奈美：嗨！我弟"
+	line "弟是常青市的"
 
-	para "LEADER in VIRIDIAN"
-	line "CITY."
+	para "道館館主。"
 
-	para "But he goes out"
-	line "of town so often,"
-
-	para "it causes problems"
-	line "for the trainers."
+	para "可是他常常出門，"
+	line "害訓練家們"
+	para "很困擾。"
 	done
 
 DaisyOfferGroomingText:
-	text "DAISY: Hi! Good"
-	line "timing. I'm about"
-	cont "to have some tea."
+	text "奈奈美：嗨！來得"
+	line "正好，我正要"
+	para "喝茶。"
 
-	para "Would you like to"
-	line "join me?"
+	para "要不要一起喝？"
 
-	para "Oh, your #MON"
-	line "are a bit dirty."
+	para "啊，你的寶可夢"
+	line "有點髒了。"
 
-	para "Would you like me"
-	line "to groom one?"
+	para "要我幫忙梳理"
+	line "一隻嗎？"
 	done
 
 DaisyWhichMonText:
-	text "DAISY: Which one"
-	line "should I groom?"
+	text "奈奈美：要梳理"
+	line "哪一隻呢？"
 	done
 
 DaisyAlrightText:
-	text "DAISY: OK, I'll"
-	line "get it looking"
-	cont "nice in no time."
+	text "奈奈美：好，"
+	line "馬上就給你梳好。"
 	done
 
 GroomedMonLooksContentText:
 	text_ram wStringBuffer3
-	text " looks"
-	line "content."
+	text "看起來"
+	line "很舒服。"
 	done
 
 DaisyAllDoneText:
-	text "DAISY: There you"
-	line "go! All done."
+	text "奈奈美：好了，"
+	line "梳完囉！"
 
-	para "See? Doesn't it"
-	line "look nice?"
+	para "你看，是不是"
+	line "很漂亮？"
 
-	para "It's such a cute"
-	line "#MON."
+	para "真是可愛的"
+	line "寶可夢。"
 	done
 
 DaisyAlreadyGroomedText:
-	text "DAISY: I always"
-	line "have tea around"
+	text "奈奈美：我總是在"
+	line "這個時間喝茶。"
 
-	para "this time. Come"
-	line "join me."
+	para "來一起喝吧。"
 	done
 
 DaisyRefusedText:
-	text "DAISY: You don't"
-	line "want to have one"
+	text "奈奈美：不想梳理"
+	line "嗎？那我們就"
 
-	para "groomed? OK, we'll"
-	line "just have tea."
+	para "喝茶吧。"
 	done
 
 DaisyCantGroomEggText:
-	text "DAISY: Oh, sorry."
-	line "I honestly can't"
-	cont "groom an EGG."
+	text "奈奈美：抱歉，"
+	line "蛋沒辦法梳理。"
 	done
 
 BluesHouse_MapEvents:

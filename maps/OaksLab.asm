@@ -3,55 +3,139 @@
 	const OAKSLAB_SCIENTIST1
 	const OAKSLAB_SCIENTIST2
 	const OAKSLAB_SCIENTIST3
+	const OAKSLAB_RIVAL
+	const OAKSLAB_PIKACHU
 
 OaksLab_MapScripts:
 	def_scene_scripts
+	scene_script OaksLabNoopScene, SCENE_OAKSLAB_NOOP
+	scene_script OaksLabIntroScene, SCENE_OAKSLAB_INTRO
 
 	def_callbacks
+	callback MAPCALLBACK_OBJECTS, OaksLabFollowPikachuCallback
 
-OaksLabNoopScene: ; unreferenced
+OaksLabNoopScene:
+	end
+
+OaksLabIntroScene:
+	sdefer OaksLabTryIntroScript
+	end
+
+OaksLabFollowPikachuCallback:
+	special InitFollowerPikachu
+	endcallback
+
+OaksLabTryIntroScript:
+	checkevent EVENT_GOT_STARTER_PIKACHU
+	iftrue .Skip
+	sjump OaksLabIntroScript
+.Skip:
+	setscene SCENE_OAKSLAB_NOOP
+	end
+
+OaksLabIntroScript:
+	applymovement PLAYER, OaksLabPlayerStepsInMovement
+	turnobject OAKSLAB_OAK, DOWN
+	appear OAKSLAB_RIVAL
+	opentext
+	writetext OaksLabOakThisIsTheOneText
+	waitbutton
+	closetext
+	clearevent EVENT_HIDE_FOLLOWER_PIKACHU
+	moveobject OAKSLAB_PIKACHU, 5, 3
+	appear OAKSLAB_PIKACHU
+	cry PIKACHU
+	opentext
+	writetext OaksLabOakTakePikachuText
+	waitbutton
+	closetext
+	givepoke PIKACHU, 5
+	setevent EVENT_GOT_STARTER_PIKACHU
+	special InitFollowerPikachu
+	opentext
+	writetext OaksLabOakAfterGiveText
+	waitbutton
+	closetext
+	turnobject OAKSLAB_RIVAL, UP
+	opentext
+	writetext OaksLabRivalTakeEeveeText
+	waitbutton
+	closetext
+	checkevent EVENT_NAMED_RIVAL_KANTO
+	iftrue .Named
+	special NameRival
+	setevent EVENT_NAMED_RIVAL_KANTO
+.Named:
+	opentext
+	writetext OaksLabOakRivalNamedText
+	waitbutton
+	writetext OaksLabOakGoToViridianText
+	waitbutton
+	closetext
+	setscene SCENE_OAKSLAB_NOOP
 	end
 
 Oak:
 	faceplayer
 	opentext
-	checkevent EVENT_OPENED_MT_SILVER
-	iftrue .CheckPokedex
-	checkevent EVENT_TALKED_TO_OAK_IN_KANTO
-	iftrue .CheckBadges
-	writetext OakWelcomeKantoText
-	promptbutton
-	setevent EVENT_TALKED_TO_OAK_IN_KANTO
-.CheckBadges:
-	readvar VAR_BADGES
-	ifequal NUM_BADGES, .OpenMtSilver
-	ifequal NUM_JOHTO_BADGES, .Complain
-	sjump .AhGood
-
-.CheckPokedex:
-	writetext OakLabDexCheckText
-	waitbutton
-	special ProfOaksPCBoot
-	writetext OakLabGoodbyeText
+	checkevent EVENT_DELIVERED_OAKS_PARCEL
+	iftrue .AfterParcel
+	checkevent EVENT_GOT_OAKS_PARCEL
+	iftrue .HasParcel
+	checkevent EVENT_GOT_STARTER_PIKACHU
+	iftrue .AfterStarter
+	writetext OaksLabOakBeforeStarterText
 	waitbutton
 	closetext
 	end
 
-.OpenMtSilver:
-	writetext OakOpenMtSilverText
-	promptbutton
-	setevent EVENT_OPENED_MT_SILVER
-	sjump .CheckPokedex
+.AfterStarter:
+	writetext OaksLabOakGoToViridianText
+	waitbutton
+	closetext
+	end
 
-.Complain:
-	writetext OakNoKantoBadgesText
-	promptbutton
-	sjump .CheckPokedex
+.HasParcel:
+	writetext OaksLabDeliverParcelText1
+	playsound SFX_ITEM
+	waitsfx
+	takeitem OAKS_PARCEL
+	setevent EVENT_DELIVERED_OAKS_PARCEL
+	setmapscene VIRIDIAN_CITY, SCENE_VIRIDIANCITY_NOOP
+	writetext OaksLabDeliverParcelText2
+	waitbutton
+	writetext OaksLabGivePokedexText
+	waitbutton
+	closetext
+	setflag ENGINE_POKEDEX
+	setevent EVENT_GOT_POKEDEX_KANTO
+	opentext
+	writetext OaksLabGotPokedexText
+	playsound SFX_ITEM
+	waitsfx
+	waitbutton
+	writetext OaksLabGiveBallsText
+	waitbutton
+	verbosegiveitem POKE_BALL, 5
+	writetext OaksLabAfterBallsText
+	waitbutton
+	closetext
+	clearevent EVENT_HIDE_OAKS_ASSISTANTS
+	end
 
-.AhGood:
-	writetext OakYesKantoBadgesText
-	promptbutton
-	sjump .CheckPokedex
+.AfterParcel:
+	checkevent EVENT_GOT_POKEDEX_KANTO
+	iftrue .Dex
+	writetext OaksLabGivePokedexText
+	waitbutton
+	closetext
+	end
+
+.Dex:
+	writetext OaksLabOakAfterDexText
+	waitbutton
+	closetext
+	end
 
 OaksAssistant1Script:
 	jumptextfaceplayer OaksAssistant1Text
@@ -61,6 +145,21 @@ OaksAssistant2Script:
 
 OaksAssistant3Script:
 	jumptextfaceplayer OaksAssistant3Text
+
+OaksLabRivalScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_STARTER_PIKACHU
+	iftrue .After
+	writetext OaksLabRivalWaitingText
+	waitbutton
+	closetext
+	end
+.After:
+	writetext OaksLabRivalAfterText
+	waitbutton
+	closetext
+	end
 
 OaksLabBookshelf:
 	jumpstd DifficultBookshelfScript
@@ -77,181 +176,187 @@ OaksLabTrashcan:
 OaksLabPC:
 	jumptext OaksLabPCText
 
-OakWelcomeKantoText:
-	text "OAK: Ah, <PLAY_G>!"
-	line "It's good of you"
+OaksLabPlayerStepsInMovement:
+	step UP
+	step UP
+	step_end
 
-	para "to come all this"
-	line "way to KANTO."
-
-	para "What do you think"
-	line "of the trainers"
-
-	para "out here?"
-	line "Pretty tough, huh?"
+OaksLabOakThisIsTheOneText:
+	text "大木：來，<PLAYER>。"
+	line "這就是剛才那隻"
+	para "皮卡丘。"
 	done
 
-OakLabDexCheckText:
-	text "How is your #-"
-	line "DEX coming?"
-
-	para "Let's see…"
+OaksLabOakTakePikachuText:
+	text "大木：去吧，"
+	line "這是你的了！"
 	done
 
-OakLabGoodbyeText:
-	text "If you're in the"
-	line "area, I hope you"
-	cont "come visit again."
+OaksLabOakAfterGiveText:
+	text "大木：如果野生"
+	line "寶可夢出現，"
+	para "你的寶可夢就能"
+	line "戰鬥！"
+
+	para "然後，再往下一個"
+	line "城鎮前進吧。"
 	done
 
-OakOpenMtSilverText:
-	text "OAK: Wow! That's"
-	line "excellent!"
+OaksLabRivalTakeEeveeText:
+	text "<RIVAL>：哼！"
+	line "我也要拿更好的"
+	para "寶可夢！"
 
-	para "You collected the"
-	line "BADGES of GYMS in"
-	cont "KANTO. Well done!"
-
-	para "I was right in my"
-	line "assessment of you."
-
-	para "Tell you what,"
-	line "<PLAY_G>. I'll make"
-
-	para "arrangements so"
-	line "that you can go to"
-	cont "MT.SILVER."
-
-	para "MT.SILVER is a big"
-	line "mountain that is"
-
-	para "home to many wild"
-	line "#MON."
-
-	para "It's too dangerous"
-	line "for your average"
-
-	para "trainer, so it's"
-	line "off limits. But"
-
-	para "we can make an"
-	line "exception in your"
-	cont "case, <PLAY_G>."
-
-	para "Go up to INDIGO"
-	line "PLATEAU. You can"
-
-	para "reach MT.SILVER"
-	line "from there."
+	para "大木：這隻伊布"
+	line "就交給你了，"
+	cont "<RIVAL>。"
 	done
 
-OakNoKantoBadgesText:
-	text "OAK: Hmm? You're"
-	line "not collecting"
-	cont "KANTO GYM BADGES?"
-
-	para "The GYM LEADERS in"
-	line "KANTO are as tough"
-
-	para "as any you battled"
-	line "in JOHTO."
-
-	para "I recommend that"
-	line "you challenge"
-	cont "them."
+OaksLabOakRivalNamedText:
+	text "大木：<RIVAL>……"
+	line "我也記住你的"
+	para "名字了。"
 	done
 
-OakYesKantoBadgesText:
-	text "OAK: Ah, you're"
-	line "collecting KANTO"
-	cont "GYM BADGES."
+OaksLabOakGoToViridianText:
+	text "大木：先到北邊的"
+	line "常青市去看看吧。"
+	done
 
-	para "I imagine that"
-	line "it's hard, but the"
+OaksLabOakBeforeStarterText:
+	text "大木：外面的高草叢"
+	line "很危險。"
 
-	para "experience is sure"
-	line "to help you."
+	para "我等一下有話要"
+	line "跟你說。"
+	done
 
-	para "Come see me when"
-	line "you get them all."
+OaksLabDeliverParcelText1:
+	text "大木：哦，<PLAYER>！"
 
-	para "I'll have a gift"
-	line "for you."
+	para "我的老夥伴看起來"
+	line "很喜歡你呢。"
 
-	para "Keep trying hard,"
-	line "<PLAY_G>!"
+	para "你很有成為寶可夢"
+	line "訓練家的天分！"
+
+	para "什麼？你有東西"
+	line "要給我？"
+
+	para "<PLAYER>把"
+	line "大木的包裹"
+	cont "交給了大木！"
+	done
+
+OaksLabDeliverParcelText2:
+	text "啊！這就是我訂的"
+	line "特製寶貝球！"
+	para "謝謝你，<PLAYER>！"
+	done
+
+OaksLabGivePokedexText:
+	text "對了，我有件事"
+	line "想拜託你。"
+
+	para "這是寶可夢圖鑑。"
+	line "它會自動記錄你"
+	para "見過和捉到的"
+	line "寶可夢。"
+
+	para "把這本未完成的"
+	line "圖鑑完成，好嗎？"
+	done
+
+OaksLabGotPokedexText:
+	text "<PLAYER>得到了"
+	line "寶可夢圖鑑！"
+	done
+
+OaksLabGiveBallsText:
+	text "大木：也給你一些"
+	line "寶貝球吧。"
+
+	para "遇到野生寶可夢時，"
+	line "就可以捕捉了。"
+	done
+
+OaksLabAfterBallsText:
+	text "大木：出發吧，"
+	line "<PLAYER>！"
+
+	para "這將是一場偉大的"
+	line "寶可夢之旅！"
+	done
+
+OaksLabOakAfterDexText:
+	text "大木：如果野生"
+	line "寶可夢出現，"
+	para "你的寶可夢就能"
+	line "戰鬥！"
+
+	para "圖鑑的事，就拜託"
+	line "你了。"
+	done
+
+OaksLabRivalWaitingText:
+	text "<RIVAL>：喂，"
+	line "<PLAYER>！"
+	para "爺爺還沒回來呢！"
+	done
+
+OaksLabRivalAfterText:
+	text "<RIVAL>：我的寶可夢"
+	line "看起來更強！"
 	done
 
 OaksAssistant1Text:
-	text "The PROF's #MON"
-	line "TALK radio program"
+	text "博士的廣播節目"
+	line "在這裡收聽不到。"
 
-	para "isn't aired here"
-	line "in KANTO."
-
-	para "It's a shame--I'd"
-	line "like to hear it."
+	para "真可惜，我還想聽"
+	line "呢。"
 	done
 
 OaksAssistant2Text:
-	text "Thanks to your"
-	line "work on the #-"
-	cont "DEX, the PROF's"
-
-	para "research is coming"
-	line "along great."
+	text "多虧你幫忙收集"
+	line "圖鑑資料，"
+	para "博士的研究"
+	line "順利多了。"
 	done
 
 OaksAssistant3Text:
-	text "Don't tell anyone,"
-	line "but PROF.OAK'S"
-
-	para "#MON TALK isn't"
-	line "a live broadcast."
+	text "別告訴別人，"
+	line "大木博士的寶可夢"
+	para "講座其實不是"
+	line "現場播出的。"
 	done
 
 OaksLabPoster1Text:
-	text "Press START to"
-	line "open the MENU."
+	text "按下 START 鍵"
+	line "可以打開選單。"
 	done
 
 OaksLabPoster2Text:
-	text "The SAVE option is"
-	line "on the MENU."
+	text "選單裡有「記錄」。"
 
-	para "Use it in a timely"
-	line "manner."
+	para "記得適時保存"
+	line "進度。"
 	done
 
 OaksLabTrashcanText:
-	text "There's nothing in"
-	line "here…"
+	text "裡面什麼都沒有……"
 	done
 
 OaksLabPCText:
-	text "There's an e-mail"
-	line "message on the PC."
+	text "電腦上有一封電子郵件。"
 
-	para "…"
+	para "……"
 
-	para "PROF.OAK, how is"
-	line "your research"
-	cont "coming along?"
+	para "大木博士，研究"
+	line "還順利嗎？"
 
-	para "I'm still plugging"
-	line "away."
-
-	para "I heard rumors"
-	line "that <PLAY_G> is"
-
-	para "getting quite a"
-	line "reputation."
-
-	para "I'm delighted to"
-	line "hear that."
-
-	para "ELM in NEW BARK"
-	line "TOWN 8-)"
+	para "我這邊也還在努力。"
+	line "若英"
 	done
 
 OaksLab_MapEvents:
@@ -283,6 +388,8 @@ OaksLab_MapEvents:
 
 	def_object_events
 	object_event  4,  2, SPRITE_OAK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Oak, -1
-	object_event  1,  8, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant1Script, -1
-	object_event  8,  9, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant2Script, -1
-	object_event  1,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant3Script, -1
+	object_event  1,  8, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant1Script, EVENT_HIDE_OAKS_ASSISTANTS
+	object_event  8,  9, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant2Script, EVENT_HIDE_OAKS_ASSISTANTS
+	object_event  1,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant3Script, EVENT_HIDE_OAKS_ASSISTANTS
+	object_event  6,  4, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OaksLabRivalScript, -1
+	object_event  5,  3, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

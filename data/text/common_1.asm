@@ -206,11 +206,11 @@ _OakTimeSoDarkText::
 	done
 
 _OakTimeWhatDayIsItText::
-	text "What day is it?"
+	text "今天是星期幾？"
 	done
 
 _OakTimeIsItText::
-	text ", is it?"
+	text "，對嗎？"
 	done
 
 ; Mobile Adapter

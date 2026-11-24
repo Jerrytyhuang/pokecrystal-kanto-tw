@@ -663,8 +663,8 @@ _YouCantUseItInABattleText::
 	prompt
 
 _AreYouABoyOrAreYouAGirlText::
-	text "Are you a boy?"
-	line "Or are you a girl?"
+	text "你是男生，"
+	line "還是女生？"
 	done
 
 Text_BattleEffectActivate::
@@ -1526,23 +1526,21 @@ _MayRegisterItemText::
 	done
 
 _OakText1::
-	text "Hello! Sorry to"
-	line "keep you waiting!"
+	text "你好！讓你久等了！"
 
-	para "Welcome to the"
-	line "world of #MON!"
+	para "歡迎來到寶可夢的"
+	line "世界！"
 
-	para "My name is OAK."
+	para "我叫大木。"
 
-	para "People call me the"
-	line "#MON PROF."
+	para "大家都叫我寶可夢"
+	line "博士。"
 	prompt
 
 _OakText2::
-	text "This world is in-"
-	line "habited by crea-"
-	cont "tures that we call"
-	cont "#MON.@"
+	text "這個世界住著"
+	line "被稱為寶可夢的"
+	para "生物。@"
 	text_end
 
 _OakText3::
@@ -1552,26 +1550,22 @@ _OakText3::
 	text_end ; unreferenced
 
 _OakText4::
-	text "People and #MON"
-	line "live together by"
+	text "人和寶可夢會互相"
+	line "幫助，一起生活。"
 
-	para "supporting each"
-	line "other."
-
-	para "Some people play"
-	line "with #MON, some"
-	cont "battle with them."
+	para "有人喜歡和寶可夢"
+	line "玩耍，也有人會"
+	para "一起對戰。"
 	prompt
 
 _OakText5::
-	text "But we don't know"
-	line "everything about"
-	cont "#MON yet."
+	text "不過，關於寶可夢"
+	line "我們還有很多"
+	para "不了解的事。"
 
-	para "There are still"
-	line "many mysteries to"
-	cont "solve."
+	para "還有許多謎團等著"
+	line "被解開。"
 
-	para "That's why I study"
-	line "#MON every day."
+	para "所以我每天都在"
+	line "研究寶可夢。"
 	prompt

@@ -23,7 +23,8 @@ rom_obj := \
 	gfx/sprites.o \
 	gfx/tilesets.o \
 	lib/mobile/main.o \
-	lib/mobile/mail.o
+	lib/mobile/mail.o \
+	kanto_tw.o
 
 pokecrystal_obj         := $(rom_obj:.o=.o)
 pokecrystal11_obj       := $(rom_obj:.o=11.o)
