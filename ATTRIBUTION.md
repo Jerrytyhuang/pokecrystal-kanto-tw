@@ -42,6 +42,23 @@ must keep the same non-commercial, share-alike terms.
 寶可夢、人物、地名、招式、道具與屬性的台灣繁體譯名，沿用先前黃版專案的
 `tools-tw/names/*.tsv`（52poke／任天堂台灣用法），以 CC BY-NC-SA 3.0 提供。
 
+## PokeAPI (metric height / weight)
+
+Metric Pokédex heights and weights (shown as m / ㎏ on the dex page) were
+taken from the `pokemon.csv` data file of
+[PokeAPI/pokeapi](https://github.com/PokeAPI/pokeapi) (BSD 3-Clause). Only
+the numeric values were used.
+
+圖鑑頁的公制身高／體重數值取自 PokeAPI 的 `pokemon.csv`（BSD 3-Clause），僅使用數值。
+
+## Hand-drawn glyphs
+
+The `㎏` glyph and the few half-width punctuation glyphs not present in
+Fusion Pixel were drawn by hand for this project and are released under
+the same OFL 1.1 terms as the rest of the glyph pack.
+
+`㎏` 等 Fusion Pixel 沒有的少數字形為本專案手繪，與字形包同樣以 OFL 1.1 提供。
+
 ## Technical reference only (not copied)
 
 The following existing Chinese GSC projects were **read as technical
