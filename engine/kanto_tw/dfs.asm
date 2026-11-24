@@ -668,8 +668,11 @@ TW_DisableAltRing::
 	ld a, BANK(wTWSlotGlyph)
 	ldh [rWBK], a
 	xor a
-	ld hl, wTWSlotGlyph + TW_RING_SLOTS * 2
-	ld bc, TW_ALT_SLOTS * 2
+	; Forget every cached glyph, not just bank-1 ones: menus, battles and
+	; the Pokedex load their own graphics over the main ring too, so after a
+	; screen change a cache hit could point at overwritten tiles.
+	ld hl, wTWSlotGlyph
+	ld bc, TW_TOTAL_SLOTS * 2
 	call ByteFill
 	; every bank-1 glyph cell is gone now; forget them so the attr fix-up
 	; cannot mark overworld tiles that happen to share a tile id

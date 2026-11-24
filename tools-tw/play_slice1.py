@@ -621,6 +621,67 @@ def need(cond, msg):
         v.fail(msg)
 
 
+
+def leave_mart_to_viridian():
+    if not v.walk_to(3, 7) and not v.walk_to(2, 7):
+        v.fail("mart exit tile")
+    v.hold("down", 16)
+    if not v.wait_map(v.GROUP_VIRIDIAN, v.MAP_VIRIDIAN_CITY, timeout=400):
+        v.fail("leave mart")
+    v.tick(40)
+
+
+def seg_north_blocked():
+    """Before the parcel is delivered the north exit must turn the player back."""
+    load("s7_mart_parcel")
+    leave_mart_to_viridian()
+    for t in range(6):
+        if v.walk_to(17, 1, timeout_repath=8):
+            break
+        v.tick(60)
+    else:
+        v.fail("viridian north exit (blocked check)")
+    step_dir(0, -1)
+    need(wait_text("老爺爺", 400), "north blocked text")
+    settle(90)
+    v.shot("p_north_blocked"); dump_screen("north blocked")
+    mash_until_idle(max_frames=1500, tag="north_blocked")
+    v.tick(30)
+    g, n, x, y, _ = v.loc()
+    need((g, n) == (v.GROUP_VIRIDIAN, v.MAP_VIRIDIAN_CITY) and y >= 1,
+         f"pushed back south, got {v.loc()}")
+    print(f"  north exit blocked before delivery, player at {v.loc()}")
+
+
+def seg_north_gate():
+    """After delivery: Oak's lab -> Pallet -> Route 1 -> Viridian -> Route 2."""
+    load("s10_menus")
+    for _ in range(4):
+        v.hold("b", 8)
+    if not v.walk_to(4, 11) and not v.walk_to(5, 11):
+        v.fail("lab door (north gate)")
+    v.hold("down", 32)
+    if not v.wait_map(v.GROUP_PALLET, v.MAP_PALLET_TOWN, timeout=400):
+        v.fail("leave lab (north gate)")
+    v.tick(40)
+    if not walk_off_robust("N", prefer_x=9):
+        v.fail("pallet to route1 (north gate)")
+    need(v.loc()[0:2] == (v.GROUP_PALLET, v.MAP_ROUTE_1), f"route 1, got {v.loc()}")
+    if not walk_off_robust("N", prefer_x=9):
+        v.fail("route1 to viridian (north gate)")
+    need(v.loc()[0:2] == (v.GROUP_VIRIDIAN, v.MAP_VIRIDIAN_CITY), f"viridian, got {v.loc()}")
+    v.tick(30)
+    save("s11_viridian_after")
+    # the wandering gramps can stand in the way: let the walker repath
+    if not walk_off_robust("N", prefer_x=17, tries=10):
+        v.fail("viridian north exit")
+    v.tick(40)
+    need(not screen_has("老爺爺"), "no blocked text after delivery")
+    need(v.loc()[0:2] == (v.GROUP_VIRIDIAN, v.MAP_ROUTE_2), f"route 2, got {v.loc()}")
+    v.shot("p_route2")
+    print(f"  reached Route 2 at {v.loc()}")
+    save("s12_route2")
+
 def seg_menus():
     load("s9_dex")
     v.tap("start", 6, 30)
