@@ -35,28 +35,14 @@ HI_RANGES = [
 LO_SKIP = {0x00, 0x50}
 
 SCAN_GLOBS = [
-    "maps/*.asm",
-    "data/text/*.asm",
-    "data/text/**/*.asm",
-    "data/maps/landmarks.asm",
-    "data/pokemon/names.asm",
-    "data/pokemon/dex_entries/*.asm",
-    "data/items/names.asm",
-    "data/items/descriptions.asm",
-    "data/moves/names.asm",
-    "data/types/*.asm",
-    "data/player_names.asm",
-    "engine/menus/*.asm",
-    "engine/rtc/*.asm",
-    "engine/items/pack.asm",
-    "engine/battle/menu.asm",
-    "engine/events/std_scripts.asm",
-    "engine/pokemon/party_menu.asm",
-    "engine/kanto_tw/*.asm",
-    "engine/pokedex/*.asm",
-    "home/text.asm",
-    "home/menu.asm",
-    "data/kanto_tw/*.asm",
+    # every source file, so a newly translated string can never fall back
+    # to unmapped UTF-8 bytes
+    "maps/**/*.asm",
+    "data/**/*.asm",
+    "engine/**/*.asm",
+    "home/**/*.asm",
+    "audio/**/*.asm",
+    "*.asm",
 ]
 
 # Always include punctuation / extras used in UI even if a scan misses them.
@@ -70,7 +56,7 @@ SEED = (
 )
 
 CJK_RE = re.compile(
-    r"[\u3300-\u33FF\u3400-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF\u2014\u2018-\u201D\u2026\u00B7]"
+    r"[\u2160-\u217F\u3300-\u33FF\u3400-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF\u2014\u2018-\u201D\u2026\u00B7]"
 )
 
 

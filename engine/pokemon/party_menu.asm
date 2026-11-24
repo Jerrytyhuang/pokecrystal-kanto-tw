@@ -287,7 +287,7 @@ PlacePartyMonStatus:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 5, 2
+	hlcoord 11, 1 ; Kanto TW: the status glyph covers the level
 .loop
 	push bc
 	push hl
@@ -302,6 +302,10 @@ PlacePartyMonStatus:
 	ld d, h
 	pop hl
 	call PlaceStatusString
+	jr z, .next
+	ld bc, SCREEN_WIDTH + 2
+	add hl, bc
+	ld [hl], ' '
 
 .next
 	pop hl

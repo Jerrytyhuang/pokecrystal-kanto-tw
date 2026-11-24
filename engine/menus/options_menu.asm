@@ -22,7 +22,7 @@ _Option:
 	ld b, SCREEN_HEIGHT - 2
 	ld c, SCREEN_WIDTH - 2
 	call Textbox
-	hlcoord 2, 2
+	hlcoord 2, 1
 	ld de, StringOptions
 	call PlaceString
 	xor a
@@ -76,20 +76,15 @@ _Option:
 	ret
 
 StringOptions:
-	db "文字速度<LF>"
-	db "        ：<LF>"
-	db "戰鬥動畫<LF>"
-	db "        ：<LF>"
-	db "對戰方式<LF>"
-	db "        ：<LF>"
-	db "聲音<LF>"
-	db "        ：<LF>"
-	db "列印<LF>"
-	db "        ：<LF>"
-	db "選單說明<LF>"
-	db "        ：<LF>"
-	db "視窗<LF>"
-	db "        ：種類<LF>"
+; Kanto TW: 12x12 glyphs are two rows tall, so each label and its value
+; share one line (label at col 2, value at col 11), two rows apart
+	db "文字速度：<LF><LF>"
+	db "戰鬥動畫：<LF><LF>"
+	db "對戰方式：<LF><LF>"
+	db "聲音    ：<LF><LF>"
+	db "列印    ：<LF><LF>"
+	db "選單說明：<LF><LF>"
+	db "視窗    ：種類<LF><LF>"
 	db "取消@"
 
 GetOptionPointer:
@@ -153,7 +148,7 @@ Options_TextSpeed:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 3
+	hlcoord 11, 1
 	call PlaceString
 	and a
 	ret
@@ -223,7 +218,7 @@ Options_BattleScene:
 	ld de, .Off
 
 .Display:
-	hlcoord 11, 5
+	hlcoord 11, 3
 	call PlaceString
 	and a
 	ret
@@ -261,7 +256,7 @@ Options_BattleStyle:
 	ld de, .Set
 
 .Display:
-	hlcoord 11, 7
+	hlcoord 11, 5
 	call PlaceString
 	and a
 	ret
@@ -306,7 +301,7 @@ Options_Sound:
 	ld de, .Stereo
 
 .Display:
-	hlcoord 11, 9
+	hlcoord 11, 7
 	call PlaceString
 	and a
 	ret
@@ -360,7 +355,7 @@ Options_Print:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 11
+	hlcoord 11, 9
 	call PlaceString
 	and a
 	ret
@@ -446,7 +441,7 @@ Options_MenuAccount:
 	ld de, .On
 
 .Display:
-	hlcoord 11, 13
+	hlcoord 11, 11
 	call PlaceString
 	and a
 	ret
@@ -478,7 +473,7 @@ Options_Frame:
 	ld [hl], a
 UpdateFrame:
 	ld a, [wTextboxFrame]
-	hlcoord 16, 15 ; where on the screen the number is drawn
+	hlcoord 16, 13 ; where on the screen the number is drawn
 	add '1'
 	ld [hl], a
 	call LoadFontsExtra
@@ -553,7 +548,7 @@ Options_UpdateCursorPosition:
 	add hl, de
 	dec c
 	jr nz, .loop
-	hlcoord 1, 2
+	hlcoord 1, 1
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, [wJumptableIndex]
 	call AddNTimes

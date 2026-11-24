@@ -439,11 +439,11 @@ StatsScreen_InitUpperHalf:
 	ld hl, .NicknamePointers
 	call GetNicknamePointer
 	call CopyNickname
-	hlcoord 8, 2
+	hlcoord 8, 1
 	call PlaceString
 	hlcoord 18, 0
 	call .PlaceGenderChar
-	hlcoord 9, 4
+	hlcoord 9, 3
 	ld a, '/'
 	ld [hli], a
 	ld a, [wBaseDexNo]
@@ -590,7 +590,7 @@ LoadPinkPage:
 	hlcoord 8, 9
 	ld [hl], $41 ; right HP/exp bar end cap
 	ld de, .Status_Type
-	hlcoord 0, 12
+	hlcoord 0, 11
 	call PlaceString
 	ld a, [wTempMonPokerusStatus]
 	ld b, a
@@ -605,7 +605,7 @@ LoadPinkPage:
 	ld a, [wMonType]
 	cp BOXMON
 	jr z, .StatusOK
-	hlcoord 6, 13
+	hlcoord 5, 11
 	push hl
 	ld de, wTempMonStatus
 	predef PlaceStatusString
@@ -614,7 +614,7 @@ LoadPinkPage:
 	jr .StatusOK
 .HasPokerus:
 	ld de, .PkrsStr
-	hlcoord 1, 13
+	hlcoord 5, 11
 	call PlaceString
 	jr .done_status
 .StatusOK:
@@ -647,7 +647,7 @@ LoadPinkPage:
 	ld de, wExpToNextLevel
 	call PrintNum
 	ld de, .LevelUpStr
-	hlcoord 10, 12
+	hlcoord 10, 11
 	call PlaceString
 	ld de, .ToStr
 	hlcoord 14, 14
@@ -801,7 +801,7 @@ LoadBluePage:
 	call GetNicknamePointer
 	call CopyNickname
 	farcall CorrectNickErrors
-	hlcoord 2, 13
+	hlcoord 2, 14
 	call PlaceString
 	ld a, [wTempMonCaughtGender]
 	and a
@@ -813,7 +813,7 @@ LoadBluePage:
 	jr z, .got_gender
 	ld a, '♀'
 .got_gender
-	hlcoord 9, 13
+	hlcoord 9, 14
 	ld [hl], a
 .done
 	ret
