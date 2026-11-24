@@ -52,6 +52,8 @@ SCAN_GLOBS = [
     "engine/battle/menu.asm",
     "engine/events/std_scripts.asm",
     "engine/pokemon/party_menu.asm",
+    "engine/kanto_tw/*.asm",
+    "engine/pokedex/*.asm",
     "home/text.asm",
     "home/menu.asm",
     "data/kanto_tw/*.asm",
@@ -64,6 +66,7 @@ SEED = (
     "寶可夢皮卡丘伊布真新鎮常青市號道路大木博士青綠赤紅葉子"
     "圖鑑背包紀錄設定關閉裝置退出選單星期續遊戲男生女生週日"
     "是與否戰鬥逃走使用給予丟棄登記快中慢開關替換固定"
+    "翻頁刪除結束看過擁有身高體重道具球類重要招式搜尋"
 )
 
 CJK_RE = re.compile(

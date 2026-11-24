@@ -705,8 +705,8 @@ PartyMenuSelect:
 	ret
 
 PlacePartyMenuText:
-	hlcoord 0, 14
-	lb bc, 2, 18
+	hlcoord 0, 13
+	lb bc, 3, 18
 	call Textbox
 	ld a, [wPartyCount]
 	and a
@@ -729,7 +729,7 @@ PlacePartyMenuText:
 	push af
 	set NO_TEXT_SCROLL, a
 	ld [wOptions], a
-	hlcoord 1, 16 ; Coord
+	hlcoord 1, 15
 	call PlaceString
 	pop af
 	ld [wOptions], a
@@ -759,7 +759,7 @@ TeachWhichPKMNString:
 	db "要教哪一隻呢？@"
 
 MoveToWhereString:
-	db "Move to where?@"
+	db "要移到哪裡？@"
 
 ChooseAFemalePKMNString: ; unreferenced
 	db "Choose a ♀<PK><MN>.@"
@@ -768,10 +768,10 @@ ChooseAMalePKMNString: ; unreferenced
 	db "Choose a ♂<PK><MN>.@"
 
 ToWhichPKMNString:
-	db "To which <PK><MN>?@"
+	db "給哪一隻呢？@"
 
 YouHaveNoPKMNString:
-	db "You have no <PK><MN>!@"
+	db "沒有寶可夢！@"
 
 PrintPartyMenuActionText:
 	ld a, [wCurPartyMon]

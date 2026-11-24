@@ -1,6 +1,17 @@
 ClearBox::
-; Fill a c*b box at hl with blank tiles.
+; Fill a c*b box at hl with blank tiles, and reset attributes
+; to pal 7 / VRAM bank 0 so leftover CJK (bank 1) tiles disappear.
 	ld a, ' '
+	push hl
+	push bc
+	call FillBoxWithByte
+	pop bc
+	pop hl
+	push de
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	pop de
+	ld a, PAL_BG_TEXT
 	; fallthrough
 
 FillBoxWithByte::
@@ -128,10 +139,6 @@ SpeechTextbox::
 	ld c, TEXTBOX_INNERW
 	jp Textbox
 
-GameFreakText:: ; unreferenced
-	text "ゲームフりーク！" ; "GAMEFREAK!"
-	done
-
 RadioTerminator::
 	ld hl, .stop
 	ret
@@ -146,7 +153,7 @@ PrintText::
 BuenaPrintText::
 	push hl
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 	call ClearBox
 	pop hl
 	; fallthrough
@@ -481,6 +488,10 @@ LineChar::
 	pop hl
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	push hl
+	push de
+	lb bc, 2, TEXTBOX_INNERW
+	call ClearBox
+	pop de
 	jp NextChar
 
 Paragraph::
@@ -497,7 +508,7 @@ Paragraph::
 	call Text_WaitBGMap
 	call PromptButton
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 	call ClearBox
 	call UnloadBlinkingCursor
 	ld c, 20
@@ -586,8 +597,9 @@ NullChar::
 	jp NextChar
 
 TextScroll::
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	decoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+; Scroll the inner box up one row (do not write into the top border).
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	ld a, TEXTBOX_INNERH - 1
 
 .col
@@ -609,7 +621,7 @@ TextScroll::
 	dec a
 	jr nz, .col
 
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1
 	ld a, ' '
 	ld bc, TEXTBOX_INNERW
 	call ByteFill

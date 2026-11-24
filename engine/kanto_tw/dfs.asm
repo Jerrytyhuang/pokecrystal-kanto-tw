@@ -322,15 +322,16 @@ TW_CopyTileToVRAM:
 	inc bc
 	dec e
 	jr nz, .loop
-	jr .done
+	ld a, [wTWSavedVBK]
+	ldh [rVBK], a
+	ei
+	ret
 .copy
 	ld a, [hli]
 	ld [bc], a
 	inc bc
 	dec e
 	jr nz, .copy
-.done
 	ld a, [wTWSavedVBK]
 	ldh [rVBK], a
-	ei
 	ret

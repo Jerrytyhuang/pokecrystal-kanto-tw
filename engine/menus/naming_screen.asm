@@ -50,9 +50,29 @@ NamingScreen:
 	call DisableLCD
 	call LoadNamingScreenGFX
 	call NamingScreen_InitText
-	ld a, LCDC_DEFAULT
-	ldh [rLCDC], a
+; Establish IME/vblank, then draw the keyboard with the LCD off.
+; farcall must be used: this routine lives in ROMX and cannot bankswitch itself.
+	call EnableLCD
+	ei
+	call DelayFrame
+	call DisableLCD
+	ld a, [wOptions]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions], a
+	ld a, [wTextboxFlags]
+	push af
+	res TEXT_DELAY_F, a
+	ld [wTextboxFlags], a
+	di
 	farcall TW_DrawNamingKeyboard
+	pop af
+	ld [wTextboxFlags], a
+	pop af
+	ld [wOptions], a
+	call EnableLCD
+	ei
+	call DelayFrame
 	call .GetNamingScreenSetup
 	call WaitBGMap
 	call FinishBGMapTransfer
@@ -299,8 +319,7 @@ NamingScreen_ApplyTextInputMode:
 	lb bc, 1, 18
 	call ClearBox
 	pop de
-	; Keyboard is drawn after LCD on (see SetUpNamingScreen).
-	; PlaceString/DFS must not run here with the LCD disabled.
+	; Keyboard is drawn while the LCD is still off (see SetUpNamingScreen).
 	ret
 
 NamingScreenJoypadLoop:
@@ -333,7 +352,7 @@ NamingScreenJoypadLoop:
 	hlcoord 1, 3
 
 .got_coords
-	lb bc, 1, 18
+	lb bc, 2, 18
 	call ClearBox
 	ld hl, wNamingScreenDestinationPointer
 	ld e, [hl]

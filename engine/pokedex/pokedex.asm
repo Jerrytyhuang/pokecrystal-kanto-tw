@@ -1086,7 +1086,7 @@ Pokedex_DrawMainScreenBG:
 	call Pokedex_PlaceBorder
 	hlcoord 1, 11
 	ld de, String_SEEN
-	call Pokedex_PlaceString
+	call PlaceString
 	ld hl, wPokedexSeen
 	ld b, wEndPokedexSeen - wPokedexSeen
 	call CountSetBits
@@ -1096,7 +1096,7 @@ Pokedex_DrawMainScreenBG:
 	call PrintNum
 	hlcoord 1, 14
 	ld de, String_OWN
-	call Pokedex_PlaceString
+	call PlaceString
 	ld hl, wPokedexCaught
 	ld b, wEndPokedexCaught - wPokedexCaught
 	call CountSetBits
@@ -1127,9 +1127,9 @@ Pokedex_DrawMainScreenBG:
 	ret
 
 String_SEEN:
-	db "SEEN", -1
+	db "看過@"
 String_OWN:
-	db "OWN", -1
+	db "擁有@"
 String_SELECT_OPTION:
 	db $3b, $48, $49, $4a, $44, $45, $46, $47 ; SELECT > OPTION
 	; fallthrough
@@ -1156,12 +1156,12 @@ Pokedex_DrawDexEntryScreenBG:
 	ld bc, 18
 	ld a, ' '
 	call ByteFill
-	hlcoord 9, 7
+	hlcoord 9, 6
 	ld de, .Height
-	call Pokedex_PlaceString
-	hlcoord 9, 9
+	call PlaceString
+	hlcoord 9, 8
 	ld de, .Weight
-	call Pokedex_PlaceString
+	call PlaceString
 	hlcoord 0, 17
 	ld de, .MenuItems
 	call Pokedex_PlaceString
@@ -1170,10 +1170,11 @@ Pokedex_DrawDexEntryScreenBG:
 
 .Number: ; unreferenced
 	db $5c, $5d, -1 ; No.
+	; Numbers are filled in later; 12x12 labels occupy two rows.
 .Height:
-	db "HT  ?", $5e, "??", $5f, -1 ; HT  ?'??"
+	db "身高@"
 .Weight:
-	db "WT   ???lb", -1
+	db "體重@"
 .MenuItems:
 	db $3b, " PAGE AREA CRY PRNT", -1
 
@@ -1203,13 +1204,13 @@ Pokedex_DrawOptionScreenBG:
 	db $3b, " OPTION ", $3c, -1
 
 .Modes:
-	db   "NEW #DEX MODE"
-	next "OLD #DEX MODE"
-	next "A to Z MODE"
+	db   "新圖鑑模式"
+	next "舊圖鑑模式"
+	next "字母模式"
 	db   "@"
 
 .UnownMode:
-	db "UNOWN MODE@"
+	db "未知圖騰模式@"
 
 Pokedex_DrawSearchScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1240,13 +1241,13 @@ Pokedex_DrawSearchScreenBG:
 	db $3d, "        ", $3e, -1
 
 .Types:
-	db   "TYPE1"
-	next "TYPE2"
+	db   "屬性一"
+	next "屬性二"
 	db   "@"
 
 .Menu:
-	db   "BEGIN SEARCH!!"
-	next "CANCEL"
+	db   "開始搜尋!!"
+	next "取消"
 	db   "@"
 
 Pokedex_DrawSearchResultsScreenBG:
