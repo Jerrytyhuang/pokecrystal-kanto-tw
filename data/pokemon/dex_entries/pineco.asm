@@ -1,5 +1,5 @@
 	db "BAGWORM@" ; species name
-	dw 200, 160 ; height, weight
+	dw 6, 72 ; height (dm), weight (hg)
 
 	db   "It spits out a"
 	next "fluid that it uses"

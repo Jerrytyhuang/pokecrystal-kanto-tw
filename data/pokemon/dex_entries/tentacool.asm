@@ -1,5 +1,5 @@
 	db "JELLYFISH@" ; species name
-	dw 211, 1000 ; height, weight
+	dw 9, 455 ; height (dm), weight (hg)
 
 	db   "As it floats along"
 	next "on the waves, it"

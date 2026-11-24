@@ -1,5 +1,5 @@
 	db "VIRTUAL@" ; species name
-	dw 207, 800 ; height, weight
+	dw 8, 365 ; height (dm), weight (hg)
 
 	db   "An artificial"
 	next "#MON created"

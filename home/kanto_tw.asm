@@ -33,3 +33,19 @@ TW_CheckCJK::
 	inc de
 	scf
 	ret
+
+TWEnableAltRing::
+; Full-screen menus / battle: VRAM bank 1 $9000 may hold extra glyphs.
+; Preserves all registers.
+	push af
+	push hl
+	ldh a, [hROMBank]
+	push af
+	ld a, BANK(TW_EnableAltRing)
+	rst Bankswitch
+	call TW_EnableAltRing
+	pop af
+	rst Bankswitch
+	pop hl
+	pop af
+	ret

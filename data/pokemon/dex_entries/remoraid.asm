@@ -1,5 +1,5 @@
 	db "JET@" ; species name
-	dw 200, 260 ; height, weight
+	dw 6, 120 ; height (dm), weight (hg)
 
 	db   "To escape from an"
 	next "attacker, it may"

@@ -1,5 +1,5 @@
 	db "DARK@" ; species name
-	dw 407, 770 ; height, weight
+	dw 14, 350 ; height (dm), weight (hg)
 
 	db   "The pungent-"
 	next "smelling flame"

@@ -1,5 +1,5 @@
 	db "MOLD@" ; species name
-	dw 200, 450 ; height, weight
+	dw 6, 205 ; height (dm), weight (hg)
 
 	db   "The fluid secreted"
 	next "by its toes carves"

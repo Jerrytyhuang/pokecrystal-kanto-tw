@@ -1,5 +1,5 @@
 	db "BIVALVE@" ; species name
-	dw 100, 90 ; height, weight
+	dw 3, 40 ; height (dm), weight (hg)
 
 	db   "Clamping on to an"
 	next "opponent reveals"

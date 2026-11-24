@@ -1,5 +1,5 @@
 	db "WEED@" ; species name
-	dw 207, 190 ; height, weight
+	dw 8, 86 ; height (dm), weight (hg)
 
 	db   "The smell from its"
 	next "drool-like syrup"

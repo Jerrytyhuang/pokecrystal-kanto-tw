@@ -1,5 +1,5 @@
 	db "SHELLFISH@" ; species name
-	dw 108, 250 ; height, weight
+	dw 5, 115 ; height (dm), weight (hg)
 
 	db   "Three hundred"
 	next "million years ago,"

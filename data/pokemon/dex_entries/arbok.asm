@@ -1,5 +1,5 @@
 	db "COBRA@" ; species name
-	dw 1106, 1430 ; height, weight
+	dw 35, 650 ; height (dm), weight (hg)
 
 	db   "To intimidate"
 	next "foes, it spreads"

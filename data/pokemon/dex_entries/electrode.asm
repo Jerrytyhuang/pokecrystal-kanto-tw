@@ -1,5 +1,5 @@
 	db "BALL@" ; species name
-	dw 311, 1470 ; height, weight
+	dw 12, 666 ; height (dm), weight (hg)
 
 	db   "The more energy it"
 	next "charges up, the"

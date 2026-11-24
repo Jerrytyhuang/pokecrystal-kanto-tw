@@ -584,6 +584,7 @@ ApplyPals:
 	ret
 
 ApplyAttrmap:
+	farcall TW_FixGlyphAttrs
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	jr z, .UpdateVBank1

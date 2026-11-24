@@ -27,6 +27,7 @@ SelectTradeOrDayCareMon:
 	ret
 
 InitPartyMenuLayout:
+	call TWEnableAltRing
 	call LoadPartyMenuGFX
 	call InitPartyMenuWithCancel
 	call InitPartyMenuGFX

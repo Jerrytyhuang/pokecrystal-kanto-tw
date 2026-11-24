@@ -164,8 +164,6 @@ PrintTextboxText::
 	ret
 
 SetUpTextbox::
-	xor a
-	ld [wTWFontSlot], a
 	push hl
 	call SpeechTextbox
 	call UpdateSprites
@@ -492,6 +490,8 @@ LineChar::
 	lb bc, 2, TEXTBOX_INNERW
 	call ClearBox
 	pop de
+	pop hl
+	push hl
 	jp NextChar
 
 Paragraph::

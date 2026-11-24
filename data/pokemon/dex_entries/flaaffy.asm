@@ -1,5 +1,5 @@
 	db "WOOL@" ; species name
-	dw 207, 290 ; height, weight
+	dw 8, 133 ; height (dm), weight (hg)
 
 	db   "Because of its"
 	next "rubbery, electric-"

@@ -9,6 +9,7 @@
 	const TRAINERCARDSTATE_QUIT          ; 6
 
 TrainerCard:
+	call TWEnableAltRing
 	ld a, [wStateFlags]
 	push af
 	xor a

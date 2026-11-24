@@ -1,5 +1,5 @@
 	db "LONG BODY@" ; species name
-	dw 511, 720 ; height, weight
+	dw 18, 325 ; height (dm), weight (hg)
 
 	db   "It lives in narrow"
 	next "burrows that fit"

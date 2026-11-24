@@ -1,5 +1,5 @@
 	db "BALL@" ; species name
-	dw 108, 230 ; height, weight
+	dw 5, 104 ; height (dm), weight (hg)
 
 	db   "During the study"
 	next "of this #MON,"

@@ -1,5 +1,5 @@
 	db "LIGHT@" ; species name
-	dw 311, 500 ; height, weight
+	dw 12, 225 ; height (dm), weight (hg)
 
 	db   "This #MON uses"
 	next "the bright part of"

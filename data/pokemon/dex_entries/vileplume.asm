@@ -1,5 +1,5 @@
 	db "FLOWER@" ; species name
-	dw 311, 410 ; height, weight
+	dw 12, 186 ; height (dm), weight (hg)
 
 	db   "By shaking its big"
 	next "petals, it scat-"

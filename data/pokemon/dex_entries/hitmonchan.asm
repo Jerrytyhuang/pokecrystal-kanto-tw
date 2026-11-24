@@ -1,5 +1,5 @@
 	db "PUNCHING@" ; species name
-	dw 407, 1110 ; height, weight
+	dw 14, 502 ; height (dm), weight (hg)
 
 	db   "To increase the"
 	next "strength of all"

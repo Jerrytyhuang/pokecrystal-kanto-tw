@@ -1,5 +1,5 @@
 	db "FLOWER@" ; species name
-	dw 204, 90 ; height, weight
+	dw 7, 40 ; height (dm), weight (hg)
 
 	db   "If it notices"
 	next "anything that"

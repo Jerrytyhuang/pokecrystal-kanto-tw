@@ -1,5 +1,5 @@
 	db "SLEEPING@" ; species name
-	dw 611, 10140 ; height, weight
+	dw 21, 4600 ; height (dm), weight (hg)
 
 	db   "This #MON's"
 	next "stomach is so"

@@ -319,6 +319,20 @@ IsNPCAtCoord:
 	call DoesObjectHaveASprite
 	jr z, .next
 
+	; Kanto TW: the player may walk through the follower Pikachu
+	; (it then steps into the player's old tile, as in Yellow).
+	ldh a, [hMapObjectIndex]
+	and a
+	jr nz, .not_follower
+	ld a, [wObjectFollow_Follower]
+	ld l, a
+	ldh a, [hObjectStructIndex]
+	and a
+	jr z, .not_follower
+	cp l
+	jr z, .next
+.not_follower
+
 	ld hl, OBJECT_FLAGS1
 	add hl, bc
 	bit EMOTE_OBJECT_F, [hl]

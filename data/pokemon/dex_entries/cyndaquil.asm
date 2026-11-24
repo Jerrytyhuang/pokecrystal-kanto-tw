@@ -1,5 +1,5 @@
 	db "FIRE MOUSE@" ; species name
-	dw 108, 170 ; height, weight
+	dw 5, 79 ; height (dm), weight (hg)
 
 	db   "The fire that"
 	next "spouts from its"

@@ -1,5 +1,5 @@
 	db "SHARP CLAW@" ; species name
-	dw 211, 620 ; height, weight
+	dw 9, 280 ; height (dm), weight (hg)
 
 	db   "This cunning"
 	next "#MON hides"

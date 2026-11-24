@@ -1,5 +1,5 @@
 	db "SUPERPOWER@" ; species name
-	dw 207, 430 ; height, weight
+	dw 8, 195 ; height (dm), weight (hg)
 
 	db   "It trains by"
 	next "lifting rocks in"

@@ -1,5 +1,5 @@
 	db "LONELY@" ; species name
-	dw 104, 140 ; height, weight
+	dw 4, 65 ; height (dm), weight (hg)
 
 	db   "It lost its mother"
 	next "after its birth."

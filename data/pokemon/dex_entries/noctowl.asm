@@ -1,5 +1,5 @@
 	db "OWL@" ; species name
-	dw 503, 900 ; height, weight
+	dw 16, 408 ; height (dm), weight (hg)
 
 	db   "Its extremely soft"
 	next "feathers make no"

@@ -1,5 +1,5 @@
 	db "SEED@" ; species name
-	dw 303, 290 ; height, weight
+	dw 10, 130 ; height (dm), weight (hg)
 
 	db   "The bulb on its"
 	next "back grows as it"

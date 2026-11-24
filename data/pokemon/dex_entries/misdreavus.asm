@@ -1,5 +1,5 @@
 	db "SCREECH@" ; species name
-	dw 204, 20 ; height, weight
+	dw 7, 10 ; height (dm), weight (hg)
 
 	db   "It loves to watch"
 	next "people it's scar-"

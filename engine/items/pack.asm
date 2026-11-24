@@ -13,6 +13,7 @@
 	const PACKSTATE_QUITRUNSCRIPT      ; 10
 
 Pack:
+	call TWEnableAltRing
 	ld hl, wOptions
 	set NO_TEXT_SCROLL, [hl]
 	call InitPackBuffers
@@ -625,6 +626,7 @@ QuitItemSubmenu:
 	ret
 
 BattlePack:
+	call TWEnableAltRing
 	ld hl, wOptions
 	set NO_TEXT_SCROLL, [hl]
 	call InitPackBuffers
@@ -929,6 +931,7 @@ DepositSellInitPackBuffers:
 	ret
 
 DepositSellPack:
+	call TWEnableAltRing
 .loop
 	call .RunJumptable
 	call DepositSellTutorial_InterpretJoypad
@@ -1066,6 +1069,7 @@ DepositSellTutorial_InterpretJoypad:
 	ret
 
 TutorialPack:
+	call TWEnableAltRing
 	call DepositSellInitPackBuffers
 	ld a, [wInputType]
 	or a

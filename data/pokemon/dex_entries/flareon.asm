@@ -1,5 +1,5 @@
 	db "FLAME@" ; species name
-	dw 211, 550 ; height, weight
+	dw 9, 250 ; height (dm), weight (hg)
 
 	db   "Once it has stored"
 	next "up enough heat,"

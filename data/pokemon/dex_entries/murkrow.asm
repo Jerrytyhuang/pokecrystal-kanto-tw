@@ -1,5 +1,5 @@
 	db "DARKNESS@" ; species name
-	dw 108, 50 ; height, weight
+	dw 5, 21 ; height (dm), weight (hg)
 
 	db   "It hides any shiny"
 	next "object it finds in"

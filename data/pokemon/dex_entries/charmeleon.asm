@@ -1,5 +1,5 @@
 	db "FLAME@" ; species name
-	dw 307, 420 ; height, weight
+	dw 11, 190 ; height (dm), weight (hg)
 
 	db   "If it becomes"
 	next "agitated during"

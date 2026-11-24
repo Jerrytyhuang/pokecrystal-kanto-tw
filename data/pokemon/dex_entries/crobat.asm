@@ -1,5 +1,5 @@
 	db "BAT@" ; species name
-	dw 511, 1650 ; height, weight
+	dw 18, 750 ; height (dm), weight (hg)
 
 	db   "As a result of its"
 	next "pursuit of faster,"

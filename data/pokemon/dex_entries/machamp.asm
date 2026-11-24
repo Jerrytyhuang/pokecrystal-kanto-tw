@@ -1,5 +1,5 @@
 	db "SUPERPOWER@" ; species name
-	dw 503, 2870 ; height, weight
+	dw 16, 1300 ; height (dm), weight (hg)
 
 	db   "With four arms"
 	next "that react more"

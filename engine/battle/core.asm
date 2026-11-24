@@ -8046,6 +8046,7 @@ CallDoBattle: ; unreferenced
 	ret
 
 BattleIntro:
+	call TWEnableAltRing
 	farcall StubbedTrainerRankings_Battles ; mobile
 	call LoadTrainerOrWildMonPic
 	xor a

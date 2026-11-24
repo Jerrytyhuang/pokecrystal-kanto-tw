@@ -1,5 +1,5 @@
 	db "ROCK SKIN@" ; species name
-	dw 200, 1590 ; height, weight
+	dw 6, 720 ; height (dm), weight (hg)
 
 	db   "Born deep under-"
 	next "ground, this"

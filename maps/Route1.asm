@@ -1,6 +1,6 @@
 	object_const_def
+	const ROUTE1_CLERK
 	const ROUTE1_YOUNGSTER
-	const ROUTE1_COOLTRAINER_F
 	const ROUTE1_FRUIT_TREE
 	const ROUTE1_OAK
 	const ROUTE1_PIKACHU
@@ -96,27 +96,27 @@ Route1OakComeWithMeText:
 	para "對了！跟我來吧！"
 	done
 
-TrainerSchoolboyDanny:
-	trainer SCHOOLBOY, DANNY, EVENT_BEAT_SCHOOLBOY_DANNY, SchoolboyDannySeenText, SchoolboyDannyBeatenText, 0, .Script
+DEF EVENT_ROUTE1_GOT_POTION EQU EVENT_BEAT_SCHOOLBOY_DANNY ; reused flag, trainer removed
 
-.Script:
-	endifjustbattled
+Route1ClerkScript:
+	faceplayer
 	opentext
-	writetext SchoolboyDannyAfterBattleText
+	checkevent EVENT_ROUTE1_GOT_POTION
+	iftrue .GotPotion
+	writetext Route1ClerkText
+	promptbutton
+	verbosegiveitem POTION
+	iffalse .NoRoom
+	setevent EVENT_ROUTE1_GOT_POTION
+.GotPotion:
+	writetext Route1ClerkAfterText
 	waitbutton
+.NoRoom:
 	closetext
 	end
 
-TrainerCooltrainerfQuinn:
-	trainer COOLTRAINERF, QUINN, EVENT_BEAT_COOLTRAINERF_QUINN, CooltrainerfQuinnSeenText, CooltrainerfQuinnBeatenText, 0, .Script
-
-.Script:
-	endifjustbattled
-	opentext
-	writetext CooltrainerfQuinnAfterBattleText
-	waitbutton
-	closetext
-	end
+Route1YoungsterScript:
+	jumptextfaceplayer Route1YoungsterText
 
 Route1Sign:
 	jumptext Route1SignText
@@ -124,36 +124,30 @@ Route1Sign:
 Route1FruitTree:
 	fruittree FRUITTREE_ROUTE_1
 
-SchoolboyDannySeenText:
-	text "訓練家碰面時，"
-	line "第一件事就是對戰！"
+Route1ClerkText:
+	text "嗨！我在寶可夢"
+	line "商店工作。"
+
+	para "我們在常青市"
+	line "開了分店。"
+
+	para "這是試用品，"
+	line "請收下吧！"
 	done
 
-SchoolboyDannyBeatenText:
-	text "啊嗚……我的戰績"
-	line "又輸了……"
+Route1ClerkAfterText:
+	text "到常青市的寶可夢"
+	line "商店逛逛吧！"
 	done
 
-SchoolboyDannyAfterBattleText:
-	text "對訓練家來說，"
-	line "見面就對戰是"
-	para "理所當然的。"
-	done
+Route1YoungsterText:
+	text "看到路旁的"
+	line "斷崖了嗎？"
 
-CooltrainerfQuinnSeenText:
-	text "喂，就是你！"
-	line "要對戰嗎？"
-	done
+	para "從上面跳下去，"
+	line "就能抄捷徑回到"
 
-CooltrainerfQuinnBeatenText:
-	text "徹底輸掉了……"
-	done
-
-CooltrainerfQuinnAfterBattleText:
-	text "你很強。"
-
-	para "一定是努力訓練過"
-	line "了吧。"
+	para "真新鎮喔！"
 	done
 
 Route1SignText:
@@ -202,8 +196,8 @@ Route1_MapEvents:
 	bg_event  7, 27, BGEVENT_READ, Route1Sign
 
 	def_object_events
-	object_event  4, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerSchoolboyDanny, -1
-	object_event  9, 25, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerCooltrainerfQuinn, -1
+	object_event  5, 24, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route1ClerkScript, -1
+	object_event 15, 14, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route1YoungsterScript, -1
 	object_event  3,  7, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route1FruitTree, -1
 	object_event 10, 35, SPRITE_OAK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_PALLET_OAK
 	object_event  5, 16, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

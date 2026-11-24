@@ -1,5 +1,5 @@
 	db "EGG@" ; species name
-	dw 307, 760 ; height, weight
+	dw 11, 346 ; height (dm), weight (hg)
 
 	db   "People try to"
 	next "catch it for its"

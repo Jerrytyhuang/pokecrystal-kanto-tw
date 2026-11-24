@@ -1,5 +1,5 @@
 	db "HERMITCRAB@" ; species name
-	dw 503, 1730 ; height, weight
+	dw 16, 785 ; height (dm), weight (hg)
 
 	db   "An attached"
 	next "SHELLDER won't let"

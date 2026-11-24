@@ -1,5 +1,5 @@
 	db "FLOWER@" ; species name
-	dw 104, 130 ; height, weight
+	dw 4, 58 ; height (dm), weight (hg)
 
 	db   "When these dance"
 	next "together, their"

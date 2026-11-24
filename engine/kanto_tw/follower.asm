@@ -30,12 +30,14 @@ InitFollowerPikachu::
 	; Stand on the player's tile so the object is visible after a warp.
 	push hl
 	ld a, [wYCoord]
+	add 4 ; map object coords are stored with a +4 border offset
 	ld de, MAPOBJECT_Y_COORD
 	add hl, de
 	ld [hl], a
 	pop hl
 	push hl
 	ld a, [wXCoord]
+	add 4
 	ld de, MAPOBJECT_X_COORD
 	add hl, de
 	ld [hl], a

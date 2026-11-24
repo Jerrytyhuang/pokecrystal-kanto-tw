@@ -1,5 +1,5 @@
 	db "BIRD@" ; species name
-	dw 307, 660 ; height, weight
+	dw 11, 300 ; height (dm), weight (hg)
 
 	db   "It slowly flies in"
 	next "a circular pat-"

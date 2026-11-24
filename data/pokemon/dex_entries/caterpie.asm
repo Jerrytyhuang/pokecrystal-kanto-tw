@@ -1,5 +1,5 @@
 	db "WORM@" ; species name
-	dw 100, 60 ; height, weight
+	dw 3, 29 ; height (dm), weight (hg)
 
 	db   "It crawls into"
 	next "foliage where it"

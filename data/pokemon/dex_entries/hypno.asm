@@ -1,5 +1,5 @@
 	db "HYPNOSIS@" ; species name
-	dw 503, 1670 ; height, weight
+	dw 16, 756 ; height (dm), weight (hg)
 
 	db   "The longer it"
 	next "swings its"

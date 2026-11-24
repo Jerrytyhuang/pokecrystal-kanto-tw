@@ -1,5 +1,5 @@
 	db "FIVE STAR@" ; species name
-	dw 407, 780 ; height, weight
+	dw 14, 356 ; height (dm), weight (hg)
 
 	db   "In the daytime"
 	next "when it gets warm,"

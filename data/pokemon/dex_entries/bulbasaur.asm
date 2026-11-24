@@ -1,5 +1,5 @@
 	db "SEED@" ; species name
-	dw 204, 150 ; height, weight
+	dw 7, 69 ; height (dm), weight (hg)
 
 	db   "While it is young,"
 	next "it uses the"

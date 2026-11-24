@@ -1,5 +1,5 @@
 	db "WILD DUCK@" ; species name
-	dw 207, 330 ; height, weight
+	dw 8, 150 ; height (dm), weight (hg)
 
 	db   "In order to pre-"
 	next "vent their"

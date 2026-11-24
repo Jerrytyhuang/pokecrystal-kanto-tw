@@ -1,5 +1,5 @@
 	db "SLUDGE@" ; species name
-	dw 311, 660 ; height, weight
+	dw 12, 300 ; height (dm), weight (hg)
 
 	db   "As it moves, a"
 	next "very strong poison"

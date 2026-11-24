@@ -1,5 +1,5 @@
 	db "HIBERNANT@" ; species name
-	dw 511, 2770 ; height, weight
+	dw 18, 1258 ; height (dm), weight (hg)
 
 	db   "Although it has a"
 	next "large body, it is"

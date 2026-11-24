@@ -1,5 +1,5 @@
 	db "JELLYFISH@" ; species name
-	dw 503, 1210 ; height, weight
+	dw 16, 550 ; height (dm), weight (hg)
 
 	db   "When its 80 feel-"
 	next "ers absorb water,"

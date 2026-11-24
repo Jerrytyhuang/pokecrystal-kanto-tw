@@ -1,5 +1,5 @@
 	db "FLYSCORPIO@" ; species name
-	dw 307, 1430 ; height, weight
+	dw 11, 648 ; height (dm), weight (hg)
 
 	db   "It builds its nest"
 	next "on a steep cliff."

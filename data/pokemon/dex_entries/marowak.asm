@@ -1,5 +1,5 @@
 	db "BONEKEEPER@" ; species name
-	dw 303, 990 ; height, weight
+	dw 10, 450 ; height (dm), weight (hg)
 
 	db   "Somewhere in the"
 	next "world is a ceme-"

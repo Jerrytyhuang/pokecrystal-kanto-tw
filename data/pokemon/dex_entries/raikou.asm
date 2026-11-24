@@ -1,5 +1,5 @@
 	db "THUNDER@" ; species name
-	dw 603, 3920 ; height, weight
+	dw 19, 1780 ; height (dm), weight (hg)
 
 	db   "This rough #MON"
 	next "stores energy"

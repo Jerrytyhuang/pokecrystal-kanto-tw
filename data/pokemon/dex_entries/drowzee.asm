@@ -1,5 +1,5 @@
 	db "HYPNOSIS@" ; species name
-	dw 303, 710 ; height, weight
+	dw 10, 324 ; height (dm), weight (hg)
 
 	db   "When it twitches"
 	next "its nose, it can"

@@ -1,5 +1,5 @@
 	db "DRAGON@" ; species name
-	dw 104, 180 ; height, weight
+	dw 4, 80 ; height (dm), weight (hg)
 
 	db   "When they're in a"
 	next "safe location,"

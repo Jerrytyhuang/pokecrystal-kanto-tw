@@ -1,5 +1,5 @@
 	db "SHELLFISH@" ; species name
-	dw 503, 1890 ; height, weight
+	dw 16, 855 ; height (dm), weight (hg)
 
 	db   "It firmly plants"
 	next "its feet on the"

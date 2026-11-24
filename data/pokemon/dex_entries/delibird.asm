@@ -1,5 +1,5 @@
 	db "DELIVERY@" ; species name
-	dw 211, 350 ; height, weight
+	dw 9, 160 ; height (dm), weight (hg)
 
 	db   "It always carries"
 	next "its food with it,"

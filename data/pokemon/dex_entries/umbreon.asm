@@ -1,5 +1,5 @@
 	db "MOONLIGHT@" ; species name
-	dw 303, 600 ; height, weight
+	dw 10, 270 ; height (dm), weight (hg)
 
 	db   "On the night of a"
 	next "full moon, or when"

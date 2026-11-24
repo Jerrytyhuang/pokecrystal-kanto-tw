@@ -128,6 +128,10 @@ RGBASMFLAGS += -E
 endif
 
 $(pokecrystal_obj):         RGBASMFLAGS +=
+ifdef TW_TEST_NOWILD
+# Test-harness build: disables wild encounters. Never used for the patch.
+$(pokecrystal_obj):         RGBASMFLAGS += -D _TW_TEST_NOWILD
+endif
 $(pokecrystal11_obj):       RGBASMFLAGS += -D _CRYSTAL11
 $(pokecrystal_au_obj):      RGBASMFLAGS += -D _CRYSTAL11 -D _CRYSTAL_AU
 $(pokecrystal_debug_obj):   RGBASMFLAGS += -D _DEBUG

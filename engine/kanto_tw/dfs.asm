@@ -4,6 +4,16 @@
 
 INCLUDE "data/kanto_tw/font_info.asm"
 
+; Main glyph ring: VRAM bank 0, tiles $80-$DF (the Latin letter part of the
+; font; only punctuation/digits $E0-$FF stay loaded). VRAM bank 1 $8800 is
+; NOT usable: Crystal keeps overworld NPC walking frames there.
+DEF TW_RING_SLOTS EQU 24
+; Extra ring in VRAM bank 1 $9000 (tile ids $00-$77 with the bank-1 attr),
+; usable on full-screen menus/battle where no overworld tileset is loaded.
+; Tiles $78-$7F are left alone (the stats screen uses bank-1 tile $7F).
+DEF TW_ALT_SLOTS EQU 30
+DEF TW_TOTAL_SLOTS EQU TW_RING_SLOTS + TW_ALT_SLOTS
+
 ; wTWDestHL  = destination in wTilemap
 ; wTWHandled = 1 if a CJK character was printed
 
@@ -46,13 +56,13 @@ TW_TryPlaceCJK::
 	and a
 	ret z
 	cp '@'
-	jr z, .bad_lo
+	jp z, .bad_lo
 	; lo rank: lo-1, or lo-2 if lo > $50
 	ld c, a
 	dec c
 	cp $50
 	jr c, .lo_ok
-	jr z, .bad_lo
+	jp z, .bad_lo
 	dec c
 .lo_ok
 	; index = hi_rank * 254 + lo_rank = hi*256 + lo_rank - hi*2
@@ -72,13 +82,64 @@ TW_TryPlaceCJK::
 	; hl = glyph index
 	ld a, HIGH(NUM_TW_GLYPHS)
 	cp h
-	jr c, .bad_lo
+	jp c, .bad_lo
 	jr nz, .in_range
 	ld a, LOW(NUM_TW_GLYPHS)
 	cp l
-	jr z, .bad_lo
-	jr c, .bad_lo
+	jp z, .bad_lo
+	jp c, .bad_lo
 .in_range
+	; Glyph cache: if this glyph already sits in a main-ring slot,
+	; reuse its tiles instead of blitting again (menus redraw often).
+	push hl
+	inc hl ; key = index + 1 (0 = empty slot)
+	ld a, l
+	ld [wTWGlyphKey], a
+	ld a, h
+	ld [wTWGlyphKey + 1], a
+	ld a, [wTWAltRing]
+	and a
+	jr nz, .miss
+	ld d, h
+	ld e, l
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	ld hl, wTWSlotGlyph
+	ld b, 0
+.find
+	ld a, [hli]
+	cp e
+	jr nz, .next
+	ld a, [hl]
+	cp d
+	jr z, .hit
+.next
+	inc hl
+	inc b
+	ld a, b
+	cp TW_TOTAL_SLOTS
+	jr nz, .find
+	pop af
+	ldh [rWBK], a
+.miss
+	pop hl
+	jr .load_glyph
+
+.hit
+	; A slot's owner key is overwritten whenever the slot is reassigned,
+	; so a hit always means the tiles in VRAM are this glyph.
+	pop af
+	ldh [rWBK], a
+	pop hl
+	call TW_SlotSetup
+	call TW_WriteGlyphMap
+	ld a, 1
+	ld [wTWHandled], a
+	ret
+
+.load_glyph
 	; Pick font bank (682 glyphs per bank) and copy 24 bytes to WRAM.
 	ld a, l
 	sub LOW(TW_FONT0_COUNT)
@@ -121,18 +182,71 @@ TW_TryPlaceCJK::
 ; hl = 24-byte 12x12 1bpp glyph (this bank)
 TW_BlitGlyph:
 	push hl
-	ld a, [wTWFontSlot]
+	ld a, [wTWAltRing]
+	and a
+	jr nz, .alt_ring
+	call TW_AllocSlot ; b = slot (0-53)
+	; remember which glyph now owns slot b
+	push bc
+	ld c, b
+	ld b, 0
+	ld hl, wTWSlotGlyph
+	add hl, bc
+	add hl, bc
+	ld a, [wTWGlyphKey]
+	ld e, a
+	ld a, [wTWGlyphKey + 1]
+	ld d, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	ld a, e
+	ld [hli], a
+	ld [hl], d
+	pop af
+	ldh [rWBK], a
+	pop bc
+	call TW_SlotSetup ; b = slot in its ring, de = VRAM base
+	jr .got_ring
+.alt_ring
+	; Naming screen: explicit slots in VRAM bank 1 $9000 (tile ids $00-$7F).
+	ld a, [wTWAltSlot]
 	ld b, a
 	inc a
-	cp 32
-	jr c, .store_slot
-	xor a
-.store_slot
-	ld [wTWFontSlot], a
-	; VRAM dest = vTiles4 + b * 64
+	and 31
+	ld [wTWAltSlot], a
+	; that slot no longer holds a cached glyph
 	ld a, b
-	ld [wTWSlot], a
-	ld l, a
+	cp TW_ALT_SLOTS
+	jr nc, .no_cache
+	push bc
+	add TW_RING_SLOTS
+	ld c, a
+	ld b, 0
+	ld hl, wTWSlotGlyph
+	add hl, bc
+	add hl, bc
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	xor a
+	ld [hli], a
+	ld [hl], a
+	pop af
+	ldh [rWBK], a
+	pop bc
+.no_cache
+	ld a, b
+	add a
+	add a
+	ld [wTWTileBase], a
+	ld a, PAL_BG_TEXT | OAM_BANK1
+	ld [wTWTileAttr], a
+	ld de, vTiles5
+.got_ring
+	ld l, b
 	ld h, 0
 	add hl, hl
 	add hl, hl
@@ -140,7 +254,6 @@ TW_BlitGlyph:
 	add hl, hl
 	add hl, hl
 	add hl, hl ; *64
-	ld de, vTiles4
 	add hl, de
 	ld b, h
 	ld c, l ; bc = vram dest
@@ -171,11 +284,10 @@ TW_BlitGlyph:
 	cp 4
 	jr nz, .tile_loop
 
+	; fallthrough
+TW_WriteGlyphMap:
 	; write tilemap and attributes
-	ld a, [wTWSlot]
-	add a
-	add a ; *4
-	add $80
+	ld a, [wTWTileBase]
 	ld d, a ; base tile id
 	ld a, [wTWDestHL + 1]
 	ld h, a
@@ -200,13 +312,14 @@ TW_BlitGlyph:
 	ld l, a
 	ld bc, wAttrmap - wTilemap
 	add hl, bc
-	ld a, PAL_BG_TEXT | (1 << 3)
+	ld a, [wTWTileAttr]
 	ld [hli], a
 	ld [hl], a
 	ld bc, SCREEN_WIDTH - 1
 	add hl, bc
 	ld [hli], a
 	ld [hl], a
+	call TW_RecordCells
 	; advance dest by 2
 	ld a, [wTWDestHL]
 	add 2
@@ -214,26 +327,354 @@ TW_BlitGlyph:
 	ld a, [wTWDestHL + 1]
 	adc 0
 	ld [wTWDestHL + 1], a
-	; Flush attributes (bank 1) and tiles, then typewriter delay.
-	; Skip VBlank wait when the LCD is off, and also inside menus
-	; (naming keyboard). Menu callers flush once via WaitBGMap.
-	; Skip the typewriter delay inside menus.
+	; Show the glyph right away by writing its 2x2 tile ids and attributes
+	; straight into the BG map (no multi-frame WaitBGMap2 per glyph), then
+	; apply the usual typewriter delay (PrintLetterDelay is a no-op unless
+	; the text engine asked for one, so menus print instantly).
 	push de
 	push hl
 	ldh a, [rLCDC]
 	add a
-	jr nc, .noflush
+	call c, TW_PokeBGMap
 	ldh a, [hInMenu]
 	and a
-	jr nz, .noflush
-	call WaitBGMap2
-	call PrintLetterDelay
-.noflush
+	call z, PrintLetterDelay
 	pop hl
 	pop de
 	ret
 
-; Build one 8x8 2bpp tile into wTWTileBuf+8.
+; Write the 2x2 glyph just placed at [wTWDestHL]-2 to the BG map in VRAM.
+TW_PokeBGMap:
+	ld a, [wTWDestHL]
+	sub 2
+	ld l, a
+	ld a, [wTWDestHL + 1]
+	sbc 0
+	ld h, a
+	ld de, -wTilemap
+	add hl, de
+	; hl = offset in wTilemap; ignore anything outside the screen buffer
+	ld a, h
+	cp HIGH(SCREEN_WIDTH * (SCREEN_HEIGHT - 1))
+	jr c, .in
+	ret nz
+	ld a, l
+	cp LOW(SCREEN_WIDTH * (SCREEN_HEIGHT - 1))
+	ret nc
+.in
+	; row = offset / 20, col = offset % 20
+	ld c, 0
+.div
+	ld a, l
+	sub SCREEN_WIDTH
+	ld e, a
+	ld a, h
+	sbc 0
+	jr c, .divdone
+	ld h, a
+	ld l, e
+	inc c
+	jr .div
+.divdone
+	; vram offset = row * 32 + col
+	ld a, l ; col
+	ld l, c
+	ld h, 0
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	ld e, a
+	ld d, 0
+	add hl, de
+	ldh a, [hBGMapAddress]
+	ld e, a
+	ldh a, [hBGMapAddress + 1]
+	ld d, a
+	add hl, de
+	; keep inside the 32x32 map
+	ld a, h
+	and $03
+	ld h, a
+	ld a, d
+	and $fc
+	or h
+	ld h, a
+	ld a, [wTWTileAttr]
+	ld c, a
+	ld a, [wTWTileBase]
+	ld b, a
+	push hl
+	ld e, 0 ; VRAM bank 0: tile ids
+	call .pair
+	pop hl
+	push hl
+	call .next_row
+	inc b
+	inc b
+	ld e, 0
+	call .pair
+	pop hl
+	push hl
+	ld e, 1 ; VRAM bank 1: attributes
+	call .pair_attr
+	pop hl
+	call .next_row
+	ld e, 1
+	jr .pair_attr
+
+.next_row
+	ld a, l
+	add BG_MAP_WIDTH
+	ld l, a
+	ld a, h
+	adc 0
+	and $03
+	ld d, a
+	ldh a, [hBGMapAddress + 1]
+	and $fc
+	or d
+	ld h, a
+	ret
+
+.pair
+	; [hl] = b, [hl+1] = b+1 in VRAM bank e
+	ldh a, [rVBK]
+	push af
+	ld a, e
+	ldh [rVBK], a
+	di
+.w1
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .w1
+	ld a, b
+	ld [hli], a
+.w2
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .w2
+	ld a, b
+	inc a
+	ld [hl], a
+	ei
+	pop af
+	ldh [rVBK], a
+	ret
+
+.pair_attr
+	ldh a, [rVBK]
+	push af
+	ld a, e
+	ldh [rVBK], a
+	di
+.w3
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .w3
+	ld [hl], c
+	inc hl
+.w4
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .w4
+	ld [hl], c
+	ei
+	pop af
+	ldh [rVBK], a
+	ret
+
+; b = slot (0-53) -> b = slot within its ring, de = VRAM tile base,
+; sets wTWTileBase / wTWTileAttr.
+TW_SlotSetup:
+	ld a, b
+	cp TW_RING_SLOTS
+	jr nc, .alt
+	add a
+	add a
+	add $80
+	ld [wTWTileBase], a
+	ld a, PAL_BG_TEXT
+	ld [wTWTileAttr], a
+	ld de, vTiles1
+	ret
+.alt
+	sub TW_RING_SLOTS
+	ld b, a
+	add a
+	add a
+	ld [wTWTileBase], a
+	ld a, PAL_BG_TEXT | OAM_BANK1
+	ld [wTWTileAttr], a
+	ld de, vTiles5
+	ret
+
+; Pick a slot whose tiles are not on screen (wTilemap): main ring first,
+; then (if allowed) the bank-1 ring; else evict at the main ring pointer.
+; Returns b = slot (0-53).
+TW_AllocSlot:
+	push hl
+	push de
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotUsed)
+	ldh [rWBK], a
+	ld hl, wTWSlotUsed
+	ld bc, TW_TOTAL_SLOTS
+	xor a
+	call ByteFill
+	ld hl, wTilemap
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.scan
+	ld a, [hli]
+	sub $80
+	jr c, .skip
+	cp TW_RING_SLOTS * 4
+	jr nc, .skip
+	srl a
+	srl a
+	add LOW(wTWSlotUsed)
+	ld e, a
+	ld a, HIGH(wTWSlotUsed)
+	adc 0
+	ld d, a
+	ld a, 1
+	ld [de], a
+.skip
+	dec bc
+	ld a, b
+	or c
+	jr nz, .scan
+	; search from the ring pointer
+	ld a, [wTWFontSlot]
+	ld b, a
+	ld c, TW_RING_SLOTS
+.find
+	ld a, b
+	add LOW(wTWSlotUsed)
+	ld e, a
+	ld a, HIGH(wTWSlotUsed)
+	adc 0
+	ld d, a
+	ld a, [de]
+	and a
+	jr z, .found_main
+	inc b
+	ld a, b
+	cp TW_RING_SLOTS
+	jr c, .wrap_ok
+	ld b, 0
+.wrap_ok
+	dec c
+	jr nz, .find
+	; main ring full
+	ld a, [wTWAltOK]
+	and a
+	jr z, .evict
+	ld hl, wAttrmap
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.ascan
+	bit B_OAM_BANK1, [hl]
+	jr z, .askip
+	push hl
+	ld de, wTilemap - wAttrmap
+	add hl, de
+	ld a, [hl]
+	pop hl
+	cp TW_ALT_SLOTS * 4
+	jr nc, .askip
+	srl a
+	srl a
+	add LOW(wTWSlotUsed + TW_RING_SLOTS)
+	ld e, a
+	ld a, HIGH(wTWSlotUsed + TW_RING_SLOTS)
+	adc 0
+	ld d, a
+	ld a, 1
+	ld [de], a
+.askip
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .ascan
+	ld a, [wTWAltPtr]
+	cp TW_ALT_SLOTS
+	jr c, .aptr_ok
+	xor a
+.aptr_ok
+	ld b, a
+	ld c, TW_ALT_SLOTS
+.afind
+	ld a, b
+	add LOW(wTWSlotUsed + TW_RING_SLOTS)
+	ld e, a
+	ld a, HIGH(wTWSlotUsed + TW_RING_SLOTS)
+	adc 0
+	ld d, a
+	ld a, [de]
+	and a
+	jr z, .found_alt
+	inc b
+	ld a, b
+	cp TW_ALT_SLOTS
+	jr c, .awrap_ok
+	ld b, 0
+.awrap_ok
+	dec c
+	jr nz, .afind
+.evict
+	ld a, [wTWFontSlot]
+	ld b, a
+.found_main
+	ld a, b
+	inc a
+	cp TW_RING_SLOTS
+	jr c, .store
+	xor a
+.store
+	ld [wTWFontSlot], a
+	jr .done
+.found_alt
+	ld a, b
+	inc a
+	cp TW_ALT_SLOTS
+	jr c, .astore
+	xor a
+.astore
+	ld [wTWAltPtr], a
+	ld a, b
+	add TW_RING_SLOTS
+	ld b, a
+.done
+	pop af
+	ldh [rWBK], a
+	pop de
+	pop hl
+	ret
+
+TW_EnableAltRing::
+	ld a, 1
+	ld [wTWAltOK], a
+	ret
+
+TW_DisableAltRing::
+; The overworld tileset is (re)loaded into VRAM bank 1 $9000.
+	xor a
+	ld [wTWAltOK], a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	xor a
+	ld hl, wTWSlotGlyph + TW_RING_SLOTS * 2
+	ld bc, TW_ALT_SLOTS * 2
+	call ByteFill
+	pop af
+	ldh [rWBK], a
+	ret
+
 ; hl = glyph, [wTWTileBuf+2] = tile index 0=TL 1=TR 2=BL 3=BR
 TW_BuildTile:
 	ld a, [wTWTileIdx]
@@ -301,11 +742,15 @@ TW_BuildTile:
 	jr nz, .right_row
 	ret
 
-; Copy 16 bytes at wTWTileBuf to VRAM dest bc, VRAM bank 1.
+; Copy 16 bytes at wTWTileBuf to VRAM dest bc (bank from wTWTileAttr).
 TW_CopyTileToVRAM:
 	ldh a, [rVBK]
 	ld [wTWSavedVBK], a
+	ld a, [wTWTileAttr]
+	and OAM_BANK1
+	jr z, .vbk
 	ld a, 1
+.vbk
 	ldh [rVBK], a
 	ld hl, wTWTileBuf
 	ld e, 16
@@ -334,4 +779,115 @@ TW_CopyTileToVRAM:
 	jr nz, .copy
 	ld a, [wTWSavedVBK]
 	ldh [rVBK], a
+	ret
+
+; Remember which cells hold bank-1 glyph tiles (see wTWCellTile).
+TW_RecordCells:
+	ld a, [wTWDestHL]
+	ld l, a
+	ld a, [wTWDestHL + 1]
+	ld h, a
+	ld de, -wTilemap
+	add hl, de
+	ld a, h
+	cp HIGH(SCREEN_WIDTH * (SCREEN_HEIGHT - 1))
+	jr c, .in
+	ret nz
+	ld a, l
+	cp LOW(SCREEN_WIDTH * (SCREEN_HEIGHT - 1))
+	ret nc
+.in
+	ld de, wTWCellTile
+	add hl, de
+	ld a, [wTWTileAttr]
+	and OAM_BANK1
+	ld d, 0
+	jr z, .got
+	ld a, [wTWTileBase]
+	inc a
+	ld d, a
+.got
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWCellTile)
+	ldh [rWBK], a
+	ld a, d
+	ld [hli], a
+	and a
+	jr z, .z1
+	inc a
+.z1
+	ld [hl], a
+	ld bc, SCREEN_WIDTH - 1
+	add hl, bc
+	ld a, d
+	and a
+	jr z, .z2
+	add 2
+.z2
+	ld [hli], a
+	ld a, d
+	and a
+	jr z, .z3
+	add 3
+.z3
+	ld [hl], a
+	pop af
+	ldh [rWBK], a
+	ret
+
+; Before wAttrmap is pushed to VRAM: put the VRAM-bank-1 bit back on cells
+; that still show a bank-1 glyph tile (CGB layouts rebuild wAttrmap).
+TW_FixGlyphAttrs::
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWCellTile)
+	ldh [rWBK], a
+	ld hl, wTWCellTile
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.loop
+	ld a, [hl]
+	and a
+	jr z, .next
+	push hl
+	push bc
+	ld d, a
+	ld bc, wTilemap - wTWCellTile
+	add hl, bc
+	ld a, [hl]
+	inc a
+	cp d
+	jr nz, .stale
+	ld bc, wAttrmap - wTilemap
+	add hl, bc
+	set B_OAM_BANK1, [hl]
+	pop bc
+	pop hl
+	jr .next
+.stale
+	pop bc
+	pop hl
+	xor a
+	ld [hl], a
+.next
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .loop
+	pop af
+	ldh [rWBK], a
+	ret
+
+TW_InvalidateGlyphCache::
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	xor a
+	ld hl, wTWSlotGlyph
+	ld bc, TW_TOTAL_SLOTS * 2
+	call ByteFill
+	pop af
+	ldh [rWBK], a
 	ret

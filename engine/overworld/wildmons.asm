@@ -175,7 +175,15 @@ FindNest:
 
 TryWildEncounter::
 ; Try to trigger a wild encounter.
+IF DEF(_TW_TEST_NOWILD)
+; Test-harness build only (never in the shipped patch): no wild battles.
+; Same size as the call so the ROM layout matches the release build.
+	and a
+	nop
+	nop
+ELSE
 	call .EncounterRate
+ENDC
 	jr nc, .no_battle
 	call ChooseWildEncounter
 	jr nz, .no_battle

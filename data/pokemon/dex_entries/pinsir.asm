@@ -1,5 +1,5 @@
 	db "STAGBEETLE@" ; species name
-	dw 411, 1210 ; height, weight
+	dw 15, 550 ; height (dm), weight (hg)
 
 	db   "When the tempera-"
 	next "ture drops at"

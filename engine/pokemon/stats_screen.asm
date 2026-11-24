@@ -21,6 +21,7 @@ BattleStatsScreenInit:
 	jr _MobileStatsScreenInit
 
 StatsScreenInit:
+	call TWEnableAltRing
 	ld hl, StatsScreenMain
 	jr StatsScreenInit_gotaddress
 

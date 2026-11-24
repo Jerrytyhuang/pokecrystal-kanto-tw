@@ -1,5 +1,5 @@
 	db "FISH@" ; species name
-	dw 211, 220 ; height, weight
+	dw 9, 100 ; height (dm), weight (hg)
 
 	db   "This weak and"
 	next "pathetic #MON"

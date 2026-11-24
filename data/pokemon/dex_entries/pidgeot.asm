@@ -1,5 +1,5 @@
 	db "BIRD@" ; species name
-	dw 411, 870 ; height, weight
+	dw 15, 395 ; height (dm), weight (hg)
 
 	db   "Its outstanding"
 	next "vision allows it"

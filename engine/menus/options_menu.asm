@@ -11,6 +11,7 @@
 DEF NUM_OPTIONS EQU const_value ; 8
 
 _Option:
+	call TWEnableAltRing
 ; BUG: Options menu fails to clear joypad state on initialization (see docs/bugs_and_glitches.md)
 	ld hl, hInMenu
 	ld a, [hl]
@@ -76,19 +77,19 @@ _Option:
 
 StringOptions:
 	db "文字速度<LF>"
-	db "        :<LF>"
+	db "        ：<LF>"
 	db "戰鬥動畫<LF>"
-	db "        :<LF>"
+	db "        ：<LF>"
 	db "對戰方式<LF>"
-	db "        :<LF>"
+	db "        ：<LF>"
 	db "聲音<LF>"
-	db "        :<LF>"
+	db "        ：<LF>"
 	db "列印<LF>"
-	db "        :<LF>"
+	db "        ：<LF>"
 	db "選單說明<LF>"
-	db "        :<LF>"
+	db "        ：<LF>"
 	db "視窗<LF>"
-	db "        :種類<LF>"
+	db "        ：種類<LF>"
 	db "取消@"
 
 GetOptionPointer:

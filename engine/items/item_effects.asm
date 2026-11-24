@@ -804,22 +804,8 @@ HeavyBallMultiplier:
 	inc hl
 	inc hl
 	call GetFarWord
-
-	srl h
-	rr l
-	ld b, h
-	ld c, l
-
-rept 4
-	srl b
-	rr c
-endr
-	call .subbc
-
-	srl b
-	rr c
-	call .subbc
-
+	; Kanto TW: dex weights are stored in hectograms (0.1 kg) already,
+	; so no pounds-to-kilograms conversion is needed here.
 	ld a, h
 	pop bc
 	jr .compare

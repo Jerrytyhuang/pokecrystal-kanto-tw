@@ -1,5 +1,5 @@
 	db "FAIRY@" ; species name
-	dw 403, 880 ; height, weight
+	dw 13, 400 ; height (dm), weight (hg)
 
 	db   "Said to live in"
 	next "quiet, remote"

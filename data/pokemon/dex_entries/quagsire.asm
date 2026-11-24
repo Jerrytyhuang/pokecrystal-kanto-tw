@@ -1,5 +1,5 @@
 	db "WATER FISH@" ; species name
-	dw 407, 1650 ; height, weight
+	dw 14, 750 ; height (dm), weight (hg)
 
 	db   "Its body is always"
 	next "slimy. It often"

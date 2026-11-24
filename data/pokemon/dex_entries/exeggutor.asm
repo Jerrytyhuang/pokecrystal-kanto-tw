@@ -1,5 +1,5 @@
 	db "COCONUT@" ; species name
-	dw 607, 2650 ; height, weight
+	dw 20, 1200 ; height (dm), weight (hg)
 
 	db   "Living in a good"
 	next "environment makes"

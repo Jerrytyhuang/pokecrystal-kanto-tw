@@ -1,5 +1,5 @@
 	db "DRAGON@" ; species name
-	dw 1301, 360 ; height, weight
+	dw 40, 165 ; height (dm), weight (hg)
 
 	db   "It is called the"
 	next "divine #MON."

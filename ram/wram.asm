@@ -887,6 +887,13 @@ wUnusedMapBufferEnd::
 
 SECTION "Kanto TW Glyph Scratch", WRAM0
 wTWGlyphBuf:: ds 24
+wTWTileBase:: db
+wTWAltRing:: db
+wTWAltSlot:: db
+wTWNameCache:: db ; last drawn wNamingScreenCurNameLength ($ff = redraw)
+wTWGlyphKey:: dw
+wTWTileAttr:: db ; BG attribute of the glyph being placed
+wTWAltOK:: db ; 1 = VRAM bank 1 $9000 is free (no overworld tileset)
 
 
 SECTION UNION "Overworld Map", WRAM0
@@ -1917,6 +1924,19 @@ wSecondsSince:: db
 wMinutesSince:: db
 wHoursSince:: db
 wDaysSince:: db
+
+
+SECTION "Kanto TW Glyph Cache", WRAMX, BANK[2]
+; glyph index + 1 owning each 12x12 DFS slot in VRAM bank 1 (0 = empty)
+; slots 0-23: main ring (bank 0 tiles $80-$DF)
+; slots 24-53: alt ring (bank 1 tiles $00-$77), only while wTWAltOK
+wTWSlotGlyph:: ds 54 * 2
+; 1 if the slot's tiles are currently referenced by wTilemap
+wTWSlotUsed:: ds 54
+wTWAltPtr:: db
+; per screen cell: bank-1 glyph tile id + 1 placed there (0 = none), so CGB
+; layouts that rebuild wAttrmap keep the VRAM-bank bit of those glyphs
+wTWCellTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
 
 
 SECTION "WRAM 1", WRAMX

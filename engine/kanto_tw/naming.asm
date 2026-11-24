@@ -9,6 +9,11 @@ TW_DrawNamingKeyboard::
 	xor a
 	ld [wNamingScreenLetterCase], a
 .page_ok
+	xor a
+	ld [wTWFontSlot], a
+	ld [wTWAltRing], a
+	call TW_InvalidateNameEntry
+	ld a, [wNamingScreenLetterCase]
 	ld hl, TWNamingChars
 	ld bc, TW_NAMING_PAGE_BYTES
 	call AddNTimes
@@ -36,8 +41,10 @@ TW_DrawNamingKeyboard::
 	dec c
 	jr nz, .col
 	pop hl
+	push bc
 	ld bc, 2 * SCREEN_WIDTH
 	add hl, bc
+	pop bc
 	dec b
 	jr nz, .row
 
@@ -196,4 +203,21 @@ TW_DeleteNamingChar::
 	cp $f2
 	ret nz
 	ld [hl], $eb
+	ret
+
+TW_InvalidateNameEntry::
+	ld a, $ff
+	ld [wTWNameCache], a
+	ret
+
+; Return carry if the name being entered changed since the last draw.
+; Only adding/deleting a character (length change) or a page redraw
+; (which invalidates the cache) changes what the entry line shows.
+TW_NameEntryChanged::
+	ld a, [wNamingScreenCurNameLength]
+	ld hl, wTWNameCache
+	cp [hl]
+	ret z ; z and nc: unchanged
+	ld [hl], a
+	scf
 	ret

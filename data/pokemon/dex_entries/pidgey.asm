@@ -1,5 +1,5 @@
 	db "小鳥@" ; species name
-	dw 100, 40 ; height, weight
+	dw 3, 18 ; height (dm), weight (hg)
 
 	db   "會在草叢裡急速拍動"
 	next "翅膀，揚起沙塵，"

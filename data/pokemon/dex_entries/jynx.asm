@@ -1,5 +1,5 @@
 	db "HUMANSHAPE@" ; species name
-	dw 407, 900 ; height, weight
+	dw 14, 406 ; height (dm), weight (hg)
 
 	db   "It has several"
 	next "different cry pat-"

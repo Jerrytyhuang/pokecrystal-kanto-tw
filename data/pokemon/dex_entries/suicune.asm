@@ -1,5 +1,5 @@
 	db "AURORA@" ; species name
-	dw 607, 4120 ; height, weight
+	dw 20, 1870 ; height (dm), weight (hg)
 
 	db   "This divine"
 	next "#MON blows"

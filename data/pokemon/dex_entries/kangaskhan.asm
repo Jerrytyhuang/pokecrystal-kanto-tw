@@ -1,5 +1,5 @@
 	db "PARENT@" ; species name
-	dw 703, 1760 ; height, weight
+	dw 22, 800 ; height (dm), weight (hg)
 
 	db   "To avoid"
 	next "crushing the"

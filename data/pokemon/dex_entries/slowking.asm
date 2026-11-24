@@ -1,5 +1,5 @@
 	db "ROYAL@" ; species name
-	dw 607, 1750 ; height, weight
+	dw 20, 795 ; height (dm), weight (hg)
 
 	db   "Every time it ya-"
 	next "wns, SHELLDER"

@@ -1,5 +1,5 @@
 	db "PINCER@" ; species name
-	dw 403, 1320 ; height, weight
+	dw 13, 600 ; height (dm), weight (hg)
 
 	db   "Its oversized claw"
 	next "is very powerful,"

@@ -18,6 +18,7 @@
 EXPORT DEF POKEDEX_SCX EQU 5
 
 Pokedex:
+	call TWEnableAltRing
 	ldh a, [hWX]
 	ld l, a
 	ldh a, [hWY]
@@ -421,10 +422,10 @@ Pokedex_ReinitDexEntryScreen:
 
 DexEntryScreen_ArrowCursorData:
 	db PAD_RIGHT | PAD_LEFT, 4
-	dwcoord 1, 17  ; PAGE
-	dwcoord 6, 17  ; AREA
-	dwcoord 11, 17 ; CRY
-	dwcoord 15, 17 ; PRNT
+	dwcoord 0, 17  ; 翻頁
+	dwcoord 5, 17  ; 分布
+	dwcoord 10, 17 ; 叫聲
+	dwcoord 15, 17 ; 列印
 
 DexEntryScreen_MenuActionJumptable:
 	dw Pokedex_Page
@@ -1148,35 +1149,37 @@ Pokedex_DrawDexEntryScreenBG:
 	ld b, 15
 	call Pokedex_FillColumn
 	ld [hl], $39
-	hlcoord 1, 10
+	hlcoord 1, 9
 	ld bc, 19
 	ld a, $61
 	call ByteFill
-	hlcoord 1, 17
-	ld bc, 18
+	; rows 16-17: menu (12x12 labels take two rows)
+	hlcoord 0, 16
+	ld bc, 2 * SCREEN_WIDTH
 	ld a, ' '
 	call ByteFill
-	hlcoord 9, 6
+	hlcoord 9, 5
 	ld de, .Height
 	call PlaceString
-	hlcoord 9, 8
+	hlcoord 9, 7
 	ld de, .Weight
 	call PlaceString
 	hlcoord 0, 17
+	ld [hl], $3b ; cursor arrow
 	ld de, .MenuItems
-	call Pokedex_PlaceString
+	hlcoord 1, 16
+	call PlaceString
 	call Pokedex_PlaceFrontpicTopLeftCorner
 	ret
 
 .Number: ; unreferenced
 	db $5c, $5d, -1 ; No.
-	; Numbers are filled in later; 12x12 labels occupy two rows.
 .Height:
 	db "身高@"
 .Weight:
 	db "體重@"
 .MenuItems:
-	db $3b, " PAGE AREA CRY PRNT", -1
+	db "翻頁 分布 叫聲 列印@"
 
 Pokedex_DrawOptionScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1513,6 +1516,8 @@ Pokedex_PrintListing:
 
 .PrintEntry:
 ; Prints one entry in the list of Pokémon on the main Pokédex screen.
+; Kanto TW: number on the upper row, ball mark below it, and the 12x12
+; name (two rows, max 4 glyphs) to the right of the number.
 	and a
 	ret z
 	call Pokedex_PrintNumberIfOldMode
@@ -1521,7 +1526,11 @@ Pokedex_PrintListing:
 	call Pokedex_PlaceCaughtSymbolIfCaught
 	push hl
 	call GetPokemonName
+	ld a, '@'
+	ld [wStringBuffer1 + 8], a ; 4 glyphs fit the list column
 	pop hl
+	ld bc, -SCREEN_WIDTH + 2
+	add hl, bc
 	call PlaceString
 	ret
 

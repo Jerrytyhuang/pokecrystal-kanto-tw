@@ -1,4 +1,5 @@
 _TitleScreen:
+	farcall TW_InvalidateGlyphCache
 	call ClearBGPalettes
 	call ClearSprites
 	call ClearTilemap

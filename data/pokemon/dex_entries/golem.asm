@@ -1,5 +1,5 @@
 	db "MEGATON@" ; species name
-	dw 407, 6620 ; height, weight
+	dw 14, 3000 ; height (dm), weight (hg)
 
 	db   "Its rock-like body"
 	next "is so durable,"

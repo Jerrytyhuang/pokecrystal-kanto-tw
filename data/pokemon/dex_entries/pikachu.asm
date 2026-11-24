@@ -1,5 +1,5 @@
 	db "鼠@" ; species name
-	dw 104, 130 ; height, weight
+	dw 4, 60 ; height (dm), weight (hg)
 
 	db   "一發起怒，就會立刻"
 	next "把儲存在臉頰電囊裡"

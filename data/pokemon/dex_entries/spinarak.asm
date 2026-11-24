@@ -1,5 +1,5 @@
 	db "STRINGSPIT@" ; species name
-	dw 108, 190 ; height, weight
+	dw 5, 85 ; height (dm), weight (hg)
 
 	db   "If prey becomes"
 	next "ensnared in its"

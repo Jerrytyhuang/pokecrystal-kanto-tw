@@ -1,5 +1,5 @@
 	db "FAIRY@" ; species name
-	dw 407, 1070 ; height, weight
+	dw 14, 487 ; height (dm), weight (hg)
 
 	db   "It can make most"
 	next "any #MON run"

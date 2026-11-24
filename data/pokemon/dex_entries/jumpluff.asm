@@ -1,5 +1,5 @@
 	db "COTTONWEED@" ; species name
-	dw 207, 70 ; height, weight
+	dw 8, 30 ; height (dm), weight (hg)
 
 	db   "Even in the fierc-"
 	next "est wind, it can"

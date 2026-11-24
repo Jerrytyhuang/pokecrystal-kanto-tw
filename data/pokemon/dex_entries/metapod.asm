@@ -1,5 +1,5 @@
 	db "COCOON@" ; species name
-	dw 204, 220 ; height, weight
+	dw 7, 99 ; height (dm), weight (hg)
 
 	db   "This is its pre-"
 	next "evolved form. At"

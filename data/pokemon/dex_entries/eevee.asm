@@ -1,5 +1,5 @@
 	db "進化@" ; species name
-	dw 100, 140 ; height, weight
+	dw 3, 65 ; height (dm), weight (hg)
 
 	db   "擁有能演化成多種"
 	next "樣子的能力，因此"

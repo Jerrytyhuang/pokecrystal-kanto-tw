@@ -1,5 +1,5 @@
 	db "LIVE COAL@" ; species name
-	dw 204, 470 ; height, weight
+	dw 7, 214 ; height (dm), weight (hg)
 
 	db   "It naturally spits"
 	next "an 1100-degree"

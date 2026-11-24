@@ -70,8 +70,39 @@ SEED = (
 )
 
 CJK_RE = re.compile(
-    r"[\u3400-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF\u2014\u2018-\u201D\u2026\u00B7]"
+    r"[\u3300-\u33FF\u3400-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF\u2014\u2018-\u201D\u2026\u00B7]"
 )
+
+
+# Glyphs drawn for this project where the font has none (12 rows of 12 px).
+CUSTOM = {
+    "㎏": [
+        "............",
+        ".#..........",
+        ".#..........",
+        ".#..#..####.",
+        ".#.#..#...#.",
+        ".##...#...#.",
+        ".#.#..#...#.",
+        ".#..#..####.",
+        "..........#.",
+        ".......###..",
+        "............",
+        "............",
+    ],
+}
+
+
+def custom_glyph(rows: list[str]) -> bytes:
+    out = bytearray()
+    for r in rows:
+        v = 0
+        for x, c in enumerate(r[:12]):
+            if c == "#":
+                v |= 1 << (11 - x)
+        out.append((v >> 4) & 0xFF)
+        out.append((v & 0x0F) << 4)
+    return bytes(out)
 
 
 def hi_bytes() -> list[int]:
@@ -227,6 +258,8 @@ def collect_chars() -> list[str]:
 def main() -> int:
     print("Parsing", BDF_PATH.name, "...")
     glyphs = parse_bdf(BDF_PATH)
+    for ch, rows in CUSTOM.items():
+        glyphs[ord(ch)] = custom_glyph(rows)
     print(f"  {len(glyphs)} BDF glyphs")
     chars = collect_chars()
     print(f"  {len(chars)} unique characters in scan+seed")

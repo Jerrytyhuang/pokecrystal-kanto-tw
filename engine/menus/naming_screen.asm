@@ -5,6 +5,7 @@ DEF NAMINGSCREEN_MIDDLELINE EQU '→' ; $eb
 DEF NAMINGSCREEN_UNDERLINE  EQU '<DOT>' ; $f2
 
 _NamingScreen:
+	call TWEnableAltRing
 	call DisableSpriteUpdates
 	call NamingScreen
 	call ReturnToMapWithSpeechTextbox
@@ -73,8 +74,16 @@ NamingScreen:
 	call EnableLCD
 	ei
 	call DelayFrame
+	; Title glyphs go to the secondary ring (VRAM bank 1, slots 8+) so the
+	; 21 keyboard glyphs keep the main ring to themselves.
+	ld a, 1
+	ld [wTWAltRing], a
+	ld a, 8
+	ld [wTWAltSlot], a
 	call .GetNamingScreenSetup
-	call WaitBGMap
+	xor a
+	ld [wTWAltRing], a
+	call WaitBGMap2
 	call FinishBGMapTransfer
 	call SetDefaultBGPAndOBP
 	call NamingScreen_InitNameEntry
@@ -116,14 +125,14 @@ NamingScreenJumptable:
 	ld a, [wCurPartySpecies]
 	ld [wNamedObjectIndex], a
 	call GetPokemonName
-	hlcoord 5, 2
+	hlcoord 5, 1
 	call PlaceString
 	ld l, c
 	ld h, b
 	ld de, .NicknameStrings
 	call PlaceString
 	inc de
-	hlcoord 5, 4
+	hlcoord 5, 3
 	call PlaceString
 	farcall GetGender
 	jr c, .genderless
@@ -194,7 +203,7 @@ NamingScreenJumptable:
 	ld hl, SPRITEANIMSTRUCT_FRAMESET_ID
 	add hl, bc
 	ld [hl], $0
-	hlcoord 5, 2
+	hlcoord 5, 1
 	ld de, .BoxNameString
 	call PlaceString
 	call .StoreBoxIconParams
@@ -247,17 +256,17 @@ NamingScreenJumptable:
 
 .StoreMonIconParams:
 	ld a, MON_NAME_LENGTH - 1
-	hlcoord 5, 6
+	hlcoord 5, 5
 	jr .StoreParams
 
 .StoreSpriteIconParams:
 	ld a, PLAYER_NAME_LENGTH - 1
-	hlcoord 5, 6
+	hlcoord 5, 5
 	jr .StoreParams
 
 .StoreBoxIconParams:
 	ld a, BOX_NAME_LENGTH - 1
-	hlcoord 5, 4
+	hlcoord 5, 3
 	jr .StoreParams
 
 .StoreParams:
@@ -344,6 +353,10 @@ NamingScreenJoypadLoop:
 	ret
 
 .UpdateStringEntry:
+; Redraw only when the entry changed: CJK glyphs are blitted to VRAM,
+; so redrawing every frame would churn the glyph ring.
+	farcall TW_NameEntryChanged
+	ret nc
 	xor a
 	ldh [hBGMapMode], a
 	hlcoord 1, 5
@@ -354,6 +367,10 @@ NamingScreenJoypadLoop:
 .got_coords
 	lb bc, 2, 18
 	call ClearBox
+	ld a, 1
+	ld [wTWAltRing], a
+	xor a
+	ld [wTWAltSlot], a
 	ld hl, wNamingScreenDestinationPointer
 	ld e, [hl]
 	inc hl
@@ -363,9 +380,9 @@ NamingScreenJoypadLoop:
 	ld h, [hl]
 	ld l, a
 	call PlaceString
-	ld a, $1
-	ldh [hBGMapMode], a
-	ret
+	xor a
+	ld [wTWAltRing], a
+	jp WaitBGMap2
 
 .RunJumptable:
 	jumptable .Jumptable, wJumptableIndex

@@ -29,8 +29,8 @@ ViridianMartGetParcelScript:
 	checkevent EVENT_GOT_OAKS_PARCEL
 	iftrue .Skip
 	applymovement PLAYER, ViridianMartPlayerWalksToClerkMovement
-	turnobject VIRIDIANMART_CLERK, DOWN
-	turnobject PLAYER, UP
+	turnobject VIRIDIANMART_CLERK, RIGHT
+	turnobject PLAYER, LEFT
 	opentext
 	writetext ViridianMartClerkHeyText
 	waitbutton
@@ -75,7 +75,7 @@ ViridianMartPlayerWalksToClerkMovement:
 	step UP
 	step UP
 	step UP
-	step LEFT
+	step UP
 	step_end
 
 ViridianMartClerkHeyText:

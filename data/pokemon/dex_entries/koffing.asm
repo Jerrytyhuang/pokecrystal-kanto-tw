@@ -1,5 +1,5 @@
 	db "POISON GAS@" ; species name
-	dw 200, 20 ; height, weight
+	dw 6, 10 ; height (dm), weight (hg)
 
 	db   "If one gets close"
 	next "enough to it when"

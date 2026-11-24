@@ -28,7 +28,8 @@ RedsHouse2FPCScript:
 	jumptext RedsHouse2FPCText
 
 RedsHouse2FN64Text:
-	text "<PLAYER>玩了 N64。"
+	text "<PLAYER>玩了一下"
+	line "超級任天堂。"
 
 	para "還是先出門吧，"
 	line "沒時間再玩了！"

@@ -1338,6 +1338,7 @@ ClearBGMapBuffer:: ; unreferenced
 	ret
 
 LoadTilesetGFX::
+	farcall TW_DisableAltRing
 	ld hl, wTilesetAddress
 	ld a, [hli]
 	ld h, [hl]

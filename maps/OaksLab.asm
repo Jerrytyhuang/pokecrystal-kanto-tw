@@ -47,9 +47,11 @@ OaksLabIntroScript:
 	cry PIKACHU
 	opentext
 	writetext OaksLabOakTakePikachuText
-	waitbutton
-	closetext
+	promptbutton
+	; Keep the text window open (as in pret ElmsLab) so the nickname
+	; prompt uses the text font, not the overworld sign font.
 	givepoke PIKACHU, 5
+	closetext
 	setevent EVENT_GOT_STARTER_PIKACHU
 	special InitFollowerPikachu
 	opentext
@@ -59,14 +61,12 @@ OaksLabIntroScript:
 	turnobject OAKSLAB_RIVAL, UP
 	opentext
 	writetext OaksLabRivalTakeEeveeText
-	waitbutton
-	closetext
+	promptbutton
 	checkevent EVENT_NAMED_RIVAL_KANTO
 	iftrue .Named
 	special NameRival
 	setevent EVENT_NAMED_RIVAL_KANTO
 .Named:
-	opentext
 	writetext OaksLabOakRivalNamedText
 	waitbutton
 	writetext OaksLabOakGoToViridianText
@@ -108,6 +108,7 @@ Oak:
 	waitbutton
 	closetext
 	setflag ENGINE_POKEDEX
+	loadmem wLastDexMode, DEXMODE_OLD ; Kanto: national (old) order
 	setevent EVENT_GOT_POKEDEX_KANTO
 	opentext
 	writetext OaksLabGotPokedexText
@@ -203,19 +204,21 @@ OaksLabOakAfterGiveText:
 	done
 
 OaksLabRivalTakeEeveeText:
-	text "<RIVAL>：哼！"
+	text "？？？：哼！"
 	line "我也要拿更好的"
-	para "寶可夢！"
+	cont "寶可夢！"
 
-	para "大木：這隻伊布"
-	line "就交給你了，"
-	cont "<RIVAL>。"
+	para "大木：這是我的"
+	line "孫子。他叫什麼"
+	cont "名字來著？"
 	done
 
 OaksLabOakRivalNamedText:
-	text "大木：<RIVAL>……"
-	line "我也記住你的"
-	para "名字了。"
+	text "大木：對了，"
+	line "是<RIVAL>！"
+
+	para "這隻伊布就交給"
+	line "你了，<RIVAL>。"
 	done
 
 OaksLabOakGoToViridianText:
@@ -243,9 +246,8 @@ OaksLabDeliverParcelText1:
 	para "什麼？你有東西"
 	line "要給我？"
 
-	para "<PLAYER>把"
-	line "大木的包裹"
-	cont "交給了大木！"
+	para "<PLAYER>把大木的"
+	line "包裹交給了大木！"
 	done
 
 OaksLabDeliverParcelText2:
@@ -332,7 +334,7 @@ OaksAssistant3Text:
 	done
 
 OaksLabPoster1Text:
-	text "按下 START 鍵"
+	text "按下ＳＴＡＲＴ鍵"
 	line "可以打開選單。"
 	done
 

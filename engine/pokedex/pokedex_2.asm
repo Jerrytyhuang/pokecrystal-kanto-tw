@@ -77,21 +77,24 @@ DoDexSearchSlowpokeFrame:
 	db -1
 
 DisplayDexEntry:
+; Kanto TW layout (12x12 glyphs take two rows):
+;   rows 1-2 name, 3-4 category, 5-6 身高 ... m, 7-8 體重 ... ㎏,
+;   row 8 No., row 9 divider, rows 10-15 text, rows 16-17 menu.
 	call GetPokemonName
-	hlcoord 9, 3
+	hlcoord 9, 1
 	call PlaceString ; mon species
 	ld a, [wTempSpecies]
 	ld b, a
 	call GetDexEntryPointer
 	ld a, b
 	push af
-	hlcoord 9, 5
+	hlcoord 9, 3
 	call PlaceFarString ; dex species
 	ld h, b
 	ld l, c
 	push de
 ; Print dex number
-	hlcoord 2, 8
+	hlcoord 3, 8
 	ld a, $5c ; No
 	ld [hli], a
 	ld a, $5d ; .
@@ -106,7 +109,7 @@ DisplayDexEntry:
 	pop hl
 	pop bc
 	ret z
-; Get the height of the Pokemon.
+; Get the height of the Pokemon (decimeters).
 	ld a, [wCurPartySpecies]
 	ld [wCurSpecies], a
 	inc hl
@@ -124,16 +127,15 @@ DisplayDexEntry:
 	jr z, .skip_height
 	push hl
 	push de
-; Print the height, with two of the four digits in front of the decimal point
 	ld hl, sp+0
 	ld d, h
 	ld e, l
-	hlcoord 12, 7
-	lb bc, 2, (2 << 4) | 4
+	hlcoord 13, 6
+	lb bc, 2, (2 << 4) | 3 ; "14.5"
 	call PrintNum
-; Replace the decimal point with a ft symbol
-	hlcoord 14, 7
-	ld [hl], $5e
+	hlcoord 17, 5
+	ld de, .Meters
+	call PlaceString
 	pop af
 	pop hl
 
@@ -150,37 +152,34 @@ DisplayDexEntry:
 	or d
 	jr z, .skip_weight
 	push de
-; Print the weight, with four of the five digits in front of the decimal point
+; Weight in hectograms: "460.0"
 	ld hl, sp+0
 	ld d, h
 	ld e, l
-	hlcoord 11, 9
-	lb bc, 2, (4 << 4) | 5
+	hlcoord 13, 8
+	lb bc, 2, (3 << 4) | 4
 	call PrintNum
+	hlcoord 18, 7
+	ld de, .Kilograms
+	call PlaceString
 	pop de
 
 .skip_weight
 ; Page 1
-	lb bc, 5, SCREEN_WIDTH - 2
-	hlcoord 2, 11
-	call ClearBox
-	hlcoord 1, 10
-	ld bc, SCREEN_WIDTH - 1
-	ld a, $61 ; horizontal divider
-	call ByteFill
+	call .ClearTextArea
 	; page number
-	hlcoord 1, 9
+	hlcoord 1, 8
 	ld [hl], $55
 	inc hl
 	ld [hl], $55
-	hlcoord 1, 10
+	hlcoord 1, 9
 	ld [hl], $56 ; P.
 	inc hl
 	ld [hl], $57 ; 1
 	pop de
 	inc de
 	pop af
-	hlcoord 2, 11
+	hlcoord 2, 10
 	push af
 	call PlaceFarString
 	pop bc
@@ -191,28 +190,36 @@ DisplayDexEntry:
 ; Page 2
 	push bc
 	push de
-	lb bc, 5, SCREEN_WIDTH - 2
-	hlcoord 2, 11
-	call ClearBox
-	hlcoord 1, 10
-	ld bc, SCREEN_WIDTH - 1
-	ld a, $61
-	call ByteFill
+	call .ClearTextArea
 	; page number
-	hlcoord 1, 9
+	hlcoord 1, 8
 	ld [hl], $55
 	inc hl
 	ld [hl], $55
-	hlcoord 1, 10
+	hlcoord 1, 9
 	ld [hl], $56 ; P.
 	inc hl
 	ld [hl], $58 ; 2
 	pop de
 	inc de
 	pop af
-	hlcoord 2, 11
+	hlcoord 2, 10
 	call PlaceFarString
 	ret
+
+.ClearTextArea:
+	lb bc, 6, SCREEN_WIDTH - 2
+	hlcoord 2, 10
+	call ClearBox
+	hlcoord 1, 9
+	ld bc, SCREEN_WIDTH - 1
+	ld a, $61 ; horizontal divider
+	jp ByteFill
+
+.Meters:
+	db "ｍ@"
+.Kilograms:
+	db "㎏@"
 
 POKeString: ; unreferenced
 	db "#@"

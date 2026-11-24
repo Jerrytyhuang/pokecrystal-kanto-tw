@@ -1,5 +1,5 @@
 	db "BALLOON@" ; species name
-	dw 100, 20 ; height, weight
+	dw 3, 10 ; height (dm), weight (hg)
 
 	db   "Instead of walking"
 	next "with its short"

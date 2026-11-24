@@ -1,5 +1,5 @@
 	db "EGG@" ; species name
-	dw 104, 60 ; height, weight
+	dw 4, 25 ; height (dm), weight (hg)
 
 	db   "If even one is"
 	next "separated from the"

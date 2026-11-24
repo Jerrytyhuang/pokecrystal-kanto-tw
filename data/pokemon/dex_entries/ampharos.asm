@@ -1,5 +1,5 @@
 	db "LIGHT@" ; species name
-	dw 407, 1360 ; height, weight
+	dw 14, 615 ; height (dm), weight (hg)
 
 	db   "When it gets dark,"
 	next "the light from its"

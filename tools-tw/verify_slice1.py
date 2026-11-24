@@ -9,9 +9,10 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ROM = ROOT / "pokecrystal.gbc"
-SYM = ROOT / "pokecrystal.sym"
-REVIEW = ROOT / "poc" / "review"
+import os
+ROM = Path(os.environ.get("KTW_ROM", ROOT / "pokecrystal.gbc"))
+SYM = ROM.with_suffix(".sym")
+REVIEW = Path(os.environ.get("KTW_SHOTS", ROOT / "poc" / "review"))
 DEBUG = REVIEW / "_debug"
 REVIEW.mkdir(parents=True, exist_ok=True)
 DEBUG.mkdir(parents=True, exist_ok=True)
@@ -61,6 +62,7 @@ MAPS = {
         "blk": "maps/Route1.blk",
         "bw": 10,
         "tileset": "kanto",
+        "block": [(5, 24), (15, 13), (15, 14), (15, 15)],
         "north": (GROUP_VIRIDIAN, MAP_VIRIDIAN_CITY),
         "south": (GROUP_PALLET, MAP_PALLET_TOWN),
     },
@@ -144,6 +146,8 @@ def map_grid(key: tuple[int, int]) -> list[list[str]]:
             g[by * 2][bx * 2 + 1] = tiles[1]
             g[by * 2 + 1][bx * 2] = tiles[2]
             g[by * 2 + 1][bx * 2 + 1] = tiles[3]
+    for bx, by in meta.get("block", []):
+        g[by][bx] = "WALL"
     GRID_CACHE[key] = g
     return g
 
@@ -317,16 +321,24 @@ def addr(name: str) -> int | None:
         return HARD.get(name)
 
 
+def rd(a: int) -> int:
+    # WRAMX vars live in bank 1; battle/menu code may switch rWBK, so read
+    # the bank explicitly instead of whatever bank is mapped right now.
+    if 0xD000 <= a < 0xE000:
+        return pb.memory[1, a]
+    return pb.memory[a]
+
+
 def mem(name: str, default=None):
     a = addr(name)
     if a is None:
         return default
-    return pb.memory[a]
+    return rd(a)
 
 
 def mem16(name: str) -> int:
     a = addr(name)
-    return pb.memory[a] | (pb.memory[a + 1] << 8)
+    return rd(a) | (rd(a + 1) << 8)
 
 
 def loc():
@@ -380,6 +392,7 @@ def tile_at(x, y):
 
 
 def shot(name: str):
+    pb.tick(1, True)  # make sure the captured frame is actually rendered
     img = pb.screen.image
     path = REVIEW / f"{name}.png"
     path4 = REVIEW / f"{name}_4x.png"
@@ -484,7 +497,7 @@ def decode_name(addr_name: str, nbytes=11) -> str:
     a = addr(addr_name)
     if a is None:
         return "?"
-    data = [pb.memory[a + i] for i in range(nbytes)]
+    data = [rd(a + i) for i in range(nbytes)]
     cmap = load_charmap()
     out = []
     i = 0

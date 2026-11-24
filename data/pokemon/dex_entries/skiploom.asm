@@ -1,5 +1,5 @@
 	db "COTTONWEED@" ; species name
-	dw 200, 20 ; height, weight
+	dw 6, 10 ; height (dm), weight (hg)
 
 	db   "As soon as it"
 	next "rains, it closes"

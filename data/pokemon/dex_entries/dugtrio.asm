@@ -1,5 +1,5 @@
 	db "MOLE@" ; species name
-	dw 204, 730 ; height, weight
+	dw 7, 333 ; height (dm), weight (hg)
 
 	db   "These DIGLETT"
 	next "triplets dig over"
