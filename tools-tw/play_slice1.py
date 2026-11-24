@@ -604,6 +604,7 @@ def menu_select(label, max_moves=10):
 
 def need(cond, msg):
     if not cond:
+        v.shot("fail_need")
         dump_screen(msg)
         v.fail(msg)
 

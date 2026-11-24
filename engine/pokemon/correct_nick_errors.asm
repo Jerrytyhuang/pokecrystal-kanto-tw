@@ -14,7 +14,9 @@ CorrectNickErrors::
 	cp '@' ; terminator
 	jr z, .end
 
-; check if this char is a text command
+; Kanto TW: names are 2-byte CJK codes ($01-$5F lead bytes), so the
+; text-command scrub would corrupt them; only enforce the terminator.
+	jr .done
 	ld hl, .textcommands
 	dec hl
 .loop

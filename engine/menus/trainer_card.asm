@@ -257,9 +257,9 @@ TrainerCard_PrintTopHalfOfCard:
 	ret
 
 .Name_Money:
-	db   "NAME/"
+	db   "名字/"
 	next ""
-	next "MONEY@"
+	next "金錢@"
 
 .ID_No:
 	db $27, $28, -1 ; ID NO
@@ -294,14 +294,14 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	ret
 
 .Dex_PlayTime:
-	db   "#DEX"
-	next "PLAY TIME@"
+	db   "圖鑑"
+	next "遊戲時間@"
 
 .Unused: ; unreferenced
 	db "@"
 
 .Badges:
-	db "  BADGES▶@"
+	db "  徽章▶@"
 
 .StatusTilemap:
 	db $29, $2a, $2b, $2c, $2d, -1

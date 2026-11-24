@@ -93,6 +93,8 @@ PlacePartyNicknames:
 	ld hl, wPartyMonNicknames
 	ld a, b
 	call GetNickname
+	ld a, '@'
+	ld [wStringBuffer1 + 8], a ; Kanto TW: 4 glyphs fit before the level
 	pop hl
 	call PlaceString
 	pop hl
@@ -111,7 +113,7 @@ PlacePartyNicknames:
 	ret
 
 .CancelString:
-	db "CANCEL@"
+	db "取消@"
 
 PlacePartyHPBar:
 	xor a
@@ -121,7 +123,7 @@ PlacePartyHPBar:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 11, 2
+	hlcoord 12, 2 ; Kanto TW: level goes over the "HP:" label at 11-13
 .loop
 	push bc
 	push hl
@@ -130,9 +132,21 @@ PlacePartyHPBar:
 	push hl
 	call PlacePartymonHPBar
 	pop hl
-	ld d, $6
+	push de
+	; 4-tile bar: scale the 48-pixel value to 32 pixels (e * 2 / 3)
+	ld a, e
+	add a
+	ld e, 0
+.div3
+	sub 3
+	jr c, .div3_done
+	inc e
+	jr .div3
+.div3_done
+	ld d, 4
 	ld b, $0
 	call DrawBattleHPBar
+	pop de
 	ld hl, wHPPals
 	ld a, [wSGBPals]
 	ld c, a
@@ -145,6 +159,9 @@ PlacePartyHPBar:
 	ld hl, wSGBPals
 	inc [hl]
 	pop hl
+	ld a, ' ' ; Kanto TW: drop the "HP:" label, the level sits there
+	ld [hli], a
+	ld [hld], a
 	ld de, 2 * SCREEN_WIDTH
 	add hl, de
 	pop bc
@@ -228,7 +245,7 @@ PlacePartyMonLevel:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 8, 2
+	hlcoord 11, 2
 .loop
 	push bc
 	push hl
@@ -342,10 +359,10 @@ PlacePartyMonTMHMCompatibility:
 	ret
 
 .string_able
-	db "ABLE@"
+	db "可以@"
 
 .string_not_able
-	db "NOT ABLE@"
+	db "不行@"
 
 PlacePartyMonEvoStoneCompatibility:
 	ld a, [wPartyCount]
@@ -424,9 +441,9 @@ PlacePartyMonEvoStoneCompatibility:
 	ret
 
 .string_able
-	db "ABLE@"
+	db "可以@"
 .string_not_able
-	db "NOT ABLE@"
+	db "不行@"
 
 PlacePartyMonGender:
 	ld a, [wPartyCount]
@@ -468,13 +485,13 @@ PlacePartyMonGender:
 	ret
 
 .male
-	db "♂…MALE@"
+	db "♂…公@"
 
 .female
-	db "♀…FEMALE@"
+	db "♀…母@"
 
 .unknown
-	db "…UNKNOWN@"
+	db "…不明@"
 
 PlacePartyMonMobileBattleSelection:
 	ld a, [wPartyCount]
@@ -763,10 +780,10 @@ MoveToWhereString:
 	db "要移到哪裡？@"
 
 ChooseAFemalePKMNString: ; unreferenced
-	db "Choose a ♀<PK><MN>.@"
+	db "選擇♀寶可夢。@"
 
 ChooseAMalePKMNString: ; unreferenced
-	db "Choose a ♂<PK><MN>.@"
+	db "選擇♂寶可夢。@"
 
 ToWhichPKMNString:
 	db "給哪一隻呢？@"

@@ -12,13 +12,13 @@ DEF NUM_MONMENUVALUES EQU const_value - 1
 MonMenuOptionStrings:
 ; entries correspond to MONMENUVALUE_* constants
 	list_start MOVE_NAME_LENGTH - 2
-	li "STATS"
-	li "SWITCH"
-	li "ITEM"
-	li "CANCEL"
-	li "MOVE"
-	li "MAIL"
-	li "ERROR!"
+	li "能力"
+	li "交換"
+	li "道具"
+	li "取消"
+	li "招式"
+	li "郵件"
+	li "錯誤！"
 	assert_list_length NUM_MONMENUVALUES
 
 MonMenuOptions:

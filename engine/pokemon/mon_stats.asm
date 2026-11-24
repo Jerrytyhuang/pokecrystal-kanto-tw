@@ -114,11 +114,11 @@ PrintTempMonStats:
 	ret
 
 .StatNames:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPCL.ATK"
-	next "SPCL.DEF"
-	next "SPEED"
+	db   "攻擊"
+	next "防禦"
+	next "特攻"
+	next "特防"
+	next "速度"
 	next "@"
 
 GetGender:
@@ -384,7 +384,7 @@ PlaceStatusString:
 	ret
 
 FntString:
-	db "FNT@"
+	db "瀕死@"
 
 CopyStatusString:
 	ld a, [de]

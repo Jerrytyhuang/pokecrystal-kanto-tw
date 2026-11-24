@@ -317,7 +317,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .minString: ; unreferenced
-	db "min.@"
+	db "分@"
 
 .PrintTimeNotSet:
 	hlcoord 1, 14

@@ -104,9 +104,9 @@ DisplayMoneyAndCoinBalance:
 	ret
 
 MoneyString:
-	db "MONEY@"
+	db "金錢@"
 CoinString:
-	db "COIN@"
+	db "代幣@"
 ShowMoney_TerminatorString:
 	db "@"
 
@@ -196,13 +196,13 @@ StartMenu_PrintBugContestStatus:
 .BallsJPString: ; unreferenced
 	db "ボール　　　こ@"
 .CaughtString:
-	db "CAUGHT@"
+	db "捕獲@"
 .BallsString:
-	db "BALLS:@"
+	db "球數：@"
 .NoneString:
-	db "None@"
+	db "無@"
 .LevelString:
-	db "LEVEL@"
+	db "等級@"
 
 FindApricornsInBag:
 ; Checks the bag for Apricorns.

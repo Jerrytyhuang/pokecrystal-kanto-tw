@@ -451,7 +451,7 @@ PlaceMoveNameAfterTMHMName: ; unreferenced
 	ret
 
 TMHM_CancelString:
-	db "CANCEL@"
+	db "取消@"
 
 TMHM_GetCurrentPocketPosition:
 	ld hl, wTMsHMs

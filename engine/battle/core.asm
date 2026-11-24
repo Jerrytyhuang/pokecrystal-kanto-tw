@@ -1654,9 +1654,9 @@ HandleScreens:
 	jp CopyName2
 
 .Your:
-	db "Your@"
+	db "我方@"
 .Enemy:
-	db "Enemy@"
+	db "對手@"
 
 .LightScreenTick:
 	ld a, [de]
@@ -5712,9 +5712,9 @@ MoveInfoBox:
 	ret
 
 .Disabled:
-	db "Disabled!@"
+	db "被封住了！@"
 .Type:
-	db "TYPE/@"
+	db "屬性/@"
 
 .PrintPP:
 	hlcoord 5, 11
@@ -8432,11 +8432,11 @@ DisplayLinkBattleResult:
 	ret
 
 .YouWin:
-	db "YOU WIN@"
+	db "勝利@"
 .YouLose:
-	db "YOU LOSE@"
+	db "失敗@"
 .Draw:
-	db "  DRAW@"
+	db "  平手@"
 
 .Mobile_InvalidBattle:
 	hlcoord 6, 8

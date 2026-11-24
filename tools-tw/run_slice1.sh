@@ -3,6 +3,7 @@
 # KTW_ROM selects the ROM (default: release build in repo root).
 set -o pipefail
 cd "$(dirname "$0")"
+export KTW_SHOTS=${KTW_SHOTS:-/workspace/ktw-shots}
 PY=${PY:-/tmp/pyboy-venv/bin/python}
 for seg in "$@"; do
   echo "=== $seg"

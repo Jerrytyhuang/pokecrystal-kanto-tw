@@ -260,99 +260,99 @@ ItemDescriptions:
 	assert_table_length $ff
 
 MasterBallDesc:
-	db   "The best BALL. It"
-	next "never misses.@"
+	db   "最好的精靈球。"
+	next "一定能捕捉成功。@"
 
 UltraBallDesc:
-	db   "A BALL with a high"
-	next "rate of success.@"
+	db   "捕捉成功率"
+	next "很高的精靈球。@"
 
 BrightpowderDesc:
-	db   "Lowers the foe's"
-	next "accuracy. (HOLD)@"
+	db   "降低對手命中率。"
+	next "（攜帶）@"
 
 GreatBallDesc:
-	db   "A BALL with a de-"
-	next "cent success rate.@"
+	db   "捕捉成功率"
+	next "不錯的精靈球。@"
 
 PokeBallDesc:
-	db   "An item for catch-"
-	next "ing #MON.@"
+	db   "用來捕捉"
+	next "寶可夢的球。@"
 
 TeruSama1Desc:
 	db   "?@"
 
 BicycleDesc:
-	db   "A collapsible bike"
-	next "for fast movement.@"
+	db   "可折疊的自行車，"
+	next "移動很快速。@"
 
 MoonStoneDesc:
-	db   "Evolves certain"
-	next "kinds of #MON.@"
+	db   "讓特定的寶可夢"
+	next "進化。@"
 
 AntidoteDesc:
-	db   "Cures poisoned"
-	next "#MON.@"
+	db   "治療中毒的"
+	next "寶可夢。@"
 
 BurnHealDesc:
-	db   "Heals burned"
-	next "#MON.@"
+	db   "治療灼傷的"
+	next "寶可夢。@"
 
 IceHealDesc:
-	db   "Defrosts frozen"
-	next "#MON.@"
+	db   "治療冰凍的"
+	next "寶可夢。@"
 
 AwakeningDesc:
-	db   "Awakens sleeping"
-	next "#MON.@"
+	db   "叫醒睡著的"
+	next "寶可夢。@"
 
 ParlyzHealDesc:
-	db   "Heals paralyzed"
-	next "#MON.@"
+	db   "治療麻痺的"
+	next "寶可夢。@"
 
 FullRestoreDesc:
-	db   "Fully restores HP"
-	next "& status.@"
+	db   "完全回復ＨＰ"
+	next "與異常狀態。@"
 
 MaxPotionDesc:
-	db   "Fully restores"
-	next "#MON HP.@"
+	db   "完全回復"
+	next "寶可夢的ＨＰ。@"
 
 HyperPotionDesc:
-	db   "Restores #MON"
-	next "HP by 200.@"
+	db   "回復寶可夢"
+	next "ＨＰ200。@"
 
 SuperPotionDesc:
-	db   "Restores #MON"
-	next "HP by 50.@"
+	db   "回復寶可夢"
+	next "ＨＰ50。@"
 
 PotionDesc:
-	db   "Restores #MON"
-	next "HP by 20.@"
+	db   "回復寶可夢"
+	next "ＨＰ20。@"
 
 EscapeRopeDesc:
-	db   "Use for escaping"
-	next "from caves, etc.@"
+	db   "用來逃出"
+	next "洞窟等地方。@"
 
 RepelDesc:
-	db   "Repels weak #-"
-	next "MON for 100 steps.@"
+	db   "100步內不會"
+	next "遇到弱小寶可夢。@"
 
 MaxElixerDesc:
-	db   "Fully restores the"
-	next "PP of one #MON.@"
+	db   "完全回復一隻"
+	next "寶可夢所有ＰＰ。@"
 
 FireStoneDesc:
-	db   "Evolves certain"
-	next "kinds of #MON.@"
+	db   "讓特定的寶可夢"
+	next "進化。@"
 
 ThunderStoneDesc:
-	db   "Evolves certain"
-	next "kinds of #MON.@"
+	db   "讓特定的寶可夢"
+	next "進化。@"
 
 WaterStoneDesc:
-	db   "Evolves certain"
-	next "kinds of #MON.@"
+	db   "讓特定的寶可夢"
+	next "進化。@"
 
 OaksParcelDesc:
 	db   "大木博士訂的包裹。"
@@ -363,428 +363,434 @@ TeruSama2Desc:
 	db   "?@"
 
 HPUpDesc:
-	db   "Raises the HP of"
-	next "one #MON.@"
+	db   "提高一隻寶可夢"
+	next "的ＨＰ。@"
 
 ProteinDesc:
-	db   "Raises ATTACK of"
-	next "one #MON.@"
+	db   "提高一隻寶可夢"
+	next "的攻擊。@"
 
 IronDesc:
-	db   "Raises DEFENSE of"
-	next "one #MON.@"
+	db   "提高一隻寶可夢"
+	next "的防禦。@"
 
 CarbosDesc:
-	db   "Raises SPEED of"
-	next "one #MON.@"
+	db   "提高一隻寶可夢"
+	next "的速度。@"
 
 LuckyPunchDesc:
-	db   "Ups critical hit"
-	next "ratio of CHANSEY.@"
+	db   "提高吉利蛋的"
+	next "擊中要害率。@"
 
 CalciumDesc:
-	db   "Ups SPECIAL stats"
-	next "of one #MON.@"
+	db   "提高一隻寶可夢"
+	next "的特殊能力。@"
 
 RareCandyDesc:
-	db   "Raises level of a"
-	next "#MON by one.@"
+	db   "讓一隻寶可夢"
+	next "升1級。@"
 
 XAccuracyDesc:
-	db   "Raises accuracy."
-	next "(1 BTL)@"
+	db   "提高命中率。"
+	next "（1場戰鬥）@"
 
 LeafStoneDesc:
-	db   "Evolves certain"
-	next "kinds of #MON.@"
+	db   "讓特定的寶可夢"
+	next "進化。@"
 
 MetalPowderDesc:
-	db   "Raises DEFENSE of"
-	next "DITTO. (HOLD)@"
+	db   "提高百變怪的"
+	next "防禦。（攜帶）@"
 
 NuggetDesc:
-	db   "Made of pure gold."
-	next "Sell high.@"
+	db   "純金打造。"
+	next "可以高價賣出。@"
 
 PokeDollDesc:
-	db   "Use to escape from"
-	next "a wild #MON.@"
+	db   "用來逃離"
+	next "野生寶可夢。@"
 
 FullHealDesc:
-	db   "Eliminates all"
-	next "status problems.@"
+	db   "治療所有的"
+	next "異常狀態。@"
 
 ReviveDesc:
-	db   "Restores a fainted"
-	next "#MON to 1/2 HP.@"
+	db   "讓瀕死的寶可夢"
+	next "回復一半ＨＰ。@"
 
 MaxReviveDesc:
-	db   "Fully restores a"
-	next "fainted #MON.@"
+	db   "讓瀕死的寶可夢"
+	next "完全回復。@"
 
 GuardSpecDesc:
-	db   "Prevents stats"
-	next "reduction. (1 BTL)@"
+	db   "防止能力下降。"
+	next "（1場戰鬥）@"
 
 SuperRepelDesc:
-	db   "Repels weak #-"
-	next "MON for 200 steps.@"
+	db   "200步內不會"
+	next "遇到弱小寶可夢。@"
 
 MaxRepelDesc:
-	db   "Repels weak #-"
-	next "MON for 250 steps.@"
+	db   "250步內不會"
+	next "遇到弱小寶可夢。@"
 
 DireHitDesc:
-	db   "Ups critical hit"
-	next "ratio. (1 BTL)@"
+	db   "提高擊中要害率。"
+	next "（1場戰鬥）@"
 
 TeruSama3Desc:
 	db   "?@"
 
 FreshWaterDesc:
-	db   "Restores #MON"
-	next "HP by 50.@"
+	db   "回復寶可夢"
+	next "ＨＰ50。@"
 
 SodaPopDesc:
-	db   "Restores #MON"
-	next "HP by 60.@"
+	db   "回復寶可夢"
+	next "ＨＰ60。@"
 
 LemonadeDesc:
-	db   "Restores #MON"
-	next "HP by 80.@"
+	db   "回復寶可夢"
+	next "ＨＰ80。@"
 
 XAttackDesc:
-	db   "Raises ATTACK."
-	next "(1 BTL)@"
+	db   "提高攻擊。"
+	next "（1場戰鬥）@"
 
 TeruSama4Desc:
 	db   "?@"
 
 XDefendDesc:
-	db   "Raises DEFENSE."
-	next "(1 BTL)@"
+	db   "提高防禦。"
+	next "（1場戰鬥）@"
 
 XSpeedDesc:
-	db   "Raises SPEED."
-	next "(1 BTL)@"
+	db   "提高速度。"
+	next "（1場戰鬥）@"
 
 XSpecialDesc:
-	db   "Raises SPECIAL"
-	next "ATTACK. (1 BTL)@"
+	db   "提高特攻。"
+	next "（1場戰鬥）@"
 
 CoinCaseDesc:
-	db   "Holds up to 9,999"
-	next "game coins.@"
+	db   "最多可裝"
+	next "9999枚代幣。@"
 
 ItemfinderDesc:
-	db   "Checks for unseen"
-	next "items in the area.@"
+	db   "尋找附近"
+	next "看不見的道具。@"
 
 TeruSama5Desc:
 	db   "?@"
 
 ExpShareDesc:
-	db   "Shares battle EXP."
-	next "Points. (HOLD)@"
+	db   "分享戰鬥的"
+	next "經驗值。（攜帶）@"
 
 OldRodDesc:
-	db   "Use by water to"
-	next "fish for #MON.@"
+	db   "在水邊用來"
+	next "釣寶可夢。@"
 
 GoodRodDesc:
-	db   "A good ROD for"
-	next "catching #MON.@"
+	db   "釣寶可夢用的"
+	next "好釣竿。@"
 
 SilverLeafDesc:
-	db   "A strange, silver-"
-	next "colored leaf.@"
+	db   "不可思議的"
+	next "銀色葉子。@"
 
 SuperRodDesc:
-	db   "The best ROD for"
-	next "catching #MON.@"
+	db   "釣寶可夢用的"
+	next "最好的釣竿。@"
 
 PPUpDesc:
-	db   "Raises max PP of"
-	next "a selected move.@"
+	db   "提高一個招式的"
+	next "ＰＰ上限。@"
 
 EtherDesc:
-	db   "Restores PP of one"
-	next "move by 10.@"
+	db   "回復一個招式"
+	next "ＰＰ10。@"
 
 MaxEtherDesc:
-	db   "Fully restores PP"
-	next "of one move.@"
+	db   "完全回復一個"
+	next "招式的ＰＰ。@"
 
 ElixerDesc:
-	db   "Restores PP of all"
-	next "moves by 10.@"
+	db   "回復所有招式"
+	next "ＰＰ10。@"
 
 RedScaleDesc:
-	db   "A scale from the"
-	next "red GYARADOS.@"
+	db   "紅色暴鯉龍的"
+	next "鱗片。@"
 
 SecretPotionDesc:
-	db   "Fully heals any"
-	next "#MON.@"
+	db   "完全治癒"
+	next "任何寶可夢。@"
 
 SSTicketDesc:
-	db   "A ticket for the"
-	next "S.S.AQUA.@"
+	db   "聖特安努號的"
+	next "船票。@"
 
 MysteryEggDesc:
-	db   "An EGG obtained"
-	next "from MR.#MON.@"
+	db   "從寶可夢爺爺"
+	next "那裡拿到的蛋。@"
 
 ClearBellDesc:
-	db   "Makes a gentle"
-	next "ringing.@"
+	db   "發出輕柔的"
+	next "鈴聲。@"
 
 SilverWingDesc:
-	db   "A strange, silver-"
-	next "colored feather.@"
+	db   "不可思議的"
+	next "銀色羽毛。@"
 
 MoomooMilkDesc:
-	db   "Restores #MON"
-	next "HP by 100.@"
+	db   "回復寶可夢"
+	next "ＨＰ100。@"
 
 QuickClawDesc:
-	db   "Raises 1st strike"
-	next "ratio. (HOLD)@"
+	db   "有時能先出手。"
+	next "（攜帶）@"
 
 PsnCureBerryDesc:
-	db   "A self-cure for"
-	next "poison. (HOLD)@"
+	db   "自己治療中毒。"
+	next "（攜帶）@"
 
 GoldLeafDesc:
-	db   "A strange, gold-"
-	next "colored leaf.@"
+	db   "不可思議的"
+	next "金色葉子。@"
 
 SoftSandDesc:
-	db   "Powers up ground-"
-	next "type moves. (HOLD)@"
+	db   "提高地面屬性"
+	next "招式。（攜帶）@"
 
 SharpBeakDesc:
-	db   "Powers up flying-"
-	next "type moves. (HOLD)@"
+	db   "提高飛行屬性"
+	next "招式。（攜帶）@"
 
 PrzCureBerryDesc:
-	db   "A self-cure for"
-	next "paralysis. (HOLD)@"
+	db   "自己治療麻痺。"
+	next "（攜帶）@"
 
 BurntBerryDesc:
-	db   "A self-cure for"
-	next "freezing. (HOLD)@"
+	db   "自己治療冰凍。"
+	next "（攜帶）@"
 
 IceBerryDesc:
-	db   "A self-heal for a"
-	next "burn. (HOLD)@"
+	db   "自己治療灼傷。"
+	next "（攜帶）@"
 
 PoisonBarbDesc:
-	db   "Powers up poison-"
-	next "type moves. (HOLD)@"
+	db   "提高毒屬性"
+	next "招式。（攜帶）@"
 
 KingsRockDesc:
-	db   "May make the foe"
-	next "flinch. (HOLD)@"
+	db   "有時讓對手畏縮。"
+	next "（攜帶）@"
 
 BitterBerryDesc:
-	db   "A self-cure for"
-	next "confusion. (HOLD)@"
+	db   "自己治療混亂。"
+	next "（攜帶）@"
 
 MintBerryDesc:
-	db   "A self-awakening"
-	next "for sleep. (HOLD)@"
+	db   "自己從睡眠醒來。"
+	next "（攜帶）@"
 
 RedApricornDesc:
-	db   "A red APRICORN.@"
+	db   "紅色的"
+	next "球果。@"
 
 TinyMushroomDesc:
-	db   "An ordinary mush-"
-	next "room. Sell low.@"
+	db   "普通的蘑菇。"
+	next "只能低價賣出。@"
 
 BigMushroomDesc:
-	db   "A rare mushroom."
-	next "Sell high.@"
+	db   "稀有的蘑菇。"
+	next "可以高價賣出。@"
 
 SilverPowderDesc:
-	db   "Powers up bug-type"
-	next "moves. (HOLD)@"
+	db   "提高蟲屬性"
+	next "招式。（攜帶）@"
 
 BluApricornDesc:
-	db   "A blue APRICORN.@"
+	db   "藍色的"
+	next "球果。@"
 
 TeruSama6Desc:
 	db   "?@"
 
 AmuletCoinDesc:
-	db   "Doubles monetary"
-	next "earnings. (HOLD)@"
+	db   "獲得的獎金"
+	next "加倍。（攜帶）@"
 
 YlwApricornDesc:
-	db   "A yellow APRICORN.@"
+	db   "黃色的"
+	next "球果。@"
 
 GrnApricornDesc:
-	db   "A green APRICORN.@"
+	db   "綠色的"
+	next "球果。@"
 
 CleanseTagDesc:
-	db   "Helps repel wild"
-	next "#MON. (HOLD)@"
+	db   "不容易遇到"
+	next "野生寶可夢。@"
 
 MysticWaterDesc:
-	db   "Powers up water-"
-	next "type moves. (HOLD)@"
+	db   "提高水屬性"
+	next "招式。（攜帶）@"
 
 TwistedSpoonDesc:
-	db   "Powers up psychic-"
-	next "type moves. (HOLD)@"
+	db   "提高超能力屬性"
+	next "招式。（攜帶）@"
 
 WhtApricornDesc:
-	db   "A white APRICORN.@"
+	db   "白色的"
+	next "球果。@"
 
 BlackbeltDesc:
-	db   "Boosts fighting-"
-	next "type moves. (HOLD)@"
+	db   "提高格鬥屬性"
+	next "招式。（攜帶）@"
 
 BlkApricornDesc:
-	db   "A black APRICORN."
-	next "@"
+	db   "黑色的"
+	next "球果。@"
 
 TeruSama7Desc:
 	db   "?@"
 
 PnkApricornDesc:
-	db   "A pink APRICORN."
-	next "@"
+	db   "粉紅色的"
+	next "球果。@"
 
 BlackGlassesDesc:
-	db   "Powers up dark-"
-	next "type moves. (HOLD)@"
+	db   "提高惡屬性"
+	next "招式。（攜帶）@"
 
 SlowpokeTailDesc:
-	db   "Very tasty. Sell"
-	next "high.@"
+	db   "非常美味。"
+	next "可以高價賣出。@"
 
 PinkBowDesc:
-	db   "Powers up normal-"
-	next "type moves. (HOLD)@"
+	db   "提高一般屬性"
+	next "招式。（攜帶）@"
 
 StickDesc:
-	db   "An ordinary stick."
-	next "Sell low.@"
+	db   "普通的樹枝。"
+	next "只能低價賣出。@"
 
 SmokeBallDesc:
-	db   "Escape from wild"
-	next "#MON. (HOLD)@"
+	db   "能逃離野生"
+	next "寶可夢。（攜帶）@"
 
 NeverMeltIceDesc:
-	db   "Powers up ice-type"
-	next "moves. (HOLD)@"
+	db   "提高冰屬性"
+	next "招式。（攜帶）@"
 
 MagnetDesc:
-	db   "Boosts electric-"
-	next "type moves. (HOLD)@"
+	db   "提高電屬性"
+	next "招式。（攜帶）@"
 
 MiracleBerryDesc:
-	db   "Cures all status"
-	next "problems. (HOLD)@"
+	db   "治療所有異常"
+	next "狀態。（攜帶）@"
 
 PearlDesc:
-	db   "A beautiful pearl."
-	next "Sell low.@"
+	db   "美麗的珍珠。"
+	next "只能低價賣出。@"
 
 BigPearlDesc:
-	db   "A big, beautiful"
-	next "pearl. Sell high.@"
+	db   "又大又美的珍珠。"
+	next "可以高價賣出。@"
 
 EverStoneDesc:
-	db   "Stops evolution."
-	next "(HOLD)@"
+	db   "停止進化。"
+	next "（攜帶）@"
 
 SpellTagDesc:
-	db   "Powers up ghost-"
-	next "type moves. (HOLD)@"
+	db   "提高幽靈屬性"
+	next "招式。（攜帶）@"
 
 RageCandyBarDesc:
-	db   "Restores #MON"
-	next "HP by 20.@"
+	db   "回復寶可夢"
+	next "ＨＰ20。@"
 
 GSBallDesc:
-	db   "The mysterious"
-	next "BALL.@"
+	db   "神秘的"
+	next "精靈球。@"
 
 BlueCardDesc:
-	db   "Card to save"
-	next "points.@"
+	db   "用來累積點數的"
+	next "卡片。@"
 
 MiracleSeedDesc:
-	db   "Powers up grass-"
-	next "type moves. (HOLD)@"
+	db   "提高草屬性"
+	next "招式。（攜帶）@"
 
 ThickClubDesc:
-	db   "A bone of some"
-	next "sort. Sell low.@"
+	db   "某種骨頭。"
+	next "只能低價賣出。@"
 
 FocusBandDesc:
-	db   "May prevent faint-"
-	next "ing. (HOLD)@"
+	db   "有時能撐住"
+	next "不瀕死。（攜帶）@"
 
 TeruSama8Desc:
 	db   "?@"
 
 EnergyPowderDesc:
-	db   "Restores #MON"
-	next "HP by 50. Bitter.@"
+	db   "回復ＨＰ50。"
+	next "很苦。@"
 
 EnergyRootDesc:
-	db   "Restores #MON"
-	next "HP by 200. Bitter.@"
+	db   "回復ＨＰ200。"
+	next "很苦。@"
 
 HealPowderDesc:
-	db   "Cures all status"
-	next "problems. Bitter.@"
+	db   "治療所有異常"
+	next "狀態。很苦。@"
 
 RevivalHerbDesc:
-	db   "Revives fainted"
-	next "#MON. Bitter.@"
+	db   "讓瀕死的寶可夢"
+	next "復活。很苦。@"
 
 HardStoneDesc:
-	db   "Powers up rock-"
-	next "type moves. (HOLD)@"
+	db   "提高岩石屬性"
+	next "招式。（攜帶）@"
 
 LuckyEggDesc:
-	db   "Earns extra EXP."
-	next "points. (HOLD)@"
+	db   "獲得更多"
+	next "經驗值。（攜帶）@"
 
 CardKeyDesc:
-	db   "Opens shutters in"
-	next "the RADIO TOWER.@"
+	db   "打開廣播塔的"
+	next "鐵門。@"
 
 MachinePartDesc:
-	db   "A machine part for"
-	next "the POWER PLANT.@"
+	db   "發電廠的"
+	next "機器零件。@"
 
 EggTicketDesc:
-	db   "May use at Golden-"
-	next "rod trade corner.@"
+	db   "可在滿金市的"
+	next "交換處使用。@"
 
 LostItemDesc:
-	db   "The # DOLL lost"
-	next "by the COPYCAT.@"
+	db   "模仿少女弄丟的"
+	next "皮皮玩偶。@"
 
 StardustDesc:
-	db   "Pretty, red sand."
-	next "Sell high.@"
+	db   "美麗的紅沙。"
+	next "可以高價賣出。@"
 
 StarPieceDesc:
-	db   "A hunk of red gem."
-	next "Sell very high.@"
+	db   "紅色寶石碎片。"
+	next "能賣很高的價錢。@"
 
 BasementKeyDesc:
-	db   "Opens doors.@"
+	db   "打開門的"
+	next "鑰匙。@"
 
 PassDesc:
-	db   "A ticket for the"
-	next "MAGNET TRAIN.@"
+	db   "磁浮列車的"
+	next "車票。@"
 
 TeruSama9Desc:
 	db   "?@"
@@ -796,16 +802,16 @@ TeruSama11Desc:
 	db   "?@"
 
 CharcoalDesc:
-	db   "Powers up fire-"
-	next "type moves. (HOLD)@"
+	db   "提高火屬性"
+	next "招式。（攜帶）@"
 
 BerryJuiceDesc:
-	db   "Restores #MON"
-	next "HP by 20.@"
+	db   "回復寶可夢"
+	next "ＨＰ20。@"
 
 ScopeLensDesc:
-	db   "Raises critical"
-	next "hit ratio. (HOLD)@"
+	db   "提高擊中要害率。"
+	next "（攜帶）@"
 
 TeruSama12Desc:
 	db   "?@"
@@ -814,19 +820,19 @@ TeruSama13Desc:
 	db   "?@"
 
 MetalCoatDesc:
-	db   "Powers up steel-"
-	next "type moves. (HOLD)@"
+	db   "提高鋼屬性"
+	next "招式。（攜帶）@"
 
 DragonFangDesc:
-	db   "Powers up dragon-"
-	next "type moves. (HOLD)@"
+	db   "提高龍屬性"
+	next "招式。（攜帶）@"
 
 TeruSama14Desc:
 	db   "?@"
 
 LeftoversDesc:
-	db   "Restores HP during"
-	next "battle. (HOLD)@"
+	db   "戰鬥中回復ＨＰ。"
+	next "（攜帶）@"
 
 TeruSama15Desc:
 	db   "?@"
@@ -838,16 +844,16 @@ TeruSama17Desc:
 	db   "?@"
 
 MysteryBerryDesc:
-	db   "A self-restore"
-	next "for PP. (HOLD)@"
+	db   "自己回復ＰＰ。"
+	next "（攜帶）@"
 
 DragonScaleDesc:
-	db   "A rare dragon-type"
-	next "item.@"
+	db   "稀有的"
+	next "龍屬性道具。@"
 
 BerserkGeneDesc:
-	db   "Boosts ATTACK but"
-	next "causes confusion.@"
+	db   "提高攻擊"
+	next "但會混亂。@"
 
 TeruSama18Desc:
 	db   "?@"
@@ -859,136 +865,136 @@ TeruSama20Desc:
 	db   "?@"
 
 SacredAshDesc:
-	db   "Fully revives all"
-	next "fainted #MON.@"
+	db   "讓所有瀕死的"
+	next "寶可夢復活。@"
 
 HeavyBallDesc:
-	db   "A BALL for catch-"
-	next "ing heavy #MON.@"
+	db   "用來捕捉很重的"
+	next "寶可夢。@"
 
 FlowerMailDesc:
-	db   "Flower-print MAIL."
-	next "(HOLD)@"
+	db   "花朵圖案的"
+	next "郵件。（攜帶）@"
 
 LevelBallDesc:
-	db   "A BALL for lower-"
-	next "level #MON.@"
+	db   "用來捕捉等級"
+	next "較低的寶可夢。@"
 
 LureBallDesc:
-	db   "A BALL for #MON"
-	next "hooked by a ROD.@"
+	db   "用來捕捉"
+	next "釣到的寶可夢。@"
 
 FastBallDesc:
-	db   "A BALL for catch-"
-	next "ing fast #MON.@"
+	db   "用來捕捉很快的"
+	next "寶可夢。@"
 
 TeruSama21Desc:
 	db   "?@"
 
 LightBallDesc:
-	db   "An odd, electrical"
-	next "orb. (HOLD)@"
+	db   "奇妙的電氣球。"
+	next "（攜帶）@"
 
 FriendBallDesc:
-	db   "A BALL that makes"
-	next "#MON friendly.@"
+	db   "讓寶可夢變得"
+	next "友好的球。@"
 
 MoonBallDesc:
-	db   "A BALL for MOON"
-	next "STONE evolvers.@"
+	db   "用來捕捉月之石"
+	next "進化的寶可夢。@"
 
 LoveBallDesc:
-	db   "For catching the"
-	next "opposite gender.@"
+	db   "用來捕捉"
+	next "異性的寶可夢。@"
 
 NormalBoxDesc:
-	db   "Open it and see"
-	next "what's inside.@"
+	db   "打開看看"
+	next "裡面有什麼。@"
 
 GorgeousBoxDesc:
-	db   "Open it and see"
-	next "what's inside.@"
+	db   "打開看看"
+	next "裡面有什麼。@"
 
 SunStoneDesc:
-	db   "Evolves certain"
-	next "kinds of #MON.@"
+	db   "讓特定的寶可夢"
+	next "進化。@"
 
 PolkadotBowDesc:
-	db   "Powers up normal-"
-	next "type moves. (HOLD)@"
+	db   "提高一般屬性"
+	next "招式。（攜帶）@"
 
 TeruSama22Desc:
 	db   "?@"
 
 UpGradeDesc:
-	db   "A mysterious box"
-	next "made by SILPH CO.@"
+	db   "西爾佛公司製造"
+	next "的神秘盒子。@"
 
 BerryDesc:
-	db   "A self-restore"
-	next "item. (10HP, HOLD)@"
+	db   "自己回復ＨＰ10。"
+	next "（攜帶）@"
 
 GoldBerryDesc:
-	db   "A self-restore"
-	next "item. (30HP, HOLD)@"
+	db   "自己回復ＨＰ30。"
+	next "（攜帶）@"
 
 SquirtBottleDesc:
-	db   "A bottle used for"
-	next "watering plants.@"
+	db   "用來澆水的"
+	next "水瓶。@"
 
 TeruSama23Desc:
 	db   "?@"
 
 ParkBallDesc:
-	db   "The Bug-Catching"
-	next "Contest BALL.@"
+	db   "捕蟲大會用的"
+	next "精靈球。@"
 
 RainbowWingDesc:
-	db   "A mystical feather"
-	next "of rainbow colors.@"
+	db   "彩虹色的"
+	next "神秘羽毛。@"
 
 TeruSama24Desc:
 	db   "?@"
 
 BrickPieceDesc:
-	db   "A rare chunk of"
-	next "tile.@"
+	db   "稀有的"
+	next "瓦片碎片。@"
 
 SurfMailDesc:
-	db   "LAPRAS-print MAIL."
-	next "(HOLD)@"
+	db   "乘龍圖案的"
+	next "郵件。（攜帶）@"
 
 LiteBlueMailDesc:
-	db   "DRATINI-print"
-	next "MAIL. (HOLD)@"
+	db   "迷你龍圖案的"
+	next "郵件。（攜帶）@"
 
 PortraitMailDesc:
-	db   "MAIL featuring the"
-	next "holder's likeness.@"
+	db   "印著主人樣子"
+	next "的郵件。@"
 
 LovelyMailDesc:
-	db   "Heart-print MAIL."
-	next "(HOLD)@"
+	db   "愛心圖案的"
+	next "郵件。（攜帶）@"
 
 EonMailDesc:
-	db   "EEVEE-print MAIL."
-	next "(HOLD)@"
+	db   "伊布圖案的"
+	next "郵件。（攜帶）@"
 
 MorphMailDesc:
-	db   "DITTO-print MAIL."
-	next "(HOLD)@"
+	db   "百變怪圖案的"
+	next "郵件。（攜帶）@"
 
 BlueSkyMailDesc:
-	db   "Sky-print MAIL."
-	next "(HOLD)@"
+	db   "天空圖案的"
+	next "郵件。（攜帶）@"
 
 MusicMailDesc:
-	db   "NATU-print MAIL."
-	next "(HOLD)@"
+	db   "天然雀圖案的"
+	next "郵件。（攜帶）@"
 
 MirageMailDesc:
-	db   "MEW-print MAIL."
-	next "(HOLD)@"
+	db   "夢幻圖案的"
+	next "郵件。（攜帶）@"
 
 TeruSama25Desc:
 	db   "?@"
