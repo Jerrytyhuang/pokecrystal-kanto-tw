@@ -93,7 +93,8 @@ PalletTownOakWalksToPlayerMovement:
 	step_end
 
 PalletTownOakWaitText:
-	text "大木：等等！別出去！"
+	text "大木：等等！"
+	line "別出去！"
 	done
 
 PalletTownOakCloseText:
@@ -133,7 +134,7 @@ PalletTownFisherText:
 
 	para "現在可以把道具和"
 	line "寶可夢當成資料，"
-	cont "用電腦來存放呢。"
+	para "用電腦來存放呢。"
 	done
 
 PalletTownSignText:
@@ -163,10 +164,6 @@ PalletTown_MapEvents:
 	warp_event 12, 11, OAKS_LAB, 1
 
 	def_coord_events
-	coord_event  8,  0, SCENE_PALLETTOWN_OAK_STOPS_YOU, PalletTownOakStopsYouScript
-	coord_event  9,  0, SCENE_PALLETTOWN_OAK_STOPS_YOU, PalletTownOakStopsYouScript
-	coord_event 10,  0, SCENE_PALLETTOWN_OAK_STOPS_YOU, PalletTownOakStopsYouScript
-	coord_event 11,  0, SCENE_PALLETTOWN_OAK_STOPS_YOU, PalletTownOakStopsYouScript
 
 	def_bg_events
 	bg_event  7,  9, BGEVENT_READ, PalletTownSign

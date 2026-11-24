@@ -6,30 +6,53 @@ InitFollowerPikachu::
 	ld de, EVENT_GOT_STARTER_PIKACHU
 	call EventFlagAction
 	ret z
-	; Find a visible object struct whose sprite is Pikachu (skip the player).
-	ld a, 1
-.loop
-	ldh [hObjectStructIndex], a
-	push af
-	call GetObjectStruct
-	ld hl, OBJECT_SPRITE
-	add hl, bc
+
+	; Find the map object with sprite Pikachu (skip the player at index 0).
+	ld hl, wMap1Object
+	ld c, 1
+.find
+	ld a, c
+	cp NUM_OBJECTS
+	ret nc
+	push hl
+	inc hl ; MAPOBJECT_SPRITE
 	ld a, [hl]
-	and a
-	jr z, .next
 	cp SPRITE_PIKACHU
-	jr nz, .next
-	ld hl, OBJECT_MAP_OBJECT_INDEX
-	add hl, bc
-	ld a, [hl]
-	ld c, a
-	xor a
-	ld b, a
-	pop af
-	jp StartFollow
-.next
-	pop af
-	inc a
-	cp NUM_OBJECT_STRUCTS
-	jr nz, .loop
+	jr z, .found
+	pop hl
+	ld de, MAPOBJECT_LENGTH
+	add hl, de
+	inc c
+	jr .find
+
+.found
+	pop hl ; hl = map object
+	; Stand on the player's tile so the object is visible after a warp.
+	push hl
+	ld a, [wYCoord]
+	ld de, MAPOBJECT_Y_COORD
+	add hl, de
+	ld [hl], a
+	pop hl
+	push hl
+	ld a, [wXCoord]
+	ld de, MAPOBJECT_X_COORD
+	add hl, de
+	ld [hl], a
+	pop hl
+
+	ld a, c
+	ldh [hMapObjectIndex], a
+	push bc
+	call UnmaskObject
+	; If it has no object struct yet, try to load one (after sprites init).
+	ld a, [hl] ; MAPOBJECT_OBJECT_STRUCT_ID
+	cp -1
+	jr nz, .loaded
+	farcall CopyObjectStruct
+.loaded
+	pop bc
+	ld b, PLAYER
+	; c = map object index
+	farcall StartFollow
 	ret

@@ -3234,8 +3234,13 @@ wFastShipB1FSceneID::                             db
 wMountMoonSquareSceneID::                         db
 wMobileTradeRoomSceneID::                         db
 wMobileBattleRoomSceneID::                        db
+wRoute1SceneID::                                  db
+wPalletTownSceneID::                              db
+wOaksLabSceneID::                                 db
+wViridianCitySceneID::                            db
+wViridianMartSceneID::                            db
 
-	ds 49
+	ds 44
 
 ; fight counts
 wJackFightCount::    db

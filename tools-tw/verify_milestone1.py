@@ -95,27 +95,66 @@ def wait_map(group, number, timeout=3600, also_a=False, also_start=False):
     return False
 
 
+def hold(btn: str, frames=16):
+    """Hold a button for a full walking tile (GSC step is 16 frames)."""
+    pb.button(btn, frames)
+    tick(frames)
+
+
+def no_wilds():
+    for name in ("wMornEncounterRate", "wDayEncounterRate", "wNiteEncounterRate", "wWaterEncounterRate"):
+        try:
+            _bank, addr = pb.symbol_lookup(name)
+            if isinstance(_bank, tuple):
+                _bank, addr = _bank
+            pb.memory[addr] = 0
+        except Exception:
+            pass
+
+
 def walk_to(tx, ty, timeout=2400):
     """Walk on the current map toward tile (tx, ty)."""
-    for _ in range(timeout):
+    stuck = 0
+    last = None
+    for i in range(timeout):
+        no_wilds()
         g0, n0, x, y, _ = loc()
         if x == tx and y == ty:
             return True
         if x is None:
             tick(8)
             continue
+        if last == (x, y, g0, n0):
+            stuck += 1
+        else:
+            stuck = 0
+        last = (x, y, g0, n0)
+        if stuck and stuck % 3 == 0:
+            # text box or NPC in the way
+            hold("a", 4)
+            hold("b", 4)
+            # sidestep, then retry
+            if i % 2:
+                hold("left" if x >= tx else "right", 16)
+            else:
+                hold("up" if y >= ty else "down", 16)
         if x < tx:
-            pb.button("right", 8)
+            hold("right", 16)
         elif x > tx:
-            pb.button("left", 8)
+            hold("left", 16)
         elif y < ty:
-            pb.button("down", 8)
+            hold("down", 16)
         elif y > ty:
-            pb.button("up", 8)
-        tick(16)
+            hold("up", 16)
+        else:
+            tick(8)
+        # settle mid-step
+        tick(4)
         g, n, *_ = loc()
         if (g, n) != (g0, n0):
             return True  # warped
+        if i % 80 == 79:
+            print(f"    walk_to({tx},{ty}) at {loc()} stuck={stuck}", flush=True)
     return False
 
 
@@ -169,18 +208,46 @@ wait_map(GROUP_PALLET, MAP_REDS_HOUSE_1F, timeout=600, also_a=False)
 tick(60)
 shot("house_1f")
 
-# Door is at (2,7) / (3,7)
+# Door is at (2,7) / (3,7). (3,6) can be blocked by a hidden follower slot.
 print("leave house...", flush=True)
-walk_to(3, 7)
-wait_map(GROUP_PALLET, MAP_PALLET_TOWN, timeout=800)
+print("  1f start", loc(), flush=True)
+walk_to(2, 6)
+print("  at (2,6)?", loc(), flush=True)
+if not walk_to(2, 7):
+    walk_to(3, 7)
+# Step into the warp if we are standing on/above it
+for _ in range(8):
+    g, n, *_ = loc()
+    if g == GROUP_PALLET and n == MAP_PALLET_TOWN:
+        break
+    hold("down", 16)
+    tick(8)
+if not wait_map(GROUP_PALLET, MAP_PALLET_TOWN, timeout=200):
+    shot("stuck_leaving_house")
+    print("FAILED leaving house", loc(), flush=True)
+    pb.stop()
+    raise SystemExit(1)
 tick(60)
 shot("pallet")
+print("  pallet", loc(), flush=True)
 
-# Walk to north exit x=9-10, y=0 to trigger Oak
+# Walk north out of Pallet onto Route 1 grass, where Oak stops you.
 print("walk north for Oak...", flush=True)
-# house exit lands near (5,6) spawn-ish; warps are (5,5)
+print("  pallet start", loc(), flush=True)
+# house exit lands at (5,6); avoid walking back into the house at (5,5)
 walk_to(9, 5)
-walk_to(9, 0)
+print("  mid pallet", loc(), flush=True)
+walk_to(9, 2)
+print("  near grass", loc(), flush=True)
+# Enter Route 1 (or the lab if the scene already warped us)
+for _ in range(12):
+    g, n, *_ = loc()
+    if n == MAP_OAKS_LAB or (g == GROUP_PALLET and n == MAP_ROUTE_1):
+        break
+    hold("up", 16)
+    tick(8)
+print("  after north", loc(), flush=True)
+shot("route1_entry")
 # Oak cutscene + warp to lab: mash A
 print("oak cutscene...", flush=True)
 for i in range(200):
@@ -240,11 +307,15 @@ shot("pallet_follower")
 
 # Route 1 is north of Pallet
 print("Route 1...", flush=True)
-walk_to(10, 0)
-# stepping north should enter Route 1
-if not wait_map(GROUP_PALLET, MAP_ROUTE_1, timeout=400):
-    # try a bit more walking up
-    pb.button("up", 20)
+walk_to(9, 2)
+for _ in range(12):
+    g, n, *_ = loc()
+    if g == GROUP_PALLET and n == MAP_ROUTE_1:
+        break
+    hold("up", 16)
+    tick(8)
+if not wait_map(GROUP_PALLET, MAP_ROUTE_1, timeout=200):
+    hold("up", 20)
     tick(40)
     wait_map(GROUP_PALLET, MAP_ROUTE_1, timeout=400)
 tick(60)
@@ -253,52 +324,32 @@ shot("route1")
 # Walk north through Route 1 (18 blocks tall = 36 tiles). South connection at bottom.
 # Path is around x=8-11. Walk to y=0 (north).
 print("walk Route 1 to Viridian...", flush=True)
-# may encounter wild battles — mash A/run
-def walk_to_with_battles(tx, ty, timeout=8000):
-    for i in range(timeout):
-        x, y = mem("wXCoord"), mem("wYCoord")
-        g, n = mem("wMapGroup"), mem("wMapNumber")
-        if g == GROUP_VIRIDIAN:
-            return True
-        if x == tx and y == ty and g == GROUP_PALLET and n == MAP_ROUTE_1:
-            pb.button("up", 16)
-            tick(20)
-            continue
-        # if a battle/text is open, mash A and try RUN (right+a or up in menu)
-        if i % 30 == 0:
-            pb.button("a", 3)
-            tick(6)
-            pb.button("b", 3)
-            tick(6)
-        if x is None:
-            tick(8)
-            continue
-        if n != MAP_ROUTE_1 and g == GROUP_PALLET:
-            # maybe back in pallet, go north again
-            if y != 0:
-                pb.button("up", 8)
-                tick(16)
-                continue
-        if x < tx:
-            pb.button("right", 8)
-        elif x > tx:
-            pb.button("left", 8)
-        elif y > ty:
-            pb.button("up", 8)
-        elif y < ty:
-            pb.button("down", 8)
-        tick(16)
-        if i % 400 == 0:
-            print("  r1 walk", loc(), flush=True)
-    return mem("wMapGroup") == GROUP_VIRIDIAN
-
-ok = walk_to_with_battles(10, 0)
+# Crystal Route 1 is not a straight line (ledges / a sign). Waypoints stay on the path
+# and sidestep around the Cooltrainer at (9, 25).
+for i, (wx, wy) in enumerate(((9, 29), (6, 28), (1, 24), (1, 14), (1, 6), (9, 0))):
+    print(f"  waypoint {i} {wx},{wy} from", loc(), flush=True)
+    no_wilds()
+    if not walk_to(wx, wy, timeout=1200):
+        print("  waypoint failed", loc(), flush=True)
+        shot(f"r1_wp{i}")
+    else:
+        print("  reached", loc(), flush=True)
+        if i in (1, 3):
+            shot(f"r1_wp{i}")
+# Step north into Viridian
+for _ in range(10):
+    no_wilds()
+    g, n, *_ = loc()
+    if g == GROUP_VIRIDIAN:
+        break
+    hold("up", 16)
+    tick(8)
+ok = mem("wMapGroup") == GROUP_VIRIDIAN
 if not ok:
     shot("stuck_route1")
-    print("FAILED route 1", loc(), file=sys.stderr)
+    print("FAILED route 1", loc(), flush=True)
     pb.stop()
-    sys.exit(1)
-
+    raise SystemExit(1)
 tick(60)
 shot("viridian")
 print("viridian", loc(), flush=True)
@@ -308,6 +359,7 @@ print("to mart...", flush=True)
 # walk with battle mash just in case
 def walk_city(tx, ty, timeout=4000):
     for i in range(timeout):
+        no_wilds()
         g, n, x, y, _ = loc()
         if (x, y) == (tx, ty):
             return True
@@ -321,13 +373,13 @@ def walk_city(tx, ty, timeout=4000):
             pb.button("a", 2)
             tick(4)
         if x < tx:
-            pb.button("right", 8)
+            hold("right", 16)
         elif x > tx:
-            pb.button("left", 8)
+            hold("left", 16)
         elif y < ty:
-            pb.button("down", 8)
+            hold("down", 16)
         elif y > ty:
-            pb.button("up", 8)
+            hold("up", 16)
         tick(16)
     return False
 
@@ -341,7 +393,7 @@ def walk_city(tx, ty, timeout=4000):
 # Arrive around (28-30, 35) bottom. Mart at (29, 19).
 
 walk_city(29, 19)
-pb.button("up", 16)
+hold("up", 16)
 tick(30)
 if not wait_map(GROUP_VIRIDIAN, MAP_VIRIDIAN_MART, timeout=400):
     # try adjacent doors
@@ -350,7 +402,7 @@ if not wait_map(GROUP_VIRIDIAN, MAP_VIRIDIAN_MART, timeout=400):
         if n == MAP_VIRIDIAN_MART:
             break
         walk_city(29 + dx, 19)
-        pb.button("up", 20)
+        hold("up", 20)
         tick(40)
         if wait_map(GROUP_VIRIDIAN, MAP_VIRIDIAN_MART, timeout=200):
             break
@@ -379,7 +431,7 @@ shot("viridian_with_parcel")
 print("return to Pallet / Oak...", flush=True)
 # South path around x=28-30, y=35
 walk_city(29, 35)
-pb.button("down", 30)
+hold("down", 30)
 tick(40)
 # now maybe route 1 - walk south with wild mash
 for i in range(6000):
@@ -388,7 +440,7 @@ for i in range(6000):
         break
     if g == GROUP_PALLET and n == MAP_ROUTE_1:
         if y is not None and y < 35:
-            pb.button("down", 8)
+            hold("down", 16)
             tick(16)
         if i % 30 == 0:
             pb.button("a", 3)
@@ -397,7 +449,7 @@ for i in range(6000):
             tick(6)
         continue
     if g == GROUP_VIRIDIAN:
-        pb.button("down", 8)
+        hold("down", 16)
         tick(16)
         continue
     # battle/text
@@ -419,7 +471,7 @@ print("back in pallet", loc(), flush=True)
 
 # Lab is at (12, 11)
 walk_to(12, 11)
-pb.button("up", 16)
+hold("up", 16)
 wait_map(GROUP_PALLET, MAP_OAKS_LAB, timeout=600)
 tick(40)
 shot("lab_return")

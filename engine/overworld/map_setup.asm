@@ -80,6 +80,7 @@ LoadMapObjects:
 	call RunMapCallback
 	farcall LoadObjectMasks
 	farcall InitializeVisibleSprites
+	farcall InitFollowerPikachu
 	ret
 
 MapSetup_DummyFunction: ; unreferenced
