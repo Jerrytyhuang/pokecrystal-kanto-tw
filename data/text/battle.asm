@@ -8,10 +8,10 @@ BattleText_PlayerPickedUpPayDayMoney:
 	prompt
 
 WildPokemonAppearedText:
-	text "Wild @"
+	text "野生的@"
 	text_ram wEnemyMonNickname
 	text_start
-	line "appeared!"
+	line "出現了！"
 	prompt
 
 HookedPokemonAttackedText:
@@ -29,29 +29,29 @@ PokemonFellFromTreeText:
 	prompt
 
 WildCelebiAppearedText:
-	text "Wild @"
+	text "野生的@"
 	text_ram wEnemyMonNickname
 	text_start
-	line "appeared!"
+	line "出現了！"
 	prompt
 
 WantsToBattleText::
 	text "<ENEMY>"
-	line "wants to battle!"
+	line "想要對戰！"
 	prompt
 
 BattleText_WildFled:
-	text "Wild @"
+	text "野生的@"
 	text_ram wEnemyMonNickname
 	text_start
-	line "fled!"
+	line "逃走了！"
 	prompt
 
 BattleText_EnemyFled:
-	text "Enemy @"
+	text "對方的@"
 	text_ram wEnemyMonNickname
 	text_start
-	line "fled!"
+	line "逃走了！"
 	prompt
 
 HurtByPoisonText:
@@ -160,10 +160,10 @@ BattleText_TheSandstormSubsided:
 	prompt
 
 BattleText_EnemyMonFainted:
-	text "Enemy @"
+	text "對方的@"
 	text_ram wEnemyMonNickname
 	text_start
-	line "fainted!"
+	line "倒下了！"
 	prompt
 
 GotMoneyForWinningText:
@@ -208,11 +208,12 @@ UnusedRivalLossText: ; unreferenced
 BattleText_MonFainted:
 	text_ram wBattleMonNickname
 	text_start
-	line "fainted!"
+	line "倒下了！"
 	prompt
 
 BattleText_UseNextMon:
-	text "Use next #MON?"
+	text "要派出下一隻"
+	line "寶可夢嗎？"
 	done
 
 UnusedRivalWinText: ; unreferenced
@@ -239,10 +240,10 @@ BattleText_EnemyIsAboutToUseWillPlayerChangeMon:
 
 BattleText_EnemySentOut:
 	text "<ENEMY>"
-	line "sent out"
+	line "派出了"
 	cont "@"
 	text_ram wEnemyMonNickname
-	text "!"
+	text "！"
 	done
 
 BattleText_TheresNoWillToBattle:
@@ -266,7 +267,7 @@ BattleText_TheresNoEscapeFromTrainerBattle:
 	prompt
 
 BattleText_GotAwaySafely:
-	text "Got away safely!"
+	text "順利逃走了！"
 	prompt
 
 BattleText_UserFledUsingAStringBuffer1:
@@ -581,13 +582,13 @@ RegainedHealthText:
 	prompt
 
 AttackMissedText:
-	text "<USER>'s"
-	line "attack missed!"
+	text "<USER>的"
+	line "攻擊沒有打中！"
 	prompt
 
 AttackMissed2Text:
-	text "<USER>'s"
-	line "attack missed!"
+	text "<USER>的"
+	line "攻擊沒有打中！"
 	prompt
 
 CrashedText:
@@ -602,12 +603,12 @@ UnaffectedText:
 	prompt
 
 DoesntAffectText:
-	text "It doesn't affect"
-	line "<TARGET>!"
+	text "對<TARGET>"
+	line "沒有效果！"
 	prompt
 
 CriticalHitText:
-	text "A critical hit!"
+	text "擊中了要害！"
 	prompt
 
 OneHitKOText:
@@ -615,13 +616,11 @@ OneHitKOText:
 	prompt
 
 SuperEffectiveText:
-	text "It's super-"
-	line "effective!"
+	text "效果絕佳！"
 	prompt
 
 NotVeryEffectiveText:
-	text "It's not very"
-	line "effective…"
+	text "效果不太理想……"
 	prompt
 
 TookDownWithItText:
@@ -887,11 +886,11 @@ NothingHappenedText:
 	prompt
 
 ButItFailedText:
-	text "But it failed!"
+	text "但是失敗了！"
 	prompt
 
 ItFailedText:
-	text "It failed!"
+	text "失敗了！"
 	prompt
 
 DidntAffect1Text:

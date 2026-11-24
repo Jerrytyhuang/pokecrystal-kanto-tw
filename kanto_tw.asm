@@ -2,6 +2,14 @@ SECTION "Kanto TW DFS", ROMX
 
 INCLUDE "engine/kanto_tw/dfs.asm"
 INCLUDE "engine/kanto_tw/follower.asm"
+INCLUDE "engine/kanto_tw/naming.asm"
 
-TWFont12x12:
-	INCBIN "gfx/kanto_tw/font_12x12.bin"
+SECTION "Kanto TW Font A", ROMX
+
+TWFontA::
+	INCBIN "gfx/kanto_tw/font_12x12_a.bin"
+
+SECTION "Kanto TW Font B", ROMX
+
+TWFontB::
+	INCBIN "gfx/kanto_tw/font_12x12_b.bin"

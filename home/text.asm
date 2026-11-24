@@ -1056,11 +1056,11 @@ TextCommand_DAY::
 	dw .Fri
 	dw .Satur
 
-.Sun:    db "SUN@"
-.Mon:    db "MON@"
-.Tues:   db "TUES@"
-.Wednes: db "WEDNES@"
-.Thurs:  db "THURS@"
-.Fri:    db "FRI@"
-.Satur:  db "SATUR@"
-.Day:    db "DAY@"
+.Sun:    db "週日@"
+.Mon:    db "週一@"
+.Tues:   db "週二@"
+.Wednes: db "週三@"
+.Thurs:  db "週四@"
+.Fri:    db "週五@"
+.Satur:  db "週六@"
+.Day:    db "@"

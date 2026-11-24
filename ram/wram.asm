@@ -782,6 +782,8 @@ wNamingScreenMaxNameLength:: db
 wNamingScreenType:: db
 wNamingScreenCursorObjectPointer:: dw
 wNamingScreenLastCharacter:: db
+wNamingScreenLastCharacter2:: db
+wNamingScreenLastCharacterEnd:: db
 wNamingScreenStringEntryCoord:: dw
 
 NEXTU
@@ -881,6 +883,10 @@ wTWSavedVBK::   db
 wTWTileBuf::    ds 16
 wUnusedMapBufferEnd::
 	assert wUnusedMapBufferEnd - wUnusedMapBuffer == 24
+
+
+SECTION "Kanto TW Glyph Scratch", WRAM0
+wTWGlyphBuf:: ds 24
 
 
 SECTION UNION "Overworld Map", WRAM0

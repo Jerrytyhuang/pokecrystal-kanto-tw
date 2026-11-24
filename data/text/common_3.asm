@@ -181,30 +181,27 @@ _MobileBattleRemainingTimeText::
 	done
 
 _WouldYouLikeToSaveTheGameText::
-	text "Would you like to"
-	line "save the game?"
+	text "要紀錄進度嗎？"
 	done
 
 _SavingDontTurnOffThePowerText::
-	text "SAVING… DON'T TURN"
-	line "OFF THE POWER."
+	text "紀錄中……"
+	line "請勿切斷電源。"
 	done
 
 _SavedTheGameText::
-	text "<PLAYER> saved"
-	line "the game."
+	text "<PLAYER>紀錄了"
+	line "遊戲進度。"
 	done
 
 _AlreadyASaveFileText::
-	text "There is already a"
-	line "save file. Is it"
-	cont "OK to overwrite?"
+	text "已經有紀錄檔了。"
+	line "可以覆蓋嗎？"
 	done
 
 _AnotherSaveFileText::
-	text "There is another"
-	line "save file. Is it"
-	cont "OK to overwrite?"
+	text "還有另一份紀錄檔。"
+	line "可以覆蓋嗎？"
 	done
 
 _SaveFileCorruptedText::
@@ -251,27 +248,26 @@ _CoordinatesEventText::
 	done
 
 _ReceivedItemText::
-	text "<PLAYER> received"
+	text "<PLAYER>得到了"
 	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 	done
 
 _PutItemInPocketText::
-	text "<PLAYER> put the"
-	line "@"
+	text "<PLAYER>把@"
 	text_ram wStringBuffer1
-	text " in"
-	cont "the @"
+	text_start
+	line "放進了@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	prompt
 
 _PocketIsFullText::
-	text "The @"
+	text "@"
 	text_ram wStringBuffer3
 	text_start
-	line "is full…"
+	line "已經滿了……"
 	prompt
 
 _SeerSeeAllText::

@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
+	db "小鳥@" ; species name
 	dw 100, 40 ; height, weight
 
-	db   "It rapidly flaps"
-	next "its wings in the"
-	next "grass, stirring up"
+	db   "會在草叢裡急速拍動"
+	next "翅膀，揚起沙塵，"
+	next "把蟲類獵物趕出來。"
 
-	page "a dust cloud that"
-	next "drives insect prey"
-	next "out into the open.@"
+	page "個性溫和，不太喜歡"
+	next "戰鬥，但絕不會允許"
+	next "任何人侵犯自己的領地。@"

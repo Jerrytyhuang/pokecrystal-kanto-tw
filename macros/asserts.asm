@@ -43,11 +43,12 @@ ENDM
 
 MACRO? li
 	assert STRFIND(\1, "@") == -1, "String terminator \"@\" in list entry: \1"
-	if list_item_length
-		assert CHARLEN(\1) <= list_item_length, \
-			"List entry longer than {d:list_item_length} characters: \1"
-	endc
+.start\@
 	db \1, "@"
+	if list_item_length
+		assert @ - .start\@ - 1 <= list_item_length, \
+			"List entry longer than {d:list_item_length} bytes: \1"
+	endc
 	DEF list_index += 1
 ENDM
 

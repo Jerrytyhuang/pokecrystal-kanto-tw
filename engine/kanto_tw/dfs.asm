@@ -79,16 +79,37 @@ TW_TryPlaceCJK::
 	jr z, .bad_lo
 	jr c, .bad_lo
 .in_range
+	; Pick font bank (682 glyphs per bank) and copy 24 bytes to WRAM.
+	ld a, l
+	sub LOW(TW_FONT0_COUNT)
+	ld e, a
+	ld a, h
+	sbc HIGH(TW_FONT0_COUNT)
+	jr c, .font_a
+	ld l, e
+	ld h, a
+	ld de, TWFontB
+	ld a, BANK(TWFontB)
+	jr .got_font
+.font_a
+	ld de, TWFontA
+	ld a, BANK(TWFontA)
+.got_font
+	push af
 	; offset = index * 24 = index*16 + index*8
 	add hl, hl
 	add hl, hl
 	add hl, hl ; *8
-	ld d, h
-	ld e, l
+	ld b, h
+	ld c, l
 	add hl, hl ; *16
-	add hl, de ; *24
-	ld de, TWFont12x12
+	add hl, bc ; *24
 	add hl, de
+	pop af
+	ld de, wTWGlyphBuf
+	ld bc, TW_GLYPH_SIZE
+	call FarCopyBytes
+	ld hl, wTWGlyphBuf
 	call TW_BlitGlyph
 	ld a, 1
 	ld [wTWHandled], a
@@ -194,10 +215,20 @@ TW_BlitGlyph:
 	adc 0
 	ld [wTWDestHL + 1], a
 	; Flush attributes (bank 1) and tiles, then typewriter delay.
+	; Skip VBlank wait when the LCD is off, and also inside menus
+	; (naming keyboard). Menu callers flush once via WaitBGMap.
+	; Skip the typewriter delay inside menus.
 	push de
 	push hl
+	ldh a, [rLCDC]
+	add a
+	jr nc, .noflush
+	ldh a, [hInMenu]
+	and a
+	jr nz, .noflush
 	call WaitBGMap2
 	call PrintLetterDelay
+.noflush
 	pop hl
 	pop de
 	ret
@@ -272,13 +303,16 @@ TW_BuildTile:
 
 ; Copy 16 bytes at wTWTileBuf to VRAM dest bc, VRAM bank 1.
 TW_CopyTileToVRAM:
-	di
 	ldh a, [rVBK]
 	ld [wTWSavedVBK], a
 	ld a, 1
 	ldh [rVBK], a
 	ld hl, wTWTileBuf
 	ld e, 16
+	ldh a, [rLCDC]
+	add a
+	jr nc, .copy ; LCD off: VRAM is always accessible
+	di
 .loop
 	ldh a, [rSTAT]
 	and STAT_BUSY
@@ -288,6 +322,14 @@ TW_CopyTileToVRAM:
 	inc bc
 	dec e
 	jr nz, .loop
+	jr .done
+.copy
+	ld a, [hli]
+	ld [bc], a
+	inc bc
+	dec e
+	jr nz, .copy
+.done
 	ld a, [wTWSavedVBK]
 	ldh [rVBK], a
 	ei

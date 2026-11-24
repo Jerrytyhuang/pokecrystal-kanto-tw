@@ -117,11 +117,11 @@ _ExpPointsText::
 	prompt
 
 _GoMonText::
-	text "Go! @"
+	text "去吧！@"
 	text_end
 
 _DoItMonText::
-	text "Do it! @"
+	text "上吧！@"
 	text_end
 
 _GoForItMonText::
@@ -145,23 +145,22 @@ _BattleMonNickCommaText::
 	text_end
 
 _ThatsEnoughComeBackText::
-	text " that's"
-	line "enough! Come back!@"
+	text "，回來吧！"
+	line "已經夠了！@"
 	text_end
 
 _OKComeBackText::
-	text " OK!"
-	line "Come back!@"
+	text "，好！"
+	line "回來吧！@"
 	text_end
 
 _GoodComeBackText::
-	text " good!"
-	line "Come back!@"
+	text "，做得好！"
+	line "回來吧！@"
 	text_end
 
 _ComeBackText::
-	text " come"
-	line "back!"
+	text "，回來吧！"
 	done
 
 _BootedTMText::
@@ -526,16 +525,15 @@ _CanCutText::
 	done
 
 _FoundItemText::
-	text "<PLAYER> found"
+	text "<PLAYER>找到了"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 _CantCarryItemText::
-	text "But <PLAYER> can't"
-	line "carry any more"
-	cont "items."
+	text "但是<PLAYER>不能"
+	line "再拿更多東西了。"
 	done
 
 _WhitedOutText::
@@ -741,12 +739,12 @@ _ActorNameText::
 
 _UsedMove1Text::
 	text_start
-	line "used @"
+	line "使出了@"
 	text_end
 
 _UsedMove2Text::
 	text_start
-	line "used @"
+	line "使出了@"
 	text_end
 
 _UsedInsteadText::
@@ -1082,11 +1080,10 @@ _LuckyNumberMatchPCText::
 	prompt
 
 _CaughtAskNicknameText::
-	text "Give a nickname to"
-	line "the @"
+	text "要給這隻"
+	line "@"
 	text_ram wStringBuffer1
-	text " you"
-	cont "received?"
+	text "取名字嗎？"
 	done
 
 _PokecenterPCCantUseText::
@@ -1384,26 +1381,26 @@ _StartMenuContestEndText::
 	done
 
 _ItemsTossOutHowManyText::
-	text "Toss out how many"
+	text "要丟棄幾個"
 	line "@"
 	text_ram wStringBuffer2
-	text "(S)?"
+	text "？"
 	done
 
 _ItemsThrowAwayText::
-	text "Throw away @"
+	text "要把@"
 	text_decimal wItemQuantityChange, 1, 2
-	text_start
+	text "個"
 	line "@"
 	text_ram wStringBuffer2
-	text "(S)?"
+	text "丟掉嗎？"
 	done
 
 _ItemsDiscardedText::
-	text "Discarded"
+	text "丟掉了"
 	line "@"
 	text_ram wStringBuffer1
-	text "(S)."
+	text "。"
 	prompt
 
 _ItemsTooImportantText::

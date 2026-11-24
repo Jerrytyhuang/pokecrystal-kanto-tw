@@ -84,6 +84,19 @@ FoundNone:
 	ret
 
 NameRival:
+	farcall ShowRivalNamingChoices
+	ld a, [wMenuCursorY]
+	dec a
+	jr z, .NewName
+	ld a, "@"
+	ld bc, NAME_LENGTH
+	ld hl, wRivalName
+	call ByteFill
+	ld hl, wRivalName
+	ld de, wStringBuffer2
+	jp CopyName2
+
+.NewName:
 	ld b, NAME_RIVAL
 	ld de, wRivalName
 	farcall _NamingScreen
@@ -93,7 +106,7 @@ NameRival:
 	ret
 
 .DefaultName:
-	db "SILVER@"
+	db "青綠@"
 
 NameRater:
 	farcall _NameRater

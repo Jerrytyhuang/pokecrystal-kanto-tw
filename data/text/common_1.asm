@@ -1111,13 +1111,13 @@ _EnemyWithdrewText::
 	prompt
 
 _EnemyUsedOnText::
-	text "<ENEMY>"
-	line "used @"
-	text_ram wMonOrItemNameBuffer
-	text_start
-	cont "on @"
+	text "<ENEMY>對"
+	line "@"
 	text_ram wEnemyMonNickname
-	text "!"
+	text "使用了"
+	cont "@"
+	text_ram wMonOrItemNameBuffer
+	text "！"
 	prompt
 
 _ThatCantBeUsedRightNowText:: ; unreferenced

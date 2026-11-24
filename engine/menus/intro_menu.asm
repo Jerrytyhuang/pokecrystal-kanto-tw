@@ -28,16 +28,16 @@ PrintDayOfWeek:
 	ret
 
 .Days:
-	db "SUN@"
-	db "MON@"
-	db "TUES@"
-	db "WEDNES@"
-	db "THURS@"
-	db "FRI@"
-	db "SATUR@"
+	db "星期日@"
+	db "星期一@"
+	db "星期二@"
+	db "星期三@"
+	db "星期四@"
+	db "星期五@"
+	db "星期六@"
 
 .Day:
-	db "DAY@"
+	db "@"
 
 NewGame_ClearTilemapEtc:
 	xor a
@@ -275,7 +275,7 @@ InitializeMagikarpHouse:
 	ret
 
 .Ralph:
-	db "RALPH@"
+	db "阿樂@"
 
 InitializeNPCNames:
 	ld hl, .Rival
@@ -298,10 +298,10 @@ InitializeNPCNames:
 	call CopyBytes
 	ret
 
-.Rival:  db "???@"
-.Red:    db "RED@"
-.Green:  db "GREEN@"
-.Mom:    db "MOM@"
+.Rival:  db "？？？@"
+.Red:    db "赤紅@"
+.Green:  db "青綠@"
+.Mom:    db "媽媽@"
 
 InitializeWorld:
 	call ShrinkPlayer
@@ -776,9 +776,9 @@ NamePlayer:
 	ret
 
 .Chris:
-	dname "CHRIS", NAME_LENGTH
+	dname "赤紅", NAME_LENGTH
 .Kris:
-	dname "KRIS", NAME_LENGTH
+	dname "葉子", NAME_LENGTH
 
 GSShowPlayerNamingChoices: ; unreferenced
 	call LoadMenuHeader

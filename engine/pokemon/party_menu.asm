@@ -747,16 +747,16 @@ PartyMenuStrings:
 	dw ToWhichPKMNString
 
 ChooseAMonString:
-	db "Choose a #MON.@"
+	db "選擇一隻寶可夢。@"
 
 UseOnWhichPKMNString:
-	db "Use on which <PK><MN>?@"
+	db "對哪一隻使用？@"
 
 WhichPKMNString:
-	db "Which <PK><MN>?@"
+	db "哪一隻呢？@"
 
 TeachWhichPKMNString:
-	db "Teach which <PK><MN>?@"
+	db "要教哪一隻呢？@"
 
 MoveToWhereString:
 	db "Move to where?@"

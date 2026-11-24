@@ -516,13 +516,13 @@ SetDayOfWeek:
 	dw .Saturday
 	dw .Sunday
 
-.Sunday:    db " SUNDAY@"
-.Monday:    db " MONDAY@"
-.Tuesday:   db " TUESDAY@"
-.Wednesday: db "WEDNESDAY@"
-.Thursday:  db "THURSDAY@"
-.Friday:    db " FRIDAY@"
-.Saturday:  db "SATURDAY@"
+.Sunday:    db " 星期日@"
+.Monday:    db " 星期一@"
+.Tuesday:   db " 星期二@"
+.Wednesday: db " 星期三@"
+.Thursday:  db " 星期四@"
+.Friday:    db " 星期五@"
+.Saturday:  db " 星期六@"
 
 .OakTimeWhatDayIsItText:
 	text_far _OakTimeWhatDayIsItText
@@ -708,7 +708,7 @@ GetTimeOfDayString:
 
 .nite_string: db "NITE@"
 .morn_string: db "MORN@"
-.day_string:  db "DAY@"
+.day_string:  db "@"
 
 AdjustHourForAMorPM:
 ; Convert the hour stored in c (0-23) to a 1-12 value
