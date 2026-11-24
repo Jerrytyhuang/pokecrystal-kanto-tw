@@ -229,13 +229,13 @@ TrainerCard_PrintTopHalfOfCard:
 	hlcoord 0, 0
 	ld d, 5
 	call TrainerCard_InitBorder
-	hlcoord 2, 2
+	hlcoord 2, 1 ; Kanto TW: 2-row glyphs sit above the divider on row 3
 	ld de, .Name_Money
 	call PlaceString
 	hlcoord 2, 4
 	ld de, .ID_No
 	call TrainerCardSetup_PlaceTilemapString
-	hlcoord 7, 2
+	hlcoord 7, 1
 	ld de, wPlayerName
 	call PlaceString
 	hlcoord 5, 4
@@ -259,7 +259,7 @@ TrainerCard_PrintTopHalfOfCard:
 .Name_Money:
 	db   "名字/"
 	next ""
-	next "金錢@"
+	next "<LF>金錢@"
 
 .ID_No:
 	db $27, $28, -1 ; ID NO

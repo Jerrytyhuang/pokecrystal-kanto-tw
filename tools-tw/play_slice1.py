@@ -598,7 +598,14 @@ def menu_select(label, max_moves=10):
             v.tick(10)
             continue
         if "▶" + label in rows[cy].replace(" ", "") or (cy == ty and label in rows[cy]):
-            v.tap("a", 4, 30)
+            # menus with a description box redraw slowly: let the cursor
+            # settle and confirm it is still on the label before pressing A
+            settle(20)
+            rows2 = screen_text()
+            cy2 = next((y for y, r in enumerate(rows2) if "▶" in r), None)
+            if cy2 is None or label not in rows2[cy2]:
+                continue
+            v.tap("a", 8, 30)
             return True
         v.tap("down" if ty > cy else "up", 4, 12)
         v.tick(8)
