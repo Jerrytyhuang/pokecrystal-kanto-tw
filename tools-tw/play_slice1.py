@@ -708,7 +708,7 @@ def seg_menus():
     load("s9_dex")
     v.tap("start", 6, 30)
     need(wait_text("關閉"), "start menu")
-    v.shot("m_start"); dump_screen("start menu")
+    settle(40); v.shot("m_start"); dump_screen("start menu")
     # 1) Pokedex
     need(menu_select("圖鑑"), "select dex")
     settle(60)
