@@ -333,9 +333,17 @@ TW_WriteGlyphMap:
 	; the text engine asked for one, so menus print instantly).
 	push de
 	push hl
+	; only when the game streams wTilemap to the visible BG map itself
+	; (hBGMapMode != 0); with mode 0 the screen code copies the buffer on
+	; its own (e.g. the map name sign goes to the window via HDMA), and a
+	; poke would leave a stray copy in the BG map
+	ldh a, [hBGMapMode]
+	and a
+	jr z, .no_poke
 	ldh a, [rLCDC]
 	add a
 	call c, TW_PokeBGMap
+.no_poke
 	ldh a, [hInMenu]
 	and a
 	call z, PrintLetterDelay
