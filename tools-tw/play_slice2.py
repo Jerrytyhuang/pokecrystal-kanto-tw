@@ -321,12 +321,20 @@ def enter_door(x, y, dest_const, below=True, timeout=600):
     v.tick(40)
 
 
+def push_until_map(d, dest_const, tries=4):
+    """Edge warps are carpets: step onto the mat, then push again."""
+    for _ in range(tries):
+        v.hold(d, 20)
+        if v.wait_map(*key(dest_const), timeout=120):
+            return True
+    return False
+
+
 def exit_bottom(dest_const, xs=(3, 2, 4)):
     for x in xs:
         if v.walk_to(x, 7, timeout_repath=6):
             break
-    v.hold("down", 20)
-    if not v.wait_map(*key(dest_const), timeout=500):
+    if not push_until_map("down", dest_const):
         v.fail(f"exit to {dest_const}, at {v.loc()}")
     v.tick(40)
 
@@ -546,18 +554,16 @@ def seg2_pewter_town():
     talk_and_capture(15, 2, "museum", "s2_museum_scientist")
     # look at a fossil display (bg events) and the 2F
     v.walk_to(7, 6)
-    v.hold("down", 12)
-    if v.wait_map(*key("PEWTER_MUSEUM_2F"), timeout=300):
+    if push_until_map("down", "PEWTER_MUSEUM_2F"):
         v.tick(40); v.shot("s2_museum_2f")
         talk_and_capture(7, 5, "museum2f", "s2_museum_2f_talk")
-        v.walk_to(7, 6); v.hold("down", 12)
-        need(v.wait_map(*key("PEWTER_MUSEUM_1F"), timeout=300), "back to 1F")
+        v.walk_to(7, 6)
+        need(push_until_map("down", "PEWTER_MUSEUM_1F"), "back to 1F")
         v.tick(40)
     for x in (10, 11):
         if v.walk_to(x, 6, timeout_repath=6):
             break
-    v.hold("down", 20)
-    need(v.wait_map(*key("PEWTER_CITY"), timeout=500), "museum exit")
+    need(push_until_map("down", "PEWTER_CITY"), "museum exit")
     v.tick(40)
     save("s17_pewter_town")
 
@@ -577,6 +583,16 @@ def seg2_gym():
     v.tap("a", 4, 60); v.tick(60)
     v.shot("s2_brock_intro"); p1.dump_screen("brock intro")
     r = mash_text(max_frames=20000, tag="brock")
+    for _ in range(3):
+        # the script can look idle during the battle transition
+        for _ in range(60):
+            if v.in_battle():
+                break
+            v.tick(10)
+        if not v.in_battle():
+            break
+        fight_battle()
+        r = mash_text(max_frames=20000, tag="brock")
     v.tick(60)
     lv, hp, mhp, _, _ = party()
     badges = M(A("wKantoBadges"))
@@ -592,8 +608,12 @@ def seg2_rematch():
     load("s18_brock")
     m0, tm0, b0 = money(), tm_count(34), M(A("wKantoBadges"))
     # heal first so the rematch is a fair test
-    v.walk_to(4, 12); v.hold("down", 16)
-    need(v.wait_map(*key("PEWTER_CITY"), timeout=500), "gym exit")
+    # the follower can be standing on the mat; side-step and use the other half
+    for x in (4, 5, 4):
+        v.walk_to(x, 12)
+        if push_until_map("down", "PEWTER_CITY", tries=2):
+            break
+    need(v.wait_map(*key("PEWTER_CITY"), timeout=10), "gym exit")
     v.tick(40)
     enter_door(13, 25, "PEWTER_POKECENTER_1F")
     heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")

@@ -165,6 +165,8 @@ SetCaughtData:
 	dec a
 	ld hl, wPartyMon1CaughtLevel
 	call GetPartyLocation
+	call KantoTW_BlankCaughtData
+	ret c
 SetBoxmonOrEggmonCaughtData:
 	ld a, [wTimeOfDay]
 	inc a
@@ -202,8 +204,25 @@ SetBoxMonCaughtData:
 	ld a, BANK(sBoxMon1CaughtLevel)
 	call OpenSRAM
 	ld hl, sBoxMon1CaughtLevel
-	call SetBoxmonOrEggmonCaughtData
+	call KantoTW_BlankCaughtData
+	call nc, SetBoxmonOrEggmonCaughtData
 	call CloseSRAM
+	ret
+
+KantoTW_BlankCaughtData:
+; Round-1/2 (Gen 1 era) Kanto catches and gifts have no Crystal encounter
+; to match, so store "no caught data" (as a Gold/Silver mon would have);
+; PKHeX then treats them as legal. Returns carry if blanked.
+	ld a, [wKantoEra]
+	cp KANTO_ERA_GSC
+	jr z, .keep
+	xor a
+	ld [hli], a
+	ld [hld], a
+	scf
+	ret
+.keep
+	and a
 	ret
 
 SetGiftBoxMonCaughtData:
