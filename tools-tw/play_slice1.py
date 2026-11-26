@@ -657,20 +657,22 @@ def seg_north_blocked():
     """Before the parcel is delivered the north exit must turn the player back."""
     load("s7_mart_parcel")
     leave_mart_to_viridian()
+    # Gen 1 Viridian: the sleeping old man and his granddaughter block
+    # (17,9)/(18,9); stepping onto (19,9) triggers the "private property" text
     for t in range(6):
-        if v.walk_to(17, 1, timeout_repath=8):
+        if v.walk_to(19, 10, timeout_repath=8):
             break
         v.tick(60)
     else:
-        v.fail("viridian north exit (blocked check)")
+        v.fail("viridian north path (blocked check)")
     step_dir(0, -1)
-    need(wait_text("老爺爺", 400), "north blocked text")
+    need(wait_text("不准過去", 400), "north blocked text")
     settle(90)
     v.shot("p_north_blocked"); dump_screen("north blocked")
     mash_until_idle(max_frames=1500, tag="north_blocked")
     v.tick(30)
     g, n, x, y, _ = v.loc()
-    need((g, n) == (v.GROUP_VIRIDIAN, v.MAP_VIRIDIAN_CITY) and y >= 1,
+    need((g, n) == (v.GROUP_VIRIDIAN, v.MAP_VIRIDIAN_CITY) and y >= 10,
          f"pushed back south, got {v.loc()}")
     print(f"  north exit blocked before delivery, player at {v.loc()}")
 
@@ -695,10 +697,10 @@ def seg_north_gate():
     v.tick(30)
     save("s11_viridian_after")
     # the wandering gramps can stand in the way: let the walker repath
-    if not walk_off_robust("N", prefer_x=17, tries=10):
+    if not walk_off_robust("N", prefer_x=19, tries=10):
         v.fail("viridian north exit")
     v.tick(40)
-    need(not screen_has("老爺爺"), "no blocked text after delivery")
+    need(not screen_has("不准過去"), "no blocked text after delivery")
     need(v.loc()[0:2] == (v.GROUP_VIRIDIAN, v.MAP_ROUTE_2), f"route 2, got {v.loc()}")
     v.shot("p_route2")
     print(f"  reached Route 2 at {v.loc()}")

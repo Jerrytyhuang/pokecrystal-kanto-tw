@@ -16,7 +16,7 @@ DEF Route3Era1_MapEvents EQUS "Route3_MapEvents"
 
 	map_attributes Route1Gen1, ROUTE_1_GEN1, $0f
 	connection north, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -5
-	connection south, PalletTownEra1, PALLET_TOWN_ERA1, 0
+	connection south, PalletTownEra1, PALLET_TOWN_ERA1, 1 ; Crystal Pallet exit is 1 block west of Gen 1
 
 	map_attributes ViridianCityGen1, VIRIDIAN_CITY_GEN1, $0f
 	connection north, Route2Gen1, ROUTE_2_GEN1, 5
@@ -41,7 +41,7 @@ DEF Route3Era1_MapEvents EQUS "Route3_MapEvents"
 
 ; Vanilla blocks/scripts/events, but connected to the Gen 1 neighbours.
 	map_attributes PalletTownEra1, PALLET_TOWN_ERA1, $0f
-	connection north, Route1Gen1, ROUTE_1_GEN1, 0
+	connection north, Route1Gen1, ROUTE_1_GEN1, -1
 	connection south, Route21, ROUTE_21, 0
 
 	map_attributes Route22Era1, ROUTE_22_ERA1, $2c

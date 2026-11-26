@@ -107,6 +107,18 @@ MAPS = {
     },
 }
 
+# Every other map (and the round-1 Gen 1 era variants) from the source tree.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import mapdb as _mapdb
+for _k, _m in _mapdb.build(int(os.environ.get("KTW_ERA", "1"))).items():
+    if not _m["blk"] or not _m["tileset"] or not _m["bw"]:
+        continue
+    if _k in MAPS:
+        MAPS[_k].update(name=_m["name"], blk=_m["blk"], bw=_m["bw"], tileset=_m["tileset"])
+    else:
+        MAPS[_k] = {"name": _m["name"], "blk": _m["blk"], "bw": _m["bw"], "tileset": _m["tileset"]}
+CONSTS = _mapdb.map_constants()
+
 COLL_CACHE: dict[str, list[tuple[str, str, str, str]]] = {}
 GRID_CACHE: dict[tuple[int, int], list[list[str]]] = {}
 
