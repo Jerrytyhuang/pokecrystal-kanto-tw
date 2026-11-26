@@ -514,7 +514,7 @@ def seg2_pewter_town():
     # east exit guard: blocked without the Boulder Badge
     v.walk_to(34, 17)
     v.hold("right", 6)
-    ok = wait_text("徽章", 600)
+    ok = wait_text("訓練家", 600) or wait_text("徽章", 60)
     v.shot("s2_pewter_guard"); p1.dump_screen("guard")
     mash_text(tag="guard")
     v.tick(60)
@@ -538,7 +538,8 @@ def seg2_pewter_town():
     mash_text(tag="museum")
     need(p1.event_set("EVENT_PEWTER_MUSEUM_PAID") and money() == m0 - 50, f"paid 50 ({m0} -> {money()})")
     log(f"museum paid: {m0} -> {money()}")
-    talk_and_capture(12, 4, "museum", "s2_museum_scientist")
+    save("s16b_museum")
+    talk_and_capture(15, 2, "museum", "s2_museum_scientist")
     # look at a fossil display (bg events) and the 2F
     v.walk_to(7, 6)
     v.hold("down", 12)
@@ -618,6 +619,82 @@ def seg2_rematch():
     need(money() > m0 and tm_count(34) == tm0 and M(A("wKantoBadges")) == b0, "rematch: prize money only")
     v.shot("s2_rematch_done")
     save("s19_rematch")
+
+
+def name_bytes(addr, n=11):
+    return bytes(M(addr + i) for i in range(n))
+
+
+def names_snapshot():
+    out = {"player": name_bytes(A("wPlayerName")).hex(), "rival": name_bytes(A("wRivalName")).hex()}
+    for i in range(M(A("wPartyCount"))):
+        out[f"nick{i}"] = name_bytes(A("wPartyMonNicknames") + 11 * i).hex()
+        out[f"ot{i}"] = name_bytes(A("wPartyMonOTs") + 11 * i).hex()
+    return out
+
+
+def seg2_save():
+    """Save through the start menu; the harness then hands the .sav to PKHeX."""
+    load(os.environ.get("KTW_SAVE_FROM", "s19_rematch"))
+    before = names_snapshot()
+    log(f"names before save: {before}")
+    v.tap("start", 6, 30)
+    need(wait_text("紀錄"), "start menu")
+    settle(20)
+    need(p1.menu_select("紀錄"), "save item")
+    for _ in range(300):
+        if v.yes_no_visible():
+            break
+        v.tick(10)
+    v.shot("s2_save_ask"); p1.dump_screen("save ask")
+    v.tap("a", 4, 40)
+    for _ in range(200):
+        if v.yes_no_visible():      # overwrite?
+            v.tap("a", 4, 40)
+        if screen_has("紀錄了"):
+            break
+        v.tick(10)
+    v.shot("s2_saved"); p1.dump_screen("saved")
+    need(screen_has("紀錄了"), "saved text")
+    mash_text(tag="save")
+    after = names_snapshot()
+    log(f"names after save (RAM, should be Chinese again): {after}")
+    need(after == before, "RAM names restored after save")
+    out = os.environ.get("KTW_SAV_OUT", "/tmp/ktw_test.sav")
+    with open(out, "wb") as f:
+        pb.stop(ram_file=f)
+    print(f"  wrote {out}", flush=True)
+    import json
+    json.dump(before, open(out + ".names.json", "w"))
+    sys.exit(0)
+
+
+def seg2_continue():
+    """Boot with KTW_RAM=<sav>, choose 繼續, check the Chinese names came back."""
+    import json
+    want = json.load(open(os.environ["KTW_RAM"] + ".names.json"))
+    for i in range(60):
+        pb.button("start", 4); v.tick(10)
+        if screen_has("繼續"):
+            break
+        v.tick(20)
+    for i in range(200):
+        if screen_has("繼續"):
+            break
+        pb.button("start", 4); v.tick(20)
+    v.shot("s2_continue_menu"); p1.dump_screen("continue menu")
+    need(screen_has("繼續"), "continue option")
+    v.tap("a", 4, 60)
+    for i in range(300):
+        if v.loc()[0] and not textbox_up() and M(A("wPartyCount")):
+            break
+        v.tap("a", 4, 20)
+    v.tick(120)
+    got = names_snapshot()
+    log(f"names after continue: {got}")
+    v.shot("s2_continue_overworld")
+    need(all(got.get(k) == want[k] for k in want), "Chinese names restored on load")
+    log("continue: names restored")
 
 if __name__ == "__main__":
     globals()[sys.argv[1]]()

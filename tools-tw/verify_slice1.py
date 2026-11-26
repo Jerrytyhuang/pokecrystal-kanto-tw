@@ -303,7 +303,11 @@ if __name__ == "__main__" and "--paths-only" in sys.argv:
 
 from pyboy import PyBoy
 
-pb = PyBoy(str(ROM), window="null", symbols=str(SYM) if SYM.exists() else None)
+import io as _io
+# Cartridge RAM: empty unless KTW_RAM names a .sav (so a stray <rom>.ram never
+# turns "new game" into "continue").
+_ram = open(os.environ["KTW_RAM"], "rb") if os.environ.get("KTW_RAM") else _io.BytesIO(bytes(0x8000))
+pb = PyBoy(str(ROM), window="null", symbols=str(SYM) if SYM.exists() else None, ram_file=_ram)
 pb.set_emulation_speed(0)
 
 HARD = {

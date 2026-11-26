@@ -18,3 +18,8 @@ SECTION "Kanto TW Font C", ROMX
 
 TWFontC::
 	INCBIN "gfx/kanto_tw/font_12x12_c.bin"
+
+
+SECTION "Kanto TW Save Names", ROMX
+
+INCLUDE "engine/kanto_tw/save_names.asm"

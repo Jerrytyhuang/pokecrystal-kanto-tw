@@ -77,9 +77,9 @@ def main():
                 b = (y // 2) * w + x // 2
                 q = (y % 2) * 2 + x % 2
                 foot = bst[blk[b] * 16 + ((q // 2) * 2 + 1) * 4 + (q % 2) * 2]
-                if foot in STAIRS[ts]:
-                    c = "STAIRCASE"
-                elif y == 0:
+                # Edge warps become carpets even on stairs: Crystal lets the player
+                # walk off a map edge with no connection (and crashes).
+                if y == 0:
                     c = "WARP_CARPET_UP"
                 elif y == h * 2 - 1:
                     c = "WARP_CARPET_DOWN"
@@ -87,6 +87,8 @@ def main():
                     c = "WARP_CARPET_LEFT"
                 elif x == w * 2 - 1:
                     c = "WARP_CARPET_RIGHT"
+                elif foot in STAIRS[ts]:
+                    c = "STAIRCASE"
                 else:
                     c = "STAIRCASE"
                 need[b][q] = c
