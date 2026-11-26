@@ -416,7 +416,7 @@ CopyNameFromMenu::
 	ret
 
 YesNoBox::
-	lb bc, SCREEN_WIDTH - 6, 7
+	lb bc, SCREEN_WIDTH - 5, 7 ; Kanto TW: 5 wide (see _YesNoBox)
 
 PlaceYesNoBox::
 	jr _YesNoBox
@@ -442,7 +442,7 @@ _YesNoBox::
 .okay
 	ld a, b
 	ld [wMenuBorderLeftCoord], a
-	add 5
+	add 4 ; Kanto TW: border, cursor, one 12x12 glyph (是/否), border
 	ld [wMenuBorderRightCoord], a
 	ld a, c
 	ld [wMenuBorderTopCoord], a

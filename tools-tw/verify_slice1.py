@@ -433,7 +433,8 @@ def name_menu_visible():
 
 
 def yes_no_visible():
-    return tile_at(14, 7) == 0x79
+    # 5-wide yes/no box: right-aligned at (15, 7), or explicit (14, 7) / (0, 7)
+    return any(tile_at(x, 7) == 0x79 and tile_at(x + 4, 7) == 0x7b for x in (15, 14, 0))
 
 
 def naming_screen_visible():

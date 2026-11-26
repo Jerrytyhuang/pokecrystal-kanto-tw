@@ -99,7 +99,12 @@ def main():
     im = original(p)
     put(im, g, 0, 1, "開始鍵▶選項 選擇鍵▶搜尋 ", 255, 0)
     im.save(ROOT / p)
-    print("redrew 4 label graphics")
+    # Stats screen / trade / Hall of Fame "<ID>№" ($73/$74) -> "編號"
+    p = "gfx/font/font_battle_extra.png"
+    im = original(p)
+    put(im, g, 3, 1, "編號", 0, 255)
+    im.save(ROOT / p)
+    print("redrew 5 label graphics")
 
 
 if __name__ == "__main__":

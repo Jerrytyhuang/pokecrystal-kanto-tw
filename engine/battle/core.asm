@@ -4696,9 +4696,11 @@ PrintPlayerHUD:
 	ld a, '♀'
 
 .got_gender_char
-	hlcoord 17, 8
+	; Kanto TW: one column right so a 3-glyph 12x12 name (cols 10-15) keeps
+	; its bottom row
+	hlcoord 18, 8
 	ld [hl], a
-	hlcoord 14, 8
+	hlcoord 15, 8
 	push af ; back up gender
 	push hl
 	ld de, wBattleMonStatus
@@ -4772,10 +4774,12 @@ DrawEnemyHUD:
 	ld a, '♀'
 
 .got_gender
-	hlcoord 9, 1
+	; Kanto TW: one column right so a 3-glyph 12x12 name (cols 1-6) keeps
+	; its bottom row
+	hlcoord 10, 1
 	ld [hl], a
 
-	hlcoord 6, 1
+	hlcoord 7, 1
 	push af
 	push hl
 	ld de, wEnemyMonStatus

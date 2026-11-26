@@ -52,7 +52,7 @@ MainMenu:
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 16, 7
+	menu_coords 0, 0, 16, 8 ; Kanto TW: 12x12 items reach one row lower
 	dw .MenuData
 	db 1 ; default option
 
@@ -305,11 +305,11 @@ MainMenu_PrintCurrentTimeAndDay:
 	ld b, a
 	decoord 1, 15
 	call .PrintDayOfWeek
-	decoord 4, 16
+	decoord 8, 16 ; Kanto TW: after the three 12x12 weekday glyphs
 	ldh a, [hHours]
 	ld c, a
 	farcall PrintHour
-	ld [hl], ':'
+	ld [hl], '<COLON>' ; ':' ($9c) sits in the 12x12 glyph ring
 	inc hl
 	ld de, hMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2

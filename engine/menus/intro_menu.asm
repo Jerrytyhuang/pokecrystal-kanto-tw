@@ -490,7 +490,7 @@ DisplaySaveInfoOnContinue:
 	ret
 
 DisplaySaveInfoOnSave:
-	lb de, 4, 0
+	lb de, 5, 0 ; Kanto TW: clear of the 5-wide yes/no box at (0, 7)
 	jr DisplayNormalContinueData
 
 DisplayNormalContinueData:
@@ -526,7 +526,7 @@ Continue_LoadMenuHeader:
 
 .MenuHeader_Dex:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 15, 9
+	menu_coords 0, 0, 14, 9
 	dw .MenuData_Dex
 	db 1 ; default option
 
@@ -540,14 +540,14 @@ Continue_LoadMenuHeader:
 
 .MenuHeader_NoDex:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 15, 9
+	menu_coords 0, 0, 14, 9
 	dw .MenuData_NoDex
 	db 1 ; default option
 
 .MenuData_NoDex:
 	db 0 ; flags
 	db 4 ; items
-	db "主角  <PLAYER>@"
+	db "主角 <PLAYER>@"
 	db "徽章@"
 	db " @"
 	db "時間@"
@@ -555,17 +555,17 @@ Continue_LoadMenuHeader:
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
 	push hl
-	decoord 13, 4, 0
+	decoord 12, 4, 0
 	add hl, de
 	call Continue_DisplayBadgeCount
 	pop hl
 	push hl
-	decoord 12, 6, 0
+	decoord 11, 6, 0
 	add hl, de
 	call Continue_DisplayPokedexNumCaught
 	pop hl
 	push hl
-	decoord 8, 2, 0
+	decoord 6, 2, 0 ; up to 4 glyphs: rel 6-13
 	add hl, de
 	ld de, .Player
 	call PlaceString
@@ -576,13 +576,13 @@ Continue_DisplayBadgesDexPlayerName:
 	db "<PLAYER>@"
 
 Continue_PrintGameTime:
-	decoord 9, 8, 0
+	decoord 8, 8, 0
 	add hl, de
 	call Continue_DisplayGameTime
 	ret
 
 Continue_UnknownGameTime:
-	decoord 9, 8, 0
+	decoord 8, 8, 0
 	add hl, de
 	ld de, .three_question_marks
 	call PlaceString

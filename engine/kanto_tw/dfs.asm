@@ -550,27 +550,27 @@ TW_AllocSlot:
 	xor a
 	call ByteFill
 	ld hl, wTilemap
-	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+	ld b, SCREEN_HEIGHT
+	ld d, HIGH(wTWSlotUsed)
+.scan_row
+	ld c, SCREEN_WIDTH
 .scan
 	ld a, [hli]
 	sub $80
-	jr c, .skip
-	cp TW_RING_SLOTS * 4
+	cp TW_RING_SLOTS * 4 ; also skips tiles < $80 (wrapped to >= $80)
 	jr nc, .skip
-	srl a
-	srl a
+	rrca
+	rrca
+	and $3f
 	add LOW(wTWSlotUsed)
 	ld e, a
-	ld a, HIGH(wTWSlotUsed)
-	adc 0
-	ld d, a
 	ld a, 1
 	ld [de], a
 .skip
-	dec bc
-	ld a, b
-	or c
+	dec c
 	jr nz, .scan
+	dec b
+	jr nz, .scan_row
 	; pinned slots (labels on a BG map that is not in wTilemap, e.g. the
 	; Pokedex sidebar) are never handed out
 	ld a, [wTWPinSlots]
@@ -818,10 +818,15 @@ TW_CopyTileToVRAM:
 	jr nc, .lcd_off
 	di ; keep VBlank (which assumes VBK=0) out while VBK may be 1
 	call .set_vbk
+	srl e ; two bytes per STAT check: mode 0/1 seen -> at least the
+	      ; 80-cycle mode 2 still follows before VRAM locks again
 .loop
 	ldh a, [rSTAT]
 	and STAT_BUSY
 	jr nz, .loop
+	ld a, [hli]
+	ld [bc], a
+	inc bc
 	ld a, [hli]
 	ld [bc], a
 	inc bc

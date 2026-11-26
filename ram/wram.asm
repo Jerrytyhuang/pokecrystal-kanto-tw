@@ -1934,6 +1934,7 @@ SECTION "Kanto TW Glyph Cache", WRAMX, BANK[2]
 ; slots 24-53: alt ring (bank 1 tiles $00-$77), only while wTWAltOK
 wTWSlotGlyph:: ds 54 * 2
 ; 1 if the slot's tiles are currently referenced by wTilemap
+	align 6 ; one 256-byte page (TW_AllocSlot uses a fixed high byte)
 wTWSlotUsed:: ds 54
 wTWAltPtr:: db
 ; per screen cell: bank-1 glyph tile id + 1 placed there (0 = none), so CGB
