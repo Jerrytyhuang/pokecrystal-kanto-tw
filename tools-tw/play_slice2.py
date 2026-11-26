@@ -382,7 +382,7 @@ def grind(target_level, spots, heal):
     t0 = pb.frame_count
     i = 0
     while party()[0] < target_level:
-        if pb.frame_count - t0 > 900000:
+        if pb.frame_count - t0 > 4000000:
             v.fail(f"grind timeout at L{party()[0]}")
         if need_heal():
             heal()
