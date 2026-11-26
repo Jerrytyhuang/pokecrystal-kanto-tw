@@ -213,7 +213,7 @@ def event_index(name):
             if t[0] == "const_def":
                 n = 0
             elif t[0] == "const_skip":
-                n += 1
+                n += int(t[1], 0) if len(t) > 1 else 1
             elif t[0] == "const_next":
                 n = int(t[1])
             elif t[0] == "const":

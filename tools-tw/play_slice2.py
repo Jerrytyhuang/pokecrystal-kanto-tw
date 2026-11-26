@@ -191,18 +191,34 @@ p1.handle_battle = fight_battle
 _orig_grid = v.map_grid
 
 
+PIKACHU_SPRITE = 0x8e
+
+
 def live_npcs():
+    """Blocking objects: loaded object structs (live positions) plus not-yet-loaded
+    map objects whose event flag is clear (static positions). The follower Pikachu
+    is skipped: walking into it swaps places."""
     out = set()
     base = A("wObjectStructs")
-    px, py = M(A("wXCoord")), M(A("wYCoord"))
+    loaded = set()
     for i in range(1, 13):
         o = base + i * 0x28
         if M(o) == 0:
             continue
-        x, y = M(o + 0x10) - 4, M(o + 0x11) - 4
-        if abs(x - px) + abs(y - py) <= 1:
-            continue  # the follower (and anything adjacent) can be swapped/bumped
-        out.add((x, y))
+        loaded.add(i)
+        if M(o) == PIKACHU_SPRITE:
+            continue
+        out.add((M(o + 0x10) - 4, M(o + 0x11) - 4))
+    mo = A("wMapObjects")
+    for k in range(1, 16):
+        o = mo + k * 16
+        spr = M(o + 1)
+        if spr == 0 or spr == PIKACHU_SPRITE or M(o) != 0xff:
+            continue
+        flag = M(o + 0xc) | M(o + 0xd) << 8
+        if flag != 0xffff and pb.memory[1, 0xDA72 + flag // 8] >> (flag % 8) & 1:
+            continue
+        out.add((M(o + 3) - 4, M(o + 2) - 4))
     return out
 
 
@@ -255,6 +271,27 @@ def mash_text(max_frames=3000, tag="t"):
         v.tap("a", 3, 12)
         i += 15
     return "timeout"
+
+
+def interact(tx, ty, tag="npc", depth=0):
+    """Walk next to (tx, ty), face it and press A; fights/handles any text."""
+    for _ in range(3):
+        for dx, dy, face in ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")):
+            nb = (tx + dx, ty + dy)
+            v.walk_to(*nb, timeout_repath=6)
+            if v.in_battle():
+                fight_battle()
+            mash_text(tag=tag)
+            if where()[1:] != nb:
+                continue
+            v.hold(face, 3); v.tick(8)
+            v.tap("a", 4, 20)
+            r = mash_text(tag=tag)
+            if r == "yesno":
+                handle_yes_no(tag); mash_text(tag=tag)
+            return True
+    log(f"interact {tx},{ty}: no reachable side (at {where()})")
+    return False
 
 
 def where():
@@ -374,7 +411,7 @@ def seg2_options():
 
 
 def seg2_grind_route2():
-    load("s12b_options")
+    load(os.environ.get("KTW_GRIND_FROM", "s12b_options"))
     log(f"start: party {party()} money {money()}")
     # Gen 1 Route 2: grass patch just south of the forest gate
     spots = [(4, 48), (9, 48), (9, 51), (4, 51)]
@@ -399,15 +436,26 @@ def seg2_forest():
     v.tick(40)
     v.shot("s2_forest_entry")
     save("s14_forest_entry")
-    # walk the Gen 1 forest: visit each trainer's line of sight, then exit north
-    route = [(16, 40), (25, 34), (28, 33), (27, 20), (28, 19), (14, 17), (3, 19), (3, 28), (3, 41), (2, 30), (1, 30), (2, 6), (2, 1)]
-    for (x, y) in route:
-        if v.in_battle():
-            fight_battle()
+    # walk the Gen 1 forest: engage every trainer, pick up every item, exit north
+    plan = [
+        ("talk", 27, 40, None),                     # youngster near entrance
+        ("talk", 30, 33, "EVENT_BEAT_VF_BUG_CATCHER_1"),
+        ("item", 25, 11, "EVENT_VF_POTION_1"),
+        ("talk", 30, 19, "EVENT_BEAT_VF_BUG_CATCHER_2"),
+        ("talk", 13, 17, "EVENT_BEAT_VF_BUG_CATCHER_4"),
+        ("item", 12, 29, "EVENT_VF_POTION_2"),
+        ("talk", 2, 41, "EVENT_BEAT_VF_LASS"),
+        ("item", 1, 31, "EVENT_VF_POKE_BALL"),
+        ("talk", 2, 18, "EVENT_BEAT_VF_BUG_CATCHER_3"),
+    ]
+    for kind, tx, ty, ev in plan:
+        if ev and p1.event_set(ev):
+            log(f"  {ev} already set"); continue
+        ok = interact(tx, ty, tag=f"forest {kind} {tx},{ty}")
+        log(f"forest {kind} {(tx, ty)} ok={ok} ev={ev and p1.event_set(ev)} L{party()[0]} HP {party()[1]}/{party()[2]}")
+    for (x, y) in [(2, 6), (2, 1)]:
         ok = v.walk_to(x, y, timeout_repath=10)
-        log(f"forest waypoint {(x, y)} ok={ok} at {v.loc()} L{party()[0]} HP {party()[1]}/{party()[2]}")
-        if party()[1] < party()[2] * 0.3:
-            log("low HP in forest")
+        log(f"forest waypoint {(x, y)} ok={ok} at {v.loc()}")
     beaten = [p1.event_set(f"EVENT_BEAT_VF_{n}") for n in ("BUG_CATCHER_1", "BUG_CATCHER_2", "BUG_CATCHER_3", "BUG_CATCHER_4", "LASS")]
     log(f"forest trainers beaten: {beaten}")
     v.shot("s2_forest_exit")
@@ -416,6 +464,160 @@ def seg2_forest():
     v.tick(40)
     save("s15_north_gate")
 
+
+
+def tm_count(n):
+    return M(A("wTMsHMs") + n - 1)
+
+
+def talk_and_capture(tx, ty, tag, shot=None):
+    """interact(), but take a screenshot of the first textbox."""
+    for dx, dy, face in ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")):
+        nb = (tx + dx, ty + dy)
+        v.walk_to(*nb, timeout_repath=6)
+        if v.in_battle():
+            fight_battle()
+        mash_text(tag=tag)
+        if where()[1:] != nb:
+            continue
+        v.hold(face, 3); v.tick(8)
+        v.tap("a", 4, 60)
+        if shot:
+            v.tick(60); v.shot(shot); p1.dump_screen(shot)
+        r = mash_text(tag=tag)
+        return r
+    return None
+
+
+def seg2_to_pewter():
+    load("s15_north_gate")
+    talk_and_capture(3, 2, "north_gate", "s2_north_gate_nerd")
+    for x in (4, 5):
+        if v.walk_to(x, 1, timeout_repath=6):
+            break
+    v.hold("up", 20)
+    need(v.wait_map(*key("ROUTE_2"), timeout=500), f"route 2 north, at {v.loc()}")
+    v.tick(40)
+    v.shot("s2_route2_north")
+    need(p1.walk_off_robust("N"), "route 2 -> pewter")
+    need(v.loc()[0:2] == key("PEWTER_CITY"), f"in Pewter, at {v.loc()}")
+    v.tick(60)
+    v.shot("s2_pewter_arrive")
+    save("s16_pewter")
+
+
+def seg2_pewter_town():
+    load("s16_pewter")
+    # Pokecenter heal
+    enter_door(13, 25, "PEWTER_POKECENTER_1F")
+    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    # east exit guard: blocked without the Boulder Badge
+    v.walk_to(34, 17)
+    v.hold("right", 6)
+    ok = wait_text("徽章", 600)
+    v.shot("s2_pewter_guard"); p1.dump_screen("guard")
+    mash_text(tag="guard")
+    v.tick(60)
+    x = where()[1]
+    log(f"east guard: text={ok} x after={x}")
+    need(ok and x < 35, "east guard blocks without badge")
+    # museum ticket
+    m0 = money()
+    enter_door(14, 7, "PEWTER_MUSEUM_1F")
+    v.shot("s2_museum_1f")
+    v.walk_to(10, 5)
+    v.hold("up", 6)
+    need(wait_text("門票", 600) or wait_text("元", 300), "museum ticket text")
+    for _ in range(40):
+        if v.yes_no_visible():
+            break
+        v.tap("a", 3, 10)
+    v.shot("s2_museum_ticket"); p1.dump_screen("ticket")
+    need(v.yes_no_visible(), "ticket yes/no")
+    v.tap("a", 4, 30)
+    mash_text(tag="museum")
+    need(p1.event_set("EVENT_PEWTER_MUSEUM_PAID") and money() == m0 - 50, f"paid 50 ({m0} -> {money()})")
+    log(f"museum paid: {m0} -> {money()}")
+    talk_and_capture(12, 4, "museum", "s2_museum_scientist")
+    # look at a fossil display (bg events) and the 2F
+    v.walk_to(7, 6)
+    v.hold("down", 12)
+    if v.wait_map(*key("PEWTER_MUSEUM_2F"), timeout=300):
+        v.tick(40); v.shot("s2_museum_2f")
+        talk_and_capture(7, 5, "museum2f", "s2_museum_2f_talk")
+        v.walk_to(7, 6); v.hold("down", 12)
+        need(v.wait_map(*key("PEWTER_MUSEUM_1F"), timeout=300), "back to 1F")
+        v.tick(40)
+    for x in (10, 11):
+        if v.walk_to(x, 6, timeout_repath=6):
+            break
+    v.hold("down", 20)
+    need(v.wait_map(*key("PEWTER_CITY"), timeout=500), "museum exit")
+    v.tick(40)
+    save("s17_pewter_town")
+
+
+def seg2_gym():
+    load("s17_pewter_town")
+    m0 = money()
+    enter_door(16, 17, "PEWTER_GYM")
+    v.tick(30); v.shot("s2_gym_entry")
+    talk_and_capture(7, 10, "gym_guide", "s2_gym_guide")
+    # camper (sight 5) then Brock
+    interact(3, 6, tag="camper")
+    log(f"camper beaten: {p1.event_set('EVENT_BEAT_PEWTER_GYM_JR_TRAINER')}")
+    m1 = money()
+    v.walk_to(4, 2)
+    v.hold("up", 3); v.tick(8)
+    v.tap("a", 4, 60); v.tick(60)
+    v.shot("s2_brock_intro"); p1.dump_screen("brock intro")
+    r = mash_text(max_frames=20000, tag="brock")
+    v.tick(60)
+    lv, hp, mhp, _, _ = party()
+    badges = M(A("wKantoBadges"))
+    log(f"after Brock: r={r} badges={badges:08b} TM34={tm_count(34)} money {m0}->{m1}->{money()} L{lv} HP {hp}/{mhp}")
+    need(p1.event_set("EVENT_BEAT_BROCK_GEN1"), "beat Brock")
+    need(badges & 1, "Boulder Badge")
+    need(tm_count(34) == 1 and p1.event_set("EVENT_GOT_TM34_PEWTER"), "TM34 in bag")
+    v.shot("s2_brock_after")
+    save("s18_brock")
+
+
+def seg2_rematch():
+    load("s18_brock")
+    m0, tm0, b0 = money(), tm_count(34), M(A("wKantoBadges"))
+    # heal first so the rematch is a fair test
+    v.walk_to(4, 12); v.hold("down", 16)
+    need(v.wait_map(*key("PEWTER_CITY"), timeout=500), "gym exit")
+    v.tick(40)
+    enter_door(13, 25, "PEWTER_POKECENTER_1F")
+    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    m0 = money()
+    enter_door(16, 17, "PEWTER_GYM")
+    v.walk_to(4, 2)
+    v.hold("up", 3); v.tick(8)
+    v.tap("a", 4, 30)
+    for _ in range(80):
+        if v.yes_no_visible():
+            break
+        note_dialogue("rematch")
+        v.tap("a", 3, 12)
+    v.shot("s2_rematch_ask"); p1.dump_screen("rematch ask")
+    need(v.yes_no_visible(), "rematch yes/no")
+    v.tap("a", 4, 30)
+    enemy_lv = []
+    for _ in range(400):
+        if v.in_battle():
+            v.tick(200)
+            enemy_lv.append((M(A("wEnemyMonSpecies")), M(A("wEnemyMonLevel"))))
+            break
+        v.tap("a", 3, 12)
+    fight_battle()
+    mash_text(max_frames=6000, tag="rematch")
+    log(f"rematch: enemy lead {enemy_lv}; money {m0} -> {money()}; TM34 {tm0}->{tm_count(34)}; badges {b0:08b}->{M(A('wKantoBadges')):08b}")
+    need(money() > m0 and tm_count(34) == tm0 and M(A("wKantoBadges")) == b0, "rematch: prize money only")
+    v.shot("s2_rematch_done")
+    save("s19_rematch")
 
 if __name__ == "__main__":
     globals()[sys.argv[1]]()

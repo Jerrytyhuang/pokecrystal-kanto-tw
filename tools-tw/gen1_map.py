@@ -96,6 +96,14 @@ def main():
                     clone_idx[key] = 0x80 + len(clones[ts])
                     clones[ts].append((blk[b], list(ov)))
                 blk[b] = clone_idx[key]
+        # Crystal treats block $00 as "border" (LoadMetatiles, GetCoordTileCollision),
+        # so a real Gen 1 block 0 is moved to a clone.
+        if 0 in blk:
+            key = (ts, 0, (None, None, None, None))
+            if key not in clone_idx:
+                clone_idx[key] = 0x80 + len(clones[ts])
+                clones[ts].append((0, [None] * 4))
+            blk = bytearray(clone_idx[key] if b == 0 else b for b in blk)
         (ROOT / "maps/gen1" / f"{label}.blk").write_bytes(bytes(blk))
         plans[g1] = (label, w, h, warps, bgs, objs)
     for ts in T.TILESETS:
