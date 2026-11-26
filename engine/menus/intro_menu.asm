@@ -533,10 +533,10 @@ Continue_LoadMenuHeader:
 .MenuData_Dex:
 	db 0 ; flags
 	db 4 ; items
-	db "PLAYER@"
-	db "BADGES@"
-	db "#DEX@"
-	db "TIME@"
+	db "主角@"
+	db "徽章@"
+	db "圖鑑@"
+	db "時間@"
 
 .MenuHeader_NoDex:
 	db MENU_BACKUP_TILES ; flags
@@ -547,10 +547,10 @@ Continue_LoadMenuHeader:
 .MenuData_NoDex:
 	db 0 ; flags
 	db 4 ; items
-	db "PLAYER <PLAYER>@"
-	db "BADGES@"
+	db "主角  <PLAYER>@"
+	db "徽章@"
 	db " @"
-	db "TIME@"
+	db "時間@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
