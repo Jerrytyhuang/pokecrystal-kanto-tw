@@ -403,8 +403,12 @@ def seg2_options():
     v.shot("s2_options_after"); p1.dump_screen("options after")
     v.tap("b", 4, 30)
     need(wait_text("關閉", 600), "back to start menu")
-    need(p1.menu_select("關閉"), "close menu")
-    settle(30)
+    for _ in range(5):
+        v.tap("b", 4, 30)
+        settle(20)
+        if not screen_has("關閉"):
+            break
+    need(not screen_has("關閉"), "close menu")
     opt = M(A("wOptions"))
     log(f"wOptions = {opt:08b}")
     save("s12b_options")

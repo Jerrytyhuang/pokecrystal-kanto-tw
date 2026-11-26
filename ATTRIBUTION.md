@@ -31,6 +31,32 @@ a fan game patch.
 12×12 漢字點陣來自 Fusion Pixel 12px 等寬正體中文點陣字型（SIL OFL 1.1）。
 授權全文見 `tools-tw/fonts/OFL-fusion-pixel.txt`。
 
+## Fusion Pixel 8px monospaced zh_TW (SIL Open Font License 1.1)
+
+The few Chinese labels baked into menu graphics (`gfx/pack/pack_menu.png`
+口袋／道具, `gfx/trainer_card/card_status.png` 狀態,
+`gfx/trainer_card/trainer_card.png` 編號, `gfx/pokedex/pokedex.png` bottom bar)
+were redrawn by `tools-tw/redraw_gfx_labels.py` from the Fusion Pixel 8px
+monospaced Traditional Chinese font
+(`tools-tw/fonts/fusion-pixel-8px-monospaced-zh_tw.bdf`), same OFL 1.1 terms.
+
+選單圖片內建的少數中文標籤（口袋、道具、狀態、編號、圖鑑底列）以 Fusion Pixel 8px
+等寬正體中文重繪（SIL OFL 1.1）。
+
+## pret/pokeyellow and pret/pokered (Gen 1 maps)
+
+The round-1 ("初代") Kanto maps — Viridian City, Route 2, Viridian Forest,
+Pewter City, the Pewter Gym, Museum, gates and their blocksets / object data —
+are converted at build time by `tools-tw/gen1_map.py` from the pret
+disassemblies of Pokémon Yellow / Red (pret/pokeyellow, pret/pokered).
+Trainer parties and levels for these maps follow the Yellow data. The
+Gen 1 sprite colours used for the Crystal "Red" player sprites follow the
+public pokered-gbc colourisation palettes as reference.
+
+一週目（初代）關都地圖（常青市、2 號道路、常青森林、尼比市、尼比道館、博物館與關口）
+在組建時由 `tools-tw/gen1_map.py` 從 pret/pokeyellow／pokered 反組譯資料轉換；
+訓練家隊伍與等級依黃版資料。
+
 ## 52poke name tables (CC BY-NC-SA 3.0)
 
 Official Traditional Chinese (Taiwan) names for Pokémon, people, places,
