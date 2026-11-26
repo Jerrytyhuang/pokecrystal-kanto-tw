@@ -155,6 +155,14 @@
   保持原版 checksum 與配置。
 * 驗證：用 PKHeX.Core（dotnet）或依 PKHeX Gen 2 文件寫的解析器讀存檔，
   檢查 checksum、玩家名、隊伍種族／等級／招式。
+* 捕獲資料：一、二週目（初代地圖）的捕捉與贈送寶可夢**不寫捕獲地點／等級**
+  （兩個 byte 都是 0，跟金銀版出身的寶可夢一樣），因為這些遭遇在水晶版遭遇表裡不存在，
+  寫入會被 PKHeX 判為不合法。三週目（金銀關都）照水晶原版寫入。
+  實作：`engine/pokemon/caught_data.asm` 的 `KantoTW_BlankCaughtData`。
+* 已驗證（PKHeX.Core 26.10.18，`/workspace/pkhex-check`）：打完小剛＋再戰後存檔，
+  兩組 checksum 有效、OT `RED`、勁敵 `BLUE`、皮卡丘 `PIKACHU`、LegalityAnalysis 合法；
+  遊戲內「繼續」後中文名（小智／小茂／皮皮）完整還原。
+* 尚未涵蓋：電腦箱子、培育屋、名人堂的中文暱稱（存檔時會變成英文備援名，不會損壞）。
 
 ---
 
