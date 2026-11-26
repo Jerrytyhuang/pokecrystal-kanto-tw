@@ -5358,35 +5358,36 @@ MoveSelectionScreen:
 	xor a
 	ldh [hBGMapMode], a
 
-	hlcoord 4, 17 - NUM_MOVES - 1
-	ld b, 4
+	; TW: 12px glyphs need two tile rows per move
+	hlcoord 4, 8
+	ld b, 8
 	ld c, 14
 	ld a, [wMoveSelectionMenuType]
 	cp $2
 	jr nz, .got_dims
-	hlcoord 4, 17 - NUM_MOVES - 1 - 4
-	ld b, 4
+	hlcoord 4, 4
+	ld b, 8
 	ld c, 14
 .got_dims
 	call Textbox
 
-	hlcoord 6, 17 - NUM_MOVES
+	hlcoord 6, 9
 	ld a, [wMoveSelectionMenuType]
 	cp $2
 	jr nz, .got_start_coord
-	hlcoord 6, 17 - NUM_MOVES - 4
+	hlcoord 6, 5
 .got_start_coord
-	ld a, SCREEN_WIDTH
+	ld a, 2 * SCREEN_WIDTH
 	ld [wListMovesLineSpacing], a
 	predef ListMoves
 
 	ld b, 5
 	ld a, [wMoveSelectionMenuType]
 	cp $2
-	ld a, 17 - NUM_MOVES
+	ld a, 9
 	jr nz, .got_default_coord
 	ld b, 5
-	ld a, 17 - NUM_MOVES - 4
+	ld a, 5
 
 .got_default_coord
 	ld [w2DMenuCursorInitY], a
@@ -5427,7 +5428,7 @@ MoveSelectionScreen:
 	ld [w2DMenuFlags1], a
 	xor a
 	ld [w2DMenuFlags2], a
-	ld a, $10
+	ld a, $20 ; two rows per move
 	ld [w2DMenuCursorOffsets], a
 .menu_loop
 	ld a, [wMoveSelectionMenuType]
@@ -5445,8 +5446,8 @@ MoveSelectionScreen:
 	ld a, [wSwappingMove]
 	and a
 	jr z, .interpret_joypad
-	hlcoord 5, 13
-	ld bc, SCREEN_WIDTH
+	hlcoord 5, 9
+	ld bc, 2 * SCREEN_WIDTH
 	dec a
 	call AddNTimes
 	ld [hl], '▷'
@@ -5644,9 +5645,10 @@ MoveInfoBox:
 	xor a
 	ldh [hBGMapMode], a
 
-	hlcoord 0, 8
-	ld b, 3
-	ld c, 9
+	; TW: drawn top-right (over the enemy pic) with 2-row line spacing
+	hlcoord 10, 1
+	ld b, 5
+	ld c, 8
 	call Textbox
 	call MobileTextBorder
 
@@ -5661,7 +5663,7 @@ MoveInfoBox:
 	cp b
 	jr nz, .not_disabled
 
-	hlcoord 1, 10
+	hlcoord 11, 4
 	ld de, .Disabled
 	call PlaceString
 	jr .done
@@ -5695,17 +5697,17 @@ MoveInfoBox:
 	ld [wStringBuffer1], a
 	call .PrintPP
 
-	hlcoord 1, 9
+	hlcoord 11, 2
 	ld de, .Type
 	call PlaceString
 
-	hlcoord 7, 11
+	hlcoord 15, 6
 	ld [hl], '/'
 
 	callfar UpdateMoveData
 	ld a, [wPlayerMoveStruct + MOVE_ANIM]
 	ld b, a
-	hlcoord 2, 10
+	hlcoord 12, 4
 	predef PrintMoveType
 
 .done
@@ -5717,11 +5719,11 @@ MoveInfoBox:
 	db "屬性/@"
 
 .PrintPP:
-	hlcoord 5, 11
+	hlcoord 13, 6
 	ld a, [wLinkMode] ; What's the point of this check?
 	cp LINK_MOBILE
 	jr c, .ok
-	hlcoord 5, 11
+	hlcoord 13, 6
 .ok
 	push hl
 	ld de, wStringBuffer1

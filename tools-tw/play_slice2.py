@@ -1,0 +1,426 @@
+#!/usr/bin/env python3
+"""Slice 2 joypad-only playthrough: Route 2 -> Viridian Forest -> Pewter ->
+Brock (+ rematch).  Save states are checkpoints only; no RAM writes.
+
+Usage: play_slice2.py <segment>
+"""
+from __future__ import annotations
+import os, sys
+sys.argv = [sys.argv[0]] + sys.argv[1:]
+import play_slice1 as p1
+v = p1.v
+pb = p1.pb
+save, load, need, settle = p1.save, p1.load, p1.need, p1.settle
+screen_text, screen_has, wait_text = p1.screen_text, p1.screen_has, p1.wait_text
+note_dialogue, DIALOGUE, ORPHANS = p1.note_dialogue, p1.DIALOGUE, p1.ORPHANS
+
+M = lambda a: pb.memory[a]
+A = lambda n: v.addr(n)
+# move ids
+THUNDERSHOCK, GROWL, TAIL_WHIP, THUNDER_WAVE, QUICK_ATTACK, DOUBLE_TEAM, SLAM, THUNDERBOLT = 84, 45, 39, 86, 98, 104, 21, 85
+FORGET_ORDER = [GROWL, TAIL_WHIP, THUNDER_WAVE, THUNDERSHOCK, QUICK_ATTACK, DOUBLE_TEAM, SLAM]
+GROUND, ROCK, FLYING, GHOST = 4, 5, 2, 8
+STATS = {"battles": 0, "trainer_battles": 0, "learned": [], "levels": []}
+LOG = []
+
+
+def log(msg):
+    print("  " + msg, flush=True)
+    LOG.append(msg)
+
+
+def party():
+    lv = M(0xdcfe)
+    hp = M(0xdd01) * 256 + M(0xdd02)
+    mhp = M(0xdd03) * 256 + M(0xdd04)
+    moves = [M(0xdce1 + i) for i in range(4)]
+    pp = [M(0xdcf6 + i) & 0x3f for i in range(4)]
+    return lv, hp, mhp, moves, pp
+
+
+def money():
+    b = [M(0xd84e + i) for i in range(3)]
+    return b[0] * 65536 + b[1] * 256 + b[2]
+
+
+def textbox_up():
+    return v.tile_at(0, 12) == 0x79
+
+
+def move_menu_visible():
+    return v.tile_at(4, 8) == 0x79 and v.tile_at(19, 17) == 0x7e
+
+
+def choose_move(brock=False, state={}):
+    moves = [M(A("wBattleMonMoves") + i) for i in range(4)]
+    pp = [M(A("wBattleMonPP") + i) & 0x3f for i in range(4)]
+    t1, t2 = M(A("wEnemyMonType1")), M(A("wEnemyMonType2"))
+    types = {t1, t2}
+    have = {m: i for i, m in enumerate(moves) if m and pp[i] > 0}
+    eva = M(A("wPlayerEvaLevel"))  # 7 = neutral
+    if (GROUND in types or ROCK in types):
+        if DOUBLE_TEAM in have and eva < 7 + 3:
+            return have[DOUBLE_TEAM]
+        for m in (SLAM, QUICK_ATTACK):
+            if m in have:
+                return have[m]
+    else:
+        if FLYING in types and THUNDERSHOCK in have:
+            return have[THUNDERSHOCK]
+        for m in (SLAM, THUNDERSHOCK, QUICK_ATTACK):
+            if m in have:
+                return have[m]
+    for m in moves:
+        if m in have and m not in (GROWL, TAIL_WHIP, THUNDER_WAVE, DOUBLE_TEAM):
+            return have[m]
+    return next(iter(have.values()), 0)
+
+
+def menu_cursor_to(idx, max_moves=8):
+    """1-based wMenuCursorY -> idx (1-based)."""
+    for _ in range(max_moves):
+        cy = M(A("wMenuCursorY"))
+        if cy == idx:
+            return True
+        v.tap("down" if cy < idx else "up", 3, 10)
+    return M(A("wMenuCursorY")) == idx
+
+
+def handle_yes_no(tag):
+    txt = "".join(screen_text())
+    if "忘記舊招式" in txt or "最多只能記住" in txt or "要忘記" in txt and "學習" in txt:
+        log(f"learn-move prompt: yes ({tag})")
+        v.tap("a", 4, 30)  # YES is the default
+        # "要忘記哪個招式？" then a move list
+        for _ in range(60):
+            if "哪個招式" in "".join(screen_text()):
+                break
+            v.tap("a", 3, 10)
+        settle(30)
+        moves = [M(0xdce1 + i) for i in range(4)]
+        victim = next(m for m in FORGET_ORDER if m in moves)
+        idx = moves.index(victim) + 1
+        menu_cursor_to(idx)
+        v.shot(f"s2_forget_{len(STATS['learned'])}")
+        v.tap("a", 4, 40)
+        STATS["learned"].append((party()[0], victim))
+        log(f"  forgot move {victim} (slot {idx})")
+        return
+    if "放棄學習" in txt:
+        v.tap("a", 4, 30)
+        return
+    if "要換" in txt:
+        log("switch prompt: no")
+        v.tap("b", 4, 30)
+        return
+    v.shot("s2_unknown_yesno")
+    log(f"unknown yes/no: {txt[-60:]}")
+    v.tap("b", 4, 30)
+
+
+def fight_battle(timeout=40000):
+    if not v.in_battle():
+        return False
+    STATS["battles"] += 1
+    start = pb.frame_count
+    trainer = M(A("wBattleMode")) == 2
+    if trainer:
+        STATS["trainer_battles"] += 1
+    lv0 = party()[0]
+    enemy = M(A("wEnemyMonSpecies"))
+    shots = 0
+    while pb.frame_count - start < timeout:
+        if not v.in_battle():
+            v.tick(60)
+            lv, hp, mhp, _, _ = party()
+            if lv != lv0:
+                STATS["levels"].append((STATS["battles"], lv))
+            log(f"battle #{STATS['battles']} {'trainer' if trainer else 'wild'} done in {pb.frame_count-start}f: L{lv} HP {hp}/{mhp}")
+            if hp == 0:
+                v.shot("fail_fainted")
+                v.fail("our Pokemon fainted")
+            return True
+        if p1.battle_menu_visible():
+            if STATS["battles"] == 1 and shots == 0:
+                v.shot("s2_battle_menu"); shots += 1
+            _, hp, mhp, _, _ = party()
+            want = (1, 1)
+            if not trainer and hp * 100 < mhp * 40:
+                want = (2, 2)               # RUN
+                STATS.setdefault("runs", 0)
+                STATS["runs"] += 1
+            for _ in range(6):
+                cy, cx = M(A("wMenuCursorY")), M(A("wMenuCursorX"))
+                if (cy, cx) == want:
+                    break
+                if cy != want[0]:
+                    v.tap("up" if cy > want[0] else "down", 3, 8)
+                else:
+                    v.tap("left" if cx > want[1] else "right", 3, 8)
+            if want == (2, 2) and STATS["runs"] <= 2:
+                v.shot(f"s2_run_{STATS['runs']}")
+            v.tap("a", 3, 20)
+            for _ in range(30):
+                if move_menu_visible():
+                    break
+                v.tick(4)
+            continue
+        if move_menu_visible():
+            idx = choose_move() + 1
+            menu_cursor_to(idx)
+            if trainer and shots < 3:
+                v.shot(f"s2_moves_{STATS['trainer_battles']}_{shots}"); shots += 1
+            v.tap("a", 3, 20)
+            continue
+        if v.yes_no_visible():
+            handle_yes_no(f"battle {STATS['battles']}")
+            continue
+        if screen_has("眼前"):
+            v.shot("fail_whiteout")
+            v.fail("whited out")
+        note_dialogue("battle")
+        v.tap("b", 3, 8)
+    v.shot("fail_battle_timeout")
+    v.fail("battle timeout")
+
+
+v.handle_battle = fight_battle
+p1.handle_battle = fight_battle
+
+# --- NPC-aware grids ---------------------------------------------------------
+_orig_grid = v.map_grid
+
+
+def live_npcs():
+    out = set()
+    base = A("wObjectStructs")
+    px, py = M(A("wXCoord")), M(A("wYCoord"))
+    for i in range(1, 13):
+        o = base + i * 0x28
+        if M(o) == 0:
+            continue
+        x, y = M(o + 0x10) - 4, M(o + 0x11) - 4
+        if abs(x - px) + abs(y - py) <= 1:
+            continue  # the follower (and anything adjacent) can be swapped/bumped
+        out.add((x, y))
+    return out
+
+
+def npc_grid(key):
+    g = [row[:] for row in _orig_grid(key)]
+    try:
+        for x, y in live_npcs():
+            if 0 <= y < len(g) and 0 <= x < len(g[0]):
+                g[y][x] = "WALL"
+    except Exception:
+        pass
+    return g
+
+
+v.map_grid = npc_grid
+
+_orig_step = v.step_dir
+
+
+def step_dir(dx, dy, timeout=10):
+    for _ in range(40):
+        if v.in_battle():
+            fight_battle()
+        elif v.yes_no_visible():
+            handle_yes_no("overworld")
+        elif textbox_up() and M(A("wScriptRunning")):
+            note_dialogue("walk")
+            v.tap("b", 3, 10)
+        else:
+            break
+    return _orig_step(dx, dy, timeout)
+
+
+v.step_dir = step_dir
+p1.step_dir = step_dir
+
+
+def mash_text(max_frames=3000, tag="t"):
+    i = 0
+    while i < max_frames:
+        if v.in_battle():
+            fight_battle(); i = 0; continue
+        if v.yes_no_visible():
+            return "yesno"
+        if p1.script_idle() and i > 60:
+            v.tick(30)
+            if p1.script_idle():
+                return "idle"
+        note_dialogue(tag)
+        v.tap("a", 3, 12)
+        i += 15
+    return "timeout"
+
+
+def where():
+    g, n, x, y, _ = v.loc()
+    return (g, n), x, y
+
+
+def key(const):
+    g, n, _, _ = v.CONSTS[const]
+    return (g, n)
+
+
+def enter_door(x, y, dest_const, below=True, timeout=600):
+    """Walk to the tile in front of a door and step into it."""
+    tx, ty = (x, y + 1) if below else (x, y - 1)
+    for t in range(6):
+        if v.walk_to(tx, ty, timeout_repath=10):
+            break
+        v.tick(30)
+    else:
+        v.fail(f"door approach {x},{y}")
+    step_dir(0, -1 if below else 1)
+    if not v.wait_map(*key(dest_const), timeout=timeout):
+        v.hold("up" if below else "down", 16)
+        if not v.wait_map(*key(dest_const), timeout=timeout):
+            v.fail(f"enter {dest_const}, at {v.loc()}")
+    v.tick(40)
+
+
+def exit_bottom(dest_const, xs=(3, 2, 4)):
+    for x in xs:
+        if v.walk_to(x, 7, timeout_repath=6):
+            break
+    v.hold("down", 20)
+    if not v.wait_map(*key(dest_const), timeout=500):
+        v.fail(f"exit to {dest_const}, at {v.loc()}")
+    v.tick(40)
+
+
+def heal_at_center(center_const, city_const):
+    """Inside a Pokecenter 1F: talk to the nurse and accept healing."""
+    need(v.loc()[0:2] == key(center_const), f"in {center_const}")
+    if not v.walk_to(3, 3):
+        v.fail("nurse counter")
+    v.hold("up", 4); v.tick(8)
+    v.tap("a", 4, 20)
+    r = mash_text(tag="nurse")
+    need(r == "yesno", f"nurse yes/no ({r})")
+    v.shot("s2_nurse_ask")
+    v.tap("a", 4, 30)
+    r = mash_text(max_frames=4000, tag="nurse")
+    lv, hp, mhp, _, pp = party()
+    need(hp == mhp, f"healed {hp}/{mhp}")
+    log(f"healed at {center_const}: HP {hp}/{mhp} PP {pp}")
+    exit_bottom(city_const)
+
+
+# --- segments ------------------------------------------------------------------
+
+def need_heal(frac=0.5):
+    lv, hp, mhp, moves, pp = party()
+    attack_pp = sum(p for m, p in zip(moves, pp) if m in (THUNDERSHOCK, QUICK_ATTACK, SLAM))
+    return hp < mhp * frac or attack_pp < 6
+
+
+def route2_to_viridian_center():
+    need(v.loc()[0:2] == key("ROUTE_2"), "on route 2")
+    if not p1.walk_off_robust("S", prefer_x=8, tries=8):
+        v.fail("route 2 -> viridian")
+    need(v.loc()[0:2] == key("VIRIDIAN_CITY"), f"viridian, got {v.loc()}")
+    enter_door(23, 25, "VIRIDIAN_POKECENTER_1F")
+    heal_at_center("VIRIDIAN_POKECENTER_1F", "VIRIDIAN_CITY")
+    if not p1.walk_off_robust("N", prefer_x=19, tries=10):
+        v.fail("viridian -> route 2")
+    need(v.loc()[0:2] == key("ROUTE_2"), f"route 2, got {v.loc()}")
+
+
+def grind(target_level, spots, heal):
+    """Pace in tall grass until target_level; heal via heal() when low."""
+    t0 = pb.frame_count
+    i = 0
+    while party()[0] < target_level:
+        if pb.frame_count - t0 > 900000:
+            v.fail(f"grind timeout at L{party()[0]}")
+        if need_heal():
+            heal()
+            continue
+        x, y = spots[i % len(spots)]
+        i += 1
+        v.walk_to(x, y, timeout_repath=4)
+        if i % 40 == 0:
+            log(f"grind: L{party()[0]} after {STATS['battles']} battles, frame {pb.frame_count}")
+    log(f"grind done: L{party()[0]} moves {party()[3]}")
+
+
+def seg2_options():
+    """Text speed fast + battle scene off through the real options menu."""
+    load("s12_route2")
+    v.tap("start", 6, 30)
+    need(wait_text("關閉"), "start menu")
+    settle(30)
+    need(p1.menu_select("設定"), "options")
+    settle(60)
+    v.shot("s2_options_before"); p1.dump_screen("options before")
+    v.tap("left", 4, 20)            # text speed: mid -> fast
+    v.tap("down", 4, 20)
+    v.tap("right", 4, 20)           # battle scene -> off
+    settle(20)
+    v.shot("s2_options_after"); p1.dump_screen("options after")
+    v.tap("b", 4, 30)
+    need(wait_text("關閉", 600), "back to start menu")
+    need(p1.menu_select("關閉"), "close menu")
+    settle(30)
+    opt = M(A("wOptions"))
+    log(f"wOptions = {opt:08b}")
+    save("s12b_options")
+
+
+def seg2_grind_route2():
+    load("s12b_options")
+    log(f"start: party {party()} money {money()}")
+    # Gen 1 Route 2: grass patch just south of the forest gate
+    spots = [(4, 48), (9, 48), (9, 51), (4, 51)]
+    grind(int(os.environ.get("KTW_GRIND_LV", "12")), spots, route2_to_viridian_center)
+    if need_heal(0.9):
+        route2_to_viridian_center()
+    v.shot("s2_grind_done")
+    save("s13_route2_grind")
+
+
+def seg2_forest():
+    load("s13_route2_grind")
+    enter_door(3, 43, "VIRIDIAN_FOREST_SOUTH_GATE")
+    v.shot("s2_south_gate")
+    # talk to the gate girl (TW text check)
+    if v.walk_to(7, 4):
+        v.hold("right", 4); v.tap("a", 4, 20); mash_text(tag="south_gate")
+    if not v.walk_to(4, 1) and not v.walk_to(5, 1):
+        v.fail("south gate top")
+    v.hold("up", 20)
+    need(v.wait_map(*key("VIRIDIAN_FOREST"), timeout=500), "enter forest")
+    v.tick(40)
+    v.shot("s2_forest_entry")
+    save("s14_forest_entry")
+    # walk the Gen 1 forest: visit each trainer's line of sight, then exit north
+    route = [(16, 40), (25, 34), (28, 33), (27, 20), (28, 19), (14, 17), (3, 19), (3, 28), (3, 41), (2, 30), (1, 30), (2, 6), (2, 1)]
+    for (x, y) in route:
+        if v.in_battle():
+            fight_battle()
+        ok = v.walk_to(x, y, timeout_repath=10)
+        log(f"forest waypoint {(x, y)} ok={ok} at {v.loc()} L{party()[0]} HP {party()[1]}/{party()[2]}")
+        if party()[1] < party()[2] * 0.3:
+            log("low HP in forest")
+    beaten = [p1.event_set(f"EVENT_BEAT_VF_{n}") for n in ("BUG_CATCHER_1", "BUG_CATCHER_2", "BUG_CATCHER_3", "BUG_CATCHER_4", "LASS")]
+    log(f"forest trainers beaten: {beaten}")
+    v.shot("s2_forest_exit")
+    v.hold("up", 20)
+    need(v.wait_map(*key("VIRIDIAN_FOREST_NORTH_GATE"), timeout=500), f"north gate, at {v.loc()}")
+    v.tick(40)
+    save("s15_north_gate")
+
+
+if __name__ == "__main__":
+    globals()[sys.argv[1]]()
+    print("  STATS", STATS)
+    for line, tag in DIALOGUE.items():
+        print(f"  [dialogue {tag}] {line}")
+    if ORPHANS:
+        print("  stray tiles:", ORPHANS)

@@ -96,24 +96,24 @@ _NameRaterNamedText::
 
 Text_Gained::
 	text_ram wStringBuffer1
-	text " gained@"
+	text "獲得了@"
 	text_end
 
 _BoostedExpPointsText::
-; BUG: Five-digit experience gain is printed incorrectly (see docs/bugs_and_glitches.md)
+	; BUG: Five-digit experience gain is printed incorrectly (see docs/bugs_and_glitches.md)
 	text_start
-	line "a boosted"
-	cont "@"
+	line "加成後的@"
 	text_decimal wStringBuffer2, 2, 4
-	text " EXP. Points!"
+	text_start
+	cont "點經驗值！"
 	prompt
 
 _ExpPointsText::
-; BUG: Five-digit experience gain is printed incorrectly (see docs/bugs_and_glitches.md)
+	; BUG: Five-digit experience gain is printed incorrectly (see docs/bugs_and_glitches.md)
 	text_start
 	line "@"
 	text_decimal wStringBuffer2, 2, 4
-	text " EXP. Points!"
+	text "點經驗值！"
 	prompt
 
 _GoMonText::
@@ -125,23 +125,23 @@ _DoItMonText::
 	text_end
 
 _GoForItMonText::
-	text "Go for it,"
+	text "加油！"
 	line "@"
 	text_end
 
 _YourFoesWeakGetmMonText::
-	text "Your foe's weak!"
-	line "Get'm, @"
+	text "對手很虛弱了！"
+	line "上吧！@"
 	text_end
 
 _BattleMonNicknameText::
 	text_ram wBattleMonNickname
-	text "!"
+	text "！"
 	done
 
 _BattleMonNickCommaText::
 	text_ram wBattleMonNickname
-	text ",@"
+	text "，@"
 	text_end
 
 _ThatsEnoughComeBackText::
@@ -172,44 +172,41 @@ _BootedHMText::
 	prompt
 
 _ContainedMoveText::
-	text "It contained"
+	text "裡面記錄著"
 	line "@"
 	text_ram wStringBuffer2
-	text "."
-
-	para "Teach @"
+	text "。"
+	para "要把@"
 	text_ram wStringBuffer2
 	text_start
-	line "to a #MON?"
+	line "教給寶可夢嗎？"
 	done
 
 _TMHMNotCompatibleText::
 	text_ram wStringBuffer2
-	text " is"
-	line "not compatible"
-	cont "with @"
+	text_start
+	line "和@"
 	text_ram wStringBuffer1
-	text "."
-
-	para "It can't learn"
+	text_start
+	cont "不相容。"
+	para "無法學會"
 	line "@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _NoRoomTMHMText::
-	text "You have no room"
-	line "for any more"
-	cont "@"
+	text "已經放不下更多的"
+	line "@"
 	text_ram wStringBuffer1
-	text "S."
+	text "了。"
 	prompt
 
 _ReceivedTMHMText::
-	text "You received"
+	text "得到了"
 	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	prompt
 
 _MysteryGiftCanceledText::
@@ -292,24 +289,23 @@ _NameCardLinkCommErrorText::
 	prompt
 
 _BadgeRequiredText::
-	text "Sorry! A new BADGE"
-	line "is required."
+	text "抱歉！需要新的"
+	line "徽章才行。"
 	prompt
 
 _CantUseItemText::
-	text "Can't use that"
-	line "here."
+	text "這裡不能使用。"
 	prompt
 
 _UseCutText::
 	text_ram wStringBuffer2
-	text " used"
-	line "CUT!"
+	text_start
+	line "使用了居合斬！"
 	prompt
 
 _CutNothingText::
-	text "There's nothing to"
-	line "CUT here."
+	text "這裡沒有可以"
+	line "砍的東西。"
 	prompt
 
 _BlindingFlashText::
@@ -364,8 +360,8 @@ _UseDigText::
 	done
 
 _UseEscapeRopeText::
-	text "<PLAYER> used an"
-	line "ESCAPE ROPE."
+	text "<PLAYER>使用了"
+	line "離洞繩。"
 	done
 
 _CantUseDigText::
@@ -374,8 +370,8 @@ _CantUseDigText::
 	done
 
 _TeleportReturnText::
-	text "Return to the last"
-	line "#MON CENTER."
+	text "回到上一個"
+	line "寶可夢中心。"
 	done
 
 _CantUseTeleportText::
@@ -494,34 +490,33 @@ _UnusedNothingHereText::
 	prompt
 
 _CantGetOffBikeText::
-	text "You can't get off"
-	line "here!"
+	text "這裡不能"
+	line "下車！"
 	done
 
 _GotOnBikeText::
-	text "<PLAYER> got on the"
+	text "<PLAYER>騎上了"
 	line "@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	done
 
 _GotOffBikeText::
-	text "<PLAYER> got off"
-	line "the @"
+	text "<PLAYER>跳下了"
+	line "@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	done
 
 _AskCutText::
-	text "This tree can be"
-	line "CUT!"
-
-	para "Want to use CUT?"
+	text "這棵樹可以"
+	line "用居合斬砍掉！"
+	para "要使用居合斬嗎？"
 	done
 
 _CanCutText::
-	text "This tree can be"
-	line "CUT!"
+	text "這棵樹可以"
+	line "用居合斬砍掉！"
 	done
 
 _FoundItemText::
@@ -544,28 +539,25 @@ _WhitedOutText::
 	done
 
 _ItemfinderItemNearbyText::
-	text "Yes! ITEMFINDER"
-	line "indicates there's"
-	cont "an item nearby."
+	text "有反應！附近"
+	line "有道具！"
 	prompt
 
 _ItemfinderNopeText::
-	text "Nope! ITEMFINDER"
-	line "isn't responding."
+	text "沒有反應。"
 	prompt
 
 _PoisonFaintText::
 	text_ram wStringBuffer3
 	text_start
-	line "fainted!"
+	line "倒下了！"
 	prompt
 
 _PoisonWhiteoutText::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
-
-	para "<PLAYER> whited"
-	line "out!"
+	text "<PLAYER>已經沒有"
+	line "能戰鬥的寶可夢了！"
+	para "<PLAYER>眼前"
+	line "一片空白！"
 	prompt
 
 _UseSweetScentText::
@@ -593,61 +585,59 @@ _UseSacredAshText::
 	done
 
 _AnEggCantHoldAnItemText::
-	text "An EGG can't hold"
-	line "an item."
+	text "蛋不能攜帶"
+	line "道具。"
 	prompt
 
 _PackNoItemText::
-	text "No items."
+	text "沒有道具。"
 	done
 
 _AskThrowAwayText::
-	text "Throw away how"
-	line "many?"
+	text "要丟掉幾個？"
 	done
 
 _AskQuantityThrowAwayText::
-	text "Throw away @"
+	text "要丟掉@"
 	text_decimal wItemQuantityChange, 1, 2
-	text_start
+	text "個"
 	line "@"
 	text_ram wStringBuffer2
-	text "(S)?"
+	text "嗎？"
 	done
 
 _ThrewAwayText::
-	text "Threw away"
+	text "丟掉了"
 	line "@"
 	text_ram wStringBuffer2
-	text "(S)."
+	text "。"
 	prompt
 
 _OakThisIsntTheTimeText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
+	text "大木：<PLAYER>！"
+	line "現在不是使用"
+	cont "這個的時候！"
 	prompt
 
 _YouDontHaveAMonText::
-	text "You don't have a"
-	line "#MON!"
+	text "你沒有寶可夢！"
 	prompt
 
 _RegisteredItemText::
-	text "Registered the"
+	text "登錄了"
 	line "@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _CantRegisterText::
-	text "You can't register"
-	line "that item."
+	text "這個道具"
+	line "不能登錄。"
 	prompt
 
 _AskItemMoveText::
-	text "Where should this"
-	line "be moved to?"
+	text "要移動到"
+	line "哪裡？"
 	done
 
 _PackEmptyText::
@@ -655,8 +645,8 @@ _PackEmptyText::
 	done
 
 _YouCantUseItInABattleText::
-	text "You can't use it"
-	line "in a battle."
+	text "戰鬥中"
+	line "不能使用。"
 	prompt
 
 _AreYouABoyOrAreYouAGirlText::
@@ -665,7 +655,7 @@ _AreYouABoyOrAreYouAGirlText::
 	done
 
 Text_BattleEffectActivate::
-	text "<USER>'s"
+	text "<USER>的"
 	line "@"
 	text_ram wStringBuffer2
 	text_end
@@ -674,15 +664,15 @@ Text_BattleEffectActivate::
 
 _BattleStatWentWayUpText::
 	text_pause
-	text "<SCROLL>went way up!"
+	text "<SCROLL>大幅提升了！"
 	prompt
 
 _BattleStatWentUpText::
-	text " went up!"
+	text "提升了！"
 	prompt
 
 Text_BattleFoeEffectActivate::
-	text "<TARGET>'s"
+	text "<TARGET>的"
 	line "@"
 	text_ram wStringBuffer2
 	text_end
@@ -691,11 +681,11 @@ Text_BattleFoeEffectActivate::
 
 _BattleStatSharplyFellText::
 	text_pause
-	text "<SCROLL>sharply fell!"
+	text "<SCROLL>大幅降低了！"
 	prompt
 
 _BattleStatFellText::
-	text " fell!"
+	text "降低了！"
 	prompt
 
 Text_BattleUser::
@@ -704,32 +694,32 @@ Text_BattleUser::
 
 _BattleMadeWhirlwindText::
 	text_start
-	line "made a whirlwind!"
+	line "颳起了旋風！"
 	prompt
 
 _BattleTookSunlightText::
 	text_start
-	line "took in sunlight!"
+	line "吸收了陽光！"
 	prompt
 
 _BattleLoweredHeadText::
 	text_start
-	line "lowered its head!"
+	line "把頭縮了起來！"
 	prompt
 
 _BattleGlowingText::
 	text_start
-	line "is glowing!"
+	line "發出了光芒！"
 	prompt
 
 _BattleFlewText::
 	text_start
-	line "flew up high!"
+	line "飛到了高空！"
 	prompt
 
 _BattleDugText::
 	text_start
-	line "dug a hole!"
+	line "鑽進了地下！"
 	prompt
 
 _ActorNameText::
@@ -747,7 +737,7 @@ _UsedMove2Text::
 	text_end
 
 _UsedInsteadText::
-	text "instead,"
+	text "改為使用"
 	cont "@"
 	text_end
 
@@ -758,23 +748,23 @@ _MoveNameText::
 	text_end ; unreferenced
 
 _EndUsedMove1Text::
-	text "!"
+	text "！"
 	done
 
 _EndUsedMove2Text::
-	text "!"
+	text "！"
 	done
 
 _EndUsedMove3Text::
-	text "!"
+	text "！"
 	done
 
 _EndUsedMove4Text::
-	text "!"
+	text "！"
 	done
 
 _EndUsedMove5Text::
-	text "!"
+	text "！"
 	done
 
 Text_BreedHuh::
@@ -912,8 +902,9 @@ _MonNumberText:: ; unreferenced
 
 _WasSentToBillsPCText::
 	text_ram wStringBuffer1
-	text " was"
-	line "sent to BILL's PC."
+	text_start
+	line "被送到了正輝的"
+	cont "電腦裡。"
 	prompt
 
 _PCGottaHavePokemonText::
