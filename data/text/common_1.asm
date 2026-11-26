@@ -40,69 +40,67 @@ _HowManyShouldIMakeText::
 _RecoveredSomeHPText::
 	text_ram wStringBuffer1
 	text_start
-	line "recovered @"
+	line "回復了@"
 	text_decimal wCurHPAnimDeltaHP, 2, 3
-	text "HP!"
+	text "ＨＰ！"
 	done
 
 _CuredOfPoisonText::
 	text_ram wStringBuffer1
-	text "'s"
-	line "cured of poison."
+	text_start
+	line "的毒解除了。"
 	done
 
 _RidOfParalysisText::
 	text_ram wStringBuffer1
-	text "'s"
-	line "rid of paralysis."
+	text_start
+	line "的麻痺解除了。"
 	done
 
 _BurnWasHealedText::
 	text_ram wStringBuffer1
-	text "'s"
-	line "burn was healed."
+	text_start
+	line "的灼傷治好了。"
 	done
 
 _WasDefrostedText::
 	text_ram wStringBuffer1
 	text_start
-	line "was defrosted."
+	line "解凍了。"
 	done
 
 _WokeUpText::
 	text_ram wStringBuffer1
 	text_start
-	line "woke up."
+	line "醒過來了。"
 	done
 
 _HealthReturnedText::
 	text_ram wStringBuffer1
-	text "'s"
-	line "health returned."
+	text_start
+	line "恢復了健康。"
 	done
 
 _RevitalizedText::
 	text_ram wStringBuffer1
 	text_start
-	line "is revitalized."
+	line "恢復了精神。"
 	done
 
 _GrewToLevelText::
 	text_ram wStringBuffer1
-	text " grew to"
-	line "level @"
+	text_start
+	line "升到了等級@"
 	text_decimal wCurPartyLevel, 1, 3
-	text "!@"
+	text "！@"
 	sound_dex_fanfare_50_79 ; plays SFX_DEX_FANFARE_50_79, identical to SFX_LEVEL_UP
 	text_promptbutton
 	text_end
 
-	text_end ; unreferenced
-
 _CameToItsSensesText::
 	text_ram wStringBuffer1
-	text " came"
-	line "to its senses."
+	text_start
+	line "恢復了理智。"
 	done
 
 _EnterNewPasscodeText::
@@ -1309,10 +1307,10 @@ _RepelWoreOffText::
 	done
 
 _PlayerFoundItemText::
-	text "<PLAYER> found"
+	text "<PLAYER>找到了"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 _ButNoSpaceText::

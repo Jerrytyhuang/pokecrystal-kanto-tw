@@ -446,25 +446,24 @@ _CongratulationsYourPokemonText::
 
 _EvolvedIntoText::
 	text_start
-
-	para "evolved into"
+	para "進化成了"
 	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	done
 
 _StoppedEvolvingText::
-	text "Huh? @"
+	text "咦？@"
 	text_ram wStringBuffer2
 	text_start
-	line "stopped evolving!"
+	line "停止進化了！"
 	prompt
 
 _EvolvingText::
-	text "What? @"
+	text "什麼？@"
 	text_ram wStringBuffer2
 	text_start
-	line "is evolving!"
+	line "要進化了！"
 	done
 
 _MartHowManyText::
@@ -927,83 +926,76 @@ _ClearAllSaveDataText::
 
 _LearnedMoveText::
 	text_ram wMonOrItemNameBuffer
-	text " learned"
+	text "學會了"
 	line "@"
 	text_ram wStringBuffer2
-	text "!@"
+	text "！@"
 	sound_dex_fanfare_50_79
 	text_promptbutton
 	text_end
 
-	text_end ; unreferenced
-
 _MoveAskForgetText::
-	text "Which move should"
-	next "be forgotten?"
+	text "要忘記"
+	next "哪個招式？"
 	done
 
 _StopLearningMoveText::
-	text "Stop learning"
+	text "要放棄學習"
 	line "@"
 	text_ram wStringBuffer2
-	text "?"
+	text "嗎？"
 	done
 
 _DidNotLearnMoveText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "did not learn"
+	line "沒有學會"
 	cont "@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _AskForgetMoveText::
 	text_ram wMonOrItemNameBuffer
-	text " is"
-	line "trying to learn"
+	text_start
+	line "想要學習"
 	cont "@"
 	text_ram wStringBuffer2
-	text "."
-
-	para "But @"
+	text "。"
+	para "但是@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "can't learn more"
-	cont "than four moves."
-
-	para "Delete an older"
-	line "move to make room"
-	cont "for @"
+	line "最多只能記住"
+	cont "４個招式。"
+	para "要忘記舊招式來"
+	line "學習@"
 	text_ram wStringBuffer2
-	text "?"
+	text "嗎？"
 	done
 
 Text_MoveForgetCount::
-	text "1, 2 and…@"
+	text "１、２……@"
 	text_pause
 	text_end
 
 	text_end ; unreferenced
 
 _MoveForgotText::
-	text " Poof!@"
+	text "噗！@"
 	text_pause
 	text_start
-
 	para "@"
 	text_ram wMonOrItemNameBuffer
-	text " forgot"
+	text "忘記了"
 	line "@"
 	text_ram wStringBuffer1
-	text "."
-
-	para "And…"
+	text "。"
+	para "然後……"
 	prompt
 
 _MoveCantForgetHMText::
-	text "HM moves can't be"
-	line "forgotten now."
+	text "秘傳招式現在"
+	line "不能忘記。"
 	prompt
 
 _CardFlipPlayWithThreeCoinsText::
@@ -1392,10 +1384,10 @@ _BallBoxFullText::
 	prompt
 
 _ItemUsedText::
-	text "<PLAYER> used the@"
+	text "<PLAYER>使用了@"
 	text_low
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	done
 
 _ItemGotOnText::
@@ -1415,10 +1407,10 @@ _ItemGotOffText::
 
 _KnowsMoveText::
 	text_ram wStringBuffer1
-	text " knows"
-	line "@"
+	text_start
+	line "已經會@"
 	text_ram wStringBuffer2
-	text "."
+	text "了。"
 	prompt
 
 _MoveKnowsOneText::

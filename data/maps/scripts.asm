@@ -499,3 +499,7 @@ INCLUDE "maps/gen1/ViridianForest.asm"
 INCLUDE "maps/gen1/ViridianForestGates.asm"
 INCLUDE "maps/gen1/ViridianSchoolHouse.asm"
 INCLUDE "maps/gen1/PewterMuseum.asm"
+
+; Script data must stay in banks $01-$7f: ExitScriptSubroutine treats bit 7
+; of a script-stack bank byte as a flag.
+	assert BANK(ViridianForest_MapScripts) < $80, "Gen 1 map scripts must be below bank $80"

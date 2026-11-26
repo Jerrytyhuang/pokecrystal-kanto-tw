@@ -164,11 +164,11 @@ _ComeBackText::
 	done
 
 _BootedTMText::
-	text "Booted up a TM."
+	text "啟動了招式學習器。"
 	prompt
 
 _BootedHMText::
-	text "Booted up an HM."
+	text "啟動了秘傳學習器。"
 	prompt
 
 _ContainedMoveText::
@@ -537,11 +537,10 @@ _CantCarryItemText::
 	done
 
 _WhitedOutText::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
-
-	para "<PLAYER> whited"
-	line "out!"
+	text "<PLAYER>已經沒有"
+	line "能戰鬥的寶可夢了！"
+	para "<PLAYER>眼前"
+	line "一片空白！"
 	done
 
 _ItemfinderItemNearbyText::
