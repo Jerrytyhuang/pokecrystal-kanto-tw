@@ -13,7 +13,7 @@ InitFollowerPikachu::
 .find
 	ld a, c
 	cp NUM_OBJECTS
-	ret nc
+	jr nc, .none
 	push hl
 	inc hl ; MAPOBJECT_SPRITE
 	ld a, [hl]
@@ -57,4 +57,10 @@ InitFollowerPikachu::
 	ld b, PLAYER
 	; c = map object index
 	farcall StartFollow
+	ret
+
+.none
+	; No follower object on this map: drop any follow link left over from the
+	; previous map (a stale link made another NPC "follow" and crashed Pewter).
+	farcall StopFollow
 	ret
