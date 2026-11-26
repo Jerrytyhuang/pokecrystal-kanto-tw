@@ -225,7 +225,7 @@ OaksLabOakRivalNamedText:
 
 OaksLabOakGoToViridianText:
 	text "大木：先到北邊的"
-	line "常青市去看看吧。"
+	line "常磐市去看看吧。"
 	done
 
 OaksLabOakBeforeStarterText:

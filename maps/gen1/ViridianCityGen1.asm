@@ -112,7 +112,7 @@ ViridianCityG1GymClosedText:
 	done
 
 ViridianCityG1LeaderReturnedText:
-	text "常青道館的館主"
+	text "常磐道館的館主"
 	line "回來了！"
 	done
 
@@ -143,7 +143,7 @@ ViridianCityG1GirlCoffeeText:
 ViridianCityG1GirlForestText:
 	text "我要去尼比市"
 	line "買東西時，"
-	para "都得穿過常青"
+	para "都得穿過常磐"
 	line "森林的小路。"
 	done
 

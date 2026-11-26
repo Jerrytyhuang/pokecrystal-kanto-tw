@@ -188,18 +188,18 @@ ViridianCityDreamEaterFisherGotDreamEaterText:
 	done
 
 ViridianCityYoungsterText:
-	text "聽說常青森林的地上"
+	text "聽說常磐森林的地上"
 	line "有很多道具。"
 	done
 
 ViridianCitySignText:
-	text "常青市"
+	text "常磐市"
 
 	para "永遠翠綠的樂園"
 	done
 
 ViridianGymSignText:
-	text "常青市寶可夢道館"
+	text "常磐市寶可夢道館"
 	line "館主：……"
 
 	para "後面的字看不清楚"
@@ -207,7 +207,7 @@ ViridianGymSignText:
 	done
 
 ViridianCityWelcomeSignText:
-	text "歡迎來到常青市"
+	text "歡迎來到常磐市"
 
 	para "通往石英高原的"
 	line "大門"

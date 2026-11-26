@@ -427,7 +427,7 @@ def seg2_grind_route2():
     log(f"start: party {party()} money {money()}")
     # Gen 1 Route 2: grass patch just south of the forest gate
     spots = [(4, 48), (9, 48), (9, 51), (4, 51)]
-    grind(int(os.environ.get("KTW_GRIND_LV", "12")), spots, route2_to_viridian_center)
+    grind(int(os.environ.get("KTW_GRIND_LV", "20")), spots, route2_to_viridian_center)
     if need_heal(0.9):
         route2_to_viridian_center()
     v.shot("s2_grind_done")

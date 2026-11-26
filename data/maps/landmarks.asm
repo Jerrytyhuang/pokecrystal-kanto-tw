@@ -133,7 +133,7 @@ DragonsDenName:      db "龍穴@"
 IcePathName:         db "冰之通道@"
 NotApplicableName:   db "？？？@" ; unreferenced ; "オバケやしき" ("HAUNTED HOUSE") in Japanese
 PalletTownName:      db "真新鎮@"
-ViridianCityName:    db "常青市@"
+ViridianCityName:    db "常磐市@"
 PewterCityName:      db "尼比市@"
 CeruleanCityName:    db "華藍市@"
 LavenderTownName:    db "紫苑鎮@"
@@ -202,7 +202,7 @@ DarkCaveName:        db "暗黑洞窟@"
 IlexForestName:      db "榕樹林@"
 BurnedTowerName:     db "燒焦之塔@"
 FastShipName:        db "高速船@"
-ViridianForestName:  db "常青森林@" ; unreferenced
+ViridianForestName:  db "常磐森林@" ; unreferenced
 DiglettsCaveName:    db "地鼠洞窟@"
 TohjoFallsName:      db "東城瀑布@"
 UndergroundName:     db "地下通道@"

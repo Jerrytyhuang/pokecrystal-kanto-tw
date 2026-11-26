@@ -24,7 +24,7 @@ Route2G1HPUp:
 
 Route2G1SignText:
 	text "2號道路"
-	para "常青市　——"
+	para "常磐市　——"
 	line "尼比市"
 	done
 

@@ -53,7 +53,7 @@ Trainer parties and levels for these maps follow the Yellow data. The
 Gen 1 sprite colours used for the Crystal "Red" player sprites follow the
 public pokered-gbc colourisation palettes as reference.
 
-一週目（初代）關都地圖（常青市、2 號道路、常青森林、尼比市、尼比道館、博物館與關口）
+一週目（初代）關都地圖（常磐市、2 號道路、常磐森林、尼比市、尼比道館、博物館與關口）
 在組建時由 `tools-tw/gen1_map.py` 從 pret/pokeyellow／pokered 反組譯資料轉換；
 訓練家隊伍與等級依黃版資料。
 

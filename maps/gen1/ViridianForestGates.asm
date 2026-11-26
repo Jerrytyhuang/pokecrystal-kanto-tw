@@ -21,7 +21,7 @@ VFSouthGateTwinScript:
 	jumptextfaceplayer VFSouthGateTwinText
 
 VFSouthGateGirlText:
-	text "你要去常青森林"
+	text "你要去常磐森林"
 	line "嗎？小心喔，"
 	para "那裡是天然的"
 	line "迷宮！"
@@ -31,7 +31,7 @@ VFSouthGateTwinText:
 	text "要捉新種類的"
 	line "寶可夢，就得"
 	cont "到處走走。"
-	para "常青森林外面"
+	para "常磐森林外面"
 	line "也有別種寶可夢"
 	cont "喔！"
 	done

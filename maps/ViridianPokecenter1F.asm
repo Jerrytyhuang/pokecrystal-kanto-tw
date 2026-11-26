@@ -41,14 +41,14 @@ ViridianPokecenter1FBugCatcherScript:
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
 ViridianPokecenter1FCooltrainerMText:
-	text "常青市的道館館主"
+	text "常磐市的道館館主"
 	line "到底跑到哪裡去了？"
 
 	para "我本來想挑戰他的。"
 	done
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
-	text "常青道館裡沒有其他"
+	text "常磐道館裡沒有其他"
 	line "訓練家。"
 
 	para "館主說，他的方針"

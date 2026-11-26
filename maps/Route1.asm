@@ -128,7 +128,7 @@ Route1ClerkText:
 	text "嗨！我在寶可夢"
 	line "商店工作。"
 
-	para "我們在常青市"
+	para "我們在常磐市"
 	line "開了分店。"
 
 	para "這是試用品，"
@@ -136,7 +136,7 @@ Route1ClerkText:
 	done
 
 Route1ClerkAfterText:
-	text "到常青市的寶可夢"
+	text "到常磐市的寶可夢"
 	line "商店逛逛吧！"
 	done
 
@@ -154,7 +154,7 @@ Route1SignText:
 	text "1號道路"
 
 	para "真新鎮　——"
-	line "常青市"
+	line "常磐市"
 	done
 
 Route1_MapEvents:

@@ -65,7 +65,7 @@ DaisyScript:
 
 DaisyHelloText:
 	text "奈奈美：嗨！我弟"
-	line "弟是常青市的"
+	line "弟是常磐市的"
 
 	para "道館館主。"
 

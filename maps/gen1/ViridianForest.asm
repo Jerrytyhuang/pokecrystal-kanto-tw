@@ -218,7 +218,7 @@ VFTrainerTips4Text:
 	done
 
 VFLeavingSignText:
-	text "常青森林出口"
+	text "常磐森林出口"
 	para "前方是尼比市"
 	done
 
