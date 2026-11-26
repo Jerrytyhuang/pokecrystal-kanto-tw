@@ -1,0 +1,220 @@
+; Viridian City, Gen 1 layout (round 1).
+; Scene scripts and callbacks: ViridianCity_MapScripts (maps/ViridianCity.asm).
+	object_const_def
+	const VIRIDIANCITYG1_YOUNGSTER1
+	const VIRIDIANCITYG1_GAMBLER
+	const VIRIDIANCITYG1_YOUNGSTER2
+	const VIRIDIANCITYG1_GIRL
+	const VIRIDIANCITYG1_OLD_MAN_SLEEPY
+	const VIRIDIANCITYG1_FISHER
+	const VIRIDIANCITYG1_OLD_MAN
+	const VIRIDIANCITYG1_PIKACHU
+
+ViridianCityG1OldManBlocksScript:
+	checkevent EVENT_DELIVERED_OAKS_PARCEL
+	iftrue .Open
+	opentext
+	writetext ViridianCityG1PrivatePropertyText
+	waitbutton
+	closetext
+	applymovement PLAYER, ViridianCityBlockedStepDownMovement
+	end
+.Open:
+	setscene SCENE_VIRIDIANCITY_NOOP
+	end
+
+ViridianCityG1GymDoorScript:
+	readvar VAR_BADGES
+	ifgreater 6, .Open
+	opentext
+	writetext ViridianCityG1GymLockedText
+	waitbutton
+	closetext
+	applymovement PLAYER, ViridianCityBlockedStepDownMovement
+.Open:
+	end
+
+ViridianCityG1Youngster1Script:
+	jumptextfaceplayer ViridianCityG1Youngster1Text
+
+ViridianCityG1GamblerScript:
+	faceplayer
+	opentext
+	readvar VAR_BADGES
+	ifgreater 6, .Returned
+	writetext ViridianCityG1GymClosedText
+	waitbutton
+	closetext
+	end
+.Returned:
+	writetext ViridianCityG1LeaderReturnedText
+	waitbutton
+	closetext
+	end
+
+ViridianCityG1Youngster2Script:
+	faceplayer
+	opentext
+	writetext ViridianCityG1CaterpillarQuestionText
+	yesorno
+	iffalse .No
+	writetext ViridianCityG1CaterpillarAnswerText
+	waitbutton
+	closetext
+	end
+.No:
+	writetext ViridianCityG1OkThenText
+	waitbutton
+	closetext
+	end
+
+ViridianCityG1GirlScript:
+	faceplayer
+	opentext
+	checkevent EVENT_DELIVERED_OAKS_PARCEL
+	iftrue .Forest
+	writetext ViridianCityG1GirlCoffeeText
+	waitbutton
+	closetext
+	end
+.Forest:
+	writetext ViridianCityG1GirlForestText
+	waitbutton
+	closetext
+	end
+
+ViridianCityG1OldManSleepyScript:
+	jumptextfaceplayer ViridianCityG1PrivatePropertyText
+
+ViridianCityG1OldManScript:
+	jumptextfaceplayer ViridianCityG1HadMyCoffeeText
+
+ViridianCityG1TrainerTips1:
+	jumptext ViridianCityG1TrainerTips1Text
+
+ViridianCityG1TrainerTips2:
+	jumptext ViridianCityG1TrainerTips2Text
+
+ViridianCityG1Youngster1Text:
+	text "你腰上掛著"
+	line "寶貝球！"
+	para "原來你也有"
+	line "寶可夢啊！"
+	para "能隨時隨地帶著"
+	line "寶可夢真棒！"
+	done
+
+ViridianCityG1GymClosedText:
+	text "這間寶可夢道館"
+	line "一直都沒開。"
+	para "不知道館主"
+	line "是誰呢？"
+	done
+
+ViridianCityG1LeaderReturnedText:
+	text "常青道館的館主"
+	line "回來了！"
+	done
+
+ViridianCityG1CaterpillarQuestionText:
+	text "你想知道兩種"
+	line "毛蟲寶可夢的"
+	cont "差別嗎？"
+	done
+
+ViridianCityG1OkThenText:
+	text "喔，好吧！"
+	done
+
+ViridianCityG1CaterpillarAnswerText:
+	text "綠毛蟲沒有毒，"
+	line "但獨角蟲有毒。"
+	para "小心牠的"
+	line "毒針喔！"
+	done
+
+ViridianCityG1GirlCoffeeText:
+	text "唉呀爺爺！"
+	line "別那麼兇嘛！"
+	para "他還沒喝到"
+	line "早上的咖啡。"
+	done
+
+ViridianCityG1GirlForestText:
+	text "我要去尼比市"
+	line "買東西時，"
+	para "都得穿過常青"
+	line "森林的小路。"
+	done
+
+ViridianCityG1PrivatePropertyText:
+	text "這裡不准過去！"
+	para "這是私人土地！"
+	done
+
+ViridianCityG1HadMyCoffeeText:
+	text "啊，喝過咖啡"
+	line "精神好多了！"
+	para "可以過去喔！"
+	line "剛才真抱歉。"
+	para "你帶著圖鑑嘛。"
+	line "要多捉寶可夢"
+	cont "把它填滿喔！"
+	done
+
+ViridianCityG1GymLockedText:
+	text "道館的門"
+	line "鎖住了……"
+	done
+
+ViridianCityG1TrainerTips1Text:
+	text "訓練家小提示"
+	para "多捉一些寶可夢，"
+	line "充實你的收藏！"
+	para "寶可夢越多，"
+	line "對戰就越輕鬆！"
+	done
+
+ViridianCityG1TrainerTips2Text:
+	text "訓練家小提示"
+	para "寶可夢的招式"
+	line "受招式點數ＰＰ"
+	cont "限制。"
+	para "要恢復ＰＰ，"
+	line "就讓寶可夢在"
+	cont "寶可夢中心休息！"
+	done
+
+ViridianCityGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	; indices 1-5 match the vanilla interiors' return warps
+	warp_event 32,  7, VIRIDIAN_GYM, 1
+	warp_event 21,  9, VIRIDIAN_NICKNAME_SPEECH_HOUSE, 1
+	warp_event 21, 15, VIRIDIAN_SCHOOL_HOUSE, 1
+	warp_event 29, 19, VIRIDIAN_MART, 2
+	warp_event 23, 25, VIRIDIAN_POKECENTER_1F, 1
+
+	def_coord_events
+	coord_event 19,  9, SCENE_VIRIDIANCITY_NORTH_BLOCKED, ViridianCityG1OldManBlocksScript
+	coord_event 32,  8, SCENE_VIRIDIANCITY_NORTH_BLOCKED, ViridianCityG1GymDoorScript
+	coord_event 32,  8, SCENE_VIRIDIANCITY_NOOP, ViridianCityG1GymDoorScript
+
+	def_bg_events
+	bg_event 17, 17, BGEVENT_READ, ViridianCitySign
+	bg_event 19,  1, BGEVENT_READ, ViridianCityG1TrainerTips1
+	bg_event 21, 29, BGEVENT_READ, ViridianCityG1TrainerTips2
+	bg_event 30, 19, BGEVENT_READ, ViridianCityMartSign
+	bg_event 24, 25, BGEVENT_READ, ViridianCityPokecenterSign
+	bg_event 27,  7, BGEVENT_READ, ViridianGymSign
+
+	def_object_events
+	object_event 13, 20, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 2, 2, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, ViridianCityG1Youngster1Script, -1
+	object_event 30,  8, SPRITE_GRAMPS, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ViridianCityG1GamblerScript, -1
+	object_event 30, 25, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 2, 2, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ViridianCityG1Youngster2Script, -1
+	object_event 17,  9, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ViridianCityG1GirlScript, -1
+	object_event 18,  9, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, ViridianCityG1OldManSleepyScript, EVENT_DELIVERED_OAKS_PARCEL
+	object_event  6, 23, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ViridianCityDreamEaterFisher, -1
+	object_event 17,  5, SPRITE_GRAMPS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, ViridianCityG1OldManScript, EVENT_HIDE_VIRIDIAN_OLD_MAN_AWAKE
+	object_event 23, 26, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

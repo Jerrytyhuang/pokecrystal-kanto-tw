@@ -1,0 +1,138 @@
+; PewterCity -> PewterCityGen1  20x18 blocks
+warp ('14', '7', 'MUSEUM_1F', '1')
+warp ('19', '5', 'MUSEUM_1F', '3')
+warp ('16', '17', 'PEWTER_GYM', '1')
+warp ('29', '13', 'PEWTER_NIDORAN_HOUSE', '1')
+warp ('23', '17', 'PEWTER_MART', '1')
+warp ('7', '29', 'PEWTER_SPEECH_HOUSE', '1')
+warp ('13', '25', 'PEWTER_POKECENTER', '1')
+bg ('19', '29', 'TEXT_PEWTERCITY_TRAINER_TIPS')
+bg ('33', '19', 'TEXT_PEWTERCITY_POLICE_NOTICE_SIGN')
+bg ('24', '17', 'TEXT_PEWTERCITY_MART_SIGN')
+bg ('14', '25', 'TEXT_PEWTERCITY_POKECENTER_SIGN')
+bg ('15', '9', 'TEXT_PEWTERCITY_MUSEUM_SIGN')
+bg ('11', '17', 'TEXT_PEWTERCITY_GYM_SIGN')
+bg ('25', '23', 'TEXT_PEWTERCITY_SIGN')
+obj ('8', '15', 'SPRITE_COOLTRAINER_F', 'STAY', 'NONE', 'TEXT_PEWTERCITY_COOLTRAINER_F')
+obj ('17', '25', 'SPRITE_COOLTRAINER_M', 'STAY', 'NONE', 'TEXT_PEWTERCITY_COOLTRAINER_M')
+obj ('27', '17', 'SPRITE_SUPER_NERD', 'STAY', 'NONE', 'TEXT_PEWTERCITY_SUPER_NERD1')
+obj ('26', '25', 'SPRITE_SUPER_NERD', 'WALK', 'LEFT_RIGHT', 'TEXT_PEWTERCITY_SUPER_NERD2')
+obj ('35', '16', 'SPRITE_YOUNGSTER', 'STAY', 'DOWN', 'TEXT_PEWTERCITY_YOUNGSTER')
+
+_PewterCityCooltrainerFText::
+	text "It's rumored that"
+	line "CLEFAIRYs came"
+	cont "from the moon!"
+
+	para "They appeared "
+	line "after MOON STONE"
+	cont "fell on MT.MOON."
+	done
+
+_PewterCityCooltrainerMText::
+	text "There aren't many"
+	line "serious #MON"
+	cont "trainers here!"
+
+	para "They're all like"
+	line "BUG CATCHERs,"
+	cont "but PEWTER GYM's"
+	cont "BROCK is totally"
+	cont "into it!"
+	done
+
+_PewterCitySuperNerd1DidYouCheckOutMuseumText::
+	text "Did you check out"
+	line "the MUSEUM?"
+	done
+
+_PewterCitySuperNerd1WerentThoseFossilsAmazingText::
+	text "Weren't those"
+	line "fossils from MT."
+	cont "MOON amazing?"
+	done
+
+_PewterCitySuperNerd1YouHaveToGoText::
+	text "Really?"
+	line "You absolutely"
+	cont "have to go!"
+	done
+
+_PewterCitySuperNerd1ItsRightHereText::
+	text "It's right here!"
+	line "You have to pay"
+	cont "to get in, but"
+	cont "it's worth it!"
+	cont "See you around!"
+	done
+
+_PewterCitySuperNerd2DoYouKnowWhatImDoingText::
+	text "Psssst!"
+	line "Do you know what"
+	cont "I'm doing?"
+	done
+
+_PewterCitySuperNerd2ThatsRightText::
+	text "That's right!"
+	line "It's hard work!"
+	done
+
+_PewterCitySuperNerd2ImSprayingRepelText::
+	text "I'm spraying REPEL"
+	line "to keep #MON"
+	cont "out of my garden!"
+	done
+
+_PewterCityYoungsterYoureATrainerFollowMeText::
+	text "You're a trainer"
+	line "right? BROCK's"
+	cont "looking for new"
+	cont "challengers!"
+	cont "Follow me!"
+	done
+
+_PewterCityYoungsterGoTakeOnBrockText::
+	text "If you have the"
+	line "right stuff, go"
+	cont "take on BROCK!"
+	done
+
+_PewterCityTrainerTipsText::
+	text "TRAINER TIPS"
+
+	para "Any #MON that"
+	line "takes part in"
+	cont "battle, however"
+	cont "short, earns EXP!"
+	done
+
+_PewterCityPoliceNoticeSignText::
+	text "NOTICE!"
+
+	para "Thieves have been"
+	line "stealing #MON"
+	cont "fossils at MT."
+	cont "MOON! Please call"
+	cont "PEWTER POLICE"
+	cont "with any info!"
+	done
+
+_PewterCityMuseumSignText::
+	text "PEWTER MUSEUM"
+	line "OF SCIENCE"
+	done
+
+_PewterCityGymSignText::
+	text "PEWTER CITY"
+	line "#MON GYM"
+	cont "LEADER: BROCK"
+
+	para "The Rock Solid"
+	line "#MON Trainer!"
+	done
+
+_PewterCitySignText::
+	text "PEWTER CITY"
+	line "A Stone Gray"
+	cont "City"
+	done

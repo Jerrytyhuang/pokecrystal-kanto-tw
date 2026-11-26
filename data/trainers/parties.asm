@@ -276,6 +276,14 @@ BrockGroup:
 	db 42, KABUTOPS,   SLASH, SURF, ENDURE, GIGA_DRAIN
 	db -1 ; end
 
+	; BROCK_GEN1 (round 1, Gen 1 Pewter Gym)
+	db "小剛@", TRAINERTYPE_MOVES
+	db 10, GEODUDE,    TACKLE, DEFENSE_CURL, NO_MOVE, NO_MOVE
+	db 12, ONIX,       TACKLE, SCREECH, BIND, BIDE
+	db -1 ; end
+
+INCLUDE "data/trainers/generated/brock_rematch.asm"
+
 MistyGroup:
 	; MISTY (1)
 	db "MISTY@", TRAINERTYPE_MOVES
@@ -789,6 +797,12 @@ LassGroup:
 	db "DANA@", TRAINERTYPE_MOVES
 	db 36, AMPHAROS,   SWIFT, THUNDERPUNCH, THUNDER_WAVE, COTTON_SPORE
 	db 36, GOLDUCK,    DISABLE, SURF, PSYCHIC_M, SCREECH
+	db -1 ; end
+
+	; LASS_VF (Gen 1 Viridian Forest)
+	db "小美@", TRAINERTYPE_NORMAL
+	db  6, NIDORAN_F
+	db  6, NIDORAN_M
 	db -1 ; end
 
 JanineGroup:
@@ -1611,6 +1625,30 @@ BugCatcherGroup:
 	db "WAYNE@", TRAINERTYPE_NORMAL
 	db  8, LEDYBA
 	db 10, PARAS
+	db -1 ; end
+
+	; BUG_CATCHER_VF1 (Gen 1 Viridian Forest)
+	db "阿明@", TRAINERTYPE_NORMAL
+	db  7, CATERPIE
+	db  7, CATERPIE
+	db -1 ; end
+
+	; BUG_CATCHER_VF2
+	db "小偉@", TRAINERTYPE_NORMAL
+	db  6, METAPOD
+	db  6, CATERPIE
+	db  6, METAPOD
+	db -1 ; end
+
+	; BUG_CATCHER_VF3
+	db "阿翔@", TRAINERTYPE_NORMAL
+	db 10, CATERPIE
+	db -1 ; end
+
+	; BUG_CATCHER_VF4
+	db "小凱@", TRAINERTYPE_MOVES
+	db  8, CATERPIE,   TACKLE, STRING_SHOT, NO_MOVE, NO_MOVE
+	db  8, METAPOD,    TACKLE, STRING_SHOT, HARDEN, NO_MOVE
 	db -1 ; end
 
 FisherGroup:
@@ -3055,6 +3093,12 @@ CamperGroup:
 	db 30, FEAROW
 	db 30, PRIMEAPE
 	db 30, TAUROS
+	db -1 ; end
+
+	; CAMPER_PEWTER_GYM (Gen 1 Jr. Trainer)
+	db "阿誠@", TRAINERTYPE_NORMAL
+	db  9, DIGLETT
+	db  9, SANDSHREW
 	db -1 ; end
 
 ExecutiveFGroup:

@@ -300,6 +300,7 @@ INCLUDE "maps/Route5CleanseTagHouse.asm"
 SECTION "Map Scripts 16", ROMX
 
 INCLUDE "maps/PewterCity.asm"
+INCLUDE "maps/gen1/PewterCityGen1.asm"
 INCLUDE "maps/WhirlIslandNW.asm"
 INCLUDE "maps/WhirlIslandNE.asm"
 INCLUDE "maps/WhirlIslandSW.asm"
@@ -416,6 +417,7 @@ INCLUDE "maps/Route38.asm"
 INCLUDE "maps/Route13.asm"
 INCLUDE "maps/PewterNidoranSpeechHouse.asm"
 INCLUDE "maps/PewterGym.asm"
+INCLUDE "maps/gen1/PewterGymGen1.asm"
 INCLUDE "maps/PewterMart.asm"
 INCLUDE "maps/PewterPokecenter1F.asm"
 INCLUDE "maps/PewterPokecenter2FBeta.asm"
@@ -444,6 +446,7 @@ INCLUDE "maps/Route37.asm"
 INCLUDE "maps/Route42.asm"
 INCLUDE "maps/Route46.asm"
 INCLUDE "maps/ViridianCity.asm"
+INCLUDE "maps/gen1/ViridianCityGen1.asm"
 INCLUDE "maps/CeladonCity.asm"
 INCLUDE "maps/Route15.asm"
 INCLUDE "maps/VermilionCity.asm"
@@ -458,7 +461,9 @@ SECTION "Map Scripts 24", ROMX
 
 INCLUDE "maps/Route33.asm"
 INCLUDE "maps/Route2.asm"
+INCLUDE "maps/gen1/Route2Gen1.asm"
 INCLUDE "maps/Route1.asm"
+INCLUDE "maps/gen1/Route1Gen1.asm"
 INCLUDE "maps/PalletTown.asm"
 INCLUDE "maps/Route21.asm"
 INCLUDE "maps/CinnabarIsland.asm"
@@ -486,3 +491,11 @@ INCLUDE "maps/SilverCaveOutside.asm"
 INCLUDE "maps/Route10North.asm"
 
 ENDSECTION
+
+
+SECTION "Gen1 Kanto Map Scripts", ROMX
+
+INCLUDE "maps/gen1/ViridianForest.asm"
+INCLUDE "maps/gen1/ViridianForestGates.asm"
+INCLUDE "maps/gen1/ViridianSchoolHouse.asm"
+INCLUDE "maps/gen1/PewterMuseum.asm"

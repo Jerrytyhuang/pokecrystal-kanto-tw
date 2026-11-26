@@ -394,6 +394,9 @@ _GrassWildmonLookup:
 	ld bc, GRASS_WILDDATA_LENGTH
 	call _SwarmWildmonCheck
 	ret c
+	ld hl, KantoGen1GrassWildMons
+	call _KantoEraWildmonCheck
+	ret c
 	ld hl, JohtoGrassWildMons
 	ld de, KantoGrassWildMons
 	call _JohtoWildmonCheck
@@ -410,6 +413,21 @@ _WaterWildmonLookup:
 	call _JohtoWildmonCheck
 	ld bc, WATER_WILDDATA_LENGTH
 	jr _NormalWildmonOK
+
+_KantoEraWildmonCheck:
+; Round-1 (Gen 1 era) Kanto maps can override the vanilla grass table.
+; Returns carry and hl = entry if found.
+	ld a, [wKantoEra]
+	cp KANTO_ERA_GSC
+	jr z, .no
+	push bc
+	call CopyCurrMapDE
+	call LookUpWildmonsForMapDE
+	pop bc
+	ret
+.no
+	and a
+	ret
 
 _JohtoWildmonCheck:
 	call IsInJohto
@@ -973,6 +991,7 @@ RandomPhoneMon:
 INCLUDE "data/wild/johto_grass.asm"
 INCLUDE "data/wild/johto_water.asm"
 INCLUDE "data/wild/kanto_grass.asm"
+INCLUDE "data/wild/kanto_gen1_grass.asm"
 INCLUDE "data/wild/kanto_water.asm"
 INCLUDE "data/wild/swarm_grass.asm"
 INCLUDE "data/wild/swarm_water.asm"

@@ -1,0 +1,22 @@
+; Route2 -> Route2Gen1  10x36 blocks
+warp ('12', '9', 'DIGLETTS_CAVE_ROUTE_2', '1')
+warp ('3', '11', 'VIRIDIAN_FOREST_NORTH_GATE', '2')
+warp ('15', '19', 'ROUTE_2_TRADE_HOUSE', '1')
+warp ('16', '35', 'ROUTE_2_GATE', '2')
+warp ('15', '39', 'ROUTE_2_GATE', '3')
+warp ('3', '43', 'VIRIDIAN_FOREST_SOUTH_GATE', '3')
+warp ('17', '35', 'ROUTE_2_GATE', '2')
+bg ('5', '65', 'TEXT_ROUTE2_SIGN')
+bg ('11', '11', 'TEXT_ROUTE2_DIGLETTS_CAVE_SIGN')
+obj ('13', '54', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROUTE2_MOON_STONE', 'MOON_STONE')
+obj ('13', '45', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROUTE2_HP_UP', 'HP_UP')
+
+_Route2SignText::
+	text "ROUTE 2"
+	line "VIRIDIAN CITY -"
+	cont "PEWTER CITY"
+	done
+
+_Route2DiglettsCaveSignText::
+	text "DIGLETT's CAVE"
+	done

@@ -149,6 +149,19 @@ TW_TryPlaceCJK::
 	jr c, .font_a
 	ld l, e
 	ld h, a
+	; second bank boundary
+	ld a, l
+	sub LOW(TW_FONT0_COUNT)
+	ld e, a
+	ld a, h
+	sbc HIGH(TW_FONT0_COUNT)
+	jr c, .font_b
+	ld l, e
+	ld h, a
+	ld de, TWFontC
+	ld a, BANK(TWFontC)
+	jr .got_font
+.font_b
 	ld de, TWFontB
 	ld a, BANK(TWFontB)
 	jr .got_font

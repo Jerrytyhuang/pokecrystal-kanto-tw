@@ -478,6 +478,7 @@ BugContestResults_CopyContestantsToResults:
 	end
 
 InitializeEventsScript:
+	setevent EVENT_HIDE_VIRIDIAN_OLD_MAN_AWAKE
 	setevent EVENT_EARLS_ACADEMY_EARL
 	setevent EVENT_RADIO_TOWER_ROCKET_TAKEOVER
 	setevent EVENT_GOLDENROD_CITY_ROCKET_TAKEOVER

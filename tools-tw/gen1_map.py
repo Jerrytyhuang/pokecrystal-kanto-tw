@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Convert Gen 1 (pret/pokeyellow) maps to Crystal block data + event skeletons.
+
+  python3 tools-tw/gen1_map.py          # all maps in MAPS
+
+Writes maps/gen1/<Label>.blk (block ids, with per-map collision clones),
+re-runs the tileset import with the clones, and writes a reference skeleton
+tools-tw/gen1_skeletons/<Label>.txt (events + the English source text) that
+the hand-written maps/gen1/<Label>.asm (TW Chinese) is based on.
+"""
+import re, sys
+from collections import defaultdict
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import gen1_tileset as T
+
+ROOT = Path(__file__).resolve().parents[1]
+Y = Path("/workspace/pokeyellow-zh")
+
+# gen1 name: (crystal label, tileset, kind)
+MAPS = {
+    "ViridianCity": ("ViridianCityGen1", "overworld", "outdoor"),
+    "Route1": ("Route1Gen1", "overworld", "outdoor"),
+    "Route2": ("Route2Gen1", "overworld", "outdoor"),
+    "PewterCity": ("PewterCityGen1", "overworld", "outdoor"),
+    "ViridianForest": ("ViridianForest", "forest", "edges"),
+    "ViridianForestSouthGate": ("ViridianForestSouthGate", "gate", "edges"),
+    "ViridianForestNorthGate": ("ViridianForestNorthGate", "gate", "edges"),
+    "PewterGym": ("PewterGymGen1", "gym", "edges"),
+    "Museum1F": ("PewterMuseum1F", "gate", "edges"),
+    "Museum2F": ("PewterMuseum2F", "gate", "edges"),
+}
+STAIRS = {"gate": {0x1a, 0x1c}, "gym": set(), "forest": set(), "overworld": set()}
+
+
+def gen1_dims():
+    dims = {}
+    for line in (Y / "constants/map_constants.asm").read_text().splitlines():
+        m = re.match(r"\s*map_const (\w+),\s*(\d+),\s*(\d+)", line)
+        if m:
+            dims[m.group(1)] = (int(m.group(2)), int(m.group(3)))
+    return dims
+
+
+def const_of(name):
+    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", "_", name).upper().replace("ROUTE", "ROUTE_").replace("ROUTE__", "ROUTE_").replace("MUSEUM1_F", "MUSEUM_1F").replace("MUSEUM2_F", "MUSEUM_2F")
+
+
+def parse_objects(name):
+    src = (Y / "data/maps/objects" / f"{name}.asm").read_text()
+    warps = [tuple(x.strip() for x in m.group(1).split(",")) for m in re.finditer(r"warp_event\s+(.*)", src)]
+    bgs = [tuple(x.strip() for x in m.group(1).split(",")) for m in re.finditer(r"bg_event\s+(.*)", src)]
+    objs = [tuple(x.strip() for x in m.group(1).split(",")) for m in re.finditer(r"object_event\s+(.*)", src)]
+    return warps, bgs, objs
+
+
+def english_texts(name):
+    txt = Y / "text" / f"{name}.asm"
+    return txt.read_text() if txt.exists() else ""
+
+
+def main():
+    dims = gen1_dims()
+    clones = defaultdict(list)  # tileset -> [(base, overrides)]
+    clone_idx = {}
+    plans = {}
+    for g1, (label, ts, kind) in MAPS.items():
+        w, h = dims[const_of(g1)]
+        blk = bytearray((Y / "maps" / f"{g1}.blk").read_bytes())
+        assert len(blk) == w * h, (g1, len(blk), w, h)
+        warps, bgs, objs = parse_objects(g1)
+        if kind == "edges":
+            bst = (Y / "gfx/blocksets" / f"{T.TILESETS[ts]['png']}.bst").read_bytes()
+            need = defaultdict(lambda: [None] * 4)
+            for wp in warps:
+                x, y = int(wp[0]), int(wp[1])
+                b = (y // 2) * w + x // 2
+                q = (y % 2) * 2 + x % 2
+                foot = bst[blk[b] * 16 + ((q // 2) * 2 + 1) * 4 + (q % 2) * 2]
+                if foot in STAIRS[ts]:
+                    c = "STAIRCASE"
+                elif y == 0:
+                    c = "WARP_CARPET_UP"
+                elif y == h * 2 - 1:
+                    c = "WARP_CARPET_DOWN"
+                elif x == 0:
+                    c = "WARP_CARPET_LEFT"
+                elif x == w * 2 - 1:
+                    c = "WARP_CARPET_RIGHT"
+                else:
+                    c = "STAIRCASE"
+                need[b][q] = c
+            for b, ov in need.items():
+                key = (ts, blk[b], tuple(ov))
+                if key not in clone_idx:
+                    clone_idx[key] = 0x80 + len(clones[ts])
+                    clones[ts].append((blk[b], list(ov)))
+                blk[b] = clone_idx[key]
+        (ROOT / "maps/gen1" / f"{label}.blk").write_bytes(bytes(blk))
+        plans[g1] = (label, w, h, warps, bgs, objs)
+    for ts in T.TILESETS:
+        T.build(ts, clones.get(ts, []))
+    sk = ROOT / "tools-tw/gen1_skeletons"
+    sk.mkdir(exist_ok=True)
+    for g1, (label, w, h, warps, bgs, objs) in plans.items():
+        with open(sk / f"{label}.txt", "w") as f:
+            f.write(f"; {g1} -> {label}  {w}x{h} blocks\n")
+            for wp in warps: f.write(f"warp {wp}\n")
+            for b in bgs: f.write(f"bg {b}\n")
+            for o in objs: f.write(f"obj {o}\n")
+            f.write("\n" + english_texts(g1))
+        print(label, w, h, len(warps), len(bgs), len(objs))
+    for ts, c in clones.items():
+        print("clones", ts, len(c))
+
+
+if __name__ == "__main__":
+    main()

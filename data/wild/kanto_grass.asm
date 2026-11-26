@@ -198,6 +198,34 @@ KantoGrassWildMons:
 	db 6, RATTATA
 	end_grass_wildmons
 
+	def_grass_wildmons VIRIDIAN_FOREST
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 3, CATERPIE
+	db 4, METAPOD
+	db 4, CATERPIE
+	db 5, CATERPIE
+	db 4, PIDGEY
+	db 6, PIDGEY
+	db 9, PIDGEOTTO
+	; day
+	db 3, CATERPIE
+	db 4, METAPOD
+	db 4, CATERPIE
+	db 5, CATERPIE
+	db 4, PIDGEY
+	db 6, PIDGEY
+	db 9, PIDGEOTTO
+	; nite
+	db 3, CATERPIE
+	db 4, METAPOD
+	db 4, CATERPIE
+	db 5, CATERPIE
+	db 4, PIDGEY
+	db 6, PIDGEY
+	db 9, PIDGEOTTO
+	end_grass_wildmons
+
 	def_grass_wildmons ROUTE_2
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn

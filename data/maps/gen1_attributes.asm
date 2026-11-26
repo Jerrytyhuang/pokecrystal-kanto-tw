@@ -1,0 +1,52 @@
+; Gen 1 Kanto layouts (round 1). See docs/kanto_eras.md.
+
+DEF Route1Gen1_MapScripts EQUS "Route1_MapScripts"
+DEF ViridianCityGen1_MapScripts EQUS "ViridianCity_MapScripts"
+DEF PewterCityGen1_MapScripts EQUS "PewterCity_MapScripts"
+DEF PewterGymGen1_MapScripts EQUS "PewterGym_MapScripts"
+DEF PalletTownEra1_Blocks EQUS "PalletTown_Blocks"
+DEF PalletTownEra1_MapScripts EQUS "PalletTown_MapScripts"
+DEF PalletTownEra1_MapEvents EQUS "PalletTown_MapEvents"
+DEF Route22Era1_Blocks EQUS "Route22_Blocks"
+DEF Route22Era1_MapScripts EQUS "Route22_MapScripts"
+DEF Route22Era1_MapEvents EQUS "Route22_MapEvents"
+DEF Route3Era1_Blocks EQUS "Route3_Blocks"
+DEF Route3Era1_MapScripts EQUS "Route3_MapScripts"
+DEF Route3Era1_MapEvents EQUS "Route3_MapEvents"
+
+	map_attributes Route1Gen1, ROUTE_1_GEN1, $0f
+	connection north, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -5
+	connection south, PalletTownEra1, PALLET_TOWN_ERA1, 0
+
+	map_attributes ViridianCityGen1, VIRIDIAN_CITY_GEN1, $0f
+	connection north, Route2Gen1, ROUTE_2_GEN1, 5
+	connection south, Route1Gen1, ROUTE_1_GEN1, 5
+	connection west, Route22Era1, ROUTE_22_ERA1, 4
+
+	map_attributes Route2Gen1, ROUTE_2_GEN1, $0f
+	connection north, PewterCityGen1, PEWTER_CITY_GEN1, -5
+	connection south, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -5
+
+	map_attributes PewterCityGen1, PEWTER_CITY_GEN1, $0a
+	connection south, Route2Gen1, ROUTE_2_GEN1, 5
+	connection east, Route3Era1, ROUTE_3_ERA1, 4
+
+	map_attributes PewterGymGen1, PEWTER_GYM_GEN1, $03
+	map_attributes ViridianForest, VIRIDIAN_FOREST, $03
+	map_attributes ViridianForestSouthGate, VIRIDIAN_FOREST_SOUTH_GATE, $0a
+	map_attributes ViridianForestNorthGate, VIRIDIAN_FOREST_NORTH_GATE, $0a
+	map_attributes PewterMuseum1F, PEWTER_MUSEUM_1F, $0a
+	map_attributes PewterMuseum2F, PEWTER_MUSEUM_2F, $0a
+	map_attributes ViridianSchoolHouse, VIRIDIAN_SCHOOL_HOUSE, $00
+
+; Vanilla blocks/scripts/events, but connected to the Gen 1 neighbours.
+	map_attributes PalletTownEra1, PALLET_TOWN_ERA1, $0f
+	connection north, Route1Gen1, ROUTE_1_GEN1, 0
+	connection south, Route21, ROUTE_21, 0
+
+	map_attributes Route22Era1, ROUTE_22_ERA1, $2c
+	connection east, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -4
+
+	map_attributes Route3Era1, ROUTE_3_ERA1, $2c
+	connection west, PewterCityGen1, PEWTER_CITY_GEN1, -4
+	connection east, Route4, ROUTE_4, 0

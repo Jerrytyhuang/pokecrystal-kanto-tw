@@ -317,6 +317,8 @@ ENDM
 	map_const PEWTER_POKECENTER_1F,                         5,  4 ;  6
 	map_const PEWTER_POKECENTER_2F_BETA,                    8,  4 ;  7
 	map_const PEWTER_SNOOZE_SPEECH_HOUSE,                   4,  4 ;  8
+	map_const PEWTER_MUSEUM_1F,                            10,  4 ;  9 Gen 1 only
+	map_const PEWTER_MUSEUM_2F,                             7,  4 ; 10 Gen 1 only
 	endgroup
 
 	newgroup FAST_SHIP                                            ; 15
@@ -456,6 +458,10 @@ ENDM
 	map_const ROUTE_2_NUGGET_HOUSE,                         4,  4 ; 11
 	map_const ROUTE_2_GATE,                                 5,  4 ; 12
 	map_const VICTORY_ROAD_GATE,                           10,  9 ; 13
+	map_const VIRIDIAN_FOREST,                             17, 24 ; 14 Gen 1, era-invariant
+	map_const VIRIDIAN_FOREST_SOUTH_GATE,                   5,  4 ; 15 Gen 1, era-invariant
+	map_const VIRIDIAN_FOREST_NORTH_GATE,                   5,  4 ; 16 Gen 1, era-invariant
+	map_const VIRIDIAN_SCHOOL_HOUSE,                        4,  4 ; 17 Gen 1 only
 	endgroup
 
 	newgroup NEW_BARK                                             ; 24
@@ -507,3 +513,25 @@ ENDM
 	endgroup
 
 DEF NUM_MAP_GROUPS EQU const_value ; 26
+
+
+; Gen 1 layouts of maps that also exist in GSC form (see
+; data/maps/kanto_era_variants.asm). Same group/number as the vanilla map;
+; own width/height for the Gen 1 block data and connections.
+MACRO era_variant_const
+;\1: variant id, \2: vanilla map id, \3: width, \4: height
+	DEF GROUP_\1 EQU GROUP_\2
+	DEF MAP_\1 EQU MAP_\2
+	DEF \1_WIDTH EQU \3
+	DEF \1_HEIGHT EQU \4
+ENDM
+
+	era_variant_const ROUTE_1_GEN1,        ROUTE_1,       10, 18
+	era_variant_const VIRIDIAN_CITY_GEN1,  VIRIDIAN_CITY, 20, 18
+	era_variant_const ROUTE_2_GEN1,        ROUTE_2,       10, 36
+	era_variant_const PEWTER_CITY_GEN1,    PEWTER_CITY,   20, 18
+	era_variant_const PEWTER_GYM_GEN1,     PEWTER_GYM,     5,  7
+; vanilla block data, Gen 1 neighbours (connections only)
+	era_variant_const PALLET_TOWN_ERA1,    PALLET_TOWN,   10,  9
+	era_variant_const ROUTE_22_ERA1,       ROUTE_22,      20,  9
+	era_variant_const ROUTE_3_ERA1,        ROUTE_3,       30,  9

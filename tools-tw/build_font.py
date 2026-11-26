@@ -16,6 +16,7 @@ BDF_PATH = ROOT / "tools-tw/fonts/fusion-pixel-12px-monospaced-zh_tw.bdf"
 OUT_BIN = ROOT / "gfx/kanto_tw/font_12x12.bin"
 OUT_BIN_A = ROOT / "gfx/kanto_tw/font_12x12_a.bin"
 OUT_BIN_B = ROOT / "gfx/kanto_tw/font_12x12_b.bin"
+OUT_BIN_C = ROOT / "gfx/kanto_tw/font_12x12_c.bin"
 GLYPHS_PER_BANK = 682  # 682 * 24 = 16368, fits one ROMX bank
 OUT_CHARMAP = ROOT / "data/kanto_tw/charmap_zh.asm"
 OUT_INFO = ROOT / "data/kanto_tw/font_info.asm"
@@ -279,7 +280,9 @@ def main() -> int:
     OUT_BIN.write_bytes(blob)
     split = GLYPHS_PER_BANK * 24
     OUT_BIN_A.write_bytes(blob[:split])
-    OUT_BIN_B.write_bytes(blob[split:])
+    OUT_BIN_B.write_bytes(blob[split:2 * split])
+    OUT_BIN_C.write_bytes(blob[2 * split:])
+    assert len(blob) <= 3 * split, "font needs a 4th bank"
 
     def esc(ch: str) -> str:
         if ch == "\\":

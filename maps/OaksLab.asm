@@ -101,6 +101,7 @@ Oak:
 	waitsfx
 	takeitem OAKS_PARCEL
 	setevent EVENT_DELIVERED_OAKS_PARCEL
+	clearevent EVENT_HIDE_VIRIDIAN_OLD_MAN_AWAKE
 	setmapscene VIRIDIAN_CITY, SCENE_VIRIDIANCITY_NOOP
 	writetext OaksLabDeliverParcelText2
 	waitbutton

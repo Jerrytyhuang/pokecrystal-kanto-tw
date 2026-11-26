@@ -93,6 +93,15 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass BROCK ; 11
 	const BROCK1
+	const BROCK_GEN1
+	const BROCK_REMATCH1
+	const BROCK_REMATCH2
+	const BROCK_REMATCH3
+	const BROCK_REMATCH4
+	const BROCK_REMATCH5
+	const BROCK_REMATCH6
+	const BROCK_REMATCH7
+	const BROCK_REMATCH8
 
 	trainerclass MISTY ; 12
 	const MISTY1
@@ -191,6 +200,7 @@ DEF KRIS EQU __trainer_class__
 	const DANA3
 	const DANA4
 	const DANA5
+	const LASS_VF
 
 	trainerclass JANINE ; 1a
 	const JANINE1
@@ -348,6 +358,10 @@ DEF KRIS EQU __trainer_class__
 	const ARNIE4
 	const ARNIE5
 	const WAYNE
+	const BUG_CATCHER_VF1
+	const BUG_CATCHER_VF2
+	const BUG_CATCHER_VF3
+	const BUG_CATCHER_VF4
 
 	trainerclass FISHER ; 25
 	const JUSTIN
@@ -606,6 +620,7 @@ DEF KRIS EQU __trainer_class__
 	const TODD4
 	const TODD5
 	const QUENTIN
+	const CAMPER_PEWTER_GYM
 
 	trainerclass EXECUTIVEF ; 37
 	const EXECUTIVEF_1

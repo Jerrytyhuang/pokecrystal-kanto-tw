@@ -187,6 +187,7 @@ CianwoodPhotoStudio_Blocks:
 CianwoodLugiaSpeechHouse_Blocks:
 PokeSeersHouse_Blocks:
 ViridianNicknameSpeechHouse_Blocks:
+ViridianSchoolHouse_Blocks:
 Route2NuggetHouse_Blocks:
 PlayersNeighborsHouse_Blocks:
 Route26HealHouse_Blocks:
@@ -1047,3 +1048,37 @@ GoldenrodDeptStoreRoof_Blocks:
 	INCBIN "maps/GoldenrodDeptStoreRoof.blk"
 
 ENDSECTION
+
+
+SECTION "Gen1 Map Blocks", ROMX
+
+Route1Gen1_Blocks:
+	INCBIN "maps/gen1/Route1Gen1.blk"
+
+ViridianCityGen1_Blocks:
+	INCBIN "maps/gen1/ViridianCityGen1.blk"
+
+Route2Gen1_Blocks:
+	INCBIN "maps/gen1/Route2Gen1.blk"
+
+PewterCityGen1_Blocks:
+	INCBIN "maps/gen1/PewterCityGen1.blk"
+
+PewterGymGen1_Blocks:
+	INCBIN "maps/gen1/PewterGymGen1.blk"
+
+ViridianForest_Blocks:
+	INCBIN "maps/gen1/ViridianForest.blk"
+
+ViridianForestSouthGate_Blocks:
+	INCBIN "maps/gen1/ViridianForestSouthGate.blk"
+
+ViridianForestNorthGate_Blocks:
+	INCBIN "maps/gen1/ViridianForestNorthGate.blk"
+
+PewterMuseum1F_Blocks:
+	INCBIN "maps/gen1/PewterMuseum1F.blk"
+
+PewterMuseum2F_Blocks:
+	INCBIN "maps/gen1/PewterMuseum2F.blk"
+

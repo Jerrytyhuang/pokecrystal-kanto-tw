@@ -1,0 +1,69 @@
+; Museum2F -> PewterMuseum2F  7x4 blocks
+warp ('7', '7', 'MUSEUM_1F', '5')
+bg ('11', '2', 'TEXT_MUSEUM2F_SPACE_SHUTTLE_SIGN')
+bg ('2', '5', 'TEXT_MUSEUM2F_MOON_STONE_SIGN')
+obj ('1', '7', 'SPRITE_YOUNGSTER', 'WALK', 'LEFT_RIGHT', 'TEXT_MUSEUM2F_YOUNGSTER')
+obj ('0', '5', 'SPRITE_GRAMPS', 'STAY', 'DOWN', 'TEXT_MUSEUM2F_GRAMPS')
+obj ('7', '5', 'SPRITE_SCIENTIST', 'STAY', 'DOWN', 'TEXT_MUSEUM2F_SCIENTIST')
+obj ('11', '5', 'SPRITE_BRUNETTE_GIRL', 'STAY', 'NONE', 'TEXT_MUSEUM2F_BRUNETTE_GIRL')
+obj ('12', '5', 'SPRITE_HIKER', 'STAY', 'DOWN', 'TEXT_MUSEUM2F_HIKER')
+
+_Museum2FYoungsterText::
+	text "MOON STONE?"
+
+	para "What's so special"
+	line "about it?"
+	done
+
+_Museum2FGrampsText::
+	text "July 20, 1969!"
+
+	para "The 1st lunar"
+	line "landing!"
+
+	para "I bought a color"
+	line "TV to watch it!"
+	done
+
+_Museum2FScientistText::
+	text "We have a space"
+	line "exhibit now."
+	done
+
+_Museum2FBrunetteGirlText::
+	text "I want a PIKACHU!"
+	line "It's so cute!"
+
+	para "I asked my Daddy"
+	line "to catch me one!"
+	done
+
+_Museum2FHikerText1::
+	text "Yeah, a PIKACHU"
+	line "soon, I promise!"
+	done
+
+_Museum2FHikerText2::
+	text "Your PIKACHU looks"
+	line "untamed."
+	cont "May I have it for"
+	cont "my daughter?"
+	done
+
+_Museum2FHikerText3::
+	text "I'd like to get"
+	line "that PIKACHU off"
+	cont "you, but it's too"
+	cont "attached to you."
+	done
+
+_Museum2FSpaceShuttleSignText::
+	text "SPACE SHUTTLE"
+	line "COLUMBIA"
+	done
+
+_Museum2FMoonStoneSignText::
+	text "Meteorite that"
+	line "fell on MT.MOON."
+	cont "(MOON STONE?)"
+	done

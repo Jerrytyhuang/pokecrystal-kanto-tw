@@ -1,0 +1,27 @@
+; ViridianForestNorthGate -> ViridianForestNorthGate  5x4 blocks
+warp ('4', '0', 'LAST_MAP', '2')
+warp ('5', '0', 'LAST_MAP', '2')
+warp ('4', '7', 'VIRIDIAN_FOREST', '1')
+warp ('5', '7', 'VIRIDIAN_FOREST', '1')
+obj ('3', '2', 'SPRITE_SUPER_NERD', 'STAY', 'NONE', 'TEXT_VIRIDIANFORESTNORTHGATE_SUPER_NERD')
+obj ('2', '5', 'SPRITE_GRAMPS', 'STAY', 'NONE', 'TEXT_VIRIDIANFORESTNORTHGATE_GRAMPS')
+
+_ViridianForestNorthGateSuperNerdText::
+	text "Many #MON live"
+	line "only in forests "
+	cont "and caves."
+
+	para "You need to look"
+	line "everywhere to get"
+	cont "different kinds!"
+	done
+
+_ViridianForestNorthGateGrampsText::
+	text "Have you noticed"
+	line "the bushes on the"
+	cont "roadside?"
+
+	para "They can be cut"
+	line "down by a special"
+	cont "#MON move."
+	done

@@ -13,3 +13,8 @@ SECTION "Kanto TW Font B", ROMX
 
 TWFontB::
 	INCBIN "gfx/kanto_tw/font_12x12_b.bin"
+
+SECTION "Kanto TW Font C", ROMX
+
+TWFontC::
+	INCBIN "gfx/kanto_tw/font_12x12_c.bin"
