@@ -2002,6 +2002,9 @@ GetAnyMapPointer::
 
 ; outputs:
 ; hl points to the map within its group
+; (Kanto era: before round 3, maps listed in KantoEraVariants use their
+; Gen 1 header instead. bc is preserved.)
+	push bc
 	push bc ; save map number for later
 
 	; get pointer to map group
@@ -2022,6 +2025,48 @@ GetAnyMapPointer::
 	ld b, 0
 	ld a, MAP_LENGTH
 	call AddNTimes
+	pop bc
+	; fallthrough
+
+KantoEraRemapMapPointer:
+; If wKantoEra != KANTO_ERA_GSC and (b, c) has an entry in KantoEraVariants
+; (same ROM bank as MapGroupPointers), return that entry's header in hl.
+	push de
+	ldh a, [rWBK]
+	ld d, a
+	ld a, BANK(wEventFlags)
+	ldh [rWBK], a
+	ld a, [wKantoEra]
+	ld e, a
+	ld a, d
+	ldh [rWBK], a
+	ld a, e
+	cp KANTO_ERA_GSC
+	jr z, .done
+	push hl
+	ld hl, KantoEraVariants
+.loop
+	ld a, [hli]
+	and a
+	jr z, .none
+	cp b
+	ld a, [hli]
+	jr nz, .next
+	cp c
+	jr nz, .next
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	pop de ; discard the vanilla header pointer
+	jr .done
+.next
+	inc hl
+	inc hl
+	jr .loop
+.none
+	pop hl
+.done
+	pop de
 	ret
 
 GetMapField::

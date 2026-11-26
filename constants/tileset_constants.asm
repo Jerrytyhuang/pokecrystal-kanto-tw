@@ -36,6 +36,10 @@
 	const TILESET_KABUTO_WORD_ROOM     ; 22
 	const TILESET_OMANYTE_WORD_ROOM    ; 23
 	const TILESET_AERODACTYL_WORD_ROOM ; 24
+	const TILESET_GEN1_OVERWORLD               ; 25 (Gen 1 Kanto, this hack)
+	const TILESET_GEN1_FOREST                  ; 26 (Gen 1 Kanto, this hack)
+	const TILESET_GEN1_GATE                    ; 27 (Gen 1 Kanto, this hack)
+	const TILESET_GEN1_GYM                     ; 28 (Gen 1 Kanto, this hack)
 DEF NUM_TILESETS EQU const_value - 1
 
 ; wTileset struct size

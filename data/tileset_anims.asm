@@ -10,6 +10,7 @@ ENDM
 Tileset0Anim:
 TilesetJohtoModernAnim:
 TilesetKantoAnim:
+TilesetGen1OverworldAnim: ; same water ($14) and flower ($03) tiles as Gen 1
 	tileframe AnimateWaterTile,        vTiles2 tile $14
 	tileframe WaitTileAnimation
 	tileframe WaitTileAnimation
@@ -232,6 +233,9 @@ TilesetHouseAnim:
 TilesetPlayersHouseAnim:
 TilesetPokecenterAnim:
 TilesetGateAnim:
+TilesetGen1ForestAnim:
+TilesetGen1GateAnim:
+TilesetGen1GymAnim:
 TilesetLabAnim:
 TilesetFacilityAnim:
 TilesetMartAnim:

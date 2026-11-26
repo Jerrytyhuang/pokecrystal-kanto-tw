@@ -335,3 +335,43 @@ INCBIN "data/tilesets/omanyte_word_room_metatiles.bin"
 
 TilesetAerodactylWordRoomMeta::
 INCBIN "data/tilesets/aerodactyl_word_room_metatiles.bin"
+
+
+SECTION "Gen1 Kanto Tilesets", ROMX, BANK[$80]
+; imported by tools-tw/gen1_tileset.py from pret/pokeyellow
+
+TilesetGen1OverworldGFX::
+INCBIN "gfx/tilesets/gen1_overworld.2bpp.lz"
+
+TilesetGen1OverworldMeta::
+INCBIN "data/tilesets/gen1_overworld_metatiles.bin"
+
+TilesetGen1OverworldColl::
+INCLUDE "data/tilesets/gen1_overworld_collision.asm"
+
+TilesetGen1ForestGFX::
+INCBIN "gfx/tilesets/gen1_forest.2bpp.lz"
+
+TilesetGen1ForestMeta::
+INCBIN "data/tilesets/gen1_forest_metatiles.bin"
+
+TilesetGen1ForestColl::
+INCLUDE "data/tilesets/gen1_forest_collision.asm"
+
+TilesetGen1GateGFX::
+INCBIN "gfx/tilesets/gen1_gate.2bpp.lz"
+
+TilesetGen1GateMeta::
+INCBIN "data/tilesets/gen1_gate_metatiles.bin"
+
+TilesetGen1GateColl::
+INCLUDE "data/tilesets/gen1_gate_collision.asm"
+
+TilesetGen1GymGFX::
+INCBIN "gfx/tilesets/gen1_gym.2bpp.lz"
+
+TilesetGen1GymMeta::
+INCBIN "data/tilesets/gen1_gym_metatiles.bin"
+
+TilesetGen1GymColl::
+INCLUDE "data/tilesets/gen1_gym_collision.asm"

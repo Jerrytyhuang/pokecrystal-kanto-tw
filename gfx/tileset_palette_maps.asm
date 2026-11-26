@@ -72,6 +72,18 @@ TilesetOmanyteWordRoomPalMap:
 TilesetAerodactylWordRoomPalMap:
 INCLUDE "gfx/tilesets/ruins_of_alph_palette_map.asm"
 
+TilesetGen1OverworldPalMap:
+INCLUDE "gfx/tilesets/gen1_overworld_palette_map.asm"
+
+TilesetGen1ForestPalMap:
+INCLUDE "gfx/tilesets/gen1_forest_palette_map.asm"
+
+TilesetGen1GatePalMap:
+INCLUDE "gfx/tilesets/gen1_gate_palette_map.asm"
+
+TilesetGen1GymPalMap:
+INCLUDE "gfx/tilesets/gen1_gym_palette_map.asm"
+
 TilesetRadioTowerPalMap:
 INCLUDE "gfx/tilesets/radio_tower_palette_map.asm"
 

@@ -1468,8 +1468,15 @@
 	const EVENT_GOT_POKEDEX_KANTO
 	const EVENT_NAMED_RIVAL_KANTO
 	const EVENT_HIDE_OAKS_ASSISTANTS
+; Kanto era byte (8 flag bits used as one byte; see docs/kanto_eras.md).
+; Saved with the rest of wEventFlags, so PKHeX just sees 8 event flags.
+	assert const_value % 8 == 0, "Kanto era byte must be byte-aligned"
+DEF KANTO_ERA_EVENT_BYTE EQU const_value / 8
+	const_skip 8
+; Gen 1 Kanto slice 2 (this hack)
+	const EVENT_KANTO_GEN1_PLACEHOLDER
 
-; Unused: next 48 events
+; Unused: remaining events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

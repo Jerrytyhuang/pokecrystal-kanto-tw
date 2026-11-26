@@ -1,3 +1,8 @@
+; Kanto map eras (wKantoEra, see docs/kanto_eras.md)
+DEF KANTO_ERA_GEN1 EQU 1 ; rounds 1-2 (0 = new game, treated as Gen 1)
+DEF KANTO_ERA_GSC  EQU 3 ; round 3
+DEF wKantoEra EQUS "(wEventFlags + KANTO_ERA_EVENT_BYTE)"
+
 MACRO newgroup
 ;\1: group id
 	const_skip
