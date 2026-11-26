@@ -825,7 +825,7 @@ LoadBluePage:
 	dw wBufferMonOT
 
 IDNoString:
-	db "<ID>№@"
+	db "<ID><ID2>@"
 
 OTString:
 	db "訓練家/@"

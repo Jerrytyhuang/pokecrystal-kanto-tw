@@ -508,7 +508,7 @@ DisplayHOFMon:
 	hlcoord 7, 16
 	ld a, '<ID>'
 	ld [hli], a
-	ld a, '№'
+	ld a, '<ID2>'
 	ld [hli], a
 	ld [hl], '/'
 	hlcoord 10, 16
@@ -578,7 +578,7 @@ HOF_AnimatePlayerPic:
 	hlcoord 1, 6
 	ld a, '<ID>'
 	ld [hli], a
-	ld a, '№'
+	ld a, '<ID2>'
 	ld [hli], a
 	ld [hl], '/'
 	hlcoord 4, 6

@@ -79,7 +79,8 @@
 	charmap "<DO>",      $70 ; precomposed hiragana do (ど), unused
 	charmap "◀",         $71
 	charmap "『",         $72 ; Japanese opening quote, unused
-	charmap "<ID>",      $73
+	charmap "<ID>",      $73 ; Kanto TW: 8px 編
+	charmap "<ID2>",     $72 ; Kanto TW: 8px 號 (was the unused 『 tile)
 	charmap "№",         $74
 
 ; Actual characters (from other graphics files)

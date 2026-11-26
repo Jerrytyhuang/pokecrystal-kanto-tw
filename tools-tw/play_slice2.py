@@ -568,6 +568,20 @@ def seg2_pewter_town():
     save("s17_pewter_town")
 
 
+def gym_heal():
+    """Walk out of the gym, heal at the Pokecenter, come back in."""
+    # the follower can be standing on the mat; side-step and use the other half
+    for x in (4, 5, 4):
+        v.walk_to(x, 12)
+        if push_until_map("down", "PEWTER_CITY", tries=2):
+            break
+    need(v.wait_map(*key("PEWTER_CITY"), timeout=10), "gym exit")
+    v.tick(40)
+    enter_door(13, 25, "PEWTER_POKECENTER_1F")
+    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    enter_door(16, 17, "PEWTER_GYM")
+
+
 def seg2_gym():
     load("s17_pewter_town")
     m0 = money()
@@ -578,6 +592,10 @@ def seg2_gym():
     interact(3, 6, tag="camper")
     log(f"camper beaten: {p1.event_set('EVENT_BEAT_PEWTER_GYM_JR_TRAINER')}")
     m1 = money()
+    if need_heal(0.9):
+        gym_heal()
+        log(f"healed before Brock: {party()[1]}/{party()[2]}")
+    save("s17b_before_brock")
     v.walk_to(4, 2)
     v.hold("up", 3); v.tick(8)
     v.tap("a", 4, 60); v.tick(60)
@@ -608,17 +626,8 @@ def seg2_rematch():
     load("s18_brock")
     m0, tm0, b0 = money(), tm_count(34), M(A("wKantoBadges"))
     # heal first so the rematch is a fair test
-    # the follower can be standing on the mat; side-step and use the other half
-    for x in (4, 5, 4):
-        v.walk_to(x, 12)
-        if push_until_map("down", "PEWTER_CITY", tries=2):
-            break
-    need(v.wait_map(*key("PEWTER_CITY"), timeout=10), "gym exit")
-    v.tick(40)
-    enter_door(13, 25, "PEWTER_POKECENTER_1F")
-    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    gym_heal()
     m0 = money()
-    enter_door(16, 17, "PEWTER_GYM")
     v.walk_to(4, 2)
     v.hold("up", 3); v.tick(8)
     v.tap("a", 4, 30)
