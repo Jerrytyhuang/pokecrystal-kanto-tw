@@ -22,9 +22,13 @@ def sha1(data: bytes) -> str:
 
 
 def write_ips(src: bytes, dst: bytes, path: Path) -> None:
-    assert len(src) == len(dst)
+    # The target may be larger than the source (2 MB -> 4 MB). IPS offsets are
+    # 24-bit (< 16 MB), so growth is fine; the grown tail is written fully
+    # (RLE records for constant runs) so no patcher has to guess the padding.
+    assert len(dst) >= len(src)
+    assert len(dst) <= 0x1000000
     out = bytearray(b"PATCH")
-    n = len(dst)
+    n = len(src)
     i = 0
     while i < n:
         if src[i] == dst[i]:
@@ -45,6 +49,21 @@ def write_ips(src: bytes, dst: bytes, path: Path) -> None:
             if not chunk:
                 continue
         out += offset.to_bytes(3, "big") + struct.pack(">H", len(chunk)) + chunk
+    i = len(src)
+    while i < len(dst):
+        j = i + 1
+        while j < len(dst) and dst[j] == dst[i] and j - i < 0xFFFF:
+            j += 1
+        if j - i >= 8:
+            assert i != 0x454F46
+            out += i.to_bytes(3, "big") + b"\0\0" + struct.pack(">H", j - i) + bytes([dst[i]])
+        else:
+            j = i + 1
+            while j < len(dst) and j - i < 0xFFFF and not (j + 8 <= len(dst) and len(set(dst[j:j + 8])) == 1):
+                j += 1
+            assert i != 0x454F46
+            out += i.to_bytes(3, "big") + struct.pack(">H", j - i) + dst[i:j]
+        i = j
     out += b"EOF"
     path.write_bytes(out)
 
@@ -66,6 +85,7 @@ def encode_varint(n: int) -> bytes:
 def write_bps(src: bytes, dst: bytes, path: Path, metadata: bytes = b"") -> None:
     # Simple encoder: SourceRead for matches, TargetRead for diffs.
     body = bytearray()
+    trel = 0
     i = 0
     n = len(dst)
     slen = len(src)
@@ -80,9 +100,22 @@ def write_bps(src: bytes, dst: bytes, path: Path, metadata: bytes = b"") -> None
             # varint encode the whole command
             body += encode_varint(((length - 1) << 2) | 0)
             i = j
+        elif i >= slen and i + 16 <= n and len(set(dst[i:i + 16])) == 1:
+            # constant run in the grown tail: TargetRead 1 byte, then an
+            # overlapping TargetCopy of it (RLE)
+            j = i + 1
+            while j < n and dst[j] == dst[i]:
+                j += 1
+            body += encode_varint((0 << 2) | 1) + dst[i:i + 1]
+            delta = i - trel
+            body += encode_varint(((j - i - 2) << 2) | 3)
+            body += encode_varint((abs(delta) << 1) | (1 if delta < 0 else 0))
+            trel = i + (j - i - 1)
+            i = j
         else:
             j = i + 1
-            while j < n and (j >= slen or src[j] != dst[j]):
+            while j < n and (j >= slen or src[j] != dst[j]) and not (
+                    j >= slen and j + 16 <= n and len(set(dst[j:j + 16])) == 1):
                 j += 1
             length = j - i
             body += encode_varint(((length - 1) << 2) | 1)  # TargetRead
