@@ -60,6 +60,8 @@ Pokedex:
 	call ClearSprites
 	ld a, [wCurDexMode]
 	ld [wLastDexMode], a
+	xor a
+	ld [wTWPinSlots], a
 
 	pop af
 	ldh [hInMenu], a
@@ -391,7 +393,7 @@ Pokedex_Page:
 	call Pokedex_GetSelectedMon
 	ld [wPrevDexEntry], a
 	farcall DisplayDexEntry
-	call WaitBGMap
+	call WaitBGMap2 ; attributes too (page text may switch VRAM banks)
 	ret
 
 Pokedex_ReinitDexEntryScreen:
@@ -1085,6 +1087,9 @@ Pokedex_DrawMainScreenBG:
 	hlcoord 0, 9
 	lb bc, 6, 7
 	call Pokedex_PlaceBorder
+	farcall TW_DexPinBegin
+	ld a, $80
+	ld [wTWInvert], a
 	hlcoord 1, 11
 	ld de, String_SEEN
 	call PlaceString
@@ -1098,6 +1103,9 @@ Pokedex_DrawMainScreenBG:
 	hlcoord 1, 14
 	ld de, String_OWN
 	call PlaceString
+	xor a
+	ld [wTWInvert], a
+	farcall TW_DexPinEnd
 	ld hl, wPokedexCaught
 	ld b, wEndPokedexCaught - wPokedexCaught
 	call CountSetBits
@@ -1138,6 +1146,14 @@ String_START_SEARCH:
 	db $3c, $3b, $41, $42, $43, $4b, $4c, $4d, $4e, $3c, -1 ; START > SEARCH
 
 Pokedex_DrawDexEntryScreenBG:
+	ld a, $80
+	ld [wTWInvert], a
+	call .Draw
+	xor a
+	ld [wTWInvert], a
+	ret
+
+.Draw:
 	call Pokedex_FillBackgroundColor2
 	hlcoord 0, 0
 	lb bc, 15, 18
@@ -1531,7 +1547,11 @@ Pokedex_PrintListing:
 	pop hl
 	ld bc, -SCREEN_WIDTH + 2
 	add hl, bc
+	ld a, $80
+	ld [wTWInvert], a
 	call PlaceString
+	xor a
+	ld [wTWInvert], a
 	ret
 
 Pokedex_PrintNumberIfOldMode:

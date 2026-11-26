@@ -95,7 +95,9 @@ TW_TryPlaceCJK::
 	inc hl ; key = index + 1 (0 = empty slot)
 	ld a, l
 	ld [wTWGlyphKey], a
-	ld a, h
+	ld a, [wTWInvert]
+	and $80 ; inverted copies get their own cache key
+	or h
 	ld [wTWGlyphKey + 1], a
 	ld a, [wTWAltRing]
 	and a
@@ -569,6 +571,19 @@ TW_AllocSlot:
 	ld a, b
 	or c
 	jr nz, .scan
+	; pinned slots (labels on a BG map that is not in wTilemap, e.g. the
+	; Pokedex sidebar) are never handed out
+	ld a, [wTWPinSlots]
+	and a
+	jr z, .no_pin
+	ld hl, wTWSlotUsed
+	ld c, a
+.pin
+	ld a, 1
+	ld [hli], a
+	dec c
+	jr nz, .pin
+.no_pin
 	; search from the ring pointer
 	ld a, [wTWFontSlot]
 	ld b, a
@@ -648,7 +663,13 @@ TW_AllocSlot:
 	dec c
 	jr nz, .afind
 .evict
+	ld a, [wTWPinSlots]
+	ld b, a
 	ld a, [wTWFontSlot]
+	cp b
+	jr nc, .evict_ok
+	ld a, b
+.evict_ok
 	ld b, a
 .found_main
 	ld a, b
@@ -709,6 +730,22 @@ TW_DisableAltRing::
 
 ; hl = glyph, [wTWTileBuf+2] = tile index 0=TL 1=TR 2=BL 3=BR
 TW_BuildTile:
+	call TW_BuildTileRaw
+	ld a, [wTWInvert]
+	and a
+	ret z
+	; white glyph on a dark background (Pokedex list): swap colors 0 and 3
+	ld hl, wTWTileBuf
+	ld b, 16
+.invert
+	ld a, [hl]
+	cpl
+	ld [hli], a
+	dec b
+	jr nz, .invert
+	ret
+
+TW_BuildTileRaw:
 	ld a, [wTWTileIdx]
 	ld de, 8 ; bytes to skip for right tiles? we'll compute
 	; source row offset and x nibble
@@ -921,6 +958,8 @@ TW_FixGlyphAttrs::
 	ret
 
 TW_InvalidateGlyphCache::
+	xor a
+	ld [wTWPinSlots], a
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wTWSlotGlyph)
@@ -932,3 +971,16 @@ TW_InvalidateGlyphCache::
 	pop af
 	ldh [rWBK], a
 	ret
+
+; Pokedex sidebar: draw its labels into ring slots 0-3 and keep them there.
+TW_DexPinBegin::
+	call TW_InvalidateGlyphCache
+	xor a
+	ld [wTWFontSlot], a
+	ret
+
+TW_DexPinEnd::
+	ld a, [wTWFontSlot]
+	ld [wTWPinSlots], a
+	ret
+

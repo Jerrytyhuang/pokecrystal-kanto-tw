@@ -77,6 +77,17 @@ DoDexSearchSlowpokeFrame:
 	db -1
 
 DisplayDexEntry:
+; Kanto TW: the entry screen is dark, so 12x12 glyphs are drawn white-on-black.
+	ld a, $80
+	ld [wTWInvert], a
+	call DisplayDexEntryInner
+	push af
+	xor a
+	ld [wTWInvert], a
+	pop af
+	ret
+
+DisplayDexEntryInner:
 ; Kanto TW layout (12x12 glyphs take two rows):
 ;   rows 1-2 name, 3-4 category, 5-6 身高 ... m, 7-8 體重 ... ㎏,
 ;   row 8 No., row 9 divider, rows 10-15 text, rows 16-17 menu.
@@ -211,6 +222,23 @@ DisplayDexEntry:
 	lb bc, 6, SCREEN_WIDTH - 2
 	hlcoord 2, 10
 	call ClearBox
+	; Kanto TW: the previous page's glyphs may have used VRAM bank 1 tiles;
+	; reset those attributes so blanks/punctuation read bank 0 again
+	hlcoord 2, 10, wAttrmap
+	ld b, 6
+.attr_row
+	push hl
+	ld c, SCREEN_WIDTH - 2
+	xor a
+.attr_col
+	ld [hli], a
+	dec c
+	jr nz, .attr_col
+	pop hl
+	ld de, SCREEN_WIDTH
+	add hl, de
+	dec b
+	jr nz, .attr_row
 	hlcoord 1, 9
 	ld bc, SCREEN_WIDTH - 1
 	ld a, $61 ; horizontal divider

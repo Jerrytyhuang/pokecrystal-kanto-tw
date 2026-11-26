@@ -894,6 +894,8 @@ wTWNameCache:: db ; last drawn wNamingScreenCurNameLength ($ff = redraw)
 wTWGlyphKey:: dw
 wTWTileAttr:: db ; BG attribute of the glyph being placed
 wTWAltOK:: db ; 1 = VRAM bank 1 $9000 is free (no overworld tileset)
+wTWPinSlots:: db ; main-ring slots 0..n-1 reserved (Pokedex sidebar labels)
+wTWInvert:: db ; $80 = draw 12x12 glyphs white-on-black (Pokedex list)
 
 
 SECTION UNION "Overworld Map", WRAM0

@@ -126,7 +126,7 @@ def screen_text():
     """Read the screen back as text: DFS glyphs via the slot owner table."""
     k2c = key_to_char()
     g = v.addr("wTWSlotGlyph")
-    keys = [pb.memory[2, g + 2 * i] | pb.memory[2, g + 2 * i + 1] << 8 for i in range(54)]
+    keys = [(pb.memory[2, g + 2 * i] | pb.memory[2, g + 2 * i + 1] << 8) & 0x7fff for i in range(54)]  # bit 15 = inverted copy
     base = v.addr("wTilemap")
     tm = [pb.memory[base + i] for i in range(360)]
     ab = v.addr("wAttrmap")
