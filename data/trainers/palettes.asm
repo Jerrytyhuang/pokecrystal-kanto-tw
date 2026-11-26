@@ -6,8 +6,8 @@ TrainerPalettes:
 
 	table_width COLOR_SIZE * 2
 
-PlayerPalette: ; Chris uses the same colors as Cal
-INCBIN "gfx/trainers/cal.gbcpal", middle_colors
+PlayerPalette: ; the boy player is Red (Mt. Silver Red colors)
+INCBIN "gfx/trainers/red.gbcpal", middle_colors
 KrisPalette: ; Kris shares Falkner's palette
 INCBIN "gfx/trainers/falkner.gbcpal", middle_colors
 INCBIN "gfx/trainers/whitney.gbcpal", middle_colors
