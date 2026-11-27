@@ -1394,78 +1394,78 @@ _ItemsDiscardedText::
 	prompt
 
 _ItemsTooImportantText::
-	text "That's too impor-"
-	line "tant to toss out!"
+	text "這個很重要，"
+	line "不能丟掉！"
 	prompt
 
 _ItemsOakWarningText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
+	text "大木：<PLAYER>！"
+	line "現在不是使用"
+	cont "那個的時候！"
 	done
 
 _PokemonSwapItemText::
-	text "Took @"
+	text "從@"
 	text_ram wMonOrItemNameBuffer
-	text "'s"
-	line "@"
+	text "身上"
+	line "拿回了@"
 	text_ram wStringBuffer1
-	text " and"
+	text "，"
 
-	para "made it hold"
+	para "改讓牠攜帶"
 	line "@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _PokemonHoldItemText::
-	text "Made @"
+	text "讓@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "hold @"
+	line "攜帶了@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _PokemonRemoveMailText::
-	text "Please remove the"
-	line "MAIL first."
+	text "請先把郵件"
+	line "拿下來。"
 	prompt
 
 _PokemonNotHoldingText::
 	text_ram wMonOrItemNameBuffer
-	text " isn't"
-	line "holding anything."
+	text_start
+	line "沒有攜帶道具。"
 	prompt
 
 _ItemStorageFullText::
-	text "Item storage space"
-	line "full."
+	text "道具已經"
+	line "放不下了。"
 	prompt
 
 _PokemonTookItemText::
-	text "Took @"
-	text_ram wStringBuffer1
-	text_start
-	line "from @"
+	text "從@"
 	text_ram wMonOrItemNameBuffer
-	text "."
+	text "身上"
+	line "拿回了@"
+	text_ram wStringBuffer1
+	text "。"
 	prompt
 
 _PokemonAskSwapItemText::
 	text_ram wMonOrItemNameBuffer
-	text " is"
-	line "already holding"
+	text_start
+	line "已經攜帶著"
 
 	para "@"
 	text_ram wStringBuffer1
-	text "."
-	line "Switch items?"
+	text "。"
+	line "要交換道具嗎？"
 	done
 
 _ItemCantHeldText::
-	text "This item can't be"
-	line "held."
+	text "這個道具"
+	line "不能攜帶。"
 	prompt
 
 _MailLoseMessageText::
@@ -1505,11 +1505,11 @@ _PokemonNotEnoughHPText::
 	prompt
 
 _MayRegisterItemText::
-	text "An item in your"
-	line "PACK may be"
+	text "背包裡的道具"
+	line "可以登錄到"
 
-	para "registered for use"
-	line "on SELECT Button."
+	para "ＳＥＬＥＣＴ鍵上"
+	line "使用。"
 	done
 
 _OakText1::

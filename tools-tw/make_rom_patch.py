@@ -14,6 +14,11 @@ STOCK_CANDIDATES = [
     Path("/tmp/pokecrystal-stock-v10.gbc"),
 ]
 EXPECTED_STOCK = "f4cd194bdee0d04ca4eac29e09b8e4e9d818c133"
+# US Crystal v1.1 ("Rev 1"). IPS has no source check, so many players apply
+# it to v1.1: the IPS also rewrites every byte where v1.1 differs from v1.0,
+# making the result identical on either. (pret builds it: make crystal11.)
+REV1_CANDIDATES = [Path("/tmp/pokecrystal-stock-v11.gbc")]
+EXPECTED_REV1 = "f2f52230b536214ef7c9924f483392993e226cfb"
 
 
 def sha1(data: bytes) -> str:
@@ -21,7 +26,7 @@ def sha1(data: bytes) -> str:
     return hashlib.sha1(data).hexdigest()
 
 
-def write_ips(src: bytes, dst: bytes, path: Path) -> None:
+def write_ips(src: bytes, dst: bytes, path: Path, alt_srcs: tuple[bytes, ...] = ()) -> None:
     # The target may be larger than the source (2 MB -> 4 MB). IPS offsets are
     # 24-bit (< 16 MB), so growth is fine; the grown tail is written fully
     # (RLE records for constant runs) so no patcher has to guess the padding.
@@ -30,13 +35,16 @@ def write_ips(src: bytes, dst: bytes, path: Path) -> None:
     out = bytearray(b"PATCH")
     n = len(src)
     i = 0
+    def differs(k: int) -> bool:
+        return src[k] != dst[k] or any(k < len(a) and a[k] != dst[k] for a in alt_srcs)
+
     while i < n:
-        if src[i] == dst[i]:
+        if not differs(i):
             i += 1
             continue
         start = i
         i += 1
-        while i < n and src[i] != dst[i] and (i - start) < 0xFFFF:
+        while i < n and differs(i) and (i - start) < 0xFFFF:
             i += 1
         # IPS offset is 3 bytes; avoid the literal EOF address 0x454F46 as an offset
         offset = start
@@ -149,7 +157,14 @@ def main() -> int:
     outdir.mkdir(exist_ok=True)
     ips = outdir / "pokecrystal-kanto-tw.ips"
     bps = outdir / "pokecrystal-kanto-tw.bps"
-    write_ips(src, dst, ips)
+    alts = []
+    rev1_path = next((p for p in REV1_CANDIDATES if p.exists()), None)
+    if rev1_path and sha1(rev1_path.read_bytes()) == EXPECTED_REV1:
+        alts.append(rev1_path.read_bytes())
+        print("IPS also covers v1.1:", rev1_path)
+    else:
+        print("WARNING: v1.1 ROM not found; IPS will only be exact on v1.0", file=sys.stderr)
+    write_ips(src, dst, ips, tuple(alts))
     write_bps(src, dst, bps, metadata=b"pokecrystal-kanto-tw")
     print("stock", h)
     print("patched", sha1(dst))

@@ -260,6 +260,14 @@ def load(name):
     with (STATES / f"{name}.state").open("rb") as f:
         pb.load_state(f)
     v.tick(2)
+    if os.environ.get("KTW_FORCE_HOUR"):
+        # Shift the game clock (wStartHour offset) so the segment runs at
+        # the given hour: morning/night take different code paths.
+        want = int(os.environ["KTW_FORCE_HOUR"])
+        cur = pb.memory[0xFF94]
+        pb.memory[1, 0xD4B7] = (pb.memory[1, 0xD4B7] + want - cur) % 24
+        v.tick(4)
+        print(f"  [clock] hour {cur} -> {pb.memory[0xFF94]}", flush=True)
     print(f"[load] {name} loc={v.loc()}", flush=True)
 
 
@@ -267,10 +275,16 @@ def seg_boot():
     for i in range(80):
         pb.button("start", 4); v.tick(8)
         pb.button("a", 4); v.tick(12)
+        if v.tile_at(0, 12) == 0x79:  # textbox: new game / clock / Oak
+            note_dialogue("boot")
     for i in range(400):
         if v.name_menu_visible():
             break
+        note_dialogue("boot")
         pb.button("a", 4); v.tick(22)
+    if ORPHANS:
+        # untranslated 1-byte Latin text: its font tiles are now glyph slots
+        v.fail(f"stray Latin tiles in the intro / clock dialogue: {ORPHANS}")
     if not v.name_menu_visible():
         v.fail("no player name menu")
     for _ in range(90):
@@ -369,6 +383,35 @@ def seg_to_pallet():
     v.tick(30)
     v.shot("p_pallet")
     save("s2_pallet")
+
+
+def seg_oak_left_column():
+    """Oak's Route 1 scene entered on the left path column (x 10). Oak used to
+    spawn on the player's tile there. Checks the player steps aside, Oak stops
+    behind, and the scene still warps to the lab. Saves no checkpoint."""
+    load("s2_pallet")
+    if not v.walk_to(8, 0):
+        v.fail("pallet north exit, left column")
+    pb.button("up", 40); v.tick(60)
+    g, n, x, y, _ = v.loc()
+    if (x, y) != (10, 35):
+        v.fail(f"expected to stop at route 1 (10, 35), got {v.loc()}")
+    seen_close = False
+    for i in range(300):
+        if screen_has("好險"):
+            g, n, x, y, _ = v.loc()
+            if (x, y) != (10, 33):
+                v.fail(f"player not moved up for Oak: {v.loc()}")
+            if not seen_close:
+                v.shot("p_oak_left_column")
+            seen_close = True
+        if (v.loc()[0], v.loc()[1]) == (v.GROUP_PALLET, v.MAP_OAKS_LAB):
+            break
+        note_dialogue("oak_left")
+        pb.button("a", 3); v.tick(20)
+    if not seen_close or (v.loc()[0], v.loc()[1]) != (v.GROUP_PALLET, v.MAP_OAKS_LAB):
+        v.fail(f"Oak scene (left column) did not reach the lab: {v.loc()} close={seen_close}")
+    print("  oak scene left column OK ->", v.loc(), flush=True)
 
 
 def seg_lab():

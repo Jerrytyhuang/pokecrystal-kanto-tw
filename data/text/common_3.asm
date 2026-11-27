@@ -1461,13 +1461,13 @@ _DeleterAskWhichMonText::
 	prompt
 
 _DSTIsThatOKText::
-	text " DST,"
-	line "is that OK?"
+	text " 夏令時間，"
+	line "這樣可以嗎？"
 	done
 
 _TimeAskOkayText::
-	text ","
-	line "is that OK?"
+	text "，"
+	line "這樣可以嗎？"
 	done
 
 _TimesetAskDSTText::

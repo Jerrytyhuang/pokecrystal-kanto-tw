@@ -989,3 +989,10 @@ TW_DexPinEnd::
 	ld [wTWPinSlots], a
 	ret
 
+
+TW_DexUnpin::
+; The option/search screens redraw the whole tilemap; give the pinned
+; sidebar slots back to the ring.
+	xor a
+	ld [wTWPinSlots], a
+	jr TW_DexPinBegin

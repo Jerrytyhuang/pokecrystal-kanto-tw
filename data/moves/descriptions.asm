@@ -268,1005 +268,1005 @@ Move00Description:
 	db "?@"
 
 PoundDescription:
-	db   "Pounds with fore-"
-	next "legs or tail.@"
+	db   "用前腳或尾巴"
+	next "拍打對手。@"
 
 KarateChopDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "容易擊中"
+	next "要害。@"
 
 DoubleslapDescription:
-	db   "Repeatedly slaps"
-	next "2-5 times.@"
+	db   "連續拍打"
+	next "2到5次。@"
 
 CometPunchDescription:
-	db   "Repeatedly punches"
-	next "2-5 times.@"
+	db   "連續出拳"
+	next "2到5次。@"
 
 MegaPunchDescription:
-	db   "A powerful punch"
-	next "thrown very hard.@"
+	db   "用盡全力"
+	next "揮出重拳。@"
 
 PayDayDescription:
-	db   "Throws coins. Gets"
-	next "them back later.@"
+	db   "丟出錢幣攻擊，"
+	next "戰後可撿回。@"
 
 FirePunchDescription:
-	db   "A fiery punch. May"
-	next "cause a burn.@"
+	db   "火焰拳頭。"
+	next "有時會灼傷。@"
 
 IcePunchDescription:
-	db   "An icy punch. May"
-	next "cause freezing.@"
+	db   "冰凍拳頭。"
+	next "有時會冰凍。@"
 
 ThunderpunchDescription:
-	db   "An electric punch."
-	next "It may paralyze.@"
+	db   "帶電的拳頭。"
+	next "有時會麻痺。@"
 
 ScratchDescription:
-	db   "Scratches with"
-	next "sharp claws.@"
+	db   "用尖銳的爪子"
+	next "抓對手。@"
 
 VicegripDescription:
-	db   "Grips with power-"
-	next "ful pincers.@"
+	db   "用強力的鉗子"
+	next "夾住對手。@"
 
 GuillotineDescription:
-	db   "A one-hit KO,"
-	next "pincer attack.@"
+	db   "用鉗子夾擊，"
+	next "一擊必殺。@"
 
 RazorWindDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "第1回合蓄力，"
+	next "第2回合攻擊。@"
 
 SwordsDanceDescription:
-	db   "A dance that in-"
-	next "creases ATTACK.@"
+	db   "跳起戰舞，"
+	next "大幅提高攻擊。@"
 
 CutDescription:
-	db   "Cuts using claws,"
-	next "scythes, etc.@"
+	db   "用爪子或鐮刀"
+	next "切斬對手。@"
 
 GustDescription:
-	db   "Whips up a strong"
-	next "gust of wind.@"
+	db   "掀起強風"
+	next "攻擊對手。@"
 
 WingAttackDescription:
-	db   "Strikes the target"
-	next "with wings.@"
+	db   "張開翅膀"
+	next "撞擊對手。@"
 
 WhirlwindDescription:
-	db   "Blows away the foe"
-	next "& ends battle.@"
+	db   "把對手吹走，"
+	next "結束戰鬥。@"
 
 FlyDescription:
-	db   "1st turn: Fly"
-	next "2nd turn: Attack@"
+	db   "第1回合飛起，"
+	next "第2回合攻擊。@"
 
 BindDescription:
-	db   "Binds the target"
-	next "for 2-5 turns.@"
+	db   "綁住對手"
+	next "2到5回合。@"
 
 SlamDescription:
-	db   "Slams the foe with"
-	next "a tail, vine, etc.@"
+	db   "用尾巴或藤蔓"
+	next "摔打對手。@"
 
 VineWhipDescription:
-	db   "Whips the foe with"
-	next "slender vines.@"
+	db   "用細長的藤蔓"
+	next "抽打對手。@"
 
 StompDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "踩踏攻擊。"
+	next "有時會畏縮。@"
 
 DoubleKickDescription:
-	db   "A double kicking"
-	next "attack.@"
+	db   "用雙腳"
+	next "連踢2次。@"
 
 MegaKickDescription:
-	db   "A powerful kicking"
-	next "attack.@"
+	db   "用盡全力"
+	next "踢出重腳。@"
 
 JumpKickDescription:
-	db   "May miss, damaging"
-	next "the user.@"
+	db   "沒踢中時"
+	next "自己會受傷。@"
 
 RollingKickDescription:
-	db   "A fast, spinning"
-	next "kick.@"
+	db   "高速旋轉"
+	next "踢擊對手。@"
 
 SandAttackDescription:
-	db   "Reduces accuracy"
-	next "by throwing sand.@"
+	db   "向臉上撒沙，"
+	next "降低命中率。@"
 
 HeadbuttDescription:
-	db   "An attack that may"
-	next "make foe flinch.@"
+	db   "用頭撞擊。"
+	next "有時會畏縮。@"
 
 HornAttackDescription:
-	db   "An attack using a"
-	next "horn to jab.@"
+	db   "用尖角"
+	next "刺向對手。@"
 
 FuryAttackDescription:
-	db   "Jabs the target"
-	next "2-5 times.@"
+	db   "用角或嘴"
+	next "連刺2到5次。@"
 
 HornDrillDescription:
-	db   "A one-hit KO,"
-	next "drill attack.@"
+	db   "用角鑽擊，"
+	next "一擊必殺。@"
 
 TackleDescription:
-	db   "A full-body charge"
-	next "attack.@"
+	db   "用整個身體"
+	next "撞向對手。@"
 
 BodySlamDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "用身體壓住。"
+	next "有時會麻痺。@"
 
 WrapDescription:
-	db   "Squeezes the foe"
-	next "for 2-5 turns.@"
+	db   "纏住對手"
+	next "2到5回合。@"
 
 TakeDownDescription:
-	db   "A tackle that also"
-	next "hurts the user.@"
+	db   "猛烈衝撞，"
+	next "自己也會受傷。@"
 
 ThrashDescription:
-	db   "Works 2-3 turns"
-	next "and confuses user.@"
+	db   "亂打2到3回合，"
+	next "之後會混亂。@"
 
 DoubleEdgeDescription:
-	db   "A tackle that also"
-	next "hurts the user.@"
+	db   "捨身衝撞，"
+	next "自己也會受傷。@"
 
 TailWhipDescription:
-	db   "Lowers the foe's"
-	next "DEFENSE.@"
+	db   "搖尾巴，"
+	next "降低對手防禦。@"
 
 PoisonStingDescription:
-	db   "An attack that may"
-	next "poison the target.@"
+	db   "用毒針刺。"
+	next "有時會中毒。@"
 
 TwineedleDescription:
-	db   "Jabs the foe twice"
-	next "using stingers.@"
+	db   "用2根毒針"
+	next "連刺2次。@"
 
 PinMissileDescription:
-	db   "Fires pins that"
-	next "strike 2-5 times.@"
+	db   "射出尖針，"
+	next "連刺2到5次。@"
 
 LeerDescription:
-	db   "Reduces the foe's"
-	next "DEFENSE.@"
+	db   "用銳利目光"
+	next "降低對手防禦。@"
 
 BiteDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "用牙齒咬。"
+	next "有時會畏縮。@"
 
 GrowlDescription:
-	db   "Reduces the foe's"
-	next "ATTACK.@"
+	db   "可愛地叫，"
+	next "降低對手攻擊。@"
 
 RoarDescription:
-	db   "Scares wild foes"
-	next "to end battle.@"
+	db   "嚇跑野生的"
+	next "寶可夢。@"
 
 SingDescription:
-	db   "May cause the foe"
-	next "to fall asleep.@"
+	db   "唱歌讓對手"
+	next "睡著。@"
 
 SupersonicDescription:
-	db   "Sound waves that"
-	next "cause confusion.@"
+	db   "發出超音波，"
+	next "讓對手混亂。@"
 
 SonicboomDescription:
-	db   "Always inflicts"
-	next "20HP damage.@"
+	db   "必定造成"
+	next "20點傷害。@"
 
 DisableDescription:
-	db   "Disables the foe's"
-	next "most recent move.@"
+	db   "封住對手"
+	next "剛用過的招式。@"
 
 AcidDescription:
-	db   "An attack that may"
-	next "lower DEFENSE.@"
+	db   "噴灑溶解液。"
+	next "有時降低防禦。@"
 
 EmberDescription:
-	db   "An attack that may"
-	next "inflict a burn.@"
+	db   "小小的火焰。"
+	next "有時會灼傷。@"
 
 FlamethrowerDescription:
-	db   "An attack that may"
-	next "inflict a burn.@"
+	db   "猛烈的火焰。"
+	next "有時會灼傷。@"
 
 MistDescription:
-	db   "Prevents stat"
-	next "reduction.@"
+	db   "用白霧防止"
+	next "能力被降低。@"
 
 WaterGunDescription:
-	db   "Squirts water to"
-	next "attack.@"
+	db   "噴出水柱"
+	next "攻擊對手。@"
 
 HydroPumpDescription:
-	db   "A powerful water-"
-	next "type attack.@"
+	db   "用強力水柱"
+	next "攻擊對手。@"
 
 SurfDescription:
-	db   "A strong water-"
-	next "type attack.@"
+	db   "掀起大浪"
+	next "攻擊對手。@"
 
 IceBeamDescription:
-	db   "An attack that may"
-	next "freeze the foe.@"
+	db   "冰凍光束。"
+	next "有時會冰凍。@"
 
 BlizzardDescription:
-	db   "An attack that may"
-	next "freeze the foe.@"
+	db   "猛烈的暴風雪。"
+	next "有時會冰凍。@"
 
 PsybeamDescription:
-	db   "An attack that may"
-	next "confuse the foe.@"
+	db   "奇妙的光線。"
+	next "有時會混亂。@"
 
 BubblebeamDescription:
-	db   "An attack that may"
-	next "lower SPEED.@"
+	db   "噴出泡沫。"
+	next "有時降低速度。@"
 
 AuroraBeamDescription:
-	db   "An attack that may"
-	next "lower ATTACK.@"
+	db   "彩虹色光束。"
+	next "有時降低攻擊。@"
 
 HyperBeamDescription:
-	db   "1st turn: Attack"
-	next "2nd turn: Rest@"
+	db   "強力攻擊，"
+	next "下回合需休息。@"
 
 PeckDescription:
-	db   "Jabs the foe with"
-	next "a beak, etc.@"
+	db   "用嘴喙"
+	next "啄對手。@"
 
 DrillPeckDescription:
-	db   "A strong, spin-"
-	next "ning-peck attack.@"
+	db   "旋轉身體"
+	next "用嘴喙刺擊。@"
 
 SubmissionDescription:
-	db   "An attack that al-"
-	next "so hurts the user.@"
+	db   "捨身摔投，"
+	next "自己也會受傷。@"
 
 LowKickDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "踢對手腳下。"
+	next "有時會畏縮。@"
 
 CounterDescription:
-	db   "Returns a physical"
-	next "blow double.@"
+	db   "將物理攻擊"
+	next "加倍奉還。@"
 
 SeismicTossDescription:
-	db   "The user's level"
-	next "equals damage HP.@"
+	db   "傷害與"
+	next "自己等級相同。@"
 
 StrengthDescription:
-	db   "A powerful physi-"
-	next "cal attack.@"
+	db   "用盡全力"
+	next "毆打對手。@"
 
 AbsorbDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "吸取對手，"
+	next "回復傷害一半。@"
 
 MegaDrainDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "吸取對手，"
+	next "回復傷害一半。@"
 
 LeechSeedDescription:
-	db   "Steals HP from the"
-	next "foe on every turn.@"
+	db   "種下種子，"
+	next "每回合吸取ＨＰ。@"
 
 GrowthDescription:
-	db   "Raises the SPCL."
-	next "ATK rating.@"
+	db   "讓身體長大，"
+	next "提高特攻。@"
 
 RazorLeafDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "飛出葉片。"
+	next "容易擊中要害。@"
 
 SolarbeamDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "第1回合吸光，"
+	next "第2回合攻擊。@"
 
 PoisonpowderDescription:
-	db   "A move that may"
-	next "poison the foe.@"
+	db   "撒出毒粉，"
+	next "讓對手中毒。@"
 
 StunSporeDescription:
-	db   "A move that may"
-	next "paralyze the foe.@"
+	db   "撒出麻痺粉，"
+	next "讓對手麻痺。@"
 
 SleepPowderDescription:
-	db   "May cause the foe"
-	next "to fall asleep.@"
+	db   "撒出催眠粉，"
+	next "讓對手睡著。@"
 
 PetalDanceDescription:
-	db   "Works 2-3 turns"
-	next "and confuses user.@"
+	db   "亂舞2到3回合，"
+	next "之後會混亂。@"
 
 StringShotDescription:
-	db   "A move that lowers"
-	next "the foe's SPEED.@"
+	db   "吐絲纏住，"
+	next "降低對手速度。@"
 
 DragonRageDescription:
-	db   "Always inflicts"
-	next "40HP damage.@"
+	db   "必定造成"
+	next "40點傷害。@"
 
 FireSpinDescription:
-	db   "Traps foe in fire"
-	next "for 2-5 turns.@"
+	db   "用火焰困住"
+	next "對手2到5回合。@"
 
 ThundershockDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "電擊對手。"
+	next "有時會麻痺。@"
 
 ThunderboltDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "強力電擊。"
+	next "有時會麻痺。@"
 
 ThunderWaveDescription:
-	db   "A move that may"
-	next "cause paralysis.@"
+	db   "微弱電擊，"
+	next "讓對手麻痺。@"
 
 ThunderDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "落下雷電。"
+	next "有時會麻痺。@"
 
 RockThrowDescription:
-	db   "Drops rocks on the"
-	next "enemy.@"
+	db   "丟出岩石"
+	next "攻擊對手。@"
 
 EarthquakeDescription:
-	db   "Tough but useless"
-	next "vs. flying foes.@"
+	db   "引發地震。"
+	next "打不到飛行。@"
 
 FissureDescription:
-	db   "A ground-type,"
-	next "one-hit KO attack.@"
+	db   "讓對手掉進"
+	next "裂縫一擊必殺。@"
 
 DigDescription:
-	db   "1st turn: Burrow"
-	next "2nd turn: Attack@"
+	db   "第1回合鑽地，"
+	next "第2回合攻擊。@"
 
 ToxicDescription:
-	db   "A poison move with"
-	next "increasing damage.@"
+	db   "讓對手中劇毒，"
+	next "傷害逐漸增加。@"
 
 ConfusionDescription:
-	db   "An attack that may"
-	next "cause confusion.@"
+	db   "念力攻擊。"
+	next "有時會混亂。@"
 
 PsychicMDescription:
-	db   "An attack that may"
-	next "lower SPCL.DEF.@"
+	db   "強力念力。"
+	next "有時降低特防。@"
 
 HypnosisDescription:
-	db   "May put the foe to"
-	next "sleep.@"
+	db   "催眠術，"
+	next "讓對手睡著。@"
 
 MeditateDescription:
-	db   "Raises the user's"
-	next "ATTACK.@"
+	db   "喚醒潛力，"
+	next "提高攻擊。@"
 
 AgilityDescription:
-	db   "Sharply increases"
-	next "the user's SPEED.@"
+	db   "放鬆身體，"
+	next "大幅提高速度。@"
 
 QuickAttackDescription:
-	db   "Lets the user get"
-	next "in the first hit.@"
+	db   "以極快速度"
+	next "搶先攻擊。@"
 
 RageDescription:
-	db   "Raises ATTACK if"
-	next "the user is hit.@"
+	db   "受到攻擊時"
+	next "攻擊會提高。@"
 
 TeleportDescription:
-	db   "A move for fleeing"
-	next "from battle.@"
+	db   "從野生寶可夢"
+	next "身邊逃走。@"
 
 NightShadeDescription:
-	db   "The user's level"
-	next "equals damage HP.@"
+	db   "傷害與"
+	next "自己等級相同。@"
 
 MimicDescription:
-	db   "Copies a move used"
-	next "by the foe.@"
+	db   "模仿對手"
+	next "用過的招式。@"
 
 ScreechDescription:
-	db   "Sharply reduces"
-	next "the foe's DEFENSE.@"
+	db   "刺耳的叫聲，"
+	next "大幅降低防禦。@"
 
 DoubleTeamDescription:
-	db   "Heightens evasive-"
-	next "ness.@"
+	db   "製造分身，"
+	next "提高閃避率。@"
 
 RecoverDescription:
-	db   "Restores HP by 1/2"
-	next "the max HP.@"
+	db   "回復最大ＨＰ"
+	next "的一半。@"
 
 HardenDescription:
-	db   "Raises the user's"
-	next "DEFENSE.@"
+	db   "讓身體變硬，"
+	next "提高防禦。@"
 
 MinimizeDescription:
-	db   "Heightens evasive-"
-	next "ness.@"
+	db   "讓身體變小，"
+	next "提高閃避率。@"
 
 SmokescreenDescription:
-	db   "Lowers the foe's"
-	next "accuracy.@"
+	db   "噴出煙霧，"
+	next "降低命中率。@"
 
 ConfuseRayDescription:
-	db   "A move that causes"
-	next "confusion.@"
+	db   "用奇怪的光"
+	next "讓對手混亂。@"
 
 WithdrawDescription:
-	db   "Heightens the"
-	next "user's DEFENSE.@"
+	db   "縮進殼裡，"
+	next "提高防禦。@"
 
 DefenseCurlDescription:
-	db   "Heightens the"
-	next "user's DEFENSE.@"
+	db   "縮起身體，"
+	next "提高防禦。@"
 
 BarrierDescription:
-	db   "Sharply increases"
-	next "user's DEFENSE.@"
+	db   "製造屏障，"
+	next "大幅提高防禦。@"
 
 LightScreenDescription:
-	db   "Ups SPCL.DEF with"
-	next "a wall of light.@"
+	db   "製造光牆，"
+	next "提高特防。@"
 
 HazeDescription:
-	db   "Eliminates all"
-	next "stat changes.@"
+	db   "讓所有能力"
+	next "變化復原。@"
 
 ReflectDescription:
-	db   "Raises DEFENSE"
-	next "with a barrier.@"
+	db   "製造反射壁，"
+	next "提高防禦。@"
 
 FocusEnergyDescription:
-	db   "Raises the criti-"
-	next "cal hit ratio.@"
+	db   "集中精神，"
+	next "容易擊中要害。@"
 
 BideDescription:
-	db   "Waits 2-3 turns &"
-	next "hits back double.@"
+	db   "忍耐2到3回合，"
+	next "加倍奉還。@"
 
 MetronomeDescription:
-	db   "Randomly uses any"
-	next "#MON move.@"
+	db   "隨機使出"
+	next "任何招式。@"
 
 MirrorMoveDescription:
-	db   "Counters with the"
-	next "same move.@"
+	db   "使出對手"
+	next "剛用過的招式。@"
 
 SelfdestructDescription:
-	db   "Powerful but makes"
-	next "the user faint.@"
+	db   "強力攻擊，"
+	next "自己會倒下。@"
 
 EggBombDescription:
-	db   "Eggs are hurled at"
-	next "the foe.@"
+	db   "丟出蛋"
+	next "攻擊對手。@"
 
 LickDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "用長舌頭舔。"
+	next "有時會麻痺。@"
 
 SmogDescription:
-	db   "An attack that may"
-	next "poison the foe.@"
+	db   "噴出毒氣。"
+	next "有時會中毒。@"
 
 SludgeDescription:
-	db   "An attack that may"
-	next "poison the foe.@"
+	db   "丟出污泥。"
+	next "有時會中毒。@"
 
 BoneClubDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "用骨頭打。"
+	next "有時會畏縮。@"
 
 FireBlastDescription:
-	db   "An attack that"
-	next "may cause a burn.@"
+	db   "大字形火焰。"
+	next "有時會灼傷。@"
 
 WaterfallDescription:
-	db   "An aquatic charge"
-	next "attack.@"
+	db   "以驚人氣勢"
+	next "衝撞對手。@"
 
 ClampDescription:
-	db   "Traps the foe for"
-	next "2-5 turns.@"
+	db   "用殼夾住"
+	next "對手2到5回合。@"
 
 SwiftDescription:
-	db   "An attack that"
-	next "never misses.@"
+	db   "射出星星，"
+	next "攻擊必定命中。@"
 
 SkullBashDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "第1回合縮頭，"
+	next "第2回合攻擊。@"
 
 SpikeCannonDescription:
-	db   "Fires spikes to"
-	next "hit 2-5 times.@"
+	db   "射出尖刺，"
+	next "連刺2到5次。@"
 
 ConstrictDescription:
-	db   "An attack that may"
-	next "lower SPEED.@"
+	db   "用觸手纏住。"
+	next "有時降低速度。@"
 
 AmnesiaDescription:
-	db   "Sharply raises the"
-	next "user's SPCL.DEF.@"
+	db   "放空腦袋，"
+	next "大幅提高特防。@"
 
 KinesisDescription:
-	db   "Reduces the foe's"
-	next "accuracy.@"
+	db   "彎曲湯匙，"
+	next "降低命中率。@"
 
 SoftboiledDescription:
-	db   "Restores HP by 1/2"
-	next "the user's max HP.@"
+	db   "回復最大ＨＰ"
+	next "的一半。@"
 
 HiJumpKickDescription:
-	db   "May miss and hurt"
-	next "the user.@"
+	db   "沒踢中時"
+	next "自己會受傷。@"
 
 GlareDescription:
-	db   "A move that may"
-	next "cause paralysis.@"
+	db   "用花紋瞪眼，"
+	next "讓對手麻痺。@"
 
 DreamEaterDescription:
-	db   "Steals HP from a"
-	next "sleeping victim.@"
+	db   "吃掉睡著"
+	next "對手的夢。@"
 
 PoisonGasDescription:
-	db   "A move that may"
-	next "poison the foe.@"
+	db   "噴出毒氣，"
+	next "讓對手中毒。@"
 
 BarrageDescription:
-	db   "Throws orbs to hit"
-	next "2-5 times.@"
+	db   "丟出圓球，"
+	next "連打2到5次。@"
 
 LeechLifeDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "吸血攻擊，"
+	next "回復傷害一半。@"
 
 LovelyKissDescription:
-	db   "May cause the foe"
-	next "to fall asleep.@"
+	db   "可怕的親吻，"
+	next "讓對手睡著。@"
 
 SkyAttackDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "第1回合蓄力，"
+	next "第2回合攻擊。@"
 
 TransformDescription:
-	db   "The user assumes"
-	next "the foe's guise.@"
+	db   "變身成"
+	next "對手的模樣。@"
 
 BubbleDescription:
-	db   "An attack that may"
-	next "reduce SPEED.@"
+	db   "噴出泡泡。"
+	next "有時降低速度。@"
 
 DizzyPunchDescription:
-	db   "An attack that may"
-	next "cause confusion.@"
+	db   "有節奏地揍。"
+	next "有時會混亂。@"
 
 SporeDescription:
-	db   "A move that"
-	next "induces sleep.@"
+	db   "撒出孢子，"
+	next "讓對手睡著。@"
 
 FlashDescription:
-	db   "Blinds the foe to"
-	next "reduce accuracy.@"
+	db   "發出強光，"
+	next "降低命中率。@"
 
 PsywaveDescription:
-	db   "An attack with"
-	next "variable power.@"
+	db   "用念力波攻擊，"
+	next "威力不固定。@"
 
 SplashDescription:
-	db   "Has no effect"
-	next "whatsoever.@"
+	db   "只是在跳，"
+	next "什麼都沒發生。@"
 
 AcidArmorDescription:
-	db   "Sharply raises the"
-	next "user's DEFENSE.@"
+	db   "身體液化，"
+	next "大幅提高防禦。@"
 
 CrabhammerDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "用大鉗子揍。"
+	next "容易擊中要害。@"
 
 ExplosionDescription:
-	db   "Very powerful but"
-	next "makes user faint.@"
+	db   "威力極大，"
+	next "自己會倒下。@"
 
 FurySwipesDescription:
-	db   "Quickly scratches"
-	next "2-5 times.@"
+	db   "用爪子"
+	next "連抓2到5次。@"
 
 BonemerangDescription:
-	db   "An attack that"
-	next "strikes twice.@"
+	db   "丟出骨頭，"
+	next "命中2次。@"
 
 RestDescription:
-	db   "Sleep for 2 turns"
-	next "to fully recover.@"
+	db   "睡2回合，"
+	next "完全回復。@"
 
 RockSlideDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "落下岩石。"
+	next "有時會畏縮。@"
 
 HyperFangDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "用門牙咬。"
+	next "有時會畏縮。@"
 
 SharpenDescription:
-	db   "A move that raises"
-	next "the user's ATTACK.@"
+	db   "讓身體變尖，"
+	next "提高攻擊。@"
 
 ConversionDescription:
-	db   "Change user's type"
-	next "to a move's type.@"
+	db   "屬性變成"
+	next "招式的屬性。@"
 
 TriAttackDescription:
-	db   "Fires three kinds"
-	next "of beams at once.@"
+	db   "同時發射"
+	next "3種光線。@"
 
 SuperFangDescription:
-	db   "Cuts the foe's HP"
-	next "by 1/2.@"
+	db   "讓對手的ＨＰ"
+	next "減少一半。@"
 
 SlashDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "用爪子劈。"
+	next "容易擊中要害。@"
 
 SubstituteDescription:
-	db   "Makes a decoy with"
-	next "1/4 user's max HP.@"
+	db   "用1/4ＨＰ"
+	next "製造替身。@"
 
 StruggleDescription:
-	db   "Used only if all"
-	next "PP are exhausted.@"
+	db   "ＰＰ用完時"
+	next "才會使用。@"
 
 SketchDescription:
-	db   "Copies the foe's"
-	next "move permanently.@"
+	db   "永遠學會"
+	next "對手的招式。@"
 
 TripleKickDescription:
-	db   "Hits three times"
-	next "with rising power.@"
+	db   "連踢3次，"
+	next "威力逐次提高。@"
 
 ThiefDescription:
-	db   "An attack that may"
-	next "steal a held item.@"
+	db   "攻擊時偷走"
+	next "對手的道具。@"
 
 SpiderWebDescription:
-	db   "Prevents fleeing"
-	next "or switching.@"
+	db   "用絲纏住，"
+	next "讓對手無法逃。@"
 
 MindReaderDescription:
-	db   "Ensures the next"
-	next "attack will hit.@"
+	db   "看穿動作，"
+	next "下次必定命中。@"
 
 NightmareDescription:
-	db   "A sleeper loses"
-	next "1/4 HP every turn.@"
+	db   "讓睡著的對手"
+	next "每回合受傷。@"
 
 FlameWheelDescription:
-	db   "An attack that may"
-	next "cause a burn.@"
+	db   "披著火焰衝撞。"
+	next "有時會灼傷。@"
 
 SnoreDescription:
-	db   "An attack useable"
-	next "only while asleep.@"
+	db   "只能在"
+	next "睡著時使用。@"
 
 CurseDescription:
-	db   "Works differently"
-	next "for ghost-types.@"
+	db   "幽靈屬性時"
+	next "效果不同。@"
 
 FlailDescription:
-	db   "Stronger if the"
-	next "user's HP is low.@"
+	db   "自己ＨＰ越少"
+	next "威力越大。@"
 
 Conversion2Description:
-	db   "The user's type is"
-	next "made resistant.@"
+	db   "屬性變成"
+	next "能抵抗的屬性。@"
 
 AeroblastDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "發射氣流。"
+	next "容易擊中要害。@"
 
 CottonSporeDescription:
-	db   "Sharply reduces"
-	next "the foe's SPEED.@"
+	db   "撒出棉花，"
+	next "大幅降低速度。@"
 
 ReversalDescription:
-	db   "Stronger if the"
-	next "user's HP is low.@"
+	db   "自己ＨＰ越少"
+	next "威力越大。@"
 
 SpiteDescription:
-	db   "Cuts the PP of the"
-	next "foe's last move.@"
+	db   "減少對手上次"
+	next "招式的ＰＰ。@"
 
 PowderSnowDescription:
-	db   "An attack that may"
-	next "cause freezing.@"
+	db   "吹出細雪。"
+	next "有時會冰凍。@"
 
 ProtectDescription:
-	db   "Foils attack that"
-	next "turn. It may fail.@"
+	db   "該回合不受"
+	next "攻擊。可能失敗。@"
 
 MachPunchDescription:
-	db   "A fast punch that"
-	next "lands first.@"
+	db   "極快的拳頭，"
+	next "必定先攻。@"
 
 ScaryFaceDescription:
-	db   "Sharply reduces"
-	next "the foe's SPEED.@"
+	db   "用可怕的臉"
+	next "大幅降低速度。@"
 
 FaintAttackDescription:
-	db   "An attack that"
-	next "never misses.@"
+	db   "悄悄接近，"
+	next "攻擊必定命中。@"
 
 SweetKissDescription:
-	db   "A move that causes"
-	next "confusion.@"
+	db   "可愛的親吻，"
+	next "讓對手混亂。@"
 
 BellyDrumDescription:
-	db   "Reduces own HP to"
-	next "maximize ATTACK.@"
+	db   "削減ＨＰ，"
+	next "攻擊提到最高。@"
 
 SludgeBombDescription:
-	db   "An attack that may"
-	next "poison the foe.@"
+	db   "丟出污泥。"
+	next "有時會中毒。@"
 
 MudSlapDescription:
-	db   "Reduces the foe's"
-	next "accuracy.@"
+	db   "向臉上潑泥，"
+	next "降低命中率。@"
 
 OctazookaDescription:
-	db   "An attack that may"
-	next "reduce accuracy.@"
+	db   "噴出墨汁。"
+	next "有時降低命中。@"
 
 SpikesDescription:
-	db   "Hurts foes when"
-	next "they switch out.@"
+	db   "撒下撒菱，"
+	next "換人時受傷。@"
 
 ZapCannonDescription:
-	db   "An attack that"
-	next "always paralyzes.@"
+	db   "電磁砲，"
+	next "必定會麻痺。@"
 
 ForesightDescription:
-	db   "Negates accuracy"
-	next "reduction moves.@"
+	db   "讓閃避率"
+	next "提高無效。@"
 
 DestinyBondDescription:
-	db   "The foe faints if"
-	next "the user does.@"
+	db   "自己倒下時"
+	next "對手也會倒下。@"
 
 PerishSongDescription:
-	db   "Both user and foe"
-	next "faint in 3 turns.@"
+	db   "聽到歌的雙方"
+	next "3回合後倒下。@"
 
 IcyWindDescription:
-	db   "An icy attack that"
-	next "lowers SPEED.@"
+	db   "冰冷的風，"
+	next "降低對手速度。@"
 
 DetectDescription:
-	db   "Evades attack that"
-	next "turn. It may fail.@"
+	db   "該回合不受"
+	next "攻擊。可能失敗。@"
 
 BoneRushDescription:
-	db   "An attack that"
-	next "hits 2-5 times.@"
+	db   "用骨頭"
+	next "連打2到5次。@"
 
 LockOnDescription:
-	db   "Ensures the next"
-	next "attack will hit.@"
+	db   "鎖定對手，"
+	next "下次必定命中。@"
 
 OutrageDescription:
-	db   "Works 2-3 turns"
-	next "and confuses user.@"
+	db   "亂打2到3回合，"
+	next "之後會混亂。@"
 
 SandstormDescription:
-	db   "Inflicts damage"
-	next "every turn.@"
+	db   "捲起沙暴，"
+	next "每回合造成傷害。@"
 
 GigaDrainDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "吸取對手，"
+	next "回復傷害一半。@"
 
 EndureDescription:
-	db   "Always leaves at"
-	next "least 1HP.@"
+	db   "該回合至少"
+	next "留下1點ＨＰ。@"
 
 CharmDescription:
-	db   "Sharply lowers the"
-	next "foe's ATTACK.@"
+	db   "撒嬌，"
+	next "大幅降低攻擊。@"
 
 RolloutDescription:
-	db   "Attacks 5 turns"
-	next "with rising power.@"
+	db   "滾動5回合，"
+	next "威力逐次提高。@"
 
 FalseSwipeDescription:
-	db   "Leaves the foe"
-	next "with at least 1HP.@"
+	db   "手下留情，"
+	next "讓對手留1ＨＰ。@"
 
 SwaggerDescription:
-	db   "Causes confusion"
-	next "and raises ATTACK.@"
+	db   "讓對手混亂，"
+	next "但提高其攻擊。@"
 
 MilkDrinkDescription:
-	db   "Restores HP by 1/2"
-	next "the max HP.@"
+	db   "回復最大ＨＰ"
+	next "的一半。@"
 
 SparkDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "帶電衝撞。"
+	next "有時會麻痺。@"
 
 FuryCutterDescription:
-	db   "Successive hits"
-	next "raise power.@"
+	db   "連續命中時"
+	next "威力會提高。@"
 
 SteelWingDescription:
-	db   "Stiff wings strike"
-	next "the foe.@"
+	db   "用堅硬的翅膀"
+	next "攻擊對手。@"
 
 MeanLookDescription:
-	db   "Prevents fleeing"
-	next "or switching.@"
+	db   "用黑色目光，"
+	next "讓對手無法逃。@"
 
 AttractDescription:
-	db   "Makes the opposite"
-	next "gender infatuated.@"
+	db   "讓異性的對手"
+	next "著迷。@"
 
 SleepTalkDescription:
-	db   "Randomly attacks"
-	next "while asleep.@"
+	db   "睡著時"
+	next "隨機使出招式。@"
 
 HealBellDescription:
-	db   "Eliminates all"
-	next "status problems.@"
+	db   "治好全隊的"
+	next "異常狀態。@"
 
 ReturnDescription:
-	db   "An attack that is"
-	next "based on loyalty.@"
+	db   "越親密"
+	next "威力越大。@"
 
 PresentDescription:
-	db   "A bomb that may"
-	next "restore HP.@"
+	db   "送出炸彈。"
+	next "有時會回復。@"
 
 FrustrationDescription:
-	db   "An attack based on"
-	next "lack of loyalty.@"
+	db   "越不親密"
+	next "威力越大。@"
 
 SafeguardDescription:
-	db   "Prevents all"
-	next "status problems.@"
+	db   "保護全隊"
+	next "不受異常狀態。@"
 
 PainSplitDescription:
-	db   "Adds user & foe's"
-	next "HPs. Shares total.@"
+	db   "雙方ＨＰ相加"
+	next "再平分。@"
 
 SacredFireDescription:
-	db   "An attack that may"
-	next "inflict a burn.@"
+	db   "神聖的火焰。"
+	next "有時會灼傷。@"
 
 MagnitudeDescription:
-	db   "A ground attack"
-	next "with random power.@"
+	db   "引發地震，"
+	next "威力隨機。@"
 
 DynamicpunchDescription:
-	db   "An attack that"
-	next "always confuses.@"
+	db   "全力出拳，"
+	next "必定會混亂。@"
 
 MegahornDescription:
-	db   "A powerful charge"
-	next "attack.@"
+	db   "用堅硬的角"
+	next "猛烈衝撞。@"
 
 DragonbreathDescription:
-	db   "A strong breath"
-	next "attack.@"
+	db   "噴出強力的"
+	next "氣息攻擊。@"
 
 BatonPassDescription:
-	db   "Switches while"
-	next "keeping effects.@"
+	db   "交換寶可夢，"
+	next "保留能力變化。@"
 
 EncoreDescription:
-	db   "Makes the foe re-"
-	next "peat 2-6 times.@"
+	db   "讓對手重覆"
+	next "同招2到6次。@"
 
 PursuitDescription:
-	db   "Heavily strikes"
-	next "switching #MON.@"
+	db   "對手換人時"
+	next "威力加倍。@"
 
 RapidSpinDescription:
-	db   "A high-speed"
-	next "spinning attack.@"
+	db   "高速旋轉"
+	next "攻擊對手。@"
 
 SweetScentDescription:
-	db   "Reduces the foe's"
-	next "evasiveness.@"
+	db   "甜甜的香氣，"
+	next "降低閃避率。@"
 
 IronTailDescription:
-	db   "An attack that may"
-	next "reduce DEFENSE.@"
+	db   "用鋼尾巴打。"
+	next "有時降低防禦。@"
 
 MetalClawDescription:
-	db   "An attack that may"
-	next "up user's ATTACK.@"
+	db   "用鋼爪抓。"
+	next "有時提高攻擊。@"
 
 VitalThrowDescription:
-	db   "A 2nd-strike move"
-	next "that never misses.@"
+	db   "後發制人，"
+	next "攻擊必定命中。@"
 
 MorningSunDescription:
-	db   "Restores HP"
-	next "(varies by time).@"
+	db   "回復ＨＰ，"
+	next "回復量隨時間。@"
 
 SynthesisDescription:
-	db   "Restores HP"
-	next "(varies by time).@"
+	db   "回復ＨＰ，"
+	next "回復量隨時間。@"
 
 MoonlightDescription:
-	db   "Restores HP"
-	next "(varies by time).@"
+	db   "回復ＨＰ，"
+	next "回復量隨時間。@"
 
 HiddenPowerDescription:
-	db   "The power varies"
-	next "with the #MON.@"
+	db   "威力因"
+	next "寶可夢而異。@"
 
 CrossChopDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "雙手交叉劈。"
+	next "容易擊中要害。@"
 
 TwisterDescription:
-	db   "Whips up a tornado"
-	next "to attack.@"
+	db   "捲起龍捲風"
+	next "攻擊對手。@"
 
 RainDanceDescription:
-	db   "Boosts water-type"
-	next "moves for 5 turns.@"
+	db   "下雨5回合，"
+	next "水系招式增強。@"
 
 SunnyDayDescription:
-	db   "Boosts fire-type"
-	next "moves for 5 turns.@"
+	db   "大晴天5回合，"
+	next "火系招式增強。@"
 
 CrunchDescription:
-	db   "An attack that may"
-	next "lower SPCL.DEF.@"
+	db   "用利牙咬碎。"
+	next "有時降低特防。@"
 
 MirrorCoatDescription:
-	db   "Counters a SPCL."
-	next "ATK move double.@"
+	db   "將特殊攻擊"
+	next "加倍奉還。@"
 
 PsychUpDescription:
-	db   "Copies the foe's"
-	next "stat changes.@"
+	db   "複製對手的"
+	next "能力變化。@"
 
 ExtremespeedDescription:
-	db   "A powerful first-"
-	next "strike move.@"
+	db   "以神速衝撞，"
+	next "必定先攻。@"
 
 AncientpowerDescription:
-	db   "An attack that may"
-	next "raise all stats.@"
+	db   "原始之力。"
+	next "有時全能力升。@"
 
 ShadowBallDescription:
-	db   "An attack that may"
-	next "lower SPCL.DEF.@"
+	db   "丟出黑影。"
+	next "有時降低特防。@"
 
 FutureSightDescription:
-	db   "An attack that"
-	next "hits on 3rd turn.@"
+	db   "2回合後"
+	next "才會命中。@"
 
 RockSmashDescription:
-	db   "An attack that may"
-	next "lower DEFENSE.@"
+	db   "打碎岩石的拳。"
+	next "有時降低防禦。@"
 
 WhirlpoolDescription:
-	db   "Traps the foe for"
-	next "2-5 turns.@"
+	db   "用漩渦困住"
+	next "對手2到5回合。@"
 
 BeatUpDescription:
-	db   "Party #MON join"
-	next "in the attack.@"
+	db   "同伴寶可夢"
+	next "一起攻擊。@"

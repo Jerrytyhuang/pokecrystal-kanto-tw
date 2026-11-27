@@ -155,52 +155,50 @@ _OakTimeWokeUpText::
 	text "<……><……><……><……><……><……>"
 	line "<……><……><……><……><……><……>"
 
-	para "Zzz… Hm? Wha…?"
-	line "You woke me up!"
+	para "呼嚕……嗯？什麼……？"
+	line "你把我吵醒了！"
 
-	para "Will you check the"
-	line "clock for me?"
+	para "可以幫我看一下"
+	line "時鐘嗎？"
 	prompt
 
 _OakTimeWhatTimeIsItText::
-	text "What time is it?"
+	text "現在幾點了？"
 	done
 
 _OakTimeWhatHoursText::
-	text "What?@"
+	text "什麼？@"
 	text_end
 
 _OakTimeHoursQuestionMarkText::
-	text "?"
+	text "？"
 	done
 
 _OakTimeHowManyMinutesText::
-	text "How many minutes?"
+	text "那幾分呢？"
 	done
 
 _OakTimeWhoaMinutesText::
-	text "Whoa!@"
+	text "哇！@"
 	text_end
 
 _OakTimeMinutesQuestionMarkText::
-	text "?"
+	text "？"
 	done
 
 _OakTimeOversleptText::
-	text "!"
-	line "I overslept!"
+	text "！"
+	line "我睡過頭了！"
 	done
 
 _OakTimeYikesText::
-	text "!"
-	line "Yikes! I over-"
-	cont "slept!"
+	text "！"
+	line "糟糕！我睡過頭了！"
 	done
 
 _OakTimeSoDarkText::
-	text "!"
-	line "No wonder it's so"
-	cont "dark!"
+	text "！"
+	line "難怪這麼暗！"
 	done
 
 _OakTimeWhatDayIsItText::

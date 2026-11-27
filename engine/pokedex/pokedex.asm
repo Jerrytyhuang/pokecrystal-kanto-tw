@@ -512,6 +512,9 @@ Pokedex_RedisplayDexEntry:
 	ret
 
 Pokedex_InitOptionScreen:
+	; Kanto TW: full-screen redraw, so free the sidebar's pinned glyph slots
+	; (Pokedex_InitMainScreen pins them again)
+	farcall TW_DexUnpin
 	xor a
 	ldh [hBGMapMode], a
 	call ClearSprites
@@ -616,6 +619,9 @@ Pokedex_UpdateOptionScreen:
 	ret
 
 Pokedex_InitSearchScreen:
+	; Kanto TW: full-screen redraw, so free the sidebar's pinned glyph slots
+	; (Pokedex_InitMainScreen pins them again)
+	farcall TW_DexUnpin
 	xor a
 	ldh [hBGMapMode], a
 	call ClearSprites
@@ -1208,6 +1214,9 @@ Pokedex_DrawOptionScreenBG:
 	hlcoord 0, 1
 	ld de, .Title
 	call Pokedex_PlaceString
+	hlcoord 3, 0 ; Kanto TW: 12x12 title on rows 0-1 between the end caps
+	ld de, .TitleTW
+	call Pokedex_PlaceInvertedText
 	hlcoord 3, 4
 	ld de, .Modes
 	call PlaceString
@@ -1220,7 +1229,10 @@ Pokedex_DrawOptionScreenBG:
 	ret
 
 .Title:
-	db $3b, " OPTION ", $3c, -1
+	db $3b, "        ", $3c, -1
+
+.TitleTW:
+	db "選項@"
 
 .Modes:
 	db   "新圖鑑模式"
@@ -1239,6 +1251,9 @@ Pokedex_DrawSearchScreenBG:
 	hlcoord 0, 1
 	ld de, .Title
 	call Pokedex_PlaceString
+	hlcoord 3, 0 ; Kanto TW: 12x12 title on rows 0-1 between the end caps
+	ld de, .TitleTW
+	call Pokedex_PlaceInvertedText
 	hlcoord 8, 4
 	ld de, .TypeLeftRightArrows
 	call Pokedex_PlaceString
@@ -1254,7 +1269,10 @@ Pokedex_DrawSearchScreenBG:
 	ret
 
 .Title:
-	db $3b, " SEARCH ", $3c, -1
+	db $3b, "        ", $3c, -1
+
+.TitleTW:
+	db "搜尋@"
 
 .TypeLeftRightArrows:
 	db $3d, "        ", $3e, -1
@@ -1749,8 +1767,8 @@ Pokedex_DisplayModeDescription:
 	call Pokedex_LoadPointer
 	ld e, l
 	ld d, h
-	hlcoord 1, 14
-	call PlaceString
+	hlcoord 1, 13 ; Kanto TW: 12x12 lines take rows 13-14 and 15-16
+	call Pokedex_PlaceInvertedText
 	ld a, $1
 	ldh [hBGMapMode], a
 	ret
@@ -1762,20 +1780,20 @@ Pokedex_DisplayModeDescription:
 	dw .UnownMode
 
 .NewMode:
-	db   "<PK><MN> are listed by"
-	next "evolution type.@"
+	db   "依照進化順序"
+	next "排列寶可夢。@"
 
 .OldMode:
-	db   "<PK><MN> are listed by"
-	next "official type.@"
+	db   "依照官方編號"
+	next "排列寶可夢。@"
 
 .ABCMode:
-	db   "<PK><MN> are listed"
-	next "alphabetically.@"
+	db   "依照名字"
+	next "排列寶可夢。@"
 
 .UnownMode:
-	db   "UNOWN are listed"
-	next "in catching order.@"
+	db   "依照捕捉順序"
+	next "排列未知圖騰。@"
 
 Pokedex_DisplayChangingModesMessage:
 	xor a
@@ -1784,8 +1802,8 @@ Pokedex_DisplayChangingModesMessage:
 	lb bc, 4, 18
 	call Pokedex_PlaceBorder
 	ld de, String_ChangingModesPleaseWait
-	hlcoord 1, 14
-	call PlaceString
+	hlcoord 1, 13 ; Kanto TW
+	call Pokedex_PlaceInvertedText
 	ld a, $1
 	ldh [hBGMapMode], a
 	ld c, 64
@@ -1797,8 +1815,18 @@ Pokedex_DisplayChangingModesMessage:
 	ret
 
 String_ChangingModesPleaseWait:
-	db   "Changing modes."
-	next "Please wait.@"
+	db   "切換模式中，"
+	next "請稍候。@"
+
+Pokedex_PlaceInvertedText:
+; Kanto TW: PlaceString with 12x12 glyphs drawn white-on-black like the
+; inverted dex font.
+	ld a, $80
+	ld [wTWInvert], a
+	call PlaceString
+	xor a
+	ld [wTWInvert], a
+	ret
 
 Pokedex_UpdateSearchMonType:
 	ld a, [wDexArrowCursorPosIndex]
@@ -1988,8 +2016,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	lb bc, 4, 18
 	call Pokedex_PlaceBorder
 	ld de, .TypeNotFound
-	hlcoord 1, 14
-	call PlaceString
+	hlcoord 1, 13 ; Kanto TW
+	call Pokedex_PlaceInvertedText
 	ld a, $1
 	ldh [hBGMapMode], a
 	ld c, $80
@@ -1997,8 +2025,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	ret
 
 .TypeNotFound:
-	db   "The specified type"
-	next "was not found.@"
+	db   "找不到這種"
+	next "屬性的寶可夢。@"
 
 Pokedex_UpdateCursorOAM:
 	ld a, [wCurDexMode]

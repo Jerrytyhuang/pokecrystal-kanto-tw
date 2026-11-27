@@ -627,7 +627,11 @@ Continue_DisplayGameTime:
 OakSpeech:
 	farcall InitClock
 	call RotateFourPalettesLeft
-	call ClearTilemap
+	; Kanto TW: the clock dialogue may have put 12x12 glyphs in the VRAM
+	; bank-1 ring; reset the attributes too, or those cells keep pointing at
+	; bank-1 tiles and show as blocks while Oak fades in.
+	call ClearScreen
+	call WaitBGMap2
 
 	ld de, MUSIC_ROUTE_30
 	call PlayMusic

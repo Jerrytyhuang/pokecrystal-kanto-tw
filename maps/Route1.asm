@@ -28,8 +28,21 @@ Route1OakStopsYouScript:
 	writetext Route1OakWaitText
 	waitbutton
 	closetext
+	; Oak comes up from Pallet Town behind the player. The scene starts on
+	; the bottom row (y 35) of the two-tile grass path (x 10 or 11), so
+	; Oak's start tile is the player's own tile: step the player up first,
+	; then bring Oak up in the player's column so he stops right behind.
+	; (He used to spawn at a fixed (10, 35): on the player when entering at
+	; x 10, and walking into the player if the path was blocked.)
+	applymovement PLAYER, Route1PlayerMakesRoomMovement
 	clearevent EVENT_HIDE_PALLET_OAK
+	readvar VAR_XCOORD
+	ifequal 10, .OakLeftColumn
+	moveobject ROUTE1_OAK, 11, 35
+	sjump .OakAppears
+.OakLeftColumn:
 	moveobject ROUTE1_OAK, 10, 35
+.OakAppears:
 	appear ROUTE1_OAK
 	applymovement ROUTE1_OAK, Route1OakWalksToPlayerMovement
 	turnobject ROUTE1_OAK, UP
@@ -60,9 +73,12 @@ Route1OakStopsYouScript:
 	warpfacing UP, OAKS_LAB, 4, 11
 	end
 
+Route1PlayerMakesRoomMovement:
+	step UP
+	step UP
+	step_end
+
 Route1OakWalksToPlayerMovement:
-	step UP
-	step UP
 	step UP
 	step_end
 

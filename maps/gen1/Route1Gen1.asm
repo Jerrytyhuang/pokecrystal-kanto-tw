@@ -7,12 +7,10 @@ Route1Gen1_MapEvents:
 	def_warp_events
 
 	def_coord_events
+	; Only the entry row: Route1OakStopsYouScript assumes y 35 (the player
+	; can only reach rows 33-34 by passing it).
 	coord_event 10, 35, SCENE_ROUTE1_OAK_STOPS_YOU, Route1OakStopsYouScript
 	coord_event 11, 35, SCENE_ROUTE1_OAK_STOPS_YOU, Route1OakStopsYouScript
-	coord_event 10, 34, SCENE_ROUTE1_OAK_STOPS_YOU, Route1OakStopsYouScript
-	coord_event 11, 34, SCENE_ROUTE1_OAK_STOPS_YOU, Route1OakStopsYouScript
-	coord_event 10, 33, SCENE_ROUTE1_OAK_STOPS_YOU, Route1OakStopsYouScript
-	coord_event 11, 33, SCENE_ROUTE1_OAK_STOPS_YOU, Route1OakStopsYouScript
 
 	def_bg_events
 	bg_event  9, 27, BGEVENT_READ, Route1Sign

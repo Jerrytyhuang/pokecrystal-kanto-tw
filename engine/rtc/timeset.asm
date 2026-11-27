@@ -57,9 +57,9 @@ InitClock:
 	ld b, 2
 	ld c, 15
 	call Textbox
-	hlcoord 11, 7
+	hlcoord 9, 7 ; Kanto TW: over the hour digits
 	ld [hl], $1
-	hlcoord 11, 10
+	hlcoord 9, 10
 	ld [hl], $2
 	hlcoord 4, 9
 	call DisplayHourOClock
@@ -87,9 +87,9 @@ InitClock:
 	hlcoord 11, 7
 	lb bc, 2, 7
 	call Textbox
-	hlcoord 15, 7
+	hlcoord 12, 7 ; Kanto TW: over the minute digits
 	ld [hl], $1
-	hlcoord 15, 10
+	hlcoord 12, 10
 	ld [hl], $2
 	hlcoord 12, 9
 	call DisplayMinutesWithMinString
@@ -169,6 +169,10 @@ SetHour:
 	ld [hl], a
 
 .okay
+	hlcoord 4, 8 ; Kanto TW: glyph row too
+	ld a, ' '
+	ld bc, 15
+	call ByteFill
 	hlcoord 4, 9
 	ld a, ' '
 	ld bc, 15
@@ -190,7 +194,8 @@ DisplayHourOClock:
 	ld e, l
 	ld d, h
 	call PrintHour
-	inc hl
+	ld de, -SCREEN_WIDTH + 1 ; Kanto TW: 12x12 "點" on the glyph row
+	add hl, de
 	ld de, String_oclock
 	call PlaceString
 	pop hl
@@ -258,6 +263,10 @@ SetMinutes:
 	inc a
 	ld [hl], a
 .finish_dpad
+	hlcoord 12, 8 ; Kanto TW: glyph row too
+	ld a, ' '
+	ld bc, 7
+	call ByteFill
 	hlcoord 12, 9
 	ld a, ' '
 	ld bc, 7
@@ -272,9 +281,11 @@ SetMinutes:
 	ret
 
 DisplayMinutesWithMinString:
+; hl = digit position; the 12x12 "分" sits one row up (glyph rows = digit row - 1, digit row).
 	ld de, wInitMinuteBuffer
 	call PrintTwoDigitNumberLeftAlign
-	inc hl
+	ld de, -SCREEN_WIDTH + 1
+	add hl, de
 	ld de, String_min
 	call PlaceString
 	ret
@@ -298,7 +309,7 @@ OakTimeWhatTimeIsItText:
 	text_end
 
 String_oclock:
-	db "o'clock@"
+	db "點@"
 
 OakTimeWhatHoursText:
 	; What?@ @
@@ -318,7 +329,7 @@ OakTimeHowManyMinutesText:
 	text_end
 
 String_min:
-	db "min.@"
+	db "分@"
 
 OakTimeWhoaMinutesText:
 	; Whoa!@ @
@@ -339,11 +350,13 @@ OakText_ResponseToSetTime:
 	ld a, [wInitHourBuffer]
 	ld c, a
 	call PrintHour
-	ld [hl], ':'
+	ld [hl], '<COLON>' ; Kanto TW: ':' ($9c) is inside the 12x12 glyph ring
 	inc hl
 	ld de, wInitMinuteBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNum
+	ld bc, -SCREEN_WIDTH ; Kanto TW: "！" continues on the glyph row
+	add hl, bc
 	ld b, h
 	ld c, l
 	ld a, [wInitHourBuffer]
@@ -673,14 +686,16 @@ MrChrono: ; unreferenced
 	ret
 
 PrintHour:
-	ld l, e
-	ld h, d
+; Kanto TW: de = position of the hour digits. The 12x12 time-of-day word
+; (always two glyphs) is drawn one row up so its lower half shares the
+; digit row; the digits follow after one blank column.
+	ld hl, -SCREEN_WIDTH
+	add hl, de
 	push bc
 	call GetTimeOfDayString
 	call PlaceString
-	ld l, c
-	ld h, b
-	inc hl
+	ld hl, SCREEN_WIDTH + 1
+	add hl, bc
 	pop bc
 	call AdjustHourForAMorPM
 	ld [wTextDecimalByte], a
@@ -706,9 +721,9 @@ GetTimeOfDayString:
 	ld de, .day_string
 	ret
 
-.nite_string: db "NITE@"
-.morn_string: db "MORN@"
-.day_string:  db "@"
+.nite_string: db "晚上@"
+.morn_string: db "早上@"
+.day_string:  db "白天@"
 
 AdjustHourForAMorPM:
 ; Convert the hour stored in c (0-23) to a 1-12 value

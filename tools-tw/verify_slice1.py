@@ -307,6 +307,10 @@ import io as _io
 # Cartridge RAM: empty unless KTW_RAM names a .sav (so a stray <rom>.ram never
 # turns "new game" into "continue").
 _ram = open(os.environ["KTW_RAM"], "rb") if os.environ.get("KTW_RAM") else _io.BytesIO(bytes(0x8000))
+if os.environ.get("KTW_EMU") == "mgba":
+    # Headless libmgba behind a PyBoy-compatible shim (tools-tw/mgba).
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "mgba"))
+    from mgba_pyboy import MGBA as PyBoy  # noqa: F811
 pb = PyBoy(str(ROM), window="null", symbols=str(SYM) if SYM.exists() else None, ram_file=_ram)
 pb.set_emulation_speed(0)
 

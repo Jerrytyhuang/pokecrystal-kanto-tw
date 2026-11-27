@@ -184,6 +184,7 @@ pokecrystal11_vc.gbc:    RGBFIXFLAGS += -i BYTE -n 1
 	$(RGBLINK) $(RGBLINKFLAGS) -l layout.link -n $*.sym -m $*.map -o $@ $(filter %.o,$^)
 	$(RGBFIX) $(RGBFIXFLAGS) $@
 	tools/stadium $@
+	@if [ "$@" = pokecrystal.gbc ]; then python3 tools-tw/check_rom_layout.py $@ $*.map || { rm -f $@; false; }; fi
 
 
 ### LZ compression rules

@@ -305,10 +305,13 @@ MainMenu_PrintCurrentTimeAndDay:
 	ld b, a
 	decoord 1, 15
 	call .PrintDayOfWeek
-	decoord 8, 16 ; Kanto TW: after the three 12x12 weekday glyphs
-	ldh a, [hHours]
-	ld c, a
-	farcall PrintHour
+	; Kanto TW: 24-hour digits after the three 12x12 weekday glyphs. No
+	; time-of-day word here (PrintHour draws it as 12x12 glyphs on the row
+	; above, which would hit the box border).
+	hlcoord 8, 16
+	ld de, hHours
+	lb bc, 1, 2
+	call PrintNum
 	ld [hl], '<COLON>' ; ':' ($9c) sits in the 12x12 glyph ring
 	inc hl
 	ld de, hMinutes

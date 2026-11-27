@@ -337,7 +337,7 @@ TilesetAerodactylWordRoomMeta::
 INCBIN "data/tilesets/aerodactyl_word_room_metatiles.bin"
 
 
-SECTION "Gen1 Kanto Tilesets", ROMX, BANK[$80]
+SECTION "Gen1 Kanto Tilesets", ROMX, BANK[$79]
 ; imported by tools-tw/gen1_tileset.py from pret/pokeyellow
 
 TilesetGen1OverworldGFX::
