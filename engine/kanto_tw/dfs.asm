@@ -102,7 +102,9 @@ TW_TryPlaceCJK::
 	ld a, [wTWAltRing]
 	and a
 	jr nz, .miss
-	ld d, h
+	; look up the full key (with the invert bit), not just the index
+	ld a, [wTWGlyphKey + 1]
+	ld d, a
 	ld e, l
 	ldh a, [rWBK]
 	push af
