@@ -5,9 +5,12 @@ set -o pipefail
 cd "$(dirname "$0")"
 export KTW_STATES=${KTW_STATES:-/workspace/ktw-states-full}
 export KTW_SHOTS=${KTW_SHOTS:-/workspace/ktw-shots-full}
-rm -rf "$KTW_STATES" "$KTW_SHOTS"; mkdir -p "$KTW_STATES" "$KTW_SHOTS"
+# KTW_FROM=<segment>: resume this run at that segment (keeps earlier checkpoints)
+if [ -z "$KTW_FROM" ]; then rm -rf "$KTW_STATES" "$KTW_SHOTS"; fi
+mkdir -p "$KTW_STATES" "$KTW_SHOTS"
+skip=${KTW_FROM:+1}
 PY=${PY:-/tmp/pyboy-venv/bin/python}
-run() { echo "=== $1 $2"; $PY "$1" "$2" 2>&1 | grep -v -i "sdl2\|warn"; rc=${PIPESTATUS[0]}; [ "$rc" = 0 ] || { echo "SEGMENT $2 FAILED rc=$rc"; exit 1; }; }
+run() { if [ -n "$skip" ]; then [ "$2" = "$KTW_FROM" ] && skip= || { echo "--- skip $2"; return; }; fi; echo "=== $1 $2"; $PY "$1" "$2" 2>&1 | grep -v -i "sdl2\|warn"; rc=${PIPESTATUS[0]}; [ "$rc" = 0 ] || { echo "SEGMENT $2 FAILED rc=$rc"; exit 1; }; }
 for s in seg_boot seg_player_name seg_to_pallet seg_oak_left_column seg_lab seg_leave_lab seg_to_viridian seg_mart seg_return_oak seg_north_blocked seg_menus seg_north_gate; do run play_slice1.py $s; done
 for s in seg2_options seg2_grind_route2 seg2_forest seg2_to_pewter seg2_pewter_town seg2_gym seg2_rematch; do run play_slice2.py $s; done
 export KTW_SAV_OUT=$KTW_STATES/final.sav

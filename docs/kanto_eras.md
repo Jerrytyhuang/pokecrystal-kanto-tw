@@ -168,11 +168,12 @@
 
 ## 5. 容量與相容性
 
-* ROM：MBC30（4 MB，256 banks），標頭 cart type $10（MBC3+TIMER+RAM+BATTERY），沿用 RTC。
-  多數模擬器（mGBA、SameBoy、BGB、PyBoy）支援；部分燒錄卡（例如某些 EverDrive 韌體）
-  可能只認 2 MB MBC3，請以模擬器為主。
+* ROM：2 MB MBC3＋RTC（cart type $10、ROM size $06、RAM $03），與零售版水晶相同，沿用 RTC。
+  所有段落都放在 $80 號銀行以下（`tools-tw/check_rom_layout.py` 在組建時檢查），所以不需要
+  MBC30，mGBA、BGB、SameBoy、PyBoy 與 MBC3 燒錄卡都可執行。$80 以下仍約有 360 KB 空間；
+  若日後超過 2 MB，再評估 MBC30 或 MBC5（MBC5 沒有 RTC，需要軟體時鐘）。
 * 補丁：BPS（可處理大小改變，**建議**）；IPS 也可（支援 16 MB 以內的偏移、可延長檔案），
-  但不帶 checksum 驗證。補丁只能套用在美版水晶 v1.0（SHA1 `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`）。
+  但不帶 checksum 驗證。BPS 只接受美版水晶 v1.0（SHA1 `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`）；IPS 在 v1.0 與 v1.1 上產生相同結果。
 * **腳本資料必須放在 bank < $80**：`ExitScriptSubroutine` 會對腳本堆疊的 bank byte 做
   `and $7f`（bit 7 是旗標）。`data/maps/scripts.asm` 有 assert。
   圖像等純資料可以放在 $80 以上。

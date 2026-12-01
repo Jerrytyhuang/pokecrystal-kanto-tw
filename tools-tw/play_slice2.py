@@ -14,7 +14,7 @@ save, load, need, settle = p1.save, p1.load, p1.need, p1.settle
 screen_text, screen_has, wait_text = p1.screen_text, p1.screen_has, p1.wait_text
 note_dialogue, DIALOGUE, ORPHANS = p1.note_dialogue, p1.DIALOGUE, p1.ORPHANS
 
-M = lambda a: pb.memory[a]
+M = lambda a: v.rd(a)  # WRAMX in bank 1 regardless of the mapped rWBK
 A = lambda n: v.addr(n)
 # move ids
 THUNDERSHOCK, GROWL, TAIL_WHIP, THUNDER_WAVE, QUICK_ATTACK, DOUBLE_TEAM, SLAM, THUNDERBOLT = 84, 45, 39, 86, 98, 104, 21, 85
@@ -58,6 +58,10 @@ def choose_move(brock=False, state={}):
     types = {t1, t2}
     have = {m: i for i, m in enumerate(moves) if m and pp[i] > 0}
     eva = M(A("wPlayerEvaLevel"))  # 7 = neutral
+    if M(A("wEnemySubStatus3")) & 1:  # SUBSTATUS_BIDE: don't feed it damage
+        for m in (DOUBLE_TEAM, TAIL_WHIP, GROWL, THUNDER_WAVE):
+            if m in have:
+                return have[m]
     if (GROUND in types or ROCK in types):
         if DOUBLE_TEAM in have and eva < 7 + 3:
             return have[DOUBLE_TEAM]
@@ -118,7 +122,11 @@ def handle_yes_no(tag):
     v.tap("b", 4, 30)
 
 
-def fight_battle(timeout=40000):
+class Fainted(Exception):
+    pass
+
+
+def fight_battle(timeout=40000, allow_loss=False):
     if not v.in_battle():
         return False
     STATS["battles"] += 1
@@ -138,6 +146,8 @@ def fight_battle(timeout=40000):
             log(f"battle #{STATS['battles']} {'trainer' if trainer else 'wild'} done in {pb.frame_count-start}f: L{lv} HP {hp}/{mhp}")
             if hp == 0:
                 v.shot("fail_fainted")
+                if allow_loss:
+                    raise Fainted()
                 v.fail("our Pokemon fainted")
             return True
         if p1.battle_menu_visible():
@@ -168,6 +178,10 @@ def fight_battle(timeout=40000):
         if move_menu_visible():
             idx = choose_move() + 1
             menu_cursor_to(idx)
+            if trainer and os.environ.get("KTW_TRACE"):
+                log(f"  turn: enemy {M(A('wEnemyMonSpecies'))} HP {M(A('wEnemyMonHP')+1)} "
+                    f"our HP {M(A('wBattleMonHP')+1)} move#{idx} id={M(A('wBattleMonMoves')+idx-1)} "
+                    f"cursor={M(A('wMenuCursorY'))} eva={M(A('wPlayerEvaLevel'))} esub3={M(A('wEnemySubStatus3')):02x} emove={M(A('wCurEnemyMove'))}")
             if trainer and shots < 3:
                 v.shot(f"s2_moves_{STATS['trainer_battles']}_{shots}"); shots += 1
             v.tap("a", 3, 20)
@@ -546,7 +560,13 @@ def seg2_pewter_town():
         v.tap("a", 3, 10)
     v.shot("s2_museum_ticket"); p1.dump_screen("ticket")
     need(v.yes_no_visible(), "ticket yes/no")
-    v.tap("a", 4, 30)
+    # the yes/no box is drawn a few frames before it takes input (seen in
+    # mGBA): settle, then press A until the box closes
+    v.tick(20)
+    for _ in range(10):
+        v.tap("a", 4, 30)
+        if not v.yes_no_visible():
+            break
     mash_text(tag="museum")
     need(p1.event_set("EVENT_PEWTER_MUSEUM_PAID") and money() == m0 - 50, f"paid 50 ({m0} -> {money()})")
     log(f"museum paid: {m0} -> {money()}")
