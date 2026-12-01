@@ -8,6 +8,7 @@
 //   sram PATH       dump cart RAM -> "ok"
 //   pc              -> "pc"
 //   quit
+#include <mgba/flags.h> // before core.h: USE_DEBUGGERS changes the mCore vtable layout
 #include <mgba/core/core.h>
 #include <mgba/core/config.h>
 #include <mgba-util/vfs.h>
