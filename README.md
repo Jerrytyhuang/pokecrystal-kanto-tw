@@ -30,10 +30,10 @@ v1.1：f2f52230b536214ef7c9924f483392993e226cfb
 BPS/IPS 的工具套用。套用成功後，產出 ROM 的 SHA1 應為：
 
 ```
-1322ffdb2b075cefecfd7c8ba181c7abb6661e37
+69805aa110f4ddecb157d7e83dfe92c4a3feb5aa
 ```
 
-補丁檔本身的 SHA1：`.bps` d33c2889d8e0c3c45cb4dbc2a61a723d5fab0065、`.ips` 6ec08f12a444c4352c909a29fa71e6c9c4471db1。
+補丁檔本身的 SHA1：`.bps` b5083f54ec4953c6272bf75ce181ec07ebbbdbe7、`.ips` f2e4bd95c4ac6c263ffa65943ee73c68e168c69a。
 
 也可用本專案附的獨立套用器檢查（會驗證 BPS 的三組 CRC32）：
 
@@ -120,6 +120,9 @@ mGBA 回報的問題（本次修正）：
 - ROM 由 4 MB（MBC30）縮回零售版相同的 2 MB MBC3＋RTC，避免只認 MBC3 的模擬器／燒錄卡出問題；
   組建時會檢查容量與標頭。
 - 招式說明、攜帶道具相關訊息、圖鑑「選項／搜尋」畫面改為中文；修正字形快取把黑底與白底字混用的問題。
+- 招式學習器名稱改為「招式機NN／秘傳機NN」（原本的英文 TM 在小剛給 TM34 時會變亂碼）。
+- 驗證：此 ROM 已在 mGBA（libmgba 0.10.5，真實按鍵輸入）與 PyBoy 中從開機一路打到小剛並重新讀檔；
+  mGBA 修正前後對照圖：[docs/img/mgba_intro_battle_grid.png](docs/img/mgba_intro_battle_grid.png)。
 
 先前修正：圖鑑清單／內容頁改為黑底白字（不再有白色小框）；能力頁「IDNo.」改成「編號」；
 戰鬥畫面等級與性別右移一格，三字名不再被蓋住；主選單框加高、星期與時間不再重疊；
