@@ -1,7 +1,12 @@
 ; ROM0 stub: copy CJK bytes before the farcall switches banks.
 TW_CheckCJK::
 	cp $60
-	ret nc
+	jr c, .try
+	cp '0' ; digit characters ($f6-$ff) also go to the far routine
+	jr nc, .try
+	and a
+	ret
+.try
 	and a
 	ret z
 	ld [wTWByte0], a
@@ -31,6 +36,10 @@ TW_CheckCJK::
 .ok
 	inc de
 	inc de
+	cp 3 ; a lone digit consumed one character only
+	jr nz, .done
+	dec de
+.done
 	scf
 	ret
 

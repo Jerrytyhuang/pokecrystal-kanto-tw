@@ -633,7 +633,7 @@ LoadPinkPage:
 	dec b
 	jr nz, .vertical_divider
 	ld de, .ExpPointStr
-	hlcoord 10, 9
+	hlcoord 10, 8
 	call PlaceString
 	hlcoord 17, 14
 	call .PrintNextLevel
@@ -730,8 +730,15 @@ LoadGreenPage:
 	hlcoord 0, 8
 	call PlaceString
 	call .GetItemName
-	hlcoord 8, 8
-	call PlaceString
+	hlcoord 5, 8
+	ld a, [wTempMonItem]
+	and a
+	jr nz, .item_name
+	call PlaceString ; "---" lives in this ROM bank
+	jr .item_done
+.item_name
+	place_string_sq ; (name is in WRAM)
+.item_done
 	ld de, .Move
 	hlcoord 0, 10
 	call PlaceString
@@ -739,11 +746,11 @@ LoadGreenPage:
 	ld de, wListMoves_MoveIndicesBuffer
 	ld bc, NUM_MOVES
 	call CopyBytes
-	hlcoord 8, 10
+	hlcoord 5, 10
 	ld a, SCREEN_WIDTH * 2
 	ld [wListMovesLineSpacing], a
 	predef ListMoves
-	hlcoord 12, 11
+	hlcoord 13, 11
 	ld a, SCREEN_WIDTH * 2
 	ld [wListMovesLineSpacing], a
 	predef ListMovePP

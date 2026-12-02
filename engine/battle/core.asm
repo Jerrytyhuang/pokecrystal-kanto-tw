@@ -4657,8 +4657,7 @@ CheckDanger:
 PrintPlayerHUD:
 	ld de, wBattleMonNickname
 	hlcoord 10, 7
-	call Battle_DummyFunction
-	call PlaceString
+	call HUDPlaceName
 
 	push bc
 
@@ -4696,12 +4695,32 @@ PrintPlayerHUD:
 	ld a, '♀'
 
 .got_gender_char
-	; Kanto TW: one column right so a 3-glyph 12x12 name (cols 10-15) keeps
-	; its bottom row
-	hlcoord 18, 8
-	ld [hl], a
-	hlcoord 15, 8
+	; Kanto TW: names of 4 glyphs are squeezed to 6 tiles (cols 10-15), so
+	; the level and the gender mark move one column right; a 5-glyph name
+	; (cols 10-17) leaves room for the level digits only.
 	push af ; back up gender
+	ld de, wBattleMonNickname
+	callfar TW_CountName
+	pop bc ; b = gender
+	ld a, e
+	cp 5
+	jr nc, .long_name
+	cp 4
+	jr z, .four_glyphs
+	hlcoord 18, 8
+	ld [hl], b
+	hlcoord 15, 8
+	jr .got_level_pos
+.four_glyphs
+	hlcoord 19, 8
+	ld [hl], b
+	hlcoord 16, 8
+	jr .got_level_pos
+.long_name
+	ld b, ' ' ; no gender mark
+	hlcoord 18, 8
+.got_level_pos
+	push bc ; back up gender
 	push hl
 	ld de, wBattleMonStatus
 	predef PlaceNonFaintStatus
@@ -4716,7 +4735,29 @@ PrintPlayerHUD:
 .copy_level
 	ld a, [wBattleMonLevel]
 	ld [wTempMonLevel], a
-	jp PrintLevel
+	ld de, wBattleMonNickname
+	push hl
+	push af
+	callfar TW_CountName
+	pop af
+	pop hl
+	ld a, e
+	cp 5
+	jp c, PrintLevel
+	; 5+ glyphs: digits only, right-aligned at the box edge
+	ld a, [wTempMonLevel]
+	inc hl ; undo the genderless step back
+	ld c, 2
+	cp 100
+	jp c, Print8BitNumLeftAlign
+	dec hl
+	inc c
+	jp Print8BitNumLeftAlign
+
+HUDPlaceName:
+; hl = tile, de = name: squeezed if 4+ glyphs
+	place_string_sq
+	ret
 
 UpdateEnemyHUD::
 	push hl
@@ -4745,8 +4786,7 @@ DrawEnemyHUD:
 	call GetBaseData
 	ld de, wEnemyMonNickname
 	hlcoord 1, 0
-	call Battle_DummyFunction
-	call PlaceString
+	call HUDPlaceName
 	ld h, b
 	ld l, c
 	dec hl
@@ -4774,13 +4814,25 @@ DrawEnemyHUD:
 	ld a, '♀'
 
 .got_gender
-	; Kanto TW: one column right so a 3-glyph 12x12 name (cols 1-6) keeps
-	; its bottom row
-	hlcoord 10, 1
-	ld [hl], a
-
-	hlcoord 7, 1
+	; Kanto TW: a 4-glyph name is squeezed to 6 tiles (cols 1-6), same as
+	; 3 glyphs; a 5-glyph name (cols 1-8) pushes the level right and drops
+	; the gender mark.
 	push af
+	ld de, wEnemyMonNickname
+	callfar TW_CountName
+	pop bc ; b = gender
+	ld a, e
+	cp 5
+	jr c, .normal_pos
+	ld b, '♂' ; (not drawn; just keeps the level where it is)
+	hlcoord 9, 1
+	jr .got_pos
+.normal_pos
+	hlcoord 10, 1
+	ld [hl], b
+	hlcoord 7, 1
+.got_pos
+	push bc
 	push hl
 	ld de, wEnemyMonStatus
 	predef PlaceNonFaintStatus

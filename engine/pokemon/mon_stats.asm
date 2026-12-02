@@ -91,8 +91,7 @@ PrintTempMonStats:
 	pop hl
 	pop bc
 	add hl, bc
-	ld bc, SCREEN_WIDTH
-	add hl, bc
+	dec hl ; 3 big digits = 2 cells, ending where the 8 px digits did
 	ld de, wTempMonAttack
 	lb bc, 2, 3
 	call .PrintStat
@@ -103,11 +102,11 @@ PrintTempMonStats:
 	ld de, wTempMonSpclDef
 	call .PrintStat
 	ld de, wTempMonSpeed
-	jp PrintNum
+	jp PrintNumBig
 
 .PrintStat:
 	push hl
-	call PrintNum
+	call PrintNumBig
 	pop hl
 	ld de, SCREEN_WIDTH * 2
 	add hl, de
@@ -256,7 +255,6 @@ ListMovePP:
 
 .skip
 	pop hl
-	inc hl
 	inc hl
 	inc hl
 	ld d, h
@@ -448,7 +446,7 @@ ListMoves:
 	ld de, wStringBuffer1
 	pop hl
 	push bc
-	call PlaceString
+	place_string_sq
 	pop bc
 	ld a, b
 	ld [wNumMoves], a

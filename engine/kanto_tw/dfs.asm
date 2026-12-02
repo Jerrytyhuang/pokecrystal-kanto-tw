@@ -42,7 +42,11 @@ TW_TryPlaceCJK::
 	ld [wTWHandled], a
 	ld a, [wTWByte0]
 	cp $60
-	ret nc
+	jr c, .cjk_prefix
+	cp '0'
+	ret c
+	jp TW_DigitChars
+.cjk_prefix
 	ld hl, TWHiRank
 	ld c, a
 	ld b, 0
@@ -144,6 +148,20 @@ TW_TryPlaceCJK::
 	ret
 
 .load_glyph
+	ld de, wTWGlyphBuf
+	call TW_FetchGlyph
+	ld hl, wTWGlyphBuf
+	call TW_BlitGlyph
+	ld a, 1
+	ld [wTWHandled], a
+	ret
+
+.bad_lo
+	ret
+
+; hl = glyph index, de = WRAM destination: copy the 24-byte glyph there.
+TW_FetchGlyph:
+	push de
 	; Pick font bank (682 glyphs per bank) and copy 24 bytes to WRAM.
 	ld a, l
 	sub LOW(TW_FONT0_COUNT)
@@ -184,17 +202,9 @@ TW_TryPlaceCJK::
 	add hl, bc ; *24
 	add hl, de
 	pop af
-	ld de, wTWGlyphBuf
+	pop de
 	ld bc, TW_GLYPH_SIZE
-	call FarCopyBytes
-	ld hl, wTWGlyphBuf
-	call TW_BlitGlyph
-	ld a, 1
-	ld [wTWHandled], a
-	ret
-
-.bad_lo
-	ret
+	jp FarCopyBytes
 
 ; hl = 24-byte 12x12 1bpp glyph (this bank)
 TW_BlitGlyph:
@@ -1042,39 +1052,14 @@ TW_PrintNumBig::
 	dec c
 	jr nz, .conv
 	ld hl, sp+0
-	ld a, e
-	cp 1
-	jr nz, .not_single
-	ld a, [hl]
-	ld b, 10
-	call .cell ; lone digit, centred
-	jr .done
-.not_single
-	bit 0, a
-	jr z, .even
-	ld a, 10
-	ld b, [hl]
-	call .cell ; odd count: blank + first digit
-	inc hl
-.even
-	ld a, e
-	srl a
-	jr z, .done
-	ld c, a
-.pair_loop
-	ld a, [hli]
-	ld b, [hl]
-	inc hl
-	call .cell
-	dec c
-	jr nz, .pair_loop
+	call TW_DrawDigitCells
 .done
 	add sp, 10
 	pop bc
 	pop de
 	ret
 
-.cell
+TW_DigitCell:
 ; a = left digit (0-9, 10 = blank), b = right digit. Preserves hl, bc, de.
 	push hl
 	push de
@@ -1121,4 +1106,279 @@ TW_PrintNumBig::
 	pop bc
 	pop de
 	pop hl
+	ret
+
+; TW_GlyphIndex: b = first byte, c = second byte -> hl = glyph index.
+; Carry set if the pair is not a valid glyph code.
+TW_GlyphIndex:
+	ld a, b
+	cp $60
+	jr nc, .bad
+	ld hl, TWHiRank
+	ld e, a
+	ld d, 0
+	add hl, de
+	ld a, [hl]
+	cp $ff
+	jr z, .bad
+	ld d, a ; hi rank
+	ld a, c
+	and a
+	jr z, .bad
+	cp '@'
+	jr z, .bad
+	ld e, a
+	dec e
+	cp $50
+	jr c, .lo_ok
+	dec e
+.lo_ok
+	; hl = rank * 254 + lo rank
+	ld l, 0
+	ld h, d
+	ld a, d
+	add a
+	ld c, a
+	ld a, l
+	sub c
+	ld l, a
+	ld a, h
+	sbc 0
+	ld h, a
+	ld d, 0
+	add hl, de
+	ld a, h
+	cp HIGH(NUM_TW_GLYPHS)
+	jr c, .ok
+	jr nz, .bad
+	ld a, l
+	cp LOW(NUM_TW_GLYPHS)
+	jr nc, .bad
+.ok
+	and a
+	ret
+.bad
+	scf
+	ret
+
+; Squeezed name printer: names of four or more 12x12 glyphs are drawn at a
+; 12 px pitch (two glyphs share three tiles) instead of 16 px, so a 4-glyph
+; name takes 6 tiles like a 3-glyph one.  Anything else prints as usual.
+; In: de = string, wTWDestHL = destination (top-left tile of the first cell).
+; Out: bc = tile after the last cell (like PlaceString); wTWDestHL = same.
+TW_PlaceStringSq::
+	push de
+	ld b, 0 ; glyph count
+	push de
+.count
+	ld a, [de]
+	cp '@'
+	jr z, .counted
+	cp $60
+	jr nc, .plain_pop
+	inc de
+	inc de
+	inc b
+	jr .count
+.plain_pop
+	pop de
+	jr .plain
+.counted
+	pop de
+	ld a, b
+	cp 4
+	jr nc, .squeeze
+.plain
+	pop de
+	ld a, [wTWDestHL]
+	ld l, a
+	ld a, [wTWDestHL + 1]
+	ld h, a
+	jp PlaceString
+.squeeze
+	pop hl ; drop saved start, keep de = start
+	add sp, -TW_GLYPH_SIZE
+	ld c, b ; c = glyph count
+.pair
+	ld a, c
+	cp 2
+	jr c, .single
+	push bc
+	; first glyph -> wTWGlyphBuf
+	ld a, [de]
+	ld b, a
+	inc de
+	ld a, [de]
+	inc de
+	ld c, a
+	push de
+	call TW_GlyphIndex
+	jr c, .skip_pair
+	ld de, wTWGlyphBuf
+	call TW_FetchGlyph
+	pop de
+	push de
+	ld a, [de]
+	ld b, a
+	inc de
+	ld a, [de]
+	ld c, a
+	call TW_GlyphIndex
+	jr c, .skip_pair
+	push hl ; glyph index
+	ld hl, sp+6 ; buffer sits above the saved index, de and bc
+	ld d, h
+	ld e, l
+	pop hl
+	call TW_FetchGlyph
+	; merge: A = columns 0-15 (wTWGlyphBuf), B = columns 16-23 (stack)
+	ld hl, sp+4
+	ld d, h
+	ld e, l
+	ld hl, wTWGlyphBuf
+	ld c, 12
+.row
+	ld a, [de]
+	ld b, a ; b = second glyph, left byte
+	inc hl ; first glyph, right byte
+	ld a, [hl]
+	and $f0
+	ld [hl], a
+	ld a, b
+	swap a
+	and $0f
+	or [hl]
+	ld [hl], a ; A.right = g0.right | g1.left >> 4
+	inc de ; second glyph, right byte
+	ld a, b
+	swap a
+	and $f0
+	ld b, a
+	ld a, [de]
+	swap a
+	and $0f
+	or b
+	dec de
+	ld [de], a ; B.left = g1.left << 4 | g1.right >> 4
+	inc de
+	xor a
+	ld [de], a ; B.right = 0
+	inc de
+	inc hl
+	dec c
+	jr nz, .row
+	xor a
+	ld [wTWGlyphKey], a
+	ld [wTWGlyphKey + 1], a
+	ld hl, wTWGlyphBuf
+	call TW_BlitGlyph
+	ld hl, sp+4
+	call TW_BlitGlyph
+	; the next pair starts one tile after the second cell's left tile
+	ld hl, wTWDestHL
+	ld a, [hl]
+	sub 1
+	ld [hli], a
+	ld a, [hl]
+	sbc 0
+	ld [hl], a
+.skip_pair
+	pop de
+	inc de
+	inc de
+	pop bc
+	dec c
+	dec c
+	jr .pair
+.single
+	and a
+	jr z, .end
+	ld a, [de]
+	ld [wTWByte0], a
+	inc de
+	ld a, [de]
+	ld [wTWByte1], a
+	call TW_TryPlaceCJK
+.end
+	add sp, TW_GLYPH_SIZE
+	ld a, [wTWDestHL]
+	ld c, a
+	ld a, [wTWDestHL + 1]
+	ld b, a
+	ret
+
+; de = string -> e = number of 12x12 glyphs (0 if the string has anything
+; else before its terminator)
+TW_CountName::
+	ld b, 0
+.loop
+	ld a, [de]
+	cp '@'
+	jr z, .done
+	cp $60
+	jr nc, .other
+	inc de
+	inc de
+	inc b
+	jr .loop
+.other
+	ld b, 0
+.done
+	ld e, b
+	ret
+
+; hl = digit values (0-9, 10 = blank), e = count: draw them as big cells at
+; wTWDestHL (an odd count is padded on the left; a lone digit is centred).
+TW_DrawDigitCells:
+	ld a, e
+	cp 1
+	jr nz, .not_single
+	ld a, [hl]
+	ld b, 10
+	call TW_DigitCell ; lone digit, centred
+	ret
+.not_single
+	bit 0, a
+	jr z, .even
+	ld a, 10
+	ld b, [hl]
+	call TW_DigitCell ; odd count: blank + first digit
+	inc hl
+.even
+	ld a, e
+	srl a
+	ret z
+	ld c, a
+.pair_loop
+	ld a, [hli]
+	ld b, [hl]
+	inc hl
+	call TW_DigitCell
+	dec c
+	jr nz, .pair_loop
+	ret
+
+; A digit character inside a string (wTWByte0, next char in wTWByte1): draw
+; it as a 12 px cell, paired with the following digit if there is one.
+; wTWHandled = 2: two characters used, 3: one (the lone digit is centred).
+TW_DigitChars:
+	sub '0'
+	ld b, a
+	ld a, [wTWByte1]
+	sub '0'
+	cp 10
+	jr nc, .lone
+	ld c, a
+	ld a, b
+	ld b, c
+	call TW_DigitCell
+	ld a, 2
+	ld [wTWHandled], a
+	ret
+.lone
+	ld a, b
+	ld b, 10
+	call TW_DigitCell
+	ld a, 3
+	ld [wTWHandled], a
 	ret

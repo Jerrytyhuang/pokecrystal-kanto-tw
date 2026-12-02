@@ -308,16 +308,21 @@ MainMenu_PrintCurrentTimeAndDay:
 	; Kanto TW: 24-hour digits after the three 12x12 weekday glyphs. No
 	; time-of-day word here (PrintHour draws it as 12x12 glyphs on the row
 	; above, which would hit the box border).
-	hlcoord 8, 16
+	hlcoord 8, 15
 	ld de, hHours
-	lb bc, 1, 2
-	call PrintNum
-	ld [hl], '<COLON>' ; ':' ($9c) sits in the 12x12 glyph ring
-	inc hl
+	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
+	call PrintNumBig
+	ld de, .colon
+	call PlaceString
+	ld h, b
+	ld l, c
 	ld de, hMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNum
+	call PrintNumBig
 	ret
+
+.colon
+	db "：@"
 
 .minString: ; unreferenced
 	db "分@"

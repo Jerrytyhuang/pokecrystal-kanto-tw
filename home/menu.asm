@@ -558,7 +558,7 @@ AutomaticGetMenuBottomCoord::
 	ld c, a
 	ld a, [wMenuDataItems]
 	add a
-	inc a
+	add 2 ; Kanto TW: 12x12 rows need one more tile above the border
 	ld b, a
 	ld a, [wMenuBorderTopCoord]
 	add b

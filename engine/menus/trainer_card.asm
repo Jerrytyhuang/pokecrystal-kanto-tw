@@ -242,10 +242,12 @@ TrainerCard_PrintTopHalfOfCard:
 	ld de, wPlayerID
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
 	call PrintNum
-	hlcoord 7, 6
+	hlcoord 6, 5
 	ld de, wMoney
-	lb bc, PRINTNUM_MONEY | 3, 6
-	call PrintNum
+	lb bc, 3, 6
+	call PrintNumBig
+	ld de, .YuanString
+	call PlaceString
 	hlcoord 1, 3
 	ld de, .HorizontalDivider
 	call TrainerCardSetup_PlaceTilemapString
@@ -260,6 +262,9 @@ TrainerCard_PrintTopHalfOfCard:
 	db   "名字/"
 	next ""
 	next "<LF>金錢@"
+
+.YuanString:
+	db "元@"
 
 .ID_No:
 	db $27, $28, -1 ; ID NO
@@ -278,9 +283,9 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	ld b, wEndPokedexCaught - wPokedexCaught
 	call CountSetBits
 	ld de, wNumSetBits
-	hlcoord 15, 10
+	hlcoord 14, 10
 	lb bc, 1, 3
-	call PrintNum
+	call PrintNumBig
 	call TrainerCard_Page1_PrintGameTime
 	hlcoord 2, 8
 	ld de, .StatusTilemap
@@ -443,18 +448,18 @@ TrainerCard_Page2_3_PlaceLeadersFaces:
 	ret
 
 TrainerCard_Page1_PrintGameTime:
-	hlcoord 11, 12
+	hlcoord 10, 12
 	ld de, wGameTimeHours
 	lb bc, 2, 4
-	call PrintNum
-	inc hl
+	call PrintNumBig
+	inc hl ; the blinking colon tile
 	ld de, wGameTimeMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNum
+	call PrintNumBig
 	ldh a, [hVBlankCounter]
 	and $1f
 	ret nz
-	hlcoord 15, 12
+	hlcoord 14, 12
 	ld a, [hl]
 	xor ' ' ^ $2e ; alternate between space and small colon ($2e) tiles
 	ld [hl], a

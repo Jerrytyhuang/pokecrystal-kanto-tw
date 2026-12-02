@@ -531,7 +531,7 @@ Continue_LoadMenuHeader:
 	db 1 ; default option
 
 .MenuData_Dex:
-	db 0 ; flags
+	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
 	db 4 ; items
 	db "主角@"
 	db "徽章@"
@@ -545,7 +545,7 @@ Continue_LoadMenuHeader:
 	db 1 ; default option
 
 .MenuData_NoDex:
-	db 0 ; flags
+	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
 	db 4 ; items
 	db "主角 <PLAYER>@"
 	db "徽章@"
@@ -555,17 +555,17 @@ Continue_LoadMenuHeader:
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
 	push hl
-	decoord 12, 4, 0
+	decoord 12, 3, 0
 	add hl, de
 	call Continue_DisplayBadgeCount
 	pop hl
 	push hl
-	decoord 11, 6, 0
+	decoord 10, 5, 0 ; 3 digits = 2 big cells
 	add hl, de
 	call Continue_DisplayPokedexNumCaught
 	pop hl
 	push hl
-	decoord 6, 2, 0 ; up to 4 glyphs: rel 6-13
+	decoord 6, 1, 0 ; up to 4 glyphs: rel 6-13
 	add hl, de
 	ld de, .Player
 	call PlaceString
@@ -576,13 +576,13 @@ Continue_DisplayBadgesDexPlayerName:
 	db "<PLAYER>@"
 
 Continue_PrintGameTime:
-	decoord 8, 8, 0
+	decoord 6, 7, 0
 	add hl, de
 	call Continue_DisplayGameTime
 	ret
 
 Continue_UnknownGameTime:
-	decoord 8, 8, 0
+	decoord 6, 7, 0
 	add hl, de
 	ld de, .three_question_marks
 	call PlaceString
@@ -599,7 +599,7 @@ Continue_DisplayBadgeCount:
 	pop hl
 	ld de, wNumSetBits
 	lb bc, 1, 2
-	jp PrintNum
+	jp PrintNumBig
 
 Continue_DisplayPokedexNumCaught:
 	ld a, [wStatusFlags]
@@ -612,17 +612,22 @@ Continue_DisplayPokedexNumCaught:
 	pop hl
 	ld de, wNumSetBits
 	lb bc, 1, 3
-	jp PrintNum
+	jp PrintNumBig
 
 Continue_DisplayGameTime:
 	ld de, wGameTimeHours
 	lb bc, 2, 3
-	call PrintNum
-	ld [hl], '<COLON>'
-	inc hl
+	call PrintNumBig
+	ld de, .colon
+	call PlaceString
+	ld h, b
+	ld l, c
 	ld de, wGameTimeMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	jp PrintNum
+	jp PrintNumBig
+
+.colon
+	db "：@"
 
 OakSpeech:
 	farcall InitClock

@@ -39,6 +39,20 @@ def back_to_start():
             return
         v.tap("b", 4, 30); settle(40)
 
+def menu_idx(idx):
+    """select start-menu row idx (0=dex) by cursor row, labels may be OCR-opaque"""
+    for _ in range(30):
+        rows = screen_text()
+        top = next((y for y, r in enumerate(rows) if "圖鑑" in r and "▶" in r or "圖鑑" in r and any("寶可夢" in q for q in rows)), None)
+        cy = next((y for y, r in enumerate(rows) if "▶" in r), None)
+        if top is None or cy is None:
+            v.tick(10); continue
+        ty = top + 2 * idx
+        if cy == ty:
+            settle(20); v.tap("a", 8, 30); return True
+        v.tap("down" if ty > cy else "up", 4, 12); v.tick(8)
+    return False
+
 def menus():
     boot_continue()
     v.tap("start", 6, 30)
@@ -60,7 +74,7 @@ def menus():
     v.tap("a", 4, 30); settle(60); S("dex_entry")
     v.tap("a", 4, 30); settle(40); S("dex_entry2")
     back_to_start()
-    need(menu_select("小智"), "card"); settle(80); S("card1")
+    need(menu_idx(3), "card"); settle(80); S("card1")
     v.tap("a", 4, 30); settle(60); S("card2")
     v.tap("a", 4, 30); settle(60); S("card3")
     v.tap("b", 4, 30); need(wait_text("關閉", 600) or True, "back")
@@ -72,5 +86,38 @@ def menus():
     need(menu_select("紀錄"), "save"); settle(60); S("save_ask")
     v.tap("b", 4, 30); v.tap("b", 4, 30); v.tick(30)
 
+import re
+def enc(name):
+    t = open(os.path.join(os.path.dirname(__file__), "..", "data/kanto_tw/charmap_zh.asm"), encoding="utf-8").read()
+    m = dict((k, (int(a, 16), int(b, 16))) for k, a, b in re.findall(r'charmap "(.+)", \$(\w+), \$(\w+)', t))
+    out = []
+    for ch in name:
+        out += list(m[ch])
+    return out + [0x50] * (22 - len(out))
+
+def poke_name(addr, name):
+    for i, b in enumerate(enc(name)[:22]):
+        pb.memory[addr + i] = b
+
+def hud(pn="皮卡丘伊布", en="妙蛙種子", tag="h"):
+    boot_continue()
+    poke_name(v.addr("wPartyMonNicknames"), pn)
+    v.tap("a", 4, 30)
+    for i in range(400):
+        if screen_has("戰鬥") and screen_has("逃跑"):
+            break
+        v.tap("a", 4, 25)
+    v.tick(60); settle(40); S(tag + "_menu0")
+    poke_name(v.addr("wEnemyMonNickname"), en)
+    poke_name(v.addr("wBattleMonNickname"), pn)
+    # fight: first move, then back at the menu the HUDs are redrawn
+    v.tap("a", 4, 40); v.tick(30); S(tag + "_moves")
+    v.tap("a", 4, 40)
+    for i in range(400):
+        v.tap("b" if i % 2 else "a", 4, 25)
+        if screen_has("戰鬥") and screen_has("逃跑") and i > 20:
+            break
+    v.tick(60); settle(60); S(tag + "_menu1")
+
 if __name__ == "__main__":
-    globals()[sys.argv[1]]()
+    globals()[sys.argv[1]](*sys.argv[2:])
