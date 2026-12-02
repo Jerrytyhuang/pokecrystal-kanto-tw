@@ -152,7 +152,12 @@ def fight_battle(timeout=40000, allow_loss=False):
             return True
         if p1.battle_menu_visible():
             if STATS["battles"] == 1 and shots == 0:
-                v.shot("s2_battle_menu"); p1.check_colour("gym battle pics", (0, 0, 160, 100), 200); shots += 1
+                v.shot("s2_battle_menu"); p1.check_colour("gym battle pics", (0, 0, 160, 100), 200); p1.check_battle_pics("gym battle"); shots += 1
+            elif STATS.get("after_move_colour") != STATS["battles"]:
+                STATS["after_move_colour"] = STATS["battles"]
+                v.tick(20)
+                v.shot(f"s2_after_move_{STATS['battles']}")
+                p1.check_battle_pics(f"battle {STATS['battles']} after move")
             _, hp, mhp, _, _ = party()
             want = (1, 1)
             if not trainer and hp * 100 < mhp * 40:

@@ -1,6 +1,9 @@
 ClearBox::
-; Fill a c*b box at hl with blank tiles, and reset attributes
-; to pal 7 / VRAM bank 0 so leftover CJK (bank 1) tiles disappear.
+; Fill a c*b box at hl with blank tiles, and clear the VRAM-bank bit
+; (and X/Y flip) so leftover CJK glyphs in bank 1 disappear.
+; Palette bits are kept: battle pics and HUDs must not be forced onto
+; the text palette (that made the player back pic, or any later send-out /
+; move / bag / switch redraw, go black-and-white).
 	ld a, ' '
 	push hl
 	push bc
@@ -11,8 +14,9 @@ ClearBox::
 	ld de, wAttrmap - wTilemap
 	add hl, de
 	pop de
-	ld a, PAL_BG_TEXT
-	; fallthrough
+	farcall TW_ClearBoxKeepPal
+	ret
+
 
 FillBoxWithByte::
 .row

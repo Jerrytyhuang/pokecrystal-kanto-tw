@@ -44,7 +44,7 @@ def handle_battle(timeout=6000):
         if battle_menu_visible():
             v.tick(10)
             if len(BATTLES) == 1 and tries == 0:
-                v.shot("p_battle_menu"); check_colour("battle pics", (0, 0, 160, 100), 200)
+                v.shot("p_battle_menu"); check_colour("battle pics", (0, 0, 160, 100), 200); check_battle_pics("battle")
             # drive the 2x2 cursor to 逃走 (row 2, col 2) from wherever it is
             for _ in range(4):
                 cy, cx = pb.memory[v.addr("wMenuCursorY")], pb.memory[v.addr("wMenuCursorX")]
@@ -241,6 +241,17 @@ def check_colour(tag, box, minpx=60):
     print(f"  colour check {tag}: {n} coloured px", flush=True)
     if n < minpx:
         COLOUR_FAIL.append((tag, n))
+
+
+# Player back pic is 6x6 at tile (2,6); enemy front pic 7x7 at (12,0).
+# Inset boxes avoid the HUD and the command textbox.
+BACK_PIC_BOX = (16, 48, 64, 96)
+FRONT_PIC_BOX = (104, 8, 152, 48)
+
+
+def check_battle_pics(tag):
+    check_colour(f"{tag} player back pic", BACK_PIC_BOX, 200)
+    check_colour(f"{tag} enemy front pic", FRONT_PIC_BOX, 60)
 
 
 def screen_has(s):

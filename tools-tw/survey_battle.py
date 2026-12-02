@@ -84,8 +84,153 @@ def shop():
     for _ in range(6):
         v.tap("b", 4, 40)
 
+
+
+# Player back pic is a 6x6 at tile (2,6); enemy front pic is 7x7 at (12,0).
+BACK_BOX = (16, 48, 64, 96)
+FRONT_BOX = (96, 0, 152, 56)
+
+
+def _attr_pals(x, y, w, h):
+    base = v.addr("wAttrmap")
+    pals = []
+    for r in range(h):
+        pals.append([pb.memory[base + (y + r) * 20 + x + c] & 7 for c in range(w)])
+    flat = [p for row in pals for p in row]
+    return pals, sorted(set(flat))
+
+
+def report_pics(tag, expect_back=True):
+    bp, bset = _attr_pals(2, 6, 6, 6)
+    fp, fset = _attr_pals(12, 0, 7, 7)
+    bn = p1.colourful(*BACK_BOX)
+    fn = p1.colourful(*FRONT_BOX)
+    print(f"  [{tag}] back pals={bset} color={bn}  front pals={fset} color={fn}", flush=True)
+    base = v.addr("wAttrmap")
+    print(f"    attrmap pals {tag}:", flush=True)
+    for r in range(18):
+        row = [pb.memory[base + r * 20 + c] & 7 for c in range(20)]
+        print("    " + "".join(str(x) for x in row), flush=True)
+    v.shot(f"bp_{tag}")
+    if expect_back and bn < 200:
+        p1.COLOUR_FAIL.append((f"player back pic {tag}", bn))
+    if expect_back and (7 in bset and 0 not in bset):
+        p1.COLOUR_FAIL.append((f"player back pic attrs pal7 {tag}", bset))
+    return bn, bset
+
+
+def _to_menu_cursor(want, taps=8):
+    for _ in range(taps):
+        cy, cx = pb.memory[v.addr("wMenuCursorY")], pb.memory[v.addr("wMenuCursorX")]
+        if (cy, cx) == want:
+            return True
+        if cy != want[0]:
+            v.tap("up" if cy > want[0] else "down", 3, 8)
+        else:
+            v.tap("left" if cx > want[1] else "right", 3, 8)
+    return False
+
+
+def backpic():
+    """Joypad survey of the player back-pic palette at several battle points."""
+    # play_slice2 installs an auto-fighter; this survey must drive the battle itself.
+    def _hold_battle(*a, **k):
+        return False
+    v.handle_battle = p1.handle_battle = ps2.v.handle_battle = ps2.fight_battle = _hold_battle
+    import verify_slice1 as _vs
+    _vs.handle_battle = _hold_battle
+    su.boot_continue()
+    nparty = pb.memory[v.addr("wPartyCount")]
+    print("party", nparty, "entering gym", flush=True)
+    ps2.enter_door(16, 17, "PEWTER_GYM")
+    v.tick(30)
+    saw_battle = False
+    for tgt in ((3, 12), (3, 10), (3, 9), (3, 8), (3, 7), (3, 6)):
+        if v.in_battle():
+            break
+        v.walk_to(*tgt, timeout_repath=6)
+        v.tick(10)
+    # Battle start / send-out: sample until the command menu appears
+    for i in range(800):
+        if v.in_battle() and not saw_battle:
+            saw_battle = True
+            report_pics("battle_start", expect_back=False)
+        if saw_battle and i % 8 == 0 and not p1.battle_menu_visible():
+            report_pics(f"sendout_{i}", expect_back=False)
+        if p1.battle_menu_visible():
+            v.tick(20)
+            report_pics("after_sendout_menu")
+            break
+        v.tap("a", 3, 10)
+    else:
+        print("never reached battle menu", flush=True)
+        return
+
+    # Open the bag and return without using an item
+    if not _to_menu_cursor((2, 1)):
+        print("could not reach bag cursor", flush=True)
+    else:
+        v.tap("a", 4, 40)
+        for _ in range(80):
+            if not p1.battle_menu_visible():
+                break
+            v.tick(4)
+        v.tick(40)
+        v.shot("bp_bag")
+        for _ in range(80):
+            if p1.battle_menu_visible():
+                break
+            v.tap("b", 4, 20)
+        v.tick(30)
+        report_pics("after_bag")
+
+    # Use a move, wait for the menu to come back
+    if _to_menu_cursor((1, 1)):
+        v.tap("a", 4, 30)
+        for _ in range(40):
+            if not p1.battle_menu_visible():
+                break
+            v.tick(4)
+        v.tap("a", 4, 30)  # first move
+        for j in range(600):
+            if p1.battle_menu_visible() and j > 20:
+                v.tick(20)
+                report_pics("after_move")
+                break
+            v.tap("b" if j % 2 else "a", 3, 10)
+        else:
+            print("menu did not return after move", flush=True)
+
+    # Switch if we have another party mon
+    if nparty >= 2 and p1.battle_menu_visible():
+        if _to_menu_cursor((1, 2)):
+            v.tap("a", 4, 40)
+            for _ in range(80):
+                if p1.screen_has("取消") or p1.screen_has("切換"):
+                    break
+                v.tick(4)
+            v.shot("bp_party")
+            v.tap("down", 4, 20)
+            v.tap("a", 4, 30)
+            for _ in range(40):
+                v.tap("a", 3, 12)
+                if not p1.screen_has("切換") and v.in_battle():
+                    break
+            for j in range(800):
+                if p1.battle_menu_visible() and j > 30:
+                    v.tick(20)
+                    report_pics("after_switch")
+                    break
+                v.tap("a", 3, 10)
+            else:
+                print("menu did not return after switch", flush=True)
+    else:
+        print("skip switch: party count", nparty, flush=True)
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
+    if p1.COLOUR_FAIL:
+        print("COLOUR FAIL:", p1.COLOUR_FAIL)
     if p1.NAME_FAIL:
         print("NAME FAIL:", p1.NAME_FAIL)
     if p1.CLIPPED:

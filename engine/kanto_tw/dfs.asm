@@ -931,6 +931,26 @@ TW_RecordCells:
 
 ; Before wAttrmap is pushed to VRAM: put the VRAM-bank-1 bit back on cells
 ; that still show a bank-1 glyph tile (CGB layouts rebuild wAttrmap).
+; hl, b, c as in ClearBox after pointing hl at wAttrmap:
+; keep palette bits, clear VRAM bank 1 + flips on a c-wide, b-tall box.
+TW_ClearBoxKeepPal::
+.row
+	push bc
+	push hl
+.col
+	ld a, [hl]
+	and %00000111
+	ld [hli], a
+	dec c
+	jr nz, .col
+	pop hl
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	pop bc
+	dec b
+	jr nz, .row
+	ret
+
 TW_FixGlyphAttrs::
 	ld a, [wTWAltOK]
 	and a
