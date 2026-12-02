@@ -1264,8 +1264,8 @@ MobileTradeAnim_DisplayEggData:
 
 .EggTemplate:
 	db   "タマゴ"
-	next "おや／？？？？？"
-	next "<ID>№．？？？？？"
+	next "おや／?????"
+	next "<ID>№．?????"
 	db   "@"
 
 Function108a33:

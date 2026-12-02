@@ -897,7 +897,7 @@ TextCommand_DECIMAL::
 	swap a
 	set PRINTNUM_LEFTALIGN_F, a
 	ld b, a
-	call PrintNum
+	call PrintNumBig ; Kanto TW: 12 px digits that match the CJK text
 	ld b, h
 	ld c, l
 	pop hl

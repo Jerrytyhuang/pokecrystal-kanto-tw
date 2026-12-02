@@ -803,7 +803,8 @@ TW_BuildTileRaw:
 	inc hl ; skip left byte
 	ld a, [hl]
 	inc hl
-	and $f0
+	; (no mask: digit-pair glyphs use all 16 columns; CJK glyph bytes
+	; already have a zero low nibble)
 .right_write
 	ld [de], a
 	inc de
@@ -998,3 +999,126 @@ TW_DexUnpin::
 	xor a
 	ld [wTWPinSlots], a
 	jr TW_DexPinBegin
+
+; PrintNumBig: PrintNum, but the digits are drawn as 2x2-tile glyph cells
+; (12 px tall like the CJK text, two digits per cell at an 8 px pitch).
+; In: wTWDestHL = top-left tile of the first cell (a text line's upper
+; glyph row); de, b, c as for PrintNum. The money flag is ignored.
+; An odd digit count is padded on the left; a lone digit is centred.
+; Out: wTWDestHL = tile after the last cell. Preserves bc, de.
+TW_PrintNumBig::
+	push de
+	push bc
+	add sp, -10 ; scratch for the digits (WRAM0 is full)
+	ld hl, sp+0
+	ld a, ' '
+	rept 8
+		ld [hli], a
+	endr
+	ld hl, sp+0
+	res PRINTNUM_MONEY_F, b
+	call PrintNum
+	ld d, h
+	ld e, l
+	ld hl, sp+0
+	ld a, e
+	sub l
+	cp 9
+	jr c, .len_ok
+	ld a, 8
+.len_ok
+	ld e, a ; e = digit count
+	and a
+	jr z, .done
+	ld c, a
+.conv ; characters -> digit values (10 = blank)
+	ld a, [hl]
+	sub '0'
+	cp 10
+	jr c, .isdigit
+	ld a, 10
+.isdigit
+	ld [hli], a
+	dec c
+	jr nz, .conv
+	ld hl, sp+0
+	ld a, e
+	cp 1
+	jr nz, .not_single
+	ld a, [hl]
+	ld b, 10
+	call .cell ; lone digit, centred
+	jr .done
+.not_single
+	bit 0, a
+	jr z, .even
+	ld a, 10
+	ld b, [hl]
+	call .cell ; odd count: blank + first digit
+	inc hl
+.even
+	ld a, e
+	srl a
+	jr z, .done
+	ld c, a
+.pair_loop
+	ld a, [hli]
+	ld b, [hl]
+	inc hl
+	call .cell
+	dec c
+	jr nz, .pair_loop
+.done
+	add sp, 10
+	pop bc
+	pop de
+	ret
+
+.cell
+; a = left digit (0-9, 10 = blank), b = right digit. Preserves hl, bc, de.
+	push hl
+	push de
+	push bc
+	ld c, a
+	ld a, b
+	cp 10
+	jr nz, .has
+	ld a, c
+	cp 10
+	jr nz, .has
+	; both blank: just skip the cell
+	ld a, [wTWDestHL]
+	add 2
+	ld [wTWDestHL], a
+	jr nc, .skipped
+	ld hl, wTWDestHL + 1
+	inc [hl]
+.skipped
+	jr .cell_done
+.has
+	; index = TW_DIGIT_BASE + left * 11 + right
+	ld l, c
+	ld h, 0
+	add hl, hl
+	add hl, hl ; *4
+	ld d, h
+	ld e, l
+	add hl, hl ; *8
+	add hl, de ; *12
+	ld a, l
+	sub c
+	ld l, a
+	ld a, h
+	sbc 0
+	ld h, a ; *11
+	ld e, b
+	ld d, 0
+	add hl, de
+	ld de, TW_DIGIT_BASE
+	add hl, de
+	call TW_TryPlaceCJK.in_range
+.cell_done
+	pop bc
+	pop de
+	pop hl
+	ret

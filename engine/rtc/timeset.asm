@@ -57,11 +57,11 @@ InitClock:
 	ld b, 2
 	ld c, 15
 	call Textbox
-	hlcoord 9, 7 ; Kanto TW: over the hour digits
+	hlcoord 9, 7 ; Kanto TW: over the hour digit cell
 	ld [hl], $1
 	hlcoord 9, 10
 	ld [hl], $2
-	hlcoord 4, 9
+	hlcoord 4, 8 ; Kanto TW: top row of the 12 px glyph line
 	call DisplayHourOClock
 	ld c, 10
 	call DelayFrames
@@ -87,11 +87,11 @@ InitClock:
 	hlcoord 11, 7
 	lb bc, 2, 7
 	call Textbox
-	hlcoord 12, 7 ; Kanto TW: over the minute digits
+	hlcoord 13, 7 ; Kanto TW: over the minute digit cell
 	ld [hl], $1
-	hlcoord 12, 10
+	hlcoord 13, 10
 	ld [hl], $2
-	hlcoord 12, 9
+	hlcoord 12, 8
 	call DisplayMinutesWithMinString
 	ld c, 10
 	call DelayFrames
@@ -177,7 +177,7 @@ SetHour:
 	ld a, ' '
 	ld bc, 15
 	call ByteFill
-	hlcoord 4, 9
+	hlcoord 4, 8
 	call DisplayHourOClock
 	call WaitBGMap
 	and a
@@ -194,9 +194,7 @@ DisplayHourOClock:
 	ld e, l
 	ld d, h
 	call PrintHour
-	ld de, -SCREEN_WIDTH + 1 ; Kanto TW: 12x12 "點" on the glyph row
-	add hl, de
-	ld de, String_oclock
+	ld de, String_oclock ; Kanto TW: 12x12 "點" right after the digit cell
 	call PlaceString
 	pop hl
 	ret
@@ -271,7 +269,7 @@ SetMinutes:
 	ld a, ' '
 	ld bc, 7
 	call ByteFill
-	hlcoord 12, 9
+	hlcoord 12, 8
 	call DisplayMinutesWithMinString
 	call WaitBGMap
 	and a
@@ -281,11 +279,10 @@ SetMinutes:
 	ret
 
 DisplayMinutesWithMinString:
-; hl = digit position; the 12x12 "分" sits one row up (glyph rows = digit row - 1, digit row).
+; hl = top-left tile of the glyph line: 12 px digit cell(s), then "分".
 	ld de, wInitMinuteBuffer
-	call PrintTwoDigitNumberLeftAlign
-	ld de, -SCREEN_WIDTH + 1
-	add hl, de
+	lb bc, PRINTNUM_LEFTALIGN | 1, 2
+	call PrintNumBig
 	ld de, String_min
 	call PlaceString
 	ret
@@ -315,7 +312,7 @@ OakTimeWhatHoursText:
 	; What?@ @
 	text_far _OakTimeWhatHoursText
 	text_asm
-	hlcoord 1, 16
+	hlcoord 1, 15
 	call DisplayHourOClock
 	ld hl, .OakTimeHoursQuestionMarkText
 	ret
@@ -331,11 +328,14 @@ OakTimeHowManyMinutesText:
 String_min:
 	db "分@"
 
+String_colon:
+	db "：@"
+
 OakTimeWhoaMinutesText:
 	; Whoa!@ @
 	text_far _OakTimeWhoaMinutesText
 	text_asm
-	hlcoord 7, 14
+	hlcoord 5, 13
 	call DisplayMinutesWithMinString
 	ld hl, .OakTimeMinutesQuestionMarkText
 	ret
@@ -346,18 +346,18 @@ OakTimeWhoaMinutesText:
 
 OakText_ResponseToSetTime:
 	text_asm
-	decoord 1, 14
+	decoord 1, 13
 	ld a, [wInitHourBuffer]
 	ld c, a
 	call PrintHour
-	ld [hl], '<COLON>' ; Kanto TW: ':' ($9c) is inside the 12x12 glyph ring
-	inc hl
+	ld de, String_colon
+	call PlaceString
+	ld h, b
+	ld l, c
 	ld de, wInitMinuteBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNum
-	ld bc, -SCREEN_WIDTH ; Kanto TW: "！" continues on the glyph row
-	add hl, bc
-	ld b, h
+	call PrintNumBig
+	ld b, h ; "！" continues after the minutes
 	ld c, l
 	ld a, [wInitHourBuffer]
 	cp MORN_HOUR
@@ -686,21 +686,22 @@ MrChrono: ; unreferenced
 	ret
 
 PrintHour:
-; Kanto TW: de = position of the hour digits. The 12x12 time-of-day word
-; (always two glyphs) is drawn one row up so its lower half shares the
-; digit row; the digits follow after one blank column.
-	ld hl, -SCREEN_WIDTH
-	add hl, de
+; Kanto TW: de = top-left tile of a 12 px glyph line. Draws the
+; time-of-day word (two glyphs), then the hour as 12 px digits.
+; Returns hl = tile after the digits.
+	ld h, d
+	ld l, e
 	push bc
 	call GetTimeOfDayString
 	call PlaceString
-	ld hl, SCREEN_WIDTH + 1
-	add hl, bc
+	ld h, b
+	ld l, c
 	pop bc
 	call AdjustHourForAMorPM
 	ld [wTextDecimalByte], a
 	ld de, wTextDecimalByte
-	call PrintTwoDigitNumberLeftAlign
+	lb bc, PRINTNUM_LEFTALIGN | 1, 2
+	call PrintNumBig
 	ret
 
 GetTimeOfDayString:

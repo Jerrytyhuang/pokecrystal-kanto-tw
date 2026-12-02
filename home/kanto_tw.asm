@@ -49,3 +49,18 @@ TWEnableAltRing::
 	pop hl
 	pop af
 	ret
+
+PrintNumBig::
+; PrintNum with 12 px tall digits (see TW_PrintNumBig).
+; In: hl = top-left tile of the first 2x2 cell, de/b/c as for PrintNum.
+; Out: hl = tile after the last cell. Preserves bc, de.
+	ld a, l
+	ld [wTWDestHL], a
+	ld a, h
+	ld [wTWDestHL + 1], a
+	farcall TW_PrintNumBig
+	ld a, [wTWDestHL]
+	ld l, a
+	ld a, [wTWDestHL + 1]
+	ld h, a
+	ret

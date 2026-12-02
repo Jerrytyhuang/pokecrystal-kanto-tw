@@ -394,9 +394,6 @@
 	charmap "ﾟ", $e4
 	charmap "ﾞ", $e5
 
-	charmap "？", $e6
-	charmap "！", $e7
-	charmap "。", $e8
 
 	charmap "ァ", $e9
 	charmap "ゥ", $ea

@@ -935,7 +935,7 @@ Mobile_CommunicationStandby:
 	ret
 
 .String:
-	db "つうしんたいきちゅう！@"
+	db "つうしんたいきちゅう!@"
 
 AdvanceMobileInactivityTimerAndCheckExpired:
 	push bc
@@ -1431,7 +1431,7 @@ Function100902:
 .string_10095a
 	db "たいせん　しゅうりょう@"
 .string_100966
-	db "のこり　　　ふん！@"
+	db "のこり　　　ふん!@"
 
 Function100970:
 	hlcoord 0, 0
@@ -4536,15 +4536,15 @@ String_101f32:
 
 String_101f4f:
 	db   "モバイルアダプタの　じゅんびは"
-	next "できて　いますか？@"
+	next "できて　いますか?@"
 
 String_101f69:
 	db   "あなたが　おともだちに"
-	next "でんわを　かけますか？@"
+	next "でんわを　かけますか?@"
 
 String_101f81:
 	db   "めいしフォルダーを"
-	next "つかいますか？@"
+	next "つかいますか?@"
 
 String_101f93:
 	db   "でんわばんごうを　にゅうりょく"
@@ -4561,7 +4561,7 @@ String_101fd2:
 	next "に　でんわを　かけています@"
 
 String_101fe1:
-	db   "でんわが　つながりました！@"
+	db   "でんわが　つながりました!@"
 
 String_101fef:
 	db   "つうわを"
@@ -6674,7 +6674,7 @@ Function102f85:
 
 String_102fb2:
 	db   "あいてがわ<GA>えらんだ　"
-	next "いじょう<GA>あるようです！！"
+	next "いじょう<GA>あるようです!!"
 	db   "@"
 
 String_102fcc:
@@ -6689,7 +6689,7 @@ Function102fce:
 
 String_102fdb:
 	db   "あいてがわ<NO>せんたくに"
-	next "いじょう<GA>あるようです！！"
+	next "いじょう<GA>あるようです!!"
 	done
 
 Function102ff5:
@@ -6701,7 +6701,7 @@ Function102ff5:
 
 String_103002:
 	db   "その<POKEMON>を　こうかんすると"
-	next "せんとう　できなく　なっちゃうよ！"
+	next "せんとう　できなく　なっちゃうよ!"
 	db   "@"
 
 Function103021:

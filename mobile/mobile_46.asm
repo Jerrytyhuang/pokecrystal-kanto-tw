@@ -5078,7 +5078,7 @@ String_11a661:
 
 String_11a679:
 	db   "モバイルアダプタ<NO>じゅんびは"
-	next "できて　いますか？@"
+	next "できて　いますか?@"
 
 String_11a692:
 	db   "でんわ<WO>かけています"
@@ -5107,7 +5107,7 @@ String_11a706:
 
 String_11a70b:
 	db   "えん"
-	next "かかります　よろしい　ですか？@"
+	next "かかります　よろしい　ですか?@"
 
 String_11a71e:
 	db   "つうしん　しゅうりょう@"
@@ -5118,10 +5118,10 @@ String_11a72a:
 
 String_11a743:
 	db   "もっていない　データが"
-	next "あります！@"
+	next "あります!@"
 
 String_11a755:
-	db   "データ<WO>よみこみますか？@"
+	db   "データ<WO>よみこみますか?@"
 
 String_11a762:
 	db   "おなじ　データ<WO>よみこんだ"
@@ -5133,11 +5133,11 @@ String_11a779:
 
 String_11a791:
 	db   "もっている　データと"
-	next "おなじデータしか　ありません！@"
+	next "おなじデータしか　ありません!@"
 
 String_11a7ac:
 	db   "データ<NO>よみこみを"
-	next "ちゅうし　しますか？@"
+	next "ちゅうし　しますか?@"
 
 String_11a7c1:
 	db   "あたらしい　ニュースは"
@@ -5145,7 +5145,7 @@ String_11a7c1:
 
 String_11a7d7:
 	db   "あたらしいニュース<GA>あります"
-	next "ニュース<WO>よみこみますか？@"
+	next "ニュース<WO>よみこみますか?@"
 
 String_11a7f4:
 	db   "　　　　　　　　　　　　　　　@"
@@ -6021,11 +6021,11 @@ MenuHeader_11afe8:
 
 String_11aff0:
 	db   "この　じょうけんで"
-	next "よろしいですか？@"
+	next "よろしいですか?@"
 
 String_11b003:
 	db   "こうかんを"
-	next "ちゅうししますか？@"
+	next "ちゅうししますか?@"
 
 MenuHeader_11b013:
 	db MENU_BACKUP_TILES ; flags
