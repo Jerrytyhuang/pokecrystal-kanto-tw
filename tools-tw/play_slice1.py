@@ -236,8 +236,8 @@ def colourful(x0, y0, x1, y1, thresh=40):
     return sum(1 for r, g, b in im.getdata() if max(r, g, b) - min(r, g, b) > thresh)
 
 
-def check_colour(tag, box, minpx=60):
-    n = colourful(*box)
+def check_colour(tag, box, minpx=60, thresh=40):
+    n = colourful(*box, thresh)
     print(f"  colour check {tag}: {n} coloured px", flush=True)
     if n < minpx:
         COLOUR_FAIL.append((tag, n))
@@ -251,7 +251,7 @@ FRONT_PIC_BOX = (104, 8, 152, 48)
 
 def check_battle_pics(tag):
     check_colour(f"{tag} player back pic", BACK_PIC_BOX, 200)
-    check_colour(f"{tag} enemy front pic", FRONT_PIC_BOX, 60)
+    check_colour(f"{tag} enemy front pic", FRONT_PIC_BOX, 80, thresh=20)
 
 
 def screen_has(s):
