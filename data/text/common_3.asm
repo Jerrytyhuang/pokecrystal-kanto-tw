@@ -205,20 +205,19 @@ _AnotherSaveFileText::
 	done
 
 _SaveFileCorruptedText::
-	text "The save file is"
-	line "corrupted!"
+	text "存檔已經損毀了！"
 	prompt
 
 _ChangeBoxSaveText::
-	text "When you change a"
-	line "#MON BOX, data"
-	cont "will be saved. OK?"
+	text "更換寶可夢箱子時"
+	line "會儲存資料，"
+	cont "可以嗎？"
 	done
 
 _MoveMonWOMailSaveText::
-	text "Each time you move"
-	line "a #MON, data"
-	cont "will be saved. OK?"
+	text "每次移動寶可夢"
+	line "都會儲存資料，"
+	cont "可以嗎？"
 	done
 
 _WindowAreaExceededErrorText:: ; unreferenced
@@ -1164,46 +1163,43 @@ _YouCantTakeAnEggText::
 	done
 
 _BallDodgedText::
-	text "It dodged the"
-	line "thrown BALL!"
-
-	para "This #MON"
-	line "can't be caught!"
+	text "球被躲開了！"
+	line "這隻寶可夢"
+	cont "不能捕捉！"
 	prompt
 
 _BallMissedText::
-	text "You missed the"
-	line "#MON!"
+	text "沒有丟中"
+	line "寶可夢！"
 	prompt
 
 _BallBrokeFreeText::
-	text "Oh no! The #MON"
-	line "broke free!"
+	text "哎呀！寶可夢"
+	line "掙脫出來了！"
 	prompt
 
 _BallAppearedCaughtText::
-	text "Aww! It appeared"
-	line "to be caught!"
+	text "啊！好像"
+	line "已經抓到了！"
 	prompt
 
 _BallAlmostHadItText::
-	text "Aargh!"
-	line "Almost had it!"
+	text "啊啊！"
+	line "差一點就抓到了！"
 	prompt
 
 _BallSoCloseText::
-	text "Shoot! It was so"
-	line "close too!"
+	text "可惡！"
+	line "就差那麼一點！"
 	prompt
 
 Text_BallCaught::
-	text "Gotcha! @"
+	text "太好了！抓到了"
+	line "@"
 	text_ram wEnemyMonNickname
-	text_start
-	line "was caught!@"
+	text "！@"
 	sound_caught_mon
 	text_end
-
 	text_end ; unreferenced
 
 _WaitButtonText::
@@ -1214,66 +1210,62 @@ _WaitButtonText::
 
 _BallSentToPCText::
 	text_ram wMonOrItemNameBuffer
-	text " was"
-	line "sent to BILL's PC."
+	text "被送到了"
+	line "BILL的電腦。"
 	prompt
 
 _NewDexDataText::
 	text_ram wEnemyMonNickname
-	text "'s data"
-	line "was newly added to"
-	cont "the #DEX.@"
+	text "的資料"
+	line "已新增到"
+	cont "圖鑑中。@"
 	sound_slot_machine_start
 	text_promptbutton
 	text_end
-
 	text_end ; unreferenced
 
 _AskGiveNicknameText::
-	text "Give a nickname to"
-	line "@"
+	text "要幫@"
 	text_ram wStringBuffer1
-	text "?"
+	text_start
+	line "取綽號嗎？"
 	done
 
 _ItemStatRoseText::
 	text_ram wStringBuffer1
-	text "'s"
+	text "的"
 	line "@"
 	text_ram wStringBuffer2
-	text " rose."
+	text "提升了。"
 	prompt
 
 _ItemCantUseOnMonText::
-	text "That can't be used"
-	line "on this #MON."
+	text "這個無法對"
+	line "這隻寶可夢使用。"
 	prompt
 
 _RepelUsedEarlierIsStillInEffectText::
-	text "The REPEL used"
-	line "earlier is still"
-	cont "in effect."
+	text "先前使用的"
+	line "除蟲噴霧"
+	cont "效果還在。"
 	prompt
 
 _PlayedFluteText::
-	text "Played the #"
-	line "FLUTE."
-
-	para "Now, that's a"
-	line "catchy tune!"
+	text "吹了寶可夢笛。"
+	para "哇，好動聽的"
+	line "旋律啊！"
 	prompt
 
 _FluteWakeUpText::
-	text "All sleeping"
-	line "#MON woke up."
+	text "所有睡著的"
+	line "寶可夢都醒了。"
 	prompt
 
 Text_PlayedPokeFlute::
-	text "<PLAYER> played the"
-	line "# FLUTE.@"
+	text "<PLAYER>吹了"
+	line "寶可夢笛。@"
 	text_promptbutton
 	text_end
-
 	text_end ; unreferenced
 
 _BlueCardBalanceText::
@@ -1292,29 +1284,29 @@ _CoinCaseCountText::
 	text_end ; unreferenced
 
 _RaiseThePPOfWhichMoveText::
-	text "Raise the PP of"
-	line "which move?"
+	text "要提升哪個招式"
+	line "的PP？"
 	done
 
 _RestoreThePPOfWhichMoveText::
-	text "Restore the PP of"
-	line "which move?"
+	text "要恢復哪個招式"
+	line "的PP？"
 	done
 
 _PPIsMaxedOutText::
 	text_ram wStringBuffer2
-	text "'s PP"
-	line "is maxed out."
+	text "的PP"
+	line "已經到達上限。"
 	prompt
 
 _PPsIncreasedText::
 	text_ram wStringBuffer2
-	text "'s PP"
-	line "increased."
+	text "的PP"
+	line "增加了。"
 	prompt
 
 _PPRestoredText::
-	text "PP was restored."
+	text "PP恢復了。"
 	prompt
 
 _SentTrophyHomeText::
@@ -1330,55 +1322,55 @@ _SentTrophyHomeText::
 	prompt
 
 _ItemLooksBitterText::
-	text "It looks bitter…"
+	text "看起來好苦……"
 	prompt
 
 _ItemCantUseOnEggText::
-	text "That can't be used"
-	line "on an EGG."
+	text "這個無法對"
+	line "蛋使用。"
 	prompt
 
 _ItemOakWarningText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
+	text "大木：<PLAYER>！"
+	line "現在不是"
+	cont "用這個的時候！"
 	prompt
 
 _ItemBelongsToSomeoneElseText::
-	text "That belongs to"
-	line "someone else!"
+	text "那是別人的"
+	line "東西！"
 	prompt
 
 _ItemWontHaveEffectText::
-	text "It won't have any"
-	line "effect."
+	text "使用了也"
+	line "沒有效果。"
 	prompt
 
 _BallBlockedText::
-	text "The trainer"
-	line "blocked the BALL!"
+	text "訓練家擋下了"
+	line "精靈球！"
 	prompt
 
 _BallDontBeAThiefText::
-	text "Don't be a thief!"
+	text "不可以當小偷！"
 	prompt
 
 _NoCyclingText::
-	text "Cycling isn't"
-	line "allowed here."
+	text "這裡不能"
+	line "騎自行車。"
 	prompt
 
 _ItemCantGetOnText::
-	text "Can't get on your"
+	text "現在無法騎上"
 	line "@"
 	text_ram wStringBuffer1
-	text " now."
+	text "。"
 	prompt
 
 _BallBoxFullText::
-	text "The #MON BOX"
-	line "is full. That"
-	cont "can't be used now."
+	text "寶可夢箱子"
+	line "已經滿了，現在"
+	cont "無法使用。"
 	prompt
 
 _ItemUsedText::
@@ -1389,18 +1381,17 @@ _ItemUsedText::
 	done
 
 _ItemGotOnText::
-	text "<PLAYER> got on the@"
+	text "<PLAYER>騎上了@"
 	text_low
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _ItemGotOffText::
-	text "<PLAYER> got off@"
+	text "<PLAYER>跳下了@"
 	text_low
-	text "the @"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	prompt
 
 _KnowsMoveText::
@@ -1412,50 +1403,48 @@ _KnowsMoveText::
 	prompt
 
 _MoveKnowsOneText::
-	text "That #MON knows"
-	line "only one move."
+	text "這隻寶可夢"
+	line "只會一個招式。"
 	done
 
 _AskDeleteMoveText::
-	text "Oh, make it forget"
+	text "哦，要讓牠忘記"
 	line "@"
 	text_ram wStringBuffer1
-	text "?"
+	text "嗎？"
 	done
 
 _DeleterForgotMoveText::
-	text "Done! Your #MON"
-	line "forgot the move."
+	text "好了！你的寶可夢"
+	line "忘記那個招式了。"
 	done
 
 _DeleterEggText::
-	text "An EGG doesn't"
-	line "know any moves!"
+	text "蛋不會"
+	line "任何招式喔！"
 	done
 
 _DeleterNoComeAgainText::
-	text "No? Come visit me"
-	line "again."
+	text "不要嗎？"
+	line "歡迎再來找我。"
 	done
 
 _DeleterAskWhichMoveText::
-	text "Which move should"
-	line "it forget, then?"
+	text "那麼，要讓牠忘記"
+	line "哪個招式呢？"
 	prompt
 
 _DeleterIntroText::
-	text "Um… Oh, yes, I'm"
-	line "the MOVE DELETER."
-
-	para "I can make #MON"
-	line "forget moves."
-
-	para "Shall I make a"
-	line "#MON forget?"
+	text "嗯……喔對，我是"
+	line "遺忘老人。"
+	para "我可以讓寶可夢"
+	line "忘記招式。"
+	para "要讓寶可夢"
+	line "忘記招式嗎？"
 	done
 
 _DeleterAskWhichMonText::
-	text "Which #MON?"
+	text "哪一隻寶可夢？"
 	prompt
 
 _DSTIsThatOKText::

@@ -32,31 +32,26 @@ Rattey:
 	end
 
 ViridianNicknameSpeechHousePokefanMText:
-	text "Do you put a lot"
-	line "of thought into"
+	text "你會花很多心思"
+	line "幫寶可夢取名字嗎？"
 
-	para "naming your"
-	line "#MON?"
-
-	para "Giving them good"
-	line "nicknames adds to"
-
-	para "the fun of trading"
-	line "with others."
+	para "取個好聽的綽號，"
+	line "和別人交換寶可夢"
+	cont "時會更有趣喔。"
 	done
 
 ViridianNicknameSpeechHouseLassText:
-	text "They're SPEARY--"
-	line "a SPEAROW--and"
-	cont "RATTEY--a RATTATA."
+	text "牠們是烈烈，"
+	line "一隻烈雀，還有"
+	cont "拉拉，一隻小拉達。"
 	done
 
 SpearyText:
-	text "SPEARY: Ch-chun!"
+	text "烈烈：啾啾啾！"
 	done
 
 RatteyText:
-	text "RATTEY: Kikiii!"
+	text "拉拉：吱吱吱！"
 	done
 
 ViridianNicknameSpeechHouse_MapEvents:

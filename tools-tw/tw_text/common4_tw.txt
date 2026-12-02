@@ -1,0 +1,102 @@
+# Reachable-in-slice shared dialogue (balls, items, PC, field moves, misc)
+_BallDodgedText | text "球被躲開了！" | line "這隻寶可夢" | cont "不能捕捉！" | prompt
+_BallMissedText | text "沒有丟中" | line "寶可夢！" | prompt
+_BallBrokeFreeText | text "哎呀！寶可夢" | line "掙脫出來了！" | prompt
+_BallAppearedCaughtText | text "啊！好像" | line "已經抓到了！" | prompt
+_BallAlmostHadItText | text "啊啊！" | line "差一點就抓到了！" | prompt
+_BallSoCloseText | text "可惡！" | line "就差那麼一點！" | prompt
+Text_BallCaught | text "太好了！抓到了" | line "@" | text_ram wEnemyMonNickname | text "！@" | sound_caught_mon | text_end | text_end ; unreferenced
+_BallSentToPCText | text_ram wMonOrItemNameBuffer | text "被送到了" | line "BILL的電腦。" | prompt
+_NewDexDataText | text_ram wEnemyMonNickname | text "的資料" | line "已新增到" | cont "圖鑑中。@" | sound_slot_machine_start | text_promptbutton | text_end | text_end ; unreferenced
+_AskGiveNicknameText | text "要幫@" | text_ram wStringBuffer1 | text_start | line "取綽號嗎？" | done
+_ItemStatRoseText | text_ram wStringBuffer1 | text "的" | line "@" | text_ram wStringBuffer2 | text "提升了。" | prompt
+_ItemCantUseOnMonText | text "這個無法對" | line "這隻寶可夢使用。" | prompt
+_RepelUsedEarlierIsStillInEffectText | text "先前使用的" | line "除蟲噴霧" | cont "效果還在。" | prompt
+_PlayedFluteText | text "吹了寶可夢笛。" | para "哇，好動聽的" | line "旋律啊！" | prompt
+_FluteWakeUpText | text "所有睡著的" | line "寶可夢都醒了。" | prompt
+Text_PlayedPokeFlute | text "<PLAYER>吹了" | line "寶可夢笛。@" | text_promptbutton | text_end | text_end ; unreferenced
+_RaiseThePPOfWhichMoveText | text "要提升哪個招式" | line "的PP？" | done
+_RestoreThePPOfWhichMoveText | text "要恢復哪個招式" | line "的PP？" | done
+_PPIsMaxedOutText | text_ram wStringBuffer2 | text "的PP" | line "已經到達上限。" | prompt
+_PPsIncreasedText | text_ram wStringBuffer2 | text "的PP" | line "增加了。" | prompt
+_PPRestoredText | text "PP恢復了。" | prompt
+_ItemLooksBitterText | text "看起來好苦……" | prompt
+_ItemCantUseOnEggText | text "這個無法對" | line "蛋使用。" | prompt
+_ItemOakWarningText | text "大木：<PLAYER>！" | line "現在不是" | cont "用這個的時候！" | prompt
+_ItemBelongsToSomeoneElseText | text "那是別人的" | line "東西！" | prompt
+_ItemWontHaveEffectText | text "使用了也" | line "沒有效果。" | prompt
+_BallBlockedText | text "訓練家擋下了" | line "精靈球！" | prompt
+_BallDontBeAThiefText | text "不可以當小偷！" | prompt
+_NoCyclingText | text "這裡不能" | line "騎自行車。" | prompt
+_ItemCantGetOnText | text "現在無法騎上" | line "@" | text_ram wStringBuffer1 | text "。" | prompt
+_BallBoxFullText | text "寶可夢箱子" | line "已經滿了，現在" | cont "無法使用。" | prompt
+_ItemGotOnText | text "<PLAYER>騎上了@" | text_low | text_ram wStringBuffer2 | text "。" | prompt
+_ItemGotOffText | text "<PLAYER>跳下了@" | text_low | text_ram wStringBuffer2 | text "。" | prompt
+_MoveKnowsOneText | text "這隻寶可夢" | line "只會一個招式。" | done
+_AskDeleteMoveText | text "哦，要讓牠忘記" | line "@" | text_ram wStringBuffer1 | text "嗎？" | done
+_DeleterForgotMoveText | text "好了！你的寶可夢" | line "忘記那個招式了。" | done
+_DeleterEggText | text "蛋不會" | line "任何招式喔！" | done
+_DeleterNoComeAgainText | text "不要嗎？" | line "歡迎再來找我。" | done
+_DeleterAskWhichMoveText | text "那麼，要讓牠忘記" | line "哪個招式呢？" | prompt
+_DeleterIntroText | text "嗯……喔對，我是" | line "遺忘老人。" | para "我可以讓寶可夢" | line "忘記招式。" | para "要讓寶可夢" | line "忘記招式嗎？" | done
+_DeleterAskWhichMonText | text "哪一隻寶可夢？" | prompt
+_ChangeBoxSaveText | text "更換寶可夢箱子時" | line "會儲存資料，" | cont "可以嗎？" | done
+_MoveMonWOMailSaveText | text "每次移動寶可夢" | line "都會儲存資料，" | cont "可以嗎？" | done
+_SaveFileCorruptedText | text "存檔已經損毀了！" | prompt
+_NothingHereText | text "這裡什麼" | line "都沒有……" | done
+_MonWasSentToText | text_ram wPlayerTrademonSpeciesName | text "被送到了" | line "@" | text_ram wOTTrademonSenderName | text "那裡。" | done
+_LookTownMapText | text "是城鎮地圖。" | done
+_NewCardArrivedText | text "收到一張新的" | line "名片，來自@" | text_ram wStringBuffer2 | text "。" | done
+_ButNoSpaceText | text "但是<PLAYER>" | line "已經沒有空間了……" | done
+_NoCoinsText | text "你沒有代幣。" | prompt
+_NoCoinCaseText | text "你沒有" | line "代幣盒。" | prompt
+_RepelWoreOffText | text "除蟲噴霧的" | line "效果消失了。" | done
+_EnemyWithdrewText | text "<ENEMY>" | line "收回了" | cont "@" | text_ram wEnemyMonNickname | text "！" | prompt
+_TakeGoodCareOfMonText | text "請好好照顧" | line "@" | text_ram wOTTrademonSpeciesName | text "。" | done
+_BidsFarewellToMonText | text_ram wOTTrademonSenderName | text "向" | line "道別了" | done
+_UseDigText | text_ram wStringBuffer2 | text "使用了" | line "挖洞！" | done
+_CantUseDigText | text "這裡不能" | line "使用。" | done
+_CantUseTeleportText | text "這裡不能" | line "使用。" | para "" | done
+_UseSweetScentText | text_ram wStringBuffer3 | text "使用了" | line "甜甜香氣！" | done
+_SweetScentNothingText | text "看起來這裡" | line "什麼都沒有……" | done
+_EmptyMailboxText | text "這裡沒有" | line "郵件。" | prompt
+_MailPackFullText | text "背包滿了。" | prompt
+_PCGottaHavePokemonText | text "沒有寶可夢" | line "不能打電話喔！" | prompt
+_PCWhatText | text "什麼？" | done
+_PCMonHoldingMailText | text "有寶可夢" | line "拿著郵件。" | para "請先取下" | line "郵件。" | prompt
+_PCNoSingleMonText | text "你一隻寶可夢" | line "都沒有！" | prompt
+_PCCantDepositLastMonText | text "不能寄放你" | line "最後一隻寶可夢！" | prompt
+_PCCantTakeText | text "不能再領取" | line "更多寶可夢了。" | prompt
+_PokecenterPCCantUseText | text "嗶——！必須有" | line "寶可夢才能" | cont "使用這個！" | prompt
+_PlayersPCTurnOnText | text "<PLAYER>打開了" | line "電腦。" | prompt
+_PlayersPCAskWhatDoText | text "你想做什麼？" | done
+_PlayersPCHowManyWithdrawText | text "要取出" | line "幾個？" | done
+_PlayersPCWithdrewItemsText | text "取出了@" | text_decimal wItemQuantityChange, 1, 2 | text_start | line "個@" | text_ram wStringBuffer2 | text "。" | prompt
+_PlayersPCNoRoomWithdrawText | text "道具欄位" | line "已經滿了。" | prompt
+_PlayersPCNoItemsText | text "這裡沒有道具！" | prompt
+_PlayersPCHowManyDepositText | text "要寄放" | line "幾個？" | done
+_PlayersPCDepositItemsText | text "寄放了@" | text_decimal wItemQuantityChange, 1, 2 | text_start | line "個@" | text_ram wStringBuffer2 | text "。" | prompt
+_PlayersPCNoRoomDepositText | text "已經放不下" | line "更多道具了。" | prompt
+_PokecenterPCTurnOnText | text "<PLAYER>打開了" | line "電腦。" | prompt
+_PokecenterPCWhoseText | text "要連線到誰的電腦？" | done
+_PokecenterBillsPCText | text "已連線到" | line "BILL的電腦。" | para "寶可夢保管系統" | line "已啟動。" | prompt
+_PokecenterPlayersPCText | text "已連線到" | line "自己的電腦。" | para "道具保管系統" | line "已啟動。" | prompt
+_PokecenterOaksPCText | text "已連線到" | line "大木博士的電腦。" | para "圖鑑評價系統" | line "已啟動。" | prompt
+_PokecenterPCOaksClosedText | text "……" | line "連線中斷……" | done
+_PokemonNotEnoughHPText | text "HP不足！" | prompt
+_RodBiteText | text "哦！" | line "有魚上鉤了！" | prompt
+_RodNothingText | text "一點動靜也沒有！" | prompt
+_UseRockSmashText | text_ram wStringBuffer2 | text "使用了" | line "碎岩！" | prompt
+_MaySmashText | text "也許寶可夢" | line "可以打碎這個。" | done
+_AskRockSmashText | text "這塊岩石看起來" | line "可以打碎。" | para "要使用碎岩嗎？" | done
+_UseStrengthText | text_ram wStringBuffer2 | text "使用了" | line "怪力！" | done
+_MoveBoulderText | text_ram wStringBuffer1 | text "可以" | line "推動大石頭。" | prompt
+_AskStrengthText | text "寶可夢也許" | line "能推動這個。" | para "要使用怪力嗎？" | done
+_BouldersMoveText | text "現在可以" | line "推動大石頭了！" | done
+_BouldersMayMoveText | text "寶可夢也許" | line "能推動這個。" | done
+_AlreadyUsingStrengthText | text "已經有寶可夢" | line "正在使用怪力。" | prompt
+_BlindingFlashText | text "刺眼的閃光" | line "照亮了周圍！@" | text_promptbutton | text_end | text_end ; unreferenced
+_UsedSurfText | text_ram wStringBuffer2 | text "使用了" | line "衝浪！" | done
+_CantSurfText | text "這裡不能" | line "衝浪。" | prompt
+_AlreadySurfingText | text "你已經在" | line "衝浪了。" | prompt
+_AskSurfText | text "水面很平靜。" | line "要衝浪嗎？" | done

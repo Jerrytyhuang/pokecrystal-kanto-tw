@@ -557,6 +557,7 @@ GetUsedSprites:
 GetUsedSprite:
 	ldh a, [hUsedSpriteIndex]
 	call SafeGetSprite
+	jp c, .MonSprite ; Pokemon sprite: icon graphics, see below
 	ldh a, [hUsedSpriteTile]
 	call .GetTileAddr
 	push hl
@@ -596,6 +597,84 @@ endr
 	call .CopyToVram
 
 .done
+	ret
+
+.MonSprite:
+; A Pokemon overworld sprite is a mon icon: only 8 tiles (two 2x2 frames, A
+; and B) for a 12-tile slot. Stock never draws the other tiles because mon
+; sprites always face down, but the follower Pikachu turns left/right/up, and
+; those frames showed whatever the slot held before (another NPC's tiles).
+; Fill the whole slot: standing = A B A, walking (bank 1 + $800) = B A B.
+; In:  b:de = icon graphics (frames A, B), hUsedSpriteTile = slot.
+	ldh a, [hUsedSpriteTile]
+	push de
+	push bc
+	call .GetTileAddr
+	pop bc
+	pop de
+	ld a, [wSpriteFlags]
+	bit SPRITES_SKIP_STANDING_GFX_F, a
+	jr nz, .mon_walking
+	push hl
+	ld c, 8
+	call .MonCopy
+	ld a, l
+	add $80
+	ld l, a
+	jr nc, .mon_a_ok
+	inc h
+.mon_a_ok
+	ld c, 4
+	call .MonCopy ; tiles 8-11 = frame A
+	pop hl
+.mon_walking
+	ld a, [wSpriteFlags]
+	bit SPRITES_VRAM_BANK_0_F, a
+	ret nz
+	bit SPRITES_SKIP_WALKING_GFX_F, a
+	ret nz
+	ld a, h
+	add HIGH(vTiles1 - vTiles0)
+	ld h, a
+	ld c, 4
+	ld a, e
+	add $40
+	ld e, a
+	jr nc, .mon_b_ok
+	inc d
+.mon_b_ok
+	call .MonCopy ; walking tiles 0-3 = frame B
+	ld a, l
+	add $80
+	ld l, a
+	jr nc, .mon_b2_ok
+	inc h
+.mon_b2_ok
+	call .MonCopy ; walking tiles 8-11 = frame B
+	ld a, e
+	sub $40
+	ld e, a
+	jr nc, .mon_a2_ok
+	dec d
+.mon_a2_ok
+	ld a, l
+	sub $40
+	ld l, a
+	jr nc, .mon_a3_ok
+	dec h
+.mon_a3_ok
+	call .MonCopy ; walking tiles 4-7 = frame A
+	ret
+
+.MonCopy:
+; Copy c tiles from b:de to hl, keeping every register.
+	push hl
+	push de
+	push bc
+	call .CopyToVram
+	pop bc
+	pop de
+	pop hl
 	ret
 
 .GetTileAddr:

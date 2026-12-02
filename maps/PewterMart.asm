@@ -21,26 +21,22 @@ PewterMartSuperNerdScript:
 	jumptextfaceplayer PewterMartSuperNerdText
 
 PewterMartYoungsterText:
-	text "Hi! Check out my"
-	line "GYARADOS!"
+	text "嗨！看看我的"
+	line "暴鯉龍！"
 
-	para "I raised it from a"
-	line "MAGIKARP. I can't"
-
-	para "believe how strong"
-	line "it has become."
+	para "牠是我用鯉魚王"
+	line "養大的，真不敢"
+	cont "相信牠變得這麼強。"
 	done
 
 PewterMartSuperNerdText:
-	text "There once was a"
-	line "weird old man who"
-	cont "sold MAGIKARP."
+	text "以前有個奇怪的"
+	line "老爺爺在賣"
+	cont "鯉魚王。"
 
-	para "He was saying the"
-	line "MAGIKARP from the"
-
-	para "LAKE OF RAGE were"
-	line "excellent."
+	para "他說憤怒湖的"
+	line "鯉魚王"
+	cont "特別優秀。"
 	done
 
 PewterMart_MapEvents:

@@ -10,17 +10,16 @@ Route2GateScientistScript:
 	jumptextfaceplayer Route2GateScientistText
 
 Route2GateScientistText:
-	text "Are you <PLAY_G>?"
+	text "你是<PLAYER>嗎？"
 
-	para "I work as PROF."
-	line "OAK's AIDE."
+	para "我是大木博士的"
+	line "助手。"
 
-	para "I had no idea that"
-	line "you were out here."
+	para "沒想到你會來這裡。"
 
-	para "PROF.OAK's LAB is"
-	line "nearby in PALLET"
-	cont "TOWN."
+	para "大木博士的研究所"
+	line "就在附近的"
+	cont "真新鎮喔。"
 	done
 
 Route2Gate_MapEvents:

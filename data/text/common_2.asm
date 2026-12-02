@@ -309,32 +309,31 @@ _CutNothingText::
 	prompt
 
 _BlindingFlashText::
-	text "A blinding FLASH"
-	line "lights the area!@"
+	text "刺眼的閃光"
+	line "照亮了周圍！@"
 	text_promptbutton
 	text_end
-
 	text_end ; unreferenced
 
 _UsedSurfText::
 	text_ram wStringBuffer2
-	text " used"
-	line "SURF!"
+	text "使用了"
+	line "衝浪！"
 	done
 
 _CantSurfText::
-	text "You can't SURF"
-	line "here."
+	text "這裡不能"
+	line "衝浪。"
 	prompt
 
 _AlreadySurfingText::
-	text "You're already"
-	line "SURFING."
+	text "你已經在"
+	line "衝浪了。"
 	prompt
 
 _AskSurfText::
-	text "The water is calm."
-	line "Want to SURF?"
+	text "水面很平靜。"
+	line "要衝浪嗎？"
 	done
 
 _UseWaterfallText::
@@ -355,8 +354,8 @@ _AskWaterfallText::
 
 _UseDigText::
 	text_ram wStringBuffer2
-	text " used"
-	line "DIG!"
+	text "使用了"
+	line "挖洞！"
 	done
 
 _UseEscapeRopeText::
@@ -365,8 +364,8 @@ _UseEscapeRopeText::
 	done
 
 _CantUseDigText::
-	text "Can't use that"
-	line "here."
+	text "這裡不能"
+	line "使用。"
 	done
 
 _TeleportReturnText::
@@ -375,45 +374,42 @@ _TeleportReturnText::
 	done
 
 _CantUseTeleportText::
-	text "Can't use that"
-	line "here."
-
+	text "這裡不能"
+	line "使用。"
 	para ""
 	done
 
 _AlreadyUsingStrengthText::
-	text "A #MON is using"
-	line "STRENGTH already."
+	text "已經有寶可夢"
+	line "正在使用怪力。"
 	prompt
 
 _UseStrengthText::
 	text_ram wStringBuffer2
-	text " used"
-	line "STRENGTH!"
+	text "使用了"
+	line "怪力！"
 	done
 
 _MoveBoulderText::
 	text_ram wStringBuffer1
-	text " can"
-	line "move boulders."
+	text "可以"
+	line "推動大石頭。"
 	prompt
 
 _AskStrengthText::
-	text "A #MON may be"
-	line "able to move this."
-
-	para "Want to use"
-	line "STRENGTH?"
+	text "寶可夢也許"
+	line "能推動這個。"
+	para "要使用怪力嗎？"
 	done
 
 _BouldersMoveText::
-	text "Boulders may now"
-	line "be moved!"
+	text "現在可以"
+	line "推動大石頭了！"
 	done
 
 _BouldersMayMoveText::
-	text "A #MON may be"
-	line "able to move this."
+	text "寶可夢也許"
+	line "能推動這個。"
 	done
 
 _UseWhirlpoolText::
@@ -458,30 +454,28 @@ _AskHeadbuttText::
 
 _UseRockSmashText::
 	text_ram wStringBuffer2
-	text " used"
-	line "ROCK SMASH!"
+	text "使用了"
+	line "碎岩！"
 	prompt
 
 _MaySmashText::
-	text "Maybe a #MON"
-	line "can break this."
+	text "也許寶可夢"
+	line "可以打碎這個。"
 	done
 
 _AskRockSmashText::
-	text "This rock looks"
-	line "breakable."
-
-	para "Want to use ROCK"
-	line "SMASH?"
+	text "這塊岩石看起來"
+	line "可以打碎。"
+	para "要使用碎岩嗎？"
 	done
 
 _RodBiteText::
-	text "Oh!"
-	line "A bite!"
+	text "哦！"
+	line "有魚上鉤了！"
 	prompt
 
 _RodNothingText::
-	text "Not even a nibble!"
+	text "一點動靜也沒有！"
 	prompt
 
 _UnusedNothingHereText::
@@ -562,13 +556,13 @@ _PoisonWhiteoutText::
 
 _UseSweetScentText::
 	text_ram wStringBuffer3
-	text " used"
-	line "SWEET SCENT!"
+	text "使用了"
+	line "甜甜香氣！"
 	done
 
 _SweetScentNothingText::
-	text "Looks like there's"
-	line "nothing here…"
+	text "看起來這裡"
+	line "什麼都沒有……"
 	done
 
 _SquirtbottleNothingText::
@@ -844,8 +838,8 @@ _BreedShowsInterestText::
 	prompt
 
 _EmptyMailboxText::
-	text "There's no MAIL"
-	line "here."
+	text "這裡沒有"
+	line "郵件。"
 	prompt
 
 _MailClearedPutAwayText::
@@ -854,7 +848,7 @@ _MailClearedPutAwayText::
 	prompt
 
 _MailPackFullText::
-	text "The PACK is full."
+	text "背包滿了。"
 	prompt
 
 _MailMessageLostText::
@@ -908,35 +902,34 @@ _WasSentToBillsPCText::
 	prompt
 
 _PCGottaHavePokemonText::
-	text "You gotta have"
-	line "#MON to call!"
+	text "沒有寶可夢"
+	line "不能打電話喔！"
 	prompt
 
 _PCWhatText::
-	text "What?"
+	text "什麼？"
 	done
 
 _PCMonHoldingMailText::
-	text "There is a #MON"
-	line "holding MAIL."
-
-	para "Please remove the"
-	line "MAIL."
+	text "有寶可夢"
+	line "拿著郵件。"
+	para "請先取下"
+	line "郵件。"
 	prompt
 
 _PCNoSingleMonText::
-	text "You don't have a"
-	line "single #MON!"
+	text "你一隻寶可夢"
+	line "都沒有！"
 	prompt
 
 _PCCantDepositLastMonText::
-	text "You can't deposit"
-	line "your last #MON!"
+	text "不能寄放你"
+	line "最後一隻寶可夢！"
 	prompt
 
 _PCCantTakeText::
-	text "You can't take any"
-	line "more #MON."
+	text "不能再領取"
+	line "更多寶可夢了。"
 	prompt
 
 _ContestCaughtMonText::
@@ -1077,98 +1070,95 @@ _CaughtAskNicknameText::
 	done
 
 _PokecenterPCCantUseText::
-	text "Bzzzzt! You must"
-	line "have a #MON to"
-	cont "use this!"
+	text "嗶——！必須有"
+	line "寶可夢才能"
+	cont "使用這個！"
 	prompt
 
 _PlayersPCTurnOnText::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER>打開了"
+	line "電腦。"
 	prompt
 
 _PlayersPCAskWhatDoText::
-	text "What do you want"
-	line "to do?"
+	text "你想做什麼？"
 	done
 
 _PlayersPCHowManyWithdrawText::
-	text "How many do you"
-	line "want to withdraw?"
+	text "要取出"
+	line "幾個？"
 	done
 
 _PlayersPCWithdrewItemsText::
-	text "Withdrew @"
+	text "取出了@"
 	text_decimal wItemQuantityChange, 1, 2
 	text_start
-	line "@"
+	line "個@"
 	text_ram wStringBuffer2
-	text "(S)."
+	text "。"
 	prompt
 
 _PlayersPCNoRoomWithdrawText::
-	text "There's no room"
-	line "for more items."
+	text "道具欄位"
+	line "已經滿了。"
 	prompt
 
 _PlayersPCNoItemsText::
-	text "No items here!"
+	text "這裡沒有道具！"
 	prompt
 
 _PlayersPCHowManyDepositText::
-	text "How many do you"
-	line "want to deposit?"
+	text "要寄放"
+	line "幾個？"
 	done
 
 _PlayersPCDepositItemsText::
-	text "Deposited @"
+	text "寄放了@"
 	text_decimal wItemQuantityChange, 1, 2
 	text_start
-	line "@"
+	line "個@"
 	text_ram wStringBuffer2
-	text "(S)."
+	text "。"
 	prompt
 
 _PlayersPCNoRoomDepositText::
-	text "There's no room to"
-	line "store items."
+	text "已經放不下"
+	line "更多道具了。"
 	prompt
 
 _PokecenterPCTurnOnText::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER>打開了"
+	line "電腦。"
 	prompt
 
 _PokecenterPCWhoseText::
-	text "Access whose PC?"
+	text "要連線到誰的電腦？"
 	done
 
 _PokecenterBillsPCText::
-	text "BILL's PC"
-	line "accessed."
-
-	para "#MON Storage"
-	line "System opened."
+	text "已連線到"
+	line "BILL的電腦。"
+	para "寶可夢保管系統"
+	line "已啟動。"
 	prompt
 
 _PokecenterPlayersPCText::
-	text "Accessed own PC."
-
-	para "Item Storage"
-	line "System opened."
+	text "已連線到"
+	line "自己的電腦。"
+	para "道具保管系統"
+	line "已啟動。"
 	prompt
 
 _PokecenterOaksPCText::
-	text "PROF.OAK's PC"
-	line "accessed."
-
-	para "#DEX Rating"
-	line "System opened."
+	text "已連線到"
+	line "大木博士的電腦。"
+	para "圖鑑評價系統"
+	line "已啟動。"
 	prompt
 
 _PokecenterPCOaksClosedText::
-	text "…"
-	line "Link closed…"
+	text "……"
+	line "連線中斷……"
 	done
 
 _OakPCText1::
@@ -1501,7 +1491,7 @@ _MailSentToPCText::
 	prompt
 
 _PokemonNotEnoughHPText::
-	text "Not enough HP!"
+	text "HP不足！"
 	prompt
 
 _MayRegisterItemText::

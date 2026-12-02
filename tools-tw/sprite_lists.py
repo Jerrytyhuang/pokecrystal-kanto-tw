@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Report object sprites that are missing from their map group's outdoor
+sprite list (they would be drawn with the player's tiles)."""
+import re, sys, glob, os
+os.chdir(os.path.join(os.path.dirname(__file__), '..'))
+vals = {}
+for l in open('constants/sprite_constants.asm'):
+    m = re.match(r'\s*const (SPRITE_\w+)\s*;\s*([0-9a-fA-F]+)', l)
+    if m: vals[m.group(1)] = int(m.group(2), 16)
+src = open('data/maps/outdoor_sprites.asm').read()
+lists = {}
+for m in re.finditer(r'(\w+)GroupSprites:\n((?:\tdb \w+\n)+)', src):
+    lists[m.group(1).upper()] = re.findall(r'db (\w+)', m.group(2))
+
+def audit(files, group):
+    bad = {}
+    for f in files:
+        for m in re.finditer(r'object_event\s+\d+,\s*\d+,\s*(SPRITE_\w+)', open(f).read()):
+            sp = m.group(1)
+            if sp not in lists[group]:
+                bad.setdefault(sp, []).append(os.path.basename(f))
+    return bad
+
+
+OUTDOOR = {
+    "PALLET": ["Route1", "PalletTown", "Route1Gen1"],
+    "VIRIDIAN": ["Route2", "Route22", "ViridianCity", "Route2Gen1", "ViridianCityGen1"],
+    "PEWTER": ["Route3", "PewterCity", "PewterCityGen1"],
+}
+
+if __name__ == '__main__':
+    rc = 0
+    for g, names in OUTDOOR.items():
+        fs = [f for n in names for f in glob.glob('maps/%s.asm' % n) + glob.glob('maps/gen1/%s.asm' % n)]
+        bad = audit(fs, g)
+        for sp, where in bad.items():
+            print("sprite_lists: %s uses %s (%s) but %sGroupSprites lacks it" % (g, sp, ", ".join(sorted(set(where))), g.title()), file=sys.stderr)
+            rc = 1
+    sys.exit(rc)

@@ -23,8 +23,8 @@ _FruitPackIsFullText::
 	done
 
 _NothingHereText::
-	text "There's nothing"
-	line "here…"
+	text "這裡什麼"
+	line "都沒有……"
 	done
 
 _WhichApricornText::
@@ -315,7 +315,7 @@ _AlreadySetUpText::
 	prompt
 
 _LookTownMapText::
-	text "It's the TOWN MAP."
+	text "是城鎮地圖。"
 	done
 
 _LookPikachuPosterText::
@@ -378,10 +378,10 @@ _MomItsInYourRoomText::
 
 _MonWasSentToText::
 	text_ram wPlayerTrademonSpeciesName
-	text " was"
-	line "sent to @"
+	text "被送到了"
+	line "@"
 	text_ram wOTTrademonSenderName
-	text "."
+	text "那裡。"
 	done
 
 _MonNameSentToText::
@@ -390,8 +390,8 @@ _MonNameSentToText::
 
 _BidsFarewellToMonText::
 	text_ram wOTTrademonSenderName
-	text " bids"
-	line "farewell to"
+	text "向"
+	line "道別了"
 	done
 
 _MonNameBidsFarewellText::
@@ -400,10 +400,10 @@ _MonNameBidsFarewellText::
 	done
 
 _TakeGoodCareOfMonText::
-	text "Take good care of"
+	text "請好好照顧"
 	line "@"
 	text_ram wOTTrademonSpeciesName
-	text "."
+	text "。"
 	done
 
 _ForYourMonSendsText::
@@ -1100,10 +1100,10 @@ _BuenaOffTheAirText::
 
 _EnemyWithdrewText::
 	text "<ENEMY>"
-	line "withdrew"
+	line "收回了"
 	cont "@"
 	text_ram wEnemyMonNickname
-	text "!"
+	text "！"
 	prompt
 
 _EnemyUsedOnText::
@@ -1222,10 +1222,10 @@ _TheBoxIsFullText:: ; unreferenced
 ; Mobile Adapter
 
 _NewCardArrivedText::
-	text "A new CARD arrived"
-	line "from @"
+	text "收到一張新的"
+	line "名片，來自@"
 	text_ram wStringBuffer2
-	text "."
+	text "。"
 	done
 
 _PutCardInCardFolderText::
@@ -1300,8 +1300,8 @@ _BugCatchingContestIsOverText::
 	done
 
 _RepelWoreOffText::
-	text "REPEL's effect"
-	line "wore off."
+	text "除蟲噴霧的"
+	line "效果消失了。"
 	done
 
 _PlayerFoundItemText::
@@ -1312,8 +1312,8 @@ _PlayerFoundItemText::
 	done
 
 _ButNoSpaceText::
-	text "But <PLAYER> has"
-	line "no space left…"
+	text "但是<PLAYER>"
+	line "已經沒有空間了……"
 	done
 
 _JustSawSomeRareMonText::
@@ -1348,27 +1348,26 @@ _ReceiveItemText::
 	text_end ; unreferenced
 
 _NoCoinsText::
-	text "You have no coins."
+	text "你沒有代幣。"
 	prompt
 
 _NoCoinCaseText::
-	text "You don't have a"
-	line "COIN CASE."
+	text "你沒有"
+	line "代幣盒。"
 	prompt
 
 _NPCTradeCableText::
-	text "OK, connect the"
-	line "Game Link Cable."
+	text "好，請連接"
+	line "連接線。"
 	prompt
 
 Text_NPCTraded::
-	text "<PLAYER> traded"
-	line "@"
+	text "<PLAYER>用@"
 	text_ram wMonOrItemNameBuffer
-	text " for"
-	cont "@"
+	text_start
+	line "交換了@"
 	text_ram wStringBuffer2
-	text ".@"
+	text "。@"
 	text_end
 
 _NPCTradeFanfareText::
@@ -1379,11 +1378,17 @@ _NPCTradeFanfareText::
 	text_end ; unreferenced
 
 _NPCTradeIntroText1::
-	text "I collect #MON."
-	line "Do you have"
+	text "我在收集寶可夢。"
+	line "你有沒有"
 	cont "@"
 	text_ram wStringBuffer1
-	text "?"
+	text "？"
+
+	para "願意和我的"
+	line "@"
+	text_ram wStringBuffer2
+	text "交換嗎？"
+	done
 
 	para "Want to trade it"
 	line "for my @"
@@ -1392,36 +1397,47 @@ _NPCTradeIntroText1::
 	done
 
 _NPCTradeCancelText1::
-	text "You don't want to"
-	line "trade? Aww…"
+	text "你不想交換嗎？"
+	line "唉……"
 	done
 
 _NPCTradeWrongText1::
-	text "Huh? That's not"
+	text "咦？這不是"
 	line "@"
 	text_ram wStringBuffer1
-	text ". "
-	cont "What a letdown…"
+	text "。"
+	cont "真令人失望……"
 	done
 
 _NPCTradeCompleteText1::
-	text "Yay! I got myself"
+	text "耶！我得到了"
 	line "@"
 	text_ram wStringBuffer1
-	text "!"
-	cont "Thanks!"
+	text "！"
+	cont "謝謝你！"
 	done
 
 _NPCTradeAfterText1::
-	text "Hi, how's my old"
+	text "嗨，我以前的"
 	line "@"
 	text_ram wStringBuffer2
-	text " doing?"
+	text "過得好嗎？"
 	done
 
 _NPCTradeIntroText2::
-	text "Hi, I'm looking"
-	line "for this #MON."
+	text "嗨，我在找"
+	line "這種寶可夢。"
+
+	para "如果你有"
+	line "@"
+	text_ram wStringBuffer1
+	text "，"
+
+	para "願意和我的"
+	line "@"
+	text_ram wStringBuffer2
+	text "交換嗎？"
+	done
 
 	para "If you have"
 	line "@"
@@ -1435,23 +1451,32 @@ _NPCTradeIntroText2::
 	done
 
 _NPCTradeCancelText2::
-	text "You don't have"
-	line "one either?"
+	text "你也沒有嗎？"
+
+	para "唉，真的很"
+	line "令人失望……"
+	done
 
 	para "Gee, that's really"
 	line "disappointing…"
 	done
 
 _NPCTradeWrongText2::
-	text "You don't have"
+	text "你沒有"
 	line "@"
 	text_ram wStringBuffer1
-	text "? That's"
-	cont "too bad, then."
+	text "嗎？"
+	cont "那真可惜。"
 	done
 
 _NPCTradeCompleteText2::
-	text "Great! Thank you!"
+	text "太好了！謝謝你！"
+
+	para "我終於得到了"
+	line "@"
+	text_ram wStringBuffer1
+	text "。"
+	done
 
 	para "I finally got"
 	line "@"
@@ -1460,17 +1485,28 @@ _NPCTradeCompleteText2::
 	done
 
 _NPCTradeAfterText2::
-	text "Hi! The @"
+	text "嗨！你換給我的"
+	line "@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "you traded me is"
-	cont "doing great!"
+	cont "過得很好喔！"
 	done
 
 _NPCTradeIntroText3::
 	text_ram wMonOrItemNameBuffer
-	text "'s cute,"
-	line "but I don't have"
+	text "很可愛，"
+	line "可是我沒有。"
+
+	para "你有"
+	line "@"
+	text_ram wStringBuffer1
+	text "嗎？"
+
+	para "願意和我的"
+	line "@"
+	text_ram wStringBuffer2
+	text "交換嗎？"
+	done
 
 	para "it. Do you have"
 	line "@"
@@ -1484,34 +1520,43 @@ _NPCTradeIntroText3::
 	done
 
 _NPCTradeCancelText3::
-	text "You don't want to"
-	line "trade? Oh, darn…"
+	text "你不想交換嗎？"
+	line "唉，真可惜……"
 	done
 
 _NPCTradeWrongText3::
-	text "That's not"
+	text "這不是"
 	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text "。"
+
+	para "如果你有的話，"
+	line "請和我交換。"
+	done
 
 	para "Please trade with"
 	line "me if you get one."
 	done
 
 _NPCTradeCompleteText3::
-	text "Wow! Thank you!"
-	line "I always wanted"
+	text "哇！謝謝你！"
+	line "我一直很想要"
 	cont "@"
 	text_ram wMonOrItemNameBuffer
-	text "!"
+	text "！"
 	done
 
 _NPCTradeAfterText3::
-	text "How is that"
+	text "我換給你的"
 	line "@"
 	text_ram wStringBuffer2
-	text " I"
-	cont "traded you doing?"
+	text_start
+	cont "過得好嗎？"
+
+	para "你的@"
+	text_ram wMonOrItemNameBuffer
+	text "真可愛！"
+	done
 
 	para "Your @"
 	text_ram wMonOrItemNameBuffer
@@ -1520,11 +1565,15 @@ _NPCTradeAfterText3::
 	done
 
 _NPCTradeCompleteText4::
-	text "Uh? What happened?"
+	text "咦？怎麼了？"
 	done
 
 _NPCTradeAfterText4::
-	text "Trading is so odd…"
+	text "交換真是奇妙……"
+
+	para "我還有很多"
+	line "要學的呢。"
+	done
 
 	para "I still have a lot"
 	line "to learn about it."

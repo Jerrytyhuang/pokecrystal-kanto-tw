@@ -1545,3 +1545,38 @@
 	charmap "宜", $07, $12
 	charmap "漢", $07, $13
 	charmap "餘", $07, $14
+	charmap "位", $07, $15
+	charmap "優", $07, $16
+	charmap "午", $07, $17
+	charmap "吱", $07, $18
+	charmap "啾", $07, $19
+	charmap "嗚", $07, $1a
+	charmap "嗶", $07, $1b
+	charmap "姆", $07, $1c
+	charmap "客", $07, $1d
+	charmap "律", $07, $1e
+	charmap "握", $07, $1f
+	charmap "損", $07, $20
+	charmap "擋", $07, $21
+	charmap "敢", $07, $22
+	charmap "欄", $07, $23
+	charmap "欲", $07, $24
+	charmap "毀", $07, $25
+	charmap "瑞", $07, $26
+	charmap "秀", $07, $27
+	charmap "笛", $07, $28
+	charmap "統", $07, $29
+	charmap "耶", $07, $2a
+	charmap "肉", $07, $2b
+	charmap "肌", $07, $2c
+	charmap "興", $07, $2d
+	charmap "良", $07, $2e
+	charmap "艾", $07, $2f
+	charmap "莉", $07, $30
+	charmap "言", $07, $31
+	charmap "訪", $07, $32
+	charmap "趣", $07, $33
+	charmap "里", $07, $34
+	charmap "靜", $07, $35
+	charmap "願", $07, $36
+	charmap "麥", $07, $37
