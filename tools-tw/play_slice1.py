@@ -92,6 +92,8 @@ HI_RANGES = [(0x01, 0x13), (0x17, 0x1E), (0x20, 0x21), (0x23, 0x23), (0x26, 0x37
              (0x3A, 0x3E), (0x40, 0x48), (0x4D, 0x4D)]
 _KEY2CH = None
 ORPHANS = []
+CLIPPED = []
+MIXED = []
 
 
 def key_to_char():
@@ -177,6 +179,54 @@ def orphans():
             if 0x80 <= tm[y * 20 + x] < 0xE0 and not am[y * 20 + x] & 0x08 and (x, y) not in covered]
 
 
+def _tile_blank(t, at):
+    bank = 1 if at & 0x08 else 0
+    a0 = (0x9000 if t < 0x80 else 0x8000) + t * 16 if bank else 0x8000 + t * 16
+    return not any(pb.memory[bank, a0 + i] for i in range(16))
+
+
+def clipped():
+    """Glyph cells that lost ink: a 12x12 glyph cell (2x2 tiles) whose right or
+    lower tile on screen is not its own tile although that tile has pixels,
+    i.e. something (a level, a number, a border) was drawn over the glyph.
+    Returns [(x, y, 'right'|'below'|'corner')]."""
+    base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
+    tm = [pb.memory[base + i] for i in range(360)]
+    am = [pb.memory[ab + i] for i in range(360)]
+    out = []
+    for y in range(17):
+        for x in range(19):
+            t, at = tm[y * 20 + x], am[y * 20 + x]
+            if _slot_of(t, at) is None or t % 4:
+                continue
+            for dx, dy, k, name in ((1, 0, 1, "right"), (0, 1, 2, "below"), (1, 1, 3, "corner")):
+                i = (y + dy) * 20 + x + dx
+                if tm[i] != t + k or (am[i] ^ at) & 0x08:
+                    if not _tile_blank(t + k, at):
+                        out.append((x, y, name))
+    # a full-screen frame (corners at the screen corners) must keep its side bars
+    if (tm[0], tm[19], tm[340], tm[359]) == (0x79, 0x7B, 0x7D, 0x7E):
+        out += [(x, y, "border") for y in range(1, 17) for x in (0, 19) if tm[y * 20 + x] != 0x7C]
+    return out
+
+
+def mixed_digits():
+    """8 px tile digits sitting right next to a 12 px glyph cell on the same row:
+    the digit is small and sits lower than the glyph (the clock-intro bug)."""
+    base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
+    tm = [pb.memory[base + i] for i in range(360)]
+    am = [pb.memory[ab + i] for i in range(360)]
+    out = []
+    for y in range(18):
+        for x in range(20):
+            if 0xF6 <= tm[y * 20 + x] <= 0xFF and not am[y * 20 + x] & 0x08:
+                for nx in (x - 1, x + 1):
+                    if 0 <= nx < 20 and _slot_of(tm[y * 20 + nx], am[y * 20 + nx]) is not None:
+                        out.append((x, y))
+                        break
+    return out
+
+
 def screen_has(s):
     return any(s in r for r in screen_text())
 
@@ -191,9 +241,16 @@ def wait_text(s, frames=600, step=10):
 
 def dump_screen(tag=""):
     o = orphans()
-    print(f"  --- screen {tag}" + (f"  ORPHAN TILES: {o[:8]}" if o else ""))
+    c = clipped()
+    print(f"  --- screen {tag}" + (f"  ORPHAN TILES: {o[:8]}" if o else "") + (f"  CLIPPED GLYPHS: {c[:8]}" if c else ""))
+    m = mixed_digits()
+    if m:
+        print(f"  MIXED small digits next to glyphs: {m[:8]}")
+        MIXED.append((tag, m[:8]))
     if o:
         ORPHANS.append((tag, o[:8]))
+    if c:
+        CLIPPED.append((tag, c[:8]))
     for r in screen_text():
         if r.strip():
             print("   |" + r)
@@ -577,6 +634,9 @@ def note_dialogue(tag):
     bad = [o for o in orphans() if o[1] >= 12]
     if bad:
         ORPHANS.append((f"dialogue {tag}", bad[:6]))
+    clip = [c for c in clipped() if c[1] >= 12]
+    if clip:
+        CLIPPED.append((f"dialogue {tag}", clip[:6]))
 
 
 def mash_until_idle(max_frames=4000, shots=(), tag="t", min_frames=120):
@@ -836,5 +896,8 @@ if __name__ == "__main__":
     globals()[sys.argv[1]]()
     for line, tag in DIALOGUE.items():
         print(f"  [dialogue {tag}] {line}")
+    if CLIPPED:
+        print("  CLIPPED glyph cells (text drawn over a glyph):", CLIPPED)
+        v.fail(f"glyph cells clipped by neighbouring text/borders: {CLIPPED}")
     if ORPHANS:
         print("  stray tiles:", ORPHANS)

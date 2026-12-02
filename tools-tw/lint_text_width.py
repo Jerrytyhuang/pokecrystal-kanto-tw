@@ -8,9 +8,12 @@ import re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 cjk = set(re.findall(r'charmap "(.)"', (ROOT / "data/kanto_tw/charmap_zh.asm").read_text()))
 TOK = {"<PLAYER>": 8, "<RIVAL>": 8, "<USER>": 10, "<TARGET>": 10, "<ENEMY>": 10}
-LINE_RE = re.compile(r'^\s*(text|line|cont|para|next)\s+"([^"]*)"')
+LINE_RE = re.compile(r'^\s*(text|line|cont|para|next|db)\s+"([^"]*)"')
 def width(s):
     w = 0
+    # digit runs are drawn as 12 px cells, two digits per 2 columns, so a
+    # run of n digits takes n columns plus one if n is odd
+    s = re.sub(r"[0-9]+", lambda m: "\x01" * (len(m.group(0)) + len(m.group(0)) % 2), s)
     for tok in re.findall(r"<[^>]*>|.", s):
         if tok == "@": break
         if tok.startswith("<") and len(tok) > 1:
@@ -18,7 +21,7 @@ def width(s):
         else:
             w += 2 if tok in cjk else 1
     return w
-paths = sys.argv[1:] or ["maps", "data/text"]
+paths = sys.argv[1:] or ["maps", "data/text", "data/items/descriptions.asm", "data/moves/descriptions.asm"]
 bad = 0
 for p in paths:
     for f in sorted((ROOT / p).rglob("*.asm")) if (ROOT / p).is_dir() else [ROOT / p]:

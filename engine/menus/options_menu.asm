@@ -368,11 +368,11 @@ Options_Print:
 	dw .Darker
 	dw .Darkest
 
-.Lightest: db "最淺     @"
-.Lighter:  db "較淺     @"
-.Normal:   db "普通     @"
-.Darker:   db "較深     @"
-.Darkest:  db "最深     @"
+.Lightest: db "最淺    @"
+.Lighter:  db "較淺    @"
+.Normal:   db "普通    @"
+.Darker:   db "較深    @"
+.Darkest:  db "最深    @"
 
 GetPrinterSetting:
 ; converts GBPRINTER_* value in a to OPT_PRINT_* value in c,
@@ -473,9 +473,12 @@ Options_Frame:
 	ld [hl], a
 UpdateFrame:
 	ld a, [wTextboxFrame]
-	hlcoord 16, 13 ; where on the screen the number is drawn
-	add '1'
-	ld [hl], a
+	inc a
+	ld [wStringBuffer2], a
+	hlcoord 16, 13 ; where on the screen the number is drawn (12 px digit)
+	ld de, wStringBuffer2
+	lb bc, 1, 2 ; two columns: PrintNum pads a lone digit with blanks
+	call PrintNumBig
 	call LoadFontsExtra
 	and a
 	ret

@@ -41,7 +41,7 @@ def hud():
             if not v.in_battle() or (p1.battle_menu_visible() and j > 12):
                 break
         v.tick(60)
-        v.shot(f"b_hud{i}")
+        v.shot(f"b_hud{i}"); p1.dump_screen(f"b_hud{i}")
         print("shot", i, pn, en, flush=True)
 
 
@@ -72,3 +72,9 @@ def shop():
 
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
+    if p1.CLIPPED:
+        print("CLIPPED glyph cells:", p1.CLIPPED)
+    if p1.MIXED:
+        print("MIXED small digits beside glyphs (review):", p1.MIXED)
+    if p1.ORPHANS:
+        print("ORPHAN tiles:", p1.ORPHANS)

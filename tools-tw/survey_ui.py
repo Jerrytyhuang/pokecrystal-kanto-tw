@@ -121,3 +121,9 @@ def hud(pn="皮卡丘伊布", en="妙蛙種子", tag="h"):
 
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
+    if p1.CLIPPED:
+        print("CLIPPED glyph cells:", p1.CLIPPED)
+    if p1.MIXED:
+        print("MIXED small digits beside glyphs (review):", p1.MIXED)
+    if p1.ORPHANS:
+        print("ORPHAN tiles:", p1.ORPHANS)
