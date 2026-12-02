@@ -759,6 +759,8 @@ def check_talking_to_air(tag, box):
         return
     if v.tile_at(0, 12) not in (0x79, 0x7a) or v.in_battle():   # battle intro/transition frames are not scene lines
         return
+    if all(set(b) <= set("□ ") for b in box):     # leftover battle HUD/transition tiles, not a scene line
+        return
     t = facing_tile()
     x, y = v.loc()[2], v.loc()[3]
     t2 = (2 * t[0] - x, 2 * t[1] - y)       # an NPC behind a counter is fine
