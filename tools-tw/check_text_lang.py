@@ -14,7 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 SLICE_MAPS = """PalletTown Route1 Route1Gen1 RedsHouse1F RedsHouse2F BluesHouse OaksLab
 ViridianCityGen1 ViridianMart ViridianPokecenter1F ViridianNicknameSpeechHouse Route2Gen1
 Route2NuggetHouse Route2Gate PewterCityGen1 PewterGymGen1 PewterMart PewterPokecenter1F
-PewterNidoranSpeechHouse PewterSnoozeSpeechHouse ViridianForest ViridianForestSouthGate
+PewterNidoranSpeechHouse PewterSnoozeSpeechHouse Route3 ViridianForest ViridianForestSouthGate
 ViridianForestNorthGate ViridianSchoolHouse PewterMuseum""".split()
 SHARED = ["data/text/std_text.asm", "data/text/common_1.asm", "data/text/common_2.asm", "data/text/common_3.asm",
           "data/text/battle.asm", "data/text/trade.asm"]

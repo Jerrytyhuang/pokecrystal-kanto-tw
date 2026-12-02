@@ -391,12 +391,12 @@ YoungsterGroup:
 	db -1 ; end
 
 	; YOUNGSTER (9)
-	db "WARREN@", TRAINERTYPE_NORMAL
+	db "華倫@", TRAINERTYPE_NORMAL
 	db 35, FEAROW
 	db -1 ; end
 
 	; YOUNGSTER (10)
-	db "JIMMY@", TRAINERTYPE_NORMAL
+	db "吉米@", TRAINERTYPE_NORMAL
 	db 33, RATICATE
 	db 33, ARBOK
 	db -1 ; end
@@ -2541,7 +2541,7 @@ BurglarGroup:
 
 FirebreatherGroup:
 	; FIREBREATHER (1)
-	db "OTIS@", TRAINERTYPE_NORMAL
+	db "歐提斯@", TRAINERTYPE_NORMAL
 	db 29, MAGMAR
 	db 32, WEEZING
 	db 29, MAGMAR
@@ -2560,7 +2560,7 @@ FirebreatherGroup:
 	db -1 ; end
 
 	; FIREBREATHER (4)
-	db "BURT@", TRAINERTYPE_NORMAL
+	db "伯特@", TRAINERTYPE_NORMAL
 	db 32, KOFFING
 	db 32, SLUGMA
 	db -1 ; end

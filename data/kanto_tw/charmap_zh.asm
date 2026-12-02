@@ -1617,3 +1617,12 @@
 	charmap "ｘ", $07, $5b
 	charmap "ｙ", $07, $5c
 	charmap "ｚ", $07, $5d
+	charmap "倫", $07, $5e
+	charmap "則", $07, $5f
+	charmap "卻", $07, $60
+	charmap "梯", $07, $61
+	charmap "歐", $07, $62
+	charmap "沿", $07, $63
+	charmap "濕", $07, $64
+	charmap "燙", $07, $65
+	charmap "階", $07, $66
