@@ -93,10 +93,8 @@ PlacePartyNicknames:
 	ld hl, wPartyMonNicknames
 	ld a, b
 	call GetNickname
-	ld a, '@'
-	ld [wStringBuffer1 + 8], a ; Kanto TW: 4 glyphs fit before the level
 	pop hl
-	call PlaceString
+	place_string_sq ; Kanto TW: 4-5 glyph names are squeezed to fit before the level
 	pop hl
 	ld de, 2 * SCREEN_WIDTH
 	add hl, de

@@ -4,7 +4,7 @@ PlaceMenuItemName:
 	ld [wNamedObjectIndex], a
 	call GetItemName
 	pop hl
-	call PlaceString
+	place_string_sq ; Kanto TW: long item names are squeezed
 	ret
 
 PlaceMenuItemQuantity:

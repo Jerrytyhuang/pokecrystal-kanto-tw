@@ -1560,14 +1560,12 @@ Pokedex_PrintListing:
 	call Pokedex_PlaceCaughtSymbolIfCaught
 	push hl
 	call GetPokemonName
-	ld a, '@'
-	ld [wStringBuffer1 + 8], a ; 4 glyphs fit the list column
 	pop hl
 	ld bc, -SCREEN_WIDTH + 2
 	add hl, bc
 	ld a, $80
 	ld [wTWInvert], a
-	call PlaceString
+	place_string_sq ; 4-5 glyph names are squeezed to fit the list column
 	xor a
 	ld [wTWInvert], a
 	ret

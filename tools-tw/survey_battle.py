@@ -44,5 +44,31 @@ def hud():
         v.shot(f"b_hud{i}")
         print("shot", i, pn, en, flush=True)
 
+
+def shop():
+    su.boot_continue()
+    ps2.enter_door(23, 17, "PEWTER_MART")
+    v.walk_to(2, 3, timeout_repath=6)
+    v.hold("left", 3); v.tick(8)
+    v.tap("a", 4, 60)
+    for i in range(12):
+        v.tick(50)
+        v.shot(f"s_{i}")
+        if p1.screen_has("買") and p1.screen_has("賣"):
+            break
+        v.tap("a", 4, 20)
+    v.shot("s_menu")
+    v.tap("a", 4, 60); v.tick(60); v.shot("s_buy_list")
+    v.tap("a", 4, 60); v.tick(60); v.shot("s_qty")
+    v.tap("up", 4, 30); v.tick(30); v.shot("s_qty2")
+    for _ in range(6):
+        v.tap("b", 4, 40)
+    v.tick(60); v.shot("s_after_b")
+    # sell side: B out to the menu, pick 賣
+    v.tap("down", 4, 20); v.tap("a", 4, 60); v.tick(60); v.shot("s_sell_list")
+    v.tap("a", 4, 60); v.tick(60); v.shot("s_sell_qty")
+    for _ in range(6):
+        v.tap("b", 4, 40)
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

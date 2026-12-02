@@ -344,7 +344,7 @@ TMHM_DisplayPocketItems:
 	inc c
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
-	jr nc, .NotTMHM
+	jp nc, .NotTMHM
 	ld a, [hli]
 	and a
 	jr z, .loop2
@@ -384,7 +384,7 @@ TMHM_DisplayPocketItems:
 	ld bc, 3
 	add hl, bc
 	push hl
-	call PlaceString
+	place_string_sq ; Kanto TW: 5-glyph move names are squeezed
 	pop hl
 	pop bc
 	ld a, c
@@ -408,7 +408,7 @@ TMHM_DisplayPocketItems:
 	pop de
 	pop hl
 	dec d
-	jr nz, .loop2
+	jp nz, .loop2
 	jr .done
 
 .NotTMHM:
