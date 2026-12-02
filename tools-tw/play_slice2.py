@@ -126,6 +126,38 @@ class Fainted(Exception):
     pass
 
 
+EXP_SEEN = {"n": 0}
+
+
+def exp_text_check():
+    """The post-battle EXP lines must not 'float': the number line starts flush left
+    (not half a cell in, as when an odd digit count was padded on the left), every
+    cell of the text box keeps palette 7, and the settled box text does not change
+    between frames (jitter / half-drawn glyphs)."""
+    rows = p1.screen_text()
+    r = next((r for r in rows[-6:] if "經驗值" in r), None)
+    if r is None:
+        return
+    EXP_SEEN["n"] += 1
+    if len(r) > 1 and r[1] == " " and r.strip().startswith(("□", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9")):
+        v.shot("fail_exp_indent")
+        v.fail(f"EXP number line is not flush left (floating text): {r!r}")
+    ab = v.addr("wAttrmap")
+    pals = {pb.memory[ab + i] & 7 for i in range(12 * 20, 18 * 20)}
+    if pals != {7}:
+        v.shot("fail_exp_pal")
+        v.fail(f"text box palettes during EXP text: {pals}")
+    t0 = p1.screen_text()[-6:]
+    v.tick(3)
+    t1 = p1.screen_text()[-6:]
+    if [x.replace("▼", " ") for x in t0] != [x.replace("▼", " ") for x in t1] and "經驗值！" in "".join(t0) and "經驗值！" in "".join(t1):
+        v.shot("fail_exp_jitter")
+        v.fail(f"EXP text changed between settled frames: {t0} vs {t1}")
+    if p1.orphans() or p1.clipped():
+        v.shot("fail_exp_stray")
+        v.fail(f"stray/clipped tiles during EXP text: {p1.orphans()[:4]} {p1.clipped()[:4]}")
+
+
 def fight_battle(timeout=40000, allow_loss=False):
     if not v.in_battle():
         return False
@@ -197,6 +229,7 @@ def fight_battle(timeout=40000, allow_loss=False):
         if screen_has("眼前"):
             v.shot("fail_whiteout")
             v.fail("whited out")
+        exp_text_check()
         note_dialogue("battle")
         v.tap("b", 3, 8)
     v.shot("fail_battle_timeout")
