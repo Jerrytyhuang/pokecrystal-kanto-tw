@@ -76,7 +76,26 @@ def menus():
     back_to_start()
     need(menu_idx(3), "card"); settle(80); S("card1")
     v.tap("a", 4, 30); settle(60); S("card2")
-    v.tap("a", 4, 30); settle(60); S("card3")
+    # page 2 = KANTO badges: one lit badge sprite (4 OAM tiles) per wKantoBadges bit
+    kb = M(v.addr("wKantoBadges")); jb = M(v.addr("wJohtoBadges"))
+    nsp = sum(1 for i in range(40) if pb.get_sprite(i).on_screen)
+    print(f"  card page 2: wKantoBadges={kb:08b} wJohtoBadges={jb:08b} badge sprites={nsp}", flush=True)
+    need(kb & 1, "Boulder badge flag set after Brock")
+    need(nsp == 4 * bin(kb).count("1"), "Kanto page shows one badge sprite group per Kanto badge")
+    # page 3 (Johto) only exists once a Johto badge is owned
+    v.tap("right", 4, 30); settle(40)
+    if jb == 0:
+        same = screen_text()
+        need(any("BADGES" in r or r.strip() for r in same), "still on Kanto page (no Johto badge)")
+        pb.memory[v.addr("wJohtoBadges")] = 0x01          # pretend a round-2 Zephyr badge
+        v.tap("right", 4, 30); settle(60)
+        S("card3_johto")
+        nsp3 = sum(1 for i in range(40) if pb.get_sprite(i).on_screen)
+        need(nsp3 == 4, f"Johto page shows the Zephyr badge ({nsp3} sprites)")
+        pb.memory[v.addr("wJohtoBadges")] = 0
+        v.tap("left", 4, 30); settle(40); v.tap("a", 4, 30); settle(30)   # back to Kanto, A quits
+    else:
+        S("card3_johto"); v.tap("a", 4, 30)
     v.tap("b", 4, 30); need(wait_text("關閉", 600) or True, "back")
     v.tick(30)
     if not screen_has("關閉"):

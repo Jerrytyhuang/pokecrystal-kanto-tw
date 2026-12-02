@@ -67,6 +67,8 @@ TrainerCard:
 
 	call EnableLCD
 	call WaitBGMap
+	xor a ; TRAINERCARDSTATE_PAGE1_LOADGFX: _CGB_TrainerCard picks the leader palettes by page
+	ld [wJumptableIndex], a
 	ld b, SCGB_TRAINER_CARD
 	call GetSGBLayout
 	call SetDefaultBGPAndOBP
@@ -137,26 +139,30 @@ TrainerCard_Page1_Joypad:
 	ld [wJumptableIndex], a
 	ret
 
+; Kanto TW: page 2 is the KANTO badge page (wKantoBadges, Gen 1 leaders and
+; badges).  Page 3 is the JOHTO page; it can only be reached once the player
+; owns a Johto badge (round 2), so a round 1 card has just two pages.
 TrainerCard_Page2_LoadGFX:
 	call ClearSprites
 	hlcoord 0, 8
 	ld d, 6
 	call TrainerCard_InitBorder
 	call WaitBGMap
-	ld de, LeaderGFX
+	ld de, KantoLeaderGFX
 	ld hl, vTiles2 tile $29
-	lb bc, BANK(LeaderGFX), 86
+	lb bc, BANK(KantoLeaderGFX), 86
 	call Request2bpp
-	ld de, BadgeGFX
+	ld de, KantoBadgeGFX
 	ld hl, vTiles0 tile $00
-	lb bc, BANK(BadgeGFX), 44
+	lb bc, BANK(KantoBadgeGFX), 44
 	call Request2bpp
 	call TrainerCard_Page2_3_InitObjectsAndStrings
+	call TrainerCard_ReloadPals
 	call TrainerCard_IncrementJumptable
 	ret
 
 TrainerCard_Page2_Joypad:
-	ld hl, TrainerCard_JohtoBadgesOAM
+	ld hl, TrainerCard_KantoBadgesOAM
 	call TrainerCard_Page2_3_AnimateBadges
 	ld hl, hJoyLast
 	ld a, [hl]
@@ -165,18 +171,18 @@ TrainerCard_Page2_Joypad:
 	ld a, [hl]
 	and PAD_LEFT
 	jr nz, .d_left
+	ld a, [hl]
+	and PAD_RIGHT
+	ret z
+	ld a, [wJohtoBadges]
+	and a
+	ret z ; no Johto badge yet: nothing to show
+	ld a, TRAINERCARDSTATE_PAGE3_LOADGFX
+	ld [wJumptableIndex], a
 	ret
 
 .d_left
 	ld a, TRAINERCARDSTATE_PAGE1_LOADGFX
-	ld [wJumptableIndex], a
-	ret
-
-.KantoBadgeCheck: ; unreferenced
-	ld a, [wKantoBadges]
-	and a
-	ret z
-	ld a, TRAINERCARDSTATE_PAGE3_LOADGFX
 	ld [wJumptableIndex], a
 	ret
 
@@ -191,15 +197,16 @@ TrainerCard_Page3_LoadGFX:
 	ld d, 6
 	call TrainerCard_InitBorder
 	call WaitBGMap
-	ld de, LeaderGFX2
+	ld de, LeaderGFX
 	ld hl, vTiles2 tile $29
-	lb bc, BANK(LeaderGFX2), 86
+	lb bc, BANK(LeaderGFX), 86
 	call Request2bpp
-	ld de, BadgeGFX2
+	ld de, BadgeGFX
 	ld hl, vTiles0 tile $00
-	lb bc, BANK(BadgeGFX2), 44
+	lb bc, BANK(BadgeGFX), 44
 	call Request2bpp
 	call TrainerCard_Page2_3_InitObjectsAndStrings
+	call TrainerCard_ReloadPals
 	call TrainerCard_IncrementJumptable
 	ret
 
@@ -207,6 +214,9 @@ TrainerCard_Page3_Joypad:
 	ld hl, TrainerCard_JohtoBadgesOAM
 	call TrainerCard_Page2_3_AnimateBadges
 	ld hl, hJoyLast
+	ld a, [hl]
+	and PAD_A
+	jr nz, .Quit
 	ld a, [hl]
 	and PAD_LEFT
 	jr nz, .left
@@ -224,6 +234,17 @@ TrainerCard_Page3_Joypad:
 	ld a, TRAINERCARDSTATE_PAGE1_LOADGFX
 	ld [wJumptableIndex], a
 	ret
+
+.Quit:
+	ld a, TRAINERCARDSTATE_QUIT
+	ld [wJumptableIndex], a
+	ret
+
+TrainerCard_ReloadPals:
+; the leader face palettes depend on the page (wJumptableIndex)
+	ld b, SCGB_TRAINER_CARD
+	call GetSGBLayout
+	jp SetDefaultBGPAndOBP
 
 TrainerCard_PrintTopHalfOfCard:
 	hlcoord 0, 0
@@ -615,11 +636,60 @@ TrainerCard_JohtoBadgesOAM:
 	db $1c,            $20, $24, $20 | (1 << 7)
 	db $1c | (1 << 7), $20, $24, $20 | (1 << 7)
 
+TrainerCard_KantoBadgesOAM:
+; Template OAM data for each badge on the trainer card.
+; Format:
+	; y, x, palette
+	; cycle 1: face tile, in1 tile, in2 tile, in3 tile
+	; cycle 2: face tile, in1 tile, in2 tile, in3 tile
+
+	dw wKantoBadges
+
+	; Boulderbadge
+	db $68, $18, 0
+	db $00, $20, $24, $20 | (1 << 7)
+	db $00, $20, $24, $20 | (1 << 7)
+
+	; Cascadebadge
+	db $68, $38, 0
+	db $04, $20, $24, $20 | (1 << 7)
+	db $04, $20, $24, $20 | (1 << 7)
+
+	; Thunderbadge
+	db $68, $58, 0
+	db $08, $20, $24, $20 | (1 << 7)
+	db $08, $20, $24, $20 | (1 << 7)
+
+	; Rainbowbadge
+	db $68, $78, 0
+	db $0c, $20, $24, $20 | (1 << 7)
+	db $0c, $20, $24, $20 | (1 << 7)
+
+	; Soulbadge
+	db $80, $38, 0
+	db $10, $20, $24, $20 | (1 << 7)
+	db $10, $20, $24, $20 | (1 << 7)
+
+	; Marshbadge
+	db $80, $18, 0
+	db $14, $20, $24, $20 | (1 << 7)
+	db $14, $20, $24, $20 | (1 << 7)
+
+	; Volcanobadge
+	db $80, $58, 0
+	db $18, $20, $24, $20 | (1 << 7)
+	db $18, $20, $24, $20 | (1 << 7)
+
+	; Earthbadge
+	db $80, $78, 0
+	db $1c,            $20, $24, $20 | (1 << 7)
+	db $1c,            $20, $24, $20 | (1 << 7)
+
 CardStatusGFX: INCBIN "gfx/trainer_card/card_status.2bpp"
 
-LeaderGFX:  INCBIN "gfx/trainer_card/leaders.2bpp"
-LeaderGFX2: INCBIN "gfx/trainer_card/leaders.2bpp"
-BadgeGFX:   INCBIN "gfx/trainer_card/badges.2bpp"
-BadgeGFX2:  INCBIN "gfx/trainer_card/badges.2bpp"
+LeaderGFX:       INCBIN "gfx/trainer_card/leaders.2bpp"
+BadgeGFX:        INCBIN "gfx/trainer_card/badges.2bpp"
+KantoLeaderGFX:  INCBIN "gfx/trainer_card/kanto_leaders.2bpp"
+KantoBadgeGFX:   INCBIN "gfx/trainer_card/kanto_badges.2bpp"
 
 CardRightCornerGFX: INCBIN "gfx/trainer_card/card_right_corner.2bpp"

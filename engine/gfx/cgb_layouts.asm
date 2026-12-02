@@ -621,27 +621,23 @@ _CGB_TrainerCard:
 	xor a ; CHRIS
 	call GetTrainerPalettePointer
 	call LoadPalette_White_Col1_Col2_Black
-	ld a, FALKNER ; KRIS
+	ld hl, .KantoLeaders
+	ld a, [wJumptableIndex]
+	cp 4 ; TRAINERCARDSTATE_PAGE3_LOADGFX: the Johto badge page
+	jr c, .got_leaders
+	ld hl, .JohtoLeaders
+.got_leaders
+	ld c, 7
+.leader_pals
+	ld a, [hli]
+	push hl
+	push bc
 	call GetTrainerPalettePointer
 	call LoadPalette_White_Col1_Col2_Black
-	ld a, BUGSY
-	call GetTrainerPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-	ld a, WHITNEY
-	call GetTrainerPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-	ld a, MORTY
-	call GetTrainerPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-	ld a, CHUCK
-	call GetTrainerPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-	ld a, JASMINE
-	call GetTrainerPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-	ld a, PRYCE
-	call GetTrainerPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
+	pop bc
+	pop hl
+	dec c
+	jr nz, .leader_pals
 	ld a, PREDEFPAL_CGB_BADGE
 	call GetPredefPal
 	call LoadHLPaletteIntoDE
@@ -720,6 +716,11 @@ _CGB_TrainerCard:
 	ld a, TRUE
 	ldh [hCGBPalUpdate], a
 	ret
+
+.JohtoLeaders:
+	db FALKNER, BUGSY, WHITNEY, MORTY, CHUCK, JASMINE, PRYCE
+.KantoLeaders:
+	db BROCK, MISTY, LT_SURGE, ERIKA, KOGA, SABRINA, BLAINE
 
 _CGB_MoveList:
 	ld de, wBGPals1
