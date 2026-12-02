@@ -500,6 +500,8 @@ def seg_oak_left_column():
 
 def seg_lab():
     """Oak stops you on Route 1, lab, Pikachu (custom nickname), rival (custom name)."""
+    global FACING_CHECK
+    FACING_CHECK = True
     load("s2_pallet")
     if not v.walk_off("N", prefer_x=9):
         v.fail("pallet to route 1")
@@ -558,6 +560,12 @@ def seg_lab():
                 if script_idle():
                     break
     v.tick(60)
+    FACING_CHECK = False
+    if TALK_AIR:
+        v.fail(f"scripted lines with nobody in front of the player (talking to air): {TALK_AIR}")
+    g, n, x, y, _ = v.loc()
+    if (x, y) != (4, 3):
+        v.fail(f"Pikachu hand-over must end at Oak's table (4, 3): got {v.loc()}")
     v.shot("p_lab_after")
     nick = v.decode_name("wPartyMonNicknames"); rival = v.decode_name("wRivalName")
     print("  after lab", v.loc(), "nick", nick, "rival", rival, flush=True)
@@ -576,11 +584,54 @@ def script_idle():
 
 
 def seg_leave_lab():
+    """Walk to the door: the rival (Eevee) runs in and battles; then leave."""
+    global FACING_CHECK
     load("s3_lab_done")
     for _ in range(6):
         v.hold("b", 8)
-    if not v.walk_to(4, 11) and not v.walk_to(5, 11):
-        v.fail("lab door")
+    # nothing may trigger before the door row
+    if not v.walk_to(4, 9):
+        v.fail("lab aisle")
+    if v.in_battle():
+        v.fail("rival battle started too early")
+    FACING_CHECK = True
+    v.hold("down", 12)
+    battle = False
+    won = None
+    for i in range(1500):
+        if v.in_battle() and v.mem("wEnemyMonSpecies") == 0 and not battle:
+            note_dialogue("leave_lab")      # loadtrainer sets the battle mode before the intro text/transition
+            pb.button("a", 3); v.tick(12)
+            continue
+        if v.in_battle():
+            if not battle:
+                battle = True
+                v.tick(60)
+                v.shot("p_rival_battle")
+                print("  rival battle: enemy species", v.mem("wEnemyMonSpecies"), flush=True)
+                if v.mem("wEnemyMonSpecies") != 133:
+                    v.fail("rival must use Eevee (133)")
+            v.tap("a", 3, 14)
+            continue
+        if battle:
+            if v.loc()[:2] != (v.GROUP_PALLET, v.MAP_OAKS_LAB):
+                v.fail(f"left the lab during the rival battle: {v.loc()}")
+            if script_idle():
+                v.tick(30)
+                if script_idle():
+                    break
+        note_dialogue("leave_lab")
+        pb.button("a", 3); v.tick(12)
+    FACING_CHECK = False
+    if not battle:
+        v.fail("no rival battle when leaving the lab")
+    if TALK_AIR:
+        v.fail(f"scripted lines with nobody in front of the player (talking to air): {TALK_AIR}")
+    v.shot("p_after_rival")
+    if v.in_battle():
+        v.fail("still in battle")
+    if not v.walk_to(4, 10) and not v.walk_to(5, 10):
+        v.fail("lab door row")
     v.hold("down", 32)
     if not v.wait_map(v.GROUP_PALLET, v.MAP_PALLET_TOWN, timeout=400):
         v.fail("leave lab")
@@ -608,7 +659,9 @@ def seg_to_viridian():
 
 
 def seg_mart():
+    global FACING_CHECK
     load("s6_viridian")
+    FACING_CHECK = True
     vir = v.map_grid((v.GROUP_VIRIDIAN, v.MAP_VIRIDIAN_CITY))
     reached = False
     if not v.walk_to(29, 20, timeout_repath=8):
@@ -630,6 +683,9 @@ def seg_mart():
         if i in (300, 900) :
             v.shot(f"p_mart_text_{i}")
     v.tick(30)
+    FACING_CHECK = False
+    if TALK_AIR:
+        v.fail(f"scripted lines with nobody in front of the player (talking to air): {TALK_AIR}")
     v.shot("p_mart_parcel")
     if not event_set("EVENT_GOT_OAKS_PARCEL"):
         v.fail("parcel event not set")
@@ -652,10 +708,49 @@ def walk_off_robust(edge, prefer_x=None, tries=6):
 DIALOGUE = {}
 
 
+TALK_AIR = []
+FACING_CHECK = False        # set by the scripted-scene segments
+
+
+def npc_at(tx, ty):
+    """Object-struct index of a loaded NPC standing on map tile (tx, ty), or None."""
+    base = v.addr("wObjectStructs")
+    for i in range(1, 13):
+        o = base + i * 0x28
+        if pb.memory[o] and pb.memory[o + 0x10] - 4 == tx and pb.memory[o + 0x11] - 4 == ty:
+            return i
+    return None
+
+
+def facing_tile():
+    x, y = v.loc()[2], v.loc()[3]
+    d = pb.memory[v.addr("wPlayerDirection")] & 0x0C
+    dx, dy = {0: (0, 1), 4: (0, -1), 8: (-1, 0), 12: (1, 0)}[d]
+    return x + dx, y + dy
+
+
+def check_talking_to_air(tag, box):
+    """Scripted scenes: while a textbox is up the player must face a loaded NPC
+    (Oak, the rival, ...).  Catches speakers that are off screen, unspawned or
+    in the wrong place ("talking to air")."""
+    if not FACING_CHECK or not box:
+        return
+    a = v.addr("wScriptRunning")
+    if a is None or not pb.memory[a]:
+        return
+    t = facing_tile()
+    x, y = v.loc()[2], v.loc()[3]
+    t2 = (2 * t[0] - x, 2 * t[1] - y)       # an NPC behind a counter is fine
+    if npc_at(*t) is None and npc_at(*t2) is None:
+        TALK_AIR.append((tag, v.loc(), t, box[0]))
+        v.shot(f"fail_air_{len(TALK_AIR)}")
+
+
 def note_dialogue(tag):
     """Record textbox lines and any stray (non-glyph) tiles inside the box."""
     rows = screen_text()
     box = [r.strip() for r in rows[-4:] if r.strip()]
+    check_talking_to_air(tag, box)
     for line in box:
         DIALOGUE.setdefault(line, tag)
     bad = [o for o in orphans() if o[1] >= 12]
