@@ -191,6 +191,11 @@ Rival1Group:
 	db 38, FERALIGATR, RAGE, WATER_GUN, SCARY_FACE, SLASH
 	db -1 ; end
 
+	; RIVAL1 (16): Kanto, Oak's Lab (Yellow: the rival's Eevee)
+	db "?@", TRAINERTYPE_NORMAL
+	db  5, EEVEE
+	db -1 ; end
+
 PokemonProfGroup:
 
 WillGroup:

@@ -68,6 +68,7 @@ DEF KRIS EQU __trainer_class__
 	const RIVAL1_5_CHIKORITA
 	const RIVAL1_5_CYNDAQUIL
 	const RIVAL1_5_TOTODILE
+	const RIVAL1_EEVEE ; Kanto: Oak's Lab rival battle
 
 	trainerclass POKEMON_PROF ; a
 

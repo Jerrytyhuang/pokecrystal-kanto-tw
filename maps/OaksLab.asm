@@ -10,6 +10,7 @@ OaksLab_MapScripts:
 	def_scene_scripts
 	scene_script OaksLabNoopScene, SCENE_OAKSLAB_NOOP
 	scene_script OaksLabIntroScene, SCENE_OAKSLAB_INTRO
+	scene_script OaksLabRivalBattleSceneScript, SCENE_OAKSLAB_RIVAL_BATTLE
 
 	def_callbacks
 	callback MAPCALLBACK_OBJECTS, OaksLabFollowPikachuCallback
@@ -19,6 +20,9 @@ OaksLabNoopScene:
 
 OaksLabIntroScene:
 	sdefer OaksLabTryIntroScript
+	end
+
+OaksLabRivalBattleSceneScript:
 	end
 
 OaksLabFollowPikachuCallback:
@@ -33,10 +37,14 @@ OaksLabTryIntroScript:
 	setscene SCENE_OAKSLAB_NOOP
 	end
 
+; Yellow order: Oak hands over Pikachu at his table at the back of the lab,
+; the rival demands his own Pokemon (Eevee), and he challenges you at the
+; door when you try to leave.  Oak stands at (4, 2); the player walks up
+; the aisle to (4, 3) so that Oak is right in front of him.
 OaksLabIntroScript:
-	applymovement PLAYER, OaksLabPlayerStepsInMovement
+	applymovement PLAYER, OaksLabPlayerWalksToOakMovement
+	turnobject PLAYER, UP
 	turnobject OAKSLAB_OAK, DOWN
-	appear OAKSLAB_RIVAL
 	opentext
 	writetext OaksLabOakThisIsTheOneText
 	waitbutton
@@ -45,6 +53,8 @@ OaksLabIntroScript:
 	moveobject OAKSLAB_PIKACHU, 5, 3
 	appear OAKSLAB_PIKACHU
 	cry PIKACHU
+	turnobject OAKSLAB_OAK, DOWN
+	turnobject PLAYER, UP
 	opentext
 	writetext OaksLabOakTakePikachuText
 	promptbutton
@@ -54,13 +64,22 @@ OaksLabIntroScript:
 	closetext
 	setevent EVENT_GOT_STARTER_PIKACHU
 	special InitFollowerPikachu
+	turnobject PLAYER, UP
 	opentext
 	writetext OaksLabOakAfterGiveText
 	waitbutton
 	closetext
+	; the rival walks over from the table and stands below the player
+	applymovement OAKSLAB_RIVAL, OaksLabRivalWalksToPlayerMovement
 	turnobject OAKSLAB_RIVAL, UP
+	turnobject PLAYER, DOWN
 	opentext
-	writetext OaksLabRivalTakeEeveeText
+	writetext OaksLabRivalWantsOneText
+	waitbutton
+	closetext
+	turnobject PLAYER, UP
+	opentext
+	writetext OaksLabOakWhoIsHeText
 	promptbutton
 	checkevent EVENT_NAMED_RIVAL_KANTO
 	iftrue .Named
@@ -69,10 +88,69 @@ OaksLabIntroScript:
 .Named:
 	writetext OaksLabOakRivalNamedText
 	waitbutton
+	closetext
+	turnobject PLAYER, DOWN
+	opentext
+	writetext OaksLabRivalTakesEeveeText
+	waitbutton
+	closetext
+	applymovement OAKSLAB_RIVAL, OaksLabRivalReturnsToTableMovement
+	turnobject OAKSLAB_RIVAL, UP
+	turnobject PLAYER, UP
+	opentext
 	writetext OaksLabOakGoToViridianText
 	waitbutton
 	closetext
+	setscene SCENE_OAKSLAB_RIVAL_BATTLE
+	end
+
+; Leaving the lab: the rival runs in from the door and battles you.
+OaksLabRivalBattleWest:
+	disappear OAKSLAB_RIVAL
+	moveobject OAKSLAB_RIVAL, 4, 11
+	sjump OaksLabRivalBattleScript
+
+OaksLabRivalBattleEast:
+	disappear OAKSLAB_RIVAL
+	moveobject OAKSLAB_RIVAL, 5, 11
+OaksLabRivalBattleScript:
+	turnobject PLAYER, DOWN
+	appear OAKSLAB_RIVAL
+	playsound SFX_ENTER_DOOR
+	waitsfx
+	turnobject OAKSLAB_RIVAL, UP
+	turnobject PLAYER, DOWN
+	special FadeOutMusic
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext OaksLabRivalChallengeText
+	waitbutton
+	closetext
+	winlosstext OaksLabRivalWinText, OaksLabRivalLossText
+	setlasttalked OAKSLAB_RIVAL
+	loadtrainer RIVAL1, RIVAL1_EEVEE
+	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
+	startbattle
+	dontrestartmapmusic
+	reloadmap
+	iftrue .Won
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext OaksLabRivalAfterLossText
+	sjump .Finish
+.Won:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext OaksLabRivalAfterWinText
+.Finish:
+	waitbutton
+	closetext
+	turnobject OAKSLAB_RIVAL, UP
+	playsound SFX_EXIT_BUILDING
+	disappear OAKSLAB_RIVAL
+	special HealParty
 	setscene SCENE_OAKSLAB_NOOP
+	playmapmusic
 	end
 
 Oak:
@@ -178,9 +256,20 @@ OaksLabTrashcan:
 OaksLabPC:
 	jumptext OaksLabPCText
 
-OaksLabPlayerStepsInMovement:
+OaksLabPlayerWalksToOakMovement:
+	rept 8
 	step UP
-	step UP
+	endr
+	step_end
+
+OaksLabRivalWalksToPlayerMovement:
+	step LEFT
+	step LEFT
+	step_end
+
+OaksLabRivalReturnsToTableMovement:
+	step RIGHT
+	step RIGHT
 	step_end
 
 OaksLabOakThisIsTheOneText:
@@ -205,14 +294,20 @@ OaksLabOakAfterGiveText:
 	line "城鎮前進吧。"
 	done
 
-OaksLabRivalTakeEeveeText:
-	text "？？？：哼！"
-	line "我也要拿更好的"
-	cont "寶可夢！"
+OaksLabRivalWantsOneText:
+	text "？？？：爺爺！"
+	line "我等得不耐煩了！"
 
-	para "大木：這是我的"
-	line "孫子。他叫什麼"
-	cont "名字來著？"
+	para "我也要一隻"
+	line "寶可夢！"
+	done
+
+OaksLabOakWhoIsHeText:
+	text "大木：哎呀，這是"
+	line "我的孫子。"
+
+	para "他叫什麼名字"
+	line "來著？"
 	done
 
 OaksLabOakRivalNamedText:
@@ -221,6 +316,56 @@ OaksLabOakRivalNamedText:
 
 	para "這隻伊布就交給"
 	line "你了，<RIVAL>。"
+	done
+
+OaksLabRivalTakesEeveeText:
+	text "<RIVAL>：好耶！"
+	line "這隻伊布我收下了！"
+
+	para "<PLAYER>，"
+	line "別擋我的路！"
+	done
+
+OaksLabRivalChallengeText:
+	text "<RIVAL>：等一下，"
+	line "<PLAYER>！"
+
+	para "我們來比比看"
+	line "誰的寶可夢"
+	cont "比較強吧！"
+	done
+
+OaksLabRivalWinText:
+	text "什麼？！"
+	line "我的伊布輸了？"
+	done
+
+OaksLabRivalLossText:
+	text "哈哈！"
+	line "我的伊布比較強！"
+	done
+
+OaksLabRivalAfterWinText:
+	text "<RIVAL>：可惡！"
+
+	para "我要讓我的寶可夢"
+	line "多多戰鬥，"
+	cont "變得更強！"
+
+	para "<PLAYER>！爺爺！"
+	line "再見啦！"
+	done
+
+OaksLabRivalAfterLossText:
+	text "<RIVAL>：怎麼樣！"
+	line "我的寶可夢"
+	cont "比較強吧！"
+
+	para "我要讓它多多戰鬥，"
+	line "變得更強！"
+
+	para "<PLAYER>！爺爺！"
+	line "再見啦！"
 	done
 
 OaksLabOakGoToViridianText:
@@ -374,6 +519,8 @@ OaksLab_MapEvents:
 	warp_event  5, 11, PALLET_TOWN, 3
 
 	def_coord_events
+	coord_event  4, 10, SCENE_OAKSLAB_RIVAL_BATTLE, OaksLabRivalBattleWest
+	coord_event  5, 10, SCENE_OAKSLAB_RIVAL_BATTLE, OaksLabRivalBattleEast
 
 	def_bg_events
 	bg_event  6,  1, BGEVENT_READ, OaksLabBookshelf
@@ -398,5 +545,5 @@ OaksLab_MapEvents:
 	object_event  1,  8, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant1Script, EVENT_HIDE_OAKS_ASSISTANTS
 	object_event  8,  9, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant2Script, EVENT_HIDE_OAKS_ASSISTANTS
 	object_event  1,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, OaksAssistant3Script, EVENT_HIDE_OAKS_ASSISTANTS
-	object_event  6,  4, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OaksLabRivalScript, -1
+	object_event  6,  4, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OaksLabRivalScript, EVENT_HIDE_OAKS_LAB_RIVAL
 	object_event  5,  3, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

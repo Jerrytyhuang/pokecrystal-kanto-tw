@@ -24,10 +24,6 @@ Route1OakStopsYouScript:
 	playmusic MUSIC_PROF_OAK
 	showemote EMOTE_SHOCK, PLAYER, 15
 	turnobject PLAYER, DOWN
-	opentext
-	writetext Route1OakWaitText
-	waitbutton
-	closetext
 	; Oak comes up from Pallet Town behind the player. The scene starts on
 	; the bottom row (y 35) of the two-tile grass path (x 10 or 11), so
 	; Oak's start tile is the player's own tile: step the player up first,
@@ -48,6 +44,8 @@ Route1OakStopsYouScript:
 	turnobject ROUTE1_OAK, UP
 	turnobject PLAYER, DOWN
 	opentext
+	writetext Route1OakWaitText
+	waitbutton
 	writetext Route1OakCloseText
 	waitbutton
 	closetext

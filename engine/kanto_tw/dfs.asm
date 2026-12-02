@@ -1089,6 +1089,10 @@ TW_PrintNumBig::
 	rept 8
 		ld [hli], a
 	endr
+	ld hl, sp+8
+	ld a, b
+	and 1 << PRINTNUM_LEFTALIGN_F
+	ld [hl], a ; left-aligned numbers pad an odd digit count on the right
 	ld hl, sp+0
 	res PRINTNUM_MONEY_F, b
 	call PrintNum
@@ -1119,6 +1123,8 @@ TW_PrintNumBig::
 	ld [hli], a
 	dec c
 	jr nz, .conv
+	ld hl, sp+8
+	ld d, [hl]
 	ld hl, sp+0
 	call TW_DrawDigitCells
 .done
@@ -1390,7 +1396,8 @@ TW_CountName::
 	ret
 
 ; hl = digit values (0-9, 10 = blank), e = count: draw them as big cells at
-; wTWDestHL (an odd count is padded on the left; a lone digit is centred).
+; wTWDestHL (an odd count is padded on the left, or on the right when d != 0;
+; a lone digit is centred).
 TW_DrawDigitCells:
 	ld a, e
 	cp 1
@@ -1402,10 +1409,29 @@ TW_DrawDigitCells:
 .not_single
 	bit 0, a
 	jr z, .even
+	ld a, d
+	and a
+	jr nz, .odd_right
 	ld a, 10
 	ld b, [hl]
 	call TW_DigitCell ; odd count: blank + first digit
 	inc hl
+	jr .even
+.odd_right ; left-aligned: the lone digit goes last, so the text starts flush left
+	ld a, e
+	srl a
+	ld c, a
+.odd_loop
+	ld a, [hli]
+	ld b, [hl]
+	inc hl
+	call TW_DigitCell
+	dec c
+	jr nz, .odd_loop
+	ld a, [hl]
+	ld b, 10
+	call TW_DigitCell
+	ret
 .even
 	ld a, e
 	srl a
