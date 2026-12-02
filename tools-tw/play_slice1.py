@@ -95,6 +95,7 @@ ORPHANS = []
 CLIPPED = []
 MIXED = []
 COLOUR_FAIL = []
+NAME_FAIL = []
 
 
 def key_to_char():

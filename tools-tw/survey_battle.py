@@ -28,6 +28,17 @@ def hud():
     v.tick(30)
     print("menu", p1.battle_menu_visible(), flush=True)
     v.shot("b_menu0")
+    # real (unpoked) names: the HUD must show the table name of each species
+    import re, pathlib
+    tbl = re.findall(r'dname "([^"]*)"', (pathlib.Path(__file__).resolve().parents[1] / "data/pokemon/names.asm").read_text(encoding="utf-8"))
+    for lbl, addr in (("enemy", "wEnemyMonSpecies"),):  # the player mon shows its nickname
+        sp = pb.memory[v.addr(addr)]
+        want = tbl[sp - 1]
+        have = p1.screen_has(want)
+        print(f"real {lbl} name: species {sp} want {want!r} on screen: {have}", flush=True)
+        if not have:
+            p1.NAME_FAIL.append((lbl, sp, want))
+    v.shot("b_real_names")
     for i, (pn, en) in enumerate(NAMES):
         if not p1.battle_menu_visible():
             break
@@ -75,6 +86,8 @@ def shop():
 
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
+    if p1.NAME_FAIL:
+        print("NAME FAIL:", p1.NAME_FAIL)
     if p1.CLIPPED:
         print("CLIPPED glyph cells:", p1.CLIPPED)
     if p1.MIXED:
