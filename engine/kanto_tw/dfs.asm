@@ -1046,7 +1046,11 @@ TW_PrintNumBig::
 	sub '0'
 	cp 10
 	jr c, .isdigit
+	add '0'
+	cp '<DOT>'
 	ld a, 10
+	jr nz, .isdigit
+	inc a ; decimal point
 .isdigit
 	ld [hli], a
 	dec c
@@ -1081,7 +1085,7 @@ TW_DigitCell:
 .skipped
 	jr .cell_done
 .has
-	; index = TW_DIGIT_BASE + left * 11 + right
+	; index = TW_DIGIT_BASE + left * 12 + right (0-9, 10 blank, 11 '.')
 	ld l, c
 	ld h, 0
 	add hl, hl
@@ -1090,12 +1094,6 @@ TW_DigitCell:
 	ld e, l
 	add hl, hl ; *8
 	add hl, de ; *12
-	ld a, l
-	sub c
-	ld l, a
-	ld a, h
-	sbc 0
-	ld h, a ; *11
 	ld e, b
 	ld d, 0
 	add hl, de

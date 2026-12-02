@@ -141,9 +141,9 @@ DisplayDexEntryInner:
 	ld hl, sp+0
 	ld d, h
 	ld e, l
-	hlcoord 13, 6
+	hlcoord 13, 5
 	lb bc, 2, (2 << 4) | 3 ; "14.5"
-	call PrintNum
+	call PrintNumBig
 	hlcoord 17, 5
 	ld de, .Meters
 	call PlaceString
@@ -167,9 +167,9 @@ DisplayDexEntryInner:
 	ld hl, sp+0
 	ld d, h
 	ld e, l
-	hlcoord 13, 8
+	hlcoord 12, 7
 	lb bc, 2, (3 << 4) | 4
-	call PrintNum
+	call PrintNumBig
 	hlcoord 18, 7
 	ld de, .Kilograms
 	call PlaceString

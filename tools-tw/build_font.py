@@ -110,14 +110,22 @@ DIGITS = {
 
 
 def digit_pair_glyph(a: int, b: int) -> bytes:
-    """a, b = 0-9 or 10 (blank). (d, blank) draws d centred in the cell."""
+    """a, b = 0-9, 10 (blank) or 11 (decimal point). (d, blank) draws d centred."""
     rows = [0] * 12  # 16-bit rows
     def put(d, x0):
         for y, r in enumerate(DIGITS[str(d)]):
             for x, c in enumerate(r):
                 if c == "#":
                     rows[1 + y] |= 1 << (15 - (x0 + x))
-    if a < 10 and b < 10:
+    def dot(x0):
+        for y in (8, 9):
+            for x in (x0, x0 + 1):
+                rows[1 + y] |= 1 << (15 - x)
+    if a == 11 and b < 10:
+        dot(3); put(b, 9)
+    elif b == 11 and a < 10:
+        put(a, 1); dot(11)
+    elif a < 10 and b < 10:
         put(a, 1); put(b, 9)
     elif a < 10:
         put(a, 5)
@@ -320,8 +328,8 @@ def main() -> int:
         blob.extend(glyphs.get(ord(ch), tofu))
 
     digit_base = len(chars)
-    for a in range(11):
-        for b in range(11):
+    for a in range(12):
+        for b in range(12):
             blob.extend(digit_pair_glyph(a, b))
     nglyphs = len(blob) // 24
 

@@ -87,6 +87,41 @@ def menus():
     v.tap("b", 4, 30); v.tap("b", 4, 30); v.tick(30)
 
 import re
+def dex():
+    need = p1.need
+    """Pokedex: scroll to the owned mons and open entries, page through them."""
+    boot_continue()
+    v.tap("start", 4, 30)
+    need(wait_text("關閉"), "start menu"); settle(40)
+    need(menu_select("圖鑑"), "dex"); settle(60)
+    for k in range(3):
+        v.tap("right", 4, 30); settle(30)
+    S("dex_p4")
+    n = 0
+    for k in range(40):
+        v.tap("down", 4, 25)
+        if k % 2: settle(10)
+        if k in (3, 7, 12, 20, 30):
+            S(f"dex_down{k}")
+    v.tick(30)
+    S("dex_cursor")
+
+def dex_entry():
+    need = p1.need
+    boot_continue()
+    v.tap("start", 4, 30)
+    need(wait_text("關閉"), "start menu"); settle(40)
+    need(menu_select("圖鑑"), "dex"); settle(60)
+    for k in range(3):
+        v.tap("right", 4, 30); settle(30)
+    for k in range(3):
+        v.tap("down", 4, 25); settle(10)
+    v.tap("a", 4, 30); settle(90); S("dex_e0")
+    for k in range(1, 5):
+        v.tap("a", 4, 30); settle(60); S(f"dex_e{k}")
+    for b in ("right", "down", "left", "select", "start"):
+        v.tap(b, 4, 30); settle(60); S("dex_b_" + b)
+
 def enc(name):
     t = open(os.path.join(os.path.dirname(__file__), "..", "data/kanto_tw/charmap_zh.asm"), encoding="utf-8").read()
     m = dict((k, (int(a, 16), int(b, 16))) for k, a, b in re.findall(r'charmap "(.+)", \$(\w+), \$(\w+)', t))

@@ -1561,7 +1561,7 @@ Pokedex_PrintListing:
 	push hl
 	call GetPokemonName
 	pop hl
-	ld bc, -SCREEN_WIDTH + 2
+	ld bc, -SCREEN_WIDTH + 3
 	add hl, bc
 	ld a, $80
 	ld [wTWInvert], a
