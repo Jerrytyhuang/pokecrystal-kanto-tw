@@ -1,0 +1,35 @@
+# Marts, herbal shop, bargain shop, pharmacy (data/text/common_3.asm)
+_MartHowManyText | text "要買幾個？" | done
+_MartFinalPriceText | text_decimal wItemQuantityChange, 1, 2 | text "個@" | text_ram wStringBuffer2 | text_start | line "一共@" | text_decimal hMoneyTemp, 3, 6 | text "元。" | done
+_HerbShopLadyIntroText | text "你好啊，孩子。" | | para "我賣的是便宜的" | line "漢方藥。" | | para "效果不錯，" | line "就是有點苦。" | | para "你的寶可夢" | line "可能不喜歡喔。" | | para "呵呵呵呵……" | done
+_HerbalLadyHowManyText | text "要買幾個？" | done
+_HerbalLadyFinalPriceText | text_decimal wItemQuantityChange, 1, 2 | text "個@" | text_ram wStringBuffer2 | text_start | line "一共@" | text_decimal hMoneyTemp, 3, 6 | text "元。" | done
+_HerbalLadyThanksText | text "謝謝你，孩子。" | line "呵呵呵呵……" | done
+_HerbalLadyPackFullText | text "哎呀？你的背包" | line "滿了呢，孩子。" | done
+_HerbalLadyNoMoneyText | text "呵呵呵……你的" | line "錢不夠喔。" | done
+_HerbalLadyComeAgainText | text "歡迎再來，孩子。" | line "呵呵呵呵……" | done
+_BargainShopIntroText | text "嘿！要不要看看" | line "特價商品？" | | para "我賣的是別處" | line "買不到的稀有道具，" | | para "不過每種道具" | line "只有一個喔。" | done
+_BargainShopFinalPriceText | text_ram wStringBuffer2 | text_start | line "要@" | text_decimal hMoneyTemp, 3, 6 | text "元。要買嗎？" | done
+_BargainShopThanksText | text "謝啦。" | done
+_BargainShopPackFullText | text "糟糕，你的背包" | line "已經塞滿了。" | done
+_BargainShopSoldOutText | text "那個你已經買過了，" | line "我已經賣完囉。" | done
+_BargainShopNoFundsText | text "糟糕，你的錢" | line "不夠喔。" | done
+_BargainShopComeAgainText | text "下次再來" | line "逛逛吧。" | done
+_PharmacyIntroText | text "怎麼了？需要" | line "藥品嗎？" | done
+_PharmacyHowManyText | text "要買幾個？" | done
+_PharmacyFinalPriceText | text_decimal wItemQuantityChange, 1, 2 | text "個@" | text_ram wStringBuffer2 | text_start | line "一共@" | text_decimal hMoneyTemp, 3, 6 | text "元。" | done
+_PharmacyThanksText | text "多謝惠顧！" | done
+_PharmacyPackFullText | text "你已經沒有" | line "多餘的空間了。" | done
+_PharmacyNoMoneyText | text "咦？這點錢" | line "不夠喔。" | done
+_PharmacyComeAgainText | text "好吧，" | line "回頭見。" | done
+_NothingToSellText | text "你沒有可以" | line "賣的東西。" | prompt
+_MartSellHowManyText | text "要賣幾個？" | done
+_MartSellPriceText | text "我可以付你" | line "@" | text_decimal hMoneyTemp, 3, 6 | text "元。" | | para "這樣可以嗎？" | done
+_MartWelcomeText | text "歡迎光臨！有什麼" | line "需要的嗎？" | done
+_MartThanksText | text "給你。" | line "謝謝惠顧！" | done
+_MartNoMoneyText | text "你的錢" | line "不夠喔。" | done
+_MartPackFullText | text "你不能再帶" | line "更多道具了。" | done
+_MartCantBuyText | text "抱歉，我不收" | line "這個東西。" | prompt
+_MartComeAgainText | text "歡迎再來！" | done
+_MartAskMoreText | text "還有什麼" | line "需要幫忙的嗎？" | done
+_MartBoughtText | text_ram wStringBuffer2 | text_start | line "換得@" | text_decimal hMoneyTemp, 3, 6 | text "元。" | done

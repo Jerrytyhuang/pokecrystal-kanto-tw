@@ -48,8 +48,11 @@ def hud():
 def shop():
     su.boot_continue()
     ps2.enter_door(23, 17, "PEWTER_MART")
-    v.walk_to(2, 3, timeout_repath=6)
+    for _ in range(4):
+        v.hold("up", 16); v.tick(8)
+    v.hold("left", 16); v.tick(8)
     v.hold("left", 3); v.tick(8)
+    print("at", v.loc(), flush=True)
     v.tap("a", 4, 60)
     for i in range(12):
         v.tick(50)
@@ -57,16 +60,16 @@ def shop():
         if p1.screen_has("買") and p1.screen_has("賣"):
             break
         v.tap("a", 4, 20)
-    v.shot("s_menu")
-    v.tap("a", 4, 60); v.tick(60); v.shot("s_buy_list")
-    v.tap("a", 4, 60); v.tick(60); v.shot("s_qty")
-    v.tap("up", 4, 30); v.tick(30); v.shot("s_qty2")
+    su.S("s_menu")
+    v.tap("a", 4, 60); v.tick(60); su.S("s_buy_list")
+    v.tap("a", 4, 60); v.tick(60); su.S("s_qty")
+    v.tap("up", 4, 30); v.tick(30); su.S("s_qty2")
     for _ in range(6):
         v.tap("b", 4, 40)
-    v.tick(60); v.shot("s_after_b")
+    v.tick(60); su.S("s_after_b")
     # sell side: B out to the menu, pick 賣
-    v.tap("down", 4, 20); v.tap("a", 4, 60); v.tick(60); v.shot("s_sell_list")
-    v.tap("a", 4, 60); v.tick(60); v.shot("s_sell_qty")
+    v.tap("down", 4, 20); v.tap("a", 4, 60); v.tick(60); su.S("s_sell_list")
+    v.tap("a", 4, 60); v.tick(60); su.S("s_sell_qty")
     for _ in range(6):
         v.tap("b", 4, 40)
 

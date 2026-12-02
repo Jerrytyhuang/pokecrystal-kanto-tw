@@ -467,209 +467,207 @@ _EvolvingText::
 	done
 
 _MartHowManyText::
-	text "How many?"
+	text "要買幾個？"
 	done
 
 _MartFinalPriceText::
 	text_decimal wItemQuantityChange, 1, 2
-	text " @"
+	text "個@"
 	text_ram wStringBuffer2
-	text "(S)"
-	line "will be ¥@"
+	text_start
+	line "一共@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "元。"
 	done
 
 _HerbShopLadyIntroText::
-	text "Hello, dear."
+	text "你好啊，孩子。"
 
-	para "I sell inexpensive"
-	line "herbal medicine."
+	para "我賣的是便宜的"
+	line "漢方藥。"
 
-	para "They're good, but"
-	line "a trifle bitter."
+	para "效果不錯，"
+	line "就是有點苦。"
 
-	para "Your #MON may"
-	line "not like them."
+	para "你的寶可夢"
+	line "可能不喜歡喔。"
 
-	para "Hehehehe…"
+	para "呵呵呵呵……"
 	done
 
 _HerbalLadyHowManyText::
-	text "How many?"
+	text "要買幾個？"
 	done
 
 _HerbalLadyFinalPriceText::
 	text_decimal wItemQuantityChange, 1, 2
-	text " @"
+	text "個@"
 	text_ram wStringBuffer2
-	text "(S)"
-	line "will be ¥@"
+	text_start
+	line "一共@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "元。"
 	done
 
 _HerbalLadyThanksText::
-	text "Thank you, dear."
-	line "Hehehehe…"
+	text "謝謝你，孩子。"
+	line "呵呵呵呵……"
 	done
 
 _HerbalLadyPackFullText::
-	text "Oh? Your PACK is"
-	line "full, dear."
+	text "哎呀？你的背包"
+	line "滿了呢，孩子。"
 	done
 
 _HerbalLadyNoMoneyText::
-	text "Hehehe… You don't"
-	line "have the money."
+	text "呵呵呵……你的"
+	line "錢不夠喔。"
 	done
 
 _HerbalLadyComeAgainText::
-	text "Come again, dear."
-	line "Hehehehe…"
+	text "歡迎再來，孩子。"
+	line "呵呵呵呵……"
 	done
 
 _BargainShopIntroText::
-	text "Hiya! Care to see"
-	line "some bargains?"
+	text "嘿！要不要看看"
+	line "特價商品？"
 
-	para "I sell rare items"
-	line "that nobody else"
+	para "我賣的是別處"
+	line "買不到的稀有道具，"
 
-	para "carries--but only"
-	line "one of each item."
+	para "不過每種道具"
+	line "只有一個喔。"
 	done
 
 _BargainShopFinalPriceText::
 	text_ram wStringBuffer2
-	text " costs"
-	line "¥@"
+	text_start
+	line "要@"
 	text_decimal hMoneyTemp, 3, 6
-	text ". Want it?"
+	text "元。要買嗎？"
 	done
 
 _BargainShopThanksText::
-	text "Thanks."
+	text "謝啦。"
 	done
 
 _BargainShopPackFullText::
-	text "Uh-oh, your PACK"
-	line "is chock-full."
+	text "糟糕，你的背包"
+	line "已經塞滿了。"
 	done
 
 _BargainShopSoldOutText::
-	text "You bought that"
-	line "already. I'm all"
-	cont "sold out of it."
+	text "那個你已經買過了，"
+	line "我已經賣完囉。"
 	done
 
 _BargainShopNoFundsText::
-	text "Uh-oh, you're"
-	line "short on funds."
+	text "糟糕，你的錢"
+	line "不夠喔。"
 	done
 
 _BargainShopComeAgainText::
-	text "Come by again"
-	line "sometime."
+	text "下次再來"
+	line "逛逛吧。"
 	done
 
 _PharmacyIntroText::
-	text "What's up? Need"
-	line "some medicine?"
+	text "怎麼了？需要"
+	line "藥品嗎？"
 	done
 
 _PharmacyHowManyText::
-	text "How many?"
+	text "要買幾個？"
 	done
 
 _PharmacyFinalPriceText::
 	text_decimal wItemQuantityChange, 1, 2
-	text " @"
+	text "個@"
 	text_ram wStringBuffer2
-	text "(S)"
-	line "will cost ¥@"
+	text_start
+	line "一共@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "元。"
 	done
 
 _PharmacyThanksText::
-	text "Thanks much!"
+	text "多謝惠顧！"
 	done
 
 _PharmacyPackFullText::
-	text "You don't have any"
-	line "more space."
+	text "你已經沒有"
+	line "多餘的空間了。"
 	done
 
 _PharmacyNoMoneyText::
-	text "Huh? That's not"
-	line "enough money."
+	text "咦？這點錢"
+	line "不夠喔。"
 	done
 
 _PharmacyComeAgainText::
-	text "All right."
-	line "See you around."
+	text "好吧，"
+	line "回頭見。"
 	done
 
 _NothingToSellText::
-	text "You don't have"
-	line "anything to sell."
+	text "你沒有可以"
+	line "賣的東西。"
 	prompt
 
 _MartSellHowManyText::
-	text "How many?"
+	text "要賣幾個？"
 	done
 
 _MartSellPriceText::
-	text "I can pay you"
-	line "¥@"
+	text "我可以付你"
+	line "@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "元。"
 
-	para "Is that OK?"
+	para "這樣可以嗎？"
 	done
 
 _MartWelcomeText::
-	text "Welcome! How may I"
-	line "help you?"
+	text "歡迎光臨！有什麼"
+	line "需要的嗎？"
 	done
 
 _MartThanksText::
-	text "Here you are."
-	line "Thank you!"
+	text "給你。"
+	line "謝謝惠顧！"
 	done
 
 _MartNoMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "你的錢"
+	line "不夠喔。"
 	done
 
 _MartPackFullText::
-	text "You can't carry"
-	line "any more items."
+	text "你不能再帶"
+	line "更多道具了。"
 	done
 
 _MartCantBuyText::
-	text "Sorry, I can't buy"
-	line "that from you."
+	text "抱歉，我不收"
+	line "這個東西。"
 	prompt
 
 _MartComeAgainText::
-	text "Please come again!"
+	text "歡迎再來！"
 	done
 
 _MartAskMoreText::
-	text "Can I do anything"
-	line "else for you?"
+	text "還有什麼"
+	line "需要幫忙的嗎？"
 	done
 
 _MartBoughtText::
-	text "Got ¥@"
-	text_decimal hMoneyTemp, 3, 6
-	text " for"
-	line "@"
 	text_ram wStringBuffer2
-	text "(S)."
+	text_start
+	line "換得@"
+	text_decimal hMoneyTemp, 3, 6
+	text "元。"
 	done
 
 _SlotsBetHowManyCoinsText::

@@ -1538,3 +1538,10 @@
 	charmap "。", $07, $0b
 	charmap "！", $07, $0c
 	charmap "？", $07, $0d
+	charmap "付", $07, $0e
+	charmap "共", $07, $0f
+	charmap "呵", $07, $10
+	charmap "塞", $07, $11
+	charmap "宜", $07, $12
+	charmap "漢", $07, $13
+	charmap "餘", $07, $14
