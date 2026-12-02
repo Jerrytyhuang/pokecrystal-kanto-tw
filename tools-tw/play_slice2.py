@@ -603,8 +603,24 @@ def gym_heal():
 
 
 def seg2_gym():
+    # A grind-built ~L21 Pikachu can faint to the gym camper or to Brock
+    # (Onix is Ground-type). A loss is a game-balance fact, not a hack bug.
+    for attempt in range(4):
+        try:
+            return _gym_once(attempt)
+        except Fainted:
+            log(f"gym attempt {attempt + 1}: lost, retrying")
+    v.fail("gym lost 4 times")
+
+
+def _gym_once(attempt=0):
     load("s17_pewter_town")
+    v.tick(attempt * 37)       # shift the RNG between attempts
     m0 = money()
+    def _fight_loss(*a, **k):
+        k.setdefault("allow_loss", True)
+        return fight_battle(*a, **k)
+    v.handle_battle = p1.handle_battle = _fight_loss
     enter_door(16, 17, "PEWTER_GYM")
     v.tick(30); v.shot("s2_gym_entry")
     talk_and_capture(7, 10, "gym_guide", "s2_gym_guide")
@@ -629,7 +645,7 @@ def seg2_gym():
             v.tick(10)
         if not v.in_battle():
             break
-        fight_battle()
+        fight_battle(allow_loss=True)
         r = mash_text(max_frames=20000, tag="brock")
     v.tick(60)
     lv, hp, mhp, _, _ = party()
