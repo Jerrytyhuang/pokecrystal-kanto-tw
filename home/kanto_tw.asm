@@ -4,6 +4,11 @@ TW_CheckCJK::
 	jr c, .try
 	cp '0' ; digit characters ($f6-$ff) also go to the far routine
 	jr nc, .try
+	cp $80 ; so do the English-charset letters ($80-$99, $a0-$b9)
+	jr c, .none
+	cp $ba
+	jr c, .try
+.none
 	and a
 	ret
 .try

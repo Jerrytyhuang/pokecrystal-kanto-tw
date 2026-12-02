@@ -44,8 +44,42 @@ TW_TryPlaceCJK::
 	cp $60
 	jr c, .cjk_prefix
 	cp '0'
-	ret c
+	jr c, .latin
 	jp TW_DigitChars
+.latin
+	; English-charset letters (names written by PKHeX or an old save): the
+	; Latin font tiles are recycled as glyph slots, so draw them as the
+	; full-width letters instead of garbage. One byte in, one glyph out.
+	cp $80
+	ret c
+	cp $9a
+	jr c, .upper
+	cp $a0
+	ret c
+	cp $ba
+	ret nc
+	sub $a0 - 26
+	jr .latin_go
+.upper
+	sub $80
+.latin_go
+	add a
+	ld e, a
+	ld d, 0
+	ld hl, TWLatinFullwidth
+	add hl, de
+	ld a, [hli]
+	ld [wTWByte0], a
+	ld a, [hl]
+	ld [wTWByte1], a
+	ld a, [wTWByte0]
+	call .cjk_prefix
+	ld a, [wTWHandled]
+	and a
+	ret z
+	ld a, 3 ; consumed a single byte
+	ld [wTWHandled], a
+	ret
 .cjk_prefix
 	ld hl, TWHiRank
 	ld c, a
@@ -339,7 +373,17 @@ TW_WriteGlyphMap:
 	ld l, a
 	ld bc, wAttrmap - wTilemap
 	add hl, bc
+	; Keep the palette already on the cell (the stats pages, for one, are
+	; pink/green/cyan: forcing the text palette drew white boxes behind every
+	; label) and take only the VRAM-bank bit from the slot. Text boxes were
+	; painted with the text palette by TextboxPalette, so they are unchanged.
+	ld a, [hl]
+	and %00000111
+	ld b, a
 	ld a, [wTWTileAttr]
+	and %11111000
+	or b
+	ld [wTWTileAttr], a
 	ld [hli], a
 	ld [hl], a
 	ld bc, SCREEN_WIDTH - 1
@@ -1400,3 +1444,5 @@ TW_DigitChars:
 	ld a, 3
 	ld [wTWHandled], a
 	ret
+
+INCLUDE "data/kanto_tw/latin_fw.asm"

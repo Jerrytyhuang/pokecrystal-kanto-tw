@@ -55,6 +55,8 @@ SEED = (
     "圖鑑背包紀錄設定關閉裝置退出選單星期續遊戲男生女生週日"
     "是與否戰鬥逃走使用給予丟棄登記快中慢開關替換固定"
     "翻頁刪除結束看過擁有身高體重道具球類重要招式搜尋"
+    # full-width Latin: names written by PKHeX (English charset) are drawn with these
+    "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ"
 )
 
 CJK_RE = re.compile(

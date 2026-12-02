@@ -1580,3 +1580,40 @@
 	charmap "靜", $07, $35
 	charmap "願", $07, $36
 	charmap "麥", $07, $37
+	charmap "Ｆ", $07, $38
+	charmap "Ｉ", $07, $39
+	charmap "Ｊ", $07, $3a
+	charmap "Ｋ", $07, $3b
+	charmap "Ｏ", $07, $3c
+	charmap "Ｑ", $07, $3d
+	charmap "Ｕ", $07, $3e
+	charmap "Ｖ", $07, $3f
+	charmap "Ｗ", $07, $40
+	charmap "Ｘ", $07, $41
+	charmap "Ｙ", $07, $42
+	charmap "Ｚ", $07, $43
+	charmap "ａ", $07, $44
+	charmap "ｂ", $07, $45
+	charmap "ｃ", $07, $46
+	charmap "ｄ", $07, $47
+	charmap "ｅ", $07, $48
+	charmap "ｆ", $07, $49
+	charmap "ｇ", $07, $4a
+	charmap "ｈ", $07, $4b
+	charmap "ｉ", $07, $4c
+	charmap "ｊ", $07, $4d
+	charmap "ｋ", $07, $4e
+	charmap "ｌ", $07, $4f
+	charmap "ｎ", $07, $51
+	charmap "ｏ", $07, $52
+	charmap "ｐ", $07, $53
+	charmap "ｑ", $07, $54
+	charmap "ｒ", $07, $55
+	charmap "ｓ", $07, $56
+	charmap "ｔ", $07, $57
+	charmap "ｕ", $07, $58
+	charmap "ｖ", $07, $59
+	charmap "ｗ", $07, $5a
+	charmap "ｘ", $07, $5b
+	charmap "ｙ", $07, $5c
+	charmap "ｚ", $07, $5d
