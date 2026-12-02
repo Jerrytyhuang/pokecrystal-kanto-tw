@@ -593,6 +593,8 @@ def walk_path(path, allow_map_change=False):
             # bump / NPC / text
             tap("b", 3, 8)
             tap("a", 3, 8)
+            for _ in range(8):  # an NPC may have answered: close its text box
+                tap("b", 3, 20)
             r = step_dir(dx, dy)
             if r != "ok":
                 return False
