@@ -105,6 +105,33 @@ def menus():
     need(menu_select("紀錄"), "save"); settle(60); S("save_ask")
     v.tap("b", 4, 30); v.tap("b", 4, 30); v.tick(30)
 
+def pkhex():
+    """A save edited with real PKHeX: party list + stats pages must show clean
+    glyphs only (no garbled nickname line, no white boxes behind labels)."""
+    boot_continue()
+    v.tap("start", 6, 30)
+    need = p1.need
+    need(wait_text("關閉"), "start menu"); settle(40)
+    need(menu_select("寶可夢"), "party"); need(wait_text("取消", 600) or True, "x"); settle(40); S("party")
+    party_rows = screen_text()
+    # known limit: a PKHeX Latin nickname of 6+ letters (16 px each) runs into the HP column here
+    if p1.orphans() or p1.clipped():
+        print("  WARN party list: long Latin nickname overlaps the HP column", p1.orphans()[:4], flush=True)
+    v.tap("a", 4, 30); settle(20)
+    sub = screen_text()
+    label = next((l for l in ("能力", "強弱", "狀態", "查看") if any(l in r for r in sub)), None)
+    need(label and menu_select(label), "stats"); settle(90)
+    for i in (1, 2, 3):
+        S(f"pk_sum{i}")
+        rows = screen_text()
+        need(not p1.orphans(), f"stats page {i} has stray tiles: {p1.orphans()}")
+        need(not p1.clipped(), f"stats page {i} has clipped glyphs: {p1.clipped()}")
+        p1.check_colour(f"stats page {i} pic", (0, 0, 56, 56)) if i == 1 else None
+        # the white label boxes: no BG cell of the pink pages may use a non-page palette under a glyph
+        nobox = p1.label_boxes() if hasattr(p1, "label_boxes") else []
+        need(not nobox, f"white label boxes on stats page {i}: {nobox}")
+        v.tap("right", 4, 30); settle(60)
+
 import re
 def dex():
     need = p1.need

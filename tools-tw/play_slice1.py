@@ -181,6 +181,25 @@ def orphans():
             if 0x80 <= tm[y * 20 + x] < 0xE0 and not am[y * 20 + x] & 0x08 and (x, y) not in covered]
 
 
+def label_boxes():
+    """Glyph cells whose BG palette differs from an adjacent blank cell on the same
+    row (a white box behind a label on the coloured stats pages).  Returns [(x, y)]."""
+    base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
+    tm = [pb.memory[base + i] for i in range(360)]
+    am = [pb.memory[ab + i] for i in range(360)]
+    out = []
+    for y in range(18):
+        for x in range(20):
+            t, at = tm[y * 20 + x], am[y * 20 + x]
+            if _slot_of(t, at) is None or t % 4 != 0:
+                continue
+            for nx in (x - 1, x + 2):
+                if 0 <= nx < 20 and tm[y * 20 + nx] == 0x7F and (am[y * 20 + nx] & 7) != (at & 7):
+                    out.append((x, y))
+                    break
+    return out
+
+
 def _tile_blank(t, at):
     bank = 1 if at & 0x08 else 0
     a0 = (0x9000 if t < 0x80 else 0x8000) + t * 16 if bank else 0x8000 + t * 16

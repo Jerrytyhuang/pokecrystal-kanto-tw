@@ -119,6 +119,8 @@ TWNames_PreSave::
 	pop de ; nickname <- fallback
 	ld hl, sTWScratch
 	call TWN_CopyName
+	call TWN_FindEntry
+	call c, TWN_SealEntry
 .next
 	ld hl, sTWCurMon
 	inc [hl]
@@ -178,7 +180,18 @@ TWNames_Restore::
 	call TWN_CopyName
 .nick
 	call TWN_FindEntry
-	jr nc, .next
+	jr nc, .default
+	; an entry whose checksum is wrong (edited or corrupt side table) is dropped
+	call TWN_EntryChecksum
+	cp [hl]
+	jr z, .entry_ok
+	ld a, [hl]
+	cp 1 ; entries written before the checksum existed carry 1
+	jr z, .entry_ok
+	xor a
+	ld [hl], a
+	jr .default
+.entry_ok
 	push hl
 	ld de, TWN_ENTRY_FALLBACK
 	add hl, de
@@ -193,6 +206,28 @@ TWNames_Restore::
 	ld bc, TWN_ENTRY_CJK
 	add hl, bc
 	call TWN_CopyName
+	jr .next
+.default
+	; No (valid) entry.  A Latin nickname that is just the English species name
+	; (what PKHeX writes when the species is changed) shows the Chinese name.
+	call TWN_GetNick
+	push hl
+	call TWN_SpeciesFallback
+	pop hl
+	push hl
+	ld de, sTWScratch
+	call TWN_NameEq ; advances hl/de
+	pop hl
+	jr nz, .next
+	push hl
+	call TWN_MonStruct
+	ld a, [hl] ; MON_SPECIES
+	ld [wNamedObjectIndex], a
+	call GetPokemonName
+	pop de
+	ld hl, wStringBuffer1
+	ld bc, MON_NAME_LENGTH
+	call CopyBytes
 .next
 	ld hl, sTWCurMon
 	inc [hl]
@@ -218,6 +253,28 @@ TWN_Open:
 	ld [sKantoTWNames], a
 	ld a, TWN_MAGIC1
 	ld [sKantoTWNames + 1], a
+	ret
+
+TWN_EntryChecksum:
+; a = non-zero checksum of the entry at hl (every byte after the used byte); keeps hl
+	push hl
+	inc hl
+	ld b, TWN_ENTRY_LENGTH - 1
+	xor a
+.sum
+	add [hl]
+	inc hl
+	dec b
+	jr nz, .sum
+	pop hl
+	and a
+	ret nz
+	ld a, $a5
+	ret
+
+TWN_SealEntry:
+	call TWN_EntryChecksum
+	ld [hl], a
 	ret
 
 TWN_IsCJK:
