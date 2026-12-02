@@ -901,3 +901,4 @@ if __name__ == "__main__":
         v.fail(f"glyph cells clipped by neighbouring text/borders: {CLIPPED}")
     if ORPHANS:
         print("  stray tiles:", ORPHANS)
+        v.fail(f"stray glyph tiles (text wrapped past the box edge or untranslated Latin text): {ORPHANS}")
