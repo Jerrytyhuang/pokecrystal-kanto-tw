@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Battle HUD survey: Continue a pre-gym .sav (KTW_RAM), walk into the Pewter
+gym with the joypad and fight the camper.  Nicknames are poked into WRAM
+before each turn (cosmetic layout probe only) so the HUDs show 2-5 glyph names.
+   survey_battle.py hud"""
+import os, sys
+import play_slice2 as ps2
+import survey_ui as su
+v, pb, p1 = ps2.v, ps2.pb, ps2.p1
+NAMES = [("皮皮", "沙奈朵"), ("皮卡丘伊", "妙蛙種子"), ("皮卡丘伊布", "三合一磁怪"), ("三隻", "迷你龍"), ("丘", "拉普拉斯")]
+
+def hud():
+    su.boot_continue()
+    print("entering gym", flush=True)
+    ps2.enter_door(16, 17, "PEWTER_GYM")
+    print("in gym", v.loc(), flush=True)
+    v.tick(30)
+    for tgt in ((3, 12), (3, 10), (3, 9), (3, 8), (3, 7)):
+        v.walk_to(*tgt, timeout_repath=6)
+        if v.in_battle():
+            break
+        v.tick(20)
+    print("walked", v.loc(), v.in_battle(), flush=True)
+    for _ in range(600):
+        if v.in_battle() and p1.battle_menu_visible():
+            break
+        v.tap("a", 4, 20)
+    v.tick(30)
+    print("menu", p1.battle_menu_visible(), flush=True)
+    v.shot("b_menu0")
+    for i, (pn, en) in enumerate(NAMES):
+        if not p1.battle_menu_visible():
+            break
+        su.poke_name(v.addr("wBattleMonNickname"), pn)
+        su.poke_name(v.addr("wEnemyMonNickname"), en)
+        v.tap("a", 4, 40); v.tick(20)       # FIGHT
+        v.tick(60)
+        v.tap("down", 4, 20); v.tap("down", 4, 20); v.tap("a", 4, 40)   # Double Team
+        for j in range(900):
+            v.tap("b" if j % 2 else "a", 4, 25)
+            if not v.in_battle() or (p1.battle_menu_visible() and j > 12):
+                break
+        v.tick(60)
+        v.shot(f"b_hud{i}")
+        print("shot", i, pn, en, flush=True)
+
+if __name__ == "__main__":
+    globals()[sys.argv[1]](*sys.argv[2:])

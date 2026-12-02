@@ -93,10 +93,10 @@ def enc(name):
     out = []
     for ch in name:
         out += list(m[ch])
-    return out + [0x50] * (22 - len(out))
+    return out + [0x50] * (11 - len(out))
 
 def poke_name(addr, name):
-    for i, b in enumerate(enc(name)[:22]):
+    for i, b in enumerate(enc(name)[:11]):
         pb.memory[addr + i] = b
 
 def hud(pn="皮卡丘伊布", en="妙蛙種子", tag="h"):
