@@ -757,6 +757,8 @@ def check_talking_to_air(tag, box):
     a = v.addr("wScriptRunning")
     if a is None or not pb.memory[a]:
         return
+    if v.tile_at(0, 12) not in (0x79, 0x7a):   # no text box frame (battle transition flash etc.)
+        return
     t = facing_tile()
     x, y = v.loc()[2], v.loc()[3]
     t2 = (2 * t[0] - x, 2 * t[1] - y)       # an NPC behind a counter is fine
