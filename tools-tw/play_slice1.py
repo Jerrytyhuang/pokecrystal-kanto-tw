@@ -757,7 +757,7 @@ def check_talking_to_air(tag, box):
     a = v.addr("wScriptRunning")
     if a is None or not pb.memory[a]:
         return
-    if v.tile_at(0, 12) not in (0x79, 0x7a):   # no text box frame (battle transition flash etc.)
+    if v.tile_at(0, 12) not in (0x79, 0x7a) or v.in_battle():   # battle intro/transition frames are not scene lines
         return
     t = facing_tile()
     x, y = v.loc()[2], v.loc()[3]
