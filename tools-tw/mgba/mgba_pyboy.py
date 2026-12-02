@@ -54,7 +54,7 @@ class MGBA:
             if data:
                 sav = os.path.join(self.tmp, "in.sav")
                 open(sav, "wb").write(data)
-        self.p = subprocess.Popen([os.path.join(HERE, "mgba_server"), str(rom), sav],
+        self.p = subprocess.Popen([os.environ.get("KTW_SERVER") or os.path.join(HERE, "mgba_server"), str(rom), sav],
                                   stdin=subprocess.PIPE, stdout=subprocess.PIPE)
         self.memory = _Mem(self)
         self.register_file = _Regs(self)
