@@ -6,6 +6,7 @@
 //   shot            -> 160*144*4 raw bytes (RGBX)
 //   ssave PATH / sload PATH   savestate to/from file -> "ok"
 //   sram PATH       dump cart RAM -> "ok"
+//   watch ADDR SEG FRAMES  step until a byte changes -> "hit PC OLD NEW SP" (find who wrote it)
 //   pc              -> "pc"
 //   quit
 #include <mgba/flags.h> // before core.h: USE_DEBUGGERS changes the mCore vtable layout
@@ -96,6 +97,25 @@ int main(int argc, char** argv) {
 			FILE* f = fopen(arg, "wb"); fwrite(s, 1, sz, f); fclose(f);
 			free(s);
 			printf("ok %zu\n", sz);
+		} else if (!strcmp(cmd, "watch")) {
+			// watch ADDR SEG MAXFRAMES: step instructions until the byte changes -> "pc old new"
+			sscanf(line, "%*s %ld %ld %ld", &a, &b, &c);
+			uint8_t old = core->rawRead8(core, (uint32_t) a, (int) b);
+			uint32_t f0 = core->frameCounter(core);
+			int hit = 0;
+			while (core->frameCounter(core) - f0 < (uint32_t) c) {
+				core->step(core);
+				uint8_t now = core->rawRead8(core, (uint32_t) a, (int) b);
+				if (now != old) {
+					uint16_t pc = 0;
+					core->readRegister(core, "pc", &pc);
+					uint32_t sp = 0; core->readRegister(core, "sp", &sp);
+					printf("hit %u %u %u %u\n", pc, old, now, sp);
+					hit = 1;
+					break;
+				}
+			}
+			if (!hit) printf("nohit\n");
 		} else if (!strcmp(cmd, "pc")) {
 			uint16_t pc = 0;
 			core->readRegister(core, "pc", &pc);
