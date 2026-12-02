@@ -30,10 +30,10 @@ v1.1：f2f52230b536214ef7c9924f483392993e226cfb
 BPS/IPS 的工具套用。套用成功後，產出 ROM 的 SHA1 應為：
 
 ```
-54add14ffa87d95fd025ebff49a78f90326465dd
+c3ad5f2054fa91d9dd16d403af17ffb521964f39
 ```
 
-補丁檔本身的 SHA1：`.bps` e972393125f15bc75a3ab02f4428c044a1475a91、`.ips` 2339ef057b3b111a900594f6fc7e1aa52f2961a0。
+補丁檔本身的 SHA1：`.bps` a3baaf2765b662edb99ca982cfa61399ddaed02d、`.ips` 6e037c9607099346996544787af61556018c798e。
 
 也可用本專案附的獨立套用器檢查（會驗證 BPS 的三組 CRC32）：
 
@@ -155,6 +155,11 @@ mGBA 回報的問題（本次修正）：
   現在動畫只清圖塊、不動屬性（`PokeAnim_PlaceGraphic`）；測試腳本會檢查能力頁、圖鑑與戰鬥中的圖
   是否真的有顏色（`check_colour`）。彩色對照圖：
   [docs/img/polish_color_before_after_grid.png](docs/img/polish_color_before_after_grid.png)（上排修正前、下排修正後）。
+  戰鬥中我方的背面圖（皮卡丘黃色）本來就和能力頁正面圖同一組調色；先前 1× 對照圖太小，黃色看起來像灰階。
+  對照圖已改為 2× 並附上背面特寫：[docs/img/polish_color_before_after_grid.png](docs/img/polish_color_before_after_grid.png)。
+  另外，`ClearBox` 曾把屬性整格重設成文字用的 7 號調色盤（為了清掉殘留的 CJK 銀行 1 圖塊），連出場、HideMon、HUD 這些會清圖的路徑也被波及。
+  現在 `ClearBox` 只清 VRAM 銀行／翻轉位、保留調色盤編號；測試會檢查我方背面圖，以及出招後畫面上的圖是否仍有顏色。
+
 - **戰鬥中的「三合一磁怪」**：這是我們自己的 HUD 壓力測試腳本把假名字寫進敵方暱稱欄位（用來測 4～5 字的長名字），
   不是遊戲錯誤；野生地鼠實際顯示「地鼠」。`tools-tw/check_names.py`（組建時自動執行）逐一比對全部 251 隻寶可夢
   （與 52poke 台灣官方譯名 251/251 相符）、招式與道具名稱（因欄位長度而縮短的幾個道具已列入白名單），
