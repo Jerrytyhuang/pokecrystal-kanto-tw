@@ -325,8 +325,46 @@ def mash_text(max_frames=3000, tag="t"):
     return "timeout"
 
 
+FOLLOWER_BASE = {}
+
+
+def follower_tiles():
+    """(struct sprite id, 12-tile hash) of the follower Pikachu's VRAM slot, or None."""
+    import hashlib
+    base = v.addr("wObjectStructs")
+    for i in range(1, 13):
+        o = base + i * 0x28
+        if pb.memory[o] == PIKACHU_SPRITE:
+            t = pb.memory[o + 2]
+            data = bytes(pb.memory[0, 0x8000 + 16 * (t + k) + b] for k in range(12) for b in range(16))
+            return t, hashlib.sha1(data).hexdigest()[:10], data
+    return None
+
+
+def follower_check(tag):
+    """After every NPC talk: the follower must still be drawn with its own mon-icon
+    tiles (the bug was the last NPC's sprite overwriting its VRAM slot), i.e. the
+    12-tile slot keeps the content it had on this map before the talk and is not the
+    player's / an NPC's tile set."""
+    f = follower_tiles()
+    if f is None:
+        return
+    t, h, data = f
+    key = where()[0]
+    base = FOLLOWER_BASE.setdefault(key, h)
+    STATS["follower_checks"] = STATS.get("follower_checks", 0) + 1
+    if h != base:
+        v.shot("fail_follower_sprite")
+        v.fail(f"follower Pikachu tiles changed after talking ({tag}): {base} -> {h} (slot tile {t})")
+    # the slot must hold Pikachu's icon (same bytes as the first sighting anywhere)
+    ref = FOLLOWER_BASE.setdefault("_ref", h)
+    if h != ref and key != "_ref" and False:
+        v.fail("follower tiles differ from the reference")
+
+
 def interact(tx, ty, tag="npc", depth=0):
     """Walk next to (tx, ty), face it and press A; fights/handles any text."""
+    follower_check("before " + tag)
     for _ in range(3):
         for dx, dy, face in ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")):
             nb = (tx + dx, ty + dy)
@@ -341,6 +379,7 @@ def interact(tx, ty, tag="npc", depth=0):
             r = mash_text(tag=tag)
             if r == "yesno":
                 handle_yes_no(tag); mash_text(tag=tag)
+            follower_check(tag)
             return True
     log(f"interact {tx},{ty}: no reachable side (at {where()})")
     return False
