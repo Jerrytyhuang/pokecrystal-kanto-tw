@@ -62,7 +62,7 @@ def menus():
     v.tap("a", 4, 30); settle(20); S("party_sub")
     sub = screen_text()
     label = next((l for l in ("能力", "強弱", "狀態", "查看") if any(l in r for r in sub)), None)
-    need(label and menu_select(label), "stats"); settle(90); S("sum1")
+    need(label and menu_select(label), "stats"); settle(90); S("sum1"); p1.check_colour("stats pic", (0, 0, 56, 56))
     for i in (2, 3):
         v.tap("right", 4, 30); settle(60); S(f"sum{i}")
     v.tap("b", 4, 30); settle(60); v.tap("b", 4, 30); need(wait_text("關閉", 600), "back")
@@ -116,7 +116,8 @@ def dex_entry():
         v.tap("right", 4, 30); settle(30)
     for k in range(3):
         v.tap("down", 4, 25); settle(10)
-    v.tap("a", 4, 30); settle(90); S("dex_e0")
+    v.tap("a", 4, 30); settle(90); S("dex_e0"); p1.check_colour("dex entry pic", (8, 8, 56, 56))
+    v.tick(240); p1.check_colour("dex entry pic after cry", (8, 8, 56, 56))
     for k in range(1, 5):
         v.tap("a", 4, 30); settle(60); S(f"dex_e{k}")
     for b in ("right", "down", "left", "select", "start"):
@@ -156,6 +157,8 @@ def hud(pn="皮卡丘伊布", en="妙蛙種子", tag="h"):
 
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])
+    if p1.COLOUR_FAIL:
+        print("COLOUR FAIL:", p1.COLOUR_FAIL)
     if p1.CLIPPED:
         print("CLIPPED glyph cells:", p1.CLIPPED)
     if p1.MIXED:

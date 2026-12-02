@@ -44,7 +44,7 @@ def handle_battle(timeout=6000):
         if battle_menu_visible():
             v.tick(10)
             if len(BATTLES) == 1 and tries == 0:
-                v.shot("p_battle_menu")
+                v.shot("p_battle_menu"); check_colour("battle pics", (0, 0, 160, 100), 200)
             # drive the 2x2 cursor to 逃走 (row 2, col 2) from wherever it is
             for _ in range(4):
                 cy, cx = pb.memory[v.addr("wMenuCursorY")], pb.memory[v.addr("wMenuCursorX")]
@@ -94,6 +94,7 @@ _KEY2CH = None
 ORPHANS = []
 CLIPPED = []
 MIXED = []
+COLOUR_FAIL = []
 
 
 def key_to_char():
@@ -225,6 +226,20 @@ def mixed_digits():
                         out.append((x, y))
                         break
     return out
+
+
+def colourful(x0, y0, x1, y1, thresh=40):
+    """Number of clearly coloured (non-grey) pixels in a screen rectangle, for
+    checking that a Pokemon pic really has its CGB palette (not black/white)."""
+    im = pb.screen.image.convert("RGB").crop((x0, y0, x1, y1))
+    return sum(1 for r, g, b in im.getdata() if max(r, g, b) - min(r, g, b) > thresh)
+
+
+def check_colour(tag, box, minpx=60):
+    n = colourful(*box)
+    print(f"  colour check {tag}: {n} coloured px", flush=True)
+    if n < minpx:
+        COLOUR_FAIL.append((tag, n))
 
 
 def screen_has(s):
@@ -835,7 +850,7 @@ def seg_menus():
     v.tap("a", 4, 30)
     need(wait_text("身高", 600), "dex entry height")
     settle(30)
-    v.shot("m_dex_entry"); dump_screen("dex entry")
+    v.shot("m_dex_entry"); dump_screen("dex entry"); check_colour("dex entry pic", (8, 8, 56, 56))
     need(screen_has("體重"), "dex entry weight")
     v.tap("a", 4, 30); settle(40)
     v.shot("m_dex_entry_2"); dump_screen("dex entry page 2")
@@ -862,7 +877,7 @@ def seg_menus():
     need(label is not None, "stats item in submenu")
     need(menu_select(label), "select stats")
     settle(90)
-    v.shot("m_stats1"); dump_screen("stats 1")
+    v.shot("m_stats1"); dump_screen("stats 1"); check_colour("stats pic", (0, 0, 56, 56))
     v.tap("right", 4, 30); settle(60); v.shot("m_stats2"); dump_screen("stats 2")
     v.tap("right", 4, 30); settle(60); v.shot("m_stats3"); dump_screen("stats 3")
     v.tap("b", 4, 30); settle(60)
@@ -896,6 +911,9 @@ if __name__ == "__main__":
     globals()[sys.argv[1]]()
     for line, tag in DIALOGUE.items():
         print(f"  [dialogue {tag}] {line}")
+    if COLOUR_FAIL:
+        print("  Pokemon pic without colour:", COLOUR_FAIL)
+        v.fail(f"pokemon pics drawn black and white (wrong CGB palette): {COLOUR_FAIL}")
     if CLIPPED:
         print("  CLIPPED glyph cells (text drawn over a glyph):", CLIPPED)
         v.fail(f"glyph cells clipped by neighbouring text/borders: {CLIPPED}")

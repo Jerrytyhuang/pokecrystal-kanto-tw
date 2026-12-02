@@ -152,7 +152,7 @@ def fight_battle(timeout=40000, allow_loss=False):
             return True
         if p1.battle_menu_visible():
             if STATS["battles"] == 1 and shots == 0:
-                v.shot("s2_battle_menu"); shots += 1
+                v.shot("s2_battle_menu"); p1.check_colour("gym battle pics", (0, 0, 160, 100), 200); shots += 1
             _, hp, mhp, _, _ = party()
             want = (1, 1)
             if not trainer and hp * 100 < mhp * 40:
@@ -754,5 +754,8 @@ if __name__ == "__main__":
     print("  STATS", STATS)
     for line, tag in DIALOGUE.items():
         print(f"  [dialogue {tag}] {line}")
+    if p1.COLOUR_FAIL:
+        print("  Pokemon pic without colour:", p1.COLOUR_FAIL)
+        v.fail(f"pokemon pics drawn black and white (wrong CGB palette): {p1.COLOUR_FAIL}")
     if ORPHANS:
         print("  stray tiles:", ORPHANS)
