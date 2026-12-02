@@ -18,6 +18,7 @@ OUT_BIN_A = ROOT / "gfx/kanto_tw/font_12x12_a.bin"
 OUT_BIN_B = ROOT / "gfx/kanto_tw/font_12x12_b.bin"
 OUT_BIN_C = ROOT / "gfx/kanto_tw/font_12x12_c.bin"
 GLYPHS_PER_BANK = 682  # 682 * 24 = 16368, fits one ROMX bank
+ORDER_FILE = ROOT / "tools-tw/glyph_order.txt"
 OUT_CHARMAP = ROOT / "data/kanto_tw/charmap_zh.asm"
 OUT_INFO = ROOT / "data/kanto_tw/font_info.asm"
 
@@ -275,7 +276,13 @@ def collect_chars() -> list[str]:
             seed_list.append(ch)
             seen.add(ch)
     rest = sorted((ch for ch in found if ch not in seen), key=lambda c: ord(c))
-    return seed_list + rest
+    fresh = seed_list + rest
+    # Stable codes: saves store glyph codes, so characters keep the slot they
+    # had in earlier builds (tools-tw/glyph_order.txt); new ones are appended.
+    order = ORDER_FILE.read_text(encoding="utf-8").strip("\n") if ORDER_FILE.exists() else ""
+    kept = [c for c in order if c not in skip]
+    seen_o = set(kept)
+    return kept + [c for c in fresh if c not in seen_o]
 
 
 def main() -> int:
@@ -306,6 +313,7 @@ def main() -> int:
         tofu.append((bits & 0x0F) << 4)
     tofu = bytes(tofu)
 
+    ORDER_FILE.write_text("".join(chars) + "\n", encoding="utf-8")
     codes = codes_for(len(chars))
     blob = bytearray()
     for ch in chars:
