@@ -1,5 +1,6 @@
 	object_const_def
 	const BLUESHOUSE_DAISY
+	const BLUESHOUSE_PIKACHU
 
 BluesHouse_MapScripts:
 	def_scene_scripts
@@ -147,3 +148,4 @@ BluesHouse_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_DAISY, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, DaisyScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

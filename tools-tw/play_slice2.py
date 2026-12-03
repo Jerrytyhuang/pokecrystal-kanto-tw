@@ -948,8 +948,28 @@ def seg2_sweep():
         interact(sx, sy, tag=f"sign {sx},{sy}")
     for x, y in sorted(live_npcs()):
         interact(x, y, tag=f"viridian npc {x},{y}")
+    # Pallet: the neighbor's house (Daisy) and both town signs -- the other half of
+    # the user's "follower becomes the last NPC" / garbled-sign screenshots.
+    if not p1.walk_off_robust("S", prefer_x=19, tries=10):
+        v.fail("viridian -> route 1")
+    need(v.loc()[0:2] == key("ROUTE_1"), f"route 1, got {v.loc()}")
+    if not p1.walk_off_robust("S", prefer_x=10, tries=10):
+        v.fail("route 1 -> pallet")
+    need(v.loc()[0:2] == key("PALLET_TOWN"), f"pallet, got {v.loc()}")
+    v.tick(60)
+    enter_door(13, 5, "BLUES_HOUSE")
+    v.shot("s2_sweep_blues_house")
+    n_talk += len(live_npcs())
+    talk_everyone("blues house")
+    if not p1.walk_off_robust("S", tries=8):
+        v.fail(f"leave Blues House, at {v.loc()}")
+    need(v.loc()[0:2] == key("PALLET_TOWN"), f"back in Pallet, got {v.loc()}")
+    v.tick(60)
+    follower_check("after BLUES_HOUSE")
+    for sx, sy, tag in ((7, 9, "pallet sign"), (3, 5, "reds sign"), (13, 13, "lab sign"), (11, 5, "blues sign")):
+        interact(sx, sy, tag=tag)
     follower_check("sweep end")
-    log(f"sweep: house NPCs talked to {n_talk}, signs {len(signs)}, audits {p1.STATS_AUDIT.get('checks')}")
+    log(f"sweep: house NPCs talked to {n_talk}, signs {len(signs)+4}, audits {p1.STATS_AUDIT.get('checks')}")
     v.shot("s2_sweep_end")
 
 if __name__ == "__main__":

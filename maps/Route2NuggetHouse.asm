@@ -1,5 +1,6 @@
 	object_const_def
 	const ROUTE2NUGGETHOUSE_FISHER
+	const ROUTE2NUGGETHOUSE_PIKACHU
 
 Route2NuggetHouse_MapScripts:
 	def_scene_scripts
@@ -58,3 +59,4 @@ Route2NuggetHouse_MapEvents:
 
 	def_object_events
 	object_event  2,  4, SPRITE_FISHER, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 2, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route2NuggetHouseFisherScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

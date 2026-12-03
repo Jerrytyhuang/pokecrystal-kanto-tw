@@ -1,5 +1,6 @@
 	object_const_def
 	const PEWTERSNOOZESPEECHHOUSE_GRAMPS
+	const PEWTERSNOOZESPEECHHOUSE_PIKACHU
 
 PewterSnoozeSpeechHouse_MapScripts:
 	def_scene_scripts
@@ -33,3 +34,4 @@ PewterSnoozeSpeechHouse_MapEvents:
 
 	def_object_events
 	object_event  5,  3, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PewterSnoozeSpeechHouseGrampsScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

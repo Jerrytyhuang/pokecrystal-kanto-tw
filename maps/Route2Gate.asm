@@ -1,5 +1,6 @@
 	object_const_def
 	const ROUTE2GATE_SCIENTIST
+	const ROUTE2GATE_PIKACHU
 
 Route2Gate_MapScripts:
 	def_scene_scripts
@@ -37,3 +38,4 @@ Route2Gate_MapEvents:
 
 	def_object_events
 	object_event  6,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 2, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route2GateScientistScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

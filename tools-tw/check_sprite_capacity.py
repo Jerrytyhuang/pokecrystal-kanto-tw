@@ -83,7 +83,7 @@ for m in re.finditer(r'(\w+)GroupSprites:\n((?:\tdb \w+\n)+)', src):
     if lost:
         print(f"check_sprite_capacity: {grp}GroupSprites does not fit in VRAM; no slot for {', '.join(lost)}", file=sys.stderr)
         rc = 1
-    if grp in ('Pallet', 'Viridian', 'Pewter'):
+    if grp in ('Pallet', 'Viridian', 'Pewter', 'Cerulean'):
         for need in ('SPRITE_PIKACHU',):
             if slots.get(ids[need], 0x80) >= 0x80:
                 print(f"check_sprite_capacity: {grp}: {need} is not in the first (walking) table", file=sys.stderr); rc = 1
