@@ -937,7 +937,23 @@ def use_healing_items(frac=0.6, max_uses=6):
             log("no healing items left")
             return False
         name = ITEM_ZH[pick]
-        v.tap("start", 4, 30); p1.settle(10)
+        # a step into grass may have started a wild battle just before the menu opens
+        for _ in range(3):
+            p1.settle(20)
+            if M(A("wBattleMode")):
+                fight_battle(allow_loss=ALLOW_LOSS)
+                p1.settle(30)
+                continue
+            v.tap("start", 4, 30); p1.settle(10)
+            if M(A("wBattleMode")):
+                fight_battle(allow_loss=ALLOW_LOSS)
+                p1.settle(30)
+                continue
+            break
+        lv, hp, mhp, _, _ = party()
+        if hp >= mhp * frac:
+            v.tap("b", 4, 30); p1.settle(20)
+            break
         need(p1.menu_select("背包"), "start menu: pack")
         p1.settle(30)
         for _ in range(6):

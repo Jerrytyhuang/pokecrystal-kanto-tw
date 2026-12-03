@@ -9,7 +9,8 @@ if len(sys.argv) > 1 and sys.argv[1] == "--list":
     SEG_ONLY = True
 else:
     SEG_ONLY = False
-SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty"]
+SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
+            "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -417,6 +418,121 @@ def seg4_misty():
     v.shot("r1_misty_after")
     interact(7, 10, tag="cerulean gym guide")
     save("s25_misty")
+
+
+# --- segment 2: Routes 5/6 -> Vermilion -> S.S. Anne -> Lt. Surge ------------------
+
+R6_TRAINERS = [  # (x, y, const, flag), in walking order from the Underground Path exit
+    (19, 26, "BUG_CATCHER_R6_G1B", "EVENT_BEAT_R6_TRAINER_5"),
+    (11, 30, "PICNICKER_R6_G1B", "EVENT_BEAT_R6_TRAINER_4"),
+    (11, 31, "CAMPER_R6_G1B", "EVENT_BEAT_R6_TRAINER_3"),
+    (11, 21, "PICNICKER_R6_G1A", "EVENT_BEAT_R6_TRAINER_1"),
+    (10, 21, "CAMPER_R6_G1A", "EVENT_BEAT_R6_TRAINER_0"),
+    (0, 15, "BUG_CATCHER_R6_G1A", "EVENT_BEAT_R6_TRAINER_2"),
+]
+
+
+def seg5_route5_6():
+    """Cerulean -> Route 5 -> Underground Path -> Route 6 (six Yellow trainers) -> Vermilion."""
+    load("s25_misty")
+    heal_cerulean(None)
+    v.walk_to(20, 30, timeout_repath=8)
+    p1.walk_off_robust("S", prefer_x=20, tries=8)
+    need(v.wait_map(*key("ROUTE_5"), timeout=300), f"route 5, at {v.loc()}")
+    v.tick(40)
+    v.shot("r1_route5_arrive")
+    interact(17, 29, tag="route5 underground sign")
+    enter_door(17, 27, "ROUTE_5_UNDERGROUND_PATH_ENTRANCE")
+    follower_present("route 5 underground entrance")
+    take_warp(4, 3, "UNDERGROUND_PATH")
+    v.shot("r1_underground_path")
+    take_warp(3, 24, "ROUTE_6_UNDERGROUND_PATH_ENTRANCE", approach=((0, -1, "down"),))
+    exit_bottom("ROUTE_6", xs=(3, 4))
+    follower_present("route 6")
+    v.shot("r1_route6_arrive")
+    interact(19, 15, tag="route6 underground sign")
+    for x, y, const, flag in R6_TRAINERS:
+        if p1.event_set(flag):
+            continue
+        fight_trainer(x, y, const, flag, f"route6 {const}")
+    s2.use_healing_items(0.5)
+    p1.walk_off_robust("S", prefer_x=10, tries=8)
+    need(v.wait_map(*key("VERMILION_CITY"), timeout=300), f"vermilion, at {v.loc()}")
+    v.tick(60)
+    follower_present("vermilion")
+    v.shot("r1_vermilion_arrive")
+    save("s26_route6")
+
+
+def seg5_vermilion():
+    """Vermilion: Pokecenter, Mart, Fan Club (Bike Voucher), Old Rod, Officer Jenny, the ticket check."""
+    load("s26_route6")
+    enter_door(11, 3, "VERMILION_POKECENTER_1F")
+    v.shot("r1_vermilion_center")
+    interact(7, 2, tag="vermilion center guru")
+    heal_at_center("VERMILION_POKECENTER_1F", "VERMILION_CITY")
+    for x, y, tag in ((27, 3, "vermilion sign"), (37, 13, "vermilion notice"), (7, 19, "vermilion gym sign"),
+                      (29, 15, "vermilion harbor sign")):
+        interact(x, y, tag=tag)
+    interact(19, 15, tag="officer jenny (no badge)")
+    need(not p1.event_set("EVENT_GOT_SQUIRTLE_G1"), "no Squirtle before the Thunder Badge")
+    enter_door(9, 13, "POKEMON_FAN_CLUB")
+    v.shot("r1_fan_club")
+    answer_yes_at(3, 1, "fan club chairman")
+    need(p1.event_set("EVENT_GOT_BIKE_VOUCHER_G1"), "Bike Voucher from the chairman")
+    exit_bottom("VERMILION_CITY")
+    enter_door(7, 3, "VERMILION_FISHING_SPEECH_HOUSE")
+    answer_yes_at(2, 4, "fishing guru")
+    need(p1.event_set("EVENT_GOT_OLD_ROD_G1"), "Old Rod from the Fishing Guru")
+    exit_bottom("VERMILION_CITY")
+    enter_door(23, 13, "VERMILION_MART")
+    v.shot("r1_vermilion_mart")
+    interact(5, 2, tag="vermilion mart cooltrainer")
+    exit_bottom("VERMILION_CITY")
+    enter_door(23, 19, "VERMILION_DIGLETTS_CAVE_SPEECH_HOUSE")
+    interact(5, 3, tag="pidgey house youngster")
+    exit_bottom("VERMILION_CITY")
+    enter_door(15, 13, "VERMILION_MAGNET_TRAIN_SPEECH_HOUSE")
+    interact(3, 5, tag="hm house gentleman")
+    exit_bottom("VERMILION_CITY")
+    # the sailor checks the S.S. Ticket at (18, 30); then the dock
+    v.walk_to(18, 29, timeout_repath=8)
+    v.hold("down", 6)
+    mash_text(tag="ss anne ticket")
+    v.shot("r1_ss_ticket")
+    need(where()[1:] == (18, 30), f"ticket check let the player through, at {where()}")
+    need(push_until_map("down", "VERMILION_DOCK_G1", tries=4), "onto the dock")
+    v.tick(40)
+    v.shot("r1_vermilion_dock")
+    save("s27_vermilion")
+
+
+def seg5_ss_anne():
+    """S.S. Anne: the Yellow rival on 2F, the seasick captain (HM01), back to Vermilion."""
+    load("s27_vermilion")
+    take_warp(14, 2, "SS_ANNE_1F_G1")
+    v.shot("r1_ss_anne_1f")
+    take_warp(2, 6, "SS_ANNE_2F_G1")
+    v.shot("r1_ss_anne_2f")
+    def rival():
+        v.walk_to(36, 9, timeout_repath=8)
+        v.hold("up", 6)
+    scripted_battle(rival, "EVENT_BEAT_SS_ANNE_RIVAL_G1", "RIVAL1_SS_ANNE_G1", tag="ss anne rival", allow_loss=False)
+    v.shot("r1_ss_anne_rival_after")
+    take_warp(36, 4, "SS_ANNE_CAPTAINS_ROOM_G1", approach=((0, 1, "up"),))
+    v.shot("r1_captain")
+    interact(4, 2, tag="captain")
+    mash_text(tag="captain")
+    need(p1.event_set("EVENT_GOT_HM01_G1"), "HM01 from the captain")
+    v.shot("r1_captain_hm01")
+    take_warp(0, 7, "SS_ANNE_2F_G1", approach=((0, -1, "down"), (1, 0, "left")))
+    take_warp(2, 4, "SS_ANNE_1F_G1")
+    take_warp(27, 0, "VERMILION_DOCK_G1", approach=((0, 1, "up"),))
+    take_warp(14, 0, "VERMILION_CITY", approach=((0, 1, "up"),))
+    v.tick(40)
+    need(p1.event_set("EVENT_SS_ANNE_LEFT_G1"), "the S.S. Anne has sailed")
+    v.shot("r1_ss_anne_left")
+    save("s28_ss_anne")
 
 
 if __name__ == "__main__":

@@ -45,14 +45,17 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   attributes, connections, blocks, script sections) between `; r1maps` markers. Re-run after edits.
 - `tools-tw/gen1_src.py`: maps/gen1/src/*.src (zh-TW text DSL) -> maps/gen1/*.asm. Run order:
   gen_rematch, gen_era1_parties, gen_gen1_wild, gen1_src, build_font, gen1_src, make.
-- `tools-tw/gen_rematch.py`: CNAME lists the leaders wired so far (BROCK, MISTY).
+- `tools-tw/gen_rematch.py`: CNAME lists the leaders wired so far (BROCK, MISTY, LT_SURGE).
+- `engine/kanto_tw/vermilion_gym.asm`: Yellow trash-can locks; lock bytes live in the two mobile-room
+  scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
 ## Next steps
-- Verify seg3_* / seg4_* in PyBoy and mGBA (runs: /tmp/r1_pb2.log, /tmp/r1_mg2.log, ROM
-  /workspace/ktw-work/r1b.gbc); fix failures.
-- Era-1 field-move badges (Cut=Cascade etc.) before Vermilion.
-- Segment 2 (Vermilion): Route 5/6 + Underground Path, Cerulean south connection, S.S. Anne.
+- Full runs on /workspace/ktw-work/r1d.gbc: PyBoy /tmp/r1d_pb.log (states /workspace/ktw-states-r1d),
+  mGBA /tmp/r1d_mg.log (states /workspace/ktw-states-r1d-mg). Resume with KTW_FROM=<segment>.
+- Harness seg5_route5_6 / seg5_vermilion / seg5_ss_anne written, untested; seg5_surge TODO (teach Cut
+  through the TM/HM pocket, Cut the tree, trash cans, Surge).
+- Segment 3 (Routes 9/10, Rock Tunnel, Lavender) onward.
 
 ## Log
 - 10:40 Started. Wrote this file.
@@ -61,3 +64,12 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   trainers (lint: 51 parties OK), Misty + rematch tiers, Route 22 Yellow rival, Yellow Cerulean mart stock.
   SPRITE_OFFICER replaces SPRITE_OAK in CeruleanGroupSprites (group entered only by warp).
   ROM: 116 KB free. Commit b094f3e.
+- 11:30 Resumed after interruption. WIP e55c0b6 (flags, Surge party + rematch tiers).
+- 11:40 Seg 2 maps: Route 5/6 (Gen 1), Saffron gates (era-1 variants, thirsty guard; flag
+  EVENT_GAVE_GUARD_DRINK_G1 for seg 5), Vermilion City (Gen 1; warps 1-7 keep Crystal numbering),
+  Pokecenter/Mart (Yellow stock)/Old Rod/Pidgey/HM houses + Fan Club (Crystal blocks), Vermilion Gym
+  (Gen 1, trash-can locks), new ids VERMILION_DOCK_G1 + ten SS_ANNE_*_G1 maps (Yellow trainers, rival
+  Rival2Data 1 as class RIVAL1, captain HM01). Gen 1 TM numbers kept: TM08 -> Rock Smash, TM24 ->
+  DragonBreath, TM44 Rest. Saffron sprite list = Cerulean list (Cerulean<->Route 5 connection);
+  Vermilion list keeps Crystal's sprites + Gen 1 ones. Lint: 78 era-1 parties OK. 109 KB ROMX free.
+  Commit c70b244. Harness: use_healing_items survives a wild battle starting as the menu opens.
