@@ -105,6 +105,20 @@ MAPS = {
     "SafariZoneEastRestHouse": ("SafariZoneEastRestHouseGen1", "gate", "edges"),
     "SafariZoneNorthRestHouse": ("SafariZoneNorthRestHouseGen1", "gate", "edges"),
     "SafariZoneWestRestHouse": ("SafariZoneWestRestHouseGen1", "gate", "edges"),
+    "SaffronCity": ("SaffronCityGen1", "overworld", "outdoor"),
+    "SaffronGym": ("SaffronGymGen1", "facility", "edges"),
+    "SilphCo1F": ("SilphCo1FGen1", "facility", "edges"),
+    "SilphCo2F": ("SilphCo2FGen1", "facility", "edges"),
+    "SilphCo3F": ("SilphCo3FGen1", "facility", "edges"),
+    "SilphCo4F": ("SilphCo4FGen1", "facility", "edges"),
+    "SilphCo5F": ("SilphCo5FGen1", "facility", "edges"),
+    "SilphCo6F": ("SilphCo6FGen1", "facility", "edges"),
+    "SilphCo7F": ("SilphCo7FGen1", "facility", "edges"),
+    "SilphCo8F": ("SilphCo8FGen1", "facility", "edges"),
+    "SilphCo9F": ("SilphCo9FGen1", "facility", "edges"),
+    "SilphCo10F": ("SilphCo10FGen1", "facility", "edges"),
+    "SilphCo11F": ("SilphCo11FGen1", "interior", "edges"),
+    "SilphCoElevator": ("SilphCoElevatorGen1", "lobby", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

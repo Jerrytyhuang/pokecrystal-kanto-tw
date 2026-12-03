@@ -1,0 +1,15 @@
+; SilphCo1F -> SilphCo1FGen1  15x9 blocks
+warp ('10', '17', 'LAST_MAP', '6')
+warp ('11', '17', 'LAST_MAP', '6')
+warp ('26', '0', 'SILPH_CO_2F', '1')
+warp ('20', '0', 'SILPH_CO_ELEVATOR', '1')
+warp ('16', '10', 'SILPH_CO_3F', '7 ; inaccessible')
+obj ('4', '2', 'SPRITE_LINK_RECEPTIONIST', 'STAY', 'DOWN', 'TEXT_SILPHCO1F_LINK_RECEPTIONIST')
+
+_SilphCo1FLinkReceptionistText::
+	text "Welcome!"
+
+	para "The PRESIDENT is"
+	line "in the boardroom"
+	cont "on 11F!"
+	done

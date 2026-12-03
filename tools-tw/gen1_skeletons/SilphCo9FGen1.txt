@@ -1,0 +1,73 @@
+; SilphCo9F -> SilphCo9FGen1  13x9 blocks
+warp ('14', '0', 'SILPH_CO_10F', '1')
+warp ('16', '0', 'SILPH_CO_8F', '1')
+warp ('18', '0', 'SILPH_CO_ELEVATOR', '1')
+warp ('9', '3', 'SILPH_CO_3F', '8')
+warp ('17', '15', 'SILPH_CO_5F', '5')
+obj ('3', '14', 'SPRITE_NURSE', 'STAY', 'DOWN', 'TEXT_SILPHCO9F_NURSE')
+obj ('2', '4', 'SPRITE_ROCKET', 'STAY', 'UP', 'TEXT_SILPHCO9F_ROCKET1', 'OPP_ROCKET', '37')
+obj ('21', '13', 'SPRITE_SCIENTIST', 'STAY', 'DOWN', 'TEXT_SILPHCO9F_SCIENTIST', 'OPP_SCIENTIST', '10')
+obj ('13', '16', 'SPRITE_ROCKET', 'STAY', 'UP', 'TEXT_SILPHCO9F_ROCKET2', 'OPP_ROCKET', '38')
+
+SilphCo9FNurseYouLookTiredText::
+	text "You look tired!"
+	line "You should take a"
+	cont "quick nap!"
+	prompt
+
+SilphCo9FNurseDontGiveUpText::
+	text "Don't give up!"
+	done
+
+SilphCo9FNurseThankYouText::
+	text "Thank you so"
+	line "much!"
+	done
+
+_SilphCo9FRocket1BattleText::
+	text "Your #MON seem"
+	line "to adore you, kid!"
+	done
+
+_SilphCo9FRocket1EndBattleText::
+	text "Ghaaah!"
+	prompt
+
+_SilphCo9FRocket1AfterBattleText::
+	text "If I had started"
+	line "as a trainer at"
+	cont "your age..."
+	done
+
+_SilphCo9FScientistBattleText::
+	text "Your #MON have"
+	line "weak points! I"
+	cont "can nail them!"
+	done
+
+_SilphCo9FScientistEndBattleText::
+	text "You"
+	line "hammered me!"
+	prompt
+
+_SilphCo9FScientistAfterBattleText::
+	text "Exploiting weak"
+	line "spots does work!"
+	cont "Think about"
+	cont "element types!"
+	done
+
+_SilphCo9FRocket2BattleText::
+	text "I am one of the 4"
+	line "ROCKET BROTHERS!"
+	done
+
+_SilphCo9FRocket2EndBattleText::
+	text "Warg!"
+	line "Brothers, I lost!"
+	prompt
+
+_SilphCo9FRocket2AfterBattleText::
+	text "My brothers will"
+	line "avenge me!"
+	done

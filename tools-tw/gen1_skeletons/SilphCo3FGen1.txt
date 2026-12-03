@@ -1,0 +1,62 @@
+; SilphCo3F -> SilphCo3FGen1  15x9 blocks
+warp ('26', '0', 'SILPH_CO_2F', '2')
+warp ('24', '0', 'SILPH_CO_4F', '1')
+warp ('20', '0', 'SILPH_CO_ELEVATOR', '1')
+warp ('23', '11', 'SILPH_CO_3F', '10')
+warp ('3', '3', 'SILPH_CO_5F', '6')
+warp ('3', '15', 'SILPH_CO_5F', '7')
+warp ('27', '3', 'SILPH_CO_2F', '4')
+warp ('3', '11', 'SILPH_CO_9F', '4')
+warp ('11', '11', 'SILPH_CO_7F', '5')
+warp ('27', '15', 'SILPH_CO_3F', '4')
+obj ('24', '8', 'SPRITE_SILPH_WORKER_M', 'STAY', 'NONE', 'TEXT_SILPHCO3F_SILPH_WORKER_M')
+obj ('20', '7', 'SPRITE_ROCKET', 'STAY', 'LEFT', 'TEXT_SILPHCO3F_ROCKET', 'OPP_ROCKET', '25')
+obj ('7', '9', 'SPRITE_SCIENTIST', 'STAY', 'DOWN', 'TEXT_SILPHCO3F_SCIENTIST', 'OPP_SCIENTIST', '4')
+obj ('8', '5', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SILPHCO3F_HYPER_POTION', 'HYPER_POTION')
+
+_SilphCo3FSilphWorkerMWhatShouldIDoText::
+	text "I work for SILPH."
+	line "What should I do?"
+	done
+
+_SilphCo3FSilphWorkerMYouSavedUsText::
+	text "<PLAYER>! You and"
+	line "your #MON"
+	cont "saved us!"
+	done
+
+_SilphCo3FRocketBattleText::
+	text "Quit messing with"
+	line "us, kid!"
+	done
+
+_SilphCo3FRocketEndBattleText::
+	text "I give"
+	line "up!"
+	prompt
+
+_SilphCo3FRocketAfterBattleText::
+	text "A hint? You can"
+	line "open doors with a"
+	cont "CARD KEY!"
+	done
+
+_SilphCo3FScientistBattleText::
+	text "I support TEAM"
+	line "ROCKET more than"
+	cont "I support SILPH!"
+	done
+
+_SilphCo3FScientistEndBattleText::
+	text "You"
+	line "really got me!"
+	prompt
+
+_SilphCo3FScientistAfterBattleText::
+	text "Humph..."
+
+	para "TEAM ROCKET said"
+	line "that if I helped"
+	cont "them, they'd let"
+	cont "me study #MON!"
+	done

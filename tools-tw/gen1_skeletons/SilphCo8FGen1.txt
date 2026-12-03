@@ -1,0 +1,69 @@
+; SilphCo8F -> SilphCo8FGen1  13x9 blocks
+warp ('16', '0', 'SILPH_CO_9F', '2')
+warp ('14', '0', 'SILPH_CO_7F', '1')
+warp ('18', '0', 'SILPH_CO_ELEVATOR', '1')
+warp ('3', '11', 'SILPH_CO_8F', '7')
+warp ('3', '15', 'SILPH_CO_2F', '5')
+warp ('11', '5', 'SILPH_CO_2F', '6')
+warp ('11', '9', 'SILPH_CO_8F', '4')
+obj ('4', '2', 'SPRITE_SILPH_WORKER_M', 'STAY', 'NONE', 'TEXT_SILPHCO8F_SILPH_WORKER_M')
+obj ('19', '2', 'SPRITE_ROCKET', 'STAY', 'LEFT', 'TEXT_SILPHCO8F_ROCKET1', 'OPP_ROCKET', '35')
+obj ('10', '2', 'SPRITE_SCIENTIST', 'STAY', 'DOWN', 'TEXT_SILPHCO8F_SCIENTIST', 'OPP_SCIENTIST', '9')
+obj ('12', '15', 'SPRITE_ROCKET', 'STAY', 'RIGHT', 'TEXT_SILPHCO8F_ROCKET2', 'OPP_ROCKET', '36')
+
+_SilphCo8FSilphWorkerMSilphIsFinishedText::
+	text "I wonder if SILPH"
+	line "is finished..."
+	done
+
+_SilphCo8FSilphWorkerMThanksForSavingUsText::
+	text "Thanks for saving"
+	line "us!"
+	done
+
+_SilphCo8FRocket1BattleText::
+	text "That's as far as"
+	line "you'll go!"
+	done
+
+_SilphCo8FRocket1EndBattleText::
+	text "Not"
+	line "enough grit!"
+	prompt
+
+_SilphCo8FRocket1AfterBattleText::
+	text "If you don't turn"
+	line "back, I'll call"
+	cont "for backup!"
+	done
+
+_SilphCo8FScientistBattleText::
+	text "You're causing us"
+	line "problems!"
+	done
+
+_SilphCo8FScientistEndBattleText::
+	text "Huh?"
+	line "I lost?"
+	prompt
+
+_SilphCo8FScientistAfterBattleText::
+	text "So, what do you"
+	line "think of SILPH"
+	cont "BUILDING's maze?"
+	done
+
+_SilphCo8FRocket2BattleText::
+	text "I am one of the 4"
+	line "ROCKET BROTHERS!"
+	done
+
+_SilphCo8FRocket2EndBattleText::
+	text "Whoo!"
+	line "Oh brothers!"
+	prompt
+
+_SilphCo8FRocket2AfterBattleText::
+	text "I'll leave you up"
+	line "to my brothers!"
+	done

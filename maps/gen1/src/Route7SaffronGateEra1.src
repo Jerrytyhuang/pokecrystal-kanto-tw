@@ -10,6 +10,9 @@ Route7SaffronGateEra1_MapScripts:
 Route7GateG1BlockScript:
 	checkevent EVENT_GAVE_GUARD_DRINK_G1
 	iftrue .pass
+	scall Route7GateG1TryDrinkScript
+	checkevent EVENT_GAVE_GUARD_DRINK_G1
+	iftrue .pass
 	turnobject PLAYER, UP
 	opentext
 	writetext Route7GateG1ThirstyText
@@ -24,9 +27,49 @@ Route7GateG1PushMovement:
 	step_end
 
 Route7GateG1GuardScript:
-	jumptextfaceplayer Route7GateG1ThirstyText
+	faceplayer
+	checkevent EVENT_GAVE_GUARD_DRINK_G1
+	iftrue .thanks
+	scall Route7GateG1TryDrinkScript
+	checkevent EVENT_GAVE_GUARD_DRINK_G1
+	iftrue .done
+	jumptext Route7GateG1ThirstyText
+.thanks
+	jumptext Route7GateG1ThanksText
+.done
+	end
 
-T Route7GateG1ThirstyText: 我正在站崗。|唉，好渴啊……|嗯？前面的路已經封鎖了，不能通過！
+Route7GateG1TryDrinkScript:
+	checkitem FRESH_WATER
+	iftrue .water
+	checkitem SODA_POP
+	iftrue .soda
+	checkitem LEMONADE
+	iftrue .lemonade
+	end
+.water
+	takeitem FRESH_WATER
+	sjump .give
+.soda
+	takeitem SODA_POP
+	sjump .give
+.lemonade
+	takeitem LEMONADE
+.give
+	opentext
+	writetext Route7GateG1ParchedText
+	promptbutton
+	writetext Route7GateG1GoThroughText
+	waitbutton
+	closetext
+	setevent EVENT_GAVE_GUARD_DRINK_G1
+	end
+
+T Route7GateG1ParchedText: 哇，小朋友！/我渴死了！|……/咦？這瓶飲料/要給我嗎？/哇，謝啦！
+T Route7GateG1GoThroughText: ……咕嚕，咕嚕……|……咕嘟……|你想去/金黃市的話……|……可以通過了。/我會分給其他/警衛喝的！
+T Route7GateG1ThanksText: 嗨，謝謝你的/冰涼飲料！
+
+T Route7GateG1ThirstyText: 我正在站崗。|不過好渴啊！|喂，等一下，/這條路/封鎖了。
 
 ;;TEXTS
 Route7SaffronGateEra1_MapEvents:

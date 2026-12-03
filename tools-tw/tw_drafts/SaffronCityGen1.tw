@@ -1,0 +1,57 @@
+@drop warp 4
+@drop SaffronCityG1MartSign
+@drop SaffronCityG1PokeCenterSign
+@flags EVENT_SAFFRON_ROCKETS_HIDDEN_G1 EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1Rocket1Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1Rocket2Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1Rocket3Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1Rocket4Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1Rocket5Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1Rocket6Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1Rocket7Script = EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+@objflag SaffronCityG1ScientistScript = EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1SilphWorkerMScript = EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1SilphWorkerFScript = EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1GentlemanScript = EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1PidgeotScript = EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1RockerScript = EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+@objflag SaffronCityG1Rocket8Script = EVENT_RESCUED_MR_FUJI_G1
+SaffronCityG1Rocket1Script = 你想幹嘛？/滾開啦！
+SaffronCityG1Rocket2Script = 老大說他要/佔領這座城市！
+SaffronCityG1Rocket3Script = 別擋路！
+SaffronCityG1Rocket4Script = 金黃市是/火箭隊的地盤！
+SaffronCityG1Rocket5Script = 做壞事讓我/覺得活著真好！
+SaffronCityG1Rocket6Script = 好痛！/走路看路啦！
+SaffronCityG1Rocket7Script = 只要控制了/西爾佛公司，/就能利用全世界的/寶可夢！
+SaffronCityG1ScientistScript = 你一個人就/打倒了火箭隊？/太厲害了！
+SaffronCityG1SilphWorkerMScript = 好耶！火箭隊/走了！/又可以安心/出門了！
+SaffronCityG1SilphWorkerFScript = 大家應該會/陸續回到/金黃市了吧。
+SaffronCityG1GentlemanScript = 我看到西爾佛公司/的新聞，就騎著/大比鳥飛來了。|已經結束了？/我錯過了/採訪的時機。
+SaffronCityG1PidgeotScript = 大比鳥：比比～！
+SaffronCityG1RockerScript = 我看到火箭隊/老大從西爾佛/公司大樓逃走了。
+SaffronCityG1Rocket8Script = 我是警衛。|可疑的小孩/不准進去！
+SaffronCityG1Sign = 金黃市/閃耀的金色/商業之城
+SaffronCityG1FightingDojoSign = 格鬥道場
+SaffronCityG1GymSign = 金黃市寶可夢道館/館主：娜姿|超能力寶可夢的/大師！
+SaffronCityG1TrainerTips1 = 訓練家小提示|萬靈藥能治好/睡眠、灼傷等/所有異常狀態。|雖然貴了一點，/但是比較方便。
+SaffronCityG1TrainerTips2 = 訓練家小提示|新產品超級球/捕獲率更高。|用在那些/難抓的寶可夢上/試試看吧。
+SaffronCityG1SilphCoSign = 西爾佛公司/辦公大樓
+SaffronCityG1MrPsychicsHouseSign = 超能力先生/的家
+SaffronCityG1SilphCoLatestProductSign = 西爾佛公司的/最新產品！|上市日期/未定……
+@raw
+SaffronCityG1MartSign:
+	jumpstd MartSignScript
+
+SaffronCityG1PokeCenterSign:
+	jumpstd PokecenterSignScript
+
+SaffronCityG1ObjectsCallback:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .freed
+	clearevent EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+	setevent EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+	endcallback
+.freed
+	setevent EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+	clearevent EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+	endcallback

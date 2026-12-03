@@ -1,0 +1,80 @@
+; SaffronCity -> SaffronCityGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _SaffronCityRocket9Text=.../Snore...|Hah! He's taking/a snooze!
+	object_const_def
+
+SaffronCityGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SaffronCityG1Rocket1Script: What do you want?/Get lost!
+NPC SaffronCityG1Rocket2Script: BOSS said he'll/take this town!
+NPC SaffronCityG1Rocket3Script: Get out of the/way!
+NPC SaffronCityG1Rocket4Script: SAFFRON belongs/to TEAM ROCKET!
+NPC SaffronCityG1Rocket5Script: Being evil makes/me feel so alive!
+NPC SaffronCityG1Rocket6Script: Ow! Watch where/you're walking!
+NPC SaffronCityG1Rocket7Script: With SILPH under/control, we can/exploit POKéMON/around the world!
+NPC SaffronCityG1ScientistScript: You beat TEAM/ROCKET all alone?/That's amazing!
+NPC SaffronCityG1SilphWorkerMScript: Yeah! TEAM ROCKET/is gone!/It's safe to go/out again!
+NPC SaffronCityG1SilphWorkerFScript: People should be/flocking back to/SAFFRON now.
+NPC SaffronCityG1GentlemanScript: I flew here on my/PIDGEOT when I/read about SILPH.|It's already over?/I missed the/media action.
+NPC SaffronCityG1PidgeotScript: PIDGEOT: Bi bibii!
+NPC SaffronCityG1RockerScript: I saw ROCKET/BOSS escaping/SILPH's building.
+NPC SaffronCityG1Rocket8Script: I'm a security/guard.|Suspicious kids I/don't allow in!
+SIGN SaffronCityG1Sign: SAFFRON CITY/Shining, Golden/Land of Commerce
+SIGN SaffronCityG1FightingDojoSign: FIGHTING DOJO
+SIGN SaffronCityG1GymSign: SAFFRON CITY/POKéMON GYM/LEADER: SABRINA|The Master of/Psychic POKéMON!
+; TODO scripted sign MartSignText: 
+SIGN SaffronCityG1MartSign: ?
+SIGN SaffronCityG1TrainerTips1: TRAINER TIPS|FULL HEAL cures/all ailments like/sleep and burns.|It costs a bit/more, but it's/more convenient.
+SIGN SaffronCityG1TrainerTips2: TRAINER TIPS|New GREAT BALL/offers improved/capture rates.|Try it on those/hard-to-catch/POKéMON.
+SIGN SaffronCityG1SilphCoSign: SILPH CO./OFFICE BUILDING
+; TODO scripted sign PokeCenterSignText: 
+SIGN SaffronCityG1PokeCenterSign: ?
+SIGN SaffronCityG1MrPsychicsHouseSign: MR.PSYCHIC's/HOUSE
+SIGN SaffronCityG1SilphCoLatestProductSign: SILPH's latest/product!|Release to be/determined...
+
+;;TEXTS
+SaffronCityGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  5, COPYCATS_HOUSE_1F, 1
+	warp_event 26,  3, FIGHTING_DOJO, 1
+	warp_event 34,  3, SAFFRON_GYM, 1
+	warp_event 13, 11, SAFFRON_PIDGEY_HOUSE, 1 ; TODO dest
+	warp_event 25, 11, SAFFRON_MART, 1
+	warp_event 18, 21, SILPH_CO_1F, 1
+	warp_event  9, 29, SAFFRON_POKECENTER_1F, 1
+	warp_event 29, 29, MR_PSYCHICS_HOUSE, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 17,  5, BGEVENT_READ, SaffronCityG1Sign
+	bg_event 27,  5, BGEVENT_READ, SaffronCityG1FightingDojoSign
+	bg_event 35,  5, BGEVENT_READ, SaffronCityG1GymSign
+	bg_event 26, 11, BGEVENT_READ, SaffronCityG1MartSign
+	bg_event 39, 19, BGEVENT_READ, SaffronCityG1TrainerTips1
+	bg_event  5, 21, BGEVENT_READ, SaffronCityG1TrainerTips2
+	bg_event 15, 21, BGEVENT_READ, SaffronCityG1SilphCoSign
+	bg_event 10, 29, BGEVENT_READ, SaffronCityG1PokeCenterSign
+	bg_event 27, 29, BGEVENT_READ, SaffronCityG1MrPsychicsHouseSign
+	bg_event  1, 19, BGEVENT_READ, SaffronCityG1SilphCoLatestProductSign
+
+	def_object_events
+	object_event  7,  6, SPRITE_ROCKET, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket1Script, -1
+	object_event 20,  8, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket2Script, -1
+	object_event 34,  4, SPRITE_ROCKET, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket3Script, -1
+	object_event 13, 12, SPRITE_ROCKET, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket4Script, -1
+	object_event 11, 25, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket5Script, -1
+	object_event 32, 13, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket6Script, -1
+	object_event 18, 30, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket7Script, -1
+	object_event  8, 14, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1ScientistScript, -1
+	object_event 23, 23, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1SilphWorkerMScript, -1
+	object_event 17, 30, SPRITE_TEACHER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1SilphWorkerFScript, -1
+	object_event 30, 12, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1GentlemanScript, -1
+	object_event 31, 12, SPRITE_BIRD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1PidgeotScript, -1
+	object_event 18,  8, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1RockerScript, -1
+	object_event 18, 22, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronCityG1Rocket8Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -246,6 +246,11 @@ def path_to_edge(g, start, edge: str, prefer_x=None, prefer_y=None):
         for x in range(tw):
             if g[y][x] in WALKABLE:
                 goals.append((x, y))
+    elif edge in ("E", "W"):
+        x = tw - 1 if edge == "E" else 0
+        for y in range(th):
+            if g[y][x] in WALKABLE:
+                goals.append((x, y))
     if not goals:
         return None, None
     if prefer_x is not None:

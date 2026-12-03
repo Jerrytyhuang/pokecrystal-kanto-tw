@@ -536,7 +536,8 @@
 	const EVENT_SZW_ITEM2_G1
 	const EVENT_SZW_ITEM3_G1
 	const EVENT_SZW_ITEM4_G1
-; Unused: next 137 events
+	const EVENT_BEAT_SILPH_GIOVANNI_G1
+; Unused: next 136 events
 
 	const_next 600
 ; Kurt Apricorn events
@@ -807,7 +808,9 @@
 	const EVENT_SZE_ITEM4_G1
 	const EVENT_GOT_HM03_G1
 	const EVENT_GOT_GOOD_ROD_G1
-; Unused: next 138 events
+	const EVENT_SAFFRON_ROCKETS_HIDDEN_G1
+	const EVENT_SAFFRON_CIVILIANS_HIDDEN_G1
+; Unused: next 136 events
 
 	const_next 1000
 ; Trainer flags
