@@ -10,7 +10,7 @@ if len(sys.argv) > 1 and sys.argv[1] == "--list":
 else:
     SEG_ONLY = False
 SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
-            "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne"]
+            "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -548,6 +548,125 @@ def seg5_ss_anne():
     need(p1.event_set("EVENT_SS_ANNE_LEFT_G1"), "the S.S. Anne has sailed")
     v.shot("r1_ss_anne_left")
     save("s28_ss_anne")
+
+
+def party_species():
+    n = s2.M(v.addr("wPartyCount"))
+    return [s2.M(v.addr("wPartySpecies") + i) for i in range(n)]
+
+
+def party_moves(slot):
+    base = v.addr("wPartyMon1") + 0x30 * slot
+    return [s2.M(base + 2 + i) for i in range(4)]
+
+
+def teach_hm(move_zh, move_id, slot, tag):
+    """Start -> Pack -> TM/HM pocket -> the HM teaching `move_zh` -> party slot `slot`."""
+    p1.settle(20)
+    v.tap("start", 4, 30); p1.settle(10)
+    need(p1.menu_select("背包"), "start menu: pack")
+    p1.settle(30)
+    for _ in range(6):
+        if s2._row_with_item(move_zh) is not None or any(move_zh in r for r in p1.screen_text()):
+            break
+        v.tap("right", 4, 30); p1.settle(10)
+    ty = next((y for y, r in enumerate(p1.screen_text()) if move_zh in r and y < 12), None)
+    need(ty is not None, f"{tag}: {move_zh} in the TM/HM pocket")
+    need(s2._cursor_to_row(ty), f"{tag}: cursor on {move_zh}")
+    v.shot(f"r1_{tag}_pocket")
+    v.tap("a", 4, 30)
+    for _ in range(60):
+        if v.yes_no_visible():
+            break
+        v.tap("a", 3, 12)
+    need(v.yes_no_visible(), f"{tag}: teach question")
+    v.tap("a", 4, 40); p1.settle(40)
+    for _ in range(slot):
+        v.tap("down", 4, 14)
+    v.shot(f"r1_{tag}_party")
+    v.tap("a", 4, 40)
+    for _ in range(80):
+        if move_id in party_moves(slot):
+            break
+        if v.yes_no_visible():
+            s2.handle_yes_no(tag)
+        v.tap("a", 3, 12)
+    need(move_id in party_moves(slot), f"{tag}: slot {slot} learned {move_zh} ({party_moves(slot)})")
+    for _ in range(16):
+        v.tap("b", 4, 16)
+        if p1.script_idle():
+            break
+    p1.settle(20)
+    log(f"{tag}: party slot {slot} knows {move_zh}")
+
+
+VG_TRAINERS = [
+    (0, 10, "SAILOR_VERMILION_GYM_G1", "EVENT_BEAT_VERMILION_GYM_TRAINER_2"),
+    (3, 8, "GUITARIST_VERMILION_GYM_G1", "EVENT_BEAT_VERMILION_GYM_TRAINER_1"),
+    (9, 6, "GENTLEMAN_VERMILION_GYM_G1", "EVENT_BEAT_VERMILION_GYM_TRAINER_0"),
+]
+
+
+def can_xy(i):
+    return 1 + 2 * (i // 3), 7 + 2 * (i % 3)
+
+
+def seg5_surge():
+    """HM01 (Cut) to Charmander, the Cut tree, the gym trainers, the trash-can locks, Lt. Surge
+    (Thunder Badge, TM24), then Officer Jenny's Squirtle."""
+    load("s28_ss_anne")
+    sp = party_species()
+    char = species_id("CHARMANDER")
+    need(char in sp, f"Charmander in the party {sp}")
+    teach_hm("居合斬", 15, sp.index(char), "teach_cut")       # CUT = $0f
+    enter_door(11, 3, "VERMILION_POKECENTER_1F")
+    heal_at_center("VERMILION_POKECENTER_1F", "VERMILION_CITY")
+    interact(15, 18, tag="vermilion cut tree")
+    v.tick(60)
+    v.shot("r1_vermilion_cut")
+    enter_door(12, 19, "VERMILION_GYM")
+    v.shot("r1_vermilion_gym")
+    follower_present("vermilion gym")
+    for x, y, const, flag in VG_TRAINERS:
+        if p1.event_set(flag):
+            continue
+        fight_trainer(x, y, const, flag, f"vermilion gym {const}")
+    s2.use_healing_items(0.6)
+    # the locks: the first is in an even can, the second next to it (read, not written)
+    for attempt in range(8):
+        if p1.event_set("EVENT_VERMILION_GYM_LOCK2_G1"):
+            break
+        first = s2.M(v.addr("wMobileTradeRoomSceneID"))
+        if first > 14:
+            interact(*can_xy(0), tag="trash can probe")
+            continue
+        interact(*can_xy(first), tag=f"trash can {first}")
+        need(p1.event_set("EVENT_VERMILION_GYM_LOCK1_G1"), f"first lock in can {first}")
+        v.shot("r1_gym_lock1")
+        second = s2.M(v.addr("wMobileBattleRoomSceneID")) & 0xf
+        interact(*can_xy(second), tag=f"trash can {second}")
+        log(f"trash cans: first {first}, second {second}, lock2={p1.event_set('EVENT_VERMILION_GYM_LOCK2_G1')}")
+    need(p1.event_set("EVENT_VERMILION_GYM_LOCK2_G1"), "both trash-can locks opened")
+    v.shot("r1_gym_door_open")
+    s2.use_healing_items(0.8)
+    n = len(STATS.get("trainer_log", []))
+    interact(5, 1, tag="surge")
+    mash_text(tag="surge")
+    got = battles_since(n)
+    need(got and got[0] == (1, species_id("RAICHU"), 28), f"Surge is Yellow's (L28 Raichu): {got[:1]}")
+    need(p1.event_set("EVENT_BEAT_SURGE_G1"), "Surge beaten")
+    need(p1.event_set("EVENT_GOT_TM24_SURGE"), "TM24 from Surge")
+    v.shot("r1_surge_after")
+    interact(4, 14, tag="vermilion gym guide")
+    v.walk_to(4, 16, timeout_repath=8)
+    need(push_until_map("down", "VERMILION_CITY", tries=4), "out of the gym")
+    v.tick(40)
+    n0 = s2.M(v.addr("wPartyCount"))
+    answer_yes_at(19, 15, "officer jenny squirtle")
+    need(p1.event_set("EVENT_GOT_SQUIRTLE_G1"), "Officer Jenny gave Squirtle")
+    need(s2.M(v.addr("wPartyCount")) == n0 + 1, "Squirtle joined the party")
+    v.shot("r1_jenny_squirtle")
+    save("s29_surge")
 
 
 if __name__ == "__main__":

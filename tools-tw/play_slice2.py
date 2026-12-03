@@ -111,6 +111,10 @@ def handle_yes_no(tag):
         STATS["learned"].append((party()[0], victim))
         log(f"  forgot move {victim} (slot {idx})")
         return
+    if "使用居合斬" in txt or "要收下" in txt:
+        log(f"field move / gift prompt: yes ({tag})")
+        v.tap("a", 4, 30)
+        return
     if "放棄學習" in txt:
         v.tap("a", 4, 30)
         return
