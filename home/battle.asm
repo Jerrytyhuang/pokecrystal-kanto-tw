@@ -95,6 +95,7 @@ UpdateBattleMonInParty::
 	ld a, [wCurBattleMon]
 
 UpdateBattleMon::
+	push af
 	ld hl, wPartyMon1Level
 	call GetPartyLocation
 
@@ -102,7 +103,10 @@ UpdateBattleMon::
 	ld e, l
 	ld hl, wBattleMonLevel
 	ld bc, wBattleMonMaxHP - wBattleMonLevel
-	jp CopyBytes
+	call CopyBytes
+	pop af
+	farcall PikachuPowerHPToParty ; Kanto TW: boosted Pikachu HP back to party scale
+	ret
 
 UpdateEnemyMonInParty::
 ; Update level, status, current HP

@@ -165,6 +165,49 @@ def exp_text_check():
         v.fail(f"stray/clipped tiles during EXP text: {box_orphans[:4]} {box_clipped[:4]}")
 
 
+def _w16(a):
+    return M(a) * 256 + M(a + 1)
+
+
+def pika_stat(base, dv, sexp, lv, hp=False):
+    r = 0
+    while r < 255 and r * r < sexp:
+        r += 1
+    v_ = ((base + dv) * 2 + r // 4) * lv // 100
+    return v_ + (lv + 10 if hp else 5)
+
+
+def pika_power_check():
+    """In battle: the player's own Pikachu fights with base 120 stats (battle copy only),
+    while its party struct keeps standard Pikachu stats.  Checked once per battle."""
+    if STATS.get("pika_checked") == STATS["battles"]:
+        return
+    STATS["pika_checked"] = STATS["battles"]
+    if M(A("wBattleMonSpecies")) != 0x19 or M(A("wCurBattleMon")) != 0:
+        return
+    pm = A("wPartyMon1")
+    d0, d1 = M(pm + 21), M(pm + 22)
+    atk, de, spd, spc = d0 >> 4, d0 & 15, d1 >> 4, d1 & 15
+    hpdv = ((atk & 1) << 3) | ((de & 1) << 2) | ((spd & 1) << 1) | (spc & 1)
+    sx = [_w16(pm + 11 + 2 * k) for k in range(5)]
+    lv = M(A("wBattleMonLevel"))
+    want = [pika_stat(120, hpdv, sx[0], lv, True), pika_stat(120, atk, sx[1], lv), pika_stat(120, de, sx[2], lv),
+            pika_stat(120, spd, sx[3], lv), pika_stat(120, spc, sx[4], lv), pika_stat(120, spc, sx[4], lv)]
+    bm = A("wBattleMonMaxHP")
+    got = [_w16(bm + 2 * k) for k in range(6)]
+    party_max = _w16(pm + 0x24)
+    std_max = pika_stat(35, hpdv, sx[0], M(pm + 31), True)
+    bhp, php = _w16(A("wBattleMonHP")), _w16(pm + 0x22)
+    if got != want:
+        v.fail(f"own Pikachu battle stats {got} != base-120 stats {want}")
+    if party_max != std_max:
+        v.fail(f"own Pikachu party max HP {party_max} is not the standard {std_max}")
+    if php and not (bhp >= 1 and abs(bhp * party_max - php * got[0]) <= got[0] + party_max):
+        v.fail(f"own Pikachu HP not scaled: battle {bhp}/{got[0]} party {php}/{party_max}")
+    STATS["pika_power_checks"] = STATS.get("pika_power_checks", 0) + 1
+    log(f"  pikachu power: battle stats {got} (party max HP {party_max}, HP {php} -> {bhp})")
+
+
 def fight_battle(timeout=40000, allow_loss=False):
     if not v.in_battle():
         return False
@@ -193,6 +236,7 @@ def fight_battle(timeout=40000, allow_loss=False):
                 v.fail("our Pokemon fainted")
             return True
         if p1.battle_menu_visible():
+            pika_power_check()
             if STATS["battles"] == 1 and shots == 0:
                 v.shot("s2_battle_menu"); p1.check_colour("gym battle pics", (0, 0, 160, 100), 200); p1.check_battle_pics("gym battle"); shots += 1
             elif STATS.get("after_move_colour") != STATS["battles"]:

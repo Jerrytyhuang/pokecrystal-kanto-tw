@@ -1429,6 +1429,7 @@ BattlemonRestoreHealth:
 	ld [wBattleMonHP], a
 	ld a, [hld]
 	ld [wBattleMonHP + 1], a
+	farcall PikachuPowerHPToBattle ; Kanto TW
 	ret
 
 HealStatus:

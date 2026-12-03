@@ -3898,6 +3898,7 @@ InitBattleMon:
 	ld de, wBattleMonNickname
 	ld bc, MON_NAME_LENGTH
 	call CopyBytes
+	farcall PikachuPowerStats ; Kanto TW: own Pikachu fights with base 120 stats
 	ld hl, wBattleMonAttack
 	ld de, wPlayerStats
 	ld bc, PARTYMON_STRUCT_LENGTH - MON_ATK
@@ -7321,11 +7322,11 @@ GiveExperiencePoints:
 	add hl, bc
 	ld a, [hl]
 	ld [wBattleMonLevel], a
+	farcall PikachuPowerStats ; Kanto TW: re-boost after a level-up
 	ld a, [wPlayerSubStatus5]
 	bit SUBSTATUS_TRANSFORMED, a
 	jr nz, .transformed
-	ld hl, MON_ATK
-	add hl, bc
+	ld hl, wBattleMonAttack
 	ld de, wPlayerStats
 	ld bc, PARTYMON_STRUCT_LENGTH - MON_ATK
 	call CopyBytes
