@@ -1,0 +1,17 @@
+@sprite TrainerRoute20G1B = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute20G1C = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute20G1D = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute20G1H = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute20G1I = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute20G1J = SPRITE_SWIMMER_GIRL
+TrainerRoute20G1A = 這裡的水/很淺。 || 嘩啦！ || 真希望我也能/騎著寶可夢。
+TrainerRoute20G1B = 雙子島是個/安靜的/度假地點！ || 住手啦！ || 這座島的地底/有個巨大的/洞窟。
+TrainerRoute20G1C = 我最愛和魚兒/一起漂浮了！ || 好痛！ || 要不要和我/一起漂浮？
+TrainerRoute20G1D = 你也是來/度假的嗎？ || 一點都/不留情！ || 雙子島以前/是一座島喔！
+TrainerRoute20G1E = 看看我/結實的身材！ || 弱爆了！ || 我應該鍛鍊/我的寶可夢，/而不是我自己！
+TrainerRoute20G1F = 你為什麼/騎著寶可夢？/你不會游泳嗎？ || 唉唷！/被魚雷打中了！ || 騎著寶可夢/看起來真好玩！
+TrainerRoute20G1G = 我騎著我的/鳥寶可夢/來到這裡！ || 喔/不！ || 我的鳥/沒辦法用飛翔/載我回去！
+TrainerRoute20G1H = 我男朋友送我/好大的珍珠！ || 別碰/我的珍珠！ || 我的珍珠放在/刺甲貝裡面/會變大嗎？
+TrainerRoute20G1I = 我是從紅蓮島/游過來的！ || 我/好失望！ || 紅蓮島上有棟/廢棄的洋館/被寶可夢佔據了！
+TrainerRoute20G1J = 西邊的紅蓮島/有一間寶可夢/研究所。 || 等一下！ || 紅蓮島是一座/火山島！
+Route20G1SeafoamIslandsSign = 雙子島

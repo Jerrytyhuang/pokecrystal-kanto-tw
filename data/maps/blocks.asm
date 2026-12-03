@@ -1092,7 +1092,7 @@ PewterMuseum2F_Blocks:
 	INCBIN "maps/gen1/PewterMuseum2F.blk"
 
 ; r1maps begin
-SECTION "R1 Map Blocks", ROMX
+SECTION "R1 Map Blocks 1", ROMX
 CeruleanCityGen1_Blocks:
 	INCBIN "maps/gen1/CeruleanCityGen1.blk"
 
@@ -1207,6 +1207,7 @@ RocketHideoutB4FGen1_Blocks:
 RocketHideoutElevatorGen1_Blocks:
 	INCBIN "maps/gen1/RocketHideoutElevatorGen1.blk"
 
+SECTION "R1 Map Blocks 2", ROMX
 PokemonTower1FGen1_Blocks:
 	INCBIN "maps/gen1/PokemonTower1FGen1.blk"
 
@@ -1339,6 +1340,7 @@ SilphCoElevatorGen1_Blocks:
 Route21Gen1_Blocks:
 	INCBIN "maps/gen1/Route21Gen1.blk"
 
+SECTION "R1 Map Blocks 3", ROMX
 CinnabarIslandGen1_Blocks:
 	INCBIN "maps/gen1/CinnabarIslandGen1.blk"
 
@@ -1362,4 +1364,26 @@ CinnabarLabGen1_Blocks:
 
 CinnabarLabFossilRoomGen1_Blocks:
 	INCBIN "maps/gen1/CinnabarLabFossilRoomGen1.blk"
+
+Route19Gen1_Blocks:
+	INCBIN "maps/gen1/Route19Gen1.blk"
+
+Route20Gen1_Blocks:
+	INCBIN "maps/gen1/Route20Gen1.blk"
+
+SeafoamIslands1FGen1_Blocks:
+	INCBIN "maps/gen1/SeafoamIslands1FGen1.blk"
+
+SeafoamIslandsB1FGen1_Blocks:
+	INCBIN "maps/gen1/SeafoamIslandsB1FGen1.blk"
+
+SeafoamIslandsB2FGen1_Blocks:
+	INCBIN "maps/gen1/SeafoamIslandsB2FGen1.blk"
+
+SeafoamIslandsB3FGen1_Blocks:
+	INCBIN "maps/gen1/SeafoamIslandsB3FGen1.blk"
+
+SeafoamIslandsB4FGen1_Blocks:
+	INCBIN "maps/gen1/SeafoamIslandsB4FGen1.blk"
+
 ; r1maps end

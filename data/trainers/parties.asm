@@ -1074,6 +1074,14 @@ BirdKeeperGroup:
 	db 28, DODUO
 	db -1 ; end
 
+	; BIRD_KEEPER_ROUTE20_G1G (round 1)
+	; yellow BirdKeeperData 11
+	db "小華@", TRAINERTYPE_NORMAL
+	db 30, FEAROW
+	db 30, FEAROW
+	db 30, PIDGEOTTO
+	db -1 ; end
+
 	; era1-gen end
 
 LassGroup:
@@ -1747,6 +1755,60 @@ BeautyGroup:
 	db "小慧@", TRAINERTYPE_NORMAL
 	db 29, BULBASAUR
 	db 29, IVYSAUR
+	db -1 ; end
+
+	; BEAUTY_ROUTE19_G1G (round 1)
+	; yellow BeautyData 12
+	db "小薇@", TRAINERTYPE_NORMAL
+	db 27, POLIWAG
+	db 27, GOLDEEN
+	db 27, SEAKING
+	db 27, GOLDEEN
+	db 27, POLIWAG
+	db -1 ; end
+
+	; BEAUTY_ROUTE19_G1H (round 1)
+	; yellow BeautyData 13
+	db "小美@", TRAINERTYPE_NORMAL
+	db 30, GOLDEEN
+	db 30, SEAKING
+	db -1 ; end
+
+	; BEAUTY_ROUTE19_G1J (round 1)
+	; yellow BeautyData 14
+	db "小芳@", TRAINERTYPE_NORMAL
+	db 29, STARYU
+	db 29, STARYU
+	db 29, STARYU
+	db -1 ; end
+
+	; BEAUTY_ROUTE20_G1B (round 1)
+	; yellow BeautyData 15
+	db "小薇@", TRAINERTYPE_NORMAL
+	db 30, SEADRA
+	db 30, HORSEA
+	db 30, SEADRA
+	db -1 ; end
+
+	; BEAUTY_ROUTE20_G1C (round 1)
+	; yellow BeautyData 6
+	db "小美@", TRAINERTYPE_NORMAL
+	db 35, SEAKING
+	db -1 ; end
+
+	; BEAUTY_ROUTE20_G1H (round 1)
+	; yellow BeautyData 7
+	db "小婷@", TRAINERTYPE_NORMAL
+	db 30, SHELLDER
+	db 30, SHELLDER
+	db 30, CLOYSTER
+	db -1 ; end
+
+	; BEAUTY_ROUTE20_G1J (round 1)
+	; yellow BeautyData 8
+	db "小琪@", TRAINERTYPE_NORMAL
+	db 31, POLIWAG
+	db 31, SEAKING
 	db -1 ; end
 
 	; era1-gen end
@@ -3092,6 +3154,84 @@ SwimmerMGroup:
 	db 32, POLIWHIRL
 	db 32, TENTACOOL
 	db 32, SEADRA
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1A (round 1)
+	; yellow SwimmerData 2
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 30, TENTACOOL
+	db 30, SHELLDER
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1B (round 1)
+	; yellow SwimmerData 3
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 29, GOLDEEN
+	db 29, HORSEA
+	db 29, STARYU
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1C (round 1)
+	; yellow SwimmerData 4
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 30, POLIWAG
+	db 30, POLIWHIRL
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1D (round 1)
+	; yellow SwimmerData 5
+	db "小華@", TRAINERTYPE_NORMAL
+	db 27, HORSEA
+	db 27, TENTACOOL
+	db 27, TENTACOOL
+	db 27, GOLDEEN
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1E (round 1)
+	; yellow SwimmerData 6
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 29, GOLDEEN
+	db 29, SHELLDER
+	db 29, SEAKING
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1F (round 1)
+	; yellow SwimmerData 7
+	db "小龍@", TRAINERTYPE_NORMAL
+	db 30, HORSEA
+	db 30, HORSEA
+	db -1 ; end
+
+	; SWIMMERM_ROUTE19_G1I (round 1)
+	; yellow SwimmerData 8
+	db "阿志@", TRAINERTYPE_NORMAL
+	db 27, TENTACOOL
+	db 27, TENTACOOL
+	db 27, STARYU
+	db 27, HORSEA
+	db 27, TENTACRUEL
+	db -1 ; end
+
+	; SWIMMERM_ROUTE20_G1A (round 1)
+	; yellow SwimmerData 9
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 31, SHELLDER
+	db 31, CLOYSTER
+	db -1 ; end
+
+	; SWIMMERM_ROUTE20_G1E (round 1)
+	; yellow SwimmerData 10
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 35, STARYU
+	db -1 ; end
+
+	; SWIMMERM_ROUTE20_G1F (round 1)
+	; yellow SwimmerData 11
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 28, HORSEA
+	db 28, HORSEA
+	db 28, SEADRA
+	db 28, HORSEA
 	db -1 ; end
 
 	; era1-gen end
@@ -4775,6 +4915,21 @@ PicnickerGroup:
 	db 29, BELLSPROUT
 	db 29, ODDISH
 	db 29, TANGELA
+	db -1 ; end
+
+	; PICNICKER_ROUTE20_G1D (round 1)
+	; yellow JrTrainerFData 24
+	db "小芳@", TRAINERTYPE_NORMAL
+	db 30, TENTACOOL
+	db 30, HORSEA
+	db 30, SEEL
+	db -1 ; end
+
+	; PICNICKER_ROUTE20_G1I (round 1)
+	; yellow JrTrainerFData 16
+	db "小雅@", TRAINERTYPE_NORMAL
+	db 31, GOLDEEN
+	db 31, SEAKING
 	db -1 ; end
 
 	; era1-gen end

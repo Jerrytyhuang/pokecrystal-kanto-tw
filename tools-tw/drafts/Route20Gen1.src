@@ -1,0 +1,47 @@
+; Route20 -> Route20Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route20Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute20G1A SWIMMERM SWIMMERM_ROUTE20_G1A EVENT_BEAT_ROUTE20_TRAINER_0_G1: The water is/shallow here. || Splash! || I wish I could/ride my POKéMON.
+TRAINER TrainerRoute20G1B BEAUTY BEAUTY_ROUTE20_G1B EVENT_BEAT_ROUTE20_TRAINER_1_G1: SEAFOAM is a/quiet getaway! || Quit it! || There's a huge/cavern underneath/this island.
+TRAINER TrainerRoute20G1C BEAUTY BEAUTY_ROUTE20_G1C EVENT_BEAT_ROUTE20_TRAINER_2_G1: I love floating/with the fishes! || Yowch! || Want to float/with me?
+TRAINER TrainerRoute20G1D PICNICKER PICNICKER_ROUTE20_G1D EVENT_BEAT_ROUTE20_TRAINER_3_G1: Are you on/vacation too? || No/mercy at all! || SEAFOAM used to/be one island!
+TRAINER TrainerRoute20G1E SWIMMERM SWIMMERM_ROUTE20_G1E EVENT_BEAT_ROUTE20_TRAINER_4_G1: Check out my buff/physique! || Wimpy! || I should've been/buffing up my/POKéMON, not me!
+TRAINER TrainerRoute20G1F SWIMMERM SWIMMERM_ROUTE20_G1F EVENT_BEAT_ROUTE20_TRAINER_5_G1: Why are you/riding a POKéMON?/Can't you swim? || Ouch!/Torpedoed! || Riding a POKéMON/sure looks fun!
+TRAINER TrainerRoute20G1G BIRD_KEEPER BIRD_KEEPER_ROUTE20_G1G EVENT_BEAT_ROUTE20_TRAINER_6_G1: I rode my bird/POKéMON here! || Oh/no! || My birds can't/FLY me back!
+TRAINER TrainerRoute20G1H BEAUTY BEAUTY_ROUTE20_G1H EVENT_BEAT_ROUTE20_TRAINER_7_G1: My boy friend gave/me big pearls! || Don't/touch my pearls! || Will my pearls/grow bigger/inside CLOYSTER?
+TRAINER TrainerRoute20G1I PICNICKER PICNICKER_ROUTE20_G1I EVENT_BEAT_ROUTE20_TRAINER_8_G1: I swam here from/CINNABAR ISLAND! || I'm/so disappointed! || POKéMON have/taken over an/abandoned mansion/on CINNABAR!
+TRAINER TrainerRoute20G1J BEAUTY BEAUTY_ROUTE20_G1J EVENT_BEAT_ROUTE20_TRAINER_9_G1: CINNABAR, in the/west, has a LAB/for POKéMON. || Wait! || CINNABAR is a /volcanic island!
+SIGN Route20G1SeafoamIslandsSign: SEAFOAM ISLANDS
+SIGN Route20G1SeafoamIslandsSign: SEAFOAM ISLANDS
+
+;;TEXTS
+Route20Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 48,  5, SEAFOAM_ISLANDS_1F_G1, 1
+	warp_event 58,  9, SEAFOAM_ISLANDS_1F_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 51,  7, BGEVENT_READ, Route20G1SeafoamIslandsSign
+	bg_event 57, 11, BGEVENT_READ, Route20G1SeafoamIslandsSign
+
+	def_object_events
+	object_event 87,  8, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1A, -1
+	object_event 68, 11, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1B, -1
+	object_event 45, 10, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerRoute20G1C, -1
+	object_event 55, 14, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1D, -1
+	object_event 38, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute20G1E, -1
+	object_event 87, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1F, -1
+	object_event 34,  9, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute20G1G, -1
+	object_event 25,  7, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1H, -1
+	object_event 24, 12, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute20G1I, -1
+	object_event 15,  8, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

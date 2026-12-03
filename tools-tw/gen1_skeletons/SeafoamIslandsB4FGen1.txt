@@ -1,0 +1,25 @@
+; SeafoamIslandsB4F -> SeafoamIslandsB4FGen1  15x9 blocks
+warp ('20', '17', 'SEAFOAM_ISLANDS_B3F', '6')
+warp ('21', '17', 'SEAFOAM_ISLANDS_B3F', '7')
+warp ('11', '7', 'SEAFOAM_ISLANDS_B3F', '2')
+warp ('25', '4', 'SEAFOAM_ISLANDS_B3F', '3')
+bg ('9', '15', 'TEXT_SEAFOAMISLANDSB4F_BOULDERS_SIGN')
+bg ('23', '1', 'TEXT_SEAFOAMISLANDSB4F_DANGER_SIGN')
+obj ('4', '15', 'SPRITE_BOULDER', 'STAY', 'NONE', 'TEXT_SEAFOAMISLANDSB4F_BOULDER1')
+obj ('5', '15', 'SPRITE_BOULDER', 'STAY', 'NONE', 'TEXT_SEAFOAMISLANDSB4F_BOULDER2')
+obj ('6', '1', 'SPRITE_BIRD', 'STAY', 'DOWN', 'TEXT_SEAFOAMISLANDSB4F_ARTICUNO', 'ARTICUNO', '50')
+
+_SeafoamIslandsB4FArticunoBattleText::
+	text "Gyaoo!@"
+	text_end
+
+_SeafoamIslandsB4FBouldersSignText::
+	text "Boulders might"
+	line "change the flow"
+	cont "of water!"
+	done
+
+_SeafoamIslandsB4FDangerSignText::
+	text "DANGER"
+	line "Fast current!"
+	done

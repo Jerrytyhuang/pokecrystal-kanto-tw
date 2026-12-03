@@ -1,0 +1,11 @@
+; SeafoamIslands1F -> SeafoamIslands1FGen1  15x9 blocks
+warp ('4', '17', 'LAST_MAP', '1')
+warp ('5', '17', 'LAST_MAP', '1')
+warp ('26', '17', 'LAST_MAP', '2')
+warp ('27', '17', 'LAST_MAP', '2')
+warp ('7', '5', 'SEAFOAM_ISLANDS_B1F', '2')
+warp ('25', '3', 'SEAFOAM_ISLANDS_B1F', '7')
+warp ('23', '15', 'SEAFOAM_ISLANDS_B1F', '5')
+obj ('18', '10', 'SPRITE_BOULDER', 'STAY', 'BOULDER_MOVEMENT_BYTE_2', 'TEXT_SEAFOAMISLANDS1F_BOULDER1')
+obj ('26', '7', 'SPRITE_BOULDER', 'STAY', 'BOULDER_MOVEMENT_BYTE_2', 'TEXT_SEAFOAMISLANDS1F_BOULDER2')
+

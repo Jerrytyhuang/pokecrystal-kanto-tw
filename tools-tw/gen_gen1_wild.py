@@ -46,6 +46,11 @@ TABLES = [  # (yellow file, crystal map const)
     ("PokemonMansion2F", "POKEMON_MANSION_2F_G1"),
     ("PokemonMansion3F", "POKEMON_MANSION_3F_G1"),
     ("PokemonMansionB1F", "POKEMON_MANSION_B1F_G1"),
+    ("SeafoamIslands1F", "SEAFOAM_ISLANDS_1F_G1"),
+    ("SeafoamIslandsB1F", "SEAFOAM_ISLANDS_B1F_G1"),
+    ("SeafoamIslandsB2F", "SEAFOAM_ISLANDS_B2F_G1"),
+    ("SeafoamIslandsB3F", "SEAFOAM_ISLANDS_B3F_G1"),
+    ("SeafoamIslandsB4F", "SEAFOAM_ISLANDS_B4F_G1"),
 ]
 
 

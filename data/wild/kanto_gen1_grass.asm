@@ -1012,6 +1012,146 @@ KantoGen1GrassWildMons:
 	db 24, DITTO
 	db 18, DITTO
 	end_grass_wildmons
+
+	def_grass_wildmons SEAFOAM_ISLANDS_1F_G1 ; yellow SeafoamIslands1F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 18, ZUBAT
+	db 25, KRABBY
+	db 27, KRABBY
+	db 27, ZUBAT
+	db 36, ZUBAT
+	db 30, SLOWPOKE
+	db 27, GOLBAT
+	; day
+	db 18, ZUBAT
+	db 25, KRABBY
+	db 27, KRABBY
+	db 27, ZUBAT
+	db 36, ZUBAT
+	db 30, SLOWPOKE
+	db 27, GOLBAT
+	; nite
+	db 18, ZUBAT
+	db 25, KRABBY
+	db 27, KRABBY
+	db 27, ZUBAT
+	db 36, ZUBAT
+	db 30, SLOWPOKE
+	db 27, GOLBAT
+	end_grass_wildmons
+
+	def_grass_wildmons SEAFOAM_ISLANDS_B1F_G1 ; yellow SeafoamIslandsB1F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 27, ZUBAT
+	db 26, KRABBY
+	db 36, ZUBAT
+	db 28, KRABBY
+	db 27, GOLBAT
+	db 18, ZUBAT
+	db 22, SEEL
+	; day
+	db 27, ZUBAT
+	db 26, KRABBY
+	db 36, ZUBAT
+	db 28, KRABBY
+	db 27, GOLBAT
+	db 18, ZUBAT
+	db 22, SEEL
+	; nite
+	db 27, ZUBAT
+	db 26, KRABBY
+	db 36, ZUBAT
+	db 28, KRABBY
+	db 27, GOLBAT
+	db 18, ZUBAT
+	db 22, SEEL
+	end_grass_wildmons
+
+	def_grass_wildmons SEAFOAM_ISLANDS_B2F_G1 ; yellow SeafoamIslandsB2F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 27, ZUBAT
+	db 27, KRABBY
+	db 36, ZUBAT
+	db 27, GOLBAT
+	db 28, KINGLER
+	db 29, KRABBY
+	db 31, SLOWBRO
+	; day
+	db 27, ZUBAT
+	db 27, KRABBY
+	db 36, ZUBAT
+	db 27, GOLBAT
+	db 28, KINGLER
+	db 29, KRABBY
+	db 31, SLOWBRO
+	; nite
+	db 27, ZUBAT
+	db 27, KRABBY
+	db 36, ZUBAT
+	db 27, GOLBAT
+	db 28, KINGLER
+	db 29, KRABBY
+	db 31, SLOWBRO
+	end_grass_wildmons
+
+	def_grass_wildmons SEAFOAM_ISLANDS_B3F_G1 ; yellow SeafoamIslandsB3F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 27, GOLBAT
+	db 36, ZUBAT
+	db 29, KRABBY
+	db 27, ZUBAT
+	db 30, KINGLER
+	db 31, KRABBY
+	db 28, DEWGONG
+	; day
+	db 27, GOLBAT
+	db 36, ZUBAT
+	db 29, KRABBY
+	db 27, ZUBAT
+	db 30, KINGLER
+	db 31, KRABBY
+	db 28, DEWGONG
+	; nite
+	db 27, GOLBAT
+	db 36, ZUBAT
+	db 29, KRABBY
+	db 27, ZUBAT
+	db 30, KINGLER
+	db 31, KRABBY
+	db 28, DEWGONG
+	end_grass_wildmons
+
+	def_grass_wildmons SEAFOAM_ISLANDS_B4F_G1 ; yellow SeafoamIslandsB4F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 36, GOLBAT
+	db 36, ZUBAT
+	db 30, KRABBY
+	db 32, KINGLER
+	db 28, SEEL
+	db 27, GOLBAT
+	db 30, DEWGONG
+	; day
+	db 36, GOLBAT
+	db 36, ZUBAT
+	db 30, KRABBY
+	db 32, KINGLER
+	db 28, SEEL
+	db 27, GOLBAT
+	db 30, DEWGONG
+	; nite
+	db 36, GOLBAT
+	db 36, ZUBAT
+	db 30, KRABBY
+	db 32, KINGLER
+	db 28, SEEL
+	db 27, GOLBAT
+	db 30, DEWGONG
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

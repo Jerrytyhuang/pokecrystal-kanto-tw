@@ -100,7 +100,18 @@ def main():
     var = var.replace("\tdb 0 ; end", f"\t{B}\n" + "\n".join(var_entries) + f"\n\t{E}\n\tdb 0 ; end")
     var = var.rstrip("\n") + f"\n{B}\n" + "\n".join(var_headers) + f"\n{E}\n"
     attrs = attrs.rstrip("\n") + f"\n\n{B}\n" + "\n\n".join(at) + f"\n{E}\n"
-    blocks = blocks.rstrip("\n") + f"\n\n{B}\nSECTION \"R1 Map Blocks\", ROMX\n" + "\n".join(bl) + f"{E}\n"
+    # several floating sections (one big section no longer fits any single bank)
+    chunks, cur, size = [], [], 0
+    for b in bl:
+        f = ROOT / re.search(r'INCBIN "([^"]+)"', b).group(1)
+        n = f.stat().st_size if f.exists() else 0
+        if cur and size + n > 6000:
+            chunks.append(cur); cur, size = [], 0
+        cur.append(b); size += n
+    if cur:
+        chunks.append(cur)
+    body = "".join(f"SECTION \"R1 Map Blocks {i + 1}\", ROMX\n" + "\n".join(c) + "\n" for i, c in enumerate(chunks))
+    blocks = blocks.rstrip("\n") + f"\n\n{B}\n" + body + f"{E}\n"
     scripts = scripts.rstrip("\n") + f"\n\n{B}\n" + "\n".join(sc) + f"{E}\n"
     write("constants/map_constants.asm", mc)
     write("data/maps/maps.asm", maps)

@@ -206,6 +206,11 @@ ENDM
 	map_const CINNABAR_LAB_G1, 9, 4 ; round 1 only
 	map_const CINNABAR_LAB_FOSSIL_ROOM_G1, 4, 4 ; round 1 only
 	map_const CINNABAR_MART_G1, 6, 4 ; round 1 only
+	map_const SEAFOAM_ISLANDS_1F_G1, 15, 9 ; round 1 only
+	map_const SEAFOAM_ISLANDS_B1F_G1, 15, 9 ; round 1 only
+	map_const SEAFOAM_ISLANDS_B2F_G1, 15, 9 ; round 1 only
+	map_const SEAFOAM_ISLANDS_B3F_G1, 15, 9 ; round 1 only
+	map_const SEAFOAM_ISLANDS_B4F_G1, 15, 9 ; round 1 only
 	; r1maps end
 	endgroup
 
@@ -678,4 +683,6 @@ ENDM
 	era_variant_const ROUTE_21_GEN1, ROUTE_21, 10, 45
 	era_variant_const CINNABAR_ISLAND_GEN1, CINNABAR_ISLAND, 10, 9
 	era_variant_const DIGLETTS_CAVE_ERA1, DIGLETTS_CAVE, 10, 18
+	era_variant_const ROUTE_19_GEN1, ROUTE_19, 10, 27
+	era_variant_const ROUTE_20_GEN1, ROUTE_20, 50, 9
 ; r1maps end

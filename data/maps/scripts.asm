@@ -884,4 +884,25 @@ INCLUDE "maps/gen1/CinnabarMartGen1.asm"
 
 SECTION "R1 Map DiglettsCaveEra1", ROMX
 INCLUDE "maps/gen1/DiglettsCaveEra1.asm"
+
+SECTION "R1 Map Route19Gen1", ROMX
+INCLUDE "maps/gen1/Route19Gen1.asm"
+
+SECTION "R1 Map Route20Gen1", ROMX
+INCLUDE "maps/gen1/Route20Gen1.asm"
+
+SECTION "R1 Map SeafoamIslands1FGen1", ROMX
+INCLUDE "maps/gen1/SeafoamIslands1FGen1.asm"
+
+SECTION "R1 Map SeafoamIslandsB1FGen1", ROMX
+INCLUDE "maps/gen1/SeafoamIslandsB1FGen1.asm"
+
+SECTION "R1 Map SeafoamIslandsB2FGen1", ROMX
+INCLUDE "maps/gen1/SeafoamIslandsB2FGen1.asm"
+
+SECTION "R1 Map SeafoamIslandsB3FGen1", ROMX
+INCLUDE "maps/gen1/SeafoamIslandsB3FGen1.asm"
+
+SECTION "R1 Map SeafoamIslandsB4FGen1", ROMX
+INCLUDE "maps/gen1/SeafoamIslandsB4FGen1.asm"
 ; r1maps end

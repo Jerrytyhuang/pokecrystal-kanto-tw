@@ -310,6 +310,7 @@ DEF Route12SuperRodHouseEra1_Blocks EQUS "Route12SuperRodHouse_Blocks"
 	map_attributes Route15Gate2FGen1, ROUTE_15_GATE_2F_G1, $00
 
 	map_attributes FuchsiaCityGen1, FUCHSIA_CITY_GEN1, $0f
+	connection south, Route19Gen1, ROUTE_19_GEN1, 5
 	connection east, Route15Gen1, ROUTE_15_GEN1, 4
 
 	map_attributes FuchsiaGymGen1, FUCHSIA_GYM_GEN1, $03
@@ -394,7 +395,7 @@ DEF SafariZoneSecretHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
 
 	map_attributes CinnabarIslandGen1, CINNABAR_ISLAND_GEN1, $43
 	connection north, Route21Gen1, ROUTE_21_GEN1, 0
-	connection east, Route20, ROUTE_20, 0
+	connection east, Route20Gen1, ROUTE_20_GEN1, 0
 
 	map_attributes PokemonMansion1FGen1, POKEMON_MANSION_1F_G1, $00
 
@@ -417,4 +418,22 @@ DEF CinnabarMartGen1_Blocks EQUS "FuchsiaMart_Blocks"
 DEF DiglettsCaveEra1_Blocks EQUS "DiglettsCave_Blocks"
 
 	map_attributes DiglettsCaveEra1, DIGLETTS_CAVE_ERA1, $00
+
+	map_attributes Route19Gen1, ROUTE_19_GEN1, $43
+	connection north, FuchsiaCityGen1, FUCHSIA_CITY_GEN1, -5
+	connection west, Route20Gen1, ROUTE_20_GEN1, 18
+
+	map_attributes Route20Gen1, ROUTE_20_GEN1, $43
+	connection west, CinnabarIslandGen1, CINNABAR_ISLAND_GEN1, 0
+	connection east, Route19Gen1, ROUTE_19_GEN1, -18
+
+	map_attributes SeafoamIslands1FGen1, SEAFOAM_ISLANDS_1F_G1, $7d
+
+	map_attributes SeafoamIslandsB1FGen1, SEAFOAM_ISLANDS_B1F_G1, $7d
+
+	map_attributes SeafoamIslandsB2FGen1, SEAFOAM_ISLANDS_B2F_G1, $7d
+
+	map_attributes SeafoamIslandsB3FGen1, SEAFOAM_ISLANDS_B3F_G1, $7d
+
+	map_attributes SeafoamIslandsB4FGen1, SEAFOAM_ISLANDS_B4F_G1, $7d
 ; r1maps end

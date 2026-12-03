@@ -1,0 +1,46 @@
+; Route20 -> Route20Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route20Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute20G1A SWIMMERM SWIMMERM_ROUTE20_G1A EVENT_BEAT_ROUTE20_TRAINER_0_G1: 這裡的水/很淺。 || 嘩啦！ || 真希望我也能/騎著寶可夢。
+TRAINER TrainerRoute20G1B BEAUTY BEAUTY_ROUTE20_G1B EVENT_BEAT_ROUTE20_TRAINER_1_G1: 雙子島是個/安靜的/度假地點！ || 住手啦！ || 這座島的地底/有個巨大的/洞窟。
+TRAINER TrainerRoute20G1C BEAUTY BEAUTY_ROUTE20_G1C EVENT_BEAT_ROUTE20_TRAINER_2_G1: 我最愛和魚兒/一起漂浮了！ || 好痛！ || 要不要和我/一起漂浮？
+TRAINER TrainerRoute20G1D PICNICKER PICNICKER_ROUTE20_G1D EVENT_BEAT_ROUTE20_TRAINER_3_G1: 你也是來/度假的嗎？ || 一點都/不留情！ || 雙子島以前/是一座島喔！
+TRAINER TrainerRoute20G1E SWIMMERM SWIMMERM_ROUTE20_G1E EVENT_BEAT_ROUTE20_TRAINER_4_G1: 看看我/結實的身材！ || 弱爆了！ || 我應該鍛鍊/我的寶可夢，/而不是我自己！
+TRAINER TrainerRoute20G1F SWIMMERM SWIMMERM_ROUTE20_G1F EVENT_BEAT_ROUTE20_TRAINER_5_G1: 你為什麼/騎著寶可夢？/你不會游泳嗎？ || 唉唷！/被魚雷打中了！ || 騎著寶可夢/看起來真好玩！
+TRAINER TrainerRoute20G1G BIRD_KEEPER BIRD_KEEPER_ROUTE20_G1G EVENT_BEAT_ROUTE20_TRAINER_6_G1: 我騎著我的/鳥寶可夢/來到這裡！ || 喔/不！ || 我的鳥/沒辦法用飛翔/載我回去！
+TRAINER TrainerRoute20G1H BEAUTY BEAUTY_ROUTE20_G1H EVENT_BEAT_ROUTE20_TRAINER_7_G1: 我男朋友送我/好大的珍珠！ || 別碰/我的珍珠！ || 我的珍珠放在/刺甲貝裡面/會變大嗎？
+TRAINER TrainerRoute20G1I PICNICKER PICNICKER_ROUTE20_G1I EVENT_BEAT_ROUTE20_TRAINER_8_G1: 我是從紅蓮島/游過來的！ || 我/好失望！ || 紅蓮島上有棟/廢棄的洋館/被寶可夢佔據了！
+TRAINER TrainerRoute20G1J BEAUTY BEAUTY_ROUTE20_G1J EVENT_BEAT_ROUTE20_TRAINER_9_G1: 西邊的紅蓮島/有一間寶可夢/研究所。 || 等一下！ || 紅蓮島是一座/火山島！
+SIGN Route20G1SeafoamIslandsSign: 雙子島
+
+;;TEXTS
+Route20Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 48,  5, SEAFOAM_ISLANDS_1F_G1, 1
+	warp_event 58,  9, SEAFOAM_ISLANDS_1F_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 51,  7, BGEVENT_READ, Route20G1SeafoamIslandsSign
+	bg_event 57, 11, BGEVENT_READ, Route20G1SeafoamIslandsSign
+
+	def_object_events
+	object_event 87,  8, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1A, -1
+	object_event 68, 11, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1B, -1
+	object_event 45, 10, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerRoute20G1C, -1
+	object_event 55, 14, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1D, -1
+	object_event 38, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute20G1E, -1
+	object_event 87, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1F, -1
+	object_event 34,  9, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute20G1G, -1
+	object_event 25,  7, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1H, -1
+	object_event 24, 12, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute20G1I, -1
+	object_event 15,  8, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute20G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

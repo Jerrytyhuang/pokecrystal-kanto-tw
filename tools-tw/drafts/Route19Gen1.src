@@ -1,0 +1,44 @@
+; Route19 -> Route19Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route19Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute19G1A SWIMMERM SWIMMERM_ROUTE19_G1A EVENT_BEAT_ROUTE19_TRAINER_0_G1: Have to warm up/before my swim! || All/warmed up! || Thanks, kid! I'm/ready for a swim!
+TRAINER TrainerRoute19G1B SWIMMERM SWIMMERM_ROUTE19_G1B EVENT_BEAT_ROUTE19_TRAINER_1_G1: Wait! You'll have/a heart attack! || Ooh!/That's chilly! || Watch out for/TENTACOOL!
+TRAINER TrainerRoute19G1C SWIMMERM SWIMMERM_ROUTE19_G1C EVENT_BEAT_ROUTE19_TRAINER_2_G1: I love swimming!/What about you? || Belly/flop! || I can beat POKéMON/at swimming!
+TRAINER TrainerRoute19G1D SWIMMERM SWIMMERM_ROUTE19_G1D EVENT_BEAT_ROUTE19_TRAINER_3_G1: What's beyond the/horizon? || Glub! || I see a couple of/islands!
+TRAINER TrainerRoute19G1E SWIMMERM SWIMMERM_ROUTE19_G1E EVENT_BEAT_ROUTE19_TRAINER_4_G1: I tried diving/for POKéMON, but/it was a no go! || Help! || You have to fish/for sea POKéMON!
+TRAINER TrainerRoute19G1F SWIMMERM SWIMMERM_ROUTE19_G1F EVENT_BEAT_ROUTE19_TRAINER_5_G1: I look at the/sea to forget! || Ooh!/Traumatic! || I'm looking at the/sea to forget!
+TRAINER TrainerRoute19G1G BEAUTY BEAUTY_ROUTE19_G1G EVENT_BEAT_ROUTE19_TRAINER_6_G1: Oh, I just love/your ride! Can I/have it if I win? || Oh!/I lost! || It's still a long/way to go to/SEAFOAM ISLANDS.
+TRAINER TrainerRoute19G1H BEAUTY BEAUTY_ROUTE19_G1H EVENT_BEAT_ROUTE19_TRAINER_7_G1: Swimming's great!/Sunburns aren't! || Shocker! || My boy friend/wanted to swim to/SEAFOAM ISLANDS.
+TRAINER TrainerRoute19G1I SWIMMERM SWIMMERM_ROUTE19_G1I EVENT_BEAT_ROUTE19_TRAINER_8_G1: These waters are/treacherous! || Ooh!/Dangerous! || I got a cramp!/Glub, glub...
+TRAINER TrainerRoute19G1J BEAUTY BEAUTY_ROUTE19_G1J EVENT_BEAT_ROUTE19_TRAINER_9_G1: I swam here, but/I'm tired. || I'm/exhausted... || LAPRAS is so big,/it must keep you/dry on water.
+SIGN Route19G1Sign: SEA ROUTE 19/FUCHSIA CITY -/SEAFOAM ISLANDS
+
+;;TEXTS
+Route19Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5,  9, SUMMER_BEACH_HOUSE, 1 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 11, 11, BGEVENT_READ, Route19G1Sign
+
+	def_object_events
+	object_event  9,  7, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1A, -1
+	object_event 12,  9, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1B, -1
+	object_event 13, 25, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute19G1C, -1
+	object_event  4, 27, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1D, -1
+	object_event 16, 31, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1E, -1
+	object_event  9, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1F, -1
+	object_event  8, 43, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute19G1G, -1
+	object_event 11, 43, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1H, -1
+	object_event  9, 42, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1I, -1
+	object_event 10, 44, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute19G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

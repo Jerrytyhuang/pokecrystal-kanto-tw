@@ -2005,3 +2005,12 @@
 	charmap "鄙", $08, $e1
 	charmap "釘", $08, $e2
 	charmap "鑲", $08, $e3
+	charmap "廢", $08, $e4
+	charmap "據", $08, $e5
+	charmap "段", $08, $e6
+	charmap "湍", $08, $e7
+	charmap "疲", $08, $e8
+	charmap "臟", $08, $e9
+	charmap "薇", $08, $ea
+	charmap "鍊", $08, $eb
+	charmap "鍛", $08, $ec

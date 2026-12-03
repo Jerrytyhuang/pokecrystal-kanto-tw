@@ -1,0 +1,15 @@
+@drop warp 1
+@sprite TrainerRoute19G1G = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute19G1H = SPRITE_SWIMMER_GIRL
+@sprite TrainerRoute19G1J = SPRITE_SWIMMER_GIRL
+TrainerRoute19G1A = 游泳之前/得先暖身！ || 暖身/完成！ || 謝啦，小朋友！/我準備好/去游泳了！
+TrainerRoute19G1B = 等等！/你會心臟病/發作的！ || 喔！/好冰！ || 小心/瑪瑙水母！
+TrainerRoute19G1C = 我最愛游泳了！/你呢？ || 肚子/拍到水了！ || 比游泳的話/我可以贏過/寶可夢！
+TrainerRoute19G1D = 地平線的另一邊/有什麼呢？ || 咕嚕！ || 我看到/幾座小島！
+TrainerRoute19G1E = 我試著潛水/抓寶可夢，/結果不行！ || 救命！ || 海裡的寶可夢/要用釣的啦！
+TrainerRoute19G1F = 我看著大海/想要忘掉一切！ || 喔！/心靈創傷！ || 我正看著大海/想要忘掉一切！
+TrainerRoute19G1G = 喔，我好喜歡/你騎的寶可夢！/我贏了能給我嗎？ || 喔！/我輸了！ || 到雙子島/還有好長一段/路喔。
+TrainerRoute19G1H = 游泳很棒！/曬傷就不棒了！ || 嚇死人！ || 我男朋友/想游到/雙子島去。
+TrainerRoute19G1I = 這片海域/很危險！ || 喔！/好危險！ || 我抽筋了！/咕嚕，咕嚕……
+TrainerRoute19G1J = 我游到這裡，/可是好累。 || 我/筋疲力盡了…… || 拉普拉斯那麼大，/騎在上面一定/不會弄濕吧。
+Route19G1Sign = 水路１９號/淺紅市－/雙子島

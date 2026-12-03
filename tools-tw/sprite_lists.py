@@ -33,7 +33,7 @@ OUTDOOR = {
     "SAFFRON": ["Route5", "SaffronCity", "Route5Gen1", "SaffronCityGen1"],
     "FUCHSIA": ["Route13", "Route14", "Route15", "FuchsiaCity", "Route13Gen1", "Route14Gen1", "Route15Gen1",
                 "FuchsiaCityGen1", "SafariZoneCenterGen1", "SafariZoneEastGen1", "SafariZoneNorthGen1", "SafariZoneWestGen1"],
-    "CINNABAR": ["Route19", "Route20", "Route21", "CinnabarIsland", "Route21Gen1", "CinnabarIslandGen1"],
+    "CINNABAR": ["Route19", "Route20", "Route21", "CinnabarIsland", "Route21Gen1", "CinnabarIslandGen1", "Route19Gen1", "Route20Gen1"],
     "VERMILION": ["Route6", "Route11", "VermilionCity", "Route6Gen1", "VermilionCityGen1", "Route11Gen1"],
 }
 

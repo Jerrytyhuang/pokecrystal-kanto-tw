@@ -115,6 +115,7 @@ PewterGroupSprites:
 
 CinnabarGroupSprites:
 	db SPRITE_PIKACHU
+	db SPRITE_COOLTRAINER_M
 	db SPRITE_TEACHER
 	db SPRITE_FISHER
 	db SPRITE_YOUNGSTER
@@ -128,7 +129,6 @@ CinnabarGroupSprites:
 	db SPRITE_LASS
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
-	db 0
 	db 0
 	db 0
 	db 0

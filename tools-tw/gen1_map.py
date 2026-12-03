@@ -128,6 +128,13 @@ MAPS = {
     "CinnabarGym": ("CinnabarGymGen1", "facility", "edges"),
     "CinnabarLab": ("CinnabarLabGen1", "lab", "edges"),
     "CinnabarLabFossilRoom": ("CinnabarLabFossilRoomGen1", "lab", "edges"),
+    "Route19": ("Route19Gen1", "overworld", "outdoor"),
+    "Route20": ("Route20Gen1", "overworld", "outdoor"),
+    "SeafoamIslands1F": ("SeafoamIslands1FGen1", "cavern", "edges"),
+    "SeafoamIslandsB1F": ("SeafoamIslandsB1FGen1", "cavern", "edges"),
+    "SeafoamIslandsB2F": ("SeafoamIslandsB2FGen1", "cavern", "edges"),
+    "SeafoamIslandsB3F": ("SeafoamIslandsB3FGen1", "cavern", "edges"),
+    "SeafoamIslandsB4F": ("SeafoamIslandsB4FGen1", "cavern", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 
