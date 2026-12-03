@@ -937,9 +937,7 @@ def seg2_sweep():
         v.shot(f"s2_sweep_{const.lower()}")
         n_talk += len(live_npcs())
         talk_everyone(const.lower())
-        if not p1.walk_off_robust("S", tries=8):
-            v.fail(f"leave {const}, at {v.loc()}")
-        need(v.loc()[0:2] == key("VIRIDIAN_CITY"), f"back in Viridian from {const}, got {v.loc()}")
+        exit_bottom("VIRIDIAN_CITY", xs=(3, 2, 4))
         v.tick(60)
         follower_check("after " + const)
         for sx, sy in signs[:3]:
@@ -961,9 +959,7 @@ def seg2_sweep():
     v.shot("s2_sweep_blues_house")
     n_talk += len(live_npcs())
     talk_everyone("blues house")
-    if not p1.walk_off_robust("S", tries=8):
-        v.fail(f"leave Blues House, at {v.loc()}")
-    need(v.loc()[0:2] == key("PALLET_TOWN"), f"back in Pallet, got {v.loc()}")
+    exit_bottom("PALLET_TOWN", xs=(3, 2, 4))
     v.tick(60)
     follower_check("after BLUES_HOUSE")
     for sx, sy, tag in ((7, 9, "pallet sign"), (3, 5, "reds sign"), (13, 13, "lab sign"), (11, 5, "blues sign")):
