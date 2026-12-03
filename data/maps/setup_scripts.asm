@@ -80,6 +80,7 @@ MapSetupScript_BadWarp:
 
 MapSetupScript_Connection:
 	mapsetup SuspendMapAnims
+	mapsetup SaveConnectionMapGroup
 	mapsetup EnterMapConnection
 	mapsetup LoadMapAttributes
 	mapsetup HandleNewMap
@@ -87,6 +88,7 @@ MapSetupScript_Connection:
 	mapsetup LoadBlockData
 	mapsetup LoadMapTileset
 	mapsetup SaveScreen
+	mapsetup RefreshSpritesOnGroupChange
 	mapsetup LoadMapObjects
 	mapsetup FadeToMapMusic
 	mapsetup LoadMapPalettes

@@ -83,6 +83,28 @@ LoadMapObjects:
 	farcall InitFollowerPikachu
 	ret
 
+SaveConnectionMapGroup:
+; Kanto TW: remember the group we leave (hUnusedByte is otherwise only zeroed by CheckMenuOW).
+	ld a, [wMapGroup]
+	ldh [hUnusedByte], a
+	ret
+
+RefreshSpritesOnGroupChange:
+; Crystal never reloads sprite graphics on a map connection, so every group's outdoor sprite
+; list had to cover its neighbours. Round 1 (Gen 1 Kanto) connects outdoor maps of many
+; groups, so in era 1 the sprites are reloaded when a connection changes the map group.
+; The follower Pikachu is first in every round-1 list, so its VRAM slot does not move.
+	ld a, [wKantoEra]
+	cp KANTO_ERA_GSC
+	ret nc
+	ld a, [wMapGroup]
+	ld b, a
+	ldh a, [hUnusedByte]
+	cp b
+	ret z
+	farcall RefreshSprites
+	ret
+
 MapSetup_DummyFunction: ; unreferenced
 	ret
 
