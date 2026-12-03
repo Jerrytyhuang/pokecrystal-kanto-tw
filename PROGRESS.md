@@ -44,15 +44,21 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 7. Routes 19-21, Seafoam, Cinnabar (Mansion, Secret Key, lab), Blaine — TODO
 8. Follower Pikachu like Yellow (added 12:27): talking to it shows the emotion picture box with its
    animation and plays a mood-dependent cry; happiness/mood logic recreated from pret pokeyellow
-   (no SnDream/TomJinW code), state kept PKHeX-clean — TODO
+   (no SnDream/TomJinW code), state kept PKHeX-clean — DONE (76ba72f, 28085da). A next to the
+   follower talks to it (CheckFacingObject fallback). Test: tools-tw/test_pikachu_talk.py (37 happiness/
+   mood/status cases, docs-tw/pikachu_talk_matrix.png). Mood byte wTWPikaMood is WRAM only (not saved;
+   0 = unset -> $80 neutral), happiness = Crystal MON_HAPPINESS. Map-specific emotions (Tower SCARED,
+   Fan Club, Bill) TODO: PikachuMapSpecificEmotion table is empty. Thunderbolt = SFX only (no flash).
 9. Yellow Pikachu PCM voice samples ported from pret pokeyellow audio source (not a ROM), played on
    interaction by mood, optionally as the battle cry of the PLAYER's Pikachu only (enemy, trainer and wild
    Pikachu keep the synthesized Crystal cry). PCM is large: Plan A (strip mobile) before
-   any 4 MB decision (which needs the owner) — TODO
+   any 4 MB decision (which needs the owner) — DONE: 24 clips via tools-tw/wav2pcm.py (own converter,
+   output identical to pret's), player in ROM0 PlayPikachuPCMClip; own Pikachu's send-out (clip 11 / 37
+   asleep) and faint (clip 4) cries, others keep Crystal cries. Battle path verified in full runs.
 10. Player's own Pikachu: base 120 in all six stats IN BATTLE ONLY (added 12:29). Party/save keep
    standard Pikachu stats (PKHeX-legal); battle stats recomputed from base 120 + DVs + stat exp +
    level on send-out; HP scaled consistently on entry/exit. Enemy/wild Pikachu unchanged; summary
-   screen standard. Needs a harness test — TODO
+   screen standard. DONE (eb4bdf7); harness pika_power_check in every play_slice2 battle.
 11. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
 
 ## Tools added this milestone
@@ -66,8 +72,8 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
 ## Next steps
-- Full runs on /workspace/ktw-work/r1d.gbc: PyBoy /tmp/r1d_pb.log (states /workspace/ktw-states-r1d),
-  mGBA /tmp/r1d_mg.log (states /workspace/ktw-states-r1d-mg). Resume with KTW_FROM=<segment>.
+- Full runs on /workspace/ktw-work/r1m.gbc: PyBoy /tmp/r1m_pb.log (states /workspace/ktw-states-r1m).
+  Resume with KTW_FROM=<segment>.
 - Harness seg5_route5_6 / seg5_vermilion / seg5_ss_anne written, untested; seg5_surge TODO (teach Cut
   through the TM/HM pocket, Cut the tree, trash cans, Surge).
 - Segment 3 (Routes 9/10, Rock Tunnel, Lavender) onward.
@@ -110,3 +116,7 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   play_slice2 battle (r1h PyBoy: OK so far).
 - 12:50 Pikachu PCM plan: 25 cries referenced by Yellow's emotions/pic scripts/battle (ids 1-6, 9-11, 13,
   15, 18-20, 25, 26, 29, 31, 33-35, 37-40) = ~101 KB; fits without Plan A.
+- 13:00 Follower talk fixes: picture-box state moved out of the WRAM0 "Miscellaneous" union (it overlapped
+  wSurroundingTiles and corrupted the map) into "Miscellaneous WRAM 1"; text-mode transfer like OpenText
+  (Reanchor, MenuBox, HDMA, hWY=$90); portrait palette written into wBGPals2 slot 7 and restored.
+  Matrix test OK. Harness: Pewter Mart now Yellow stock -> buy Potions. Fresh full run r1m started.
