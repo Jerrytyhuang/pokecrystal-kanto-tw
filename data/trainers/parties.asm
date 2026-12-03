@@ -233,6 +233,16 @@ Rival1Group:
 	db 25, EEVEE
 	db -1 ; end
 
+	; RIVAL1_SILPH_G1 (round 1)
+	; yellow Rival2Data 5
+	db "?@", TRAINERTYPE_NORMAL
+	db 38, SANDSLASH
+	db 35, NINETALES
+	db 37, CLOYSTER
+	db 35, KADABRA
+	db 40, JOLTEON
+	db -1 ; end
+
 	; era1-gen end
 
 PokemonProfGroup:
@@ -409,6 +419,87 @@ ScientistGroup:
 	db "RICH@", TRAINERTYPE_MOVES
 	db 30, PORYGON,    CONVERSION, CONVERSION2, RECOVER, TRI_ATTACK
 	db -1 ; end
+
+	; era1-gen begin
+	; SCIENTIST_SILPH2_G1A (round 1)
+	; yellow ScientistData 2
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 26, GRIMER
+	db 26, WEEZING
+	db 26, KOFFING
+	db 26, WEEZING
+	db -1 ; end
+
+	; SCIENTIST_SILPH2_G1B (round 1)
+	; yellow ScientistData 3
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 28, MAGNEMITE
+	db 28, VOLTORB
+	db 28, MAGNETON
+	db -1 ; end
+
+	; SCIENTIST_SILPH3_G1B (round 1)
+	; yellow ScientistData 4
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 29, ELECTRODE
+	db 29, WEEZING
+	db -1 ; end
+
+	; SCIENTIST_SILPH4_G1B (round 1)
+	; yellow ScientistData 5
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 33, ELECTRODE
+	db -1 ; end
+
+	; SCIENTIST_SILPH5_G1B (round 1)
+	; yellow ScientistData 6
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 26, MAGNETON
+	db 26, KOFFING
+	db 26, WEEZING
+	db 26, MAGNEMITE
+	db -1 ; end
+
+	; SCIENTIST_SILPH6_G1B (round 1)
+	; yellow ScientistData 7
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 25, VOLTORB
+	db 25, KOFFING
+	db 25, MAGNETON
+	db 25, MAGNEMITE
+	db 25, KOFFING
+	db -1 ; end
+
+	; SCIENTIST_SILPH7_G1B (round 1)
+	; yellow ScientistData 8
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 29, ELECTRODE
+	db 29, MUK
+	db -1 ; end
+
+	; SCIENTIST_SILPH8_G1B (round 1)
+	; yellow ScientistData 9
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 29, GRIMER
+	db 29, ELECTRODE
+	db -1 ; end
+
+	; SCIENTIST_SILPH9_G1B (round 1)
+	; yellow ScientistData 10
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 28, VOLTORB
+	db 28, KOFFING
+	db 28, MAGNETON
+	db -1 ; end
+
+	; SCIENTIST_SILPH10_G1B (round 1)
+	; yellow ScientistData 11
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 29, MAGNEMITE
+	db 29, KOFFING
+	db -1 ; end
+
+	; era1-gen end
 
 ErikaGroup:
 	; ERIKA (1)
@@ -2069,6 +2160,145 @@ GruntMGroup:
 	db 21, ZUBAT
 	db -1 ; end
 
+	; GRUNTM_SILPH2_G1C (round 1)
+	; yellow RocketData 23
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, CUBONE
+	db 29, ZUBAT
+	db -1 ; end
+
+	; GRUNTM_SILPH2_G1D (round 1)
+	; yellow RocketData 24
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 25, GOLBAT
+	db 25, ZUBAT
+	db 25, ZUBAT
+	db 25, RATICATE
+	db 25, ZUBAT
+	db -1 ; end
+
+	; GRUNTM_SILPH3_G1A (round 1)
+	; yellow RocketData 25
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 28, RATICATE
+	db 28, HYPNO
+	db 28, RATICATE
+	db -1 ; end
+
+	; GRUNTM_SILPH4_G1A (round 1)
+	; yellow RocketData 26
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 29, MACHOP
+	db 29, DROWZEE
+	db -1 ; end
+
+	; GRUNTM_SILPH4_G1C (round 1)
+	; yellow RocketData 27
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 28, EKANS
+	db 28, ZUBAT
+	db 28, CUBONE
+	db -1 ; end
+
+	; GRUNTM_SILPH5_G1A (round 1)
+	; yellow RocketData 28
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 33, ARBOK
+	db -1 ; end
+
+	; GRUNTM_SILPH5_G1D (round 1)
+	; yellow RocketData 29
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 33, HYPNO
+	db -1 ; end
+
+	; GRUNTM_SILPH6_G1A (round 1)
+	; yellow RocketData 30
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 29, MACHOP
+	db 29, MACHOKE
+	db -1 ; end
+
+	; GRUNTM_SILPH6_G1C (round 1)
+	; yellow RocketData 31
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 28, ZUBAT
+	db 28, ZUBAT
+	db 28, GOLBAT
+	db -1 ; end
+
+	; GRUNTM_SILPH7_G1A (round 1)
+	; yellow RocketData 32
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 26, RATICATE
+	db 26, ARBOK
+	db 26, KOFFING
+	db 26, GOLBAT
+	db -1 ; end
+
+	; GRUNTM_SILPH7_G1C (round 1)
+	; yellow RocketData 33
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, CUBONE
+	db 29, CUBONE
+	db -1 ; end
+
+	; GRUNTM_SILPH7_G1D (round 1)
+	; yellow RocketData 34
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 29, SANDSHREW
+	db 29, SANDSLASH
+	db -1 ; end
+
+	; GRUNTM_SILPH8_G1A (round 1)
+	; yellow RocketData 35
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 26, RATICATE
+	db 26, ZUBAT
+	db 26, GOLBAT
+	db 26, RATTATA
+	db -1 ; end
+
+	; GRUNTM_SILPH8_G1C (round 1)
+	; yellow RocketData 36
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 28, WEEZING
+	db 28, GOLBAT
+	db 28, KOFFING
+	db -1 ; end
+
+	; GRUNTM_SILPH9_G1A (round 1)
+	; yellow RocketData 37
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 28, DROWZEE
+	db 28, GRIMER
+	db 28, MACHOP
+	db -1 ; end
+
+	; GRUNTM_SILPH9_G1C (round 1)
+	; yellow RocketData 38
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 28, GOLBAT
+	db 28, DROWZEE
+	db 28, HYPNO
+	db -1 ; end
+
+	; GRUNTM_SILPH10_G1A (round 1)
+	; yellow RocketData 39
+	db "阿忠@", TRAINERTYPE_NORMAL
+	db 33, MACHOKE
+	db -1 ; end
+
+	; GRUNTM_SILPH11_G1B (round 1)
+	; yellow RocketData 40
+	db "阿輝@", TRAINERTYPE_NORMAL
+	db 25, RATTATA
+	db 25, RATTATA
+	db 25, ZUBAT
+	db 25, RATTATA
+	db 25, EKANS
+	db -1 ; end
+
 	; era1-gen end
 
 GentlemanGroup:
@@ -2172,6 +2402,19 @@ SabrinaGroup:
 	db 46, MR__MIME,   BARRIER, REFLECT, BATON_PASS, PSYCHIC_M
 	db 48, ALAKAZAM,   RECOVER, FUTURE_SIGHT, PSYCHIC_M, REFLECT
 	db -1 ; end
+
+INCLUDE "data/trainers/generated/sabrina_rematch.asm"
+
+	; era1-gen begin
+	; SABRINA_GEN1 (round 1)
+	; yellow SabrinaData 1
+	db "娜姿@", TRAINERTYPE_MOVES
+	db 50, ABRA, FLASH, NO_MOVE, NO_MOVE, NO_MOVE
+	db 50, KADABRA, KINESIS, RECOVER, PSYCHIC_M, PSYWAVE
+	db 50, ALAKAZAM, PSYWAVE, RECOVER, PSYCHIC_M, REFLECT
+	db -1 ; end
+
+	; era1-gen end
 
 BugCatcherGroup:
 	; BUG_CATCHER (1)
@@ -3787,6 +4030,13 @@ JugglerGroup:
 	db 34, HYPNO
 	db -1 ; end
 
+	; JUGGLER_SILPH5_G1C (round 1)
+	; yellow JugglerData 1
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, KADABRA
+	db 29, MR__MIME
+	db -1 ; end
+
 	; era1-gen end
 
 BlackbeltGroup:
@@ -3910,6 +4160,23 @@ ExecutiveMGroup:
 	db 27, WEEZING
 	db -1 ; end
 
+	; GIOVANNI_SILPH (round 1)
+	; yellow GiovanniData 2
+	db "坂木@", TRAINERTYPE_NORMAL
+	db 37, NIDORINO
+	db 35, PERSIAN
+	db 37, RHYHORN
+	db 41, NIDOQUEEN
+	db -1 ; end
+
+	; JESSIE_JAMES_SILPH (round 1)
+	; yellow RocketData 45
+	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db 31, WEEZING
+	db 31, ARBOK
+	db 31, MEOWTH
+	db -1 ; end
+
 	; era1-gen end
 
 PsychicGroup:
@@ -3983,6 +4250,39 @@ PsychicGroup:
 	db 29, DROWZEE
 	db 33, HYPNO
 	db -1 ; end
+
+	; era1-gen begin
+	; PSYCHIC_T_SGYM_G1C (round 1)
+	; yellow PsychicData 1
+	db "小誠@", TRAINERTYPE_NORMAL
+	db 31, KADABRA
+	db 31, SLOWPOKE
+	db 31, MR__MIME
+	db 31, KADABRA
+	db -1 ; end
+
+	; PSYCHIC_T_SGYM_G1E (round 1)
+	; yellow PsychicData 2
+	db "阿彬@", TRAINERTYPE_NORMAL
+	db 34, MR__MIME
+	db 34, KADABRA
+	db -1 ; end
+
+	; PSYCHIC_T_SGYM_G1G (round 1)
+	; yellow PsychicData 3
+	db "小斌@", TRAINERTYPE_NORMAL
+	db 33, SLOWPOKE
+	db 33, SLOWPOKE
+	db 33, SLOWBRO
+	db -1 ; end
+
+	; PSYCHIC_T_SGYM_G1H (round 1)
+	; yellow PsychicData 4
+	db "小俊@", TRAINERTYPE_NORMAL
+	db 38, SLOWBRO
+	db -1 ; end
+
+	; era1-gen end
 
 PicnickerGroup:
 	; PICNICKER (1)
@@ -4715,6 +5015,27 @@ MediumGroup:
 	; yellow ChannelerData 21
 	db "桃子@", TRAINERTYPE_NORMAL
 	db 24, GASTLY
+	db -1 ; end
+
+	; MEDIUM_SGYM_G1B (round 1)
+	; yellow ChannelerData 22
+	db "小真@", TRAINERTYPE_NORMAL
+	db 34, GASTLY
+	db 34, HAUNTER
+	db -1 ; end
+
+	; MEDIUM_SGYM_G1D (round 1)
+	; yellow ChannelerData 23
+	db "小青@", TRAINERTYPE_NORMAL
+	db 38, HAUNTER
+	db -1 ; end
+
+	; MEDIUM_SGYM_G1F (round 1)
+	; yellow ChannelerData 24
+	db "小蓉@", TRAINERTYPE_NORMAL
+	db 33, GASTLY
+	db 33, GASTLY
+	db 33, HAUNTER
 	db -1 ; end
 
 	; era1-gen end

@@ -100,8 +100,10 @@ DEF CeruleanBikeShopGen1_Blocks EQUS "GoldenrodBikeShop_Blocks"
 
 	map_attributes Route5Gen1, ROUTE_5_GEN1, $0a
 	connection north, CeruleanCityGen1, CERULEAN_CITY_GEN1, -5
+	connection south, SaffronCityGen1, SAFFRON_CITY_GEN1, -5
 
 	map_attributes Route6Gen1, ROUTE_6_GEN1, $0f
+	connection north, SaffronCityGen1, SAFFRON_CITY_GEN1, -5
 	connection south, VermilionCityGen1, VERMILION_CITY_GEN1, -5
 
 DEF Route5SaffronGateEra1_Blocks EQUS "Route5SaffronGate_Blocks"
@@ -207,12 +209,14 @@ DEF PewterMartEra1_Blocks EQUS "PewterMart_Blocks"
 
 	map_attributes Route7Gen1, ROUTE_7_GEN1, $0f
 	connection west, CeladonCityGen1, CELADON_CITY_GEN1, -4
+	connection east, SaffronCityGen1, SAFFRON_CITY_GEN1, -4
 
 DEF Route7SaffronGateEra1_Blocks EQUS "Route7SaffronGate_Blocks"
 
 	map_attributes Route7SaffronGateEra1, ROUTE_7_SAFFRON_GATE_ERA1, $00
 
 	map_attributes Route8Gen1, ROUTE_8_GEN1, $2c
+	connection west, SaffronCityGen1, SAFFRON_CITY_GEN1, -4
 	connection east, LavenderTownGen1, LAVENDER_TOWN_GEN1, 0
 
 DEF Route8SaffronGateEra1_Blocks EQUS "Route8SaffronGate_Blocks"
@@ -351,4 +355,36 @@ DEF FuchsiaGoodRodHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
 DEF SafariZoneSecretHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
 
 	map_attributes SafariZoneSecretHouseGen1, SAFARI_ZONE_SECRET_HOUSE_G1, $00
+
+	map_attributes SaffronCityGen1, SAFFRON_CITY_GEN1, $0f
+	connection north, Route5Gen1, ROUTE_5_GEN1, 5
+	connection south, Route6Gen1, ROUTE_6_GEN1, 5
+	connection west, Route7Gen1, ROUTE_7_GEN1, 4
+	connection east, Route8Gen1, ROUTE_8_GEN1, 4
+
+	map_attributes SaffronGymGen1, SAFFRON_GYM_GEN1, $2e
+
+	map_attributes SilphCo1FGen1, SILPH_CO_1F_GEN1, $00
+
+	map_attributes SilphCo2FGen1, SILPH_CO_2F_G1, $00
+
+	map_attributes SilphCo3FGen1, SILPH_CO_3F_G1, $00
+
+	map_attributes SilphCo4FGen1, SILPH_CO_4F_G1, $00
+
+	map_attributes SilphCo5FGen1, SILPH_CO_5F_G1, $00
+
+	map_attributes SilphCo6FGen1, SILPH_CO_6F_G1, $00
+
+	map_attributes SilphCo7FGen1, SILPH_CO_7F_G1, $00
+
+	map_attributes SilphCo8FGen1, SILPH_CO_8F_G1, $00
+
+	map_attributes SilphCo9FGen1, SILPH_CO_9F_G1, $00
+
+	map_attributes SilphCo10FGen1, SILPH_CO_10F_G1, $00
+
+	map_attributes SilphCo11FGen1, SILPH_CO_11F_G1, $00
+
+	map_attributes SilphCoElevatorGen1, SILPH_CO_ELEVATOR_G1, $00
 ; r1maps end

@@ -1,0 +1,55 @@
+; SilphCo6F -> SilphCo6FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SilphCo6FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo6FSilphWorkerM1Text: The ROCKETs came/and took over the/building! ## Well, better get/back to work!
+NPC SilphCo6FG1SilphWorkerM1Script: The ROCKETs came/and took over the/building!
+; TODO scripted SilphCo6FSilphWorkerM2Text: Oh dear, oh dear./Help me please! ## We got engaged!/Heheh!
+NPC SilphCo6FG1SilphWorkerM2Script: Oh dear, oh dear./Help me please!
+; TODO scripted SilphCo6FSilphWorkerF1Text: Look at him! He's/such a coward! ## I feel so sorry/for him, I have/to marry him!
+NPC SilphCo6FG1SilphWorkerF1Script: Look at him! He's/such a coward!
+; TODO scripted SilphCo6FSilphWorkerF2Text: TEAM ROCKET is/trying to conquer/the world with/POKéMON! ## TEAM ROCKET ran/because of you!
+NPC SilphCo6FG1SilphWorkerF2Script: TEAM ROCKET is/trying to conquer/the world with/POKéMON!
+; TODO scripted SilphCo6FSilphWorkerM3Text: They must have/targeted SILPH/for our POKéMON/products. ## Come work for/SILPH when you/get older!
+NPC SilphCo6FG1SilphWorkerM3Script: They must have/targeted SILPH/for our POKéMON/products.
+TRAINER TrainerSilphCo6FG1A GRUNTM GRUNTM_SILPH6_G1A EVENT_BEAT_SILPH6_TRAINER_0_G1: I am one of the 4/ROCKET BROTHERS! || Flame/out! || No matter!/My brothers will/avenge me!
+TRAINER TrainerSilphCo6FG1B SCIENTIST SCIENTIST_SILPH6_G1B EVENT_BEAT_SILPH6_TRAINER_1_G1: That rotten/PRESIDENT!|He shouldn't have/sent me to the/TIKSI BRANCH! || Shoot! || TIKSI BRANCH?/It's in Russian/no man's land!
+TRAINER TrainerSilphCo6FG1C GRUNTM GRUNTM_SILPH6_G1C EVENT_BEAT_SILPH6_TRAINER_2_G1: You dare betray/TEAM ROCKET? || You/traitor! || If you stand for/justice, you/betray evil!
+SilphCo6FG1Item1:
+	itemball HP_UP
+
+SilphCo6FG1Item2:
+	itemball X_ACCURACY
+
+
+;;TEXTS
+SilphCo6FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16,  0, SILPH_CO_7F_G1, 2
+	warp_event 14,  0, SILPH_CO_5F_G1, 1
+	warp_event 18,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  3,  3, SILPH_CO_4F_G1, 5
+	warp_event 23,  3, SILPH_CO_2F_G1, 7
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 10,  6, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo6FG1SilphWorkerM1Script, -1
+	object_event 20,  6, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo6FG1SilphWorkerM2Script, -1
+	object_event 21,  6, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo6FG1SilphWorkerF1Script, -1
+	object_event 11, 10, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo6FG1SilphWorkerF2Script, -1
+	object_event 18, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo6FG1SilphWorkerM3Script, -1
+	object_event 17,  3, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo6FG1A, -1
+	object_event  7,  8, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo6FG1B, -1
+	object_event 14, 15, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo6FG1C, -1
+	object_event  3, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo6FG1Item1, EVENT_SILPH6_ITEM1_G1
+	object_event  2, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo6FG1Item2, EVENT_SILPH6_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

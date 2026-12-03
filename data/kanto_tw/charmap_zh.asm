@@ -1951,3 +1951,36 @@
 	charmap "隱", $08, $ab
 	charmap "題", $08, $ac
 	charmap "驅", $08, $ad
+	charmap "佔", $08, $ae
+	charmap "併", $08, $af
+	charmap "俄", $08, $b0
+	charmap "兵", $08, $b1
+	charmap "叛", $08, $b2
+	charmap "婚", $08, $b3
+	charmap "嫁", $08, $b4
+	charmap "征", $08, $b5
+	charmap "忠", $08, $b6
+	charmap "惹", $08, $b7
+	charmap "拯", $08, $b8
+	charmap "控", $08, $b9
+	charmap "援", $08, $ba
+	charmap "擬", $08, $bb
+	charmap "棟", $08, $bc
+	charmap "涼", $08, $bd
+	charmap "游", $08, $be
+	charmap "熄", $08, $bf
+	charmap "爬", $08, $c0
+	charmap "盤", $08, $c1
+	charmap "社", $08, $c2
+	charmap "禁", $08, $c3
+	charmap "竄", $08, $c4
+	charmap "負", $08, $c5
+	charmap "賓", $08, $c6
+	charmap "趴", $08, $c7
+	charmap "邪", $08, $c8
+	charmap "飲", $08, $c9
+	charmap "馴", $08, $ca
+	charmap "俊", $08, $cb
+	charmap "彬", $08, $cc
+	charmap "斌", $08, $cd
+	charmap "蓉", $08, $ce

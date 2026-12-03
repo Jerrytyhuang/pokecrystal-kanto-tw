@@ -1,0 +1,116 @@
+; SilphCo2F -> SilphCo2FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SilphCo2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, SilphCo2FG1DoorsCallback
+
+TRAINER TrainerSilphCo2FG1A SCIENTIST SCIENTIST_SILPH2_G1A EVENT_BEAT_SILPH2_TRAINER_0_G1: 救命啊！/我是西爾佛公司的/員工。 || 你怎麼/知道我是/火箭隊的？ || 我同時在/西爾佛公司和/火箭隊工作！
+TRAINER TrainerSilphCo2FG1B SCIENTIST SCIENTIST_SILPH2_G1B EVENT_BEAT_SILPH2_TRAINER_1_G1: 這裡禁止進入！/回家去吧！ || 你很/厲害。 || 你解得開/這裡的迷宮嗎？
+TRAINER TrainerSilphCo2FG1C GRUNTM GRUNTM_SILPH2_G1C EVENT_BEAT_SILPH2_TRAINER_2_G1: 小孩子/不准進來！ || 好強！ || 菱形的地板/是傳送板！|那可是/高科技的/傳送裝置！
+TRAINER TrainerSilphCo2FG1D GRUNTM GRUNTM_SILPH2_G1D EVENT_BEAT_SILPH2_TRAINER_3_G1: 喂，小鬼！/你在這裡/做什麼？ || 我搞砸了！ || 西爾佛公司/將會被/火箭隊併吞！
+
+SilphCo2FG1SilphWorkerFScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TM36_SILPH_G1
+	iftrue .got
+	writetext SilphCo2FG1WorkerFGiveText
+	promptbutton
+	verbosegiveitem TM_SLUDGE_BOMB ; Gen 1 TM36 (Selfdestruct) -> Crystal TM36 by number
+	iffalse .done
+	setevent EVENT_GOT_TM36_SILPH_G1
+.got
+	writetext SilphCo2FG1WorkerFTMText
+	waitbutton
+.done
+	closetext
+	end
+
+T SilphCo2FG1WorkerFGiveText: 呀！/不要傷害我！|我、我把這個/給你就是了！
+T SilphCo2FG1WorkerFTMText: 招式學習器３６/是污泥炸彈！|用毒性的污泥/攻擊對手，/有時會讓對方/中毒！
+SilphCo2FG1DoorsCallback:
+	checkevent EVENT_SILPH2_DOOR1_G1
+	iftrue .open1
+	changeblock 4, 4, $54
+.open1
+	checkevent EVENT_SILPH2_DOOR2_G1
+	iftrue .open2
+	changeblock 4, 10, $54
+.open2
+	endcallback
+
+SilphCo2FG1Door1Script:
+	checkevent EVENT_SILPH2_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo2FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 4, 4, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH2_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo2FG1NeedCardKeyText
+
+SilphCo2FG1Door2Script:
+	checkevent EVENT_SILPH2_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo2FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 4, 10, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH2_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo2FG1NeedCardKeyText
+
+T SilphCo2FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo2FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+
+
+;;TEXTS
+SilphCo2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 24,  0, SILPH_CO_1F, 3
+	warp_event 26,  0, SILPH_CO_3F_G1, 1
+	warp_event 20,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  3,  3, SILPH_CO_3F_G1, 7
+	warp_event 13,  3, SILPH_CO_8F_G1, 5
+	warp_event 27, 15, SILPH_CO_8F_G1, 6
+	warp_event  9, 15, SILPH_CO_6F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  4,  4, BGEVENT_READ, SilphCo2FG1Door1Script
+	bg_event  5,  4, BGEVENT_READ, SilphCo2FG1Door1Script
+	bg_event  4,  5, BGEVENT_READ, SilphCo2FG1Door1Script
+	bg_event  5,  5, BGEVENT_READ, SilphCo2FG1Door1Script
+	bg_event  4, 10, BGEVENT_READ, SilphCo2FG1Door2Script
+	bg_event  5, 10, BGEVENT_READ, SilphCo2FG1Door2Script
+	bg_event  4, 11, BGEVENT_READ, SilphCo2FG1Door2Script
+	bg_event  5, 11, BGEVENT_READ, SilphCo2FG1Door2Script
+
+	def_object_events
+	object_event 10,  1, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo2FG1SilphWorkerFScript, -1
+	object_event  5, 12, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo2FG1A, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 24, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo2FG1B, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 16, 11, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo2FG1C, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 24,  7, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo2FG1D, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,42 @@
+; SilphCo3F -> SilphCo3FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SilphCo3FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo3FSilphWorkerMText: I work for SILPH./What should I do? ## <PLAYER>! You and/your POKéMON/saved us!
+NPC SilphCo3FG1SilphWorkerMScript: I work for SILPH./What should I do?
+TRAINER TrainerSilphCo3FG1A GRUNTM GRUNTM_SILPH3_G1A EVENT_BEAT_SILPH3_TRAINER_0_G1: Quit messing with/us, kid! || I give/up! || A hint? You can/open doors with a/CARD KEY!
+TRAINER TrainerSilphCo3FG1B SCIENTIST SCIENTIST_SILPH3_G1B EVENT_BEAT_SILPH3_TRAINER_1_G1: I support TEAM/ROCKET more than/I support SILPH! || You/really got me! || Humph...|TEAM ROCKET said/that if I helped/them, they'd let/me study POKéMON!
+SilphCo3FG1Item1:
+	itemball HYPER_POTION
+
+
+;;TEXTS
+SilphCo3FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 26,  0, SILPH_CO_2F_G1, 2
+	warp_event 24,  0, SILPH_CO_4F_G1, 1
+	warp_event 20,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event 23, 11, SILPH_CO_3F_G1, 10
+	warp_event  3,  3, SILPH_CO_5F_G1, 6
+	warp_event  3, 15, SILPH_CO_5F_G1, 7
+	warp_event 27,  3, SILPH_CO_2F_G1, 4
+	warp_event  3, 11, SILPH_CO_9F_G1, 4
+	warp_event 11, 11, SILPH_CO_7F_G1, 5
+	warp_event 27, 15, SILPH_CO_3F_G1, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 24,  8, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo3FG1SilphWorkerMScript, -1
+	object_event 20,  7, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo3FG1A, -1
+	object_event  7,  9, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo3FG1B, -1
+	object_event  8,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo3FG1Item1, EVENT_SILPH3_ITEM1_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,91 @@
+@flags EVENT_BEAT_SILPH_GIOVANNI_G1 EVENT_SILPH6_DOOR1_G1
+@objflag TrainerSilphCo6FG1A = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo6FG1B = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo6FG1C = EVENT_BEAT_SILPH_GIOVANNI_G1
+TrainerSilphCo6FG1A = 我是火箭四兄弟/之一！ || 熄火/了！ || 沒關係！/我的兄弟們/會替我報仇！
+TrainerSilphCo6FG1B = 那個可惡的/社長！|竟然想把我/調到季克西分公司！ || 可惡！ || 季克西分公司？/那可是在俄羅斯的/無人之地啊！
+TrainerSilphCo6FG1C = 你敢背叛/火箭隊？ || 你這/叛徒！ || 如果你站在/正義那邊，/就是背叛邪惡！
+@dropline SilphCo6FG1SilphWorkerM1Script
+@dropline SilphCo6FG1SilphWorkerM2Script
+@dropline SilphCo6FG1SilphWorkerF1Script
+@dropline SilphCo6FG1SilphWorkerF2Script
+@dropline SilphCo6FG1SilphWorkerM3Script
+@raw
+SilphCo6FG1SilphWorkerM1Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerM1ScriptText
+.after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerM1ScriptAfterText
+
+T SilphCo6FG1SilphWorkerM1ScriptText: 火箭隊衝進來/佔領了/這棟大樓！
+T SilphCo6FG1SilphWorkerM1ScriptAfterText: 好啦，/該回去工作了！
+
+SilphCo6FG1SilphWorkerM2Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerM2ScriptText
+.after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerM2ScriptAfterText
+
+T SilphCo6FG1SilphWorkerM2ScriptText: 天啊，天啊。/救救我！
+T SilphCo6FG1SilphWorkerM2ScriptAfterText: 我們訂婚了！/嘿嘿！
+
+SilphCo6FG1SilphWorkerF1Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerF1ScriptText
+.after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerF1ScriptAfterText
+
+T SilphCo6FG1SilphWorkerF1ScriptText: 你看他！/真是個膽小鬼！
+T SilphCo6FG1SilphWorkerF1ScriptAfterText: 他太可憐了，/我只好/嫁給他了！
+
+SilphCo6FG1SilphWorkerF2Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerF2ScriptText
+.after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerF2ScriptAfterText
+
+T SilphCo6FG1SilphWorkerF2ScriptText: 火箭隊想用/寶可夢征服/全世界！
+T SilphCo6FG1SilphWorkerF2ScriptAfterText: 火箭隊因為你/逃走了！
+
+SilphCo6FG1SilphWorkerM3Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerM3ScriptText
+.after
+	jumptextfaceplayer SilphCo6FG1SilphWorkerM3ScriptAfterText
+
+T SilphCo6FG1SilphWorkerM3ScriptText: 他們一定是/看上了西爾佛的/寶可夢產品。
+T SilphCo6FG1SilphWorkerM3ScriptAfterText: 等你長大了，/來西爾佛公司/上班吧！
+
+SilphCo6FG1DoorsCallback:
+	checkevent EVENT_SILPH6_DOOR1_G1
+	iftrue .open1
+	changeblock 4, 12, $5f
+.open1
+	endcallback
+
+SilphCo6FG1Door1Script:
+	checkevent EVENT_SILPH6_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo6FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 4, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH6_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo6FG1NeedCardKeyText
+
+T SilphCo6FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo6FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+

@@ -1,0 +1,158 @@
+; SilphCo11F -> SilphCo11FGen1, Gen 1 layout (round 1).
+	object_const_def
+	const SILPHCO11FG1_PRESIDENT
+	const SILPHCO11FG1_BEAUTY
+	const SILPHCO11FG1_GIOVANNI
+	const SILPHCO11FG1_JAMES
+	const SILPHCO11FG1_ROCKET
+	const SILPHCO11FG1_JESSIE
+
+SilphCo11FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, SilphCo11FG1DoorsCallback
+
+NPC SilphCo11FG1BeautyScript: 秘書：謝謝你/救了我們/大家！|我們都很佩服/你的勇氣。
+TRAINER TrainerSilphCo11FG1B GRUNTM GRUNTM_SILPH11_G1B EVENT_BEAT_SILPH11_TRAINER_1_G1: 站住！你跟/老大有約嗎？ || 嘎啊！/被打垮了！ || 小心點，/老大喜歡/強悍的寶可夢！
+
+SilphCo11FG1SilphPresidentScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_MASTER_BALL_G1
+	iftrue .got
+	writetext SilphCo11FG1PresidentText
+	promptbutton
+	verbosegiveitem MASTER_BALL
+	iffalse .done
+	setevent EVENT_GOT_MASTER_BALL_G1
+.got
+	writetext SilphCo11FG1MasterBallText
+	waitbutton
+.done
+	closetext
+	end
+
+SilphCo11FG1BossTrigger:
+	checkevent EVENT_BEAT_SILPH_JESSIE_JAMES_G1
+	iftrue .giovanni
+	playmusic MUSIC_ROCKET_ENCOUNTER
+	appear SILPHCO11FG1_JESSIE
+	appear SILPHCO11FG1_JAMES
+	opentext
+	writetext SilphCo11FG1JJText1
+	waitbutton
+	writetext SilphCo11FG1JJText2
+	waitbutton
+	closetext
+	winlosstext SilphCo11FG1JJText3, 0
+	setlasttalked SILPHCO11FG1_JAMES
+	loadtrainer EXECUTIVEM, JESSIE_JAMES_SILPH
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SILPH_JESSIE_JAMES_G1
+	opentext
+	writetext SilphCo11FG1JJText4
+	waitbutton
+	closetext
+	special FadeOutToBlack
+	disappear SILPHCO11FG1_JESSIE
+	disappear SILPHCO11FG1_JAMES
+	special FadeInFromBlack
+.giovanni
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .end
+	turnobject PLAYER, UP
+	opentext
+	writetext SilphCo11FG1GiovanniText
+	waitbutton
+	closetext
+	winlosstext SilphCo11FG1GiovanniWinText, 0
+	setlasttalked SILPHCO11FG1_GIOVANNI
+	loadtrainer EXECUTIVEM, GIOVANNI_SILPH
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	opentext
+	writetext SilphCo11FG1GiovanniAfterText
+	waitbutton
+	closetext
+	special FadeOutToBlack
+	disappear SILPHCO11FG1_GIOVANNI
+	disappear SILPHCO11FG1_ROCKET
+	special FadeInFromBlack
+.end
+	end
+
+SilphCo11FG1GiovanniScript:
+	jumptextfaceplayer SilphCo11FG1GiovanniText
+
+SilphCo11FG1JJScript:
+	jumptextfaceplayer SilphCo11FG1JJText2
+
+T SilphCo11FG1PresidentText: 社長：謝謝你/拯救了西爾佛！|你在我們危急時/救了我們，/我永遠不會忘記！|我一定要/好好答謝你！|我很有錢，/什麼都可以/給你！|來，這個/應該可以吧！
+T SilphCo11FG1MasterBallText: 社長：那可是/在哪裡都/買不到的喔！|這是我們秘密的/大師球試作品！|不管什麼寶可夢/都一定抓得到！|不過使用的時候/要低調一點喔。
+T SilphCo11FG1JJText1: 給我站住，/臭小鬼！
+T SilphCo11FG1JJText2: 我們老大/正在開會！|你最好/別去打擾他！
+T! SilphCo11FG1JJText3: 又是/這樣……
+T SilphCo11FG1JJText4: 火箭隊/以光速/飛走了！|又來了……
+T SilphCo11FG1GiovanniText: 啊，<PLAYER>！/我們又見面了！|我正在跟社長/討論一項/重要的生意。|大人的事/小孩子別插手……|否則，就讓你/嘗嘗痛苦的滋味！
+T! SilphCo11FG1GiovanniWinText: 啊啊！！/我又輸了！？
+T SilphCo11FG1GiovanniAfterText: 可惡！/你毀了我們/對西爾佛的計畫！|但是，火箭隊/絕對不會倒下！|<PLAYER>！/別忘了，所有的/寶可夢都是為了/火箭隊而存在的！|我得走了，/但我一定會/回來的！
+SilphCo11FG1DoorsCallback:
+	checkevent EVENT_SILPH11_DOOR1_G1
+	iftrue .open1
+	changeblock 6, 12, $20
+.open1
+	endcallback
+
+SilphCo11FG1Door1Script:
+	checkevent EVENT_SILPH11_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo11FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 6, 12, $03
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH11_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo11FG1NeedCardKeyText
+
+T SilphCo11FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo11FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+
+
+;;TEXTS
+SilphCo11FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  9,  0, SILPH_CO_10F_G1, 2
+	warp_event 13,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  5,  5, SILPH_CO_11F_G1, 3
+	warp_event  3,  2, SILPH_CO_7F_G1, 4
+
+	def_coord_events
+	coord_event  6, 13, -1, SilphCo11FG1BossTrigger
+	coord_event  7, 12, -1, SilphCo11FG1BossTrigger
+
+	def_bg_events
+	bg_event  6, 12, BGEVENT_READ, SilphCo11FG1Door1Script
+	bg_event  7, 12, BGEVENT_READ, SilphCo11FG1Door1Script
+	bg_event  6, 13, BGEVENT_READ, SilphCo11FG1Door1Script
+	bg_event  7, 13, BGEVENT_READ, SilphCo11FG1Door1Script
+
+	def_object_events
+	object_event  7,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1SilphPresidentScript, -1
+	object_event 10,  5, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1BeautyScript, -1
+	object_event  6,  9, SPRITE_GIOVANNI_G1, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1GiovanniScript, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  2,  8, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1JJScript, EVENT_SILPH_JJ_HIDDEN_G1
+	object_event 15,  9, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo11FG1B, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  3,  8, SPRITE_ROCKET_GIRL, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1JJScript, EVENT_SILPH_JJ_HIDDEN_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

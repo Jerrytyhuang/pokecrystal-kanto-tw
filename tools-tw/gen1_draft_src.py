@@ -98,7 +98,7 @@ def main():
     used_names = set(re.findall(r"^\w+ \w+ \w+ \d+ (\S+)", (ROOT / "tools-tw/era1_trainers.txt").read_text(), re.M))
     pool = [n for n in NAMES if n not in used_names] + NAMES
     pool_f = [n for n in NAMES_F if n not in used_names] + NAMES_F
-    for m in re.finditer(r"object_event\s+(.*)", obj):
+    for m in re.finditer(r"^\s*object_event\s+(.*)", obj, re.M):
         a = [x.strip() for x in m.group(1).split(";")[0].split(",")]
         x, y, spr, mv, d, tconst = a[:6]
         ysp = spr.replace("SPRITE_", "")

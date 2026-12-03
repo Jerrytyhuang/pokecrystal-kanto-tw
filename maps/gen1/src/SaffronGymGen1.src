@@ -1,0 +1,199 @@
+; SaffronGym -> SaffronGymGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SaffronGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerSaffronGymG1B MEDIUM MEDIUM_SGYM_G1B EVENT_BEAT_SGYM_TRAINER_1_G1: 娜姿雖然/比我年輕，/但我很尊敬她！ || 還/不夠好！ || 實力相當的/對戰中，意志/較強的一方會贏！|想打倒娜姿的話，/就專注在/勝利上吧！
+TRAINER TrainerSaffronGymG1C PSYCHIC_T PSYCHIC_T_SGYM_G1C EVENT_BEAT_SGYM_TRAINER_2_G1: 看不見的力量/讓你害怕嗎？ || 我完全/沒預料到！ || 超能力寶可夢/只怕蟲而已！
+TRAINER TrainerSaffronGymG1D MEDIUM MEDIUM_SGYM_G1D EVENT_BEAT_SGYM_TRAINER_3_G1: 寶可夢會變得/跟訓練家很像。|那你的寶可夢/一定很強悍！ || 我就/知道！ || 我得教我的/寶可夢更好的/招式才行！
+TRAINER TrainerSaffronGymG1E PSYCHIC_T PSYCHIC_T_SGYM_G1E EVENT_BEAT_SGYM_TRAINER_4_G1: 你知道光靠/力量是不夠的吧！ || 我不敢/相信！ || 娜姿剛剛才把/隔壁的空手道/大王打得落花流水！
+TRAINER TrainerSaffronGymG1F MEDIUM MEDIUM_SGYM_G1F EVENT_BEAT_SGYM_TRAINER_5_G1: 你和我，/我們的寶可夢/來決一勝負吧！ || 我果然/輸了！ || 我早就知道/會發生這種事。
+TRAINER TrainerSaffronGymG1G PSYCHIC_T PSYCHIC_T_SGYM_G1G EVENT_BEAT_SGYM_TRAINER_6_G1: 娜姿雖然年輕，/但她是我們的/館主！|你沒那麼容易/見到她的！ || 我失去/專注力了！ || 金黃市以前/有兩間道館。|隔壁的格鬥道場/被我們打敗後，/就失去了/道館的資格！
+TRAINER TrainerSaffronGymG1H PSYCHIC_T PSYCHIC_T_SGYM_G1H EVENT_BEAT_SGYM_TRAINER_7_G1: 金黃市道館/以超能力者/聞名！|你想見娜姿吧！/我看得出來！ || 啊啊啊！ || 沒錯！我用/心電感應/讀了你的心！
+
+SaffronGymG1SabrinaScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_SABRINA_G1
+	iftrue .Beaten
+	writetext SaffronGymG1SabrinaIntroText
+	waitbutton
+	closetext
+	winlosstext SaffronGymG1SabrinaWinText, 0
+	loadtrainer SABRINA, SABRINA_GEN1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SABRINA_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_1_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_2_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_3_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_4_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_5_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_6_G1
+	setevent EVENT_BEAT_SGYM_TRAINER_7_G1
+	opentext
+	writetext SaffronGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_MARSHBADGE
+	writetext SaffronGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM46_SABRINA_G1
+	iffalse .GiveTM
+	writetext SaffronGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext SaffronGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext SaffronGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	ifequal 6, .Tier6
+	ifequal 5, .Tier5
+	ifequal 4, .Tier4
+	ifequal 3, .Tier3
+	ifequal 2, .Tier2
+	loadtrainer SABRINA, SABRINA_REMATCH1
+	sjump .Fight
+.Tier2:
+	loadtrainer SABRINA, SABRINA_REMATCH2
+	sjump .Fight
+.Tier3:
+	loadtrainer SABRINA, SABRINA_REMATCH3
+	sjump .Fight
+.Tier4:
+	loadtrainer SABRINA, SABRINA_REMATCH4
+	sjump .Fight
+.Tier5:
+	loadtrainer SABRINA, SABRINA_REMATCH5
+	sjump .Fight
+.Tier6:
+	loadtrainer SABRINA, SABRINA_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer SABRINA, SABRINA_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer SABRINA, SABRINA_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext SaffronGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext SaffronGymG1AfterText
+	waitbutton
+	closetext
+	end
+
+.GiveTM:
+	writetext SaffronGymG1TakeThisText
+	promptbutton
+	verbosegiveitem TM_THIEF ; Gen 1 TM46 (Psywave) -> Crystal TM46 by number
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM46_SABRINA_G1
+	writetext SaffronGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext SaffronGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+SaffronGymG1GymGuideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_SABRINA_G1
+	iftrue .won
+	writetext SaffronGymG1GuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext SaffronGymG1GuideWonText
+	waitbutton
+	closetext
+	end
+
+T SaffronGymG1SabrinaIntroText: 我早就預見了/你的到來！|我從小就有/超能力。|一開始我學會了/用意念/把湯匙折彎。|我不喜歡戰鬥，/但如果你希望，/我就讓你見識/我的力量！
+T! SaffronGymG1SabrinaWinText: 我好震驚！/但輸了就是輸了。|我承認我/不夠努力！|你贏得了/金色徽章！
+T SaffronGymG1ReceivedBadgeText: <PLAYER>得到了/金色徽章！
+T SaffronGymG1BadgeInfoText: 有了金色徽章，/等級７０以下的/寶可夢都會/聽你的話！|更強的寶可夢/會變得野性難馴，/在戰鬥中/不聽指揮！|別把寶可夢/練得太強就好！
+T SaffronGymG1TakeThisText: 請等一下，/把這個招式學習器/也帶走吧！
+T SaffronGymG1TMExplanationText: 招式學習器４６/是小偷！|攻擊的同時/可能會偷走對方/攜帶的道具！
+T SaffronGymG1NoRoomText: 你的包包/已經裝滿/其他道具了！
+T SaffronGymG1AfterText: 每個人都有/超能力！|只是大家/都沒有察覺/而已！
+T SaffronGymG1RematchAskText: 娜姿：我預見了/這一刻。|要再跟我/對戰一次嗎？
+T SaffronGymG1RematchAcceptText: 那就讓我看看/你的未來吧。
+T! SaffronGymG1RematchWinText: 你的力量/超越了我的預知……
+T SaffronGymG1RematchAfterText: 你的未來/閃閃發光呢。
+T SaffronGymG1GuideText: 喲！未來的冠軍！|娜姿的寶可夢/用的是超能力，/不是蠻力！|格鬥寶可夢/怕超能力寶可夢！|拳頭還沒/揮出去，就被/打趴了！
+T SaffronGymG1GuideWonText: 超能力啊……|如果我也有，/在拉霸機那裡/一定賺翻了！
+
+;;TEXTS
+SaffronGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  8, 17, SAFFRON_CITY, 2
+	warp_event  9, 17, SAFFRON_CITY, 2
+	warp_event  1,  3, SAFFRON_GYM, 23
+	warp_event  5,  3, SAFFRON_GYM, 16
+	warp_event  1,  5, SAFFRON_GYM, 19
+	warp_event  5,  5, SAFFRON_GYM, 9
+	warp_event  1,  9, SAFFRON_GYM, 28
+	warp_event  5,  9, SAFFRON_GYM, 17
+	warp_event  1, 11, SAFFRON_GYM, 6
+	warp_event  5, 11, SAFFRON_GYM, 14
+	warp_event  1, 15, SAFFRON_GYM, 24
+	warp_event  5, 15, SAFFRON_GYM, 31
+	warp_event  1, 17, SAFFRON_GYM, 18
+	warp_event  5, 17, SAFFRON_GYM, 10
+	warp_event  9,  3, SAFFRON_GYM, 27
+	warp_event 11,  3, SAFFRON_GYM, 4
+	warp_event  9,  5, SAFFRON_GYM, 8
+	warp_event 11,  5, SAFFRON_GYM, 13
+	warp_event 11, 11, SAFFRON_GYM, 5
+	warp_event 11, 15, SAFFRON_GYM, 32
+	warp_event 15,  3, SAFFRON_GYM, 25
+	warp_event 19,  3, SAFFRON_GYM, 29
+	warp_event 15,  5, SAFFRON_GYM, 3
+	warp_event 19,  5, SAFFRON_GYM, 11
+	warp_event 15,  9, SAFFRON_GYM, 21
+	warp_event 19,  9, SAFFRON_GYM, 30
+	warp_event 15, 11, SAFFRON_GYM, 15
+	warp_event 19, 11, SAFFRON_GYM, 7
+	warp_event 15, 15, SAFFRON_GYM, 22
+	warp_event 19, 15, SAFFRON_GYM, 26
+	warp_event 15, 17, SAFFRON_GYM, 12
+	warp_event 19, 17, SAFFRON_GYM, 20
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  9,  8, SPRITE_SABRINA, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronGymG1SabrinaScript, -1
+	object_event 10,  1, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1B, -1
+	object_event 17,  1, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1C, -1
+	object_event  3,  7, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1D, -1
+	object_event 17,  7, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1E, -1
+	object_event  3, 13, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1F, -1
+	object_event 17, 13, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1G, -1
+	object_event  3,  1, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSaffronGymG1H, -1
+	object_event 10, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SaffronGymG1GymGuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

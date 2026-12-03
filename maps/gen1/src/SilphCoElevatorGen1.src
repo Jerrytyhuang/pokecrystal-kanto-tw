@@ -1,0 +1,50 @@
+; Silph Co. elevator, Gen 1 layout (round 1): Crystal's elevator command, floors 1F-11F.
+	object_const_def
+
+SilphCoElevatorGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SilphElevG1PanelScript:
+	opentext
+	elevator SilphElevG1Floors
+	closetext
+	iffalse .done
+	pause 5
+	playsound SFX_ELEVATOR
+	earthquake 60
+	waitsfx
+.done
+	end
+
+SilphElevG1Floors:
+	db 11 ; floors
+	elevfloor FLOOR_1F, 4, SILPH_CO_1F
+	elevfloor FLOOR_2F, 3, SILPH_CO_2F_G1
+	elevfloor FLOOR_3F, 3, SILPH_CO_3F_G1
+	elevfloor FLOOR_4F, 3, SILPH_CO_4F_G1
+	elevfloor FLOOR_5F, 3, SILPH_CO_5F_G1
+	elevfloor FLOOR_6F, 3, SILPH_CO_6F_G1
+	elevfloor FLOOR_7F, 3, SILPH_CO_7F_G1
+	elevfloor FLOOR_8F, 3, SILPH_CO_8F_G1
+	elevfloor FLOOR_9F, 3, SILPH_CO_9F_G1
+	elevfloor FLOOR_10F, 3, SILPH_CO_10F_G1
+	elevfloor FLOOR_11F, 2, SILPH_CO_11F_G1
+	db -1 ; end
+
+;;TEXTS
+SilphCoElevatorGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  1,  3, SILPH_CO_1F, -1
+	warp_event  2,  3, SILPH_CO_1F, -1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  3,  0, BGEVENT_READ, SilphElevG1PanelScript
+
+	def_object_events
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -11,6 +11,9 @@ Route8SaffronGateEra1_MapScripts:
 Route8GateG1BlockScript:
 	checkevent EVENT_GAVE_GUARD_DRINK_G1
 	iftrue .pass
+	scall Route8GateG1TryDrinkScript
+	checkevent EVENT_GAVE_GUARD_DRINK_G1
+	iftrue .pass
 	turnobject PLAYER, UP
 	opentext
 	writetext Route8GateG1ThirstyText
@@ -25,14 +28,76 @@ Route8GateG1PushMovement:
 	step_end
 
 Route8GateG1GuardScript:
-	jumptextfaceplayer Route8GateG1ThirstyText
+	faceplayer
+	checkevent EVENT_GAVE_GUARD_DRINK_G1
+	iftrue .thanks
+	scall Route8GateG1TryDrinkScript
+	checkevent EVENT_GAVE_GUARD_DRINK_G1
+	iftrue .done
+	jumptext Route8GateG1ThirstyText
+.thanks
+	jumptext Route8GateG1ThanksText
+.done
+	end
 
+Route8GateG1TryDrinkScript:
+	checkitem FRESH_WATER
+	iftrue .water
+	checkitem SODA_POP
+	iftrue .soda
+	checkitem LEMONADE
+	iftrue .lemonade
+	end
+.water
+	takeitem FRESH_WATER
+	sjump .give
+.soda
+	takeitem SODA_POP
+	sjump .give
+.lemonade
+	takeitem LEMONADE
+.give
+	opentext
+	writetext Route8GateG1ParchedText
+	promptbutton
+	writetext Route8GateG1GoThroughText
+	waitbutton
+	closetext
+	setevent EVENT_GAVE_GUARD_DRINK_G1
+	end
+
+
+
+Route8GateG1ParchedText:
+	text "哇，小朋友！"
+	line "我渴死了！"
+	para "……"
+	line "咦？這瓶飲料"
+	cont "要給我嗎？"
+	cont "哇，謝啦！"
+	done
+
+Route8GateG1GoThroughText:
+	text "……咕嚕，咕嚕……"
+	para "……咕嘟……"
+	para "你想去"
+	line "金黃市的話……"
+	para "……可以通過了。"
+	line "我會分給其他"
+	cont "警衛喝的！"
+	done
+
+Route8GateG1ThanksText:
+	text "嗨，謝謝你的"
+	line "冰涼飲料！"
+	done
 
 Route8GateG1ThirstyText:
 	text "我正在站崗。"
-	para "唉，好渴啊……"
-	para "嗯？前面的路已經封"
-	line "鎖了，不能通過！"
+	para "不過好渴啊！"
+	para "喂，等一下，"
+	line "這條路"
+	cont "封鎖了。"
 	done
 Route8SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

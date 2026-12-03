@@ -554,6 +554,19 @@ ENDM
 	map_const ROUTE_5_UNDERGROUND_PATH_ENTRANCE,            4,  4 ; 13
 	map_const ROUTE_5_SAFFRON_GATE,                         5,  4 ; 14
 	map_const ROUTE_5_CLEANSE_TAG_HOUSE,                    4,  4 ; 15
+	; r1maps begin SAFFRON
+	map_const SILPH_CO_2F_G1, 15, 9 ; round 1 only
+	map_const SILPH_CO_3F_G1, 15, 9 ; round 1 only
+	map_const SILPH_CO_4F_G1, 15, 9 ; round 1 only
+	map_const SILPH_CO_5F_G1, 15, 9 ; round 1 only
+	map_const SILPH_CO_6F_G1, 13, 9 ; round 1 only
+	map_const SILPH_CO_7F_G1, 13, 9 ; round 1 only
+	map_const SILPH_CO_8F_G1, 13, 9 ; round 1 only
+	map_const SILPH_CO_9F_G1, 13, 9 ; round 1 only
+	map_const SILPH_CO_10F_G1, 8, 9 ; round 1 only
+	map_const SILPH_CO_11F_G1, 9, 9 ; round 1 only
+	map_const SILPH_CO_ELEVATOR_G1, 2, 2 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup CHERRYGROVE                                          ; 26
@@ -649,4 +662,7 @@ ENDM
 	era_variant_const FUCHSIA_BILL_HOUSE_ERA1, BILLS_OLDER_SISTERS_HOUSE, 4, 4
 	era_variant_const SAFARI_OFFICE_ERA1, SAFARI_ZONE_MAIN_OFFICE, 4, 4
 	era_variant_const WARDENS_HOUSE_ERA1, SAFARI_ZONE_WARDENS_HOME, 5, 4
+	era_variant_const SAFFRON_CITY_GEN1, SAFFRON_CITY, 20, 18
+	era_variant_const SAFFRON_GYM_GEN1, SAFFRON_GYM, 10, 9
+	era_variant_const SILPH_CO_1F_GEN1, SILPH_CO_1F, 15, 9
 ; r1maps end

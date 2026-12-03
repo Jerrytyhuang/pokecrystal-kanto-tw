@@ -1,0 +1,67 @@
+@flags EVENT_BEAT_SILPH_GIOVANNI_G1 EVENT_SILPH3_DOOR1_G1 EVENT_SILPH3_DOOR2_G1
+@objflag TrainerSilphCo3FG1A = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo3FG1B = EVENT_BEAT_SILPH_GIOVANNI_G1
+TrainerSilphCo3FG1A = 別來搗亂，/小鬼！ || 我/投降！ || 給你個提示？/用萬用鑰匙/就能打開門！
+TrainerSilphCo3FG1B = 比起西爾佛公司，/我更支持/火箭隊！ || 你真的/打敗我了！ || 哼……|火箭隊說只要/我幫他們，/就讓我研究/寶可夢！
+@dropline SilphCo3FG1SilphWorkerMScript
+@raw
+SilphCo3FG1SilphWorkerMScript:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo3FG1SilphWorkerMScriptText
+.after
+	jumptextfaceplayer SilphCo3FG1SilphWorkerMScriptAfterText
+
+T SilphCo3FG1SilphWorkerMScriptText: 我是西爾佛公司的/員工。/我該怎麼辦？
+T SilphCo3FG1SilphWorkerMScriptAfterText: <PLAYER>！/你和你的/寶可夢救了我們！
+
+SilphCo3FG1DoorsCallback:
+	checkevent EVENT_SILPH3_DOOR1_G1
+	iftrue .open1
+	changeblock 8, 8, $5f
+.open1
+	checkevent EVENT_SILPH3_DOOR2_G1
+	iftrue .open2
+	changeblock 16, 8, $5f
+.open2
+	endcallback
+
+SilphCo3FG1Door1Script:
+	checkevent EVENT_SILPH3_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo3FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 8, 8, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH3_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo3FG1NeedCardKeyText
+
+SilphCo3FG1Door2Script:
+	checkevent EVENT_SILPH3_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo3FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 16, 8, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH3_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo3FG1NeedCardKeyText
+
+T SilphCo3FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo3FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+

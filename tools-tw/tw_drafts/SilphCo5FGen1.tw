@@ -1,0 +1,96 @@
+@flags EVENT_BEAT_SILPH_GIOVANNI_G1 EVENT_SILPH5_DOOR1_G1 EVENT_SILPH5_DOOR2_G1 EVENT_SILPH5_DOOR3_G1
+@objflag TrainerSilphCo5FG1A = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo5FG1B = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo5FG1C = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo5FG1D = EVENT_BEAT_SILPH_GIOVANNI_G1
+TrainerSilphCo5FG1A = 聽說有個小孩/在這裡/到處亂晃。 || 轟！ || 跟火箭隊作對/可不是/聰明的事！
+TrainerSilphCo5FG1B = 我們在這層樓/研究精靈球/的技術！ || 可惡！/氣死我了！ || 我們在研發/什麼都抓得到的/終極精靈球！
+TrainerSilphCo5FG1C = 什麼？這裡/不該有/小孩子啊！ || 哎呀/天啊！ || 你才到５樓。/離老大那裡/還遠得很！
+TrainerSilphCo5FG1D = 對火箭隊/放尊重點！ || 咳咳……/咳咳…… || 說到這個。|瓦斯彈會進化成/雙彈瓦斯！
+SilphCo5FG1PokemonReport1Script = 這是寶可夢/報告！|寶可夢研究所/製造出了第一隻/虛擬實境寶可夢，/多邊獸。
+SilphCo5FG1PokemonReport2Script = 這是寶可夢/報告！|已經確認了/超過１６０種/寶可夢的招式。
+SilphCo5FG1PokemonReport3Script = 這是寶可夢/報告！|有４種寶可夢/只有透過連接線/交換才會進化。
+@dropline SilphCo5FG1SilphWorkerMScript
+@raw
+SilphCo5FG1SilphWorkerMScript:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo5FG1SilphWorkerMScriptText
+.after
+	jumptextfaceplayer SilphCo5FG1SilphWorkerMScriptAfterText
+
+T SilphCo5FG1SilphWorkerMScriptText: 火箭隊因為/有入侵者/鬧得天翻地覆。/就是你吧？
+T SilphCo5FG1SilphWorkerMScriptAfterText: 火箭隊逃走了！/你是我們的/英雄！謝謝你！
+
+SilphCo5FG1DoorsCallback:
+	checkevent EVENT_SILPH5_DOOR1_G1
+	iftrue .open1
+	changeblock 6, 4, $5f
+.open1
+	checkevent EVENT_SILPH5_DOOR2_G1
+	iftrue .open2
+	changeblock 6, 12, $5f
+.open2
+	checkevent EVENT_SILPH5_DOOR3_G1
+	iftrue .open3
+	changeblock 14, 10, $5f
+.open3
+	endcallback
+
+SilphCo5FG1Door1Script:
+	checkevent EVENT_SILPH5_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo5FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 6, 4, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH5_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo5FG1NeedCardKeyText
+
+SilphCo5FG1Door2Script:
+	checkevent EVENT_SILPH5_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo5FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 6, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH5_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo5FG1NeedCardKeyText
+
+SilphCo5FG1Door3Script:
+	checkevent EVENT_SILPH5_DOOR3_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo5FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 14, 10, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH5_DOOR3_G1
+.end
+	end
+.locked
+	jumptext SilphCo5FG1NeedCardKeyText
+
+T SilphCo5FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo5FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+

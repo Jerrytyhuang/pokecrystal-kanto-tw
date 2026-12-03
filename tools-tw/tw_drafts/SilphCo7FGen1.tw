@@ -1,0 +1,203 @@
+@dropline SilphCo7FG1SilphWorkerM1Script
+@dropline SilphCo7FG1RivalScript
+@objflag SilphCo7FG1RivalScript = EVENT_BEAT_SILPH_RIVAL_G1
+@flags EVENT_BEAT_SILPH_GIOVANNI_G1 EVENT_GOT_LAPRAS_SILPH_G1 EVENT_BEAT_SILPH_RIVAL_G1 EVENT_SILPH7_DOOR1_G1 EVENT_SILPH7_DOOR2_G1 EVENT_SILPH7_DOOR3_G1
+@objflag TrainerSilphCo7FG1A = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo7FG1B = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo7FG1C = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo7FG1D = EVENT_BEAT_SILPH_GIOVANNI_G1
+TrainerSilphCo7FG1A = 啊哈！/我聞到了/小老鼠的味道！ || 熄燈/了！ || 光是到處亂竄，/是找不到/老大的！
+TrainerSilphCo7FG1B = 嘿嘿！|你把我當成/西爾佛的員工了？ || 我/完了！ || 你年紀雖小，/卻是個/高明的訓練家！
+TrainerSilphCo7FG1C = 我是火箭四兄弟/之一！ || 啊！/兄弟們，我輸了！ || 沒關係。/我的兄弟們/會幫我報仇！
+TrainerSilphCo7FG1D = 小孩入侵者？/一定就是你！ || 好吧！/我輸了！ || 在老大發火/之前，/快點回家吧！
+@dropline SilphCo7FG1SilphWorkerM2Script
+@dropline SilphCo7FG1SilphWorkerM3Script
+@dropline SilphCo7FG1SilphWorkerM4Script
+@raw
+SilphCo7FG1SilphWorkerM1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_LAPRAS_SILPH_G1
+	iftrue .after
+	writetext SilphCo7FG1LaprasOfferText
+	promptbutton
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .full
+	writetext SilphCo7FG1GotLaprasText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke LAPRAS, 15
+	setevent EVENT_GOT_LAPRAS_SILPH_G1
+	writetext SilphCo7FG1LaprasInfoText
+	waitbutton
+	closetext
+	end
+.full
+	writetext SilphCo7FG1PartyFullText
+	waitbutton
+	closetext
+	end
+.after
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .saved
+	writetext SilphCo7FG1BossWentUpText
+	waitbutton
+	closetext
+	end
+.saved
+	writetext SilphCo7FG1SavedText
+	waitbutton
+	closetext
+	end
+
+T SilphCo7FG1LaprasOfferText: 喔！嗨！你不是/火箭隊的！/你是來救我們的？/真是謝謝你！|為了答謝你，/這隻寶可夢/就送給你吧。
+T SilphCo7FG1GotLaprasText: <PLAYER>得到了/拉普拉斯！
+T SilphCo7FG1LaprasInfoText: 牠是拉普拉斯。/非常聰明喔。|我們一直把牠/養在研究室裡，/但跟著你/一定會更好！|我想你會是/拉普拉斯的/好訓練家！|牠很會游泳，/可以載你/渡過水面喔！
+T SilphCo7FG1PartyFullText: 你的同伴/好像已經滿了。
+T SilphCo7FG1BossWentUpText: 火箭隊的老大/往會議室去了！/我們的社長/沒事吧？
+T SilphCo7FG1SavedText: 終於得救了！/謝謝你！
+
+SilphCo7FG1RivalTrigger:
+	checkevent EVENT_BEAT_SILPH_RIVAL_G1
+	iftrue .end
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	turnobject PLAYER, DOWN
+	opentext
+	writetext SilphCo7FG1RivalText
+	waitbutton
+	closetext
+	winlosstext SilphCo7FG1RivalWinText, SilphCo7FG1RivalLossText
+	setlasttalked SILPHCO7FG1_RIVAL
+	loadtrainer RIVAL1, RIVAL1_SILPH_G1
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SILPH_RIVAL_G1
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext SilphCo7FG1RivalAfterText
+	waitbutton
+	closetext
+	applymovement SILPHCO7FG1_RIVAL, SilphCo7FG1RivalLeaveMovement
+	disappear SILPHCO7FG1_RIVAL
+	special RestartMapMusic
+.end
+	end
+
+SilphCo7FG1RivalScript:
+	jumptextfaceplayer SilphCo7FG1RivalText
+
+SilphCo7FG1RivalLeaveMovement:
+	step RIGHT
+	step DOWN
+	step DOWN
+	step DOWN
+	step DOWN
+	step_end
+
+T SilphCo7FG1RivalText: <RIVAL>：哈哈哈！/我就知道在這裡/等你一定會/出現！|看來火箭隊/拖慢了你的/速度嘛！/不過我不在乎！|我在金黃市/看到你，就想看看/你有沒有變強！
+T! SilphCo7FG1RivalWinText: 哎呀！|這麼說，你已經/準備好面對/火箭隊老大了！
+T! SilphCo7FG1RivalLossText: <RIVAL>：該怎麼/說呢？|你還不夠格/跟我們這些/大人物玩啦！
+T SilphCo7FG1RivalAfterText: 好啦，<PLAYER>！|我要繼續/往上爬了！|看著我的圖鑑，/我開始明白/什麼寶可夢強，/牠們又怎麼進化！|我要去/寶可夢聯盟/把四天王/踢下台！|我會成為/全世界最強的/訓練家！|<PLAYER>，/祝你好運啦！/別太緊張！/再會啦！
+SilphCo7FG1SilphWorkerM2Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM2ScriptText
+.after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM2ScriptAfterText
+
+T SilphCo7FG1SilphWorkerM2ScriptText: 火箭隊的目標/是什麼寶可夢/都抓得到的/大師球！
+T SilphCo7FG1SilphWorkerM2ScriptAfterText: 因為火箭隊，/我們取消了/大師球計畫。
+
+SilphCo7FG1SilphWorkerM3Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM3ScriptText
+.after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM3ScriptAfterText
+
+T SilphCo7FG1SilphWorkerM3ScriptText: 要是火箭隊/佔領了西爾佛/或我們的寶可夢/就糟了！
+T SilphCo7FG1SilphWorkerM3ScriptAfterText: 哇！你一個人/就趕走了/火箭隊？
+
+SilphCo7FG1SilphWorkerM4Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM4ScriptText
+.after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM4ScriptAfterText
+
+T SilphCo7FG1SilphWorkerM4ScriptText: 你！這裡/很危險啊！/你是來救我的？/不行啦！
+T SilphCo7FG1SilphWorkerM4ScriptAfterText: 終於安全了！/謝謝你！
+
+SilphCo7FG1DoorsCallback:
+	checkevent EVENT_SILPH7_DOOR1_G1
+	iftrue .open1
+	changeblock 10, 6, $54
+.open1
+	checkevent EVENT_SILPH7_DOOR2_G1
+	iftrue .open2
+	changeblock 20, 4, $54
+.open2
+	checkevent EVENT_SILPH7_DOOR3_G1
+	iftrue .open3
+	changeblock 20, 12, $54
+.open3
+	endcallback
+
+SilphCo7FG1Door1Script:
+	checkevent EVENT_SILPH7_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo7FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 10, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH7_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo7FG1NeedCardKeyText
+
+SilphCo7FG1Door2Script:
+	checkevent EVENT_SILPH7_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo7FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 20, 4, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH7_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo7FG1NeedCardKeyText
+
+SilphCo7FG1Door3Script:
+	checkevent EVENT_SILPH7_DOOR3_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo7FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 20, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH7_DOOR3_G1
+.end
+	end
+.locked
+	jumptext SilphCo7FG1NeedCardKeyText
+
+T SilphCo7FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo7FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+

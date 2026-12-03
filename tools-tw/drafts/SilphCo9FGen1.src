@@ -1,0 +1,35 @@
+; SilphCo9F -> SilphCo9FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SilphCo9FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo9FNurseText: 
+NPC SilphCo9FG1NurseScript: ?
+TRAINER TrainerSilphCo9FG1A GRUNTM GRUNTM_SILPH9_G1A EVENT_BEAT_SILPH9_TRAINER_0_G1: Your POKéMON seem/to adore you, kid! || Ghaaah! || If I had started/as a trainer at/your age...
+TRAINER TrainerSilphCo9FG1B SCIENTIST SCIENTIST_SILPH9_G1B EVENT_BEAT_SILPH9_TRAINER_1_G1: Your POKéMON have/weak points! I/can nail them! || You/hammered me! || Exploiting weak/spots does work!/Think about/element types!
+TRAINER TrainerSilphCo9FG1C GRUNTM GRUNTM_SILPH9_G1C EVENT_BEAT_SILPH9_TRAINER_2_G1: I am one of the 4/ROCKET BROTHERS! || Warg!/Brothers, I lost! || My brothers will/avenge me!
+
+;;TEXTS
+SilphCo9FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 14,  0, SILPH_CO_10F_G1, 1
+	warp_event 16,  0, SILPH_CO_8F_G1, 1
+	warp_event 18,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  9,  3, SILPH_CO_3F_G1, 8
+	warp_event 17, 15, SILPH_CO_5F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3, 14, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo9FG1NurseScript, -1
+	object_event  2,  4, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo9FG1A, -1
+	object_event 21, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo9FG1B, -1
+	object_event 13, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo9FG1C, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,172 @@
+; SilphCo9F -> SilphCo9FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SilphCo9FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, SilphCo9FG1DoorsCallback
+
+TRAINER TrainerSilphCo9FG1A GRUNTM GRUNTM_SILPH9_G1A EVENT_BEAT_SILPH9_TRAINER_0_G1: 你的寶可夢/好像很喜歡你/呢，小鬼！ || 嘎啊！ || 要是我也從你/這個年紀就開始/當訓練家……
+TRAINER TrainerSilphCo9FG1B SCIENTIST SCIENTIST_SILPH9_G1B EVENT_BEAT_SILPH9_TRAINER_1_G1: 你的寶可夢/有弱點！/我會狠狠/攻擊那裡！ || 你把我/打垮了！ || 攻擊弱點/真的有用！/想想屬性吧！
+TRAINER TrainerSilphCo9FG1C GRUNTM GRUNTM_SILPH9_G1C EVENT_BEAT_SILPH9_TRAINER_2_G1: 我是火箭四兄弟/之一！ || 哇！/兄弟們，我輸了！ || 我的兄弟們/會替我報仇！
+
+SilphCo9FG1NurseScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .thanks
+	writetext SilphCo9FG1NurseTiredText
+	waitbutton
+	closetext
+	special FadeOutToBlack
+	special HealParty
+	playsound SFX_FULL_HEAL
+	waitsfx
+	special FadeInFromBlack
+	opentext
+	writetext SilphCo9FG1NurseDontGiveUpText
+	waitbutton
+	closetext
+	end
+.thanks
+	writetext SilphCo9FG1NurseThanksText
+	waitbutton
+	closetext
+	end
+
+T SilphCo9FG1NurseTiredText: 你看起來/好累喔！/稍微小睡/一下吧！
+T SilphCo9FG1NurseDontGiveUpText: 不要放棄喔！
+T SilphCo9FG1NurseThanksText: 真的/太謝謝你了！
+SilphCo9FG1DoorsCallback:
+	checkevent EVENT_SILPH9_DOOR1_G1
+	iftrue .open1
+	changeblock 2, 8, $5f
+.open1
+	checkevent EVENT_SILPH9_DOOR2_G1
+	iftrue .open2
+	changeblock 18, 4, $54
+.open2
+	checkevent EVENT_SILPH9_DOOR3_G1
+	iftrue .open3
+	changeblock 18, 10, $54
+.open3
+	checkevent EVENT_SILPH9_DOOR4_G1
+	iftrue .open4
+	changeblock 10, 12, $5f
+.open4
+	endcallback
+
+SilphCo9FG1Door1Script:
+	checkevent EVENT_SILPH9_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo9FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 2, 8, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH9_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo9FG1NeedCardKeyText
+
+SilphCo9FG1Door2Script:
+	checkevent EVENT_SILPH9_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo9FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 18, 4, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH9_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo9FG1NeedCardKeyText
+
+SilphCo9FG1Door3Script:
+	checkevent EVENT_SILPH9_DOOR3_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo9FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 18, 10, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH9_DOOR3_G1
+.end
+	end
+.locked
+	jumptext SilphCo9FG1NeedCardKeyText
+
+SilphCo9FG1Door4Script:
+	checkevent EVENT_SILPH9_DOOR4_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo9FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 10, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH9_DOOR4_G1
+.end
+	end
+.locked
+	jumptext SilphCo9FG1NeedCardKeyText
+
+T SilphCo9FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo9FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+
+
+;;TEXTS
+SilphCo9FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 14,  0, SILPH_CO_10F_G1, 1
+	warp_event 16,  0, SILPH_CO_8F_G1, 1
+	warp_event 18,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  9,  3, SILPH_CO_3F_G1, 8
+	warp_event 17, 15, SILPH_CO_5F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  2,  8, BGEVENT_READ, SilphCo9FG1Door1Script
+	bg_event  3,  8, BGEVENT_READ, SilphCo9FG1Door1Script
+	bg_event  2,  9, BGEVENT_READ, SilphCo9FG1Door1Script
+	bg_event  3,  9, BGEVENT_READ, SilphCo9FG1Door1Script
+	bg_event 18,  4, BGEVENT_READ, SilphCo9FG1Door2Script
+	bg_event 19,  4, BGEVENT_READ, SilphCo9FG1Door2Script
+	bg_event 18,  5, BGEVENT_READ, SilphCo9FG1Door2Script
+	bg_event 19,  5, BGEVENT_READ, SilphCo9FG1Door2Script
+	bg_event 18, 10, BGEVENT_READ, SilphCo9FG1Door3Script
+	bg_event 19, 10, BGEVENT_READ, SilphCo9FG1Door3Script
+	bg_event 18, 11, BGEVENT_READ, SilphCo9FG1Door3Script
+	bg_event 19, 11, BGEVENT_READ, SilphCo9FG1Door3Script
+	bg_event 10, 12, BGEVENT_READ, SilphCo9FG1Door4Script
+	bg_event 11, 12, BGEVENT_READ, SilphCo9FG1Door4Script
+	bg_event 10, 13, BGEVENT_READ, SilphCo9FG1Door4Script
+	bg_event 11, 13, BGEVENT_READ, SilphCo9FG1Door4Script
+
+	def_object_events
+	object_event  3, 14, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo9FG1NurseScript, -1
+	object_event  2,  4, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo9FG1A, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 21, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo9FG1B, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 13, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo9FG1C, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

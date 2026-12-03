@@ -1,0 +1,263 @@
+; SilphCo7F -> SilphCo7FGen1, Gen 1 layout (round 1).
+	object_const_def
+	const SILPHCO7FG1_OBJ0
+	const SILPHCO7FG1_OBJ1
+	const SILPHCO7FG1_OBJ2
+	const SILPHCO7FG1_OBJ3
+	const SILPHCO7FG1_OBJ4
+	const SILPHCO7FG1_OBJ5
+	const SILPHCO7FG1_OBJ6
+	const SILPHCO7FG1_OBJ7
+	const SILPHCO7FG1_RIVAL
+	const SILPHCO7FG1_OBJ9
+	const SILPHCO7FG1_OBJ10
+	const SILPHCO7FG1_OBJ11
+
+SilphCo7FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, SilphCo7FG1DoorsCallback
+
+TRAINER TrainerSilphCo7FG1A GRUNTM GRUNTM_SILPH7_G1A EVENT_BEAT_SILPH7_TRAINER_0_G1: 啊哈！/我聞到了/小老鼠的味道！ || 熄燈/了！ || 光是到處亂竄，/是找不到/老大的！
+TRAINER TrainerSilphCo7FG1B SCIENTIST SCIENTIST_SILPH7_G1B EVENT_BEAT_SILPH7_TRAINER_1_G1: 嘿嘿！|你把我當成/西爾佛的員工了？ || 我/完了！ || 你年紀雖小，/卻是個/高明的訓練家！
+TRAINER TrainerSilphCo7FG1C GRUNTM GRUNTM_SILPH7_G1C EVENT_BEAT_SILPH7_TRAINER_2_G1: 我是火箭四兄弟/之一！ || 啊！/兄弟們，我輸了！ || 沒關係。/我的兄弟們/會幫我報仇！
+TRAINER TrainerSilphCo7FG1D GRUNTM GRUNTM_SILPH7_G1D EVENT_BEAT_SILPH7_TRAINER_3_G1: 小孩入侵者？/一定就是你！ || 好吧！/我輸了！ || 在老大發火/之前，/快點回家吧！
+SilphCo7FG1Item1:
+	itemball CALCIUM
+
+SilphCo7FG1Item2:
+	itemball TM_CURSE ; Gen 1 TM03 (SWORDS_DANCE) -> Crystal TM03
+
+
+SilphCo7FG1SilphWorkerM1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_LAPRAS_SILPH_G1
+	iftrue .after
+	writetext SilphCo7FG1LaprasOfferText
+	promptbutton
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .full
+	writetext SilphCo7FG1GotLaprasText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke LAPRAS, 15
+	setevent EVENT_GOT_LAPRAS_SILPH_G1
+	writetext SilphCo7FG1LaprasInfoText
+	waitbutton
+	closetext
+	end
+.full
+	writetext SilphCo7FG1PartyFullText
+	waitbutton
+	closetext
+	end
+.after
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .saved
+	writetext SilphCo7FG1BossWentUpText
+	waitbutton
+	closetext
+	end
+.saved
+	writetext SilphCo7FG1SavedText
+	waitbutton
+	closetext
+	end
+
+T SilphCo7FG1LaprasOfferText: 喔！嗨！你不是/火箭隊的！/你是來救我們的？/真是謝謝你！|為了答謝你，/這隻寶可夢/就送給你吧。
+T SilphCo7FG1GotLaprasText: <PLAYER>得到了/拉普拉斯！
+T SilphCo7FG1LaprasInfoText: 牠是拉普拉斯。/非常聰明喔。|我們一直把牠/養在研究室裡，/但跟著你/一定會更好！|我想你會是/拉普拉斯的/好訓練家！|牠很會游泳，/可以載你/渡過水面喔！
+T SilphCo7FG1PartyFullText: 你的同伴/好像已經滿了。
+T SilphCo7FG1BossWentUpText: 火箭隊的老大/往會議室去了！/我們的社長/沒事吧？
+T SilphCo7FG1SavedText: 終於得救了！/謝謝你！
+
+SilphCo7FG1RivalTrigger:
+	checkevent EVENT_BEAT_SILPH_RIVAL_G1
+	iftrue .end
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	turnobject PLAYER, DOWN
+	opentext
+	writetext SilphCo7FG1RivalText
+	waitbutton
+	closetext
+	winlosstext SilphCo7FG1RivalWinText, SilphCo7FG1RivalLossText
+	setlasttalked SILPHCO7FG1_RIVAL
+	loadtrainer RIVAL1, RIVAL1_SILPH_G1
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SILPH_RIVAL_G1
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext SilphCo7FG1RivalAfterText
+	waitbutton
+	closetext
+	applymovement SILPHCO7FG1_RIVAL, SilphCo7FG1RivalLeaveMovement
+	disappear SILPHCO7FG1_RIVAL
+	special RestartMapMusic
+.end
+	end
+
+SilphCo7FG1RivalScript:
+	jumptextfaceplayer SilphCo7FG1RivalText
+
+SilphCo7FG1RivalLeaveMovement:
+	step RIGHT
+	step DOWN
+	step DOWN
+	step DOWN
+	step DOWN
+	step_end
+
+T SilphCo7FG1RivalText: <RIVAL>：哈哈哈！/我就知道在這裡/等你一定會/出現！|看來火箭隊/拖慢了你的/速度嘛！/不過我不在乎！|我在金黃市/看到你，就想看看/你有沒有變強！
+T! SilphCo7FG1RivalWinText: 哎呀！|這麼說，你已經/準備好面對/火箭隊老大了！
+T! SilphCo7FG1RivalLossText: <RIVAL>：該怎麼/說呢？|你還不夠格/跟我們這些/大人物玩啦！
+T SilphCo7FG1RivalAfterText: 好啦，<PLAYER>！|我要繼續/往上爬了！|看著我的圖鑑，/我開始明白/什麼寶可夢強，/牠們又怎麼進化！|我要去/寶可夢聯盟/把四天王/踢下台！|我會成為/全世界最強的/訓練家！|<PLAYER>，/祝你好運啦！/別太緊張！/再會啦！
+SilphCo7FG1SilphWorkerM2Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM2ScriptText
+.after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM2ScriptAfterText
+
+T SilphCo7FG1SilphWorkerM2ScriptText: 火箭隊的目標/是什麼寶可夢/都抓得到的/大師球！
+T SilphCo7FG1SilphWorkerM2ScriptAfterText: 因為火箭隊，/我們取消了/大師球計畫。
+
+SilphCo7FG1SilphWorkerM3Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM3ScriptText
+.after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM3ScriptAfterText
+
+T SilphCo7FG1SilphWorkerM3ScriptText: 要是火箭隊/佔領了西爾佛/或我們的寶可夢/就糟了！
+T SilphCo7FG1SilphWorkerM3ScriptAfterText: 哇！你一個人/就趕走了/火箭隊？
+
+SilphCo7FG1SilphWorkerM4Script:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM4ScriptText
+.after
+	jumptextfaceplayer SilphCo7FG1SilphWorkerM4ScriptAfterText
+
+T SilphCo7FG1SilphWorkerM4ScriptText: 你！這裡/很危險啊！/你是來救我的？/不行啦！
+T SilphCo7FG1SilphWorkerM4ScriptAfterText: 終於安全了！/謝謝你！
+
+SilphCo7FG1DoorsCallback:
+	checkevent EVENT_SILPH7_DOOR1_G1
+	iftrue .open1
+	changeblock 10, 6, $54
+.open1
+	checkevent EVENT_SILPH7_DOOR2_G1
+	iftrue .open2
+	changeblock 20, 4, $54
+.open2
+	checkevent EVENT_SILPH7_DOOR3_G1
+	iftrue .open3
+	changeblock 20, 12, $54
+.open3
+	endcallback
+
+SilphCo7FG1Door1Script:
+	checkevent EVENT_SILPH7_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo7FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 10, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH7_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo7FG1NeedCardKeyText
+
+SilphCo7FG1Door2Script:
+	checkevent EVENT_SILPH7_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo7FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 20, 4, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH7_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo7FG1NeedCardKeyText
+
+SilphCo7FG1Door3Script:
+	checkevent EVENT_SILPH7_DOOR3_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo7FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 20, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH7_DOOR3_G1
+.end
+	end
+.locked
+	jumptext SilphCo7FG1NeedCardKeyText
+
+T SilphCo7FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo7FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+
+
+;;TEXTS
+SilphCo7FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16,  0, SILPH_CO_8F_G1, 2
+	warp_event 22,  0, SILPH_CO_6F_G1, 1
+	warp_event 18,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  5,  7, SILPH_CO_11F_G1, 4
+	warp_event  5,  3, SILPH_CO_3F_G1, 9
+	warp_event 21, 15, SILPH_CO_5F_G1, 4
+
+	def_coord_events
+	coord_event  3,  2, -1, SilphCo7FG1RivalTrigger
+	coord_event  3,  3, -1, SilphCo7FG1RivalTrigger
+
+	def_bg_events
+	bg_event 10,  6, BGEVENT_READ, SilphCo7FG1Door1Script
+	bg_event 11,  6, BGEVENT_READ, SilphCo7FG1Door1Script
+	bg_event 10,  7, BGEVENT_READ, SilphCo7FG1Door1Script
+	bg_event 11,  7, BGEVENT_READ, SilphCo7FG1Door1Script
+	bg_event 20,  4, BGEVENT_READ, SilphCo7FG1Door2Script
+	bg_event 21,  4, BGEVENT_READ, SilphCo7FG1Door2Script
+	bg_event 20,  5, BGEVENT_READ, SilphCo7FG1Door2Script
+	bg_event 21,  5, BGEVENT_READ, SilphCo7FG1Door2Script
+	bg_event 20, 12, BGEVENT_READ, SilphCo7FG1Door3Script
+	bg_event 21, 12, BGEVENT_READ, SilphCo7FG1Door3Script
+	bg_event 20, 13, BGEVENT_READ, SilphCo7FG1Door3Script
+	bg_event 21, 13, BGEVENT_READ, SilphCo7FG1Door3Script
+
+	def_object_events
+	object_event  1,  5, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM1Script, -1
+	object_event 13, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM2Script, -1
+	object_event  7, 10, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM3Script, -1
+	object_event 10,  8, SPRITE_TEACHER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM4Script, -1
+	object_event 13,  1, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo7FG1A, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  2, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo7FG1B, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 20,  2, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo7FG1C, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 19, 14, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo7FG1D, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  3,  7, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1RivalScript, EVENT_BEAT_SILPH_RIVAL_G1
+	object_event  1,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo7FG1Item1, EVENT_SILPH7_ITEM1_G1
+	object_event 24, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo7FG1Item2, EVENT_SILPH7_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

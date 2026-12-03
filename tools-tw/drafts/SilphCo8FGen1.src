@@ -1,0 +1,37 @@
+; SilphCo8F -> SilphCo8FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SilphCo8FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo8FSilphWorkerMText: I wonder if SILPH/is finished... ## Thanks for saving/us!
+NPC SilphCo8FG1SilphWorkerMScript: I wonder if SILPH/is finished...
+TRAINER TrainerSilphCo8FG1A GRUNTM GRUNTM_SILPH8_G1A EVENT_BEAT_SILPH8_TRAINER_0_G1: That's as far as/you'll go! || Not/enough grit! || If you don't turn/back, I'll call/for backup!
+TRAINER TrainerSilphCo8FG1B SCIENTIST SCIENTIST_SILPH8_G1B EVENT_BEAT_SILPH8_TRAINER_1_G1: You're causing us/problems! || Huh?/I lost? || So, what do you/think of SILPH/BUILDING's maze?
+TRAINER TrainerSilphCo8FG1C GRUNTM GRUNTM_SILPH8_G1C EVENT_BEAT_SILPH8_TRAINER_2_G1: I am one of the 4/ROCKET BROTHERS! || Whoo!/Oh brothers! || I'll leave you up/to my brothers!
+
+;;TEXTS
+SilphCo8FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16,  0, SILPH_CO_9F_G1, 2
+	warp_event 14,  0, SILPH_CO_7F_G1, 1
+	warp_event 18,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  3, 11, SILPH_CO_8F_G1, 7
+	warp_event  3, 15, SILPH_CO_2F_G1, 5
+	warp_event 11,  5, SILPH_CO_2F_G1, 6
+	warp_event 11,  9, SILPH_CO_8F_G1, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo8FG1SilphWorkerMScript, -1
+	object_event 19,  2, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo8FG1A, -1
+	object_event 10,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo8FG1B, -1
+	object_event 12, 15, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo8FG1C, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

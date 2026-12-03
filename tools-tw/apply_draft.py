@@ -81,12 +81,14 @@ for l in src:
         elif "TODO" in l:
             missing.append(f"warp {wn}")
     mo = re.search(r"OBJECTTYPE_\w+, \d+, (\w+?)(?:Script)?, ", l) or re.search(r"BGEVENT_READ, (\w+)", l)
-    if mo and (mo.group(1) in drops):
+    names = (mo.group(1), mo.group(1) + "Script") if mo else ()
+    if any(n in drops for n in names):
         continue
-    if mo and mo.group(1) in objflags:
-        l = re.sub(r", -1$", f", {objflags[mo.group(1)]}", l)
-    if mo and mo.group(1) in sprites:
-        l = re.sub(r"SPRITE_\w+", sprites[mo.group(1)], l, 1)
+    for n in names:
+        if n in objflags:
+            l = re.sub(r", -1$", f", {objflags[n]}", l)
+        if n in sprites:
+            l = re.sub(r"SPRITE_\w+", sprites[n], l, 1)
     out.append(l)
     if l.strip() == "object_const_def":
         out += [f"\tconst {c}" for c in consts]

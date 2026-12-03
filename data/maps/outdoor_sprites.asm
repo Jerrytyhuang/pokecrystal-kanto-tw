@@ -169,24 +169,24 @@ CeruleanGroupSprites:
 ; map connection does not reload sprites. Covers Crystal's Saffron sprites as well.
 SaffronGroupSprites:
 	db SPRITE_PIKACHU
-	db SPRITE_CLERK
 	db SPRITE_TEACHER
 	db SPRITE_YOUNGSTER
 	db SPRITE_FISHER
-	db SPRITE_OFFICER
-	db SPRITE_BLUE
-	db SPRITE_GRAMPS
-	db SPRITE_BUG_CATCHER
 	db SPRITE_LASS
-	db SPRITE_SUPER_NERD
 	db SPRITE_COOLTRAINER_F
 	db SPRITE_COOLTRAINER_M
 	db SPRITE_POKEFAN_M
 	db SPRITE_ROCKET
-	db SPRITE_MISTY
-	db SPRITE_SLOWPOKE
-	db SPRITE_POKE_BALL
-	db SPRITE_FRUIT_TREE
+	db SPRITE_SCIENTIST
+	db SPRITE_GENTLEMAN
+	db SPRITE_ROCKER
+	db SPRITE_BIRD
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 	db 0
 	db 0
 	db 0

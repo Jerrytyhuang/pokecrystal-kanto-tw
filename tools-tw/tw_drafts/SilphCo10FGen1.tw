@@ -1,0 +1,45 @@
+@flags EVENT_BEAT_SILPH_GIOVANNI_G1 EVENT_SILPH10_DOOR1_G1
+@objflag TrainerSilphCo10FG1A = EVENT_BEAT_SILPH_GIOVANNI_G1
+@objflag TrainerSilphCo10FG1B = EVENT_BEAT_SILPH_GIOVANNI_G1
+TrainerSilphCo10FG1A = 歡迎來到/１０樓！/真高興你來/陪我玩！ || 我/嚇呆了！ || 可惜，/會議室還要/再上一層樓！
+TrainerSilphCo10FG1B = 別再玩這種/無聊的遊戲了！ || 沒有/接關了！ || 打敗我/你滿意了吧？/那就回家去吧！
+@dropline SilphCo10FG1SilphWorkerFScript
+@raw
+SilphCo10FG1SilphWorkerFScript:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo10FG1SilphWorkerFScriptText
+.after
+	jumptextfaceplayer SilphCo10FG1SilphWorkerFScriptAfterText
+
+T SilphCo10FG1SilphWorkerFScriptText: 哇啊啊啊！/我好怕！
+T SilphCo10FG1SilphWorkerFScriptAfterText: 我哭的事/請幫我保密！
+
+SilphCo10FG1DoorsCallback:
+	checkevent EVENT_SILPH10_DOOR1_G1
+	iftrue .open1
+	changeblock 10, 8, $54
+.open1
+	endcallback
+
+SilphCo10FG1Door1Script:
+	checkevent EVENT_SILPH10_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo10FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 10, 8, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH10_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo10FG1NeedCardKeyText
+
+T SilphCo10FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo10FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+

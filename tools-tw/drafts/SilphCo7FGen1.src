@@ -1,0 +1,59 @@
+; SilphCo7F -> SilphCo7FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _SilphCo7FRivalWaitedHereText=<RIVAL>: Hahaha!/I thought you'd/turn up if I/waited here!|I guess TEAM/ROCKET slowed you/down! Not that I/care!|I saw you in/SAFFRON, so I/decided to see if/you got better! ## _SilphCo7FRivalDefeatedText=Oh-oh!/So, you are ready/for BOSS ROCKET! ## _SilphCo7FRivalVictoryText=<RIVAL>: How can/I put this?|You're not good/enough to play/with us big boys! ## _SilphCo7FRivalGoodLuckToYouText=Well, <PLAYER>!|I'm moving on up/and ahead!|By checking my/POKéDEX, I'm/starting to see/what's strong and/how they evolve!|I'm going to the/POKéMON LEAGUE/to boot out the/ELITE FOUR!|I'll become the/world's most/powerful trainer!|<PLAYER>, well/good luck to you!/Don't sweat it!/Smell ya!
+	object_const_def
+
+SilphCo7FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo7FSilphWorkerM1Text: Oh! Hi! You're/not a ROCKET! You/came to save us?/Why, thank you!|I want you to/have this POKéMON/for saving us. ## It's LAPRAS. It's/very intelligent.|We kept it in our/lab, but it will/be much better/off with you!|I think you will/be a good trainer/for LAPRAS!|It's a good/swimmer. It'll/give you a lift! ## TEAM ROCKET's/BOSS went to the/boardroom! Is our/PRESIDENT OK? ## Saved at last!/Thank you!
+NPC SilphCo7FG1SilphWorkerM1Script: Oh! Hi! You're/not a ROCKET! You/came to save us?/Why, thank you!|I want you to/have this POKéMON/for saving us.
+; TODO scripted SilphCo7FSilphWorkerM2Text: TEAM ROCKET was/after the MASTER/BALL which will/catch any POKéMON! ## We canceled the/MASTER BALL/project because/of TEAM ROCKET.
+NPC SilphCo7FG1SilphWorkerM2Script: TEAM ROCKET was/after the MASTER/BALL which will/catch any POKéMON!
+; TODO scripted SilphCo7FSilphWorkerM3Text: It would be bad/if TEAM ROCKET/took over SILPH/or our POKéMON! ## Wow! You chased/off TEAM ROCKET/all by yourself?
+NPC SilphCo7FG1SilphWorkerM3Script: It would be bad/if TEAM ROCKET/took over SILPH/or our POKéMON!
+; TODO scripted SilphCo7FSilphWorkerM4Text: You! It's really/dangerous here!/You came to save/me? You can't! ## Safe at last!/Oh thank you!
+NPC SilphCo7FG1SilphWorkerM4Script: You! It's really/dangerous here!/You came to save/me? You can't!
+TRAINER TrainerSilphCo7FG1A GRUNTM GRUNTM_SILPH7_G1A EVENT_BEAT_SILPH7_TRAINER_0_G1: Aha! I smell a/little rat! || Lights/out! || You won't find my/BOSS by just/scurrying around!
+TRAINER TrainerSilphCo7FG1B SCIENTIST SCIENTIST_SILPH7_G1B EVENT_BEAT_SILPH7_TRAINER_1_G1: Heheh!|You mistook me for/a SILPH worker? || I'm/done! || Despite your age,/you are a skilled/trainer!
+TRAINER TrainerSilphCo7FG1C GRUNTM GRUNTM_SILPH7_G1C EVENT_BEAT_SILPH7_TRAINER_2_G1: I am one of the 4/ROCKET BROTHERS! || Aack!/Brothers, I lost! || Doesn't matter./My brothers will/repay the favor!
+TRAINER TrainerSilphCo7FG1D GRUNTM GRUNTM_SILPH7_G1D EVENT_BEAT_SILPH7_TRAINER_3_G1: A child intruder?/That must be you! || Fine!/I lost! || Go on home/before my BOSS/gets ticked off!
+; TODO scripted SilphCo7FRivalText: <RIVAL>: What/kept you <PLAYER>?
+NPC SilphCo7FG1RivalScript: <RIVAL>: What/kept you <PLAYER>?
+SilphCo7FG1Item1:
+	itemball CALCIUM
+
+SilphCo7FG1Item2:
+	itemball TM_CURSE ; Gen 1 TM03 (SWORDS_DANCE) -> Crystal TM03
+
+
+;;TEXTS
+SilphCo7FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16,  0, SILPH_CO_8F_G1, 2
+	warp_event 22,  0, SILPH_CO_6F_G1, 1
+	warp_event 18,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  5,  7, SILPH_CO_11F_G1, 4
+	warp_event  5,  3, SILPH_CO_3F_G1, 9
+	warp_event 21, 15, SILPH_CO_5F_G1, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  1,  5, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM1Script, -1
+	object_event 13, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM2Script, -1
+	object_event  7, 10, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM3Script, -1
+	object_event 10,  8, SPRITE_TEACHER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1SilphWorkerM4Script, -1
+	object_event 13,  1, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo7FG1A, -1
+	object_event  2, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo7FG1B, -1
+	object_event 20,  2, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo7FG1C, -1
+	object_event 19, 14, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo7FG1D, -1
+	object_event  3,  7, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo7FG1RivalScript, -1
+	object_event  1,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo7FG1Item1, EVENT_SILPH7_ITEM1_G1
+	object_event 24, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo7FG1Item2, EVENT_SILPH7_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

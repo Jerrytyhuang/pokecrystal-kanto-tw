@@ -1,0 +1,39 @@
+; SilphCo2F -> SilphCo2FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SilphCo2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo2FSilphWorkerFText: <PLAYER> got//! ## TM36 is/SELFDESTRUCT!|It's powerful, but/the POKéMON that/uses it faints!/Be careful. ## You don't have any/room for this.
+NPC SilphCo2FG1SilphWorkerFScript: <PLAYER> got//!
+TRAINER TrainerSilphCo2FG1A SCIENTIST SCIENTIST_SILPH2_G1A EVENT_BEAT_SILPH2_TRAINER_0_G1: Help! I'm a SILPH/employee. || How/did you know I/was a ROCKET? || I work for both/SILPH and TEAM/ROCKET!
+TRAINER TrainerSilphCo2FG1B SCIENTIST SCIENTIST_SILPH2_G1B EVENT_BEAT_SILPH2_TRAINER_1_G1: It's off limits/here! Go home! || You're/good. || Can you solve the/maze in here?
+TRAINER TrainerSilphCo2FG1C GRUNTM GRUNTM_SILPH2_G1C EVENT_BEAT_SILPH2_TRAINER_2_G1: No kids are/allowed in here! || Tough! || Diamond-shaped/tiles are/teleport blocks!|They're hi-tech/transporters!
+TRAINER TrainerSilphCo2FG1D GRUNTM GRUNTM_SILPH2_G1D EVENT_BEAT_SILPH2_TRAINER_3_G1: Hey kid! What are/you doing here? || I goofed! || SILPH CO. will/be merged with/TEAM ROCKET!
+
+;;TEXTS
+SilphCo2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 24,  0, SILPH_CO_1F, 3
+	warp_event 26,  0, SILPH_CO_3F_G1, 1
+	warp_event 20,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  3,  3, SILPH_CO_3F_G1, 7
+	warp_event 13,  3, SILPH_CO_8F_G1, 5
+	warp_event 27, 15, SILPH_CO_8F_G1, 6
+	warp_event  9, 15, SILPH_CO_6F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 10,  1, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo2FG1SilphWorkerFScript, -1
+	object_event  5, 12, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo2FG1A, -1
+	object_event 24, 13, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo2FG1B, -1
+	object_event 16, 11, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo2FG1C, -1
+	object_event 24,  7, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo2FG1D, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

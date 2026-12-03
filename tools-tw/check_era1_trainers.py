@@ -102,7 +102,7 @@ def yellow_ref():
         if line.startswith("#") or not line.strip():
             continue
         t = line.split()
-        ref[(t[0], int(t[1]))] = [(int(t[i]), {"FARFETCHD": "FARFETCH_D"}.get(t[i + 1], t[i + 1])) for i in range(2, len(t), 2)]
+        ref[(t[0], int(t[1]))] = [(int(t[i]), {"FARFETCHD": "FARFETCH_D", "MR_MIME": "MR__MIME"}.get(t[i + 1], t[i + 1])) for i in range(2, len(t), 2)]
     return ref
 
 

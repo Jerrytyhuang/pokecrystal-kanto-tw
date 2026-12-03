@@ -1,0 +1,6 @@
+@warp 1 = SAFFRON_CITY, 7
+@warp 2 = SAFFRON_CITY, 7
+@drop warp 5
+@flags EVENT_BEAT_SILPH_GIOVANNI_G1
+SilphCo1FG1LinkReceptionistScript = 歡迎光臨！|社長在１１樓的/會議室！
+@raw

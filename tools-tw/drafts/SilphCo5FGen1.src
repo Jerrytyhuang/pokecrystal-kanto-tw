@@ -1,0 +1,57 @@
+; SilphCo5F -> SilphCo5FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SilphCo5FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo5FSilphWorkerMText: TEAM ROCKET is/in an uproar over/some intruder./That's you right? ## TEAM ROCKET took/off! You're our/hero! Thank you!
+NPC SilphCo5FG1SilphWorkerMScript: TEAM ROCKET is/in an uproar over/some intruder./That's you right?
+TRAINER TrainerSilphCo5FG1A GRUNTM GRUNTM_SILPH5_G1A EVENT_BEAT_SILPH5_TRAINER_0_G1: I heard a kid was/wandering around. || Boom! || It's not smart/to pick a fight/with TEAM ROCKET!
+TRAINER TrainerSilphCo5FG1B SCIENTIST SCIENTIST_SILPH5_G1B EVENT_BEAT_SILPH5_TRAINER_1_G1: We study POKé/BALL technology/on this floor! || Dang!/Blast it! || We worked on the/ultimate POKé/BALL which would/catch anything!
+TRAINER TrainerSilphCo5FG1C JUGGLER JUGGLER_SILPH5_G1C EVENT_BEAT_SILPH5_TRAINER_2_G1: Whaaat? There/shouldn't be any/children here! || Oh/goodness! || You're only on 5F./It's a long way/to my BOSS!
+TRAINER TrainerSilphCo5FG1D GRUNTM GRUNTM_SILPH5_G1D EVENT_BEAT_SILPH5_TRAINER_3_G1: Show TEAM ROCKET/a little respect! || Cough.../Cough... || Which reminds me.|KOFFING evolves/into WEEZING!
+SilphCo5FG1Item1:
+	itemball TM_PSYCH_UP ; Gen 1 TM09 (TAKE_DOWN) -> Crystal TM09
+
+SilphCo5FG1Item2:
+	itemball PROTEIN
+
+SilphCo5FG1Item3:
+	itemball CARD_KEY
+
+NPC SilphCo5FG1PokemonReport1Script: It's a POKéMON/REPORT!|POKéMON LAB/created PORYGON,/the first virtual/reality POKéMON.
+NPC SilphCo5FG1PokemonReport2Script: It's a POKéMON/REPORT!|Over 160 POKéMON/techniques have/been confirmed.
+NPC SilphCo5FG1PokemonReport3Script: It's a POKéMON/REPORT!|4 POKéMON evolve/only when traded/by link-cable.
+
+;;TEXTS
+SilphCo5FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 24,  0, SILPH_CO_6F_G1, 2
+	warp_event 26,  0, SILPH_CO_4F_G1, 2
+	warp_event 20,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event 27,  3, SILPH_CO_7F_G1, 6
+	warp_event  9, 15, SILPH_CO_9F_G1, 5
+	warp_event 11,  5, SILPH_CO_3F_G1, 5
+	warp_event  3, 15, SILPH_CO_3F_G1, 6
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 13,  9, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo5FG1SilphWorkerMScript, -1
+	object_event  8, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 1, TrainerSilphCo5FG1A, -1
+	object_event  8,  3, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerSilphCo5FG1B, -1
+	object_event 18, 10, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo5FG1C, -1
+	object_event 28,  4, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo5FG1D, -1
+	object_event  2, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo5FG1Item1, EVENT_SILPH5_ITEM1_G1
+	object_event  4,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo5FG1Item2, EVENT_SILPH5_ITEM2_G1
+	object_event 21, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo5FG1Item3, EVENT_SILPH5_ITEM3_G1
+	object_event 22, 12, SPRITE_PAPER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo5FG1PokemonReport1Script, -1
+	object_event 25, 10, SPRITE_PAPER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo5FG1PokemonReport2Script, -1
+	object_event 24,  6, SPRITE_PAPER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo5FG1PokemonReport3Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

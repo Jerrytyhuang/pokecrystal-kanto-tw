@@ -1293,4 +1293,46 @@ SafariZoneWestGen1_Blocks:
 
 SafariZoneWestRestHouseGen1_Blocks:
 	INCBIN "maps/gen1/SafariZoneWestRestHouseGen1.blk"
+
+SaffronCityGen1_Blocks:
+	INCBIN "maps/gen1/SaffronCityGen1.blk"
+
+SaffronGymGen1_Blocks:
+	INCBIN "maps/gen1/SaffronGymGen1.blk"
+
+SilphCo1FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo1FGen1.blk"
+
+SilphCo2FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo2FGen1.blk"
+
+SilphCo3FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo3FGen1.blk"
+
+SilphCo4FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo4FGen1.blk"
+
+SilphCo5FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo5FGen1.blk"
+
+SilphCo6FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo6FGen1.blk"
+
+SilphCo7FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo7FGen1.blk"
+
+SilphCo8FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo8FGen1.blk"
+
+SilphCo9FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo9FGen1.blk"
+
+SilphCo10FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo10FGen1.blk"
+
+SilphCo11FGen1_Blocks:
+	INCBIN "maps/gen1/SilphCo11FGen1.blk"
+
+SilphCoElevatorGen1_Blocks:
+	INCBIN "maps/gen1/SilphCoElevatorGen1.blk"
 ; r1maps end

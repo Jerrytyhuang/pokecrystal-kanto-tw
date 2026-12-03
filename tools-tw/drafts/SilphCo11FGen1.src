@@ -1,0 +1,39 @@
+; SilphCo11F -> SilphCo11FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _SilphCo11FGiovanniText=Ah, <PLAYER>!/So we meet again!|The PRESIDENT and/I are discussing/a vital business/proposition.|Keep your nose/out of grown-up/matters...|or, experience a/world of pain! ## _SilphCo11FGiovanniILostAgainText=Arrgh!!/I lost again!? ## _SilphCo11FGiovanniYouRuinedOurPlansText=Blast it all!/You ruined our/plans for SILPH!|But, TEAM ROCKET/will never fall!|<PLAYER>! Never/forget that all/POKéMON exist/for TEAM ROCKET!|I must go, but I/shall return!
+	object_const_def
+
+SilphCo11FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted SilphCo11FSilphPresidentText: PRESIDENT: Thank/you for saving/SILPH!|I will never/forget you saved/us in our moment/of peril!|I have to thank/you in some way!|Because I am rich,/I can give you/anything!|Here, maybe this/will do! ## <PLAYER> got a//! ## PRESIDENT: You/can't buy that/anywhere!|It's our secret/prototype MASTER/BALL!|It will catch any/POKéMON without/fail!|You should be/quiet about using/it, though. ## You have no/room for this.
+NPC SilphCo11FG1SilphPresidentScript: PRESIDENT: Thank/you for saving/SILPH!|I will never/forget you saved/us in our moment/of peril!|I have to thank/you in some way!|Because I am rich,/I can give you/anything!|Here, maybe this/will do!
+NPC SilphCo11FG1BeautyScript: SECRETARY: Thank/you for rescuing/all of us!|We admire your/courage.
+TRAINER TrainerSilphCo11FG1A GIOVANNI GIOVANNI_SILPH11_G1A EVENT_BEAT_SILPH11_TRAINER_0_G1: ? || ? || ?
+NPC SilphCo11FG1JessieJamesScript: _SilphCoJessieJamesText1
+TRAINER TrainerSilphCo11FG1B GRUNTM GRUNTM_SILPH11_G1B EVENT_BEAT_SILPH11_TRAINER_1_G1: Halt! Do you have/an appointment/with my BOSS? || Gaah!/Demolished! || Watch your step,/my BOSS likes his/POKéMON tough!
+NPC SilphCo11FG1JessieJamesScript: _SilphCoJessieJamesText1
+
+;;TEXTS
+SilphCo11FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  9,  0, SILPH_CO_10F_G1, 2
+	warp_event 13,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event  5,  5, LAST_MAP, 10 ; inaccessible ; TODO dest
+	warp_event  3,  2, SILPH_CO_7F_G1, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  7,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1SilphPresidentScript, -1
+	object_event 10,  5, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1BeautyScript, -1
+	object_event  6,  9, SPRITE_GIOVANNI_G1, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo11FG1A, -1
+	object_event  2,  8, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1JessieJamesScript, -1
+	object_event 15,  9, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo11FG1B, -1
+	object_event  3,  8, SPRITE_ROCKET_GIRL, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo11FG1JessieJamesScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

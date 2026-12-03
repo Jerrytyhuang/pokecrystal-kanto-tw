@@ -74,6 +74,7 @@ DEF KRIS EQU __trainer_class__
 	const RIVAL1_CERULEAN_G1
 	const RIVAL1_SS_ANNE_G1
 	const RIVAL1_TOWER_G1
+	const RIVAL1_SILPH_G1
 	; era1-gen end
 
 	trainerclass POKEMON_PROF ; a
@@ -151,6 +152,18 @@ DEF KRIS EQU __trainer_class__
 	const JED
 	const MARC
 	const RICH
+	; era1-gen begin
+	const SCIENTIST_SILPH2_G1A
+	const SCIENTIST_SILPH2_G1B
+	const SCIENTIST_SILPH3_G1B
+	const SCIENTIST_SILPH4_G1B
+	const SCIENTIST_SILPH5_G1B
+	const SCIENTIST_SILPH6_G1B
+	const SCIENTIST_SILPH7_G1B
+	const SCIENTIST_SILPH8_G1B
+	const SCIENTIST_SILPH9_G1B
+	const SCIENTIST_SILPH10_G1B
+	; era1-gen end
 
 	trainerclass ERIKA ; 15
 	const ERIKA1
@@ -447,6 +460,24 @@ DEF KRIS EQU __trainer_class__
 	const GRUNTM_HIDEOUT_G1G
 	const GRUNTM_HIDEOUT_G1H
 	const GRUNTM_HIDEOUT_G1I
+	const GRUNTM_SILPH2_G1C
+	const GRUNTM_SILPH2_G1D
+	const GRUNTM_SILPH3_G1A
+	const GRUNTM_SILPH4_G1A
+	const GRUNTM_SILPH4_G1C
+	const GRUNTM_SILPH5_G1A
+	const GRUNTM_SILPH5_G1D
+	const GRUNTM_SILPH6_G1A
+	const GRUNTM_SILPH6_G1C
+	const GRUNTM_SILPH7_G1A
+	const GRUNTM_SILPH7_G1C
+	const GRUNTM_SILPH7_G1D
+	const GRUNTM_SILPH8_G1A
+	const GRUNTM_SILPH8_G1C
+	const GRUNTM_SILPH9_G1A
+	const GRUNTM_SILPH9_G1C
+	const GRUNTM_SILPH10_G1A
+	const GRUNTM_SILPH11_G1B
 	; era1-gen end
 
 	trainerclass GENTLEMAN ; 20
@@ -474,6 +505,17 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass SABRINA ; 23
 	const SABRINA1
+	const SABRINA_REMATCH1
+	const SABRINA_REMATCH2
+	const SABRINA_REMATCH3
+	const SABRINA_REMATCH4
+	const SABRINA_REMATCH5
+	const SABRINA_REMATCH6
+	const SABRINA_REMATCH7
+	const SABRINA_REMATCH8
+	; era1-gen begin
+	const SABRINA_GEN1
+	; era1-gen end
 
 	trainerclass BUG_CATCHER ; 24
 	const DON
@@ -752,6 +794,7 @@ DEF KRIS EQU __trainer_class__
 	const JUGGLER_FGYM_G1C
 	const JUGGLER_FGYM_G1D
 	const JUGGLER_FGYM_G1G
+	const JUGGLER_SILPH5_G1C
 	; era1-gen end
 
 	trainerclass BLACKBELT_T ; 32
@@ -775,6 +818,8 @@ DEF KRIS EQU __trainer_class__
 	const JESSIE_JAMES_HIDEOUT
 	const GIOVANNI_HIDEOUT
 	const JESSIE_JAMES_TOWER
+	const GIOVANNI_SILPH
+	const JESSIE_JAMES_SILPH
 	; era1-gen end
 
 	trainerclass PSYCHIC_T ; 34
@@ -790,6 +835,12 @@ DEF KRIS EQU __trainer_class__
 	const GILBERT
 	const JARED
 	const RODNEY
+	; era1-gen begin
+	const PSYCHIC_T_SGYM_G1C
+	const PSYCHIC_T_SGYM_G1E
+	const PSYCHIC_T_SGYM_G1G
+	const PSYCHIC_T_SGYM_G1H
+	; era1-gen end
 
 	trainerclass PICNICKER ; 35
 	const LIZ1
@@ -916,6 +967,9 @@ DEF KRIS EQU __trainer_class__
 	const MEDIUM_TOWER6_G1A
 	const MEDIUM_TOWER6_G1B
 	const MEDIUM_TOWER6_G1C
+	const MEDIUM_SGYM_G1B
+	const MEDIUM_SGYM_G1D
+	const MEDIUM_SGYM_G1F
 	; era1-gen end
 
 	trainerclass BOARDER ; 3a

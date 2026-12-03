@@ -1,0 +1,117 @@
+; SilphCo4F -> SilphCo4FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SilphCo4FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, SilphCo4FG1DoorsCallback
+
+TRAINER TrainerSilphCo4FG1A GRUNTM GRUNTM_SILPH4_G1A EVENT_BEAT_SILPH4_TRAINER_0_G1: 火箭隊已經/掌控了/西爾佛公司！ || 啊啊！ || 呼哈哈哈！/老大一直想/得到這個地方！
+TRAINER TrainerSilphCo4FG1B SCIENTIST SCIENTIST_SILPH4_G1B EVENT_BEAT_SILPH4_TRAINER_1_G1: 我的寶可夢是/我忠實的士兵！ || 可惡！/你們這些/沒用的寶可夢！ || 門都上了/電子鎖！/要用萬用鑰匙/才能打開！
+TRAINER TrainerSilphCo4FG1C GRUNTM GRUNTM_SILPH4_G1C EVENT_BEAT_SILPH4_TRAINER_2_G1: 發現入侵者！ || 你/是誰？ || 我最好去/１１樓報告/老大！
+SilphCo4FG1Item1:
+	itemball FULL_HEAL
+
+SilphCo4FG1Item2:
+	itemball MAX_REVIVE
+
+SilphCo4FG1Item3:
+	itemball ESCAPE_ROPE
+
+
+SilphCo4FG1SilphWorkerMScript:
+	checkevent EVENT_BEAT_SILPH_GIOVANNI_G1
+	iftrue .after
+	jumptextfaceplayer SilphCo4FG1SilphWorkerMScriptText
+.after
+	jumptextfaceplayer SilphCo4FG1SilphWorkerMScriptAfterText
+
+T SilphCo4FG1SilphWorkerMScriptText: 噓！/你沒看到我/正在躲嗎？
+T SilphCo4FG1SilphWorkerMScriptAfterText: 咦？火箭隊/走了嗎？
+
+SilphCo4FG1DoorsCallback:
+	checkevent EVENT_SILPH4_DOOR1_G1
+	iftrue .open1
+	changeblock 4, 12, $54
+.open1
+	checkevent EVENT_SILPH4_DOOR2_G1
+	iftrue .open2
+	changeblock 12, 8, $54
+.open2
+	endcallback
+
+SilphCo4FG1Door1Script:
+	checkevent EVENT_SILPH4_DOOR1_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo4FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 4, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH4_DOOR1_G1
+.end
+	end
+.locked
+	jumptext SilphCo4FG1NeedCardKeyText
+
+SilphCo4FG1Door2Script:
+	checkevent EVENT_SILPH4_DOOR2_G1
+	iftrue .end
+	checkitem CARD_KEY
+	iffalse .locked
+	opentext
+	writetext SilphCo4FG1CardKeyText
+	waitbutton
+	closetext
+	changeblock 12, 8, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	setevent EVENT_SILPH4_DOOR2_G1
+.end
+	end
+.locked
+	jumptext SilphCo4FG1NeedCardKeyText
+
+T SilphCo4FG1CardKeyText: 賓果！|萬用鑰匙/打開了門！
+T SilphCo4FG1NeedCardKeyText: 可惡！/需要萬用鑰匙！
+
+
+;;TEXTS
+SilphCo4FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 24,  0, SILPH_CO_3F_G1, 2
+	warp_event 26,  0, SILPH_CO_5F_G1, 2
+	warp_event 20,  0, SILPH_CO_ELEVATOR_G1, 1
+	warp_event 11,  7, SILPH_CO_10F_G1, 4
+	warp_event 17,  3, SILPH_CO_6F_G1, 4
+	warp_event  3, 15, SILPH_CO_10F_G1, 5
+	warp_event 17, 11, SILPH_CO_10F_G1, 6
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  4, 12, BGEVENT_READ, SilphCo4FG1Door1Script
+	bg_event  5, 12, BGEVENT_READ, SilphCo4FG1Door1Script
+	bg_event  4, 13, BGEVENT_READ, SilphCo4FG1Door1Script
+	bg_event  5, 13, BGEVENT_READ, SilphCo4FG1Door1Script
+	bg_event 12,  8, BGEVENT_READ, SilphCo4FG1Door2Script
+	bg_event 13,  8, BGEVENT_READ, SilphCo4FG1Door2Script
+	bg_event 12,  9, BGEVENT_READ, SilphCo4FG1Door2Script
+	bg_event 13,  9, BGEVENT_READ, SilphCo4FG1Door2Script
+
+	def_object_events
+	object_event  6,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SilphCo4FG1SilphWorkerMScript, -1
+	object_event  9, 14, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo4FG1A, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 14,  6, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerSilphCo4FG1B, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event 26, 10, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerSilphCo4FG1C, EVENT_BEAT_SILPH_GIOVANNI_G1
+	object_event  3,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo4FG1Item1, EVENT_SILPH4_ITEM1_G1
+	object_event  4,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo4FG1Item2, EVENT_SILPH4_ITEM2_G1
+	object_event  5,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SilphCo4FG1Item3, EVENT_SILPH4_ITEM3_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

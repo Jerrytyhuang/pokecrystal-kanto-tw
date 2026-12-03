@@ -809,4 +809,46 @@ INCLUDE "maps/gen1/SafariZoneWestRestHouseGen1.asm"
 
 SECTION "R1 Map SafariZoneSecretHouseGen1", ROMX
 INCLUDE "maps/gen1/SafariZoneSecretHouseGen1.asm"
+
+SECTION "R1 Map SaffronCityGen1", ROMX
+INCLUDE "maps/gen1/SaffronCityGen1.asm"
+
+SECTION "R1 Map SaffronGymGen1", ROMX
+INCLUDE "maps/gen1/SaffronGymGen1.asm"
+
+SECTION "R1 Map SilphCo1FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo1FGen1.asm"
+
+SECTION "R1 Map SilphCo2FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo2FGen1.asm"
+
+SECTION "R1 Map SilphCo3FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo3FGen1.asm"
+
+SECTION "R1 Map SilphCo4FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo4FGen1.asm"
+
+SECTION "R1 Map SilphCo5FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo5FGen1.asm"
+
+SECTION "R1 Map SilphCo6FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo6FGen1.asm"
+
+SECTION "R1 Map SilphCo7FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo7FGen1.asm"
+
+SECTION "R1 Map SilphCo8FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo8FGen1.asm"
+
+SECTION "R1 Map SilphCo9FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo9FGen1.asm"
+
+SECTION "R1 Map SilphCo10FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo10FGen1.asm"
+
+SECTION "R1 Map SilphCo11FGen1", ROMX
+INCLUDE "maps/gen1/SilphCo11FGen1.asm"
+
+SECTION "R1 Map SilphCoElevatorGen1", ROMX
+INCLUDE "maps/gen1/SilphCoElevatorGen1.asm"
 ; r1maps end
