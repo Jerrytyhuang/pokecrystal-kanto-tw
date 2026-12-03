@@ -9,7 +9,7 @@ if len(sys.argv) > 1 and sys.argv[1] == "--list":
     SEG_ONLY = True
 else:
     SEG_ONLY = False
-SEGMENTS = ["seg3_mtmoon", "seg3_route4"]
+SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -94,7 +94,10 @@ def answer_yes_at(x, y, tag):
         if r == "yesno":
             v.shot(f"r1_{tag}_ask")
             v.tap("a", 4, 30)
-            mash_text(tag=tag)
+            for _ in range(4):             # follow-ups (nickname: no) are answered by handle_yes_no
+                if mash_text(tag=tag) != "yesno":
+                    break
+                s2.handle_yes_no(tag)
             return True
         log(f"{tag}: no yes/no ({r})")
         return False
@@ -192,6 +195,214 @@ def seg3_route4():
         load("s20b_route4")
     v.shot("r1_route4_after")
     save("s21_route4")
+
+
+# --- segment 1b: Cerulean, Nugget Bridge, Bill, Misty ------------------------------
+
+def scripted_battle(trigger, flag, const=None, want=None, tag="scripted", allow_loss=False):
+    """Run `trigger()` (input that starts a scripted encounter), then mash text/fight until
+    `flag` is set. Asserts the first battle's party is Yellow's."""
+    n = len(STATS.get("trainer_log", []))
+    trigger()
+    for _ in range(300):
+        if v.in_battle():
+            fight_battle(allow_loss=allow_loss)
+        r = mash_text(max_frames=300, tag=tag)
+        if r == "yesno":
+            s2.handle_yes_no(tag)
+        if p1.event_set(flag) and p1.script_idle() and not v.in_battle():
+            break
+    mash_text(tag=tag)
+    got = battles_since(n)
+    exp = want or expect(const)
+    need(got and got[0] == exp, f"{tag}: party {got[:1]} is Yellow's {exp}")
+    need(p1.event_set(flag), f"{tag}: {flag}")
+    log(f"{tag}: Yellow party ok {got[0]}")
+
+
+def heal_cerulean(back_to=None):
+    """Walk to the Cerulean Pokecenter, heal, and (optionally) walk back onto `back_to`."""
+    log(f"heal in Cerulean (HP {party()[1]}/{party()[2]}), from {where()}")
+    for _ in range(6):
+        m = where()[0]
+        if m == key("CERULEAN_CITY"):
+            break
+        if m == key("ROUTE_25"):
+            p1.walk_off_robust("W", tries=6)
+        elif m == key("ROUTE_24"):
+            p1.walk_off_robust("S", tries=6)
+        else:
+            v.fail(f"heal_cerulean from {where()}")
+        v.tick(40)
+    enter_door(19, 17, "CERULEAN_POKECENTER_1F")
+    heal_at_center("CERULEAN_POKECENTER_1F", "CERULEAN_CITY")
+    route = {"ROUTE_24": ["N"], "ROUTE_25": ["N", "E"]}.get(back_to, [])
+    for d in route:
+        p1.walk_off_robust(d, prefer_x=20 if d == "N" else None, tries=8)
+        v.tick(40)
+    if back_to:
+        need(where()[0] == key(back_to), f"back on {back_to}, at {where()}")
+
+
+def maybe_heal(back_to, frac=0.5):
+    if play_slice2.need_heal(frac):
+        heal_cerulean(back_to)
+
+
+def seg4_cerulean():
+    """Route 4 -> Cerulean (Gen 1 map): heal, the Yellow rival at the bridge, the Dig thief."""
+    load("s21_route4")
+    for _ in range(4):
+        if where()[0] == key("CERULEAN_CITY"):
+            break
+        p1.walk_off_robust("E", tries=6)
+    need(v.wait_map(*key("CERULEAN_CITY"), timeout=300), f"cerulean, at {v.loc()}")
+    v.tick(60)
+    v.shot("r1_cerulean_arrive")
+    enter_door(19, 17, "CERULEAN_POKECENTER_1F")
+    v.shot("r1_cerulean_center")
+    talk_all = [(8, 4), (1, 5)]
+    for x, y in talk_all:
+        interact(x, y, tag=f"cerulean center {x},{y}")
+    heal_at_center("CERULEAN_POKECENTER_1F", "CERULEAN_CITY")
+    for x, y, tag in ((23, 19, "cerulean sign"), (27, 21, "cerulean gym sign"), (11, 25, "bike shop sign")):
+        interact(x, y, tag=tag)
+    v.shot("r1_cerulean_sign")
+
+    def rival():
+        v.walk_to(20, 7, timeout_repath=8)
+        v.hold("up", 6)
+    scripted_battle(rival, "EVENT_BEAT_CERULEAN_RIVAL_G1", "RIVAL1_CERULEAN_G1", tag="cerulean rival", allow_loss=True)
+    v.shot("r1_cerulean_rival_after")
+    maybe_heal(None)
+    # the trashed house and the Rocket who stole TM28 (Dig)
+    enter_door(27, 11, "CERULEAN_POLICE_STATION")
+    v.shot("r1_cerulean_trashed_house")
+    interact(2, 1, tag="trashed house guru")
+    take_warp(3, 0, "CERULEAN_CITY", approach=((0, 1, "up"),))
+    def thief():
+        v.walk_to(29, 9, timeout_repath=8)
+        v.hold("right", 6)
+    scripted_battle(thief, "EVENT_BEAT_CERULEAN_ROCKET_G1", "GRUNTM_CERULEAN_G1", tag="cerulean rocket")
+    mash_text(tag="cerulean rocket")
+    need(p1.event_set("EVENT_GOT_TM28_CERULEAN_G1"), "TM28 (Dig) returned")
+    v.shot("r1_cerulean_tm28")
+    save("s22_cerulean")
+
+
+R24_BRIDGE = [  # (x, y, const, flag), south to north
+    (11, 31, "BUG_CATCHER_R24_G1", "EVENT_BEAT_R24_TRAINER_5"),
+    (10, 28, "LASS_R24_G1B", "EVENT_BEAT_R24_TRAINER_4"),
+    (11, 25, "YOUNGSTER_R24_G1", "EVENT_BEAT_R24_TRAINER_3"),
+    (10, 22, "LASS_R24_G1A", "EVENT_BEAT_R24_TRAINER_2"),
+    (11, 19, "CAMPER_R24_G1B", "EVENT_BEAT_R24_TRAINER_1"),
+]
+
+
+def seg4_nugget_bridge():
+    """Route 24: five bridge trainers, the Rocket recruiter, Damian's Charmander, TM45."""
+    load("s22_cerulean")
+    maybe_heal(None, 0.8)
+    v.walk_to(20, 1, timeout_repath=8)
+    p1.walk_off_robust("N", prefer_x=20, tries=8)
+    need(v.wait_map(*key("ROUTE_24"), timeout=300), f"route 24, at {v.loc()}")
+    v.tick(40)
+    v.shot("r1_route24_arrive")
+    for x, y, const, flag in R24_BRIDGE:
+        maybe_heal("ROUTE_24")
+        fight_trainer(x, y, const, flag, f"route24 {const}")
+    maybe_heal("ROUTE_24")
+    def recruiter():
+        v.walk_to(10, 16, timeout_repath=8)
+        v.hold("up", 6)
+    scripted_battle(recruiter, "EVENT_BEAT_NUGGET_ROCKET_G1", "GRUNTM_NUGGET_G1", tag="nugget rocket")
+    v.shot("r1_nugget_rocket_after")
+    maybe_heal("ROUTE_24")
+    fight_trainer(5, 20, "CAMPER_R24_G1A", "EVENT_BEAT_R24_TRAINER_0", "route24 grass camper")
+    n0 = s2.M(v.addr("wPartyCount"))
+    answer_yes_at(6, 5, "damian charmander")
+    need(p1.event_set("EVENT_GOT_CHARMANDER_G1"), "Damian gave Charmander")
+    need(s2.M(v.addr("wPartyCount")) == n0 + 1, "Charmander joined the party")
+    v.shot("r1_route24_charmander")
+    interact(10, 5, tag="route24 tm45")
+    need(p1.event_set("EVENT_R24_TM45"), "TM45 picked up")
+    save("s23_nugget_bridge")
+
+
+R25_TRAINERS = [
+    (8, 4, "HIKER_R25_G1A", "EVENT_BEAT_R25_TRAINER_6"),
+    (13, 7, "HIKER_R25_G1C", "EVENT_BEAT_R25_TRAINER_8"),
+    (14, 2, "YOUNGSTER_R25_G1A", "EVENT_BEAT_R25_TRAINER_0"),
+    (18, 5, "YOUNGSTER_R25_G1B", "EVENT_BEAT_R25_TRAINER_1"),
+    (18, 8, "LASS_R25_G1A", "EVENT_BEAT_R25_TRAINER_3"),
+    (23, 9, "HIKER_R25_G1B", "EVENT_BEAT_R25_TRAINER_7"),
+    (24, 4, "CAMPER_R25_G1", "EVENT_BEAT_R25_TRAINER_2"),
+    (32, 3, "YOUNGSTER_R25_G1C", "EVENT_BEAT_R25_TRAINER_4"),
+    (37, 4, "LASS_R25_G1B", "EVENT_BEAT_R25_TRAINER_5"),
+]
+
+
+def seg4_route25_bill():
+    """Route 25 (nine Yellow trainers), Bill's Clefairy accident, the S.S. Ticket."""
+    load("s23_nugget_bridge")
+    p1.walk_off_robust("E", tries=8)
+    need(v.wait_map(*key("ROUTE_25"), timeout=300), f"route 25, at {v.loc()}")
+    v.tick(40)
+    v.shot("r1_route25_arrive")
+    for x, y, const, flag in R25_TRAINERS:
+        maybe_heal("ROUTE_25")
+        if p1.event_set(flag):
+            continue
+        fight_trainer(x, y, const, flag, f"route25 {const}")
+    interact(22, 2, tag="route25 tm19")
+    interact(43, 3, tag="bill sign")
+    take_warp(45, 3, "BILLS_HOUSE", approach=((0, 1, "up"),))
+    v.shot("r1_bill_clefairy")
+    answer_yes_at(6, 5, "bill clefairy")
+    need(p1.event_set("EVENT_HELPED_BILL_G1"), "agreed to help Bill")
+    interact(2, 1, tag="cell separator")
+    need(p1.event_set("EVENT_HIDE_BILL_CLEFAIRY_G1"), "cell separation ran")
+    v.shot("r1_bill_human")
+    interact(6, 5, tag="bill ticket")
+    need(p1.event_set("EVENT_GOT_SS_TICKET_G1"), "S.S. Ticket from Bill")
+    v.shot("r1_bill_ticket")
+    exit_bottom("ROUTE_25")
+    save("s24_bill")
+
+
+def seg4_misty():
+    """Back to Cerulean: Melanie, the Badge House, the Mart, the Bike Shop; Misty (Cascade Badge, TM11)."""
+    load("s24_bill")
+    heal_cerulean(None)
+    enter_door(13, 15, "CERULEAN_TRADE_SPEECH_HOUSE")
+    interact(2, 4, tag="melanie")
+    log(f"melanie: bulbasaur given={p1.event_set('EVENT_GOT_BULBASAUR_G1')} (needs happiness >= 147)")
+    v.shot("r1_melanie")
+    exit_bottom("CERULEAN_CITY")
+    enter_door(9, 11, "CERULEAN_GYM_BADGE_SPEECH_HOUSE")
+    interact(2, 3, tag="badge house")
+    exit_bottom("CERULEAN_CITY")
+    enter_door(25, 25, "CERULEAN_MART")
+    interact(1, 6, tag="cerulean mart cooltrainer")
+    v.shot("r1_cerulean_mart")
+    exit_bottom("CERULEAN_CITY")
+    enter_door(13, 25, "CERULEAN_BIKE_SHOP_G1")
+    interact(7, 2, tag="bike shop clerk")
+    v.shot("r1_bike_shop")
+    exit_bottom("CERULEAN_CITY")
+    enter_door(30, 19, "CERULEAN_GYM")
+    v.shot("r1_cerulean_gym")
+    fight_trainer(8, 7, "SWIMMERM_CERULEAN_GYM_G1", "EVENT_BEAT_CERULEAN_GYM_TRAINER_1", "cerulean gym swimmer")
+    fight_trainer(2, 3, "PICNICKER_CERULEAN_GYM_G1", "EVENT_BEAT_CERULEAN_GYM_TRAINER_0", "cerulean gym picnicker")
+    n = len(STATS.get("trainer_log", []))
+    interact(4, 2, tag="misty")
+    got = battles_since(n)
+    need(got and got[0] == (2, species_id("STARYU"), 18), f"Misty is Yellow's (L18 Staryu, L21 Starmie): {got}")
+    need(p1.event_set("EVENT_BEAT_MISTY_G1"), "Misty beaten")
+    need(p1.event_set("EVENT_GOT_TM11_MISTY"), "TM11 from Misty")
+    v.shot("r1_misty_after")
+    interact(7, 10, tag="cerulean gym guide")
+    save("s25_misty")
 
 
 if __name__ == "__main__":

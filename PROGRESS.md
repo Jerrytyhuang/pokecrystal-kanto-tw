@@ -40,8 +40,24 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 7. Rematch tiers for every new leader; Yellow gifts (Bulbasaur/Charmander/Squirtle); Jessie & James;
    final patches, README, overview grid — TODO
 
+## Tools added this milestone
+- `tools-tw/round1_maps.py` + `round1_maps.txt`: registers maps (era variants / new ids, headers,
+  attributes, connections, blocks, script sections) between `; r1maps` markers. Re-run after edits.
+- `tools-tw/gen1_src.py`: maps/gen1/src/*.src (zh-TW text DSL) -> maps/gen1/*.asm. Run order:
+  gen_rematch, gen_era1_parties, gen_gen1_wild, gen1_src, build_font, gen1_src, make.
+- `tools-tw/gen_rematch.py`: CNAME lists the leaders wired so far (BROCK, MISTY).
+- Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
+
 ## Next steps
-- (see the latest entry below)
+- Verify seg3_* / seg4_* in PyBoy and mGBA (runs: /tmp/r1_pb2.log, /tmp/r1_mg2.log, ROM
+  /workspace/ktw-work/r1b.gbc); fix failures.
+- Era-1 field-move badges (Cut=Cascade etc.) before Vermilion.
+- Segment 2 (Vermilion): Route 5/6 + Underground Path, Cerulean south connection, S.S. Anne.
 
 ## Log
 - 10:40 Started. Wrote this file.
+- 11:00 Seg 1: Mt. Moon done (TM12 -> Crystal TM12 Sweet Scent). Cerulean/Route 24/25/gym/trashed house
+  (Gen 1 maps) + Melanie/Badge House/Pokecenter/Mart/Bill (Crystal interiors) + new Bike Shop id; Yellow
+  trainers (lint: 51 parties OK), Misty + rematch tiers, Route 22 Yellow rival, Yellow Cerulean mart stock.
+  SPRITE_OFFICER replaces SPRITE_OAK in CeruleanGroupSprites (group entered only by warp).
+  ROM: 116 KB free. Commit b094f3e.
