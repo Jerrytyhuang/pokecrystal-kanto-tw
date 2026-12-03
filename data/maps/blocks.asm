@@ -1167,4 +1167,43 @@ RockTunnelB1FGen1_Blocks:
 
 LavenderTownGen1_Blocks:
 	INCBIN "maps/gen1/LavenderTownGen1.blk"
+
+Route7Gen1_Blocks:
+	INCBIN "maps/gen1/Route7Gen1.blk"
+
+Route8Gen1_Blocks:
+	INCBIN "maps/gen1/Route8Gen1.blk"
+
+UndergroundPathRoute7Gen1_Blocks:
+	INCBIN "maps/gen1/UndergroundPathRoute7Gen1.blk"
+
+UndergroundPathRoute8Gen1_Blocks:
+	INCBIN "maps/gen1/UndergroundPathRoute8Gen1.blk"
+
+UndergroundPathWestEastGen1_Blocks:
+	INCBIN "maps/gen1/UndergroundPathWestEastGen1.blk"
+
+CeladonCityGen1_Blocks:
+	INCBIN "maps/gen1/CeladonCityGen1.blk"
+
+CeladonGymGen1_Blocks:
+	INCBIN "maps/gen1/CeladonGymGen1.blk"
+
+GameCornerGen1_Blocks:
+	INCBIN "maps/gen1/GameCornerGen1.blk"
+
+RocketHideoutB1FGen1_Blocks:
+	INCBIN "maps/gen1/RocketHideoutB1FGen1.blk"
+
+RocketHideoutB2FGen1_Blocks:
+	INCBIN "maps/gen1/RocketHideoutB2FGen1.blk"
+
+RocketHideoutB3FGen1_Blocks:
+	INCBIN "maps/gen1/RocketHideoutB3FGen1.blk"
+
+RocketHideoutB4FGen1_Blocks:
+	INCBIN "maps/gen1/RocketHideoutB4FGen1.blk"
+
+RocketHideoutElevatorGen1_Blocks:
+	INCBIN "maps/gen1/RocketHideoutElevatorGen1.blk"
 ; r1maps end

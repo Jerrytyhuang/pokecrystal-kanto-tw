@@ -258,6 +258,12 @@ DEF KRIS EQU __trainer_class__
 	const LASS_R25_G1B
 	const LASS_SS_ANNE_G1A
 	const LASS_SS_ANNE_G1B
+	const LASS_R8_G1A
+	const LASS_R8_G1B
+	const LASS_R8_G1C
+	const LASS_R8_G1D
+	const LASS_CELADON_GYM_G1A
+	const LASS_CELADON_GYM_G1B
 	; era1-gen end
 
 	trainerclass JANINE ; 1a
@@ -307,6 +313,9 @@ DEF KRIS EQU __trainer_class__
 	const REENA2
 	const REENA3
 	const CARA
+	; era1-gen begin
+	const COOLTRAINERF_CELADON_GYM_G1
+	; era1-gen end
 
 	trainerclass BEAUTY ; 1d
 	const VICTORIA
@@ -326,6 +335,11 @@ DEF KRIS EQU __trainer_class__
 	const THERESA ; unused
 	const VALERIE
 	const OLIVIA
+	; era1-gen begin
+	const BEAUTY_CELADON_GYM_G1A
+	const BEAUTY_CELADON_GYM_G1B
+	const BEAUTY_CELADON_GYM_G1C
+	; era1-gen end
 
 	trainerclass POKEMANIAC ; 1e
 	const LARRY
@@ -390,6 +404,16 @@ DEF KRIS EQU __trainer_class__
 	const GRUNTM_MTMOON3
 	const GRUNTM_CERULEAN_G1
 	const GRUNTM_NUGGET_G1
+	const GRUNTM_GAME_CORNER_G1
+	const GRUNTM_HIDEOUT_G1A
+	const GRUNTM_HIDEOUT_G1B
+	const GRUNTM_HIDEOUT_G1C
+	const GRUNTM_HIDEOUT_G1D
+	const GRUNTM_HIDEOUT_G1E
+	const GRUNTM_HIDEOUT_G1F
+	const GRUNTM_HIDEOUT_G1G
+	const GRUNTM_HIDEOUT_G1H
+	const GRUNTM_HIDEOUT_G1I
 	; era1-gen end
 
 	trainerclass GENTLEMAN ; 20
@@ -576,6 +600,9 @@ DEF KRIS EQU __trainer_class__
 	; era1-gen begin
 	const SUPER_NERD_MTMOON1
 	const SUPER_NERD_MTMOON2
+	const SUPER_NERD_R8_G1A
+	const SUPER_NERD_R8_G1B
+	const SUPER_NERD_R8_G1C
 	; era1-gen end
 
 	trainerclass RIVAL2 ; 2a
@@ -689,6 +716,8 @@ DEF KRIS EQU __trainer_class__
 	const EXECUTIVEM_4
 	; era1-gen begin
 	const JESSIE_JAMES_MTMOON
+	const JESSIE_JAMES_HIDEOUT
+	const GIOVANNI_HIDEOUT
 	; era1-gen end
 
 	trainerclass PSYCHIC_T ; 34
@@ -745,6 +774,7 @@ DEF KRIS EQU __trainer_class__
 	const PICNICKER_RT1F_G1C
 	const PICNICKER_RTB1F_G1A
 	const PICNICKER_RTB1F_G1B
+	const PICNICKER_CELADON_GYM_G1
 	; era1-gen end
 
 	trainerclass CAMPER ; 36
@@ -827,6 +857,10 @@ DEF KRIS EQU __trainer_class__
 	const ALEX
 	const REX
 	const ALLAN
+	; era1-gen begin
+	const GAMBLER_R8_G1A
+	const GAMBLER_R8_G1B
+	; era1-gen end
 
 	trainerclass KIMONO_GIRL ; 3c
 	const NAOKO_UNUSED ; unused

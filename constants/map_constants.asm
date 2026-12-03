@@ -396,6 +396,9 @@ ENDM
 	map_const LAV_RADIO_TOWER_1F,                          10,  4 ; 12
 	map_const ROUTE_8_SAFFRON_GATE,                         5,  4 ; 13
 	map_const ROUTE_12_SUPER_ROD_HOUSE,                     4,  4 ; 14
+	; r1maps begin LAVENDER
+	map_const UNDERGROUND_PATH_ROUTE_8_G1, 4, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup SILVER                                               ; 19
@@ -441,6 +444,17 @@ ENDM
 	map_const ROUTE_16_GATE,                                5,  4 ; 24
 	map_const ROUTE_7_SAFFRON_GATE,                         5,  4 ; 25
 	map_const ROUTE_17_ROUTE_18_GATE,                       5,  4 ; 26
+	; r1maps begin CELADON
+	map_const UNDERGROUND_PATH_ROUTE_7_G1, 4, 4 ; round 1 only
+	map_const UNDERGROUND_PATH_WEST_EAST_G1, 25, 4 ; round 1 only
+	map_const CELADON_CHIEF_HOUSE_G1, 4, 4 ; round 1 only
+	map_const CELADON_HOTEL_G1, 5, 4 ; round 1 only
+	map_const ROCKET_HIDEOUT_B1F_G1, 15, 14 ; round 1 only
+	map_const ROCKET_HIDEOUT_B2F_G1, 15, 14 ; round 1 only
+	map_const ROCKET_HIDEOUT_B3F_G1, 15, 14 ; round 1 only
+	map_const ROCKET_HIDEOUT_B4F_G1, 15, 12 ; round 1 only
+	map_const ROCKET_HIDEOUT_ELEVATOR_G1, 3, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup CIANWOOD                                             ; 22
@@ -589,4 +603,12 @@ ENDM
 	era_variant_const LAVENDER_CUBONE_HOUSE_ERA1, LAVENDER_SPEECH_HOUSE, 4, 4
 	era_variant_const MR_FUJIS_HOUSE_ERA1, MR_FUJIS_HOUSE, 5, 4
 	era_variant_const PEWTER_MART_ERA1, PEWTER_MART, 6, 4
+	era_variant_const ROUTE_7_GEN1, ROUTE_7, 10, 9
+	era_variant_const ROUTE_7_SAFFRON_GATE_ERA1, ROUTE_7_SAFFRON_GATE, 5, 4
+	era_variant_const ROUTE_8_GEN1, ROUTE_8, 30, 9
+	era_variant_const ROUTE_8_SAFFRON_GATE_ERA1, ROUTE_8_SAFFRON_GATE, 5, 4
+	era_variant_const CELADON_CITY_GEN1, CELADON_CITY, 25, 18
+	era_variant_const CELADON_GYM_GEN1, CELADON_GYM, 5, 9
+	era_variant_const GAME_CORNER_GEN1, CELADON_GAME_CORNER, 10, 9
+	era_variant_const CELADON_CAFE_ERA1, CELADON_CAFE, 6, 4
 ; r1maps end

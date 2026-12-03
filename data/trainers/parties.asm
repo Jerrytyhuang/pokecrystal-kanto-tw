@@ -1015,6 +1015,52 @@ LassGroup:
 	db 20, JIGGLYPUFF
 	db -1 ; end
 
+	; LASS_R8_G1A (round 1)
+	; yellow LassData 13
+	db "小莉@", TRAINERTYPE_NORMAL
+	db 23, NIDORAN_F
+	db 23, NIDORINA
+	db -1 ; end
+
+	; LASS_R8_G1B (round 1)
+	; yellow LassData 14
+	db "小咪@", TRAINERTYPE_NORMAL
+	db 24, MEOWTH
+	db 24, MEOWTH
+	db 24, MEOWTH
+	db -1 ; end
+
+	; LASS_R8_G1C (round 1)
+	; yellow LassData 15
+	db "小菁@", TRAINERTYPE_NORMAL
+	db 19, PIDGEY
+	db 19, RATTATA
+	db 19, NIDORAN_F
+	db 19, MEOWTH
+	db 19, NIDORAN_M
+	db -1 ; end
+
+	; LASS_R8_G1D (round 1)
+	; yellow LassData 16
+	db "小月@", TRAINERTYPE_NORMAL
+	db 22, CLEFAIRY
+	db 22, CLEFAIRY
+	db -1 ; end
+
+	; LASS_CELADON_GYM_G1A (round 1)
+	; yellow LassData 17
+	db "小葵@", TRAINERTYPE_NORMAL
+	db 23, BELLSPROUT
+	db 23, WEEPINBELL
+	db -1 ; end
+
+	; LASS_CELADON_GYM_G1B (round 1)
+	; yellow LassData 18
+	db "小蕾@", TRAINERTYPE_NORMAL
+	db 23, ODDISH
+	db 23, GLOOM
+	db -1 ; end
+
 	; era1-gen end
 
 JanineGroup:
@@ -1288,6 +1334,17 @@ CooltrainerFGroup:
 	db 35, SEADRA,     SWIFT, LEER, WATERFALL, TWISTER
 	db -1 ; end
 
+	; era1-gen begin
+	; COOLTRAINERF_CELADON_GYM_G1 (round 1)
+	; yellow CooltrainerFData 1
+	db "小蘭@", TRAINERTYPE_NORMAL
+	db 24, WEEPINBELL
+	db 24, GLOOM
+	db 24, IVYSAUR
+	db -1 ; end
+
+	; era1-gen end
+
 BeautyGroup:
 	; BEAUTY (1)
 	db "VICTORIA@", TRAINERTYPE_NORMAL
@@ -1382,6 +1439,31 @@ BeautyGroup:
 	db "OLIVIA@", TRAINERTYPE_NORMAL
 	db 19, CORSOLA
 	db -1 ; end
+
+	; era1-gen begin
+	; BEAUTY_CELADON_GYM_G1A (round 1)
+	; yellow BeautyData 1
+	db "美玲@", TRAINERTYPE_NORMAL
+	db 21, ODDISH
+	db 21, BELLSPROUT
+	db 21, ODDISH
+	db 21, BELLSPROUT
+	db -1 ; end
+
+	; BEAUTY_CELADON_GYM_G1B (round 1)
+	; yellow BeautyData 2
+	db "美香@", TRAINERTYPE_NORMAL
+	db 24, BELLSPROUT
+	db 24, BELLSPROUT
+	db -1 ; end
+
+	; BEAUTY_CELADON_GYM_G1C (round 1)
+	; yellow BeautyData 3
+	db "美雪@", TRAINERTYPE_NORMAL
+	db 26, EXEGGCUTE
+	db -1 ; end
+
+	; era1-gen end
 
 PokemaniacGroup:
 	; POKEMANIAC (1)
@@ -1735,6 +1817,83 @@ GruntMGroup:
 	db "手下@", TRAINERTYPE_NORMAL
 	db 15, EKANS
 	db 15, ZUBAT
+	db -1 ; end
+
+	; GRUNTM_GAME_CORNER_G1 (round 1)
+	; yellow RocketData 7
+	db "手下@", TRAINERTYPE_NORMAL
+	db 20, RATICATE
+	db 20, ZUBAT
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1A (round 1)
+	; yellow RocketData 8
+	db "手下@", TRAINERTYPE_NORMAL
+	db 21, DROWZEE
+	db 21, MACHOP
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1B (round 1)
+	; yellow RocketData 9
+	db "手下@", TRAINERTYPE_NORMAL
+	db 21, RATICATE
+	db 21, RATICATE
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1C (round 1)
+	; yellow RocketData 10
+	db "手下@", TRAINERTYPE_NORMAL
+	db 20, GRIMER
+	db 20, KOFFING
+	db 20, KOFFING
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1D (round 1)
+	; yellow RocketData 11
+	db "手下@", TRAINERTYPE_NORMAL
+	db 19, RATTATA
+	db 19, RATICATE
+	db 19, RATICATE
+	db 19, RATTATA
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1E (round 1)
+	; yellow RocketData 12
+	db "手下@", TRAINERTYPE_NORMAL
+	db 22, GRIMER
+	db 22, KOFFING
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1F (round 1)
+	; yellow RocketData 13
+	db "手下@", TRAINERTYPE_NORMAL
+	db 17, ZUBAT
+	db 17, KOFFING
+	db 17, GRIMER
+	db 17, ZUBAT
+	db 17, RATICATE
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1G (round 1)
+	; yellow RocketData 14
+	db "手下@", TRAINERTYPE_NORMAL
+	db 20, RATTATA
+	db 20, RATICATE
+	db 20, DROWZEE
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1H (round 1)
+	; yellow RocketData 15
+	db "手下@", TRAINERTYPE_NORMAL
+	db 21, MACHOP
+	db 21, MACHOP
+	db -1 ; end
+
+	; GRUNTM_HIDEOUT_G1I (round 1)
+	; yellow RocketData 18
+	db "手下@", TRAINERTYPE_NORMAL
+	db 21, KOFFING
+	db 21, ZUBAT
 	db -1 ; end
 
 	; era1-gen end
@@ -2749,6 +2908,29 @@ SuperNerdGroup:
 	db 12, KOFFING
 	db -1 ; end
 
+	; SUPER_NERD_R8_G1A (round 1)
+	; yellow SuperNerdData 3
+	db "阿哲@", TRAINERTYPE_NORMAL
+	db 20, VOLTORB
+	db 20, KOFFING
+	db 20, VOLTORB
+	db 20, MAGNEMITE
+	db -1 ; end
+
+	; SUPER_NERD_R8_G1B (round 1)
+	; yellow SuperNerdData 4
+	db "阿理@", TRAINERTYPE_NORMAL
+	db 22, GRIMER
+	db 22, MUK
+	db 22, GRIMER
+	db -1 ; end
+
+	; SUPER_NERD_R8_G1C (round 1)
+	; yellow SuperNerdData 5
+	db "阿學@", TRAINERTYPE_NORMAL
+	db 26, KOFFING
+	db -1 ; end
+
 	; era1-gen end
 
 Rival2Group:
@@ -3381,6 +3563,22 @@ ExecutiveMGroup:
 	db 14, KOFFING
 	db -1 ; end
 
+	; JESSIE_JAMES_HIDEOUT (round 1)
+	; yellow RocketData 43
+	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db 25, KOFFING
+	db 25, MEOWTH
+	db 25, EKANS
+	db -1 ; end
+
+	; GIOVANNI_HIDEOUT (round 1)
+	; yellow GiovanniData 1
+	db "坂木@", TRAINERTYPE_NORMAL
+	db 25, ONIX
+	db 24, RHYHORN
+	db 29, PERSIAN
+	db -1 ; end
+
 	; era1-gen end
 
 PsychicGroup:
@@ -3697,6 +3895,13 @@ PicnickerGroup:
 	db "小芳@", TRAINERTYPE_NORMAL
 	db 22, ODDISH
 	db 22, BULBASAUR
+	db -1 ; end
+
+	; PICNICKER_CELADON_GYM_G1 (round 1)
+	; yellow JrTrainerFData 11
+	db "小蘿@", TRAINERTYPE_NORMAL
+	db 24, BULBASAUR
+	db 24, IVYSAUR
 	db -1 ; end
 
 	; era1-gen end
@@ -4131,6 +4336,24 @@ PokefanMGroup:
 	db "ALLAN@", TRAINERTYPE_ITEM
 	db 35, TEDDIURSA,  BERRY
 	db -1 ; end
+
+	; era1-gen begin
+	; GAMBLER_R8_G1A (round 1)
+	; yellow GamblerData 5
+	db "阿財@", TRAINERTYPE_NORMAL
+	db 22, POLIWAG
+	db 22, POLIWAG
+	db 22, POLIWHIRL
+	db -1 ; end
+
+	; GAMBLER_R8_G1B (round 1)
+	; yellow GamblerData 7
+	db "阿賭@", TRAINERTYPE_NORMAL
+	db 24, GROWLITHE
+	db 24, VULPIX
+	db -1 ; end
+
+	; era1-gen end
 
 KimonoGirlGroup:
 	; KIMONO_GIRL (1)

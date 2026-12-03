@@ -424,6 +424,62 @@ KantoGen1GrassWildMons:
 	db 20, MACHOP
 	db 18, ONIX
 	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_7 ; yellow Route7
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 20, PIDGEY
+	db 22, PIDGEY
+	db 20, RATTATA
+	db 15, ABRA
+	db 19, ABRA
+	db 26, ABRA
+	db 24, JIGGLYPUFF
+	; day
+	db 20, PIDGEY
+	db 22, PIDGEY
+	db 20, RATTATA
+	db 15, ABRA
+	db 19, ABRA
+	db 26, ABRA
+	db 24, JIGGLYPUFF
+	; nite
+	db 20, PIDGEY
+	db 22, PIDGEY
+	db 20, RATTATA
+	db 15, ABRA
+	db 19, ABRA
+	db 26, ABRA
+	db 24, JIGGLYPUFF
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_8 ; yellow Route8
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 20, PIDGEY
+	db 22, PIDGEY
+	db 20, RATTATA
+	db 15, ABRA
+	db 19, ABRA
+	db 19, JIGGLYPUFF
+	db 20, KADABRA
+	; day
+	db 20, PIDGEY
+	db 22, PIDGEY
+	db 20, RATTATA
+	db 15, ABRA
+	db 19, ABRA
+	db 19, JIGGLYPUFF
+	db 20, KADABRA
+	; nite
+	db 20, PIDGEY
+	db 22, PIDGEY
+	db 20, RATTATA
+	db 15, ABRA
+	db 19, ABRA
+	db 19, JIGGLYPUFF
+	db 20, KADABRA
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

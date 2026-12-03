@@ -6,7 +6,7 @@ UndergroundPathRoute7Gen1_MapScripts:
 
 	def_callbacks
 
-NPC UndergroundPathRoute7G1ManScript UndergroundPathRoute7G1ManText: 聽說玉虹市附近/出現了一隻/愛睡覺的寶可夢。
+NPC UndergroundPathRoute7G1ManScript: 聽說玉虹市附近/出現了一隻/愛睡覺的寶可夢。
 
 ;;TEXTS
 UndergroundPathRoute7Gen1_MapEvents:

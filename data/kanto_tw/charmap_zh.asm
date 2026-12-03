@@ -1826,3 +1826,46 @@
 	charmap "顯", $08, $2d
 	charmap "魂", $08, $2e
 	charmap "鼻", $08, $2f
+	charmap "仇", $08, $30
+	charmap "佩", $08, $31
+	charmap "呱", $08, $32
+	charmap "呸", $08, $33
+	charmap "唔", $08, $34
+	charmap "嚼", $08, $35
+	charmap "坂", $08, $36
+	charmap "坐", $08, $37
+	charmap "妝", $08, $38
+	charmap "妨", $08, $39
+	charmap "室", $08, $3a
+	charmap "寓", $08, $3b
+	charmap "層", $08, $3c
+	charmap "徒", $08, $3d
+	charmap "愉", $08, $3e
+	charmap "授", $08, $3f
+	charmap "插", $08, $40
+	charmap "桌", $08, $41
+	charmap "業", $08, $42
+	charmap "樓", $08, $43
+	charmap "泊", $08, $44
+	charmap "洽", $08, $45
+	charmap "略", $08, $46
+	charmap "癮", $08, $47
+	charmap "礙", $08, $48
+	charmap "祕", $08, $49
+	charmap "窺", $08, $4a
+	charmap "竅", $08, $4b
+	charmap "策", $08, $4c
+	charmap "菁", $08, $4d
+	charmap "蕾", $08, $4e
+	charmap "藝", $08, $4f
+	charmap "蘿", $08, $51
+	charmap "蠢", $08, $52
+	charmap "財", $08, $53
+	charmap "貨", $08, $54
+	charmap "賭", $08, $55
+	charmap "輯", $08, $56
+	charmap "邏", $08, $57
+	charmap "醜", $08, $58
+	charmap "閘", $08, $59
+	charmap "頒", $08, $5a
+	charmap "骰", $08, $5b

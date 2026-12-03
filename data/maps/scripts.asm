@@ -647,4 +647,58 @@ INCLUDE "maps/gen1/MrFujisHouseEra1.asm"
 
 SECTION "R1 Map PewterMartEra1", ROMX
 INCLUDE "maps/gen1/PewterMartEra1.asm"
+
+SECTION "R1 Map Route7Gen1", ROMX
+INCLUDE "maps/gen1/Route7Gen1.asm"
+
+SECTION "R1 Map Route7SaffronGateEra1", ROMX
+INCLUDE "maps/gen1/Route7SaffronGateEra1.asm"
+
+SECTION "R1 Map Route8Gen1", ROMX
+INCLUDE "maps/gen1/Route8Gen1.asm"
+
+SECTION "R1 Map Route8SaffronGateEra1", ROMX
+INCLUDE "maps/gen1/Route8SaffronGateEra1.asm"
+
+SECTION "R1 Map UndergroundPathRoute7Gen1", ROMX
+INCLUDE "maps/gen1/UndergroundPathRoute7Gen1.asm"
+
+SECTION "R1 Map UndergroundPathRoute8Gen1", ROMX
+INCLUDE "maps/gen1/UndergroundPathRoute8Gen1.asm"
+
+SECTION "R1 Map UndergroundPathWestEastGen1", ROMX
+INCLUDE "maps/gen1/UndergroundPathWestEastGen1.asm"
+
+SECTION "R1 Map CeladonCityGen1", ROMX
+INCLUDE "maps/gen1/CeladonCityGen1.asm"
+
+SECTION "R1 Map CeladonGymGen1", ROMX
+INCLUDE "maps/gen1/CeladonGymGen1.asm"
+
+SECTION "R1 Map GameCornerGen1", ROMX
+INCLUDE "maps/gen1/GameCornerGen1.asm"
+
+SECTION "R1 Map CeladonCafeEra1", ROMX
+INCLUDE "maps/gen1/CeladonCafeEra1.asm"
+
+SECTION "R1 Map CeladonChiefHouseGen1", ROMX
+INCLUDE "maps/gen1/CeladonChiefHouseGen1.asm"
+
+SECTION "R1 Map CeladonHotelGen1", ROMX
+INCLUDE "maps/gen1/CeladonHotelGen1.asm"
+
+SECTION "R1 Map RocketHideoutB1FGen1", ROMX
+INCLUDE "maps/gen1/RocketHideoutB1FGen1.asm"
+
+SECTION "R1 Map RocketHideoutB2FGen1", ROMX
+INCLUDE "maps/gen1/RocketHideoutB2FGen1.asm"
+
+SECTION "R1 Map RocketHideoutB3FGen1", ROMX
+INCLUDE "maps/gen1/RocketHideoutB3FGen1.asm"
+
+SECTION "R1 Map RocketHideoutB4FGen1", ROMX
+INCLUDE "maps/gen1/RocketHideoutB4FGen1.asm"
+
+SECTION "R1 Map RocketHideoutElevatorGen1", ROMX
+INCLUDE "maps/gen1/RocketHideoutElevatorGen1.asm"
 ; r1maps end

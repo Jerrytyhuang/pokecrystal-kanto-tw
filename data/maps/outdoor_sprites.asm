@@ -192,19 +192,12 @@ SaffronGroupSprites:
 	db 0
 	db 0
 
+; round 1: Gen 1 Celadon/Route 7 sprites replace unused Crystal entries
 CeladonGroupSprites:
-	db SPRITE_SUICUNE
-	db SPRITE_SILVER_TROPHY
-	db SPRITE_FAMICOM
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
+	db SPRITE_PIKACHU
+	db SPRITE_TWIN
+	db SPRITE_ROCKET
+	db SPRITE_SUPER_NERD
 	db SPRITE_FISHER
 	db SPRITE_POLIWAG
 	db SPRITE_TEACHER
@@ -216,6 +209,14 @@ CeladonGroupSprites:
 	db SPRITE_BLUE
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 
 ; Round 1: Crystal's Lavender sprites plus Gen 1 Lavender Town (Pikachu first).
 LavenderGroupSprites:
@@ -233,8 +234,8 @@ LavenderGroupSprites:
 	db SPRITE_TWIN
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
-	db 0
-	db 0
+	db SPRITE_GENTLEMAN
+	db SPRITE_LASS
 	db 0
 	db 0
 	db 0

@@ -1,0 +1,55 @@
+; Celadon Diner (Yellow) on Crystal's cafe blocks (round 1): the busted gambler gives the Coin Case.
+	object_const_def
+
+CeladonCafeEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC CeladonDinerCookScript: 嗨！|我們現在/休息中。
+NPC CeladonDinerWomanScript: 我的寶可夢/很弱，所以我/常常要去藥妝店。
+NPC CeladonDinerManScript: 噓！遊戲城的/下面有個/地下室喔。
+NPC CeladonDinerFisherScript: 嚼嚼…|那桌的男人/玩拉霸機/輸光了。
+
+CeladonDinerGamblerScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_COIN_CASE_G1
+	iftrue .done
+	writetext CeladonDinerBustedText
+	promptbutton
+	verbosegiveitem COIN_CASE
+	iffalse .full
+	setevent EVENT_GOT_COIN_CASE_G1
+.done
+	writetext CeladonDinerWinItBackText
+	waitbutton
+.full
+	closetext
+	end
+
+T CeladonDinerBustedText: 笑吧！儘管笑吧！|我已經/輸得精光了！|我再也不玩/拉霸機了！/我要重新做人！|這個給你！/我已經用不到了！
+T CeladonDinerWinItBackText: 我一直以為/自己能把錢/贏回來的…
+
+SIGN CeladonDinerTrashcanScript: 裡面什麼都/沒有……
+
+;;TEXTS
+CeladonCafeEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  6,  7, CELADON_CITY, 9
+	warp_event  7,  7, CELADON_CITY, 9
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  7,  1, BGEVENT_READ, CeladonDinerTrashcanScript
+
+	def_object_events
+	object_event  9,  3, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CeladonDinerCookScript, -1
+	object_event  4,  3, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonDinerWomanScript, -1
+	object_event  4,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CeladonDinerManScript, -1
+	object_event  1,  7, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonDinerFisherScript, -1
+	object_event  1,  2, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonDinerGamblerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

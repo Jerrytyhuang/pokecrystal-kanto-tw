@@ -1,0 +1,184 @@
+; Rocket Hideout B4F, Gen 1 layout (round 1): Jessie & James at (24/25,14), Giovanni (Yellow
+; GiovanniData 1) who leaves the Silph Scope, and the Rocket who drops the Lift Key.
+; Silph Scope and Lift Key are event-flag key items (Crystal has neither item).
+	object_const_def
+	const HIDEOUTB4F_GIOVANNI
+	const HIDEOUTB4F_JAMES
+	const HIDEOUTB4F_JESSIE
+	const HIDEOUTB4F_ROCKET
+	const HIDEOUTB4F_HP_UP
+	const HIDEOUTB4F_TM02
+	const HIDEOUTB4F_IRON
+	const HIDEOUTB4F_SILPH_SCOPE
+	const HIDEOUTB4F_LIFT_KEY
+
+RocketHideoutB4FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_OBJECTS, HideoutB4FObjectsCallback
+
+HideoutB4FObjectsCallback:
+	setevent EVENT_HIDEOUT_JJ_HIDDEN_G1 ; they only appear for the encounter
+	setevent EVENT_HIDEOUT_SCOPE_HIDDEN_G1
+	setevent EVENT_HIDEOUT_LIFT_KEY_HIDDEN_G1
+	checkevent EVENT_GOT_SILPH_SCOPE_G1
+	iftrue .key
+	checkevent EVENT_BEAT_HIDEOUT_GIOVANNI_G1
+	iffalse .key
+	clearevent EVENT_HIDEOUT_SCOPE_HIDDEN_G1
+.key
+	checkevent EVENT_GOT_LIFT_KEY_G1
+	iftrue .done
+	checkevent EVENT_BEAT_HIDEOUT_B4F_ROCKET_G1
+	iffalse .done
+	clearevent EVENT_HIDEOUT_LIFT_KEY_HIDDEN_G1
+.done
+	endcallback
+
+HideoutB4FJessieJamesScript:
+	checkevent EVENT_BEAT_HIDEOUT_JESSIE_JAMES_G1
+	iftrue .done
+	playmusic MUSIC_ROCKET_ENCOUNTER
+	opentext
+	writetext HideoutB4FNotAnotherStepText
+	waitbutton
+	closetext
+	turnobject PLAYER, UP
+	showemote EMOTE_SHOCK, PLAYER, 15
+	appear HIDEOUTB4F_JAMES
+	appear HIDEOUTB4F_JESSIE
+	applymovement HIDEOUTB4F_JESSIE, HideoutB4FJJMovement
+	applymovement HIDEOUTB4F_JAMES, HideoutB4FJJMovement
+	opentext
+	writetext HideoutB4FPaybackText
+	waitbutton
+	closetext
+	winlosstext HideoutB4FDreadfulTwerpText, 0
+	loadtrainer EXECUTIVEM, JESSIE_JAMES_HIDEOUT
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_HIDEOUT_JESSIE_JAMES_G1
+	opentext
+	writetext HideoutB4FBlastOffText
+	waitbutton
+	closetext
+	disappear HIDEOUTB4F_JESSIE
+	disappear HIDEOUTB4F_JAMES
+	special RestartMapMusic
+.done
+	end
+
+HideoutB4FJJMovement:
+	big_step DOWN
+	big_step DOWN
+	big_step DOWN
+	step_end
+
+T HideoutB4FNotAnotherStepText: 小鬼，/不准再往前/一步！
+T HideoutB4FPaybackText: 竟敢在月見山/讓我們丟臉！|小鬼，/報仇的時候/到了！
+T! HideoutB4FDreadfulTwerpText: 真是個/可怕的小鬼！
+T HideoutB4FBlastOffText: 火箭隊又要/飛到天邊去了～！
+
+HideoutB4FGiovanniScript:
+	faceplayer
+	opentext
+	writetext HideoutB4FGiovanniImpressedText
+	waitbutton
+	closetext
+	winlosstext HideoutB4FGiovanniCannotBeText, 0
+	loadtrainer EXECUTIVEM, GIOVANNI_HIDEOUT
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_HIDEOUT_GIOVANNI_G1
+	opentext
+	writetext HideoutB4FGiovanniMeetAgainText
+	waitbutton
+	closetext
+	special FadeOutToBlack
+	pause 15
+	disappear HIDEOUTB4F_GIOVANNI
+	appear HIDEOUTB4F_SILPH_SCOPE
+	special FadeInFromBlack
+	end
+
+T HideoutB4FGiovanniImpressedText: 哼！我得說，/你能來到這裡/真令我佩服！
+T! HideoutB4FGiovanniCannotBeText: 什麼！/這不可能！
+T HideoutB4FGiovanniMeetAgainText: 看得出來你很/用心培育寶可夢。|像你這樣的小孩，/永遠不會明白/我想達成的目標。|這次我就/先退一步吧！|希望我們/還會再見面…
+
+HideoutB4FRocketTrainer:
+	trainer GRUNTM, GRUNTM_HIDEOUT_G1I, EVENT_BEAT_HIDEOUT_B4F_ROCKET_G1, HideoutB4FRocketSeenText, HideoutB4FRocketBeatenText, 0, .Script
+.Script:
+	checkevent EVENT_GOT_LIFT_KEY_G1
+	iftrue .talk
+	appear HIDEOUTB4F_LIFT_KEY
+.talk
+	jumptextfaceplayer HideoutB4FRocketAfterText
+
+T HideoutB4FRocketSeenText: 電梯不能動？/升降機鑰匙/在誰那裡？
+T! HideoutB4FRocketBeatenText: 不！
+T HideoutB4FRocketAfterText: 糟了！我把/升降機鑰匙/弄掉了！
+
+HideoutB4FSilphScopeScript:
+	opentext
+	writetext HideoutB4FFoundScopeText
+	playsound SFX_KEY_ITEM
+	waitsfx
+	setevent EVENT_GOT_SILPH_SCOPE_G1
+	disappear HIDEOUTB4F_SILPH_SCOPE
+	writetext HideoutB4FPutAwayKeyText
+	waitbutton
+	closetext
+	end
+
+HideoutB4FLiftKeyScript:
+	opentext
+	writetext HideoutB4FFoundLiftKeyText
+	playsound SFX_KEY_ITEM
+	waitsfx
+	setevent EVENT_GOT_LIFT_KEY_G1
+	disappear HIDEOUTB4F_LIFT_KEY
+	writetext HideoutB4FPutAwayKeyText
+	waitbutton
+	closetext
+	end
+
+T HideoutB4FFoundScopeText: <PLAYER>找到了/西爾佛檢視鏡！
+T HideoutB4FFoundLiftKeyText: <PLAYER>找到了/升降機鑰匙！
+T HideoutB4FPutAwayKeyText: <PLAYER>把它收進了/重要物品裡。
+
+RocketHideoutB4FHPUp:
+	itemball HP_UP
+
+RocketHideoutB4FTM02:
+	itemball TM_HEADBUTT ; Gen 1 TM02 (Razor Wind) -> Crystal TM02
+
+RocketHideoutB4FIron:
+	itemball IRON
+
+;;TEXTS
+RocketHideoutB4FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 19, 10, ROCKET_HIDEOUT_B3F_G1, 2
+	warp_event 24, 15, ROCKET_HIDEOUT_ELEVATOR_G1, 1
+	warp_event 25, 15, ROCKET_HIDEOUT_ELEVATOR_G1, 2
+
+	def_coord_events
+	coord_event 24, 14, -1, HideoutB4FJessieJamesScript
+	coord_event 25, 14, -1, HideoutB4FJessieJamesScript
+
+	def_bg_events
+
+	def_object_events
+	object_event 25,  3, SPRITE_GIOVANNI_G1, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, HideoutB4FGiovanniScript, EVENT_BEAT_HIDEOUT_GIOVANNI_G1
+	object_event 25, 10, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDEOUT_JJ_HIDDEN_G1
+	object_event 24, 10, SPRITE_ROCKET_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDEOUT_JJ_HIDDEN_G1
+	object_event 11,  2, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 1, HideoutB4FRocketTrainer, -1
+	object_event 10, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB4FHPUp, EVENT_HIDEOUT_B4F_ITEM1_G1
+	object_event  9,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB4FTM02, EVENT_HIDEOUT_B4F_ITEM2_G1
+	object_event 12, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB4FIron, EVENT_HIDEOUT_B4F_ITEM3_G1
+	object_event 25,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, HideoutB4FSilphScopeScript, EVENT_HIDEOUT_SCOPE_HIDDEN_G1
+	object_event 10,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, HideoutB4FLiftKeyScript, EVENT_HIDEOUT_LIFT_KEY_HIDDEN_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

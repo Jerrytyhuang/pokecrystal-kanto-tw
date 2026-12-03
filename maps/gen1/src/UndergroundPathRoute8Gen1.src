@@ -6,7 +6,7 @@ UndergroundPathRoute8Gen1_MapScripts:
 
 	def_callbacks
 
-NPC UndergroundPathRoute8G1GirlScript UndergroundPathRoute8G1GirlText: 玉虹市的百貨公司/商品種類很齊全喔！
+NPC UndergroundPathRoute8G1GirlScript: 玉虹市的百貨公司/商品種類很齊全喔！
 
 ;;TEXTS
 UndergroundPathRoute8Gen1_MapEvents:

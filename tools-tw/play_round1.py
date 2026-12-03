@@ -97,9 +97,13 @@ def follower_present(tag):
 
 
 def take_warp(x, y, dest, approach=None):
-    """Step onto warp tile (x, y) from a free neighbour and wait for dest map."""
+    """Step onto warp tile (x, y) from a free neighbour and wait for dest map
+    (a wild battle on the way is fought and the side retried)."""
     sides = approach or ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left"))
+    sides = [sd for sd in sides for _ in range(2)]
     for dx, dy, face in sides:
+        if v.in_battle():
+            fight_battle(); mash_text(tag="warp")
         if not v.walk_to(x + dx, y + dy, timeout_repath=8):
             continue
         if where()[1:] != (x + dx, y + dy):
@@ -112,8 +116,8 @@ def take_warp(x, y, dest, approach=None):
     v.fail(f"warp {x},{y} -> {dest}, at {where()}")
 
 
-def answer_yes_at(x, y, tag):
-    """Interact with (x, y) and answer YES to its question."""
+def answer_yes_at(x, y, tag, _retry=3):
+    """Interact with (x, y) and answer YES to its question (retries after a wild battle)."""
     for dx, dy, face in ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")):
         if not v.walk_to(x + dx, y + dy, timeout_repath=6) or where()[1:] != (x + dx, y + dy):
             continue
@@ -128,6 +132,15 @@ def answer_yes_at(x, y, tag):
                     break
                 s2.handle_yes_no(tag)
             return True
+        for _ in range(240):                # a wild battle can start on the step before
+            if v.in_battle():
+                break
+            v.tick(1)
+        if v.in_battle() and _retry:
+            log(f"{tag}: wild battle interrupted, fighting and retrying")
+            fight_battle()
+            mash_text(tag=tag)
+            return answer_yes_at(x, y, tag, _retry - 1)
         log(f"{tag}: no yes/no ({r})")
         return False
     v.fail(f"{tag}: no side reachable")

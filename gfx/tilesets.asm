@@ -428,6 +428,8 @@ INCBIN "data/tilesets/gen1_interior_metatiles.bin"
 TilesetGen1InteriorColl::
 INCLUDE "data/tilesets/gen1_interior_collision.asm"
 
+SECTION "Gen1 Kanto Tilesets 4", ROMX
+
 TilesetGen1LobbyGFX::
 INCBIN "gfx/tilesets/gen1_lobby.2bpp.lz"
 
@@ -445,3 +447,12 @@ INCBIN "data/tilesets/gen1_facility_metatiles.bin"
 
 TilesetGen1FacilityColl::
 INCLUDE "data/tilesets/gen1_facility_collision.asm"
+
+TilesetGen1UndergroundGFX::
+INCBIN "gfx/tilesets/gen1_underground.2bpp.lz"
+
+TilesetGen1UndergroundMeta::
+INCBIN "data/tilesets/gen1_underground_metatiles.bin"
+
+TilesetGen1UndergroundColl::
+INCLUDE "data/tilesets/gen1_underground_collision.asm"

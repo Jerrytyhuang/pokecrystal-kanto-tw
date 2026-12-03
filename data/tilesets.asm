@@ -61,4 +61,5 @@ Tilesets::
 	tileset TilesetGen1Interior
 	tileset TilesetGen1Lobby
 	tileset TilesetGen1Facility
+	tileset TilesetGen1Underground
 	assert_table_length NUM_TILESETS + 1

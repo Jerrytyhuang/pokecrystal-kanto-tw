@@ -1,0 +1,47 @@
+; Rocket Hideout B2F, Gen 1 layout (round 1). Yellow's spinner tiles are coord events that slide
+; the player along Yellow's precomputed paths (tools-tw/gen_spinners.py -> RocketHideoutB2FGen1.spin).
+	object_const_def
+
+RocketHideoutB2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerHideoutB2FRocket GRUNTM GRUNTM_HIDEOUT_G1F EVENT_BEAT_HIDEOUT_B2F_ROCKET_G1: 老大說只要有/西爾佛檢視鏡，/就能看見幽靈！ || 我投降！ || 火箭隊基地/有地下四層。/你到得了老大/那裡嗎？
+
+RocketHideoutB2FMoonStone:
+	itemball MOON_STONE
+
+RocketHideoutB2FNugget:
+	itemball NUGGET
+
+RocketHideoutB2FTM07:
+	itemball TM_ZAP_CANNON ; Gen 1 TM07 (Horn Drill) -> Crystal TM07
+
+RocketHideoutB2FSuperPotion:
+	itemball SUPER_POTION
+
+;;SPIN
+;;TEXTS
+RocketHideoutB2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 27,  8, ROCKET_HIDEOUT_B1F_G1, 1
+	warp_event 21,  8, ROCKET_HIDEOUT_B3F_G1, 1
+	warp_event 24, 19, ROCKET_HIDEOUT_ELEVATOR_G1, 1
+	warp_event 21, 22, ROCKET_HIDEOUT_B1F_G1, 4
+	warp_event 25, 19, ROCKET_HIDEOUT_ELEVATOR_G1, 2
+
+	def_coord_events
+;;SPINCOORDS
+
+	def_bg_events
+
+	def_object_events
+	object_event 20, 12, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerHideoutB2FRocket, -1
+	object_event  1, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB2FMoonStone, EVENT_HIDEOUT_B2F_ITEM1_G1
+	object_event 16,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB2FNugget, EVENT_HIDEOUT_B2F_ITEM2_G1
+	object_event  6, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB2FTM07, EVENT_HIDEOUT_B2F_ITEM3_G1
+	object_event  3, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB2FSuperPotion, EVENT_HIDEOUT_B2F_ITEM4_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

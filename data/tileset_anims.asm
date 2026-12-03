@@ -236,6 +236,7 @@ TilesetGateAnim:
 TilesetGen1ForestAnim:
 TilesetGen1GateAnim:
 TilesetGen1GymAnim:
+TilesetGen1UndergroundAnim:
 TilesetGen1FacilityAnim:
 TilesetGen1LobbyAnim:
 TilesetGen1InteriorAnim:

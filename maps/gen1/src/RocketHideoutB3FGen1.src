@@ -1,0 +1,37 @@
+; Rocket Hideout B3F, Gen 1 layout (round 1). Spinners as on B2F.
+	object_const_def
+
+RocketHideoutB3FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerHideoutB3FRocket1 GRUNTM GRUNTM_HIDEOUT_G1G EVENT_BEAT_HIDEOUT_B3F_ROCKET1_G1: 少來妨礙/火箭隊的事！ || 唔！/被打倒了！ || 西爾佛檢視鏡？/是老大偷來的/機器。就在這裡/某個地方。
+TRAINER TrainerHideoutB3FRocket2 GRUNTM GRUNTM_HIDEOUT_G1H EVENT_BEAT_HIDEOUT_B3F_ROCKET2_G1: 樓上傳話說/你要來了！ || 什麼？我輸了？/不會吧！ || 想走就走吧！/不過要啟動電梯/需要升降機鑰匙！
+
+RocketHideoutB3FTM10:
+	itemball TM_HIDDEN_POWER ; Gen 1 TM10 (Double-Edge) -> Crystal TM10
+
+RocketHideoutB3FRareCandy:
+	itemball RARE_CANDY
+
+;;SPIN
+;;TEXTS
+RocketHideoutB3FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 25,  6, ROCKET_HIDEOUT_B2F_G1, 2
+	warp_event 19, 18, ROCKET_HIDEOUT_B4F_G1, 1
+
+	def_coord_events
+;;SPINCOORDS
+
+	def_bg_events
+
+	def_object_events
+	object_event 10, 22, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerHideoutB3FRocket1, -1
+	object_event 26, 12, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerHideoutB3FRocket2, -1
+	object_event 26, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB3FTM10, EVENT_HIDEOUT_B3F_ITEM1_G1
+	object_event 20, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB3FRareCandy, EVENT_HIDEOUT_B3F_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

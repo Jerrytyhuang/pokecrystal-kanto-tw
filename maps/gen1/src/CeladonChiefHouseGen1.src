@@ -1,0 +1,29 @@
+; Celadon chief's house (Yellow), on Crystal house blocks (round 1).
+	object_const_def
+
+CeladonChiefHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC CeladonChiefHouseChiefScript: 嘿嘿嘿！/拉霸機讓錢/滾滾而來啊！
+NPC CeladonChiefHouseRocketScript: 老大！|我們剛把/２０００隻寶可夢/當成拉霸獎品/運出去了！
+NPC CeladonChiefHouseSailorScript: 別碰遊戲城的/海報！|海報後面/才沒有什麼/祕密開關呢！
+
+;;TEXTS
+CeladonChiefHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CELADON_CITY, 10
+	warp_event  3,  7, CELADON_CITY, 10
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  2, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonChiefHouseChiefScript, -1
+	object_event  1,  4, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonChiefHouseRocketScript, -1
+	object_event  5,  6, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonChiefHouseSailorScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

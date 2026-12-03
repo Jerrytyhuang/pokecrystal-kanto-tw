@@ -181,6 +181,7 @@ DEF Route10Pokecenter1FEra1_Blocks EQUS "Route10Pokecenter1F_Blocks"
 
 	map_attributes LavenderTownGen1, LAVENDER_TOWN_GEN1, $2c
 	connection north, Route10Gen1, ROUTE_10_GEN1, 0
+	connection west, Route8Gen1, ROUTE_8_GEN1, 0
 
 DEF LavenderPokecenter1FEra1_Blocks EQUS "LavenderPokecenter1F_Blocks"
 
@@ -201,4 +202,53 @@ DEF MrFujisHouseEra1_Blocks EQUS "MrFujisHouse_Blocks"
 DEF PewterMartEra1_Blocks EQUS "PewterMart_Blocks"
 
 	map_attributes PewterMartEra1, PEWTER_MART_ERA1, $00
+
+	map_attributes Route7Gen1, ROUTE_7_GEN1, $0f
+	connection west, CeladonCityGen1, CELADON_CITY_GEN1, -4
+
+DEF Route7SaffronGateEra1_Blocks EQUS "Route7SaffronGate_Blocks"
+
+	map_attributes Route7SaffronGateEra1, ROUTE_7_SAFFRON_GATE_ERA1, $00
+
+	map_attributes Route8Gen1, ROUTE_8_GEN1, $2c
+	connection east, LavenderTownGen1, LAVENDER_TOWN_GEN1, 0
+
+DEF Route8SaffronGateEra1_Blocks EQUS "Route8SaffronGate_Blocks"
+
+	map_attributes Route8SaffronGateEra1, ROUTE_8_SAFFRON_GATE_ERA1, $00
+
+	map_attributes UndergroundPathRoute7Gen1, UNDERGROUND_PATH_ROUTE_7_G1, $00
+
+	map_attributes UndergroundPathRoute8Gen1, UNDERGROUND_PATH_ROUTE_8_G1, $00
+
+	map_attributes UndergroundPathWestEastGen1, UNDERGROUND_PATH_WEST_EAST_G1, $00
+
+	map_attributes CeladonCityGen1, CELADON_CITY_GEN1, $0f
+	connection east, Route7Gen1, ROUTE_7_GEN1, 4
+
+	map_attributes CeladonGymGen1, CELADON_GYM_GEN1, $03
+
+	map_attributes GameCornerGen1, GAME_CORNER_GEN1, $00
+
+DEF CeladonCafeEra1_Blocks EQUS "CeladonCafe_Blocks"
+
+	map_attributes CeladonCafeEra1, CELADON_CAFE_ERA1, $00
+
+DEF CeladonChiefHouseGen1_Blocks EQUS "LavenderSpeechHouse_Blocks"
+
+	map_attributes CeladonChiefHouseGen1, CELADON_CHIEF_HOUSE_G1, $00
+
+DEF CeladonHotelGen1_Blocks EQUS "CeladonPokecenter1F_Blocks"
+
+	map_attributes CeladonHotelGen1, CELADON_HOTEL_G1, $00
+
+	map_attributes RocketHideoutB1FGen1, ROCKET_HIDEOUT_B1F_G1, $00
+
+	map_attributes RocketHideoutB2FGen1, ROCKET_HIDEOUT_B2F_G1, $00
+
+	map_attributes RocketHideoutB3FGen1, ROCKET_HIDEOUT_B3F_G1, $00
+
+	map_attributes RocketHideoutB4FGen1, ROCKET_HIDEOUT_B4F_G1, $00
+
+	map_attributes RocketHideoutElevatorGen1, ROCKET_HIDEOUT_ELEVATOR_G1, $00
 ; r1maps end

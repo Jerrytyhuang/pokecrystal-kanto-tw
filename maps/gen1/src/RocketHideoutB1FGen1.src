@@ -1,0 +1,69 @@
+; Rocket Hideout B1F, Gen 1 layout (round 1). Yellow trainers; the door at (24,16) opens after
+; the fifth Rocket, as in Yellow.
+	object_const_def
+
+RocketHideoutB1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, HideoutB1FDoorCallback
+
+HideoutB1FDoorCallback:
+	checkevent EVENT_BEAT_HIDEOUT_B1F_ROCKET5_G1
+	iftrue .open
+	changeblock 24, 16, $54 ; door block
+.open
+	endcallback
+
+TRAINER TrainerHideoutB1FRocket1 GRUNTM GRUNTM_HIDEOUT_G1A EVENT_BEAT_HIDEOUT_B1F_ROCKET1_G1: 你是誰？/你是怎麼/進來這裡的？ || 好痛！/輸了！ || 你瞧不起/火箭隊嗎？
+TRAINER TrainerHideoutB1FRocket2 GRUNTM GRUNTM_HIDEOUT_G1B EVENT_BEAT_HIDEOUT_B1F_ROCKET2_G1: 你闖進了/我們的行動基地？ || 燒焦了！ || 小鬼，你別想/就這樣逃走！
+TRAINER TrainerHideoutB1FRocket3 GRUNTM GRUNTM_HIDEOUT_G1C EVENT_BEAT_HIDEOUT_B1F_ROCKET3_G1: 有入侵者！ || 我不行了！ || 西爾佛檢視鏡？/我不知道/在哪裡！
+TRAINER TrainerHideoutB1FRocket4 GRUNTM GRUNTM_HIDEOUT_G1D EVENT_BEAT_HIDEOUT_B1F_ROCKET4_G1: 你來這裡/做什麼？ || 這樣不行！ || 好啦，我說！/搭電梯就能/見到老大！
+
+TrainerHideoutB1FRocket5:
+	trainer GRUNTM, GRUNTM_HIDEOUT_G1E, EVENT_BEAT_HIDEOUT_B1F_ROCKET5_G1, TrainerHideoutB1FRocket5SeenText, TrainerHideoutB1FRocket5BeatenText, 0, .Script
+.Script:
+	checkevent EVENT_HIDEOUT_B1F_DOOR_SOUND_G1
+	iftrue .talk
+	setevent EVENT_HIDEOUT_B1F_DOOR_SOUND_G1
+	changeblock 24, 16, $0e ; floor block
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	waitsfx
+.talk
+	jumptextfaceplayer TrainerHideoutB1FRocket5AfterText
+
+T TrainerHideoutB1FRocket5SeenText: 小老鼠，/你迷路了嗎？
+T! TrainerHideoutB1FRocket5BeatenText: 為什麼…？
+T TrainerHideoutB1FRocket5AfterText: 糟了，剛才那場/戰鬥把門/打開了！
+
+RocketHideoutB1FEscapeRope:
+	itemball ESCAPE_ROPE
+
+RocketHideoutB1FHyperPotion:
+	itemball HYPER_POTION
+
+;;TEXTS
+RocketHideoutB1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 23,  2, ROCKET_HIDEOUT_B2F_G1, 1
+	warp_event 21,  2, CELADON_GAME_CORNER, 3
+	warp_event 24, 19, ROCKET_HIDEOUT_ELEVATOR_G1, 1
+	warp_event 21, 24, ROCKET_HIDEOUT_B2F_G1, 4
+	warp_event 25, 19, ROCKET_HIDEOUT_ELEVATOR_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 26,  8, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerHideoutB1FRocket1, -1
+	object_event 12,  6, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerHideoutB1FRocket2, -1
+	object_event 18, 17, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerHideoutB1FRocket3, -1
+	object_event 15, 25, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerHideoutB1FRocket4, -1
+	object_event 28, 18, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerHideoutB1FRocket5, -1
+	object_event 11, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB1FEscapeRope, EVENT_HIDEOUT_B1F_ITEM1_G1
+	object_event  9, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, RocketHideoutB1FHyperPotion, EVENT_HIDEOUT_B1F_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

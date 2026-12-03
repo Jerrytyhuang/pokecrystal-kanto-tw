@@ -28,7 +28,8 @@ OUTDOOR = {
     "PEWTER": ["Route3", "Route3Era1", "PewterCity", "PewterCityGen1"],
     "CERULEAN": ["Route4", "Route4Era1", "Route9", "Route10North", "Route24", "Route25", "CeruleanCity",
                  "CeruleanCityGen1", "Route24Gen1", "Route25Gen1", "Route9Gen1", "Route10Gen1"],
-    "LAVENDER": ["Route8", "Route12", "Route10South", "LavenderTown", "LavenderTownGen1"],
+    "LAVENDER": ["Route8", "Route12", "Route10South", "LavenderTown", "LavenderTownGen1", "Route8Gen1"],
+    "CELADON": ["Route7", "Route16", "Route17", "CeladonCity", "Route7Gen1", "CeladonCityGen1"],
     "SAFFRON": ["Route5", "SaffronCity", "Route5Gen1"],
     "VERMILION": ["Route6", "Route11", "VermilionCity", "Route6Gen1", "VermilionCityGen1"],
 }
