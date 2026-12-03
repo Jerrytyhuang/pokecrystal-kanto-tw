@@ -5,7 +5,7 @@ Brock (+ rematch).  Save states are checkpoints only; no RAM writes.
 Usage: play_slice2.py <segment>
 """
 from __future__ import annotations
-import os, sys
+import os, re, sys
 sys.argv = [sys.argv[0]] + sys.argv[1:]
 import play_slice1 as p1
 v = p1.v
@@ -56,7 +56,8 @@ def choose_move(brock=False, state={}):
     pp = [M(A("wBattleMonPP") + i) & 0x3f for i in range(4)]
     t1, t2 = M(A("wEnemyMonType1")), M(A("wEnemyMonType2"))
     types = {t1, t2}
-    have = {m: i for i, m in enumerate(moves) if m and pp[i] > 0}
+    disabled = M(A("wDisabledMove"))  # Jigglypuff's Disable: picking it again just prints "被封住了"
+    have = {m: i for i, m in enumerate(moves) if m and pp[i] > 0 and m != disabled}
     eva = M(A("wPlayerEvaLevel"))  # 7 = neutral
     if M(A("wEnemySubStatus3")) & 1:  # SUBSTATUS_BIDE: don't feed it damage
         for m in (DOUBLE_TEAM, TAIL_WHIP, GROWL, THUNDER_WAVE):
@@ -168,6 +169,9 @@ def fight_battle(timeout=40000, allow_loss=False):
         STATS["trainer_battles"] += 1
     lv0 = party()[0]
     enemy = M(A("wEnemyMonSpecies"))
+    if trainer:
+        STATS.setdefault("trainer_log", []).append(
+            (M(A("wTrainerClass")), M(A("wOTPartyCount")), M(A("wOTPartySpecies")), M(A("wOTPartyMon1Level"))))
     shots = 0
     while pb.frame_count - start < timeout:
         if not v.in_battle():
@@ -824,6 +828,129 @@ def seg2_continue():
     v.shot("s2_continue_overworld")
     need(all(got.get(k) == want[k] for k in want), "Chinese names restored on load")
     log("continue: names restored")
+
+
+def species_id(name):
+    t = open(os.path.join(os.path.dirname(__file__), "..", "constants/pokemon_constants.asm")).read()
+    n = 0
+    for line in t.splitlines():
+        m = re.match(r"\s*const (\w+)", line)
+        if m:
+            n += 1
+            if m.group(1) == name:
+                return n
+    raise KeyError(name)
+
+
+# Yellow's Route 3 / Route 4 trainers as placed in maps/gen1/Route3Era1.asm / Route4Era1.asm:
+# (x, y, beaten flag, party size, first mon, level)
+ROUTE3_PLAN = [
+    (6, 7, "EVENT_BEAT_R3_TRAINER_0", 3, "CATERPIE", 10),
+    (13, 2, "EVENT_BEAT_R3_TRAINER_1", 2, "RATTATA", 11),
+    (19, 2, "EVENT_BEAT_R3_TRAINER_2", 2, "PIDGEY", 9),
+    (22, 7, "EVENT_BEAT_R3_TRAINER_3", 4, "WEEDLE", 9),
+    (27, 11, "EVENT_BEAT_R3_TRAINER_4", 1, "SPEAROW", 14),
+    (35, 6, "EVENT_BEAT_R3_TRAINER_5", 2, "RATTATA", 10),
+    (37, 12, "EVENT_BEAT_R3_TRAINER_6", 2, "CATERPIE", 11),
+    (51, 6, "EVENT_BEAT_R3_TRAINER_7", 1, "JIGGLYPUFF", 14),
+]
+
+
+def seg2_route3():
+    """Round 1 east of Pewter: Route 3 (8 Yellow trainers), Mt. Moon (no Silver), Route 4 lass."""
+    load("s18_brock")
+    for x in (4, 5, 4):             # the follower can be standing on the mat
+        v.walk_to(x, 12)
+        if push_until_map("down", "PEWTER_CITY", tries=2):
+            break
+    need(v.wait_map(*key("PEWTER_CITY"), timeout=10), "gym exit")
+    v.tick(60)
+    enter_door(13, 25, "PEWTER_POKECENTER_1F")
+    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    v.walk_to(34, 17)
+    push_until_map("right", "ROUTE_3", tries=10)
+    need(v.wait_map(*key("ROUTE_3"), timeout=600), f"route 3, at {v.loc()}")
+    v.tick(60)
+    v.shot("s3_route3_arrive")
+    nlog0 = len(STATS.get("trainer_log", []))
+    for x, y, ev, n, mon, lvl in ROUTE3_PLAN:
+        if party()[1] * 2 < party()[2]:
+            log("low HP: continuing anyway (trainers are L9-14)")
+        for _try in range(3):
+            ok = interact(x, y, tag=f"route3 trainer {x},{y}")
+            if p1.event_set(ev):
+                break
+            log(f"route 3 trainer {(x, y)} not beaten yet (try {_try}), at {where()}")
+        log(f"route 3 trainer {(x, y)} ok={ok} beaten={p1.event_set(ev)} at {where()}")
+        need(p1.event_set(ev), f"route 3 trainer at {(x, y)} beaten ({ev})")
+    seen = STATS.get("trainer_log", [])[nlog0:]
+    want = [(sz, species_id(mon), lv) for _, _, _, sz, mon, lv in [(0, 0, 0, a, b, c) for _, _, _, a, b, c in ROUTE3_PLAN]]
+    got = sorted((sz, sp, lv) for cls, sz, sp, lv in seen)
+    log(f"route 3 battles (party size, first species, first level): {got}")
+    need(got == sorted(want), f"Route 3 parties are Yellow's: wanted {sorted(want)}")
+    need(max(lv for _, _, lv in got) <= 14, "no Crystal-level trainer on Route 3")
+    # information NPC and the sign
+    interact(53, 3, tag="route3 nerd")
+    v.shot("s3_route3_nerd")
+    interact(49, 13, tag="route3 sign")
+    save("s20_route3_done")
+    # Mt. Moon: no rival ambush
+    enter_door(52, 1, "MOUNT_MOON", below=True)
+    v.tick(120)
+    need(not v.in_battle(), "no battle on entering Mt. Moon (Silver is round 3)")
+    v.shot("s3_mt_moon_entry")
+    nb = len(STATS.get("trainer_log", []))
+    if not v.walk_to(15, 14, timeout_repath=10):
+        v.fail(f"mt moon: walk to the east door, at {v.loc()}")
+    v.hold("down", 30)
+    need(v.wait_map(*key("ROUTE_4"), timeout=600), f"route 4, at {v.loc()}")
+    need(len(STATS.get("trainer_log", [])) == nb, "no trainer battle in Mt. Moon")
+    v.tick(60)
+    v.shot("s3_route4_arrive")
+    ok = interact(14, 11, tag="route4 lass")
+    need(p1.event_set("EVENT_BEAT_R4_LASS"), "route 4 lass beaten")
+    cls, sz, sp, lv = STATS["trainer_log"][-1]
+    need((sz, sp, lv) == (3, species_id("PARAS"), 31), f"Route 4 lass is Yellow's (L31 Paras x3): {(sz, sp, lv)}")
+    interact(3, 7, tag="route4 sign")
+    v.shot("s3_route4_after")
+    save("s21_route4")
+
+
+def talk_everyone(tag):
+    """Talk to every NPC in the current map (follower_check before/after each)."""
+    for x, y in sorted(live_npcs()):
+        interact(x, y, tag=f"{tag} {x},{y}")
+
+
+def seg2_sweep():
+    """The user's follower-sprite repro: talk to everyone in the Viridian houses, leave, walk
+    around town, read every sign; after each step every object's VRAM tiles must be its own."""
+    load("s13_route2_grind")
+    if not p1.walk_off_robust("S", prefer_x=8, tries=8):
+        v.fail("route 2 -> viridian")
+    need(v.loc()[0:2] == key("VIRIDIAN_CITY"), f"viridian, got {v.loc()}")
+    v.tick(60)
+    signs = [(17, 17), (19, 1), (21, 29), (30, 19), (24, 25), (27, 7)]
+    n_talk = 0
+    for hx, hy, const in [(21, 9, "VIRIDIAN_NICKNAME_SPEECH_HOUSE"), (21, 15, "VIRIDIAN_SCHOOL_HOUSE")]:
+        enter_door(hx, hy, const)
+        v.shot(f"s2_sweep_{const.lower()}")
+        n_talk += len(live_npcs())
+        talk_everyone(const.lower())
+        if not p1.walk_off_robust("S", tries=8):
+            v.fail(f"leave {const}, at {v.loc()}")
+        need(v.loc()[0:2] == key("VIRIDIAN_CITY"), f"back in Viridian from {const}, got {v.loc()}")
+        v.tick(60)
+        follower_check("after " + const)
+        for sx, sy in signs[:3]:
+            interact(sx, sy, tag=f"sign {sx},{sy}")
+    for sx, sy in signs:
+        interact(sx, sy, tag=f"sign {sx},{sy}")
+    for x, y in sorted(live_npcs()):
+        interact(x, y, tag=f"viridian npc {x},{y}")
+    follower_check("sweep end")
+    log(f"sweep: house NPCs talked to {n_talk}, signs {len(signs)}, audits {p1.STATS_AUDIT.get('checks')}")
+    v.shot("s2_sweep_end")
 
 if __name__ == "__main__":
     globals()[sys.argv[1]]()

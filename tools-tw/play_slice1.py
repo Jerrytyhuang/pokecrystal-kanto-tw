@@ -784,6 +784,8 @@ def sprite_audit(tag, force=False):
     if not force and SPRITE_AUDIT["n"] % 4:
         return
     ws = v.addr("wObjectStructs")
+    if pb.memory[ws] == 0:         # player object not (re)built yet: map reload / fade in flight
+        return
     f = F.follower_struct(pb, ws)
     if f is not None and not SPRITE_AUDIT["selftest"]:
         SPRITE_AUDIT["selftest"] = True

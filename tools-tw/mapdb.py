@@ -45,7 +45,11 @@ def tileset_files():
             consts.append(m.group(1))
     labels = re.findall(r"^\s*tileset\s+(\w+)", _read("data/tilesets.asm"), re.M)
     gfx = _read("gfx/tilesets.asm")
-    coll = dict(re.findall(r"^(\w+)Coll::\s*\nINCLUDE \"data/tilesets/(\w+)_collision.asm\"", gfx, re.M))
+    # one collision file can carry several labels (TilesetCaveColl:: / TilesetDarkCaveColl::)
+    coll = {}
+    for m in re.finditer(r"((?:^\w+Coll::\s*\n)+)INCLUDE \"data/tilesets/(\w+)_collision.asm\"", gfx, re.M):
+        for lab in re.findall(r"^(\w+)Coll::", m.group(1), re.M):
+            coll[lab] = m.group(2)
     # consts start at TILESET_JOHTO = 1 (index 0 is TILESET_DEFAULT? keep order)
     out = {}
     for c, lab in zip(consts, labels[1:]):  # labels[0] is Tileset0
