@@ -30,10 +30,10 @@ v1.1：f2f52230b536214ef7c9924f483392993e226cfb
 BPS/IPS 的工具套用。套用成功後，產出 ROM 的 SHA1 應為：
 
 ```
-c3ad5f2054fa91d9dd16d403af17ffb521964f39
+bbfa568deed2f796b8d133a8ca90a32251af47f8
 ```
 
-補丁檔本身的 SHA1：`.bps` a3baaf2765b662edb99ca982cfa61399ddaed02d、`.ips` 6e037c9607099346996544787af61556018c798e。
+補丁檔本身的 SHA1：`.bps` bd7b8e75676bcbe559147c8cfb5bdb8e391b39fd、`.ips` 45239fde0cfb13c9793f660e87b377dc2b1d2e6c。
 
 也可用本專案附的獨立套用器檢查（會驗證 BPS 的三組 CRC32）：
 
