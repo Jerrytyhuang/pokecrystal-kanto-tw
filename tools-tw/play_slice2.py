@@ -906,10 +906,12 @@ def seg2_route3():
     need(not v.in_battle(), "no battle on entering Mt. Moon (Silver is round 3)")
     v.shot("s3_mt_moon_entry")
     nb = len(STATS.get("trainer_log", []))
-    if not v.walk_to(15, 14, timeout_repath=10):
-        v.fail(f"mt moon: walk to the east door, at {v.loc()}")
-    v.hold("down", 30)
-    need(v.wait_map(*key("ROUTE_4"), timeout=600), f"route 4, at {v.loc()}")
+    # warp is (15, 15); the follower can stand on the mat, so try the tile above and both sides
+    for pos, d in (((15, 14), "down"), ((14, 15), "right"), ((16, 15), "left"), ((15, 14), "down")):
+        v.walk_to(*pos, timeout_repath=8)
+        if push_until_map(d, "ROUTE_4", tries=3):
+            break
+    need(v.wait_map(*key("ROUTE_4"), timeout=10), f"route 4, at {v.loc()}")
     need(len(STATS.get("trainer_log", [])) == nb, "no trainer battle in Mt. Moon")
     v.tick(60)
     v.shot("s3_route4_arrive")
