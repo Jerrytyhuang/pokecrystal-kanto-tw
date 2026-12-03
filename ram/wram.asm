@@ -703,22 +703,6 @@ wUnknownMonNick::    ds NAME_LENGTH_JAPANESE - 1
 wUnknownMonMail::    mailmsg_jp wUnknownMonMail
 
 NEXTU
-; follower Pikachu picture box (engine/kanto_tw/pikachu_talk.asm)
-wPikaPicState::
-wPikaPicTimer:: dw
-wPikaPicPointer:: dw
-wPikaPicDelay:: db
-wPikaPicSetupDone:: db
-wPikaPicUsedCount:: db
-wPikaPicUsedGFX:: ds 8 * 2
-wPikaPicTrackCount:: db
-wPikaPicTracks:: ds 4 * 8
-wPikaPicCurTileOffset:: db
-wPikaPicStateEnd::
-wPikaPicSavedTiles:: ds 7 * 7
-wPikaPicSavedAttrs:: ds 7 * 7
-wPikaPicSavedPal:: ds 1 palettes
-NEXTU
 wc608:: ds 7
 wc60f:: ds 9
 wc618:: ds 48
@@ -2250,6 +2234,25 @@ wd032:: ds 1
 wd033:: ds 1
 wd034:: ds 2
 wd036:: ds 2
+
+
+SECTION UNION "Miscellaneous WRAM 1", WRAMX
+
+; follower Pikachu picture box (engine/kanto_tw/pikachu_talk.asm); must stay <= 60 bytes
+wPikaPicState::
+wPikaPicTimer:: dw
+wPikaPicPointer:: dw
+wPikaPicDelay:: db
+wPikaPicSetupDone:: db
+wPikaPicUsedCount:: db
+wPikaPicUsedGFX:: ds 5 * 2
+wPikaPicTrackCount:: db
+wPikaPicTracks:: ds 3 * 8
+wPikaPicCurTileOffset:: db
+wPikaPicStateEnd::
+wPikaPicSavedPal:: ds 1 palettes
+wPikaPicEnd::
+	assert wPikaPicEnd - wPikaPicState <= 60
 
 
 SECTION UNION "Miscellaneous WRAM 1", WRAMX

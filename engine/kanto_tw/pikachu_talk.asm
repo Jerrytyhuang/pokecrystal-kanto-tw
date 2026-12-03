@@ -10,7 +10,7 @@ INCLUDE "constants/pikachu_tw_constants.asm"
 
 DEF PIKAPIC_X EQU 7 ; picture origin inside the box at (6,5)-(12,11)
 DEF PIKAPIC_Y EQU 6
-DEF PIKAPIC_MAX_TRACKS EQU 4
+DEF PIKAPIC_MAX_TRACKS EQU 3
 DEF PIKAPIC_TRACK_SIZE EQU 8
 
 MACRO pikapcm
@@ -465,13 +465,18 @@ RunPikachuPic::
 	ld a, [hl]
 	ld [wPikaPicPointer + 1], a
 
+	; like OpenText (anchors the BG map, drops the map name sign), minus the speech box
+	call ClearWindowData
+	farcall ReanchorBGMap_NoOAMUpdate
 	call PikaPicSaveBackground
 	ld hl, PikaPicMenuHeader
 	call CopyMenuHeader
 	call MenuBox
-	call UpdateSprites
 	call PikaPicLoadPalette
-	call ApplyTilemap
+	call HDMATransferTilemapAndAttrmap_Menu ; text-mode BG transfer, as OpenText does
+	ld a, $90 ; show BG map 0 again (LoadFonts_NoOAMUpdate does this in OpenText)
+	ldh [hWY], a
+	call UpdateSprites
 	xor a
 	ldh [hBGMapMode], a
 .loop
@@ -505,7 +510,7 @@ PikaPicLoadPalette:
 	ld a, BANK(wBGPals1)
 	ldh [rWBK], a
 	ld hl, PikaPortraitPalette
-	ld de, wBGPals1 + PAL_BG_TEXT palettes
+	ld de, wBGPals2 + PAL_BG_TEXT palettes
 	ld bc, 1 palettes
 	call CopyBytes
 	pop af
@@ -525,9 +530,6 @@ PikaPicLoadPalette:
 	add hl, de
 	dec b
 	jr nz, .row
-PikaPicApplyColors:
-	farcall ApplyPals
-	farcall ApplyAttrmap
 	ld a, TRUE
 	ldh [hCGBPalUpdate], a
 	ret
@@ -539,17 +541,11 @@ PikaPortraitPalette:
 	RGB 06, 06, 06
 
 PikaPicSaveBackground:
-	ld de, wPikaPicSavedTiles
-	hlcoord PIKAPIC_X - 1, PIKAPIC_Y - 1
-	call .copy
-	ld de, wPikaPicSavedAttrs
-	hlcoord PIKAPIC_X - 1, PIKAPIC_Y - 1, wAttrmap
-	call .copy
 	ldh a, [rWBK]
 	push af
-	ld a, BANK(wBGPals1)
+	ld a, BANK(wBGPals2)
 	ldh [rWBK], a
-	ld hl, wBGPals1 + PAL_BG_TEXT palettes
+	ld hl, wBGPals2 + PAL_BG_TEXT palettes
 	ld de, wPikaPicSavedPal
 	ld bc, 1 palettes
 	call CopyBytes
@@ -557,69 +553,21 @@ PikaPicSaveBackground:
 	ldh [rWBK], a
 	ret
 
-.copy
-	ld b, 7
-.row
-	push hl
-	ld c, 7
-.col
-	ld a, [hli]
-	ld [de], a
-	inc de
-	dec c
-	jr nz, .col
-	pop hl
-	push bc
-	ld bc, SCREEN_WIDTH
-	add hl, bc
-	pop bc
-	dec b
-	jr nz, .row
-	ret
-
 PikaPicRestoreBackground:
-	ld hl, wPikaPicSavedTiles
-	decoord PIKAPIC_X - 1, PIKAPIC_Y - 1
-	call .copy
-	ld hl, wPikaPicSavedAttrs
-	decoord PIKAPIC_X - 1, PIKAPIC_Y - 1, wAttrmap
-	call .copy
 	ldh a, [rWBK]
 	push af
-	ld a, BANK(wBGPals1)
+	ld a, BANK(wBGPals2)
 	ldh [rWBK], a
 	ld hl, wPikaPicSavedPal
-	ld de, wBGPals1 + PAL_BG_TEXT palettes
+	ld de, wBGPals2 + PAL_BG_TEXT palettes
 	ld bc, 1 palettes
 	call CopyBytes
 	pop af
 	ldh [rWBK], a
+	ld a, TRUE
+	ldh [hCGBPalUpdate], a
 	call LoadStandardFont ; the picture used the glyph ring tiles
-	call PikaPicApplyColors
-	call ApplyTilemap
-	jp UpdateSprites
-
-.copy
-	ld b, 7
-.row
-	push de
-	ld c, 7
-.col
-	ld a, [hli]
-	ld [de], a
-	inc de
-	dec c
-	jr nz, .col
-	pop de
-	push hl
-	ld hl, SCREEN_WIDTH
-	add hl, de
-	ld d, h
-	ld e, l
-	pop hl
-	dec b
-	jr nz, .row
-	ret
+	jp CloseText ; back to the overworld BG map, sprites and font
 
 PikaPicTick:
 ; nz when the duration has run out
@@ -766,7 +714,7 @@ PikaPicCmd_LoadGFX:
 	; already loaded?
 	push hl
 	ld hl, wPikaPicUsedGFX
-	ld b, 8
+	ld b, 5
 .find
 	ld a, [hl]
 	and a
