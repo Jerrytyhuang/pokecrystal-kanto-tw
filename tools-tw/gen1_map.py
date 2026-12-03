@@ -36,6 +36,7 @@ MAPS = {
     "Route24": ("Route24Gen1", "overworld", "outdoor"),
     "Route25": ("Route25Gen1", "overworld", "outdoor"),
     "CeruleanGym": ("CeruleanGymGen1", "gym", "edges"),
+    "CeruleanTrashedHouse": ("CeruleanTrashedHouseGen1", "house", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

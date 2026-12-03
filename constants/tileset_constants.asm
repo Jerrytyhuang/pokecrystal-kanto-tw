@@ -41,6 +41,7 @@
 	const TILESET_GEN1_GATE                    ; 27 (Gen 1 Kanto, this hack)
 	const TILESET_GEN1_GYM                     ; 28 (Gen 1 Kanto, this hack)
 	const TILESET_GEN1_CAVERN                         ; (Gen 1 Kanto, this hack)
+	const TILESET_GEN1_HOUSE                          ; (Gen 1 Kanto, this hack)
 DEF NUM_TILESETS EQU const_value - 1
 
 ; wTileset struct size

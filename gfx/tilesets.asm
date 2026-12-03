@@ -388,3 +388,12 @@ INCBIN "data/tilesets/gen1_cavern_metatiles.bin"
 
 TilesetGen1CavernColl::
 INCLUDE "data/tilesets/gen1_cavern_collision.asm"
+
+TilesetGen1HouseGFX::
+INCBIN "gfx/tilesets/gen1_house.2bpp.lz"
+
+TilesetGen1HouseMeta::
+INCBIN "data/tilesets/gen1_house_metatiles.bin"
+
+TilesetGen1HouseColl::
+INCLUDE "data/tilesets/gen1_house_collision.asm"

@@ -534,10 +534,6 @@ ENDM
 	era_variant_const PEWTER_CITY_GEN1,    PEWTER_CITY,   20, 18
 	era_variant_const PEWTER_GYM_GEN1,     PEWTER_GYM,     5,  7
 	era_variant_const MOUNT_MOON_ERA1,     MOUNT_MOON,    20, 18 ; Gen 1 Mt. Moon 1F
-	era_variant_const CERULEAN_CITY_GEN1,  CERULEAN_CITY, 20, 18
-	era_variant_const CERULEAN_GYM_GEN1,   CERULEAN_GYM,   5,  7
-	era_variant_const ROUTE_24_GEN1,       ROUTE_24,      10, 18
-	era_variant_const ROUTE_25_GEN1,       ROUTE_25,      30,  9
 ; vanilla block data, Gen 1 neighbours (connections only)
 	era_variant_const PALLET_TOWN_ERA1,    PALLET_TOWN,   10,  9
 	era_variant_const ROUTE_22_ERA1,       ROUTE_22,      20,  9
