@@ -40,6 +40,13 @@ WALKABLE = {
     "DOOR",
     "CAVE",
 }
+# side wall: (blocked entering moves, blocked leaving moves)
+SIDE_WALL_BLOCKS = {
+    "UP_WALL": ({(0, 1)}, {(0, -1)}),
+    "DOWN_WALL": ({(0, -1)}, {(0, 1)}),
+    "LEFT_WALL": ({(1, 0)}, {(-1, 0)}),
+    "RIGHT_WALL": ({(-1, 0)}, {(1, 0)}),
+}
 HOP_FROM = {
     "HOP_DOWN": {(0, -1)},
     "HOP_DOWN_LEFT": {(0, -1), (1, 0)},
@@ -140,6 +147,10 @@ def parse_tilecoll(name: str) -> list[tuple[str, str, str, str]]:
     return rows
 
 
+class Grid(list):
+    crystal_ledges = False
+
+
 def map_grid(key: tuple[int, int]) -> list[list[str]]:
     if key in GRID_CACHE:
         return GRID_CACHE[key]
@@ -149,7 +160,8 @@ def map_grid(key: tuple[int, int]) -> list[list[str]]:
     bh = len(blk) // bw
     coll = parse_tilecoll(meta["tileset"])
     tw, th = bw * 2, bh * 2
-    g = [["WALL"] * tw for _ in range(th)]
+    g = Grid(["WALL"] * tw for _ in range(th))
+    g.crystal_ledges = not str(meta["tileset"]).startswith("gen1")
     for by in range(bh):
         for bx in range(bw):
             bid = blk[by * bw + bx]
@@ -169,12 +181,38 @@ def can_step(g: list[list[str]], x: int, y: int, nx: int, ny: int) -> bool:
     if not (0 <= nx < tw and 0 <= ny < th):
         return False
     dest = g[ny][nx]
+    # Crystal side walls: COLL_UP_WALL has its wall on the top edge (no entering
+    # it moving down, no leaving it moving up); LEFT/RIGHT walls likewise.
+    src = g[y][x] if 0 <= y < th and 0 <= x < tw else "FLOOR"
+    dx, dy = nx - x, ny - y
+    if src in SIDE_WALL_BLOCKS and (dx, dy) in SIDE_WALL_BLOCKS[src][1]:
+        return False
+    if dest in SIDE_WALL_BLOCKS:
+        return (dx, dy) not in SIDE_WALL_BLOCKS[dest][0]
     if dest in WALKABLE:
         return True
     hops = HOP_FROM.get(dest)
     if hops is not None:
+        if getattr(g, "crystal_ledges", False):
+            # Crystal: the ledge tile is the one you stand on (land); you jump
+            # from it (see hop_target), and never walk back up against it.
+            return (dx, dy) not in hops
+        # Gen 1 maps: the ledge is jumped over from the approach side only.
         return (x - nx, y - ny) in hops
     return False
+
+
+def hop_target(g, x, y, dx, dy):
+    """Crystal ledges: standing on a hop tile and moving its way lands 2 tiles on."""
+    if not getattr(g, "crystal_ledges", False):
+        return None
+    hops = HOP_FROM.get(g[y][x])
+    if not hops or (-dx, -dy) not in hops:
+        return None
+    nx, ny = x + 2 * dx, y + 2 * dy
+    if 0 <= ny < len(g) and 0 <= nx < len(g[0]) and (g[ny][nx] in WALKABLE or g[ny][nx] in HOP_FROM):
+        return nx, ny
+    return None
 
 
 WARPISH = ("STAIRCASE", "DOOR", "LADDER", "CAVE", "PIT", "WARP_PANEL")
@@ -208,7 +246,10 @@ def astar(g: list[list[str]], start: tuple[int, int], goal: tuple[int, int]):
             continue
         for dx, dy in ((0, -1), (0, 1), (-1, 0), (1, 0)):
             nx, ny = x + dx, y + dy
-            if not can_step(g, x, y, nx, ny):
+            ht = hop_target(g, x, y, dx, dy)
+            if ht is not None:
+                nx, ny = ht
+            elif not can_step(g, x, y, nx, ny):
                 continue
             if (nx, ny) != goal and is_warpish(g[ny][nx]):
                 continue  # never path across a warp tile (it would leave the map)
@@ -597,7 +638,9 @@ def walk_path(path, allow_map_change=False):
             tick(8)
             continue
         dx, dy = x - cx, y - cy
-        if abs(dx) + abs(dy) != 1:
+        if (abs(dx), abs(dy)) in ((2, 0), (0, 2)):  # Crystal ledge jump
+            dx, dy = dx // 2, dy // 2
+        elif abs(dx) + abs(dy) != 1:
             # drifted; abort to repath
             return False
         r = step_dir(dx, dy)

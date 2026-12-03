@@ -354,6 +354,15 @@ DoPlayerMovement::
 .TryJump:
 	ld a, [wPlayerTileCollision]
 	ld e, a
+; Gen 1 Kanto tilesets (this hack) mark the ledge itself, as Gen 1 did:
+; jump when the tile being walked into is the ledge.
+	ld a, [wMapTileset]
+	cp TILESET_GEN1_OVERWORLD
+	jr c, .crystal_ledge
+	ld a, [wWalkingTileCollision]
+	ld e, a
+.crystal_ledge
+	ld a, e
 	and $f0
 	cp HI_NYBBLE_LEDGES
 	jr nz, .DontJump
@@ -692,6 +701,16 @@ ENDM
 	ld a, [wFacingDirection]
 	and d
 	jr nz, .NotWalkable
+
+; Gen 1 ledges can't be walked onto (they are only jumped over).
+	ld a, [wMapTileset]
+	cp TILESET_GEN1_OVERWORLD
+	jr c, .not_gen1_ledge
+	ld a, [wWalkingTileCollision]
+	and $f0
+	cp HI_NYBBLE_LEDGES
+	jr z, .NotWalkable
+.not_gen1_ledge
 
 	ld a, [wWalkingTileCollision]
 	call .CheckWalkable
