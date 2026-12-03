@@ -44,7 +44,8 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
    animation and plays a mood-dependent cry; happiness/mood logic recreated from pret pokeyellow
    (no SnDream/TomJinW code), state kept PKHeX-clean — TODO
 9. Yellow Pikachu PCM voice samples ported from pret pokeyellow audio source (not a ROM), played on
-   interaction by mood, optionally as Pikachu's battle cry. PCM is large: Plan A (strip mobile) before
+   interaction by mood, optionally as the battle cry of the PLAYER's Pikachu only (enemy, trainer and wild
+   Pikachu keep the synthesized Crystal cry). PCM is large: Plan A (strip mobile) before
    any 4 MB decision (which needs the owner) — TODO
 10. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
 
