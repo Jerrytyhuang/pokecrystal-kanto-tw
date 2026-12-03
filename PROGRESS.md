@@ -30,7 +30,7 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Pokecenters / Marts / ordinary houses: reuse Crystal interiors, era-1 events with zh-TW text.
 - Trainer parties: Yellow data, annotated, checked by the lint.
 
-## Segments (status)  (updated 15:50 Asia/Taipei)
+## Segments (status)  (updated 14:28 Asia/Taipei)
 1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — DONE; harness seg3/seg4.
 2. Route 5/6, Saffron gates, Vermilion, S.S. Anne (rival, HM01), Surge — DONE; harness seg5_*.
 3. Route 9/10, Rock Tunnel, Lavender — DONE; harness seg6_*.
@@ -109,12 +109,12 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   wSurroundingTiles and corrupted the map) into "Miscellaneous WRAM 1"; text-mode transfer like OpenText
   (Reanchor, MenuBox, HDMA, hWY=$90); portrait palette written into wBGPals2 slot 7 and restored.
   Matrix test OK. Harness: Pewter Mart now Yellow stock -> buy Potions. Fresh full run r1m started.
-- 14:20 WIP d11d05e (Saffron gates/city). Harness: path_to_edge E/W edges; pika_power_check applies
+- 14:09 WIP d11d05e (Saffron gates/city). Harness: path_to_edge E/W edges; pika_power_check applies
   paralysis/burn.
-- 14:50 Seg 5a 2c45d1e: Routes 11-15, Fuchsia, Safari, Koga + rematch; 4th font bank; link engine floats.
-- 15:10 Seg 6 462ef06: Saffron, Silph Co 1F-11F, Sabrina + rematch (tools-tw/silph_tw.py).
-- 15:35 Seg 7 2c56c18: Route 21, Cinnabar, Mansion, Gym/Blaine + rematch, Lab, Mart
+- 14:04 Seg 5a 2c45d1e: Routes 11-15, Fuchsia, Safari, Koga + rematch; 4th font bank; link engine floats.
+- 14:16 Seg 6 462ef06: Saffron, Silph Co 1F-11F, Sabrina + rematch (tools-tw/silph_tw.py).
+- 14:21 Seg 7 2c56c18: Route 21, Cinnabar, Mansion, Gym/Blaine + rematch, Lab, Mart
   (tools-tw/cinnabar_tw.py, TILESET_GEN1_LAB registered). 269 era-1 parties OK. ROMX 113 KB free, 2 MB.
-- 15:45 r2 PyBoy failed seg4_cerulean: harness modelled Crystal ledges/side walls wrongly (Route 4 is a
+- 14:28 r2 PyBoy failed seg4_cerulean: harness modelled Crystal ledges/side walls wrongly (Route 4 is a
   Crystal map). Found real bug: Gen 1 ledges were walkable in-game. Fixed engine + harness (61b28cf).
   Fresh full run r3: /tmp/ktw_r3.gbc, /tmp/r3_pb.log, states /workspace/ktw-states-r3.
