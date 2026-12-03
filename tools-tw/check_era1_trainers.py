@@ -27,7 +27,7 @@ CLASS_TO_YELLOW = {
     "MISTY": "MistyData", "PICNICKER": "JrTrainerFData", "SWIMMERM": "SwimmerData",
     "HIKER": "HikerData", "SUPER_NERD": "SuperNerdData", "GRUNTM": "RocketData", "EXECUTIVEM": "RocketData",
     "RIVAL2": "Rival2Data", "GENTLEMAN": "GentlemanData", "FISHER": "FisherData", "SAILOR": "SailorData",
-    "GUITARIST": "RockerData", "LT_SURGE": "LtSurgeData",
+    "GUITARIST": "RockerData", "LT_SURGE": "LtSurgeData", "POKEMANIAC": "PokemaniacData",
 }
 
 

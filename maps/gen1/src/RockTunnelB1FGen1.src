@@ -1,0 +1,41 @@
+; Rock Tunnel B1F, Gen 1 layout (round 1).
+	object_const_def
+
+RockTunnelB1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRockTunnelB1FG1PicnickerA PICNICKER PICNICKER_RTB1F_G1A EVENT_BEAT_RTB1F_TRAINER_0: 登山客會留下樹枝/當作路標。 || 噢！/我盡力了！ || 我想回家！
+TRAINER TrainerRockTunnelB1FG1HikerA HIKER HIKER_RTB1F_G1A EVENT_BEAT_RTB1F_TRAINER_1: 哈哈哈！你能/勝過我的力量嗎？ || 唉呀！/力氣輸了！ || 我喜歡靠蠻力，/因為我討厭動腦！
+TRAINER TrainerRockTunnelB1FG1PokemaniacA POKEMANIAC POKEMANIAC_RTB1F_G1A EVENT_BEAT_RTB1F_TRAINER_2: 你有寶可夢圖鑑？/我也想要一本！ || 可惡！/我好羨慕！ || 等你完成圖鑑，/可以送給我嗎？
+TRAINER TrainerRockTunnelB1FG1PokemaniacB POKEMANIAC POKEMANIAC_RTB1F_G1B EVENT_BEAT_RTB1F_TRAINER_3: 你知道/角色扮演玩家嗎？ || 好吧，/就這樣了。 || 角色扮演玩家會/打扮成寶可夢來玩。
+TRAINER TrainerRockTunnelB1FG1HikerB HIKER HIKER_RTB1F_G1B EVENT_BEAT_RTB1F_TRAINER_4: 我的寶可夢招式/會讓你哭出來！ || 我認輸！/你的技術比我好！ || 在山裡常常能找到/岩石屬性的寶可夢。
+TRAINER TrainerRockTunnelB1FG1PicnickerB PICNICKER PICNICKER_RTB1F_G1B EVENT_BEAT_RTB1F_TRAINER_5: 我不常來這裡，/不過我會跟你打！ || 噢！/我輸了！ || 我喜歡小隻的寶可夢，/大隻的太可怕了！
+TRAINER TrainerRockTunnelB1FG1HikerC HIKER HIKER_RTB1F_G1C EVENT_BEAT_RTB1F_TRAINER_6: 用你最強的招式/打過來吧！ || 全力/出擊了！ || 我會把寶可夢練到/能打敗你的，小子！
+TRAINER TrainerRockTunnelB1FG1PokemaniacC POKEMANIAC POKEMANIAC_RTB1F_G1C EVENT_BEAT_RTB1F_TRAINER_7: 我在家都會/畫寶可夢。 || 呼！/我累壞了！ || 我是畫家，/不是戰士。
+
+;;TEXTS
+RockTunnelB1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 33, 25, ROCK_TUNNEL_1F, 5
+	warp_event 27,  3, ROCK_TUNNEL_1F, 6
+	warp_event 23, 11, ROCK_TUNNEL_1F, 7
+	warp_event  3,  3, ROCK_TUNNEL_1F, 8
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 11, 13, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRockTunnelB1FG1PicnickerA, -1
+	object_event  6, 10, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerRockTunnelB1FG1HikerA, -1
+	object_event  3,  5, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRockTunnelB1FG1PokemaniacA, -1
+	object_event 20, 21, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRockTunnelB1FG1PokemaniacB, -1
+	object_event 30, 10, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerRockTunnelB1FG1HikerB, -1
+	object_event 14, 28, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRockTunnelB1FG1PicnickerB, -1
+	object_event 33,  5, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerRockTunnelB1FG1HikerC, -1
+	object_event 26, 30, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRockTunnelB1FG1PokemaniacC, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

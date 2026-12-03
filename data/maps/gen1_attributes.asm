@@ -61,6 +61,7 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 	connection north, Route24Gen1, ROUTE_24_GEN1, 5
 	connection south, Route5Gen1, ROUTE_5_GEN1, 5
 	connection west, Route4Era1, ROUTE_4_ERA1, 2
+	connection east, Route9Gen1, ROUTE_9_GEN1, 4
 
 	map_attributes Route24Gen1, ROUTE_24_GEN1, $2c
 	connection south, CeruleanCityGen1, CERULEAN_CITY_GEN1, -5
@@ -161,4 +162,43 @@ DEF VermilionMartEra1_Blocks EQUS "VermilionMart_Blocks"
 	map_attributes SSAnne2FRoomsGen1, SS_ANNE_2F_ROOMS_G1, $0c
 
 	map_attributes SSAnneB1FRoomsGen1, SS_ANNE_B1F_ROOMS_G1, $0c
+
+	map_attributes Route9Gen1, ROUTE_9_GEN1, $2c
+	connection west, CeruleanCityGen1, CERULEAN_CITY_GEN1, -4
+	connection east, Route10Gen1, ROUTE_10_GEN1, 0
+
+	map_attributes Route10Gen1, ROUTE_10_GEN1, $2c
+	connection south, LavenderTownGen1, LAVENDER_TOWN_GEN1, 0
+	connection west, Route9Gen1, ROUTE_9_GEN1, 0
+
+DEF Route10Pokecenter1FEra1_Blocks EQUS "Route10Pokecenter1F_Blocks"
+
+	map_attributes Route10Pokecenter1FEra1, ROUTE_10_POKECENTER_1F_ERA1, $00
+
+	map_attributes RockTunnel1FGen1, ROCK_TUNNEL_1F_GEN1, $03
+
+	map_attributes RockTunnelB1FGen1, ROCK_TUNNEL_B1F_GEN1, $03
+
+	map_attributes LavenderTownGen1, LAVENDER_TOWN_GEN1, $2c
+	connection north, Route10Gen1, ROUTE_10_GEN1, 0
+
+DEF LavenderPokecenter1FEra1_Blocks EQUS "LavenderPokecenter1F_Blocks"
+
+	map_attributes LavenderPokecenter1FEra1, LAVENDER_POKECENTER_1F_ERA1, $00
+
+DEF LavenderMartEra1_Blocks EQUS "LavenderMart_Blocks"
+
+	map_attributes LavenderMartEra1, LAVENDER_MART_ERA1, $00
+
+DEF LavenderCuboneHouseEra1_Blocks EQUS "LavenderSpeechHouse_Blocks"
+
+	map_attributes LavenderCuboneHouseEra1, LAVENDER_CUBONE_HOUSE_ERA1, $00
+
+DEF MrFujisHouseEra1_Blocks EQUS "MrFujisHouse_Blocks"
+
+	map_attributes MrFujisHouseEra1, MR_FUJIS_HOUSE_ERA1, $00
+
+DEF PewterMartEra1_Blocks EQUS "PewterMart_Blocks"
+
+	map_attributes PewterMartEra1, PEWTER_MART_ERA1, $00
 ; r1maps end

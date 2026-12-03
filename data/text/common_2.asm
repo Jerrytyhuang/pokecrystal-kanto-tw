@@ -9,89 +9,85 @@ _EggPhotoText::
 	done
 
 _NameRaterHelloText::
-	text "Hello, hello! I'm"
-	line "the NAME RATER."
+	text "你好你好！我是"
+	line "取名評鑑師。"
 
-	para "I rate the names"
-	line "of #MON."
+	para "我專門評鑑"
+	line "寶可夢的名字。"
 
-	para "Would you like me"
-	line "to rate names?"
+	para "要我幫你評鑑"
+	line "名字嗎？"
 	done
 
 _NameRaterWhichMonText::
-	text "Which #MON's"
-	line "nickname should I"
-	cont "rate for you?"
+	text "要我評鑑哪隻"
+	line "寶可夢的名字？"
 	prompt
 
 _NameRaterBetterNameText::
-	text "Hm… @"
+	text "嗯……@"
 	text_ram wStringBuffer1
-	text "…"
-	line "That's a fairly"
-	cont "decent name."
+	text "……"
+	line "名字還算不錯。"
 
-	para "But, how about a"
-	line "slightly better"
-	cont "nickname?"
+	para "不過，要不要換個"
+	line "更好一點的名字？"
 
-	para "Want me to give it"
-	line "a better name?"
+	para "要我幫牠取個"
+	line "更好的名字嗎？"
 	done
 
 _NameRaterWhatNameText::
-	text "All right. What"
-	line "name should we"
-	cont "give it, then?"
+	text "好的。那要幫牠"
+	line "取什麼名字呢？"
 	prompt
 
 _NameRaterFinishedText::
-	text "That's a better"
-	line "name than before!"
+	text "這名字比之前的"
+	line "好多了！"
 
-	para "Well done!"
+	para "做得好！"
 	done
 
 _NameRaterComeAgainText::
-	text "OK, then. Come"
-	line "again sometime."
+	text "好吧，那歡迎"
+	line "下次再來。"
 	done
 
 _NameRaterPerfectNameText::
-	text "Hm… @"
+	text "嗯……@"
 	text_ram wStringBuffer1
-	text "?"
-	line "What a great name!"
-	cont "It's perfect."
+	text "？"
+	line "好棒的名字！"
+	cont "真是完美。"
 
-	para "Treat @"
+	para "要好好疼愛"
+	line "@"
 	text_ram wStringBuffer1
-	text_start
-	line "with loving care."
+	text "喔。"
 	done
 
 _NameRaterEggText::
-	text "Whoa… That's just"
-	line "an EGG."
+	text "哇……這只是"
+	line "一顆蛋啊。"
 	done
 
 _NameRaterSameNameText::
-	text "It might look the"
-	line "same as before,"
+	text "雖然看起來"
+	line "跟之前一樣，"
 
-	para "but this new name"
-	line "is much better!"
+	para "但這個新名字"
+	line "好多了！"
 
-	para "Well done!"
+	para "做得好！"
 	done
 
 _NameRaterNamedText::
-	text "All right. This"
-	line "#MON is now"
-	cont "named @"
+	text "好的。這隻寶可夢"
+	line "現在叫做"
+	cont "@"
 	text_ram wStringBuffer1
-	text "."
+	text "了。"
 	prompt
 
 Text_Gained::

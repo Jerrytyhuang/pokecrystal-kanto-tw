@@ -1,0 +1,72 @@
+; Lavender Town, Gen 1 layout (round 1). Warps keep Crystal's numbering (the interiors are
+; era-1 variants of Crystal's). The Pokémon Tower door has no warp until the Tower segment.
+	object_const_def
+
+LavenderTownGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, LavenderTownG1FlypointCallback
+
+LavenderTownG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_LAVENDER
+	endcallback
+
+LavenderTownG1LittleGirlScript:
+	faceplayer
+	opentext
+	writetext LavenderTownG1GhostsText
+	yesorno
+	iffalse .no
+	writetext LavenderTownG1BelieversText
+	waitbutton
+	closetext
+	end
+.no
+	writetext LavenderTownG1GuessNotText
+	waitbutton
+	closetext
+	end
+
+T LavenderTownG1GhostsText: 你相信/有幽靈嗎？
+T LavenderTownG1BelieversText: 真的嗎？/原來還是有人相信的……
+T LavenderTownG1GuessNotText: 哈哈哈，我想也是。|你肩膀上那隻白色的手，/一定不是真的。
+NPC LavenderTownG1CooltrainerMScript: 這個小鎮被稱為/寶可夢的墓地。|寶可夢塔裡/會舉行追悼儀式。
+NPC LavenderTownG1SuperNerdScript: 寶可夢塔裡/出現了幽靈。|我想那是被火箭隊/殺害的寶可夢的靈魂。
+SIGN LavenderTownG1Sign: 紫苑鎮/高貴的紫色小鎮
+SIGN LavenderTownG1SilphScopeSign: 新產品西爾佛檢視鏡！|讓看不見的東西/現出原形！|西爾佛公司
+SIGN LavenderTownG1VolunteerHouseSign: 紫苑寶可夢/志工之家
+SIGN LavenderTownG1TowerSign: 願寶可夢的靈魂/安息/寶可夢塔
+
+LavenderTownG1PokecenterSign:
+	jumpstd PokecenterSignScript
+
+LavenderTownG1MartSign:
+	jumpstd MartSignScript
+
+;;TEXTS
+LavenderTownGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  5, LAVENDER_POKECENTER_1F, 1
+	warp_event  7,  9, MR_FUJIS_HOUSE, 1
+	warp_event  3, 13, LAVENDER_SPEECH_HOUSE, 1
+	warp_event  7, 13, LAVENDER_NAME_RATER, 1
+	warp_event 15, 13, LAVENDER_MART, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 11,  9, BGEVENT_READ, LavenderTownG1Sign
+	bg_event  9,  3, BGEVENT_READ, LavenderTownG1SilphScopeSign
+	bg_event 16, 13, BGEVENT_READ, LavenderTownG1MartSign
+	bg_event  4,  5, BGEVENT_READ, LavenderTownG1PokecenterSign
+	bg_event  5,  9, BGEVENT_READ, LavenderTownG1VolunteerHouseSign
+	bg_event 17,  7, BGEVENT_READ, LavenderTownG1TowerSign
+
+	def_object_events
+	object_event 15,  9, SPRITE_TWIN, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LavenderTownG1LittleGirlScript, -1
+	object_event  9, 10, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LavenderTownG1CooltrainerMScript, -1
+	object_event  8,  7, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LavenderTownG1SuperNerdScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

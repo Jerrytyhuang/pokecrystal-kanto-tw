@@ -1,0 +1,46 @@
+; Route 9, Gen 1 layout (round 1): nine Yellow trainers and the TM30 ball.
+	object_const_def
+
+Route9Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute9G1PicnickerA PICNICKER PICNICKER_R9_G1A EVENT_BEAT_R9_TRAINER_0: 你帶著寶可夢嘛！/你逃不掉了！ || 你/騙了我！ || 要通過前面那條漆黑的隧道，/得要有光才行。
+TRAINER TrainerRoute9G1YoungsterAJ YOUNGSTER YOUNGSTER_R9_G1 EVENT_BEAT_R9_TRAINER_1: 我的目標是成為/最強的訓練家！ || 我的/穿山鼠輸了？ || 我要和穿山鼠/重新挑戰百連勝。
+TRAINER TrainerRoute9G1Camper CAMPER CAMPER_R9_G1 EVENT_BEAT_R9_TRAINER_2: 我要穿過岩山隧道/去紫苑鎮…… || 比不上/你啊！ || 你也要去岩山隧道嗎？
+TRAINER TrainerRoute9G1PicnickerB PICNICKER PICNICKER_R9_G1B EVENT_BEAT_R9_TRAINER_3: 你敢小看我/試試看！ || 不！/你太強了！ || 你顯然很有天分！/祝你好運！
+TRAINER TrainerRoute9G1HikerA HIKER HIKER_R9_G1A EVENT_BEAT_R9_TRAINER_4: 哇哈哈！/太好了！我正無聊呢！ || 儘管放馬過來！|啊，等等，我的寶可夢/都倒下了！ || 你剛才敢跟我對打，/真有膽量啊！
+TRAINER TrainerRoute9G1HikerB HIKER HIKER_R9_G1B EVENT_BEAT_R9_TRAINER_5: 哈哈哈！/你這小鬼挺強悍的嘛！ || 這是/怎麼回事？ || 哈哈哈！/小孩子就該強悍！
+TRAINER TrainerRoute9G1BugCatcherA BUG_CATCHER BUG_CATCHER_R9_G1A EVENT_BEAT_R9_TRAINER_6: 我每天早起，/從蛹開始培育寶可夢！ || 什麼？|完全是/白費功夫！ || 想變強的話，/光收集蟲子是不夠的……
+TRAINER TrainerRoute9G1HikerC HIKER HIKER_R9_G1C EVENT_BEAT_R9_TRAINER_7: 哈哈哈哈！/來吧，小子！ || 哈哈哈哈！/你贏得光明正大！ || 哈哈哈哈！/我們豪爽的漢子/總是開懷大笑！
+TRAINER TrainerRoute9G1BugCatcherB BUG_CATCHER BUG_CATCHER_R9_G1B EVENT_BEAT_R9_TRAINER_8: 去吧，我的超級/蟲寶可夢！ || 我的/蟲子們…… || 你不喜歡蟲寶可夢？/那可真是蟲蟲危機啊！
+
+SIGN Route9G1Sign: ９號道路/華藍市－岩山隧道
+
+Route9G1TM30:
+	itemball TM_THUNDER
+
+;;TEXTS
+Route9Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 25,  7, BGEVENT_READ, Route9G1Sign
+
+	def_object_events
+	object_event 13, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute9G1PicnickerA, -1
+	object_event 24,  7, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 2, TrainerRoute9G1YoungsterAJ, -1
+	object_event 31,  7, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerRoute9G1Camper, -1
+	object_event 48,  8, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute9G1PicnickerB, -1
+	object_event 16, 15, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerRoute9G1HikerA, -1
+	object_event 43,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerRoute9G1HikerB, -1
+	object_event 22,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute9G1BugCatcherA, -1
+	object_event 45, 15, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerRoute9G1HikerC, -1
+	object_event 40,  8, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerRoute9G1BugCatcherB, -1
+	object_event 10, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route9G1TM30, EVENT_R9_ITEM_0
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

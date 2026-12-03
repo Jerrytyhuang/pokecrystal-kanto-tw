@@ -529,6 +529,12 @@ YoungsterGroup:
 	db 21, NIDORAN_M
 	db -1 ; end
 
+	; YOUNGSTER_R9_G1 (round 1)
+	; yellow YoungsterData 14
+	db "阿傑@", TRAINERTYPE_NORMAL
+	db 24, SANDSHREW
+	db -1 ; end
+
 	; era1-gen end
 
 SchoolboyGroup:
@@ -1448,6 +1454,51 @@ PokemaniacGroup:
 	db 17, NIDOQUEEN
 	db -1 ; end
 
+	; era1-gen begin
+	; POKEMANIAC_R10_G1A (round 1)
+	; yellow PokemaniacData 1
+	db "馬克@", TRAINERTYPE_NORMAL
+	db 30, RHYHORN
+	db 30, LICKITUNG
+	db -1 ; end
+
+	; POKEMANIAC_R10_G1B (round 1)
+	; yellow PokemaniacData 2
+	db "賀伯@", TRAINERTYPE_NORMAL
+	db 20, CUBONE
+	db 20, SLOWPOKE
+	db -1 ; end
+
+	; POKEMANIAC_RT1F_G1 (round 1)
+	; yellow PokemaniacData 7
+	db "阿許@", TRAINERTYPE_NORMAL
+	db 23, CUBONE
+	db 23, SLOWPOKE
+	db -1 ; end
+
+	; POKEMANIAC_RTB1F_G1A (round 1)
+	; yellow PokemaniacData 3
+	db "阿史@", TRAINERTYPE_NORMAL
+	db 20, SLOWPOKE
+	db 20, SLOWPOKE
+	db 20, SLOWPOKE
+	db -1 ; end
+
+	; POKEMANIAC_RTB1F_G1B (round 1)
+	; yellow PokemaniacData 4
+	db "阿瑞@", TRAINERTYPE_NORMAL
+	db 22, CHARMANDER
+	db 22, CUBONE
+	db -1 ; end
+
+	; POKEMANIAC_RTB1F_G1C (round 1)
+	; yellow PokemaniacData 5
+	db "阿德@", TRAINERTYPE_NORMAL
+	db 25, SLOWPOKE
+	db -1 ; end
+
+	; era1-gen end
+
 GruntMGroup:
 	; GRUNTM (1)
 	db "GRUNT@", TRAINERTYPE_NORMAL
@@ -1987,6 +2038,21 @@ BugCatcherGroup:
 	; yellow BugCatcherData 11
 	db "小翰@", TRAINERTYPE_NORMAL
 	db 20, BUTTERFREE
+	db -1 ; end
+
+	; BUG_CATCHER_R9_G1A (round 1)
+	; yellow BugCatcherData 13
+	db "小勇@", TRAINERTYPE_NORMAL
+	db 19, BEEDRILL
+	db 19, BEEDRILL
+	db -1 ; end
+
+	; BUG_CATCHER_R9_G1B (round 1)
+	; yellow BugCatcherData 14
+	db "小凱@", TRAINERTYPE_NORMAL
+	db 20, CATERPIE
+	db 20, WEEDLE
+	db 20, VENONAT
 	db -1 ; end
 
 	; era1-gen end
@@ -2938,6 +3004,87 @@ HikerGroup:
 	db 17, ONIX
 	db -1 ; end
 
+	; HIKER_R9_G1A (round 1)
+	; yellow HikerData 11
+	db "大雄@", TRAINERTYPE_NORMAL
+	db 20, MACHOP
+	db 20, ONIX
+	db -1 ; end
+
+	; HIKER_R9_G1B (round 1)
+	; yellow HikerData 6
+	db "阿山@", TRAINERTYPE_NORMAL
+	db 20, GEODUDE
+	db 20, MACHOP
+	db 20, GEODUDE
+	db -1 ; end
+
+	; HIKER_R9_G1C (round 1)
+	; yellow HikerData 5
+	db "阿岳@", TRAINERTYPE_NORMAL
+	db 21, GEODUDE
+	db 21, ONIX
+	db -1 ; end
+
+	; HIKER_R10_G1A (round 1)
+	; yellow HikerData 7
+	db "阿峰@", TRAINERTYPE_NORMAL
+	db 21, GEODUDE
+	db 21, ONIX
+	db -1 ; end
+
+	; HIKER_R10_G1B (round 1)
+	; yellow HikerData 8
+	db "阿石@", TRAINERTYPE_NORMAL
+	db 19, ONIX
+	db 19, GRAVELER
+	db -1 ; end
+
+	; HIKER_RT1F_G1A (round 1)
+	; yellow HikerData 12
+	db "阿磊@", TRAINERTYPE_NORMAL
+	db 19, GEODUDE
+	db 19, MACHOP
+	db 19, GEODUDE
+	db 19, GEODUDE
+	db -1 ; end
+
+	; HIKER_RT1F_G1B (round 1)
+	; yellow HikerData 13
+	db "阿嵐@", TRAINERTYPE_NORMAL
+	db 20, ONIX
+	db 20, ONIX
+	db 20, GEODUDE
+	db -1 ; end
+
+	; HIKER_RT1F_G1C (round 1)
+	; yellow HikerData 14
+	db "阿崗@", TRAINERTYPE_NORMAL
+	db 21, GEODUDE
+	db 21, GRAVELER
+	db -1 ; end
+
+	; HIKER_RTB1F_G1A (round 1)
+	; yellow HikerData 9
+	db "阿龍@", TRAINERTYPE_NORMAL
+	db 21, GEODUDE
+	db 21, GEODUDE
+	db 21, GRAVELER
+	db -1 ; end
+
+	; HIKER_RTB1F_G1B (round 1)
+	; yellow HikerData 10
+	db "阿勝@", TRAINERTYPE_NORMAL
+	db 25, GEODUDE
+	db -1 ; end
+
+	; HIKER_RTB1F_G1C (round 1)
+	; yellow HikerData 11
+	db "阿堅@", TRAINERTYPE_NORMAL
+	db 20, MACHOP
+	db 20, ONIX
+	db -1 ; end
+
 	; era1-gen end
 
 BikerGroup:
@@ -3474,6 +3621,74 @@ PicnickerGroup:
 	db 16, PIDGEY
 	db -1 ; end
 
+	; PICNICKER_R9_G1A (round 1)
+	; yellow JrTrainerFData 5
+	db "小愛@", TRAINERTYPE_NORMAL
+	db 18, ODDISH
+	db 18, BELLSPROUT
+	db 18, ODDISH
+	db 18, BELLSPROUT
+	db -1 ; end
+
+	; PICNICKER_R9_G1B (round 1)
+	; yellow JrTrainerFData 6
+	db "小晴@", TRAINERTYPE_NORMAL
+	db 23, MEOWTH
+	db -1 ; end
+
+	; PICNICKER_R10_G1A (round 1)
+	; yellow JrTrainerFData 7
+	db "小蓮@", TRAINERTYPE_NORMAL
+	db 20, JIGGLYPUFF
+	db 20, CLEFAIRY
+	db -1 ; end
+
+	; PICNICKER_R10_G1B (round 1)
+	; yellow JrTrainerFData 8
+	db "小卉@", TRAINERTYPE_NORMAL
+	db 21, PIDGEY
+	db 21, PIDGEOTTO
+	db -1 ; end
+
+	; PICNICKER_RT1F_G1A (round 1)
+	; yellow JrTrainerFData 17
+	db "小琳@", TRAINERTYPE_NORMAL
+	db 22, BELLSPROUT
+	db 22, CLEFAIRY
+	db -1 ; end
+
+	; PICNICKER_RT1F_G1B (round 1)
+	; yellow JrTrainerFData 18
+	db "小玲@", TRAINERTYPE_NORMAL
+	db 20, MEOWTH
+	db 20, ODDISH
+	db 20, PIDGEY
+	db -1 ; end
+
+	; PICNICKER_RT1F_G1C (round 1)
+	; yellow JrTrainerFData 19
+	db "小安@", TRAINERTYPE_NORMAL
+	db 19, PIDGEY
+	db 19, RATTATA
+	db 19, RATTATA
+	db 19, BELLSPROUT
+	db -1 ; end
+
+	; PICNICKER_RTB1F_G1A (round 1)
+	; yellow JrTrainerFData 9
+	db "小芸@", TRAINERTYPE_NORMAL
+	db 21, JIGGLYPUFF
+	db 21, PIDGEY
+	db 21, MEOWTH
+	db -1 ; end
+
+	; PICNICKER_RTB1F_G1B (round 1)
+	; yellow JrTrainerFData 10
+	db "小芳@", TRAINERTYPE_NORMAL
+	db 22, ODDISH
+	db 22, BULBASAUR
+	db -1 ; end
+
 	; era1-gen end
 
 CamperGroup:
@@ -3658,6 +3873,15 @@ CamperGroup:
 	db "阿昌@", TRAINERTYPE_NORMAL
 	db 16, SPEAROW
 	db 16, RATICATE
+	db -1 ; end
+
+	; CAMPER_R9_G1 (round 1)
+	; yellow JrTrainerMData 8
+	db "阿克@", TRAINERTYPE_NORMAL
+	db 19, RATTATA
+	db 19, DIGLETT
+	db 19, EKANS
+	db 19, SANDSHREW
 	db -1 ; end
 
 	; era1-gen end

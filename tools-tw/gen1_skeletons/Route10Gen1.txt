@@ -1,0 +1,124 @@
+; Route10 -> Route10Gen1  10x36 blocks
+warp ('11', '19', 'ROCK_TUNNEL_POKECENTER', '1')
+warp ('8', '17', 'ROCK_TUNNEL_1F', '1')
+warp ('8', '53', 'ROCK_TUNNEL_1F', '3')
+warp ('6', '39', 'POWER_PLANT', '1')
+bg ('7', '19', 'TEXT_ROUTE10_ROCKTUNNEL_NORTH_SIGN')
+bg ('12', '19', 'TEXT_ROUTE10_POKECENTER_SIGN')
+bg ('9', '55', 'TEXT_ROUTE10_ROCKTUNNEL_SOUTH_SIGN')
+bg ('5', '41', 'TEXT_ROUTE10_POWERPLANT_SIGN')
+obj ('10', '44', 'SPRITE_SUPER_NERD', 'STAY', 'LEFT', 'TEXT_ROUTE10_SUPER_NERD1', 'OPP_POKEMANIAC', '1')
+obj ('3', '57', 'SPRITE_HIKER', 'STAY', 'UP', 'TEXT_ROUTE10_HIKER1', 'OPP_HIKER', '7')
+obj ('14', '64', 'SPRITE_SUPER_NERD', 'STAY', 'LEFT', 'TEXT_ROUTE10_SUPER_NERD2', 'OPP_POKEMANIAC', '2')
+obj ('7', '25', 'SPRITE_COOLTRAINER_F', 'STAY', 'LEFT', 'TEXT_ROUTE10_COOLTRAINER_F1', 'OPP_JR_TRAINER_F', '7')
+obj ('3', '61', 'SPRITE_HIKER', 'STAY', 'DOWN', 'TEXT_ROUTE10_HIKER2', 'OPP_HIKER', '8')
+obj ('7', '54', 'SPRITE_COOLTRAINER_F', 'STAY', 'DOWN', 'TEXT_ROUTE10_COOLTRAINER_F2', 'OPP_JR_TRAINER_F', '8')
+
+_Route10SuperNerd1BattleText::
+	text "Wow, are you a"
+	line "#MANIAC too?"
+	cont "Want to see my"
+	cont "collection?"
+	done
+
+_Route10SuperNerd1EndBattleText::
+	text "Humph."
+	line "I'm not angry!"
+	prompt
+
+_Route10SuperNerd1AfterBattleText::
+	text "I have more rare"
+	line "#MON at home!"
+	done
+
+_Route10Hiker1BattleText::
+	text "Ha-hahah-ah-ha!"
+	done
+
+_Route10Hiker1EndBattleText::
+	text "Ha-haha!"
+	line "Not laughing!"
+	cont "Ha-hay fever!"
+	cont "Haha-ha-choo!"
+	prompt
+
+_Route10Hiker1AfterBattleText::
+	text "Haha-ha-choo!"
+	line "Ha-choo!"
+	cont "Snort! Snivel!"
+	done
+
+_Route10SuperNerd2BattleText::
+	text "Hi, kid, want to"
+	line "see my #MON?"
+	done
+
+_Route10SuperNerd2EndBattleText::
+	text "Oh no!"
+	line "My #MON!"
+	prompt
+
+_Route10SuperNerd2AfterBattleText::
+	text "I don't like you"
+	line "for beating me!"
+	done
+
+_Route10CooltrainerF1BattleText::
+	text "I've been to a"
+	line "#MON GYM a few"
+	cont "times. But, I"
+	cont "lost each time."
+	done
+
+_Route10CooltrainerF1EndBattleText::
+	text "Ohh!"
+	line "Blew it again!"
+	prompt
+
+_Route10CooltrainerF1AfterBattleText::
+	text "I noticed some"
+	line "#MANIACs"
+	cont "prowling around."
+	done
+
+_Route10Hiker2BattleText::
+	text "Ah! This mountain"
+	line "air is delicious!"
+	done
+
+_Route10Hiker2EndBattleText::
+	text "That"
+	line "cleared my head!"
+	prompt
+
+_Route10Hiker2AfterBattleText::
+	text "I feel bloated on"
+	line "mountain air!"
+	done
+
+_Route10CooltrainerF2BattleText::
+	text "I'm feeling a bit"
+	line "faint from this"
+	cont "tough hike."
+	done
+
+_Route10CooltrainerF2EndBattleText::
+	text "I'm"
+	line "not up to it!"
+	prompt
+
+_Route10CooltrainerF2AfterBattleText::
+	text "The #MON here"
+	line "are so chunky!"
+	cont "There should be a"
+	cont "pink one with a"
+	cont "floral pattern!"
+	done
+
+_Route10RockTunnelSignText::
+	text "ROCK TUNNEL"
+	done
+
+_Route10PowerPlantSignText::
+	text "POWER PLANT"
+	done

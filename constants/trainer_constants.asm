@@ -167,6 +167,7 @@ DEF KRIS EQU __trainer_class__
 	const YOUNGSTER_R25_G1B
 	const YOUNGSTER_R25_G1C
 	const YOUNGSTER_SS_ANNE_G1
+	const YOUNGSTER_R9_G1
 	; era1-gen end
 
 	trainerclass SCHOOLBOY ; 17
@@ -333,6 +334,14 @@ DEF KRIS EQU __trainer_class__
 	const ZACH
 	const BRENT4
 	const MILLER
+	; era1-gen begin
+	const POKEMANIAC_R10_G1A
+	const POKEMANIAC_R10_G1B
+	const POKEMANIAC_RT1F_G1
+	const POKEMANIAC_RTB1F_G1A
+	const POKEMANIAC_RTB1F_G1B
+	const POKEMANIAC_RTB1F_G1C
+	; era1-gen end
 
 	trainerclass GRUNTM ; 1f
 	const GRUNTM_1
@@ -433,6 +442,8 @@ DEF KRIS EQU __trainer_class__
 	const BUG_CATCHER_R24_G1
 	const BUG_CATCHER_R6_G1A
 	const BUG_CATCHER_R6_G1B
+	const BUG_CATCHER_R9_G1A
+	const BUG_CATCHER_R9_G1B
 	; era1-gen end
 
 	trainerclass FISHER ; 25
@@ -601,6 +612,17 @@ DEF KRIS EQU __trainer_class__
 	const HIKER_R25_G1A
 	const HIKER_R25_G1B
 	const HIKER_R25_G1C
+	const HIKER_R9_G1A
+	const HIKER_R9_G1B
+	const HIKER_R9_G1C
+	const HIKER_R10_G1A
+	const HIKER_R10_G1B
+	const HIKER_RT1F_G1A
+	const HIKER_RT1F_G1B
+	const HIKER_RT1F_G1C
+	const HIKER_RTB1F_G1A
+	const HIKER_RTB1F_G1B
+	const HIKER_RTB1F_G1C
 	; era1-gen end
 
 	trainerclass BIKER ; 2d
@@ -705,6 +727,15 @@ DEF KRIS EQU __trainer_class__
 	const PICNICKER_CERULEAN_GYM_G1
 	const PICNICKER_R6_G1A
 	const PICNICKER_R6_G1B
+	const PICNICKER_R9_G1A
+	const PICNICKER_R9_G1B
+	const PICNICKER_R10_G1A
+	const PICNICKER_R10_G1B
+	const PICNICKER_RT1F_G1A
+	const PICNICKER_RT1F_G1B
+	const PICNICKER_RT1F_G1C
+	const PICNICKER_RTB1F_G1A
+	const PICNICKER_RTB1F_G1B
 	; era1-gen end
 
 	trainerclass CAMPER ; 36
@@ -737,6 +768,7 @@ DEF KRIS EQU __trainer_class__
 	const CAMPER_R25_G1
 	const CAMPER_R6_G1A
 	const CAMPER_R6_G1B
+	const CAMPER_R9_G1
 	; era1-gen end
 
 	trainerclass EXECUTIVEF ; 37

@@ -45,4 +45,6 @@ DEF NUM_MART_TYPES EQU const_value
 	const MART_UNDERGROUND
 	const MART_CERULEAN_G1 ; round 1 (Yellow stock)
 	const MART_VERMILION_G1 ; round 1 (Yellow stock)
+	const MART_LAVENDER_G1 ; round 1 (Yellow stock)
+	const MART_PEWTER_G1 ; round 1 (Yellow stock)
 DEF NUM_MARTS EQU const_value

@@ -1152,4 +1152,19 @@ SSAnne2FRoomsGen1_Blocks:
 
 SSAnneB1FRoomsGen1_Blocks:
 	INCBIN "maps/gen1/SSAnneB1FRoomsGen1.blk"
+
+Route9Gen1_Blocks:
+	INCBIN "maps/gen1/Route9Gen1.blk"
+
+Route10Gen1_Blocks:
+	INCBIN "maps/gen1/Route10Gen1.blk"
+
+RockTunnel1FGen1_Blocks:
+	INCBIN "maps/gen1/RockTunnel1FGen1.blk"
+
+RockTunnelB1FGen1_Blocks:
+	INCBIN "maps/gen1/RockTunnelB1FGen1.blk"
+
+LavenderTownGen1_Blocks:
+	INCBIN "maps/gen1/LavenderTownGen1.blk"
 ; r1maps end

@@ -614,4 +614,37 @@ INCLUDE "maps/gen1/SSAnne2FRoomsGen1.asm"
 
 SECTION "R1 Map SSAnneB1FRoomsGen1", ROMX
 INCLUDE "maps/gen1/SSAnneB1FRoomsGen1.asm"
+
+SECTION "R1 Map Route9Gen1", ROMX
+INCLUDE "maps/gen1/Route9Gen1.asm"
+
+SECTION "R1 Map Route10Gen1", ROMX
+INCLUDE "maps/gen1/Route10Gen1.asm"
+
+SECTION "R1 Map Route10Pokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/Route10Pokecenter1FEra1.asm"
+
+SECTION "R1 Map RockTunnel1FGen1", ROMX
+INCLUDE "maps/gen1/RockTunnel1FGen1.asm"
+
+SECTION "R1 Map RockTunnelB1FGen1", ROMX
+INCLUDE "maps/gen1/RockTunnelB1FGen1.asm"
+
+SECTION "R1 Map LavenderTownGen1", ROMX
+INCLUDE "maps/gen1/LavenderTownGen1.asm"
+
+SECTION "R1 Map LavenderPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/LavenderPokecenter1FEra1.asm"
+
+SECTION "R1 Map LavenderMartEra1", ROMX
+INCLUDE "maps/gen1/LavenderMartEra1.asm"
+
+SECTION "R1 Map LavenderCuboneHouseEra1", ROMX
+INCLUDE "maps/gen1/LavenderCuboneHouseEra1.asm"
+
+SECTION "R1 Map MrFujisHouseEra1", ROMX
+INCLUDE "maps/gen1/MrFujisHouseEra1.asm"
+
+SECTION "R1 Map PewterMartEra1", ROMX
+INCLUDE "maps/gen1/PewterMartEra1.asm"
 ; r1maps end

@@ -1,0 +1,47 @@
+; Route 10, Gen 1 layout (round 1): the whole route (Pokémon Center, both Rock Tunnel
+; entrances) as a variant of ROUTE_10_NORTH. The Power Plant door has no warp yet.
+	object_const_def
+
+Route10Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute10G1PokemaniacA POKEMANIAC POKEMANIAC_R10_G1A EVENT_BEAT_R10_TRAINER_0: 哇，你也是/寶可夢狂嗎？/要不要看我的收藏？ || 哼。/我才沒生氣！ || 我家裡還有/更稀有的寶可夢！
+TRAINER TrainerRoute10G1HikerA HIKER HIKER_R10_G1A EVENT_BEAT_R10_TRAINER_1: 哈—哈哈—啊—哈！ || 哈—哈哈！/我不是在笑！/是花—花粉症！/哈哈—哈啾！ || 哈哈—哈啾！/哈啾！/吸！吸鼻子！
+TRAINER TrainerRoute10G1PokemaniacB POKEMANIAC POKEMANIAC_R10_G1B EVENT_BEAT_R10_TRAINER_2: 嗨，小朋友，/想看我的寶可夢嗎？ || 不！/我的寶可夢！ || 我討厭你，/因為你打贏了我！
+TRAINER TrainerRoute10G1PicnickerA PICNICKER PICNICKER_R10_G1A EVENT_BEAT_R10_TRAINER_3: 我去挑戰過道館/好幾次，/但每次都輸了。 || 噢！/又搞砸了！ || 我發現有些寶可夢狂/在附近徘徊。
+TRAINER TrainerRoute10G1HikerB HIKER HIKER_R10_G1B EVENT_BEAT_R10_TRAINER_4: 啊！山上的空氣/真是美味！ || 腦袋/清醒多了！ || 我吸了太多山上的空氣，/肚子都脹了！
+TRAINER TrainerRoute10G1PicnickerB PICNICKER PICNICKER_R10_G1B EVENT_BEAT_R10_TRAINER_5: 這趟登山太辛苦了，/我有點頭暈。 || 我/撐不住了！ || 這裡的寶可夢都好圓滾滾！/應該會有一隻粉紅色、/帶著花紋的才對！
+
+SIGN Route10G1RockTunnelSign: 岩山隧道
+SIGN Route10G1PowerPlantSign: 發電廠
+
+Route10G1PokecenterSign:
+	jumpstd PokecenterSignScript
+
+;;TEXTS
+Route10Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 11, 19, ROUTE_10_POKECENTER_1F, 1
+	warp_event  8, 17, ROCK_TUNNEL_1F, 1
+	warp_event  8, 53, ROCK_TUNNEL_1F, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  7, 19, BGEVENT_READ, Route10G1RockTunnelSign
+	bg_event 12, 19, BGEVENT_READ, Route10G1PokecenterSign
+	bg_event  9, 55, BGEVENT_READ, Route10G1RockTunnelSign
+	bg_event  5, 41, BGEVENT_READ, Route10G1PowerPlantSign
+
+	def_object_events
+	object_event 10, 44, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute10G1PokemaniacA, -1
+	object_event  3, 57, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerRoute10G1HikerA, -1
+	object_event 14, 64, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute10G1PokemaniacB, -1
+	object_event  7, 25, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute10G1PicnickerA, -1
+	object_event  3, 61, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerRoute10G1HikerB, -1
+	object_event  7, 54, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute10G1PicnickerB, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

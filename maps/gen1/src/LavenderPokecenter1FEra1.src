@@ -1,0 +1,32 @@
+; Lavender Pokémon Center (round 1; Crystal blocks, Yellow NPCs).
+	object_const_def
+
+LavenderPokecenter1FEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+LavenderPokecenterG1NurseScript:
+	jumpstd PokecenterNurseScript
+
+NPC LavenderPokecenterG1GentlemanScript: 火箭隊為了錢/什麼事都做得出來！
+NPC LavenderPokecenterG1LittleGirlScript: 我看到卡拉卡拉的媽媽/為了逃離火箭隊/而死掉了！
+
+;;TEXTS
+LavenderPokecenter1FEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  7, LAVENDER_TOWN, 1
+	warp_event  4,  7, LAVENDER_TOWN, 1
+	warp_event  0,  7, POKECENTER_2F, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, LavenderPokecenterG1NurseScript, -1
+	object_event  5,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LavenderPokecenterG1GentlemanScript, -1
+	object_event  7,  5, SPRITE_TWIN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LavenderPokecenterG1LittleGirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

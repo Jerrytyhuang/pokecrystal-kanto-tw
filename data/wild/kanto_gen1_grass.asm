@@ -312,6 +312,118 @@ KantoGen1GrassWildMons:
 	db 17, PIDGEOTTO
 	db  5, JIGGLYPUFF
 	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_9 ; yellow Route9
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 16, NIDORAN_M
+	db 16, NIDORAN_F
+	db 18, RATTATA
+	db 18, NIDORAN_M
+	db 18, NIDORAN_F
+	db 18, NIDORINO
+	db 19, FEAROW
+	; day
+	db 16, NIDORAN_M
+	db 16, NIDORAN_F
+	db 18, RATTATA
+	db 18, NIDORAN_M
+	db 18, NIDORAN_F
+	db 18, NIDORINO
+	db 19, FEAROW
+	; nite
+	db 16, NIDORAN_M
+	db 16, NIDORAN_F
+	db 18, RATTATA
+	db 18, NIDORAN_M
+	db 18, NIDORAN_F
+	db 18, NIDORINO
+	db 19, FEAROW
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_10_NORTH ; yellow Route10
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 16, MAGNEMITE
+	db 18, RATTATA
+	db 18, MAGNEMITE
+	db 20, MAGNEMITE
+	db 17, NIDORAN_M
+	db 22, MAGNEMITE
+	db 16, MACHOP
+	; day
+	db 16, MAGNEMITE
+	db 18, RATTATA
+	db 18, MAGNEMITE
+	db 20, MAGNEMITE
+	db 17, NIDORAN_M
+	db 22, MAGNEMITE
+	db 16, MACHOP
+	; nite
+	db 16, MAGNEMITE
+	db 18, RATTATA
+	db 18, MAGNEMITE
+	db 20, MAGNEMITE
+	db 17, NIDORAN_M
+	db 22, MAGNEMITE
+	db 16, MACHOP
+	end_grass_wildmons
+
+	def_grass_wildmons ROCK_TUNNEL_1F ; yellow RockTunnel1F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 15, ZUBAT
+	db 16, GEODUDE
+	db 17, ZUBAT
+	db 19, ZUBAT
+	db 18, GEODUDE
+	db 21, ZUBAT
+	db 19, MACHOP
+	; day
+	db 15, ZUBAT
+	db 16, GEODUDE
+	db 17, ZUBAT
+	db 19, ZUBAT
+	db 18, GEODUDE
+	db 21, ZUBAT
+	db 19, MACHOP
+	; nite
+	db 15, ZUBAT
+	db 16, GEODUDE
+	db 17, ZUBAT
+	db 19, ZUBAT
+	db 18, GEODUDE
+	db 21, ZUBAT
+	db 19, MACHOP
+	end_grass_wildmons
+
+	def_grass_wildmons ROCK_TUNNEL_B1F ; yellow RockTunnelB1F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 20, ZUBAT
+	db 17, GEODUDE
+	db 18, MACHOP
+	db 21, ZUBAT
+	db 22, ZUBAT
+	db 20, MACHOP
+	db 18, ONIX
+	; day
+	db 20, ZUBAT
+	db 17, GEODUDE
+	db 18, MACHOP
+	db 21, ZUBAT
+	db 22, ZUBAT
+	db 20, MACHOP
+	db 18, ONIX
+	; nite
+	db 20, ZUBAT
+	db 17, GEODUDE
+	db 18, MACHOP
+	db 21, ZUBAT
+	db 22, ZUBAT
+	db 20, MACHOP
+	db 18, ONIX
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

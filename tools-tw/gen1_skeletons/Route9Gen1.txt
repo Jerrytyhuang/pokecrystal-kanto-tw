@@ -1,0 +1,149 @@
+; Route9 -> Route9Gen1  30x9 blocks
+bg ('25', '7', 'TEXT_ROUTE9_SIGN')
+obj ('13', '10', 'SPRITE_COOLTRAINER_F', 'STAY', 'LEFT', 'TEXT_ROUTE9_COOLTRAINER_F1', 'OPP_JR_TRAINER_F', '5')
+obj ('24', '7', 'SPRITE_COOLTRAINER_M', 'STAY', 'LEFT', 'TEXT_ROUTE9_COOLTRAINER_M1', 'OPP_YOUNGSTER', '14')
+obj ('31', '7', 'SPRITE_COOLTRAINER_M', 'STAY', 'RIGHT', 'TEXT_ROUTE9_COOLTRAINER_M2', 'OPP_JR_TRAINER_M', '8')
+obj ('48', '8', 'SPRITE_COOLTRAINER_F', 'STAY', 'RIGHT', 'TEXT_ROUTE9_COOLTRAINER_F2', 'OPP_JR_TRAINER_F', '6')
+obj ('16', '15', 'SPRITE_HIKER', 'STAY', 'LEFT', 'TEXT_ROUTE9_HIKER1', 'OPP_HIKER', '11')
+obj ('43', '3', 'SPRITE_HIKER', 'STAY', 'LEFT', 'TEXT_ROUTE9_HIKER2', 'OPP_HIKER', '6')
+obj ('22', '2', 'SPRITE_YOUNGSTER', 'STAY', 'DOWN', 'TEXT_ROUTE9_YOUNGSTER1', 'OPP_BUG_CATCHER', '13')
+obj ('45', '15', 'SPRITE_HIKER', 'STAY', 'RIGHT', 'TEXT_ROUTE9_HIKER3', 'OPP_HIKER', '5')
+obj ('40', '8', 'SPRITE_YOUNGSTER', 'STAY', 'RIGHT', 'TEXT_ROUTE9_YOUNGSTER2', 'OPP_BUG_CATCHER', '14')
+obj ('10', '15', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROUTE9_TM_TELEPORT', 'TM_TELEPORT')
+
+_Route9CooltrainerF1BattleText::
+	text "You have #MON"
+	line "with you!"
+	cont "You're mine!"
+	done
+
+_Route9CooltrainerF1EndBattleText::
+	text "You"
+	line "deceived me!"
+	prompt
+
+_Route9CooltrainerF1AfterBattleText::
+	text "You need light to"
+	line "get through that"
+	cont "dark tunnel ahead."
+	done
+
+_Route9AJBattleText::
+	text "I aim to be the"
+	line "ultimate trainer!"
+	done
+
+_Route9AJEndBattleText::
+	text "My"
+	line "SANDSHREW lost?"
+	prompt
+
+_Route9AJAfterBattleText::
+	text "I'll restart my"
+	line "100-win streak"
+	cont "with SANDSHREW."
+	done
+
+_Route9CooltrainerM2BattleText::
+	text "I'm taking ROCK"
+	line "TUNNEL to go to"
+	cont "LAVENDER..."
+	done
+
+_Route9CooltrainerM2EndBattleText::
+	text "Can't"
+	line "measure up!"
+	prompt
+
+_Route9CooltrainerM2AfterBattleText::
+	text "Are you off to"
+	line "ROCK TUNNEL too?"
+	done
+
+_Route9CooltrainerF2BattleText::
+	text "Don't you dare"
+	line "condescend me!"
+	done
+
+_Route9CooltrainerF2EndBattleText::
+	text "No!"
+	line "You're too much!"
+	prompt
+
+_Route9CooltrainerF2AfterBattleText::
+	text "You're obviously"
+	line "talented! Good"
+	cont "luck to you!"
+	done
+
+_Route9Hiker1BattleText::
+	text "Bwahaha!"
+	line "Great! I was"
+	cont "bored, eh!"
+	done
+
+_Route9Hiker1EndBattleText::
+	text "Keep it"
+	line "coming, eh!"
+
+	para "Oh wait. I'm out"
+	line "of #MON!"
+	prompt
+
+_Route9Hiker1AfterBattleText::
+	text "You sure had guts"
+	line "standing up to me"
+	cont "there, eh?"
+	done
+
+_Route9Hiker2BattleText::
+	text "Hahaha!"
+	line "Aren't you a"
+	cont "little toughie!"
+	done
+
+_Route9Hiker2EndBattleText::
+	text "What's"
+	line "that?"
+	prompt
+
+_Route9Hiker2AfterBattleText::
+	text "Hahaha! Kids"
+	line "should be tough!"
+	done
+
+_Route9Youngster1BattleText::
+	text "I got up early"
+	line "every day to"
+	cont "raise my #MON"
+	cont "from cocoons!"
+	done
+
+_Route9Youngster1EndBattleText::
+	text "WHAT?"
+
+	para "What a total"
+	line "waste of time!"
+	prompt
+
+_Route9Youngster1AfterBattleText::
+	text "I have to collect"
+	line "more than bugs to"
+	cont "get stronger..."
+	done
+
+_Route9Hiker3BattleText::
+	text "Hahahaha!"
+	line "Come on, dude!"
+	done
+
+_Route9Hiker3EndBattleText::
+	text "Hahahaha!"
+	line "You beat me fair!"
+	prompt
+
+_Route9Hiker3AfterBattleText::
+	text "Hahahaha!"
+	line "Us hearty guys"
+	cont "always laugh!"
+	done

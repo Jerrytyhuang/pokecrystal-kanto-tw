@@ -1,0 +1,133 @@
+; RockTunnel1F -> RockTunnel1FGen1  20x18 blocks
+warp ('15', '3', 'LAST_MAP', '2')
+warp ('15', '0', 'LAST_MAP', '2')
+warp ('15', '33', 'LAST_MAP', '3')
+warp ('15', '35', 'LAST_MAP', '3')
+warp ('37', '3', 'ROCK_TUNNEL_B1F', '1')
+warp ('5', '3', 'ROCK_TUNNEL_B1F', '2')
+warp ('17', '11', 'ROCK_TUNNEL_B1F', '3')
+warp ('37', '17', 'ROCK_TUNNEL_B1F', '4')
+bg ('11', '29', 'TEXT_ROCKTUNNEL1F_SIGN')
+obj ('7', '5', 'SPRITE_HIKER', 'STAY', 'DOWN', 'TEXT_ROCKTUNNEL1F_HIKER1', 'OPP_HIKER', '12')
+obj ('5', '16', 'SPRITE_HIKER', 'STAY', 'DOWN', 'TEXT_ROCKTUNNEL1F_HIKER2', 'OPP_HIKER', '13')
+obj ('17', '15', 'SPRITE_HIKER', 'STAY', 'LEFT', 'TEXT_ROCKTUNNEL1F_HIKER3', 'OPP_HIKER', '14')
+obj ('23', '8', 'SPRITE_SUPER_NERD', 'STAY', 'LEFT', 'TEXT_ROCKTUNNEL1F_SUPER_NERD', 'OPP_POKEMANIAC', '7')
+obj ('37', '21', 'SPRITE_COOLTRAINER_F', 'STAY', 'LEFT', 'TEXT_ROCKTUNNEL1F_COOLTRAINER_F1', 'OPP_JR_TRAINER_F', '17')
+obj ('22', '24', 'SPRITE_COOLTRAINER_F', 'STAY', 'DOWN', 'TEXT_ROCKTUNNEL1F_COOLTRAINER_F2', 'OPP_JR_TRAINER_F', '18')
+obj ('32', '24', 'SPRITE_COOLTRAINER_F', 'STAY', 'RIGHT', 'TEXT_ROCKTUNNEL1F_COOLTRAINER_F3', 'OPP_JR_TRAINER_F', '19')
+
+_RockTunnel1FHiker1BattleText::
+	text "This tunnel goes"
+	line "a long way, kid!"
+	done
+
+_RockTunnel1FHiker1EndBattleText::
+	text "Doh!"
+	line "You win!"
+	prompt
+
+_RockTunnel1FHiker1AfterBattleText::
+	text "Watch for ONIX!"
+	line "It can put the"
+	cont "squeeze on you!"
+	done
+
+_RockTunnel1FHiker2BattleText::
+	text "Hmm. Maybe I'm"
+	line "lost in here..."
+	done
+
+_RockTunnel1FHiker2EndBattleText::
+	text "Ease up!"
+	line "What am I doing?"
+	cont "Which way is out?"
+	prompt
+
+_RockTunnel1FHiker2AfterBattleText::
+	text "That sleeping"
+	line "#MON on ROUTE"
+	cont "12 forced me to"
+	cont "take this detour."
+	done
+
+_RockTunnel1FHiker3BattleText::
+	text "Outsiders like"
+	line "you need to show"
+	cont "me some respect!"
+	done
+
+_RockTunnel1FHiker3EndBattleText::
+	text "I give!"
+	prompt
+
+_RockTunnel1FHiker3AfterBattleText::
+	text "You're talented"
+	line "enough to hike!"
+	done
+
+_RockTunnel1FSuperNerdBattleText::
+	text "#MON fight!"
+	line "Ready, go!"
+	done
+
+_RockTunnel1FSuperNerdEndBattleText::
+	text "Game"
+	line "over!"
+	prompt
+
+_RockTunnel1FSuperNerdAfterBattleText::
+	text "Oh well, I'll get"
+	line "a ZUBAT as I go!"
+	done
+
+_RockTunnel1FCooltrainerF1BattleText::
+	text "Eek! Don't try"
+	line "anything funny in"
+	cont "the dark!"
+	done
+
+_RockTunnel1FCooltrainerF1EndBattleText::
+	text "It"
+	line "was too dark!"
+	prompt
+
+_RockTunnel1FCooltrainerF1AfterBattleText::
+	text "I saw a MACHOP"
+	line "in this tunnel!"
+	done
+
+_RockTunnel1FCooltrainerF2BattleText::
+	text "I came this far"
+	line "for #MON!"
+	done
+
+_RockTunnel1FCooltrainerF2EndBattleText::
+	text "I'm"
+	line "out of #MON!"
+	prompt
+
+_RockTunnel1FCooltrainerF2AfterBattleText::
+	text "You looked cute"
+	line "and harmless!"
+	done
+
+_RockTunnel1FCooltrainerF3BattleText::
+	text "You have #MON!"
+	line "Let's start!"
+	done
+
+_RockTunnel1FCooltrainerF3EndBattleText::
+	text "You"
+	line "play hard!"
+	prompt
+
+_RockTunnel1FCooltrainerF3AfterBattleText::
+	text "Whew! I'm all"
+	line "sweaty now!"
+	done
+
+_RockTunnel1FSignText::
+	text "ROCK TUNNEL"
+	line "CERULEAN CITY -"
+	cont "LAVENDER TOWN"
+	done

@@ -54,6 +54,12 @@ MAPS = {
     "SSAnne2FRooms": ("SSAnne2FRoomsGen1", "ship", "edges"),
     "SSAnneB1FRooms": ("SSAnneB1FRoomsGen1", "ship", "edges"),
     "PokemonFanClub": ("VermilionFanClubGen1", "interior", "edges"),
+    # segment 3: Routes 9/10, Rock Tunnel, Lavender
+    "Route9": ("Route9Gen1", "overworld", "outdoor"),
+    "Route10": ("Route10Gen1", "overworld", "outdoor"),
+    "RockTunnel1F": ("RockTunnel1FGen1", "cavern", "edges"),
+    "RockTunnelB1F": ("RockTunnelB1FGen1", "cavern", "edges"),
+    "LavenderTown": ("LavenderTownGen1", "overworld", "outdoor"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

@@ -1,0 +1,81 @@
+; LavenderTown -> LavenderTownGen1  10x9 blocks
+warp ('3', '5', 'LAVENDER_POKECENTER', '1')
+warp ('14', '5', 'POKEMON_TOWER_1F', '1')
+warp ('7', '9', 'MR_FUJIS_HOUSE', '1')
+warp ('15', '13', 'LAVENDER_MART', '1')
+warp ('3', '13', 'LAVENDER_CUBONE_HOUSE', '1')
+warp ('7', '13', 'NAME_RATERS_HOUSE', '1')
+bg ('11', '9', 'TEXT_LAVENDERTOWN_SIGN')
+bg ('9', '3', 'TEXT_LAVENDERTOWN_SILPH_SCOPE_SIGN')
+bg ('16', '13', 'TEXT_LAVENDERTOWN_MART_SIGN')
+bg ('4', '5', 'TEXT_LAVENDERTOWN_POKECENTER_SIGN')
+bg ('5', '9', 'TEXT_LAVENDERTOWN_POKEMON_HOUSE_SIGN')
+bg ('17', '7', 'TEXT_LAVENDERTOWN_POKEMON_TOWER_SIGN')
+obj ('15', '9', 'SPRITE_LITTLE_GIRL', 'WALK', 'ANY_DIR', 'TEXT_LAVENDERTOWN_LITTLE_GIRL')
+obj ('9', '10', 'SPRITE_COOLTRAINER_M', 'STAY', 'NONE', 'TEXT_LAVENDERTOWN_COOLTRAINER_M')
+obj ('8', '7', 'SPRITE_SUPER_NERD', 'WALK', 'LEFT_RIGHT', 'TEXT_LAVENDERTOWN_SUPER_NERD')
+
+_LavenderTownLittleGirlDoYouBelieveInGhostsText::
+	text "Do you believe in"
+	line "GHOSTs?"
+	done
+
+_LavenderTownLittleGirlSoThereAreBelieversText::
+	text "Really? So there"
+	line "are believers..."
+	done
+
+_LavenderTownLittleGirlHaHaGuessNotText::
+	text "Hahaha, I guess"
+	line "not."
+
+	para "That white hand"
+	line "on your shoulder,"
+	cont "it's not real."
+	done
+
+_LavenderTownCooltrainerMText::
+	text "This town is known"
+	line "as the grave site"
+	cont "of #MON."
+
+	para "Memorial services"
+	line "are held in"
+	cont "#MON TOWER."
+	done
+
+_LavenderTownSuperNerdText::
+	text "GHOSTs appeared"
+	line "in #MON TOWER."
+
+	para "I think they're"
+	line "the spirits of"
+	cont "#MON that the"
+	cont "ROCKETs killed."
+	done
+
+_LavenderTownSignText::
+	text "LAVENDER TOWN"
+	line "The Noble Purple"
+	cont "Town"
+	done
+
+_LavenderTownSilphScopeSignText::
+	text "New SILPH SCOPE!"
+
+	para "Make the Invisible"
+	line "Plain to See!"
+
+	para "SILPH CO."
+	done
+
+_LavenderTownPokemonHouseSignText::
+	text "LAVENDER VOLUNTEER"
+	line "#MON HOUSE"
+	done
+
+_LavenderTownPokemonTowerSignText::
+	text "May the Souls of"
+	line "#MON Rest Easy"
+	cont "#MON TOWER"
+	done

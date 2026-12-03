@@ -37,6 +37,8 @@ Marts:
 	dw MartUnderground
 	dw MartCeruleanG1
 	dw MartVermilionG1
+	dw MartLavenderG1
+	dw MartPewterG1
 	assert_table_length NUM_MARTS
 
 MartCherrygrove:
@@ -427,4 +429,28 @@ MartVermilionG1: ; Pokemon Yellow Vermilion Mart
 	db AWAKENING
 	db PARLYZ_HEAL
 	db REPEL
+	db -1 ; end
+
+MartLavenderG1: ; Pokemon Yellow Lavender Mart
+	db 9 ; # items
+	db GREAT_BALL
+	db SUPER_POTION
+	db REVIVE
+	db ESCAPE_ROPE
+	db SUPER_REPEL
+	db ANTIDOTE
+	db BURN_HEAL
+	db ICE_HEAL
+	db PARLYZ_HEAL
+	db -1 ; end
+
+MartPewterG1: ; Pokemon Yellow Pewter Mart
+	db 7 ; # items
+	db POKE_BALL
+	db POTION
+	db ESCAPE_ROPE
+	db ANTIDOTE
+	db BURN_HEAL
+	db AWAKENING
+	db PARLYZ_HEAL
 	db -1 ; end

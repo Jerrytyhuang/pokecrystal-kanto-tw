@@ -217,19 +217,9 @@ CeladonGroupSprites:
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 
+; Round 1: Crystal's Lavender sprites plus Gen 1 Lavender Town (Pikachu first).
 LavenderGroupSprites:
-	db SPRITE_SUICUNE
-	db SPRITE_SILVER_TROPHY
-	db SPRITE_FAMICOM
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
+	db SPRITE_PIKACHU
 	db SPRITE_POKEFAN_M
 	db SPRITE_MACHOP
 	db SPRITE_GRAMPS
@@ -239,8 +229,19 @@ LavenderGroupSprites:
 	db SPRITE_SUPER_NERD
 	db SPRITE_BIG_SNORLAX
 	db SPRITE_BIKER
+	db SPRITE_COOLTRAINER_M
+	db SPRITE_TWIN
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 
 ; Round 1: Crystal's Vermilion sprites plus Gen 1 Vermilion / Route 6 (Pikachu first).
 VermilionGroupSprites:
