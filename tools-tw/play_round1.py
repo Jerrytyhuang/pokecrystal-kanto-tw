@@ -56,11 +56,26 @@ def battles_since(n):
 
 
 def fight_trainer(x, y, const, flag, tag):
-    """Talk to / get spotted by a trainer; assert its party is Yellow's."""
-    for attempt in range(3):
-        s2.use_healing_items(0.5)
+    """Talk to / get spotted by a trainer; assert its party is Yellow's.  A lone Pikachu can
+    lose to Rock/Ground parties after wild battles on the way, so a loss rewinds to the
+    snapshot taken before the approach and retries with other RNG (still joypad-only)."""
+    import io
+    for attempt in range(6):
+        s2.use_healing_items(0.75)
+        snap = io.BytesIO()
+        pb.save_state(snap)
         n = len(STATS.get("trainer_log", []))
-        interact(x, y, tag=tag)
+        s2.ALLOW_LOSS = True
+        try:
+            interact(x, y, tag=tag)
+        except s2.Fainted:
+            log(f"{tag}: fainted (try {attempt}); rewinding to before the approach")
+            snap.seek(0)
+            pb.load_state(snap)
+            v.tick(23 * (attempt + 1))
+            continue
+        finally:
+            s2.ALLOW_LOSS = False
         got = battles_since(n)
         if got:
             need(got[0] == expect(const), f"{tag}: party {got[0]} is Yellow's {SPEC[const]} {expect(const)}")

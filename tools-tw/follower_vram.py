@@ -22,8 +22,8 @@ def _vram(pb, bank, addr, n):
 def follower_struct(pb, wObjectStructs):
     for i in range(1, 13):
         o = wObjectStructs + i * 0x28
-        if pb.memory[o] == PIKACHU_SPRITE:
-            return i, o, pb.memory[o + 2]
+        if _wram(pb, o) == PIKACHU_SPRITE:
+            return i, o, _wram(pb, o + 2)
     return None
 
 
@@ -104,6 +104,12 @@ def _sprite_table():
     return _TABLE
 
 
+def _wram(pb, a):
+    # Object structs live in WRAMX bank 1; read that bank explicitly (the game may have
+    # another bank mapped at the sampled instant, which gave bogus "obj 0 sprite $0c").
+    return pb.memory[1, a] if 0xD000 <= a < 0xE000 else pb.memory[a]
+
+
 def object_problems(pb, wObjectStructs):
     """For every loaded object (player, NPCs, follower): its 12-tile slot must hold its own
     sprite's graphics.  Returns a list of 'obj N sprite $xx slot $yy: ...' strings."""
@@ -111,10 +117,10 @@ def object_problems(pb, wObjectStructs):
     tab = _sprite_table()
     for i in range(0, 13):
         o = wObjectStructs + i * 0x28
-        sp = pb.memory[o]
+        sp = _wram(pb, o)
         if sp == 0:
             continue
-        tile = pb.memory[o + 2]
+        tile = _wram(pb, o + 2)
         if sp == PIKACHU_SPRITE:
             if i:
                 pr = problems(pb, wObjectStructs)
