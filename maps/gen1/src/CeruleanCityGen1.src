@@ -1,0 +1,207 @@
+; Cerulean City, Gen 1 layout (round 1): Yellow rival battle at the bridge, the Rocket who
+; stole TM28 (Dig; Crystal's TM28 is Dig too), Officer Jenny and townspeople.
+	object_const_def
+	const CERULEANG1_RIVAL
+	const CERULEANG1_ROCKET
+
+CeruleanCityGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, CeruleanCityG1FlypointCallback
+
+CeruleanCityG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_CERULEAN
+	endcallback
+
+CeruleanCityG1RivalLeftScript:
+	checkevent EVENT_BEAT_CERULEAN_RIVAL_G1
+	iftrue CeruleanCityG1End
+	moveobject CERULEANG1_RIVAL, 20, 2
+	sjump CeruleanCityG1Rival
+
+CeruleanCityG1RivalRightScript:
+	checkevent EVENT_BEAT_CERULEAN_RIVAL_G1
+	iftrue CeruleanCityG1End
+	moveobject CERULEANG1_RIVAL, 21, 2
+CeruleanCityG1Rival:
+	turnobject PLAYER, UP
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	appear CERULEANG1_RIVAL
+	applymovement CERULEANG1_RIVAL, CeruleanCityG1RivalDownMovement
+	opentext
+	writetext CeruleanCityG1RivalBeforeText
+	waitbutton
+	closetext
+	winlosstext CeruleanCityG1RivalWinText, CeruleanCityG1RivalLossText
+	setlasttalked CERULEANG1_RIVAL
+	loadtrainer RIVAL1, RIVAL1_CERULEAN_G1
+	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
+	startbattle
+	dontrestartmapmusic
+	reloadmap
+	setevent EVENT_BEAT_CERULEAN_RIVAL_G1
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext CeruleanCityG1RivalBillText
+	waitbutton
+	closetext
+	applymovement CERULEANG1_RIVAL, CeruleanCityG1RivalLeaveMovement
+	disappear CERULEANG1_RIVAL
+	setevent EVENT_HIDE_CERULEAN_RIVAL_G1
+	special RestartMapMusic
+CeruleanCityG1End:
+	end
+
+CeruleanCityG1RivalDownMovement:
+	step DOWN
+	step DOWN
+	step DOWN
+	step_end
+
+CeruleanCityG1RivalLeaveMovement:
+	step UP
+	step UP
+	step UP
+	step UP
+	step_end
+
+CeruleanCityG1RocketAboveScript:
+	checkevent EVENT_BEAT_CERULEAN_ROCKET_G1
+	iftrue CeruleanCityG1End
+	turnobject CERULEANG1_ROCKET, UP
+	turnobject PLAYER, DOWN
+	sjump CeruleanCityG1RocketBattle
+
+CeruleanCityG1RocketBelowScript:
+	checkevent EVENT_BEAT_CERULEAN_ROCKET_G1
+	iftrue CeruleanCityG1End
+	turnobject CERULEANG1_ROCKET, DOWN
+	turnobject PLAYER, UP
+	sjump CeruleanCityG1RocketBattle
+
+CeruleanCityG1RocketScript:
+	faceplayer
+	checkevent EVENT_BEAT_CERULEAN_ROCKET_G1
+	iftrue CeruleanCityG1RocketGiveTM
+CeruleanCityG1RocketBattle:
+	playmusic MUSIC_ROCKET_ENCOUNTER
+	opentext
+	writetext CeruleanCityG1RocketText
+	waitbutton
+	closetext
+	winlosstext CeruleanCityG1RocketGiveUpText, 0
+	loadtrainer GRUNTM, GRUNTM_CERULEAN_G1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CERULEAN_ROCKET_G1
+CeruleanCityG1RocketGiveTM:
+	opentext
+	writetext CeruleanCityG1RocketReturnTMText
+	promptbutton
+	verbosegiveitem TM_DIG
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM28_CERULEAN_G1
+	writetext CeruleanCityG1RocketByeText
+	waitbutton
+	closetext
+	disappear CERULEANG1_ROCKET
+	end
+.NoRoom:
+	writetext CeruleanCityG1RocketNoRoomText
+	waitbutton
+	closetext
+	end
+
+CeruleanCityG1ElectrodeTrainerScript:
+	faceplayer
+	opentext
+	random 3
+	ifequal 1, .two
+	ifequal 2, .three
+	writetext CeruleanCityG1ElectrodeText1
+	sjump .done
+.two
+	writetext CeruleanCityG1ElectrodeText2
+	sjump .done
+.three
+	writetext CeruleanCityG1ElectrodeText3
+.done
+	waitbutton
+	closetext
+	end
+
+CeruleanCityG1ElectrodeScript:
+	opentext
+	writetext CeruleanCityG1ElectrodeLoafText
+	cry ELECTRODE
+	waitbutton
+	closetext
+	end
+
+NPC CeruleanCityG1CooltrainerMScript: 你也是訓練家嗎？收集、戰鬥，這條路可真辛苦啊。
+NPC CeruleanCityG1SuperNerd1Script: 商店前面那棵小樹擋住了路。|說不定有別的路可以繞過去。
+NPC CeruleanCityG1SuperNerd2Script: 你在製作寶可夢的圖鑑？聽起來真有趣。
+NPC CeruleanCityG1OfficerScript: 這裡的居民被搶劫了。|我們確信是火箭隊幹的好事。|就連我們警察也拿火箭隊沒辦法！
+NPC CeruleanCityG1CooltrainerF2Script: 我想要一台亮紅色的自行車！|我會把它放在家裡，這樣就不會弄髒了！
+NPC CeruleanCityG1SuperNerd3Script: 這裡是華藍洞窟！裡面住著非常強大的寶可夢！|只有寶可夢聯盟的冠軍才准進去！
+SIGN CeruleanCityG1Sign: 華藍市/神秘藍色光環/籠罩的城市
+SIGN CeruleanCityG1TrainerTips: 訓練家小提示|在進化的時候按下B鈕，就可以取消進化。
+SIGN CeruleanCityG1BikeShopSign: 草叢和洞窟都能輕鬆通過！/自行車店
+SIGN CeruleanCityG1GymSign: 華藍市寶可夢道館/館主：小霞|活潑開朗的人魚！
+
+T CeruleanCityG1RivalBeforeText: <RIVAL>：喲！<PLAYER>！|你還在這種地方慢吞吞地晃啊？|我可是順利得很！我抓到了一大堆又強又聰明的寶可夢！|來，讓我看看你抓了些什麼吧，<PLAYER>！
+T! CeruleanCityG1RivalWinText: 喂！放輕鬆點！你已經贏了啦！
+T! CeruleanCityG1RivalLossText: 哼！你根本不是我這個天才的對手！
+T CeruleanCityG1RivalBillText: <RIVAL>：喂，你知道嗎？|我去了正輝那裡，他給我看了很多稀有的寶可夢！|我的圖鑑因此多了好幾頁！|正輝可是世界有名的寶可夢狂！|他發明了電腦的寶可夢保管系統！|既然你也在用他的系統，就去謝謝他吧！|好了，我得走了！再見啦！
+T CeruleanCityG1RocketText: 喂！不准進來！這裡又不是你家的院子！咦？我嗎？|我只是個無辜的路人！你不相信我嗎？
+T! CeruleanCityG1RocketGiveUpText: 住手！我投降！我會乖乖離開的！
+T CeruleanCityG1RocketReturnTMText: 好啦！我把偷來的招式學習器還你！
+T CeruleanCityG1RocketByeText: 我得快點閃人了！再見！
+T CeruleanCityG1RocketNoRoomText: 你的包包滿了！|不把它交給你，我就跑不掉啦！
+T CeruleanCityG1ElectrodeText1: 好！頑皮雷彈！使出音爆！|拜託你，頑皮雷彈，專心一點啦！
+T CeruleanCityG1ElectrodeText2: 頑皮雷彈，撞擊！|不對！你又搞砸了！
+T CeruleanCityG1ElectrodeText3: 頑皮雷彈，高速星星！|不對！不是那樣！|訓練寶可夢真難！|寶可夢聽不聽話，要看訓練家的本事！
+T CeruleanCityG1ElectrodeLoafText: 頑皮雷彈在偷懶……
+
+;;TEXTS
+CeruleanCityGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 27, 11, CERULEAN_POLICE_STATION, 1
+	warp_event 13, 15, CERULEAN_TRADE_SPEECH_HOUSE, 1
+	warp_event 19, 17, CERULEAN_POKECENTER_1F, 1
+	warp_event 30, 19, CERULEAN_GYM, 1
+	warp_event 13, 25, CERULEAN_BIKE_SHOP_G1, 1
+	warp_event 25, 25, CERULEAN_MART, 1
+	warp_event 27,  9, CERULEAN_POLICE_STATION, 3
+	warp_event  9, 11, CERULEAN_GYM_BADGE_SPEECH_HOUSE, 1
+	warp_event  9,  9, CERULEAN_GYM_BADGE_SPEECH_HOUSE, 1
+
+	def_coord_events
+	coord_event 20,  6, -1, CeruleanCityG1RivalLeftScript
+	coord_event 21,  6, -1, CeruleanCityG1RivalRightScript
+	coord_event 30,  7, -1, CeruleanCityG1RocketAboveScript
+	coord_event 30,  9, -1, CeruleanCityG1RocketBelowScript
+
+	def_bg_events
+	bg_event 23, 19, BGEVENT_READ, CeruleanCityG1Sign
+	bg_event 17, 29, BGEVENT_READ, CeruleanCityG1TrainerTips
+	bg_event 26, 25, BGEVENT_READ, CeruleanCityMartSign
+	bg_event 20, 17, BGEVENT_READ, CeruleanCityPokecenterSign
+	bg_event 11, 25, BGEVENT_READ, CeruleanCityG1BikeShopSign
+	bg_event 27, 21, BGEVENT_READ, CeruleanCityG1GymSign
+
+	def_object_events
+	object_event 20,  2, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_CERULEAN_RIVAL_G1
+	object_event 30,  8, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1RocketScript, EVENT_GOT_TM28_CERULEAN_G1
+	object_event 31, 20, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1CooltrainerMScript, -1
+	object_event 15, 18, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1SuperNerd1Script, -1
+	object_event  9, 21, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1SuperNerd2Script, -1
+	object_event 28, 12, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1OfficerScript, -1
+	object_event 29, 26, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1ElectrodeTrainerScript, -1
+	object_event 28, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1ElectrodeScript, -1
+	object_event  9, 27, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1CooltrainerF2Script, -1
+	object_event  4, 12, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CeruleanCityG1SuperNerd3Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

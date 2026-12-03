@@ -138,13 +138,15 @@ CinnabarGroupSprites:
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 
+; Cerulean: as Pallet's list but SPRITE_OFFICER replaces SPRITE_OAK (round-1 Cerulean
+; officer). The group is only entered by warp (Mt. Moon -> Route 4), which reloads sprites.
 CeruleanGroupSprites:
 	db SPRITE_PIKACHU
 	db SPRITE_CLERK
 	db SPRITE_TEACHER
 	db SPRITE_YOUNGSTER
 	db SPRITE_FISHER
-	db SPRITE_OAK
+	db SPRITE_OFFICER
 	db SPRITE_BLUE
 	db SPRITE_GRAMPS
 	db SPRITE_BUG_CATCHER

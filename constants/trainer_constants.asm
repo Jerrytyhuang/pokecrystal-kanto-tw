@@ -69,6 +69,10 @@ DEF KRIS EQU __trainer_class__
 	const RIVAL1_5_CYNDAQUIL
 	const RIVAL1_5_TOTODILE
 	const RIVAL1_EEVEE ; Kanto: Oak's Lab rival battle
+	; era1-gen begin
+	const RIVAL1_ROUTE22_G1
+	const RIVAL1_CERULEAN_G1
+	; era1-gen end
 
 	trainerclass POKEMON_PROF ; a
 
@@ -106,6 +110,15 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass MISTY ; 12
 	const MISTY1
+	const MISTY_GEN1
+	const MISTY_REMATCH1
+	const MISTY_REMATCH2
+	const MISTY_REMATCH3
+	const MISTY_REMATCH4
+	const MISTY_REMATCH5
+	const MISTY_REMATCH6
+	const MISTY_REMATCH7
+	const MISTY_REMATCH8
 
 	trainerclass LT_SURGE ; 13
 	const LT_SURGE1
@@ -139,6 +152,10 @@ DEF KRIS EQU __trainer_class__
 	const YOUNGSTER_R3B
 	; era1-gen begin
 	const YOUNGSTER_MTMOON
+	const YOUNGSTER_R24_G1
+	const YOUNGSTER_R25_G1A
+	const YOUNGSTER_R25_G1B
+	const YOUNGSTER_R25_G1C
 	; era1-gen end
 
 	trainerclass SCHOOLBOY ; 17
@@ -214,6 +231,10 @@ DEF KRIS EQU __trainer_class__
 	; era1-gen begin
 	const LASS_MTMOON1
 	const LASS_MTMOON2
+	const LASS_R24_G1A
+	const LASS_R24_G1B
+	const LASS_R25_G1A
+	const LASS_R25_G1B
 	; era1-gen end
 
 	trainerclass JANINE ; 1a
@@ -336,6 +357,8 @@ DEF KRIS EQU __trainer_class__
 	const GRUNTM_MTMOON1
 	const GRUNTM_MTMOON2
 	const GRUNTM_MTMOON3
+	const GRUNTM_CERULEAN_G1
+	const GRUNTM_NUGGET_G1
 	; era1-gen end
 
 	trainerclass GENTLEMAN ; 20
@@ -387,6 +410,7 @@ DEF KRIS EQU __trainer_class__
 	; era1-gen begin
 	const BUG_CATCHER_MTMOON1
 	const BUG_CATCHER_MTMOON2
+	const BUG_CATCHER_R24_G1
 	; era1-gen end
 
 	trainerclass FISHER ; 25
@@ -438,6 +462,9 @@ DEF KRIS EQU __trainer_class__
 	const JAMES ; unused
 	const LEWIS ; unused
 	const PARKER
+	; era1-gen begin
+	const SWIMMERM_CERULEAN_GYM_G1
+	; era1-gen end
 
 	trainerclass SWIMMERF ; 27
 	const ELAINE
@@ -532,6 +559,9 @@ DEF KRIS EQU __trainer_class__
 	const ANTHONY5
 	; era1-gen begin
 	const HIKER_MTMOON
+	const HIKER_R25_G1A
+	const HIKER_R25_G1B
+	const HIKER_R25_G1C
 	; era1-gen end
 
 	trainerclass BIKER ; 2d
@@ -632,6 +662,9 @@ DEF KRIS EQU __trainer_class__
 	const GINA4
 	const GINA5
 	const TIFFANY4
+	; era1-gen begin
+	const PICNICKER_CERULEAN_GYM_G1
+	; era1-gen end
 
 	trainerclass CAMPER ; 36
 	const ROLAND
@@ -657,6 +690,11 @@ DEF KRIS EQU __trainer_class__
 	const TODD5
 	const QUENTIN
 	const CAMPER_PEWTER_GYM
+	; era1-gen begin
+	const CAMPER_R24_G1A
+	const CAMPER_R24_G1B
+	const CAMPER_R25_G1
+	; era1-gen end
 
 	trainerclass EXECUTIVEF ; 37
 	const EXECUTIVEF_1

@@ -1,0 +1,45 @@
+; Cerulean trashed house (Gen 1 layout, round 1). Map id CERULEAN_POLICE_STATION (era variant).
+	object_const_def
+
+CeruleanTrashedHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CeruleanTrashedHouseG1GuruScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TM28_CERULEAN_G1
+	iftrue .lost
+	writetext CeruleanTrashedHouseG1StoleText
+	sjump .done
+.lost
+	writetext CeruleanTrashedHouseG1LostText
+.done
+	waitbutton
+	closetext
+	end
+
+NPC CeruleanTrashedHouseG1GirlScript: 火箭隊一定是想挖洞去做什麼壞事！
+SIGN CeruleanTrashedHouseG1HoleSign: 火箭隊留下了一條逃跑的路！
+T CeruleanTrashedHouseG1StoleText: 那些可惡的火箭隊！|看看他們把這裡弄成什麼樣子！|他們偷走了可以教寶可夢挖洞的招式學習器！|那可是花了我一大筆錢啊！
+T CeruleanTrashedHouseG1LostText: 失去的東西就算了！|我決定不用招式學習器，自己教地鼠挖洞！
+
+;;TEXTS
+CeruleanTrashedHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CERULEAN_CITY, 1
+	warp_event  3,  7, CERULEAN_CITY, 1
+	warp_event  3,  0, CERULEAN_CITY, 7
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  3,  0, BGEVENT_UP, CeruleanTrashedHouseG1HoleSign
+
+	def_object_events
+	object_event  2,  1, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanTrashedHouseG1GuruScript, -1
+	object_event  5,  6, SPRITE_LASS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeruleanTrashedHouseG1GirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

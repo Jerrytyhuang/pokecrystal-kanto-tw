@@ -1,0 +1,48 @@
+; Route 25, Gen 1 layout (round 1): nine Yellow trainers, Bill's Sea Cottage.
+; Gen 1 TM19 (Seismic Toss) keeps its number: Crystal's TM19.
+	object_const_def
+
+Route25Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute25G1Youngster1 YOUNGSTER YOUNGSTER_R25_G1A EVENT_BEAT_R25_TRAINER_0: 附近的訓練家都會來這裡練習！ || 你還不錯嘛。 || 每種寶可夢都有弱點。最好培育各種不同的寶可夢。
+TRAINER TrainerRoute25G1Youngster2 YOUNGSTER YOUNGSTER_R25_G1B EVENT_BEAT_R25_TRAINER_1: 爸爸帶我去參加了枯葉市聖特安努號上的盛大派對！ || 我才沒有生氣！ || 我在聖特安努號上看到了來自世界各地的訓練家。
+TRAINER TrainerRoute25G1CooltrainerM CAMPER CAMPER_R25_G1 EVENT_BEAT_R25_TRAINER_2: 我可是很酷的！我有女朋友喔！ || 唉，可惡…… || 算了，我女朋友會安慰我的。
+TRAINER TrainerRoute25G1Lass1 LASS LASS_R25_G1A EVENT_BEAT_R25_TRAINER_3: 嗨！我男朋友很酷喔！ || 我陷入低潮了！ || 真希望我男朋友有你這麼強！
+TRAINER TrainerRoute25G1Youngster3 YOUNGSTER YOUNGSTER_R25_G1C EVENT_BEAT_R25_TRAINER_4: 我就知道非跟你打一場不可！ || 我也知道我會輸！ || 寶可夢混亂或睡著的時候，就把牠換下來！
+TRAINER TrainerRoute25G1Lass2 LASS LASS_R25_G1B EVENT_BEAT_R25_TRAINER_5: 我朋友有一隻很可愛的寶可夢。好羨慕喔！ || 我不那麼羨慕了！ || 你是從月見山來的？可以給我一隻皮皮嗎？
+TRAINER TrainerRoute25G1Hiker1 HIKER HIKER_R25_G1A EVENT_BEAT_R25_TRAINER_6: 我剛從月見山下來，不過我已經準備好了！ || 你真努力！ || 可惡！我在裡面被超音蝠咬了。
+TRAINER TrainerRoute25G1Hiker2 HIKER HIKER_R25_G1B EVENT_BEAT_R25_TRAINER_7: 我要去海角找一位寶可夢收藏家！ || 被你打敗了。 || 那位收藏家有很多稀有的寶可夢。
+TRAINER TrainerRoute25G1Hiker3 HIKER HIKER_R25_G1C EVENT_BEAT_R25_TRAINER_8: 你要去找正輝？先跟我打一場吧！ || 你真有一套。 || 下面那條小路是通往華藍市的捷徑。
+
+SIGN Route25G1BillSign: 海角小屋/正輝住在這裡！
+
+Route25G1TM19:
+	itemball TM_GIGA_DRAIN
+
+;;TEXTS
+Route25Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 45,  3, BILLS_HOUSE, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 43,  3, BGEVENT_READ, Route25G1BillSign
+
+	def_object_events
+	object_event 14,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerRoute25G1Youngster1, -1
+	object_event 18,  5, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute25G1Youngster2, -1
+	object_event 24,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerRoute25G1CooltrainerM, -1
+	object_event 18,  8, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute25G1Lass1, -1
+	object_event 32,  3, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute25G1Youngster3, -1
+	object_event 37,  4, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute25G1Lass2, -1
+	object_event  8,  4, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerRoute25G1Hiker1, -1
+	object_event 23,  9, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerRoute25G1Hiker2, -1
+	object_event 13,  7, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerRoute25G1Hiker3, -1
+	object_event 22,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route25G1TM19, EVENT_R25_TM19
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

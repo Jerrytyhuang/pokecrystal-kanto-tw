@@ -197,6 +197,25 @@ Rival1Group:
 	db  5, EEVEE
 	db -1 ; end
 
+	; era1-gen begin
+	; RIVAL1_ROUTE22_G1 (round 1)
+	; yellow Rival1Data 2
+	db "?@", TRAINERTYPE_NORMAL
+	db 9, SPEAROW
+	db 8, EEVEE
+	db -1 ; end
+
+	; RIVAL1_CERULEAN_G1 (round 1)
+	; yellow Rival1Data 3
+	db "?@", TRAINERTYPE_NORMAL
+	db 18, SPEAROW
+	db 15, SANDSHREW
+	db 15, RATTATA
+	db 17, EEVEE
+	db -1 ; end
+
+	; era1-gen end
+
 PokemonProfGroup:
 
 WillGroup:
@@ -299,6 +318,15 @@ MistyGroup:
 	db 44, LAPRAS,     SURF, PERISH_SONG, BLIZZARD, RAIN_DANCE
 	db 47, STARMIE,    SURF, CONFUSE_RAY, RECOVER, ICE_BEAM
 	db -1 ; end
+
+	; MISTY_GEN1 (round 1, Gen 1 Cerulean Gym)
+	; yellow MistyData 1
+	db "小霞@", TRAINERTYPE_MOVES
+	db 18, STARYU,     TACKLE, WATER_GUN, NO_MOVE, NO_MOVE
+	db 21, STARMIE,    TACKLE, WATER_GUN, HARDEN, BUBBLEBEAM
+	db -1 ; end
+
+INCLUDE "data/trainers/generated/misty_rematch.asm"
 
 LtSurgeGroup:
 	; LT_SURGE (1)
@@ -449,6 +477,34 @@ YoungsterGroup:
 	db 10, RATTATA
 	db 10, RATTATA
 	db 10, ZUBAT
+	db -1 ; end
+
+	; YOUNGSTER_R24_G1 (round 1)
+	; yellow YoungsterData 4
+	db "小輝@", TRAINERTYPE_NORMAL
+	db 14, RATTATA
+	db 14, EKANS
+	db 14, ZUBAT
+	db -1 ; end
+
+	; YOUNGSTER_R25_G1A (round 1)
+	; yellow YoungsterData 5
+	db "小達@", TRAINERTYPE_NORMAL
+	db 15, RATTATA
+	db 15, SPEAROW
+	db -1 ; end
+
+	; YOUNGSTER_R25_G1B (round 1)
+	; yellow YoungsterData 6
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 17, SLOWPOKE
+	db -1 ; end
+
+	; YOUNGSTER_R25_G1C (round 1)
+	; yellow YoungsterData 7
+	db "小宏@", TRAINERTYPE_NORMAL
+	db 14, EKANS
+	db 14, SANDSHREW
 	db -1 ; end
 
 	; era1-gen end
@@ -877,6 +933,35 @@ LassGroup:
 	; yellow LassData 6
 	db "美穗@", TRAINERTYPE_NORMAL
 	db 14, CLEFAIRY
+	db -1 ; end
+
+	; LASS_R24_G1A (round 1)
+	; yellow LassData 7
+	db "小惠@", TRAINERTYPE_NORMAL
+	db 16, PIDGEY
+	db 16, NIDORAN_F
+	db -1 ; end
+
+	; LASS_R24_G1B (round 1)
+	; yellow LassData 8
+	db "小莉@", TRAINERTYPE_NORMAL
+	db 14, PIDGEY
+	db 14, NIDORAN_F
+	db -1 ; end
+
+	; LASS_R25_G1A (round 1)
+	; yellow LassData 9
+	db "小芳@", TRAINERTYPE_NORMAL
+	db 15, NIDORAN_M
+	db 15, NIDORAN_F
+	db -1 ; end
+
+	; LASS_R25_G1B (round 1)
+	; yellow LassData 10
+	db "小雯@", TRAINERTYPE_NORMAL
+	db 13, ODDISH
+	db 13, PIDGEY
+	db 13, ODDISH
 	db -1 ; end
 
 	; era1-gen end
@@ -1542,6 +1627,20 @@ GruntMGroup:
 	db 13, ZUBAT
 	db -1 ; end
 
+	; GRUNTM_CERULEAN_G1 (round 1)
+	; yellow RocketData 5
+	db "手下@", TRAINERTYPE_NORMAL
+	db 17, MACHOP
+	db 17, DROWZEE
+	db -1 ; end
+
+	; GRUNTM_NUGGET_G1 (round 1)
+	; yellow RocketData 6
+	db "手下@", TRAINERTYPE_NORMAL
+	db 15, EKANS
+	db 15, ZUBAT
+	db -1 ; end
+
 	; era1-gen end
 
 GentlemanGroup:
@@ -1794,6 +1893,13 @@ BugCatcherGroup:
 	db 10, CATERPIE
 	db 10, METAPOD
 	db 10, CATERPIE
+	db -1 ; end
+
+	; BUG_CATCHER_R24_G1 (round 1)
+	; yellow BugCatcherData 9
+	db "小明@", TRAINERTYPE_NORMAL
+	db 14, CATERPIE
+	db 14, WEEDLE
 	db -1 ; end
 
 	; era1-gen end
@@ -2101,6 +2207,16 @@ SwimmerMGroup:
 	db 32, HORSEA
 	db 35, SEADRA
 	db -1 ; end
+
+	; era1-gen begin
+	; SWIMMERM_CERULEAN_GYM_G1 (round 1)
+	; yellow SwimmerData 1
+	db "阿海@", TRAINERTYPE_NORMAL
+	db 16, HORSEA
+	db 16, SHELLDER
+	db -1 ; end
+
+	; era1-gen end
 
 SwimmerFGroup:
 	; SWIMMERF (1)
@@ -2624,6 +2740,28 @@ HikerGroup:
 	db 10, ONIX
 	db -1 ; end
 
+	; HIKER_R25_G1A (round 1)
+	; yellow HikerData 2
+	db "大石@", TRAINERTYPE_NORMAL
+	db 15, MACHOP
+	db 15, GEODUDE
+	db -1 ; end
+
+	; HIKER_R25_G1B (round 1)
+	; yellow HikerData 3
+	db "大岩@", TRAINERTYPE_NORMAL
+	db 13, GEODUDE
+	db 13, GEODUDE
+	db 13, MACHOP
+	db 13, GEODUDE
+	db -1 ; end
+
+	; HIKER_R25_G1C (round 1)
+	; yellow HikerData 4
+	db "大地@", TRAINERTYPE_NORMAL
+	db 17, ONIX
+	db -1 ; end
+
 	; era1-gen end
 
 BikerGroup:
@@ -3139,6 +3277,15 @@ PicnickerGroup:
 	db 43, CLEFAIRY,   METRONOME, ENCORE, MOONLIGHT, MINIMIZE
 	db -1 ; end
 
+	; era1-gen begin
+	; PICNICKER_CERULEAN_GYM_G1 (round 1)
+	; yellow JrTrainerFData 1
+	db "小雅@", TRAINERTYPE_NORMAL
+	db 19, GOLDEEN
+	db -1 ; end
+
+	; era1-gen end
+
 CamperGroup:
 	; CAMPER (1)
 	db "ROLAND@", TRAINERTYPE_NORMAL
@@ -3288,6 +3435,29 @@ CamperGroup:
 	db  9, DIGLETT
 	db  9, SANDSHREW
 	db -1 ; end
+
+	; era1-gen begin
+	; CAMPER_R24_G1A (round 1)
+	; yellow JrTrainerMData 2
+	db "阿光@", TRAINERTYPE_NORMAL
+	db 14, RATTATA
+	db 14, EKANS
+	db -1 ; end
+
+	; CAMPER_R24_G1B (round 1)
+	; yellow JrTrainerMData 3
+	db "阿翔@", TRAINERTYPE_NORMAL
+	db 18, MANKEY
+	db -1 ; end
+
+	; CAMPER_R25_G1 (round 1)
+	; yellow JrTrainerMData 2
+	db "阿凱@", TRAINERTYPE_NORMAL
+	db 14, RATTATA
+	db 14, EKANS
+	db -1 ; end
+
+	; era1-gen end
 
 ExecutiveFGroup:
 	; EXECUTIVEF (1)

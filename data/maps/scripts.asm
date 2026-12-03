@@ -508,3 +508,41 @@ INCLUDE "maps/gen1/PewterMuseum.asm"
 ; Script data must stay in banks $01-$7f: ExitScriptSubroutine treats bit 7
 ; of a script-stack bank byte as a flag.
 	assert BANK(ViridianForest_MapScripts) < $80, "Gen 1 map scripts must be below bank $80"
+
+SECTION "Route22Era1 Scripts", ROMX
+INCLUDE "maps/gen1/Route22Era1.asm"
+
+; r1maps begin
+SECTION "R1 Map CeruleanCityGen1", ROMX
+INCLUDE "maps/gen1/CeruleanCityGen1.asm"
+
+SECTION "R1 Map Route24Gen1", ROMX
+INCLUDE "maps/gen1/Route24Gen1.asm"
+
+SECTION "R1 Map Route25Gen1", ROMX
+INCLUDE "maps/gen1/Route25Gen1.asm"
+
+SECTION "R1 Map CeruleanGymGen1", ROMX
+INCLUDE "maps/gen1/CeruleanGymGen1.asm"
+
+SECTION "R1 Map CeruleanTrashedHouseGen1", ROMX
+INCLUDE "maps/gen1/CeruleanTrashedHouseGen1.asm"
+
+SECTION "R1 Map CeruleanMelaniesHouseEra1", ROMX
+INCLUDE "maps/gen1/CeruleanMelaniesHouseEra1.asm"
+
+SECTION "R1 Map CeruleanBadgeHouseEra1", ROMX
+INCLUDE "maps/gen1/CeruleanBadgeHouseEra1.asm"
+
+SECTION "R1 Map CeruleanPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/CeruleanPokecenter1FEra1.asm"
+
+SECTION "R1 Map CeruleanMartEra1", ROMX
+INCLUDE "maps/gen1/CeruleanMartEra1.asm"
+
+SECTION "R1 Map BillsHouseEra1", ROMX
+INCLUDE "maps/gen1/BillsHouseEra1.asm"
+
+SECTION "R1 Map CeruleanBikeShopGen1", ROMX
+INCLUDE "maps/gen1/CeruleanBikeShopGen1.asm"
+; r1maps end

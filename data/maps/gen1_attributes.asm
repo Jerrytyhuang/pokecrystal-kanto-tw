@@ -8,8 +8,6 @@ DEF PalletTownEra1_Blocks EQUS "PalletTown_Blocks"
 DEF PalletTownEra1_MapScripts EQUS "PalletTown_MapScripts"
 DEF PalletTownEra1_MapEvents EQUS "PalletTown_MapEvents"
 DEF Route22Era1_Blocks EQUS "Route22_Blocks"
-DEF Route22Era1_MapScripts EQUS "Route22_MapScripts"
-DEF Route22Era1_MapEvents EQUS "Route22_MapEvents"
 DEF Route3Era1_Blocks EQUS "Route3_Blocks"
 DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 
@@ -52,8 +50,49 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 
 	map_attributes Route4Era1, ROUTE_4_ERA1, $2c
 	connection west, Route3Era1, ROUTE_3_ERA1, 0
-	connection east, CeruleanCity, CERULEAN_CITY, -5
+	connection east, CeruleanCityGen1, CERULEAN_CITY_GEN1, -2
 
 	map_attributes MountMoonEra1, MOUNT_MOON_ERA1, $03
 	map_attributes MountMoonB1FGen1, MOUNT_MOON_B1F_GEN1, $03
 	map_attributes MountMoonB2FGen1, MOUNT_MOON_B2F_GEN1, $03
+
+; r1maps begin
+	map_attributes CeruleanCityGen1, CERULEAN_CITY_GEN1, $0a
+	connection north, Route24Gen1, ROUTE_24_GEN1, 5
+	connection west, Route4Era1, ROUTE_4_ERA1, 2
+
+	map_attributes Route24Gen1, ROUTE_24_GEN1, $2c
+	connection south, CeruleanCityGen1, CERULEAN_CITY_GEN1, -5
+	connection east, Route25Gen1, ROUTE_25_GEN1, 0
+
+	map_attributes Route25Gen1, ROUTE_25_GEN1, $2c
+	connection west, Route24Gen1, ROUTE_24_GEN1, 0
+
+	map_attributes CeruleanGymGen1, CERULEAN_GYM_GEN1, $03
+
+	map_attributes CeruleanTrashedHouseGen1, CERULEAN_TRASHED_HOUSE_GEN1, $0a
+
+DEF CeruleanMelaniesHouseEra1_Blocks EQUS "CeruleanTradeSpeechHouse_Blocks"
+
+	map_attributes CeruleanMelaniesHouseEra1, CERULEAN_MELANIES_HOUSE_ERA1, $00
+
+DEF CeruleanBadgeHouseEra1_Blocks EQUS "CeruleanGymBadgeSpeechHouse_Blocks"
+
+	map_attributes CeruleanBadgeHouseEra1, CERULEAN_BADGE_HOUSE_ERA1, $00
+
+DEF CeruleanPokecenter1FEra1_Blocks EQUS "CeruleanPokecenter1F_Blocks"
+
+	map_attributes CeruleanPokecenter1FEra1, CERULEAN_POKECENTER_1F_ERA1, $00
+
+DEF CeruleanMartEra1_Blocks EQUS "CeruleanMart_Blocks"
+
+	map_attributes CeruleanMartEra1, CERULEAN_MART_ERA1, $00
+
+DEF BillsHouseEra1_Blocks EQUS "BillsHouse_Blocks"
+
+	map_attributes BillsHouseEra1, BILLS_HOUSE_ERA1, $00
+
+DEF CeruleanBikeShopGen1_Blocks EQUS "GoldenrodBikeShop_Blocks"
+
+	map_attributes CeruleanBikeShopGen1, CERULEAN_BIKE_SHOP_G1, $00
+; r1maps end

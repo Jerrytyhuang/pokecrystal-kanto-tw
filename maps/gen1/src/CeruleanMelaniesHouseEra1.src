@@ -1,0 +1,94 @@
+; Melanie's house (round 1; Crystal CeruleanTradeSpeechHouse blocks). Yellow gift: Bulbasaur L10
+; when Pikachu is happy enough (friendship >= 147 in Yellow; here the follower's happiness).
+	object_const_def
+
+CeruleanMelaniesHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CeruleanMelanieG1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_BULBASAUR_G1
+	iftrue .got
+	writetext CeruleanMelanieG1Text1
+	promptbutton
+	special GetFirstPokemonHappiness
+	ifless 147, .notyet
+	writetext CeruleanMelanieG1Text2
+	yesorno
+	iffalse .no
+	writetext CeruleanMelanieG1Text3
+	promptbutton
+	waitsfx
+	givepoke BULBASAUR, 10
+	iffalse .no
+	setevent EVENT_GOT_BULBASAUR_G1
+	closetext
+	end
+.notyet
+	closetext
+	end
+.no
+	writetext CeruleanMelanieG1Text5
+	waitbutton
+	closetext
+	end
+.got
+	writetext CeruleanMelanieG1Text4
+	waitbutton
+	closetext
+	end
+
+CeruleanMelanieG1BulbasaurScript:
+	opentext
+	writetext CeruleanMelanieG1BulbasaurText
+	cry BULBASAUR
+	waitbutton
+	closetext
+	end
+
+CeruleanMelanieG1OddishScript:
+	opentext
+	writetext CeruleanMelanieG1OddishText
+	cry ODDISH
+	waitbutton
+	closetext
+	end
+
+CeruleanMelanieG1SandshrewScript:
+	opentext
+	writetext CeruleanMelanieG1SandshrewText
+	cry SANDSHREW
+	waitbutton
+	closetext
+	end
+
+T CeruleanMelanieG1Text1: 我在照顧受傷的寶可夢。|我把這隻妙蛙種子照顧到恢復健康了。|現在牠需要一位好的訓練家來照顧牠。
+T CeruleanMelanieG1Text2: 對了！你願意照顧這隻妙蛙種子嗎？
+T CeruleanMelanieG1Text3: 請好好照顧妙蛙種子！
+T CeruleanMelanieG1Text4: 妙蛙種子過得好嗎？
+T CeruleanMelanieG1Text5: 喔……那真是太可惜了……
+T CeruleanMelanieG1BulbasaurText: 妙蛙種子：種子！種子！
+T CeruleanMelanieG1OddishText: 走路草：走～路～
+T CeruleanMelanieG1SandshrewText: 穿山鼠：嘰！
+
+;;TEXTS
+CeruleanMelaniesHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CERULEAN_CITY, 2
+	warp_event  3,  7, CERULEAN_CITY, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  4, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeruleanMelanieG1Script, -1
+	object_event  5,  2, SPRITE_ODDISH, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeruleanMelanieG1OddishScript, -1
+	object_event  5,  6, SPRITE_BULBASAUR, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeruleanMelanieG1BulbasaurScript, EVENT_GOT_BULBASAUR_G1
+	object_event  1,  2, SPRITE_DIGLETT, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CeruleanMelanieG1SandshrewScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

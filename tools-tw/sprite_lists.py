@@ -24,9 +24,10 @@ def audit(files, group):
 
 OUTDOOR = {
     "PALLET": ["Route1", "PalletTown", "Route1Gen1"],
-    "VIRIDIAN": ["Route2", "Route22", "ViridianCity", "Route2Gen1", "ViridianCityGen1"],
+    "VIRIDIAN": ["Route2", "Route22", "Route22Era1", "ViridianCity", "Route2Gen1", "ViridianCityGen1"],
     "PEWTER": ["Route3", "Route3Era1", "PewterCity", "PewterCityGen1"],
-    "CERULEAN": ["Route4", "Route4Era1", "Route9", "Route10North", "Route24", "Route25", "CeruleanCity"],
+    "CERULEAN": ["Route4", "Route4Era1", "Route9", "Route10North", "Route24", "Route25", "CeruleanCity",
+                 "CeruleanCityGen1", "Route24Gen1", "Route25Gen1"],
 }
 
 if __name__ == '__main__':

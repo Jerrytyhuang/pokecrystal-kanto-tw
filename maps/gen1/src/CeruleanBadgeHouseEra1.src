@@ -1,0 +1,42 @@
+; Cerulean badge-description house (round 1; Crystal CeruleanGymBadgeSpeechHouse blocks).
+	object_const_def
+
+CeruleanBadgeHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CeruleanBadgeHouseG1ManScript:
+	faceplayer
+	opentext
+	writetext CeruleanBadgeHouseG1IntroText
+	promptbutton
+	writetext CeruleanBadgeHouseG1BoulderText
+	promptbutton
+	writetext CeruleanBadgeHouseG1CascadeText
+	promptbutton
+	writetext CeruleanBadgeHouseG1VisitText
+	waitbutton
+	closetext
+	end
+
+T CeruleanBadgeHouseG1IntroText: 只有實力堅強的訓練家才能擁有寶可夢徽章。|我看你至少有一個。|那些徽章藏著驚人的秘密喔！
+T CeruleanBadgeHouseG1BoulderText: 灰色徽章：能稍微提升所有寶可夢的攻擊。|還能在任何時候使用閃光。
+T CeruleanBadgeHouseG1CascadeText: 藍色徽章：等級30以下的寶可夢都會聽你的話。|還能在戰鬥以外使用居合斬。
+T CeruleanBadgeHouseG1VisitText: 想聽其他徽章的事，隨時再來找我吧。
+
+;;TEXTS
+CeruleanBadgeHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CERULEAN_CITY, 8
+	warp_event  3,  7, CERULEAN_CITY, 8
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeruleanBadgeHouseG1ManScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

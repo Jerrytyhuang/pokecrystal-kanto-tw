@@ -862,6 +862,23 @@ ROUTE3_PLAN = [
 ]
 
 
+def route3_back_to_pewter_heal():
+    """Walk back west to the Pewter Pokecenter, heal, and return to Route 3 (input only)."""
+    log(f"low HP/PP {party()[1]}/{party()[2]}: back to Pewter to heal")
+    for _ in range(4):
+        if v.loc()[0:2] == key("PEWTER_CITY"):
+            break
+        p1.walk_off_robust("W", tries=6)
+    need(v.wait_map(*key("PEWTER_CITY"), timeout=300), f"back to pewter, at {v.loc()}")
+    v.tick(60)
+    enter_door(13, 25, "PEWTER_POKECENTER_1F")
+    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    v.walk_to(34, 17)
+    push_until_map("right", "ROUTE_3", tries=10)
+    need(v.wait_map(*key("ROUTE_3"), timeout=600), f"route 3 again, at {v.loc()}")
+    v.tick(60)
+
+
 def seg2_route3():
     """Round 1 east of Pewter: Route 3 (8 Yellow trainers), Mt. Moon (no Silver), Route 4 lass."""
     load("s18_brock")
@@ -880,8 +897,8 @@ def seg2_route3():
     v.shot("s3_route3_arrive")
     nlog0 = len(STATS.get("trainer_log", []))
     for x, y, ev, n, mon, lvl in ROUTE3_PLAN:
-        if party()[1] * 2 < party()[2]:
-            log("low HP: continuing anyway (trainers are L9-14)")
+        if need_heal(0.5):
+            route3_back_to_pewter_heal()
         for _try in range(3):
             ok = interact(x, y, tag=f"route3 trainer {x},{y}")
             if p1.event_set(ev):

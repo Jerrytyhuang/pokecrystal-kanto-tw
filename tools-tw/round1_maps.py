@@ -67,9 +67,11 @@ def main():
             _, src, ts = e["tiles"].split(":")
             w, h = None, None
             at.append(f'DEF {L}_Blocks EQUS "{src}_Blocks"')
-            srcconst = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", "_", src).upper()
-            m = re.search(rf"map_const (\w+),\s*(\d+),\s*(\d+)", mc[mc.find(f"map_const {srcconst},"):])
-            w, h = int(m.group(2)), int(m.group(3))
+            key = src.upper()
+            dims = [(int(a), int(b)) for c, a, b in re.findall(r"map_const (\w+),\s*(\d+),\s*(\d+)", mc)
+                    if c.replace("_", "") == key]
+            assert len(dims) == 1, (src, dims)
+            w, h = dims[0]
         hdr = f"\tmap {L}, {ts}, {e['env']}, {e['lm']}, {e['mus']}, {e['kind'] == 'variant' and e['env'] in ('CAVE', 'DUNGEON') and 'TRUE' or 'FALSE'}, {e['pal']}, {e['fish']}"
         if e["env"] in ("CAVE", "DUNGEON") or "GYM" in C:
             hdr = hdr.replace(", FALSE, PALETTE", ", TRUE, PALETTE")

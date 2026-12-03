@@ -1,0 +1,152 @@
+; Cerulean Gym, Gen 1 layout and Misty (round 1). Gen 1 TM11 keeps its number: Crystal's TM11
+; (Sunny Day), as with Brock's TM34. Rematch tiers MISTY_REMATCH1..8 (tools-tw/gen_rematch.py).
+	object_const_def
+
+CeruleanGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CeruleanGymG1MistyScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_MISTY_G1
+	iftrue .Beaten
+	writetext CeruleanGymG1MistyIntroText
+	waitbutton
+	closetext
+	winlosstext CeruleanGymG1MistyWinText, 0
+	loadtrainer MISTY, MISTY_GEN1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_MISTY_G1
+	setevent EVENT_BEAT_CERULEAN_GYM_TRAINER_0
+	setevent EVENT_BEAT_CERULEAN_GYM_TRAINER_1
+	opentext
+	writetext CeruleanGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_CASCADEBADGE
+	writetext CeruleanGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM11_MISTY
+	iffalse .GiveTM
+	writetext CeruleanGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext CeruleanGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext CeruleanGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	ifequal 6, .Tier6
+	ifequal 5, .Tier5
+	ifequal 4, .Tier4
+	ifequal 3, .Tier3
+	ifequal 2, .Tier2
+	loadtrainer MISTY, MISTY_REMATCH1
+	sjump .Fight
+.Tier2:
+	loadtrainer MISTY, MISTY_REMATCH2
+	sjump .Fight
+.Tier3:
+	loadtrainer MISTY, MISTY_REMATCH3
+	sjump .Fight
+.Tier4:
+	loadtrainer MISTY, MISTY_REMATCH4
+	sjump .Fight
+.Tier5:
+	loadtrainer MISTY, MISTY_REMATCH5
+	sjump .Fight
+.Tier6:
+	loadtrainer MISTY, MISTY_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer MISTY, MISTY_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer MISTY, MISTY_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext CeruleanGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext CeruleanGymG1RematchDeclineText
+	waitbutton
+	closetext
+	end
+
+.GiveTM:
+	verbosegiveitem TM_SUNNY_DAY
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM11_MISTY
+	writetext CeruleanGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext CeruleanGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+TRAINER TrainerPicnickerCeruleanGymG1 PICNICKER PICNICKER_CERULEAN_GYM_G1 EVENT_BEAT_CERULEAN_GYM_TRAINER_0: 對付你，我一個人就綽綽有餘了！|小霞可以等一等！ || 你把我打垮了！ || 你得多和其他訓練家對戰，才知道自己真正的實力。
+TRAINER TrainerSwimmerMCeruleanGymG1 SWIMMERM SWIMMERM_CERULEAN_GYM_G1 EVENT_BEAT_CERULEAN_GYM_TRAINER_1: 嘩啦！|我是第一個！上吧！ || 怎麼可能！ || 小霞會越來越強的！|她才不會輸給你這種人！
+
+CeruleanGymG1GuideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_MISTY_G1
+	iftrue .won
+	writetext CeruleanGymG1GuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext CeruleanGymG1GuideWonText
+	waitbutton
+	closetext
+	end
+
+T CeruleanGymG1MistyIntroText: 嗨，你是新面孔吧！|你對寶可夢有什麼方針？你的作風是什麼？|我的方針就是用水屬性寶可夢全力進攻！|世界知名的美少女小霞，就是你的對手！|準備好了嗎，小可愛？
+T! CeruleanGymG1MistyWinText: 真不敢相信我輸了！|好吧！|就把藍色徽章給你，證明你打贏了我！
+T CeruleanGymG1ReceivedBadgeText: <PLAYER>得到了/藍色徽章！
+T CeruleanGymG1BadgeInfoText: 有了藍色徽章，等級30以下的寶可夢都會聽你的話！|就連交換來的寶可夢也一樣！|而且，現在你隨時都能使用居合斬了！|居合斬可以砍掉小樹，開出新的道路！|我最喜歡的招式學習器也送給你吧！
+T CeruleanGymG1TMExplanationText: 學習器１１是大晴天！|能讓陽光變強，提升火屬性招式的威力！
+T CeruleanGymG1NoRoomText: 你最好先整理一下包包！
+T CeruleanGymG1RematchAskText: 又是你啊！|我的寶可夢也變強了。|要再比一場嗎？
+T CeruleanGymG1RematchAcceptText: 好！這次我可不會手下留情！
+T! CeruleanGymG1RematchWinText: 你果然很強！
+T CeruleanGymG1RematchAfterText: 真是場好對戰！隨時再來挑戰！
+T CeruleanGymG1RematchDeclineText: 下次再來挑戰吧！
+T CeruleanGymG1GuideText: 喲！未來的冠軍！|給你一點建議！|館主小霞是使用水屬性寶可夢的高手！|你可以用草屬性寶可夢吸乾牠們的水！|或是用電擊電暈牠們！
+T CeruleanGymG1GuideWonText: 你打贏小霞了！我就說吧！|你和我，真是絕佳的組合！
+
+;;TEXTS
+CeruleanGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 13, CERULEAN_CITY, 4
+	warp_event  5, 13, CERULEAN_CITY, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  2, SPRITE_MISTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeruleanGymG1MistyScript, -1
+	object_event  2,  3, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerPicnickerCeruleanGymG1, -1
+	object_event  8,  7, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSwimmerMCeruleanGymG1, -1
+	object_event  7, 10, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeruleanGymG1GuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

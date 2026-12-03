@@ -20,10 +20,12 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXEMPT = re.compile(r"BROCK_REMATCH\d")
+EXEMPT = re.compile(r"[A-Z_]+_REMATCH\d")
 CLASS_TO_YELLOW = {
     "BUG_CATCHER": "BugCatcherData", "YOUNGSTER": "YoungsterData", "LASS": "LassData",
     "CAMPER": "JrTrainerMData", "RIVAL1": "Rival1Data", "BROCK": "BrockData",
+    "MISTY": "MistyData", "PICNICKER": "JrTrainerFData", "SWIMMERM": "SwimmerData",
+    "HIKER": "HikerData", "SUPER_NERD": "SuperNerdData", "GRUNTM": "RocketData", "EXECUTIVEM": "RocketData",
 }
 
 

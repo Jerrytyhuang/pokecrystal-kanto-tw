@@ -1091,3 +1091,20 @@ PewterMuseum1F_Blocks:
 PewterMuseum2F_Blocks:
 	INCBIN "maps/gen1/PewterMuseum2F.blk"
 
+; r1maps begin
+SECTION "R1 Map Blocks", ROMX
+CeruleanCityGen1_Blocks:
+	INCBIN "maps/gen1/CeruleanCityGen1.blk"
+
+Route24Gen1_Blocks:
+	INCBIN "maps/gen1/Route24Gen1.blk"
+
+Route25Gen1_Blocks:
+	INCBIN "maps/gen1/Route25Gen1.blk"
+
+CeruleanGymGen1_Blocks:
+	INCBIN "maps/gen1/CeruleanGymGen1.blk"
+
+CeruleanTrashedHouseGen1_Blocks:
+	INCBIN "maps/gen1/CeruleanTrashedHouseGen1.blk"
+; r1maps end

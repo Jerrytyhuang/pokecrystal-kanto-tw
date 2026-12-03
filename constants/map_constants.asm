@@ -217,6 +217,9 @@ ENDM
 	map_const ROUTE_24,                                    10,  9 ; 15
 	map_const ROUTE_25,                                    30,  9 ; 16
 	map_const CERULEAN_CITY,                               20, 18 ; 17
+	; r1maps begin CERULEAN
+	map_const CERULEAN_BIKE_SHOP_G1, 4, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup AZALEA                                               ;  8
@@ -539,3 +542,15 @@ ENDM
 	era_variant_const ROUTE_22_ERA1,       ROUTE_22,      20,  9
 	era_variant_const ROUTE_3_ERA1,        ROUTE_3,       30,  9
 	era_variant_const ROUTE_4_ERA1,        ROUTE_4,       20,  9
+; r1maps begin
+	era_variant_const CERULEAN_CITY_GEN1, CERULEAN_CITY, 20, 18
+	era_variant_const ROUTE_24_GEN1, ROUTE_24, 10, 18
+	era_variant_const ROUTE_25_GEN1, ROUTE_25, 30, 9
+	era_variant_const CERULEAN_GYM_GEN1, CERULEAN_GYM, 5, 7
+	era_variant_const CERULEAN_TRASHED_HOUSE_GEN1, CERULEAN_POLICE_STATION, 4, 4
+	era_variant_const CERULEAN_MELANIES_HOUSE_ERA1, CERULEAN_TRADE_SPEECH_HOUSE, 4, 4
+	era_variant_const CERULEAN_BADGE_HOUSE_ERA1, CERULEAN_GYM_BADGE_SPEECH_HOUSE, 4, 4
+	era_variant_const CERULEAN_POKECENTER_1F_ERA1, CERULEAN_POKECENTER_1F, 5, 4
+	era_variant_const CERULEAN_MART_ERA1, CERULEAN_MART, 6, 4
+	era_variant_const BILLS_HOUSE_ERA1, BILLS_HOUSE, 4, 4
+; r1maps end
