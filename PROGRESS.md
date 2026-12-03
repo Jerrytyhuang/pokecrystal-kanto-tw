@@ -40,7 +40,13 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 5. Pokémon Tower, Snorlax, Routes 11-18, Cycling Road, Fuchsia (Safari, Surf, Strength), Koga — TODO
 6. Saffron (Silph Co., rival, Dojo), Sabrina — TODO
 7. Routes 19-21, Seafoam, Cinnabar (Mansion, Secret Key, lab), Blaine — TODO
-8. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
+8. Follower Pikachu like Yellow (added 12:27): talking to it shows the emotion picture box with its
+   animation and plays a mood-dependent cry; happiness/mood logic recreated from pret pokeyellow
+   (no SnDream/TomJinW code), state kept PKHeX-clean — TODO
+9. Yellow Pikachu PCM voice samples ported from pret pokeyellow audio source (not a ROM), played on
+   interaction by mood, optionally as Pikachu's battle cry. PCM is large: Plan A (strip mobile) before
+   any 4 MB decision (which needs the owner) — TODO
+10. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
 
 ## Tools added this milestone
 - `tools-tw/round1_maps.py` + `round1_maps.txt`: registers maps (era variants / new ids, headers,
