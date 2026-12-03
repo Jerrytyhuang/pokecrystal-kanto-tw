@@ -154,9 +154,13 @@ def exp_text_check():
     if [x.replace("▼", " ") for x in t0] != [x.replace("▼", " ") for x in t1] and "經驗值！" in "".join(t0) and "經驗值！" in "".join(t1):
         v.shot("fail_exp_jitter")
         v.fail(f"EXP text changed between settled frames: {t0} vs {t1}")
-    if p1.orphans() or p1.clipped():
+    # only the text box (rows 12-17): the status box at mid-screen uses HUD tiles
+    # the orphan detector does not treat as glyphs (e.g. the HP bar next to 皮皮).
+    box_orphans = [o for o in p1.orphans() if o[1] >= 12]
+    box_clipped = [c for c in p1.clipped() if c[1] >= 12]
+    if box_orphans or box_clipped:
         v.shot("fail_exp_stray")
-        v.fail(f"stray/clipped tiles during EXP text: {p1.orphans()[:4]} {p1.clipped()[:4]}")
+        v.fail(f"stray/clipped tiles during EXP text: {box_orphans[:4]} {box_clipped[:4]}")
 
 
 def fight_battle(timeout=40000, allow_loss=False):
