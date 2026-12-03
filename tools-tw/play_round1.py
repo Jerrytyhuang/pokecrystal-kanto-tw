@@ -12,7 +12,7 @@ else:
 SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
             "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge",
             "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender",
-            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika"]
+            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika", "seg10_to_lavender", "seg10_tower"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -1149,6 +1149,125 @@ def seg9_erika():
     need(p1.event_set("EVENT_GOT_TM21_ERIKA_G1"), "TM21 from Erika")
     v.shot("r1_erika_badge")
     save("s38_erika")
+
+
+
+TOWER_TRAINERS = {
+    "POKEMON_TOWER_3F_G1": [(12, 3, "MEDIUM_TOWER3_G1A", "EVENT_BEAT_TOWER3_TRAINER_0_G1"),
+                            (9, 8, "MEDIUM_TOWER3_G1B", "EVENT_BEAT_TOWER3_TRAINER_1_G1"),
+                            (10, 13, "MEDIUM_TOWER3_G1C", "EVENT_BEAT_TOWER3_TRAINER_2_G1")],
+    "POKEMON_TOWER_4F_G1": [(5, 10, "MEDIUM_TOWER4_G1A", "EVENT_BEAT_TOWER4_TRAINER_0_G1"),
+                            (15, 7, "MEDIUM_TOWER4_G1B", "EVENT_BEAT_TOWER4_TRAINER_1_G1"),
+                            (14, 12, "MEDIUM_TOWER4_G1C", "EVENT_BEAT_TOWER4_TRAINER_2_G1")],
+    "POKEMON_TOWER_5F_G1": [(17, 7, "MEDIUM_TOWER5_G1A", "EVENT_BEAT_TOWER5_TRAINER_0_G1"),
+                            (14, 3, "MEDIUM_TOWER5_G1B", "EVENT_BEAT_TOWER5_TRAINER_1_G1"),
+                            (6, 10, "MEDIUM_TOWER5_G1C", "EVENT_BEAT_TOWER5_TRAINER_2_G1"),
+                            (9, 16, "MEDIUM_TOWER5_G1D", "EVENT_BEAT_TOWER5_TRAINER_3_G1")],
+    "POKEMON_TOWER_6F_G1": [(12, 10, "MEDIUM_TOWER6_G1A", "EVENT_BEAT_TOWER6_TRAINER_0_G1"),
+                            (9, 5, "MEDIUM_TOWER6_G1B", "EVENT_BEAT_TOWER6_TRAINER_1_G1"),
+                            (16, 5, "MEDIUM_TOWER6_G1C", "EVENT_BEAT_TOWER6_TRAINER_2_G1")],
+}
+
+
+def tower_floor(const):
+    for x, y, tconst, flag in TOWER_TRAINERS.get(const, []):
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.6)
+        fight_trainer(x, y, tconst, flag, f"tower {tconst}")
+
+
+def seg10_to_lavender():
+    """Celadon -> Route 7 -> Underground Path -> Route 8 -> Lavender."""
+    load("s38_erika")
+    v.walk_to(4, 16, timeout_repath=8)
+    need(push_until_map("down", "CELADON_CITY", tries=4), f"leave celadon gym, at {where()}")
+    v.tick(40)
+    p1.walk_off_robust("E", tries=8)
+    need(v.wait_map(*key("ROUTE_7"), timeout=300), f"route 7, at {v.loc()}")
+    v.tick(40)
+    take_warp(5, 13, "UNDERGROUND_PATH_ROUTE_7_G1", approach=((0, 1, "up"),))
+    take_warp(4, 4, "UNDERGROUND_PATH_WEST_EAST_G1")
+    take_warp(47, 2, "UNDERGROUND_PATH_ROUTE_8_G1")
+    exit_bottom("ROUTE_8", xs=(3, 4))
+    p1.walk_off_robust("E", tries=8)
+    need(v.wait_map(*key("LAVENDER_TOWN"), timeout=300), f"lavender, at {v.loc()}")
+    v.tick(40)
+    follower_present("lavender")
+    enter_door(3, 5, "LAVENDER_POKECENTER_1F")
+    heal_at_center("LAVENDER_POKECENTER_1F", "LAVENDER_TOWN")
+    save("s39_lavender2")
+
+
+def seg10_tower():
+    """Pokemon Tower: rival on 2F, channelers 3F-6F, purified zone, Marowak (Silph Scope),
+    Jessie & James on 7F, Mr. Fuji -> Poke Flute."""
+    load("s39_lavender2")
+    enter_door(14, 5, "POKEMON_TOWER_1F_G1")
+    v.shot("r1_tower_1f")
+    take_warp(18, 9, "POKEMON_TOWER_2F_G1", approach=((-1, 0, "right"),))
+    n = len(STATS.get("trainer_log", []))
+    v.walk_to(14, 6, timeout_repath=6)
+    for _ in range(100):
+        if v.in_battle() or p1.event_set("EVENT_BEAT_TOWER_RIVAL_G1"):
+            break
+        mash_text(max_frames=200, tag="tower rival")
+    if v.in_battle():
+        fight_battle()
+    mash_text(tag="tower rival")
+    v.tick(200)
+    got = battles_since(n)
+    need(got and got[0] == expect("RIVAL1_TOWER_G1"), f"tower rival party {got}")
+    v.shot("r1_tower_rival_after")
+    take_warp(3, 9, "POKEMON_TOWER_3F_G1", approach=((1, 0, "left"),))
+    tower_floor("POKEMON_TOWER_3F_G1")
+    take_warp(18, 9, "POKEMON_TOWER_4F_G1", approach=((-1, 0, "right"),))
+    tower_floor("POKEMON_TOWER_4F_G1")
+    take_warp(3, 9, "POKEMON_TOWER_5F_G1", approach=((1, 0, "left"),))
+    tower_floor("POKEMON_TOWER_5F_G1")
+    v.walk_to(10, 8, timeout_repath=6)
+    mash_text(tag="purified zone")
+    v.tick(120)
+    lv, hp, mhp, _, pp = party()
+    need(hp == mhp, f"purified zone heal {hp}/{mhp}")
+    v.shot("r1_tower_purified")
+    take_warp(18, 9, "POKEMON_TOWER_6F_G1", approach=((-1, 0, "right"),))
+    tower_floor("POKEMON_TOWER_6F_G1")
+    s2.use_healing_items(0.9)
+    v.walk_to(10, 15, timeout_repath=6)
+    v.hold("down", 4); v.tick(30)
+    for _ in range(100):
+        if v.in_battle():
+            break
+        mash_text(max_frames=200, tag="marowak")
+    if v.in_battle():
+        v.shot("r1_tower_marowak")
+        fight_battle()
+    mash_text(tag="marowak")
+    need(p1.event_set("EVENT_BEAT_GHOST_MAROWAK_G1"), "Marowak's soul calmed")
+    take_warp(9, 16, "POKEMON_TOWER_7F_G1", approach=((1, 0, "left"),))
+    n = len(STATS.get("trainer_log", []))
+    v.walk_to(10, 13, timeout_repath=6)
+    v.hold("up", 4)
+    for _ in range(100):
+        if v.in_battle() or p1.event_set("EVENT_BEAT_TOWER_JESSIE_JAMES_G1"):
+            break
+        mash_text(max_frames=200, tag="tower jj")
+    if v.in_battle():
+        fight_battle()
+    mash_text(tag="tower jj")
+    got = battles_since(n)
+    need(got and got[0] == expect("JESSIE_JAMES_TOWER"), f"tower Jessie & James party {got}")
+    v.shot("r1_tower_jj_after")
+    interact(10, 3, tag="mr fuji")
+    mash_text(tag="mr fuji")
+    need(v.wait_map(*key("MR_FUJIS_HOUSE"), timeout=600), f"warped to Fuji's house, at {v.loc()}")
+    v.tick(60)
+    interact(3, 1, tag="fuji flute")
+    mash_text(tag="fuji flute")
+    need(p1.event_set("EVENT_GOT_POKE_FLUTE_G1"), "got the Poke Flute")
+    v.shot("r1_poke_flute")
+    save("s40_poke_flute")
 
 
 if __name__ == "__main__":
