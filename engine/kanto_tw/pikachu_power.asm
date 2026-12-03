@@ -179,12 +179,12 @@ PikachuPowerScaleHPIn:
 	ret
 
 PikachuPowerHPToParty::
-; Called after UpdateBattleMon copied wBattleMonHP into party mon [a]. a = party index. If wBattleMon is the boosted own Pikachu and party mon [a] is that Pikachu,
-; party HP = ceil(battle HP * party max / battle max).
+; Called after UpdateBattleMon copied wBattleMonHP into the party mon whose index is in e. If wBattleMon is the boosted own Pikachu and party mon [a] is that Pikachu,
+; party HP = ceil(battle HP * party max / battle max). Party index in e (farcall eats a).
 	push bc
 	push de
 	push hl
-	ld c, a
+	ld c, e
 	ld a, [wBattleMonSpecies]
 	cp PIKACHU
 	jr nz, .done

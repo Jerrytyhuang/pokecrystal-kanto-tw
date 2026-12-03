@@ -105,6 +105,7 @@ UpdateBattleMon::
 	ld bc, wBattleMonMaxHP - wBattleMonLevel
 	call CopyBytes
 	pop af
+	ld e, a ; farcall clobbers a
 	farcall PikachuPowerHPToParty ; Kanto TW: boosted Pikachu HP back to party scale
 	ret
 
