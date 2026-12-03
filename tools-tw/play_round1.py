@@ -10,7 +10,8 @@ if len(sys.argv) > 1 and sys.argv[1] == "--list":
 else:
     SEG_ONLY = False
 SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
-            "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge"]
+            "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge",
+            "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -667,6 +668,147 @@ def seg5_surge():
     need(s2.M(v.addr("wPartyCount")) == n0 + 1, "Squirtle joined the party")
     v.shot("r1_jenny_squirtle")
     save("s29_surge")
+
+
+# --- segment 3: Routes 9/10 -> Rock Tunnel -> Lavender ---------------------------
+
+def seg6_to_route9():
+    """Vermilion -> Route 6 -> Underground Path -> Route 5 -> Cerulean; Cut the tree to Route 9."""
+    load("s29_surge")
+    p1.walk_off_robust("N", tries=8)
+    need(v.wait_map(*key("ROUTE_6"), timeout=300), f"route 6, at {v.loc()}")
+    v.tick(40)
+    enter_door(17, 13, "ROUTE_6_UNDERGROUND_PATH_ENTRANCE")
+    take_warp(4, 3, "UNDERGROUND_PATH")
+    take_warp(3, 2, "ROUTE_5_UNDERGROUND_PATH_ENTRANCE", approach=((0, 1, "up"),))
+    exit_bottom("ROUTE_5", xs=(3, 4))
+    follower_present("route 5")
+    p1.walk_off_robust("N", tries=8)
+    need(v.wait_map(*key("CERULEAN_CITY"), timeout=300), f"cerulean, at {v.loc()}")
+    v.tick(40)
+    heal_cerulean(None)
+    interact(19, 28, tag="cerulean cut tree")
+    v.tick(60)
+    v.shot("r1_cerulean_cut")
+    p1.walk_off_robust("E", tries=8)
+    need(v.wait_map(*key("ROUTE_9"), timeout=300), f"route 9, at {v.loc()}")
+    v.tick(40)
+    follower_present("route 9")
+    v.shot("r1_route9_arrive")
+    save("s30_route9")
+
+
+R9_TRAINERS = [  # west to east
+    (13, 10, "PICNICKER_R9_G1A", "EVENT_BEAT_R9_TRAINER_0"),
+    (16, 15, "HIKER_R9_G1A", "EVENT_BEAT_R9_TRAINER_4"),
+    (22, 2, "BUG_CATCHER_R9_G1A", "EVENT_BEAT_R9_TRAINER_6"),
+    (24, 7, "YOUNGSTER_R9_G1", "EVENT_BEAT_R9_TRAINER_1"),
+    (31, 7, "CAMPER_R9_G1", "EVENT_BEAT_R9_TRAINER_2"),
+    (40, 8, "BUG_CATCHER_R9_G1B", "EVENT_BEAT_R9_TRAINER_8"),
+    (43, 3, "HIKER_R9_G1B", "EVENT_BEAT_R9_TRAINER_5"),
+    (45, 15, "HIKER_R9_G1C", "EVENT_BEAT_R9_TRAINER_7"),
+    (48, 8, "PICNICKER_R9_G1B", "EVENT_BEAT_R9_TRAINER_3"),
+]
+
+
+def seg6_route9():
+    """Route 9: nine Yellow trainers, TM30; Route 10 north: picnicker, Pokecenter."""
+    load("s30_route9")
+    interact(25, 7, tag="route9 sign")
+    for x, y, const, flag in R9_TRAINERS:
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.5)
+        fight_trainer(x, y, const, flag, f"route9 {const}")
+    interact(10, 15, tag="route9 tm30")
+    log(f"route9 TM30 picked: {p1.event_set('EVENT_R9_ITEM_0')}")
+    p1.walk_off_robust("E", tries=8)
+    need(v.wait_map(*key("ROUTE_10_NORTH"), timeout=300), f"route 10, at {v.loc()}")
+    v.tick(40)
+    follower_present("route 10")
+    v.shot("r1_route10_arrive")
+    if not p1.event_set("EVENT_BEAT_R10_TRAINER_3"):
+        s2.use_healing_items(0.5)
+        fight_trainer(7, 25, "PICNICKER_R10_G1A", "EVENT_BEAT_R10_TRAINER_3", "route10 picnicker north")
+    interact(12, 19, tag="route10 pokecenter sign")
+    enter_door(11, 19, "ROUTE_10_POKECENTER_1F")
+    v.shot("r1_route10_center")
+    heal_at_center("ROUTE_10_POKECENTER_1F", "ROUTE_10_NORTH")
+    save("s31_route10")
+
+
+RT_PATH = [  # (map const, trainers to fight on the way, warp to take, destination)
+    ("ROCK_TUNNEL_1F", [(23, 8, "POKEMANIAC_RT1F_G1", "EVENT_BEAT_RT1F_TRAINER_3")], (37, 3), "ROCK_TUNNEL_B1F"),
+    ("ROCK_TUNNEL_B1F", [(33, 5, "HIKER_RTB1F_G1C", "EVENT_BEAT_RTB1F_TRAINER_6"),
+                         (30, 10, "HIKER_RTB1F_G1B", "EVENT_BEAT_RTB1F_TRAINER_4"),
+                         (11, 13, "PICNICKER_RTB1F_G1A", "EVENT_BEAT_RTB1F_TRAINER_0"),
+                         (6, 10, "HIKER_RTB1F_G1A", "EVENT_BEAT_RTB1F_TRAINER_1"),
+                         (3, 5, "POKEMANIAC_RTB1F_G1A", "EVENT_BEAT_RTB1F_TRAINER_2")], (3, 3), "ROCK_TUNNEL_1F"),
+    ("ROCK_TUNNEL_1F", [(37, 21, "PICNICKER_RT1F_G1A", "EVENT_BEAT_RT1F_TRAINER_4"),
+                        (32, 24, "PICNICKER_RT1F_G1C", "EVENT_BEAT_RT1F_TRAINER_6"),
+                        (22, 24, "PICNICKER_RT1F_G1B", "EVENT_BEAT_RT1F_TRAINER_5")], (15, 33), "ROUTE_10_NORTH"),
+]
+
+
+def seg6_rock_tunnel():
+    """Rock Tunnel (lit; no Flash needed in round 1): 1F -> B1F -> 1F, Yellow trainers, out to Route 10 south."""
+    load("s31_route10")
+    interact(7, 19, tag="rock tunnel sign")
+    take_warp(8, 17, "ROCK_TUNNEL_1F", approach=((0, 1, "up"),))
+    v.shot("r1_rock_tunnel_1f")
+    for mconst, trainers, (wx, wy), dest in RT_PATH:
+        need(where()[0] == key(mconst), f"in {mconst}, at {where()}")
+        for x, y, const, flag in trainers:
+            if p1.event_set(flag):
+                continue
+            s2.use_healing_items(0.5)
+            fight_trainer(x, y, const, flag, f"rock tunnel {const}")
+        s2.use_healing_items(0.4)
+        take_warp(wx, wy, dest)
+        v.shot(f"r1_rock_tunnel_to_{dest.lower()}")
+    need(where()[0] == key("ROUTE_10_NORTH") and where()[2] > 40, f"out of Rock Tunnel south, at {where()}")
+    save("s32_rock_tunnel")
+
+
+R10S_TRAINERS = [
+    (7, 54, "PICNICKER_R10_G1B", "EVENT_BEAT_R10_TRAINER_5"),
+    (3, 57, "HIKER_R10_G1A", "EVENT_BEAT_R10_TRAINER_1"),
+    (10, 44, "POKEMANIAC_R10_G1A", "EVENT_BEAT_R10_TRAINER_0"),
+    (3, 61, "HIKER_R10_G1B", "EVENT_BEAT_R10_TRAINER_4"),
+    (14, 64, "POKEMANIAC_R10_G1B", "EVENT_BEAT_R10_TRAINER_2"),
+]
+
+
+def seg6_lavender():
+    """Route 10 south trainers, Lavender Town and its interiors."""
+    load("s32_rock_tunnel")
+    for x, y, const, flag in R10S_TRAINERS:
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.5)
+        fight_trainer(x, y, const, flag, f"route10 {const}")
+    p1.walk_off_robust("S", tries=8)
+    need(v.wait_map(*key("LAVENDER_TOWN"), timeout=300), f"lavender, at {v.loc()}")
+    v.tick(60)
+    follower_present("lavender")
+    v.shot("r1_lavender_arrive")
+    for x, y, tag in ((11, 9, "lavender sign"), (9, 3, "silph scope sign"), (17, 7, "tower sign")):
+        interact(x, y, tag=tag)
+    interact(9, 10, tag="lavender cooltrainer")
+    enter_door(3, 5, "LAVENDER_POKECENTER_1F")
+    v.shot("r1_lavender_center")
+    heal_at_center("LAVENDER_POKECENTER_1F", "LAVENDER_TOWN")
+    enter_door(15, 13, "LAVENDER_MART")
+    v.shot("r1_lavender_mart")
+    exit_bottom("LAVENDER_TOWN")
+    enter_door(3, 13, "LAVENDER_SPEECH_HOUSE")
+    v.shot("r1_lavender_cubone_house")
+    exit_bottom("LAVENDER_TOWN")
+    enter_door(7, 13, "LAVENDER_NAME_RATER")
+    v.shot("r1_name_rater")
+    exit_bottom("LAVENDER_TOWN")
+    v.shot("r1_lavender_done")
+    save("s33_lavender")
 
 
 if __name__ == "__main__":
