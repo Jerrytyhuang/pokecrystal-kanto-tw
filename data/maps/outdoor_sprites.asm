@@ -32,15 +32,18 @@ OutdoorSprites:
 	dw CherrygroveGroupSprites
 	assert_table_length NUM_MAP_GROUPS
 
-; Kept short on purpose: two $80-tile VRAM tables hold at most 20 twelve-tile sprites,
-; and any entry past that overwrote the player's tiles (tools-tw/check_sprite_capacity.py).
-; The follower Pikachu comes first so it lands in the first (walking-frame) table.
+; Shared by Pallet, Viridian, Pewter and Cerulean: Crystal does not RefreshSprites
+; on a map-group connection (MapSetupScript_Connection never calls LoadMapGraphics),
+; so a sprite that is only in the destination group's list is drawn with the player's
+; tiles (slot $00). These four groups are connected in the slice (Route 1, Route 2,
+; Route 3/4). Pikachu is first so it lands in the walking-frame table.
+; 19 entries + the player still fit (tools-tw/check_sprite_capacity.py).
 PalletGroupSprites:
 	db SPRITE_PIKACHU
 	db SPRITE_CLERK
+	db SPRITE_TEACHER
 	db SPRITE_YOUNGSTER
 	db SPRITE_FISHER
-	db SPRITE_TEACHER
 	db SPRITE_OAK
 	db SPRITE_BLUE
 	db SPRITE_GRAMPS
@@ -48,69 +51,63 @@ PalletGroupSprites:
 	db SPRITE_LASS
 	db SPRITE_SUPER_NERD
 	db SPRITE_COOLTRAINER_F
+	db SPRITE_COOLTRAINER_M
+	db SPRITE_POKEFAN_M
+	db SPRITE_ROCKET
+	db SPRITE_MISTY
+	db SPRITE_SLOWPOKE
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 	db 0
 	db 0
 	db 0
 	db 0
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
 
-; Kept short on purpose: two $80-tile VRAM tables hold at most 20 twelve-tile sprites,
-; and any entry past that overwrote the player's tiles (tools-tw/check_sprite_capacity.py).
-; The follower Pikachu comes first so it lands in the first (walking-frame) table.
 ViridianGroupSprites:
 	db SPRITE_PIKACHU
-	db SPRITE_LASS
+	db SPRITE_CLERK
+	db SPRITE_TEACHER
 	db SPRITE_YOUNGSTER
 	db SPRITE_FISHER
+	db SPRITE_OAK
+	db SPRITE_BLUE
 	db SPRITE_GRAMPS
 	db SPRITE_BUG_CATCHER
-	db SPRITE_BLUE
-	db SPRITE_OAK
+	db SPRITE_LASS
+	db SPRITE_SUPER_NERD
 	db SPRITE_COOLTRAINER_F
 	db SPRITE_COOLTRAINER_M
-	db SPRITE_SUPER_NERD
+	db SPRITE_POKEFAN_M
+	db SPRITE_ROCKET
+	db SPRITE_MISTY
+	db SPRITE_SLOWPOKE
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
 	db 0
 	db 0
 	db 0
 	db 0
 
-; Kept short on purpose: two $80-tile VRAM tables hold at most 20 twelve-tile sprites,
-; and any entry past that overwrote the player's tiles (tools-tw/check_sprite_capacity.py).
-; The follower Pikachu comes first so it lands in the first (walking-frame) table.
 PewterGroupSprites:
 	db SPRITE_PIKACHU
-	db SPRITE_COOLTRAINER_M
-	db SPRITE_COOLTRAINER_F
-	db SPRITE_SUPER_NERD
+	db SPRITE_CLERK
+	db SPRITE_TEACHER
 	db SPRITE_YOUNGSTER
 	db SPRITE_FISHER
-	db SPRITE_BUG_CATCHER
-	db SPRITE_GRAMPS
-	db SPRITE_LASS
+	db SPRITE_OAK
 	db SPRITE_BLUE
+	db SPRITE_GRAMPS
+	db SPRITE_BUG_CATCHER
+	db SPRITE_LASS
+	db SPRITE_SUPER_NERD
+	db SPRITE_COOLTRAINER_F
+	db SPRITE_COOLTRAINER_M
+	db SPRITE_POKEFAN_M
+	db SPRITE_ROCKET
+	db SPRITE_MISTY
+	db SPRITE_SLOWPOKE
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
 	db 0
 	db 0
 	db 0
@@ -143,32 +140,29 @@ CinnabarGroupSprites:
 
 CeruleanGroupSprites:
 	db SPRITE_PIKACHU
-	db SPRITE_COOLTRAINER_M
+	db SPRITE_CLERK
+	db SPRITE_TEACHER
+	db SPRITE_YOUNGSTER
+	db SPRITE_FISHER
+	db SPRITE_OAK
+	db SPRITE_BLUE
+	db SPRITE_GRAMPS
+	db SPRITE_BUG_CATCHER
+	db SPRITE_LASS
 	db SPRITE_SUPER_NERD
 	db SPRITE_COOLTRAINER_F
-	db SPRITE_FISHER
-	db SPRITE_YOUNGSTER
-	db SPRITE_LASS
+	db SPRITE_COOLTRAINER_M
 	db SPRITE_POKEFAN_M
 	db SPRITE_ROCKET
 	db SPRITE_MISTY
-	db SPRITE_POKE_BALL
 	db SPRITE_SLOWPOKE
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
-	db 0
+	db SPRITE_POKE_BALL
+	db SPRITE_FRUIT_TREE
 	db 0
 	db 0
 	db 0
 	db 0
 
-; Kept short: the vanilla 23-entry list left no slot for the follower, so on
-; Route 4 (this group) Pikachu was drawn with the player's tiles (slot $00).
-; Pikachu is first so it lands in the walking-frame table.
 SaffronGroupSprites:
 	db SPRITE_SUICUNE
 	db SPRITE_SILVER_TROPHY
