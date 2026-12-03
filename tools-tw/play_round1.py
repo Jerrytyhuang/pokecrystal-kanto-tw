@@ -70,6 +70,15 @@ def fight_trainer(x, y, const, flag, tag):
     need(p1.event_set(flag), f"{tag} beaten ({flag})")
 
 
+def follower_present(tag):
+    """The Pikachu follower must have an object struct and be linked to the player after
+    every map change (a missing follower once corrupted the player's own sprite)."""
+    v.tick(20)
+    ff = pb.memory[v.addr("wObjectFollow_Follower")]
+    need(ff not in (0, 0xff), f"follower Pikachu present after {tag} (follow index {ff}) at {where()}")
+    STATS["follower_present"] = STATS.get("follower_present", 0) + 1
+
+
 def take_warp(x, y, dest, approach=None):
     """Step onto warp tile (x, y) from a free neighbour and wait for dest map."""
     sides = approach or ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left"))
@@ -80,6 +89,8 @@ def take_warp(x, y, dest, approach=None):
             continue
         if push_until_map(face, dest, tries=3):
             v.tick(40)
+            if not v.in_battle():
+                follower_present(f"warp to {dest}")
             return True
     v.fail(f"warp {x},{y} -> {dest}, at {where()}")
 
@@ -119,6 +130,7 @@ def seg3_mtmoon():
     """Gen 1 Mt. Moon: 1F trainers, B1F, B2F (Rockets, Super Nerd, fossil, Jessie & James), exit to Route 4."""
     load("s20_route3_done")
     enter_door(52, 1, "MOUNT_MOON", below=True)
+    follower_present("entering Mt. Moon")
     v.tick(90)
     need(not v.in_battle(), "no ambush on entering Mt. Moon")
     v.shot("r1_mtmoon_1f")

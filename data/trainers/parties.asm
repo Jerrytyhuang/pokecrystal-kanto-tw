@@ -338,6 +338,13 @@ LtSurgeGroup:
 	db 46, ELECTABUZZ, QUICK_ATTACK, THUNDERPUNCH, LIGHT_SCREEN, THUNDER
 	db -1 ; end
 
+	; yellow LtSurgeData 1
+	db "馬志士@", TRAINERTYPE_MOVES
+	db 28, RAICHU,     THUNDERBOLT, MEGA_PUNCH, MEGA_KICK, GROWL
+	db -1 ; end
+
+INCLUDE "data/trainers/generated/lt_surge_rematch.asm"
+
 ScientistGroup:
 	; SCIENTIST (1)
 	db "ROSS@", TRAINERTYPE_NORMAL

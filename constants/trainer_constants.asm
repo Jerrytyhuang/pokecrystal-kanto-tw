@@ -122,6 +122,15 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass LT_SURGE ; 13
 	const LT_SURGE1
+	const LT_SURGE_GEN1
+	const LT_SURGE_REMATCH1
+	const LT_SURGE_REMATCH2
+	const LT_SURGE_REMATCH3
+	const LT_SURGE_REMATCH4
+	const LT_SURGE_REMATCH5
+	const LT_SURGE_REMATCH6
+	const LT_SURGE_REMATCH7
+	const LT_SURGE_REMATCH8
 
 	trainerclass SCIENTIST ; 14
 	const ROSS

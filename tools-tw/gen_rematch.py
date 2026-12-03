@@ -29,7 +29,7 @@ KANTO_GEN1 = [
     ("GIOVANNI", [(50, "DUGTRIO"), (53, "PERSIAN"), (53, "NIDOQUEEN"), (55, "NIDOKING"), (55, "RHYDON")]),
 ]
 
-CNAME = {"BROCK": "小剛", "MISTY": "小霞"}
+CNAME = {"BROCK": "小剛", "MISTY": "小霞", "LT_SURGE": "馬志士"}
 
 def load_evos():
     txt = open(os.path.join(ROOT, "data/pokemon/evos_attacks.asm")).read()
