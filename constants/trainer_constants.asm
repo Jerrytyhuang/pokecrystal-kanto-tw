@@ -73,6 +73,7 @@ DEF KRIS EQU __trainer_class__
 	const RIVAL1_ROUTE22_G1
 	const RIVAL1_CERULEAN_G1
 	const RIVAL1_SS_ANNE_G1
+	const RIVAL1_TOWER_G1
 	; era1-gen end
 
 	trainerclass POKEMON_PROF ; a
@@ -718,6 +719,7 @@ DEF KRIS EQU __trainer_class__
 	const JESSIE_JAMES_MTMOON
 	const JESSIE_JAMES_HIDEOUT
 	const GIOVANNI_HIDEOUT
+	const JESSIE_JAMES_TOWER
 	; era1-gen end
 
 	trainerclass PSYCHIC_T ; 34
@@ -836,6 +838,21 @@ DEF KRIS EQU __trainer_class__
 	const ETHEL ; unused
 	const REBECCA
 	const DORIS
+	; era1-gen begin
+	const MEDIUM_TOWER3_G1A
+	const MEDIUM_TOWER3_G1B
+	const MEDIUM_TOWER3_G1C
+	const MEDIUM_TOWER4_G1A
+	const MEDIUM_TOWER4_G1B
+	const MEDIUM_TOWER4_G1C
+	const MEDIUM_TOWER5_G1A
+	const MEDIUM_TOWER5_G1B
+	const MEDIUM_TOWER5_G1C
+	const MEDIUM_TOWER5_G1D
+	const MEDIUM_TOWER6_G1A
+	const MEDIUM_TOWER6_G1B
+	const MEDIUM_TOWER6_G1C
+	; era1-gen end
 
 	trainerclass BOARDER ; 3a
 	const RONALD

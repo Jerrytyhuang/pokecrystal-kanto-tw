@@ -1869,3 +1869,23 @@
 	charmap "閘", $08, $59
 	charmap "頒", $08, $5a
 	charmap "骰", $08, $5b
+	charmap "吟", $08, $5c
+	charmap "呃", $08, $5d
+	charmap "呻", $08, $5e
+	charmap "嘻", $08, $5f
+	charmap "域", $08, $60
+	charmap "屍", $08, $61
+	charmap "悔", $08, $62
+	charmap "撫", $08, $63
+	charmap "救", $08, $64
+	charmap "松", $08, $65
+	charmap "殭", $08, $66
+	charmap "淚", $08, $67
+	charmap "測", $08, $68
+	charmap "祈", $08, $69
+	charmap "祟", $08, $6a
+	charmap "祭", $08, $6b
+	charmap "禱", $08, $6c
+	charmap "竹", $08, $6d
+	charmap "逝", $08, $6e
+	charmap "髮", $08, $6f

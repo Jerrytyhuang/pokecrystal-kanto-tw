@@ -27,6 +27,11 @@ TABLES = [  # (yellow file, crystal map const)
     ("RockTunnelB1F", "ROCK_TUNNEL_B1F"),
     ("Route7", "ROUTE_7"),
     ("Route8", "ROUTE_8"),
+    ("PokemonTower3F", "POKEMON_TOWER_3F_G1"),
+    ("PokemonTower4F", "POKEMON_TOWER_4F_G1"),
+    ("PokemonTower5F", "POKEMON_TOWER_5F_G1"),
+    ("PokemonTower6F", "POKEMON_TOWER_6F_G1"),
+    ("PokemonTower7F", "POKEMON_TOWER_7F_G1"),
 ]
 
 

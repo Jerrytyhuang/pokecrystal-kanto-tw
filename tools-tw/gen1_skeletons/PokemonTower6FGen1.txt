@@ -1,0 +1,70 @@
+; PokemonTower6F -> PokemonTower6FGen1  10x9 blocks
+warp ('18', '9', 'POKEMON_TOWER_5F', '2')
+warp ('9', '16', 'POKEMON_TOWER_7F', '1')
+obj ('12', '10', 'SPRITE_CHANNELER', 'STAY', 'RIGHT', 'TEXT_POKEMONTOWER6F_CHANNELER1', 'OPP_CHANNELER', '19')
+obj ('9', '5', 'SPRITE_CHANNELER', 'STAY', 'DOWN', 'TEXT_POKEMONTOWER6F_CHANNELER2', 'OPP_CHANNELER', '20')
+obj ('16', '5', 'SPRITE_CHANNELER', 'STAY', 'LEFT', 'TEXT_POKEMONTOWER6F_CHANNELER3', 'OPP_CHANNELER', '21')
+obj ('6', '8', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONTOWER6F_RARE_CANDY', 'RARE_CANDY')
+obj ('14', '14', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONTOWER6F_X_ACCURACY', 'X_ACCURACY')
+
+_PokemonTower6FGhostWasCubonesMotherText::
+	text "The GHOST was the"
+	line "restless soul of"
+	cont "CUBONE's mother!"
+	done
+
+_PokemonTower6FSoulWasCalmedText::
+	text "The mother's soul"
+	line "was calmed."
+
+	para "It departed to"
+	line "the afterlife!"
+	done
+
+_PokemonTower6FChanneler1BattleText::
+	text "Give...me..."
+	line "blood..."
+	done
+
+_PokemonTower6FChanneler1EndBattleText::
+	text "Groan!"
+	prompt
+
+_PokemonTower6FChanneler1AfterBattleText::
+	text "I feel anemic and"
+	line "weak..."
+	done
+
+_PokemonTower6FChanneler2BattleText::
+	text "Urff... Kwaah!"
+	done
+
+_PokemonTower6FChanneler2EndBattleText::
+	text "Some-"
+	line "thing fell out!"
+	prompt
+
+_PokemonTower6FChanneler2AfterBattleText::
+	text "Hair didn't fall"
+	line "out! It was an"
+	cont "evil spirit!"
+	done
+
+_PokemonTower6FChanneler3BattleText::
+	text "Ke..ke...ke..."
+	line "ke..ke...ke!!"
+	done
+
+_PokemonTower6FChanneler3EndBattleText::
+	text "Keee!"
+	prompt
+
+_PokemonTower6FChanneler3AfterBattleText::
+	text "What's going on"
+	line "here?"
+	done
+
+_PokemonTower6FBeGoneText::
+	text "Be gone..."
+	line "Intruders..."
+	done

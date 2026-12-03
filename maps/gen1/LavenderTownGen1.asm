@@ -113,6 +113,7 @@ LavenderTownGen1_MapEvents:
 	warp_event  3, 13, LAVENDER_SPEECH_HOUSE, 1
 	warp_event  7, 13, LAVENDER_NAME_RATER, 1
 	warp_event 15, 13, LAVENDER_MART, 1
+	warp_event 14,  5, POKEMON_TOWER_1F_G1, 1
 
 	def_coord_events
 

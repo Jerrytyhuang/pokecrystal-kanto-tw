@@ -12,7 +12,7 @@ else:
 SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
             "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge",
             "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender",
-            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni"]
+            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -1074,6 +1074,81 @@ def seg8_giovanni():
     need(p1.event_set("EVENT_GOT_SILPH_SCOPE_G1"), "got the Silph Scope")
     v.shot("r1_silph_scope")
     save("s37_silph_scope")
+
+
+
+def ride_elevator(presses_down, dest):
+    """Inside the hideout elevator: read the panel, pick a floor, step out."""
+    v.walk_to(1, 2, timeout_repath=6)
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    v.tick(60)
+    for _ in range(presses_down):
+        v.tap("down", 3, 10)
+    v.tap("a", 4, 30)
+    mash_text(tag="elevator")
+    v.tick(200)
+    v.shot(f"r1_elevator_{dest.lower()}")
+    v.walk_to(2, 2, timeout_repath=6)
+    need(push_until_map("up", dest, tries=3), f"elevator to {dest}, at {where()}")
+    v.tick(40)
+    follower_present(f"elevator {dest}")
+
+
+CELADON_GYM_TRAINERS = [
+    (2, 11, "LASS_CELADON_GYM_G1A", "EVENT_BEAT_CELADON_GYM_TRAINER_0_G1"),
+    (7, 10, "BEAUTY_CELADON_GYM_G1A", "EVENT_BEAT_CELADON_GYM_TRAINER_1_G1"),
+    (9, 5, "PICNICKER_CELADON_GYM_G1", "EVENT_BEAT_CELADON_GYM_TRAINER_2_G1"),
+    (1, 5, "BEAUTY_CELADON_GYM_G1B", "EVENT_BEAT_CELADON_GYM_TRAINER_3_G1"),
+]
+CELADON_GYM_INNER = [
+    (6, 3, "LASS_CELADON_GYM_G1B", "EVENT_BEAT_CELADON_GYM_TRAINER_4_G1"),
+    (3, 3, "BEAUTY_CELADON_GYM_G1C", "EVENT_BEAT_CELADON_GYM_TRAINER_5_G1"),
+    (5, 3, "COOLTRAINERF_CELADON_GYM_G1", "EVENT_BEAT_CELADON_GYM_TRAINER_6_G1"),
+]
+
+
+def seg9_erika():
+    """Leave the hideout by the elevator, then the Celadon Gym: Cut a tree, Yellow trainers, Erika."""
+    load("s37_silph_scope")
+    v.walk_to(24, 14, timeout_repath=6)
+    take_warp(24, 15, "ROCKET_HIDEOUT_ELEVATOR_G1", approach=((0, -1, "down"),))
+    ride_elevator(0, "ROCKET_HIDEOUT_B1F_G1")
+    take_warp(21, 2, "CELADON_GAME_CORNER", approach=((0, 1, "up"),))
+    v.walk_to(15, 16, timeout_repath=8)
+    need(push_until_map("down", "CELADON_CITY", tries=4), f"leave game corner, at {where()}")
+    v.tick(40)
+    enter_door(41, 9, "CELADON_POKECENTER_1F")
+    heal_at_center("CELADON_POKECENTER_1F", "CELADON_CITY")
+    enter_door(12, 27, "CELADON_GYM")
+    v.shot("r1_celadon_gym")
+    for x, y, const, flag in CELADON_GYM_TRAINERS:
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.6)
+        fight_trainer(x, y, const, flag, f"celadon gym {const}")
+    interact(5, 7, tag="celadon gym cut tree")
+    v.tick(60)
+    v.shot("r1_celadon_gym_cut")
+    for x, y, const, flag in CELADON_GYM_INNER:
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.6)
+        fight_trainer(x, y, const, flag, f"celadon gym {const}")
+    s2.use_healing_items(0.9)
+    n = len(STATS.get("trainer_log", []))
+    for attempt in range(4):
+        interact(4, 3, tag="erika")
+        if v.in_battle():
+            fight_battle()
+        mash_text(tag="erika")
+        if p1.event_set("EVENT_BEAT_ERIKA_G1"):
+            break
+    got = battles_since(n)
+    need(got and got[-1] == expect("ERIKA_GEN1"), f"Erika party {got}")
+    need(p1.event_set("EVENT_BEAT_ERIKA_G1"), "Erika beaten")
+    need(p1.event_set("EVENT_GOT_TM21_ERIKA_G1"), "TM21 from Erika")
+    v.shot("r1_erika_badge")
+    save("s38_erika")
 
 
 if __name__ == "__main__":

@@ -398,6 +398,13 @@ ENDM
 	map_const ROUTE_12_SUPER_ROD_HOUSE,                     4,  4 ; 14
 	; r1maps begin LAVENDER
 	map_const UNDERGROUND_PATH_ROUTE_8_G1, 4, 4 ; round 1 only
+	map_const POKEMON_TOWER_1F_G1, 10, 9 ; round 1 only
+	map_const POKEMON_TOWER_2F_G1, 10, 9 ; round 1 only
+	map_const POKEMON_TOWER_3F_G1, 10, 9 ; round 1 only
+	map_const POKEMON_TOWER_4F_G1, 10, 9 ; round 1 only
+	map_const POKEMON_TOWER_5F_G1, 10, 9 ; round 1 only
+	map_const POKEMON_TOWER_6F_G1, 10, 9 ; round 1 only
+	map_const POKEMON_TOWER_7F_G1, 10, 9 ; round 1 only
 	; r1maps end
 	endgroup
 

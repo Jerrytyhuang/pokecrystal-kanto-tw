@@ -1,0 +1,34 @@
+; Pokémon Tower 1F, Gen 1 layout (round 1).
+	object_const_def
+
+PokemonTower1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC PokemonTower1FG1ReceptionistScript: 寶可夢塔是為了/紀念死去的/寶可夢而建的。
+NPC PokemonTower1FG1WomanScript: 你也是來/祭拜的嗎？/願你平安！
+NPC PokemonTower1FG1BaldingGuyScript: 我是來為我的/皮皮祈禱的。|嗚……我一直/止不住眼淚……
+NPC PokemonTower1FG1GirlScript: 我的卡蒂狗……/你為什麼死了？
+NPC PokemonTower1FG1ChannelerScript: 我是祈禱師！/上面有幽靈/在作怪！
+
+;;TEXTS
+PokemonTower1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 10, 17, LAVENDER_TOWN, 6
+	warp_event 11, 17, LAVENDER_TOWN, 6
+	warp_event 18,  9, POKEMON_TOWER_2F_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 15, 13, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonTower1FG1ReceptionistScript, -1
+	object_event  6,  8, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PokemonTower1FG1WomanScript, -1
+	object_event  8, 12, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PokemonTower1FG1BaldingGuyScript, -1
+	object_event 13,  7, SPRITE_LASS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PokemonTower1FG1GirlScript, -1
+	object_event 17,  7, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PokemonTower1FG1ChannelerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

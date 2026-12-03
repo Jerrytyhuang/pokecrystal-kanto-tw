@@ -1,0 +1,39 @@
+; Pokémon Tower 4F, Gen 1 layout (round 1).
+	object_const_def
+
+PokemonTower4FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerPokemonTower4FG1A MEDIUM MEDIUM_TOWER4_G1A EVENT_BEAT_TOWER4_TRAINER_0_G1: 是幽靈！不要！/咕哇啊！ || 幽靈/在哪裡？ || 我一定是/在做夢……
+TRAINER TrainerPokemonTower4FG1B MEDIUM MEDIUM_TOWER4_G1B EVENT_BEAT_TOWER4_TRAINER_1_G1: 跟我一起/受詛咒吧！/咕哇啊！ || 什麼！ || 我們看不穿/那些幽靈的/真面目。
+TRAINER TrainerPokemonTower4FG1C MEDIUM MEDIUM_TOWER4_G1C EVENT_BEAT_TOWER4_TRAINER_2_G1: 呼呼呼……/不要打我！ || 咦？/誰？什麼？ || 願逝去的寶可夢/安息……
+
+PokemonTower4FG1Elixer:
+	itemball ELIXER
+PokemonTower4FG1Awakening:
+	itemball AWAKENING
+PokemonTower4FG1HPUp:
+	itemball HP_UP
+
+;;TEXTS
+PokemonTower4FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  9, POKEMON_TOWER_5F_G1, 1
+	warp_event 18,  9, POKEMON_TOWER_3F_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  5, 10, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower4FG1A, -1
+	object_event 15,  7, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower4FG1B, -1
+	object_event 14, 12, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower4FG1C, -1
+	object_event 12, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower4FG1Elixer, EVENT_TOWER4_ITEM1_G1
+	object_event  9, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower4FG1Awakening, EVENT_TOWER4_ITEM2_G1
+	object_event 12, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower4FG1HPUp, EVENT_TOWER4_ITEM3_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

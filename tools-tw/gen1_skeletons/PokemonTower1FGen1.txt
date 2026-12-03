@@ -1,0 +1,41 @@
+; PokemonTower1F -> PokemonTower1FGen1  10x9 blocks
+warp ('10', '17', 'LAST_MAP', '2')
+warp ('11', '17', 'LAST_MAP', '2')
+warp ('18', '9', 'POKEMON_TOWER_2F', '2')
+obj ('15', '13', 'SPRITE_LINK_RECEPTIONIST', 'STAY', 'UP', 'TEXT_POKEMONTOWER1F_RECEPTIONIST')
+obj ('6', '8', 'SPRITE_MIDDLE_AGED_WOMAN', 'STAY', 'NONE', 'TEXT_POKEMONTOWER1F_MIDDLE_AGED_WOMAN')
+obj ('8', '12', 'SPRITE_BALDING_GUY', 'STAY', 'NONE', 'TEXT_POKEMONTOWER1F_BALDING_GUY')
+obj ('13', '7', 'SPRITE_GIRL', 'STAY', 'NONE', 'TEXT_POKEMONTOWER1F_GIRL')
+obj ('17', '7', 'SPRITE_CHANNELER', 'STAY', 'LEFT', 'TEXT_POKEMONTOWER1F_CHANNELER')
+
+_PokemonTower1FReceptionistText::
+	text "#MON TOWER was"
+	line "erected in the"
+	cont "memory of #MON"
+	cont "that had died."
+	done
+
+_PokemonTower1FMiddleAgedWomanText::
+	text "Did you come to"
+	line "pay respects?"
+	cont "Bless you!"
+	done
+
+_PokemonTower1FBaldingGuyText::
+	text "I came to pray"
+	line "for my CLEFAIRY."
+
+	para "Sniff! I can't"
+	line "stop crying..."
+	done
+
+_PokemonTower1FGirlText::
+	text "My GROWLITHE..."
+	line "Why did you die?"
+	done
+
+_PokemonTower1FChannelerText::
+	text "I am a CHANNELER!"
+	line "There are spirits"
+	cont "up to mischief!"
+	done

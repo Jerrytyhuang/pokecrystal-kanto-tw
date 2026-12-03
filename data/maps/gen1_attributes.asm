@@ -251,4 +251,18 @@ DEF CeladonHotelGen1_Blocks EQUS "CeladonPokecenter1F_Blocks"
 	map_attributes RocketHideoutB4FGen1, ROCKET_HIDEOUT_B4F_G1, $00
 
 	map_attributes RocketHideoutElevatorGen1, ROCKET_HIDEOUT_ELEVATOR_G1, $00
+
+	map_attributes PokemonTower1FGen1, POKEMON_TOWER_1F_G1, $00
+
+	map_attributes PokemonTower2FGen1, POKEMON_TOWER_2F_G1, $00
+
+	map_attributes PokemonTower3FGen1, POKEMON_TOWER_3F_G1, $00
+
+	map_attributes PokemonTower4FGen1, POKEMON_TOWER_4F_G1, $00
+
+	map_attributes PokemonTower5FGen1, POKEMON_TOWER_5F_G1, $00
+
+	map_attributes PokemonTower6FGen1, POKEMON_TOWER_6F_G1, $00
+
+	map_attributes PokemonTower7FGen1, POKEMON_TOWER_7F_G1, $00
 ; r1maps end

@@ -1,0 +1,98 @@
+; Pokémon Tower 2F, Gen 1 layout (round 1): Yellow's rival (Rival2Data 2: the Eevee branch
+; is not tracked, so the first Tower party is used) when the player reaches (15,5)/(14,6).
+	object_const_def
+	const POKEMONTOWER2FG1_RIVAL
+
+PokemonTower2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+PokemonTower2FG1RivalLeftScript:
+	checkevent EVENT_BEAT_TOWER_RIVAL_G1
+	iftrue PokemonTower2FG1End
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	turnobject POKEMONTOWER2FG1_RIVAL, RIGHT
+	turnobject PLAYER, LEFT
+	scall PokemonTower2FG1RivalBattle
+	applymovement POKEMONTOWER2FG1_RIVAL, PokemonTower2FG1RivalExitLeftMovement
+	sjump PokemonTower2FG1RivalGone
+
+PokemonTower2FG1RivalBelowScript:
+	checkevent EVENT_BEAT_TOWER_RIVAL_G1
+	iftrue PokemonTower2FG1End
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	turnobject POKEMONTOWER2FG1_RIVAL, DOWN
+	turnobject PLAYER, UP
+	scall PokemonTower2FG1RivalBattle
+	applymovement POKEMONTOWER2FG1_RIVAL, PokemonTower2FG1RivalExitBelowMovement
+PokemonTower2FG1RivalGone:
+	disappear POKEMONTOWER2FG1_RIVAL
+	setevent EVENT_HIDE_TOWER_RIVAL_G1
+	special RestartMapMusic
+PokemonTower2FG1End:
+	end
+
+PokemonTower2FG1RivalBattle:
+	opentext
+	writetext PokemonTower2FG1RivalText
+	waitbutton
+	closetext
+	winlosstext PokemonTower2FG1RivalWinText, PokemonTower2FG1RivalLossText
+	setlasttalked POKEMONTOWER2FG1_RIVAL
+	loadtrainer RIVAL1, RIVAL1_TOWER_G1
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	setevent EVENT_BEAT_TOWER_RIVAL_G1
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext PokemonTower2FG1RivalDexText
+	waitbutton
+	closetext
+	end
+
+PokemonTower2FG1RivalExitLeftMovement:
+	step DOWN
+	step DOWN
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step DOWN
+	step DOWN
+	step_end
+
+PokemonTower2FG1RivalExitBelowMovement:
+	step RIGHT
+	step DOWN
+	step DOWN
+	step RIGHT
+	step RIGHT
+	step DOWN
+	step DOWN
+	step_end
+
+T PokemonTower2FG1RivalText: <RIVAL>：喂，/<PLAYER>！/你來這裡做什麼？|你的寶可夢/又還沒死！|不過我至少/能讓牠們昏過去！/上吧，朋友！
+T! PokemonTower2FG1RivalWinText: 什麼？/你這傢伙！|我可是/讓著你的！
+T! PokemonTower2FG1RivalLossText: <RIVAL>：看看你/那些軟弱的/寶可夢！|再把牠們/練強一點吧！
+T PokemonTower2FG1RivalDexText: 你的圖鑑/怎麼樣了，朋友？|我剛抓到了/卡拉卡拉！|可是我一直找不到/長大的嘎啦嘎啦！|我看大概一隻都/不剩了吧！好啦，/我得走了！|我還有很多事/要做呢，朋友！|再會啦！
+NPC PokemonTower2FG1ChannelerScript: 連我們也無法/看穿那些作祟的/幽靈的真面目！|也許西爾佛/探測鏡能讓牠們/現出原形。
+
+;;TEXTS
+PokemonTower2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  9, POKEMON_TOWER_3F_G1, 1
+	warp_event 18,  9, POKEMON_TOWER_1F_G1, 3
+
+	def_coord_events
+	coord_event 15,  5, -1, PokemonTower2FG1RivalLeftScript
+	coord_event 14,  6, -1, PokemonTower2FG1RivalBelowScript
+
+	def_bg_events
+
+	def_object_events
+	object_event 14,  5, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_TOWER_RIVAL_G1
+	object_event  3,  7, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PokemonTower2FG1ChannelerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

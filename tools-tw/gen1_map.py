@@ -74,6 +74,14 @@ MAPS = {
     "RocketHideoutB3F": ("RocketHideoutB3FGen1", "facility", "edges"),
     "RocketHideoutB4F": ("RocketHideoutB4FGen1", "facility", "edges"),
     "RocketHideoutElevator": ("RocketHideoutElevatorGen1", "lobby", "edges"),
+    # segment 5: Pokemon Tower
+    "PokemonTower1F": ("PokemonTower1FGen1", "cemetery", "edges"),
+    "PokemonTower2F": ("PokemonTower2FGen1", "cemetery", "edges"),
+    "PokemonTower3F": ("PokemonTower3FGen1", "cemetery", "edges"),
+    "PokemonTower4F": ("PokemonTower4FGen1", "cemetery", "edges"),
+    "PokemonTower5F": ("PokemonTower5FGen1", "cemetery", "edges"),
+    "PokemonTower6F": ("PokemonTower6FGen1", "cemetery", "edges"),
+    "PokemonTower7F": ("PokemonTower7FGen1", "cemetery", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

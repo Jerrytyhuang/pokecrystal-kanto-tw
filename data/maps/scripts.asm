@@ -701,4 +701,25 @@ INCLUDE "maps/gen1/RocketHideoutB4FGen1.asm"
 
 SECTION "R1 Map RocketHideoutElevatorGen1", ROMX
 INCLUDE "maps/gen1/RocketHideoutElevatorGen1.asm"
+
+SECTION "R1 Map PokemonTower1FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower1FGen1.asm"
+
+SECTION "R1 Map PokemonTower2FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower2FGen1.asm"
+
+SECTION "R1 Map PokemonTower3FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower3FGen1.asm"
+
+SECTION "R1 Map PokemonTower4FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower4FGen1.asm"
+
+SECTION "R1 Map PokemonTower5FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower5FGen1.asm"
+
+SECTION "R1 Map PokemonTower6FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower6FGen1.asm"
+
+SECTION "R1 Map PokemonTower7FGen1", ROMX
+INCLUDE "maps/gen1/PokemonTower7FGen1.asm"
 ; r1maps end

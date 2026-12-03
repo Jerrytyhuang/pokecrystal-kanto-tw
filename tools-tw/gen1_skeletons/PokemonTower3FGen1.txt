@@ -1,0 +1,53 @@
+; PokemonTower3F -> PokemonTower3FGen1  10x9 blocks
+warp ('3', '9', 'POKEMON_TOWER_2F', '1')
+warp ('18', '9', 'POKEMON_TOWER_4F', '2')
+obj ('12', '3', 'SPRITE_CHANNELER', 'STAY', 'LEFT', 'TEXT_POKEMONTOWER3F_CHANNELER1', 'OPP_CHANNELER', '5')
+obj ('9', '8', 'SPRITE_CHANNELER', 'STAY', 'DOWN', 'TEXT_POKEMONTOWER3F_CHANNELER2', 'OPP_CHANNELER', '6')
+obj ('10', '13', 'SPRITE_CHANNELER', 'STAY', 'DOWN', 'TEXT_POKEMONTOWER3F_CHANNELER3', 'OPP_CHANNELER', '8')
+obj ('12', '1', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONTOWER3F_ESCAPE_ROPE', 'ESCAPE_ROPE')
+
+_PokemonTower3FChanneler1BattleText::
+	text "Urrg...Awaa..."
+	line "Huhu...graa.."
+	done
+
+_PokemonTower3FChanneler1EndBattleText::
+	text "Hwa!"
+	line "I'm saved!"
+	prompt
+
+_PokemonTower3FChanneler1AfterBattleText::
+	text "The GHOSTs can be"
+	line "identified by the"
+	cont "SILPH SCOPE."
+	done
+
+_PokemonTower3FChanneler2BattleText::
+	text "Kekeke...."
+	line "Kwaaah!"
+	done
+
+_PokemonTower3FChanneler2EndBattleText::
+	text "Hmm?"
+	line "What am I doing?"
+	prompt
+
+_PokemonTower3FChanneler2AfterBattleText::
+	text "Sorry! I was"
+	line "possessed!"
+	done
+
+_PokemonTower3FChanneler3BattleText::
+	text "Be gone!"
+	line "Evil spirit!"
+	done
+
+_PokemonTower3FChanneler3EndBattleText::
+	text "Whew!"
+	line "The spirit left!"
+	prompt
+
+_PokemonTower3FChanneler3AfterBattleText::
+	text "My friends were"
+	line "possessed too!"
+	done

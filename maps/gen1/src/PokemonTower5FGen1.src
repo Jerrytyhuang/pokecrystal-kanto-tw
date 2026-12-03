@@ -1,0 +1,63 @@
+; Pokémon Tower 5F, Gen 1 layout (round 1): the purified zone (10-11, 8-9) heals once per visit.
+	object_const_def
+
+PokemonTower5FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, PokemonTower5FG1NewMap
+
+PokemonTower5FG1NewMap:
+	clearevent EVENT_IN_PURIFIED_ZONE_G1
+	endcallback
+
+PokemonTower5FG1PurifiedZone:
+	checkevent EVENT_IN_PURIFIED_ZONE_G1
+	iftrue .done
+	setevent EVENT_IN_PURIFIED_ZONE_G1
+	opentext
+	writetext PokemonTower5FG1PurifiedText
+	waitbutton
+	closetext
+	special FadeOutToBlack
+	special HealParty
+	playsound SFX_FULL_HEAL
+	waitsfx
+	special FadeInFromBlack
+.done
+	end
+
+T PokemonTower5FG1PurifiedText: 進入了被淨化的/受保護區域！|<PLAYER>的寶可夢/完全恢復了！
+NPC PokemonTower5FG1ChannelerScript: 孩子，過來！/我用白魔法/封印了這塊地方！|你可以在這裡/休息！
+TRAINER TrainerPokemonTower5FG1A MEDIUM MEDIUM_TOWER5_G1A EVENT_BEAT_TOWER5_TRAINER_0_G1: 把……你的……/靈魂……給我…… || 呃！ || 我剛才/被附身了！
+TRAINER TrainerPokemonTower5FG1B MEDIUM MEDIUM_TOWER5_G1B EVENT_BEAT_TOWER5_TRAINER_1_G1: 你……將會……/加入……我們…… || 真是/一場惡夢！ || 我被附身了！
+TRAINER TrainerPokemonTower5FG1C MEDIUM MEDIUM_TOWER5_G1C EVENT_BEAT_TOWER5_TRAINER_2_G1: 殭屍！ || 哈？ || 我恢復/神智了！
+TRAINER TrainerPokemonTower5FG1D MEDIUM MEDIUM_TOWER5_G1D EVENT_BEAT_TOWER5_TRAINER_3_G1: 嗚咕……/嗚呼…… || 呼！ || 我修行了這麼久，/還是被惡靈/附身了！
+
+PokemonTower5FG1Nugget:
+	itemball NUGGET
+
+;;TEXTS
+PokemonTower5FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  9, POKEMON_TOWER_4F_G1, 1
+	warp_event 18,  9, POKEMON_TOWER_6F_G1, 1
+
+	def_coord_events
+	coord_event 10,  8, -1, PokemonTower5FG1PurifiedZone
+	coord_event 11,  8, -1, PokemonTower5FG1PurifiedZone
+	coord_event 10,  9, -1, PokemonTower5FG1PurifiedZone
+	coord_event 11,  9, -1, PokemonTower5FG1PurifiedZone
+
+	def_bg_events
+
+	def_object_events
+	object_event 12,  8, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, PokemonTower5FG1ChannelerScript, -1
+	object_event 17,  7, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower5FG1A, -1
+	object_event 14,  3, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerPokemonTower5FG1B, -1
+	object_event  6, 10, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower5FG1C, -1
+	object_event  9, 16, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower5FG1D, -1
+	object_event  6, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower5FG1Nugget, EVENT_TOWER5_ITEM_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

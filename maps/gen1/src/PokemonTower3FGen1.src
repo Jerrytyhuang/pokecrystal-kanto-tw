@@ -1,0 +1,33 @@
+; Pokémon Tower 3F, Gen 1 layout (round 1): three Yellow channelers (MEDIUM class).
+	object_const_def
+
+PokemonTower3FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerPokemonTower3FG1A MEDIUM MEDIUM_TOWER3_G1A EVENT_BEAT_TOWER3_TRAINER_0_G1: 嗚嗚……啊哇……/呼呼……咕啊…… || 哇！/我得救了！ || 用西爾佛探測鏡/就能看穿/幽靈的真面目。
+TRAINER TrainerPokemonTower3FG1B MEDIUM MEDIUM_TOWER3_G1B EVENT_BEAT_TOWER3_TRAINER_1_G1: 嘻嘻嘻……/咕哇啊！ || 嗯？/我在做什麼？ || 對不起！/我剛才被附身了！
+TRAINER TrainerPokemonTower3FG1C MEDIUM MEDIUM_TOWER3_G1C EVENT_BEAT_TOWER3_TRAINER_2_G1: 退散吧！/惡靈！ || 呼！/惡靈離開了！ || 我的朋友們/也被附身了！
+
+PokemonTower3FG1EscapeRope:
+	itemball ESCAPE_ROPE
+
+;;TEXTS
+PokemonTower3FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  9, POKEMON_TOWER_2F_G1, 1
+	warp_event 18,  9, POKEMON_TOWER_4F_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 12,  3, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower3FG1A, -1
+	object_event  9,  8, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerPokemonTower3FG1B, -1
+	object_event 10, 13, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower3FG1C, -1
+	object_event 12,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower3FG1EscapeRope, EVENT_TOWER3_ITEM_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

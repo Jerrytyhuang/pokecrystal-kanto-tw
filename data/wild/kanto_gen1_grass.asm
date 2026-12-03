@@ -480,6 +480,146 @@ KantoGen1GrassWildMons:
 	db 19, JIGGLYPUFF
 	db 20, KADABRA
 	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_TOWER_3F_G1 ; yellow PokemonTower3F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 20, GASTLY
+	db 21, GASTLY
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 18, GASTLY
+	db 20, HAUNTER
+	; day
+	db 20, GASTLY
+	db 21, GASTLY
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 18, GASTLY
+	db 20, HAUNTER
+	; nite
+	db 20, GASTLY
+	db 21, GASTLY
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 18, GASTLY
+	db 20, HAUNTER
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_TOWER_4F_G1 ; yellow PokemonTower4F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 20, GASTLY
+	db 21, GASTLY
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 18, GASTLY
+	db 20, HAUNTER
+	; day
+	db 20, GASTLY
+	db 21, GASTLY
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 18, GASTLY
+	db 20, HAUNTER
+	; nite
+	db 20, GASTLY
+	db 21, GASTLY
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 18, GASTLY
+	db 20, HAUNTER
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_TOWER_5F_G1 ; yellow PokemonTower5F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 20, CUBONE
+	db 22, HAUNTER
+	; day
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 20, CUBONE
+	db 22, HAUNTER
+	; nite
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 20, CUBONE
+	db 22, HAUNTER
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_TOWER_6F_G1 ; yellow PokemonTower6F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 22, CUBONE
+	db 22, HAUNTER
+	; day
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 22, CUBONE
+	db 22, HAUNTER
+	; nite
+	db 22, GASTLY
+	db 23, GASTLY
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 22, CUBONE
+	db 22, HAUNTER
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_TOWER_7F_G1 ; yellow PokemonTower7F
+	db 8 percent, 8 percent, 8 percent ; encounter rates: morn/day/nite
+	; morn
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 27, GASTLY
+	db 28, GASTLY
+	db 24, CUBONE
+	db 24, HAUNTER
+	; day
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 27, GASTLY
+	db 28, GASTLY
+	db 24, CUBONE
+	db 24, HAUNTER
+	; nite
+	db 24, GASTLY
+	db 25, GASTLY
+	db 26, GASTLY
+	db 27, GASTLY
+	db 28, GASTLY
+	db 24, CUBONE
+	db 24, HAUNTER
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

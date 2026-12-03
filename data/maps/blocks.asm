@@ -1206,4 +1206,25 @@ RocketHideoutB4FGen1_Blocks:
 
 RocketHideoutElevatorGen1_Blocks:
 	INCBIN "maps/gen1/RocketHideoutElevatorGen1.blk"
+
+PokemonTower1FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower1FGen1.blk"
+
+PokemonTower2FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower2FGen1.blk"
+
+PokemonTower3FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower3FGen1.blk"
+
+PokemonTower4FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower4FGen1.blk"
+
+PokemonTower5FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower5FGen1.blk"
+
+PokemonTower6FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower6FGen1.blk"
+
+PokemonTower7FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonTower7FGen1.blk"
 ; r1maps end

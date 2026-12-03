@@ -1,0 +1,81 @@
+; Pokémon Tower 6F, Gen 1 layout (round 1): the restless soul of Cubone's mother blocks the
+; stairs at (10,16). With the Silph Scope (event flag) it is a Marowak L30 battle; without it
+; the ghost drives the player back.
+	object_const_def
+
+PokemonTower6FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+PokemonTower6FG1GhostScript:
+	checkevent EVENT_BEAT_GHOST_MAROWAK_G1
+	iftrue .done
+	opentext
+	writetext PokemonTower6FG1BeGoneText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_SILPH_SCOPE_G1
+	iffalse .no_scope
+	opentext
+	writetext PokemonTower6FG1ScopeText
+	waitbutton
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_TRAP
+	loadwildmon MAROWAK, 30
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_GHOST_MAROWAK_G1
+	opentext
+	writetext PokemonTower6FG1CalmedText
+	waitbutton
+	closetext
+.done
+	end
+
+.no_scope
+	opentext
+	writetext PokemonTower6FG1NoScopeText
+	waitbutton
+	closetext
+	applymovement PLAYER, PokemonTower6FG1PushBackMovement
+	end
+
+PokemonTower6FG1PushBackMovement:
+	turn_head DOWN
+	slow_step UP
+	step_end
+
+T PokemonTower6FG1BeGoneText: 走開……/入侵者……
+T PokemonTower6FG1ScopeText: 西爾佛探測鏡/看穿了幽靈的/真面目！|幽靈是卡拉卡拉的/媽媽那不安的/靈魂！
+T PokemonTower6FG1NoScopeText: 看不清幽靈的/真面目……|好可怕，/沒辦法前進！
+T PokemonTower6FG1CalmedText: 媽媽的靈魂/平靜下來了。|牠前往/另一個世界了！
+TRAINER TrainerPokemonTower6FG1A MEDIUM MEDIUM_TOWER6_G1A EVENT_BEAT_TOWER6_TRAINER_0_G1: 給……我……/血…… || 呻吟！ || 我覺得好虛弱，/頭好暈……
+TRAINER TrainerPokemonTower6FG1B MEDIUM MEDIUM_TOWER6_G1B EVENT_BEAT_TOWER6_TRAINER_1_G1: 嗚呼……/咕哇啊！ || 有東西/掉出來了！ || 掉出來的不是頭髮！/是惡靈！
+TRAINER TrainerPokemonTower6FG1C MEDIUM MEDIUM_TOWER6_G1C EVENT_BEAT_TOWER6_TRAINER_2_G1: 嘻……嘻……嘻……/嘻……嘻……嘻！！ || 嘰——！ || 這裡發生了/什麼事？
+
+PokemonTower6FG1RareCandy:
+	itemball RARE_CANDY
+PokemonTower6FG1XAccuracy:
+	itemball X_ACCURACY
+
+;;TEXTS
+PokemonTower6FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 18,  9, POKEMON_TOWER_5F_G1, 2
+	warp_event  9, 16, POKEMON_TOWER_7F_G1, 1
+
+	def_coord_events
+	coord_event 10, 16, -1, PokemonTower6FG1GhostScript
+
+	def_bg_events
+
+	def_object_events
+	object_event 12, 10, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerPokemonTower6FG1A, -1
+	object_event  9,  5, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerPokemonTower6FG1B, -1
+	object_event 16,  5, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerPokemonTower6FG1C, -1
+	object_event  6,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower6FG1RareCandy, EVENT_TOWER6_ITEM1_G1
+	object_event 14, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonTower6FG1XAccuracy, EVENT_TOWER6_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

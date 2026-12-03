@@ -377,8 +377,7 @@ TilesetGen1GymColl::
 INCLUDE "data/tilesets/gen1_gym_collision.asm"
 
 
-SECTION "Gen1 Kanto Tilesets 2", ROMX
-; more tilesets imported by tools-tw/gen1_tileset.py
+SECTION "Gen1 Kanto Tileset Cavern", ROMX
 
 TilesetGen1CavernGFX::
 INCBIN "gfx/tilesets/gen1_cavern.2bpp.lz"
@@ -388,6 +387,8 @@ INCBIN "data/tilesets/gen1_cavern_metatiles.bin"
 
 TilesetGen1CavernColl::
 INCLUDE "data/tilesets/gen1_cavern_collision.asm"
+
+SECTION "Gen1 Kanto Tileset House", ROMX
 
 TilesetGen1HouseGFX::
 INCBIN "gfx/tilesets/gen1_house.2bpp.lz"
@@ -399,7 +400,7 @@ TilesetGen1HouseColl::
 INCLUDE "data/tilesets/gen1_house_collision.asm"
 
 
-SECTION "Gen1 Kanto Tilesets 3", ROMX
+SECTION "Gen1 Kanto Tileset Ship", ROMX
 
 TilesetGen1ShipGFX::
 INCBIN "gfx/tilesets/gen1_ship.2bpp.lz"
@@ -410,6 +411,8 @@ INCBIN "data/tilesets/gen1_ship_metatiles.bin"
 TilesetGen1ShipColl::
 INCLUDE "data/tilesets/gen1_ship_collision.asm"
 
+SECTION "Gen1 Kanto Tileset ShipPort", ROMX
+
 TilesetGen1ShipPortGFX::
 INCBIN "gfx/tilesets/gen1_ship_port.2bpp.lz"
 
@@ -418,6 +421,8 @@ INCBIN "data/tilesets/gen1_ship_port_metatiles.bin"
 
 TilesetGen1ShipPortColl::
 INCLUDE "data/tilesets/gen1_ship_port_collision.asm"
+
+SECTION "Gen1 Kanto Tileset Interior", ROMX
 
 TilesetGen1InteriorGFX::
 INCBIN "gfx/tilesets/gen1_interior.2bpp.lz"
@@ -428,7 +433,7 @@ INCBIN "data/tilesets/gen1_interior_metatiles.bin"
 TilesetGen1InteriorColl::
 INCLUDE "data/tilesets/gen1_interior_collision.asm"
 
-SECTION "Gen1 Kanto Tilesets 4", ROMX
+SECTION "Gen1 Kanto Tileset Lobby", ROMX
 
 TilesetGen1LobbyGFX::
 INCBIN "gfx/tilesets/gen1_lobby.2bpp.lz"
@@ -439,6 +444,8 @@ INCBIN "data/tilesets/gen1_lobby_metatiles.bin"
 TilesetGen1LobbyColl::
 INCLUDE "data/tilesets/gen1_lobby_collision.asm"
 
+SECTION "Gen1 Kanto Tileset Facility", ROMX
+
 TilesetGen1FacilityGFX::
 INCBIN "gfx/tilesets/gen1_facility.2bpp.lz"
 
@@ -448,6 +455,8 @@ INCBIN "data/tilesets/gen1_facility_metatiles.bin"
 TilesetGen1FacilityColl::
 INCLUDE "data/tilesets/gen1_facility_collision.asm"
 
+SECTION "Gen1 Kanto Tileset Underground", ROMX
+
 TilesetGen1UndergroundGFX::
 INCBIN "gfx/tilesets/gen1_underground.2bpp.lz"
 
@@ -456,3 +465,14 @@ INCBIN "data/tilesets/gen1_underground_metatiles.bin"
 
 TilesetGen1UndergroundColl::
 INCLUDE "data/tilesets/gen1_underground_collision.asm"
+
+SECTION "Gen1 Kanto Tileset Cemetery", ROMX
+
+TilesetGen1CemeteryGFX::
+INCBIN "gfx/tilesets/gen1_cemetery.2bpp.lz"
+
+TilesetGen1CemeteryMeta::
+INCBIN "data/tilesets/gen1_cemetery_metatiles.bin"
+
+TilesetGen1CemeteryColl::
+INCLUDE "data/tilesets/gen1_cemetery_collision.asm"

@@ -223,6 +223,16 @@ Rival1Group:
 	db 20, EEVEE
 	db -1 ; end
 
+	; RIVAL1_TOWER_G1 (round 1)
+	; yellow Rival2Data 2
+	db "?@", TRAINERTYPE_NORMAL
+	db 25, FEAROW
+	db 23, SHELLDER
+	db 22, VULPIX
+	db 20, SANDSHREW
+	db 25, EEVEE
+	db -1 ; end
+
 	; era1-gen end
 
 PokemonProfGroup:
@@ -3579,6 +3589,14 @@ ExecutiveMGroup:
 	db 29, PERSIAN
 	db -1 ; end
 
+	; JESSIE_JAMES_TOWER (round 1)
+	; yellow RocketData 44
+	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db 27, MEOWTH
+	db 27, ARBOK
+	db 27, WEEZING
+	db -1 ; end
+
 	; era1-gen end
 
 PsychicGroup:
@@ -4233,6 +4251,90 @@ MediumGroup:
 	db 34, SLOWPOKE
 	db 36, SLOWBRO
 	db -1 ; end
+
+	; era1-gen begin
+	; MEDIUM_TOWER3_G1A (round 1)
+	; yellow ChannelerData 5
+	db "秀子@", TRAINERTYPE_NORMAL
+	db 23, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER3_G1B (round 1)
+	; yellow ChannelerData 6
+	db "雅子@", TRAINERTYPE_NORMAL
+	db 24, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER3_G1C (round 1)
+	; yellow ChannelerData 8
+	db "文子@", TRAINERTYPE_NORMAL
+	db 22, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER4_G1A (round 1)
+	; yellow ChannelerData 9
+	db "春子@", TRAINERTYPE_NORMAL
+	db 24, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER4_G1B (round 1)
+	; yellow ChannelerData 10
+	db "夏子@", TRAINERTYPE_NORMAL
+	db 23, GASTLY
+	db 23, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER4_G1C (round 1)
+	; yellow ChannelerData 12
+	db "秋子@", TRAINERTYPE_NORMAL
+	db 22, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER5_G1A (round 1)
+	; yellow ChannelerData 14
+	db "冬子@", TRAINERTYPE_NORMAL
+	db 23, HAUNTER
+	db -1 ; end
+
+	; MEDIUM_TOWER5_G1B (round 1)
+	; yellow ChannelerData 16
+	db "菊子@", TRAINERTYPE_NORMAL
+	db 22, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER5_G1C (round 1)
+	; yellow ChannelerData 17
+	db "梅子@", TRAINERTYPE_NORMAL
+	db 24, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER5_G1D (round 1)
+	; yellow ChannelerData 18
+	db "竹子@", TRAINERTYPE_NORMAL
+	db 22, HAUNTER
+	db -1 ; end
+
+	; MEDIUM_TOWER6_G1A (round 1)
+	; yellow ChannelerData 19
+	db "松子@", TRAINERTYPE_NORMAL
+	db 22, GASTLY
+	db 22, GASTLY
+	db 22, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER6_G1B (round 1)
+	; yellow ChannelerData 20
+	db "蘭子@", TRAINERTYPE_NORMAL
+	db 24, GASTLY
+	db -1 ; end
+
+	; MEDIUM_TOWER6_G1C (round 1)
+	; yellow ChannelerData 21
+	db "桃子@", TRAINERTYPE_NORMAL
+	db 24, GASTLY
+	db -1 ; end
+
+	; era1-gen end
 
 BoarderGroup:
 	; BOARDER (1)

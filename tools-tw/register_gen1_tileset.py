@@ -32,9 +32,9 @@ for name in sys.argv[1:]:
         "\tassert_table_length NUM_TILESETS + 1", f"\ttileset {lab}\n\tassert_table_length NUM_TILESETS + 1"))
 
     def gfx(s):
-        if 'SECTION "Gen1 Kanto Tilesets 2"' not in s:
-            s = s.rstrip("\n") + '\n\n\nSECTION "Gen1 Kanto Tilesets 2", ROMX\n; more tilesets imported by tools-tw/gen1_tileset.py\n'
-        return s.rstrip("\n") + (f"\n\n{lab}GFX::\nINCBIN \"gfx/tilesets/gen1_{name}.2bpp.lz\"\n\n{lab}Meta::\n"
+        # one floating section per tileset (keeps each piece small enough to fit a bank's free space)
+        return s.rstrip("\n") + (f"\n\n\nSECTION \"Gen1 Kanto Tileset {C}\", ROMX\n\n"
+                                 f"{lab}GFX::\nINCBIN \"gfx/tilesets/gen1_{name}.2bpp.lz\"\n\n{lab}Meta::\n"
                                  f"INCBIN \"data/tilesets/gen1_{name}_metatiles.bin\"\n\n{lab}Coll::\n"
                                  f"INCLUDE \"data/tilesets/gen1_{name}_collision.asm\"\n")
     edit("gfx/tilesets.asm", gfx)

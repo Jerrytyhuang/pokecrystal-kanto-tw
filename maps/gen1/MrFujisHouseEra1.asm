@@ -7,6 +7,45 @@ MrFujisHouseEra1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_OBJECTS, MrFujisHouseG1Objects
+
+MrFujisHouseG1Objects:
+	checkevent EVENT_RESCUED_MR_FUJI_G1
+	iftrue .home
+	setevent EVENT_FUJI_NOT_HOME_G1
+	endcallback
+
+.home
+	clearevent EVENT_FUJI_NOT_HOME_G1
+	endcallback
+
+MrFujisHouseG1FujiScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_POKE_FLUTE_G1
+	iftrue .after
+	writetext MrFujisHouseG1FujiQuestText
+	promptbutton
+	verbosegiveitem POKE_FLUTE
+	iffalse .no_room
+	setevent EVENT_GOT_POKE_FLUTE_G1
+	writetext MrFujisHouseG1FluteText
+	waitbutton
+	closetext
+	end
+
+.no_room
+	writetext MrFujisHouseG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+.after
+	writetext MrFujisHouseG1HelpedText
+	waitbutton
+	closetext
+	end
+
 
 MrFujisHouseG1PsyduckScript:
 	opentext
@@ -30,6 +69,36 @@ MrFujisHouseG1LittleGirlScript:
 	jumptextfaceplayer MrFujisHouseG1LittleGirlScriptText
 MrFujisHouseG1Pokedex:
 	jumptext MrFujisHouseG1PokedexText
+
+MrFujisHouseG1FujiQuestText:
+	text "富士老人："
+	line "<PLAYER>。"
+	para "如果對寶可夢"
+	line "沒有愛，"
+	cont "你的圖鑑之旅"
+	cont "可能會失敗。"
+	para "我想這個"
+	line "能幫上你的忙。"
+	done
+
+MrFujisHouseG1FluteText:
+	text "聽到寶可夢之笛，"
+	line "睡著的寶可夢"
+	cont "就會醒過來。"
+	para "對所有睡著的"
+	line "寶可夢都有效。"
+	done
+
+MrFujisHouseG1NoRoomText:
+	text "你得先"
+	line "空出位置來！"
+	done
+
+MrFujisHouseG1HelpedText:
+	text "富士老人："
+	line "我的笛子"
+	cont "幫上你的忙了嗎？"
+	done
 
 MrFujisHouseG1PsyduckText:
 	text "可達鴨：嘎帕！"
@@ -77,5 +146,6 @@ MrFujisHouseEra1_MapEvents:
 	object_event  6,  3, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, MrFujisHouseG1LittleGirlScript, -1
 	object_event  6,  4, SPRITE_MONSTER, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, MrFujisHouseG1PsyduckScript, -1
 	object_event  1,  3, SPRITE_MONSTER, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, MrFujisHouseG1NidorinoScript, -1
+	object_event  3,  1, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, MrFujisHouseG1FujiScript, EVENT_FUJI_NOT_HOME_G1
 	object_event  3,  3, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, MrFujisHouseG1Pokedex, -1
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
