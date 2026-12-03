@@ -29,16 +29,18 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Trainer parties: Yellow data, annotated, checked by the lint.
 
 ## Segments (status)
-1. Mt. Moon (1F/B1F/B2F, Rockets, fossils), Route 3/4 (Gen 1), Cerulean, Route 24/25, Bill, Misty,
-   Route 22 + Cerulean rival — IN PROGRESS
-2. Route 5/6, Underground Path, Vermilion, S.S. Anne (Cut, rival), Lt. Surge — TODO
-3. Route 9/10, Rock Tunnel, Lavender, Route 7/8, Celadon (Game Corner, Hideout, Silph Scope), Erika,
-   Pokémon Tower (rival, Marowak, Mr. Fuji, Poké Flute) — TODO
-4. Snorlax, Routes 11-18, Cycling Road, Fuchsia (Safari Zone, Surf, Strength), Koga — TODO
-5. Saffron (Silph Co., rival, Dojo), Sabrina — TODO
-6. Routes 19-21, Seafoam, Cinnabar (Mansion, Secret Key, lab), Blaine — TODO
-7. Rematch tiers for every new leader; Yellow gifts (Bulbasaur/Charmander/Squirtle); Jessie & James;
-   final patches, README, overview grid — TODO
+1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — maps/harness DONE; full-run
+   re-verification IN PROGRESS (follower lost after a wild battle in Mt. Moon B1F, see log 12:20).
+2. Route 5/6, Saffron gates, Vermilion (+interiors, Gym trash cans), S.S. Anne (rival, HM01), Surge —
+   maps/events/trainers DONE (c70b244); harness seg5_route5_6/vermilion/ss_anne written, untested;
+   seg5_surge TODO. Underground Path uses Crystal's maps.
+3. Route 9/10, Rock Tunnel 1F/B1F, Lavender (+Pokecenters, Mart, Cubone house, Fuji house, Name Rater
+   zh-TW) — maps/events/trainers DONE (5541b22); harness TODO. Pokémon Tower door has no warp yet.
+4. Route 7/8, Celadon (Game Corner, Hideout, Silph Scope), Erika — TODO
+5. Pokémon Tower, Snorlax, Routes 11-18, Cycling Road, Fuchsia (Safari, Surf, Strength), Koga — TODO
+6. Saffron (Silph Co., rival, Dojo), Sabrina — TODO
+7. Routes 19-21, Seafoam, Cinnabar (Mansion, Secret Key, lab), Blaine — TODO
+8. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
 
 ## Tools added this milestone
 - `tools-tw/round1_maps.py` + `round1_maps.txt`: registers maps (era variants / new ids, headers,
@@ -73,3 +75,12 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   DragonBreath, TM44 Rest. Saffron sprite list = Cerulean list (Cerulean<->Route 5 connection);
   Vermilion list keeps Crystal's sprites + Gen 1 ones. Lint: 78 era-1 parties OK. 109 KB ROMX free.
   Commit c70b244. Harness: use_healing_items survives a wild battle starting as the menu opens.
+- 11:50 Engine: era-1 sprite reload on group-changing connections (21db705). Cut swaps for the Gen 1
+  overworld tileset. Full runs r1e started on 21db705.
+- 12:05 Seg 3 maps (5541b22): Routes 9/10 (Route 10 = whole Gen 1 route as variant of ROUTE_10_NORTH),
+  Rock Tunnel 1F/B1F (lit; no Flash aide yet), Lavender + interiors, Yellow Lavender/Pewter mart stock,
+  Name Rater text zh-TW. 30 Yellow trainers (lint: 108 parties OK). "Enemy Trainer AI" split out of
+  "Enemy Trainers" (bank was full). TM30 -> Crystal TM30 Thunder (number rule).
+- 12:20 r1e PyBoy failed in seg3_mtmoon: after a wild battle in Mt. Moon B1F the follower had no object
+  struct and the player struct got sprite $0c (drawn as Pikachu). Reproduced (/tmp/watch_bad.state).
+  Harness: fight_trainer heals at 75% and rewinds on a faint; follower_vram reads WRAM bank 1.
