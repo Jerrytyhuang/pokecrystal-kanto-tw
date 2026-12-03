@@ -11,9 +11,9 @@ VermilionGymGen1_MapScripts:
 
 VermilionGymG1DoorCallback:
 	checkevent EVENT_VERMILION_GYM_LOCK2_G1
-	iffalse .shut
-	changeblock 4, 4, $05
-.shut
+	iftrue .open
+	changeblock 4, 4, $24 ; Gen 1 double door (the .blk has the open floor, as Yellow's map)
+.open
 	endcallback
 
 VermilionGymG1Can0:

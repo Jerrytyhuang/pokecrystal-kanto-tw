@@ -6,6 +6,20 @@ CutTreeBlockPointers:
 	dbw TILESET_KANTO,        .kanto
 	dbw TILESET_PARK,         .park
 	dbw TILESET_FOREST,       .forest
+	dbw TILESET_GEN1_OVERWORLD, .gen1_overworld
+	db -1 ; end
+
+.gen1_overworld:
+; round 1: Gen 1 overworld blocks keep their ids, so these are Gen 1's CutTreeBlockSwaps
+	db $0b, $0a, 1 ; grass
+	db $32, $6d, 0 ; tree
+	db $33, $6c, 0 ; tree
+	db $34, $6f, 0 ; tree
+	db $35, $4c, 0 ; tree
+	db $60, $6e, 0 ; tree
+	db $3c, $35, 0 ; tree
+	db $3f, $35, 0 ; tree
+	db $3d, $36, 0 ; tree
 	db -1 ; end
 
 .johto:
