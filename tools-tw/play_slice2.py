@@ -1064,7 +1064,7 @@ def seg2_route3():
     heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
     # Super Potions for Route 3 / Mt. Moon (one Pikachu, no Pokecenter until Cerulean)
     enter_door(23, 17, "PEWTER_MART")
-    buy_items((1, 3), "好傷藥", 6)
+    buy_items((1, 3), "傷藥", 10)  # Yellow Pewter Mart stock has no Super Potion
     exit_bottom("PEWTER_CITY")
     v.walk_to(34, 17)
     push_until_map("right", "ROUTE_3", tries=10)
