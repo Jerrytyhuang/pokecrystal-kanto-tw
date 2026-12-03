@@ -872,6 +872,146 @@ KantoGen1GrassWildMons:
 	db 26, EXEGGCUTE
 	db 27, TANGELA
 	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_21 ; yellow Route21
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 15, PIDGEY
+	db 13, RATTATA
+	db 13, PIDGEY
+	db 11, PIDGEY
+	db 17, PIDGEY
+	db 15, RATICATE
+	db 19, PIDGEOTTO
+	; day
+	db 15, PIDGEY
+	db 13, RATTATA
+	db 13, PIDGEY
+	db 11, PIDGEY
+	db 17, PIDGEY
+	db 15, RATICATE
+	db 19, PIDGEOTTO
+	; nite
+	db 15, PIDGEY
+	db 13, RATTATA
+	db 13, PIDGEY
+	db 11, PIDGEY
+	db 17, PIDGEY
+	db 15, RATICATE
+	db 19, PIDGEOTTO
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_MANSION_1F_G1 ; yellow PokemonMansion1F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 34, RATTATA
+	db 34, RATICATE
+	db 23, GRIMER
+	db 26, GROWLITHE
+	db 37, RATTATA
+	db 30, GROWLITHE
+	db 34, GROWLITHE
+	; day
+	db 34, RATTATA
+	db 34, RATICATE
+	db 23, GRIMER
+	db 26, GROWLITHE
+	db 37, RATTATA
+	db 30, GROWLITHE
+	db 34, GROWLITHE
+	; nite
+	db 34, RATTATA
+	db 34, RATICATE
+	db 23, GRIMER
+	db 26, GROWLITHE
+	db 37, RATTATA
+	db 30, GROWLITHE
+	db 34, GROWLITHE
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_MANSION_2F_G1 ; yellow PokemonMansion2F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 37, RATTATA
+	db 37, RATICATE
+	db 26, GRIMER
+	db 29, GRIMER
+	db 40, RATTATA
+	db 32, GRIMER
+	db 35, MUK
+	; day
+	db 37, RATTATA
+	db 37, RATICATE
+	db 26, GRIMER
+	db 29, GRIMER
+	db 40, RATTATA
+	db 32, GRIMER
+	db 35, MUK
+	; nite
+	db 37, RATTATA
+	db 37, RATICATE
+	db 26, GRIMER
+	db 29, GRIMER
+	db 40, RATTATA
+	db 32, GRIMER
+	db 35, MUK
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_MANSION_3F_G1 ; yellow PokemonMansion3F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 40, RATTATA
+	db 40, RATICATE
+	db 32, GRIMER
+	db 35, GRIMER
+	db 43, RATTATA
+	db 38, GRIMER
+	db 38, MUK
+	; day
+	db 40, RATTATA
+	db 40, RATICATE
+	db 32, GRIMER
+	db 35, GRIMER
+	db 43, RATTATA
+	db 38, GRIMER
+	db 38, MUK
+	; nite
+	db 40, RATTATA
+	db 40, RATICATE
+	db 32, GRIMER
+	db 35, GRIMER
+	db 43, RATTATA
+	db 38, GRIMER
+	db 38, MUK
+	end_grass_wildmons
+
+	def_grass_wildmons POKEMON_MANSION_B1F_G1 ; yellow PokemonMansionB1F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 35, GRIMER
+	db 38, GRIMER
+	db 37, RATICATE
+	db 40, RATICATE
+	db 41, MUK
+	db 24, DITTO
+	db 18, DITTO
+	; day
+	db 35, GRIMER
+	db 38, GRIMER
+	db 37, RATICATE
+	db 40, RATICATE
+	db 41, MUK
+	db 24, DITTO
+	db 18, DITTO
+	; nite
+	db 35, GRIMER
+	db 38, GRIMER
+	db 37, RATICATE
+	db 40, RATICATE
+	db 41, MUK
+	db 24, DITTO
+	db 18, DITTO
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

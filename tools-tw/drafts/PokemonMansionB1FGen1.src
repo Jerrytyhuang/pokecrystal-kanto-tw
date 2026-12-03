@@ -1,0 +1,48 @@
+; PokemonMansionB1F -> PokemonMansionB1FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+PokemonMansionB1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerPokemonMansionB1FG1A BURGLAR BURGLAR_MANB1F_G1A EVENT_BEAT_MANB1F_TRAINER_0_G1: Uh-oh. Where am/I now? || Awooh! || You can find stuff/lying around.
+TRAINER TrainerPokemonMansionB1FG1B SCIENTIST SCIENTIST_MANB1F_G1B EVENT_BEAT_MANB1F_TRAINER_1_G1: This place is/ideal for a lab. || What/was that for? || I like it here!/It's conducive to/my studies!
+PokemonMansionB1FG1Item1:
+	itemball RARE_CANDY
+
+PokemonMansionB1FG1Item2:
+	itemball FULL_RESTORE
+
+PokemonMansionB1FG1Item3:
+	itemball TM_BLIZZARD ; Gen 1 TM14 (BLIZZARD) -> Crystal TM14
+
+PokemonMansionB1FG1Item4:
+	itemball TM_SOLARBEAM ; Gen 1 TM22 (SOLARBEAM) -> Crystal TM22
+
+NPC PokemonMansionB1FG1DiaryScript: Diary; Sept. 1/MEWTWO is far too/powerful.|We have failed to/curb its vicious/tendencies...
+PokemonMansionB1FG1Item5:
+	itemball SECRET_KEY
+
+
+;;TEXTS
+PokemonMansionB1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 23, 22, POKEMON_MANSION_1F_G1, 6
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 16, 23, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 0, TrainerPokemonMansionB1FG1A, -1
+	object_event 27, 11, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerPokemonMansionB1FG1B, -1
+	object_event 10,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item1, EVENT_MANB1F_ITEM1_G1
+	object_event  1, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item2, EVENT_MANB1F_ITEM2_G1
+	object_event 19, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item3, EVENT_MANB1F_ITEM3_G1
+	object_event  5,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item4, EVENT_MANB1F_ITEM4_G1
+	object_event 16, 20, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansionB1FG1DiaryScript, -1
+	object_event  5, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item5, EVENT_MANB1F_ITEM5_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

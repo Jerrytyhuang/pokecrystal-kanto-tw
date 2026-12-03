@@ -499,6 +499,28 @@ ScientistGroup:
 	db 29, KOFFING
 	db -1 ; end
 
+	; SCIENTIST_MAN1F_G1A (round 1)
+	; yellow ScientistData 4
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, ELECTRODE
+	db 29, WEEZING
+	db -1 ; end
+
+	; SCIENTIST_MAN3F_G1B (round 1)
+	; yellow ScientistData 12
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 33, MAGNEMITE
+	db 33, MAGNETON
+	db 33, VOLTORB
+	db -1 ; end
+
+	; SCIENTIST_MANB1F_G1B (round 1)
+	; yellow ScientistData 13
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 34, MAGNEMITE
+	db 34, ELECTRODE
+	db -1 ; end
+
 	; era1-gen end
 
 ErikaGroup:
@@ -2859,6 +2881,40 @@ FisherGroup:
 	db 24, MAGIKARP
 	db -1 ; end
 
+	; FISHER_ROUTE21_G1A (round 1)
+	; yellow FisherData 7
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 28, SEAKING
+	db 28, GOLDEEN
+	db 28, SEAKING
+	db 28, SEAKING
+	db -1 ; end
+
+	; FISHER_ROUTE21_G1B (round 1)
+	; yellow FisherData 9
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 27, MAGIKARP
+	db 27, MAGIKARP
+	db 27, MAGIKARP
+	db 27, MAGIKARP
+	db 27, MAGIKARP
+	db 27, MAGIKARP
+	db -1 ; end
+
+	; FISHER_ROUTE21_G1H (round 1)
+	; yellow FisherData 8
+	db "小剛@", TRAINERTYPE_NORMAL
+	db 31, SHELLDER
+	db 31, CLOYSTER
+	db -1 ; end
+
+	; FISHER_ROUTE21_G1I (round 1)
+	; yellow FisherData 10
+	db "阿翔@", TRAINERTYPE_NORMAL
+	db 33, SEAKING
+	db 33, GOLDEEN
+	db -1 ; end
+
 	; era1-gen end
 
 SwimmerMGroup:
@@ -3008,6 +3064,34 @@ SwimmerMGroup:
 	db "阿海@", TRAINERTYPE_NORMAL
 	db 16, HORSEA
 	db 16, SHELLDER
+	db -1 ; end
+
+	; SWIMMERM_ROUTE21_G1C (round 1)
+	; yellow SwimmerData 12
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 33, SEADRA
+	db 33, TENTACRUEL
+	db -1 ; end
+
+	; SWIMMERM_ROUTE21_G1E (round 1)
+	; yellow SwimmerData 13
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 37, STARMIE
+	db -1 ; end
+
+	; SWIMMERM_ROUTE21_G1F (round 1)
+	; yellow SwimmerData 14
+	db "小龍@", TRAINERTYPE_NORMAL
+	db 33, STARYU
+	db 33, WARTORTLE
+	db -1 ; end
+
+	; SWIMMERM_ROUTE21_G1G (round 1)
+	; yellow SwimmerData 15
+	db "阿志@", TRAINERTYPE_NORMAL
+	db 32, POLIWHIRL
+	db 32, TENTACOOL
+	db 32, SEADRA
 	db -1 ; end
 
 	; era1-gen end
@@ -3396,6 +3480,36 @@ SuperNerdGroup:
 	db 18, MAGNEMITE
 	db 18, MAGNEMITE
 	db 18, MAGNETON
+	db -1 ; end
+
+	; SUPER_NERD_CGYM_G1B (round 1)
+	; yellow SuperNerdData 9
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 36, VULPIX
+	db 36, VULPIX
+	db 36, NINETALES
+	db -1 ; end
+
+	; SUPER_NERD_CGYM_G1D (round 1)
+	; yellow SuperNerdData 10
+	db "小華@", TRAINERTYPE_NORMAL
+	db 34, PONYTA
+	db 34, CHARMANDER
+	db 34, VULPIX
+	db 34, GROWLITHE
+	db -1 ; end
+
+	; SUPER_NERD_CGYM_G1F (round 1)
+	; yellow SuperNerdData 11
+	db "小龍@", TRAINERTYPE_NORMAL
+	db 41, RAPIDASH
+	db -1 ; end
+
+	; SUPER_NERD_CGYM_G1H (round 1)
+	; yellow SuperNerdData 12
+	db "小剛@", TRAINERTYPE_NORMAL
+	db 37, GROWLITHE
+	db 37, VULPIX
 	db -1 ; end
 
 	; era1-gen end
@@ -3870,6 +3984,14 @@ BikerGroup:
 	db 28, WEEZING
 	db -1 ; end
 
+	; BIKER_ROUTE21_G1D (round 1)
+	; yellow CueBallData 9
+	db "小華@", TRAINERTYPE_NORMAL
+	db 31, TENTACOOL
+	db 31, TENTACOOL
+	db 31, TENTACRUEL
+	db -1 ; end
+
 	; era1-gen end
 
 BlaineGroup:
@@ -3879,6 +4001,19 @@ BlaineGroup:
 	db 45, MAGMAR,     THUNDERPUNCH, FIRE_PUNCH, SUNNY_DAY, CONFUSE_RAY
 	db 50, RAPIDASH,   QUICK_ATTACK, FIRE_SPIN, FURY_ATTACK, FIRE_BLAST
 	db -1 ; end
+
+INCLUDE "data/trainers/generated/blaine_rematch.asm"
+
+	; era1-gen begin
+	; BLAINE_GEN1 (round 1)
+	; yellow BlaineData 1
+	db "夏伯@", TRAINERTYPE_MOVES
+	db 48, NINETALES, FLAMETHROWER, TAIL_WHIP, QUICK_ATTACK, CONFUSE_RAY
+	db 50, RAPIDASH, STOMP, GROWL, FIRE_SPIN, TAKE_DOWN
+	db 54, ARCANINE, FLAMETHROWER, FIRE_BLAST, REFLECT, TAKE_DOWN
+	db -1 ; end
+
+	; era1-gen end
 
 BurglarGroup:
 	; BURGLAR (1)
@@ -3901,6 +4036,50 @@ BurglarGroup:
 	db 25, KOFFING
 	db 30, KOFFING
 	db -1 ; end
+
+	; era1-gen begin
+	; BURGLAR_MAN2F_G1A (round 1)
+	; yellow BurglarData 7
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 34, CHARMANDER
+	db 34, CHARMELEON
+	db -1 ; end
+
+	; BURGLAR_MAN3F_G1A (round 1)
+	; yellow BurglarData 8
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 38, NINETALES
+	db -1 ; end
+
+	; BURGLAR_MANB1F_G1A (round 1)
+	; yellow BurglarData 9
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 34, GROWLITHE
+	db 34, PONYTA
+	db -1 ; end
+
+	; BURGLAR_CGYM_G1C (round 1)
+	; yellow BurglarData 4
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 36, GROWLITHE
+	db 36, VULPIX
+	db 36, NINETALES
+	db -1 ; end
+
+	; BURGLAR_CGYM_G1E (round 1)
+	; yellow BurglarData 5
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 41, PONYTA
+	db -1 ; end
+
+	; BURGLAR_CGYM_G1G (round 1)
+	; yellow BurglarData 6
+	db "阿志@", TRAINERTYPE_NORMAL
+	db 37, VULPIX
+	db 37, GROWLITHE
+	db -1 ; end
+
+	; era1-gen end
 
 FirebreatherGroup:
 	; FIREBREATHER (1)

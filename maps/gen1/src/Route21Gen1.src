@@ -1,0 +1,39 @@
+; Route21 -> Route21Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route21Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute21G1A FISHER FISHER_ROUTE21_G1A EVENT_BEAT_ROUTE21_TRAINER_0_G1: 你想知道/魚有沒有/上鉤嗎？ || 可惡！ || 我什麼好東西/都釣不到！
+TRAINER TrainerRoute21G1B FISHER FISHER_ROUTE21_G1B EVENT_BEAT_ROUTE21_TRAINER_1_G1: 我大豐收喔！/要來比比看嗎？ || 可惡的/鯉魚王！ || 我好像只釣得到/鯉魚王！
+TRAINER TrainerRoute21G1C SWIMMERM SWIMMERM_ROUTE21_G1C EVENT_BEAT_ROUTE21_TRAINER_2_G1: 大海能洗滌/我的身體/和心靈！ || 哎呀！ || 我也喜歡/山喔！
+TRAINER TrainerRoute21G1D BIKER BIKER_ROUTE21_G1D EVENT_BEAT_ROUTE21_TRAINER_3_G1: 我游泳/有什麼不對？ || 卑鄙/的偷襲！ || 我看起來像什麼？/鑲釘的游泳圈？/滾開啦！
+TRAINER TrainerRoute21G1E SWIMMERM SWIMMERM_ROUTE21_G1E EVENT_BEAT_ROUTE21_TRAINER_4_G1: 我的寶可夢/全都是在海上/抓到的！ || 潛水！！/下去！！ || 你的寶可夢/是在哪抓的？
+TRAINER TrainerRoute21G1F SWIMMERM SWIMMERM_ROUTE21_G1F EVENT_BEAT_ROUTE21_TRAINER_5_G1: 我現在正在/參加鐵人三項！ || 呼……/呼……呼…… || 我累壞了！/可是還剩/自行車和/馬拉松啊！
+TRAINER TrainerRoute21G1G SWIMMERM SWIMMERM_ROUTE21_G1G EVENT_BEAT_ROUTE21_TRAINER_6_G1: 啊！感受/陽光和海風吧！ || 哇！/我輸了！ || 我曬到/快焦了！
+TRAINER TrainerRoute21G1H FISHER FISHER_ROUTE21_G1H EVENT_BEAT_ROUTE21_TRAINER_7_G1: 喂，別把魚/嚇跑啦！ || 抱歉！/我不是故意的！ || 我只是氣自己/什麼都/釣不到。
+TRAINER TrainerRoute21G1I FISHER FISHER_ROUTE21_G1I EVENT_BEAT_ROUTE21_TRAINER_8_G1: 陪我一下，/等魚上鉤吧！ || 這樣/打發了點時間。 || 喔，等等！/上鉤了！耶！
+
+;;TEXTS
+Route21Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4, 24, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1A, -1
+	object_event  6, 25, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1B, -1
+	object_event 10, 31, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1C, -1
+	object_event 12, 30, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1D, -1
+	object_event 16, 63, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1E, -1
+	object_event  5, 71, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1F, -1
+	object_event 15, 71, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute21G1G, -1
+	object_event 14, 56, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1H, -1
+	object_event 17, 57, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1I, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

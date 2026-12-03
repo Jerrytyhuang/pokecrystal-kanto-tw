@@ -476,3 +476,15 @@ INCBIN "data/tilesets/gen1_cemetery_metatiles.bin"
 
 TilesetGen1CemeteryColl::
 INCLUDE "data/tilesets/gen1_cemetery_collision.asm"
+
+
+SECTION "Gen1 Kanto Tileset Lab", ROMX
+
+TilesetGen1LabGFX::
+INCBIN "gfx/tilesets/gen1_lab.2bpp.lz"
+
+TilesetGen1LabMeta::
+INCBIN "data/tilesets/gen1_lab_metatiles.bin"
+
+TilesetGen1LabColl::
+INCLUDE "data/tilesets/gen1_lab_collision.asm"

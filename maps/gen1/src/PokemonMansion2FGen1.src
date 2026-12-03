@@ -1,0 +1,93 @@
+; PokemonMansion2F -> PokemonMansion2FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+PokemonMansion2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, PokemonMansion2FG1SwitchCallback
+
+TRAINER TrainerPokemonMansion2FG1A BURGLAR BURGLAR_MAN2F_G1A EVENT_BEAT_MAN2F_TRAINER_0_G1: 我出不去了！/這棟老房子/根本是個大迷宮！ || 不會吧！/我的戰利品！ || 開關會交替/打開和關上/不同的門！
+PokemonMansion2FG1Item1:
+	itemball CALCIUM
+
+NPC PokemonMansion2FG1Diary1Script: 日記：７月５日/南美洲，蓋亞那|在叢林深處/發現了新的/寶可夢。
+NPC PokemonMansion2FG1Diary2Script: 日記：７月１０日/我們將新發現的/寶可夢命名為/夢幻。
+
+PokemonMansion2FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 8, 4, $0e
+	changeblock 18, 8, $54
+	changeblock 6, 22, $5f
+	endcallback
+.on
+	changeblock 8, 4, $5f
+	changeblock 18, 8, $0e
+	changeblock 6, 22, $0e
+	endcallback
+
+PokemonMansion2FG1SwitchScript:
+	opentext
+	writetext PokemonMansion2FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansion2FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansion2FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansion2FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansion2FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 8, 4, $0e
+	changeblock 18, 8, $54
+	changeblock 6, 22, $5f
+	end
+.on
+	changeblock 8, 4, $5f
+	changeblock 18, 8, $0e
+	changeblock 6, 22, $0e
+	end
+
+T PokemonMansion2FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansion2FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansion2FG1SwitchNotPressedText: 還是先不要！
+
+
+;;TEXTS
+PokemonMansion2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5, 10, POKEMON_MANSION_1F_G1, 5
+	warp_event  7, 10, POKEMON_MANSION_3F_G1, 1
+	warp_event 25, 14, POKEMON_MANSION_3F_G1, 3
+	warp_event  6,  1, POKEMON_MANSION_3F_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  2, 11, BGEVENT_UP, PokemonMansion2FG1SwitchScript
+
+	def_object_events
+	object_event  3, 17, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 0, TrainerPokemonMansion2FG1A, -1
+	object_event 28,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansion2FG1Item1, EVENT_MAN2F_ITEM1_G1
+	object_event 18,  2, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansion2FG1Diary1Script, -1
+	object_event  3, 22, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansion2FG1Diary2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

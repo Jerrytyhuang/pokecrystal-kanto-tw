@@ -851,4 +851,34 @@ INCLUDE "maps/gen1/SilphCo11FGen1.asm"
 
 SECTION "R1 Map SilphCoElevatorGen1", ROMX
 INCLUDE "maps/gen1/SilphCoElevatorGen1.asm"
+
+SECTION "R1 Map Route21Gen1", ROMX
+INCLUDE "maps/gen1/Route21Gen1.asm"
+
+SECTION "R1 Map CinnabarIslandGen1", ROMX
+INCLUDE "maps/gen1/CinnabarIslandGen1.asm"
+
+SECTION "R1 Map PokemonMansion1FGen1", ROMX
+INCLUDE "maps/gen1/PokemonMansion1FGen1.asm"
+
+SECTION "R1 Map PokemonMansion2FGen1", ROMX
+INCLUDE "maps/gen1/PokemonMansion2FGen1.asm"
+
+SECTION "R1 Map PokemonMansion3FGen1", ROMX
+INCLUDE "maps/gen1/PokemonMansion3FGen1.asm"
+
+SECTION "R1 Map PokemonMansionB1FGen1", ROMX
+INCLUDE "maps/gen1/PokemonMansionB1FGen1.asm"
+
+SECTION "R1 Map CinnabarGymGen1", ROMX
+INCLUDE "maps/gen1/CinnabarGymGen1.asm"
+
+SECTION "R1 Map CinnabarLabGen1", ROMX
+INCLUDE "maps/gen1/CinnabarLabGen1.asm"
+
+SECTION "R1 Map CinnabarLabFossilRoomGen1", ROMX
+INCLUDE "maps/gen1/CinnabarLabFossilRoomGen1.asm"
+
+SECTION "R1 Map CinnabarMartGen1", ROMX
+INCLUDE "maps/gen1/CinnabarMartGen1.asm"
 ; r1maps end

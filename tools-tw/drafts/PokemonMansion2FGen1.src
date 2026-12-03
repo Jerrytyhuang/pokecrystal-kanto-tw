@@ -1,0 +1,36 @@
+; PokemonMansion2F -> PokemonMansion2FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _PokemonMansion2FSwitchText=A secret switch!|Press it? ## _PokemonMansion2FSwitchPressedText=Who wouldn't? ## _PokemonMansion2FSwitchNotPressedText=Not quite yet!
+	object_const_def
+
+PokemonMansion2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerPokemonMansion2FG1A BURGLAR BURGLAR_MAN2F_G1A EVENT_BEAT_MAN2F_TRAINER_0_G1: I can't get out!/This old place is/one big puzzle! || Oh no!/My bag of loot! || Switches open and/close alternating/sets of doors!
+PokemonMansion2FG1Item1:
+	itemball CALCIUM
+
+NPC PokemonMansion2FG1Diary1Script: Diary: July 5/Guyana,/South America|A new POKéMON was/discovered deep/in the jungle.
+NPC PokemonMansion2FG1Diary2Script: Diary: July 10/We christened the/newly discovered/POKéMON, MEW.
+
+;;TEXTS
+PokemonMansion2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5, 10, POKEMON_MANSION_1F_G1, 5
+	warp_event  7, 10, POKEMON_MANSION_3F_G1, 1
+	warp_event 25, 14, POKEMON_MANSION_3F_G1, 3
+	warp_event  6,  1, POKEMON_MANSION_3F_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3, 17, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 0, TrainerPokemonMansion2FG1A, -1
+	object_event 28,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansion2FG1Item1, EVENT_MAN2F_ITEM1_G1
+	object_event 18,  2, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansion2FG1Diary1Script, -1
+	object_event  3, 22, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansion2FG1Diary2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

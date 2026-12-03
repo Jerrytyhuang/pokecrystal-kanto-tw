@@ -41,6 +41,11 @@ TABLES = [  # (yellow file, crystal map const)
     ("SafariZoneEast", "SAFARI_ZONE_EAST_G1"),
     ("SafariZoneNorth", "SAFARI_ZONE_NORTH_G1"),
     ("SafariZoneWest", "SAFARI_ZONE_WEST_G1"),
+    ("Route21", "ROUTE_21"),
+    ("PokemonMansion1F", "POKEMON_MANSION_1F_G1"),
+    ("PokemonMansion2F", "POKEMON_MANSION_2F_G1"),
+    ("PokemonMansion3F", "POKEMON_MANSION_3F_G1"),
+    ("PokemonMansionB1F", "POKEMON_MANSION_B1F_G1"),
 ]
 
 

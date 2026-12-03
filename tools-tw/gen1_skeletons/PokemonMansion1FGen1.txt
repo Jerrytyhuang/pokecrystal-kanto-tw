@@ -1,0 +1,42 @@
+; PokemonMansion1F -> PokemonMansion1FGen1  15x14 blocks
+warp ('4', '27', 'LAST_MAP', '1')
+warp ('5', '27', 'LAST_MAP', '1')
+warp ('6', '27', 'LAST_MAP', '1')
+warp ('7', '27', 'LAST_MAP', '1')
+warp ('5', '10', 'POKEMON_MANSION_2F', '1')
+warp ('21', '23', 'POKEMON_MANSION_B1F', '1')
+warp ('26', '27', 'LAST_MAP', '1')
+warp ('27', '27', 'LAST_MAP', '1')
+obj ('17', '17', 'SPRITE_SCIENTIST', 'STAY', 'LEFT', 'TEXT_POKEMONMANSION1F_SCIENTIST', 'OPP_SCIENTIST', '4')
+obj ('14', '3', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSION1F_ESCAPE_ROPE', 'ESCAPE_ROPE')
+obj ('18', '21', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSION1F_CARBOS', 'CARBOS')
+
+_PokemonMansion1FScientistBattleText::
+	text "Who are you? There"
+	line "shouldn't be"
+	cont "anyone here."
+	done
+
+_PokemonMansion1FScientistEndBattleText::
+	text "Ouch!"
+	prompt
+
+_PokemonMansion1FScientistAfterBattleText::
+	text "A key? I don't"
+	line "know what you're"
+	cont "talking about."
+	done
+
+_PokemonMansion1FSwitchText::
+	text "A secret switch!"
+
+	para "Press it?"
+	done
+
+_PokemonMansion1FSwitchPressedText::
+	text "Who wouldn't?"
+	prompt
+
+_PokemonMansion1FSwitchNotPressedText::
+	text "Not quite yet!"
+	done

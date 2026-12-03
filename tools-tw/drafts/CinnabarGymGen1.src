@@ -1,0 +1,43 @@
+; CinnabarGym -> CinnabarGymGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _CinnabarGymBlainePreBattleText=Hah!|I am BLAINE! I/am the LEADER of/CINNABAR GYM!|My fiery POKéMON/will incinerate/all challengers!|Hah! You better/have BURN HEAL! ## _CinnabarGymBlaineReceivedVolcanoBadgeText=I have/burnt out!|You have earned/the VOLCANOBADGE! ## _CinnabarGymBlainePostBattleAdviceText=FIRE BLAST is the/ultimate fire/technique!|Don't waste it on/water POKéMON! ## _CinnabarGymBlaineVolcanoBadgeInfoText=Hah!|The VOLCANOBADGE/heightens the/SPECIAL abilities/of your POKéMON!|Here, you can/have this too! ## _CinnabarGymBlaineReceivedTM38Text=<PLAYER> received//! ## _CinnabarGymBlaineTM38ExplanationText=|TM38 contains/FIRE BLAST!|Teach it to fire-/type POKéMON!|CHARMELEON or/PONYTA would be/good bets! ## _CinnabarGymBlaineTM38NoRoomText=Make room for my/gift! ## _CinnabarGymSuperNerd1BattleText=Do you know how/hot POKéMON fire/breath can get? ## _CinnabarGymSuperNerd1EndBattleText=Yow!/Hot, hot, hot! ## _CinnabarGymSuperNerd1AfterBattleText=Fire, or to be/more precise,/combustion...|Blah, blah, blah,/blah... ## _CinnabarGymSuperNerd2BattleText=I was a thief, but/I became straight/as a trainer! ## _CinnabarGymSuperNerd2EndBattleText=I/surrender! ## _CinnabarGymSuperNerd2AfterBattleText=I can't help/stealing other/people's POKéMON! ## _CinnabarGymSuperNerd3BattleText=You can't win!/I have studied/POKéMON totally! ## _CinnabarGymSuperNerd3EndBattleText=Waah!/My studies! ## _CinnabarGymSuperNerd3AfterBattleText=My theories are/too complicated/for you! ## _CinnabarGymSuperNerd4BattleText=I just like using/fire POKéMON! ## _CinnabarGymSuperNerd4EndBattleText=Too hot/to handle! ## _CinnabarGymSuperNerd4AfterBattleText=I wish there was/a thief POKéMON!/I'd use that! ## _CinnabarGymSuperNerd5BattleText=I know why BLAINE/became a trainer! ## _CinnabarGymSuperNerd5EndBattleText=Ow! ## _CinnabarGymSuperNerd5AfterBattleText=BLAINE was lost/in the mountains/when a fiery bird/POKéMON appeared.|Its light enabled/BLAINE to find/his way down! ## _CinnabarGymSuperNerd6BattleText=I've been to many/GYMs, but this is/my favorite! ## _CinnabarGymSuperNerd6EndBattleText=Yowza!/Too hot! ## _CinnabarGymSuperNerd6AfterBattleText=Us fire POKéMON/fans like PONYTA/and NINETALES! ## _CinnabarGymSuperNerd7BattleText=Fire is weak/against H2O! ## _CinnabarGymSuperNerd7EndBattleText=Oh!/Snuffed out! ## _CinnabarGymSuperNerd7AfterBattleText=Water beats fire!/But, fire melts/ice POKéMON! ## _CinnabarGymGymGuideChampInMakingText=Yo! Champ in/making!|The hot-headed/BLAINE is a fire/POKéMON pro!|Douse his spirits/with water!|You better take/some BURN HEALs! ## _CinnabarGymGymGuideBeatBlaineText=<PLAYER>! You beat/that fire brand! ## _CinnabarGymText_1=This GYM is also/known as the QUIZ/GYM.|You have to take a/quiz if you want/to see BLAINE.|You don't have to/fight us if you/get it right. ## _CinnabarGymText_2=Think you can do/it? ## _CinnabarGymText_3=This one's tricky! ## _CinnabarGymText_4=POKéMON enjoy/quizzes too! ## _CinnabarGymText_5=I like it here at/QUIZ GYM. ## _CinnabarGymText_6=This is the last/question. ## _CinnabarGymText_7=Come on, answer/the question!
+	object_const_def
+
+CinnabarGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerCinnabarGymG1A BLAINE BLAINE_CGYM_G1A EVENT_BEAT_CGYM_TRAINER_0_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1B SUPER_NERD SUPER_NERD_CGYM_G1B EVENT_BEAT_CGYM_TRAINER_1_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1C BURGLAR BURGLAR_CGYM_G1C EVENT_BEAT_CGYM_TRAINER_2_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1D SUPER_NERD SUPER_NERD_CGYM_G1D EVENT_BEAT_CGYM_TRAINER_3_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1E BURGLAR BURGLAR_CGYM_G1E EVENT_BEAT_CGYM_TRAINER_4_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1F SUPER_NERD SUPER_NERD_CGYM_G1F EVENT_BEAT_CGYM_TRAINER_5_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1G BURGLAR BURGLAR_CGYM_G1G EVENT_BEAT_CGYM_TRAINER_6_G1: ? || ? || ?
+TRAINER TrainerCinnabarGymG1H SUPER_NERD SUPER_NERD_CGYM_G1H EVENT_BEAT_CGYM_TRAINER_7_G1: ? || ? || ?
+; TODO scripted CinnabarGymGymGuideText: 
+NPC CinnabarGymG1GymGuideScript: ?
+
+;;TEXTS
+CinnabarGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16, 17, LAST_MAP, 2 ; TODO dest
+	warp_event 17, 17, LAST_MAP, 2 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1A, -1
+	object_event 17,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1B, -1
+	object_event 17,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1C, -1
+	object_event 11,  4, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1D, -1
+	object_event 11,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1E, -1
+	object_event 11, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1F, -1
+	object_event  3, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1G, -1
+	object_event  3,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1H, -1
+	object_event 16, 13, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarGymG1GymGuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

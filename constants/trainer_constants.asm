@@ -163,6 +163,9 @@ DEF KRIS EQU __trainer_class__
 	const SCIENTIST_SILPH8_G1B
 	const SCIENTIST_SILPH9_G1B
 	const SCIENTIST_SILPH10_G1B
+	const SCIENTIST_MAN1F_G1A
+	const SCIENTIST_MAN3F_G1B
+	const SCIENTIST_MANB1F_G1B
 	; era1-gen end
 
 	trainerclass ERIKA ; 15
@@ -588,6 +591,10 @@ DEF KRIS EQU __trainer_class__
 	const FISHER_R12_G1E
 	const FISHER_R12_G1F
 	const FISHER_R12_G1G
+	const FISHER_ROUTE21_G1A
+	const FISHER_ROUTE21_G1B
+	const FISHER_ROUTE21_G1H
+	const FISHER_ROUTE21_G1I
 	; era1-gen end
 
 	trainerclass SWIMMERM ; 26
@@ -614,6 +621,10 @@ DEF KRIS EQU __trainer_class__
 	const PARKER
 	; era1-gen begin
 	const SWIMMERM_CERULEAN_GYM_G1
+	const SWIMMERM_ROUTE21_G1C
+	const SWIMMERM_ROUTE21_G1E
+	const SWIMMERM_ROUTE21_G1F
+	const SWIMMERM_ROUTE21_G1G
 	; era1-gen end
 
 	trainerclass SWIMMERF ; 27
@@ -685,6 +696,10 @@ DEF KRIS EQU __trainer_class__
 	const SUPER_NERD_R8_G1C
 	const SUPER_NERD_R11_G1D
 	const SUPER_NERD_R11_G1I
+	const SUPER_NERD_CGYM_G1B
+	const SUPER_NERD_CGYM_G1D
+	const SUPER_NERD_CGYM_G1F
+	const SUPER_NERD_CGYM_G1H
 	; era1-gen end
 
 	trainerclass RIVAL2 ; 2a
@@ -762,15 +777,35 @@ DEF KRIS EQU __trainer_class__
 	const BIKER_R14_G1J
 	const BIKER_R15_G1G
 	const BIKER_R15_G1H
+	const BIKER_ROUTE21_G1D
 	; era1-gen end
 
 	trainerclass BLAINE ; 2e
 	const BLAINE1
+	const BLAINE_REMATCH1
+	const BLAINE_REMATCH2
+	const BLAINE_REMATCH3
+	const BLAINE_REMATCH4
+	const BLAINE_REMATCH5
+	const BLAINE_REMATCH6
+	const BLAINE_REMATCH7
+	const BLAINE_REMATCH8
+	; era1-gen begin
+	const BLAINE_GEN1
+	; era1-gen end
 
 	trainerclass BURGLAR ; 2f
 	const DUNCAN
 	const EDDIE
 	const COREY
+	; era1-gen begin
+	const BURGLAR_MAN2F_G1A
+	const BURGLAR_MAN3F_G1A
+	const BURGLAR_MANB1F_G1A
+	const BURGLAR_CGYM_G1C
+	const BURGLAR_CGYM_G1E
+	const BURGLAR_CGYM_G1G
+	; era1-gen end
 
 	trainerclass FIREBREATHER ; 30
 	const OTIS

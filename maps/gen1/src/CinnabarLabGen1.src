@@ -1,0 +1,34 @@
+; CinnabarLab -> CinnabarLabGen1, Gen 1 layout (round 1).
+	object_const_def
+
+CinnabarLabGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC CinnabarLabG1FishingGuruScript: 我們在這裡/深入研究/寶可夢。|常常有人帶著/稀有的寶可夢/來請我們檢查。
+SIGN CinnabarLabG1Photo: 研究所創辦人/藤博士的照片！
+SIGN CinnabarLabG1MeetingRoomSign: 寶可夢研究所/會議室
+SIGN CinnabarLabG1RAndDSign: 寶可夢研究所/研發室
+SIGN CinnabarLabG1TestingRoomSign: 寶可夢研究所/測試室
+
+;;TEXTS
+CinnabarLabGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CINNABAR_ISLAND, 4
+	warp_event  3,  7, CINNABAR_ISLAND, 4
+	warp_event 16,  4, CINNABAR_LAB_FOSSIL_ROOM_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  3,  2, BGEVENT_READ, CinnabarLabG1Photo
+	bg_event  9,  4, BGEVENT_READ, CinnabarLabG1MeetingRoomSign
+	bg_event 13,  4, BGEVENT_READ, CinnabarLabG1RAndDSign
+	bg_event 17,  4, BGEVENT_READ, CinnabarLabG1TestingRoomSign
+
+	def_object_events
+	object_event  1,  3, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarLabG1FishingGuruScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

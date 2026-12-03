@@ -1,0 +1,30 @@
+@drop CinnabarIslandG1MartSign
+@drop CinnabarIslandG1PokeCenterSign
+CinnabarIslandG1GirlScript = 紅蓮道館的夏伯/是個怪人，/在這裡住了/好幾十年了。
+CinnabarIslandG1GamblerScript = 科學家們在那棟/燒毀的建築裡/做實驗。
+CinnabarIslandG1Sign = 紅蓮島/燃燒著熱情的/火焰之鎮
+CinnabarIslandG1PokemonLabSign = 寶可夢研究所
+CinnabarIslandG1GymSign = 紅蓮島寶可夢道館/館主：夏伯|火爆的/猜謎大師！
+@raw
+CinnabarIslandG1MartSign:
+	jumpstd MartSignScript
+
+CinnabarIslandG1PokeCenterSign:
+	jumpstd PokecenterSignScript
+
+CinnabarIslandG1GymDoorScript:
+	checkevent EVENT_GOT_SECRET_KEY_G1
+	iftrue .open
+	opentext
+	writetext CinnabarIslandG1DoorLockedText
+	waitbutton
+	closetext
+	applymovement PLAYER, CinnabarIslandG1StepDownMovement
+.open
+	end
+
+CinnabarIslandG1StepDownMovement:
+	step DOWN
+	step_end
+
+T CinnabarIslandG1DoorLockedText: 門鎖上了……

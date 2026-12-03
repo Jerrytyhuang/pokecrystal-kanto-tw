@@ -63,4 +63,5 @@ Tilesets::
 	tileset TilesetGen1Facility
 	tileset TilesetGen1Underground
 	tileset TilesetGen1Cemetery
+	tileset TilesetGen1Lab
 	assert_table_length NUM_TILESETS + 1

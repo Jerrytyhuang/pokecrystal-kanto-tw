@@ -1,0 +1,41 @@
+; CinnabarLab -> CinnabarLabGen1  9x4 blocks
+warp ('2', '7', 'LAST_MAP', '3')
+warp ('3', '7', 'LAST_MAP', '3')
+warp ('8', '4', 'CINNABAR_LAB_TRADE_ROOM', '1')
+warp ('12', '4', 'CINNABAR_LAB_METRONOME_ROOM', '1')
+warp ('16', '4', 'CINNABAR_LAB_FOSSIL_ROOM', '1')
+bg ('3', '2', 'TEXT_CINNABARLAB_PHOTO')
+bg ('9', '4', 'TEXT_CINNABARLAB_MEETING_ROOM_SIGN')
+bg ('13', '4', 'TEXT_CINNABARLAB_R_AND_D_SIGN')
+bg ('17', '4', 'TEXT_CINNABARLAB_TESTING_ROOM_SIGN')
+obj ('1', '3', 'SPRITE_FISHING_GURU', 'STAY', 'NONE', 'TEXT_CINNABARLAB_FISHING_GURU')
+
+_CinnabarLabFishingGuruText::
+	text "We study #MON"
+	line "extensively here."
+
+	para "People often bring"
+	line "us rare #MON"
+	cont "for examination."
+	done
+
+_CinnabarLabPhotoText::
+	text "A photo of the"
+	line "LAB's founder,"
+	cont "DR.FUJI!"
+	done
+
+_CinnabarLabMeetingRoomSignText::
+	text "#MON LAB"
+	line "Meeting Room"
+	done
+
+_CinnabarLabRAndDSignText::
+	text "#MON LAB"
+	line "R-and-D Room"
+	done
+
+_CinnabarLabTestingRoomSignText::
+	text "#MON LAB"
+	line "Testing Room"
+	done

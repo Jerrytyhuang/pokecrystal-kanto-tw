@@ -205,6 +205,11 @@ def pika_power_check():
     std_lo = pika_stat(35, hpdv, 0, M(pm + 31), True)
     std_max = pika_stat(35, hpdv, sx[0], M(pm + 31), True)
     bhp, php = _w16(A("wBattleMonHP")), _w16(pm + 0x22)
+    st = M(A("wBattleMonStatus"))
+    if st & (1 << 6):  # paralysis quarters Speed (Crystal ApplyPrzEffectOnSpeed)
+        want[3] = max(1, want[3] // 4)
+    if st & (1 << 4):  # burn halves Attack
+        want[1] = max(1, want[1] // 2)
     if got != want:
         v.fail(f"own Pikachu battle stats {got} != base-120 stats {want}")
     if not std_lo <= party_max <= std_max:

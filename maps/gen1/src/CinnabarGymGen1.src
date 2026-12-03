@@ -1,0 +1,386 @@
+; CinnabarGym -> CinnabarGymGen1, Gen 1 layout (round 1).
+	object_const_def
+
+CinnabarGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, CinnabarGymG1GatesCallback
+
+TRAINER TrainerCinnabarGymG1B SUPER_NERD SUPER_NERD_CGYM_G1B EVENT_BEAT_CGYM_TRAINER_1_G1: 你知道寶可夢/噴出的火焰/有多燙嗎？ || 哇！/燙燙燙！ || 火，或者更精確/地說是燃燒……|嘰哩呱啦，/嘰哩呱啦……
+TRAINER TrainerCinnabarGymG1C BURGLAR BURGLAR_CGYM_G1C EVENT_BEAT_CGYM_TRAINER_2_G1: 我以前是小偷，/當了訓練家後/就改邪歸正了！ || 我/投降！ || 我還是忍不住/想偷別人的/寶可夢！
+TRAINER TrainerCinnabarGymG1D SUPER_NERD SUPER_NERD_CGYM_G1D EVENT_BEAT_CGYM_TRAINER_3_G1: 你贏不了的！/我把寶可夢/徹底研究過了！ || 哇啊！/我的研究！ || 我的理論/對你來說/太複雜了！
+TRAINER TrainerCinnabarGymG1E BURGLAR BURGLAR_CGYM_G1E EVENT_BEAT_CGYM_TRAINER_4_G1: 我就是喜歡用/火屬性寶可夢！ || 太燙了/受不了！ || 真希望有/小偷寶可夢！/我一定會用！
+TRAINER TrainerCinnabarGymG1F SUPER_NERD SUPER_NERD_CGYM_G1F EVENT_BEAT_CGYM_TRAINER_5_G1: 我知道夏伯/成為訓練家/的原因喔！ || 好痛！ || 夏伯在山裡/迷路時，出現了/一隻火焰鳥/寶可夢。|牠的光芒讓夏伯/找到了下山/的路！
+TRAINER TrainerCinnabarGymG1G BURGLAR BURGLAR_CGYM_G1G EVENT_BEAT_CGYM_TRAINER_6_G1: 我去過很多/道館，但這裡/是我的最愛！ || 哇！/太燙了！ || 我們火屬性迷/最喜歡小火馬/和九尾了！
+TRAINER TrainerCinnabarGymG1H SUPER_NERD SUPER_NERD_CGYM_G1H EVENT_BEAT_CGYM_TRAINER_7_G1: 火怕水！ || 噢！/被澆熄了！ || 水剋火！/但是火能融化/冰屬性寶可夢！
+
+CinnabarGymG1BlaineScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_BLAINE_G1
+	iftrue .Beaten
+	writetext CinnabarGymG1BlaineIntroText
+	waitbutton
+	closetext
+	winlosstext CinnabarGymG1BlaineWinText, 0
+	loadtrainer BLAINE, BLAINE_GEN1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_BLAINE_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_1_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_2_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_3_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_4_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_5_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_6_G1
+	setevent EVENT_BEAT_CGYM_TRAINER_7_G1
+	opentext
+	writetext CinnabarGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_VOLCANOBADGE
+	writetext CinnabarGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM38_BLAINE_G1
+	iffalse .GiveTM
+	writetext CinnabarGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext CinnabarGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext CinnabarGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	ifequal 6, .Tier6
+	ifequal 5, .Tier5
+	ifequal 4, .Tier4
+	ifequal 3, .Tier3
+	ifequal 2, .Tier2
+	loadtrainer BLAINE, BLAINE_REMATCH1
+	sjump .Fight
+.Tier2:
+	loadtrainer BLAINE, BLAINE_REMATCH2
+	sjump .Fight
+.Tier3:
+	loadtrainer BLAINE, BLAINE_REMATCH3
+	sjump .Fight
+.Tier4:
+	loadtrainer BLAINE, BLAINE_REMATCH4
+	sjump .Fight
+.Tier5:
+	loadtrainer BLAINE, BLAINE_REMATCH5
+	sjump .Fight
+.Tier6:
+	loadtrainer BLAINE, BLAINE_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer BLAINE, BLAINE_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer BLAINE, BLAINE_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext CinnabarGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext CinnabarGymG1AfterText
+	waitbutton
+	closetext
+	end
+
+.GiveTM:
+	writetext CinnabarGymG1TakeThisText
+	promptbutton
+	verbosegiveitem TM_FIRE_BLAST ; Gen 1 TM38 Fire Blast = Crystal TM38 Fire Blast
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM38_BLAINE_G1
+	writetext CinnabarGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext CinnabarGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+CinnabarGymG1GymGuideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_BLAINE_G1
+	iftrue .won
+	writetext CinnabarGymG1GuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext CinnabarGymG1GuideWonText
+	waitbutton
+	closetext
+	end
+
+CinnabarGymG1GatesCallback:
+	checkevent EVENT_CGYM_GATE1_G1
+	iftrue .g1
+	checkevent EVENT_BEAT_CGYM_TRAINER_1_G1
+	iftrue .g1
+	changeblock 18, 6, $54
+	sjump .n1
+.g1
+	changeblock 18, 6, $0e
+.n1
+	checkevent EVENT_CGYM_GATE2_G1
+	iftrue .g2
+	checkevent EVENT_BEAT_CGYM_TRAINER_2_G1
+	iftrue .g2
+	changeblock 12, 6, $54
+	sjump .n2
+.g2
+	changeblock 12, 6, $0e
+.n2
+	checkevent EVENT_CGYM_GATE3_G1
+	iftrue .g3
+	checkevent EVENT_BEAT_CGYM_TRAINER_3_G1
+	iftrue .g3
+	changeblock 12, 12, $54
+	sjump .n3
+.g3
+	changeblock 12, 12, $0e
+.n3
+	checkevent EVENT_CGYM_GATE4_G1
+	iftrue .g4
+	checkevent EVENT_BEAT_CGYM_TRAINER_4_G1
+	iftrue .g4
+	changeblock 6, 16, $5f
+	sjump .n4
+.g4
+	changeblock 6, 16, $0e
+.n4
+	checkevent EVENT_CGYM_GATE5_G1
+	iftrue .g5
+	checkevent EVENT_BEAT_CGYM_TRAINER_5_G1
+	iftrue .g5
+	changeblock 4, 12, $54
+	sjump .n5
+.g5
+	changeblock 4, 12, $0e
+.n5
+	checkevent EVENT_CGYM_GATE6_G1
+	iftrue .g6
+	checkevent EVENT_BEAT_CGYM_TRAINER_6_G1
+	iftrue .g6
+	changeblock 4, 6, $54
+	sjump .n6
+.g6
+	changeblock 4, 6, $0e
+.n6
+	endcallback
+
+CinnabarGymG1Quiz1Script:
+	opentext
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question1Text
+	yesorno
+	iffalse .wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	checkevent EVENT_CGYM_GATE1_G1
+	iftrue .done
+	setevent EVENT_CGYM_GATE1_G1
+	changeblock 18, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.done
+	end
+.wrong
+	writetext CinnabarGymG1WrongText
+	waitbutton
+	closetext
+	end
+
+T CinnabarGymG1Question1Text: 綠毛蟲會進化成/巴大蝶？
+CinnabarGymG1Quiz2Script:
+	opentext
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question2Text
+	yesorno
+	iftrue .wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	checkevent EVENT_CGYM_GATE2_G1
+	iftrue .done
+	setevent EVENT_CGYM_GATE2_G1
+	changeblock 12, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.done
+	end
+.wrong
+	writetext CinnabarGymG1WrongText
+	waitbutton
+	closetext
+	end
+
+T CinnabarGymG1Question2Text: 寶可夢聯盟認證的/徽章共有９個？
+CinnabarGymG1Quiz3Script:
+	opentext
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question3Text
+	yesorno
+	iftrue .wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	checkevent EVENT_CGYM_GATE3_G1
+	iftrue .done
+	setevent EVENT_CGYM_GATE3_G1
+	changeblock 12, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.done
+	end
+.wrong
+	writetext CinnabarGymG1WrongText
+	waitbutton
+	closetext
+	end
+
+T CinnabarGymG1Question3Text: 蚊香蝌蚪會進化/３次？
+CinnabarGymG1Quiz4Script:
+	opentext
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question4Text
+	yesorno
+	iftrue .wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	checkevent EVENT_CGYM_GATE4_G1
+	iftrue .done
+	setevent EVENT_CGYM_GATE4_G1
+	changeblock 6, 16, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.done
+	end
+.wrong
+	writetext CinnabarGymG1WrongText
+	waitbutton
+	closetext
+	end
+
+T CinnabarGymG1Question4Text: 電屬性招式對/地面屬性寶可夢/有效？
+CinnabarGymG1Quiz5Script:
+	opentext
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question5Text
+	yesorno
+	iffalse .wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	checkevent EVENT_CGYM_GATE5_G1
+	iftrue .done
+	setevent EVENT_CGYM_GATE5_G1
+	changeblock 4, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.done
+	end
+.wrong
+	writetext CinnabarGymG1WrongText
+	waitbutton
+	closetext
+	end
+
+T CinnabarGymG1Question5Text: 同種類、同等級的/寶可夢並不是/完全一樣的？
+CinnabarGymG1Quiz6Script:
+	opentext
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question6Text
+	yesorno
+	iftrue .wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	checkevent EVENT_CGYM_GATE6_G1
+	iftrue .done
+	setevent EVENT_CGYM_GATE6_G1
+	changeblock 4, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.done
+	end
+.wrong
+	writetext CinnabarGymG1WrongText
+	waitbutton
+	closetext
+	end
+
+T CinnabarGymG1Question6Text: 招式學習器２８/是墓碑攻擊？
+T CinnabarGymG1BlaineIntroText: 哈！|我是夏伯！/紅蓮道館的/館主！|我火熱的寶可夢/會把挑戰者/全部燒成灰燼！|哈！你最好/帶好灼傷藥！
+T! CinnabarGymG1BlaineWinText: 我燃燒殆盡了！|你贏得了/深紅徽章！
+T CinnabarGymG1ReceivedBadgeText: <PLAYER>得到了/深紅徽章！
+T CinnabarGymG1BadgeInfoText: 哈！|深紅徽章能提升/寶可夢的/特殊能力！
+T CinnabarGymG1TakeThisText: 這個也/送給你吧！
+T CinnabarGymG1TMExplanationText: 招式學習器３８/是大字爆炎！|教給火屬性的/寶可夢吧！|火恐龍或小火馬/都是不錯的選擇！
+T CinnabarGymG1NoRoomText: 先騰出空間/放我的禮物！
+T CinnabarGymG1AfterText: 大字爆炎是/最強的/火屬性招式！|別浪費在/水屬性寶可夢/身上啊！
+T CinnabarGymG1RematchAskText: 夏伯：哈！|又來挑戰/我的火焰了嗎？
+T CinnabarGymG1RematchAcceptText: 很好！/燃燒吧！
+T! CinnabarGymG1RematchWinText: 我又燃燒/殆盡了！
+T CinnabarGymG1RematchAfterText: 哈！/你的鬥志/比我的火焰/還要熱啊！
+T CinnabarGymG1GuideText: 喲！未來的冠軍！|火爆的夏伯是/火屬性寶可夢的/專家！|用水澆熄他的/氣勢吧！|你最好多帶點/灼傷藥喔！
+T CinnabarGymG1GuideWonText: <PLAYER>！/你打敗了那個/火爆男！
+T CinnabarGymG1QuizIntroText: 寶可夢猜謎！|答對了，通往/下個房間的門/就會打開！
+T CinnabarGymG1CorrectText: 完全正確！|請通過吧！
+T CinnabarGymG1WrongText: 抱歉！/答錯了！
+
+;;TEXTS
+CinnabarGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16, 17, CINNABAR_ISLAND, 3
+	warp_event 17, 17, CINNABAR_ISLAND, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 15,  7, BGEVENT_UP, CinnabarGymG1Quiz1Script
+	bg_event 10,  1, BGEVENT_UP, CinnabarGymG1Quiz2Script
+	bg_event  9,  7, BGEVENT_UP, CinnabarGymG1Quiz3Script
+	bg_event  9, 13, BGEVENT_UP, CinnabarGymG1Quiz4Script
+	bg_event  1, 13, BGEVENT_UP, CinnabarGymG1Quiz5Script
+	bg_event  1,  7, BGEVENT_UP, CinnabarGymG1Quiz6Script
+
+	def_object_events
+	object_event  3,  3, SPRITE_BLAINE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarGymG1BlaineScript, -1
+	object_event 17,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1B, -1
+	object_event 17,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1C, -1
+	object_event 11,  4, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1D, -1
+	object_event 11,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1E, -1
+	object_event 11, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1F, -1
+	object_event  3, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1G, -1
+	object_event  3,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1H, -1
+	object_event 16, 13, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarGymG1GymGuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

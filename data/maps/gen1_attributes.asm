@@ -39,7 +39,7 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 ; Vanilla blocks/scripts/events, but connected to the Gen 1 neighbours.
 	map_attributes PalletTownEra1, PALLET_TOWN_ERA1, $0f
 	connection north, Route1Gen1, ROUTE_1_GEN1, -1
-	connection south, Route21, ROUTE_21, 0
+	connection south, Route21Gen1, ROUTE_21_GEN1, -1
 
 	map_attributes Route22Era1, ROUTE_22_ERA1, $2c
 	connection east, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -4
@@ -387,4 +387,30 @@ DEF SafariZoneSecretHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
 	map_attributes SilphCo11FGen1, SILPH_CO_11F_G1, $00
 
 	map_attributes SilphCoElevatorGen1, SILPH_CO_ELEVATOR_G1, $00
+
+	map_attributes Route21Gen1, ROUTE_21_GEN1, $43
+	connection north, PalletTownEra1, PALLET_TOWN_ERA1, 1
+	connection south, CinnabarIslandGen1, CINNABAR_ISLAND_GEN1, 0
+
+	map_attributes CinnabarIslandGen1, CINNABAR_ISLAND_GEN1, $43
+	connection north, Route21Gen1, ROUTE_21_GEN1, 0
+	connection east, Route20, ROUTE_20, 0
+
+	map_attributes PokemonMansion1FGen1, POKEMON_MANSION_1F_G1, $00
+
+	map_attributes PokemonMansion2FGen1, POKEMON_MANSION_2F_G1, $00
+
+	map_attributes PokemonMansion3FGen1, POKEMON_MANSION_3F_G1, $00
+
+	map_attributes PokemonMansionB1FGen1, POKEMON_MANSION_B1F_G1, $00
+
+	map_attributes CinnabarGymGen1, CINNABAR_GYM_G1, $00
+
+	map_attributes CinnabarLabGen1, CINNABAR_LAB_G1, $00
+
+	map_attributes CinnabarLabFossilRoomGen1, CINNABAR_LAB_FOSSIL_ROOM_G1, $00
+
+DEF CinnabarMartGen1_Blocks EQUS "FuchsiaMart_Blocks"
+
+	map_attributes CinnabarMartGen1, CINNABAR_MART_G1, $00
 ; r1maps end

@@ -197,6 +197,16 @@ ENDM
 	map_const ROUTE_20,                                    30,  9 ;  6
 	map_const ROUTE_21,                                    10, 18 ;  7
 	map_const CINNABAR_ISLAND,                             10,  9 ;  8
+	; r1maps begin CINNABAR
+	map_const POKEMON_MANSION_1F_G1, 15, 14 ; round 1 only
+	map_const POKEMON_MANSION_2F_G1, 15, 14 ; round 1 only
+	map_const POKEMON_MANSION_3F_G1, 15, 9 ; round 1 only
+	map_const POKEMON_MANSION_B1F_G1, 15, 14 ; round 1 only
+	map_const CINNABAR_GYM_G1, 10, 9 ; round 1 only
+	map_const CINNABAR_LAB_G1, 9, 4 ; round 1 only
+	map_const CINNABAR_LAB_FOSSIL_ROOM_G1, 4, 4 ; round 1 only
+	map_const CINNABAR_MART_G1, 6, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup CERULEAN                                             ;  7
@@ -665,4 +675,6 @@ ENDM
 	era_variant_const SAFFRON_CITY_GEN1, SAFFRON_CITY, 20, 18
 	era_variant_const SAFFRON_GYM_GEN1, SAFFRON_GYM, 10, 9
 	era_variant_const SILPH_CO_1F_GEN1, SILPH_CO_1F, 15, 9
+	era_variant_const ROUTE_21_GEN1, ROUTE_21, 10, 45
+	era_variant_const CINNABAR_ISLAND_GEN1, CINNABAR_ISLAND, 10, 9
 ; r1maps end

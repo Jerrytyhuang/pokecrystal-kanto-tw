@@ -1,0 +1,68 @@
+@flags EVENT_MANSION_SWITCH_ON_G1
+@warp 1 = CINNABAR_ISLAND, 2
+@warp 2 = CINNABAR_ISLAND, 2
+@warp 3 = CINNABAR_ISLAND, 2
+@warp 4 = CINNABAR_ISLAND, 2
+@warp 7 = CINNABAR_ISLAND, 2
+@warp 8 = CINNABAR_ISLAND, 2
+TrainerPokemonMansion1FG1A = 你是誰？/這裡不應該/有人才對。 || 好痛！ || 鑰匙？我不知道/你在說什麼。
+@raw
+PokemonMansion1FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 24, 12, $0e
+	changeblock 16, 6, $2d
+	changeblock 20, 16, $2d
+	changeblock 26, 26, $2d
+	endcallback
+.on
+	changeblock 24, 12, $2d
+	changeblock 16, 6, $0e
+	changeblock 20, 16, $0e
+	changeblock 26, 26, $0e
+	endcallback
+
+PokemonMansion1FG1SwitchScript:
+	opentext
+	writetext PokemonMansion1FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansion1FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansion1FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansion1FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansion1FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 24, 12, $0e
+	changeblock 16, 6, $2d
+	changeblock 20, 16, $2d
+	changeblock 26, 26, $2d
+	end
+.on
+	changeblock 24, 12, $2d
+	changeblock 16, 6, $0e
+	changeblock 20, 16, $0e
+	changeblock 26, 26, $0e
+	end
+
+T PokemonMansion1FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansion1FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansion1FG1SwitchNotPressedText: 還是先不要！
+

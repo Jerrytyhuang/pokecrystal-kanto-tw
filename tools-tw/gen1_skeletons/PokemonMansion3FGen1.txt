@@ -1,0 +1,47 @@
+; PokemonMansion3F -> PokemonMansion3FGen1  15x9 blocks
+warp ('7', '10', 'POKEMON_MANSION_2F', '2')
+warp ('6', '1', 'POKEMON_MANSION_2F', '4')
+warp ('25', '14', 'POKEMON_MANSION_2F', '3')
+obj ('5', '11', 'SPRITE_SUPER_NERD', 'WALK', 'LEFT_RIGHT', 'TEXT_POKEMONMANSION3F_SUPER_NERD', 'OPP_BURGLAR', '8')
+obj ('20', '11', 'SPRITE_SCIENTIST', 'STAY', 'LEFT', 'TEXT_POKEMONMANSION3F_SCIENTIST', 'OPP_SCIENTIST', '12')
+obj ('1', '16', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSION3F_MAX_POTION', 'MAX_POTION')
+obj ('25', '5', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSION3F_IRON', 'IRON')
+obj ('6', '12', 'SPRITE_POKEDEX', 'STAY', 'NONE', 'TEXT_POKEMONMANSION3F_DIARY')
+
+_PokemonMansion3FSuperNerdBattleText::
+	text "This place is"
+	line "like, huge!"
+	done
+
+_PokemonMansion3FSuperNerdEndBattleText::
+	text "Ayah!"
+	prompt
+
+_PokemonMansion3FSuperNerdAfterBattleText::
+	text "I wonder where"
+	line "my partner went."
+	done
+
+_PokemonMansion3FScientistBattleText::
+	text "My mentor once"
+	line "lived here."
+	done
+
+_PokemonMansion3FScientistEndBattleText::
+	text "Whew!"
+	line "Overwhelming!"
+	prompt
+
+_PokemonMansion3FScientistAfterBattleText::
+	text "So, you're stuck?"
+	line "Try jumping off"
+	cont "over there!"
+	done
+
+_PokemonMansion3FDiaryText::
+	text "Diary: Feb. 6"
+	line "MEW gave birth."
+
+	para "We named the"
+	line "newborn MEWTWO."
+	done

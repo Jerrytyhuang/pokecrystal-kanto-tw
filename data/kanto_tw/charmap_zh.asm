@@ -1984,3 +1984,24 @@
 	charmap "彬", $08, $cc
 	charmap "斌", $08, $cd
 	charmap "蓉", $08, $ce
+	charmap "仗", $08, $cf
+	charmap "凶", $08, $d0
+	charmap "剋", $08, $d1
+	charmap "創", $08, $d2
+	charmap "卑", $08, $d3
+	charmap "哩", $08, $d4
+	charmap "徹", $08, $d5
+	charmap "抑", $08, $d6
+	charmap "曬", $08, $d7
+	charmap "殆", $08, $d8
+	charmap "洗", $08, $d9
+	charmap "洲", $08, $da
+	charmap "滌", $08, $db
+	charmap "燃", $08, $dc
+	charmap "燼", $08, $dd
+	charmap "碑", $08, $de
+	charmap "築", $08, $df
+	charmap "豐", $08, $e0
+	charmap "鄙", $08, $e1
+	charmap "釘", $08, $e2
+	charmap "鑲", $08, $e3

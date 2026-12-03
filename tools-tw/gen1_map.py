@@ -119,6 +119,15 @@ MAPS = {
     "SilphCo10F": ("SilphCo10FGen1", "facility", "edges"),
     "SilphCo11F": ("SilphCo11FGen1", "interior", "edges"),
     "SilphCoElevator": ("SilphCoElevatorGen1", "lobby", "edges"),
+    "Route21": ("Route21Gen1", "overworld", "outdoor"),
+    "CinnabarIsland": ("CinnabarIslandGen1", "overworld", "outdoor"),
+    "PokemonMansion1F": ("PokemonMansion1FGen1", "facility", "edges"),
+    "PokemonMansion2F": ("PokemonMansion2FGen1", "facility", "edges"),
+    "PokemonMansion3F": ("PokemonMansion3FGen1", "facility", "edges"),
+    "PokemonMansionB1F": ("PokemonMansionB1FGen1", "facility", "edges"),
+    "CinnabarGym": ("CinnabarGymGen1", "facility", "edges"),
+    "CinnabarLab": ("CinnabarLabGen1", "lab", "edges"),
+    "CinnabarLabFossilRoom": ("CinnabarLabFossilRoomGen1", "lab", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

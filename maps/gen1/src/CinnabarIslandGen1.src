@@ -1,0 +1,62 @@
+; CinnabarIsland -> CinnabarIslandGen1, Gen 1 layout (round 1).
+	object_const_def
+
+CinnabarIslandGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC CinnabarIslandG1GirlScript: 紅蓮道館的夏伯/是個怪人，/在這裡住了/好幾十年了。
+NPC CinnabarIslandG1GamblerScript: 科學家們在那棟/燒毀的建築裡/做實驗。
+SIGN CinnabarIslandG1Sign: 紅蓮島/燃燒著熱情的/火焰之鎮
+SIGN CinnabarIslandG1PokemonLabSign: 寶可夢研究所
+SIGN CinnabarIslandG1GymSign: 紅蓮島寶可夢道館/館主：夏伯|火爆的/猜謎大師！
+
+CinnabarIslandG1MartSign:
+	jumpstd MartSignScript
+
+CinnabarIslandG1PokeCenterSign:
+	jumpstd PokecenterSignScript
+
+CinnabarIslandG1GymDoorScript:
+	checkevent EVENT_GOT_SECRET_KEY_G1
+	iftrue .open
+	opentext
+	writetext CinnabarIslandG1DoorLockedText
+	waitbutton
+	closetext
+	applymovement PLAYER, CinnabarIslandG1StepDownMovement
+.open
+	end
+
+CinnabarIslandG1StepDownMovement:
+	step DOWN
+	step_end
+
+T CinnabarIslandG1DoorLockedText: 門鎖上了……
+
+;;TEXTS
+CinnabarIslandGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 11, 11, CINNABAR_POKECENTER_1F, 1
+	warp_event  6,  3, POKEMON_MANSION_1F_G1, 2
+	warp_event 18,  3, CINNABAR_GYM_G1, 1
+	warp_event  6,  9, CINNABAR_LAB_G1, 1
+	warp_event 15, 11, CINNABAR_MART_G1, 1
+
+	def_coord_events
+	coord_event 18,  4, -1, CinnabarIslandG1GymDoorScript
+
+	def_bg_events
+	bg_event 12, 11, BGEVENT_READ, CinnabarIslandG1PokeCenterSign
+	bg_event 16, 11, BGEVENT_READ, CinnabarIslandG1MartSign
+	bg_event  9,  5, BGEVENT_READ, CinnabarIslandG1Sign
+	bg_event  9, 11, BGEVENT_READ, CinnabarIslandG1PokemonLabSign
+	bg_event 13,  3, BGEVENT_READ, CinnabarIslandG1GymSign
+
+	def_object_events
+	object_event 12,  5, SPRITE_LASS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarIslandG1GirlScript, -1
+	object_event 14,  6, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarIslandG1GamblerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

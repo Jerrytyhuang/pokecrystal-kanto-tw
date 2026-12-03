@@ -1,0 +1,30 @@
+; CinnabarLabFossilRoom -> CinnabarLabFossilRoomGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _CinnabarLabFossilRoomScientist1SeesFossilText=Oh! That is//!|It is fossil of//, a/POKéMON that is/already extinct!|My Resurrection/Machine will make/that POKéMON live/again! ## _CinnabarLabFossilRoomScientist1TakesFossilText=So! You hurry and/give me that!|<PLAYER> handed/over /! ## _CinnabarLabFossilRoomScientist1ComeAgainText=Aiyah! You come/again!
+	object_const_def
+
+CinnabarLabFossilRoomGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted CinnabarLabFossilRoomScientist1Text: Hiya!|I am important/doctor!|I study here rare/POKéMON fossils!|You! Have you a/fossil for me? ## No! Is too bad! ## I take a little/time!|You go for walk a/little while! ## Where were you?|Your fossil is/back to life!|It was /like I think!
+NPC CinnabarLabFossilRoomG1Scientist1Script: Hiya!|I am important/doctor!|I study here rare/POKéMON fossils!|You! Have you a/fossil for me?
+; TODO scripted CinnabarLabFossilRoomScientist2Text: 
+NPC CinnabarLabFossilRoomG1Scientist2Script: ?
+
+;;TEXTS
+CinnabarLabFossilRoomGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CINNABAR_LAB_G1, 5
+	warp_event  3,  7, CINNABAR_LAB_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarLabFossilRoomG1Scientist1Script, -1
+	object_event  7,  6, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarLabFossilRoomG1Scientist2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

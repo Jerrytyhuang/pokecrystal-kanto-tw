@@ -1,0 +1,123 @@
+; PokemonMansionB1F -> PokemonMansionB1FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+PokemonMansionB1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, PokemonMansionB1FG1SwitchCallback
+
+TRAINER TrainerPokemonMansionB1FG1A BURGLAR BURGLAR_MANB1F_G1A EVENT_BEAT_MANB1F_TRAINER_0_G1: 糟糕。/我現在/在哪裡啊？ || 嗚喔！ || 這裡到處都/找得到東西。
+TRAINER TrainerPokemonMansionB1FG1B SCIENTIST SCIENTIST_MANB1F_G1B EVENT_BEAT_MANB1F_TRAINER_1_G1: 這裡是做/研究的好地方。 || 那是/怎樣啦？ || 我喜歡這裡！/很適合/我的研究！
+PokemonMansionB1FG1Item1:
+	itemball RARE_CANDY
+
+PokemonMansionB1FG1Item2:
+	itemball FULL_RESTORE
+
+PokemonMansionB1FG1Item3:
+	itemball TM_BLIZZARD ; Gen 1 TM14 (BLIZZARD) -> Crystal TM14
+
+PokemonMansionB1FG1Item4:
+	itemball TM_SOLARBEAM ; Gen 1 TM22 (SOLARBEAM) -> Crystal TM22
+
+NPC PokemonMansionB1FG1DiaryScript: 日記：９月１日/超夢的力量/實在太強了。|我們沒辦法/抑制牠凶暴的/本性……
+PokemonMansionB1FG1Item5:
+	opentext
+	writetext PokemonMansionB1FG1FoundKeyText
+	playsound SFX_ITEM
+	waitsfx
+	setevent EVENT_GOT_SECRET_KEY_G1
+	writetext PokemonMansionB1FG1KeyInfoText
+	waitbutton
+	closetext
+	disappear LAST_TALKED
+	end
+
+T PokemonMansionB1FG1FoundKeyText: <PLAYER>找到了/秘密鑰匙！
+T PokemonMansionB1FG1KeyInfoText: <PLAYER>把秘密鑰匙/收進了重要物品裡。
+
+
+PokemonMansionB1FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 26, 16, $0e
+	changeblock 12, 22, $0e
+	changeblock 8, 6, $5f
+	changeblock 16, 16, $54
+	endcallback
+.on
+	changeblock 26, 16, $2d
+	changeblock 12, 22, $5f
+	changeblock 8, 6, $0e
+	changeblock 16, 16, $0e
+	endcallback
+
+PokemonMansionB1FG1SwitchScript:
+	opentext
+	writetext PokemonMansionB1FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansionB1FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansionB1FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansionB1FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansionB1FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 26, 16, $0e
+	changeblock 12, 22, $0e
+	changeblock 8, 6, $5f
+	changeblock 16, 16, $54
+	end
+.on
+	changeblock 26, 16, $2d
+	changeblock 12, 22, $5f
+	changeblock 8, 6, $0e
+	changeblock 16, 16, $0e
+	end
+
+T PokemonMansionB1FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansionB1FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansionB1FG1SwitchNotPressedText: 還是先不要！
+
+
+;;TEXTS
+PokemonMansionB1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 23, 22, POKEMON_MANSION_1F_G1, 6
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 20,  3, BGEVENT_UP, PokemonMansionB1FG1SwitchScript
+	bg_event 18, 25, BGEVENT_UP, PokemonMansionB1FG1SwitchScript
+
+	def_object_events
+	object_event 16, 23, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 0, TrainerPokemonMansionB1FG1A, -1
+	object_event 27, 11, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerPokemonMansionB1FG1B, -1
+	object_event 10,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item1, EVENT_MANB1F_ITEM1_G1
+	object_event  1, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item2, EVENT_MANB1F_ITEM2_G1
+	object_event 19, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item3, EVENT_MANB1F_ITEM3_G1
+	object_event  5,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansionB1FG1Item4, EVENT_MANB1F_ITEM4_G1
+	object_event 16, 20, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansionB1FG1DiaryScript, -1
+	object_event  5, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansionB1FG1Item5, EVENT_MANB1F_ITEM5_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

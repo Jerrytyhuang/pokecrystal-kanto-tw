@@ -1,0 +1,51 @@
+; CinnabarIsland -> CinnabarIslandGen1  10x9 blocks
+warp ('6', '3', 'POKEMON_MANSION_1F', '2')
+warp ('18', '3', 'CINNABAR_GYM', '1')
+warp ('6', '9', 'CINNABAR_LAB', '1')
+warp ('11', '11', 'CINNABAR_POKECENTER', '1')
+warp ('15', '11', 'CINNABAR_MART', '1')
+bg ('9', '5', 'TEXT_CINNABARISLAND_SIGN')
+bg ('16', '11', 'TEXT_CINNABARISLAND_MART_SIGN')
+bg ('12', '11', 'TEXT_CINNABARISLAND_POKECENTER_SIGN')
+bg ('9', '11', 'TEXT_CINNABARISLAND_POKEMONLAB_SIGN')
+bg ('13', '3', 'TEXT_CINNABARISLAND_GYM_SIGN')
+obj ('12', '5', 'SPRITE_GIRL', 'WALK', 'LEFT_RIGHT', 'TEXT_CINNABARISLAND_GIRL')
+obj ('14', '6', 'SPRITE_GAMBLER', 'STAY', 'NONE', 'TEXT_CINNABARISLAND_GAMBLER')
+
+_CinnabarIslandDoorIsLockedText::
+	text "The door is"
+	line "locked..."
+	done
+
+_CinnabarIslandGirlText::
+	text "CINNABAR GYM's"
+	line "BLAINE is an odd"
+	cont "man who has lived"
+	cont "here for decades."
+	done
+
+_CinnabarIslandGamblerText::
+	text "Scientists conduct"
+	line "experiments in"
+	cont "the burned-out"
+	cont "building."
+	done
+
+_CinnabarIslandSignText::
+	text "CINNABAR ISLAND"
+	line "The Fiery Town of"
+	cont "Burning Desire"
+	done
+
+_CinnabarIslandPokemonLabSignText::
+	text "#MON LAB"
+	done
+
+_CinnabarIslandGymSignText::
+	text "CINNABAR ISLAND"
+	line "#MON GYM"
+	cont "LEADER: BLAINE"
+
+	para "The Hot-Headed"
+	line "Quiz Master!"
+	done

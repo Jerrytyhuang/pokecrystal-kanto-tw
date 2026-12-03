@@ -1,0 +1,43 @@
+; CinnabarIsland -> CinnabarIslandGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _CinnabarIslandDoorIsLockedText=The door is/locked...
+	object_const_def
+
+CinnabarIslandGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC CinnabarIslandG1GirlScript: CINNABAR GYM's/BLAINE is an odd/man who has lived/here for decades.
+NPC CinnabarIslandG1GamblerScript: Scientists conduct/experiments in/the burned-out/building.
+SIGN CinnabarIslandG1Sign: CINNABAR ISLAND/The Fiery Town of/Burning Desire
+; TODO scripted sign MartSignText: 
+SIGN CinnabarIslandG1MartSign: ?
+; TODO scripted sign PokeCenterSignText: 
+SIGN CinnabarIslandG1PokeCenterSign: ?
+SIGN CinnabarIslandG1PokemonLabSign: POKéMON LAB
+SIGN CinnabarIslandG1GymSign: CINNABAR ISLAND/POKéMON GYM/LEADER: BLAINE|The Hot-Headed/Quiz Master!
+
+;;TEXTS
+CinnabarIslandGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  6,  3, POKEMON_MANSION_1F_G1, 2
+	warp_event 18,  3, CINNABAR_GYM_G1, 1
+	warp_event  6,  9, CINNABAR_LAB_G1, 1
+	warp_event 11, 11, CINNABAR_POKECENTER_1F, 1
+	warp_event 15, 11, CINNABAR_MART_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  9,  5, BGEVENT_READ, CinnabarIslandG1Sign
+	bg_event 16, 11, BGEVENT_READ, CinnabarIslandG1MartSign
+	bg_event 12, 11, BGEVENT_READ, CinnabarIslandG1PokeCenterSign
+	bg_event  9, 11, BGEVENT_READ, CinnabarIslandG1PokemonLabSign
+	bg_event 13,  3, BGEVENT_READ, CinnabarIslandG1GymSign
+
+	def_object_events
+	object_event 12,  5, SPRITE_LASS, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarIslandG1GirlScript, -1
+	object_event 14,  6, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarIslandG1GamblerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

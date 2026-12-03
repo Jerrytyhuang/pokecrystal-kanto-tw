@@ -1,0 +1,39 @@
+; Route21 -> Route21Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route21Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute21G1A FISHER FISHER_ROUTE21_G1A EVENT_BEAT_ROUTE21_TRAINER_0_G1: You want to know/if the fish are/biting? || Dang! || I can't catch/anything good!
+TRAINER TrainerRoute21G1B FISHER FISHER_ROUTE21_G1B EVENT_BEAT_ROUTE21_TRAINER_1_G1: I got a big haul!/Wanna go for it? || Darn/MAGIKARP! || I seem to only/catch MAGIKARP!
+TRAINER TrainerRoute21G1C SWIMMERM SWIMMERM_ROUTE21_G1C EVENT_BEAT_ROUTE21_TRAINER_2_G1: The sea cleanses/my body and soul! || Ayah! || I like the/mountains too!
+TRAINER TrainerRoute21G1D BIKER BIKER_ROUTE21_G1D EVENT_BEAT_ROUTE21_TRAINER_3_G1: What's wrong with/me swimming? || Cheap/shot! || I look like what?/A studded inner/tube? Get lost!
+TRAINER TrainerRoute21G1E SWIMMERM SWIMMERM_ROUTE21_G1E EVENT_BEAT_ROUTE21_TRAINER_4_G1: I caught all my/POKéMON at sea! || Diver!!/Down!! || Where'd you catch/your POKéMON?
+TRAINER TrainerRoute21G1F SWIMMERM SWIMMERM_ROUTE21_G1F EVENT_BEAT_ROUTE21_TRAINER_5_G1: Right now, I'm in/a triathlon meet! || Pant.../pant...pant... || I'm beat!/But, I still have/the bike race and/marathon left!
+TRAINER TrainerRoute21G1G SWIMMERM SWIMMERM_ROUTE21_G1G EVENT_BEAT_ROUTE21_TRAINER_6_G1: Ahh! Feel the sun/and the wind! || Yow!/I lost! || I'm sunburnt to a/crisp!
+TRAINER TrainerRoute21G1H FISHER FISHER_ROUTE21_G1H EVENT_BEAT_ROUTE21_TRAINER_7_G1: Hey, don't scare/away the fish! || Sorry!/I didn't mean it! || I was just angry/that I couldn't/catch anything.
+TRAINER TrainerRoute21G1I FISHER FISHER_ROUTE21_G1I EVENT_BEAT_ROUTE21_TRAINER_8_G1: Keep me company/'til I get a hit! || That/burned some time. || Oh wait! I got a/bite! Yeah!
+
+;;TEXTS
+Route21Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4, 24, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1A, -1
+	object_event  6, 25, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1B, -1
+	object_event 10, 31, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1C, -1
+	object_event 12, 30, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1D, -1
+	object_event 16, 63, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1E, -1
+	object_event  5, 71, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute21G1F, -1
+	object_event 15, 71, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute21G1G, -1
+	object_event 14, 56, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1H, -1
+	object_event 17, 57, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 0, TrainerRoute21G1I, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

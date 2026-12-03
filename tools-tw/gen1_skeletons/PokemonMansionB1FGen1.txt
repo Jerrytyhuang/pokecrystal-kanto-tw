@@ -1,0 +1,50 @@
+; PokemonMansionB1F -> PokemonMansionB1FGen1  15x14 blocks
+warp ('23', '22', 'POKEMON_MANSION_1F', '6')
+obj ('16', '23', 'SPRITE_SUPER_NERD', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_BURGLAR', 'OPP_BURGLAR', '9')
+obj ('27', '11', 'SPRITE_SCIENTIST', 'STAY', 'DOWN', 'TEXT_POKEMONMANSIONB1F_SCIENTIST', 'OPP_SCIENTIST', '13')
+obj ('10', '2', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_RARE_CANDY', 'RARE_CANDY')
+obj ('1', '22', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_FULL_RESTORE', 'FULL_RESTORE')
+obj ('19', '25', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_TM_BLIZZARD', 'TM_BLIZZARD')
+obj ('5', '4', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_TM_SOLARBEAM', 'TM_SOLARBEAM')
+obj ('16', '20', 'SPRITE_POKEDEX', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_DIARY')
+obj ('5', '13', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSIONB1F_SECRET_KEY', 'SECRET_KEY')
+
+_PokemonMansionB1FBurglarBattleText::
+	text "Uh-oh. Where am"
+	line "I now?"
+	done
+
+_PokemonMansionB1FBurglarEndBattleText::
+	text "Awooh!"
+	prompt
+
+_PokemonMansionB1FBurglarAfterBattleText::
+	text "You can find stuff"
+	line "lying around."
+	done
+
+_PokemonMansionB1FScientistBattleText::
+	text "This place is"
+	line "ideal for a lab."
+	done
+
+_PokemonMansionB1FScientistEndBattleText::
+	text "What"
+	line "was that for?"
+	prompt
+
+_PokemonMansionB1FScientistAfterBattleText::
+	text "I like it here!"
+	line "It's conducive to"
+	cont "my studies!"
+	done
+
+_PokemonMansionB1FDiaryText::
+	text "Diary; Sept. 1"
+	line "MEWTWO is far too"
+	cont "powerful."
+
+	para "We have failed to"
+	line "curb its vicious"
+	cont "tendencies..."
+	done

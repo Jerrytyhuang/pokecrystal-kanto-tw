@@ -1,0 +1,9 @@
+@drop warp 3
+@drop warp 4
+@warp 1 = CINNABAR_ISLAND, 4
+@warp 2 = CINNABAR_ISLAND, 4
+CinnabarLabG1FishingGuruScript = 我們在這裡/深入研究/寶可夢。|常常有人帶著/稀有的寶可夢/來請我們檢查。
+CinnabarLabG1Photo = 研究所創辦人/藤博士的照片！
+CinnabarLabG1MeetingRoomSign = 寶可夢研究所/會議室
+CinnabarLabG1RAndDSign = 寶可夢研究所/研發室
+CinnabarLabG1TestingRoomSign = 寶可夢研究所/測試室

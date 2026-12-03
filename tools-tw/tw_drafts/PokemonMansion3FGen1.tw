@@ -1,0 +1,66 @@
+@flags EVENT_MANSION_SWITCH_ON_G1
+TrainerPokemonMansion3FG1A = 這個地方/超大的！ || 哎呀！ || 不知道我的/搭檔跑哪去了。
+TrainerPokemonMansion3FG1B = 我的老師以前/住在這裡。 || 呼！/太強了！ || 你被困住了？/試著從那邊/跳下去吧！
+PokemonMansion3FG1DiaryScript = 日記：２月６日/夢幻生下了/孩子。|我們將這個/新生命命名為/超夢。
+@raw
+PokemonMansion3FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 14, 4, $0e
+	changeblock 14, 10, $5f
+	endcallback
+.on
+	changeblock 14, 4, $5f
+	changeblock 14, 10, $0e
+	endcallback
+
+PokemonMansion3FG1SwitchScript:
+	opentext
+	writetext PokemonMansion3FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansion3FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansion3FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansion3FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansion3FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 14, 4, $0e
+	changeblock 14, 10, $5f
+	end
+.on
+	changeblock 14, 4, $5f
+	changeblock 14, 10, $0e
+	end
+
+T PokemonMansion3FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansion3FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansion3FG1SwitchNotPressedText: 還是先不要！
+
+PokemonMansion3FG1HoleTo1FScript:
+	playsound SFX_KINESIS
+	warp POKEMON_MANSION_1F_G1, 16, 14
+	end
+
+PokemonMansion3FG1HoleTo2FScript:
+	playsound SFX_KINESIS
+	warp POKEMON_MANSION_2F_G1, 18, 14
+	end
+

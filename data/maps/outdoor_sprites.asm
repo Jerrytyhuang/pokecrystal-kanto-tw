@@ -114,18 +114,7 @@ PewterGroupSprites:
 	db 0
 
 CinnabarGroupSprites:
-	db SPRITE_SUICUNE
-	db SPRITE_SILVER_TROPHY
-	db SPRITE_FAMICOM
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
+	db SPRITE_PIKACHU
 	db SPRITE_TEACHER
 	db SPRITE_FISHER
 	db SPRITE_YOUNGSTER
@@ -135,8 +124,19 @@ CinnabarGroupSprites:
 	db SPRITE_COOLTRAINER_F
 	db SPRITE_SWIMMER_GIRL
 	db SPRITE_SWIMMER_GUY
+	db SPRITE_GENTLEMAN
+	db SPRITE_LASS
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 
 ; Cerulean: as Pallet's list but SPRITE_OFFICER replaces SPRITE_OAK (round-1 Cerulean
 ; officer). The group is only entered by warp (Mt. Moon -> Route 4), which reloads sprites.

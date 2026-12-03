@@ -1,0 +1,60 @@
+@flags EVENT_MANSION_SWITCH_ON_G1
+TrainerPokemonMansion2FG1A = 我出不去了！/這棟老房子/根本是個大迷宮！ || 不會吧！/我的戰利品！ || 開關會交替/打開和關上/不同的門！
+PokemonMansion2FG1Diary1Script = 日記：７月５日/南美洲，蓋亞那|在叢林深處/發現了新的/寶可夢。
+PokemonMansion2FG1Diary2Script = 日記：７月１０日/我們將新發現的/寶可夢命名為/夢幻。
+@raw
+PokemonMansion2FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 8, 4, $0e
+	changeblock 18, 8, $54
+	changeblock 6, 22, $5f
+	endcallback
+.on
+	changeblock 8, 4, $5f
+	changeblock 18, 8, $0e
+	changeblock 6, 22, $0e
+	endcallback
+
+PokemonMansion2FG1SwitchScript:
+	opentext
+	writetext PokemonMansion2FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansion2FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansion2FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansion2FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansion2FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 8, 4, $0e
+	changeblock 18, 8, $54
+	changeblock 6, 22, $5f
+	end
+.on
+	changeblock 8, 4, $5f
+	changeblock 18, 8, $0e
+	changeblock 6, 22, $0e
+	end
+
+T PokemonMansion2FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansion2FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansion2FG1SwitchNotPressedText: 還是先不要！
+

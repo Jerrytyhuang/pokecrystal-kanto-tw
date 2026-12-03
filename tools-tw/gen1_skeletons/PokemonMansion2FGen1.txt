@@ -1,0 +1,57 @@
+; PokemonMansion2F -> PokemonMansion2FGen1  15x14 blocks
+warp ('5', '10', 'POKEMON_MANSION_1F', '5')
+warp ('7', '10', 'POKEMON_MANSION_3F', '1')
+warp ('25', '14', 'POKEMON_MANSION_3F', '3')
+warp ('6', '1', 'POKEMON_MANSION_3F', '2')
+obj ('3', '17', 'SPRITE_SUPER_NERD', 'WALK', 'LEFT_RIGHT', 'TEXT_POKEMONMANSION2F_SUPER_NERD', 'OPP_BURGLAR', '7')
+obj ('28', '7', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_POKEMONMANSION2F_CALCIUM', 'CALCIUM')
+obj ('18', '2', 'SPRITE_POKEDEX', 'STAY', 'NONE', 'TEXT_POKEMONMANSION2F_DIARY1')
+obj ('3', '22', 'SPRITE_POKEDEX', 'STAY', 'NONE', 'TEXT_POKEMONMANSION2F_DIARY2')
+
+_PokemonMansion2FSuperNerdBattleText::
+	text "I can't get out!"
+	line "This old place is"
+	cont "one big puzzle!"
+	done
+
+_PokemonMansion2FSuperNerdEndBattleText::
+	text "Oh no!"
+	line "My bag of loot!"
+	prompt
+
+_PokemonMansion2FSuperNerdAfterBattleText::
+	text "Switches open and"
+	line "close alternating"
+	cont "sets of doors!"
+	done
+
+_PokemonMansion2FDiary1Text::
+	text "Diary: July 5"
+	line "Guyana,"
+	cont "South America"
+
+	para "A new #MON was"
+	line "discovered deep"
+	cont "in the jungle."
+	done
+
+_PokemonMansion2FDiary2Text::
+	text "Diary: July 10"
+	line "We christened the"
+	cont "newly discovered"
+	cont "#MON, MEW."
+	done
+
+_PokemonMansion2FSwitchText::
+	text "A secret switch!"
+
+	para "Press it?"
+	done
+
+_PokemonMansion2FSwitchPressedText::
+	text "Who wouldn't?"
+	prompt
+
+_PokemonMansion2FSwitchNotPressedText::
+	text "Not quite yet!"
+	done

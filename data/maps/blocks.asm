@@ -1335,4 +1335,31 @@ SilphCo11FGen1_Blocks:
 
 SilphCoElevatorGen1_Blocks:
 	INCBIN "maps/gen1/SilphCoElevatorGen1.blk"
+
+Route21Gen1_Blocks:
+	INCBIN "maps/gen1/Route21Gen1.blk"
+
+CinnabarIslandGen1_Blocks:
+	INCBIN "maps/gen1/CinnabarIslandGen1.blk"
+
+PokemonMansion1FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonMansion1FGen1.blk"
+
+PokemonMansion2FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonMansion2FGen1.blk"
+
+PokemonMansion3FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonMansion3FGen1.blk"
+
+PokemonMansionB1FGen1_Blocks:
+	INCBIN "maps/gen1/PokemonMansionB1FGen1.blk"
+
+CinnabarGymGen1_Blocks:
+	INCBIN "maps/gen1/CinnabarGymGen1.blk"
+
+CinnabarLabGen1_Blocks:
+	INCBIN "maps/gen1/CinnabarLabGen1.blk"
+
+CinnabarLabFossilRoomGen1_Blocks:
+	INCBIN "maps/gen1/CinnabarLabFossilRoomGen1.blk"
 ; r1maps end

@@ -1,0 +1,40 @@
+; PokemonMansion1F -> PokemonMansion1FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _PokemonMansion1FSwitchText=A secret switch!|Press it? ## _PokemonMansion1FSwitchPressedText=Who wouldn't? ## _PokemonMansion1FSwitchNotPressedText=Not quite yet!
+	object_const_def
+
+PokemonMansion1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerPokemonMansion1FG1A SCIENTIST SCIENTIST_MAN1F_G1A EVENT_BEAT_MAN1F_TRAINER_0_G1: Who are you? There/shouldn't be/anyone here. || Ouch! || A key? I don't/know what you're/talking about.
+PokemonMansion1FG1Item1:
+	itemball ESCAPE_ROPE
+
+PokemonMansion1FG1Item2:
+	itemball CARBOS
+
+
+;;TEXTS
+PokemonMansion1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 27, LAST_MAP, 1 ; TODO dest
+	warp_event  5, 27, LAST_MAP, 1 ; TODO dest
+	warp_event  6, 27, LAST_MAP, 1 ; TODO dest
+	warp_event  7, 27, LAST_MAP, 1 ; TODO dest
+	warp_event  5, 10, POKEMON_MANSION_2F_G1, 1
+	warp_event 21, 23, POKEMON_MANSION_B1F_G1, 1
+	warp_event 26, 27, LAST_MAP, 1 ; TODO dest
+	warp_event 27, 27, LAST_MAP, 1 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 17, 17, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerPokemonMansion1FG1A, -1
+	object_event 14,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansion1FG1Item1, EVENT_MAN1F_ITEM1_G1
+	object_event 18, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansion1FG1Item2, EVENT_MAN1F_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

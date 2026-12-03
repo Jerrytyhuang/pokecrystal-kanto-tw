@@ -1,0 +1,67 @@
+@dropline CinnabarLabFossilRoomG1Scientist1Script
+@dropline CinnabarLabFossilRoomG1Scientist2Script
+@warp 1 = CINNABAR_LAB_G1, 3
+@warp 2 = CINNABAR_LAB_G1, 3
+@flags EVENT_REVIVED_FOSSIL_G1
+@raw
+CinnabarLabFossilRoomG1Scientist1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_REVIVED_FOSSIL_G1
+	iftrue .done
+	writetext CinnabarLabFossilRoomG1HiyaText
+	promptbutton
+	checkevent EVENT_GOT_HELIX_FOSSIL_G1
+	iftrue .helix
+	checkevent EVENT_GOT_DOME_FOSSIL_G1
+	iftrue .dome
+	writetext CinnabarLabFossilRoomG1NoFossilText
+	waitbutton
+	closetext
+	end
+.helix
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .full
+	writetext CinnabarLabFossilRoomG1HelixText
+	promptbutton
+	writetext CinnabarLabFossilRoomG1BackToLifeText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke OMANYTE, 30
+	setevent EVENT_REVIVED_FOSSIL_G1
+	closetext
+	end
+.dome
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .full
+	writetext CinnabarLabFossilRoomG1DomeText
+	promptbutton
+	writetext CinnabarLabFossilRoomG1BackToLifeText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke KABUTO, 30
+	setevent EVENT_REVIVED_FOSSIL_G1
+	closetext
+	end
+.full
+	writetext CinnabarLabFossilRoomG1FullText
+	waitbutton
+	closetext
+	end
+.done
+	writetext CinnabarLabFossilRoomG1ComeAgainText
+	waitbutton
+	closetext
+	end
+
+CinnabarLabFossilRoomG1Scientist2Script:
+	jumptextfaceplayer CinnabarLabFossilRoomG1Scientist2Text
+
+T CinnabarLabFossilRoomG1HiyaText: 嗨呀！|我是很重要的/博士！|我在這裡研究/稀有的寶可夢/化石！|你！你有化石/要給我嗎？
+T CinnabarLabFossilRoomG1NoFossilText: 沒有！/真是太可惜！
+T CinnabarLabFossilRoomG1HelixText: 喔！那是/貝殼化石！|是已經滅絕的/寶可夢菊石獸/的化石！|我的復活機器/會讓那隻寶可夢/重新活過來！
+T CinnabarLabFossilRoomG1DomeText: 喔！那是/甲殼化石！|是已經滅絕的/寶可夢化石盔/的化石！|我的復活機器/會讓那隻寶可夢/重新活過來！
+T CinnabarLabFossilRoomG1BackToLifeText: 你的化石/復活了！
+T CinnabarLabFossilRoomG1FullText: 你的同伴/已經滿了！
+T CinnabarLabFossilRoomG1ComeAgainText: 哎呀！/你再來喔！
+T CinnabarLabFossilRoomG1Scientist2Text: 我在研究/讓寶可夢化石/復活的機器！

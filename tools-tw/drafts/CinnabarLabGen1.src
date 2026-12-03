@@ -1,0 +1,36 @@
+; CinnabarLab -> CinnabarLabGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+CinnabarLabGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC CinnabarLabG1FishingGuruScript: We study POKéMON/extensively here.|People often bring/us rare POKéMON/for examination.
+SIGN CinnabarLabG1Photo: A photo of the/LAB's founder,/DR.FUJI!
+SIGN CinnabarLabG1MeetingRoomSign: POKéMON LAB/Meeting Room
+SIGN CinnabarLabG1RAndDSign: POKéMON LAB/R-and-D Room
+SIGN CinnabarLabG1TestingRoomSign: POKéMON LAB/Testing Room
+
+;;TEXTS
+CinnabarLabGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, LAST_MAP, 3 ; TODO dest
+	warp_event  3,  7, LAST_MAP, 3 ; TODO dest
+	warp_event  8,  4, CINNABAR_LAB_TRADE_ROOM, 1 ; TODO dest
+	warp_event 12,  4, CINNABAR_LAB_METRONOME_ROOM, 1 ; TODO dest
+	warp_event 16,  4, CINNABAR_LAB_FOSSIL_ROOM_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  3,  2, BGEVENT_READ, CinnabarLabG1Photo
+	bg_event  9,  4, BGEVENT_READ, CinnabarLabG1MeetingRoomSign
+	bg_event 13,  4, BGEVENT_READ, CinnabarLabG1RAndDSign
+	bg_event 17,  4, BGEVENT_READ, CinnabarLabG1TestingRoomSign
+
+	def_object_events
+	object_event  1,  3, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarLabG1FishingGuruScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

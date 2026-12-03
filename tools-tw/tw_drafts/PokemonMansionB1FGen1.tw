@@ -1,0 +1,65 @@
+@flags EVENT_MANSION_SWITCH_ON_G1
+TrainerPokemonMansionB1FG1A = 糟糕。/我現在/在哪裡啊？ || 嗚喔！ || 這裡到處都/找得到東西。
+TrainerPokemonMansionB1FG1B = 這裡是做/研究的好地方。 || 那是/怎樣啦？ || 我喜歡這裡！/很適合/我的研究！
+PokemonMansionB1FG1DiaryScript = 日記：９月１日/超夢的力量/實在太強了。|我們沒辦法/抑制牠凶暴的/本性……
+@flags EVENT_GOT_SECRET_KEY_G1
+@raw
+PokemonMansionB1FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 26, 16, $0e
+	changeblock 12, 22, $0e
+	changeblock 8, 6, $5f
+	changeblock 16, 16, $54
+	endcallback
+.on
+	changeblock 26, 16, $2d
+	changeblock 12, 22, $5f
+	changeblock 8, 6, $0e
+	changeblock 16, 16, $0e
+	endcallback
+
+PokemonMansionB1FG1SwitchScript:
+	opentext
+	writetext PokemonMansionB1FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansionB1FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansionB1FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansionB1FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansionB1FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 26, 16, $0e
+	changeblock 12, 22, $0e
+	changeblock 8, 6, $5f
+	changeblock 16, 16, $54
+	end
+.on
+	changeblock 26, 16, $2d
+	changeblock 12, 22, $5f
+	changeblock 8, 6, $0e
+	changeblock 16, 16, $0e
+	end
+
+T PokemonMansionB1FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansionB1FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansionB1FG1SwitchNotPressedText: 還是先不要！
+

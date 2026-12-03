@@ -1,0 +1,105 @@
+; PokemonMansion3F -> PokemonMansion3FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+PokemonMansion3FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, PokemonMansion3FG1SwitchCallback
+
+TRAINER TrainerPokemonMansion3FG1A BURGLAR BURGLAR_MAN3F_G1A EVENT_BEAT_MAN3F_TRAINER_0_G1: 這個地方/超大的！ || 哎呀！ || 不知道我的/搭檔跑哪去了。
+TRAINER TrainerPokemonMansion3FG1B SCIENTIST SCIENTIST_MAN3F_G1B EVENT_BEAT_MAN3F_TRAINER_1_G1: 我的老師以前/住在這裡。 || 呼！/太強了！ || 你被困住了？/試著從那邊/跳下去吧！
+PokemonMansion3FG1Item1:
+	itemball MAX_POTION
+
+PokemonMansion3FG1Item2:
+	itemball IRON
+
+NPC PokemonMansion3FG1DiaryScript: 日記：２月６日/夢幻生下了/孩子。|我們將這個/新生命命名為/超夢。
+
+PokemonMansion3FG1SwitchCallback:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 14, 4, $0e
+	changeblock 14, 10, $5f
+	endcallback
+.on
+	changeblock 14, 4, $5f
+	changeblock 14, 10, $0e
+	endcallback
+
+PokemonMansion3FG1SwitchScript:
+	opentext
+	writetext PokemonMansion3FG1SwitchText
+	yesorno
+	iffalse .no
+	writetext PokemonMansion3FG1SwitchPressedText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .turnoff
+	setevent EVENT_MANSION_SWITCH_ON_G1
+	sjump .redraw
+.turnoff
+	clearevent EVENT_MANSION_SWITCH_ON_G1
+.redraw
+	scall PokemonMansion3FG1Redraw
+	reloadmappart
+	end
+.no
+	writetext PokemonMansion3FG1SwitchNotPressedText
+	waitbutton
+	closetext
+	end
+
+PokemonMansion3FG1Redraw:
+	checkevent EVENT_MANSION_SWITCH_ON_G1
+	iftrue .on
+	changeblock 14, 4, $0e
+	changeblock 14, 10, $5f
+	end
+.on
+	changeblock 14, 4, $5f
+	changeblock 14, 10, $0e
+	end
+
+T PokemonMansion3FG1SwitchText: 秘密開關！|要按下去嗎？
+T PokemonMansion3FG1SwitchPressedText: 誰會不按呢？
+T PokemonMansion3FG1SwitchNotPressedText: 還是先不要！
+
+PokemonMansion3FG1HoleTo1FScript:
+	playsound SFX_KINESIS
+	warp POKEMON_MANSION_1F_G1, 16, 14
+	end
+
+PokemonMansion3FG1HoleTo2FScript:
+	playsound SFX_KINESIS
+	warp POKEMON_MANSION_2F_G1, 18, 14
+	end
+
+
+;;TEXTS
+PokemonMansion3FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7, 10, POKEMON_MANSION_2F_G1, 2
+	warp_event  6,  1, POKEMON_MANSION_2F_G1, 4
+	warp_event 25, 14, POKEMON_MANSION_2F_G1, 3
+
+	def_coord_events
+	coord_event 16, 14, -1, PokemonMansion3FG1HoleTo1FScript
+	coord_event 17, 14, -1, PokemonMansion3FG1HoleTo1FScript
+	coord_event 19, 14, -1, PokemonMansion3FG1HoleTo2FScript
+
+	def_bg_events
+	bg_event 10,  5, BGEVENT_UP, PokemonMansion3FG1SwitchScript
+
+	def_object_events
+	object_event  5, 11, SPRITE_SUPER_NERD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 0, TrainerPokemonMansion3FG1A, -1
+	object_event 20, 11, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerPokemonMansion3FG1B, -1
+	object_event  1, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansion3FG1Item1, EVENT_MAN3F_ITEM1_G1
+	object_event 25,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PokemonMansion3FG1Item2, EVENT_MAN3F_ITEM2_G1
+	object_event  6, 12, SPRITE_POKEDEX, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, PokemonMansion3FG1DiaryScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,34 @@
+; Cinnabar Mart (round 1; Crystal mart blocks, Yellow stock).
+	object_const_def
+
+CinnabarMartGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CinnabarMartG1ClerkScript:
+	opentext
+	pokemart MARTTYPE_STANDARD, MART_CINNABAR_G1
+	closetext
+	end
+
+NPC CinnabarMartG1SilphWorkerFScript: 這裡沒有賣/攻擊強化嗎？/打仗很好用耶！
+NPC CinnabarMartG1ScientistScript: 多帶點道具/總不會吃虧！
+
+;;TEXTS
+CinnabarMartGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, CINNABAR_ISLAND, 5
+	warp_event  3,  7, CINNABAR_ISLAND, 5
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  1,  3, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarMartG1ClerkScript, -1
+	object_event  6,  2, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarMartG1SilphWorkerFScript, -1
+	object_event  7,  6, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarMartG1ScientistScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
