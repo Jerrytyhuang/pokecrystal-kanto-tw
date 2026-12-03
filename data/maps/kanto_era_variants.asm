@@ -84,6 +84,7 @@ KantoEraVariants::
 	era_variant SILPH_CO_1F, SilphCo1FGen1Header
 	era_variant ROUTE_21, Route21Gen1Header
 	era_variant CINNABAR_ISLAND, CinnabarIslandGen1Header
+	era_variant DIGLETTS_CAVE, DiglettsCaveEra1Header
 	; r1maps end
 	db 0 ; end
 
@@ -225,4 +226,6 @@ Route21Gen1Header:
 	map Route21Gen1, TILESET_GEN1_OVERWORLD, ROUTE, LANDMARK_ROUTE_21, MUSIC_SURF, FALSE, PALETTE_AUTO, FISHGROUP_OCEAN
 CinnabarIslandGen1Header:
 	map CinnabarIslandGen1, TILESET_GEN1_OVERWORLD, TOWN, LANDMARK_CINNABAR_ISLAND, MUSIC_PALLET_TOWN, FALSE, PALETTE_AUTO, FISHGROUP_OCEAN
+DiglettsCaveEra1Header:
+	map DiglettsCaveEra1, TILESET_CAVE, CAVE, LANDMARK_DIGLETTS_CAVE, MUSIC_MT_MOON, TRUE, PALETTE_NITE, FISHGROUP_SHORE
 ; r1maps end

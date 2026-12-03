@@ -881,4 +881,7 @@ INCLUDE "maps/gen1/CinnabarLabFossilRoomGen1.asm"
 
 SECTION "R1 Map CinnabarMartGen1", ROMX
 INCLUDE "maps/gen1/CinnabarMartGen1.asm"
+
+SECTION "R1 Map DiglettsCaveEra1", ROMX
+INCLUDE "maps/gen1/DiglettsCaveEra1.asm"
 ; r1maps end

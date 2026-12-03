@@ -677,4 +677,5 @@ ENDM
 	era_variant_const SILPH_CO_1F_GEN1, SILPH_CO_1F, 15, 9
 	era_variant_const ROUTE_21_GEN1, ROUTE_21, 10, 45
 	era_variant_const CINNABAR_ISLAND_GEN1, CINNABAR_ISLAND, 10, 9
+	era_variant_const DIGLETTS_CAVE_ERA1, DIGLETTS_CAVE, 10, 18
 ; r1maps end

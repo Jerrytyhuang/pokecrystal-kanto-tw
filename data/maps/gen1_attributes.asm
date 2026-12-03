@@ -413,4 +413,8 @@ DEF SafariZoneSecretHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
 DEF CinnabarMartGen1_Blocks EQUS "FuchsiaMart_Blocks"
 
 	map_attributes CinnabarMartGen1, CINNABAR_MART_G1, $00
+
+DEF DiglettsCaveEra1_Blocks EQUS "DiglettsCave_Blocks"
+
+	map_attributes DiglettsCaveEra1, DIGLETTS_CAVE_ERA1, $00
 ; r1maps end

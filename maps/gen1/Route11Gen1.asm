@@ -228,6 +228,7 @@ Route11Gen1_MapEvents:
 	warp_event 49,  9, ROUTE_11_GATE_1F_G1, 1
 	warp_event 58,  8, ROUTE_11_GATE_1F_G1, 3
 	warp_event 58,  9, ROUTE_11_GATE_1F_G1, 3
+	warp_event  4,  5, DIGLETTS_CAVE, 1
 
 	def_coord_events
 
