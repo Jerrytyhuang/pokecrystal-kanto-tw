@@ -341,7 +341,9 @@ def live_npcs():
 
 
 def npc_grid(key):
-    g = [row[:] for row in _orig_grid(key)]
+    base = _orig_grid(key)
+    g = type(base)(row[:] for row in base)  # keep the Grid type (ledge model flag)
+    g.crystal_ledges = getattr(base, "crystal_ledges", False)
     try:
         for x, y in live_npcs():
             if 0 <= y < len(g) and 0 <= x < len(g[0]):
