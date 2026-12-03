@@ -900,54 +900,7 @@ def seg2_route3():
     v.shot("s3_route3_nerd")
     interact(49, 13, tag="route3 sign")
     save("s20_route3_done")
-    # Mt. Moon: no rival ambush
-    enter_door(52, 1, "MOUNT_MOON", below=True)
-    v.tick(120)
-    need(not v.in_battle(), "no battle on entering Mt. Moon (Silver is round 3)")
-    v.shot("s3_mt_moon_entry")
-    nb = len(STATS.get("trainer_log", []))
-    # warp is (15, 15); the follower can stand on the mat, so try the tile above and both sides
-    for pos, d in (((15, 14), "down"), ((14, 15), "right"), ((16, 15), "left"), ((15, 14), "down")):
-        v.walk_to(*pos, timeout_repath=8)
-        if push_until_map(d, "ROUTE_4", tries=3):
-            break
-    need(v.wait_map(*key("ROUTE_4"), timeout=10), f"route 4, at {v.loc()}")
-    need(len(STATS.get("trainer_log", [])) == nb, "no trainer battle in Mt. Moon")
-    v.tick(60)
-    v.shot("s3_route4_arrive")
-    save("s20b_route4")
-    # Yellow's Route 4 lass is L31 Parasect: a grind-to-Brock Pikachu can lose, which is
-    # balance, not a data bug. Retry a few times; the party is recorded at battle start.
-    want = (3, species_id("PARAS"), 31)
-    global ALLOW_LOSS
-    seen = None
-    beaten = False
-    ALLOW_LOSS = True
-    try:
-        for attempt in range(5):
-            if attempt:
-                load("s20b_route4")
-                v.tick(attempt * 37)
-            nlog = len(STATS.get("trainer_log", []))
-            try:
-                interact(14, 11, tag="route4 lass")
-            except Fainted:
-                log(f"route 4 lass attempt {attempt + 1}: fainted (L31 party)")
-            if STATS.get("trainer_log", [])[nlog:]:
-                seen = STATS["trainer_log"][-1]
-            if p1.event_set("EVENT_BEAT_R4_LASS"):
-                beaten = True
-                break
-    finally:
-        ALLOW_LOSS = False
-    need(seen is not None, "Route 4 lass battle started")
-    cls, sz, sp, lv = seen
-    need((sz, sp, lv) == want, f"Route 4 lass is Yellow's (L31 Paras x3): {(sz, sp, lv)}")
-    log(f"route 4 lass: party ok {seen} beaten={beaten}")
-    if beaten:
-        interact(3, 7, tag="route4 sign")
-    v.shot("s3_route4_after")
-    save("s21_route4")
+    # Mt. Moon and Route 4 moved to play_round1.py (seg3_mtmoon, seg3_route4)
 
 
 def talk_everyone(tag):

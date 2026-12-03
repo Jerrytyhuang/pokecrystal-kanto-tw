@@ -26,7 +26,7 @@ def map_constants():
         if m:
             n += 1
             out[m.group(1)] = (g, n, int(m.group(2)), int(m.group(3)))
-        m = re.match(r"era_variant_const\s+(\w+),\s*(\d+),\s*(\d+)", line)
+        m = re.match(r"era_variant_const\s+(\w+),\s*\w+,\s*(\d+),\s*(\d+)", line)
         if m:
             out[m.group(1)] = (None, None, int(m.group(2)), int(m.group(3)))
     return out
