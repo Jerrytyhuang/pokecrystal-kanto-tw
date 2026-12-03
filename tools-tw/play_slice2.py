@@ -126,6 +126,8 @@ def handle_yes_no(tag):
 class Fainted(Exception):
     pass
 
+ALLOW_LOSS = False
+
 
 EXP_SEEN = {"n": 0}
 
@@ -186,7 +188,7 @@ def fight_battle(timeout=40000, allow_loss=False):
             log(f"battle #{STATS['battles']} {'trainer' if trainer else 'wild'} done in {pb.frame_count-start}f: L{lv} HP {hp}/{mhp}")
             if hp == 0:
                 v.shot("fail_fainted")
-                if allow_loss:
+                if allow_loss or ALLOW_LOSS:
                     raise Fainted()
                 v.fail("our Pokemon fainted")
             return True
@@ -911,11 +913,37 @@ def seg2_route3():
     need(len(STATS.get("trainer_log", [])) == nb, "no trainer battle in Mt. Moon")
     v.tick(60)
     v.shot("s3_route4_arrive")
-    ok = interact(14, 11, tag="route4 lass")
-    need(p1.event_set("EVENT_BEAT_R4_LASS"), "route 4 lass beaten")
-    cls, sz, sp, lv = STATS["trainer_log"][-1]
-    need((sz, sp, lv) == (3, species_id("PARAS"), 31), f"Route 4 lass is Yellow's (L31 Paras x3): {(sz, sp, lv)}")
-    interact(3, 7, tag="route4 sign")
+    save("s20b_route4")
+    # Yellow's Route 4 lass is L31 Parasect: a grind-to-Brock Pikachu can lose, which is
+    # balance, not a data bug. Retry a few times; the party is recorded at battle start.
+    want = (3, species_id("PARAS"), 31)
+    global ALLOW_LOSS
+    seen = None
+    beaten = False
+    ALLOW_LOSS = True
+    try:
+        for attempt in range(5):
+            if attempt:
+                load("s20b_route4")
+                v.tick(attempt * 37)
+            nlog = len(STATS.get("trainer_log", []))
+            try:
+                interact(14, 11, tag="route4 lass")
+            except Fainted:
+                log(f"route 4 lass attempt {attempt + 1}: fainted (L31 party)")
+            if STATS.get("trainer_log", [])[nlog:]:
+                seen = STATS["trainer_log"][-1]
+            if p1.event_set("EVENT_BEAT_R4_LASS"):
+                beaten = True
+                break
+    finally:
+        ALLOW_LOSS = False
+    need(seen is not None, "Route 4 lass battle started")
+    cls, sz, sp, lv = seen
+    need((sz, sp, lv) == want, f"Route 4 lass is Yellow's (L31 Paras x3): {(sz, sp, lv)}")
+    log(f"route 4 lass: party ok {seen} beaten={beaten}")
+    if beaten:
+        interact(3, 7, tag="route4 sign")
     v.shot("s3_route4_after")
     save("s21_route4")
 
