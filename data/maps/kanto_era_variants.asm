@@ -23,6 +23,8 @@ KantoEraVariants::
 	era_variant PALLET_TOWN,   PalletTownEra1Header
 	era_variant ROUTE_22,      Route22Era1Header
 	era_variant ROUTE_3,       Route3Era1Header
+	era_variant ROUTE_4,       Route4Era1Header
+	era_variant MOUNT_MOON,    MountMoonEra1Header
 	db 0 ; end
 
 ; Gen 1 headers (same format as MapGroup_* entries)
@@ -42,3 +44,7 @@ Route22Era1Header:
 	map Route22Era1, TILESET_KANTO, ROUTE, LANDMARK_ROUTE_22, MUSIC_ROUTE_3, FALSE, PALETTE_AUTO, FISHGROUP_POND
 Route3Era1Header:
 	map Route3Era1, TILESET_KANTO, ROUTE, LANDMARK_ROUTE_3, MUSIC_ROUTE_3, FALSE, PALETTE_AUTO, FISHGROUP_SHORE
+Route4Era1Header:
+	map Route4Era1, TILESET_KANTO, ROUTE, LANDMARK_ROUTE_4, MUSIC_ROUTE_3, FALSE, PALETTE_AUTO, FISHGROUP_NONE
+MountMoonEra1Header:
+	map MountMoonEra1, TILESET_CAVE, CAVE, LANDMARK_MT_MOON, MUSIC_MT_MOON, TRUE, PALETTE_NITE, FISHGROUP_SHORE

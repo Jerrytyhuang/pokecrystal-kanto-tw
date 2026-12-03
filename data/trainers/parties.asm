@@ -192,6 +192,7 @@ Rival1Group:
 	db -1 ; end
 
 	; RIVAL1 (16): Kanto, Oak's Lab (Yellow: the rival's Eevee)
+	; yellow Rival1Data 1
 	db "?@", TRAINERTYPE_NORMAL
 	db  5, EEVEE
 	db -1 ; end
@@ -282,6 +283,7 @@ BrockGroup:
 	db -1 ; end
 
 	; BROCK_GEN1 (round 1, Gen 1 Pewter Gym)
+	; yellow BrockData 1
 	db "小剛@", TRAINERTYPE_MOVES
 	db 10, GEODUDE,    TACKLE, DEFENSE_CURL, NO_MOVE, NO_MOVE
 	db 12, ONIX,       TACKLE, SCREECH, BIND, BIDE
@@ -425,6 +427,19 @@ YoungsterGroup:
 	; YOUNGSTER (14)
 	db "JOEY@", TRAINERTYPE_MOVES
 	db 37, RATICATE,   HYPER_BEAM, QUICK_ATTACK, HYPER_FANG, PURSUIT
+	db -1 ; end
+
+	; YOUNGSTER_R3A (Gen 1 Route 3)
+	; yellow YoungsterData 1
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 11, RATTATA
+	db 11, EKANS
+	db -1 ; end
+
+	; YOUNGSTER_R3B
+	; yellow YoungsterData 2
+	db "小廷@", TRAINERTYPE_NORMAL
+	db 14, SPEAROW
 	db -1 ; end
 
 SchoolboyGroup:
@@ -805,9 +820,38 @@ LassGroup:
 	db -1 ; end
 
 	; LASS_VF (Gen 1 Viridian Forest)
+	; yellow LassData 19
 	db "小美@", TRAINERTYPE_NORMAL
 	db  6, NIDORAN_F
 	db  6, NIDORAN_M
+	db -1 ; end
+
+	; LASS_R3A (Gen 1 Route 3)
+	; yellow LassData 1
+	db "小琪@", TRAINERTYPE_NORMAL
+	db  9, PIDGEY
+	db  9, PIDGEY
+	db -1 ; end
+
+	; LASS_R3B
+	; yellow LassData 2
+	db "小雯@", TRAINERTYPE_NORMAL
+	db 10, RATTATA
+	db 10, NIDORAN_M
+	db -1 ; end
+
+	; LASS_R3C
+	; yellow LassData 3
+	db "小玲@", TRAINERTYPE_NORMAL
+	db 14, JIGGLYPUFF
+	db -1 ; end
+
+	; LASS_R4 (Gen 1 Route 4)
+	; yellow LassData 4
+	db "小潔@", TRAINERTYPE_NORMAL
+	db 31, PARAS
+	db 31, PARAS
+	db 31, PARASECT
 	db -1 ; end
 
 JanineGroup:
@@ -1633,12 +1677,14 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER_VF1 (Gen 1 Viridian Forest)
+	; yellow BugCatcherData 1
 	db "阿明@", TRAINERTYPE_NORMAL
 	db  7, CATERPIE
 	db  7, CATERPIE
 	db -1 ; end
 
 	; BUG_CATCHER_VF2
+	; yellow BugCatcherData 2
 	db "小偉@", TRAINERTYPE_NORMAL
 	db  6, METAPOD
 	db  6, CATERPIE
@@ -1646,14 +1692,40 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER_VF3
+	; yellow BugCatcherData 3
 	db "阿翔@", TRAINERTYPE_NORMAL
 	db 10, CATERPIE
 	db -1 ; end
 
 	; BUG_CATCHER_VF4
+	; yellow BugCatcherData 15
 	db "小凱@", TRAINERTYPE_MOVES
 	db  8, CATERPIE,   TACKLE, STRING_SHOT, NO_MOVE, NO_MOVE
 	db  8, METAPOD,    TACKLE, STRING_SHOT, HARDEN, NO_MOVE
+	db -1 ; end
+
+	; BUG_CATCHER_R3A (Gen 1 Route 3)
+	; yellow BugCatcherData 4
+	db "阿杰@", TRAINERTYPE_NORMAL
+	db 10, CATERPIE
+	db 10, WEEDLE
+	db 10, CATERPIE
+	db -1 ; end
+
+	; BUG_CATCHER_R3B
+	; yellow BugCatcherData 5
+	db "阿達@", TRAINERTYPE_NORMAL
+	db  9, WEEDLE
+	db  9, KAKUNA
+	db  9, CATERPIE
+	db  9, METAPOD
+	db -1 ; end
+
+	; BUG_CATCHER_R3C
+	; yellow BugCatcherData 6
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 11, CATERPIE
+	db 11, METAPOD
 	db -1 ; end
 
 FisherGroup:
@@ -3101,6 +3173,7 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER_PEWTER_GYM (Gen 1 Jr. Trainer)
+	; yellow JrTrainerMData 1
 	db "阿誠@", TRAINERTYPE_NORMAL
 	db  9, DIGLETT
 	db  9, SANDSHREW

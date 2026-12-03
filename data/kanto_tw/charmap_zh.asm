@@ -1626,3 +1626,13 @@
 	charmap "濕", $07, $64
 	charmap "燙", $07, $65
 	charmap "階", $07, $66
+	charmap "廷", $07, $67
+	charmap "慘", $07, $68
+	charmap "採", $07, $69
+	charmap "杰", $07, $6a
+	charmap "條", $07, $6b
+	charmap "概", $07, $6c
+	charmap "琪", $07, $6d
+	charmap "盯", $07, $6e
+	charmap "碰", $07, $6f
+	charmap "雯", $07, $70

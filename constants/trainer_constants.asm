@@ -135,6 +135,8 @@ DEF KRIS EQU __trainer_class__
 	const JASON
 	const JOEY4
 	const JOEY5
+	const YOUNGSTER_R3A ; Kanto round 1: Route 3 (Pokemon Yellow parties)
+	const YOUNGSTER_R3B
 
 	trainerclass SCHOOLBOY ; 17
 	const JACK1
@@ -202,6 +204,10 @@ DEF KRIS EQU __trainer_class__
 	const DANA4
 	const DANA5
 	const LASS_VF
+	const LASS_R3A ; Kanto round 1: Route 3 / Route 4 (Pokemon Yellow parties)
+	const LASS_R3B
+	const LASS_R3C
+	const LASS_R4
 
 	trainerclass JANINE ; 1a
 	const JANINE1
@@ -363,6 +369,9 @@ DEF KRIS EQU __trainer_class__
 	const BUG_CATCHER_VF2
 	const BUG_CATCHER_VF3
 	const BUG_CATCHER_VF4
+	const BUG_CATCHER_R3A ; Kanto round 1: Route 3 (Pokemon Yellow parties)
+	const BUG_CATCHER_R3B
+	const BUG_CATCHER_R3C
 
 	trainerclass FISHER ; 25
 	const JUSTIN

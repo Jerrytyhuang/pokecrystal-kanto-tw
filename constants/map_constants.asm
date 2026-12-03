@@ -535,3 +535,5 @@ ENDM
 	era_variant_const PALLET_TOWN_ERA1,    PALLET_TOWN,   10,  9
 	era_variant_const ROUTE_22_ERA1,       ROUTE_22,      20,  9
 	era_variant_const ROUTE_3_ERA1,        ROUTE_3,       30,  9
+	era_variant_const ROUTE_4_ERA1,        ROUTE_4,       20,  9
+	era_variant_const MOUNT_MOON_ERA1,     MOUNT_MOON,    15,  9

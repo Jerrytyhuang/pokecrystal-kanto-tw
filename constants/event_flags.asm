@@ -293,23 +293,23 @@
 	const EVENT_GOT_CALCIUM_FROM_ERIN
 	const EVENT_KENJI_ON_BREAK
 	const EVENT_GAVEN_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_0 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_BETH_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_1 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_JOSE_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_2 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_REENA_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_3 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_JOEY_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_4 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_WADE_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_5 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_RALPH_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_6 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_LIZ_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R3_TRAINER_7 ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_ANTHONY_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_BEAT_R4_LASS ; Kanto round 1: reuses an unused Crystal flag slot (save layout unchanged)
 	const EVENT_TODD_ASKED_FOR_PHONE_NUMBER
 	const_skip ; unused in Crystal
 	const EVENT_GINA_ASKED_FOR_PHONE_NUMBER
