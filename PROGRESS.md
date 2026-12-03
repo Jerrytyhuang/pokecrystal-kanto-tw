@@ -17,7 +17,9 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   (`env -u KTW_EMU`). Never trust a "PyBoy" run without `env -u KTW_EMU -u KTW_RAM`.
 
 ## Budget
-- ROM free at start: ~130 KB in 2 MB (largest free banks: $79 13.8K, $77 12K, $59 10K, $6B 9.5K ...).
+- ROM free (12:50, measured from the .map TOTAL EMPTY of every ROM bank): ~318 KB. The earlier
+  "~130 KB / 109 KB" figures were wrong (they only counted large banks).
+- ROM free at start (old figure): ~130 KB in 2 MB (largest free banks: $79 13.8K, $77 12K, $59 10K, $6B 9.5K ...).
 - In-scope Yellow English text: ~188 KB of asm. Expect to run out of 2 MB around Celadon/Saffron.
   Plan A: strip dead mobile-adapter code/data (lib/mobile, engine/mobile; US Crystal never runs it).
   Plan B: 4 MB MBC30 (needs the owner's OK; older emulators/flash carts may not map banks $80+).
@@ -100,3 +102,11 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   follower code write into the player's struct. Now PlaceFollowerPikachu runs before
   InitializeVisibleSprites, the already-loaded path moves the struct to the player's tile, and
   DeleteMapObject drops the follow link when it deletes the follower.
+- 12:45 Own-Pikachu battle stats (eb4bdf7, fix 8cc…): engine/kanto_tw/pikachu_power.asm. Own Pikachu =
+  species PIKACHU + player's OT ID + no caught data (gift) + EVENT_GOT_STARTER_PIKACHU. InitBattleMon and
+  the level-up refresh recompute wBattleMon stats from base 120 (CalcMonStats with DVs/stat exp/level);
+  HP scaled in (floor, >=1 if alive) and back (ceil, exact round trip) in UpdateBattleMon; healing items
+  rescale. ROM0 space: removed unreferenced DeleteFollowerMapObject. Harness: pika_power_check() in every
+  play_slice2 battle (r1h PyBoy: OK so far).
+- 12:50 Pikachu PCM plan: 25 cries referenced by Yellow's emotions/pic scripts/battle (ids 1-6, 9-11, 13,
+  15, 18-20, 25, 26, 29, 31, 33-35, 37-40) = ~101 KB; fits without Plan A.
