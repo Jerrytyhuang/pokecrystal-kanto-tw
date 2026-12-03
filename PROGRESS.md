@@ -30,36 +30,25 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Pokecenters / Marts / ordinary houses: reuse Crystal interiors, era-1 events with zh-TW text.
 - Trainer parties: Yellow data, annotated, checked by the lint.
 
-## Segments (status)
-1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — maps/harness DONE; full-run
-   re-verification IN PROGRESS (follower lost after a wild battle in Mt. Moon B1F, see log 12:20).
-2. Route 5/6, Saffron gates, Vermilion (+interiors, Gym trash cans), S.S. Anne (rival, HM01), Surge —
-   maps/events/trainers DONE (c70b244); harness seg5_route5_6/vermilion/ss_anne written, untested;
-   seg5_surge TODO. Underground Path uses Crystal's maps.
-3. Route 9/10, Rock Tunnel 1F/B1F, Lavender (+Pokecenters, Mart, Cubone house, Fuji house, Name Rater
-   zh-TW) — maps/events/trainers DONE (5541b22); harness TODO. Pokémon Tower door has no warp yet.
-4. Route 7/8, Celadon (Game Corner, Hideout, Silph Scope), Erika — TODO
-5. Pokémon Tower, Snorlax, Routes 11-18, Cycling Road, Fuchsia (Safari, Surf, Strength), Koga — TODO
-6. Saffron (Silph Co., rival, Dojo), Sabrina — TODO
-7. Routes 19-21, Seafoam, Cinnabar (Mansion, Secret Key, lab), Blaine — TODO
-8. Follower Pikachu like Yellow (added 12:27): talking to it shows the emotion picture box with its
-   animation and plays a mood-dependent cry; happiness/mood logic recreated from pret pokeyellow
-   (no SnDream/TomJinW code), state kept PKHeX-clean — DONE (76ba72f, 28085da). A next to the
-   follower talks to it (CheckFacingObject fallback). Test: tools-tw/test_pikachu_talk.py (37 happiness/
-   mood/status cases, docs-tw/pikachu_talk_matrix.png). Mood byte wTWPikaMood is WRAM only (not saved;
-   0 = unset -> $80 neutral), happiness = Crystal MON_HAPPINESS. Map-specific emotions (Tower SCARED,
-   Fan Club, Bill) TODO: PikachuMapSpecificEmotion table is empty. Thunderbolt = SFX only (no flash).
-9. Yellow Pikachu PCM voice samples ported from pret pokeyellow audio source (not a ROM), played on
-   interaction by mood, optionally as the battle cry of the PLAYER's Pikachu only (enemy, trainer and wild
-   Pikachu keep the synthesized Crystal cry). PCM is large: Plan A (strip mobile) before
-   any 4 MB decision (which needs the owner) — DONE: 24 clips via tools-tw/wav2pcm.py (own converter,
-   output identical to pret's), player in ROM0 PlayPikachuPCMClip; own Pikachu's send-out (clip 11 / 37
-   asleep) and faint (clip 4) cries, others keep Crystal cries. Battle path verified in full runs.
-10. Player's own Pikachu: base 120 in all six stats IN BATTLE ONLY (added 12:29). Party/save keep
-   standard Pikachu stats (PKHeX-legal); battle stats recomputed from base 120 + DVs + stat exp +
-   level on send-out; HP scaled consistently on entry/exit. Enemy/wild Pikachu unchanged; summary
-   screen standard. DONE (eb4bdf7); harness pika_power_check in every play_slice2 battle.
-11. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
+## Segments (status)  (updated 15:50 Asia/Taipei)
+1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — DONE; harness seg3/seg4.
+2. Route 5/6, Saffron gates, Vermilion, S.S. Anne (rival, HM01), Surge — DONE; harness seg5_*.
+3. Route 9/10, Rock Tunnel, Lavender — DONE; harness seg6_*.
+4. Route 7/8, Celadon (Game Corner, Hideout, Silph Scope), Erika — DONE; harness seg7-seg9.
+5. Pokémon Tower (Fuji), Routes 11-15, Snorlax (Route 12), Fuchsia (Safari, HM03 Surf, Gold Teeth ->
+   HM04), Koga + rematch — DONE (2c45d1e). Routes 16-18 / Cycling Road / Route 16 Snorlax — TODO
+   (not on the critical path: Fuchsia is reached via Routes 12-15). Harness segments — TODO.
+6. Saffron City, gate drinks, Silph Co 1F-11F (card keys, rival, Lapras, Jessie & James, Giovanni,
+   Master Ball), Sabrina + rematch — DONE (462ef06). Fighting Dojo — TODO. Harness — TODO.
+7. Route 21 (Pallet -> Cinnabar by Surf), Cinnabar Island, Pokémon Mansion 1F-B1F (switches, Secret
+   Key), Cinnabar Gym (quiz gates, Blaine + rematch, TM38 Fire Blast), Lab fossil revival, Mart —
+   DONE (2c56c18). Routes 19/20, Seafoam — TODO (optional path). Harness — TODO.
+8. Follower Pikachu like Yellow — DONE (76ba72f, 28085da); map-specific emotions TODO.
+9. Yellow Pikachu PCM voice samples — DONE.
+10. Own Pikachu base-120 battle stats — DONE (eb4bdf7).
+11. Gen 1 ledges on Gen 1 tilesets: jumped from the approach tile, not walkable (61b28cf). Before this
+    fix the Gen 1 ledge tile was plain land in Crystal's engine (walkable both ways).
+12. Final: full PyBoy + mGBA verification, BPS/IPS patches, README, grid — TODO.
 
 ## Tools added this milestone
 - `tools-tw/round1_maps.py` + `round1_maps.txt`: registers maps (era variants / new ids, headers,
@@ -120,3 +109,12 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   wSurroundingTiles and corrupted the map) into "Miscellaneous WRAM 1"; text-mode transfer like OpenText
   (Reanchor, MenuBox, HDMA, hWY=$90); portrait palette written into wBGPals2 slot 7 and restored.
   Matrix test OK. Harness: Pewter Mart now Yellow stock -> buy Potions. Fresh full run r1m started.
+- 14:20 WIP d11d05e (Saffron gates/city). Harness: path_to_edge E/W edges; pika_power_check applies
+  paralysis/burn.
+- 14:50 Seg 5a 2c45d1e: Routes 11-15, Fuchsia, Safari, Koga + rematch; 4th font bank; link engine floats.
+- 15:10 Seg 6 462ef06: Saffron, Silph Co 1F-11F, Sabrina + rematch (tools-tw/silph_tw.py).
+- 15:35 Seg 7 2c56c18: Route 21, Cinnabar, Mansion, Gym/Blaine + rematch, Lab, Mart
+  (tools-tw/cinnabar_tw.py, TILESET_GEN1_LAB registered). 269 era-1 parties OK. ROMX 113 KB free, 2 MB.
+- 15:45 r2 PyBoy failed seg4_cerulean: harness modelled Crystal ledges/side walls wrongly (Route 4 is a
+  Crystal map). Found real bug: Gen 1 ledges were walkable in-game. Fixed engine + harness (61b28cf).
+  Fresh full run r3: /tmp/ktw_r3.gbc, /tmp/r3_pb.log, states /workspace/ktw-states-r3.
