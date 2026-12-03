@@ -196,12 +196,15 @@ def pika_power_check():
     bm = A("wBattleMonMaxHP")
     got = [_w16(bm + 2 * k) for k in range(6)]
     party_max = _w16(pm + 0x24)
+    # Crystal only recomputes party stats on level-up (or box/PC), so the stored max HP may
+    # lag the current stat exp: it must lie in the standard base-35 range for this level.
+    std_lo = pika_stat(35, hpdv, 0, M(pm + 31), True)
     std_max = pika_stat(35, hpdv, sx[0], M(pm + 31), True)
     bhp, php = _w16(A("wBattleMonHP")), _w16(pm + 0x22)
     if got != want:
         v.fail(f"own Pikachu battle stats {got} != base-120 stats {want}")
-    if party_max != std_max:
-        v.fail(f"own Pikachu party max HP {party_max} is not the standard {std_max}")
+    if not std_lo <= party_max <= std_max:
+        v.fail(f"own Pikachu party max HP {party_max} is not a standard value ({std_lo}..{std_max})")
     if php and not (bhp >= 1 and abs(bhp * party_max - php * got[0]) <= got[0] + party_max):
         v.fail(f"own Pikachu HP not scaled: battle {bhp}/{got[0]} party {php}/{party_max}")
     STATS["pika_power_checks"] = STATS.get("pika_power_checks", 0) + 1
