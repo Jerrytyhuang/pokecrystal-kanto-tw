@@ -79,6 +79,7 @@ LoadMapObjects:
 	ld a, MAPCALLBACK_OBJECTS
 	call RunMapCallback
 	farcall LoadObjectMasks
+	farcall PlaceFollowerPikachu
 	farcall InitializeVisibleSprites
 	farcall InitFollowerPikachu
 	ret

@@ -1,6 +1,46 @@
 ; Overworld follower Pikachu. Written for this project.
 ; Uses Crystal's existing StartFollow / StopFollow object hook.
 
+PlaceFollowerPikachu::
+; Before the map's objects are spawned: put the follower's map object on the player's tile,
+; so InitializeVisibleSprites creates its struct there (not at a stale spot that is later
+; despawned as out of view, which left a dangling follow link).
+	ld b, CHECK_FLAG
+	ld de, EVENT_GOT_STARTER_PIKACHU
+	call EventFlagAction
+	ret z
+	ld hl, wMap1Object
+	ld c, 1
+.find
+	ld a, c
+	cp NUM_OBJECTS
+	ret nc
+	push hl
+	inc hl ; MAPOBJECT_SPRITE
+	ld a, [hl]
+	cp SPRITE_PIKACHU
+	jr z, .found
+	pop hl
+	ld de, MAPOBJECT_LENGTH
+	add hl, de
+	inc c
+	jr .find
+.found
+	pop hl
+	push hl
+	ld a, [wYCoord]
+	add 4
+	ld de, MAPOBJECT_Y_COORD
+	add hl, de
+	ld [hl], a
+	pop hl
+	ld a, [wXCoord]
+	add 4
+	ld de, MAPOBJECT_X_COORD
+	add hl, de
+	ld [hl], a
+	ret
+
 InitFollowerPikachu::
 	ld b, CHECK_FLAG
 	ld de, EVENT_GOT_STARTER_PIKACHU
@@ -54,9 +94,36 @@ InitFollowerPikachu::
 	call UnmaskCopyMapObjectStruct
 	jr .follow
 .loaded
+	push af ; struct id
 	ld a, c
 	ldh [hMapObjectIndex], a
 	call UnmaskObject
+	pop af
+	; The struct may have been spawned from the map object's old coordinates (e.g. by
+	; InitializeVisibleSprites before PlaceFollowerPikachu ran); put it on the player's tile.
+	call GetObjectStruct
+	ld a, [wXCoord]
+	add 4
+	ld hl, OBJECT_MAP_X
+	add hl, bc
+	ld [hl], a
+	ld hl, OBJECT_LAST_MAP_X
+	add hl, bc
+	ld [hl], a
+	ld hl, OBJECT_INIT_X
+	add hl, bc
+	ld [hl], a
+	ld a, [wYCoord]
+	add 4
+	ld hl, OBJECT_MAP_Y
+	add hl, bc
+	ld [hl], a
+	ld hl, OBJECT_LAST_MAP_Y
+	add hl, bc
+	ld [hl], a
+	ld hl, OBJECT_INIT_Y
+	add hl, bc
+	ld [hl], a
 .follow
 	pop bc
 	ld b, PLAYER

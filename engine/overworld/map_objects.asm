@@ -3,6 +3,27 @@ INCLUDE "data/sprites/facings.asm"
 INCLUDE "data/sprites/map_objects.asm"
 
 DeleteMapObject::
+; Kanto TW: deleting the follower's struct also drops the follow link (a dangling link made
+; the follower code write into the player's struct).
+	ld a, [wObjectFollow_Follower]
+	cp -1
+	jr z, .no_follower
+	push bc
+	push hl
+	call GetObjectStruct
+	ld d, b
+	ld e, c
+	pop hl
+	pop bc
+	ld a, d
+	cp b
+	jr nz, .no_follower
+	ld a, e
+	cp c
+	jr nz, .no_follower
+	ld a, -1
+	ld [wObjectFollow_Follower], a
+.no_follower
 	push bc
 	ld hl, OBJECT_MAP_OBJECT_INDEX
 	add hl, bc

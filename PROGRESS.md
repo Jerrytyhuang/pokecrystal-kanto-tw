@@ -47,7 +47,11 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
    interaction by mood, optionally as the battle cry of the PLAYER's Pikachu only (enemy, trainer and wild
    Pikachu keep the synthesized Crystal cry). PCM is large: Plan A (strip mobile) before
    any 4 MB decision (which needs the owner) — TODO
-10. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
+10. Player's own Pikachu: base 120 in all six stats IN BATTLE ONLY (added 12:29). Party/save keep
+   standard Pikachu stats (PKHeX-legal); battle stats recomputed from base 120 + DVs + stat exp +
+   level on send-out; HP scaled consistently on entry/exit. Enemy/wild Pikachu unchanged; summary
+   screen standard. Needs a harness test — TODO
+11. Rematch tiers for every new leader; gifts; Jessie & James; final patches, README, grid — TODO
 
 ## Tools added this milestone
 - `tools-tw/round1_maps.py` + `round1_maps.txt`: registers maps (era variants / new ids, headers,
@@ -91,3 +95,8 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - 12:20 r1e PyBoy failed in seg3_mtmoon: after a wild battle in Mt. Moon B1F the follower had no object
   struct and the player struct got sprite $0c (drawn as Pikachu). Reproduced (/tmp/watch_bad.state).
   Harness: fight_trainer heals at 75% and rewinds on a faint; follower_vram reads WRAM bank 1.
+- 12:28 Fix: follower spawned from stale map-object coords on warps (InitializeVisibleSprites ran before
+  the follower was placed), was despawned as out of view, and its dangling follow link let the
+  follower code write into the player's struct. Now PlaceFollowerPikachu runs before
+  InitializeVisibleSprites, the already-loaded path moves the struct to the player's tile, and
+  DeleteMapObject drops the follow link when it deletes the follower.
