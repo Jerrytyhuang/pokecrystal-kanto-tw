@@ -301,7 +301,9 @@ def step_dir(dx, dy, timeout=10):
             v.tap("b", 3, 10)
         else:
             break
-    return _orig_step(dx, dy, timeout)
+    r = _orig_step(dx, dy, timeout)
+    p1.sprite_audit("walk")
+    return r
 
 
 v.step_dir = step_dir
@@ -325,41 +327,10 @@ def mash_text(max_frames=3000, tag="t"):
     return "timeout"
 
 
-FOLLOWER_BASE = {}
-
-
-def follower_tiles():
-    """(struct sprite id, 12-tile hash) of the follower Pikachu's VRAM slot, or None."""
-    import hashlib
-    base = v.addr("wObjectStructs")
-    for i in range(1, 13):
-        o = base + i * 0x28
-        if pb.memory[o] == PIKACHU_SPRITE:
-            t = pb.memory[o + 2]
-            data = bytes(pb.memory[0, 0x8000 + 16 * (t + k) + b] for k in range(12) for b in range(16))
-            return t, hashlib.sha1(data).hexdigest()[:10], data
-    return None
-
-
 def follower_check(tag):
-    """After every NPC talk: the follower must still be drawn with its own mon-icon
-    tiles (the bug was the last NPC's sprite overwriting its VRAM slot), i.e. the
-    12-tile slot keeps the content it had on this map before the talk and is not the
-    player's / an NPC's tile set."""
-    f = follower_tiles()
-    if f is None:
-        return
-    t, h, data = f
-    key = where()[0]
-    base = FOLLOWER_BASE.setdefault(key, h)
+    """After every NPC talk (and before it): all objects' VRAM tiles are their own sprites'."""
+    p1.sprite_audit(tag, force=True)
     STATS["follower_checks"] = STATS.get("follower_checks", 0) + 1
-    if h != base:
-        v.shot("fail_follower_sprite")
-        v.fail(f"follower Pikachu tiles changed after talking ({tag}): {base} -> {h} (slot tile {t})")
-    # the slot must hold Pikachu's icon (same bytes as the first sighting anywhere)
-    ref = FOLLOWER_BASE.setdefault("_ref", h)
-    if h != ref and key != "_ref" and False:
-        v.fail("follower tiles differ from the reference")
 
 
 def interact(tx, ty, tag="npc", depth=0):

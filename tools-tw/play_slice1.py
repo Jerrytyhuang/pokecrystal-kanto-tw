@@ -769,8 +769,51 @@ def check_talking_to_air(tag, box):
         v.shot(f"fail_air_{len(TALK_AIR)}")
 
 
+SPRITE_AUDIT = {"n": 0, "last": -10**9, "selftest": False}
+
+
+def sprite_audit(tag, force=False):
+    """Absolute check (follower_vram.py): every loaded object's VRAM tiles must be its own
+    sprite's graphics -- the follower Pikachu must never wear an NPC's (or the player's) tiles.
+    The first call proves the detector works by corrupting the follower's tile and expecting
+    it to be reported."""
+    import follower_vram as F
+    if v.in_battle() or v.loc()[0] == 0:
+        return
+    SPRITE_AUDIT["n"] += 1
+    if not force and SPRITE_AUDIT["n"] % 4:
+        return
+    ws = v.addr("wObjectStructs")
+    f = F.follower_struct(pb, ws)
+    if f is not None and not SPRITE_AUDIT["selftest"]:
+        SPRITE_AUDIT["selftest"] = True
+        tile = f[2]
+        bank = 1 if tile < 0x80 else 0
+        a = 0x8000 + 16 * (tile & 0x7F) + 3
+        old = pb.memory[bank, a]
+        pb.memory[bank, a] = old ^ 0xFF
+        seen = F.object_problems(pb, ws)
+        pb.memory[bank, a] = old
+        if not any("follower" in x for x in seen):
+            v.fail("sprite audit self-test: a corrupted follower tile was NOT detected")
+        print("  sprite audit self-test ok", flush=True)
+    probs = F.object_problems(pb, ws)
+    if probs:                      # a map load / sprite refresh may be mid-flight: look again
+        v.tick(45)
+        probs = F.object_problems(pb, ws)
+    STATS_AUDIT["checks"] = STATS_AUDIT.get("checks", 0) + 1
+    if probs:
+        v.shot(f"fail_sprite_tiles")
+        v.fail(f"sprite tiles in VRAM are wrong ({tag}): {probs[:3]}")
+
+
+STATS_AUDIT = {}
+
+
 def note_dialogue(tag):
     """Record textbox lines and any stray (non-glyph) tiles inside the box."""
+    if v.mem("wScriptRunning") and not v.in_battle():
+        sprite_audit("dialogue " + tag)
     rows = screen_text()
     box = [r.strip() for r in rows[-4:] if r.strip()]
     check_talking_to_air(tag, box)
@@ -1034,6 +1077,7 @@ def seg_menus():
     need(menu_select("關閉"), "close menu")
     settle(30)
     print("  orphan tile screens:", ORPHANS)
+    print("  sprite VRAM audits:", STATS_AUDIT.get("checks", 0), flush=True)
     save("s10_menus")
 
 

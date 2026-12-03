@@ -32,80 +32,89 @@ OutdoorSprites:
 	dw CherrygroveGroupSprites
 	assert_table_length NUM_MAP_GROUPS
 
+; Kept short on purpose: two $80-tile VRAM tables hold at most 20 twelve-tile sprites,
+; and any entry past that overwrote the player's tiles (tools-tw/check_sprite_capacity.py).
+; The follower Pikachu comes first so it lands in the first (walking-frame) table.
 PalletGroupSprites:
+	db SPRITE_PIKACHU
 	db SPRITE_CLERK
-	db SPRITE_SILVER_TROPHY
-	db SPRITE_FAMICOM
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
-	db SPRITE_TEACHER
-	db SPRITE_FISHER
 	db SPRITE_YOUNGSTER
+	db SPRITE_FISHER
+	db SPRITE_TEACHER
+	db SPRITE_OAK
 	db SPRITE_BLUE
 	db SPRITE_GRAMPS
 	db SPRITE_BUG_CATCHER
-	db SPRITE_COOLTRAINER_F
-	db SPRITE_OAK
-	db SPRITE_PIKACHU
-	db SPRITE_POKE_BALL
-	db SPRITE_FRUIT_TREE
-
-ViridianGroupSprites:
 	db SPRITE_LASS
-	db SPRITE_SILVER_TROPHY
-	db SPRITE_FAMICOM
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
-	db SPRITE_TEACHER
-	db SPRITE_FISHER
-	db SPRITE_YOUNGSTER
-	db SPRITE_BLUE
-	db SPRITE_GRAMPS
-	db SPRITE_BUG_CATCHER
+	db SPRITE_SUPER_NERD
 	db SPRITE_COOLTRAINER_F
-	db SPRITE_OAK
-	db SPRITE_PIKACHU
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 
-PewterGroupSprites:
+; Kept short on purpose: two $80-tile VRAM tables hold at most 20 twelve-tile sprites,
+; and any entry past that overwrote the player's tiles (tools-tw/check_sprite_capacity.py).
+; The follower Pikachu comes first so it lands in the first (walking-frame) table.
+ViridianGroupSprites:
+	db SPRITE_PIKACHU
+	db SPRITE_LASS
+	db SPRITE_YOUNGSTER
+	db SPRITE_FISHER
+	db SPRITE_GRAMPS
+	db SPRITE_BUG_CATCHER
+	db SPRITE_BLUE
+	db SPRITE_OAK
+	db SPRITE_COOLTRAINER_F
 	db SPRITE_COOLTRAINER_M
 	db SPRITE_SUPER_NERD
-	db SPRITE_PIKACHU
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
-	db SPRITE_TEACHER
-	db SPRITE_FISHER
-	db SPRITE_YOUNGSTER
-	db SPRITE_BLUE
-	db SPRITE_GRAMPS
-	db SPRITE_BUG_CATCHER
-	db SPRITE_COOLTRAINER_F
-	db SPRITE_SWIMMER_GIRL
-	db SPRITE_SWIMMER_GUY
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+
+; Kept short on purpose: two $80-tile VRAM tables hold at most 20 twelve-tile sprites,
+; and any entry past that overwrote the player's tiles (tools-tw/check_sprite_capacity.py).
+; The follower Pikachu comes first so it lands in the first (walking-frame) table.
+PewterGroupSprites:
+	db SPRITE_PIKACHU
+	db SPRITE_COOLTRAINER_M
+	db SPRITE_COOLTRAINER_F
+	db SPRITE_SUPER_NERD
+	db SPRITE_YOUNGSTER
+	db SPRITE_FISHER
+	db SPRITE_BUG_CATCHER
+	db SPRITE_GRAMPS
+	db SPRITE_LASS
+	db SPRITE_BLUE
+	db SPRITE_POKE_BALL
+	db SPRITE_FRUIT_TREE
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 
 CinnabarGroupSprites:
 	db SPRITE_SUICUNE
