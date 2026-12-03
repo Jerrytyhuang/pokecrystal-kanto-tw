@@ -545,4 +545,73 @@ INCLUDE "maps/gen1/BillsHouseEra1.asm"
 
 SECTION "R1 Map CeruleanBikeShopGen1", ROMX
 INCLUDE "maps/gen1/CeruleanBikeShopGen1.asm"
+
+SECTION "R1 Map Route5Gen1", ROMX
+INCLUDE "maps/gen1/Route5Gen1.asm"
+
+SECTION "R1 Map Route6Gen1", ROMX
+INCLUDE "maps/gen1/Route6Gen1.asm"
+
+SECTION "R1 Map Route5SaffronGateEra1", ROMX
+INCLUDE "maps/gen1/Route5SaffronGateEra1.asm"
+
+SECTION "R1 Map Route6SaffronGateEra1", ROMX
+INCLUDE "maps/gen1/Route6SaffronGateEra1.asm"
+
+SECTION "R1 Map VermilionCityGen1", ROMX
+INCLUDE "maps/gen1/VermilionCityGen1.asm"
+
+SECTION "R1 Map VermilionGymGen1", ROMX
+INCLUDE "maps/gen1/VermilionGymGen1.asm"
+
+SECTION "R1 Map VermilionFanClubEra1", ROMX
+INCLUDE "maps/gen1/VermilionFanClubEra1.asm"
+
+SECTION "R1 Map VermilionOldRodHouseEra1", ROMX
+INCLUDE "maps/gen1/VermilionOldRodHouseEra1.asm"
+
+SECTION "R1 Map VermilionPidgeyHouseEra1", ROMX
+INCLUDE "maps/gen1/VermilionPidgeyHouseEra1.asm"
+
+SECTION "R1 Map VermilionHMHouseEra1", ROMX
+INCLUDE "maps/gen1/VermilionHMHouseEra1.asm"
+
+SECTION "R1 Map VermilionPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/VermilionPokecenter1FEra1.asm"
+
+SECTION "R1 Map VermilionMartEra1", ROMX
+INCLUDE "maps/gen1/VermilionMartEra1.asm"
+
+SECTION "R1 Map VermilionDockGen1", ROMX
+INCLUDE "maps/gen1/VermilionDockGen1.asm"
+
+SECTION "R1 Map SSAnne1FGen1", ROMX
+INCLUDE "maps/gen1/SSAnne1FGen1.asm"
+
+SECTION "R1 Map SSAnne2FGen1", ROMX
+INCLUDE "maps/gen1/SSAnne2FGen1.asm"
+
+SECTION "R1 Map SSAnne3FGen1", ROMX
+INCLUDE "maps/gen1/SSAnne3FGen1.asm"
+
+SECTION "R1 Map SSAnneB1FGen1", ROMX
+INCLUDE "maps/gen1/SSAnneB1FGen1.asm"
+
+SECTION "R1 Map SSAnneBowGen1", ROMX
+INCLUDE "maps/gen1/SSAnneBowGen1.asm"
+
+SECTION "R1 Map SSAnneKitchenGen1", ROMX
+INCLUDE "maps/gen1/SSAnneKitchenGen1.asm"
+
+SECTION "R1 Map SSAnneCaptainsRoomGen1", ROMX
+INCLUDE "maps/gen1/SSAnneCaptainsRoomGen1.asm"
+
+SECTION "R1 Map SSAnne1FRoomsGen1", ROMX
+INCLUDE "maps/gen1/SSAnne1FRoomsGen1.asm"
+
+SECTION "R1 Map SSAnne2FRoomsGen1", ROMX
+INCLUDE "maps/gen1/SSAnne2FRoomsGen1.asm"
+
+SECTION "R1 Map SSAnneB1FRoomsGen1", ROMX
+INCLUDE "maps/gen1/SSAnneB1FRoomsGen1.asm"
 ; r1maps end

@@ -3,6 +3,7 @@ SECTION "Kanto TW DFS", ROMX
 INCLUDE "engine/kanto_tw/dfs.asm"
 INCLUDE "engine/kanto_tw/follower.asm"
 INCLUDE "engine/kanto_tw/naming.asm"
+INCLUDE "engine/kanto_tw/vermilion_gym.asm"
 
 SECTION "Kanto TW Font A", ROMX
 

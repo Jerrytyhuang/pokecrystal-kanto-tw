@@ -36,6 +36,7 @@ Marts:
 	dw MartIndigoPlateau
 	dw MartUnderground
 	dw MartCeruleanG1
+	dw MartVermilionG1
 	assert_table_length NUM_MARTS
 
 MartCherrygrove:
@@ -416,4 +417,14 @@ DefaultMart:
 	db 2 ; # items
 	db POKE_BALL
 	db POTION
+	db -1 ; end
+
+MartVermilionG1: ; Pokemon Yellow Vermilion Mart
+	db 6 ; # items
+	db POKE_BALL
+	db SUPER_POTION
+	db ICE_HEAL
+	db AWAKENING
+	db PARLYZ_HEAL
+	db REPEL
 	db -1 ; end

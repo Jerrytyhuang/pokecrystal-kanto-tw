@@ -1,0 +1,270 @@
+; Vermilion Gym, Gen 1 layout and Lt. Surge (round 1). Yellow's two trash-can locks
+; (engine/kanto_tw/vermilion_gym.asm) open the electric door at block (2,2). Gen 1 TM24
+; keeps its number: Crystal's TM24 (DragonBreath). Rematch tiers LT_SURGE_REMATCH1..8.
+	object_const_def
+
+VermilionGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, VermilionGymG1DoorCallback
+
+VermilionGymG1DoorCallback:
+	checkevent EVENT_VERMILION_GYM_LOCK2_G1
+	iffalse .shut
+	changeblock 4, 4, $05
+.shut
+	endcallback
+
+VermilionGymG1Can0:
+	setval 0
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can1:
+	setval 1
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can2:
+	setval 2
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can3:
+	setval 3
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can4:
+	setval 4
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can5:
+	setval 5
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can6:
+	setval 6
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can7:
+	setval 7
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can8:
+	setval 8
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can9:
+	setval 9
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can10:
+	setval 10
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can11:
+	setval 11
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can12:
+	setval 12
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can13:
+	setval 13
+	sjump VermilionGymG1CanScript
+VermilionGymG1Can14:
+	setval 14
+	sjump VermilionGymG1CanScript
+
+VermilionGymG1CanScript:
+	opentext
+	checkevent EVENT_VERMILION_GYM_LOCK2_G1
+	iftrue .trash
+	checkevent EVENT_VERMILION_GYM_LOCK1_G1
+	iftrue .second
+	callasm VermilionGymG1CheckFirst
+	iffalse .trash
+	setevent EVENT_VERMILION_GYM_LOCK1_G1
+	writetext VermilionGymG1Lock1Text
+	playsound SFX_PUSH_BUTTON
+	waitsfx
+	waitbutton
+	closetext
+	end
+.second
+	callasm VermilionGymG1CheckSecond
+	iffalse .fail
+	setevent EVENT_VERMILION_GYM_LOCK2_G1
+	writetext VermilionGymG1Lock2Text
+	playsound SFX_ENTER_DOOR
+	waitsfx
+	waitbutton
+	closetext
+	changeblock 4, 4, $05
+	reloadmappart
+	end
+.fail
+	clearevent EVENT_VERMILION_GYM_LOCK1_G1
+	writetext VermilionGymG1FailText
+	playsound SFX_WRONG
+	waitsfx
+	waitbutton
+	closetext
+	end
+.trash
+	writetext VermilionGymG1TrashText
+	waitbutton
+	closetext
+	end
+
+VermilionGymG1SurgeScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_SURGE_G1
+	iftrue .Beaten
+	writetext VermilionGymG1SurgeIntroText
+	waitbutton
+	closetext
+	winlosstext VermilionGymG1SurgeWinText, 0
+	loadtrainer LT_SURGE, LT_SURGE_GEN1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SURGE_G1
+	setevent EVENT_BEAT_VERMILION_GYM_TRAINER_0
+	setevent EVENT_BEAT_VERMILION_GYM_TRAINER_1
+	setevent EVENT_BEAT_VERMILION_GYM_TRAINER_2
+	opentext
+	writetext VermilionGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_THUNDERBADGE
+	writetext VermilionGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM24_SURGE
+	iffalse .GiveTM
+	writetext VermilionGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext VermilionGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext VermilionGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	ifequal 6, .Tier6
+	ifequal 5, .Tier5
+	ifequal 4, .Tier4
+	ifequal 3, .Tier3
+	ifequal 2, .Tier2
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH1
+	sjump .Fight
+.Tier2:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH2
+	sjump .Fight
+.Tier3:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH3
+	sjump .Fight
+.Tier4:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH4
+	sjump .Fight
+.Tier5:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH5
+	sjump .Fight
+.Tier6:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer LT_SURGE, LT_SURGE_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext VermilionGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext VermilionGymG1RematchDeclineText
+	waitbutton
+	closetext
+	end
+
+.GiveTM:
+	verbosegiveitem TM_DRAGONBREATH
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM24_SURGE
+	writetext VermilionGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext VermilionGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+TRAINER TrainerGentlemanVermilionGymG1 GENTLEMAN GENTLEMAN_VERMILION_GYM_G1 EVENT_BEAT_VERMILION_GYM_TRAINER_0: 我在軍中服役的時候，/馬志士是我嚴格的長官！ || 停！/你很強嘛！ || 門打不開？|馬志士一向都很謹慎！
+TRAINER TrainerGuitaristVermilionGymG1 GUITARIST GUITARIST_VERMILION_GYM_G1 EVENT_BEAT_VERMILION_GYM_TRAINER_1: 我雖然是輕量級，/但我很擅長用電！ || 被電焦了！ || 好啦，我說！|馬志士說他把門的開關/藏在某個東西裡面！
+TRAINER TrainerSailorVermilionGymG1 SAILOR SAILOR_VERMILION_GYM_G1 EVENT_BEAT_VERMILION_GYM_TRAINER_2: 這裡可不是小孩子/該來的地方！ || 哇！/嚇了我一跳！ || 馬志士設了兩道鎖！/給你個提示吧！|打開第1道鎖後，第2道鎖/就在它的旁邊！
+
+VermilionGymG1GuideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_SURGE_G1
+	iftrue .won
+	writetext VermilionGymG1GuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext VermilionGymG1GuideWonText
+	waitbutton
+	closetext
+	end
+
+T VermilionGymG1TrashText: 不行！裡面只有垃圾！
+T VermilionGymG1Lock1Text: 咦！垃圾桶底下/有個開關！|按下去吧！|第1道電子鎖打開了！
+T VermilionGymG1Lock2Text: 垃圾桶底下/還有一個開關！|按下去吧！|第2道電子鎖打開了！|機關門打開了！
+T VermilionGymG1FailText: 不行！裡面只有垃圾！|咦？電子鎖/重新鎖上了！
+T VermilionGymG1SurgeIntroText: 立正！歡迎來到/枯葉市道館！|看看這是誰，/一個小不點挑戰者！|哈哈哈！憑你那點/微不足道的力量，/膽子倒是不小嘛！|寶可夢對戰就是戰爭！/讓我教教你，老百姓！|我要把你電到投降！
+T! VermilionGymG1SurgeWinText: 哇！|你是真材實料的，/小鬼！|好吧，/橘色徽章就給你了！
+T VermilionGymG1ReceivedBadgeText: <PLAYER>得到了/橘色徽章！
+T VermilionGymG1BadgeInfoText: 有了橘色徽章，/寶可夢的速度會提升！|而且你的寶可夢隨時都能/使用飛翔了，小鬼！|你很特別，小鬼！/這個拿去！
+T VermilionGymG1TMExplanationText: 學習器２４是龍息！|給點小建議，小鬼！|電雖然很強大，/但對地面屬性寶可夢/完全沒用！
+T VermilionGymG1NoRoomText: 喂，小鬼，/把你的包包整理一下！
+T VermilionGymG1RematchAskText: 喲，小鬼！|我的部隊也練得更強了。|要再打一場嗎？
+T VermilionGymG1RematchAcceptText: 很好！準備被電吧！
+T! VermilionGymG1RematchWinText: 你果然是真材實料！
+T VermilionGymG1RematchAfterText: 打得好，小鬼！/隨時再來！
+T VermilionGymG1RematchDeclineText: 準備好了再來吧，小鬼！
+T VermilionGymG1GuideText: 喲！未來的冠軍！|馬志士有個綽號，/大家都叫他/閃電美國人！|他是電屬性寶可夢的高手！|鳥和水屬性寶可夢/都很危險！/也要小心麻痺！|馬志士非常謹慎！|你得先解開機關/才能見到他！
+T VermilionGymG1GuideWonText: 呼！剛才那場對戰/真是電力十足！
+
+;;TEXTS
+VermilionGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 17, VERMILION_CITY, 7
+	warp_event  5, 17, VERMILION_CITY, 7
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  7, BGEVENT_READ, VermilionGymG1Can0
+	bg_event  1,  9, BGEVENT_READ, VermilionGymG1Can1
+	bg_event  1, 11, BGEVENT_READ, VermilionGymG1Can2
+	bg_event  3,  7, BGEVENT_READ, VermilionGymG1Can3
+	bg_event  3,  9, BGEVENT_READ, VermilionGymG1Can4
+	bg_event  3, 11, BGEVENT_READ, VermilionGymG1Can5
+	bg_event  5,  7, BGEVENT_READ, VermilionGymG1Can6
+	bg_event  5,  9, BGEVENT_READ, VermilionGymG1Can7
+	bg_event  5, 11, BGEVENT_READ, VermilionGymG1Can8
+	bg_event  7,  7, BGEVENT_READ, VermilionGymG1Can9
+	bg_event  7,  9, BGEVENT_READ, VermilionGymG1Can10
+	bg_event  7, 11, BGEVENT_READ, VermilionGymG1Can11
+	bg_event  9,  7, BGEVENT_READ, VermilionGymG1Can12
+	bg_event  9,  9, BGEVENT_READ, VermilionGymG1Can13
+	bg_event  9, 11, BGEVENT_READ, VermilionGymG1Can14
+
+	def_object_events
+	object_event  5,  1, SPRITE_SURGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionGymG1SurgeScript, -1
+	object_event  9,  6, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerGentlemanVermilionGymG1, -1
+	object_event  3,  8, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 2, TrainerGuitaristVermilionGymG1, -1
+	object_event  0, 10, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSailorVermilionGymG1, -1
+	object_event  4, 14, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, VermilionGymG1GuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -59,6 +59,7 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 ; r1maps begin
 	map_attributes CeruleanCityGen1, CERULEAN_CITY_GEN1, $0a
 	connection north, Route24Gen1, ROUTE_24_GEN1, 5
+	connection south, Route5Gen1, ROUTE_5_GEN1, 5
 	connection west, Route4Era1, ROUTE_4_ERA1, 2
 
 	map_attributes Route24Gen1, ROUTE_24_GEN1, $2c
@@ -95,4 +96,69 @@ DEF BillsHouseEra1_Blocks EQUS "BillsHouse_Blocks"
 DEF CeruleanBikeShopGen1_Blocks EQUS "GoldenrodBikeShop_Blocks"
 
 	map_attributes CeruleanBikeShopGen1, CERULEAN_BIKE_SHOP_G1, $00
+
+	map_attributes Route5Gen1, ROUTE_5_GEN1, $0a
+	connection north, CeruleanCityGen1, CERULEAN_CITY_GEN1, -5
+
+	map_attributes Route6Gen1, ROUTE_6_GEN1, $0f
+	connection south, VermilionCityGen1, VERMILION_CITY_GEN1, -5
+
+DEF Route5SaffronGateEra1_Blocks EQUS "Route5SaffronGate_Blocks"
+
+	map_attributes Route5SaffronGateEra1, ROUTE_5_SAFFRON_GATE_ERA1, $00
+
+DEF Route6SaffronGateEra1_Blocks EQUS "Route6SaffronGate_Blocks"
+
+	map_attributes Route6SaffronGateEra1, ROUTE_6_SAFFRON_GATE_ERA1, $00
+
+	map_attributes VermilionCityGen1, VERMILION_CITY_GEN1, $43
+	connection north, Route6Gen1, ROUTE_6_GEN1, 5
+
+	map_attributes VermilionGymGen1, VERMILION_GYM_GEN1, $03
+
+DEF VermilionFanClubEra1_Blocks EQUS "PokemonFanClub_Blocks"
+
+	map_attributes VermilionFanClubEra1, VERMILION_FAN_CLUB_ERA1, $00
+
+DEF VermilionOldRodHouseEra1_Blocks EQUS "VermilionFishingSpeechHouse_Blocks"
+
+	map_attributes VermilionOldRodHouseEra1, VERMILION_OLD_ROD_HOUSE_ERA1, $00
+
+DEF VermilionPidgeyHouseEra1_Blocks EQUS "VermilionDiglettsCaveSpeechHouse_Blocks"
+
+	map_attributes VermilionPidgeyHouseEra1, VERMILION_PIDGEY_HOUSE_ERA1, $00
+
+DEF VermilionHMHouseEra1_Blocks EQUS "VermilionMagnetTrainSpeechHouse_Blocks"
+
+	map_attributes VermilionHMHouseEra1, VERMILION_HM_HOUSE_ERA1, $00
+
+DEF VermilionPokecenter1FEra1_Blocks EQUS "VermilionPokecenter1F_Blocks"
+
+	map_attributes VermilionPokecenter1FEra1, VERMILION_POKECENTER_1F_ERA1, $00
+
+DEF VermilionMartEra1_Blocks EQUS "VermilionMart_Blocks"
+
+	map_attributes VermilionMartEra1, VERMILION_MART_ERA1, $00
+
+	map_attributes VermilionDockGen1, VERMILION_DOCK_G1, $0f
+
+	map_attributes SSAnne1FGen1, SS_ANNE_1F_G1, $0c
+
+	map_attributes SSAnne2FGen1, SS_ANNE_2F_G1, $0c
+
+	map_attributes SSAnne3FGen1, SS_ANNE_3F_G1, $0c
+
+	map_attributes SSAnneB1FGen1, SS_ANNE_B1F_G1, $0c
+
+	map_attributes SSAnneBowGen1, SS_ANNE_BOW_G1, $23
+
+	map_attributes SSAnneKitchenGen1, SS_ANNE_KITCHEN_G1, $0c
+
+	map_attributes SSAnneCaptainsRoomGen1, SS_ANNE_CAPTAINS_ROOM_G1, $0c
+
+	map_attributes SSAnne1FRoomsGen1, SS_ANNE_1F_ROOMS_G1, $0c
+
+	map_attributes SSAnne2FRoomsGen1, SS_ANNE_2F_ROOMS_G1, $0c
+
+	map_attributes SSAnneB1FRoomsGen1, SS_ANNE_B1F_ROOMS_G1, $0c
 ; r1maps end

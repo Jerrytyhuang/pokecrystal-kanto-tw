@@ -1,0 +1,41 @@
+; Route 6, Gen 1 layout (round 1): six Yellow trainers. The Saffron gate is an era-1 variant
+; whose guard is thirsty; the north side of the gate leads back onto Route 6.
+	object_const_def
+
+Route6Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute6G1CamperA CAMPER CAMPER_R6_G1A EVENT_BEAT_R6_TRAINER_0: 我是為了愛才這麼做的！/別管我！ || 不，/怎麼會這樣…… || 我的愛人會嫌棄我的。
+TRAINER TrainerRoute6G1PicnickerA PICNICKER PICNICKER_R6_G1A EVENT_BEAT_R6_TRAINER_1: 我在為了愛人特訓！/別來打擾我！ || 我的/課本上可沒寫這個…… || 我懂了，寶可夢可不是/靠計算數字就行的。
+TRAINER TrainerRoute6G1BugCatcherA BUG_CATCHER BUG_CATCHER_R6_G1A EVENT_BEAT_R6_TRAINER_2: 這裡的蟲子不多呢。 || 不！/你在開玩笑吧！ || 我喜歡蟲子，所以要回常青森林去了。
+TRAINER TrainerRoute6G1CamperB CAMPER CAMPER_R6_G1B EVENT_BEAT_R6_TRAINER_3: 咦？你想跟我說話？ || 又不是/我先動手的！ || 為了安全，我應該多帶幾隻寶可夢。
+TRAINER TrainerRoute6G1PicnickerB PICNICKER PICNICKER_R6_G1B EVENT_BEAT_R6_TRAINER_4: 我？好吧，/那就來玩玩！ || 就是/行不通啊！ || 我也想變強！/你的秘訣是什麼？
+TRAINER TrainerRoute6G1BugCatcherB BUG_CATCHER BUG_CATCHER_R6_G1B EVENT_BEAT_R6_TRAINER_5: 沒見過你耶！/你很厲害嗎？ || 你/真的太強了！ || 是我的寶可夢太弱？/還是我太差勁？
+
+SIGN Route6G1UndergroundSign: 地下通道/華藍市－枯葉市
+
+;;TEXTS
+Route6Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 17, 13, ROUTE_6_UNDERGROUND_PATH_ENTRANCE, 1
+	warp_event  9,  1, ROUTE_6_SAFFRON_GATE, 1
+	warp_event 10,  1, ROUTE_6_SAFFRON_GATE, 2
+	warp_event 10,  7, ROUTE_6_SAFFRON_GATE, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 19, 15, BGEVENT_READ, Route6G1UndergroundSign
+
+	def_object_events
+	object_event 10, 21, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 0, TrainerRoute6G1CamperA, -1
+	object_event 11, 21, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 0, TrainerRoute6G1PicnickerA, -1
+	object_event  0, 15, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerRoute6G1BugCatcherA, -1
+	object_event 11, 31, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerRoute6G1CamperB, -1
+	object_event 11, 30, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute6G1PicnickerB, -1
+	object_event 19, 26, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerRoute6G1BugCatcherB, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

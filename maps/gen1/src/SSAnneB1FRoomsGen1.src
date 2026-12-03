@@ -1,0 +1,67 @@
+; S.S. Anne B1F cabins, Gen 1 layout (round 1): six Yellow trainers, Ether, TM44 (Rest),
+; Max Potion.
+	object_const_def
+
+SSAnneB1FRoomsGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerSSAnneB1FG1SailorA SAILOR SAILOR_SS_ANNE_G1C EVENT_BEAT_SS_ANNE_TRAINER_8: 你知道大家都怎麼說/水手和打架的嗎！ || 沒錯！/打得好，夥伴！ || 哈哈！想不想/當水手啊，夥伴？
+TRAINER TrainerSSAnneB1FG1SailorB SAILOR SAILOR_SS_ANNE_G1D EVENT_BEAT_SS_ANNE_TRAINER_9: 這關係到/我身為水手的尊嚴！ || 你的鬥志/把我擊沉了！ || 你見過/枯葉市的釣魚大師嗎？
+TRAINER TrainerSSAnneB1FG1SailorC SAILOR SAILOR_SS_ANNE_G1E EVENT_BEAT_SS_ANNE_TRAINER_10: 我們水手/也有寶可夢！ || 好吧，/你還不賴嘛。 || 我們的寶可夢/全都是在海上抓的！
+TRAINER TrainerSSAnneB1FG1SailorD SAILOR SAILOR_SS_ANNE_G1F EVENT_BEAT_SS_ANNE_TRAINER_11: 我就喜歡/你這種有活力的小鬼！ || 啊！/輸掉了！ || 海裡的寶可夢/住在深水區。/你需要釣竿！
+TRAINER TrainerSSAnneB1FG1SailorE SAILOR SAILOR_SS_ANNE_G1G EVENT_BEAT_SS_ANNE_TRAINER_12: 夥伴，要是輸了，/就把你丟下船！ || 啊！/竟然輸給小鬼！ || 水母有時候/會漂進船裡來。
+TRAINER TrainerSSAnneB1FG1Fisher FISHER FISHER_SS_ANNE_G1B EVENT_BEAT_SS_ANNE_TRAINER_13: 你好啊，陌生人！/停下來聊聊吧！|我的寶可夢/全都來自大海！ || 可惡！/讓牠給跑了！ || 我本來還想/收你當我的助手呢！
+
+SSAnneB1FG1MachokeScript:
+	opentext
+	writetext SSAnneB1FG1MachokeText
+	cry MACHOKE
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+NPC SSAnneB1FG1SuperNerdScript: 我的好夥伴豪力/力氣超大的！|牠的怪力足以/推動大岩石！
+T SSAnneB1FG1MachokeText: 豪力：咕喔！/咕咕喔！
+SSAnneB1FG1Ether:
+	itemball ETHER
+SSAnneB1FG1TM44:
+	itemball TM_REST
+SSAnneB1FG1MaxPotion:
+	itemball MAX_POTION
+
+;;TEXTS
+SSAnneB1FRoomsGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  5, SS_ANNE_B1F_G1, 5
+	warp_event  3,  5, SS_ANNE_B1F_G1, 5
+	warp_event 12,  5, SS_ANNE_B1F_G1, 4
+	warp_event 13,  5, SS_ANNE_B1F_G1, 4
+	warp_event 22,  5, SS_ANNE_B1F_G1, 3
+	warp_event 23,  5, SS_ANNE_B1F_G1, 3
+	warp_event  2, 15, SS_ANNE_B1F_G1, 2
+	warp_event  3, 15, SS_ANNE_B1F_G1, 2
+	warp_event 12, 15, SS_ANNE_B1F_G1, 1
+	warp_event 13, 15, SS_ANNE_B1F_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  0, 13, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerSSAnneB1FG1SailorA, -1
+	object_event  2, 11, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSSAnneB1FG1SailorB, -1
+	object_event 12,  3, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerSSAnneB1FG1SailorC, -1
+	object_event 22,  2, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerSSAnneB1FG1SailorD, -1
+	object_event  0,  2, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerSSAnneB1FG1SailorE, -1
+	object_event  0,  4, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSSAnneB1FG1Fisher, -1
+	object_event 10, 13, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SSAnneB1FG1SuperNerdScript, -1
+	object_event 11, 12, SPRITE_MACHOP, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneB1FG1MachokeScript, -1
+	object_event 20,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SSAnneB1FG1Ether, EVENT_SS_ANNE_ITEM_3
+	object_event 10,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SSAnneB1FG1TM44, EVENT_SS_ANNE_ITEM_4
+	object_event 12, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SSAnneB1FG1MaxPotion, EVENT_SS_ANNE_ITEM_5
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

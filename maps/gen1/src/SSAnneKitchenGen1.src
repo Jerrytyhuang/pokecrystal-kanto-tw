@@ -1,0 +1,59 @@
+; S.S. Anne kitchen, Gen 1 layout (round 1). The chef names a random main course.
+	object_const_def
+
+SSAnneKitchenGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SSAnneKitchenG1ChefScript:
+	faceplayer
+	opentext
+	writetext SSAnneKitchenG1ChefText
+	promptbutton
+	random 3
+	ifequal 1, .eels
+	ifequal 2, .beef
+	writetext SSAnneKitchenG1SalmonText
+	sjump .done
+.eels
+	writetext SSAnneKitchenG1EelsText
+	sjump .done
+.beef
+	writetext SSAnneKitchenG1BeefText
+.done
+	waitbutton
+	closetext
+	end
+
+NPC SSAnneKitchenG1Cook1Script: 喂，小傢伙！/我們正在忙！/別擋路！
+NPC SSAnneKitchenG1Cook2Script: 我在垃圾桶裡/看到一顆奇怪的球。
+NPC SSAnneKitchenG1Cook3Script: 我忙到/頭都暈了！
+NPC SSAnneKitchenG1Cook4Script: 哼哼哼～哼哼～|我每天都在削馬鈴薯！/哼哼……
+NPC SSAnneKitchenG1Cook5Script: 你聽說過卡比獸嗎？|牠成天就只會/吃和睡！
+NPC SSAnneKitchenG1Cook6Script: 嗚……嗚……|我每天都只能/切洋蔥……/嗚……
+T SSAnneKitchenG1ChefText: 咳咳！我正是/這裡的主廚！|今天的主菜是……
+T SSAnneKitchenG1SalmonText: 鮭魚沙拉！|客人們大概又要/抱怨怎麼又是魚了！
+T SSAnneKitchenG1EelsText: 碳烤鰻魚！|恐怕客人們/要造反了。
+T SSAnneKitchenG1BeefText: 頂級牛排！|可是，牛肉/還夠不夠呢？
+
+;;TEXTS
+SSAnneKitchenGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  6,  0, SS_ANNE_1F_G1, 11
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  1,  8, SPRITE_PHARMACIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1Cook1Script, -1
+	object_event  5,  8, SPRITE_PHARMACIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1Cook2Script, -1
+	object_event  9,  7, SPRITE_PHARMACIST, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1Cook3Script, -1
+	object_event 13,  6, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1Cook4Script, -1
+	object_event 13,  8, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1Cook5Script, -1
+	object_event 13, 10, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1Cook6Script, -1
+	object_event 11, 13, SPRITE_PHARMACIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SSAnneKitchenG1ChefScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

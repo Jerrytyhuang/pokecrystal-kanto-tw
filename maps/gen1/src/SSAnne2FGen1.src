@@ -1,0 +1,105 @@
+; S.S. Anne 2F, Gen 1 layout (round 1): Yellow's rival (Rival2Data 1) steps out of the
+; captain's cabin when the player reaches (36,8)/(37,8).
+	object_const_def
+	const SSANNE2FG1_WAITER
+	const SSANNE2FG1_RIVAL
+
+SSAnne2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SSAnne2FG1RivalLeftScript:
+	checkevent EVENT_BEAT_SS_ANNE_RIVAL_G1
+	iftrue SSAnne2FG1End
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	appear SSANNE2FG1_RIVAL
+	applymovement SSANNE2FG1_RIVAL, SSAnne2FG1Down3Movement
+	turnobject PLAYER, UP
+	scall SSAnne2FG1RivalBattle
+	applymovement SSANNE2FG1_RIVAL, SSAnne2FG1AroundMovement
+	sjump SSAnne2FG1RivalGone
+
+SSAnne2FG1RivalRightScript:
+	checkevent EVENT_BEAT_SS_ANNE_RIVAL_G1
+	iftrue SSAnne2FG1End
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	appear SSANNE2FG1_RIVAL
+	applymovement SSANNE2FG1_RIVAL, SSAnne2FG1Down4Movement
+	turnobject PLAYER, LEFT
+	scall SSAnne2FG1RivalBattle
+	applymovement SSANNE2FG1_RIVAL, SSAnne2FG1Down4Movement
+SSAnne2FG1RivalGone:
+	disappear SSANNE2FG1_RIVAL
+	setevent EVENT_HIDE_SS_ANNE_RIVAL_G1
+	special RestartMapMusic
+SSAnne2FG1End:
+	end
+
+SSAnne2FG1RivalBattle:
+	opentext
+	writetext SSAnne2FG1RivalText
+	waitbutton
+	closetext
+	winlosstext SSAnne2FG1RivalWinText, SSAnne2FG1RivalLossText
+	setlasttalked SSANNE2FG1_RIVAL
+	loadtrainer RIVAL1, RIVAL1_SS_ANNE_G1
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	setevent EVENT_BEAT_SS_ANNE_RIVAL_G1
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext SSAnne2FG1RivalCutText
+	waitbutton
+	closetext
+	end
+
+SSAnne2FG1Down3Movement:
+	step DOWN
+	step DOWN
+	step DOWN
+	step_end
+
+SSAnne2FG1AroundMovement:
+	step RIGHT
+	step DOWN
+SSAnne2FG1Down4Movement:
+	step DOWN
+	step DOWN
+	step DOWN
+	step DOWN
+	step_end
+
+NPC SSAnne2FG1WaiterScript: 這艘船是專為/訓練家打造的豪華郵輪！|每到一個港口，/我們都會邀請訓練家/來參加派對！
+
+T SSAnne2FG1RivalText: <RIVAL>：日安！/<PLAYER>！|真沒想到會在這裡/遇到你！|<PLAYER>，你真的/有被邀請嗎？|你的寶可夢圖鑑/進展得怎麼樣？|我已經抓到40種了！|到處都有/各種不同的寶可夢！|去草叢裡/多找找吧！
+T! SSAnne2FG1RivalWinText: 哼！|至少你有在/好好培育寶可夢嘛！
+T! SSAnne2FG1RivalLossText: <PLAYER>！你怎麼了，/暈船了嗎？|給我振作一點啊！
+T SSAnne2FG1RivalCutText: <RIVAL>：我聽說船上/有位居合斬大師。|結果他只是個/暈船的老頭子！|不過，居合斬本身/真的很有用！|你也去找他吧！/再見啦！
+
+;;TEXTS
+SSAnne2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  9, 11, SS_ANNE_2F_ROOMS_G1, 1
+	warp_event 13, 11, SS_ANNE_2F_ROOMS_G1, 3
+	warp_event 17, 11, SS_ANNE_2F_ROOMS_G1, 5
+	warp_event 21, 11, SS_ANNE_2F_ROOMS_G1, 7
+	warp_event 25, 11, SS_ANNE_2F_ROOMS_G1, 9
+	warp_event 29, 11, SS_ANNE_2F_ROOMS_G1, 11
+	warp_event  2,  4, SS_ANNE_1F_G1, 9
+	warp_event  2, 12, SS_ANNE_3F_G1, 2
+	warp_event 36,  4, SS_ANNE_CAPTAINS_ROOM_G1, 1
+
+	def_coord_events
+	coord_event 36,  8, -1, SSAnne2FG1RivalLeftScript
+	coord_event 37,  8, -1, SSAnne2FG1RivalRightScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  7, SPRITE_CLERK, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1WaiterScript, -1
+	object_event 36,  4, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_SS_ANNE_RIVAL_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

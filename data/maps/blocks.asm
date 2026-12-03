@@ -1107,4 +1107,49 @@ CeruleanGymGen1_Blocks:
 
 CeruleanTrashedHouseGen1_Blocks:
 	INCBIN "maps/gen1/CeruleanTrashedHouseGen1.blk"
+
+Route5Gen1_Blocks:
+	INCBIN "maps/gen1/Route5Gen1.blk"
+
+Route6Gen1_Blocks:
+	INCBIN "maps/gen1/Route6Gen1.blk"
+
+VermilionCityGen1_Blocks:
+	INCBIN "maps/gen1/VermilionCityGen1.blk"
+
+VermilionGymGen1_Blocks:
+	INCBIN "maps/gen1/VermilionGymGen1.blk"
+
+VermilionDockGen1_Blocks:
+	INCBIN "maps/gen1/VermilionDockGen1.blk"
+
+SSAnne1FGen1_Blocks:
+	INCBIN "maps/gen1/SSAnne1FGen1.blk"
+
+SSAnne2FGen1_Blocks:
+	INCBIN "maps/gen1/SSAnne2FGen1.blk"
+
+SSAnne3FGen1_Blocks:
+	INCBIN "maps/gen1/SSAnne3FGen1.blk"
+
+SSAnneB1FGen1_Blocks:
+	INCBIN "maps/gen1/SSAnneB1FGen1.blk"
+
+SSAnneBowGen1_Blocks:
+	INCBIN "maps/gen1/SSAnneBowGen1.blk"
+
+SSAnneKitchenGen1_Blocks:
+	INCBIN "maps/gen1/SSAnneKitchenGen1.blk"
+
+SSAnneCaptainsRoomGen1_Blocks:
+	INCBIN "maps/gen1/SSAnneCaptainsRoomGen1.blk"
+
+SSAnne1FRoomsGen1_Blocks:
+	INCBIN "maps/gen1/SSAnne1FRoomsGen1.blk"
+
+SSAnne2FRoomsGen1_Blocks:
+	INCBIN "maps/gen1/SSAnne2FRoomsGen1.blk"
+
+SSAnneB1FRoomsGen1_Blocks:
+	INCBIN "maps/gen1/SSAnneB1FRoomsGen1.blk"
 ; r1maps end

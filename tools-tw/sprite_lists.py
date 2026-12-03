@@ -28,6 +28,8 @@ OUTDOOR = {
     "PEWTER": ["Route3", "Route3Era1", "PewterCity", "PewterCityGen1"],
     "CERULEAN": ["Route4", "Route4Era1", "Route9", "Route10North", "Route24", "Route25", "CeruleanCity",
                  "CeruleanCityGen1", "Route24Gen1", "Route25Gen1"],
+    "SAFFRON": ["Route5", "SaffronCity", "Route5Gen1"],
+    "VERMILION": ["Route6", "Route11", "VermilionCity", "Route6Gen1", "VermilionCityGen1"],
 }
 
 if __name__ == '__main__':

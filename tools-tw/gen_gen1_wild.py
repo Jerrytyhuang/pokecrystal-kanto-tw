@@ -19,6 +19,8 @@ TABLES = [  # (yellow file, crystal map const)
     ("MtMoonB2F", "MOUNT_MOON_B2F_GEN1"),
     ("Route24", "ROUTE_24"),
     ("Route25", "ROUTE_25"),
+    ("Route5", "ROUTE_5"),
+    ("Route6", "ROUTE_6"),
 ]
 
 

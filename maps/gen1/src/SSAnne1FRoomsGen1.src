@@ -1,0 +1,61 @@
+; S.S. Anne 1F cabins, Gen 1 layout (round 1): four Yellow trainers, TM08 (Gen 1 Body Slam;
+; keeps its number: Crystal's TM08 Rock Smash).
+	object_const_def
+
+SSAnne1FRoomsGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerSSAnne1FG1GentlemanA GENTLEMAN GENTLEMAN_SS_ANNE_G1A EVENT_BEAT_SS_ANNE_TRAINER_0: 我總是一個人旅行！|寶可夢是我唯一的朋友！ || 唉呀，/我的朋友們…… || 要好好對待朋友喔！
+TRAINER TrainerSSAnne1FG1GentlemanB GENTLEMAN GENTLEMAN_SS_ANNE_G1B EVENT_BEAT_SS_ANNE_TRAINER_1: 你這小鬼！/竟敢闖進來！ || 哼！/真是沒禮貌的小孩！ || 我想一個人靜一靜！/出去！
+TRAINER TrainerSSAnne1FG1Youngster YOUNGSTER YOUNGSTER_SS_ANNE_G1 EVENT_BEAT_SS_ANNE_TRAINER_2: 我最愛寶可夢了！/你呢？ || 哇！/你好厲害！ || 我們當朋友吧，好嗎？|這樣就能交換寶可夢了！
+TRAINER TrainerSSAnne1FG1Lass LASS LASS_SS_ANNE_G1A EVENT_BEAT_SS_ANNE_TRAINER_3: 這些寶可夢是我/從世界各地收集來的！ || 不會吧！/我可是環遊世界/才找到牠們的！ || 你傷害了我那些/見過世面的寶可夢！|快帶牠們去/寶可夢中心治療！
+
+SSAnne1FG1WigglytuffScript:
+	opentext
+	writetext SSAnne1FG1WigglytuffText
+	cry WIGGLYTUFF
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+NPC SSAnne1FG1Girl1Script: 服務生，/請給我一份櫻桃派！
+NPC SSAnne1FG1ManScript: 搭郵輪真是/既優雅又舒適！
+NPC SSAnne1FG1LittleGirlScript: 我去哪裡/都會帶著胖可丁！
+NPC SSAnne1FG1Girl2Script: 我們正在搭船/環遊世界。
+NPC SSAnne1FG1AgentScript: 噓！我是/國際刑警！|我正在追查/火箭隊的行蹤！
+T SSAnne1FG1WigglytuffText: 胖可丁：噗噗/噗嚕～！
+SSAnne1FG1TM08:
+	itemball TM_ROCK_SMASH
+
+;;TEXTS
+SSAnne1FRoomsGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  0, SS_ANNE_1F_G1, 3
+	warp_event 10,  0, SS_ANNE_1F_G1, 4
+	warp_event 20,  0, SS_ANNE_1F_G1, 5
+	warp_event  0, 10, SS_ANNE_1F_G1, 6
+	warp_event 10, 10, SS_ANNE_1F_G1, 7
+	warp_event 20, 10, SS_ANNE_1F_G1, 8
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerSSAnne1FG1GentlemanA, -1
+	object_event 11,  4, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerSSAnne1FG1GentlemanB, -1
+	object_event 11, 14, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerSSAnne1FG1Youngster, -1
+	object_event 13, 11, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerSSAnne1FG1Lass, -1
+	object_event 22,  3, SPRITE_LASS, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1Girl1Script, -1
+	object_event  0, 14, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1ManScript, -1
+	object_event  2, 11, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1LittleGirlScript, -1
+	object_event  3, 11, SPRITE_JIGGLYPUFF, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1WigglytuffScript, -1
+	object_event 10, 13, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1Girl2Script, -1
+	object_event 12, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SSAnne1FG1TM08, EVENT_SS_ANNE_ITEM_0
+	object_event 21, 13, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1AgentScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

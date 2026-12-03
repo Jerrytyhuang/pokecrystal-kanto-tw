@@ -1,0 +1,63 @@
+; Vermilion fishing house (round 1; Crystal blocks): Yellow's Fishing Guru gives the Old Rod.
+	object_const_def
+
+VermilionOldRodHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+VermilionOldRodG1GuruScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_OLD_ROD_G1
+	iftrue .got
+	writetext VermilionOldRodG1AskText
+	yesorno
+	iffalse .no
+	writetext VermilionOldRodG1TakeText
+	promptbutton
+	verbosegiveitem OLD_ROD
+	iffalse .full
+	setevent EVENT_GOT_OLD_ROD_G1
+	writetext VermilionOldRodG1WayOfLifeText
+	waitbutton
+	closetext
+	end
+.no
+	writetext VermilionOldRodG1NoText
+	waitbutton
+	closetext
+	end
+.full
+	writetext VermilionOldRodG1FullText
+	waitbutton
+	closetext
+	end
+.got
+	writetext VermilionOldRodG1HowText
+	waitbutton
+	closetext
+	end
+
+T VermilionOldRodG1AskText: 我是釣魚大師！|我超～愛釣魚的！|你喜歡釣魚嗎？
+T VermilionOldRodG1TakeText: 太好了！我欣賞你！|拿去釣魚吧，年輕人！
+T VermilionOldRodG1WayOfLifeText: 釣魚就是一種生活態度！|從大海到河川，出去釣條大魚吧，年輕人！
+T VermilionOldRodG1NoText: 喔……真令人失望……
+T VermilionOldRodG1FullText: 哎呀！|你的包包放不下我的禮物了！
+T VermilionOldRodG1HowText: 你好啊，<PLAYER>！|魚兒上鉤得怎麼樣？
+
+;;TEXTS
+VermilionOldRodHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, VERMILION_CITY, 1
+	warp_event  3,  7, VERMILION_CITY, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionOldRodG1GuruScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

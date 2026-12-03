@@ -1,0 +1,56 @@
+; S.S. Anne captain's cabin, Gen 1 layout (round 1): rub the seasick captain's back for HM01.
+	object_const_def
+
+SSAnneCaptainsRoomGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SSAnneCaptainG1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_HM01_G1
+	iftrue .done
+	writetext SSAnneCaptainG1SickText
+	waitbutton
+	writetext SSAnneCaptainG1BetterText
+	promptbutton
+	verbosegiveitem HM_CUT
+	iffalse .full
+	setevent EVENT_GOT_HM01_G1
+	closetext
+	end
+.full
+	writetext SSAnneCaptainG1NoRoomText
+	waitbutton
+	closetext
+	end
+.done
+	writetext SSAnneCaptainG1NotSickText
+	waitbutton
+	closetext
+	end
+
+SIGN SSAnneCaptainG1Trash: 噁！/不該看的！
+SIGN SSAnneCaptainG1Book: 《如何克服暈船》……/船長正在讀這本書！
+T SSAnneCaptainG1SickText: 船長：嗚喔……/好難受……/嘔……暈船了……|<PLAYER>幫船長/拍了拍背！|拍拍……/拍拍……
+T SSAnneCaptainG1BetterText: 船長：呼！/謝謝你！/我舒服多了！|你想看看我的/居合斬技巧嗎？|要不是我身體不舒服，/就能表演給你看了……|有了！/這個給你吧！|教給你的寶可夢，/就能隨時看到居合斬了！
+T SSAnneCaptainG1NotSickText: 船長：呼！|既然我已經不暈船了，/看來也該出航了。
+T SSAnneCaptainG1NoRoomText: 哎呀！/你的包包/放不下了！
+
+;;TEXTS
+SSAnneCaptainsRoomGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  7, SS_ANNE_2F_G1, 9
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  4,  1, BGEVENT_READ, SSAnneCaptainG1Trash
+	bg_event  1,  2, BGEVENT_READ, SSAnneCaptainG1Book
+
+	def_object_events
+	object_event  4,  2, SPRITE_CAPTAIN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnneCaptainG1Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

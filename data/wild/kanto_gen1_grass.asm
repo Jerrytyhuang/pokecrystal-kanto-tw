@@ -256,6 +256,62 @@ KantoGen1GrassWildMons:
 	db 13, VENONAT
 	db 17, PIDGEOTTO
 	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_5 ; yellow Route5
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 15, PIDGEY
+	db 14, RATTATA
+	db  7, ABRA
+	db 16, PIDGEY
+	db 16, RATTATA
+	db 17, PIDGEOTTO
+	db  5, JIGGLYPUFF
+	; day
+	db 15, PIDGEY
+	db 14, RATTATA
+	db  7, ABRA
+	db 16, PIDGEY
+	db 16, RATTATA
+	db 17, PIDGEOTTO
+	db  5, JIGGLYPUFF
+	; nite
+	db 15, PIDGEY
+	db 14, RATTATA
+	db  7, ABRA
+	db 16, PIDGEY
+	db 16, RATTATA
+	db 17, PIDGEOTTO
+	db  5, JIGGLYPUFF
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_6 ; yellow Route6
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 15, PIDGEY
+	db 14, RATTATA
+	db  7, ABRA
+	db 16, PIDGEY
+	db 16, RATTATA
+	db 17, PIDGEOTTO
+	db  5, JIGGLYPUFF
+	; day
+	db 15, PIDGEY
+	db 14, RATTATA
+	db  7, ABRA
+	db 16, PIDGEY
+	db 16, RATTATA
+	db 17, PIDGEOTTO
+	db  5, JIGGLYPUFF
+	; nite
+	db 15, PIDGEY
+	db 14, RATTATA
+	db  7, ABRA
+	db 16, PIDGEY
+	db 16, RATTATA
+	db 17, PIDGEOTTO
+	db  5, JIGGLYPUFF
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

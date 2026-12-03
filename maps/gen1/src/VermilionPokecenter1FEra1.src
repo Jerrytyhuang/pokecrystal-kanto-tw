@@ -1,0 +1,32 @@
+; Vermilion Pokemon Center (round 1; Crystal blocks, Yellow NPCs).
+	object_const_def
+
+VermilionPokecenter1FEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+VermilionPokecenterG1NurseScript:
+	jumpstd PokecenterNurseScript
+
+NPC VermilionPokecenterG1FishingGuruScript: 就算等級相同，寶可夢的能力也可能差很多。|由訓練家培育的寶可夢，比野生的更強。
+NPC VermilionPokecenterG1SailorScript: 我的寶可夢中毒了！|走著走著就倒下了！
+
+;;TEXTS
+VermilionPokecenter1FEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  7, VERMILION_CITY, 2
+	warp_event  4,  7, VERMILION_CITY, 2
+	warp_event  0,  7, POKECENTER_2F, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionPokecenterG1NurseScript, -1
+	object_event  7,  2, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionPokecenterG1FishingGuruScript, -1
+	object_event  6,  5, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, VermilionPokecenterG1SailorScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

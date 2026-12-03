@@ -370,7 +370,8 @@
 	const EVENT_GOT_TM24_SURGE
 	const EVENT_VERMILION_GYM_LOCK1_G1
 	const EVENT_VERMILION_GYM_LOCK2_G1
-; Unused: next 303 events
+	const EVENT_GAVE_GUARD_DRINK_G1
+; Unused: next 302 events
 
 	const_next 600
 ; Kurt Apricorn events

@@ -1,0 +1,72 @@
+; S.S. Anne 2F cabins, Gen 1 layout (round 1): four Yellow trainers, Max Ether, Rare Candy.
+	object_const_def
+
+SSAnne2FRoomsGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerSSAnne2FG1GentlemanA GENTLEMAN GENTLEMAN_SS_ANNE_G1C EVENT_BEAT_SS_ANNE_TRAINER_4: 和年輕人比賽，/能讓我保持年輕。 || 打得好！/啊，我覺得自己/又年輕起來了！ || 要是15年前，/我一定會贏！
+TRAINER TrainerSSAnne2FG1Fisher FISHER FISHER_SS_ANNE_G1A EVENT_BEAT_SS_ANNE_TRAINER_5: 來看看我釣到/什麼吧！ || 我/全部用光了！ || 派對？|郵輪上的派對/應該已經結束了吧。
+TRAINER TrainerSSAnne2FG1GentlemanB GENTLEMAN GENTLEMAN_SS_ANNE_G1D EVENT_BEAT_SS_ANNE_TRAINER_6: 你喜歡強大的/還是稀有的寶可夢？ || 我必須/向你致敬！ || 我喜歡又強大/又稀有的寶可夢。
+TRAINER TrainerSSAnne2FG1Lass LASS LASS_SS_ANNE_G1B EVENT_BEAT_SS_ANNE_TRAINER_7: 我在派對上/從沒見過你。 || 放輕鬆/一點嘛！ || 喔，我好喜歡你那些/強壯的寶可夢！
+
+SSAnne2FG1SnorlaxGuyScript:
+	faceplayer
+	opentext
+	writetext SSAnne2FG1SnorlaxGuyText
+	cry SNORLAX
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+NPC SSAnne2FG1GentlemanFerryScript: 啊，我看過有些寶可夢/會載人渡過水面呢！
+NPC SSAnne2FG1GrampsScript: 寶可夢可以用居合斬/砍掉小樹喔。
+NPC SSAnne2FG1SafariGuyScript: 你去過淺紅市的/狩獵地帶嗎？|那裡有很多/稀有的寶可夢！！
+NPC SSAnne2FG1LittleBoyScript: 我和爸爸都覺得/狩獵地帶超棒的！
+NPC SSAnne2FG1BrunetteScript: 船長看起來/臉色很差，/好像很不舒服！
+NPC SSAnne2FG1BeautyScript: 聽說很多人/都會暈船！
+T SSAnne2FG1SnorlaxGuyText: 我旅行了這麼多地方，/從沒見過睡成這樣的/寶可夢！|大概就像這樣！
+SSAnne2FG1MaxEther:
+	itemball MAX_ETHER
+SSAnne2FG1RareCandy:
+	itemball RARE_CANDY
+
+;;TEXTS
+SSAnne2FRoomsGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  5, SS_ANNE_2F_G1, 1
+	warp_event  3,  5, SS_ANNE_2F_G1, 1
+	warp_event 12,  5, SS_ANNE_2F_G1, 2
+	warp_event 13,  5, SS_ANNE_2F_G1, 2
+	warp_event 22,  5, SS_ANNE_2F_G1, 3
+	warp_event 23,  5, SS_ANNE_2F_G1, 3
+	warp_event  2, 15, SS_ANNE_2F_G1, 4
+	warp_event  3, 15, SS_ANNE_2F_G1, 4
+	warp_event 12, 15, SS_ANNE_2F_G1, 5
+	warp_event 13, 15, SS_ANNE_2F_G1, 5
+	warp_event 22, 15, SS_ANNE_2F_G1, 6
+	warp_event 23, 15, SS_ANNE_2F_G1, 6
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 10,  2, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerSSAnne2FG1GentlemanA, -1
+	object_event 13,  4, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSSAnne2FG1Fisher, -1
+	object_event  0, 14, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerSSAnne2FG1GentlemanB, -1
+	object_event  2, 11, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerSSAnne2FG1Lass, -1
+	object_event  1,  2, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1SnorlaxGuyScript, -1
+	object_event 12,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SSAnne2FG1MaxEther, EVENT_SS_ANNE_ITEM_1
+	object_event 21,  2, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1GentlemanFerryScript, -1
+	object_event 22,  1, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1GrampsScript, -1
+	object_event  0, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SSAnne2FG1RareCandy, EVENT_SS_ANNE_ITEM_2
+	object_event 12, 12, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1SafariGuyScript, -1
+	object_event 11, 14, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1LittleBoyScript, -1
+	object_event 22, 12, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1BrunetteScript, -1
+	object_event 20, 12, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SSAnne2FG1BeautyScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

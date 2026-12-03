@@ -302,6 +302,19 @@ ENDM
 	map_const VERMILION_GYM,                                5,  9 ; 11
 	map_const ROUTE_6_SAFFRON_GATE,                         5,  4 ; 12
 	map_const ROUTE_6_UNDERGROUND_PATH_ENTRANCE,            4,  4 ; 13
+	; r1maps begin VERMILION
+	map_const VERMILION_DOCK_G1, 14, 6 ; round 1 only
+	map_const SS_ANNE_1F_G1, 20, 9 ; round 1 only
+	map_const SS_ANNE_2F_G1, 20, 9 ; round 1 only
+	map_const SS_ANNE_3F_G1, 10, 3 ; round 1 only
+	map_const SS_ANNE_B1F_G1, 15, 4 ; round 1 only
+	map_const SS_ANNE_BOW_G1, 10, 7 ; round 1 only
+	map_const SS_ANNE_KITCHEN_G1, 7, 8 ; round 1 only
+	map_const SS_ANNE_CAPTAINS_ROOM_G1, 3, 4 ; round 1 only
+	map_const SS_ANNE_1F_ROOMS_G1, 12, 8 ; round 1 only
+	map_const SS_ANNE_2F_ROOMS_G1, 12, 8 ; round 1 only
+	map_const SS_ANNE_B1F_ROOMS_G1, 12, 8 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup PALLET                                               ; 13
@@ -553,4 +566,16 @@ ENDM
 	era_variant_const CERULEAN_POKECENTER_1F_ERA1, CERULEAN_POKECENTER_1F, 5, 4
 	era_variant_const CERULEAN_MART_ERA1, CERULEAN_MART, 6, 4
 	era_variant_const BILLS_HOUSE_ERA1, BILLS_HOUSE, 4, 4
+	era_variant_const ROUTE_5_GEN1, ROUTE_5, 10, 18
+	era_variant_const ROUTE_6_GEN1, ROUTE_6, 10, 18
+	era_variant_const ROUTE_5_SAFFRON_GATE_ERA1, ROUTE_5_SAFFRON_GATE, 5, 4
+	era_variant_const ROUTE_6_SAFFRON_GATE_ERA1, ROUTE_6_SAFFRON_GATE, 5, 4
+	era_variant_const VERMILION_CITY_GEN1, VERMILION_CITY, 20, 18
+	era_variant_const VERMILION_GYM_GEN1, VERMILION_GYM, 5, 9
+	era_variant_const VERMILION_FAN_CLUB_ERA1, POKEMON_FAN_CLUB, 5, 4
+	era_variant_const VERMILION_OLD_ROD_HOUSE_ERA1, VERMILION_FISHING_SPEECH_HOUSE, 4, 4
+	era_variant_const VERMILION_PIDGEY_HOUSE_ERA1, VERMILION_DIGLETTS_CAVE_SPEECH_HOUSE, 4, 4
+	era_variant_const VERMILION_HM_HOUSE_ERA1, VERMILION_MAGNET_TRAIN_SPEECH_HOUSE, 4, 4
+	era_variant_const VERMILION_POKECENTER_1F_ERA1, VERMILION_POKECENTER_1F, 5, 4
+	era_variant_const VERMILION_MART_ERA1, VERMILION_MART, 6, 4
 ; r1maps end

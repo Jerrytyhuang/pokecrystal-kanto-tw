@@ -1,0 +1,33 @@
+; S.S. Anne bow deck, Gen 1 layout (round 1): two Yellow sailors.
+	object_const_def
+
+SSAnneBowGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerSSAnneBowG1SailorA SAILOR SAILOR_SS_ANNE_G1A EVENT_BEAT_SS_ANNE_TRAINER_14: 嘿，夥伴！|一起來跳支/水手舞吧！ || 你真/了不起！ || 你覺得寶可夢/總共有幾種呢？
+TRAINER TrainerSSAnneBowG1SailorB SAILOR SAILOR_SS_ANNE_G1B EVENT_BEAT_SS_ANNE_TRAINER_15: 喂！/你暈船了嗎？ || 我只是/一時大意！ || 我爸說寶可夢/有100種。/我覺得應該更多。
+NPC SSAnneBowG1SuperNerdScript: 派對結束了。/這艘船很快就要/出航了。
+NPC SSAnneBowG1Sailor1Script: 刷甲板/可是很辛苦的！
+NPC SSAnneBowG1CooltrainerMScript: 嗚……好難受。|我出來透透氣。
+
+;;TEXTS
+SSAnneBowGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 13,  6, SS_ANNE_3F_G1, 1
+	warp_event 13,  7, SS_ANNE_3F_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SSAnneBowG1SuperNerdScript, -1
+	object_event  4,  9, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, SSAnneBowG1Sailor1Script, -1
+	object_event  7, 11, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SSAnneBowG1CooltrainerMScript, -1
+	object_event  4,  4, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSSAnneBowG1SailorA, -1
+	object_event 10,  8, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerSSAnneBowG1SailorB, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

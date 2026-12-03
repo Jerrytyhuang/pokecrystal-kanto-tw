@@ -1,0 +1,25 @@
+; Vermilion house (round 1; Crystal blocks): Yellow's gentleman who warns about HMs.
+	object_const_def
+
+VermilionHMHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC VermilionHMHouseG1GentlemanScript: 寶可夢一旦學會秘傳招式，/就無法忘記那個招式了。|教寶可夢秘傳招式之前，/最好仔細考慮清楚。
+
+;;TEXTS
+VermilionHMHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, VERMILION_CITY, 4
+	warp_event  3,  7, VERMILION_CITY, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, VermilionHMHouseG1GentlemanScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

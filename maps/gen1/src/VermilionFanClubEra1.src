@@ -1,0 +1,90 @@
+; Pokemon Fan Club (round 1; Crystal blocks, Yellow NPCs). The chairman's story earns the Bike
+; Voucher (an event flag; the Cerulean bike shop trades it for the Bicycle). Seel has no
+; overworld sprite in Crystal, so Lapras stands in.
+	object_const_def
+
+VermilionFanClubEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+VermilionFanClubG1ChairmanScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_BIKE_VOUCHER_G1
+	iftrue .got
+	writetext VermilionFanClubG1IntroText
+	yesorno
+	iffalse .no
+	writetext VermilionFanClubG1StoryText
+	promptbutton
+	writetext VermilionFanClubG1VoucherText
+	playsound SFX_KEY_ITEM
+	waitsfx
+	setevent EVENT_GOT_BIKE_VOUCHER_G1
+	writetext VermilionFanClubG1ExplainText
+	waitbutton
+	closetext
+	end
+.no
+	writetext VermilionFanClubG1NoStoryText
+	waitbutton
+	closetext
+	end
+.got
+	writetext VermilionFanClubG1FinalText
+	waitbutton
+	closetext
+	end
+
+VermilionFanClubG1ClefairyScript:
+	opentext
+	writetext VermilionFanClubG1ClefairyText
+	cry CLEFAIRY
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+VermilionFanClubG1SeelScript:
+	opentext
+	writetext VermilionFanClubG1SeelText
+	cry SEEL
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+NPC VermilionFanClubG1ClefairyFanScript: 你不覺得我的皮皮/尾巴很可愛嗎？
+NPC VermilionFanClubG1SeelFanScript: 我最愛我的小海獅了！|抱牠的時候，牠會吱吱叫喔！
+NPC VermilionFanClubG1ReceptionistScript: 我們的會長/很愛談論寶可夢。
+
+T VermilionFanClubG1IntroText: 我是寶可夢愛好者俱樂部的會長！|我有超過100隻寶可夢，每一隻我都很愛！|說到寶可夢，我可是很講究的！|所以……|你是來聽我炫耀寶可夢的嗎？
+T VermilionFanClubG1StoryText: 很好！那你仔細聽著！|我最喜歡的烈焰馬……|牠……可愛……漂亮……聰明……/再加上……超棒的……|你也這麼覺得吧？……/喔對了……牠……/真是迷人……|溫柔……/我好愛牠！|睡覺的時候……抱著牠……/暖呼呼的……|……哎呀！看看現在幾點了！/耽誤你太久了！|謝謝你聽我說完！/這個送給你！
+T VermilionFanClubG1VoucherText: <PLAYER>得到了/自行車兌換券！
+T VermilionFanClubG1ExplainText: 拿它去換一輛自行車吧！|別擔心，我的大嘴雀會用飛翔帶我到處去！|所以我用不著自行車！|希望你喜歡騎車！
+T VermilionFanClubG1NoStoryText: 喔。|等你想聽我說故事的時候再來吧！
+T VermilionFanClubG1FinalText: 你好啊，<PLAYER>！|又來找我聊寶可夢嗎？|不是？真可惜！
+T VermilionFanClubG1ClefairyText: 皮皮：皮皮！
+T VermilionFanClubG1SeelText: 小海獅：啾嗚！
+
+;;TEXTS
+VermilionFanClubEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, VERMILION_CITY, 3
+	warp_event  3,  7, VERMILION_CITY, 3
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  1, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionFanClubG1ChairmanScript, -1
+	object_event  4,  1, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionFanClubG1ReceptionistScript, -1
+	object_event  7,  2, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionFanClubG1ClefairyFanScript, -1
+	object_event  7,  3, SPRITE_CLEFAIRY, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, VermilionFanClubG1ClefairyScript, -1
+	object_event  2,  3, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, VermilionFanClubG1SeelFanScript, -1
+	object_event  2,  4, SPRITE_LAPRAS, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, VermilionFanClubG1SeelScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

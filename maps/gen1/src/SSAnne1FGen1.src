@@ -1,0 +1,36 @@
+; S.S. Anne 1F, Gen 1 layout (round 1).
+	object_const_def
+
+SSAnne1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SSAnne1FG1WaiterScript: 日安！|我是這艘船上的服務生！|您有什麼需要，/我都很樂意為您服務！|啊！原來是個/沉默寡言的硬漢！
+NPC SSAnne1FG1SailorScript: 乘客們都閒得發慌！|說不定會有無聊的乘客/找你對戰喔！
+
+;;TEXTS
+SSAnne1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 26,  0, VERMILION_DOCK_G1, 2
+	warp_event 27,  0, VERMILION_DOCK_G1, 2
+	warp_event 31,  8, SS_ANNE_1F_ROOMS_G1, 1
+	warp_event 23,  8, SS_ANNE_1F_ROOMS_G1, 2
+	warp_event 19,  8, SS_ANNE_1F_ROOMS_G1, 3
+	warp_event 15,  8, SS_ANNE_1F_ROOMS_G1, 4
+	warp_event 11,  8, SS_ANNE_1F_ROOMS_G1, 5
+	warp_event  7,  8, SS_ANNE_1F_ROOMS_G1, 6
+	warp_event  2,  6, SS_ANNE_2F_G1, 7
+	warp_event 37, 15, SS_ANNE_B1F_G1, 6
+	warp_event  3, 16, SS_ANNE_KITCHEN_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 12,  6, SPRITE_CLERK, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1WaiterScript, -1
+	object_event 27,  5, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, SSAnne1FG1SailorScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

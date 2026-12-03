@@ -1,0 +1,38 @@
+; Vermilion Pidgey house (round 1; Crystal blocks, Yellow NPCs and the letter).
+	object_const_def
+
+VermilionPidgeyHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+VermilionPidgeyG1BirdScript:
+	opentext
+	writetext VermilionPidgeyG1BirdText
+	cry PIDGEY
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+NPC VermilionPidgeyG1YoungsterScript: 我要讓我的波波/把信送到北邊的金黃市！
+SIGN VermilionPidgeyG1Letter: 親愛的皮皮，希望很快就能見到你。|聽說金黃市被火箭隊搞得很頭痛。|枯葉市這邊看起來還很安全。
+T VermilionPidgeyG1BirdText: 波波：咕嚕咕～！
+
+;;TEXTS
+VermilionPidgeyHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, VERMILION_CITY, 6
+	warp_event  3,  7, VERMILION_CITY, 6
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  3, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, VermilionPidgeyG1YoungsterScript, -1
+	object_event  3,  5, SPRITE_BIRD, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, VermilionPidgeyG1BirdScript, -1
+	object_event  4,  3, SPRITE_PAPER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VermilionPidgeyG1Letter, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU
