@@ -11,7 +11,8 @@ else:
     SEG_ONLY = False
 SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
             "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge",
-            "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender"]
+            "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender",
+            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -104,11 +105,12 @@ def take_warp(x, y, dest, approach=None):
     for dx, dy, face in sides:
         if v.in_battle():
             fight_battle(); mash_text(tag="warp")
-        if not v.walk_to(x + dx, y + dy, timeout_repath=8):
-            continue
-        if where()[1:] != (x + dx, y + dy):
+        ok = v.walk_to(x + dx, y + dy, timeout_repath=8)
+        log(f"  take_warp {dest}: walk_to {(x + dx, y + dy)} -> {ok} at {where()}")
+        if not ok or where()[1:] != (x + dx, y + dy):
             continue
         if push_until_map(face, dest, tries=3):
+            log(f"  take_warp {dest}: arrived at {where()}")
             v.tick(40)
             if not v.in_battle():
                 follower_present(f"warp to {dest}")
@@ -822,6 +824,256 @@ def seg6_lavender():
     exit_bottom("LAVENDER_TOWN")
     v.shot("r1_lavender_done")
     save("s33_lavender")
+
+
+# --- segment 4: Route 8 -> Celadon -> Rocket Hideout -> Erika ----------------------------
+
+import spinner_path
+
+
+def spinner_setup():
+    """Hideout floors: spinner tiles are walls for walk_to (they would slide the player away)."""
+    k = where()[0]
+    name = v.MAPS[k]["name"]
+    spin = spinner_path.spinners(name)
+    if spin and v.MAPS[k].get("block") != list(spin):
+        v.MAPS[k]["block"] = list(spin)
+        v.GRID_CACHE.pop(k, None)
+    return spin
+
+
+def spin_walk(tx, ty, tag, tries=6):
+    """Walk to (tx, ty) on a spinner floor, riding spinners where the path needs them."""
+    for attempt in range(tries):
+        spin = spinner_setup()
+        k, x, y = where()
+        if (x, y) == (tx, ty):
+            return True
+        g = v.map_grid(k)
+        ok = lambda a, b: (a, b) in spin or (0 <= b < len(g) and 0 <= a < len(g[0]) and g[b][a] in v.WALKABLE
+                                             and (not v.is_warpish(g[b][a]) or (a, b) == (tx, ty)))
+        steps = spinner_path.solve(ok, spin, (x, y), (tx, ty))
+        need(steps, f"{tag}: spinner path {(x, y)} -> {(tx, ty)}")
+        for d, land in steps:
+            if v.in_battle():
+                fight_battle(); mash_text(tag=tag)
+                break
+            r = v.step_dir(*spinner_path.D[d])
+            if r == "map":
+                return where()[1:] == (tx, ty)
+            for _ in range(60):            # a spinner slides the player for a while
+                v.tick(8)
+                if v.in_battle() or where()[1:] == land:
+                    break
+            if v.in_battle():
+                fight_battle(); mash_text(tag=tag)
+                break
+            mash_text(tag=tag)
+            if where()[1:] != land:
+                log(f"  {tag}: expected {land}, at {where()} (replanning)")
+                break
+        else:
+            return where()[1:] == (tx, ty)
+    v.fail(f"{tag}: spin_walk to {(tx, ty)}, at {where()}")
+
+
+def spin_warp(x, y, dest, from_xy, face, tag):
+    """Reach a warp on a spinner floor via spin_walk to a neighbour, then push into it."""
+    spin_walk(*from_xy, tag)
+    need(push_until_map(face, dest, tries=3), f"{tag}: warp to {dest} at {where()}")
+    v.tick(40)
+    follower_present(tag)
+
+
+R8_TRAINERS = [  # east to west
+    (51, 12, "LASS_R8_G1D", "EVENT_BEAT_R8_TRAINER_8"),
+    (46, 13, "GAMBLER_R8_G1B", "EVENT_BEAT_R8_TRAINER_7"),
+    (42, 6, "SUPER_NERD_R8_G1B", "EVENT_BEAT_R8_TRAINER_2"),
+    (26, 6, "LASS_R8_G1C", "EVENT_BEAT_R8_TRAINER_6"),
+    (26, 5, "LASS_R8_G1B", "EVENT_BEAT_R8_TRAINER_5"),
+    (26, 4, "SUPER_NERD_R8_G1C", "EVENT_BEAT_R8_TRAINER_4"),
+    (26, 3, "LASS_R8_G1A", "EVENT_BEAT_R8_TRAINER_3"),
+    (13, 9, "GAMBLER_R8_G1A", "EVENT_BEAT_R8_TRAINER_1"),
+    (8, 5, "SUPER_NERD_R8_G1A", "EVENT_BEAT_R8_TRAINER_0"),
+]
+
+
+def seg7_route8():
+    """Lavender -> Route 8 (nine Yellow trainers) -> Underground Path -> Route 7 -> Celadon."""
+    load("s33_lavender")
+    p1.walk_off_robust("W", tries=8)
+    need(v.wait_map(*key("ROUTE_8"), timeout=300), f"route 8, at {v.loc()}")
+    v.tick(40)
+    follower_present("route 8")
+    v.shot("r1_route8_arrive")
+    for x, y, const, flag in R8_TRAINERS:
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.5)
+        fight_trainer(x, y, const, flag, f"route8 {const}")
+    interact(17, 3, tag="route8 underground sign")
+    take_warp(13, 3, "UNDERGROUND_PATH_ROUTE_8_G1", approach=((0, 1, "up"),))
+    v.shot("r1_ug_route8")
+    take_warp(4, 4, "UNDERGROUND_PATH_WEST_EAST_G1")
+    v.shot("r1_ug_west_east")
+    take_warp(2, 5, "UNDERGROUND_PATH_ROUTE_7_G1")
+    exit_bottom("ROUTE_7", xs=(3, 4))
+    follower_present("route 7")
+    v.shot("r1_route7")
+    interact(3, 13, tag="route7 underground sign")
+    p1.walk_off_robust("W", tries=8)
+    need(v.wait_map(*key("CELADON_CITY"), timeout=300), f"celadon, at {v.loc()}")
+    v.tick(40)
+    follower_present("celadon")
+    v.shot("r1_celadon_arrive")
+    save("s34_celadon")
+
+
+def seg7_celadon():
+    """Celadon: Pokecenter, TM41 gift, hotel/chief house, Diner Coin Case, Game Corner Rocket and
+    the poster switch to the hideout."""
+    load("s34_celadon")
+    enter_door(41, 9, "CELADON_POKECENTER_1F")
+    heal_at_center("CELADON_POKECENTER_1F", "CELADON_CITY")
+    answer_or_talk = interact
+    answer_or_talk(22, 16, tag="celadon tm41 gramps")
+    mash_text(tag="tm41")
+    need(p1.event_set("EVENT_GOT_TM41_CELADON_G1"), "got TM41 (Thunderpunch) from the gramps")
+    enter_door(43, 27, "CELADON_HOTEL_G1")
+    v.shot("r1_celadon_hotel")
+    interact(3, 1, tag="hotel granny")
+    exit_bottom("CELADON_CITY", xs=(3, 4))
+    enter_door(35, 27, "CELADON_CHIEF_HOUSE_G1")
+    interact(5, 6, tag="chief house sailor")
+    exit_bottom("CELADON_CITY", xs=(2, 3))
+    enter_door(31, 27, "CELADON_CAFE")
+    v.shot("r1_celadon_diner")
+    interact(1, 2, tag="diner coin case")
+    mash_text(tag="coin case")
+    need(p1.event_set("EVENT_GOT_COIN_CASE_G1"), "got the Coin Case in the Diner")
+    exit_bottom("CELADON_CITY", xs=(6, 7))
+    enter_door(28, 19, "CELADON_GAME_CORNER")
+    v.shot("r1_game_corner")
+    interact(15, 12, tag="game corner slot machine")   # Crystal slots (coin case, no coins -> refuses)
+    for _ in range(6):
+        mash_text(tag="slots")
+        v.tap("b", 4, 20)
+    n = len(STATS.get("trainer_log", []))
+    interact(9, 5, tag="game corner rocket")
+    if v.in_battle():
+        fight_battle()
+    mash_text(tag="game corner rocket")
+    v.tick(120)
+    got = battles_since(n)
+    need(got and got[0] == expect("GRUNTM_GAME_CORNER_G1"), f"game corner rocket party {got}")
+    need(p1.event_set("EVENT_BEAT_GAME_CORNER_ROCKET_G1"), "game corner rocket beaten")
+    v.walk_to(9, 5, timeout_repath=8)
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    mash_text(tag="poster switch")
+    v.tick(60)
+    need(p1.event_set("EVENT_FOUND_ROCKET_HIDEOUT_G1"), "poster switch opened the hideout stairs")
+    v.shot("r1_game_corner_stairs")
+    take_warp(17, 4, "ROCKET_HIDEOUT_B1F_G1", approach=((0, 1, "up"), (-1, 0, "right")))
+    v.shot("r1_hideout_b1f")
+    save("s35_hideout")
+
+
+HIDEOUT_B1F = [
+    (26, 8, "GRUNTM_HIDEOUT_G1A", "EVENT_BEAT_HIDEOUT_B1F_ROCKET1_G1"),
+    (12, 6, "GRUNTM_HIDEOUT_G1B", "EVENT_BEAT_HIDEOUT_B1F_ROCKET2_G1"),
+    (18, 17, "GRUNTM_HIDEOUT_G1C", "EVENT_BEAT_HIDEOUT_B1F_ROCKET3_G1"),
+    (28, 18, "GRUNTM_HIDEOUT_G1E", "EVENT_BEAT_HIDEOUT_B1F_ROCKET5_G1"),
+    (15, 25, "GRUNTM_HIDEOUT_G1D", "EVENT_BEAT_HIDEOUT_B1F_ROCKET4_G1"),
+]
+
+
+def seg8_hideout():
+    """Rocket Hideout: B1F trainers (door), B2F/B3F spinners, B4F Lift Key, elevator, Jessie &
+    James, Giovanni, Silph Scope."""
+    load("s35_hideout")
+    for x, y, const, flag in HIDEOUT_B1F:
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.5)
+        fight_trainer(x, y, const, flag, f"hideout b1f {const}")
+    v.shot("r1_hideout_b1f_door")
+    take_warp(21, 24, "ROCKET_HIDEOUT_B2F_G1")
+    spinner_setup()
+    v.shot("r1_hideout_b2f")
+    if not p1.event_set("EVENT_BEAT_HIDEOUT_B2F_ROCKET_G1"):
+        s2.use_healing_items(0.5)
+        fight_trainer(20, 12, "GRUNTM_HIDEOUT_G1F", "EVENT_BEAT_HIDEOUT_B2F_ROCKET_G1", "hideout b2f rocket")
+    spin_warp(21, 8, "ROCKET_HIDEOUT_B3F_G1", (21, 9), "up", "hideout b2f -> b3f")
+    spinner_setup()
+    v.shot("r1_hideout_b3f")
+    for x, y, const, flag in ((26, 12, "GRUNTM_HIDEOUT_G1H", "EVENT_BEAT_HIDEOUT_B3F_ROCKET2_G1"),
+                              (10, 22, "GRUNTM_HIDEOUT_G1G", "EVENT_BEAT_HIDEOUT_B3F_ROCKET1_G1")):
+        if p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.5)
+        fight_trainer(x, y, const, flag, f"hideout b3f {const}")
+    spin_warp(19, 18, "ROCKET_HIDEOUT_B4F_G1", (19, 19), "up", "hideout b3f -> b4f")
+    v.shot("r1_hideout_b4f")
+    s2.use_healing_items(0.5)
+    fight_trainer(11, 2, "GRUNTM_HIDEOUT_G1I", "EVENT_BEAT_HIDEOUT_B4F_ROCKET_G1", "hideout b4f rocket")
+    interact(10, 2, tag="lift key")
+    mash_text(tag="lift key")
+    need(p1.event_set("EVENT_GOT_LIFT_KEY_G1"), "got the Lift Key")
+    save("s36_lift_key")
+
+
+def seg8_giovanni():
+    load("s36_lift_key")
+    # back up to B3F and B2F, then the elevator down to B4F
+    take_warp(19, 10, "ROCKET_HIDEOUT_B3F_G1")
+    spin_warp(25, 6, "ROCKET_HIDEOUT_B2F_G1", (25, 7), "up", "hideout b3f -> b2f")
+    spin_warp(24, 19, "ROCKET_HIDEOUT_ELEVATOR_G1", (24, 18), "down", "hideout b2f -> elevator")
+    v.shot("r1_hideout_elevator")
+    v.walk_to(1, 2, timeout_repath=6)
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    for _ in range(10):                      # floor menu: B1F, B2F, B4F -> pick the last
+        v.tick(20)
+        if s2.menu_open() if hasattr(s2, "menu_open") else False:
+            break
+    v.tap("down", 3, 10); v.tap("down", 3, 10); v.tap("a", 4, 30)
+    mash_text(tag="elevator")
+    v.tick(200)
+    v.walk_to(2, 2, timeout_repath=6)
+    need(push_until_map("up", "ROCKET_HIDEOUT_B4F_G1", tries=3) or push_until_map("down", "ROCKET_HIDEOUT_B4F_G1", tries=3),
+         f"elevator to B4F, at {where()}")
+    v.tick(40)
+    follower_present("hideout b4f elevator")
+    n = len(STATS.get("trainer_log", []))
+    v.walk_to(24, 14, timeout_repath=6)
+    for _ in range(200):
+        if v.in_battle():
+            break
+        mash_text(max_frames=200, tag="hideout jessie james")
+        if p1.event_set("EVENT_BEAT_HIDEOUT_JESSIE_JAMES_G1"):
+            break
+    if v.in_battle():
+        fight_battle()
+    mash_text(tag="hideout jessie james")
+    got = battles_since(n)
+    need(got and got[0] == expect("JESSIE_JAMES_HIDEOUT"), f"hideout Jessie & James party {got}")
+    need(p1.event_set("EVENT_BEAT_HIDEOUT_JESSIE_JAMES_G1"), "hideout Jessie & James beaten")
+    v.shot("r1_hideout_jj_after")
+    s2.use_healing_items(0.75)
+    n = len(STATS.get("trainer_log", []))
+    interact(25, 3, tag="giovanni")
+    if v.in_battle():
+        fight_battle()
+    mash_text(tag="giovanni")
+    v.tick(120)
+    got = battles_since(n)
+    need(got and got[0] == expect("GIOVANNI_HIDEOUT"), f"Giovanni party {got}")
+    need(p1.event_set("EVENT_BEAT_HIDEOUT_GIOVANNI_G1"), "Giovanni beaten")
+    v.shot("r1_giovanni_after")
+    interact(25, 2, tag="silph scope")
+    mash_text(tag="silph scope")
+    need(p1.event_set("EVENT_GOT_SILPH_SCOPE_G1"), "got the Silph Scope")
+    v.shot("r1_silph_scope")
+    save("s37_silph_scope")
 
 
 if __name__ == "__main__":

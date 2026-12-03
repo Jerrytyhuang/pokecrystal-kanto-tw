@@ -133,10 +133,13 @@ def main():
                     c = "WARP_CARPET_LEFT"
                 elif x == w * 2 - 1:
                     c = "WARP_CARPET_RIGHT"
-                elif foot in STAIRS.get(ts, ()):
-                    c = "STAIRCASE"
                 else:
-                    c = "STAIRCASE"
+                    # Crystal walks the player DOWN off a STAIRCASE it arrives on (even into a
+                    # wall); a ladder/stair with no floor below becomes a LADDER (no auto step).
+                    bx, by = x, y + 1
+                    bb = blk[(by // 2) * w + bx // 2] if by < h * 2 else None
+                    below = None if bb is None else bst[bb * 16 + ((by % 2) * 2 + 1) * 4 + (bx % 2) * 2]
+                    c = "STAIRCASE" if below in T.TILESETS[ts]["coll"] else "LADDER"
                 need[b][q] = c
             for b, ov in need.items():
                 key = (ts, blk[b], tuple(ov))

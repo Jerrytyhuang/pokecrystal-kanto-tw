@@ -128,4 +128,4 @@
 	tilecoll WALL, WALL, WALL, WALL ; 7e
 	tilecoll WALL, WALL, WALL, WALL ; 7f
 	tilecoll WARP_CARPET_UP, WALL, FLOOR, WATER ; 80
-	tilecoll STAIRCASE, WATER, WALL, WALL ; 81
+	tilecoll LADDER, WATER, WALL, WALL ; 81

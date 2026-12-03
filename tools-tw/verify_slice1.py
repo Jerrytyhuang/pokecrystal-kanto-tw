@@ -177,6 +177,13 @@ def can_step(g: list[list[str]], x: int, y: int, nx: int, ny: int) -> bool:
     return False
 
 
+WARPISH = ("STAIRCASE", "DOOR", "LADDER", "CAVE", "PIT", "WARP_PANEL")
+
+
+def is_warpish(t) -> bool:
+    return bool(t) and t.startswith(WARPISH)
+
+
 def astar(g: list[list[str]], start: tuple[int, int], goal: tuple[int, int]):
     if start == goal:
         return [start]
@@ -203,6 +210,8 @@ def astar(g: list[list[str]], start: tuple[int, int], goal: tuple[int, int]):
             nx, ny = x + dx, y + dy
             if not can_step(g, x, y, nx, ny):
                 continue
+            if (nx, ny) != goal and is_warpish(g[ny][nx]):
+                continue  # never path across a warp tile (it would leave the map)
             nc = c + 1
             if nc < cost.get((nx, ny), 1_000_000):
                 cost[(nx, ny)] = nc
@@ -627,12 +636,18 @@ def walk_to(tx, ty, timeout_repath=12):
         if walk_path(path):
             if loc()[2:4] == (tx, ty) or loc()[2:4] == path[-1]:
                 return True
-        # bump sideways and retry
+        # bump sideways (never onto a warp tile) and retry
         hold("b", 6)
+        g2, n2, x2, y2, _ = loc()
+        dirs = [("left", -1, 0), ("right", 1, 0), ("up", 0, -1), ("down", 0, 1)]
         if attempt % 2:
-            hold("left", 12)
-        else:
-            hold("right", 12)
+            dirs = dirs[1:2] + dirs[0:1] + dirs[2:]
+        if (g2, n2) == key and x2 is not None:
+            for btn, ddx, ddy in dirs:
+                nx, ny = x2 + ddx, y2 + ddy
+                if can_step(grid, x2, y2, nx, ny) and not is_warpish(grid[ny][nx]):
+                    hold(btn, 12)
+                    break
     print(f"  walk_to failed {loc()} -> {(tx, ty)}", flush=True)
     return loc()[2:4] == (tx, ty)
 
