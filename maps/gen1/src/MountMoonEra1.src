@@ -1,0 +1,69 @@
+; Mt. Moon 1F, Gen 1 layout and Yellow trainers (round 1). Map id MOUNT_MOON (era variant).
+; Floors: MountMoonEra1 (1F) <-> MountMoonB1FGen1 <-> MountMoonB2FGen1.
+; Gen 1 TMs keep their number (TM11 here), as with Brock's TM34.
+	object_const_def
+
+MountMoonEra1_MapScripts:
+	def_scene_scripts
+	scene_script MountMoonEra1NoopScene
+	scene_script MountMoonEra1NoopScene
+
+	def_callbacks
+
+MountMoonEra1NoopScene:
+	end
+
+TRAINER TrainerMtMoon1FHiker HIKER HIKER_MTMOON EVENT_BEAT_MTMOON1F_HIKER: 哇！嚇我一跳！什麼嘛，原來只是個小孩！ || 哇！又被嚇到了！ || 像你這樣的小孩不應該來這裡！
+TRAINER TrainerMtMoon1FYoungster YOUNGSTER YOUNGSTER_MTMOON EVENT_BEAT_MTMOON1F_YOUNGSTER: 你也是來探險的嗎？ || 輸了真不甘心！ || 我是為了在女生面前耍帥才來這裡的。
+TRAINER TrainerMtMoon1FLass1 LASS LASS_MTMOON1 EVENT_BEAT_MTMOON1F_LASS1: 哇！裡面比我想像的還要大！ || 啊！我輸了！ || 要怎麼走出去啊？
+TRAINER TrainerMtMoon1FSuperNerd SUPER_NERD SUPER_NERD_MTMOON1 EVENT_BEAT_MTMOON1F_SUPER_NERD: 什麼！不要偷偷摸摸地靠近我！ || 我的寶可夢不夠力！ || 我得去找更強的寶可夢才行。
+TRAINER TrainerMtMoon1FLass2 LASS LASS_MTMOON2 EVENT_BEAT_MTMOON1F_LASS2: 什麼？我在這裡等朋友來找我。 || 我輸了？ || 聽說這裡有非常稀有的化石。
+TRAINER TrainerMtMoon1FBugCatcher1 BUG_CATCHER BUG_CATCHER_MTMOON1 EVENT_BEAT_MTMOON1F_BUG_CATCHER1: 洞窟裡有可疑的男人。你呢？ || 被你打敗了！ || 我看到了！他們一定是火箭隊的人！
+TRAINER TrainerMtMoon1FBugCatcher2 BUG_CATCHER BUG_CATCHER_MTMOON2 EVENT_BEAT_MTMOON1F_BUG_CATCHER2: 穿過這個洞窟就能到華藍市！ || 我輸了。 || 超音蝠很難纏！不過抓到一隻的話會很有用。
+
+SIGN MtMoon1FZubatSign: 注意！超音蝠會吸血！
+
+MtMoon1FPotion1:
+	itemball POTION
+MtMoon1FMoonStone:
+	itemball MOON_STONE
+MtMoon1FRareCandy:
+	itemball RARE_CANDY
+MtMoon1FEscapeRope:
+	itemball ESCAPE_ROPE
+MtMoon1FPotion2:
+	itemball POTION
+MtMoon1FTM11:
+	itemball TM_SUNNY_DAY
+
+;;TEXTS
+MountMoonEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 14, 35, ROUTE_3, 1
+	warp_event 15, 35, ROUTE_3, 1
+	warp_event  5,  5, MOUNT_MOON_B1F_GEN1, 1
+	warp_event 17, 11, MOUNT_MOON_B1F_GEN1, 3
+	warp_event 25, 15, MOUNT_MOON_B1F_GEN1, 4
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 15, 23, BGEVENT_READ, MtMoon1FZubatSign
+
+	def_object_events
+	object_event  5,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerMtMoon1FHiker, -1
+	object_event 12, 16, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerMtMoon1FYoungster, -1
+	object_event 30,  4, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerMtMoon1FLass1, -1
+	object_event 24, 31, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerMtMoon1FSuperNerd, -1
+	object_event 16, 23, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerMtMoon1FLass2, -1
+	object_event  7, 22, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerMtMoon1FBugCatcher1, -1
+	object_event 30, 27, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerMtMoon1FBugCatcher2, -1
+	object_event  2, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoon1FPotion1, EVENT_MTMOON1F_POTION1
+	object_event  2,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoon1FMoonStone, EVENT_MTMOON1F_MOON_STONE
+	object_event 35, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoon1FRareCandy, EVENT_MTMOON1F_RARE_CANDY
+	object_event 36, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoon1FEscapeRope, EVENT_MTMOON1F_ESCAPE_ROPE
+	object_event 20, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoon1FPotion2, EVENT_MTMOON1F_POTION2
+	object_event  5, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoon1FTM11, EVENT_MTMOON1F_TM11
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

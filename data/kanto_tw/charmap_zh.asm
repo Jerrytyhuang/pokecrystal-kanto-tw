@@ -1636,3 +1636,14 @@
 	charmap "盯", $07, $6e
 	charmap "碰", $07, $6f
 	charmap "雯", $07, $70
+	charmap "乖", $07, $71
+	charmap "帥", $07, $72
+	charmap "搞", $07, $73
+	charmap "摸", $07, $74
+	charmap "武", $07, $75
+	charmap "甘", $07, $76
+	charmap "疑", $07, $77
+	charmap "砸", $07, $78
+	charmap "穗", $07, $79
+	charmap "竟", $07, $7a
+	charmap "貪", $07, $7b

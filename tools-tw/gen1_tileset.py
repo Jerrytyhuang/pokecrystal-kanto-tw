@@ -35,6 +35,8 @@ TILESETS = {
                  grass=None, water=[], doors=[], counters=[0x17, 0x32], warps=[0x3b, 0x1a, 0x1c], ledges={}, cut=[], pal="gate"),
     "gym": dict(png="gym", coll=[0x11, 0x16, 0x19, 0x2b, 0x3c, 0x3d, 0x3f, 0x4a, 0x4c, 0x4d, 0x03],
                 grass=None, water=[], doors=[], counters=[0x3a], warps=[0x4a], ledges={}, cut=[], pal="gym"),
+    "cavern": dict(png="cavern", coll=[0x05, 0x15, 0x18, 0x1a, 0x20, 0x21, 0x22, 0x2a, 0x2d, 0x30],
+                   grass=None, water=[0x14], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="cavern"),
 }
 
 

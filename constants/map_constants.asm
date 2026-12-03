@@ -159,6 +159,8 @@ ENDM
 	map_const SAFARI_ZONE_FUCHSIA_GATE_BETA,                5,  4 ; 89
 	map_const SAFARI_ZONE_BETA,                            10, 18 ; 90
 	map_const VICTORY_ROAD,                                10, 36 ; 91
+	map_const MOUNT_MOON_B1F_GEN1,                         14, 14 ; 92 Gen 1 only
+	map_const MOUNT_MOON_B2F_GEN1,                         20, 18 ; 93 Gen 1 only
 	endgroup
 
 	newgroup ECRUTEAK                                             ;  4
@@ -531,9 +533,13 @@ ENDM
 	era_variant_const ROUTE_2_GEN1,        ROUTE_2,       10, 36
 	era_variant_const PEWTER_CITY_GEN1,    PEWTER_CITY,   20, 18
 	era_variant_const PEWTER_GYM_GEN1,     PEWTER_GYM,     5,  7
+	era_variant_const MOUNT_MOON_ERA1,     MOUNT_MOON,    20, 18 ; Gen 1 Mt. Moon 1F
+	era_variant_const CERULEAN_CITY_GEN1,  CERULEAN_CITY, 20, 18
+	era_variant_const CERULEAN_GYM_GEN1,   CERULEAN_GYM,   5,  7
+	era_variant_const ROUTE_24_GEN1,       ROUTE_24,      10, 18
+	era_variant_const ROUTE_25_GEN1,       ROUTE_25,      30,  9
 ; vanilla block data, Gen 1 neighbours (connections only)
 	era_variant_const PALLET_TOWN_ERA1,    PALLET_TOWN,   10,  9
 	era_variant_const ROUTE_22_ERA1,       ROUTE_22,      20,  9
 	era_variant_const ROUTE_3_ERA1,        ROUTE_3,       30,  9
 	era_variant_const ROUTE_4_ERA1,        ROUTE_4,       20,  9
-	era_variant_const MOUNT_MOON_ERA1,     MOUNT_MOON,    15,  9

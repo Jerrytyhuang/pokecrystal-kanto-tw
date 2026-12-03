@@ -1067,6 +1067,15 @@ PewterCityGen1_Blocks:
 PewterGymGen1_Blocks:
 	INCBIN "maps/gen1/PewterGymGen1.blk"
 
+MountMoonEra1_Blocks:
+	INCBIN "maps/gen1/MountMoonEra1.blk"
+
+MountMoonB1FGen1_Blocks:
+	INCBIN "maps/gen1/MountMoonB1FGen1.blk"
+
+MountMoonB2FGen1_Blocks:
+	INCBIN "maps/gen1/MountMoonB2FGen1.blk"
+
 ViridianForest_Blocks:
 	INCBIN "maps/gen1/ViridianForest.blk"
 

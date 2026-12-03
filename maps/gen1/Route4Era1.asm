@@ -48,7 +48,7 @@ Route4Era1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  5, MOUNT_MOON, 2
+	warp_event  2,  5, MOUNT_MOON_B1F_GEN1, 8
 
 	def_coord_events
 

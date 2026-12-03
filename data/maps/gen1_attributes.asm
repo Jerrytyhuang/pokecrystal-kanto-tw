@@ -12,7 +12,6 @@ DEF Route22Era1_MapScripts EQUS "Route22_MapScripts"
 DEF Route22Era1_MapEvents EQUS "Route22_MapEvents"
 DEF Route3Era1_Blocks EQUS "Route3_Blocks"
 DEF Route4Era1_Blocks EQUS "Route4_Blocks"
-DEF MountMoonEra1_Blocks EQUS "MountMoon_Blocks"
 
 	map_attributes Route1Gen1, ROUTE_1_GEN1, $0f
 	connection north, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -5
@@ -55,4 +54,6 @@ DEF MountMoonEra1_Blocks EQUS "MountMoon_Blocks"
 	connection west, Route3Era1, ROUTE_3_ERA1, 0
 	connection east, CeruleanCity, CERULEAN_CITY, -5
 
-	map_attributes MountMoonEra1, MOUNT_MOON_ERA1, $09
+	map_attributes MountMoonEra1, MOUNT_MOON_ERA1, $03
+	map_attributes MountMoonB1FGen1, MOUNT_MOON_B1F_GEN1, $03
+	map_attributes MountMoonB2FGen1, MOUNT_MOON_B2F_GEN1, $03

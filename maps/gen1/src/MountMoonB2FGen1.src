@@ -1,0 +1,198 @@
+; Mt. Moon B2F, Gen 1 layout (round 1): Yellow's Super Nerd and fossils, three Rockets and
+; Jessie & James. Fossils are event-flag key items (Crystal has no fossil items, and an
+; unknown item id would not be PKHeX-clean); the Cinnabar lab checks the flags.
+	object_const_def
+	const MTMOONB2F_SUPER_NERD
+	const MTMOONB2F_JESSIE
+	const MTMOONB2F_JAMES
+	const MTMOONB2F_DOME_FOSSIL
+	const MTMOONB2F_HELIX_FOSSIL
+
+MountMoonB2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+MtMoonB2FSuperNerdScript:
+	faceplayer
+	checkevent EVENT_BEAT_MTMOONB2F_SUPER_NERD
+	iftrue .Beaten
+	scall MtMoonB2FNerdBattle
+	end
+.Beaten:
+	checkevent EVENT_HIDE_MTMOON_FOSSILS
+	iftrue .Lab
+	jumptext MtMoonB2FEachTakeOneText
+.Lab:
+	jumptext MtMoonB2FLabText
+
+MtMoonB2FNerdStopScript:
+	checkevent EVENT_BEAT_MTMOONB2F_SUPER_NERD
+	iftrue .done
+	turnobject MTMOONB2F_SUPER_NERD, RIGHT
+	turnobject PLAYER, LEFT
+	scall MtMoonB2FNerdBattle
+.done
+	end
+
+MtMoonB2FNerdBattle:
+	opentext
+	writetext MtMoonB2FBothMineText
+	waitbutton
+	closetext
+	winlosstext MtMoonB2FShareText, 0
+	loadtrainer SUPER_NERD, SUPER_NERD_MTMOON2
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_MTMOONB2F_SUPER_NERD
+	opentext
+	writetext MtMoonB2FEachTakeOneText
+	waitbutton
+	closetext
+	end
+
+MtMoonB2FDomeFossilScript:
+	checkevent EVENT_BEAT_MTMOONB2F_SUPER_NERD
+	iffalse MtMoonB2FNerdInterrupts
+	opentext
+	writetext MtMoonB2FWantDomeText
+	yesorno
+	iffalse .no
+	setevent EVENT_GOT_DOME_FOSSIL_G1
+	writetext MtMoonB2FGotDomeText
+	sjump MtMoonB2FTookFossil
+.no
+	closetext
+	end
+
+MtMoonB2FHelixFossilScript:
+	checkevent EVENT_BEAT_MTMOONB2F_SUPER_NERD
+	iffalse MtMoonB2FNerdInterrupts
+	opentext
+	writetext MtMoonB2FWantHelixText
+	yesorno
+	iffalse .no
+	setevent EVENT_GOT_HELIX_FOSSIL_G1
+	writetext MtMoonB2FGotHelixText
+	sjump MtMoonB2FTookFossil
+.no
+	closetext
+	end
+
+MtMoonB2FNerdInterrupts:
+	turnobject MTMOONB2F_SUPER_NERD, RIGHT
+	sjump MtMoonB2FNerdBattle
+
+MtMoonB2FTookFossil:
+	playsound SFX_KEY_ITEM
+	waitsfx
+	waitbutton
+	closetext
+	disappear MTMOONB2F_DOME_FOSSIL
+	disappear MTMOONB2F_HELIX_FOSSIL
+	opentext
+	writetext MtMoonB2FThisIsMineText
+	waitbutton
+	writetext MtMoonB2FLabText
+	waitbutton
+	closetext
+	end
+
+MtMoonB2FJessieJamesScript:
+	checkevent EVENT_BEAT_MTMOON_JESSIE_JAMES
+	iftrue .done
+	playmusic MUSIC_ROCKET_ENCOUNTER
+	opentext
+	writetext MtMoonB2FStopRightThereText
+	waitbutton
+	closetext
+	applymovement PLAYER, MtMoonB2FStepUpMovement
+	applymovement MTMOONB2F_JESSIE, MtMoonB2FJessieMovement
+	turnobject MTMOONB2F_JESSIE, DOWN
+	applymovement MTMOONB2F_JAMES, MtMoonB2FJamesMovement
+	turnobject MTMOONB2F_JAMES, LEFT
+	turnobject PLAYER, UP
+	opentext
+	writetext MtMoonB2FFossilIsRocketsText
+	waitbutton
+	closetext
+	winlosstext MtMoonB2FBratBeatUsText, 0
+	loadtrainer EXECUTIVEM, JESSIE_JAMES_MTMOON
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_MTMOON_JESSIE_JAMES
+	opentext
+	writetext MtMoonB2FBlastOffText
+	waitbutton
+	closetext
+	disappear MTMOONB2F_JESSIE
+	disappear MTMOONB2F_JAMES
+	special RestartMapMusic
+.done
+	end
+
+MtMoonB2FStepUpMovement:
+	step UP
+	step_end
+
+MtMoonB2FJessieMovement:
+	big_step LEFT
+MtMoonB2FJamesMovement:
+	big_step LEFT
+	big_step LEFT
+	big_step LEFT
+	big_step LEFT
+	big_step LEFT
+	step_end
+
+TRAINER TrainerMtMoonB2FRocket1 GRUNTM GRUNTM_MTMOON1 EVENT_BEAT_MTMOONB2F_ROCKET1: 我們火箭隊是寶可夢黑幫！ || 搞砸了！ || 可惡！我的同伴不會放過你的！
+TRAINER TrainerMtMoonB2FRocket2 GRUNTM GRUNTM_MTMOON2 EVENT_BEAT_MTMOONB2F_ROCKET2: 我們在這裡幹一票大的！小鬼，滾開！ || 你還真行啊。 || 如果找到化石就交給我，然後快滾！
+TRAINER TrainerMtMoonB2FRocket3 GRUNTM GRUNTM_MTMOON3 EVENT_BEAT_MTMOONB2F_ROCKET3: 小孩子不要管大人的事！ || 氣死我了！ || 在人類出現以前，寶可夢就住在這裡了。
+
+MtMoonB2FHPUp:
+	itemball HP_UP
+MtMoonB2FTM01:
+	itemball TM_DYNAMICPUNCH
+
+T MtMoonB2FBothMineText: 喂，站住！|這些化石是我先找到的！兩個都是我的！
+T MtMoonB2FShareText: 好啦！我分你就是了！
+T MtMoonB2FEachTakeOneText: 我們一人拿一個！不准貪心喔！
+T MtMoonB2FLabText: 在很遠的紅蓮島上，有一間寶可夢研究所。|他們在研究讓化石復活的方法。
+T MtMoonB2FThisIsMineText: 好吧。那這個就是我的了！
+T MtMoonB2FWantDomeText: 你要拿甲殼化石嗎？
+T MtMoonB2FWantHelixText: 你要拿貝殼化石嗎？
+T MtMoonB2FGotDomeText: <PLAYER>得到了/甲殼化石！
+T MtMoonB2FGotHelixText: <PLAYER>得到了/貝殼化石！
+T MtMoonB2FStopRightThereText: 給我站住！
+T MtMoonB2FFossilIsRocketsText: 那個化石是我們火箭隊的！|乖乖投降，不然就準備開打吧！
+T MtMoonB2FBratBeatUsText: 竟然輸給一個小鬼？
+T MtMoonB2FBlastOffText: 火箭隊又要被打飛了啦～！
+
+;;TEXTS
+MountMoonB2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 25,  9, MOUNT_MOON_B1F_GEN1, 2
+	warp_event 21, 17, MOUNT_MOON_B1F_GEN1, 5
+	warp_event 15, 27, MOUNT_MOON_B1F_GEN1, 6
+	warp_event  5,  7, MOUNT_MOON_B1F_GEN1, 7
+
+	def_coord_events
+	coord_event 13,  8, -1, MtMoonB2FNerdStopScript
+	coord_event  3,  5, -1, MtMoonB2FJessieJamesScript
+
+	def_bg_events
+
+	def_object_events
+	object_event 12,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, MtMoonB2FSuperNerdScript, -1
+	object_event  9,  3, SPRITE_ROCKET_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_BEAT_MTMOON_JESSIE_JAMES
+	object_event  9,  4, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_BEAT_MTMOON_JESSIE_JAMES
+	object_event 12,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, MtMoonB2FDomeFossilScript, EVENT_HIDE_MTMOON_FOSSILS
+	object_event 13,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, MtMoonB2FHelixFossilScript, EVENT_HIDE_MTMOON_FOSSILS
+	object_event 15, 22, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerMtMoonB2FRocket1, -1
+	object_event 29, 11, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerMtMoonB2FRocket2, -1
+	object_event 29, 17, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerMtMoonB2FRocket3, -1
+	object_event 25, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoonB2FHPUp, EVENT_MTMOONB2F_HP_UP
+	object_event 29,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, MtMoonB2FTM01, EVENT_MTMOONB2F_TM01
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

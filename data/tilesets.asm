@@ -54,4 +54,5 @@ Tilesets::
 	tileset TilesetGen1Forest
 	tileset TilesetGen1Gate
 	tileset TilesetGen1Gym
+	tileset TilesetGen1Cavern
 	assert_table_length NUM_TILESETS + 1

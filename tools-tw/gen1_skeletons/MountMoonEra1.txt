@@ -1,0 +1,140 @@
+; MtMoon1F -> MountMoonEra1  20x18 blocks
+warp ('14', '35', 'LAST_MAP', '2')
+warp ('15', '35', 'LAST_MAP', '2')
+warp ('5', '5', 'MT_MOON_B1F', '1')
+warp ('17', '11', 'MT_MOON_B1F', '3')
+warp ('25', '15', 'MT_MOON_B1F', '4')
+bg ('15', '23', 'TEXT_MTMOON1F_BEWARE_ZUBAT_SIGN')
+obj ('5', '6', 'SPRITE_HIKER', 'STAY', 'DOWN', 'TEXT_MTMOON1F_HIKER', 'OPP_HIKER', '1')
+obj ('12', '16', 'SPRITE_YOUNGSTER', 'STAY', 'RIGHT', 'TEXT_MTMOON1F_YOUNGSTER1', 'OPP_YOUNGSTER', '3')
+obj ('30', '4', 'SPRITE_COOLTRAINER_F', 'STAY', 'DOWN', 'TEXT_MTMOON1F_COOLTRAINER_F1', 'OPP_LASS', '5')
+obj ('24', '31', 'SPRITE_SUPER_NERD', 'STAY', 'UP', 'TEXT_MTMOON1F_SUPER_NERD', 'OPP_SUPER_NERD', '1')
+obj ('16', '23', 'SPRITE_COOLTRAINER_F', 'STAY', 'DOWN', 'TEXT_MTMOON1F_COOLTRAINER_F2', 'OPP_LASS', '6')
+obj ('7', '22', 'SPRITE_YOUNGSTER', 'STAY', 'DOWN', 'TEXT_MTMOON1F_YOUNGSTER2', 'OPP_BUG_CATCHER', '7')
+obj ('30', '27', 'SPRITE_YOUNGSTER', 'STAY', 'RIGHT', 'TEXT_MTMOON1F_YOUNGSTER3', 'OPP_BUG_CATCHER', '8')
+obj ('2', '20', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_MTMOON1F_POTION1', 'POTION')
+obj ('2', '2', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_MTMOON1F_MOON_STONE', 'MOON_STONE')
+obj ('35', '31', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_MTMOON1F_RARE_CANDY', 'RARE_CANDY')
+obj ('36', '23', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_MTMOON1F_ESCAPE_ROPE', 'ESCAPE_ROPE')
+obj ('20', '33', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_MTMOON1F_POTION2', 'POTION')
+obj ('5', '32', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_MTMOON1F_TM_WATER_GUN', 'TM_WATER_GUN')
+
+_MtMoon1FHikerBattleText::
+	text "WHOA! You shocked"
+	line "me! Oh, you're"
+	cont "just a kid!"
+	done
+
+_MtMoon1FHikerEndBattleText::
+	text "Wow!"
+	line "Shocked again!"
+	prompt
+
+_MtMoon1FHikerAfterBattleText::
+	text "Kids like you"
+	line "shouldn't be"
+	cont "here!"
+	done
+
+_MtMoon1FYoungster1BattleText::
+	text "Did you come to"
+	line "explore too?"
+	done
+
+_MtMoon1FYoungster1EndBattleText::
+	text "Losing"
+	line "stinks!"
+	prompt
+
+_MtMoon1FYoungster1AfterBattleText::
+	text "I came down here"
+	line "to show off to"
+	cont "girls."
+	done
+
+_MtMoon1FCooltrainerF1BattleText::
+	text "Wow! It's way"
+	line "bigger in here"
+	cont "than I thought!"
+	done
+
+_MtMoon1FCooltrainerF1EndBattleText::
+	text "Oh!"
+	line "I lost it!"
+	prompt
+
+_MtMoon1FCooltrainerF1AfterBattleText::
+	text "How do you get"
+	line "out of here?"
+	done
+
+_MtMoon1FSuperNerdBattleText::
+	text "What! Don't sneak"
+	line "up on me!"
+	done
+
+_MtMoon1FSuperNerdEndBattleText::
+	text "My"
+	line "#MON won't do!"
+	prompt
+
+_MtMoon1FSuperNerdAfterBattleText::
+	text "I have to find"
+	line "stronger #MON."
+	done
+
+_MtMoon1FCooltrainerF2BattleText::
+	text "What? I'm waiting"
+	line "for my friends to"
+	cont "find me here."
+	done
+
+_MtMoon1FCooltrainerF2EndBattleText::
+	text "I lost?"
+	prompt
+
+_MtMoon1FCooltrainerF2AfterBattleText::
+	text "I heard there are"
+	line "some very rare"
+	cont "fossils here."
+	done
+
+_MtMoon1FYoungster2BattleText::
+	text "Suspicious men"
+	line "are in the cave."
+	cont "What about you?"
+	done
+
+_MtMoon1FYoungster2EndBattleText::
+	text "You"
+	line "got me!"
+	prompt
+
+_MtMoon1FYoungster2AfterBattleText::
+	text "I saw them! I'm"
+	line "sure they're from"
+	cont "TEAM ROCKET!"
+	done
+
+_MtMoon1FYoungster3BattleText::
+	text "Go through this"
+	line "cave to get to"
+	cont "CERULEAN CITY!"
+	done
+
+_MtMoon1FYoungster3EndBattleText::
+	text "I"
+	line "lost."
+	prompt
+
+_MtMoon1FYoungster3AfterBattleText::
+	text "ZUBAT is tough!"
+	line "But, it can be"
+	cont "useful if you"
+	cont "catch one."
+	done
+
+_MtMoon1FBewareZubatSign::
+	text "Beware! ZUBAT is"
+	line "a bloodsucker!"
+	done

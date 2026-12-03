@@ -1,0 +1,264 @@
+; CeruleanCity -> CeruleanCityGen1  20x18 blocks
+warp ('27', '11', 'CERULEAN_TRASHED_HOUSE', '1')
+warp ('13', '15', 'CERULEAN_MELANIES_HOUSE', '1')
+warp ('19', '17', 'CERULEAN_POKECENTER', '1')
+warp ('30', '19', 'CERULEAN_GYM', '1')
+warp ('13', '25', 'BIKE_SHOP', '1')
+warp ('25', '25', 'CERULEAN_MART', '1')
+warp ('4', '11', 'CERULEAN_CAVE_1F', '1')
+warp ('27', '9', 'CERULEAN_TRASHED_HOUSE', '3')
+warp ('9', '11', 'CERULEAN_BADGE_HOUSE', '2')
+warp ('9', '9', 'CERULEAN_BADGE_HOUSE', '1')
+bg ('23', '19', 'TEXT_CERULEANCITY_SIGN')
+bg ('17', '29', 'TEXT_CERULEANCITY_TRAINER_TIPS')
+bg ('26', '25', 'TEXT_CERULEANCITY_MART_SIGN')
+bg ('20', '17', 'TEXT_CERULEANCITY_POKECENTER_SIGN')
+bg ('11', '25', 'TEXT_CERULEANCITY_BIKESHOP_SIGN')
+bg ('27', '21', 'TEXT_CERULEANCITY_GYM_SIGN')
+obj ('20', '2', 'SPRITE_BLUE', 'STAY', 'DOWN', 'TEXT_CERULEANCITY_RIVAL')
+obj ('30', '8', 'SPRITE_ROCKET', 'STAY', 'NONE', 'TEXT_CERULEANCITY_ROCKET', 'OPP_ROCKET', '5')
+obj ('31', '20', 'SPRITE_COOLTRAINER_M', 'STAY', 'DOWN', 'TEXT_CERULEANCITY_COOLTRAINER_M')
+obj ('15', '18', 'SPRITE_SUPER_NERD', 'WALK', 'UP_DOWN', 'TEXT_CERULEANCITY_SUPER_NERD1')
+obj ('9', '21', 'SPRITE_SUPER_NERD', 'WALK', 'LEFT_RIGHT', 'TEXT_CERULEANCITY_SUPER_NERD2')
+obj ('28', '12', 'SPRITE_OFFICER_JENNY', 'STAY', 'DOWN', 'TEXT_CERULEANCITY_GUARD1')
+obj ('29', '26', 'SPRITE_COOLTRAINER_F', 'STAY', 'LEFT', 'TEXT_CERULEANCITY_COOLTRAINER_F1')
+obj ('28', '26', 'SPRITE_POKE_BALL', 'STAY', 'DOWN', 'TEXT_CERULEANCITY_ELECTRODE')
+obj ('9', '27', 'SPRITE_COOLTRAINER_F', 'WALK', 'LEFT_RIGHT', 'TEXT_CERULEANCITY_COOLTRAINER_F2')
+obj ('4', '12', 'SPRITE_SUPER_NERD', 'STAY', 'DOWN', 'TEXT_CERULEANCITY_SUPER_NERD3')
+obj ('27', '12', 'SPRITE_OFFICER_JENNY', 'STAY', 'DOWN', 'TEXT_CERULEANCITY_GUARD2')
+
+_CeruleanCityRivalPreBattleText::
+	text "<RIVAL>: Yo!"
+	line "<PLAYER>!"
+
+	para "You're still"
+	line "struggling along"
+	cont "back here?"
+
+	para "I'm doing great!"
+	line "I caught a bunch"
+	cont "of strong and"
+	cont "smart #MON!"
+
+	para "Here, let me see"
+	line "what you caught,"
+	cont "<PLAYER>!"
+	done
+
+_CeruleanCityRivalDefeatedText::
+	text "Hey!"
+	line "Take it easy!"
+	cont "You won already!"
+	prompt
+
+_CeruleanCityRivalVictoryText::
+	text "Heh!"
+	line "You're no match"
+	cont "for my genius!"
+	prompt
+
+_CeruleanCityRivalIWentToBillsText::
+	text "<RIVAL>: Hey,"
+	line "guess what?"
+
+	para "I went to BILL's"
+	line "and got him to"
+	cont "show me his rare"
+	cont "#MON!"
+
+	para "That added a lot"
+	line "of pages to my"
+	cont "#DEX!"
+
+	para "After all, BILL's"
+	line "world famous as a"
+	cont "#MANIAC!"
+
+	para "He invented the"
+	line "#MON Storage"
+	cont "System on PC!"
+
+	para "Since you're using"
+	line "his system, go"
+	cont "thank him!"
+
+	para "Well, I better"
+	line "get rolling!"
+	cont "Smell ya later!"
+	done
+
+_CeruleanCityRocketText::
+	text "Hey! Stay out!"
+	line "It's not your"
+	cont "yard! Huh? Me?"
+
+	para "I'm an innocent"
+	line "bystander! Don't"
+	cont "you believe me?"
+	done
+
+_CeruleanCityRocketReceivedTM28Text::
+	text "<PLAYER> recovered"
+	line "TM28!@"
+	text_end
+
+_CeruleanCityRocketIBetterGetMovingText::
+	text_start
+
+	para "I better get"
+	line "moving! Bye!@"
+	text_end
+
+_CeruleanCityRocketTM28NoRoomText::
+	text "Make room for"
+	line "this!"
+
+	para "I can't run until"
+	line "I give it to you!"
+	done
+
+_CeruleanCityRocketIGiveUpText::
+	text "Stop!"
+	line "I give up! I'll"
+	cont "leave quietly!"
+	prompt
+
+_CeruleanCityRocketIllReturnTheTMText::
+	text "OK! I'll return"
+	line "the TM I stole!"
+	prompt
+
+_CeruleanCityCooltrainerMText::
+	text "You're a trainer"
+	line "too? Collecting,"
+	cont "fighting, it's a"
+	cont "tough life."
+	done
+
+_CeruleanCitySuperNerd1Text::
+	text "That bush in"
+	line "front of the shop"
+	cont "is in the way."
+
+	para "There might be a"
+	line "way around."
+	done
+
+_CeruleanCitySuperNerd2Text::
+	text "You're making an"
+	line "encyclopedia on"
+	cont "#MON? That"
+	cont "sounds amusing."
+	done
+
+_CeruleanCityGuardText::
+	text "These poor people"
+	line "here were robbed."
+
+	para "We're positive"
+	line "that TEAM ROCKET"
+	cont "is behind this"
+	cont "terrible deed."
+
+	para "Even our POLICE"
+	line "FORCE has trouble"
+	cont "with the ROCKETs!"
+	done
+
+_CeruleanCityCooltrainerF1ElectrodeUseSonicboomText::
+	text "OK! ELECTRODE!"
+	line "Use SONICBOOM!"
+	cont "Please ELECTRODE,"
+	cont "pay attention!"
+	done
+
+_CeruleanCityCooltrainerF1ElectrodePunchText::
+	text "ELECTRODE, TACKLE!"
+	line "No! You blew it"
+	cont "again!"
+	done
+
+_CeruleanCityCooltrainerF1ElectrodeWithdrawText::
+	text "ELECTRODE, SWIFT!"
+	line "No! That's wrong!"
+
+	para "Training #MON"
+	line "is difficult!"
+
+	para "Your #MON's"
+	line "obedience depends"
+	cont "on your abilities"
+	cont "as a trainer!"
+	done
+
+_CeruleanCityElectrodeTookASnoozeText::
+	text "ELECTRODE took a"
+	line "snooze..."
+	done
+
+_CeruleanCityElectrodeIsLoafingAroundText::
+	text "ELECTRODE is"
+	line "loafing around..."
+	done
+
+_CeruleanCityElectrodeTurnedAwayText::
+	text "ELECTRODE turned"
+	line "away..."
+	done
+
+_CeruleanCityElectrodeIgnoredOrdersText::
+	text "ELECTRODE"
+	line "ignored orders..."
+	done
+
+_CeruleanCityCooltrainerF2Text::
+	text "I want a bright"
+	line "red BICYCLE!"
+
+	para "I'll keep it at"
+	line "home, so it won't"
+	cont "get dirty!"
+	done
+
+_CeruleanCitySuperNerd3Text::
+	text "This is CERULEAN"
+	line "CAVE! Horribly"
+	cont "strong #MON"
+	cont "live in there!"
+
+	para "The #MON LEAGUE"
+	line "champion is the"
+	cont "only person who"
+	cont "is allowed in!"
+	done
+
+_CeruleanCitySignText::
+	text "CERULEAN CITY"
+	line "A Mysterious,"
+	cont "Blue Aura"
+	cont "Surrounds It"
+	done
+
+_CeruleanCityTrainerTipsText::
+	text "TRAINER TIPS"
+
+	para "Pressing B Button"
+	line "during evolution"
+	cont "cancels the whole"
+	cont "process."
+	done
+
+_CeruleanCityBikeShopSign::
+	text "Grass and caves"
+	line "handled easily!"
+	cont "BIKE SHOP"
+	done
+
+_CeruleanCityGymSign::
+	text "CERULEAN CITY"
+	line "#MON GYM"
+	cont "LEADER: MISTY"
+
+	para "The Tomboyish"
+	line "Mermaid!"
+	done

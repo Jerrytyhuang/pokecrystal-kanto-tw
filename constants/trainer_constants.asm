@@ -137,6 +137,9 @@ DEF KRIS EQU __trainer_class__
 	const JOEY5
 	const YOUNGSTER_R3A ; Kanto round 1: Route 3 (Pokemon Yellow parties)
 	const YOUNGSTER_R3B
+	; era1-gen begin
+	const YOUNGSTER_MTMOON
+	; era1-gen end
 
 	trainerclass SCHOOLBOY ; 17
 	const JACK1
@@ -208,6 +211,10 @@ DEF KRIS EQU __trainer_class__
 	const LASS_R3B
 	const LASS_R3C
 	const LASS_R4
+	; era1-gen begin
+	const LASS_MTMOON1
+	const LASS_MTMOON2
+	; era1-gen end
 
 	trainerclass JANINE ; 1a
 	const JANINE1
@@ -325,6 +332,11 @@ DEF KRIS EQU __trainer_class__
 	const GRUNTM_29
 	const GRUNTM_30 ; unused
 	const GRUNTM_31
+	; era1-gen begin
+	const GRUNTM_MTMOON1
+	const GRUNTM_MTMOON2
+	const GRUNTM_MTMOON3
+	; era1-gen end
 
 	trainerclass GENTLEMAN ; 20
 	const PRESTON
@@ -372,6 +384,10 @@ DEF KRIS EQU __trainer_class__
 	const BUG_CATCHER_R3A ; Kanto round 1: Route 3 (Pokemon Yellow parties)
 	const BUG_CATCHER_R3B
 	const BUG_CATCHER_R3C
+	; era1-gen begin
+	const BUG_CATCHER_MTMOON1
+	const BUG_CATCHER_MTMOON2
+	; era1-gen end
 
 	trainerclass FISHER ; 25
 	const JUSTIN
@@ -474,6 +490,10 @@ DEF KRIS EQU __trainer_class__
 	const NORTON ; unused
 	const HUGH
 	const MARKUS
+	; era1-gen begin
+	const SUPER_NERD_MTMOON1
+	const SUPER_NERD_MTMOON2
+	; era1-gen end
 
 	trainerclass RIVAL2 ; 2a
 	const RIVAL2_1_CHIKORITA
@@ -510,6 +530,9 @@ DEF KRIS EQU __trainer_class__
 	const PARRY3
 	const ANTHONY4
 	const ANTHONY5
+	; era1-gen begin
+	const HIKER_MTMOON
+	; era1-gen end
 
 	trainerclass BIKER ; 2d
 	const BIKER_BENNY ; unused
@@ -564,6 +587,9 @@ DEF KRIS EQU __trainer_class__
 	const EXECUTIVEM_2
 	const EXECUTIVEM_3
 	const EXECUTIVEM_4
+	; era1-gen begin
+	const JESSIE_JAMES_MTMOON
+	; era1-gen end
 
 	trainerclass PSYCHIC_T ; 34
 	const NATHAN

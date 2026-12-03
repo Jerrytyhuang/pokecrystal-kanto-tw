@@ -128,6 +128,8 @@ SECTION "Map Scripts 8", ROMX
 INCLUDE "maps/DiglettsCave.asm"
 INCLUDE "maps/MountMoon.asm"
 INCLUDE "maps/gen1/MountMoonEra1.asm"
+INCLUDE "maps/gen1/MountMoonB1FGen1.asm"
+INCLUDE "maps/gen1/MountMoonB2FGen1.asm"
 INCLUDE "maps/UndergroundPath.asm"
 INCLUDE "maps/RockTunnel1F.asm"
 INCLUDE "maps/RockTunnelB1F.asm"

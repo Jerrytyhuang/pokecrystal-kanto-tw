@@ -88,34 +88,6 @@ KantoGen1GrassWildMons:
 	db 11, SPEAROW
 	end_grass_wildmons
 
-	def_grass_wildmons MOUNT_MOON
-	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
-	; morn
-	db  8, ZUBAT
-	db  9, ZUBAT
-	db 10, GEODUDE
-	db  6, ZUBAT
-	db  7, ZUBAT
-	db 10, GEODUDE
-	db 12, SANDSHREW
-	; day
-	db  8, ZUBAT
-	db  9, ZUBAT
-	db 10, GEODUDE
-	db  6, ZUBAT
-	db  7, ZUBAT
-	db 10, GEODUDE
-	db 12, SANDSHREW
-	; nite
-	db  8, ZUBAT
-	db  9, ZUBAT
-	db 10, GEODUDE
-	db  6, ZUBAT
-	db  7, ZUBAT
-	db 10, GEODUDE
-	db 12, SANDSHREW
-	end_grass_wildmons
-
 	def_grass_wildmons DIGLETTS_CAVE
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
@@ -143,5 +115,147 @@ KantoGen1GrassWildMons:
 	db 21, DIGLETT
 	db 29, DUGTRIO
 	end_grass_wildmons
+
+; gen1-wild begin
+	def_grass_wildmons MOUNT_MOON ; yellow MtMoon1F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db  8, ZUBAT
+	db  9, ZUBAT
+	db 10, GEODUDE
+	db  6, ZUBAT
+	db  7, ZUBAT
+	db 10, GEODUDE
+	db 11, CLEFAIRY
+	; day
+	db  8, ZUBAT
+	db  9, ZUBAT
+	db 10, GEODUDE
+	db  6, ZUBAT
+	db  7, ZUBAT
+	db 10, GEODUDE
+	db 11, CLEFAIRY
+	; nite
+	db  8, ZUBAT
+	db  9, ZUBAT
+	db 10, GEODUDE
+	db  6, ZUBAT
+	db  7, ZUBAT
+	db 10, GEODUDE
+	db 11, CLEFAIRY
+	end_grass_wildmons
+
+	def_grass_wildmons MOUNT_MOON_B1F_GEN1 ; yellow MtMoonB1F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db  8, ZUBAT
+	db  9, ZUBAT
+	db 10, ZUBAT
+	db 10, GEODUDE
+	db 11, GEODUDE
+	db  9, PARAS
+	db 10, CLEFAIRY
+	; day
+	db  8, ZUBAT
+	db  9, ZUBAT
+	db 10, ZUBAT
+	db 10, GEODUDE
+	db 11, GEODUDE
+	db  9, PARAS
+	db 10, CLEFAIRY
+	; nite
+	db  8, ZUBAT
+	db  9, ZUBAT
+	db 10, ZUBAT
+	db 10, GEODUDE
+	db 11, GEODUDE
+	db  9, PARAS
+	db 10, CLEFAIRY
+	end_grass_wildmons
+
+	def_grass_wildmons MOUNT_MOON_B2F_GEN1 ; yellow MtMoonB2F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 10, ZUBAT
+	db 11, GEODUDE
+	db 13, PARAS
+	db 11, ZUBAT
+	db 11, ZUBAT
+	db 13, ZUBAT
+	db 11, CLEFAIRY
+	; day
+	db 10, ZUBAT
+	db 11, GEODUDE
+	db 13, PARAS
+	db 11, ZUBAT
+	db 11, ZUBAT
+	db 13, ZUBAT
+	db 11, CLEFAIRY
+	; nite
+	db 10, ZUBAT
+	db 11, GEODUDE
+	db 13, PARAS
+	db 11, ZUBAT
+	db 11, ZUBAT
+	db 13, ZUBAT
+	db 11, CLEFAIRY
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_24 ; yellow Route24
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 13, PIDGEY
+	db 14, ODDISH
+	db 14, BELLSPROUT
+	db 13, VENONAT
+	db 17, PIDGEOTTO
+	; day
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 13, PIDGEY
+	db 14, ODDISH
+	db 14, BELLSPROUT
+	db 13, VENONAT
+	db 17, PIDGEOTTO
+	; nite
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 13, PIDGEY
+	db 14, ODDISH
+	db 14, BELLSPROUT
+	db 13, VENONAT
+	db 17, PIDGEOTTO
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_25 ; yellow Route25
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 13, PIDGEY
+	db 14, ODDISH
+	db 14, BELLSPROUT
+	db 13, VENONAT
+	db 17, PIDGEOTTO
+	; day
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 13, PIDGEY
+	db 14, ODDISH
+	db 14, BELLSPROUT
+	db 13, VENONAT
+	db 17, PIDGEOTTO
+	; nite
+	db 12, ODDISH
+	db 12, BELLSPROUT
+	db 13, PIDGEY
+	db 14, ODDISH
+	db 14, BELLSPROUT
+	db 13, VENONAT
+	db 17, PIDGEOTTO
+	end_grass_wildmons
+; gen1-wild end
 
 	db -1 ; end

@@ -442,6 +442,17 @@ YoungsterGroup:
 	db 14, SPEAROW
 	db -1 ; end
 
+	; era1-gen begin
+	; YOUNGSTER_MTMOON (round 1)
+	; yellow YoungsterData 3
+	db "小志@", TRAINERTYPE_NORMAL
+	db 10, RATTATA
+	db 10, RATTATA
+	db 10, ZUBAT
+	db -1 ; end
+
+	; era1-gen end
+
 SchoolboyGroup:
 	; SCHOOLBOY (1)
 	db "JACK@", TRAINERTYPE_NORMAL
@@ -853,6 +864,22 @@ LassGroup:
 	db 31, PARAS
 	db 31, PARASECT
 	db -1 ; end
+
+	; era1-gen begin
+	; LASS_MTMOON1 (round 1)
+	; yellow LassData 5
+	db "小鈴@", TRAINERTYPE_NORMAL
+	db 11, ODDISH
+	db 11, BELLSPROUT
+	db -1 ; end
+
+	; LASS_MTMOON2 (round 1)
+	; yellow LassData 6
+	db "美穗@", TRAINERTYPE_NORMAL
+	db 14, CLEFAIRY
+	db -1 ; end
+
+	; era1-gen end
 
 JanineGroup:
 	; JANINE (1)
@@ -1492,6 +1519,31 @@ GruntMGroup:
 	db 30, GOLBAT
 	db -1 ; end
 
+	; era1-gen begin
+	; GRUNTM_MTMOON1 (round 1)
+	; yellow RocketData 2
+	db "手下@", TRAINERTYPE_NORMAL
+	db 11, SANDSHREW
+	db 11, RATTATA
+	db 11, ZUBAT
+	db -1 ; end
+
+	; GRUNTM_MTMOON2 (round 1)
+	; yellow RocketData 3
+	db "手下@", TRAINERTYPE_NORMAL
+	db 12, ZUBAT
+	db 12, EKANS
+	db -1 ; end
+
+	; GRUNTM_MTMOON3 (round 1)
+	; yellow RocketData 1
+	db "手下@", TRAINERTYPE_NORMAL
+	db 13, RATTATA
+	db 13, ZUBAT
+	db -1 ; end
+
+	; era1-gen end
+
 GentlemanGroup:
 	; GENTLEMAN (1)
 	db "PRESTON@", TRAINERTYPE_NORMAL
@@ -1727,6 +1779,24 @@ BugCatcherGroup:
 	db 11, CATERPIE
 	db 11, METAPOD
 	db -1 ; end
+
+	; era1-gen begin
+	; BUG_CATCHER_MTMOON1 (round 1)
+	; yellow BugCatcherData 7
+	db "小健@", TRAINERTYPE_NORMAL
+	db 11, WEEDLE
+	db 11, KAKUNA
+	db -1 ; end
+
+	; BUG_CATCHER_MTMOON2 (round 1)
+	; yellow BugCatcherData 8
+	db "小勇@", TRAINERTYPE_NORMAL
+	db 10, CATERPIE
+	db 10, METAPOD
+	db 10, CATERPIE
+	db -1 ; end
+
+	; era1-gen end
 
 FisherGroup:
 	; FISHER (1)
@@ -2307,6 +2377,24 @@ SuperNerdGroup:
 	db 19, SLOWPOKE,   CURSE, WATER_GUN, GROWL, STRENGTH
 	db -1 ; end
 
+	; era1-gen begin
+	; SUPER_NERD_MTMOON1 (round 1)
+	; yellow SuperNerdData 1
+	db "阿誠@", TRAINERTYPE_NORMAL
+	db 11, MAGNEMITE
+	db 11, VOLTORB
+	db -1 ; end
+
+	; SUPER_NERD_MTMOON2 (round 1)
+	; yellow SuperNerdData 2
+	db "宮田@", TRAINERTYPE_NORMAL
+	db 12, GRIMER
+	db 12, VOLTORB
+	db 12, KOFFING
+	db -1 ; end
+
+	; era1-gen end
+
 Rival2Group:
 	; RIVAL2 (1)
 	db "?@", TRAINERTYPE_MOVES
@@ -2526,6 +2614,17 @@ HikerGroup:
 	db 36, GOLEM,      MAGNITUDE, SELFDESTRUCT, DEFENSE_CURL, ROLLOUT
 	db 34, MACHOKE,    KARATE_CHOP, VITAL_THROW, HEADBUTT, DIG
 	db -1 ; end
+
+	; era1-gen begin
+	; HIKER_MTMOON (round 1)
+	; yellow HikerData 1
+	db "大山@", TRAINERTYPE_NORMAL
+	db 10, GEODUDE
+	db 10, GEODUDE
+	db 10, ONIX
+	db -1 ; end
+
+	; era1-gen end
 
 BikerGroup:
 	; BIKER (1)
@@ -2801,6 +2900,17 @@ ExecutiveMGroup:
 	db 24, RATICATE
 	db 22, KOFFING
 	db -1 ; end
+
+	; era1-gen begin
+	; JESSIE_JAMES_MTMOON (round 1)
+	; yellow RocketData 42
+	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db 14, EKANS
+	db 14, MEOWTH
+	db 14, KOFFING
+	db -1 ; end
+
+	; era1-gen end
 
 PsychicGroup:
 	; PSYCHIC_T (1)

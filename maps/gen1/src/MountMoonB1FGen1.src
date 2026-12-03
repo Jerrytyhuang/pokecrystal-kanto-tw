@@ -1,0 +1,27 @@
+; Mt. Moon B1F, Gen 1 layout (round 1 only; Yellow has no objects here).
+	object_const_def
+
+MountMoonB1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+MountMoonB1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5,  5, MOUNT_MOON, 3
+	warp_event 17, 11, MOUNT_MOON_B2F_GEN1, 1
+	warp_event 25,  9, MOUNT_MOON, 4
+	warp_event 25, 15, MOUNT_MOON, 5
+	warp_event 21, 17, MOUNT_MOON_B2F_GEN1, 2
+	warp_event 13, 27, MOUNT_MOON_B2F_GEN1, 3
+	warp_event 23,  3, MOUNT_MOON_B2F_GEN1, 4
+	warp_event 27,  3, ROUTE_4, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Generate round-1 grass tables from pokeyellow data/wild/maps/*.asm into the
+`; gen1-wild begin/end` section of data/wild/kanto_gen1_grass.asm.
+
+Yellow has 10 slots (51,51,39,25,25,25,13,11,3,3 /256); Crystal has 7 (30,30,20,10,5,4,1 %).
+Slots 1,2,3,4,5,7,9 are used; when slot 10's species appears nowhere else (Mt. Moon's
+Clefairy) slot 10 replaces slot 9 so every Yellow species stays catchable.
+Encounter rate: Yellow r/256 per step -> round(r*100/256) percent (min 1).
+"""
+import re
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+Y = Path("/workspace/pokeyellow-zh/data/wild/maps")
+B, E = "; gen1-wild begin", "; gen1-wild end"
+FIX = {"MR_MIME": "MR__MIME"}
+TABLES = [  # (yellow file, crystal map const)
+    ("MtMoon1F", "MOUNT_MOON"),
+    ("MtMoonB1F", "MOUNT_MOON_B1F_GEN1"),
+    ("MtMoonB2F", "MOUNT_MOON_B2F_GEN1"),
+    ("Route24", "ROUTE_24"),
+    ("Route25", "ROUTE_25"),
+]
+
+
+def table(yname, const):
+    src = (Y / f"{yname}.asm").read_text()
+    g = src.split("def_grass_wildmons")[1].split("end_grass_wildmons")[0]
+    rate = int(re.match(r"\s*(\d+)", g).group(1))
+    mons = [(int(a), FIX.get(b, b)) for a, b in re.findall(r"db\s+(\d+),\s*(\w+)", g)]
+    assert len(mons) == 10, yname
+    idx = [0, 1, 2, 3, 4, 6, 8]
+    if mons[9][1] not in {m[1] for i, m in enumerate(mons) if i != 9}:
+        idx[-1] = 9
+    pct = max(1, round(rate * 100 / 256))
+    out = [f"\tdef_grass_wildmons {const} ; yellow {yname}", f"\tdb {pct} percent, {pct} percent, {pct} percent ; encounter rates: morn/day/nite"]
+    for t in ("morn", "day", "nite"):
+        out.append(f"\t; {t}")
+        out += [f"\tdb {mons[i][0]:2}, {mons[i][1]}" for i in idx]
+    out.append("\tend_grass_wildmons\n")
+    return "\n".join(out)
+
+
+def main():
+    p = ROOT / "data/wild/kanto_gen1_grass.asm"
+    s = p.read_text()
+    s = re.sub(rf"{re.escape(B)}.*?{re.escape(E)}\n\n?", "", s, flags=re.S)
+    consts = {c for _, c in TABLES}
+    # drop hand-written entries now generated
+    s = re.sub(r"\tdef_grass_wildmons (\w+)\n.*?end_grass_wildmons\n\n",
+               lambda m: "" if m.group(1) in consts else m.group(0), s, flags=re.S)
+    gen = B + "\n" + "\n".join(table(y, c) for y, c in TABLES) + E + "\n\n"
+    s = s.replace("\tdb -1 ; end", gen + "\tdb -1 ; end")
+    p.write_text(s)
+    print("gen_gen1_wild:", len(TABLES), "tables")
+
+
+if __name__ == "__main__":
+    main()

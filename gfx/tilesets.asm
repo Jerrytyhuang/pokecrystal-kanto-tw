@@ -375,3 +375,16 @@ INCBIN "data/tilesets/gen1_gym_metatiles.bin"
 
 TilesetGen1GymColl::
 INCLUDE "data/tilesets/gen1_gym_collision.asm"
+
+
+SECTION "Gen1 Kanto Tilesets 2", ROMX
+; more tilesets imported by tools-tw/gen1_tileset.py
+
+TilesetGen1CavernGFX::
+INCBIN "gfx/tilesets/gen1_cavern.2bpp.lz"
+
+TilesetGen1CavernMeta::
+INCBIN "data/tilesets/gen1_cavern_metatiles.bin"
+
+TilesetGen1CavernColl::
+INCLUDE "data/tilesets/gen1_cavern_collision.asm"

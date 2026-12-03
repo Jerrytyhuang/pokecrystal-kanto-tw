@@ -29,8 +29,15 @@ MAPS = {
     "PewterGym": ("PewterGymGen1", "gym", "edges"),
     "Museum1F": ("PewterMuseum1F", "gate", "edges"),
     "Museum2F": ("PewterMuseum2F", "gate", "edges"),
+    "MtMoon1F": ("MountMoonEra1", "cavern", "edges"),
+    "MtMoonB1F": ("MountMoonB1FGen1", "cavern", "edges"),
+    "MtMoonB2F": ("MountMoonB2FGen1", "cavern", "edges"),
+    "CeruleanCity": ("CeruleanCityGen1", "overworld", "outdoor"),
+    "Route24": ("Route24Gen1", "overworld", "outdoor"),
+    "Route25": ("Route25Gen1", "overworld", "outdoor"),
+    "CeruleanGym": ("CeruleanGymGen1", "gym", "edges"),
 }
-STAIRS = {"gate": {0x1a, 0x1c}, "gym": set(), "forest": set(), "overworld": set()}
+STAIRS = {"gate": {0x1a, 0x1c}}
 
 
 def gen1_dims():
@@ -43,7 +50,7 @@ def gen1_dims():
 
 
 def const_of(name):
-    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", "_", name).upper().replace("ROUTE", "ROUTE_").replace("ROUTE__", "ROUTE_").replace("MUSEUM1_F", "MUSEUM_1F").replace("MUSEUM2_F", "MUSEUM_2F")
+    return re.sub(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])", "_", name).upper().replace("ROUTE", "ROUTE_").replace("ROUTE__", "ROUTE_").replace("MUSEUM1_F", "MUSEUM_1F").replace("MUSEUM2_F", "MUSEUM_2F").replace("MT_MOON1_F", "MT_MOON_1F").replace("MT_MOON_B1_F", "MT_MOON_B1F").replace("MT_MOON_B2_F", "MT_MOON_B2F")
 
 
 def parse_objects(name):
@@ -87,7 +94,7 @@ def main():
                     c = "WARP_CARPET_LEFT"
                 elif x == w * 2 - 1:
                     c = "WARP_CARPET_RIGHT"
-                elif foot in STAIRS[ts]:
+                elif foot in STAIRS.get(ts, ()):
                     c = "STAIRCASE"
                 else:
                     c = "STAIRCASE"
