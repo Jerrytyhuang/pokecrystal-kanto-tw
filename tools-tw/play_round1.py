@@ -209,7 +209,8 @@ def seg3_mtmoon():
 
 
 def seg3_route4():
-    """Route 4 (Crystal layout, Yellow lass) -- unchanged checks from the slice-2 harness."""
+    """Route 4 (Crystal layout). Yellow's L31 lass stands on the optional upper ledge
+    (as on Yellow's cliff top), so she is fought here but a loss is allowed."""
     load("s20b_route4")
     want = (3, species_id("PARAS"), 31)
     seen = None
@@ -222,7 +223,7 @@ def seg3_route4():
                 v.tick(attempt * 37)
             nlog = len(STATS.get("trainer_log", []))
             try:
-                interact(14, 11, tag="route4 lass")
+                interact(30, 2, tag="route4 lass")
             except s2.Fainted:
                 log(f"route 4 lass attempt {attempt + 1}: fainted (L31 party)")
             if STATS.get("trainer_log", [])[nlog:]:
