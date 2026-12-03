@@ -1,0 +1,26 @@
+; Underground Path entrance on Route 8 (Gen 1 layout, round 1).
+	object_const_def
+
+UndergroundPathRoute8Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC UndergroundPathRoute8G1GirlScript UndergroundPathRoute8G1GirlText: 玉虹市的百貨公司/商品種類很齊全喔！
+
+;;TEXTS
+UndergroundPathRoute8Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  7, ROUTE_8, 5
+	warp_event  4,  7, ROUTE_8, 5
+	warp_event  4,  4, UNDERGROUND_PATH_WEST_EAST_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  4, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, UndergroundPathRoute8G1GirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

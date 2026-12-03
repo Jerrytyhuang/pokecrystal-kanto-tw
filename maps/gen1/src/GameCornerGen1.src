@@ -1,0 +1,308 @@
+; Rocket Game Corner, Gen 1 layout (round 1): Crystal's slot machines (special SlotMachine),
+; coin gifts, the Rocket guarding the poster and the switch that opens the hideout stairs.
+; Yellow's hidden floor coins are not placed (event flag budget).
+	object_const_def
+	const GAMECORNERG1_ROCKET
+
+GameCornerGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, GameCornerG1StairsCallback
+
+GameCornerG1StairsCallback:
+	checkevent EVENT_FOUND_ROCKET_HIDEOUT_G1
+	iftrue .open
+	changeblock 16, 4, $2a ; wall over the hideout stairs, as Yellow
+.open
+	endcallback
+
+GameCornerG1SlotMachineScript:
+	random 6
+	ifequal 0, .lucky
+	reanchormap
+	setval FALSE
+	special SlotMachine
+	closetext
+	end
+.lucky
+	reanchormap
+	setval TRUE
+	special SlotMachine
+	closetext
+	end
+
+SIGN GameCornerG1OutOfOrderScript: 故障中/暫停營業
+SIGN GameCornerG1OutToLunchScript: 午休中/這台有人坐了
+SIGN GameCornerG1SomeonesKeysScript: 有人把鑰匙/忘在這裡了！
+
+GameCornerG1ClerkScript:
+	jumpstd GameCornerCoinVendorScript
+
+NPC GameCornerG1Beauty1Script: 歡迎光臨！|代幣可以在隔壁/換成很棒的獎品喔。
+NPC GameCornerG1Man1Script: 小聲點。|聽說這裡是/火箭隊在經營的。
+NPC GameCornerG1Beauty2Script: 我覺得每台機器的/中獎機率都不一樣。
+NPC GameCornerG1WomanScript: 我玩得好開心喔！
+NPC GameCornerG1GamblerScript: 賭博好可怕！/一不小心就會上癮！
+
+GameCornerG1GymGuideScript:
+	faceplayer
+	opentext
+	checkflag ENGINE_RAINBOWBADGE
+	iftrue .won
+	writetext GameCornerG1GymGuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext GameCornerG1GymGuideWonText
+	waitbutton
+	closetext
+	end
+
+T GameCornerG1GymGuideText: 喂！|未來的冠軍，/你還有更重要的事/要做吧！|玉虹道館的館主/是莉佳！/她使用草屬性寶可夢！|她看起來很溫柔，/可別被騙了！
+T GameCornerG1GymGuideWonText: 這裡可以用代幣/換到稀有的寶可夢。|可是我就是/一直贏不了！
+
+GameCornerG1Guru1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_GAME_CORNER_COINS_1_G1
+	iftrue .done
+	writetext GameCornerG1Guru1AskText
+	promptbutton
+	checkitem COIN_CASE
+	iffalse .nocase
+	checkcoins 9990
+	ifequal HAVE_MORE, .full
+	givecoins 10
+	setevent EVENT_GOT_GAME_CORNER_COINS_1_G1
+	playsound SFX_TRANSACTION
+	writetext GameCornerG1Got10Text
+	waitbutton
+	closetext
+	end
+.full
+	writetext GameCornerG1DontNeedText
+	waitbutton
+	closetext
+	end
+.nocase
+	writetext GameCornerG1NoCoinCaseText
+	waitbutton
+	closetext
+	end
+.done
+	writetext GameCornerG1Guru1AfterText
+	waitbutton
+	closetext
+	end
+
+GameCornerG1Man2Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_GAME_CORNER_COINS_2_G1
+	iftrue .done
+	writetext GameCornerG1Man2AskText
+	promptbutton
+	checkitem COIN_CASE
+	iffalse .nocase
+	checkcoins 9980
+	ifequal HAVE_MORE, .full
+	givecoins 20
+	setevent EVENT_GOT_GAME_CORNER_COINS_2_G1
+	playsound SFX_TRANSACTION
+	writetext GameCornerG1Got20Text
+	waitbutton
+	closetext
+	end
+.full
+	writetext GameCornerG1LotsOfCoinsText
+	waitbutton
+	closetext
+	end
+.nocase
+	writetext GameCornerG1NoCoinCaseText
+	waitbutton
+	closetext
+	end
+.done
+	writetext GameCornerG1Man2AfterText
+	waitbutton
+	closetext
+	end
+
+GameCornerG1Guru2Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_GAME_CORNER_COINS_3_G1
+	iftrue .done
+	writetext GameCornerG1Guru2AskText
+	promptbutton
+	checkitem COIN_CASE
+	iffalse .nocase
+	checkcoins 9980
+	ifequal HAVE_MORE, .full
+	givecoins 20
+	setevent EVENT_GOT_GAME_CORNER_COINS_3_G1
+	playsound SFX_TRANSACTION
+	writetext GameCornerG1Got20Text
+	waitbutton
+	closetext
+	end
+.full
+	writetext GameCornerG1OwnCoinsText
+	waitbutton
+	closetext
+	end
+.nocase
+	writetext GameCornerG1NoCoinCaseText
+	waitbutton
+	closetext
+	end
+.done
+	writetext GameCornerG1Guru2AfterText
+	waitbutton
+	closetext
+	end
+
+T GameCornerG1Guru1AskText: 小朋友，/你想玩嗎？
+T GameCornerG1Got10Text: <PLAYER>得到了/１０枚代幣！
+T GameCornerG1DontNeedText: 你不需要/我的代幣嘛！
+T GameCornerG1Guru1AfterText: 輸贏總是/來來去去的。
+T GameCornerG1Man2AskText: 怎麼啦？/想要一些代幣嗎？
+T GameCornerG1Got20Text: <PLAYER>得到了/２０枚代幣！
+T GameCornerG1LotsOfCoinsText: 你已經有/很多代幣了！
+T GameCornerG1Man2AfterText: 可惡！我想要的/寶可夢還差好多/代幣才能換！
+T GameCornerG1Guru2AskText: 喂，幹嘛？/你害我分心了！/代幣給你，快走開！
+T GameCornerG1OwnCoinsText: 你自己就有/代幣了嘛！
+T GameCornerG1Guru2AfterText: 訣竅就是/要仔細看轉輪！
+T GameCornerG1NoCoinCaseText: 你沒有代幣盒嘛！
+
+GameCornerG1RocketScript:
+	faceplayer
+	opentext
+	writetext GameCornerG1RocketSeenText
+	waitbutton
+	closetext
+	winlosstext GameCornerG1RocketBeatenText, 0
+	loadtrainer GRUNTM, GRUNTM_GAME_CORNER_G1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_GAME_CORNER_ROCKET_G1
+	opentext
+	writetext GameCornerG1RocketAfterText
+	waitbutton
+	closetext
+	readvar VAR_XCOORD
+	ifequal 10, .around
+	applymovement GAMECORNERG1_ROCKET, GameCornerG1RocketDirectMovement
+	sjump .gone
+.around
+	applymovement GAMECORNERG1_ROCKET, GameCornerG1RocketAroundMovement
+.gone
+	disappear GAMECORNERG1_ROCKET
+	end
+
+GameCornerG1RocketDirectMovement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step_end
+
+GameCornerG1RocketAroundMovement:
+	step DOWN
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step UP
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step_end
+
+T GameCornerG1RocketSeenText: 我在看守這張海報！/快滾，不然有你好看！
+T! GameCornerG1RocketBeatenText: 可惡！
+T GameCornerG1RocketAfterText: 我們的基地可能會/被發現！我得趕快/去報告老大！
+
+GameCornerG1PosterScript:
+	checkevent EVENT_FOUND_ROCKET_HIDEOUT_G1
+	iftrue .nothing
+	opentext
+	writetext GameCornerG1SwitchText
+	waitbutton
+	closetext
+	playsound SFX_ENTER_DOOR
+	changeblock 16, 4, $82 ; the .blk block (stairs clone)
+	reloadmappart
+	setevent EVENT_FOUND_ROCKET_HIDEOUT_G1
+	end
+.nothing
+	end
+
+T GameCornerG1SwitchText: 咦！|海報後面/有個開關！？/按下去吧！
+
+;;TEXTS
+GameCornerGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 15, 17, CELADON_CITY, 6
+	warp_event 16, 17, CELADON_CITY, 6
+	warp_event 17,  4, ROCKET_HIDEOUT_B1F_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  9,  4, BGEVENT_READ, GameCornerG1PosterScript
+	bg_event 18, 15, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 18, 14, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 18, 13, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 18, 12, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 18, 11, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 18, 10, BGEVENT_READ, GameCornerG1SomeonesKeysScript
+	bg_event 13, 10, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 13, 11, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 13, 12, BGEVENT_READ, GameCornerG1OutToLunchScript
+	bg_event 13, 13, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 13, 14, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 13, 15, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 12, 15, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 12, 14, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 12, 13, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 12, 12, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 12, 11, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event 12, 10, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  7, 10, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  7, 11, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  7, 12, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  7, 13, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  7, 14, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  7, 15, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  6, 15, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  6, 14, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  6, 13, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  6, 12, BGEVENT_READ, GameCornerG1OutOfOrderScript
+	bg_event  6, 11, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  6, 10, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  1, 10, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  1, 11, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  1, 12, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  1, 13, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  1, 14, BGEVENT_READ, GameCornerG1SlotMachineScript
+	bg_event  1, 15, BGEVENT_READ, GameCornerG1SlotMachineScript
+
+	def_object_events
+	object_event  9,  5, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, GameCornerG1RocketScript, EVENT_BEAT_GAME_CORNER_ROCKET_G1
+	object_event  2,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GameCornerG1Beauty1Script, -1
+	object_event  5,  6, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GameCornerG1ClerkScript, -1
+	object_event  2, 10, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GameCornerG1Man1Script, -1
+	object_event  2, 13, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GameCornerG1Beauty2Script, -1
+	object_event  5, 11, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, GameCornerG1Guru1Script, -1
+	object_event  8, 11, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GameCornerG1WomanScript, -1
+	object_event  8, 14, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GameCornerG1GymGuideScript, -1
+	object_event 11, 15, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GameCornerG1GamblerScript, -1
+	object_event 14, 11, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GameCornerG1Man2Script, -1
+	object_event 17, 13, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, GameCornerG1Guru2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

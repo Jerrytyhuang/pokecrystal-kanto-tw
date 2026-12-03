@@ -1,0 +1,11 @@
+; UndergroundPathRoute8 -> UndergroundPathRoute8Gen1  4x4 blocks
+warp ('3', '7', 'LAST_MAP', '5')
+warp ('4', '7', 'LAST_MAP', '5')
+warp ('4', '4', 'UNDERGROUND_PATH_WEST_EAST', '2')
+obj ('3', '4', 'SPRITE_GIRL', 'STAY', 'NONE', 'TEXT_UNDERGROUNDPATHROUTE8_GIRL')
+
+_UndergroundPathRoute8GirlText::
+	text "The dept. store"
+	line "in CELADON has a"
+	cont "great selection!"
+	done

@@ -1,0 +1,13 @@
+; Route7 -> Route7Gen1  10x9 blocks
+warp ('18', '9', 'ROUTE_7_GATE', '3')
+warp ('18', '10', 'ROUTE_7_GATE', '3')
+warp ('11', '9', 'ROUTE_7_GATE', '1')
+warp ('11', '10', 'ROUTE_7_GATE', '1')
+warp ('5', '13', 'UNDERGROUND_PATH_ROUTE_7', '1')
+bg ('3', '13', 'TEXT_ROUTE7_UNDERGROUND_PATH_SIGN')
+
+_Route7UndergroundPathSignText::
+	text "UNDERGROUND PATH"
+	line "CELADON CITY -"
+	cont "LAVENDER TOWN"
+	done

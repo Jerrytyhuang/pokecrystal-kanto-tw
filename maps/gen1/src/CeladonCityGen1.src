@@ -1,0 +1,112 @@
+; Celadon City, Gen 1 layout (round 1). Warps 1-9 keep Crystal's numbering (the interiors are
+; Crystal maps or their era-1 variants); 10-12 are new. Gen 1 TM41 keeps its number:
+; Crystal's TM41 (ThunderPunch).
+	object_const_def
+
+CeladonCityGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, CeladonCityG1FlypointCallback
+
+CeladonCityG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_CELADON
+	endcallback
+
+NPC CeladonCityG1LittleGirlScript: 我的瓦斯彈/是朋友送我的！|我一直對牠很好，/所以我們現在/相處得很融洽！
+NPC CeladonCityG1Gramps1Script: 嘿嘿！這間道館/真是太棒了！/裡面全都是女生！
+NPC CeladonCityG1GirlScript: 遊戲城會破壞/我們城市的形象！
+NPC CeladonCityG1Gramps2Script: 唉！我在拉霸機上/把錢全輸光了！|早知道就該把代幣/拿去換獎品的！
+NPC CeladonCityG1FisherScript: 這是我信賴的夥伴/蚊香泳士！|牠是我用水之石/讓蚊香君進化的！
+NPC CeladonCityG1Rocket1Script: 你在看什麼？
+NPC CeladonCityG1Rocket2Script: 別擋火箭隊的路！
+
+CeladonCityG1PoliwrathScript:
+	opentext
+	writetext CeladonCityG1PoliwrathText
+	cry POLIWRATH
+	waitbutton
+	closetext
+	end
+
+T CeladonCityG1PoliwrathText: 蚊香泳士：/呱呱呱！
+
+CeladonCityG1Gramps3Script:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TM41_CELADON_G1
+	iftrue .explain
+	writetext CeladonCityG1GiftText
+	promptbutton
+	verbosegiveitem TM_THUNDERPUNCH
+	iffalse .noroom
+	setevent EVENT_GOT_TM41_CELADON_G1
+.explain
+	writetext CeladonCityG1TM41Text
+	waitbutton
+	closetext
+	end
+.noroom
+	writetext CeladonCityG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+T CeladonCityG1GiftText: 你好啊！|我常常看到你，/卻一直沒機會/跟你說話！|這是送你的禮物，/謝謝你來看我！
+T CeladonCityG1TM41Text: 學習器４１是/雷電拳！|用它來教你的/寶可夢吧！
+T CeladonCityG1NoRoomText: 哎呀，你的包包/已經裝滿了！
+
+SIGN CeladonCityG1Sign: 玉虹市/彩虹與夢想之城
+SIGN CeladonCityG1GymSign: 玉虹市寶可夢道館/館主：莉佳|愛好自然的公主！
+SIGN CeladonCityG1MansionSign: 玉虹公寓
+SIGN CeladonCityG1DeptStoreSign: 想要的東西/都在玉虹百貨！
+SIGN CeladonCityG1TrainerTips2: 訓練家小提示|能力防守能保護/寶可夢，抵擋火、水/之類的特殊攻擊！|請到玉虹百貨/購買道具！
+SIGN CeladonCityG1PrizeSign: 用代幣兌換獎品！/獎品交換所
+SIGN CeladonCityG1GameCornerSign: 火箭遊戲城/大人的遊樂場！
+SIGN CeladonCityG1TrainerTips1: 訓練家小提示|命中強化能提高/招式的命中率！|要害攻擊能提高/擊中要害的機率！|請到玉虹百貨/購買道具！
+
+CeladonCityG1PokecenterSign:
+	jumpstd PokecenterSignScript
+
+;;TEXTS
+CeladonCityGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  8, 13, CELADON_DEPT_STORE_1F, 1
+	warp_event 24,  9, CELADON_MANSION_1F, 1
+	warp_event 24,  3, CELADON_MANSION_1F, 3
+	warp_event 25,  3, CELADON_MANSION_1F, 3
+	warp_event 41,  9, CELADON_POKECENTER_1F, 1
+	warp_event 28, 19, CELADON_GAME_CORNER, 1
+	warp_event 33, 19, CELADON_GAME_CORNER_PRIZE_ROOM, 1
+	warp_event 12, 27, CELADON_GYM, 1
+	warp_event 31, 27, CELADON_CAFE, 1
+	warp_event 35, 27, CELADON_CHIEF_HOUSE_G1, 1
+	warp_event 43, 27, CELADON_HOTEL_G1, 1
+	warp_event 10, 13, CELADON_DEPT_STORE_1F, 2
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 27, 15, BGEVENT_READ, CeladonCityG1TrainerTips1
+	bg_event 19, 15, BGEVENT_READ, CeladonCityG1Sign
+	bg_event 42,  9, BGEVENT_READ, CeladonCityG1PokecenterSign
+	bg_event 13, 29, BGEVENT_READ, CeladonCityG1GymSign
+	bg_event 21,  9, BGEVENT_READ, CeladonCityG1MansionSign
+	bg_event 12, 13, BGEVENT_READ, CeladonCityG1DeptStoreSign
+	bg_event 39, 21, BGEVENT_READ, CeladonCityG1TrainerTips2
+	bg_event 33, 21, BGEVENT_READ, CeladonCityG1PrizeSign
+	bg_event 27, 21, BGEVENT_READ, CeladonCityG1GameCornerSign
+
+	def_object_events
+	object_event  8, 17, SPRITE_TWIN, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CeladonCityG1LittleGirlScript, -1
+	object_event 11, 28, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonCityG1Gramps1Script, -1
+	object_event 14, 19, SPRITE_LASS, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CeladonCityG1GirlScript, -1
+	object_event 25, 22, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonCityG1Gramps2Script, -1
+	object_event 22, 16, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonCityG1Gramps3Script, -1
+	object_event 32, 12, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonCityG1FisherScript, -1
+	object_event 30, 12, SPRITE_POLIWAG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CeladonCityG1PoliwrathScript, -1
+	object_event 32, 29, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonCityG1Rocket1Script, -1
+	object_event 42, 14, SPRITE_ROCKET, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonCityG1Rocket2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

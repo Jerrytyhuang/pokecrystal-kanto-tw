@@ -7,6 +7,14 @@ CutTreeBlockPointers:
 	dbw TILESET_PARK,         .park
 	dbw TILESET_FOREST,       .forest
 	dbw TILESET_GEN1_OVERWORLD, .gen1_overworld
+	dbw TILESET_GEN1_GYM,       .gen1_gym
+	db -1 ; end
+
+.gen1_gym:
+; round 1: the potted trees of the Gen 1 Celadon Gym (Gen 1 CutTreeBlockSwaps)
+	db $3c, $35, 0 ; tree
+	db $3f, $35, 0 ; tree
+	db $3d, $36, 0 ; tree
 	db -1 ; end
 
 .gen1_overworld:

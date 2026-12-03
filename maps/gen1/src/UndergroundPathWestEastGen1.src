@@ -1,0 +1,23 @@
+; Underground Path west-east (Gen 1 layout, round 1), Route 7 <-> Route 8. Yellow's hidden
+; items here are not placed (event flag budget).
+	object_const_def
+
+UndergroundPathWestEastGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+;;TEXTS
+UndergroundPathWestEastGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  5, UNDERGROUND_PATH_ROUTE_7_G1, 3
+	warp_event 47,  2, UNDERGROUND_PATH_ROUTE_8_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

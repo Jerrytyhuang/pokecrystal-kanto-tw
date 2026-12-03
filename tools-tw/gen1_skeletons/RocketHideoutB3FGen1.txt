@@ -1,0 +1,43 @@
+; RocketHideoutB3F -> RocketHideoutB3FGen1  15x14 blocks
+warp ('25', '6', 'ROCKET_HIDEOUT_B2F', '2')
+warp ('19', '18', 'ROCKET_HIDEOUT_B4F', '1')
+obj ('10', '22', 'SPRITE_ROCKET', 'STAY', 'RIGHT', 'TEXT_ROCKETHIDEOUTB3F_ROCKET1', 'OPP_ROCKET', '14')
+obj ('26', '12', 'SPRITE_ROCKET', 'STAY', 'UP', 'TEXT_ROCKETHIDEOUTB3F_ROCKET2', 'OPP_ROCKET', '15')
+obj ('26', '17', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB3F_TM_DOUBLE_EDGE', 'TM_DOUBLE_EDGE')
+obj ('20', '14', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB3F_RARE_CANDY', 'RARE_CANDY')
+
+_RocketHideoutB3FRocket1BattleText::
+	text "Stop meddling in"
+	line "TEAM ROCKET's"
+	cont "affairs!"
+	done
+
+_RocketHideoutB3FRocket1EndBattleText::
+	text "Oof!"
+	line "Taken down!"
+	prompt
+
+_RocketHideoutB3FRocket1AfterBattleText::
+	text "SILPH SCOPE?"
+	line "The machine the"
+	cont "BOSS stole. It's"
+	cont "here somewhere."
+	done
+
+_RocketHideout3BattleText::
+	text "We got word from"
+	line "upstairs that you"
+	cont "were coming!"
+	done
+
+_RocketHideout3EndBattleText3::
+	text "What?"
+	line "I lost? No!"
+	prompt
+
+_RocketHide3AfterBattleText3::
+	text "Go ahead and go!"
+	line "But, you need the"
+	cont "LIFT KEY to run"
+	cont "the elevator!"
+	done

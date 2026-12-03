@@ -59,10 +59,10 @@
 	tilecoll WALL, WALL, FLOOR, WALL ; 39
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 3a
 	tilecoll WALL, FLOOR, WALL, WALL ; 3b
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 3c
-	tilecoll FLOOR, WALL, FLOOR, WALL ; 3d
+	tilecoll CUT_TREE, FLOOR, WALL, FLOOR ; 3c
+	tilecoll FLOOR, WALL, FLOOR, CUT_TREE ; 3d
 	tilecoll FLOOR, WALL, WALL, WALL ; 3e
-	tilecoll FLOOR, FLOOR, WALL, WALL ; 3f
+	tilecoll FLOOR, FLOOR, WALL, CUT_TREE ; 3f
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 40
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 41
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 42

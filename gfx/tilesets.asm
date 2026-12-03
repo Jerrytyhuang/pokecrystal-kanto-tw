@@ -427,3 +427,21 @@ INCBIN "data/tilesets/gen1_interior_metatiles.bin"
 
 TilesetGen1InteriorColl::
 INCLUDE "data/tilesets/gen1_interior_collision.asm"
+
+TilesetGen1LobbyGFX::
+INCBIN "gfx/tilesets/gen1_lobby.2bpp.lz"
+
+TilesetGen1LobbyMeta::
+INCBIN "data/tilesets/gen1_lobby_metatiles.bin"
+
+TilesetGen1LobbyColl::
+INCLUDE "data/tilesets/gen1_lobby_collision.asm"
+
+TilesetGen1FacilityGFX::
+INCBIN "gfx/tilesets/gen1_facility.2bpp.lz"
+
+TilesetGen1FacilityMeta::
+INCBIN "data/tilesets/gen1_facility_metatiles.bin"
+
+TilesetGen1FacilityColl::
+INCLUDE "data/tilesets/gen1_facility_collision.asm"

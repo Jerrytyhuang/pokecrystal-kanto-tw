@@ -1,0 +1,29 @@
+; RocketHideoutB2F -> RocketHideoutB2FGen1  15x14 blocks
+warp ('27', '8', 'ROCKET_HIDEOUT_B1F', '1')
+warp ('21', '8', 'ROCKET_HIDEOUT_B3F', '1')
+warp ('24', '19', 'ROCKET_HIDEOUT_ELEVATOR', '1')
+warp ('21', '22', 'ROCKET_HIDEOUT_B1F', '4')
+warp ('25', '19', 'ROCKET_HIDEOUT_ELEVATOR', '2')
+obj ('20', '12', 'SPRITE_ROCKET', 'STAY', 'DOWN', 'TEXT_ROCKETHIDEOUTB2F_ROCKET', 'OPP_ROCKET', '13')
+obj ('1', '11', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB2F_MOON_STONE', 'MOON_STONE')
+obj ('16', '8', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB2F_NUGGET', 'NUGGET')
+obj ('6', '12', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB2F_TM_HORN_DRILL', 'TM_HORN_DRILL')
+obj ('3', '21', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB2F_SUPER_POTION', 'SUPER_POTION')
+
+_RocketHideoutB2FRocketBattleText::
+	text "BOSS said you can"
+	line "see GHOSTs with"
+	cont "the SILPH SCOPE!"
+	done
+
+_RocketHideoutB2FRocketEndBattleText::
+	text "I"
+	line "surrender!"
+	prompt
+
+_RocketHideoutB2FRocketAfterBattleText::
+	text "The TEAM ROCKET"
+	line "HQ has 4 basement"
+	cont "floors. Can you"
+	cont "reach the BOSS?"
+	done

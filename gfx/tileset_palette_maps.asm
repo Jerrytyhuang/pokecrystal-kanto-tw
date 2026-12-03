@@ -84,6 +84,12 @@ INCLUDE "gfx/tilesets/gen1_gate_palette_map.asm"
 TilesetGen1GymPalMap:
 INCLUDE "gfx/tilesets/gen1_gym_palette_map.asm"
 
+TilesetGen1FacilityPalMap:
+INCLUDE "gfx/tilesets/gen1_facility_palette_map.asm"
+
+TilesetGen1LobbyPalMap:
+INCLUDE "gfx/tilesets/gen1_lobby_palette_map.asm"
+
 TilesetGen1InteriorPalMap:
 INCLUDE "gfx/tilesets/gen1_interior_palette_map.asm"
 

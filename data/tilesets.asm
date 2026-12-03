@@ -59,4 +59,6 @@ Tilesets::
 	tileset TilesetGen1Ship
 	tileset TilesetGen1ShipPort
 	tileset TilesetGen1Interior
+	tileset TilesetGen1Lobby
+	tileset TilesetGen1Facility
 	assert_table_length NUM_TILESETS + 1

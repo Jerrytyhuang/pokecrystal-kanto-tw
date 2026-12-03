@@ -60,6 +60,20 @@ MAPS = {
     "RockTunnel1F": ("RockTunnel1FGen1", "cavern", "edges"),
     "RockTunnelB1F": ("RockTunnelB1FGen1", "cavern", "edges"),
     "LavenderTown": ("LavenderTownGen1", "overworld", "outdoor"),
+    # segment 4: Routes 7/8, Celadon, Rocket Hideout, Erika
+    "Route7": ("Route7Gen1", "overworld", "outdoor"),
+    "Route8": ("Route8Gen1", "overworld", "outdoor"),
+    "UndergroundPathRoute7": ("UndergroundPathRoute7Gen1", "gate", "edges"),
+    "UndergroundPathRoute8": ("UndergroundPathRoute8Gen1", "gate", "edges"),
+    "UndergroundPathWestEast": ("UndergroundPathWestEastGen1", "underground", "edges"),
+    "CeladonCity": ("CeladonCityGen1", "overworld", "outdoor"),
+    "CeladonGym": ("CeladonGymGen1", "gym", "edges"),
+    "GameCorner": ("GameCornerGen1", "lobby", "edges"),
+    "RocketHideoutB1F": ("RocketHideoutB1FGen1", "facility", "edges"),
+    "RocketHideoutB2F": ("RocketHideoutB2FGen1", "facility", "edges"),
+    "RocketHideoutB3F": ("RocketHideoutB3FGen1", "facility", "edges"),
+    "RocketHideoutB4F": ("RocketHideoutB4FGen1", "facility", "edges"),
+    "RocketHideoutElevator": ("RocketHideoutElevatorGen1", "lobby", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

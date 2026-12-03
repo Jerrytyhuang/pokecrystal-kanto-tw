@@ -1,0 +1,88 @@
+; RocketHideoutB1F -> RocketHideoutB1FGen1  15x14 blocks
+warp ('23', '2', 'ROCKET_HIDEOUT_B2F', '1')
+warp ('21', '2', 'GAME_CORNER', '3')
+warp ('24', '19', 'ROCKET_HIDEOUT_ELEVATOR', '1')
+warp ('21', '24', 'ROCKET_HIDEOUT_B2F', '4')
+warp ('25', '19', 'ROCKET_HIDEOUT_ELEVATOR', '2')
+obj ('26', '8', 'SPRITE_ROCKET', 'STAY', 'LEFT', 'TEXT_ROCKETHIDEOUTB1F_ROCKET1', 'OPP_ROCKET', '8')
+obj ('12', '6', 'SPRITE_ROCKET', 'STAY', 'RIGHT', 'TEXT_ROCKETHIDEOUTB1F_ROCKET2', 'OPP_ROCKET', '9')
+obj ('18', '17', 'SPRITE_ROCKET', 'STAY', 'DOWN', 'TEXT_ROCKETHIDEOUTB1F_ROCKET3', 'OPP_ROCKET', '10')
+obj ('15', '25', 'SPRITE_ROCKET', 'STAY', 'RIGHT', 'TEXT_ROCKETHIDEOUTB1F_ROCKET4', 'OPP_ROCKET', '11')
+obj ('28', '18', 'SPRITE_ROCKET', 'STAY', 'LEFT', 'TEXT_ROCKETHIDEOUTB1F_ROCKET5', 'OPP_ROCKET', '12')
+obj ('11', '14', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB1F_ESCAPE_ROPE', 'ESCAPE_ROPE')
+obj ('9', '17', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_ROCKETHIDEOUTB1F_HYPER_POTION', 'HYPER_POTION')
+
+_RocketHideoutB1FRocket5EndBattleText::
+	text "Why...?@"
+	text_end
+
+_RocketHideoutB1FRocket1BattleText::
+	text "Who are you? How"
+	line "did you get here?"
+	done
+
+_RocketHideoutB1FRocket1EndBattleText::
+	text "Oww!"
+	line "Beaten!"
+	prompt
+
+_RocketHideoutB1FRocket1AfterBattleText::
+	text "Are you dissing"
+	line "TEAM ROCKET?"
+	done
+
+_RocketHideoutB1FRocket2BattleText::
+	text "You broke into"
+	line "our operation?"
+	done
+
+_RocketHideoutB1FRocket2EndBattleText::
+	text "Burnt!"
+	prompt
+
+_RocketHideoutB1FRocket2AfterBattleText::
+	text "You're not going"
+	line "to get away with"
+	cont "this, brat!"
+	done
+
+_RocketHideoutB1FRocket3BattleText::
+	text "Intruder alert!"
+	done
+
+_RocketHideoutB1FRocket3EndBattleText::
+	text "I"
+	line "can't do it!"
+	prompt
+
+_RocketHideoutB1FRocket3AfterBattleText::
+	text "SILPH SCOPE?"
+	line "I don't know"
+	cont "where it is!"
+	done
+
+_RocketHideoutB1FRocket4BattleText::
+	text "Why did you come"
+	line "here?"
+	done
+
+_RocketHideoutB1FRocket4EndBattleText::
+	text "This"
+	line "won't do!"
+	prompt
+
+_RocketHideoutB1FRocket4AfterBattleText::
+	text "OK, I'll talk!"
+	line "Take the elevator"
+	cont "to see my BOSS!"
+	done
+
+_RocketHideoutB1FRocket5BattleText::
+	text "Are you lost, you"
+	line "little rat?"
+	done
+
+_RocketHideoutB1FRocket5AfterBattleText::
+	text "Uh-oh, that fight"
+	line "opened the door!"
+	done

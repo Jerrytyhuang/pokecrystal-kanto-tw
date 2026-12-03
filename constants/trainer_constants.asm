@@ -142,6 +142,15 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass ERIKA ; 15
 	const ERIKA1
+	const ERIKA_GEN1
+	const ERIKA_REMATCH1
+	const ERIKA_REMATCH2
+	const ERIKA_REMATCH3
+	const ERIKA_REMATCH4
+	const ERIKA_REMATCH5
+	const ERIKA_REMATCH6
+	const ERIKA_REMATCH7
+	const ERIKA_REMATCH8
 
 	trainerclass YOUNGSTER ; 16
 	const JOEY1

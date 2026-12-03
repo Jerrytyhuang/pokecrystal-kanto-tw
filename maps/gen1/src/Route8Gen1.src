@@ -1,0 +1,48 @@
+; Route 8, Gen 1 layout (round 1): nine Yellow trainers (Gamblers use Crystal's POKEFANM
+; class: Crystal has no Gambler), the Saffron gate and the Underground Path entrance.
+	object_const_def
+
+Route8Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute8G1SuperNerdA SUPER_NERD SUPER_NERD_R8_G1A EVENT_BEAT_R8_TRAINER_0: 你寶可夢看起來很厲害，/不過化學呢？ || 好痛！/爐心熔毀了！ || 我讀書比對戰/還要拿手！
+TRAINER TrainerRoute8G1GamblerA POKEFANM GAMBLER_R8_G1A EVENT_BEAT_R8_TRAINER_1: 好！/來擲骰子吧！ || 可惡！/點數不夠！ || 幸運女神今天/不站在我這邊！
+TRAINER TrainerRoute8G1SuperNerdB SUPER_NERD SUPER_NERD_R8_G1B EVENT_BEAT_R8_TRAINER_2: 要贏得勝利/就需要策略！ || 這不/合邏輯！ || 先派臭泥……然後……/……然後……再來……
+TRAINER TrainerRoute8G1LassA LASS LASS_R8_G1A EVENT_BEAT_R8_TRAINER_3: 我喜歡尼多蘭，/所以專門收集牠們！ || 為什麼？/為什麼啦？ || 寶可夢長大後/就變醜了！|牠們不應該進化的！
+TRAINER TrainerRoute8G1SuperNerdC SUPER_NERD SUPER_NERD_R8_G1C EVENT_BEAT_R8_TRAINER_4: 上學很好玩，/寶可夢也很好玩。 || 我還是/專心上學好了。 || 因為金黃市的閘門，/我們都被困在這裡了。
+TRAINER TrainerRoute8G1LassB LASS LASS_R8_G1B EVENT_BEAT_R8_TRAINER_5: 喵喵好可愛喔，/喵、喵、喵！ || 喵！ || 我覺得波波和小拉達/也很可愛！
+TRAINER TrainerRoute8G1LassC LASS LASS_R8_G1C EVENT_BEAT_R8_TRAINER_6: 我們這樣站在這裡/看起來一定很蠢！ || 看你/做了什麼好事！ || 金黃市的守衛/不讓我們通過。|他好壞喔！
+TRAINER TrainerRoute8G1GamblerB POKEFANM GAMBLER_R8_G1B EVENT_BEAT_R8_TRAINER_7: 我是四處漂泊的/賭徒！ || 錯過/大獎了！ || 賭博和寶可夢/就像吃花生一樣！|根本停不下來！
+TRAINER TrainerRoute8G1LassD LASS LASS_R8_G1D EVENT_BEAT_R8_TRAINER_8: 圓圓的、毛茸茸的/可愛寶可夢是什麼？ || 住手！|不要對我的皮皮/這麼兇！ || 聽說皮皮碰到/月之石就會進化。
+
+SIGN Route8G1UndergroundSign: 地下通道/玉虹市－紫苑鎮
+
+;;TEXTS
+Route8Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  1,  9, ROUTE_8_SAFFRON_GATE, 1
+	warp_event  1, 10, ROUTE_8_SAFFRON_GATE, 2
+	warp_event  8,  9, ROUTE_8_SAFFRON_GATE, 3
+	warp_event  8, 10, ROUTE_8_SAFFRON_GATE, 4
+	warp_event 13,  3, UNDERGROUND_PATH_ROUTE_8_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 17,  3, BGEVENT_READ, Route8G1UndergroundSign
+
+	def_object_events
+	object_event  8,  5, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute8G1SuperNerdA, -1
+	object_event 13,  9, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerRoute8G1GamblerA, -1
+	object_event 42,  6, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute8G1SuperNerdB, -1
+	object_event 26,  3, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute8G1LassA, -1
+	object_event 26,  4, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TrainerRoute8G1SuperNerdC, -1
+	object_event 26,  5, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute8G1LassB, -1
+	object_event 26,  6, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute8G1LassC, -1
+	object_event 46, 13, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerRoute8G1GamblerB, -1
+	object_event 51, 12, SPRITE_LASS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute8G1LassD, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

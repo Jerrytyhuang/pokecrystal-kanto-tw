@@ -49,10 +49,10 @@
 	tilecoll FLOOR, FLOOR, HOP_DOWN, FLOOR ; 2f
 	tilecoll WALL, WALL, WALL, WALL ; 30
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 31
-	tilecoll WALL, WALL, WALL, FLOOR ; 32
-	tilecoll WALL, WALL, FLOOR, WALL ; 33
-	tilecoll WALL, FLOOR, WALL, WALL ; 34
-	tilecoll FLOOR, WALL, WALL, FLOOR ; 35
+	tilecoll WALL, CUT_TREE, WALL, FLOOR ; 32
+	tilecoll WALL, WALL, FLOOR, CUT_TREE ; 33
+	tilecoll CUT_TREE, FLOOR, WALL, WALL ; 34
+	tilecoll FLOOR, CUT_TREE, WALL, FLOOR ; 35
 	tilecoll WALL, WALL, FLOOR, WALL ; 36
 	tilecoll WALL, WALL, WALL, WALL ; 37
 	tilecoll FLOOR, FLOOR, WALL, WALL ; 38
@@ -95,7 +95,7 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 5d
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 5e
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 5f
-	tilecoll FLOOR, WALL, WALL, WALL ; 60
+	tilecoll FLOOR, WALL, CUT_TREE, WALL ; 60
 	tilecoll FLOOR, FLOOR, WALL, WALL ; 61
 	tilecoll WALL, WALL, WALL, FLOOR ; 62
 	tilecoll WALL, WALL, FLOOR, WALL ; 63

@@ -1,0 +1,11 @@
+; UndergroundPathRoute7 -> UndergroundPathRoute7Gen1  4x4 blocks
+warp ('3', '7', 'LAST_MAP', '5')
+warp ('4', '7', 'LAST_MAP', '5')
+warp ('4', '4', 'UNDERGROUND_PATH_WEST_EAST', '1')
+obj ('2', '4', 'SPRITE_MIDDLE_AGED_MAN', 'STAY', 'NONE', 'TEXT_UNDERGROUNDPATHROUTE7_MIDDLE_AGED_MAN')
+
+_UndergroundPathRoute7MiddleAgedManText::
+	text "I heard a sleepy"
+	line "#MON appeared"
+	cont "near CELADON CITY."
+	done

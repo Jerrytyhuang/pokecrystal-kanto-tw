@@ -1,0 +1,149 @@
+; Celadon Gym, Gen 1 layout (round 1): seven Yellow trainers and Erika. Gen 1 TM21 keeps its
+; number: Crystal's TM21 (Frustration). Rematch tiers ERIKA_REMATCH1..8.
+	object_const_def
+
+CeladonGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CeladonGymG1ErikaScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_ERIKA_G1
+	iftrue .Beaten
+	writetext CeladonGymG1ErikaIntroText
+	waitbutton
+	closetext
+	winlosstext CeladonGymG1ErikaWinText, 0
+	loadtrainer ERIKA, ERIKA_GEN1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_ERIKA_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_0_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_1_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_2_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_3_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_4_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_5_G1
+	setevent EVENT_BEAT_CELADON_GYM_TRAINER_6_G1
+	opentext
+	writetext CeladonGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_RAINBOWBADGE
+	writetext CeladonGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM21_ERIKA_G1
+	iffalse .GiveTM
+	writetext CeladonGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext CeladonGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext CeladonGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	ifequal 6, .Tier6
+	ifequal 5, .Tier5
+	ifequal 4, .Tier4
+	ifequal 3, .Tier3
+	ifequal 2, .Tier2
+	loadtrainer ERIKA, ERIKA_REMATCH1
+	sjump .Fight
+.Tier2:
+	loadtrainer ERIKA, ERIKA_REMATCH2
+	sjump .Fight
+.Tier3:
+	loadtrainer ERIKA, ERIKA_REMATCH3
+	sjump .Fight
+.Tier4:
+	loadtrainer ERIKA, ERIKA_REMATCH4
+	sjump .Fight
+.Tier5:
+	loadtrainer ERIKA, ERIKA_REMATCH5
+	sjump .Fight
+.Tier6:
+	loadtrainer ERIKA, ERIKA_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer ERIKA, ERIKA_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer ERIKA, ERIKA_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext CeladonGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext CeladonGymG1AdviceText
+	waitbutton
+	closetext
+	end
+
+.GiveTM:
+	verbosegiveitem TM_FRUSTRATION
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM21_ERIKA_G1
+	writetext CeladonGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext CeladonGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+TRAINER TrainerCeladonGymG1LassA LASS LASS_CELADON_GYM_G1A EVENT_BEAT_CELADON_GYM_TRAINER_0_G1: 喂！|這裡不准你進來！ || 你太/粗魯了！ || 呸！/真希望莉佳/把你打得落花流水！
+TRAINER TrainerCeladonGymG1BeautyA BEAUTY BEAUTY_CELADON_GYM_G1A EVENT_BEAT_CELADON_GYM_TRAINER_1_G1: 我正覺得無聊呢。 || 我的/妝啦！ || 草屬性寶可夢/對水屬性很強！|對岩石和地面屬性的/寶可夢也很有優勢！
+TRAINER TrainerCeladonGymG1Picnicker PICNICKER PICNICKER_CELADON_GYM_G1 EVENT_BEAT_CELADON_GYM_TRAINER_2_G1: 你該不會就是/那個偷窺狂吧？ || 嚇死/我了！ || 喔，你不是來偷看的？/這裡常有人來偷看！
+TRAINER TrainerCeladonGymG1BeautyB BEAUTY BEAUTY_CELADON_GYM_G1B EVENT_BEAT_CELADON_GYM_TRAINER_3_G1: 看看我的/草屬性寶可夢！|牠們好容易養喔！ || 不要！ || 我們道館/只用草屬性寶可夢！|我們也用牠們/來插花喔！
+TRAINER TrainerCeladonGymG1LassB LASS LASS_CELADON_GYM_G1B EVENT_BEAT_CELADON_GYM_TRAINER_4_G1: 不准帶蟲屬性或/火屬性的寶可夢/進來這裡！ || 啊！/是你！ || 我們的館主莉佳/雖然很文靜，/實力卻非常堅強！
+TRAINER TrainerCeladonGymG1BeautyC BEAUTY BEAUTY_CELADON_GYM_G1C EVENT_BEAT_CELADON_GYM_TRAINER_5_G1: 很高興認識你。/我的興趣是/培育寶可夢。 || 哎呀！/真了不起！ || 我快要去相親了，/得好好學習/怎麼有禮貌才行。
+TRAINER TrainerCeladonGymG1CooltrainerF COOLTRAINERF COOLTRAINERF_CELADON_GYM_G1 EVENT_BEAT_CELADON_GYM_TRAINER_6_G1: 歡迎來到/玉虹道館！|你可別小看/女孩子的力量！ || 哎呀！/輸了！ || 我今天沒有帶/最強的寶可夢來！|下次走著瞧！
+
+T CeladonGymG1ErikaIntroText: 你好。/天氣真好呢，/好舒服喔。|……哎呀……/我好像打瞌睡了。/歡迎光臨。|我叫莉佳，/是玉虹道館的館主。|我在教授插花的藝術。/我的寶可夢都是/草屬性的。|啊，抱歉，/我不知道你是想/向我挑戰。|好吧，/但我是不會輸的。
+T! CeladonGymG1ErikaWinText: 哎呀！/我認輸了。|你真的非常強。|我必須頒給你/彩虹徽章。
+T CeladonGymG1ReceivedBadgeText: <PLAYER>得到了/彩虹徽章！
+T CeladonGymG1BadgeInfoText: 有了彩虹徽章，/等級５０以下的/寶可夢都會聽話。|也能在對戰以外/使用怪力。|這個也請你收下。
+T CeladonGymG1TMExplanationText: 學習器２１是遷怒。|寶可夢越不親近你，/威力就越大。
+T CeladonGymG1NoRoomText: 你應該先騰出/一些空間。
+T CeladonGymG1AdviceText: 你在收集寶可夢嗎？/真令人佩服。|如果寶可夢不漂亮，/我是不會收集的。
+T CeladonGymG1RematchAskText: 你好，又見面了。|我的寶可夢/也長得更強壯了。|要再比一場嗎？
+T CeladonGymG1RematchAcceptText: 那麼，/請多指教。
+T! CeladonGymG1RematchWinText: 你果然很強呢。
+T CeladonGymG1RematchAfterText: 和你對戰/真是愉快。/歡迎隨時再來。
+
+;;TEXTS
+CeladonGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 17, CELADON_CITY, 8
+	warp_event  5, 17, CELADON_CITY, 8
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  3, SPRITE_ERIKA, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CeladonGymG1ErikaScript, -1
+	object_event  2, 11, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerCeladonGymG1LassA, -1
+	object_event  7, 10, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerCeladonGymG1BeautyA, -1
+	object_event  9,  5, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerCeladonGymG1Picnicker, -1
+	object_event  1,  5, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerCeladonGymG1BeautyB, -1
+	object_event  6,  3, SPRITE_LASS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerCeladonGymG1LassB, -1
+	object_event  3,  3, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 2, TrainerCeladonGymG1BeautyC, -1
+	object_event  5,  3, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerCeladonGymG1CooltrainerF, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

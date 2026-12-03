@@ -394,6 +394,16 @@ ErikaGroup:
 	db 46, BELLOSSOM,  SUNNY_DAY, SYNTHESIS, PETAL_DANCE, SOLARBEAM
 	db -1 ; end
 
+	; ERIKA_GEN1 (round 1, Gen 1 Celadon Gym)
+	; yellow ErikaData 1
+	db "莉佳@", TRAINERTYPE_MOVES
+	db 30, TANGELA,    CONSTRICT, BIND, MEGA_DRAIN, NO_MOVE
+	db 32, WEEPINBELL, RAZOR_LEAF, SLEEP_POWDER, STUN_SPORE, ACID
+	db 32, GLOOM,      PETAL_DANCE, STUN_SPORE, SLEEP_POWDER, ACID
+	db -1 ; end
+
+INCLUDE "data/trainers/generated/erika_rematch.asm"
+
 YoungsterGroup:
 	; YOUNGSTER (1)
 	db "JOEY@", TRAINERTYPE_NORMAL

@@ -127,3 +127,5 @@
 	tilecoll WALL, WALL, WALL, WALL ; 7d
 	tilecoll WALL, WALL, WALL, WALL ; 7e
 	tilecoll WALL, WALL, WALL, WALL ; 7f
+	tilecoll FLOOR, FLOOR, STAIRCASE, FLOOR ; 80
+	tilecoll FLOOR, STAIRCASE, FLOOR, FLOOR ; 81
