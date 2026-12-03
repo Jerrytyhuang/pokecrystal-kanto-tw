@@ -1,0 +1,12 @@
+; SSAnne3F -> SSAnne3FGen1  10x3 blocks
+warp ('0', '3', 'SS_ANNE_BOW', '1')
+warp ('19', '3', 'SS_ANNE_2F', '8')
+obj ('9', '3', 'SPRITE_SAILOR', 'WALK', 'LEFT_RIGHT', 'TEXT_SSANNE3F_SAILOR')
+
+_SSAnne3FSailorText::
+	text "Our CAPTAIN is a"
+	line "sword master!"
+
+	para "He even teaches"
+	line "CUT to #MON!"
+	done

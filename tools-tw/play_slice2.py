@@ -862,17 +862,126 @@ ROUTE3_PLAN = [
 ]
 
 
-def route3_back_to_pewter_heal():
-    """Walk back west to the Pewter Pokecenter, heal, and return to Route 3 (input only)."""
-    log(f"low HP/PP {party()[1]}/{party()[2]}: back to Pewter to heal")
-    for _ in range(4):
-        if v.loc()[0:2] == key("PEWTER_CITY"):
+ITEM_ZH = {0x11: "好傷藥", 0x12: "傷藥", 0x10: "厲害傷藥"}
+
+
+def _row_with_item(name):
+    import re as _re
+    for y, r in enumerate(p1.screen_text()):
+        if _re.search(rf"(^|[ ▶　]){name}", r):
+            return y
+    return None
+
+
+def _cursor_to_row(ty, tries=24):
+    for _ in range(tries):
+        cy, _r = p1.cursor_row()
+        if cy is None:
+            v.tick(10); continue
+        if cy == ty:
+            return True
+        v.tap("down" if ty > cy else "up", 4, 14)
+        v.tick(8)
+    return False
+
+
+def buy_items(clerk_xy, name, qty):
+    """Talk to a mart clerk, BUY `qty` of item `name` (zh), leave the menu."""
+    m0 = money()
+    x, y = clerk_xy
+    for dx, dy, face in ((2, 0, "left"), (1, 0, "left"), (0, 1, "up")):  # across the counter
+        if v.walk_to(x + dx, y + dy, timeout_repath=6) and where()[1:] == (x + dx, y + dy):
+            v.hold(face, 3); v.tick(8)
             break
-        p1.walk_off_robust("W", tries=6)
-    need(v.wait_map(*key("PEWTER_CITY"), timeout=300), f"back to pewter, at {v.loc()}")
-    v.tick(60)
-    enter_door(13, 25, "PEWTER_POKECENTER_1F")
-    heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    v.tap("a", 4, 30)
+    for _ in range(40):
+        if "買" in "".join(p1.screen_text()) and p1.cursor_row()[0] is not None:
+            break
+        v.tap("a", 3, 12)
+    need(p1.menu_select("買"), "mart: BUY")
+    p1.settle(20)
+    for _ in range(30):
+        ty = _row_with_item(name)
+        if ty is not None:
+            break
+        v.tap("down", 4, 14)
+    need(ty is not None, f"mart: {name} listed")
+    need(_cursor_to_row(ty), f"mart: cursor on {name}")
+    v.tap("a", 4, 30)
+    for _ in range(qty - 1):
+        v.tap("up", 3, 10)
+    v.tap("a", 4, 30)
+    for _ in range(40):
+        if v.yes_no_visible():
+            v.tap("a", 4, 30); break
+        v.tap("a", 3, 12)
+    for _ in range(12):
+        v.tap("b", 4, 20)
+        if p1.script_idle():
+            break
+    mash_text(tag="mart exit")
+    log(f"bought {qty} x {name}: money {m0} -> {money()}")
+    need(money() < m0, "mart: money spent")
+
+
+def use_healing_items(frac=0.6, max_uses=6):
+    """While the lead's HP < frac, use (Super) Potions from the bag through the menus."""
+    used = 0
+    while used < max_uses:
+        lv, hp, mhp, _, _ = party()
+        if hp >= mhp * frac:
+            break
+        items = dict(p1.bag_pocket(v.addr("wNumItems")))
+        pick = next((i for i in (0x12, 0x11, 0x10) if items.get(i)), None)
+        if pick is None:
+            log("no healing items left")
+            return False
+        name = ITEM_ZH[pick]
+        v.tap("start", 4, 30); p1.settle(10)
+        need(p1.menu_select("背包"), "start menu: pack")
+        p1.settle(30)
+        for _ in range(6):
+            if _row_with_item(name) is not None:
+                break
+            v.tap("right", 4, 30); p1.settle(10)
+        ty = _row_with_item(name)
+        need(ty is not None, f"bag: {name}")
+        need(_cursor_to_row(ty), f"bag cursor on {name}")
+        v.tap("a", 4, 30); p1.settle(10)
+        need(p1.menu_select("使用"), "bag: use")
+        p1.settle(40)
+        v.tap("a", 4, 60)                # first party mon
+        for _ in range(30):
+            v.tap("a", 3, 12)
+            if party()[1] > hp:
+                break
+        for _ in range(16):
+            v.tap("b", 4, 16)
+            if p1.script_idle():
+                break
+        p1.settle(20)
+        used += 1
+        log(f"used {name}: HP {hp} -> {party()[1]}/{mhp}")
+        need(party()[1] > hp, f"{name} restored HP")
+    return True
+
+
+def play_slice2_allow_loss(on):
+    global ALLOW_LOSS
+    ALLOW_LOSS = on
+
+
+def route3_whiteout_recover():
+    """Lost on Route 3 (one Pikachu vs eight trainers): the whiteout puts us in the Pewter
+    Pokecenter healed; walk back to Route 3 (input only). Beaten trainers stay beaten."""
+    log(f"whited out on Route 3: recovering from the Pewter Pokecenter")
+    for _ in range(40):
+        if v.loc()[0:2] == key("PEWTER_POKECENTER_1F") and p1.script_idle():
+            break
+        mash_text(max_frames=300, tag="whiteout")
+    need(v.loc()[0:2] == key("PEWTER_POKECENTER_1F"), f"whiteout -> Pewter Pokecenter, at {v.loc()}")
+    STATS["whiteouts"] = STATS.get("whiteouts", 0) + 1
+    exit_bottom("PEWTER_CITY")
     v.walk_to(34, 17)
     push_until_map("right", "ROUTE_3", tries=10)
     need(v.wait_map(*key("ROUTE_3"), timeout=600), f"route 3 again, at {v.loc()}")
@@ -890,6 +999,10 @@ def seg2_route3():
     v.tick(60)
     enter_door(13, 25, "PEWTER_POKECENTER_1F")
     heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+    # Super Potions for Route 3 / Mt. Moon (one Pikachu, no Pokecenter until Cerulean)
+    enter_door(23, 17, "PEWTER_MART")
+    buy_items((1, 3), "好傷藥", 6)
+    exit_bottom("PEWTER_CITY")
     v.walk_to(34, 17)
     push_until_map("right", "ROUTE_3", tries=10)
     need(v.wait_map(*key("ROUTE_3"), timeout=600), f"route 3, at {v.loc()}")
@@ -897,10 +1010,16 @@ def seg2_route3():
     v.shot("s3_route3_arrive")
     nlog0 = len(STATS.get("trainer_log", []))
     for x, y, ev, n, mon, lvl in ROUTE3_PLAN:
-        if need_heal(0.5):
-            route3_back_to_pewter_heal()
+        use_healing_items(0.5)
         for _try in range(3):
-            ok = interact(x, y, tag=f"route3 trainer {x},{y}")
+            try:
+                play_slice2_allow_loss(True)
+                ok = interact(x, y, tag=f"route3 trainer {x},{y}")
+            except Fainted:
+                ok = False
+                route3_whiteout_recover()
+            finally:
+                play_slice2_allow_loss(False)
             if p1.event_set(ev):
                 break
             log(f"route 3 trainer {(x, y)} not beaten yet (try {_try}), at {where()}")
@@ -916,6 +1035,7 @@ def seg2_route3():
     interact(53, 3, tag="route3 nerd")
     v.shot("s3_route3_nerd")
     interact(49, 13, tag="route3 sign")
+    use_healing_items(0.8)
     save("s20_route3_done")
     # Mt. Moon and Route 4 moved to play_round1.py (seg3_mtmoon, seg3_route4)
 

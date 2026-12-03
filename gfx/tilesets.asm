@@ -397,3 +397,33 @@ INCBIN "data/tilesets/gen1_house_metatiles.bin"
 
 TilesetGen1HouseColl::
 INCLUDE "data/tilesets/gen1_house_collision.asm"
+
+
+SECTION "Gen1 Kanto Tilesets 3", ROMX
+
+TilesetGen1ShipGFX::
+INCBIN "gfx/tilesets/gen1_ship.2bpp.lz"
+
+TilesetGen1ShipMeta::
+INCBIN "data/tilesets/gen1_ship_metatiles.bin"
+
+TilesetGen1ShipColl::
+INCLUDE "data/tilesets/gen1_ship_collision.asm"
+
+TilesetGen1ShipPortGFX::
+INCBIN "gfx/tilesets/gen1_ship_port.2bpp.lz"
+
+TilesetGen1ShipPortMeta::
+INCBIN "data/tilesets/gen1_ship_port_metatiles.bin"
+
+TilesetGen1ShipPortColl::
+INCLUDE "data/tilesets/gen1_ship_port_collision.asm"
+
+TilesetGen1InteriorGFX::
+INCBIN "gfx/tilesets/gen1_interior.2bpp.lz"
+
+TilesetGen1InteriorMeta::
+INCBIN "data/tilesets/gen1_interior_metatiles.bin"
+
+TilesetGen1InteriorColl::
+INCLUDE "data/tilesets/gen1_interior_collision.asm"

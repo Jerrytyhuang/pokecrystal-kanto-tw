@@ -43,16 +43,21 @@ InitFollowerPikachu::
 	ld [hl], a
 	pop hl
 
-	ld a, c
-	ldh [hMapObjectIndex], a
-	push bc
-	call UnmaskObject
-	; If it has no object struct yet, try to load one (after sprites init).
+	; Unmask it and make sure it has an object struct. (UnmaskObject returns hl at
+	; wObjectMasks, so the struct id must be read from the map object first; an
+	; object masked by EVENT_HIDE_FOLLOWER_PIKACHU or out of view at map load has none.)
 	ld a, [hl] ; MAPOBJECT_OBJECT_STRUCT_ID
+	push bc
 	cp -1
 	jr nz, .loaded
-	farcall CopyObjectStruct
+	ld a, c
+	call UnmaskCopyMapObjectStruct
+	jr .follow
 .loaded
+	ld a, c
+	ldh [hMapObjectIndex], a
+	call UnmaskObject
+.follow
 	pop bc
 	ld b, PLAYER
 	; c = map object index

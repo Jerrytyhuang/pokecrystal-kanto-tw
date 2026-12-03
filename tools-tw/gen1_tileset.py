@@ -39,6 +39,14 @@ TILESETS = {
                   grass=None, water=[], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="house"),
     "cavern": dict(png="cavern", coll=[0x05, 0x15, 0x18, 0x1a, 0x20, 0x21, 0x22, 0x2a, 0x2d, 0x30],
                    grass=None, water=[0x14], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="cavern"),
+    "underground": dict(png="underground", coll=[0x0b, 0x0c, 0x13, 0x15, 0x18],
+                        grass=None, water=[], doors=[], counters=[], warps=[0x13], ledges={}, cut=[], pal="underground"),
+    "ship": dict(png="ship", coll=[0x04, 0x0d, 0x17, 0x1d, 0x1e, 0x23, 0x34, 0x37, 0x39, 0x4a],
+                 grass=None, water=[0x14], doors=[0x1e], counters=[], warps=[0x37, 0x39, 0x1e, 0x4a], ledges={}, cut=[], pal="ship"),
+    "ship_port": dict(png="ship_port", coll=[0x0a, 0x1a, 0x32, 0x3b],
+                      grass=None, water=[0x14], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="ship_port"),
+    "interior": dict(png="interior", coll=[0x04, 0x0f, 0x15, 0x1f, 0x3b, 0x45, 0x47, 0x55, 0x56],
+                     grass=None, water=[], doors=[0x04, 0x15], counters=[], warps=[0x15, 0x55, 0x04], ledges={}, cut=[], pal="interior"),
 }
 
 

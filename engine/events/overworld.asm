@@ -50,7 +50,7 @@ CheckEngineFlag:
 CheckBadge:
 ; Check engine flag a (ENGINE_ZEPHYRBADGE thru ENGINE_EARTHBADGE)
 ; Display "Badge required" text and return carry if the badge is not owned
-	call CheckEngineFlag
+	call CheckFieldMoveBadgeFlag
 	ret nc
 	ld hl, .BadgeRequiredText
 	call MenuTextboxBackup ; push text to queue
@@ -60,6 +60,32 @@ CheckBadge:
 .BadgeRequiredText:
 	text_far _BadgeRequiredText
 	text_end
+
+CheckFieldMoveBadgeFlag:
+; CheckEngineFlag de, but in Kanto rounds 1-2 (Gen 1 era) the field moves use Gen 1's
+; Kanto badges: Flash=Boulder, Cut=Cascade, Fly=Thunder, Strength=Rainbow, Surf=Soul.
+	ld a, [wKantoEra]
+	cp KANTO_ERA_GSC
+	jp nc, CheckEngineFlag
+	ld hl, .Era1Badges
+.loop
+	ld a, [hli]
+	cp -1
+	jp z, CheckEngineFlag
+	cp e
+	ld a, [hli]
+	jr nz, .loop
+	ld e, a
+	ld d, 0
+	jp CheckEngineFlag
+
+.Era1Badges:
+	db ENGINE_ZEPHYRBADGE, ENGINE_BOULDERBADGE
+	db ENGINE_HIVEBADGE,   ENGINE_CASCADEBADGE
+	db ENGINE_STORMBADGE,  ENGINE_THUNDERBADGE
+	db ENGINE_PLAINBADGE,  ENGINE_RAINBOWBADGE
+	db ENGINE_FOGBADGE,    ENGINE_SOULBADGE
+	db -1
 
 CheckPartyMove:
 ; Check if a monster in your party has move d.
@@ -503,7 +529,7 @@ TrySurfOW::
 	jr c, .quit
 
 	ld de, ENGINE_FOGBADGE
-	call CheckEngineFlag
+	call CheckFieldMoveBadgeFlag
 	jr c, .quit
 
 	ld d, SURF
@@ -1059,7 +1085,7 @@ TryStrengthOW:
 	jr c, .nope
 
 	ld de, ENGINE_PLAINBADGE
-	call CheckEngineFlag
+	call CheckFieldMoveBadgeFlag
 	jr c, .nope
 
 	ld hl, wBikeFlags
@@ -1764,7 +1790,7 @@ TryCutOW::
 	jr c, .cant_cut
 
 	ld de, ENGINE_HIVEBADGE
-	call CheckEngineFlag
+	call CheckFieldMoveBadgeFlag
 	jr c, .cant_cut
 
 	ld a, BANK(AskCutScript)

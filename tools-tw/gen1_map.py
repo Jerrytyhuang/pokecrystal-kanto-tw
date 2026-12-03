@@ -37,6 +37,23 @@ MAPS = {
     "Route25": ("Route25Gen1", "overworld", "outdoor"),
     "CeruleanGym": ("CeruleanGymGen1", "gym", "edges"),
     "CeruleanTrashedHouse": ("CeruleanTrashedHouseGen1", "house", "edges"),
+    # segment 2: Vermilion
+    "Route5": ("Route5Gen1", "overworld", "outdoor"),
+    "Route6": ("Route6Gen1", "overworld", "outdoor"),
+    "VermilionCity": ("VermilionCityGen1", "overworld", "outdoor"),
+    "VermilionGym": ("VermilionGymGen1", "gym", "edges"),
+    "VermilionDock": ("VermilionDockGen1", "ship_port", "edges"),
+    "SSAnne1F": ("SSAnne1FGen1", "ship", "edges"),
+    "SSAnne2F": ("SSAnne2FGen1", "ship", "edges"),
+    "SSAnne3F": ("SSAnne3FGen1", "ship", "edges"),
+    "SSAnneB1F": ("SSAnneB1FGen1", "ship", "edges"),
+    "SSAnneBow": ("SSAnneBowGen1", "ship", "edges"),
+    "SSAnneKitchen": ("SSAnneKitchenGen1", "ship", "edges"),
+    "SSAnneCaptainsRoom": ("SSAnneCaptainsRoomGen1", "ship", "edges"),
+    "SSAnne1FRooms": ("SSAnne1FRoomsGen1", "ship", "edges"),
+    "SSAnne2FRooms": ("SSAnne2FRoomsGen1", "ship", "edges"),
+    "SSAnneB1FRooms": ("SSAnneB1FRoomsGen1", "ship", "edges"),
+    "PokemonFanClub": ("VermilionFanClubGen1", "interior", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 
@@ -73,7 +90,8 @@ def main():
     clone_idx = {}
     plans = {}
     for g1, (label, ts, kind) in MAPS.items():
-        w, h = dims[const_of(g1)]
+        norm = {c.replace('_', ''): c for c in dims}
+        w, h = dims[norm[g1.upper()]]
         blk = bytearray((Y / "maps" / f"{g1}.blk").read_bytes())
         assert len(blk) == w * h, (g1, len(blk), w, h)
         warps, bgs, objs = parse_objects(g1)

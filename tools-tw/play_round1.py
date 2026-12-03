@@ -57,6 +57,7 @@ def battles_since(n):
 def fight_trainer(x, y, const, flag, tag):
     """Talk to / get spotted by a trainer; assert its party is Yellow's."""
     for attempt in range(3):
+        s2.use_healing_items(0.5)
         n = len(STATS.get("trainer_log", []))
         interact(x, y, tag=tag)
         got = battles_since(n)
@@ -202,6 +203,7 @@ def seg3_route4():
 def scripted_battle(trigger, flag, const=None, want=None, tag="scripted", allow_loss=False):
     """Run `trigger()` (input that starts a scripted encounter), then mash text/fight until
     `flag` is set. Asserts the first battle's party is Yellow's."""
+    s2.use_healing_items(0.6)
     n = len(STATS.get("trainer_log", []))
     trigger()
     for _ in range(300):

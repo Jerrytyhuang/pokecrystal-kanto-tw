@@ -1,0 +1,13 @@
+; Route5 -> Route5Gen1  10x18 blocks
+warp ('10', '29', 'ROUTE_5_GATE', '3')
+warp ('9', '29', 'ROUTE_5_GATE', '3')
+warp ('10', '33', 'ROUTE_5_GATE', '1')
+warp ('17', '27', 'UNDERGROUND_PATH_ROUTE_5', '1')
+warp ('10', '21', 'DAYCARE', '1')
+bg ('17', '29', 'TEXT_ROUTE5_UNDERGROUND_PATH_SIGN')
+
+_Route5UndergroundPathSignText::
+	text "UNDERGROUND PATH"
+	line "CERULEAN CITY -"
+	cont "VERMILION CITY"
+	done

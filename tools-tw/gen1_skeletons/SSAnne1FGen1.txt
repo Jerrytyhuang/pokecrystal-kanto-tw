@@ -1,0 +1,36 @@
+; SSAnne1F -> SSAnne1FGen1  20x9 blocks
+warp ('26', '0', 'VERMILION_DOCK', '2')
+warp ('27', '0', 'VERMILION_DOCK', '2')
+warp ('31', '8', 'SS_ANNE_1F_ROOMS', '1')
+warp ('23', '8', 'SS_ANNE_1F_ROOMS', '2')
+warp ('19', '8', 'SS_ANNE_1F_ROOMS', '3')
+warp ('15', '8', 'SS_ANNE_1F_ROOMS', '4')
+warp ('11', '8', 'SS_ANNE_1F_ROOMS', '5')
+warp ('7', '8', 'SS_ANNE_1F_ROOMS', '6')
+warp ('2', '6', 'SS_ANNE_2F', '7')
+warp ('37', '15', 'SS_ANNE_B1F', '6')
+warp ('3', '16', 'SS_ANNE_KITCHEN', '1')
+obj ('12', '6', 'SPRITE_WAITER', 'WALK', 'LEFT_RIGHT', 'TEXT_SSANNE1F_WAITER')
+obj ('27', '5', 'SPRITE_SAILOR', 'STAY', 'NONE', 'TEXT_SSANNE1F_SAILOR')
+
+_SSAnne1FWaiterText::
+	text "Bonjour!"
+	line "I am le waiter on"
+	cont "this ship!"
+
+	para "I will be happy"
+	line "to serve you any-"
+	cont "thing you please!"
+
+	para "Ah! Le strong"
+	line "silent type!"
+	done
+
+_SSAnne1FSailorText::
+	text "The passengers"
+	line "are restless!"
+
+	para "You might be"
+	line "challenged by the"
+	cont "more bored ones!"
+	done

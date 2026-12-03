@@ -1,0 +1,7 @@
+; VermilionDock -> VermilionDockGen1  14x6 blocks
+warp ('14', '0', 'LAST_MAP', '6')
+warp ('14', '2', 'SS_ANNE_1F', '2')
+
+_VermilionDockUnusedText::
+	text_start
+	done

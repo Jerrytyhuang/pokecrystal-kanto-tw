@@ -1,0 +1,76 @@
+; SSAnne2F -> SSAnne2FGen1  20x9 blocks
+warp ('9', '11', 'SS_ANNE_2F_ROOMS', '1')
+warp ('13', '11', 'SS_ANNE_2F_ROOMS', '3')
+warp ('17', '11', 'SS_ANNE_2F_ROOMS', '5')
+warp ('21', '11', 'SS_ANNE_2F_ROOMS', '7')
+warp ('25', '11', 'SS_ANNE_2F_ROOMS', '9')
+warp ('29', '11', 'SS_ANNE_2F_ROOMS', '11')
+warp ('2', '4', 'SS_ANNE_1F', '9')
+warp ('2', '12', 'SS_ANNE_3F', '2')
+warp ('36', '4', 'SS_ANNE_CAPTAINS_ROOM', '1')
+obj ('3', '7', 'SPRITE_WAITER', 'WALK', 'UP_DOWN', 'TEXT_SSANNE2F_WAITER')
+obj ('36', '4', 'SPRITE_BLUE', 'STAY', 'DOWN', 'TEXT_SSANNE2F_RIVAL', 'OPP_RIVAL1', '1')
+
+_SSAnne2FWaiterText::
+	text "This ship, she is"
+	line "a luxury liner"
+	cont "for trainers!"
+
+	para "At every port, we"
+	line "hold parties with"
+	cont "invited trainers!"
+	done
+
+_SSAnne2FRivalText::
+	text "<RIVAL>: Bonjour!"
+	line "<PLAYER>!"
+
+	para "Imagine seeing"
+	line "you here!"
+
+	para "<PLAYER>, were you"
+	line "really invited?"
+
+	para "So how's your"
+	line "#DEX coming?"
+
+	para "I already caught"
+	line "40 kinds, pal!"
+
+	para "Different kinds"
+	line "are everywhere!"
+
+	para "Crawl around in"
+	line "grassy areas!"
+	done
+
+_SSAnne2FRivalDefeatedText::
+	text "Humph!"
+
+	para "At least you're"
+	line "raising your"
+	cont "#MON!"
+	prompt
+
+_SSAnne2FRivalVictoryText::
+	text "<PLAYER>! What are"
+	line "you, seasick?"
+
+	para "You should shape"
+	line "up, pal!"
+	prompt
+
+_SSAnne2FRivalCutMasterText::
+	text "<RIVAL>: I heard"
+	line "there was a CUT"
+	cont "master on board."
+
+	para "But, he was just a"
+	line "seasick, old man!"
+
+	para "But, CUT itself is"
+	line "really useful!"
+
+	para "You should go see"
+	line "him! Smell ya!"
+	done

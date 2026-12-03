@@ -1,0 +1,137 @@
+; SSAnneB1FRooms -> SSAnneB1FRoomsGen1  12x8 blocks
+warp ('2', '5', 'SS_ANNE_B1F', '5')
+warp ('3', '5', 'SS_ANNE_B1F', '5')
+warp ('12', '5', 'SS_ANNE_B1F', '4')
+warp ('13', '5', 'SS_ANNE_B1F', '4')
+warp ('22', '5', 'SS_ANNE_B1F', '3')
+warp ('23', '5', 'SS_ANNE_B1F', '3')
+warp ('2', '15', 'SS_ANNE_B1F', '2')
+warp ('3', '15', 'SS_ANNE_B1F', '2')
+warp ('12', '15', 'SS_ANNE_B1F', '1')
+warp ('13', '15', 'SS_ANNE_B1F', '1')
+obj ('0', '13', 'SPRITE_SAILOR', 'STAY', 'DOWN', 'TEXT_SSANNEB1FROOMS_SAILOR1', 'OPP_SAILOR', '3')
+obj ('2', '11', 'SPRITE_SAILOR', 'STAY', 'DOWN', 'TEXT_SSANNEB1FROOMS_SAILOR2', 'OPP_SAILOR', '4')
+obj ('12', '3', 'SPRITE_SAILOR', 'STAY', 'LEFT', 'TEXT_SSANNEB1FROOMS_SAILOR3', 'OPP_SAILOR', '5')
+obj ('22', '2', 'SPRITE_SAILOR', 'STAY', 'DOWN', 'TEXT_SSANNEB1FROOMS_SAILOR4', 'OPP_SAILOR', '6')
+obj ('0', '2', 'SPRITE_SAILOR', 'STAY', 'RIGHT', 'TEXT_SSANNEB1FROOMS_SAILOR5', 'OPP_SAILOR', '7')
+obj ('0', '4', 'SPRITE_FISHER', 'STAY', 'RIGHT', 'TEXT_SSANNEB1FROOMS_FISHER', 'OPP_FISHER', '2')
+obj ('10', '13', 'SPRITE_SUPER_NERD', 'STAY', 'RIGHT', 'TEXT_SSANNEB1FROOMS_SUPER_NERD')
+obj ('11', '12', 'SPRITE_MONSTER', 'STAY', 'NONE', 'TEXT_SSANNEB1FROOMS_MACHOKE')
+obj ('20', '2', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SSANNEB1FROOMS_ETHER', 'ETHER')
+obj ('10', '2', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SSANNEB1FROOMS_TM_REST', 'TM_REST')
+obj ('12', '11', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SSANNEB1FROOMS_MAX_POTION', 'MAX_POTION')
+
+_SSAnneB1FRoomsMachokeText::
+	text "MACHOKE: Gwoh!"
+	line "Goggoh!@"
+	text_end
+
+_SSAnneB1FRoomsSailor1BattleText::
+	text "You know what they"
+	line "say about sailors"
+	cont "and fighting!"
+	done
+
+_SSAnneB1FRoomsSailor1EndBattleText::
+	text "Right!"
+	line "Good fight, mate!"
+	prompt
+
+_SSAnneB1FRoomsSailor1AfterBattleText::
+	text "Haha! Want to be"
+	line "a sailor, mate?"
+	done
+
+_SSAnneB1FRoomsSailor2BattleText::
+	text "My sailor's pride"
+	line "is at stake!"
+	done
+
+_SSAnneB1FRoomsSailor2EndBattleText::
+	text "Your"
+	line "spirit sank me!"
+	prompt
+
+_SSAnneB1FRoomsSailor2AfterBattleText::
+	text "Did you see the"
+	line "FISHING GURU in"
+	cont "VERMILION CITY?"
+	done
+
+_SSAnneB1FRoomsSailor3BattleText::
+	text "Us sailors have"
+	line "#MON too!"
+	done
+
+_SSAnneB1FRoomsSailor3EndBattleText::
+	text "OK, "
+	line "you're not bad."
+	prompt
+
+_SSAnneB1FRoomsSailor3AfterBattleText::
+	text "We caught all our"
+	line "#MON while"
+	cont "out at sea!"
+	done
+
+_SSAnneB1FRoomsSailor4BattleText::
+	text "I like feisty"
+	line "kids like you!@"
+	text_end
+
+_SSAnneB1FRoomsSailor4EndBattleText::
+	text "Argh!"
+	line "Lost it!"
+	prompt
+
+_SSAnneB1FRoomsSailor4AfterBattleText::
+	text "Sea #MON live"
+	line "in deep water."
+	cont "You'll need a ROD!"
+	done
+
+_SSAnneB1FRoomsSailor5BattleText::
+	text "Matey, you're"
+	line "walking the plank"
+	cont "if you lose!"
+	done
+
+_SSAnneB1FRoomsSailor5EndBattleText::
+	text "Argh!"
+	line "Beaten by a kid!"
+	prompt
+
+_SSAnneB1FRoomsSailor5AfterBattleText::
+	text "Jellyfish some-"
+	line "times drift into"
+	cont "the ship."
+	done
+
+_SSAnneB1FRoomsFisherBattleText::
+	text "Hello stranger!"
+	line "Stop and chat!"
+
+	para "All my #MON"
+	line "are from the sea!"
+	done
+
+_SSAnneB1FRoomsFisherEndBattleText::
+	text "Darn!"
+	line "I let that one"
+	cont "get away!"
+	prompt
+
+_SSAnneB1FRoomsFisherAfterBattleText::
+	text "I was going to"
+	line "make you my"
+	cont "assistant too!"
+	done
+
+_SSAnneB1FRoomsSuperNerdText::
+	text "My buddy, MACHOKE,"
+	line "is super strong!"
+
+	para "He has enough"
+	line "STRENGTH to move"
+	cont "big rocks!"
+	done

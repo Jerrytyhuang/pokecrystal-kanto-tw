@@ -56,4 +56,7 @@ Tilesets::
 	tileset TilesetGen1Gym
 	tileset TilesetGen1Cavern
 	tileset TilesetGen1House
+	tileset TilesetGen1Ship
+	tileset TilesetGen1ShipPort
+	tileset TilesetGen1Interior
 	assert_table_length NUM_TILESETS + 1

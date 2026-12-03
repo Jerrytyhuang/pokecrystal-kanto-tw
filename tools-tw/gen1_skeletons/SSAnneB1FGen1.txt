@@ -1,0 +1,8 @@
+; SSAnneB1F -> SSAnneB1FGen1  15x4 blocks
+warp ('23', '3', 'SS_ANNE_B1F_ROOMS', '9')
+warp ('19', '3', 'SS_ANNE_B1F_ROOMS', '7')
+warp ('15', '3', 'SS_ANNE_B1F_ROOMS', '5')
+warp ('11', '3', 'SS_ANNE_B1F_ROOMS', '3')
+warp ('7', '3', 'SS_ANNE_B1F_ROOMS', '1')
+warp ('27', '5', 'SS_ANNE_1F', '10')
+
