@@ -1,0 +1,47 @@
+; Route11 -> Route11Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route11Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute11G1A POKEFANM POKEFANM_R11_G1A EVENT_BEAT_R11_TRAINER_0_G1: 不管輸贏/還是平手！ || 唉呀！/運氣不好！ || 寶可夢就是人生！/活著就是賭博！
+TRAINER TrainerRoute11G1B POKEFANM POKEFANM_R11_G1B EVENT_BEAT_R11_TRAINER_1_G1: 比賽！/我永遠/玩不膩！ || 我本來/有機會的！ || 在寶可夢的世界/可不能當膽小鬼！
+TRAINER TrainerRoute11G1C YOUNGSTER YOUNGSTER_R11_G1C EVENT_BEAT_R11_TRAINER_2_G1: 來吧，/不准作弊喔！ || 咦？/不對吧！ || 我盡力了！/沒有遺憾！
+TRAINER TrainerRoute11G1D SUPER_NERD SUPER_NERD_R11_G1D EVENT_BEAT_R11_TRAINER_3_G1: 小心！/我正在/鋪電線！ || 被電到/了！ || 幫忙宣傳/節約能源喔！
+TRAINER TrainerRoute11G1E YOUNGSTER YOUNGSTER_R11_G1E EVENT_BEAT_R11_TRAINER_4_G1: 我剛成為/訓練家！不過，/我覺得我能贏！ || 我的寶可夢/不行了！ || 你想怎樣？/別理我啦！
+TRAINER TrainerRoute11G1F POKEFANM POKEFANM_R11_G1F EVENT_BEAT_R11_TRAINER_5_G1: 哇哈哈！/我從來沒輸過！ || 我第一次/輸了！ || 只是運氣！/純粹是運氣！
+TRAINER TrainerRoute11G1G POKEFANM POKEFANM_R11_G1G EVENT_BEAT_R11_TRAINER_6_G1: 我從來/沒贏過…… || 我早就/料到了…… || 只是運氣。/純粹是運氣。
+TRAINER TrainerRoute11G1H YOUNGSTER YOUNGSTER_R11_G1H EVENT_BEAT_R11_TRAINER_7_G1: 我是班上/最強的！ || 可惡！/我得讓寶可夢/變得更強！ || 有隻胖胖的/寶可夢會從/山上下來。|如果抓得到，/牠可是很強的。
+TRAINER TrainerRoute11G1I SUPER_NERD SUPER_NERD_R11_G1I EVENT_BEAT_R11_TRAINER_8_G1: 小心/高壓電！ || 哇！/你真有電！ || 好啦，/我得回去工作了。
+TRAINER TrainerRoute11G1J YOUNGSTER YOUNGSTER_R11_G1J EVENT_BEAT_R11_TRAINER_9_G1: 我的寶可夢/應該準備好了！ || 太強了，/我還太嫩了！ || 我還是去找/更強的寶可夢吧！
+SIGN Route11G1DiglettsCaveSign: 地鼠洞穴
+
+;;TEXTS
+Route11Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 49,  8, ROUTE_11_GATE_1F_G1, 1
+	warp_event 49,  9, ROUTE_11_GATE_1F_G1, 1
+	warp_event 58,  8, ROUTE_11_GATE_1F_G1, 3
+	warp_event 58,  9, ROUTE_11_GATE_1F_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  5, BGEVENT_READ, Route11G1DiglettsCaveSign
+
+	def_object_events
+	object_event 10, 14, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute11G1A, -1
+	object_event 26,  9, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute11G1B, -1
+	object_event 13,  5, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute11G1C, -1
+	object_event 36, 11, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute11G1D, -1
+	object_event 22,  4, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute11G1E, -1
+	object_event 45,  7, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute11G1F, -1
+	object_event 33,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute11G1G, -1
+	object_event 43,  5, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute11G1H, -1
+	object_event 45, 16, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute11G1I, -1
+	object_event 22, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute11G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1227,4 +1227,70 @@ PokemonTower6FGen1_Blocks:
 
 PokemonTower7FGen1_Blocks:
 	INCBIN "maps/gen1/PokemonTower7FGen1.blk"
+
+Route11Gen1_Blocks:
+	INCBIN "maps/gen1/Route11Gen1.blk"
+
+Route11Gate1FGen1_Blocks:
+	INCBIN "maps/gen1/Route11Gate1FGen1.blk"
+
+Route11Gate2FGen1_Blocks:
+	INCBIN "maps/gen1/Route11Gate2FGen1.blk"
+
+Route12Gen1_Blocks:
+	INCBIN "maps/gen1/Route12Gen1.blk"
+
+Route12Gate1FGen1_Blocks:
+	INCBIN "maps/gen1/Route12Gate1FGen1.blk"
+
+Route12Gate2FGen1_Blocks:
+	INCBIN "maps/gen1/Route12Gate2FGen1.blk"
+
+Route13Gen1_Blocks:
+	INCBIN "maps/gen1/Route13Gen1.blk"
+
+Route14Gen1_Blocks:
+	INCBIN "maps/gen1/Route14Gen1.blk"
+
+Route15Gen1_Blocks:
+	INCBIN "maps/gen1/Route15Gen1.blk"
+
+Route15Gate1FGen1_Blocks:
+	INCBIN "maps/gen1/Route15Gate1FGen1.blk"
+
+Route15Gate2FGen1_Blocks:
+	INCBIN "maps/gen1/Route15Gate2FGen1.blk"
+
+FuchsiaCityGen1_Blocks:
+	INCBIN "maps/gen1/FuchsiaCityGen1.blk"
+
+FuchsiaGymGen1_Blocks:
+	INCBIN "maps/gen1/FuchsiaGymGen1.blk"
+
+SafariZoneGateGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneGateGen1.blk"
+
+SafariZoneCenterGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneCenterGen1.blk"
+
+SafariZoneCenterRestHouseGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneCenterRestHouseGen1.blk"
+
+SafariZoneEastGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneEastGen1.blk"
+
+SafariZoneEastRestHouseGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneEastRestHouseGen1.blk"
+
+SafariZoneNorthGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneNorthGen1.blk"
+
+SafariZoneNorthRestHouseGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneNorthRestHouseGen1.blk"
+
+SafariZoneWestGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneWestGen1.blk"
+
+SafariZoneWestRestHouseGen1_Blocks:
+	INCBIN "maps/gen1/SafariZoneWestRestHouseGen1.blk"
 ; r1maps end

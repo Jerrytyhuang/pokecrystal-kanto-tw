@@ -314,6 +314,8 @@ ENDM
 	map_const SS_ANNE_1F_ROOMS_G1, 12, 8 ; round 1 only
 	map_const SS_ANNE_2F_ROOMS_G1, 12, 8 ; round 1 only
 	map_const SS_ANNE_B1F_ROOMS_G1, 12, 8 ; round 1 only
+	map_const ROUTE_11_GATE_1F_G1, 4, 5 ; round 1 only
+	map_const ROUTE_11_GATE_2F_G1, 4, 4 ; round 1 only
 	; r1maps end
 	endgroup
 
@@ -379,6 +381,21 @@ ENDM
 	map_const FUCHSIA_POKECENTER_2F_BETA,                   8,  4 ; 11
 	map_const SAFARI_ZONE_WARDENS_HOME,                     5,  4 ; 12
 	map_const ROUTE_15_FUCHSIA_GATE,                        5,  4 ; 13
+	; r1maps begin FUCHSIA
+	map_const ROUTE_15_GATE_1F_G1, 4, 5 ; round 1 only
+	map_const ROUTE_15_GATE_2F_G1, 4, 4 ; round 1 only
+	map_const FUCHSIA_GOOD_ROD_HOUSE_G1, 4, 4 ; round 1 only
+	map_const SAFARI_ZONE_GATE_G1, 4, 3 ; round 1 only
+	map_const SAFARI_ZONE_CENTER_G1, 15, 13 ; round 1 only
+	map_const SAFARI_ZONE_CENTER_REST_HOUSE_G1, 4, 4 ; round 1 only
+	map_const SAFARI_ZONE_EAST_G1, 15, 13 ; round 1 only
+	map_const SAFARI_ZONE_EAST_REST_HOUSE_G1, 4, 4 ; round 1 only
+	map_const SAFARI_ZONE_NORTH_G1, 20, 18 ; round 1 only
+	map_const SAFARI_ZONE_NORTH_REST_HOUSE_G1, 4, 4 ; round 1 only
+	map_const SAFARI_ZONE_WEST_G1, 15, 13 ; round 1 only
+	map_const SAFARI_ZONE_WEST_REST_HOUSE_G1, 4, 4 ; round 1 only
+	map_const SAFARI_ZONE_SECRET_HOUSE_G1, 4, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup LAVENDER                                             ; 18
@@ -405,6 +422,8 @@ ENDM
 	map_const POKEMON_TOWER_5F_G1, 10, 9 ; round 1 only
 	map_const POKEMON_TOWER_6F_G1, 10, 9 ; round 1 only
 	map_const POKEMON_TOWER_7F_G1, 10, 9 ; round 1 only
+	map_const ROUTE_12_GATE_1F_G1, 5, 4 ; round 1 only
+	map_const ROUTE_12_GATE_2F_G1, 4, 4 ; round 1 only
 	; r1maps end
 	endgroup
 
@@ -618,4 +637,16 @@ ENDM
 	era_variant_const CELADON_GYM_GEN1, CELADON_GYM, 5, 9
 	era_variant_const GAME_CORNER_GEN1, CELADON_GAME_CORNER, 10, 9
 	era_variant_const CELADON_CAFE_ERA1, CELADON_CAFE, 6, 4
+	era_variant_const ROUTE_11_GEN1, ROUTE_11, 30, 9
+	era_variant_const ROUTE_12_GEN1, ROUTE_12, 10, 54
+	era_variant_const ROUTE_12_SUPER_ROD_HOUSE_ERA1, ROUTE_12_SUPER_ROD_HOUSE, 4, 4
+	era_variant_const ROUTE_13_GEN1, ROUTE_13, 30, 9
+	era_variant_const ROUTE_14_GEN1, ROUTE_14, 10, 27
+	era_variant_const ROUTE_15_GEN1, ROUTE_15, 30, 9
+	era_variant_const FUCHSIA_CITY_GEN1, FUCHSIA_CITY, 20, 18
+	era_variant_const FUCHSIA_GYM_GEN1, FUCHSIA_GYM, 5, 9
+	era_variant_const FUCHSIA_MART_ERA1, FUCHSIA_MART, 6, 4
+	era_variant_const FUCHSIA_BILL_HOUSE_ERA1, BILLS_OLDER_SISTERS_HOUSE, 4, 4
+	era_variant_const SAFARI_OFFICE_ERA1, SAFARI_ZONE_MAIN_OFFICE, 4, 4
+	era_variant_const WARDENS_HOUSE_ERA1, SAFARI_ZONE_WARDENS_HOME, 5, 4
 ; r1maps end

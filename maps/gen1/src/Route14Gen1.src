@@ -1,0 +1,43 @@
+; Route14 -> Route14Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route14Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute14G1A BIRD_KEEPER BIRD_KEEPER_R14_G1A EVENT_BEAT_R14_TRAINER_0_G1: 要用招式學習器/教寶可夢/好招式！ || 不夠/好！ || 你有秘傳學習器/吧？寶可夢/永遠忘不了那些招式。
+TRAINER TrainerRoute14G1B BIRD_KEEPER BIRD_KEEPER_R14_G1B EVENT_BEAT_R14_TRAINER_1_G1: 我的鳥寶可夢/應該準備好/戰鬥了。 || 還沒/準備好！ || 牠們得學會/更好的招式。
+TRAINER TrainerRoute14G1C BIRD_KEEPER BIRD_KEEPER_R14_G1C EVENT_BEAT_R14_TRAINER_2_G1: 玉虹市有在賣/招式學習器！/不過，有秘傳/學習器的人很少！ || 啊，/真倒楣！ || 教寶可夢跟自己/同屬性的招式，/威力會更強。
+TRAINER TrainerRoute14G1D BIRD_KEEPER BIRD_KEEPER_R14_G1D EVENT_BEAT_R14_TRAINER_3_G1: 你有教你的/鳥寶可夢/飛翔嗎？ || 被/打下來了！ || 鳥寶可夢是/我的真愛！
+TRAINER TrainerRoute14G1E BIRD_KEEPER BIRD_KEEPER_R14_G1E EVENT_BEAT_R14_TRAINER_4_G1: 你聽說過/傳說中的/寶可夢嗎？ || 為什麼？/我為什麼會輸？ || 三隻傳說中的/寶可夢/都是猛禽。
+TRAINER TrainerRoute14G1F BIRD_KEEPER BIRD_KEEPER_R14_G1F EVENT_BEAT_R14_TRAINER_5_G1: 我是沒什麼/興趣啦，不過/好吧！來吧！ || 我就/知道！ || 輸也好贏也好，/長遠來看/都無所謂！
+TRAINER TrainerRoute14G1G BIKER BIKER_R14_G1G EVENT_BEAT_R14_TRAINER_6_G1: 快點，快點。/上吧，上吧，/上吧！ || 啊！/輸了！滾開！ || 幹嘛，幹嘛？/你想幹嘛？
+TRAINER TrainerRoute14G1H BIKER BIKER_R14_G1H EVENT_BEAT_R14_TRAINER_7_G1: 太好了！/我正想/打發時間！ || 什麼？/是你！？ || 養寶可夢/真麻煩啊，老兄。
+TRAINER TrainerRoute14G1I BIKER BIKER_R14_G1I EVENT_BEAT_R14_TRAINER_8_G1: 我們來這裡騎車，/因為這裡/比較寬！ || 翻車了！ || 你把寶可夢/練得這麼強，/真酷！|力量就是正義！/你也懂的！
+TRAINER TrainerRoute14G1J BIKER BIKER_R14_G1J EVENT_BEAT_R14_TRAINER_9_G1: 寶可夢對戰？/酷！來打吧！ || 被轟/飛了！ || 一對一的話，/你知道誰會贏的！
+SIGN Route14G1Sign: １４號道路/往西是淺紅市
+
+;;TEXTS
+Route14Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 17, 13, BGEVENT_READ, Route14G1Sign
+
+	def_object_events
+	object_event  4,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute14G1A, -1
+	object_event 15,  6, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute14G1B, -1
+	object_event 12, 11, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1C, -1
+	object_event 14, 15, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute14G1D, -1
+	object_event 15, 31, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute14G1E, -1
+	object_event  6, 49, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1F, -1
+	object_event  5, 39, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1G, -1
+	object_event  4, 30, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1H, -1
+	object_event 15, 30, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute14G1I, -1
+	object_event  4, 31, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

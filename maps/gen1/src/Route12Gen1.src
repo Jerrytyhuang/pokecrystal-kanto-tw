@@ -1,0 +1,86 @@
+; Route12 -> Route12Gen1, Gen 1 layout (round 1).
+	object_const_def
+	const ROUTE12G1_SNORLAX
+
+Route12Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute12G1A FISHER FISHER_R12_G1A EVENT_BEAT_R12_TRAINER_0_G1: 好耶！/有魚上鉤了！ || 嘖！/只是小魚！ || 等等！/我的釣線/卡住了！
+TRAINER TrainerRoute12G1B FISHER FISHER_R12_G1B EVENT_BEAT_R12_TRAINER_1_G1: 要有耐心！/釣魚就是/等待的遊戲！ || 那隻/跑掉了！ || 要是有更好的/釣竿，我就能釣到/更好的寶可夢！
+TRAINER TrainerRoute12G1C CAMPER CAMPER_R12_G1C EVENT_BEAT_R12_TRAINER_2_G1: 你有找到/月之石嗎？ || 嗚！ || 我本來可以用/月之石讓寶可夢/進化的！
+TRAINER TrainerRoute12G1D GUITARIST GUITARIST_R12_G1D EVENT_BEAT_R12_TRAINER_3_G1: 電是我的/專長！ || 斷電了！ || 水會導電，/所以要用電擊/對付海裡的寶可夢！
+TRAINER TrainerRoute12G1E FISHER FISHER_R12_G1E EVENT_BEAT_R12_TRAINER_4_G1: 釣魚狂人/對上寶可夢小子！ || 太強/了！ || 寶可夢我輸給你，/但我很會釣魚！
+TRAINER TrainerRoute12G1F FISHER FISHER_R12_G1F EVENT_BEAT_R12_TRAINER_5_G1: 我寧願/去工作！ || 真/不容易…… || 沒關係，/我已經/不在乎輸贏了。
+TRAINER TrainerRoute12G1G FISHER FISHER_R12_G1G EVENT_BEAT_R12_TRAINER_6_G1: 你永遠不知道/會釣到什麼！ || 跑掉/了！ || 我一直釣到/鯉魚王，/可是牠們好弱！
+Route12G1Item1:
+	itemball TM_ICY_WIND ; Gen 1 TM16 (PAY_DAY) -> Crystal TM16
+
+Route12G1Item2:
+	itemball IRON
+
+SIGN Route12G1Sign: １２號道路/往北是紫苑鎮
+SIGN Route12G1SportFishingSign: 運動釣魚區
+
+Route12G1SnorlaxScript:
+	opentext
+	writetext Route12G1SnorlaxText
+	waitbutton
+	checkitem POKE_FLUTE
+	iffalse .no_flute
+	writetext Route12G1FluteAskText
+	yesorno
+	iffalse .no_flute
+	writetext Route12G1FlutePlayText
+	playsound SFX_POKEFLUTE
+	waitsfx
+	writetext Route12G1WokeUpText
+	waitbutton
+	closetext
+	loadwildmon SNORLAX, 30
+	startbattle
+	disappear ROUTE12G1_SNORLAX
+	setevent EVENT_BEAT_ROUTE12_SNORLAX_G1
+	reloadmapafterbattle
+	opentext
+	writetext Route12G1CalmedText
+	waitbutton
+.no_flute
+	closetext
+	end
+
+T Route12G1SnorlaxText: 有隻睡著的寶可夢/擋住了去路！
+T Route12G1FluteAskText: 要吹寶可夢之笛嗎？
+T Route12G1FlutePlayText: <PLAYER>吹起了/寶可夢之笛！
+T Route12G1WokeUpText: 卡比獸醒了！|牠氣沖沖地/攻擊過來了！
+T Route12G1CalmedText: 卡比獸冷靜/下來了！|牠打了個大呵欠，/回山上去了！
+
+;;TEXTS
+Route12Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 10, 15, ROUTE_12_GATE_1F_G1, 1
+	warp_event 11, 15, ROUTE_12_GATE_1F_G1, 1
+	warp_event 10, 21, ROUTE_12_GATE_1F_G1, 3
+	warp_event 11, 77, ROUTE_12_SUPER_ROD_HOUSE, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 13, 13, BGEVENT_READ, Route12G1Sign
+	bg_event 11, 63, BGEVENT_READ, Route12G1SportFishingSign
+
+	def_object_events
+	object_event 10, 62, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route12G1SnorlaxScript, EVENT_BEAT_ROUTE12_SNORLAX_G1
+	object_event 14, 31, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1A, -1
+	object_event  5, 39, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1B, -1
+	object_event 11, 92, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1C, -1
+	object_event 14, 76, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1D, -1
+	object_event 12, 40, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1E, -1
+	object_event  9, 52, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1F, -1
+	object_event  6, 87, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerRoute12G1G, -1
+	object_event 14, 35, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12G1Item1, EVENT_R12_ITEM1_G1
+	object_event  5, 89, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12G1Item2, EVENT_R12_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

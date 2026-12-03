@@ -1,0 +1,66 @@
+; WardensHouse -> WardensHouseEra1, Gen 1 layout (round 1).
+	object_const_def
+
+WardensHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+WardensHouseG1Item1:
+	itemball RARE_CANDY
+
+SIGN WardensHouseG1Display: 寶可夢的照片/和化石。
+
+WardensHouseG1WardenScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_HM04_G1
+	iftrue .after
+	checkevent EVENT_GOT_GOLD_TEETH_G1
+	iftrue .teeth
+	writetext WardensHouseG1MumbleText
+	waitbutton
+	closetext
+	end
+.teeth
+	writetext WardensHouseG1MumbleText
+	promptbutton
+	writetext WardensHouseG1GaveTeethText
+	promptbutton
+	setevent EVENT_GAVE_GOLD_TEETH_G1
+	writetext WardensHouseG1ThanksText
+	promptbutton
+	verbosegiveitem HM_STRENGTH
+	iffalse .done
+	setevent EVENT_GOT_HM04_G1
+.after
+	writetext WardensHouseG1StrengthText
+	waitbutton
+.done
+	closetext
+	end
+
+T WardensHouseG1MumbleText: 園長：嘻呼呼/嘿嘻呼！|哈囉哈嘻伊/哈哈嘻呼。/嘿嘻呼伊！
+T WardensHouseG1GaveTeethText: <PLAYER>把金假牙/交給了園長！|園長戴上了/假牙！
+T WardensHouseG1ThanksText: 園長：謝謝你，/孩子！都沒有人/聽得懂我在說什麼！|這是我的謝禮！
+T WardensHouseG1StrengthText: 園長：秘傳學習器04/是怪力！|它能讓寶可夢/推動巨大的岩石！
+
+;;TEXTS
+WardensHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, FUCHSIA_CITY, 6
+	warp_event  3,  7, FUCHSIA_CITY, 6
+
+	def_coord_events
+
+	def_bg_events
+
+	bg_event  7,  0, BGEVENT_READ, WardensHouseG1Display
+	bg_event  9,  0, BGEVENT_READ, WardensHouseG1Display
+
+	def_object_events
+	object_event  2,  4, SPRITE_GRAMPS, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WardensHouseG1WardenScript, -1
+	object_event  6,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, WardensHouseG1Item1, EVENT_WARDEN_ITEM1_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,5 @@
+Route12Gate1FG1GuardScript = 樓上有/觀景台喔。
+@warp 1 = ROUTE_12, 1
+@warp 2 = ROUTE_12, 2
+@warp 3 = ROUTE_12, 3
+@warp 4 = ROUTE_12, 3

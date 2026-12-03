@@ -1,0 +1,51 @@
+; SafariZoneNorth -> SafariZoneNorthGen1  20x18 blocks
+warp ('2', '35', 'SAFARI_ZONE_WEST', '1')
+warp ('3', '35', 'SAFARI_ZONE_WEST', '2')
+warp ('8', '35', 'SAFARI_ZONE_WEST', '3')
+warp ('9', '35', 'SAFARI_ZONE_WEST', '4')
+warp ('20', '35', 'SAFARI_ZONE_CENTER', '5')
+warp ('21', '35', 'SAFARI_ZONE_CENTER', '6')
+warp ('39', '30', 'SAFARI_ZONE_EAST', '1')
+warp ('39', '31', 'SAFARI_ZONE_EAST', '2')
+warp ('35', '3', 'SAFARI_ZONE_NORTH_REST_HOUSE', '1')
+bg ('36', '4', 'TEXT_SAFARIZONENORTH_REST_HOUSE_SIGN')
+bg ('4', '25', 'TEXT_SAFARIZONENORTH_TRAINER_TIPS_1')
+bg ('13', '31', 'TEXT_SAFARIZONENORTH_SIGN')
+bg ('19', '33', 'TEXT_SAFARIZONENORTH_TRAINER_TIPS_2')
+bg ('26', '28', 'TEXT_SAFARIZONENORTH_TRAINER_TIPS_3')
+obj ('25', '1', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONENORTH_PROTEIN', 'PROTEIN')
+obj ('19', '7', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONENORTH_TM_SKULL_BASH', 'TM_SKULL_BASH')
+
+_SafariZoneNorthRestHouseSignText::
+	text "REST HOUSE"
+	done
+
+_SafariZoneNorthTrainerTips1Text::
+	text "TRAINER TIPS"
+
+	para "The SECRET HOUSE"
+	line "is still ahead!"
+	done
+
+_SafariZoneNorthSignText::
+	text "AREA 2"
+	done
+
+_SafariZoneNorthTrainerTips2Text::
+	text "TRAINER TIPS"
+
+	para "#MON hide in"
+	line "tall grass!"
+
+	para "Zigzag through"
+	line "grassy areas to"
+	cont "flush them out."
+	done
+
+_SafariZoneNorthTrainerTips3Text::
+	text "TRAINER TIPS"
+
+	para "Win a free HM for"
+	line "finding the"
+	cont "SECRET HOUSE!"
+	done

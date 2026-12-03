@@ -1,0 +1,30 @@
+; SafariZoneEast -> SafariZoneEastGen1  15x13 blocks
+warp ('0', '4', 'SAFARI_ZONE_NORTH', '7')
+warp ('0', '5', 'SAFARI_ZONE_NORTH', '8')
+warp ('0', '22', 'SAFARI_ZONE_CENTER', '7')
+warp ('0', '23', 'SAFARI_ZONE_CENTER', '7')
+warp ('25', '9', 'SAFARI_ZONE_EAST_REST_HOUSE', '1')
+bg ('26', '10', 'TEXT_SAFARIZONEEAST_REST_HOUSE_SIGN')
+bg ('6', '4', 'TEXT_SAFARIZONEEAST_TRAINER_TIPS')
+bg ('5', '23', 'TEXT_SAFARIZONEEAST_SIGN')
+obj ('21', '10', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEEAST_FULL_RESTORE', 'FULL_RESTORE')
+obj ('3', '7', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEEAST_MAX_RESTORE', 'MAX_POTION')
+obj ('20', '13', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEEAST_CARBOS', 'CARBOS')
+obj ('15', '12', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEEAST_TM_EGG_BOMB', 'TM_EGG_BOMB')
+
+_SafariZoneEastRestHouseSignText::
+	text "REST HOUSE"
+	done
+
+_SafariZoneEastTrainerTipsText::
+	text "TRAINER TIPS"
+
+	para "The remaining time"
+	line "declines only"
+	cont "while you walk!"
+	done
+
+_SafariZoneEastSignText::
+	text "CENTER AREA"
+	line "NORTH: AREA 2"
+	done

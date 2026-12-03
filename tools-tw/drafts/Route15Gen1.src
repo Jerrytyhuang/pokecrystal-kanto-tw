@@ -1,0 +1,51 @@
+; Route15 -> Route15Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route15Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute15G1A PICNICKER PICNICKER_R15_G1A EVENT_BEAT_R15_TRAINER_0_G1: Let me try out the/POKéMON I just/got in a trade! || Not/good enough! || You can't change/the nickname of/any POKéMON you/get in a trade.|Only the Original/Trainer can.
+TRAINER TrainerRoute15G1B PICNICKER PICNICKER_R15_G1B EVENT_BEAT_R15_TRAINER_1_G1: You look gentle,/so I think I can/beat you! || No,/wrong! || I'm afraid of/BIKERs, they look/so ugly and mean!
+TRAINER TrainerRoute15G1C BIRD_KEEPER BIRD_KEEPER_R15_G1C EVENT_BEAT_R15_TRAINER_2_G1: When I whistle, I/can summon bird/POKéMON! || Ow!/That's tragic! || Maybe I'm not cut/out for battles.
+TRAINER TrainerRoute15G1D BIRD_KEEPER BIRD_KEEPER_R15_G1D EVENT_BEAT_R15_TRAINER_3_G1: Hmm? My birds are/shivering! You're/good, aren't you? || Just/as I thought! || Did you know moves/like EARTHQUAKE/don't have any/effect on birds?
+TRAINER TrainerRoute15G1E BEAUTY BEAUTY_R15_G1E EVENT_BEAT_R15_TRAINER_4_G1: Oh, you're a/little cutie! || You looked/so cute too! || I forgive you!/I can take it!
+TRAINER TrainerRoute15G1F BEAUTY BEAUTY_R15_G1F EVENT_BEAT_R15_TRAINER_5_G1: I raise POKéMON/because I live/alone! || I didn't/ask for this! || I just like going/home to be with/my POKéMON!
+TRAINER TrainerRoute15G1G BIKER BIKER_R15_G1G EVENT_BEAT_R15_TRAINER_6_G1: Hey kid! C'mon!/I just got these! || Why/not? || You only live/once, so I live/as an outlaw!/TEAM ROCKET RULES!
+TRAINER TrainerRoute15G1H BIKER BIKER_R15_G1H EVENT_BEAT_R15_TRAINER_7_G1: Fork over all your/cash when you/lose to me, kid! || That/can't be true! || I was just joking/about the money!
+TRAINER TrainerRoute15G1I PICNICKER PICNICKER_R15_G1I EVENT_BEAT_R15_TRAINER_8_G1: What's cool?/Trading POKéMON! || I/said trade! || I trade POKéMON/with my friends!
+TRAINER TrainerRoute15G1J PICNICKER PICNICKER_R15_G1J EVENT_BEAT_R15_TRAINER_9_G1: Want to play with/my POKéMON? || I was/too impatient! || I'll go train with/weaker people.
+Route15G1Item1:
+	itemball TM_ENDURE ; Gen 1 TM20 (RAGE) -> Crystal TM20
+
+SIGN Route15G1Sign: ROUTE 15/West to FUCHSIA/CITY
+
+;;TEXTS
+Route15Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  8, ROUTE_15_GATE_1F_G1, 1
+	warp_event  7,  9, ROUTE_15_GATE_1F_G1, 1
+	warp_event 14,  8, ROUTE_15_GATE_1F_G1, 3
+	warp_event 14,  9, ROUTE_15_GATE_1F_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 39,  9, BGEVENT_READ, Route15G1Sign
+
+	def_object_events
+	object_event 41, 11, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute15G1A, -1
+	object_event 53, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1B, -1
+	object_event 31, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1C, -1
+	object_event 35, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1D, -1
+	object_event 53, 11, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute15G1E, -1
+	object_event 41, 10, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1F, -1
+	object_event 48, 10, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1G, -1
+	object_event 46, 10, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1H, -1
+	object_event 37,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1I, -1
+	object_event 18, 13, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1J, -1
+	object_event 18,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route15G1Item1, EVENT_R15_ITEM1_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

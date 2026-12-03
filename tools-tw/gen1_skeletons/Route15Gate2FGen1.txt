@@ -1,0 +1,29 @@
+; Route15Gate2F -> Route15Gate2FGen1  4x4 blocks
+warp ('7', '7', 'ROUTE_15_GATE_1F', '5')
+bg ('6', '2', 'TEXT_ROUTE15GATE2F_BINOCULARS')
+obj ('4', '2', 'SPRITE_SCIENTIST', 'STAY', 'DOWN', 'TEXT_ROUTE15GATE2F_OAKS_AIDE')
+
+_Route15Gate2FOaksAideExpAllText::
+	text "EXP.ALL gives"
+	line "EXP points to all"
+	cont "the #MON with"
+	cont "you, even if they"
+	cont "don't fight."
+
+	para "It does, however,"
+	line "reduce the amount"
+	cont "of EXP for each"
+	cont "#MON."
+
+	para "If you don't need"
+	line "it, you should "
+	cont "store it via PC."
+	done
+
+_Route15Gate2FBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "It looks like a"
+	line "small island!"
+	done

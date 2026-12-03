@@ -1,0 +1,17 @@
+; SafariZoneCenterRestHouse -> SafariZoneCenterRestHouseGen1  4x4 blocks
+warp ('2', '7', 'SAFARI_ZONE_CENTER', '9')
+warp ('3', '7', 'SAFARI_ZONE_CENTER', '9')
+obj ('3', '2', 'SPRITE_GIRL', 'STAY', 'DOWN', 'TEXT_SAFARIZONECENTERRESTHOUSE_GIRL')
+obj ('1', '4', 'SPRITE_SCIENTIST', 'WALK', 'UP_DOWN', 'TEXT_SAFARIZONECENTERRESTHOUSE_SCIENTIST')
+
+_SafariZoneCenterRestHouseGirlText::
+	text "SARA: Where did"
+	line "my boy friend,"
+	cont "ERIK, go?"
+	done
+
+_SafariZoneCenterRestHouseScientistText::
+	text "I'm catching"
+	line "#MON to take"
+	cont "home as gifts!"
+	done

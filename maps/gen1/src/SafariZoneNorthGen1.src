@@ -1,0 +1,48 @@
+; SafariZoneNorth -> SafariZoneNorthGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SafariZoneNorthGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SafariNorthG1Item1:
+	itemball PROTEIN
+
+SafariNorthG1Item2:
+	itemball TM_DEFENSE_CURL ; Gen 1 TM40 (SKULL_BASH) -> Crystal TM40
+
+SIGN SafariNorthG1RestHouseSign: 休息小屋
+SIGN SafariNorthG1TrainerTips1: 尋人啟事|請找出園長/遺失的金假牙。|園長
+SIGN SafariNorthG1Sign: 第２區
+SIGN SafariNorthG1TrainerTips2: 訓練家小提示|寶可夢會躲在/草叢裡！
+SIGN SafariNorthG1TrainerTips3: 訓練家小提示|找到秘密小屋/就能免費得到/秘傳學習器！
+
+;;TEXTS
+SafariZoneNorthGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2, 35, SAFARI_ZONE_WEST_G1, 1
+	warp_event  3, 35, SAFARI_ZONE_WEST_G1, 2
+	warp_event  8, 35, SAFARI_ZONE_WEST_G1, 3
+	warp_event  9, 35, SAFARI_ZONE_WEST_G1, 4
+	warp_event 20, 35, SAFARI_ZONE_CENTER_G1, 5
+	warp_event 21, 35, SAFARI_ZONE_CENTER_G1, 6
+	warp_event 39, 30, SAFARI_ZONE_EAST_G1, 1
+	warp_event 39, 31, SAFARI_ZONE_EAST_G1, 2
+	warp_event 35,  3, SAFARI_ZONE_NORTH_REST_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 36,  4, BGEVENT_READ, SafariNorthG1RestHouseSign
+	bg_event  4, 25, BGEVENT_READ, SafariNorthG1TrainerTips1
+	bg_event 13, 31, BGEVENT_READ, SafariNorthG1Sign
+	bg_event 19, 33, BGEVENT_READ, SafariNorthG1TrainerTips2
+	bg_event 26, 28, BGEVENT_READ, SafariNorthG1TrainerTips3
+
+	def_object_events
+	object_event 25,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariNorthG1Item1, EVENT_SZN_ITEM1_G1
+	object_event 19,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariNorthG1Item2, EVENT_SZN_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

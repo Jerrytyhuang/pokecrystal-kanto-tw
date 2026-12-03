@@ -1,0 +1,31 @@
+; SafariZoneGate -> SafariZoneGateGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _SafariZoneGateSafariZoneWorker1LeavingEarlyText=Leaving early? ## _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText=Please return any/SAFARI BALLs you/have left. ## _SafariZoneGateSafariZoneWorker1GoodLuckText=Good Luck! ## _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText=Did you get a/good haul?/Come again! ## _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText=For just ¥500,/you can catch all/the POKéMON you/want in the park!|Would you like to/join the hunt? ## _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText=That'll be ¥/,/please!|We only use a/special POKé BALL/here.|<PLAYER> received/30 SAFARI BALLs! ## _SafariZoneGateSafariZoneWorker1CallYouOnThePAText=|We'll call you on/the PA when you/run out of time/or SAFARI BALLs! ## _SafariZoneGateSafariZoneWorker1PleaseComeAgainText=OK! Please come/again! ## _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText=Oops! Not enough/money! ## _SafariZoneGateSafariZoneWorker2FirstTimeHereText=Hi! Is it your/first time here? ## _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText=SAFARI ZONE has 4/zones in it.|Each zone has/different kinds/of POKéMON. Use/SAFARI BALLs to/catch them!|When you run out/of time or SAFARI/BALLs, it's game/over for you!|Before you go,/open an unused/POKéMON BOX so/there's room for/new POKéMON! ## _SafariZoneGateSafariZoneWorker2YoureARegularHereText=Sorry, you're a/regular here! ## _SafariZoneLowCostText1=|Oh, all right, pay/me what you have. ## _SafariZoneLowCostText2=But, I can't give/you all 30 BALLs. ## _SafariZoneLowCostText3=|You're persistent,/aren't you?|OK, you can go in/for free, but/just this once! ## _SafariZoneLowCostText5=I'm sorry, but you/have to pay to/enter. ## _SafariZoneLowCostText6=You can't enter/without paying! ## _SafariZoneLowCostText7=I said, no money,/no entry! ## _SafariZoneLowCostText8=Read my lips, NO!/Get it?
+	object_const_def
+
+SafariZoneGateGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SafariGateG1SafariZoneWorker1Script: Welcome to the/SAFARI ZONE!
+; TODO scripted SafariZoneGateSafariZoneWorker2Text: 
+NPC SafariGateG1SafariZoneWorker2Script: ?
+
+;;TEXTS
+SafariZoneGateGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  5, LAST_MAP, 5 ; TODO dest
+	warp_event  4,  5, LAST_MAP, 5 ; TODO dest
+	warp_event  3,  0, SAFARI_ZONE_CENTER_G1, 1
+	warp_event  4,  0, SAFARI_ZONE_CENTER_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  6,  2, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariGateG1SafariZoneWorker1Script, -1
+	object_event  1,  4, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariGateG1SafariZoneWorker2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

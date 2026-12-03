@@ -1,0 +1,47 @@
+; Route13 -> Route13Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route13Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute13G1A BIRD_KEEPER BIRD_KEEPER_R13_G1A EVENT_BEAT_R13_TRAINER_0_G1: 我的鳥寶可夢/想打一架！ || 我的/鳥組合輸了？ || 我的寶可夢/雖然輸了，/看起來還是很開心。
+TRAINER TrainerRoute13G1B PICNICKER PICNICKER_R13_G1B EVENT_BEAT_R13_TRAINER_1_G1: 大家都說/我以小孩來說/很厲害！ || 噢！/我輸了！ || 我想成為/好的訓練家。/我會努力修行。
+TRAINER TrainerRoute13G1C PICNICKER PICNICKER_R13_G1C EVENT_BEAT_R13_TRAINER_2_G1: 哇！你的徽章/好酷喔！ || 還/不夠！ || 那些徽章是/從道館館主那裡/拿到的吧。我知道！
+TRAINER TrainerRoute13G1D PICNICKER PICNICKER_R13_G1D EVENT_BEAT_R13_TRAINER_3_G1: 我可愛的寶可夢/想跟你/交個朋友。 || 哇！/你完全贏了！ || 要讓寶可夢/戰鬥，牠們才會/變強！
+TRAINER TrainerRoute13G1E PICNICKER PICNICKER_R13_G1E EVENT_BEAT_R13_TRAINER_4_G1: 我曾經在洞窟裡/找到過敏捷劑。 || 搞砸/了！ || 敏捷劑提升了/我的寶可夢的/速度。
+TRAINER TrainerRoute13G1F BIRD_KEEPER BIRD_KEEPER_R13_G1F EVENT_BEAT_R13_TRAINER_5_G1: 風往我這邊/吹了！ || 風向/變了！ || 我輸了。/我還是用飛翔/回家吧。
+TRAINER TrainerRoute13G1G BEAUTY BEAUTY_R13_G1G EVENT_BEAT_R13_TRAINER_6_G1: 好啊，/我陪你玩！ || 噢！/你這小野蠻人！ || 不知道公的還是/母的寶可夢/比較強呢？
+TRAINER TrainerRoute13G1H BEAUTY BEAUTY_R13_G1H EVENT_BEAT_R13_TRAINER_7_G1: 你想跟我/玩寶可夢嗎？ || 已經/結束了？ || 我對寶可夢/一竅不通。/我只喜歡帥的！
+TRAINER TrainerRoute13G1I BIKER BIKER_R13_G1I EVENT_BEAT_R13_TRAINER_8_G1: 你在/看什麼啦？ || 可惡！/齒輪脫落了！ || 滾開啦！
+TRAINER TrainerRoute13G1J BIRD_KEEPER BIRD_KEEPER_R13_G1J EVENT_BEAT_R13_TRAINER_9_G1: 我一直都用/鳥寶可夢！ || 沒/力氣了！ || 真希望我能像/波波和比比鳥/一樣飛翔……
+SIGN Route13G1TrainerTips1: 訓練家小提示|看看那根柱子的/左邊！
+SIGN Route13G1TrainerTips2: 訓練家小提示|在道具畫面中按/選擇鍵，可以/調換道具的順序！
+SIGN Route13G1Sign: １３號道路/往北是/寂靜之橋
+
+;;TEXTS
+Route13Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 15, 13, BGEVENT_READ, Route13G1TrainerTips1
+	bg_event 33,  5, BGEVENT_READ, Route13G1TrainerTips2
+	bg_event 31, 11, BGEVENT_READ, Route13G1Sign
+
+	def_object_events
+	object_event 49, 10, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1A, -1
+	object_event 48, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1B, -1
+	object_event 27,  9, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1C, -1
+	object_event 23, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1D, -1
+	object_event 50,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute13G1E, -1
+	object_event 12,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1F, -1
+	object_event 33,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute13G1G, -1
+	object_event 32,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1H, -1
+	object_event 10,  7, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1I, -1
+	object_event  7, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute13G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

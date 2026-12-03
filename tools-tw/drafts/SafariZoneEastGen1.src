@@ -1,0 +1,48 @@
+; SafariZoneEast -> SafariZoneEastGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SafariZoneEastGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SafariEastG1Item1:
+	itemball FULL_RESTORE
+
+SafariEastG1Item2:
+	itemball MAX_POTION
+
+SafariEastG1Item3:
+	itemball CARBOS
+
+SafariEastG1Item4:
+	itemball TM_SANDSTORM ; Gen 1 TM37 (EGG_BOMB) -> Crystal TM37
+
+SIGN SafariEastG1RestHouseSign: REST HOUSE
+SIGN SafariEastG1TrainerTips: TRAINER TIPS|The remaining time/declines only/while you walk!
+SIGN SafariEastG1Sign: CENTER AREA/NORTH: AREA 2
+
+;;TEXTS
+SafariZoneEastGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  4, SAFARI_ZONE_NORTH_G1, 7
+	warp_event  0,  5, SAFARI_ZONE_NORTH_G1, 8
+	warp_event  0, 22, SAFARI_ZONE_CENTER_G1, 7
+	warp_event  0, 23, SAFARI_ZONE_CENTER_G1, 7
+	warp_event 25,  9, SAFARI_ZONE_EAST_REST_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 26, 10, BGEVENT_READ, SafariEastG1RestHouseSign
+	bg_event  6,  4, BGEVENT_READ, SafariEastG1TrainerTips
+	bg_event  5, 23, BGEVENT_READ, SafariEastG1Sign
+
+	def_object_events
+	object_event 21, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariEastG1Item1, EVENT_SZE_ITEM1_G1
+	object_event  3,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariEastG1Item2, EVENT_SZE_ITEM2_G1
+	object_event 20, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariEastG1Item3, EVENT_SZE_ITEM3_G1
+	object_event 15, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariEastG1Item4, EVENT_SZE_ITEM4_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

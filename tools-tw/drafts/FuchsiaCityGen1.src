@@ -1,0 +1,87 @@
+; FuchsiaCity -> FuchsiaCityGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+FuchsiaCityGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC FuchsiaCityG1Youngster1Script: Did you try the/SAFARI GAME? Some/POKéMON can only/be caught there.
+NPC FuchsiaCityG1GamblerScript: SAFARI ZONE has a/zoo in front of/the entrance.|Out back is the/SAFARI GAME for/catching POKéMON.
+NPC FuchsiaCityG1ErikScript: ERIK: Where's/SARA? I said I'd/meet her here.
+NPC FuchsiaCityG1Youngster2Script: That item ball in/there is really a/POKéMON.
+NPC FuchsiaCityG1PokemonScript: !
+NPC FuchsiaCityG1PokemonScript: !
+NPC FuchsiaCityG1PokemonScript: !
+NPC FuchsiaCityG1PokemonScript: !
+NPC FuchsiaCityG1PokemonScript: !
+NPC FuchsiaCityG1PokemonScript: !
+; TODO scripted sign ?: 
+SIGN FuchsiaCityG1?: ?
+SIGN FuchsiaCityG1Sign: FUCHSIA CITY/Behold! It's/Passion Pink!
+SIGN FuchsiaCityG1SafariGameSign: SAFARI GAME/POKéMON-U-CATCH!
+; TODO scripted sign MartSignText: 
+SIGN FuchsiaCityG1MartSign: ?
+; TODO scripted sign PokeCenterSignText: 
+SIGN FuchsiaCityG1PokeCenterSign: ?
+SIGN FuchsiaCityG1WardensHomeSign: SAFARI ZONE/WARDEN's HOME
+SIGN FuchsiaCityG1SafariZoneSign: POKéMON PARADISE/SAFARI ZONE
+SIGN FuchsiaCityG1GymSign: FUCHSIA CITY/POKéMON GYM/LEADER: KOGA|The Poisonous/Ninja Master!
+; TODO scripted sign FuchsiaCityChanseySignText: Name: CHANSEY|Catching one is/all up to chance.
+SIGN FuchsiaCityG1ChanseySign: Name: CHANSEY|Catching one is/all up to chance.
+; TODO scripted sign FuchsiaCityVoltorbSignText: Name: VOLTORB|The very image of/a POKé BALL.
+SIGN FuchsiaCityG1VoltorbSign: Name: VOLTORB|The very image of/a POKé BALL.
+; TODO scripted sign FuchsiaCityKangaskhanSignText: Name: KANGASKHAN|A maternal POKéMON/that raises its/young in a pouch/on its belly.
+SIGN FuchsiaCityG1KangaskhanSign: Name: KANGASKHAN|A maternal POKéMON/that raises its/young in a pouch/on its belly.
+; TODO scripted sign FuchsiaCitySlowpokeSignText: Name: SLOWPOKE|Friendly and very/slow moving.
+SIGN FuchsiaCityG1SlowpokeSign: Name: SLOWPOKE|Friendly and very/slow moving.
+; TODO scripted sign FuchsiaCityLaprasSignText: Name: LAPRAS|A.K.A. the king/of the seas.
+SIGN FuchsiaCityG1LaprasSign: Name: LAPRAS|A.K.A. the king/of the seas.
+; TODO scripted sign FuchsiaCityFossilSignText: Name: OMANYTE|A POKéMON that/was resurrected/from a fossil. ## Name: KABUTO|A POKéMON that/was resurrected/from a fossil. ## ...
+SIGN FuchsiaCityG1FossilSign: Name: OMANYTE|A POKéMON that/was resurrected/from a fossil.
+
+;;TEXTS
+FuchsiaCityGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5, 13, FUCHSIA_MART, 1
+	warp_event 11, 27, FUCHSIA_BILL_SPEECH_HOUSE, 1
+	warp_event 19, 27, FUCHSIA_POKECENTER_1F, 1
+	warp_event 27, 27, SAFARI_ZONE_WARDENS_HOME, 1
+	warp_event 18,  3, SAFARI_ZONE_GATE_G1, 1
+	warp_event  5, 27, FUCHSIA_GYM, 1
+	warp_event 22, 13, SAFARI_ZONE_MAIN_OFFICE, 1
+	warp_event 31, 27, FUCHSIA_GOOD_ROD_HOUSE_G1, 2
+	warp_event 31, 24, FUCHSIA_GOOD_ROD_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 15, 23, BGEVENT_READ, FuchsiaCityG1?
+	bg_event 25, 15, BGEVENT_READ, FuchsiaCityG1Sign
+	bg_event 17,  5, BGEVENT_READ, FuchsiaCityG1SafariGameSign
+	bg_event  6, 13, BGEVENT_READ, FuchsiaCityG1MartSign
+	bg_event 20, 27, BGEVENT_READ, FuchsiaCityG1PokeCenterSign
+	bg_event 27, 29, BGEVENT_READ, FuchsiaCityG1WardensHomeSign
+	bg_event 21, 15, BGEVENT_READ, FuchsiaCityG1SafariZoneSign
+	bg_event  5, 29, BGEVENT_READ, FuchsiaCityG1GymSign
+	bg_event 33,  7, BGEVENT_READ, FuchsiaCityG1ChanseySign
+	bg_event 27,  7, BGEVENT_READ, FuchsiaCityG1VoltorbSign
+	bg_event 13,  7, BGEVENT_READ, FuchsiaCityG1KangaskhanSign
+	bg_event 31, 13, BGEVENT_READ, FuchsiaCityG1SlowpokeSign
+	bg_event 13, 15, BGEVENT_READ, FuchsiaCityG1LaprasSign
+	bg_event  7,  7, BGEVENT_READ, FuchsiaCityG1FossilSign
+
+	def_object_events
+	object_event 10, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1Youngster1Script, -1
+	object_event 28, 17, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1GamblerScript, -1
+	object_event 30, 14, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1ErikScript, -1
+	object_event 24,  8, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1Youngster2Script, -1
+	object_event 31,  5, SPRITE_MONSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event 25,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event 12,  6, SPRITE_MONSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event 30, 12, SPRITE_MONSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event  8, 17, SPRITE_MONSTER, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event  6,  5, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

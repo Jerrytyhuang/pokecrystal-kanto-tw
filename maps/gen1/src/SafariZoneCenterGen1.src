@@ -1,0 +1,38 @@
+; SafariZoneCenter -> SafariZoneCenterGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SafariZoneCenterGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SafariCenterG1Item1:
+	itemball NUGGET
+
+SIGN SafariCenterG1RestHouseSign: 休息小屋
+SIGN SafariCenterG1TrainerTipsSign: 訓練家小提示|休息小屋裡/可以喘口氣！
+
+;;TEXTS
+SafariZoneCenterGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 14, 25, SAFARI_ZONE_GATE_G1, 3
+	warp_event 15, 25, SAFARI_ZONE_GATE_G1, 4
+	warp_event  0, 10, SAFARI_ZONE_WEST_G1, 5
+	warp_event  0, 11, SAFARI_ZONE_WEST_G1, 6
+	warp_event 14,  0, SAFARI_ZONE_NORTH_G1, 5
+	warp_event 15,  0, SAFARI_ZONE_NORTH_G1, 6
+	warp_event 29, 10, SAFARI_ZONE_EAST_G1, 3
+	warp_event 29, 11, SAFARI_ZONE_EAST_G1, 4
+	warp_event 17, 19, SAFARI_ZONE_CENTER_REST_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 18, 20, BGEVENT_READ, SafariCenterG1RestHouseSign
+	bg_event 14, 22, BGEVENT_READ, SafariCenterG1TrainerTipsSign
+
+	def_object_events
+	object_event 14, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariCenterG1Item1, EVENT_SZC_ITEM1_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,24 @@
+Route12Gate2FG1LeftBinoculars = 看了看望遠鏡。|有個男人在釣魚！
+Route12Gate2FG1RightBinoculars = 看了看望遠鏡。|是寶可夢塔！
+@dropline Route12Gate2FG1BrunetteGirlScript
+@flags EVENT_GOT_TM39_ROUTE12_G1
+@raw
+Route12Gate2FG1BrunetteGirlScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TM39_ROUTE12_G1
+	iftrue .after
+	writetext Route12Gate2FG1GirlText
+	promptbutton
+	verbosegiveitem TM_SWIFT ; Gen 1 TM39 (Swift) -> Crystal TM39 Swift
+	iffalse .done
+	setevent EVENT_GOT_TM39_ROUTE12_G1
+.after
+	writetext Route12Gate2FG1SwiftText
+	waitbutton
+.done
+	closetext
+	end
+
+T Route12Gate2FG1GirlText: 我的寶可夢的骨灰/放在寶可夢塔裡。|這個招式學習器/給你吧。我已經/用不到了……
+T Route12Gate2FG1SwiftText: 招式學習器39是/高速星星。|它的命中率很高，/在不能輸的對戰中/很好用喔。

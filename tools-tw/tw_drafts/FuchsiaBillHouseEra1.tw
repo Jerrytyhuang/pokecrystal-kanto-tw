@@ -1,0 +1,5 @@
+FuchsiaBillHouseG1MiddleAgedWomanScript = 狩獵地帶的園長/年紀很大了，/但還是很硬朗！|不過他的牙齒/全是假牙就是了。
+FuchsiaBillHouseG1BillsGrandpaScript = 嗯？你見過/正輝了？|他是我孫子！|他從小就/很喜歡蒐集/各種東西！
+FuchsiaBillHouseG1YoungsterScript = 正輝會把他自己的/寶可夢資料/存在電腦裡！|他有給你看嗎？
+@warp 1 = FUCHSIA_CITY, 4
+@warp 2 = FUCHSIA_CITY, 4

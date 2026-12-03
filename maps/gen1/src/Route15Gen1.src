@@ -1,0 +1,51 @@
+; Route15 -> Route15Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route15Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute15G1A PICNICKER PICNICKER_R15_G1A EVENT_BEAT_R15_TRAINER_0_G1: 讓我試試/剛交換來的/寶可夢！ || 不夠/好！ || 交換得來的/寶可夢/不能改名字。|只有原本的/訓練家才能改。
+TRAINER TrainerRoute15G1B PICNICKER PICNICKER_R15_G1B EVENT_BEAT_R15_TRAINER_1_G1: 你看起來很溫和，/我應該/打得贏你！ || 不，/猜錯了！ || 我好怕/暴走族，他們/看起來又醜又兇！
+TRAINER TrainerRoute15G1C BIRD_KEEPER BIRD_KEEPER_R15_G1C EVENT_BEAT_R15_TRAINER_2_G1: 只要我吹口哨，/就能叫來/鳥寶可夢！ || 嗚！/真是悲劇！ || 也許我不適合/對戰吧。
+TRAINER TrainerRoute15G1D BIRD_KEEPER BIRD_KEEPER_R15_G1D EVENT_BEAT_R15_TRAINER_3_G1: 嗯？我的鳥/在發抖！/你很強吧？ || 果然/如我所料！ || 你知道地震/之類的招式/對鳥沒有效嗎？
+TRAINER TrainerRoute15G1E BEAUTY BEAUTY_R15_G1E EVENT_BEAT_R15_TRAINER_4_G1: 哎呀，/好可愛的/小朋友！ || 你看起來/也好可愛！ || 我原諒你！/我承受得住！
+TRAINER TrainerRoute15G1F BEAUTY BEAUTY_R15_G1F EVENT_BEAT_R15_TRAINER_5_G1: 我一個人住，/所以養了/寶可夢！ || 我又沒/要求這個！ || 我只喜歡回家/跟我的寶可夢/在一起！
+TRAINER TrainerRoute15G1G BIKER BIKER_R15_G1G EVENT_BEAT_R15_TRAINER_6_G1: 喂，小鬼！來啊！/我剛拿到/這些傢伙！ || 為什麼/不行？ || 人生只有一次，/所以我要當/亡命之徒！/火箭隊萬歲！
+TRAINER TrainerRoute15G1H BIKER BIKER_R15_G1H EVENT_BEAT_R15_TRAINER_7_G1: 小鬼，輸給我的話/就把錢/全部交出來！ || 這不/可能！ || 我只是在開/錢的玩笑啦！
+TRAINER TrainerRoute15G1I PICNICKER PICNICKER_R15_G1I EVENT_BEAT_R15_TRAINER_8_G1: 什麼最酷？/交換寶可夢！ || 我說/交換啦！ || 我都跟朋友/交換寶可夢！
+TRAINER TrainerRoute15G1J PICNICKER PICNICKER_R15_G1J EVENT_BEAT_R15_TRAINER_9_G1: 想跟我的/寶可夢玩嗎？ || 我太/心急了！ || 我去找比較弱的/人修行好了。
+Route15G1Item1:
+	itemball TM_ENDURE ; Gen 1 TM20 (RAGE) -> Crystal TM20
+
+SIGN Route15G1Sign: １５號道路/往西是淺紅市
+
+;;TEXTS
+Route15Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  8, ROUTE_15_GATE_1F_G1, 1
+	warp_event  7,  9, ROUTE_15_GATE_1F_G1, 1
+	warp_event 14,  8, ROUTE_15_GATE_1F_G1, 3
+	warp_event 14,  9, ROUTE_15_GATE_1F_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 39,  9, BGEVENT_READ, Route15G1Sign
+
+	def_object_events
+	object_event 41, 11, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute15G1A, -1
+	object_event 53, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1B, -1
+	object_event 31, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1C, -1
+	object_event 35, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1D, -1
+	object_event 53, 11, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute15G1E, -1
+	object_event 41, 10, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1F, -1
+	object_event 48, 10, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1G, -1
+	object_event 46, 10, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1H, -1
+	object_event 37,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1I, -1
+	object_event 18, 13, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute15G1J, -1
+	object_event 18,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route15G1Item1, EVENT_R15_ITEM1_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

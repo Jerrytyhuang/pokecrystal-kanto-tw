@@ -1,0 +1,140 @@
+TrainerFuchsiaGymG1B = 寶可夢的關鍵/不是力量！|是戰略！|我讓你看看戰略/怎麼打敗蠻力！ || 什麼？/太厲害了！ || 原來你是有勇/又有謀啊？/好戰略！
+TrainerFuchsiaGymG1C = 我想成為忍者，/所以加入了/這個道館！ || 我完蛋/了！ || 我會繼續在/阿桔師父門下/修行！
+TrainerFuchsiaGymG1D = 看你能不能打敗/我的特殊/技巧！ || 我被你/騙了！ || 我喜歡毒和/睡眠的招式，/戰鬥後還會/持續生效！
+TrainerFuchsiaGymG1E = 站住！|我們的隱形牆/讓你很頭痛吧？ || 哇！/被他破解了！ || 你真讓我佩服！/給你個提示！|仔細找找/隱形牆的縫隙！
+TrainerFuchsiaGymG1F = 我也跟著阿桔/師父學習/忍者之道！|忍者自古以來/就會驅使動物！ || 嗷嗚！ || 我還有很多/要學的！
+TrainerFuchsiaGymG1G = 阿桔師父出身/忍者世家！|你的祖先/是什麼人？ || 我的球/掉了！ || 有光的地方，/就有影子！|光與影！/你選哪一個？
+@dropline TrainerFuchsiaGymG1A
+@dropline FuchsiaGymG1GymGuideScript
+@warp 1 = FUCHSIA_CITY, 3
+@warp 2 = FUCHSIA_CITY, 3
+@flags EVENT_BEAT_KOGA_G1 EVENT_GOT_TM06_KOGA_G1
+@raw
+FuchsiaGymG1KogaScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_KOGA_G1
+	iftrue .Beaten
+	writetext FuchsiaGymG1KogaIntroText
+	waitbutton
+	closetext
+	winlosstext FuchsiaGymG1KogaWinText, 0
+	loadtrainer KOGA, KOGA_GEN1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_KOGA_G1
+	setevent EVENT_BEAT_FGYM_TRAINER_1_G1
+	setevent EVENT_BEAT_FGYM_TRAINER_2_G1
+	setevent EVENT_BEAT_FGYM_TRAINER_3_G1
+	setevent EVENT_BEAT_FGYM_TRAINER_4_G1
+	setevent EVENT_BEAT_FGYM_TRAINER_5_G1
+	setevent EVENT_BEAT_FGYM_TRAINER_6_G1
+	opentext
+	writetext FuchsiaGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_SOULBADGE
+	writetext FuchsiaGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM06_KOGA_G1
+	iffalse .GiveTM
+	writetext FuchsiaGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext FuchsiaGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext FuchsiaGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	ifequal 6, .Tier6
+	ifequal 5, .Tier5
+	ifequal 4, .Tier4
+	ifequal 3, .Tier3
+	ifequal 2, .Tier2
+	loadtrainer KOGA, KOGA_REMATCH1
+	sjump .Fight
+.Tier2:
+	loadtrainer KOGA, KOGA_REMATCH2
+	sjump .Fight
+.Tier3:
+	loadtrainer KOGA, KOGA_REMATCH3
+	sjump .Fight
+.Tier4:
+	loadtrainer KOGA, KOGA_REMATCH4
+	sjump .Fight
+.Tier5:
+	loadtrainer KOGA, KOGA_REMATCH5
+	sjump .Fight
+.Tier6:
+	loadtrainer KOGA, KOGA_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer KOGA, KOGA_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer KOGA, KOGA_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext FuchsiaGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext FuchsiaGymG1AfterText
+	waitbutton
+	closetext
+	end
+
+.GiveTM:
+	writetext FuchsiaGymG1TakeThisText
+	promptbutton
+	verbosegiveitem TM_TOXIC ; Gen 1 TM06 Toxic = Crystal TM06 Toxic
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM06_KOGA_G1
+	writetext FuchsiaGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext FuchsiaGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+FuchsiaGymG1GymGuideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_KOGA_G1
+	iftrue .won
+	writetext FuchsiaGymG1GuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext FuchsiaGymG1GuideWonText
+	waitbutton
+	closetext
+	end
+
+T FuchsiaGymG1KogaIntroText: 阿桔：哇哈哈哈！|像你這樣的小鬼/也敢來/挑戰我？|很好，我就讓你/見識忍者大師/真正的恐怖！|你就好好體會/毒與睡眠招式/帶來的絕望吧！
+T! FuchsiaGymG1KogaWinText: 哼！/你證明了/你的實力！|拿去吧！/這是粉紅徽章！
+T FuchsiaGymG1ReceivedBadgeText: <PLAYER>得到了/粉紅徽章！
+T FuchsiaGymG1BadgeInfoText: 有了粉紅徽章，/你的寶可夢的/防禦力會提升！|在戰鬥以外/也能使用衝浪了！
+T FuchsiaGymG1TakeThisText: 啊！/這個也拿去吧！
+T FuchsiaGymG1TMExplanationText: 招式學習器06/是劇毒！|這是流傳了/４００年以上的/秘傳招式！
+T FuchsiaGymG1NoRoomText: 孩子，/先騰出空間/來放這個！
+T FuchsiaGymG1AfterText: 中了劇毒的/寶可夢，隨著戰鬥/進行會越來越痛苦！|一定能讓敵人/聞風喪膽！
+T FuchsiaGymG1RematchAskText: 阿桔：哇哈哈！|想再嘗嘗/忍術的滋味嗎？
+T FuchsiaGymG1RematchAcceptText: 很好！/放馬過來吧！
+T! FuchsiaGymG1RematchWinText: 哼！/你又變強了！
+T FuchsiaGymG1RematchAfterText: 有光的地方/就有影子……/你果然是光啊。
+T FuchsiaGymG1GuideText: 喲！未來的冠軍！|淺紅道館到處都是/隱形的牆壁！|阿桔看起來很近，/其實被擋住了！|你得找出牆壁的/縫隙才能到他/那裡！
+T FuchsiaGymG1GuideWonText: 忍者到了現代/還是這麼可怕，/真是驚人！

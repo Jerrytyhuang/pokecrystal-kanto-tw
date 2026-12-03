@@ -1,0 +1,41 @@
+; FuchsiaGym -> FuchsiaGymGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _FuchsiaGymKogaBeforeBattleText=KOGA: Fwahahaha!|A mere child like/you dares to/challenge me?|Very well, I/shall show you/true terror as a/ninja master!|You shall feel/the despair of/poison and sleep/techniques! ## _FuchsiaGymKogaReceivedSoulBadgeText=Humph!/You have proven/your worth!|Here! Take the/SOULBADGE! ## _FuchsiaGymKogaPostBattleAdviceText=When afflicted by/TOXIC, POKéMON/suffer more and/more as battle/progresses!|It will surely/terrorize foes! ## _FuchsiaGymKogaSoulBadgeInfoText=Now that you have/the SOULBADGE,/the DEFENSE of/your POKéMON/increases!|It also lets you/SURF outside of/battle!|Ah! Take this/too! ## _FuchsiaGymKogaReceivedTM06Text=<PLAYER> received//! ## _FuchsiaGymKogaTM06ExplanationText=|TM06 contains/TOXIC!|It is a secret/technique over/400 years old! ## _FuchsiaGymKogaTM06NoRoomText=Make space for/this, child!
+	object_const_def
+
+FuchsiaGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerFuchsiaGymG1A KOGA KOGA_FGYM_G1A EVENT_BEAT_FGYM_TRAINER_0_G1: ? || ? || ?
+TRAINER TrainerFuchsiaGymG1B JUGGLER JUGGLER_FGYM_G1B EVENT_BEAT_FGYM_TRAINER_1_G1: Strength isn't/the key for/POKéMON!|It's strategy!|I'll show you how/strategy can beat/brute strength! || What?/Extraordinary! || So, you mix brawn/with brains?/Good strategy!
+TRAINER TrainerFuchsiaGymG1C JUGGLER JUGGLER_FGYM_G1C EVENT_BEAT_FGYM_TRAINER_2_G1: I wanted to become/a ninja, so I/joined this GYM! || I'm done/for! || I will keep on/training under/KOGA, my ninja/master!
+TRAINER TrainerFuchsiaGymG1D JUGGLER JUGGLER_FGYM_G1D EVENT_BEAT_FGYM_TRAINER_3_G1: Let's see you/beat my special/techniques! || You/had me fooled! || I like poison and/sleep techniques,/as they linger/after battle!
+TRAINER TrainerFuchsiaGymG1E POKEFANM POKEFANM_FGYM_G1E EVENT_BEAT_FGYM_TRAINER_4_G1: Stop right there!|Our invisible/walls have you/frustrated? || Whoa!/He's got it! || You impressed me!/Here's a hint!|Look very closely/for gaps in the/invisible walls!
+TRAINER TrainerFuchsiaGymG1F POKEFANM POKEFANM_FGYM_G1F EVENT_BEAT_FGYM_TRAINER_5_G1: I also study the/way of the ninja/with master KOGA!|Ninja have a long/history of using/animals! || Awoo! || I still have much/to learn!
+TRAINER TrainerFuchsiaGymG1G JUGGLER JUGGLER_FGYM_G1G EVENT_BEAT_FGYM_TRAINER_6_G1: Master KOGA comes/from a long line/of ninjas!|What did you/descend from? || Dropped/my balls! || Where there is/light, there is/shadow!|Light and shadow!/Which do you/choose?
+; TODO scripted FuchsiaGymGymGuideText: Yo! Champ in/making!|FUCHSIA GYM is/riddled with/invisible walls!|KOGA might appear/close, but he's/blocked off!|You have to find/gaps in the walls/to reach him! ## It's amazing how/ninja can terrify/even now!
+NPC FuchsiaGymG1GymGuideScript: Yo! Champ in/making!|FUCHSIA GYM is/riddled with/invisible walls!|KOGA might appear/close, but he's/blocked off!|You have to find/gaps in the walls/to reach him!
+
+;;TEXTS
+FuchsiaGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 17, LAST_MAP, 6 ; TODO dest
+	warp_event  5, 17, LAST_MAP, 6 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4, 10, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerFuchsiaGymG1A, -1
+	object_event  8, 13, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerFuchsiaGymG1B, -1
+	object_event  7,  8, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerFuchsiaGymG1C, -1
+	object_event  1, 12, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerFuchsiaGymG1D, -1
+	object_event  3,  5, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerFuchsiaGymG1E, -1
+	object_event  8,  2, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerFuchsiaGymG1F, -1
+	object_event  2,  7, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerFuchsiaGymG1G, -1
+	object_event  7, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaGymG1GymGuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

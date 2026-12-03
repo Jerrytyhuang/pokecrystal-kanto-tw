@@ -1,0 +1,29 @@
+; FuchsiaMeetingRoom -> SafariOfficeEra1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SafariOfficeEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SafariOfficeG1SafariZoneWorker1Script: We nicknamed the/WARDEN SLOWPOKE.|He and SLOWPOKE/both look vacant!
+NPC SafariOfficeG1SafariZoneWorker2Script: SLOWPOKE is very/knowledgeable/about POKéMON!|He even has some/fossils of rare,/extinct POKéMON!
+NPC SafariOfficeG1SafariZoneWorker3Script: SLOWPOKE came in,/but I couldn't/understand him.|I think he's got/a speech problem!
+
+;;TEXTS
+SafariOfficeEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4,  7, LAST_MAP, 7 ; TODO dest
+	warp_event  5,  7, LAST_MAP, 7 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  1, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariOfficeG1SafariZoneWorker1Script, -1
+	object_event  0,  2, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariOfficeG1SafariZoneWorker2Script, -1
+	object_event 10,  1, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariOfficeG1SafariZoneWorker3Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

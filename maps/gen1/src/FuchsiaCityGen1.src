@@ -1,0 +1,74 @@
+; FuchsiaCity -> FuchsiaCityGen1, Gen 1 layout (round 1).
+	object_const_def
+
+FuchsiaCityGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC FuchsiaCityG1Youngster1Script: 你玩過狩獵遊戲/了嗎？有些寶可夢/只能在那裡抓到。
+NPC FuchsiaCityG1GamblerScript: 狩獵地帶的入口/前面有個動物園。|後面就是抓寶可夢/的狩獵遊戲。
+NPC FuchsiaCityG1ErikScript: 阿誠：沙拉/在哪裡？我說好/要在這裡等她的。
+NPC FuchsiaCityG1Youngster2Script: 那裡面的/精靈球，/其實是寶可夢喔。
+NPC FuchsiaCityG1PokemonScript: ！
+SIGN FuchsiaCityG1Sign: 淺紅市/看吧！/這就是熱情的粉紅！
+SIGN FuchsiaCityG1SafariGameSign: 狩獵遊戲/盡情捕捉寶可夢！
+SIGN FuchsiaCityG1WardensHomeSign: 狩獵地帶/園長的家
+SIGN FuchsiaCityG1SafariZoneSign: 寶可夢的樂園/狩獵地帶
+SIGN FuchsiaCityG1GymSign: 淺紅市寶可夢道館/館主：阿桔|劇毒的忍者大師！
+SIGN FuchsiaCityG1ChanseySign: 名稱：吉利蛋|能不能抓到/全憑運氣。
+SIGN FuchsiaCityG1VoltorbSign: 名稱：霹靂電球|簡直就是/精靈球的翻版。
+SIGN FuchsiaCityG1KangaskhanSign: 名稱：袋獸|把孩子放在/肚子的袋子裡/養育的母親/寶可夢。
+SIGN FuchsiaCityG1SlowpokeSign: 名稱：呆呆獸|友善又/動作緩慢。
+SIGN FuchsiaCityG1LaprasSign: 名稱：拉普拉斯|又稱為/海之王者。
+SIGN FuchsiaCityG1FossilSign: 名稱：菊石獸|用化石復活的/寶可夢。
+
+FuchsiaCityG1MartSign:
+	jumpstd MartSignScript
+
+FuchsiaCityG1PokeCenterSign:
+	jumpstd PokecenterSignScript
+
+;;TEXTS
+FuchsiaCityGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5, 13, FUCHSIA_MART, 2
+	warp_event 22, 13, SAFARI_ZONE_MAIN_OFFICE, 1
+	warp_event  5, 27, FUCHSIA_GYM, 1
+	warp_event 11, 27, BILLS_OLDER_SISTERS_HOUSE, 1
+	warp_event 19, 27, FUCHSIA_POKECENTER_1F, 1
+	warp_event 27, 27, SAFARI_ZONE_WARDENS_HOME, 1
+	warp_event 18,  3, SAFARI_ZONE_GATE_G1, 1
+	warp_event 31, 27, FUCHSIA_GOOD_ROD_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 25, 15, BGEVENT_READ, FuchsiaCityG1Sign
+	bg_event 17,  5, BGEVENT_READ, FuchsiaCityG1SafariGameSign
+	bg_event  6, 13, BGEVENT_READ, FuchsiaCityG1MartSign
+	bg_event 20, 27, BGEVENT_READ, FuchsiaCityG1PokeCenterSign
+	bg_event 27, 29, BGEVENT_READ, FuchsiaCityG1WardensHomeSign
+	bg_event 21, 15, BGEVENT_READ, FuchsiaCityG1SafariZoneSign
+	bg_event  5, 29, BGEVENT_READ, FuchsiaCityG1GymSign
+	bg_event 33,  7, BGEVENT_READ, FuchsiaCityG1ChanseySign
+	bg_event 27,  7, BGEVENT_READ, FuchsiaCityG1VoltorbSign
+	bg_event 13,  7, BGEVENT_READ, FuchsiaCityG1KangaskhanSign
+	bg_event 31, 13, BGEVENT_READ, FuchsiaCityG1SlowpokeSign
+	bg_event 13, 15, BGEVENT_READ, FuchsiaCityG1LaprasSign
+	bg_event  7,  7, BGEVENT_READ, FuchsiaCityG1FossilSign
+
+	def_object_events
+	object_event 10, 12, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1Youngster1Script, -1
+	object_event 28, 17, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1GamblerScript, -1
+	object_event 30, 14, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1ErikScript, -1
+	object_event 24,  8, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1Youngster2Script, -1
+	object_event 31,  5, SPRITE_MONSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event 25,  6, SPRITE_VOLTORB, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event 12,  6, SPRITE_MONSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event 30, 12, SPRITE_SLOWPOKE, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event  8, 17, SPRITE_LAPRAS, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event  6,  5, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaCityG1PokemonScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

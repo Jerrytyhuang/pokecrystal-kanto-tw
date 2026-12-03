@@ -1,0 +1,54 @@
+; Route12 -> Route12Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _Route12SnorlaxWokeUpText=SNORLAX woke up!|It attacked in a/grumpy rage! ## _Route12SnorlaxCalmedDownText=SNORLAX calmed/down! With a big/yawn, it returned/to the mountains!
+	object_const_def
+
+Route12Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC Route12G1SnorlaxScript: A sleeping POKéMON/blocks the way!
+TRAINER TrainerRoute12G1A FISHER FISHER_R12_G1A EVENT_BEAT_R12_TRAINER_0_G1: Yeah! I got a/bite, here! || Tch!/Just a small fry! || Hang on! My line's/snagged!
+TRAINER TrainerRoute12G1B FISHER FISHER_R12_G1B EVENT_BEAT_R12_TRAINER_1_G1: Be patient!/Fishing is a/waiting game! || That/one got away! || With a better ROD,/I could catch/better POKéMON!
+TRAINER TrainerRoute12G1C CAMPER CAMPER_R12_G1C EVENT_BEAT_R12_TRAINER_2_G1: Have you found a/MOON STONE? || Oww! || I could have made/my POKéMON evolve/with MOON STONE!
+TRAINER TrainerRoute12G1D GUITARIST GUITARIST_R12_G1D EVENT_BEAT_R12_TRAINER_3_G1: Electricity is my/specialty! || Unplugged! || Water conducts/electricity, so/you should zap/sea POKéMON!
+TRAINER TrainerRoute12G1E FISHER FISHER_R12_G1E EVENT_BEAT_R12_TRAINER_4_G1: The FISHING FOOL/vs. POKéMON KID! || Too/much! || You beat me at/POKéMON, but I'm/good at fishing!
+TRAINER TrainerRoute12G1F FISHER FISHER_R12_G1F EVENT_BEAT_R12_TRAINER_5_G1: I'd rather be/working! || It's/not easy... || It's all right./Losing doesn't/bug me anymore.
+TRAINER TrainerRoute12G1G FISHER FISHER_R12_G1G EVENT_BEAT_R12_TRAINER_6_G1: You never know/what you could/catch! || Lost/it! || I catch MAGIKARP/all the time, but/they're so weak!
+Route12G1Item1:
+	itemball TM_ICY_WIND ; Gen 1 TM16 (PAY_DAY) -> Crystal TM16
+
+Route12G1Item2:
+	itemball IRON
+
+SIGN Route12G1Sign: ROUTE 12 /North to LAVENDER
+SIGN Route12G1SportFishingSign: SPORT FISHING AREA
+
+;;TEXTS
+Route12Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 10, 15, ROUTE_12_GATE_1F_G1, 1
+	warp_event 11, 15, ROUTE_12_GATE_1F_G1, 1
+	warp_event 10, 21, ROUTE_12_GATE_1F_G1, 3
+	warp_event 11, 77, ROUTE_12_SUPER_ROD_HOUSE, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 13, 13, BGEVENT_READ, Route12G1Sign
+	bg_event 11, 63, BGEVENT_READ, Route12G1SportFishingSign
+
+	def_object_events
+	object_event 10, 62, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route12G1SnorlaxScript, -1
+	object_event 14, 31, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1A, -1
+	object_event  5, 39, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1B, -1
+	object_event 11, 92, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1C, -1
+	object_event 14, 76, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1D, -1
+	object_event 12, 40, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1E, -1
+	object_event  9, 52, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TrainerRoute12G1F, -1
+	object_event  6, 87, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerRoute12G1G, -1
+	object_event 14, 35, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12G1Item1, EVENT_R12_ITEM1_G1
+	object_event  5, 89, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route12G1Item2, EVENT_R12_ITEM2_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

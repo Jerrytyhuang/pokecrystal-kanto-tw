@@ -15,7 +15,7 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-SPECIES_FIX = {"MR_MIME": "MR__MIME", "NIDORAN_M": "NIDORAN_M", "NIDORAN_F": "NIDORAN_F"}
+SPECIES_FIX = {"MR_MIME": "MR__MIME", "FARFETCHD": "FARFETCH_D", "NIDORAN_M": "NIDORAN_M", "NIDORAN_F": "NIDORAN_F"}
 B, E = "; era1-gen begin", "; era1-gen end"
 
 

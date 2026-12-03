@@ -94,6 +94,17 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass KOGA ; f
 	const KOGA1
+	const KOGA_REMATCH1
+	const KOGA_REMATCH2
+	const KOGA_REMATCH3
+	const KOGA_REMATCH4
+	const KOGA_REMATCH5
+	const KOGA_REMATCH6
+	const KOGA_REMATCH7
+	const KOGA_REMATCH8
+	; era1-gen begin
+	const KOGA_GEN1
+	; era1-gen end
 
 	trainerclass CHAMPION ; 10
 	const LANCE
@@ -178,6 +189,10 @@ DEF KRIS EQU __trainer_class__
 	const YOUNGSTER_R25_G1C
 	const YOUNGSTER_SS_ANNE_G1
 	const YOUNGSTER_R9_G1
+	const YOUNGSTER_R11_G1C
+	const YOUNGSTER_R11_G1E
+	const YOUNGSTER_R11_G1H
+	const YOUNGSTER_R11_G1J
 	; era1-gen end
 
 	trainerclass SCHOOLBOY ; 17
@@ -226,6 +241,19 @@ DEF KRIS EQU __trainer_class__
 	const JOSE3
 	const VANCE2
 	const VANCE3
+	; era1-gen begin
+	const BIRD_KEEPER_R13_G1A
+	const BIRD_KEEPER_R13_G1F
+	const BIRD_KEEPER_R13_G1J
+	const BIRD_KEEPER_R14_G1A
+	const BIRD_KEEPER_R14_G1B
+	const BIRD_KEEPER_R14_G1C
+	const BIRD_KEEPER_R14_G1D
+	const BIRD_KEEPER_R14_G1E
+	const BIRD_KEEPER_R14_G1F
+	const BIRD_KEEPER_R15_G1C
+	const BIRD_KEEPER_R15_G1D
+	; era1-gen end
 
 	trainerclass LASS ; 19
 	const CARRIE
@@ -340,6 +368,10 @@ DEF KRIS EQU __trainer_class__
 	const BEAUTY_CELADON_GYM_G1A
 	const BEAUTY_CELADON_GYM_G1B
 	const BEAUTY_CELADON_GYM_G1C
+	const BEAUTY_R13_G1G
+	const BEAUTY_R13_G1H
+	const BEAUTY_R15_G1E
+	const BEAUTY_R15_G1F
 	; era1-gen end
 
 	trainerclass POKEMANIAC ; 1e
@@ -509,6 +541,11 @@ DEF KRIS EQU __trainer_class__
 	; era1-gen begin
 	const FISHER_SS_ANNE_G1A
 	const FISHER_SS_ANNE_G1B
+	const FISHER_R12_G1A
+	const FISHER_R12_G1B
+	const FISHER_R12_G1E
+	const FISHER_R12_G1F
+	const FISHER_R12_G1G
 	; era1-gen end
 
 	trainerclass SWIMMERM ; 26
@@ -604,6 +641,8 @@ DEF KRIS EQU __trainer_class__
 	const SUPER_NERD_R8_G1A
 	const SUPER_NERD_R8_G1B
 	const SUPER_NERD_R8_G1C
+	const SUPER_NERD_R11_G1D
+	const SUPER_NERD_R11_G1I
 	; era1-gen end
 
 	trainerclass RIVAL2 ; 2a
@@ -619,6 +658,7 @@ DEF KRIS EQU __trainer_class__
 	const VINCENT
 	; era1-gen begin
 	const GUITARIST_VERMILION_GYM_G1
+	const GUITARIST_R12_G1D
 	; era1-gen end
 
 	trainerclass HIKER ; 2c
@@ -672,6 +712,15 @@ DEF KRIS EQU __trainer_class__
 	const RILEY
 	const JOEL
 	const GLENN
+	; era1-gen begin
+	const BIKER_R13_G1I
+	const BIKER_R14_G1G
+	const BIKER_R14_G1H
+	const BIKER_R14_G1I
+	const BIKER_R14_G1J
+	const BIKER_R15_G1G
+	const BIKER_R15_G1H
+	; era1-gen end
 
 	trainerclass BLAINE ; 2e
 	const BLAINE1
@@ -698,6 +747,12 @@ DEF KRIS EQU __trainer_class__
 	const IRWIN2 ; unused
 	const IRWIN3 ; unused
 	const IRWIN4 ; unused
+	; era1-gen begin
+	const JUGGLER_FGYM_G1B
+	const JUGGLER_FGYM_G1C
+	const JUGGLER_FGYM_G1D
+	const JUGGLER_FGYM_G1G
+	; era1-gen end
 
 	trainerclass BLACKBELT_T ; 32
 	const KENJI1 ; unused
@@ -777,6 +832,14 @@ DEF KRIS EQU __trainer_class__
 	const PICNICKER_RTB1F_G1A
 	const PICNICKER_RTB1F_G1B
 	const PICNICKER_CELADON_GYM_G1
+	const PICNICKER_R13_G1B
+	const PICNICKER_R13_G1C
+	const PICNICKER_R13_G1D
+	const PICNICKER_R13_G1E
+	const PICNICKER_R15_G1A
+	const PICNICKER_R15_G1B
+	const PICNICKER_R15_G1I
+	const PICNICKER_R15_G1J
 	; era1-gen end
 
 	trainerclass CAMPER ; 36
@@ -810,6 +873,7 @@ DEF KRIS EQU __trainer_class__
 	const CAMPER_R6_G1A
 	const CAMPER_R6_G1B
 	const CAMPER_R9_G1
+	const CAMPER_R12_G1C
 	; era1-gen end
 
 	trainerclass EXECUTIVEF ; 37
@@ -877,6 +941,12 @@ DEF KRIS EQU __trainer_class__
 	; era1-gen begin
 	const GAMBLER_R8_G1A
 	const GAMBLER_R8_G1B
+	const POKEFANM_R11_G1A
+	const POKEFANM_R11_G1B
+	const POKEFANM_R11_G1F
+	const POKEFANM_R11_G1G
+	const POKEFANM_FGYM_G1E
+	const POKEFANM_FGYM_G1F
 	; era1-gen end
 
 	trainerclass KIMONO_GIRL ; 3c

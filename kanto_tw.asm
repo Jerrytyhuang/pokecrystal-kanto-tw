@@ -82,6 +82,11 @@ SECTION "Kanto TW Font C", ROMX
 TWFontC::
 	INCBIN "gfx/kanto_tw/font_12x12_c.bin"
 
+SECTION "Kanto TW Font D", ROMX
+
+TWFontD::
+	INCBIN "gfx/kanto_tw/font_12x12_d.bin"
+
 
 SECTION "Kanto TW Save Names", ROMX
 

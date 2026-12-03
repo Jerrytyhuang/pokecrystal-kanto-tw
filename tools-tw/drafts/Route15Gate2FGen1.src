@@ -1,0 +1,28 @@
+; Route15Gate2F -> Route15Gate2FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route15Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route15Gate2FOaksAideText: EXP.ALL gives/EXP points to all/the POKéMON with/you, even if they/don't fight.|It does, however,/reduce the amount/of EXP for each/POKéMON.|If you don't need/it, you should /store it via PC.
+NPC Route15Gate2FG1OaksAideScript: EXP.ALL gives/EXP points to all/the POKéMON with/you, even if they/don't fight.|It does, however,/reduce the amount/of EXP for each/POKéMON.|If you don't need/it, you should /store it via PC.
+; TODO scripted sign Route15Gate2FBinocularsText: Looked into the/binoculars.|It looks like a/small island!
+SIGN Route15Gate2FG1Binoculars: Looked into the/binoculars.|It looks like a/small island!
+
+;;TEXTS
+Route15Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_15_GATE_1F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  6,  2, BGEVENT_READ, Route15Gate2FG1Binoculars
+
+	def_object_events
+	object_event  4,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route15Gate2FG1OaksAideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

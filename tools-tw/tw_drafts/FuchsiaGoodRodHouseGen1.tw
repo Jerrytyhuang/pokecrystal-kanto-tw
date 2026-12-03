@@ -1,0 +1,37 @@
+@dropline FuchsiaGoodRodG1FishingGuruScript
+@drop warp 1
+@warp 2 = FUCHSIA_CITY, 8
+@warp 3 = FUCHSIA_CITY, 8
+@flags EVENT_GOT_GOOD_ROD_G1
+@raw
+FuchsiaGoodRodG1FishingGuruScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_GOOD_ROD_G1
+	iftrue .after
+	writetext FuchsiaGoodRodG1AskText
+	yesorno
+	iffalse .no
+	writetext FuchsiaGoodRodG1YesText
+	promptbutton
+	verbosegiveitem GOOD_ROD
+	iffalse .done
+	setevent EVENT_GOT_GOOD_ROD_G1
+	closetext
+	end
+.no
+	writetext FuchsiaGoodRodG1NoText
+	waitbutton
+	closetext
+	end
+.after
+	writetext FuchsiaGoodRodG1AfterText
+	waitbutton
+.done
+	closetext
+	end
+
+T FuchsiaGoodRodG1AskText: 我是釣魚大師的/哥哥！|我超～愛/釣魚的！|你喜歡釣魚嗎？
+T FuchsiaGoodRodG1YesText: 太棒了！我喜歡/你的作風！|拿去釣魚吧，/年輕人！
+T FuchsiaGoodRodG1NoText: 唉……/真是太令人/失望了……
+T FuchsiaGoodRodG1AfterText: 你好啊，<PLAYER>！|魚兒上鉤了嗎？

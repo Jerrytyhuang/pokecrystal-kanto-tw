@@ -1,0 +1,64 @@
+@dropline SafariGateG1SafariZoneWorker1Script
+@dropline SafariGateG1SafariZoneWorker2Script
+@warp 1 = FUCHSIA_CITY, 7
+@warp 2 = FUCHSIA_CITY, 7
+@flags EVENT_SAFARI_PAID_G1
+@raw
+; Round 1: the Safari Game is a ¥500 entry; inside, battles are normal wild battles with the
+; player's own balls (Crystal has no Safari battle mode). No step limit.
+SafariGateG1SafariZoneWorker1Script:
+	faceplayer
+	opentext
+	writetext SafariGateG1WelcomeText
+	promptbutton
+	writetext SafariGateG1JoinText
+	special PlaceMoneyTopRight
+	yesorno
+	iffalse .no
+	checkmoney YOUR_MONEY, 500
+	ifequal HAVE_LESS, .poor
+	takemoney YOUR_MONEY, 500
+	special PlaceMoneyTopRight
+	playsound SFX_TRANSACTION
+	writetext SafariGateG1GoodLuckText
+	waitbutton
+	closetext
+	setevent EVENT_SAFARI_PAID_G1
+	end
+.poor
+	writetext SafariGateG1NoMoneyText
+	waitbutton
+	closetext
+	end
+.no
+	writetext SafariGateG1ComeAgainText
+	waitbutton
+	closetext
+	end
+
+SafariGateG1BlockScript:
+	checkevent EVENT_SAFARI_PAID_G1
+	iftrue .ok
+	opentext
+	writetext SafariGateG1StopText
+	waitbutton
+	closetext
+	applymovement PLAYER, SafariGateG1BackMovement
+.ok
+	end
+
+SafariGateG1ExitScript:
+	clearevent EVENT_SAFARI_PAID_G1
+	end
+
+SafariGateG1BackMovement:
+	step DOWN
+	step_end
+
+NPC SafariGateG1SafariZoneWorker2Script: 狩獵地帶裡有/４個區域。|每個區域的/寶可夢都不一樣。|在裡面盡情地/抓寶可夢吧！
+T SafariGateG1WelcomeText: 歡迎來到/狩獵地帶！
+T SafariGateG1JoinText: 只要¥500，/園內的寶可夢/隨你抓！|要參加嗎？
+T SafariGateG1GoodLuckText: 祝你好運！
+T SafariGateG1NoMoneyText: 哎呀！/錢不夠喔！
+T SafariGateG1ComeAgainText: 好的！/歡迎再來！
+T SafariGateG1StopText: 請先到櫃台/付入場費喔！

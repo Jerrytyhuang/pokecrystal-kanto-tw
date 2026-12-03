@@ -1,0 +1,49 @@
+; SafariZoneWest -> SafariZoneWestGen1  15x13 blocks
+warp ('20', '0', 'SAFARI_ZONE_NORTH', '1')
+warp ('21', '0', 'SAFARI_ZONE_NORTH', '2')
+warp ('26', '0', 'SAFARI_ZONE_NORTH', '3')
+warp ('27', '0', 'SAFARI_ZONE_NORTH', '4')
+warp ('29', '22', 'SAFARI_ZONE_CENTER', '3')
+warp ('29', '23', 'SAFARI_ZONE_CENTER', '4')
+warp ('3', '3', 'SAFARI_ZONE_SECRET_HOUSE', '1')
+warp ('11', '11', 'SAFARI_ZONE_WEST_REST_HOUSE', '1')
+bg ('12', '12', 'TEXT_SAFARIZONEWEST_REST_HOUSE_SIGN')
+bg ('17', '3', 'TEXT_SAFARIZONEWEST_FIND_WARDENS_TEETH_SIGN')
+bg ('26', '4', 'TEXT_SAFARIZONEWEST_TRAINER_TIPS')
+bg ('24', '22', 'TEXT_SAFARIZONEWEST_SIGN')
+obj ('8', '20', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEWEST_MAX_POTION', 'MAX_POTION')
+obj ('9', '7', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEWEST_TM_DOUBLE_TEAM', 'TM_DOUBLE_TEAM')
+obj ('18', '18', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEWEST_MAX_REVIVE', 'MAX_REVIVE')
+obj ('19', '7', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_SAFARIZONEWEST_GOLD_TEETH', 'GOLD_TEETH')
+
+_SafariZoneWestRestHouseSignText::
+	text "REST HOUSE"
+	done
+
+_SafariZoneWestFindWardensTeethSignText::
+	text "REQUEST NOTICE"
+
+	para "Please find the"
+	line "SAFARI WARDEN's"
+	cont "lost GOLD TEETH."
+	cont "They're around"
+	cont "here somewhere."
+
+	para "Reward offered!"
+	line "Contact: WARDEN"
+	done
+
+_SafariZoneWestTrainerTipsText::
+	text "TRAINER TIPS"
+
+	para "Zone Exploration"
+	line "Campaign!"
+
+	para "The Search for"
+	line "the SECRET HOUSE!"
+	done
+
+_SafariZoneWestSignText::
+	text "AREA 3"
+	line "EAST: CENTER AREA"
+	done

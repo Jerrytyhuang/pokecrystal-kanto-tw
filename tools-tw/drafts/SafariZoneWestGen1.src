@@ -1,0 +1,53 @@
+; SafariZoneWest -> SafariZoneWestGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SafariZoneWestGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SafariWestG1Item1:
+	itemball MAX_POTION
+
+SafariWestG1Item2:
+	itemball TM_DOUBLE_TEAM ; Gen 1 TM32 (DOUBLE_TEAM) -> Crystal TM32
+
+SafariWestG1Item3:
+	itemball MAX_REVIVE
+
+SafariWestG1Item4:
+	itemball GOLD_TEETH
+
+SIGN SafariWestG1RestHouseSign: REST HOUSE
+SIGN SafariWestG1FindWardensTeethSign: REQUEST NOTICE|Please find the/SAFARI WARDEN's/lost GOLD TEETH./They're around/here somewhere.|Reward offered!/Contact: WARDEN
+SIGN SafariWestG1TrainerTips: TRAINER TIPS|Zone Exploration/Campaign!|The Search for/the SECRET HOUSE!
+SIGN SafariWestG1Sign: AREA 3/EAST: CENTER AREA
+
+;;TEXTS
+SafariZoneWestGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 20,  0, SAFARI_ZONE_NORTH_G1, 1
+	warp_event 21,  0, SAFARI_ZONE_NORTH_G1, 2
+	warp_event 26,  0, SAFARI_ZONE_NORTH_G1, 3
+	warp_event 27,  0, SAFARI_ZONE_NORTH_G1, 4
+	warp_event 29, 22, SAFARI_ZONE_CENTER_G1, 3
+	warp_event 29, 23, SAFARI_ZONE_CENTER_G1, 4
+	warp_event  3,  3, SAFARI_ZONE_SECRET_HOUSE_G1, 1
+	warp_event 11, 11, SAFARI_ZONE_WEST_REST_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 12, 12, BGEVENT_READ, SafariWestG1RestHouseSign
+	bg_event 17,  3, BGEVENT_READ, SafariWestG1FindWardensTeethSign
+	bg_event 26,  4, BGEVENT_READ, SafariWestG1TrainerTips
+	bg_event 24, 22, BGEVENT_READ, SafariWestG1Sign
+
+	def_object_events
+	object_event  8, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariWestG1Item1, EVENT_SZW_ITEM1_G1
+	object_event  9,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariWestG1Item2, EVENT_SZW_ITEM2_G1
+	object_event 18, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariWestG1Item3, EVENT_SZW_ITEM3_G1
+	object_event 19,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SafariWestG1Item4, EVENT_SZW_ITEM4_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

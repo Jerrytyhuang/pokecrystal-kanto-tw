@@ -1,0 +1,154 @@
+; FuchsiaCity -> FuchsiaCityGen1  20x18 blocks
+warp ('5', '13', 'FUCHSIA_MART', '1')
+warp ('11', '27', 'FUCHSIA_BILLS_GRANDPAS_HOUSE', '1')
+warp ('19', '27', 'FUCHSIA_POKECENTER', '1')
+warp ('27', '27', 'WARDENS_HOUSE', '1')
+warp ('18', '3', 'SAFARI_ZONE_GATE', '1')
+warp ('5', '27', 'FUCHSIA_GYM', '1')
+warp ('22', '13', 'FUCHSIA_MEETING_ROOM', '1')
+warp ('31', '27', 'FUCHSIA_GOOD_ROD_HOUSE', '2')
+warp ('31', '24', 'FUCHSIA_GOOD_ROD_HOUSE', '1')
+bg ('15', '23', 'TEXT_FUCHSIACITY_SIGN1 ; inaccessible')
+bg ('25', '15', 'TEXT_FUCHSIACITY_SIGN2')
+bg ('17', '5', 'TEXT_FUCHSIACITY_SAFARI_GAME_SIGN')
+bg ('6', '13', 'TEXT_FUCHSIACITY_MART_SIGN')
+bg ('20', '27', 'TEXT_FUCHSIACITY_POKECENTER_SIGN')
+bg ('27', '29', 'TEXT_FUCHSIACITY_WARDENS_HOME_SIGN')
+bg ('21', '15', 'TEXT_FUCHSIACITY_SAFARI_ZONE_SIGN')
+bg ('5', '29', 'TEXT_FUCHSIACITY_GYM_SIGN')
+bg ('33', '7', 'TEXT_FUCHSIACITY_CHANSEY_SIGN')
+bg ('27', '7', 'TEXT_FUCHSIACITY_VOLTORB_SIGN')
+bg ('13', '7', 'TEXT_FUCHSIACITY_KANGASKHAN_SIGN')
+bg ('31', '13', 'TEXT_FUCHSIACITY_SLOWPOKE_SIGN')
+bg ('13', '15', 'TEXT_FUCHSIACITY_LAPRAS_SIGN')
+bg ('7', '7', 'TEXT_FUCHSIACITY_FOSSIL_SIGN')
+obj ('10', '12', 'SPRITE_YOUNGSTER', 'WALK', 'LEFT_RIGHT', 'TEXT_FUCHSIACITY_YOUNGSTER1')
+obj ('28', '17', 'SPRITE_GAMBLER', 'WALK', 'LEFT_RIGHT', 'TEXT_FUCHSIACITY_GAMBLER')
+obj ('30', '14', 'SPRITE_FISHER', 'STAY', 'DOWN', 'TEXT_FUCHSIACITY_ERIK')
+obj ('24', '8', 'SPRITE_YOUNGSTER', 'STAY', 'UP', 'TEXT_FUCHSIACITY_YOUNGSTER2')
+obj ('31', '5', 'SPRITE_CHANSEY', 'STAY', 'DOWN', 'TEXT_FUCHSIACITY_CHANSEY')
+obj ('25', '6', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_FUCHSIACITY_VOLTORB')
+obj ('12', '6', 'SPRITE_MONSTER', 'WALK', 'LEFT_RIGHT', 'TEXT_FUCHSIACITY_KANGASKHAN')
+obj ('30', '12', 'SPRITE_MONSTER', 'WALK', 'LEFT_RIGHT', 'TEXT_FUCHSIACITY_SLOWPOKE')
+obj ('8', '17', 'SPRITE_SEEL', 'WALK', 'ANY_DIR', 'TEXT_FUCHSIACITY_LAPRAS')
+obj ('6', '5', 'SPRITE_FOSSIL', 'STAY', 'NONE', 'TEXT_FUCHSIACITY_FOSSIL')
+
+_FuchsiaCityYoungster1Text::
+	text "Did you try the"
+	line "SAFARI GAME? Some"
+	cont "#MON can only"
+	cont "be caught there."
+	done
+
+_FuchsiaCityGamblerText::
+	text "SAFARI ZONE has a"
+	line "zoo in front of"
+	cont "the entrance."
+
+	para "Out back is the"
+	line "SAFARI GAME for"
+	cont "catching #MON."
+	done
+
+_FuchsiaCityErikText::
+	text "ERIK: Where's"
+	line "SARA? I said I'd"
+	cont "meet her here."
+	done
+
+_FuchsiaCityYoungster2Text::
+	text "That item ball in"
+	line "there is really a"
+	cont "#MON."
+	done
+
+_FuchsiaCityPokemonText::
+	text "!"
+	done
+
+_FuchsiaCitySignText::
+	text "FUCHSIA CITY"
+	line "Behold! It's"
+	cont "Passion Pink!"
+	done
+
+_FuchsiaCitySafariGameSignText::
+	text "SAFARI GAME"
+	line "#MON-U-CATCH!"
+	done
+
+_FuchsiaCityWardensHomeSignText::
+	text "SAFARI ZONE"
+	line "WARDEN's HOME"
+	done
+
+_FuchsiaCitySafariZoneSignText::
+	text "#MON PARADISE"
+	line "SAFARI ZONE"
+	done
+
+_FuchsiaCityGymSignText::
+	text "FUCHSIA CITY"
+	line "#MON GYM"
+	cont "LEADER: KOGA"
+
+	para "The Poisonous"
+	line "Ninja Master!"
+	done
+
+_FuchsiaCityChanseySignText::
+	text "Name: CHANSEY"
+
+	para "Catching one is"
+	line "all up to chance."
+	prompt
+
+_FuchsiaCityVoltorbSignText::
+	text "Name: VOLTORB"
+
+	para "The very image of"
+	line "a # BALL."
+	prompt
+
+_FuchsiaCityKangaskhanSignText::
+	text "Name: KANGASKHAN"
+
+	para "A maternal #MON"
+	line "that raises its"
+	cont "young in a pouch"
+	cont "on its belly."
+	prompt
+
+_FuchsiaCitySlowpokeSignText::
+	text "Name: SLOWPOKE"
+
+	para "Friendly and very"
+	line "slow moving."
+	prompt
+
+_FuchsiaCityLaprasSignText::
+	text "Name: LAPRAS"
+
+	para "A.K.A. the king"
+	line "of the seas."
+	prompt
+
+_FuchsiaCityFossilSignOmanyteText::
+	text "Name: OMANYTE"
+
+	para "A #MON that"
+	line "was resurrected"
+	cont "from a fossil."
+	prompt
+
+_FuchsiaCityFossilSignKabutoText::
+	text "Name: KABUTO"
+
+	para "A #MON that"
+	line "was resurrected"
+	cont "from a fossil."
+	prompt
+
+_FuchsiaCityFossilSignUndeterminedText::
+	text "..."
+	done

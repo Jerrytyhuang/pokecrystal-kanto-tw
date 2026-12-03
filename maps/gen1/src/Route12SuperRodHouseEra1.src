@@ -1,0 +1,59 @@
+; Route12SuperRodHouse -> Route12SuperRodHouseEra1, Gen 1 layout (round 1).
+	object_const_def
+
+Route12SuperRodHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+
+Route12SuperRodG1FishingGuruScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_SUPER_ROD_G1
+	iftrue .after
+	writetext Route12SuperRodG1AskText
+	yesorno
+	iffalse .no
+	writetext Route12SuperRodG1YesText
+	promptbutton
+	verbosegiveitem SUPER_ROD
+	iffalse .done
+	setevent EVENT_GOT_SUPER_ROD_G1
+	writetext Route12SuperRodG1WayOfLifeText
+	waitbutton
+	closetext
+	end
+.no
+	writetext Route12SuperRodG1NoText
+	waitbutton
+	closetext
+	end
+.after
+	writetext Route12SuperRodG1AfterText
+	waitbutton
+.done
+	closetext
+	end
+
+T Route12SuperRodG1AskText: 我是釣魚大師的/弟弟！|我超～愛/釣魚的！|你喜歡釣魚嗎？
+T Route12SuperRodG1YesText: 太棒了！我喜歡/你的作風！|拿去釣魚吧，/年輕人！
+T Route12SuperRodG1WayOfLifeText: 釣魚是一種/生活方式！|從大海到河川，/出發去釣大魚吧！
+T Route12SuperRodG1NoText: 唉……/真是太令人/失望了……
+T Route12SuperRodG1AfterText: 你好啊，<PLAYER>！|在任何水域都能/用厲害釣竿！|可以釣到/各種不同的/寶可夢。
+
+;;TEXTS
+Route12SuperRodHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, ROUTE_12, 4
+	warp_event  3,  7, ROUTE_12, 4
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route12SuperRodG1FishingGuruScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

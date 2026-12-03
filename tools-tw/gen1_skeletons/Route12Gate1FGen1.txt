@@ -1,0 +1,12 @@
+; Route12Gate1F -> Route12Gate1FGen1  5x4 blocks
+warp ('4', '0', 'LAST_MAP', '1')
+warp ('5', '0', 'LAST_MAP', '2')
+warp ('4', '7', 'LAST_MAP', '3')
+warp ('5', '7', 'LAST_MAP', '3')
+warp ('8', '6', 'ROUTE_12_GATE_2F', '1')
+obj ('1', '3', 'SPRITE_GUARD', 'STAY', 'NONE', 'TEXT_ROUTE12GATE1F_GUARD')
+
+_Route12Gate1FGuardText::
+	text "There's a lookout"
+	line "spot upstairs."
+	done

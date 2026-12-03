@@ -1,0 +1,90 @@
+; SafariZoneGate -> SafariZoneGateGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SafariZoneGateGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+
+; Round 1: the Safari Game is a ¥500 entry; inside, battles are normal wild battles with the
+; player's own balls (Crystal has no Safari battle mode). No step limit.
+SafariGateG1SafariZoneWorker1Script:
+	faceplayer
+	opentext
+	writetext SafariGateG1WelcomeText
+	promptbutton
+	writetext SafariGateG1JoinText
+	special PlaceMoneyTopRight
+	yesorno
+	iffalse .no
+	checkmoney YOUR_MONEY, 500
+	ifequal HAVE_LESS, .poor
+	takemoney YOUR_MONEY, 500
+	special PlaceMoneyTopRight
+	playsound SFX_TRANSACTION
+	writetext SafariGateG1GoodLuckText
+	waitbutton
+	closetext
+	setevent EVENT_SAFARI_PAID_G1
+	end
+.poor
+	writetext SafariGateG1NoMoneyText
+	waitbutton
+	closetext
+	end
+.no
+	writetext SafariGateG1ComeAgainText
+	waitbutton
+	closetext
+	end
+
+SafariGateG1BlockScript:
+	checkevent EVENT_SAFARI_PAID_G1
+	iftrue .ok
+	opentext
+	writetext SafariGateG1StopText
+	waitbutton
+	closetext
+	applymovement PLAYER, SafariGateG1BackMovement
+.ok
+	end
+
+SafariGateG1ExitScript:
+	clearevent EVENT_SAFARI_PAID_G1
+	end
+
+SafariGateG1BackMovement:
+	step DOWN
+	step_end
+
+NPC SafariGateG1SafariZoneWorker2Script: 狩獵地帶裡有/４個區域。|每個區域的/寶可夢都不一樣。|在裡面盡情地/抓寶可夢吧！
+T SafariGateG1WelcomeText: 歡迎來到/狩獵地帶！
+T SafariGateG1JoinText: 只要¥500，/園內的寶可夢/隨你抓！|要參加嗎？
+T SafariGateG1GoodLuckText: 祝你好運！
+T SafariGateG1NoMoneyText: 哎呀！/錢不夠喔！
+T SafariGateG1ComeAgainText: 好的！/歡迎再來！
+T SafariGateG1StopText: 請先到櫃台/付入場費喔！
+
+;;TEXTS
+SafariZoneGateGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  5, FUCHSIA_CITY, 7
+	warp_event  4,  5, FUCHSIA_CITY, 7
+	warp_event  3,  0, SAFARI_ZONE_CENTER_G1, 1
+	warp_event  4,  0, SAFARI_ZONE_CENTER_G1, 2
+
+	def_coord_events
+	coord_event  3,  1, -1, SafariGateG1BlockScript
+	coord_event  4,  1, -1, SafariGateG1BlockScript
+	coord_event  3,  4, -1, SafariGateG1ExitScript
+	coord_event  4,  4, -1, SafariGateG1ExitScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  6,  2, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariGateG1SafariZoneWorker1Script, -1
+	object_event  1,  4, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariGateG1SafariZoneWorker2Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

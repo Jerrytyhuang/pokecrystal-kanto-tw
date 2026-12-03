@@ -121,9 +121,13 @@ INCLUDE "data/moves/effects.asm"
 INCLUDE "engine/events/kurt_selectquantity_interpretjoypad.asm"
 
 
-SECTION "bankA", ROMX
+SECTION "Link Engine", ROMX
 
 INCLUDE "engine/link/link.asm"
+
+
+SECTION "bankA", ROMX
+
 INCLUDE "engine/overworld/wildmons.asm"
 INCLUDE "engine/battle/link_result.asm"
 

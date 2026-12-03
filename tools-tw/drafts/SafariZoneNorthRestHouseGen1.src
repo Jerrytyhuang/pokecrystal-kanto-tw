@@ -1,0 +1,29 @@
+; SafariZoneNorthRestHouse -> SafariZoneNorthRestHouseGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SafariZoneNorthRestHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SafariNorthRestG1ScientistScript: You can keep any/item you find on/the ground here.|But, you'll run/out of time if/you try for all/of them at once!
+NPC SafariNorthRestG1SafariZoneWorkerScript: Go to the deepest/part of the/SAFARI ZONE. You/will win a prize!
+NPC SafariNorthRestG1GentlemanScript: My EEVEE evolved/into FLAREON!|But, a friend's/EEVEE turned into/a VAPOREON!/I wonder why?
+
+;;TEXTS
+SafariZoneNorthRestHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, SAFARI_ZONE_NORTH_G1, 9
+	warp_event  3,  7, SAFARI_ZONE_NORTH_G1, 9
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  6,  3, SPRITE_SCIENTIST, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariNorthRestG1ScientistScript, -1
+	object_event  3,  4, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariNorthRestG1SafariZoneWorkerScript, -1
+	object_event  1,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariNorthRestG1GentlemanScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

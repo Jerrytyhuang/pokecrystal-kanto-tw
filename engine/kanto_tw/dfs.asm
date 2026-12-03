@@ -214,6 +214,19 @@ TW_FetchGlyph:
 	jr c, .font_b
 	ld l, e
 	ld h, a
+	; third bank boundary
+	ld a, l
+	sub LOW(TW_FONT0_COUNT)
+	ld e, a
+	ld a, h
+	sbc HIGH(TW_FONT0_COUNT)
+	jr c, .font_c
+	ld l, e
+	ld h, a
+	ld de, TWFontD
+	ld a, BANK(TWFontD)
+	jr .got_font
+.font_c
 	ld de, TWFontC
 	ld a, BANK(TWFontC)
 	jr .got_font

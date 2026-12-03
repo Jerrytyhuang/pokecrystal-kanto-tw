@@ -1,0 +1,39 @@
+; WardensHouse -> WardensHouseEra1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+WardensHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted WardensHouseWardenText: WARDEN: Hif fuff/hefifoo!|Ha lof ha feef ee/hafahi ho. Heff/hee fwee! ## Ah howhee ho hoo!/Eef ee hafahi ho! ## Ha? He ohay heh/ha hoo ee haheh! ## <PLAYER> gave the/GOLD TEETH to the/WARDEN! ## |The WARDEN popped/in his teeth! ## WARDEN: Thanks,/kid! No one could/understand a word/that I said.|I couldn't work/that way./Let me give you/something for/your trouble. ## <PLAYER> received//! ## WARDEN: HM04/teaches STRENGTH!|It lets POKéMON/move boulders/when you're out-/side of battle.|Oh yes, did you/find SECRET HOUSE/in SAFARI ZONE?|If you do, you/win an HM!|I hear it's the/rare SURF HM. ## Your pack is/stuffed full!
+NPC WardensHouseG1WardenScript: WARDEN: Hif fuff/hefifoo!|Ha lof ha feef ee/hafahi ho. Heff/hee fwee!
+WardensHouseG1Item1:
+	itemball RARE_CANDY
+
+; TODO scripted BoulderText: 
+NPC WardensHouseG1BoulderScript: ?
+; TODO scripted sign WardensHouseDisplayText: POKéMON photos/and fossils. ## Old POKéMON/merchandise.
+SIGN WardensHouseG1Display: POKéMON photos/and fossils.
+; TODO scripted sign WardensHouseDisplayText: POKéMON photos/and fossils. ## Old POKéMON/merchandise.
+SIGN WardensHouseG1Display: POKéMON photos/and fossils.
+
+;;TEXTS
+WardensHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4,  7, LAST_MAP, 4 ; TODO dest
+	warp_event  5,  7, LAST_MAP, 4 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  4,  3, BGEVENT_READ, WardensHouseG1Display
+	bg_event  5,  3, BGEVENT_READ, WardensHouseG1Display
+
+	def_object_events
+	object_event  2,  3, SPRITE_GRAMPS, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WardensHouseG1WardenScript, -1
+	object_event  8,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, WardensHouseG1Item1, EVENT_WARDEN_ITEM1_G1
+	object_event  8,  4, SPRITE_BOULDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WardensHouseG1BoulderScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

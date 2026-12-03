@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 Y = Path("/workspace/pokeyellow-zh/data/wild/maps")
 B, E = "; gen1-wild begin", "; gen1-wild end"
-FIX = {"MR_MIME": "MR__MIME"}
+FIX = {"MR_MIME": "MR__MIME", "FARFETCHD": "FARFETCH_D"}
 TABLES = [  # (yellow file, crystal map const)
     ("MtMoon1F", "MOUNT_MOON"),
     ("MtMoonB1F", "MOUNT_MOON_B1F_GEN1"),
@@ -32,6 +32,15 @@ TABLES = [  # (yellow file, crystal map const)
     ("PokemonTower5F", "POKEMON_TOWER_5F_G1"),
     ("PokemonTower6F", "POKEMON_TOWER_6F_G1"),
     ("PokemonTower7F", "POKEMON_TOWER_7F_G1"),
+    ("Route11", "ROUTE_11"),
+    ("Route12", "ROUTE_12"),
+    ("Route13", "ROUTE_13"),
+    ("Route14", "ROUTE_14"),
+    ("Route15", "ROUTE_15"),
+    ("SafariZoneCenter", "SAFARI_ZONE_CENTER_G1"),
+    ("SafariZoneEast", "SAFARI_ZONE_EAST_G1"),
+    ("SafariZoneNorth", "SAFARI_ZONE_NORTH_G1"),
+    ("SafariZoneWest", "SAFARI_ZONE_WEST_G1"),
 ]
 
 

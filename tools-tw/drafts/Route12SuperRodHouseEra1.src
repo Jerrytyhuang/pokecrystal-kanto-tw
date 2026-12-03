@@ -1,0 +1,26 @@
+; Route12SuperRodHouse -> Route12SuperRodHouseEra1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route12SuperRodHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route12SuperRodHouseFishingGuruText: I'm the FISHING/GURU's brother!|I simply Looove/fishing!|Do you like to/fish? ## Grand! I like/your style!|Take this and/fish, young one!|<PLAYER> received/a /! ## |Fishing is a way/of life!|From the seas to/rivers, go out/and land the big/one! ## Oh... That's so/disappointing... ## Hello there,/<PLAYER>!|Use the SUPER ROD/in any water!/You can catch/different kinds/of POKéMON.|Try fishing/wherever you can! ## Oh no!|I had a gift for/you, but you have/no room for it!
+NPC Route12SuperRodG1FishingGuruScript: I'm the FISHING/GURU's brother!|I simply Looove/fishing!|Do you like to/fish?
+
+;;TEXTS
+Route12SuperRodHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, LAST_MAP, 4 ; TODO dest
+	warp_event  3,  7, LAST_MAP, 4 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route12SuperRodG1FishingGuruScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

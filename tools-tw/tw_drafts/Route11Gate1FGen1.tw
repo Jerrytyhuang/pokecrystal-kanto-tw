@@ -1,0 +1,5 @@
+Route11Gate1FG1GuardScript = 抓了很多寶可夢以後，/想名字很傷腦筋吧？|紫苑鎮有個人/會幫寶可夢的/暱稱打分數。|他也能幫你/改名字喔！
+@warp 1 = ROUTE_11, 1
+@warp 2 = ROUTE_11, 2
+@warp 3 = ROUTE_11, 3
+@warp 4 = ROUTE_11, 4

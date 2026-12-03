@@ -39,6 +39,9 @@ Marts:
 	dw MartVermilionG1
 	dw MartLavenderG1
 	dw MartPewterG1
+	dw MartFuchsiaG1
+	dw MartSaffronG1
+	dw MartCinnabarG1
 	assert_table_length NUM_MARTS
 
 MartCherrygrove:
@@ -453,4 +456,35 @@ MartPewterG1: ; Pokemon Yellow Pewter Mart
 	db BURN_HEAL
 	db AWAKENING
 	db PARLYZ_HEAL
+	db -1 ; end
+
+MartFuchsiaG1: ; Pokemon Yellow Fuchsia Mart
+	db 6 ; # items
+	db ULTRA_BALL
+	db GREAT_BALL
+	db HYPER_POTION
+	db REVIVE
+	db FULL_HEAL
+	db SUPER_REPEL
+	db -1 ; end
+
+MartSaffronG1: ; Pokemon Yellow Saffron Mart
+	db 6 ; # items
+	db GREAT_BALL
+	db HYPER_POTION
+	db MAX_REPEL
+	db ESCAPE_ROPE
+	db FULL_HEAL
+	db REVIVE
+	db -1 ; end
+
+MartCinnabarG1: ; Pokemon Yellow Cinnabar Mart
+	db 7 ; # items
+	db ULTRA_BALL
+	db GREAT_BALL
+	db HYPER_POTION
+	db MAX_REPEL
+	db ESCAPE_ROPE
+	db FULL_HEAL
+	db REVIVE
 	db -1 ; end

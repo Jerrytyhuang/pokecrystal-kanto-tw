@@ -1,0 +1,49 @@
+; Route12Gate2F -> Route12Gate2FGen1  4x4 blocks
+warp ('7', '7', 'ROUTE_12_GATE_1F', '5')
+bg ('1', '2', 'TEXT_ROUTE12GATE2F_LEFT_BINOCULARS')
+bg ('6', '2', 'TEXT_ROUTE12GATE2F_RIGHT_BINOCULARS')
+obj ('3', '4', 'SPRITE_BRUNETTE_GIRL', 'WALK', 'UP_DOWN', 'TEXT_ROUTE12GATE2F_BRUNETTE_GIRL')
+
+_Route12Gate2FBrunetteGirlYouCanHaveThisText::
+	text "My #MON's"
+	line "ashes are stored"
+	cont "in #MON TOWER."
+
+	para "You can have this"
+	line "TM. I don't need"
+	cont "it anymore..."
+	prompt
+
+_Route12Gate2FBrunetteGirlReceivedTM39Text::
+	text "<PLAYER> received"
+	line "TM39!@"
+	text_end
+
+_Route12Gate2FBrunetteGirlTM39ExplanationText::
+	text "TM39 is a move"
+	line "called SWIFT."
+
+	para "It's very accurate,"
+	line "so use it during"
+	cont "battles you can't"
+	cont "afford to lose."
+	done
+
+_Route12Gate2FBrunetteGirlTM39NoRoomText::
+	text "You don't have"
+	line "room for this."
+	done
+
+_Route12Gate2FLeftBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "A man fishing!"
+	done
+
+_Route12Gate2FRightBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "It's #MON TOWER!"
+	done

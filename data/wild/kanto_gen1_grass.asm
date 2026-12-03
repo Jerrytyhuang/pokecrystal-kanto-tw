@@ -620,6 +620,258 @@ KantoGen1GrassWildMons:
 	db 24, CUBONE
 	db 24, HAUNTER
 	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_11 ; yellow Route11
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 16, PIDGEY
+	db 15, RATTATA
+	db 18, PIDGEY
+	db 15, DROWZEE
+	db 17, RATTATA
+	db 18, PIDGEOTTO
+	db 17, RATICATE
+	; day
+	db 16, PIDGEY
+	db 15, RATTATA
+	db 18, PIDGEY
+	db 15, DROWZEE
+	db 17, RATTATA
+	db 18, PIDGEOTTO
+	db 17, RATICATE
+	; nite
+	db 16, PIDGEY
+	db 15, RATTATA
+	db 18, PIDGEY
+	db 15, DROWZEE
+	db 17, RATTATA
+	db 18, PIDGEOTTO
+	db 17, RATICATE
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_12 ; yellow Route12
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 25, ODDISH
+	db 25, BELLSPROUT
+	db 28, PIDGEY
+	db 28, PIDGEOTTO
+	db 27, ODDISH
+	db 29, GLOOM
+	db 26, FARFETCH_D
+	; day
+	db 25, ODDISH
+	db 25, BELLSPROUT
+	db 28, PIDGEY
+	db 28, PIDGEOTTO
+	db 27, ODDISH
+	db 29, GLOOM
+	db 26, FARFETCH_D
+	; nite
+	db 25, ODDISH
+	db 25, BELLSPROUT
+	db 28, PIDGEY
+	db 28, PIDGEOTTO
+	db 27, ODDISH
+	db 29, GLOOM
+	db 26, FARFETCH_D
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_13 ; yellow Route13
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 25, ODDISH
+	db 25, BELLSPROUT
+	db 28, PIDGEOTTO
+	db 28, PIDGEY
+	db 27, ODDISH
+	db 29, GLOOM
+	db 26, FARFETCH_D
+	; day
+	db 25, ODDISH
+	db 25, BELLSPROUT
+	db 28, PIDGEOTTO
+	db 28, PIDGEY
+	db 27, ODDISH
+	db 29, GLOOM
+	db 26, FARFETCH_D
+	; nite
+	db 25, ODDISH
+	db 25, BELLSPROUT
+	db 28, PIDGEOTTO
+	db 28, PIDGEY
+	db 27, ODDISH
+	db 29, GLOOM
+	db 26, FARFETCH_D
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_14 ; yellow Route14
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 26, ODDISH
+	db 26, BELLSPROUT
+	db 24, VENONAT
+	db 30, PIDGEOTTO
+	db 28, ODDISH
+	db 30, GLOOM
+	db 30, VENOMOTH
+	; day
+	db 26, ODDISH
+	db 26, BELLSPROUT
+	db 24, VENONAT
+	db 30, PIDGEOTTO
+	db 28, ODDISH
+	db 30, GLOOM
+	db 30, VENOMOTH
+	; nite
+	db 26, ODDISH
+	db 26, BELLSPROUT
+	db 24, VENONAT
+	db 30, PIDGEOTTO
+	db 28, ODDISH
+	db 30, GLOOM
+	db 30, VENOMOTH
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_15 ; yellow Route15
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 26, ODDISH
+	db 26, BELLSPROUT
+	db 24, VENONAT
+	db 32, PIDGEOTTO
+	db 28, ODDISH
+	db 30, GLOOM
+	db 30, VENOMOTH
+	; day
+	db 26, ODDISH
+	db 26, BELLSPROUT
+	db 24, VENONAT
+	db 32, PIDGEOTTO
+	db 28, ODDISH
+	db 30, GLOOM
+	db 30, VENOMOTH
+	; nite
+	db 26, ODDISH
+	db 26, BELLSPROUT
+	db 24, VENONAT
+	db 32, PIDGEOTTO
+	db 28, ODDISH
+	db 30, GLOOM
+	db 30, VENOMOTH
+	end_grass_wildmons
+
+	def_grass_wildmons SAFARI_ZONE_CENTER_G1 ; yellow SafariZoneCenter
+	db 12 percent, 12 percent, 12 percent ; encounter rates: morn/day/nite
+	; morn
+	db 14, NIDORAN_M
+	db 36, NIDORAN_F
+	db 24, EXEGGCUTE
+	db 20, RHYHORN
+	db 23, NIDORINO
+	db 27, PARAS
+	db  7, CHANSEY
+	; day
+	db 14, NIDORAN_M
+	db 36, NIDORAN_F
+	db 24, EXEGGCUTE
+	db 20, RHYHORN
+	db 23, NIDORINO
+	db 27, PARAS
+	db  7, CHANSEY
+	; nite
+	db 14, NIDORAN_M
+	db 36, NIDORAN_F
+	db 24, EXEGGCUTE
+	db 20, RHYHORN
+	db 23, NIDORINO
+	db 27, PARAS
+	db  7, CHANSEY
+	end_grass_wildmons
+
+	def_grass_wildmons SAFARI_ZONE_EAST_G1 ; yellow SafariZoneEast
+	db 12 percent, 12 percent, 12 percent ; encounter rates: morn/day/nite
+	; morn
+	db 21, NIDORAN_M
+	db 29, NIDORAN_F
+	db 22, EXEGGCUTE
+	db 21, TAUROS
+	db 32, NIDORINA
+	db 26, EXEGGCUTE
+	db 15, SCYTHER
+	; day
+	db 21, NIDORAN_M
+	db 29, NIDORAN_F
+	db 22, EXEGGCUTE
+	db 21, TAUROS
+	db 32, NIDORINA
+	db 26, EXEGGCUTE
+	db 15, SCYTHER
+	; nite
+	db 21, NIDORAN_M
+	db 29, NIDORAN_F
+	db 22, EXEGGCUTE
+	db 21, TAUROS
+	db 32, NIDORINA
+	db 26, EXEGGCUTE
+	db 15, SCYTHER
+	end_grass_wildmons
+
+	def_grass_wildmons SAFARI_ZONE_NORTH_G1 ; yellow SafariZoneNorth
+	db 12 percent, 12 percent, 12 percent ; encounter rates: morn/day/nite
+	; morn
+	db 36, NIDORAN_M
+	db 14, NIDORAN_F
+	db 20, EXEGGCUTE
+	db 25, RHYHORN
+	db 23, NIDORINA
+	db 16, CUBONE
+	db 15, PINSIR
+	; day
+	db 36, NIDORAN_M
+	db 14, NIDORAN_F
+	db 20, EXEGGCUTE
+	db 25, RHYHORN
+	db 23, NIDORINA
+	db 16, CUBONE
+	db 15, PINSIR
+	; nite
+	db 36, NIDORAN_M
+	db 14, NIDORAN_F
+	db 20, EXEGGCUTE
+	db 25, RHYHORN
+	db 23, NIDORINA
+	db 16, CUBONE
+	db 15, PINSIR
+	end_grass_wildmons
+
+	def_grass_wildmons SAFARI_ZONE_WEST_G1 ; yellow SafariZoneWest
+	db 12 percent, 12 percent, 12 percent ; encounter rates: morn/day/nite
+	; morn
+	db 29, NIDORAN_M
+	db 21, NIDORAN_F
+	db 22, EXEGGCUTE
+	db 21, TAUROS
+	db 32, NIDORINO
+	db 26, EXEGGCUTE
+	db 27, TANGELA
+	; day
+	db 29, NIDORAN_M
+	db 21, NIDORAN_F
+	db 22, EXEGGCUTE
+	db 21, TAUROS
+	db 32, NIDORINO
+	db 26, EXEGGCUTE
+	db 27, TANGELA
+	; nite
+	db 29, NIDORAN_M
+	db 21, NIDORAN_F
+	db 22, EXEGGCUTE
+	db 21, TAUROS
+	db 32, NIDORINO
+	db 26, EXEGGCUTE
+	db 27, TANGELA
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

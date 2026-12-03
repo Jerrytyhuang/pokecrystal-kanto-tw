@@ -1,0 +1,47 @@
+; Route13 -> Route13Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route13Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute13G1A BIRD_KEEPER BIRD_KEEPER_R13_G1A EVENT_BEAT_R13_TRAINER_0_G1: My bird POKéMON/want to scrap! || My/bird combo lost? || My POKéMON look/happy even though/they lost.
+TRAINER TrainerRoute13G1B PICNICKER PICNICKER_R13_G1B EVENT_BEAT_R13_TRAINER_1_G1: I'm told I'm good/for a kid! || Ohh!/I lost! || I want to become/a good trainer./I'll train hard.
+TRAINER TrainerRoute13G1C PICNICKER PICNICKER_R13_G1C EVENT_BEAT_R13_TRAINER_2_G1: Wow! Your BADGEs/are too cool! || Not/enough! || You got those/BADGEs from GYM/LEADERs. I know!
+TRAINER TrainerRoute13G1D PICNICKER PICNICKER_R13_G1D EVENT_BEAT_R13_TRAINER_3_G1: My cute POKéMON/wish to make your/acquaintance. || Wow!/You totally won! || You have to make/POKéMON fight to/toughen them up!
+TRAINER TrainerRoute13G1E PICNICKER PICNICKER_R13_G1E EVENT_BEAT_R13_TRAINER_4_G1: I found CARBOS in/a cave once. || Just/messed up! || CARBOS boosted/the SPEED of my/POKéMON.
+TRAINER TrainerRoute13G1F BIRD_KEEPER BIRD_KEEPER_R13_G1F EVENT_BEAT_R13_TRAINER_5_G1: The wind's blowing/my way! || The/wind turned! || I'm beat. I guess/I'll FLY home.
+TRAINER TrainerRoute13G1G BEAUTY BEAUTY_R13_G1G EVENT_BEAT_R13_TRAINER_6_G1: Sure, I'll play/with you! || Oh!/You little brute! || I wonder which is/stronger, male or/female POKéMON?
+TRAINER TrainerRoute13G1H BEAUTY BEAUTY_R13_G1H EVENT_BEAT_R13_TRAINER_7_G1: Do you want to/POKéMON with me? || It's over/already? || I don't know/anything about/POKéMON. I just/like cool ones!
+TRAINER TrainerRoute13G1I BIKER BIKER_R13_G1I EVENT_BEAT_R13_TRAINER_8_G1: What're you/lookin' at? || Dang!/Stripped gears! || Get lost!
+TRAINER TrainerRoute13G1J BIRD_KEEPER BIRD_KEEPER_R13_G1J EVENT_BEAT_R13_TRAINER_9_G1: I always go with/bird POKéMON! || Out/of power! || I wish I could/fly like PIDGEY/and PIDGEOTTO...
+SIGN Route13G1TrainerTips1: TRAINER TIPS|Look to the left/of that post!
+SIGN Route13G1TrainerTips2: TRAINER TIPS|Use SELECT to/switch items in/the ITEM window!
+SIGN Route13G1Sign: ROUTE 13/North to SILENCE/BRIDGE
+
+;;TEXTS
+Route13Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 15, 13, BGEVENT_READ, Route13G1TrainerTips1
+	bg_event 33,  5, BGEVENT_READ, Route13G1TrainerTips2
+	bg_event 31, 11, BGEVENT_READ, Route13G1Sign
+
+	def_object_events
+	object_event 49, 10, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1A, -1
+	object_event 48, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1B, -1
+	object_event 27,  9, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1C, -1
+	object_event 23, 10, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1D, -1
+	object_event 50,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute13G1E, -1
+	object_event 12,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1F, -1
+	object_event 33,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute13G1G, -1
+	object_event 32,  6, SPRITE_BEAUTY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1H, -1
+	object_event 10,  7, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute13G1I, -1
+	object_event  7, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute13G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

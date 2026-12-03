@@ -722,4 +722,91 @@ INCLUDE "maps/gen1/PokemonTower6FGen1.asm"
 
 SECTION "R1 Map PokemonTower7FGen1", ROMX
 INCLUDE "maps/gen1/PokemonTower7FGen1.asm"
+
+SECTION "R1 Map Route11Gen1", ROMX
+INCLUDE "maps/gen1/Route11Gen1.asm"
+
+SECTION "R1 Map Route11Gate1FGen1", ROMX
+INCLUDE "maps/gen1/Route11Gate1FGen1.asm"
+
+SECTION "R1 Map Route11Gate2FGen1", ROMX
+INCLUDE "maps/gen1/Route11Gate2FGen1.asm"
+
+SECTION "R1 Map Route12Gen1", ROMX
+INCLUDE "maps/gen1/Route12Gen1.asm"
+
+SECTION "R1 Map Route12Gate1FGen1", ROMX
+INCLUDE "maps/gen1/Route12Gate1FGen1.asm"
+
+SECTION "R1 Map Route12Gate2FGen1", ROMX
+INCLUDE "maps/gen1/Route12Gate2FGen1.asm"
+
+SECTION "R1 Map Route12SuperRodHouseEra1", ROMX
+INCLUDE "maps/gen1/Route12SuperRodHouseEra1.asm"
+
+SECTION "R1 Map Route13Gen1", ROMX
+INCLUDE "maps/gen1/Route13Gen1.asm"
+
+SECTION "R1 Map Route14Gen1", ROMX
+INCLUDE "maps/gen1/Route14Gen1.asm"
+
+SECTION "R1 Map Route15Gen1", ROMX
+INCLUDE "maps/gen1/Route15Gen1.asm"
+
+SECTION "R1 Map Route15Gate1FGen1", ROMX
+INCLUDE "maps/gen1/Route15Gate1FGen1.asm"
+
+SECTION "R1 Map Route15Gate2FGen1", ROMX
+INCLUDE "maps/gen1/Route15Gate2FGen1.asm"
+
+SECTION "R1 Map FuchsiaCityGen1", ROMX
+INCLUDE "maps/gen1/FuchsiaCityGen1.asm"
+
+SECTION "R1 Map FuchsiaGymGen1", ROMX
+INCLUDE "maps/gen1/FuchsiaGymGen1.asm"
+
+SECTION "R1 Map FuchsiaMartEra1", ROMX
+INCLUDE "maps/gen1/FuchsiaMartEra1.asm"
+
+SECTION "R1 Map FuchsiaBillHouseEra1", ROMX
+INCLUDE "maps/gen1/FuchsiaBillHouseEra1.asm"
+
+SECTION "R1 Map SafariOfficeEra1", ROMX
+INCLUDE "maps/gen1/SafariOfficeEra1.asm"
+
+SECTION "R1 Map WardensHouseEra1", ROMX
+INCLUDE "maps/gen1/WardensHouseEra1.asm"
+
+SECTION "R1 Map FuchsiaGoodRodHouseGen1", ROMX
+INCLUDE "maps/gen1/FuchsiaGoodRodHouseGen1.asm"
+
+SECTION "R1 Map SafariZoneGateGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneGateGen1.asm"
+
+SECTION "R1 Map SafariZoneCenterGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneCenterGen1.asm"
+
+SECTION "R1 Map SafariZoneCenterRestHouseGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneCenterRestHouseGen1.asm"
+
+SECTION "R1 Map SafariZoneEastGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneEastGen1.asm"
+
+SECTION "R1 Map SafariZoneEastRestHouseGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneEastRestHouseGen1.asm"
+
+SECTION "R1 Map SafariZoneNorthGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneNorthGen1.asm"
+
+SECTION "R1 Map SafariZoneNorthRestHouseGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneNorthRestHouseGen1.asm"
+
+SECTION "R1 Map SafariZoneWestGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneWestGen1.asm"
+
+SECTION "R1 Map SafariZoneWestRestHouseGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneWestRestHouseGen1.asm"
+
+SECTION "R1 Map SafariZoneSecretHouseGen1", ROMX
+INCLUDE "maps/gen1/SafariZoneSecretHouseGen1.asm"
 ; r1maps end

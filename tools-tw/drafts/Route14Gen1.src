@@ -1,0 +1,43 @@
+; Route14 -> Route14Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route14Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute14G1A BIRD_KEEPER BIRD_KEEPER_R14_G1A EVENT_BEAT_R14_TRAINER_0_G1: You need to use/TMs to teach good/moves to POKéMON! || Not/good enough! || You have some HMs,/right? POKéMON/can't ever forget/those moves.
+TRAINER TrainerRoute14G1B BIRD_KEEPER BIRD_KEEPER_R14_G1B EVENT_BEAT_R14_TRAINER_1_G1: My bird POKéMON/should be ready/for battle. || Not/ready yet! || They need to learn/better moves.
+TRAINER TrainerRoute14G1C BIRD_KEEPER BIRD_KEEPER_R14_G1C EVENT_BEAT_R14_TRAINER_2_G1: TMs are on sale/in CELADON!/But, only a few/people have HMs! || Aww,/bummer! || Teach POKéMON/moves of the same/element type for/more power.
+TRAINER TrainerRoute14G1D BIRD_KEEPER BIRD_KEEPER_R14_G1D EVENT_BEAT_R14_TRAINER_3_G1: Have you taught/your bird POKéMON/how to FLY? || Shot/down in flames! || Bird POKéMON are/my true love!
+TRAINER TrainerRoute14G1E BIRD_KEEPER BIRD_KEEPER_R14_G1E EVENT_BEAT_R14_TRAINER_4_G1: Have you heard of/the legendary/POKéMON? || Why?/Why'd I lose? || The 3 legendary/POKéMON are all/birds of prey.
+TRAINER TrainerRoute14G1F BIRD_KEEPER BIRD_KEEPER_R14_G1F EVENT_BEAT_R14_TRAINER_5_G1: I'm not into it,/but OK! Let's go! || I/knew it! || Winning, losing,/it doesn't matter/in the long run!
+TRAINER TrainerRoute14G1G BIKER BIKER_R14_G1G EVENT_BEAT_R14_TRAINER_6_G1: C'mon, c'mon./Let's go, let's/go, let's go! || Arrg!/Lost! Get lost! || What, what, what?/What do you want?
+TRAINER TrainerRoute14G1H BIKER BIKER_R14_G1H EVENT_BEAT_R14_TRAINER_7_G1: Perfect! I need to/burn some time! || What?/You!? || Raising POKéMON/is a drag, man.
+TRAINER TrainerRoute14G1I BIKER BIKER_R14_G1I EVENT_BEAT_R14_TRAINER_8_G1: We ride out here/because there's/more room! || Wipe out! || It's cool you/made your POKéMON/so strong!|Might is right!/And you know it!
+TRAINER TrainerRoute14G1J BIKER BIKER_R14_G1J EVENT_BEAT_R14_TRAINER_9_G1: POKéMON fight?/Cool! Rumble! || Blown/away! || You know who'd/win, you and me/one on one!
+SIGN Route14G1Sign: ROUTE 14/West to FUCHSIA/CITY
+
+;;TEXTS
+Route14Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 17, 13, BGEVENT_READ, Route14G1Sign
+
+	def_object_events
+	object_event  4,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute14G1A, -1
+	object_event 15,  6, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerRoute14G1B, -1
+	object_event 12, 11, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1C, -1
+	object_event 14, 15, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute14G1D, -1
+	object_event 15, 31, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute14G1E, -1
+	object_event  6, 49, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1F, -1
+	object_event  5, 39, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1G, -1
+	object_event  4, 30, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1H, -1
+	object_event 15, 30, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute14G1I, -1
+	object_event  4, 31, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute14G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

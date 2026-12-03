@@ -1,0 +1,22 @@
+; Route11Gate1F -> Route11Gate1FGen1  4x5 blocks
+warp ('0', '4', 'LAST_MAP', '1')
+warp ('0', '5', 'LAST_MAP', '2')
+warp ('7', '4', 'LAST_MAP', '3')
+warp ('7', '5', 'LAST_MAP', '4')
+warp ('6', '8', 'ROUTE_11_GATE_2F', '1')
+obj ('4', '1', 'SPRITE_GUARD', 'STAY', 'NONE', 'TEXT_ROUTE11GATE1F_GUARD')
+
+_Route11Gate1FGuardText::
+	text "When you catch"
+	line "lots of #MON,"
+	cont "isn't it hard to"
+	cont "think up names?"
+
+	para "In LAVENDER TOWN,"
+	line "there's a man who"
+	cont "rates #MON"
+	cont "nicknames."
+
+	para "He'll help you"
+	line "rename them too!"
+	done

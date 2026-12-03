@@ -1,0 +1,29 @@
+; FuchsiaBillsGrandpasHouse -> FuchsiaBillHouseEra1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+FuchsiaBillHouseEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC FuchsiaBillHouseG1MiddleAgedWomanScript: SAFARI ZONE's/WARDEN is old,/but still active!|All his teeth are/false, though.
+NPC FuchsiaBillHouseG1BillsGrandpaScript: Hmm? You've met/BILL?|He's my grandson!|He always liked/collecting things/even as a child!
+NPC FuchsiaBillHouseG1YoungsterScript: BILL files his/own POKéMON data/on his PC!|Did he show you?
+
+;;TEXTS
+FuchsiaBillHouseEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, LAST_MAP, 2 ; TODO dest
+	warp_event  3,  7, LAST_MAP, 2 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  3, SPRITE_POKEFAN_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaBillHouseG1MiddleAgedWomanScript, -1
+	object_event  7,  2, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaBillHouseG1BillsGrandpaScript, -1
+	object_event  5,  5, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaBillHouseG1YoungsterScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

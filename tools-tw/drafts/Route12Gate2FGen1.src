@@ -1,0 +1,31 @@
+; Route12Gate2F -> Route12Gate2FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route12Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route12Gate2FBrunetteGirlText: My POKéMON's/ashes are stored/in POKéMON TOWER.|You can have this/TM. I don't need/it anymore... ## <PLAYER> received/TM39! ## TM39 is a move/called SWIFT.|It's very accurate,/so use it during/battles you can't/afford to lose. ## You don't have/room for this.
+NPC Route12Gate2FG1BrunetteGirlScript: My POKéMON's/ashes are stored/in POKéMON TOWER.|You can have this/TM. I don't need/it anymore...
+; TODO scripted sign Route12Gate2FLeftBinocularsText: Looked into the/binoculars.|A man fishing!
+SIGN Route12Gate2FG1LeftBinoculars: Looked into the/binoculars.|A man fishing!
+; TODO scripted sign Route12Gate2FRightBinocularsText: Looked into the/binoculars.|It's POKéMON TOWER!
+SIGN Route12Gate2FG1RightBinoculars: Looked into the/binoculars.|It's POKéMON TOWER!
+
+;;TEXTS
+Route12Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_12_GATE_1F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  2, BGEVENT_READ, Route12Gate2FG1LeftBinoculars
+	bg_event  6,  2, BGEVENT_READ, Route12Gate2FG1RightBinoculars
+
+	def_object_events
+	object_event  3,  4, SPRITE_LASS, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route12Gate2FG1BrunetteGirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

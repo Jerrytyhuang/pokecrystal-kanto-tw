@@ -1,0 +1,29 @@
+; SafariZoneWestRestHouse -> SafariZoneWestRestHouseGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+SafariZoneWestRestHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SafariWestRestG1ScientistScript: Tossing ROCKs at/POKéMON might/make them run,/but they'll be/easier to catch.
+NPC SafariWestRestG1CooltrainerMScript: Using BAIT will/make POKéMON/easier to catch.
+NPC SafariWestRestG1SilphWorkerFScript: I hiked a lot, but/I didn't see any/POKéMON I wanted.
+
+;;TEXTS
+SafariZoneWestRestHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, SAFARI_ZONE_WEST_G1, 8
+	warp_event  3,  7, SAFARI_ZONE_WEST_G1, 8
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariWestRestG1ScientistScript, -1
+	object_event  0,  2, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariWestRestG1CooltrainerMScript, -1
+	object_event  6,  2, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariWestRestG1SilphWorkerFScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

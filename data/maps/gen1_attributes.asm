@@ -114,6 +114,7 @@ DEF Route6SaffronGateEra1_Blocks EQUS "Route6SaffronGate_Blocks"
 
 	map_attributes VermilionCityGen1, VERMILION_CITY_GEN1, $43
 	connection north, Route6Gen1, ROUTE_6_GEN1, 5
+	connection east, Route11Gen1, ROUTE_11_GEN1, 4
 
 	map_attributes VermilionGymGen1, VERMILION_GYM_GEN1, $03
 
@@ -181,6 +182,7 @@ DEF Route10Pokecenter1FEra1_Blocks EQUS "Route10Pokecenter1F_Blocks"
 
 	map_attributes LavenderTownGen1, LAVENDER_TOWN_GEN1, $2c
 	connection north, Route10Gen1, ROUTE_10_GEN1, 0
+	connection south, Route12Gen1, ROUTE_12_GEN1, 0
 	connection west, Route8Gen1, ROUTE_8_GEN1, 0
 
 DEF LavenderPokecenter1FEra1_Blocks EQUS "LavenderPokecenter1F_Blocks"
@@ -265,4 +267,88 @@ DEF CeladonHotelGen1_Blocks EQUS "CeladonPokecenter1F_Blocks"
 	map_attributes PokemonTower6FGen1, POKEMON_TOWER_6F_G1, $00
 
 	map_attributes PokemonTower7FGen1, POKEMON_TOWER_7F_G1, $00
+
+	map_attributes Route11Gen1, ROUTE_11_GEN1, $0f
+	connection west, VermilionCityGen1, VERMILION_CITY_GEN1, -4
+	connection east, Route12Gen1, ROUTE_12_GEN1, -27
+
+	map_attributes Route11Gate1FGen1, ROUTE_11_GATE_1F_G1, $00
+
+	map_attributes Route11Gate2FGen1, ROUTE_11_GATE_2F_G1, $00
+
+	map_attributes Route12Gen1, ROUTE_12_GEN1, $43
+	connection north, LavenderTownGen1, LAVENDER_TOWN_GEN1, 0
+	connection south, Route13Gen1, ROUTE_13_GEN1, -20
+	connection west, Route11Gen1, ROUTE_11_GEN1, 27
+
+	map_attributes Route12Gate1FGen1, ROUTE_12_GATE_1F_G1, $00
+
+	map_attributes Route12Gate2FGen1, ROUTE_12_GATE_2F_G1, $00
+
+DEF Route12SuperRodHouseEra1_Blocks EQUS "Route12SuperRodHouse_Blocks"
+
+	map_attributes Route12SuperRodHouseEra1, ROUTE_12_SUPER_ROD_HOUSE_ERA1, $00
+
+	map_attributes Route13Gen1, ROUTE_13_GEN1, $43
+	connection north, Route12Gen1, ROUTE_12_GEN1, 20
+	connection west, Route14Gen1, ROUTE_14_GEN1, 0
+
+	map_attributes Route14Gen1, ROUTE_14_GEN1, $43
+	connection west, Route15Gen1, ROUTE_15_GEN1, 18
+	connection east, Route13Gen1, ROUTE_13_GEN1, 0
+
+	map_attributes Route15Gen1, ROUTE_15_GEN1, $43
+	connection west, FuchsiaCityGen1, FUCHSIA_CITY_GEN1, -4
+	connection east, Route14Gen1, ROUTE_14_GEN1, -18
+
+	map_attributes Route15Gate1FGen1, ROUTE_15_GATE_1F_G1, $00
+
+	map_attributes Route15Gate2FGen1, ROUTE_15_GATE_2F_G1, $00
+
+	map_attributes FuchsiaCityGen1, FUCHSIA_CITY_GEN1, $0f
+	connection east, Route15Gen1, ROUTE_15_GEN1, 4
+
+	map_attributes FuchsiaGymGen1, FUCHSIA_GYM_GEN1, $03
+
+DEF FuchsiaMartEra1_Blocks EQUS "FuchsiaMart_Blocks"
+
+	map_attributes FuchsiaMartEra1, FUCHSIA_MART_ERA1, $00
+
+DEF FuchsiaBillHouseEra1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
+
+	map_attributes FuchsiaBillHouseEra1, FUCHSIA_BILL_HOUSE_ERA1, $00
+
+DEF SafariOfficeEra1_Blocks EQUS "SafariZoneMainOffice_Blocks"
+
+	map_attributes SafariOfficeEra1, SAFARI_OFFICE_ERA1, $00
+
+DEF WardensHouseEra1_Blocks EQUS "SafariZoneWardensHome_Blocks"
+
+	map_attributes WardensHouseEra1, WARDENS_HOUSE_ERA1, $00
+
+DEF FuchsiaGoodRodHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
+
+	map_attributes FuchsiaGoodRodHouseGen1, FUCHSIA_GOOD_ROD_HOUSE_G1, $00
+
+	map_attributes SafariZoneGateGen1, SAFARI_ZONE_GATE_G1, $00
+
+	map_attributes SafariZoneCenterGen1, SAFARI_ZONE_CENTER_G1, $00
+
+	map_attributes SafariZoneCenterRestHouseGen1, SAFARI_ZONE_CENTER_REST_HOUSE_G1, $00
+
+	map_attributes SafariZoneEastGen1, SAFARI_ZONE_EAST_G1, $00
+
+	map_attributes SafariZoneEastRestHouseGen1, SAFARI_ZONE_EAST_REST_HOUSE_G1, $00
+
+	map_attributes SafariZoneNorthGen1, SAFARI_ZONE_NORTH_G1, $00
+
+	map_attributes SafariZoneNorthRestHouseGen1, SAFARI_ZONE_NORTH_REST_HOUSE_G1, $00
+
+	map_attributes SafariZoneWestGen1, SAFARI_ZONE_WEST_G1, $00
+
+	map_attributes SafariZoneWestRestHouseGen1, SAFARI_ZONE_WEST_REST_HOUSE_G1, $00
+
+DEF SafariZoneSecretHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
+
+	map_attributes SafariZoneSecretHouseGen1, SAFARI_ZONE_SECRET_HOUSE_G1, $00
 ; r1maps end

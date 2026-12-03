@@ -1,0 +1,28 @@
+; Route11Gate1F -> Route11Gate1FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route11Gate1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC Route11Gate1FG1GuardScript: 抓了很多寶可夢以後，/想名字很傷腦筋吧？|紫苑鎮有個人/會幫寶可夢的/暱稱打分數。|他也能幫你/改名字喔！
+
+;;TEXTS
+Route11Gate1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  4, ROUTE_11, 1
+	warp_event  0,  5, ROUTE_11, 2
+	warp_event  7,  4, ROUTE_11, 3
+	warp_event  7,  5, ROUTE_11, 4
+	warp_event  6,  8, ROUTE_11_GATE_2F_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route11Gate1FG1GuardScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

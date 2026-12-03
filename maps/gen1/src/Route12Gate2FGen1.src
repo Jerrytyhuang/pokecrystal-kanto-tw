@@ -1,0 +1,47 @@
+; Route12Gate2F -> Route12Gate2FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route12Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+SIGN Route12Gate2FG1LeftBinoculars: 看了看望遠鏡。|有個男人在釣魚！
+SIGN Route12Gate2FG1RightBinoculars: 看了看望遠鏡。|是寶可夢塔！
+
+Route12Gate2FG1BrunetteGirlScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_TM39_ROUTE12_G1
+	iftrue .after
+	writetext Route12Gate2FG1GirlText
+	promptbutton
+	verbosegiveitem TM_SWIFT ; Gen 1 TM39 (Swift) -> Crystal TM39 Swift
+	iffalse .done
+	setevent EVENT_GOT_TM39_ROUTE12_G1
+.after
+	writetext Route12Gate2FG1SwiftText
+	waitbutton
+.done
+	closetext
+	end
+
+T Route12Gate2FG1GirlText: 我的寶可夢的骨灰/放在寶可夢塔裡。|這個招式學習器/給你吧。我已經/用不到了……
+T Route12Gate2FG1SwiftText: 招式學習器39是/高速星星。|它的命中率很高，/在不能輸的對戰中/很好用喔。
+
+;;TEXTS
+Route12Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_12_GATE_1F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  2, BGEVENT_READ, Route12Gate2FG1LeftBinoculars
+	bg_event  6,  2, BGEVENT_READ, Route12Gate2FG1RightBinoculars
+
+	def_object_events
+	object_event  3,  4, SPRITE_LASS, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route12Gate2FG1BrunetteGirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

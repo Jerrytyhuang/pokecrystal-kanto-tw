@@ -1,0 +1,29 @@
+; SafariZoneWestRestHouse -> SafariZoneWestRestHouseGen1, Gen 1 layout (round 1).
+	object_const_def
+
+SafariZoneWestRestHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC SafariWestRestG1ScientistScript: 在狩獵遊戲裡/向寶可夢丟石頭，/牠可能會逃跑，|不過也會/比較好抓。
+NPC SafariWestRestG1CooltrainerMScript: 用誘餌的話，/寶可夢會/比較好抓。
+NPC SafariWestRestG1SilphWorkerFScript: 我走了好多路，/可是沒看到我想要的/寶可夢。
+
+;;TEXTS
+SafariZoneWestRestHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, SAFARI_ZONE_WEST_G1, 8
+	warp_event  3,  7, SAFARI_ZONE_WEST_G1, 8
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariWestRestG1ScientistScript, -1
+	object_event  0,  2, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariWestRestG1CooltrainerMScript, -1
+	object_event  6,  2, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SafariWestRestG1SilphWorkerFScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

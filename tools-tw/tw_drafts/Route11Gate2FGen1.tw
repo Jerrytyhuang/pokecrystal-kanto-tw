@@ -1,0 +1,37 @@
+Route11Gate2FG1YoungsterScript = 我在找人跟我/交換寶可夢……|不過今天好像/沒人要換呢。
+Route11Gate2FG1LeftBinoculars = 看了看望遠鏡。|有隻巨大的寶可夢/睡在路上！
+Route11Gate2FG1RightBinoculars = 看了看望遠鏡。|從華藍市到紫苑鎮/只能經過/岩山隧道。
+@dropline Route11Gate2FG1OaksAideScript
+@flags EVENT_GOT_ITEMFINDER_G1
+@raw
+Route11Gate2FG1OaksAideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_ITEMFINDER_G1
+	iftrue .explain
+	writetext Route11Gate2FG1AideAskText
+	waitbutton
+	readvar VAR_DEXCAUGHT
+	ifless 30, .not_enough
+	writetext Route11Gate2FG1AideGiveText
+	promptbutton
+	verbosegiveitem ITEMFINDER
+	iffalse .done
+	setevent EVENT_GOT_ITEMFINDER_G1
+.explain
+	writetext Route11Gate2FG1AideItemfinderText
+	waitbutton
+.done
+	closetext
+	end
+
+.not_enough
+	writetext Route11Gate2FG1AideNotEnoughText
+	waitbutton
+	closetext
+	end
+
+T Route11Gate2FG1AideAskText: 嗨！還記得我嗎？/我是大木博士的助手。|如果你已經抓到/30種寶可夢，|我就把一樣道具/交給你。
+T Route11Gate2FG1AideGiveText: 太好了！/你已經抓到/30種以上了！/這個給你！
+T Route11Gate2FG1AideNotEnoughText: 還不到30種啊……/等你抓到了/再來找我吧！
+T Route11Gate2FG1AideItemfinderText: 地上有些道具/是看不見的。|探寶器能探測到/你附近的道具。|它不能指出確切/位置，所以要/自己找找看喔！

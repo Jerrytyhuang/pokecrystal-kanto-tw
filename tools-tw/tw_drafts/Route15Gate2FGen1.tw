@@ -1,0 +1,35 @@
+Route15Gate2FG1Binoculars = 看了看望遠鏡。|看起來像是/一座小島！
+@dropline Route15Gate2FG1OaksAideScript
+@flags EVENT_GOT_EXP_SHARE_ROUTE15_G1
+@raw
+Route15Gate2FG1OaksAideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_EXP_SHARE_ROUTE15_G1
+	iftrue .explain
+	writetext Route15Gate2FG1AideAskText
+	waitbutton
+	readvar VAR_DEXCAUGHT
+	ifless 50, .not_enough
+	writetext Route15Gate2FG1AideGiveText
+	promptbutton
+	verbosegiveitem EXP_SHARE ; Gen 1 EXP.ALL -> Crystal EXP.SHARE
+	iffalse .done
+	setevent EVENT_GOT_EXP_SHARE_ROUTE15_G1
+.explain
+	writetext Route15Gate2FG1AideExpText
+	waitbutton
+.done
+	closetext
+	end
+
+.not_enough
+	writetext Route15Gate2FG1AideNotEnoughText
+	waitbutton
+	closetext
+	end
+
+T Route15Gate2FG1AideAskText: 嗨！還記得我嗎？/我是大木博士的助手。|如果你已經抓到/50種寶可夢，|我就把一樣道具/交給你。
+T Route15Gate2FG1AideGiveText: 太好了！/你已經抓到/50種以上了！/這個給你！
+T Route15Gate2FG1AideNotEnoughText: 還不到50種啊……/等你抓到了/再來找我吧！
+T Route15Gate2FG1AideExpText: 學習裝置能讓/帶著它的寶可夢/也分到經驗值，|就算牠沒有/上場戰鬥。

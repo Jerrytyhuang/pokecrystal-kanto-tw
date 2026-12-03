@@ -1,0 +1,34 @@
+; Route11Gate2F -> Route11Gate2FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route11Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route11Gate2FYoungsterText: 
+NPC Route11Gate2FG1YoungsterScript: ?
+; TODO scripted Route11Gate2FOaksAideText: There are items on/the ground that/can't be seen.|ITEMFINDER will/detect an item/close to you.|It can't pinpoint/it, so you have/to look yourself!
+NPC Route11Gate2FG1OaksAideScript: There are items on/the ground that/can't be seen.|ITEMFINDER will/detect an item/close to you.|It can't pinpoint/it, so you have/to look yourself!
+; TODO scripted sign Route11Gate2FLeftBinocularsText: Looked into the/binoculars.|A big POKéMON is/asleep on a road! ## Looked into the/binoculars.|It's a beautiful/view!
+SIGN Route11Gate2FG1LeftBinoculars: Looked into the/binoculars.|A big POKéMON is/asleep on a road!
+; TODO scripted sign Route11Gate2FRightBinocularsText: Looked into the/binoculars.|The only way to/get from CERULEAN/CITY to LAVENDER/is by way of the/ROCK TUNNEL.
+SIGN Route11Gate2FG1RightBinoculars: Looked into the/binoculars.|The only way to/get from CERULEAN/CITY to LAVENDER/is by way of the/ROCK TUNNEL.
+
+;;TEXTS
+Route11Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_11_GATE_1F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  2, BGEVENT_READ, Route11Gate2FG1LeftBinoculars
+	bg_event  6,  2, BGEVENT_READ, Route11Gate2FG1RightBinoculars
+
+	def_object_events
+	object_event  4,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route11Gate2FG1YoungsterScript, -1
+	object_event  2,  6, SPRITE_SCIENTIST, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route11Gate2FG1OaksAideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

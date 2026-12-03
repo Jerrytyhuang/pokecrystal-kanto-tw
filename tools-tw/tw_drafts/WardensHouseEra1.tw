@@ -1,0 +1,41 @@
+WardensHouseG1Display = 寶可夢的照片/和化石。
+@dropline WardensHouseG1WardenScript
+@dropline WardensHouseG1BoulderScript
+@drop WardensHouseG1Boulder
+@warp 1 = FUCHSIA_CITY, 6
+@warp 2 = FUCHSIA_CITY, 6
+@flags EVENT_GOT_HM04_G1 EVENT_GOT_GOLD_TEETH_G1 EVENT_GAVE_GOLD_TEETH_G1
+@raw
+WardensHouseG1WardenScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_HM04_G1
+	iftrue .after
+	checkevent EVENT_GOT_GOLD_TEETH_G1
+	iftrue .teeth
+	writetext WardensHouseG1MumbleText
+	waitbutton
+	closetext
+	end
+.teeth
+	writetext WardensHouseG1MumbleText
+	promptbutton
+	writetext WardensHouseG1GaveTeethText
+	promptbutton
+	setevent EVENT_GAVE_GOLD_TEETH_G1
+	writetext WardensHouseG1ThanksText
+	promptbutton
+	verbosegiveitem HM_STRENGTH
+	iffalse .done
+	setevent EVENT_GOT_HM04_G1
+.after
+	writetext WardensHouseG1StrengthText
+	waitbutton
+.done
+	closetext
+	end
+
+T WardensHouseG1MumbleText: 園長：嘻呼呼/嘿嘻呼！|哈囉哈嘻伊/哈哈嘻呼。/嘿嘻呼伊！
+T WardensHouseG1GaveTeethText: <PLAYER>把金假牙/交給了園長！|園長戴上了/假牙！
+T WardensHouseG1ThanksText: 園長：謝謝你，/孩子！都沒有人/聽得懂我在說什麼！|這是我的謝禮！
+T WardensHouseG1StrengthText: 園長：秘傳學習器04/是怪力！|它能讓寶可夢/推動巨大的岩石！
