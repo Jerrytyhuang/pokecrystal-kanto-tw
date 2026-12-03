@@ -113,12 +113,12 @@ SeafoamIslandsB2FGen1_MapEvents:
 	warp_event 25,  3, SEAFOAM_ISLANDS_B3F_G1, 4
 	warp_event 25, 11, SEAFOAM_ISLANDS_B1F_G1, 6
 	warp_event 25, 14, SEAFOAM_ISLANDS_B3F_G1, 5
-	warp_event 19,  6, SEAFOAM_ISLANDS_B3F_G1, 1 ; hole 1 (inert floor: boulder stone table)
-	warp_event 22,  6, SEAFOAM_ISLANDS_B3F_G1, 1 ; hole 2 (inert floor: boulder stone table)
+	warp_event 19,  6, SEAFOAM_ISLANDS_B3F_G1, 10 ; hole 1 (pit)
+	warp_event 22,  6, SEAFOAM_ISLANDS_B3F_G1, 11 ; hole 2 (pit)
+	warp_event 19,  7, SEAFOAM_ISLANDS_B2F_G1, 1 ; landing from hole 1 above (floor: inert)
+	warp_event 22,  7, SEAFOAM_ISLANDS_B2F_G1, 1 ; landing from hole 2 above (floor: inert)
 
 	def_coord_events
-	coord_event 19,  6, -1, SeafoamB2FG1Hole1Script
-	coord_event 22,  6, -1, SeafoamB2FG1Hole2Script
 
 	def_bg_events
 

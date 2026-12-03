@@ -30,3 +30,9 @@ def teleport(const, x, y):
     wr("wMapStatus", 1)             # MAPSTATUS_ENTER
     v.tick(240)
     return v.loc()
+
+def strong_lead(level=70, hp=250):
+    """Debug only: make the lead strong enough to ignore wild battles (big HP, high level)."""
+    wr("wPartyMon1Level", level)
+    for nm in ("wPartyMon1HP", "wPartyMon1MaxHP"):
+        a = v.addr(nm); pb.memory[1, a] = hp >> 8; pb.memory[1, a + 1] = hp & 0xFF

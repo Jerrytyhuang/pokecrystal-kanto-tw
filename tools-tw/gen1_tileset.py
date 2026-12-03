@@ -38,7 +38,8 @@ TILESETS = {
     "house": dict(png="house", coll=[0x01, 0x12, 0x14, 0x28, 0x32, 0x37, 0x44, 0x54, 0x5c],
                   grass=None, water=[], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="house"),
     "cavern": dict(png="cavern", coll=[0x05, 0x15, 0x18, 0x1a, 0x20, 0x21, 0x22, 0x2a, 0x2d, 0x30],
-                   grass=None, water=[0x14], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="cavern"),
+                   grass=None, water=[0x14], doors=[], counters=[], warps=[], ledges={}, cut=[], pal="cavern",
+                   pits=[0x22]),  # Seafoam/Victory Road holes (not used by Mt. Moon / Rock Tunnel blocks)
     "underground": dict(png="underground", coll=[0x0b, 0x0c, 0x13, 0x15, 0x18],
                         grass=None, water=[], doors=[], counters=[], warps=[0x13], ledges={}, cut=[], pal="underground"),
     "ship": dict(png="ship", coll=[0x04, 0x0d, 0x17, 0x1d, 0x1e, 0x23, 0x34, 0x37, 0x39, 0x4a],
@@ -61,6 +62,8 @@ TILESETS = {
 
 
 def classify(ts, t):
+    if t in ts.get("pits", ()):
+        return "PIT"
     if t in ts.get("cut", ()):
         return "CUT_TREE"
     if t in ts["ledges"]:

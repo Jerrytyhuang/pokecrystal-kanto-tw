@@ -103,8 +103,8 @@
 	tilecoll WALL, FLOOR, WALL, WALL ; 65
 	tilecoll WALL, FLOOR, WALL, FLOOR ; 66
 	tilecoll FLOOR, FLOOR, FLOOR, WALL ; 67
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 68
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 69
+	tilecoll FLOOR, FLOOR, PIT, FLOOR ; 68
+	tilecoll FLOOR, FLOOR, FLOOR, PIT ; 69
 	tilecoll FLOOR, FLOOR, WALL, FLOOR ; 6a
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 6b
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6c
@@ -118,8 +118,8 @@
 	tilecoll WALL, WALL, WALL, WALL ; 74
 	tilecoll FLOOR, FLOOR, FLOOR, WALL ; 75
 	tilecoll WATER, WATER, WATER, WATER ; 76
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 77
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 78
+	tilecoll PIT, FLOOR, FLOOR, FLOOR ; 77
+	tilecoll FLOOR, PIT, FLOOR, FLOOR ; 78
 	tilecoll FLOOR, FLOOR, WALL, WALL ; 79
 	tilecoll WALL, WALL, FLOOR, WALL ; 7a
 	tilecoll WALL, FLOOR, FLOOR, FLOOR ; 7b

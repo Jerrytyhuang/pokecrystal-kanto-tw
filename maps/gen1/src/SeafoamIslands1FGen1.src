@@ -84,12 +84,10 @@ SeafoamIslands1FGen1_MapEvents:
 	warp_event  7,  5, SEAFOAM_ISLANDS_B1F_G1, 2
 	warp_event 25,  3, SEAFOAM_ISLANDS_B1F_G1, 7
 	warp_event 23, 15, SEAFOAM_ISLANDS_B1F_G1, 5
-	warp_event 17,  6, SEAFOAM_ISLANDS_B1F_G1, 1 ; hole 1 (inert floor: boulder stone table)
-	warp_event 24,  6, SEAFOAM_ISLANDS_B1F_G1, 1 ; hole 2 (inert floor: boulder stone table)
+	warp_event 17,  6, SEAFOAM_ISLANDS_B1F_G1, 10 ; hole 1 (pit)
+	warp_event 24,  6, SEAFOAM_ISLANDS_B1F_G1, 11 ; hole 2 (pit)
 
 	def_coord_events
-	coord_event 17,  6, -1, Seafoam1FG1Hole1Script
-	coord_event 24,  6, -1, Seafoam1FG1Hole2Script
 
 	def_bg_events
 

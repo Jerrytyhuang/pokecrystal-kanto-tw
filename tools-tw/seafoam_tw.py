@@ -40,9 +40,17 @@ def build(f):
     if f == "1F":
         warps = [w.replace("LAST_MAP, 1 ; TODO dest", "ROUTE_20, 1").replace("LAST_MAP, 2 ; TODO dest", "ROUTE_20, 2") for w in warps]
     hole_idx = []
+    base_dest = {g: len(draft_warps(g)) for g in FL}
     for h, (x, y) in enumerate(HOLES.get(f, []), 1):
-        warps.append(f"\twarp_event {x:2}, {y:2}, {MAPC[NEXT[f]]}, 1 ; hole {h} (inert floor: boulder stone table)")
+        nxt = NEXT[f]
+        warps.append(f"\twarp_event {x:2}, {y:2}, {MAPC[nxt]}, {base_dest[nxt] + 2 + h} ; hole {h} (pit)")
         hole_idx.append(len(warps))
+    prev = {v: k for k, v in NEXT.items()}.get(f)
+    if prev:
+        while len(warps) < base_dest[f] + 2:
+            warps.append(f"\twarp_event  0,  0, {MAPC[f]}, 1 ; (padding)")
+        for h, (x, y) in enumerate(LAND[prev], 1):
+            warps.append(f"\twarp_event {x:2}, {y:2}, {MAPC[f]}, 1 ; landing from hole {h} above (floor: inert)")
     # objects
     for k, (x, y) in enumerate(PUSH[f], 1):
         c = f"{P.upper()}_BOULDER{k}"
@@ -94,7 +102,6 @@ def build(f):
         for h, (x, y) in enumerate(HOLES[f], 1):
             lx, ly = LAND[f][h - 1]
             scripts += [f"{P}Hole{h}Script:", "\tplaysound SFX_KINESIS", f"\twarp {MAPC[NEXT[f]]}, {lx}, {ly}", "\tend", ""]
-            coords.append(f"\tcoord_event {x:2}, {y:2}, -1, {P}Hole{h}Script")
         for h in (1, 2):
             flags.append(flag_d(f, h))
     scripts += [f"{P}BoulderScript:", "\tjumpstd StrengthBoulderScript", "",
