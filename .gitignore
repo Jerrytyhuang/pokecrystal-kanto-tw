@@ -39,3 +39,4 @@ gfx/pokemon/*/frames.asm
 *.sg1
 poc/review/_debug/
 *.ram
+*.pcm

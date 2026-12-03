@@ -703,6 +703,22 @@ wUnknownMonNick::    ds NAME_LENGTH_JAPANESE - 1
 wUnknownMonMail::    mailmsg_jp wUnknownMonMail
 
 NEXTU
+; follower Pikachu picture box (engine/kanto_tw/pikachu_talk.asm)
+wPikaPicState::
+wPikaPicTimer:: dw
+wPikaPicPointer:: dw
+wPikaPicDelay:: db
+wPikaPicSetupDone:: db
+wPikaPicUsedCount:: db
+wPikaPicUsedGFX:: ds 8 * 2
+wPikaPicTrackCount:: db
+wPikaPicTracks:: ds 4 * 8
+wPikaPicCurTileOffset:: db
+wPikaPicStateEnd::
+wPikaPicSavedTiles:: ds 7 * 7
+wPikaPicSavedAttrs:: ds 7 * 7
+wPikaPicSavedPal:: ds 1 palettes
+NEXTU
 wc608:: ds 7
 wc60f:: ds 9
 wc618:: ds 48
@@ -896,6 +912,7 @@ wTWTileAttr:: db ; BG attribute of the glyph being placed
 wTWAltOK:: db ; 1 = VRAM bank 1 $9000 is free (no overworld tileset)
 wTWPinSlots:: db ; main-ring slots 0..n-1 reserved (Pokedex sidebar labels)
 wTWInvert:: db ; $80 = draw 12x12 glyphs white-on-black (Pokedex list)
+wTWPikaMood:: db ; follower Pikachu mood (Yellow), 0 = not set yet (= $80); not saved
 
 
 SECTION UNION "Overworld Map", WRAM0

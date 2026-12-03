@@ -252,6 +252,7 @@ CheckFacingObject::
 	ld a, 0
 	ldh [hMapObjectIndex], a
 	call IsNPCAtCoord
+	call nc, .FacingFollower ; walking ignores the follower, but A talks to it
 	ret nc
 	ld hl, OBJECT_WALKING
 	add hl, bc
@@ -263,6 +264,33 @@ CheckFacingObject::
 
 .standing
 	scf
+	ret
+
+.FacingFollower:
+; carry + bc = follower Pikachu's object struct if it stands at (d, e)
+	ld a, [wObjectFollow_Follower]
+	and a
+	ret z
+	cp NUM_OBJECT_STRUCTS
+	ret nc
+	ldh [hObjectStructIndex], a
+	call GetObjectStruct
+	call DoesObjectHaveASprite
+	ret z ; nc
+	ld hl, OBJECT_MAP_X
+	add hl, bc
+	ld a, [hl]
+	cp d
+	jr nz, .no
+	ld hl, OBJECT_MAP_Y
+	add hl, bc
+	ld a, [hl]
+	cp e
+	jr nz, .no
+	scf
+	ret
+.no
+	and a
 	ret
 
 WillObjectBumpIntoSomeoneElse:

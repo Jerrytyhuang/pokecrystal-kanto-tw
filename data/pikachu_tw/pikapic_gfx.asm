@@ -1,0 +1,75 @@
+; Yellow's Pikachu emotion pictures (pret/pokeyellow gfx/pikachu/*.png).
+; *_1 pictures are stored column-major (like Yellow's decompressed .pic data).
+
+SECTION "Pikachu Emotion GFX 1", ROMX
+
+PikachuBlink1Pic:: INCBIN "gfx/pikachu_tw/pikachu_blink_1.col.2bpp"
+PikachuBlink2GFX:: INCBIN "gfx/pikachu_tw/pikachu_blink_2.2bpp"
+PikachuExcited1Pic:: INCBIN "gfx/pikachu_tw/pikachu_excited_1.col.2bpp"
+PikachuExcited2GFX:: INCBIN "gfx/pikachu_tw/pikachu_excited_2.2bpp"
+PikachuEarTwitch1Pic:: INCBIN "gfx/pikachu_tw/pikachu_ear_twitch_1.col.2bpp"
+PikachuEarTwitch2GFX:: INCBIN "gfx/pikachu_tw/pikachu_ear_twitch_2.2bpp"
+PikachuHappy1Pic:: INCBIN "gfx/pikachu_tw/pikachu_happy_1.col.2bpp"
+PikachuHappy2GFX:: INCBIN "gfx/pikachu_tw/pikachu_happy_2.2bpp"
+PikachuSad1Pic:: INCBIN "gfx/pikachu_tw/pikachu_sad_1.col.2bpp"
+PikachuSad2GFX:: INCBIN "gfx/pikachu_tw/pikachu_sad_2.2bpp"
+PikachuSideBlink1Pic:: INCBIN "gfx/pikachu_tw/pikachu_side_blink_1.col.2bpp"
+PikachuSideBlink2GFX:: INCBIN "gfx/pikachu_tw/pikachu_side_blink_2.2bpp"
+PikachuJump1Pic:: INCBIN "gfx/pikachu_tw/pikachu_jump_1.col.2bpp"
+PikachuJump2GFX:: INCBIN "gfx/pikachu_tw/pikachu_jump_2.2bpp"
+PikachuSmile1Pic:: INCBIN "gfx/pikachu_tw/pikachu_smile_1.col.2bpp"
+PikachuSmile2GFX:: INCBIN "gfx/pikachu_tw/pikachu_smile_2.2bpp"
+PikachuBackTurn1Pic:: INCBIN "gfx/pikachu_tw/pikachu_back_turn_1.col.2bpp"
+PikachuBackTurn2GFX:: INCBIN "gfx/pikachu_tw/pikachu_back_turn_2.2bpp"
+PikachuJoy1Pic:: INCBIN "gfx/pikachu_tw/pikachu_joy_1.col.2bpp"
+PikachuJoy2GFX:: INCBIN "gfx/pikachu_tw/pikachu_joy_2.2bpp"
+
+SECTION "Pikachu Emotion GFX 2", ROMX
+
+PikachuJoy3GFX:: INCBIN "gfx/pikachu_tw/pikachu_joy_3.2bpp"
+PikachuSleep1Pic:: INCBIN "gfx/pikachu_tw/pikachu_sleep_1.col.2bpp"
+PikachuSleep2GFX:: INCBIN "gfx/pikachu_tw/pikachu_sleep_2.2bpp"
+PikachuBored1Pic:: INCBIN "gfx/pikachu_tw/pikachu_bored_1.col.2bpp"
+PikachuBored2GFX:: INCBIN "gfx/pikachu_tw/pikachu_bored_2.2bpp"
+PikachuSide1Pic:: INCBIN "gfx/pikachu_tw/pikachu_side_1.col.2bpp"
+PikachuSide2GFX:: INCBIN "gfx/pikachu_tw/pikachu_side_2.2bpp"
+PikachuAngryBolt1Pic:: INCBIN "gfx/pikachu_tw/pikachu_angry_bolt_1.col.2bpp"
+PikachuAngryBolt2GFX:: INCBIN "gfx/pikachu_tw/pikachu_angry_bolt_2.2bpp"
+PikachuFistPump1Pic:: INCBIN "gfx/pikachu_tw/pikachu_fist_pump_1.col.2bpp"
+PikachuFistPump2GFX:: INCBIN "gfx/pikachu_tw/pikachu_fist_pump_2.2bpp"
+PikachuHeart1Pic:: INCBIN "gfx/pikachu_tw/pikachu_heart_1.col.2bpp"
+PikachuHeart2GFX:: INCBIN "gfx/pikachu_tw/pikachu_heart_2.2bpp"
+PikachuMad1Pic:: INCBIN "gfx/pikachu_tw/pikachu_mad_1.col.2bpp"
+PikachuMad2GFX:: INCBIN "gfx/pikachu_tw/pikachu_mad_2.2bpp"
+
+SECTION "Pikachu Emotion GFX 3", ROMX
+
+PikachuWink1GFX:: INCBIN "gfx/pikachu_tw/pikachu_wink_1.2bpp"
+PikachuWink2GFX:: INCBIN "gfx/pikachu_tw/pikachu_wink_2.2bpp"
+Pikachu2Hearts1Pic:: INCBIN "gfx/pikachu_tw/pikachu_2_hearts_1.col.2bpp"
+Pikachu2Hearts2GFX:: INCBIN "gfx/pikachu_tw/pikachu_2_hearts_2.2bpp"
+PikachuLove1Pic:: INCBIN "gfx/pikachu_tw/pikachu_love_1.col.2bpp"
+PikachuLove2GFX:: INCBIN "gfx/pikachu_tw/pikachu_love_2.2bpp"
+PikachuBucket1Pic:: INCBIN "gfx/pikachu_tw/pikachu_bucket_1.col.2bpp"
+PikachuBucket2GFX:: INCBIN "gfx/pikachu_tw/pikachu_bucket_2.2bpp"
+PikachuBucket3GFX:: INCBIN "gfx/pikachu_tw/pikachu_bucket_3.2bpp"
+PikachuBucket4GFX:: INCBIN "gfx/pikachu_tw/pikachu_bucket_4.2bpp"
+PikachuBucket5GFX:: INCBIN "gfx/pikachu_tw/pikachu_bucket_5.2bpp"
+PikachuScared1GFX:: INCBIN "gfx/pikachu_tw/pikachu_scared_1.2bpp"
+PikachuScared2GFX:: INCBIN "gfx/pikachu_tw/pikachu_scared_2.2bpp"
+PikachuConfused1GFX:: INCBIN "gfx/pikachu_tw/pikachu_confused_1.2bpp"
+PikachuConfused2GFX:: INCBIN "gfx/pikachu_tw/pikachu_confused_2.2bpp"
+
+SECTION "Pikachu Emotion GFX 4", ROMX
+
+PikachuHeadShake1GFX:: INCBIN "gfx/pikachu_tw/pikachu_head_shake_1.2bpp"
+PikachuHeadShake2GFX:: INCBIN "gfx/pikachu_tw/pikachu_head_shake_2.2bpp"
+PikachuLightning1Pic:: INCBIN "gfx/pikachu_tw/pikachu_lightning_1.col.2bpp"
+PikachuLightning2GFX:: INCBIN "gfx/pikachu_tw/pikachu_lightning_2.2bpp"
+PikachuLightning3GFX:: INCBIN "gfx/pikachu_tw/pikachu_lightning_3.2bpp"
+PikachuWakeUp1GFX:: INCBIN "gfx/pikachu_tw/pikachu_wake_up_1.2bpp"
+PikachuWakeUp2GFX:: INCBIN "gfx/pikachu_tw/pikachu_wake_up_2.2bpp"
+PikachuSurprised1Pic:: INCBIN "gfx/pikachu_tw/pikachu_surprised_1.col.2bpp"
+PikachuSurprised2GFX:: INCBIN "gfx/pikachu_tw/pikachu_surprised_2.2bpp"
+PikachuCry1Pic:: INCBIN "gfx/pikachu_tw/pikachu_cry_1.col.2bpp"
+PikachuCry2GFX:: INCBIN "gfx/pikachu_tw/pikachu_cry_2.2bpp"

@@ -32,6 +32,9 @@ CheckFirstMonIsEgg:
 
 ChangeHappiness:
 ; Perform happiness action c on wCurPartyMon
+	push bc
+	farcall PikachuMoodOnHappiness
+	pop bc
 
 	ld a, [wCurPartyMon]
 	inc a

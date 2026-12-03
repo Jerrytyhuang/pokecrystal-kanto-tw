@@ -238,7 +238,7 @@ LoadTrainerClassPaletteAsNthBGPal:
 	ld a, e
 	jr LoadNthMiddleBGPal
 
-LoadMonPaletteAsNthBGPal:
+LoadMonPaletteAsNthBGPal::
 	ld a, [wCurPartySpecies]
 	call _GetMonPalettePointer
 	ld a, e
@@ -575,7 +575,7 @@ WipeAttrmap:
 	call ByteFill
 	ret
 
-ApplyPals:
+ApplyPals::
 	ld hl, wBGPals1
 	ld de, wBGPals2
 	ld bc, 16 palettes
@@ -583,7 +583,7 @@ ApplyPals:
 	call FarCopyWRAM
 	ret
 
-ApplyAttrmap:
+ApplyAttrmap::
 	farcall TW_FixGlyphAttrs
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a

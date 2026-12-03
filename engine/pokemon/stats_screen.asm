@@ -1183,7 +1183,7 @@ GetNicknamePointer:
 	ld a, [wCurPartyMon]
 	jp SkipNames
 
-CheckFaintedFrzSlp:
+CheckFaintedFrzSlp::
 	ld hl, MON_HP
 	add hl, bc
 	ld a, [hli]

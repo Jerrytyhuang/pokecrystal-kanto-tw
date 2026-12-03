@@ -2254,10 +2254,7 @@ StopDangerSound:
 FaintYourPokemon:
 	call StopDangerSound
 	call WaitSFX
-	ld a, $f0
-	ld [wCryTracks], a
-	ld a, [wBattleMonSpecies]
-	call PlayStereoCry
+	farcall BattleFaintCry
 	call PlayerMonFaintedAnimation
 	hlcoord 9, 7
 	lb bc, 5, 11
@@ -4067,12 +4064,7 @@ SendOutPlayerMon:
 	call GetPartyParamLocation
 	ld b, h
 	ld c, l
-	farcall CheckFaintedFrzSlp
-	jr c, .statused
-	ld a, $f0
-	ld [wCryTracks], a
-	ld a, [wCurPartySpecies]
-	call PlayStereoCry
+	farcall BattleSendOutCry ; Yellow PCM voice for the player's own Pikachu
 
 .statused
 	call UpdatePlayerHUD
@@ -4198,10 +4190,7 @@ PursuitSwitch:
 	jr nz, .done
 
 ; BUG: A Pokémon that fainted from Pursuit will have its old status condition when revived (see docs/bugs_and_glitches.md)
-	ld a, $f0
-	ld [wCryTracks], a
-	ld a, [wBattleMonSpecies]
-	call PlayStereoCry
+	farcall BattleFaintCry
 	ld a, [wLastPlayerMon]
 	ld c, a
 	ld hl, wBattleParticipantsNotFainted
@@ -8328,6 +8317,7 @@ FillEnemyMovesFromMoveIndicesBuffer: ; unreferenced
 ExitBattle:
 	call .HandleEndOfBattle
 	call CleanUpBattleRAM
+	farcall PikachuMoodAfterBattle
 	ret
 
 .HandleEndOfBattle:

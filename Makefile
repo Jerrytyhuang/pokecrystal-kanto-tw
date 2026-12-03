@@ -358,6 +358,11 @@ gfx/mobile/pichu_animated.2bpp: tools/gfx += --trim-whitespace
 gfx/mobile/stadium2_n64.2bpp: tools/gfx += --trim-whitespace
 
 
+gfx/pikachu_tw/%.col.2bpp: RGBGFXFLAGS += --columns
+
+audio/pikachu_cries/%.pcm: audio/pikachu_cries/%.wav tools-tw/wav2pcm.py
+	python3 tools-tw/wav2pcm.py $< $@
+
 ### Catch-all graphics rules
 
 %.2bpp: %.png

@@ -37,4 +37,4 @@ for t in re.findall(r"^obj \((.*)\)", sk, re.M):
         print(f"\tobject_event {x:>2}, {y:>2}, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, {nm}, EVENT_{nm.upper()} ; {a[6]}")
     else:
         print(f"\tobject_event {x:>2}, {y:>2}, {spr}, {m}, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, {nm}Script, -1")
-print("\tobject_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_FOLLOWER_PIKACHU")
+print("\tobject_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU")
