@@ -1299,6 +1299,14 @@ def tower_floor(const):
 def seg10_to_lavender():
     """Celadon -> Route 7 -> Underground Path -> Route 8 -> Lavender."""
     load("s38_erika")
+    for _ in range(20):           # Erika's rematch question may still be open: decline it
+        if v.yes_no_visible():
+            v.tap("b", 4, 30)
+        elif p1.script_idle():
+            break
+        else:
+            v.tap("b", 3, 12)
+    mash_text(tag="erika rematch declined")
     v.walk_to(4, 16, timeout_repath=8)
     need(push_until_map("down", "CELADON_CITY", tries=4), f"leave celadon gym, at {where()}")
     v.tick(40)
