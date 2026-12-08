@@ -1007,7 +1007,8 @@ R8_TRAINERS = [  # east to west
 def seg7_route8():
     """Lavender -> Route 8 (nine Yellow trainers) -> Underground Path -> Route 7 -> Celadon."""
     load("s33_lavender")
-    p1.walk_off_robust("W", tries=8)
+    v.walk_to(0, 8)          # Route 8 meets Lavender only on row 8 (the rest of its east edge is rock)
+    push_until_map("left", "ROUTE_8", tries=6)
     need(v.wait_map(*key("ROUTE_8"), timeout=300), f"route 8, at {v.loc()}")
     v.tick(40)
     follower_present("route 8")
