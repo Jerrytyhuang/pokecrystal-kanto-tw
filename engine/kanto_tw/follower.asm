@@ -183,9 +183,11 @@ FollowerSyncState::
 	ld a, [hl] ; MAPOBJECT_OBJECT_STRUCT_ID
 	cp -1
 	jr z, .masked
+	push bc ; GetMapObject (inside) returns the map object's address in bc: keep the index
 	ld a, c
-	call DeleteObjectStruct
+	call ApplyDeletionToMapObject
 	farcall _UpdateSprites
+	pop bc
 .masked
 	ld a, c
 	ldh [hMapObjectIndex], a
