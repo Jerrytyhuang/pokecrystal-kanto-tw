@@ -92,6 +92,16 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - mGBA r15m: fresh from power-on (02:05), slow; at seg6_route9 at 03:50. Resume with
   `env -u KTW_RAM KTW_EMU=mgba KTW_FROM=<seg> KTW_ROM=/workspace/ktw-work/r15.gbc KTW_STATES=/workspace/ktw-states-r15m KTW_SHOTS=/workspace/ktw-shots-r15m`.
 
+## Status 2026-12-09 07:15 Asia/Taipei
+- mGBA r15m (r15m5.log): ALL_OK power-on -> Blaine -> slice-2 save/continue (06:53), same ROM bb308470…
+  Harness-only fixes on the way: more potions (65765cf), run from wild battles when attack PP low (016b100),
+  hideout Giovanni rewindable + forced-switch cursor (557ae13). No ROM change -> patches unchanged (f54817c).
+- Post-Blaine mGBA save /workspace/ktw-states-r15m/round1_blaine.sav: parse_gen2_save PKHeX-safe, but PKHeX.Core
+  says "null save": byte 0x2D11 (sBox species list terminator, active box) is 00 in blank-SRAM (mGBA default)
+  saves; EraseBoxes only clears sBox1-14. With 0x2D11 = ff PKHeX opens it, checksumsValid True. Known gap
+  (vanilla behaviour, not blocking).
+- Lints pass; README mGBA line + gap updated.
+
 ## Log
 - 02:10 Silph harness: planner treats people as walls, avoids 5F x=28 column (Rocket plugs it,
   left alone), Card Key via 2F->8F->9F->5F pads, doors opened from their walkable near half.
