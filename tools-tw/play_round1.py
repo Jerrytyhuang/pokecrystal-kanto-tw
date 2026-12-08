@@ -1690,6 +1690,17 @@ def gym_leader(x, y, const, flag, tag):
     mash_text(tag=tag)
     v.tick(60)
     mash_text(tag=tag)
+    # leaders offer a rematch right away: decline with B only (A would talk to them again)
+    for _ in range(30):
+        if v.yes_no_visible():
+            v.tap("b", 4, 30)
+        elif p1.script_idle():
+            v.tick(20)
+            if p1.script_idle() and not v.yes_no_visible():
+                break
+        else:
+            v.tap("b", 3, 16)
+    need(p1.script_idle() and not v.yes_no_visible(), f"{tag}: back in control after the badge")
 
 
 def seg12_safari():
