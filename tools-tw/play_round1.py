@@ -891,10 +891,9 @@ def seg6_rock_tunnel():
     save("s32_rock_tunnel")
 
 
-R10S_TRAINERS = [
+R10S_TRAINERS = [   # POKEMANIAC_R10_G1A (10, 44) is fenced off from the tunnel exit side: skipped
     (7, 54, "PICNICKER_R10_G1B", "EVENT_BEAT_R10_TRAINER_5"),
     (3, 57, "HIKER_R10_G1A", "EVENT_BEAT_R10_TRAINER_1"),
-    (10, 44, "POKEMANIAC_R10_G1A", "EVENT_BEAT_R10_TRAINER_0"),
     (3, 61, "HIKER_R10_G1B", "EVENT_BEAT_R10_TRAINER_4"),
     (14, 64, "POKEMANIAC_R10_G1B", "EVENT_BEAT_R10_TRAINER_2"),
 ]
