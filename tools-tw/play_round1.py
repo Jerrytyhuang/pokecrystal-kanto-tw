@@ -1762,7 +1762,10 @@ def seg13_routes15_12():
     map_trainers("Route14Gen1", order=lambda t: -t[1])
     v.shot("r1_route14")
     go_edge("E", "ROUTE_13")
-    map_trainers("Route13Gen1", order=lambda t: t[0])
+    # the fence maze: the Cooltrainer at (12, 4) blocks the only corridor from the west end,
+    # the Biker (10, 7) half a gap; the Bird Keeper (7, 13) is reached past both
+    r13_first = {(12, 4): 0, (10, 7): 1, (7, 13): 2}
+    map_trainers("Route13Gen1", order=lambda t: (r13_first.get((t[0], t[1]), 3), t[0]))
     v.shot("r1_route13")
     go_edge("N", "ROUTE_12", prefer_x=50)
     s2.use_healing_items(0.6)
