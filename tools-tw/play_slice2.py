@@ -403,7 +403,7 @@ def fight_battle(timeout=40000, allow_loss=False):
                 continue
             _, hp, mhp, _, _ = party()
             want = (1, 1)
-            if not trainer and hp * 100 < mhp * 40:
+            if not trainer and hp * 100 < mhp * 40 and not sw_state.get("no_run"):
                 want = (2, 2)               # RUN
                 STATS.setdefault("runs", 0)
                 STATS["runs"] += 1
@@ -434,6 +434,9 @@ def fight_battle(timeout=40000, allow_loss=False):
                 v.shot(f"s2_moves_{STATS['trainer_battles']}_{shots}"); shots += 1
             v.tap("a", 3, 20)
             continue
+        if screen_has("逃不掉") and not sw_state.get("no_run"):   # Mean Look / trapped: fight on
+            sw_state["no_run"] = True
+            log("  can't run (trapped): fighting instead")
         if v.yes_no_visible():
             handle_yes_no(f"battle {STATS['battles']}")
             continue
