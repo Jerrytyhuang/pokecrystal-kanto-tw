@@ -1168,14 +1168,18 @@ def _bag_cursor_to_item(item_id, name):
     ids = [i for i, _n in p1.bag_pocket(v.addr("wNumItems"))]
     need(item_id in ids, f"bag: {name} in the items pocket {ids}")
     idx = ids.index(item_id)
-    sel = lambda: M(A("wItemsPocketCursor")) + M(A("wItemsPocketScrollPosition"))
-    for _ in range(len(ids) + 4):
-        v.tap("up", 3, 10)
-    p1.settle(10)
+    sel = lambda: M(A("wMenuCursorY")) + M(A("wMenuScrollPosition"))   # live list cursor
+    same = 0
+    for _ in range(4 * len(ids) + 12):      # taps can be dropped: go up until it stops moving
+        a = sel(); v.tap("up", 4, 16); p1.settle(6)
+        same = same + 1 if sel() == a else 0
+        if same >= 3:
+            break
     top = sel()
-    for _ in range(idx):
-        v.tap("down", 3, 10)
-    p1.settle(10)
+    for _ in range(4 * idx + 12):
+        if sel() - top >= idx:
+            break
+        v.tap("down", 4, 16); p1.settle(6)
     need(sel() - top == idx, f"bag cursor on {name} (index {sel() - top}, want {idx})")
 
 
