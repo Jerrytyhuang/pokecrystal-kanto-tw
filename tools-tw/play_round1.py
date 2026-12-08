@@ -1960,14 +1960,19 @@ def pikachu_talk(expect, tag):
     voice clip) through ROM hooks; screenshots the picture box."""
     hooked = _pika_hooks()
     ws = v.addr("wObjectStructs")
-    fol = None
-    for i in range(1, 13):
-        b = ws + 0x28 * i
-        if s2.M(b) and s2.M(b + 1) == 0x8e or s2.M(b) == 0x8e:
-            fol = (s2.M(b + 0x10), s2.M(b + 0x11))
-    px, py = s2.M(ws + 0x10), s2.M(ws + 0x11)
-    need(fol is not None, f"{tag}: follower Pikachu object")
-    d = {(1, 0): "right", (-1, 0): "left", (0, 1): "down", (0, -1): "up"}.get((fol[0] - px, fol[1] - py))
+    for step in ("up", "left", "right", "down", None):
+        fol = None
+        for i in range(1, 13):
+            b = ws + 0x28 * i
+            if s2.M(b) and s2.M(b + 1) == 0x8e or s2.M(b) == 0x8e:
+                fol = (s2.M(b + 0x10), s2.M(b + 0x11))
+        px, py = s2.M(ws + 0x10), s2.M(ws + 0x11)
+        need(fol is not None, f"{tag}: follower Pikachu object")
+        d = {(1, 0): "right", (-1, 0): "left", (0, 1): "down", (0, -1): "up"}.get((fol[0] - px, fol[1] - py))
+        if d or step is None:
+            break
+        # just through a door the follower shares the player's tile: take one step first
+        v.hold(step, 16); v.tick(40)
     need(d, f"{tag}: Pikachu next to the player (player {(px, py)}, Pikachu {fol})")
     v.hold(d, 3); v.tick(8)
     if hooked:
