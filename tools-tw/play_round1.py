@@ -1467,7 +1467,7 @@ def item_qty(name):
     return int(any(s2.M(v.addr("wKeyItems") + i) == iid for i in range(min(n, 25))))
 
 
-def map_trainers(label, skip=(), only=None, order=None):
+def map_trainers(label, skip=(), only=None, order=None, downhill=False):
     """Fight a map's Yellow trainers (those reachable from here unless `only` lists them)."""
     BYSTANDERS[:] = [(c, f) for _, _, c, f in r1_mapinfo.trainers(label)]
     k, x0, y0 = where()
@@ -1476,6 +1476,9 @@ def map_trainers(label, skip=(), only=None, order=None):
         ts = sorted(ts, key=order)
     for x, y, const, flag in ts:
         if const in skip or p1.event_set(flag):
+            continue
+        if downhill and y <= where()[2]:   # Cycling Road slopes down: no way back up to it
+            log(f"{label} {const} at ({x}, {y}): already passed on the downhill, skipped")
             continue
         s2.use_healing_items(0.5)
         fight_trainer(x, y, const, flag, f"{label} {const}")
@@ -1619,7 +1622,7 @@ def seg11_cycling_road():
     v.tick(30)
     v.shot("r1_cycling_road")
     need(not follower_present_quiet(), "Pikachu is in its ball while biking")
-    map_trainers("Route17Gen1", order=lambda t: t[1])
+    map_trainers("Route17Gen1", order=lambda t: t[1], downhill=True)
     go_edge("S", "ROUTE_18", prefer_x=10)
     take_warp(33, 8, "ROUTE_18_GATE_1F_G1", approach=((-1, 0, "right"),))
     follower_present("route 18 gate (walking again)")
