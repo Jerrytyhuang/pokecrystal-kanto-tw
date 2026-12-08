@@ -1111,7 +1111,7 @@ def seg8_hideout():
         s2.use_healing_items(0.5)
         fight_trainer(x, y, const, flag, f"hideout b1f {const}")
     v.shot("r1_hideout_b1f_door")
-    take_warp(21, 24, "ROCKET_HIDEOUT_B2F_G1")
+    take_warp(23, 2, "ROCKET_HIDEOUT_B2F_G1")   # the north stairs (the south-west ones need B2F first)
     spinner_setup()
     v.shot("r1_hideout_b2f")
     if not p1.event_set("EVENT_BEAT_HIDEOUT_B2F_ROCKET_G1"):
