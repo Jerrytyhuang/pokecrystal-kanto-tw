@@ -112,6 +112,11 @@ def follower_present(tag):
     every map change (a missing follower once corrupted the player's own sprite)."""
     v.tick(20)
     ff = v.rd(v.addr("wObjectFollow_Follower"))
+    st = s2.M(v.addr("wPlayerState"))
+    if st not in (0, 2):   # on the bike (Crystal lets you ride through gates) or surfing:
+        need(ff in (0, 0xff), f"Pikachu in its ball while riding/surfing after {tag} (state {st}, follow {ff})")
+        STATS["follower_in_ball"] = STATS.get("follower_in_ball", 0) + 1
+        return
     need(ff not in (0, 0xff), f"follower Pikachu present after {tag} (follow index {ff}) at {where()}")
     STATS["follower_present"] = STATS.get("follower_present", 0) + 1
 
