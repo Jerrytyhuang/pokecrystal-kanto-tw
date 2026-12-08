@@ -1630,7 +1630,7 @@ def seg11_cycling_road():
     v.shot("r1_cycling_road")
     need(not follower_present_quiet(), "Pikachu is in its ball while biking")
     map_trainers("Route17Gen1", order=lambda t: t[1], downhill=True)
-    go_edge("S", "ROUTE_18", prefer_x=10)
+    cycling_ride("ROUTE_18")
     take_warp(33, 8, "ROUTE_18_GATE_1F_G1", approach=((-1, 0, "right"),))
     follower_present("route 18 gate (walking again)")
     take_warp(7, 4, "ROUTE_18", approach=((-1, 0, "right"),))
@@ -2331,6 +2331,41 @@ def seg17_blaine():
     need(p1.event_set("EVENT_GOT_TM38_BLAINE_G1"), "TM38 from Blaine")
     v.shot("r1_blaine_badge")
     save("s53_blaine")
+
+
+def cycling_ride(dest, max_steps=600):
+    """Ride Cycling Road down with plain joypad steps: straight down where the tile below is
+    open, else sideways along the row to the nearest open column (the slope forbids going up)."""
+    ok = lambda t: t in ("FLOOR", "TALL_GRASS") or t.startswith("LEDGE") or t.startswith("HOP")
+    stuck = 0
+    last = None
+    for _ in range(max_steps):
+        if where()[0] == key(dest):
+            break
+        if v.in_battle():
+            fight_battle()
+        if not p1.script_idle():
+            mash_text(max_frames=300, tag="cycling road")
+            continue
+        g = ram_refresh()
+        k, x, y = where()
+        h = len(g)
+        if y + 1 >= h or ok(g[y + 1][x]):
+            v.hold("down", 8); v.tick(4)
+        else:
+            row = g[y]
+            cands = [x2 for x2 in range(len(row)) if ok(row[x2]) and y + 1 < h and ok(g[y + 1][x2])
+                     and all(ok(row[t]) for t in range(min(x, x2), max(x, x2) + 1))]
+            if not cands:
+                v.fail(f"cycling road: no way down from {(x, y)}")
+            x2 = min(cands, key=lambda c: abs(c - x))
+            v.hold("left" if x2 < x else "right", 8); v.tick(4)
+        stuck = stuck + 1 if where() == last else 0
+        last = where()
+        if stuck > 12:
+            v.hold("down", 16); v.tick(30); stuck = 0
+    need(v.wait_map(*key(dest), timeout=300), f"{dest}, at {v.loc()}")
+    v.tick(40)
 
 
 def follower_present_quiet():
