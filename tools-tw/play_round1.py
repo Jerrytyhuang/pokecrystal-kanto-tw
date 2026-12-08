@@ -1390,6 +1390,14 @@ def seg10_tower():
         interact(6, 8, tag="tower 6f item ball")
         mash_text(tag="tower 6f item ball")
     s2.use_healing_items(0.9)
+    lv, hp, mhp, _, _ = party()
+    if hp * 2 < mhp:                 # no items left: back to the 5F purified zone, then up again
+        take_warp(18, 9, "POKEMON_TOWER_5F_G1", approach=((-1, 0, "right"),))
+        v.walk_to(10, 8, timeout_repath=6)
+        mash_text(tag="purified zone again")
+        v.tick(120)
+        log(f"purified zone again: HP {party()[1]}/{party()[2]}")
+        take_warp(18, 9, "POKEMON_TOWER_6F_G1", approach=((-1, 0, "right"),))
     v.walk_to(10, 15, timeout_repath=6)
     v.hold("down", 4); v.tick(30)
     for _ in range(100):
