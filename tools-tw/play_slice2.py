@@ -1113,7 +1113,7 @@ def _cursor_to_row(ty, tries=24):
     return False
 
 
-def buy_items(clerk_xy, name, qty):
+def buy_items(clerk_xy, name, qty, index=None):
     """Talk to a mart clerk, BUY `qty` of item `name` (zh), leave the menu."""
     m0 = money()
     x, y = clerk_xy
@@ -1128,13 +1128,18 @@ def buy_items(clerk_xy, name, qty):
         v.tap("a", 3, 12)
     need(p1.menu_select("買"), "mart: BUY")
     p1.settle(20)
-    for _ in range(30):
-        ty = _row_with_item(name)
-        if ty is not None:
-            break
-        v.tap("down", 4, 14)
-    need(ty is not None, f"mart: {name} listed")
-    need(_cursor_to_row(ty), f"mart: cursor on {name}")
+    if index is not None:       # names the screen decoder can't read (4-glyph narrow names)
+        for _ in range(index):
+            v.tap("down", 4, 14)
+        p1.settle(10)
+    else:
+        for _ in range(30):
+            ty = _row_with_item(name)
+            if ty is not None:
+                break
+            v.tap("down", 4, 14)
+        need(ty is not None, f"mart: {name} listed")
+        need(_cursor_to_row(ty), f"mart: cursor on {name}")
     v.tap("a", 4, 30)
     for _ in range(qty - 1):
         v.tap("up", 3, 10)

@@ -1741,13 +1741,16 @@ def seg13_routes15_12():
     """Fuchsia -> Route 15 (gate) -> Route 14 -> Route 13 -> Route 12 (Snorlax from the south,
     the gate) -> Lavender."""
     load("s44_koga")
-    # Super Potions (Yellow's Fuchsia stock has no Hyper Potion): four routes of trainers
-    # (15, 14, 13, 12) and no Pokemon Center until Lavender
-    qty = min(15, s2.money() // 700)
-    log(f"fuchsia mart: money {s2.money()}, buying {qty} super potions")
+    # Hyper Potions (3rd in Yellow's Fuchsia stock): four routes of trainers (15, 14, 13, 12)
+    # and no Pokemon Center until Lavender
+    qty = min(10, s2.money() // 1200)
+    log(f"fuchsia mart: money {s2.money()}, buying {qty} hyper potions")
+    hp0 = dict(p1.bag_pocket(v.addr("wNumItems"))).get(0x10, 0)
     if qty > 0:
         enter_door(5, 13, "FUCHSIA_MART")
-        s2.buy_items((1, 3), "好傷藥", qty)
+        s2.buy_items((1, 3), "厲害傷藥", qty, index=2)
+        got = dict(p1.bag_pocket(v.addr("wNumItems"))).get(0x10, 0) - hp0
+        need(got > 0, f"fuchsia mart: hyper potions bought ({got})")
         exit_bottom("FUCHSIA_CITY")
     go_edge("E", "ROUTE_15")
     follower_present("route 15")
