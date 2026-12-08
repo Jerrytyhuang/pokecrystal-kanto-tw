@@ -48,6 +48,7 @@ def era1_spec():
 
 
 SPEC = era1_spec()
+SPEC.setdefault("ERIKA_GEN1", ("ErikaData", 1))   # hand-written party (parties.asm), not generated
 FIX = {"MR_MIME": "MR__MIME"}
 
 
