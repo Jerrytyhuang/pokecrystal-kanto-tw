@@ -2123,7 +2123,7 @@ def seg17_blaine():
     v.shot("r1_cinnabar_gym")
     for i, (x, y, ans, flag) in enumerate(gym_quizzes(), 1):
         ram_refresh()
-        trainers_now("CinnabarGymG1")
+        trainers_now("CinnabarGymGen1")
         ram_refresh()
         if p1.event_set(flag):
             continue
@@ -2133,14 +2133,25 @@ def seg17_blaine():
         v.tap("a", 4, 20)
         r = mash_text(tag=f"quiz {i}")
         if r == "yesno":
-            s2.handle_yes_no(f"quiz {i}"); mash_text(tag=f"quiz {i}")
+            s2.handle_yes_no(f"quiz {i}")
+            # close the reply with B only: an A after closetext reopens the machine
+            for _ in range(200):
+                if v.yes_no_visible():
+                    v.tap("b", 4, 20)   # a re-opened quiz: decline (the gate flag is kept)
+                elif p1.script_idle():
+                    v.tick(30)
+                    if p1.script_idle() and not v.yes_no_visible():
+                        break
+                else:
+                    v.tap("b", 3, 12)
         s2.FORCE_YESNO[0] = None
         v.tick(30)
         need(p1.event_set(flag), f"quiz {i}: answered {ans}, gate open ({flag})")
+        v.hold("down", 3); v.tick(8)  # face away: a stray A must not reopen the quiz
         if i == 1:
             v.shot("r1_cinnabar_quiz")
     ram_refresh()
-    trainers_now("CinnabarGymG1")
+    trainers_now("CinnabarGymGen1")
     s2.use_healing_items(0.9)
     gym_leader(3, 3, "BLAINE_GEN1", "EVENT_BEAT_BLAINE_G1", "blaine")
     need(p1.event_set("EVENT_GOT_TM38_BLAINE_G1"), "TM38 from Blaine")
