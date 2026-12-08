@@ -8,8 +8,10 @@ H = 18
 rows = (len(items) + cols - 1) // cols
 W = Image.new("RGB", (cols * 160 * sc, rows * (144 * sc + H)), "white")
 d = ImageDraw.Draw(W)
-try: f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 13)
-except Exception: f = None
+f = None
+for fp, kw in (("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", {"index": 3}), ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", {})):
+    try: f = ImageFont.truetype(fp, 13, **kw); break
+    except Exception: pass
 for i, (p, lab) in enumerate(items):
     x, y = (i % cols) * 160 * sc, (i // cols) * (144 * sc + H)
     d.text((x + 3, y + 2), lab, fill="black", font=f)
