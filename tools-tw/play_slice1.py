@@ -821,12 +821,17 @@ def note_dialogue(tag):
     check_talking_to_air(tag, box)
     for line in box:
         DIALOGUE.setdefault(line, tag)
-    bad = [o for o in orphans() if o[1] >= 12]
+    # only inside an open textbox: some Crystal interiors (the cafe tables) use bank-0 map
+    # tiles in the font range, which are not stray text once the box has closed
+    box_open = v.tile_at(0, 12) == 0x79
+    bad = [o for o in orphans() if o[1] >= 12] if box_open else []
     if bad:  # same mid-draw race as below: re-check after the glyph's bottom half lands
         v.tick(6)
         bad = [o for o in orphans() if o[1] >= 12 and o in bad]
     if bad:
         ORPHANS.append((f"dialogue {tag}", bad[:6]))
+        if len(ORPHANS) <= 3:
+            v.shot(f"fail_orphans_{len(ORPHANS)}")
     clip = [c for c in clipped() if c[1] >= 12]
     if clip:
         # the 12 px engine draws a glyph's top tiles and bottom tiles on different
