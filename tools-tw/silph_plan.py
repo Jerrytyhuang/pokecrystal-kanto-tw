@@ -37,6 +37,7 @@ def doors(label):
 # up, sight 3) walks into it to battle and then plugs it for good; the Card Key is reached from
 # the 9F pad instead and that Rocket is left alone (optional).
 AVOID = {"SilphCo5FGen1": {(28, 1), (28, 2), (28, 3)}}
+SKIP_TRAINERS = {("SilphCo5FGen1", 28, 4)}
 
 
 def floor_reach(label, start, opened):

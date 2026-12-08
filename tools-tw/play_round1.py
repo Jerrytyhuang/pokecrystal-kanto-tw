@@ -1884,8 +1884,8 @@ def floor_trainers():
     lab = cur_label()
     door_block()
     seen, _ = silph_plan.floor_reach(lab, where()[1:], opened_doors())
-    ts = [t for t in r1_mapinfo.trainers(lab)
-          if any((t[0] + dx, t[1] + dy) in seen for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
+    ts = [t for t in r1_mapinfo.trainers(lab) if (lab, t[0], t[1]) not in silph_plan.SKIP_TRAINERS
+          and any((t[0] + dx, t[1] + dy) in seen for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
     if ts:
         map_trainers(lab, only=ts)
         door_block()
