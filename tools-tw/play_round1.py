@@ -1897,8 +1897,11 @@ def open_door(lab, script, stand, face):
         return
     door_block()
     need(v.walk_to(*stand, timeout_repath=8) and where()[1:] == stand, f"{lab}: to the door {script} at {stand}, at {where()}")
-    v.hold(face, 3); v.tick(8); v.tap("a", 4, 20)
-    mash_text(tag=f"{lab} door")
+    for _ in range(3):      # the door block's near half can be walkable: a turn may become a step
+        v.hold(face, 3); v.tick(20); v.tap("a", 4, 20)
+        mash_text(tag=f"{lab} door")
+        if p1.event_set(flag):
+            break
     need(p1.event_set(flag), f"{lab}: Card Key opened {script}")
     door_block()
     v.shot(f"r1_{lab}_{script}_open")
