@@ -1796,12 +1796,12 @@ def seg13_routes15_12():
     _route15_east()
     go_edge("E", "ROUTE_14")
     s2.use_healing_items(0.75)
-    # Route 13's west end is open on row 4 only (other edge rows land on its fences)
-    need(v.walk_to(19, 4, timeout_repath=8) and where()[1:] == (19, 4), f"route 14 east exit, at {where()}")
+    # Route 13's fence maze: row 4 at its west end is a dead-end corridor (a Cooltrainer stands
+    # in it), row 12 is fenced; row 10 leads into the maze
+    need(v.walk_to(19, 10, timeout_repath=8) and where()[1:] == (19, 10), f"route 14 east exit, at {where()}")
     need(push_until_map("right", "ROUTE_13", tries=6), f"route 14 -> 13, at {where()}")
-    # the fence maze: the Cooltrainer at (12, 4) blocks the only corridor from the west end,
-    # the Biker (10, 7) half a gap; the Bird Keeper (7, 13) is reached past both
-    r13_first = {(12, 4): 0, (10, 7): 1, (7, 13): 2}
+    # the Biker (10, 7) stands in half a gap; the Bird Keeper (7, 13) is reached past him
+    r13_first = {(10, 7): 0, (7, 13): 1}
     map_trainers("Route13Gen1", order=lambda t: (r13_first.get((t[0], t[1]), 3), t[0]))
     v.shot("r1_route13")
     go_edge("N", "ROUTE_12", prefer_x=50)
