@@ -1196,7 +1196,16 @@ def use_healing_items(frac=0.6, max_uses=6):
             log("no healing items left")
             return False
         name = ITEM_ZH[pick]
-        # a step into grass may have started a wild battle just before the menu opens
+        # a step into grass may have started a wild battle just before the menu opens, or a
+        # trainer may have spotted the player (his intro text is up): finish that first
+        for _ in range(8):
+            if M(A("wBattleMode")):
+                fight_battle(allow_loss=ALLOW_LOSS)
+            elif not p1.script_idle():
+                mash_text(max_frames=600, tag="before the pack")
+            else:
+                break
+            p1.settle(30)
         for _ in range(3):
             p1.settle(20)
             if M(A("wBattleMode")):
