@@ -50,7 +50,7 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 
 	map_attributes Route4Era1, ROUTE_4_ERA1, $2c
 	connection west, Route3Era1, ROUTE_3_ERA1, 0
-	connection east, CeruleanCityGen1, CERULEAN_CITY_GEN1, -2
+	connection east, CeruleanCityGen1, CERULEAN_CITY_GEN1, -4
 
 	map_attributes MountMoonEra1, MOUNT_MOON_ERA1, $03
 	map_attributes MountMoonB1FGen1, MOUNT_MOON_B1F_GEN1, $03
@@ -60,7 +60,7 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 	map_attributes CeruleanCityGen1, CERULEAN_CITY_GEN1, $0a
 	connection north, Route24Gen1, ROUTE_24_GEN1, 5
 	connection south, Route5Gen1, ROUTE_5_GEN1, 5
-	connection west, Route4Era1, ROUTE_4_ERA1, 2
+	connection west, Route4Era1, ROUTE_4_ERA1, 4
 	connection east, Route9Gen1, ROUTE_9_GEN1, 4
 
 	map_attributes Route24Gen1, ROUTE_24_GEN1, $2c

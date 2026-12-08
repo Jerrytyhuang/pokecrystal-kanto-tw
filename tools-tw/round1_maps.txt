@@ -1,7 +1,7 @@
 # Round-1 maps registered by tools-tw/round1_maps.py (see its docstring for the format).
 # kind label const base tiles env landmark music palette fish border | connections
 # --- segment 1: Cerulean
-variant CeruleanCityGen1 CERULEAN_CITY_GEN1 CERULEAN_CITY gen1:overworld TOWN LANDMARK_CERULEAN_CITY MUSIC_VIRIDIAN_CITY PALETTE_AUTO FISHGROUP_SHORE $0a | north Route24Gen1 ROUTE_24_GEN1 5 | south Route5Gen1 ROUTE_5_GEN1 5 | west Route4Era1 ROUTE_4_ERA1 2 | east Route9Gen1 ROUTE_9_GEN1 4
+variant CeruleanCityGen1 CERULEAN_CITY_GEN1 CERULEAN_CITY gen1:overworld TOWN LANDMARK_CERULEAN_CITY MUSIC_VIRIDIAN_CITY PALETTE_AUTO FISHGROUP_SHORE $0a | north Route24Gen1 ROUTE_24_GEN1 5 | south Route5Gen1 ROUTE_5_GEN1 5 | west Route4Era1 ROUTE_4_ERA1 4 | east Route9Gen1 ROUTE_9_GEN1 4
 variant Route24Gen1 ROUTE_24_GEN1 ROUTE_24 gen1:overworld ROUTE LANDMARK_ROUTE_24 MUSIC_ROUTE_3 PALETTE_AUTO FISHGROUP_LAKE $2c | south CeruleanCityGen1 CERULEAN_CITY_GEN1 -5 | east Route25Gen1 ROUTE_25_GEN1 0
 variant Route25Gen1 ROUTE_25_GEN1 ROUTE_25 gen1:overworld ROUTE LANDMARK_ROUTE_25 MUSIC_ROUTE_3 PALETTE_AUTO FISHGROUP_LAKE $2c | west Route24Gen1 ROUTE_24_GEN1 0
 variant CeruleanGymGen1 CERULEAN_GYM_GEN1 CERULEAN_GYM gen1:gym INDOOR LANDMARK_CERULEAN_CITY MUSIC_GYM PALETTE_DAY FISHGROUP_NONE $03
