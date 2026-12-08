@@ -26,13 +26,13 @@ PokemonMansion1FG1SwitchCallback:
 	changeblock 24, 12, $0e
 	changeblock 16, 6, $2d
 	changeblock 20, 16, $2d
-	changeblock 26, 26, $2d
+	changeblock 26, 26, $91 ; base $2d
 	endcallback
 .on
 	changeblock 24, 12, $2d
 	changeblock 16, 6, $0e
 	changeblock 20, 16, $0e
-	changeblock 26, 26, $0e
+	changeblock 26, 26, $90 ; base $0e
 	endcallback
 
 PokemonMansion1FG1SwitchScript:
@@ -66,13 +66,13 @@ PokemonMansion1FG1Redraw:
 	changeblock 24, 12, $0e
 	changeblock 16, 6, $2d
 	changeblock 20, 16, $2d
-	changeblock 26, 26, $2d
+	changeblock 26, 26, $91 ; base $2d
 	end
 .on
 	changeblock 24, 12, $2d
 	changeblock 16, 6, $0e
 	changeblock 20, 16, $0e
-	changeblock 26, 26, $0e
+	changeblock 26, 26, $90 ; base $0e
 	end
 
 

@@ -141,7 +141,11 @@ def answer_yes_at(x, y, tag, _retry=3):
         r = mash_text(tag=tag)
         if r == "yesno":
             v.shot(f"r1_{tag}_ask")
-            v.tap("a", 4, 30)
+            for _ in range(5):              # the menu may not take input on its first frames
+                v.tick(16)
+                v.tap("a", 4, 30)
+                if not v.yes_no_visible():
+                    break
             for _ in range(4):             # follow-ups (nickname: no) are answered by handle_yes_no
                 if mash_text(tag=tag) != "yesno":
                     break
@@ -2043,10 +2047,13 @@ def mansion_walk(goal_label, goal_xy, tag):
             return
         if a[0] == "switch":
             need(v.walk_to(*a[2], timeout_repath=8) and where()[1:] == a[2], f"{tag}: to switch {a[2]}, at {where()}")
-            v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+            v.hold("up", 3); v.tick(8)
+            s2.FORCE_YESNO[0] = "yes"   # only here: a stray A elsewhere must not flip it
+            v.tap("a", 4, 20)
             r = mash_text(tag="mansion switch")
             if r == "yesno":
                 s2.handle_yes_no("mansion switch"); mash_text(tag="mansion switch")
+            s2.FORCE_YESNO[0] = None
             v.tick(30)
             need(p1.event_set("EVENT_MANSION_SWITCH_ON_G1") != on, f"{tag}: switch at {a[2]} flipped")
             v.shot(f"r1_mansion_switch_{step}")

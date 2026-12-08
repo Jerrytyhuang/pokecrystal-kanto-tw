@@ -95,6 +95,7 @@ FORCE_YESNO = [None]  # "yes"/"no": answer the next question this way (quiz mach
 
 
 def handle_yes_no(tag):
+    v.tick(16)  # let the YES/NO menu start taking input
     txt = "".join(screen_text())
     if FORCE_YESNO[0]:
         ans = FORCE_YESNO[0]
@@ -123,7 +124,7 @@ def handle_yes_no(tag):
         STATS["learned"].append((party()[0], victim))
         log(f"  forgot move {victim} (slot {idx})")
         return
-    if "使用居合斬" in txt or "要收下" in txt or "要衝浪" in txt or "要按下去" in txt:
+    if "使用居合斬" in txt or "要收下" in txt or "要衝浪" in txt:
         log(f"field move / gift prompt: yes ({tag})")
         v.tap("a", 4, 30)
         return

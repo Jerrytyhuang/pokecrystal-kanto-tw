@@ -174,6 +174,31 @@ def english_texts(name):
     return txt.read_text() if txt.exists() else ""
 
 
+def fix_changeblocks(label, ts, w, need, clones, clone_idx):
+    """A script changeblock onto a block that holds warp carpets (Pokemon Mansion 1F's
+    switch gate over the east exit) must keep the carpets: use a clone of the new block.
+    The line keeps its base block in a '; base $NN' comment so reruns are stable."""
+    import re as _re
+    src = ROOT / "maps/gen1/src" / f"{label}.src"
+    if not src.exists():
+        return
+    text = src.read_text()
+    def sub(m):
+        x, y = int(m[1]), int(m[2])
+        base = int(m[4] or m[3], 16)
+        b = (y // 2) * w + x // 2
+        if b not in need or base >= 0x80 or not any(c and c.startswith("WARP_CARPET") for c in need[b]):
+            return m[0]  # only map-exit carpets; stairs under a wall stay walled
+        key = (ts, base, tuple(need[b]))
+        if key not in clone_idx:
+            clone_idx[key] = 0x80 + len(clones[ts])
+            clones[ts].append((base, list(need[b])))
+        return f"changeblock {x}, {y}, ${clone_idx[key]:02x} ; base ${base:02x}"
+    new = _re.sub(r"changeblock (\d+), (\d+), \$([0-9a-f]+)(?: ; base \$([0-9a-f]+))?", sub, text)
+    if new != text:
+        src.write_text(new)
+
+
 def main():
     dims = gen1_dims()
     clones = defaultdict(list)  # tileset -> [(base, overrides)]
@@ -259,6 +284,7 @@ def main():
                     clone_idx[key] = 0x80 + len(clones[ts])
                     clones[ts].append((blk[b], list(ov)))
                 blk[b] = clone_idx[key]
+            fix_changeblocks(label, ts, w, need, clones, clone_idx)
         # Crystal treats block $00 as "border" (LoadMetatiles, GetCoordTileCollision),
         # so a real Gen 1 block 0 is moved to a clone.
         if 0 in blk:
