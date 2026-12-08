@@ -1355,6 +1355,12 @@ def seg10_tower():
     """Pokemon Tower: rival on 2F, channelers 3F-6F, purified zone, Marowak (Silph Scope),
     Jessie & James on 7F, Mr. Fuji -> Poke Flute."""
     load("s39_lavender2")
+    # Super Potions for the Tower (five floors of channelers; the purified zone is on 5F)
+    qty = min(8, s2.money() // 700)
+    if qty > 0:
+        enter_door(15, 13, "LAVENDER_MART")
+        s2.buy_items((1, 3), "好傷藥", qty)
+        exit_bottom("LAVENDER_TOWN")
     enter_door(14, 5, "POKEMON_TOWER_1F_G1")
     v.shot("r1_tower_1f")
     pikachu_talk("SCARED", "tower")
