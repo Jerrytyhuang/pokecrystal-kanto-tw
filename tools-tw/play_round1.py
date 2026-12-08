@@ -2347,7 +2347,10 @@ def cycling_ride(dest, max_steps=600):
         if not p1.script_idle():
             mash_text(max_frames=300, tag="cycling road")
             continue
-        g = ram_refresh()
+        g = [list(r) for r in ram_refresh()]
+        for nx, ny in s2.live_npcs():          # trainers standing on the road block it
+            if 0 <= ny < len(g) and 0 <= nx < len(g[ny]):
+                g[ny][nx] = "WALL"
         k, x, y = where()
         h = len(g)
         if y + 1 >= h or ok(g[y + 1][x]):
