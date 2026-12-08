@@ -20,6 +20,7 @@ A = lambda n: v.addr(n)
 THUNDERSHOCK, GROWL, TAIL_WHIP, THUNDER_WAVE, QUICK_ATTACK, DOUBLE_TEAM, SLAM, THUNDERBOLT = 84, 45, 39, 86, 98, 104, 21, 85
 FORGET_ORDER = [GROWL, TAIL_WHIP, THUNDER_WAVE, THUNDERSHOCK, QUICK_ATTACK, DOUBLE_TEAM, SLAM]
 GROUND, ROCK, FLYING, GHOST = 4, 5, 2, 8
+GRASS, ELECTRIC, DRAGON = 22, 23, 26
 STATS = {"battles": 0, "trainer_battles": 0, "learned": [], "levels": []}
 LOG = []
 
@@ -69,10 +70,17 @@ def choose_move(brock=False, state={}):
         for m in (SLAM, QUICK_ATTACK):
             if m in have:
                 return have[m]
+    elif types & {GRASS, ELECTRIC, DRAGON}:      # Electric resisted: Normal moves first
+        for m in (SLAM, QUICK_ATTACK, THUNDERBOLT, THUNDERSHOCK):
+            if m in have:
+                return have[m]
     else:
-        if FLYING in types and THUNDERSHOCK in have:
-            return have[THUNDERSHOCK]
-        for m in (SLAM, THUNDERSHOCK, QUICK_ATTACK):
+        # Electric first: Slam / Quick Attack PP is kept for Ground and Rock foes (a long
+        # route of trainers used to drain it, leaving only Thunderbolt against Diglett)
+        order = (THUNDERBOLT, THUNDERSHOCK, SLAM, QUICK_ATTACK)
+        if brock or not (THUNDERBOLT in have or THUNDERSHOCK in have) or FLYING in types or GHOST in types:
+            order = (THUNDERBOLT, THUNDERSHOCK, SLAM, QUICK_ATTACK) if (FLYING in types or GHOST in types) else (SLAM, THUNDERSHOCK, QUICK_ATTACK)
+        for m in order:
             if m in have:
                 return have[m]
     for m in moves:
