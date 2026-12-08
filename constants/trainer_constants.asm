@@ -270,6 +270,9 @@ DEF KRIS EQU __trainer_class__
 	const BIRD_KEEPER_R15_G1C
 	const BIRD_KEEPER_R15_G1D
 	const BIRD_KEEPER_ROUTE20_G1G
+	const BIRD_KEEPER_R18_G1A
+	const BIRD_KEEPER_R18_G1B
+	const BIRD_KEEPER_R18_G1C
 	; era1-gen end
 
 	trainerclass LASS ; 19
@@ -796,6 +799,22 @@ DEF KRIS EQU __trainer_class__
 	const BIKER_R15_G1G
 	const BIKER_R15_G1H
 	const BIKER_ROUTE21_G1D
+	const BIKER_R16_G1A
+	const BIKER_R16_G1B
+	const BIKER_R16_G1C
+	const BIKER_R16_G1D
+	const BIKER_R16_G1E
+	const BIKER_R16_G1F
+	const BIKER_R17_G1A
+	const BIKER_R17_G1B
+	const BIKER_R17_G1C
+	const BIKER_R17_G1D
+	const BIKER_R17_G1E
+	const BIKER_R17_G1F
+	const BIKER_R17_G1G
+	const BIKER_R17_G1H
+	const BIKER_R17_G1I
+	const BIKER_R17_G1J
 	; era1-gen end
 
 	trainerclass BLAINE ; 2e
@@ -860,6 +879,13 @@ DEF KRIS EQU __trainer_class__
 	const LUNG
 	const KENJI3
 	const WAI
+	; era1-gen begin
+	const BLACKBELT_T_DOJO_G1A
+	const BLACKBELT_T_DOJO_G1B
+	const BLACKBELT_T_DOJO_G1C
+	const BLACKBELT_T_DOJO_G1D
+	const BLACKBELT_T_DOJO_G1E
+	; era1-gen end
 
 	trainerclass EXECUTIVEM ; 33
 	const EXECUTIVEM_1

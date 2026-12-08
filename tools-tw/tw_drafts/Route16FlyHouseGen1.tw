@@ -1,0 +1,30 @@
+@warp 1 = ROUTE_16, 9
+@warp 2 = ROUTE_16, 9
+@dropline Route16FlyHouseG1BrunetteGirlScript
+Route16FlyHouseG1FearowScript = 大嘴雀：啾嗯！
+@flags EVENT_GOT_HM02_G1
+@raw
+Route16FlyHouseG1BrunetteGirlScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_HM02_G1
+	iftrue .after
+	writetext Route16FlyHouseG1SecretText
+	promptbutton
+	verbosegiveitem HM_FLY
+	iffalse .noroom
+	setevent EVENT_GOT_HM02_G1
+.after
+	writetext Route16FlyHouseG1FlyText
+	waitbutton
+	closetext
+	end
+.noroom
+	writetext Route16FlyHouseG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+T Route16FlyHouseG1SecretText: 哎呀，你發現了/我的秘密基地！|請不要告訴別人/我在這裡。/我送你這個/當作回報！
+T Route16FlyHouseG1FlyText: 秘傳學習器02/是飛翔。/可以帶你飛回/去過的城鎮。|好好利用吧！
+T Route16FlyHouseG1NoRoomText: 你沒有空間/放這個了。

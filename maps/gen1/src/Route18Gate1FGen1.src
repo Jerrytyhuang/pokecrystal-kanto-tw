@@ -1,0 +1,65 @@
+; Route18Gate1F -> Route18Gate1FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route18Gate1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+
+Route18Gate1FG1GuardScript:
+	faceplayer
+	opentext
+	checkitem BICYCLE
+	iftrue .ok
+	writetext Route18Gate1FG1NeedBikeText
+	waitbutton
+	closetext
+	end
+.ok
+	writetext Route18Gate1FG1UphillText
+	waitbutton
+	closetext
+	end
+
+Route18Gate1FG1BikeCheckScript:
+	checkitem BICYCLE
+	iftrue .pass
+	opentext
+	writetext Route18Gate1FG1ExcuseText
+	promptbutton
+	writetext Route18Gate1FG1NeedBikeText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route18Gate1FG1PushMovement
+.pass
+	end
+
+Route18Gate1FG1PushMovement:
+	step RIGHT
+	step_end
+
+T Route18Gate1FG1ExcuseText: 不好意思！
+T Route18Gate1FG1NeedBikeText: 要騎自行車/才能走/自行車道喔！
+T Route18Gate1FG1UphillText: 從這裡開始，/自行車道/一路都是上坡。
+
+;;TEXTS
+Route18Gate1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  4, ROUTE_18, 1
+	warp_event  0,  5, ROUTE_18, 2
+	warp_event  7,  4, ROUTE_18, 3
+	warp_event  7,  5, ROUTE_18, 4
+	warp_event  6,  8, ROUTE_18_GATE_2F_G1, 1
+
+	def_coord_events
+	coord_event  4,  4, -1, Route18Gate1FG1BikeCheckScript
+	coord_event  4,  5, -1, Route18Gate1FG1BikeCheckScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route18Gate1FG1GuardScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

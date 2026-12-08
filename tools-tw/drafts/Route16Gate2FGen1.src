@@ -1,0 +1,34 @@
+; Route16Gate2F -> Route16Gate2FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route16Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route16Gate2FLittleBoyText: I'm going for a/ride with my girl/friend!
+NPC Route16Gate2FG1LittleBoyScript: I'm going for a/ride with my girl/friend!
+; TODO scripted Route16Gate2FLittleGirlText: We're going/riding together!
+NPC Route16Gate2FG1LittleGirlScript: We're going/riding together!
+; TODO scripted sign Route16Gate2FLeftBinocularsText: Looked into the/binoculars.|It's CELADON DEPT./STORE!
+SIGN Route16Gate2FG1LeftBinoculars: Looked into the/binoculars.|It's CELADON DEPT./STORE!
+; TODO scripted sign Route16Gate2FRightBinocularsText: Looked into the/binoculars.|There's a long/path over water!
+SIGN Route16Gate2FG1RightBinoculars: Looked into the/binoculars.|There's a long/path over water!
+
+;;TEXTS
+Route16Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_16_GATE_1F_G1, 9
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  2, BGEVENT_READ, Route16Gate2FG1LeftBinoculars
+	bg_event  6,  2, BGEVENT_READ, Route16Gate2FG1RightBinoculars
+
+	def_object_events
+	object_event  4,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate2FG1LittleBoyScript, -1
+	object_event  2,  5, SPRITE_TWIN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate2FG1LittleGirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

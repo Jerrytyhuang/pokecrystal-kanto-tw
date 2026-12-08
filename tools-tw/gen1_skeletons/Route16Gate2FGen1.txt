@@ -1,0 +1,33 @@
+; Route16Gate2F -> Route16Gate2FGen1  4x4 blocks
+warp ('7', '7', 'ROUTE_16_GATE_1F', '9')
+bg ('1', '2', 'TEXT_ROUTE16GATE2F_LEFT_BINOCULARS')
+bg ('6', '2', 'TEXT_ROUTE16GATE2F_RIGHT_BINOCULARS')
+obj ('4', '2', 'SPRITE_LITTLE_BOY', 'STAY', 'NONE', 'TEXT_ROUTE16GATE2F_LITTLE_BOY')
+obj ('2', '5', 'SPRITE_LITTLE_GIRL', 'WALK', 'LEFT_RIGHT', 'TEXT_ROUTE16GATE2F_LITTLE_GIRL')
+
+_Route16Gate2FLittleBoyText::
+	text "I'm going for a"
+	line "ride with my girl"
+	cont "friend!"
+	done
+
+_Route16Gate2FLittleGirlText::
+	text "We're going"
+	line "riding together!"
+	done
+
+_Route16Gate2FLeftBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "It's CELADON DEPT."
+	line "STORE!"
+	done
+
+_Route16Gate2FRightBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "There's a long"
+	line "path over water!"
+	done

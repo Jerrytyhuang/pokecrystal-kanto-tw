@@ -1,0 +1,35 @@
+; Route16Gate1F -> Route16Gate1FGen1  4x7 blocks
+warp ('0', '8', 'LAST_MAP', '1')
+warp ('0', '9', 'LAST_MAP', '2')
+warp ('7', '8', 'LAST_MAP', '3')
+warp ('7', '9', 'LAST_MAP', '3')
+warp ('0', '2', 'LAST_MAP', '5')
+warp ('0', '3', 'LAST_MAP', '6')
+warp ('7', '2', 'LAST_MAP', '7')
+warp ('7', '3', 'LAST_MAP', '8')
+warp ('6', '12', 'ROUTE_16_GATE_2F', '1')
+obj ('4', '5', 'SPRITE_GUARD', 'STAY', 'DOWN', 'TEXT_ROUTE16GATE1F_GUARD')
+obj ('4', '3', 'SPRITE_GAMBLER', 'STAY', 'NONE', 'TEXT_ROUTE16GATE1F_GAMBLER')
+
+_Route16Gate1FGuardNoPedestriansAllowedText::
+	text "No pedestrians"
+	line "are allowed on"
+	cont "CYCLING ROAD!"
+	done
+
+_Route16Gate1FGuardCyclingRoadExplanationText::
+	text "CYCLING ROAD is a"
+	line "downhill course"
+	cont "by the sea. It's"
+	cont "a great ride."
+	done
+
+_Route16Gate1FGuardWaitUpText::
+	text "Excuse me! Wait"
+	line "up please!"
+	done
+
+_Route16Gate1FGamblerText::
+	text "How'd you get in?"
+	line "Good effort!"
+	done

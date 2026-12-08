@@ -1,0 +1,35 @@
+; Route18 -> Route18Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route18Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute18G1A BIRD_KEEPER BIRD_KEEPER_R18_G1A EVENT_BEAT_R18_TRAINER_0_G1: I always check/every grassy area/for new POKéMON. || Tch! || I wish I had a/BIKE!
+TRAINER TrainerRoute18G1B BIRD_KEEPER BIRD_KEEPER_R18_G1B EVENT_BEAT_R18_TRAINER_1_G1: Kurukkoo!/How do you like/my bird call? || I/had to bug you! || I also collect sea/POKéMON on/weekends!
+TRAINER TrainerRoute18G1C BIRD_KEEPER BIRD_KEEPER_R18_G1C EVENT_BEAT_R18_TRAINER_2_G1: This is my turf!/Get out of here! || Darn! || This is my fave/POKéMON hunting/area!
+SIGN Route18G1Sign: ROUTE 18/CELADON CITY -/FUCHSIA CITY
+SIGN Route18G1CyclingRoadSign: CYCLING ROAD/No pedestrians/permitted!
+
+;;TEXTS
+Route18Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 33,  8, ROUTE_18_GATE_1F_G1, 1
+	warp_event 33,  9, ROUTE_18_GATE_1F_G1, 1
+	warp_event 40,  8, ROUTE_18_GATE_1F_G1, 3
+	warp_event 40,  9, ROUTE_18_GATE_1F_G1, 3
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 43,  7, BGEVENT_READ, Route18G1Sign
+	bg_event 33,  5, BGEVENT_READ, Route18G1CyclingRoadSign
+
+	def_object_events
+	object_event 36, 11, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute18G1A, -1
+	object_event 40, 15, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerRoute18G1B, -1
+	object_event 42, 13, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerRoute18G1C, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

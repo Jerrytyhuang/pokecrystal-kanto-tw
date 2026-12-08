@@ -1,0 +1,115 @@
+@warp 1 = SAFFRON_CITY, 1
+@warp 2 = SAFFRON_CITY, 1
+@dropline TrainerFightingDojoG1A
+@dropline FightingDojoG1HitmonleePokeBallScript
+@dropline FightingDojoG1HitmonchanPokeBallScript
+@const FIGHTINGDOJOG1_MASTER
+@const FIGHTINGDOJOG1_HITMONLEE_BALL
+@const FIGHTINGDOJOG1_HITMONCHAN_BALL
+@objflag FightingDojoG1HitmonleePokeBallScript = EVENT_GOT_DOJO_POKEMON_G1
+@objflag FightingDojoG1HitmonchanPokeBallScript = EVENT_GOT_DOJO_POKEMON_G1
+@flags EVENT_GOT_DOJO_POKEMON_G1
+TrainerFightingDojoG1B = 喝啊！/把鞋子脫掉！ || 我認/輸！ || 等你見到/我們師父就知道！|我跟他比起來/只是小角色！
+TrainerFightingDojoG1C = 聽說你很強！/讓我見識一下！ || 裁判！/一本！ || 我們師父是/職業格鬥家！
+TrainerFightingDojoG1D = 我天不怕/地不怕！|我修行時/還會劈大石頭！ || 呀！/手指撞到了！ || 我們唯一害怕的/就是超能力！
+TrainerFightingDojoG1E = 呼哈！|你擅闖我們的/格鬥道場！ || 噢！/我認輸！ || 全國頂尖的/格鬥家都在/這裡修行。
+@raw
+FightingDojoG1MasterScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_DOJO_TRAINER_0_G1
+	iftrue .beaten
+	writetext FightingDojoG1MasterText
+	waitbutton
+	closetext
+	winlosstext FightingDojoG1MasterBeatenText, 0
+	loadtrainer BLACKBELT_T, BLACKBELT_T_DOJO_G1A
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_DOJO_TRAINER_0_G1
+	setevent EVENT_BEAT_DOJO_TRAINER_1_G1
+	setevent EVENT_BEAT_DOJO_TRAINER_2_G1
+	setevent EVENT_BEAT_DOJO_TRAINER_3_G1
+	setevent EVENT_BEAT_DOJO_TRAINER_4_G1
+	opentext
+	writetext FightingDojoG1GiveMonText
+	waitbutton
+	closetext
+	end
+.beaten
+	checkevent EVENT_GOT_DOJO_POKEMON_G1
+	iffalse .choose
+	writetext FightingDojoG1StayText
+	waitbutton
+	closetext
+	end
+.choose
+	writetext FightingDojoG1GiveMonText
+	waitbutton
+	closetext
+	end
+
+FightingDojoG1HitmonleePokeBallScript:
+	opentext
+	checkevent EVENT_BEAT_DOJO_TRAINER_0_G1
+	iffalse .greedy
+	pokepic HITMONLEE
+	cry HITMONLEE
+	waitbutton
+	closepokepic
+	writetext FightingDojoG1HitmonleeText
+	yesorno
+	iffalse .no
+	writetext FightingDojoG1GotMonText
+	promptbutton
+	waitsfx
+	givepoke HITMONLEE, 30
+	iffalse .no
+	setevent EVENT_GOT_DOJO_POKEMON_G1
+	disappear FIGHTINGDOJOG1_HITMONLEE_BALL
+	disappear FIGHTINGDOJOG1_HITMONCHAN_BALL
+.no
+	closetext
+	end
+.greedy
+	writetext FightingDojoG1GreedyText
+	waitbutton
+	closetext
+	end
+
+FightingDojoG1HitmonchanPokeBallScript:
+	opentext
+	checkevent EVENT_BEAT_DOJO_TRAINER_0_G1
+	iffalse .greedy
+	pokepic HITMONCHAN
+	cry HITMONCHAN
+	waitbutton
+	closepokepic
+	writetext FightingDojoG1HitmonchanText
+	yesorno
+	iffalse .no
+	writetext FightingDojoG1GotMonText
+	promptbutton
+	waitsfx
+	givepoke HITMONCHAN, 30
+	iffalse .no
+	setevent EVENT_GOT_DOJO_POKEMON_G1
+	disappear FIGHTINGDOJOG1_HITMONLEE_BALL
+	disappear FIGHTINGDOJOG1_HITMONCHAN_BALL
+.no
+	closetext
+	end
+.greedy
+	writetext FightingDojoG1GreedyText
+	waitbutton
+	closetext
+	end
+
+T FightingDojoG1MasterText: 哼！|我是空手道大王！/這裡由我作主！|你想挑戰/我們嗎？/休想我手下留情！|喝啊啊！
+T! FightingDojoG1MasterBeatenText: 哈！/啊啊！我輸了！
+T FightingDojoG1GiveMonText: 我確實/輸了！|但是，我懇求你，/不要把我們的/招牌拿走！|作為交換，/我送你一隻/珍貴的格鬥寶可夢！|喜歡哪隻/就選哪隻吧！
+T FightingDojoG1StayText: 吼！|留下來跟我們/一起修行/空手道吧！
+T FightingDojoG1GreedyText: 還是不要/太貪心比較好……
+T FightingDojoG1HitmonleeText: 你想要會踢腿的/沙瓦郎嗎？
+T FightingDojoG1HitmonchanText: 你想要會連續出拳/的艾比郎嗎？
+T FightingDojoG1GotMonText: <PLAYER>得到了/寶可夢！

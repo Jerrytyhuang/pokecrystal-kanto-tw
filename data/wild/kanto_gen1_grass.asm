@@ -761,6 +761,90 @@ KantoGen1GrassWildMons:
 	db 30, VENOMOTH
 	end_grass_wildmons
 
+	def_grass_wildmons ROUTE_16 ; yellow Route16
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 22, SPEAROW
+	db 22, DODUO
+	db 23, RATTATA
+	db 24, DODUO
+	db 24, RATTATA
+	db 23, SPEAROW
+	db 25, RATICATE
+	; day
+	db 22, SPEAROW
+	db 22, DODUO
+	db 23, RATTATA
+	db 24, DODUO
+	db 24, RATTATA
+	db 23, SPEAROW
+	db 25, RATICATE
+	; nite
+	db 22, SPEAROW
+	db 22, DODUO
+	db 23, RATTATA
+	db 24, DODUO
+	db 24, RATTATA
+	db 23, SPEAROW
+	db 25, RATICATE
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_17 ; yellow Route17
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 26, DODUO
+	db 27, FEAROW
+	db 27, DODUO
+	db 28, DODUO
+	db 28, PONYTA
+	db 29, FEAROW
+	db 29, DODRIO
+	; day
+	db 26, DODUO
+	db 27, FEAROW
+	db 27, DODUO
+	db 28, DODUO
+	db 28, PONYTA
+	db 29, FEAROW
+	db 29, DODRIO
+	; nite
+	db 26, DODUO
+	db 27, FEAROW
+	db 27, DODUO
+	db 28, DODUO
+	db 28, PONYTA
+	db 29, FEAROW
+	db 29, DODRIO
+	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_18 ; yellow Route18
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 22, SPEAROW
+	db 22, DODUO
+	db 23, RATTATA
+	db 24, DODUO
+	db 24, RATTATA
+	db 23, SPEAROW
+	db 25, RATICATE
+	; day
+	db 22, SPEAROW
+	db 22, DODUO
+	db 23, RATTATA
+	db 24, DODUO
+	db 24, RATTATA
+	db 23, SPEAROW
+	db 25, RATICATE
+	; nite
+	db 22, SPEAROW
+	db 22, DODUO
+	db 23, RATTATA
+	db 24, DODUO
+	db 24, RATTATA
+	db 23, SPEAROW
+	db 25, RATICATE
+	end_grass_wildmons
+
 	def_grass_wildmons SAFARI_ZONE_CENTER_G1 ; yellow SafariZoneCenter
 	db 12 percent, 12 percent, 12 percent ; encounter rates: morn/day/nite
 	; morn

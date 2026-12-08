@@ -2014,3 +2014,17 @@
 	charmap "薇", $08, $ea
 	charmap "鍊", $08, $eb
 	charmap "鍛", $08, $ec
+	charmap "判", $08, $ed
+	charmap "坡", $08, $ee
+	charmap "岸", $08, $ef
+	charmap "懇", $08, $f0
+	charmap "撕", $08, $f1
+	charmap "斜", $08, $f2
+	charmap "末", $08, $f3
+	charmap "牌", $08, $f4
+	charmap "瘦", $08, $f5
+	charmap "罕", $08, $f6
+	charmap "職", $08, $f7
+	charmap "裁", $08, $f8
+	charmap "鞋", $08, $f9
+	charmap "餓", $08, $fa

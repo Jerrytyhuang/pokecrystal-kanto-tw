@@ -1,0 +1,30 @@
+; Route18Gate1F -> Route18Gate1FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _Route18Gate1FGuardExcuseMeText=Excuse me!
+	object_const_def
+
+Route18Gate1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route18Gate1FGuardText: You need a BICYCLE/for CYCLING ROAD! ## CYCLING ROAD is/all uphill from/here.
+NPC Route18Gate1FG1GuardScript: You need a BICYCLE/for CYCLING ROAD!
+
+;;TEXTS
+Route18Gate1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  4, LAST_MAP, 1 ; TODO dest
+	warp_event  0,  5, LAST_MAP, 2 ; TODO dest
+	warp_event  7,  4, LAST_MAP, 3 ; TODO dest
+	warp_event  7,  5, LAST_MAP, 4 ; TODO dest
+	warp_event  6,  8, ROUTE_18_GATE_2F_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route18Gate1FG1GuardScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

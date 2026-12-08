@@ -1386,4 +1386,31 @@ SeafoamIslandsB3FGen1_Blocks:
 SeafoamIslandsB4FGen1_Blocks:
 	INCBIN "maps/gen1/SeafoamIslandsB4FGen1.blk"
 
+Route16Gen1_Blocks:
+	INCBIN "maps/gen1/Route16Gen1.blk"
+
+Route17Gen1_Blocks:
+	INCBIN "maps/gen1/Route17Gen1.blk"
+
+Route18Gen1_Blocks:
+	INCBIN "maps/gen1/Route18Gen1.blk"
+
+Route16Gate1FGen1_Blocks:
+	INCBIN "maps/gen1/Route16Gate1FGen1.blk"
+
+Route16Gate2FGen1_Blocks:
+	INCBIN "maps/gen1/Route16Gate2FGen1.blk"
+
+Route16FlyHouseGen1_Blocks:
+	INCBIN "maps/gen1/Route16FlyHouseGen1.blk"
+
+Route18Gate1FGen1_Blocks:
+	INCBIN "maps/gen1/Route18Gate1FGen1.blk"
+
+Route18Gate2FGen1_Blocks:
+	INCBIN "maps/gen1/Route18Gate2FGen1.blk"
+
+FightingDojoGen1_Blocks:
+	INCBIN "maps/gen1/FightingDojoGen1.blk"
+
 ; r1maps end

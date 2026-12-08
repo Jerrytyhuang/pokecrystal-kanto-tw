@@ -1,0 +1,49 @@
+; Route16 -> Route16Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _Route16SnorlaxWokeUpText=SNORLAX woke up!|It attacked in a/grumpy rage! ## _Route16SnorlaxReturnedToMountainsText=With a big yawn,/SNORLAX returned/to the mountains!
+	object_const_def
+
+Route16Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute16G1A BIKER BIKER_R16_G1A EVENT_BEAT_R16_TRAINER_0_G1: What do you want? || Don't you/dare laugh! || We like just/hanging here,/what's it to you?
+TRAINER TrainerRoute16G1B BIKER BIKER_R16_G1B EVENT_BEAT_R16_TRAINER_1_G1: Nice BIKE!/Hand it over! || Knock-/out! || Forget it, who/needs your BIKE!
+TRAINER TrainerRoute16G1C BIKER BIKER_R16_G1C EVENT_BEAT_R16_TRAINER_2_G1: Come out and play,/little mouse! || You/little rat! || I hate losing!/Get away from me!
+TRAINER TrainerRoute16G1D BIKER BIKER_R16_G1D EVENT_BEAT_R16_TRAINER_3_G1: Hey, you just/bumped me! || Kaboom! || You can also get/to FUCHSIA from/VERMILION using a/coastal road.
+TRAINER TrainerRoute16G1E BIKER BIKER_R16_G1E EVENT_BEAT_R16_TRAINER_4_G1: I'm feeling/hungry and mean! || Bad,/bad, bad! || I like my POKéMON/ferocious! They/tear up enemies!
+TRAINER TrainerRoute16G1F BIKER BIKER_R16_G1F EVENT_BEAT_R16_TRAINER_5_G1: Sure, I'll go! || Don't make/me mad! || I like harassing/people with my/vicious POKéMON!
+NPC Route16G1SnorlaxScript: A sleeping POKéMON/blocks the way!
+SIGN Route16G1CyclingRoadSign: Enjoy the slope!/CYCLING ROAD
+SIGN Route16G1Sign: ROUTE 16/CELADON CITY -/FUCHSIA CITY
+
+;;TEXTS
+Route16Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 17, 10, ROUTE_16_GATE_1F_G1, 1
+	warp_event 17, 11, ROUTE_16_GATE_1F_G1, 1
+	warp_event 24, 10, ROUTE_16_GATE_1F_G1, 3
+	warp_event 24, 11, ROUTE_16_GATE_1F_G1, 3
+	warp_event 17,  4, ROUTE_16_GATE_1F_G1, 5
+	warp_event 17,  5, ROUTE_16_GATE_1F_G1, 5
+	warp_event 24,  4, ROUTE_16_GATE_1F_G1, 7
+	warp_event 24,  5, ROUTE_16_GATE_1F_G1, 7
+	warp_event  7,  5, ROUTE_16_FLY_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 27, 11, BGEVENT_READ, Route16G1CyclingRoadSign
+	bg_event  5, 17, BGEVENT_READ, Route16G1Sign
+
+	def_object_events
+	object_event 17, 12, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute16G1A, -1
+	object_event 14, 13, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1B, -1
+	object_event 11, 12, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1C, -1
+	object_event  9, 11, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1D, -1
+	object_event  6, 10, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1E, -1
+	object_event  3, 12, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute16G1F, -1
+	object_event 26, 10, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16G1SnorlaxScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

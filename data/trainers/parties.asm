@@ -1082,6 +1082,28 @@ BirdKeeperGroup:
 	db 30, PIDGEOTTO
 	db -1 ; end
 
+	; BIRD_KEEPER_R18_G1A (round 1)
+	; yellow BirdKeeperData 8
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, SPEAROW
+	db 29, FEAROW
+	db -1 ; end
+
+	; BIRD_KEEPER_R18_G1B (round 1)
+	; yellow BirdKeeperData 9
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 34, DODRIO
+	db -1 ; end
+
+	; BIRD_KEEPER_R18_G1C (round 1)
+	; yellow BirdKeeperData 10
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 26, SPEAROW
+	db 26, SPEAROW
+	db 26, FEAROW
+	db 26, SPEAROW
+	db -1 ; end
+
 	; era1-gen end
 
 LassGroup:
@@ -4132,6 +4154,123 @@ BikerGroup:
 	db 31, TENTACRUEL
 	db -1 ; end
 
+	; BIKER_R16_G1A (round 1)
+	; yellow BikerData 5
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, GRIMER
+	db 29, KOFFING
+	db -1 ; end
+
+	; BIKER_R16_G1B (round 1)
+	; yellow CueBallData 1
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 28, MACHOP
+	db 28, MANKEY
+	db 28, MACHOP
+	db -1 ; end
+
+	; BIKER_R16_G1C (round 1)
+	; yellow CueBallData 2
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 29, MANKEY
+	db 29, MACHOP
+	db -1 ; end
+
+	; BIKER_R16_G1D (round 1)
+	; yellow BikerData 6
+	db "小華@", TRAINERTYPE_NORMAL
+	db 33, WEEZING
+	db -1 ; end
+
+	; BIKER_R16_G1E (round 1)
+	; yellow CueBallData 3
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 33, MACHOP
+	db -1 ; end
+
+	; BIKER_R16_G1F (round 1)
+	; yellow BikerData 7
+	db "小龍@", TRAINERTYPE_NORMAL
+	db 26, GRIMER
+	db 26, GRIMER
+	db 26, GRIMER
+	db 26, GRIMER
+	db -1 ; end
+
+	; BIKER_R17_G1A (round 1)
+	; yellow CueBallData 4
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 29, MANKEY
+	db 29, PRIMEAPE
+	db -1 ; end
+
+	; BIKER_R17_G1B (round 1)
+	; yellow CueBallData 5
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 29, MACHOP
+	db 29, MACHOKE
+	db -1 ; end
+
+	; BIKER_R17_G1C (round 1)
+	; yellow BikerData 8
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 28, WEEZING
+	db 28, KOFFING
+	db 28, WEEZING
+	db -1 ; end
+
+	; BIKER_R17_G1D (round 1)
+	; yellow BikerData 9
+	db "小華@", TRAINERTYPE_NORMAL
+	db 33, MUK
+	db -1 ; end
+
+	; BIKER_R17_G1E (round 1)
+	; yellow BikerData 10
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 29, VOLTORB
+	db 29, VOLTORB
+	db -1 ; end
+
+	; BIKER_R17_G1F (round 1)
+	; yellow CueBallData 6
+	db "小龍@", TRAINERTYPE_NORMAL
+	db 33, MACHOKE
+	db -1 ; end
+
+	; BIKER_R17_G1G (round 1)
+	; yellow CueBallData 7
+	db "阿志@", TRAINERTYPE_NORMAL
+	db 26, MANKEY
+	db 26, MANKEY
+	db 26, MACHOKE
+	db 26, MACHOP
+	db -1 ; end
+
+	; BIKER_R17_G1H (round 1)
+	; yellow CueBallData 8
+	db "小剛@", TRAINERTYPE_NORMAL
+	db 29, PRIMEAPE
+	db 29, MACHOKE
+	db -1 ; end
+
+	; BIKER_R17_G1I (round 1)
+	; yellow BikerData 11
+	db "阿翔@", TRAINERTYPE_NORMAL
+	db 29, WEEZING
+	db 29, MUK
+	db -1 ; end
+
+	; BIKER_R17_G1J (round 1)
+	; yellow BikerData 12
+	db "小凱@", TRAINERTYPE_NORMAL
+	db 25, KOFFING
+	db 25, WEEZING
+	db 25, KOFFING
+	db 25, KOFFING
+	db 25, WEEZING
+	db -1 ; end
+
 	; era1-gen end
 
 BlaineGroup:
@@ -4415,6 +4554,45 @@ BlackbeltGroup:
 	db 32, MACHOKE
 	db 34, MACHOKE
 	db -1 ; end
+
+	; era1-gen begin
+	; BLACKBELT_T_DOJO_G1A (round 1)
+	; yellow BlackbeltData 1
+	db "阿明@", TRAINERTYPE_NORMAL
+	db 37, HITMONLEE
+	db 37, HITMONCHAN
+	db -1 ; end
+
+	; BLACKBELT_T_DOJO_G1B (round 1)
+	; yellow BlackbeltData 2
+	db "小傑@", TRAINERTYPE_NORMAL
+	db 31, MANKEY
+	db 31, MANKEY
+	db 31, PRIMEAPE
+	db -1 ; end
+
+	; BLACKBELT_T_DOJO_G1C (round 1)
+	; yellow BlackbeltData 3
+	db "阿勇@", TRAINERTYPE_NORMAL
+	db 32, MACHOP
+	db 32, MACHOKE
+	db -1 ; end
+
+	; BLACKBELT_T_DOJO_G1D (round 1)
+	; yellow BlackbeltData 4
+	db "小華@", TRAINERTYPE_NORMAL
+	db 36, PRIMEAPE
+	db -1 ; end
+
+	; BLACKBELT_T_DOJO_G1E (round 1)
+	; yellow BlackbeltData 5
+	db "阿豪@", TRAINERTYPE_NORMAL
+	db 31, MACHOP
+	db 31, MANKEY
+	db 31, PRIMEAPE
+	db -1 ; end
+
+	; era1-gen end
 
 ExecutiveMGroup:
 	; EXECUTIVEM (1)

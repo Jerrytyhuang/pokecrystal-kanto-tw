@@ -1,0 +1,21 @@
+; Route18Gate2F -> Route18Gate2FGen1  4x4 blocks
+warp ('7', '7', 'ROUTE_18_GATE_1F', '5')
+bg ('1', '2', 'TEXT_ROUTE18GATE2F_LEFT_BINOCULARS')
+bg ('6', '2', 'TEXT_ROUTE18GATE2F_RIGHT_BINOCULARS')
+obj ('4', '2', 'SPRITE_COOK', 'WALK', 'LEFT_RIGHT', 'TEXT_ROUTE18GATE2F_COOK')
+
+_Route18Gate2FLeftBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "PALLET TOWN is in"
+	line "the west!"
+	done
+
+_Route18Gate2FRightBinocularsText::
+	text "Looked into the"
+	line "binoculars."
+
+	para "There are people"
+	line "swimming!"
+	done

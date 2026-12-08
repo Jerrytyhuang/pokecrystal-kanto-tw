@@ -1,0 +1,59 @@
+; Route17 -> Route17Gen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route17Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, Route17G1AlwaysOnBikeCallback
+
+TRAINER TrainerRoute17G1A BIKER BIKER_R17_G1A EVENT_BEAT_R17_TRAINER_0_G1: 跟小孩打架/又賺不到錢！ || 燃燒/殆盡了！ || 自行車道上/掉了很多/好東西喔！
+TRAINER TrainerRoute17G1B BIKER BIKER_R17_G1B EVENT_BEAT_R17_TRAINER_1_G1: 你想幹嘛，/小鬼？ || 嗚呼！ || 我用肚子就能/把你撞飛！
+TRAINER TrainerRoute17G1C BIKER BIKER_R17_G1C EVENT_BEAT_R17_TRAINER_2_G1: 你要去/淺紅市嗎？ || 翻車/爆炸！ || 我最愛/衝下坡了！
+TRAINER TrainerRoute17G1D BIKER BIKER_R17_G1D EVENT_BEAT_R17_TRAINER_3_G1: 我們是飆車族！/公路之星！ || 冒煙了！ || 你在尋找/冒險嗎？
+TRAINER TrainerRoute17G1E BIKER BIKER_R17_G1E EVENT_BEAT_R17_TRAINER_4_G1: 讓霹靂電球/電你一下！ || 被接地/了！ || 我的霹靂電球/是在廢棄的/發電廠抓到的。
+TRAINER TrainerRoute17G1F BIKER BIKER_R17_G1F EVENT_BEAT_R17_TRAINER_5_G1: 我的寶可夢/都不進化！/為什麼？ || 可惡，/你！ || 也許有些寶可夢/需要用進化之石/才能進化。
+TRAINER TrainerRoute17G1G BIKER BIKER_R17_G1G EVENT_BEAT_R17_TRAINER_6_G1: 我需要/運動一下！ || 呼！/練得真爽！ || 我一定/瘦了不少！
+TRAINER TrainerRoute17G1H BIKER BIKER_R17_G1H EVENT_BEAT_R17_TRAINER_7_G1: 當個叛逆者吧！ || 啊啊啊！ || 要隨時準備好/為信念而戰！
+TRAINER TrainerRoute17G1I BIKER BIKER_R17_G1I EVENT_BEAT_R17_TRAINER_8_G1: 好棒的自行車！/騎起來怎樣？ || 可惡！ || 斜坡讓方向/很難控制！
+TRAINER TrainerRoute17G1J BIKER BIKER_R17_G1J EVENT_BEAT_R17_TRAINER_9_G1: 滾開，小鬼！/我累死了！ || 你滿意了/吧？ || 我要去/睡一下……
+SIGN Route17G1NoticeSign1: 是告示！|小心路上/被丟棄的道具！
+SIGN Route17G1TrainerTips1: 訓練家小提示|每隻寶可夢/都是獨一無二的。|即使屬性和等級/相同，成長的/速度也不同。
+SIGN Route17G1TrainerTips2: 訓練家小提示|在斜坡上按Ａ鈕/或Ｂ鈕，就可以/停在原地。
+SIGN Route17G1Sign: １７號道路/玉虹市－淺紅市
+SIGN Route17G1NoticeSign2: 是告示！|別丟掉比賽，/丟精靈球吧！
+SIGN Route17G1CyclingRoadEndsSign: 自行車道/斜坡到此結束！
+
+Route17G1AlwaysOnBikeCallback:
+	setflag ENGINE_ALWAYS_ON_BIKE
+	setflag ENGINE_DOWNHILL
+	endcallback
+
+;;TEXTS
+Route17Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  9, 51, BGEVENT_READ, Route17G1NoticeSign1
+	bg_event  9, 63, BGEVENT_READ, Route17G1TrainerTips1
+	bg_event  9, 75, BGEVENT_READ, Route17G1TrainerTips2
+	bg_event  9, 87, BGEVENT_READ, Route17G1Sign
+	bg_event  9, 111, BGEVENT_READ, Route17G1NoticeSign2
+	bg_event  9, 141, BGEVENT_READ, Route17G1CyclingRoadEndsSign
+
+	def_object_events
+	object_event 12, 19, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute17G1A, -1
+	object_event 11, 16, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1B, -1
+	object_event  4, 18, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1C, -1
+	object_event  7, 32, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1D, -1
+	object_event 14, 34, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute17G1E, -1
+	object_event 17, 58, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute17G1F, -1
+	object_event  2, 68, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1G, -1
+	object_event 14, 98, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute17G1H, -1
+	object_event  5, 98, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute17G1I, -1
+	object_event 10, 118, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

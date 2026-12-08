@@ -1,0 +1,46 @@
+@warp 1 = ROUTE_16, 1
+@warp 2 = ROUTE_16, 2
+@warp 3 = ROUTE_16, 3
+@warp 4 = ROUTE_16, 4
+@warp 5 = ROUTE_16, 5
+@warp 6 = ROUTE_16, 6
+@warp 7 = ROUTE_16, 7
+@warp 8 = ROUTE_16, 8
+@dropline Route16Gate1FG1GuardScript
+Route16Gate1FG1GamblerScript = 你是怎麼進來的？/真努力啊！
+@raw
+Route16Gate1FG1GuardScript:
+	faceplayer
+	opentext
+	checkitem BICYCLE
+	iftrue .ok
+	writetext Route16Gate1FG1NoPedText
+	waitbutton
+	closetext
+	end
+.ok
+	writetext Route16Gate1FG1SeaText
+	waitbutton
+	closetext
+	end
+
+Route16Gate1FG1BikeCheckScript:
+	checkitem BICYCLE
+	iftrue .pass
+	opentext
+	writetext Route16Gate1FG1WaitText
+	promptbutton
+	writetext Route16Gate1FG1NoPedText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route16Gate1FG1PushMovement
+.pass
+	end
+
+Route16Gate1FG1PushMovement:
+	step RIGHT
+	step_end
+
+T Route16Gate1FG1WaitText: 不好意思！/請等一下！
+T Route16Gate1FG1NoPedText: 自行車道/禁止行人/通行！
+T Route16Gate1FG1SeaText: 自行車道是沿著/海邊的下坡路線。/騎起來很棒喔。

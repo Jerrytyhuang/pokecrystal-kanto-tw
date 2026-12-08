@@ -1,0 +1,45 @@
+TrainerRoute16G1A = 你想幹嘛？ || 不准/笑！ || 我們就喜歡/在這裡混，/關你什麼事？
+TrainerRoute16G1B = 好棒的自行車！/交出來！ || 被/打倒了！ || 算了，誰稀罕/你的自行車！
+TrainerRoute16G1C = 出來玩吧，/小老鼠！ || 你這/小老鼠！ || 我最討厭輸了！/離我遠一點！
+TrainerRoute16G1D = 喂，你剛剛/撞到我了！ || 轟！ || 從枯葉市走/海岸道路，/也能到淺紅市喔。
+TrainerRoute16G1E = 我肚子餓，/心情很差！ || 糟透了，/糟透了！ || 我喜歡兇猛的/寶可夢！牠們會/把敵人撕碎！
+TrainerRoute16G1F = 好啊，我奉陪！ || 別惹/我生氣！ || 我最喜歡用我/兇惡的寶可夢/捉弄別人！
+Route16G1CyclingRoadSign = 享受下坡吧！/自行車道
+Route16G1Sign = １６號道路/玉虹市－淺紅市
+@dropline Route16G1SnorlaxScript
+@const ROUTE16G1_SNORLAX
+@objflag Route16G1SnorlaxScript = EVENT_BEAT_ROUTE16_SNORLAX_G1
+@flags EVENT_BEAT_ROUTE16_SNORLAX_G1
+@raw
+Route16G1SnorlaxScript:
+	opentext
+	writetext Route16G1SnorlaxText
+	waitbutton
+	checkitem POKE_FLUTE
+	iffalse .no_flute
+	writetext Route16G1FluteAskText
+	yesorno
+	iffalse .no_flute
+	writetext Route16G1FlutePlayText
+	playsound SFX_POKEFLUTE
+	waitsfx
+	writetext Route16G1WokeUpText
+	waitbutton
+	closetext
+	loadwildmon SNORLAX, 30
+	startbattle
+	disappear ROUTE16G1_SNORLAX
+	setevent EVENT_BEAT_ROUTE16_SNORLAX_G1
+	reloadmapafterbattle
+	opentext
+	writetext Route16G1CalmedText
+	waitbutton
+.no_flute
+	closetext
+	end
+
+T Route16G1SnorlaxText: 有隻睡著的寶可夢/擋住了去路！
+T Route16G1FluteAskText: 要吹寶可夢之笛嗎？
+T Route16G1FlutePlayText: <PLAYER>吹起了/寶可夢之笛！
+T Route16G1WokeUpText: 卡比獸醒了！|牠氣沖沖地/攻擊過來了！
+T Route16G1CalmedText: 卡比獸打了個/大呵欠，/回山上去了！

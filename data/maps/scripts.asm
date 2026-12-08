@@ -905,4 +905,31 @@ INCLUDE "maps/gen1/SeafoamIslandsB3FGen1.asm"
 
 SECTION "R1 Map SeafoamIslandsB4FGen1", ROMX
 INCLUDE "maps/gen1/SeafoamIslandsB4FGen1.asm"
+
+SECTION "R1 Map Route16Gen1", ROMX
+INCLUDE "maps/gen1/Route16Gen1.asm"
+
+SECTION "R1 Map Route17Gen1", ROMX
+INCLUDE "maps/gen1/Route17Gen1.asm"
+
+SECTION "R1 Map Route18Gen1", ROMX
+INCLUDE "maps/gen1/Route18Gen1.asm"
+
+SECTION "R1 Map Route16Gate1FGen1", ROMX
+INCLUDE "maps/gen1/Route16Gate1FGen1.asm"
+
+SECTION "R1 Map Route16Gate2FGen1", ROMX
+INCLUDE "maps/gen1/Route16Gate2FGen1.asm"
+
+SECTION "R1 Map Route16FlyHouseGen1", ROMX
+INCLUDE "maps/gen1/Route16FlyHouseGen1.asm"
+
+SECTION "R1 Map Route18Gate1FGen1", ROMX
+INCLUDE "maps/gen1/Route18Gate1FGen1.asm"
+
+SECTION "R1 Map Route18Gate2FGen1", ROMX
+INCLUDE "maps/gen1/Route18Gate2FGen1.asm"
+
+SECTION "R1 Map FightingDojoGen1", ROMX
+INCLUDE "maps/gen1/FightingDojoGen1.asm"
 ; r1maps end

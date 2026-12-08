@@ -207,9 +207,9 @@ CeladonGroupSprites:
 	db SPRITE_BIKER
 	db SPRITE_RIVAL
 	db SPRITE_BLUE
+	db SPRITE_BIG_SNORLAX
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
-	db 0
 	db 0
 	db 0
 	db 0

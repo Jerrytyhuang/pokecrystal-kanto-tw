@@ -1,0 +1,29 @@
+; Route16FlyHouse -> Route16FlyHouseGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route16FlyHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route16FlyHouseBrunetteGirlText: Oh, you found my/secret retreat!|Please don't tell/anyone I'm here./I'll make it up/to you with this! ## <PLAYER> received/HM02! ## HM02 is FLY./It will take you/back to any town.|Put it to good/use! ## You don't have any/room for this.
+NPC Route16FlyHouseG1BrunetteGirlScript: Oh, you found my/secret retreat!|Please don't tell/anyone I'm here./I'll make it up/to you with this!
+; TODO scripted Route16FlyHouseFearowText: FEAROW: Kyueen!
+NPC Route16FlyHouseG1FearowScript: FEAROW: Kyueen!
+
+;;TEXTS
+Route16FlyHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, LAST_MAP, 9 ; TODO dest
+	warp_event  3,  7, LAST_MAP, 9 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  3, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16FlyHouseG1BrunetteGirlScript, -1
+	object_event  6,  4, SPRITE_BIRD, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16FlyHouseG1FearowScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -1,0 +1,21 @@
+TrainerRoute17G1A = 跟小孩打架/又賺不到錢！ || 燃燒/殆盡了！ || 自行車道上/掉了很多/好東西喔！
+TrainerRoute17G1B = 你想幹嘛，/小鬼？ || 嗚呼！ || 我用肚子就能/把你撞飛！
+TrainerRoute17G1C = 你要去/淺紅市嗎？ || 翻車/爆炸！ || 我最愛/衝下坡了！
+TrainerRoute17G1D = 我們是飆車族！/公路之星！ || 冒煙了！ || 你在尋找/冒險嗎？
+TrainerRoute17G1E = 讓霹靂電球/電你一下！ || 被接地/了！ || 我的霹靂電球/是在廢棄的/發電廠抓到的。
+TrainerRoute17G1F = 我的寶可夢/都不進化！/為什麼？ || 可惡，/你！ || 也許有些寶可夢/需要用進化之石/才能進化。
+TrainerRoute17G1G = 我需要/運動一下！ || 呼！/練得真爽！ || 我一定/瘦了不少！
+TrainerRoute17G1H = 當個叛逆者吧！ || 啊啊啊！ || 要隨時準備好/為信念而戰！
+TrainerRoute17G1I = 好棒的自行車！/騎起來怎樣？ || 可惡！ || 斜坡讓方向/很難控制！
+TrainerRoute17G1J = 滾開，小鬼！/我累死了！ || 你滿意了/吧？ || 我要去/睡一下……
+Route17G1NoticeSign1 = 是告示！|小心路上/被丟棄的道具！
+Route17G1TrainerTips1 = 訓練家小提示|每隻寶可夢/都是獨一無二的。|即使屬性和等級/相同，成長的/速度也不同。
+Route17G1TrainerTips2 = 訓練家小提示|在斜坡上按Ａ鈕/或Ｂ鈕，就可以/停在原地。
+Route17G1Sign = １７號道路/玉虹市－淺紅市
+Route17G1NoticeSign2 = 是告示！|別丟掉比賽，/丟精靈球吧！
+Route17G1CyclingRoadEndsSign = 自行車道/斜坡到此結束！
+@raw
+Route17G1AlwaysOnBikeCallback:
+	setflag ENGINE_ALWAYS_ON_BIKE
+	setflag ENGINE_DOWNHILL
+	endcallback

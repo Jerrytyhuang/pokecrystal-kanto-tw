@@ -1,0 +1,51 @@
+; Route16FlyHouse -> Route16FlyHouseGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route16FlyHouseGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC Route16FlyHouseG1FearowScript: 大嘴雀：啾嗯！
+
+Route16FlyHouseG1BrunetteGirlScript:
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_HM02_G1
+	iftrue .after
+	writetext Route16FlyHouseG1SecretText
+	promptbutton
+	verbosegiveitem HM_FLY
+	iffalse .noroom
+	setevent EVENT_GOT_HM02_G1
+.after
+	writetext Route16FlyHouseG1FlyText
+	waitbutton
+	closetext
+	end
+.noroom
+	writetext Route16FlyHouseG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+T Route16FlyHouseG1SecretText: 哎呀，你發現了/我的秘密基地！|請不要告訴別人/我在這裡。/我送你這個/當作回報！
+T Route16FlyHouseG1FlyText: 秘傳學習器02/是飛翔。/可以帶你飛回/去過的城鎮。|好好利用吧！
+T Route16FlyHouseG1NoRoomText: 你沒有空間/放這個了。
+
+;;TEXTS
+Route16FlyHouseGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  2,  7, ROUTE_16, 9
+	warp_event  3,  7, ROUTE_16, 9
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  3, SPRITE_LASS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16FlyHouseG1BrunetteGirlScript, -1
+	object_event  6,  4, SPRITE_BIRD, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16FlyHouseG1FearowScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

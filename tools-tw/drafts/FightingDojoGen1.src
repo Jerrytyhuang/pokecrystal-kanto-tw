@@ -1,0 +1,40 @@
+; FightingDojo -> FightingDojoGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _FightingDojoKarateMasterText=Grunt!|I am the KARATE/MASTER! I am the/LEADER here!|You wish to/challenge us?/Expect no mercy!|Fwaaa! ## _FightingDojoKarateMasterDefeatedText=Hwa!/Arrgh! Beaten! ## _FightingDojoKarateMasterIWillGiveYouAPokemonText=Indeed, I have/lost!|But, I beseech/you, do not take/our emblem as/your trophy!|In return, I will/give you a prized/fighting POKéMON!|Choose whichever/one you like! ## _FightingDojoKarateMasterStayAndTrainWithUsText=Ho!|Stay and train at/Karate with us! ## _FightingDojoBetterNotGetGreedyText=Better not get/greedy...
+	object_const_def
+
+FightingDojoGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerFightingDojoG1A BLACKBELT_T BLACKBELT_T_DOJO_G1A EVENT_BEAT_DOJO_TRAINER_0_G1: ? || ? || ?
+TRAINER TrainerFightingDojoG1B BLACKBELT_T BLACKBELT_T_DOJO_G1B EVENT_BEAT_DOJO_TRAINER_1_G1: Hoargh! Take your/shoes off! || I give/up! || You wait 'til you/see our Master!|I'm a small fry/compared to him!
+TRAINER TrainerFightingDojoG1C BLACKBELT_T BLACKBELT_T_DOJO_G1C EVENT_BEAT_DOJO_TRAINER_2_G1: I hear you're/good! Show me! || Judge!/1 point! || Our Master is a/pro fighter!
+TRAINER TrainerFightingDojoG1D BLACKBELT_T BLACKBELT_T_DOJO_G1D EVENT_BEAT_DOJO_TRAINER_3_G1: Nothing tough/frightens me!|I break boulders/for training! || Yow!/Stubbed fingers! || The only thing/that frightens us/is psychic power!
+TRAINER TrainerFightingDojoG1E BLACKBELT_T BLACKBELT_T_DOJO_G1E EVENT_BEAT_DOJO_TRAINER_4_G1: Hoohah!|You're trespassing/in our FIGHTING/DOJO! || Oof!/I give up! || The prime fighters/across the land/train here.
+; TODO scripted FightingDojoHitmonleePokeBallText: You want the/hard-kicking/HITMONLEE?
+NPC FightingDojoG1HitmonleePokeBallScript: You want the/hard-kicking/HITMONLEE?
+; TODO scripted FightingDojoHitmonchanPokeBallText: You want the/piston-punching/HITMONCHAN?
+NPC FightingDojoG1HitmonchanPokeBallScript: You want the/piston-punching/HITMONCHAN?
+
+;;TEXTS
+FightingDojoGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 11, LAST_MAP, 2 ; TODO dest
+	warp_event  5, 11, LAST_MAP, 2 ; TODO dest
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerFightingDojoG1A, -1
+	object_event  3,  4, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerFightingDojoG1B, -1
+	object_event  3,  6, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerFightingDojoG1C, -1
+	object_event  5,  5, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerFightingDojoG1D, -1
+	object_event  5,  7, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TrainerFightingDojoG1E, -1
+	object_event  4,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FightingDojoG1HitmonleePokeBallScript, -1
+	object_event  5,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FightingDojoG1HitmonchanPokeBallScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

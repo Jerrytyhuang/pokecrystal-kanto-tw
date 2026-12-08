@@ -1,0 +1,28 @@
+; Route18Gate2F -> Route18Gate2FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route18Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC Route18Gate2FG1CookScript: 自行車道上/有些人騎得/很危險呢。
+SIGN Route18Gate2FG1LeftBinoculars: 看了看望遠鏡。|真新鎮/在西邊！
+SIGN Route18Gate2FG1RightBinoculars: 看了看望遠鏡。|有人在/游泳！
+
+;;TEXTS
+Route18Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_18_GATE_1F_G1, 5
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  2, BGEVENT_READ, Route18Gate2FG1LeftBinoculars
+	bg_event  6,  2, BGEVENT_READ, Route18Gate2FG1RightBinoculars
+
+	def_object_events
+	object_event  4,  2, SPRITE_CLERK, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route18Gate2FG1CookScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

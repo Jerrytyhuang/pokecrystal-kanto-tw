@@ -230,6 +230,7 @@ DEF Route8SaffronGateEra1_Blocks EQUS "Route8SaffronGate_Blocks"
 	map_attributes UndergroundPathWestEastGen1, UNDERGROUND_PATH_WEST_EAST_G1, $00
 
 	map_attributes CeladonCityGen1, CELADON_CITY_GEN1, $0f
+	connection west, Route16Gen1, ROUTE_16_GEN1, 4
 	connection east, Route7Gen1, ROUTE_7_GEN1, 4
 
 	map_attributes CeladonGymGen1, CELADON_GYM_GEN1, $03
@@ -311,6 +312,7 @@ DEF Route12SuperRodHouseEra1_Blocks EQUS "Route12SuperRodHouse_Blocks"
 
 	map_attributes FuchsiaCityGen1, FUCHSIA_CITY_GEN1, $0f
 	connection south, Route19Gen1, ROUTE_19_GEN1, 5
+	connection west, Route18Gen1, ROUTE_18_GEN1, 4
 	connection east, Route15Gen1, ROUTE_15_GEN1, 4
 
 	map_attributes FuchsiaGymGen1, FUCHSIA_GYM_GEN1, $03
@@ -436,4 +438,28 @@ DEF DiglettsCaveEra1_Blocks EQUS "DiglettsCave_Blocks"
 	map_attributes SeafoamIslandsB3FGen1, SEAFOAM_ISLANDS_B3F_G1, $7d
 
 	map_attributes SeafoamIslandsB4FGen1, SEAFOAM_ISLANDS_B4F_G1, $7d
+
+	map_attributes Route16Gen1, ROUTE_16_GEN1, $0f
+	connection south, Route17Gen1, ROUTE_17_GEN1, 0
+	connection east, CeladonCityGen1, CELADON_CITY_GEN1, -4
+
+	map_attributes Route17Gen1, ROUTE_17_GEN1, $43
+	connection north, Route16Gen1, ROUTE_16_GEN1, 0
+	connection south, Route18Gen1, ROUTE_18_GEN1, 0
+
+	map_attributes Route18Gen1, ROUTE_18_GEN1, $43
+	connection north, Route17Gen1, ROUTE_17_GEN1, 0
+	connection east, FuchsiaCityGen1, FUCHSIA_CITY_GEN1, -4
+
+	map_attributes Route16Gate1FGen1, ROUTE_16_GATE_1F_G1, $00
+
+	map_attributes Route16Gate2FGen1, ROUTE_16_GATE_2F_G1, $00
+
+	map_attributes Route16FlyHouseGen1, ROUTE_16_FLY_HOUSE_G1, $00
+
+	map_attributes Route18Gate1FGen1, ROUTE_18_GATE_1F_G1, $00
+
+	map_attributes Route18Gate2FGen1, ROUTE_18_GATE_2F_G1, $00
+
+	map_attributes FightingDojoGen1, FIGHTING_DOJO_GEN1, $03
 ; r1maps end

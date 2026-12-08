@@ -1,0 +1,86 @@
+; Route16 -> Route16Gen1, Gen 1 layout (round 1).
+	object_const_def
+	const ROUTE16G1_SNORLAX
+
+Route16Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, Route16G1NoDownhillCallback
+
+TRAINER TrainerRoute16G1A BIKER BIKER_R16_G1A EVENT_BEAT_R16_TRAINER_0_G1: 你想幹嘛？ || 不准/笑！ || 我們就喜歡/在這裡混，/關你什麼事？
+TRAINER TrainerRoute16G1B BIKER BIKER_R16_G1B EVENT_BEAT_R16_TRAINER_1_G1: 好棒的自行車！/交出來！ || 被/打倒了！ || 算了，誰稀罕/你的自行車！
+TRAINER TrainerRoute16G1C BIKER BIKER_R16_G1C EVENT_BEAT_R16_TRAINER_2_G1: 出來玩吧，/小老鼠！ || 你這/小老鼠！ || 我最討厭輸了！/離我遠一點！
+TRAINER TrainerRoute16G1D BIKER BIKER_R16_G1D EVENT_BEAT_R16_TRAINER_3_G1: 喂，你剛剛/撞到我了！ || 轟！ || 從枯葉市走/海岸道路，/也能到淺紅市喔。
+TRAINER TrainerRoute16G1E BIKER BIKER_R16_G1E EVENT_BEAT_R16_TRAINER_4_G1: 我肚子餓，/心情很差！ || 糟透了，/糟透了！ || 我喜歡兇猛的/寶可夢！牠們會/把敵人撕碎！
+TRAINER TrainerRoute16G1F BIKER BIKER_R16_G1F EVENT_BEAT_R16_TRAINER_5_G1: 好啊，我奉陪！ || 別惹/我生氣！ || 我最喜歡用我/兇惡的寶可夢/捉弄別人！
+SIGN Route16G1CyclingRoadSign: 享受下坡吧！/自行車道
+SIGN Route16G1Sign: １６號道路/玉虹市－淺紅市
+
+Route16G1SnorlaxScript:
+	opentext
+	writetext Route16G1SnorlaxText
+	waitbutton
+	checkitem POKE_FLUTE
+	iffalse .no_flute
+	writetext Route16G1FluteAskText
+	yesorno
+	iffalse .no_flute
+	writetext Route16G1FlutePlayText
+	playsound SFX_POKEFLUTE
+	waitsfx
+	writetext Route16G1WokeUpText
+	waitbutton
+	closetext
+	loadwildmon SNORLAX, 30
+	startbattle
+	disappear ROUTE16G1_SNORLAX
+	setevent EVENT_BEAT_ROUTE16_SNORLAX_G1
+	reloadmapafterbattle
+	opentext
+	writetext Route16G1CalmedText
+	waitbutton
+.no_flute
+	closetext
+	end
+
+T Route16G1SnorlaxText: 有隻睡著的寶可夢/擋住了去路！
+T Route16G1FluteAskText: 要吹寶可夢之笛嗎？
+T Route16G1FlutePlayText: <PLAYER>吹起了/寶可夢之笛！
+T Route16G1WokeUpText: 卡比獸醒了！|牠氣沖沖地/攻擊過來了！
+T Route16G1CalmedText: 卡比獸打了個/大呵欠，/回山上去了！
+
+Route16G1NoDownhillCallback:
+	clearflag ENGINE_DOWNHILL
+	endcallback
+
+;;TEXTS
+Route16Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 17, 10, ROUTE_16_GATE_1F_G1, 1
+	warp_event 17, 11, ROUTE_16_GATE_1F_G1, 1
+	warp_event 24, 10, ROUTE_16_GATE_1F_G1, 3
+	warp_event 24, 11, ROUTE_16_GATE_1F_G1, 3
+	warp_event 17,  4, ROUTE_16_GATE_1F_G1, 5
+	warp_event 17,  5, ROUTE_16_GATE_1F_G1, 5
+	warp_event 24,  4, ROUTE_16_GATE_1F_G1, 7
+	warp_event 24,  5, ROUTE_16_GATE_1F_G1, 7
+	warp_event  7,  5, ROUTE_16_FLY_HOUSE_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+	bg_event 27, 11, BGEVENT_READ, Route16G1CyclingRoadSign
+	bg_event  5, 17, BGEVENT_READ, Route16G1Sign
+
+	def_object_events
+	object_event 26, 10, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16G1SnorlaxScript, EVENT_BEAT_ROUTE16_SNORLAX_G1
+	object_event 17, 12, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute16G1A, -1
+	object_event 14, 13, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1B, -1
+	object_event 11, 12, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1C, -1
+	object_event  9, 11, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1D, -1
+	object_event  6, 10, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute16G1E, -1
+	object_event  3, 12, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute16G1F, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

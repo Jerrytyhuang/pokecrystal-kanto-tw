@@ -410,6 +410,8 @@ ENDM
 	map_const SAFARI_ZONE_WEST_G1, 15, 13 ; round 1 only
 	map_const SAFARI_ZONE_WEST_REST_HOUSE_G1, 4, 4 ; round 1 only
 	map_const SAFARI_ZONE_SECRET_HOUSE_G1, 4, 4 ; round 1 only
+	map_const ROUTE_18_GATE_1F_G1, 4, 5 ; round 1 only
+	map_const ROUTE_18_GATE_2F_G1, 4, 4 ; round 1 only
 	; r1maps end
 	endgroup
 
@@ -495,6 +497,9 @@ ENDM
 	map_const ROCKET_HIDEOUT_B3F_G1, 15, 14 ; round 1 only
 	map_const ROCKET_HIDEOUT_B4F_G1, 15, 12 ; round 1 only
 	map_const ROCKET_HIDEOUT_ELEVATOR_G1, 3, 4 ; round 1 only
+	map_const ROUTE_16_GATE_1F_G1, 4, 7 ; round 1 only
+	map_const ROUTE_16_GATE_2F_G1, 4, 4 ; round 1 only
+	map_const ROUTE_16_FLY_HOUSE_G1, 4, 4 ; round 1 only
 	; r1maps end
 	endgroup
 
@@ -685,4 +690,8 @@ ENDM
 	era_variant_const DIGLETTS_CAVE_ERA1, DIGLETTS_CAVE, 10, 18
 	era_variant_const ROUTE_19_GEN1, ROUTE_19, 10, 27
 	era_variant_const ROUTE_20_GEN1, ROUTE_20, 50, 9
+	era_variant_const ROUTE_16_GEN1, ROUTE_16, 20, 9
+	era_variant_const ROUTE_17_GEN1, ROUTE_17, 10, 72
+	era_variant_const ROUTE_18_GEN1, ROUTE_18, 25, 9
+	era_variant_const FIGHTING_DOJO_GEN1, FIGHTING_DOJO, 5, 6
 ; r1maps end

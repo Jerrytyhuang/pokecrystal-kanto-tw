@@ -1,0 +1,22 @@
+; Route18Gate1F -> Route18Gate1FGen1  4x5 blocks
+warp ('0', '4', 'LAST_MAP', '1')
+warp ('0', '5', 'LAST_MAP', '2')
+warp ('7', '4', 'LAST_MAP', '3')
+warp ('7', '5', 'LAST_MAP', '4')
+warp ('6', '8', 'ROUTE_18_GATE_2F', '1')
+obj ('4', '1', 'SPRITE_GUARD', 'STAY', 'DOWN', 'TEXT_ROUTE18GATE1F_GUARD')
+
+_Route18Gate1FGuardYouNeedABicycleText::
+	text "You need a BICYCLE"
+	line "for CYCLING ROAD!"
+	done
+
+_Route18Gate1FGuardCyclingRoadUphillText::
+	text "CYCLING ROAD is"
+	line "all uphill from"
+	cont "here."
+	done
+
+_Route18Gate1FGuardExcuseMeText::
+	text "Excuse me!"
+	done

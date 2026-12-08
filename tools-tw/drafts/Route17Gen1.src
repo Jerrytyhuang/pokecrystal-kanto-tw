@@ -1,0 +1,53 @@
+; Route17 -> Route17Gen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+	object_const_def
+
+Route17Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+TRAINER TrainerRoute17G1A BIKER BIKER_R17_G1A EVENT_BEAT_R17_TRAINER_0_G1: There's no money/in fighting kids! || Burned/out! || Good stuff is/lying around on/CYCLING ROAD!
+TRAINER TrainerRoute17G1B BIKER BIKER_R17_G1B EVENT_BEAT_R17_TRAINER_1_G1: What do you want,/kiddo? || Whoo! || I could belly-/bump you outta/here!
+TRAINER TrainerRoute17G1C BIKER BIKER_R17_G1C EVENT_BEAT_R17_TRAINER_2_G1: You heading to/FUCHSIA? || Crash and/burn! || I love racing/downhill!
+TRAINER TrainerRoute17G1D BIKER BIKER_R17_G1D EVENT_BEAT_R17_TRAINER_3_G1: We're BIKERs!/Highway stars! || Smoked! || Are you looking/for adventure?
+TRAINER TrainerRoute17G1E BIKER BIKER_R17_G1E EVENT_BEAT_R17_TRAINER_4_G1: Let VOLTORB/electrify you! || Grounded/out! || I got my VOLTORB/at the abandoned/POWER PLANT.
+TRAINER TrainerRoute17G1F BIKER BIKER_R17_G1F EVENT_BEAT_R17_TRAINER_5_G1: My POKéMON won't/evolve! Why? || Why,/you! || Maybe some POKéMON/need element/STONEs to evolve.
+TRAINER TrainerRoute17G1G BIKER BIKER_R17_G1G EVENT_BEAT_R17_TRAINER_6_G1: I need a little/exercise! || Whew!/Good workout! || I'm sure I lost/weight there!
+TRAINER TrainerRoute17G1H BIKER BIKER_R17_G1H EVENT_BEAT_R17_TRAINER_7_G1: Be a rebel! || Aaaargh! || Be ready to fight/for your beliefs!
+TRAINER TrainerRoute17G1I BIKER BIKER_R17_G1I EVENT_BEAT_R17_TRAINER_8_G1: Nice BIKE!/How's it handle? || Shoot! || The slope makes/it hard to steer!
+TRAINER TrainerRoute17G1J BIKER BIKER_R17_G1J EVENT_BEAT_R17_TRAINER_9_G1: Get lost, kid!/I'm bushed! || Are you/satisfied? || I need to catch/a few Zs!
+SIGN Route17G1NoticeSign1: It's a notice!|Watch out for/discarded items!
+SIGN Route17G1TrainerTips1: TRAINER TIPS|All POKéMON are/unique.|Even POKéMON of/the same type and/level grow at/different rates.
+SIGN Route17G1TrainerTips2: TRAINER TIPS|Press the A or B/Button to stay in/place while on a/slope.
+SIGN Route17G1Sign: ROUTE 17/CELADON CITY -/FUCHSIA CITY
+SIGN Route17G1NoticeSign2: It's a notice!|Don't throw the/game, throw POKé/BALLs instead!
+SIGN Route17G1CyclingRoadEndsSign: CYCLING ROAD/Slope ends here!
+
+;;TEXTS
+Route17Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  9, 51, BGEVENT_READ, Route17G1NoticeSign1
+	bg_event  9, 63, BGEVENT_READ, Route17G1TrainerTips1
+	bg_event  9, 75, BGEVENT_READ, Route17G1TrainerTips2
+	bg_event  9, 87, BGEVENT_READ, Route17G1Sign
+	bg_event  9, 111, BGEVENT_READ, Route17G1NoticeSign2
+	bg_event  9, 141, BGEVENT_READ, Route17G1CyclingRoadEndsSign
+
+	def_object_events
+	object_event 12, 19, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute17G1A, -1
+	object_event 11, 16, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1B, -1
+	object_event  4, 18, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1C, -1
+	object_event  7, 32, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1D, -1
+	object_event 14, 34, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute17G1E, -1
+	object_event 17, 58, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute17G1F, -1
+	object_event  2, 68, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1G, -1
+	object_event 14, 98, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 2, TrainerRoute17G1H, -1
+	object_event  5, 98, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerRoute17G1I, -1
+	object_event 10, 118, SPRITE_BIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, TrainerRoute17G1J, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

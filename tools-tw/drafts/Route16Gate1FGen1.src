@@ -1,0 +1,36 @@
+; Route16Gate1F -> Route16Gate1FGen1, Gen 1 layout (round 1). DRAFT from gen1_draft_src.py
+; other Yellow texts: _Route16Gate1FGuardWaitUpText=Excuse me! Wait/up please!
+	object_const_def
+
+Route16Gate1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+; TODO scripted Route16Gate1FGuardText: No pedestrians/are allowed on/CYCLING ROAD! ## CYCLING ROAD is a/downhill course/by the sea. It's/a great ride.
+NPC Route16Gate1FG1GuardScript: No pedestrians/are allowed on/CYCLING ROAD!
+NPC Route16Gate1FG1GamblerScript: How'd you get in?/Good effort!
+
+;;TEXTS
+Route16Gate1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  8, LAST_MAP, 1 ; TODO dest
+	warp_event  0,  9, LAST_MAP, 2 ; TODO dest
+	warp_event  7,  8, LAST_MAP, 3 ; TODO dest
+	warp_event  7,  9, LAST_MAP, 3 ; TODO dest
+	warp_event  0,  2, LAST_MAP, 5 ; TODO dest
+	warp_event  0,  3, LAST_MAP, 6 ; TODO dest
+	warp_event  7,  2, LAST_MAP, 7 ; TODO dest
+	warp_event  7,  3, LAST_MAP, 8 ; TODO dest
+	warp_event  6, 12, ROUTE_16_GATE_2F_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  5, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate1FG1GuardScript, -1
+	object_event  4,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate1FG1GamblerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

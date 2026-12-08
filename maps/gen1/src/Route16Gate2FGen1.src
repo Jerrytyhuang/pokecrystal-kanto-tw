@@ -1,0 +1,30 @@
+; Route16Gate2F -> Route16Gate2FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route16Gate2FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC Route16Gate2FG1LittleBoyScript: 我要跟我的/女朋友去/騎自行車！
+NPC Route16Gate2FG1LittleGirlScript: 我們要一起/去騎車！
+SIGN Route16Gate2FG1LeftBinoculars: 看了看望遠鏡。|是玉虹百貨/公司！
+SIGN Route16Gate2FG1RightBinoculars: 看了看望遠鏡。|有一條很長的/水上道路！
+
+;;TEXTS
+Route16Gate2FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7,  7, ROUTE_16_GATE_1F_G1, 9
+
+	def_coord_events
+
+	def_bg_events
+	bg_event  1,  2, BGEVENT_READ, Route16Gate2FG1LeftBinoculars
+	bg_event  6,  2, BGEVENT_READ, Route16Gate2FG1RightBinoculars
+
+	def_object_events
+	object_event  4,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate2FG1LittleBoyScript, -1
+	object_event  2,  5, SPRITE_TWIN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate2FG1LittleGirlScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

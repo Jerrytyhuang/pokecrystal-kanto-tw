@@ -1,0 +1,41 @@
+@warp 1 = ROUTE_18, 1
+@warp 2 = ROUTE_18, 2
+@warp 3 = ROUTE_18, 3
+@warp 4 = ROUTE_18, 4
+@dropline Route18Gate1FG1GuardScript
+@raw
+Route18Gate1FG1GuardScript:
+	faceplayer
+	opentext
+	checkitem BICYCLE
+	iftrue .ok
+	writetext Route18Gate1FG1NeedBikeText
+	waitbutton
+	closetext
+	end
+.ok
+	writetext Route18Gate1FG1UphillText
+	waitbutton
+	closetext
+	end
+
+Route18Gate1FG1BikeCheckScript:
+	checkitem BICYCLE
+	iftrue .pass
+	opentext
+	writetext Route18Gate1FG1ExcuseText
+	promptbutton
+	writetext Route18Gate1FG1NeedBikeText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route18Gate1FG1PushMovement
+.pass
+	end
+
+Route18Gate1FG1PushMovement:
+	step RIGHT
+	step_end
+
+T Route18Gate1FG1ExcuseText: 不好意思！
+T Route18Gate1FG1NeedBikeText: 要騎自行車/才能走/自行車道喔！
+T Route18Gate1FG1UphillText: 從這裡開始，/自行車道/一路都是上坡。

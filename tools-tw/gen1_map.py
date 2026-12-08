@@ -135,6 +135,15 @@ MAPS = {
     "SeafoamIslandsB2F": ("SeafoamIslandsB2FGen1", "cavern", "edges"),
     "SeafoamIslandsB3F": ("SeafoamIslandsB3FGen1", "cavern", "edges"),
     "SeafoamIslandsB4F": ("SeafoamIslandsB4FGen1", "cavern", "edges"),
+    "Route16": ("Route16Gen1", "overworld", "outdoor"),
+    "Route17": ("Route17Gen1", "overworld", "outdoor"),
+    "Route18": ("Route18Gen1", "overworld", "outdoor"),
+    "Route16Gate1F": ("Route16Gate1FGen1", "gate", "edges"),
+    "Route16Gate2F": ("Route16Gate2FGen1", "gate", "edges"),
+    "Route18Gate1F": ("Route18Gate1FGen1", "gate", "edges"),
+    "Route18Gate2F": ("Route18Gate2FGen1", "gate", "edges"),
+    "FightingDojo": ("FightingDojoGen1", "gym", "edges"),
+    "Route16FlyHouse": ("Route16FlyHouseGen1", "house", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

@@ -1,0 +1,69 @@
+; Route18 -> Route18Gen1  25x9 blocks
+warp ('33', '8', 'ROUTE_18_GATE_1F', '1')
+warp ('33', '9', 'ROUTE_18_GATE_1F', '1')
+warp ('40', '8', 'ROUTE_18_GATE_1F', '3')
+warp ('40', '9', 'ROUTE_18_GATE_1F', '3')
+bg ('43', '7', 'TEXT_ROUTE18_SIGN')
+bg ('33', '5', 'TEXT_ROUTE18_CYCLING_ROAD_SIGN')
+obj ('36', '11', 'SPRITE_COOLTRAINER_M', 'STAY', 'RIGHT', 'TEXT_ROUTE18_COOLTRAINER_M1', 'OPP_BIRD_KEEPER', '8')
+obj ('40', '15', 'SPRITE_COOLTRAINER_M', 'STAY', 'LEFT', 'TEXT_ROUTE18_COOLTRAINER_M2', 'OPP_BIRD_KEEPER', '9')
+obj ('42', '13', 'SPRITE_COOLTRAINER_M', 'STAY', 'LEFT', 'TEXT_ROUTE18_COOLTRAINER_M3', 'OPP_BIRD_KEEPER', '10')
+
+_Route18CooltrainerM1BattleText::
+	text "I always check"
+	line "every grassy area"
+	cont "for new #MON."
+	done
+
+_Route18CooltrainerM1EndBattleText::
+	text "Tch!"
+	prompt
+
+_Route18CooltrainerM1AfterBattleText::
+	text "I wish I had a"
+	line "BIKE!"
+	done
+
+_Route18CooltrainerM2BattleText::
+	text "Kurukkoo!"
+	line "How do you like"
+	cont "my bird call?"
+	done
+
+_Route18CooltrainerM2EndBattleText::
+	text "I"
+	line "had to bug you!"
+	prompt
+
+_Route18CooltrainerM2AfterBattleText::
+	text "I also collect sea"
+	line "#MON on"
+	cont "weekends!"
+	done
+
+_Route18CooltrainerM3BattleText::
+	text "This is my turf!"
+	line "Get out of here!"
+	done
+
+_Route18CooltrainerM3EndBattleText::
+	text "Darn!"
+	prompt
+
+_Route18CooltrainerM3AfterBattleText::
+	text "This is my fave"
+	line "#MON hunting"
+	cont "area!"
+	done
+
+_Route18SignText::
+	text "ROUTE 18"
+	line "CELADON CITY -"
+	cont "FUCHSIA CITY"
+	done
+
+_Route18CyclingRoadSignText::
+	text "CYCLING ROAD"
+	line "No pedestrians"
+	cont "permitted!"
+	done

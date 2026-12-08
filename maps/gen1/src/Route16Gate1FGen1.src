@@ -1,0 +1,71 @@
+; Route16Gate1F -> Route16Gate1FGen1, Gen 1 layout (round 1).
+	object_const_def
+
+Route16Gate1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+NPC Route16Gate1FG1GamblerScript: 你是怎麼進來的？/真努力啊！
+
+Route16Gate1FG1GuardScript:
+	faceplayer
+	opentext
+	checkitem BICYCLE
+	iftrue .ok
+	writetext Route16Gate1FG1NoPedText
+	waitbutton
+	closetext
+	end
+.ok
+	writetext Route16Gate1FG1SeaText
+	waitbutton
+	closetext
+	end
+
+Route16Gate1FG1BikeCheckScript:
+	checkitem BICYCLE
+	iftrue .pass
+	opentext
+	writetext Route16Gate1FG1WaitText
+	promptbutton
+	writetext Route16Gate1FG1NoPedText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route16Gate1FG1PushMovement
+.pass
+	end
+
+Route16Gate1FG1PushMovement:
+	step RIGHT
+	step_end
+
+T Route16Gate1FG1WaitText: 不好意思！/請等一下！
+T Route16Gate1FG1NoPedText: 自行車道/禁止行人/通行！
+T Route16Gate1FG1SeaText: 自行車道是沿著/海邊的下坡路線。/騎起來很棒喔。
+
+;;TEXTS
+Route16Gate1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  0,  8, ROUTE_16, 1
+	warp_event  0,  9, ROUTE_16, 2
+	warp_event  7,  8, ROUTE_16, 3
+	warp_event  7,  9, ROUTE_16, 4
+	warp_event  0,  2, ROUTE_16, 5
+	warp_event  0,  3, ROUTE_16, 6
+	warp_event  7,  2, ROUTE_16, 7
+	warp_event  7,  3, ROUTE_16, 8
+	warp_event  6, 12, ROUTE_16_GATE_2F_G1, 1
+
+	def_coord_events
+	coord_event  4,  8, -1, Route16Gate1FG1BikeCheckScript
+	coord_event  4,  9, -1, Route16Gate1FG1BikeCheckScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  5, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate1FG1GuardScript, -1
+	object_event  4,  3, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route16Gate1FG1GamblerScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
