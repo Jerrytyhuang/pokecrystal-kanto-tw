@@ -1807,7 +1807,11 @@ def seg13_routes15_12():
     go_edge("N", "ROUTE_12", prefer_x=50)
     s2.use_healing_items(0.6)
     map_trainers("Route12Gen1", order=lambda t: -t[1],
-                 only=[t for t in r1_mapinfo.trainers("Route12Gen1") if t[1] > 62])
+                 only=[t for t in r1_mapinfo.trainers("Route12Gen1") if t[1] > 88])
+    if ram_refresh()[88][7] == "CUT_TREE":    # the Fisher's pond corner is behind a Cut tree
+        cut_tree(7, 88, "route12 cut tree")
+    map_trainers("Route12Gen1", order=lambda t: -t[1],
+                 only=[t for t in r1_mapinfo.trainers("Route12Gen1") if 62 < t[1] <= 88])
     v.shot("r1_route12_snorlax")
     wild_script_battle(10, 62, "EVENT_BEAT_ROUTE12_SNORLAX_G1", "route12_snorlax")
     map_trainers("Route12Gen1", order=lambda t: -t[1],
