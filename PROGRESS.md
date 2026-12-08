@@ -69,21 +69,21 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-08 20:40 Asia/Taipei)
+## Next steps (2026-12-09 00:00 Asia/Taipei)
 - Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
-- ROM fixes since r8 restart the verification: follower object in 25 Kanto Crystal interiors (32698d7),
-  Vermilion Gym can index (8a12e9e), follower keeps following after being talked to (bab5dae).
-  Current verification build: /workspace/ktw-work/r11.gbc (bab5dae).
-- Verification runs on r11: PyBoy log /workspace/ktw-work/r11.log, states /workspace/ktw-states-r11;
-  mGBA log r11m.log, states /workspace/ktw-states-r11m. Harness-only fixes resume with KTW_FROM.
-- Look-ahead (DEV ONLY, older r8 ROM, follower check relaxed, Vermilion locks poked):
-  /workspace/ktw-work/devchain.sh -> devchain.log. Never counts as verification.
-- PyBoy r11 reached the Rocket Hideout (resumed with KTW_FROM after harness-only fixes, logs r11b..r11i);
-  mGBA r11m is far behind (slow, ~Route 25).
-- Build check + lints pass; patches rebuilt from the bab5dae ROM (fdcfefc) and verified. Redo only if the ROM changes.
-- Then: README zh-TW, overview grid.
+- Last ROM change 915ab22 (Celadon Dept 6F vending text in zh-TW; SPRITE_SNORLAX on Route 12/16).
+  Current verification build: /workspace/ktw-work/r13.gbc (sha1 a40f9c1eb97fe8cceb1327f2a663fedae79bf443).
+- Verification runs on r13: PyBoy logs /workspace/ktw-work/r13*.log, states /workspace/ktw-states-r13,
+  shots /workspace/ktw-shots-r13; mGBA r13m.log, states /workspace/ktw-states-r13m. Harness-only fixes
+  resume with KTW_FROM=<segment> (always set KTW_ROM/KTW_STATES/KTW_SHOTS explicitly; shell has stale defaults).
+- PyBoy r13 reached Fuchsia / Safari Zone; mGBA r13m is behind (~Mt. Moon).
+- Patches (fdcfefc) are STALE (built from bab5dae): rebuild from the final ROM and verify BPS v1.0, IPS v1.0+v1.1.
+- Then: lints, README zh-TW, overview grid.
 
 ## Log
+- 00:00 r13 harness: follower check expects Pikachu in its ball while biking (Crystal lets the bike
+  through gates) or surfing; Safari gate worker talked to across the counter; leave the Safari Zone
+  via North/East (the Center's west entrance is a closed pocket).
 - 20:40 Harness fixes on the real r11 run: teach_hm retries a dropped YES; Water/Grass helper
   (Bulbasaur/Squirtle) switches in vs Rock/Ground trainers on Route 9-10 / Rock Tunnel (Pikachu alone
   lost to Geodude/Onix hikers); Agility/Light Screen declined; Route 10 fenced Pokemaniac skipped;
