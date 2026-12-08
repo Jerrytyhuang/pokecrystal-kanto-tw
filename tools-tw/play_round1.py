@@ -1120,8 +1120,8 @@ def seg8_hideout():
     spin_warp(21, 8, "ROCKET_HIDEOUT_B3F_G1", (21, 9), "up", "hideout b2f -> b3f")
     spinner_setup()
     v.shot("r1_hideout_b3f")
-    for x, y, const, flag in ((26, 12, "GRUNTM_HIDEOUT_G1H", "EVENT_BEAT_HIDEOUT_B3F_ROCKET2_G1"),
-                              (10, 22, "GRUNTM_HIDEOUT_G1G", "EVENT_BEAT_HIDEOUT_B3F_ROCKET1_G1")):
+    # G1G (10, 22) sits past spinners that plain walking cannot cross: optional, not fought
+    for x, y, const, flag in ((26, 12, "GRUNTM_HIDEOUT_G1H", "EVENT_BEAT_HIDEOUT_B3F_ROCKET2_G1"),):
         if p1.event_set(flag):
             continue
         s2.use_healing_items(0.5)
