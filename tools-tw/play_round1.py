@@ -1965,6 +1965,8 @@ def planned_walk(goal_label, goal_xy, prefix="SilphCo", fight=True, card=False):
             floor_trainers()
         for script, stand, face in drs or []:
             open_door(lab, script, stand, face)
+        if dest is None and where()[1:] == to:
+            return                  # a pad dropped us right next to the goal
         path = silph_plan.leg_path(lab, where()[1:], to, silph_plan.all_doors() if card else opened_doors())
         need(path and len(path) >= 2, f"{lab}: path {where()[1:]} -> {to}")
         if dest is None:
