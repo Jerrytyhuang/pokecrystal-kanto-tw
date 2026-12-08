@@ -33,10 +33,19 @@ def doors(label):
     return out
 
 
+# Tiles kept off every route: 5F's x=28 column is one tile wide and the Rocket at (28, 4) (faces
+# up, sight 3) walks into it to battle and then plugs it for good; the Card Key is reached from
+# the 9F pad instead and that Rocket is left alone (optional).
+AVOID = {"SilphCo5FGen1": {(28, 1), (28, 2), (28, 3)}}
+
+
 def floor_reach(label, start, opened):
     g = grid(label)
     warps = {(x, y): (d, i) for x, y, d, i in mi.warps(label)}
-    blocked = set()
+    blocked = set(AVOID.get(label, ()))
+    # people stand where they are (a beaten trainer still blocks); Pikachu and item balls don't
+    blocked |= {(o["x"], o["y"]) for o in mi.objects(label)
+                if o["sprite"] != "SPRITE_PIKACHU" and o["type"] != "OBJECTTYPE_ITEMBALL"}
     for name, tiles in doors(label).items():
         if (label, name) not in opened:
             blocked |= set(tiles)
@@ -105,10 +114,10 @@ if __name__ == "__main__":
     print("giovanni:", p, end)
 
 
-def leg_doors(label, start, target):
+def leg_doors(label, start, target, opened=None):
     """Doors crossed (in order) on the shortest path from start to target with all doors open:
     [(script, stand_tile, face)] where stand_tile is the last tile before the door."""
-    seen, _ = floor_reach(label, start, all_doors())
+    seen, _ = floor_reach(label, start, all_doors() if opened is None else opened)
     if target not in seen:
         return None
     path = [target]
@@ -132,12 +141,12 @@ def route(start_label, start_xy, goal_label, goal_xy, opened, prefix="SilphCo"):
     legs = []
     lab, xy = start_label, start_xy
     for flab, wxy, dlab in p:
-        legs.append((flab, xy, wxy, leg_doors(flab, xy, wxy), dlab))
+        legs.append((flab, xy, wxy, leg_doors(flab, xy, wxy, opened), dlab))
         i = next(k for k, w in enumerate(mi.warps(flab)) if (w[0], w[1]) == wxy)
         dconst, idx = mi.warps(flab)[i][2], int(mi.warps(flab)[i][3])
         xy = tuple(mi.warps(dlab)[idx - 1][:2])
         lab = dlab
-    legs.append((end[0], xy, end[1], leg_doors(end[0], xy, end[1]), None))
+    legs.append((end[0], xy, end[1], leg_doors(end[0], xy, end[1], opened), None))
     return legs
 
 

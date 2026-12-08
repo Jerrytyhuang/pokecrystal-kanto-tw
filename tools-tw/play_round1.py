@@ -1873,6 +1873,7 @@ def door_block():
     lab = cur_label()
     closed = [t for d, ts in silph_plan.doors(lab).items() if (lab, d) not in opened_doors() for t in ts] \
         if lab.startswith("SilphCo") else []
+    closed = closed + sorted(silph_plan.AVOID.get(lab, ()))
     if v.MAPS[k].get("block") != closed:
         v.MAPS[k]["block"] = closed
         v.GRID_CACHE.pop(k, None)
