@@ -1895,14 +1895,28 @@ def open_door(lab, script, stand, face):
     flag = silph_plan.door_flags(lab)[script]
     if p1.event_set(flag):
         return
-    door_block()
-    need(v.walk_to(*stand, timeout_repath=8) and where()[1:] == stand, f"{lab}: to the door {script} at {stand}, at {where()}")
-    for _ in range(3):      # the door block's near half can be walkable: a turn may become a step
-        v.hold(face, 3); v.tick(20); v.tap("a", 4, 20)
+    tiles = silph_plan.doors(lab)[script]
+    dirs = {(0, -1): "up", (0, 1): "down", (-1, 0): "left", (1, 0): "right"}
+    # the planned side first; then from on the door block itself (its near half can be walkable
+    # floor while closed, so the planned turn becomes a step onto it)
+    cands = [(stand, face)] + [(t, f) for t in tiles for (dx, dy), f in dirs.items()
+                               if (t[0] + dx, t[1] + dy) in tiles]
+    for st, fc in cands:
+        door_block()
+        k = where()[0]
+        if st in tiles:      # let the walker try the door's own tiles
+            v.MAPS[k]["block"] = [b for b in v.MAPS[k]["block"] if b not in tiles]
+            v.GRID_CACHE.pop(k, None)
+        if not (v.walk_to(*st, timeout_repath=4) and where()[1:] == st):
+            continue
+        v.hold(fc, 3); v.tick(20)
+        if where()[1:] != st:
+            continue
+        v.tap("a", 4, 20)
         mash_text(tag=f"{lab} door")
         if p1.event_set(flag):
             break
-    need(p1.event_set(flag), f"{lab}: Card Key opened {script}")
+    need(p1.event_set(flag), f"{lab}: Card Key opened {script}, at {where()}")
     door_block()
     v.shot(f"r1_{lab}_{script}_open")
 
