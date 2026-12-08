@@ -78,12 +78,30 @@ SelectPikachuEmotion:
 	ret
 
 PikachuMapSpecificEmotion:
-; carry + a = emotion for maps where Yellow's Pikachu reacts specially.
+; carry + a = emotion for maps where Yellow's Pikachu reacts specially
+; (Yellow MapSpecificPikachuExpression / BillsHouse_CheckPikachuEmotion).
 	push hl
 	ld a, [wMapGroup]
 	ld b, a
 	ld a, [wMapNumber]
 	ld c, a
+	ld a, b
+	cp GROUP_BILLS_HOUSE
+	jr nz, .not_bill
+	ld a, c
+	cp MAP_BILLS_HOUSE
+	jr nz, .not_bill
+	ld de, EVENT_HELPED_BILL_G1
+	call .check
+	ld a, PIKAEMOTION_CONFUSED
+	jr z, .found
+	ld de, EVENT_GOT_SS_TICKET_G1
+	call .check
+	ld a, PIKAEMOTION_CONFUSED3
+	jr z, .found
+	ld a, PIKAEMOTION_CONFUSED2
+	jr .found
+.not_bill
 	ld hl, .Maps
 .loop
 	ld a, [hli]
@@ -96,6 +114,7 @@ PikachuMapSpecificEmotion:
 	jr nz, .next
 	inc hl
 	ld a, [hl]
+.found
 	pop hl
 	scf
 	ret
@@ -108,8 +127,26 @@ PikachuMapSpecificEmotion:
 	and a
 	ret
 
+.check:
+; z if event de is not set
+	push bc
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	pop bc
+	ld a, c
+	and a
+	ret
+
 .Maps:
-; Pokémon Tower floors get PIKAEMOTION_SCARED once they exist.
+	db GROUP_POKEMON_FAN_CLUB, MAP_POKEMON_FAN_CLUB, PIKAEMOTION_JOY2
+	db GROUP_PEWTER_POKECENTER_1F, MAP_PEWTER_POKECENTER_1F, PIKAEMOTION_WAKEUP
+	db GROUP_POKEMON_TOWER_1F_G1, MAP_POKEMON_TOWER_1F_G1, PIKAEMOTION_SCARED
+	db GROUP_POKEMON_TOWER_2F_G1, MAP_POKEMON_TOWER_2F_G1, PIKAEMOTION_SCARED
+	db GROUP_POKEMON_TOWER_3F_G1, MAP_POKEMON_TOWER_3F_G1, PIKAEMOTION_SCARED
+	db GROUP_POKEMON_TOWER_4F_G1, MAP_POKEMON_TOWER_4F_G1, PIKAEMOTION_SCARED
+	db GROUP_POKEMON_TOWER_5F_G1, MAP_POKEMON_TOWER_5F_G1, PIKAEMOTION_SCARED
+	db GROUP_POKEMON_TOWER_6F_G1, MAP_POKEMON_TOWER_6F_G1, PIKAEMOTION_SCARED
+	db GROUP_POKEMON_TOWER_7F_G1, MAP_POKEMON_TOWER_7F_G1, PIKAEMOTION_SCARED
 	db -1
 
 GetPikachuMoodEmotion:
