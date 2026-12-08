@@ -1235,6 +1235,8 @@ def seg9_erika():
     v.tick(40)
     enter_door(41, 9, "CELADON_POKECENTER_1F")
     heal_at_center("CELADON_POKECENTER_1F", "CELADON_CITY")
+    cut_tree(35, 32, "celadon city cut tree")   # the gym's street is behind it (Gen 1 Celadon)
+    v.tick(60)
     enter_door(12, 27, "CELADON_GYM")
     v.shot("r1_celadon_gym")
     for x, y, const, flag in CELADON_GYM_TRAINERS:
@@ -1299,6 +1301,9 @@ def seg10_to_lavender():
     v.walk_to(4, 16, timeout_repath=8)
     need(push_until_map("down", "CELADON_CITY", tries=4), f"leave celadon gym, at {where()}")
     v.tick(40)
+    if ram_refresh()[32][35] == "CUT_TREE":   # regrown on the map reload
+        cut_tree(35, 32, "celadon city cut tree again")
+        v.tick(60)
     p1.walk_off_robust("E", tries=8)
     need(v.wait_map(*key("ROUTE_7"), timeout=300), f"route 7, at {v.loc()}")
     v.tick(40)
