@@ -2439,7 +2439,8 @@ def cycling_ride(dest, max_steps=600):
             if not cands:
                 v.fail(f"cycling road: no way down from {(x, y)}")
             x2 = min(cands, key=lambda c: abs(c - x))
-            v.hold("left" if x2 < x else "right", 8); v.tick(4)
+            # a short hold only turns the bike on some emulators (mGBA): hold longer when stuck
+            v.hold("left" if x2 < x else "right", 8 if stuck < 3 else 18); v.tick(4)
         stuck = stuck + 1 if where() == last else 0
         last = where()
         if stuck > 12:
