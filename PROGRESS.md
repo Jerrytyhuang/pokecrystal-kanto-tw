@@ -69,14 +69,24 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-08 17:35)
+## Next steps (2026-12-08 19:10 Asia/Taipei)
 - Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
-- Full PyBoy run r8 (cc0780c build: /workspace/ktw-work/r8.gbc, log /workspace/ktw-work/r8.log, states
-  /workspace/ktw-states-r8) running; then mGBA.
-- Debug teleport helpers (tools-tw/debug_tp.py) must never be used by verification runs.
-- Final: patches, README, grid.
+- ROM fixes since r8 restart the verification: follower object in 25 Kanto Crystal interiors (32698d7),
+  Vermilion Gym can index (8a12e9e). Current verification build: /workspace/ktw-work/r10.gbc (8a12e9e).
+- Verification runs on r10: PyBoy log /workspace/ktw-work/r10*.log, states /workspace/ktw-states-r10;
+  mGBA log r10m*.log, states /workspace/ktw-states-r10m. Harness-only fixes resume with KTW_FROM.
+- Look-ahead (DEV ONLY, older r8 ROM, follower check relaxed, Vermilion locks poked):
+  /workspace/ktw-work/devchain.sh -> devchain.log. Never counts as verification.
+- Then: build check + lints, BPS/IPS (v1.0; IPS also v1.1), README zh-TW, overview grid.
 
 ## Log
+- 19:10 Full-run findings: Mt. Moon/Route 4 field poison could faint the lone Pikachu (harness tops up);
+  Gen 1 Cerulean south exit is behind the trashed house (harness route); follower Pikachu missing in
+  Underground Path + Celadon/Saffron/Fuchsia/Cinnabar Crystal interiors (ROM fix 32698d7); Vermilion Gym
+  trash cans: `checkevent` clobbered the can index so only can 0 could be the first lock (ROM fix
+  8a12e9e); Cut trees regrow on map reload (harness re-cuts); Route 9 mouth Cut tree; trainers that spot
+  the player on the way are accepted as bystanders; Mt. Moon 1F Hiker needs ~L26 (harness trains in
+  the cave, heals in Pewter); Cinnabar quiz answers closed with B.
 - 17:35 Found by the new segments (cc0780c, 3ad7440): Gen 1 warps on plain ground (all Saffron gates,
   Route 11/12/15/16/18 gates, Vermilion dock, Celadon Mansion back door, Cerulean back doors, Route 2
   gates) could not be entered in Crystal's engine; gen1_map.py now makes them warp carpets facing the

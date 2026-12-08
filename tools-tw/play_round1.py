@@ -87,7 +87,12 @@ def fight_trainer(x, y, const, flag, tag):
             s2.ALLOW_LOSS = False
         got = battles_since(n)
         if got:
-            other = [c for c, f in BYSTANDERS if c != const and p1.event_set(f) and expect(c) == got[0]]
+            pool = list(BYSTANDERS)
+            try:   # any trainer of the current map may spot the player on the way
+                pool += [(c, f) for _, _, c, f in r1_mapinfo.trainers(v.MAPS[where()[0]]["name"])]
+            except Exception:
+                pass
+            other = [c for c, f in pool if c != const and p1.event_set(f) and expect(c) == got[0]]
             if got[0] != expect(const) and other:
                 log(f"{tag}: {other[0]} spotted the player on the way: Yellow party ok {got[0]}")
                 if not p1.event_set(flag):
@@ -183,6 +188,9 @@ MT1F_TRAINERS = [  # (x, y, const, flag)
 ]
 
 
+MTMOON_MIN_LV = 26
+
+
 def seg3_mtmoon():
     """Gen 1 Mt. Moon: 1F trainers, B1F, B2F (Rockets, Super Nerd, fossil, Jessie & James), exit to Route 4."""
     load("s20_route3_done")
@@ -191,6 +199,34 @@ def seg3_mtmoon():
     v.tick(90)
     need(not v.in_battle(), "no ambush on entering Mt. Moon")
     v.shot("r1_mtmoon_1f")
+    # A lone Pikachu below ~L26 cannot beat the 1F Hiker's Geodude/Onix (RNG of the Route 2
+    # grind decides the level here): train on the cave floor, healing in Pewter when low.
+    entry = where()[1:]
+    if party()[0] < MTMOON_MIN_LV:
+        def mtmoon_heal():
+            log(f"mt. moon grind: heal in Pewter (L{party()[0]}, HP {party()[1]}/{party()[2]})")
+            v.walk_to(*entry, timeout_repath=8)
+            need(push_until_map("down", "ROUTE_3", tries=4), f"out of Mt. Moon, at {where()}")
+            v.tick(40)
+            for _ in range(4):
+                if where()[0] == key("PEWTER_CITY"):
+                    break
+                p1.walk_off_robust("W", tries=8)
+                v.tick(40)
+            need(where()[0] == key("PEWTER_CITY"), f"back in Pewter, at {where()}")
+            enter_door(13, 25, "PEWTER_POKECENTER_1F")
+            heal_at_center("PEWTER_POKECENTER_1F", "PEWTER_CITY")
+            v.walk_to(34, 17)
+            push_until_map("right", "ROUTE_3", tries=10)
+            need(v.wait_map(*key("ROUTE_3"), timeout=600), f"route 3, at {v.loc()}")
+            v.tick(40)
+            enter_door(52, 1, "MOUNT_MOON", below=True)
+            v.tick(60)
+        ex, ey = entry
+        spots = [(ex, ey - 2), (ex - 2, ey - 2), (ex, ey - 4), (ex + 2, ey - 2)]
+        s2.grind(MTMOON_MIN_LV, spots, mtmoon_heal)
+        if s2.need_heal(0.9):
+            mtmoon_heal()
     for x, y, const, flag in MT1F_TRAINERS:
         fight_trainer(x, y, const, flag, f"mtmoon1f {const}")
     interact(15, 23, tag="mtmoon zubat sign")
