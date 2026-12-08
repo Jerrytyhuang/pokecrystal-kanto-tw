@@ -1605,6 +1605,9 @@ def seg11_cycling_road():
     exit_bottom("ROUTE_16", xs=(2, 3))
     take_warp(17, 4, "ROUTE_16_GATE_1F_G1", approach=((-1, 0, "right"),))
     take_warp(7, 2, "ROUTE_16", approach=((-1, 0, "right"),))
+    if ram_refresh()[9][34] == "CUT_TREE":    # regrown after the gate trips
+        cut_tree(34, 9, "route16 cut tree again")
+        v.tick(60)
     take_warp(24, 10, "ROUTE_16_GATE_1F_G1", approach=((1, 0, "left"),))
     v.shot("r1_route16_gate")
     take_warp(0, 8, "ROUTE_16", approach=((1, 0, "left"),))
