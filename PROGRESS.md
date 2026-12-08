@@ -69,7 +69,7 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-08 20:30 Asia/Taipei)
+## Next steps (2026-12-08 20:40 Asia/Taipei)
 - Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
 - ROM fixes since r8 restart the verification: follower object in 25 Kanto Crystal interiors (32698d7),
   Vermilion Gym can index (8a12e9e), follower keeps following after being talked to (bab5dae).
@@ -78,9 +78,18 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   mGBA log r11m.log, states /workspace/ktw-states-r11m. Harness-only fixes resume with KTW_FROM.
 - Look-ahead (DEV ONLY, older r8 ROM, follower check relaxed, Vermilion locks poked):
   /workspace/ktw-work/devchain.sh -> devchain.log. Never counts as verification.
-- Then: build check + lints, BPS/IPS (v1.0; IPS also v1.1), README zh-TW, overview grid.
+- PyBoy r11 reached the Rocket Hideout (resumed with KTW_FROM after harness-only fixes, logs r11b..r11i);
+  mGBA r11m is far behind (slow, ~Route 25).
+- Build check + lints pass; patches rebuilt from the bab5dae ROM (fdcfefc) and verified. Redo only if the ROM changes.
+- Then: README zh-TW, overview grid.
 
 ## Log
+- 20:40 Harness fixes on the real r11 run: teach_hm retries a dropped YES; Water/Grass helper
+  (Bulbasaur/Squirtle) switches in vs Rock/Ground trainers on Route 9-10 / Rock Tunnel (Pikachu alone
+  lost to Geodude/Onix hikers); Agility/Light Screen declined; Route 10 fenced Pokemaniac skipped;
+  Lavender -> Route 8 on row 8; Celadon TM41 gramps unreachable (known gap); stray-tile check only
+  with a textbox open (cafe tables); Rocket Hideout: SW grunts off-route, door grunt fought after
+  the elevator, B1F -> B2F by the north stairs.
 - 20:30 Talking to the follower reset its movement type, so it stopped following and later
   corrupted the player sprite (ROM fix bab5dae, fresh r11 runs). Harness: Electric moves first unless
   resisted (Slam PP lasts for Ground foes on Route 9); Super Potions bought in Vermilion for Route 9 /
