@@ -18,6 +18,8 @@ M = lambda a: v.rd(a)  # WRAMX in bank 1 regardless of the mapped rWBK
 A = lambda n: v.addr(n)
 # move ids
 THUNDERSHOCK, GROWL, TAIL_WHIP, THUNDER_WAVE, QUICK_ATTACK, DOUBLE_TEAM, SLAM, THUNDERBOLT = 84, 45, 39, 86, 98, 104, 21, 85
+AGILITY, LIGHT_SCREEN = 97, 113
+UNWANTED_MOVES = {AGILITY, LIGHT_SCREEN}
 FORGET_ORDER = [GROWL, TAIL_WHIP, THUNDER_WAVE, THUNDERSHOCK, QUICK_ATTACK, DOUBLE_TEAM, SLAM]
 GROUND, ROCK, FLYING, GHOST = 4, 5, 2, 8
 GRASS, ELECTRIC, DRAGON = 22, 23, 26
@@ -115,6 +117,11 @@ def handle_yes_no(tag):
             v.tap("b", 4, 30)
         return
     if "忘記舊招式" in txt or "最多只能記住" in txt or "要忘記" in txt and "學習" in txt:
+        new_move = M(A("wPutativeTMHMMove"))
+        if new_move in UNWANTED_MOVES:  # e.g. Agility would push out Quick Attack (Ground foes)
+            log(f"learn-move prompt: no, skip move {new_move} ({tag})")
+            v.tap("b", 4, 30)  # NO -> "放棄學習…？" -> YES (the 放棄學習 branch below)
+            return
         log(f"learn-move prompt: yes ({tag})")
         v.tap("a", 4, 30)  # YES is the default
         # "要忘記哪個招式？" then a move list
