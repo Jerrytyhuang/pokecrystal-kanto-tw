@@ -1386,6 +1386,9 @@ def seg10_tower():
     v.shot("r1_tower_purified")
     take_warp(18, 9, "POKEMON_TOWER_6F_G1", approach=((-1, 0, "right"),))
     tower_floor("POKEMON_TOWER_6F_G1")
+    if (6, 8) in s2.live_npcs():     # the item ball (6, 8) plugs the only way south: pick it up
+        interact(6, 8, tag="tower 6f item ball")
+        mash_text(tag="tower 6f item ball")
     s2.use_healing_items(0.9)
     v.walk_to(10, 15, timeout_repath=6)
     v.hold("down", 4); v.tick(30)
