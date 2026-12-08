@@ -342,6 +342,16 @@ def switch_to(slot, state):
             v.tap("b", 3, 12)
 
 
+def low_attack_pp(limit=30):
+    """Cave segments (TYPE_HELPER on): Pikachu's attack PP is for the trainers; run from wild battles
+    once Thunderbolt/Slam/Quick Attack have fewer than `limit` PP left in total (no Ether in round 1)."""
+    if not TYPE_HELPER[0]:
+        return False
+    mv = [M(A("wBattleMonMoves") + i) for i in range(4)]
+    pp = [M(A("wBattleMonPP") + i) & 0x3f for i in range(4)]
+    return sum(p for m, p in zip(mv, pp) if m in (THUNDERBOLT, THUNDERSHOCK, SLAM, QUICK_ATTACK)) < limit
+
+
 def fight_battle(timeout=40000, allow_loss=False):
     if not v.in_battle():
         return False
@@ -412,7 +422,7 @@ def fight_battle(timeout=40000, allow_loss=False):
             ghost = GHOST in (M(A("wEnemyMonType1")), M(A("wEnemyMonType2")))
             # wild ghosts (Tower): run at once, before Mean Look, and keep Thunderbolt PP for
             # the channelers (Normal moves do nothing to them)
-            if not trainer and (hp * 100 < mhp * 40 or ghost) and not sw_state.get("no_run"):
+            if not trainer and (hp * 100 < mhp * 40 or ghost or low_attack_pp()) and not sw_state.get("no_run"):
                 want = (2, 2)               # RUN
                 STATS.setdefault("runs", 0)
                 STATS["runs"] += 1
