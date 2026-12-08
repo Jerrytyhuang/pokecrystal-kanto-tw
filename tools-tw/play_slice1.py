@@ -713,10 +713,10 @@ def seg_mart():
     save("s7_mart_parcel")
 
 
-def walk_off_robust(edge, prefer_x=None, tries=6):
+def walk_off_robust(edge, prefer_x=None, tries=6, prefer_y=None):
     key = v.loc()[0:2]
     for t in range(tries):
-        if v.walk_off(edge, prefer_x=prefer_x):
+        if v.walk_off(edge, prefer_x=prefer_x, prefer_y=prefer_y):
             return True
         if v.loc()[0:2] != key:
             v.tick(30)
