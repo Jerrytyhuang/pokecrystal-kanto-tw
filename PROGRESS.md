@@ -83,6 +83,15 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Resume after harness-only fixes with KTW_FROM=<segment>; always set KTW_ROM/KTW_STATES/KTW_SHOTS.
 - Then: lints, README zh-TW, overview grid.
 
+## Status 2026-12-09 03:55 Asia/Taipei
+- PyBoy r15: ALL_OK power-on -> Blaine -> slice-2 save/continue (r15g.log; r15h.log re-ran seg17_blaine
+  with the gym-leader rematch decline -> ALL_OK). Post-Blaine save /workspace/ktw-states-r15/round1_blaine.sav:
+  parse_gen2_save PKHeX-safe, PKHeX.Core checksumsValid True (party 6, OT RED).
+- Lints (regen.sh) pass; rebuilt ROM sha1 still bb308470… (no ROM change since 837ec9a; patches stay f54817c).
+- README zh-TW round-1 section + docs/img/round1_overview_grid.png (cf57dba). grid.py now uses Noto Sans CJK TC.
+- mGBA r15m: fresh from power-on (02:05), slow; at seg6_route9 at 03:50. Resume with
+  `env -u KTW_RAM KTW_EMU=mgba KTW_FROM=<seg> KTW_ROM=/workspace/ktw-work/r15.gbc KTW_STATES=/workspace/ktw-states-r15m KTW_SHOTS=/workspace/ktw-shots-r15m`.
+
 ## Log
 - 02:10 Silph harness: planner treats people as walls, avoids 5F x=28 column (Rocket plugs it,
   left alone), Card Key via 2F->8F->9F->5F pads, doors opened from their walkable near half.
