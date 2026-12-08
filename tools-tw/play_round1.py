@@ -107,10 +107,21 @@ def fight_trainer(x, y, const, flag, tag):
     need(p1.event_set(flag), f"{tag} beaten ({flag})")
 
 
+def bag_intact(tag):
+    """Key items / items lists end with exactly one -1 after their counts (putting Pikachu in its
+    ball once wrote -1 into the key items through a clobbered object index)."""
+    for num, lst, stride in (("wNumKeyItems", "wKeyItems", 1), ("wNumItems", "wItems", 2)):
+        n = s2.M(v.addr(num))
+        a = v.addr(lst)
+        ids = [s2.M(a + stride * i) for i in range(n)]
+        need(0xff not in ids and s2.M(a + stride * n) == 0xff, f"bag list {lst} intact after {tag}: {n} {ids}")
+
+
 def follower_present(tag):
     """The Pikachu follower must have an object struct and be linked to the player after
     every map change (a missing follower once corrupted the player's own sprite)."""
     v.tick(20)
+    bag_intact(tag)
     ff = v.rd(v.addr("wObjectFollow_Follower"))
     st = s2.M(v.addr("wPlayerState"))
     if st not in (0, 2):   # on the bike (Crystal lets you ride through gates) or surfing:
