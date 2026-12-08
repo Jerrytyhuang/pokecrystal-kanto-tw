@@ -826,7 +826,7 @@ def seg6_to_route9():
     """Vermilion -> Route 6 -> Underground Path -> Route 5 -> Cerulean; Cut the tree to Route 9."""
     load("s29_surge")
     # Super Potions for Route 9 / Rock Tunnel (long trainer runs, no Pokecenter inside the tunnel)
-    qty = min(8, s2.money() // 700)
+    qty = min(16, s2.money() // 700)
     if qty > 0:
         enter_door(23, 13, "VERMILION_MART")
         s2.buy_items((1, 3), "好傷藥", qty)
@@ -1401,7 +1401,7 @@ def seg10_tower():
     Jessie & James on 7F, Mr. Fuji -> Poke Flute."""
     load("s39_lavender2")
     # Super Potions for the Tower (five floors of channelers; the purified zone is on 5F)
-    qty = min(8, s2.money() // 700)
+    qty = min(12, s2.money() // 700)
     if qty > 0:
         enter_door(15, 13, "LAVENDER_MART")
         s2.buy_items((1, 3), "好傷藥", qty)
@@ -1795,7 +1795,7 @@ def seg13_route15():
     load("s44_koga")
     # Hyper Potions (3rd in Yellow's Fuchsia stock): four routes of trainers (15, 14, 13, 12)
     # and no Pokemon Center until Lavender
-    qty = min(10, s2.money() // 1200)
+    qty = min(14, s2.money() // 1200)
     log(f"fuchsia mart: money {s2.money()}, buying {qty} hyper potions")
     hp0 = dict(p1.bag_pocket(v.addr("wNumItems"))).get(0x10, 0)
     if qty > 0:
