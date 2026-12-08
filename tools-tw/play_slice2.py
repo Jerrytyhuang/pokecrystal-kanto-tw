@@ -1239,9 +1239,15 @@ def use_healing_items(frac=0.6, max_uses=6):
             v.tap("a", 3, 12)
             if party()[1] > hp:
                 break
-        for k in range(16):     # party screen -> bag -> start menu -> field (the bag isn't a script)
+        # party screen -> bag -> start menu -> field. The bag isn't a script and B presses are
+        # eaten while the HP bar fills: press until no menu text is left on screen
+        menu_words = ("道具", "重要", "背包", "使用", "取消", "寶可夢", "圖鑑", "設定", "回復")
+        clean = 0
+        for k in range(40):
             v.tap("b", 4, 16)
-            if k >= 3 and p1.script_idle():
+            txt = "".join(p1.screen_text())
+            clean = clean + 1 if (p1.script_idle() and not any(w in txt for w in menu_words)) else 0
+            if k >= 3 and clean >= 2:
                 break
         p1.settle(20)
         used += 1
