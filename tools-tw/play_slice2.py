@@ -399,8 +399,7 @@ def fight_battle(timeout=40000, allow_loss=False):
             if not alive:
                 v.fail("whole party fainted")
             log(f"  lead fainted: sending in party slot {alive[0] + 1}")
-            for _ in range(alive[0]):
-                v.tap("down", 3, 10)
+            menu_cursor_to(alive[0] + 1)
             v.tap("a", 3, 30)
             v.tap("a", 3, 30)
             continue

@@ -1208,14 +1208,9 @@ def seg8_giovanni():
     v.shot("r1_hideout_jj_after")
     s2.use_healing_items(0.75)
     n = len(STATS.get("trainer_log", []))
-    interact(25, 3, tag="giovanni")
-    if v.in_battle():
-        fight_battle()
-    mash_text(tag="giovanni")
+    scripted_battle(lambda: interact(25, 3, tag="giovanni"), "EVENT_BEAT_HIDEOUT_GIOVANNI_G1",
+                    "GIOVANNI_HIDEOUT", tag="giovanni")
     v.tick(120)
-    got = battles_since(n)
-    need(got and got[0] == expect("GIOVANNI_HIDEOUT"), f"Giovanni party {got}")
-    need(p1.event_set("EVENT_BEAT_HIDEOUT_GIOVANNI_G1"), "Giovanni beaten")
     v.shot("r1_giovanni_after")
     interact(25, 2, tag="silph scope")
     mash_text(tag="silph scope")
