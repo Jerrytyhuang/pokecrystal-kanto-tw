@@ -69,18 +69,23 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-09 00:00 Asia/Taipei)
+## Next steps (2026-12-09 00:50 Asia/Taipei)
 - Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
-- Last ROM change 915ab22 (Celadon Dept 6F vending text in zh-TW; SPRITE_SNORLAX on Route 12/16).
-  Current verification build: /workspace/ktw-work/r13.gbc (sha1 a40f9c1eb97fe8cceb1327f2a663fedae79bf443).
-- Verification runs on r13: PyBoy logs /workspace/ktw-work/r13*.log, states /workspace/ktw-states-r13,
-  shots /workspace/ktw-shots-r13; mGBA r13m.log, states /workspace/ktw-states-r13m. Harness-only fixes
-  resume with KTW_FROM=<segment> (always set KTW_ROM/KTW_STATES/KTW_SHOTS explicitly; shell has stale defaults).
-- PyBoy r13 reached Fuchsia / Safari Zone; mGBA r13m is behind (~Mt. Moon).
-- Patches (fdcfefc) are STALE (built from bab5dae): rebuild from the final ROM and verify BPS v1.0, IPS v1.0+v1.1.
+- Last ROM change 023dd2a (Poke Flute item name 寶可夢之笛, was ？？？; can't toss/sell).
+  Build: /workspace/ktw-work/r14.gbc (sha1 e5e4a9a3f089540cbdf19e2fddec8fdbf39b1ede).
+- FINAL verification = fresh r14 runs (started 00:50): PyBoy r14.log, states /workspace/ktw-states-r14,
+  shots /workspace/ktw-shots-r14; mGBA r14m.log, states/shots *-r14m.
+- r13 (a40f9c1e, pre-flute) runs continue only as look-ahead to shake out harness issues:
+  PyBoy r13*.log (at Routes 13-12), mGBA r13m*.log (Cycling Road).
+- Resume after harness-only fixes with KTW_FROM=<segment>; always set KTW_ROM/KTW_STATES/KTW_SHOTS.
+- Patches (fdcfefc) are STALE: rebuild from r14 (or later) and verify BPS v1.0, IPS v1.0+v1.1.
 - Then: lints, README zh-TW, overview grid.
 
 ## Log
+- 00:50 Harness: Fuchsia Mart Hyper Potions (by list index; the screen decoder can't read some
+  4-glyph names), bag cursor by index, Routes 15/14 split into segments with a Fuchsia Center heal
+  each (Pikachu's PP), Route 14 -> 13 on row 10, Koga exit row 17, Farfetch'd name, teach_hm scrolls
+  to HMs, cycling_ride longer sideways holds (mGBA). ROM: Poke Flute name.
 - 00:00 r13 harness: follower check expects Pikachu in its ball while biking (Crystal lets the bike
   through gates) or surfing; Safari gate worker talked to across the counter; leave the Safari Zone
   via North/East (the Center's west entrance is a closed pocket).
