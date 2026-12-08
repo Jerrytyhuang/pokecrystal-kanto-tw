@@ -1516,9 +1516,19 @@ def dept_store_elevator(downs, dest):
     """Celadon Dept. Store elevator: read the panel, pick a floor (menu starts at 1F), step out."""
     v.walk_to(3, 1, timeout_repath=6)
     v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
-    v.tick(80)
-    for _ in range(downs):
-        v.tap("down", 3, 12)
+    for _ in range(100):                     # wait for the floor list
+        if p1.cursor_row()[0] is not None:
+            break
+        v.tick(4)
+    v.tick(20)
+
+    def idx():   # scrolling list: row in view + scroll offset (0 = 1F)
+        return s2.M(v.addr("wMenuScrollPosition")) + s2.M(v.addr("wMenuCursorY")) - 1
+    for _ in range(16):
+        if idx() == downs:
+            break
+        v.tap("down" if idx() < downs else "up", 3, 14)
+    log(f"dept elevator: floor index {idx()} for {dest}")
     v.shot(f"r1_dept_elevator_{dest.lower()}")
     v.tap("a", 4, 30)
     mash_text(tag="dept elevator")
