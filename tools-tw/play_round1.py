@@ -776,6 +776,12 @@ def seg5_surge():
 def seg6_to_route9():
     """Vermilion -> Route 6 -> Underground Path -> Route 5 -> Cerulean; Cut the tree to Route 9."""
     load("s29_surge")
+    # Super Potions for Route 9 / Rock Tunnel (long trainer runs, no Pokecenter inside the tunnel)
+    qty = min(8, s2.money() // 700)
+    if qty > 0:
+        enter_door(23, 13, "VERMILION_MART")
+        s2.buy_items((1, 3), "好傷藥", qty)
+        exit_bottom("VERMILION_CITY")
     p1.walk_off_robust("N", tries=8)
     need(v.wait_map(*key("ROUTE_6"), timeout=300), f"route 6, at {v.loc()}")
     v.tick(40)
