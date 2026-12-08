@@ -672,7 +672,10 @@ def teach_hm(move_zh, move_id, slot, tag):
             break
         v.tap("a", 3, 12)
     need(v.yes_no_visible(), f"{tag}: teach question")
-    v.tap("a", 4, 40); p1.settle(40)
+    for _ in range(5):      # a YES pressed too early is dropped; the party list must be up
+        v.tap("a", 4, 40); p1.settle(40)
+        if not v.yes_no_visible():
+            break
     for _ in range(slot):
         v.tap("down", 4, 14)
     v.shot(f"r1_{tag}_party")
@@ -828,6 +831,7 @@ R9_TRAINERS = [  # west to east
 def seg6_route9():
     """Route 9: nine Yellow trainers, TM30; Route 10 north: picnicker, Pokecenter."""
     load("s30_route9")
+    s2.TYPE_HELPER[0] = True   # Water/Grass party member takes Rock/Ground foes
     if ram_refresh()[8][5] == "CUT_TREE":   # Yellow's Route 9 mouth has its own Cut tree
         cut_tree(5, 8, "route9 cut tree")
     interact(25, 7, tag="route9 sign")
@@ -869,6 +873,7 @@ RT_PATH = [  # (map const, trainers to fight on the way, warp to take, destinati
 def seg6_rock_tunnel():
     """Rock Tunnel (lit; no Flash needed in round 1): 1F -> B1F -> 1F, Yellow trainers, out to Route 10 south."""
     load("s31_route10")
+    s2.TYPE_HELPER[0] = True   # Water/Grass party member takes Rock/Ground foes
     interact(7, 19, tag="rock tunnel sign")
     take_warp(8, 17, "ROCK_TUNNEL_1F", approach=((0, 1, "up"),))
     v.shot("r1_rock_tunnel_1f")
@@ -898,6 +903,7 @@ R10S_TRAINERS = [
 def seg6_lavender():
     """Route 10 south trainers, Lavender Town and its interiors."""
     load("s32_rock_tunnel")
+    s2.TYPE_HELPER[0] = True   # Water/Grass party member takes Rock/Ground foes
     for x, y, const, flag in R10S_TRAINERS:
         if p1.event_set(flag):
             continue

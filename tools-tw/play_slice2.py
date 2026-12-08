@@ -67,6 +67,9 @@ def choose_move(brock=False, state={}):
             if m in have:
                 return have[m]
     if (GROUND in types or ROCK in types):
+        for m in HELPER_MOVES:
+            if m in have:
+                return have[m]
         if DOUBLE_TEAM in have and eva < 7 + 3:
             return have[DOUBLE_TEAM]
         for m in (SLAM, QUICK_ATTACK):
@@ -248,6 +251,91 @@ def pika_power_check():
     log(f"  pikachu power: battle stats {got} (party max HP {party_max}, HP {php} -> {bhp})")
 
 
+# --- type helper: a party member with a Water/Grass move takes Rock/Ground foes in trainer battles
+TYPE_HELPER = [False]           # set by the segments that need it (Route 9, Rock Tunnel, Route 10)
+HELPER_MOVES = (22, 75, 145, 55, 61)   # VINE_WHIP, RAZOR_LEAF, BUBBLE, WATER_GUN, BUBBLEBEAM
+
+
+def _slot_hp(i):
+    b = A("wPartyMon1") + 0x30 * i
+    return _w16(b + 0x22), _w16(b + 0x24)
+
+
+def helper_slot():
+    n = M(A("wPartyCount"))
+    best = None
+    for i in range(1, n):
+        b = A("wPartyMon1") + 0x30 * i
+        mv = [M(b + 2 + k) for k in range(4)]
+        pp = [M(b + 0x17 + k) & 0x3f for k in range(4)]
+        if not any(m in HELPER_MOVES and pp[k] > 0 for k, m in enumerate(mv)):
+            continue
+        hp, mhp = _slot_hp(i)
+        if mhp and hp * 100 >= mhp * 35 and (best is None or M(b + 0x1f) > best[1]):
+            best = (i, M(b + 0x1f))
+    return None if best is None else best[0]
+
+
+def wanted_battler(state):
+    """Party slot that should be fighting now, or None to keep the current one."""
+    if not TYPE_HELPER[0] or M(A("wBattleMode")) != 2:
+        return None
+    t = {M(A("wEnemyMonType1")), M(A("wEnemyMonType2"))}
+    cur = M(A("wCurBattleMon"))
+    key = (M(A("wEnemyMonSpecies")), M(A("wEnemyMonLevel")), state.get("enemy_n", 0))
+    if state.get("gave_up") == key:
+        return None
+    if t & {GROUND, ROCK}:
+        h = helper_slot()
+        want = h if h is not None else 0
+    else:
+        want = 0
+    if want == cur or _slot_hp(want)[0] == 0:
+        return None
+    return want
+
+
+def switch_to(slot, state):
+    """Battle menu -> PKMN -> party slot -> SWITCH."""
+    key = (M(A("wEnemyMonSpecies")), M(A("wEnemyMonLevel")), state.get("enemy_n", 0))
+    state["tries"] = state.get("tries", 0) + 1
+    if state["tries"] > 8:
+        state["gave_up"] = key
+        return
+    cur0 = M(A("wCurBattleMon"))
+    for _ in range(6):
+        cy, cx = M(A("wMenuCursorY")), M(A("wMenuCursorX"))
+        if (cy, cx) == (1, 2):
+            break
+        if cy != 1:
+            v.tap("up", 3, 8)
+        else:
+            v.tap("left" if cx > 2 else "right", 3, 8)
+    v.tap("a", 3, 30)
+    for _ in range(40):
+        if screen_has("哪一隻") or screen_has("哪隻"):
+            break
+        v.tick(4)
+    v.tick(20)
+    menu_cursor_to(slot + 1)
+    v.tap("a", 3, 30)
+    v.tick(20)
+    v.tap("a", 3, 30)                      # SWITCH (first entry of the submenu)
+    for _ in range(200):
+        if M(A("wCurBattleMon")) == slot or p1.battle_menu_visible() or move_menu_visible():
+            break
+        v.tick(4)
+    if M(A("wCurBattleMon")) == slot:
+        log(f"  switched to party slot {slot + 1} vs enemy {key[0]}")
+    else:
+        log(f"  switch to slot {slot + 1} failed (still slot {cur0 + 1}); fighting on")
+        state["gave_up"] = key
+        for _ in range(8):
+            if p1.battle_menu_visible():
+                break
+            v.tap("b", 3, 12)
+
+
 def fight_battle(timeout=40000, allow_loss=False):
     if not v.in_battle():
         return False
@@ -262,6 +350,7 @@ def fight_battle(timeout=40000, allow_loss=False):
         STATS.setdefault("trainer_log", []).append(
             (M(A("wTrainerClass")), M(A("wOTPartyCount")), M(A("wOTPartySpecies")), M(A("wOTPartyMon1Level"))))
     shots = 0
+    sw_state = {}
     while pb.frame_count - start < timeout:
         if not v.in_battle():
             v.tick(60)
@@ -275,6 +364,14 @@ def fight_battle(timeout=40000, allow_loss=False):
                     raise Fainted()
                 v.fail("our Pokemon fainted")
             return True
+        if screen_has("哪一隻") and _w16(A("wPartyMon1") + 0x30 * M(A("wCurBattleMon")) + 0x22) == 0 \
+                and M(A("wCurBattleMon")) != 0 and _w16(A("wPartyMon1") + 0x22) > 0:
+            log(f"  helper slot {M(A('wCurBattleMon')) + 1} fainted: Pikachu back in")
+            v.tick(20)
+            menu_cursor_to(1)
+            v.tap("a", 3, 30)
+            v.tap("a", 3, 30)
+            continue
         if screen_has("哪一隻") and _w16(A("wPartyMon1") + 0x22) == 0:
             # the lead fainted with others in the party: a rewindable fight retries, else send in
             # the first healthy one
@@ -300,6 +397,10 @@ def fight_battle(timeout=40000, allow_loss=False):
                 v.tick(20)
                 v.shot(f"s2_after_move_{STATS['battles']}")
                 p1.check_battle_pics(f"battle {STATS['battles']} after move")
+            ws = wanted_battler(sw_state)
+            if ws is not None:
+                switch_to(ws, sw_state)
+                continue
             _, hp, mhp, _, _ = party()
             want = (1, 1)
             if not trainer and hp * 100 < mhp * 40:
