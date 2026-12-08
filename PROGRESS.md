@@ -69,17 +69,22 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-08 19:10 Asia/Taipei)
+## Next steps (2026-12-08 20:30 Asia/Taipei)
 - Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
 - ROM fixes since r8 restart the verification: follower object in 25 Kanto Crystal interiors (32698d7),
-  Vermilion Gym can index (8a12e9e). Current verification build: /workspace/ktw-work/r10.gbc (8a12e9e).
-- Verification runs on r10: PyBoy log /workspace/ktw-work/r10*.log, states /workspace/ktw-states-r10;
-  mGBA log r10m*.log, states /workspace/ktw-states-r10m. Harness-only fixes resume with KTW_FROM.
+  Vermilion Gym can index (8a12e9e), follower keeps following after being talked to (bab5dae).
+  Current verification build: /workspace/ktw-work/r11.gbc (bab5dae).
+- Verification runs on r11: PyBoy log /workspace/ktw-work/r11.log, states /workspace/ktw-states-r11;
+  mGBA log r11m.log, states /workspace/ktw-states-r11m. Harness-only fixes resume with KTW_FROM.
 - Look-ahead (DEV ONLY, older r8 ROM, follower check relaxed, Vermilion locks poked):
   /workspace/ktw-work/devchain.sh -> devchain.log. Never counts as verification.
 - Then: build check + lints, BPS/IPS (v1.0; IPS also v1.1), README zh-TW, overview grid.
 
 ## Log
+- 20:30 Talking to the follower reset its movement type, so it stopped following and later
+  corrupted the player sprite (ROM fix bab5dae, fresh r11 runs). Harness: Electric moves first unless
+  resisted (Slam PP lasts for Ground foes on Route 9); Super Potions bought in Vermilion for Route 9 /
+  Rock Tunnel (Pikachu reached the B1F Hiker at 9/92 HP with no items).
 - 19:10 Full-run findings: Mt. Moon/Route 4 field poison could faint the lone Pikachu (harness tops up);
   Gen 1 Cerulean south exit is behind the trashed house (harness route); follower Pikachu missing in
   Underground Path + Celadon/Saffron/Fuchsia/Cinnabar Crystal interiors (ROM fix 32698d7); Vermilion Gym
