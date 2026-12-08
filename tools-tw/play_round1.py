@@ -118,8 +118,16 @@ def take_warp(x, y, dest, approach=None):
     for dx, dy, face in sides:
         if v.in_battle():
             fight_battle(); mash_text(tag="warp")
+        src_map = where()[0]
         ok = v.walk_to(x + dx, y + dy, timeout_repath=8)
         log(f"  take_warp {dest}: walk_to {(x + dx, y + dy)} -> {ok} at {where()}")
+        if where()[0] == key(dest) and where()[0] != src_map:
+            # the approach path itself crossed the warp (e.g. a dock mouth next to the gangway)
+            v.tick(40)
+            log(f"  take_warp {dest}: arrived on the way at {where()}")
+            if not v.in_battle():
+                follower_present(f"warp to {dest}")
+            return True
         if not ok or where()[1:] != (x + dx, y + dy):
             continue
         if push_until_map(face, dest, tries=3):
@@ -668,7 +676,7 @@ def seg5_surge():
     teach_hm("居合斬", 15, sp.index(char), "teach_cut")       # CUT = $0f
     enter_door(11, 3, "VERMILION_POKECENTER_1F")
     heal_at_center("VERMILION_POKECENTER_1F", "VERMILION_CITY")
-    interact(15, 18, tag="vermilion cut tree")
+    cut_tree(15, 18, "vermilion cut tree")
     v.tick(60)
     v.shot("r1_vermilion_cut")
     enter_door(12, 19, "VERMILION_GYM")
@@ -740,7 +748,7 @@ def seg6_to_route9():
     need(p1.event_set("EVENT_GOT_BICYCLE_G1"), "exchanged the Bike Voucher for a Bicycle")
     v.shot("r1_bicycle")
     exit_bottom("CERULEAN_CITY", xs=(2, 3))
-    interact(19, 28, tag="cerulean cut tree")
+    cut_tree(19, 28, "cerulean cut tree")
     v.tick(60)
     v.shot("r1_cerulean_cut")
     p1.walk_off_robust("E", tries=8)
@@ -1164,7 +1172,7 @@ def seg9_erika():
             continue
         s2.use_healing_items(0.6)
         fight_trainer(x, y, const, flag, f"celadon gym {const}")
-    interact(5, 7, tag="celadon gym cut tree")
+    cut_tree(5, 7, "celadon gym cut tree")
     v.tick(60)
     v.shot("r1_celadon_gym_cut")
     for x, y, const, flag in CELADON_GYM_INNER:
@@ -1448,7 +1456,7 @@ def seg11_cycling_road():
     v.shot("r1_route16_arrive")
     wild_script_battle(26, 10, "EVENT_BEAT_ROUTE16_SNORLAX_G1", "route16_snorlax")
     v.shot("r1_route16_snorlax_gone")
-    interact(34, 9, tag="route16 cut tree")
+    cut_tree(34, 9, "route16 cut tree")
     v.tick(60)
     take_warp(24, 4, "ROUTE_16_GATE_1F_G1", approach=((1, 0, "left"),))
     take_warp(0, 2, "ROUTE_16", approach=((1, 0, "left"),))
