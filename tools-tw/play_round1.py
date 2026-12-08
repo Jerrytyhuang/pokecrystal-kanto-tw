@@ -669,8 +669,20 @@ def teach_hm(move_zh, move_id, slot, tag):
     v.tap("start", 4, 30); p1.settle(10)
     need(p1.menu_select("背包"), "start menu: pack")
     p1.settle(30)
+    def visible():
+        return s2._row_with_item(move_zh) is not None or any(move_zh in r for r in p1.screen_text()[:12])
     for _ in range(6):
-        if s2._row_with_item(move_zh) is not None or any(move_zh in r for r in p1.screen_text()):
+        if visible():
+            break
+        # HMs sit after every TM in the TM/HM pocket: scroll down until the list stops moving
+        last = None
+        for _ in range(70):
+            scr = p1.screen_text()
+            if visible() or scr == last:
+                break
+            last = scr
+            v.tap("down", 3, 10); p1.settle(4)
+        if visible():
             break
         v.tap("right", 4, 30); p1.settle(10)
     ty = next((y for y, r in enumerate(p1.screen_text()) if move_zh in r and y < 12), None)
