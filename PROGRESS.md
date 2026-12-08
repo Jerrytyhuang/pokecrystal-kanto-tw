@@ -69,19 +69,24 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-09 00:50 Asia/Taipei)
+## Next steps (2026-12-09 02:10 Asia/Taipei)
 - Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
-- Last ROM change 023dd2a (Poke Flute item name 寶可夢之笛, was ？？？; can't toss/sell).
-  Build: /workspace/ktw-work/r14.gbc (sha1 e5e4a9a3f089540cbdf19e2fddec8fdbf39b1ede).
-- FINAL verification = fresh r14 runs (started 00:50): PyBoy r14.log, states /workspace/ktw-states-r14,
-  shots /workspace/ktw-shots-r14; mGBA r14m.log, states/shots *-r14m.
-- r13 (a40f9c1e, pre-flute) runs continue only as look-ahead to shake out harness issues:
-  PyBoy r13*.log (at Routes 13-12), mGBA r13m*.log (Cycling Road).
+- Last ROM change 837ec9a: FollowerSyncState kept a clobbered map-object index when putting Pikachu
+  in its ball (bike/surf) -> MaskObject wrote -1 at wObjectMasks+garbage (seen: Old Rod slot in the key
+  items -> Card Key invisible to checkitem at Silph 9F). Also 023dd2a Poke Flute name.
+  Build: /workspace/ktw-work/r15.gbc (sha1 bb308470915728b73ba8f37ee91fbcc9bd46f731).
+- Patches rebuilt from r15 and verified (f54817c): .bps 820e6f07…, .ips a38f51aa…. Redo if the ROM changes.
+- FINAL verification = fresh r15 runs (started 02:05): PyBoy r15*.log, states /workspace/ktw-states-r15,
+  shots /workspace/ktw-shots-r15; mGBA r15m*.log, states/shots *-r15m.
+  (r13/r14 runs are superseded: their saves carry the corrupted bag.)
+- Harness now checks the bag lists at every follower check (bag_intact).
 - Resume after harness-only fixes with KTW_FROM=<segment>; always set KTW_ROM/KTW_STATES/KTW_SHOTS.
-- Patches (fdcfefc) are STALE: rebuild from r14 (or later) and verify BPS v1.0, IPS v1.0+v1.1.
 - Then: lints, README zh-TW, overview grid.
 
 ## Log
+- 02:10 Silph harness: planner treats people as walls, avoids 5F x=28 column (Rocket plugs it,
+  left alone), Card Key via 2F->8F->9F->5F pads, doors opened from their walkable near half.
+  ROM bug found via a per-frame RAM watch (probe_watch.py): see 837ec9a.
 - 00:50 Harness: Fuchsia Mart Hyper Potions (by list index; the screen decoder can't read some
   4-glyph names), bag cursor by index, Routes 15/14 split into segments with a Fuchsia Center heal
   each (Pikachu's PP), Route 14 -> 13 on row 10, Koga exit row 17, Farfetch'd name, teach_hm scrolls
