@@ -2028,3 +2028,5 @@
 	charmap "裁", $08, $f8
 	charmap "鞋", $08, $f9
 	charmap "餓", $08, $fa
+	charmap "哐", $08, $fb
+	charmap "啷", $08, $fc

@@ -90,10 +90,10 @@ CeladonDeptStore6FVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FRESH WATER  ¥{d:CELADONDEPTSTORE6F_FRESH_WATER_PRICE}@"
-	db "SODA POP     ¥{d:CELADONDEPTSTORE6F_SODA_POP_PRICE}@"
-	db "LEMONADE     ¥{d:CELADONDEPTSTORE6F_LEMONADE_PRICE}@"
-	db "CANCEL@"
+	db "美味之水　¥200@"
+	db "勁爽汽水　¥300@"
+	db "果汁牛奶　¥350@"
+	db "取消@"
 
 CeladonDeptStore6FDirectory:
 	jumptext CeladonDeptStore6FDirectoryText
@@ -102,48 +102,47 @@ CeladonDeptStore6FElevatorButton: ; unreferenced
 	jumpstd ElevatorButtonScript
 
 CeladonVendingText:
-	text "A vending machine!"
-	line "Here's the menu."
+	text "是自動販賣機！"
+	line "來看看有什麼吧。"
 	done
 
 CeladonClangText:
-	text "Clang!"
+	text "哐啷！"
 
 	para "@"
 	text_ram wStringBuffer3
 	text_start
-	line "popped out."
+	line "掉出來了。"
 	done
 
 CeladonVendingNoMoneyText:
-	text "Oops, not enough"
-	line "money…"
+	text "哎呀，"
+	line "錢不夠……"
 	done
 
 CeladonVendingNoSpaceText:
-	text "There's no more"
-	line "room for stuff…"
+	text "已經放不下"
+	line "更多東西了……"
 	done
 
 CeladonDeptStore6FSuperNerdText:
-	text "A vending machine"
-	line "with a prize rou-"
-	cont "lette…"
+	text "有輪盤抽獎的"
+	line "自動販賣機……"
 
-	para "You never see"
-	line "those anymore."
+	para "現在已經"
+	line "很少見了呢。"
 	done
 
 CeladonDeptStore6FYoungsterText:
-	text "Aww! There's no"
-	line "games here!"
+	text "哎！這裡沒有"
+	line "遊戲可以玩！"
 
-	para "I wanted to play…"
+	para "我好想玩喔……"
 	done
 
 CeladonDeptStore6FDirectoryText:
-	text "6F: ROOFTOP SQUARE"
-	line "VENDING MACHINES"
+	text "六樓：頂樓廣場"
+	line "自動販賣機"
 	done
 
 CeladonDeptStore6F_MapEvents:
