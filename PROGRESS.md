@@ -30,7 +30,7 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Pokecenters / Marts / ordinary houses: reuse Crystal interiors, era-1 events with zh-TW text.
 - Trainer parties: Yellow data, annotated, checked by the lint.
 
-## Segments (status)  (updated 2026-12-08 17:20 Asia/Taipei)
+## Segments (status)  (updated 2026-12-08 17:35 Asia/Taipei)
 1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — DONE; harness seg3/seg4.
 2. Route 5/6, Saffron gates, Vermilion, S.S. Anne (rival, HM01), Surge — DONE; harness seg5_*.
 3. Route 9/10, Rock Tunnel, Lavender — DONE; harness seg6_*.
@@ -47,7 +47,10 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 7. Route 21 (Pallet -> Cinnabar by Surf), Cinnabar Island, Pokémon Mansion 1F-B1F (switches, Secret
    Key), Cinnabar Gym (quiz gates, Blaine + rematch, TM38 Fire Blast), Lab fossil revival, Mart —
    DONE (2c56c18). Routes 19/20 + Seafoam 1F-B4F (boulders/holes, Articuno) — DONE (946dbc1, 2c45972).
-   Harness — TODO.
+   Harness: seg16_to_pallet (Saffron -> Route 6 gate -> Vermilion -> Diglett's Cave -> Route 2 cuts ->
+   Pallet; nobody in the party learns Fly), seg16_route21 (Surf), seg17_mansion (tools-tw/mansion_plan.py,
+   holes + switches), seg17_blaine (quiz gates) — WRITTEN; seg16/seg17_mansion pass in dev tests.
+   Seafoam is not on the main run.
 8. Follower Pikachu like Yellow — DONE (76ba72f, 28085da); map-specific emotions DONE (8c871da);
    Pikachu goes into its ball while biking/surfing and comes back out walking (afc8264).
 9. Yellow Pikachu PCM voice samples — DONE.
@@ -66,15 +69,21 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-08 17:20)
-- Content: done for round 1 (Routes 16-18, Dojo, emotions landed).
-- Harness: segments after seg10_tower (Snorlax, Routes 11-15, Fuchsia/Safari/Koga, Saffron/Silph/Sabrina,
-  Route 21/Cinnabar/Mansion/Blaine) — TODO; chain into one power-on -> Blaine run, PyBoy + mGBA.
-- PyBoy full run r4 (/tmp/ktw_r4.gbc = 3d42257 build; /tmp/r4_pb.log; states /workspace/ktw-states-r4).
+## Next steps (2026-12-08 17:35)
+- Content: done for round 1. All segments are chained (SEGMENTS in play_round1.py) power-on -> Blaine.
+- Full PyBoy run r8 (cc0780c build: /workspace/ktw-work/r8.gbc, log /workspace/ktw-work/r8.log, states
+  /workspace/ktw-states-r8) running; then mGBA.
 - Debug teleport helpers (tools-tw/debug_tp.py) must never be used by verification runs.
 - Final: patches, README, grid.
 
 ## Log
+- 17:35 Found by the new segments (cc0780c, 3ad7440): Gen 1 warps on plain ground (all Saffron gates,
+  Route 11/12/15/16/18 gates, Vermilion dock, Celadon Mansion back door, Cerulean back doors, Route 2
+  gates) could not be entered in Crystal's engine; gen1_map.py now makes them warp carpets facing the
+  building. Mansion 1F switch gate kept wiping the east exit carpets; it now uses carpet clones.
+  Harness: script_idle read wScriptRunning from the mapped WRAM bank (wrong during a battle transition ->
+  Misty's battle was missed), talk across counters (Bike Shop), same-map warp pads, Diglett's Cave
+  order, surfing Pikachu (state 8), forced YES only for switches/quizzes, Pikachu emotion check (Tower).
 - 17:20 Route 4 <-> Cerulean offset fix (1ccf693) verified: r5 passed seg4_cerulean. r5 then failed
   seg4_nugget_bridge: gift scripts tested `givepoke` with iffalse, but givepoke returns 0 for "added to
   party" (1 box, 2 no room) -> Damian said "release" while still giving Charmander. Fixed all gifts
