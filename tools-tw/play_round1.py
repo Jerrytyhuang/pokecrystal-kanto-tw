@@ -2017,6 +2017,13 @@ def seg14_silph_giovanni():
     """5F -> 3F (Card Key door, pad) -> 7F: the rival, Lapras; pad -> 11F: Jessie & James, Giovanni;
     back down and out."""
     load("s47_card_key")
+    # the 9F nurse heals the party (Pikachu's PP runs dry over the floors; the rival is next)
+    planned_walk("SilphCo9FGen1", (3, 14), card=True, fight=False)
+    interact(3, 14, tag="silph nurse")
+    mash_text(max_frames=1500, tag="silph nurse")
+    lv, hp, mhp, _, pp = party()
+    need(hp == mhp, f"silph 9F nurse healed ({hp}/{mhp})")
+    log(f"silph 9F nurse: HP {hp}/{mhp} PP {pp}")
     planned_walk("SilphCo7FGen1", (5, 4), card=True, fight=False)
     s2.use_healing_items(0.9)
     def rival():
