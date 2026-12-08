@@ -695,7 +695,15 @@ def seg5_surge():
         if first > 14:
             interact(*can_xy(0), tag="trash can probe")
             continue
-        interact(*can_xy(first), tag=f"trash can {first}")
+        for _ in range(4):   # the turn toward the can is sometimes eaten: read it again
+            cx, cy = can_xy(first)
+            if v.walk_to(cx, cy + 1, timeout_repath=8) and where()[1:] == (cx, cy + 1):
+                v.tick(16); v.hold("up", 8); v.tick(16)
+                v.tap("a", 4, 20); mash_text(tag=f"trash can {first}")
+            else:
+                interact(cx, cy, tag=f"trash can {first}")
+            if p1.event_set("EVENT_VERMILION_GYM_LOCK1_G1"):
+                break
         need(p1.event_set("EVENT_VERMILION_GYM_LOCK1_G1"), f"first lock in can {first}")
         v.shot("r1_gym_lock1")
         second = s2.M(v.addr("wMobileBattleRoomSceneID")) & 0xf
@@ -716,6 +724,8 @@ def seg5_surge():
     v.walk_to(4, 16, timeout_repath=8)
     need(push_until_map("down", "VERMILION_CITY", tries=4), "out of the gym")
     v.tick(40)
+    # the Cut tree grows back when the map reloads: cut it again on the way out
+    cut_tree(15, 18, "vermilion cut tree again")
     n0 = s2.M(v.addr("wPartyCount"))
     answer_yes_at(19, 15, "officer jenny squirtle")
     need(p1.event_set("EVENT_GOT_SQUIRTLE_G1"), "Officer Jenny gave Squirtle")

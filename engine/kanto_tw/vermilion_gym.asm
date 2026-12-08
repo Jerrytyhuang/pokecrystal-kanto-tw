@@ -12,6 +12,50 @@ VermilionGymG1RandomizeLock::
 	ld [wMobileTradeRoomSceneID], a
 	ret
 
+; in: wScriptVar = can index. out: wScriptVar = 0 trash, 1 first lock found,
+; 2 second lock found, 3 wrong second guess (the locks reset).
+VermilionGymG1Can::
+	ld a, [wScriptVar]
+	push af
+	ld de, EVENT_VERMILION_GYM_LOCK2_G1
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	jr nz, .trash
+	ld de, EVENT_VERMILION_GYM_LOCK1_G1
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	jr nz, .second
+	pop af
+	ld [wScriptVar], a
+	call VermilionGymG1CheckFirst
+	ld a, [wScriptVar]
+	and a
+	ret z
+	ld a, 1
+	ld [wScriptVar], a
+	ret
+.second
+	pop af
+	ld [wScriptVar], a
+	call VermilionGymG1CheckSecond
+	ld a, [wScriptVar]
+	and a
+	ld a, 2
+	jr nz, .store
+	ld a, 3
+.store
+	ld [wScriptVar], a
+	ret
+.trash
+	pop af
+	xor a
+	ld [wScriptVar], a
+	ret
+
 ; in: wScriptVar = can index. out: wScriptVar = TRUE if it was the first lock.
 VermilionGymG1CheckFirst::
 	ld a, [wMobileTradeRoomSceneID]

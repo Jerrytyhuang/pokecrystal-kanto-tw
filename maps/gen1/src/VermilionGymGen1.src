@@ -64,11 +64,10 @@ VermilionGymG1Can14:
 
 VermilionGymG1CanScript:
 	opentext
-	checkevent EVENT_VERMILION_GYM_LOCK2_G1
-	iftrue .trash
-	checkevent EVENT_VERMILION_GYM_LOCK1_G1
-	iftrue .second
-	callasm VermilionGymG1CheckFirst
+	; one asm call: a checkevent here would overwrite the can index in wScriptVar
+	callasm VermilionGymG1Can
+	ifequal 2, .second
+	ifequal 3, .fail
 	iffalse .trash
 	setevent EVENT_VERMILION_GYM_LOCK1_G1
 	writetext VermilionGymG1Lock1Text
@@ -78,8 +77,6 @@ VermilionGymG1CanScript:
 	closetext
 	end
 .second
-	callasm VermilionGymG1CheckSecond
-	iffalse .fail
 	setevent EVENT_VERMILION_GYM_LOCK2_G1
 	writetext VermilionGymG1Lock2Text
 	playsound SFX_ENTER_DOOR
