@@ -1239,9 +1239,9 @@ def use_healing_items(frac=0.6, max_uses=6):
             v.tap("a", 3, 12)
             if party()[1] > hp:
                 break
-        for _ in range(16):
+        for k in range(16):     # party screen -> bag -> start menu -> field (the bag isn't a script)
             v.tap("b", 4, 16)
-            if p1.script_idle():
+            if k >= 3 and p1.script_idle():
                 break
         p1.settle(20)
         used += 1
