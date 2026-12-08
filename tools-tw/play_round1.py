@@ -1940,8 +1940,13 @@ def planned_walk(goal_label, goal_xy, prefix="SilphCo", fight=True, card=False):
         path = silph_plan.leg_path(lab, where()[1:], to, silph_plan.all_doors() if card else opened_doors())
         need(path and len(path) >= 2, f"{lab}: path {where()[1:]} -> {to}")
         if dest is None:
-            need(v.walk_to(*to, timeout_repath=8) and where()[1:] == to, f"{lab}: walk to {to}, at {where()}")
-            return
+            # the planner ignores item balls (the Card Key ball plugs 5F's bottom corridor):
+            # any free side of the goal will do
+            sides = [to] + [(goal_xy[0] + dx, goal_xy[1] + dy) for dx, dy in ((-1, 0), (1, 0), (0, 1), (0, -1))]
+            for st in dict.fromkeys(sides):
+                if v.walk_to(*st, timeout_repath=8) and where()[1:] == st:
+                    return
+            need(False, f"{lab}: walk next to {goal_xy}, at {where()}")
         pre = path[-2]
         dx, dy = pre[0] - to[0], pre[1] - to[1]
         face = {(0, 1): "up", (0, -1): "down", (1, 0): "left", (-1, 0): "right"}[(dx, dy)]
