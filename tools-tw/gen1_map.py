@@ -185,6 +185,48 @@ def main():
         blk = bytearray((Y / "maps" / f"{g1}.blk").read_bytes())
         assert len(blk) == w * h, (g1, len(blk), w, h)
         warps, bgs, objs = parse_objects(g1)
+        if kind == "outdoor":
+            # Gen 1 warps on plain ground (gate mouths, the dock, back doors) fire when the
+            # player bumps a wall while standing on them; Crystal only knows warp carpets for
+            # that, so such a tile becomes a carpet facing the blocked side it is entered
+            # against (the walkable side is the approach).
+            bst = (Y / "gfx/blocksets" / f"{T.TILESETS[ts]['png']}.bst").read_bytes()
+            tsd = T.TILESETS[ts]
+            def kind_at(x, y):
+                if not (0 <= x < w * 2 and 0 <= y < h * 2):
+                    return None
+                b = (y // 2) * w + x // 2
+                return T.classify(tsd, bst[blk[b] * 16 + ((y % 2) * 2 + 1) * 4 + (x % 2) * 2])
+            need = defaultdict(lambda: [None] * 4)
+            for wp in warps:
+                x, y = int(wp[0]), int(wp[1])
+                if kind_at(x, y) not in ("FLOOR", "TALL_GRASS"):
+                    continue
+                dirs = [(0, 1, "WARP_CARPET_DOWN"), (0, -1, "WARP_CARPET_UP"),
+                        (-1, 0, "WARP_CARPET_LEFT"), (1, 0, "WARP_CARPET_RIGHT")]
+                # a gate's other mouth (same destination map, further than 2 tiles) tells
+                # which way the building lies: walk into it from this side
+                far = [(int(o[0]), int(o[1])) for o in warps if o[2] == wp[2]
+                       and abs(int(o[0]) - x) + abs(int(o[1]) - y) > 2]
+                if far:
+                    cx = sum(a for a, _ in far) / len(far) - x
+                    cy = sum(b for _, b in far) / len(far) - y
+                    if abs(cx) >= abs(cy):
+                        pref = (1, 0) if cx > 0 else (-1, 0)
+                    else:
+                        pref = (0, 1) if cy > 0 else (0, -1)
+                    dirs.sort(key=lambda d: (d[0], d[1]) != pref)
+                for dx, dy, c in dirs:
+                    if kind_at(x + dx, y + dy) == "WALL" and kind_at(x - dx, y - dy) in ("FLOOR", "TALL_GRASS"):
+                        b = (y // 2) * w + x // 2
+                        need[b][(y % 2) * 2 + x % 2] = c
+                        break
+            for b, ov in need.items():
+                key = (ts, blk[b], tuple(ov))
+                if key not in clone_idx:
+                    clone_idx[key] = 0x80 + len(clones[ts])
+                    clones[ts].append((blk[b], list(ov)))
+                blk[b] = clone_idx[key]
         if kind == "edges":
             bst = (Y / "gfx/blocksets" / f"{T.TILESETS[ts]['png']}.bst").read_bytes()
             need = defaultdict(lambda: [None] * 4)

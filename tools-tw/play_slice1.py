@@ -596,7 +596,7 @@ def seg_lab():
 def script_idle():
     """True if no script/text is running (overworld idle)."""
     a = v.addr("wScriptRunning")
-    if a is not None and pb.memory[a]:
+    if a is not None and v.rd(a):  # bank-1 read: a battle transition maps another WRAM bank
         return False
     return not v.yes_no_visible() and v.tile_at(0, 12) not in (0x79, 0x7a)
 
@@ -743,7 +743,7 @@ def npc_at(tx, ty):
 
 def facing_tile():
     x, y = v.loc()[2], v.loc()[3]
-    d = pb.memory[v.addr("wPlayerDirection")] & 0x0C
+    d = v.rd(v.addr("wPlayerDirection")) & 0x0C
     dx, dy = {0: (0, 1), 4: (0, -1), 8: (-1, 0), 12: (1, 0)}[d]
     return x + dx, y + dy
 
@@ -755,7 +755,7 @@ def check_talking_to_air(tag, box):
     if not FACING_CHECK or not box:
         return
     a = v.addr("wScriptRunning")
-    if a is None or not pb.memory[a]:
+    if a is None or not v.rd(a):
         return
     if v.tile_at(0, 12) not in (0x79, 0x7a) or v.in_battle():   # battle intro/transition frames are not scene lines
         return

@@ -215,7 +215,7 @@ def hop_target(g, x, y, dx, dy):
     return None
 
 
-WARPISH = ("STAIRCASE", "DOOR", "LADDER", "CAVE", "PIT", "WARP_PANEL")
+WARPISH = ("STAIRCASE", "DOOR", "LADDER", "CAVE", "PIT", "WARP_PANEL", "WARP_CARPET")
 
 
 def is_warpish(t) -> bool:

@@ -91,8 +91,20 @@ def menu_cursor_to(idx, max_moves=8):
     return M(A("wMenuCursorY")) == idx
 
 
+FORCE_YESNO = [None]  # "yes"/"no": answer the next question this way (quiz machines)
+
+
 def handle_yes_no(tag):
     txt = "".join(screen_text())
+    if FORCE_YESNO[0]:
+        ans = FORCE_YESNO[0]
+        FORCE_YESNO[0] = None
+        log(f"forced answer {ans} ({tag}): {txt[-40:]}")
+        if ans == "yes":
+            v.tap("a", 4, 30)
+        else:
+            v.tap("b", 4, 30)
+        return
     if "忘記舊招式" in txt or "最多只能記住" in txt or "要忘記" in txt and "學習" in txt:
         log(f"learn-move prompt: yes ({tag})")
         v.tap("a", 4, 30)  # YES is the default
@@ -111,7 +123,7 @@ def handle_yes_no(tag):
         STATS["learned"].append((party()[0], victim))
         log(f"  forgot move {victim} (slot {idx})")
         return
-    if "使用居合斬" in txt or "要收下" in txt:
+    if "使用居合斬" in txt or "要收下" in txt or "要衝浪" in txt or "要按下去" in txt:
         log(f"field move / gift prompt: yes ({tag})")
         v.tap("a", 4, 30)
         return
@@ -420,6 +432,25 @@ def interact(tx, ty, tag="npc", depth=0):
                 handle_yes_no(tag); mash_text(tag=tag)
             follower_check(tag)
             return True
+    # across a counter (Crystal talks over COUNTER tiles): stand two tiles away
+    g = v.map_grid(where()[0])
+    for dx, dy, face in ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")):
+        mx, my, nb = tx + dx, ty + dy, (tx + 2 * dx, ty + 2 * dy)
+        if not (0 <= my < len(g) and 0 <= mx < len(g[0])) or g[my][mx] != "COUNTER":
+            continue
+        v.walk_to(*nb, timeout_repath=6)
+        if v.in_battle():
+            fight_battle()
+        mash_text(tag=tag)
+        if where()[1:] != nb:
+            continue
+        v.hold(face, 3); v.tick(8)
+        v.tap("a", 4, 20)
+        r = mash_text(tag=tag)
+        if r == "yesno":
+            handle_yes_no(tag); mash_text(tag=tag)
+        follower_check(tag)
+        return True
     log(f"interact {tx},{ty}: no reachable side (at {where()})")
     return False
 

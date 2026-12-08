@@ -15,7 +15,8 @@ SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge",
             "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika", "seg10_to_lavender", "seg10_tower",
             "seg11_celadon_drink", "seg11_cycling_road", "seg12_safari", "seg12_koga",
             "seg13_routes15_12", "seg13_saffron_gate",
-            "seg14_silph_card_key", "seg14_silph_giovanni", "seg15_dojo_sabrina"]
+            "seg14_silph_card_key", "seg14_silph_giovanni", "seg15_dojo_sabrina",
+            "seg16_to_pallet", "seg16_route21", "seg17_mansion", "seg17_blaine"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -104,7 +105,7 @@ def follower_present(tag):
     """The Pikachu follower must have an object struct and be linked to the player after
     every map change (a missing follower once corrupted the player's own sprite)."""
     v.tick(20)
-    ff = pb.memory[v.addr("wObjectFollow_Follower")]
+    ff = v.rd(v.addr("wObjectFollow_Follower"))
     need(ff not in (0, 0xff), f"follower Pikachu present after {tag} (follow index {ff}) at {where()}")
     STATS["follower_present"] = STATS.get("follower_present", 0) + 1
 
@@ -1225,6 +1226,7 @@ def seg10_tower():
     load("s39_lavender2")
     enter_door(14, 5, "POKEMON_TOWER_1F_G1")
     v.shot("r1_tower_1f")
+    pikachu_talk("SCARED", "tower")
     take_warp(18, 9, "POKEMON_TOWER_2F_G1", approach=((-1, 0, "right"),))
     n = len(STATS.get("trainer_log", []))
     v.walk_to(14, 6, timeout_repath=6)
@@ -1742,6 +1744,367 @@ def seg15_dojo_sabrina():
     gym_leader(9, 8, "SABRINA_GEN1", "EVENT_BEAT_SABRINA_G1", "sabrina")
     v.shot("r1_sabrina_badge")
     save("s49_sabrina")
+
+
+# --- shared helpers for the Cinnabar leg ---------------------------------------------
+
+def ram_refresh():
+    """Rebuild this map's walk grid from the live block buffer (cut trees, switch doors,
+    quiz gates: runtime changeblocks the .blk files do not show)."""
+    k = where()[0]
+    meta = v.MAPS[k]
+    w, h = s2.M(v.addr("wMapWidth")), s2.M(v.addr("wMapHeight"))
+    coll = v.parse_tilecoll(meta["tileset"])
+    base = v.addr("wOverworldMapBlocks")
+    g = v.Grid(["WALL"] * (w * 2) for _ in range(h * 2))
+    g.crystal_ledges = not str(meta["tileset"]).startswith("gen1")
+    for by in range(h):
+        for bx in range(w):
+            bid = s2.M(base + (by + 3) * (w + 6) + bx + 3)
+            t = coll[bid] if bid < len(coll) else ("WALL",) * 4
+            for q in range(4):
+                g[by * 2 + q // 2][bx * 2 + q % 2] = t[q]
+    for bx, by in meta.get("block", []):
+        g[by][bx] = "WALL"
+    v.GRID_CACHE[k] = g
+    return g
+
+
+def cut_tree(x, y, tag):
+    interact(x, y, tag=tag)
+    v.tick(40)
+    g = ram_refresh()
+    need(g[y][x] != "CUT_TREE", f"{tag}: tree at {(x, y)} cut (tile {g[y][x]})")
+    v.shot(f"r1_{tag.replace(' ', '_')}")
+
+
+_PIKA = {}
+
+
+def _pika_hooks():
+    if _PIKA or not hasattr(pb, "hook_register"):
+        return bool(_PIKA)
+    syms = {}
+    for line in open(v.SYM):
+        q = line.split()
+        if len(q) == 2 and ":" in q[0] and not line.startswith(";"):
+            b, a = q[0].split(":"); syms[q[1]] = (int(b, 16), int(a, 16))
+    _PIKA["rec"] = {}
+    def on_pic(ctx): _PIKA["rec"]["pic"] = pb.register_file.A
+    def on_clip(ctx): _PIKA["rec"]["clips"] = _PIKA["rec"].get("clips", 0) + 1
+    def on_tick(ctx): _PIKA["rec"]["ticks"] = _PIKA["rec"].get("ticks", 0) + 1
+    pb.hook_register(*syms["RunPikachuPic"], on_pic, None)
+    pb.hook_register(*syms["PlayPikachuPCMClip"], on_clip, None)
+    pb.hook_register(*syms["PikaPicTick"], on_tick, None)
+    return True
+
+
+def _pikapic(name):
+    n = 0
+    for line in (ROOT / "constants/pikachu_tw_constants.asm").read_text().splitlines():
+        m = re.match(r"\s*const (PIKAPIC_\w+)", line)
+        if m:
+            if m[1] == "PIKAPIC_" + name:
+                return n
+            n += 1
+    raise KeyError(name)
+
+
+def pikachu_talk(expect, tag):
+    """Turn to the follower Pikachu, press A and check the emotion picture (and, on PyBoy, the
+    voice clip) through ROM hooks; screenshots the picture box."""
+    hooked = _pika_hooks()
+    ws = v.addr("wObjectStructs")
+    fol = None
+    for i in range(1, 13):
+        b = ws + 0x28 * i
+        if s2.M(b) and s2.M(b + 1) == 0x8e or s2.M(b) == 0x8e:
+            fol = (s2.M(b + 0x10), s2.M(b + 0x11))
+    px, py = s2.M(ws + 0x10), s2.M(ws + 0x11)
+    need(fol is not None, f"{tag}: follower Pikachu object")
+    d = {(1, 0): "right", (-1, 0): "left", (0, 1): "down", (0, -1): "up"}.get((fol[0] - px, fol[1] - py))
+    need(d, f"{tag}: Pikachu next to the player (player {(px, py)}, Pikachu {fol})")
+    v.hold(d, 3); v.tick(8)
+    if hooked:
+        _PIKA["rec"].clear()
+    v.hold("a", 10)
+    shot = False
+    for f in range(900):
+        v.tick(1)
+        if not shot and ((hooked and _PIKA["rec"].get("ticks", 0) >= 9) or (not hooked and f == 120)):
+            v.shot(f"r1_pikachu_{tag}"); shot = True
+        if f > 30 and s2.M(v.addr("wScriptRunning")) == 0 and (not hooked or "pic" in _PIKA["rec"]):
+            break
+    mash_text(max_frames=300, tag="pikachu talk")
+    want = _pikapic(expect)
+    if hooked:
+        rec = _PIKA["rec"]
+        need(rec.get("pic") == want, f"{tag}: Pikachu picture {rec.get('pic')} (want {expect} = {want})")
+        need(rec.get("clips", 0) >= 1, f"{tag}: Pikachu voice clip played ({rec.get('clips', 0)})")
+        log(f"pikachu talk {tag}: pic {expect}, voice clips {rec['clips']}")
+    else:
+        sv = s2.M(v.addr("wScriptVar"))
+        need(sv == want, f"{tag}: Pikachu picture id {sv} (want {expect} = {want})")
+        log(f"pikachu talk {tag}: pic {expect} (voice not hookable on this emulator)")
+    STATS.setdefault("pikachu_talk", []).append((tag, expect))
+
+
+def _water_grid(goal):
+    g = v.map_grid(where()[0])
+    wg = v.Grid([("FLOOR" if t == "WATER" else "WALL") for t in row] for row in g)
+    wg[goal[1]][goal[0]] = "FLOOR"
+    return wg
+
+
+def surf_to(tx, ty, tag="surf"):
+    """Move on water only (never step ashore by accident)."""
+    for _ in range(12):
+        k, x, y = where()
+        if (x, y) == (tx, ty):
+            return True
+        path = v.astar(_water_grid((tx, ty)), (x, y), (tx, ty))
+        need(path, f"{tag}: water path {(x, y)} -> {(tx, ty)} on {cur_label()}")
+        v.walk_path(path)
+        if v.in_battle():
+            fight_battle()
+        mash_text(max_frames=200, tag=tag)
+    return where()[1:] == (tx, ty)
+
+
+def surf_off(edge, x_or_y, dest, tag="surf"):
+    k, x, y = where()
+    g = v.map_grid(k)
+    H, W = len(g), len(g[0])
+    goal = {"S": (x_or_y, H - 1), "N": (x_or_y, 0), "W": (0, x_or_y), "E": (W - 1, x_or_y)}[edge]
+    need(surf_to(*goal, tag=tag), f"{tag}: to the {edge} edge {goal}, at {where()}")
+    btn = {"S": "down", "N": "up", "W": "left", "E": "right"}[edge]
+    need(push_until_map(btn, dest, tries=4), f"{tag}: onto {dest}, at {where()}")
+    v.tick(30)
+
+
+def start_surf(stand, face, tag):
+    need(v.walk_to(*stand, timeout_repath=8) and where()[1:] == stand, f"{tag}: to {stand}, at {where()}")
+    v.hold(face, 3); v.tick(8); v.tap("a", 4, 20)
+    r = mash_text(tag=tag)
+    if r == "yesno":
+        s2.handle_yes_no(tag); mash_text(tag=tag)
+    v.tick(60)
+    st = s2.M(v.addr("wPlayerState"))
+    need(st == 4, f"{tag}: surfing (player state {st})")
+    need(not follower_present_quiet(), f"{tag}: Pikachu is in its ball while surfing")
+    v.shot(f"r1_{tag}")
+
+
+def reachable_now():
+    k, x, y = where()
+    g = v.map_grid(k)
+    seen = {(x, y)}
+    q = [(x, y)]
+    while q:
+        cx, cy = q.pop()
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n = (cx + dx, cy + dy)
+            if n not in seen and v.can_step(g, cx, cy, *n) and not v.is_warpish(g[n[1]][n[0]]):
+                seen.add(n); q.append(n)
+    return seen
+
+
+def trainers_now(label):
+    seen = reachable_now()
+    ts = [t for t in r1_mapinfo.trainers(label) if not p1.event_set(t[3])
+          and any((t[0] + dx, t[1] + dy) in seen for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
+    if ts:
+        map_trainers(label, only=ts)
+
+
+# --- segment 16: Saffron -> Diglett's Cave -> Pallet; Route 21 by Surf -> Cinnabar ----------
+
+def seg16_to_pallet():
+    """Nobody in the party flies: Saffron Gym -> Route 6 gate -> Vermilion (heal) -> Route 11 ->
+    Diglett's Cave -> Route 2 (two Cut trees, the gate) -> Viridian -> Route 1 -> Pallet."""
+    load("s49_sabrina")
+    planned_walk("SaffronGymGen1", (9, 17), prefix="SaffronGym", fight=False)
+    need(push_until_map("down", "SAFFRON_CITY", tries=4), f"leave Saffron Gym, at {where()}")
+    v.tick(40)
+    go_edge("S", "ROUTE_6", prefer_x=20)
+    take_warp(10, 1, "ROUTE_6_SAFFRON_GATE", approach=((0, -1, "down"),))
+    v.walk_to(4, 6, timeout_repath=8)
+    need(push_until_map("down", "ROUTE_6", tries=4), f"through the Route 6 gate, at {where()}")
+    v.tick(40)
+    go_edge("S", "VERMILION_CITY")
+    enter_door(11, 3, "VERMILION_POKECENTER_1F")
+    heal_at_center("VERMILION_POKECENTER_1F", "VERMILION_CITY")
+    go_edge("E", "ROUTE_11")
+    enter_door(4, 5, "DIGLETTS_CAVE")
+    v.shot("r1_digletts_cave")
+    take_warp(5, 31, "DIGLETTS_CAVE")
+    take_warp(17, 3, "DIGLETTS_CAVE")
+    take_warp(15, 5, "ROUTE_2")
+    v.tick(40)
+    cut_tree(15, 22, "route2 cut tree north")
+    take_warp(16, 35, "ROUTE_2_GATE", approach=((0, -1, "down"),))
+    v.walk_to(4, 6, timeout_repath=8)
+    need(push_until_map("down", "ROUTE_2", tries=4), f"through the Route 2 gate, at {where()}")
+    v.tick(40)
+    cut_tree(12, 68, "route2 cut tree south")
+    go_edge("S", "VIRIDIAN_CITY")
+    follower_present("viridian (from the north)")
+    go_edge("S", "ROUTE_1")
+    go_edge("S", "PALLET_TOWN")
+    v.shot("r1_pallet_return")
+    save("s50_pallet")
+
+
+def seg16_route21():
+    """Surf from Pallet down Route 21 to Cinnabar Island (Pikachu goes into its ball), heal."""
+    load("s50_pallet")
+    start_surf((5, 13), "down", "surf_pallet")
+    surf_off("S", 5, "ROUTE_21", tag="pallet water")
+    v.shot("r1_route21")
+    surf_to(5, 13, tag="route21 channel")
+    surf_to(2, 14, tag="route21 west")
+    surf_off("S", 2, "CINNABAR_ISLAND", tag="route21 south")
+    surf_to(3, 4, tag="cinnabar shore")
+    need(push_until_map("right", "CINNABAR_ISLAND", tries=1) or where()[1:] == (4, 4) or True, "")
+    for _ in range(6):
+        if where()[1:] == (4, 4):
+            break
+        v.step_dir(1, 0)
+        mash_text(max_frames=200, tag="landing")
+    need(where()[1:] == (4, 4), f"landed on Cinnabar at (4, 4), at {where()}")
+    v.tick(30)
+    need(s2.M(v.addr("wPlayerState")) == 0, "walking again after landing")
+    follower_present("cinnabar (after surfing)")
+    v.shot("r1_cinnabar_arrive")
+    enter_door(11, 11, "CINNABAR_POKECENTER_1F")
+    heal_at_center("CINNABAR_POKECENTER_1F", "CINNABAR_ISLAND")
+    save("s51_cinnabar")
+
+
+# --- segment 17: Pokemon Mansion (Secret Key), Cinnabar Gym quiz, Blaine ---------------
+
+import mansion_plan
+
+MANSION_HOLES = {}
+
+
+def mansion_block():
+    """Holes on 3F are coord-event warps on plain floor: keep walk_to off them."""
+    lab = cur_label()
+    k = where()[0]
+    holes = list(mansion_plan.holes(lab)) if lab in mansion_plan.FLOORS else []
+    v.MAPS[k]["block"] = holes
+    ram_refresh()
+
+
+def mansion_walk(goal_label, goal_xy, tag):
+    """Re-plan after every action: walk / stairs / hole / switch (yes) until next to goal."""
+    for step in range(40):
+        lab = cur_label()
+        mansion_block()
+        on = p1.event_set("EVENT_MANSION_SWITCH_ON_G1")
+        acts = mansion_plan.plan(lab, where()[1:], on, goal_label, goal_xy)
+        need(acts, f"{tag}: mansion plan {lab} {where()[1:]} switch={on} -> {goal_label} {goal_xy}")
+        a = acts[0]
+        log(f"  mansion {tag}: {a[0]} {a[1]} {a[2]}")
+        trainers_now(lab)
+        mansion_block()
+        if a[0] == "walk":
+            need(v.walk_to(*a[2], timeout_repath=8) and where()[1:] == a[2], f"{tag}: walk to {a[2]}, at {where()}")
+            return
+        if a[0] == "switch":
+            need(v.walk_to(*a[2], timeout_repath=8) and where()[1:] == a[2], f"{tag}: to switch {a[2]}, at {where()}")
+            v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+            r = mash_text(tag="mansion switch")
+            if r == "yesno":
+                s2.handle_yes_no("mansion switch"); mash_text(tag="mansion switch")
+            v.tick(30)
+            need(p1.event_set("EVENT_MANSION_SWITCH_ON_G1") != on, f"{tag}: switch at {a[2]} flipped")
+            v.shot(f"r1_mansion_switch_{step}")
+            continue
+        # warp: stairs or a hole
+        wxy, path, dconst = a[2], a[3], a[4]
+        pre = path[-2]
+        v.MAPS[where()[0]]["block"] = [h for h in v.MAPS[where()[0]].get("block", []) if h != wxy]
+        ram_refresh()
+        dx, dy = pre[0] - wxy[0], pre[1] - wxy[1]
+        face = {(0, 1): "up", (0, -1): "down", (1, 0): "left", (-1, 0): "right"}[(dx, dy)]
+        take_warp(wxy[0], wxy[1], dconst, approach=((dx, dy, face),))
+        v.tick(40)
+    v.fail(f"{tag}: mansion walk did not finish")
+
+
+def seg17_mansion():
+    """Pokemon Mansion: stairs, the 3F switch and hole, B1F switches, the Secret Key; out."""
+    load("s51_cinnabar")
+    enter_door(6, 3, "POKEMON_MANSION_1F_G1")
+    v.shot("r1_mansion_1f")
+    mansion_walk("PokemonMansionB1FGen1", (5, 13), "secret key")
+    _, x, y = where()
+    face = {(0, 1): "up", (0, -1): "down", (1, 0): "left", (-1, 0): "right"}[(x - 5, y - 13)]
+    v.hold(face, 3); v.tick(8); v.tap("a", 4, 20)
+    mash_text(tag="secret key")
+    need(p1.event_set("EVENT_GOT_SECRET_KEY_G1"), "got the Secret Key")
+    v.shot("r1_secret_key")
+    s2.use_healing_items(0.6)
+    best = None
+    for ex in ((5, 27), (26, 27)):
+        on = p1.event_set("EVENT_MANSION_SWITCH_ON_G1")
+        acts = mansion_plan.plan(cur_label(), where()[1:], on, "PokemonMansion1FGen1", ex)
+        if acts and (best is None or len(acts) < len(best[1])):
+            best = (ex, acts)
+    need(best, "a way out of the mansion")
+    ex = best[0]
+    mansion_walk("PokemonMansion1FGen1", ex, "mansion exit")
+    v.walk_to(ex[0], ex[1] - 1, timeout_repath=6)
+    need(push_until_map("down", "CINNABAR_ISLAND", tries=4), f"leave the mansion, at {where()}")
+    v.tick(40)
+    enter_door(11, 11, "CINNABAR_POKECENTER_1F")
+    heal_at_center("CINNABAR_POKECENTER_1F", "CINNABAR_ISLAND")
+    save("s52_secret_key")
+
+
+def gym_quizzes():
+    src = r1_mapinfo._src("CinnabarGymGen1")
+    out = []
+    for x, y, scr in re.findall(r"bg_event\s+(\d+),\s*(\d+),\s*BGEVENT_UP,\s*(\w+Quiz\d)Script", src):
+        body = re.search(rf"^{scr}Script:\s*\n(.*?)^\S", src, re.M | re.S)[1]
+        ans = "no" if "iftrue .wrong" in body else "yes"
+        flag = re.search(r"setevent (EVENT_\w+)", body)[1]
+        out.append((int(x), int(y), ans, flag))
+    return out
+
+
+def seg17_blaine():
+    """Cinnabar Gym: six quiz machines open the gates (correct answers), the trainers, Blaine."""
+    load("s52_secret_key")
+    enter_door(18, 3, "CINNABAR_GYM_G1")
+    v.shot("r1_cinnabar_gym")
+    for i, (x, y, ans, flag) in enumerate(gym_quizzes(), 1):
+        ram_refresh()
+        trainers_now("CinnabarGymG1")
+        ram_refresh()
+        if p1.event_set(flag):
+            continue
+        need(v.walk_to(x, y + 1, timeout_repath=8) and where()[1:] == (x, y + 1), f"quiz {i} at {(x, y)}, at {where()}")
+        v.hold("up", 3); v.tick(8)
+        s2.FORCE_YESNO[0] = ans
+        v.tap("a", 4, 20)
+        r = mash_text(tag=f"quiz {i}")
+        if r == "yesno":
+            s2.handle_yes_no(f"quiz {i}"); mash_text(tag=f"quiz {i}")
+        s2.FORCE_YESNO[0] = None
+        v.tick(30)
+        need(p1.event_set(flag), f"quiz {i}: answered {ans}, gate open ({flag})")
+        if i == 1:
+            v.shot("r1_cinnabar_quiz")
+    ram_refresh()
+    trainers_now("CinnabarGymG1")
+    s2.use_healing_items(0.9)
+    gym_leader(3, 3, "BLAINE_GEN1", "EVENT_BEAT_BLAINE_G1", "blaine")
+    need(p1.event_set("EVENT_GOT_TM38_BLAINE_G1"), "TM38 from Blaine")
+    v.shot("r1_blaine_badge")
+    save("s53_blaine")
 
 
 def follower_present_quiet():
