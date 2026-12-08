@@ -1647,6 +1647,27 @@ def open_door(lab, script, stand, face):
     v.shot(f"r1_{lab}_{script}_open")
 
 
+def same_map_pad(to, pre, face):
+    """A warp pad onto the same map: step on, then wait for the teleport to land elsewhere."""
+    for attempt in range(4):
+        need(v.walk_to(*pre, timeout_repath=8) and where()[1:] == pre, f"pad {to}: to {pre}, at {where()}")
+        v.hold(face, 10)
+        for i in range(60):
+            v.tick(5)
+            if i % 12 == 11 and where()[1:] == to:
+                # an edge carpet needs a push its own way (a corner carpet may face down)
+                t = v.map_grid(where()[0])[to[1]][to[0]]
+                push = {"WARP_CARPET_DOWN": "down", "WARP_CARPET_UP": "up", "WARP_CARPET_LEFT": "left",
+                        "WARP_CARPET_RIGHT": "right"}.get(t, face)
+                v.hold(push, 10)
+            if where()[1:] not in (to, pre):
+                log(f"  pad {to}: landed at {where()}")
+                v.tick(20)
+                return
+        log(f"  pad {to}: no teleport yet (try {attempt}), at {where()}")
+    v.fail(f"pad {to} did not teleport, at {where()}")
+
+
 def planned_walk(goal_label, goal_xy, prefix="SilphCo", fight=True, card=False):
     """Follow silph_plan.route from here to a tile next to goal_xy on goal_label."""
     opened = silph_plan.all_doors() if card else opened_doors()
@@ -1668,7 +1689,10 @@ def planned_walk(goal_label, goal_xy, prefix="SilphCo", fight=True, card=False):
         dx, dy = pre[0] - to[0], pre[1] - to[1]
         face = {(0, 1): "up", (0, -1): "down", (1, 0): "left", (-1, 0): "right"}[(dx, dy)]
         wconst = next(w[2] for w in r1_mapinfo.warps(lab) if (w[0], w[1]) == to)
-        take_warp(to[0], to[1], wconst, approach=((dx, dy, face),))
+        if key(wconst) == where()[0]:
+            same_map_pad(to, pre, face)
+        else:
+            take_warp(to[0], to[1], wconst, approach=((dx, dy, face),))
         v.shot(f"r1_{dest.lower()}")
 
 
@@ -1772,7 +1796,11 @@ def ram_refresh():
 
 def cut_tree(x, y, tag):
     interact(x, y, tag=tag)
-    v.tick(40)
+    for _ in range(4):
+        v.tick(40)
+        if not v.yes_no_visible():
+            break
+        s2.handle_yes_no(tag); mash_text(tag=tag)
     g = ram_refresh()
     need(g[y][x] != "CUT_TREE", f"{tag}: tree at {(x, y)} cut (tile {g[y][x]})")
     v.shot(f"r1_{tag.replace(' ', '_')}")
@@ -1890,7 +1918,8 @@ def start_surf(stand, face, tag):
         s2.handle_yes_no(tag); mash_text(tag=tag)
     v.tick(60)
     st = s2.M(v.addr("wPlayerState"))
-    need(st == 4, f"{tag}: surfing (player state {st})")
+    need(st in (4, 8), f"{tag}: surfing (player state {st}; 8 = surfing Pikachu)")
+    STATS["surf_state"] = st
     need(not follower_present_quiet(), f"{tag}: Pikachu is in its ball while surfing")
     v.shot(f"r1_{tag}")
 
@@ -1937,8 +1966,8 @@ def seg16_to_pallet():
     go_edge("E", "ROUTE_11")
     enter_door(4, 5, "DIGLETTS_CAVE")
     v.shot("r1_digletts_cave")
-    take_warp(5, 31, "DIGLETTS_CAVE")
-    take_warp(17, 3, "DIGLETTS_CAVE")
+    take_warp(5, 31, "DIGLETTS_CAVE")   # -> (17, 33), the cave proper
+    take_warp(3, 3, "DIGLETTS_CAVE")    # -> (17, 3), the Route 2 end room
     take_warp(15, 5, "ROUTE_2")
     v.tick(40)
     cut_tree(15, 22, "route2 cut tree north")
