@@ -229,6 +229,11 @@ def seg3_route4():
     """Route 4 (Crystal layout). Yellow's L31 lass stands on the optional upper ledge
     (as on Yellow's cliff top), so she is fought here but a loss is allowed."""
     load("s20b_route4")
+    # Mt. Moon's Koffing may leave the lead poisoned and low: Gen 2 poison can faint it
+    # on the walk to Cerulean, so top up with Potions before the lass and the walk
+    s2.use_healing_items(0.9, max_uses=8)
+    log(f"route 4 start: party {party()[:3]}")
+    save("s20c_route4_topped")
     want = (3, species_id("PARAS"), 31)
     seen = None
     beaten = False
@@ -236,7 +241,7 @@ def seg3_route4():
     try:
         for attempt in range(5):
             if attempt:
-                load("s20b_route4")
+                load("s20c_route4_topped")
                 v.tick(attempt * 37)
             nlog = len(STATS.get("trainer_log", []))
             try:
@@ -255,7 +260,7 @@ def seg3_route4():
     need((sz, sp, lv) == want, f"Route 4 lass is Yellow's (L31 Paras x3): {(sz, sp, lv)}")
     log(f"route 4 lass: party ok {seen} beaten={beaten}")
     if not beaten:
-        load("s20b_route4")
+        load("s20c_route4_topped")
     v.shot("r1_route4_after")
     save("s21_route4")
 
