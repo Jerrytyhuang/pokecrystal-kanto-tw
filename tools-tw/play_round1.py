@@ -1476,7 +1476,11 @@ def map_trainers(label, skip=(), only=None, order=None):
 
 
 def go_edge(edge, dest, **kw):
-    p1.walk_off_robust(edge, tries=8, **kw)
+    if dest == "ROUTE_8" and where()[0] == key("LAVENDER_TOWN"):
+        v.walk_to(0, 8)          # Route 8 meets Lavender only on row 8
+        push_until_map("left", "ROUTE_8", tries=6)
+    else:
+        p1.walk_off_robust(edge, tries=8, **kw)
     need(v.wait_map(*key(dest), timeout=300), f"{dest}, at {v.loc()}")
     v.tick(40)
 
