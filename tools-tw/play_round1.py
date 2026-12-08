@@ -387,7 +387,12 @@ def seg4_cerulean():
     v.shot("r1_cerulean_sign")
 
     def rival():
-        v.walk_to(20, 7, timeout_repath=8)
+        for _ in range(5):           # a wandering NPC can block the street north: wait and retry
+            if v.walk_to(20, 7, timeout_repath=8) and where()[1:] == (20, 7):
+                break
+            if v.in_battle() or not p1.script_idle():
+                return
+            v.tick(90)
         v.hold("up", 6)
     scripted_battle(rival, "EVENT_BEAT_CERULEAN_RIVAL_G1", "RIVAL1_CERULEAN_G1", tag="cerulean rival", allow_loss=True)
     v.shot("r1_cerulean_rival_after")
