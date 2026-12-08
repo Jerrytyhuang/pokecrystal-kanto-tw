@@ -1095,7 +1095,7 @@ def seg7_celadon():
 HIDEOUT_B1F = [
     (26, 8, "GRUNTM_HIDEOUT_G1A", "EVENT_BEAT_HIDEOUT_B1F_ROCKET1_G1"),
     (12, 6, "GRUNTM_HIDEOUT_G1B", "EVENT_BEAT_HIDEOUT_B1F_ROCKET2_G1"),
-    (28, 18, "GRUNTM_HIDEOUT_G1E", "EVENT_BEAT_HIDEOUT_B1F_ROCKET5_G1"),
+    # G1E (28, 18) guards the elevator side of the door: fought on the way out (seg9_erika).
     # G1C (18, 17) and G1D (15, 25) stand in the south-west room, reached only from B2F's
     # stairs; the route goes down by the other stairs, so they are not fought (optional)
 ]
@@ -1227,6 +1227,8 @@ def seg9_erika():
     v.walk_to(24, 14, timeout_repath=6)
     take_warp(24, 15, "ROCKET_HIDEOUT_ELEVATOR_G1", approach=((0, -1, "down"),))
     ride_elevator(0, "ROCKET_HIDEOUT_B1F_G1")
+    if not p1.event_set("EVENT_BEAT_HIDEOUT_B1F_ROCKET5_G1"):   # opens the door (24, 16)
+        fight_trainer(28, 18, "GRUNTM_HIDEOUT_G1E", "EVENT_BEAT_HIDEOUT_B1F_ROCKET5_G1", "hideout b1f door grunt")
     take_warp(21, 2, "CELADON_GAME_CORNER", approach=((0, 1, "up"),))
     v.walk_to(15, 16, timeout_repath=8)
     need(push_until_map("down", "CELADON_CITY", tries=4), f"leave game corner, at {where()}")
