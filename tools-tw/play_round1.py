@@ -150,9 +150,9 @@ def take_warp(x, y, dest, approach=None):
     v.fail(f"warp {x},{y} -> {dest}, at {where()}")
 
 
-def answer_yes_at(x, y, tag, _retry=3):
+def answer_yes_at(x, y, tag, _retry=3, sides=None):
     """Interact with (x, y) and answer YES to its question (retries after a wild battle)."""
-    for dx, dy, face in ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")):
+    for dx, dy, face in (sides or ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left"))):
         if not v.walk_to(x + dx, y + dy, timeout_repath=6) or where()[1:] != (x + dx, y + dy):
             continue
         v.hold(face, 3); v.tick(8)
@@ -178,7 +178,7 @@ def answer_yes_at(x, y, tag, _retry=3):
             log(f"{tag}: wild battle interrupted, fighting and retrying")
             fight_battle()
             mash_text(tag=tag)
-            return answer_yes_at(x, y, tag, _retry - 1)
+            return answer_yes_at(x, y, tag, _retry - 1, sides)
         log(f"{tag}: no yes/no ({r})")
         return False
     v.fail(f"{tag}: no side reachable")
@@ -1663,7 +1663,9 @@ def seg12_safari():
     load("s42_fuchsia")
     enter_door(18, 3, "SAFARI_ZONE_GATE_G1")
     v.shot("r1_safari_gate")
-    need(answer_yes_at(6, 2, "safari entry"), "safari: pay question")
+    # the worker stands behind the counter at x=5: talk across it from (4, 2); row 1 is the
+    # unpaid block trigger, so stay off it
+    need(answer_yes_at(6, 2, "safari entry", sides=((-2, 0, "right"),)), "safari: pay question")
     mash_text(tag="safari entry")
     need(p1.event_set("EVENT_SAFARI_PAID_G1"), "paid the Safari Zone entry")
     take_warp(3, 0, "SAFARI_ZONE_CENTER_G1", approach=((0, 1, "up"),))
