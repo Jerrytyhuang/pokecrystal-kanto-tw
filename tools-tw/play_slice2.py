@@ -70,6 +70,12 @@ def choose_move(brock=False, state={}):
         for m in HELPER_MOVES:
             if m in have:
                 return have[m]
+        # well over-levelled (Silph rival's Sandslash): just hit; evasion setup only lets
+        # Earthquake/Dig land first
+        if M(A("wBattleMonLevel")) >= M(A("wEnemyMonLevel")) + 15:
+            for m in (SLAM, QUICK_ATTACK):
+                if m in have:
+                    return have[m]
         if DOUBLE_TEAM in have and eva < 7 + 3:
             return have[DOUBLE_TEAM]
         for m in (SLAM, QUICK_ATTACK):

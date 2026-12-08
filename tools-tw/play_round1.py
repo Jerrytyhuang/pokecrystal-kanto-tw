@@ -332,17 +332,29 @@ def seg3_route4():
 def scripted_battle(trigger, flag, const=None, want=None, tag="scripted", allow_loss=False):
     """Run `trigger()` (input that starts a scripted encounter), then mash text/fight until
     `flag` is set. Asserts the first battle's party is Yellow's."""
+    import io
     s2.use_healing_items(0.6)
     n = len(STATS.get("trainer_log", []))
-    trigger()
-    for _ in range(300):
-        if v.in_battle():
-            fight_battle(allow_loss=allow_loss)
-        r = mash_text(max_frames=300, tag=tag)
-        if r == "yesno":
-            s2.handle_yes_no(tag)
-        if p1.event_set(flag) and p1.script_idle() and not v.in_battle():
+    for attempt in range(6):       # a lost fight is rewound to before the trigger (real input again)
+        snap = io.BytesIO(); pb.save_state(snap)
+        s2.ALLOW_LOSS = not allow_loss
+        try:
+            trigger()
+            for _ in range(300):
+                if v.in_battle():
+                    fight_battle(allow_loss=allow_loss)
+                r = mash_text(max_frames=300, tag=tag)
+                if r == "yesno":
+                    s2.handle_yes_no(tag)
+                if p1.event_set(flag) and p1.script_idle() and not v.in_battle():
+                    break
             break
+        except s2.Fainted:
+            log(f"{tag}: fainted (try {attempt}); rewinding to before the trigger")
+            snap.seek(0); pb.load_state(snap); v.tick(23 * (attempt + 1))
+            del STATS.get("trainer_log", [])[n:]
+        finally:
+            s2.ALLOW_LOSS = False
     mash_text(tag=tag)
     got = battles_since(n)
     exp = want or expect(const)
