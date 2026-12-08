@@ -799,6 +799,7 @@ ENDM
 	ld a, PLAYER_NORMAL
 	ld [wPlayerState], a
 	call UpdatePlayerSprite ; UpdateSprites
+	farcall FollowerSyncState
 	pop bc
 	ret
 

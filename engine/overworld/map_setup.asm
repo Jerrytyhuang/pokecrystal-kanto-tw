@@ -82,6 +82,7 @@ LoadMapObjects:
 	farcall PlaceFollowerPikachu
 	farcall InitializeVisibleSprites
 	farcall InitFollowerPikachu
+	farcall FollowerSyncState
 	ret
 
 SaveConnectionMapGroup:

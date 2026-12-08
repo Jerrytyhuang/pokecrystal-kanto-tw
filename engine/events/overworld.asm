@@ -437,6 +437,7 @@ UsedSurfScript:
 	writevar VAR_MOVEMENT
 
 	special UpdatePlayerSprite
+	special FollowerSyncState
 	special PlayMapMusic
 ; step into the water (slow_step DIR, step_end)
 	special SurfStartStep
@@ -1737,12 +1738,14 @@ Script_GetOnBike:
 	waitbutton
 	closetext
 	special UpdatePlayerSprite
+	special FollowerSyncState
 	end
 
 Script_GetOnBike_Register:
 	loadvar VAR_MOVEMENT, PLAYER_BIKE
 	closetext
 	special UpdatePlayerSprite
+	special FollowerSyncState
 	end
 
 Overworld_DummyFunction: ; unreferenced
@@ -1759,6 +1762,7 @@ Script_GetOffBike:
 FinishGettingOffBike:
 	closetext
 	special UpdatePlayerSprite
+	special FollowerSyncState
 	special PlayMapMusic
 	end
 

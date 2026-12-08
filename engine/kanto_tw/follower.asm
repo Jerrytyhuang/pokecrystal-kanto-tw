@@ -136,3 +136,64 @@ InitFollowerPikachu::
 	; previous map (a stale link made another NPC "follow" and crashed Pewter).
 	farcall StopFollow
 	ret
+
+FollowerSyncState::
+; Yellow: Pikachu goes back into its ball while you ride the bike or surf, and comes out
+; again when you walk. Called after the player's movement state may have changed (bike
+; on/off, surf start/end, map load). A connection into a forced-bike map (Cycling Road)
+; also puts the player on the bike here, since only warps run CheckUpdatePlayerSprite.
+	ld hl, wBikeFlags
+	bit BIKEFLAGS_ALWAYS_ON_BIKE_F, [hl]
+	jr z, .no_force
+	ld a, [wPlayerState]
+	and a ; PLAYER_NORMAL
+	jr nz, .no_force
+	ld a, PLAYER_BIKE
+	ld [wPlayerState], a
+	call UpdatePlayerSprite
+.no_force
+	ld b, CHECK_FLAG
+	ld de, EVENT_GOT_STARTER_PIKACHU
+	call EventFlagAction
+	ret z
+	ld hl, wMap1Object
+	ld c, 1
+.find
+	ld a, c
+	cp NUM_OBJECTS
+	ret nc
+	push hl
+	inc hl ; MAPOBJECT_SPRITE
+	ld a, [hl]
+	cp SPRITE_PIKACHU
+	jr z, .found
+	pop hl
+	ld de, MAPOBJECT_LENGTH
+	add hl, de
+	inc c
+	jr .find
+.found
+	pop hl
+	ld a, [wPlayerState]
+	and a ; PLAYER_NORMAL
+	jr z, .walking
+	cp PLAYER_SKATE
+	jr z, .walking
+	; riding or surfing: put Pikachu away
+	ld a, [hl] ; MAPOBJECT_OBJECT_STRUCT_ID
+	cp -1
+	jr z, .masked
+	ld a, c
+	call DeleteObjectStruct
+	farcall _UpdateSprites
+.masked
+	ld a, c
+	ldh [hMapObjectIndex], a
+	call MaskObject
+	farcall StopFollow
+	ret
+.walking
+	ld a, [hl]
+	cp -1
+	ret nz ; already out
+	jp InitFollowerPikachu
