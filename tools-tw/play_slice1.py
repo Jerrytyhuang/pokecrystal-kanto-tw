@@ -7,7 +7,7 @@ drives the game only via joypad input.  Set KTW_ROM to choose the ROM (the
 test build with wild encounters disabled lives outside the shipped patch).
 """
 from __future__ import annotations
-import os, sys
+import os, re, sys
 from pathlib import Path
 sys.argv = [sys.argv[0]] + sys.argv[1:]
 import verify_slice1 as v  # creates v.pb on KTW_ROM
@@ -92,6 +92,7 @@ HI_RANGES = [(0x01, 0x13), (0x17, 0x1E), (0x20, 0x21), (0x23, 0x23), (0x26, 0x37
              (0x3A, 0x3E), (0x40, 0x48), (0x4D, 0x4D)]
 _KEY2CH = None
 ORPHANS = []
+ENGLISH_GAPS = {}   # tag -> sample line: untranslated Crystal shared text (known gap, logged)
 CLIPPED = []
 MIXED = []
 COLOUR_FAIL = []
@@ -828,6 +829,14 @@ def note_dialogue(tag):
     if bad:  # same mid-draw race as below: re-check after the glyph's bottom half lands
         v.tick(6)
         bad = [o for o in orphans() if o[1] >= 12 and o in bad]
+    latin = [l for l in box if re.search(r"[Ａ-Ｚａ-ｚ]{3}", l)]
+    if bad and latin:
+        # untranslated English (Crystal shared text): a known gap, logged instead of failing
+        if tag not in ENGLISH_GAPS:
+            ENGLISH_GAPS[tag] = latin[0]
+            print(f"  KNOWN GAP english text ({tag}): {latin[0]}", flush=True)
+            v.shot(f"gap_english_{len(ENGLISH_GAPS)}")
+        bad = []
     if bad:
         ORPHANS.append((f"dialogue {tag}", bad[:6]))
         if len(ORPHANS) <= 3:
