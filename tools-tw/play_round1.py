@@ -1948,6 +1948,9 @@ def pikachu_talk(expect, tag):
         sv = s2.M(v.addr("wScriptVar"))
         need(sv == want, f"{tag}: Pikachu picture id {sv} (want {expect} = {want})")
         log(f"pikachu talk {tag}: pic {expect} (voice not hookable on this emulator)")
+    fi = v.rd(v.addr("wObjectFollow_Follower"))
+    need(fi not in (0, 0xff) and s2.M(ws + 0x28 * fi + 3) == 0x13,
+         f"{tag}: Pikachu follows again after the talk (struct {fi}, movement {s2.M(ws + 0x28 * fi + 3) if fi not in (0, 0xff) else None})")
     STATS.setdefault("pikachu_talk", []).append((tag, expect))
 
 

@@ -41,8 +41,24 @@ INCLUDE "data/pikachu_tw/emotions.asm"
 
 FollowerPikachuScriptMain::
 	faceplayer
-	callasm SelectPikachuEmotion ; continues at the chosen emotion script
+	callasm SelectPikachuEmotion ; calls the chosen emotion script (returns on its `end`)
+	callasm RestoreFollowerMovement
 	end
+
+RestoreFollowerMovement:
+; Talking to an object resets its movement to the map object's (standing); make the
+; follower follow again (otherwise it stays behind and its sprite slot goes stale).
+	ld a, [wObjectFollow_Follower]
+	cp -1
+	ret z
+	call GetObjectStruct
+	ld hl, OBJECT_MOVEMENT_TYPE
+	add hl, bc
+	ld [hl], SPRITEMOVEDATA_FOLLOWING
+	ld hl, OBJECT_STEP_TYPE
+	add hl, bc
+	ld [hl], STEP_TYPE_RESET
+	ret
 
 SelectPikachuEmotion:
 	call InitPikachuMood
@@ -72,8 +88,27 @@ SelectPikachuEmotion:
 	add hl, de
 	add hl, de
 	ld a, [hli]
-	ld [wScriptPos], a
+	ld d, [hl]
+	ld e, a
+	; like the script engine's ScriptCall: push the current position, jump to de
+	ld hl, wScriptStackSize
 	ld a, [hl]
+	inc [hl]
+	ld c, a
+	ld b, 0
+	ld hl, wScriptStack
+	add hl, bc
+	add hl, bc
+	add hl, bc
+	ld a, [wScriptBank]
+	ld [hli], a
+	ld a, [wScriptPos]
+	ld [hli], a
+	ld a, [wScriptPos + 1]
+	ld [hl], a
+	ld a, e
+	ld [wScriptPos], a
+	ld a, d
 	ld [wScriptPos + 1], a
 	ret
 
