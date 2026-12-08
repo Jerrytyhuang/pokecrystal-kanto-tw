@@ -81,7 +81,7 @@ FightingDojoG1HitmonleePokeBallScript:
 	promptbutton
 	waitsfx
 	givepoke HITMONLEE, 30
-	iffalse .no
+	ifequal 2, .no ; givepoke: 0 party, 1 box, 2 no room
 	setevent EVENT_GOT_DOJO_POKEMON_G1
 	disappear FIGHTINGDOJOG1_HITMONLEE_BALL
 	disappear FIGHTINGDOJOG1_HITMONCHAN_BALL
@@ -109,7 +109,7 @@ FightingDojoG1HitmonchanPokeBallScript:
 	promptbutton
 	waitsfx
 	givepoke HITMONCHAN, 30
-	iffalse .no
+	ifequal 2, .no ; givepoke: 0 party, 1 box, 2 no room
 	setevent EVENT_GOT_DOJO_POKEMON_G1
 	disappear FIGHTINGDOJOG1_HITMONLEE_BALL
 	disappear FIGHTINGDOJOG1_HITMONCHAN_BALL

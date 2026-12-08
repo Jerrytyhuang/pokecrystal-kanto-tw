@@ -12,7 +12,8 @@ else:
 SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge", "seg4_route25_bill", "seg4_misty",
             "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge",
             "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender",
-            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika", "seg10_to_lavender", "seg10_tower"]
+            "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika", "seg10_to_lavender", "seg10_tower",
+            "seg11_celadon_drink", "seg11_cycling_road", "seg12_safari", "seg12_koga"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -703,6 +704,13 @@ def seg6_to_route9():
     need(v.wait_map(*key("CERULEAN_CITY"), timeout=300), f"cerulean, at {v.loc()}")
     v.tick(40)
     heal_cerulean(None)
+    # the Bike Voucher (S.S. Anne) -> Bicycle at the Cerulean bike shop
+    enter_door(13, 25, "CERULEAN_BIKE_SHOP_G1")
+    interact(7, 2, tag="bike shop clerk")
+    mash_text(tag="bike shop")
+    need(p1.event_set("EVENT_GOT_BICYCLE_G1"), "exchanged the Bike Voucher for a Bicycle")
+    v.shot("r1_bicycle")
+    exit_bottom("CERULEAN_CITY", xs=(2, 3))
     interact(19, 28, tag="cerulean cut tree")
     v.tick(60)
     v.shot("r1_cerulean_cut")
@@ -1270,6 +1278,252 @@ def seg10_tower():
     v.shot("r1_poke_flute")
     save("s40_poke_flute")
 
+
+
+# --- segment 11+: Celadon drink, Route 16 Snorlax, Fly, Cycling Road -> Fuchsia ---------
+
+import r1_mapinfo
+_ITEM_IDS = {}
+
+
+def item_id(name):
+    if not _ITEM_IDS:
+        for line in (ROOT / "constants/item_constants.asm").read_text().splitlines():
+            m = re.match(r"\s*const (\w+)\s*;\s*([0-9a-f]{2})", line)
+            if m:
+                _ITEM_IDS[m[1]] = int(m[2], 16)
+    return _ITEM_IDS[name]
+
+
+def item_qty(name):
+    """Quantity of an item in the bag (items pocket, or 1/0 for key items)."""
+    iid = item_id(name)
+    n = s2.M(v.addr("wNumItems"))
+    for i in range(min(n, 20)):
+        if s2.M(v.addr("wItems") + 2 * i) == iid:
+            return s2.M(v.addr("wItems") + 2 * i + 1)
+    n = s2.M(v.addr("wNumKeyItems"))
+    return int(any(s2.M(v.addr("wKeyItems") + i) == iid for i in range(min(n, 25))))
+
+
+def map_trainers(label, skip=()):
+    for x, y, const, flag in r1_mapinfo.trainers(label):
+        if const in skip or p1.event_set(flag):
+            continue
+        s2.use_healing_items(0.5)
+        fight_trainer(x, y, const, flag, f"{label} {const}")
+
+
+def go_edge(edge, dest, **kw):
+    p1.walk_off_robust(edge, tries=8, **kw)
+    need(v.wait_map(*key(dest), timeout=300), f"{dest}, at {v.loc()}")
+    v.tick(40)
+
+
+def wild_script_battle(x, y, flag, tag):
+    """Talk to a sleeping Snorlax, answer YES to the Poke Flute, fight; rewinds on a loss."""
+    import io
+    for attempt in range(6):
+        snap = io.BytesIO(); pb.save_state(snap)
+        s2.ALLOW_LOSS = True
+        try:
+            s2.use_healing_items(0.8)
+            need(answer_yes_at(x, y, tag), f"{tag}: Poke Flute question")
+            for _ in range(60):
+                if v.in_battle():
+                    v.shot(f"r1_{tag}_battle")
+                    fight_battle()
+                mash_text(max_frames=300, tag=tag)
+                if p1.event_set(flag) and p1.script_idle() and not v.in_battle():
+                    break
+        except s2.Fainted:
+            log(f"{tag}: fainted (try {attempt}); rewinding")
+            snap.seek(0); pb.load_state(snap); v.tick(31 * (attempt + 1))
+            continue
+        finally:
+            s2.ALLOW_LOSS = False
+        break
+    need(p1.event_set(flag), f"{tag}: {flag}")
+    log(f"{tag}: woke up and battled")
+
+
+def dept_store_elevator(downs, dest):
+    """Celadon Dept. Store elevator: read the panel, pick a floor (menu starts at 1F), step out."""
+    v.walk_to(3, 1, timeout_repath=6)
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    v.tick(80)
+    for _ in range(downs):
+        v.tap("down", 3, 12)
+    v.shot(f"r1_dept_elevator_{dest.lower()}")
+    v.tap("a", 4, 30)
+    mash_text(tag="dept elevator")
+    v.tick(200)
+    v.walk_to(2, 2, timeout_repath=6)
+    need(push_until_map("down", dest, tries=3), f"dept elevator to {dest}, at {where()}")
+    v.tick(40)
+
+
+def seg11_celadon_drink():
+    """Lavender -> Route 8 -> Underground Path -> Route 7 -> Celadon Dept. Store 6F: a Fresh Water
+    from the vending machine (for the thirsty Saffron gate guards)."""
+    load("s40_poke_flute")
+    exit_bottom("LAVENDER_TOWN", xs=(2, 3))
+    go_edge("W", "ROUTE_8")
+    take_warp(13, 3, "UNDERGROUND_PATH_ROUTE_8_G1", approach=((0, 1, "up"),))
+    take_warp(4, 4, "UNDERGROUND_PATH_WEST_EAST_G1")
+    take_warp(2, 5, "UNDERGROUND_PATH_ROUTE_7_G1")
+    exit_bottom("ROUTE_7", xs=(3, 4))
+    go_edge("W", "CELADON_CITY")
+    enter_door(10, 13, "CELADON_DEPT_STORE_1F")
+    v.shot("r1_dept_store_1f")
+    take_warp(2, 0, "CELADON_DEPT_STORE_ELEVATOR", approach=((0, 1, "up"),))
+    dept_store_elevator(5, "CELADON_DEPT_STORE_6F")
+    before = item_qty("FRESH_WATER")
+    v.walk_to(10, 2, timeout_repath=6)
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    for _ in range(40):
+        if item_qty("FRESH_WATER") > before:
+            break
+        v.tick(30)
+        v.tap("a", 4, 20)
+    v.shot("r1_vending_fresh_water")
+    for _ in range(12):
+        v.tap("b", 4, 20)
+        if p1.script_idle():
+            break
+    mash_text(tag="vending")
+    need(item_qty("FRESH_WATER") > before, f"bought a Fresh Water ({item_qty('FRESH_WATER')})")
+    take_warp(2, 0, "CELADON_DEPT_STORE_ELEVATOR", approach=((0, 1, "up"),))
+    dept_store_elevator(0, "CELADON_DEPT_STORE_1F")
+    v.walk_to(7, 6, timeout_repath=6)
+    need(push_until_map("down", "CELADON_CITY", tries=4), f"leave dept store, at {where()}")
+    v.tick(40)
+    enter_door(41, 9, "CELADON_POKECENTER_1F")
+    heal_at_center("CELADON_POKECENTER_1F", "CELADON_CITY")
+    save("s41_drink")
+
+
+def seg11_cycling_road():
+    """Route 16: Snorlax (Poke Flute), Cut to the Fly house (HM02), the bike-check gate, Cycling
+    Road (forced bike, downhill), Route 18 gate -> Fuchsia."""
+    load("s41_drink")
+    go_edge("W", "ROUTE_16")
+    follower_present("route 16")
+    v.shot("r1_route16_arrive")
+    wild_script_battle(26, 10, "EVENT_BEAT_ROUTE16_SNORLAX_G1", "route16_snorlax")
+    v.shot("r1_route16_snorlax_gone")
+    interact(34, 9, tag="route16 cut tree")
+    v.tick(60)
+    take_warp(24, 4, "ROUTE_16_GATE_1F_G1", approach=((1, 0, "left"),))
+    take_warp(0, 2, "ROUTE_16", approach=((1, 0, "left"),))
+    enter_door(7, 5, "ROUTE_16_FLY_HOUSE_G1")
+    interact(2, 3, tag="fly house girl")
+    mash_text(tag="fly house")
+    need(p1.event_set("EVENT_GOT_HM02_G1"), "got HM02 (Fly)")
+    v.shot("r1_hm02_fly")
+    exit_bottom("ROUTE_16", xs=(2, 3))
+    take_warp(17, 4, "ROUTE_16_GATE_1F_G1", approach=((-1, 0, "right"),))
+    take_warp(7, 2, "ROUTE_16", approach=((-1, 0, "right"),))
+    take_warp(24, 10, "ROUTE_16_GATE_1F_G1", approach=((1, 0, "left"),))
+    v.shot("r1_route16_gate")
+    take_warp(0, 8, "ROUTE_16", approach=((1, 0, "left"),))
+    need(where()[1] <= 17, f"through the bike-check gate (have a Bicycle), at {where()}")
+    map_trainers("Route16Gen1")
+    go_edge("S", "ROUTE_17", prefer_x=10)
+    state = s2.M(v.addr("wPlayerState"))
+    need(state == 1, f"Cycling Road puts the player on the bike (state {state})")
+    v.tick(30)
+    v.shot("r1_cycling_road")
+    need(not follower_present_quiet(), "Pikachu is in its ball while biking")
+    map_trainers("Route17Gen1")
+    go_edge("S", "ROUTE_18", prefer_x=10)
+    take_warp(33, 8, "ROUTE_18_GATE_1F_G1", approach=((-1, 0, "right"),))
+    follower_present("route 18 gate (walking again)")
+    take_warp(7, 4, "ROUTE_18", approach=((-1, 0, "right"),))
+    map_trainers("Route18Gen1")
+    go_edge("E", "FUCHSIA_CITY")
+    follower_present("fuchsia")
+    v.shot("r1_fuchsia_arrive")
+    enter_door(19, 27, "FUCHSIA_POKECENTER_1F")
+    heal_at_center("FUCHSIA_POKECENTER_1F", "FUCHSIA_CITY")
+    save("s42_fuchsia")
+
+
+def gym_leader(x, y, const, flag, tag):
+    """A gym leader is a script object; fight_trainer's rewind-on-loss and Yellow party check fit."""
+    s2.use_healing_items(0.9)
+    fight_trainer(x, y, const, flag, tag)
+    mash_text(tag=tag)
+    v.tick(60)
+    mash_text(tag=tag)
+
+
+def seg12_safari():
+    """Safari Zone (¥500): Center -> East -> North -> West: Gold Teeth, the secret house (HM03 Surf);
+    back to Fuchsia: the Warden (HM04 Strength); teach Surf to Squirtle."""
+    load("s42_fuchsia")
+    enter_door(18, 3, "SAFARI_ZONE_GATE_G1")
+    v.shot("r1_safari_gate")
+    need(answer_yes_at(6, 2, "safari entry"), "safari: pay question")
+    mash_text(tag="safari entry")
+    need(p1.event_set("EVENT_SAFARI_PAID_G1"), "paid the Safari Zone entry")
+    take_warp(3, 0, "SAFARI_ZONE_CENTER_G1", approach=((0, 1, "up"),))
+    v.shot("r1_safari_center")
+    take_warp(29, 10, "SAFARI_ZONE_EAST_G1", approach=((-1, 0, "right"),))
+    take_warp(0, 4, "SAFARI_ZONE_NORTH_G1", approach=((1, 0, "left"),))
+    take_warp(2, 35, "SAFARI_ZONE_WEST_G1", approach=((0, -1, "down"),))
+    v.shot("r1_safari_west")
+    interact(19, 7, tag="gold teeth")
+    mash_text(tag="gold teeth")
+    need(p1.event_set("EVENT_GOT_GOLD_TEETH_G1"), "found the Gold Teeth")
+    enter_door(3, 3, "SAFARI_ZONE_SECRET_HOUSE_G1")
+    interact(3, 3, tag="secret house")
+    mash_text(tag="secret house")
+    need(p1.event_set("EVENT_GOT_HM03_G1"), "got HM03 (Surf)")
+    v.shot("r1_hm03_surf")
+    exit_bottom("SAFARI_ZONE_WEST_G1", xs=(2, 3))
+    take_warp(29, 22, "SAFARI_ZONE_CENTER_G1", approach=((-1, 0, "right"),))
+    take_warp(14, 25, "SAFARI_ZONE_GATE_G1", approach=((0, -1, "down"),))
+    exit_bottom("FUCHSIA_CITY", xs=(3, 4))
+    need(not p1.event_set("EVENT_SAFARI_PAID_G1"), "leaving the gate ends the Safari Game")
+    enter_door(27, 27, "SAFARI_ZONE_WARDENS_HOME")
+    interact(2, 4, tag="warden")
+    mash_text(tag="warden")
+    need(p1.event_set("EVENT_GOT_HM04_G1"), "the Warden gave HM04 (Strength)")
+    v.shot("r1_hm04_strength")
+    exit_bottom("FUCHSIA_CITY", xs=(2, 3))
+    sp = party_species()
+    sq = next((sp.index(species_id(n)) for n in ("BLASTOISE", "WARTORTLE", "SQUIRTLE") if species_id(n) in sp), None)
+    need(sq is not None, f"a Squirtle line in the party for Surf {sp}")
+    teach_hm("衝浪", 57, sq, "teach_surf")      # SURF = $39
+    enter_door(19, 27, "FUCHSIA_POKECENTER_1F")
+    heal_at_center("FUCHSIA_POKECENTER_1F", "FUCHSIA_CITY")
+    save("s43_safari")
+
+
+def seg12_koga():
+    """Fuchsia Gym (invisible walls): Yellow trainers, Koga -> Soul Badge, TM06."""
+    load("s43_safari")
+    enter_door(5, 27, "FUCHSIA_GYM")
+    v.shot("r1_fuchsia_gym")
+    follower_present("fuchsia gym")
+    map_trainers("FuchsiaGymGen1")
+    gym_leader(4, 10, "KOGA_GEN1", "EVENT_BEAT_KOGA_G1", "koga")
+    need(p1.event_set("EVENT_GOT_TM06_KOGA_G1"), "TM06 from Koga")
+    v.shot("r1_koga_badge")
+    exit_bottom("FUCHSIA_CITY", xs=(4, 5))
+    enter_door(19, 27, "FUCHSIA_POKECENTER_1F")
+    heal_at_center("FUCHSIA_POKECENTER_1F", "FUCHSIA_CITY")
+    save("s44_koga")
+
+
+def follower_present_quiet():
+    return _follower_struct()
+
+
+def _follower_struct():
+    lead = s2.M(v.addr("wObjectFollow_Follower"))
+    return lead not in (0xff, 0)
 
 if __name__ == "__main__":
     globals()[sys.argv[1]]()

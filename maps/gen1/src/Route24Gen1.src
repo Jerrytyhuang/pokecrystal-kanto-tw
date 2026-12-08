@@ -51,7 +51,7 @@ Route24G1DamianScript:
 	promptbutton
 	waitsfx
 	givepoke CHARMANDER, 10
-	iffalse .no
+	ifequal 2, .no ; givepoke: 0 party, 1 box, 2 no room
 	setevent EVENT_GOT_CHARMANDER_G1
 	closetext
 	end
