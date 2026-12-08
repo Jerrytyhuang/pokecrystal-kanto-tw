@@ -1196,9 +1196,13 @@ def ride_elevator(presses_down, dest, tag=None):
     for attempt in range(3):
         need(_to_panel(), f"elevator panel, at {where()}")
         v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
-        v.tick(60)
-        for _ in range(presses_down):
-            v.tap("down", 3, 10)
+        for _ in range(100):                    # wait for the floor list (B1F, B2F, B4F)
+            if p1.cursor_row()[0] is not None:
+                break
+            v.tick(4)
+        v.tick(20)
+        s2.menu_cursor_to(presses_down + 1)     # rows from the top; the cursor starts on this floor
+        log(f"elevator: cursor row {s2.M(v.addr('wMenuCursorY'))} for {dest}")
         v.tap("a", 4, 30)
         mash_text(tag="elevator")
         v.tick(200)
