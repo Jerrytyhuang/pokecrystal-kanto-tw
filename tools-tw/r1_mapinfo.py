@@ -44,3 +44,20 @@ if __name__ == "__main__":
     for lab in sys.argv[1:]:
         print(lab, "warps", warps(lab))
         print(lab, "trainers", trainers(lab))
+
+
+def reach(label, x, y, surf=False, cut=False):
+    """Tiles reachable on foot from (x, y) on a Gen 1 map (gen1_reach rules)."""
+    import gen1_reach, gen1_map
+    from mapdb import map_constants
+    const = next(l.split()[2] for l in (ROOT / "tools-tw/round1_maps.txt").read_text().splitlines()
+                 if not l.startswith("#") and len(l.split()) > 2 and l.split()[1] == label)
+    ts = next(v[1] for v in gen1_map.MAPS.values() if v[0] == label)
+    w = map_constants()[const][2]
+    return gen1_reach.reach(label, ts, w, x, y, surf=surf, cut=cut)[0]
+
+
+def reachable_trainers(label, x, y, surf=False, cut=False):
+    seen = reach(label, x, y, surf=surf, cut=cut)
+    return [t for t in trainers(label)
+            if any((t[0] + dx, t[1] + dy) in seen for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]

@@ -30,21 +30,26 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Pokecenters / Marts / ordinary houses: reuse Crystal interiors, era-1 events with zh-TW text.
 - Trainer parties: Yellow data, annotated, checked by the lint.
 
-## Segments (status)  (updated 2026-12-08 16:25 Asia/Taipei)
+## Segments (status)  (updated 2026-12-08 17:20 Asia/Taipei)
 1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — DONE; harness seg3/seg4.
 2. Route 5/6, Saffron gates, Vermilion, S.S. Anne (rival, HM01), Surge — DONE; harness seg5_*.
 3. Route 9/10, Rock Tunnel, Lavender — DONE; harness seg6_*.
 4. Route 7/8, Celadon (Game Corner, Hideout, Silph Scope), Erika — DONE; harness seg7-seg9.
 5. Pokémon Tower (Fuji), Routes 11-15, Snorlax (Route 12), Fuchsia (Safari, HM03 Surf, Gold Teeth ->
    HM04), Koga + rematch — DONE (2c45d1e). Diglett's Cave era-1 variant DONE (27183f0).
-   Routes 16-18 / Cycling Road / Route 16 Snorlax — IN PROGRESS. Harness segments — TODO.
+   Routes 16-18 / Cycling Road (forced bike) / Route 16 Snorlax / Fly house HM02 — DONE (0d70bd4).
+   Harness: seg11_celadon_drink, seg11_cycling_road, seg12_safari, seg12_koga, seg13_routes15_12 —
+   WRITTEN, being run.
 6. Saffron City, gate drinks, Silph Co 1F-11F (card keys, rival, Lapras, Jessie & James, Giovanni,
-   Master Ball), Sabrina + rematch — DONE (462ef06). Fighting Dojo — IN PROGRESS. Harness — TODO.
+   Master Ball), Sabrina + rematch — DONE (462ef06). Fighting Dojo — DONE (0d70bd4).
+   Harness: seg13_saffron_gate, seg14_silph_card_key, seg14_silph_giovanni, seg15_dojo_sabrina
+   (routes planned by tools-tw/silph_plan.py) — WRITTEN, being run.
 7. Route 21 (Pallet -> Cinnabar by Surf), Cinnabar Island, Pokémon Mansion 1F-B1F (switches, Secret
    Key), Cinnabar Gym (quiz gates, Blaine + rematch, TM38 Fire Blast), Lab fossil revival, Mart —
    DONE (2c56c18). Routes 19/20 + Seafoam 1F-B4F (boulders/holes, Articuno) — DONE (946dbc1, 2c45972).
    Harness — TODO.
-8. Follower Pikachu like Yellow — DONE (76ba72f, 28085da); map-specific emotions TODO.
+8. Follower Pikachu like Yellow — DONE (76ba72f, 28085da); map-specific emotions DONE (8c871da);
+   Pikachu goes into its ball while biking/surfing and comes back out walking (afc8264).
 9. Yellow Pikachu PCM voice samples — DONE.
 10. Own Pikachu base-120 battle stats — DONE (eb4bdf7).
 11. Gen 1 ledges on Gen 1 tilesets: jumped from the approach tile, not walkable (61b28cf). Before this
@@ -61,8 +66,8 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps (2026-12-08 16:25)
-- Content: Routes 16-18 + Cycling Road + Route 16 Snorlax; Fighting Dojo; Pikachu map-specific emotions.
+## Next steps (2026-12-08 17:20)
+- Content: done for round 1 (Routes 16-18, Dojo, emotions landed).
 - Harness: segments after seg10_tower (Snorlax, Routes 11-15, Fuchsia/Safari/Koga, Saffron/Silph/Sabrina,
   Route 21/Cinnabar/Mansion/Blaine) — TODO; chain into one power-on -> Blaine run, PyBoy + mGBA.
 - PyBoy full run r4 (/tmp/ktw_r4.gbc = 3d42257 build; /tmp/r4_pb.log; states /workspace/ktw-states-r4).
@@ -70,6 +75,10 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Final: patches, README, grid.
 
 ## Log
+- 17:20 Route 4 <-> Cerulean offset fix (1ccf693) verified: r5 passed seg4_cerulean. r5 then failed
+  seg4_nugget_bridge: gift scripts tested `givepoke` with iffalse, but givepoke returns 0 for "added to
+  party" (1 box, 2 no room) -> Damian said "release" while still giving Charmander. Fixed all gifts
+  (e7c617a). Bike Voucher -> Bicycle exchange added to seg6_to_route9. Fresh run r6 started.
 - 10:40 Started. Wrote this file.
 - 11:00 Seg 1: Mt. Moon done (TM12 -> Crystal TM12 Sweet Scent). Cerulean/Route 24/25/gym/trashed house
   (Gen 1 maps) + Melanie/Badge House/Pokecenter/Mart/Bill (Crystal interiors) + new Bike Shop id; Yellow

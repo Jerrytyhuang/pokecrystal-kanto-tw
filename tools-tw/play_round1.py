@@ -13,7 +13,9 @@ SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge",
             "seg5_route5_6", "seg5_vermilion", "seg5_ss_anne", "seg5_surge",
             "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender",
             "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika", "seg10_to_lavender", "seg10_tower",
-            "seg11_celadon_drink", "seg11_cycling_road", "seg12_safari", "seg12_koga"]
+            "seg11_celadon_drink", "seg11_cycling_road", "seg12_safari", "seg12_koga",
+            "seg13_routes15_12", "seg13_saffron_gate",
+            "seg14_silph_card_key", "seg14_silph_giovanni", "seg15_dojo_sabrina"]
 if SEG_ONLY:
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -58,6 +60,9 @@ def battles_since(n):
     return [(sz, sp, lv) for _, sz, sp, lv in STATS.get("trainer_log", [])[n:]]
 
 
+BYSTANDERS = []  # (const, flag) of the other trainers on the current map
+
+
 def fight_trainer(x, y, const, flag, tag):
     """Talk to / get spotted by a trainer; assert its party is Yellow's.  A lone Pikachu can
     lose to Rock/Ground parties after wild battles on the way, so a loss rewinds to the
@@ -81,8 +86,14 @@ def fight_trainer(x, y, const, flag, tag):
             s2.ALLOW_LOSS = False
         got = battles_since(n)
         if got:
-            need(got[0] == expect(const), f"{tag}: party {got[0]} is Yellow's {SPEC[const]} {expect(const)}")
-            log(f"{tag}: Yellow party ok {got[0]}")
+            other = [c for c, f in BYSTANDERS if c != const and p1.event_set(f) and expect(c) == got[0]]
+            if got[0] != expect(const) and other:
+                log(f"{tag}: {other[0]} spotted the player on the way: Yellow party ok {got[0]}")
+                if not p1.event_set(flag):
+                    continue
+            else:
+                need(got[0] == expect(const), f"{tag}: party {got[0]} is Yellow's {SPEC[const]} {expect(const)}")
+                log(f"{tag}: Yellow party ok {got[0]}")
         if p1.event_set(flag):
             return
         log(f"{tag}: not beaten yet (try {attempt}), at {where()}")
@@ -1306,8 +1317,14 @@ def item_qty(name):
     return int(any(s2.M(v.addr("wKeyItems") + i) == iid for i in range(min(n, 25))))
 
 
-def map_trainers(label, skip=()):
-    for x, y, const, flag in r1_mapinfo.trainers(label):
+def map_trainers(label, skip=(), only=None, order=None):
+    """Fight a map's Yellow trainers (those reachable from here unless `only` lists them)."""
+    BYSTANDERS[:] = [(c, f) for _, _, c, f in r1_mapinfo.trainers(label)]
+    k, x0, y0 = where()
+    ts = only if only is not None else r1_mapinfo.reachable_trainers(label, x0, y0)
+    if order:
+        ts = sorted(ts, key=order)
+    for x, y, const, flag in ts:
         if const in skip or p1.event_set(flag):
             continue
         s2.use_healing_items(0.5)
@@ -1428,14 +1445,14 @@ def seg11_cycling_road():
     v.shot("r1_route16_gate")
     take_warp(0, 8, "ROUTE_16", approach=((1, 0, "left"),))
     need(where()[1] <= 17, f"through the bike-check gate (have a Bicycle), at {where()}")
-    map_trainers("Route16Gen1")
+    map_trainers("Route16Gen1", order=lambda t: -t[0])
     go_edge("S", "ROUTE_17", prefer_x=10)
     state = s2.M(v.addr("wPlayerState"))
     need(state == 1, f"Cycling Road puts the player on the bike (state {state})")
     v.tick(30)
     v.shot("r1_cycling_road")
     need(not follower_present_quiet(), "Pikachu is in its ball while biking")
-    map_trainers("Route17Gen1")
+    map_trainers("Route17Gen1", order=lambda t: t[1])
     go_edge("S", "ROUTE_18", prefer_x=10)
     take_warp(33, 8, "ROUTE_18_GATE_1F_G1", approach=((-1, 0, "right"),))
     follower_present("route 18 gate (walking again)")
@@ -1515,6 +1532,216 @@ def seg12_koga():
     enter_door(19, 27, "FUCHSIA_POKECENTER_1F")
     heal_at_center("FUCHSIA_POKECENTER_1F", "FUCHSIA_CITY")
     save("s44_koga")
+
+
+def seg13_routes15_12():
+    """Fuchsia -> Route 15 (gate) -> Route 14 -> Route 13 -> Route 12 (Snorlax from the south,
+    the gate) -> Lavender."""
+    load("s44_koga")
+    go_edge("E", "ROUTE_15")
+    follower_present("route 15")
+    take_warp(7, 8, "ROUTE_15_GATE_1F_G1", approach=((-1, 0, "right"),))
+    take_warp(7, 4, "ROUTE_15", approach=((-1, 0, "right"),))
+    map_trainers("Route15Gen1", order=lambda t: t[0])
+    v.shot("r1_route15")
+    go_edge("E", "ROUTE_14")
+    map_trainers("Route14Gen1", order=lambda t: -t[1])
+    v.shot("r1_route14")
+    go_edge("E", "ROUTE_13")
+    map_trainers("Route13Gen1", order=lambda t: t[0])
+    v.shot("r1_route13")
+    go_edge("N", "ROUTE_12", prefer_x=50)
+    s2.use_healing_items(0.6)
+    map_trainers("Route12Gen1", order=lambda t: -t[1],
+                 only=[t for t in r1_mapinfo.trainers("Route12Gen1") if t[1] > 62])
+    v.shot("r1_route12_snorlax")
+    wild_script_battle(10, 62, "EVENT_BEAT_ROUTE12_SNORLAX_G1", "route12_snorlax")
+    map_trainers("Route12Gen1", order=lambda t: -t[1],
+                 only=[t for t in r1_mapinfo.trainers("Route12Gen1") if 21 < t[1] < 62])
+    take_warp(10, 21, "ROUTE_12_GATE_1F_G1", approach=((0, 1, "up"),))
+    v.shot("r1_route12_gate")
+    take_warp(4, 0, "ROUTE_12", approach=((0, 1, "up"),))
+    go_edge("N", "LAVENDER_TOWN", prefer_x=9)
+    follower_present("lavender (from route 12)")
+    enter_door(3, 5, "LAVENDER_POKECENTER_1F")
+    heal_at_center("LAVENDER_POKECENTER_1F", "LAVENDER_TOWN")
+    save("s45_route12")
+
+
+def seg13_saffron_gate():
+    """Lavender -> Route 8 -> the Saffron gate: the guard takes the Fresh Water -> Saffron City."""
+    load("s45_route12")
+    go_edge("W", "ROUTE_8")
+    take_warp(8, 9, "ROUTE_8_SAFFRON_GATE", approach=((1, 0, "left"),))
+    v.walk_to(6, 4, timeout_repath=6)
+    for _ in range(12):
+        if where()[1] <= 4:
+            break
+        v.hold("left", 6)
+        mash_text(tag="saffron gate guard")
+    need(p1.event_set("EVENT_GAVE_GUARD_DRINK_G1"), "gave the guard a drink")
+    v.shot("r1_saffron_gate_drink")
+    take_warp(0, 4, "ROUTE_8", approach=((1, 0, "left"),))
+    go_edge("W", "SAFFRON_CITY")
+    follower_present("saffron")
+    v.shot("r1_saffron_arrive")
+    enter_door(9, 29, "SAFFRON_POKECENTER_1F")
+    heal_at_center("SAFFRON_POKECENTER_1F", "SAFFRON_CITY")
+    save("s46_saffron")
+
+
+# --- Silph Co / Saffron Gym: planned with silph_plan (stairs, pads, card-key doors) -------
+
+import silph_plan
+
+
+def cur_label():
+    return v.MAPS[where()[0]]["name"]
+
+
+def opened_doors():
+    out = set()
+    for lab in silph_plan.CONST2LAB.values():
+        if lab.startswith("SilphCo"):
+            for d, f in silph_plan.door_flags(lab).items():
+                if p1.event_set(f):
+                    out.add((lab, d))
+    return frozenset(out)
+
+
+def door_block():
+    """Closed card-key doors are walls for walk_to (the .blk has them open)."""
+    k = where()[0]
+    lab = cur_label()
+    closed = [t for d, ts in silph_plan.doors(lab).items() if (lab, d) not in opened_doors() for t in ts] \
+        if lab.startswith("SilphCo") else []
+    if v.MAPS[k].get("block") != closed:
+        v.MAPS[k]["block"] = closed
+        v.GRID_CACHE.pop(k, None)
+
+
+def floor_trainers():
+    """Fight the Yellow trainers reachable on this floor (doors as they are now)."""
+    lab = cur_label()
+    door_block()
+    seen, _ = silph_plan.floor_reach(lab, where()[1:], opened_doors())
+    ts = [t for t in r1_mapinfo.trainers(lab)
+          if any((t[0] + dx, t[1] + dy) in seen for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))]
+    if ts:
+        map_trainers(lab, only=ts)
+        door_block()
+
+
+def open_door(lab, script, stand, face):
+    flag = silph_plan.door_flags(lab)[script]
+    if p1.event_set(flag):
+        return
+    door_block()
+    need(v.walk_to(*stand, timeout_repath=8) and where()[1:] == stand, f"{lab}: to the door {script} at {stand}, at {where()}")
+    v.hold(face, 3); v.tick(8); v.tap("a", 4, 20)
+    mash_text(tag=f"{lab} door")
+    need(p1.event_set(flag), f"{lab}: Card Key opened {script}")
+    door_block()
+    v.shot(f"r1_{lab}_{script}_open")
+
+
+def planned_walk(goal_label, goal_xy, prefix="SilphCo", fight=True, card=False):
+    """Follow silph_plan.route from here to a tile next to goal_xy on goal_label."""
+    opened = silph_plan.all_doors() if card else opened_doors()
+    legs = silph_plan.route(cur_label(), where()[1:], goal_label, goal_xy, opened, prefix=prefix)
+    need(legs, f"route {cur_label()} {where()[1:]} -> {goal_label} {goal_xy}")
+    for lab, frm, to, drs, dest in legs:
+        need(cur_label() == lab, f"planned floor {lab}, at {cur_label()} {where()}")
+        door_block()
+        if fight:
+            floor_trainers()
+        for script, stand, face in drs or []:
+            open_door(lab, script, stand, face)
+        path = silph_plan.leg_path(lab, where()[1:], to, silph_plan.all_doors() if card else opened_doors())
+        need(path and len(path) >= 2, f"{lab}: path {where()[1:]} -> {to}")
+        if dest is None:
+            need(v.walk_to(*to, timeout_repath=8) and where()[1:] == to, f"{lab}: walk to {to}, at {where()}")
+            return
+        pre = path[-2]
+        dx, dy = pre[0] - to[0], pre[1] - to[1]
+        face = {(0, 1): "up", (0, -1): "down", (1, 0): "left", (-1, 0): "right"}[(dx, dy)]
+        wconst = next(w[2] for w in r1_mapinfo.warps(lab) if (w[0], w[1]) == to)
+        take_warp(to[0], to[1], wconst, approach=((dx, dy, face),))
+        v.shot(f"r1_{dest.lower()}")
+
+
+def seg14_silph_card_key():
+    """Silph Co: 1F -> 2F -> 3F -> (pad) 5F: the Card Key."""
+    load("s46_saffron")
+    enter_door(18, 21, "SILPH_CO_1F")
+    v.shot("r1_silph_1f")
+    planned_walk("SilphCo5FGen1", (21, 16))
+    interact(21, 16, tag="card key")
+    mash_text(tag="card key")
+    need(item_qty("CARD_KEY"), "got the Card Key")
+    v.shot("r1_card_key")
+    save("s47_card_key")
+
+
+def seg14_silph_giovanni():
+    """5F -> 3F (Card Key door, pad) -> 7F: the rival, Lapras; pad -> 11F: Jessie & James, Giovanni;
+    back down and out."""
+    load("s47_card_key")
+    planned_walk("SilphCo7FGen1", (5, 4), card=True, fight=False)
+    s2.use_healing_items(0.9)
+    def rival():
+        v.walk_to(4, 3, timeout_repath=6)
+        v.hold("left", 6)
+    scripted_battle(rival, "EVENT_BEAT_SILPH_RIVAL_G1", "RIVAL1_SILPH_G1", tag="silph rival")
+    v.shot("r1_silph_rival_after")
+    n0 = s2.M(v.addr("wPartyCount"))
+    interact(1, 5, tag="lapras worker")
+    mash_text(tag="lapras")
+    need(p1.event_set("EVENT_GOT_LAPRAS_SILPH_G1"), "got Lapras")
+    v.shot("r1_lapras")
+    planned_walk("SilphCo11FGen1", (6, 13), card=True, fight=False)
+    floor_trainers()
+    open_door("SilphCo11FGen1", "SilphCo11FG1Door1Script", (6, 14), "up")
+    s2.use_healing_items(0.9)
+    n = len(STATS.get("trainer_log", []))
+    def boss():
+        v.hold("up", 6)
+    scripted_battle(boss, "EVENT_BEAT_SILPH_GIOVANNI_G1", "JESSIE_JAMES_SILPH", tag="silph boss")
+    got = battles_since(n)
+    need(len(got) >= 2 and got[1] == expect("GIOVANNI_SILPH"), f"Silph Giovanni party {got}")
+    v.shot("r1_silph_giovanni_after")
+    planned_walk("SilphCo1FGen1", (10, 17), card=True, fight=False)
+    need(push_until_map("down", "SAFFRON_CITY", tries=4), f"leave Silph Co, at {where()}")
+    v.tick(60)
+    need(p1.event_set("EVENT_SAFFRON_ROCKETS_HIDDEN_G1"), "the Rockets left Saffron")
+    v.shot("r1_saffron_liberated")
+    enter_door(9, 29, "SAFFRON_POKECENTER_1F")
+    heal_at_center("SAFFRON_POKECENTER_1F", "SAFFRON_CITY")
+    save("s48_silph")
+
+
+def seg15_dojo_sabrina():
+    """Fighting Dojo (four Blackbelts, the Karate Master, Hitmonlee), Saffron Gym (pads), Sabrina."""
+    load("s48_silph")
+    enter_door(26, 3, "FIGHTING_DOJO")
+    v.shot("r1_dojo")
+    map_trainers("FightingDojoGen1", order=lambda t: -t[1])
+    gym_leader(5, 3, "BLACKBELT_T_DOJO_G1A", "EVENT_BEAT_DOJO_TRAINER_0_G1", "karate master")
+    v.shot("r1_dojo_master_after")
+    n0 = s2.M(v.addr("wPartyCount"))
+    need(answer_yes_at(4, 1, "hitmonlee ball"), "Hitmonlee ball question")
+    mash_text(tag="hitmonlee")
+    need(p1.event_set("EVENT_GOT_DOJO_POKEMON_G1"), "got Hitmonlee")
+    v.shot("r1_hitmonlee")
+    exit_bottom("SAFFRON_CITY", xs=(4, 5))
+    enter_door(9, 29, "SAFFRON_POKECENTER_1F")
+    heal_at_center("SAFFRON_POKECENTER_1F", "SAFFRON_CITY")
+    enter_door(34, 3, "SAFFRON_GYM")
+    v.shot("r1_saffron_gym")
+    planned_walk("SaffronGymGen1", (9, 8), prefix="SaffronGym")
+    gym_leader(9, 8, "SABRINA_GEN1", "EVENT_BEAT_SABRINA_G1", "sabrina")
+    v.shot("r1_sabrina_badge")
+    save("s49_sabrina")
 
 
 def follower_present_quiet():
