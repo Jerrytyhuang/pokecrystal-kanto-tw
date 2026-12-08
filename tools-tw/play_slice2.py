@@ -1157,6 +1157,28 @@ def buy_items(clerk_xy, name, qty, index=None):
     need(money() < m0, "mart: money spent")
 
 
+def _bag_cursor_to_item(item_id, name):
+    """Items pocket, cursor on item_id by its list index (the screen decoder can't read every
+    4-glyph name, e.g. 厲害傷藥)."""
+    for _ in range(6):
+        if M(A("wCurPocket")) == 0:
+            break
+        v.tap("right", 4, 30); p1.settle(10)
+    need(M(A("wCurPocket")) == 0, f"bag: items pocket for {name}")
+    ids = [i for i, _n in p1.bag_pocket(v.addr("wNumItems"))]
+    need(item_id in ids, f"bag: {name} in the items pocket {ids}")
+    idx = ids.index(item_id)
+    sel = lambda: M(A("wItemsPocketCursor")) + M(A("wItemsPocketScrollPosition"))
+    for _ in range(len(ids) + 4):
+        v.tap("up", 3, 10)
+    p1.settle(10)
+    top = sel()
+    for _ in range(idx):
+        v.tap("down", 3, 10)
+    p1.settle(10)
+    need(sel() - top == idx, f"bag cursor on {name} (index {sel() - top}, want {idx})")
+
+
 def use_healing_items(frac=0.6, max_uses=6):
     """While the lead's HP < frac, use (Super) Potions from the bag through the menus."""
     used = 0
@@ -1189,13 +1211,7 @@ def use_healing_items(frac=0.6, max_uses=6):
             break
         need(p1.menu_select("背包"), "start menu: pack")
         p1.settle(30)
-        for _ in range(6):
-            if _row_with_item(name) is not None:
-                break
-            v.tap("right", 4, 30); p1.settle(10)
-        ty = _row_with_item(name)
-        need(ty is not None, f"bag: {name}")
-        need(_cursor_to_row(ty), f"bag cursor on {name}")
+        _bag_cursor_to_item(pick, name)
         v.tap("a", 4, 30); p1.settle(10)
         need(p1.menu_select("使用"), "bag: use")
         p1.settle(40)
