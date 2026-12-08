@@ -1727,7 +1727,11 @@ def seg12_koga():
     gym_leader(4, 10, "KOGA_GEN1", "EVENT_BEAT_KOGA_G1", "koga")
     need(p1.event_set("EVENT_GOT_TM06_KOGA_G1"), "TM06 from Koga")
     v.shot("r1_koga_badge")
-    exit_bottom("FUCHSIA_CITY", xs=(4, 5))
+    for _ in range(10):           # Koga's rematch question is declined (B) by handle_yes_no
+        if p1.script_idle():
+            break
+        v.tap("b", 3, 20)
+    take_warp(4, 17, "FUCHSIA_CITY", approach=((0, -1, "down"),))    # the gym is 18 rows tall
     enter_door(19, 27, "FUCHSIA_POKECENTER_1F")
     heal_at_center("FUCHSIA_POKECENTER_1F", "FUCHSIA_CITY")
     save("s44_koga")
