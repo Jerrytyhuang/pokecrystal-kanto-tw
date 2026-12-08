@@ -300,6 +300,8 @@ def heal_cerulean(back_to=None):
             p1.walk_off_robust("W", tries=6)
         elif m == key("ROUTE_24"):
             p1.walk_off_robust("S", tries=6)
+        elif m == key("CERULEAN_GYM"):
+            take_warp(4, 13, "CERULEAN_CITY", approach=((0, -1, "down"),))
         else:
             v.fail(f"heal_cerulean from {where()}")
         v.tick(40)
@@ -490,7 +492,13 @@ def seg5_route5_6():
     """Cerulean -> Route 5 -> Underground Path -> Route 6 (six Yellow trainers) -> Vermilion."""
     load("s25_misty")
     heal_cerulean(None)
-    v.walk_to(20, 30, timeout_repath=8)
+    # Gen 1 Cerulean: the south exit is walled off from the town (ledges, the Cut tree);
+    # the way to Route 5 is through the trashed house and out of its back wall
+    enter_door(27, 11, "CERULEAN_POLICE_STATION")
+    take_warp(3, 0, "CERULEAN_CITY", approach=((0, 1, "up"),))
+    # skirt the ledge row (a long hold on a ledge tile jumps it back into the town)
+    for wp in ((36, 18), (36, 22), (20, 30)):
+        need(v.walk_to(*wp, timeout_repath=8), f"Cerulean south {wp}, at {where()}")
     p1.walk_off_robust("S", prefer_x=20, tries=8)
     need(v.wait_map(*key("ROUTE_5"), timeout=300), f"route 5, at {v.loc()}")
     v.tick(40)
