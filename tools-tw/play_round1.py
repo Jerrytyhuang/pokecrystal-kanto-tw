@@ -1796,7 +1796,9 @@ def seg13_routes15_12():
     _route15_east()
     go_edge("E", "ROUTE_14")
     s2.use_healing_items(0.75)
-    go_edge("E", "ROUTE_13", prefer_y=4)     # Route 13's west end is open on row 4 only
+    # Route 13's west end is open on row 4 only (other edge rows land on its fences)
+    need(v.walk_to(19, 4, timeout_repath=8) and where()[1:] == (19, 4), f"route 14 east exit, at {where()}")
+    need(push_until_map("right", "ROUTE_13", tries=6), f"route 14 -> 13, at {where()}")
     # the fence maze: the Cooltrainer at (12, 4) blocks the only corridor from the west end,
     # the Biker (10, 7) half a gap; the Bird Keeper (7, 13) is reached past both
     r13_first = {(12, 4): 0, (10, 7): 1, (7, 13): 2}
