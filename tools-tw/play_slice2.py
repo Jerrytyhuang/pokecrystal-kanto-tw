@@ -403,7 +403,10 @@ def fight_battle(timeout=40000, allow_loss=False):
                 continue
             _, hp, mhp, _, _ = party()
             want = (1, 1)
-            if not trainer and hp * 100 < mhp * 40 and not sw_state.get("no_run"):
+            ghost = GHOST in (M(A("wEnemyMonType1")), M(A("wEnemyMonType2")))
+            # wild ghosts (Tower): run at once, before Mean Look, and keep Thunderbolt PP for
+            # the channelers (Normal moves do nothing to them)
+            if not trainer and (hp * 100 < mhp * 40 or ghost) and not sw_state.get("no_run"):
                 want = (2, 2)               # RUN
                 STATS.setdefault("runs", 0)
                 STATS["runs"] += 1
