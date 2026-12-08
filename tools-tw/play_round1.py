@@ -1144,20 +1144,8 @@ def seg8_giovanni():
     spin_warp(25, 6, "ROCKET_HIDEOUT_B2F_G1", (25, 7), "up", "hideout b3f -> b2f")
     spin_warp(24, 19, "ROCKET_HIDEOUT_ELEVATOR_G1", (24, 18), "down", "hideout b2f -> elevator")
     v.shot("r1_hideout_elevator")
-    v.walk_to(1, 2, timeout_repath=6)
-    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
-    for _ in range(10):                      # floor menu: B1F, B2F, B4F -> pick the last
-        v.tick(20)
-        if s2.menu_open() if hasattr(s2, "menu_open") else False:
-            break
-    v.tap("down", 3, 10); v.tap("down", 3, 10); v.tap("a", 4, 30)
-    mash_text(tag="elevator")
-    v.tick(200)
-    v.walk_to(2, 2, timeout_repath=6)
-    need(push_until_map("up", "ROCKET_HIDEOUT_B4F_G1", tries=3) or push_until_map("down", "ROCKET_HIDEOUT_B4F_G1", tries=3),
-         f"elevator to B4F, at {where()}")
-    v.tick(40)
-    follower_present("hideout b4f elevator")
+    ride_elevator(2, "ROCKET_HIDEOUT_B4F_G1", tag="hideout b4f elevator")
+
     n = len(STATS.get("trainer_log", []))
     v.walk_to(24, 14, timeout_repath=6)
     for _ in range(200):
@@ -1192,21 +1180,43 @@ def seg8_giovanni():
 
 
 
-def ride_elevator(presses_down, dest):
-    """Inside the hideout elevator: read the panel, pick a floor, step out."""
-    v.walk_to(1, 2, timeout_repath=6)
-    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
-    v.tick(60)
-    for _ in range(presses_down):
-        v.tap("down", 3, 10)
-    v.tap("a", 4, 30)
-    mash_text(tag="elevator")
-    v.tick(200)
-    v.shot(f"r1_elevator_{dest.lower()}")
-    v.walk_to(2, 2, timeout_repath=6)
-    need(push_until_map("up", dest, tries=3), f"elevator to {dest}, at {where()}")
+def _to_panel():
+    """Stand on (1, 2) under the elevator panel; the follower can block the first path."""
+    for d in (None, "left", "up", "right", "down"):
+        if d:
+            v.hold(d, 16); v.tick(30)
+        v.walk_to(1, 2, timeout_repath=6)
+        if where()[1:] == (1, 2):
+            return True
+    return False
+
+
+def ride_elevator(presses_down, dest, tag=None):
+    """Inside the hideout elevator: read the panel, pick a floor, step out (retried)."""
+    for attempt in range(3):
+        need(_to_panel(), f"elevator panel, at {where()}")
+        v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+        v.tick(60)
+        for _ in range(presses_down):
+            v.tap("down", 3, 10)
+        v.tap("a", 4, 30)
+        mash_text(tag="elevator")
+        v.tick(200)
+        v.shot(f"r1_elevator_{dest.lower()}")
+        for d in (None, "right", "down"):
+            if d:
+                v.hold(d, 16); v.tick(30)
+            v.walk_to(2, 2, timeout_repath=6)
+            if where()[1:] == (2, 2):
+                break
+        if push_until_map("up", dest, tries=3):
+            break
+        log(f"elevator attempt {attempt}: still at {where()}")
+        if where()[0] != key("ROCKET_HIDEOUT_ELEVATOR_G1"):   # stepped out on the wrong floor
+            break
+    need(where()[0] == key(dest), f"elevator to {dest}, at {where()}")
     v.tick(40)
-    follower_present(f"elevator {dest}")
+    follower_present(tag or f"elevator {dest}")
 
 
 CELADON_GYM_TRAINERS = [
@@ -1362,7 +1372,7 @@ def seg10_tower():
     tower_floor("POKEMON_TOWER_3F_G1")
     take_warp(18, 9, "POKEMON_TOWER_4F_G1", approach=((-1, 0, "right"),))
     tower_floor("POKEMON_TOWER_4F_G1")
-    take_warp(3, 9, "POKEMON_TOWER_5F_G1", approach=((1, 0, "left"),))
+    take_warp(3, 9, "POKEMON_TOWER_5F_G1", approach=((0, -1, "down"), (1, 0, "left")))   # a grave east of the 4F stairs
     tower_floor("POKEMON_TOWER_5F_G1")
     v.walk_to(10, 8, timeout_repath=6)
     mash_text(tag="purified zone")
