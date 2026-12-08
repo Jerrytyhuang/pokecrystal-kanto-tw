@@ -260,6 +260,22 @@ def fight_battle(timeout=40000, allow_loss=False):
                     raise Fainted()
                 v.fail("our Pokemon fainted")
             return True
+        if screen_has("哪一隻") and _w16(A("wPartyMon1") + 0x22) == 0:
+            # the lead fainted with others in the party: a rewindable fight retries, else send in
+            # the first healthy one
+            if ALLOW_LOSS:
+                v.shot("fail_fainted")
+                raise Fainted()
+            n = M(A("wPartyCount"))
+            alive = [i for i in range(n) if _w16(A("wPartyMon1") + 0x30 * i + 0x22) > 0]
+            if not alive:
+                v.fail("whole party fainted")
+            log(f"  lead fainted: sending in party slot {alive[0] + 1}")
+            for _ in range(alive[0]):
+                v.tap("down", 3, 10)
+            v.tap("a", 3, 30)
+            v.tap("a", 3, 30)
+            continue
         if p1.battle_menu_visible():
             pika_power_check()
             if STATS["battles"] == 1 and shots == 0:

@@ -208,10 +208,11 @@ def seg3_mtmoon():
             v.walk_to(*entry, timeout_repath=8)
             need(push_until_map("down", "ROUTE_3", tries=4), f"out of Mt. Moon, at {where()}")
             v.tick(40)
-            for _ in range(4):
+            for _ in range(4):   # Route 3 meets Pewter on row 9 only
                 if where()[0] == key("PEWTER_CITY"):
                     break
-                p1.walk_off_robust("W", tries=8)
+                v.walk_to(0, 9, timeout_repath=10)
+                push_until_map("left", "PEWTER_CITY", tries=4)
                 v.tick(40)
             need(where()[0] == key("PEWTER_CITY"), f"back in Pewter, at {where()}")
             enter_door(13, 25, "PEWTER_POKECENTER_1F")
