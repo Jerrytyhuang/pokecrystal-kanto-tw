@@ -30,19 +30,20 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
 - Pokecenters / Marts / ordinary houses: reuse Crystal interiors, era-1 events with zh-TW text.
 - Trainer parties: Yellow data, annotated, checked by the lint.
 
-## Segments (status)  (updated 14:28 Asia/Taipei)
+## Segments (status)  (updated 2026-12-08 16:25 Asia/Taipei)
 1. Mt. Moon, Route 3/4, Cerulean, Route 24/25, Bill, Misty, Route 22 rival — DONE; harness seg3/seg4.
 2. Route 5/6, Saffron gates, Vermilion, S.S. Anne (rival, HM01), Surge — DONE; harness seg5_*.
 3. Route 9/10, Rock Tunnel, Lavender — DONE; harness seg6_*.
 4. Route 7/8, Celadon (Game Corner, Hideout, Silph Scope), Erika — DONE; harness seg7-seg9.
 5. Pokémon Tower (Fuji), Routes 11-15, Snorlax (Route 12), Fuchsia (Safari, HM03 Surf, Gold Teeth ->
-   HM04), Koga + rematch — DONE (2c45d1e). Routes 16-18 / Cycling Road / Route 16 Snorlax — TODO
-   (not on the critical path: Fuchsia is reached via Routes 12-15). Harness segments — TODO.
+   HM04), Koga + rematch — DONE (2c45d1e). Diglett's Cave era-1 variant DONE (27183f0).
+   Routes 16-18 / Cycling Road / Route 16 Snorlax — IN PROGRESS. Harness segments — TODO.
 6. Saffron City, gate drinks, Silph Co 1F-11F (card keys, rival, Lapras, Jessie & James, Giovanni,
-   Master Ball), Sabrina + rematch — DONE (462ef06). Fighting Dojo — TODO. Harness — TODO.
+   Master Ball), Sabrina + rematch — DONE (462ef06). Fighting Dojo — IN PROGRESS. Harness — TODO.
 7. Route 21 (Pallet -> Cinnabar by Surf), Cinnabar Island, Pokémon Mansion 1F-B1F (switches, Secret
    Key), Cinnabar Gym (quiz gates, Blaine + rematch, TM38 Fire Blast), Lab fossil revival, Mart —
-   DONE (2c56c18). Routes 19/20, Seafoam — TODO (optional path). Harness — TODO.
+   DONE (2c56c18). Routes 19/20 + Seafoam 1F-B4F (boulders/holes, Articuno) — DONE (946dbc1, 2c45972).
+   Harness — TODO.
 8. Follower Pikachu like Yellow — DONE (76ba72f, 28085da); map-specific emotions TODO.
 9. Yellow Pikachu PCM voice samples — DONE.
 10. Own Pikachu base-120 battle stats — DONE (eb4bdf7).
@@ -60,12 +61,13 @@ Base commit: f412984 (Pewter + Yellow Route 3/4 + Mt. Moon without Silver, ALL_O
   scene IDs (wMobileTradeRoomSceneID / wMobileBattleRoomSceneID; unreachable without a Mobile Adapter).
 - Harness: `tools-tw/play_round1.py` (SEGMENTS list; checkpoints s20c.. s25_misty).
 
-## Next steps
-- Full runs on /workspace/ktw-work/r1m.gbc: PyBoy /tmp/r1m_pb.log (states /workspace/ktw-states-r1m).
-  Resume with KTW_FROM=<segment>.
-- Harness seg5_route5_6 / seg5_vermilion / seg5_ss_anne written, untested; seg5_surge TODO (teach Cut
-  through the TM/HM pocket, Cut the tree, trash cans, Surge).
-- Segment 3 (Routes 9/10, Rock Tunnel, Lavender) onward.
+## Next steps (2026-12-08 16:25)
+- Content: Routes 16-18 + Cycling Road + Route 16 Snorlax; Fighting Dojo; Pikachu map-specific emotions.
+- Harness: segments after seg10_tower (Snorlax, Routes 11-15, Fuchsia/Safari/Koga, Saffron/Silph/Sabrina,
+  Route 21/Cinnabar/Mansion/Blaine) — TODO; chain into one power-on -> Blaine run, PyBoy + mGBA.
+- PyBoy full run r4 (/tmp/ktw_r4.gbc = 3d42257 build; /tmp/r4_pb.log; states /workspace/ktw-states-r4).
+- Debug teleport helpers (tools-tw/debug_tp.py) must never be used by verification runs.
+- Final: patches, README, grid.
 
 ## Log
 - 10:40 Started. Wrote this file.
