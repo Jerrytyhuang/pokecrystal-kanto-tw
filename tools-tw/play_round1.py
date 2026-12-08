@@ -14,7 +14,7 @@ SEGMENTS = ["seg3_mtmoon", "seg3_route4", "seg4_cerulean", "seg4_nugget_bridge",
             "seg6_to_route9", "seg6_route9", "seg6_rock_tunnel", "seg6_lavender",
             "seg7_route8", "seg7_celadon", "seg8_hideout", "seg8_giovanni", "seg9_erika", "seg10_to_lavender", "seg10_tower",
             "seg11_celadon_drink", "seg11_cycling_road", "seg12_safari", "seg12_koga",
-            "seg13_routes15_12", "seg13_saffron_gate",
+            "seg13_route15", "seg13_route14", "seg13_routes15_12", "seg13_saffron_gate",
             "seg14_silph_card_key", "seg14_silph_giovanni", "seg15_dojo_sabrina",
             "seg16_to_pallet", "seg16_route21", "seg17_mansion", "seg17_blaine"]
 if SEG_ONLY:
@@ -1737,9 +1737,27 @@ def seg12_koga():
     save("s44_koga")
 
 
-def seg13_routes15_12():
-    """Fuchsia -> Route 15 (gate) -> Route 14 -> Route 13 -> Route 12 (Snorlax from the south,
-    the gate) -> Lavender."""
+def _route15_east():
+    """Fuchsia -> Route 15 -> through the gate to its east part."""
+    go_edge("E", "ROUTE_15")
+    follower_present("route 15")
+    take_warp(7, 8, "ROUTE_15_GATE_1F_G1", approach=((-1, 0, "right"),))
+    take_warp(7, 4, "ROUTE_15", approach=((-1, 0, "right"),))
+
+
+def _route15_back_to_fuchsia_heal():
+    """Route 15 (east part) -> the gate -> Fuchsia Pokemon Center: Pikachu's PP doesn't last
+    four routes of trainers (there are no Ethers in the marts)."""
+    take_warp(14, 8, "ROUTE_15_GATE_1F_G1", approach=((1, 0, "left"),))
+    take_warp(0, 4, "ROUTE_15", approach=((1, 0, "left"),))
+    go_edge("W", "FUCHSIA_CITY")
+    follower_present("fuchsia (back from route 15)")
+    enter_door(19, 27, "FUCHSIA_POKECENTER_1F")
+    heal_at_center("FUCHSIA_POKECENTER_1F", "FUCHSIA_CITY")
+
+
+def seg13_route15():
+    """Fuchsia Mart (Hyper Potions) -> Route 15 trainers -> back to the Fuchsia Pokemon Center."""
     load("s44_koga")
     # Hyper Potions (3rd in Yellow's Fuchsia stock): four routes of trainers (15, 14, 13, 12)
     # and no Pokemon Center until Lavender
@@ -1752,15 +1770,32 @@ def seg13_routes15_12():
         got = dict(p1.bag_pocket(v.addr("wNumItems"))).get(0x10, 0) - hp0
         need(got > 0, f"fuchsia mart: hyper potions bought ({got})")
         exit_bottom("FUCHSIA_CITY")
-    go_edge("E", "ROUTE_15")
-    follower_present("route 15")
-    take_warp(7, 8, "ROUTE_15_GATE_1F_G1", approach=((-1, 0, "right"),))
-    take_warp(7, 4, "ROUTE_15", approach=((-1, 0, "right"),))
+    _route15_east()
     map_trainers("Route15Gen1", order=lambda t: t[0])
     v.shot("r1_route15")
+    _route15_back_to_fuchsia_heal()
+    save("s44b_route15")
+
+
+def seg13_route14():
+    """Fuchsia -> Route 15 -> Route 14 trainers -> back to the Fuchsia Pokemon Center."""
+    load("s44b_route15")
+    _route15_east()
     go_edge("E", "ROUTE_14")
     map_trainers("Route14Gen1", order=lambda t: -t[1])
     v.shot("r1_route14")
+    go_edge("W", "ROUTE_15")
+    _route15_back_to_fuchsia_heal()
+    save("s44c_route14")
+
+
+def seg13_routes15_12():
+    """Fuchsia -> Route 15 -> Route 14 -> Route 13 -> Route 12 (Snorlax from the south,
+    the gate) -> Lavender."""
+    load("s44c_route14")
+    _route15_east()
+    go_edge("E", "ROUTE_14")
+    s2.use_healing_items(0.75)
     go_edge("E", "ROUTE_13")
     # the fence maze: the Cooltrainer at (12, 4) blocks the only corridor from the west end,
     # the Biker (10, 7) half a gap; the Bird Keeper (7, 13) is reached past both
