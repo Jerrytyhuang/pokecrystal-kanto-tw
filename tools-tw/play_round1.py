@@ -1476,14 +1476,16 @@ def map_trainers(label, skip=(), only=None, order=None, downhill=False):
     """Fight a map's Yellow trainers (those reachable from here unless `only` lists them)."""
     BYSTANDERS[:] = [(c, f) for _, _, c, f in r1_mapinfo.trainers(label)]
     k, x0, y0 = where()
+    if downhill:
+        # Cycling Road slopes down: chasing a trainer can slide the player past the next one,
+        # so the road is ridden straight down and only the trainers that spot the player fight
+        log(f"{label}: downhill, trainers fought only when they spot the player")
+        return
     ts = only if only is not None else r1_mapinfo.reachable_trainers(label, x0, y0)
     if order:
         ts = sorted(ts, key=order)
     for x, y, const, flag in ts:
         if const in skip or p1.event_set(flag):
-            continue
-        if downhill and y <= where()[2]:   # Cycling Road slopes down: no way back up to it
-            log(f"{label} {const} at ({x}, {y}): already passed on the downhill, skipped")
             continue
         s2.use_healing_items(0.5)
         fight_trainer(x, y, const, flag, f"{label} {const}")
