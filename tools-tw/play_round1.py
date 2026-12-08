@@ -785,6 +785,8 @@ R9_TRAINERS = [  # west to east
 def seg6_route9():
     """Route 9: nine Yellow trainers, TM30; Route 10 north: picnicker, Pokecenter."""
     load("s30_route9")
+    if ram_refresh()[8][5] == "CUT_TREE":   # Yellow's Route 9 mouth has its own Cut tree
+        cut_tree(5, 8, "route9 cut tree")
     interact(25, 7, tag="route9 sign")
     for x, y, const, flag in R9_TRAINERS:
         if p1.event_set(flag):
