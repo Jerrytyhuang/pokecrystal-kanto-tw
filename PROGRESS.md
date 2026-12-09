@@ -1,4 +1,19 @@
-# TEST BUILD (2026-12-09 23:50 Asia/Taipei) - for play-testing, NOT the verified M2 release
+# M2 RELEASE (2026-12-10 01:20 Asia/Taipei): round 1 to the Kanto Hall of Fame - DONE
+- ROM code = 915d69d (same ROM as the 23:50 test build); patched ROM SHA1 852061389db9fec1349086cd297a87071e1ed9de
+- patches/pokecrystal-kanto-tw.bps SHA1 04ccc7d2b1ff5fa04e14427255dbbb39a00c8ca8 (US Crystal v1.0)
+- patches/pokecrystal-kanto-tw.ips SHA1 39a33a28071fd7f9feab5503dd31a5c9716fa2d8 (v1.0 or v1.1)
+- Checked: BPS on v1.0, IPS on v1.0 and v1.1 -> 85206138...; regen.sh lints all OK; 2 MB MBC3+RTC, ROMX 71254 B free.
+- Full chains (real joypad, per-segment checkpoints, no teleports), ROM full31.gbc = 85206138...:
+  - PyBoy: boot -> HoF -> after_hof continue -> seg2_save -> seg2_continue ALL_OK 01:12 (resumed once at
+    seg21_victory_road after a harness fix: battle PACK open retry, 7651472).
+  - mGBA: boot -> ... ALL_OK 01:10 (resumed at seg19_grind_route23, seg22_bruno [7651472], seg23_champion
+    [3c3ce5d: start menu left open after a field item]); harness-only changes.
+- PKHeX.Core on both final.sav: SAV2 C, both checksums valid, opens. Legality: only the Fighting Dojo Hitmonlee
+  (L30, default moves Rolling Kick / Jump Kick) is flagged (Gen 2 Hitmonlee only from Tyrogue at L20+). Not fixed.
+- Trainer card Kanto page: 8th leader face (Giovanni) is a "?" tile; badges show. Not fixed.
+- README M2 section (zh-TW) + docs/img/round1_m2_overview_grid.png (mGBA full31 shots).
+
+# TEST BUILD (2026-12-09 23:50 Asia/Taipei) - same ROM as the M2 release above
 - NEWEST: ROM code = 915d69d; patched ROM SHA1 852061389db9fec1349086cd297a87071e1ed9de
 - patches/test/pokecrystal-kanto-tw-test-915d69d.bps  SHA1 04ccc7d2b1ff5fa04e14427255dbbb39a00c8ca8 (US Crystal v1.0)
 - patches/test/pokecrystal-kanto-tw-test-915d69d.ips  SHA1 39a33a28071fd7f9feab5503dd31a5c9716fa2d8 (v1.0 or v1.1)
