@@ -1,4 +1,10 @@
-# TEST BUILD (2026-12-09 22:25 Asia/Taipei) - for play-testing, NOT the verified M2 release
+# TEST BUILD (2026-12-09 22:40 Asia/Taipei) - for play-testing, NOT the verified M2 release
+- NEWEST: ROM code = 16ced06 (VR 2F switch fix c2e69d3 + VR 3F switch opens Yellow's block); patched ROM SHA1 a2fa91032cdd95bdbf6d140056ca6ecb41132f4b
+- patches/test/pokecrystal-kanto-tw-test-16ced06.bps  SHA1 9c83603243236f38e0be4b089ca4c83ef54db0b5 (US Crystal v1.0)
+- patches/test/pokecrystal-kanto-tw-test-16ced06.ips  SHA1 9f7f3f7b2e3575b0aa1656ef5d1e1bcf390c7480 (v1.0 or v1.1)
+- Checked: BPS on v1.0, IPS on v1.0 and v1.1 all give a2fa9103...; boots and plays in the PyBoy/mGBA full runs (full29).
+- Older test builds c2e69d3 / 6c6e33f below are superseded (6c6e33f: VR 2F switch never fires; c2e69d3: VR 3F switch opens the wrong block).
+## Superseded test build (22:25)
 - NEWEST: ROM code = c2e69d3 (Victory Road 2F/3F boulder switch fix); patched ROM SHA1 e95359d91b152ebaeb918ca9015cbd727b076a6d
 - patches/test/pokecrystal-kanto-tw-test-c2e69d3.bps  SHA1 fa0eb297a76764a8f91f3aab017e47a27e92e899 (US Crystal v1.0)
 - patches/test/pokecrystal-kanto-tw-test-c2e69d3.ips  SHA1 1c8df2b61e61bbefb7674aec5c28a8873abb6d38 (v1.0 or v1.1)
