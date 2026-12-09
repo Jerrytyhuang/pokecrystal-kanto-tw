@@ -1,3 +1,10 @@
+# TEST BUILD (2026-12-09 22:10 Asia/Taipei) - for play-testing, NOT the verified M2 release
+- ROM code = 6c6e33f (HEAD 7d4e804 adds only harness/docs); patched ROM SHA1 def5b3fc5a949821dc8266f94b5330944944c5bf
+- patches/test/pokecrystal-kanto-tw-test-6c6e33f.bps  SHA1 52c442f27f95ac04eded419e4894d1418d704dfc (US Crystal v1.0)
+- patches/test/pokecrystal-kanto-tw-test-6c6e33f.ips  SHA1 2887271c40711a65122c1e1d5b17ca913b1e830a (v1.0 or v1.1)
+- Checked: BPS on v1.0, IPS on v1.0 and v1.1 all give def5b3fc...; boots to the intro in mGBA and PyBoy.
+- Full PyBoy/mGBA runs on this ROM are still in progress (Victory Road and later not yet verified).
+
 # MILESTONE 2 (started 2026-12-09 15:20 Asia/Taipei): round 1 to the Kanto Hall of Fame
 Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from the parent brief):
 1. Viridian Gym + Giovanni (badge 8; Yellow unlock = 7 badges), Route 22 rival #2 (Yellow Rival2 7-9),
