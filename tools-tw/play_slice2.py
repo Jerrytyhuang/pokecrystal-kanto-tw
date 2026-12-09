@@ -338,6 +338,54 @@ def wanted_battler(state):
     return want
 
 
+BATTLE_ITEM = [None]   # hook: state -> item id to use on the active mon from the battle PACK, or None
+
+
+def battle_use_item(item, state):
+    """Battle menu -> PACK -> items pocket -> item -> USE -> the active mon."""
+    state["items_used"] = state.get("items_used", 0) + 1
+    cur = M(A("wCurBattleMon"))
+    hp0 = _w16(A("wBattleMonHP"))
+    for _ in range(6):
+        cy, cx = M(A("wMenuCursorY")), M(A("wMenuCursorX"))
+        if (cy, cx) == (2, 1):
+            break
+        if cy != 2:
+            v.tap("down", 3, 8)
+        else:
+            v.tap("left", 3, 8)
+    v.tap("a", 3, 30)
+    p1.settle(40)
+    ok = False
+    try:
+        _bag_cursor_to_item(item, f"item {item:#x}")
+        for _ in range(3):
+            v.tap("a", 4, 30); p1.settle(10)
+            if p1.menu_select("使用", max_moves=4):
+                ok = True
+                break
+    except SystemExit:
+        raise
+    if ok:
+        p1.settle(40)
+        menu_cursor_to(cur + 1)
+        v.tap("a", 4, 40)
+        for _ in range(40):
+            if _w16(A("wBattleMonHP")) > hp0 or not v.in_battle():
+                break
+            v.tap("a", 3, 12)
+    healed = _w16(A("wBattleMonHP"))
+    log(f"  battle item {item:#x} on slot {cur + 1}: HP {hp0} -> {healed} ({'ok' if healed > hp0 else 'FAILED'})")
+    if healed <= hp0:
+        state["item_fail"] = True
+        for _ in range(10):
+            if p1.battle_menu_visible() or not v.in_battle():
+                break
+            v.tap("b", 3, 16)
+    else:
+        STATS["battle_items"] = STATS.get("battle_items", 0) + 1
+
+
 def switch_to(slot, state):
     """Battle menu -> PKMN -> party slot -> SWITCH."""
     key = (M(A("wEnemyMonSpecies")), M(A("wEnemyMonLevel")), state.get("enemy_n", 0))
@@ -468,6 +516,10 @@ def fight_battle(timeout=40000, allow_loss=False):
             ws = wanted_battler(sw_state)
             if ws is not None:
                 switch_to(ws, sw_state)
+                continue
+            it = BATTLE_ITEM[0](sw_state) if BATTLE_ITEM[0] else None
+            if it is not None:
+                battle_use_item(it, sw_state)
                 continue
             _, hp, mhp, _, _ = party()
             if TEAM_MODE[0]:      # the mon that is fighting, not party slot 1

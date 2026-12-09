@@ -288,12 +288,28 @@ def faint_pick():
     return max(alive, key=lambda i: matchup(i, e, True)[0])
 
 
+def battle_item_wanted(state):
+    """Trainer battles: a fighter (L40+) under 30% HP gets a Full Restore / Max / Hyper Potion
+    from the battle PACK (at most 4 a battle) while the enemy mon still has a third of its HP."""
+    if M(A("wBattleMode")) != 2 or state.get("item_fail") or state.get("items_used", 0) >= 4:
+        return None
+    hp, mhp = W16(A("wBattleMonHP")), W16(A("wBattleMonMaxHP"))
+    if hp == 0 or hp * 100 >= mhp * 30 or M(A("wBattleMonLevel")) < 40:
+        return None
+    e = _enemy()
+    if e["hp"] * 3 < e["mhp"]:
+        return None
+    bag = bag_items()
+    return next((ITEM[n] for n in ("FULL_RESTORE", "MAX_POTION", "HYPER_POTION") if bag.get(ITEM[n])), None)
+
+
 def team_mode(on=True):
     s2.TEAM_MODE[0] = on
     if on:
         s2.choose_move = team_choose_move
         s2.wanted_battler = team_wanted
         s2.FAINT_PICK[0] = faint_pick
+        s2.BATTLE_ITEM[0] = battle_item_wanted
 
 
 team_mode(True)
