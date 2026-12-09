@@ -283,7 +283,11 @@ CmdQueue_StoneTable:
 	ld a, [hl]
 	call CheckPitTile
 	jr nz, .floor_switch
+	; HandleStoneQueue returns with bc = its saved ROM bank: keep the queue
+	; entry (bc) for the next boulder
+	push bc
 	call HandleStoneQueue
+	pop bc
 	jr c, .fall_down_hole
 	jr .next
 
@@ -291,9 +295,11 @@ CmdQueue_StoneTable:
 	; Kanto TW (Gen 1 Victory Road): a boulder that stops on a floor switch
 	; (a dummy warp listed in the stone table) runs the switch script once;
 	; it then stays there as a plain object so the script does not re-run
+	push bc
 	push de
 	call HandleStoneQueue
 	pop de
+	pop bc
 	jr nc, .next
 	ld hl, OBJECT_MOVEMENT_TYPE
 	add hl, de
