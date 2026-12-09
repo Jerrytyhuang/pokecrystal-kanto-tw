@@ -103,11 +103,13 @@ def use_item_on(item, slot, tag="item"):
     clean = 0
     for k in range(40):
         v.tap("b", 4, 16)
+        v.tick(12)            # the start menu can redraw a moment after the bag closes (mGBA)
         txt = "".join(p1.screen_text())
         clean = clean + 1 if (p1.script_idle() and not any(w in txt for w in words)) else 0
-        if k >= 3 and clean >= 2:
+        if k >= 3 and clean >= 4:
             break
     p1.settle(20)
+    need(not any(w in "".join(p1.screen_text()) for w in ("圖鑑", "關閉")), f"{tag}: start menu closed")
     log(f"{tag}: item {item:#x} on slot {slot + 1}: HP {before} -> {mon(slot)['hp']}/{mon(slot)['mhp']}")
     need(mon(slot)["hp"] > before, f"{tag}: item {item:#x} restored slot {slot + 1}")
 
