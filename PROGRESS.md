@@ -27,8 +27,19 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
   - Event flags: new ones live in the const_next gaps before 1000 and 1600 (tail had no room).
   - SPAWN_INDIGO_G1 (whiteout point during the E4); post-HoF continue -> Pallet unless Crystal's
     EVENT_BEAT_ELITE_FOUR (Johto hook stub: EVENT_KANTO_HALL_OF_FAME_G1).
-- TODO: harness segments seg18+ (Viridian Gym -> HoF -> continue), fix what the run finds, Seafoam check,
-  follower (c), translations (d), trainer pics (optional), fresh PyBoy + mGBA runs, patches, README, grid.
+- HARNESS (16:05): tools-tw/play_round1_m2.py (`--list`), segments seg18_cinnabar_prep .. seg23_champion.
+  Team battles: tools-tw/m2_ai.py (type chart + damage estimate from the built data), play_slice2
+  TEAM_MODE hooks (FAINT_PICK, whole-party loss, wild RUN uses the battler's HP, learn-move uses
+  wCurPartyMon). Plan: Cinnabar mart (Hyper Potion/Revive/Full Heal), Surf -> Lapras, Strength -> Squirtle,
+  Lapras leads; Route 23 grass grind (Lapras switch-trains with Pikachu, ~L42, ~10 min PyBoy);
+  Viridian Gym spinners (spin_interact), Giovanni + gap (b) check (farewell same visit, rematch asked on
+  the next visit); Route 22 rival #2; Route 23 badge rows; VR boulder BFS solver (plan_push / vr_reach).
+  Dev start state (NOT a verification run): /workspace/ktw-work/probe_m2_boot.py continues the r15
+  round1_blaine.sav on the new ROM into /workspace/ktw-dev-m2 (it blanks stale map objects in RAM).
+- FIXED by the harness so far: Route 23 follower drawn with the player's tiles (IndigoGroupSprites now
+  PIKACHU/OFFICER/SWIMMER_GUY/POKE_BALL; sprite_lists audits INDIGO); teach_hm party cursor.
+- TODO: run seg19 gym -> seg23 champion, fix what they find, Seafoam check, follower (c), translations (d),
+  fresh PyBoy + mGBA runs (run_slice2_full.sh must also run play_round1_m2.py --list), patches, README, grid.
 
 # Round 1 (era 1, Yellow) through Cinnabar — progress log
 

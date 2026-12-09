@@ -283,6 +283,7 @@ def team_mode(on=True):
 
 
 team_mode(True)
+s2.UNWANTED_MOVES |= {195, 240, 219, 109}   # Lapras: PERISH_SONG, RAIN_DANCE, SAFEGUARD, CONFUSE_RAY
 
 
 # --- segment 18: Cinnabar shopping, HMs, Lapras leads; Route 21 -> Pallet -> Viridian ----
@@ -470,6 +471,316 @@ def seg19_grind_route23():
     route23_to_viridian()
     v.shot("r1m2_grind_done")
     save("s56_grind")
+
+
+
+# --- Viridian Gym: spinner floor, eight trainers, Giovanni -------------------------------
+
+import spinner_path
+
+SIDES = ((0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left"))
+
+
+def spin_interact(tx, ty, tag="npc", depth=0):
+    """interact() for a spinner floor: reach a free side of (tx, ty) riding spinners."""
+    for attempt in range(4):
+        spin = r1.spinner_setup()
+        k, x, y = where()
+        g = v.map_grid(k)
+        ok = lambda a, b: (a, b) in spin or (0 <= b < len(g) and 0 <= a < len(g[0]) and g[b][a] in v.WALKABLE
+                                             and not v.is_warpish(g[b][a]))
+        for dx, dy, face in SIDES:
+            nb = (tx + dx, ty + dy)
+            if nb in spin or not ok(*nb):
+                continue
+            if nb != (x, y) and not spinner_path.solve(ok, spin, (x, y), nb):
+                continue
+            r1.spin_walk(*nb, tag)
+            if where()[1:] != nb:
+                break
+            v.hold(face, 3); v.tick(8)
+            v.tap("a", 4, 20)
+            r = mash_text(tag=tag)
+            if r == "yesno":
+                s2.handle_yes_no(tag); mash_text(tag=tag)
+            return True
+        if v.in_battle():
+            fight_battle()
+        mash_text(max_frames=300, tag=tag)
+    log(f"spin_interact {tx},{ty}: no side reachable (at {where()})")
+    return False
+
+
+def spin_exit(dest, xs=(16, 17)):
+    for x in xs:
+        try:
+            r1.spin_walk(x, 16, f"to the exit {x}")
+        except SystemExit:
+            raise
+        if where()[1:] == (x, 16):
+            break
+    need(push_until_map("down", dest, tries=4), f"leave to {dest}, at {where()}")
+    v.tick(40)
+
+
+def seg19_viridian_gym():
+    load("s56_grind")
+    enter_door(32, 7, "VIRIDIAN_GYM")
+    v.shot("r1m2_viridian_gym")
+    r1.spinner_setup()
+    orig = r1.interact
+    r1.interact = spin_interact
+    try:
+        ts = r1_mapinfo.trainers("ViridianGymGen1")
+        r1.BYSTANDERS[:] = [(c, f) for _, _, c, f in ts]
+        for _ in range(3):
+            for x, y, const, flag in ts:
+                if p1.event_set(flag):
+                    continue
+                heal_team(0.6, tag="vgym heal")
+                fight_trainer(x, y, const, flag, f"viridian gym {const}")
+            if all(p1.event_set(f) for *_, f in ts):
+                break
+        heal_team(0.95, tag="before giovanni")
+        gym_leader(2, 1, "GIOVANNI_GYM_G1", "EVENT_BEAT_GIOVANNI_GYM_G1", "giovanni")
+    finally:
+        r1.interact = orig
+    mash_text(tag="giovanni tm")
+    need(p1.event_set("EVENT_GOT_TM27_G1"), "TM27 from Giovanni")
+    need(p1.event_set("EVENT_GYM_LEADER_JUST_BEATEN_G1"), "Giovanni just beaten")
+    v.shot("r1m2_earth_badge")
+    # same visit: his farewell (no rematch question), then he leaves the gym
+    spin_interact(2, 1, tag="giovanni farewell")
+    for _ in range(40):
+        mash_text(max_frames=200, tag="giovanni farewell")
+        if p1.event_set("EVENT_GIOVANNI_LEFT_GYM_G1"):
+            break
+    need(p1.event_set("EVENT_GIOVANNI_LEFT_GYM_G1"), "Giovanni left the gym after his farewell")
+    v.shot("r1m2_giovanni_left")
+    spin_exit("VIRIDIAN_CITY")
+    # a later visit: he is back and offers the rematch (declined here)
+    enter_door(32, 7, "VIRIDIAN_GYM")
+    need(not p1.event_set("EVENT_GIOVANNI_LEFT_GYM_G1"), "Giovanni is back on the next visit")
+    s2.FORCE_YESNO[0] = "no"
+    asked = {}
+    orig_yn = s2.handle_yes_no
+    def yn(tag):
+        asked["txt"] = "".join(p1.screen_text())
+        orig_yn(tag)
+    s2.handle_yes_no = yn
+    try:
+        spin_interact(2, 1, tag="giovanni rematch ask")
+    finally:
+        s2.handle_yes_no = orig_yn
+        s2.FORCE_YESNO[0] = None
+    mash_text(tag="giovanni rematch no")
+    need("txt" in asked, "Giovanni offers a rematch on a later visit")
+    log(f"rematch offered on the later visit: {asked['txt'][-30:]}")
+    STATS["giovanni_rematch_offered"] = True
+    spin_exit("VIRIDIAN_CITY")
+    enter_door(23, 25, "VIRIDIAN_POKECENTER_1F")
+    heal_at_center("VIRIDIAN_POKECENTER_1F", "VIRIDIAN_CITY")
+    save("s57_giovanni")
+
+
+
+# --- segment 20: Route 22 rival (2nd), Route 23 badge checks -----------------------------
+
+def rival_variant():
+    if not p1.event_set("EVENT_RIVAL_LAB_WON_G1"):
+        return "V"
+    return "J" if p1.event_set("EVENT_ROUTE22_RIVAL1_WON_G1") else "F"
+
+
+def seg20_route22_rival():
+    load("s57_giovanni")
+    go_edge("W", "ROUTE_22")
+    heal_team(0.95, tag="before rival")
+    const = "RIVAL1_ROUTE22B_G1" + rival_variant()
+    def trigger():
+        walk_robust(31, 5, "route22 east of the rival")
+        v.step_dir(-1, 0)
+        v.step_dir(-1, 0)
+    r1.scripted_battle(trigger, "EVENT_BEAT_ROUTE22_RIVAL2_G1", const, tag=f"route22 rival 2 ({const})")
+    mash_text(tag="rival after")
+    v.shot("r1m2_route22_rival")
+    STATS["rival_variant"] = rival_variant()
+    go_edge("E", "VIRIDIAN_CITY")
+    enter_door(23, 25, "VIRIDIAN_POKECENTER_1F")
+    heal_at_center("VIRIDIAN_POKECENTER_1F", "VIRIDIAN_CITY")
+    save("s58_route22_rival")
+
+
+BADGE_ROWS = [(136, "CASCADE"), (119, "THUNDER"), (105, "RAINBOW"), (96, "SOUL"), (85, "MARSH"), (56, "VOLCANO"),
+              (35, "EARTH")]
+
+
+def seg20_route23():
+    """Through the gate and every badge check up Route 23 to Victory Road."""
+    load("s58_route22_rival")
+    viridian_to_route23()
+    route23_to_upper_land()
+    walk_robust(4, 32, "route23 to victory road")
+    for _, b in BADGE_ROWS:
+        need(p1.event_set(f"EVENT_PASSED_{b}BADGE_CHECK_G1"), f"passed the {b.title()} Badge check")
+    v.shot("r1m2_route23_top")
+    take_warp(4, 31, "VICTORY_ROAD_1F_G1", approach=((0, 1, "up"),))
+    v.shot("r1m2_vr1f")
+    save("s59_vr1f")
+
+
+# --- segment 21: Victory Road (Strength boulders onto floor switches) -----------------------
+
+SPRITE_BOULDER = 0x5a
+VR_TARGETS = {"VictoryRoad1FGen1": [(17, 13)], "VictoryRoad2FGen1": [(1, 16), (9, 16)],
+              "VictoryRoad3FGen1": [(3, 5), (23, 15)]}
+D4 = {"up": (0, -1), "down": (0, 1), "left": (-1, 0), "right": (1, 0)}
+
+
+def boulders():
+    out = []
+    base = A("wObjectStructs")
+    for i in range(1, 13):
+        o = base + i * 0x28
+        if M(o) == SPRITE_BOULDER:
+            out.append((M(o + 0x10) - 4, M(o + 0x11) - 4))
+    return out
+
+
+def _terrain():
+    k = where()[0]
+    g = s2._orig_grid(k)
+    walk = lambda x, y: 0 <= y < len(g) and 0 <= x < len(g[0]) and g[y][x] in v.WALKABLE and not v.is_warpish(g[y][x])
+    others = s2.live_npcs() - set(boulders())
+    return walk, others
+
+
+def plan_push(b, target, all_b):
+    """BFS over (player, boulder): fewest moves to put boulder b on target."""
+    from collections import deque
+    walk, others = _terrain()
+    fixed = set(all_b) - {b} | others
+    free = lambda x, y: walk(x, y) and (x, y) not in fixed
+    start = (where()[1], where()[2], b[0], b[1])
+    prev = {start: None}
+    q = deque([start])
+    while q:
+        st = q.popleft()
+        px, py, bx, by = st
+        if (bx, by) == target:
+            out = []
+            while prev[st] is not None:
+                st, act = prev[st]
+                out.append(act)
+            return out[::-1]
+        for d, (dx, dy) in D4.items():
+            nx, ny = px + dx, py + dy
+            if (nx, ny) == (bx, by):
+                tx, ty = bx + dx, by + dy
+                if (tx, ty) == target or free(tx, ty):
+                    ns = (px, py, tx, ty)     # Crystal: the boulder moves, the player stays
+                    if ns not in prev:
+                        prev[ns] = (st, ("push", d, (px, py)))
+                        q.append(ns)
+            elif free(nx, ny):
+                ns = (nx, ny, bx, by)
+                if ns not in prev:
+                    prev[ns] = (st, ("step", d, (nx, ny)))
+                    q.append(ns)
+    return None
+
+
+def strength_on(b, tag):
+    """Talk to the boulder: YES to Strength."""
+    for dx, dy, face in SIDES:
+        nb = (b[0] + dx, b[1] + dy)
+        if where()[1:] == nb or (v.walk_to(*nb, timeout_repath=6) and where()[1:] == nb):
+            v.hold(face, 3); v.tick(8)
+            v.tap("a", 4, 20)
+            r = mash_text(tag=tag)
+            if r == "yesno":
+                s2.handle_yes_no(tag); mash_text(tag=tag)
+            return True
+    return False
+
+
+def push_boulder_to(b, target, tag):
+    for attempt in range(40):
+        bs = boulders()
+        if target in bs and b not in bs or b == target:
+            return True
+        if b not in bs:
+            log(f"{tag}: boulder {b} gone (dropped?) boulders {bs}")
+            return True
+        acts = plan_push(b, target, bs)
+        need(acts is not None, f"{tag}: no push plan {b} -> {target} from {where()}")
+        # walk to the first push position, then push once and re-plan
+        i = next(k for k, a in enumerate(acts) if a[0] == "push")
+        pre = acts[i][2]
+        if where()[1:] != pre:
+            v.walk_to(*pre, timeout_repath=8)
+            if v.in_battle():
+                fight_battle()
+            mash_text(max_frames=200, tag=tag)
+            if where()[1:] != pre:
+                continue
+        if not STRENGTH.get(where()[0]):
+            strength_on(b, tag)
+            STRENGTH[where()[0]] = True
+            if where()[1:] != pre:
+                continue
+        d = acts[i][1]
+        v.hold(d, 20); v.tick(24)
+        mash_text(max_frames=200, tag=tag)
+        nb = (b[0] + D4[d][0], b[1] + D4[d][1])
+        bs2 = boulders()
+        if nb in bs2 and b not in bs2:
+            b = nb
+        elif b in bs2:
+            log(f"  {tag}: push {d} from {pre} did not move the boulder {b}; Strength again")
+            STRENGTH.pop(where()[0], None)
+        else:
+            b = nb
+    v.fail(f"{tag}: boulder not on {target}")
+
+
+STRENGTH = {}
+
+
+def vr_reach(goal, label, dest, tag):
+    """Fight the trainers in reach, push boulders onto switches until the goal warp is reachable."""
+    for rnd in range(8):
+        ram_refresh()
+        trainers_now(label)
+        ram_refresh()
+        k, x, y = where()
+        g = v.map_grid(k)
+        path = None
+        for dx, dy, face in SIDES:
+            nb = (goal[0] + dx, goal[1] + dy)
+            if 0 <= nb[1] < len(g) and 0 <= nb[0] < len(g[0]) and v.astar(g, (x, y), nb):
+                path = (dx, dy, face)
+                break
+        if path:
+            take_warp(goal[0], goal[1], dest, approach=(path,))
+            STRENGTH.clear()
+            return
+        bs = boulders()
+        best = None
+        for t in VR_TARGETS.get(label, []):
+            if t in bs:
+                continue
+            for b in bs:
+                if b in VR_TARGETS[label]:
+                    continue
+                acts = plan_push(b, t, bs)
+                if acts is not None and (best is None or len(acts) < len(best[2])):
+                    best = (b, t, acts)
+        need(best, f"{tag}: goal {goal} unreachable and no boulder can reach a switch (boulders {bs})")
+        log(f"{tag}: boulder {best[0]} -> switch {best[1]} ({len(best[2])} moves)")
+        push_boulder_to(best[0], best[1], tag)
+        v.shot(f"r1m2_{label}_switch_{rnd}")
+    v.fail(f"{tag}: {goal} still unreachable")
 
 
 if __name__ == "__main__":
