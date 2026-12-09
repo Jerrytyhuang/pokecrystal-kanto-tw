@@ -243,6 +243,112 @@ Rival1Group:
 	db 40, JOLTEON
 	db -1 ; end
 
+	; RIVAL1_TOWER_G1F (round 1)
+	; yellow Rival2Data 3
+	db "?@", TRAINERTYPE_NORMAL
+	db 25, FEAROW
+	db 23, MAGNEMITE
+	db 22, SHELLDER
+	db 20, SANDSHREW
+	db 25, EEVEE
+	db -1 ; end
+
+	; RIVAL1_TOWER_G1V (round 1)
+	; yellow Rival2Data 4
+	db "?@", TRAINERTYPE_NORMAL
+	db 25, FEAROW
+	db 23, VULPIX
+	db 22, MAGNEMITE
+	db 20, SANDSHREW
+	db 25, EEVEE
+	db -1 ; end
+
+	; RIVAL1_SILPH_G1F (round 1)
+	; yellow Rival2Data 6
+	db "?@", TRAINERTYPE_NORMAL
+	db 38, SANDSLASH
+	db 35, CLOYSTER
+	db 37, MAGNETON
+	db 35, KADABRA
+	db 40, FLAREON
+	db -1 ; end
+
+	; RIVAL1_SILPH_G1V (round 1)
+	; yellow Rival2Data 7
+	db "?@", TRAINERTYPE_NORMAL
+	db 38, SANDSLASH
+	db 35, MAGNETON
+	db 37, NINETALES
+	db 35, KADABRA
+	db 40, VAPOREON
+	db -1 ; end
+
+	; RIVAL1_ROUTE22B_G1J (round 1)
+	; yellow Rival2Data 8
+	db "?@", TRAINERTYPE_NORMAL
+	db 47, SANDSLASH
+	db 45, EXEGGCUTE
+	db 45, NINETALES
+	db 47, CLOYSTER
+	db 50, KADABRA
+	db 53, JOLTEON
+	db -1 ; end
+
+	; RIVAL1_ROUTE22B_G1F (round 1)
+	; yellow Rival2Data 9
+	db "?@", TRAINERTYPE_NORMAL
+	db 47, SANDSLASH
+	db 45, EXEGGCUTE
+	db 45, CLOYSTER
+	db 47, MAGNETON
+	db 50, KADABRA
+	db 53, FLAREON
+	db -1 ; end
+
+	; RIVAL1_ROUTE22B_G1V (round 1)
+	; yellow Rival2Data 10
+	db "?@", TRAINERTYPE_NORMAL
+	db 47, SANDSLASH
+	db 45, EXEGGCUTE
+	db 45, MAGNETON
+	db 47, NINETALES
+	db 50, KADABRA
+	db 53, VAPOREON
+	db -1 ; end
+
+	; RIVAL1_CHAMPION_G1J (round 1)
+	; yellow Rival3Data 1
+	db "?@", TRAINERTYPE_MOVES
+	db 61, SANDSLASH, SLASH, POISON_STING, EARTHQUAKE, FURY_SWIPES
+	db 59, ALAKAZAM, PSYBEAM, RECOVER, PSYCHIC_M, KINESIS
+	db 61, EXEGGUTOR, BARRAGE, HYPNOSIS, STOMP, LEECH_SEED
+	db 61, CLOYSTER, ICE_BEAM, CLAMP, AURORA_BEAM, SPIKE_CANNON
+	db 63, NINETALES, CONFUSE_RAY, TAIL_WHIP, QUICK_ATTACK, FIRE_SPIN
+	db 65, JOLTEON, PIN_MISSILE, THUNDER_WAVE, QUICK_ATTACK, THUNDER
+	db -1 ; end
+
+	; RIVAL1_CHAMPION_G1F (round 1)
+	; yellow Rival3Data 2
+	db "?@", TRAINERTYPE_MOVES
+	db 61, SANDSLASH, SLASH, POISON_STING, EARTHQUAKE, FURY_SWIPES
+	db 59, ALAKAZAM, PSYBEAM, RECOVER, PSYCHIC_M, KINESIS
+	db 61, EXEGGUTOR, BARRAGE, HYPNOSIS, STOMP, LEECH_SEED
+	db 61, MAGNETON, THUNDERBOLT, THUNDER_WAVE, SWIFT, SCREECH
+	db 63, CLOYSTER, ICE_BEAM, CLAMP, AURORA_BEAM, SPIKE_CANNON
+	db 65, FLAREON, FIRE_SPIN, REFLECT, QUICK_ATTACK, FLAMETHROWER
+	db -1 ; end
+
+	; RIVAL1_CHAMPION_G1V (round 1)
+	; yellow Rival3Data 3
+	db "?@", TRAINERTYPE_MOVES
+	db 61, SANDSLASH, SLASH, POISON_STING, EARTHQUAKE, FURY_SWIPES
+	db 59, ALAKAZAM, PSYBEAM, RECOVER, PSYCHIC_M, KINESIS
+	db 61, EXEGGUTOR, BARRAGE, HYPNOSIS, STOMP, LEECH_SEED
+	db 61, NINETALES, CONFUSE_RAY, TAIL_WHIP, QUICK_ATTACK, FIRE_SPIN
+	db 63, MAGNETON, THUNDERBOLT, THUNDER_WAVE, SWIFT, SCREECH
+	db 65, VAPOREON, AURORA_BEAM, MIST, QUICK_ATTACK, HYDRO_PUMP
+	db -1 ; end
+
 	; era1-gen end
 
 PokemonProfGroup:
@@ -256,6 +362,19 @@ WillGroup:
 	db 41, SLOWBRO,    CURSE, AMNESIA, BODY_SLAM, PSYCHIC_M
 	db 42, XATU,       QUICK_ATTACK, FUTURE_SIGHT, CONFUSE_RAY, PSYCHIC_M
 	db -1 ; end
+
+	; era1-gen begin
+	; LANCE_G1 (round 1)
+	; yellow LanceData 1
+	db "阿渡@", TRAINERTYPE_MOVES
+	db 58, GYARADOS, DRAGON_RAGE, LEER, HYDRO_PUMP, HYPER_BEAM
+	db 56, DRAGONAIR, THUNDER_WAVE, SLAM, THUNDERBOLT, HYPER_BEAM
+	db 56, DRAGONAIR, BUBBLEBEAM, WRAP, ICE_BEAM, HYPER_BEAM
+	db 60, AERODACTYL, WING_ATTACK, SWIFT, FLY, HYPER_BEAM
+	db 62, DRAGONITE, BLIZZARD, FIRE_BLAST, THUNDER, HYPER_BEAM
+	db -1 ; end
+
+	; era1-gen end
 
 PKMNTrainerGroup:
 	; CAL (1)
@@ -289,6 +408,19 @@ BrunoGroup:
 	db 46, MACHAMP,    ROCK_SLIDE, FORESIGHT, VITAL_THROW, CROSS_CHOP
 	db -1 ; end
 
+	; era1-gen begin
+	; BRUNO_G1 (round 1)
+	; yellow BrunoData 1
+	db "希巴@", TRAINERTYPE_MOVES
+	db 53, ONIX, ROCK_SLIDE, SCREECH, SLAM, DIG
+	db 55, HITMONCHAN, ICE_PUNCH, THUNDERPUNCH, FIRE_PUNCH, DOUBLE_TEAM
+	db 55, HITMONLEE, DOUBLE_KICK, MEGA_KICK, HI_JUMP_KICK, DOUBLE_TEAM
+	db 56, ONIX, ROCK_SLIDE, SCREECH, SLAM, EARTHQUAKE
+	db 58, MACHAMP, LEER, KARATE_CHOP, STRENGTH, SUBMISSION
+	db -1 ; end
+
+	; era1-gen end
+
 KarenGroup:
 	; KAREN (1)
 	db "KAREN@", TRAINERTYPE_MOVES
@@ -298,6 +430,29 @@ KarenGroup:
 	db 44, MURKROW,    QUICK_ATTACK, WHIRLWIND, PURSUIT, FAINT_ATTACK
 	db 47, HOUNDOOM,   ROAR, PURSUIT, FLAMETHROWER, CRUNCH
 	db -1 ; end
+
+	; era1-gen begin
+	; LORELEI_G1 (round 1)
+	; yellow LoreleiData 1
+	db "科拿@", TRAINERTYPE_MOVES
+	db 54, DEWGONG, BUBBLEBEAM, AURORA_BEAM, REST, TAKE_DOWN
+	db 53, CLOYSTER, SUPERSONIC, CLAMP, ICE_BEAM, SPIKE_CANNON
+	db 54, SLOWBRO, PSYCHIC_M, SURF, WITHDRAW, AMNESIA
+	db 56, JYNX, DOUBLESLAP, ICE_PUNCH, LOVELY_KISS, THRASH
+	db 56, LAPRAS, BODY_SLAM, CONFUSE_RAY, BLIZZARD, HYDRO_PUMP
+	db -1 ; end
+
+	; AGATHA_G1 (round 1)
+	; yellow AgathaData 1
+	db "菊子@", TRAINERTYPE_MOVES
+	db 56, GENGAR, CONFUSE_RAY, SUBSTITUTE, LICK, MEGA_DRAIN
+	db 56, GOLBAT, SUPERSONIC, TOXIC, WING_ATTACK, LEECH_LIFE
+	db 55, HAUNTER, CONFUSE_RAY, LICK, HYPNOSIS, DREAM_EATER
+	db 58, ARBOK, WRAP, GLARE, SCREECH, ACID
+	db 60, GENGAR, CONFUSE_RAY, PSYCHIC_M, HYPNOSIS, DREAM_EATER
+	db -1 ; end
+
+	; era1-gen end
 
 KogaGroup:
 	; KOGA (1)
@@ -1490,6 +1645,54 @@ CooltrainerMGroup:
 	db 37, DRAGONAIR,  WRAP, SURF, DRAGON_RAGE, SLAM
 	db -1 ; end
 
+	; era1-gen begin
+	; COOLTRAINERM_VGYM_G1A (round 1)
+	; yellow CooltrainerMData 9
+	db "阿哲@", TRAINERTYPE_NORMAL
+	db 39, SANDSLASH
+	db 39, DUGTRIO
+	db -1 ; end
+
+	; COOLTRAINERM_VGYM_G1E (round 1)
+	; yellow CooltrainerMData 10
+	db "阿翔@", TRAINERTYPE_NORMAL
+	db 43, RHYHORN
+	db -1 ; end
+
+	; COOLTRAINERM_VGYM_G1H (round 1)
+	; yellow CooltrainerMData 1
+	db "阿聖@", TRAINERTYPE_NORMAL
+	db 39, NIDORINO
+	db 39, NIDOKING
+	db -1 ; end
+
+	; COOLTRAINERM_VR1F_G1B (round 1)
+	; yellow CooltrainerMData 5
+	db "阿凱@", TRAINERTYPE_NORMAL
+	db 42, IVYSAUR
+	db 42, WARTORTLE
+	db 42, CHARMELEON
+	db 42, CHARIZARD
+	db -1 ; end
+
+	; COOLTRAINERM_VR3F_G1A (round 1)
+	; yellow CooltrainerMData 2
+	db "阿傑@", TRAINERTYPE_NORMAL
+	db 43, EXEGGUTOR
+	db 43, CLOYSTER
+	db 43, ARCANINE
+	db -1 ; end
+
+	; COOLTRAINERM_VR3F_G1C (round 1)
+	; yellow CooltrainerMData 3
+	db "阿峰@", TRAINERTYPE_NORMAL
+	db 43, KINGLER
+	db 43, TENTACRUEL
+	db 43, BLASTOISE
+	db -1 ; end
+
+	; era1-gen end
+
 CooltrainerFGroup:
 	; COOLTRAINERF (1)
 	db "GWEN@", TRAINERTYPE_NORMAL
@@ -1628,6 +1831,29 @@ CooltrainerFGroup:
 	db 24, WEEPINBELL
 	db 24, GLOOM
 	db 24, IVYSAUR
+	db -1 ; end
+
+	; COOLTRAINERF_VR1F_G1A (round 1)
+	; yellow CooltrainerFData 5
+	db "小萍@", TRAINERTYPE_NORMAL
+	db 44, PERSIAN
+	db 44, NINETALES
+	db -1 ; end
+
+	; COOLTRAINERF_VR3F_G1B (round 1)
+	; yellow CooltrainerFData 2
+	db "小晴@", TRAINERTYPE_NORMAL
+	db 43, BELLSPROUT
+	db 43, WEEPINBELL
+	db 43, VICTREEBEL
+	db -1 ; end
+
+	; COOLTRAINERF_VR3F_G1D (round 1)
+	; yellow CooltrainerFData 3
+	db "小雪@", TRAINERTYPE_NORMAL
+	db 43, PARASECT
+	db 43, DEWGONG
+	db 43, CHANSEY
 	db -1 ; end
 
 	; era1-gen end
@@ -1957,6 +2183,14 @@ PokemaniacGroup:
 	; yellow PokemaniacData 5
 	db "阿德@", TRAINERTYPE_NORMAL
 	db 25, SLOWPOKE
+	db -1 ; end
+
+	; POKEMANIAC_VR2F_G1D (round 1)
+	; yellow PokemaniacData 6
+	db "阿達@", TRAINERTYPE_NORMAL
+	db 40, CHARMELEON
+	db 40, LAPRAS
+	db 40, LICKITUNG
 	db -1 ; end
 
 	; era1-gen end
@@ -4495,6 +4729,21 @@ JugglerGroup:
 	db 29, MR__MIME
 	db -1 ; end
 
+	; JUGGLER_VR2F_G1B (round 1)
+	; yellow JugglerData 2
+	db "阿弘@", TRAINERTYPE_NORMAL
+	db 41, DROWZEE
+	db 41, HYPNO
+	db 41, KADABRA
+	db 41, KADABRA
+	db -1 ; end
+
+	; JUGGLER_VR2F_G1E (round 1)
+	; yellow JugglerData 5
+	db "阿義@", TRAINERTYPE_NORMAL
+	db 48, MR__MIME
+	db -1 ; end
+
 	; era1-gen end
 
 BlackbeltGroup:
@@ -4590,6 +4839,35 @@ BlackbeltGroup:
 	db 31, MACHOP
 	db 31, MANKEY
 	db 31, PRIMEAPE
+	db -1 ; end
+
+	; BLACKBELT_T_VGYM_G1B (round 1)
+	; yellow BlackbeltData 6
+	db "阿剛@", TRAINERTYPE_NORMAL
+	db 40, MACHOP
+	db 40, MACHOKE
+	db -1 ; end
+
+	; BLACKBELT_T_VGYM_G1D (round 1)
+	; yellow BlackbeltData 7
+	db "阿德@", TRAINERTYPE_NORMAL
+	db 43, MACHOKE
+	db -1 ; end
+
+	; BLACKBELT_T_VGYM_G1F (round 1)
+	; yellow BlackbeltData 8
+	db "阿武@", TRAINERTYPE_NORMAL
+	db 38, MACHOKE
+	db 38, MACHOP
+	db 38, MACHOKE
+	db -1 ; end
+
+	; BLACKBELT_T_VR2F_G1A (round 1)
+	; yellow BlackbeltData 9
+	db "阿山@", TRAINERTYPE_NORMAL
+	db 43, MACHOKE
+	db 43, MACHOP
+	db 43, MACHOKE
 	db -1 ; end
 
 	; era1-gen end
@@ -5714,6 +5992,26 @@ PokefanMGroup:
 	db 33, ARBOK
 	db -1 ; end
 
+	; POKEFANM_VGYM_G1C (round 1)
+	; yellow TamerData 3
+	db "阿龍@", TRAINERTYPE_NORMAL
+	db 43, RHYHORN
+	db -1 ; end
+
+	; POKEFANM_VGYM_G1G (round 1)
+	; yellow TamerData 4
+	db "阿虎@", TRAINERTYPE_NORMAL
+	db 39, ARBOK
+	db 39, TAUROS
+	db -1 ; end
+
+	; POKEFANM_VR2F_G1C (round 1)
+	; yellow TamerData 5
+	db "阿威@", TRAINERTYPE_NORMAL
+	db 44, PERSIAN
+	db 44, GOLDUCK
+	db -1 ; end
+
 	; era1-gen end
 
 KimonoGirlGroup:
@@ -5866,6 +6164,21 @@ BlueGroup:
 	db 58, EXEGGUTOR,  SUNNY_DAY, LEECH_SEED, EGG_BOMB, SOLARBEAM
 	db 58, ARCANINE,   ROAR, SWIFT, FLAMETHROWER, EXTREMESPEED
 	db -1 ; end
+
+INCLUDE "data/trainers/generated/giovanni_rematch.asm"
+
+	; era1-gen begin
+	; GIOVANNI_GYM_G1 (round 1)
+	; yellow GiovanniData 3
+	db "坂木@", TRAINERTYPE_MOVES
+	db 50, DUGTRIO, DIG, SAND_ATTACK, FISSURE, EARTHQUAKE
+	db 53, PERSIAN, SCREECH, DOUBLE_TEAM, FURY_SWIPES, SLASH
+	db 53, NIDOQUEEN, EARTHQUAKE, TAIL_WHIP, THUNDER, DOUBLE_KICK
+	db 55, NIDOKING, EARTHQUAKE, LEER, THUNDER, DOUBLE_KICK
+	db 55, RHYDON, ROCK_SLIDE, FURY_ATTACK, HORN_DRILL, EARTHQUAKE
+	db -1 ; end
+
+	; era1-gen end
 
 OfficerGroup:
 	; OFFICER (1)

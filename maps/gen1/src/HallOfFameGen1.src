@@ -1,0 +1,51 @@
+; HallOfFame -> HallOfFameGen1, Gen 1 layout (round 1). Oak's speech, then Crystal's Hall of Fame
+; record and credits. Continuing afterwards starts at Pallet Town (engine/menus/intro_menu.asm).
+	object_const_def
+	const HALLOFFAMEG1_OAK
+
+HallOfFameGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+HallOfFameG1Script:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	applymovement PLAYER, HallOfFameG1WalkInMovement
+	turnobject PLAYER, RIGHT
+	turnobject HALLOFFAMEG1_OAK, LEFT
+	opentext
+	writetext HallOfFameG1OakText
+	waitbutton
+	closetext
+	setevent EVENT_KANTO_HALL_OF_FAME_G1
+	special HealParty
+	halloffame
+.done
+	end
+
+HallOfFameG1WalkInMovement:
+	step UP
+	step UP
+	step UP
+	step UP
+	step_end
+
+T HallOfFameG1OakText: 大木：咳咳！/恭喜你，/<PLAYER>！|這一層是寶可夢的/殿堂！|寶可夢聯盟的/冠軍們會在這裡/留下他們的/光榮事蹟！|他們的寶可夢/也會被記錄在/殿堂裡！|<PLAYER>！/你為了成為新的/聯盟冠軍，/付出了很多努力！|恭喜你，<PLAYER>，/你和你的寶可夢/都進入殿堂了！
+
+;;TEXTS
+HallOfFameGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4,  7, CHAMPIONS_ROOM_G1, 3
+	warp_event  5,  7, CHAMPIONS_ROOM_G1, 4
+
+	def_coord_events
+	coord_event  4,  6, -1, HallOfFameG1Script
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  2, SPRITE_OAK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

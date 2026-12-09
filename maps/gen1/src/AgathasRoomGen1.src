@@ -1,0 +1,83 @@
+; AgathasRoom -> AgathasRoomGen1, Gen 1 layout (round 1). Stepping in walks the player up to Agatha; the way
+; back is closed ("Don't run away!"); beating Agatha opens the exit at the top (block (2,0)).
+	object_const_def
+	const AGATHAG1_AGATHA
+
+AgathasRoomGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, AgathaG1DoorCallback
+
+AgathaG1DoorCallback:
+	checkevent EVENT_BEAT_AGATHA_G1
+	iftrue .open
+	changeblock 4, 0, $3b
+	endcallback
+.open
+	changeblock 4, 0, $0e
+	endcallback
+
+AgathaG1EntranceScript:
+	readvar VAR_FACING
+	ifequal UP, .walk_in
+	opentext
+	writetext E4G1DontRunAwayText
+	waitbutton
+	closetext
+	applymovement PLAYER, E4G1StepUpMovement
+	end
+.walk_in
+	checkevent EVENT_AGATHA_DOOR_G1
+	iftrue .done
+	setevent EVENT_AGATHA_DOOR_G1
+	applymovement PLAYER, E4G1WalkInMovement
+.done
+	end
+
+AgathaG1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_AGATHA_G1
+	iftrue .beaten
+	writetext AgathaG1IntroText
+	waitbutton
+	closetext
+	winlosstext AgathaG1WinText, 0
+	loadtrainer KAREN, AGATHA_G1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_AGATHA_G1
+	playsound SFX_ENTER_DOOR
+	changeblock 4, 0, $0e
+	reloadmappart
+	opentext
+.beaten
+	writetext AgathaG1AfterText
+	waitbutton
+	closetext
+	end
+
+T AgathaG1IntroText: 我是四天王的/菊子！|大木對你/很感興趣呢，/孩子！|那個老糊塗/以前也是又強/又帥的！/不過那是幾十年/前的事了！|現在他只想/擺弄他的/寶可夢圖鑑！/他錯了！|寶可夢是/用來戰鬥的！|<PLAYER>！/我讓你看看/真正的訓練家/是怎麼戰鬥的！
+T! AgathaG1WinText: 呼呼！/你真是個/特別的孩子！
+T AgathaG1AfterText: 你贏了！/我現在明白/那個老糊塗/看上你哪一點了！|我沒什麼/好說的了！/快走吧，孩子！
+
+;;TEXTS
+AgathasRoomGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 11, BRUNOS_ROOM_G1, 3
+	warp_event  5, 11, BRUNOS_ROOM_G1, 3
+	warp_event  4,  0, LANCES_ROOM_G1, 1
+	warp_event  5,  0, LANCES_ROOM_G1, 1
+
+	def_coord_events
+	coord_event  4, 10, -1, AgathaG1EntranceScript
+	coord_event  5, 10, -1, AgathaG1EntranceScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  2, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AgathaG1Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

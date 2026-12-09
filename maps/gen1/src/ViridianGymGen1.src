@@ -1,0 +1,175 @@
+; ViridianGym -> ViridianGymGen1, Gen 1 layout (round 1). Yellow's arrow tiles are coord events
+; that slide the player (tools-tw/gen_spinners.py -> ViridianGymGen1.spin).
+	object_const_def
+	const VIRIDIANGYMG1_GIOVANNI
+
+ViridianGymGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+;;SPIN
+TRAINER TrainerViridianGymG1A COOLTRAINERM COOLTRAINERM_VGYM_G1A EVENT_BEAT_VGYM_TRAINER_1_G1: 嘿！/你應該已經/快沒力了吧！ || 我沒力/了！ || 要跟上我們的/館主，/得要有實力！
+TRAINER TrainerViridianGymG1B BLACKBELT_T BLACKBELT_T_VGYM_G1B EVENT_BEAT_VGYM_TRAINER_2_G1: 吼喔喔喔！/我要讓自己/怒火中燒！ || 哇啊！ || 我還不夠/格啊！
+TRAINER TrainerViridianGymG1C POKEFANM POKEFANM_VGYM_G1C EVENT_BEAT_VGYM_TRAINER_3_G1: 我和寶可夢/一起演奏出/美妙的音樂！ || 你們真是/完美的和聲！ || 你知道我們/館主的真實/身分嗎？
+TRAINER TrainerViridianGymG1D BLACKBELT_T BLACKBELT_T_VGYM_G1D EVENT_BEAT_VGYM_TRAINER_4_G1: 空手道是/武術的/最高境界！ || 阿嚏！ || 要是我的寶可夢/空手道跟我/一樣厲害……
+TRAINER TrainerViridianGymG1E COOLTRAINERM COOLTRAINERM_VGYM_G1E EVENT_BEAT_VGYM_TRAINER_5_G1: 真正有才華的人/會贏得/很漂亮！ || 我失手/了！ || 館主會罵我的！
+TRAINER TrainerViridianGymG1F BLACKBELT_T BLACKBELT_T_VGYM_G1F EVENT_BEAT_VGYM_TRAINER_6_G1: 我是空手道王！/你的命運/掌握在我手中！ || 啊呀！ || 寶可夢聯盟？/就憑你？/別太囂張了！
+TRAINER TrainerViridianGymG1G POKEFANM POKEFANM_VGYM_G1G EVENT_BEAT_VGYM_TRAINER_7_G1: 我的鞭子一響，/你的寶可夢/就會嚇得發抖！ || 好痛！/揮鞭反彈了！ || 等等！/我只是/一時大意！
+TRAINER TrainerViridianGymG1H COOLTRAINERM COOLTRAINERM_VGYM_G1H EVENT_BEAT_VGYM_TRAINER_8_G1: 常磐道館關閉了/很久，/但現在我們的/館主回來了！ || 我輸了？ || 只有打敗我們的/館主，/才能前往/寶可夢聯盟！
+
+ViridianGymG1GiovanniScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_GIOVANNI_GYM_G1
+	iftrue .Beaten
+	writetext ViridianGymG1GiovanniIntroText
+	waitbutton
+	closetext
+	winlosstext ViridianGymG1GiovanniWinText, 0
+	loadtrainer BLUE, GIOVANNI_GYM_G1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_GIOVANNI_GYM_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_1_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_2_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_3_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_4_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_5_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_6_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_7_G1
+	setevent EVENT_BEAT_VGYM_TRAINER_8_G1
+	opentext
+	writetext ViridianGymG1ReceivedBadgeText
+	playsound SFX_GET_BADGE
+	waitsfx
+	setflag ENGINE_EARTHBADGE
+	setevent EVENT_GYM_LEADER_JUST_BEATEN_G1
+	writetext ViridianGymG1BadgeInfoText
+	promptbutton
+	sjump .GiveTM
+
+.Beaten:
+	checkevent EVENT_GOT_TM27_G1
+	iffalse .GiveTM
+	checkevent EVENT_GYM_LEADER_JUST_BEATEN_G1 ; rematch only on a later visit
+	iftrue .Farewell
+	writetext ViridianGymG1RematchAskText
+	yesorno
+	iffalse .NoRematch
+	writetext ViridianGymG1RematchAcceptText
+	waitbutton
+	closetext
+	winlosstext ViridianGymG1RematchWinText, 0
+	readvar VAR_BADGES
+	ifgreater 7, .Tier8
+	ifequal 7, .Tier7
+	loadtrainer BLUE, GIOVANNI_REMATCH6
+	sjump .Fight
+.Tier7:
+	loadtrainer BLUE, GIOVANNI_REMATCH7
+	sjump .Fight
+.Tier8:
+	loadtrainer BLUE, GIOVANNI_REMATCH8
+.Fight:
+	startbattle
+	reloadmapafterbattle
+	opentext
+	writetext ViridianGymG1RematchAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRematch:
+	writetext ViridianGymG1RematchNoText
+	waitbutton
+	closetext
+	end
+
+.Farewell: ; Yellow: his farewell, then he fades out (back on a later visit for rematches)
+	writetext ViridianGymG1FarewellText
+	waitbutton
+	closetext
+	special FadeOutToBlack
+	special ReloadSpritesNoPalettes
+	disappear VIRIDIANGYMG1_GIOVANNI
+	pause 15
+	special FadeInFromBlack
+	end
+
+.GiveTM:
+	writetext ViridianGymG1TakeThisText
+	promptbutton
+	verbosegiveitem TM_RETURN ; Gen 1 TM27 (Fissure) -> Crystal TM27 by number
+	iffalse .NoRoom
+	setevent EVENT_GOT_TM27_G1
+	writetext ViridianGymG1TMExplanationText
+	waitbutton
+	closetext
+	end
+.NoRoom:
+	writetext ViridianGymG1NoRoomText
+	waitbutton
+	closetext
+	end
+
+ViridianGymG1GymGuideScript:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_GIOVANNI_GYM_G1
+	iftrue .won
+	writetext ViridianGymG1GuideText
+	waitbutton
+	closetext
+	end
+.won
+	writetext ViridianGymG1GuideWonText
+	waitbutton
+	closetext
+	end
+
+ViridianGymG1Revive:
+	itemball REVIVE
+
+T ViridianGymG1GiovanniIntroText: 坂木：哇哈哈哈！/這裡是/我的根據地！|我本來打算在這裡/讓火箭隊/東山再起！|可是又被你/找到了！/也罷！|這次我不會/再手下留情了！|再一次，/你將面對最強的/訓練家坂木！
+T! ViridianGymG1GiovanniWinText: 哈！/真是一場/激烈的戰鬥！|你贏了！/作為證明，/這是綠色徽章！
+T ViridianGymG1ReceivedBadgeText: <PLAYER>得到了/綠色徽章！
+T ViridianGymG1BadgeInfoText: 有了綠色徽章，/任何等級的/寶可夢都會/聽你的話！|這是你身為/寶可夢訓練家的/實力證明！|有了它，你就能/進入寶可夢聯盟！
+T ViridianGymG1TakeThisText: 這是我送你/挑戰寶可夢聯盟的/禮物！
+T ViridianGymG1TMExplanationText: 招式學習器27/是報恩！|寶可夢越親近你，/威力就越強！|我很久以前/經營這座道館時/就留著它了……
+T ViridianGymG1NoRoomText: 你沒有地方/放這個！
+T ViridianGymG1FarewellText: 輸了的我，/已經沒臉面對/手下了！|火箭隊/永遠解散了！|我要把餘生/奉獻給/寶可夢的研究！|後會有期！/再會了！
+T ViridianGymG1RematchAskText: 坂木：……是你啊。|想再跟我/較量一次嗎？
+T ViridianGymG1RematchAcceptText: 很好！/我就再陪你/打一場！
+T! ViridianGymG1RematchWinText: 呵……/你果然是/真正的強者。
+T ViridianGymG1RematchAfterText: 你的實力，/連我都/不得不承認。
+T ViridianGymG1RematchNoText: 是嗎。/那就去吧。
+T ViridianGymG1GuideText: 喲！未來的冠軍！|連我也不知道/常磐館主的/真實身分！|這會是所有/館主裡/最難纏的一位！|聽說這裡的/訓練家都喜歡/地面屬性的/寶可夢！
+T ViridianGymG1GuideWonText: 太讓人吃驚了！/坂木竟然是/這裡的館主？
+
+;;TEXTS
+ViridianGymGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 16, 17, VIRIDIAN_CITY, 5
+	warp_event 17, 17, VIRIDIAN_CITY, 5
+
+	def_coord_events
+;;SPINCOORDS
+
+	def_bg_events
+
+	def_object_events
+	object_event  2,  1, SPRITE_GIOVANNI_G1, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ViridianGymG1GiovanniScript, EVENT_GIOVANNI_LEFT_GYM_G1
+	object_event 12,  7, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerViridianGymG1A, -1
+	object_event 11, 11, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerViridianGymG1B, -1
+	object_event 10,  7, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerViridianGymG1C, -1
+	object_event  3,  7, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerViridianGymG1D, -1
+	object_event 13,  5, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerViridianGymG1E, -1
+	object_event 10,  1, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerViridianGymG1F, -1
+	object_event  2, 16, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerViridianGymG1G, -1
+	object_event  6,  5, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerViridianGymG1H, -1
+	object_event 16, 15, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ViridianGymG1GymGuideScript, -1
+	object_event 16,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, ViridianGymG1Revive, EVENT_VGYM_REVIVE_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

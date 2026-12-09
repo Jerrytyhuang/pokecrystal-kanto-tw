@@ -42,6 +42,7 @@ Marts:
 	dw MartFuchsiaG1
 	dw MartSaffronG1
 	dw MartCinnabarG1
+	dw MartIndigoG1
 	assert_table_length NUM_MARTS
 
 MartCherrygrove:
@@ -476,6 +477,17 @@ MartSaffronG1: ; Pokemon Yellow Saffron Mart
 	db ESCAPE_ROPE
 	db FULL_HEAL
 	db REVIVE
+	db -1 ; end
+
+MartIndigoG1: ; Pokemon Yellow Indigo Plateau Lobby
+	db 7 ; # items
+	db ULTRA_BALL
+	db GREAT_BALL
+	db FULL_RESTORE
+	db MAX_POTION
+	db FULL_HEAL
+	db REVIVE
+	db MAX_REPEL
 	db -1 ; end
 
 MartCinnabarG1: ; Pokemon Yellow Cinnabar Mart

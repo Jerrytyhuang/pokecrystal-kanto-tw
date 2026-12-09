@@ -1,0 +1,97 @@
+; LoreleisRoom -> LoreleisRoomGen1, Gen 1 layout (round 1). Stepping in walks the player up to Lorelei; the way
+; back is closed ("Don't run away!"); beating Lorelei opens the exit at the top (block (2,0)).
+	object_const_def
+	const LORELEIG1_LORELEI
+
+LoreleisRoomGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, LoreleiG1DoorCallback
+
+LoreleiG1DoorCallback:
+	checkevent EVENT_BEAT_LORELEI_G1
+	iftrue .open
+	changeblock 4, 0, $24
+	endcallback
+.open
+	changeblock 4, 0, $05
+	endcallback
+
+LoreleiG1EntranceScript:
+	readvar VAR_FACING
+	ifequal UP, .walk_in
+	opentext
+	writetext E4G1DontRunAwayText
+	waitbutton
+	closetext
+	applymovement PLAYER, E4G1StepUpMovement
+	end
+.walk_in
+	checkevent EVENT_LORELEI_DOOR_G1
+	iftrue .done
+	setevent EVENT_LORELEI_DOOR_G1
+	applymovement PLAYER, E4G1WalkInMovement
+.done
+	end
+
+LoreleiG1Script:
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_LORELEI_G1
+	iftrue .beaten
+	writetext LoreleiG1IntroText
+	waitbutton
+	closetext
+	winlosstext LoreleiG1WinText, 0
+	loadtrainer KAREN, LORELEI_G1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_LORELEI_G1
+	playsound SFX_ENTER_DOOR
+	changeblock 4, 0, $05
+	reloadmappart
+	opentext
+.beaten
+	writetext LoreleiG1AfterText
+	waitbutton
+	closetext
+	end
+
+T LoreleiG1IntroText: 歡迎來到/寶可夢聯盟！|我是四天王的/科拿！|說到冰屬性的/寶可夢，/沒有人能贏過我！|冰凍類招式/可是很強的！|你的寶可夢/一旦被凍住，/就只能任我/宰割了！|哈哈哈！/準備好了嗎？
+T! LoreleiG1WinText: 你怎麼/敢！
+T LoreleiG1AfterText: 你比我想像的/還要強！/繼續前進吧！|你只是嘗到了/寶可夢聯盟/實力的一點/滋味而已！
+
+E4G1WalkInMovement:
+	step UP
+	step UP
+	step UP
+	step UP
+	step UP
+	step_end
+
+E4G1StepUpMovement:
+	step UP
+	step_end
+
+T E4G1DontRunAwayText: 某人的聲音：/不要逃跑！
+
+;;TEXTS
+LoreleisRoomGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  4, 11, INDIGO_PLATEAU_LOBBY_G1, 4
+	warp_event  5, 11, INDIGO_PLATEAU_LOBBY_G1, 4
+	warp_event  4,  0, BRUNOS_ROOM_G1, 1
+	warp_event  5,  0, BRUNOS_ROOM_G1, 2
+
+	def_coord_events
+	coord_event  4, 10, -1, LoreleiG1EntranceScript
+	coord_event  5, 10, -1, LoreleiG1EntranceScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  5,  2, SPRITE_KAREN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, LoreleiG1Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

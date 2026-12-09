@@ -380,6 +380,20 @@ ENDM
 	map_const KARENS_ROOM,                                  5,  9 ;  6
 	map_const LANCES_ROOM,                                  5, 12 ;  7
 	map_const HALL_OF_FAME,                                 5,  7 ;  8
+	; r1maps begin INDIGO
+	map_const ROUTE_23_G1, 10, 72 ; round 1 only
+	map_const VICTORY_ROAD_1F_G1, 10, 9 ; round 1 only
+	map_const VICTORY_ROAD_2F_G1, 15, 9 ; round 1 only
+	map_const VICTORY_ROAD_3F_G1, 15, 9 ; round 1 only
+	map_const INDIGO_PLATEAU_G1, 10, 9 ; round 1 only
+	map_const INDIGO_PLATEAU_LOBBY_G1, 9, 7 ; round 1 only
+	map_const LORELEIS_ROOM_G1, 5, 6 ; round 1 only
+	map_const BRUNOS_ROOM_G1, 5, 6 ; round 1 only
+	map_const AGATHAS_ROOM_G1, 5, 6 ; round 1 only
+	map_const LANCES_ROOM_G1, 13, 13 ; round 1 only
+	map_const CHAMPIONS_ROOM_G1, 4, 4 ; round 1 only
+	map_const HALL_OF_FAME_G1, 5, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup FUCHSIA                                              ; 17
@@ -540,6 +554,9 @@ ENDM
 	map_const VIRIDIAN_FOREST_SOUTH_GATE,                   5,  4 ; 15 Gen 1, era-invariant
 	map_const VIRIDIAN_FOREST_NORTH_GATE,                   5,  4 ; 16 Gen 1, era-invariant
 	map_const VIRIDIAN_SCHOOL_HOUSE,                        4,  4 ; 17 Gen 1 only
+	; r1maps begin VIRIDIAN
+	map_const ROUTE_22_GATE_G1, 5, 4 ; round 1 only
+	; r1maps end
 	endgroup
 
 	newgroup NEW_BARK                                             ; 24
@@ -694,4 +711,5 @@ ENDM
 	era_variant_const ROUTE_17_GEN1, ROUTE_17, 10, 72
 	era_variant_const ROUTE_18_GEN1, ROUTE_18, 25, 9
 	era_variant_const FIGHTING_DOJO_GEN1, FIGHTING_DOJO, 5, 6
+	era_variant_const VIRIDIAN_GYM_GEN1, VIRIDIAN_GYM, 10, 9
 ; r1maps end

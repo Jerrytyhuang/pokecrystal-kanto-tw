@@ -139,6 +139,7 @@ OaksLabRivalBattleScript:
 	writetext OaksLabRivalAfterLossText
 	sjump .Finish
 .Won:
+	setevent EVENT_RIVAL_LAB_WON_G1 ; Yellow wRivalStarter: Flareon/Jolteon instead of Vaporeon
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
 	writetext OaksLabRivalAfterWinText

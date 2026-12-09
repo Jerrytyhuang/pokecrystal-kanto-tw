@@ -383,7 +383,17 @@ Continue:
 	ret
 
 .SpawnAfterE4:
+; Kanto TW: the round-1 (Gen 1 Kanto) Hall of Fame continues at Pallet Town; only
+; Crystal's own Elite Four (EVENT_BEAT_ELITE_FOUR) sends the player to New Bark Town.
+	ld de, EVENT_BEAT_ELITE_FOUR
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
 	ld a, SPAWN_NEW_BARK
+	jr nz, .got_spawn
+	ld a, SPAWN_PALLET
+.got_spawn
 	ld [wDefaultSpawnpoint], a
 	call PostCreditsSpawn
 	jp FinishContinueFunction

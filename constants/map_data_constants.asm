@@ -96,6 +96,8 @@ DEF NUM_FISHGROUPS EQU const_value - 1
 	const SPAWN_BLACKTHORN
 	const SPAWN_MT_SILVER
 	const SPAWN_FAST_SHIP
+; round 1
+	const SPAWN_INDIGO_G1 ; Gen 1 Indigo Plateau (whiteout point during the Elite Four)
 DEF NUM_SPAWNS EQU const_value
 
 DEF SPAWN_N_A EQU -1

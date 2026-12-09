@@ -84,7 +84,18 @@ SilphCo7FG1RivalTrigger:
 	closetext
 	winlosstext SilphCo7FG1RivalWinText, SilphCo7FG1RivalLossText
 	setlasttalked SILPHCO7FG1_RIVAL
+	checkevent EVENT_RIVAL_LAB_WON_G1 ; Yellow wRivalStarter
+	iffalse .RivalV
+	checkevent EVENT_ROUTE22_RIVAL1_WON_G1
+	iffalse .RivalF
 	loadtrainer RIVAL1, RIVAL1_SILPH_G1
+	sjump .RivalGo
+.RivalF:
+	loadtrainer RIVAL1, RIVAL1_SILPH_G1F
+	sjump .RivalGo
+.RivalV:
+	loadtrainer RIVAL1, RIVAL1_SILPH_G1V
+.RivalGo:
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle

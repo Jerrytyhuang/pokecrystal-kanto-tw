@@ -1413,4 +1413,43 @@ Route18Gate2FGen1_Blocks:
 FightingDojoGen1_Blocks:
 	INCBIN "maps/gen1/FightingDojoGen1.blk"
 
+ViridianGymGen1_Blocks:
+	INCBIN "maps/gen1/ViridianGymGen1.blk"
+
+Route22GateGen1_Blocks:
+	INCBIN "maps/gen1/Route22GateGen1.blk"
+
+Route23Gen1_Blocks:
+	INCBIN "maps/gen1/Route23Gen1.blk"
+
+VictoryRoad1FGen1_Blocks:
+	INCBIN "maps/gen1/VictoryRoad1FGen1.blk"
+
+VictoryRoad2FGen1_Blocks:
+	INCBIN "maps/gen1/VictoryRoad2FGen1.blk"
+
+VictoryRoad3FGen1_Blocks:
+	INCBIN "maps/gen1/VictoryRoad3FGen1.blk"
+
+IndigoPlateauGen1_Blocks:
+	INCBIN "maps/gen1/IndigoPlateauGen1.blk"
+
+LoreleisRoomGen1_Blocks:
+	INCBIN "maps/gen1/LoreleisRoomGen1.blk"
+
+BrunosRoomGen1_Blocks:
+	INCBIN "maps/gen1/BrunosRoomGen1.blk"
+
+AgathasRoomGen1_Blocks:
+	INCBIN "maps/gen1/AgathasRoomGen1.blk"
+
+LancesRoomGen1_Blocks:
+	INCBIN "maps/gen1/LancesRoomGen1.blk"
+
+ChampionsRoomGen1_Blocks:
+	INCBIN "maps/gen1/ChampionsRoomGen1.blk"
+
+HallOfFameGen1_Blocks:
+	INCBIN "maps/gen1/HallOfFameGen1.blk"
+
 ; r1maps end

@@ -9,15 +9,16 @@ Route22Era1_MapScripts:
 	def_callbacks
 
 Route22Era1RivalUpperScript:
-	scall Route22Era1RivalCheck
-	iffalse Route22Era1End
 	moveobject ROUTE22ERA1_RIVAL, 25, 4
-	sjump Route22Era1Rival
+	sjump Route22Era1RivalWhich
 
 Route22Era1RivalLowerScript:
+	moveobject ROUTE22ERA1_RIVAL, 25, 5
+Route22Era1RivalWhich:
+	scall Route22Era1Rival2Check
+	iftrue Route22Era1Rival2
 	scall Route22Era1RivalCheck
 	iffalse Route22Era1End
-	moveobject ROUTE22ERA1_RIVAL, 25, 5
 Route22Era1Rival:
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	appear ROUTE22ERA1_RIVAL
@@ -34,6 +35,9 @@ Route22Era1Rival:
 	startbattle
 	dontrestartmapmusic
 	reloadmap
+	iffalse .lost
+	setevent EVENT_ROUTE22_RIVAL1_WON_G1 ; Yellow: his Eevee becomes a Jolteon
+.lost
 	setevent EVENT_BEAT_ROUTE22_RIVAL_G1
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
@@ -45,6 +49,56 @@ Route22Era1Rival:
 	setevent EVENT_HIDE_ROUTE22_RIVAL_G1
 	special RestartMapMusic
 Route22Era1End:
+	end
+
+; Yellow's second Route 22 battle: after the Earth Badge, before the League (Rival2Data 8/9/10,
+; picked by his Eevee evolution like the Tower / Silph / Champion battles).
+Route22Era1Rival2:
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	appear ROUTE22ERA1_RIVAL
+	applymovement ROUTE22ERA1_RIVAL, Route22Era1RivalInMovement
+	turnobject PLAYER, LEFT
+	opentext
+	writetext Route22Era1Rival2BeforeText
+	waitbutton
+	closetext
+	winlosstext Route22Era1Rival2WinText, Route22Era1Rival2LossText
+	setlasttalked ROUTE22ERA1_RIVAL
+	checkevent EVENT_RIVAL_LAB_WON_G1
+	iffalse .vaporeon
+	checkevent EVENT_ROUTE22_RIVAL1_WON_G1
+	iffalse .flareon
+	loadtrainer RIVAL1, RIVAL1_ROUTE22B_G1J
+	sjump .fight
+.flareon
+	loadtrainer RIVAL1, RIVAL1_ROUTE22B_G1F
+	sjump .fight
+.vaporeon
+	loadtrainer RIVAL1, RIVAL1_ROUTE22B_G1V
+.fight
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	setevent EVENT_BEAT_ROUTE22_RIVAL2_G1
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext Route22Era1Rival2AfterText
+	waitbutton
+	closetext
+	applymovement ROUTE22ERA1_RIVAL, Route22Era1RivalOutMovement
+	disappear ROUTE22ERA1_RIVAL
+	special RestartMapMusic
+	end
+
+Route22Era1Rival2Check:
+	checkevent EVENT_BEAT_ROUTE22_RIVAL2_G1
+	iftrue .no
+	checkflag ENGINE_EARTHBADGE
+	iffalse .no
+	setval TRUE
+	end
+.no
+	setval FALSE
 	end
 
 Route22Era1RivalCheck:
@@ -81,12 +135,17 @@ T! Route22Era1RivalWinText: 唉唷！你只是運氣好啦！
 T! Route22Era1RivalLossText: <RIVAL>：怎樣？|我為什麼有兩隻寶可夢？|你也該多抓幾隻啦！
 T Route22Era1RivalAfterText: 聽說寶可夢聯盟有很多厲害的訓練家！|我得想想怎麼打贏他們才行！|你也別再拖拖拉拉了，快點出發吧！
 
+T Route22Era1Rival2BeforeText: <RIVAL>：什麼？/<PLAYER>！/真沒想到會在/這裡遇到你！|所以你要去/寶可夢聯盟？|你也收集到/所有徽章了？/真了不起！|那我就拿你，/<PLAYER>，來當作/寶可夢聯盟的/熱身吧！|來吧！
+T! Route22Era1Rival2WinText: 什麼！？|我只是/一時大意！
+T! Route22Era1Rival2LossText: <RIVAL>：哈哈哈！/<PLAYER>！/那就是你的全力？/你差我差得遠了！|再去多練練吧！/手下敗將！
+T Route22Era1Rival2AfterText: 這下熱身完了！/我準備好挑戰/寶可夢聯盟了！|<PLAYER>，/你還需要/多加練習！|不過，這你/自己也知道吧！/我先走啦！/拜啦！
+
 ;;TEXTS
 Route22Era1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13,  5, VICTORY_ROAD_GATE, 1
+	warp_event 13,  5, ROUTE_22_GATE_G1, 1
 
 	def_coord_events
 	coord_event 29,  4, -1, Route22Era1RivalUpperScript

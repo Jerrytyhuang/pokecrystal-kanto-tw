@@ -2030,3 +2030,21 @@
 	charmap "餓", $08, $fa
 	charmap "哐", $08, $fb
 	charmap "啷", $08, $fc
+	charmap "割", $08, $fd
+	charmap "勞", $08, $fe
+	charmap "嚏", $08, $ff
+	charmap "囂", $09, $01
+	charmap "塗", $09, $02
+	charmap "宰", $09, $03
+	charmap "弘", $09, $04
+	charmap "歷", $09, $05
+	charmap "殿", $09, $06
+	charmap "激", $09, $07
+	charmap "獻", $09, $08
+	charmap "糊", $09, $09
+	charmap "絆", $09, $0a
+	charmap "罵", $09, $0b
+	charmap "罷", $09, $0c
+	charmap "羈", $09, $0d
+	charmap "虎", $09, $0e
+	charmap "規", $09, $0f

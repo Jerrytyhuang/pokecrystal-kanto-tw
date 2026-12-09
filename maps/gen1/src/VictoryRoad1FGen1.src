@@ -1,0 +1,83 @@
+; VictoryRoad1F -> VictoryRoad1FGen1, Gen 1 layout (round 1). A boulder pushed onto the floor
+; switch (17,13) opens the wall at block (4,6) (Yellow EVENT_VICTORY_ROAD_1_BOULDER_ON_SWITCH; the
+; switch is a dummy warp so Crystal's stone table can see the boulder land on it).
+	object_const_def
+	const VR1FG1_TRAINER1
+	const VR1FG1_TRAINER2
+	const VR1FG1_ITEM1
+	const VR1FG1_ITEM2
+	const VR1FG1_BOULDER1
+	const VR1FG1_BOULDER2
+	const VR1FG1_BOULDER3
+
+VictoryRoad1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, VR1FG1SwitchCallback
+	callback MAPCALLBACK_CMDQUEUE, VR1FG1StonesCallback
+
+VR1FG1SwitchCallback:
+	checkevent EVENT_VR1F_BOULDER_ON_SWITCH_G1
+	iffalse .done
+	changeblock 8, 12, $1d
+.done
+	endcallback
+
+VR1FG1StonesCallback:
+	writecmdqueue .CommandQueue
+	endcallback
+
+.CommandQueue:
+	cmdqueue CMDQUEUE_STONETABLE, .StoneTable
+
+.StoneTable:
+	stonetable 4, VR1FG1_BOULDER1, VR1FG1Switch
+	stonetable 4, VR1FG1_BOULDER2, VR1FG1Switch
+	stonetable 4, VR1FG1_BOULDER3, VR1FG1Switch
+	db -1 ; end
+
+VR1FG1Switch:
+	checkevent EVENT_VR1F_BOULDER_ON_SWITCH_G1
+	iftrue .done
+	setevent EVENT_VR1F_BOULDER_ON_SWITCH_G1
+	playsound SFX_STRENGTH
+	changeblock 8, 12, $1d
+	reloadmappart
+.done
+	end
+
+VR1FG1BoulderScript:
+	jumpstd StrengthBoulderScript
+
+TRAINER TrainerVR1FG1A COOLTRAINERF COOLTRAINERF_VR1F_G1A EVENT_BEAT_VR1F_TRAINER_1_G1: 不知道你/夠不夠格/當我的對手！ || 我輸/了！ || 我從來不想/輸給任何人！
+TRAINER TrainerVR1FG1B COOLTRAINERM COOLTRAINERM_VR1F_G1B EVENT_BEAT_VR1F_TRAINER_2_G1: 看得出你很強！/讓我看看/你到底有多強！ || 我明明/有機會的…… || 我認輸，/你比我強！
+
+VR1FG1TMSkyAttack:
+	itemball TM_DETECT ; Gen 1 TM43 (Sky Attack) -> Crystal TM43 by number
+VR1FG1RareCandy:
+	itemball RARE_CANDY
+
+;;TEXTS
+VictoryRoad1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  8, 17, ROUTE_23_G1, 3
+	warp_event  9, 17, ROUTE_23_G1, 3
+	warp_event  1,  1, VICTORY_ROAD_2F_G1, 1
+	warp_event 17, 13, VICTORY_ROAD_1F_G1, 4 ; floor switch (stone table only)
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  7,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerVR1FG1A, -1
+	object_event  3,  2, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerVR1FG1B, -1
+	object_event 11,  0, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VR1FG1TMSkyAttack, EVENT_VR1F_ITEM_1_G1
+	object_event  9,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VR1FG1RareCandy, EVENT_VR1F_ITEM_2_G1
+	object_event  5, 15, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR1FG1BoulderScript, -1
+	object_event 14,  2, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR1FG1BoulderScript, -1
+	object_event  2, 10, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR1FG1BoulderScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

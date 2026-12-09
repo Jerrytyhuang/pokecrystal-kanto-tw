@@ -462,4 +462,36 @@ DEF DiglettsCaveEra1_Blocks EQUS "DiglettsCave_Blocks"
 	map_attributes Route18Gate2FGen1, ROUTE_18_GATE_2F_G1, $00
 
 	map_attributes FightingDojoGen1, FIGHTING_DOJO_GEN1, $03
+
+	map_attributes ViridianGymGen1, VIRIDIAN_GYM_GEN1, $03
+
+	map_attributes Route22GateGen1, ROUTE_22_GATE_G1, $0a
+
+	map_attributes Route23Gen1, ROUTE_23_G1, $0f
+	connection north, IndigoPlateauGen1, INDIGO_PLATEAU_G1, 0
+
+	map_attributes VictoryRoad1FGen1, VICTORY_ROAD_1F_G1, $7d
+
+	map_attributes VictoryRoad2FGen1, VICTORY_ROAD_2F_G1, $7d
+
+	map_attributes VictoryRoad3FGen1, VICTORY_ROAD_3F_G1, $7d
+
+	map_attributes IndigoPlateauGen1, INDIGO_PLATEAU_G1, $0e
+	connection south, Route23Gen1, ROUTE_23_G1, 0
+
+DEF IndigoPlateauLobbyEra1_Blocks EQUS "IndigoPlateauPokecenter1F_Blocks"
+
+	map_attributes IndigoPlateauLobbyEra1, INDIGO_PLATEAU_LOBBY_G1, $00
+
+	map_attributes LoreleisRoomGen1, LORELEIS_ROOM_G1, $03
+
+	map_attributes BrunosRoomGen1, BRUNOS_ROOM_G1, $03
+
+	map_attributes AgathasRoomGen1, AGATHAS_ROOM_G1, $00
+
+	map_attributes LancesRoomGen1, LANCES_ROOM_G1, $03
+
+	map_attributes ChampionsRoomGen1, CHAMPIONS_ROOM_G1, $03
+
+	map_attributes HallOfFameGen1, HALL_OF_FAME_G1, $03
 ; r1maps end

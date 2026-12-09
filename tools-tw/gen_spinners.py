@@ -50,6 +50,24 @@ def gen(ymap, label, prefix, w):
     return bad
 
 
+def gen_viridian():
+    """Viridian Gym: one (direction, count) per arrow tile."""
+    s = (Y / "scripts/ViridianGym.asm").read_text()
+    coords = re.findall(r"map_coord_movement\s+(\d+),\s*(\d+),\s*ViridianGymArrowMovement(\d+)", s)
+    lists = {m.group(1): (m.group(2), int(m.group(3))) for m in
+             re.finditer(r"^ViridianGymArrowMovement(\d+):\n\s+db (PAD_\w+), (\d+)", s, re.M)}
+    scr, out = [], []
+    for x, y, n in coords:
+        out.append(f"\tcoord_event {int(x):2d}, {int(y):2d}, -1, ViridianGymSpin{n}")
+        d, k = lists[n]
+        scr.append(f"ViridianGymSpin{n}:\n\tplaysound SFX_SQUEAK\n\tapplymovement PLAYER, ViridianGymSpinMove{n}\n\tend\n")
+        scr.append(f"ViridianGymSpinMove{n}:")
+        scr += [f"\tslide_step {DIRS[d][0]}"] * k
+        scr.append("\tstep_end\n")
+    (ROOT / "maps/gen1/src/ViridianGymGen1.spin").write_text("\n".join(scr) + "\n;;COORDS\n" + "\n".join(out) + "\n")
+
+
+gen_viridian()
 bad = gen("RocketHideoutB2F", "RocketHideoutB2FGen1", "HideoutB2F", 15) + \
       gen("RocketHideoutB3F", "RocketHideoutB3FGen1", "HideoutB3F", 15)
 print("\n".join(bad) or "spinners OK")

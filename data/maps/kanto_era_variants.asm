@@ -91,6 +91,7 @@ KantoEraVariants::
 	era_variant ROUTE_17, Route17Gen1Header
 	era_variant ROUTE_18, Route18Gen1Header
 	era_variant FIGHTING_DOJO, FightingDojoGen1Header
+	era_variant VIRIDIAN_GYM, ViridianGymGen1Header
 	; r1maps end
 	db 0 ; end
 
@@ -246,4 +247,6 @@ Route18Gen1Header:
 	map Route18Gen1, TILESET_GEN1_OVERWORLD, ROUTE, LANDMARK_ROUTE_18, MUSIC_ROUTE_3, FALSE, PALETTE_AUTO, FISHGROUP_SHORE
 FightingDojoGen1Header:
 	map FightingDojoGen1, TILESET_GEN1_GYM, INDOOR, LANDMARK_SAFFRON_CITY, MUSIC_VIRIDIAN_CITY, FALSE, PALETTE_DAY, FISHGROUP_NONE
+ViridianGymGen1Header:
+	map ViridianGymGen1, TILESET_GEN1_GYM, INDOOR, LANDMARK_VIRIDIAN_CITY, MUSIC_GYM, TRUE, PALETTE_DAY, FISHGROUP_NONE
 ; r1maps end

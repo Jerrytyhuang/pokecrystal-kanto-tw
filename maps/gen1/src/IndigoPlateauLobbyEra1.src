@@ -1,0 +1,55 @@
+; Indigo Plateau Lobby (round 1; Crystal Indigo Plateau Pokemon Center blocks, Yellow NPCs).
+; Entering resets the Elite Four run (Yellow resets its Indigo Plateau events here).
+	object_const_def
+
+IndigoPlateauLobbyEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, IndigoLobbyG1ResetE4Callback
+
+IndigoLobbyG1ResetE4Callback:
+	clearevent EVENT_BEAT_LORELEI_G1
+	clearevent EVENT_BEAT_BRUNO_G1
+	clearevent EVENT_BEAT_AGATHA_G1
+	clearevent EVENT_BEAT_LANCE_G1
+	clearevent EVENT_BEAT_CHAMPION_G1
+	clearevent EVENT_LORELEI_DOOR_G1
+	clearevent EVENT_BRUNO_DOOR_G1
+	clearevent EVENT_AGATHA_DOOR_G1
+	clearevent EVENT_LANCE_DOOR_G1
+	clearevent EVENT_E4_ENTRANCE_CLOSED_G1
+	endcallback
+
+IndigoLobbyG1NurseScript:
+	jumpstd PokecenterNurseScript
+
+IndigoLobbyG1ClerkScript:
+	opentext
+	pokemart MARTTYPE_STANDARD, MART_INDIGO_G1
+	closetext
+	end
+
+NPC IndigoLobbyG1GymGuideScript: 喲！未來的冠軍！|在寶可夢聯盟，/你得連續挑戰/四天王。|要是輸了，/就得從頭/再來一次！|就是這裡了！/加油吧！
+NPC IndigoLobbyG1CooltrainerFScript: 從這裡開始，/你要一個一個/挑戰四天王！|只要贏了，/通往下一位/訓練家的門/就會打開！|祝你好運！
+
+;;TEXTS
+IndigoPlateauLobbyEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  5, 13, INDIGO_PLATEAU_G1, 1
+	warp_event  6, 13, INDIGO_PLATEAU_G1, 2
+	warp_event  0, 13, POKECENTER_2F, 1
+	warp_event 14,  3, LORELEIS_ROOM_G1, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  7, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, IndigoLobbyG1NurseScript, -1
+	object_event 11,  7, SPRITE_CLERK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, IndigoLobbyG1ClerkScript, -1
+	object_event  9, 10, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, IndigoLobbyG1GymGuideScript, -1
+	object_event 15,  9, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, IndigoLobbyG1CooltrainerFScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

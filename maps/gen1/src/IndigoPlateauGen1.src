@@ -1,0 +1,22 @@
+; IndigoPlateau -> IndigoPlateauGen1, Gen 1 layout (round 1).
+	object_const_def
+
+IndigoPlateauGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+;;TEXTS
+IndigoPlateauGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  9,  5, INDIGO_PLATEAU_LOBBY_G1, 1
+	warp_event 10,  5, INDIGO_PLATEAU_LOBBY_G1, 2
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

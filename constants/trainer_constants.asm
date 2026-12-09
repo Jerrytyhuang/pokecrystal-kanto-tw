@@ -75,12 +75,25 @@ DEF KRIS EQU __trainer_class__
 	const RIVAL1_SS_ANNE_G1
 	const RIVAL1_TOWER_G1
 	const RIVAL1_SILPH_G1
+	const RIVAL1_TOWER_G1F
+	const RIVAL1_TOWER_G1V
+	const RIVAL1_SILPH_G1F
+	const RIVAL1_SILPH_G1V
+	const RIVAL1_ROUTE22B_G1J
+	const RIVAL1_ROUTE22B_G1F
+	const RIVAL1_ROUTE22B_G1V
+	const RIVAL1_CHAMPION_G1J
+	const RIVAL1_CHAMPION_G1F
+	const RIVAL1_CHAMPION_G1V
 	; era1-gen end
 
 	trainerclass POKEMON_PROF ; a
 
 	trainerclass WILL ; b
 	const WILL1
+	; era1-gen begin
+	const LANCE_G1
+	; era1-gen end
 
 	trainerclass CAL ; c
 	const CAL1 ; unused
@@ -89,9 +102,16 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass BRUNO ; d
 	const BRUNO1
+	; era1-gen begin
+	const BRUNO_G1
+	; era1-gen end
 
 	trainerclass KAREN ; e
 	const KAREN1
+	; era1-gen begin
+	const LORELEI_G1
+	const AGATHA_G1
+	; era1-gen end
 
 	trainerclass KOGA ; f
 	const KOGA1
@@ -339,6 +359,14 @@ DEF KRIS EQU __trainer_class__
 	const STEVE ; unused
 	const ALLEN
 	const DARIN
+	; era1-gen begin
+	const COOLTRAINERM_VGYM_G1A
+	const COOLTRAINERM_VGYM_G1E
+	const COOLTRAINERM_VGYM_G1H
+	const COOLTRAINERM_VR1F_G1B
+	const COOLTRAINERM_VR3F_G1A
+	const COOLTRAINERM_VR3F_G1C
+	; era1-gen end
 
 	trainerclass COOLTRAINERF ; 1c
 	const GWEN
@@ -364,6 +392,9 @@ DEF KRIS EQU __trainer_class__
 	const CARA
 	; era1-gen begin
 	const COOLTRAINERF_CELADON_GYM_G1
+	const COOLTRAINERF_VR1F_G1A
+	const COOLTRAINERF_VR3F_G1B
+	const COOLTRAINERF_VR3F_G1D
 	; era1-gen end
 
 	trainerclass BEAUTY ; 1d
@@ -424,6 +455,7 @@ DEF KRIS EQU __trainer_class__
 	const POKEMANIAC_RTB1F_G1A
 	const POKEMANIAC_RTB1F_G1B
 	const POKEMANIAC_RTB1F_G1C
+	const POKEMANIAC_VR2F_G1D
 	; era1-gen end
 
 	trainerclass GRUNTM ; 1f
@@ -867,6 +899,8 @@ DEF KRIS EQU __trainer_class__
 	const JUGGLER_FGYM_G1D
 	const JUGGLER_FGYM_G1G
 	const JUGGLER_SILPH5_G1C
+	const JUGGLER_VR2F_G1B
+	const JUGGLER_VR2F_G1E
 	; era1-gen end
 
 	trainerclass BLACKBELT_T ; 32
@@ -885,6 +919,10 @@ DEF KRIS EQU __trainer_class__
 	const BLACKBELT_T_DOJO_G1C
 	const BLACKBELT_T_DOJO_G1D
 	const BLACKBELT_T_DOJO_G1E
+	const BLACKBELT_T_VGYM_G1B
+	const BLACKBELT_T_VGYM_G1D
+	const BLACKBELT_T_VGYM_G1F
+	const BLACKBELT_T_VR2F_G1A
 	; era1-gen end
 
 	trainerclass EXECUTIVEM ; 33
@@ -1082,6 +1120,9 @@ DEF KRIS EQU __trainer_class__
 	const POKEFANM_R11_G1G
 	const POKEFANM_FGYM_G1E
 	const POKEFANM_FGYM_G1F
+	const POKEFANM_VGYM_G1C
+	const POKEFANM_VGYM_G1G
+	const POKEFANM_VR2F_G1C
 	; era1-gen end
 
 	trainerclass KIMONO_GIRL ; 3c
@@ -1117,6 +1158,17 @@ DEF KRIS EQU __trainer_class__
 
 	trainerclass BLUE ; 40
 	const BLUE1
+	const GIOVANNI_REMATCH1
+	const GIOVANNI_REMATCH2
+	const GIOVANNI_REMATCH3
+	const GIOVANNI_REMATCH4
+	const GIOVANNI_REMATCH5
+	const GIOVANNI_REMATCH6
+	const GIOVANNI_REMATCH7
+	const GIOVANNI_REMATCH8
+	; era1-gen begin
+	const GIOVANNI_GYM_G1
+	; era1-gen end
 
 	trainerclass OFFICER ; 41
 	const KEITH

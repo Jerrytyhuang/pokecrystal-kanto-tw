@@ -1,0 +1,126 @@
+; VictoryRoad3F -> VictoryRoad3FGen1, Gen 1 layout (round 1). The floor switch (3,5) opens block
+; (5,3); pushing a boulder into the hole (23,15) drops it to 2F. Both are dummy warps for Crystal's
+; stone table (the hole's warp lands on 2F, in case the tile is a pit).
+	object_const_def
+	const VR3FG1_TRAINER1
+	const VR3FG1_TRAINER2
+	const VR3FG1_TRAINER3
+	const VR3FG1_TRAINER4
+	const VR3FG1_ITEM1
+	const VR3FG1_ITEM2
+	const VR3FG1_BOULDER1
+	const VR3FG1_BOULDER2
+	const VR3FG1_BOULDER3
+	const VR3FG1_BOULDER4
+
+VictoryRoad3FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, VR3FG1SwitchCallback
+	callback MAPCALLBACK_CMDQUEUE, VR3FG1StonesCallback
+
+VR3FG1SwitchCallback:
+	checkevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
+	iffalse .done
+	changeblock 10, 6, $1d
+.done
+	endcallback
+
+VR3FG1StonesCallback:
+	writecmdqueue .CommandQueue
+	endcallback
+
+.CommandQueue:
+	cmdqueue CMDQUEUE_STONETABLE, .StoneTable
+
+.StoneTable:
+	stonetable 5, VR3FG1_BOULDER1, VR3FG1Switch
+	stonetable 5, VR3FG1_BOULDER2, VR3FG1Switch
+	stonetable 5, VR3FG1_BOULDER3, VR3FG1Switch
+	stonetable 5, VR3FG1_BOULDER4, VR3FG1Switch
+	stonetable 6, VR3FG1_BOULDER1, VR3FG1Hole1
+	stonetable 6, VR3FG1_BOULDER2, VR3FG1Hole2
+	stonetable 6, VR3FG1_BOULDER3, VR3FG1Hole3
+	stonetable 6, VR3FG1_BOULDER4, VR3FG1Hole4
+	db -1 ; end
+
+VR3FG1Switch:
+	checkevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
+	iftrue .done
+	setevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
+	playsound SFX_STRENGTH
+	changeblock 10, 6, $1d
+	reloadmappart
+.done
+	end
+
+VR3FG1Hole1:
+	disappear VR3FG1_BOULDER1
+	sjump VR3FG1Fell
+VR3FG1Hole2:
+	disappear VR3FG1_BOULDER2
+	sjump VR3FG1Fell
+VR3FG1Hole3:
+	disappear VR3FG1_BOULDER3
+	sjump VR3FG1Fell
+VR3FG1Hole4:
+	disappear VR3FG1_BOULDER4
+VR3FG1Fell:
+	checkevent EVENT_VR3F_BOULDER_DROPPED_G1
+	iftrue .done
+	setevent EVENT_VR3F_BOULDER_DROPPED_G1
+	clearevent EVENT_VR2F_BOULDER3_HIDDEN_G1
+	pause 30
+	playsound SFX_STRENGTH
+	earthquake 80
+	opentext
+	writetext VR3FG1BoulderFellText
+	waitbutton
+	closetext
+.done
+	end
+
+VR3FG1BoulderScript:
+	jumpstd StrengthBoulderScript
+
+T VR3FG1BoulderFellText: 巨石掉進/洞裡了！
+
+TRAINER TrainerVR3FG1A COOLTRAINERM COOLTRAINERM_VR3F_G1A EVENT_BEAT_VR3F_TRAINER_1_G1: 我聽說有個/天才少年的/傳聞！ || 傳聞果然/是真的！ || 你打敗了/火箭隊的坂木？
+TRAINER TrainerVR3FG1B COOLTRAINERF COOLTRAINERF_VR3F_G1B EVENT_BEAT_VR3F_TRAINER_2_G1: 我來讓你看看/你有多少/實力吧！ || 氣死/我了！ || 你讓我見識到/我自己有多少/實力了！
+TRAINER TrainerVR3FG1C COOLTRAINERM COOLTRAINERM_VR3F_G1C EVENT_BEAT_VR3F_TRAINER_3_G1: 只有被選中的人/才能通過/這裡！ || 我不敢/相信！ || 這裡的訓練家/都要前往/寶可夢聯盟！/你要小心！
+TRAINER TrainerVR3FG1D COOLTRAINERF COOLTRAINERF_VR3F_G1D EVENT_BEAT_VR3F_TRAINER_4_G1: 訓練家就是/為了尋找更強的/對手而活！ || 喔！/好強！ || 經歷艱苦的/戰鬥，/就會變得更強！
+
+VR3FG1MaxRevive:
+	itemball MAX_REVIVE
+VR3FG1TMExplosion:
+	itemball TM_STEEL_WING ; Gen 1 TM47 (Explosion) -> Crystal TM47 by number
+
+;;TEXTS
+VictoryRoad3FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 23,  7, VICTORY_ROAD_2F_G1, 4
+	warp_event 26,  8, VICTORY_ROAD_2F_G1, 6
+	warp_event 27, 15, VICTORY_ROAD_2F_G1, 5
+	warp_event  2,  0, VICTORY_ROAD_2F_G1, 7
+	warp_event  3,  5, VICTORY_ROAD_3F_G1, 5 ; floor switch (stone table only)
+	warp_event 23, 15, VICTORY_ROAD_2F_G1, 5 ; hole (stone table)
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 28,  5, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 1, TrainerVR3FG1A, -1
+	object_event  7, 13, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerVR3FG1B, -1
+	object_event  6, 14, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerVR3FG1C, -1
+	object_event 13,  3, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 4, TrainerVR3FG1D, -1
+	object_event 26,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VR3FG1MaxRevive, EVENT_VR3F_ITEM_1_G1
+	object_event  7,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VR3FG1TMExplosion, EVENT_VR3F_ITEM_2_G1
+	object_event 22,  3, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR3FG1BoulderScript, -1
+	object_event 13, 12, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR3FG1BoulderScript, -1
+	object_event 24, 10, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR3FG1BoulderScript, -1
+	object_event 22, 15, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, VR3FG1BoulderScript, EVENT_VR3F_BOULDER_DROPPED_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

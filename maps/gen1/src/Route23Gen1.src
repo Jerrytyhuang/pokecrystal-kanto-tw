@@ -1,0 +1,375 @@
+; Route23 -> Route23Gen1, Gen 1 layout (round 1): seven badge checkpoints (Yellow rows; the
+; Earth Badge row only west of the Victory Road entrance). Guards push trainers without the badge back.
+	object_const_def
+
+Route23Gen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_NEWMAP, Route23G1ResetBouldersCallback
+
+Route23G1ResetBouldersCallback: ; Yellow: leaving Victory Road resets the 2F/3F switch puzzles
+	clearevent EVENT_VR2F_BOULDER_ON_SWITCH_1_G1
+	clearevent EVENT_VR2F_BOULDER_ON_SWITCH_2_G1
+	clearevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
+	clearevent EVENT_VR3F_BOULDER_ON_SWITCH_2_G1
+	clearevent EVENT_VR3F_BOULDER_DROPPED_G1
+	endcallback
+
+Route23G1EarthScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_EARTHBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_EARTHBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoEarthText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_EARTHBADGE_CHECK_G1
+	jumptext Route23G1PassEarthText
+Route23G1VolcanoScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_VOLCANOBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_VOLCANOBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoVolcanoText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_VOLCANOBADGE_CHECK_G1
+	jumptext Route23G1PassVolcanoText
+Route23G1MarshScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_MARSHBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_MARSHBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoMarshText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_MARSHBADGE_CHECK_G1
+	jumptext Route23G1PassMarshText
+Route23G1SoulScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_SOULBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_SOULBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoSoulText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_SOULBADGE_CHECK_G1
+	jumptext Route23G1PassSoulText
+Route23G1RainbowScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_RAINBOWBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_RAINBOWBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoRainbowText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_RAINBOWBADGE_CHECK_G1
+	jumptext Route23G1PassRainbowText
+Route23G1ThunderScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_THUNDERBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_THUNDERBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoThunderText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_THUNDERBADGE_CHECK_G1
+	jumptext Route23G1PassThunderText
+Route23G1CascadeScript:
+	readvar VAR_FACING
+	ifnotequal UP, .done
+	checkevent EVENT_PASSED_CASCADEBADGE_CHECK_G1
+	iftrue .done
+	checkflag ENGINE_CASCADEBADGE
+	iftrue .pass
+	opentext
+	writetext Route23G1NoCascadeText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route23G1PushBackMovement
+.done
+	end
+.pass
+	setevent EVENT_PASSED_CASCADEBADGE_CHECK_G1
+	jumptext Route23G1PassCascadeText
+
+Route23G1PushBackMovement:
+	step DOWN
+	step_end
+
+Route23G1GuardEarthScript:
+	faceplayer
+	checkflag ENGINE_EARTHBADGE
+	iftrue .pass
+	jumptext Route23G1NoEarthText
+.pass
+	jumptext Route23G1PassEarthText
+
+Route23G1GuardVolcanoScript:
+	faceplayer
+	checkflag ENGINE_VOLCANOBADGE
+	iftrue .pass
+	jumptext Route23G1NoVolcanoText
+.pass
+	jumptext Route23G1PassVolcanoText
+
+Route23G1GuardMarshScript:
+	faceplayer
+	checkflag ENGINE_MARSHBADGE
+	iftrue .pass
+	jumptext Route23G1NoMarshText
+.pass
+	jumptext Route23G1PassMarshText
+
+Route23G1GuardSoulScript:
+	faceplayer
+	checkflag ENGINE_SOULBADGE
+	iftrue .pass
+	jumptext Route23G1NoSoulText
+.pass
+	jumptext Route23G1PassSoulText
+
+Route23G1GuardRainbowScript:
+	faceplayer
+	checkflag ENGINE_RAINBOWBADGE
+	iftrue .pass
+	jumptext Route23G1NoRainbowText
+.pass
+	jumptext Route23G1PassRainbowText
+
+Route23G1GuardThunderScript:
+	faceplayer
+	checkflag ENGINE_THUNDERBADGE
+	iftrue .pass
+	jumptext Route23G1NoThunderText
+.pass
+	jumptext Route23G1PassThunderText
+
+Route23G1GuardCascadeScript:
+	faceplayer
+	checkflag ENGINE_CASCADEBADGE
+	iftrue .pass
+	jumptext Route23G1NoCascadeText
+.pass
+	jumptext Route23G1PassCascadeText
+
+Route23G1SignScript:
+	jumptext Route23G1SignText
+
+T Route23G1NoEarthText: 只有持有綠色徽章的人/才能從這裡通過！|你還沒有/綠色徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassEarthText: 只有持有綠色徽章的人/才能從這裡通過！|喔！/那是綠色徽章！|好！/請直接過去吧！
+T Route23G1NoVolcanoText: 只有持有深紅徽章的人/才能從這裡通過！|你還沒有/深紅徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassVolcanoText: 只有持有深紅徽章的人/才能從這裡通過！|喔！/那是深紅徽章！|好！/請直接過去吧！
+T Route23G1NoMarshText: 只有持有金色徽章的人/才能從這裡通過！|你還沒有/金色徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassMarshText: 只有持有金色徽章的人/才能從這裡通過！|喔！/那是金色徽章！|好！/請直接過去吧！
+T Route23G1NoSoulText: 只有持有粉紅徽章的人/才能從這裡通過！|你還沒有/粉紅徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassSoulText: 只有持有粉紅徽章的人/才能從這裡通過！|喔！/那是粉紅徽章！|好！/請直接過去吧！
+T Route23G1NoRainbowText: 只有持有彩虹徽章的人/才能從這裡通過！|你還沒有/彩虹徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassRainbowText: 只有持有彩虹徽章的人/才能從這裡通過！|喔！/那是彩虹徽章！|好！/請直接過去吧！
+T Route23G1NoThunderText: 只有持有橘色徽章的人/才能從這裡通過！|你還沒有/橘色徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassThunderText: 只有持有橘色徽章的人/才能從這裡通過！|喔！/那是橘色徽章！|好！/請直接過去吧！
+T Route23G1NoCascadeText: 只有持有藍色徽章的人/才能從這裡通過！|你還沒有/藍色徽章！|要前往寶可夢聯盟，/一定要有它！
+T Route23G1PassCascadeText: 只有持有藍色徽章的人/才能從這裡通過！|喔！/那是藍色徽章！|好！/請直接過去吧！
+T Route23G1SignText: 冠軍之路關口/－寶可夢聯盟
+
+;;TEXTS
+Route23Gen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  7, 139, ROUTE_22_GATE_G1, 3
+	warp_event  8, 139, ROUTE_22_GATE_G1, 4
+	warp_event  4,  31, VICTORY_ROAD_1F_G1, 1
+	warp_event 14,  31, VICTORY_ROAD_2F_G1, 2
+
+	def_coord_events
+	coord_event  0,  35, -1, Route23G1EarthScript
+	coord_event  1,  35, -1, Route23G1EarthScript
+	coord_event  2,  35, -1, Route23G1EarthScript
+	coord_event  3,  35, -1, Route23G1EarthScript
+	coord_event  4,  35, -1, Route23G1EarthScript
+	coord_event  5,  35, -1, Route23G1EarthScript
+	coord_event  6,  35, -1, Route23G1EarthScript
+	coord_event  7,  35, -1, Route23G1EarthScript
+	coord_event  8,  35, -1, Route23G1EarthScript
+	coord_event  9,  35, -1, Route23G1EarthScript
+	coord_event 10,  35, -1, Route23G1EarthScript
+	coord_event 11,  35, -1, Route23G1EarthScript
+	coord_event 12,  35, -1, Route23G1EarthScript
+	coord_event 13,  35, -1, Route23G1EarthScript
+	coord_event  0,  56, -1, Route23G1VolcanoScript
+	coord_event  1,  56, -1, Route23G1VolcanoScript
+	coord_event  2,  56, -1, Route23G1VolcanoScript
+	coord_event  3,  56, -1, Route23G1VolcanoScript
+	coord_event  4,  56, -1, Route23G1VolcanoScript
+	coord_event  5,  56, -1, Route23G1VolcanoScript
+	coord_event  6,  56, -1, Route23G1VolcanoScript
+	coord_event  7,  56, -1, Route23G1VolcanoScript
+	coord_event  8,  56, -1, Route23G1VolcanoScript
+	coord_event  9,  56, -1, Route23G1VolcanoScript
+	coord_event 10,  56, -1, Route23G1VolcanoScript
+	coord_event 11,  56, -1, Route23G1VolcanoScript
+	coord_event 12,  56, -1, Route23G1VolcanoScript
+	coord_event 13,  56, -1, Route23G1VolcanoScript
+	coord_event 14,  56, -1, Route23G1VolcanoScript
+	coord_event 15,  56, -1, Route23G1VolcanoScript
+	coord_event 16,  56, -1, Route23G1VolcanoScript
+	coord_event 17,  56, -1, Route23G1VolcanoScript
+	coord_event 18,  56, -1, Route23G1VolcanoScript
+	coord_event 19,  56, -1, Route23G1VolcanoScript
+	coord_event  0,  85, -1, Route23G1MarshScript
+	coord_event  1,  85, -1, Route23G1MarshScript
+	coord_event  2,  85, -1, Route23G1MarshScript
+	coord_event  3,  85, -1, Route23G1MarshScript
+	coord_event  4,  85, -1, Route23G1MarshScript
+	coord_event  5,  85, -1, Route23G1MarshScript
+	coord_event  6,  85, -1, Route23G1MarshScript
+	coord_event  7,  85, -1, Route23G1MarshScript
+	coord_event  8,  85, -1, Route23G1MarshScript
+	coord_event  9,  85, -1, Route23G1MarshScript
+	coord_event 10,  85, -1, Route23G1MarshScript
+	coord_event 11,  85, -1, Route23G1MarshScript
+	coord_event 12,  85, -1, Route23G1MarshScript
+	coord_event 13,  85, -1, Route23G1MarshScript
+	coord_event 14,  85, -1, Route23G1MarshScript
+	coord_event 15,  85, -1, Route23G1MarshScript
+	coord_event 16,  85, -1, Route23G1MarshScript
+	coord_event 17,  85, -1, Route23G1MarshScript
+	coord_event 18,  85, -1, Route23G1MarshScript
+	coord_event 19,  85, -1, Route23G1MarshScript
+	coord_event  0,  96, -1, Route23G1SoulScript
+	coord_event  1,  96, -1, Route23G1SoulScript
+	coord_event  2,  96, -1, Route23G1SoulScript
+	coord_event  3,  96, -1, Route23G1SoulScript
+	coord_event  4,  96, -1, Route23G1SoulScript
+	coord_event  5,  96, -1, Route23G1SoulScript
+	coord_event  6,  96, -1, Route23G1SoulScript
+	coord_event  7,  96, -1, Route23G1SoulScript
+	coord_event  8,  96, -1, Route23G1SoulScript
+	coord_event  9,  96, -1, Route23G1SoulScript
+	coord_event 10,  96, -1, Route23G1SoulScript
+	coord_event 11,  96, -1, Route23G1SoulScript
+	coord_event 12,  96, -1, Route23G1SoulScript
+	coord_event 13,  96, -1, Route23G1SoulScript
+	coord_event 14,  96, -1, Route23G1SoulScript
+	coord_event 15,  96, -1, Route23G1SoulScript
+	coord_event 16,  96, -1, Route23G1SoulScript
+	coord_event 17,  96, -1, Route23G1SoulScript
+	coord_event 18,  96, -1, Route23G1SoulScript
+	coord_event 19,  96, -1, Route23G1SoulScript
+	coord_event  0, 105, -1, Route23G1RainbowScript
+	coord_event  1, 105, -1, Route23G1RainbowScript
+	coord_event  2, 105, -1, Route23G1RainbowScript
+	coord_event  3, 105, -1, Route23G1RainbowScript
+	coord_event  4, 105, -1, Route23G1RainbowScript
+	coord_event  5, 105, -1, Route23G1RainbowScript
+	coord_event  6, 105, -1, Route23G1RainbowScript
+	coord_event  7, 105, -1, Route23G1RainbowScript
+	coord_event  8, 105, -1, Route23G1RainbowScript
+	coord_event  9, 105, -1, Route23G1RainbowScript
+	coord_event 10, 105, -1, Route23G1RainbowScript
+	coord_event 11, 105, -1, Route23G1RainbowScript
+	coord_event 12, 105, -1, Route23G1RainbowScript
+	coord_event 13, 105, -1, Route23G1RainbowScript
+	coord_event 14, 105, -1, Route23G1RainbowScript
+	coord_event 15, 105, -1, Route23G1RainbowScript
+	coord_event 16, 105, -1, Route23G1RainbowScript
+	coord_event 17, 105, -1, Route23G1RainbowScript
+	coord_event 18, 105, -1, Route23G1RainbowScript
+	coord_event 19, 105, -1, Route23G1RainbowScript
+	coord_event  0, 119, -1, Route23G1ThunderScript
+	coord_event  1, 119, -1, Route23G1ThunderScript
+	coord_event  2, 119, -1, Route23G1ThunderScript
+	coord_event  3, 119, -1, Route23G1ThunderScript
+	coord_event  4, 119, -1, Route23G1ThunderScript
+	coord_event  5, 119, -1, Route23G1ThunderScript
+	coord_event  6, 119, -1, Route23G1ThunderScript
+	coord_event  7, 119, -1, Route23G1ThunderScript
+	coord_event  8, 119, -1, Route23G1ThunderScript
+	coord_event  9, 119, -1, Route23G1ThunderScript
+	coord_event 10, 119, -1, Route23G1ThunderScript
+	coord_event 11, 119, -1, Route23G1ThunderScript
+	coord_event 12, 119, -1, Route23G1ThunderScript
+	coord_event 13, 119, -1, Route23G1ThunderScript
+	coord_event 14, 119, -1, Route23G1ThunderScript
+	coord_event 15, 119, -1, Route23G1ThunderScript
+	coord_event 16, 119, -1, Route23G1ThunderScript
+	coord_event 17, 119, -1, Route23G1ThunderScript
+	coord_event 18, 119, -1, Route23G1ThunderScript
+	coord_event 19, 119, -1, Route23G1ThunderScript
+	coord_event  0, 136, -1, Route23G1CascadeScript
+	coord_event  1, 136, -1, Route23G1CascadeScript
+	coord_event  2, 136, -1, Route23G1CascadeScript
+	coord_event  3, 136, -1, Route23G1CascadeScript
+	coord_event  4, 136, -1, Route23G1CascadeScript
+	coord_event  5, 136, -1, Route23G1CascadeScript
+	coord_event  6, 136, -1, Route23G1CascadeScript
+	coord_event  7, 136, -1, Route23G1CascadeScript
+	coord_event  8, 136, -1, Route23G1CascadeScript
+	coord_event  9, 136, -1, Route23G1CascadeScript
+	coord_event 10, 136, -1, Route23G1CascadeScript
+	coord_event 11, 136, -1, Route23G1CascadeScript
+	coord_event 12, 136, -1, Route23G1CascadeScript
+	coord_event 13, 136, -1, Route23G1CascadeScript
+	coord_event 14, 136, -1, Route23G1CascadeScript
+	coord_event 15, 136, -1, Route23G1CascadeScript
+	coord_event 16, 136, -1, Route23G1CascadeScript
+	coord_event 17, 136, -1, Route23G1CascadeScript
+	coord_event 18, 136, -1, Route23G1CascadeScript
+	coord_event 19, 136, -1, Route23G1CascadeScript
+
+	def_bg_events
+	bg_event  3,  33, BGEVENT_READ, Route23G1SignScript
+
+	def_object_events
+	object_event  4,  35, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardEarthScript, -1
+	object_event 10,  56, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardVolcanoScript, -1
+	object_event  8,  85, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardMarshScript, -1
+	object_event 11,  96, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardSoulScript, -1
+	object_event 12, 105, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardRainbowScript, -1
+	object_event  8, 119, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardThunderScript, -1
+	object_event  8, 136, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardCascadeScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

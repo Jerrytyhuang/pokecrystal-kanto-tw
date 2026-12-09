@@ -932,4 +932,46 @@ INCLUDE "maps/gen1/Route18Gate2FGen1.asm"
 
 SECTION "R1 Map FightingDojoGen1", ROMX
 INCLUDE "maps/gen1/FightingDojoGen1.asm"
+
+SECTION "R1 Map ViridianGymGen1", ROMX
+INCLUDE "maps/gen1/ViridianGymGen1.asm"
+
+SECTION "R1 Map Route22GateGen1", ROMX
+INCLUDE "maps/gen1/Route22GateGen1.asm"
+
+SECTION "R1 Map Route23Gen1", ROMX
+INCLUDE "maps/gen1/Route23Gen1.asm"
+
+SECTION "R1 Map VictoryRoad1FGen1", ROMX
+INCLUDE "maps/gen1/VictoryRoad1FGen1.asm"
+
+SECTION "R1 Map VictoryRoad2FGen1", ROMX
+INCLUDE "maps/gen1/VictoryRoad2FGen1.asm"
+
+SECTION "R1 Map VictoryRoad3FGen1", ROMX
+INCLUDE "maps/gen1/VictoryRoad3FGen1.asm"
+
+SECTION "R1 Map IndigoPlateauGen1", ROMX
+INCLUDE "maps/gen1/IndigoPlateauGen1.asm"
+
+SECTION "R1 Map IndigoPlateauLobbyEra1", ROMX
+INCLUDE "maps/gen1/IndigoPlateauLobbyEra1.asm"
+
+SECTION "R1 Map LoreleisRoomGen1", ROMX
+INCLUDE "maps/gen1/LoreleisRoomGen1.asm"
+
+SECTION "R1 Map BrunosRoomGen1", ROMX
+INCLUDE "maps/gen1/BrunosRoomGen1.asm"
+
+SECTION "R1 Map AgathasRoomGen1", ROMX
+INCLUDE "maps/gen1/AgathasRoomGen1.asm"
+
+SECTION "R1 Map LancesRoomGen1", ROMX
+INCLUDE "maps/gen1/LancesRoomGen1.asm"
+
+SECTION "R1 Map ChampionsRoomGen1", ROMX
+INCLUDE "maps/gen1/ChampionsRoomGen1.asm"
+
+SECTION "R1 Map HallOfFameGen1", ROMX
+INCLUDE "maps/gen1/HallOfFameGen1.asm"
 ; r1maps end

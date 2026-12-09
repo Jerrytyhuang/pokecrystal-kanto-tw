@@ -1,0 +1,85 @@
+; LancesRoom -> LancesRoomGen1, Gen 1 layout (round 1). Walking past (5..6, 11) locks the entrance
+; behind the player (Yellow EVENT_LANCES_ROOM_LOCK_DOOR); Lance blocks the stairs to the Champion.
+	object_const_def
+	const LANCEG1_LANCE
+
+LancesRoomGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_TILES, LanceG1DoorCallback
+
+LanceG1DoorCallback:
+	checkevent EVENT_LANCE_DOOR_G1
+	iftrue .closed
+	changeblock 4, 12, $31
+	changeblock 6, 12, $32
+	endcallback
+.closed
+	changeblock 4, 12, $72
+	changeblock 6, 12, $73
+	endcallback
+
+LanceG1LockDoorScript:
+	checkevent EVENT_LANCE_DOOR_G1
+	iftrue .done
+	setevent EVENT_LANCE_DOOR_G1
+	playsound SFX_ENTER_DOOR
+	changeblock 4, 12, $72
+	changeblock 6, 12, $73
+	reloadmappart
+.done
+	end
+
+LanceG1StairsScript:
+	checkevent EVENT_BEAT_LANCE_G1
+	iftrue .done
+	turnobject PLAYER, RIGHT
+	sjump LanceG1Battle
+.done
+	end
+
+LanceG1Script:
+	faceplayer
+LanceG1Battle:
+	opentext
+	checkevent EVENT_BEAT_LANCE_G1
+	iftrue .beaten
+	writetext LanceG1IntroText
+	waitbutton
+	closetext
+	winlosstext LanceG1WinText, 0
+	loadtrainer WILL, LANCE_G1
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_LANCE_G1
+	opentext
+.beaten
+	writetext LanceG1AfterText
+	waitbutton
+	closetext
+	end
+
+T LanceG1IntroText: 啊！我聽說過你，/<PLAYER>！|我是四天王的/首領！/你可以叫我/龍使阿渡！|你知道龍是/傳說中的/寶可夢吧！|牠們很難捕捉/和培育，但力量/非常強大！|牠們幾乎是/無敵的！|那麼，你準備好/輸了嗎？|你的聯盟挑戰/就到我這裡/為止了，<PLAYER>！
+T! LanceG1WinText: 就這樣吧！|雖然不想承認，/但你是寶可夢/大師了！
+T LanceG1AfterText: 我還是不敢相信/我的龍會輸給/你，<PLAYER>！|你現在是/寶可夢聯盟的/冠軍了！|……本來應該是/這樣，但你還有/一個挑戰。|你還得面對/另一位訓練家！/他的名字是……|<RIVAL>！/他比你先打敗了/四天王！|他才是真正的/寶可夢聯盟/冠軍！
+
+;;TEXTS
+LancesRoomGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event 24, 16, AGATHAS_ROOM_G1, 3
+	warp_event  5,  0, CHAMPIONS_ROOM_G1, 1
+	warp_event  6,  0, CHAMPIONS_ROOM_G1, 2
+
+	def_coord_events
+	coord_event  5, 11, -1, LanceG1LockDoorScript
+	coord_event  6, 11, -1, LanceG1LockDoorScript
+	coord_event  5,  1, -1, LanceG1StairsScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  6,  1, SPRITE_LANCE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, LanceG1Script, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

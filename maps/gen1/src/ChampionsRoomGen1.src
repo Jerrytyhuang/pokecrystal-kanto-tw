@@ -1,0 +1,151 @@
+; ChampionsRoom -> ChampionsRoomGen1, Gen 1 layout (round 1). The rival's Yellow champion team
+; follows his Eevee evolution (Rival3Data 1/2/3: Jolteon/Flareon/Vaporeon; see OaksLab / Route 22).
+; Afterwards Oak arrives and leads the player into the Hall of Fame.
+	object_const_def
+	const CHAMPIONG1_RIVAL
+	const CHAMPIONG1_OAK
+
+ChampionsRoomGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+	callback MAPCALLBACK_OBJECTS, ChampionG1HideOakCallback
+
+ChampionG1HideOakCallback: ; Oak only walks in after the battle
+	setevent EVENT_E4_ENTRANCE_CLOSED_G1
+	endcallback
+
+ChampionG1LeftScript:
+	checkevent EVENT_BEAT_CHAMPION_G1
+	iftrue ChampionG1End
+	readvar VAR_FACING
+	ifnotequal UP, ChampionG1End
+	applymovement PLAYER, ChampionG1WalkInLeftMovement
+	sjump ChampionG1Battle
+
+ChampionG1RightScript:
+	checkevent EVENT_BEAT_CHAMPION_G1
+	iftrue ChampionG1End
+	readvar VAR_FACING
+	ifnotequal UP, ChampionG1End
+	applymovement PLAYER, ChampionG1WalkInRightMovement
+ChampionG1Battle:
+	turnobject CHAMPIONG1_RIVAL, DOWN
+	opentext
+	writetext ChampionG1RivalIntroText
+	waitbutton
+	closetext
+	winlosstext ChampionG1RivalWinText, ChampionG1RivalLossText
+	setlasttalked CHAMPIONG1_RIVAL
+	checkevent EVENT_RIVAL_LAB_WON_G1
+	iffalse .vaporeon
+	checkevent EVENT_ROUTE22_RIVAL1_WON_G1
+	iffalse .flareon
+	loadtrainer RIVAL1, RIVAL1_CHAMPION_G1J
+	sjump .fight
+.flareon
+	loadtrainer RIVAL1, RIVAL1_CHAMPION_G1F
+	sjump .fight
+.vaporeon
+	loadtrainer RIVAL1, RIVAL1_CHAMPION_G1V
+.fight
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CHAMPION_G1
+	opentext
+	writetext ChampionG1RivalAfterText
+	waitbutton
+	closetext
+	playmusic MUSIC_PROF_OAK
+	opentext
+	writetext ChampionG1OakCallText
+	waitbutton
+	closetext
+	appear CHAMPIONG1_OAK
+	applymovement CHAMPIONG1_OAK, ChampionG1OakWalkInMovement
+	turnobject PLAYER, LEFT
+	opentext
+	writetext ChampionG1OakCongratsText
+	waitbutton
+	closetext
+	turnobject CHAMPIONG1_OAK, RIGHT
+	opentext
+	writetext ChampionG1OakDisappointedText
+	waitbutton
+	closetext
+	turnobject CHAMPIONG1_OAK, DOWN
+	opentext
+	writetext ChampionG1OakComeWithMeText
+	waitbutton
+	closetext
+	applymovement CHAMPIONG1_OAK, ChampionG1OakExitMovement
+	disappear CHAMPIONG1_OAK
+	applymovement PLAYER, ChampionG1PlayerExitMovement
+	playsound SFX_EXIT_BUILDING
+	special FadeOutToWhite
+	pause 15
+	warpfacing UP, HALL_OF_FAME_G1, 4, 7
+ChampionG1End:
+	end
+
+ChampionG1WalkInLeftMovement:
+	step UP
+	step UP
+	step RIGHT
+	step UP
+	step_end
+
+ChampionG1WalkInRightMovement:
+	step UP
+	step UP
+	step UP
+	step_end
+
+ChampionG1OakWalkInMovement:
+	step UP
+	step UP
+	step UP
+	step UP
+	step_end
+
+ChampionG1OakExitMovement:
+	step UP
+	step UP
+	step UP
+	step_end
+
+ChampionG1PlayerExitMovement:
+	step LEFT
+	step UP
+	step UP
+	step_end
+
+T ChampionG1RivalIntroText: <RIVAL>：嘿！|我一直在等你/來呢，<PLAYER>！|我的勁敵就是要/夠強，才能讓我/保持鬥志！|在完成寶可夢/圖鑑的同時，/我也到處尋找/強大的寶可夢！|不只是這樣，/我還組了能打敗/任何屬性的隊伍！|而現在！|我是寶可夢聯盟/的冠軍！|<PLAYER>！/你知道這代表/什麼意思嗎？|我來告訴你吧！|我是全世界/最強的訓練家！
+T! ChampionG1RivalWinText: 不！/怎麼可能！/你打敗了我/最強的隊伍！|我那麼努力/才當上聯盟冠軍/耶？|我的時代/這麼快就/結束了？/太不公平了！
+T! ChampionG1RivalLossText: 哈哈哈！/我贏了，我贏了！|你根本不是我的/對手，<PLAYER>！|你能走到我面前/已經很不錯了！|再接再厲吧，/手下敗將！/哈哈哈！
+T ChampionG1RivalAfterText: 為什麼？/我為什麼會輸？|我培育寶可夢/從來沒有/犯過錯……|可惡！/你才是新的/寶可夢聯盟冠軍！|雖然我不太/想承認。
+T ChampionG1OakCallText: 大木：/<PLAYER>！
+T ChampionG1OakCongratsText: 大木：你贏了！/恭喜你！/你是新的寶可夢/聯盟冠軍了！|自從你帶著/皮卡丘出發以後，/你成長了好多！|<PLAYER>，/你真的長大了！
+T ChampionG1OakDisappointedText: 大木：<RIVAL>！/我很失望！|我聽說你打敗了/四天王，/就趕過來了！|可是我到的時候，/你已經輸了！|<RIVAL>！/你明白自己/為什麼會輸嗎？|你忘了要用信任/和愛來對待你的/寶可夢！|不這麼做，/你永遠不可能/再當上冠軍！
+T ChampionG1OakComeWithMeText: 大木：<PLAYER>！|你要明白，/這場勝利不只是/你一個人的功勞！|你和寶可夢之間/的羈絆真是/了不起！|<PLAYER>！/跟我來吧！
+
+;;TEXTS
+ChampionsRoomGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  7, LANCES_ROOM_G1, 2
+	warp_event  4,  7, LANCES_ROOM_G1, 3
+	warp_event  3,  0, HALL_OF_FAME_G1, 1
+	warp_event  4,  0, HALL_OF_FAME_G1, 1
+
+	def_coord_events
+	coord_event  3,  6, -1, ChampionG1LeftScript
+	coord_event  4,  6, -1, ChampionG1RightScript
+
+	def_bg_events
+
+	def_object_events
+	object_event  4,  2, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
+	object_event  3,  7, SPRITE_OAK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_E4_ENTRANCE_CLOSED_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
