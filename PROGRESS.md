@@ -85,6 +85,13 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
   mGBA shim caches 256-byte pages between steps (c1d51f1).
 - RUNS (20:00): full26 (cc44b75): PyBoy /workspace/ktw-states-p26, mGBA /workspace/ktw-states-m26,
   logs /workspace/ktw-work/full_{p,m}26.log.
+- 20:00-21:30 (full26 chains): Giovanni + gap (b) verified in mGBA (farewell same visit, rematch offered on the
+  next visit). Harness fixes: Cycling Road dead-end pockets, Viridian Gym Pokecenter trip when out of potions,
+  DEF-alias event flags, VR boulders outside the loaded object window, EXP blink logged as a known gap.
+  ROM fix 6c6e33f: Crystal's stone table only fires on pit tiles, so the Gen 1 Victory Road floor switches
+  (dummy warps on floor tiles) never opened their walls; boulders on non-pit stone-table warps now run the
+  switch script once and then stay as plain objects.
+- RUNS (21:30): fresh chains on full27 (6c6e33f): /workspace/ktw-states-{p,m}27, logs ktw-work/full_{p,m}27.log.
 - RUNS: PyBoy p7 (/workspace/ktw-states-p7, log /tmp/full_p7.log), mGBA m7 (/workspace/ktw-states-m7,
   /tmp/full_m7.log) on /workspace/ktw-work/full7.gbc.
 - TODO: run seg19 gym -> seg23 champion, fix what they find, Seafoam check, follower (c), translations (d),
