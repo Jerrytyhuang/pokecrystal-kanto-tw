@@ -206,12 +206,17 @@ def exp_text_check():
     if pals != {7}:
         v.shot("fail_exp_pal")
         v.fail(f"text box palettes during EXP text: {pals}")
-    t0 = p1.screen_text()[-6:]
+    t0, m0 = p1.screen_text()[-6:], p1.alt_mode()
     v.tick(3)
-    t1 = p1.screen_text()[-6:]
+    t1, m1 = p1.screen_text()[-6:], p1.alt_mode()
+    if m0 != m1:   # the alt ring was switched on/off in between: bank-1 cells decode differently
+        v.tick(3)
+        t1 = p1.screen_text()[-6:]
+        if p1.alt_mode() != m0:
+            return
     if [x.replace("▼", " ") for x in t0] != [x.replace("▼", " ") for x in t1] and "經驗值！" in "".join(t0) and "經驗值！" in "".join(t1):
         v.shot("fail_exp_jitter")
-        v.fail(f"EXP text changed between settled frames: {t0} vs {t1}")
+        v.fail(f"EXP text changed between settled frames: {t0} vs {t1} (alt ring {m0}->{m1})")
     # only the text box (rows 12-17): the status box at mid-screen uses HUD tiles
     # the orphan detector does not treat as glyphs (e.g. the HP bar next to 皮皮).
     box_orphans = [o for o in p1.orphans() if o[1] >= 12]
