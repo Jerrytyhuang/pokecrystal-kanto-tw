@@ -170,11 +170,18 @@ def buy_many(clerk_xy, wants):
     log(f"mart: money {m0} -> {s2.money()}")
 
 
-def heal_team(frac=0.6, slots=None, tag="heal"):
-    """Revive fainted members and top up the ones under frac from the bag."""
+CHEAP = ("SUPER_POTION", "POTION")
+
+
+def heal_team(frac=0.6, slots=None, tag="heal", cheap=False):
+    """Revive fainted members and top up the ones under frac from the bag.
+    cheap: only (Super) Potions and no Revives, so the Hyper Potions / Revives bought on
+    Cinnabar stay for Victory Road (grinding and the gym use the Pokecenter instead)."""
     for i in (slots if slots is not None else range(pcount())):
         m = mon(i)
         if m["hp"] == 0:
+            if cheap:
+                continue
             it = next((ITEM[n] for n in ("MAX_REVIVE", "REVIVE") if bag_items().get(ITEM[n])), None)
             if it is None:
                 log(f"{tag}: no Revive for slot {i + 1}"); continue
@@ -184,6 +191,8 @@ def heal_team(frac=0.6, slots=None, tag="heal"):
             missing = m["mhp"] - m["hp"]
             order = ("HYPER_POTION", "MAX_POTION", "FULL_RESTORE", "SUPER_POTION", "POTION") if missing <= 200 \
                 else ("MAX_POTION", "FULL_RESTORE", "HYPER_POTION", "SUPER_POTION", "POTION")
+            if cheap:
+                order = CHEAP
             it = next((ITEM[n] for n in order if bag_items().get(ITEM[n])), None)
             if it is None:
                 log(f"{tag}: no potion for slot {i + 1}"); continue
@@ -461,7 +470,14 @@ def seg19_grind_route23():
             route23_to_upper_land()
             continue
         if pk["hp"] < pk["mhp"] * 0.5 or mon(lap)["hp"] == 0:
-            heal_team(0.5, slots=[lap, slot_of(PIKACHU)], tag="grind heal")
+            if mon(lap)["hp"] == 0 or not any(bag_items().get(ITEM[n]) for n in CHEAP):
+                trips += 1
+                log(f"grind: heal at Viridian (trip {trips}), {team_str()}")
+                route23_to_viridian()
+                viridian_to_route23()
+                route23_to_upper_land()
+                continue
+            heal_team(0.5, slots=[lap, slot_of(PIKACHU)], tag="grind heal", cheap=True)
         x, y = spots[i % len(spots)]
         i += 1
         v.walk_to(x, y, timeout_repath=4)
@@ -554,13 +570,13 @@ def seg19_viridian_gym():
             for x, y, const, flag in ts:
                 if p1.event_set(flag):
                     continue
-                heal_team(0.6, tag="vgym heal")
+                heal_team(0.6, tag="vgym heal", cheap=True)
                 if not team_ok(0.5):
                     center_trip("vgym")
                 fight_trainer(x, y, const, flag, f"viridian gym {const}")
             if all(p1.event_set(f) for *_, f in ts):
                 break
-        heal_team(0.95, tag="before giovanni")
+        heal_team(0.95, tag="before giovanni", cheap=True)
         if not team_ok(0.9) or any(mon(i)["hp"] == 0 for i in range(pcount())):
             center_trip("before giovanni")
         gym_leader(2, 1, "GIOVANNI_GYM_G1", "EVENT_BEAT_GIOVANNI_GYM_G1", "giovanni")

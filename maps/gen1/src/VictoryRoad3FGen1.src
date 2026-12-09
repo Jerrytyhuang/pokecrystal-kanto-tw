@@ -1,5 +1,5 @@
 ; VictoryRoad3F -> VictoryRoad3FGen1, Gen 1 layout (round 1). The floor switch (3,5) opens block
-; (5,3); pushing a boulder into the hole (23,15) drops it to 2F. Both are dummy warps for Crystal's
+; (x 3, y 5 = tiles 6,10); pushing a boulder into the hole (23,15) drops it to 2F. Both are dummy warps for Crystal's
 ; stone table (the hole's warp lands on 2F, in case the tile is a pit).
 	object_const_def
 	const VR3FG1_TRAINER1
@@ -23,7 +23,7 @@ VictoryRoad3FGen1_MapScripts:
 VR3FG1SwitchCallback:
 	checkevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
 	iffalse .done
-	changeblock 10, 6, $1d
+	changeblock 6, 10, $1d
 .done
 	endcallback
 
@@ -50,7 +50,7 @@ VR3FG1Switch:
 	iftrue .done
 	setevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
 	playsound SFX_STRENGTH
-	changeblock 10, 6, $1d
+	changeblock 6, 10, $1d
 	reloadmappart
 .done
 	end
