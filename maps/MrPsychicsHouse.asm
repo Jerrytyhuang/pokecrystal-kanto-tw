@@ -11,13 +11,25 @@ MrPsychic:
 	opentext
 	checkevent EVENT_GOT_TM29_PSYCHIC
 	iftrue .AlreadyGotItem
+	checkevent EVENT_KANTO_ERA_GSC_BIT
+	iftrue .gsc1
+	writetext MrPsychicYellowText1 ; round 1-2 (Yellow)
+	sjump .gave_text
+.gsc1
 	writetext MrPsychicText1
+.gave_text
 	promptbutton
 	verbosegiveitem TM_PSYCHIC_M
 	iffalse .Done
 	setevent EVENT_GOT_TM29_PSYCHIC
 .AlreadyGotItem:
+	checkevent EVENT_KANTO_ERA_GSC_BIT
+	iftrue .gsc2
+	writetext MrPsychicYellowText2
+	sjump .text2_done
+.gsc2
 	writetext MrPsychicText2
+.text2_done
 	waitbutton
 .Done:
 	closetext
@@ -36,6 +48,22 @@ MrPsychicText1:
 	para "…I got it!"
 
 	para "You wanted this!"
+	done
+
+MrPsychicYellowText1:
+	text "……等等！"
+	line "什麼都別說！"
+
+	para "你想要的"
+	line "就是這個吧！"
+	done
+
+MrPsychicYellowText2:
+	text "招式學習器２９"
+	line "是精神強念！"
+
+	para "它可以降低"
+	line "對手的特殊能力。"
 	done
 
 MrPsychicText2:

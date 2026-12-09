@@ -15,10 +15,31 @@ SaffronMartClerkScript:
 	end
 
 SaffronMartCooltrainerMScript:
+	checkevent EVENT_KANTO_ERA_GSC_BIT
+	iftrue .gsc
+	jumptextfaceplayer SaffronMartYellowSuperNerdText ; round 1-2 (Yellow)
+.gsc
 	jumptextfaceplayer SaffronMartCooltrainerMText
 
 SaffronMartCooltrainerFScript:
+	checkevent EVENT_KANTO_ERA_GSC_BIT
+	iftrue .gsc
+	jumptextfaceplayer SaffronMartYellowCooltrainerFText
+.gsc
 	jumptextfaceplayer SaffronMartCooltrainerFText
+
+SaffronMartYellowSuperNerdText:
+	text "黃金噴霧比"
+	line "白銀噴霧更持久，"
+	cont "能讓弱小的"
+	cont "寶可夢不敢靠近！"
+	done
+
+SaffronMartYellowCooltrainerFText:
+	text "活力碎片很貴，"
+	line "但可以讓瀕死的"
+	cont "寶可夢復活！"
+	done
 
 SaffronMartCooltrainerMText:
 	text "There's a big"

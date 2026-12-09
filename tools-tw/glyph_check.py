@@ -90,9 +90,12 @@ def garbled():
     tm = [pb.memory[base + i] for i in range(360)]
     am = [pb.memory[ab + i] for i in range(360)]
     bad = []
+    sq = squeezed_cells(tm, am, mode)
     for y in range(17):
         for x in range(19):
             t, at = tm[y * 20 + x], am[y * 20 + x]
+            if (x, y) in sq:
+                continue
             sl = p1._slot_of(t, at, mode)
             if sl is None or t % 4 or tm[y * 20 + x + 1] != t + 1 or tm[(y + 1) * 20 + x] != t + 2:
                 continue
@@ -106,6 +109,38 @@ def garbled():
                 bad.append((x, y, k2c.get(key & 0x7fff, "?")))
     return bad
 
+
+
+def squeezed_cells(tm, am, mode):
+    """{(x, y)} of glyph tiles in a squeezed run: long names (e.g. 4-glyph move / item
+    names in 7 cells) are packed, so a 2x2 cell holds parts of two glyphs and is no
+    single font bitmap.  Such a run has a ring tile whose right neighbour is a ring tile
+    that does not continue it (t, then not t+1)."""
+    import play_slice1 as p1
+    out = set()
+    for y in range(18):
+        ring = [p1._slot_of(tm[y * 20 + x], am[y * 20 + x], mode) is not None for x in range(20)]
+        hit = False
+        for x in range(19):
+            t = tm[y * 20 + x]
+            if ring[x] and ring[x + 1] and t % 4 == 0 and tm[y * 20 + x + 1] != t + 1:
+                hit = True
+        if not hit:
+            continue
+        x = 0
+        while x < 20:
+            if not ring[x]:
+                x += 1
+                continue
+            x0 = x
+            while x < 20 and ring[x]:
+                x += 1
+            run = range(x0, x)
+            if any(tm[y * 20 + i] % 4 == 0 and i + 1 < x and tm[y * 20 + i + 1] != tm[y * 20 + i] + 1 for i in run):
+                for i in run:
+                    out.add((i, y))
+                    out.add((i, y - 1))   # lower half rows: the cell starts one row up
+    return out
 
 WATCH = {"hits": [], "frames": 0, "shots": 0}
 
@@ -193,6 +228,7 @@ def displayed_text():
     tm = [pb.memory[base + i] for i in range(360)]
     am = [pb.memory[ab + i] for i in range(360)]
     rows, bad = [], []
+    sq = squeezed_cells(tm, am, mode)
     for y in range(18):
         out, x = [], 0
         while x < 20:
@@ -209,7 +245,9 @@ def displayed_text():
                     ch = rev.get(_norm({p for p, c in cell.items() if c != bgc}))
                 if ch is None and ink and keys[sl] and keys[sl] not in k2c:
                     ch = "#"              # 12 px digit pair (TW_PrintNumBig), not a font glyph
-                if ch is None and ink:
+                if ch is None and ink and (x, y) in sq:
+                    ch = "≈"              # squeezed long name: not one font bitmap per cell
+                elif ch is None and ink:
                     bad.append((x, y))
                     ch = "▒"
                 out.append(ch or " ")

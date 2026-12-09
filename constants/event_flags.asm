@@ -2033,6 +2033,7 @@ DEF EVENT_GIOVANNI_LEFT_GYM_G1 EQU EVENT_TEMPORARY_UNTIL_MAP_RELOAD_6 ; Yellow: 
 ; Saved with the rest of wEventFlags, so PKHeX just sees 8 event flags.
 	assert const_value % 8 == 0, "Kanto era byte must be byte-aligned"
 DEF KANTO_ERA_EVENT_BYTE EQU const_value / 8
+DEF EVENT_KANTO_ERA_GSC_BIT EQU const_value + 1 ; set only in round 3 (KANTO_ERA_GSC = 3)
 	const_skip 8
 ; Gen 1 Kanto slice 2 (this hack)
 	const EVENT_HIDE_VIRIDIAN_OLD_MAN_AWAKE

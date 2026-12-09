@@ -1269,8 +1269,15 @@ def buy_items(clerk_xy, name, qty, index=None):
         need(ty is not None, f"mart: {name} listed")
         need(_cursor_to_row(ty), f"mart: cursor on {name}")
     v.tap("a", 4, 30)
-    for _ in range(qty - 1):
-        v.tap("up", 3, 10)
+    for _ in range(60):           # wait for the quantity box ("要買幾個？" ×01)
+        if "×01" in "".join(screen_text()):
+            break
+        v.tick(4)
+    for _ in range(3 * qty + 10):
+        if f"×{qty:02d}" in "".join(screen_text()):
+            break
+        v.tap("up", 3, 10); p1.settle(3)
+    need(f"×{qty:02d}" in "".join(screen_text()), f"mart: quantity {qty}")
     v.tap("a", 4, 30)
     for _ in range(40):
         if v.yes_no_visible():
