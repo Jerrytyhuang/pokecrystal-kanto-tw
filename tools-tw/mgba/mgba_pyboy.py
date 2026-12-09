@@ -56,6 +56,7 @@ class MGBA:
                 open(sav, "wb").write(data)
         self.p = subprocess.Popen([os.environ.get("KTW_SERVER") or os.path.join(HERE, "mgba_server"), str(rom), sav],
                                   stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        self._pages = {}
         self.memory = _Mem(self)
         self.register_file = _Regs(self)
         self.screen = _Screen(self)
@@ -74,11 +75,21 @@ class MGBA:
                 self.syms[name] = (int(b, 16), int(a, 16))
 
     def _cmd(self, s):
+        if not s.startswith(("r8 ", "rd ", "pc")):
+            self._pages = {}   # memory may change: run / w8 / sload / watch
         self.p.stdin.write((s + "\n").encode()); self.p.stdin.flush()
         return self.p.stdout.readline().decode().strip()
 
     def _r8(self, a, seg):
-        return int(self._cmd(f"r8 {a} {seg}"))
+        # read whole 256-byte pages (one round trip) and keep them until the emulator runs
+        # or memory is written; I/O and OAM ($FE00+) are always read directly.
+        if a >= 0xFE00:
+            return int(self._cmd(f"r8 {a} {seg}"))
+        key = (a >> 8, seg)
+        page = self._pages.get(key)
+        if page is None:
+            page = self._pages[key] = bytes.fromhex(self._cmd(f"rd {a & 0xFF00} {seg} 256"))
+        return page[a & 0xFF]
 
     def set_emulation_speed(self, s):
         pass
