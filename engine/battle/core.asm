@@ -7354,8 +7354,8 @@ GiveExperiencePoints:
 	ld b, 10
 	ld c, 9
 	call Textbox
-	hlcoord 11, 1
-	ld bc, 4
+	hlcoord 10, 1 ; Kanto TW: labels 10-13, 3 big digits 15-18 (they took 14-17,
+	ld bc, 6      ; over the label's 2nd glyph)
 	predef PrintTempMonStats
 	ld c, 30
 	call DelayFrames
