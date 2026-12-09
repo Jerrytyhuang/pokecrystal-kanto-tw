@@ -1396,6 +1396,10 @@ def use_healing_items(frac=0.6, max_uses=6):
         lv, hp, mhp, _, _ = party()
         if hp >= mhp * frac:
             break
+        if hp == 0:
+            # a fainted lead needs a Revive (play_round1_m2.heal_team), not a potion
+            log("lead fainted: no potion use")
+            return False
         items = dict(p1.bag_pocket(v.addr("wNumItems")))
         pick = next((i for i in (0x12, 0x11, 0x10) if items.get(i)), None)
         if pick is None:

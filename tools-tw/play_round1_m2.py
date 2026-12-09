@@ -965,6 +965,7 @@ def seg22_lance():
     v.tick(40)
     v.shot("r1m2_lance_room")
     heal_team(0.8, tag="before lance")
+    ram_refresh()      # the entrance door blocks are set by the map callback
     walk_robust(5, 2, "lance room")
     need(p1.event_set("EVENT_LANCE_DOOR_G1"), "the door locked behind the player")
     def trigger():

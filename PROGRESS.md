@@ -1,5 +1,14 @@
-# TEST BUILD (2026-12-09 22:40 Asia/Taipei) - for play-testing, NOT the verified M2 release
-- NEWEST: ROM code = 16ced06 (VR 2F switch fix c2e69d3 + VR 3F switch opens Yellow's block); patched ROM SHA1 a2fa91032cdd95bdbf6d140056ca6ecb41132f4b
+# TEST BUILD (2026-12-09 23:50 Asia/Taipei) - for play-testing, NOT the verified M2 release
+- NEWEST: ROM code = 915d69d; patched ROM SHA1 852061389db9fec1349086cd297a87071e1ed9de
+- patches/test/pokecrystal-kanto-tw-test-915d69d.bps  SHA1 04ccc7d2b1ff5fa04e14427255dbbb39a00c8ca8 (US Crystal v1.0)
+- patches/test/pokecrystal-kanto-tw-test-915d69d.ips  SHA1 39a33a28071fd7f9feab5503dd31a5c9716fa2d8 (v1.0 or v1.1)
+- Checked: BPS on v1.0, IPS on v1.0 and v1.1 all give 85206138...; boots and plays in the PyBoy/mGBA full runs (full31).
+- Fixes over 16ced06 (player-blocking): Lorelei/Bruno/Agatha exits had no warp collision after the win (could not leave the room);
+  entering Bruno's / Agatha's room crashed to a reset (walk-in movement pointed into Lorelei's bank);
+  Route 22 League sign read text from another bank. New lint check_script_banks.
+- 16ced06 / c2e69d3 / 6c6e33f below are superseded.
+## Superseded test build (22:40)
+- ROM code = 16ced06 (VR 2F switch fix c2e69d3 + VR 3F switch opens Yellow's block); patched ROM SHA1 a2fa91032cdd95bdbf6d140056ca6ecb41132f4b
 - patches/test/pokecrystal-kanto-tw-test-16ced06.bps  SHA1 9c83603243236f38e0be4b089ca4c83ef54db0b5 (US Crystal v1.0)
 - patches/test/pokecrystal-kanto-tw-test-16ced06.ips  SHA1 9f7f3f7b2e3575b0aa1656ef5d1e1bcf390c7480 (v1.0 or v1.1)
 - Checked: BPS on v1.0, IPS on v1.0 and v1.1 all give a2fa9103...; boots and plays in the PyBoy/mGBA full runs (full29).
