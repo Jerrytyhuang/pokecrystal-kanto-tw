@@ -65,10 +65,18 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
     hBGMapMode 0 (wTWAttrDirty); wTempTilemap restore puts bank bits back (wTWTempCellTile) - fixes the
     party names after the forget-move box. Compat 可以/不行 moved right of the level.  (b14f351)
   - allocator passes: free > main-ring backup-only (healable) > alt backup-only > evict.
-  - alt slots invalidated after GetAnimatedFrontpic (anim frames live in VRAM bank 1 $9000).
+  - (tried + reverted in bc868ea: invalidating alt slots after GetAnimatedFrontpic broke Pokedex pins.)
   - level-up stat box: 3-digit stats covered the label's 2nd glyph (攻擊 -> 攻?) (2acc749).
   - zh-TW: Route 5 gate teacher, prize-room TM menu spacing; text-width lint resolves {d:CONST}.
   - harness: naming-screen A retry; mart cursor by menu index; teach_hm scroll end needs 3 equal screens.
+- 18:40-18:50: Pokedex entry overflow in mGBA fixed (4dd3a86: DexPin ignores backups; backups made before the
+  alt ring was on no longer count overworld tile ids < $78 as alt slots - wTWAltFloor/wTWTempPreAlt/wTWMarkNoAlt);
+  slice 1 passes in both emulators.  Battle "come back" texts started with a 2nd comma and wrapped past the box
+  (02004e2).  The player's squeezed HUD name (4-glyph names are packed, slots carry no glyph key, so the heal
+  cannot redraw them) showed party-menu glyphs after switching / cancelling the party or bag menu: core.asm
+  redraws both HUDs after those menus close (2bed26c).
+- RUNS (18:50): fresh chains on full25 (2bed26c, sha1 c37c71be...): PyBoy /workspace/ktw-states-p25,
+  mGBA /workspace/ktw-states-m25, logs /workspace/ktw-work/full_{p,m}25.log.
 - RUNS: PyBoy p7 (/workspace/ktw-states-p7, log /tmp/full_p7.log), mGBA m7 (/workspace/ktw-states-m7,
   /tmp/full_m7.log) on /workspace/ktw-work/full7.gbc.
 - TODO: run seg19 gym -> seg23 champion, fix what they find, Seafoam check, follower (c), translations (d),
