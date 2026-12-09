@@ -148,7 +148,7 @@ def handle_yes_no(tag):
         victim = next(m for m in FORGET_ORDER if m in moves)
         idx = moves.index(victim) + 1
         menu_cursor_to(idx)
-        glyph_screen_check(f"s2_forget_{len(STATS['learned'])}", ("招式",))
+        glyph_screen_check(f"s2_forget_{len(STATS['learned'])}", ("招式",), cut_ok=True)
         v.tap("a", 4, 40)
         for _ in range(20):         # "1、2…噗！" -> the old move is gone, the new one learned
             if not v.yes_no_visible() and "哪個招式" not in "".join(screen_text()):
@@ -511,11 +511,18 @@ def fight_battle(timeout=40000, allow_loss=False):
 import glyph_check as gc
 
 
-def glyph_screen_check(tag, need_text=(), shot=True, fatal=True):
+def glyph_screen_check(tag, need_text=(), shot=True, fatal=True, cut_ok=False):
     """The screen as displayed (glyphs read back from VRAM pixels) must have no unreadable /
     half-overwritten glyph cell, no cell whose VRAM tiles are not the glyph its slot owns, and
-    must show every string of `need_text` (spaces ignored).  Screenshot `tag`."""
+    must show every string of `need_text` (spaces ignored).  Screenshot `tag`.
+    cut_ok: a cell right against a box's left border may be the first cell of a squeezed
+    (packed) long name whose rest the box covers, e.g. party names under the forget-move box."""
     rows, bad = gc.displayed_text()
+    if cut_ok and bad:
+        tm = [M(A("wTilemap") + i) for i in range(360)]
+        frame = range(0x79, 0x7f)
+        bad = [(x, y) for (x, y) in bad
+               if not (x + 2 < 20 and (tm[y * 20 + x + 2] in frame or (y < 17 and tm[(y + 1) * 20 + x + 2] in frame)))]
     g = gc.garbled()
     if shot:
         v.shot(tag)

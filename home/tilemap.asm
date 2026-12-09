@@ -1,6 +1,11 @@
 ClearBGPalettes::
 	call ClearPalettes
 WaitBGMap::
+; Kanto TW: alt-ring glyphs placed while hBGMapMode was 0 need their
+; bank-1 attributes sent too (mode 1 sends tile ids only)
+	ld a, [wTWAttrDirty]
+	and a
+	jr nz, WaitBGMap2.attrs
 ; Tell VBlank to update BG Map
 	ld a, 1 ; BG Map 0 tiles
 	ldh [hBGMapMode], a
@@ -13,7 +18,9 @@ WaitBGMap2::
 	ldh a, [hCGB]
 	and a
 	jr z, .bg0
-
+.attrs
+	xor a
+	ld [wTWAttrDirty], a
 	ld a, 2
 	ldh [hBGMapMode], a
 	ld c, 4

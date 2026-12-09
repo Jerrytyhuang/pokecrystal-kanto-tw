@@ -321,7 +321,7 @@ PlacePartyMonTMHMCompatibility:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 12, 2
+	hlcoord 15, 1 ; Kanto TW: right of the level, level with the name (the 6th row 2 is under the textbox)
 .loop
 	push bc
 	push hl
@@ -372,7 +372,7 @@ PlacePartyMonEvoStoneCompatibility:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 12, 2
+	hlcoord 15, 1 ; Kanto TW: right of the level, level with the name (the 6th row 2 is under the textbox)
 .loop
 	push bc
 	push hl

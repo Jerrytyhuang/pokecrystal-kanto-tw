@@ -427,8 +427,18 @@ TW_WriteGlyphMap:
 	jr z, .no_poke
 	ldh a, [rLCDC]
 	add a
-	call c, TW_PokeBGMap
+	jr nc, .no_poke
+	call TW_PokeBGMap
+	jr .poked
 .no_poke
+	; a bank-1 (alt ring) glyph left only in wAttrmap: the next WaitBGMap
+	; also sends the attributes (mode 1 sends tile ids only)
+	ld a, [wTWTileAttr]
+	and OAM_BANK1
+	jr z, .poked
+	ld a, 1
+	ld [wTWAttrDirty], a
+.poked
 	ldh a, [hInMenu]
 	and a
 	call z, PrintLetterDelay
@@ -735,8 +745,17 @@ TW_AllocSlot:
 	ret
 
 .no_alt_scan
-	ld e, 1 ; pass 1: free slots only (state < 1)
+	; pass 1: free slots (main ring, then the bank-1 ring)
+	; pass 2: main-ring slots held only by a backup (a restore re-draws them
+	;         from the recorded owner keys)
+	; pass 3: bank-1 slots held only by a backup (no owner keys: last resort
+	;         before evicting a slot that is on screen)
+	ld d, 1
+	ld e, 1 ; state < e
 .pass
+	ld a, d
+	cp 3
+	jr z, .alt_ring
 	; main ring, from the ring pointer
 	ld a, [wTWFontSlot]
 	ld b, a
@@ -757,6 +776,10 @@ TW_AllocSlot:
 .wrap_ok
 	dec c
 	jr nz, .find
+	ld a, d
+	cp 2
+	jr z, .next_pass
+.alt_ring
 	; then the bank-1 ring
 	ld a, [wTWAltOK]
 	and a
@@ -786,9 +809,10 @@ TW_AllocSlot:
 	dec c
 	jr nz, .afind
 .next_pass
-	inc e ; pass 2: also slots only held by a backup
-	ld a, e
-	cp 3
+	ld e, 2
+	inc d
+	ld a, d
+	cp 4
 	jr c, .pass
 .evict
 	ld a, [wTWPinSlots]
@@ -839,6 +863,16 @@ TW_AllocSlot:
 ; whose slot changed owner is drawn again from its recorded glyph.
 
 TW_OnTempBackup::
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWCellTile)
+	ldh [rWBK], a
+	ld hl, wTWCellTile
+	ld de, wTWTempCellTile
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+	call CopyBytes
+	pop af
+	ldh [rWBK], a
 	ld de, wTWTempKeys
 	jr TW_SaveRingKeys
 
@@ -904,12 +938,72 @@ TW_KeepDisplayedGlyphs::
 TW_HealTempRestore::
 	push bc
 	push de
+	call TW_RestoreCellBanks
 	hlcoord 0, 0
 	lb bc, SCREEN_HEIGHT - 1, SCREEN_WIDTH - 1
 	ld de, wTWTempKeys
 	call TW_HealRegion
 	pop de
 	pop bc
+	ret
+
+; wTempTilemap is back in wTilemap but wAttrmap still has the closing box's
+; VRAM-bank bits: set them again for the restored bank-1 glyph cells (from
+; wTWTempCellTile) and clear the ones only the box's own bank-1 glyphs had.
+TW_RestoreCellBanks:
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWCellTile)
+	ldh [rWBK], a
+	ld hl, wTWCellTile
+	ld de, wTWTempCellTile
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.loop
+	push bc
+	ld a, [de] ; recorded at backup time
+	ld b, a
+	ld c, [hl] ; the box's record
+	ld [hl], 0
+	push hl
+	push de
+	ld de, wTilemap - wTWCellTile
+	add hl, de
+	ld a, b
+	and a
+	jr z, .not_glyph
+	ld a, [hl]
+	inc a
+	cp b
+	jr nz, .not_glyph
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	set B_OAM_BANK1, [hl]
+	pop de
+	pop hl
+	ld [hl], b
+	jr .next
+.not_glyph
+	ld a, c
+	and a
+	jr z, .keep
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	res B_OAM_BANK1, [hl]
+.keep
+	pop de
+	pop hl
+.next
+	inc hl
+	inc de
+	pop bc
+	dec bc
+	ld a, b
+	or c
+	jr nz, .loop
+	ld a, 1
+	ld [wTWAttrDirty], a
+	pop af
+	ldh [rWBK], a
 	ret
 
 TW_OnWindowRestore::
@@ -1541,6 +1635,19 @@ TW_InvalidateGlyphCache::
 	xor a
 	ld hl, wTWSlotGlyph
 	ld bc, TW_TOTAL_SLOTS * 2
+	call ByteFill
+	pop af
+	ldh [rWBK], a
+	ret
+
+TW_InvalidateAltSlots::
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	xor a
+	ld hl, wTWSlotGlyph + TW_RING_SLOTS * 2
+	ld bc, (TW_TOTAL_SLOTS - TW_RING_SLOTS) * 2
 	call ByteFill
 	pop af
 	ldh [rWBK], a

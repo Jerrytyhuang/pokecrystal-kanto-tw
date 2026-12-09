@@ -899,6 +899,7 @@ wTWSkipHeal:: db ; 1 = the next window restore is closed again at once: no glyph
 wTWBackupOK:: db ; 0 = wTWBackupMask must be rebuilt (a backup changed)
 wTWPinSlots:: db ; main-ring slots 0..n-1 reserved (Pokedex sidebar labels)
 wTWInvert:: db ; $80 = draw 12x12 glyphs white-on-black (Pokedex list)
+wTWAttrDirty:: db ; 1 = a bank-1 glyph attribute is only in wAttrmap (placed with hBGMapMode 0)
 wTWPikaMood:: db ; follower Pikachu mood (Yellow), 0 = not set yet (= $80); not saved
 
 
@@ -1952,6 +1953,9 @@ wTWAltPtr:: db
 ; per screen cell: bank-1 glyph tile id + 1 placed there (0 = none), so CGB
 ; layouts that rebuild wAttrmap keep the VRAM-bank bit of those glyphs
 wTWCellTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
+; wTWCellTile when wTempTilemap was taken: a restore puts the VRAM-bank bits of
+; its bank-1 glyphs back (wAttrmap is not part of that backup)
+wTWTempCellTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
 
 
 SECTION "WRAM 1", WRAMX

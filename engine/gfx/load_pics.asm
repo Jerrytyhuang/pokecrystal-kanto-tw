@@ -71,6 +71,9 @@ GetAnimatedFrontpic:
 	ldh [hBGMapMode], a
 	call _GetFrontpic
 	call GetAnimatedEnemyFrontpic
+	; Kanto TW: the animation frames went to VRAM bank 1 $9000, where the
+	; alt glyph ring lives: its cached glyphs must be drawn again
+	farcall TW_InvalidateAltSlots
 	pop af
 	ldh [rWBK], a
 	ret

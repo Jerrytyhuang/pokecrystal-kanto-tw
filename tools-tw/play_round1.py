@@ -698,10 +698,13 @@ def teach_hm(move_zh, move_id, slot, tag):
         if visible():
             break
         # HMs sit after every TM in the TM/HM pocket: scroll down until the list stops moving
-        last = None
-        for _ in range(70):
+        last, same = None, 0
+        for _ in range(90):
             scr = p1.screen_text()
-            if visible() or scr == last:
+            if visible():
+                break
+            same = same + 1 if scr == last else 0
+            if same >= 3:            # a tap can be dropped while the list redraws
                 break
             last = scr
             v.tap("down", 3, 10); p1.settle(4)
