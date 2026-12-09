@@ -1042,6 +1042,11 @@ def spin_walk(tx, ty, tag, tries=6):
             mash_text(tag=tag)
             if where()[1:] != land:
                 log(f"  {tag}: expected {land}, at {where()} (replanning)")
+                # a menu left open (e.g. the start menu after a heal) eats the steps: close it
+                for _ in range(6):
+                    if not any(w in "".join(p1.screen_text()) for w in ("背包", "圖鑑", "關閉")):
+                        break
+                    v.tap("b", 4, 20)
                 break
         else:
             return where()[1:] == (tx, ty)
