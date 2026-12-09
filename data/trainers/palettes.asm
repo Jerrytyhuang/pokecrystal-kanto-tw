@@ -78,3 +78,5 @@ INCBIN "gfx/trainers/grunt_f.gbcpal", middle_colors
 INCBIN "gfx/trainers/mysticalman.gbcpal", middle_colors
 
 	assert_table_length NUM_TRAINER_CLASSES + 1
+	era1_pic_palettes
+	assert_table_length NUM_TRAINER_PICS + 1

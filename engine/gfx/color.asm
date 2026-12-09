@@ -703,6 +703,7 @@ GetFrontpicPalettePointer:
 	ld a, [wTrainerClass]
 
 GetTrainerPalettePointer:
+	call Era1TrainerPicIndex
 	ld l, a
 	ld h, 0
 	add hl, hl

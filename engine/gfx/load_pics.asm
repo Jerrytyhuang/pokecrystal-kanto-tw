@@ -310,27 +310,41 @@ GetTrainerPic:
 	ld a, [wTrainerClass]
 	and a
 	ret z
-	cp NUM_TRAINER_CLASSES + 1
+	call Era1TrainerPicIndex
+	cp NUM_TRAINER_PICS + 1
 	ret nc
+	push af
 	call WaitBGMap
 	xor a
 	ldh [hBGMapMode], a
-	ld hl, TrainerPicPointers
-	ld a, [wTrainerClass]
+	pop af
 	dec a
+	cp NUM_TRAINER_CLASSES
+	jr c, .crystal_pic
+	sub NUM_TRAINER_CLASSES
+	ld hl, Era1TrainerPicPointers ; round 1: pret pokeyellow pics (real banks)
+	ld bc, BANK(Era1TrainerPicPointers) << 8 | 0
+	jr .got_table
+.crystal_pic
+	ld hl, TrainerPicPointers
+	ld bc, BANK(TrainerPicPointers) << 8 | 1
+.got_table
+	push bc
 	ld bc, 3
 	call AddNTimes
+	pop bc ; b = table bank, c = 1 if FixPicBank-encoded
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wDecompressScratch)
 	ldh [rWBK], a
 	push de
-	ld a, BANK(TrainerPicPointers)
+	ld a, b
 	call GetFarByte
-	call FixPicBank
+	dec c
+	call z, FixPicBank
 	push af
 	inc hl
-	ld a, BANK(TrainerPicPointers)
+	ld a, b
 	call GetFarWord
 	pop af
 	ld de, wDecompressScratch

@@ -105,6 +105,10 @@
 	const SPRITE_RAIKOU ; 65
 	const SPRITE_STANDING_YOUNGSTER ; 66
 	const SPRITE_GIOVANNI_G1 ; 67 (round 1; pret pokeyellow gfx)
+	const SPRITE_JESSIE_G1 ; 68 (round 1; pret pokeyellow gfx)
+	const SPRITE_JAMES_G1 ; 69 (round 1; pret pokeyellow gfx)
+	const SPRITE_LORELEI_G1 ; 6a (round 1; pret pokeyellow gfx)
+	const SPRITE_AGATHA_G1 ; 6b (round 1; pret pokeyellow gfx)
 DEF NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)

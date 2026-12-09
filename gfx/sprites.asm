@@ -111,3 +111,7 @@ StandingYoungsterSpriteGFX::   INCBIN "gfx/sprites/standing_youngster.2bpp"
 SECTION "Sprites G1", ROMX
 
 GiovanniG1SpriteGFX::          INCBIN "gfx/sprites/giovanni_g1.2bpp"
+JessieG1SpriteGFX::            INCBIN "gfx/sprites/jessie_g1.2bpp"
+JamesG1SpriteGFX::             INCBIN "gfx/sprites/james_g1.2bpp"
+LoreleiG1SpriteGFX::           INCBIN "gfx/sprites/lorelei_g1.2bpp"
+AgathaG1SpriteGFX::            INCBIN "gfx/sprites/agatha_g1.2bpp"
