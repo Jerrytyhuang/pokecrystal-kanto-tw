@@ -77,6 +77,14 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
   redraws both HUDs after those menus close (2bed26c).
 - RUNS (18:50): fresh chains on full25 (2bed26c, sha1 c37c71be...): PyBoy /workspace/ktw-states-p25,
   mGBA /workspace/ktw-states-m25, logs /workspace/ktw-work/full_{p,m}25.log.
+- 19:00-20:00: harness: mart quantity steps with varied holds (038f9f6), heal before Mt. Moon J&J (a00b596).
+  PyBoy p25 failed seg7_route8: learn-move YES/NO box showed a garbled 否 (alt-ring slot reused from the
+  glyph cache after the enemy's animated front pic had overwritten VRAM bank 1 $9000). Fix cc44b75: clear the
+  alt-ring cache keys after GetAnimatedFrontpic, now preserving hl/de/bc (the earlier attempt clobbered them,
+  which is what broke the Pokedex). Slice 1 incl. Pokedex OK in both emulators on full26.
+  mGBA shim caches 256-byte pages between steps (c1d51f1).
+- RUNS (20:00): full26 (cc44b75): PyBoy /workspace/ktw-states-p26, mGBA /workspace/ktw-states-m26,
+  logs /workspace/ktw-work/full_{p,m}26.log.
 - RUNS: PyBoy p7 (/workspace/ktw-states-p7, log /tmp/full_p7.log), mGBA m7 (/workspace/ktw-states-m7,
   /tmp/full_m7.log) on /workspace/ktw-work/full7.gbc.
 - TODO: run seg19 gym -> seg23 champion, fix what they find, Seafoam check, follower (c), translations (d),
