@@ -1,4 +1,10 @@
-# TEST BUILD (2026-12-09 22:10 Asia/Taipei) - for play-testing, NOT the verified M2 release
+# TEST BUILD (2026-12-09 22:25 Asia/Taipei) - for play-testing, NOT the verified M2 release
+- NEWEST: ROM code = c2e69d3 (Victory Road 2F/3F boulder switch fix); patched ROM SHA1 e95359d91b152ebaeb918ca9015cbd727b076a6d
+- patches/test/pokecrystal-kanto-tw-test-c2e69d3.bps  SHA1 fa0eb297a76764a8f91f3aab017e47a27e92e899 (US Crystal v1.0)
+- patches/test/pokecrystal-kanto-tw-test-c2e69d3.ips  SHA1 1c8df2b61e61bbefb7674aec5c28a8873abb6d38 (v1.0 or v1.1)
+- Checked: BPS on v1.0, IPS on v1.0 and v1.1 all give e95359d9...; same ROM boots and plays in the PyBoy/mGBA full runs (full28).
+- Older test build 6c6e33f (below) has a Victory Road switch bug (the 2F switch never fires); use c2e69d3.
+## Older test build (22:10)
 - ROM code = 6c6e33f (HEAD 7d4e804 adds only harness/docs); patched ROM SHA1 def5b3fc5a949821dc8266f94b5330944944c5bf
 - patches/test/pokecrystal-kanto-tw-test-6c6e33f.bps  SHA1 52c442f27f95ac04eded419e4894d1418d704dfc (US Crystal v1.0)
 - patches/test/pokecrystal-kanto-tw-test-6c6e33f.ips  SHA1 2887271c40711a65122c1e1d5b17ca913b1e830a (v1.0 or v1.1)
