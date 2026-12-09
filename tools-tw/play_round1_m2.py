@@ -870,7 +870,12 @@ def seg21_victory_road():
     vr_reach((25, 14), "VictoryRoad2FGen1", "VICTORY_ROAD_3F_G1", "vr2f east",
              need_events=("EVENT_VR2F_BOULDER_ON_SWITCH_2_G1",))
     vr_reach((26, 8), "VictoryRoad3FGen1", "VICTORY_ROAD_2F_G1", "vr3f east")
-    vr_reach((29, 7), "VictoryRoad2FGen1", "ROUTE_23_G1", "vr2f exit")
+    # the exit (29,7) is an edge warp: stand on it and walk right
+    ram_refresh()
+    trainers_now("VictoryRoad2FGen1")
+    walk_robust(29, 7, "vr2f exit")
+    need(push_until_map("right", "ROUTE_23_G1", tries=4), f"vr2f exit onto Route 23, at {where()}")
+    v.tick(40)
     v.shot("r1m2_vr_exit")
     go_edge("N", "INDIGO_PLATEAU_G1")
     v.shot("r1m2_indigo_plateau")
