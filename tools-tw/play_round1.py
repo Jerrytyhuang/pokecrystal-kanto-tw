@@ -152,6 +152,20 @@ def take_warp(x, y, dest, approach=None):
             return True
         if not ok or where()[1:] != (x + dx, y + dy):
             continue
+        if key(dest) == src_map:
+            # a warp inside the same map (e.g. Diglett's Cave ladders): success = we moved far
+            for _ in range(3):
+                v.hold(face, 12); v.tick(60)
+                if v.in_battle():
+                    fight_battle(); mash_text(tag="warp")
+                _, px, py = where()
+                if abs(px - x) + abs(py - y) > 3:
+                    log(f"  take_warp {dest} (same map): arrived at {where()}")
+                    v.tick(40)
+                    if not v.in_battle():
+                        follower_present(f"warp to {dest}")
+                    return True
+            continue
         if push_until_map(face, dest, tries=3):
             log(f"  take_warp {dest}: arrived at {where()}")
             v.tick(40)
