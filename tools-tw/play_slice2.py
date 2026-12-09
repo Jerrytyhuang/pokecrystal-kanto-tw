@@ -1277,6 +1277,21 @@ def open_quantity_box(name):
     return False
 
 
+def set_quantity(qty):
+    """Step the mart quantity box (×NN) to qty with up/down; the box redraws its glyphs each
+    step, so a short tap can fall between two joypad polls: vary the hold, correct overshoot."""
+    def _qty():
+        m = re.search(r"×(\d\d)", "".join(screen_text()))
+        return int(m.group(1)) if m else None
+    holds = (3, 5, 8, 12)
+    for k in range(6 * qty + 20):
+        q = _qty()
+        if q == qty:
+            return True
+        v.tap("up" if q is None or q < qty else "down", holds[k % len(holds)], 10); p1.settle(3)
+    return _qty() == qty
+
+
 def buy_items(clerk_xy, name, qty, index=None):
     """Talk to a mart clerk, BUY `qty` of item `name` (zh), leave the menu."""
     m0 = money()
@@ -1310,10 +1325,7 @@ def buy_items(clerk_xy, name, qty, index=None):
         need(ty is not None, f"mart: {name} listed")
         need(_cursor_to_row(ty), f"mart: cursor on {name}")
     need(open_quantity_box(name), f"mart: quantity box for {name}")
-    for _ in range(3 * qty + 10):
-        if f"×{qty:02d}" in "".join(screen_text()):
-            break
-        v.tap("up", 3, 10); p1.settle(3)
+    set_quantity(qty)
     need(f"×{qty:02d}" in "".join(screen_text()), f"mart: quantity {qty}")
     v.tap("a", 4, 30)
     for _ in range(40):

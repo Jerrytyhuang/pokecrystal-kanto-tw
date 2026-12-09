@@ -138,10 +138,7 @@ def buy_many(clerk_xy, wants):
         need(sel() - top == idx, f"mart: cursor on {name}")
         need(s2.open_quantity_box(name), f"mart: quantity box for {name}")
         need(sel() - top == idx, f"mart: cursor still on {name}")
-        for _ in range(3 * qty + 10):
-            if f"×{qty:02d}" in "".join(p1.screen_text()):
-                break
-            v.tap("up", 4, 14); p1.settle(3)
+        s2.set_quantity(qty)
         need(f"×{qty:02d}" in "".join(p1.screen_text()), f"mart: quantity {qty} for {name}")
         v.tap("a", 4, 30)
         for _ in range(40):
