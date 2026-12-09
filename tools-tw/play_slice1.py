@@ -341,7 +341,7 @@ _EVENTS = None
 def event_index(name):
     global _EVENTS
     if _EVENTS is None:
-        _EVENTS, n = {}, 0
+        _EVENTS, n, aliases = {}, 0, {}
         for line in (v.ROOT / "constants/event_flags.asm").read_text().splitlines():
             t = line.split(";")[0].split()
             if not t:
@@ -355,6 +355,11 @@ def event_index(name):
             elif t[0] == "const":
                 _EVENTS[t[1]] = n
                 n += 1
+            elif t[0] == "DEF" and len(t) >= 4 and t[2] == "EQU":
+                aliases[t[1]] = t[3]
+        for k, tgt in aliases.items():
+            if tgt in _EVENTS:
+                _EVENTS[k] = _EVENTS[tgt]
     return _EVENTS[name]
 
 
