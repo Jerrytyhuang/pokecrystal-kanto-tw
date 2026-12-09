@@ -55,6 +55,20 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
   box (labels + values vs party stats) and the screen after it closes, learn-move prompt / forget list /
   learned text, save info box (主角 name 徽章 圖鑑 時間), refusal -> start menu, saved text, after close.
   Dev runs on full7: 6 level-ups + 1 move learn + save/refuse all ok, 309 restore checks 0 hits.
+- 17:00-18:40 (box was replaced ~17:30: /tmp wiped, libmgba/make reinstalled via apt, /tmp/pyboy-venv -> symlink
+  to /workspace/pyboy-venv; chain logs now in /workspace/ktw-work/full_*.log). Fixes found by dev runs of
+  play_round1_m2 (dev start: probe_m2_boot.py + debug map reload, DEV ONLY) and the chains:
+  - mart buy menu: bank-0 low glyph ring (909e8ad), low-ring scan reads the tilemap only (7587f96) so taps
+    are not dropped; harness waits for the quantity box / retries YES.
+  - TM/HM party menu: alt-ring (bank-1) names + textbox were drawn with stale VRAM attributes (garbage,
+    pre-existing since r15). WaitBGMap now also sends attributes when a bank-1 glyph was placed with
+    hBGMapMode 0 (wTWAttrDirty); wTempTilemap restore puts bank bits back (wTWTempCellTile) - fixes the
+    party names after the forget-move box. Compat 可以/不行 moved right of the level.  (b14f351)
+  - allocator passes: free > main-ring backup-only (healable) > alt backup-only > evict.
+  - alt slots invalidated after GetAnimatedFrontpic (anim frames live in VRAM bank 1 $9000).
+  - level-up stat box: 3-digit stats covered the label's 2nd glyph (攻擊 -> 攻?) (2acc749).
+  - zh-TW: Route 5 gate teacher, prize-room TM menu spacing; text-width lint resolves {d:CONST}.
+  - harness: naming-screen A retry; mart cursor by menu index; teach_hm scroll end needs 3 equal screens.
 - RUNS: PyBoy p7 (/workspace/ktw-states-p7, log /tmp/full_p7.log), mGBA m7 (/workspace/ktw-states-m7,
   /tmp/full_m7.log) on /workspace/ktw-work/full7.gbc.
 - TODO: run seg19 gym -> seg23 champion, fix what they find, Seafoam check, follower (c), translations (d),
