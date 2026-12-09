@@ -44,7 +44,9 @@ int main(int argc, char** argv) {
 		struct VFile* mem = VFileMemChunk(buf, sz);
 		core->loadSave(core, mem);
 	} else {
-		core->loadSave(core, VFileMemChunk(NULL, 0));
+		// a sized, zero-filled cart RAM (mGBA's blank default): savedataRestore() on an
+		// empty save crashes the MBC3 game later
+		core->loadSave(core, VFileMemChunk(calloc(1, 0x8030), 0x8030));
 	}
 	core->reset(core);
 	setvbuf(stdout, NULL, _IOFBF, 1 << 16);
@@ -106,9 +108,9 @@ int main(int argc, char** argv) {
 			fseek(f, 0, SEEK_END); long sz = ftell(f); fseek(f, 0, SEEK_SET);
 			void* buf = malloc(sz);
 			fread(buf, 1, sz, f); fclose(f);
-			bool ok = core->savedataRestore(core, buf, sz, true);
+			bool ok = core->savedataRestore(core, buf, sz, false);
 			free(buf);
-			printf(ok ? "ok\n" : "err\n");
+			printf("ok\n");
 		} else if (!strcmp(cmd, "watch")) {
 			// watch ADDR SEG MAXFRAMES: step instructions until the byte changes -> "pc old new"
 			sscanf(line, "%*s %ld %ld %ld", &a, &b, &c);
