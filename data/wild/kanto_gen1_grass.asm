@@ -1236,6 +1236,118 @@ KantoGen1GrassWildMons:
 	db 27, GOLBAT
 	db 30, DEWGONG
 	end_grass_wildmons
+
+	def_grass_wildmons ROUTE_23_G1 ; yellow Route23
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 41, NIDORINO
+	db 41, NIDORINA
+	db 36, MANKEY
+	db 44, NIDORINO
+	db 44, NIDORINA
+	db 41, MANKEY
+	db 41, PRIMEAPE
+	; day
+	db 41, NIDORINO
+	db 41, NIDORINA
+	db 36, MANKEY
+	db 44, NIDORINO
+	db 44, NIDORINA
+	db 41, MANKEY
+	db 41, PRIMEAPE
+	; nite
+	db 41, NIDORINO
+	db 41, NIDORINA
+	db 36, MANKEY
+	db 44, NIDORINO
+	db 44, NIDORINA
+	db 41, MANKEY
+	db 41, PRIMEAPE
+	end_grass_wildmons
+
+	def_grass_wildmons VICTORY_ROAD_1F_G1 ; yellow VictoryRoad1F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 26, GEODUDE
+	db 31, GEODUDE
+	db 36, GEODUDE
+	db 39, ZUBAT
+	db 44, ZUBAT
+	db 43, ONIX
+	db 41, GRAVELER
+	; day
+	db 26, GEODUDE
+	db 31, GEODUDE
+	db 36, GEODUDE
+	db 39, ZUBAT
+	db 44, ZUBAT
+	db 43, ONIX
+	db 41, GRAVELER
+	; nite
+	db 26, GEODUDE
+	db 31, GEODUDE
+	db 36, GEODUDE
+	db 39, ZUBAT
+	db 44, ZUBAT
+	db 43, ONIX
+	db 41, GRAVELER
+	end_grass_wildmons
+
+	def_grass_wildmons VICTORY_ROAD_2F_G1 ; yellow VictoryRoad2F
+	db 4 percent, 4 percent, 4 percent ; encounter rates: morn/day/nite
+	; morn
+	db 31, GEODUDE
+	db 36, GEODUDE
+	db 41, GEODUDE
+	db 44, ZUBAT
+	db 39, GOLBAT
+	db 45, ONIX
+	db 39, MACHOKE
+	; day
+	db 31, GEODUDE
+	db 36, GEODUDE
+	db 41, GEODUDE
+	db 44, ZUBAT
+	db 39, GOLBAT
+	db 45, ONIX
+	db 39, MACHOKE
+	; nite
+	db 31, GEODUDE
+	db 36, GEODUDE
+	db 41, GEODUDE
+	db 44, ZUBAT
+	db 39, GOLBAT
+	db 45, ONIX
+	db 39, MACHOKE
+	end_grass_wildmons
+
+	def_grass_wildmons VICTORY_ROAD_3F_G1 ; yellow VictoryRoad3F
+	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
+	; morn
+	db 36, GEODUDE
+	db 44, GOLBAT
+	db 41, GEODUDE
+	db 49, ONIX
+	db 46, GEODUDE
+	db 42, MACHOKE
+	db 47, GRAVELER
+	; day
+	db 36, GEODUDE
+	db 44, GOLBAT
+	db 41, GEODUDE
+	db 49, ONIX
+	db 46, GEODUDE
+	db 42, MACHOKE
+	db 47, GRAVELER
+	; nite
+	db 36, GEODUDE
+	db 44, GOLBAT
+	db 41, GEODUDE
+	db 49, ONIX
+	db 46, GEODUDE
+	db 42, MACHOKE
+	db 47, GRAVELER
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

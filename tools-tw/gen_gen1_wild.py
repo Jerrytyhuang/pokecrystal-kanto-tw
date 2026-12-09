@@ -54,6 +54,10 @@ TABLES = [  # (yellow file, crystal map const)
     ("SeafoamIslandsB2F", "SEAFOAM_ISLANDS_B2F_G1"),
     ("SeafoamIslandsB3F", "SEAFOAM_ISLANDS_B3F_G1"),
     ("SeafoamIslandsB4F", "SEAFOAM_ISLANDS_B4F_G1"),
+    ("Route23", "ROUTE_23_G1"),
+    ("VictoryRoad1F", "VICTORY_ROAD_1F_G1"),
+    ("VictoryRoad2F", "VICTORY_ROAD_2F_G1"),
+    ("VictoryRoad3F", "VICTORY_ROAD_3F_G1"),
 ]
 
 
