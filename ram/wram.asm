@@ -894,6 +894,9 @@ wTWNameCache:: db ; last drawn wNamingScreenCurNameLength ($ff = redraw)
 wTWGlyphKey:: dw
 wTWTileAttr:: db ; BG attribute of the glyph being placed
 wTWAltOK:: db ; 1 = VRAM bank 1 $9000 is free (no overworld tileset)
+wTWHealCount:: db
+wTWSkipHeal:: db ; 1 = the next window restore is closed again at once: no glyph re-draw
+wTWBackupOK:: db ; 0 = wTWBackupMask must be rebuilt (a backup changed)
 wTWPinSlots:: db ; main-ring slots 0..n-1 reserved (Pokedex sidebar labels)
 wTWInvert:: db ; $80 = draw 12x12 glyphs white-on-black (Pokedex list)
 wTWPikaMood:: db ; follower Pikachu mood (Yellow), 0 = not set yet (= $80); not saved
@@ -1937,6 +1940,14 @@ wTWSlotGlyph:: ds 54 * 2
 ; 1 if the slot's tiles are currently referenced by wTilemap
 	align 6 ; one 256-byte page (TW_AllocSlot uses a fixed high byte)
 wTWSlotUsed:: ds 54
+; slots whose tiles a screen backup (wTempTilemap / window stack) refers to;
+; rebuilt by TW_AllocSlot when wTWBackupOK is 0
+wTWBackupMask:: ds 54
+; glyph owner keys of the main ring (slots 0-23) when a screen backup was taken:
+; restored glyph cells whose slot changed owner since are re-drawn (TW_HealRegion)
+wTWTempKeys:: ds TW_RING_KEYS_SIZE
+wTWWinKeys:: ds TW_RING_KEYS_SIZE * TW_WIN_KEY_LEVELS
+wTWHealList:: ds 4 * TW_HEAL_MAX ; (cell address, key) to re-draw
 wTWAltPtr:: db
 ; per screen cell: bank-1 glyph tile id + 1 placed there (0 = none), so CGB
 ; layouts that rebuild wAttrmap keep the VRAM-bank bit of those glyphs

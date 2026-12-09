@@ -1,6 +1,9 @@
 ; Kanto map eras (wKantoEra, see docs/kanto_eras.md)
 DEF KANTO_ERA_GEN1 EQU 1 ; rounds 1-2 (0 = new game, treated as Gen 1)
 DEF KANTO_ERA_GSC  EQU 3 ; round 3
+DEF TW_RING_KEYS_SIZE EQU 24 * 2 ; main glyph ring owner keys (engine/kanto_tw/dfs.asm)
+DEF TW_WIN_KEY_LEVELS EQU 8
+DEF TW_HEAL_MAX EQU 64 ; glyph cells re-drawn after one restore ; window stack depths with a key snapshot
 DEF wKantoEra EQUS "(wEventFlags + KANTO_ERA_EVENT_BYTE)"
 
 MACRO newgroup

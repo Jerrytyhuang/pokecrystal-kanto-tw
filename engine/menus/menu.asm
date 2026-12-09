@@ -555,6 +555,7 @@ Place2DMenuCursor:
 	ret
 
 _PushWindow::
+	farcall TW_OnWindowPush ; glyph slot owners at backup time
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wWindowStack)
@@ -656,6 +657,7 @@ _PushWindow::
 
 _ExitMenu::
 	xor a
+	ld [wTWBackupOK], a ; the glyph allocator re-reads the backups
 	ldh [hBGMapMode], a
 
 	ldh a, [rWBK]
@@ -677,7 +679,11 @@ _ExitMenu::
 	jr z, .loop
 	ld d, h
 	ld e, l
+	push de
+	farcall TW_KeepDisplayedGlyphs ; the box is still on screen while glyphs are re-drawn
+	pop de
 	call RestoreTileBackup
+	farcall TW_OnWindowRestore ; re-draw glyphs whose slot was re-used meanwhile
 
 .loop
 	call GetWindowStackTop

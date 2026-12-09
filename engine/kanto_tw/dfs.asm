@@ -604,8 +604,16 @@ TW_SlotSetup:
 	ld de, vTiles5
 	ret
 
-; Pick a slot whose tiles are not on screen (wTilemap): main ring first,
-; then (if allowed) the bank-1 ring; else evict at the main ring pointer.
+; Pick a slot for a new glyph. Slot states (wTWSlotUsed):
+;   2 = its tiles are on screen (wTilemap, or a pinned slot)
+;   1 = its tiles are only in a screen backup that may be restored later
+;       (wTempTilemap: level-up stat box, move-learn prompts...; the window
+;       stack: start menu under the save info box, yes/no boxes...)
+;   0 = free
+; Free slots first (main ring, then the bank-1 ring if allowed), then
+; backup-only slots, and only then evict at the main ring pointer.
+; Re-using a backed-up slot is what garbled the start menu after saving and
+; the battle text restored after the level-up stat box.
 ; Returns b = slot (0-53).
 TW_AllocSlot:
 	push hl
@@ -614,10 +622,14 @@ TW_AllocSlot:
 	push af
 	ld a, BANK(wTWSlotUsed)
 	ldh [rWBK], a
-	ld hl, wTWSlotUsed
+	ld a, [wTWBackupOK]
+	and a
+	call z, TW_BuildBackupMask
+	; start from the backup states (1), on-screen tiles below overwrite with 2
+	ld hl, wTWBackupMask
+	ld de, wTWSlotUsed
 	ld bc, TW_TOTAL_SLOTS
-	xor a
-	call ByteFill
+	call CopyBytes
 	ld hl, wTilemap
 	ld b, SCREEN_HEIGHT
 	ld d, HIGH(wTWSlotUsed)
@@ -633,7 +645,7 @@ TW_AllocSlot:
 	and $3f
 	add LOW(wTWSlotUsed)
 	ld e, a
-	ld a, 1
+	ld a, 2
 	ld [de], a
 .skip
 	dec c
@@ -648,37 +660,15 @@ TW_AllocSlot:
 	ld hl, wTWSlotUsed
 	ld c, a
 .pin
-	ld a, 1
+	ld a, 2
 	ld [hli], a
 	dec c
 	jr nz, .pin
 .no_pin
-	; search from the ring pointer
-	ld a, [wTWFontSlot]
-	ld b, a
-	ld c, TW_RING_SLOTS
-.find
-	ld a, b
-	add LOW(wTWSlotUsed)
-	ld e, a
-	ld a, HIGH(wTWSlotUsed)
-	adc 0
-	ld d, a
-	ld a, [de]
-	and a
-	jr z, .found_main
-	inc b
-	ld a, b
-	cp TW_RING_SLOTS
-	jr c, .wrap_ok
-	ld b, 0
-.wrap_ok
-	dec c
-	jr nz, .find
-	; main ring full
+	; bank-1 ring cells on screen (state 2)
 	ld a, [wTWAltOK]
 	and a
-	jr z, .evict
+	jr z, .no_alt_scan
 	ld hl, wAttrmap
 	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
 .ascan
@@ -698,7 +688,7 @@ TW_AllocSlot:
 	ld a, HIGH(wTWSlotUsed + TW_RING_SLOTS)
 	adc 0
 	ld d, a
-	ld a, 1
+	ld a, 2
 	ld [de], a
 .askip
 	inc hl
@@ -706,6 +696,33 @@ TW_AllocSlot:
 	ld a, b
 	or c
 	jr nz, .ascan
+.no_alt_scan
+	ld e, 1 ; pass 1: free slots only (state < 1)
+.pass
+	; main ring, from the ring pointer
+	ld a, [wTWFontSlot]
+	ld b, a
+	ld c, TW_RING_SLOTS
+.find
+	ld a, b
+	add LOW(wTWSlotUsed)
+	ld l, a
+	ld h, HIGH(wTWSlotUsed)
+	ld a, [hl]
+	cp e
+	jr c, .found_main
+	inc b
+	ld a, b
+	cp TW_RING_SLOTS
+	jr c, .wrap_ok
+	ld b, 0
+.wrap_ok
+	dec c
+	jr nz, .find
+	; then the bank-1 ring
+	ld a, [wTWAltOK]
+	and a
+	jr z, .next_pass
 	ld a, [wTWAltPtr]
 	cp TW_ALT_SLOTS
 	jr c, .aptr_ok
@@ -716,13 +733,11 @@ TW_AllocSlot:
 .afind
 	ld a, b
 	add LOW(wTWSlotUsed + TW_RING_SLOTS)
-	ld e, a
-	ld a, HIGH(wTWSlotUsed + TW_RING_SLOTS)
-	adc 0
-	ld d, a
-	ld a, [de]
-	and a
-	jr z, .found_alt
+	ld l, a
+	ld h, HIGH(wTWSlotUsed + TW_RING_SLOTS)
+	ld a, [hl]
+	cp e
+	jr c, .found_alt
 	inc b
 	ld a, b
 	cp TW_ALT_SLOTS
@@ -731,6 +746,11 @@ TW_AllocSlot:
 .awrap_ok
 	dec c
 	jr nz, .afind
+.next_pass
+	inc e ; pass 2: also slots only held by a backup
+	ld a, e
+	cp 3
+	jr c, .pass
 .evict
 	ld a, [wTWPinSlots]
 	ld b, a
@@ -767,15 +787,407 @@ TW_AllocSlot:
 	pop hl
 	ret
 
+
+; --- Screen backups vs. the glyph ring -------------------------------------
+; A menu or text box saves the tiles under it (window stack / wTempTilemap)
+; and puts them back when it closes. With only 24 main-ring slots in the
+; overworld, the glyphs of the saved screen may have been replaced meanwhile
+; (save info box over the start menu, level-up stat box, yes/no boxes...), so
+; the restored text would show other characters. The owner keys of the ring
+; are recorded with every backup; after a restore, each restored glyph cell
+; whose slot changed owner is drawn again from its recorded glyph.
+
+TW_OnTempBackup::
+	ld de, wTWTempKeys
+	jr TW_SaveRingKeys
+
+TW_OnWindowPush::
+	ld a, [wWindowStackSize]
+	cp TW_WIN_KEY_LEVELS
+	jr nc, TW_InvalidateBackups
+	ld hl, wTWWinKeys
+	ld bc, TW_RING_KEYS_SIZE
+	call AddNTimes
+	ld d, h
+	ld e, l
+	; fallthrough
+TW_SaveRingKeys:
+; de = key snapshot (WRAM bank 2). Preserves nothing but the WRAM bank.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	assert BANK(wTWSlotGlyph) == BANK(wTWTempKeys) && BANK(wTWSlotGlyph) == BANK(wTWWinKeys)
+	ld hl, wTWSlotGlyph
+	ld bc, TW_RING_KEYS_SIZE
+	call CopyBytes
+	pop af
+	ldh [rWBK], a
+TW_InvalidateBackups:
+	xor a
+	ld [wTWBackupOK], a ; the glyph allocator re-reads the backups
+	ret
+
+TW_KeepDisplayedGlyphs::
+; Before a restore: until the restored wTilemap reaches the BG map, the old
+; screen is what is displayed, so its glyph slots are handed out only after
+; the free ones (state 1, like backups). TW_HealTempRestore /
+; TW_OnWindowRestore drop this again (wTWBackupOK = 0).
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWBackupMask)
+	ldh [rWBK], a
+	ld a, [wTWBackupOK]
+	and a
+	call z, TW_BuildBackupMask
+	ld hl, wTilemap
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.loop
+	ld a, [hli]
+	sub $80
+	cp TW_RING_SLOTS * 4
+	jr nc, .next
+	add $80
+	push de
+	call TW_MarkBackupTile
+	pop de
+.next
+	dec bc
+	ld a, b
+	or c
+	jr nz, .loop
+	pop af
+	ldh [rWBK], a
+	ret
+
+TW_HealTempRestore::
+	push bc
+	push de
+	hlcoord 0, 0
+	lb bc, SCREEN_HEIGHT - 1, SCREEN_WIDTH - 1
+	ld de, wTWTempKeys
+	call TW_HealRegion
+	pop de
+	pop bc
+	ret
+
+TW_OnWindowRestore::
+; Called by _ExitMenu right after RestoreTileBackup (wMenuBorder* = the box).
+	ld hl, wTWSkipHeal
+	ld a, [hl]
+	ld [hl], 0
+	and a
+	jp nz, TW_InvalidateBackups
+	ld a, [wWindowStackSize]
+	dec a
+	cp TW_WIN_KEY_LEVELS
+	jp nc, TW_InvalidateBackups
+	ld hl, wTWWinKeys
+	ld bc, TW_RING_KEYS_SIZE
+	call AddNTimes
+	ld d, h
+	ld e, l
+	call GetMenuBoxDims ; b = rows - 1, c = cols - 1
+	push bc
+	call MenuBoxCoord2Tile
+	pop bc
+	; fallthrough
+
+TW_HealRegion:
+; hl = top-left cell in wTilemap, b = rows - 1, c = columns - 1,
+; de = owner keys (bank 2) recorded when the region was backed up.
+; 1) collect the restored glyph cells whose slot changed owner and blank them,
+; 2) show that screen at once (the closing box must not stay on screen while
+;    its slots are re-used), 3) draw the recorded glyphs again.
+	xor a
+	ld [wTWHealCount], a
+	inc b
+	inc c
+.row
+	push bc
+	push hl
+.col
+	push bc
+	call TW_HealCollect
+	pop bc
+	inc hl
+	dec c
+	jr nz, .col
+	pop hl
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	pop bc
+	dec b
+	jr nz, .row
+	ld a, [wTWHealCount]
+	and a
+	jp z, TW_InvalidateBackups
+	; the old screen is gone once the blanked one is up: forget its marks
+	call TW_InvalidateBackups
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	call nz, CopyTilemapAtOnce
+	ldh a, [hBGMapMode]
+	push af
+	ldh a, [rLCDC]
+	rlca
+	and 1
+	ldh [hBGMapMode], a ; LCD on: glyphs go straight to the BG map
+	ldh a, [hInMenu]
+	push af
+	ld a, 1
+	ldh [hInMenu], a ; no typewriter delay
+	ld a, [wTWInvert]
+	push af
+	ld a, [wTWDestHL]
+	push af
+	ld a, [wTWDestHL + 1]
+	push af
+	ld hl, wTWHealList
+.place
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWHealList)
+	ldh [rWBK], a
+	ld a, [hli]
+	ld [wTWDestHL], a
+	ld a, [hli]
+	ld [wTWDestHL + 1], a
+	ld e, [hl]
+	inc hl
+	ld d, [hl]
+	inc hl
+	pop af
+	ldh [rWBK], a
+	push hl
+	ld a, d
+	and $80
+	ld [wTWInvert], a
+	ld a, d
+	and $7f
+	ld h, a
+	ld l, e
+	dec hl ; key = glyph index + 1
+	call TW_TryPlaceCJK.in_range
+	pop hl
+	ld a, [wTWHealCount]
+	dec a
+	ld [wTWHealCount], a
+	jr nz, .place
+	pop af
+	ld [wTWDestHL + 1], a
+	pop af
+	ld [wTWDestHL], a
+	pop af
+	ld [wTWInvert], a
+	pop af
+	ldh [hInMenu], a
+	pop af
+	ldh [hBGMapMode], a
+	jp TW_InvalidateBackups
+
+TW_HealCollect:
+; hl = cell. If it is the top-left of a main-ring glyph whose slot no longer
+; holds the recorded glyph (de = recorded keys), blank the 2x2 cell and add
+; (cell, key) to wTWHealList. Preserves hl, de.
+	ld a, [wTWHealCount]
+	cp TW_HEAL_MAX
+	ret nc
+	ld a, [hl]
+	sub $80
+	cp TW_RING_SLOTS * 4
+	ret nc
+	ld b, a
+	and 3
+	ret nz
+	; must be a whole 2x2 glyph cell: right tile +1, lower tile +2, bank 0
+	push hl
+	ld a, [hli]
+	inc a
+	cp [hl]
+	pop hl
+	ret nz
+	push hl
+	push de
+	ld de, SCREEN_WIDTH
+	add hl, de
+	ld a, [hl]
+	sub 2
+	ld de, wAttrmap - wTilemap - SCREEN_WIDTH
+	add hl, de
+	bit B_OAM_BANK1, [hl]
+	pop de
+	pop hl
+	ret nz
+	sub $80 ; lower-left tile - 2 must be the same slot base
+	cp b
+	ret nz
+	srl b ; b = 2 * slot
+	push hl
+	push de
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	; recorded key -> bc
+	ld h, d
+	ld l, e
+	ld e, b
+	ld d, 0
+	add hl, de
+	ld c, [hl]
+	inc hl
+	ld b, [hl]
+	; current key
+	ld hl, wTWSlotGlyph
+	add hl, de
+	ld a, [hli]
+	cp c
+	jr nz, .changed
+	ld a, [hl]
+	cp b
+	jr z, .done
+.changed
+	ld a, b
+	or c
+	jr z, .done ; nothing recorded (uncached glyph)
+	; append (cell, key)
+	ld a, [wTWHealCount]
+	ld e, a
+	inc a
+	ld [wTWHealCount], a
+	ld d, 0
+	ld hl, wTWHealList
+	add hl, de
+	add hl, de
+	add hl, de
+	add hl, de
+	ld d, h
+	ld e, l
+	pop af
+	push af
+	; cell address from the stack (below rWBK and de)
+	ld hl, sp + 4
+	ld a, [hli]
+	ld [de], a
+	inc de
+	ld a, [hl]
+	ld [de], a
+	inc de
+	ld a, c
+	ld [de], a
+	inc de
+	ld a, b
+	ld [de], a
+	; blank the cell's 2x2 tiles
+	ld hl, sp + 4
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ld a, " "
+	ld [hli], a
+	ld [hl], a
+	ld bc, SCREEN_WIDTH - 1
+	add hl, bc
+	ld [hli], a
+	ld [hl], a
+.done
+	pop af
+	ldh [rWBK], a
+	pop de
+	pop hl
+	ret
+
+; Rebuild wTWBackupMask (WRAM bank 2 must be mapped): 1 for every slot whose
+; tiles appear in wTempTilemap or in the window stack (WRAM bank 7).
+TW_BuildBackupMask:
+	ld hl, wTWBackupMask
+	ld bc, TW_TOTAL_SLOTS
+	xor a
+	call ByteFill
+	assert BANK(wTempTilemap) == BANK(wTWBackupMask)
+	ld hl, wTempTilemap
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.temp
+	ld a, [hli]
+	call TW_MarkBackupTile
+	dec bc
+	ld a, b
+	or c
+	jr nz, .temp
+	; window stack: bytes [wWindowStackPointer]+1 .. wWindowStackBottom
+	ld a, [wWindowStackPointer]
+	ld l, a
+	ld a, [wWindowStackPointer + 1]
+	ld h, a
+.wstack
+	ld a, h
+	cp HIGH(wWindowStackBottom)
+	jr nz, .wnext
+	ld a, l
+	cp LOW(wWindowStackBottom)
+	jr z, .wdone
+.wnext
+	inc hl
+	ld a, BANK(wWindowStack)
+	ldh [rWBK], a
+	ld e, [hl]
+	ld a, BANK(wTWBackupMask)
+	ldh [rWBK], a
+	ld a, e
+	call TW_MarkBackupTile
+	jr .wstack
+.wdone
+	ld a, 1
+	ld [wTWBackupOK], a
+	ret
+
+; a = a tile id found in a screen backup: mark the glyph slot it belongs to
+; as state 1 (main ring $80-$DF; bank-1 ring ids $00-$77 when that ring is in
+; use, since backups do not tell the tile's VRAM bank). Preserves bc, hl.
+TW_MarkBackupTile:
+	sub $80
+	cp TW_RING_SLOTS * 4
+	jr nc, .not_main
+	rrca
+	rrca
+	and $3f
+	jr .mark
+.not_main
+	add $80
+	cp TW_ALT_SLOTS * 4
+	ret nc
+	ld d, a
+	ld a, [wTWAltOK]
+	and a
+	ret z
+	ld a, d
+	srl a
+	srl a
+	add TW_RING_SLOTS
+.mark
+	push hl
+	assert HIGH(wTWBackupMask) == HIGH(wTWBackupMask + TW_TOTAL_SLOTS - 1)
+	add LOW(wTWBackupMask)
+	ld l, a
+	ld h, HIGH(wTWBackupMask)
+	ld a, 1
+	ld [hl], a
+	pop hl
+	ret
+
 TW_EnableAltRing::
 	ld a, 1
 	ld [wTWAltOK], a
+	xor a
+	ld [wTWBackupOK], a
 	ret
 
 TW_DisableAltRing::
 ; The overworld tileset is (re)loaded into VRAM bank 1 $9000.
 	xor a
 	ld [wTWAltOK], a
+	ld [wTWBackupOK], a
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wTWSlotGlyph)

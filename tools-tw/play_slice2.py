@@ -135,6 +135,7 @@ def handle_yes_no(tag):
             v.tap("b", 4, 30)  # NO -> "放棄學習…？" -> YES (the 放棄學習 branch below)
             return
         log(f"learn-move prompt: yes ({tag})")
+        glyph_screen_check(f"s2_learn_ask_{len(STATS['learned'])}", shot=len(STATS["learned"]) < 4)
         v.tap("a", 4, 30)  # YES is the default
         # "要忘記哪個招式？" then a move list
         for _ in range(60):
@@ -147,8 +148,14 @@ def handle_yes_no(tag):
         victim = next(m for m in FORGET_ORDER if m in moves)
         idx = moves.index(victim) + 1
         menu_cursor_to(idx)
-        v.shot(f"s2_forget_{len(STATS['learned'])}")
+        glyph_screen_check(f"s2_forget_{len(STATS['learned'])}", ("招式",))
         v.tap("a", 4, 40)
+        for _ in range(20):         # "1、2…噗！" -> the old move is gone, the new one learned
+            if not v.yes_no_visible() and "哪個招式" not in "".join(screen_text()):
+                break
+            v.tick(6)
+        v.tick(20)
+        glyph_screen_check(f"s2_learned_{len(STATS['learned'])}", shot=len(STATS["learned"]) < 4)
         STATS["learned"].append((party()[0], victim))
         log(f"  forgot move {victim} (slot {idx})")
         return
@@ -481,6 +488,9 @@ def fight_battle(timeout=40000, allow_loss=False):
         if screen_has("逃不掉") and not sw_state.get("no_run"):   # Mean Look / trapped: fight on
             sw_state["no_run"] = True
             log("  can't run (trapped): fighting instead")
+        if statbox_visible():
+            levelup_statbox_check()
+            continue
         if v.yes_no_visible():
             handle_yes_no(f"battle {STATS['battles']}")
             continue
@@ -495,6 +505,60 @@ def fight_battle(timeout=40000, allow_loss=False):
     v.shot("fail_battle_timeout")
     v.fail("battle timeout")
 
+
+
+# --- glyph screen checks (menu text corruption: level-up stat box, move learning, save) ----
+import glyph_check as gc
+
+
+def glyph_screen_check(tag, need_text=(), shot=True, fatal=True):
+    """The screen as displayed (glyphs read back from VRAM pixels) must have no unreadable /
+    half-overwritten glyph cell, no cell whose VRAM tiles are not the glyph its slot owns, and
+    must show every string of `need_text` (spaces ignored).  Screenshot `tag`."""
+    rows, bad = gc.displayed_text()
+    g = gc.garbled()
+    if shot:
+        v.shot(tag)
+    flat = "\n".join(r.replace(" ", "") for r in rows)
+    missing = [t for t in need_text if t.replace(" ", "") not in flat]
+    ok = not bad and not g and not missing
+    STATS.setdefault("glyph_checks", []).append((tag, ok))
+    log(f"glyph check {tag}: {'ok' if ok else 'FAIL'}" + ("" if ok else f" unreadable={bad} garbled={g} missing={missing}"))
+    if not ok:
+        for r in rows:
+            if r.strip():
+                log("   |" + r)
+        if fatal:
+            v.fail(f"{tag}: stray/garbled glyphs on screen")
+    return rows
+
+
+def statbox_visible():
+    t = "".join(p1.screen_text())
+    return all(k in t for k in ("攻擊", "防禦", "速度"))
+
+
+def levelup_statbox_check():
+    """Level-up stat box (PrintTempMonStats): labels + the mon's new stats, no garbled glyph;
+    then, once it closes, the restored battle screen (HUD name) must be intact too."""
+    n = len(STATS.setdefault("statbox", [])) + 1
+    v.tick(50)                      # DelayFrames 30 + the glyph blits
+    slot = M(A("wCurPartyMon"))
+    mon = A("wPartyMon1") + 0x30 * slot
+    vals = [_w16(mon + o) for o in (0x26, 0x28, 0x2c, 0x2e, 0x2a)]   # atk def spatk spdef spd
+    rows = glyph_screen_check(f"s2_levelup_{n}", ("攻擊", "防禦", "特攻", "特防", "速度"), shot=n <= 6)
+    for lab, val in zip(("攻擊", "防禦", "特攻", "特防", "速度"), vals):
+        row = next((r.replace(" ", "") for r in rows if lab in r.replace(" ", "")), "")
+        if str(val) not in row.split(lab, 1)[-1]:
+            v.fail(f"level-up stat box: {lab} should read {val}, row {row!r}")
+    STATS["statbox"].append(vals)
+    v.tap("a", 3, 10)
+    for _ in range(30):
+        if not statbox_visible():
+            break
+        v.tick(4)
+    v.tick(30)
+    glyph_screen_check(f"s2_levelup_{n}_closed", shot=n <= 6)
 
 v.handle_battle = fight_battle
 p1.handle_battle = fight_battle
@@ -1056,7 +1120,25 @@ def seg2_save():
         if v.yes_no_visible():
             break
         v.tick(10)
-    v.shot("s2_save_ask"); p1.dump_screen("save ask")
+    p1.dump_screen("save ask")
+    player = v.decode_name("wPlayerName")
+    info = ("主角", "徽章", "圖鑑", "時間", player, "要紀錄進度嗎")
+    glyph_screen_check("s2_save_ask", info)
+    # refuse once: the start menu under the info box must come back intact (the reported bug:
+    # the start menu re-appeared with characters of the info box in it)
+    for _ in range(20):
+        v.tick(16)
+        v.tap("b", 4, 10)
+        if not v.yes_no_visible() and not screen_has("要紀錄"):
+            break
+    v.tick(40)
+    glyph_screen_check("s2_save_refused", ("紀錄", "背包"))
+    need(p1.menu_select("紀錄"), "save item again")
+    for _ in range(300):
+        if v.yes_no_visible():
+            break
+        v.tick(10)
+    glyph_screen_check("s2_save_ask2", info, shot=False)
     v.tap("a", 4, 40)
     for _ in range(200):
         if v.yes_no_visible():      # overwrite?
@@ -1064,9 +1146,12 @@ def seg2_save():
         if screen_has("紀錄了"):
             break
         v.tick(10)
-    v.shot("s2_saved"); p1.dump_screen("saved")
+    p1.dump_screen("saved")
     need(screen_has("紀錄了"), "saved text")
+    glyph_screen_check("s2_saved", ("紀錄了",))
     mash_text(tag="save")
+    v.tick(60)
+    glyph_screen_check("s2_saved_closed")
     after = names_snapshot()
     log(f"names after save (RAM, should be Chinese again): {after}")
     need(after == before, "RAM names restored after save")

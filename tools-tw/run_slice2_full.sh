@@ -14,6 +14,8 @@ run() { if [ -n "$skip" ]; then [ "$2" = "$KTW_FROM" ] && skip= || { echo "--- s
 for s in seg_boot seg_player_name seg_to_pallet seg_oak_left_column seg_lab seg_leave_lab seg_to_viridian seg_mart seg_return_oak seg_north_blocked seg_menus seg_north_gate; do run play_slice1.py $s; done
 for s in seg2_options seg2_grind_route2 seg2_sweep seg2_forest seg2_to_pewter seg2_pewter_town seg2_gym seg2_rematch seg2_route3; do run play_slice2.py $s; done
 for s in $(${PY} play_round1.py --list); do run play_round1.py $s; done
+for s in $(${PY} play_round1_m2.py --list); do run play_round1_m2.py $s; done
+export KTW_SAVE_FROM=${KTW_SAVE_FROM:-s67_pallet_after_hof}
 export KTW_SAV_OUT=$KTW_STATES/final.sav
 run play_slice2.py seg2_save
 KTW_RAM=$KTW_STATES/final.sav run play_slice2.py seg2_continue

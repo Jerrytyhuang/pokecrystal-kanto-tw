@@ -6,7 +6,7 @@ from __future__ import annotations
 import sys
 SEGMENTS = ["seg18_cinnabar_prep", "seg18_to_viridian", "seg19_grind_route23", "seg19_viridian_gym",
             "seg20_route22_rival", "seg20_route23", "seg21_victory_road", "seg22_indigo",
-            "seg22_lorelei", "seg22_bruno", "seg22_agatha", "seg22_lance", "seg23_champion"]
+            "seg22_lorelei", "seg22_bruno", "seg22_agatha", "seg22_lance", "seg23_champion", "seg23_after_hof"]
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--list":
     print(" ".join(SEGMENTS)); sys.exit(0)
 

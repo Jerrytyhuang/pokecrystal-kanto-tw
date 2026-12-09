@@ -12,6 +12,8 @@ SaveMenu:
 	call PauseGameLogic
 	call _SavingDontTurnOffThePower
 	call ResumeGameLogic
+	ld a, 1
+	ld [wTWSkipHeal], a ; the start menu closes right after: do not re-draw it
 	call ExitMenu
 	and a
 	ret
