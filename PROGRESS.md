@@ -1,3 +1,19 @@
+# MILESTONE 2 (started 2026-12-09 15:20 Asia/Taipei): round 1 to the Kanto Hall of Fame
+Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from the parent brief):
+1. Viridian Gym + Giovanni (badge 8; Yellow unlock = 7 badges), Route 22 rival #2 (Yellow Rival2 7-9),
+   Route 22 gate, Route 23 badge guards, Victory Road 1F-3F (boulders/switches), Indigo Plateau + lobby,
+   Lorelei / Bruno / Agatha / Lance, Champion rival (Rival3 by Eevee evolution: lab lost -> Vaporeon,
+   lab won + Route 22 #1 won -> Jolteon, else Flareon), Hall of Fame, credits, continue (no soft-lock, saves OK).
+   Johto hook may be a stub.
+2. Gaps: (a) init active box sBox on new game (blank-SRAM mGBA save -> PKHeX opens), (b) gym leaders don't
+   offer the rematch right after the badge, (c) follower in remaining interiors / not on the player's tile
+   after doors (if feasible), (d) translate main-path + common-interior English (Celadon Dept. Store ...),
+   (e) Seafoam segment by segment.
+3. Chained power-on -> Hall of Fame + save/continue, ALL_OK in PyBoy and mGBA; lints; 2 MB (ask before 4 MB);
+   BPS/IPS rebuilt+verified; README zh-TW; grid (Giovanni, rival, Victory Road, E4 x4, Champion, HoF).
+## M2 status
+- (start) nothing done yet.
+
 # Round 1 (era 1, Yellow) through Cinnabar — progress log
 
 Owner request (2026-12-03 10:39 Asia/Taipei): 「直接先做到紅蓮島，我們在慢慢測試」. Build round 1 continuously
