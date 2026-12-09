@@ -1241,6 +1241,35 @@ def _cursor_to_row(ty, tries=24):
     return False
 
 
+def confirm_yes():
+    """A on a yes/no box until it closes (the first tap can land while the box still draws)."""
+    m0 = money()
+    for _ in range(5):
+        p1.settle(6)
+        v.tap("a", 4, 30)
+        if not v.yes_no_visible() or money() != m0:
+            return True
+    return False
+
+
+def open_quantity_box(name):
+    """Press A on the highlighted mart item until the quantity box ("要買幾個？" ×01) is up; the
+    list can drop a 4-frame tap while it redraws the description glyphs."""
+    for _try in range(4):
+        v.tap("a", 4, 30)
+        for _ in range(50):
+            txt = "".join(screen_text())
+            if "要買幾個" in txt or "×01" in txt:
+                for _ in range(30):          # let the ×01 line draw
+                    if "×01" in "".join(screen_text()):
+                        break
+                    v.tick(4)
+                return True
+            v.tick(4)
+        log(f"mart: no quantity box for {name}, pressing A again: {screen_text()}")
+    return False
+
+
 def buy_items(clerk_xy, name, qty, index=None):
     """Talk to a mart clerk, BUY `qty` of item `name` (zh), leave the menu."""
     m0 = money()
@@ -1257,8 +1286,13 @@ def buy_items(clerk_xy, name, qty, index=None):
     need(p1.menu_select("買"), "mart: BUY")
     p1.settle(20)
     if index is not None:       # names the screen decoder can't read (4-glyph narrow names)
-        for _ in range(index):
-            v.tap("down", 4, 14)
+        def _menu_index():
+            return M(A("wMenuScrollPosition")) + M(A("wMenuCursorY")) - 1
+        for _ in range(4 * index + 10):   # a tap can be dropped while the list draws
+            if _menu_index() == index:
+                break
+            v.tap("down" if _menu_index() < index else "up", 4, 14); p1.settle(4)
+        need(_menu_index() == index, f"mart: cursor on {name} (index {index}, at {_menu_index()})")
         p1.settle(10)
     else:
         for _ in range(30):
@@ -1268,11 +1302,7 @@ def buy_items(clerk_xy, name, qty, index=None):
             v.tap("down", 4, 14)
         need(ty is not None, f"mart: {name} listed")
         need(_cursor_to_row(ty), f"mart: cursor on {name}")
-    v.tap("a", 4, 30)
-    for _ in range(60):           # wait for the quantity box ("要買幾個？" ×01)
-        if "×01" in "".join(screen_text()):
-            break
-        v.tick(4)
+    need(open_quantity_box(name), f"mart: quantity box for {name}")
     for _ in range(3 * qty + 10):
         if f"×{qty:02d}" in "".join(screen_text()):
             break
@@ -1281,7 +1311,7 @@ def buy_items(clerk_xy, name, qty, index=None):
     v.tap("a", 4, 30)
     for _ in range(40):
         if v.yes_no_visible():
-            v.tap("a", 4, 30); break
+            confirm_yes(); break
         v.tap("a", 3, 12)
     for _ in range(12):
         v.tap("b", 4, 20)

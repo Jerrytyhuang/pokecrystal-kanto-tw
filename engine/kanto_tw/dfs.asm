@@ -703,26 +703,23 @@ TW_AllocSlot:
 	jr nz, .ascan
 	jr .no_alt_scan
 .low_scan
-	; low ring: bank-0 tiles $00-$5F
-	ld hl, wAttrmap
-	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+	; low ring: tiles $00-$5F. Only the mart buy menu uses it, after
+	; BlankScreen set every attribute to bank 0, so the tile id alone is
+	; enough (and keeps each allocation short enough not to drop a tap)
+	ld hl, wTilemap
+	ld b, SCREEN_HEIGHT
+.lrow
+	ld c, SCREEN_WIDTH
 .lscan
-	bit B_OAM_BANK1, [hl]
-	jr nz, .lskip
-	push hl
-	ld de, wTilemap - wAttrmap
-	add hl, de
-	ld a, [hl]
-	pop hl
+	ld a, [hli]
 	cp TW_LOW_SLOTS * 4
 	jr nc, .lskip
 	call .mark_alt_tile
 .lskip
-	inc hl
-	dec bc
-	ld a, b
-	or c
+	dec c
 	jr nz, .lscan
+	dec b
+	jr nz, .lrow
 	jr .no_alt_scan
 
 .mark_alt_tile

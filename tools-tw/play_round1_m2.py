@@ -136,7 +136,8 @@ def buy_many(clerk_xy, wants):
                 break
             v.tap("down", 4, 14); p1.settle(4)
         need(sel() - top == idx, f"mart: cursor on {name}")
-        v.tap("a", 4, 30); p1.settle(10)
+        need(s2.open_quantity_box(name), f"mart: quantity box for {name}")
+        need(sel() - top == idx, f"mart: cursor still on {name}")
         for _ in range(3 * qty + 10):
             if f"×{qty:02d}" in "".join(p1.screen_text()):
                 break
@@ -145,7 +146,7 @@ def buy_many(clerk_xy, wants):
         v.tap("a", 4, 30)
         for _ in range(40):
             if v.yes_no_visible():
-                v.tap("a", 4, 30); break
+                s2.confirm_yes(); break
             v.tap("a", 3, 12)
         for _ in range(40):          # "thank you" text: back to the item list
             p1.settle(5)
