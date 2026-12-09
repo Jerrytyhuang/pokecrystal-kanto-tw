@@ -797,8 +797,21 @@ def push_boulder_to(b, target, tag):
 STRENGTH = {}
 
 
-def vr_reach(goal, label, dest, tag):
-    """Fight the trainers in reach, push boulders onto switches until the goal warp is reachable."""
+VR_TARGET_EVENTS = {(17, 13, "VictoryRoad1FGen1"): "EVENT_VR1F_BOULDER_ON_SWITCH_G1",
+                    (1, 16, "VictoryRoad2FGen1"): "EVENT_VR2F_BOULDER_ON_SWITCH_1_G1",
+                    (9, 16, "VictoryRoad2FGen1"): "EVENT_VR2F_BOULDER_ON_SWITCH_2_G1",
+                    (3, 5, "VictoryRoad3FGen1"): "EVENT_VR3F_BOULDER_ON_SWITCH_1_G1",
+                    (23, 15, "VictoryRoad3FGen1"): "EVENT_VR3F_BOULDER_DROPPED_G1"}
+
+
+def vr_target_done(t, label):
+    e = VR_TARGET_EVENTS.get((t[0], t[1], label))
+    return e is not None and p1.event_set(e)
+
+
+def vr_reach(goal, label, dest, tag, need_events=()):
+    """Fight the trainers in reach, push boulders onto switches / into holes until the goal warp
+    is reachable and every event in need_events is set (Yellow's order: 3F hole -> 2F switch 2)."""
     for rnd in range(8):
         ram_refresh()
         heal_team(0.6, tag=f"{tag} heal")
@@ -814,14 +827,14 @@ def vr_reach(goal, label, dest, tag):
             if 0 <= nb[1] < len(g) and 0 <= nb[0] < len(g[0]) and v.astar(g, (x, y), nb):
                 path = (dx, dy, face)
                 break
-        if path:
+        if path and all(p1.event_set(e) for e in need_events):
             take_warp(goal[0], goal[1], dest, approach=(path,))
             STRENGTH.clear()
             return
         bs = boulders()
         best = None
         for t in VR_TARGETS.get(label, []):
-            if t in bs:
+            if t in bs or vr_target_done(t, label):
                 continue
             for b in bs:
                 if b in VR_TARGETS[label]:
@@ -848,7 +861,15 @@ def seg21_victory_road():
     vr_reach((23, 7), "VictoryRoad2FGen1", "VICTORY_ROAD_3F_G1", "vr2f")
     v.shot("r1m2_vr3f")
     save("s60b_vr3f")
-    vr_reach((27, 15), "VictoryRoad3FGen1", "VICTORY_ROAD_2F_G1", "vr3f")
+    # 3F: boulder on the switch (3,5) and one into the hole (23,15) (it drops to 2F (23,16)),
+    # back down to 2F, push that boulder onto switch 2 (9,16), which opens the way to (25,14);
+    # up to 3F's east room (27,15) -> (26,8) -> 2F (27,7) -> exit (29,7)
+    vr_reach((23, 7), "VictoryRoad3FGen1", "VICTORY_ROAD_2F_G1", "vr3f",
+             need_events=("EVENT_VR3F_BOULDER_ON_SWITCH_1_G1", "EVENT_VR3F_BOULDER_DROPPED_G1"))
+    save("s60c_vr2f_back")
+    vr_reach((25, 14), "VictoryRoad2FGen1", "VICTORY_ROAD_3F_G1", "vr2f east",
+             need_events=("EVENT_VR2F_BOULDER_ON_SWITCH_2_G1",))
+    vr_reach((26, 8), "VictoryRoad3FGen1", "VICTORY_ROAD_2F_G1", "vr3f east")
     vr_reach((29, 7), "VictoryRoad2FGen1", "ROUTE_23_G1", "vr2f exit")
     v.shot("r1m2_vr_exit")
     go_edge("N", "INDIGO_PLATEAU_G1")
