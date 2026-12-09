@@ -2048,3 +2048,4 @@
 	charmap "羈", $09, $0d
 	charmap "虎", $09, $0e
 	charmap "規", $09, $0f
+	charmap "悠", $09, $10
