@@ -346,26 +346,43 @@ def battle_use_item(item, state):
     state["items_used"] = state.get("items_used", 0) + 1
     cur = M(A("wCurBattleMon"))
     hp0 = _w16(A("wBattleMonHP"))
-    for _ in range(6):
-        cy, cx = M(A("wMenuCursorY")), M(A("wMenuCursorX"))
-        if (cy, cx) == (2, 1):
-            break
-        if cy != 2:
-            v.tap("down", 3, 8)
-        else:
-            v.tap("left", 3, 8)
-    v.tap("a", 3, 30)
-    p1.settle(40)
     ok = False
-    try:
-        _bag_cursor_to_item(item, f"item {item:#x}")
-        for _ in range(3):
-            v.tap("a", 4, 30); p1.settle(10)
-            if p1.menu_select("使用", max_moves=4):
-                ok = True
+    opened = False
+    # the menu can be drawn before its cursor variables are live (e.g. just after a switch),
+    # and a dropped A leaves the menu up: open the PACK until the battle menu is gone
+    for attempt in range(4):
+        for _ in range(30):
+            if p1.battle_menu_visible():
                 break
-    except SystemExit:
-        raise
+            v.tap("b", 3, 16)
+        v.tick(20)
+        for _ in range(8):
+            cy, cx = M(A("wMenuCursorY")), M(A("wMenuCursorX"))
+            if (cy, cx) == (2, 1):
+                break
+            if cy != 2:
+                v.tap("down", 4, 12)
+            else:
+                v.tap("left", 4, 12)
+        v.tap("a", 4, 30)
+        p1.settle(40)
+        v.tick(20)
+        if not p1.battle_menu_visible() and M(A("wCurPocket")) <= 4:
+            opened = True
+            break
+        log(f"  battle item: PACK did not open (attempt {attempt + 1})")
+    if opened:
+        try:
+            _bag_cursor_to_item(item, f"item {item:#x}", fatal=False)
+            for _ in range(3):
+                v.tap("a", 4, 30); p1.settle(10)
+                if p1.menu_select("使用", max_moves=4):
+                    ok = True
+                    break
+        except SystemExit:
+            raise
+        except _BagMiss as e:
+            log(f"  battle item: {e}")
     if ok:
         p1.settle(40)
         menu_cursor_to(cur + 1)
@@ -1415,16 +1432,28 @@ def buy_items(clerk_xy, name, qty, index=None):
     need(money() < m0, "mart: money spent")
 
 
-def _bag_cursor_to_item(item_id, name):
+def _bneed(fatal, cond, msg):
+    if fatal:
+        need(cond, msg)
+    elif not cond:
+        dump_screen(msg)
+        raise _BagMiss(msg)
+
+
+class _BagMiss(Exception):
+    pass
+
+
+def _bag_cursor_to_item(item_id, name, fatal=True):
     """Items pocket, cursor on item_id by its list index (the screen decoder can't read every
     4-glyph name, e.g. 厲害傷藥)."""
     for _ in range(6):
         if M(A("wCurPocket")) == 0:
             break
         v.tap("right", 4, 30); p1.settle(10)
-    need(M(A("wCurPocket")) == 0, f"bag: items pocket for {name}")
+    _bneed(fatal, M(A("wCurPocket")) == 0, f"bag: items pocket for {name}")
     ids = [i for i, _n in p1.bag_pocket(v.addr("wNumItems"))]
-    need(item_id in ids, f"bag: {name} in the items pocket {ids}")
+    _bneed(fatal, item_id in ids, f"bag: {name} in the items pocket {ids}")
     idx = ids.index(item_id)
     sel = lambda: M(A("wMenuCursorY")) + M(A("wMenuScrollPosition"))   # live list cursor
     same = 0
@@ -1438,7 +1467,7 @@ def _bag_cursor_to_item(item_id, name):
         if sel() - top >= idx:
             break
         v.tap("down", 4, 16); p1.settle(6)
-    need(sel() - top == idx, f"bag cursor on {name} (index {sel() - top}, want {idx})")
+    _bneed(fatal, sel() - top == idx, f"bag cursor on {name} (index {sel() - top}, want {idx})")
 
 
 def use_healing_items(frac=0.6, max_uses=6):
