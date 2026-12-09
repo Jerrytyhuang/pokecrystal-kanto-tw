@@ -2500,11 +2500,28 @@ def cycling_ride(dest, max_steps=600):
                 g[ny][nx] = "WALL"
         k, x, y = where()
         h = len(g)
-        if y + 1 >= h or ok(g[y + 1][x]):
+        # good[yy][xx]: from here the bottom is reachable by going down / sideways only
+        # (no dead-end pockets above the water near the south end)
+        good = [[False] * len(r) for r in g]
+        good[h - 1] = [ok(t) for t in g[h - 1]]
+        for yy in range(h - 2, -1, -1):
+            r = g[yy]
+            xx = 0
+            while xx < len(r):
+                if not ok(r[xx]):
+                    xx += 1
+                    continue
+                x0 = xx
+                while xx < len(r) and ok(r[xx]):
+                    xx += 1
+                if any(c < len(g[yy + 1]) and good[yy + 1][c] for c in range(x0, xx)):
+                    for c in range(x0, xx):
+                        good[yy][c] = True
+        if y + 1 >= h or (ok(g[y + 1][x]) and good[y + 1][x]):
             v.hold("down", 8); v.tick(4)
         else:
             row = g[y]
-            cands = [x2 for x2 in range(len(row)) if ok(row[x2]) and y + 1 < h and ok(g[y + 1][x2])
+            cands = [x2 for x2 in range(len(row)) if ok(row[x2]) and y + 1 < h and good[y + 1][x2]
                      and all(ok(row[t]) for t in range(min(x, x2), max(x, x2) + 1))]
             if not cands:
                 v.fail(f"cycling road: no way down from {(x, y)}")
