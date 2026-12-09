@@ -49,7 +49,7 @@ def _rom():
 
 
 def _tile_px(t, bank):
-    a0 = ((0x9000 if t < 0x80 else 0x8000) + t * 16) if bank else 0x8000 + t * 16
+    a0 = (0x9000 if t < 0x80 else 0x8000) + t * 16      # BG tiles: $8800 addressing
     out = []
     for r in range(8):
         lo, hi = pb.memory[bank, a0 + 2 * r], pb.memory[bank, a0 + 2 * r + 1]
@@ -82,6 +82,7 @@ def _matches(cell, want, invert):
 def garbled():
     """[(x, y, expected char)] for glyph cells whose VRAM tiles are not their glyph."""
     import play_slice1 as p1
+    mode = p1.alt_mode()
     k2c = p1.key_to_char()
     g = v.addr("wTWSlotGlyph")
     keys = [pb.memory[2, g + 2 * i] | pb.memory[2, g + 2 * i + 1] << 8 for i in range(54)]
@@ -92,7 +93,7 @@ def garbled():
     for y in range(17):
         for x in range(19):
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            sl = p1._slot_of(t, at)
+            sl = p1._slot_of(t, at, mode)
             if sl is None or t % 4 or tm[y * 20 + x + 1] != t + 1 or tm[(y + 1) * 20 + x] != t + 2:
                 continue
             key = keys[sl]
@@ -183,6 +184,7 @@ def displayed_text():
     pixels (not from the slot owner table).  Returns (rows, unreadable) where unreadable =
     [(x, y)] glyph cells whose pixels are no glyph of the font (half-overwritten / mixed)."""
     import play_slice1 as p1
+    mode = p1.alt_mode()
     rev = _rev()
     k2c = p1.key_to_char()
     g = v.addr("wTWSlotGlyph")
@@ -195,7 +197,7 @@ def displayed_text():
         out, x = [], 0
         while x < 20:
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            sl = p1._slot_of(t, at)
+            sl = p1._slot_of(t, at, mode)
             if sl is not None and t % 4 == 0 and y < 17 and x < 19 \
                     and tm[y * 20 + x + 1] == t + 1 and tm[(y + 1) * 20 + x] == t + 2:
                 cell = cell_bits(t, 1 if at & 0x08 else 0)
@@ -231,6 +233,7 @@ def displayed_text():
 def glyph_cells():
     """{(x, y): (tile, bank, char)} for every 2x2 glyph cell in wTilemap, char read from VRAM."""
     import play_slice1 as p1
+    mode = p1.alt_mode()
     rev = _rev()
     base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
     tm = [pb.memory[base + i] for i in range(360)]
@@ -239,7 +242,7 @@ def glyph_cells():
     for y in range(17):
         for x in range(19):
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            if p1._slot_of(t, at) is None or t % 4 or tm[y * 20 + x + 1] != t + 1 or tm[(y + 1) * 20 + x] != t + 2:
+            if p1._slot_of(t, at, mode) is None or t % 4 or tm[y * 20 + x + 1] != t + 1 or tm[(y + 1) * 20 + x] != t + 2:
                 continue
             bank = 1 if at & 0x08 else 0
             cell = cell_bits(t, bank)

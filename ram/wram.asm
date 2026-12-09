@@ -894,6 +894,7 @@ wTWNameCache:: db ; last drawn wNamingScreenCurNameLength ($ff = redraw)
 wTWGlyphKey:: dw
 wTWTileAttr:: db ; BG attribute of the glyph being placed
 wTWAltOK:: db ; 1 = VRAM bank 1 $9000 is free (no overworld tileset)
+wTWAltSlots:: db ; slots in the alt ring: TW_ALT_SLOTS (bank 1) or TW_LOW_SLOTS (bank 0, wTWAltOK 2)
 wTWHealCount:: db
 wTWSkipHeal:: db ; 1 = the next window restore is closed again at once: no glyph re-draw
 wTWBackupOK:: db ; 0 = wTWBackupMask must be rebuilt (a backup changed)

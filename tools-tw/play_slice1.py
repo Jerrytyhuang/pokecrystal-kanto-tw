@@ -120,11 +120,35 @@ SMALL = {0x7F: " ", 0xE7: "!", 0xE6: "?", 0xE8: ".", 0xF3: "/", 0xE3: "-", 0xED:
          0xEF: "♂", 0xF5: "♀", 0xF1: "×", 0xF4: ","}
 
 
-def _slot_of(t, attr):
-    """Glyph slot of a tile (main ring bank 0 $80-$DF, alt ring bank 1 $00-$77)."""
+def alt_mode():
+    """wTWAltOK: 0 overworld (main ring only), 1 bank-1 alt ring, 2 bank-0 low ring (mart)."""
+    try:
+        return pb.memory[v.addr("wTWAltOK")]
+    except Exception:
+        return 0
+
+
+def _slot_of(t, attr, mode=1):
+    """Glyph slot of a tile (main ring bank 0 $80-$DF, alt ring bank 1 $00-$77,
+    or with `mode` 2 the low ring bank 0 $00-$5F)."""
     if attr & 0x08:
-        return 24 + t // 4 if t < 0x78 else None
+        return 24 + t // 4 if t < 0x78 and mode != 2 else None
+    if mode == 2 and t < 0x60:
+        return 24 + t // 4
     return (t - 0x80) // 4 if 0x80 <= t < 0xE0 else None
+
+
+def _pixel_char(t, bank=1):
+    """Character of an alt-ring 2x2 glyph cell at tile t, identified from its VRAM pixels."""
+    import glyph_check as gc
+    try:
+        cell = gc.cell_bits(t, bank)
+        ink = {p for p, c in cell.items() if c}
+        if not ink:
+            return " "
+        return gc._rev().get(gc._norm(ink))
+    except Exception:
+        return None
 
 
 def screen_text():
@@ -137,14 +161,18 @@ def screen_text():
     ab = v.addr("wAttrmap")
     am = [pb.memory[ab + i] for i in range(360)]
     rows = []
+    mode = alt_mode()
     for y in range(18):
         out = []
         x = 0
         while x < 20:
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            sl = _slot_of(t, at)
+            sl = _slot_of(t, at, mode)
             if sl is not None and t % 4 == 0:
-                out.append(k2c.get(keys[sl], "□"))
+                ch = k2c.get(keys[sl])
+                if ch is None and sl >= 24:
+                    ch = _pixel_char(t, 1 if at & 0x08 else 0)   # alt rings: owner not recorded, read the pixels
+                out.append(ch or "□")
                 x += 2
                 continue
             if sl is not None:
@@ -166,6 +194,7 @@ def screen_text():
 def orphans():
     """Glyph-ring tiles on screen that are not part of a 2x2 glyph (e.g. a stray
     1-byte Latin letter, whose old font tile is now a glyph slot)."""
+    mode = alt_mode()
     base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
     tm = [pb.memory[base + i] for i in range(360)]
     am = [pb.memory[ab + i] for i in range(360)]
@@ -173,10 +202,10 @@ def orphans():
     for y in range(17):
         for x in range(19):
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            if _slot_of(t, at) is not None and t % 4 == 0 \
+            if _slot_of(t, at, mode) is not None and t % 4 == 0 \
                     and tm[y * 20 + x + 1] == t + 1 and tm[(y + 1) * 20 + x] == t + 2:
                 covered |= {(x, y), (x + 1, y), (x, y + 1), (x + 1, y + 1)}
-            elif _slot_of(t, at) is not None and t % 4 == 0 and tm[(y + 1) * 20 + x] == t + 2:
+            elif _slot_of(t, at, mode) is not None and t % 4 == 0 and tm[(y + 1) * 20 + x] == t + 2:
                 covered |= {(x, y), (x, y + 1)}  # half-width glyph (punctuation)
     return [(x, y, tm[y * 20 + x]) for y in range(18) for x in range(20)
             if 0x80 <= tm[y * 20 + x] < 0xE0 and not am[y * 20 + x] & 0x08 and (x, y) not in covered]
@@ -185,6 +214,7 @@ def orphans():
 def label_boxes():
     """Glyph cells whose BG palette differs from an adjacent blank cell on the same
     row (a white box behind a label on the coloured stats pages).  Returns [(x, y)]."""
+    mode = alt_mode()
     base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
     tm = [pb.memory[base + i] for i in range(360)]
     am = [pb.memory[ab + i] for i in range(360)]
@@ -192,7 +222,7 @@ def label_boxes():
     for y in range(18):
         for x in range(20):
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            if _slot_of(t, at) is None or t % 4 != 0:
+            if _slot_of(t, at, mode) is None or t % 4 != 0:
                 continue
             for nx in (x - 1, x + 2):
                 if 0 <= nx < 20 and tm[y * 20 + nx] == 0x7F and (am[y * 20 + nx] & 7) != (at & 7):
@@ -203,7 +233,7 @@ def label_boxes():
 
 def _tile_blank(t, at):
     bank = 1 if at & 0x08 else 0
-    a0 = (0x9000 if t < 0x80 else 0x8000) + t * 16 if bank else 0x8000 + t * 16
+    a0 = (0x9000 if t < 0x80 else 0x8000) + t * 16   # BG tiles: $8800 addressing
     return not any(pb.memory[bank, a0 + i] for i in range(16))
 
 
@@ -212,6 +242,7 @@ def clipped():
     lower tile on screen is not its own tile although that tile has pixels,
     i.e. something (a level, a number, a border) was drawn over the glyph.
     Returns [(x, y, 'right'|'below'|'corner')]."""
+    mode = alt_mode()
     base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
     tm = [pb.memory[base + i] for i in range(360)]
     am = [pb.memory[ab + i] for i in range(360)]
@@ -219,7 +250,7 @@ def clipped():
     for y in range(17):
         for x in range(19):
             t, at = tm[y * 20 + x], am[y * 20 + x]
-            if _slot_of(t, at) is None or t % 4:
+            if _slot_of(t, at, mode) is None or t % 4:
                 continue
             for dx, dy, k, name in ((1, 0, 1, "right"), (0, 1, 2, "below"), (1, 1, 3, "corner")):
                 i = (y + dy) * 20 + x + dx
@@ -235,6 +266,7 @@ def clipped():
 def mixed_digits():
     """8 px tile digits sitting right next to a 12 px glyph cell on the same row:
     the digit is small and sits lower than the glyph (the clock-intro bug)."""
+    mode = alt_mode()
     base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
     tm = [pb.memory[base + i] for i in range(360)]
     am = [pb.memory[ab + i] for i in range(360)]
@@ -243,7 +275,7 @@ def mixed_digits():
         for x in range(20):
             if 0xF6 <= tm[y * 20 + x] <= 0xFF and not am[y * 20 + x] & 0x08:
                 for nx in (x - 1, x + 1):
-                    if 0 <= nx < 20 and _slot_of(tm[y * 20 + nx], am[y * 20 + nx]) is not None:
+                    if 0 <= nx < 20 and _slot_of(tm[y * 20 + nx], am[y * 20 + nx], mode) is not None:
                         out.append((x, y))
                         break
     return out

@@ -13,6 +13,7 @@ DEF TW_RING_SLOTS EQU 24
 ; Tiles $78-$7F are left alone (the stats screen uses bank-1 tile $7F).
 DEF TW_ALT_SLOTS EQU 30
 DEF TW_TOTAL_SLOTS EQU TW_RING_SLOTS + TW_ALT_SLOTS
+DEF TW_LOW_SLOTS EQU 24 ; wTWAltOK 2: the "alt" slots are bank 0 tiles $00-$5F instead
 
 ; wTWDestHL  = destination in wTilemap
 ; wTWHandled = 1 if a CJK character was printed
@@ -599,9 +600,19 @@ TW_SlotSetup:
 	add a
 	add a
 	ld [wTWTileBase], a
+	ld a, [wTWAltOK]
+	cp 2
+	jr z, .low
 	ld a, PAL_BG_TEXT | OAM_BANK1
 	ld [wTWTileAttr], a
 	ld de, vTiles5
+	ret
+.low
+	; bank 0 tiles $00-$5F (the overworld tileset, not shown in this menu):
+	; no VRAM-bank attribute needed
+	ld a, PAL_BG_TEXT
+	ld [wTWTileAttr], a
+	ld de, vTiles2
 	ret
 
 ; Pick a slot for a new glyph. Slot states (wTWSlotUsed):
@@ -672,15 +683,34 @@ TW_AllocSlot:
 	ld hl, wAttrmap
 	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
 .ascan
-	bit B_OAM_BANK1, [hl]
+	ld a, [wTWAltOK]
+	cp 2
+	ld a, [hl]
+	jr z, .alow
+	bit B_OAM_BANK1, a
 	jr z, .askip
+	jr .atile
+.alow
+	bit B_OAM_BANK1, a
+	jr nz, .askip
+.atile
 	push hl
 	ld de, wTilemap - wAttrmap
 	add hl, de
 	ld a, [hl]
 	pop hl
+	ld d, a
+	ld a, [wTWAltOK]
+	cp 2
+	ld a, d
+	jr z, .alowlim
 	cp TW_ALT_SLOTS * 4
 	jr nc, .askip
+	jr .amark
+.alowlim
+	cp TW_LOW_SLOTS * 4
+	jr nc, .askip
+.amark
 	srl a
 	srl a
 	add LOW(wTWSlotUsed + TW_RING_SLOTS)
@@ -723,13 +753,14 @@ TW_AllocSlot:
 	ld a, [wTWAltOK]
 	and a
 	jr z, .next_pass
+	ld a, [wTWAltSlots]
+	ld c, a
 	ld a, [wTWAltPtr]
-	cp TW_ALT_SLOTS
+	cp c
 	jr c, .aptr_ok
 	xor a
 .aptr_ok
 	ld b, a
-	ld c, TW_ALT_SLOTS
 .afind
 	ld a, b
 	add LOW(wTWSlotUsed + TW_RING_SLOTS)
@@ -739,9 +770,9 @@ TW_AllocSlot:
 	cp e
 	jr c, .found_alt
 	inc b
-	ld a, b
-	cp TW_ALT_SLOTS
-	jr c, .awrap_ok
+	ld a, [wTWAltSlots]
+	cp b
+	jr nz, .awrap_ok
 	ld b, 0
 .awrap_ok
 	dec c
@@ -770,9 +801,11 @@ TW_AllocSlot:
 	ld [wTWFontSlot], a
 	jr .done
 .found_alt
+	ld a, [wTWAltSlots]
+	ld c, a
 	ld a, b
 	inc a
-	cp TW_ALT_SLOTS
+	cp c
 	jr c, .astore
 	xor a
 .astore
@@ -1161,7 +1194,12 @@ TW_MarkBackupTile:
 	ld a, [wTWAltOK]
 	and a
 	ret z
+	cp 2
 	ld a, d
+	jr nz, .mark_alt
+	cp TW_LOW_SLOTS * 4
+	ret nc
+.mark_alt
 	srl a
 	srl a
 	add TW_RING_SLOTS
@@ -1177,7 +1215,23 @@ TW_MarkBackupTile:
 	ret
 
 TW_EnableAltRing::
+	ld a, TW_ALT_SLOTS
+	ld [wTWAltSlots], a
 	ld a, 1
+	ld [wTWAltOK], a
+	xor a
+	ld [wTWBackupOK], a
+	ret
+
+TW_EnableLowRing::
+; Full-screen menus drawn over a blank screen that keep the overworld tileset
+; in VRAM bank 1 (the mart's buy list): extra glyphs go to bank 0 tiles
+; $00-$5F, which need no VRAM-bank attribute (stale bank-1 attribute bits
+; would garble the boxes drawn over them later). The tileset is reloaded
+; on exit (LoadTilesetGFX -> TW_DisableAltRing).
+	ld a, TW_LOW_SLOTS
+	ld [wTWAltSlots], a
+	ld a, 2
 	ld [wTWAltOK], a
 	xor a
 	ld [wTWBackupOK], a

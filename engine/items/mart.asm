@@ -340,6 +340,7 @@ INCLUDE "data/items/bargain_shop.asm"
 BuyMenu:
 	call FadeToMenu
 	farcall BlankScreen
+	farcall TW_EnableLowRing ; item list + prices + text overflow the 24-slot ring (Cinnabar mart)
 	xor a
 	ld [wMenuScrollPositionBackup], a
 	ld a, 1
