@@ -141,22 +141,23 @@ _BattleMonNickCommaText::
 	text_end
 
 _ThatsEnoughComeBackText::
-	text "，回來吧！"
-	line "已經夠了！@"
+	text_start
+	line "已經夠了！回來吧！@"
 	text_end
 
 _OKComeBackText::
-	text "，好！"
-	line "回來吧！@"
+	text_start
+	line "好！回來吧！@"
 	text_end
 
 _GoodComeBackText::
-	text "，做得好！"
-	line "回來吧！@"
+	text_start
+	line "做得好！回來吧！@"
 	text_end
 
 _ComeBackText::
-	text "，回來吧！"
+	text_start
+	line "回來吧！"
 	done
 
 _BootedTMText::
