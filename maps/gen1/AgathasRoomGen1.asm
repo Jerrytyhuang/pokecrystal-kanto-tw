@@ -16,7 +16,7 @@ AgathaG1DoorCallback:
 	changeblock 4, 0, $3b
 	endcallback
 .open
-	changeblock 4, 0, $0e
+	changeblock 4, 0, $88 ; base $0e (Gen 1 exit with warp carpets)
 	endcallback
 
 AgathaG1EntranceScript:
@@ -50,7 +50,7 @@ AgathaG1Script:
 	reloadmapafterbattle
 	setevent EVENT_BEAT_AGATHA_G1
 	playsound SFX_ENTER_DOOR
-	changeblock 4, 0, $0e
+	changeblock 4, 0, $88 ; base $0e (Gen 1 exit with warp carpets)
 	reloadmappart
 	opentext
 .beaten

@@ -16,7 +16,7 @@ BrunoG1DoorCallback:
 	changeblock 4, 0, $24
 	endcallback
 .open
-	changeblock 4, 0, $05
+	changeblock 4, 0, $83 ; base $05 (Gen 1 exit with warp carpets)
 	endcallback
 
 BrunoG1EntranceScript:
@@ -50,7 +50,7 @@ BrunoG1Script:
 	reloadmapafterbattle
 	setevent EVENT_BEAT_BRUNO_G1
 	playsound SFX_ENTER_DOOR
-	changeblock 4, 0, $05
+	changeblock 4, 0, $83 ; base $05 (Gen 1 exit with warp carpets)
 	reloadmappart
 	opentext
 .beaten
