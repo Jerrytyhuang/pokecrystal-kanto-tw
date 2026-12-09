@@ -1956,6 +1956,9 @@ wTWCellTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
 ; wTWCellTile when wTempTilemap was taken: a restore puts the VRAM-bank bits of
 ; its bank-1 glyphs back (wAttrmap is not part of that backup)
 wTWTempCellTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
+wTWAltFloor:: dw ; wWindowStackPointer when the alt ring was switched on (older window backups hold no alt glyphs)
+wTWTempPreAlt:: db ; 1 = wTempTilemap was taken before the alt ring was switched on
+wTWMarkNoAlt:: db ; TW_MarkBackupTile: 1 = tile ids < $78 are not alt glyphs here
 
 
 SECTION "WRAM 1", WRAMX

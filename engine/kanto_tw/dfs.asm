@@ -867,6 +867,8 @@ TW_OnTempBackup::
 	push af
 	ld a, BANK(wTWCellTile)
 	ldh [rWBK], a
+	xor a
+	ld [wTWTempPreAlt], a
 	ld hl, wTWCellTile
 	ld de, wTWTempCellTile
 	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
@@ -1241,6 +1243,8 @@ TW_BuildBackupMask:
 	xor a
 	call ByteFill
 	assert BANK(wTempTilemap) == BANK(wTWBackupMask)
+	ld a, [wTWTempPreAlt]
+	ld [wTWMarkNoAlt], a
 	ld hl, wTempTilemap
 	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
 .temp
@@ -1264,6 +1268,21 @@ TW_BuildBackupMask:
 	jr z, .wdone
 .wnext
 	inc hl
+	; bytes above the floor were pushed before the alt ring was on
+	ld a, [wTWAltFloor + 1]
+	cp h
+	jr c, .old_win
+	jr nz, .new_win
+	ld a, [wTWAltFloor]
+	cp l
+	jr nc, .new_win
+.old_win
+	ld a, 1
+	jr .set_win
+.new_win
+	xor a
+.set_win
+	ld [wTWMarkNoAlt], a
 	ld a, BANK(wWindowStack)
 	ldh [rWBK], a
 	ld e, [hl]
@@ -1273,7 +1292,9 @@ TW_BuildBackupMask:
 	call TW_MarkBackupTile
 	jr .wstack
 .wdone
-	ld a, 1
+	xor a
+	ld [wTWMarkNoAlt], a
+	inc a
 	ld [wTWBackupOK], a
 	ret
 
@@ -1293,6 +1314,9 @@ TW_MarkBackupTile:
 	cp TW_ALT_SLOTS * 4
 	ret nc
 	ld d, a
+	ld a, [wTWMarkNoAlt]
+	and a
+	ret nz
 	ld a, [wTWAltOK]
 	and a
 	ret z
@@ -1326,10 +1350,39 @@ TW_AltSlotCount:
 	ret
 
 TW_EnableAltRing::
+	call TW_AltRingFloor
 	ld a, 1
 	ld [wTWAltOK], a
 	xor a
 	ld [wTWBackupOK], a
+	ret
+
+; Called before the alt ring is switched on: if it was off, the screen
+; backups taken so far (overworld boxes) hold map tiles, not alt glyphs, in
+; tile ids $00-$77; remember where they end so the allocator does not count
+; them as alt slots in use.
+TW_AltRingFloor:
+	ld a, [wTWAltOK]
+	and a
+	ret nz
+	push hl
+	ld a, [wWindowStackPointer]
+	ld l, a
+	ld a, [wWindowStackPointer + 1]
+	ld h, a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWAltFloor)
+	ldh [rWBK], a
+	ld a, l
+	ld [wTWAltFloor], a
+	ld a, h
+	ld [wTWAltFloor + 1], a
+	ld a, 1
+	ld [wTWTempPreAlt], a
+	pop af
+	ldh [rWBK], a
+	pop hl
 	ret
 
 TW_EnableLowRing::
@@ -1338,6 +1391,7 @@ TW_EnableLowRing::
 ; $00-$5F, which need no VRAM-bank attribute (stale bank-1 attribute bits
 ; would garble the boxes drawn over them later). The tileset is reloaded
 ; on exit (LoadTilesetGFX -> TW_DisableAltRing).
+	call TW_AltRingFloor
 	ld a, 2
 	ld [wTWAltOK], a
 	xor a
@@ -1658,11 +1712,29 @@ TW_DexPinBegin::
 	call TW_InvalidateGlyphCache
 	xor a
 	ld [wTWFontSlot], a
+	; the sidebar labels must take slots 0.. (only these few get pinned):
+	; ignore the screen backups meanwhile (a restore later re-draws its glyphs
+	; from the owner keys), or slots busy in a backup push the pins up to the
+	; whole main ring and the entry page runs out of slots
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWBackupMask)
+	ldh [rWBK], a
+	xor a
+	ld hl, wTWBackupMask
+	ld bc, TW_TOTAL_SLOTS
+	call ByteFill
+	pop af
+	ldh [rWBK], a
+	ld a, 1
+	ld [wTWBackupOK], a
 	ret
 
 TW_DexPinEnd::
 	ld a, [wTWFontSlot]
 	ld [wTWPinSlots], a
+	xor a
+	ld [wTWBackupOK], a ; read the backups again
 	ret
 
 
