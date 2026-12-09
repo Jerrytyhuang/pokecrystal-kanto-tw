@@ -126,14 +126,32 @@ class MGBA:
                     del self.held[k]
         return True
 
+    SRAM_MAGIC = b"KTWSRAM1"
+
     def save_state(self, f):
+        # mGBA's raw state has no cart RAM: append it, so a checkpoint after an in-game save
+        # (the Hall of Fame) continues from that save in the next segment, as in PyBoy
         path = os.path.join(self.tmp, "st")
         self._cmd(f"ssave {path}")
         f.write(open(path, "rb").read())
+        sp = os.path.join(self.tmp, "st.sram")
+        self._cmd(f"sram {sp}")
+        sram = open(sp, "rb").read()
+        f.write(sram + self.SRAM_MAGIC + len(sram).to_bytes(4, "little"))
 
     def load_state(self, f):
+        data = f.read()
+        sram = None
+        if data[-12:-4] == self.SRAM_MAGIC:
+            n = int.from_bytes(data[-4:], "little")
+            sram = data[-12 - n:-12]
+            data = data[:-12 - n]
         path = os.path.join(self.tmp, "st")
-        open(path, "wb").write(f.read())
+        open(path, "wb").write(data)
+        if sram is not None:
+            sp = os.path.join(self.tmp, "st.sram")
+            open(sp, "wb").write(sram)
+            self._cmd(f"srestore {sp}")
         self._cmd(f"sload {path}")
         self.held.clear()
 

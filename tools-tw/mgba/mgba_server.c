@@ -6,6 +6,7 @@
 //   shot            -> 160*144*4 raw bytes (RGBX)
 //   ssave PATH / sload PATH   savestate to/from file -> "ok"
 //   sram PATH       dump cart RAM -> "ok"
+//   srestore PATH   load cart RAM from a file -> "ok"
 //   watch ADDR SEG FRAMES  step until a byte changes -> "hit PC OLD NEW SP" (find who wrote it)
 //   pc              -> "pc"
 //   quit
@@ -97,6 +98,17 @@ int main(int argc, char** argv) {
 			FILE* f = fopen(arg, "wb"); fwrite(s, 1, sz, f); fclose(f);
 			free(s);
 			printf("ok %zu\n", sz);
+		} else if (!strcmp(cmd, "srestore")) {
+			// srestore PATH: replace the cart RAM (checkpoints carry it; mGBA states don't)
+			sscanf(line, "%*s %899s", arg);
+			FILE* f = fopen(arg, "rb");
+			if (!f) { printf("err\n"); fflush(stdout); continue; }
+			fseek(f, 0, SEEK_END); long sz = ftell(f); fseek(f, 0, SEEK_SET);
+			void* buf = malloc(sz);
+			fread(buf, 1, sz, f); fclose(f);
+			bool ok = core->savedataRestore(core, buf, sz, true);
+			free(buf);
+			printf(ok ? "ok\n" : "err\n");
 		} else if (!strcmp(cmd, "watch")) {
 			// watch ADDR SEG MAXFRAMES: step instructions until the byte changes -> "pc old new"
 			sscanf(line, "%*s %ld %ld %ld", &a, &b, &c);
