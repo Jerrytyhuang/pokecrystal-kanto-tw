@@ -23,16 +23,16 @@ AgathaG1EntranceScript:
 	readvar VAR_FACING
 	ifequal UP, .walk_in
 	opentext
-	writetext E4G1DontRunAwayText
+	writetext AgathaG1DontRunAwayText
 	waitbutton
 	closetext
-	applymovement PLAYER, E4G1StepUpMovement
+	applymovement PLAYER, AgathaG1StepUpMovement
 	end
 .walk_in
 	checkevent EVENT_AGATHA_DOOR_G1
 	iftrue .done
 	setevent EVENT_AGATHA_DOOR_G1
-	applymovement PLAYER, E4G1WalkInMovement
+	applymovement PLAYER, AgathaG1WalkInMovement
 .done
 	end
 
@@ -98,6 +98,25 @@ AgathaG1AfterText:
 	line "好說的了！"
 	cont "快走吧，孩子！"
 	done
+
+AgathaG1DontRunAwayText:
+	text "某人的聲音："
+	line "不要逃跑！"
+	done
+; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
+AgathaG1WalkInMovement:
+	step UP
+	step UP
+	step UP
+	step UP
+	step UP
+	step_end
+
+AgathaG1StepUpMovement:
+	step UP
+	step_end
+
+
 AgathasRoomGen1_MapEvents:
 	db 0, 0 ; filler
 

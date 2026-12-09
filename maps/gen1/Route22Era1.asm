@@ -129,9 +129,16 @@ Route22Era1RivalOutMovement:
 	step_end
 
 VictoryRoadEntranceSignEra1:
-	jumptext VictoryRoadEntranceSignText
+	jumptext Route22Era1LeagueSignText
+
+; Yellow: "POKéMON LEAGUE / Front Gate" (local copy: a script can't point into Route22's bank)
 
 
+
+Route22Era1LeagueSignText:
+	text "寶可夢聯盟"
+	line "正門"
+	done
 
 Route22Era1RivalBeforeText:
 	text "<RIVAL>：喂！"

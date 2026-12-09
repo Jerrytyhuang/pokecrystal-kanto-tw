@@ -128,7 +128,10 @@ Route22Era1RivalOutMovement:
 	step_end
 
 VictoryRoadEntranceSignEra1:
-	jumptext VictoryRoadEntranceSignText
+	jumptext Route22Era1LeagueSignText
+
+; Yellow: "POKéMON LEAGUE / Front Gate" (local copy: a script can't point into Route22's bank)
+T Route22Era1LeagueSignText: 寶可夢聯盟/正門
 
 T Route22Era1RivalBeforeText: <RIVAL>：喂！<PLAYER>！|你要去寶可夢聯盟？|算了吧！你應該連一個徽章都沒有吧！|警衛是不會讓你過去的！|對了，你的寶可夢有變強一點嗎？
 T! Route22Era1RivalWinText: 唉唷！你只是運氣好啦！

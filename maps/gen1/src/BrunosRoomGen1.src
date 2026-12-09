@@ -22,16 +22,16 @@ BrunoG1EntranceScript:
 	readvar VAR_FACING
 	ifequal UP, .walk_in
 	opentext
-	writetext E4G1DontRunAwayText
+	writetext BrunoG1DontRunAwayText
 	waitbutton
 	closetext
-	applymovement PLAYER, E4G1StepUpMovement
+	applymovement PLAYER, BrunoG1StepUpMovement
 	end
 .walk_in
 	checkevent EVENT_BRUNO_DOOR_G1
 	iftrue .done
 	setevent EVENT_BRUNO_DOOR_G1
-	applymovement PLAYER, E4G1WalkInMovement
+	applymovement PLAYER, BrunoG1WalkInMovement
 .done
 	end
 
@@ -63,6 +63,21 @@ T! BrunoG1WinText: 為什麼？/我怎麼會輸？
 T BrunoG1AfterText: 我的任務/完成了！|去面對你的/下一個挑戰吧！
 
 ;;TEXTS
+; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
+BrunoG1WalkInMovement:
+	step UP
+	step UP
+	step UP
+	step UP
+	step UP
+	step_end
+
+BrunoG1StepUpMovement:
+	step UP
+	step_end
+
+T BrunoG1DontRunAwayText: 某人的聲音：/不要逃跑！
+
 BrunosRoomGen1_MapEvents:
 	db 0, 0 ; filler
 
