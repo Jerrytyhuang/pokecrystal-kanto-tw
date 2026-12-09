@@ -680,37 +680,52 @@ TW_AllocSlot:
 	ld a, [wTWAltOK]
 	and a
 	jr z, .no_alt_scan
+	cp 2
+	jr z, .low_scan
 	ld hl, wAttrmap
 	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
 .ascan
-	ld a, [wTWAltOK]
-	cp 2
-	ld a, [hl]
-	jr z, .alow
-	bit B_OAM_BANK1, a
+	bit B_OAM_BANK1, [hl]
 	jr z, .askip
-	jr .atile
-.alow
-	bit B_OAM_BANK1, a
-	jr nz, .askip
-.atile
 	push hl
 	ld de, wTilemap - wAttrmap
 	add hl, de
 	ld a, [hl]
 	pop hl
-	ld d, a
-	ld a, [wTWAltOK]
-	cp 2
-	ld a, d
-	jr z, .alowlim
 	cp TW_ALT_SLOTS * 4
 	jr nc, .askip
-	jr .amark
-.alowlim
+	call .mark_alt_tile
+.askip
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .ascan
+	jr .no_alt_scan
+.low_scan
+	; low ring: bank-0 tiles $00-$5F
+	ld hl, wAttrmap
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.lscan
+	bit B_OAM_BANK1, [hl]
+	jr nz, .lskip
+	push hl
+	ld de, wTilemap - wAttrmap
+	add hl, de
+	ld a, [hl]
+	pop hl
 	cp TW_LOW_SLOTS * 4
-	jr nc, .askip
-.amark
+	jr nc, .lskip
+	call .mark_alt_tile
+.lskip
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .lscan
+	jr .no_alt_scan
+
+.mark_alt_tile
 	srl a
 	srl a
 	add LOW(wTWSlotUsed + TW_RING_SLOTS)
@@ -720,12 +735,8 @@ TW_AllocSlot:
 	ld d, a
 	ld a, 2
 	ld [de], a
-.askip
-	inc hl
-	dec bc
-	ld a, b
-	or c
-	jr nz, .ascan
+	ret
+
 .no_alt_scan
 	ld e, 1 ; pass 1: free slots only (state < 1)
 .pass
@@ -753,7 +764,7 @@ TW_AllocSlot:
 	ld a, [wTWAltOK]
 	and a
 	jr z, .next_pass
-	ld a, [wTWAltSlots]
+	call TW_AltSlotCount
 	ld c, a
 	ld a, [wTWAltPtr]
 	cp c
@@ -770,7 +781,7 @@ TW_AllocSlot:
 	cp e
 	jr c, .found_alt
 	inc b
-	ld a, [wTWAltSlots]
+	call TW_AltSlotCount
 	cp b
 	jr nz, .awrap_ok
 	ld b, 0
@@ -801,7 +812,7 @@ TW_AllocSlot:
 	ld [wTWFontSlot], a
 	jr .done
 .found_alt
-	ld a, [wTWAltSlots]
+	call TW_AltSlotCount
 	ld c, a
 	ld a, b
 	inc a
@@ -1214,9 +1225,16 @@ TW_MarkBackupTile:
 	pop hl
 	ret
 
-TW_EnableAltRing::
+TW_AltSlotCount:
+; a = slots in the alt ring (TW_LOW_SLOTS for the bank-0 low ring). Flags clobbered.
+	ld a, [wTWAltOK]
+	cp 2
 	ld a, TW_ALT_SLOTS
-	ld [wTWAltSlots], a
+	ret nz
+	ld a, TW_LOW_SLOTS
+	ret
+
+TW_EnableAltRing::
 	ld a, 1
 	ld [wTWAltOK], a
 	xor a
@@ -1229,8 +1247,6 @@ TW_EnableLowRing::
 ; $00-$5F, which need no VRAM-bank attribute (stale bank-1 attribute bits
 ; would garble the boxes drawn over them later). The tileset is reloaded
 ; on exit (LoadTilesetGFX -> TW_DisableAltRing).
-	ld a, TW_LOW_SLOTS
-	ld [wTWAltSlots], a
 	ld a, 2
 	ld [wTWAltOK], a
 	xor a

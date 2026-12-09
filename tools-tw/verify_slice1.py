@@ -848,7 +848,16 @@ def type_on_grid(chars: list[tuple[int, int, int]], tag: str) -> bool:
             print(f"  warn: cursor at {naming_cursor()} wanted {(col, row)}", flush=True)
         tick(10)
         shot(f"{tag}_char{idx}")
-        tap("a", 4, 20)
+        n0 = mem("wNamingScreenCurNameLength") or 0
+        for _ in range(4):       # a press the busy screen did not take: press again
+            tap("a", 4, 20)
+            for _ in range(10):
+                if (mem("wNamingScreenCurNameLength") or 0) != n0:
+                    break
+                tick(4)
+            if (mem("wNamingScreenCurNameLength") or 0) != n0:
+                break
+            print(f"  {tag}: char {idx} not taken, pressing A again", flush=True)
     # Confirm
     tap("start", 4, 16)
     tap("a", 4, 24)
