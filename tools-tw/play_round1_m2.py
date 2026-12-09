@@ -783,6 +783,196 @@ def vr_reach(goal, label, dest, tag):
     v.fail(f"{tag}: {goal} still unreachable")
 
 
+
+def seg21_victory_road():
+    load("s59_vr1f")
+    STRENGTH.clear()
+    sq = slot_of(SQUIRTLE)
+    need(sq is not None and 70 in mon(sq)["moves"], "Squirtle knows Strength")
+    vr_reach((1, 1), "VictoryRoad1FGen1", "VICTORY_ROAD_2F_G1", "vr1f")
+    v.shot("r1m2_vr2f")
+    save("s60a_vr2f")
+    vr_reach((23, 7), "VictoryRoad2FGen1", "VICTORY_ROAD_3F_G1", "vr2f")
+    v.shot("r1m2_vr3f")
+    save("s60b_vr3f")
+    vr_reach((27, 15), "VictoryRoad3FGen1", "VICTORY_ROAD_2F_G1", "vr3f")
+    vr_reach((29, 7), "VictoryRoad2FGen1", "ROUTE_23_G1", "vr2f exit")
+    v.shot("r1m2_vr_exit")
+    go_edge("N", "INDIGO_PLATEAU_G1")
+    v.shot("r1m2_indigo_plateau")
+    save("s60_vr_done")
+
+
+# --- segment 22: Indigo Plateau lobby, the Elite Four ------------------------------------
+
+def lobby_heal():
+    s2.FORCE_YESNO[0] = "yes"
+    try:
+        interact(3, 7, tag="indigo nurse")
+        for _ in range(10):
+            r = mash_text(max_frames=600, tag="indigo nurse")
+            if r == "yesno":
+                s2.FORCE_YESNO[0] = "yes"
+                s2.handle_yes_no("indigo nurse")
+            else:
+                break
+    finally:
+        s2.FORCE_YESNO[0] = None
+    need(all(mon(i)["hp"] == mon(i)["mhp"] for i in range(pcount())), f"healed in the lobby ({team_str()})")
+
+
+def seg22_indigo():
+    load("s60_vr_done")
+    enter_door(9, 5, "INDIGO_PLATEAU_LOBBY_G1")
+    v.shot("r1m2_indigo_lobby")
+    lobby_heal()
+    buy_many((11, 7), [(2, 10, "FULL_RESTORE"), (3, 10, "MAX_POTION"), (5, 5, "REVIVE")])
+    lobby_heal()
+    save("s61_indigo")
+
+
+E4 = [("LORELEIS_ROOM_G1", "LORELEI_G1", "EVENT_BEAT_LORELEI_G1", "lorelei"),
+      ("BRUNOS_ROOM_G1", "BRUNO_G1", "EVENT_BEAT_BRUNO_G1", "bruno"),
+      ("AGATHAS_ROOM_G1", "AGATHA_G1", "EVENT_BEAT_AGATHA_G1", "agatha")]
+
+
+def e4_room(i):
+    room, const, flag, tag = E4[i]
+    if i == 0:
+        take_warp(14, 3, room, approach=((0, 1, "up"), (-1, 0, "right")))
+    else:
+        for x in (4, 5):
+            if v.walk_to(x, 1, timeout_repath=8) and where()[1:] == (x, 1):
+                break
+        need(push_until_map("up", room, tries=4), f"into {room}, at {where()}")
+        v.tick(40)
+    v.shot(f"r1m2_{tag}_room")
+    v.step_dir(0, -1)            # the entrance coord event walks the player in
+    mash_text(tag=f"{tag} entrance")
+    v.tick(60)
+    heal_team(0.8, tag=f"before {tag}")
+    r1.scripted_battle(lambda: interact(5, 2, tag=tag), flag, const, tag=tag)
+    mash_text(tag=f"{tag} after")
+    need(p1.event_set(flag), f"{tag} beaten")
+    v.shot(f"r1m2_{tag}_beaten")
+    log(f"{tag}: team {team_str()}")
+
+
+def seg22_lorelei():
+    load("s61_indigo")
+    e4_room(0)
+    save("s62_lorelei")
+
+
+def seg22_bruno():
+    load("s62_lorelei")
+    e4_room(1)
+    save("s63_bruno")
+
+
+def seg22_agatha():
+    load("s63_bruno")
+    e4_room(2)
+    save("s64_agatha")
+
+
+def seg22_lance():
+    load("s64_agatha")
+    for x in (4, 5):
+        if v.walk_to(x, 1, timeout_repath=8) and where()[1:] == (x, 1):
+            break
+    need(push_until_map("up", "LANCES_ROOM_G1", tries=4), f"into Lance's room, at {where()}")
+    v.tick(40)
+    v.shot("r1m2_lance_room")
+    heal_team(0.8, tag="before lance")
+    walk_robust(5, 2, "lance room")
+    need(p1.event_set("EVENT_LANCE_DOOR_G1"), "the door locked behind the player")
+    def trigger():
+        v.step_dir(0, -1)
+    r1.scripted_battle(trigger, "EVENT_BEAT_LANCE_G1", "LANCE_G1", tag="lance")
+    mash_text(tag="lance after")
+    v.shot("r1m2_lance_beaten")
+    log(f"lance: team {team_str()}")
+    save("s65_lance")
+
+
+def seg23_champion():
+    load("s65_lance")
+    heal_team(0.9, tag="before the champion")
+    take_warp(5, 0, "CHAMPIONS_ROOM_G1", approach=((0, 1, "up"),))
+    v.shot("r1m2_champion_room")
+    const = "RIVAL1_CHAMPION_G1" + rival_variant()
+    r1.scripted_battle(lambda: v.step_dir(0, -1), "EVENT_BEAT_CHAMPION_G1", const, tag=f"champion ({const})")
+    v.shot("r1m2_champion_beaten")
+    for _ in range(60):
+        if where()[0] == key("HALL_OF_FAME_G1"):
+            break
+        mash_text(max_frames=400, tag="champion oak")
+    need(where()[0] == key("HALL_OF_FAME_G1"), f"warped to the Hall of Fame, at {where()}")
+    v.tick(40)
+    v.shot("r1m2_hall_of_fame_room")
+    v.step_dir(0, -1)
+    for _ in range(40):
+        mash_text(max_frames=300, tag="hall of fame")
+        if p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1"):
+            break
+    need(p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1"), "Kanto Hall of Fame flag")
+    # the Hall of Fame record and the credits run, then the game resets to the title
+    shots = 0
+    for i in range(400):
+        v.tick(120)
+        if i % 25 == 0 and shots < 8:
+            v.shot(f"r1m2_hof_credits_{shots}"); shots += 1
+        if s2.screen_has("繼續") or (v.loc()[0] == 0 and i > 30):
+            break
+        v.tap("a", 4, 8)
+    log(f"after the credits: loc {v.loc()}")
+    save("s66_hof")
+
+
+
+def seg23_after_hof():
+    """Title after the credits -> Continue (the Hall of Fame saved the game) -> Pallet; trainer card."""
+    load("s66_hof")
+    for i in range(80):
+        if s2.screen_has("繼續"):
+            break
+        pb.button("start", 4); v.tick(30)
+    need(s2.screen_has("繼續"), "title -> continue menu after the credits")
+    v.tap("a", 4, 60)
+    for i in range(300):
+        if v.loc()[0] and not s2.textbox_up() and p1.script_idle() and pcount():
+            break
+        v.tap("a", 4, 20)
+    v.tick(120)
+    mash_text(tag="continue after hof")
+    log(f"continued after the Hall of Fame at {where()}")
+    need(where()[0] in (key("PALLET_TOWN"), key("REDS_HOUSE_1F"), key("REDS_HOUSE_2F")),
+         f"continue after the Hall of Fame spawns in Pallet Town, at {where()}")
+    need(p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1") and not p1.event_set("EVENT_BEAT_ELITE_FOUR"),
+         "Kanto Hall of Fame set, Johto's Elite Four flag untouched")
+    follower_present("pallet after the hall of fame")
+    v.shot("r1m2_pallet_after_hof")
+    # trainer card: eight Kanto badges
+    v.tap("start", 6, 30); p1.settle(20)
+    rows = p1.screen_text()
+    bi = next(i for i, r in enumerate(rows) if "背包" in r)
+    label = rows[bi + 2].replace("▶", "").strip()     # the player's name: the trainer card
+    need(label and p1.menu_select(label), f"start menu: trainer card ({label!r})")
+    p1.settle(60)
+    v.shot("r1m2_trainer_card")
+    v.tap("a", 4, 60); p1.settle(30)
+    v.shot("r1m2_trainer_card_badges")
+    for _ in range(10):
+        v.tap("b", 4, 20)
+        if p1.script_idle() and "關閉" not in "".join(p1.screen_text()):
+            break
+    p1.settle(30)
+    badges = bin(M(A("wKantoBadges"))).count("1")
+    need(badges == 8, f"eight Kanto badges ({badges})")
+    save("s67_pallet_after_hof")
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]]()
     print("  STATS", STATS)
