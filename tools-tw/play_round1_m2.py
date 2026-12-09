@@ -117,7 +117,8 @@ def buy_many(clerk_xy, wants):
     before = {n: bag_items().get(ITEM[n], 0) for _, _, n in wants}
     m0 = s2.money()
     x, y = clerk_xy
-    for dx, dy, face in ((2, 0, "left"), (1, 0, "left"), (0, 1, "up")):
+    # (0, 2): across a counter (the Indigo lobby clerk)
+    for dx, dy, face in ((2, 0, "left"), (1, 0, "left"), (0, 1, "up"), (0, 2, "up")):
         if v.walk_to(x + dx, y + dy, timeout_repath=6) and where()[1:] == (x + dx, y + dy):
             v.hold(face, 3); v.tick(8)
             break
