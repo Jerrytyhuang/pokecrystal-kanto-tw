@@ -295,30 +295,32 @@ FuchsiaGroupSprites:
 	db 0
 	db 0
 
+; Route 23 (round 1, Gen 1 map) and Indigo Plateau share this list; Crystal's own Route 23
+; has no objects. Pikachu (the follower) first, so it lands in the walking-frame table.
 IndigoGroupSprites:
-	db SPRITE_SUICUNE
-	db SPRITE_SILVER_TROPHY
-	db SPRITE_FAMICOM
-	db SPRITE_POKEDEX
-	db SPRITE_WILL
-	db SPRITE_KAREN
-	db SPRITE_NURSE
-	db SPRITE_OLD_LINK_RECEPTIONIST
-	db SPRITE_BIG_LAPRAS
-	db SPRITE_BIG_ONIX
-	db SPRITE_SUDOWOODO
-	db SPRITE_BIG_SNORLAX
-	db SPRITE_POKEFAN_M
-	db SPRITE_BEAUTY
-	db SPRITE_GRAMPS
-	db SPRITE_YOUNGSTER
-	db SPRITE_FISHER
-	db SPRITE_TEACHER
-	db SPRITE_SUPER_NERD
-	db SPRITE_MACHOP
-	db SPRITE_BIKER
+	db SPRITE_PIKACHU
+	db SPRITE_OFFICER
+	db SPRITE_SWIMMER_GUY
 	db SPRITE_POKE_BALL
-	db SPRITE_BOULDER
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
+	db 0
 
 NewBarkGroupSprites:
 	db SPRITE_SUICUNE

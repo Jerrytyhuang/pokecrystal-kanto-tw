@@ -21,6 +21,9 @@ THUNDERSHOCK, GROWL, TAIL_WHIP, THUNDER_WAVE, QUICK_ATTACK, DOUBLE_TEAM, SLAM, T
 AGILITY, LIGHT_SCREEN = 97, 113
 UNWANTED_MOVES = {AGILITY, LIGHT_SCREEN}
 FORGET_ORDER = [GROWL, TAIL_WHIP, THUNDER_WAVE, THUNDERSHOCK, QUICK_ATTACK, DOUBLE_TEAM, SLAM]
+FORGET_ORDER += [54, 47, 110, 33, 109]   # milestone 2 (Lapras / Squirtle): MIST, SING, WITHDRAW, TACKLE, CONFUSE_RAY
+TEAM_MODE = [False]   # milestone 2: whole-party battles; play_round1_m2 sets the hooks below
+FAINT_PICK = [None]   # () -> party slot to send in after our battler fainted (None: none left)
 GROUND, ROCK, FLYING, GHOST = 4, 5, 2, 8
 GRASS, ELECTRIC, DRAGON = 22, 23, 26
 STATS = {"battles": 0, "trainer_battles": 0, "learned": [], "levels": []}
@@ -139,7 +142,8 @@ def handle_yes_no(tag):
                 break
             v.tap("a", 3, 10)
         settle(30)
-        moves = [M(0xdce1 + i) for i in range(4)]
+        slot = M(A("wCurPartyMon")) if TEAM_MODE[0] else 0   # the mon that is learning
+        moves = [M(A("wPartyMon1") + 0x30 * slot + 2 + i) for i in range(4)]
         victim = next(m for m in FORGET_ORDER if m in moves)
         idx = moves.index(victim) + 1
         menu_cursor_to(idx)
@@ -148,7 +152,11 @@ def handle_yes_no(tag):
         STATS["learned"].append((party()[0], victim))
         log(f"  forgot move {victim} (slot {idx})")
         return
-    if "使用居合斬" in txt or "要收下" in txt or "要衝浪" in txt:
+    if "派出下一隻" in txt:
+        log(f"use next mon: yes ({tag})")
+        v.tap("a", 4, 30)
+        return
+    if "使用居合斬" in txt or "要收下" in txt or "要衝浪" in txt or "使用怪力" in txt:
         log(f"field move / gift prompt: yes ({tag})")
         v.tap("a", 4, 30)
         return
@@ -374,12 +382,28 @@ def fight_battle(timeout=40000, allow_loss=False):
             if lv != lv0:
                 STATS["levels"].append((STATS["battles"], lv))
             log(f"battle #{STATS['battles']} {'trainer' if trainer else 'wild'} done in {pb.frame_count-start}f: L{lv} HP {hp}/{mhp}")
+            if TEAM_MODE[0]:
+                n = M(A("wPartyCount"))
+                hp = max(_w16(A("wPartyMon1") + 0x30 * i + 0x22) for i in range(n))
             if hp == 0:
                 v.shot("fail_fainted")
                 if allow_loss or ALLOW_LOSS:
                     raise Fainted()
                 v.fail("our Pokemon fainted")
             return True
+        if TEAM_MODE[0] and (screen_has("哪一隻") or screen_has("哪隻")) \
+                and _w16(A("wPartyMon1") + 0x30 * M(A("wCurBattleMon")) + 0x22) == 0:
+            pick = FAINT_PICK[0]()
+            if pick is None:
+                if ALLOW_LOSS or allow_loss:
+                    v.shot("fail_fainted"); raise Fainted()
+                v.fail("whole party fainted")
+            log(f"  battler fainted: sending in party slot {pick + 1}")
+            v.tick(20)
+            menu_cursor_to(pick + 1)
+            v.tap("a", 3, 30)
+            v.tap("a", 3, 30)
+            continue
         if screen_has("哪一隻") and _w16(A("wPartyMon1") + 0x30 * M(A("wCurBattleMon")) + 0x22) == 0 \
                 and M(A("wCurBattleMon")) != 0 and _w16(A("wPartyMon1") + 0x22) > 0:
             log(f"  helper slot {M(A('wCurBattleMon')) + 1} fainted: Pikachu back in")
@@ -417,6 +441,8 @@ def fight_battle(timeout=40000, allow_loss=False):
                 switch_to(ws, sw_state)
                 continue
             _, hp, mhp, _, _ = party()
+            if TEAM_MODE[0]:      # the mon that is fighting, not party slot 1
+                hp, mhp = _w16(A("wBattleMonHP")), _w16(A("wBattleMonMaxHP"))
             want = (1, 1)
             ghost = GHOST in (M(A("wEnemyMonType1")), M(A("wEnemyMonType2")))
             # wild ghosts (Tower): run at once, before Mean Look, and keep Thunderbolt PP for
@@ -459,6 +485,8 @@ def fight_battle(timeout=40000, allow_loss=False):
             handle_yes_no(f"battle {STATS['battles']}")
             continue
         if screen_has("眼前"):
+            if TEAM_MODE[0] and (ALLOW_LOSS or allow_loss):
+                v.shot("fail_whiteout"); raise Fainted()
             v.shot("fail_whiteout")
             v.fail("whited out")
         exp_text_check()

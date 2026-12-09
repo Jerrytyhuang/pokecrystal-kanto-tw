@@ -722,8 +722,8 @@ def teach_hm(move_zh, move_id, slot, tag):
         v.tap("a", 4, 40); p1.settle(40)
         if not v.yes_no_visible():
             break
-    for _ in range(slot):
-        v.tap("down", 4, 14)
+    # the party list remembers the last cursor: move it by wMenuCursorY, not by counting taps
+    need(s2.menu_cursor_to(slot + 1), f"{tag}: party cursor on slot {slot + 1}")
     v.shot(f"r1_{tag}_party")
     v.tap("a", 4, 40)
     for _ in range(80):
