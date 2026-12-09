@@ -1555,7 +1555,14 @@ def go_edge(edge, dest, **kw):
         v.walk_to(0, 8)          # Route 8 meets Lavender only on row 8
         push_until_map("left", "ROUTE_8", tries=6)
     else:
-        p1.walk_off_robust(edge, tries=8, **kw)
+        for attempt in range(3):
+            # a wild battle (or its last texts) at the edge eats the steps: finish it first
+            if v.in_battle():
+                fight_battle()
+            mash_text(max_frames=300, tag=f"edge {edge}")
+            p1.walk_off_robust(edge, tries=8, **kw)
+            if where()[0] == key(dest):
+                break
     need(v.wait_map(*key(dest), timeout=300), f"{dest}, at {v.loc()}")
     v.tick(40)
 
