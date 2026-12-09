@@ -531,15 +531,32 @@ def seg19_viridian_gym():
     try:
         ts = r1_mapinfo.trainers("ViridianGymGen1")
         r1.BYSTANDERS[:] = [(c, f) for _, _, c, f in ts]
+        def team_ok(frac):
+            fighters = [slot_of(LAPRAS), slot_of(PIKACHU)]
+            return all(mon(i)["hp"] >= mon(i)["mhp"] * frac for i in fighters)
+
+        def center_trip(tag):
+            # out of potions: walk out over the spinners, heal at the Pokecenter, come back
+            log(f"{tag}: team low ({team_str()}), healing at the Viridian Pokecenter")
+            spin_exit("VIRIDIAN_CITY")
+            enter_door(23, 25, "VIRIDIAN_POKECENTER_1F")
+            heal_at_center("VIRIDIAN_POKECENTER_1F", "VIRIDIAN_CITY")
+            enter_door(32, 7, "VIRIDIAN_GYM")
+            r1.spinner_setup()
+
         for _ in range(3):
             for x, y, const, flag in ts:
                 if p1.event_set(flag):
                     continue
                 heal_team(0.6, tag="vgym heal")
+                if not team_ok(0.5):
+                    center_trip("vgym")
                 fight_trainer(x, y, const, flag, f"viridian gym {const}")
             if all(p1.event_set(f) for *_, f in ts):
                 break
         heal_team(0.95, tag="before giovanni")
+        if not team_ok(0.9) or any(mon(i)["hp"] == 0 for i in range(pcount())):
+            center_trip("before giovanni")
         gym_leader(2, 1, "GIOVANNI_GYM_G1", "EVENT_BEAT_GIOVANNI_GYM_G1", "giovanni")
     finally:
         r1.interact = orig
