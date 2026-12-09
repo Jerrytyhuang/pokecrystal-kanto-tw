@@ -221,6 +221,11 @@ def exp_text_check():
         t2 = None
         v.tick(6)
         t2 = p1.screen_text()[-6:]
+        if "經驗值！" not in "".join(t2):
+            # the box was being cleared for the next message (e.g. the EXP Share line for the
+            # second mon prints right after): a text advance, not jitter
+            log(f"  exp text advanced to the next message: {t2}")
+            return
         if norm(t2) == norm(t0):
             STATS["exp_blinks"] = STATS.get("exp_blinks", 0) + 1
             log(f"  KNOWN GAP exp text blink (settled again): {t1}")
