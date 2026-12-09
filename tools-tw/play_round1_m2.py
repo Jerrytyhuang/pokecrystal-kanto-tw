@@ -84,8 +84,14 @@ def use_item_on(item, slot, tag="item"):
     need(p1.menu_select("背包"), "start menu: pack")
     p1.settle(30)
     s2._bag_cursor_to_item(item, f"item {item:#x}")
-    v.tap("a", 4, 30); p1.settle(10)
-    need(p1.menu_select("使用"), "bag: use")
+    ok = False
+    for _ in range(3):
+        # the A press on the item is sometimes lost while the list redraws (mGBA)
+        v.tap("a", 4, 30); p1.settle(10)
+        if p1.menu_select("使用", max_moves=4):
+            ok = True
+            break
+    need(ok, "bag: use")
     p1.settle(40)
     s2.menu_cursor_to(slot + 1)
     v.tap("a", 4, 60)
