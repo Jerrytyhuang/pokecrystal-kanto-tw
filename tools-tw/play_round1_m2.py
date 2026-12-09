@@ -749,6 +749,7 @@ def push_boulder_to(b, target, tag):
             if v.in_battle():
                 fight_battle()
             mash_text(max_frames=200, tag=tag)
+            heal_team(0.5, tag=f"{tag} heal")
             if where()[1:] != pre:
                 continue
         if not STRENGTH.get(where()[0]):
@@ -778,8 +779,11 @@ def vr_reach(goal, label, dest, tag):
     """Fight the trainers in reach, push boulders onto switches until the goal warp is reachable."""
     for rnd in range(8):
         ram_refresh()
+        heal_team(0.6, tag=f"{tag} heal")
         trainers_now(label)
         ram_refresh()
+        heal_team(0.6, tag=f"{tag} heal")
+        log(f"{tag}: team {team_str()}")
         k, x, y = where()
         g = v.map_grid(k)
         path = None
