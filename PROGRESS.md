@@ -38,6 +38,25 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
   round1_blaine.sav on the new ROM into /workspace/ktw-dev-m2 (it blanks stale map objects in RAM).
 - FIXED by the harness so far: Route 23 follower drawn with the player's tiles (IndigoGroupSprites now
   PIKACHU/OFFICER/SWIMMER_GUY/POKE_BALL; sprite_lists audits INDIGO); teach_hm party cursor.
+- SPRITES (16:40, commit 2242b0b): Yellow trainer pics ported from pokeyellow + colourised (rival 1-3 =
+  Blue, Jessie&James, Giovanni, Lorelei, Agatha, Channeler, Cue Ball, Engineer, Gambler, Tamer, Rocker) in
+  their own section/pointer table (Era1PicRemap, era-1 only); overworld J&J/Lorelei/Agatha sprites.
+  Lints: gen_era1_pics --check (332 trainers, 66 remapped, 0 mismatches), audit_era1_sprites (649 objects, 0).
+- MENU TEXT CORRUPTION (16:55, commit d5a7c05). Root cause: TW_AllocSlot only treated glyph slots visible
+  in wTilemap as busy; glyphs that only lived in a screen backup (window stack via _PushWindow/_ExitMenu,
+  wTempTilemap via LoadTilemapToTempTilemap) were re-used, so a restored box showed other characters
+  (repro: refuse to save -> start menu came back as "1小智 :角 徽章 ?是 否開").  Fix: the allocator also
+  avoids slots referenced by backups (cached mask wTWBackupMask, rebuilt on backup changes), and, when the
+  ring overflowed anyway, the restore heals: slot owners are saved per backup (wTWTempKeys/wTWWinKeys)
+  and stale cells are blanked + re-drawn after the restore (TW_HealRegion).  Successful save skips the
+  heal of the start menu (it closes unseen).  Harness: glyph_check.py (VRAM pixel read-back of every
+  glyph cell incl. 12 px digit pairs, slot-owner check, PyBoy restore watch at
+  LoadTempTilemapToTilemap.healed / _ExitMenu.loop); play_slice2 checks + screenshots every level-up stat
+  box (labels + values vs party stats) and the screen after it closes, learn-move prompt / forget list /
+  learned text, save info box (主角 name 徽章 圖鑑 時間), refusal -> start menu, saved text, after close.
+  Dev runs on full7: 6 level-ups + 1 move learn + save/refuse all ok, 309 restore checks 0 hits.
+- RUNS: PyBoy p7 (/workspace/ktw-states-p7, log /tmp/full_p7.log), mGBA m7 (/workspace/ktw-states-m7,
+  /tmp/full_m7.log) on /workspace/ktw-work/full7.gbc.
 - TODO: run seg19 gym -> seg23 champion, fix what they find, Seafoam check, follower (c), translations (d),
   fresh PyBoy + mGBA runs (run_slice2_full.sh must also run play_round1_m2.py --list), patches, README, grid.
 
