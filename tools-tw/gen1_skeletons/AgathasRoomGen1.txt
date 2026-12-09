@@ -1,0 +1,51 @@
+; AgathasRoom -> AgathasRoomGen1  5x6 blocks
+warp ('4', '11', 'BRUNOS_ROOM', '3')
+warp ('5', '11', 'BRUNOS_ROOM', '4')
+warp ('4', '0', 'LANCES_ROOM', '1')
+warp ('5', '0', 'LANCES_ROOM', '1')
+obj ('5', '2', 'SPRITE_AGATHA', 'STAY', 'DOWN', 'TEXT_AGATHASROOM_AGATHA', 'OPP_AGATHA', '1')
+
+_AgathaBeforeBattleText::
+	text "I am AGATHA of"
+	line "the ELITE FOUR!"
+
+	para "OAK's taken a lot"
+	line "of interest in"
+	cont "you, child!"
+
+	para "That old duff was"
+	line "once tough and"
+	cont "handsome! That"
+	cont "was decades ago!"
+
+	para "Now he just wants"
+	line "to fiddle with"
+	cont "his #DEX! He's"
+	cont "wrong! #MON"
+	cont "are for fighting!"
+
+	para "<PLAYER>! I'll show"
+	line "you how a real"
+	cont "trainer fights!"
+	done
+
+_AgathaEndBattleText::
+	text "Woo-hoo!"
+	line "You're something"
+	cont "special, child!"
+	prompt
+
+_AgathaAfterBattleText::
+	text "You win! I see"
+	line "what the old duff"
+	cont "sees in you now!"
+
+	para "I have nothing"
+	line "else to say! Run"
+	cont "along now, child!"
+	done
+
+_AgathasRoomAgathaDontRunAwayText::
+	text "Someone's voice:"
+	line "Don't run away!"
+	done

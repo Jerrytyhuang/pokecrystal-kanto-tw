@@ -488,3 +488,15 @@ INCBIN "data/tilesets/gen1_lab_metatiles.bin"
 
 TilesetGen1LabColl::
 INCLUDE "data/tilesets/gen1_lab_collision.asm"
+
+
+SECTION "Gen1 Kanto Tileset Plateau", ROMX
+
+TilesetGen1PlateauGFX::
+INCBIN "gfx/tilesets/gen1_plateau.2bpp.lz"
+
+TilesetGen1PlateauMeta::
+INCBIN "data/tilesets/gen1_plateau_metatiles.bin"
+
+TilesetGen1PlateauColl::
+INCLUDE "data/tilesets/gen1_plateau_collision.asm"

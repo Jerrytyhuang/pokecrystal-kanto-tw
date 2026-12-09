@@ -1,0 +1,4 @@
+; IndigoPlateau -> IndigoPlateauGen1  10x9 blocks
+warp ('9', '5', 'INDIGO_PLATEAU_LOBBY', '1')
+warp ('10', '5', 'INDIGO_PLATEAU_LOBBY', '1')
+

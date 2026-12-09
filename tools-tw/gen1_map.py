@@ -144,6 +144,20 @@ MAPS = {
     "Route18Gate2F": ("Route18Gate2FGen1", "gate", "edges"),
     "FightingDojo": ("FightingDojoGen1", "gym", "edges"),
     "Route16FlyHouse": ("Route16FlyHouseGen1", "house", "edges"),
+    # milestone 2: Viridian Gym -> Indigo Plateau -> Hall of Fame
+    "ViridianGym": ("ViridianGymGen1", "gym", "edges"),
+    "Route22Gate": ("Route22GateGen1", "gate", "edges"),
+    "Route23": ("Route23Gen1", "plateau", "outdoor"),
+    "VictoryRoad1F": ("VictoryRoad1FGen1", "cavern", "edges"),
+    "VictoryRoad2F": ("VictoryRoad2FGen1", "cavern", "edges"),
+    "VictoryRoad3F": ("VictoryRoad3FGen1", "cavern", "edges"),
+    "IndigoPlateau": ("IndigoPlateauGen1", "plateau", "outdoor"),
+    "LoreleisRoom": ("LoreleisRoomGen1", "gym", "edges"),
+    "BrunosRoom": ("BrunosRoomGen1", "gym", "edges"),
+    "AgathasRoom": ("AgathasRoomGen1", "cemetery", "edges"),
+    "LancesRoom": ("LancesRoomGen1", "gym", "edges"),
+    "ChampionsRoom": ("ChampionsRoomGen1", "gym", "edges"),
+    "HallOfFame": ("HallOfFameGen1", "gym", "edges"),
 }
 STAIRS = {"gate": {0x1a, 0x1c}}
 

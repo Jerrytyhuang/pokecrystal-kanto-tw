@@ -1,0 +1,44 @@
+; BrunosRoom -> BrunosRoomGen1  5x6 blocks
+warp ('4', '11', 'LORELEIS_ROOM', '3')
+warp ('5', '11', 'LORELEIS_ROOM', '4')
+warp ('4', '0', 'AGATHAS_ROOM', '1')
+warp ('5', '0', 'AGATHAS_ROOM', '2')
+obj ('5', '2', 'SPRITE_BRUNO', 'STAY', 'DOWN', 'TEXT_BRUNOSROOM_BRUNO', 'OPP_BRUNO', '1')
+
+_BrunoBeforeBattleText::
+	text "I am BRUNO of"
+	line "the ELITE FOUR!"
+
+	para "Through rigorous"
+	line "training, people"
+	cont "and #MON can"
+	cont "become stronger!"
+
+	para "I've weight"
+	line "trained with"
+	cont "my #MON!"
+
+	para "<PLAYER>!"
+
+	para "We will grind you"
+	line "down with our"
+	cont "superior power!"
+
+	para "Hoo hah!"
+	done
+
+_BrunoEndBattleText::
+	text "Why?"
+	line "How could I lose?"
+	prompt
+
+_BrunoAfterBattleText::
+	text "My job is done!"
+	line "Go face your next"
+	cont "challenge!"
+	done
+
+_BrunosRoomBrunoDontRunAwayText::
+	text "Someone's voice:"
+	line "Don't run away!"
+	done

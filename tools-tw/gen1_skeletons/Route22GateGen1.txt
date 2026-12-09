@@ -1,0 +1,29 @@
+; Route22Gate -> Route22GateGen1  5x4 blocks
+warp ('4', '7', 'LAST_MAP', '1')
+warp ('5', '7', 'LAST_MAP', '1')
+warp ('4', '0', 'LAST_MAP', '1')
+warp ('5', '0', 'LAST_MAP', '1')
+obj ('6', '2', 'SPRITE_GUARD', 'STAY', 'LEFT', 'TEXT_ROUTE22GATE_GUARD')
+
+_Route22GateGuardNoBoulderbadgeText::
+	text "Only truly skilled"
+	line "trainers are"
+	cont "allowed through."
+
+	para "You don't have the"
+	line "BOULDERBADGE yet!@"
+	text_end
+
+_Route22GateGuardICantLetYouPassText::
+	text_start
+
+	para "The rules are"
+	line "rules. I can't"
+	cont "let you pass."
+	done
+
+_Route22GateGuardGoRightAheadText::
+	text "Oh! That is the"
+	line "BOULDERBADGE!"
+	cont "Go right ahead!@"
+	text_end

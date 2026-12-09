@@ -56,6 +56,8 @@ TILESETS = {
                      grass=None, water=[], doors=[], counters=[], warps=[0x1b, 0x13], ledges={}, cut=[], pal="cemetery"),
     "mansion": dict(png="mansion", coll=[0x01, 0x05, 0x11, 0x12, 0x14, 0x1a, 0x1c, 0x2c, 0x53],
                     grass=None, water=[], doors=[0x1a, 0x1c, 0x53], counters=[], warps=[0x1a, 0x1c, 0x53], ledges={}, cut=[], pal="mansion"),
+    "plateau": dict(png="plateau", coll=[0x1b, 0x23, 0x2c, 0x2d, 0x3b, 0x45],
+                    grass=0x45, water=[0x14], doors=[0x3b, 0x1b], counters=[], warps=[0x3b, 0x1b], ledges={}, cut=[], pal="plateau"),
     "lab": dict(png="lab", coll=[0x0c, 0x26, 0x16, 0x1e, 0x34, 0x37],
                 grass=None, water=[], doors=[0x34], counters=[], warps=[0x34], ledges={}, cut=[], pal="lab"),
 }

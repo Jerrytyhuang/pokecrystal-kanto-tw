@@ -1,0 +1,43 @@
+; VictoryRoad1F -> VictoryRoad1FGen1  10x9 blocks
+warp ('8', '17', 'LAST_MAP', '3')
+warp ('9', '17', 'LAST_MAP', '3')
+warp ('1', '1', 'VICTORY_ROAD_2F', '1')
+obj ('7', '5', 'SPRITE_COOLTRAINER_F', 'STAY', 'RIGHT', 'TEXT_VICTORYROAD1F_COOLTRAINER_F', 'OPP_COOLTRAINER_F', '5')
+obj ('3', '2', 'SPRITE_COOLTRAINER_M', 'STAY', 'DOWN', 'TEXT_VICTORYROAD1F_COOLTRAINER_M', 'OPP_COOLTRAINER_M', '5')
+obj ('11', '0', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_VICTORYROAD1F_TM_SKY_ATTACK', 'TM_SKY_ATTACK')
+obj ('9', '2', 'SPRITE_POKE_BALL', 'STAY', 'NONE', 'TEXT_VICTORYROAD1F_RARE_CANDY', 'RARE_CANDY')
+obj ('5', '15', 'SPRITE_BOULDER', 'STAY', 'BOULDER_MOVEMENT_BYTE_2', 'TEXT_VICTORYROAD1F_BOULDER1')
+obj ('14', '2', 'SPRITE_BOULDER', 'STAY', 'BOULDER_MOVEMENT_BYTE_2', 'TEXT_VICTORYROAD1F_BOULDER2')
+obj ('2', '10', 'SPRITE_BOULDER', 'STAY', 'BOULDER_MOVEMENT_BYTE_2', 'TEXT_VICTORYROAD1F_BOULDER3')
+
+_VictoryRoad1FCooltrainerFBattleText::
+	text "I wonder if you"
+	line "are good enough"
+	cont "for me!"
+	done
+
+_VictoryRoad1FCooltrainerFEndBattleText::
+	text "I"
+	line "lost out!"
+	prompt
+
+_VictoryRoad1FCooltrainerFAfterBattleText::
+	text "I never wanted to"
+	line "lose to anybody!"
+	done
+
+_VictoryRoad1FCooltrainerMBattleText::
+	text "I can see you're"
+	line "good! Let me see"
+	cont "exactly how good!"
+	done
+
+_VictoryRoad1FCooltrainerMEndBattleText::
+	text "I"
+	line "had a chance..."
+	prompt
+
+_VictoryRoad1FCooltrainerMAfterBattleText::
+	text "I concede, you're"
+	line "better than me!"
+	done
