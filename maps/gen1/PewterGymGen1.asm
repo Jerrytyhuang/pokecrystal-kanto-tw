@@ -26,6 +26,7 @@ PewterGymG1BrockScript:
 	playsound SFX_GET_BADGE
 	waitsfx
 	setflag ENGINE_BOULDERBADGE
+	setevent EVENT_GYM_LEADER_JUST_BEATEN_G1
 	writetext PewterGymG1BadgeInfoText
 	waitbutton
 	sjump .GiveTM
@@ -33,6 +34,8 @@ PewterGymG1BrockScript:
 .Beaten:
 	checkevent EVENT_GOT_TM34_PEWTER
 	iffalse .GiveTM
+	checkevent EVENT_GYM_LEADER_JUST_BEATEN_G1 ; rematch only on a later visit
+	iftrue .NoRematch
 	writetext PewterGymG1RematchAskText
 	yesorno
 	iffalse .NoRematch

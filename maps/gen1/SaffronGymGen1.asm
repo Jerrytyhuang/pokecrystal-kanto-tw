@@ -68,6 +68,7 @@ SaffronGymG1SabrinaScript:
 	playsound SFX_GET_BADGE
 	waitsfx
 	setflag ENGINE_MARSHBADGE
+	setevent EVENT_GYM_LEADER_JUST_BEATEN_G1
 	writetext SaffronGymG1BadgeInfoText
 	promptbutton
 	sjump .GiveTM
@@ -75,6 +76,8 @@ SaffronGymG1SabrinaScript:
 .Beaten:
 	checkevent EVENT_GOT_TM46_SABRINA_G1
 	iffalse .GiveTM
+	checkevent EVENT_GYM_LEADER_JUST_BEATEN_G1 ; rematch only on a later visit
+	iftrue .NoRematch
 	writetext SaffronGymG1RematchAskText
 	yesorno
 	iffalse .NoRematch

@@ -33,6 +33,7 @@ CeladonGymG1ErikaScript:
 	playsound SFX_GET_BADGE
 	waitsfx
 	setflag ENGINE_RAINBOWBADGE
+	setevent EVENT_GYM_LEADER_JUST_BEATEN_G1
 	writetext CeladonGymG1BadgeInfoText
 	promptbutton
 	sjump .GiveTM
@@ -40,6 +41,8 @@ CeladonGymG1ErikaScript:
 .Beaten:
 	checkevent EVENT_GOT_TM21_ERIKA_G1
 	iffalse .GiveTM
+	checkevent EVENT_GYM_LEADER_JUST_BEATEN_G1 ; rematch only on a later visit
+	iftrue .NoRematch
 	writetext CeladonGymG1RematchAskText
 	yesorno
 	iffalse .NoRematch

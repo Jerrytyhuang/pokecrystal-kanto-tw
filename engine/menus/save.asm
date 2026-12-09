@@ -1086,7 +1086,15 @@ EraseBoxes:
 	pop bc
 	dec c
 	jr nz, .next
-	ret
+; Kanto TW: also empty the active box, so a save started from blank (all-$00) SRAM
+; has a terminated species list there (PKHeX rejects the file otherwise)
+	ld a, BANK(sBox)
+	call OpenSRAM
+	xor a
+	ld [sBoxCount], a
+	dec a
+	ld [sBoxSpecies], a
+	jp CloseSRAM
 
 BoxAddresses:
 	table_width 5

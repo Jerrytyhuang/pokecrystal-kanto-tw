@@ -10,6 +10,8 @@
 	const EVENT_TEMPORARY_UNTIL_MAP_RELOAD_6
 	const EVENT_TEMPORARY_UNTIL_MAP_RELOAD_7
 	const EVENT_TEMPORARY_UNTIL_MAP_RELOAD_8
+; Kanto TW: set when a round-1 gym leader gives the badge; cleared on the next map entry
+DEF EVENT_GYM_LEADER_JUST_BEATEN_G1 EQU EVENT_TEMPORARY_UNTIL_MAP_RELOAD_7
 ; Johto Gym Leader TM gifts
 	const EVENT_GOT_TM31_MUD_SLAP
 	const EVENT_GOT_TM49_FURY_CUTTER

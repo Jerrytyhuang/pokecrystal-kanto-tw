@@ -62,6 +62,7 @@ FuchsiaGymG1KogaScript:
 	playsound SFX_GET_BADGE
 	waitsfx
 	setflag ENGINE_SOULBADGE
+	setevent EVENT_GYM_LEADER_JUST_BEATEN_G1
 	writetext FuchsiaGymG1BadgeInfoText
 	promptbutton
 	sjump .GiveTM
@@ -69,6 +70,8 @@ FuchsiaGymG1KogaScript:
 .Beaten:
 	checkevent EVENT_GOT_TM06_KOGA_G1
 	iffalse .GiveTM
+	checkevent EVENT_GYM_LEADER_JUST_BEATEN_G1 ; rematch only on a later visit
+	iftrue .NoRematch
 	writetext FuchsiaGymG1RematchAskText
 	yesorno
 	iffalse .NoRematch

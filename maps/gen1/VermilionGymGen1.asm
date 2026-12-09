@@ -122,6 +122,7 @@ VermilionGymG1SurgeScript:
 	playsound SFX_GET_BADGE
 	waitsfx
 	setflag ENGINE_THUNDERBADGE
+	setevent EVENT_GYM_LEADER_JUST_BEATEN_G1
 	writetext VermilionGymG1BadgeInfoText
 	promptbutton
 	sjump .GiveTM
@@ -129,6 +130,8 @@ VermilionGymG1SurgeScript:
 .Beaten:
 	checkevent EVENT_GOT_TM24_SURGE
 	iffalse .GiveTM
+	checkevent EVENT_GYM_LEADER_JUST_BEATEN_G1 ; rematch only on a later visit
+	iftrue .NoRematch
 	writetext VermilionGymG1RematchAskText
 	yesorno
 	iffalse .NoRematch
