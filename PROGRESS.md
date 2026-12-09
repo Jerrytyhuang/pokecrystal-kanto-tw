@@ -11,8 +11,24 @@ Owner said 「繼續」 after the through-Blaine patch (0b7c224). Scope (from th
    (e) Seafoam segment by segment.
 3. Chained power-on -> Hall of Fame + save/continue, ALL_OK in PyBoy and mGBA; lints; 2 MB (ask before 4 MB);
    BPS/IPS rebuilt+verified; README zh-TW; grid (Giovanni, rival, Victory Road, E4 x4, Champion, HoF).
-## M2 status
-- (start) nothing done yet.
+## M2 status (update 2026-12-09 15:40 Asia/Taipei)
+- DONE (built, 2 MB, lints OK, 79962 B ROMX free; NOT yet play-tested): commits 7fbdf00, 907e650, e125e82
+  - gaps (a) new-game save empties sBox (verify with mGBA + PKHeX.Core), (b) rematch only on a later visit
+  - Gen 1 PLATEAU tileset; maps: ViridianGymGen1 (variant), new ids Route22GateGen1, Route23Gen1,
+    VictoryRoad1F/2F/3FGen1, IndigoPlateauGen1, IndigoPlateauLobbyEra1 (Crystal blocks), Loreleis/Brunos/
+    Agathas/LancesRoomGen1, ChampionsRoomGen1, HallOfFameGen1. Indigo chain = new ids (not era variants)
+    because round 2 still needs Crystal's Indigo Plateau / Victory Road / E4.
+  - Route22Era1 warp -> ROUTE_22_GATE_G1; Route 22 rival #2 after the Earth Badge.
+  - Rival Eevee variants (Yellow wRivalStarter): EVENT_RIVAL_LAB_WON_G1 (OaksLab .Won) +
+    EVENT_ROUTE22_RIVAL1_WON_G1 -> J/F/V for Tower, Silph, Route 22 #2, Champion.
+  - Trainers: Giovanni (BLUE class, GiovanniData 3 + Yellow special moves, tier 6-8 rematch), Viridian
+    Gym x8, VR x11, Lorelei (KAREN), Bruno, Agatha (KAREN), Lance (WILL), Champion (RIVAL1, Rival3Data 1-3).
+    tools-tw/yellow_moves.py computes Gen 1 default movesets + SpecialTrainerMoves.
+  - Event flags: new ones live in the const_next gaps before 1000 and 1600 (tail had no room).
+  - SPAWN_INDIGO_G1 (whiteout point during the E4); post-HoF continue -> Pallet unless Crystal's
+    EVENT_BEAT_ELITE_FOUR (Johto hook stub: EVENT_KANTO_HALL_OF_FAME_G1).
+- TODO: harness segments seg18+ (Viridian Gym -> HoF -> continue), fix what the run finds, Seafoam check,
+  follower (c), translations (d), trainer pics (optional), fresh PyBoy + mGBA runs, patches, README, grid.
 
 # Round 1 (era 1, Yellow) through Cinnabar — progress log
 
