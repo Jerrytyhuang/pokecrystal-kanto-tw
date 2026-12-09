@@ -1423,7 +1423,7 @@ def use_healing_items(frac=0.6, max_uses=6):
         if hp >= mhp * frac:
             v.tap("b", 4, 30); p1.settle(20)
             break
-        need(p1.menu_select("背包"), "start menu: pack")
+        need(p1.pack_from_start(), "start menu: pack")
         p1.settle(30)
         _bag_cursor_to_item(pick, name)
         v.tap("a", 4, 30); p1.settle(10)

@@ -962,6 +962,18 @@ def cursor_row():
     return None, None
 
 
+def pack_from_start():
+    """Start menu already requested: pick 背包; if the menu never opened (a lost START press
+    on mGBA), close whatever is up and press START again."""
+    for attempt in range(3):
+        if attempt:
+            v.tap("b", 4, 20); settle(20)
+            v.tap("start", 4, 30); settle(10)
+        if menu_select("背包", max_moves=6):
+            return True
+    return False
+
+
 def menu_select(label, max_moves=10):
     """Move the ▶ cursor of a vertical menu to the row with label, press A."""
     for _ in range(max_moves * 2):

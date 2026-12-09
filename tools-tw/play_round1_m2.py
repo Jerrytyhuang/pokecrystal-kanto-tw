@@ -81,7 +81,7 @@ def use_item_on(item, slot, tag="item"):
     before = mon(slot)["hp"]
     p1.settle(20)
     v.tap("start", 4, 30); p1.settle(10)
-    need(p1.menu_select("背包"), "start menu: pack")
+    need(p1.pack_from_start(), "start menu: pack")
     p1.settle(30)
     s2._bag_cursor_to_item(item, f"item {item:#x}")
     ok = False

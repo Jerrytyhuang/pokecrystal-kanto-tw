@@ -692,7 +692,7 @@ def teach_hm(move_zh, move_id, slot, tag):
     """Start -> Pack -> TM/HM pocket -> the HM teaching `move_zh` -> party slot `slot`."""
     p1.settle(20)
     v.tap("start", 4, 30); p1.settle(10)
-    need(p1.menu_select("背包"), "start menu: pack")
+    need(p1.pack_from_start(), "start menu: pack")
     p1.settle(30)
     def visible():
         return s2._row_with_item(move_zh) is not None or any(move_zh in r for r in p1.screen_text()[:12])
