@@ -659,6 +659,18 @@ def boulders():
         o = base + i * 0x28
         if M(o) == SPRITE_BOULDER:
             out.append((M(o + 0x10) - 4, M(o + 0x11) - 4))
+    # boulders outside the loaded window have no object struct: read the map objects
+    mo = A("wMapObjects")
+    for i in range(1, 16):
+        o = mo + i * 16
+        if M(o + 1) != SPRITE_BOULDER or M(o) != 0xFF:
+            continue
+        flag = M(o + 0x0C) | M(o + 0x0D) << 8
+        if flag != 0xFFFF and flag < 0x800 and (M(0xDA72 + flag // 8) >> (flag % 8)) & 1:
+            continue   # hidden by its event flag
+        xy = (M(o + 3) - 4, M(o + 2) - 4)
+        if xy not in out:
+            out.append(xy)
     return out
 
 
