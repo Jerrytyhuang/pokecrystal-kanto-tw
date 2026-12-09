@@ -5049,6 +5049,7 @@ BattleMenu_Pack:
 	call GetBattleMonBackpic
 	call GetEnemyMonFrontpic
 	call ExitMenu
+	call UpdateBattleHUDs ; zh-TW: squeezed HUD names have no glyph keys to heal
 	call WaitBGMap
 	call FinishBattleAnim
 	call LoadTilemapToTempTilemap
@@ -5147,6 +5148,8 @@ BattleMenuPKMN_Loop:
 	call DelayFrame
 	call _LoadHPBar
 	call CloseWindow
+	call UpdateBattleHUDs ; zh-TW: squeezed HUD names have no glyph keys to heal
+	call WaitBGMap
 	call LoadTilemapToTempTilemap
 	call GetMemSGBLayout
 	call SetDefaultBGPAndOBP
@@ -5234,6 +5237,8 @@ TryPlayerSwitch:
 	call ClearSprites
 	call _LoadHPBar
 	call CloseWindow
+	call UpdateBattleHUDs ; zh-TW: squeezed HUD names have no glyph keys to heal
+	call WaitBGMap
 	call GetMemSGBLayout
 	call SetDefaultBGPAndOBP
 	ld a, [wCurPartyMon]
