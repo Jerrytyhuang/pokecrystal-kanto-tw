@@ -272,19 +272,34 @@ CmdQueue_StoneTable:
 	cp SPRITEMOVEDATA_STRENGTH_BOULDER
 	jr nz, .next
 
-	ld hl, OBJECT_TILE_COLLISION
-	add hl, de
-	ld a, [hl]
-	call CheckPitTile
-	jr nz, .next
-
 	ld hl, OBJECT_WALKING
 	add hl, de
 	ld a, [hl]
 	cp STANDING
 	jr nz, .next
+
+	ld hl, OBJECT_TILE_COLLISION
+	add hl, de
+	ld a, [hl]
+	call CheckPitTile
+	jr nz, .floor_switch
 	call HandleStoneQueue
 	jr c, .fall_down_hole
+	jr .next
+
+.floor_switch
+	; Kanto TW (Gen 1 Victory Road): a boulder that stops on a floor switch
+	; (a dummy warp listed in the stone table) runs the switch script once;
+	; it then stays there as a plain object so the script does not re-run
+	push de
+	call HandleStoneQueue
+	pop de
+	jr nc, .next
+	ld hl, OBJECT_MOVEMENT_TYPE
+	add hl, de
+	ld [hl], SPRITEMOVEDATA_STILL
+	pop af
+	ret
 
 .next
 	ld hl, OBJECT_LENGTH
