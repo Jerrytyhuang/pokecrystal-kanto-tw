@@ -184,7 +184,7 @@ pokecrystal11_vc.gbc:    RGBFIXFLAGS += -i BYTE -n 1
 	$(RGBLINK) $(RGBLINKFLAGS) -l layout.link -n $*.sym -m $*.map -o $@ $(filter %.o,$^)
 	$(RGBFIX) $(RGBFIXFLAGS) $@
 	tools/stadium $@
-	@if [ "$@" = pokecrystal.gbc ]; then python3 tools-tw/check_rom_layout.py $@ $*.map || { rm -f $@; false; } && python3 tools-tw/check_names.py >/dev/null || { rm -f $@; false; } && python3 tools-tw/check_text_lang.py || { rm -f $@; false; } && python3 tools-tw/sprite_lists.py --check || { rm -f $@; false; } && python3 tools-tw/check_sprite_capacity.py || { rm -f $@; false; } && python3 tools-tw/check_era1_trainers.py || { rm -f $@; false; }; fi
+	@if [ "$@" = pokecrystal.gbc ]; then python3 tools-tw/check_rom_layout.py $@ $*.map || { rm -f $@; false; } && python3 tools-tw/check_names.py >/dev/null || { rm -f $@; false; } && python3 tools-tw/check_text_lang.py || { rm -f $@; false; } && python3 tools-tw/sprite_lists.py --check || { rm -f $@; false; } && python3 tools-tw/check_sprite_capacity.py || { rm -f $@; false; } && python3 tools-tw/check_era1_trainers.py || { rm -f $@; false; } && python3 tools-tw/check_glyph_capacity.py >/dev/null || { python3 tools-tw/check_glyph_capacity.py; rm -f $@; false; }; fi
 
 
 ### LZ compression rules

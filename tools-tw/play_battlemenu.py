@@ -440,6 +440,20 @@ def seg_save_ow():
     log("SAVE end: " + " | ".join(r for r in p1.screen_text() if r.strip()))
 
 
+def seg_card_ow():
+    """Start -> trainer card (name entry) -> page 1/2/3 with real joypad input."""
+    to_overworld()
+    open_start("小智")
+    v.tick(60); wait_stable()
+    snap("c1_card")
+    log("CARD p1: " + " | ".join(r for r in p1.screen_text() if r.strip()))
+    for i in (2, 3):
+        v.tap("a", 4, 0); v.tick(50); wait_stable()
+        snap(f"c{i}_card")
+        log(f"CARD p{i}: " + " | ".join(r for r in p1.screen_text() if r.strip()))
+    v.tap("b", 4, 60)
+
+
 def wait_stable(frames=40, limit=60):
     """tick until the decoded screen text stays the same for `frames` frames (slow page draws)."""
     last = None
@@ -497,10 +511,11 @@ def seg_stats_ow():
     log("PARTY menu: " + " | ".join(r for r in p1.screen_text() if r.strip()))
     need(p1.menu_select("能力"), "能力")
     wait_stable()
-    for n in range(1, 4):
-        snap(f"p{n}_stats")
-        dump_vram_overlap(f"p{n}")
-        slots(f"p{n}"); log(f"altfirst={M(A('wTWAltFirst'))}")
+    for k, n in enumerate((1, 2, 3, 1, 2)):
+        tag = f"p{n}" if k < 3 else f"p{n}b"
+        snap(f"{tag}_stats")
+        dump_vram_overlap(tag)
+        slots(tag); log("altfirst=" + (str(M(A("wTWAltFirst"))) if A("wTWAltFirst") else "n/a"))
         if os.environ.get("BM_DUMP"):
             dump_maps(6, 18, f"p{n}")
         log(f"STATS p{n}: " + " | ".join(r for r in p1.screen_text() if r.strip()) + f" garbled={gc.garbled()} bgd={len(bgmap_diff())}")
@@ -519,6 +534,102 @@ def seg_dbg():
         base, ab = v.addr("wTilemap"), v.addr("wAttrmap")
         for y in range(0, 12):
             log(" ".join(f"{pb.memory[base+y*20+x]:02x}" for x in range(20)) + "   " + " ".join(f"{pb.memory[ab+y*20+x]:02x}" for x in range(10, 20)))
+
+
+def pal_bytes():
+    out = []
+    for name in ("wBGPals1", "wBGPals2", "wOBPals1", "wOBPals2"):
+        a = v.addr(name)
+        out.append(bytes(pb.memory[5, a + i] for i in range(64)))
+    return out
+
+
+def mon_colors():
+    """mean RGB of the enemy pic (top right) and the player back pic (bottom left), non-white pixels."""
+    import numpy as np
+    a = pb.screen.ndarray[:, :, :3].astype(int)
+    def region(x0, y0, x1, y1):
+        r = a[y0:y1, x0:x1].reshape(-1, 3)
+        r = r[(r.sum(axis=1) < 700)]
+        return tuple(int(x) for x in r.mean(axis=0)) if len(r) else (255, 255, 255)
+    return region(96, 8, 152, 56), region(8, 48, 72, 96)
+
+
+def seg_pal():
+    """Battle palettes: after every kind of action the mon colours + palette RAM must match the fresh menu.
+    (test scaffolding: the wild mon's HP is raised so it survives our hits; all input is real joypad)"""
+    start()
+    if os.environ.get("BM_PALLET"):
+        need(p1.walk_off_robust("N", prefer_x=9, tries=8), "pallet -> route 1")
+        v.tick(20)
+    find_battle()
+    for nm in ("wEnemyMonHP", "wEnemyMonMaxHP"):
+        a = v.addr(nm)
+        pb.memory[a] = 0x03; pb.memory[a + 1] = 0xe7
+    v.tick(30)
+    ref_pal, ref_col = pal_bytes(), mon_colors()
+    ab0 = v.addr("wAttrmap")
+    log("PAL fresh attr rows: " + " | ".join("".join(f"{pb.memory[ab0+y*20+x]:x}" for x in range(20)) for y in range(12)))
+    log("PAL fresh VRAM attr: " + " | ".join("".join(f"{pb.memory[1,0x9800+y*32+x]:x}" for x in range(20)) for y in range(12)))
+    log(f"PAL fresh colors {ref_col}")
+    snap("pal_fresh")
+    bad = []
+    def check(label):
+        p, c = pal_bytes(), mon_colors()
+        diff = [n for n, a, b in zip(("BGPals1", "BGPals2", "OBPals1", "OBPals2"), ref_pal, p) if a[:16] != b[:16]]  # pics only (HP-bar pals legitimately change)
+        dc = max(abs(x - y) for a, b in zip(ref_col, c) for x, y in zip(a, b))
+        log(f"PAL {label}: colors {c} (max diff {dc}) pal-ram diffs {diff}")
+        if diff:
+            for n, a, b in zip(("BGPals1", "BGPals2", "OBPals1", "OBPals2"), ref_pal, p):
+                if a[:16] != b[:16]:
+                    log(f"PAL   {n} fresh {a[:16].hex()} now {b[:16].hex()}")
+        ab = v.addr("wAttrmap")
+        log("PAL   attr rows: " + " | ".join("".join(f"{pb.memory[ab+y*20+x]:x}" for x in range(20)) for y in range(12)))
+        log("PAL   VRAM attr: " + " | ".join("".join(f"{pb.memory[1,0x9800+y*32+x]:x}" for x in range(20)) for y in range(12)))
+        log(f"PAL   hCGBPalUpdate={M(A('hCGBPalUpdate'))} enemymove={M(A('wCurEnemyMove'))} playermove={M(A('wCurPlayerMove'))} wBGP={M(A('wBGP')):02x} rBGP={pb.memory[0xff47]:02x}")
+        snap("pal_" + label.replace(" ", "_"))
+        if dc > 40 or diff:
+            bad.append(label)
+    for name, key in (("PKMN", "right"), ("PACK", "down")):
+        if name == "PKMN":
+            v.tap("right", 3, 15)
+        else:
+            v.tap("left", 3, 15); v.tap("down", 3, 15)
+        v.tap("a", 3, 20); v.tick(90)
+        for _ in range(30):
+            if p1.battle_menu_visible():
+                break
+            v.tap("b", 3, 10); v.tick(10)
+        v.tick(60)
+        check(f"after {name}")
+    order = os.environ.get("BM_ORDER", "0123")
+    v.tap("up", 3, 15); v.tap("left", 3, 15); v.tick(20)
+    for n in [int(c) for c in order]:
+        v.tap("a", 3, 20)
+        for _ in range(30):
+            if s2.move_menu_visible():
+                break
+            v.tick(4)
+        v.tick(20)
+        for _ in range(n):
+            v.tap("down", 3, 20); v.tick(10)
+        v.tap("a", 3, 20)
+        # sample colours during the animation as well
+        samples = []
+        for _ in range(60):
+            v.tick(20)
+            samples.append(mon_colors())
+            if p1.battle_menu_visible():
+                v.tick(40)
+                if p1.battle_menu_visible():
+                    break
+            else:
+                v.tap("a", 3, 10)
+        if not v.in_battle():
+            log("battle ended"); break
+        log(f"PAL move {n} anim colour samples: {sorted(set(samples))[:6]} ...")
+        check(f"after move {n}")
+    log("RESULT " + ("OK" if not bad else f"PALETTE BUG {bad}"))
 
 
 if __name__ == "__main__":

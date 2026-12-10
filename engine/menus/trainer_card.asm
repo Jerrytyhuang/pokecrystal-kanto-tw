@@ -367,9 +367,10 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	db $29, $2a, $2b, $2c, $2d, -1
 
 TrainerCard_Page2_3_InitObjectsAndStrings:
+	; TW: caption is zh-TW text (was the "BADGES" graphic tiles $79-$7d)
 	hlcoord 2, 8
-	ld de, .BadgesTilemap
-	call TrainerCardSetup_PlaceTilemapString
+	ld de, .BadgesText
+	call PlaceString
 	hlcoord 2, 10
 	ld a, $29
 	ld c, 4
@@ -396,8 +397,8 @@ endr
 	call TrainerCard_Page2_3_OAMUpdate
 	ret
 
-.BadgesTilemap:
-	db $79, $7a, $7b, $7c, $7d, -1 ; "BADGES"
+.BadgesText:
+	db "徽章@"
 
 TrainerCardSetup_PlaceTilemapString:
 .loop

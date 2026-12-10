@@ -6,6 +6,7 @@ python3 tools-tw/check_sprite_capacity.py | tail -3
 make -j8 > /tmp/build.log 2>&1 || { rg -n "error|FATAL|FAIL" /tmp/build.log | rg -v "rgbasm|correct_party_errors" | head -20; tail -5 /tmp/build.log; exit 1; }
 tail -3 /tmp/build.log
 python3 tools-tw/lint_text_width.py | tail -1
+python3 tools-tw/check_glyph_capacity.py | tail -8
 python3 tools-tw/check_names.py | tail -1
 python3 tools-tw/check_script_banks.py | tail -3
 python3 tools-tw/gen_era1_pics.py --check 2>&1 | tail -3
