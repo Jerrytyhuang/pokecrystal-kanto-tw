@@ -15,7 +15,7 @@ Scope (parent brief 09:45 + steering 09:50):
 6. Fixes: Dojo Hitmonlee PKHeX-legal moves (PKHeX.Core); Giovanni face on Kanto card slot 8 (was '?').
 7. Chain from HoF checkpoint (+ round 1 from power-on / checkpoints) -> Falkner -> save/continue, ALL_OK PyBoy+mGBA;
    lints; 2 MB (stop+report if 4 MB needed); BPS/IPS; README zh-TW; M3 grid.
-## M3 plan / status (updated 2026-12-10 10:35 Asia/Taipei)
+## M3 plan / status (updated 2026-12-10 11:05 Asia/Taipei)
 - [x] fixes: dojo Hitmonlee PKHeX-legal, Giovanni face, Kanto badge colours (Gen 1 Yellow art from pret pokeyellow png)
 - [x] trainer-card ★冠軍 after the round-1 HoF (EVENT_KANTO_HALL_OF_FAME_G1), page 1 of both card styles
 - [x] Oak HM07 scene; Waterfall badge before the Johto League = Earth Badge (CheckFieldMoveBadgeFlag, also the
@@ -29,10 +29,44 @@ Scope (parent brief 09:45 + steering 09:50):
       Dark Cave Violet entrance: Black Belt on the Blackthorn-side ladder. Sudowoodo blocks Route 36 west.
 - [x] level scaling generator + lint (gen_johto_parties/gen_johto_wild --check; check_johto_trainers)
 - [x] Era: Kanto stays Gen 1 (wKantoEra < 3) through M3; era 3 is set only in Crystal's HallOfFame.asm
-      (Johto Champion). Going back south from Johto shows the Gen 1 maps.
-- [ ] harness: seg24 (HoF->Oak->gate) OK, seg25 (Route 26/27, Tohjo, New Bark welcome + cards) OK;
-      seg26 Elm/Route 29/Cherrygrove/Route 30/Mr. Pokemon/rival/officer; seg27 Route 31/Violet/Sprout; seg28 Falkner/save
-- [ ] chains PyBoy + mGBA, PKHeX, patches, README, grid
+      (Johto Champion). Going back south from Johto shows the Gen 1 maps (harness seg29_kanto_return:
+      Violet -> New Bark -> Tohjo -> Route 27/26 -> gate -> Route 22 -> Viridian, era byte checked < 3).
+- [x] harness play_round2.py seg24..seg29 + seg28_save/continue pass on the dev build (PyBoy)
+- [x] test patches NEWEST = 03a3d0c (ROM 47e36d25ba044d17379e70fab6ac24efbcb44565), BPS/IPS v1.0+v1.1 checked
+- [ ] fresh full chains on ROM 47e36d25 (round 1 power-on -> HoF -> save/continue -> round 2 -> Falkner ->
+      save/continue): PyBoy /workspace/ktw-m3-full-pyboy, mGBA /workspace/ktw-m3-full-mgba (started 10:52)
+- [ ] PKHeX on r2_final.sav, README, grid, official patches
+
+### M3 story bridge (as implemented)
+Round-1 Champion (Red + Pikachu) continues in Pallet -> Oak: Johto's Prof. Elm asked him to send a strong trainer;
+gives HM07 攀瀑 (usable with the Earth Badge until the Johto League). The Route 22 gate is now Crystal's four-way
+gate; south = Route 26/27 -> Tohjo Falls -> New Bark. A teacher walks up: 「你已經踏上城都地區的第一步了！」 (card
+switches to the Johto style, Kanto badges on the next page). Elm (Oak sent word) lets the player pick a starter
+(party full -> PC), Pokégear + Elm's number, errand to Mr. Pokémon (Mystery Egg; Oak cameo "upgrades" the
+Pokédex), Elm's disaster call (starter stolen), 阿銀 battle in Cherrygrove, officer learns the name, egg to Elm
+(Poké Balls), Routes 30/31, Violet, Sprout Tower (阿銀 cameo, HM05), Falkner -> Zephyr Badge. M3 stops there:
+the Route 32 Cooltrainer blocks the south (rock fall in Union Cave), Ruins/National Park gates closed.
+
+### Round-2 level scaling
+- Johto trainers and wild Pokémon: L' = min((3L+1)//2, 65) (= round-half-up 1.5 L, capped). Clair's ace (L40 -> 60)
+  is anchored to the cap 65 so the Blackthorn leader is L65; species evolve at L' (Gen 2 level evolutions),
+  movesets kept while the species is unchanged. Generators: tools-tw/gen_johto_parties.py, gen_johto_wild.py
+  (--check in regen.sh); lint check_johto_trainers.py (all 328 round-2 parties <= 65). Fishing, headbutt and
+  treemon tables are not scaled yet.
+- Gym rematch tier = newest badge leader's level, never lower than the current Kanto tier: max(T(8)=55,
+  1.5 x newest Johto leader ace). In M3 (Falkner ace 21) that stays 55; it reaches 65 only after Clair.
+  No Johto rematch tiers are implemented yet (M4).
+
+### M3 known gaps
+- Fishing / headbutt / treemon not scaled; phone number offers and rematch calls off; radio not translated;
+  starter goes to the PC (party of 6); trainer-card "BADGES" header is English gfx; 965 shared English
+  lines (outside the M3 maps) not audited.
+
+# TEST BUILD (2026-12-10 10:55 Asia/Taipei) - M3 candidate
+- NEWEST: ROM code = 03a3d0c (HEAD 9dea9d5 adds only harness/docs); patched ROM SHA1 47e36d25ba044d17379e70fab6ac24efbcb44565
+- patches/test/pokecrystal-kanto-tw-test-NEWEST-03a3d0c.bps SHA1 7e42554d72862e2acf2dfd05c2ea405054ba9e07 (US Crystal v1.0)
+- patches/test/pokecrystal-kanto-tw-test-NEWEST-03a3d0c.ips SHA1 e8e61491351579972e1f8368a474aa565eebbe53 (v1.0 or v1.1)
+- Checked: BPS on v1.0, IPS on v1.0 and v1.1 all give 47e36d25...; full chains in progress.
 
 # M2 RELEASE (2026-12-10 01:20 Asia/Taipei): round 1 to the Kanto Hall of Fame - DONE
 - ROM code = 915d69d (same ROM as the 23:50 test build); patched ROM SHA1 852061389db9fec1349086cd297a87071e1ed9de
