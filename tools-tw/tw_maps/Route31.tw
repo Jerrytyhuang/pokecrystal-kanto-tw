@@ -1,0 +1,16 @@
+Route31CooltrainerMText = 黑暗洞穴……|如果有寶可夢/能把裡面照亮，/我就想去探險。
+BugCatcherWade1SeenText = 我抓了好多/寶可夢。/跟我對戰吧！
+BugCatcherWade1BeatenText = 嗚哇哇哇……
+BugCatcherWade1AfterText = 就算身上已經帶著/六隻寶可夢，/也還是能抓。|抓到的話，/會自動送到/盒子裡。
+Text_Route31SleepyMan = ……呼嚕……/咦？|我今天為了找/寶可夢走太遠了。|腳好痛，/又好睏……|如果我是野生/寶可夢，/一定很容易抓……|……呼呼……
+Text_Route31SleepyManGotMail = ……呼呼……/咦？|那是什麼？/有給我的郵件？
+Text_Route31HandOverMailMon = <PLAYER>交出了/攜帶郵件的/寶可夢。
+Text_Route31ReadingMail = 我看看……|……黑暗洞穴/通往另一條路……|知道這個/真是太好了。|謝謝你幫我/送來。|我朋友人很好，/你也很棒！|我也想回報你/一下！|有了！/這個送你！
+Text_Route31DescribeNightmare = 招式學習器50/是惡夢。|那是會讓睡著的/對手不斷減少/ＨＰ的邪惡招式。|嗚嗚……/好可怕……|我可不想/做惡夢。
+Text_Route31WrongMail = 這封郵件/不是給我的。
+Text_Route31MissingMail = 這隻寶可夢/有什麼特別的？|牠身上沒有/郵件啊。
+Text_Route31DeclinedToHandOverMail = 什麼？/你什麼都不要？
+Text_Route31CantTakeLastMon = 要是我拿走了/那隻寶可夢，/你要用什麼對戰？
+Route31YoungsterText = 我在黑暗洞穴/找到了很棒的/寶可夢。|我要把牠培育好，/去挑戰阿速。|他是桔梗市/道館的館主。
+Route31SignText = 31號道路|桔梗市－吉花市
+DarkCaveSignText = 黑暗洞穴

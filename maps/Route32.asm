@@ -95,7 +95,19 @@ Route32CooltrainerMStopsYouScene:
 	applymovement PLAYER, Movement_Route32CooltrainerMPushesYouBackToViolet
 	stopfollow
 	turnobject PLAYER, DOWN
+	; Kanto TW (milestone 3 boundary): with the Zephyr Badge, the road south (Union
+	; Cave and beyond, not translated yet) stays closed instead of Crystal's errands
+	checkflag ENGINE_ZEPHYRBADGE
+	iftrue .RoadClosedTW
 	scall Route32CooltrainerMContinueScene
+	sjump .ResetTW
+
+.RoadClosedTW:
+	opentext
+	writetext Route32CooltrainerMText_RoadClosedTW
+	waitbutton
+	closetext
+.ResetTW:
 	applymovement ROUTE32_COOLTRAINER_M, Movement_Route32CooltrainerMReset1
 	applymovement ROUTE32_COOLTRAINER_M, Movement_Route32CooltrainerMReset2
 	end
@@ -535,401 +547,347 @@ Movement_Route32CooltrainerMReset2:
 	step_end
 
 Route32CooltrainerMText_WhatsTheHurry:
-	text "Wait up!"
-	line "What's the hurry?"
+	text "等一下！"
+	line "你在急什麼？"
 	done
 
 Route32CooltrainerMText_AideIsWaiting:
-	text "<PLAYER>, right?"
-	line "Some guy wearing"
-
-	para "glasses was look-"
-	line "ing for you."
-
-	para "See for yourself."
-	line "He's waiting for"
-
-	para "you at the #MON"
-	line "CENTER."
+	text "你是<PLAYER>吧？"
+	para "有個戴眼鏡的人"
+	line "在找你喔。"
+	para "你自己去看看吧。"
+	line "他在寶可夢中心"
+	cont "等你。"
 	done
 
 Route32CooltrainerMText_UnusedSproutTower:
-	text "Have you gone to"
-	line "SPROUT TOWER?"
-
-	para "If you ever visit"
-	line "VIOLET CITY, "
-
-	para "they'll expect you"
-	line "to train there."
-
-	para "That's basic for"
-	line "trainers. Go to"
-	cont "SPROUT TOWER!"
+	text "你去過喇叭芽之塔"
+	line "了嗎？"
+	para "如果你來到桔梗市，"
+	line "大家都會希望你"
+	cont "在那裡修行。"
+	para "那可是訓練家的"
+	line "基本功。"
+	cont "去喇叭芽之塔吧！"
 	done
 
 Route32CooltrainerMText_VioletGym:
-	text "Have you gone to"
-	line "the #MON GYM?"
-
-	para "You can test your"
-	line "#MON and your-"
-	cont "self there."
-
-	para "It's a rite of"
-	line "passage for all"
-	cont "trainers!"
+	text "你去過寶可夢道館"
+	line "了嗎？"
+	para "在那裡可以考驗"
+	line "你和你的寶可夢。"
+	para "這是所有訓練家的"
+	line "必經之路！"
 	done
 
 Route32CooltrainerMText_HaveThisSeed:
-	text "You have some good"
-	line "#MON there."
+	text "你的寶可夢"
+	line "很不錯嘛。"
+	para "一定是在桔梗市"
+	line "一帶好好鍛鍊過了。"
+	para "道館的修行"
+	line "一定特別有幫助。"
+	para "這個送你，"
+	line "當作桔梗市的紀念。"
+	para "它能增強草屬性"
+	line "招式的威力。"
+	done
 
-	para "It must be from"
-	line "the training you"
-
-	para "gave them around"
-	line "VIOLET CITY."
-
-	para "The training at"
-	line "the GYM must have"
-
-	para "been especially"
-	line "helpful."
-
-	para "As a souvenir of"
-	line "VIOLET CITY, take"
-	cont "this."
-
-	para "It increases the"
-	line "power of grass-"
-	cont "type moves."
+Route32CooltrainerMText_RoadClosedTW:
+	text "這條路往南"
+	line "通往互連洞，"
+	cont "可是洞裡發生了"
+	cont "落石。"
+	para "現在還過不去。"
+	para "等清理好了"
+	line "再來吧！"
 	done
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:
-	text "Your experiences"
-	line "in VIOLET CITY"
-
-	para "should be useful"
-	line "for your journey."
+	text "你在桔梗市的經驗"
+	line "對你的旅程"
+	cont "一定很有幫助。"
 	done
 
 Text_MillionDollarSlowpokeTail:
-	text "How would you like"
-	line "to have this"
-
-	para "tasty, nutritious"
-	line "SLOWPOKETAIL?"
-
-	para "For you right now,"
-	line "just ¥1,000,000!"
-
-	para "You'll want this!"
+	text "要不要來一條"
+	line "美味又營養的"
+	cont "呆呆獸尾巴？"
+	para "現在只要"
+	line "１００００００元！"
+	para "你一定會想要的！"
 	done
 
 Text_ThoughtKidsWereLoaded:
-	text "Tch! I thought"
-	line "kids these days"
-	cont "were loaded…"
+	text "嘖！還以為現在"
+	line "的小孩都很有錢……"
 	done
 
 Text_RefusedToBuySlowpokeTail:
-	text "You don't want it?"
-	line "Then scram. Shoo!"
+	text "你不要？"
+	line "那就走開。"
+	cont "去去去！"
 	done
 
 FisherJustinSeenText:
-	text "Whoa!"
-
-	para "You made me lose"
-	line "that fish!"
+	text "哇！"
+	para "你害我的魚跑了！"
 	done
 
 FisherJustinBeatenText:
-	text "Sploosh!"
+	text "撲通！"
 	done
 
 FisherJustinAfterText:
-	text "Calm, collected…"
-	line "The essence of"
-
-	para "fishing and #-"
-	line "MON is the same."
+	text "冷靜、沉著……"
+	line "釣魚和寶可夢的"
+	cont "精髓是一樣的。"
 	done
 
 FisherRalph1SeenText:
-	text "I'm really good at"
-	line "both fishing and"
-	cont "#MON."
-
-	para "I'm not about to"
-	line "lose to any kid!"
+	text "我釣魚和寶可夢"
+	line "都很拿手。"
+	para "才不會輸給"
+	line "小孩子！"
 	done
 
 FisherRalph1BeatenText:
-	text "Tch! I tried to"
-	line "rush things…"
+	text "嘖！"
+	line "我太心急了……"
 	done
 
 FisherRalphAfterText:
-	text "Fishing is a life-"
-	line "long passion."
-
-	para "#MON are life-"
-	line "long friends!"
+	text "釣魚是一輩子"
+	line "的熱情。"
+	para "寶可夢是一輩子"
+	line "的朋友！"
 	done
 
 FisherRalphSwarmText:
-	text "One, two, three…"
-	line "Muahahaha, what a"
-
-	para "great haul!"
-	line "I'm done! Go ahead"
-
-	para "and catch as many"
-	line "as you can, kid!"
+	text "一、二、三……"
+	line "哇哈哈哈，"
+	cont "大豐收！"
+	cont "我釣夠了！"
+	para "小鬼，"
+	line "你想抓多少"
+	cont "就抓多少吧！"
 	done
 
 Route32UnusedFisher1SeenText: ; unreferenced
-	text "I keep catching"
-	line "the same #MON…"
-
-	para "Maybe a battle"
-	line "will turn things"
-	cont "around for me."
+	text "我一直釣到"
+	line "同樣的寶可夢……"
+	para "也許對戰一下"
+	line "會轉運。"
 	done
 
 Route32UnusedFisher1BeatenText: ; unreferenced
-	text "Nothing ever goes"
-	line "right for me now…"
+	text "我最近真是"
+	line "諸事不順……"
 	done
 
 Route32UnusedFisher1AfterText: ; unreferenced
-	text "How come the guy"
-	line "next to me catches"
-	cont "good #MON?"
+	text "為什麼旁邊那個人"
+	line "總是釣到好的"
+	cont "寶可夢？"
 	done
 
 Route32UnusedFisher2SeenText: ; unreferenced
-	text "Heh, I'm on a roll"
-	line "today. How about a"
-	cont "battle, kid?"
+	text "嘿，我今天"
+	line "手氣正旺。"
+	cont "小鬼，來對戰吧？"
 	done
 
 Route32UnusedFisher2BeatenText: ; unreferenced
-	text "Oof. I wasn't"
-	line "lucky that time."
+	text "唔。"
+	line "這次運氣不好。"
 	done
 
 Route32UnusedFisher2AfterText: ; unreferenced
-	text "You have to have a"
-	line "good ROD if you"
-
-	para "want to catch good"
-	line "#MON."
+	text "想釣到好的"
+	line "寶可夢，就要有"
+	cont "好的釣竿。"
 	done
 
 FisherHenrySeenText:
-	text "My #MON?"
-	line "Freshly caught!"
+	text "我的寶可夢？"
+	line "剛釣上來的！"
 	done
 
 FisherHenryBeatenText:
-	text "SPLASH?"
+	text "躍起？"
 	done
 
 FisherHenryAfterText:
-	text "Freshly caught"
-	line "#MON are no"
-
-	para "match for properly"
-	line "raised ones."
+	text "剛釣上來的"
+	line "寶可夢，"
+	cont "比不上好好培育"
+	cont "過的寶可夢。"
 	done
 
 YoungsterAlbertSeenText:
-	text "I haven't seen you"
-	line "around before."
-
-	para "So you think you"
-	line "are pretty tough?"
+	text "我沒見過你。"
+	para "你覺得自己"
+	line "很強嗎？"
 	done
 
 YoungsterAlbertBeatenText:
-	text "You're strong!"
+	text "你好強！"
 	done
 
 YoungsterAlbertAfterText:
-	text "I'm going to try"
-	line "to be the best"
-	cont "with my favorites."
-
-	para "I'm not using the"
-	line "same tough #MON"
-	cont "as everyone else."
+	text "我要用我喜歡的"
+	line "寶可夢成為最強。"
+	para "我才不用大家都在"
+	line "用的那些強大"
+	cont "寶可夢。"
 	done
 
 YoungsterGordonSeenText:
-	text "I found some good"
-	line "#MON in the"
-	cont "grass!"
-
-	para "I think they'll do"
-	line "it for me!"
+	text "我在草叢裡"
+	line "找到了很棒的"
+	cont "寶可夢！"
+	para "牠們一定"
+	line "能幫我贏！"
 	done
 
 YoungsterGordonBeatenText:
-	text "Darn. I thought I"
-	line "could win."
+	text "可惡。"
+	line "還以為能贏的。"
 	done
 
 YoungsterGordonAfterText:
-	text "The grass is full"
-	line "of clingy things."
+	text "草叢裡全是"
+	line "會黏在身上的"
+	cont "東西。"
 	done
 
 CamperRolandSeenText:
-	text "That glance…"
-	line "It's intriguing."
+	text "那個眼神……"
+	line "真有意思。"
 	done
 
 CamperRolandBeatenText:
-	text "Hmmm. This is"
-	line "disappointing."
+	text "嗯……"
+	line "真令人失望。"
 	done
 
 CamperRolandAfterText:
-	text "If you don't want"
-	line "to battle, just"
-	cont "avoid eye contact."
+	text "不想對戰的話，"
+	line "就別跟人"
+	cont "對上眼。"
 	done
 
 PicnickerLiz1SeenText:
-	text "Uh-huh. Yeah, and"
-	line "you know…"
-
-	para "Pardon? Battle?"
-	line "I'm on the phone."
-
-	para "Oh, all right. But"
-	line "make it fast."
+	text "嗯嗯。對啊，"
+	line "然後你知道嗎……"
+	para "什麼？對戰？"
+	line "我在講電話耶。"
+	para "唉，好吧。"
+	line "不過要快點。"
 	done
 
 PicnickerLiz1BeatenText:
-	text "Oh! I've got to"
-	line "relieve my anger!"
+	text "哎呀！"
+	line "我得發洩一下"
+	cont "怒氣才行！"
 	done
 
 PicnickerLiz1AfterText:
-	text "I was having a"
-	line "nice chat too."
+	text "我本來聊得"
+	line "正開心的說。"
 	done
 
 BirdKeeperPeterSeenText:
-	text "That BADGE! It's"
-	line "from VIOLET CITY!"
-
-	para "You beat FALKNER?"
+	text "那個徽章！"
+	line "是桔梗市的！"
+	para "你打贏阿速了？"
 	done
 
 BirdKeeperPeterBeatenText:
-	text "I know what my"
-	line "weaknesses are."
+	text "我知道我的"
+	line "弱點在哪裡。"
 	done
 
 BirdKeeperPeterAfterText:
-	text "I should train"
-	line "again at the GYM"
-	cont "in VIOLET CITY."
+	text "我應該再去桔梗市"
+	line "的道館修行。"
 	done
 
 Route32UnusedText: ; unreferenced
-	text "The fishermen"
-	line "yelled at me for"
-	cont "bugging them…"
+	text "我去打擾那些"
+	line "釣魚的人，"
+	cont "結果被罵了……"
 	done
 
 Text_RoarIntro:
-	text "WROOOOAR!"
-	line "PEOPLE RUN WHEN I"
-
-	para "ROAR! BUT YOU"
-	line "CAME LOOKING!"
-
-	para "THAT PLEASES ME!"
-	line "NOW TAKE THIS!"
+	text "吼喔喔喔喔！"
+	line "我一吼，大家"
+	cont "都會逃走！"
+	para "可是你卻"
+	line "主動找上門！"
+	para "我很高興！"
+	line "收下這個吧！"
 	done
 
 Text_RoarOutro:
-	text "WROOOAR!"
-	line "IT'S ROAR!"
-
-	para "EVEN #MON RUN"
-	line "FROM A GOOD ROAR!"
+	text "吼喔喔喔！"
+	line "這就是吼叫！"
+	para "好的吼叫"
+	line "連寶可夢都會"
+	cont "逃跑！"
 	done
 
 MeetFriedaText:
-	text "FRIEDA: Yahoo!"
-	line "It's Friday!"
-
-	para "I'm FRIEDA of"
-	line "Friday!"
-
-	para "Nice to meet you!"
+	text "星琪五：耶！"
+	line "今天是星期五！"
+	para "我是星期五的"
+	line "星琪五！"
+	para "很高興認識你！"
 	done
 
 FriedaGivesGiftText:
-	text "Here's a POISON"
-	line "BARB for you!"
+	text "這個毒針送給你！"
 	done
 
 FriedaGaveGiftText:
-	text "FRIEDA: Give it to"
-	line "a #MON that has"
-	cont "poison-type moves."
-
-	para "Oh!"
-
-	para "It's wicked!"
-
-	para "You'll be shocked"
-	line "how good it makes"
-	cont "poison moves!"
+	text "星琪五：把它給"
+	line "會毒屬性招式的"
+	cont "寶可夢攜帶吧。"
+	para "喔！"
+	para "超厲害的！"
+	para "毒屬性招式會"
+	line "變得強到讓你"
+	cont "嚇一跳喔！"
 	done
 
 FriedaFridayText:
-	text "FRIEDA: Hiya! What"
-	line "day do you like?"
-
-	para "I love Friday. No"
-	line "doubt about it!"
-
-	para "Don't you think"
-	line "it's great too?"
+	text "星琪五：嗨呀！"
+	line "你喜歡星期幾？"
+	para "我最喜歡星期五了。"
+	line "絕對是！"
+	para "你不覺得"
+	line "很棒嗎？"
 	done
 
 FriedaNotFridayText:
-	text "FRIEDA: Isn't it"
-	line "Friday today?"
-
-	para "It's so boring"
-	line "when it's not!"
+	text "星琪五：今天"
+	line "不是星期五嗎？"
+	para "不是星期五的話"
+	line "好無聊喔！"
 	done
 
 Route32SignText:
-	text "ROUTE 32"
-
-	para "VIOLET CITY -"
-	line "AZALEA TOWN"
+	text "32號道路"
+	para "桔梗市－檜皮鎮"
 	done
 
 Route32RuinsSignText:
-	text "RUINS OF ALPH"
-	line "EAST ENTRANCE"
+	text "阿露福遺跡"
+	line "東側入口"
 	done
 
 Route32UnionCaveSignText:
-	text "UNION CAVE"
-	line "AHEAD"
+	text "前方是互連洞"
 	done
 
 Route32_MapEvents:

@@ -16,6 +16,16 @@ ViridianCityGen1 ViridianMart ViridianPokecenter1F ViridianNicknameSpeechHouse R
 Route2NuggetHouse Route2Gate PewterCityGen1 PewterGymGen1 PewterMart PewterPokecenter1F
 PewterNidoranSpeechHouse PewterSnoozeSpeechHouse Route3 ViridianForest ViridianForestSouthGate
 ViridianForestNorthGate ViridianSchoolHouse PewterMuseum""".split()
+# Milestone 3 (round 2, Johto opening): Victory Road gate south to Violet / Sprout Tower.
+# PlayersHouse1F/2F are locked in round 2 (Kris's house) and not listed.
+SLICE_MAPS += """VictoryRoadGate Route26 Route26HealHouse DayOfWeekSiblingsHouse Route27
+Route27SandstormHouse TohjoFalls NewBarkTown ElmsLab PlayersNeighborsHouse ElmsHouse Route29
+Route29Route46Gate CherrygroveCity CherrygrovePokecenter1F CherrygroveMart GuideGentsHouse
+CherrygroveGymSpeechHouse CherrygroveEvolutionSpeechHouse Route30 Route30BerryHouse
+MrPokemonsHouse Route31 Route31VioletGate VioletCity VioletMart VioletPokecenter1F
+VioletNicknameSpeechHouse VioletKylesHouse VioletGym EarlsPokemonAcademy SproutTower1F
+SproutTower2F SproutTower3F Route32 Route32Pokecenter1F Route32RuinsOfAlphGate Route36
+Route36RuinsOfAlphGate Route46 DarkCaveVioletEntrance""".split()
 SHARED = ["data/text/std_text.asm", "data/text/common_1.asm", "data/text/common_2.asm", "data/text/common_3.asm",
           "data/text/battle.asm", "data/text/trade.asm"]
 LINE_RE = re.compile(r'^\s*(?:text|line|cont|para|next|done|db|text_start)\s+"([^"]*)"')

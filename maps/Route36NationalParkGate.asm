@@ -139,6 +139,8 @@ Route36NationalParkGateLeavingContestEarlyScript:
 	end
 
 Route36OfficerScriptContest:
+	; Kanto TW (milestone 3 boundary): National Park (and the Bug-Catching Contest) is closed
+	sjump Route36NationalParkGateClosedTWTalk
 	readvar VAR_WEEKDAY
 	ifequal SUNDAY, _ContestNotOn
 	ifequal MONDAY, _ContestNotOn
@@ -290,6 +292,7 @@ _ContestNotOn:
 	jumptextfaceplayer Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText
 
 Route36NationalParkGateOfficerScript:
+	sjump Route36NationalParkGateClosedTWTalk ; Kanto TW (milestone 3 boundary)
 	faceplayer
 	opentext
 	checkflag ENGINE_DAILY_BUG_CONTEST
@@ -298,6 +301,33 @@ Route36NationalParkGateOfficerScript:
 	waitbutton
 	closetext
 	end
+
+; Kanto TW (milestone 3 boundary): National Park leads on to Route 35 and Goldenrod City,
+; which are not translated yet, so the park side of the gate is closed
+Route36NationalParkGateClosedTWScene:
+	opentext
+	writetext Route36NationalParkGateClosedTWText
+	waitbutton
+	closetext
+	applymovement PLAYER, Route36NationalParkGateClosedTWMovement
+	end
+
+Route36NationalParkGateClosedTWTalk:
+	jumptextfaceplayer Route36NationalParkGateClosedTWText
+
+Route36NationalParkGateClosedTWMovement:
+	step RIGHT
+	step_end
+
+Route36NationalParkGateClosedTWText:
+	text "自然公園目前"
+	line "正在整修，"
+	cont "暫時不開放。"
+	para "捕蟲大會"
+	line "也暫停舉辦了。"
+	para "很抱歉，"
+	line "請改天再來吧！"
+	done
 
 Route36ParkGate_DayToText:
 	jumpstd DayToTextScript
@@ -858,6 +888,8 @@ Route36NationalParkGate_MapEvents:
 	warp_event  9,  5, ROUTE_36, 2
 
 	def_coord_events
+	coord_event  1,  4, SCENE_ROUTE36NATIONALPARKGATE_NOOP, Route36NationalParkGateClosedTWScene
+	coord_event  1,  5, SCENE_ROUTE36NATIONALPARKGATE_NOOP, Route36NationalParkGateClosedTWScene
 
 	def_bg_events
 	bg_event  6,  0, BGEVENT_READ, BugCatchingContestExplanationSign

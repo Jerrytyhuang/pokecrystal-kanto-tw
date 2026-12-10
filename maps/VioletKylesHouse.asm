@@ -19,15 +19,11 @@ Kyle:
 	end
 
 VioletKylesHousePokefanMText:
-	text "A #MON you get"
-	line "in a trade grows"
-	cont "quickly."
-
-	para "But if you don't"
-	line "have the right GYM"
-
-	para "BADGE, they may"
-	line "disobey you."
+	text "交換得到的寶可夢"
+	line "成長得很快。"
+	para "不過如果沒有"
+	line "合適的道館徽章，"
+	cont "牠可能會不聽話。"
 	done
 
 VioletKylesHouse_MapEvents:

@@ -2086,3 +2086,37 @@
 	charmap "遍", $09, $33
 	charmap "頻", $09, $34
 	charmap "飯", $09, $35
+	charmap "侮", $09, $36
+	charmap "側", $09, $37
+	charmap "兼", $09, $38
+	charmap "初", $09, $39
+	charmap "尺", $09, $3a
+	charmap "屹", $09, $3b
+	charmap "悟", $09, $3c
+	charmap "扭", $09, $3d
+	charmap "撲", $09, $3e
+	charmap "曳", $09, $3f
+	charmap "校", $09, $40
+	charmap "洩", $09, $41
+	charmap "潰", $09, $42
+	charmap "疾", $09, $43
+	charmap "睏", $09, $44
+	charmap "磅", $09, $45
+	charmap "礡", $09, $46
+	charmap "笨", $09, $47
+	charmap "紙", $09, $48
+	charmap "索", $09, $49
+	charmap "耗", $09, $4a
+	charmap "苛", $09, $4b
+	charmap "茜", $09, $4c
+	charmap "莊", $09, $4d
+	charmap "莓", $09, $4e
+	charmap "藉", $09, $4f
+	charmap "諸", $09, $51
+	charmap "貼", $09, $52
+	charmap "輩", $09, $53
+	charmap "辱", $09, $54
+	charmap "雕", $09, $55
+	charmap "饒", $09, $56
+	charmap "髓", $09, $57
+	charmap "黏", $09, $58

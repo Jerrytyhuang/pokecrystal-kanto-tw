@@ -1,0 +1,14 @@
+FalknerIntroText = 我是桔梗市寶可夢/道館的館主阿速！|有人說只要用電擊，/就能折斷飛行系/寶可夢的翅膀……|我絕不容許有人/這樣侮辱鳥寶可夢！|我就讓你見識/威武的鳥寶可夢/真正的力量！
+FalknerWinLossText = ……可惡！/父親珍愛的/鳥寶可夢……|好吧，/收下這個。|這是寶可夢聯盟/正式認可的/疾風徽章。
+ReceivedZephyrBadgeText = <PLAYER>得到了/疾風徽章。
+FalknerZephyrBadgeText = 疾風徽章能提升/寶可夢的攻擊力。|還能讓寶可夢/隨時使用閃光，/如果牠會的話。|來，這個也/收下吧。
+FalknerTMMudSlapText = 使用招式學習器，/寶可夢就能立刻/學會新招式。|招式學習器只能/用一次，/使用前要想清楚。|招式學習器31/是擲泥。|它在造成傷害的/同時，還能降低/對手的命中率。|換句話說，/它攻守兼備。
+FalknerFightDoneText = 前方的城市和城鎮/還有寶可夢道館。|去那些道館/試試你的實力吧。|我也要更加努力/修行，成為最強的/鳥使！
+BirdKeeperRodSeenText = 關鍵是毅力！|這裡的人日夜/修行，為的是成為/鳥寶可夢高手。|來吧！
+BirdKeeperRodBeatenText = 嘎啊啊！
+BirdKeeperRodAfterBattleText = 阿速的實力/可是真的！|別因為贏了我/就得意忘形！
+BirdKeeperAbeSeenText = 讓我看看你/夠不夠格/挑戰阿速！
+BirdKeeperAbeBeatenText = 怎麼可能！
+BirdKeeperAbeAfterBattleText = 竟然輸給/新手訓練家，/真是太丟臉了……
+VioletGymGuideText = 嘿！我不是訓練家，/不過可以給你/一些建議！|相信我！/只要相信，冠軍/的夢想就會成真。|你相信嗎？/那就聽好了。|草屬性怕/飛行屬性。/要記住這一點喔。
+VioletGymGuideWinText = 打得好！/繼續保持，/你很快就會成為/冠軍的！

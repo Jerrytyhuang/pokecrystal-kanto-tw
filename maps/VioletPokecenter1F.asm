@@ -30,7 +30,8 @@ VioletPokecenter1F_ElmsAideScript:
 	setevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
 	clearevent EVENT_ELMS_AIDE_IN_LAB
 	clearevent EVENT_TOGEPI_HATCHED
-	setmapscene ROUTE_32, SCENE_ROUTE32_OFFER_SLOWPOKETAIL
+	; Kanto TW (milestone 3 boundary): Route 32 stays blocked (Union Cave is not translated yet)
+	; setmapscene ROUTE_32, SCENE_ROUTE32_OFFER_SLOWPOKETAIL
 	writetext VioletPokecenterElmsAideGiveEggText
 	waitbutton
 	closetext
@@ -53,7 +54,7 @@ VioletPokecenter1F_ElmsAideScript:
 	end
 
 .eggname
-	db "EGG@"
+	db "蛋@"
 
 .AideGivesEgg:
 	jumpstd ReceiveTogepiEggScript
@@ -104,113 +105,93 @@ MovementData_AideFinishesLeavingPokecenter:
 	step_end
 
 VioletPokecenterElmsAideFavorText:
-	text "<PLAY_G>, long"
-	line "time, no see."
-
-	para "PROF.ELM asked me"
-	line "to find you."
-
-	para "He has another"
-	line "favor to ask."
-
-	para "Would you take the"
-	line "#MON EGG?"
+	text "<PLAY_G>，"
+	line "好久不見。"
+	para "空木博士要我"
+	line "來找你。"
+	para "他還有一件事"
+	line "想拜託你。"
+	para "你願意帶著這顆"
+	line "寶可夢的蛋嗎？"
 	done
 
 VioletPokecenterElmsAideGiveEggText:
-	text "We discovered that"
-	line "a #MON will not"
-
-	para "hatch until it"
-	line "grows in the EGG."
-
-	para "It also has to be"
-	line "with other active"
-	cont "#MON to hatch."
-
-	para "<PLAY_G>, you're"
-	line "the only person"
-	cont "we can rely on."
-
-	para "Please call PROF."
-	line "ELM when that EGG"
-	cont "hatches!"
+	text "我們發現寶可夢"
+	line "要在蛋裡長大"
+	cont "才會孵化。"
+	para "而且還要跟其他"
+	line "活潑的寶可夢"
+	cont "在一起才行。"
+	para "<PLAY_G>，"
+	line "我們能依靠的"
+	cont "只有你了。"
+	para "蛋孵化的時候，"
+	line "請打電話給"
+	cont "空木博士！"
 	done
 
 VioletCityElmsAideFullPartyText:
-	text "Oh, no. You can't"
-	line "carry any more"
-	cont "#MON with you."
-
-	para "I'll wait here"
-	line "while you make"
-	cont "room for the EGG."
+	text "糟糕，"
+	line "你已經帶不了"
+	cont "更多寶可夢了。"
+	para "我在這裡等你"
+	line "騰出位置"
+	cont "來放這顆蛋。"
 	done
 
 VioletPokecenterElmsAideRefuseText:
-	text "B-but… PROF.ELM"
-	line "asked for you…"
+	text "可、可是……"
+	line "空木博士"
+	cont "拜託的是你……"
 	done
 
 VioletPokecenterElmsAideAskEggText:
-	text "<PLAY_G>, will you"
-	line "take the EGG?"
+	text "<PLAY_G>，"
+	line "你願意帶著"
+	cont "這顆蛋嗎？"
 	done
 
 VioletPokecenterFarawayLinkText: ; unreferenced
-	text "I've been thinking"
-	line "it'd be great to"
-
-	para "be able to link up"
-	line "and battle with my"
-
-	para "friends who live"
-	line "far away."
+	text "我一直在想，"
+	line "如果能跟住得很遠"
+	cont "的朋友連線對戰"
+	cont "就好了。"
 	done
 
 VioletPokecenterMobileAdapterText: ; unreferenced
-	text "I just battled a"
-	line "friend in CIANWOOD"
-	cont "over a link."
-
-	para "If you connect a"
-	line "MOBILE ADAPTER,"
-
-	para "you can link with"
-	line "a friend far away."
+	text "我剛剛跟湛藍市的"
+	line "朋友連線對戰。"
+	para "只要接上"
+	line "行動通訊轉接器，"
+	cont "就能跟遠方的"
+	cont "朋友連線喔。"
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "A guy named BILL"
-	line "made the #MON"
-	cont "PC storage system."
+	text "寶可夢的電腦"
+	line "寄放系統，"
+	cont "是一個叫正輝的人"
+	cont "做出來的。"
 	done
 
 VioletPokecenter1FGentlemanText:
-	text "It was around"
-	line "three years ago."
-
-	para "TEAM ROCKET was up"
-	line "to no good with"
-	cont "#MON."
-
-	para "But justice pre-"
-	line "vailed--a young"
-	cont "kid broke 'em up."
+	text "不久之前，"
+	line "火箭隊在關都"
+	cont "利用寶可夢"
+	cont "做盡壞事。"
+	para "不過正義獲勝了，"
+	line "有個年輕人"
+	cont "擊潰了他們。"
 	done
 
 VioletPokecenter1FYoungsterText:
-	text "#MON are smart."
-	line "They won't obey a"
-
-	para "trainer they don't"
-	line "respect."
-
-	para "Without the right"
-	line "GYM BADGES, they"
-
-	para "will just do as"
-	line "they please."
+	text "寶可夢很聰明。"
+	line "牠們不會聽從"
+	cont "自己不尊敬的"
+	cont "訓練家。"
+	para "沒有合適的道館"
+	line "徽章，牠們就會"
+	cont "為所欲為。"
 	done
 
 VioletPokecenter1F_MapEvents:

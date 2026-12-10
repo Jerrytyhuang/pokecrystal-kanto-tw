@@ -416,23 +416,14 @@ Route35NationalParkGateYoungsterText:
 	done
 
 BugCatchingContestExplanationText:
-	text "The Bug-Catching"
-	line "Contest is held on"
-
-	para "Tuesday, Thursday"
-	line "and Saturday."
-
-	para "Not only do you"
-	line "earn a prize just"
-
-	para "for participating,"
-	line "you also get to"
-
-	para "keep the bug"
-	line "#MON you may"
-
-	para "have at the end of"
-	line "the contest."
+	text "捕蟲大會在"
+	line "星期二、星期四"
+	cont "和星期六舉行。"
+	para "只要參加"
+	line "就能得到獎品，"
+	para "大會結束時"
+	line "身上的蟲寶可夢"
+	cont "也可以留下來。"
 	done
 
 Route35NationalParkGate_MapEvents:

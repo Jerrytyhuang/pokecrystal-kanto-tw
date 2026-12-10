@@ -37,49 +37,43 @@ SproutTower2FXAccuracy:
 	itemball X_ACCURACY
 
 SageNicoSeenText:
-	text "However hard we"
-	line "battle, the TOWER"
-	cont "will stand strong."
+	text "不管我們打得"
+	line "多激烈，"
+	cont "這座塔都會"
+	cont "屹立不搖。"
 	done
 
 SageNicoBeatenText:
-	text "I fought hard but"
-	line "I'm too weak."
+	text "我盡力了，"
+	line "可是我太弱了。"
 	done
 
 SageNicoAfterBattleText:
-	text "The flexible pil-"
-	line "lar protects the"
-
-	para "TOWER, even from"
-	line "earthquakes."
+	text "柔軟的柱子"
+	line "保護著這座塔，"
+	cont "連地震都不怕。"
 	done
 
 SageEdmondSeenText:
-	text "…Sway like leaves"
-	line "in the wind…"
+	text "……如風中的"
+	line "樹葉般搖曳……"
 	done
 
 SageEdmondBeatenText:
-	text "Oh, I'm weak!"
+	text "喔，我太弱了！"
 	done
 
 SageEdmondAfterBattleText:
-	text "I tried to copy"
-	line "BELLSPROUT's"
-
-	para "gentle movements"
-	line "for battle…"
-
-	para "But I didn't train"
-	line "well enough."
+	text "我試著在對戰中"
+	line "模仿喇叭芽"
+	cont "柔和的動作……"
+	para "可是我的修行"
+	line "還不夠。"
 	done
 
 SproutTower2FStatueText:
-	text "A #MON statue…"
-
-	para "It looks very"
-	line "distinguished."
+	text "寶可夢的雕像……"
+	para "看起來非常莊嚴。"
 	done
 
 SproutTower2F_MapEvents:

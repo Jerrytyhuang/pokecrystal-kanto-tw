@@ -178,102 +178,83 @@ VioletCitySpinningEarl_MovementData:
 	step_end
 
 Text_EarlAsksIfYouBeatFalkner:
-	text "Hello!"
-	line "You are trainer?"
-
-	para "Battle GYM LEADER,"
-	line "win you did?"
+	text "你好！"
+	line "你是訓練家？"
+	para "跟道館館主對戰，"
+	line "你贏了嗎？"
 	done
 
 Text_VeryNiceIndeed:
-	text "Ooh, la la!"
-	line "Very indeed nice!"
+	text "喔啦啦！"
+	line "非常好的確實！"
 	done
 
 Text_FollowEarl:
-	text "Is that so? Then"
-	line "study shall you!"
-	cont "Follow me!"
+	text "是這樣嗎？"
+	line "那就學習吧你！"
+	cont "跟我來！"
 	done
 
 Text_HereTeacherIAm:
-	text "Here, teacher I"
-	line "am. Good it is"
-	cont "you study here!"
+	text "這裡，老師"
+	line "我就是。"
+	cont "在這裡學習"
+	cont "你真好！"
 	done
 
 VioletCityLassText:
-	text "Ghosts are rumored"
-	line "to appear in"
-	cont "SPROUT TOWER."
-
-	para "They said normal-"
-	line "type #MON moves"
-
-	para "had no effect on"
-	line "ghosts."
+	text "聽說喇叭芽之塔"
+	line "會有幽靈出現。"
+	para "據說一般屬性的"
+	line "寶可夢招式"
+	cont "對幽靈沒有效果。"
 	done
 
 VioletCitySuperNerdText:
-	text "Hey, you're a"
-	line "#MON trainer?"
-
-	para "If you beat the"
-	line "GYM LEADER here,"
-
-	para "you'll be ready"
-	line "for prime time!"
+	text "嘿，你是寶可夢"
+	line "訓練家嗎？"
+	para "只要打贏這裡的"
+	line "道館館主，"
+	cont "你就能獨當一面了！"
 	done
 
 VioletCityGrampsText:
-	text "FALKNER, from the"
-	line "VIOLET #MON"
-
-	para "GYM, is a fine"
-	line "trainer!"
-
-	para "He inherited his"
-	line "father's gym and"
-
-	para "has done a great"
-	line "job with it."
+	text "桔梗市寶可夢道館"
+	line "的阿速，"
+	cont "是很優秀的訓練家！"
+	para "他繼承了父親的"
+	line "道館，"
+	cont "經營得非常好。"
 	done
 
 VioletCityYoungsterText:
-	text "I saw a wiggly"
-	line "tree up ahead!"
-
-	para "If you touch it,"
-	line "it squirms and"
-	cont "dances! Cool!"
+	text "我在前面看到"
+	line "一棵會動的樹！"
+	para "摸它的話，"
+	line "它會扭來扭去"
+	cont "跳舞喔！好酷！"
 	done
 
 VioletCitySignText:
-	text "VIOLET CITY"
-
-	para "The City of"
-	line "Nostalgic Scents"
+	text "桔梗市"
+	para "令人懷念的"
+	line "香氣之城"
 	done
 
 VioletGymSignText:
-	text "VIOLET CITY"
-	line "#MON GYM"
-	cont "LEADER: FALKNER"
-
-	para "The Elegant Master"
-	line "of Flying #MON"
+	text "桔梗市寶可夢道館"
+	line "館主：阿速"
+	para "優雅的飛行系"
+	line "寶可夢高手"
 	done
 
 SproutTowerSignText:
-	text "SPROUT TOWER"
-
-	para "Experience the"
-	line "Way of #MON"
+	text "喇叭芽之塔"
+	para "體驗寶可夢之道"
 	done
 
 EarlsPokemonAcademySignText:
-	text "EARL'S #MON"
-	line "ACADEMY"
+	text "初始寶可夢學校"
 	done
 
 VioletCity_MapEvents:

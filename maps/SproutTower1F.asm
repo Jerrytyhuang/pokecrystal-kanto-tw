@@ -41,63 +41,54 @@ SproutTower1FStatue:
 	jumptext SproutTower1FStatueText
 
 SageChowSeenText:
-	text "We stand guard in"
-	line "this tower."
-
-	para "Here, we express"
-	line "our gratitude to"
-	cont "honor all #MON."
+	text "我們守護著"
+	line "這座塔。"
+	para "我們在這裡"
+	line "向所有寶可夢"
+	cont "表達感謝。"
 	done
 
 SageChowBeatenText:
-	text "Th-Thank you!"
+	text "謝、謝謝你！"
 	done
 
 SageChowAfterBattleText:
-	text "All living beings"
-	line "coexist through"
-	cont "cooperation."
-
-	para "We must always be"
-	line "thankful for this."
+	text "所有生命都是"
+	line "互相合作"
+	cont "共同生存的。"
+	para "我們必須永遠"
+	line "心存感謝。"
 	done
 
 SproutTower1FSage1Text:
-	text "Only if you reach"
-	line "the top will you"
-	cont "obtain an HM."
+	text "只有到達頂樓的人，"
+	line "才能得到"
+	cont "秘傳學習器。"
 	done
 
 SproutTower1FSage2Text:
-	text "SPROUT TOWER was"
-	line "built long ago"
-
-	para "as a place for"
-	line "#MON training."
+	text "喇叭芽之塔是很久"
+	line "以前為了修行寶可夢"
+	cont "而建造的。"
 	done
 
 SproutTower1FGrannyText:
-	text "A BELLSPROUT over"
-	line "100 feet tall…"
-
-	para "People say that it"
-	line "became the center"
-	cont "pillar here."
+	text "據說有一隻"
+	line "超過30公尺高的"
+	cont "喇叭芽……"
+	para "變成了這裡的"
+	line "中心柱子。"
 	done
 
 SproutTower1FTeacherText:
-	text "See the pillar"
-	line "shaking?"
-
-	para "People are train-"
-	line "ing upstairs."
+	text "看到柱子在搖嗎？"
+	para "樓上有人"
+	line "在修行。"
 	done
 
 SproutTower1FStatueText:
-	text "A #MON statue…"
-
-	para "It looks very"
-	line "distinguished."
+	text "寶可夢的雕像……"
+	para "看起來非常莊嚴。"
 	done
 
 SproutTower1F_MapEvents:

@@ -114,12 +114,12 @@ AcademyBlackboard:
 	dbw BANK(@), NULL
 
 .Text:
-	db "PSN@"
-	db "PAR@"
-	db "SLP@"
-	db "BRN@"
-	db "FRZ@"
-	db "QUIT@"
+	db "中毒@"
+	db "麻痺@"
+	db "睡眠@"
+	db "灼傷@"
+	db "冰凍@"
+	db "離開@"
 
 AcademyNotebook:
 	opentext
@@ -161,250 +161,196 @@ AcademyEarlSpinMovement:
 	step_end
 
 AcademyEarlIntroText:
-	text "EARL, I am!"
-
-	para "Wonderful are"
-	line "#MON, yes!"
-
-	para "Teach you I will"
-	line "to be a better"
-	cont "trainer!"
-
-	para "What you want to"
-	line "know? Want to be"
-	cont "a winner is you?"
+	text "初始，我就是！"
+	para "寶可夢很棒，"
+	line "是的！"
+	para "讓你成為更好的"
+	line "訓練家，教你"
+	cont "我會！"
+	para "想知道什麼你？"
+	line "想成為贏家"
+	cont "是你嗎？"
 	done
 
 AcademyEarlTeachHowToWinText:
-	text "Good! Teach you,"
-	line "I will!"
-
-	para "In battle, #MON"
-	line "top on list jump"
-	cont "out first!"
-
-	para "Change order in"
-	line "list, make battle"
-	cont "easy, maybe!"
-
-	para "More from me you"
-	line "want to hear?"
+	text "很好！"
+	line "教你，我會！"
+	para "對戰時，"
+	line "名單最上面的"
+	cont "寶可夢先出場！"
+	para "改變名單順序，"
+	line "對戰變輕鬆，"
+	cont "也許！"
+	para "還想聽我"
+	line "說更多嗎你？"
 	done
 
 AcademyEarlTeachMoreText:
-	text "So, want to know"
-	line "how to raise"
-	cont "#MON well?"
+	text "那麼，想知道"
+	line "怎麼好好培育"
+	cont "寶可夢嗎？"
 	done
 
 AcademyEarlTeachHowToRaiseWellText:
-	text "Fine! Teach you,"
-	line "I will!"
-
-	para "If #MON come"
-	line "out in battle even"
-
-	para "briefly, some EXP."
-	line "Points it gets."
-
-	para "At top of list put"
-	line "weak #MON."
-
-	para "Switch in battle"
-	line "quick!"
-
-	para "This way, weak"
-	line "#MON strong"
-	cont "become!"
+	text "好！"
+	line "教你，我會！"
+	para "寶可夢只要"
+	line "在對戰中出場，"
+	cont "就算很短，"
+	cont "也能得到經驗值。"
+	para "名單最上面"
+	line "放弱的寶可夢。"
+	para "對戰中快換下！"
+	para "這樣，弱的"
+	line "寶可夢強"
+	cont "就會變！"
 	done
 
 AcademyEarlNoMoreToTeachText:
-	text "Oh! Smart student"
-	line "you are! Nothing"
-	cont "more do I teach!"
-
-	para "Good to #MON"
-	line "you must be!"
+	text "喔！聰明的學生"
+	line "你是！"
+	cont "沒有更多可以"
+	cont "教了我！"
+	para "對寶可夢好"
+	line "你一定要！"
 	done
 
 EarlsPokemonAcademyYoungster1Text:
-	text "I'm taking notes"
-	line "of the teacher's"
-	cont "lecture."
-
-	para "I'd better copy"
-	line "the stuff on the"
-	cont "blackboard too."
+	text "我在抄老師"
+	line "上課的筆記。"
+	para "黑板上的東西"
+	line "也得抄下來才行。"
 	done
 
 EarlsPokemonAcademyGameboyKid1Text:
-	text "I traded my best"
-	line "#MON to the"
-	cont "guy beside me."
+	text "我把我最強的"
+	line "寶可夢換給了"
+	cont "旁邊的人。"
 	done
 
 EarlsPokemonAcademyGameboyKid2Text:
-	text "Huh? The #MON I"
-	line "just got is hold-"
-	cont "ing something!"
+	text "咦？"
+	line "我剛換到的寶可夢"
+	cont "帶著東西！"
 	done
 
 EarlsPokemonAcademyYoungster2Text:
-	text "A #MON holding"
-	line "a BERRY will heal"
-	cont "itself in battle."
-
-	para "Many other items"
-	line "can be held by"
-	cont "#MON…"
-
-	para "It sure is tough"
-	line "taking notes…"
+	text "攜帶樹果的寶可夢"
+	line "會在對戰中"
+	cont "自己回復。"
+	para "寶可夢還能攜帶"
+	line "很多其他道具……"
+	para "做筆記"
+	line "真的好辛苦……"
 	done
 
 AcademyBlackboardText:
-	text "The blackboard"
-	line "describes #MON"
-
-	para "status changes in"
-	line "battle."
+	text "黑板上寫著"
+	line "寶可夢在對戰中"
+	cont "的狀態變化。"
 	done
 
 AcademyBlackboardText2: ; unreferenced
-	text "Read which topic?"
+	text "要讀哪個主題？"
 	done
 
 AcademyPoisonText:
-	text "If poisoned, a"
-	line "#MON steadily"
-	cont "loses HP."
-
-	para "Poison lingers"
-	line "after the battle,"
-
-	para "and HP is lost as"
-	line "you walk."
-
-	para "To cure it, use an"
-	line "ANTIDOTE."
+	text "中毒的話，"
+	line "寶可夢會不斷"
+	cont "減少ＨＰ。"
+	para "中毒在對戰後"
+	line "也不會消失，"
+	cont "走路時也會"
+	cont "減少ＨＰ。"
+	para "要治療的話，"
+	line "就用解毒藥。"
 	done
 
 AcademyParalysisText:
-	text "Paralysis reduces"
-	line "speed and may"
-	cont "prevent movement."
-
-	para "It remains after"
-	line "battle, so use"
-	cont "a PARLYZ HEAL."
+	text "麻痺會降低速度，"
+	line "還可能無法行動。"
+	para "對戰後也不會消失，"
+	line "所以要用"
+	cont "解麻藥。"
 	done
 
 AcademySleepText:
-	text "If asleep, your"
-	line "#MON can't make"
-	cont "a move."
-
-	para "A sleeping #MON"
-	line "doesn't wake up"
-	cont "after battle."
-
-	para "Wake it up with"
-	line "an AWAKENING."
+	text "睡著的話，"
+	line "寶可夢就"
+	cont "無法行動。"
+	para "睡著的寶可夢"
+	line "在對戰後"
+	cont "也不會醒來。"
+	para "用解眠藥"
+	line "叫醒牠吧。"
 	done
 
 AcademyBurnText:
-	text "A burn steadily"
-	line "consumes HP."
-
-	para "It also reduces"
-	line "attack power."
-
-	para "A burn lingers"
-	line "after battle."
-
-	para "Use a BURN HEAL as"
-	line "the cure."
+	text "灼傷會不斷"
+	line "消耗ＨＰ。"
+	para "還會降低攻擊力。"
+	para "灼傷在對戰後"
+	line "也不會消失。"
+	para "治療要用"
+	line "燒傷藥。"
 	done
 
 AcademyFreezeText:
-	text "If your #MON is"
-	line "frozen, it can't"
-	cont "do a thing."
-
-	para "It remains frozen"
-	line "after battle."
-
-	para "Thaw it out with"
-	line "an ICE HEAL."
+	text "寶可夢被冰凍的話，"
+	line "就什麼都做不了。"
+	para "對戰後也會"
+	line "一直冰凍著。"
+	para "用解凍藥"
+	line "幫牠解凍吧。"
 	done
 
 AcademyNotebookText:
-	text "It's this kid's"
-	line "notebook…"
-
-	para "Catch #MON"
-	line "using # BALLS."
-
-	para "Up to six can be"
-	line "in your party."
-
-	para "Keep reading?"
+	text "這是這個孩子"
+	line "的筆記本……"
+	para "用精靈球"
+	line "捕捉寶可夢。"
+	para "隊伍裡最多"
+	line "可以有六隻。"
+	para "要繼續讀嗎？"
 	done
 
 AcademyNotebookText1:
-	text "Before throwing a"
-	line "# BALL, weaken"
-	cont "the target first."
-
-	para "A poisoned or"
-	line "burned #MON is"
-	cont "easier to catch."
-
-	para "Keep reading?"
+	text "丟精靈球之前，"
+	line "先削弱目標。"
+	para "中毒或灼傷的"
+	line "寶可夢"
+	cont "比較容易抓。"
+	para "要繼續讀嗎？"
 	done
 
 AcademyNotebookText2:
-	text "Some moves may"
-	line "cause confusion."
-
-	para "Confusion may make"
-	line "a #MON attack"
-	cont "itself."
-
-	para "Leaving battle"
-	line "clears up any"
-	cont "confusion."
-
-	para "Keep reading?"
+	text "有些招式會讓"
+	line "對手混亂。"
+	para "混亂的寶可夢"
+	line "可能會攻擊自己。"
+	para "離開對戰後，"
+	line "混亂就會解除。"
+	para "要繼續讀嗎？"
 	done
 
 AcademyNotebookText3:
-	text "People who catch"
-	line "and use #MON"
-
-	para "in battle are"
-	line "#MON trainers."
-
-	para "They are expected"
-	line "to visit #MON"
-
-	para "GYMS and defeat"
-	line "other trainers."
-
-	para "The next page"
-	line "is… Blank!"
-
-	para "Boy: E-he-he…"
-
-	para "I haven't written"
-	line "anymore…"
+	text "捕捉寶可夢並用來"
+	line "對戰的人，就是"
+	cont "寶可夢訓練家。"
+	para "訓練家應該去"
+	line "寶可夢道館，"
+	cont "打敗其他訓練家。"
+	para "下一頁是……"
+	line "空白的！"
+	para "男孩：嘿嘿嘿……"
+	para "我還沒寫"
+	line "下去啦……"
 	done
 
 AcademyStickerMachineText:
-	text "This super machine"
-	line "prints data out as"
-
-	para "stickers!"
+	text "這台超級機器"
+	line "能把資料"
+	cont "印成貼紙！"
 	done
 
 EarlsPokemonAcademy_MapEvents:
