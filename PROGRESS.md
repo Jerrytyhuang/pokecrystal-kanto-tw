@@ -1,3 +1,29 @@
+# MILESTONE 3 (started 2026-12-10 09:45 Asia/Taipei): round 2 opening - Kanto HoF -> Johto -> Falkner
+Owner (zh): 回到真新鎮之後博士給攀瀑；之後往冠軍之路前進，原本接待口會變成金銀版的四岔路口，可以往下直達城都.
+Scope (parent brief 09:45 + steering 09:50):
+1. After HoF + Continue: Oak (Pallet lab) gives HM07 Waterfall (zh-TW scene).
+2. Route 22 gate -> Crystal VICTORY_ROAD_GATE once HM07 event set (round-1 Gen 1 gate before). West=Route 22,
+   north=Route 23 Gen1 / VR / Indigo (round-1 chain), south=Route 26 -> 27 -> Tohjo -> New Bark (Crystal maps).
+3. Johto opening adapted (story bridge in PROGRESS + README): Elm, Mr. Pokemon/Oak cameo, egg, Silver steals,
+   Cherrygrove rival, Route 30/31, Dark Cave optional, Violet, Sprout Tower, Falkner. All zh-TW from pret English.
+4. Johto trainers + wild x1.5 with evolutions, cap so Clair's ace = 65; lint (new check like check_era1_trainers);
+   rematch tiers = newest badge leader level (monotonic).
+5. Trainer card: Johto page once in Johto (Kanto page stays). Steering: on first entering New Bark from Route 27
+   an NPC walks up: 「你已經踏上城都地區的第一步了！」; from then the card is Johto style (Johto badge page, Kanto
+   badges on another page). One-time flag. Kanto page badges = Gen 1 Yellow badge art (pret pokeyellow png),
+   colourised per badge. Harness-check + before/after shots in the grid.
+6. Fixes: Dojo Hitmonlee PKHeX-legal moves (PKHeX.Core); Giovanni face on Kanto card slot 8 (was '?').
+7. Chain from HoF checkpoint (+ round 1 from power-on / checkpoints) -> Falkner -> save/continue, ALL_OK PyBoy+mGBA;
+   lints; 2 MB (stop+report if 4 MB needed); BPS/IPS; README zh-TW; M3 grid.
+## M3 plan / status (update as work lands)
+- [ ] fixes: dojo moves, Giovanni face, Kanto badge colours (+ Soul/Marsh OAM slots were swapped), card page swap
+- [ ] Oak HM07 scene; Waterfall badge in rounds 1-2 = Earth Badge
+- [ ] gate swap (Route22Era1 / Route23Gen1 warp tables swapped by script when EVENT_GOT_HM07_FROM_OAK_TW)
+- [ ] Routes 26/27, Tohjo, New Bark arrival + Elm story + Silver name 阿銀 (rival name buffer stays Blue's)
+- [ ] Route 29 .. Violet, Sprout Tower, Falkner (+ zh-TW of every map on the path)
+- [ ] level scaling generator + lint (check_johto_trainers)
+- [ ] harness segments seg24..seg28, chains, patches, README, grid
+
 # M2 RELEASE (2026-12-10 01:20 Asia/Taipei): round 1 to the Kanto Hall of Fame - DONE
 - ROM code = 915d69d (same ROM as the 23:50 test build); patched ROM SHA1 852061389db9fec1349086cd297a87071e1ed9de
 - patches/pokecrystal-kanto-tw.bps SHA1 04ccc7d2b1ff5fa04e14427255dbbb39a00c8ca8 (US Crystal v1.0)
