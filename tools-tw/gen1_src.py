@@ -19,7 +19,7 @@ import re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 cjk = set(re.findall(r'charmap "(.)"', (ROOT / "data/kanto_tw/charmap_zh.asm").read_text()))
-TOK = {"<PLAYER>": 8, "<RIVAL>": 8}
+TOK = {"<PLAYER>": 8, "<RIVAL>": 8, "<PLAY_G>": 8}
 
 
 def width(s):

@@ -22,6 +22,50 @@ NewBarkTownFlypointCallback:
 	clearevent EVENT_FIRST_TIME_BANKING_WITH_MOM
 	endcallback
 
+NewBarkTownWelcomeRow6Scene:
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow6Movement
+	scall NewBarkTownWelcomeScript
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow6Movement
+	end
+
+NewBarkTownWelcomeRow7Scene:
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow7Movement
+	scall NewBarkTownWelcomeScript
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow7Movement
+	end
+
+NewBarkTownWelcomeRow8Scene:
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow8Movement
+	scall NewBarkTownWelcomeScript
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow8Movement
+	end
+
+NewBarkTownWelcomeRow9Scene:
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow9Movement
+	scall NewBarkTownWelcomeScript
+	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow9Movement
+	end
+
+NewBarkTownWelcomeScript:
+; Kanto TW (round 2): the first step into Johto.  One time: the scene var and
+; EVENT_ENTERED_JOHTO_TW (the trainer card switches to the Johto style).
+	turnobject PLAYER, LEFT
+	turnobject NEWBARKTOWN_TEACHER, RIGHT
+	opentext
+	writetext NewBarkTownWelcomeText
+	waitbutton
+	setevent EVENT_ENTERED_JOHTO_TW
+	setscene SCENE_NEWBARKTOWN_NOOP
+	playsound SFX_LEVEL_UP
+	writetext NewBarkTownJohtoCardText
+	waitsfx
+	waitbutton
+	closetext
+	end
+
+NewBarkTownKrisHouseDoor:
+	jumptext NewBarkTownKrisHouseDoorText
+
 NewBarkTown_TeacherStopsYouScene1:
 	playmusic MUSIC_MOM
 	turnobject NEWBARKTOWN_TEACHER, LEFT
@@ -137,6 +181,126 @@ NewBarkTownElmsLabSign:
 NewBarkTownElmsHouseSign:
 	jumptext NewBarkTownElmsHouseSignText
 
+NewBarkTownTeacherToRow6Movement:
+	step UP
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step UP
+	step_end
+
+NewBarkTownTeacherBackFromRow6Movement:
+	step DOWN
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step DOWN
+	step_end
+
+NewBarkTownTeacherToRow7Movement:
+	step UP
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step_end
+
+NewBarkTownTeacherBackFromRow7Movement:
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step DOWN
+	step_end
+
+NewBarkTownTeacherToRow8Movement:
+	step UP
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step DOWN
+	step_end
+
+NewBarkTownTeacherBackFromRow8Movement:
+	step UP
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step DOWN
+	step_end
+
+NewBarkTownTeacherToRow9Movement:
+	step UP
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step DOWN
+	step DOWN
+	step_end
+
+NewBarkTownTeacherBackFromRow9Movement:
+	step UP
+	step UP
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step DOWN
+	step_end
+
 NewBarkTown_TeacherRunsToYouMovement1:
 	step LEFT
 	step LEFT
@@ -186,97 +350,112 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step RIGHT
 	step_end
 
-Text_GearIsImpressive:
-	text "Wow, your #GEAR"
-	line "is impressive!"
+NewBarkTownWelcomeText:
+	text "哎呀！"
+	line "你是從關都"
+	cont "過來的訓練家吧？"
+	para "恭喜你！"
+	line "你已經踏上城都"
+	cont "地區的第一步了！"
+	para "這裡是若葉鎮，"
+	line "一個吹著"
+	cont "新開始之風的城鎮。"
+	para "空木博士的研究所"
+	line "就在城鎮的北邊。"
+	para "大木博士好像"
+	line "有跟他聯絡過，"
+	cont "他一直在等你喔！"
+	done
 
-	para "Did your mom get"
-	line "it for you?"
+NewBarkTownJohtoCardText:
+	text "<PLAYER>的訓練家"
+	line "卡片換成了"
+	cont "城都的樣式！"
+	done
+
+NewBarkTownKrisHouseDoorText:
+	text "門上了鎖。"
+	para "克莉絲好像"
+	line "出門旅行了。"
+	done
+
+Text_GearIsImpressive:
+	text "空木博士的研究所"
+	line "就在北邊喔。"
+	para "聽說他是研究"
+	line "寶可夢進化的"
+	cont "專家呢！"
 	done
 
 Text_WaitPlayer:
-	text "Wait, <PLAY_G>!"
+	text "等一下，<PLAY_G>！"
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "What do you think"
-	line "you're doing?"
+	text "你想做什麼？"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "It's dangerous to"
-	line "go out without a"
-	cont "#MON!"
-
-	para "Wild #MON"
-	line "jump out of the"
-
-	para "grass on the way"
-	line "to the next town."
+	text "沒有帶寶可夢"
+	line "就出門很危險！"
+	para "在前往下一個城鎮"
+	line "的路上，"
+	cont "野生寶可夢會從"
+	cont "草叢裡跳出來。"
 	done
 
 Text_YourMonIsAdorable:
-	text "Oh! Your #MON"
-	line "is adorable!"
-	cont "I wish I had one!"
+	text "哇！你的寶可夢"
+	line "好可愛！"
+	cont "真希望我也有一隻！"
 	done
 
 Text_TellMomIfLeaving:
-	text "Hi, <PLAY_G>!"
-	line "Leaving again?"
-
-	para "You should tell"
-	line "your mom if you"
-	cont "are leaving."
+	text "嗨，<PLAY_G>！"
+	line "又要出發了嗎？"
+	para "路上小心喔！"
 	done
 
 Text_CallMomOnGear:
-	text "Call your mom on"
-	line "your #GEAR to"
-
-	para "let her know how"
-	line "you're doing."
+	text "記得用寶可夢裝置"
+	line "打電話給空木博士，"
+	cont "告訴他你的近況喔。"
 	done
 
 Text_ElmDiscoveredNewMon:
-	text "Yo, <PLAYER>!"
-
-	para "I hear PROF.ELM"
-	line "discovered some"
-	cont "new #MON."
+	text "喲，<PLAYER>！"
+	para "聽說空木博士"
+	line "發現了一些"
+	cont "新的寶可夢喔。"
 	done
 
 NewBarkTownRivalText1:
 	text "<……>"
-
-	para "So this is the"
-	line "famous ELM #MON"
-	cont "LAB…"
+	para "這裡就是有名的"
+	line "空木寶可夢研究所"
+	cont "啊……"
 	done
 
 NewBarkTownRivalText2:
-	text "…What are you"
-	line "staring at?"
+	text "……你在看什麼？"
 	done
 
 NewBarkTownSignText:
-	text "NEW BARK TOWN"
-
-	para "The Town Where the"
-	line "Winds of a New"
-	cont "Beginning Blow"
+	text "若葉鎮"
+	para "吹著新開始之風"
+	line "的城鎮"
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "<PLAYER>'s House"
+	text "克莉絲的家"
 	done
 
 NewBarkTownElmsLabSignText:
-	text "ELM #MON LAB"
+	text "空木寶可夢研究所"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "ELM'S HOUSE"
+	text "空木博士的家"
 	done
 
 NewBarkTown_MapEvents:
@@ -284,19 +463,23 @@ NewBarkTown_MapEvents:
 
 	def_warp_events
 	warp_event  6,  3, ELMS_LAB, 1
-	warp_event 13,  5, PLAYERS_HOUSE_1F, 1
+	warp_event 13,  4, PLAYERS_HOUSE_1F, 1 ; Kanto TW: Kris's house is locked (warp moved into the wall)
 	warp_event  3, 11, PLAYERS_NEIGHBORS_HOUSE, 1
 	warp_event 11, 13, ELMS_HOUSE, 1
 
 	def_coord_events
-	coord_event  1,  8, SCENE_NEWBARKTOWN_TEACHER_STOPS_YOU, NewBarkTown_TeacherStopsYouScene1
-	coord_event  1,  9, SCENE_NEWBARKTOWN_TEACHER_STOPS_YOU, NewBarkTown_TeacherStopsYouScene2
+	; Kanto TW: the round-2 player arrives with a team by sea from Route 27 (east)
+	coord_event 17,  6, SCENE_NEWBARKTOWN_TEACHER_STOPS_YOU, NewBarkTownWelcomeRow6Scene
+	coord_event 17,  7, SCENE_NEWBARKTOWN_TEACHER_STOPS_YOU, NewBarkTownWelcomeRow7Scene
+	coord_event 17,  8, SCENE_NEWBARKTOWN_TEACHER_STOPS_YOU, NewBarkTownWelcomeRow8Scene
+	coord_event 17,  9, SCENE_NEWBARKTOWN_TEACHER_STOPS_YOU, NewBarkTownWelcomeRow9Scene
 
 	def_bg_events
 	bg_event  8,  8, BGEVENT_READ, NewBarkTownSign
 	bg_event 11,  5, BGEVENT_READ, NewBarkTownPlayersHouseSign
 	bg_event  3,  3, BGEVENT_READ, NewBarkTownElmsLabSign
 	bg_event  9, 13, BGEVENT_READ, NewBarkTownElmsHouseSign
+	bg_event 13,  5, BGEVENT_UP, NewBarkTownKrisHouseDoor
 
 	def_object_events
 	object_event  6,  8, SPRITE_TEACHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, NewBarkTownTeacherScript, -1

@@ -253,6 +253,18 @@ ElmDirectionsScript:
 	opentext
 	writetext ElmDirectionsText1
 	waitbutton
+	; Kanto TW (round 2): no mom in this story; Elm hands over the #GEAR that Oak asked for
+	checkflag ENGINE_POKEGEAR
+	iftrue .HasPokegear
+	writetext ElmText_PokegearFromOak
+	promptbutton
+	getstring STRING_BUFFER_4, ElmsLabPokegearName
+	scall ElmsLabReceiveItemStd
+	setflag ENGINE_POKEGEAR
+	setflag ENGINE_PHONE_CARD
+	writetext ElmText_PokegearPhone
+	waitbutton
+.HasPokegear:
 	closetext
 	addcellnum PHONE_ELM
 	opentext
@@ -275,6 +287,13 @@ ElmDirectionsScript:
 	setevent EVENT_RIVAL_CHERRYGROVE_CITY
 	setscene SCENE_ELMSLAB_AIDE_GIVES_POTION
 	setmapscene NEW_BARK_TOWN, SCENE_NEWBARKTOWN_NOOP
+	end
+
+ElmsLabPokegearName:
+	db "寶可夢裝置@"
+
+ElmsLabReceiveItemStd:
+	jumpstd ReceiveItemScript
 	end
 
 ElmDescribesMrPokemonScript:
@@ -555,7 +574,7 @@ CopScript:
 	opentext
 	writetext ElmsLabOfficerText1
 	promptbutton
-	special NameRival
+	; Kanto TW: wRivalName stays the Kanto rival; the Johto rival is always 阿銀
 	writetext ElmsLabOfficerText2
 	waitbutton
 	closetext
@@ -724,648 +743,523 @@ AfterChikoritaMovement:
 	step_end
 
 ElmText_Intro:
-	text "ELM: <PLAY_G>!"
-	line "There you are!"
+	text "空木：<PLAY_G>！"
+	line "你終於來了！"
+	para "大木博士跟我說過"
+	line "你的事了。"
+	cont "關都的冠軍，"
+	cont "真是了不起！"
+	para "其實我有件事"
+	line "想拜託你。"
+	para "我現在正在進行"
+	line "新的寶可夢研究，"
+	cont "不知道你"
+	cont "願不願意幫忙？"
+	para "是這樣的……"
+	para "我正在寫一篇"
+	line "要在研討會上"
+	cont "發表的論文。"
+	para "可是有些地方"
+	line "我還不是"
+	cont "很明白。"
+	para "所以！"
+	para "我想請你培育"
+	line "一隻我最近"
+	cont "捕捉到的寶可夢。"
+	done
 
-	para "I needed to ask"
-	line "you a favor."
+ElmText_PokegearFromOak:
+	text "對了，大木博士"
+	line "也託我把這個"
+	cont "交給你。"
+	para "在城都旅行的話，"
+	line "一定用得到！"
+	done
 
-	para "I'm conducting new"
-	line "#MON research"
-
-	para "right now. I was"
-	line "wondering if you"
-
-	para "could help me with"
-	line "it, <PLAY_G>."
-
-	para "You see…"
-
-	para "I'm writing a"
-	line "paper that I want"
-
-	para "to present at a"
-	line "conference."
-
-	para "But there are some"
-	line "things I don't"
-
-	para "quite understand"
-	line "yet."
-
-	para "So!"
-
-	para "I'd like you to"
-	line "raise a #MON"
-
-	para "that I recently"
-	line "caught."
+ElmText_PokegearPhone:
+	text "寶可夢裝置"
+	line "也能當電話用。"
+	para "打開寶可夢裝置，"
+	line "選擇電話的圖示"
+	cont "就可以了。"
 	done
 
 ElmText_Accepted:
-	text "Thanks, <PLAY_G>!"
-
-	para "You're a great"
-	line "help!"
+	text "謝謝你，<PLAY_G>！"
+	para "你真是幫了"
+	line "大忙了！"
 	done
 
 ElmText_Refused:
-	text "But… Please, I"
-	line "need your help!"
+	text "可是……"
+	line "拜託你，"
+	cont "我需要你的幫忙！"
 	done
 
 ElmText_ResearchAmbitions:
-	text "When I announce my"
-	line "findings, I'm sure"
-
-	para "we'll delve a bit"
-	line "deeper into the"
-
-	para "many mysteries of"
-	line "#MON."
-
-	para "You can count on"
-	line "it!"
+	text "等我發表研究成果，"
+	line "一定能讓大家"
+	cont "更深入了解"
+	cont "寶可夢的許多謎團。"
+	para "你就拭目以待吧！"
 	done
 
 ElmText_GotAnEmail:
-	text "Oh, hey! I got an"
-	line "e-mail!"
-
+	text "哦，嘿！"
+	line "我收到電子郵件了！"
 	para "<……><……><……>"
-	line "Hm… Uh-huh…"
-
-	para "Okay…"
+	line "嗯……嗯嗯……"
+	para "好……"
 	done
 
 ElmText_MissionFromMrPokemon:
-	text "Hey, listen."
-
-	para "I have an acquain-"
-	line "tance called MR."
-	cont "#MON."
-
-	para "He keeps finding"
-	line "weird things and"
-
-	para "raving about his"
-	line "discoveries."
-
-	para "Anyway, I just got"
-	line "an e-mail from him"
-
-	para "saying that this"
-	line "time it's real."
-
-	para "It is intriguing,"
-	line "but we're busy"
-
-	para "with our #MON"
-	line "research…"
-
-	para "Wait!"
-
-	para "I know!"
-
-	para "<PLAY_G>, can you"
-	line "go in our place?"
+	text "嘿，聽我說。"
+	para "我有個朋友"
+	line "叫寶可夢爺爺。"
+	para "他老是發現一些"
+	line "奇怪的東西，"
+	cont "然後大肆宣揚。"
+	para "總之，他剛剛"
+	line "寄信來說"
+	cont "這次是真的。"
+	para "雖然很有意思，"
+	line "可是我們正忙著"
+	cont "寶可夢的研究……"
+	para "等等！"
+	para "有了！"
+	para "<PLAY_G>，"
+	line "你能代替我們"
+	cont "去一趟嗎？"
 	done
 
 ElmText_ChooseAPokemon:
-	text "I want you to"
-	line "raise one of the"
-
-	para "#MON contained"
-	line "in these BALLS."
-
-	para "You'll be that"
-	line "#MON's first"
-	cont "partner, <PLAY_G>!"
-
-	para "Go on. Pick one!"
+	text "我想請你從這些"
+	line "精靈球裡的寶可夢"
+	cont "之中選一隻來培育。"
+	para "你會成為那隻"
+	line "寶可夢的第一個"
+	cont "夥伴，<PLAY_G>！"
+	para "來吧，選一隻！"
 	done
 
 ElmText_LetYourMonBattleIt:
-	text "If a wild #MON"
-	line "appears, let your"
-	cont "#MON battle it!"
+	text "如果遇到"
+	line "野生寶可夢，"
+	cont "就讓你的寶可夢"
+	cont "去對戰吧！"
 	done
 
 LabWhereGoingText:
-	text "ELM: Wait! Where"
-	line "are you going?"
+	text "空木：等一下！"
+	line "你要去哪裡？"
 	done
 
 TakeCyndaquilText:
-	text "ELM: You'll take"
-	line "CYNDAQUIL, the"
-	cont "fire #MON?"
+	text "空木：你要選"
+	line "火屬性的寶可夢"
+	cont "火球鼠嗎？"
 	done
 
 TakeTotodileText:
-	text "ELM: Do you want"
-	line "TOTODILE, the"
-	cont "water #MON?"
+	text "空木：你想要"
+	line "水屬性的寶可夢"
+	cont "小鋸鱷嗎？"
 	done
 
 TakeChikoritaText:
-	text "ELM: So, you like"
-	line "CHIKORITA, the"
-	cont "grass #MON?"
+	text "空木：你喜歡"
+	line "草屬性的寶可夢"
+	cont "菊草葉嗎？"
 	done
 
 DidntChooseStarterText:
-	text "ELM: Think it over"
-	line "carefully."
-
-	para "Your partner is"
-	line "important."
+	text "空木：好好考慮"
+	line "清楚吧。"
+	para "夥伴可是很重要的。"
 	done
 
 ChoseStarterText:
-	text "ELM: I think"
-	line "that's a great"
-	cont "#MON too!"
+	text "空木：我也覺得"
+	line "那是很棒的寶可夢！"
 	done
 
 ReceivedStarterText:
-	text "<PLAYER> received"
+	text "<PLAYER>得到了"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 ElmDirectionsText1:
-	text "MR.#MON lives a"
-	line "little bit beyond"
-
-	para "CHERRYGROVE, the"
-	line "next city over."
-
-	para "It's almost a"
-	line "direct route"
-
-	para "there, so you"
-	line "can't miss it."
-
-	para "But just in case,"
-	line "here's my phone"
-
-	para "number. Call me if"
-	line "anything comes up!"
+	text "寶可夢爺爺"
+	line "住在隔壁城市"
+	cont "吉花市再過去"
+	cont "一點的地方。"
+	para "幾乎是一路"
+	line "直走就到了，"
+	cont "你不會錯過的。"
+	para "不過為了以防萬一，"
+	line "我把我的電話號碼"
+	cont "給你。"
+	cont "有什麼事就"
+	cont "打給我吧！"
 	done
 
 ElmDirectionsText2:
-	text "If your #MON is"
-	line "hurt, you should"
-
-	para "heal it with this"
-	line "machine."
-
-	para "Feel free to use"
-	line "it anytime."
+	text "如果你的寶可夢"
+	line "受傷了，就用這台"
+	cont "機器治療吧。"
+	para "隨時都可以"
+	line "使用喔。"
 	done
 
 ElmDirectionsText3:
-	text "<PLAY_G>, I'm"
-	line "counting on you!"
+	text "<PLAY_G>，"
+	line "就拜託你了！"
 	done
 
 GotElmsNumberText:
-	text "<PLAYER> got ELM's"
-	line "phone number."
+	text "<PLAYER>登記了"
+	line "空木博士的"
+	cont "電話號碼。"
 	done
 
 ElmDescribesMrPokemonText:
-	text "MR.#MON goes"
-	line "everywhere and"
-	cont "finds rarities."
-
-	para "Too bad they're"
-	line "just rare and"
-	cont "not very useful…"
+	text "寶可夢爺爺到處跑，"
+	line "找到很多稀奇的東西"
+	cont "。"
+	para "可惜那些東西"
+	line "只是稀奇，"
+	cont "不太有用……"
 	done
 
 ElmPokeBallText:
-	text "It contains a"
-	line "#MON caught by"
-	cont "PROF.ELM."
+	text "裡面裝著空木博士"
+	line "捕捉到的寶可夢。"
 	done
 
 ElmsLabHealingMachineText1:
-	text "I wonder what this"
-	line "does?"
+	text "這是做什麼用的呢？"
 	done
 
 ElmsLabHealingMachineText2:
-	text "Would you like to"
-	line "heal your #MON?"
+	text "要治療你的"
+	line "寶可夢嗎？"
 	done
 
 ElmAfterTheftText1:
-	text "ELM: <PLAY_G>, this"
-	line "is terrible…"
-
-	para "Oh, yes, what was"
-	line "MR.#MON's big"
-	cont "discovery?"
+	text "空木：<PLAY_G>，"
+	line "大事不好了……"
+	para "喔，對了，寶可夢"
+	line "爺爺的大發現"
+	cont "是什麼呢？"
 	done
 
 ElmAfterTheftText2:
-	text "<PLAYER> handed"
-	line "the MYSTERY EGG to"
-	cont "PROF.ELM."
+	text "<PLAYER>把神秘蛋"
+	line "交給了空木博士。"
 	done
 
 ElmAfterTheftText3:
-	text "ELM: This?"
+	text "空木：這個？"
 	done
 
 ElmAfterTheftText4:
-	text "But… Is it a"
-	line "#MON EGG?"
-
-	para "If it is, it is a"
-	line "great discovery!"
+	text "不過……"
+	line "這是寶可夢的蛋嗎？"
+	para "如果是的話，"
+	line "那可是個"
+	cont "大發現啊！"
 	done
 
 ElmAfterTheftText5:
-	text "ELM: What?!?"
-
-	para "PROF.OAK gave you"
-	line "a #DEX?"
-
-	para "<PLAY_G>, is that"
-	line "true? Th-that's"
-	cont "incredible!"
-
-	para "He is superb at"
-	line "seeing the poten-"
-	cont "tial of people as"
-	cont "trainers."
-
-	para "Wow, <PLAY_G>. You"
-	line "may have what it"
-
-	para "takes to become"
-	line "the CHAMPION."
-
-	para "You seem to be"
-	line "getting on great"
-	cont "with #MON too."
-
-	para "You should take"
-	line "the #MON GYM"
-	cont "challenge."
-
-	para "The closest GYM"
-	line "would be the one"
-	cont "in VIOLET CITY."
+	text "空木：什麼？！"
+	para "大木博士幫你把"
+	line "寶可夢圖鑑"
+	cont "升級了？"
+	para "<PLAY_G>，"
+	line "是真的嗎？"
+	cont "太、太厲害了！"
+	para "他看人的眼光"
+	line "一向很準。"
+	para "不愧是關都的冠軍。"
+	para "你和寶可夢"
+	line "也相處得很好呢。"
+	para "要不要也挑戰"
+	line "城都的寶可夢道館？"
+	para "最近的道館"
+	line "在桔梗市。"
 	done
 
 ElmAfterTheftText6:
-	text "…<PLAY_G>. The"
-	line "road to the"
-
-	para "championship will"
-	line "be a long one."
-
-	para "Before you leave,"
-	line "make sure that you"
-	cont "talk to your mom."
+	text "……<PLAY_G>。"
+	para "城都冠軍之路"
+	line "也會是一段"
+	cont "漫長的旅程。"
+	para "出發前好好"
+	line "做準備吧。"
 	done
 
 ElmStudyingEggText:
-	text "ELM: Don't give"
-	line "up! I'll call if"
-
-	para "I learn anything"
-	line "about that EGG!"
+	text "空木：別放棄！"
+	line "我一查到那顆蛋"
+	cont "的事就打給你！"
 	done
 
 ElmAideHasEggText:
-	text "ELM: <PLAY_G>?"
-	line "Didn't you meet my"
-	cont "assistant?"
-
-	para "He should have met"
-	line "you with the EGG"
-
-	para "at VIOLET CITY's"
-	line "#MON CENTER."
-
-	para "You must have just"
-	line "missed him. Try to"
-	cont "catch him there."
+	text "空木：<PLAY_G>？"
+	line "你沒遇到"
+	cont "我的助手嗎？"
+	para "他應該帶著蛋"
+	line "在桔梗市的"
+	cont "寶可夢中心"
+	cont "等你才對。"
+	para "你們大概"
+	line "剛好錯過了。"
+	cont "去那裡找他吧。"
 	done
 
 ElmWaitingEggHatchText:
-	text "ELM: Hey, has that"
-	line "EGG changed any?"
+	text "空木：嘿，那顆蛋"
+	line "有沒有什麼變化？"
 	done
 
 ElmThoughtEggHatchedText:
-	text "<PLAY_G>? I thought"
-	line "the EGG hatched."
-
-	para "Where is the"
-	line "#MON?"
+	text "<PLAY_G>？"
+	line "我以為蛋已經"
+	cont "孵化了。"
+	para "寶可夢在哪裡呢？"
 	done
 
 ShowElmTogepiText1:
-	text "ELM: <PLAY_G>, you"
-	line "look great!"
+	text "空木：<PLAY_G>，"
+	line "你看起來很有精神！"
 	done
 
 ShowElmTogepiText2:
-	text "What?"
-	line "That #MON!?!"
+	text "什麼？"
+	line "那隻寶可夢？！"
 	done
 
 ShowElmTogepiText3:
-	text "The EGG hatched!"
-	line "So, #MON are"
-	cont "born from EGGS…"
-
-	para "No, perhaps not"
-	line "all #MON are."
-
-	para "Wow, there's still"
-	line "a lot of research"
-	cont "to be done."
+	text "蛋孵化了！"
+	line "原來寶可夢"
+	cont "是從蛋裡出生的……"
+	para "不，或許不是"
+	line "所有寶可夢都這樣。"
+	para "哇，還有好多"
+	line "需要研究的事呢。"
 	done
 
 ElmGiveEverstoneText1:
-	text "Thanks, <PLAY_G>!"
-	line "You're helping"
-
-	para "unravel #MON"
-	line "mysteries for us!"
-
-	para "I want you to have"
-	line "this as a token of"
-	cont "our appreciation."
+	text "謝謝你，<PLAY_G>！"
+	line "多虧了你，"
+	cont "寶可夢的謎團"
+	cont "又解開了一些！"
+	para "這個送你，"
+	line "當作我們的謝禮。"
 	done
 
 ElmGiveEverstoneText2:
-	text "That's an"
-	line "EVERSTONE."
-
-	para "Some species of"
-	line "#MON evolve"
-
-	para "when they grow to"
-	line "certain levels."
-
-	para "A #MON holding"
-	line "the EVERSTONE"
-	cont "won't evolve."
-
-	para "Give it to a #-"
-	line "MON you don't want"
-	cont "to evolve."
+	text "那是不變之石。"
+	para "有些寶可夢"
+	line "成長到一定等級"
+	cont "就會進化。"
+	para "攜帶不變之石的"
+	line "寶可夢不會進化。"
+	para "就給你不想讓牠"
+	line "進化的寶可夢"
+	cont "攜帶吧。"
 	done
 
 ElmText_CallYou:
-	text "ELM: <PLAY_G>, I'll"
-	line "call you if any-"
-	cont "thing comes up."
+	text "空木：<PLAY_G>，"
+	line "有什麼事的話"
+	cont "我會打給你。"
 	done
 
 AideText_AfterTheft:
-	text "…sigh… That"
-	line "stolen #MON."
-
-	para "I wonder how it's"
-	line "doing."
-
-	para "They say a #MON"
-	line "raised by a bad"
-
-	para "person turns bad"
-	line "itself."
+	text "……唉……"
+	line "那隻被偷走的"
+	cont "寶可夢……"
+	para "不知道牠"
+	line "現在怎麼樣了。"
+	para "聽說被壞人養大的"
+	line "寶可夢也會變壞。"
 	done
 
 ElmGiveMasterBallText1:
-	text "ELM: Hi, <PLAY_G>!"
-	line "Thanks to you, my"
-
-	para "research is going"
-	line "great!"
-
-	para "Take this as a"
-	line "token of my"
-	cont "appreciation."
+	text "空木：嗨，<PLAY_G>"
+	line "！"
+	cont "多虧了你，我的"
+	cont "研究進行得很順利！"
+	para "這個送你，"
+	line "當作我的謝禮。"
 	done
 
 ElmGiveMasterBallText2:
-	text "The MASTER BALL is"
-	line "the best!"
-
-	para "It's the ultimate"
-	line "BALL! It'll catch"
-
-	para "any #MON with-"
-	line "out fail."
-
-	para "It's given only to"
-	line "recognized #MON"
-	cont "researchers."
-
-	para "I think you can"
-	line "make much better"
-
-	para "use of it than I"
-	line "can, <PLAY_G>!"
+	text "大師球是"
+	line "最棒的球！"
+	para "是終極的球！"
+	line "不管什麼寶可夢"
+	cont "都一定抓得到。"
+	para "只有受到認可的"
+	line "寶可夢研究者"
+	cont "才能拿到。"
+	para "我想你一定比我"
+	line "更能善用它，"
+	cont "<PLAY_G>！"
 	done
 
 ElmGiveTicketText1:
-	text "ELM: <PLAY_G>!"
-	line "There you are!"
-
-	para "I called because I"
-	line "have something for"
-	cont "you."
-
-	para "See? It's an"
-	line "S.S.TICKET."
-
-	para "Now you can catch"
-	line "#MON in KANTO."
+	text "空木：<PLAY_G>！"
+	line "你來了！"
+	para "我打電話給你，"
+	line "是因為有東西"
+	cont "要給你。"
+	para "你看！"
+	line "是船票。"
+	para "這樣你就能"
+	line "搭船回關都了。"
 	done
 
 ElmGiveTicketText2:
-	text "The ship departs"
-	line "from OLIVINE CITY."
-
-	para "But you knew that"
-	line "already, <PLAY_G>."
-
-	para "After all, you've"
-	line "traveled all over"
-	cont "with your #MON."
-
-	para "Give my regards to"
-	line "PROF.OAK in KANTO!"
+	text "船從淺蔥市出發。"
+	para "不過你應該"
+	line "早就知道了吧，"
+	cont "<PLAY_G>。"
+	para "畢竟你已經帶著"
+	line "寶可夢走遍了"
+	cont "各地。"
+	para "幫我向關都的"
+	line "大木博士問好！"
 	done
 
 ElmsLabMonEggText: ; unreferenced
-	text "It's the #MON"
-	line "EGG being studied"
-	cont "by PROF.ELM."
+	text "這是空木博士"
+	line "正在研究的"
+	cont "寶可夢蛋。"
 	done
 
 AideText_GiveYouPotion:
-	text "<PLAY_G>, I want"
-	line "you to have this"
-	cont "for your errand."
+	text "<PLAY_G>，"
+	line "這個給你，"
+	cont "跑腿時用吧。"
 	done
 
 AideText_AlwaysBusy:
-	text "There are only two"
-	line "of us, so we're"
-	cont "always busy."
+	text "這裡只有我們兩個，"
+	line "所以總是很忙。"
 	done
 
 AideText_TheftTestimony:
-	text "There was a loud"
-	line "noise outside…"
-
-	para "When we went to"
-	line "look, someone"
-	cont "stole a #MON."
-
-	para "It's unbelievable"
-	line "that anyone would"
-	cont "do that!"
-
-	para "…sigh… That"
-	line "stolen #MON."
-
-	para "I wonder how it's"
-	line "doing."
-
-	para "They say a #MON"
-	line "raised by a bad"
-
-	para "person turns bad"
-	line "itself."
+	text "外面突然傳來"
+	line "很大的聲響……"
+	para "我們去看的時候，"
+	line "有人偷走了"
+	cont "一隻寶可夢。"
+	para "真不敢相信"
+	line "會有人做這種事！"
+	para "……唉……"
+	line "那隻被偷走的"
+	cont "寶可夢……"
+	para "不知道牠"
+	line "現在怎麼樣了。"
+	para "聽說被壞人養大的"
+	line "寶可夢也會變壞。"
 	done
 
 AideText_GiveYouBalls:
-	text "<PLAY_G>!"
-
-	para "Use these on your"
-	line "#DEX quest!"
+	text "<PLAY_G>！"
+	para "收集城都的圖鑑時"
+	line "用這些吧！"
 	done
 
 AideText_ExplainBalls:
-	text "To add to your"
-	line "#DEX, you have"
-	cont "to catch #MON."
-
-	para "Throw # BALLS"
-	line "at wild #MON"
-	cont "to get them."
+	text "要增加圖鑑的資料，"
+	line "就得捕捉寶可夢。"
+	para "對野生寶可夢"
+	line "丟精靈球"
+	cont "就能抓到牠們。"
 	done
 
 ElmsLabOfficerText1:
-	text "I heard a #MON"
-	line "was stolen here…"
-
-	para "I was just getting"
-	line "some information"
-	cont "from PROF.ELM."
-
-	para "Apparently, it was"
-	line "a young male with"
-	cont "long, red hair…"
-
-	para "What?"
-
-	para "You battled a"
-	line "trainer like that?"
-
-	para "Did you happen to"
-	line "get his name?"
+	text "我聽說這裡有"
+	line "寶可夢被偷了……"
+	para "我剛向空木博士"
+	line "問了一些情況。"
+	para "聽說犯人是個"
+	line "留著紅色長髮的"
+	cont "少年……"
+	para "什麼？"
+	para "你跟那樣的"
+	line "訓練家對戰過？"
+	para "你知道他的"
+	line "名字嗎？"
 	done
 
 ElmsLabOfficerText2:
-	text "OK! So <RIVAL>"
-	line "was his name."
-
-	para "Thanks for helping"
-	line "my investigation!"
+	text "……阿銀？"
+	para "好，我記下了！"
+	line "他叫阿銀啊。"
+	para "謝謝你協助調查！"
 	done
 
 ElmsLabWindowText1:
-	text "The window's open."
-
-	para "A pleasant breeze"
-	line "is blowing in."
+	text "窗戶開著。"
+	para "舒服的微風"
+	line "吹了進來。"
 	done
 
 ElmsLabWindowText2:
-	text "He broke in"
-	line "through here!"
+	text "他是從這裡"
+	line "闖進來的！"
 	done
 
 ElmsLabTravelTip1Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 1:"
-
-	para "Press START to"
-	line "open the MENU."
+	text "<PLAYER>打開了一本"
+	line "書。"
+	para "旅行小祕訣1："
+	para "按ＳＴＡＲＴ鍵"
+	line "可以打開選單。"
 	done
 
 ElmsLabTravelTip2Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 2:"
-
-	para "Record your trip"
-	line "with SAVE!"
+	text "<PLAYER>打開了一本"
+	line "書。"
+	para "旅行小祕訣2："
+	para "用記錄功能"
+	line "保存你的旅程！"
 	done
 
 ElmsLabTravelTip3Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 3:"
-
-	para "Open your PACK and"
-	line "press SELECT to"
-	cont "move items."
+	text "<PLAYER>打開了一本"
+	line "書。"
+	para "旅行小祕訣3："
+	para "打開背包後"
+	line "按ＳＥＬＥＣＴ鍵"
+	cont "可以移動道具。"
 	done
 
 ElmsLabTravelTip4Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 4:"
-
-	para "Check your #MON"
-	line "moves. Press the"
-
-	para "A Button to switch"
-	line "moves."
+	text "<PLAYER>打開了一本"
+	line "書。"
+	para "旅行小祕訣4："
+	para "查看寶可夢的招式。"
+	line "按Ａ鍵可以"
+	cont "調換招式順序。"
 	done
 
 ElmsLabTrashcanText:
-	text "The wrapper from"
-	line "the snack PROF.ELM"
-	cont "ate is in there…"
+	text "裡面有空木博士"
+	line "吃完的零食包裝……"
 	done
 
 ElmsLabPCText:
-	text "OBSERVATIONS ON"
-	line "#MON EVOLUTION"
-
-	para "…It says on the"
-	line "screen…"
+	text "關於寶可夢進化的"
+	line "觀察報告"
+	para "……螢幕上"
+	line "這麼寫著……"
 	done
 
 ElmsLab_MapEvents:

@@ -29,6 +29,12 @@ TrainerPicnickerErin1:
 	loadvar VAR_CALLERID, PHONE_PICNICKER_ERIN
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext PicnickerErinAfterBattleText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_ERIN_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_PICNICKER_ERIN

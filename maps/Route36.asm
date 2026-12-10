@@ -171,6 +171,12 @@ TrainerSchoolboyAlan1:
 	loadvar VAR_CALLERID, PHONE_SCHOOLBOY_ALAN
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext SchoolboyAlanBooksText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_ALAN_READY_FOR_REMATCH
 	iftrue .ChooseRematch
 	checkflag ENGINE_ALAN_HAS_FIRE_STONE

@@ -29,6 +29,12 @@ TrainerBugCatcherWade1:
 	loadvar VAR_CALLERID, PHONE_BUG_CATCHER_WADE
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext BugCatcherWade1AfterText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_WADE_READY_FOR_REMATCH
 	iftrue .WadeRematch
 	checkflag ENGINE_WADE_HAS_ITEM

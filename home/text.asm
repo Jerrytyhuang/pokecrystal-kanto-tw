@@ -386,8 +386,9 @@ PlaceEnemysName::
 	jr PlaceCommandCharacter
 
 .rival
-	ld de, wRivalName
+	ld de, wOTClassName ; Kanto TW: GetOTName put the right rival's name here
 	jr PlaceCommandCharacter
+
 
 .linkbattle
 	ld de, wOTClassName

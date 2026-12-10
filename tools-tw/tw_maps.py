@@ -18,7 +18,7 @@ from gen1_src import wrap  # noqa: E402
 
 TEXT_CMDS = ("text", "line", "cont", "para", "next")
 END_CMDS = ("done", "prompt", "text_end", "text_promptbutton", "text_waitbutton")
-BLOCK_RE = re.compile(r"(?m)^(\w+):\n((?:\t(?:text|line|cont|para|next|text_ram|text_decimal|text_start|text_promptbutton|text_waitbutton|text_end|done|prompt|text_asm|sound_\w+|text_pause|text_dots|text_today|text_low|text_bcd|text_move|text_box|text_buffer|text_scroll|text_far)\b[^\n]*\n|\n(?=\t))+)")
+BLOCK_RE = re.compile(r"(?m)^(\.?\w+):(?:[ \t]*;[^\n]*)?\n((?:\t(?:text|line|cont|para|next|text_ram|text_decimal|text_start|text_promptbutton|text_waitbutton|text_end|done|prompt|text_asm|sound_\w+|text_pause|text_dots|text_today|text_low|text_bcd|text_move|text_box|text_buffer|text_scroll|text_far)\b[^\n]*\n|\n(?=\t))+)")
 
 
 def blocks(s):
@@ -46,32 +46,40 @@ def english_of(body):
 
 
 def render(zh, term):
-    lines, first = [], True
-    for pi, par in enumerate(zh.split("|")):
+    """`|` paragraphs; {cmd args} anywhere: before = its own asm line(s); mid-paragraph
+    the text so far is closed with "@" and the rest continues with `text`."""
+    lines = []
+    first = True
+    for par in zh.split("|"):
         par = par.strip()
-        pre, post = [], []
-        while par.startswith("{"):
-            j = par.index("}"); pre.append(par[1:j]); par = par[j + 1:].strip()
-        tail = re.search(r"((?:\{[^}]*\})+)$", par)
-        if tail:
-            post = re.findall(r"\{([^}]*)\}", tail.group(1)); par = par[:tail.start()].strip()
-        if pre:
-            assert first, "inline commands only at the very start"
-        for c in pre:
-            lines.append(c)
-        wl = wrap(par) if par else []
-        for li, l in enumerate(wl):
-            if li == 0:
-                kw = "text" if first else "para"
-            else:
-                kw = "line" if li == 1 else "cont"
-            lines.append(f'{kw} "{l}"')
+        segs = re.split(r"(\{[^}]*\})", par)
+        kw_next = "text" if first else "para"
+        li = 0
+        brk = False
+        for seg in segs:
+            if not seg:
+                continue
+            if seg.startswith("{"):
+                cmd = seg[1:-1].strip()
+                if brk:
+                    lines.append('line "@"' if li > 0 else f'{kw_next} "@"')
+                elif lines and lines[-1].endswith('"') and li > 0:
+                    lines[-1] = lines[-1][:-1] + '@"'
+                lines.append(cmd)
+                kw_next = "text"
+                li = -1          # continue the same visual line
+                continue
+            brk = seg.rstrip().endswith("/")
+            for l in wrap(seg.rstrip().rstrip("/")) if seg.strip().strip("/") else []:
+                if li == -1:
+                    kw = "text"
+                elif li == 0:
+                    kw = kw_next
+                else:
+                    kw = "line" if li == 1 else "cont"
+                lines.append(f'{kw} "{l}"')
+                li = 1 if li == -1 else li + 1
         first = False
-        for c in post:
-            lines.append(c)
-            lines.append("text_start")
-    if lines and lines[-1] == "text_start":
-        lines.pop()
     lines.append(term)
     return "".join("\t" + l + "\n" for l in lines)
 

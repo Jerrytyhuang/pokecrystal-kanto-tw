@@ -1,0 +1,18 @@
+# Kanto TW: Oak meets Red again and upgrades his Kanto #DEX for Johto.
+MrPokemonIntroText1 = 你好你好！/你一定就是/<PLAY_G>吧。|空木博士說過/你會來。
+MrPokemonIntroText2 = 這就是我想請/空木博士調查的/東西。
+MrPokemonsHouse_GotEggText = <PLAYER>得到了/神秘蛋。
+MrPokemonIntroText3 = 我認識一對經營/寶可夢培育屋的/夫婦。|那顆蛋/是他們給我的。|我很好奇，/就寫信給了/空木博士。|說到寶可夢的進化，/空木博士可是/權威呢。
+MrPokemonIntroText4 = 就連這位/大木博士/也認同這一點。
+MrPokemonIntroText5 = 如果我的推測/沒錯的話，/空木博士一定/會知道的。
+MrPokemonsHouse_MrPokemonHealText = 你要回空木博士/那裡嗎？|來，讓你的寶可夢/休息一下吧。
+MrPokemonText_ImDependingOnYou = 就拜託你了！
+MrPokemonText_AlwaysNewDiscoveries = 人生真是美好！/總是有新的發現！
+MrPokemonsHouse_OakText1 = 大木：哦！/<PLAY_G>！/你已經到城都了啊！|我來拜訪老朋友/寶可夢爺爺，|聽說你在幫空木/博士跑腿，/就在這裡等你。|喔！這是什麼？/稀有的寶可夢！|讓我看看……|嗯，原來如此！|我明白空木博士/為什麼要交給你/寶可夢去跑腿了。|對空木博士和我/這樣的研究者來說，/寶可夢是朋友。|他看出你一定會/用愛心照顧/寶可夢。|……對了！|<PLAY_G>，/把你的圖鑑/借我一下。|我幫你換成/最新的版本，/加入城都寶可夢的/資料。|這樣它就能/自動記錄你在城都/看到或捕捉到的/寶可夢了！
+MrPokemonsHouse_GetDexText = <PLAYER>的寶可夢/圖鑑升級了！
+MrPokemonsHouse_OakText2 = 去見識各種/寶可夢，/完成那本圖鑑吧！|不過我待太久了。|我得去滿金市/上我固定的/廣播節目。|<PLAY_G>，/就拜託你了！
+MrPokemonText_GimmeTheScale = 嗯？那片鱗片！/那是什麼？/紅色的暴鯉龍？|真稀有！/我、我想要……|<PLAY_G>，/你願意跟我/交換嗎？|我可以用大木博士/給我的學習裝置/跟你換。
+MrPokemonText_Disappointed = 真可惜。/那可是非常/稀有的東西。
+MrPokemonsHouse_ForeignMagazinesText = 塞滿了外國雜誌。|連標題都/看不懂……
+MrPokemonsHouse_BrokenComputerText = 一台很大的電腦。/嗯……壞掉了。
+MrPokemonsHouse_StrangeCoinsText = 一大堆奇怪的硬幣！|說不定是/外國的……

@@ -68,6 +68,7 @@ DEF KRIS EQU __trainer_class__
 	const RIVAL1_5_CHIKORITA
 	const RIVAL1_5_CYNDAQUIL
 	const RIVAL1_5_TOTODILE
+DEF NUM_CRYSTAL_RIVAL1 EQU const_value - 1 ; Kanto TW: Crystal's own rival fights (the rest are round 1)
 	const RIVAL1_EEVEE ; Kanto: Oak's Lab rival battle
 	; era1-gen begin
 	const RIVAL1_ROUTE22_G1

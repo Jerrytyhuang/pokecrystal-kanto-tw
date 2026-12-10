@@ -90,7 +90,7 @@ CherrygroveCityGuideGent:
 	end
 
 .mapcardname
-	db "MAP CARD@"
+	db "地圖卡@"
 
 .No:
 	writetext GuideGentNoText
@@ -334,214 +334,172 @@ CherrygroveCity_RivalExitsStageLeft:
 	step_end
 
 GuideGentIntroText:
-	text "You're a rookie"
-	line "trainer, aren't"
-	cont "you? I can tell!"
-
-	para "That's OK! Every-"
-	line "one is a rookie"
-	cont "at some point!"
-
-	para "If you'd like, I"
-	line "can teach you a"
-	cont "few things."
+	text "你是新來的"
+	line "訓練家吧？"
+	cont "我一看就知道！"
+	para "沒關係！"
+	line "每個人都有"
+	cont "新手的時候！"
+	para "如果你願意，"
+	line "我可以教你"
+	cont "一些事情。"
 	done
 
 GuideGentTourText1:
-	text "OK, then!"
-	line "Follow me!"
+	text "好，那就"
+	line "跟我來吧！"
 	done
 
 GuideGentPokecenterText:
-	text "This is a #MON"
-	line "CENTER. They heal"
-
-	para "your #MON in no"
-	line "time at all."
-
-	para "You'll be relying"
-	line "on them a lot, so"
-
-	para "you better learn"
-	line "about them."
+	text "這是寶可夢中心。"
+	line "能立刻治好"
+	cont "你的寶可夢。"
+	para "你會經常"
+	line "用到這裡，"
+	cont "最好先了解一下。"
 	done
 
 GuideGentMartText:
-	text "This is a #MON"
-	line "MART."
-
-	para "They sell BALLS"
-	line "for catching wild"
-
-	para "#MON and other"
-	line "useful items."
+	text "這是"
+	line "寶可夢友好商店。"
+	para "這裡有賣捕捉"
+	line "野生寶可夢用的"
+	cont "精靈球和其他"
+	cont "有用的道具。"
 	done
 
 GuideGentRoute30Text:
-	text "ROUTE 30 is out"
-	line "this way."
-
-	para "Trainers will be"
-	line "battling their"
-
-	para "prized #MON"
-	line "there."
+	text "從這邊出去"
+	line "就是30號道路。"
+	para "訓練家們會在那裡"
+	line "用自豪的寶可夢"
+	cont "對戰。"
 	done
 
 GuideGentSeaText:
-	text "This is the sea,"
-	line "as you can see."
-
-	para "Some #MON are"
-	line "found only in"
-	cont "water."
+	text "如你所見，"
+	line "這裡是大海。"
+	para "有些寶可夢"
+	line "只能在水裡找到。"
 	done
 
 GuideGentGiftText:
-	text "Here…"
-
-	para "It's my house!"
-	line "Thanks for your"
-	cont "company."
-
-	para "Let me give you a"
-	line "small gift."
+	text "這裡……"
+	para "是我的家！"
+	line "謝謝你陪我。"
+	para "送你一個小禮物吧。"
 	done
 
 GotMapCardText:
-	text "<PLAYER>'s #GEAR"
-	line "now has a MAP!"
+	text "<PLAYER>的寶可夢"
+	line "裝置現在有"
+	cont "地圖了！"
 	done
 
 GuideGentPokegearText:
-	text "#GEAR becomes"
-	line "more useful as you"
-	cont "add CARDS."
-
-	para "I wish you luck on"
-	line "your journey!"
+	text "寶可夢裝置"
+	line "加上越多卡片"
+	cont "就越好用。"
+	para "祝你旅途順利！"
 	done
 
 GuideGentNoText:
-	text "Oh… It's something"
-	line "I enjoy doing…"
-
-	para "Fine. Come see me"
-	line "when you like."
+	text "喔……"
+	line "這可是我的興趣……"
+	para "好吧，想來的話"
+	line "隨時來找我。"
 	done
 
 CherrygroveRivalText_Seen:
 	text "<……> <……> <……>"
-
-	para "You got a #MON"
-	line "at the LAB."
-
-	para "What a waste."
-	line "A wimp like you."
-
+	para "你在研究所"
+	line "拿到寶可夢了吧。"
+	para "真浪費。"
+	line "給你這種弱者。"
 	para "<……> <……> <……>"
-
-	para "Don't you get what"
-	line "I'm saying?"
-
-	para "Well, I too, have"
-	line "a good #MON."
-
-	para "I'll show you"
-	line "what I mean!"
+	para "聽不懂我在說什麼嗎"
+	line "？"
+	para "哼，我也有"
+	line "很強的寶可夢。"
+	para "就讓你見識一下！"
 	done
 
 RivalCherrygroveWinText:
-	text "Humph. Are you"
-	line "happy you won?"
+	text "哼。"
+	line "贏了很開心嗎？"
 	done
 
 CherrygroveRivalText_YouLost:
 	text "<……> <……> <……>"
-
-	para "My name's ???."
-
-	para "I'm going to be"
-	line "the world's great-"
-	cont "est #MON"
-	cont "trainer."
+	para "我的名字是？？？。"
+	para "我要成為世界上"
+	line "最強的寶可夢"
+	cont "訓練家。"
 	done
 
 RivalCherrygroveLossText:
-	text "Humph. That was a"
-	line "waste of time."
+	text "哼。"
+	line "真是浪費時間。"
 	done
 
 CherrygroveRivalText_YouWon:
 	text "<……> <……> <……>"
-
-	para "My name's ???."
-
-	para "I'm going to be"
-	line "the world's great-"
-	cont "est #MON"
-	cont "trainer."
+	para "我的名字是？？？。"
+	para "我要成為世界上"
+	line "最強的寶可夢"
+	cont "訓練家。"
 	done
 
 CherrygroveTeacherText_NoMapCard:
-	text "Did you talk to"
-	line "the old man by the"
-	cont "#MON CENTER?"
-
-	para "He'll put a MAP of"
-	line "JOHTO on your"
-	cont "#GEAR."
+	text "你跟寶可夢中心"
+	line "旁邊的老爺爺"
+	cont "說過話了嗎？"
+	para "他會把城都的地圖"
+	line "裝進你的"
+	cont "寶可夢裝置喔。"
 	done
 
 CherrygroveTeacherText_HaveMapCard:
-	text "When you're with"
-	line "#MON, going"
-	cont "anywhere is fun."
+	text "跟寶可夢在一起，"
+	line "去哪裡都很開心。"
 	done
 
 CherrygroveYoungsterText_NoPokedex:
-	text "MR.#MON's house"
-	line "is still farther"
-	cont "up ahead."
+	text "寶可夢爺爺的家"
+	line "還在更前面喔。"
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "I battled the"
-	line "trainers on the"
-	cont "road."
-
-	para "My #MON lost."
-	line "They're a mess! I"
-
-	para "must take them to"
-	line "a #MON CENTER."
+	text "我跟路上的"
+	line "訓練家對戰了。"
+	para "我的寶可夢輸了，"
+	line "被打得好慘！"
+	para "得帶牠們去"
+	line "寶可夢中心才行。"
 	done
 
 MysticWaterGuyTextBefore:
-	text "A #MON I caught"
-	line "had an item."
-
-	para "I think it's"
-	line "MYSTIC WATER."
-
-	para "I don't need it,"
-	line "so do you want it?"
+	text "我抓到的寶可夢"
+	line "帶著一個道具。"
+	para "我想那是"
+	line "神秘水滴。"
+	para "我用不到，"
+	line "你要嗎？"
 	done
 
 MysticWaterGuyTextAfter:
-	text "Back to fishing"
-	line "for me, then."
+	text "那我就繼續"
+	line "釣魚囉。"
 	done
 
 CherrygroveCitySignText:
-	text "CHERRYGROVE CITY"
-
-	para "The City of Cute,"
-	line "Fragrant Flowers"
+	text "吉花市"
+	para "可愛芬芳的"
+	line "花朵之城"
 	done
 
 GuideGentsHouseSignText:
-	text "GUIDE GENT'S HOUSE"
+	text "嚮導老爺爺的家"
 	done
 
 CherrygroveCity_MapEvents:

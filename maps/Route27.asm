@@ -64,6 +64,12 @@ TrainerBirdKeeperJose2:
 	loadvar VAR_CALLERID, PHONE_BIRDKEEPER_JOSE
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext BirdKeeperJose2AfterBattleText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_JOSE_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkflag ENGINE_JOSE_HAS_STAR_PIECE
@@ -199,6 +205,12 @@ TrainerCooltrainerfReena:
 	loadvar VAR_CALLERID, PHONE_COOLTRAINERF_REENA
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext CooltrainerfReenaAfterBattleText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_REENA_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_COOLTRAINERF_REENA
@@ -315,154 +327,133 @@ Route27FisherStepLeftOnceMovement:
 	step_end
 
 Route27FisherHeyText:
-	text "Hey!"
+	text "嘿！"
 	done
 
 Route27FisherText:
-	text "Do you know what"
-	line "you just did?"
-
-	para "You've taken your"
-	line "first step into"
-	cont "KANTO."
-
-	para "Check your #-"
-	line "GEAR MAP and see."
+	text "你是從關都那邊"
+	line "過來的吧？"
+	para "往西邊一直"
+	line "衝浪過去，"
+	cont "就是若葉鎮了。"
+	para "那裡就是"
+	line "城都地區的入口喔。"
 	done
 
 CooltrainermBlakeSeenText:
-	text "You look pretty"
-	line "strong."
-	cont "Let me battle you!"
+	text "你看起來挺強的。"
+	line "跟我對戰吧！"
 	done
 
 CooltrainermBlakeBeatenText:
-	text "Yow!"
+	text "哇啊！"
 	done
 
 CooltrainermBlakeAfterBattleText:
-	text "If you prevail on"
-	line "this harsh trek,"
-
-	para "the truth will be"
-	line "revealed!"
-
-	para "Heh, sorry, I just"
-	line "wanted to say"
-	cont "something cool."
+	text "只要克服這段"
+	line "艱苦的旅程，"
+	cont "真相就會揭曉！"
+	para "嘿嘿，抱歉，"
+	line "我只是想說句"
+	cont "帥氣的話。"
 	done
 
 CooltrainermBrianSeenText:
-	text "Hm? You're good,"
-	line "aren't you?"
+	text "嗯？"
+	line "你很厲害吧？"
 	done
 
 CooltrainermBrianBeatenText:
-	text "Just as I thought!"
+	text "果然如我所料！"
 	done
 
 CooltrainermBrianAfterBattleText:
-	text "A good trainer can"
-	line "recognize other"
-	cont "good trainers."
+	text "好的訓練家"
+	line "能認出其他"
+	cont "好的訓練家。"
 	done
 
 CooltrainerfReenaSeenText:
-	text "You shouldn't"
-	line "underestimate the"
-
-	para "wild #MON in"
-	line "these parts."
+	text "可別小看"
+	line "這一帶的"
+	cont "野生寶可夢喔。"
 	done
 
 CooltrainerfReenaBeatenText:
-	text "Oh! You're much"
-	line "too strong!"
+	text "哎呀！"
+	line "你太強了！"
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "You're just a kid,"
-	line "but you're not to"
-
-	para "be underestimated"
-	line "either."
+	text "你雖然還是個孩子，"
+	line "但也一樣"
+	cont "不能小看呢。"
 	done
 
 CooltrainerfMeganSeenText:
-	text "It's rare to see"
-	line "anyone come here."
-
-	para "Are you training"
-	line "on your own?"
+	text "很少有人"
+	line "會來這裡呢。"
+	para "你是一個人"
+	line "在修行嗎？"
 	done
 
 CooltrainerfMeganBeatenText:
-	text "Oh! You're really"
-	line "strong!"
+	text "哎呀！"
+	line "你真的很強！"
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "I'm checking out"
-	line "pre- and post-"
-	cont "evolution #MON."
-
-	para "Evolution really"
-	line "does make #MON"
-	cont "stronger."
-
-	para "But evolved forms"
-	line "also learn moves"
-	cont "later on."
+	text "我在研究寶可夢"
+	line "進化前與進化後"
+	cont "的差別。"
+	para "進化確實會讓"
+	line "寶可夢變強。"
+	para "不過進化後的型態"
+	line "學會招式的時間"
+	cont "也會比較晚。"
 	done
 
 PsychicGilbertSeenText:
-	text "Don't say a thing!"
-
-	para "Let me guess what"
-	line "you're thinking."
-
-	para "Mmmmmmm…"
-
-	para "I got it! You're"
-	line "on the #MON"
-	cont "LEAGUE challenge!"
+	text "什麼都別說！"
+	para "讓我猜猜"
+	line "你在想什麼。"
+	para "嗯嗯嗯嗯……"
+	para "我知道了！"
+	line "你在挑戰"
+	cont "寶可夢聯盟！"
 	done
 
 PsychicGilbertBeatenText:
-	text "You're too much!"
+	text "你太厲害了！"
 	done
 
 PsychicGilbertAfterBattleText:
-	text "With your skills,"
-	line "you'll do well at"
-	cont "the LEAGUE."
-
-	para "That's what my"
-	line "premonition says."
+	text "以你的實力，"
+	line "在聯盟一定能"
+	cont "有好表現。"
+	para "我的預感"
+	line "是這麼說的。"
 	done
 
 BirdKeeperJose2SeenText:
-	text "Tweet! Tweet!"
-	line "Tetweet!"
+	text "啾！啾！"
+	line "啾啾啾！"
 	done
 
 BirdKeeperJose2BeatenText:
-	text "Tweet!"
+	text "啾！"
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "BIRD KEEPERS like"
-	line "me mimic bird"
-
-	para "whistles to com-"
-	line "mand #MON."
+	text "像我這樣的養鳥人，"
+	line "會模仿鳥叫聲"
+	cont "來指揮寶可夢。"
 	done
 
 TohjoFallsSignText:
-	text "TOHJO FALLS"
-
-	para "THE LINK BETWEEN"
-	line "KANTO AND JOHTO"
+	text "都城瀑布"
+	para "連接關都與"
+	line "城都的地方"
 	done
 
 Route27_MapEvents:
@@ -474,8 +465,7 @@ Route27_MapEvents:
 	warp_event 36,  5, TOHJO_FALLS, 2
 
 	def_coord_events
-	coord_event 18, 10, SCENE_ROUTE27_FIRST_STEP_INTO_KANTO, FirstStepIntoKantoLeftScene
-	coord_event 19, 10, SCENE_ROUTE27_FIRST_STEP_INTO_KANTO, FirstStepIntoKantoRightScene
+	; Kanto TW: round 2 arrives from Kanto; the "first step" welcome is in New Bark Town
 
 	def_bg_events
 	bg_event 25,  7, BGEVENT_READ, TohjoFallsSign

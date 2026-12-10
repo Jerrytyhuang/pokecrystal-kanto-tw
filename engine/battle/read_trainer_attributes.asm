@@ -1,5 +1,7 @@
 GetTrainerClassName:
-	ld hl, wRivalName
+	call KantoTW_RivalNameDE
+	ld h, d
+	ld l, e
 	ld a, c
 	cp RIVAL1
 	jr z, .rival
@@ -25,9 +27,13 @@ GetOTName:
 	and a
 	jr nz, .ok
 
-	ld hl, wRivalName
+	call KantoTW_RivalNameDE
+	ld h, d
+	ld l, e
 	ld a, c
 	cp RIVAL1
+	jr z, .ok
+	cp RIVAL2
 	jr z, .ok
 
 	ld [wCurSpecies], a
@@ -64,3 +70,22 @@ GetTrainerAttributes:
 	ret
 
 INCLUDE "data/trainers/attributes.asm"
+
+KantoTW_RivalNameDE:
+; Kanto TW: wRivalName is the Kanto rival (round 1).  Crystal's own rival fights
+; (RIVAL1 ids 1-NUM_CRYSTAL_RIVAL1, every RIVAL2) use the Johto rival's fixed name.
+	ld de, wRivalName
+	ld a, c
+	cp RIVAL2
+	jr z, .silver
+	cp RIVAL1
+	ret nz
+	ld a, [wOtherTrainerID]
+	cp NUM_CRYSTAL_RIVAL1 + 1
+	ret nc
+.silver
+	ld de, KantoTW_SilverName
+	ret
+
+KantoTW_SilverName:
+	db "阿銀@"

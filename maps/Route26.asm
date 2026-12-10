@@ -31,6 +31,12 @@ TrainerCooltrainermGaven3:
 	loadvar VAR_CALLERID, PHONE_COOLTRAINERM_GAVEN
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext CooltrainermGavenAfterText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_GAVEN_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_COOLTRAINERM_GAVEN
@@ -135,6 +141,12 @@ TrainerCooltrainerfBeth1:
 	loadvar VAR_CALLERID, PHONE_COOLTRAINERF_BETH
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext CooltrainerfBethAfterText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_BETH_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_COOLTRAINERF_BETH
@@ -253,161 +265,128 @@ Route26MaxElixer:
 	itemball MAX_ELIXER
 
 CooltrainermJakeSeenText:
-	text "I'm making my"
-	line "final preparations"
-
-	para "for the #MON"
-	line "LEAGUE."
+	text "我正在為寶可夢聯盟"
+	line "做最後的準備。"
 	done
 
 CooltrainermJakeBeatenText:
-	text "I blew it!"
+	text "搞砸了！"
 	done
 
 CooltrainermJakeAfterBattleText:
-	text "It's going to be"
-	line "tough to win at"
-	cont "the LEAGUE."
-
-	para "I need to do some"
-	line "more training."
-
-	para "I hear that the"
-	line "LEAGUE's ELITE"
-
-	para "FOUR are tougher"
-	line "than GYM LEADERS."
+	text "要在聯盟獲勝"
+	line "可不容易啊。"
+	para "我得再多加鍛鍊。"
+	para "聽說聯盟的四天王"
+	line "比道館館主"
+	cont "還要強。"
 	done
 
 CooltrainermGaven3SeenText:
-	text "By experiencing"
-	line "tough battles, you"
-	cont "gain power."
+	text "經歷艱難的對戰，"
+	line "才能變得更強。"
 	done
 
 CooltrainermGaven3BeatenText:
-	text "Gaah! Life is even"
-	line "tougher!"
+	text "嘎啊！"
+	line "人生比對戰"
+	cont "還要艱難！"
 	done
 
 CooltrainermGavenAfterText:
-	text "To get to #MON"
-	line "LEAGUE, you have"
-
-	para "to get through"
-	line "VICTORY ROAD."
-
-	para "But VICTORY ROAD"
-	line "is tough."
-
-	para "Practically nobody"
-	line "goes there!"
+	text "要前往寶可夢聯盟，"
+	line "就得穿過"
+	cont "冠軍之路。"
+	para "可是冠軍之路"
+	line "非常險峻。"
+	para "幾乎沒有人"
+	line "會去那裡！"
 	done
 
 CooltrainerfJoyceSeenText:
-	text "Since you've come"
-	line "this far, you must"
-	cont "be good."
-
-	para "I'm going to give"
-	line "this battle every-"
-	cont "thing I've got!"
+	text "你能走到這裡，"
+	line "一定很厲害吧。"
+	para "我會在這場對戰中"
+	line "拿出全力！"
 	done
 
 CooltrainerfJoyceBeatenText:
-	text "No! I don't"
-	line "believe this!"
+	text "不會吧！"
+	line "我不相信！"
 	done
 
 CooltrainerfJoyceAfterBattleText:
-	text "I've defeated"
-	line "eight GYM LEADERS,"
-
-	para "so I was feeling"
-	line "confident."
-
-	para "I'll have to try"
-	line "harder next time."
+	text "我打敗了"
+	line "八位道館館主，"
+	cont "所以很有自信。"
+	para "下次我得"
+	line "更加努力了。"
 	done
 
 CooltrainerfBeth1SeenText:
-	text "I lost to a train-"
-	line "er named <RIVAL>."
-
-	para "He was really"
-	line "strong, but…"
-
-	para "It was as if he"
-	line "absolutely had to"
-	cont "win at any cost."
-
-	para "I felt sorry for"
-	line "his #MON."
+	text "我輸給了一個"
+	line "叫阿銀的訓練家。"
+	para "他真的很強，"
+	line "可是……"
+	para "他好像不惜"
+	line "任何代價都要贏。"
+	para "我替他的寶可夢"
+	line "感到難過。"
 	done
 
 CooltrainerfBeth1BeatenText:
-	text "#MON aren't"
-	line "tools of war."
+	text "寶可夢不是"
+	line "戰爭的工具。"
 	done
 
 CooltrainerfBethAfterText:
-	text "#MON are in-"
-	line "valuable, lifelong"
-	cont "partners."
+	text "寶可夢是"
+	line "無可取代的"
+	cont "一生的夥伴。"
 	done
 
 PsychicRichardSeenText:
-	text "Wow, look at all"
-	line "those BADGES!"
-	cont "I'm impressed."
-
-	para "But you're not"
-	line "satisfied by just"
-
-	para "collecting them,"
-	line "right?"
+	text "哇，你有好多"
+	line "徽章啊！"
+	cont "真令人佩服。"
+	para "不過你應該不會"
+	line "只滿足於收集"
+	cont "徽章吧？"
 	done
 
 PsychicRichardBeatenText:
-	text "Good battle!"
+	text "真是場好對戰！"
 	done
 
 PsychicRichardAfterBattleText:
-	text "People and #MON"
-	line "grow from their"
-	cont "experiences."
-
-	para "Don't get lazy and"
-	line "complacent."
+	text "人和寶可夢"
+	line "都會從經驗中成長。"
+	para "可別變得懶散"
+	line "又自滿喔。"
 	done
 
 FisherScottSeenText:
-	text "I'm feeling great"
-	line "today!"
-
-	para "I feel like I"
-	line "could boot even"
-	cont "the LEAGUE CHAMP!"
+	text "我今天狀況"
+	line "超好的！"
+	para "感覺連聯盟冠軍"
+	line "都能打倒！"
 	done
 
 FisherScottBeatenText:
-	text "No! Not in this"
-	line "battle!"
+	text "不！"
+	line "這場不算！"
 	done
 
 FisherScottAfterBattleText:
-	text "Just like in fish-"
-	line "ing, it's all over"
-
-	para "in #MON if you"
-	line "give up."
+	text "就跟釣魚一樣，"
+	line "寶可夢對戰也是"
+	cont "一放棄就結束了。"
 	done
 
 Route26SignText:
-	text "ROUTE 26"
-
-	para "#MON LEAGUE"
-	line "RECEPTION GATE"
+	text "26號道路"
+	para "寶可夢聯盟"
+	line "接待處"
 	done
 
 Route26_MapEvents:

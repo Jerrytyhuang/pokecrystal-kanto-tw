@@ -2053,3 +2053,36 @@
 	charmap "緣", $09, $12
 	charmap "鉢", $09, $13
 	charmap "★", $09, $14
+	charmap "亨", $09, $15
+	charmap "介", $09, $16
+	charmap "協", $09, $17
+	charmap "句", $09, $18
+	charmap "喬", $09, $19
+	charmap "嚮", $09, $1a
+	charmap "型", $09, $1b
+	charmap "妹", $09, $1c
+	charmap "婦", $09, $1d
+	charmap "峻", $09, $1e
+	charmap "彼", $09, $1f
+	charmap "愧", $09, $20
+	charmap "戶", $09, $21
+	charmap "拭", $09, $22
+	charmap "揭", $09, $23
+	charmap "曉", $09, $24
+	charmap "權", $09, $25
+	charmap "汀", $09, $26
+	charmap "況", $09, $27
+	charmap "漫", $09, $28
+	charmap "突", $09, $29
+	charmap "範", $09, $2a
+	charmap "篇", $09, $2b
+	charmap "紹", $09, $2c
+	charmap "芬", $09, $2d
+	charmap "茲", $09, $2e
+	charmap "萊", $09, $2f
+	charmap "蒙", $09, $30
+	charmap "蝴", $09, $31
+	charmap "途", $09, $32
+	charmap "遍", $09, $33
+	charmap "頻", $09, $34
+	charmap "飯", $09, $35

@@ -25,18 +25,15 @@ CherrygroveEvolutionSpeechHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 CherrygroveEvolutionSpeechHouseYoungsterText:
-	text "#MON gain expe-"
-	line "rience in battle"
-
-	para "and change their"
-	line "form."
+	text "寶可夢在對戰中"
+	line "累積經驗，"
+	cont "就會改變樣子。"
 	done
 
 CherrygroveEvolutionSpeechHouseLassText:
-	text "#MON change?"
-
-	para "I would be shocked"
-	line "if one did that!"
+	text "寶可夢會改變？"
+	para "如果真的那樣，"
+	line "我一定會嚇一跳！"
 	done
 
 CherrygroveEvolutionSpeechHouse_MapEvents:

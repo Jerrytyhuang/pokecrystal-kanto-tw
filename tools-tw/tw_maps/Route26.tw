@@ -1,0 +1,20 @@
+# Route 26 (pret pokecrystal English -> zh-TW)
+CooltrainermJakeSeenText = 我正在為寶可夢聯盟/做最後的準備。
+CooltrainermJakeBeatenText = 搞砸了！
+CooltrainermJakeAfterBattleText = 要在聯盟獲勝/可不容易啊。|我得再多加鍛鍊。|聽說聯盟的四天王/比道館館主/還要強。
+CooltrainermGaven3SeenText = 經歷艱難的對戰，/才能變得更強。
+CooltrainermGaven3BeatenText = 嘎啊！/人生比對戰/還要艱難！
+CooltrainermGavenAfterText = 要前往寶可夢聯盟，/就得穿過/冠軍之路。|可是冠軍之路/非常險峻。|幾乎沒有人/會去那裡！
+CooltrainerfJoyceSeenText = 你能走到這裡，/一定很厲害吧。|我會在這場對戰中/拿出全力！
+CooltrainerfJoyceBeatenText = 不會吧！/我不相信！
+CooltrainerfJoyceAfterBattleText = 我打敗了/八位道館館主，/所以很有自信。|下次我得/更加努力了。
+CooltrainerfBeth1SeenText = 我輸給了一個/叫阿銀的訓練家。|他真的很強，/可是……|他好像不惜/任何代價都要贏。|我替他的寶可夢/感到難過。
+CooltrainerfBeth1BeatenText = 寶可夢不是/戰爭的工具。
+CooltrainerfBethAfterText = 寶可夢是/無可取代的/一生的夥伴。
+PsychicRichardSeenText = 哇，你有好多/徽章啊！/真令人佩服。|不過你應該不會/只滿足於收集/徽章吧？
+PsychicRichardBeatenText = 真是場好對戰！
+PsychicRichardAfterBattleText = 人和寶可夢/都會從經驗中成長。|可別變得懶散/又自滿喔。
+FisherScottSeenText = 我今天狀況/超好的！|感覺連聯盟冠軍/都能打倒！
+FisherScottBeatenText = 不！/這場不算！
+FisherScottAfterBattleText = 就跟釣魚一樣，/寶可夢對戰也是/一放棄就結束了。
+Route26SignText = 26號道路|寶可夢聯盟/接待處

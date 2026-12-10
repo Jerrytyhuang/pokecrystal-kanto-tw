@@ -45,55 +45,45 @@ PlayersNeighborsHouseRadioScript:
 	end
 
 PlayersNeighborsDaughterText:
-	text "PIKACHU is an"
-	line "evolved #MON."
-
-	para "I was amazed by"
-	line "PROF.ELM's find-"
-	cont "ings."
-
-	para "He's so famous for"
-	line "his research on"
-	cont "#MON evolution."
-
-	para "…sigh…"
-
-	para "I wish I could be"
-	line "a researcher like"
-	cont "him…"
+	text "皮卡丘是"
+	line "進化型的寶可夢。"
+	para "空木博士的發現"
+	line "真讓我吃驚。"
+	para "他研究寶可夢進化"
+	line "非常有名喔。"
+	para "……唉……"
+	para "真希望我也能"
+	line "成為像他那樣的"
+	cont "研究者……"
 	done
 
 PlayersNeighborText:
-	text "My daughter is"
-	line "adamant about"
-
-	para "becoming PROF."
-	line "ELM's assistant."
-
-	para "She really loves"
-	line "#MON!"
-
-	para "But then, so do I!"
+	text "我女兒一心想"
+	line "當空木博士的助手。"
+	para "她真的很喜歡"
+	line "寶可夢！"
+	para "不過，"
+	line "我也很喜歡就是了！"
 	done
 
 PlayerNeighborRadioText1:
-	text "PROF.OAK'S #MON"
-	line "TALK! Please tune"
-	cont "in next time!"
+	text "大木博士的寶可夢"
+	line "講座！"
+	cont "下次請繼續收聽！"
 	done
 
 PlayerNeighborRadioText2:
-	text "#MON CHANNEL!"
+	text "寶可夢頻道！"
 	done
 
 PlayerNeighborRadioText3:
-	text "This is DJ MARY,"
-	line "your co-host!"
+	text "我是共同主持人"
+	line "ＤＪ瑪莉！"
 	done
 
 PlayerNeighborRadioText4:
-	text "#MON!"
-	line "#MON CHANNEL…"
+	text "寶可夢！"
+	line "寶可夢頻道……"
 	done
 
 PlayersNeighborsHouse_MapEvents:
