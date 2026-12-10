@@ -6,7 +6,8 @@ checkpoints (same helpers as play_round1_m2.py).  `--list` prints the segments."
 from __future__ import annotations
 import sys
 SEGMENTS = ["seg24_start", "seg24_oak_waterfall", "seg24_to_gate", "seg25_route26", "seg25_route27_tohjo",
-            "seg25_newbark_welcome"]
+            "seg25_newbark_welcome", "seg26_elm", "seg26_mr_pokemon", "seg26_rival_officer",
+            "seg27_violet", "seg27_sprout_tower", "seg28_falkner", "seg28_save", "seg28_continue"]
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--list":
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -266,6 +267,264 @@ def seg25_newbark_welcome():
     need("★冠軍" in t[0], "card after the welcome: champion star")
     log(f"card pages after welcome: {[x[:40] for x in t]}")
     save("s75_r2_newbark")
+
+
+def mash_b(max_frames=600, tag="t"):
+    """mash_text with B: pages text like A but never talks to the NPC in front again."""
+    i = 0
+    while i < max_frames:
+        if v.in_battle():
+            fight_battle(); i = 0; continue
+        if v.yes_no_visible():
+            return "yesno"
+        if p1.script_idle() and i > 60:
+            v.tick(30)
+            if p1.script_idle():
+                return "idle"
+        s2.note_dialogue(tag)
+        v.tap("b", 3, 12)
+        i += 15
+    return "timeout"
+
+
+def scene(tag, answer=lambda t: "no", until=None, rounds=60):
+    """Run a scripted scene: mash text; yes/no prompts answered by answer(screen text)."""
+    for _ in range(rounds):
+        if until is not None and p1.script_idle():
+            v.tick(20)
+            if p1.script_idle() and until():   # done: no more A presses (A would talk again)
+                return
+        r = mash_b(max_frames=600, tag=tag)
+        if r == "yesno":
+            v.tick(16)
+            txt = "".join(p1.screen_text())
+            a = answer(txt)
+            log(f"{tag}: yes/no {a}: {txt[-40:]}")
+            v.tap("a" if a == "yes" else "b", 4, 30)
+            continue
+        if r == "idle" and (until is None or until()):
+            return
+        v.tick(20)
+    need(until is None or until(), f"{tag}: scene finished")
+
+
+def party_species():
+    return [M(A("wPartySpecies") + i) for i in range(M(A("wPartyCount")))]
+
+
+def seg26_elm():
+    """Elm's lab: intro (Oak sent word), pick Cyndaquil, the Pok\u00e9gear + Elm's number, aide's Potion."""
+    load("s75_r2_newbark")
+    enter_door(6, 3, "ELMS_LAB")
+    scene("elm intro", answer=lambda t: "yes", until=lambda: p1.script_idle())
+    v.shot("r2_elm_intro_done")
+    need(v.walk_to(6, 4, timeout_repath=8) and where()[1:] == (6, 4), f"in front of the balls, at {where()}")
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    scene("starter", answer=lambda t: "no" if ("綽號" in t or "名字" in t) else "yes",
+          until=lambda: p1.event_set("EVENT_GOT_A_POKEMON_FROM_ELM") and p1.script_idle())
+    need(p1.event_set("EVENT_GOT_CYNDAQUIL_FROM_ELM"), "got Cyndaquil")
+    in_party = 155 in party_species()
+    log(f"starter Cyndaquil: {'party' if in_party else 'sent to the PC box'}; party {party_species()}")
+    need(any("寶可夢裝置" in d for d in s2.DIALOGUE), "Elm gave the Pokégear")
+    v.shot("r2_elm_starter")
+    # leaving: the aide's Potion (coord event at (4|5, 8))
+    need(v.walk_to(4, 9, timeout_repath=8), f"lab exit, at {where()}")
+    scene("aide potion", until=lambda: p1.script_idle())
+    need(v.walk_to(4, 10, timeout_repath=8), f"lab exit, at {where()}")
+    need(push_until_map("down", "NEW_BARK_TOWN", tries=4), f"out of the lab, at {where()}")
+    v.tick(40)
+    follower_present("new bark (after the lab)")
+    save("s76_r2_elm")
+
+
+def seg26_mr_pokemon():
+    """New Bark -> Route 29 -> Cherrygrove -> Route 30 -> Mr. Pokemon (Mystery Egg) + Oak (Pokedex
+    upgrade) -> Elm's robbed call on Route 30."""
+    load("s76_r2_elm")
+    n0 = len(STATS.get("trainer_log", []))
+    go_edge("W", "ROUTE_29")
+    v.shot("r2_route29")
+    go_edge("W", "CHERRYGROVE_CITY")
+    follower_present("cherrygrove")
+    v.shot("r2_cherrygrove")
+    go_edge("N", "ROUTE_30")
+    safe_walk(17, 6, "route30 to mr pokemon")
+    enter_door(17, 5, "MR_POKEMONS_HOUSE")
+    scene("mr pokemon", answer=lambda t: "no",
+          until=lambda: p1.event_set("EVENT_GOT_MYSTERY_EGG_FROM_MR_POKEMON") and p1.script_idle()
+          and not p1.event_set("EVENT_ELM_CALLED_ABOUT_STOLEN_POKEMON") and M(A("wSpecialPhoneCallID")) != 0)
+    need(any("升級" in d for d in s2.DIALOGUE), "Oak upgraded the Pokedex")
+    v.shot("r2_mr_pokemon")
+    need(v.walk_to(2, 6, timeout_repath=8), f"Mr. Pokemon's door, at {where()}")
+    need(push_until_map("down", "ROUTE_30", tries=4), f"out to Route 30, at {where()}")
+    v.tick(30)
+    # Elm's call rings after a few steps
+    seen = []
+    for _ in range(40):
+        if p1.event_set("EVENT_ELM_CALLED_ABOUT_STOLEN_POKEMON") and p1.script_idle():
+            break
+        if not p1.script_idle():
+            for _ in range(40):      # the call: read every text box (A pages it)
+                t = "".join(p1.screen_text())
+                if t not in seen:
+                    seen.append(t)
+                    if len(seen) <= 3:
+                        v.shot(f"r2_elm_call_{len(seen)}")
+                if p1.script_idle():
+                    break
+                v.tap("a", 3, 40)
+            continue
+        v.step_dir(0, 1 if where()[2] < 10 else -1)
+    need(p1.event_set("EVENT_ELM_CALLED_ABOUT_STOLEN_POKEMON"), "Elm's robbed call")
+    log(f"elm call screens: {[x[-30:] for x in seen]}")
+    need(any("出大事了" in t for t in seen), "the zh-TW disaster call text")
+    check_johto_battles(n0, "route 29/30")
+    save("s77_r2_mr_pokemon")
+
+
+def seg26_rival_officer():
+    """Route 30 -> Cherrygrove: 阿銀 battle -> Route 29 -> Elm's lab (officer, egg to Elm, Poke Balls) ->
+    Route 29 catching tutorial."""
+    load("s77_r2_mr_pokemon")
+    n0 = len(STATS.get("trainer_log", []))
+    go_edge("S", "CHERRYGROVE_CITY")
+    sc = lambda: M(v.addr("wCherrygroveCitySceneID"))
+    need(sc() == 1, f"Cherrygrove scene MEET_RIVAL ({sc()})")
+    for _ in range(4):
+        if sc() != 1:
+            break
+        safe_walk(33, 7, "cherrygrove rival", tries=4)
+        scene("cherrygrove rival", until=lambda: p1.script_idle())
+    need(sc() != 1, "the Cherrygrove rival battle happened")
+    need(STATS.get("trainer_log", [])[n0:], "a trainer battle with the rival")
+    v.shot("r2_cherrygrove_rival_after")
+    check_johto_battles(n0, "cherrygrove rival")
+    go_edge("E", "ROUTE_29")
+    go_edge("E", "NEW_BARK_TOWN")
+    enter_door(6, 3, "ELMS_LAB")
+    scene("officer", until=lambda: p1.script_idle())
+    need(any("阿銀" in d for d in s2.DIALOGUE), "the officer learns the name 阿銀")
+    interact(5, 2, tag="elm after theft")
+    scene("elm after theft", until=lambda: p1.event_set("EVENT_GAVE_MYSTERY_EGG_TO_ELM") and p1.script_idle())
+    need(p1.event_set("EVENT_GAVE_MYSTERY_EGG_TO_ELM"), "the egg went to Elm")
+    v.shot("r2_elm_after_theft")
+    need(v.walk_to(4, 9, timeout_repath=8), f"lab exit, at {where()}")
+    scene("aide balls", until=lambda: p1.script_idle())
+    need(v.walk_to(4, 10, timeout_repath=8), f"lab exit, at {where()}")
+    need(push_until_map("down", "NEW_BARK_TOWN", tries=4), f"out of the lab, at {where()}")
+    v.tick(40)
+    go_edge("W", "ROUTE_29")
+    for _ in range(4):        # the catching tutorial (coord events at (53, 8|9))
+        if M(v.addr("wRoute29SceneID")) != 1:      # SCENE_ROUTE29_CATCH_TUTORIAL done
+            break
+        safe_walk(53, 9, "route29 tutorial", tries=4)
+        scene("catch tutorial", until=lambda: p1.script_idle())
+    need(M(v.addr("wRoute29SceneID")) != 1, "the catching tutorial ran")
+    v.shot("r2_catch_tutorial_done")
+    follower_present("route 29 (after the tutorial)")
+    save("s78_r2_after_theft")
+
+
+def seg27_violet():
+    """Route 29 -> Cherrygrove -> Route 30 (Joey) -> Route 31 (Wade) -> gate -> Violet City (Pokecenter)."""
+    load("s78_r2_after_theft")
+    n0 = len(STATS.get("trainer_log", []))
+    go_edge("W", "CHERRYGROVE_CITY")
+    go_edge("N", "ROUTE_30")
+    go_edge("N", "ROUTE_31")
+    follower_present("route 31")
+    v.shot("r2_route31")
+    take_warp(4, 6, "ROUTE_31_VIOLET_GATE", approach=((1, 0, "left"),))
+    v.walk_to(1, 4, timeout_repath=8)
+    need(push_until_map("left", "VIOLET_CITY", tries=4), f"into Violet City, at {where()}")
+    v.tick(40)
+    follower_present("violet city")
+    v.shot("r2_violet")
+    check_johto_battles(n0, "route 30/31")
+    enter_door(31, 25, "VIOLET_POKECENTER_1F")
+    s2.heal_at_center("VIOLET_POKECENTER_1F", "VIOLET_CITY")
+    m2.leave_building("VIOLET_CITY", xs=(3, 4))
+    save("s79_r2_violet")
+
+
+def seg27_sprout_tower():
+    """Sprout Tower 1F -> 2F -> 1F -> 2F -> 3F (sages, 阿銀 cameo), Sage Li -> HM05 Flash."""
+    load("s79_r2_violet")
+    n0 = len(STATS.get("trainer_log", []))
+    enter_door(23, 5, "SPROUT_TOWER_1F")
+    v.shot("r2_sprout_1f")
+    take_warp(6, 4, "SPROUT_TOWER_2F")
+    take_warp(17, 3, "SPROUT_TOWER_1F")
+    take_warp(2, 6, "SPROUT_TOWER_2F")
+    safe_walk(10, 13, "sprout 2f stairs")
+    take_warp(10, 14, "SPROUT_TOWER_3F")
+    v.shot("r2_sprout_3f")
+    safe_walk(11, 9, "sprout 3f rival")
+    scene("sprout rival", until=lambda: p1.script_idle())
+    safe_walk(10, 3, "sprout 3f elder")
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    scene("elder li", answer=lambda t: "no" if ("名字" in t or "綽號" in t) else "yes",
+          until=lambda: p1.event_set("EVENT_GOT_HM05_FLASH") and p1.script_idle())
+    need(p1.event_set("EVENT_GOT_HM05_FLASH"), "Sage Li gave HM05 Flash")
+    v.shot("r2_sprout_elder_li")
+    check_johto_battles(n0, "sprout tower")
+    take_warp(10, 14, "SPROUT_TOWER_2F")
+    take_warp(2, 6, "SPROUT_TOWER_1F")
+    take_warp(17, 3, "SPROUT_TOWER_2F")
+    take_warp(6, 4, "SPROUT_TOWER_1F")
+    v.walk_to(9, 14, timeout_repath=8)
+    need(push_until_map("down", "VIOLET_CITY", tries=4), f"out of Sprout Tower, at {where()}")
+    v.tick(40)
+    follower_present("violet (after sprout tower)")
+    save("s80_r2_sprout")
+
+
+def seg28_falkner():
+    """Violet Gym: Bird Keepers, Falkner (x1.5) -> Zephyr Badge + TM31; Johto card page shows it."""
+    load("s80_r2_sprout")
+    enter_door(31, 25, "VIOLET_POKECENTER_1F")
+    s2.heal_at_center("VIOLET_POKECENTER_1F", "VIOLET_CITY")
+    m2.leave_building("VIOLET_CITY", xs=(3, 4))
+    n0 = len(STATS.get("trainer_log", []))
+    enter_door(18, 17, "VIOLET_GYM")
+    v.shot("r2_violet_gym")
+    safe_walk(5, 2, "falkner")
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    import io
+    snap = io.BytesIO(); pb.save_state(snap)
+    scene("falkner", until=lambda: p1.event_set("EVENT_BEAT_FALKNER") and p1.script_idle()
+          and p1.event_set("EVENT_GOT_TM31_MUD_SLAP"))
+    need(p1.event_set("EVENT_BEAT_FALKNER"), "Falkner beaten")
+    need(M(A("wJohtoBadges")) & 1, "Zephyr Badge")
+    check_johto_battles(n0, "violet gym")
+    fl = [t for t in STATS.get("trainer_log", [])[n0:] if t[0] == 1]
+    need(fl, "battled Falkner (class FALKNER)")
+    log(f"falkner party: {fl[-1]}")
+    v.shot("r2_falkner_badge")
+    v.walk_to(4, 14, timeout_repath=8)
+    need(push_until_map("down", "VIOLET_CITY", tries=4), f"out of the gym, at {where()}")
+    v.tick(40)
+    follower_present("violet (after falkner)")
+    t = trainer_card("r2_card_zephyr", pages=3)
+    need("★冠軍" in t[0], "card: champion star")
+    save("s81_r2_falkner")
+
+
+def seg28_save():
+    os.environ.setdefault("KTW_SAVE_FROM", "s81_r2_falkner")
+    s2.seg2_save()
+
+
+def seg28_continue():
+    s2.seg2_continue()
+    need(where()[0] == key("VIOLET_CITY"), f"continued in Violet City, at {where()}")
+    need(M(A("wJohtoBadges")) & 1 and M(A("wKantoBadges")) == 0xff, "Zephyr + 8 Kanto badges after continue")
+    need(p1.event_set("EVENT_ENTERED_JOHTO_TW") and p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1"), "round-2 flags kept")
+    follower_present("violet (continue)")
+    v.shot("r2_continue_violet")
+    t = trainer_card("r2_card_continue", pages=3)
+    need("★冠軍" in t[0], "card after continue: champion star")
+    log("round 2 (M3) save/continue OK")
 
 
 if __name__ == "__main__":

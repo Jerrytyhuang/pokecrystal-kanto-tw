@@ -14,6 +14,9 @@ Route31_MapScripts:
 	callback MAPCALLBACK_NEWMAP, Route31CheckMomCallCallback
 
 Route31CheckMomCallCallback:
+	; Kanto TW (round 2): no mom in this story (the Kanto champion came from Pallet), so no
+	; "you left without telling me" call and no bank
+	endcallback
 	checkevent EVENT_TALKED_TO_MOM_AFTER_MYSTERY_EGG_QUEST
 	iffalse .DoMomCall
 	endcallback

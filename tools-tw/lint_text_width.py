@@ -7,7 +7,7 @@ A 2-byte CJK glyph is 2 columns, a 1-byte char (digits, ？！。 etc.) is 1,
 import re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 cjk = set(re.findall(r'charmap "(.)"', (ROOT / "data/kanto_tw/charmap_zh.asm").read_text()))
-TOK = {"<PLAYER>": 8, "<RIVAL>": 8, "<USER>": 10, "<TARGET>": 10, "<ENEMY>": 10}
+TOK = {"<PLAYER>": 8, "<RIVAL>": 8, "<PLAY_G>": 8, "<USER>": 10, "<TARGET>": 10, "<ENEMY>": 10}
 LINE_RE = re.compile(r'^\s*(text|line|cont|para|next|db)\s+"([^"]*)"')
 DEFS = {}
 def width(s):
@@ -24,7 +24,7 @@ def width(s):
         else:
             w += 2 if tok in cjk else 1
     return w
-paths = sys.argv[1:] or ["maps", "data/text", "data/items/descriptions.asm", "data/moves/descriptions.asm"]
+paths = sys.argv[1:] or ["maps", "data/text", "data/phone", "data/items/descriptions.asm", "data/moves/descriptions.asm"]
 bad = 0
 for p in paths:
     for f in sorted((ROOT / p).rglob("*.asm")) if (ROOT / p).is_dir() else [ROOT / p]:

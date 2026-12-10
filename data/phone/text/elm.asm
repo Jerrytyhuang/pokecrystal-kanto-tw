@@ -97,9 +97,9 @@ ElmPhoneDiscoveredPokerusText:
 	done
 
 ElmPhoneDisasterText:
-	text "喂、喂？<PLAY_G>嗎"
-	line "？"
-	cont "出大事了！"
+	text "喂、喂？"
+	line "<PLAY_G>嗎？"
+	para "出大事了！"
 	para "呃、那個，"
 	line "真是太糟了！"
 	para "該怎麼辦才好？"
