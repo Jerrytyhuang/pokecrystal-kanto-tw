@@ -348,6 +348,7 @@ PikachuEvosAttacks:
 	db 1, GROWL
 	db 6, TAIL_WHIP
 	db 8, THUNDER_WAVE
+	db 10, SURF ; Kanto TW: owner 16:07 「10級學衝浪」
 	db 11, QUICK_ATTACK
 	db 15, DOUBLE_TEAM
 	db 20, SLAM

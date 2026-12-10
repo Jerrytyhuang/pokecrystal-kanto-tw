@@ -21,7 +21,8 @@ THUNDERSHOCK, GROWL, TAIL_WHIP, THUNDER_WAVE, QUICK_ATTACK, DOUBLE_TEAM, SLAM, T
 AGILITY, LIGHT_SCREEN = 97, 113
 UNWANTED_MOVES = {AGILITY, LIGHT_SCREEN}
 FORGET_ORDER = [GROWL, TAIL_WHIP, THUNDER_WAVE, THUNDERSHOCK, QUICK_ATTACK, DOUBLE_TEAM, SLAM]
-FORGET_ORDER += [54, 47, 110, 33, 109]   # milestone 2 (Lapras / Squirtle): MIST, SING, WITHDRAW, TACKLE, CONFUSE_RAY
+FORGET_ORDER += [54, 47, 110, 33, 109]   # 
+FORGET_ORDER += [85, 97, 87, 113]   # L10-Surf test: THUNDERBOLT, AGILITY, THUNDER, LIGHT_SCREEN (never forget SURF)   # milestone 2 (Lapras / Squirtle): MIST, SING, WITHDRAW, TACKLE, CONFUSE_RAY
 TEAM_MODE = [False]   # milestone 2: whole-party battles; play_round1_m2 sets the hooks below
 FAINT_PICK = [None]   # () -> party slot to send in after our battler fainted (None: none left)
 GROUND, ROCK, FLYING, GHOST = 4, 5, 2, 8
