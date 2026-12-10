@@ -736,7 +736,7 @@ TryWaterfallOW::
 	call CheckPartyMove
 	jr c, .failed
 	ld de, ENGINE_RISINGBADGE
-	call CheckEngineFlag
+	call CheckFieldMoveBadgeFlag ; Kanto TW: Gen 1 badge mapping (Earth) before the Johto League
 	jr c, .failed
 	call CheckMapCanWaterfall
 	jr c, .failed

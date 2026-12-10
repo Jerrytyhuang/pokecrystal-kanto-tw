@@ -5,7 +5,8 @@ rival -> Route 30/31 -> Violet -> Sprout Tower -> Falkner.  Joypad input only, p
 checkpoints (same helpers as play_round1_m2.py).  `--list` prints the segments."""
 from __future__ import annotations
 import sys
-SEGMENTS = ["seg24_start", "seg24_oak_waterfall", "seg24_to_gate"]
+SEGMENTS = ["seg24_start", "seg24_oak_waterfall", "seg24_to_gate", "seg25_route26", "seg25_route27_tohjo",
+            "seg25_newbark_welcome"]
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--list":
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -15,7 +16,7 @@ import play_round1_m2 as m2
 import play_slice2 as s2
 from play_slice2 import (v, pb, p1, save, load, need, log, STATS, interact, enter_door, push_until_map,
                          where, key, mash_text, fight_battle)
-from play_round1 import take_warp, go_edge, follower_present, teach_hm
+from play_round1 import take_warp, go_edge, follower_present, teach_hm, surf_to
 
 M, A = s2.M, s2.A
 
@@ -44,6 +45,72 @@ def trainer_card(tag, pages=3):
             break
     p1.settle(30)
     return texts
+
+
+# --- round-2 (Johto) trainer parties: the built data/trainers/parties.asm ------------------
+import re
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def _johto_parties():
+    """{class index (1-based, TrainerGroups order): [(size, species, first level, max level)]}"""
+    s = (ROOT / "data/trainers/parties.asm").read_text(encoding="utf-8")
+    groups = re.findall(r"^(\w+)Group:\n(.*?)(?=^\w+Group:|\Z)", s, re.M | re.S)
+    out = {}
+    for ci, (_, body) in enumerate(groups, 1):
+        parties = []
+        for chunk in re.split(r"\n\s*db -1[^\n]*", body):
+            mons = re.findall(r"^\s*db\s+(\d+),\s*(\w+)", chunk, re.M)
+            if mons:
+                parties.append((len(mons), mons[0][1], int(mons[0][0]), max(int(l) for l, _ in mons)))
+        out[ci] = parties
+    return out
+
+
+JOHTO = None
+
+
+def check_johto_battles(n0, tag):
+    """Every trainer battle since log index n0 used a party of the built (x1.5, capped) data."""
+    global JOHTO
+    JOHTO = JOHTO or _johto_parties()
+    got = STATS.get("trainer_log", [])[n0:]
+    for cls, size, sp, lv in got:
+        ok = [p for p in JOHTO.get(cls, []) if p[0] == size and s2.species_id(p[1]) == sp and p[2] == lv]
+        need(ok, f"{tag}: trainer class {cls} party ({size}, species {sp}, L{lv}) is in the built round-2 data")
+        need(ok[0][3] <= 65, f"{tag}: party max level {ok[0][3]} <= 65")
+        log(f"{tag}: round-2 party ok class {cls} {ok[0]}")
+    STATS.setdefault("johto_battles", 0)
+    STATS["johto_battles"] += len(got)
+    return len(got)
+
+
+def safe_walk(x, y, tag, tries=10):
+    """walk_robust with a rewind (other RNG) if the team faints in a battle on the way."""
+    import io
+    for attempt in range(5):
+        snap = io.BytesIO(); pb.save_state(snap)
+        s2.ALLOW_LOSS = True
+        try:
+            m2.heal_team(0.5, tag=tag)
+            return m2.walk_robust(x, y, tag, tries=tries)
+        except s2.Fainted:
+            log(f"{tag}: fainted (try {attempt}); rewinding")
+            snap.seek(0); pb.load_state(snap); v.tick(31 * (attempt + 1))
+        finally:
+            s2.ALLOW_LOSS = False
+    need(False, f"{tag}: kept fainting")
+
+
+def land(dx, dy, tag):
+    for _ in range(6):
+        if M(v.addr("wPlayerState")) == 0:
+            break
+        v.step_dir(dx, dy)
+        mash_text(max_frames=200, tag=tag)
+    need(M(v.addr("wPlayerState")) == 0, f"{tag}: on land, at {where()}")
+    v.tick(20)
 
 
 def seg24_start():
@@ -112,6 +179,93 @@ def seg24_to_gate():
     follower_present("route 26")
     v.shot("r2_route26")
     save("s72_r2_route26")
+
+
+def seg25_route26():
+    """Route 26 south (its trainers on the way) -> Route 27."""
+    load("s72_r2_route26")
+    n0 = len(STATS.get("trainer_log", []))
+    safe_walk(2, 94, "route26 south")
+    v.shot("r2_route26_south")
+    go_edge("W", "ROUTE_27", prefer_y=94)
+    follower_present("route 27 east")
+    check_johto_battles(n0, "route 26")
+    v.shot("r2_route27_east")
+    save("s73_r2_route27")
+
+
+def seg25_route27_tohjo():
+    """Route 27 east -> Surf -> Tohjo Falls (Surf, Waterfall up, the current down) -> Route 27 west."""
+    load("s73_r2_route27")
+    n0 = len(STATS.get("trainer_log", []))
+    safe_walk(46, 4, "route27 east")
+    r1.start_surf((46, 4), "left", "r2_surf_route27")
+    surf_to(40, 6, tag="route27 pond")
+    land(-1, 0, "route27 tohjo shore")
+    follower_present("route 27 (tohjo shore)")
+    take_warp(36, 5, "TOHJO_FALLS", approach=((0, 1, "up"),))
+    v.shot("r2_tohjo_east")
+    check_johto_battles(n0, "route 27 east")
+    safe_walk(22, 14, "tohjo east bank")
+    r1.start_surf((22, 14), "left", "r2_surf_tohjo")
+    surf_to(21, 10, tag="tohjo to the falls")
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    r = mash_text(tag="waterfall")
+    if r == "yesno":
+        s2.handle_yes_no("waterfall"); mash_text(tag="waterfall")
+    for _ in range(120):
+        v.tick(10)
+        if where()[2] <= 5 and p1.script_idle():
+            break
+    need(where()[2] <= 5, f"climbed the waterfall (Waterfall), at {where()}")
+    log(f"waterfall climbed to {where()}")
+    v.shot("r2_tohjo_waterfall_top")
+    surf_to(10, 7, tag="tohjo upper pool")
+    for _ in range(10):        # onto the west falls: the current carries the player down
+        v.hold("down", 8); v.tick(30)
+        if where()[2] >= 12 and p1.script_idle():
+            break
+    need(where()[2] >= 12, f"down the west falls, at {where()}")
+    surf_to(9, 14, tag="tohjo west pool")
+    land(1, 0, "tohjo west bank")
+    follower_present("tohjo west")
+    safe_walk(13, 14, "tohjo west exit")
+    need(push_until_map("down", "ROUTE_27", tries=4), f"out of Tohjo Falls, at {where()}")
+    v.tick(40)
+    follower_present("route 27 west")
+    v.shot("r2_route27_west")
+    save("s74_r2_route27_west")
+
+
+def seg25_newbark_welcome():
+    """Kanto-style card (before) -> Surf to New Bark -> the welcome NPC -> Johto-style card (after)."""
+    load("s74_r2_route27_west")
+    need(not p1.event_set("EVENT_ENTERED_JOHTO_TW"), "not welcomed yet")
+    t = trainer_card("r2_card_before_welcome", pages=2)
+    need("★冠軍" in t[0], "card before the welcome: champion star")
+    safe_walk(18, 10, "route27 west shore")
+    r1.start_surf((18, 10), "up", "r2_surf_newbark")
+    surf_to(0, 8, tag="route27 to new bark")
+    need(push_until_map("left", "NEW_BARK_TOWN", tries=4), f"into New Bark Town, at {where()}")
+    v.tick(20)
+    surf_to(18, 8, tag="new bark shore")
+    p1.FACING_CHECK = True
+    v.step_dir(-1, 0)        # ashore on (17, 8): the welcome scene starts
+    for _ in range(40):
+        mash_text(max_frames=400, tag="new bark welcome")
+        if p1.event_set("EVENT_ENTERED_JOHTO_TW") and p1.script_idle():
+            break
+        v.tick(20)
+    p1.FACING_CHECK = False
+    need(p1.event_set("EVENT_ENTERED_JOHTO_TW"), "New Bark welcome seen (EVENT_ENTERED_JOHTO_TW)")
+    need(any("地區的第一步了" in d for d in s2.DIALOGUE), "the welcome line was shown")
+    v.tick(30)
+    follower_present("new bark")
+    v.shot("r2_newbark_after_welcome")
+    t = trainer_card("r2_card_after_welcome", pages=3)
+    need("★冠軍" in t[0], "card after the welcome: champion star")
+    log(f"card pages after welcome: {[x[:40] for x in t]}")
+    save("s75_r2_newbark")
 
 
 if __name__ == "__main__":

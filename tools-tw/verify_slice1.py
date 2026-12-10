@@ -172,6 +172,18 @@ def map_grid(key: tuple[int, int]) -> list[list[str]]:
             g[by * 2 + 1][bx * 2 + 1] = tiles[3]
     for bx, by in meta.get("block", []):
         g[by][bx] = "WALL"
+    if g.crystal_ledges:
+        # Crystal tilesets draw some plain ground with warp collision (Route 27's wooden
+        # steps are COLL_LADDER): only tiles with a warp_event are warps
+        try:
+            src = (ROOT / "maps" / f"{meta['name']}.asm").read_text(encoding="utf-8")
+            wl = {(int(m[1]), int(m[2])) for m in re.finditer(r"^\s*warp_event\s+(\d+),\s*(\d+)", src, re.M)}
+            for yy in range(th):
+                for xx in range(tw):
+                    if g[yy][xx] in ("LADDER",) and (xx, yy) not in wl:
+                        g[yy][xx] = "FLOOR"
+        except FileNotFoundError:
+            pass
     GRID_CACHE[key] = g
     return g
 

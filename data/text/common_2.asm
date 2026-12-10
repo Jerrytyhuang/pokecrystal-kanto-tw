@@ -335,18 +335,17 @@ _AskSurfText::
 
 _UseWaterfallText::
 	text_ram wStringBuffer2
-	text " used"
-	line "WATERFALL!"
+	text "使用了"
+	line "攀瀑！"
 	done
 
 _HugeWaterfallText::
-	text "Wow, it's a huge"
-	line "waterfall."
+	text "哇，"
+	line "好大的瀑布。"
 	done
 
 _AskWaterfallText::
-	text "Do you want to use"
-	line "WATERFALL?"
+	text "要使用攀瀑嗎？"
 	done
 
 _UseDigText::
@@ -411,24 +410,19 @@ _BouldersMayMoveText::
 
 _UseWhirlpoolText::
 	text_ram wStringBuffer2
-	text " used"
-	line "WHIRLPOOL!"
+	text "使用了"
+	line "漩渦！"
 	prompt
 
 _MayPassWhirlpoolText::
-	text "It's a vicious"
-	line "whirlpool!"
-
-	para "A #MON may be"
-	line "able to pass it."
+	text "好兇猛的漩渦！"
+	para "寶可夢也許"
+	line "能通過。"
 	done
 
 _AskWhirlpoolText::
-	text "A whirlpool is in"
-	line "the way."
-
-	para "Want to use"
-	line "WHIRLPOOL?"
+	text "漩渦擋住了去路。"
+	para "要使用漩渦嗎？"
 	done
 
 _UseHeadbuttText::
@@ -438,7 +432,7 @@ _UseHeadbuttText::
 	prompt
 
 _HeadbuttNothingText::
-	text "Nope. Nothing…"
+	text "什麼也沒有……"
 	done
 
 _AskHeadbuttText::
