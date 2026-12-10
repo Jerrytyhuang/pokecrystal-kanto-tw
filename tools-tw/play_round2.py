@@ -18,7 +18,7 @@ import play_round1_m2 as m2
 import play_slice2 as s2
 from play_slice2 import (v, pb, p1, save, load, need, log, STATS, interact, enter_door, push_until_map,
                          where, key, mash_text, fight_battle)
-from play_round1 import take_warp, go_edge, follower_present, teach_hm, surf_to
+from play_round1 import take_warp, go_edge, follower_present, teach_hm, surf_to, surf_off
 
 M, A = s2.M, s2.A
 
@@ -229,8 +229,11 @@ def seg25_route27_tohjo():
     log(f"waterfall climbed to {where()}")
     v.shot("r2_tohjo_waterfall_top")
     surf_to(10, 7, tag="tohjo upper pool")
-    for _ in range(10):        # onto the west falls: the current carries the player down
-        v.hold("down", 8); v.tick(30)
+    for _ in range(30):        # down the west falls
+        if v.in_battle():
+            fight_battle()
+        mash_text(max_frames=200, tag="west falls")
+        v.hold("down", 16); v.tick(30)
         if where()[2] >= 12 and p1.script_idle():
             break
     need(where()[2] >= 12, f"down the west falls, at {where()}")
@@ -550,9 +553,12 @@ def seg29_kanto_return():
         if where()[2] <= 7 and p1.script_idle():
             break
     need(where()[2] <= 7, f"climbed the west falls, at {where()}")
-    surf_to(21, 6, tag="tohjo upper pool east")
-    for _ in range(10):
-        v.hold("down", 8); v.tick(30)
+    surf_to(21, 5, tag="tohjo upper pool east")
+    for _ in range(30):
+        if v.in_battle():
+            fight_battle()
+        mash_text(max_frames=200, tag="east falls")
+        v.hold("down", 16); v.tick(30)
         if where()[2] >= 10 and p1.script_idle():
             break
     need(where()[2] >= 10, f"down the east falls, at {where()}")
@@ -570,7 +576,7 @@ def seg29_kanto_return():
     take_warp(17, 7, "ROUTE_22", approach=((0, -1, "down"),))
     v.tick(40)
     go_edge("E", "VIRIDIAN_CITY")
-    era = M(v.addr("wKantoEra"))
+    era = M(v.addr("wEventFlags") + (p1.event_index("EVENT_HIDE_OAKS_ASSISTANTS") + 1) // 8)  # wKantoEra
     need(era < 3, f"Kanto still in the Gen 1 era after entering Johto (wKantoEra {era})")
     need(where()[0] == key("VIRIDIAN_CITY"), f"Viridian City, at {where()}")
     follower_present("viridian (back from johto)")
