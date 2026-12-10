@@ -374,3 +374,31 @@ def check_restores(tag=""):
     if new:
         RESTORE["hits"].append((tag, new))
     return new
+
+
+def stale_keys():
+    """Glyph-cache invariant (a hit in TW_TryPlaceCJK trusts it): every ring slot with an owner key
+    must hold that glyph's bitmap in VRAM.  Returns [(slot, char, why)] for slots whose VRAM tiles
+    differ from their key (a later redraw of that glyph would show the wrong character).
+    Slots >= 24 (bank-1 / low ring) are only checked while wTWAltOK says they exist."""
+    import play_slice1 as p1
+    mode = p1.alt_mode()
+    k2c = p1.key_to_char()
+    g = v.addr("wTWSlotGlyph")
+    keys = [pb.memory[2, g + 2 * i] | pb.memory[2, g + 2 * i + 1] << 8 for i in range(54)]
+    bad = []
+    for sl, key in enumerate(keys):
+        if not key & 0x7fff or (key & 0x7fff) not in k2c:
+            continue
+        if sl < 24:
+            t, bank = 0x80 + 4 * sl, 0
+        elif mode == 1 and sl - 24 < 30:
+            t, bank = 4 * (sl - 24), 1
+        elif mode == 2 and sl - 24 < 24:
+            t, bank = 4 * (sl - 24), 0
+        else:
+            continue
+        want = glyph_bits((key & 0x7fff) - 1)
+        if not _matches(cell_bits(t, bank), want, key & 0x8000):
+            bad.append((sl, k2c[key & 0x7fff], "VRAM != key"))
+    return bad

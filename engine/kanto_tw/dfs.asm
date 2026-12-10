@@ -13,7 +13,12 @@ DEF TW_RING_SLOTS EQU 24
 ; Tiles $78-$7F are left alone (the stats screen uses bank-1 tile $7F).
 DEF TW_ALT_SLOTS EQU 30
 DEF TW_TOTAL_SLOTS EQU TW_RING_SLOTS + TW_ALT_SLOTS
+DEF TW_HOLD_FRAMES EQU 90 ; how long TW_KeepDisplayedGlyphs holds a closed menu's slots back
 DEF TW_LOW_SLOTS EQU 24 ; wTWAltOK 2: the "alt" slots are bank 0 tiles $00-$5F instead
+; wTWAltOK 3 (overworld, tileset loaded): the tileset's second half fills VRAM
+; bank 1 tiles $00-$5F, so only alt slots 24-29 (bank 1 tiles $60-$77) are free:
+; 6 extra glyph slots for the save info box + overwrite prompt, dialogue, etc.
+DEF TW_OW_ALT_FIRST EQU 24
 
 ; wTWDestHL  = destination in wTilemap
 ; wTWHandled = 1 if a CJK character was printed
@@ -745,6 +750,19 @@ TW_AllocSlot:
 	ret
 
 .no_alt_scan
+	; alt slots below wTWAltFirst hold the overworld tileset / the stats screen's
+	; animated pic: never handed out
+	ld a, [wTWAltFirst]
+	and a
+	jr z, .no_resv
+	ld c, a
+	ld hl, wTWSlotUsed + TW_RING_SLOTS
+	ld a, 2
+.resv
+	ld [hli], a
+	dec c
+	jr nz, .resv
+.no_resv
 	; pass 1: free slots (main ring, then the bank-1 ring)
 	; pass 2: main-ring slots held only by a backup (a restore re-draws them
 	;         from the recorded owner keys)
@@ -792,6 +810,16 @@ TW_AllocSlot:
 	xor a
 .aptr_ok
 	ld b, a
+	call TW_AltFirst
+	cp b
+	jr c, .aptr_ok2
+	ld b, a
+.aptr_ok2
+	call TW_AltFirst
+	ld h, a
+	ld a, c
+	sub h
+	ld c, a ; usable alt slots
 .afind
 	ld a, b
 	add LOW(wTWSlotUsed + TW_RING_SLOTS)
@@ -804,7 +832,8 @@ TW_AllocSlot:
 	call TW_AltSlotCount
 	cp b
 	jr nz, .awrap_ok
-	ld b, 0
+	call TW_AltFirst
+	ld b, a
 .awrap_ok
 	dec c
 	jr nz, .afind
@@ -839,7 +868,7 @@ TW_AllocSlot:
 	inc a
 	cp c
 	jr c, .astore
-	xor a
+	call TW_AltFirst
 .astore
 	ld [wTWAltPtr], a
 	ld a, b
@@ -933,8 +962,116 @@ TW_KeepDisplayedGlyphs::
 	ld a, b
 	or c
 	jr nz, .loop
+	; Keep them after the restore too: the closing menu's glyph cells leave wTilemap now, but
+	; the LCD shows them until the BG map is refreshed (the battle menu's 戰鬥 / 寶可夢 cells
+	; flashed as 屬性 / 電... while the FIGHT move box was drawn; free slots are used first).
+	call TW_HoldTouch
+	ld hl, wTWBackupMask
+	ld de, wTWHoldMask
+	ld c, TW_TOTAL_SLOTS
+.hold_or
+	ld a, [de]
+	or [hl]
+	ld [de], a
+	inc hl
+	inc de
+	dec c
+	jr nz, .hold_or
 	pop af
 	ldh [rWBK], a
+	ret
+
+; Start a fresh hold window when the last one has expired (rWBK = bank of wTWHoldMask).
+; Clobbers a, bc, hl.
+TW_HoldTouch:
+	ldh a, [hVBlankCounter]
+	ld hl, wTWHoldStamp
+	sub [hl]
+	cp TW_HOLD_FRAMES
+	ret c
+	ldh a, [hVBlankCounter]
+	ld [hl], a
+	ld hl, wTWHoldMask
+	ld bc, TW_TOTAL_SLOTS
+	xor a
+	jp ByteFill
+
+; Before a box is blanked in wTilemap: hold back the glyph slots of the cells it shows (hl =
+; top-left cell in wTilemap, b = rows, c = columns). Their tiles are still what the LCD displays
+; until the BG map is refreshed, so they must not be recycled for the text that is drawn next.
+; Preserves everything but a.
+TW_HoldCells::
+	push bc
+	push de
+	push hl
+	ldh a, [rWBK]
+	push af
+	push hl
+	push bc
+	ld a, BANK(wTWHoldMask)
+	ldh [rWBK], a
+	call TW_HoldTouch
+	pop bc
+	pop hl
+.row
+	push bc
+	push hl
+.col
+	ld a, [hl]
+	sub $80
+	cp TW_RING_SLOTS * 4
+	jr nc, .not_main
+	rrca
+	rrca
+	and $3f
+	jr .mark
+.not_main
+	ld a, [wTWAltOK]
+	and a
+	jr z, .next
+	ld a, [hl]
+	cp TW_ALT_SLOTS * 4
+	jr nc, .next
+	ld d, a
+	ld a, [wTWAltOK]
+	cp 2
+	jr z, .alt_mark ; low ring: bank-0 tile ids, no attribute
+	push hl
+	push bc
+	ld bc, wAttrmap - wTilemap
+	add hl, bc
+	bit B_OAM_BANK1, [hl]
+	pop bc
+	pop hl
+	jr z, .next
+.alt_mark
+	ld a, d
+	srl a
+	srl a
+	add TW_RING_SLOTS
+.mark
+	push hl
+	ld e, a
+	ld d, 0
+	ld hl, wTWHoldMask
+	add hl, de
+	ld [hl], 1
+	pop hl
+.next
+	inc hl
+	dec c
+	jr nz, .col
+	pop hl
+	ld bc, SCREEN_WIDTH
+	add hl, bc
+	pop bc
+	dec b
+	jr nz, .row
+	pop af
+	ldh [rWBK], a
+	pop hl
+	pop de
+	pop bc
 	ret
 
 TW_HealTempRestore::
@@ -1238,10 +1375,22 @@ TW_HealCollect:
 ; Rebuild wTWBackupMask (WRAM bank 2 must be mapped): 1 for every slot whose
 ; tiles appear in wTempTilemap or in the window stack (WRAM bank 7).
 TW_BuildBackupMask:
-	ld hl, wTWBackupMask
+	; held slots (see TW_KeepDisplayedGlyphs) expire after TW_HOLD_FRAMES frames: the BG map has
+	; caught up with wTilemap long before that
+	ldh a, [hVBlankCounter]
+	ld hl, wTWHoldStamp
+	sub [hl]
+	cp TW_HOLD_FRAMES
+	jr c, .hold_young
+	ld hl, wTWHoldMask
 	ld bc, TW_TOTAL_SLOTS
 	xor a
 	call ByteFill
+.hold_young
+	ld hl, wTWHoldMask
+	ld de, wTWBackupMask
+	ld bc, TW_TOTAL_SLOTS
+	call CopyBytes
 	assert BANK(wTempTilemap) == BANK(wTWBackupMask)
 	ld a, [wTWTempPreAlt]
 	ld [wTWMarkNoAlt], a
@@ -1340,6 +1489,29 @@ TW_MarkBackupTile:
 	pop hl
 	ret
 
+TW_AltFirst:
+; a = first usable alt slot. Keeps bc, de.
+	ld a, [wTWAltFirst]
+	ret
+
+; Stats screen: the animated front pic (base frame + delta frames, up to 98 tiles) is
+; loaded into VRAM bank 1 $9000 (alt slots 0-24) and read by the animation, so
+; glyphs must not use those slots until it has finished.
+TW_StatsAnimReserve::
+	ld a, 25
+	ld [wTWAltFirst], a
+	ret
+
+TW_StatsAnimRelease::
+	ld a, [wTWAltOK]
+	cp 3
+	ld a, 0
+	jr nz, .set
+	ld a, TW_OW_ALT_FIRST
+.set
+	ld [wTWAltFirst], a
+	ret
+
 TW_AltSlotCount:
 ; a = slots in the alt ring (TW_LOW_SLOTS for the bank-0 low ring). Flags clobbered.
 	ld a, [wTWAltOK]
@@ -1354,6 +1526,8 @@ TW_EnableAltRing::
 	ld a, 1
 	ld [wTWAltOK], a
 	xor a
+	ld [wTWAltFirst], a
+	xor a
 	ld [wTWBackupOK], a
 	ret
 
@@ -1364,7 +1538,10 @@ TW_EnableAltRing::
 TW_AltRingFloor:
 	ld a, [wTWAltOK]
 	and a
+	jr z, .floor
+	cp 3
 	ret nz
+.floor
 	push hl
 	ld a, [wWindowStackPointer]
 	ld l, a
@@ -1395,13 +1572,18 @@ TW_EnableLowRing::
 	ld a, 2
 	ld [wTWAltOK], a
 	xor a
+	ld [wTWAltFirst], a
+	xor a
 	ld [wTWBackupOK], a
 	ret
 
 TW_DisableAltRing::
 ; The overworld tileset is (re)loaded into VRAM bank 1 $9000.
-	xor a
+	ld a, 3
 	ld [wTWAltOK], a
+	ld a, TW_OW_ALT_FIRST
+	ld [wTWAltFirst], a
+	xor a
 	ld [wTWBackupOK], a
 	ldh a, [rWBK]
 	push af
@@ -1617,6 +1799,22 @@ TW_RecordCells:
 ; that still show a bank-1 glyph tile (CGB layouts rebuild wAttrmap).
 ; hl, b, c as in ClearBox after pointing hl at wAttrmap:
 ; keep palette bits, clear VRAM bank 1 + flips on a c-wide, b-tall box.
+TW_ClearBox::
+; ClearBox body: hl = top-left cell in wTilemap, b rows, c columns. Preserves de.
+	push de
+	call TW_HoldCells
+	push hl
+	push bc
+	ld a, ' '
+	call FillBoxWithByte
+	pop bc
+	pop hl
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	call TW_ClearBoxKeepPal
+	pop de
+	ret
+
 TW_ClearBoxKeepPal::
 .row
 	push bc

@@ -4,17 +4,16 @@ ClearBox::
 ; Palette bits are kept: battle pics and HUDs must not be forced onto
 ; the text palette (that made the player back pic, or any later send-out /
 ; move / bag / switch redraw, go black-and-white).
-	ld a, ' '
-	push hl
-	push bc
-	call FillBoxWithByte
-	pop bc
-	pop hl
-	push de
-	ld de, wAttrmap - wTilemap
-	add hl, de
-	pop de
-	farcall TW_ClearBoxKeepPal
+; Kanto TW: TW_ClearBox also holds back the glyph slots of the cells it
+; blanks (the LCD still shows them until the BG map is refreshed).
+	; (not farcall: that would clobber hl)
+	ldh a, [hROMBank]
+	push af
+	ld a, BANK(TW_ClearBox)
+	rst Bankswitch
+	call TW_ClearBox
+	pop af
+	rst Bankswitch
 	ret
 
 

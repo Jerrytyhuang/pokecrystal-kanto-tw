@@ -894,6 +894,7 @@ wTWNameCache:: db ; last drawn wNamingScreenCurNameLength ($ff = redraw)
 wTWGlyphKey:: dw
 wTWTileAttr:: db ; BG attribute of the glyph being placed
 wTWAltOK:: db ; 1 = VRAM bank 1 $9000 is free (no overworld tileset)
+wTWAltFirst:: db ; alt slots 0..n-1 are not ours: the overworld tileset (24) or the stats screen's animated pic (25)
 wTWHealCount:: db
 wTWSkipHeal:: db ; 1 = the next window restore is closed again at once: no glyph re-draw
 wTWBackupOK:: db ; 0 = wTWBackupMask must be rebuilt (a backup changed)
@@ -1944,6 +1945,11 @@ wTWSlotUsed:: ds 54
 ; slots whose tiles a screen backup (wTempTilemap / window stack) refers to;
 ; rebuilt by TW_AllocSlot when wTWBackupOK is 0
 wTWBackupMask:: ds 54
+; slots whose glyphs were on the LCD when a menu / saved screen was torn down (TW_KeepDisplayedGlyphs).
+; wTilemap no longer shows them but the BG map still does until the next WaitBGMap, so they are
+; handed out only after the free slots (state 1) until it expires (TW_HOLD_FRAMES after wTWHoldStamp).
+wTWHoldMask:: ds 54
+wTWHoldStamp:: db ; hVBlankCounter when wTWHoldMask was last set
 ; glyph owner keys of the main ring (slots 0-23) when a screen backup was taken:
 ; restored glyph cells whose slot changed owner since are re-drawn (TW_HealRegion)
 wTWTempKeys:: ds TW_RING_KEYS_SIZE

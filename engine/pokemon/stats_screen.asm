@@ -133,11 +133,23 @@ StatsScreen_WaitAnim:
 .try_anim
 	farcall SetUpPokeAnim
 	jr nc, .finish
+	farcall TW_StatsAnimRelease ; the pic animation is over: its VRAM tiles are free again
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_EGG, [hl]
 .finish
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_MON, [hl]
+	; Kanto TW: glyph cells carry a VRAM-bank attribute (alt ring), so a freshly drawn
+	; page needs the attribute map sent too, not only the tile ids
+	ld a, [wTWAttrDirty]
+	and a
+	jr z, .tiles_only
+	xor a
+	ld [wTWAttrDirty], a
+	farcall HDMATransferAttrmapAndTilemapToWRAMBank3
+	ret
+
+.tiles_only
 	farcall HDMATransferTilemapToWRAMBank3
 	ret
 
@@ -154,6 +166,7 @@ StatsScreen_Exit:
 	ret
 
 MonStatsInit:
+	farcall TW_StatsAnimReserve
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_EGG, [hl]
 	call ClearBGPalettes
@@ -176,6 +189,7 @@ MonStatsInit:
 	ret
 
 EggStatsInit:
+	farcall TW_StatsAnimReserve
 	call EggStatsScreen
 	ld a, [wJumptableIndex]
 	inc a
@@ -563,6 +577,8 @@ StatsScreen_LoadGFX:
 	ld c, a
 	farcall LoadStatsScreenPals
 	call DelayFrame
+	ld a, 1
+	ld [wTWAttrDirty], a ; the page just drawn: send its attributes too
 	ld hl, wStatsScreenFlags
 	set STATS_SCREEN_ANIMATE_MON, [hl]
 	ret
