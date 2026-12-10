@@ -324,7 +324,7 @@ TrainerCard_Page1_PrintChampionStar:
 	jp PlaceString
 
 .KantoChampion:
-	db "★關都冠軍@"
+	db "★冠軍@"
 
 TrainerCard_Page1_PrintDexCaught_GameTime:
 	hlcoord 2, 10

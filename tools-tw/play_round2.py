@@ -24,6 +24,28 @@ def event_set(name):
     return p1.event_set(name)
 
 
+def trainer_card(tag, pages=3):
+    """Start menu -> trainer card; shots of page 1..pages (A turns the page)."""
+    v.tap("start", 6, 30); p1.settle(20)
+    rows = p1.screen_text()
+    bi = next(i for i, r in enumerate(rows) if "背包" in r)
+    label = rows[bi + 2].replace("▶", "").strip()     # the player's name: the trainer card
+    need(label and p1.menu_select(label), f"start menu: trainer card ({label!r})")
+    p1.settle(60)
+    texts = []
+    for pg in range(1, pages + 1):
+        if pg > 1:
+            v.tap("a", 4, 60); p1.settle(30)
+        v.shot(f"{tag}_p{pg}")
+        texts.append("".join(p1.screen_text()))
+    for _ in range(10):
+        v.tap("b", 4, 20)
+        if p1.script_idle() and "關閉" not in "".join(p1.screen_text()):
+            break
+    p1.settle(30)
+    return texts
+
+
 def seg24_start():
     """Boot with KTW_RAM=<round-1 Hall of Fame save>, Continue -> Pallet Town."""
     for i in range(80):
@@ -44,6 +66,8 @@ def seg24_start():
     need(p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1"), "round 1 cleared")
     log(f"continued at {where()} team {m2.team_str()}")
     v.shot("r2_pallet_start")
+    t = trainer_card("r2_card_kanto_star", pages=2)
+    need("★冠軍" in t[0], "trainer card page 1: the round-1 champion star")
     save("s70_r2_pallet")
 
 
