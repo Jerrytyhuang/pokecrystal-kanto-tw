@@ -1,0 +1,10 @@
+#path data/text/common_3.asm
+_PhoneWrongNumberText = 咦？抱歉，/打錯了！
+_PhoneClickText = 喀嚓！
+_PhoneOutOfAreaText = 您撥的號碼/不在服務區內。
+_PhoneJustTalkToThemText = 直接去跟/那個人說話吧！
+_PhoneThankYouText = 謝謝！
+_GearOutOfServiceText = 你在服務區外。
+_PokegearAskWhoCallText = 你要打電話/給誰？
+_PokegearPressButtonText = 按任意鍵離開。
+_PokegearAskDeleteText = 要刪除這個/電話號碼嗎？

@@ -2120,3 +2120,11 @@
 	charmap "饒", $09, $56
 	charmap "髓", $09, $57
 	charmap "黏", $09, $58
+	charmap "似", $09, $59
+	charmap "勉", $09, $5a
+	charmap "喀", $09, $5b
+	charmap "嚓", $09, $5c
+	charmap "妍", $09, $5d
+	charmap "撥", $09, $5e
+	charmap "棲", $09, $5f
+	charmap "陣", $09, $60

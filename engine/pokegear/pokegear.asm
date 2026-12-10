@@ -320,7 +320,7 @@ InitPokegearTilemap:
 	ret
 
 .switch
-	db " SWITCH▶@"
+	db " 切換▶@"
 
 .Map:
 	ld a, [wPokegearMapPlayerIconLandmark]
@@ -1249,9 +1249,9 @@ PokegearPhoneContactSubmenu:
 .CallDeleteCancelStrings:
 	dwcoord 10, 6
 	db 3
-	db   "CALL"
-	next "DELETE"
-	next "CANCEL"
+	db   "打電話"
+	next "刪除"
+	next "取消"
 	db   "@"
 
 .CallDeleteCancelJumptable:
@@ -1262,8 +1262,8 @@ PokegearPhoneContactSubmenu:
 .CallCancelStrings:
 	dwcoord 10, 8
 	db 2
-	db   "CALL"
-	next "CANCEL"
+	db   "打電話"
+	next "取消"
 	db   "@"
 
 .CallCancelJumptable:
@@ -2178,7 +2178,7 @@ TownMapBubble:
 	ret
 
 .Where:
-	db "Where?@"
+	db "要去哪裡？@"
 
 .Name:
 ; We need the map location of the default flypoint
@@ -2470,7 +2470,7 @@ Pokedex_GetArea:
 	ret
 
 .String_SNest:
-	db "'S NEST@"
+	db "的棲息地@"
 
 .GetAndPlaceNest:
 	ld [wTownMapCursorLandmark], a

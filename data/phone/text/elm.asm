@@ -1,211 +1,156 @@
 ElmPhoneHealYourMonText:
-	text "Hello, <PLAY_G>?"
-
-	para "Try not to overdo"
-	line "it."
-
-	para "Be sure to heal"
-	line "your #MON if"
-	cont "they are hurt."
+	text "喂，<PLAY_G>嗎？"
+	para "別太勉強自己了。"
+	para "寶可夢受傷的話，"
+	line "一定要記得"
+	cont "幫牠們治療喔。"
 	done
 
 ElmPhoneSawMrPokemonText:
-	text "Hello, <PLAY_G>?"
-
-	para "Did you meet MR."
-	line "#MON? Great!"
-	cont "Come back safely!"
+	text "喂，<PLAY_G>嗎？"
+	para "見到寶可夢爺爺"
+	line "了嗎？太好了！"
+	cont "路上小心回來喔！"
 	done
 
 ElmPhonePokemonStolenText:
-	text "<PLAY_G>? I'm very"
-	line "upset now."
-
-	para "We had a #MON"
-	line "stolen from here."
-
-	para "How could anyone"
-	line "do that?"
+	text "<PLAY_G>嗎？"
+	line "我現在非常難過。"
+	para "研究所的寶可夢"
+	line "被偷走了。"
+	para "怎麼會有人"
+	line "做這種事呢？"
 	done
 
 ElmPhoneCheckingTheEggText:
-	text "Hello, <PLAY_G>?"
-
-	para "We're checking the"
-	line "EGG now. It does"
-
-	para "appear to be a"
-	line "#MON EGG."
+	text "喂，<PLAY_G>嗎？"
+	para "我們正在調查"
+	line "那顆蛋。"
+	para "看起來確實是"
+	line "寶可夢的蛋。"
 	done
 
 ElmPhoneAssistantText:
-	text "Hello, <PLAY_G>?"
-
-	para "Did you see my"
-	line "assistant? He's at"
-
-	para "the #MON CENTER"
-	line "in VIOLET CITY."
+	text "喂，<PLAY_G>嗎？"
+	para "你見到我的助手"
+	line "了嗎？他在"
+	cont "桔梗市的"
+	cont "寶可夢中心。"
 	done
 
 ElmPhoneHowIsTheEggText:
-	text "Hello, <PLAY_G>?"
-
-	para "How's the EGG? Has"
-	line "anything changed?"
-
-	para "If anything hap-"
-	line "pens, please call."
+	text "喂，<PLAY_G>嗎？"
+	para "蛋怎麼樣了？"
+	line "有什麼變化嗎？"
+	para "如果有什麼狀況，"
+	line "請打電話給我。"
 	done
 
 ElmPhoneEggHatchedText:
-	text "Hello, <PLAY_G>?"
-	line "How is the EGG?"
-
-	para "What? It hatched?"
-	line "Wow! What kind of"
-	cont "#MON is it?"
-
-	para "Please come show"
-	line "me now!"
+	text "喂，<PLAY_G>嗎？"
+	line "蛋怎麼樣了？"
+	para "什麼？孵化了？"
+	line "哇！是什麼樣的"
+	cont "寶可夢？"
+	para "請馬上"
+	line "帶來給我看！"
 	done
 
 ElmPhoneDiscoveredHatchTimeText:
-	text "Hello, <PLAY_G>?"
-
-	para "I just made a new"
-	line "discovery."
-
-	para "The time it takes"
-	line "for an EGG to"
-
-	para "hatch depends on"
-	line "the #MON."
+	text "喂，<PLAY_G>嗎？"
+	para "我有了新的發現。"
+	para "蛋孵化所需的"
+	line "時間，會因為"
+	cont "寶可夢而不同。"
 	done
 
 ElmPhoneInvestigatingEggMovesText:
-	text "Hello, <PLAY_G>?"
-
-	para "It's still a"
-	line "mystery what kinds"
-
-	para "of moves hatched"
-	line "#MON have."
-
-	para "We're investigat-"
-	line "ing that now."
+	text "喂，<PLAY_G>嗎？"
+	para "孵化出來的"
+	line "寶可夢會哪些招式，"
+	cont "至今還是個謎。"
+	para "我們正在"
+	line "調查這件事。"
 	done
 
 ElmPhoneDiscoveredPokerusText:
-	text "Hello, <PLAY_G>?"
-
-	para "I discovered an"
-	line "odd thing."
-
-	para "Apparently there's"
-	line "something called"
-
-	para "#RUS that in-"
-	line "fects #MON."
-
-	para "Yes, it's like a"
-	line "virus, so it's"
-	cont "called #RUS."
-
-	para "It multiplies fast"
-	line "and infects other"
-
-	para "#MON too. But"
-	line "that's all."
-
-	para "It doesn't seem to"
-	line "do anything, and"
-
-	para "it goes away over"
-	line "time."
-
-	para "I guess it's"
-	line "nothing to worry"
-	cont "about. Bye!"
+	text "喂，<PLAY_G>嗎？"
+	para "我發現了一件"
+	line "奇怪的事。"
+	para "似乎有一種叫做"
+	line "寶可病毒的東西"
+	cont "會感染寶可夢。"
+	para "對，就像病毒一樣，"
+	line "所以才叫"
+	cont "寶可病毒。"
+	para "它繁殖得很快，"
+	line "也會傳染給"
+	cont "其他寶可夢。"
+	cont "不過就只是這樣。"
+	para "它好像沒有"
+	line "什麼影響，"
+	cont "過一陣子就會"
+	cont "自己消失。"
+	para "應該不用"
+	line "擔心吧。"
+	cont "再見！"
 	done
 
 ElmPhoneDisasterText:
-	text "H-hello? <PLAY_G>?"
-	line "It's a disaster!"
-
-	para "Uh, um, it's just"
-	line "terrible!"
-
-	para "What should I do?"
-	line "It… Oh, no…"
-
-	para "Please get back"
-	line "here now!"
+	text "喂、喂？<PLAY_G>嗎"
+	line "？"
+	cont "出大事了！"
+	para "呃、那個，"
+	line "真是太糟了！"
+	para "該怎麼辦才好？"
+	line "那個……啊啊……"
+	para "請你"
+	line "馬上回來！"
 	done
 
 ElmPhoneEggAssistantText:
-	text "Hello, <PLAY_G>? We"
-	line "discovered some-"
-
-	para "thing about the"
-	line "EGG!"
-
-	para "My assistant is at"
-	line "the #MON CENTER"
-
-	para "in VIOLET CITY. "
-	line "Could you talk to"
-	cont "him?"
+	text "喂，<PLAY_G>嗎？"
+	line "我們發現了"
+	cont "關於那顆蛋的事！"
+	para "我的助手在"
+	line "桔梗市的"
+	cont "寶可夢中心。"
+	para "你可以去"
+	line "跟他談談嗎？"
 	done
 
 ElmPhoneRadioTowerRocketTakeoverText:
-	text "<PLAY_G>, how are"
-	line "things going?"
-
-	para "I called because"
-	line "something weird is"
-
-	para "happening with the"
-	line "radio broadcasts."
-
-	para "They were talking"
-	line "about TEAM ROCKET."
-
-	para "<PLAY_G>, do you"
-	line "know anything"
-	cont "about it?"
-
-	para "Maybe TEAM ROCKET"
-	line "has returned. No,"
-
-	para "that just can't"
-	line "be true."
-
-	para "Sorry to bug you."
-	line "Take care!"
+	text "<PLAY_G>，"
+	line "最近還好嗎？"
+	para "我打電話來，"
+	line "是因為廣播"
+	cont "有點奇怪。"
+	para "廣播裡在說"
+	line "火箭隊的事。"
+	para "<PLAY_G>，"
+	line "你知道些什麼嗎？"
+	para "難道火箭隊"
+	line "又回來了？"
+	cont "不，不可能的。"
+	para "抱歉打擾你了。"
+	line "保重喔！"
 	done
 
 ElmPhoneGiftText:
-	text "Hello, <PLAY_G>?"
-
-	para "I have something"
-	line "here for you."
-
-	para "Could you swing by"
-	line "my LAB?"
-
-	para "See you later!"
+	text "喂，<PLAY_G>嗎？"
+	para "我這裡有"
+	line "東西要給你。"
+	para "可以來我的"
+	line "研究所一趟嗎？"
+	para "待會見！"
 	done
 
 ElmPhoneGotAholdOfSomethingNeatText:
-	text "Hello, <PLAY_G>?"
-	line "How's it going?"
-
-	para "I got ahold of"
-	line "something neat."
-
-	para "Swing by my LAB"
-	line "and pick it up!"
-
-	para "See you later!"
+	text "喂，<PLAY_G>嗎？"
+	line "最近怎麼樣？"
+	para "我拿到了"
+	line "很棒的東西。"
+	para "來我的研究所"
+	line "拿吧！"
+	para "待會見！"
 	done

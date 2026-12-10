@@ -18,7 +18,7 @@ from gen1_src import wrap  # noqa: E402
 
 TEXT_CMDS = ("text", "line", "cont", "para", "next")
 END_CMDS = ("done", "prompt", "text_end", "text_promptbutton", "text_waitbutton")
-BLOCK_RE = re.compile(r"(?m)^(\.?\w+):(?:[ \t]*;[^\n]*)?\n((?:\t(?:text|line|cont|para|next|text_ram|text_decimal|text_start|text_promptbutton|text_waitbutton|text_end|done|prompt|text_asm|sound_\w+|text_pause|text_dots|text_today|text_low|text_bcd|text_move|text_box|text_buffer|text_scroll|text_far)\b[^\n]*\n|\n(?=\t))+)")
+BLOCK_RE = re.compile(r"(?m)^(\.?\w+)::?(?:[ \t]*;[^\n]*)?\n((?:\t(?:text|line|cont|para|next|text_ram|text_decimal|text_start|text_promptbutton|text_waitbutton|text_end|done|prompt|text_asm|sound_\w+|text_pause|text_dots|text_today|text_low|text_bcd|text_move|text_box|text_buffer|text_scroll|text_far)\b[^\n]*\n|\n(?=\t))+)")
 
 
 def blocks(s):
@@ -95,8 +95,13 @@ def load(path):
 
 
 def apply(name):
-    tw = load(ROOT / "tools-tw/tw_maps" / f"{name}.tw")
+    twp = ROOT / "tools-tw/tw_maps" / f"{name}.tw"
+    tw = load(twp)
     p = ROOT / "maps" / f"{name}.asm"
+    # a first line "#path <file>" points the .tw at a non-map text file
+    first = twp.read_text(encoding="utf-8").splitlines()[:1]
+    if first and first[0].startswith("#path "):
+        p = ROOT / first[0][6:].strip()
     s = p.read_text(encoding="utf-8")
     done, out, last = set(), [], 0
     for m in blocks(s):
@@ -120,7 +125,8 @@ def apply(name):
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "dump":
-        s = (ROOT / "maps" / f"{sys.argv[2]}.asm").read_text(encoding="utf-8")
+        src = ROOT / sys.argv[2] if "/" in sys.argv[2] else ROOT / "maps" / f"{sys.argv[2]}.asm"
+        s = src.read_text(encoding="utf-8")
         for m in blocks(s):
             e = english_of(m.group(2))
             if re.search(r"[A-Za-z]{2,}", re.sub(r"\{[^}]*\}|<[^>]*>", "", e)):

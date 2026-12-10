@@ -1,0 +1,16 @@
+#path data/phone/text/elm.asm
+ElmPhoneHealYourMonText = 喂，<PLAY_G>嗎？|別太勉強自己了。|寶可夢受傷的話，/一定要記得/幫牠們治療喔。
+ElmPhoneSawMrPokemonText = 喂，<PLAY_G>嗎？|見到寶可夢爺爺/了嗎？太好了！/路上小心回來喔！
+ElmPhonePokemonStolenText = <PLAY_G>嗎？/我現在非常難過。|研究所的寶可夢/被偷走了。|怎麼會有人/做這種事呢？
+ElmPhoneCheckingTheEggText = 喂，<PLAY_G>嗎？|我們正在調查/那顆蛋。|看起來確實是/寶可夢的蛋。
+ElmPhoneAssistantText = 喂，<PLAY_G>嗎？|你見到我的助手/了嗎？他在/桔梗市的/寶可夢中心。
+ElmPhoneHowIsTheEggText = 喂，<PLAY_G>嗎？|蛋怎麼樣了？/有什麼變化嗎？|如果有什麼狀況，/請打電話給我。
+ElmPhoneEggHatchedText = 喂，<PLAY_G>嗎？/蛋怎麼樣了？|什麼？孵化了？/哇！是什麼樣的/寶可夢？|請馬上/帶來給我看！
+ElmPhoneDiscoveredHatchTimeText = 喂，<PLAY_G>嗎？|我有了新的發現。|蛋孵化所需的/時間，會因為/寶可夢而不同。
+ElmPhoneInvestigatingEggMovesText = 喂，<PLAY_G>嗎？|孵化出來的/寶可夢會哪些招式，/至今還是個謎。|我們正在/調查這件事。
+ElmPhoneDiscoveredPokerusText = 喂，<PLAY_G>嗎？|我發現了一件/奇怪的事。|似乎有一種叫做/寶可病毒的東西/會感染寶可夢。|對，就像病毒一樣，/所以才叫/寶可病毒。|它繁殖得很快，/也會傳染給/其他寶可夢。/不過就只是這樣。|它好像沒有/什麼影響，/過一陣子就會/自己消失。|應該不用/擔心吧。/再見！
+ElmPhoneDisasterText = 喂、喂？<PLAY_G>嗎？/出大事了！|呃、那個，/真是太糟了！|該怎麼辦才好？/那個……啊啊……|請你/馬上回來！
+ElmPhoneEggAssistantText = 喂，<PLAY_G>嗎？/我們發現了/關於那顆蛋的事！|我的助手在/桔梗市的/寶可夢中心。|你可以去/跟他談談嗎？
+ElmPhoneRadioTowerRocketTakeoverText = <PLAY_G>，/最近還好嗎？|我打電話來，/是因為廣播/有點奇怪。|廣播裡在說/火箭隊的事。|<PLAY_G>，/你知道些什麼嗎？|難道火箭隊/又回來了？/不，不可能的。|抱歉打擾你了。/保重喔！
+ElmPhoneGiftText = 喂，<PLAY_G>嗎？|我這裡有/東西要給你。|可以來我的/研究所一趟嗎？|待會見！
+ElmPhoneGotAholdOfSomethingNeatText = 喂，<PLAY_G>嗎？/最近怎麼樣？|我拿到了/很棒的東西。|來我的研究所/拿吧！|待會見！

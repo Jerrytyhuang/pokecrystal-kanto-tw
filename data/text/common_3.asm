@@ -867,12 +867,12 @@ _MobileCardFolderFinishRegisteringCardsText::
 	done
 
 _PhoneWrongNumberText::
-	text "Huh? Sorry, wrong"
-	line "number!"
+	text "咦？抱歉，"
+	line "打錯了！"
 	done
 
 _PhoneClickText::
-	text "Click!"
+	text "喀嚓！"
 	done
 
 _PhoneEllipseText::
@@ -880,17 +880,17 @@ _PhoneEllipseText::
 	done
 
 _PhoneOutOfAreaText::
-	text "That number is out"
-	line "of the area."
+	text "您撥的號碼"
+	line "不在服務區內。"
 	done
 
 _PhoneJustTalkToThemText::
-	text "Just go talk to"
-	line "that person!"
+	text "直接去跟"
+	line "那個人說話吧！"
 	done
 
 _PhoneThankYouText::
-	text "Thank you!"
+	text "謝謝！"
 	done
 
 _SpaceSpaceColonText:: ; unreferenced
@@ -1041,23 +1041,21 @@ _GearEllipseText::
 	done
 
 _GearOutOfServiceText::
-	text "You're out of the"
-	line "service area."
+	text "你在服務區外。"
 	prompt
 
 _PokegearAskWhoCallText::
-	text "Whom do you want"
-	line "to call?"
+	text "你要打電話"
+	line "給誰？"
 	done
 
 _PokegearPressButtonText::
-	text "Press any button"
-	line "to exit."
+	text "按任意鍵離開。"
 	done
 
 _PokegearAskDeleteText::
-	text "Delete this stored"
-	line "phone number?"
+	text "要刪除這個"
+	line "電話號碼嗎？"
 	done
 
 _BuenaAskWhichPrizeText::
