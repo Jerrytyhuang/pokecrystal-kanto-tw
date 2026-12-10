@@ -1,3 +1,34 @@
+# PIKACHU LEARNS SURF AT L10 (task 2026-12-10 16:07 Asia/Taipei) - owner [pt118u]: 10級學衝浪
+- Change: `db 10, SURF` added to PikachuEvosAttacks (data/pokemon/evos_attacks.asm), between L8 THUNDER_WAVE and
+  L11 QUICK_ATTACK. HM03 compatibility kept (SURF still in Pikachu's tmhm list, 44d5caa). No engine change; the
+  field-move / A-press Surf and the surfboard sprite (PLAYER_SURF_PIKA) are unchanged.
+- ROM SHA1 d855b47a979a487526a1fda81ecd783220d193b5 (2 MB MBC3+RTC, ROMX 75638 B free); regen.sh rc=0, all lints OK.
+- TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-2241307.bps (v1.0) SHA1 21b1dc2c786ec0d0d53d278e7649b25b3660c6f7,
+  .ips (v1.0/v1.1) SHA1 844f9bab991675c573bd7958c891615b70cb5ebf -> all give d855b47a. Previous NEWEST-44d5caa renamed to
+  pokecrystal-kanto-tw-test-44d5caa.*. Official patches/pokecrystal-kanto-tw.* unchanged (7e42554d / e8e61491 -> 47e36d25).
+- Starter / gift levels:
+  - Oak's Lab starter: `givepoke PIKACHU, 5` -> learns Surf naturally at L10 (normal level-up prompt).
+  - Celadon Game Corner prize: `givepoke PIKACHU, 25`. A generated mon runs FillMoves (engine/pokemon/move_mon.asm),
+    which applies every level-up move up to its level; with 4 full slots the oldest is shifted out. Order up to L25:
+    Thundershock, Growl, Tail Whip, Thunder Wave, SURF, Quick Attack, Double Team, Slam -> final set
+    SURF, Quick Attack, Double Team, Slam. So a prize Pikachu already has Surf when received (no prompt).
+    Decision: no extra code; rely on FillMoves. (Code analysis; the prize purchase itself was not played: 0 coins.)
+  - A Pikachu already in the party that is above L10 (e.g. an existing save made before this change) does NOT get
+    Surf retroactively: level-up FillMoves skips entries at or below the previous level. It can still learn Surf via HM03.
+    Wild Pikachu are L4 (Viridian Forest), so they learn it at L10 too.
+- Level-up prompt text is zh-TW: 「皮皮／想要學習／衝浪」->「要忘記舊招式來／學習衝浪嗎？」 是/否 -> 「要忘記／哪個招式？」 ->
+  「1、2…噗！」. At L10 the starter already has 4 moves (L8 Thunder Wave), so it goes through the forget flow.
+- Verified (tools-tw/play_l10.py + run_slice2_full.sh from the L10 checkpoint, joypad only), PyBoy + mGBA:
+  - Route 1 grind from s5_route1_south (Pikachu L6): L10 -> forget-move flow -> forgot Growl -> moves
+    [Thundershock, SURF, Tail Whip, Thunder Wave].
+  - Continued the round-1 story chain with that Pikachu up to s50_pallet (after Sabrina): Pikachu L63 keeps Surf
+    (moves Slam, Surf, Thunderbolt, Thunder). Harness FORGET_ORDER extended with Thunderbolt/Agility/Thunder/Light Screen
+    (Surf never chosen).
+  - Pallet (5,13) facing down, A-press on water -> wPlayerState 8 (PLAYER_SURF_PIKA), surfboard Pikachu sprite;
+    surfing south and the Pallet -> Route 21 connection keep 8 (screenshot sp_l10_pika_surf_route21).
+- PKHeX: a save at s50_pallet (PyBoy and mGBA) shows Pikachu L63 "Invalid Move 2: Invalid Move" (Surf). This is
+  EXPECTED: Crystal's Pikachu learnset has no Surf, and the owner accepted it ([pt118u]). The other party mons are valid.
+
 # SURFING PIKACHU (task 2026-12-10 13:45 Asia/Taipei) - owner: 衝浪的寶可夢如果是皮卡丘系統預設就有衝浪板皮卡丘的圖
 - Commit 44d5caa. ROM SHA1 5bd5f14856ecfc94a3124bf33de8ffa36ceb360f (2 MB MBC3+RTC, ROMX 75640 B free).
 - TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-44d5caa.bps SHA1 c5d83da1f822e5a4f58b7f58bacd497c278acb15 (v1.0),
