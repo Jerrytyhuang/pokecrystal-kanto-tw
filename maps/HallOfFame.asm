@@ -31,6 +31,8 @@ HallOfFameEnterScript:
 	setval HEALMACHINE_HALL_OF_FAME
 	special HealMachineAnim
 	setevent EVENT_BEAT_ELITE_FOUR
+	; Kanto TW: Kanto turns into the GSC layout (round 3) only now, after the Johto Champion
+	loadmem wKantoEra, KANTO_ERA_GSC
 	setevent EVENT_TELEPORT_GUY
 	setevent EVENT_RIVAL_SPROUT_TOWER
 	clearevent EVENT_RED_IN_MT_SILVER

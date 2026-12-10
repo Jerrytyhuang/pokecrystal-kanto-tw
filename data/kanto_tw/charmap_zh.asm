@@ -2049,3 +2049,7 @@
 	charmap "虎", $09, $0e
 	charmap "規", $09, $0f
 	charmap "悠", $09, $10
+	charmap "櫟", $09, $11
+	charmap "緣", $09, $12
+	charmap "鉢", $09, $13
+	charmap "★", $09, $14

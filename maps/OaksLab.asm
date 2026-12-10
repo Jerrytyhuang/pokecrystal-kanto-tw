@@ -507,7 +507,7 @@ OaksLabOakWaterfallText:
 	line "寶可夢聯盟接待處"
 	cont "往南走，"
 
-	para "穿過東城瀑布，"
+	para "穿過都城瀑布，"
 	line "就是城都的"
 	cont "若葉鎮了！"
 

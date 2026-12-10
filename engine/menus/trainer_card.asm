@@ -310,6 +310,22 @@ TrainerCard_PrintTopHalfOfCard:
 .HorizontalDivider:
 	db $25, $25, $25, $25, $25, $25, $25, $25, $25, $25, $25, $25, $26, -1 ; ____________>
 
+TrainerCard_Page1_PrintChampionStar:
+; Kanto TW: a star once the round-1 (Gen 1 Kanto) Champion is beaten.  Page 1 is
+; shared by the Kanto and the Johto card styles, so it stays after New Bark.
+	ld de, EVENT_KANTO_HALL_OF_FAME_G1
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ret z
+	hlcoord 2, 15
+	ld de, .KantoChampion
+	jp PlaceString
+
+.KantoChampion:
+	db "★關都冠軍@"
+
 TrainerCard_Page1_PrintDexCaught_GameTime:
 	hlcoord 2, 10
 	ld de, .Dex_PlayTime
@@ -317,6 +333,7 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	hlcoord 10, 15
 	ld de, .Badges
 	call PlaceString
+	call TrainerCard_Page1_PrintChampionStar
 	ld hl, wPokedexCaught
 	ld b, wEndPokedexCaught - wPokedexCaught
 	call CountSetBits

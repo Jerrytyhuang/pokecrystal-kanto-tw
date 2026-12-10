@@ -2,11 +2,12 @@
 
 KantoWaterWildMons:
 
+	; round 2 (tools-tw/gen_johto_wild.py: x1.5, cap 65)
 	def_water_wildmons TOHJO_FALLS
 	db 4 percent ; encounter rate
-	db 20, GOLDEEN
-	db 20, SLOWPOKE
-	db 20, SEAKING
+	db 30, GOLDEEN
+	db 30, SLOWPOKE
+	db 30, SEAKING
 	end_water_wildmons
 
 	def_water_wildmons VERMILION_PORT
@@ -100,18 +101,20 @@ KantoWaterWildMons:
 	db 10, SEAKING
 	end_water_wildmons
 
+	; round 2 (tools-tw/gen_johto_wild.py: x1.5, cap 65)
 	def_water_wildmons ROUTE_26
 	db 6 percent ; encounter rate
-	db 30, TENTACOOL
-	db 25, TENTACOOL
-	db 30, TENTACRUEL
+	db 45, TENTACRUEL
+	db 38, TENTACRUEL
+	db 45, TENTACRUEL
 	end_water_wildmons
 
+	; round 2 (tools-tw/gen_johto_wild.py: x1.5, cap 65)
 	def_water_wildmons ROUTE_27
 	db 6 percent ; encounter rate
-	db 20, TENTACOOL
-	db 15, TENTACOOL
-	db 20, TENTACRUEL
+	db 30, TENTACRUEL
+	db 23, TENTACOOL
+	db 30, TENTACRUEL
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_28

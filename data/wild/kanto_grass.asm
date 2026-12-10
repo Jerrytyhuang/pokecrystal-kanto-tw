@@ -142,32 +142,33 @@ KantoGrassWildMons:
 	db 40, GRAVELER
 	end_grass_wildmons
 
+	; round 2 (tools-tw/gen_johto_wild.py: x1.5, cap 65)
 	def_grass_wildmons TOHJO_FALLS
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 22, ZUBAT
-	db 22, RATICATE
-	db 24, GOLBAT
-	db 21, SLOWPOKE
-	db 20, RATTATA
-	db 23, SLOWPOKE
-	db 23, SLOWPOKE
+	db 33, GOLBAT
+	db 33, RATICATE
+	db 36, GOLBAT
+	db 32, SLOWPOKE
+	db 30, RATICATE
+	db 35, SLOWPOKE
+	db 35, SLOWPOKE
 	; day
-	db 22, ZUBAT
-	db 22, RATICATE
-	db 24, GOLBAT
-	db 21, SLOWPOKE
-	db 20, RATTATA
-	db 23, SLOWPOKE
-	db 23, SLOWPOKE
+	db 33, GOLBAT
+	db 33, RATICATE
+	db 36, GOLBAT
+	db 32, SLOWPOKE
+	db 30, RATICATE
+	db 35, SLOWPOKE
+	db 35, SLOWPOKE
 	; nite
-	db 22, ZUBAT
-	db 22, RATICATE
-	db 24, GOLBAT
-	db 21, SLOWPOKE
-	db 20, RATTATA
-	db 23, SLOWPOKE
-	db 23, SLOWPOKE
+	db 33, GOLBAT
+	db 33, RATICATE
+	db 36, GOLBAT
+	db 32, SLOWPOKE
+	db 30, RATICATE
+	db 35, SLOWPOKE
+	db 35, SLOWPOKE
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_1
@@ -786,60 +787,62 @@ KantoGrassWildMons:
 	db 14, NOCTOWL
 	end_grass_wildmons
 
+	; round 2 (tools-tw/gen_johto_wild.py: x1.5, cap 65)
 	def_grass_wildmons ROUTE_26
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 28, DODUO
-	db 28, SANDSLASH
-	db 32, PONYTA
-	db 30, RATICATE
-	db 30, DODUO
-	db 30, ARBOK
-	db 30, ARBOK
+	db 42, DODRIO
+	db 42, SANDSLASH
+	db 48, RAPIDASH
+	db 45, RATICATE
+	db 45, DODRIO
+	db 45, ARBOK
+	db 45, ARBOK
 	; day
-	db 28, DODUO
-	db 28, SANDSLASH
-	db 32, PONYTA
-	db 30, RATICATE
-	db 30, DODUO
-	db 30, ARBOK
-	db 30, ARBOK
+	db 42, DODRIO
+	db 42, SANDSLASH
+	db 48, RAPIDASH
+	db 45, RATICATE
+	db 45, DODRIO
+	db 45, ARBOK
+	db 45, ARBOK
 	; nite
-	db 28, NOCTOWL
-	db 28, RATICATE
-	db 32, NOCTOWL
-	db 30, RATICATE
-	db 30, QUAGSIRE
-	db 30, QUAGSIRE
-	db 30, QUAGSIRE
+	db 42, NOCTOWL
+	db 42, RATICATE
+	db 48, NOCTOWL
+	db 45, RATICATE
+	db 45, QUAGSIRE
+	db 45, QUAGSIRE
+	db 45, QUAGSIRE
 	end_grass_wildmons
 
+	; round 2 (tools-tw/gen_johto_wild.py: x1.5, cap 65)
 	def_grass_wildmons ROUTE_27
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 28, DODUO
-	db 28, ARBOK
-	db 30, RATICATE
-	db 30, DODUO
-	db 32, PONYTA
-	db 30, DODRIO
-	db 30, DODRIO
+	db 42, DODRIO
+	db 42, ARBOK
+	db 45, RATICATE
+	db 45, DODRIO
+	db 48, RAPIDASH
+	db 45, DODRIO
+	db 45, DODRIO
 	; day
-	db 28, DODUO
-	db 28, ARBOK
-	db 30, RATICATE
-	db 30, DODUO
-	db 32, PONYTA
-	db 30, DODRIO
-	db 30, DODRIO
+	db 42, DODRIO
+	db 42, ARBOK
+	db 45, RATICATE
+	db 45, DODRIO
+	db 48, RAPIDASH
+	db 45, DODRIO
+	db 45, DODRIO
 	; nite
-	db 28, QUAGSIRE
-	db 28, NOCTOWL
-	db 30, RATICATE
-	db 30, QUAGSIRE
-	db 32, NOCTOWL
-	db 32, NOCTOWL
-	db 32, NOCTOWL
+	db 42, QUAGSIRE
+	db 42, NOCTOWL
+	db 45, RATICATE
+	db 45, QUAGSIRE
+	db 48, NOCTOWL
+	db 48, NOCTOWL
+	db 48, NOCTOWL
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_28
