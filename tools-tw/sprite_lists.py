@@ -35,6 +35,10 @@ OUTDOOR = {
                 "FuchsiaCityGen1", "SafariZoneCenterGen1", "SafariZoneEastGen1", "SafariZoneNorthGen1", "SafariZoneWestGen1", "Route18", "Route18Gen1"],
     "CINNABAR": ["Route19", "Route20", "Route21", "CinnabarIsland", "Route21Gen1", "CinnabarIslandGen1", "Route19Gen1", "Route20Gen1"],
     "INDIGO": ["Route23Gen1", "IndigoPlateauGen1"],
+    "NEWBARK": ["Route26", "Route27", "Route29", "NewBarkTown"],
+    "CHERRYGROVE": ["Route30", "Route31", "CherrygroveCity"],
+    "VIOLET": ["VioletCity", "Route32", "Route36"],
+    "BLACKTHORN": ["Route46"],
     "VERMILION": ["Route6", "Route11", "VermilionCity", "Route6Gen1", "VermilionCityGen1", "Route11Gen1"],
 }
 

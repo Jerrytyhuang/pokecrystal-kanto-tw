@@ -5,7 +5,7 @@ rival -> Route 30/31 -> Violet -> Sprout Tower -> Falkner.  Joypad input only, p
 checkpoints (same helpers as play_round1_m2.py).  `--list` prints the segments."""
 from __future__ import annotations
 import sys
-SEGMENTS = ["seg24_start", "seg24_oak_waterfall"]
+SEGMENTS = ["seg24_start", "seg24_oak_waterfall", "seg24_to_gate"]
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--list":
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -62,6 +62,32 @@ def seg24_oak_waterfall():
     need(sq is not None, "Squirtle in the party")
     teach_hm("攀瀑", 127, sq, "waterfall")
     save("s71_r2_hm07")
+
+
+def seg24_to_gate():
+    """Pallet -> Route 1 -> Viridian (heal) -> Route 22 -> Crystal's League gate -> Route 26."""
+    load("s71_r2_hm07")
+    take_warp(4, 11, "PALLET_TOWN", approach=((0, -1, "down"),))
+    go_edge("N", "ROUTE_1")
+    go_edge("N", "VIRIDIAN_CITY")
+    enter_door(23, 25, "VIRIDIAN_POKECENTER_1F")
+    s2.heal_at_center("VIRIDIAN_POKECENTER_1F", "VIRIDIAN_CITY")
+    go_edge("W", "ROUTE_22")
+    take_warp(13, 5, "VICTORY_ROAD_GATE")
+    v.shot("r2_crystal_gate")
+    follower_present("crystal gate")
+    # north door -> the round-1 Route 23 (Gen 1), and its gate door back into Crystal's gate
+    take_warp(9, 0, "ROUTE_23_G1", approach=((0, 1, "up"),))
+    v.shot("r2_route23_from_gate")
+    m2.walk_robust(7, 138, "route23 to gate")
+    need(push_until_map("down", "VICTORY_ROAD_GATE", tries=4), f"back into Crystal's gate, at {where()}")
+    v.tick(30)
+    need(v.walk_to(10, 16, timeout_repath=8), f"gate south side, at {where()}")
+    need(push_until_map("down", "ROUTE_26", tries=4), f"onto Route 26, at {where()}")
+    v.tick(40)
+    follower_present("route 26")
+    v.shot("r2_route26")
+    save("s72_r2_route26")
 
 
 if __name__ == "__main__":
