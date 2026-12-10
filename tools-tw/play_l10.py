@@ -57,5 +57,23 @@ def seg_l10_to_viridian():
     save("s6_viridian")
 
 
+
+
+def seg_l10_surf():
+    """At Pallet (after Sabrina), the starter Pikachu that learned Surf at L10 is slot 0:
+    A-press on the Pallet water -> PLAYER_SURF_PIKA (8) and the surfboard sprite."""
+    import play_surfpika as sp
+    load(os.environ.get("L10_FROM", "s50_pallet"))
+    snap("pallet")
+    pk = sp.party_species().index(species_id("PIKACHU"))
+    need(SURF in party_moves(pk), f"Pikachu knows Surf: {party_moves(pk)}")
+    sp.start_surf((5, 13), "down", "l10_pika_surf")
+    sp.surf_report("l10_pika_surf", 8)
+    sp.surf_to(5, 17, tag="pallet water")
+    sp.surf_report("l10_pika_surf_moved", 8)
+    sp.surf_off("S", 5, "ROUTE_21", tag="pallet water")
+    sp.surf_report("l10_pika_surf_route21", 8)
+    save(os.environ.get("L10_OUT", "l10_pika_route21"))
+
 if __name__ == "__main__":
     globals()[sys.argv[1]]()
