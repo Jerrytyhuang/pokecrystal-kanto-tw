@@ -1,3 +1,28 @@
+# SURFING PIKACHU (task 2026-12-10 13:45 Asia/Taipei) - owner: 衝浪的寶可夢如果是皮卡丘系統預設就有衝浪板皮卡丘的圖
+- Commit 44d5caa. ROM SHA1 5bd5f14856ecfc94a3124bf33de8ffa36ceb360f (2 MB MBC3+RTC, ROMX 75640 B free).
+- TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-44d5caa.bps SHA1 c5d83da1f822e5a4f58b7f58bacd497c278acb15 (v1.0),
+  .ips SHA1 30bc245d803e034a75c2440f00c3e4b7683ceacc (v1.0/v1.1). BPS v1.0 and IPS v1.1 both give 5bd5f148...
+  Official patches/pokecrystal-kanto-tw.* unchanged (M3 release 47e36d25).
+- Finding: Crystal's PLAYER_SURF_PIKA logic (GetSurfType: species of wCurPartyMon == PIKACHU -> state 8 ->
+  SPRITE_SURFING_PIKACHU) already worked with our Red player sprite and the follower (FollowerSyncState puts
+  Pikachu in its ball for any non-walking state). No engine change.
+- But Pikachu could not learn HM03 Surf (Crystal/Yellow TM/HM list), so the sprite was unreachable in normal play.
+  Change: SURF added to Pikachu's tmhm list (data/pokemon/base_stats/pikachu.asm). Yellow's Surfing Pikachu only
+  came from events/Stadium; this makes it obtainable with HM03.
+- Art: Crystal gfx/sprites/surfing_pikachu.2bpp == pret pokeyellow gfx/sprites/surfing_pikachu.2bpp (identical);
+  coloured by the player's PAL_OW_RED object palette (yellow Pikachu, orange board). Nothing taken from a ROM.
+- Choice rule = Crystal/Yellow party menu: the mon whose SURF you pick. A-press on water uses the first party
+  mon that knows Surf (CheckPartyMove), so if Lapras (knows Surf) is ahead of Pikachu, A-press gives normal surf.
+- Verified (tools-tw/play_surfpika.py, joypad only, checkpoints from the M3 chains), PyBoy + mGBA:
+  - Round 1 Pallet: teach HM03 to Pikachu -> A-press surf -> state 8, surfboard Pikachu; connection Pallet ->
+    Route 21 keeps 8; in-game save -> Continue -> 8.
+  - Round 1: party-menu Surf on Pikachu -> 8; on Squirtle (also knows Surf) -> 4 normal surf.
+  - Round 1 non-Pikachu (Pikachu without Surf): state 4, normal surf; save/continue -> 4.
+  - Round 2 Route 27: Pikachu taught Surf and swapped to front -> A-press -> 8; landed -> 0 and follower back;
+    Tohjo Falls surf -> 8; save/continue -> 8. Non-Pikachu: 4; save/continue -> 4.
+- Not tested: Fly / Escape Rope / Dig while surfing (scripts set PLAYER_NORMAL before the warp; landing spots are land).
+- Grid: docs/img/surf_pikachu_before_after_grid.png
+
 # MILESTONE 3 (started 2026-12-10 09:45 Asia/Taipei): round 2 opening - Kanto HoF -> Johto -> Falkner
 Owner (zh): 回到真新鎮之後博士給攀瀑；之後往冠軍之路前進，原本接待口會變成金銀版的四岔路口，可以往下直達城都.
 Scope (parent brief 09:45 + steering 09:50):
