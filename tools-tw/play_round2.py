@@ -26,7 +26,7 @@ def event_set(name):
 
 
 def trainer_card(tag, pages=3):
-    """Start menu -> trainer card; shots of page 1..pages (A turns the page)."""
+    """Start menu -> trainer card; shots of page 1..pages (RIGHT turns the page)."""
     v.tap("start", 6, 30); p1.settle(20)
     rows = p1.screen_text()
     bi = next(i for i, r in enumerate(rows) if "背包" in r)
@@ -36,7 +36,7 @@ def trainer_card(tag, pages=3):
     texts = []
     for pg in range(1, pages + 1):
         if pg > 1:
-            v.tap("a", 4, 60); p1.settle(30)
+            v.tap("right", 4, 60); p1.settle(30)     # A on page 2/3 closes the card
         v.shot(f"{tag}_p{pg}")
         texts.append("".join(p1.screen_text()))
     for _ in range(10):
