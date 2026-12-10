@@ -1,3 +1,18 @@
+# GLYPH RECYCLING + BATTLE PALETTE FIX (task 2026-12-11 Asia/Taipei) - owner [pt127u]
+- Code commit 54447dc (on top of 79383a174 WIP glyph hold/overworld alt ring/stats pic reserve/ClearBox hold). ROM SHA1 09de8c8f1f56481b8c8720b527707063bcae08c5.
+- TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-54447dc.bps SHA1 7f4a8fb0b5c5d32baee5746b469e1f703e44e489 (v1.0),
+  .ips SHA1 7c91338d61765384e061c17d2f5d494eb4060d9f (v1.0/v1.1) -> both give 09de8c8f. Previous NEWEST renamed to ...-test-2241307.*.
+  Stock ROMs rebuilt from pret source (9ce4c4e, make crystal/crystal11). Official patches/pokecrystal-kanto-tw.* unchanged.
+- Glyph corruption: closed menu cells stay on the LCD (hBGMapMode frozen) while the allocator freed their slots -> hold mask (90 frames)
+  for slots of any cleared/backed-up cell; overworld menus get 30 slots (alt ring tiles $60-$77 of bank 1); stats screen reserves the
+  alt slots the animated pic uses and sends attrmap with the page; ClearBox keeps hl.
+- Battle PALETTE bug: the move-menu info box is drawn top-right over the enemy pic; Textbox fills its attrmap with palette 7 (the lavender
+  party-menu palette) and nothing restored it, so after backing out of FIGHT / using a move both mons were drawn in palette 7 (blue/lavender).
+  Fix: engine/battle/core.asm re-runs SCGB_BATTLE_COLORS after the move menu closes. Palette RAM was never wrong; only the attrmap.
+- Trainer card page 2: "BADGES" graphic caption replaced by zh-TW text 徽章 (PlaceString).
+- tools-tw/check_glyph_capacity.py (in Makefile ROM check + regen.sh): worst-case distinct glyphs per fixed screen vs slot capacity.
+- Harness: play_battlemenu.py seg_bm_repro/moves/menus/watch/save_ow/stats_ow/card_ow/pal; grid /workspace/ktw-glyph-grid/before_after_glyph_palette_grid.png
+
 # PIKACHU LEARNS SURF AT L10 (task 2026-12-10 16:07 Asia/Taipei) - owner [pt118u]: 10級學衝浪
 - Change: `db 10, SURF` added to PikachuEvosAttacks (data/pokemon/evos_attacks.asm), between L8 THUNDER_WAVE and
   L11 QUICK_ATTACK. HM03 compatibility kept (SURF still in Pikachu's tmhm list, 44d5caa). No engine change; the
