@@ -1,5 +1,5 @@
 #!/bin/bash
-# Full joypad-only run: power-on -> Brock + rematch -> save -> continue.
+# Full joypad-only run: power-on -> round 1 Hall of Fame -> save/continue -> round 2 (Johto) -> Falkner -> save/continue.
 # Fresh checkpoint dir; every segment loads only checkpoints made earlier in this run.
 set -o pipefail
 cd "$(dirname "$0")"
@@ -19,4 +19,14 @@ export KTW_SAVE_FROM=${KTW_SAVE_FROM:-s67_pallet_after_hof}
 export KTW_SAV_OUT=$KTW_STATES/final.sav
 run play_slice2.py seg2_save
 KTW_RAM=$KTW_STATES/final.sav run play_slice2.py seg2_continue
+echo ROUND1_OK
+# Round 2 (M3): Continue from the round-1 Hall of Fame save -> Falkner -> save/continue.
+[ -n "$KTW_SKIP_R2" ] && { echo ALL_OK; exit 0; }
+unset KTW_SAVE_FROM
+export KTW_SAV_OUT=$KTW_STATES/r2_final.sav
+KTW_RAM=$KTW_STATES/final.sav run play_round2.py seg24_start
+for s in $(${PY} play_round2.py --list); do
+  case $s in seg24_start|seg28_continue) ;; *) run play_round2.py $s ;; esac
+done
+KTW_RAM=$KTW_STATES/r2_final.sav run play_round2.py seg28_continue
 echo ALL_OK
