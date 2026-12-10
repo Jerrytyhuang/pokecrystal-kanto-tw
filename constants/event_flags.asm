@@ -610,7 +610,7 @@ DEF EVENT_GIOVANNI_LEFT_GYM_G1 EQU EVENT_TEMPORARY_UNTIL_MAP_RELOAD_6 ; Yellow: 
 	const EVENT_SEAFOAM_B4F_STATIC1_HIDDEN_G1
 	const EVENT_SEAFOAM_B4F_STATIC2_HIDDEN_G1
 	const EVENT_BEAT_ARTICUNO_G1
-; Unused: next 66 events
+; Unused: next 64 events
 
 	const_next 600
 ; Kurt Apricorn events
@@ -1596,7 +1596,7 @@ DEF EVENT_GIOVANNI_LEFT_GYM_G1 EQU EVENT_TEMPORARY_UNTIL_MAP_RELOAD_6 ; Yellow: 
 	const EVENT_BEAT_R17_TRAINER_7_G1
 	const EVENT_BEAT_R17_TRAINER_8_G1
 	const EVENT_BEAT_R17_TRAINER_9_G1
-; Unused: next 66 events
+; Unused: next 64 events
 
 	; Kanto TW milestone 2 (continued)
 	const EVENT_PASSED_SOULBADGE_CHECK_G1
@@ -1604,6 +1604,9 @@ DEF EVENT_GIOVANNI_LEFT_GYM_G1 EQU EVENT_TEMPORARY_UNTIL_MAP_RELOAD_6 ; Yellow: 
 	const EVENT_PASSED_VOLCANOBADGE_CHECK_G1
 	const EVENT_PASSED_EARTHBADGE_CHECK_G1
 	const EVENT_KANTO_HALL_OF_FAME_G1     ; round 1 cleared (Johto hook)
+	; Kanto TW milestone 3 (round 2 opening)
+	const EVENT_GOT_HM07_FROM_OAK_TW      ; Oak's Waterfall: the Route 22 gate becomes Crystal's gate
+	const EVENT_ENTERED_JOHTO_TW          ; New Bark welcome seen: Johto-style trainer card
 
 	const_next 1600
 ; Sprite visibility flags

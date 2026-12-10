@@ -617,14 +617,34 @@ _CGB_UnownPuzzle:
 	ret
 
 _CGB_TrainerCard:
+; Kanto TW: Kanto badge page = page 2 (round 1 card) or page 3 (Johto-style card after
+; EVENT_ENTERED_JOHTO_TW); a = 1 on the Kanto page, kept on the stack
+	ld de, EVENT_ENTERED_JOHTO_TW
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, [wJumptableIndex]
+	cp 4 ; TRAINERCARDSTATE_PAGE3_LOADGFX
+	ld a, 0
+	jr nc, .page3
+	inc a
+.page3
+	ld b, a
+	ld a, c
+	and a
+	ld a, b
+	jr z, .got_page
+	xor 1
+.got_page
+	push af
 	ld de, wBGPals1
 	xor a ; CHRIS
 	call GetTrainerPalettePointer
 	call LoadPalette_White_Col1_Col2_Black
+	pop af
+	push af
 	ld hl, .KantoLeaders
-	ld a, [wJumptableIndex]
-	cp 4 ; TRAINERCARDSTATE_PAGE3_LOADGFX: the Johto badge page
-	jr c, .got_leaders
+	and a
+	jr nz, .got_leaders
 	ld hl, .JohtoLeaders
 .got_leaders
 	ld c, 7
@@ -641,6 +661,20 @@ _CGB_TrainerCard:
 	ld a, PREDEFPAL_CGB_BADGE
 	call GetPredefPal
 	call LoadHLPaletteIntoDE
+	pop af
+	and a
+	jr z, .johto_badge_pal
+	; Gen 1 Kanto badges, each in its own colours (OBJ palettes 0-7)
+	ld hl, .KantoBadgePals
+	ld de, wOBPals1
+	ld b, NUM_KANTO_BADGES
+.kanto_badge_pals
+	push bc
+	call LoadHLPaletteIntoDE
+	pop bc
+	dec b
+	jr nz, .kanto_badge_pals
+.johto_badge_pal
 
 	; fill screen with opposite-gender palette for the card border
 	hlcoord 0, 0, wAttrmap
@@ -716,6 +750,17 @@ _CGB_TrainerCard:
 	ld a, TRUE
 	ldh [hCGBPalUpdate], a
 	ret
+
+.KantoBadgePals:
+; white (transparent), light, dark, black
+	RGB 31,31,31, 24,24,25, 13,13,15, 03,03,04 ; Boulder: grey stone
+	RGB 31,31,31, 16,25,31, 04,11,27, 00,02,10 ; Cascade: blue drop
+	RGB 31,31,31, 31,27,06, 29,14,00, 10,04,00 ; Thunder: orange-gold star
+	RGB 31,31,31, 30,19,27, 09,23,10, 02,07,03 ; Rainbow: pink flower, green leaves
+	RGB 31,31,31, 31,20,25, 27,05,14, 09,00,04 ; Soul: pink heart
+	RGB 31,31,31, 31,29,12, 25,20,00, 08,06,00 ; Marsh: gold disc
+	RGB 31,31,31, 31,21,08, 28,05,02, 09,00,00 ; Volcano: red flame
+	RGB 31,31,31, 18,28,12, 04,19,06, 00,07,02 ; Earth: green leaf
 
 .JohtoLeaders:
 	db FALKNER, BUGSY, WHITNEY, MORTY, CHUCK, JASMINE, PRYCE

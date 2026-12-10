@@ -52,47 +52,44 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "Only trainers who"
-	line "have proven them-"
-	cont "selves may pass."
+	text "只有證明過自己"
+	line "實力的訓練家"
+	cont "才能通過。"
 	done
 
 VictoryRoadGateNotEnoughBadgesText:
-	text "You don't have all"
-	line "the GYM BADGES of"
-	cont "JOHTO."
+	text "你還沒有集齊"
+	line "八枚徽章。"
 
-	para "I'm sorry, but I"
-	line "can't let you go"
-	cont "through."
+	para "很抱歉，"
+	line "我不能讓你過去。"
 	done
 
 VictoryRoadGateEightBadgesText:
-	text "Oh! The eight"
-	line "BADGES of JOHTO!"
+	text "喔！"
+	line "八枚徽章！"
 
-	para "Please, go right"
-	line "on through!"
+	para "請直接"
+	line "過去吧！"
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "This way leads to"
-	line "MT.SILVER."
+	text "這條路通往"
+	line "白銀山。"
 
-	para "You'll see scary-"
-	line "strong #MON out"
-	cont "there."
+	para "那裡有非常強的"
+	line "寶可夢喔。"
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "Off to the #MON"
-	line "LEAGUE, are you?"
+	text "你要去寶可夢"
+	line "聯盟嗎？"
 
-	para "The ELITE FOUR are"
-	line "so strong it's"
+	para "四天王強得"
+	line "嚇人，"
 
-	para "scary, and they're"
-	line "ready for you!"
+	para "而且他們已經"
+	line "準備好迎戰你了！"
 	done
 
 VictoryRoadGate_MapEvents:
@@ -103,8 +100,9 @@ VictoryRoadGate_MapEvents:
 	warp_event 18,  7, ROUTE_22, 1
 	warp_event  9, 17, ROUTE_26, 1
 	warp_event 10, 17, ROUTE_26, 1
-	warp_event  9,  0, VICTORY_ROAD, 1
-	warp_event 10,  0, VICTORY_ROAD, 1
+	; Kanto TW round 2: north = the round-1 (Gen 1) Route 23 / Victory Road / Indigo Plateau
+	warp_event  9,  0, ROUTE_23_G1, 1
+	warp_event 10,  0, ROUTE_23_G1, 2
 	warp_event  1,  7, ROUTE_28, 2
 	warp_event  2,  7, ROUTE_28, 2
 

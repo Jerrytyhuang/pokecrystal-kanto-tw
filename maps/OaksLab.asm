@@ -16,6 +16,34 @@ OaksLab_MapScripts:
 	callback MAPCALLBACK_OBJECTS, OaksLabFollowPikachuCallback
 
 OaksLabNoopScene:
+; Kanto TW round 2: after the Kanto Hall of Fame, Oak calls the player over and gives HM07
+	checkevent EVENT_KANTO_HALL_OF_FAME_G1
+	iffalse .done
+	checkevent EVENT_GOT_HM07_FROM_OAK_TW
+	iftrue .done
+	sdefer OaksLabWaterfallSceneScript
+.done
+	end
+
+OaksLabWaterfallSceneScript:
+	turnobject OAKSLAB_OAK, DOWN
+	showemote EMOTE_SHOCK, OAKSLAB_OAK, 15
+	opentext
+	writetext OaksLabOakCallsPlayerText
+	waitbutton
+	closetext
+	applymovement PLAYER, OaksLabPlayerWalksToOakMovement
+	turnobject PLAYER, UP
+OaksLabOakWaterfallScript:
+	opentext
+	writetext OaksLabOakChampionText
+	promptbutton
+	verbosegiveitem HM_WATERFALL
+	setevent EVENT_GOT_HM07_FROM_OAK_TW
+	setevent EVENT_GOT_HM07_WATERFALL ; the Ice Path ball is not needed any more
+	writetext OaksLabOakWaterfallText
+	waitbutton
+	closetext
 	end
 
 OaksLabIntroScene:
@@ -156,6 +184,12 @@ OaksLabRivalBattleScript:
 
 Oak:
 	faceplayer
+	checkevent EVENT_KANTO_HALL_OF_FAME_G1
+	iffalse .NotChampion
+	checkevent EVENT_GOT_HM07_FROM_OAK_TW
+	iffalse OaksLabOakWaterfallScript
+	jumptext OaksLabOakGoToJohtoText
+.NotChampion:
 	opentext
 	checkevent EVENT_DELIVERED_OAKS_PARCEL
 	iftrue .AfterParcel
@@ -437,6 +471,57 @@ OaksLabAfterBallsText:
 
 	para "這將是一場偉大的"
 	line "寶可夢之旅！"
+	done
+
+OaksLabOakCallsPlayerText:
+	text "大木：喔，"
+	line "<PLAYER>！"
+	cont "你來得正好！"
+	done
+
+OaksLabOakChampionText:
+	text "大木：<PLAYER>，"
+	line "恭喜你登上"
+	cont "名人堂！"
+
+	para "你和皮卡丘"
+	line "真的很了不起！"
+
+	para "我的學生"
+	line "空木博士在城都的"
+	cont "若葉鎮做研究。"
+
+	para "城都有很多"
+	line "關都沒有的"
+	cont "寶可夢喔！"
+
+	para "去城都看看吧！"
+	line "這個送給你！"
+	done
+
+OaksLabOakWaterfallText:
+	text "那是攀瀑。"
+	line "可以爬上瀑布。"
+
+	para "從22號道路的"
+	line "寶可夢聯盟接待處"
+	cont "往南走，"
+
+	para "穿過東城瀑布，"
+	line "就是城都的"
+	cont "若葉鎮了！"
+
+	para "我會先跟空木"
+	line "說一聲的！"
+	done
+
+OaksLabOakGoToJohtoText:
+	text "大木：從22號道路"
+	line "的接待處往南走，"
+	cont "就能到城都了！"
+
+	para "空木博士在"
+	line "若葉鎮等你喔！"
 	done
 
 OaksLabOakAfterDexText:

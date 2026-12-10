@@ -82,6 +82,7 @@ FightingDojoG1HitmonleePokeBallScript:
 	waitsfx
 	givepoke HITMONLEE, 30
 	ifequal 2, .no ; givepoke: 0 party, 1 box, 2 no room
+	callasm KantoTW_DojoHitmonleeMoves ; Gen 2-legal moves (Tyrogue evolution)
 	setevent EVENT_GOT_DOJO_POKEMON_G1
 	disappear FIGHTINGDOJOG1_HITMONLEE_BALL
 	disappear FIGHTINGDOJOG1_HITMONCHAN_BALL
@@ -110,6 +111,7 @@ FightingDojoG1HitmonchanPokeBallScript:
 	waitsfx
 	givepoke HITMONCHAN, 30
 	ifequal 2, .no ; givepoke: 0 party, 1 box, 2 no room
+	callasm KantoTW_DojoHitmonchanMoves ; Gen 2-legal moves (Tyrogue evolution)
 	setevent EVENT_GOT_DOJO_POKEMON_G1
 	disappear FIGHTINGDOJOG1_HITMONLEE_BALL
 	disappear FIGHTINGDOJOG1_HITMONCHAN_BALL

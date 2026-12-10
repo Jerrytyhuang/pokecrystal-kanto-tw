@@ -139,15 +139,38 @@ TrainerCard_Page1_Joypad:
 	ld [wJumptableIndex], a
 	ret
 
-; Kanto TW: page 2 is the KANTO badge page (wKantoBadges, Gen 1 leaders and
-; badges).  Page 3 is the JOHTO page; it can only be reached once the player
-; owns a Johto badge (round 2), so a round 1 card has just two pages.
+; Kanto TW: round 1 card = page 1 + KANTO badge page 2 (Gen 1 leaders/badges, wKantoBadges);
+; page 3 (JOHTO) only once a Johto badge is owned.  After the New Bark welcome
+; (EVENT_ENTERED_JOHTO_TW) the card is Johto style: page 2 = JOHTO badges, page 3 = KANTO badges.
+TrainerCard_JohtoStyle::
+; nz: Johto-style card (clobbers bc, de, hl)
+	ld de, EVENT_ENTERED_JOHTO_TW
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ret
+
 TrainerCard_Page2_LoadGFX:
+	call TrainerCard_BadgePageInit
+	call TrainerCard_JohtoStyle
+	jr nz, TrainerCard_LoadJohtoBadgePage
+	jr TrainerCard_LoadKantoBadgePage
+
+TrainerCard_Page3_LoadGFX:
+	call TrainerCard_BadgePageInit
+	call TrainerCard_JohtoStyle
+	jr nz, TrainerCard_LoadKantoBadgePage
+	jr TrainerCard_LoadJohtoBadgePage
+
+TrainerCard_BadgePageInit:
 	call ClearSprites
 	hlcoord 0, 8
 	ld d, 6
 	call TrainerCard_InitBorder
-	call WaitBGMap
+	jp WaitBGMap
+
+TrainerCard_LoadKantoBadgePage:
 	ld de, KantoLeaderGFX
 	ld hl, vTiles2 tile $29
 	lb bc, BANK(KantoLeaderGFX), 86
@@ -156,47 +179,9 @@ TrainerCard_Page2_LoadGFX:
 	ld hl, vTiles0 tile $00
 	lb bc, BANK(KantoBadgeGFX), 44
 	call Request2bpp
-	call TrainerCard_Page2_3_InitObjectsAndStrings
-	call TrainerCard_ReloadPals
-	call TrainerCard_IncrementJumptable
-	ret
+	jr TrainerCard_FinishBadgePage
 
-TrainerCard_Page2_Joypad:
-	ld hl, TrainerCard_KantoBadgesOAM
-	call TrainerCard_Page2_3_AnimateBadges
-	ld hl, hJoyLast
-	ld a, [hl]
-	and PAD_A
-	jr nz, .Quit
-	ld a, [hl]
-	and PAD_LEFT
-	jr nz, .d_left
-	ld a, [hl]
-	and PAD_RIGHT
-	ret z
-	ld a, [wJohtoBadges]
-	and a
-	ret z ; no Johto badge yet: nothing to show
-	ld a, TRAINERCARDSTATE_PAGE3_LOADGFX
-	ld [wJumptableIndex], a
-	ret
-
-.d_left
-	ld a, TRAINERCARDSTATE_PAGE1_LOADGFX
-	ld [wJumptableIndex], a
-	ret
-
-.Quit:
-	ld a, TRAINERCARDSTATE_QUIT
-	ld [wJumptableIndex], a
-	ret
-
-TrainerCard_Page3_LoadGFX:
-	call ClearSprites
-	hlcoord 0, 8
-	ld d, 6
-	call TrainerCard_InitBorder
-	call WaitBGMap
+TrainerCard_LoadJohtoBadgePage:
 	ld de, LeaderGFX
 	ld hl, vTiles2 tile $29
 	lb bc, BANK(LeaderGFX), 86
@@ -205,24 +190,56 @@ TrainerCard_Page3_LoadGFX:
 	ld hl, vTiles0 tile $00
 	lb bc, BANK(BadgeGFX), 44
 	call Request2bpp
+TrainerCard_FinishBadgePage:
 	call TrainerCard_Page2_3_InitObjectsAndStrings
 	call TrainerCard_ReloadPals
 	call TrainerCard_IncrementJumptable
 	ret
 
-TrainerCard_Page3_Joypad:
+TrainerCard_Page2_Joypad:
+	call TrainerCard_JohtoStyle
+	ld hl, TrainerCard_KantoBadgesOAM
+	jr z, .got_oam
 	ld hl, TrainerCard_JohtoBadgesOAM
+.got_oam
 	call TrainerCard_Page2_3_AnimateBadges
 	ld hl, hJoyLast
 	ld a, [hl]
 	and PAD_A
-	jr nz, .Quit
+	jr nz, TrainerCard_GoQuit
+	ld a, [hl]
+	and PAD_LEFT
+	jr nz, TrainerCard_GoPage1
+	ld a, [hl]
+	and PAD_RIGHT
+	ret z
+	call TrainerCard_JohtoStyle
+	jr nz, .page3 ; the Kanto page is always there
+	ld a, [wJohtoBadges]
+	and a
+	ret z ; no Johto badge yet: nothing to show
+.page3
+	ld a, TRAINERCARDSTATE_PAGE3_LOADGFX
+	ld [wJumptableIndex], a
+	ret
+
+TrainerCard_Page3_Joypad:
+	call TrainerCard_JohtoStyle
+	ld hl, TrainerCard_JohtoBadgesOAM
+	jr z, .got_oam
+	ld hl, TrainerCard_KantoBadgesOAM
+.got_oam
+	call TrainerCard_Page2_3_AnimateBadges
+	ld hl, hJoyLast
+	ld a, [hl]
+	and PAD_A
+	jr nz, TrainerCard_GoQuit
 	ld a, [hl]
 	and PAD_LEFT
 	jr nz, .left
 	ld a, [hl]
 	and PAD_RIGHT
-	jr nz, .right
+	jr nz, TrainerCard_GoPage1
 	ret
 
 .left
@@ -230,12 +247,12 @@ TrainerCard_Page3_Joypad:
 	ld [wJumptableIndex], a
 	ret
 
-.right
+TrainerCard_GoPage1:
 	ld a, TRAINERCARDSTATE_PAGE1_LOADGFX
 	ld [wJumptableIndex], a
 	ret
 
-.Quit:
+TrainerCard_GoQuit:
 	ld a, TRAINERCARDSTATE_QUIT
 	ld [wJumptableIndex], a
 	ret
@@ -637,6 +654,7 @@ TrainerCard_JohtoBadgesOAM:
 	db $1c | (1 << 7), $20, $24, $20 | (1 << 7)
 
 TrainerCard_KantoBadgesOAM:
+; Kanto TW: slot order = leader order (Soul = Koga = slot 5, Marsh = Sabrina = slot 6).
 ; Template OAM data for each badge on the trainer card.
 ; Format:
 	; y, x, palette
@@ -645,45 +663,45 @@ TrainerCard_KantoBadgesOAM:
 
 	dw wKantoBadges
 
-	; Boulderbadge
+	; Boulderbadge (Gen 1 art, OBJ palette 0: its own colours)
 	db $68, $18, 0
-	db $00, $20, $24, $20 | (1 << 7)
-	db $00, $20, $24, $20 | (1 << 7)
+	db $00, $00, $00, $00 ; Gen 1 badges do not spin
+	db $00, $00, $00, $00 ; Gen 1 badges do not spin
 
-	; Cascadebadge
-	db $68, $38, 0
-	db $04, $20, $24, $20 | (1 << 7)
-	db $04, $20, $24, $20 | (1 << 7)
+	; Cascadebadge (Gen 1 art, OBJ palette 1: its own colours)
+	db $68, $38, 1
+	db $04, $04, $04, $04 ; Gen 1 badges do not spin
+	db $04, $04, $04, $04 ; Gen 1 badges do not spin
 
-	; Thunderbadge
-	db $68, $58, 0
-	db $08, $20, $24, $20 | (1 << 7)
-	db $08, $20, $24, $20 | (1 << 7)
+	; Thunderbadge (Gen 1 art, OBJ palette 2: its own colours)
+	db $68, $58, 2
+	db $08, $08, $08, $08 ; Gen 1 badges do not spin
+	db $08, $08, $08, $08 ; Gen 1 badges do not spin
 
-	; Rainbowbadge
-	db $68, $78, 0
-	db $0c, $20, $24, $20 | (1 << 7)
-	db $0c, $20, $24, $20 | (1 << 7)
+	; Rainbowbadge (Gen 1 art, OBJ palette 3: its own colours)
+	db $68, $78, 3
+	db $0c, $0c, $0c, $0c ; Gen 1 badges do not spin
+	db $0c, $0c, $0c, $0c ; Gen 1 badges do not spin
 
-	; Soulbadge
-	db $80, $38, 0
-	db $10, $20, $24, $20 | (1 << 7)
-	db $10, $20, $24, $20 | (1 << 7)
+	; Soulbadge (Gen 1 art, OBJ palette 4: its own colours)
+	db $80, $18, 4
+	db $10, $10, $10, $10 ; Gen 1 badges do not spin
+	db $10, $10, $10, $10 ; Gen 1 badges do not spin
 
-	; Marshbadge
-	db $80, $18, 0
-	db $14, $20, $24, $20 | (1 << 7)
-	db $14, $20, $24, $20 | (1 << 7)
+	; Marshbadge (Gen 1 art, OBJ palette 5: its own colours)
+	db $80, $38, 5
+	db $14, $14, $14, $14 ; Gen 1 badges do not spin
+	db $14, $14, $14, $14 ; Gen 1 badges do not spin
 
-	; Volcanobadge
-	db $80, $58, 0
-	db $18, $20, $24, $20 | (1 << 7)
-	db $18, $20, $24, $20 | (1 << 7)
+	; Volcanobadge (Gen 1 art, OBJ palette 6: its own colours)
+	db $80, $58, 6
+	db $18, $18, $18, $18 ; Gen 1 badges do not spin
+	db $18, $18, $18, $18 ; Gen 1 badges do not spin
 
-	; Earthbadge
-	db $80, $78, 0
-	db $1c,            $20, $24, $20 | (1 << 7)
-	db $1c,            $20, $24, $20 | (1 << 7)
+	; Earthbadge (Gen 1 art, OBJ palette 7: its own colours)
+	db $80, $78, 7
+	db $1c, $1c, $1c, $1c ; Gen 1 badges do not spin
+	db $1c, $1c, $1c, $1c ; Gen 1 badges do not spin
 
 CardStatusGFX: INCBIN "gfx/trainer_card/card_status.2bpp"
 

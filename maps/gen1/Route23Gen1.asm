@@ -10,6 +10,12 @@ Route23Gen1_MapScripts:
 	callback MAPCALLBACK_NEWMAP, Route23G1ResetBouldersCallback
 
 Route23G1ResetBouldersCallback: ; Yellow: leaving Victory Road resets the 2F/3F switch puzzles
+	; Kanto TW round 2: the south gate is Crystal's four-way gate after Oak's HM07
+	checkevent EVENT_GOT_HM07_FROM_OAK_TW
+	iffalse .gen1_gate
+	loadmem wCurMapWarpEventsPointer, LOW(Route23Gen1JohtoWarps + 1)
+	loadmem wCurMapWarpEventsPointer + 1, HIGH(Route23Gen1JohtoWarps + 1)
+.gen1_gate
 	clearevent EVENT_VR2F_BOULDER_ON_SWITCH_1_G1
 	clearevent EVENT_VR2F_BOULDER_ON_SWITCH_2_G1
 	clearevent EVENT_VR3F_BOULDER_ON_SWITCH_1_G1
@@ -502,3 +508,10 @@ Route23Gen1_MapEvents:
 	object_event  8, 119, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardThunderScript, -1
 	object_event  8, 136, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route23G1GuardCascadeScript, -1
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
+
+Route23Gen1JohtoWarps: ; same count/order as the map's own warp list; only the gate differs
+	def_warp_events
+	warp_event  7, 139, VICTORY_ROAD_GATE, 5
+	warp_event  8, 139, VICTORY_ROAD_GATE, 6
+	warp_event  4,  31, VICTORY_ROAD_1F_G1, 1
+	warp_event 14,  31, VICTORY_ROAD_2F_G1, 2

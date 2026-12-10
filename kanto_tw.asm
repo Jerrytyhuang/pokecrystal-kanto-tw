@@ -4,6 +4,7 @@ INCLUDE "engine/kanto_tw/dfs.asm"
 INCLUDE "engine/kanto_tw/follower.asm"
 INCLUDE "engine/kanto_tw/naming.asm"
 INCLUDE "engine/kanto_tw/vermilion_gym.asm"
+INCLUDE "engine/kanto_tw/gift_moves.asm"
 
 SECTION "Kanto TW Pikachu Talk", ROMX
 

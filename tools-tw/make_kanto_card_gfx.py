@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the Kanto trainer-card badge page graphics (gfx/trainer_card/kanto_*.png).
 
-Sources: pokered gfx/trainer_card/badges.png (Gen 1 leader faces + badges,
-16x16 each, alternating face/badge, Brock..Giovanni) and the Johto sheets
+Sources: pret pokeyellow gfx/trainer_card/badges.png (/workspace/pokeyellow-zh, Gen 1 leader
+faces + badges, 16x16 each, alternating face/badge, Brock..Giovanni; Gen 1 draws Giovanni as a
+'?', so his face is cropped from pokeyellow gfx/trainers/giovanni.png) and the Johto sheets
 already in the repo (numerals, 'BADGES' caption, shine frames).
  - kanto_leaders.png: same 10x9-tile layout as leaders.png: per row the
    numeral tile + a 3x3-tile face.  The 16x16 Gen 1 face sits in the right
@@ -19,14 +20,13 @@ import numpy as np
 
 root = Path(__file__).resolve().parents[1]
 gfx = root / "gfx/trainer_card"
-src = sys.argv[1] if len(sys.argv) > 1 else None
-if src:
-    red = np.array(Image.open(src).convert("L"))
-else:
-    url = "https://raw.githubusercontent.com/pret/pokered/master/gfx/trainer_card/badges.png"
-    red = np.array(Image.open(io.BytesIO(urllib.request.urlopen(url).read())).convert("L"))
+YELLOW = Path("/workspace/pokeyellow-zh/gfx")
+src = sys.argv[1] if len(sys.argv) > 1 else YELLOW / "trainer_card/badges.png"
+red = np.array(Image.open(src).convert("L"))
 assert red.shape == (256, 16)
 faces = [red[32 * i:32 * i + 16] for i in range(8)]
+giov = np.array(Image.open(YELLOW / "trainers/giovanni.png").convert("L"))
+faces[7] = giov[1:17, 19:35]       # head of the Gen 1 Giovanni pic
 badges = [red[32 * i + 16:32 * i + 32] for i in range(8)]
 
 lead = np.array(Image.open(gfx / "leaders.png").convert("L"))

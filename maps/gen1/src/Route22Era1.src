@@ -7,6 +7,16 @@ Route22Era1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, Route22Era1GateCallback
+
+Route22Era1GateCallback:
+; Kanto TW round 2: after Oak's HM07 the League gate is Crystal's four-way gate
+	checkevent EVENT_GOT_HM07_FROM_OAK_TW
+	iffalse .done
+	loadmem wCurMapWarpEventsPointer, LOW(Route22Era1JohtoWarps + 1)
+	loadmem wCurMapWarpEventsPointer + 1, HIGH(Route22Era1JohtoWarps + 1)
+.done
+	endcallback
 
 Route22Era1RivalUpperScript:
 	moveobject ROUTE22ERA1_RIVAL, 25, 4
@@ -160,3 +170,7 @@ Route22Era1_MapEvents:
 	def_object_events
 	object_event 25,  5, SPRITE_BLUE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_HIDE_ROUTE22_RIVAL_G1
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
+
+Route22Era1JohtoWarps: ; same count as the map's own warp list
+	def_warp_events
+	warp_event 13,  5, VICTORY_ROAD_GATE, 1

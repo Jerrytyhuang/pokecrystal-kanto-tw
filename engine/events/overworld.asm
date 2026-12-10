@@ -63,7 +63,8 @@ CheckBadge:
 
 CheckFieldMoveBadgeFlag:
 ; CheckEngineFlag de, but in Kanto rounds 1-2 (Gen 1 era) the field moves use Gen 1's
-; Kanto badges: Flash=Boulder, Cut=Cascade, Fly=Thunder, Strength=Rainbow, Surf=Soul.
+; Kanto badges: Flash=Boulder, Cut=Cascade, Fly=Thunder, Strength=Rainbow, Surf=Soul,
+; Waterfall=Earth.
 	ld a, [wKantoEra]
 	cp KANTO_ERA_GSC
 	jp nc, CheckEngineFlag
@@ -85,6 +86,7 @@ CheckFieldMoveBadgeFlag:
 	db ENGINE_STORMBADGE,  ENGINE_THUNDERBADGE
 	db ENGINE_PLAINBADGE,  ENGINE_RAINBOWBADGE
 	db ENGINE_FOGBADGE,    ENGINE_SOULBADGE
+	db ENGINE_RISINGBADGE, ENGINE_EARTHBADGE ; Waterfall (Oak's HM07 after the Kanto HoF)
 	db -1
 
 CheckPartyMove:
