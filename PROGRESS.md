@@ -33,9 +33,11 @@ Scope (parent brief 09:45 + steering 09:50):
       Violet -> New Bark -> Tohjo -> Route 27/26 -> gate -> Route 22 -> Viridian, era byte checked < 3).
 - [x] harness play_round2.py seg24..seg29 + seg28_save/continue pass on the dev build (PyBoy)
 - [x] test patches NEWEST = 03a3d0c (ROM 47e36d25ba044d17379e70fab6ac24efbcb44565), BPS/IPS v1.0+v1.1 checked
-- [ ] fresh full chains on ROM 47e36d25 (round 1 power-on -> HoF -> save/continue -> round 2 -> Falkner ->
-      save/continue): PyBoy /workspace/ktw-m3-full-pyboy, mGBA /workspace/ktw-m3-full-mgba (started 10:52)
-- [ ] PKHeX on r2_final.sav, README, grid, official patches
+- [x] fresh full chains on ROM 47e36d25, ALL_OK both: mGBA /workspace/ktw-m3-full-mgba (resumed once at
+      seg19_viridian_gym: EXP-text blink check), PyBoy /workspace/ktw-m3-full-pyboy ALL_OK 12:01 (resumed at
+      seg23_champion: harness sampled stale box tiles during the HoF reset fade; harness-only fix)
+- [x] PKHeX on both r2_final.sav: SAV2 C, checksums valid, 6 party mons legal (Hitmonlee fixed); box Cyndaquil not checked
+- [x] README zh-TW, grid docs/img/round1_m3_overview_grid.png, official patches = M3 build (see below)
 
 ### M3 story bridge (as implemented)
 Round-1 Champion (Red + Pikachu) continues in Pallet -> Oak: Johto's Prof. Elm asked him to send a strong trainer;
@@ -61,6 +63,10 @@ the Route 32 Cooltrainer blocks the south (rock fall in Union Cave), Ruins/Natio
 - Fishing / headbutt / treemon not scaled; phone number offers and rematch calls off; radio not translated;
   starter goes to the PC (party of 6); trainer-card "BADGES" header is English gfx; 965 shared English
   lines (outside the M3 maps) not audited.
+
+# M3 RELEASE (2026-12-10 12:05 Asia/Taipei): same ROM as the test build below
+- ROM code = 03a3d0c; patched ROM SHA1 47e36d25ba044d17379e70fab6ac24efbcb44565 (2 MB, ROMX 75640 B free)
+- patches/pokecrystal-kanto-tw.bps SHA1 7e42554d72862e2acf2dfd05c2ea405054ba9e07 (v1.0); .ips e8e61491351579972e1f8368a474aa565eebbe53 (v1.0/v1.1)
 
 # TEST BUILD (2026-12-10 10:55 Asia/Taipei) - M3 candidate
 - NEWEST: ROM code = 03a3d0c (HEAD 9dea9d5 adds only harness/docs); patched ROM SHA1 47e36d25ba044d17379e70fab6ac24efbcb44565
