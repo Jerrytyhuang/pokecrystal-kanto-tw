@@ -7,7 +7,8 @@ from __future__ import annotations
 import sys
 SEGMENTS = ["seg24_start", "seg24_oak_waterfall", "seg24_to_gate", "seg25_route26", "seg25_route27_tohjo",
             "seg25_newbark_welcome", "seg26_elm", "seg26_mr_pokemon", "seg26_rival_officer",
-            "seg27_violet", "seg27_sprout_tower", "seg28_falkner", "seg28_save", "seg28_continue"]
+            "seg27_violet", "seg27_sprout_tower", "seg28_falkner", "seg29_kanto_return", "seg28_save",
+            "seg28_continue"]
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--list":
     print(" ".join(SEGMENTS)); sys.exit(0)
 
@@ -28,10 +29,16 @@ def event_set(name):
 
 def trainer_card(tag, pages=3):
     """Start menu -> trainer card; shots of page 1..pages (RIGHT turns the page)."""
-    v.tap("start", 6, 30); p1.settle(20)
-    rows = p1.screen_text()
-    bi = next(i for i, r in enumerate(rows) if "背包" in r)
-    label = rows[bi + 2].replace("▶", "").strip()     # the player's name: the trainer card
+    for _ in range(4):
+        mash_text(max_frames=300, tag="before card")
+        v.tap("start", 6, 30); p1.settle(20)
+        rows = p1.screen_text()
+        if any("背包" in r for r in rows):
+            break
+        v.shot("r2_card_no_menu")
+        v.tap("b", 4, 30); v.tick(30)
+    label = v.decode_name("wPlayerName")             # the player's name: the trainer card
+    need(any(label in r for r in rows), f"start menu lists the trainer card ({label!r})")
     need(label and p1.menu_select(label), f"start menu: trainer card ({label!r})")
     p1.settle(60)
     texts = []
@@ -456,7 +463,9 @@ def seg27_sprout_tower():
     take_warp(6, 4, "SPROUT_TOWER_2F")
     take_warp(17, 3, "SPROUT_TOWER_1F")
     take_warp(2, 6, "SPROUT_TOWER_2F")
-    safe_walk(10, 13, "sprout 2f stairs")
+    if not p1.event_set("EVENT_BEAT_SAGE_EDMOND"):
+        interact(9, 14, tag="sage edmond")       # he stands next to the stairs
+        mash_text(tag="sage edmond")
     take_warp(10, 14, "SPROUT_TOWER_3F")
     v.shot("r2_sprout_3f")
     safe_walk(11, 9, "sprout 3f rival")
@@ -510,8 +519,69 @@ def seg28_falkner():
     save("s81_r2_falkner")
 
 
+def seg29_kanto_return():
+    """After Falkner: walk back south-east to Kanto (Route 29 -> New Bark -> Route 27 -> Tohjo Falls
+    upstream -> Route 26 -> the League gate -> Route 22 -> Viridian).  Kanto must still be the Gen 1
+    era (round 2 keeps the Gen 1 maps until the Johto Champion)."""
+    load("s81_r2_falkner")
+    n0 = len(STATS.get("trainer_log", []))
+    take_warp(39, 24, "ROUTE_31_VIOLET_GATE", approach=((-1, 0, "right"),))
+    v.walk_to(8, 4, timeout_repath=8)
+    need(push_until_map("right", "ROUTE_31", tries=4), f"out of the Violet gate, at {where()}")
+    v.tick(30)
+    go_edge("S", "ROUTE_30")
+    go_edge("S", "CHERRYGROVE_CITY")
+    go_edge("E", "ROUTE_29")
+    go_edge("E", "NEW_BARK_TOWN")
+    r1.start_surf((17, 8), "right", "r2_surf_back_east")
+    surf_off("E", 8, "ROUTE_27", tag="new bark to route 27")
+    surf_to(18, 9, tag="route27 west pond")
+    land(0, 1, "route27 west shore")
+    take_warp(26, 5, "TOHJO_FALLS", approach=((0, 1, "up"),))
+    safe_walk(10, 14, "tohjo west bank")
+    r1.start_surf((10, 14), "left", "r2_surf_tohjo_back")
+    surf_to(10, 12, tag="tohjo west pool")
+    v.hold("up", 3); v.tick(8); v.tap("a", 4, 20)
+    r = mash_text(tag="waterfall west")
+    if r == "yesno":
+        v.tap("a", 4, 30); mash_text(tag="waterfall west")
+    for _ in range(120):
+        v.tick(10)
+        if where()[2] <= 7 and p1.script_idle():
+            break
+    need(where()[2] <= 7, f"climbed the west falls, at {where()}")
+    surf_to(21, 6, tag="tohjo upper pool east")
+    for _ in range(10):
+        v.hold("down", 8); v.tick(30)
+        if where()[2] >= 10 and p1.script_idle():
+            break
+    need(where()[2] >= 10, f"down the east falls, at {where()}")
+    surf_to(21, 14, tag="tohjo east pool")
+    land(1, 0, "tohjo east bank")
+    safe_walk(25, 14, "tohjo east exit")
+    need(push_until_map("down", "ROUTE_27", tries=4), f"out of Tohjo Falls (east), at {where()}")
+    v.tick(40)
+    r1.start_surf((39, 6), "right", "r2_surf_route27_back")
+    surf_to(45, 4, tag="route27 pond east")
+    land(1, 0, "route27 east shore")
+    go_edge("E", "ROUTE_26")
+    safe_walk(7, 6, "route26 north")
+    take_warp(7, 5, "VICTORY_ROAD_GATE", approach=((0, 1, "up"),))
+    take_warp(17, 7, "ROUTE_22", approach=((0, -1, "down"),))
+    v.tick(40)
+    go_edge("E", "VIRIDIAN_CITY")
+    era = M(v.addr("wKantoEra"))
+    need(era < 3, f"Kanto still in the Gen 1 era after entering Johto (wKantoEra {era})")
+    need(where()[0] == key("VIRIDIAN_CITY"), f"Viridian City, at {where()}")
+    follower_present("viridian (back from johto)")
+    v.shot("r2_kanto_return_viridian")
+    check_johto_battles(n0, "kanto return")
+    log(f"back in Kanto: Viridian, era {era} (Gen 1 maps)")
+
+
 def seg28_save():
-    os.environ.setdefault("KTW_SAVE_FROM", "s81_r2_falkner")
+    # run_slice2_full.sh exports KTW_SAVE_FROM for round 1: round 2 saves its own checkpoint
+    os.environ["KTW_SAVE_FROM"] = os.environ.get("KTW_R2_SAVE_FROM", "s81_r2_falkner")
     s2.seg2_save()
 
 
