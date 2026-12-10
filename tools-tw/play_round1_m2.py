@@ -1011,10 +1011,13 @@ def seg23_champion():
     v.tick(40)
     v.shot("r1m2_hall_of_fame_room")
     v.step_dir(0, -1)
-    for _ in range(40):
-        mash_text(max_frames=300, tag="hall of fame")
+    for _ in range(400):
+        # text only while the flag is unset: once Oak's box closes the game fades out and resets
+        # (credits), and a frame sampled mid-fade shows stale box tiles that are not on screen
         if p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1"):
             break
+        p1.note_dialogue("hall of fame")
+        v.tap("a", 3, 12)
     need(p1.event_set("EVENT_KANTO_HALL_OF_FAME_G1"), "Kanto Hall of Fame flag")
     # the Hall of Fame record and the credits run, then the game resets to the title
     shots = 0
