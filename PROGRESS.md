@@ -15,14 +15,24 @@ Scope (parent brief 09:45 + steering 09:50):
 6. Fixes: Dojo Hitmonlee PKHeX-legal moves (PKHeX.Core); Giovanni face on Kanto card slot 8 (was '?').
 7. Chain from HoF checkpoint (+ round 1 from power-on / checkpoints) -> Falkner -> save/continue, ALL_OK PyBoy+mGBA;
    lints; 2 MB (stop+report if 4 MB needed); BPS/IPS; README zh-TW; M3 grid.
-## M3 plan / status (update as work lands)
-- [ ] fixes: dojo moves, Giovanni face, Kanto badge colours (+ Soul/Marsh OAM slots were swapped), card page swap
-- [ ] Oak HM07 scene; Waterfall badge in rounds 1-2 = Earth Badge
-- [ ] gate swap (Route22Era1 / Route23Gen1 warp tables swapped by script when EVENT_GOT_HM07_FROM_OAK_TW)
-- [ ] Routes 26/27, Tohjo, New Bark arrival + Elm story + Silver name 阿銀 (rival name buffer stays Blue's)
-- [ ] Route 29 .. Violet, Sprout Tower, Falkner (+ zh-TW of every map on the path)
-- [ ] level scaling generator + lint (check_johto_trainers)
-- [ ] harness segments seg24..seg28, chains, patches, README, grid
+## M3 plan / status (updated 2026-12-10 10:35 Asia/Taipei)
+- [x] fixes: dojo Hitmonlee PKHeX-legal, Giovanni face, Kanto badge colours (Gen 1 Yellow art from pret pokeyellow png)
+- [x] trainer-card ★冠軍 after the round-1 HoF (EVENT_KANTO_HALL_OF_FAME_G1), page 1 of both card styles
+- [x] Oak HM07 scene; Waterfall badge before the Johto League = Earth Badge (CheckFieldMoveBadgeFlag, also the
+      overworld A-press path TryWaterfallOW)
+- [x] gate swap (Crystal VICTORY_ROAD_GATE once EVENT_GOT_HM07_FROM_OAK_TW)
+- [x] Routes 26/27, Tohjo, New Bark welcome (EVENT_ENTERED_JOHTO_TW, Johto-style card), Elm story, Silver = 阿銀
+- [x] zh-TW maps New Bark .. Violet, Sprout Tower, Route 32/36/46 (+ Elm phone, Pokégear phone UI)
+- [x] M3 boundary: Route 32 Cooltrainer keeps blocking the south after the Zephyr Badge (rock fall in Union
+      Cave text; Violet PC aide no longer opens the scene); Ruins of Alph gates (Route 32 / Route 36) have the
+      officer + NPC standing on the Ruins side; National Park gate closed (coord events + contest off);
+      Dark Cave Violet entrance: Black Belt on the Blackthorn-side ladder. Sudowoodo blocks Route 36 west.
+- [x] level scaling generator + lint (gen_johto_parties/gen_johto_wild --check; check_johto_trainers)
+- [x] Era: Kanto stays Gen 1 (wKantoEra < 3) through M3; era 3 is set only in Crystal's HallOfFame.asm
+      (Johto Champion). Going back south from Johto shows the Gen 1 maps.
+- [ ] harness: seg24 (HoF->Oak->gate) OK, seg25 (Route 26/27, Tohjo, New Bark welcome + cards) OK;
+      seg26 Elm/Route 29/Cherrygrove/Route 30/Mr. Pokemon/rival/officer; seg27 Route 31/Violet/Sprout; seg28 Falkner/save
+- [ ] chains PyBoy + mGBA, PKHeX, patches, README, grid
 
 # M2 RELEASE (2026-12-10 01:20 Asia/Taipei): round 1 to the Kanto Hall of Fame - DONE
 - ROM code = 915d69d (same ROM as the 23:50 test build); patched ROM SHA1 852061389db9fec1349086cd297a87071e1ed9de
