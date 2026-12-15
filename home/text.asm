@@ -602,6 +602,9 @@ NullChar::
 
 TextScroll::
 ; Scroll the inner box up one row (do not write into the top border).
+; Kanto TW: interrupts stay off until the attributes have moved too
+; (TW_ScrollTextAttrs), so no VBlank shows scrolled tiles with old attributes.
+	di
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
 	decoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	ld a, TEXTBOX_INNERH - 1
@@ -629,6 +632,8 @@ TextScroll::
 	ld a, ' '
 	ld bc, TEXTBOX_INNERW
 	call ByteFill
+	farcall TW_ScrollTextAttrs ; Kanto TW: the glyphs' VRAM-bank bits move too
+	ei
 	ld c, 5
 	call DelayFrames
 	ret

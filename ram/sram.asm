@@ -418,4 +418,5 @@ sTWNextSlot:: db
 sTWKey::      ds 4
 sTWScratch::  ds NAME_LENGTH
 sTWEntries::  ds 32 * (5 + 2 * NAME_LENGTH)
+sTWClaimed::  ds 32 / 8 ; restore: entries already given to a party mon
 sKantoTWNamesEnd::
