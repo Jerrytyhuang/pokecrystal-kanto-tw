@@ -4722,6 +4722,18 @@ PrintPlayerHUD:
 .got_level_pos
 	push bc ; back up gender
 	push hl
+	; Kanto TW: a status glyph (毒 etc.) is two tile rows tall. On the level row
+	; its lower half fell on the HP bar row and the bar overwrote it (looked like
+	; 丰). The status replaces the level, so draw it on the name's text row,
+	; right of the name: a 1-3 glyph name is not squeezed (2 tiles a glyph, its
+	; last glyph reaches col 15), so col 16 like a 4-glyph name; 5 glyphs: col 18.
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
+	ld a, l
+	cp LOW(wTilemap + 7 * SCREEN_WIDTH + 15)
+	jr nz, .status_pos
+	inc hl
+.status_pos
 	ld de, wBattleMonStatus
 	predef PlaceNonFaintStatus
 	pop hl
@@ -4834,6 +4846,9 @@ DrawEnemyHUD:
 .got_pos
 	push bc
 	push hl
+	; Kanto TW: status glyph on the name's text row (see PrintPlayerHUD)
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
 	ld de, wEnemyMonStatus
 	predef PlaceNonFaintStatus
 	pop hl

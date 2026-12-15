@@ -92,3 +92,8 @@ TWFontD::
 SECTION "Kanto TW Save Names", ROMX
 
 INCLUDE "engine/kanto_tw/save_names.asm"
+
+
+SECTION "Kanto TW Continue Objects", ROMX
+
+INCLUDE "engine/kanto_tw/continue_objects.asm"

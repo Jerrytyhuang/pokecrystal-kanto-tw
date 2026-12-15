@@ -167,6 +167,7 @@ MapSetupScript_Continue:
 	mapsetup DisableLCD
 	mapsetup InitSound
 	mapsetup LoadMapAttributes_SkipObjects
+	mapsetup TW_RefreshSavedMapObjects
 	mapsetup GetMapScreenCoords
 	mapsetup HandleContinueMap
 	mapsetup LoadBlockData

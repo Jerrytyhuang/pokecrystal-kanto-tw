@@ -1,3 +1,26 @@
+# COMBINED BUILD: M4 + NAME FIXES + 3 DISPLAY FIXES (task 2026-12-15 Asia/Taipei) - owner [pt151u] 這邊先修好，再出
+- Merge of namebug-1215 (4f7f13bc3 English party names after PKHeX edits / half-width Latin, 2c2fc48f8 bank-1 cell attr sends)
+  into kanto-tw (M4 1e99238). home/text.asm TextScroll: namebug version kept (di; tile ids move; farcall TW_ScrollTextAttrs moves
+  wAttrmap + wTWCellTile, clears the bank bit on the new blank line, sets wTWAttrDirty; ei) - a superset of the M4 inline wAttrmap
+  scroll, which did not move wTWCellTile. save_names.asm auto-merged (namebug restore logic + M4 EGG fallback).
+- NEW: saves from older builds crashed on Continue (found with the user's save dec15b/user.sav, in Vermilion Gym, on the M4
+  test build 43e93a29 too): Continue keeps the saved wMapObjects (LoadMapAttributes_SkipObjects) incl. script pointers; M4 moved
+  map scripts, so a gym trainer who spotted the player ran text from a stale address and the game reset to the title.
+  engine/kanto_tw/continue_objects.asm TW_RefreshSavedMapObjects (map setup command $30, after LoadMapAttributes_SkipObjects in
+  MapSetupScript_Continue) re-copies every ROM-owned field of the map's object events (sprite, movement, hours, palette/type,
+  sight range, script pointer, event flag), keeps saved coords and object struct links.
+- Fix 1 switch prompt lavender: _ExitMenu sets wTWAttrDirty after RestoreTileBackup (CloseWindow's ApplyTilemap is tiles-only in
+  battle, so the restored back-pic attrs never reached VRAM; pal 7 stayed ~14 frames). Watch: 13 lavender frames -> 0.
+- Fix 2 Bill's PC open: BillsPC fades to white (ClearBGPalettes) before ExitMenu, whose heal re-drew the 「要連線到誰的電腦？」
+  glyphs into ring slots the LCD still showed as 「寶可夢保管系統已啟動」. VRAM swap events remain but under a white screen.
+- Fix 3 HUD status glyph: drawn on the name's text row (player col 16, or 18 for 5-glyph names; enemy row 0) instead of the level
+  row, so the HP bar no longer cuts its lower half. Checked 3/4/5-glyph player names and 3/4-glyph enemy names.
+- Verified on ROM 0747b4cbdde70ea96b0da78e860b7a1d28256fd5 (2 MB): user save Misty run OK (party 皮卡丘/妙蛙花/噴火龍, 去吧！皮卡丘！,
+  派出了 寶石海星！, enemy HUD 寶石海星), nickname save/reload OK; run_round2_m4.sh PyBoy + mGBA M4_ALL_OK (boundary + save/continue),
+  PKHeX.Core both m4_final.sav valid (egg EGG). M4 glyph watch: swap 59->55, pal7 7->2 (1-frame, first glyph of a battle text),
+  bankmiss 111->8. Harness: tools-tw/frames_m4seg.py (dump every frame of an M4 segment).
+- Not fixed: TextScroll still shows a half-scrolled line for ~2-3 frames (also on namebug-1215); no test patch made, no push.
+
 # MILESTONE 4: ROUTE 32 SOUTH -> AZALEA -> ILEX FOREST (task 2026-12-15 Asia/Taipei) - owner: 可以繼續了
 - Code commit 1e99238 (on top of 21a813244). TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-1e99238.bps
   SHA1 cd5982b79a89b67049ce53d1962735123f5d60a1 (v1.0), .ips SHA1 bf018f575f072b48d7d833f5bdd02f1c4676614d (v1.0/v1.1) -> all give

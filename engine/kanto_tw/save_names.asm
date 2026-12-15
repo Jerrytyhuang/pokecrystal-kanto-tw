@@ -7,7 +7,11 @@
 ; unused by Crystal and ignored by PKHeX). After saving and after loading, a
 ; Chinese name is put back only if the vanilla field still equals the English
 ; fallback recorded with it (so names edited in PKHeX win).
-; Party nicknames are keyed per mon by OT ID + DVs.
+; Party nicknames are keyed per mon by OT ID + DVs, and an entry only applies
+; to a mon whose vanilla nickname equals the entry's fallback (the English
+; species name).  PKHeX gives every mon the same OT ID and often the same DVs
+; (e.g. all $FF), so the key alone is not unique: each save rebuilds the table
+; from the party, and each entry is used for at most one mon per restore.
 ; See docs/kanto_eras.md section 4.
 
 DEF TWN_MAGIC0 EQU $4b ; 'K'
@@ -56,7 +60,17 @@ TWNames_PreSave::
 	xor a
 	ld [sTWRivalFallback], a
 .party
+	; rebuild the nickname entries from the current party
+	ld hl, sTWEntries
+	ld de, TWN_ENTRY_LENGTH
+	ld c, TWN_NUM_ENTRIES
 	xor a
+.wipe
+	ld [hl], a
+	add hl, de
+	dec c
+	jr nz, .wipe
+	ld [sTWNextSlot], a
 	ld [sTWCurMon], a
 .mon_loop
 	ld a, [sTWCurMon]
@@ -77,18 +91,10 @@ TWNames_PreSave::
 	push hl
 	call TWN_IsCJK
 	pop hl
-	jr c, .nick_cjk
-	; plain nickname: forget any stale entry for this mon
-	call TWN_FindEntry
-	jr nc, .next
-	xor a
-	ld [hl], a
-	jr .next
-.nick_cjk
+	jr nc, .next ; plain nickname: nothing to keep
 	push hl ; nickname
-	call TWN_FindEntry
-	call nc, TWN_NewEntry
-	; hl = entry
+	call TWN_NewEntry
+	push hl ; entry
 	ld a, 1
 	ld [hli], a
 	ld de, sTWKey
@@ -113,14 +119,16 @@ TWNames_PreSave::
 	add hl, de ; entry cjk
 	ld d, h
 	ld e, l
+	pop bc ; entry
 	pop hl ; nickname
+	push bc
 	push hl
 	call TWN_CopyName
 	pop de ; nickname <- fallback
 	ld hl, sTWScratch
 	call TWN_CopyName
-	call TWN_FindEntry
-	call c, TWN_SealEntry
+	pop hl ; entry
+	call TWN_SealEntry
 .next
 	ld hl, sTWCurMon
 	inc [hl]
@@ -152,6 +160,11 @@ TWNames_Restore::
 .party
 	xor a
 	ld [sTWCurMon], a
+	ld hl, sTWClaimed
+	ld [hli], a
+	ld [hli], a
+	ld [hli], a
+	ld [hl], a
 .mon_loop
 	ld a, [sTWCurMon]
 	ld hl, wPartyCount
@@ -179,7 +192,12 @@ TWNames_Restore::
 	ld hl, sTWPlayerCJK
 	call TWN_CopyName
 .nick
-	call TWN_FindEntry
+	; the entry must be for this mon's key and its current vanilla nickname
+	; (a nickname changed in PKHeX no longer matches and wins)
+	call TWN_GetNick
+	ld de, sTWScratch
+	call TWN_CopyName
+	call TWN_FindEntry ; e = entry index
 	jr nc, .default
 	; an entry whose checksum is wrong (edited or corrupt side table) is dropped
 	call TWN_EntryChecksum
@@ -192,17 +210,16 @@ TWNames_Restore::
 	ld [hl], a
 	jr .default
 .entry_ok
+	; claim it: clones with the same key and species each get their own entry
 	push hl
-	ld de, TWN_ENTRY_FALLBACK
-	add hl, de
+	ld a, e
+	call TWN_ClaimPtr
+	or [hl]
+	ld [hl], a
+	call TWN_GetNick
 	ld d, h
 	ld e, l
-	call TWN_GetNick
-	push hl
-	call TWN_NameEq
-	pop de ; nickname
 	pop hl ; entry
-	jr nz, .next ; stale: the vanilla name was changed, keep it
 	ld bc, TWN_ENTRY_CJK
 	add hl, bc
 	call TWN_CopyName
@@ -354,14 +371,22 @@ TWN_MakeKey:
 	ret
 
 TWN_FindEntry:
-; carry and hl = entry with key sTWKey
+; carry, hl = the first unclaimed entry with key sTWKey whose fallback equals
+; the name in sTWScratch; e = its index
 	ld hl, sTWEntries
-	ld c, TWN_NUM_ENTRIES
+	ld e, 0
 .loop
 	ld a, [hl]
 	and a
 	jr z, .skip
 	push hl
+	ld a, e
+	call TWN_ClaimPtr
+	and [hl]
+	pop hl
+	jr nz, .skip ; already used by an earlier party mon
+	push hl
+	push de
 	inc hl
 	ld de, sTWKey
 	ld b, 4
@@ -373,17 +398,50 @@ TWN_FindEntry:
 	inc hl
 	dec b
 	jr nz, .cmp
+	ld de, sTWScratch ; hl = entry fallback
+	call TWN_NameEq
+	jr nz, .diff
+	pop de
 	pop hl
 	scf
 	ret
 .diff
+	pop de
 	pop hl
 .skip
+	push de
 	ld de, TWN_ENTRY_LENGTH
 	add hl, de
-	dec c
-	jr nz, .loop
+	pop de
+	inc e
+	ld a, e
+	cp TWN_NUM_ENTRIES
+	jr c, .loop
 	and a
+	ret
+
+TWN_ClaimPtr:
+; a = entry index -> hl = its byte in sTWClaimed, a = its bit (clobbers bc)
+	ld b, a
+	and 7
+	ld c, a
+	inc c
+	ld a, $80 ; the first rlca moves it to bit 0
+.bit
+	rlca
+	dec c
+	jr nz, .bit
+	push af
+	ld a, b
+	rrca
+	rrca
+	rrca
+	and 3
+	ld c, a
+	ld b, 0
+	ld hl, sTWClaimed
+	add hl, bc
+	pop af
 	ret
 
 TWN_NewEntry:

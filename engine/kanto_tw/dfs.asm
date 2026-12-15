@@ -43,6 +43,12 @@ DEF TW_OW_ALT_FIRST EQU 24
 ; bank 1 tiles $00-$61: alt slots 0-24
 DEF TW_PIC_ALT_SLOTS EQU 25
 
+; Half-width Latin pairs (TW_TryPlaceCJK .latin) use cache keys above every
+; font glyph index.
+DEF TW_LATIN_KEY_BASE EQU $4000
+DEF TW_LATIN_BLANK EQU 52
+	assert NUM_TW_GLYPHS < TW_LATIN_KEY_BASE
+
 ; wTWDestHL  = destination in wTilemap
 ; wTWHandled = 1 if a CJK character was printed
 
@@ -76,37 +82,53 @@ TW_TryPlaceCJK::
 	jr c, .latin
 	jp TW_DigitChars
 .latin
-	; English-charset letters (names written by PKHeX or an old save): the
-	; Latin font tiles are recycled as glyph slots, so draw them as the
-	; full-width letters instead of garbage. One byte in, one glyph out.
-	cp $80
+	; English-charset letters (names written by PKHeX, an old save or a trade):
+	; the Latin font tiles are recycled as glyph slots, so the letters are
+	; drawn as half-width glyphs, two per 2x2 cell at the vanilla 8 px pitch.
+	; (Full-width letters made a 10-letter name 20 tiles wide: it ran past
+	; the end of the screen row into the next one, and used twice the slots.)
+	call TW_LatinLetter
 	ret c
-	cp $9a
-	jr c, .upper
-	cp $a0
-	ret c
-	cp $ba
-	ret nc
-	sub $a0 - 26
-	jr .latin_go
-.upper
-	sub $80
-.latin_go
-	add a
+	ld [wTWByte0], a ; left letter (0-51)
+	ld a, [wTWByte1]
+	call TW_LatinLetter
+	ld b, 1 ; two characters used
+	jr nc, .latin_pair
+	ld a, TW_LATIN_BLANK
+	ld b, 3 ; one character used
+.latin_pair
+	ld [wTWByte1], a ; right letter (0-51, or blank)
+	push bc
+	; cache index = TW_LATIN_KEY_BASE + left * 53 + right
+	ld a, [wTWByte0]
+	ld l, a
+	ld h, 0
+	ld b, h
+	ld c, l ; bc = left
+	add hl, hl
+	add hl, hl ; *4
+	push hl
+	add hl, hl
+	add hl, hl ; *16
+	ld d, h
+	ld e, l
+	add hl, hl ; *32
+	add hl, de ; *48
+	pop de
+	add hl, de ; *52
+	add hl, bc ; *53
+	ld a, [wTWByte1]
 	ld e, a
 	ld d, 0
-	ld hl, TWLatinFullwidth
 	add hl, de
-	ld a, [hli]
-	ld [wTWByte0], a
-	ld a, [hl]
-	ld [wTWByte1], a
-	ld a, [wTWByte0]
-	call .cjk_prefix
+	ld de, TW_LATIN_KEY_BASE
+	add hl, de
+	call .in_range
+	pop bc
 	ld a, [wTWHandled]
 	and a
 	ret z
-	ld a, 3 ; consumed a single byte
+	ld a, b
 	ld [wTWHandled], a
 	ret
 .cjk_prefix
@@ -211,8 +233,12 @@ TW_TryPlaceCJK::
 	ret
 
 .load_glyph
+	ld a, h
+	cp HIGH(TW_LATIN_KEY_BASE)
+	jr nc, .latin_glyph
 	ld de, wTWGlyphBuf
 	call TW_FetchGlyph
+.blit
 	ld hl, wTWGlyphBuf
 	call TW_BlitGlyph
 	ld a, 1
@@ -220,6 +246,56 @@ TW_TryPlaceCJK::
 	ret
 
 .bad_lo
+	ret
+
+.latin_glyph
+	call TW_BuildLatinPair
+	jr .blit
+
+TW_LatinLetter:
+; a = English-charset character -> a = letter 0-51 (A-Z, a-z); carry if not a letter
+	cp $80
+	ret c
+	cp $9a
+	jr c, .upper
+	cp $a0
+	ret c
+	cp $ba
+	ccf
+	ret c
+	sub $a0 - 26
+	ret ; nc
+.upper
+	sub $80
+	and a
+	ret
+
+TW_BuildLatinPair:
+; wTWGlyphBuf = letters wTWByte0 (left half) and wTWByte1 (right half)
+	ld a, [wTWByte0]
+	ld de, wTWGlyphBuf
+	call .half
+	ld a, [wTWByte1]
+	ld de, wTWGlyphBuf + 1
+.half
+	ld l, a
+	ld h, 0
+	add hl, hl
+	add hl, hl ; *4
+	ld b, h
+	ld c, l
+	add hl, hl ; *8
+	add hl, bc ; *12
+	ld bc, TWLatinHalf
+	add hl, bc
+	ld c, 12
+.row
+	ld a, [hli]
+	ld [de], a
+	inc de
+	inc de
+	dec c
+	jr nz, .row
 	ret
 
 ; hl = glyph index, de = WRAM destination: copy the 24-byte glyph there.
@@ -420,6 +496,7 @@ TW_WriteGlyphMap:
 	; label) and take only the VRAM-bank bit from the slot. Text boxes were
 	; painted with the text palette by TextboxPalette, so they are unchanged.
 	ld a, [hl]
+	push af ; the cell's old attribute
 	and %00000111
 	ld b, a
 	ld a, [wTWTileAttr]
@@ -432,6 +509,15 @@ TW_WriteGlyphMap:
 	add hl, bc
 	ld [hli], a
 	ld [hl], a
+	; a glyph over a bank-1 cell: the BG attribute map still has the bank-1
+	; bit, so the attributes must be sent even for a bank-0 glyph (mode 1
+	; sends tile ids only)
+	pop af
+	and OAM_BANK1
+	jr z, .old_bank0
+	ld a, 1
+	ld [wTWAttrDirty], a
+.old_bank0
 	call TW_RecordCells
 	; advance dest by 2
 	ld a, [wTWDestHL]
@@ -2273,13 +2359,24 @@ TW_ClearBox::
 	ret
 
 TW_ClearBoxKeepPal::
+; Also drops the VRAM-bank bits; if any was set, the BG attribute map still
+; has it (mode 1 sends tile ids only), so the next WaitBGMap / VBlank must send
+; the attributes too.  Without this a bank-0 glyph drawn there later with
+; hBGMapMode 0 (DrawEnemyHUD after a switch) showed bank-1 tiles: the trainer
+; sprites in place of the enemy's name.  Clobbers d.
+	ld d, 0
 .row
 	push bc
 	push hl
 .col
 	ld a, [hl]
+	ld e, a
 	and %00000111
 	ld [hli], a
+	ld a, e
+	and OAM_BANK1
+	or d
+	ld d, a
 	dec c
 	jr nz, .col
 	pop hl
@@ -2288,6 +2385,11 @@ TW_ClearBoxKeepPal::
 	pop bc
 	dec b
 	jr nz, .row
+	ld a, d
+	and a
+	ret z
+	ld a, 1
+	ld [wTWAttrDirty], a
 	ret
 
 TW_FixGlyphAttrs::
@@ -2338,6 +2440,68 @@ TW_FixGlyphAttrs::
 	jr nz, .loop
 	pop af
 	ldh [rWBK], a
+	ret
+
+TW_ScrollTextAttrs::
+; TextScroll moved the text box's tile ids up one row; move the attributes and
+; wTWCellTile with them.  Left behind, a scrolled-up line kept the VRAM-bank
+; bits of the line that was there before, so a bank-0 glyph under an old
+; bank-1 cell showed a bank-1 tile (part of a battle pic: "派出了" after
+; "道館館主" came out as "派出" + pic garbage).
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1, wAttrmap
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY, wAttrmap
+	call .rows
+	; the new bottom line is blank: no bank-1 tiles
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1, wAttrmap
+	ld c, TEXTBOX_INNERW
+.attr_clear
+	res B_OAM_BANK1, [hl]
+	inc hl
+	dec c
+	jr nz, .attr_clear
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWCellTile)
+	ldh [rWBK], a
+	ld hl, wTWCellTile + (TEXTBOX_INNERY + 1) * SCREEN_WIDTH + TEXTBOX_INNERX
+	ld de, wTWCellTile + TEXTBOX_INNERY * SCREEN_WIDTH + TEXTBOX_INNERX
+	call .rows
+	ld hl, wTWCellTile + (TEXTBOX_INNERY + TEXTBOX_INNERH - 1) * SCREEN_WIDTH + TEXTBOX_INNERX
+	ld bc, TEXTBOX_INNERW
+	xor a
+	call ByteFill
+	pop af
+	ldh [rWBK], a
+	; send attributes and tile ids together (mode 1 sends tile ids only)
+	ld a, 1
+	ld [wTWAttrDirty], a
+	ret
+
+.rows
+; copy TEXTBOX_INNERH - 1 rows of TEXTBOX_INNERW bytes from hl to de (one row up)
+	ld b, TEXTBOX_INNERH - 1
+.row
+	ld c, TEXTBOX_INNERW
+.cell
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec c
+	jr nz, .cell
+	ld a, SCREEN_WIDTH - TEXTBOX_INNERW
+	add l
+	ld l, a
+	adc h
+	sub l
+	ld h, a
+	ld a, SCREEN_WIDTH - TEXTBOX_INNERW
+	add e
+	ld e, a
+	adc d
+	sub e
+	ld d, a
+	dec b
+	jr nz, .row
 	ret
 
 TW_InvalidateGlyphCache::
@@ -3007,4 +3171,4 @@ TW_DigitChars:
 	ld [wTWHandled], a
 	ret
 
-INCLUDE "data/kanto_tw/latin_fw.asm"
+INCLUDE "data/kanto_tw/latin_half.asm"

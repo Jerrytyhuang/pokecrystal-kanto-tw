@@ -149,7 +149,13 @@ PC_CheckPartyForPokemon:
 BillsPC:
 	call PC_PlayChoosePCSound
 	ld hl, PokecenterBillsPCText
-	call PC_DisplayText
+	call MenuTextbox
+	; Kanto TW: ExitMenu re-draws the glyphs of the text box under this one
+	; (「要連線到誰的電腦？」) into ring slots the LCD still showed as
+	; 「寶可夢保管系統已啟動」: wrong characters for ~10 frames until Bill's PC
+	; cleared the screen. Fade to white first, as Bill's PC does a moment later.
+	call ClearBGPalettes
+	call ExitMenu
 	farcall _BillsPC
 	and a
 	ret

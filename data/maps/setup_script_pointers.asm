@@ -60,3 +60,4 @@ MapSetupCommands:
 	add_mapsetup InitMapNameSign ; 2d
 	add_mapsetup SaveConnectionMapGroup ; 2e (Kanto TW)
 	add_mapsetup RefreshSpritesOnGroupChange ; 2f (Kanto TW)
+	add_mapsetup TW_RefreshSavedMapObjects ; 30 (Kanto TW: saves from older builds)
