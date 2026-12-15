@@ -1,3 +1,26 @@
+# ROUND-2 GLYPH FIXES A-E (task 2026-12-15 Asia/Taipei) - owner: 可以繼續了
+- Code commit 88fdf2b (on top of e9a5ae711). ROM SHA1 e0398138868df2b633aa2054933424aadf790953 (2 MB, MBC3+RTC, regen.sh lints OK).
+- TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-88fdf2b.bps SHA1 07b50bbe3f9bda100181b71897eb24392576c8d8 (v1.0),
+  .ips SHA1 0d0ca73a20f51381cbe4d3070178e106be179834 (v1.0/v1.1) -> both give e0398138. Previous NEWEST renamed to ...-test-54447dc.*.
+  Official patches/pokecrystal-kanto-tw.* unchanged.
+- A send-out / E evolution (user's dex_a/dex_b = Ivysaur->Venusaur evolution, not the Pokedex): the animated front pic's frames are
+  loaded into VRAM bank 1 $9000 tiles 0-$63 (alt slots 0-24) while text glyphs sat in those slots. TW_PicFramesBegin/End/Keep hold
+  alt slots < 25 for the pic, move visible text glyphs out of them first (re-placed + poked), release after the cry / animation.
+  Evolution "Congratulations" text: text_ram inside a line now (was drawn at the wrong place / left border clipped).
+- B bank-0 garbage (bold EF/GH = FontExtra tiles $64-$67, HP-bar pieces) in glyph cells: tile ids reached the LCD before the
+  bank-1 attribute. Every BG transfer now sends tile+attr together: TW_AtomicBGTransfer (WaitBGMap2 attrs, ApplyAttrmap with LCD on,
+  CopyTilemapAtOnce), TW_VBlankTilesAttrs (3 rows tiles+attrs per VBlank when attrs are dirty), HealRegion skips the copy in mode 0.
+  TW_FixGlyphAttrs drops the bank bit of cells whose glyph was drawn over.
+- C 戰屬/水包 after the move-info box: the allocator reused slots still shown on the LCD (hBGMapMode 0). New slot state 2 (LCD only)
+  from TW_LcdScan (BG map read in H-blank, cached until the next BG transfer); after MoveSelectionScreen the menu is restored with
+  mode 0 + LoadTempTilemapToTilemap and one atomic transfer.
+- D blue flash: the pal7 events were real (Spearow/Pikachu drawn lavender for 1-3 frames: tiles streamed before the restored attrs).
+  Fixed by the same atomic transfers; 0 pal7 events after.
+- Results (play_r2glyph.py, real joypad): rival battle before pal7 118 / swap 52 / bankmiss 336; after 0 / 0 / 29 (all = HUD HP-bar
+  cells under the poison glyph, LCD correct); bridge battle before swap 18 pal7 54, after 0; evolution clean.
+  Grid /workspace/ktw-r2fix/grid_r2.png.
+- Known, not fixed: battle HUD status glyph (毒 etc.) is 2 rows tall and the HP bar overwrites its lower half (shows like 丰), pre-existing.
+
 # GLYPH RECYCLING + BATTLE PALETTE FIX (task 2026-12-11 Asia/Taipei) - owner [pt127u]
 - Code commit 54447dc (on top of 79383a174 WIP glyph hold/overworld alt ring/stats pic reserve/ClearBox hold). ROM SHA1 09de8c8f1f56481b8c8720b527707063bcae08c5.
 - TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-54447dc.bps SHA1 7f4a8fb0b5c5d32baee5746b469e1f703e44e489 (v1.0),
