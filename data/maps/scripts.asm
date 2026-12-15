@@ -974,4 +974,16 @@ INCLUDE "maps/gen1/ChampionsRoomGen1.asm"
 
 SECTION "R1 Map HallOfFameGen1", ROMX
 INCLUDE "maps/gen1/HallOfFameGen1.asm"
+
+SECTION "R1 Map CeladonPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/CeladonPokecenter1FEra1.asm"
+
+SECTION "R1 Map CinnabarPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/CinnabarPokecenter1FEra1.asm"
+
+SECTION "R1 Map SaffronPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/SaffronPokecenter1FEra1.asm"
+
+SECTION "R1 Map FuchsiaPokecenter1FEra1", ROMX
+INCLUDE "maps/gen1/FuchsiaPokecenter1FEra1.asm"
 ; r1maps end

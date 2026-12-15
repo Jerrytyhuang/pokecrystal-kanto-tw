@@ -1284,7 +1284,7 @@ _ObtainedTheVoltorbBadgeText:: ; unreferenced
 	done
 
 _AskFloorElevatorText::
-	text "Which floor?"
+	text "要去幾樓？"
 	done
 
 _BugCatchingContestTimeUpText::

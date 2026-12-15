@@ -1,0 +1,32 @@
+; Fuchsia Pokemon Center (round 1; Crystal blocks, Yellow NPCs and Yellow TW dialogue).
+	object_const_def
+
+FuchsiaPokecenter1FEra1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+FuchsiaPokecenterG1NurseScript:
+	jumpstd PokecenterNurseScript
+
+NPC FuchsiaPokecenterG1RockerScript: 只集中培育/１隻寶可夢/是沒辦法成為|強大的訓練家的。|雖說要同時培育/好幾隻寶可夢，|還要讓牠們/均衡成長，/也不是件容易的事。
+NPC FuchsiaPokecenterG1CooltrainerFScript: 常青市的西邊/有一條狹窄的小路吧？|在那條路深處的就是/統籌所有/寶可夢訓練家的組織——/寶可夢聯盟哦！
+
+;;TEXTS
+FuchsiaPokecenter1FEra1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  7, FUCHSIA_CITY, 6
+	warp_event  4,  7, FUCHSIA_CITY, 6
+	warp_event  0,  7, POKECENTER_2F, 1
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event  3,  1, SPRITE_NURSE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenterG1NurseScript, -1
+	object_event  5,  3, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenterG1RockerScript, -1
+	object_event  1,  4, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, FuchsiaPokecenterG1CooltrainerFScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

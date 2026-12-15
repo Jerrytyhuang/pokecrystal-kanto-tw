@@ -107,4 +107,6 @@ Music:
 	dba Music_SuicuneBattle
 	dba Music_BattleTowerLobby
 	dba Music_MobileCenter
+; Kanto TW
+	dba Music_PokemonTowerGen1
 	assert_table_length NUM_MUSIC_SONGS

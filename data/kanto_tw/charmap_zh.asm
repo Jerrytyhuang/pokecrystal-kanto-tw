@@ -2154,3 +2154,10 @@
 	charmap "闆", $09, $78
 	charmap "騷", $09, $79
 	charmap "飾", $09, $7a
+	charmap "丰", $09, $7b
+	charmap "俗", $09, $7c
+	charmap "均", $09, $7d
+	charmap "狹", $09, $7e
+	charmap "窄", $09, $7f
+	charmap "籌", $09, $80
+	charmap "衡", $09, $81

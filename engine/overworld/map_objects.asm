@@ -1982,6 +1982,13 @@ ApplyMovementToFollower:
 	ret z
 	cp movement_step_bump
 	ret z
+	; Kanto TW: an emote shown on the leader (e.g. showemote EMOTE_SHOCK, PLAYER)
+	; must not be replayed by the follower Pikachu -- it re-spawned a stuck "!"
+	; over the player after the next battle (Jessie & James scenes).
+	cp movement_show_emote
+	ret z
+	cp movement_hide_emote
+	ret z
 	cp movement_slow_step
 	ret c
 	push af

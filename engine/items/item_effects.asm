@@ -214,6 +214,8 @@ PokeBallEffect:
 	ld a, [wBattleMode]
 	dec a
 	jp nz, UseBallInTrainerBattle
+	farcall TW_IsGhostBattle ; Kanto TW: an unidentified ghost dodges the ball
+	jp c, UseBallOnGhost
 
 	ld a, [wPartyCount]
 	cp PARTY_LENGTH
@@ -1045,7 +1047,7 @@ LevelBallMultiplier:
 
 ; BallDodgedText and BallMissedText were used in Gen 1.
 
-BallDodgedText: ; unreferenced
+BallDodgedText: ; Kanto TW: used for the Gen 1 Pokemon Tower ghost
 	text_far _BallDodgedText
 	text_end
 
@@ -2594,6 +2596,23 @@ UseBallInTrainerBattle:
 	ld hl, BallBlockedText
 	call PrintText
 	ld hl, BallDontBeAThiefText
+	call PrintText
+	jr UseDisposableItem
+
+UseBallOnGhost:
+; Kanto TW: Gen 1 Pokemon Tower ghost without the Silph Scope.
+	call ReturnToBattle_UseBall
+	ld de, ANIM_THROW_POKE_BALL
+	ld a, e
+	ld [wFXAnimID], a
+	ld a, d
+	ld [wFXAnimID + 1], a
+	xor a
+	ld [wBattleAnimParam], a
+	ldh [hBattleTurn], a
+	ld [wBattleAfterAnim], a
+	predef PlayBattleAnim
+	ld hl, BallDodgedText
 	call PrintText
 	jr UseDisposableItem
 

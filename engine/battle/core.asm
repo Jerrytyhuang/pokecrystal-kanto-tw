@@ -3686,6 +3686,8 @@ CheckIfCurPartyMonIsFitToFight:
 
 TryToRunAwayFromBattle:
 ; Run away from battle, with or without item
+	farcall TW_IsGhostBattle ; Kanto TW: Gen 1 ghost battles can always be fled
+	jp c, .can_escape
 	ld a, [wBattleType]
 	cp BATTLETYPE_DEBUG
 	jp z, .can_escape
@@ -8296,6 +8298,7 @@ InitEnemyWildmon:
 .skip_unown
 	ld de, vTiles2
 	predef GetAnimatedFrontpic
+	farcall TW_GhostFrontpic ; Kanto TW: unidentified Pokemon Tower ghost
 	xor a
 	ld [wTrainerClass], a
 	ldh [hGraphicStartTile], a
@@ -9179,6 +9182,8 @@ BattleStartMessage:
 	jr .PrintBattleStartText
 
 .wild
+	farcall TW_IsGhostBattle ; Kanto TW: the ghost pic has no animation frames
+	jr c, .cry_no_anim
 	call BattleCheckEnemyShininess
 	jr nc, .not_shiny
 
@@ -9235,6 +9240,7 @@ BattleStartMessage:
 	farcall BattleStart_TrainerHuds
 	pop hl
 	call StdBattleTextbox
+	farcall TW_GhostCantIDText ; Kanto TW
 
 	call IsMobileBattle2
 	ret nz

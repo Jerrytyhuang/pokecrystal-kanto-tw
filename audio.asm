@@ -150,6 +150,11 @@ SECTION "Extra Songs 2", ROMX
 INCLUDE "audio/music/postcredits.asm"
 
 
+SECTION "Kanto TW Songs", ROMX
+
+INCLUDE "audio/music/pokemontowergen1.asm"
+
+
 SECTION "Sound Effects", ROMX
 
 INCLUDE "audio/sfx.asm"

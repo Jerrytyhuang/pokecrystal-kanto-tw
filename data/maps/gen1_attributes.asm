@@ -494,4 +494,20 @@ DEF IndigoPlateauLobbyEra1_Blocks EQUS "IndigoPlateauPokecenter1F_Blocks"
 	map_attributes ChampionsRoomGen1, CHAMPIONS_ROOM_G1, $03
 
 	map_attributes HallOfFameGen1, HALL_OF_FAME_G1, $03
+
+DEF CeladonPokecenter1FEra1_Blocks EQUS "CeladonPokecenter1F_Blocks"
+
+	map_attributes CeladonPokecenter1FEra1, CELADON_POKECENTER_1F_ERA1, $00
+
+DEF CinnabarPokecenter1FEra1_Blocks EQUS "CinnabarPokecenter1F_Blocks"
+
+	map_attributes CinnabarPokecenter1FEra1, CINNABAR_POKECENTER_1F_ERA1, $00
+
+DEF SaffronPokecenter1FEra1_Blocks EQUS "SaffronPokecenter1F_Blocks"
+
+	map_attributes SaffronPokecenter1FEra1, SAFFRON_POKECENTER_1F_ERA1, $00
+
+DEF FuchsiaPokecenter1FEra1_Blocks EQUS "FuchsiaPokecenter1F_Blocks"
+
+	map_attributes FuchsiaPokecenter1FEra1, FUCHSIA_POKECENTER_1F_ERA1, $00
 ; r1maps end

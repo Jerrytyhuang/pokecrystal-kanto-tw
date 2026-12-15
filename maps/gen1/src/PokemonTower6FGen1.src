@@ -34,6 +34,12 @@ PokemonTower6FG1GhostScript:
 	end
 
 .no_scope
+	; Gen 1: without the Silph Scope it is an unidentified-ghost battle
+	; (TW_IsGhostBattle) that can only be fled; then the ghost drives the player back.
+	loadvar VAR_BATTLETYPE, BATTLETYPE_NORMAL
+	loadwildmon MAROWAK, 30
+	startbattle
+	reloadmapafterbattle
 	opentext
 	writetext PokemonTower6FG1NoScopeText
 	waitbutton

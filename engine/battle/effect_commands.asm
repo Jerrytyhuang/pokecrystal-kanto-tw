@@ -128,6 +128,12 @@ BattleCommand_CheckTurn:
 	ld a, EFFECTIVE
 	ld [wTypeModifier], a
 
+	farcall TW_GhostTurn ; Kanto TW: too scared to move / "Get out..."
+	jr nc, .not_ghost
+	call CantMove
+	jp EndTurn
+.not_ghost
+
 	ldh a, [hBattleTurn]
 	and a
 	jp nz, CheckEnemyTurn
