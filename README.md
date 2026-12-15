@@ -60,7 +60,7 @@ make pokecrystal.gbc
 
 ![M4 總覽](docs/img/round2_m4_overview_grid.png)
 
-測試版補丁：`patches/test/pokecrystal-kanto-tw-test-NEWEST-afb3df6.bps`（v1.0）／`.ips`（v1.0、v1.1），套用後 ROM SHA1 `0747b4cbdde70ea96b0da78e860b7a1d28256fd5`（GitHub 預發行版 `test-afb3df6`）。這一版把名稱與戰鬥文字修正併進 M4，並修正換寶可夢詢問時背面圖變淡紫、打開正輝的電腦時短暫錯字、狀態異常字被 HP 條切到，以及舊存檔繼續遊戲時地圖物件腳本位址過期的問題；
+測試版補丁：`patches/test/pokecrystal-kanto-tw-test-NEWEST-4d868bd.bps`（v1.0）／`.ips`（v1.0、v1.1），套用後 ROM SHA1 `b917785f3ea504b5697bfb7d5d9453173aef4a3a`（GitHub 預發行版 `test-4d868bd`）。這一版包含先前尚未發出的修正：選單偏慢、取得橙色徽章後飛翔地圖停在城都若葉鎮、寶可夢選單使用秘傳招式後瞬間亂碼、訓練家走動時身體變成文字碎片；並修正寶可夢塔播放紫苑鎮音樂、沒有西爾佛探測鏡時幽靈沒有做成幽靈、玉虹／淺紅／金黃／紅蓮寶可夢中心的英文對話、火箭隊基地電梯的英文，以及打完武藏與小次郎後驚嘆號留在主角頭上；
 正式的 `patches/pokecrystal-kanto-tw.*` 仍是 M3 版本。
 
 ### 開放的地區
