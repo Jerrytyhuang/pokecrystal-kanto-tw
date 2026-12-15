@@ -60,7 +60,7 @@ make pokecrystal.gbc
 
 ![M4 總覽](docs/img/round2_m4_overview_grid.png)
 
-測試版補丁：`patches/test/pokecrystal-kanto-tw-test-NEWEST-1e99238.bps`（v1.0）／`.ips`（v1.0、v1.1），套用後 ROM SHA1 `43e93a29f47f2400cbe4f4e7e0061967fdf35219`（GitHub 預發行版 `test-1e99238`）；
+測試版補丁：`patches/test/pokecrystal-kanto-tw-test-NEWEST-afb3df6.bps`（v1.0）／`.ips`（v1.0、v1.1），套用後 ROM SHA1 `0747b4cbdde70ea96b0da78e860b7a1d28256fd5`（GitHub 預發行版 `test-afb3df6`）。這一版把名稱與戰鬥文字修正併進 M4，並修正換寶可夢詢問時背面圖變淡紫、打開正輝的電腦時短暫錯字、狀態異常字被 HP 條切到，以及舊存檔繼續遊戲時地圖物件腳本位址過期的問題；
 正式的 `patches/pokecrystal-kanto-tw.*` 仍是 M3 版本。
 
 ### 開放的地區
