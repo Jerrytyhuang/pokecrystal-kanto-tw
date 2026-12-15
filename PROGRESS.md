@@ -1,5 +1,7 @@
 # MILESTONE 4: ROUTE 32 SOUTH -> AZALEA -> ILEX FOREST (task 2026-12-15 Asia/Taipei) - owner: 可以繼續了
-- Code commit: see git log ("M4: ..."). ROM SHA1 43e93a29f47f2400cbe4f4e7e0061967fdf35219 (2 MB, MBC3+RTC, ROMX 76552 B free;
+- Code commit 1e99238 (on top of 21a813244). TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-1e99238.bps
+  SHA1 cd5982b79a89b67049ce53d1962735123f5d60a1 (v1.0), .ips SHA1 bf018f575f072b48d7d833f5bdd02f1c4676614d (v1.0/v1.1) -> all give
+  43e93a29. Previous NEWEST renamed to ...-test-88fdf2b.*. Official patches/pokecrystal-kanto-tw.* unchanged (M3). ROM SHA1 43e93a29f47f2400cbe4f4e7e0061967fdf35219 (2 MB, MBC3+RTC, ROMX 76552 B free;
   regen.sh rc=0, all lints OK; glyph capacity unchanged, the only WARN is the existing adversarial stats page 2 case).
 - Opened (zh-TW text for every map, 15 new tools-tw/tw_maps/*.tw): Route 32 south half (egg gate kept: the aide in the Violet
   Pokecenter gives the Togepi egg, a full party deposits a mon at 正輝的電腦 first), Union Cave 1F/B1F/B2F, Route 33, Azalea Town

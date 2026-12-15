@@ -60,7 +60,7 @@ make pokecrystal.gbc
 
 ![M4 總覽](docs/img/round2_m4_overview_grid.png)
 
-測試版補丁：`patches/test/pokecrystal-kanto-tw-test-NEWEST-<sha>.bps`／`.ips`（見 GitHub 預發行版）；
+測試版補丁：`patches/test/pokecrystal-kanto-tw-test-NEWEST-1e99238.bps`（v1.0）／`.ips`（v1.0、v1.1），套用後 ROM SHA1 `43e93a29f47f2400cbe4f4e7e0061967fdf35219`（GitHub 預發行版 `test-1e99238`）；
 正式的 `patches/pokecrystal-kanto-tw.*` 仍是 M3 版本。
 
 ### 開放的地區
