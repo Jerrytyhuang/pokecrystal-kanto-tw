@@ -2064,6 +2064,11 @@ _FlyMap:
 	jr .exit
 
 .pressedA
+	; Kanto TW: only a visited flypoint can be chosen (with none visited the
+	; default one was not, and flying there left the story area)
+	ld hl, wTownMapPlayerIconLandmark
+	call CheckIfVisitedFlypoint
+	jr z, .pressedB
 	ld a, [wTownMapPlayerIconLandmark]
 	ld l, a
 	ld h, 0
@@ -2091,6 +2096,9 @@ _FlyMap:
 	ld e, a
 	ld a, [wEndFlypoint]
 	ld d, a
+	; Kanto TW: b = tries left. With no visited flypoint in the shown region
+	; the scroll loops never ended (the game froze on Up/Down).
+	ld b, NUM_FLYPOINTS
 	ld hl, hJoyLast
 	ld a, [hl]
 	and PAD_UP
@@ -2111,7 +2119,9 @@ _FlyMap:
 .NotAtEndYet:
 	inc [hl]
 	call CheckIfVisitedFlypoint
-	jr z, .ScrollNext
+	jr nz, .Finally
+	dec b
+	jr nz, .ScrollNext
 	jr .Finally
 
 .ScrollPrev:
@@ -2125,7 +2135,9 @@ _FlyMap:
 .NotAtStartYet:
 	dec [hl]
 	call CheckIfVisitedFlypoint
-	jr z, .ScrollPrev
+	jr nz, .Finally
+	dec b
+	jr nz, .ScrollPrev
 .Finally:
 	call TownMapBubble
 	call WaitBGMap
@@ -2275,6 +2287,7 @@ FlyMap:
 	ld [wStartFlypoint], a
 	ld a, KANTO_FLYPOINT - 1 ; last Johto flypoint
 	ld [wEndFlypoint], a
+	call FlyMap_VisitedDefault
 ; Fill out the map
 	call FillJohtoMap
 	call .MapHud
@@ -2292,16 +2305,25 @@ FlyMap:
 ; enters Kanto, fly access is restricted until Indigo Plateau is
 ; visited and its flypoint enabled.
 	push af
+; Kanto TW: in rounds 1-2 (Gen 1 era) Kanto is the story region: fly between the
+; Kanto towns visited so far. The Indigo Plateau check below showed the Johto map
+; with New Bark Town (never visited) as the default: A flew out of the story and
+; Up/Down froze the game.
+	ld a, [wKantoEra]
+	cp KANTO_ERA_GSC
+	jr c, .KantoFlypoints
 	ld c, SPAWN_INDIGO
 	call HasVisitedSpawn
 	and a
 	jr z, .NoKanto
+.KantoFlypoints:
 ; Kanto's map is only loaded if we've visited Indigo Plateau
 	ld a, KANTO_FLYPOINT ; first Kanto flypoint
 	ld [wStartFlypoint], a
 	ld a, NUM_FLYPOINTS - 1 ; last Kanto flypoint
 	ld [wEndFlypoint], a
 	ld [wTownMapPlayerIconLandmark], a ; last one is default (Indigo Plateau)
+	call FlyMap_VisitedDefault
 ; Fill out the map
 	call FillKantoMap
 	call .MapHud
@@ -2316,6 +2338,7 @@ FlyMap:
 	ld [wStartFlypoint], a
 	ld a, KANTO_FLYPOINT - 1 ; last Johto flypoint
 	ld [wEndFlypoint], a
+	call FlyMap_VisitedDefault
 	call FillJohtoMap
 	pop af
 .MapHud:
@@ -2328,6 +2351,29 @@ FlyMap:
 	ld [wTownMapCursorCoordinates], a
 	ld a, b
 	ld [wTownMapCursorCoordinates + 1], a
+	ret
+
+FlyMap_VisitedDefault:
+; Kanto TW: if the default flypoint was not visited, move to the nearest visited
+; one below it (wrapping inside wStartFlypoint..wEndFlypoint). If none was
+; visited it stays put, and _FlyMap does not fly there.
+	ld hl, wTownMapPlayerIconLandmark
+	call CheckIfVisitedFlypoint
+	ret nz
+	ld b, NUM_FLYPOINTS
+.loop
+	ld a, [wStartFlypoint]
+	cp [hl]
+	jr nz, .dec
+	ld a, [wEndFlypoint]
+	inc a
+	ld [hl], a
+.dec
+	dec [hl]
+	call CheckIfVisitedFlypoint
+	ret nz
+	dec b
+	jr nz, .loop
 	ret
 
 Pokedex_GetArea:

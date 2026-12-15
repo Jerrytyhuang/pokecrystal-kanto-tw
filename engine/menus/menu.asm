@@ -656,6 +656,8 @@ _PushWindow::
 	ret
 
 _ExitMenu::
+	ldh a, [hBGMapMode]
+	ld [wTWExitBGMode], a
 	xor a
 	ld [wTWBackupOK], a ; the glyph allocator re-reads the backups
 	ldh [hBGMapMode], a
@@ -687,9 +689,9 @@ _ExitMenu::
 	; Kanto TW: RestoreTileBackup put the attributes back too, but CloseWindow's
 	; ApplyTilemap sends tile ids only when sprite updates are off (battle): the
 	; switch prompt's yes/no box left the player's back pic in its text-box
-	; palette 7 (lavender) until the next text box (~14 frames). Send them as well.
-	ld a, 1
-	ld [wTWAttrDirty], a
+	; palette 7 (lavender) until the next text box (~14 frames). Send them as well
+	; (at once if the screen was live, see TW_ExitMenuShow).
+	farcall TW_ExitMenuShow
 
 .loop
 	call GetWindowStackTop

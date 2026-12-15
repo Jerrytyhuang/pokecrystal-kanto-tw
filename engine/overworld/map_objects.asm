@@ -3007,10 +3007,21 @@ InitSprites:
 	inc hl
 	ldh a, [hCurSpriteTile]
 	bit ABSOLUTE_TILE_ID_F, e
-	jr z, .nope1
+	jr z, .relative_tile
 	xor a
-.nope1
 	add [hl]
+	jr .got_tile
+.relative_tile
+	add [hl]
+; Sprites in the second tile table (VRAM bank 0) keep their walking frames at
+; tile+$80, i.e. in vTiles1, which the dynamic hanzi glyph ring ($80-$DF)
+; overwrites (map name sign, text).  A walking NPC there showed glyph pieces
+; instead of its body for every other step.  Draw the matching standing frame
+; (same tiles - $80) instead: the NPC slides without leg swing but stays visible.
+	bit B_OAM_BANK1, d
+	jr nz, .got_tile
+	and $7f
+.got_tile
 	inc hl
 	ld [bc], a ; tile id
 	inc c

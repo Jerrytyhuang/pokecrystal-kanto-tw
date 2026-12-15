@@ -909,6 +909,10 @@ wTWLcdValid:: db ; 1 = wTWLcdMask matches the BG map on the LCD (VBlank BG trans
 wTWForcePoke:: db ; 1 = TW_WriteGlyphMap writes the glyph to the BG map even with hBGMapMode 0
 wTWVBlankSrc:: dw ; TW_VBlankTilesAttrs: offset of the rows being sent
 wTWPicHold:: db ; 1 = an animated front pic's frames sit in alt slots 0-24 (VRAM bank 1 $9000)
+wTWScanUse:: db ; 1 = TW_AllocSlot runs for PlaceNextChar (its scan may be kept for the string)
+wTWScanOK:: db ; 1 = wTWSlotUsed still holds the scan of this PlaceString (cleared at PlaceString)
+wTWExitBGMode:: db ; hBGMapMode when _ExitMenu started (non-zero: the screen was live)
+wTWGDMA:: db ; 1 = the next VBlank sends wTWStageAttr / wTWStageTile to the BG map (TW_GDMAScreen)
 
 
 SECTION UNION "Overworld Map", WRAM0
@@ -1939,6 +1943,12 @@ wSecondsSince:: db
 wMinutesSince:: db
 wHoursSince:: db
 wDaysSince:: db
+
+
+SECTION "Kanto TW BG Stage", WRAMX, BANK[2], ALIGN[4]
+; wAttrmap / wTilemap padded to 32 columns for TW_GDMAScreen (GDMA source)
+wTWStageAttr:: ds BG_MAP_WIDTH * SCREEN_HEIGHT
+wTWStageTile:: ds BG_MAP_WIDTH * SCREEN_HEIGHT
 
 
 SECTION "Kanto TW Glyph Cache", WRAMX, BANK[2]

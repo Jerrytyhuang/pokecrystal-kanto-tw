@@ -175,6 +175,8 @@ SetUpTextbox::
 	ret
 
 PlaceString::
+	xor a
+	ld [wTWScanOK], a ; Kanto TW: a new string re-scans the screen for free glyph slots
 	push hl
 	; fallthrough
 

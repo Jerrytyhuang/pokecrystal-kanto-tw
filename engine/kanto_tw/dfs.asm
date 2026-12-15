@@ -223,6 +223,12 @@ TW_TryPlaceCJK::
 .hit
 	; A slot's owner key is overwritten whenever the slot is reassigned,
 	; so a hit always means the tiles in VRAM are this glyph.
+	; (on screen now: a kept scan of this string must not hand it out)
+	ld a, b
+	add LOW(wTWSlotUsed)
+	ld l, a
+	ld h, HIGH(wTWSlotUsed)
+	ld [hl], 3
 	pop af
 	ldh [rWBK], a
 	pop hl
@@ -763,6 +769,19 @@ TW_AllocSlot:
 	push af
 	ld a, BANK(wTWSlotUsed)
 	ldh [rWBK], a
+	; Kanto TW: within one PlaceString the screen only gains the glyphs placed
+	; by it (marked below and in .hit) and loses cells to its own text, so the
+	; scan of the first glyph stays valid (conservative) for the rest of it.
+	; Re-scanning for every glyph took most of a frame each (menus were slow).
+	ld a, [wTWScanUse]
+	and a
+	jr z, .rescan
+	ld a, [wTWScanOK]
+	and a
+	jp nz, .scanned
+.rescan
+	ld a, [wTWScanUse]
+	ld [wTWScanOK], a
 	ld a, [wTWBackupOK]
 	and a
 	call z, TW_BuildBackupMask
@@ -771,28 +790,19 @@ TW_AllocSlot:
 	ld de, wTWSlotUsed
 	ld bc, TW_TOTAL_SLOTS
 	call CopyBytes
+	; (4 cells per loop pass: this scan runs for every string with a glyph)
 	ld hl, wTilemap
-	ld b, SCREEN_HEIGHT
+	ld c, SCREEN_WIDTH * SCREEN_HEIGHT / 4
 	ld d, HIGH(wTWSlotUsed)
-.scan_row
-	ld c, SCREEN_WIDTH
 .scan
+rept 4
 	ld a, [hli]
 	sub $80
 	cp TW_RING_SLOTS * 4 ; also skips tiles < $80 (wrapped to >= $80)
-	jr nc, .skip
-	rrca
-	rrca
-	and $3f
-	add LOW(wTWSlotUsed)
-	ld e, a
-	ld a, 3
-	ld [de], a
-.skip
+	call c, .mark_main
+endr
 	dec c
 	jr nz, .scan
-	dec b
-	jr nz, .scan_row
 	; pinned slots (labels on a BG map that is not in wTilemap, e.g. the
 	; Pokedex sidebar) are never handed out
 	ld a, [wTWPinSlots]
@@ -813,25 +823,39 @@ TW_AllocSlot:
 	cp 2
 	jr z, .low_scan
 	ld hl, wAttrmap
-	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+	ld c, SCREEN_WIDTH * SCREEN_HEIGHT / 4
 .ascan
-	bit B_OAM_BANK1, [hl]
-	jr z, .askip
+rept 4
+	ld a, [hli]
+	and OAM_BANK1
+	call nz, .attr_cell
+endr
+	dec c
+	jr nz, .ascan
+	jr .no_alt_scan
+
+.mark_main
+; a = main-ring tile - $80 (d = HIGH(wTWSlotUsed))
+	rrca
+	rrca
+	and $3f
+	add LOW(wTWSlotUsed)
+	ld e, a
+	ld a, 3
+	ld [de], a
+	ret
+
+.attr_cell
+; [hl - 1] = a bank-1 attribute: its tile id may be an alt-ring glyph
 	push hl
+	dec hl
 	ld de, wTilemap - wAttrmap
 	add hl, de
 	ld a, [hl]
 	pop hl
 	cp TW_ALT_SLOTS * 4
-	jr nc, .askip
-	call .mark_alt_tile
-.askip
-	inc hl
-	dec bc
-	ld a, b
-	or c
-	jr nz, .ascan
-	jr .no_alt_scan
+	ret nc
+	jr .mark_alt_tile
 .low_scan
 	; low ring: tiles $00-$5F. Only the mart buy menu uses it, after
 	; BlankScreen set every attribute to bank 0, so the tile id alone is
@@ -879,6 +903,7 @@ TW_AllocSlot:
 	jr nz, .resv
 .no_resv
 	call TW_LcdMark
+.scanned
 	; pass 1: free slots (main ring, then the bank-1 ring)
 	; pass 2: main-ring slots held only by a backup (a restore re-draws them
 	;         from the recorded owner keys)
@@ -994,6 +1019,12 @@ TW_AllocSlot:
 	add TW_RING_SLOTS
 	ld b, a
 .done
+	; the new glyph goes on screen: keep the kept scan up to date
+	ld a, b
+	add LOW(wTWSlotUsed)
+	ld l, a
+	ld h, HIGH(wTWSlotUsed)
+	ld [hl], 3
 	pop af
 	ldh [rWBK], a
 	pop de
@@ -1360,6 +1391,8 @@ endr
 ; then all tile ids) showed the new box's text palette over the old tiles for
 ; a few frames: the battle mons flashed blue/lavender when a menu opened.
 TW_AtomicBGTransfer::
+	call TW_GDMAScreen ; the whole screen in one VBlank when it can
+	ret nc
 	call TW_FixGlyphAttrs ; VRAM-bank bits of the glyph cells (set live ones, drop stale ones)
 	ldh a, [rVBK]
 	push af
@@ -1405,6 +1438,126 @@ TW_AtomicBGTransfer::
 	ldh [rVBK], a
 	xor a
 	ld [wTWLcdValid], a
+	ret
+
+; Send wTilemap and wAttrmap to the BG map at hBGMapAddress during one VBlank:
+; both are padded to 32 columns in wTWStageAttr / wTWStageTile and VBlank_Normal
+; copies them with two general-purpose DMAs (TW_VBlankGDMA, about half a VBlank).
+; The cell-by-cell TW_AtomicBGTransfer took ~4 frames and showed the new screen
+; rolling down (a 16x16 glyph cut in half for a frame or more: menus closing over
+; text looked garbled). Returns carry if it could not (DMG, another VBlank handler,
+; a BG map address that is not a whole 32x18 block); nothing was sent then.
+TW_GDMAScreen::
+	ldh a, [hCGB]
+	and a
+	jr z, .no
+	ldh a, [hVBlank]
+	and a ; VBLANK_NORMAL
+	jr nz, .no
+	ldh a, [hBGMapAddress]
+	and BG_MAP_WIDTH - 1
+	jr nz, .no
+	ldh a, [hBGMapAddress + 1]
+	and $03
+	cp HIGH((BG_MAP_HEIGHT - SCREEN_HEIGHT) * BG_MAP_WIDTH) + 1
+	jr nc, .no
+	cp HIGH((BG_MAP_HEIGHT - SCREEN_HEIGHT) * BG_MAP_WIDTH)
+	jr c, .addr_ok
+	ldh a, [hBGMapAddress]
+	cp LOW((BG_MAP_HEIGHT - SCREEN_HEIGHT) * BG_MAP_WIDTH) + 1
+	jr nc, .no
+.addr_ok
+	call TW_FixGlyphAttrs
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWStageAttr)
+	ldh [rWBK], a
+	ld hl, wAttrmap
+	ld de, wTWStageAttr
+	ld c, 0
+	call .stage
+	ld hl, wTilemap
+	ld de, wTWStageTile
+	ld c, ' '
+	call .stage
+	pop af
+	ldh [rWBK], a
+	ldh a, [rLCDC]
+	add a
+	jr nc, .lcd_off
+	ldh a, [hBGMapMode]
+	push af
+	xor a
+	ldh [hBGMapMode], a
+	ld a, 1
+	ld [wTWGDMA], a
+	ld b, 3
+.wait
+	push bc
+	call DelayFrame
+	pop bc
+	ld a, [wTWGDMA]
+	and a
+	jr z, .sent
+	dec b
+	jr nz, .wait
+	xor a
+	ld [wTWGDMA], a
+	pop af
+	ldh [hBGMapMode], a
+.no
+	scf
+	ret
+
+.sent
+	pop af
+	ldh [hBGMapMode], a
+	and a
+	ret
+
+.lcd_off
+	call TW_VBlankGDMA ; VRAM is free while the LCD is off
+	and a
+	ret
+
+.stage
+; hl = 20x18 map -> de = 32x18, columns 20-31 = c
+	ld b, SCREEN_HEIGHT
+.srow
+	push bc
+	ld b, SCREEN_WIDTH
+.scell
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .scell
+	ld a, c
+	ld b, BG_MAP_WIDTH - SCREEN_WIDTH
+.spad
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .spad
+	pop bc
+	dec b
+	jr nz, .srow
+	ret
+
+; _ExitMenu: the tiles under the closed box are back in wTilemap / wAttrmap.
+; If the screen was live (hBGMapMode != 0), show them now in one VBlank; mode 1
+; alone sends tile ids only, and the wTWAttrDirty chunks took 6 VBlanks with the
+; box half erased (16x16 glyphs cut in half: the party menu after a field move).
+; Otherwise leave it to the next BG transfer, attributes included.
+TW_ExitMenuShow::
+	ld a, [wTWExitBGMode]
+	and a
+	jr z, .later
+	call TW_GDMAScreen
+	ret nc
+.later
+	ld a, 1
+	ld [wTWAttrDirty], a
 	ret
 
 ; --- Screen backups vs. the glyph ring -------------------------------------
@@ -1923,59 +2076,149 @@ TW_BuildBackupMask:
 	ld bc, TW_TOTAL_SLOTS
 	call CopyBytes
 	assert BANK(wTempTilemap) == BANK(wTWBackupMask)
+	; Kanto TW: tight loops (a call and two WRAM bank switches per byte took
+	; ~5 frames whenever a menu opened); only a glyph tile id calls .mark.
 	ld a, [wTWTempPreAlt]
-	ld [wTWMarkNoAlt], a
+	call .alt_limit
+	ld d, 0 ; same WRAM bank
 	ld hl, wTempTilemap
 	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
-.temp
-	ld a, [hli]
-	call TW_MarkBackupTile
-	dec bc
-	ld a, b
-	or c
-	jr nz, .temp
-	; window stack: bytes [wWindowStackPointer]+1 .. wWindowStackBottom
+	call .scan
+	; window stack: bytes [wWindowStackPointer]+1 .. wWindowStackBottom. Bytes
+	; above wTWAltFloor were pushed before the alt ring was on (no alt glyphs).
 	ld a, [wWindowStackPointer]
 	ld l, a
 	ld a, [wWindowStackPointer + 1]
 	ld h, a
-.wstack
-	ld a, h
-	cp HIGH(wWindowStackBottom)
-	jr nz, .wnext
-	ld a, l
-	cp LOW(wWindowStackBottom)
-	jr z, .wdone
-.wnext
-	inc hl
-	; bytes above the floor were pushed before the alt ring was on
-	ld a, [wTWAltFloor + 1]
-	cp h
-	jr c, .old_win
-	jr nz, .new_win
+	inc hl ; first byte
 	ld a, [wTWAltFloor]
+	ld c, a
+	ld a, [wTWAltFloor + 1]
+	ld b, a
+	inc bc ; first "old" byte
+	; clamp bc to [hl, wWindowStackBottom + 1]
+	ld a, b
+	cp HIGH(wWindowStackBottom + 1)
+	jr c, .f_below_end
+	jr nz, .f_end
+	ld a, c
+	cp LOW(wWindowStackBottom + 1)
+	jr c, .f_below_end
+.f_end
+	ld bc, wWindowStackBottom + 1
+.f_below_end
+	ld a, b
+	cp h
+	jr c, .f_start
+	jr nz, .f_ok
+	ld a, c
 	cp l
-	jr nc, .new_win
-.old_win
-	ld a, 1
-	jr .set_win
-.new_win
+	jr nc, .f_ok
+.f_start
+	ld b, h
+	ld c, l
+.f_ok
+	push bc
+	ld a, c
+	sub l
+	ld c, a
+	ld a, b
+	sbc h
+	ld b, a ; newer bytes: hl .. first old byte
 	xor a
-.set_win
-	ld [wTWMarkNoAlt], a
+	call .alt_limit
+	ld d, 1 ; marks switch to the mask's bank
 	ld a, BANK(wWindowStack)
 	ldh [rWBK], a
-	ld e, [hl]
+	call .scan
+	pop hl
+	ld a, LOW(wWindowStackBottom + 1)
+	sub l
+	ld c, a
+	ld a, HIGH(wWindowStackBottom + 1)
+	sbc h
+	ld b, a ; older bytes: .. wWindowStackBottom
+	ld a, 1
+	call .alt_limit
+	call .scan
 	ld a, BANK(wTWBackupMask)
 	ldh [rWBK], a
-	ld a, e
-	call TW_MarkBackupTile
-	jr .wstack
-.wdone
 	xor a
 	ld [wTWMarkNoAlt], a
 	inc a
 	ld [wTWBackupOK], a
+	ret
+
+.alt_limit
+; a = 1: tile ids < $78 are not alt glyphs here -> e = alt tile ids are 0 .. e-1
+	ld e, 0
+	and a
+	ret nz
+	ld a, [wTWAltOK]
+	and a
+	ret z
+	ld e, TW_ALT_SLOTS * 4
+	cp 2
+	ret nz
+	ld e, TW_LOW_SLOTS * 4
+	assert TW_LOW_SLOTS <= TW_ALT_SLOTS
+	ret
+
+.scan
+; hl = bytes, bc = count, e = alt limit, d = 1: switch WRAM banks to mark
+	ld a, b
+	or c
+	ret z
+	ld a, c
+	and a
+	jr z, .s_loop
+	inc b
+.s_loop
+	ld a, [hli]
+	cp $80
+	jr c, .s_low
+	cp $80 + TW_RING_SLOTS * 4
+	jr nc, .s_next
+	sub $80
+	rrca
+	rrca
+	and $3f
+	call .mark
+	jr .s_next
+.s_low
+	cp e
+	jr nc, .s_next
+	srl a
+	srl a
+	add TW_RING_SLOTS
+	call .mark
+.s_next
+	dec c
+	jr nz, .s_loop
+	dec b
+	jr nz, .s_loop
+	ret
+
+.mark
+; a = slot: state 1 in wTWBackupMask
+	push hl
+	assert HIGH(wTWBackupMask) == HIGH(wTWBackupMask + TW_TOTAL_SLOTS - 1)
+	add LOW(wTWBackupMask)
+	ld l, a
+	ld h, HIGH(wTWBackupMask)
+	ld a, d
+	and a
+	jr z, .mark_here
+	ld a, BANK(wTWBackupMask)
+	ldh [rWBK], a
+	ld [hl], 1
+	ld a, BANK(wWindowStack)
+	ldh [rWBK], a
+	pop hl
+	ret
+.mark_here
+	ld [hl], 1
+	pop hl
 	ret
 
 ; a = a tile id found in a screen backup: mark the glyph slot it belongs to
