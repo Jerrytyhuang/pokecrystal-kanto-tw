@@ -588,13 +588,14 @@ ApplyAttrmap::
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	jr z, .UpdateVBank1
+	; Kanto TW: send tile ids and attributes together, cell by cell (the
+	; attributes alone over 4 frames showed new palettes on old tiles: the
+	; battle mons flashed in the text-box palette after the move menu)
 	ldh a, [hBGMapMode]
 	push af
-	ld a, $2
+	xor a
 	ldh [hBGMapMode], a
-	call DelayFrame
-	call DelayFrame
-	call DelayFrame
+	call TWAtomicBGTransfer
 	call DelayFrame
 	pop af
 	ldh [hBGMapMode], a

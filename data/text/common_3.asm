@@ -436,8 +436,8 @@ _SeerImpressedText::
 	done
 
 _CongratulationsYourPokemonText::
-	text "Congratulations!"
-	line "Your @"
+	text "恭喜！你的"
+	line "@"
 	text_ram wStringBuffer2
 	text_end
 

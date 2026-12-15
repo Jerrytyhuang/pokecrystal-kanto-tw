@@ -904,6 +904,13 @@ wTWAttrDirty:: db ; 1 = a bank-1 glyph attribute is only in wAttrmap (placed wit
 wTWPikaMood:: db ; follower Pikachu mood (Yellow), 0 = not set yet (= $80); not saved
 
 
+SECTION "Kanto TW Glyph Scratch 2", WRAM0
+wTWLcdValid:: db ; 1 = wTWLcdMask matches the BG map on the LCD (VBlank BG transfers clear it)
+wTWForcePoke:: db ; 1 = TW_WriteGlyphMap writes the glyph to the BG map even with hBGMapMode 0
+wTWVBlankSrc:: dw ; TW_VBlankTilesAttrs: offset of the rows being sent
+wTWPicHold:: db ; 1 = an animated front pic's frames sit in alt slots 0-24 (VRAM bank 1 $9000)
+
+
 SECTION UNION "Overworld Map", WRAM0
 
 ; overworld map blocks
@@ -1942,6 +1949,9 @@ wTWSlotGlyph:: ds 54 * 2
 ; 1 if the slot's tiles are currently referenced by wTilemap
 	align 6 ; one 256-byte page (TW_AllocSlot uses a fixed high byte)
 wTWSlotUsed:: ds 54
+	ds 10
+wTWLcdMask:: ds 54 ; slots the LCD shows (TW_LcdScan); one 256-byte page
+	assert HIGH(wTWLcdMask) == HIGH(wTWLcdMask + 53)
 ; slots whose tiles a screen backup (wTempTilemap / window stack) refers to;
 ; rebuilt by TW_AllocSlot when wTWBackupOK is 0
 wTWBackupMask:: ds 54
@@ -1965,6 +1975,11 @@ wTWTempCellTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
 wTWAltFloor:: dw ; wWindowStackPointer when the alt ring was switched on (older window backups hold no alt glyphs)
 wTWTempPreAlt:: db ; 1 = wTempTilemap was taken before the alt ring was switched on
 wTWMarkNoAlt:: db ; TW_MarkBackupTile: 1 = tile ids < $78 are not alt glyphs here
+; what the LCD shows (TW_LcdScan): BG map tile ids / attributes of the screen area,
+; (wTWLcdMask: 1 per glyph slot whose tiles are on it, next to wTWSlotUsed). Slots shown on the LCD but no longer in
+; wTilemap (a box drawn with hBGMapMode 0 over the visible screen) are handed out last.
+wTWLcdTile:: ds SCREEN_WIDTH * SCREEN_HEIGHT
+wTWLcdAttr:: ds SCREEN_WIDTH * SCREEN_HEIGHT
 
 
 SECTION "WRAM 1", WRAMX

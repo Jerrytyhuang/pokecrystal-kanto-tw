@@ -629,9 +629,13 @@ ParsePlayerAction:
 	ld [wFXAnimID], a
 	call MoveSelectionScreen
 	push af
-	call SafeLoadTempTilemapToTilemap
 	; TW: the move info box sits over the enemy pic and its text-box palette (pal 7 =
-	; the lavender party-menu colours) stays in the attrmap; repaint the battle layout
+	; the lavender party-menu colours) stays in the attrmap; repaint the battle layout.
+	; Restore the tiles with hBGMapMode 0: GetSGBLayout sends tiles and palettes
+	; together (streaming the tiles first showed the mons in the box palette)
+	xor a
+	ldh [hBGMapMode], a
+	call LoadTempTilemapToTilemap
 	ld b, SCGB_BATTLE_COLORS
 	call GetSGBLayout
 	call UpdateBattleHuds
@@ -3556,6 +3560,7 @@ ShowSetEnemyMonAndSendOutAnimation:
 	ld [wMonType], a
 	predef CopyMonToTempMon
 	call GetEnemyMonFrontpic
+	farcall TW_PicFramesKeep ; Kanto TW: the pic animates below
 
 	xor a
 	ld [wBattleAfterAnim], a
@@ -3593,6 +3598,7 @@ ShowSetEnemyMonAndSendOutAnimation:
 	call PlayStereoCry
 
 .skip_cry
+	farcall TW_PicFramesEnd
 	call UpdateEnemyHUD
 	ld a, $1
 	ldh [hBGMapMode], a
@@ -8066,6 +8072,8 @@ DropEnemySub:
 	predef GetUnownLetter
 	ld de, vTiles2
 	predef GetAnimatedFrontpic
+	; Kanto TW: no animation follows here (callers that animate keep the frames)
+	farcall TW_PicFramesEnd
 	pop af
 	ld [wCurPartySpecies], a
 	ret
@@ -9179,6 +9187,7 @@ BattleStartMessage:
 	call PlayStereoCry
 
 .skip_cry
+	farcall TW_PicFramesEnd ; Kanto TW: the wild mon's intro animation is over
 	ld a, [wBattleType]
 	cp BATTLETYPE_FISH
 	jr nz, .NotFishing

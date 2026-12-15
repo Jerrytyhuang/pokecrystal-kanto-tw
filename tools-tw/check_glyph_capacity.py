@@ -18,6 +18,7 @@ dfs = (ROOT / "engine/kanto_tw/dfs.asm").read_text()
 C = {k: int(v) for k, v in re.findall(r"^DEF (TW_\w+)\s+EQU\s+(\d+)", dfs, re.M)}
 RING, ALT, OW_FIRST = C["TW_RING_SLOTS"], C["TW_ALT_SLOTS"], C["TW_OW_ALT_FIRST"]
 STATS_FIRST = 25  # TW_StatsAnimReserve: alt slots 0-24 hold the animated pic's tiles
+PIC = C["TW_PIC_ALT_SLOTS"]  # TW_PicFramesBegin..End: an animated front pic's frames hold alt slots 0-24
 
 # worst-case distinct glyphs of the dynamic names that are on a screen at once
 NAME = dict(player=4, nick=5, species=5, ot=4, types=4, move=5)
@@ -57,6 +58,10 @@ SCREENS = {
     ["戰鬥", "寶可夢", "背包", "逃走"],
     dict(nick=NAME["nick"], species=NAME["species"]),
     [[]], MSG),
+ "battle send-out (enemy pic frames held; text names the mon, HUD adds the player's)": (RING + ALT - PIC,
+    ["派出了"], dict(nick=NAME["nick"]), [[]], MSG),
+ "evolution screen (pic frames held)": (RING + ALT - PIC,
+    ["什麼？", "要進化了！", "恭喜！你的", "進化成了"], dict(nick=NAME["nick"], species=NAME["species"]), [[]]),
  "battle move menu + info box": (RING + ALT,
     ["屬性/", "招式"],
     dict(nick=NAME["nick"], species=NAME["species"], move=MOVES4, types=2), [[]]),

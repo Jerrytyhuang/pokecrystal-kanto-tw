@@ -124,10 +124,12 @@ UpdateBGMap::
 	ldh a, [hBGMapMode]
 	and a ; 0
 	ret z
+	ld hl, wTWLcdValid ; Kanto TW: the BG map changes (TW_LcdMark)
+	ld [hl], 0
 
 ; BG Map 0
 	dec a ; 1
-	jr z, .Tiles
+	jr z, .tiles_tw
 	dec a ; 2
 	jr z, .Attr
 
@@ -169,6 +171,21 @@ UpdateBGMap::
 
 	ld a, 0
 	ldh [rVBK], a
+	ret
+
+.tiles_tw
+; Kanto TW: bank-1 glyph attributes placed with hBGMapMode 0 are not on the
+; LCD yet: send attributes and tile ids together, a few rows per VBlank
+	ld a, [wTWAttrDirty]
+	and a
+	jr z, .Tiles
+	ldh a, [hROMBank]
+	push af
+	ld a, BANK(TW_VBlankTilesAttrs)
+	rst Bankswitch
+	call TW_VBlankTilesAttrs
+	pop af
+	rst Bankswitch
 	ret
 
 .Tiles:

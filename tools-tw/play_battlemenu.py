@@ -20,6 +20,11 @@ def start():
         import play_surfpika as sp
         sp.continue_game()
         v.tick(30)
+        for _ in range(20):   # the continue info box may still be up (slower draw)
+            if not (s2.screen_has("主角") or s2.screen_has("時間")):
+                break
+            v.tap("a", 4, 30)
+        v.tick(30)
     else:
         load(os.environ.get("BM_FROM", "l10_pikachu"))
 

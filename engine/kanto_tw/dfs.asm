@@ -4,6 +4,26 @@
 
 INCLUDE "data/kanto_tw/font_info.asm"
 
+; copy \1 screen rows from [sp] to the BG map at hl (rows start 32-aligned)
+MACRO tw_bg_rows
+	rept \1
+	rept SCREEN_WIDTH / 2
+	pop bc
+	ld [hl], c
+	inc l
+	ld [hl], b
+	inc l
+	endr
+	ld a, l
+	add BG_MAP_WIDTH - SCREEN_WIDTH
+	ld l, a
+	jr nc, :+
+	inc h
+:
+	endr
+ENDM
+
+
 ; Main glyph ring: VRAM bank 0, tiles $80-$DF (the Latin letter part of the
 ; font; only punctuation/digits $E0-$FF stay loaded). VRAM bank 1 $8800 is
 ; NOT usable: Crystal keeps overworld NPC walking frames there.
@@ -19,6 +39,9 @@ DEF TW_LOW_SLOTS EQU 24 ; wTWAltOK 2: the "alt" slots are bank 0 tiles $00-$5F i
 ; bank 1 tiles $00-$5F, so only alt slots 24-29 (bank 1 tiles $60-$77) are free:
 ; 6 extra glyph slots for the save info box + overwrite prompt, dialogue, etc.
 DEF TW_OW_ALT_FIRST EQU 24
+; an animated front pic (base frame + delta frames, up to 98 tiles) fills VRAM
+; bank 1 tiles $00-$61: alt slots 0-24
+DEF TW_PIC_ALT_SLOTS EQU 25
 
 ; wTWDestHL  = destination in wTilemap
 ; wTWHandled = 1 if a CJK character was printed
@@ -427,8 +450,11 @@ TW_WriteGlyphMap:
 	; (hBGMapMode != 0); with mode 0 the screen code copies the buffer on
 	; its own (e.g. the map name sign goes to the window via HDMA), and a
 	; poke would leave a stray copy in the BG map
+	; (wTWForcePoke: TW_PicFramesBegin moves glyphs the LCD shows right now)
+	ld a, [wTWForcePoke]
+	ld b, a
 	ldh a, [hBGMapMode]
-	and a
+	or b
 	jr z, .no_poke
 	ldh a, [rLCDC]
 	add a
@@ -631,7 +657,10 @@ TW_SlotSetup:
 	ret
 
 ; Pick a slot for a new glyph. Slot states (wTWSlotUsed):
-;   2 = its tiles are on screen (wTilemap, or a pinned slot)
+;   3 = its tiles are on screen (wTilemap, or a pinned / reserved slot)
+;   2 = wTilemap no longer uses it but the LCD still shows it: a box is being
+;       drawn with hBGMapMode 0 over the visible screen (battle FIGHT menu over
+;       the main menu...); handing it out would change the visible glyph now
 ;   1 = its tiles are only in a screen backup that may be restored later
 ;       (wTempTilemap: level-up stat box, move-learn prompts...; the window
 ;       stack: start menu under the save info box, yes/no boxes...)
@@ -671,7 +700,7 @@ TW_AllocSlot:
 	and $3f
 	add LOW(wTWSlotUsed)
 	ld e, a
-	ld a, 2
+	ld a, 3
 	ld [de], a
 .skip
 	dec c
@@ -686,7 +715,7 @@ TW_AllocSlot:
 	ld hl, wTWSlotUsed
 	ld c, a
 .pin
-	ld a, 2
+	ld a, 3
 	ld [hli], a
 	dec c
 	jr nz, .pin
@@ -745,29 +774,31 @@ TW_AllocSlot:
 	ld a, HIGH(wTWSlotUsed + TW_RING_SLOTS)
 	adc 0
 	ld d, a
-	ld a, 2
+	ld a, 3
 	ld [de], a
 	ret
 
 .no_alt_scan
 	; alt slots below wTWAltFirst hold the overworld tileset / the stats screen's
 	; animated pic: never handed out
-	ld a, [wTWAltFirst]
+	call TW_AltFirst
 	and a
 	jr z, .no_resv
 	ld c, a
 	ld hl, wTWSlotUsed + TW_RING_SLOTS
-	ld a, 2
+	ld a, 3
 .resv
 	ld [hli], a
 	dec c
 	jr nz, .resv
 .no_resv
+	call TW_LcdMark
 	; pass 1: free slots (main ring, then the bank-1 ring)
 	; pass 2: main-ring slots held only by a backup (a restore re-draws them
 	;         from the recorded owner keys)
-	; pass 3: bank-1 slots held only by a backup (no owner keys: last resort
-	;         before evicting a slot that is on screen)
+	; pass 3: bank-1 slots held only by a backup (no owner keys)
+	; pass 4: slots only the LCD still shows (main ring, then bank-1 ring):
+	;         last resort before evicting a slot that is on screen
 	ld d, 1
 	ld e, 1 ; state < e
 .pass
@@ -838,11 +869,13 @@ TW_AllocSlot:
 	dec c
 	jr nz, .afind
 .next_pass
-	ld e, 2
 	inc d
 	ld a, d
+	ld e, 2
 	cp 4
 	jr c, .pass
+	ld e, 3
+	jr z, .pass
 .evict
 	ld a, [wTWPinSlots]
 	ld b, a
@@ -881,6 +914,412 @@ TW_AllocSlot:
 	pop hl
 	ret
 
+
+; --- What the LCD shows ------------------------------------------------------
+; A box drawn with hBGMapMode 0 goes to wTilemap only; the LCD keeps showing the
+; old screen until the next WaitBGMap. Slots that the old screen uses are free as
+; far as wTilemap goes, so re-using them changed visible glyphs at once (battle
+; FIGHT: 戰鬥 -> 戰屬, 背包 -> 水包). TW_LcdMark reads the BG map itself and
+; marks every slot it shows as state 2 (wTWSlotUsed: rWBK = 2).
+; With hBGMapMode != 0 the game streams wTilemap to the BG map every frame, so
+; the LCD follows wTilemap within a few frames (closed menus: wTWHoldMask);
+; only mode 0 needs the scan. Its result stays valid until a BG transfer runs
+; (UpdateBGMap / _CopyTilemapAtOnce / TW_AtomicBGTransfer clear wTWLcdValid).
+TW_LcdMark:
+	ldh a, [hBGMapMode]
+	and a
+	ret nz
+	ldh a, [rLCDC]
+	add a
+	ret nc ; LCD off: it shows nothing
+	ld a, [wTWLcdValid]
+	and a
+	call z, TW_LcdScan
+	ld hl, wTWLcdMask
+	ld de, wTWSlotUsed
+	ld c, TW_TOTAL_SLOTS
+.loop
+	ld a, [hli]
+	and a
+	jr z, .next
+	ld a, [de]
+	cp 2
+	jr nc, .next
+	ld a, 2
+	ld [de], a
+.next
+	inc de
+	dec c
+	jr nz, .loop
+	ret
+
+; hl = BG map address of screen row a (hBGMapAddress, 32x32 map wrap). Keeps bc, de.
+TW_BGRowAddr:
+	ld l, a
+	ld h, 0
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	ldh a, [hBGMapAddress]
+	add l
+	ld l, a
+	ldh a, [hBGMapAddress + 1]
+	adc h
+	and $03
+	ld h, a
+	ldh a, [hBGMapAddress + 1]
+	and $fc
+	or h
+	ld h, a
+	ret
+
+; next column of the same BG map row (wraps at 32). Keeps bc, de.
+TW_BGNextCol:
+	inc l
+	ld a, l
+	and BG_MAP_WIDTH - 1
+	ret nz
+	ld a, l
+	sub BG_MAP_WIDTH
+	ld l, a
+	ret
+
+; Read the screen area of the BG map (tile ids; attributes too when the bank-1
+; ring is on) and build wTWLcdMask. rWBK = 2, VRAM bank 0 selected.
+; About 1 frame (the BG map can only be read outside of PPU mode 3).
+TW_LcdScan:
+	ld a, 1
+	ld [wTWLcdValid], a
+	ld hl, wTWLcdMask
+	ld c, TW_TOTAL_SLOTS
+	xor a
+.clr
+	ld [hli], a
+	dec c
+	jr nz, .clr
+	xor a
+	ld [wTWSavedVBK], a ; TW_BGReadRow: tile ids
+	ld de, wTWLcdTile
+	ld b, 0
+.row
+	ld a, b
+	push bc
+	call TW_BGRowAddr
+	call TW_BGReadRow
+	pop bc
+	inc b
+	ld a, b
+	cp SCREEN_HEIGHT
+	jr c, .row
+	; main ring: bank-0 tiles $80-$DF (a bank-1 tile there only over-protects)
+	ld hl, wTWLcdTile
+	ld d, HIGH(wTWLcdMask)
+	lb bc, SCREEN_HEIGHT, SCREEN_WIDTH
+.main
+	ld a, [hli]
+	sub $80
+	cp TW_RING_SLOTS * 4
+	jr nc, .main_next
+	rrca
+	rrca
+	and $3f
+	add LOW(wTWLcdMask)
+	ld e, a
+	ld a, d
+	ld [de], a
+.main_next
+	dec c
+	jr nz, .main
+	ld c, SCREEN_WIDTH
+	dec b
+	jr nz, .main
+	ld a, [wTWAltOK]
+	cp 2
+	jr z, .low
+	cp 1
+	jr z, .attrs
+	cp 3
+	ret nz
+.attrs
+	; bank-1 ring: cells with the VRAM-bank-1 attribute and tile ids $00-$77
+	ld a, 1
+	ld [wTWSavedVBK], a ; TW_BGReadRow: attributes
+	ld de, wTWLcdAttr
+	ld b, 0
+.arow
+	ld a, b
+	push bc
+	call TW_BGRowAddr
+	call TW_BGReadRow
+	pop bc
+	inc b
+	ld a, b
+	cp SCREEN_HEIGHT
+	jr c, .arow
+	ld hl, wTWLcdAttr
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.alt
+	bit B_OAM_BANK1, [hl]
+	jr z, .alt_next
+	push hl
+	push bc
+	ld bc, wTWLcdTile - wTWLcdAttr
+	add hl, bc
+	ld a, [hl]
+	pop bc
+	pop hl
+	cp TW_ALT_SLOTS * 4
+	jr nc, .alt_next
+	call .mark_alt
+.alt_next
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .alt
+	ret
+
+.low
+	; bank-0 low ring: tile ids $00-$5F
+	ld hl, wTWLcdTile
+	ld bc, SCREEN_WIDTH * SCREEN_HEIGHT
+.low_cell
+	ld a, [hli]
+	cp TW_LOW_SLOTS * 4
+	call c, .mark_alt
+	dec bc
+	ld a, b
+	or c
+	jr nz, .low_cell
+	ret
+
+.mark_alt
+	rrca
+	rrca
+	and $3f
+	add LOW(wTWLcdMask + TW_RING_SLOTS)
+	ld e, a
+	ld d, HIGH(wTWLcdMask)
+	ld a, d
+	ld [de], a
+	ret
+
+; Copy one screen row of the BG map (hl; VRAM bank wTWSavedVBK) to de, 20 bytes.
+; A row that crosses the right edge of the 32-wide map wraps to its start.
+; Bank 1 (attributes) is read with interrupts off, a few bytes at a time: a
+; VBlank BG transfer must not run while VBK = 1.
+TW_BGReadRow:
+	ld a, l
+	and BG_MAP_WIDTH - 1
+	cpl
+	add BG_MAP_WIDTH + 1 ; a = 32 - column
+	cp SCREEN_WIDTH
+	jr c, .wraps
+	ld b, SCREEN_WIDTH
+	jr .copy
+.wraps
+	push af
+	ld b, a
+	call .copy
+	ld a, l
+	sub BG_MAP_WIDTH
+	ld l, a
+	ld a, h
+	sbc 0
+	ld h, a
+	pop af
+	cpl
+	add SCREEN_WIDTH + 1 ; the rest of the row
+	ld b, a
+.copy
+	ld a, [wTWSavedVBK]
+	and a
+	jr nz, .copy_bank1
+	bit 0, b
+	jr z, .pairs
+.byte
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .byte
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	ret z
+.pairs
+	srl b
+.pair
+	; two bytes per check: both reads land within the 20 M-cycles of
+	; mode 0/1/2 that follow a non-busy STAT
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .pair
+	ld a, [hli]
+	ld [de], a
+	inc de
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr nz, .pair
+	ret
+
+.copy_bank1
+	ld c, 4
+	di
+	ld a, 1
+	ldh [rVBK], a
+.abyte
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .abyte
+	ld a, [hli]
+	ld [de], a
+	inc de
+	dec b
+	jr z, .adone
+	dec c
+	jr nz, .abyte
+	xor a
+	ldh [rVBK], a
+	ei
+	jr .copy_bank1
+.adone
+	xor a
+	ldh [rVBK], a
+	ei
+	ret
+
+; VBlank, hBGMapMode 1 while wTWAttrDirty is set: bank-1 glyph attributes placed
+; with hBGMapMode 0 are only in wAttrmap. Streaming the tile ids alone showed
+; bank-0 tiles in those cells until the next WaitBGMap (HP-bar pieces in 逃走
+; when the battle menu came back). Send 3 rows of attributes and tile ids per
+; VBlank instead (6 VBlanks for the screen), then clear the flag.
+; wTWAttrDirty: 1 = start, 2-6 = next chunk 1-5.
+TW_VBlankTilesAttrs::
+	ld a, [wTWAttrDirty]
+	dec a
+	cp 6
+	jr c, .chunk_ok
+	xor a
+.chunk_ok
+	ld b, a
+	add 2
+	cp 7
+	jr c, .store
+	xor a
+.store
+	ld [wTWAttrDirty], a
+	ld a, b
+	add a
+	add a
+	ld e, a
+	ld d, 0
+	ld hl, .offsets
+	add hl, de
+	ld a, [hli]
+	ld c, a
+	ld a, [hli]
+	ld b, a ; bc = offset in wTilemap / wAttrmap
+	ld [wTWVBlankSrc], a
+	ld a, c
+	ld [wTWVBlankSrc + 1], a
+	ld a, [hli]
+	ld h, [hl]
+	ld l, a
+	ldh a, [hBGMapAddress]
+	add l
+	ld e, a
+	ldh a, [hBGMapAddress + 1]
+	adc h
+	ld d, a ; de = BG map address of the first row
+	ld [hSPBuffer], sp
+	ld hl, wAttrmap
+	add hl, bc
+	ld sp, hl
+	ld h, d
+	ld l, e
+	ld a, 1
+	ldh [rVBK], a
+	tw_bg_rows 3
+	ld a, [wTWVBlankSrc]
+	ld b, a
+	ld a, [wTWVBlankSrc + 1]
+	ld c, a
+	ld hl, wTilemap
+	add hl, bc
+	ld sp, hl
+	ld h, d
+	ld l, e
+	xor a
+	ldh [rVBK], a
+	tw_bg_rows 3
+	ldh a, [hSPBuffer]
+	ld l, a
+	ldh a, [hSPBuffer + 1]
+	ld h, a
+	ld sp, hl
+	ret
+
+.offsets
+for n, 6
+	dw n * 3 * SCREEN_WIDTH, n * 3 * BG_MAP_WIDTH
+endr
+
+; CGB WaitBGMap2 (and WaitBGMap with bank-1 glyph attributes pending): send
+; wTilemap and wAttrmap to the BG map one cell at a time, each cell's attribute
+; and tile id in the same H-blank. The old way (all attributes for 4 frames,
+; then all tile ids) showed the new box's text palette over the old tiles for
+; a few frames: the battle mons flashed blue/lavender when a menu opened.
+TW_AtomicBGTransfer::
+	call TW_FixGlyphAttrs ; VRAM-bank bits of the glyph cells (set live ones, drop stale ones)
+	ldh a, [rVBK]
+	push af
+	ld de, wTilemap
+	ld b, 0
+.row
+	ld a, b
+	push bc
+	call TW_BGRowAddr
+	ld b, SCREEN_WIDTH
+.cell
+	push bc
+	ld a, [de] ; tile id
+	ld b, a
+	push hl
+	ld hl, wAttrmap - wTilemap
+	add hl, de
+	ld c, [hl] ; attribute
+	pop hl
+	di
+.wait
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .wait
+	ld a, 1
+	ldh [rVBK], a
+	ld [hl], c
+	xor a
+	ldh [rVBK], a
+	ld [hl], b
+	ei
+	inc de
+	call TW_BGNextCol
+	pop bc
+	dec b
+	jr nz, .cell
+	pop bc
+	inc b
+	ld a, b
+	cp SCREEN_HEIGHT
+	jr c, .row
+	pop af
+	ldh [rVBK], a
+	xor a
+	ld [wTWLcdValid], a
+	ret
 
 ; --- Screen backups vs. the glyph ring -------------------------------------
 ; A menu or text box saves the tiles under it (window stack / wTempTilemap)
@@ -1198,15 +1637,21 @@ TW_HealRegion:
 	jp z, TW_InvalidateBackups
 	; the old screen is gone once the blanked one is up: forget its marks
 	call TW_InvalidateBackups
+	ldh a, [hBGMapMode]
+	push af
+	; hBGMapMode 0: the caller sends the restored screen itself (with its
+	; palettes: the battle move menu repaints the layout first); the LCD keeps
+	; the old screen meanwhile and TW_LcdMark keeps its slots
+	and a
+	jr z, .placing
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	call nz, CopyTilemapAtOnce
-	ldh a, [hBGMapMode]
-	push af
 	ldh a, [rLCDC]
 	rlca
 	and 1
 	ldh [hBGMapMode], a ; LCD on: glyphs go straight to the BG map
+.placing
 	ldh a, [hInMenu]
 	push af
 	ld a, 1
@@ -1490,19 +1935,29 @@ TW_MarkBackupTile:
 	ret
 
 TW_AltFirst:
-; a = first usable alt slot. Keeps bc, de.
+; a = first usable alt slot. Keeps bc, de, hl.
+; While an animated front pic's frames are loaded (wTWPicHold), alt slots
+; 0-24 (VRAM bank 1 tiles $00-$63) belong to them.
+	ld a, [wTWPicHold]
+	and a
 	ld a, [wTWAltFirst]
+	ret z
+	cp TW_PIC_ALT_SLOTS
+	ret nc
+	ld a, TW_PIC_ALT_SLOTS
 	ret
 
 ; Stats screen: the animated front pic (base frame + delta frames, up to 98 tiles) is
 ; loaded into VRAM bank 1 $9000 (alt slots 0-24) and read by the animation, so
 ; glyphs must not use those slots until it has finished.
 TW_StatsAnimReserve::
-	ld a, 25
+	ld a, TW_PIC_ALT_SLOTS
 	ld [wTWAltFirst], a
 	ret
 
 TW_StatsAnimRelease::
+	xor a
+	ld [wTWPicHold], a
 	ld a, [wTWAltOK]
 	cp 3
 	ld a, 0
@@ -1579,6 +2034,8 @@ TW_EnableLowRing::
 
 TW_DisableAltRing::
 ; The overworld tileset is (re)loaded into VRAM bank 1 $9000.
+	xor a
+	ld [wTWPicHold], a ; any pic frames there are gone
 	ld a, 3
 	ld [wTWAltOK], a
 	ld a, TW_OW_ALT_FIRST
@@ -1863,6 +2320,12 @@ TW_FixGlyphAttrs::
 	pop hl
 	jr .next
 .stale
+	; the glyph is gone (HUD text, a box border... drawn over it): drop its
+	; VRAM-bank bit too, or that cell shows a bank-1 tile (the player HUD's
+	; level showed as garbage next to the nickname)
+	ld bc, wAttrmap - wTilemap
+	add hl, bc
+	res B_OAM_BANK1, [hl]
 	pop bc
 	pop hl
 	xor a
@@ -1893,16 +2356,220 @@ TW_InvalidateGlyphCache::
 	ret
 
 TW_InvalidateAltSlots::
+	ld bc, (TW_TOTAL_SLOTS - TW_RING_SLOTS) * 2
+TW_InvalidateAltKeys:
+; forget the owner keys of the first c/2 alt slots
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wTWSlotGlyph)
 	ldh [rWBK], a
 	xor a
 	ld hl, wTWSlotGlyph + TW_RING_SLOTS * 2
-	ld bc, (TW_TOTAL_SLOTS - TW_RING_SLOTS) * 2
 	call ByteFill
 	pop af
 	ldh [rWBK], a
+	ret
+
+; --- Animated front pics vs. the bank-1 ring ---------------------------------
+; GetAnimatedFrontpic writes the pic and its animation frames (up to 98 tiles)
+; to VRAM bank 1 tiles $00-$61 = alt slots 0-24. Glyphs on screen in those
+; slots were overwritten by pic data (enemy send-out text, the enemy HUD name,
+; the evolution text box). TW_PicFramesBegin, called just before the load:
+; - holds alt slots 0-24 for the frames (wTWPicHold) until the animation is
+;   over (TW_PicFramesEnd, end of AnimateFrontpic),
+; - draws each glyph on screen that uses those slots again in another slot,
+;   straight to the BG map as well, so the LCD never shows the pic data.
+TW_PicFramesBegin::
+	ld a, [wTWAltOK]
+	cp 2
+	ret z ; bank-0 low ring (mart): no pics there
+	ld a, 1
+	ld [wTWPicHold], a ; also before the battle switches the ring on
+	ld a, [wTWAltOK]
+	and a
+	ret z
+	; collect the glyph cells in slots wTWAltFirst..24 (keys are in bank 2)
+	xor a
+	ld [wTWHealCount], a
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWSlotGlyph)
+	ldh [rWBK], a
+	ld hl, wTilemap
+	ld bc, SCREEN_WIDTH * (SCREEN_HEIGHT - 1)
+.scan
+	push bc
+	call .collect
+	pop bc
+	inc hl
+	dec bc
+	ld a, b
+	or c
+	jr nz, .scan
+	pop af
+	ldh [rWBK], a
+	; their keys are about to be wrong
+	ld bc, TW_PIC_ALT_SLOTS * 2
+	call TW_InvalidateAltKeys
+	ld a, [wTWHealCount]
+	and a
+	ret z
+	ld a, 1
+	ld [wTWForcePoke], a
+	ldh a, [hInMenu]
+	push af
+	ld a, 1
+	ldh [hInMenu], a ; no typewriter delay
+	ld a, [wTWInvert]
+	push af
+	ld a, [wTWDestHL]
+	push af
+	ld a, [wTWDestHL + 1]
+	push af
+	ld hl, wTWHealList
+.place
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wTWHealList)
+	ldh [rWBK], a
+	ld a, [hli]
+	ld [wTWDestHL], a
+	ld a, [hli]
+	ld [wTWDestHL + 1], a
+	ld e, [hl]
+	inc hl
+	ld d, [hl]
+	inc hl
+	pop af
+	ldh [rWBK], a
+	push hl
+	ld a, d
+	and $80
+	ld [wTWInvert], a
+	ld a, d
+	and $7f
+	ld h, a
+	ld l, e
+	dec hl ; key = glyph index + 1
+	call TW_TryPlaceCJK.in_range
+	pop hl
+	ld a, [wTWHealCount]
+	dec a
+	ld [wTWHealCount], a
+	jr nz, .place
+	pop af
+	ld [wTWDestHL + 1], a
+	pop af
+	ld [wTWDestHL], a
+	pop af
+	ld [wTWInvert], a
+	pop af
+	ldh [hInMenu], a
+	xor a
+	ld [wTWForcePoke], a
+	ret
+
+.collect
+; hl = cell: the top-left of a 2x2 bank-1 glyph in alt slots wTWAltFirst..24
+; with a known owner key -> add (cell, key) to wTWHealList. Keeps hl.
+	ld a, [wTWHealCount]
+	cp TW_HEAL_MAX
+	ret nc
+	ld a, [hl]
+	cp TW_PIC_ALT_SLOTS * 4
+	ret nc
+	ld b, a
+	and 3
+	ret nz
+	ld a, [wTWAltFirst]
+	add a
+	add a
+	ld c, a
+	ld a, b
+	cp c
+	ret c
+	push hl
+	ld de, wAttrmap - wTilemap
+	add hl, de
+	bit B_OAM_BANK1, [hl]
+	pop hl
+	ret z
+	push hl
+	ld a, [hli]
+	inc a
+	cp [hl] ; right tile = +1
+	pop hl
+	ret nz
+	push hl
+	ld de, SCREEN_WIDTH
+	add hl, de
+	ld a, [hl]
+	sub 2
+	pop hl
+	cp b ; lower tile = +2
+	ret nz
+	; key of slot 24 + b / 4
+	ld a, b
+	rrca
+	rrca
+	add TW_RING_SLOTS
+	add a
+	add LOW(wTWSlotGlyph)
+	ld e, a
+	ld a, HIGH(wTWSlotGlyph)
+	adc 0
+	ld d, a
+	ld a, [de]
+	ld c, a
+	inc de
+	ld a, [de]
+	ld d, a
+	ld e, c
+	or e
+	ret z
+	; append (hl, de)
+	push hl
+	ld a, [wTWHealCount]
+	ld c, a
+	inc a
+	ld [wTWHealCount], a
+	ld b, 0
+	ld a, l
+	push hl
+	ld hl, wTWHealList
+	add hl, bc
+	add hl, bc
+	add hl, bc
+	add hl, bc
+	pop bc ; cell
+	ld [hl], c
+	inc hl
+	ld [hl], b
+	inc hl
+	ld [hl], e
+	inc hl
+	ld [hl], d
+	pop hl
+	ret
+
+TW_InvalidatePicSlots::
+; after the pic load: alt slots 0-24 hold pic tiles, not glyphs
+	ld bc, TW_PIC_ALT_SLOTS * 2
+	jp TW_InvalidateAltKeys
+
+TW_PicFramesEnd::
+; the pic animation is over (or will not run): the frames' slots are glyph slots again
+	xor a
+	ld [wTWPicHold], a
+	ret
+
+TW_PicFramesKeep::
+; GetEnemyMonFrontpic released the frames; the send-out animates the pic next
+	ld a, [wTWAltOK]
+	cp 2
+	ret z
+	ld a, 1
+	ld [wTWPicHold], a
 	ret
 
 ; Pokedex sidebar: draw its labels into ring slots 0-3 and keep them there.

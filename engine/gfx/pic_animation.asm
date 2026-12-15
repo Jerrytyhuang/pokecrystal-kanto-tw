@@ -86,6 +86,8 @@ AnimateFrontpic:
 	farcall HDMATransferTilemapToWRAMBank3
 	pop af
 	jr nc, .loop
+	; Kanto TW: the animation frames in VRAM bank 1 are not needed any more
+	farcall TW_PicFramesEnd
 	ret
 
 LoadMonAnimation:
