@@ -496,6 +496,7 @@ TW_WriteGlyphMap:
 	; label) and take only the VRAM-bank bit from the slot. Text boxes were
 	; painted with the text palette by TextboxPalette, so they are unchanged.
 	ld a, [hl]
+	push af ; the cell's old attribute
 	and %00000111
 	ld b, a
 	ld a, [wTWTileAttr]
@@ -508,6 +509,15 @@ TW_WriteGlyphMap:
 	add hl, bc
 	ld [hli], a
 	ld [hl], a
+	; a glyph over a bank-1 cell: the BG attribute map still has the bank-1
+	; bit, so the attributes must be sent even for a bank-0 glyph (mode 1
+	; sends tile ids only)
+	pop af
+	and OAM_BANK1
+	jr z, .old_bank0
+	ld a, 1
+	ld [wTWAttrDirty], a
+.old_bank0
 	call TW_RecordCells
 	; advance dest by 2
 	ld a, [wTWDestHL]
@@ -2349,13 +2359,24 @@ TW_ClearBox::
 	ret
 
 TW_ClearBoxKeepPal::
+; Also drops the VRAM-bank bits; if any was set, the BG attribute map still
+; has it (mode 1 sends tile ids only), so the next WaitBGMap / VBlank must send
+; the attributes too.  Without this a bank-0 glyph drawn there later with
+; hBGMapMode 0 (DrawEnemyHUD after a switch) showed bank-1 tiles: the trainer
+; sprites in place of the enemy's name.  Clobbers d.
+	ld d, 0
 .row
 	push bc
 	push hl
 .col
 	ld a, [hl]
+	ld e, a
 	and %00000111
 	ld [hli], a
+	ld a, e
+	and OAM_BANK1
+	or d
+	ld d, a
 	dec c
 	jr nz, .col
 	pop hl
@@ -2364,6 +2385,11 @@ TW_ClearBoxKeepPal::
 	pop bc
 	dec b
 	jr nz, .row
+	ld a, d
+	and a
+	ret z
+	ld a, 1
+	ld [wTWAttrDirty], a
 	ret
 
 TW_FixGlyphAttrs::
