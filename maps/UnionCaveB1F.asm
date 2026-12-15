@@ -66,88 +66,87 @@ UnionCaveB1FBoulder:
 	jumpstd StrengthBoulderScript
 
 HikerPhillipSeenText:
-	text "It's been a while"
-	line "since I last saw"
-	cont "another person."
-
-	para "Don't be shy."
-	line "Let's battle!"
+	text "好久沒看到"
+	line "其他人了。"
+	para "別害羞，"
+	line "我們來對戰吧！"
 	done
 
 HikerPhillipBeatenText:
-	text "Uurggh…"
+	text "嗚嗚……"
 	done
 
 HikerPhillipAfterBattleText:
-	text "I've been lost for"
-	line "a long time…"
-
-	para "I don't mind it"
-	line "here, but I am"
-	cont "soooo hungry!"
+	text "我已經迷路"
+	line "好久了……"
+	para "待在這裡是不錯，"
+	line "可是我好餓喔！"
 	done
 
 HikerLeonardSeenText:
-	text "What do you know!"
-	line "A visitor!"
+	text "哎呀！"
+	line "有客人來了！"
 	done
 
 HikerLeonardBeatenText:
-	text "Wahahah! You're a"
-	line "feisty one!"
+	text "哇哈哈！"
+	line "你真有氣勢！"
 	done
 
 HikerLeonardAfterBattleText:
-	text "I live down here."
-
-	para "You can, too, if"
-	line "you'd like."
-
-	para "There's plenty of"
-	line "room, you see."
+	text "我就住在這下面。"
+	para "你要的話"
+	line "也可以住下來。"
+	para "這裡空間"
+	line "可大得很呢。"
 	done
 
 PokemaniacAndrewSeenText:
-	text "Who's there?"
-
-	para "Leave me and my"
-	line "#MON alone!"
+	text "是誰？"
+	para "別來打擾我和"
+	line "我的寶可夢！"
 	done
 
 PokemaniacAndrewBeatenText:
-	text "Go…"
-	line "Go away!"
+	text "走……走開啦！"
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "Just me and my"
-	line "#MON. I'm de-"
-	cont "lirious with joy."
+	text "只有我和我的"
+	line "寶可夢。"
+	cont "我開心得快昏了。"
 	done
 
 PokemaniacCalvinSeenText:
-	text "I came all the way"
-	line "here to conduct my"
-	cont "#MON research."
-
-	para "Let me demonstrate"
-	line "my findings in a"
-	cont "real battle!"
+	text "我特地來這裡"
+	line "做寶可夢研究。"
+	para "讓我用實戰"
+	line "展示我的成果吧！"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "You demonstrated"
-	line "on me!"
+	text "反倒是你"
+	line "展示給我看了！"
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "I should compile"
-	line "and announce my"
-	cont "study findings."
+	text "我應該把研究成果"
+	line "整理好發表。"
+	para "說不定我也會像"
+	line "空木博士一樣出名。"
+	done
 
-	para "I might even be-"
-	line "come famous like"
-	cont "PROF.ELM."
+; Kanto TW (milestone 4 boundary): the Ruins of Alph are not open yet; hikers stand on
+; the two ladders up to the ruins
+UnionCaveB1FRuinsBlockTWScript:
+	jumptextfaceplayer UnionCaveB1FRuinsBlockTWText
+
+UnionCaveB1FRuinsBlockTWText:
+	text "這上面通往"
+	line "阿露福遺跡。"
+	para "遺跡正在進行"
+	line "調查，暫時"
+	cont "禁止進入喔。"
 	done
 
 UnionCaveB1F_MapEvents:
@@ -172,3 +171,6 @@ UnionCaveB1F_MapEvents:
 	object_event  2, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, UnionCaveB1FTMSwift, EVENT_UNION_CAVE_B1F_TM_SWIFT
 	object_event  7, 10, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, UnionCaveB1FBoulder, -1
 	object_event 17, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, UnionCaveB1FXDefend, EVENT_UNION_CAVE_B1F_X_DEFEND
+	object_event  3,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, UnionCaveB1FRuinsBlockTWScript, -1
+	object_event  3, 11, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, UnionCaveB1FRuinsBlockTWScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

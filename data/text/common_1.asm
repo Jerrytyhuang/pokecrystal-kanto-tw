@@ -1,25 +1,25 @@
 _FruitBearingTreeText::
-	text "It's a fruit-"
-	line "bearing tree."
+	text "這是一棵"
+	line "會結果實的樹。"
 	done
 
 _HeyItsFruitText::
-	text "Hey! It's"
+	text "嘿！是"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 _ObtainedFruitText::
-	text "Obtained"
+	text "得到了"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 _FruitPackIsFullText::
-	text "But the PACK is"
-	line "full…"
+	text "可是背包"
+	line "已經滿了……"
 	done
 
 _NothingHereText::
@@ -28,13 +28,12 @@ _NothingHereText::
 	done
 
 _WhichApricornText::
-	text "Which APRICORN"
-	line "should I use?"
+	text "要用哪一種"
+	line "球果呢？"
 	done
 
 _HowManyShouldIMakeText::
-	text "How many should I"
-	line "make?"
+	text "要做幾顆呢？"
 	done
 
 _RecoveredSomeHPText::

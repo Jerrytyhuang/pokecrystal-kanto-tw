@@ -26,7 +26,7 @@ WhitneyGroup:
 
 BugsyGroup:
 	; BUGSY (1)
-	db "BUGSY@", TRAINERTYPE_MOVES
+	db "阿筆@", TRAINERTYPE_MOVES
 	db 21, BUTTERFREE, CONFUSION, STUN_SPORE, SLEEP_POWDER, SUPERSONIC
 	db 21, BEEDRILL, FURY_ATTACK, FOCUS_ENERGY, TWINEEDLE, NO_MOVE
 	db 24, SCYTHER, QUICK_ATTACK, LEER, FURY_CUTTER, NO_MOVE
@@ -1517,7 +1517,7 @@ JanineGroup:
 
 CooltrainerMGroup:
 	; COOLTRAINERM (1)
-	db "NICK@", TRAINERTYPE_MOVES
+	db "尼克@", TRAINERTYPE_MOVES
 	db 39, CHARIZARD, EMBER, SCARY_FACE, FLAMETHROWER, WING_ATTACK
 	db 39, BLASTOISE, TACKLE, WATER_GUN, BITE, PROTECT
 	db 39, VENUSAUR, TACKLE, VINE_WHIP, RAZOR_LEAF, SWEET_SCENT
@@ -1695,7 +1695,7 @@ CooltrainerMGroup:
 
 CooltrainerFGroup:
 	; COOLTRAINERF (1)
-	db "GWEN@", TRAINERTYPE_NORMAL
+	db "關恩@", TRAINERTYPE_NORMAL
 	db 39, JOLTEON
 	db 33, FLAREON
 	db 33, VAPOREON
@@ -1782,7 +1782,7 @@ CooltrainerFGroup:
 	db -1 ; end
 
 	; COOLTRAINERF (15)
-	db "EMMA@", TRAINERTYPE_NORMAL
+	db "艾瑪@", TRAINERTYPE_NORMAL
 	db 42, POLIWRATH
 	db -1 ; end
 
@@ -2063,18 +2063,18 @@ BeautyGroup:
 
 PokemaniacGroup:
 	; POKEMANIAC (1)
-	db "LARRY@", TRAINERTYPE_NORMAL
+	db "賴瑞@", TRAINERTYPE_NORMAL
 	db 15, SLOWPOKE
 	db -1 ; end
 
 	; POKEMANIAC (2)
-	db "ANDREW@", TRAINERTYPE_NORMAL
+	db "安德魯@", TRAINERTYPE_NORMAL
 	db 36, MAROWAK
 	db 36, MAROWAK
 	db -1 ; end
 
 	; POKEMANIAC (3)
-	db "CALVIN@", TRAINERTYPE_NORMAL
+	db "卡爾文@", TRAINERTYPE_NORMAL
 	db 39, KANGASKHAN
 	db -1 ; end
 
@@ -2197,32 +2197,32 @@ PokemaniacGroup:
 
 GruntMGroup:
 	; GRUNTM (1)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 21, KOFFING
 	db -1 ; end
 
 	; GRUNTM (2)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 11, RATTATA
 	db 14, ZUBAT
 	db 14, ZUBAT
 	db -1 ; end
 
 	; GRUNTM (3)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 36, RATICATE
 	db 36, RATICATE
 	db -1 ; end
 
 	; GRUNTM (4)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 35, GRIMER
 	db 35, GRIMER
 	db 38, MUK
 	db -1 ; end
 
 	; GRUNTM (5)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 32, RATICATE
 	db 32, RATICATE
 	db 35, RATICATE
@@ -2231,13 +2231,13 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (6)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 39, CROBAT
 	db 39, CROBAT
 	db -1 ; end
 
 	; GRUNTM (7)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 35, WEEZING
 	db 35, GRIMER
 	db 35, CROBAT
@@ -2245,25 +2245,25 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (8)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 39, WEEZING
 	db -1 ; end
 
 	; GRUNTM (9)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 36, RATICATE
 	db 39, WEEZING
 	db -1 ; end
 
 	; GRUNTM (10)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 33, CROBAT
 	db 36, CROBAT
 	db 33, GRIMER
 	db -1 ; end
 
 	; GRUNTM (11)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 35, MUK
 	db 35, WEEZING
 	db 38, RATICATE
@@ -2275,24 +2275,24 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (13)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 41, RATICATE
 	db -1 ; end
 
 	; GRUNTM (14)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 36, RATICATE
 	db 36, CROBAT
 	db -1 ; end
 
 	; GRUNTM (15)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 39, MUK
 	db 35, WEEZING
 	db -1 ; end
 
 	; GRUNTM (16)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 24, RATICATE
 	db 24, RATICATE
 	db 24, RATICATE
@@ -2300,31 +2300,31 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (17)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 27, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (18)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 26, RATICATE
 	db 26, GOLBAT
 	db 26, RATICATE
 	db -1 ; end
 
 	; GRUNTM (19)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 27, VENONAT
 	db 27, VENONAT
 	db -1 ; end
 
 	; GRUNTM (20)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 26, HYPNO
 	db 29, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (21)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 24, GOLBAT
 	db 26, GRIMER
 	db 27, RATICATE
@@ -2341,13 +2341,13 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (24)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 38, WEEZING
 	db 38, WEEZING
 	db -1 ; end
 
 	; GRUNTM (25)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 36, WEEZING
 	db 36, MUK
 	db -1 ; end
@@ -2364,12 +2364,12 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (28)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 29, RATICATE
 	db -1 ; end
 
 	; GRUNTM (29)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 14, RATTATA
 	db 14, RATTATA
 	db -1 ; end
@@ -2785,20 +2785,20 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (5)
-	db "BENNY@", TRAINERTYPE_NORMAL
+	db "班尼@", TRAINERTYPE_NORMAL
 	db 11, BEEDRILL
 	db 14, BEEDRILL
 	db 18, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER (6)
-	db "AL@", TRAINERTYPE_NORMAL
+	db "艾爾@", TRAINERTYPE_NORMAL
 	db 18, BUTTERFREE
 	db 18, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER (7)
-	db "JOSH@", TRAINERTYPE_NORMAL
+	db "喬許@", TRAINERTYPE_NORMAL
 	db 20, PARAS
 	db -1 ; end
 
@@ -2871,7 +2871,7 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (19)
-	db "WAYNE@", TRAINERTYPE_NORMAL
+	db "韋恩@", TRAINERTYPE_NORMAL
 	db 12, LEDYBA
 	db 15, PARAS
 	db -1 ; end
@@ -4006,33 +4006,33 @@ GuitaristGroup:
 
 HikerGroup:
 	; HIKER (1)
-	db "ANTHONY@", TRAINERTYPE_NORMAL
+	db "安東尼@", TRAINERTYPE_NORMAL
 	db 24, GEODUDE
 	db 27, MACHAMP
 	db -1 ; end
 
 	; HIKER (2)
-	db "RUSSELL@", TRAINERTYPE_NORMAL
+	db "羅素@", TRAINERTYPE_NORMAL
 	db  6, GEODUDE
 	db  9, GEODUDE
 	db 12, GEODUDE
 	db -1 ; end
 
 	; HIKER (3)
-	db "PHILLIP@", TRAINERTYPE_NORMAL
+	db "菲利浦@", TRAINERTYPE_NORMAL
 	db 35, GRAVELER
 	db 35, GRAVELER
 	db 35, GRAVELER
 	db -1 ; end
 
 	; HIKER (4)
-	db "LEONARD@", TRAINERTYPE_NORMAL
+	db "李奧納@", TRAINERTYPE_NORMAL
 	db 35, GRAVELER
 	db 38, MACHOKE
 	db -1 ; end
 
 	; HIKER (5)
-	db "ANTHONY@", TRAINERTYPE_NORMAL
+	db "安東尼@", TRAINERTYPE_NORMAL
 	db 17, GEODUDE
 	db 17, MACHOP
 	db -1 ; end
@@ -4080,7 +4080,7 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (12)
-	db "ANTHONY@", TRAINERTYPE_NORMAL
+	db "安東尼@", TRAINERTYPE_NORMAL
 	db 38, GRAVELER
 	db 41, GRAVELER
 	db 44, MACHOKE
@@ -4119,7 +4119,7 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (18)
-	db "DANIEL@", TRAINERTYPE_NORMAL
+	db "丹尼爾@", TRAINERTYPE_NORMAL
 	db 17, ONIX
 	db -1 ; end
 
@@ -4136,14 +4136,14 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (21)
-	db "ANTHONY@", TRAINERTYPE_NORMAL
+	db "安東尼@", TRAINERTYPE_NORMAL
 	db 45, GOLEM
 	db 45, GOLEM
 	db 48, MACHAMP
 	db -1 ; end
 
 	; HIKER (22)
-	db "ANTHONY@", TRAINERTYPE_MOVES
+	db "安東尼@", TRAINERTYPE_MOVES
 	db 51, GOLEM, ROCK_THROW, HARDEN, ROLLOUT, EARTHQUAKE
 	db 54, GOLEM, MAGNITUDE, SELFDESTRUCT, DEFENSE_CURL, ROLLOUT
 	db 51, MACHAMP, KARATE_CHOP, FORESIGHT, VITAL_THROW, CROSS_CHOP
@@ -4621,7 +4621,7 @@ FirebreatherGroup:
 	db -1 ; end
 
 	; FIREBREATHER (5)
-	db "BILL@", TRAINERTYPE_NORMAL
+	db "比爾@", TRAINERTYPE_NORMAL
 	db  9, KOFFING
 	db  9, KOFFING
 	db -1 ; end
@@ -4633,7 +4633,7 @@ FirebreatherGroup:
 	db -1 ; end
 
 	; FIREBREATHER (7)
-	db "RAY@", TRAINERTYPE_NORMAL
+	db "雷伊@", TRAINERTYPE_NORMAL
 	db 14, VULPIX
 	db -1 ; end
 
@@ -6049,7 +6049,7 @@ KimonoGirlGroup:
 
 TwinsGroup:
 	; TWINS (1)
-	db "AMY & MAY@", TRAINERTYPE_NORMAL
+	db "小紅和小綠@", TRAINERTYPE_NORMAL
 	db 15, SPINARAK
 	db 15, LEDYBA
 	db -1 ; end
@@ -6067,7 +6067,7 @@ TwinsGroup:
 	db -1 ; end
 
 	; TWINS (4)
-	db "AMY & MAY@", TRAINERTYPE_NORMAL
+	db "小紅和小綠@", TRAINERTYPE_NORMAL
 	db 15, LEDYBA
 	db 15, SPINARAK
 	db -1 ; end
@@ -6194,24 +6194,24 @@ OfficerGroup:
 
 GruntFGroup:
 	; GRUNTF (1)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 14, ZUBAT
 	db 17, EKANS
 	db -1 ; end
 
 	; GRUNTF (2)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 39, ARBOK
 	db -1 ; end
 
 	; GRUNTF (3)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 38, VILEPLUME
 	db 38, VILEPLUME
 	db -1 ; end
 
 	; GRUNTF (4)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "手下@", TRAINERTYPE_NORMAL
 	db 32, ARBOK
 	db 35, GLOOM
 	db 32, ARBOK
@@ -6219,7 +6219,7 @@ GruntFGroup:
 	db -1 ; end
 
 	; GRUNTF (5)
-	db "GRUNT@", TRAINERTYPE_MOVES
+	db "手下@", TRAINERTYPE_MOVES
 	db 27, ARBOK, LEER, POISON_STING, BITE, GLARE
 	db 27, GLOOM, ABSORB, SWEET_SCENT, STUN_SPORE, SLEEP_POWDER
 	db -1 ; end

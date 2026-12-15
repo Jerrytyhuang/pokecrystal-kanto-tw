@@ -38,6 +38,7 @@ OUTDOOR = {
     "NEWBARK": ["Route26", "Route27", "Route29", "NewBarkTown"],
     "CHERRYGROVE": ["Route30", "Route31", "CherrygroveCity"],
     "VIOLET": ["VioletCity", "Route32", "Route36"],
+    "AZALEA": ["Route33", "AzaleaTown"],
     "BLACKTHORN": ["Route46"],
     "VERMILION": ["Route6", "Route11", "VermilionCity", "Route6Gen1", "VermilionCityGen1", "Route11Gen1"],
 }

@@ -855,7 +855,11 @@ def heal_at_center(center_const, city_const):
     r = mash_text(tag="nurse")
     need(r == "yesno", f"nurse yes/no ({r})")
     v.shot("s2_nurse_ask")
-    v.tap("a", 4, 30)
+    for _ in range(4):           # the yes/no box may still be drawing its glyphs: retry the A
+        v.tap("a", 4, 30)
+        if not (screen_has("▶是") and screen_has("恢復")):
+            break
+        v.tick(20)
     r = mash_text(max_frames=4000, tag="nurse")
     lv, hp, mhp, _, pp = party()
     need(hp == mhp, f"healed {hp}/{mhp}")

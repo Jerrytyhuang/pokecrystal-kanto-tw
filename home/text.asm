@@ -602,21 +602,48 @@ NullChar::
 
 TextScroll::
 ; Scroll the inner box up one row (do not write into the top border).
+; Kanto TW: scroll wAttrmap with it. Alt-ring glyphs (VRAM bank 1) moved up
+; from the lower line kept the bank-0 attribute of the cell they landed in, so
+; the LCD showed the battle pic tiles with those ids (trainer battle 派出 text).
+; Interrupts stay off while both buffers move, so no VBlank sends a half-scrolled box.
+	di
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
 	decoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	ld a, TEXTBOX_INNERH - 1
+	call .scroll
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1, wAttrmap
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY, wAttrmap
+	call .scroll
 
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1
+	ld a, ' '
+	ld bc, TEXTBOX_INNERW
+	call ByteFill
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1, wAttrmap
+	ld c, TEXTBOX_INNERW
+.clear_bank
+	ld a, [hl]
+	and ~OAM_BANK1
+	ld [hli], a
+	dec c
+	jr nz, .clear_bank
+	ld a, 1 ; mode 1 streams tile ids only: send the attributes as well
+	ld [wTWAttrDirty], a
+	ei
+	ld c, 5
+	call DelayFrames
+	ret
+
+.scroll
+	ld a, TEXTBOX_INNERH - 1
 .col
 	push af
 	ld c, TEXTBOX_INNERW
-
 .row
 	ld a, [hli]
 	ld [de], a
 	inc de
 	dec c
 	jr nz, .row
-
 	inc de
 	inc de
 	inc hl
@@ -624,13 +651,6 @@ TextScroll::
 	pop af
 	dec a
 	jr nz, .col
-
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1
-	ld a, ' '
-	ld bc, TEXTBOX_INNERW
-	call ByteFill
-	ld c, 5
-	call DelayFrames
 	ret
 
 Text_WaitBGMap::

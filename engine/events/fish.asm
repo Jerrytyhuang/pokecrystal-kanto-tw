@@ -15,6 +15,13 @@ rept FISHGROUP_DATA_LENGTH
 	add hl, de
 endr
 	call .Fish
+	ld a, d
+	and a
+	jr z, .no_scale
+	ld a, e
+	call TW_JohtoWildLevelFish
+	ld e, a
+.no_scale
 
 	pop hl
 	pop bc
@@ -125,3 +132,44 @@ GetFishGroupIndex:
 	jr .done
 
 INCLUDE "data/wild/fish.asm"
+
+TW_JohtoWildLevelFish:
+; Kanto TW round 2: wild levels on Johto maps follow the Johto rule
+; L' = min((3L+1)/2, 65) (tools-tw/gen_johto_wild.py). a = level in/out. Keeps bc, de, hl.
+	push bc
+	push de
+	push hl
+	ld e, a
+	ld a, [wMapGroup]
+	ld b, a
+	ld a, [wMapNumber]
+	ld c, a
+	call GetWorldMapLocation
+	and a
+	jr z, .keep
+	cp KANTO_LANDMARK
+	jr nc, .keep
+	ld l, e
+	ld h, 0
+	ld d, h
+	add hl, hl
+	add hl, de
+	inc hl
+	srl h
+	rr l
+	ld a, h
+	and a
+	jr nz, .cap
+	ld a, l
+	cp 65 + 1
+	jr c, .done
+.cap
+	ld a, 65
+	jr .done
+.keep
+	ld a, e
+.done
+	pop hl
+	pop de
+	pop bc
+	ret

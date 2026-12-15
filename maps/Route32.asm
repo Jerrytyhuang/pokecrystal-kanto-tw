@@ -24,6 +24,11 @@ Route32_MapScripts:
 	callback MAPCALLBACK_OBJECTS, Route32FriedaCallback
 
 Route32Noop1Scene:
+	; Kanto TW (M4): an M3 save may already hold Togepi's egg (M3 kept the road closed)
+	checkevent EVENT_GOT_TOGEPI_EGG_FROM_ELMS_AIDE
+	iffalse .done
+	setscene SCENE_ROUTE32_OFFER_SLOWPOKETAIL
+.done
 	end
 
 Route32Noop2Scene:
@@ -95,19 +100,7 @@ Route32CooltrainerMStopsYouScene:
 	applymovement PLAYER, Movement_Route32CooltrainerMPushesYouBackToViolet
 	stopfollow
 	turnobject PLAYER, DOWN
-	; Kanto TW (milestone 3 boundary): with the Zephyr Badge, the road south (Union
-	; Cave and beyond, not translated yet) stays closed instead of Crystal's errands
-	checkflag ENGINE_ZEPHYRBADGE
-	iftrue .RoadClosedTW
 	scall Route32CooltrainerMContinueScene
-	sjump .ResetTW
-
-.RoadClosedTW:
-	opentext
-	writetext Route32CooltrainerMText_RoadClosedTW
-	waitbutton
-	closetext
-.ResetTW:
 	applymovement ROUTE32_COOLTRAINER_M, Movement_Route32CooltrainerMReset1
 	applymovement ROUTE32_COOLTRAINER_M, Movement_Route32CooltrainerMReset2
 	end
@@ -591,16 +584,6 @@ Route32CooltrainerMText_HaveThisSeed:
 	line "當作桔梗市的紀念。"
 	para "它能增強草屬性"
 	line "招式的威力。"
-	done
-
-Route32CooltrainerMText_RoadClosedTW:
-	text "這條路往南"
-	line "通往互連洞，"
-	cont "可是洞裡發生了"
-	cont "落石。"
-	para "現在還過不去。"
-	para "等清理好了"
-	line "再來吧！"
 	done
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:

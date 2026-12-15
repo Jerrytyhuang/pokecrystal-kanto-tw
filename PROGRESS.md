@@ -1,3 +1,39 @@
+# MILESTONE 4: ROUTE 32 SOUTH -> AZALEA -> ILEX FOREST (task 2026-12-15 Asia/Taipei) - owner: 可以繼續了
+- Code commit: see git log ("M4: ..."). ROM SHA1 43e93a29f47f2400cbe4f4e7e0061967fdf35219 (2 MB, MBC3+RTC, ROMX 76552 B free;
+  regen.sh rc=0, all lints OK; glyph capacity unchanged, the only WARN is the existing adversarial stats page 2 case).
+- Opened (zh-TW text for every map, 15 new tools-tw/tw_maps/*.tw): Route 32 south half (egg gate kept: the aide in the Violet
+  Pokecenter gives the Togepi egg, a full party deposits a mon at 正輝的電腦 first), Union Cave 1F/B1F/B2F, Route 33, Azalea Town
+  (Pokecenter, Mart, Charcoal Kiln, Kurt's house), Slowpoke Well B1F/B2F (火箭隊手下 x4, Kurt), Azalea Gym (阿筆: 巴大蝶
+  L21, 大針蜂 L21, 飛天螳螂 L24 -> 昆蟲徽章 + TM49), the 阿銀 battle in Azalea (Gastly 18 / Zubat 21 / starter evo 24),
+  Ilex Forest Azalea gate, Ilex Forest (Cut tree passable with the Kanto Cascade badge + Charmander's Cut; the Farfetch'd/HM01
+  quest is still there but not needed or exercised) and the Route 34 / Ilex gate.
+- BOUNDARIES: Goldenrod = two officers on the north exit of Route34IlexForestGate (4,1)/(5,1): 「再過去就是滿金市。正在施工，暫時禁止
+  通行。」. Ruins of Alph from Union Cave = two hikers on the B1F ruins warps (3,3)/(3,11). Route 32 north half / Violet unchanged.
+- Johto levels x1.5 (L' = min((3L+1)//2, 65)) for all new trainers (check_johto_trainers: 328 trainers <= 65). Fishing and
+  headbutt/rock-smash tree mons: levels scaled at runtime (engine/events/fish.asm, treemons.asm); species not re-evolved.
+  Verified: Ilex pond Old Rod catches Magikarp/Poliwag L15 (L10 x1.5). Headbutt needs TM02 (not in the test save): code only.
+- Kanto stays Gen 1 era: wKantoEra 0 / EVENT_HIDE_OAKS_ASSISTANTS era bits < 3 checked at the boundary.
+- Bill's PC (first reachable now: egg gate) fully zh-TW: whose-PC menu, 正輝的電腦 / box menus, deposit/withdraw/release/move
+  texts; layouts moved for 2-row glyphs (1-row message boxes -> 2 rows, list/menus up one row, box title at row 0); box screen
+  return redraws the top menu (TW_DisableAltRing + attr clear + reprint). PC prompt 「要做什麼？」.
+- Glyph fixes found by the M4 watch:
+  - TextScroll (home/text.asm) now scrolls wAttrmap too and sends attrs (wTWAttrDirty): alt-ring glyphs scrolled from the lower
+    line kept the bank-0 attribute, so the LCD showed battle-pic tiles in trainer send-out text (「…將派出…」), ~100 frames each.
+    M4 watch pal7 events 1236 -> 7.
+  - Level-up stat box (engine/battle/core.asm): restore tiles + SCGB_BATTLE_COLORS together; the HP bar stayed in palette 7
+    (lavender) for ~60 frames after the box closed.
+  - Pokecenter PC: the stale "已啟動" text box under the redrawn whose-PC menu is cleared after a sub-PC returns.
+  - Save: an egg in the party is saved with the name EGG (TWN_EggFallback); PKHeX "Egg must be nicknamed" fixed.
+- Verified 2026-12-15 (Asia/Taipei) on ROM 43e93a29, real joypad from the M3 save: PyBoy ALL_OK 17:38, mGBA ALL_OK 17:37
+  (run_round2_m4.sh incl. seg34_fish: Old Rod Magikarp L15). PKHeX.Core on both m4_final.sav: SAV2 C, checksums valid, 6 party
+  mons legal (egg named EGG), badges Johto 03.
+- Glyph watch (play_m4glyph.py, 9 segments, final ROM): swap 59 (all on white fade frames at battle exit, except 3 = a ~10 frame
+  transient when Bill's PC opens), pal7 7 (player back pic in palette 7 for ~14 frames at the trainer-switch prompt 「…要換寶可夢
+  嗎？」; shared battle code, pre-existing, not fixed), bankmiss 111 (overworld tileset false positives + 1 battle cell, LCD ok).
+- Grid: docs/img/round2_m4_overview_grid.png (tools-tw/make_m4_grid.py).
+- Harness: tools-tw/run_round2_m4.sh + play_round2_m4.py (seg30_start..seg35_continue, checkpoints s82-s91, real joypad from the
+  M3 save), play_m4glyph.py (play_r2glyph watcher over M4 segments; watcher whitelists the font ellipsis tile $75).
+
 # ROUND-2 GLYPH FIXES A-E (task 2026-12-15 Asia/Taipei) - owner: 可以繼續了
 - Code commit 88fdf2b (on top of e9a5ae711). ROM SHA1 e0398138868df2b633aa2054933424aadf790953 (2 MB, MBC3+RTC, regen.sh lints OK).
 - TEST BUILD NEWEST: patches/test/pokecrystal-kanto-tw-test-NEWEST-88fdf2b.bps SHA1 07b50bbe3f9bda100181b71897eb24392576c8d8 (v1.0),

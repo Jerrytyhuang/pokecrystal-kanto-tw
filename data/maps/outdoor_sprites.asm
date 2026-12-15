@@ -450,13 +450,14 @@ EcruteakGroupSprites:
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 
+; Kanto TW: follower Pikachu first (walking-frame table); Karen dropped (never outdoors)
 AzaleaGroupSprites:
+	db SPRITE_PIKACHU
 	db SPRITE_SUICUNE
 	db SPRITE_SILVER_TROPHY
 	db SPRITE_FAMICOM
 	db SPRITE_POKEDEX
 	db SPRITE_WILL
-	db SPRITE_KAREN
 	db SPRITE_NURSE
 	db SPRITE_OLD_LINK_RECEPTIONIST
 	db SPRITE_KURT_OUTSIDE

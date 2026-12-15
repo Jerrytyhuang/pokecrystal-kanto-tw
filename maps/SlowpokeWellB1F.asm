@@ -143,179 +143,135 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "KURT: Hey there,"
-	line "<PLAYER>!"
-
-	para "The guard up top"
-	line "took off when I"
-	cont "shouted at him."
-
-	para "But then I took a"
-	line "tumble down the"
-	cont "WELL."
-
-	para "I slammed down"
-	line "hard on my back,"
-	cont "so I can't move."
-
-	para "Rats! If I were"
-	line "fit, my #MON"
-
-	para "would've punished"
-	line "them…"
-
-	para "Ah, it can't be"
-	line "helped."
-
-	para "<PLAYER>, show them"
-	line "how gutsy you are"
-	cont "in my place!"
+	text "鋼鐵：嘿，<PLAYER>"
+	line "！"
+	para "上面站崗的傢伙"
+	line "被我一吼就跑了。"
+	para "可是我卻一個"
+	line "不小心摔進井裡。"
+	para "我的腰摔得很重，"
+	line "動不了了。"
+	para "可惡！要是我"
+	line "身體還行，"
+	cont "我的寶可夢早就"
+	cont "教訓他們了……"
+	para "唉，沒辦法。"
+	para "<PLAYER>，"
+	line "你代替我讓他們"
+	cont "見識你的膽量吧！"
 	done
 
 KurtLeaveSlowpokeWellText:
-	text "KURT: Way to go,"
-	line "<PLAYER>!"
-
-	para "TEAM ROCKET has"
-	line "taken off."
-
-	para "My back's better"
-	line "too. Let's get out"
-	cont "of here."
+	text "鋼鐵：幹得好，"
+	line "<PLAYER>！"
+	para "火箭隊逃走了。"
+	para "我的腰也好多了。"
+	line "我們出去吧。"
 	done
 
 GruntM29SeenText:
-	text "Darn! I was stand-"
-	line "ing guard up top"
-
-	para "when some old coot"
-	line "yelled at me."
-
-	para "He startled me so"
-	line "much that I fell"
-	cont "down here."
-
-	para "I think I'll vent"
-	line "my anger by taking"
-	cont "it out on you!"
+	text "可惡！我在上面"
+	line "站崗的時候，"
+	para "有個老頭子"
+	line "對我大吼。"
+	para "害我嚇了一大跳，"
+	line "就摔到這裡來了。"
+	para "我要拿你"
+	line "來出這口氣！"
 	done
 
 GruntM29BeatenText:
-	text "Arrgh! This is NOT"
-	line "my day!"
+	text "啊啊！"
+	line "今天真是倒楣！"
 	done
 
 GruntM29AfterBattleText:
-	text "Sure, we've been"
-	line "hacking the tails"
-
-	para "off SLOWPOKE and"
-	line "selling them."
-
-	para "Everything we do"
-	line "is for profit."
-
-	para "That's right!"
-	line "We're TEAM ROCKET,"
-
-	para "and we'll do any-"
-	line "thing for money!"
+	text "沒錯，我們就是"
+	line "切下呆呆獸的尾巴"
+	cont "拿去賣。"
+	para "我們做什麼都是"
+	line "為了賺錢。"
+	para "沒錯！我們是"
+	line "火箭隊，"
+	para "為了錢什麼都"
+	line "做得出來！"
 	done
 
 GruntM1SeenText:
-	text "What do you want?"
-
-	para "If you interrupt"
-	line "our work, don't"
-	cont "expect any mercy!"
+	text "你想幹嘛？"
+	para "敢妨礙我們工作，"
+	line "就別想我們"
+	cont "手下留情！"
 	done
 
 GruntM1BeatenText:
-	text "You did OK today,"
-	line "but wait till next"
-	cont "time!"
+	text "今天算你厲害，"
+	line "下次走著瞧！"
 	done
 
 TrainerGruntM1WhenTalkText:
-	text "Yeah, TEAM ROCKET"
-	line "was broken up"
-	cont "three years ago."
-
-	para "But we continued"
-	line "our activities"
-	cont "underground."
-
-	para "Now you can have"
-	line "fun watching us"
-	cont "stir up trouble!"
+	text "對，火箭隊在三年前"
+	line "解散了。"
+	para "可是我們一直在"
+	line "暗中繼續活動。"
+	para "你就好好看著"
+	line "我們興風作浪吧！"
 	done
 
 GruntM2SeenText:
-	text "Quit taking SLOW-"
-	line "POKETAILS?"
-
-	para "If we obeyed you,"
-	line "TEAM ROCKET's rep"
-	cont "would be ruined!"
+	text "叫我們別再拿"
+	line "美味尾巴？"
+	para "要是聽你的，"
+	line "火箭隊的名聲"
+	cont "就毀了！"
 	done
 
 GruntM2BeatenText:
-	text "Just…"
-	line "Too strong…"
+	text "太……太強了……"
 	done
 
 GruntM2AfterBattleText:
-	text "We need the money,"
-	line "but selling SLOW-"
-	cont "POKETAILS?"
-
-	para "It's tough being a"
-	line "ROCKET GRUNT!"
+	text "我們是需要錢，"
+	line "可是賣美味尾巴……"
+	para "當火箭隊手下"
+	line "真辛苦啊！"
 	done
 
 GruntF1SeenText:
-	text "Stop taking TAILS?"
-
-	para "Yeah, just try to"
-	line "defeat all of us!"
+	text "叫我們別拿尾巴？"
+	para "那就試著把我們"
+	line "全部打倒啊！"
 	done
 
 GruntF1BeatenText:
-	text "You rotten brat!"
+	text "你這個臭小鬼！"
 	done
 
 GruntF1AfterBattleText:
-	text "SLOWPOKETAILS"
-	line "grow back fast!"
-
-	para "What's wrong with"
-	line "selling them?"
+	text "呆呆獸的尾巴"
+	line "很快就會長回來！"
+	para "拿去賣"
+	line "有什麼不對？"
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "A SLOWPOKE with"
-	line "its TAIL cut off…"
-
-	para "Huh? It has MAIL."
-	line "Read it?"
+	text "尾巴被切掉的"
+	line "呆呆獸……"
+	para "咦？牠帶著郵件。"
+	line "要看嗎？"
 	done
 
 SlowpokeWellB1FSlowpokeMailText:
-	text "<PLAYER> read the"
-	line "MAIL."
-
-	para "Be good and look"
-	line "after the house"
-
-	para "with Grandpa and"
-	line "SLOWPOKE."
-
-	para "Love, Dad"
+	text "<PLAYER>讀了郵件。"
+	para "要乖乖的，"
+	line "和爺爺還有呆呆獸"
+	cont "一起看家喔。"
+	para "爸爸上"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "A SLOWPOKE with"
-	line "its TAIL cut off…"
+	text "尾巴被切掉的"
+	line "呆呆獸……"
 	done
 
 SlowpokeWellB1F_MapEvents:
@@ -339,3 +295,4 @@ SlowpokeWellB1F_MapEvents:
 	object_event 16, 14, SPRITE_KURT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SlowpokeWellB1FKurtScript, EVENT_SLOWPOKE_WELL_KURT
 	object_event  3,  2, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SlowpokeWellB1FBoulder, -1
 	object_event 10,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, SlowpokeWellB1FSuperPotion, EVENT_SLOWPOKE_WELL_B1F_SUPER_POTION
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

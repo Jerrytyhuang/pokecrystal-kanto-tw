@@ -410,7 +410,21 @@ TWN_NewEntry:
 	jp AddNTimes
 
 TWN_SpeciesFallback:
-; sTWScratch = English name of the current party mon's species
+; sTWScratch = English name of the current party mon's species ("EGG" for an egg,
+; which is what PKHeX expects an egg to be called)
+	ld a, [sTWCurMon]
+	ld c, a
+	ld b, 0
+	ld hl, wPartySpecies
+	add hl, bc
+	ld a, [hl]
+	cp EGG
+	jr nz, .not_egg
+	ld hl, TWN_EggFallback
+	ld de, sTWScratch
+	ld bc, NAME_LENGTH
+	jp CopyBytes
+.not_egg
 	call TWN_MonStruct
 	ld a, [hl] ; MON_SPECIES
 	dec a
@@ -428,5 +442,7 @@ TWN_PlayerFallback:
 	db "RED@@@@@@@@"
 TWN_RivalFallback:
 	db "BLUE@@@@@@@"
+TWN_EggFallback:
+	db "EGG@@@@@@@@"
 
 INCLUDE "data/kanto_tw/english_mon_names.asm"

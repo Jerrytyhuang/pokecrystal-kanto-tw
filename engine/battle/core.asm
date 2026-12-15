@@ -7375,7 +7375,16 @@ GiveExperiencePoints:
 	ld c, 30
 	call DelayFrames
 	call WaitPressAorB_BlinkCursor
-	call SafeLoadTempTilemapToTilemap
+	; Kanto TW: Textbox gave the stat box area (the player HUD included) palette 7
+	; in wAttrmap; restoring the tiles alone left the HP bar lavender for ~1 s.
+	; Restore the tiles and the battle palettes together (as after the move menu).
+	xor a
+	ldh [hBGMapMode], a
+	call LoadTempTilemapToTilemap
+	ld b, SCGB_BATTLE_COLORS
+	call GetSGBLayout
+	ld a, 1
+	ldh [hBGMapMode], a
 	xor a ; PARTYMON
 	ld [wMonType], a
 	ld a, [wCurSpecies]

@@ -186,6 +186,7 @@ SelectTreeMon:
 	ld a, [hli]
 	ld [wTempWildMonSpecies], a
 	ld a, [hl]
+	call TW_JohtoWildLevelTree
 	ld [wCurPartyLevel], a
 	scf
 	ret
@@ -273,4 +274,45 @@ GetTreeScore:
 	ld b, 2
 	call Divide
 	ldh a, [hRemainder]
+	ret
+
+TW_JohtoWildLevelTree:
+; Kanto TW round 2: wild levels on Johto maps follow the Johto rule
+; L' = min((3L+1)/2, 65) (tools-tw/gen_johto_wild.py). a = level in/out. Keeps bc, de, hl.
+	push bc
+	push de
+	push hl
+	ld e, a
+	ld a, [wMapGroup]
+	ld b, a
+	ld a, [wMapNumber]
+	ld c, a
+	call GetWorldMapLocation
+	and a
+	jr z, .keep
+	cp KANTO_LANDMARK
+	jr nc, .keep
+	ld l, e
+	ld h, 0
+	ld d, h
+	add hl, hl
+	add hl, de
+	inc hl
+	srl h
+	rr l
+	ld a, h
+	and a
+	jr nz, .cap
+	ld a, l
+	cp 65 + 1
+	jr c, .done
+.cap
+	ld a, 65
+	jr .done
+.keep
+	ld a, e
+.done
+	pop hl
+	pop de
+	pop bc
 	ret

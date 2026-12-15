@@ -736,202 +736,148 @@ IlexForestPlayerStepsDownMovement:
 	step_end
 
 IlexForestApprenticeIntroText:
-	text "Oh, man… My boss"
-	line "is going to be"
-	cont "steaming…"
-
-	para "The FARFETCH'D"
-	line "that CUTS trees"
-
-	para "for charcoal took"
-	line "off on me."
-
-	para "I can't go looking"
-	line "for it here in the"
-	cont "ILEX FOREST."
-
-	para "It's too big, dark"
-	line "and scary for me…"
+	text "唉，糟了……"
+	line "老闆一定會"
+	cont "氣炸的……"
+	para "用居合斬砍樹"
+	line "燒炭的大蔥鴨，"
+	cont "從我身邊跑掉了。"
+	para "我沒辦法在櫟樹林"
+	line "裡找牠。"
+	para "這裡又大又暗，"
+	line "好可怕……"
 	done
 
 IlexForestApprenticeAfterText:
-	text "Wow! Thanks a"
-	line "whole bunch!"
-
-	para "My boss's #MON"
-	line "won't obey me be-"
-	cont "cause I don't have"
-	cont "a BADGE."
+	text "哇！"
+	line "真是太感謝你了！"
+	para "我沒有徽章，"
+	line "所以老闆的寶可夢"
+	cont "都不聽我的話。"
 	done
 
 Text_ItsTheMissingPokemon:
-	text "It's the missing"
-	line "#MON!"
+	text "是那隻走失的"
+	line "寶可夢！"
 	done
 
 Text_Kwaaaa:
-	text "FARFETCH'D: Kwaa!"
+	text "大蔥鴨：嘎啊！"
 	done
 
 Text_CharcoalMasterIntro:
-	text "Ah! My FARFETCH'D!"
-
-	para "You found it for"
-	line "us, kid?"
-
-	para "Without it, we"
-	line "wouldn't be able"
-
-	para "to CUT trees for"
-	line "charcoal."
-
-	para "Thanks, kid!"
-
-	para "Now, how can I"
-	line "thank you…"
-
-	para "I know! Here, take"
-	line "this."
+	text "啊！我的大蔥鴨！"
+	para "小朋友，"
+	line "是你幫我們"
+	cont "找到牠的嗎？"
+	para "沒有牠，我們就"
+	line "沒辦法用居合斬"
+	cont "砍樹燒炭了。"
+	para "謝謝你啊！"
+	para "該怎麼謝你才好……"
+	para "有了！"
+	line "這個給你。"
 	done
 
 Text_CharcoalMasterOutro:
-	text "That's the CUT HM."
-	line "Teach that to a"
-
-	para "#MON to clear"
-	line "small trees."
-
-	para "Of course, you"
-	line "have to have the"
-
-	para "GYM BADGE from"
-	line "AZALEA to use it."
+	text "那是居合斬的"
+	line "秘傳學習器。"
+	cont "讓寶可夢學會，"
+	cont "就能砍掉小樹。"
+	para "當然，你得先有"
+	line "檜皮鎮的道館徽章"
+	cont "才能使用。"
 	done
 
 Text_CharcoalMasterTalkAfter:
-	text "Do you want to"
-	line "apprentice as a"
-
-	para "charcoal maker"
-	line "with me?"
-
-	para "You'll be first-"
-	line "rate in ten years!"
+	text "你要不要來當我的"
+	line "燒炭學徒？"
+	para "十年後你就能"
+	line "獨當一面了！"
 	done
 
 Text_HeadbuttIntro:
-	text "What am I doing?"
-
-	para "I'm shaking trees"
-	line "using HEADBUTT."
-
-	para "It's fun. Here,"
-	line "you try it too!"
+	text "我在做什麼？"
+	para "我在用頭錘"
+	line "搖樹。"
+	para "很好玩喔。"
+	line "來，你也試試看！"
 	done
 
 Text_HeadbuttOutro:
-	text "Rattle trees with"
-	line "HEADBUTT. Some-"
-	cont "times, sleeping"
-	cont "#MON fall out."
+	text "用頭錘搖樹，"
+	para "有時候睡著的"
+	line "寶可夢會掉下來。"
 	done
 
 Text_IlexForestLass:
-	text "Did something"
-	line "happen to the"
-	cont "forest's guardian?"
+	text "森林的守護神"
+	line "發生什麼事了嗎？"
 	done
 
 IlexForestSignpostText:
-	text "ILEX FOREST is"
-	line "so overgrown with"
-
-	para "trees that you"
-	line "can't see the sky."
-
-	para "Please watch out"
-	line "for items that may"
-	cont "have been dropped."
+	text "櫟樹林裡的樹木"
+	line "太茂密了，"
+	cont "連天空都看不到。"
+	para "請小心別人"
+	line "掉落的道具。"
 	done
 
 Text_IlexForestShrine:
-	text "ILEX FOREST"
-	line "SHRINE…"
-
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector…"
+	text "櫟樹林祠堂……"
+	para "這是用來供奉"
+	line "森林守護神的……"
 	done
 
 Text_ShrineCelebiEvent:
-	text "ILEX FOREST"
-	line "SHRINE…"
-
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector…"
-
-	para "Oh? What is this?"
-
-	para "It's a hole."
-	line "It looks like the"
-
-	para "GS BALL would fit"
-	line "inside it."
-
-	para "Want to put the GS"
-	line "BALL here?"
+	text "櫟樹林祠堂……"
+	para "這是用來供奉"
+	line "森林守護神的……"
+	para "咦？這是什麼？"
+	para "有一個洞。"
+	line "ＧＳ球好像"
+	cont "放得進去。"
+	para "要把ＧＳ球"
+	line "放進去嗎？"
 	done
 
 Text_InsertGSBall:
-	text "<PLAYER> put in the"
-	line "GS BALL."
+	text "<PLAYER>放進了"
+	line "ＧＳ球。"
 	done
 
 Text_KurtCaughtCelebi:
-	text "Whew, wasn't that"
-	line "something!"
-
-	para "<PLAYER>, that was"
-	line "fantastic. Thanks!"
-
-	para "The legends about"
-	line "that SHRINE were"
-	cont "real after all."
-
-	para "I feel inspired by"
-	line "what I just saw."
-
-	para "It motivates me to"
-	line "make better BALLS!"
-
-	para "I'm going!"
+	text "呼，真是太驚人了！"
+	para "<PLAYER>，"
+	line "太精彩了。謝謝你！"
+	para "那座祠堂的傳說"
+	line "果然是真的。"
+	para "剛才看到的景象"
+	line "給了我靈感。"
+	para "讓我想做出"
+	line "更好的球！"
+	para "我走了！"
 	done
 
 BugCatcherWayneSeenText:
-	text "Don't sneak up on"
-	line "me like that!"
-
-	para "You frightened a"
-	line "#MON away!"
+	text "別這樣偷偷"
+	line "靠近我！"
+	para "你把寶可夢"
+	line "嚇跑了啦！"
 	done
 
 BugCatcherWayneBeatenText:
-	text "I hadn't seen that"
-	line "#MON before…"
+	text "我從來沒見過"
+	line "那隻寶可夢……"
 	done
 
 BugCatcherWayneAfterBattleText:
-	text "A #MON I've"
-	line "never seen before"
-
-	para "fell out of the"
-	line "tree when I used"
-	cont "HEADBUTT."
-
-	para "I ought to use"
-	line "HEADBUTT in other"
-	cont "places too."
+	text "我用頭錘的時候，"
+	line "有一隻沒見過的"
+	cont "寶可夢從樹上"
+	cont "掉下來。"
+	para "我也該去別的地方"
+	line "用頭錘試試看。"
 	done
 
 IlexForest_MapEvents:
@@ -963,3 +909,4 @@ IlexForest_MapEvents:
 	object_event  9, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, IlexForestXAttack, EVENT_ILEX_FOREST_X_ATTACK
 	object_event 17,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, IlexForestAntidote, EVENT_ILEX_FOREST_ANTIDOTE
 	object_event 27,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, IlexForestEther, EVENT_ILEX_FOREST_ETHER
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

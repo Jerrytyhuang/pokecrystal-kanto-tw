@@ -26,6 +26,10 @@ MrPokemonsHouse Route31 Route31VioletGate VioletCity VioletMart VioletPokecenter
 VioletNicknameSpeechHouse VioletKylesHouse VioletGym EarlsPokemonAcademy SproutTower1F
 SproutTower2F SproutTower3F Route32 Route32Pokecenter1F Route32RuinsOfAlphGate Route36
 Route36RuinsOfAlphGate Route46 DarkCaveVioletEntrance""".split()
+# Milestone 4: Route 32 south -> Union Cave -> Route 33 -> Azalea (Slowpoke Well, Bugsy) -> Ilex Forest
+SLICE_MAPS += """UnionCave1F UnionCaveB1F UnionCaveB2F Route33 AzaleaTown AzaleaPokecenter1F AzaleaMart
+CharcoalKiln KurtsHouse AzaleaGym SlowpokeWellB1F SlowpokeWellB2F IlexForestAzaleaGate IlexForest
+Route34IlexForestGate""".split()
 SHARED = ["data/text/std_text.asm", "data/text/common_1.asm", "data/text/common_2.asm", "data/text/common_3.asm",
           "data/text/battle.asm", "data/text/trade.asm"]
 LINE_RE = re.compile(r'^\s*(?:text|line|cont|para|next|done|db|text_start)\s+"([^"]*)"')

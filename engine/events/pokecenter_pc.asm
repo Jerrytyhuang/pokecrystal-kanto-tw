@@ -32,7 +32,14 @@ PokemonCenterPC:
 	ld a, [wMenuSelection]
 	ld hl, .Jumptable
 	call MenuJumptable
-	jr nc, .loop
+	jr c, .shutdown
+	; Kanto TW: the text of the PC just closed ("寶可夢保管系統已啟動") is still in
+	; the text box; the menu's glyphs reuse its ring slots, so it turned into other
+	; characters. Clear it (vanilla shows the stale text there).
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
+	call ClearBox
+	jr .loop
 
 .shutdown
 	call PC_PlayShutdownSound
@@ -61,11 +68,11 @@ PokemonCenterPC:
 	dw HallOfFamePC, .String_HallOfFame
 	dw TurnOffPC,    .String_TurnOff
 
-.String_PlayersPC:  db "<PLAYER>'s PC@"
-.String_BillsPC:    db "BILL's PC@"
-.String_OaksPC:     db "PROF.OAK's PC@"
-.String_HallOfFame: db "HALL OF FAME@"
-.String_TurnOff:    db "TURN OFF@"
+.String_PlayersPC:  db "<PLAYER>的電腦@"
+.String_BillsPC:    db "正輝的電腦@"
+.String_OaksPC:     db "大木博士電腦@"
+.String_HallOfFame: db "名人堂@"
+.String_TurnOff:    db "關機@"
 
 .WhichPC:
 ; entries correspond to PCPC_* constants
@@ -281,13 +288,13 @@ PlayersPCMenuData:
 	dw PlayerLogOffMenu,       .LogOff
 	dw PlayerLogOffMenu,       .TurnOff
 
-.WithdrawItem: db "WITHDRAW ITEM@"
-.DepositItem:  db "DEPOSIT ITEM@"
-.TossItem:     db "TOSS ITEM@"
-.MailBox:      db "MAIL BOX@"
-.Decoration:   db "DECORATION@"
-.TurnOff:      db "TURN OFF@"
-.LogOff:       db "LOG OFF@"
+.WithdrawItem: db "領取道具@"
+.DepositItem:  db "存放道具@"
+.TossItem:     db "丟棄道具@"
+.MailBox:      db "郵件箱@"
+.Decoration:   db "裝飾@"
+.TurnOff:      db "關機@"
+.LogOff:       db "登出@"
 
 .WhichPC:
 ; entries correspond to PLAYERSPC_* constants

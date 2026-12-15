@@ -244,212 +244,165 @@ AzaleaTownPlayerLeavesKurtsHouseMovement:
 	step_end
 
 AzaleaTownRivalBeforeText:
-	text "…Tell me some-"
-	line "thing."
-
-	para "Is it true that"
-	line "TEAM ROCKET has"
-	cont "returned?"
-
-	para "What? You beat"
-	line "them? Hah! Quit"
-	cont "lying."
-
-	para "You're not joking?"
-	line "Then let's see how"
-	cont "good you are."
+	text "……我問你。"
+	para "火箭隊回來了，"
+	line "是真的嗎？"
+	para "什麼？你打敗了"
+	line "他們？哈！"
+	cont "少騙人了。"
+	para "不是開玩笑？"
+	line "那就讓我看看"
+	cont "你有多少本事。"
 	done
 
 AzaleaTownRivalWinText:
-	text "… Humph! Useless"
-	line "#MON!"
-
-	para "Listen, you. You"
-	line "only won because"
-
-	para "my #MON were"
-	line "weak."
+	text "……哼！"
+	line "沒用的寶可夢！"
+	para "聽好了，你只是"
+	line "因為我的寶可夢"
+	cont "太弱才贏的。"
 	done
 
 AzaleaTownRivalAfterText:
-	text "I hate the weak."
-
-	para "#MON, trainers."
-	line "It doesn't matter"
-	cont "who or what."
-
-	para "I'm going to be"
-	line "strong and wipe"
-	cont "out the weak."
-
-	para "That goes for TEAM"
-	line "ROCKET too."
-
-	para "They act big and"
-	line "tough in a group."
-
-	para "But get them"
-	line "alone, and they're"
-	cont "weak."
-
-	para "I hate them all."
-
-	para "You stay out of my"
-	line "way. A weakling"
-
-	para "like you is only a"
-	line "distraction."
+	text "我討厭弱者。"
+	para "寶可夢也好，"
+	line "訓練家也好，"
+	cont "不管是誰都一樣。"
+	para "我要變強，"
+	line "把弱者全部"
+	cont "消滅掉。"
+	para "火箭隊也一樣。"
+	para "他們成群結隊時"
+	line "就耀武揚威，"
+	para "可是一落單，"
+	line "就弱得要命。"
+	para "我討厭他們全部。"
+	para "你給我閃一邊去。"
+	line "你這種弱者"
+	cont "只會礙事。"
 	done
 
 AzaleaTownRivalLossText:
-	text "…Humph! I knew"
-	line "you were lying."
+	text "……哼！"
+	line "我就知道你在說謊。"
 	done
 
 AzaleaTownRocket1Text:
-	text "It's unsafe to go"
-	line "in there, so I'm"
-	cont "standing guard."
-
-	para "Aren't I a good"
-	line "Samaritan?"
+	text "裡面很危險，"
+	line "所以我在這裡站崗。"
+	para "我是不是"
+	line "很熱心助人啊？"
 	done
 
 AzaleaTownRocket2Text:
-	text "Do you know about"
-	line "SLOWPOKETAIL? I"
-	cont "heard it's tasty!"
-
-	para "Aren't you glad I"
-	line "told you that?"
+	text "你知道美味尾巴嗎？"
+	line "聽說很好吃喔！"
+	para "我告訴你這個，"
+	line "你很高興吧？"
 	done
 
 AzaleaTownGrampsTextBefore:
-	text "The SLOWPOKE have"
-	line "disappeared from"
-	cont "town…"
-
-	para "I heard their"
-	line "TAILS are being"
-	cont "sold somewhere."
+	text "鎮上的呆呆獸"
+	line "都不見了……"
+	para "聽說牠們的尾巴"
+	line "在某個地方"
+	cont "被拿去賣了。"
 	done
 
 AzaleaTownGrampsTextAfter:
-	text "The SLOWPOKE have"
-	line "returned."
-
-	para "Knowing them, they"
-	line "could've just been"
-
-	para "goofing off some-"
-	line "where."
+	text "呆呆獸回來了。"
+	para "說不定牠們只是"
+	line "跑去哪裡"
+	cont "偷懶而已。"
 	done
 
 AzaleaTownTeacherText:
-	text "Did you come to"
-	line "get KURT to make"
-	cont "some BALLS?"
-
-	para "A lot of people do"
-	line "just that."
+	text "你是來請鋼鐵"
+	line "做球的嗎？"
+	para "很多人都是"
+	line "為了這個來的。"
 	done
 
 AzaleaTownYoungsterText:
-	text "Cut through AZALEA"
-	line "and you'll be in"
-	cont "ILEX FOREST."
-
-	para "But these skinny"
-	line "trees make it"
-
-	para "impossible to get"
-	line "through."
-
-	para "The CHARCOAL MAN's"
-	line "#MON can CUT"
-	cont "down trees."
+	text "穿過檜皮鎮，"
+	line "就是櫟樹林。"
+	para "可是那些細細的"
+	line "樹擋住了路，"
+	cont "根本過不去。"
+	para "燒炭大叔的"
+	line "寶可夢會用居合斬"
+	cont "把樹砍倒喔。"
 	done
 
 AzaleaTownSlowpokeText1:
-	text "SLOWPOKE: …"
-
+	text "呆呆獸：……"
 	para "<……> <……> <……>"
 	done
 
 AzaleaTownSlowpokeText2:
-	text "<……> <……>Yawn?"
+	text "<……> <……>呵欠？"
 	done
 
 WoosterText:
-	text "WOOSTER: Gugyoo…"
+	text "烏波：咕喲……"
 	done
 
 AzaleaTownKurtText1:
-	text "ILEX FOREST is"
-	line "restless!"
-
-	para "What is going on?"
+	text "櫟樹林"
+	line "騷動不安！"
+	para "到底發生了"
+	line "什麼事？"
 	done
 
 AzaleaTownKurtText2:
-	text "<PLAYER>, here's"
-	line "your GS BALL back!"
+	text "<PLAYER>，"
+	line "ＧＳ球還給你！"
 	done
 
 AzaleaTownKurtText3:
-	text "Could you go see"
-	line "why ILEX FOREST is"
-	cont "so restless?"
+	text "你能去看看"
+	line "櫟樹林為什麼"
+	cont "這麼不安嗎？"
 	done
 
 AzaleaTownSignText:
-	text "AZALEA TOWN"
-	line "Where People and"
-
-	para "#MON Live in"
-	line "Happy Harmony"
+	text "檜皮鎮"
+	para "人與寶可夢"
+	line "幸福和諧共處的"
+	cont "城鎮"
 	done
 
 KurtsHouseSignText:
-	text "KURT'S HOUSE"
+	text "鋼鐵的家"
 	done
 
 AzaleaGymSignText:
-	text "AZALEA TOWN"
-	line "#MON GYM"
-	cont "LEADER: BUGSY"
-
-	para "The Walking"
-	line "Bug #MON"
-	cont "Encyclopedia"
+	text "檜皮鎮"
+	line "寶可夢道館"
+	para "館主：阿筆"
+	para "行走的"
+	line "蟲寶可夢百科"
 	done
 
 SlowpokeWellSignText:
-	text "SLOWPOKE WELL"
-
-	para "Also known as the"
-	line "RAINMAKER WELL."
-
-	para "Locals believe"
-	line "that a SLOWPOKE's"
-	cont "yawn summons rain."
-
-	para "Records show that"
-	line "a SLOWPOKE's yawn"
-
-	para "ended a drought"
-	line "400 years ago."
+	text "呆呆獸之井"
+	para "又名呼雨之井。"
+	para "當地人相信"
+	line "呆呆獸打呵欠"
+	cont "就會下雨。"
+	para "根據紀錄，"
+	line "四百年前呆呆獸的"
+	cont "一個呵欠，"
+	cont "終結了一場旱災。"
 	done
 
 CharcoalKilnSignText:
-	text "CHARCOAL KILN"
+	text "燒炭小屋"
 	done
 
 AzaleaTownIlexForestSignText:
-	text "ILEX FOREST"
-
-	para "Enter through the"
-	line "gate."
+	text "櫟樹林"
+	para "請從關口進入。"
 	done
 
 AzaleaTown_MapEvents:
@@ -494,3 +447,4 @@ AzaleaTown_MapEvents:
 	object_event 11, 10, SPRITE_AZALEA_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_AZALEA_TOWN
 	object_event 10, 16, SPRITE_AZALEA_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AzaleaTownRocket2Script, EVENT_SLOWPOKE_WELL_ROCKETS
 	object_event  6,  5, SPRITE_KURT_OUTSIDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AzaleaTownKurtScript, EVENT_AZALEA_TOWN_KURT
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -18,6 +18,12 @@ TrainerHikerAnthony:
 	loadvar VAR_CALLERID, PHONE_HIKER_ANTHONY
 	endifjustbattled
 	opentext
+	; Kanto TW (M3): no phone-number offer yet
+	writetext HikerAnthony2AfterText
+	waitbutton
+	closetext
+	end
+
 	checkflag ENGINE_ANTHONY_READY_FOR_REMATCH
 	iftrue .Rematch
 	checkflag ENGINE_DUNSPARCE_SWARM
@@ -143,53 +149,43 @@ Route33FruitTree:
 	fruittree FRUITTREE_ROUTE_33
 
 HikerAnthony2SeenText:
-	text "I came through the"
-	line "tunnel, but I"
-
-	para "still have plenty"
-	line "of energy left."
+	text "我穿過了隧道，"
+	line "可是我還有"
+	cont "很多力氣喔。"
 	done
 
 HikerAnthony2BeatenText:
-	text "Whoa! You've got"
-	line "more zip than me!"
+	text "哇！"
+	line "你比我還有活力！"
 	done
 
 HikerAnthony2AfterText:
-	text "We HIKERS are at"
-	line "our best in the"
-	cont "mountains."
+	text "我們登山男"
+	line "在山裡才最有精神。"
 	done
 
 HikerAnthonyDunsparceText:
-	text "Hey, did you get a"
-	line "DUNSPARCE?"
-
-	para "I caught one too."
-
-	para "Take a look at it"
-	line "in the light. It's"
-	cont "got a funny face!"
+	text "嘿，你抓到"
+	line "土龍弟弟了嗎？"
+	para "我也抓到一隻。"
+	para "在亮的地方"
+	line "仔細看看，"
+	cont "牠的臉很好笑喔！"
 	done
 
 Route33LassText:
-	text "Pant, pant…"
-
-	para "I finally got"
-	line "through that cave."
-
-	para "It was much bigger"
-	line "than I'd expected."
-
-	para "I got too tired to"
-	line "explore the whole"
-
-	para "thing, so I came"
-	line "outside."
+	text "呼、呼……"
+	para "我終於穿過"
+	line "那個洞窟了。"
+	para "它比我想像的"
+	line "還要大。"
+	para "我累得沒辦法"
+	line "全部探索完，"
+	cont "就先出來了。"
 	done
 
 Route33SignText:
-	text "ROUTE 33"
+	text "33號道路"
 	done
 
 Route33_MapEvents:
@@ -207,3 +203,4 @@ Route33_MapEvents:
 	object_event  6, 13, SPRITE_POKEFAN_M, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 2, TrainerHikerAnthony, -1
 	object_event 13, 16, SPRITE_LASS, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route33LassScript, -1
 	object_event 14, 16, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, Route33FruitTree, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

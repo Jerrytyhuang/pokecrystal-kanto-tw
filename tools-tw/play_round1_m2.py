@@ -181,6 +181,8 @@ def heal_team(frac=0.6, slots=None, tag="heal", cheap=False):
     cheap: only (Super) Potions and no Revives, so the Hyper Potions / Revives bought on
     Cinnabar stay for Victory Road (grinding and the gym use the Pokecenter instead)."""
     for i in (slots if slots is not None else range(pcount())):
+        if M(A("wPartySpecies") + i) == 0xFD:      # an EGG (round 2): nothing to heal
+            continue
         m = mon(i)
         if m["hp"] == 0:
             if cheap:

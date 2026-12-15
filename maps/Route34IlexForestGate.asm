@@ -88,50 +88,56 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "Oh, honey. You're"
-	line "making a #DEX?"
-
-	para "It must be hard if"
-	line "#MON won't"
-
-	para "appear. Try using"
-	line "this TM."
+	text "哎呀，"
+	line "你在做圖鑑嗎？"
+	para "寶可夢不出現"
+	line "的話一定很辛苦。"
+	cont "試試這個招式"
+	cont "學習器吧。"
 	done
 
 Route34IlexForestGateTeacher_GotSweetScent:
-	text "It's SWEET SCENT."
-
-	para "Use it wherever"
-	line "#MON appear."
-
-	para "#MON will be"
-	line "enticed by it."
+	text "那是甜甜香氣。"
+	para "在會出現寶可夢的"
+	line "地方使用，"
+	para "寶可夢就會"
+	line "被吸引過來。"
 	done
 
 Route34IlexForestGateTeacher_ForestIsRestless:
-	text "Something's wrong"
-	line "in ILEX FOREST…"
-
-	para "You should stay"
-	line "away right now."
+	text "櫟樹林裡好像"
+	line "怪怪的……"
+	para "你現在最好"
+	line "別靠近那裡。"
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "BUTTERFREE: Freeh!"
+	text "巴大蝶：咻呼！"
 	done
 
 Route34IlexForestGateLassText:
-	text "Did you see the"
-	line "shrine honoring"
-	cont "the protector?"
+	text "你看過供奉"
+	line "守護神的祠堂了嗎？"
+	para "祂穿越時空，"
+	line "守護著這座森林。"
+	para "我想祂一定是"
+	line "草屬性的寶可夢。"
+	done
 
-	para "It watches over"
-	line "the FOREST from"
-	cont "across time."
+; Kanto TW (milestone 4 boundary): Route 34 and Goldenrod City are not open yet;
+; two officers stand in front of the north exit
+Route34IlexForestGateOfficerTWScript:
+	jumptextfaceplayer Route34IlexForestGateOfficerTWText
 
-	para "I think that it"
-	line "must be a grass-"
-	cont "type #MON."
+Route34IlexForestGateOfficerTWText:
+	text "前面是34號道路，"
+	line "再過去就是"
+	cont "滿金市。"
+	para "不過前面的道路"
+	line "正在施工，"
+	cont "暫時禁止通行。"
+	para "抱歉，請改天"
+	line "再來吧！"
 	done
 
 Route34IlexForestGate_MapEvents:
@@ -153,3 +159,6 @@ Route34IlexForestGate_MapEvents:
 	object_event  9,  4, SPRITE_BUTTERFREE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route34IlexForestGateButterfreeScript, -1
 	object_event  3,  4, SPRITE_LASS, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route34IlexForestGateLassScript, EVENT_ROUTE_34_ILEX_FOREST_GATE_LASS
 	object_event  5,  7, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route34IlexForestGateTeacherScript, EVENT_ROUTE_34_ILEX_FOREST_GATE_TEACHER_IN_WALKWAY
+	object_event  4,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route34IlexForestGateOfficerTWScript, -1
+	object_event  5,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route34IlexForestGateOfficerTWScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

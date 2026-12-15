@@ -77,7 +77,8 @@ def _pal7(bg, at):
     for y in range(18):
         for x in range(20):
             t, a = bg[y * 32 + x], at[y * 32 + x]
-            if (a & 7) == 7 and not (a & 8) and t < 0x79 and t != 0x7f:
+            # $75 = the font's ellipsis "……" (battle text 效果不太理想……), $7f = space
+            if (a & 7) == 7 and not (a & 8) and t < 0x79 and t not in (0x75, 0x7f):
                 bad.append((x, y, t))
     return bad
 

@@ -2128,3 +2128,29 @@
 	charmap "撥", $09, $5e
 	charmap "棲", $09, $5f
 	charmap "陣", $09, $60
+	charmap "丹", $09, $61
+	charmap "供", $09, $62
+	charmap "兆", $09, $63
+	charmap "剖", $09, $64
+	charmap "叔", $09, $65
+	charmap "咻", $09, $66
+	charmap "奧", $09, $67
+	charmap "寞", $09, $68
+	charmap "惰", $09, $69
+	charmap "旱", $09, $6a
+	charmap "昆", $09, $6b
+	charmap "浦", $09, $6c
+	charmap "災", $09, $6d
+	charmap "祂", $09, $6e
+	charmap "祠", $09, $6f
+	charmap "納", $09, $70
+	charmap "素", $09, $71
+	charmap "織", $09, $72
+	charmap "羞", $09, $73
+	charmap "群", $09, $74
+	charmap "菲", $09, $75
+	charmap "諧", $09, $76
+	charmap "謊", $09, $77
+	charmap "闆", $09, $78
+	charmap "騷", $09, $79
+	charmap "飾", $09, $7a

@@ -1,0 +1,17 @@
+SlowpokeWellB1FKurtText = 鋼鐵：嘿，<PLAYER>！|上面站崗的傢伙/被我一吼就跑了。|可是我卻一個/不小心摔進井裡。|我的腰摔得很重，/動不了了。|可惡！要是我/身體還行，/我的寶可夢早就/教訓他們了……|唉，沒辦法。|<PLAYER>，/你代替我讓他們/見識你的膽量吧！
+KurtLeaveSlowpokeWellText = 鋼鐵：幹得好，/<PLAYER>！|火箭隊逃走了。|我的腰也好多了。/我們出去吧。
+GruntM29SeenText = 可惡！我在上面/站崗的時候，|有個老頭子/對我大吼。|害我嚇了一大跳，/就摔到這裡來了。|我要拿你/來出這口氣！
+GruntM29BeatenText = 啊啊！/今天真是倒楣！
+GruntM29AfterBattleText = 沒錯，我們就是/切下呆呆獸的尾巴/拿去賣。|我們做什麼都是/為了賺錢。|沒錯！我們是/火箭隊，|為了錢什麼都/做得出來！
+GruntM1SeenText = 你想幹嘛？|敢妨礙我們工作，/就別想我們/手下留情！
+GruntM1BeatenText = 今天算你厲害，/下次走著瞧！
+TrainerGruntM1WhenTalkText = 對，火箭隊在三年前/解散了。|可是我們一直在/暗中繼續活動。|你就好好看著/我們興風作浪吧！
+GruntM2SeenText = 叫我們別再拿/美味尾巴？|要是聽你的，/火箭隊的名聲/就毀了！
+GruntM2BeatenText = 太……太強了……
+GruntM2AfterBattleText = 我們是需要錢，/可是賣美味尾巴……|當火箭隊手下/真辛苦啊！
+GruntF1SeenText = 叫我們別拿尾巴？|那就試著把我們/全部打倒啊！
+GruntF1BeatenText = 你這個臭小鬼！
+GruntF1AfterBattleText = 呆呆獸的尾巴/很快就會長回來！|拿去賣/有什麼不對？
+SlowpokeWellB1FSlowpokeWithMailText = 尾巴被切掉的/呆呆獸……|咦？牠帶著郵件。/要看嗎？
+SlowpokeWellB1FSlowpokeMailText = <PLAYER>讀了郵件。|要乖乖的，/和爺爺還有呆呆獸/一起看家喔。|爸爸上
+SlowpokeWellB1FTaillessSlowpokeText = 尾巴被切掉的/呆呆獸……

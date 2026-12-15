@@ -427,8 +427,8 @@ _AskWhirlpoolText::
 
 _UseHeadbuttText::
 	text_ram wStringBuffer2
-	text " did a"
-	line "HEADBUTT!"
+	text "使出了"
+	line "頭錘！"
 	prompt
 
 _HeadbuttNothingText::
@@ -436,11 +436,9 @@ _HeadbuttNothingText::
 	done
 
 _AskHeadbuttText::
-	text "A #MON could be"
-	line "in this tree."
-
-	para "Want to HEADBUTT"
-	line "it?"
+	text "這棵樹上可能"
+	line "有寶可夢。"
+	para "要使用頭錘嗎？"
 	done
 
 _UseRockSmashText::
@@ -753,7 +751,7 @@ _EndUsedMove5Text::
 	done
 
 Text_BreedHuh::
-	text "Huh?"
+	text "咦？"
 
 	para "@"
 	text_end
@@ -764,8 +762,8 @@ _BreedClearboxText::
 
 _BreedEggHatchText::
 	text_ram wStringBuffer1
-	text " came"
-	line "out of its EGG!@"
+	text "從蛋裡"
+	line "孵出來了！@"
 	sound_caught_mon
 	text_promptbutton
 	text_end
@@ -773,10 +771,10 @@ _BreedEggHatchText::
 	text_end ; unreferenced
 
 _BreedAskNicknameText::
-	text "Give a nickname to"
-	line "@"
+	text "要幫@"
 	text_ram wStringBuffer1
-	text "?"
+	text_start
+	line "取個暱稱嗎？"
 	done
 
 _LeftWithDayCareLadyText::
@@ -898,7 +896,7 @@ _PCGottaHavePokemonText::
 	prompt
 
 _PCWhatText::
-	text "什麼？"
+	text "要做什麼？"
 	done
 
 _PCMonHoldingMailText::
@@ -1128,7 +1126,7 @@ _PokecenterPCWhoseText::
 
 _PokecenterBillsPCText::
 	text "已連線到"
-	line "BILL的電腦。"
+	line "正輝的電腦。"
 	para "寶可夢保管系統"
 	line "已啟動。"
 	prompt

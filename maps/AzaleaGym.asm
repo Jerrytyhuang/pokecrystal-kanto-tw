@@ -148,215 +148,170 @@ AzaleaGymStatue:
 	jumpstd GymStatue2Script
 
 BugsyText_INeverLose:
-	text "I'm BUGSY!"
-	line "I never lose when"
-
-	para "it comes to bug"
-	line "#MON."
-
-	para "My research is"
-	line "going to make me"
-
-	para "the authority on"
-	line "bug #MON!"
-
-	para "Let me demonstrate"
-	line "what I've learned"
-	cont "from my studies."
+	text "我是阿筆！"
+	line "說到蟲寶可夢，"
+	cont "我是不會輸的。"
+	para "我的研究會讓我"
+	line "成為蟲寶可夢的"
+	cont "權威！"
+	para "讓我展示一下"
+	line "我研究的成果吧。"
 	done
 
 BugsyText_ResearchIncomplete:
-	text "Whoa, amazing!"
-	line "You're an expert"
-	cont "on #MON!"
-
-	para "My research isn't"
-	line "complete yet."
-
-	para "OK, you win. Take"
-	line "this BADGE."
+	text "哇，太厲害了！"
+	line "你是寶可夢專家耶！"
+	para "我的研究"
+	line "還沒完成呢。"
+	para "好吧，你贏了。"
+	line "這個徽章給你。"
 	done
 
 Text_ReceivedHiveBadge:
-	text "<PLAYER> received"
-	line "HIVEBADGE."
+	text "<PLAYER>得到了"
+	line "昆蟲徽章。"
 	done
 
 BugsyText_HiveBadgeSpeech:
-	text "Do you know the"
-	line "benefits of HIVE-"
-	cont "BADGE?"
-
-	para "If you have it,"
-	line "#MON up to L30"
-
-	para "will obey you,"
-	line "even traded ones."
-
-	para "#MON that know"
-	line "CUT will be able"
-
-	para "to use it outside"
-	line "of battle too."
-
-	para "Here, I also want"
-	line "you to have this."
+	text "你知道昆蟲徽章"
+	line "有什麼用嗎？"
+	para "有了它，等級30"
+	line "以下的寶可夢，"
+	para "就算是交換來的"
+	line "也會聽你的話。"
+	para "會居合斬的寶可夢"
+	line "在戰鬥以外"
+	cont "也能使用居合斬。"
+	para "來，這個也"
+	line "送給你。"
 	done
 
 BugsyText_FuryCutterSpeech:
-	text "TM49 contains"
-	line "FURY CUTTER."
-
-	para "If you don't miss,"
-	line "it gets stronger"
-	cont "every turn."
-
-	para "The longer your"
-	line "battle goes, the"
-	cont "better it gets."
-
-	para "Isn't that great?"
-	line "I discovered it!"
+	text "招式學習器49"
+	line "是連斬。"
+	para "只要沒落空，"
+	line "威力每回合"
+	cont "都會增強。"
+	para "戰鬥打得越久，"
+	line "它就越強。"
+	para "很厲害吧？"
+	line "這可是我發現的！"
 	done
 
 BugsyText_BugMonsAreDeep:
-	text "Bug #MON are"
-	line "deep. There are"
-
-	para "many mysteries to"
-	line "be explored."
-
-	para "Study your favor-"
-	line "ites thoroughly."
+	text "蟲寶可夢很深奧，"
+	line "還有很多謎團"
+	cont "等著探索。"
+	para "好好研究你"
+	line "喜歡的寶可夢吧。"
 	done
 
 BugCatcherBennySeenText:
-	text "Bug #MON evolve"
-	line "young. So they get"
-
-	para "stronger that much"
-	line "faster."
+	text "蟲寶可夢很早"
+	line "就會進化，"
+	para "所以會變強得"
+	line "特別快。"
 	done
 
 BugCatcherBennyBeatenText:
-	text "Just evolving"
-	line "isn't enough!"
+	text "光是進化"
+	line "還不夠啊！"
 	done
 
 BugCatcherBennyAfterBattleText:
-	text "#MON become"
-	line "stronger if they"
-	cont "evolve. Really!"
+	text "寶可夢進化後"
+	line "就會變強。"
+	cont "真的喔！"
 	done
 
 BugCatcherAlSeenText:
-	text "Bug #MON are"
-	line "cool and tough!"
-
-	para "I'll prove it to"
-	line "you!"
+	text "蟲寶可夢"
+	line "又帥又強悍！"
+	para "我證明給你看！"
 	done
 
 BugCatcherAlBeatenText:
-	text "You proved how"
-	line "tough you are…"
+	text "你證明了"
+	line "你有多強……"
 	done
 
 BugCatcherAlAfterBattleText:
-	text "They're so cool,"
-	line "but most girls"
-
-	para "don't like bug"
-	line "#MON."
-
-	para "I don't know why…"
+	text "蟲寶可夢那麼帥，"
+	line "可是大部分女生"
+	cont "都不喜歡。"
+	para "我真不懂為什麼……"
 	done
 
 BugCatcherJoshSeenText:
-	text "You saved all the"
-	line "SLOWPOKE? Whew,"
-	cont "you're mighty!"
-
-	para "But my grown-up"
-	line "#MON are pretty"
-	cont "tough too!"
+	text "呆呆獸都是你"
+	line "救的？哇，"
+	cont "你真厲害！"
+	para "不過我長大的"
+	line "寶可夢也很強喔！"
 	done
 
 BugCatcherJoshBeatenText:
-	text "Urrgggh!"
+	text "嗚嗚嗚！"
 	done
 
 BugCatcherJoshAfterBattleText:
-	text "I guess I should"
-	line "teach them better"
-	cont "moves…"
+	text "看來我得教牠們"
+	line "更好的招式……"
 	done
 
 TwinsAmyandmay1SeenText:
-	text "AMY: Hi! Are you"
-	line "challenging the"
-	cont "LEADER? No way!"
+	text "小紅：嗨！你要"
+	line "挑戰館主嗎？"
+	cont "不行喔！"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "AMY & MAY: Oh,"
-	line "double goodness!"
+	text "小紅和小綠："
+	line "哎呀，兩個都輸了！"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "AMY: You're"
-	line "really strong!"
+	text "小紅：你真的"
+	line "好強喔！"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "MAY: You want to"
-	line "see the LEADER?"
-	cont "We come first!"
+	text "小綠：你想見館主？"
+	line "要先過我們這關！"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "AMY & MAY: Oh,"
-	line "double goodness!"
+	text "小紅和小綠："
+	line "哎呀，兩個都輸了！"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "MAY: Our bug #-"
-	line "MON lost! Oh, what"
-	cont "a shame."
+	text "小綠：我們的"
+	line "蟲寶可夢輸了！"
+	cont "真可惜。"
 	done
 
 AzaleaGymGuideText:
-	text "Yo, challenger!"
-
-	para "BUGSY's young, but"
-	line "his knowledge of"
-
-	para "bug #MON is for"
-	line "real."
-
-	para "It's going to be"
-	line "tough without my"
-	cont "advice."
-
-	para "Let's see… Bug"
-	line "#MON don't like"
-	cont "fire."
-
-	para "Flying-type moves"
-	line "are super-effec-"
-	cont "tive too."
+	text "喲，挑戰者！"
+	para "阿筆雖然年輕，"
+	line "他對蟲寶可夢的"
+	cont "知識可是真材實料。"
+	para "沒有我的建議，"
+	line "你會打得很辛苦。"
+	para "我想想……"
+	line "蟲寶可夢怕火。"
+	para "飛行屬性的招式"
+	line "效果也很好。"
 	done
 
 AzaleaGymGuideWinText:
-	text "Well done! That"
-	line "was a great clash"
-
-	para "of talented young"
-	line "trainers."
-
-	para "With people like"
-	line "you, the future of"
-	cont "#MON is bright!"
+	text "打得好！"
+	line "真是一場年輕"
+	cont "訓練家之間的"
+	cont "精彩對決。"
+	para "有你們這樣的人，"
+	line "寶可夢的未來"
+	cont "一片光明！"
 	done
 
 AzaleaGym_MapEvents:
@@ -380,3 +335,4 @@ AzaleaGym_MapEvents:
 	object_event  4, 10, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 1, TrainerTwinsAmyandmay1, -1
 	object_event  5, 10, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 1, TrainerTwinsAmyandmay2, -1
 	object_event  7, 13, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AzaleaGymGuideScript, -1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
