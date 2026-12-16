@@ -1151,168 +1151,154 @@ _PokecenterPCOaksClosedText::
 	done
 
 _OakPCText1::
-	text "Want to get your"
-	line "#DEX rated?"
+	text "要進行圖鑑"
+	line "評價嗎？"
 	done
 
 _OakPCText2::
-	text "Current #DEX"
-	line "completion level:"
+	text "目前的寶可夢"
+	line "圖鑑紀錄："
 	prompt
 
 _OakPCText3::
+	text "見過的寶可夢："
+	line "@"
 	text_ram wStringBuffer3
-	text " #MON seen"
+	text "隻"
+	cont "收服的寶可夢："
 	line "@"
 	text_ram wStringBuffer4
-	text " #MON owned"
+	text "隻"
 
-	para "PROF.OAK's"
-	line "Rating:"
+	para "大木博士的評價："
 	done
 
 _OakRating01::
-	text "Look for #MON"
-	line "in grassy areas!"
+	text "試著到草叢裡"
+	line "找找看寶可夢吧！"
 	done
 
 _OakRating02::
-	text "Good. I see you"
-	line "understand how to"
-	cont "use # BALLS."
+	text "很好！看來你"
+	line "已經懂得怎麼用"
+	cont "精靈球了。"
 	done
 
 _OakRating03::
-	text "You're getting"
-	line "good at this."
-
-	para "But you have a"
-	line "long way to go."
+	text "漸漸上手了呢。"
+	line "不過距離完成"
+	cont "還有很長的路喔。"
 	done
 
 _OakRating04::
-	text "You need to fill"
-	line "up the #DEX."
+	text "必須再多收集"
+	line "圖鑑才行。"
 
-	para "Catch different"
-	line "kinds of #MON!"
+	para "去收服各種不同"
+	line "的寶可夢吧！"
 	done
 
 _OakRating05::
-	text "You're trying--I"
-	line "can see that."
+	text "我看得出你很"
+	line "努力。"
 
-	para "Your #DEX is"
-	line "coming together."
+	para "你的圖鑑越來越"
+	line "有樣子了。"
 	done
 
 _OakRating06::
-	text "To evolve, some"
-	line "#MON grow,"
+	text "寶可夢除了靠"
+	line "等級成長進化，"
 
-	para "others use the"
-	line "effects of STONES."
+	para "有些還得藉助"
+	line "進化石的力量。"
 	done
 
 _OakRating07::
-	text "Have you gotten a"
-	line "fishing ROD? You"
-
-	para "can catch #MON"
-	line "by fishing."
+	text "拿到釣竿了嗎？"
+	line "用釣魚也能遇到"
+	cont "不少寶可夢喔。"
 	done
 
 _OakRating08::
-	text "Excellent! You"
-	line "seem to like col-"
-	cont "lecting things!"
+	text "太棒了！你似乎"
+	line "很喜歡收集呢！"
 	done
 
 _OakRating09::
-	text "Some #MON only"
-	line "appear during"
-
-	para "certain times of"
-	line "the day."
+	text "有些寶可夢只在"
+	line "特定的時段才會"
+	cont "出現喔。"
 	done
 
 _OakRating10::
-	text "Your #DEX is"
-	line "filling up. Keep"
-	cont "up the good work!"
+	text "圖鑑越來越豐富"
+	line "了，繼續加油！"
 	done
 
 _OakRating11::
-	text "I'm impressed."
-	line "You're evolving"
-
-	para "#MON, not just"
-	line "catching them."
+	text "真令人佩服。"
+	line "你不只收服，"
+	cont "還用心培育進化。"
 	done
 
 _OakRating12::
-	text "Have you met KURT?"
-	line "His custom BALLS"
-	cont "should help."
+	text "見過鋼鐵先生"
+	line "了嗎？他特製的"
+	cont "球應該能幫上忙。"
 	done
 
 _OakRating13::
-	text "Wow. You've found"
-	line "more #MON than"
-
-	para "the last #DEX"
-	line "research project."
+	text "哇！你發現的"
+	line "寶可夢比上次的"
+	cont "研究還多呢。"
 	done
 
 _OakRating14::
-	text "Are you trading"
-	line "your #MON?"
+	text "有跟朋友交換"
+	line "寶可夢嗎？"
 
-	para "It's tough to do"
-	line "this alone!"
+	para "只靠自己一個人"
+	line "是很難集齊的！"
 	done
 
 _OakRating15::
-	text "Wow! You've hit"
-	line "200! Your #DEX"
-	cont "is looking great!"
+	text "哇！突破200隻"
+	line "了！這份圖鑑"
+	cont "真是太精彩了！"
 	done
 
 _OakRating16::
-	text "You've found so"
-	line "many #MON!"
+	text "你找到了這麼多"
+	line "寶可夢！"
 
-	para "You've really"
-	line "helped my studies!"
+	para "真是幫了我的"
+	line "研究大忙！"
 	done
 
 _OakRating17::
-	text "Magnificent! You"
-	line "could become a"
-
-	para "#MON professor"
-	line "right now!"
+	text "太了不起了！"
+	line "你現在簡直能"
+	cont "當博士了！"
 	done
 
 _OakRating18::
-	text "Your #DEX is"
-	line "amazing! You're"
-
-	para "ready to turn"
-	line "professional!"
+	text "你的圖鑑太驚人"
+	line "了！已經夠格"
+	cont "當專家囉！"
 	done
 
 _OakRating19::
-	text "Whoa! A perfect"
-	line "#DEX! I've"
+	text "喔喔！完美的"
+	line "寶可夢圖鑑！"
 
-	para "dreamt about this!"
-	line "Congratulations!"
+	para "這是我一直以來的"
+	line "夢想！恭喜你！"
 	done
 
 _OakPCText4::
-	text "The link to PROF."
-	line "OAK's PC closed."
+	text "已中斷與大木"
+	line "博士電腦的連線。"
 	done
 
 _TrainerRankingExplanationText:: ; unreferenced

@@ -51,4 +51,5 @@ DEF NUM_MART_TYPES EQU const_value
 	const MART_SAFFRON_G1 ; round 1 (Yellow stock)
 	const MART_CINNABAR_G1 ; round 1 (Yellow stock)
 	const MART_INDIGO_G1 ; round 1 (Yellow stock)
+	const MART_CELADON_4F_G1 ; round 1 (Yellow stock)
 DEF NUM_MARTS EQU const_value

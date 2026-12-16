@@ -43,6 +43,7 @@ Marts:
 	dw MartSaffronG1
 	dw MartCinnabarG1
 	dw MartIndigoG1
+	dw MartCeladon4FG1
 	assert_table_length NUM_MARTS
 
 MartCherrygrove:
@@ -499,4 +500,13 @@ MartCinnabarG1: ; Pokemon Yellow Cinnabar Mart
 	db ESCAPE_ROPE
 	db FULL_HEAL
 	db REVIVE
+	db -1 ; end
+
+MartCeladon4FG1: ; Pokemon Yellow Celadon Dept. Store 4F (Wise Man Gifts)
+	db 5 ; # items
+	db POKE_DOLL
+	db FIRE_STONE
+	db THUNDERSTONE
+	db WATER_STONE
+	db LEAF_STONE
 	db -1 ; end

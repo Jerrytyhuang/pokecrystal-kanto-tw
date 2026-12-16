@@ -12,6 +12,13 @@ DaisyScript:
 	opentext
 	readvar VAR_HOUR
 	ifequal 15, .ThreePM
+	checkevent EVENT_KANTO_ERA_GSC_BIT
+	iftrue .GSC
+	writetext DaisyHelloEra1Text
+	waitbutton
+	closetext
+	end
+.GSC:
 	writetext DaisyHelloText
 	waitbutton
 	closetext
@@ -63,6 +70,15 @@ DaisyScript:
 	waitbutton
 	closetext
 	end
+
+DaisyHelloEra1Text:
+	text "奈奈美：寶可夢也"
+	line "是有生命的喔！"
+
+	para "如果牠們累了，"
+	line "就讓牠們好好"
+	cont "休息吧。"
+	done
 
 DaisyHelloText:
 	text "奈奈美：嗨！我弟"

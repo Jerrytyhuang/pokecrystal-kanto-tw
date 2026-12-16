@@ -11,6 +11,12 @@ CeladonDeptStore4F_MapScripts:
 CeladonDeptStore4FClerkScript:
 	faceplayer
 	opentext
+	checkevent EVENT_KANTO_ERA_GSC_BIT
+	iftrue .gsc
+	pokemart MARTTYPE_STANDARD, MART_CELADON_4F_G1
+	closetext
+	end
+.gsc
 	pokemart MARTTYPE_STANDARD, MART_CELADON_4F
 	closetext
 	end

@@ -2594,6 +2594,15 @@ PlayVictoryMusic:
 	ret
 
 IsKantoGymLeader:
+	ld a, [wOtherTrainerClass]
+	cp KOGA
+	jr nz, .not_koga_gym
+	ld a, [wOtherTrainerID]
+	cp KOGA1
+	jr z, .not_koga_gym
+	scf
+	ret
+.not_koga_gym
 	ld hl, KantoGymLeaders
 	jr IsGymLeaderCommon
 

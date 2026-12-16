@@ -188,7 +188,10 @@ Oak:
 	iffalse .NotChampion
 	checkevent EVENT_GOT_HM07_FROM_OAK_TW
 	iffalse OaksLabOakWaterfallScript
-	jumptext OaksLabOakGoToJohtoText
+	opentext
+	writetext OaksLabOakGoToJohtoText
+	promptbutton
+	sjump .Dex
 .NotChampion:
 	opentext
 	checkevent EVENT_DELIVERED_OAKS_PARCEL
@@ -247,6 +250,13 @@ Oak:
 	end
 
 .Dex:
+	writetext OaksLabOakCheckDexText
+	yesorno
+	iffalse .DeclinedDex
+	special ProfOaksPCBoot
+	closetext
+	end
+.DeclinedDex:
 	writetext OaksLabOakAfterDexText
 	waitbutton
 	closetext
@@ -522,6 +532,14 @@ OaksLabOakGoToJohtoText:
 
 	para "空木博士在"
 	line "若葉鎮等你喔！"
+	done
+
+OaksLabOakCheckDexText:
+	text "大木：對了，"
+	line "你的圖鑑進展"
+	cont "怎麼樣了？"
+
+	para "要讓我看看嗎？"
 	done
 
 OaksLabOakAfterDexText:

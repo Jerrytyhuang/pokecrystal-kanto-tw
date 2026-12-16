@@ -35,6 +35,15 @@ GetOTName:
 	jr z, .ok
 	cp RIVAL2
 	jr z, .ok
+	cp KOGA
+	jr nz, .not_koga_gym
+	ld a, [wOtherTrainerID]
+	cp KOGA1
+	jr z, .not_koga_gym
+	ld hl, KantoTW_GymLeaderName
+	jr .ok
+.not_koga_gym
+	ld a, c
 
 	ld [wCurSpecies], a
 	ld a, TRAINER_NAME
@@ -89,3 +98,6 @@ KantoTW_RivalNameDE:
 
 KantoTW_SilverName:
 	db "阿銀@"
+
+KantoTW_GymLeaderName:
+	db "道館館主@"
