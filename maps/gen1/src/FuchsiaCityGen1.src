@@ -5,6 +5,11 @@ FuchsiaCityGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, FuchsiaCityG1FlypointCallback
+
+FuchsiaCityG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_FUCHSIA
+	endcallback
 
 NPC FuchsiaCityG1Youngster1Script: 你玩過狩獵遊戲/了嗎？有些寶可夢/只能在那裡抓到。
 NPC FuchsiaCityG1GamblerScript: 狩獵地帶的入口/前面有個動物園。|後面就是抓寶可夢/的狩獵遊戲。

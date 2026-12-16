@@ -5,7 +5,12 @@ SaffronCityGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, SaffronCityG1FlypointCallback
 	callback MAPCALLBACK_OBJECTS, SaffronCityG1ObjectsCallback
+
+SaffronCityG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_SAFFRON
+	endcallback
 
 NPC SaffronCityG1Rocket1Script: 你想幹嘛？/滾開啦！
 NPC SaffronCityG1Rocket2Script: 老大說他要/佔領這座城市！

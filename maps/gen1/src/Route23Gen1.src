@@ -9,6 +9,7 @@ Route23Gen1_MapScripts:
 	callback MAPCALLBACK_NEWMAP, Route23G1ResetBouldersCallback
 
 Route23G1ResetBouldersCallback: ; Yellow: leaving Victory Road resets the 2F/3F switch puzzles
+	setflag ENGINE_FLYPOINT_INDIGO_PLATEAU
 	; Kanto TW round 2: the south gate is Crystal's four-way gate after Oak's HM07
 	checkevent EVENT_GOT_HM07_FROM_OAK_TW
 	iffalse .gen1_gate

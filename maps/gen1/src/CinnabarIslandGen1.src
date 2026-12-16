@@ -5,6 +5,11 @@ CinnabarIslandGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, CinnabarIslandG1FlypointCallback
+
+CinnabarIslandG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_CINNABAR
+	endcallback
 
 NPC CinnabarIslandG1GirlScript: 紅蓮道館的夏伯/是個怪人，/在這裡住了/好幾十年了。
 NPC CinnabarIslandG1GamblerScript: 科學家們在那棟/燒毀的建築裡/做實驗。

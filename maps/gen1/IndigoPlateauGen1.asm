@@ -6,6 +6,11 @@ IndigoPlateauGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, IndigoPlateauG1FlypointCallback
+
+IndigoPlateauG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_INDIGO_PLATEAU
+	endcallback
 
 IndigoPlateauGen1_MapEvents:
 	db 0, 0 ; filler

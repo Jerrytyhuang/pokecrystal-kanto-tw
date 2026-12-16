@@ -6,6 +6,11 @@ CinnabarIslandGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, CinnabarIslandG1FlypointCallback
+
+CinnabarIslandG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_CINNABAR
+	endcallback
 
 CinnabarIslandG1GirlScript:
 	jumptextfaceplayer CinnabarIslandG1GirlScriptText

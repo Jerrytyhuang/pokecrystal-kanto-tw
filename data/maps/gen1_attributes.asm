@@ -39,7 +39,7 @@ DEF Route4Era1_Blocks EQUS "Route4_Blocks"
 ; Vanilla blocks/scripts/events, but connected to the Gen 1 neighbours.
 	map_attributes PalletTownEra1, PALLET_TOWN_ERA1, $0f
 	connection north, Route1Gen1, ROUTE_1_GEN1, -1
-	connection south, Route21Gen1, ROUTE_21_GEN1, -1
+	connection south, Route21Gen1, ROUTE_21_GEN1, 0
 
 	map_attributes Route22Era1, ROUTE_22_ERA1, $2c
 	connection east, ViridianCityGen1, VIRIDIAN_CITY_GEN1, -4
@@ -392,7 +392,7 @@ DEF SafariZoneSecretHouseGen1_Blocks EQUS "BillsOlderSistersHouse_Blocks"
 	map_attributes SilphCoElevatorGen1, SILPH_CO_ELEVATOR_G1, $00
 
 	map_attributes Route21Gen1, ROUTE_21_GEN1, $43
-	connection north, PalletTownEra1, PALLET_TOWN_ERA1, 1
+	connection north, PalletTownEra1, PALLET_TOWN_ERA1, 0
 	connection south, CinnabarIslandGen1, CINNABAR_ISLAND_GEN1, 0
 
 	map_attributes CinnabarIslandGen1, CINNABAR_ISLAND_GEN1, $43

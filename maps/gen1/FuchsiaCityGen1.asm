@@ -6,6 +6,11 @@ FuchsiaCityGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, FuchsiaCityG1FlypointCallback
+
+FuchsiaCityG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_FUCHSIA
+	endcallback
 
 FuchsiaCityG1Youngster1Script:
 	jumptextfaceplayer FuchsiaCityG1Youngster1ScriptText

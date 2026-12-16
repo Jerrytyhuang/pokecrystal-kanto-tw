@@ -6,7 +6,12 @@ SaffronCityGen1_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+	callback MAPCALLBACK_NEWMAP, SaffronCityG1FlypointCallback
 	callback MAPCALLBACK_OBJECTS, SaffronCityG1ObjectsCallback
+
+SaffronCityG1FlypointCallback:
+	setflag ENGINE_FLYPOINT_SAFFRON
+	endcallback
 
 SaffronCityG1Rocket1Script:
 	jumptextfaceplayer SaffronCityG1Rocket1ScriptText

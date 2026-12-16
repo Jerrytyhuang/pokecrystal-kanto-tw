@@ -3247,6 +3247,15 @@ TW_PlaceStringSq::
 	jp PlaceString
 .squeeze
 	pop hl ; drop saved start, keep de = start
+	ld a, [wTWScanUse]
+	push af
+	and a
+	jr nz, .sq_scan_ok
+	xor a
+	ld [wTWScanOK], a
+	inc a
+	ld [wTWScanUse], a
+.sq_scan_ok
 	add sp, -TW_GLYPH_SIZE
 	ld c, b ; c = glyph count
 .pair
@@ -3351,6 +3360,8 @@ TW_PlaceStringSq::
 	call TW_TryPlaceCJK
 .end
 	add sp, TW_GLYPH_SIZE
+	pop af
+	ld [wTWScanUse], a
 	ld a, [wTWDestHL]
 	ld c, a
 	ld a, [wTWDestHL + 1]

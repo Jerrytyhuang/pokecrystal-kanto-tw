@@ -26,10 +26,12 @@ TW_CheckCJK::
 	xor a
 	ld [wTWHandled], a
 	push de
+	ld a, [wTWScanUse]
+	push af
 	ld a, 1
 	ld [wTWScanUse], a
 	farcall TW_TryPlaceCJK
-	xor a
+	pop af
 	ld [wTWScanUse], a
 	pop de
 	ld a, [wTWDestHL]
