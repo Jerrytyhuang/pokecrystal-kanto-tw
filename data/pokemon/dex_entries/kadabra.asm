@@ -1,10 +1,10 @@
-	db "PSI@" ; species name
+	db "念力@" ; species name
 	dw 13, 565 ; height (dm), weight (hg)
 
-	db   "When it closes its"
-	next "eyes, twice as"
-	next "many alpha parti-"
+	db   "只要牠把眼睛閉上，"
+	next "從身體表面釋放出"
+	next "來的阿爾法粒子"
 
-	page "cles come out of"
-	next "the surface of its"
-	next "body.@"
+	page "數量就會一口氣"
+	next "暴增為平常的"
+	next "整整兩倍之多。@"

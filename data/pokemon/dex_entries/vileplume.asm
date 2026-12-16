@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
+	db "花@" ; species name
 	dw 12, 186 ; height (dm), weight (hg)
 
-	db   "By shaking its big"
-	next "petals, it scat-"
-	next "ters toxic pollen"
+	db   "透過用力搖晃頭上"
+	next "巨大的花瓣，"
+	next "會將劇毒的花粉"
 
-	page "into the air,"
-	next "turning the air"
-	next "yellow.@"
+	page "大量散播到空中，"
+	next "把周遭的空氣都"
+	next "染成一片黃色。@"

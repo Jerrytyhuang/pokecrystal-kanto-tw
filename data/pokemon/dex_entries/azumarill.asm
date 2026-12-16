@@ -1,10 +1,10 @@
-	db "AQUARABBIT@" ; species name
+	db "水兔@" ; species name
 	dw 8, 285 ; height (dm), weight (hg)
 
-	db   "The bubble-like"
-	next "pattern on its"
-	next "stomach helps it"
+	db   "肚子上像泡泡一樣"
+	next "的圓形花紋，"
+	next "能幫助牠在水中"
 
-	page "camouflage itself"
-	next "when it's in the"
-	next "water.@"
+	page "活動時隱藏身形，"
+	next "藉此巧妙地"
+	next "融入周遭環境。@"

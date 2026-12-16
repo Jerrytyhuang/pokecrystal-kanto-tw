@@ -1,10 +1,10 @@
-	db "DIVING@" ; species name
+	db "潛水@" ; species name
 	dw 52, 2160 ; height (dm), weight (hg)
 
-	db   "It has an incred-"
-	next "ible ability to"
-	next "calm raging sto-"
+	db   "擁有能夠平息狂暴"
+	next "風暴的驚人力量。"
+	next "據說每當暴風雨"
 
-	page "rms. It is said"
-	next "that LUGIA appears"
-	next "when storms start.@"
+	page "即將來襲之際，"
+	next "洛奇亞的身影就會"
+	next "隨之現身。@"

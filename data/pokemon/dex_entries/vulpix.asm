@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
+	db "狐狸@" ; species name
 	dw 6, 99 ; height (dm), weight (hg)
 
-	db   "As its body grows"
-	next "larger, its six"
-	next "warm tails become"
+	db   "隨著身體一天天"
+	next "長大，牠那六條"
+	next "溫暖的尾巴也會"
 
-	page "more beautiful,"
-	next "with a more luxur-"
-	next "ious coat of fur.@"
+	page "變得越來越美麗，"
+	next "長出更加柔順華麗"
+	next "的毛髮。@"

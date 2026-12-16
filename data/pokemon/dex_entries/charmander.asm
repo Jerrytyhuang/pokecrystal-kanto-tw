@@ -1,10 +1,10 @@
-	db "LIZARD@" ; species name
+	db "蜥蜴@" ; species name
 	dw 6, 85 ; height (dm), weight (hg)
 
-	db   "If it's healthy,"
-	next "the flame on the"
-	next "tip of its tail"
+	db   "只要牠身體健康，"
+	next "就算尾巴稍微沾濕，"
+	next "尾巴尖端燃燒著的"
 
-	page "will burn vigor-"
-	next "ously, even if it"
-	next "gets a bit wet.@"
+	page "火焰依然會劇烈地"
+	next "熊熊燃燒，"
+	next "不會輕易熄滅。@"

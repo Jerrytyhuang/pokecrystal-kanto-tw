@@ -1,10 +1,10 @@
-	db "VIRTUAL@" ; species name
+	db "虛擬@" ; species name
 	dw 8, 365 ; height (dm), weight (hg)
 
-	db   "An artificial"
-	next "#MON created"
-	next "due to extensive"
+	db   "經過漫長的研究後"
+	next "被製造出來的人工"
+	next "寶可夢。"
 
-	page "research, it can"
-	next "perform only what"
-	next "is in its program.@"
+	page "因此牠只能夠執行"
+	next "已經寫入程式裡面"
+	next "的各種預設動作。@"

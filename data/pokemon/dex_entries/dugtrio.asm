@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
+	db "鼴鼠@" ; species name
 	dw 7, 333 ; height (dm), weight (hg)
 
-	db   "These DIGLETT"
-	next "triplets dig over"
-	next "60 miles below sea"
+	db   "這三胞胎地鼠能"
+	next "挖掘到海平面以下"
+	next "超過一百公里的"
 
-	page "level. No one"
-	next "knows what it's"
-	next "like underground.@"
+	page "極深地底。"
+	next "地底深處究竟是什麼"
+	next "樣子卻無人知曉。@"

@@ -1,10 +1,10 @@
-	db "HAIRY BUG@" ; species name
+	db "毛蟲@" ; species name
 	dw 3, 32 ; height (dm), weight (hg)
 
-	db   "The barb on top of"
-	next "its head secretes"
-	next "a strong poison."
+	db   "頭頂上的尖刺會"
+	next "分泌出強烈的毒素。"
+	next "牠平時就是靠著"
 
-	page "It uses this toxic"
-	next "barb to protect"
-	next "itself.@"
+	page "這根劇毒的尖刺"
+	next "來威嚇敵人並保護"
+	next "自己的安全。@"

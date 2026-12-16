@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
+	db "鼠@" ; species name
 	dw 8, 300 ; height (dm), weight (hg)
 
-	db   "If its electric"
-	next "pouches run empty,"
-	next "it raises its tail"
+	db   "如果臉頰電囊裡的"
+	next "電力消耗殆盡了，"
+	next "就會把長長的尾巴"
 
-	page "to gather electri-"
-	next "city from the"
-	next "atmosphere.@"
+	page "高高豎起，藉此從"
+	next "大氣之中收集並"
+	next "補充新的電能。@"

@@ -1,10 +1,10 @@
-	db "KISS@" ; species name
+	db "親吻@" ; species name
 	dw 4, 60 ; height (dm), weight (hg)
 
-	db   "The sensitivity of"
-	next "its lips develops"
-	next "most quickly."
+	db   "嘴唇的敏銳觸覺"
+	next "發育得最為迅速。"
+	next "只要遇見沒見過的"
 
-	page "It uses them to"
-	next "try to identify"
-	next "unknown objects.@"
+	page "陌生東西，就會先"
+	next "用嘴唇輕輕去碰觸"
+	next "藉此辨認那是什麼。@"

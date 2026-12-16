@@ -1,10 +1,10 @@
-	db "POISON BEE@" ; species name
+	db "毒蜂@" ; species name
 	dw 10, 295 ; height (dm), weight (hg)
 
-	db   "It uses sharp,"
-	next "poisonous stings"
-	next "to defeat prey,"
+	db   "會用銳利的毒針"
+	next "刺擊並打倒獵物，"
+	next "接著再將獵物"
 
-	page "then takes the"
-	next "victim back to its"
-	next "nest for food.@"
+	page "帶回自己的巢穴裡"
+	next "當作糧食享用，"
+	next "性情相當兇猛。@"

@@ -1,10 +1,10 @@
-	db "FIVE STAR@" ; species name
+	db "五星@" ; species name
 	dw 10, 108 ; height (dm), weight (hg)
 
-	db   "It is timid and"
-	next "clusters together"
-	next "with others. The"
+	db   "個性十分膽小怯懦，"
+	next "總是喜歡和夥伴們"
+	next "聚在一起。"
 
-	page "fluid secreted by"
-	next "its feet indicates"
-	next "its location.@"
+	page "腳部所分泌出的"
+	next "特殊體液能夠標示"
+	next "出牠所在的位置。@"

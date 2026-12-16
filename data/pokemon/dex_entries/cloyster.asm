@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
+	db "雙殼貝@" ; species name
 	dw 15, 1325 ; height (dm), weight (hg)
 
-	db   "Even a missile"
-	next "can't break the"
-	next "spikes it uses to"
+	db   "用來刺穿對手的"
+	next "尖刺甚至連飛彈都"
+	next "無法擊碎，"
 
-	page "stab opponents."
-	next "They're even hard-"
-	next "er than its shell.@"
+	page "其堅硬程度就連"
+	next "牠自己的外殼"
+	next "都比不上。@"

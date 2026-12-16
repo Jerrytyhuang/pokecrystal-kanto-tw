@@ -1,10 +1,10 @@
-	db "HERMITCRAB@" ; species name
+	db "寄居蟹@" ; species name
 	dw 16, 785 ; height (dm), weight (hg)
 
-	db   "An attached"
-	next "SHELLDER won't let"
-	next "go because of the"
+	db   "緊緊咬在尾巴上的"
+	next "大舌貝因為貪戀"
+	next "從尾巴裡滲出來的"
 
-	page "tasty flavor that"
-	next "oozes out of its"
-	next "tail.@"
+	page "鮮美滋味，"
+	next "所以無論如何都"
+	next "絕對不肯鬆口放開。@"

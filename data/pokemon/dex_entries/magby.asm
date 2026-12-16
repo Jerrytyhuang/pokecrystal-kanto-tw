@@ -1,10 +1,10 @@
-	db "LIVE COAL@" ; species name
+	db "火種@" ; species name
 	dw 7, 214 ; height (dm), weight (hg)
 
-	db   "It naturally spits"
-	next "an 1100-degree"
-	next "flame. It is said"
+	db   "天生就能從口中"
+	next "吐出攝氏六百度的"
+	next "灼熱火焰。"
 
-	page "when many appear,"
-	next "it heralds a"
-	next "volcanic eruption.@"
+	page "據說當牠們大量"
+	next "出現時，就預告著"
+	next "火山即將噴發。@"

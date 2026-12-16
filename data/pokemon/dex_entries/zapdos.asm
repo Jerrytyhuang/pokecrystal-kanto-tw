@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
+	db "電擊@" ; species name
 	dw 16, 526 ; height (dm), weight (hg)
 
-	db   "Legendary bird"
-	next "#MON. They say"
-	next "lightning caused"
+	db   "傳說中的鳥寶可夢。"
+	next "據說牠拍動翅膀時"
+	next "所產生的強烈閃電"
 
-	page "by the flapping of"
-	next "its wings causes"
-	next "summer storms.@"
+	page "正是引發夏季"
+	next "狂風暴雨的真正"
+	next "元兇。@"

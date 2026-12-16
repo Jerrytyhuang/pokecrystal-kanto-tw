@@ -1,10 +1,10 @@
-	db "WORM@" ; species name
+	db "蟲寶寶@" ; species name
 	dw 3, 29 ; height (dm), weight (hg)
 
-	db   "It crawls into"
-	next "foliage where it"
-	next "camouflages itself"
+	db   "會爬進茂密的"
+	next "樹葉叢中，"
+	next "躲在與自己身體"
 
-	page "among leaves that"
-	next "are the same color"
-	next "as its body.@"
+	page "顏色相同的葉子裡"
+	next "進行偽裝，"
+	next "藉此躲避天敵。@"

@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
+	db "鳥@" ; species name
 	dw 15, 395 ; height (dm), weight (hg)
 
-	db   "Its outstanding"
-	next "vision allows it"
-	next "to spot splashing"
+	db   "極為優秀的視力"
+	next "讓牠即使在高於"
+	next "地面一千公尺的"
 
-	page "MAGIKARP, even"
-	next "while flying at"
-	next "3300 feet.@"
+	page "高空飛行，也能"
+	next "清楚看見水面上"
+	next "跳躍的鯉魚王。@"

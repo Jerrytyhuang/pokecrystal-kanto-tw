@@ -1,10 +1,10 @@
-	db "HANDSTAND@" ; species name
+	db "倒立@" ; species name
 	dw 14, 480 ; height (dm), weight (hg)
 
-	db   "After doing a"
-	next "handstand to"
-	next "throw off the"
+	db   "先用倒立的姿勢"
+	next "來擾亂對手的出招"
+	next "節奏與時機，"
 
-	page "opponent's timing,"
-	next "it presents its"
-	next "fancy kick moves.@"
+	page "接著再趁隙施展出"
+	next "華麗又令人眼花"
+	next "撩亂的踢擊招式。@"

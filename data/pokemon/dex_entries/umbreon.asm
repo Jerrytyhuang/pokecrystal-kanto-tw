@@ -1,10 +1,10 @@
-	db "MOONLIGHT@" ; species name
+	db "月光@" ; species name
 	dw 10, 270 ; height (dm), weight (hg)
 
-	db   "On the night of a"
-	next "full moon, or when"
-	next "it gets excited,"
+	db   "每當到了滿月夜晚"
+	next "或是情緒變得興奮"
+	next "激動的時候，"
 
-	page "the ring patterns"
-	next "on its body glow"
-	next "yellow.@"
+	page "身體表面的圓環"
+	next "花紋就會綻放出"
+	next "金黃色的光芒。@"

@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
+	db "甲殼@" ; species name
 	dw 13, 405 ; height (dm), weight (hg)
 
-	db   "It was able to"
-	next "swim quickly thro-"
-	next "ugh the water by"
+	db   "為了能在水中高速"
+	next "游泳前進，"
+	next "牠會將那對銳利得"
 
-	page "compactly folding"
-	next "up its razor-sharp"
-	next "sickles.@"
+	page "宛如剃刀般的鐮刀"
+	next "緊密地摺疊收起"
+	next "以減少水阻。@"

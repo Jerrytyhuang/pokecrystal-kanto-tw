@@ -1,10 +1,10 @@
-	db "TRANSPORT@" ; species name
+	db "乘載@" ; species name
 	dw 25, 2200 ; height (dm), weight (hg)
 
-	db   "This gentle"
-	next "#MON loves to"
-	next "give people rides"
+	db   "性情溫和善良的"
+	next "寶可夢，非常喜歡"
+	next "讓人們騎在背上，"
 
-	page "and provides a ve-"
-	next "ry comfortable way"
-	next "to get around.@"
+	page "能為旅人提供一段"
+	next "極為舒適愜意的"
+	next "渡海時光。@"

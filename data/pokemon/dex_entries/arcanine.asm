@@ -1,10 +1,10 @@
-	db "LEGENDARY@" ; species name
+	db "傳說@" ; species name
 	dw 19, 1550 ; height (dm), weight (hg)
 
-	db   "An ancient picture"
-	next "scroll shows that"
-	next "people were"
+	db   "在古老的繪卷中"
+	next "記載著，人們曾被"
+	next "牠在大草原上"
 
-	page "attracted to its"
-	next "movement as it ran"
-	next "through prairies.@"
+	page "奔馳時的英姿所"
+	next "深深吸引，"
+	next "自古便備受喜愛。@"

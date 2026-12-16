@@ -1,10 +1,10 @@
-	db "VOLCANO@" ; species name
+	db "火山@" ; species name
 	dw 17, 795 ; height (dm), weight (hg)
 
-	db   "When heat from its"
-	next "body causes the"
-	next "air around it to"
+	db   "當從牠體內散發出"
+	next "來的熾熱高溫讓"
+	next "周圍的空氣都開始"
 
-	page "shimmer, this is a"
-	next "sign that it is"
-	next "ready to battle.@"
+	page "扭曲搖晃起來時，"
+	next "就代表牠已經做好"
+	next "準備要全力戰鬥了。@"

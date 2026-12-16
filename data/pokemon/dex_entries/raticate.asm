@@ -1,10 +1,10 @@
-	db "RAT@" ; species name
+	db "鼠@" ; species name
 	dw 7, 185 ; height (dm), weight (hg)
 
-	db   "The webs on its"
-	next "hind legs enable"
-	next "it to cross"
+	db   "後腳上長著的蹼"
+	next "讓牠能夠輕鬆地"
+	next "游過寬闊的河川。"
 
-	page "rivers. It search-"
-	next "es wide areas for"
-	next "food.@"
+	page "為了尋找食物，"
+	next "牠會在大範圍的"
+	next "區域裡四處穿梭。@"

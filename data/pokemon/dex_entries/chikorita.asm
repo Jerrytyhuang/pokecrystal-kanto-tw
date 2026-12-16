@@ -1,10 +1,10 @@
-	db "LEAF@" ; species name
+	db "葉子@" ; species name
 	dw 9, 64 ; height (dm), weight (hg)
 
-	db   "It loves to bask"
-	next "in the sunlight."
-	next "It uses the leaf"
+	db   "非常喜歡曬太陽。"
+	next "會用頭上的葉子"
+	next "來感應周圍的溫度，"
 
-	page "on its head to"
-	next "seek out warm"
-	next "places.@"
+	page "並朝著溫暖的地方"
+	next "移動過去，"
+	next "享受日光浴。@"

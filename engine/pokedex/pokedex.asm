@@ -220,19 +220,6 @@ Pokedex_InitMainScreen:
 	xor a
 	ldh [hBGMapMode], a
 	call ClearSprites
-	xor a
-	hlcoord 0, 0, wAttrmap
-	ld bc, SCREEN_AREA
-	call ByteFill
-	farcall DrawPokedexListWindow
-	hlcoord 0, 17
-	ld de, String_START_SEARCH
-	call Pokedex_PlaceString
-	ld a, 7
-	ld [wDexListingHeight], a
-	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
-	call Pokedex_ResetBGMapMode
 	call Pokedex_DrawMainScreenBG
 	ld a, POKEDEX_SCX
 	ldh [hSCX], a
@@ -254,6 +241,10 @@ Pokedex_InitMainScreen:
 	ld a, SCGB_POKEDEX
 	call Pokedex_GetSGBLayout
 	call Pokedex_UpdateCursorOAM
+	xor a
+	hlcoord 0, 0, wAttrmap
+	ld bc, SCREEN_AREA
+	call ByteFill
 	farcall DrawPokedexListWindow
 	hlcoord 0, 17
 	ld de, String_START_SEARCH
@@ -261,6 +252,8 @@ Pokedex_InitMainScreen:
 	ld a, 7
 	ld [wDexListingHeight], a
 	call Pokedex_PrintListing
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
+	call Pokedex_ResetBGMapMode
 	call Pokedex_IncrementDexPointer
 	ret
 
@@ -284,7 +277,7 @@ Pokedex_UpdateMainScreen:
 	xor a
 	ldh [hBGMapMode], a
 	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode3
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
 	call Pokedex_ResetBGMapMode
 	ret
 
@@ -331,6 +324,9 @@ Pokedex_InitDexEntryScreen:
 	ld [wPokedexStatus], a
 	xor a
 	ldh [hBGMapMode], a
+	ld a, $a7
+	ldh [hWX], a
+	farcall TW_DexUnpin
 	call ClearSprites
 	call Pokedex_LoadCurrentFootprint
 	call Pokedex_DrawDexEntryScreenBG
@@ -739,7 +735,7 @@ Pokedex_InitSearchResultsScreen:
 	ld a, 4
 	ld [wDexListingHeight], a
 	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode3
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
 	call Pokedex_ResetBGMapMode
 	call Pokedex_DrawSearchResultsScreenBG
 	ld a, POKEDEX_SCX
@@ -774,7 +770,7 @@ Pokedex_UpdateSearchResultsScreen:
 	xor a
 	ldh [hBGMapMode], a
 	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode3
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
 	call Pokedex_ResetBGMapMode
 	ret
 

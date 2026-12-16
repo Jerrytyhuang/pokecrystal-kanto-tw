@@ -1,10 +1,10 @@
-	db "LAVA@" ; species name
+	db "熔岩@" ; species name
 	dw 8, 550 ; height (dm), weight (hg)
 
-	db   "Its body is as hot"
-	next "as lava and is"
-	next "always billowing."
+	db   "身體像熔岩一樣"
+	next "滾燙，並且總是"
+	next "冒著滾滾熱氣。"
 
-	page "Flames will"
-	next "occasionally burst"
-	next "from its shell.@"
+	page "有時候背上的殼裡"
+	next "甚至會突然噴出"
+	next "熾熱的火焰。@"

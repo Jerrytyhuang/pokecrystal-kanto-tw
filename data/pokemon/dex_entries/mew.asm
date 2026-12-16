@@ -1,10 +1,10 @@
-	db "NEW SPECIE@" ; species name
+	db "新種@" ; species name
 	dw 4, 40 ; height (dm), weight (hg)
 
-	db   "Because it can"
-	next "learn any move,"
-	next "some people began"
+	db   "因為牠能夠學會"
+	next "世上所有的招式，"
+	next "所以有不少學者"
 
-	page "research to see if"
-	next "it is the ancestor"
-	next "of all #MON.@"
+	page "開始著手研究牠"
+	next "究竟是不是所有"
+	next "寶可夢的共同祖先。@"

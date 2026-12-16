@@ -1,10 +1,10 @@
-	db "LIGHT@" ; species name
+	db "燈@" ; species name
 	dw 14, 615 ; height (dm), weight (hg)
 
-	db   "When it gets dark,"
-	next "the light from its"
-	next "bright, shiny tail"
+	db   "當夜色漸深時，"
+	next "牠那明亮耀眼的"
+	next "尾巴所發出的光芒，"
 
-	page "can be seen from"
-	next "far away on the"
-	next "ocean's surface.@"
+	page "即使在遙遠的"
+	next "海面上也能清楚地"
+	next "從遠方看見。@"

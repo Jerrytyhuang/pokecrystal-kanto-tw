@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
+	db "火焰@" ; species name
 	dw 9, 250 ; height (dm), weight (hg)
 
-	db   "Once it has stored"
-	next "up enough heat,"
-	next "this #MON's"
+	db   "只要體內積蓄了"
+	next "足夠的熱量之後，"
+	next "這種寶可夢的體溫"
 
-	page "body temperature"
-	next "can reach up to"
-	next "1700 degrees.@"
+	page "最高甚至可以攀升"
+	next "到接近攝氏"
+	next "九百度的驚人高溫。@"
