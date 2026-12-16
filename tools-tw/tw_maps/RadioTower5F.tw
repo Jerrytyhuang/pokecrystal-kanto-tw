@@ -1,0 +1,16 @@
+FakeDirectorTextBefore1 = 你、你！你是來救我的嗎？
+FakeDirectorTextBefore2 = 你是這麼以為的嗎？|錯了！我是冒牌貨！|我假扮成真正的局長，就是為了準備佔領行動。|想知道我們把真正的局長藏在哪裡嗎？|好啊，我可以告訴你，只要你打贏我！
+FakeDirectorWinText = 好、好吧，我告訴你他在哪裡。
+FakeDirectorTextAfter = 我們把真正的局長關在地下倉庫裡了。|就在地下通道的最深處。|不過我懷疑你到不到得了那裡就是了。
+Executivef1SeenText = 還記得我在卡吉鎮基地的樣子嗎？|那時候我輸了，但這次絕對不會！
+Executivef1BeatenText = 怎麼會這樣！|我明明這麼拚命戰鬥，還是輸了……
+Executivef1AfterBattleText = 你叫<PLAYER>對吧？|像你這種小鬼是不會懂火箭隊的偉大之處的。|真是可惜，我還滿欣賞你的實力的。
+RadioTower5FRocketBossBeforeText = 喔？你居然能一路闖到這裡？|看來你真是個了不起的訓練家。|我們打算佔領這座廣播電台，向全國宣告我們的復活。|這麼一來，正在獨自修行的坂木老大就會回來了。|我們要奪回昔日榮耀。|絕不允許任何人妨礙我們的計畫！
+RadioTower5FRocketBossWinText = 不……坂木老大，請原諒我！
+RadioTower5FRocketBossAfterText = 怎麼會變成這樣……|我們的夢想化為泡影了。|看來我還是難當大任啊。|就像當初坂木老大做的一樣，我今天就在這裡解散火箭隊。|永別了。
+RadioTower5FDirectorThankYouText = 局長：<PLAY_G>，謝謝你！|你勇敢的行動拯救了全國的寶可夢！|雖然不是什麼貴重的東西，請收下這個吧。
+RadioTower5FDirectorDescribeClearBellText = 以前滿金市這裡也曾經有一座塔。|不過因為老舊搖晃，我們才拆掉改建成廣播塔。|施工的時候我們從地底挖出了那個鈴鐺。|聽說過去滿金市裡住著各式各樣的寶可夢。|說不定……|那個鈴鐺和圓朱市的鈴鐺塔有什麼關聯……|啊！|說到這個……|我剛才偷聽到火箭隊在竊竊私語。|看樣子鈴鐺塔那邊似乎正在發生什麼事。|雖然我不清楚到底怎麼了，但你可以去看看。|好了，我該回局長室了。
+RadioTower5FDirectorText = 局長：你好，<PLAY_G>！|你知道嗎，我非常喜歡寶可夢。|我蓋這座廣播塔就是想傳達我對寶可夢的愛。|如果大家都能喜歡我們的節目就好了。
+BenText = 阿Ben：你有在聽我們的音樂嗎？
+RadioTower5FDirectorsOfficeSignText = 5樓 局長室
+RadioTower5FStudio1SignText = 5樓 第1攝影棚

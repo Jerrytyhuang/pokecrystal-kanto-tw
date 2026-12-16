@@ -344,370 +344,274 @@ RadioTower2FPlayerWalksToMicrophoneMovement:
 	step_end
 
 RadioTower2FSuperNerdText:
-	text "You can listen to"
-	line "the radio any-"
-	cont "where. Tune in!"
+	text "不管在哪裡都能收聽"
+	line "廣播喔，記得調頻來"
+	cont "聽！"
 	done
 
 RadioTower2FTeacherText:
-	text "Lullabies on the"
-	line "radio may make"
-	cont "#MON sleep."
+	text "廣播裡播放的搖籃曲"
+	line "說不定能讓寶可夢睡"
+	cont "著喔。"
 	done
 
 RadioTower2FTeacherText_Rockets:
-	text "Why would they"
-	line "want to take over"
-	cont "the RADIO TOWER?"
+	text "他們為什麼要佔領廣"
+	line "播塔呢？"
 	done
 
 RadioTowerJigglypuffText:
-	text "JIGGLYPUFF:"
-	line "Jiggly…"
+	text "胖丁：胖～丁……"
 	done
 
 RadioTower2FBlackBelt1Text:
-	text "Sorry. Authorized"
-	line "personnel only"
-	cont "beyond this point."
-
-	para "It wasn't that way"
-	line "before."
-
-	para "There's something"
-	line "wrong with the"
-	cont "DIRECTOR…"
+	text "抱歉，非相關人員禁"
+	line "止進入。"
+	para "以前明明不是這樣的"
+	line "，局長好像有點不對"
+	cont "勁……"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "Feel free to look"
-	line "around anywhere."
-
-	para "The DIRECTOR is"
-	line "nice again, just"
-	cont "as he was before."
+	text "請隨意參觀吧！"
+	para "局長又變回以前那樣"
+	line "親切了。"
 	done
 
 GruntM4SeenText:
-	text "Three years ago,"
-	line "TEAM ROCKET was"
-	cont "forced to disband."
-
-	para "But we're making a"
-	line "comeback here!"
+	text "三年前火箭隊被迫解"
+	line "散，但我們要在這裡"
+	cont "東山再起！"
 	done
 
 GruntM4BeatenText:
-	text "Gwah! Don't get"
-	line "cute!"
+	text "哇啊！別太囂張！"
 	done
 
 GruntM4AfterBattleText:
-	text "We won't let you"
-	line "ruin our plans"
-	cont "for our comeback!"
+	text "我們絕不允許你破壞"
+	line "我們的復活計畫！"
 	done
 
 GruntM5SeenText:
-	text "We're TEAM ROCKET,"
-	line "the exploiters of"
-	cont "#MON!"
-
-	para "We love being"
-	line "evil! Scared?"
+	text "我們是剝削寶可夢的"
+	line "火箭隊！"
+	para "做壞事超爽的！怕了"
+	line "嗎？"
 	done
 
 GruntM5BeatenText:
-	text "You think you're a"
-	line "hero?"
+	text "你以為自己是正義使"
+	line "者嗎？"
 	done
 
 GruntM5AfterBattleText:
-	text "We're not always"
-	line "evil. We just do"
-	cont "whatever we like."
+	text "我們也不是整天都在"
+	line "做壞事啦，只是想幹"
+	cont "嘛就幹嘛而已。"
 	done
 
 GruntM6SeenText:
-	text "Hey, hey! Keep out"
-	line "of our way!"
+	text "喂喂！別擋路！"
 	done
 
 GruntM6BeatenText:
-	text "Arggh. I give up."
+	text "唔啊，我投降。"
 	done
 
 GruntM6AfterBattleText:
-	text "Our EXECUTIVES are"
-	line "trying to take"
-	cont "this place over."
-
-	para "They have some big"
-	line "plan. I wonder"
-	cont "what that is?"
+	text "我們的幹部正在佔領"
+	line "這裡。"
+	para "他們有個大計畫，不"
+	line "知道是什麼呢？"
 	done
 
 GruntF2SeenText:
-	text "Hahaha!"
-
-	para "How boring."
-	line "It was far too"
-
-	para "easy to take over"
-	line "this place!"
-
-	para "Come on, keep me"
-	line "amused!"
+	text "哈哈哈！"
+	para "真無聊，佔領這裡也"
+	line "太輕鬆了吧！"
+	para "來吧，陪我解解悶！"
 	done
 
 GruntF2BeatenText:
-	text "Wh-who are you?"
+	text "你、你是誰啊？"
 	done
 
 GruntF2AfterBattleText:
-	text "You beat me, and"
-	line "I won't forget it!"
+	text "你竟敢打贏我，我不"
+	line "會忘記這筆帳的！"
 	done
 
 RadioTower2FBuenaShowIntroductionText:
-	text "BUENA: Hi! I'm"
-	line "BUENA!"
-
-	para "Do you know about"
-	line "a radio program"
-	cont "called PASSWORD?"
-
-	para "If you can tell me"
-	line "the password from"
-
-	para "the program, you"
-	line "will earn points."
-
-	para "Save up those"
-	line "points and trade"
-
-	para "them to that sweet"
-	line "young lady over"
-
-	para "there for some"
-	line "choice prizes!"
-
-	para "Here you go!"
-
-	para "It's your very own"
-	line "point card!"
+	text "葵：嗨！我是葵！"
+	para "你知道「暗號」這個廣"
+	line "播節目嗎？"
+	para "只要你能告訴我節目"
+	line "裡說的暗號，就能獲"
+	cont "得點數。"
+	para "存下點數就可以跟那"
+	line "邊那位親切的小姐兌"
+	cont "換精選獎品喔！"
+	para "給，這是專屬於你的"
+	line "點數卡！"
 	done
 
 RadioTower2FBuenaTuneInToMyShowText:
-	text "BUENA: Tune in to"
-	line "my PASSWORD SHOW!"
+	text "葵：記得收聽我的「"
+	line "暗號秀」喔！"
 	done
 
 RadioTower2FBuenaDoYouKnowPasswordText:
-	text "BUENA: Hi!"
-	line "Did you tune in to"
-	cont "my radio show?"
-
-	para "Do you remember"
-	line "today's password?"
+	text "葵：嗨！你有收聽我"
+	line "的廣播節目嗎？"
+	para "記得今天的暗號嗎？"
 	done
 
 RadioTower2FBuenaJoinTheShowText:
-	text "BUENA: Oh, wow!"
-	line "Thank you!"
-
-	para "What was your name"
-	line "again?"
-
-	para "…<PLAY_G>, OK!"
-
-	para "Come on, <PLAY_G>."
-	line "Join the show."
+	text "葵：喔哇！謝謝你！"
+	para "請問你叫什麼名字？"
+	para "……<PLAY_G>，OK！"
+	para "來吧，<PLAY_G>，一"
+	line "起參加節目！"
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
-	text "BUENA: Everyone"
-	line "ready?"
-
-	para "I want to hear you"
-	line "shout out today's"
-
-	para "password for"
-	line "<PLAY_G>!"
+	text "葵：大家都準備好了"
+	line "嗎？"
+	para "我要聽大家一起為"
+	line "<PLAY_G>大聲喊出今"
+	cont "天的暗號！"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
-	text "BUENA: Come back"
-	line "after you listen"
-
-	para "to my show, OK?"
-	line "Catch ya later!"
+	text "葵：聽完我的節目再"
+	line "回來喔，OK？待會見"
+	cont "！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
-	text "BUENA: Sorry…"
-
-	para "You get just one"
-	line "chance each day."
-
-	para "Come back tomorrow"
-	line "for another try!"
+	text "葵：抱歉……"
+	para "每天只有一次機會喔"
+	line "。"
+	para "明天再來挑戰吧！"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
-	text "BUENA: YIPPEE!"
-	line "That's right!"
-
-	para "You did tune in!"
-	line "I'm so happy!"
-
-	para "You earned one"
-	line "point! Congrats!"
+	text "葵：耶！答對了！"
+	para "你真的有在聽呢！我"
+	line "好開心！"
+	para "獲得1點！恭喜你！"
 	done
 
 RadioTower2FBuenaDidYouForgetText:
-	text "BUENA: Aww…"
-	line "That's not it…"
-
-	para "Did you forget the"
-	line "password?"
+	text "葵：哎呀……不是這個"
+	line "耶……"
+	para "你忘記暗號了嗎？"
 	done
 
 RadioTower2FBuenaThanksForComingText:
-	text "BUENA: Yup! Our"
-	line "contestant was"
-
-	para "<PLAY_G>."
-	line "Thanks for coming!"
-
-	para "I hope all you"
-	line "listeners will"
-
-	para "come too!"
-	line "I'll be waiting!"
+	text "葵：沒錯！今天的來"
+	line "賓是<PLAY_G>，謝謝"
+	cont "你的參與！"
+	para "希望各位聽眾朋友也"
+	line "一起來玩喔！我等你"
+	cont "們！"
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "BUENA: Huh?"
-	line "Today's password?"
-
-	para "HELP, of course!"
+	text "葵：咦？今天的暗號"
+	line "？"
+	para "當然是「救命」啊！"
 	done
 
 RadioTower2FBuenaCardIsFullText:
-	text "BUENA: Your BLUE"
-	line "CARD's full."
-
-	para "Trade it in for a"
-	line "fabulous prize!"
+	text "葵：你的藍卡點數已"
+	line "經集滿了！"
+	para "快去兌換超棒的獎品"
+	line "吧！"
 	done
 
 RadioTower2FBuenaTuneInAfterSixText:
-	text "BUENA: Tune in to"
-	line "PASSWORD every"
-
-	para "night from six to"
-	line "midnight!"
-
-	para "Tune in, then drop"
-	line "in for a visit!"
+	text "葵：每晚六點到十二"
+	line "點記得收聽「暗號」喔"
+	cont "！"
+	para "聽完節目就順道來找"
+	line "我玩吧！"
 	done
 
 RadioTower2FBuenaNoBlueCardText:
-	text "BUENA: Oh? You"
-	line "forgot to bring"
-	cont "your BLUE CARD?"
-
-	para "I can't give you"
-	line "points if you"
-	cont "don't have it."
+	text "葵：咦？你忘了帶藍"
+	line "卡嗎？"
+	para "沒有藍卡的話我沒辦"
+	line "法給你點數喔。"
 	done
 
 RadioTower2FBuenaOfferPhoneNumberText:
-	text "BUENA: Oh! Your"
-	line "BLUE CARD reached"
-
-	para "{d:BLUE_CARD_POINT_CAP} points today!"
-	line "That's so wild!"
-
-	para "Hmm… There isn't a"
-	line "prize for hitting"
-	cont "{d:BLUE_CARD_POINT_CAP} points, but…"
-
-	para "You came by so"
-	line "often, <PLAY_G>."
-
-	para "I'll make you a"
-	line "special deal!"
-
-	para "How would you like"
-	line "my phone number?"
+	text "葵：喔！你的藍卡今"
+	line "天集滿30點了耶！太"
+	cont "厲害了吧！"
+	para "嗯……雖然集滿30點沒"
+	line "有特別獎品，不過……"
+	para "<PLAY_G>你這麼常來"
+	line "找我，我就給你一個"
+	cont "特別優惠吧！"
+	para "要不要交換我的電話"
+	line "號碼？"
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
-	text "BUENA: <PLAY_G>,"
-	line "do you want to"
-
-	para "register my phone"
-	line "number?"
+	text "葵：<PLAY_G>，你要"
+	line "登錄我的電話號碼嗎"
+	cont "？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
-	text "<PLAYER> registered"
-	line "BUENA's number."
+	text "<PLAYER>登錄了葵的"
+	line "電話號碼！"
 	done
 
 RadioTower2FBuenaCallMeText:
-	text "BUENA: I look"
-	line "forward to hearing"
-	cont "from you!"
+	text "葵：我很期待你的來"
+	line "電喔！"
 	done
 
 RadioTower2FBuenaSadRejectedText:
-	text "BUENA: Aww… It's a"
-	line "special prize…"
+	text "葵：哎呀……這可是特"
+	line "別獎品耶……"
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "BUENA: <PLAY_G>,"
-	line "your phone list"
-
-	para "has no room left"
-	line "for me…"
+	text "葵：<PLAY_G>，你的"
+	line "電話簿已經沒有位子"
+	cont "留給我了……"
 	done
 
 RadioTower2FBuenaReceptionistPointsForPrizesText:
-	text "You can cash in"
-	line "your saved points"
-
-	para "for a lovely prize"
-	line "of your choice!"
+	text "你可以用存下來的點"
+	line "數兌換你喜歡的可愛"
+	cont "獎品喔！"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
-	text "You can't trade in"
-	line "points without"
-	cont "your BLUE CARD."
-
-	para "Don't forget your"
-	line "BLUE CARD!"
+	text "沒有藍卡就沒辦法兌"
+	line "換點數喔，別忘了帶"
+	cont "藍卡！"
 	done
 
 RadioTower2FSalesSignText:
-	text "2F SALES"
+	text "2樓 販售部"
 	done
 
 RadioTower2FOaksPKMNTalkSignText:
-	text "PROF.OAK'S #MON"
-	line "TALK"
-
-	para "The Hottest Show"
-	line "on the Air!"
+	text "大木博士的寶可夢講"
+	line "座"
+	para "廣播界最熱門的節目"
+	line "！"
 	done
 
 RadioTower2FPokemonRadioSignText:
-	text "Anywhere, Anytime"
-	line "#MON Radio"
+	text "隨時隨地，寶可夢廣"
+	line "播"
 	done
 
 RadioTower2F_MapEvents:

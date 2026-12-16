@@ -282,266 +282,211 @@ GoldenrodCityMoveTutorWalkAroundPlayerThenEnterGameCornerMovement:
 	step_end
 
 GoldenrodCityPokefanMText:
-	text "They built the new"
-	line "RADIO TOWER to"
-
-	para "replace the old,"
-	line "creaky one."
+	text "他們拆掉了老舊的廣"
+	line "播塔，蓋了一座全新"
+	cont "的。"
 	done
 
 GoldenrodCityYoungster1Text:
-	text "I know there's a"
-	line "new BIKE SHOP, but"
-
-	para "I can't find it"
-	line "anywhere."
+	text "我聽說這裡開了一家"
+	line "新的自行車店，可是"
+	cont "我怎麼找都找不到。"
 	done
 
 GoldenrodCityCooltrainerF1Text:
-	text "Is that man in"
-	line "black dressed up"
-
-	para "like a TEAM ROCKET"
-	line "member? How silly!"
+	text "那個穿黑衣服的傢伙"
+	line "，是在cosplay火箭"
+	cont "隊嗎？真滑稽！"
 	done
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
-	text "Was that man in"
-	line "black really part"
-
-	para "of TEAM ROCKET? I"
-	line "can't believe it!"
+	text "那個穿黑衣服的人真"
+	line "的是火箭隊成員？真"
+	cont "不敢相信！"
 	done
 
 GoldenrodCityCooltrainerF2Text:
-	text "The RADIO TOWER in"
-	line "GOLDENROD CITY is"
-	cont "a landmark."
-
-	para "They're running a"
-	line "promotional cam- "
-	cont "paign right now."
-
-	para "They'll modify"
-	line "your #GEAR,"
-
-	para "so it can also"
-	line "serve as a radio."
+	text "滿金市的廣播塔是這"
+	line "裡的地標。"
+	para "他們現在正在舉辦宣"
+	line "傳活動。"
+	para "只要帶寶可裝置過去"
+	line "，他們就會幫你加裝"
+	cont "廣播功能喔！"
 	done
 
 GoldenrodCityCooltrainerF2Text_GotRadioCard:
-	text "Oh, your #GEAR"
-	line "works as a radio!"
+	text "喔！你的寶可裝置已"
+	line "經有廣播功能了呢！"
 	done
 
 GoldenrodCityYoungster2Text:
-	text "E-he-he-he…"
-
-	para "I got in trouble"
-	line "for playing in the"
-
-	para "basement of the"
-	line "DEPT.STORE."
+	text "嘿嘿嘿……"
+	para "我剛剛跑到百貨公司"
+	line "的地下室去玩，結果"
+	cont "被罵了。"
 	done
 
 GoldenrodCityLassText:
-	text "The man at that"
-	line "house rates your"
-	cont "#MON names."
-
-	para "He can even rename"
-	line "your #MON."
+	text "那棟房子裡的大叔可"
+	line "以幫忙鑑定寶可夢的"
+	cont "名字，甚至還能幫你"
+	cont "改名喔。"
 	done
 
 GoldenrodCityGrampsText:
-	text "Whew! This is one"
-	line "big town. I don't"
-
-	para "know where any-"
-	line "thing is."
+	text "呼……這座城市真是大"
+	line "啊，我都分不清哪裡"
+	cont "是哪裡了。"
 	done
 
 GoldenrodCityRocketScoutText1:
-	text "So this is the"
-	line "RADIO TOWER…"
+	text "這裡就是廣播塔啊……"
 	done
 
 GoldenrodCityRocketScoutText2:
-	text "What do you want,"
-	line "you pest? Scram!"
+	text "小鬼，你在看什麼？"
+	line "快滾！"
 	done
 
 GoldenrodCityRocket1Text:
-	text "Stay out of the"
-	line "way! Beat it!"
+	text "別擋路！滾開！"
 	done
 
 GoldenrodCityRocket2Text:
-	text "Take over the"
-	line "RADIO TOWER…"
-
-	para "What? It's none of"
-	line "your business!"
+	text "佔領廣播塔……"
+	para "什麼？這不關你的事"
+	line "！"
 	done
 
 GoldenrodCityRocket3Text:
-	text "#MON? They're"
-	line "nothing more than"
-
-	para "tools for making"
-	line "money!"
+	text "寶可夢？那不過是用"
+	line "來賺錢的工具罷了！"
 	done
 
 GoldenrodCityRocket4Text:
-	text "Our dream will"
-	line "soon come true…"
-
-	para "It was such a long"
-	line "struggle…"
+	text "我們的夢想很快就要"
+	line "實現了……"
+	para "這一路真是漫長的奮"
+	line "戰啊……"
 	done
 
 GoldenrodCityRocket5Text:
-	text "Hey, brat! You"
-	line "don't belong here!"
-	cont "Get lost!"
+	text "喂，小鬼！這裡不是"
+	line "你該來的地方！滾吧"
+	cont "！"
 	done
 
 GoldenrodCityRocket6Text:
-	text "Come taste the"
-	line "true terror of"
-	cont "TEAM ROCKET!"
+	text "來見識一下火箭隊真"
+	line "正的恐怖吧！"
 	done
 
 GoldenrodCityStationSignText:
-	text "GOLDENROD CITY"
-	line "STATION"
+	text "滿金市車站"
 	done
 
 GoldenrodCityRadioTowerSignText:
-	text "GOLDENROD CITY"
-	line "RADIO TOWER"
+	text "滿金市廣播塔"
 	done
 
 GoldenrodDeptStoreSignText:
-	text "Full Selection of"
-	line "#MON Goods!"
-
-	para "GOLDENROD CITY"
-	line "DEPT.STORE"
+	text "寶可夢商品應有盡有"
+	line "！"
+	para "滿金百貨公司"
 	done
 
 GoldenrodGymSignText:
-	text "GOLDENROD CITY"
-	line "#MON GYM"
-	cont "LEADER: WHITNEY"
-
-	para "The Incredibly"
-	line "Pretty Girl!"
+	text "滿金市寶可夢道館"
+	para "館主：小茜"
+	para "超絕可愛的美少女！"
 	done
 
 GoldenrodCitySignText:
-	text "GOLDENROD CITY"
-
-	para "The Festive City"
-	line "of Opulent Charm"
+	text "滿金市"
+	para "華麗迷人的繁華之都"
 	done
 
 GoldenrodCityBikeShopSignText:
-	text "The World is a"
-	line "Cycle Path!"
-	cont "BIKE SHOP"
+	text "世界就是自行車道！"
+	para "奇跡自行車店"
 	done
 
 GoldenrodCityGameCornerSignText:
-	text "Your Playground!"
-
-	para "GOLDENROD CITY"
-	line "GAME CORNER"
+	text "你的遊樂場！"
+	para "滿金遊戲城"
 	done
 
 GoldenrodCityNameRaterSignText:
-	text "NAME RATER"
-
-	para "Get Your #MON"
-	line "Nicknames Rated"
+	text "姓名鑑定師"
+	para "幫你的寶可夢暱稱打"
+	line "分數"
 	done
 
 GoldenrodCityUndergroundSignNorthText:
-	text "UNDERGROUND"
-	line "ENTRANCE"
+	text "地下通道入口"
 	done
 
 GoldenrodCityUndergroundSignSouthText:
-	text "UNDERGROUND"
-	line "ENTRANCE"
+	text "地下通道入口"
 	done
 
 GoldenrodCityPokeComCenterSignText: ; unreferenced
-	text "For Mobile Tips!"
-	line "#COM CENTER"
+	text "通訊教學就在這！"
+	para "寶可夢通訊中心"
 	done
 
 GoldenrodCityFlowerShopSignText:
-	text "Blooming Beautiful"
-	line "FLOWER SHOP"
+	text "百花齊放的美麗花店"
 	done
 
 GoldenrodCityMoveTutorAskTeachAMoveText:
-	text "I can teach your"
-	line "#MON amazing"
-
-	para "moves if you'd"
-	line "like."
-
-	para "Should I teach a"
-	line "new move?"
+	text "如果你願意的話，我"
+	line "可以教你的寶可夢非"
+	cont "常厲害的招式。"
+	para "要學新招式嗎？"
 	done
 
 GoldenrodCityMoveTutorAsk4000CoinsOkayText:
-	text "It will cost you"
-	line "4000 coins. Okay?"
+	text "需要4000枚代幣，可"
+	line "以嗎？"
 	done
 
 GoldenrodCityMoveTutorAwwButTheyreAmazingText:
-	text "Aww… But they're"
-	line "amazing…"
+	text "哎呀……那些招式真的"
+	line "很厲害耶……"
 	done
 
 GoldenrodCityMoveTutorWhichMoveShouldITeachText:
-	text "Wahahah! You won't"
-	line "regret it!"
-
-	para "Which move should"
-	line "I teach?"
+	text "哇哈哈！你絕對不會"
+	line "後悔！"
+	para "想學哪一個招式？"
 	done
 
 GoldenrodCityMoveTutorHmTooBadText:
-	text "Hm, too bad. I'll"
-	line "have to get some"
-	cont "cash from home…"
+	text "唔，真可惜。看來我"
+	line "得回老家拿點零用錢"
+	cont "了……"
 	done
 
 GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
-	text "If you understand"
-	line "what's so amazing"
-
-	para "about this move,"
-	line "you've made it as"
-	cont "a trainer."
+	text "只要你懂這些招式厲"
+	line "害的地方，就代表你"
+	cont "是個合格的訓練家了"
+	cont "。"
 	done
 
 GoldenrodCityMoveTutorFarewellKidText:
-	text "Wahahah!"
-	line "Farewell, kid!"
+	text "哇哈哈！後會有期了"
+	line "，小鬼！"
 	done
 
 GoldenrodCityMoveTutorBButText:
-	text "B-but…"
+	text "可、可是……"
 	done
 
 GoldenrodCityMoveTutorYouDontHaveEnoughCoinsText:
-	text "…You don't have"
-	line "enough coins here…"
+	text "……你的代幣不夠啊……"
 	done
 
 GoldenrodCityMoveTutorMoveText:

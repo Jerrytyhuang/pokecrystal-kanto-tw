@@ -104,62 +104,47 @@ GoldenrodMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 GoldenrodMagnetTrainStationOfficerTheTrainHasntComeInText:
-	text "The train hasn't"
-	line "come in…"
-
-	para "I know! I'll carry"
-	line "the passengers on"
-	cont "my back!"
-
-	para "That won't work."
+	text "列車還沒進站呢……"
+	para "不如我乾脆把乘客揹"
+	line "在背上跑過去！"
+	para "……還是別開玩笑了。"
 	done
 
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
-	text "We'll soon depart"
-	line "for SAFFRON."
-
-	para "Are you coming"
-	line "aboard?"
+	text "往金黃市的列車馬上"
+	line "就要發車了，請問要"
+	cont "搭乘嗎？"
 	done
 
 GoldenrodMagnetTrainStationOfficerRightThisWayText:
-	text "May I see your"
-	line "rail PASS, please?"
-
-	para "OK. Right this"
-	line "way, please."
+	text "請出示您的磁浮列車"
+	line "定期票。"
+	para "好的，請往這邊走。"
 	done
 
 GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText:
-	text "Sorry. You don't"
-	line "have a rail PASS."
+	text "抱歉，您沒有定期票"
+	line "喔。"
 	done
 
 GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "歡迎您再度搭乘！"
 	done
 
 GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
-	text "We have arrived in"
-	line "GOLDENROD."
-
-	para "We hope to see you"
-	line "again."
+	text "已經抵達滿金市了，"
+	line "期待您的再次搭乘！"
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "I'm the PRESIDENT."
-
-	para "My dream was to"
-	line "build a train that"
-
-	para "is faster than any"
-	line "#MON."
-
-	para "It really brings"
-	line "JOHTO much closer"
-	cont "to KANTO."
+	text "我是這家公司的社長"
+	line "。"
+	para "我的夢想就是打造一"
+	line "輛比任何寶可夢都要"
+	cont "快的列車。"
+	para "這下城都和關都之間"
+	line "的距離真的拉近了呢"
+	cont "。"
 	done
 
 GoldenrodMagnetTrainStation_MapEvents:

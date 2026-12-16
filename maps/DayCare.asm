@@ -74,83 +74,55 @@ DayCareBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Text_GrampsLookingForYou:
-	text "Gramps was looking"
-	line "for you."
+	text "老爺爺剛剛在找你喔"
+	line "。"
 	done
 
 Text_DayCareManTalksAboutEggTicket: ; unreferenced
-	text "I'm the DAY-CARE"
-	line "MAN."
-
-	para "There's something"
-	line "new in GOLDENROD"
-
-	para "called the TRADE"
-	line "CORNER."
-
-	para "I was given an EGG"
-	line "TICKET that can be"
-
-	para "traded in for a"
-	line "ODD EGG."
-
-	para "But since we run a"
-	line "DAY-CARE, we don't"
-
-	para "need it. You may"
-	line "as well have it."
+	text "我是培育屋的爺爺。"
+	para "滿金市新開了一個叫"
+	line "「交換處」的地方。"
+	para "我拿到了一張可以換"
+	line "「奇異蛋」的蛋券。"
+	para "不過我們自己就在開"
+	line "培育屋，用不到這張"
+	cont "券，就送給你吧！"
 	done
 
 DayCareManText_GiveOddEgg:
-	text "I'm the DAY-CARE"
-	line "MAN."
-
-	para "Do you know about"
-	line "EGGS?"
-
-	para "I was raising"
-	line "#MON with my"
-	cont "wife, you see."
-
-	para "We were shocked to"
-	line "find an EGG!"
-
-	para "How incredible is"
-	line "that?"
-
-	para "Well, wouldn't you"
-	line "like this EGG?"
-
-	para "Then fine, this is"
-	line "yours to keep!"
+	text "我是培育屋的爺爺。"
+	para "你知道「蛋」嗎？"
+	para "我跟老伴一起照顧寶"
+	line "可夢的時候，意外發"
+	cont "現了一顆蛋！"
+	para "真是太神奇了對吧？"
+	para "怎麼樣，你要不要收"
+	line "下這顆蛋？"
+	para "那就決定了，這顆蛋"
+	line "就送給你！"
 	done
 
 DayCareText_ComeAgain: ; unreferenced
-	text "Come again."
+	text "歡迎再來喔。"
 	done
 
 DayCareText_GotOddEgg:
-	text "<PLAYER> received"
-	line "ODD EGG!"
+	text "<PLAYER>拿到了奇異"
+	line "蛋！"
 	done
 
 DayCareText_DescribeOddEgg:
-	text "I found that when"
-	line "I was caring for"
-
-	para "someone's #MON"
-	line "before."
-
-	para "But the trainer"
-	line "didn't want the"
-
-	para "EGG, so I'd kept"
-	line "it around."
+	text "那是我之前幫別的訓"
+	line "練家照顧寶可夢時發"
+	cont "現的。"
+	para "不過那位訓練家不想"
+	line "要這顆蛋，所以我一"
+	cont "直留著。"
 	done
 
 DayCareText_PartyFull:
-	text "You've no room for"
-	line "this."
+	text "你已經帶不下更多寶"
+	line "可夢了。"
 	done
 
 DayCare_MapEvents:

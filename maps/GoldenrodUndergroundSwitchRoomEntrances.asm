@@ -615,267 +615,201 @@ UndergroundEthanAfterText:
 	done
 
 UndergroundRivalBeforeText:
-	text "Hold it!"
-
-	para "I saw you, so I"
-	line "tailed you."
-
-	para "I don't need you"
-	line "underfoot while I"
-
-	para "take care of TEAM"
-	line "ROCKET."
-
-	para "…Wait a second."
-	line "You beat me be-"
-	cont "fore, didn't you?"
-
-	para "That was just a"
-	line "fluke."
-
-	para "But I repay my"
-	line "debts!"
+	text "站住！"
+	para "我看見你了，所以一"
+	line "路跟過來。"
+	para "我要收拾火箭隊的時"
+	line "候，不需要你在旁邊"
+	cont "礙手礙腳。"
+	para "……等一下，你之前贏"
+	line "過我對吧？"
+	para "那只不過是運氣好罷"
+	line "了。"
+	para "這筆帳我會連本帶利"
+	line "討回來的！"
 	done
 
 UndergroundRivalWinText:
-	text "…Why…"
-	line "Why do I lose?"
-
-	para "I've assembled the"
-	line "toughest #MON."
-
-	para "I didn't ease up"
-	line "on the gas."
-
-	para "So why do I lose?"
+	text "……為什麼……為什麼我"
+	line "又輸了？"
+	para "我明明組成了最強的"
+	line "寶可夢隊伍，也絲毫"
+	cont "沒有放水。"
+	para "那為什麼還會輸？"
 	done
 
 UndergroundRivalAfterText:
-	text "…I don't under-"
-	line "stand…"
-
-	para "Is what that LANCE"
-	line "guy said true?"
-
-	para "That I don't treat"
-	line "#MON properly?"
-
-	para "Love…"
-
-	para "Trust…"
-
-	para "Are they really"
-	line "what I lack?"
-
-	para "Are they keeping"
-	line "me from winning?"
-
-	para "I… I just don't"
-	line "understand."
-
-	para "But it's not going"
-	line "to end here."
-
-	para "Not now. Not"
-	line "because of this."
-
-	para "I won't give up my"
-	line "dream of becoming"
-
-	para "the world's best"
-	line "#MON trainer!"
+	text "……我搞不懂……"
+	para "那個叫阿渡的傢伙說"
+	line "的是真的嗎？"
+	para "說我沒有好好對待寶"
+	line "可夢……"
+	para "愛心……信賴……"
+	para "我缺少的難道真的是"
+	line "那些東西嗎？"
+	para "就是因為這樣我才贏"
+	line "不了嗎？"
+	para "我……我還是搞不懂。"
+	para "但事情不會就這樣結"
+	line "束！"
+	para "絕對不會在這裡畫下"
+	line "句點！"
+	para "我不會放棄成為世界"
+	line "最強寶可夢訓練家的"
+	cont "夢想！"
 	done
 
 UndergroundRivalLossText:
-	text "Humph. This is my"
-	line "real power, wimp."
-
-	para "I'll make TEAM"
-	line "ROCKET history."
-
-	para "And I'm going to"
-	line "grind that LANCE"
-	cont "under my heels."
+	text "哼，這就是我真正的"
+	line "實力，弱雞。"
+	para "我要讓火箭隊名留青"
+	line "史，然後把那個阿渡"
+	cont "踩在腳底下！"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_SuperNerdText:
-	text "I was challenged"
-	line "to a battle down-"
-	cont "stairs."
-
-	para "It's rough down"
-	line "there. You'd"
-	cont "better be careful."
+	text "我在下面被抓去對戰"
+	line "了。"
+	para "底下很危險，你最好"
+	line "小心一點。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_TeacherText:
-	text "There are some"
-	line "shops downstairs…"
-
-	para "But there are"
-	line "also trainers."
-
-	para "I'm scared to go"
-	line "down there."
+	text "下面是有幾間商店沒"
+	line "錯……"
+	para "但也有很多訓練家。"
+	para "我都不敢下去了。"
 	done
 
 GruntM11SeenText:
-	text "Open one shutter,"
-	line "another closes."
-
-	para "Bet you can't get"
-	line "where you want!"
+	text "打開一扇門，另一扇"
+	line "門就會關上。"
+	para "看你怎麼走到想去的"
+	line "地方！"
 	done
 
 GruntM11BeatenText:
-	text "Drat! I was sunk"
-	line "by indecision!"
+	text "真可惡！都怪我太猶"
+	line "豫不決了！"
 	done
 
 GruntM11AfterBattleText:
-	text "I'm confused too…"
-	line "The switch on the"
-
-	para "end is the one to"
-	line "press first, but…"
+	text "我自己也搞混了……應"
+	line "該是先按最裡面的開"
+	cont "關沒錯吧……"
 	done
 
 GruntM25SeenText:
-	text "Kwahaha!"
-
-	para "Confounded by the"
-	line "shutters, are we?"
-
-	para "I'll let you in on"
-	line "a secret if you"
-	cont "can beat me!"
+	text "哇哈哈！被鐵門搞得"
+	line "暈頭轉向了嗎？"
+	para "只要能贏過我，我就"
+	line "告訴你一個秘密！"
 	done
 
 GruntM25BeatenText:
-	text "Uwww…"
-	line "I blew it."
+	text "唔哇……被我搞砸了。"
 	done
 
 GruntM25AfterBattleText:
-	text "All right. A hint!"
-
-	para "Change the order"
-	line "of switching."
-
-	para "That'll change the"
-	line "ways the shutters"
-	cont "open and close."
+	text "好吧，給你個提示！"
+	para "改變按開關的順序，"
+	line "鐵門開關的方式就會"
+	cont "跟著改變喔。"
 	done
 
 BurglarDuncanSeenText:
-	text "Fork over your"
-	line "goodies!"
+	text "把身上的好東西通通"
+	line "交出來！"
 	done
 
 BurglarDuncanBeatenText:
-	text "Mercy!"
+	text "饒命啊！"
 	done
 
 BurglarDuncanAfterBattleText:
-	text "Steal and sell!"
-	line "That's basic in"
-	cont "crime, kid!"
+	text "偷了再賣！這可是犯"
+	line "罪的基本常識啊，小"
+	cont "鬼！"
 	done
 
 BurglarEddieSeenText:
-	text "They ditched this"
-	line "project before"
-	cont "they finished."
-
-	para "I'm searching for"
-	line "leftover loot."
+	text "這項工程還沒蓋完就"
+	line "被他們棄置了。"
+	para "我正在找有沒有留下"
+	line "的戰利品。"
 	done
 
 BurglarEddieBeatenText:
-	text "Over the top!"
+	text "太誇張了啦！"
 	done
 
 BurglarEddieAfterBattleText:
-	text "UNDERGROUND WARE-"
-	line "HOUSE?"
-
-	para "What do you want"
-	line "to go there for?"
-
-	para "There's nothing"
-	line "down there."
+	text "地下倉庫？"
+	para "你去那種地方幹嘛？"
+	para "底下什麼都沒有啦。"
 	done
 
 GruntM13SeenText:
-	text "I don't care if"
-	line "you're lost."
-
-	para "You show up here,"
-	line "you're nothing but"
-	cont "a victim!"
+	text "我不管你是不是迷路"
+	line "了。"
+	para "既然出現在這裡，就"
+	line "只能當我們的祭品了"
+	cont "！"
 	done
 
 GruntM13BeatenText:
-	text "Urk! Yeah, think"
-	line "you're cool, huh?"
+	text "唔！你以為自己很酷"
+	line "嗎？"
 	done
 
 GruntM13AfterBattleText:
-	text "You must have ice"
-	line "in your veins to"
-	cont "dis TEAM ROCKET."
+	text "敢跟火箭隊作對，你"
+	line "的膽子還真是不小啊"
+	cont "。"
 	done
 
 SwitchRoomText_Switch1:
-	text "It's labeled"
-	line "SWITCH 1."
+	text "上面寫著「開關1」。"
 	done
 
 GruntF3SeenText:
-	text "Are you lost? No,"
-	line "you can't be."
-
-	para "You don't have"
-	line "that scared look."
-
-	para "I'll give you"
-	line "something to be"
-	cont "scared about!"
+	text "你迷路了嗎？不，看"
+	line "你一點都不害怕，應"
+	cont "該不是迷路吧。"
+	para "那就讓我給你一點害"
+	line "怕的理由吧！"
 	done
 
 GruntF3BeatenText:
-	text "How could you?"
+	text "怎麼可能！"
 	done
 
 GruntF3AfterBattleText:
-	text "Go wherever you'd"
-	line "like! Get lost!"
-	cont "See if I care!"
+	text "愛去哪就去哪！滾吧"
+	line "！我才不管呢！"
 	done
 
 SwitchRoomText_OffTurnOn:
-	text "It's OFF."
-	line "Turn it ON?"
+	text "目前是關閉狀態，要"
+	line "打開嗎？"
 	done
 
 SwitchRoomText_OnTurnOff:
-	text "It's ON."
-	line "Turn it OFF?"
+	text "目前是開啟狀態，要"
+	line "關閉嗎？"
 	done
 
 SwitchRoomText_Switch2:
-	text "It's labeled"
-	line "SWITCH 2."
+	text "上面寫著「開關2」。"
 	done
 
 SwitchRoomText_Switch3:
-	text "It's labeled"
-	line "SWITCH 3."
+	text "上面寫著「開關3」。"
 	done
 
 SwitchRoomText_Emergency:
-	text "It's labeled"
-	line "EMERGENCY."
+	text "上面寫著「緊急開關」"
+	line "。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

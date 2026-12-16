@@ -320,47 +320,44 @@ GoldenrodGameCornerCardFlipMachineScript:
 	end
 
 GoldenrodGameCornerPrizeVendorIntroText:
-	text "Welcome!"
-
-	para "We exchange your"
-	line "game coins for"
-	cont "fabulous prizes!"
+	text "歡迎光臨！"
+	para "這裡可以用遊戲代幣"
+	line "兌換豪華獎品喔！"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "您想要兌換哪一項獎"
+	line "品呢？"
 	done
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
+	text "要兌換"
 	text_ram wStringBuffer3
-	text "."
-	line "Is that right?"
+	para "嗎？"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:
-	text "Here you go!"
+	text "來，請拿好！"
 	done
 
 GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
-	text "Sorry! You need"
-	line "more coins."
+	text "抱歉！您的代幣不夠"
+	line "喔。"
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "Sorry. You can't"
-	line "carry any more."
+	text "抱歉，您已經拿不下"
+	line "更多東西了。"
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
-	text "OK. Please save"
-	line "your coins and"
-	cont "come again!"
+	text "好的，歡迎存夠代幣"
+	line "再來玩喔！"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
-	text "Oh? You don't have"
-	line "a COIN CASE."
+	text "哎呀？您沒有代幣盒"
+	line "呢。"
 	done
 
 GoldenrodGameCornerPharmacistText:
@@ -409,7 +406,8 @@ else
 endc
 
 GoldenrodGameCornerPokefanFText:
-	text "Card flip…"
+	text "翻牌遊戲……"
+	done
 
 if DEF(_CRYSTAL_AU)
 	para "Different from the"
@@ -428,19 +426,15 @@ else
 endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "I won't quit until"
-	line "I win!"
+	text "在贏之前我絕對不會"
+	line "放棄！"
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "I taught BLIZZARD"
-	line "to my #MON."
-
-	para "It was hard to get"
-	line "enough coins for"
-
-	para "it, but it was"
-	line "worth it."
+	text "我讓寶可夢學會了暴"
+	line "風雪。"
+	para "雖然存代幣很辛苦，"
+	line "但一切都值得了。"
 	done
 
 GoldenrodGameCornerPokefanM2Text:
@@ -465,15 +459,13 @@ else
 endc
 
 MoveTutorInsideText:
-	text "Wahahah! The coins"
-	line "keep rolling in!"
+	text "哇哈哈！代幣源源不"
+	line "絕地進帳啊！"
 	done
 
 GoldenrodGameCornerLeftTheirDrinkText:
-	text "Someone left their"
-	line "drink."
-
-	para "It smells sweet."
+	text "有人把飲料忘在這裡"
+	line "了，聞起來甜甜的。"
 	done
 
 GoldenrodGameCorner_MapEvents:

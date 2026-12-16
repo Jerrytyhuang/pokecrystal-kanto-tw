@@ -107,137 +107,101 @@ BillsHouseRadio:
 	jumpstd Radio2Script
 
 BillTakeThisEeveeText:
-	text "BILL: Hi, <PLAYER>!"
-	line "Do us a favor and"
-	cont "take this EEVEE."
-
-	para "It came over when"
-	line "I was adjusting"
-	cont "the TIME CAPSULE."
-
-	para "Someone has to"
-	line "take care of it,"
-
-	para "but I don't like"
-	line "being outside."
-
-	para "Can I count on you"
-	line "to play with it,"
-	cont "<PLAYER>?"
+	text "正輝：嗨，<PLAYER>"
+	line "！幫我個忙，收下這"
+	cont "隻伊布吧。"
+	para "這是我調整時空膠囊"
+	line "時跑過來的。"
+	para "總得有人好好照顧牠"
+	line "，但我不太喜歡出門"
+	cont "。"
+	para "可以拜託你陪牠一起"
+	line "冒險嗎，<PLAYER>？"
 	done
 
 BillImCountingOnYouText:
-	text "BILL: I knew you'd"
-	line "come through!"
-
-	para "Way to go! You're"
-	line "the real deal!"
-
-	para "OK, I'm counting"
-	line "on you."
-
-	para "Take good care of"
-	line "it!"
+	text "正輝：我就知道你一"
+	line "定會答應！"
+	para "太棒了！果然沒看錯"
+	line "人！"
+	para "那就拜託你了，要好"
+	line "好照顧牠喔！"
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER> received"
-	line "EEVEE!"
+	text "<PLAYER>收下了伊布"
+	line "！"
 	done
 
 BillEeveeMayEvolveText:
-	text "BILL: PROF.ELM"
-	line "claims EEVEE may"
-
-	para "evolve in new and"
-	line "unknown ways."
+	text "正輝：空木博士說，"
+	line "伊布好像還存在著未"
+	cont "知的新進化方式呢。"
 	done
 
 BillPartyFullText:
-	text "Whoa, wait. You"
-	line "can't carry any"
-	cont "more #MON."
+	text "喔，等一下。你身上"
+	line "已經帶不下更多寶可"
+	cont "夢了。"
 	done
 
 BillNoEeveeText:
-	text "Oh… Now what to"
-	line "do?"
+	text "唔……這下該怎麼辦呢"
+	line "……"
 	done
 
 BillPopWontWorkText:
-	text "BILL: My pop, he"
-	line "won't work. All he"
-
-	para "does is goof off"
-	line "all day long."
-
-	para "He's getting to be"
-	line "a real headache…"
+	text "正輝：我爸真是的，"
+	line "成天不工作只知道到"
+	cont "處混，真讓我頭大……"
 	done
 
 BillsMomText_BeforeEcruteak:
-	text "Oh, you collect"
-	line "#MON? My son"
-	cont "BILL is an expert."
-
-	para "He just got called"
-	line "to the #MON"
-
-	para "CENTER in ECRUTEAK"
-	line "CITY."
-
-	para "My husband went"
-	line "off to the GAME"
-
-	para "CORNER without"
-	line "being called…"
+	text "喔，你在收集寶可夢"
+	line "嗎？我兒子正輝可是"
+	cont "這方面的專家喔。"
+	para "他剛剛被叫去圓朱市"
+	line "的寶可夢中心了。"
+	para "至於我老公，沒人叫"
+	line "他就自己跑去遊戲城"
+	cont "玩了……"
 	done
 
 BillsMomText_AfterEcruteak:
-	text "My husband was"
-	line "once known as a"
-
-	para "#MANIAC."
-	line "BILL must have"
-
-	para "taken after his"
-	line "father."
+	text "我老公以前曾被稱為"
+	line "「寶可夢狂熱者」。正"
+	cont "輝大概就是遺傳到他"
+	cont "爸爸吧。"
 	done
 
 BillsYoungerSisterUsefulNumberText:
-	text "Are you a trainer?"
-
-	para "I've got a useful"
-	line "phone number for"
-	cont "you."
+	text "你是訓練家嗎？"
+	para "我這裡有一個很好用"
+	line "的電話號碼要給你喔"
+	cont "。"
 	done
 
 RecordedBillsNumberText:
-	text "<PLAYER> recorded"
-	line "BILL's number."
+	text "<PLAYER>登錄了正輝"
+	line "的電話號碼！"
 	done
 
 BillsYoungerSisterRefusedNumberText:
-	text "My brother made"
-	line "the PC #MON"
-	cont "storage system."
-
-	para "I was going to"
-	line "give you BILL's"
-	cont "number…"
+	text "我哥哥可是開發出寶"
+	line "可夢電腦寄放系統的"
+	cont "人耶，我本來想把正"
+	cont "輝的號碼給你的……"
 	done
 
 BillsYoungerSisterPhoneFullText:
-	text "You can't record"
-	line "any more numbers."
+	text "你的電話簿已經登錄"
+	line "滿了。"
 	done
 
 BillsYoungerSisterStorageSystemText:
-	text "My big brother"
-	line "BILL made the PC"
-
-	para "#MON storage"
-	line "system."
+	text "我哥哥正輝開發了寶"
+	line "可夢的電腦寄放系統"
+	cont "喔！"
 	done
 
 BillsFamilysHouse_MapEvents:

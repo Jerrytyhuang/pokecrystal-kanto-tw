@@ -83,75 +83,57 @@ FlowerShopRadio: ; unreferenced
 	jumpstd Radio2Script
 
 GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
-	text "Have you seen that"
-	line "wiggly tree that's"
-
-	para "growing on ROUTE"
-	line "36?"
-
-	para "My little sister"
-	line "got all excited"
-
-	para "and went to see"
-	line "it…"
-
-	para "I'm worried… Isn't"
-	line "it dangerous?"
+	text "你看過36號道路上那"
+	line "棵會扭來扭去的怪樹"
+	cont "嗎？"
+	para "我妹妹一聽到就興奮"
+	line "地跑去看……"
+	para "我好擔心……那不會很"
+	line "危險嗎？"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "Do you want to"
-	line "borrow the water"
-
-	para "bottle too?"
-	line "I don't want you"
-
-	para "doing anything"
-	line "dangerous with it."
+	text "你也想借灑水壺嗎？"
+	line "我可不希望你拿去做"
+	cont "什麼危險的事喔。"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "Oh, you're better"
-	line "than WHITNEY…"
-
-	para "You'll be OK,"
-	line "then. Here's the"
-	cont "SQUIRTBOTTLE!"
+	text "喔，你比小茜還厲害"
+	line "啊……"
+	para "那應該沒問題。這個"
+	line "傑尼龜灑水壺就借你"
+	cont "吧！"
 	done
 
 GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
-	text "Don't do anything"
-	line "too dangerous!"
+	text "千萬別做太危險的事"
+	line "喔！"
 	done
 
 GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText:
-	text "Lalala lalalala."
-	line "Have plenty of"
-	cont "water, my lovely!"
+	text "啦啦啦，啦啦啦啦。"
+	line "多喝點水吧，小可愛"
+	cont "們！"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "When I told my sis"
-	line "about the jiggly"
-
-	para "tree, she told me"
-	line "it's dangerous."
-
-	para "If I beat WHITNEY,"
-	line "I wonder if she'll"
-
-	para "lend me her water"
-	line "bottle…"
+	text "我跟姐姐說那棵會晃"
+	line "動的樹時，她說那很"
+	cont "危險。"
+	para "如果我能打贏小茜，"
+	line "不知道她會不會把灑"
+	cont "水壺借給我呢……"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "Wow, you beat"
-	line "WHITNEY? Cool!"
+	text "哇，你打贏小茜了？"
+	line "好厲害！"
 	done
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
-	text "So it really was a"
-	line "#MON!"
+	text "原來那真的是一隻寶"
+	line "可夢啊！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

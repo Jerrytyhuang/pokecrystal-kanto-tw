@@ -183,198 +183,159 @@ BridgetWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "Hi! I'm WHITNEY!"
-
-	para "Everyone was into"
-	line "#MON, so I got"
-	cont "into it too!"
-
-	para "#MON are"
-	line "super-cute!"
-
-	para "You want to bat-"
-	line "tle? I'm warning"
-	cont "you--I'm good!"
+	text "嗨！我是小茜！"
+	para "看大家都在玩寶可夢"
+	line "，我也跟著迷上了！"
+	para "寶可夢真的超可愛的"
+	line "！"
+	para "你要跟我對戰嗎？先"
+	line "說好，我很強的喔！"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "Sob…"
-
-	para "…Waaaaaaah!"
-	line "You're mean!"
-
-	para "You shouldn't be"
-	line "so serious! You…"
-	cont "you child, you!"
+	text "嗚……"
+	para "……哇啊啊啊！你好過"
+	line "分！"
+	para "幹嘛那麼認真嘛！你"
+	line "這個……小氣鬼！"
 	done
 
 WhitneyYouMeanieText:
-	text "Waaaaah!"
-
-	para "Waaaaah!"
-
-	para "…Snivel, hic…"
-	line "…You meanie!"
+	text "哇啊啊啊！"
+	para "哇啊啊啊！"
+	para "……吸鼻、嗚……你這個"
+	line "壞蛋！"
 	done
 
 WhitneyWhatDoYouWantText:
-	text "…Sniff…"
-
-	para "What? What do you"
-	line "want? A BADGE?"
-
-	para "Oh, right."
-	line "I forgot. Here's"
-	cont "PLAINBADGE."
+	text "……吸鼻……"
+	para "什麼？你想要什麼？"
+	line "徽章嗎？"
+	para "啊，對喔，我忘了。"
+	line "標準徽章給你啦。"
 	done
 
 PlayerReceivedPlainBadgeText:
-	text "<PLAYER> received"
-	line "PLAINBADGE."
+	text "<PLAYER>拿到了標準"
+	line "徽章！"
 	done
 
 WhitneyPlainBadgeText:
-	text "PLAINBADGE lets"
-	line "your #MON use"
-
-	para "STRENGTH outside"
-	line "of battle."
-
-	para "It also boosts"
-	line "your #MON's"
-	cont "SPEED."
-
-	para "Oh, you can have"
-	line "this too!"
+	text "有了標準徽章，寶可"
+	line "夢就能在對戰以外的"
+	cont "地方使用怪力了。"
+	para "而且寶可夢的速度也"
+	line "會提升喔！"
+	para "對了，這個也送給你"
+	line "吧！"
 	done
 
 WhitneyAttractText:
-	text "It's ATTRACT!"
-	line "It makes full use"
-
-	para "of a #MON's"
-	line "charm."
-
-	para "Isn't it just per-"
-	line "fect for a cutie"
-	cont "like me?"
+	text "這是「迷人」！能把寶"
+	line "可夢的魅力發揮到極"
+	cont "致。"
+	para "是不是超適合像我這"
+	line "樣的美少女呢？"
 	done
 
 WhitneyGoodCryText:
-	text "Ah, that was a"
-	line "good cry!"
-
-	para "Come for a visit"
-	line "again! Bye-bye!"
+	text "啊～痛快哭一場真舒"
+	line "服！"
+	para "記得再來找我玩喔！"
+	line "掰掰！"
 	done
 
 LassCarrieSeenText:
-	text "Don't let my"
-	line "#MON's cute"
-
-	para "looks fool you."
-	line "They can whip you!"
+	text "別被我家寶可夢可愛"
+	line "的外表騙了，牠們可"
+	cont "是很強的！"
 	done
 
 LassCarrieBeatenText:
-	text "Darn… I thought"
-	line "you were weak…"
+	text "可惡……我還以為你很"
+	line "弱……"
 	done
 
 LassCarrieAfterBattleText:
-	text "Do my #MON"
-	line "think I'm cute?"
+	text "我的寶可夢是不是也"
+	line "覺得我很可愛呢？"
 	done
 
 LassBridgetSeenText:
-	text "I like cute #-"
-	line "MON better than"
-	cont "strong #MON."
-
-	para "But I have strong"
-	line "and cute #MON!"
+	text "比起強大的寶可夢，"
+	line "我更喜歡可愛的寶可"
+	cont "夢！"
+	para "不過我的寶可夢又可"
+	line "愛又強喔！"
 	done
 
 LassBridgetBeatenText:
-	text "Oh, no, no, no!"
+	text "啊，不要不要不要！"
 	done
 
 LassBridgetAfterBattleText:
-	text "I'm trying to beat"
-	line "WHITNEY, but…"
-	cont "It's depressing."
-
-	para "I'm okay! If I"
-	line "lose, I'll just"
-
-	para "try harder next"
-	line "time!"
+	text "我一直想打贏小茜，"
+	line "可是……好沮喪喔。"
+	para "沒關係！輸了的話，"
+	line "下次再更努力就好了"
+	cont "！"
 	done
 
 BridgetWhitneyCriesText:
-	text "Oh, no. You made"
-	line "WHITNEY cry."
-
-	para "It's OK. She'll"
-	line "stop soon. She"
-
-	para "always cries when"
-	line "she loses."
+	text "糟糕，你把小茜弄哭"
+	line "了。"
+	para "沒關係啦，她等一下"
+	line "就會停了。她每次輸"
+	cont "掉都會哭。"
 	done
 
 BeautyVictoriaSeenText:
-	text "Oh, you are a cute"
-	line "little trainer! "
-
-	para "I like you, but I"
-	line "won't hold back!"
+	text "喔，你真是個可愛的"
+	line "小訓練家！"
+	para "我很喜歡你，但我可"
+	line "不會手下留情喔！"
 	done
 
 BeautyVictoriaBeatenText:
-	text "Let's see… Oops,"
-	line "it's over?"
+	text "讓我看看……哎呀，已"
+	line "經結束了嗎？"
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "Wow, you must be"
-	line "good to beat me!"
-	cont "Keep it up!"
+	text "哇，能打贏我表示你"
+	line "真的很厲害！繼續加"
+	cont "油喔！"
 	done
 
 BeautySamanthaSeenText:
-	text "Give it your best"
-	line "shot, or I'll take"
-	cont "you down!"
+	text "拿出你的真本事，不"
+	line "然我就把你打趴！"
 	done
 
 BeautySamanthaBeatenText:
-	text "No! Oh, MEOWTH,"
-	line "I'm so sorry!"
+	text "不會吧！啊，喵喵，"
+	line "對不起！"
 	done
 
 BeautySamanthaAfterBattleText:
-	text "I taught MEOWTH"
-	line "moves for taking"
-	cont "on any type…"
+	text "我為了應付各種屬性"
+	line "，教了喵喵好多招式"
+	cont "……"
 	done
 
 GoldenrodGymGuideText:
-	text "Yo! CHAMP in"
-	line "making!"
-
-	para "This GYM is home"
-	line "to normal-type"
-	cont "#MON trainers."
-
-	para "I recommend you"
-	line "use fighting-type"
-	cont "#MON."
+	text "喲！未來的冠軍！"
+	para "這座道館都是使用一"
+	line "般屬性寶可夢的訓練"
+	cont "家。"
+	para "我建議你派格鬥屬性"
+	line "的寶可夢上場。"
 	done
 
 GoldenrodGymGuideWinText:
-	text "You won? Great! I"
-	line "was busy admiring"
-	cont "the ladies here."
+	text "你贏了嗎？太棒了！"
+	line "我剛剛都在欣賞這裡"
+	cont "的小姐們呢。"
 	done
 
 GoldenrodGym_MapEvents:

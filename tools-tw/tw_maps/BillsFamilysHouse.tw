@@ -1,0 +1,14 @@
+BillTakeThisEeveeText = 正輝：嗨，<PLAYER>！幫我個忙，收下這隻伊布吧。|這是我調整時空膠囊時跑過來的。|總得有人好好照顧牠，但我不太喜歡出門。|可以拜託你陪牠一起冒險嗎，<PLAYER>？
+BillImCountingOnYouText = 正輝：我就知道你一定會答應！|太棒了！果然沒看錯人！|那就拜託你了，要好好照顧牠喔！
+ReceivedEeveeText = <PLAYER>收下了伊布！
+BillEeveeMayEvolveText = 正輝：空木博士說，伊布好像還存在著未知的新進化方式呢。
+BillPartyFullText = 喔，等一下。你身上已經帶不下更多寶可夢了。
+BillNoEeveeText = 唔……這下該怎麼辦呢……
+BillPopWontWorkText = 正輝：我爸真是的，成天不工作只知道到處混，真讓我頭大……
+BillsMomText_BeforeEcruteak = 喔，你在收集寶可夢嗎？我兒子正輝可是這方面的專家喔。|他剛剛被叫去圓朱市的寶可夢中心了。|至於我老公，沒人叫他就自己跑去遊戲城玩了……
+BillsMomText_AfterEcruteak = 我老公以前曾被稱為「寶可夢狂熱者」。正輝大概就是遺傳到他爸爸吧。
+BillsYoungerSisterUsefulNumberText = 你是訓練家嗎？|我這裡有一個很好用的電話號碼要給你喔。
+RecordedBillsNumberText = <PLAYER>登錄了正輝的電話號碼！
+BillsYoungerSisterRefusedNumberText = 我哥哥可是開發出寶可夢電腦寄放系統的人耶，我本來想把正輝的號碼給你的……
+BillsYoungerSisterPhoneFullText = 你的電話簿已經登錄滿了。
+BillsYoungerSisterStorageSystemText = 我哥哥正輝開發了寶可夢的電腦寄放系統喔！

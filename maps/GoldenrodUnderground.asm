@@ -419,232 +419,191 @@ GoldenrodUndergroundHiddenAntidote:
 	hiddenitem ANTIDOTE, EVENT_GOLDENROD_UNDERGROUND_HIDDEN_ANTIDOTE
 
 SupernerdEricSeenText:
-	text "I got booted out"
-	line "of the GAME COR-"
-	cont "NER."
-
-	para "I was trying to"
-	line "cheat using my"
-	cont "#MON…"
+	text "我被遊戲城趕出來了"
+	line "……"
+	para "本來想用寶可夢作弊"
+	line "的說……"
 	done
 
 SupernerdEricBeatenText:
-	text "…Grumble…"
+	text "……唔……"
 	done
 
 SupernerdEricAfterBattleText:
-	text "I guess I have to"
-	line "do things fair and"
-	cont "square…"
+	text "看來還是得堂堂正正"
+	line "地玩才行啊……"
 	done
 
 SupernerdTeruSeenText:
-	text "Do you consider"
-	line "type alignments in"
-	cont "battle?"
-
-	para "If you know your"
-	line "type advantages,"
-
-	para "you'll do better"
-	line "in battle."
+	text "你對戰時會考慮屬性"
+	line "相剋嗎？"
+	para "只要懂屬性優勢，對"
+	line "戰就能打得更順手喔"
+	cont "。"
 	done
 
 SupernerdTeruBeatenText:
-	text "Ow, ow, ow!"
+	text "哎呀呀呀！"
 	done
 
 SupernerdTeruAfterBattleText:
-	text "I know my #MON"
-	line "type alignments."
-
-	para "But I only use one"
-	line "type of #MON."
+	text "我也很懂屬性相剋啊"
+	line "，不過我只用單一屬"
+	cont "性的寶可夢就是了。"
 	done
 
 PokemaniacIssacSeenText:
-	text "My #MON just"
-	line "got a haircut!"
-
-	para "I'll show you how"
-	line "strong it is!"
+	text "我的寶可夢剛剪完毛"
+	line "！"
+	para "讓你見識一下牠有多"
+	line "強！"
 	done
 
 PokemaniacIssacBeatenText:
-	text "Aiyeeee!"
+	text "哎呀呀！"
 	done
 
 PokemaniacIssacAfterBattleText:
-	text "Your #MON will"
-	line "like you more if"
-
-	para "you give them"
-	line "haircuts."
+	text "幫寶可夢剪毛美容的"
+	line "話，牠會更喜歡你喔"
+	cont "。"
 	done
 
 PokemaniacDonaldSeenText:
-	text "I think you have"
-	line "some rare #MON"
-	cont "with you."
-
-	para "Let me see them!"
+	text "我看你帶著很稀有的"
+	line "寶可夢吧，讓我看一"
+	cont "看！"
 	done
 
 PokemaniacDonaldBeatenText:
-	text "Gaah! I lost!"
-	line "That makes me mad!"
+	text "嘎啊！我輸了！真是"
+	line "氣死人了！"
 	done
 
 PokemaniacDonaldAfterBattleText:
-	text "Are you making a"
-	line "#DEX? Here's a"
-	cont "hot tip."
-
-	para "The HIKER on ROUTE"
-	line "33, ANTHONY, is a"
-	cont "good guy."
-
-	para "He'll phone you if"
-	line "he sees any rare"
-	cont "#MON."
+	text "你在收集圖鑑嗎？告"
+	line "訴你一個好情報。"
+	para "33號道路的登山男安"
+	line "東尼是個好人，他看"
+	cont "到稀有寶可夢會打電"
+	cont "話通知你喔。"
 	done
 
 GoldenrodUndergroundTheDoorsLockedText:
-	text "The door's locked…"
+	text "門鎖住了……"
 	done
 
 GoldenrodUndergroundTheDoorIsOpenText:
-	text "The door is open."
+	text "門打開了。"
 	done
 
 GoldenrodUndergroundBasementKeyOpenedDoorText:
-	text "The BASEMENT KEY"
-	line "opened the door."
+	text "用地下室鑰匙打開了"
+	line "門。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
-	text "Welcome!"
-
-	para "I run the #MON"
-	line "SALON!"
-
-	para "I'm the older and"
-	line "better of the two"
-	cont "HAIRCUT BROTHERS."
-
-	para "I can make your"
-	line "#MON beautiful"
-	cont "for just ¥{d:GOLDENRODUNDERGROUND_OLDER_HAIRCUT_PRICE}."
-
-	para "Would you like me"
-	line "to do that?"
+	text "歡迎光臨！"
+	para "這裡是寶可夢沙龍！"
+	para "我們剪毛兄弟裡，我"
+	line "是技術更好的哥哥。"
+	para "只要¥500，就能幫"
+	line "你的寶可夢打理得漂"
+	cont "漂亮亮，要試試嗎？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAskWhichMonText:
-	text "Which #MON"
-	line "should I work on?"
+	text "要幫哪一隻寶可夢美"
+	line "容呢？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherWatchItBecomeBeautifulText:
-	text "OK! Watch it"
-	line "become beautiful!"
+	text "好的！看我把牠變得"
+	line "漂漂亮亮！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAllDoneText:
-	text "There! All done!"
+	text "好，大功告成！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherThatsAShameText:
-	text "Is that right?"
-	line "That's a shame!"
+	text "這樣啊？那真是太可"
+	line "惜了！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherYoullNeedMoreMoneyText:
-	text "You'll need more"
-	line "money than that."
+	text "你的錢好像不夠喔。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
-	text "I do only one"
-	line "haircut a day. I'm"
-	cont "done for today."
+	text "我一天只幫一隻寶可"
+	line "夢剪毛，今天已經打"
+	cont "烊了。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "Welcome to the"
-	line "#MON SALON!"
-
-	para "I'm the younger"
-	line "and less expen-"
-	cont "sive of the two"
-	cont "HAIRCUT BROTHERS."
-
-	para "I'll spiff up your"
-	line "#MON for just"
-	cont "¥{d:GOLDENRODUNDERGROUND_YOUNGER_HAIRCUT_PRICE}."
-
-	para "So? How about it?"
+	text "歡迎來到寶可夢沙龍"
+	line "！"
+	para "我們剪毛兄弟裡，我"
+	line "是收費比較便宜的弟"
+	cont "弟。"
+	para "只要¥300，就能幫"
+	line "你的寶可夢打理得帥"
+	cont "氣有型！怎麼樣？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
-	text "OK, which #MON"
-	line "should I do?"
+	text "好的，要幫哪一隻寶"
+	line "可夢打理呢？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
-	text "OK! I'll make it"
-	line "look cool!"
+	text "好的！看我把牠打扮"
+	line "得超帥氣！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAllDoneText:
-	text "There we go!"
-	line "All done!"
+	text "好啦，大功告成！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherHowDisappointingText:
-	text "No? "
-	line "How disappointing!"
+	text "不要嗎？真是太遺憾"
+	line "了！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
-	text "You're a little"
-	line "short on funds."
+	text "你的資金好像有點不"
+	line "夠呢。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:
-	text "I can do only one"
-	line "haircut a day."
-
-	para "Sorry, but I'm all"
-	line "done for today."
+	text "我一天只能幫一隻寶"
+	line "可夢剪毛，抱歉，今"
+	cont "天已經結束了。"
 	done
 
 HaircutBrosText_SlightlyHappier:
 	text_ram wStringBuffer3
-	text " looks a"
-	line "little happier."
+	para "看起來稍微開心了一"
+	line "點。"
 	done
 
 HaircutBrosText_Happier:
 	text_ram wStringBuffer3
-	text " looks"
-	line "happy."
+	para "看起來很開心。"
 	done
 
 HaircutBrosText_MuchHappier:
 	text_ram wStringBuffer3
-	text " looks"
-	line "delighted!"
+	para "看起來高興極了！"
 	done
 
 GoldenrodUndergroundWeAreNotOpenTodayText:
-	text "We're not open"
-	line "today."
+	text "我們今天公休喔。"
 	done
 
 GoldenrodUndergroundNoEntryText:
-	text "NO ENTRY BEYOND"
-	line "THIS POINT"
+	text "此處前方禁止進入"
 	done
 
 GoldenrodUnderground_MapEvents:

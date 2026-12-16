@@ -40,60 +40,43 @@ GoldenrodDeptStore2FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore2FUnusedText1: ; unreferenced
-	text "We intend to sell"
-	line "items for #MON"
-	cont "to hold."
-
-	para "This is a free"
-	line "gift. Have a #-"
-	cont "MON hold it."
+	text "我們打算販售能讓寶"
+	line "可夢攜帶的道具。"
+	para "這是免費贈品，讓寶"
+	line "可夢帶在身上吧。"
 	done
 
 GoldenrodDeptStore2FUnusedText2: ; unreferenced
-	text "By giving #MON"
-	line "items to hold, I"
-
-	para "bet trainers will"
-	line "develop new battle"
-	cont "techniques."
+	text "只要讓寶可夢攜帶道"
+	line "具，訓練家一定能開"
+	cont "發出全新的對戰戰術"
+	cont "吧。"
 	done
 
 GoldenrodDeptStore2FYoungsterText:
-	text "#GEAR can store"
-	line "up to ten phone"
-	cont "numbers."
-
-	para "It's hard to de-"
-	line "cide which numbers"
-	cont "to keep."
+	text "寶可裝置的電話簿最"
+	line "多只能存十組號碼。"
+	para "要留誰的號碼真是令"
+	line "人傷腦筋啊。"
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:
-	text "I got my ABRA at"
-	line "the GAME CORNER."
-
-	para "Now it's my best"
-	line "partner."
+	text "我在遊戲城換了一隻"
+	line "凱西，現在牠是我最"
+	cont "棒的夥伴！"
 	done
 
 GoldenrodDeptStore2FGentlemanText:
-	text "This DEPT.STORE"
-	line "makes me realize"
-
-	para "that GOLDENROD is"
-	line "a big city."
-
-	para "The selection here"
-	line "is unmatched any-"
-	cont "where else."
+	text "逛這家百貨公司，才"
+	line "真正感受到滿金市是"
+	cont "個大都市。"
+	para "這裡的商品齊全到別"
+	line "處根本比不上。"
 	done
 
 GoldenrodDeptStore2FDirectoryText:
-	text "Your Travel"
-	line "Companion"
-
-	para "2F TRAINER'S"
-	line "   MARKET"
+	text "冒險旅途的好夥伴"
+	para "2樓 訓練家賣場"
 	done
 
 GoldenrodDeptStore2F_MapEvents:

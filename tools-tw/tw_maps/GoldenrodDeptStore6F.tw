@@ -1,0 +1,7 @@
+GoldenrodVendingText = 是一台自動販賣機！上面寫著菜單。
+GoldenrodClangText = 哐當！掉出了一罐|@ {text_ram wStringBuffer3} {text_start}！
+GoldenrodVendingNoMoneyText = 哎呀，錢不夠了。
+GoldenrodVendingNoSpaceText = 包包已經裝不下了。
+GoldenrodDeptStore6FLassText = 你有聽過「幸運頻道」嗎？|想中獎的話，就盡量跟不同的人交換寶可夢，收集各種不同的ID號碼吧！
+GoldenrodDeptStore6FSuperNerdText = 逛累了的話，試試看販賣機的飲料吧，你的寶可夢也會很喜歡喔。
+GoldenrodDeptStore6FDirectoryText = 逛街累了嗎？來歇口氣吧！|6樓 休憩廣場
