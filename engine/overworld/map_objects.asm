@@ -165,11 +165,13 @@ HandleObjectAction:
 	ld hl, OBJECT_FLAGS1
 	add hl, bc
 	bit INVISIBLE_F, [hl]
-	jr nz, SetFacingStanding
+	jp nz, SetFacingStanding
+	call CheckFollowerOverlapsPlayer
+	jp z, SetFacingStanding
 	ld hl, OBJECT_FLAGS2
 	add hl, bc
 	bit OFF_SCREEN_F, [hl]
-	jr nz, SetFacingStanding
+	jp nz, SetFacingStanding
 	bit FROZEN_F, [hl]
 	jr nz, _CallFrozenObjectAction
 ; use first column (normal)
@@ -181,6 +183,8 @@ HandleFrozenObjectAction:
 	add hl, bc
 	bit INVISIBLE_F, [hl]
 	jr nz, SetFacingStanding
+	call CheckFollowerOverlapsPlayer
+	jr z, SetFacingStanding
 _CallFrozenObjectAction:
 ; use second column (frozen)
 	ld de, ObjectActionPairPointers + 2
@@ -199,6 +203,25 @@ CallObjectAction:
 	ld h, [hl]
 	ld l, a
 	call _hl_
+	ret
+
+CheckFollowerOverlapsPlayer:
+; Kanto TW: hide the follower while it occupies the player's tile (right after a warp)
+; so the two sprites do not overlap/flicker on the doorstep.
+	ld hl, OBJECT_MOVEMENT_TYPE
+	add hl, bc
+	ld a, [hl]
+	cp SPRITEMOVEDATA_FOLLOWING
+	ret nz
+	ld hl, OBJECT_MAP_X
+	add hl, bc
+	ld a, [wPlayerMapX]
+	cp [hl]
+	ret nz
+	ld hl, OBJECT_MAP_Y
+	add hl, bc
+	ld a, [wPlayerMapY]
+	cp [hl]
 	ret
 
 INCLUDE "engine/overworld/map_object_action.asm"

@@ -5,6 +5,7 @@
 	const ELMSLAB_POKE_BALL2
 	const ELMSLAB_POKE_BALL3
 	const ELMSLAB_OFFICER
+	const ELMSLAB_ETHAN
 
 ElmsLab_MapScripts:
 	def_scene_scripts
@@ -39,6 +40,7 @@ ElmsLabNoop5Scene:
 	end
 
 ElmsLabMoveElmCallback:
+	setevent EVENT_ELMSLAB_ETHAN_TW
 	checkscene
 	iftrue .Skip ; not SCENE_ELMSLAB_MEET_ELM
 	moveobject ELMSLAB_ELM, 3, 4
@@ -182,9 +184,9 @@ CyndaquilPokeBallScript:
 	givepoke CYNDAQUIL, 5, BERRY
 	closetext
 	readvar VAR_FACING
-	ifequal RIGHT, ElmDirectionsScript
+	ifequal RIGHT, EthanStarterBattleScript
 	applymovement PLAYER, AfterCyndaquilMovement
-	sjump ElmDirectionsScript
+	sjump EthanStarterBattleScript
 
 TotodilePokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_ELM
@@ -212,7 +214,7 @@ TotodilePokeBallScript:
 	givepoke TOTODILE, 5, BERRY
 	closetext
 	applymovement PLAYER, AfterTotodileMovement
-	sjump ElmDirectionsScript
+	sjump EthanStarterBattleScript
 
 ChikoritaPokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_ELM
@@ -240,13 +242,227 @@ ChikoritaPokeBallScript:
 	givepoke CHIKORITA, 5, BERRY
 	closetext
 	applymovement PLAYER, AfterChikoritaMovement
-	sjump ElmDirectionsScript
+	sjump EthanStarterBattleScript
 
 DidntChooseStarterScript:
 	writetext DidntChooseStarterText
 	waitbutton
 	closetext
 	end
+
+EthanStarterBattleScript:
+	turnobject PLAYER, DOWN
+	playsound SFX_ENTER_DOOR
+	appear ELMSLAB_ETHAN
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanEntersMovement
+	showemote EMOTE_SHOCK, ELMSLAB_ETHAN, 15
+	opentext
+	writetext EthanLabIntroText
+	waitbutton
+	closetext
+	turnobject ELMSLAB_ELM, DOWN
+	opentext
+	writetext ElmWelcomeEthanText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_CYNDAQUIL_FROM_ELM
+	iftrue .EthanPicksTotodile
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .EthanPicksChikorita
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanToCyndaquilMovement
+	disappear ELMSLAB_POKE_BALL1
+	setevent EVENT_CYNDAQUIL_POKEBALL_IN_ELMS_LAB
+	opentext
+	writetext EthanPicksCyndaquilText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	waitbutton
+	closetext
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanFromCyndaquilMovement
+	opentext
+	writetext EthanChallengeText
+	waitbutton
+	closetext
+	winlosstext EthanLabWinText, EthanLabLossText
+	setlasttalked ELMSLAB_ETHAN
+	loadtrainer CAL, ETHAN_CYNDAQUIL
+	sjump .StartBattle
+
+.EthanPicksTotodile:
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanToTotodileMovement
+	disappear ELMSLAB_POKE_BALL2
+	setevent EVENT_TOTODILE_POKEBALL_IN_ELMS_LAB
+	opentext
+	writetext EthanPicksTotodileText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	waitbutton
+	closetext
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanFromTotodileMovement
+	opentext
+	writetext EthanChallengeText
+	waitbutton
+	closetext
+	winlosstext EthanLabWinText, EthanLabLossText
+	setlasttalked ELMSLAB_ETHAN
+	loadtrainer CAL, CAL1
+	sjump .StartBattle
+
+.EthanPicksChikorita:
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanToChikoritaMovement
+	disappear ELMSLAB_POKE_BALL3
+	setevent EVENT_CHIKORITA_POKEBALL_IN_ELMS_LAB
+	opentext
+	writetext EthanPicksChikoritaText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	waitbutton
+	closetext
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanFromChikoritaMovement
+	opentext
+	writetext EthanChallengeText
+	waitbutton
+	closetext
+	winlosstext EthanLabWinText, EthanLabLossText
+	setlasttalked ELMSLAB_ETHAN
+	loadtrainer CAL, ETHAN_CHIKORITA
+
+.StartBattle:
+	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
+	startbattle
+	dontrestartmapmusic
+	reloadmap
+	special HealParty
+	opentext
+	writetext EthanAfterBattleText
+	waitbutton
+	closetext
+	applymovement ELMSLAB_ETHAN, ElmsLab_EthanLeavesMovement
+	disappear ELMSLAB_ETHAN
+	playsound SFX_ENTER_DOOR
+	waitsfx
+	playmapmusic
+	sjump ElmDirectionsScript
+
+ElmsLab_EthanEntersMovement:
+	step UP
+	step UP
+	step_end
+
+ElmsLab_EthanToCyndaquilMovement:
+	step RIGHT
+	step RIGHT
+	step UP
+	step_end
+
+ElmsLab_EthanFromCyndaquilMovement:
+	step DOWN
+	step LEFT
+	turn_head UP
+	step_end
+
+ElmsLab_EthanToTotodileMovement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step UP
+	step_end
+
+ElmsLab_EthanFromTotodileMovement:
+	step DOWN
+	step LEFT
+	step LEFT
+	turn_head UP
+	step_end
+
+ElmsLab_EthanToChikoritaMovement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step UP
+	step_end
+
+ElmsLab_EthanFromChikoritaMovement:
+	step DOWN
+	step LEFT
+	step LEFT
+	step LEFT
+	turn_head UP
+	step_end
+
+ElmsLab_EthanLeavesMovement:
+	step DOWN
+	step DOWN
+	step DOWN
+	step_end
+
+EthanLabIntroText:
+	text "響：空木博士，"
+	line "我來了！"
+	para "喔！這位就是"
+	line "從關都來的"
+	cont "<PLAY_G>嗎？"
+	para "我叫響，也是來"
+	line "領取第一隻"
+	cont "寶可夢的！"
+	done
+
+ElmWelcomeEthanText:
+	text "空木：哦！響，"
+	line "你來得正好！"
+	para "桌上還有兩隻"
+	line "寶可夢，"
+	cont "你也選一隻吧！"
+	done
+
+EthanPicksCyndaquilText:
+	text "響：那我就選"
+	line "這隻火屬性的"
+	cont "火球鼠了！"
+	done
+
+EthanPicksTotodileText:
+	text "響：那我就選"
+	line "這隻水屬性的"
+	cont "小鋸鱷了！"
+	done
+
+EthanPicksChikoritaText:
+	text "響：那我就選"
+	line "這隻草屬性的"
+	cont "菊草葉了！"
+	done
+
+EthanChallengeText:
+	text "響：<PLAY_G>，"
+	line "既然拿到了夥伴，"
+	cont "就來一場對戰吧！"
+	para "我想看看關都"
+	line "冠軍的實力！"
+	done
+
+EthanLabWinText:
+	text "響：哇！不愧是"
+	line "關都的冠軍，"
+	cont "果然好強啊！"
+	done
+
+EthanLabLossText:
+	text "響：太好了！"
+	line "我們的第一次對戰"
+	cont "贏下來了！"
+	done
+
+EthanAfterBattleText:
+	text "響：跟你對戰"
+	line "真是太熱血了！"
+	para "我也要帶著這隻"
+	line "夥伴去挑戰城都的"
+	cont "道館了！"
+	para "我們在城都的"
+	line "某處再見吧！"
+	done
 
 ElmDirectionsScript:
 	turnobject PLAYER, UP
@@ -1304,4 +1520,5 @@ ElmsLab_MapEvents:
 	object_event  7,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TotodilePokeBallScript, EVENT_TOTODILE_POKEBALL_IN_ELMS_LAB
 	object_event  8,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ChikoritaPokeBallScript, EVENT_CHIKORITA_POKEBALL_IN_ELMS_LAB
 	object_event  5,  3, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CopScript, EVENT_COP_IN_ELMS_LAB
+	object_event  4,  7, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_OW_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ELMSLAB_ETHAN_TW
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

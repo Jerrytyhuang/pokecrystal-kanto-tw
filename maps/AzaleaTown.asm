@@ -11,6 +11,7 @@
 	const AZALEATOWN_RIVAL
 	const AZALEATOWN_AZALEA_ROCKET3
 	const AZALEATOWN_KURT_OUTSIDE
+	const AZALEATOWN_ETHAN
 
 AzaleaTown_MapScripts:
 	def_scene_scripts
@@ -36,6 +37,7 @@ AzaleaTownFlypointCallback:
 
 AzaleaTownRivalBattleScene1:
 	moveobject AZALEATOWN_RIVAL, 11, 11
+	moveobject AZALEATOWN_ETHAN, 10, 10
 	turnobject PLAYER, RIGHT
 	showemote EMOTE_SHOCK, PLAYER, 15
 	special FadeOutMusic
@@ -46,6 +48,7 @@ AzaleaTownRivalBattleScene1:
 	sjump AzaleaTownRivalBattleScript
 
 AzaleaTownRivalBattleScene2:
+	moveobject AZALEATOWN_ETHAN, 10, 11
 	turnobject PLAYER, RIGHT
 	showemote EMOTE_SHOCK, PLAYER, 15
 	special FadeOutMusic
@@ -66,7 +69,7 @@ AzaleaTownRivalBattleScript:
 	iftrue .Chikorita
 	winlosstext AzaleaTownRivalWinText, AzaleaTownRivalLossText
 	setlasttalked AZALEATOWN_RIVAL
-	loadtrainer RIVAL1, RIVAL1_2_TOTODILE
+	loadtrainer RIVAL1, RIVAL1_2_CHIKORITA
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -75,7 +78,7 @@ AzaleaTownRivalBattleScript:
 .Totodile:
 	winlosstext AzaleaTownRivalWinText, AzaleaTownRivalLossText
 	setlasttalked AZALEATOWN_RIVAL
-	loadtrainer RIVAL1, RIVAL1_2_CHIKORITA
+	loadtrainer RIVAL1, RIVAL1_2_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -84,7 +87,7 @@ AzaleaTownRivalBattleScript:
 .Chikorita:
 	winlosstext AzaleaTownRivalWinText, AzaleaTownRivalLossText
 	setlasttalked AZALEATOWN_RIVAL
-	loadtrainer RIVAL1, RIVAL1_2_CYNDAQUIL
+	loadtrainer RIVAL1, RIVAL1_2_TOTODILE
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -100,8 +103,53 @@ AzaleaTownRivalBattleScript:
 	applymovement AZALEATOWN_RIVAL, AzaleaTownRivalBattleExitMovement
 	playsound SFX_EXIT_BUILDING
 	disappear AZALEATOWN_RIVAL
-	setscene SCENE_AZALEATOWN_NOOP
 	waitsfx
+	; Ethan (響) immediate follow-up battle (no heal between)
+	turnobject PLAYER, RIGHT
+	appear AZALEATOWN_ETHAN
+	applymovement AZALEATOWN_ETHAN, AzaleaTownEthanApproachMovement
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext AzaleaTownEthanBeforeText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .EthanTotodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .EthanChikorita
+	winlosstext AzaleaTownEthanWinText, AzaleaTownEthanLossText
+	setlasttalked AZALEATOWN_ETHAN
+	loadtrainer CAL, ETHAN_2_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanAfter
+
+.EthanTotodile:
+	winlosstext AzaleaTownEthanWinText, AzaleaTownEthanLossText
+	setlasttalked AZALEATOWN_ETHAN
+	loadtrainer CAL, ETHAN_2_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanAfter
+
+.EthanChikorita:
+	winlosstext AzaleaTownEthanWinText, AzaleaTownEthanLossText
+	setlasttalked AZALEATOWN_ETHAN
+	loadtrainer CAL, ETHAN_2_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.EthanAfter:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext AzaleaTownEthanAfterText
+	waitbutton
+	closetext
+	applymovement AZALEATOWN_ETHAN, AzaleaTownEthanExitMovement
+	disappear AZALEATOWN_ETHAN
+	setscene SCENE_AZALEATOWN_NOOP
 	playmapmusic
 	end
 
@@ -236,6 +284,20 @@ AzaleaTownRivalBattleExitMovement:
 	step LEFT
 	step_end
 
+AzaleaTownEthanApproachMovement:
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step_end
+
+AzaleaTownEthanExitMovement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step_end
+
 AzaleaTownPlayerLeavesKurtsHouseMovement:
 	step LEFT
 	step LEFT
@@ -285,6 +347,34 @@ AzaleaTownRivalAfterText:
 AzaleaTownRivalLossText:
 	text "……哼！"
 	line "我就知道你在說謊。"
+	done
+
+AzaleaTownEthanBeforeText:
+	text "響：<PLAYER>！"
+	line "這下可別想只靠"
+	cont "皮卡丘打贏了喔！"
+	para "我在32號道路收服了"
+	line "不怕電系的烏波，"
+	cont "還孵化了博士的蛋！"
+	para "趁你剛打完那傢伙，"
+	line "接招吧！"
+	done
+
+AzaleaTownEthanWinText:
+	text "響：可惡……"
+	line "連烏波都擋不住嗎！"
+	done
+
+AzaleaTownEthanLossText:
+	text "響：太棒了！"
+	line "特訓真的有效！"
+	done
+
+AzaleaTownEthanAfterText:
+	text "響：果然是冠軍，"
+	line "沒那麼容易追上。"
+	para "我會再跟夥伴們"
+	line "好好鍛鍊的！"
 	done
 
 AzaleaTownRocket1Text:
@@ -447,4 +537,5 @@ AzaleaTown_MapEvents:
 	object_event 11, 10, SPRITE_AZALEA_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_AZALEA_TOWN
 	object_event 10, 16, SPRITE_AZALEA_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AzaleaTownRocket2Script, EVENT_SLOWPOKE_WELL_ROCKETS
 	object_event  6,  5, SPRITE_KURT_OUTSIDE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, AzaleaTownKurtScript, EVENT_AZALEA_TOWN_KURT
+	object_event 10, 10, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_AZALEA_TOWN
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

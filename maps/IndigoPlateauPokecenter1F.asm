@@ -5,6 +5,7 @@
 	const INDIGOPLATEAUPOKECENTER1F_RIVAL
 	const INDIGOPLATEAUPOKECENTER1F_GRAMPS
 	const INDIGOPLATEAUPOKECENTER1F_ABRA
+	const INDIGOPLATEAUPOKECENTER1F_ETHAN
 
 IndigoPlateauPokecenter1F_MapScripts:
 	def_scene_scripts
@@ -53,6 +54,7 @@ PlateauRivalBattle1:
 	ifequal FRIDAY, PlateauRivalScriptDone
 	ifequal SATURDAY, PlateauRivalScriptDone
 	moveobject INDIGOPLATEAUPOKECENTER1F_RIVAL, 17, 9
+	moveobject INDIGOPLATEAUPOKECENTER1F_ETHAN, 17, 9
 	appear INDIGOPLATEAUPOKECENTER1F_RIVAL
 	turnobject PLAYER, DOWN
 	showemote EMOTE_SHOCK, PLAYER, 15
@@ -61,7 +63,13 @@ PlateauRivalBattle1:
 	applymovement INDIGOPLATEAUPOKECENTER1F_RIVAL, PlateauRivalMovement1
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	turnobject PLAYER, RIGHT
-	sjump PlateauRivalBattleCommon
+	scall PlateauRivalBattleCommon
+	; Ethan (響) immediate follow-up battle (no heal between)
+	appear INDIGOPLATEAUPOKECENTER1F_ETHAN
+	applymovement INDIGOPLATEAUPOKECENTER1F_ETHAN, PlateauRivalMovement1
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	turnobject PLAYER, RIGHT
+	sjump PlateauEthanBattleCommon
 
 PlateauRivalBattle2:
 	checkevent EVENT_BEAT_RIVAL_IN_MT_MOON
@@ -74,6 +82,7 @@ PlateauRivalBattle2:
 	ifequal THURSDAY, PlateauRivalScriptDone
 	ifequal FRIDAY, PlateauRivalScriptDone
 	ifequal SATURDAY, PlateauRivalScriptDone
+	moveobject INDIGOPLATEAUPOKECENTER1F_ETHAN, 16, 9
 	appear INDIGOPLATEAUPOKECENTER1F_RIVAL
 	turnobject PLAYER, DOWN
 	showemote EMOTE_SHOCK, PLAYER, 15
@@ -82,6 +91,13 @@ PlateauRivalBattle2:
 	applymovement INDIGOPLATEAUPOKECENTER1F_RIVAL, PlateauRivalMovement2
 	playmusic MUSIC_RIVAL_ENCOUNTER
 	turnobject PLAYER, LEFT
+	scall PlateauRivalBattleCommon
+	; Ethan (響) immediate follow-up battle (no heal between)
+	appear INDIGOPLATEAUPOKECENTER1F_ETHAN
+	applymovement INDIGOPLATEAUPOKECENTER1F_ETHAN, PlateauRivalMovement2
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	turnobject PLAYER, LEFT
+	sjump PlateauEthanBattleCommon
 PlateauRivalBattleCommon:
 	opentext
 	writetext PlateauRivalText1
@@ -95,7 +111,7 @@ PlateauRivalBattleCommon:
 	; Cyndaquil
 	winlosstext PlateauRivalWinText, PlateauRivalLoseText
 	setlasttalked INDIGOPLATEAUPOKECENTER1F_RIVAL
-	loadtrainer RIVAL2, RIVAL2_2_TOTODILE
+	loadtrainer RIVAL2, RIVAL2_2_CHIKORITA
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -104,7 +120,7 @@ PlateauRivalBattleCommon:
 .Totodile:
 	winlosstext PlateauRivalWinText, PlateauRivalLoseText
 	setlasttalked INDIGOPLATEAUPOKECENTER1F_RIVAL
-	loadtrainer RIVAL2, RIVAL2_2_CHIKORITA
+	loadtrainer RIVAL2, RIVAL2_2_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -113,7 +129,7 @@ PlateauRivalBattleCommon:
 .Chikorita:
 	winlosstext PlateauRivalWinText, PlateauRivalLoseText
 	setlasttalked INDIGOPLATEAUPOKECENTER1F_RIVAL
-	loadtrainer RIVAL2, RIVAL2_2_CYNDAQUIL
+	loadtrainer RIVAL2, RIVAL2_2_TOTODILE
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -128,6 +144,50 @@ PlateauRivalPostBattle:
 	turnobject PLAYER, DOWN
 	applymovement INDIGOPLATEAUPOKECENTER1F_RIVAL, PlateauRivalLeavesMovement
 	disappear INDIGOPLATEAUPOKECENTER1F_RIVAL
+	end
+
+PlateauEthanBattleCommon:
+	opentext
+	writetext PlateauEthanText1
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .Totodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .Chikorita
+	winlosstext PlateauEthanWinText, PlateauEthanLoseText
+	setlasttalked INDIGOPLATEAUPOKECENTER1F_ETHAN
+	loadtrainer CAL, ETHAN_7_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .PostBattle
+
+.Totodile:
+	winlosstext PlateauEthanWinText, PlateauEthanLoseText
+	setlasttalked INDIGOPLATEAUPOKECENTER1F_ETHAN
+	loadtrainer CAL, ETHAN_7_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .PostBattle
+
+.Chikorita:
+	winlosstext PlateauEthanWinText, PlateauEthanLoseText
+	setlasttalked INDIGOPLATEAUPOKECENTER1F_ETHAN
+	loadtrainer CAL, ETHAN_7_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.PostBattle:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext PlateauEthanText2
+	waitbutton
+	closetext
+	turnobject PLAYER, DOWN
+	applymovement INDIGOPLATEAUPOKECENTER1F_ETHAN, PlateauRivalLeavesMovement
+	disappear INDIGOPLATEAUPOKECENTER1F_ETHAN
 	setscene SCENE_INDIGOPLATEAUPOKECENTER1F_RIVAL_BATTLE
 	playmapmusic
 	setflag ENGINE_INDIGO_PLATEAU_RIVAL_FIGHT
@@ -213,6 +273,32 @@ IndigoPlateauPokecenter1FCooltrainerMText:
 
 	para "lose, you have to"
 	line "start all over!"
+	done
+
+PlateauEthanText1:
+	text "響：<PLAYER>！"
+	line "我們在石英高原"
+	cont "再次碰頭了呢！"
+	para "既然都要挑戰"
+	line "四天王，就先跟"
+	cont "我再來一場吧！"
+	done
+
+PlateauEthanWinText:
+	text "響：唔……"
+	line "還是贏不了你！"
+	done
+
+PlateauEthanLoseText:
+	text "響：太棒了！"
+	line "我的夥伴們最棒了！"
+	done
+
+PlateauEthanText2:
+	text "響：呼，真是一場"
+	line "痛快的對戰！"
+	para "四天王那邊就靠你"
+	line "去大顯身手囉！"
 	done
 
 PlateauRivalText1:
@@ -322,3 +408,4 @@ IndigoPlateauPokecenter1F_MapEvents:
 	object_event 16,  9, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_INDIGO_PLATEAU_POKECENTER_RIVAL
 	object_event  1,  9, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TeleportGuyScript, EVENT_TELEPORT_GUY
 	object_event  0,  9, SPRITE_JYNX, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AbraScript, EVENT_TELEPORT_GUY
+	object_event 16,  9, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_INDIGO_PLATEAU_POKECENTER_RIVAL

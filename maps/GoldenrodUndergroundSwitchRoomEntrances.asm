@@ -51,6 +51,7 @@ ENDM
 	const GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_POKE_BALL1
 	const GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_POKE_BALL2
 	const GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL
+	const GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
 
 GoldenrodUndergroundSwitchRoomEntrances_MapScripts:
 	def_scene_scripts
@@ -95,6 +96,16 @@ UndergroundRivalScene1:
 	applymovement GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL, UndergroundRivalRetreatMovement1
 	playsound SFX_EXIT_BUILDING
 	disappear GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL
+	waitsfx
+	; Ethan (響) immediate follow-up battle (no heal between)
+	playsound SFX_EXIT_BUILDING
+	appear GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
+	waitsfx
+	applymovement GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN, UndergroundRivalApproachMovement1
+	scall UndergroundEthanBattleScript
+	applymovement GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN, UndergroundRivalRetreatMovement1
+	playsound SFX_EXIT_BUILDING
+	disappear GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
 	setscene SCENE_GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_NOOP
 	waitsfx
 	playmapmusic
@@ -114,6 +125,16 @@ UndergroundRivalScene2:
 	applymovement GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL, UndergroundRivalRetreatMovement2
 	playsound SFX_EXIT_BUILDING
 	disappear GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL
+	waitsfx
+	; Ethan (響) immediate follow-up battle (no heal between)
+	playsound SFX_EXIT_BUILDING
+	appear GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
+	waitsfx
+	applymovement GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN, UndergroundRivalApproachMovement2
+	scall UndergroundEthanBattleScript
+	applymovement GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN, UndergroundRivalRetreatMovement2
+	playsound SFX_EXIT_BUILDING
+	disappear GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
 	setscene SCENE_GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_NOOP
 	waitsfx
 	playmapmusic
@@ -137,7 +158,7 @@ UndergroundRivalBattleScript:
 	iftrue .Chikorita
 	winlosstext UndergroundRivalWinText, UndergroundRivalLossText
 	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL
-	loadtrainer RIVAL1, RIVAL1_4_TOTODILE
+	loadtrainer RIVAL1, RIVAL1_4_CHIKORITA
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -146,7 +167,7 @@ UndergroundRivalBattleScript:
 .Totodile:
 	winlosstext UndergroundRivalWinText, UndergroundRivalLossText
 	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL
-	loadtrainer RIVAL1, RIVAL1_4_CHIKORITA
+	loadtrainer RIVAL1, RIVAL1_4_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -155,7 +176,7 @@ UndergroundRivalBattleScript:
 .Chikorita:
 	winlosstext UndergroundRivalWinText, UndergroundRivalLossText
 	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_RIVAL
-	loadtrainer RIVAL1, RIVAL1_4_CYNDAQUIL
+	loadtrainer RIVAL1, RIVAL1_4_TOTODILE
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -165,6 +186,48 @@ UndergroundRivalBattleScript:
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
 	writetext UndergroundRivalAfterText
+	waitbutton
+	closetext
+	end
+
+UndergroundEthanBattleScript:
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext UndergroundEthanBeforeText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .Totodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .Chikorita
+	winlosstext UndergroundEthanWinText, UndergroundEthanLossText
+	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
+	loadtrainer CAL, ETHAN_4_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .Finish
+
+.Totodile:
+	winlosstext UndergroundEthanWinText, UndergroundEthanLossText
+	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
+	loadtrainer CAL, ETHAN_4_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .Finish
+
+.Chikorita:
+	winlosstext UndergroundEthanWinText, UndergroundEthanLossText
+	setlasttalked GOLDENRODUNDERGROUNDSWITCHROOMENTRANCES_ETHAN
+	loadtrainer CAL, ETHAN_4_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.Finish:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext UndergroundEthanAfterText
 	waitbutton
 	closetext
 	end
@@ -523,6 +586,34 @@ UndergroundRivalRetreatMovement2:
 	step UP
 	step_end
 
+UndergroundEthanBeforeText:
+	text "響：<PLAYER>！"
+	line "我也追著火箭隊的"
+	cont "線索來到這裡了。"
+	para "為了追上你的背影，"
+	line "我跟銀都有在努力"
+	cont "特訓喔。"
+	para "現在就用我的全力"
+	line "六隻陣容來挑戰你！"
+	done
+
+UndergroundEthanWinText:
+	text "響：太強了……"
+	line "這就是關都冠軍的"
+	cont "真正實力嗎……"
+	done
+
+UndergroundEthanLossText:
+	text "響：我辦到了！"
+	line "終於追上這座高牆！"
+	done
+
+UndergroundEthanAfterText:
+	text "響：呼……不愧是你！"
+	line "火箭隊就交給你去"
+	cont "解決吧，加油！"
+	done
+
 UndergroundRivalBeforeText:
 	text "Hold it!"
 
@@ -825,3 +916,4 @@ GoldenrodUndergroundSwitchRoomEntrances_MapEvents:
 	object_event  1, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GoldenrodUndergroundSwitchRoomEntrancesSmokeBall, EVENT_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES_SMOKE_BALL
 	object_event 14,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GoldenrodUndergroundSwitchRoomEntrancesFullHeal, EVENT_GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES_FULL_HEAL
 	object_event 23,  3, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_GOLDENROD_UNDERGROUND
+	object_event 23,  3, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_GOLDENROD_UNDERGROUND

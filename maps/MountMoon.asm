@@ -1,5 +1,6 @@
 	object_const_def
 	const MOUNTMOON_RIVAL
+	const MOUNTMOON_ETHAN
 
 MountMoon_MapScripts:
 	def_scene_scripts
@@ -32,7 +33,7 @@ MountMoonRivalBattleScript:
 	iftrue .Chikorita
 	winlosstext MountMoonRivalTextWin, MountMoonRivalTextLoss
 	setlasttalked MOUNTMOON_RIVAL
-	loadtrainer RIVAL2, RIVAL2_1_TOTODILE
+	loadtrainer RIVAL2, RIVAL2_1_CHIKORITA
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -41,7 +42,7 @@ MountMoonRivalBattleScript:
 .Totodile:
 	winlosstext MountMoonRivalTextWin, MountMoonRivalTextLoss
 	setlasttalked MOUNTMOON_RIVAL
-	loadtrainer RIVAL2, RIVAL2_1_CHIKORITA
+	loadtrainer RIVAL2, RIVAL2_1_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -50,7 +51,7 @@ MountMoonRivalBattleScript:
 .Chikorita:
 	winlosstext MountMoonRivalTextWin, MountMoonRivalTextLoss
 	setlasttalked MOUNTMOON_RIVAL
-	loadtrainer RIVAL2, RIVAL2_1_CYNDAQUIL
+	loadtrainer RIVAL2, RIVAL2_1_TOTODILE
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -64,12 +65,62 @@ MountMoonRivalBattleScript:
 	closetext
 	applymovement MOUNTMOON_RIVAL, MountMoonRivalMovementAfter
 	disappear MOUNTMOON_RIVAL
+	; Ethan (響) immediate follow-up battle (no heal between)
+	applymovement MOUNTMOON_ETHAN, MountMoonEthanMovementBefore
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext MountMoonEthanTextBefore
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .EthanTotodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .EthanChikorita
+	winlosstext MountMoonEthanTextWin, MountMoonEthanTextLoss
+	setlasttalked MOUNTMOON_ETHAN
+	loadtrainer CAL, ETHAN_6_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanFinish
+
+.EthanTotodile:
+	winlosstext MountMoonEthanTextWin, MountMoonEthanTextLoss
+	setlasttalked MOUNTMOON_ETHAN
+	loadtrainer CAL, ETHAN_6_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanFinish
+
+.EthanChikorita:
+	winlosstext MountMoonEthanTextWin, MountMoonEthanTextLoss
+	setlasttalked MOUNTMOON_ETHAN
+	loadtrainer CAL, ETHAN_6_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.EthanFinish:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext MountMoonEthanTextAfter
+	waitbutton
+	closetext
+	applymovement MOUNTMOON_ETHAN, MountMoonRivalMovementAfter
+	disappear MOUNTMOON_ETHAN
 	setscene SCENE_MOUNTMOON_NOOP
 	setevent EVENT_BEAT_RIVAL_IN_MT_MOON
 	playmapmusic
 	end
 
 MountMoonRivalMovementBefore:
+	step LEFT
+	step LEFT
+	step LEFT
+	step_end
+
+MountMoonEthanMovementBefore:
+	step LEFT
 	step LEFT
 	step LEFT
 	step LEFT
@@ -84,6 +135,31 @@ MountMoonRivalMovementAfter:
 	step DOWN
 	step DOWN
 	step_end
+
+MountMoonEthanTextBefore:
+	text "響：<PLAYER>！"
+	line "好久不見了！"
+	para "既然來到月見山，"
+	line "就讓我也用鍛鍊好的"
+	cont "隊伍跟你再戰一場！"
+	done
+
+MountMoonEthanTextWin:
+	text "響：呼……"
+	line "果然還是差一點！"
+	done
+
+MountMoonEthanTextLoss:
+	text "響：太好了！"
+	line "我也成長不少吧！"
+	done
+
+MountMoonEthanTextAfter:
+	text "響：跟夥伴一起"
+	line "變強的感覺真好。"
+	para "下次在石英高原"
+	line "再一決勝負吧！"
+	done
 
 MountMoonRivalTextBefore:
 	text "<……> <……> <……>"
@@ -177,3 +253,4 @@ MountMoon_MapEvents:
 
 	def_object_events
 	object_event  7,  3, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_MT_MOON_RIVAL
+	object_event  8,  3, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_MT_MOON_RIVAL

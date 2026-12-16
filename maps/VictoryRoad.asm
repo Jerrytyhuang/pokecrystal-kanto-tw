@@ -5,6 +5,7 @@
 	const VICTORYROAD_POKE_BALL3
 	const VICTORYROAD_POKE_BALL4
 	const VICTORYROAD_POKE_BALL5
+	const VICTORYROAD_ETHAN
 
 VictoryRoad_MapScripts:
 	def_scene_scripts
@@ -30,6 +31,14 @@ VictoryRoadRivalLeft:
 	scall VictoryRoadRivalNext
 	applymovement VICTORYROAD_RIVAL, VictoryRoadRivalBattleExitMovement1
 	disappear VICTORYROAD_RIVAL
+	; Ethan (響) immediate follow-up battle (no heal between)
+	moveobject VICTORYROAD_ETHAN, 18, 11
+	turnobject PLAYER, DOWN
+	appear VICTORYROAD_ETHAN
+	applymovement VICTORYROAD_ETHAN, VictoryRoadRivalBattleApproachMovement1
+	scall VictoryRoadEthanNext
+	applymovement VICTORYROAD_ETHAN, VictoryRoadRivalBattleExitMovement1
+	disappear VICTORYROAD_ETHAN
 	setscene SCENE_VICTORYROAD_NOOP
 	playmapmusic
 	end
@@ -44,6 +53,13 @@ VictoryRoadRivalRight:
 	scall VictoryRoadRivalNext
 	applymovement VICTORYROAD_RIVAL, VictoryRoadRivalBattleExitMovement2
 	disappear VICTORYROAD_RIVAL
+	; Ethan (響) immediate follow-up battle (no heal between)
+	turnobject PLAYER, DOWN
+	appear VICTORYROAD_ETHAN
+	applymovement VICTORYROAD_ETHAN, VictoryRoadRivalBattleApproachMovement2
+	scall VictoryRoadEthanNext
+	applymovement VICTORYROAD_ETHAN, VictoryRoadRivalBattleExitMovement2
+	disappear VICTORYROAD_ETHAN
 	setscene SCENE_VICTORYROAD_NOOP
 	playmapmusic
 	end
@@ -62,7 +78,7 @@ VictoryRoadRivalNext:
 	iftrue .GotChikorita
 	winlosstext VictoryRoadRivalDefeatText, VictoryRoadRivalVictoryText
 	setlasttalked VICTORYROAD_RIVAL
-	loadtrainer RIVAL1, RIVAL1_5_TOTODILE
+	loadtrainer RIVAL1, RIVAL1_5_CHIKORITA
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -71,7 +87,7 @@ VictoryRoadRivalNext:
 .GotTotodile:
 	winlosstext VictoryRoadRivalDefeatText, VictoryRoadRivalVictoryText
 	setlasttalked VICTORYROAD_RIVAL
-	loadtrainer RIVAL1, RIVAL1_5_CHIKORITA
+	loadtrainer RIVAL1, RIVAL1_5_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -80,7 +96,7 @@ VictoryRoadRivalNext:
 .GotChikorita:
 	winlosstext VictoryRoadRivalDefeatText, VictoryRoadRivalVictoryText
 	setlasttalked VICTORYROAD_RIVAL
-	loadtrainer RIVAL1, RIVAL1_5_CYNDAQUIL
+	loadtrainer RIVAL1, RIVAL1_5_TOTODILE
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -90,6 +106,49 @@ VictoryRoadRivalNext:
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
 	writetext VictoryRoadRivalAfterText
+	waitbutton
+	closetext
+	end
+
+VictoryRoadEthanNext:
+	turnobject PLAYER, DOWN
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext VictoryRoadEthanBeforeText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .GotTotodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .GotChikorita
+	winlosstext VictoryRoadEthanDefeatText, VictoryRoadEthanVictoryText
+	setlasttalked VICTORYROAD_ETHAN
+	loadtrainer CAL, ETHAN_5_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .AfterBattle
+
+.GotTotodile:
+	winlosstext VictoryRoadEthanDefeatText, VictoryRoadEthanVictoryText
+	setlasttalked VICTORYROAD_ETHAN
+	loadtrainer CAL, ETHAN_5_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .AfterBattle
+
+.GotChikorita:
+	winlosstext VictoryRoadEthanDefeatText, VictoryRoadEthanVictoryText
+	setlasttalked VICTORYROAD_ETHAN
+	loadtrainer CAL, ETHAN_5_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.AfterBattle:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext VictoryRoadEthanAfterText
 	waitbutton
 	closetext
 	end
@@ -160,6 +219,35 @@ VictoryRoadRivalBattleExitMovement2:
 	step DOWN
 	step DOWN
 	step_end
+
+VictoryRoadEthanBeforeText:
+	text "響：<PLAYER>！"
+	line "在挑戰聯盟之前，"
+	cont "最後還有一關喔！"
+	para "我和銀一樣，"
+	line "為了超越你這座高牆"
+	cont "努力變強了。"
+	para "就讓我用全力六隻"
+	line "考驗你的實力吧！"
+	done
+
+VictoryRoadEthanDefeatText:
+	text "響：果然……"
+	line "還是贏不了你啊！"
+	done
+
+VictoryRoadEthanVictoryText:
+	text "響：太棒了！"
+	line "我終於贏過你了！"
+	done
+
+VictoryRoadEthanAfterText:
+	text "響：連打十二隻"
+	line "精銳都能站到最後，"
+	cont "真不愧是<PLAYER>！"
+	para "石英高原的舞台"
+	line "就在前面，加油！"
+	done
 
 VictoryRoadRivalBeforeText:
 	text "Hold it."
@@ -266,3 +354,4 @@ VictoryRoad_MapEvents:
 	object_event 18, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VictoryRoadFullRestore, EVENT_VICTORY_ROAD_FULL_RESTORE
 	object_event 15, 48, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VictoryRoadFullHeal, EVENT_VICTORY_ROAD_FULL_HEAL
 	object_event  7, 38, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, VictoryRoadHPUp, EVENT_VICTORY_ROAD_HP_UP
+	object_event 18, 13, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_VICTORY_ROAD

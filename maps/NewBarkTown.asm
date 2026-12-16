@@ -2,6 +2,7 @@
 	const NEWBARKTOWN_TEACHER
 	const NEWBARKTOWN_FISHER
 	const NEWBARKTOWN_RIVAL
+	const NEWBARKTOWN_ELM
 
 NewBarkTown_MapScripts:
 	def_scene_scripts
@@ -23,34 +24,27 @@ NewBarkTownFlypointCallback:
 	endcallback
 
 NewBarkTownWelcomeRow6Scene:
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow6Movement
-	scall NewBarkTownWelcomeScript
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow6Movement
-	end
+	applymovement NEWBARKTOWN_ELM, NewBarkTownElmToRow6Movement
+	sjump NewBarkTownWelcomeScript
 
 NewBarkTownWelcomeRow7Scene:
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow7Movement
-	scall NewBarkTownWelcomeScript
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow7Movement
-	end
+	applymovement NEWBARKTOWN_ELM, NewBarkTownElmToRow7Movement
+	sjump NewBarkTownWelcomeScript
 
 NewBarkTownWelcomeRow8Scene:
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow8Movement
-	scall NewBarkTownWelcomeScript
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow8Movement
-	end
+	applymovement NEWBARKTOWN_ELM, NewBarkTownElmToRow8Movement
+	sjump NewBarkTownWelcomeScript
 
 NewBarkTownWelcomeRow9Scene:
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherToRow9Movement
-	scall NewBarkTownWelcomeScript
-	applymovement NEWBARKTOWN_TEACHER, NewBarkTownTeacherBackFromRow9Movement
-	end
+	applymovement NEWBARKTOWN_ELM, NewBarkTownElmToRow9Movement
+	sjump NewBarkTownWelcomeScript
 
 NewBarkTownWelcomeScript:
-; Kanto TW (round 2): the first step into Johto.  One time: the scene var and
-; EVENT_ENTERED_JOHTO_TW (the trainer card switches to the Johto style).
+; Kanto TW (round 2): Prof. Elm greets the player on their first step into Johto,
+; switches Trainer Card to Johto style, and escorts them into Elm's Lab.
 	turnobject PLAYER, LEFT
-	turnobject NEWBARKTOWN_TEACHER, RIGHT
+	turnobject NEWBARKTOWN_ELM, RIGHT
+	showemote EMOTE_SHOCK, NEWBARKTOWN_ELM, 15
 	opentext
 	writetext NewBarkTownWelcomeText
 	waitbutton
@@ -61,7 +55,36 @@ NewBarkTownWelcomeScript:
 	waitsfx
 	waitbutton
 	closetext
+	warp ELMS_LAB, 4, 11
 	end
+
+NewBarkTownElmToRow6Movement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step UP
+	step_end
+
+NewBarkTownElmToRow7Movement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step_end
+
+NewBarkTownElmToRow8Movement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step DOWN
+	step_end
+
+NewBarkTownElmToRow9Movement:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step DOWN
+	step DOWN
+	step_end
 
 NewBarkTownKrisHouseDoor:
 	jumptext NewBarkTownKrisHouseDoorText
@@ -351,20 +374,18 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step_end
 
 NewBarkTownWelcomeText:
-	text "哎呀！"
-	line "你是從關都"
-	cont "過來的訓練家吧？"
+	text "空木：喔！你就是"
+	line "從關都過來的"
+	cont "訓練家吧？"
 	para "恭喜你！"
 	line "你已經踏上城都"
 	cont "地區的第一步了！"
-	para "這裡是若葉鎮，"
-	line "一個吹著"
-	cont "新開始之風的城鎮。"
-	para "空木博士的研究所"
-	line "就在城鎮的北邊。"
-	para "大木博士好像"
-	line "有跟他聯絡過，"
-	cont "他一直在等你喔！"
+	para "我是空木博士，"
+	line "大木博士已經"
+	cont "跟我聯絡過了，"
+	cont "我一直在等你呢。"
+	para "來，先跟我進"
+	line "研究所再說吧！"
 	done
 
 NewBarkTownJohtoCardText:
@@ -485,4 +506,5 @@ NewBarkTown_MapEvents:
 	object_event  6,  8, SPRITE_TEACHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, NewBarkTownTeacherScript, -1
 	object_event 12,  9, SPRITE_FISHER, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, NewBarkTownFisherScript, -1
 	object_event  3,  2, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, NewBarkTownRivalScript, EVENT_RIVAL_NEW_BARK_TOWN
+	object_event 13,  7, SPRITE_ELM, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ENTERED_JOHTO_TW
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

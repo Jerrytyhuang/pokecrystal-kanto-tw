@@ -97,9 +97,32 @@ DEF NUM_CRYSTAL_RIVAL1 EQU const_value - 1 ; Kanto TW: Crystal's own rival fight
 	; era1-gen end
 
 	trainerclass CAL ; c
-	const CAL1 ; unused
+	const CAL1 ; unused (Ethan Totodile)
 	const CAL2
 	const CAL3
+	const ETHAN_CHIKORITA
+	const ETHAN_CYNDAQUIL
+	const ETHAN_1_TOTODILE
+	const ETHAN_1_CHIKORITA
+	const ETHAN_1_CYNDAQUIL
+	const ETHAN_2_TOTODILE
+	const ETHAN_2_CHIKORITA
+	const ETHAN_2_CYNDAQUIL
+	const ETHAN_3_TOTODILE
+	const ETHAN_3_CHIKORITA
+	const ETHAN_3_CYNDAQUIL
+	const ETHAN_4_TOTODILE
+	const ETHAN_4_CHIKORITA
+	const ETHAN_4_CYNDAQUIL
+	const ETHAN_5_TOTODILE
+	const ETHAN_5_CHIKORITA
+	const ETHAN_5_CYNDAQUIL
+	const ETHAN_6_TOTODILE
+	const ETHAN_6_CHIKORITA
+	const ETHAN_6_CYNDAQUIL
+	const ETHAN_7_TOTODILE
+	const ETHAN_7_CHIKORITA
+	const ETHAN_7_CYNDAQUIL
 
 	trainerclass BRUNO ; d
 	const BRUNO1

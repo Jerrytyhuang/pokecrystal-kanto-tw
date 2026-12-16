@@ -1317,6 +1317,8 @@ TW_BGReadRow:
 ; wTWAttrDirty: 1 = start, 2-6 = next chunk 1-5.
 TW_VBlankTilesAttrs::
 	ld a, [wTWAttrDirty]
+	cp 7
+	jp z, .textbox
 	dec a
 	cp 6
 	jr c, .chunk_ok
@@ -1373,6 +1375,38 @@ TW_VBlankTilesAttrs::
 	xor a
 	ldh [rVBK], a
 	tw_bg_rows 3
+	ldh a, [hSPBuffer]
+	ld l, a
+	ldh a, [hSPBuffer + 1]
+	ld h, a
+	ld sp, hl
+	ret
+
+.textbox
+	xor a
+	ld [wTWAttrDirty], a
+	ld de, TEXTBOX_INNERY * BG_MAP_WIDTH
+	ldh a, [hBGMapAddress]
+	add e
+	ld e, a
+	ldh a, [hBGMapAddress + 1]
+	adc d
+	ld d, a
+	ld [hSPBuffer], sp
+	ld hl, wAttrmap + TEXTBOX_INNERY * SCREEN_WIDTH
+	ld sp, hl
+	ld h, d
+	ld l, e
+	ld a, 1
+	ldh [rVBK], a
+	tw_bg_rows TEXTBOX_INNERH
+	ld hl, wTilemap + TEXTBOX_INNERY * SCREEN_WIDTH
+	ld sp, hl
+	ld h, d
+	ld l, e
+	xor a
+	ldh [rVBK], a
+	tw_bg_rows TEXTBOX_INNERH
 	ldh a, [hSPBuffer]
 	ld l, a
 	ldh a, [hSPBuffer + 1]
@@ -2715,8 +2749,13 @@ TW_ScrollTextAttrs::
 	call ByteFill
 	pop af
 	ldh [rWBK], a
-	; send attributes and tile ids together (mode 1 sends tile ids only)
-	ld a, 1
+	; send attributes and tile ids together (mode 1 sends tile ids only);
+	; 7 = transfer all TEXTBOX_INNERH rows in one VBlank so TextScroll never
+	; shows a half-scrolled line.
+	ld a, [wTWAttrDirty]
+	and a
+	ret nz
+	ld a, 7
 	ld [wTWAttrDirty], a
 	ret
 

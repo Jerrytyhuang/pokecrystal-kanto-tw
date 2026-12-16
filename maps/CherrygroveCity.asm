@@ -4,6 +4,7 @@
 	const CHERRYGROVECITY_TEACHER
 	const CHERRYGROVECITY_YOUNGSTER
 	const CHERRYGROVECITY_FISHER
+	const CHERRYGROVECITY_ETHAN
 
 CherrygroveCity_MapScripts:
 	def_scene_scripts
@@ -100,7 +101,12 @@ CherrygroveCityGuideGent:
 
 CherrygroveRivalSceneSouth:
 	moveobject CHERRYGROVECITY_RIVAL, 39, 7
+	moveobject CHERRYGROVECITY_ETHAN, 38, 8
+	sjump CherrygroveRivalSceneCommon
+
 CherrygroveRivalSceneNorth:
+	moveobject CHERRYGROVECITY_ETHAN, 38, 7
+CherrygroveRivalSceneCommon:
 	turnobject PLAYER, RIGHT
 	showemote EMOTE_SHOCK, PLAYER, 15
 	special FadeOutMusic
@@ -119,48 +125,32 @@ CherrygroveRivalSceneNorth:
 	iftrue .Chikorita
 	winlosstext RivalCherrygroveWinText, RivalCherrygroveLossText
 	setlasttalked CHERRYGROVECITY_RIVAL
-	loadtrainer RIVAL1, RIVAL1_1_TOTODILE
-	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
+	loadtrainer RIVAL1, RIVAL1_1_CHIKORITA
 	startbattle
 	dontrestartmapmusic
-	reloadmap
-	iftrue .AfterVictorious
-	sjump .AfterYourDefeat
+	reloadmapafterbattle
+	sjump .AfterVictorious
 
 .Totodile:
 	winlosstext RivalCherrygroveWinText, RivalCherrygroveLossText
 	setlasttalked CHERRYGROVECITY_RIVAL
-	loadtrainer RIVAL1, RIVAL1_1_CHIKORITA
-	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
+	loadtrainer RIVAL1, RIVAL1_1_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
-	reloadmap
-	iftrue .AfterVictorious
-	sjump .AfterYourDefeat
+	reloadmapafterbattle
+	sjump .AfterVictorious
 
 .Chikorita:
 	winlosstext RivalCherrygroveWinText, RivalCherrygroveLossText
 	setlasttalked CHERRYGROVECITY_RIVAL
-	loadtrainer RIVAL1, RIVAL1_1_CYNDAQUIL
-	loadvar VAR_BATTLETYPE, BATTLETYPE_CANLOSE
+	loadtrainer RIVAL1, RIVAL1_1_TOTODILE
 	startbattle
 	dontrestartmapmusic
-	reloadmap
-	iftrue .AfterVictorious
-	sjump .AfterYourDefeat
-
+	reloadmapafterbattle
 .AfterVictorious:
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
 	writetext CherrygroveRivalText_YouWon
-	waitbutton
-	closetext
-	sjump .FinishRival
-
-.AfterYourDefeat:
-	playmusic MUSIC_RIVAL_AFTER
-	opentext
-	writetext CherrygroveRivalText_YouLost
 	waitbutton
 	closetext
 .FinishRival:
@@ -169,8 +159,52 @@ CherrygroveRivalSceneNorth:
 	turnobject PLAYER, LEFT
 	applymovement CHERRYGROVECITY_RIVAL, CherrygroveCity_RivalExitsStageLeft
 	disappear CHERRYGROVECITY_RIVAL
+	; Ethan (響) immediate follow-up battle (no heal between)
+	turnobject PLAYER, RIGHT
+	appear CHERRYGROVECITY_ETHAN
+	applymovement CHERRYGROVECITY_ETHAN, CherrygroveCity_EthanWalksToYou
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext CherrygroveEthanBeforeText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .EthanTotodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .EthanChikorita
+	winlosstext CherrygroveEthanWinText, CherrygroveEthanLossText
+	setlasttalked CHERRYGROVECITY_ETHAN
+	loadtrainer CAL, ETHAN_1_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanWon
+
+.EthanTotodile:
+	winlosstext CherrygroveEthanWinText, CherrygroveEthanLossText
+	setlasttalked CHERRYGROVECITY_ETHAN
+	loadtrainer CAL, ETHAN_1_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanWon
+
+.EthanChikorita:
+	winlosstext CherrygroveEthanWinText, CherrygroveEthanLossText
+	setlasttalked CHERRYGROVECITY_ETHAN
+	loadtrainer CAL, ETHAN_1_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.EthanWon:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext CherrygroveEthanAfterWinText
+	waitbutton
+	closetext
+	applymovement CHERRYGROVECITY_ETHAN, CherrygroveCity_EthanExits
+	disappear CHERRYGROVECITY_ETHAN
 	setscene SCENE_CHERRYGROVECITY_NOOP
-	special HealParty
 	playmapmusic
 	end
 
@@ -333,6 +367,20 @@ CherrygroveCity_RivalExitsStageLeft:
 	big_step LEFT
 	step_end
 
+CherrygroveCity_EthanWalksToYou:
+	step LEFT
+	step LEFT
+	step LEFT
+	step LEFT
+	step_end
+
+CherrygroveCity_EthanExits:
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step RIGHT
+	step_end
+
 GuideGentIntroText:
 	text "你是新來的"
 	line "訓練家吧？"
@@ -450,6 +498,41 @@ CherrygroveRivalText_YouWon:
 	cont "訓練家。"
 	done
 
+CherrygroveEthanBeforeText:
+	text "響：<PLAYER>！"
+	line "剛才那個人是誰啊？"
+	para "不過既然你在這裡，"
+	line "趁現在連我這關也"
+	cont "一起接下吧！"
+	done
+
+CherrygroveEthanWinText:
+	text "響：哇！連戰兩場"
+	line "還這麼強……"
+	done
+
+CherrygroveEthanLossText:
+	text "響：太好了！"
+	line "這次我抓到節奏了！"
+	done
+
+CherrygroveEthanAfterWinText:
+	text "響：不愧是冠軍！"
+	line "連皮卡丘加上新夥伴"
+	cont "都這麼難對付……"
+	para "我也會繼續鍛鍊的，"
+	line "下次再見面時，我"
+	cont "一定會變得更強！"
+	done
+
+CherrygroveEthanAfterLossText:
+	text "響：嘿嘿，雖然是"
+	line "趁你剛打完那個人，"
+	cont "但贏了就是贏了！"
+	para "我們各自去變強，"
+	line "下次再好好較量！"
+	done
+
 CherrygroveTeacherText_NoMapCard:
 	text "你跟寶可夢中心"
 	line "旁邊的老爺爺"
@@ -528,4 +611,5 @@ CherrygroveCity_MapEvents:
 	object_event 27, 12, SPRITE_TEACHER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CherrygroveTeacherScript, -1
 	object_event 23,  7, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CherrygroveYoungsterScript, -1
 	object_event  7, 12, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, MysticWaterGuy, -1
+	object_event 38,  8, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_CHERRYGROVE_CITY
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

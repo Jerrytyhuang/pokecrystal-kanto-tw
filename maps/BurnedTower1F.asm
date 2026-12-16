@@ -4,6 +4,7 @@
 	const BURNEDTOWER1F_RIVAL
 	const BURNEDTOWER1F_MORTY
 	const BURNEDTOWER1F_POKE_BALL
+	const BURNEDTOWER1F_ETHAN
 
 BurnedTower1F_MapScripts:
 	def_scene_scripts
@@ -66,7 +67,7 @@ BurnedTowerRivalBattleScript:
 	iftrue .chikorita
 	winlosstext BurnedTowerRival_WinText, BurnedTowerRival_LossText
 	setlasttalked BURNEDTOWER1F_RIVAL
-	loadtrainer RIVAL1, RIVAL1_3_TOTODILE
+	loadtrainer RIVAL1, RIVAL1_3_CHIKORITA
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -75,7 +76,7 @@ BurnedTowerRivalBattleScript:
 .totodile
 	winlosstext BurnedTowerRival_WinText, BurnedTowerRival_LossText
 	setlasttalked BURNEDTOWER1F_RIVAL
-	loadtrainer RIVAL1, RIVAL1_3_CHIKORITA
+	loadtrainer RIVAL1, RIVAL1_3_CYNDAQUIL
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -84,7 +85,7 @@ BurnedTowerRivalBattleScript:
 .chikorita
 	winlosstext BurnedTowerRival_WinText, BurnedTowerRival_LossText
 	setlasttalked BURNEDTOWER1F_RIVAL
-	loadtrainer RIVAL1, RIVAL1_3_CYNDAQUIL
+	loadtrainer RIVAL1, RIVAL1_3_TOTODILE
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
@@ -94,6 +95,47 @@ BurnedTowerRivalBattleScript:
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
 	writetext BurnedTowerRival_AfterText1
+	waitbutton
+	closetext
+	applymovement BURNEDTOWER1F_RIVAL, BurnedTowerMovement_RivalStepsAside
+	applymovement BURNEDTOWER1F_ETHAN, BurnedTowerMovement_EthanStepsUp
+	playmusic MUSIC_RIVAL_ENCOUNTER
+	opentext
+	writetext BurnedTowerEthan_BeforeText
+	waitbutton
+	closetext
+	checkevent EVENT_GOT_TOTODILE_FROM_ELM
+	iftrue .EthanTotodile
+	checkevent EVENT_GOT_CHIKORITA_FROM_ELM
+	iftrue .EthanChikorita
+	winlosstext BurnedTowerEthan_WinText, BurnedTowerEthan_LossText
+	setlasttalked BURNEDTOWER1F_ETHAN
+	loadtrainer CAL, ETHAN_3_TOTODILE
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanAfter
+
+.EthanTotodile:
+	winlosstext BurnedTowerEthan_WinText, BurnedTowerEthan_LossText
+	setlasttalked BURNEDTOWER1F_ETHAN
+	loadtrainer CAL, ETHAN_3_CHIKORITA
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+	sjump .EthanAfter
+
+.EthanChikorita:
+	winlosstext BurnedTowerEthan_WinText, BurnedTowerEthan_LossText
+	setlasttalked BURNEDTOWER1F_ETHAN
+	loadtrainer CAL, ETHAN_3_CYNDAQUIL
+	startbattle
+	dontrestartmapmusic
+	reloadmapafterbattle
+.EthanAfter:
+	playmusic MUSIC_RIVAL_AFTER
+	opentext
+	writetext BurnedTowerEthan_AfterText
 	waitbutton
 	closetext
 	setscene SCENE_BURNEDTOWER1F_NOOP
@@ -142,6 +184,16 @@ BurnedTowerMovement_PlayerWalksToRival:
 	step_end
 
 BurnedTowerMovement_RivalWalksToPlayer:
+	step RIGHT
+	step_end
+
+BurnedTowerMovement_RivalStepsAside:
+	step DOWN
+	turn_head RIGHT
+	step_end
+
+BurnedTowerMovement_EthanStepsUp:
+	step RIGHT
 	step RIGHT
 	step_end
 
@@ -221,6 +273,32 @@ BurnedTowerRival_AfterText2:
 	line "you are!"
 
 	para "Serves you right!"
+	done
+
+BurnedTowerEthan_BeforeText:
+	text "響：<PLAYER>！"
+	line "我也跟著調查"
+	cont "來到燒焦塔了。"
+	para "既然都碰面了，"
+	line "就緊接著讓我來"
+	cont "試試你的實力吧！"
+	done
+
+BurnedTowerEthan_WinText:
+	text "響：哇……"
+	line "連進化後也贏不了！"
+	done
+
+BurnedTowerEthan_LossText:
+	text "響：做到了！"
+	line "我也變強了呢！"
+	done
+
+BurnedTowerEthan_AfterText:
+	text "響：每次跟你對戰"
+	line "都會覺得好熱血！"
+	para "喂、等一下——"
+	line "腳下是不是在晃？"
 	done
 
 BurnedTower1FEusineIntroText:
@@ -307,3 +385,4 @@ BurnedTower1F_MapEvents:
 	object_event  8,  9, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, ObjectEvent, EVENT_RIVAL_BURNED_TOWER
 	object_event 14, 14, SPRITE_MORTY, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, BurnedTower1FMortyScript, EVENT_BURNED_TOWER_MORTY
 	object_event 14,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, BurnedTower1FHPUp, EVENT_BURNED_TOWER_1F_HP_UP
+	object_event  7,  9, SPRITE_CHRIS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_BURNED_TOWER
