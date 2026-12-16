@@ -498,22 +498,22 @@ _MobileTradeCameBackText::
 
 _OPT_IntroText1::
 	text_start
-	line "MARY: PROF.OAK'S"
+	line "胡桃：大木博士的"
 	done
 
 _OPT_IntroText2::
 	text_start
-	line "#MON TALK!"
+	line "寶可夢講座！"
 	done
 
 _OPT_IntroText3::
 	text_start
-	line "With me, MARY!"
+	line "主持人是我胡桃！"
 	done
 
 _OPT_OakText1::
 	text_start
-	line "OAK: @"
+	line "大木：@"
 	text_ram wMonOrItemNameBuffer
 	text_end
 
@@ -521,185 +521,185 @@ _OPT_OakText1::
 
 _OPT_OakText2::
 	text_start
-	line "may be seen around"
+	line "似乎會出沒在"
 	done
 
 _OPT_OakText3::
 	text_start
 	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text "一帶。"
 	done
 
 _OPT_MaryText1::
 	text_start
-	line "MARY: @"
+	line "胡桃：@"
 	text_ram wStringBuffer1
-	text "'s"
+	text "呀"
 	done
 
 _OPT_SweetAdorablyText::
 	text_start
-	line "sweet and adorably"
+	line "又甜美又可愛，"
 	done
 
 _OPT_WigglySlicklyText::
 	text_start
-	line "wiggly and slickly"
+	line "滑溜溜又靈活，"
 	done
 
 _OPT_AptlyNamedText::
 	text_start
-	line "aptly named and"
+	line "果然如其名，真是"
 	done
 
 _OPT_UndeniablyKindOfText::
 	text_start
-	line "undeniably kind of"
+	line "無可否認地有些"
 	done
 
 _OPT_UnbearablyText::
 	text_start
-	line "so, so unbearably"
+	line "真的是令人受不了"
 	done
 
 _OPT_WowImpressivelyText::
 	text_start
-	line "wow, impressively"
+	line "哇，令人印象深刻"
 	done
 
 _OPT_AlmostPoisonouslyText::
 	text_start
-	line "almost poisonously"
+	line "簡直像帶毒一樣地"
 	done
 
 _OPT_SensuallyText::
 	text_start
-	line "ooh, so sensually"
+	line "喔，這麼性感又"
 	done
 
 _OPT_MischievouslyText::
 	text_start
-	line "so mischievously"
+	line "這麼調皮搗蛋又"
 	done
 
 _OPT_TopicallyText::
 	text_start
-	line "so very topically"
+	line "非常有話題性又"
 	done
 
 _OPT_AddictivelyText::
 	text_start
-	line "sure addictively"
+	line "真的會讓人上癮地"
 	done
 
 _OPT_LooksInWaterText::
 	text_start
-	line "looks in water is"
+	line "在水裡的樣子真是"
 	done
 
 _OPT_EvolutionMustBeText::
 	text_start
-	line "evolution must be"
+	line "進化之後一定非常"
 	done
 
 _OPT_ProvocativelyText::
 	text_start
-	line "provocatively"
+	line "充滿挑戰感又"
 	done
 
 _OPT_FlippedOutText::
 	text_start
-	line "so flipped out and"
+	line "讓人驚喜到不行又"
 	done
 
 _OPT_HeartMeltinglyText::
 	text_start
-	line "heart-meltingly"
+	line "令人心都融化了，"
 	done
 
 _OPT_CuteText::
 	text_start
-	line "cute."
+	line "太可愛了！"
 	done
 
 _OPT_WeirdText::
 	text_start
-	line "weird."
+	line "好怪異喔。"
 	done
 
 _OPT_PleasantText::
 	text_start
-	line "pleasant."
+	line "好舒服喔。"
 	done
 
 _OPT_BoldSortOfText::
 	text_start
-	line "bold, sort of."
+	line "還算蠻大膽的呢。"
 	done
 
 _OPT_FrighteningText::
 	text_start
-	line "frightening."
+	line "有點可怕呢。"
 	done
 
 _OPT_SuaveDebonairText::
 	text_start
-	line "suave & debonair!"
+	line "既優雅又迷人！"
 	done
 
 _OPT_PowerfulText::
 	text_start
-	line "powerful."
+	line "非常有氣勢！"
 	done
 
 _OPT_ExcitingText::
 	text_start
-	line "exciting."
+	line "好刺激啊！"
 	done
 
 _OPT_GroovyText::
 	text_start
-	line "groovy!"
+	line "太時髦了吧！"
 	done
 
 _OPT_InspiringText::
 	text_start
-	line "inspiring."
+	line "很鼓舞人心呢！"
 	done
 
 _OPT_FriendlyText::
 	text_start
-	line "friendly."
+	line "非常親切呢！"
 	done
 
 _OPT_HotHotHotText::
 	text_start
-	line "hot, hot, hot!"
+	line "火熱熱的呢！"
 	done
 
 _OPT_StimulatingText::
 	text_start
-	line "stimulating."
+	line "非常刺激呢！"
 	done
 
 _OPT_GuardedText::
 	text_start
-	line "guarded."
+	line "很有防備心呢。"
 	done
 
 _OPT_LovelyText::
 	text_start
-	line "lovely."
+	line "非常迷人呢！"
 	done
 
 _OPT_SpeedyText::
 	text_start
-	line "speedy."
+	line "速度好快啊！"
 	done
 
 _OPT_PokemonChannelText::
-	text "#MON"
+	text "寶可夢"
 	done
 
 _PokedexShowText::
@@ -714,141 +714,141 @@ _PokedexShowText::
 
 _BenIntroText1::
 	text_start
-	line "BEN: #MON MUSIC"
+	line "阿本：寶可夢音樂"
 	done
 
 _BenIntroText2::
 	text_start
-	line "CHANNEL!"
+	line "頻道！"
 	done
 
 _BenIntroText3::
 	text_start
-	line "It's me, DJ BEN!"
+	line "我是ＤＪ阿本！"
 	done
 
 _FernIntroText1::
 	text_start
-	line "FERN: #MUSIC!"
+	line "阿芬：寶可夢音樂！"
 	done
 
 _FernIntroText2::
 	text_start
-	line "With DJ FERN!"
+	line "主持人ＤＪ阿芬！"
 	done
 
 _BenFernText1::
 	text_start
-	line "Today's @"
+	line "今天是@"
 	text_today
-	text ","
+	text "，"
 	done
 
 _BenFernText2A::
 	text_start
-	line "so let us jam to"
+	line "一起隨著節奏搖擺"
 	done
 
 _BenFernText2B::
 	text_start
-	line "so chill out to"
+	line "一起放鬆心情收聽"
 	done
 
 _BenFernText3A::
 	text_start
-	line "#MON March!"
+	line "寶可夢進行曲吧！"
 	done
 
 _BenFernText3B::
 	text_start
-	line "#MON Lullaby!"
+	line "寶可夢搖籃曲吧！"
 	done
 
 ; Lucky Channel
 
 _LC_Text1::
 	text_start
-	line "REED: Yeehaw! How"
+	line "阿利：呀呼！大家"
 	done
 
 _LC_Text2::
 	text_start
-	line "y'all doin' now?"
+	line "今天過得好嗎？"
 	done
 
 _LC_Text3::
 	text_start
-	line "Whether you're up"
+	line "不管你正得意"
 	done
 
 _LC_Text4::
 	text_start
-	line "or way down low,"
+	line "還是心情低落，"
 	done
 
 _LC_Text5::
 	text_start
-	line "don't you miss the"
+	line "都別錯過本週的"
 	done
 
 _LC_Text6::
 	text_start
-	line "LUCKY NUMBER SHOW!"
+	line "幸運號碼秀！"
 	done
 
 _LC_Text7::
 	text_start
-	line "This week's Lucky"
+	line "本週的幸運號碼"
 	done
 
 _LC_Text8::
 	text_start
-	line "Number is @"
+	line "是@"
 	text_pause
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	done
 
 _LC_Text9::
 	text_start
-	line "I'll repeat that!"
+	line "我再重複一次！"
 	done
 
 _LC_Text10::
 	text_start
-	line "Match it and go to"
+	line "對中了就快去"
 	done
 
 _LC_Text11::
 	text_start
-	line "the RADIO TOWER!"
+	line "廣播電台領獎吧！"
 	done
 
 _LC_DragText1::
 	text_start
-	line "…Repeating myself"
+	line "……一直重複講"
 	done
 
 _LC_DragText2::
 	text_start
-	line "gets to be a drag…"
+	line "真是有夠累人的…"
 	done
 
 ; Places and People
 
 _PnP_Text1::
 	text_start
-	line "PLACES AND PEOPLE!"
+	line "地區與人物！"
 	done
 
 _PnP_Text2::
 	text_start
-	line "Brought to you by"
+	line "為您播報的是"
 	done
 
 _PnP_Text3::
 	text_start
-	line "me, DJ LILY!"
+	line "ＤＪ莉莉！"
 	done
 
 _PnP_Text4::
@@ -863,82 +863,82 @@ _PnP_Text4::
 
 _PnP_CuteText::
 	text_start
-	line "is cute."
+	line "好可愛喔。"
 	done
 
 _PnP_LazyText::
 	text_start
-	line "is sort of lazy."
+	line "有點懶散呢。"
 	done
 
 _PnP_HappyText::
 	text_start
-	line "is always happy."
+	line "總是很開心呢。"
 	done
 
 _PnP_NoisyText::
 	text_start
-	line "is quite noisy."
+	line "相當吵鬧呢。"
 	done
 
 _PnP_PrecociousText::
 	text_start
-	line "is precocious."
+	line "真是早熟呢。"
 	done
 
 _PnP_BoldText::
 	text_start
-	line "is somewhat bold."
+	line "有點大膽呢。"
 	done
 
 _PnP_PickyText::
 	text_start
-	line "is too picky!"
+	line "太講究了啦！"
 	done
 
 _PnP_SortOfOKText::
 	text_start
-	line "is sort of OK."
+	line "還算不錯啦。"
 	done
 
 _PnP_SoSoText::
 	text_start
-	line "is just so-so."
+	line "就馬馬虎虎吧。"
 	done
 
 _PnP_GreatText::
 	text_start
-	line "is actually great."
+	line "其實很厲害呢。"
 	done
 
 _PnP_MyTypeText::
 	text_start
-	line "is just my type."
+	line "正是我的菜呢。"
 	done
 
 _PnP_CoolText::
 	text_start
-	line "is so cool, no?"
+	line "超酷的對吧？"
 	done
 
 _PnP_InspiringText::
 	text_start
-	line "is inspiring!"
+	line "令人振奮呢！"
 	done
 
 _PnP_WeirdText::
 	text_start
-	line "is kind of weird."
+	line "有點怪怪的呢。"
 	done
 
 _PnP_RightForMeText::
 	text_start
-	line "is right for me?"
+	line "很適合我吧？"
 	done
 
 _PnP_OddText::
 	text_start
-	line "is definitely odd!"
+	line "絕對很奇怪啦！"
 	done
 
 _PnP_Text5::
@@ -951,145 +951,143 @@ _PnP_Text5::
 
 _RocketRadioText1::
 	text_start
-	line "… …Ahem, we are"
+	line "……咳哼，我們是"
 	done
 
 _RocketRadioText2::
 	text_start
-	line "TEAM ROCKET!"
+	line "火箭隊！"
 	done
 
 _RocketRadioText3::
 	text_start
-	line "After three years"
+	line "經過三年的準備，"
 	done
 
 _RocketRadioText4::
 	text_start
-	line "of preparation, we"
+	line "我們終於從灰燼中"
 	done
 
 _RocketRadioText5::
 	text_start
-	line "have risen again"
+	line "東山再起了！"
 	done
 
 _RocketRadioText6::
 	text_start
-	line "from the ashes!"
+	line "坂木老大！"
 	done
 
 _RocketRadioText7::
 	text_start
-	line "GIOVANNI! @"
+	line "您聽到了嗎？@"
 	text_pause
-	text "Can you"
 	done
 
 _RocketRadioText8::
 	text_start
-	line "hear?@"
+	line "我們辦到了！@"
 	text_pause
-	text " We did it!"
 	done
 
 _RocketRadioText9::
 	text_start
 	line "@"
 	text_pause
-	text "Where is our boss?"
+	text "老大在哪裡呢？"
 	done
 
 _RocketRadioText10::
 	text_start
 	line "@"
 	text_pause
-	text "Is he listening?"
+	text "他有在聽嗎？"
 	done
 
 _BuenaRadioText1::
 	text_start
-	line "BUENA: BUENA here!"
+	line "葵：這裡是小葵！"
 	done
 
 _BuenaRadioText2::
 	text_start
-	line "Today's password!"
+	line "今天的暗號是！"
 	done
 
 _BuenaRadioText3::
 	text_start
-	line "Let me think… It's"
+	line "我想想……是"
 	done
 
 _BuenaRadioText4::
 	text_start
 	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	done
 
 _BuenaRadioText5::
 	text_start
-	line "Don't forget it!"
+	line "可別忘記囉！"
 	done
 
 _BuenaRadioText6::
 	text_start
-	line "I'm in GOLDENROD's"
+	line "我在滿金市的"
 	done
 
 _BuenaRadioText7::
 	text_start
-	line "RADIO TOWER!"
+	line "廣播電台等你喔！"
 	done
 
 _BuenaRadioMidnightText1::
 	text_start
-	line "BUENA: Oh my…"
+	line "葵：哎呀……"
 	done
 
 _BuenaRadioMidnightText2::
 	text_start
-	line "It's midnight! I"
+	line "已經半夜十二點了"
 	done
 
 _BuenaRadioMidnightText3::
 	text_start
-	line "have to shut down!"
+	line "節目要結束了！"
 	done
 
 _BuenaRadioMidnightText4::
 	text_start
-	line "Thanks for tuning"
+	line "謝謝大家收聽到"
 	done
 
 _BuenaRadioMidnightText5::
 	text_start
-	line "in to the end! But"
+	line "最後！不過可別"
 	done
 
 _BuenaRadioMidnightText6::
 	text_start
-	line "don't stay up too"
+	line "太晚還沒睡喔！"
 	done
 
 _BuenaRadioMidnightText7::
 	text_start
-	line "late! Presented to"
+	line "為您播報的是"
 	done
 
 _BuenaRadioMidnightText8::
 	text_start
-	line "you by DJ BUENA!"
+	line "ＤＪ小葵！"
 	done
 
 _BuenaRadioMidnightText9::
-	text "I'm outta here!"
+	text "那我先閃囉！"
 	done
 
 _BuenaRadioMidnightText10::
-	text "…"
+	text "……"
 	done
 
 _BuenaOffTheAirText::
