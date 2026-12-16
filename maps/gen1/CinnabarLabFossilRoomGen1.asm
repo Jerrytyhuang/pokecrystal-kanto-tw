@@ -11,14 +11,24 @@ CinnabarLabFossilRoomGen1_MapScripts:
 CinnabarLabFossilRoomG1Scientist1Script:
 	faceplayer
 	opentext
-	checkevent EVENT_REVIVED_FOSSIL_G1
-	iftrue .done
 	writetext CinnabarLabFossilRoomG1HiyaText
 	promptbutton
+	checkevent EVENT_REVIVED_FOSSIL_G1
+	iftrue .check_amber
 	checkevent EVENT_GOT_HELIX_FOSSIL_G1
 	iftrue .helix
 	checkevent EVENT_GOT_DOME_FOSSIL_G1
 	iftrue .dome
+.check_amber
+	checkevent EVENT_REVIVED_OLD_AMBER_G1
+	iftrue .check_done
+	checkevent EVENT_GOT_OLD_AMBER_G1
+	iftrue .amber
+.check_done
+	checkevent EVENT_REVIVED_FOSSIL_G1
+	iftrue .done
+	checkevent EVENT_REVIVED_OLD_AMBER_G1
+	iftrue .done
 	writetext CinnabarLabFossilRoomG1NoFossilText
 	waitbutton
 	closetext
@@ -45,6 +55,18 @@ CinnabarLabFossilRoomG1Scientist1Script:
 	waitsfx
 	givepoke KABUTO, 30
 	setevent EVENT_REVIVED_FOSSIL_G1
+	closetext
+	end
+.amber
+	readvar VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .full
+	writetext CinnabarLabFossilRoomG1AmberText
+	promptbutton
+	writetext CinnabarLabFossilRoomG1BackToLifeText
+	playsound SFX_CAUGHT_MON
+	waitsfx
+	givepoke AERODACTYL, 30
+	setevent EVENT_REVIVED_OLD_AMBER_G1
 	closetext
 	end
 .full
@@ -94,6 +116,17 @@ CinnabarLabFossilRoomG1DomeText:
 	line "甲殼化石！"
 	para "是已經滅絕的"
 	line "寶可夢化石盔"
+	cont "的化石！"
+	para "我的復活機器"
+	line "會讓那隻寶可夢"
+	cont "重新活過來！"
+	done
+
+CinnabarLabFossilRoomG1AmberText:
+	text "喔！那是"
+	line "秘密琥珀！"
+	para "是已經滅絕的"
+	line "寶可夢化石翼龍"
 	cont "的化石！"
 	para "我的復活機器"
 	line "會讓那隻寶可夢"

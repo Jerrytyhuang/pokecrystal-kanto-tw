@@ -1,5 +1,5 @@
 ; Pewter Museum of Science 1F/2F (Gen 1 layout, round 1).
-; OLD AMBER does not exist as a GSC item, so the amber scientist only talks.
+; OLD AMBER is an event-flag key item (EVENT_GOT_OLD_AMBER_G1), revived in Cinnabar Lab.
 	object_const_def
 	const PEWTERMUSEUM1F_SCIENTIST1
 	const PEWTERMUSEUM1F_GENTLEMAN
@@ -62,7 +62,24 @@ PewterMuseum1FGentlemanScript:
 	jumptextfaceplayer PewterMuseum1FGentlemanText
 
 PewterMuseum1FScientist2Script:
-	jumptextfaceplayer PewterMuseum1FAmberScientistText
+	faceplayer
+	opentext
+	checkevent EVENT_GOT_OLD_AMBER_G1
+	iftrue .GotAmber
+	writetext PewterMuseum1FAmberScientistText
+	promptbutton
+	setevent EVENT_GOT_OLD_AMBER_G1
+	writetext PewterMuseum1FGotOldAmberText
+	playsound SFX_KEY_ITEM
+	waitsfx
+	waitbutton
+	closetext
+	end
+.GotAmber:
+	writetext PewterMuseum1FAmberScientistAfterText
+	waitbutton
+	closetext
+	end
 
 PewterMuseum1FScientist3Script:
 	jumptextfaceplayer PewterMuseum1FScientist3Text
@@ -74,7 +91,11 @@ PewterMuseum1FFossil2:
 	jumptext PewterMuseum1FFossil2Text
 
 PewterMuseum1FAmber:
+	checkevent EVENT_GOT_OLD_AMBER_G1
+	iftrue .Taken
 	jumptext PewterMuseum1FAmberText
+.Taken:
+	jumptext PewterMuseum1FAmberTakenText
 
 PewterMuseum1FTicketText:
 	text "兒童票是５０元。"
@@ -122,6 +143,20 @@ PewterMuseum1FAmberScientistText:
 	cont "的ＤＮＡ！"
 	para "可是同事們都"
 	line "不理我……"
+	para "既然這樣，"
+	line "你拿去吧！"
+	para "幫我拿去寶可夢"
+	line "研究所鑑定！"
+	done
+
+PewterMuseum1FGotOldAmberText:
+	text "<PLAYER>獲得了"
+	line "秘密琥珀！"
+	done
+
+PewterMuseum1FAmberScientistAfterText:
+	text "噓！秘密琥珀的事"
+	line "要保密喔！"
 	done
 
 PewterMuseum1FScientist3Text:
@@ -143,6 +178,11 @@ PewterMuseum1FFossil2Text:
 PewterMuseum1FAmberText:
 	text "琥珀清澈又"
 	line "閃著金光！"
+	done
+
+PewterMuseum1FAmberTakenText:
+	text "秘密琥珀已經"
+	line "拿走了。"
 	done
 
 PewterMuseum1F_MapEvents:

@@ -282,7 +282,7 @@ TrainerCard_PrintTopHalfOfCard:
 	call PrintNum
 	hlcoord 6, 5
 	ld de, wMoney
-	lb bc, 3, 6
+	lb bc, 3, 7
 	call PrintNumBig
 	ld de, .YuanString
 	call PlaceString

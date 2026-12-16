@@ -2055,6 +2055,8 @@ DEF EVENT_KANTO_ERA_GSC_BIT EQU const_value + 1 ; set only in round 3 (KANTO_ERA
 	const EVENT_BEAT_BROCK_GEN1
 	const EVENT_PEWTER_MUSEUM_PAID
 	const EVENT_ELMSLAB_ETHAN_TW
+	const EVENT_GOT_OLD_AMBER_G1
+	const EVENT_REVIVED_OLD_AMBER_G1
 
 ; Unused: remaining events
 
