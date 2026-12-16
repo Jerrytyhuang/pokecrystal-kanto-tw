@@ -36,38 +36,34 @@ CopycatsHouse1FBlisseyScript:
 	end
 
 CopycatsHouse1FPokefanMText:
-	text "My daughter likes"
-	line "to mimic people."
+	text "我女兒很喜歡"
+	line "模仿別人說話。"
 
-	para "Her mimicry has"
-	line "earned her the"
-
-	para "nickname COPYCAT"
-	line "around here."
+	para "因為太像了，"
+	line "附近的人都叫她"
+	cont "「模仿少女」呢。"
 	done
 
 CopycatsHouse1FPokefanFText:
-	text "My daughter is so"
-	line "self-centered…"
+	text "我女兒真是太"
+	line "我行我素了……"
 
-	para "She only has a few"
-	line "friends."
+	para "她身邊幾乎"
+	line "沒有什麼朋友。"
 	done
 
 CopycatsHouse1FPokefanFText_ReturnedMachinePart:
-	text "She recently lost"
-	line "the # DOLL that"
+	text "三年前有個男孩"
+	line "送給她的皮皮玩偶"
+	cont "最近弄丟了。"
 
-	para "a boy gave her"
-	line "three years ago."
-
-	para "Ever since then,"
-	line "she's gotten even"
-	cont "better at mimicry…"
+	para "從那之後，"
+	line "她模仿別人的技巧"
+	cont "變得更厲害了……"
 	done
 
 CopycatsHouse1FBlisseyText:
-	text "BLISSEY: Bliisii!"
+	text "幸福蛋：幸～福！"
 	done
 
 CopycatsHouse1F_MapEvents:

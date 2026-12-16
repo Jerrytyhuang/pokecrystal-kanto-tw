@@ -28,8 +28,8 @@ MobileTradeRoomConsoleScript:
 	end
 
 MobileTradeRoom_EstablishingCommsText:
-	text "Establishing"
-	line "communications…"
+	text "正在建立"
+	line "通訊連線……"
 	done
 
 MobileTradeRoom_MapEvents:

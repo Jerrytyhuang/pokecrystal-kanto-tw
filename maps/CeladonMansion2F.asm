@@ -13,38 +13,32 @@ CeladonMansion2FBookshelf:
 	jumpstd DifficultBookshelfScript
 
 CeladonMansion2FComputerText:
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER>打開了"
+	line "電腦。"
 
-	para "…"
+	para "……"
 
-	para "Someone was in the"
-	line "middle of compos-"
-	cont "ing an e-mail."
+	para "好像有人正在"
+	line "寫電子郵件。"
 
-	para "…I hope you'll"
-	line "come visit KANTO."
+	para "……希望你也能來"
+	line "關都地區看看。"
 
-	para "I think you'll be"
-	line "surprised at how"
+	para "這裡變化很大，"
+	line "你一定會嚇一跳。"
 
-	para "much things have"
-	line "changed here."
+	para "還能遇見許多"
+	line "城都地區沒有的"
+	cont "寶可夢喔。"
 
-	para "You'll also see"
-	line "many #MON that"
+	para "致製作人"
 
-	para "aren't native to"
-	line "JOHTO."
-
-	para "To the PRODUCER"
-
-	para "…"
+	para "……"
 	done
 
 CeladonMansion2FMeetingRoomSignText:
 	text "GAME FREAK"
-	line "MEETING ROOM"
+	line "會議室"
 	done
 
 CeladonMansion2F_MapEvents:

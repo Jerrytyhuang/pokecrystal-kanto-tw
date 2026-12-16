@@ -34,84 +34,73 @@ CeladonMansionRoofHousePharmacistScript:
 	end
 
 CeladonMansionRoofHousePharmacistIntroText:
-	text "Let me recount a"
-	line "terrifying tale…"
+	text "讓我來講個"
+	line "恐怖的故事吧……"
 	done
 
 CeladonMansionRoofHousePharmacistNotNightText:
-	text "Then again, it's"
-	line "not as scary while"
+	text "不過，外面還"
+	line "這麼亮的話，"
+	cont "講起來也不夠嚇人。"
 
-	para "it's still light"
-	line "outside."
-
-	para "Come back after"
-	line "sunset, OK?"
+	para "太陽下山之後"
+	line "再來吧，好嗎？"
 	done
 
 CeladonMansionRoofHousePharmacistStoryText:
-	text "Once upon a time,"
-	line "there was a little"
+	text "從前從前，"
+	line "有個小男孩"
 
-	para "boy who was given"
-	line "a new BICYCLE…"
+	para "收到了一台"
+	line "全新的腳踏車……"
 
-	para "He wanted to try"
-	line "it right away…"
+	para "他迫不及待地"
+	line "馬上騎出門試車……"
 
-	para "He was having so"
-	line "much fun that he"
+	para "結果騎得太開心，"
+	line "連太陽下山了"
+	cont "都沒發現……"
 
-	para "didn't notice the"
-	line "sun had set…"
+	para "在伸手不見五指的"
+	line "夜裡騎回家時，"
+	cont "車子突然變慢了！"
 
-	para "While riding home"
-	line "in the pitch-black"
+	para "踏板變得"
+	line "好重好重！"
 
-	para "night, the bike"
-	line "suddenly slowed!"
+	para "當他停下腳時，"
+	line "腳踏車竟然開始"
+	cont "往後滑動！"
 
-	para "The pedals became"
-	line "heavy!"
+	para "簡直就像腳踏車"
+	line "被下了詛咒，"
+	cont "想把他拖進深淵！"
 
-	para "When he stopped"
-	line "pedaling, the bike"
+	para "……"
 
-	para "began slipping"
-	line "backwards!"
+	para "……"
 
-	para "It was as if the"
-	line "bike were cursed"
+	para "呀啊啊啊啊！"
 
-	para "and trying to drag"
-	line "him into oblivion!"
+	para "原來小男孩正在"
+	line "單車道上往山坡"
+	cont "上面騎啦！"
 
-	para "…"
+	para "……"
+	line "咚咚、咚咚！"
 
-	para "…"
-
-	para "SHRIEEEEK!"
-
-	para "The boy had been"
-	line "riding uphill on"
-	cont "CYCLING ROAD!"
-
-	para "…"
-	line "Ba-dum ba-dum!"
-
-	para "For listening so"
-	line "patiently, you may"
-	cont "take this--TM03!"
+	para "謝謝你耐心聽完，"
+	line "這個招式學習器"
+	cont "０３就送給你吧！"
 	done
 
 CeladonMansionRoofHousePharmacistCurseText:
-	text "TM03 is CURSE."
+	text "招式學習器０３"
+	line "是詛咒。"
 
-	para "It's a terrifying"
-	line "move that slowly"
-
-	para "whittles down the"
-	line "victim's HP."
+	para "那是個會慢慢"
+	line "削減對手ＨＰ的"
+	cont "恐怖招式喔。"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

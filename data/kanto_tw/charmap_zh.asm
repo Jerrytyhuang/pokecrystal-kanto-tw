@@ -2439,3 +2439,12 @@
 	charmap "黎", $0a, $97
 	charmap "鼴", $0a, $98
 	charmap "齡", $0a, $99
+	charmap "企", $0a, $9a
+	charmap "劃", $0a, $9b
+	charmap "咚", $0a, $9c
+	charmap "妳", $0a, $9d
+	charmap "廈", $0a, $9e
+	charmap "淵", $0a, $9f
+	charmap "緻", $0a, $a0
+	charmap "跨", $0a, $a1
+	charmap "鬍", $0a, $a2

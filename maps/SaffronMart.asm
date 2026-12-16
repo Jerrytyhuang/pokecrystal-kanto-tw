@@ -42,18 +42,16 @@ SaffronMartYellowCooltrainerFText:
 	done
 
 SaffronMartCooltrainerMText:
-	text "There's a big"
-	line "RADIO TOWER in"
-	cont "LAVENDER."
+	text "紫苑鎮那邊蓋了"
+	line "一座好大的廣播塔。"
 	done
 
 SaffronMartCooltrainerFText:
-	text "I want to become"
-	line "stronger, but I'm"
-	cont "not good yet…"
+	text "我也想變得更強，"
+	line "但現在還不夠格……"
 
-	para "Could you show me"
-	line "how sometime?"
+	para "改天能請你教教我"
+	line "訣竅嗎？"
 	done
 
 SaffronMart_MapEvents:

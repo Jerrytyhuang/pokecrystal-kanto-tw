@@ -199,163 +199,148 @@ CopycatSpinAroundMovementData:
 	step_end
 
 CopycatText_Male_1:
-	text "<PLAYER>: Hi! Do"
-	line "you like #MON?"
+	text "<PLAYER>：嗨！"
+	line "你喜歡寶可夢嗎？"
 
-	para "<PLAYER>: Uh, no, I"
-	line "just asked you."
+	para "<PLAYER>：呃，不，"
+	line "是我問妳的。"
 
-	para "<PLAYER>: Huh?"
-	line "You're strange!"
+	para "<PLAYER>：咦？"
+	line "妳這個人真奇怪！"
 	done
 
 CopycatText_QuickMimicking:
-	text "COPYCAT: Hmm?"
-	line "Quit mimicking?"
+	text "模仿少女：嗯？"
+	line "別再模仿了嗎？"
 
-	para "But that's my"
-	line "favorite hobby!"
+	para "可是這是我"
+	line "最喜歡的興趣耶！"
 	done
 
 CopycatText_Male_2:
-	text "<PLAYER>: Hi!"
-	line "I heard that you"
+	text "<PLAYER>：嗨！"
+	line "我聽說妳弄丟了"
+	cont "最喜歡的皮皮玩偶。"
 
-	para "lost your favorite"
-	line "# DOLL."
+	para "<PLAYER>：找到的話"
+	line "就會把定期月票"
+	cont "送給我嗎？"
 
-	para "<PLAYER>: If I find"
-	line "it, you'll give me"
-	cont "a rail PASS?"
+	para "<PLAYER>：我去幫妳"
+	line "找回來吧。"
 
-	para "<PLAYER>: I'll go"
-	line "find it for you."
-
-	para "You think you lost"
-	line "it when you went"
-	cont "to VERMILION CITY?"
+	para "妳覺得是在去"
+	line "枯葉市的時候"
+	cont "弄丟的嗎？"
 	done
 
 CopycatText_Worried:
-	text "COPYCAT: Pardon?"
+	text "模仿少女：什麼？"
 
-	para "I shouldn't decide"
-	line "what you should"
-	cont "do?"
+	para "我不該隨便決定"
+	line "你要做什麼嗎？"
 
-	para "But I'm really"
-	line "worried… What if"
-	cont "someone finds it?"
+	para "可是我真的很擔心"
+	line "……要是被別人"
+	cont "撿走了怎麼辦？"
 	done
 
 CopycatText_GiveDoll:
-	text "COPYCAT: Yay!"
-	line "That's my CLEFAIRY"
-	cont "# DOLL!"
+	text "模仿少女：太棒了！"
+	line "這就是我的"
+	cont "皮皮玩偶！"
 
-	para "See the tear where"
-	line "the right leg is"
-
-	para "sewn on? That's"
-	line "proof!"
+	para "你看右腳縫補過"
+	line "的痕跡！那就是"
+	cont "最好的證明！"
 	done
 
 CopycatText_GivePass:
-	text "OK. Here's the"
-	line "MAGNET TRAIN PASS"
-	cont "like I promised!"
+	text "好，照約定把這張"
+	line "磁浮列車定期月票"
+	cont "送給你吧！"
 	done
 
 CopycatText_ExplainPass:
-	text "COPYCAT: That's"
-	line "the PASS for the"
-	cont "MAGNET TRAIN."
+	text "模仿少女：這就是"
+	line "磁浮列車的月票。"
 
-	para "The rail company"
-	line "man gave me that"
-
-	para "when they tore"
-	line "down our old house"
-	cont "for the STATION."
+	para "當初鐵路公司的人"
+	line "拆掉我們舊家蓋車"
+	cont "站時送給我的。"
 	done
 
 CopycatText_Male_3:
-	text "<PLAYER>: Hi!"
-	line "Thanks a lot for"
-	cont "the rail PASS!"
+	text "<PLAYER>：嗨！"
+	line "謝謝妳送的月票！"
 
-	para "<PLAYER>: Pardon?"
+	para "<PLAYER>：什麼？"
 
-	para "<PLAYER>: Is it"
-	line "that fun to mimic"
-	cont "my every move?"
+	para "<PLAYER>：連我的"
+	line "一舉一動都要模仿"
+	cont "有這麼好玩嗎？"
 	done
 
 CopycatText_ItsAScream:
-	text "COPYCAT: You bet!"
-	line "It's a scream!"
+	text "模仿少女：當然啦！"
+	line "超好玩的！"
 	done
 
 CopycatText_Female_1:
-	text "<PLAYER>: Hi. You"
-	line "must like #MON."
+	text "<PLAYER>：嗨！"
+	line "妳一定很愛寶可夢。"
 
-	para "<PLAYER>: No, not"
-	line "me. I asked you."
+	para "<PLAYER>：不是我，"
+	line "是我問妳啦。"
 
-	para "<PLAYER>: Pardon?"
-	line "You're weird!"
+	para "<PLAYER>：咦？"
+	line "妳這人真怪耶！"
 	done
 
 CopycatText_Female_2:
-	text "<PLAYER>: Hi. Did"
-	line "you really lose"
-	cont "your # DOLL?"
+	text "<PLAYER>：嗨！"
+	line "妳真的把皮皮玩偶"
+	cont "弄丟了嗎？"
 
-	para "<PLAYER>: You'll"
-	line "really give me a"
+	para "<PLAYER>：找到的話"
+	line "真的會把定期月票"
+	cont "送給我嗎？"
 
-	para "rail PASS if I"
-	line "find it for you?"
+	para "<PLAYER>：好啊，"
+	line "我幫妳找找看！"
 
-	para "<PLAYER>: Sure,"
-	line "I'll look for it!"
-
-	para "You think you lost"
-	line "it when you were"
-	cont "in VERMILION?"
+	para "妳覺得是在去"
+	line "枯葉市的時候"
+	cont "弄丟的嗎？"
 	done
 
 CopycatText_Female_3:
-	text "<PLAYER>: Thank you"
-	line "for the rail PASS!"
+	text "<PLAYER>：謝謝妳"
+	line "送的定期月票！"
 
-	para "<PLAYER>: …Pardon?"
+	para "<PLAYER>：……什麼？"
 
-	para "<PLAYER>: Is it"
-	line "really that fun to"
-
-	para "copy what I say"
-	line "and do?"
+	para "<PLAYER>：模仿我"
+	line "說的話和動作"
+	cont "真的那麼有趣嗎？"
 	done
 
 CopycatsDodrioText1:
-	text "DODRIO: Gii giii!"
+	text "嘟嘟利：嘟嘟～！"
 	done
 
 CopycatsDodrioText2:
-	text "MIRROR, MIRROR ON"
-	line "THE WALL, WHO'S"
+	text "魔鏡啊魔鏡，"
+	line "誰是這世上"
 
-	para "THE FAIREST ONE OF"
-	line "ALL?"
+	para "最美麗的人呢？"
 	done
 
 CopycatsHouse2FDollText:
-	text "This is a rare"
-	line "#MON! Huh?"
+	text "這是稀有的"
+	line "寶可夢！……咦？"
 
-	para "It's only a doll…"
+	para "原來只是玩偶啊…"
 	done
 
 CopycatsHouse2F_MapEvents:

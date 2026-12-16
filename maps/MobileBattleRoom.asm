@@ -54,14 +54,14 @@ MobileBattleRoomConsoleScript:
 	end
 
 MobileBattleRoom_EstablishingCommsText:
-	text "Establishing"
-	line "communications…"
+	text "正在建立"
+	line "通訊連線……"
 	done
 
 MobileBattleRoom_HealText:
-	text "Your #MON will"
-	line "be fully healed"
-	cont "before battle."
+	text "對戰開始前，"
+	line "您的寶可夢將會"
+	cont "完全恢復體力。"
 	done
 
 MobileBattleRoom_MapEvents:

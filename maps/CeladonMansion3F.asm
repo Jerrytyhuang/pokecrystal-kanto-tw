@@ -82,109 +82,97 @@ CeladonMansion3FReferenceMaterial:
 	jumptext CeladonMansion3FReferenceMaterialText
 
 GameFreakGameDesignerText:
-	text "Is that right?"
+	text "這樣啊！"
 
-	para "I'm the GAME"
-	line "DESIGNER!"
+	para "我是遊戲企劃！"
 
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't give up!"
+	para "要收齊圖鑑"
+	line "雖然不容易，"
+	cont "但請別放棄喔！"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "Wow! Excellent!"
-	line "You completed your"
-	cont "#DEX!"
+	text "哇！太厲害了！"
+	line "你完成了圖鑑！"
 
-	para "Congratulations!"
+	para "恭喜你！"
 	done
 
 GameFreakGameDesignerPauseForDiplomaText:
-	text "…"
+	text "……"
 	done
 
 GameFreakGameDesignerAfterDiplomaText:
-	text "The GRAPHIC ARTIST"
-	line "will print out a"
-	cont "DIPLOMA for you."
+	text "美術設計師會為你"
+	line "印製表揚狀喔。"
 
-	para "You should go show"
-	line "it off."
+	para "快去向大家"
+	line "炫耀一下吧！"
 	done
 
 GameFreakGraphicArtistText:
-	text "I'm the GRAPHIC"
-	line "ARTIST."
+	text "我是美術設計師。"
 
-	para "I drew you!"
+	para "主角就是我畫的！"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "I'm the GRAPHIC"
-	line "ARTIST."
+	text "我是美術設計師。"
 
-	para "Oh, you completed"
-	line "your #DEX?"
+	para "喔，你已經完成"
+	line "寶可夢圖鑑了嗎？"
 
-	para "Want me to print"
-	line "out your DIPLOMA?"
+	para "要我幫你印出"
+	line "表揚狀嗎？"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "Give me a shout if"
-	line "you want your"
-	cont "DIPLOMA printed."
+	text "如果想印表揚狀，"
+	line "隨時告訴我一聲。"
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "Something's wrong."
-	line "I'll have to can-"
-	cont "cel printing."
+	text "好像出了點問題，"
+	line "只好取消列印了。"
 	done
 
 GameFreakProgrammerText:
-	text "Who, me? I'm the"
-	line "PROGRAMMER."
+	text "我嗎？我是"
+	line "程式設計師。"
 
-	para "Play the slot"
-	line "machines!"
+	para "去玩玩看"
+	line "拉霸機吧！"
 	done
 
 GameFreakCharacterDesignerText:
-	text "Aren't the TWINS"
-	line "adorable?"
+	text "雙胞胎是不是"
+	line "很可愛呢？"
 
-	para "JASMINE's pretty"
-	line "too."
+	para "阿蜜也很漂亮呢。"
 
-	para "Oh, I love them!"
+	para "啊，我好喜歡！"
 	done
 
 CeladonMansion3FDevRoomSignText:
 	text "GAME FREAK"
-	line "DEVELOPMENT ROOM"
+	line "開發室"
 	done
 
 CeladonMansion3FDrawingText:
-	text "It's a detailed"
-	line "drawing of a"
-	cont "pretty girl."
+	text "這是一幅畫得非常"
+	line "細緻的美少女插畫。"
 	done
 
 CeladonMansion3FGameProgramText:
-	text "It's the game"
-	line "program. Messing"
-
-	para "with it could put"
-	line "a bug in the game!"
+	text "這是遊戲程式。"
+	line "亂動的話說不定會"
+	cont "出現程式錯誤喔！"
 	done
 
 CeladonMansion3FReferenceMaterialText:
-	text "It's crammed with"
-	line "reference materi-"
-	cont "als. There's even"
-	cont "a # DOLL."
+	text "塞滿了各種"
+	line "參考資料。"
+	cont "甚至還有皮皮玩偶。"
 	done
 
 CeladonMansion3F_MapEvents:

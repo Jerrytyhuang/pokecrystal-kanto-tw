@@ -39,15 +39,15 @@ MrPsychicsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrPsychicText1:
-	text "…"
+	text "……"
 
-	para "…"
+	para "……"
 
-	para "…"
+	para "……"
 
-	para "…I got it!"
+	para "……我明白了！"
 
-	para "You wanted this!"
+	para "你想要的是這個吧！"
 	done
 
 MrPsychicYellowText1:
@@ -67,10 +67,11 @@ MrPsychicYellowText2:
 	done
 
 MrPsychicText2:
-	text "TM29 is PSYCHIC."
+	text "招式學習器２９"
+	line "是精神強念！"
 
-	para "It may lower the"
-	line "target's SPCL.DEF."
+	para "它可以降低"
+	line "對手的特防喔。"
 	done
 
 MrPsychicsHouse_MapEvents:
