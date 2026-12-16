@@ -107,6 +107,7 @@
 	const MUSIC_MOBILE_CENTER                ; 66
 ; Kanto TW
 	const MUSIC_POKEMON_TOWER_GEN1           ; 67
+	const MUSIC_CINNABAR_GEN1                ; 68
 DEF NUM_MUSIC_SONGS EQU const_value
 
 ; GetMapMusic picks music for this value (see home/map.asm)

@@ -109,4 +109,5 @@ Music:
 	dba Music_MobileCenter
 ; Kanto TW
 	dba Music_PokemonTowerGen1
+	dba Music_CinnabarGen1
 	assert_table_length NUM_MUSIC_SONGS
