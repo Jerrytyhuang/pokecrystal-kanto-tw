@@ -677,11 +677,11 @@ GetEnemyFrontpicPalettePointer:
 	farcall GetEnemyMonDVs
 	ld c, l
 	ld b, h
-	ld a, [wTempEnemyMonSpecies]
 	farcall TW_IsGhostBattle ; Kanto TW: the unidentified Gen 1 ghost is grey
-	jr nc, .not_ghost
 	ld a, ONIX
-.not_ghost
+	jr c, .got_species
+	ld a, [wTempEnemyMonSpecies]
+.got_species
 	call GetFrontpicPalettePointer
 	pop de
 	ret

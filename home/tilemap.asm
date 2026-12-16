@@ -2,10 +2,18 @@ ClearBGPalettes::
 	call ClearPalettes
 WaitBGMap::
 ; Kanto TW: alt-ring glyphs placed while hBGMapMode was 0 need their
-; bank-1 attributes sent too (mode 1 sends tile ids only)
+; bank-1 attributes sent too (mode 1 sends tile ids only).
+; On CGB during normal VBlank, GDMA sends the whole screen in 1 frame instead of 4.
 	ld a, [wTWAttrDirty]
 	and a
 	jr nz, WaitBGMap2.attrs
+	ldh a, [hCGB]
+	and a
+	jr z, .dmg
+	ldh a, [hVBlank]
+	and a
+	jr z, WaitBGMap2.attrs
+.dmg
 ; Tell VBlank to update BG Map
 	ld a, 1 ; BG Map 0 tiles
 	ldh [hBGMapMode], a
@@ -25,6 +33,9 @@ WaitBGMap2::
 	ld [wTWAttrDirty], a
 	ldh [hBGMapMode], a
 	call TWAtomicBGTransfer
+	ld a, 1
+	ldh [hBGMapMode], a
+	ret
 
 .bg0
 	ld a, 1
