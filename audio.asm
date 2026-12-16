@@ -154,6 +154,7 @@ SECTION "Kanto TW Songs", ROMX
 
 INCLUDE "audio/music/pokemontowergen1.asm"
 INCLUDE "audio/music/cinnabargen1.asm"
+INCLUDE "audio/music/cinnabarmansiongen1.asm"
 
 
 SECTION "Sound Effects", ROMX

@@ -9,40 +9,307 @@ CinnabarGymGen1_MapScripts:
 	callback MAPCALLBACK_TILES, CinnabarGymG1GatesCallback
 
 TrainerCinnabarGymG1B:
-	trainer SUPER_NERD, SUPER_NERD_CGYM_G1B, EVENT_BEAT_CGYM_TRAINER_1_G1, TrainerCinnabarGymG1BSeenText, TrainerCinnabarGymG1BBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1BAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_1_G1
+	iftrue .Beaten
+	writetext TrainerCinnabarGymG1BSeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1BBeatenText, 0
+	loadtrainer SUPER_NERD, SUPER_NERD_CGYM_G1B
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_1_G1
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1BAfterText
+	waitbutton
+	closetext
+	end
+
+
 TrainerCinnabarGymG1C:
-	trainer BURGLAR, BURGLAR_CGYM_G1C, EVENT_BEAT_CGYM_TRAINER_2_G1, TrainerCinnabarGymG1CSeenText, TrainerCinnabarGymG1CBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1CAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_2_G1
+	iftrue .Beaten
+	checkevent EVENT_CGYM_GATE1_G1
+	iftrue .Battle
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question1Text
+	yesorno
+	iffalse .Wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	setevent EVENT_CGYM_GATE1_G1
+	changeblock 18, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	end
+.Wrong:
+	writetext CinnabarGymG1WrongText
+	promptbutton
+.Battle:
+	writetext TrainerCinnabarGymG1CSeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1CBeatenText, 0
+	loadtrainer BURGLAR, BURGLAR_CGYM_G1C
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_2_G1
+	checkevent EVENT_CGYM_GATE1_G1
+	iftrue .Done
+	setevent EVENT_CGYM_GATE1_G1
+	changeblock 18, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.Done:
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1CAfterText
+	waitbutton
+	closetext
+	end
+
+
 TrainerCinnabarGymG1D:
-	trainer SUPER_NERD, SUPER_NERD_CGYM_G1D, EVENT_BEAT_CGYM_TRAINER_3_G1, TrainerCinnabarGymG1DSeenText, TrainerCinnabarGymG1DBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1DAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_3_G1
+	iftrue .Beaten
+	checkevent EVENT_CGYM_GATE2_G1
+	iftrue .Battle
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question2Text
+	yesorno
+	iftrue .Wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	setevent EVENT_CGYM_GATE2_G1
+	changeblock 12, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	end
+.Wrong:
+	writetext CinnabarGymG1WrongText
+	promptbutton
+.Battle:
+	writetext TrainerCinnabarGymG1DSeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1DBeatenText, 0
+	loadtrainer SUPER_NERD, SUPER_NERD_CGYM_G1D
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_3_G1
+	checkevent EVENT_CGYM_GATE2_G1
+	iftrue .Done
+	setevent EVENT_CGYM_GATE2_G1
+	changeblock 12, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.Done:
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1DAfterText
+	waitbutton
+	closetext
+	end
+
+
 TrainerCinnabarGymG1E:
-	trainer BURGLAR, BURGLAR_CGYM_G1E, EVENT_BEAT_CGYM_TRAINER_4_G1, TrainerCinnabarGymG1ESeenText, TrainerCinnabarGymG1EBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1EAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_4_G1
+	iftrue .Beaten
+	checkevent EVENT_CGYM_GATE3_G1
+	iftrue .Battle
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question3Text
+	yesorno
+	iftrue .Wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	setevent EVENT_CGYM_GATE3_G1
+	changeblock 12, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	end
+.Wrong:
+	writetext CinnabarGymG1WrongText
+	promptbutton
+.Battle:
+	writetext TrainerCinnabarGymG1ESeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1EBeatenText, 0
+	loadtrainer BURGLAR, BURGLAR_CGYM_G1E
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_4_G1
+	checkevent EVENT_CGYM_GATE3_G1
+	iftrue .Done
+	setevent EVENT_CGYM_GATE3_G1
+	changeblock 12, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.Done:
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1EAfterText
+	waitbutton
+	closetext
+	end
+
+
 TrainerCinnabarGymG1F:
-	trainer SUPER_NERD, SUPER_NERD_CGYM_G1F, EVENT_BEAT_CGYM_TRAINER_5_G1, TrainerCinnabarGymG1FSeenText, TrainerCinnabarGymG1FBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1FAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_5_G1
+	iftrue .Beaten
+	checkevent EVENT_CGYM_GATE4_G1
+	iftrue .Battle
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question4Text
+	yesorno
+	iftrue .Wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	setevent EVENT_CGYM_GATE4_G1
+	changeblock 6, 16, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	end
+.Wrong:
+	writetext CinnabarGymG1WrongText
+	promptbutton
+.Battle:
+	writetext TrainerCinnabarGymG1FSeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1FBeatenText, 0
+	loadtrainer SUPER_NERD, SUPER_NERD_CGYM_G1F
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_5_G1
+	checkevent EVENT_CGYM_GATE4_G1
+	iftrue .Done
+	setevent EVENT_CGYM_GATE4_G1
+	changeblock 6, 16, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.Done:
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1FAfterText
+	waitbutton
+	closetext
+	end
+
+
 TrainerCinnabarGymG1G:
-	trainer BURGLAR, BURGLAR_CGYM_G1G, EVENT_BEAT_CGYM_TRAINER_6_G1, TrainerCinnabarGymG1GSeenText, TrainerCinnabarGymG1GBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1GAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_6_G1
+	iftrue .Beaten
+	checkevent EVENT_CGYM_GATE5_G1
+	iftrue .Battle
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question5Text
+	yesorno
+	iffalse .Wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	setevent EVENT_CGYM_GATE5_G1
+	changeblock 4, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	end
+.Wrong:
+	writetext CinnabarGymG1WrongText
+	promptbutton
+.Battle:
+	writetext TrainerCinnabarGymG1GSeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1GBeatenText, 0
+	loadtrainer BURGLAR, BURGLAR_CGYM_G1G
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_6_G1
+	checkevent EVENT_CGYM_GATE5_G1
+	iftrue .Done
+	setevent EVENT_CGYM_GATE5_G1
+	changeblock 4, 12, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.Done:
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1GAfterText
+	waitbutton
+	closetext
+	end
+
+
 TrainerCinnabarGymG1H:
-	trainer SUPER_NERD, SUPER_NERD_CGYM_G1H, EVENT_BEAT_CGYM_TRAINER_7_G1, TrainerCinnabarGymG1HSeenText, TrainerCinnabarGymG1HBeatenText, 0, .Script
-.Script:
-	endifjustbattled
-	jumptextfaceplayer TrainerCinnabarGymG1HAfterText
+	faceplayer
+	opentext
+	checkevent EVENT_BEAT_CGYM_TRAINER_7_G1
+	iftrue .Beaten
+	checkevent EVENT_CGYM_GATE6_G1
+	iftrue .Battle
+	writetext CinnabarGymG1QuizIntroText
+	promptbutton
+	writetext CinnabarGymG1Question6Text
+	yesorno
+	iftrue .Wrong
+	writetext CinnabarGymG1CorrectText
+	waitbutton
+	closetext
+	setevent EVENT_CGYM_GATE6_G1
+	changeblock 4, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+	end
+.Wrong:
+	writetext CinnabarGymG1WrongText
+	promptbutton
+.Battle:
+	writetext TrainerCinnabarGymG1HSeenText
+	waitbutton
+	closetext
+	winlosstext TrainerCinnabarGymG1HBeatenText, 0
+	loadtrainer SUPER_NERD, SUPER_NERD_CGYM_G1H
+	startbattle
+	reloadmapafterbattle
+	setevent EVENT_BEAT_CGYM_TRAINER_7_G1
+	checkevent EVENT_CGYM_GATE6_G1
+	iftrue .Done
+	setevent EVENT_CGYM_GATE6_G1
+	changeblock 4, 6, $0e
+	reloadmappart
+	playsound SFX_ENTER_DOOR
+.Done:
+	end
+.Beaten:
+	writetext TrainerCinnabarGymG1HAfterText
+	waitbutton
+	closetext
+	end
+
 
 CinnabarGymG1BlaineScript:
 	faceplayer
@@ -165,7 +432,7 @@ CinnabarGymG1GymGuideScript:
 CinnabarGymG1GatesCallback:
 	checkevent EVENT_CGYM_GATE1_G1
 	iftrue .g1
-	checkevent EVENT_BEAT_CGYM_TRAINER_1_G1
+	checkevent EVENT_BEAT_CGYM_TRAINER_2_G1
 	iftrue .g1
 	changeblock 18, 6, $54
 	sjump .n1
@@ -174,7 +441,7 @@ CinnabarGymG1GatesCallback:
 .n1
 	checkevent EVENT_CGYM_GATE2_G1
 	iftrue .g2
-	checkevent EVENT_BEAT_CGYM_TRAINER_2_G1
+	checkevent EVENT_BEAT_CGYM_TRAINER_3_G1
 	iftrue .g2
 	changeblock 12, 6, $54
 	sjump .n2
@@ -183,7 +450,7 @@ CinnabarGymG1GatesCallback:
 .n2
 	checkevent EVENT_CGYM_GATE3_G1
 	iftrue .g3
-	checkevent EVENT_BEAT_CGYM_TRAINER_3_G1
+	checkevent EVENT_BEAT_CGYM_TRAINER_4_G1
 	iftrue .g3
 	changeblock 12, 12, $54
 	sjump .n3
@@ -192,7 +459,7 @@ CinnabarGymG1GatesCallback:
 .n3
 	checkevent EVENT_CGYM_GATE4_G1
 	iftrue .g4
-	checkevent EVENT_BEAT_CGYM_TRAINER_4_G1
+	checkevent EVENT_BEAT_CGYM_TRAINER_5_G1
 	iftrue .g4
 	changeblock 6, 16, $5f
 	sjump .n4
@@ -201,7 +468,7 @@ CinnabarGymG1GatesCallback:
 .n4
 	checkevent EVENT_CGYM_GATE5_G1
 	iftrue .g5
-	checkevent EVENT_BEAT_CGYM_TRAINER_5_G1
+	checkevent EVENT_BEAT_CGYM_TRAINER_6_G1
 	iftrue .g5
 	changeblock 4, 12, $54
 	sjump .n5
@@ -210,7 +477,7 @@ CinnabarGymG1GatesCallback:
 .n5
 	checkevent EVENT_CGYM_GATE6_G1
 	iftrue .g6
-	checkevent EVENT_BEAT_CGYM_TRAINER_6_G1
+	checkevent EVENT_BEAT_CGYM_TRAINER_7_G1
 	iftrue .g6
 	changeblock 4, 6, $54
 	sjump .n6
@@ -240,6 +507,10 @@ CinnabarGymG1Quiz1Script:
 .wrong
 	writetext CinnabarGymG1WrongText
 	waitbutton
+	checkevent EVENT_BEAT_CGYM_TRAINER_2_G1
+	iftrue .wrong_done
+	sjump TrainerCinnabarGymG1C.Battle
+.wrong_done
 	closetext
 	end
 
@@ -264,6 +535,10 @@ CinnabarGymG1Quiz2Script:
 .wrong
 	writetext CinnabarGymG1WrongText
 	waitbutton
+	checkevent EVENT_BEAT_CGYM_TRAINER_3_G1
+	iftrue .wrong_done
+	sjump TrainerCinnabarGymG1D.Battle
+.wrong_done
 	closetext
 	end
 
@@ -288,6 +563,10 @@ CinnabarGymG1Quiz3Script:
 .wrong
 	writetext CinnabarGymG1WrongText
 	waitbutton
+	checkevent EVENT_BEAT_CGYM_TRAINER_4_G1
+	iftrue .wrong_done
+	sjump TrainerCinnabarGymG1E.Battle
+.wrong_done
 	closetext
 	end
 
@@ -312,6 +591,10 @@ CinnabarGymG1Quiz4Script:
 .wrong
 	writetext CinnabarGymG1WrongText
 	waitbutton
+	checkevent EVENT_BEAT_CGYM_TRAINER_5_G1
+	iftrue .wrong_done
+	sjump TrainerCinnabarGymG1F.Battle
+.wrong_done
 	closetext
 	end
 
@@ -336,6 +619,10 @@ CinnabarGymG1Quiz5Script:
 .wrong
 	writetext CinnabarGymG1WrongText
 	waitbutton
+	checkevent EVENT_BEAT_CGYM_TRAINER_6_G1
+	iftrue .wrong_done
+	sjump TrainerCinnabarGymG1G.Battle
+.wrong_done
 	closetext
 	end
 
@@ -360,6 +647,10 @@ CinnabarGymG1Quiz6Script:
 .wrong
 	writetext CinnabarGymG1WrongText
 	waitbutton
+	checkevent EVENT_BEAT_CGYM_TRAINER_7_G1
+	iftrue .wrong_done
+	sjump TrainerCinnabarGymG1H.Battle
+.wrong_done
 	closetext
 	end
 
@@ -373,7 +664,7 @@ TrainerCinnabarGymG1BSeenText:
 TrainerCinnabarGymG1BBeatenText:
 	text "哇！"
 	line "燙燙燙！"
-	done
+	prompt
 
 TrainerCinnabarGymG1BAfterText:
 	text "火，或者更精確"
@@ -391,7 +682,7 @@ TrainerCinnabarGymG1CSeenText:
 TrainerCinnabarGymG1CBeatenText:
 	text "我"
 	line "投降！"
-	done
+	prompt
 
 TrainerCinnabarGymG1CAfterText:
 	text "我還是忍不住"
@@ -408,7 +699,7 @@ TrainerCinnabarGymG1DSeenText:
 TrainerCinnabarGymG1DBeatenText:
 	text "哇啊！"
 	line "我的研究！"
-	done
+	prompt
 
 TrainerCinnabarGymG1DAfterText:
 	text "我的理論"
@@ -424,7 +715,7 @@ TrainerCinnabarGymG1ESeenText:
 TrainerCinnabarGymG1EBeatenText:
 	text "太燙了"
 	line "受不了！"
-	done
+	prompt
 
 TrainerCinnabarGymG1EAfterText:
 	text "真希望有"
@@ -440,7 +731,7 @@ TrainerCinnabarGymG1FSeenText:
 
 TrainerCinnabarGymG1FBeatenText:
 	text "好痛！"
-	done
+	prompt
 
 TrainerCinnabarGymG1FAfterText:
 	text "夏伯在山裡"
@@ -461,7 +752,7 @@ TrainerCinnabarGymG1GSeenText:
 TrainerCinnabarGymG1GBeatenText:
 	text "哇！"
 	line "太燙了！"
-	done
+	prompt
 
 TrainerCinnabarGymG1GAfterText:
 	text "我們火屬性迷"
@@ -476,7 +767,7 @@ TrainerCinnabarGymG1HSeenText:
 TrainerCinnabarGymG1HBeatenText:
 	text "噢！"
 	line "被澆熄了！"
-	done
+	prompt
 
 TrainerCinnabarGymG1HAfterText:
 	text "水剋火！"
@@ -649,12 +940,12 @@ CinnabarGymGen1_MapEvents:
 
 	def_object_events
 	object_event  3,  3, SPRITE_BLAINE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarGymG1BlaineScript, -1
-	object_event 17,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1B, -1
-	object_event 17,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1C, -1
-	object_event 11,  4, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1D, -1
-	object_event 11,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1E, -1
-	object_event 11, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1F, -1
-	object_event  3, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1G, -1
-	object_event  3,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_TRAINER, 3, TrainerCinnabarGymG1H, -1
+	object_event 17,  2, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1B, -1
+	object_event 17,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1C, -1
+	object_event 11,  4, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1D, -1
+	object_event 11,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1E, -1
+	object_event 11, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1F, -1
+	object_event  3, 14, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1G, -1
+	object_event  3,  8, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, TrainerCinnabarGymG1H, -1
 	object_event 16, 13, SPRITE_GYM_GUIDE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CinnabarGymG1GymGuideScript, -1
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
