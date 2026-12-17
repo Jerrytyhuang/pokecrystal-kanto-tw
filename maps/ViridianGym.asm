@@ -62,109 +62,95 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "BLUE: Yo! Finally"
-	line "got here, huh?"
+	text "青綠：呦！你終於"
+	line "來到這裡了啊？"
 
-	para "I wasn't in the"
-	line "mood at CINNABAR,"
+	para "在紅蓮島的時候"
+	line "我沒什麼興致，"
 
-	para "but now I'm ready"
-	line "to battle you."
+	para "但現在我已經準備"
+	line "好跟你對戰了！"
 
-	para "…"
+	para "……"
 
-	para "You're telling me"
-	line "you conquered all"
-	cont "the GYMS in JOHTO?"
+	para "你說你已經征服了"
+	line "城都所有的道館？"
 
-	para "Heh! JOHTO's GYMS"
-	line "must be pretty"
-	cont "pathetic then."
+	para "哼！看來城都的"
+	line "道館也沒什麼"
+	cont "了不起嘛。"
 
-	para "Hey, don't worry"
-	line "about it."
+	para "別介意啊，"
 
-	para "I'll know if you"
-	line "are good or not by"
+	para "現在就用對戰來"
+	line "看看你有沒有"
+	cont "真本事！"
 
-	para "battling you right"
-	line "now."
-
-	para "Ready, JOHTO"
-	line "CHAMP?"
+	para "準備好了嗎，"
+	line "城都冠軍？"
 	done
 
 LeaderBlueWinText:
-	text "BLUE: What?"
+	text "青綠：什麼？"
 
-	para "How the heck did I"
-	line "lose to you?"
+	para "我怎麼可能會"
+	line "輸給你……"
 
-	para "…"
+	para "……"
 
-	para "Tch, all right…"
-	line "Here, take this--"
-	cont "it's EARTHBADGE."
+	para "嘖，好吧……"
+	line "拿去吧——"
+	cont "這是綠色徽章。"
 	done
 
 Text_ReceivedEarthBadge:
-	text "<PLAYER> received"
-	line "EARTHBADGE."
+	text "<PLAYER>獲得了"
+	line "綠色徽章！"
 	done
 
 LeaderBlueAfterText:
-	text "BLUE: …"
+	text "青綠：……"
 
-	para "All right, I was"
-	line "wrong. You're the"
+	para "好吧，是我看走眼。"
+	line "你確實有真本事，"
+	cont "是個好訓練家。"
 
-	para "real deal. You are"
-	line "a good trainer."
+	para "但總有一天我一定"
+	line "會打敗你的！"
 
-	para "But I'm going to"
-	line "beat you someday."
-
-	para "Don't you forget"
-	line "it!"
+	para "可別忘了喔！"
 	done
 
 LeaderBlueEpilogueText:
-	text "BLUE: Listen, you."
+	text "青綠：聽好了。"
 
-	para "You'd better not"
-	line "lose until I beat"
-	cont "you. Got it?"
+	para "在我打敗你之前，"
+	line "你可不准先輸給"
+	cont "別人喔！知道嗎？"
 	done
 
 ViridianGymGuideText:
-	text "Yo, CHAMP in"
-	line "making!"
+	text "呦！未來的冠軍！"
 
-	para "How's it going?"
-	line "Looks like you're"
-	cont "on a roll."
+	para "最近怎麼樣？"
+	line "看來你勢如破竹呢。"
 
-	para "The GYM LEADER is"
-	line "a guy who battled"
+	para "這裡的道館館主，"
+	line "三年前可是跟冠軍"
+	cont "激烈對戰過的人。"
 
-	para "the CHAMPION three"
-	line "years ago."
+	para "他可不是省油的燈。"
 
-	para "He's no pushover."
-
-	para "Give it everything"
-	line "you've got!"
+	para "拿出你全部的實力"
+	line "去挑戰吧！"
 	done
 
 ViridianGymGuideWinText:
-	text "Man, you are truly"
-	line "tough…"
+	text "哇，你真的太強了…"
 
-	para "That was a heck of"
-	line "an inspirational"
-
-	para "battle. It brought"
-	line "tears to my eyes."
+	para "這是一場令人熱血"
+	line "澎湃的對戰，"
+	cont "我都快流淚了。"
 	done
 
 ViridianGym_MapEvents:

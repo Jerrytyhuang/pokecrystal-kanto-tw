@@ -2467,3 +2467,13 @@
 	charmap "駛", $0a, $b3
 	charmap "昨", $0a, $b4
 	charmap "檯", $0a, $b5
+	charmap "勵", $0a, $b6
+	charmap "匯", $0a, $b7
+	charmap "呦", $0a, $b8
+	charmap "懈", $0a, $b9
+	charmap "撼", $0a, $ba
+	charmap "沸", $0a, $bb
+	charmap "湃", $0a, $bc
+	charmap "澎", $0a, $bd
+	charmap "省", $0a, $be
+	charmap "磋", $0a, $bf

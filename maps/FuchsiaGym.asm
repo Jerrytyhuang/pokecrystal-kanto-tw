@@ -234,148 +234,135 @@ Movement_NinjaSpin:
 	step_end
 
 JanineText_DisappointYou:
-	text "Fufufufu…"
+	text "呼呼呼呼……"
 
-	para "I'm sorry to dis-"
-	line "appoint you…"
+	para "很抱歉讓你失望…"
 
-	para "I'm only joking!"
+	para "騙你的啦！"
 
-	para "I'm the real deal!"
+	para "我才是本尊喔！"
 
-	para "JANINE of FUCHSIA"
-	line "GYM, that's me!"
+	para "我就是淺紅道館的"
+	line "阿杏！"
 	done
 
 JanineText_ToughOne:
-	text "JANINE: You're a"
-	line "tough one. You"
-	cont "definitely won…"
+	text "阿杏：你好強喔，"
+	line "確實是你贏了……"
 
-	para "Here's SOULBADGE."
-	line "Take it."
+	para "這是粉紅徽章，"
+	line "拿去吧！"
 	done
 
 Text_ReceivedSoulBadge:
-	text "<PLAYER> received"
-	line "SOULBADGE."
+	text "<PLAYER>獲得了"
+	line "粉紅徽章！"
 	done
 
 JanineText_ToxicSpeech:
-	text "JANINE: You're so"
-	line "tough! I have a"
-	cont "special gift!"
+	text "阿杏：你真的好強！"
+	line "送你一個特別的"
+	cont "禮物吧！"
 
-	para "It's TOXIC, a pow-"
-	line "erful poison that"
-
-	para "steadily saps the"
-	line "victim's HP."
+	para "這是劇毒，能讓"
+	line "對手陷入越來越"
+	cont "嚴重的劇毒狀態。"
 	done
 
 JanineText_ApplyMyself:
-	text "JANINE: I'm going"
-	line "to really apply"
+	text "阿杏：我也要更"
+	line "認真磨練技巧了！"
 
-	para "myself and improve"
-	line "my skills."
-
-	para "I want to become"
-	line "better than both"
-	cont "Father and you!"
+	para "我要變得比父親"
+	line "還有你更強！"
 	done
 
 LassAliceBeforeText:
-	text "Fufufu!"
+	text "呼呼呼！"
 
-	para "I'm JANINE, the"
-	line "GYM LEADER!"
+	para "我就是道館館主"
+	line "阿杏！"
 
-	para "No, I'm not!"
-	line "Gotcha, sucker!"
+	para "才怪，騙你的！"
+	line "上當了吧！"
 	done
 
 LassAliceBeatenText:
-	text "I had you fooled…"
+	text "你被我騙到了呢…"
 	done
 
 LassAliceAfterText:
-	text "How will you dis-"
-	line "tinguish our real"
-	cont "LEADER?"
+	text "你要怎麼分辨出"
+	line "真正的館主呢？"
 	done
 
 LassLindaBeforeText:
-	text "Fooled you!"
-	line "Hahaha!"
+	text "騙到你了！"
+	line "哈哈哈！"
 	done
 
 LassLindaBeatenText:
-	text "Ooh… I lost…"
-	line "You're not weak…"
+	text "嗚…我輸了…"
+	line "你很強嘛……"
 	done
 
 LassLindaAfterText:
-	text "Well? Wasn't my"
-	line "disguise perfect?"
+	text "怎樣？我的變裝"
+	line "很完美吧？"
 	done
 
 PicnickerCindyBeforeText:
-	text "I'm JANINE!"
+	text "我就是阿杏！"
 
-	para "How did you know I"
-	line "was real?"
+	para "你怎麼知道我是"
+	line "本尊的？"
 
-	para "Let's battle!"
+	para "來對戰吧！"
 	done
 
 PicnickerCindyBeatenText:
-	text "Darn it!"
-	line "I wanted to win!"
+	text "可惡！"
+	line "真想贏你啊！"
 	done
 
 PicnickerCindyAfterText:
-	text "You must be"
-	line "getting tired."
+	text "你應該已經"
+	line "覺得累了吧。"
 	done
 
 CamperBarryBeforeText:
-	text "Wahahaha!"
+	text "哇哈哈哈！"
 
-	para "You betcha!"
-	line "I'm JANINE!"
+	para "沒錯！"
+	line "我就是阿杏！"
 	done
 
 CamperBarryBeatenText:
-	text "My disguise was"
-	line "right on! Dang!"
+	text "我的變裝明明很像"
+	line "啊！真不甘心！"
 	done
 
 CamperBarryAfterText:
-	text "Hey, you. Was my"
-	line "disguise cute or"
-	cont "what, huh?"
+	text "喂，你覺得我的"
+	line "變裝可愛嗎？"
 	done
 
 FuchsiaGymGuideText:
-	text "Yo, CHAMP in"
-	line "making!"
+	text "呦！未來的冠軍！"
 
-	para "Whoops! Take a"
-	line "good look around"
+	para "哎呀！你仔細看看"
+	line "周圍吧！"
 
-	para "you. The trainers"
-	line "all look like the"
-	cont "LEADER, JANINE."
+	para "這裡的訓練家全都"
+	line "打扮成館主阿杏。"
 
-	para "Which of them is"
-	line "the real JANINE?"
+	para "究竟哪一個才是"
+	line "真正的阿杏呢？"
 	done
 
 FuchsiaGymGuideWinText:
-	text "That was a great"
-	line "battle, trainer"
-	cont "from JOHTO!"
+	text "真是精彩的對戰，"
+	line "來自城都的訓練家！"
 	done
 
 FuchsiaGym_MapEvents:

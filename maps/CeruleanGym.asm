@@ -196,168 +196,154 @@ CeruleanGymGruntBacksAwayMovement:
 	step_end
 
 CeruleanGymGruntIntroText:
-	text "Oops! I so sorry!"
-	line "You not hurt,"
-	cont "okay?"
+	text "哎呀！我非常抱歉！"
+	line "你沒有受傷吧？"
 
-	para "I very busy."
-	line "No time for talk-"
-	cont "ing with you. Not"
-	cont "good for me if"
-	cont "seen by somebody."
+	para "我非常忙呢。"
+	line "沒時間跟你聊天。"
+	cont "要是被別人看到就"
+	cont "不太妙了……"
 	done
 
 CeruleanGymGruntBigMistakeText:
-	text "Oh no! You seen"
-	line "me already! I make"
-	cont "big mistake!"
+	text "糟了！你已經看到"
+	line "我了！我犯下"
+	cont "大錯了！"
 	done
 
 CeruleanGymGruntByeText:
-	text "Hey, you! Forget"
-	line "you see me, okay?"
+	text "喂，你！快忘掉"
+	line "你看到我這件事！"
 
-	para "You see, hear,"
-	line "know nothing,"
+	para "你什麼都沒看到、"
+	line "沒聽到、不知道！"
 
-	para "okay?"
-	line "Bye, kid! Nothing!"
+	para "知道了嗎？"
+	line "掰啦，小鬼！"
 
-	para "Bye-bye a go-go!"
+	para "速速閃人啦！"
 	done
 
 CeruleanGymNote1Text:
-	text "Sorry, I'll be out"
-	line "for a while."
-	cont "MISTY, GYM LEADER"
+	text "抱歉，我暫時"
+	line "外出一陣子。"
+	cont "道館館主 小霞"
 	done
 
 CeruleanGymNote2Text:
-	text "Since MISTY's out,"
-	line "we'll be away too."
-	cont "GYM TRAINERS"
+	text "因為小霞不在，"
+	line "我們也一起出門了。"
+	cont "道館訓練家 留"
 	done
 
 MistyIntroText:
-	text "MISTY: I was ex-"
-	line "pecting you, you"
-	cont "pest!"
+	text "小霞：我一直在等你"
+	line "這個小麻煩鬼呢！"
 
-	para "You may have a"
-	line "lot of JOHTO GYM"
+	para "也許你有很多城都的"
+	line "道館徽章，"
 
-	para "BADGES, but you'd"
-	line "better not take me"
-	cont "too lightly."
+	para "但你最好別小看"
+	line "我喔！"
 
-	para "My water-type"
-	line "#MON are tough!"
+	para "我的水屬性寶可夢"
+	line "可是很強的！"
 	done
 
 MistyWinLossText:
-	text "MISTY: You really"
-	line "are good…"
+	text "小霞：你真的"
+	line "很厲害呢……"
 
-	para "I'll admit that"
-	line "you are skilled…"
+	para "我承認你的實力…"
 
-	para "Here you go. It's"
-	line "CASCADEBADGE."
+	para "給你吧，這是"
+	line "藍色徽章。"
 	done
 
 ReceivedCascadeBadgeText:
-	text "<PLAYER> received"
-	line "CASCADEBADGE."
+	text "<PLAYER>獲得了"
+	line "藍色徽章！"
 	done
 
 MistyFightDoneText:
-	text "MISTY: Are there"
-	line "many strong train-"
-	cont "ers in JOHTO? Like"
-	cont "you, I mean."
+	text "小霞：城都有很多"
+	line "像你一樣強的"
+	cont "訓練家嗎？"
 
-	para "I'm going to"
-	line "travel one day, so"
+	para "我總有一天也要"
+	line "出去旅行，"
 
-	para "I can battle some"
-	line "skilled trainers."
+	para "跟更多強大的訓練家"
+	line "切磋對戰！"
 	done
 
 SwimmerfDianaSeenText:
-	text "Sorry about being"
-	line "away. Let's get on"
-	cont "with it!"
+	text "抱歉讓你久等了。"
+	line "我們開始吧！"
 	done
 
 SwimmerfDianaBeatenText:
-	text "I give up! You're"
-	line "the winner!"
+	text "我認輸！贏家是"
+	line "你啦！"
 	done
 
 SwimmerfDianaAfterBattleText:
-	text "I'll be swimming"
-	line "quietly."
+	text "我還是乖乖地"
+	line "安靜游泳吧。"
 	done
 
 SwimmerfBrianaSeenText:
-	text "Don't let my ele-"
-	line "gant swimming un-"
-	cont "nerve you."
+	text "別被我優雅的泳姿"
+	line "給嚇到了喔。"
 	done
 
 SwimmerfBrianaBeatenText:
-	text "Ooh, you calmly"
-	line "disposed of me…"
+	text "哎呀，你冷靜地"
+	line "擊敗我了……"
 	done
 
 SwimmerfBrianaAfterBattleText:
-	text "Don't be too smug"
-	line "about beating me."
+	text "打贏我可別"
+	line "太得意喔！"
 
-	para "MISTY will destroy"
-	line "you if you get"
-	cont "complacent."
+	para "要是掉以輕心，"
+	line "小霞可是會把你"
+	cont "擊潰的！"
 	done
 
 SwimmermParkerSeenText:
-	text "Glub…"
+	text "咕嚕……"
 
-	para "I'm first! Come"
-	line "and get me!"
+	para "我先上囉！"
+	line "放馬過來吧！"
 	done
 
 SwimmermParkerBeatenText:
-	text "This can't be…"
+	text "怎麼會這樣……"
 	done
 
 SwimmermParkerAfterBattleText:
-	text "MISTY has gotten"
-	line "much better in the"
-	cont "past few years."
+	text "這幾年小霞的實力"
+	line "進步非常多呢。"
 
-	para "Don't let your"
-	line "guard down, or"
-	cont "you'll be crushed!"
+	para "可別大意，不然"
+	line "會被她打敗的！"
 	done
 
 CeruleanGymGuideText:
-	text "Yo! CHAMP in"
-	line "making!"
+	text "呦！未來的冠軍！"
 
-	para "Since MISTY was"
-	line "away, I went out"
-
-	para "for some fun too."
-	line "He-he-he."
+	para "因為小霞不在，"
+	line "我也出去玩了一下。"
+	cont "嘿嘿嘿。"
 	done
 
 CeruleanGymGuideWinText:
-	text "Hoo, you showed me"
-	line "how tough you are."
+	text "呼，見識到你的"
+	line "厲害了。"
 
-	para "As always, that"
-	line "was one heck of a"
-	cont "great battle!"
+	para "還是一樣是一場"
+	line "精彩的對戰啊！"
 	done
 
 CeruleanGym_MapEvents:
