@@ -2465,3 +2465,5 @@
 	charmap "躺", $0a, $b1
 	charmap "返", $0a, $b2
 	charmap "駛", $0a, $b3
+	charmap "昨", $0a, $b4
+	charmap "檯", $0a, $b5

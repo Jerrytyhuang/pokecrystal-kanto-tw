@@ -119,179 +119,133 @@ PokemonFanClubBraggingSign:
 	jumptext PokemonFanClubBraggingSignText
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "I'm the CHAIRMAN"
-	line "of the #MON FAN"
-	cont "CLUB."
+	text "我是寶可夢俱樂部"
+	line "的會長！"
 
-	para "I've raised over"
+	para "我培育過超過"
 	line "150 #MON."
 
-	para "I'm very fussy"
-	line "when it comes to"
+	para "我對寶可夢可是"
+	line "非常講究的！"
 	cont "#MON."
 
-	para "Did you visit just"
-	line "to hear about my"
+	para "你是專程來聽我"
+	line "聊聊寶可夢的嗎？"
 	cont "#MON?"
 	done
 
 PokemonFanClubChairmanRapidashText:
-	text "Good!"
-	line "Then listen up!"
+	text "太好了！聽好囉！"
 
-	para "So… my favorite"
-	line "RAPIDASH…"
+	para "我最喜歡的烈焰馬"
+	line "又可愛又聰明……"
+	cont "簡直帥到不行！"
 
-	para "It… cute… lovely…"
-	line "smart… unbearably…"
-	cont "plus… amazing… oh…"
-	cont "you think so?…"
-	cont "Too much… wild…"
-	cont "beautiful… kindly…"
-	cont "love it!"
+	para "睡覺時抱著牠又暖"
+	line "又舒服……噢，真是"
+	cont "太完美了！"
 
-	para "Hug it… when…"
-	line "sleeping… warm and"
-	cont "cuddly… Oh, and…"
-	cont "spectacular…"
-	cont "ravishing… simply"
-	cont "divine…"
-	cont "Oops! Look at the"
-	cont "time! I've kept"
-	cont "you too long!"
+	para "哎呀！看這時間，"
+	line "耽誤你太久了！"
 	done
 
 PokemonFanClubChairmanIWantYouToHaveThisText:
-	text "Thanks for hearing"
-	line "me out. I want you"
-	cont "to have this!"
+	text "謝謝你聽我說完，"
+	line "這個送給你吧！"
 	done
 
 PokemonFanClubChairmanItsARareCandyText:
-	text "It's a RARE CANDY"
-	line "that makes #MON"
-	cont "stronger."
+	text "這是能讓寶可夢"
+	line "變強的神奇糖果。"
 
-	para "I prefer making my"
-	line "#MON stronger"
-
-	para "by battling, so"
-	line "you can have it."
+	para "我比較喜歡靠對戰"
+	line "培育，就送給你吧。"
 	done
 
 PokemonFanClubChairmanMoreTalesToTellText:
-	text "Hello, <PLAY_G>!"
+	text "你好，<PLAY_G>！"
 
-	para "Did you come see"
-	line "me about my #-"
-	cont "MON again?"
+	para "你又來聽我說"
+	line "寶可夢的故事嗎？"
 
-	para "No? Oh… I had more"
-	line "tales to tell…"
+	para "不是？喔……我還有"
+	line "很多故事能說呢……"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
-	text "How disappointing…"
+	text "真令人失望……"
 
-	para "Come back if you"
-	line "want to listen."
+	para "想聽的話再來找我。"
 	done
 
 PokemonFanClubReceptionistText:
-	text "Our CHAIRMAN is"
-	line "very vocal when it"
-	cont "comes to #MON…"
+	text "會長一聊到寶可夢"
+	line "就停不下來呢……"
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "I love the way"
-	line "CLEFAIRY waggles"
-
-	para "its finger when"
-	line "it's trying to use"
-
-	para "METRONOME."
-	line "It's so adorable!"
+	text "我最喜歡皮皮使用"
+	line "揮指時搖動手指的"
+	cont "樣子，超可愛！"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "I love CLEFAIRY,"
-	line "but I could never"
-
-	para "catch one. So I'm"
-	line "making do with a"
-
-	para "# DOLL that I"
-	line "found."
+	text "我很喜歡皮皮，卻"
+	line "一直抓不到，只好"
+	cont "先抱著撿到的玩偶。"
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
-	text "Oh, I see now. The"
-	line "girl who lost this"
+	text "喔，原來弄丟玩偶"
+	line "的女孩很傷心啊……"
 
-	para "# DOLL is sad…"
+	para "好吧，能請你把這"
+	line "隻玩偶還給她嗎？"
 
-	para "OK. Could you take"
-	line "this # DOLL"
-
-	para "back to that poor"
-	line "little girl?"
-
-	para "I'll befriend a"
-	line "real CLEFAIRY on"
-
-	para "my own one day."
-	line "No worries!"
+	para "總有一天我會自己"
+	line "交到真正的皮皮"
+	cont "朋友，別擔心！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:
-	text "<PLAYER> received"
-	line "# DOLL."
+	text "<PLAYER>收下了"
+	line "皮皮玩偶。"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "You watch. I'm"
-	line "going to get a"
-
-	para "real CLEFAIRY as"
-	line "my friend."
+	text "等著瞧，我一定會"
+	line "交到真正的皮皮！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "Your PACK is"
-	line "jammed full."
+	text "你的背包滿了喔。"
 	done
 
 PokemonFanClubTeacherText:
-	text "Look at my darling"
-	line "BAYLEEF!"
+	text "快看我可愛的"
+	line "月桂葉！"
 
-	para "The leaf on its"
-	line "head is so cute!"
+	para "頭上的葉子好可愛！"
 	done
 
 PokemonFanClubClefairyDollText:
-	text "It's a CLEFAIRY!"
-	line "Huh?"
+	text "是皮皮耶！……咦？"
 
-	para "Oh, right. It's a"
-	line "CLEFAIRY #"
-	cont "DOLL."
+	para "喔對，是皮皮玩偶。"
 	done
 
 PokemonFanClubBayleefText:
-	text "BAYLEEF: Li liif!"
+	text "月桂葉：哩哩夫！"
 	done
 
 PokemonFanClubListenSignText:
-	text "Let's all listen"
-	line "politely to other"
-	cont "trainers."
+	text "大家要禮貌地傾聽"
+	line "其他訓練家說話喔。"
 	done
 
 PokemonFanClubBraggingSignText:
-	text "If someone brags,"
-	line "brag right back!"
+	text "如果有人炫耀，"
+	line "就炫耀回去吧！"
 	done
 
 PokemonFanClub_MapEvents:

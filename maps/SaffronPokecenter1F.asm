@@ -40,73 +40,48 @@ SaffronPokecenter1FYoungsterScript:
 	jumptextfaceplayer SaffronPokecenter1FYoungsterText
 
 SaffronPokecenter1FTeacherText:
-	text "What are JOHTO's"
-	line "#MON CENTERS"
-	cont "like?"
+	text "城都的寶可夢中心"
+	line "是什麼樣子呢？"
 
-	para "…Oh, I see. So"
-	line "they're not much"
+	para "……喔，跟關都的"
+	line "差不多啊。"
 
-	para "different from the"
-	line "ones in KANTO."
-
-	para "I can go to JOHTO"
-	line "without worrying,"
-	cont "then!"
+	para "那我就能安心"
+	line "去城都旅行了！"
 	done
 
 SaffronPokecenter1FTeacherMobileText:
-	text "What are JOHTO's"
-	line "#MON CENTERS"
-	cont "like?"
+	text "城都的寶可夢中心"
+	line "是什麼樣子呢？"
 
-	para "…Oh, I see."
-	line "So they let you"
+	para "……喔，原來可以"
+	line "跟遠方的人連線啊！"
 
-	para "link with people"
-	line "far away?"
-
-	para "Then I'll get my"
-	line "friend in JOHTO to"
-
-	para "catch a MARILL and"
-	line "trade it to me!"
+	para "那我要請城都朋友"
+	line "抓瑪力露換給我！"
 	done
 
 SaffronPokecenter1FFisherText:
-	text "I just happened to"
-	line "come through ROCK"
-
-	para "TUNNEL. There was"
-	line "some commotion at"
-	cont "the POWER PLANT."
+	text "我剛巧經過岩山"
+	line "隧道，發電廠那邊"
+	cont "好像出了點騷動。"
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "Caves collapse"
-	line "easily."
+	text "洞穴很容易崩塌。"
 
-	para "Several caves have"
-	line "disappeared in the"
+	para "這幾年有幾個洞穴"
+	line "就這麼消失了，"
+	cont "像是華藍市外的。"
 
-	para "past few years,"
-	line "like the one out-"
-	cont "side CERULEAN."
-
-	para "As a pro HIKER,"
-	line "that's common"
-	cont "knowledge."
+	para "身為專業登山客，"
+	line "這可是基本常識。"
 	done
 
 SaffronPokecenter1FYoungsterText:
-	text "SILPH CO.'s HEAD"
-	line "OFFICE and the"
-
-	para "MAGNET TRAIN STA-"
-	line "TION--they're the"
-
-	para "places to see in"
-	line "SAFFRON."
+	text "西爾佛公司總部"
+	line "和磁浮列車車站，"
+	cont "是金黃市必逛景點。"
 	done
 
 SaffronPokecenter1F_MapEvents:

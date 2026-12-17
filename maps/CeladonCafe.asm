@@ -117,92 +117,88 @@ CeladonCafeTrashcan:
 	jumpstd TrashCanScript
 
 ChefText_Eatathon:
-	text "Hi!"
+	text "你好！"
 
-	para "We're holding an"
-	line "eatathon contest."
+	para "本店正在舉辦"
+	line "大胃王比賽。"
 
-	para "We can't serve you"
-	line "right now. Sorry."
+	para "抱歉，現在沒辦法"
+	line "為您點餐。"
 	done
 
 Fisher1Text_Snarfle:
-	text "…Snarfle, chew…"
+	text "……呼嚕，嚼嚼……"
 	done
 
 Fisher1Text_Concentration:
-	text "Don't talk to me!"
+	text "別跟我說話！"
 
-	para "You'll break my"
-	line "concentration!"
+	para "你會打斷我的"
+	line "專注力的！"
 	done
 
 Fisher2Text_GulpChew:
-	text "…Gulp… Chew…"
+	text "……咕嚕……嚼嚼……"
 	done
 
 Fisher2Text_Quantity:
-	text "I take quantity"
-	line "over quality!"
+	text "比起品質，我更"
+	line "重視份量！"
 
-	para "I'm happy when I'm"
-	line "full!"
+	para "吃得飽飽的最幸福！"
 	done
 
 Fisher3Text_MunchMunch:
-	text "Munch, munch…"
+	text "喀滋、喀滋……"
 	done
 
 Fisher3Text_GoldenrodIsBest:
-	text "The food is good"
-	line "here, but GOLDEN-"
-	cont "ROD has the best"
-	cont "food anywhere."
+	text "這裡的菜很好吃，"
+	line "不過滿金市的料理"
+	cont "才是天下第一呢。"
 	done
 
 TeacherText_CrunchCrunch:
-	text "Crunch… Crunch…"
+	text "喀滋……喀滋……"
 	done
 
 TeacherText_NoCoinCase:
-	text "Nobody here will"
-	line "give you a COIN"
+	text "這裡沒人會給你"
+	line "代幣盒喔。"
 
-	para "CASE. You should"
-	line "look in JOHTO."
+	para "你應該去城都"
+	line "找找看。"
 	done
 
 TeacherText_KeepEating:
-	text "Crunch… Crunch…"
+	text "喀滋……喀滋……"
 
-	para "I can keep eating!"
+	para "我還能繼續吃！"
 	done
 
 TeacherText_MoreChef:
-	text "More, CHEF!"
+	text "主廚，再來一盤！"
 	done
 
 EatathonContestPosterText:
-	text "Eatathon Contest!"
-	line "No time limit!"
+	text "大胃王比賽！"
+	line "不限時間！"
 
-	para "A battle without"
-	line "end! The biggest"
-
-	para "muncher gets it"
-	line "all for free!"
+	para "沒有終點的對決！"
+	line "吃最多的人全部"
+	cont "免費招待！"
 	done
 
 FoundLeftoversText:
-	text "<PLAYER> found"
+	text "<PLAYER>發現了"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 NoRoomForLeftoversText:
-	text "But <PLAYER> can't"
-	line "hold another item…"
+	text "但<PLAYER>已經"
+	line "拿不下更多道具……"
 	done
 
 CeladonCafe_MapEvents:

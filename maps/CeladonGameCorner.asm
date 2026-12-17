@@ -74,7 +74,7 @@ CeladonGameCornerFisherScript:
 	end
 
 .coinname
-	db "COIN@"
+	db "代幣@"
 
 .NoCoinCase:
 	writetext CeladonGameCornerFisherNoCoinCaseText
@@ -147,177 +147,148 @@ CeladonGameCornerUnusedMovementData: ; unreferenced
 	step_end
 
 CeladonGameCornerReceptionistText:
-	text "Welcome!"
+	text "歡迎光臨！"
 
-	para "You may exchange"
-	line "your coins for"
-
-	para "fabulous prizes"
-	line "next door."
+	para "隔壁櫃檯可以用"
+	line "代幣兌換豪華獎品。"
 	done
 
 CeladonGameCornerPokefanMText:
-	text "The slot machines"
-	line "are all state of"
-	cont "the art."
+	text "這裡的老虎機"
+	line "全都是最新款式。"
 	done
 
 CeladonGameCornerTeacherText:
 if DEF(_CRYSTAL_AU)
-	text "The weather"
-	line "outside is very"
-	cont "nice."
+	text "外面的天氣"
+	line "非常好呢。"
 	done
 else
-	text "It's this machine"
-	line "I want."
+	text "我就選這一台。"
 
-	para "It cleaned me out"
-	line "yesterday, so it"
-
-	para "should pay out"
-	line "today."
+	para "昨天讓我輸光光，"
+	line "今天該吐錢了吧。"
 	done
 endc
 
 CeladonGameCornerFishingGuruText:
 if DEF(_CRYSTAL_AU)
-	text "This machine looks"
-	line "the same as the"
-	cont "others."
+	text "這台機器跟其他的"
+	line "看起來沒什麼不同。"
 	done
 else
-	text "I think this slot"
-	line "machine will pay"
-	cont "out…"
+	text "我覺得這台老虎機"
+	line "會開大獎……"
 
-	para "The odds vary"
-	line "among machines."
+	para "每台機器的機率"
+	line "好像都不一樣喔。"
 	done
 endc
 
 CeladonGameCornerFisherText1:
 if DEF(_CRYSTAL_AU)
-	text "Whoa!"
+	text "哇喔！"
 
-	para "What? You want to"
-	line "play this machine?"
+	para "怎麼？你想玩"
+	line "這一台嗎？"
 
-	para "Here, take my"
-	line "coins."
+	para "來，這些代幣"
+	line "分你玩。"
 	done
 else
-	text "Gahahaha!"
+	text "嘎哈哈哈！"
 
-	para "The coins just"
-	line "keep popping out!"
+	para "代幣一直掉出來！"
 
-	para "Hm? What, kid? You"
-	line "want to play?"
+	para "嗯？小孩，你也"
+	line "想玩嗎？"
 
-	para "I'll share my luck"
-	line "with you!"
+	para "把我的好運分你！"
 	done
 endc
 
 CeladonGameCornerFisherText2:
-	text "Gahahaha!"
+	text "嘎哈哈哈！"
 
-	para "It makes me feel"
-	line "good to do nice"
-
-	para "things for other"
-	line "people!"
+	para "幫助別人的感覺"
+	line "真是太爽快了！"
 	done
 
 CeladonGameCornerFisherNoCoinCaseText:
-	text "Hey, you don't"
-	line "have a COIN CASE."
+	text "嘿，你沒有代幣盒。"
 
-	para "How am I supposed"
-	line "to give you any"
-	cont "coins, kid?"
+	para "這樣我怎麼給你"
+	line "代幣啊，小鬼？"
 	done
 
 CeladonGameCornerFisherFullCoinCaseText:
 if DEF(_CRYSTAL_AU)
-	text "Your COIN CASE is"
-	line "full."
+	text "你的代幣盒"
+	line "已經滿了。"
 	done
 else
-	text "Hey, your COIN"
-	line "CASE is full, kid."
+	text "嘿，你的代幣盒"
+	line "滿了啦，小鬼。"
 
-	para "You must be riding"
-	line "a winning streak"
-	cont "too."
+	para "看來你手氣也"
+	line "很旺嘛！"
 	done
 endc
 
 CeladonGymGuideText:
-	text "Hey! CHAMP in"
-	line "making!"
+	text "嘿！準冠軍！"
 
-	para "Are you playing"
+	para "你也在玩"
 if DEF(_CRYSTAL_AU)
-	line "too?"
+	line "嗎？"
 else
-	line "the slots too?"
+	line "老虎機嗎？"
 endc
 
-	para "I'm trying to get"
-	line "enough coins for a"
-	cont "prize #MON."
+	para "我想存夠代幣換"
+	line "獎品寶可夢。"
 
-	para "But I don't have"
-	line "enough coins yet…"
+	para "不過現在代幣"
+	line "還不夠……"
 	done
 
 CeladonGameCornerGrampsText:
 if DEF(_CRYSTAL_AU)
-	text "Is there any"
-	line "difference between"
-	cont "these lines?"
+	text "這些連線之間"
+	line "有什麼差別嗎？"
 	done
 else
-	text "Hmmm… The odds are"
-	line "surely better for"
-
-	para "PIKACHU's line,"
-	line "but… What to do?"
+	text "嗯……皮卡丘連線的"
+	line "機率應該比較好，"
+	cont "但該怎麼辦呢？"
 	done
 endc
 
 CeladonGameCornerPoster1Text:
-	text "Hey!"
+	text "嘿！"
 
-	para "Underneath this"
-	line "poster…"
+	para "這張海報下面……"
 
-	para "There's nothing!"
+	para "什麼都沒有！"
 	done
 
 CeladonGameCornerPoster2Text:
-	text "Hey!"
+	text "嘿！"
 
-	para "Underneath this"
-	line "poster…"
+	para "這張海報下面……"
 
-	para "There's nothing!"
+	para "什麼都沒有！"
 	done
 
 CeladonGameCornerLighterText:
-	text "There's a lighter"
-	line "here."
+	text "這裡有一個打火機。"
 	done
 
 CeladonGameCornerSodaCanText:
-	text "A can of soda…"
+	text "一罐汽水……"
 
-	para "Someone must be"
-	line "coming back…"
-
-	para "Huh? It's empty!"
+	para "應該還有人會回來"
+	line "拿吧……咦？空的！"
 	done
 
 CeladonGameCorner_MapEvents:
