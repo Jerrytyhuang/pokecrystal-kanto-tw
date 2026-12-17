@@ -44,37 +44,30 @@ MrFujisHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrFujisHouseSuperNerdText:
-	text "MR.FUJI does live"
-	line "here, but he's not"
+	text "富士老人確實住這，"
+	line "但現在不在家。"
 
-	para "home now."
-
-	para "He should be at"
-	line "the SOUL HOUSE."
+	para "他應該在靈魂之家。"
 	done
 
 MrFujisHouseLassText:
-	text "Some cold-hearted"
-	line "people stop caring"
-	cont "for their #MON."
+	text "有些冷血的人會遺棄"
+	line "自己的寶可夢。"
 
-	para "Grandpa takes in"
-	line "the poor homeless"
-
-	para "#MON and takes"
-	line "care of them."
+	para "爺爺會收留這些可憐"
+	line "的寶可夢並照顧牠。"
 	done
 
 MrFujisPsyduckText:
-	text "PSYDUCK: Gu-guwa?"
+	text "可達鴨：咕、咕哇？"
 	done
 
 MrFujisNidorinoText:
-	text "NIDORINO: Gyun!"
+	text "尼多力諾：咕嗯！"
 	done
 
 MrFujisPidgeyText:
-	text "PIDGEY: Pijji!"
+	text "波波：嗶吉！"
 	done
 
 MrFujisHouse_MapEvents:

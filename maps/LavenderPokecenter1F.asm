@@ -35,47 +35,34 @@ LavenderPokecenter1FYoungsterScript:
 	end
 
 LavenderPokecenter1FGentlemanText:
-	text "To the north of"
-	line "LAVENDER is ROCK"
-
-	para "TUNNEL. Go through"
-	line "it to get to the"
-	cont "POWER PLANT."
+	text "紫苑鎮北邊有岩山"
+	line "隧道，穿過它就能到"
+	cont "發電廠了。"
 	done
 
 LavenderPokecenter1FTeacherText:
-	text "There's a radio"
-	line "program that plays"
-	cont "# FLUTE music."
+	text "有個廣播節目會播放"
+	line "寶可夢之笛的音樂。"
 
-	para "Oh? Ah, your radio"
-	line "needs an EXPN CARD"
-	cont "to tune into it."
+	para "喔？你的收音機需要"
+	line "擴充卡才能收聽喔。"
 	done
 
 LavenderPokecenter1FYoungsterText:
-	text "If the POWER PLANT"
-	line "isn't running, the"
+	text "如果發電廠沒運轉，"
+	line "磁浮列車也開不動……"
 
-	para "MAGNET TRAIN won't"
-	line "run either…"
-
-	para "It also means the"
-	line "RADIO STATION"
-	cont "can't broadcast…"
+	para "就連廣播電台"
+	line "也沒辦法播出節目……"
 	done
 
 LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
-	text "The DIRECTOR of"
-	line "the RADIO STATION"
-	cont "sure was happy."
+	text "廣播電台的台長"
+	line "看起來好開心。"
 
-	para "He said they're"
-	line "back on the air"
-
-	para "because the POWER"
-	line "PLANT is running"
-	cont "smoothly again."
+	para "他說因為發電廠"
+	line "恢復正常運作，節目"
+	cont "又能重新開播了！"
 	done
 
 LavenderPokecenter1F_MapEvents:

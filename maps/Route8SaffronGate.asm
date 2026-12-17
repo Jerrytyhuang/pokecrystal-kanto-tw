@@ -10,11 +10,10 @@ Route8SaffronGateOfficerScript:
 	jumptextfaceplayer Route8SaffronGateOfficerText
 
 Route8SaffronGateOfficerText:
-	text "Have you been to"
-	line "LAVENDER TOWN?"
+	text "你有去過紫苑鎮嗎？"
 
-	para "There's a tall"
-	line "RADIO TOWER there."
+	para "那裡有一座很高的"
+	line "廣播塔喔。"
 	done
 
 Route8SaffronGate_MapEvents:

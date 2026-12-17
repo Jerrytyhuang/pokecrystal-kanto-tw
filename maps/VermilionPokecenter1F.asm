@@ -35,43 +35,33 @@ VermilionPokecenter1FBugCatcherScript:
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 
 VermilionPokecenter1FFishingGuruText:
-	text "A sleeping #MON"
-	line "is lying in front"
-	cont "of DIGLETT'S CAVE."
+	text "地鼠洞穴前面躺著"
+	line "一隻睡著的寶可夢。"
 
-	para "It's a fantastic"
-	line "opportunity to get"
-
-	para "it, but how do you"
-	line "wake it up?"
+	para "雖是收服的好機會，"
+	line "但要怎麼叫醒牠呢？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
-	text "There used to be a"
-	line "sleeping #MON"
+	text "以前地鼠洞穴前面"
+	line "有隻睡著的寶可夢。"
 
-	para "lying in front of"
-	line "DIGLETT'S CAVE."
-
-	para "But it seems to"
-	line "have disappeared."
+	para "不過牠好像已經"
+	line "不見了。"
 	done
 
 VermilionPokecenter1FSailorText:
-	text "The FAST SHIP is a"
-	line "great place to"
-
-	para "meet and battle"
-	line "trainers."
+	text "高速船是個遇見各地"
+	line "訓練家、互相對戰的"
+	cont "好地方喔。"
 	done
 
 VermilionPokecenter1FBugCatcherText:
-	text "Oh? You have some"
-	line "BADGES I've never"
-	cont "seen before."
+	text "喔？你身上有幾枚"
+	line "我從沒見過的徽章。"
 
-	para "Oh, I get it. You"
-	line "got them in JOHTO."
+	para "啊，我懂了！"
+	line "是在城都拿到的吧。"
 	done
 
 VermilionPokecenter1F_MapEvents:

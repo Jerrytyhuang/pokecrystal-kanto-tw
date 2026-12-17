@@ -10,12 +10,11 @@ VermilionDiglettsCaveSpeechHouseGentlemanScript:
 	jumptextfaceplayer VermilionDiglettsCaveSpeechHouseGentlemanText
 
 VermilionDiglettsCaveSpeechHouseGentlemanText:
-	text "Over many years,"
-	line "DIGLETT dug a"
-	cont "large tunnel."
+	text "地鼠花了許多年，"
+	line "挖出了一條大隧道。"
 
-	para "That tunnel goes"
-	line "to a distant town."
+	para "聽說那條隧道直通"
+	line "很遠的城鎮喔。"
 	done
 
 VermilionDiglettsCaveSpeechHouse_MapEvents:

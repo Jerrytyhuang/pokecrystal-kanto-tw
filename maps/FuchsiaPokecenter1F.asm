@@ -59,31 +59,27 @@ FuchsiaPokecenter1FJanineImpersonatorSpinMovement:
 	step_end
 
 FuchsiaPokecenter1FCooltrainerMText:
-	text "Hey! You have a"
-	line "brand new kind of"
-	cont "#DEX."
+	text "嘿！你的寶可夢圖鑑"
+	line "是全新款式的耶。"
 
-	para "Did PROF.OAK give"
-	line "that to you?"
+	para "是大木博士"
+	line "給你的嗎？"
 	done
 
 FuchsiaPokecenter1FCooltrainerFText:
-	text "I got quite a"
-	line "shock at the GYM."
-
-	para "There were all"
-	line "these girls who"
-	cont "looked identical."
+	text "去道館時嚇了一跳，"
+	line "裡面全都是長得"
+	cont "一模一樣的女孩。"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText1:
-	text "I'm JANINE! Hocus-"
-	line "pocus… Poof!"
+	text "我是阿杏！變身術！"
+	line "呼嚕呼嚕……砰！"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText2:
-	text "See? I look just"
-	line "like her now!"
+	text "你看！我現在看起來"
+	line "是不是跟她一樣？"
 	done
 
 FuchsiaPokecenter1F_MapEvents:

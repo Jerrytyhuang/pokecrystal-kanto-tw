@@ -2452,3 +2452,16 @@
 	charmap "渾", $0a, $a4
 	charmap "逞", $0a, $a5
 	charmap "銘", $0a, $a6
+	charmap "仍", $0a, $a7
+	charmap "匠", $0a, $a8
+	charmap "寐", $0a, $a9
+	charmap "岬", $0a, $aa
+	charmap "擴", $0a, $ab
+	charmap "杏", $0a, $ac
+	charmap "款", $0a, $ad
+	charmap "盜", $0a, $ae
+	charmap "瞇", $0a, $af
+	charmap "砰", $0a, $b0
+	charmap "躺", $0a, $b1
+	charmap "返", $0a, $b2
+	charmap "駛", $0a, $b3

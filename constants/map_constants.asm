@@ -215,6 +215,7 @@ ENDM
 	map_const SEAFOAM_ISLANDS_B3F_G1, 15, 9 ; round 1 only
 	map_const SEAFOAM_ISLANDS_B4F_G1, 15, 9 ; round 1 only
 	; r1maps end
+	map_const TOHJO_FALLS_CAVE, 5, 5
 	endgroup
 
 	newgroup CERULEAN                                             ;  7

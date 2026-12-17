@@ -17,18 +17,15 @@ VermilionMagnetTrainSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 VermilionMagnetTrainSpeechHousePokefanFText:
-	text "Do you know about"
-	line "the MAGNET TRAIN?"
+	text "你知道磁浮列車嗎？"
 
-	para "It's a railway"
-	line "that goes to GOL-"
-	cont "DENROD in JOHTO."
+	para "那是通往城都地區"
+	line "滿金市的鐵路喔。"
 	done
 
 VermilionMagnetTrainSpeechHouseYoungsterText:
-	text "I want to go to"
-	line "SAFFRON to see"
-	cont "the MAGNET TRAIN."
+	text "我也想去金黃市看看"
+	line "磁浮列車什麼樣子。"
 	done
 
 VermilionMagnetTrainSpeechHouse_MapEvents:

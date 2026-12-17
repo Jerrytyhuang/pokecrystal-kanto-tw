@@ -21,26 +21,17 @@ CeruleanMart_CooltrainerF:
 	jumptextfaceplayer CeruleanMart_CooltrainerFText
 
 CeruleanMart_CooltrainerMText:
-	text "You'll run into"
-	line "many trainers on"
+	text "往華藍岬的路上，"
+	line "會遇到很多訓練家。"
 
-	para "the way to CERU-"
-	line "LEAN's CAPE."
-
-	para "They want to see"
-	line "how they stack"
-
-	para "up against other"
-	line "trainers."
+	para "大家都想試試看"
+	line "自己的實力如何。"
 	done
 
 CeruleanMart_CooltrainerFText:
-	text "MISTY is about the"
-	line "only person in"
-
-	para "town who can beat"
-	line "the trainers at"
-	cont "CERULEAN's CAPE."
+	text "這鎮上大概只有小霞"
+	line "打得贏華藍岬那群"
+	cont "訓練家了吧。"
 	done
 
 CeruleanMart_MapEvents:

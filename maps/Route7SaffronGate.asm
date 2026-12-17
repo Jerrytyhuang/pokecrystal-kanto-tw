@@ -23,24 +23,19 @@ Route7SaffronGuardScript:
 	end
 
 Route7SaffronGuardPowerPlantText:
-	text "Did you hear about"
-	line "the accident at"
-	cont "the POWER PLANT?"
+	text "你聽說發電廠發生的"
+	line "意外了嗎？"
 
-	para "It's located in"
-	line "the East, close to"
-	cont "LAVENDER TOWN."
+	para "它就在東邊，靠近"
+	line "紫苑鎮的地方。"
 	done
 
 Route7SaffronGuardSeriousText:
-	text "I take my GUARD"
-	line "job seriously."
+	text "我很認真看待警衛"
+	line "這份工作喔。"
 
-	para "Hey! You have a"
-	line "#DEX."
-
-	para "OK. You can go"
-	line "through."
+	para "嘿！你有圖鑑呢。"
+	line "好吧，你可以過去。"
 	done
 
 Route7SaffronGate_MapEvents:

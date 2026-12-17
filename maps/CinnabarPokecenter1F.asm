@@ -18,18 +18,14 @@ CinnabarPokecenter1FFisherScript:
 	jumptextfaceplayer CinnabarPokecenter1FFisherText
 
 CinnabarPokecenter1FCooltrainerFText:
-	text "CINNABAR GYM's"
-	line "BLAINE apparently"
-
-	para "lives alone in the"
-	line "SEAFOAM ISLANDS"
-	cont "cave…"
+	text "紅蓮道館的夏伯，"
+	line "聽說現在一個人住在"
+	cont "雙子島的洞穴裡……"
 	done
 
 CinnabarPokecenter1FFisherText:
-	text "It's been a year"
-	line "since the volcano"
-	cont "erupted."
+	text "距離火山爆發"
+	line "已經過了一年呢。"
 	done
 
 CinnabarPokecenter1F_MapEvents:

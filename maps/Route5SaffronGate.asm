@@ -10,12 +10,10 @@ Route5SaffronGateOfficerScript:
 	jumptextfaceplayer Route5SaffronGateOfficerText
 
 Route5SaffronGateOfficerText:
-	text "You're from JOHTO,"
-	line "aren't you?"
+	text "你是從城都來的吧？"
 
-	para "How do you like"
-	line "KANTO? It's nice,"
-	cont "don't you agree?"
+	para "覺得關都怎麼樣？"
+	line "很不錯對吧！"
 	done
 
 Route5SaffronGate_MapEvents:

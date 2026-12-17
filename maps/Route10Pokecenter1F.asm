@@ -35,47 +35,33 @@ Route10Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
 Route10Pokecenter1FGentlemanText:
-	text "A #MON CENTER"
-	line "near a cave?"
+	text "洞穴旁邊就有"
+	line "寶可夢中心？"
 
-	para "That's mighty"
-	line "convenient."
+	para "真是太方便了！"
 	done
 
 Route10Pokecenter1FGymGuideText:
-	text "The POWER PLANT's"
-	line "MANAGER is looking"
+	text "發電廠的廠長正在找"
+	line "很強的訓練家幫忙。"
 
-	para "for a strong #-"
-	line "MON trainer."
-
-	para "He needs help"
-	line "getting back"
-
-	para "something that"
-	line "was stolen."
+	para "好像有東西被偷了，"
+	line "需要幫忙拿回來。"
 	done
 
 Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
-	text "I hear TEAM ROCKET"
-	line "got back together"
+	text "聽說火箭隊在城都"
+	line "重新集結，但很快就"
+	cont "又解散了。"
 
-	para "in JOHTO but fell"
-	line "apart right away."
-
-	para "I didn't know any-"
-	line "thing about that."
+	para "我都不知道這件事。"
 	done
 
 Route10Pokecenter1FCooltrainerFText:
-	text "When you go out-"
-	line "side, you can see"
+	text "走出去就能看到一棟"
+	line "大建築物的屋頂。"
 
-	para "the roof of a big"
-	line "building."
-
-	para "That's the POWER"
-	line "PLANT."
+	para "那就是無人發電廠。"
 	done
 
 Route10Pokecenter1F_MapEvents:

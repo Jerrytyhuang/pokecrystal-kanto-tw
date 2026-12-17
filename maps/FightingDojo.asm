@@ -20,24 +20,20 @@ FightingDojoFocusBand:
 	itemball FOCUS_BAND
 
 FightingDojoBlackBeltText:
-	text "Hello!"
+	text "你好！"
 
-	para "KARATE KING, the"
-	line "FIGHTING DOJO's"
-
-	para "master, is in a"
-	line "cave in JOHTO for"
-	cont "training."
+	para "格鬥道場的師父"
+	line "空手道大王現在人在"
+	cont "城都的洞穴裡修行。"
 	done
 
 FightingDojoSign1Text:
-	text "What goes around"
-	line "comes around!"
+	text "種什麼因，"
+	line "得什麼果！"
 	done
 
 FightingDojoSign2Text:
-	text "Enemies on every"
-	line "side!"
+	text "四面八方都是敵人！"
 	done
 
 FightingDojo_MapEvents:
