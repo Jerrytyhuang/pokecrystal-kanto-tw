@@ -79,47 +79,45 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "I am BRUNO of the"
-	line "ELITE FOUR."
+	text "我是四天王希巴。"
 
-	para "I always train to"
-	line "the extreme be-"
-	cont "cause I believe in"
-	cont "our potential."
+	para "因為我相信自己"
+	line "和寶可夢的潛力，"
+	cont "所以總是進行"
+	cont "極限的鍛鍊。"
 
-	para "That is how we"
-	line "became strong."
+	para "我們就是這樣"
+	line "變強的。"
 
-	para "Can you withstand"
-	line "our power?"
+	para "你承受得住"
+	line "我們的力量嗎？"
 
-	para "Hm? I see no fear"
-	line "in you. You look"
+	para "嗯？我沒在你眼中"
+	line "看到一絲恐懼，"
+	cont "看起來很有決心，"
+	cont "太適合對戰了！"
 
-	para "determined. Per-"
-	line "fect for battle!"
+	para "準備好了嗎，"
+	line "<PLAYER>？"
 
-	para "Ready, <PLAYER>?"
-	line "You will bow down"
+	para "準備在我們壓倒性"
+	line "的力量下屈服吧！"
 
-	para "to our overwhelm-"
-	line "ing power!"
-
-	para "Hoo hah!"
+	para "呼哈！"
 	done
 
 BrunoScript_BrunoBeatenText:
-	text "Why? How could we"
-	line "lose?"
+	text "為什麼？"
+	line "我們怎麼會輸？"
 	done
 
 BrunoScript_BrunoDefeatText:
-	text "Having lost, I"
-	line "have no right to"
-	cont "say anything…"
+	text "既然輸了，"
+	line "我就沒資格再說"
+	cont "什麼了……"
 
-	para "Go face your next"
-	line "challenge!"
+	para "去迎接你的"
+	line "下一個挑戰吧！"
 	done
 
 BrunosRoom_MapEvents:

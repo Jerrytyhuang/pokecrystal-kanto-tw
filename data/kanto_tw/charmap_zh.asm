@@ -2448,3 +2448,7 @@
 	charmap "緻", $0a, $a0
 	charmap "跨", $0a, $a1
 	charmap "鬍", $0a, $a2
+	charmap "梨", $0a, $a3
+	charmap "渾", $0a, $a4
+	charmap "逞", $0a, $a5
+	charmap "銘", $0a, $a6

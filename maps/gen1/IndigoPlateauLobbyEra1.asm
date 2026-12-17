@@ -36,6 +36,66 @@ IndigoLobbyG1GymGuideScript:
 IndigoLobbyG1CooltrainerFScript:
 	jumptextfaceplayer IndigoLobbyG1CooltrainerFScriptText
 
+IndigoLobbyG1JohtoE4Script:
+	readvar VAR_BADGES
+	ifgreater NUM_JOHTO_BADGES + NUM_KANTO_BADGES - 1, .johto_e4
+	end
+.johto_e4
+	opentext
+	writetext IndigoLobbyG1JohtoE4PromptText
+	yesorno
+	iffalse .decline
+	closetext
+	setmapscene WILLS_ROOM, SCENE_WILLSROOM_LOCK_DOOR
+	setmapscene KOGAS_ROOM, SCENE_KOGASROOM_LOCK_DOOR
+	setmapscene BRUNOS_ROOM, SCENE_BRUNOSROOM_LOCK_DOOR
+	setmapscene KARENS_ROOM, SCENE_KARENSROOM_LOCK_DOOR
+	setmapscene LANCES_ROOM, SCENE_LANCESROOM_LOCK_DOOR
+	setmapscene HALL_OF_FAME, SCENE_HALLOFFAME_ENTER
+	clearevent EVENT_WILLS_ROOM_ENTRANCE_CLOSED
+	clearevent EVENT_WILLS_ROOM_EXIT_OPEN
+	clearevent EVENT_KOGAS_ROOM_ENTRANCE_CLOSED
+	clearevent EVENT_KOGAS_ROOM_EXIT_OPEN
+	clearevent EVENT_BRUNOS_ROOM_ENTRANCE_CLOSED
+	clearevent EVENT_BRUNOS_ROOM_EXIT_OPEN
+	clearevent EVENT_KARENS_ROOM_ENTRANCE_CLOSED
+	clearevent EVENT_KARENS_ROOM_EXIT_OPEN
+	clearevent EVENT_LANCES_ROOM_ENTRANCE_CLOSED
+	clearevent EVENT_LANCES_ROOM_EXIT_OPEN
+	clearevent EVENT_BEAT_ELITE_4_WILL
+	clearevent EVENT_BEAT_ELITE_4_KOGA
+	clearevent EVENT_BEAT_ELITE_4_BRUNO
+	clearevent EVENT_BEAT_ELITE_4_KAREN
+	clearevent EVENT_BEAT_CHAMPION_LANCE
+	setevent EVENT_LANCES_ROOM_OAK_AND_MARY
+	playsound SFX_ENTER_DOOR
+	warpfacing UP, WILLS_ROOM, 5, 17
+	end
+.decline
+	writetext IndigoLobbyG1JohtoE4DeclineText
+	waitbutton
+	closetext
+	applymovement PLAYER, IndigoLobbyG1StepDownMovement
+	end
+
+IndigoLobbyG1StepDownMovement:
+	step DOWN
+	step_end
+
+IndigoLobbyG1JohtoE4PromptText:
+	text "你已經集齊了"
+	line "16枚徽章！"
+	para "現在鎮守聯盟的是"
+	line "城都四天王！"
+	para "要挑戰城都"
+	line "四天王嗎？"
+	done
+
+IndigoLobbyG1JohtoE4DeclineText:
+	text "等你準備好"
+	line "再來挑戰吧！"
+	done
+
 IndigoLobbyG1GymGuideScriptText:
 	text "喲！未來的冠軍！"
 	para "在寶可夢聯盟，"
@@ -68,6 +128,9 @@ IndigoPlateauLobbyEra1_MapEvents:
 	warp_event 14,  3, LORELEIS_ROOM_G1, 1
 
 	def_coord_events
+	coord_event 14,  4, -1, IndigoLobbyG1JohtoE4Script
+	coord_event 13,  3, -1, IndigoLobbyG1JohtoE4Script
+	coord_event 15,  3, -1, IndigoLobbyG1JohtoE4Script
 
 	def_bg_events
 

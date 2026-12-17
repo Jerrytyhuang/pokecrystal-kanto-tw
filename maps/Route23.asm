@@ -12,12 +12,12 @@ IndigoPlateauSign:
 	jumptext IndigoPlateauSignText
 
 IndigoPlateauSignText:
-	text "INDIGO PLATEAU"
+	text "石英高原"
 
-	para "The Ultimate Goal"
-	line "for Trainers!"
+	para "訓練家們的"
+	line "最終目標！"
 
-	para "#MON LEAGUE HQ"
+	para "寶可夢聯盟本部"
 	done
 
 Route23_MapEvents:

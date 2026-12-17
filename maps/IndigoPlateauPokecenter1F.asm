@@ -262,17 +262,15 @@ PlateauRivalLeavesMovement:
 	step_end
 
 IndigoPlateauPokecenter1FCooltrainerMText:
-	text "At the #MON"
-	line "LEAGUE, you'll get"
+	text "在寶可夢聯盟，"
+	line "你要接受四天王"
+	cont "的考驗。"
 
-	para "tested by the"
-	line "ELITE FOUR."
+	para "你必須打敗"
+	line "他們全部的人。"
 
-	para "You have to beat"
-	line "them all. If you"
-
-	para "lose, you have to"
-	line "start all over!"
+	para "如果輸了，"
+	line "就得從頭再來！"
 	done
 
 PlateauEthanText1:
@@ -302,88 +300,79 @@ PlateauEthanText2:
 	done
 
 PlateauRivalText1:
-	text "Hold it."
+	text "站住。"
 
-	para "You're going to"
-	line "take the #MON"
+	para "你現在打算要去"
+	line "挑戰寶可夢聯盟嗎？"
 
-	para "LEAGUE challenge"
-	line "now?"
+	para "我不會讓你"
+	line "得逞的。"
 
-	para "That's not going"
-	line "to happen."
+	para "我精心訓練的"
+	line "寶可夢會把你"
+	cont "打得落花流水。"
 
-	para "My super-well-"
-	line "trained #MON"
-
-	para "are going to pound"
-	line "you."
-
-	para "<PLAYER>!"
-	line "I challenge you!"
+	para "<PLAYER>！"
+	line "我要向你挑戰！"
 	done
 
 PlateauRivalWinText:
-	text "…"
+	text "……"
 
-	para "OK--I lost…"
+	para "好吧……我輸了……"
 	done
 
 PlateauRivalText2:
-	text "…Darn… I still"
-	line "can't win…"
+	text "……可惡……"
+	line "我還是贏不了……"
 
-	para "I… I have to think"
-	line "more about my"
-	cont "#MON…"
+	para "我……我得再多"
+	line "為我的寶可夢"
+	cont "想想才行……"
 
-	para "Humph! Try not to"
-	line "lose!"
+	para "哼！你可別輸了！"
 	done
 
 PlateauRivalLoseText:
-	text "…"
+	text "……"
 
-	para "Whew…"
-	line "With my partners,"
+	para "呼……"
+	line "只要和夥伴一起，"
 
-	para "I'm going to be"
-	line "the CHAMPION!"
+	para "我一定能成為"
+	line "聯盟冠軍！"
 	done
 
 TeleportGuyText1:
-	text "Ah! You're chal-"
-	line "lenging the ELITE"
+	text "啊！你要去挑戰"
+	line "四天王了嗎？"
+	cont "你確定準備好了？"
 
-	para "FOUR? Are you sure"
-	line "you're ready?"
+	para "如果還想多鍛鍊"
+	line "一下的話，"
 
-	para "If you need to"
-	line "train some more,"
+	para "我的凱西可以"
+	line "幫你喔。"
 
-	para "my ABRA can help"
-	line "you."
+	para "牠能用瞬間移動"
+	line "送你回家。"
 
-	para "It can TELEPORT"
-	line "you home."
-
-	para "Would you like to"
-	line "go home now?"
+	para "現在要回家嗎？"
 	done
 
 TeleportGuyYesText:
-	text "OK, OK. Picture"
-	line "your house in your"
-	cont "mind…"
+	text "好好好。"
+	line "在腦海裡想著"
+	cont "你的家吧……"
 	done
 
 TeleportGuyNoText:
-	text "OK, OK. The best"
-	line "of luck to you!"
+	text "好好好。"
+	line "祝你好運囉！"
 	done
 
 AbraText:
-	text "ABRA: Aabra…"
+	text "凱西：凱……西……"
 	done
 
 IndigoPlateauPokecenter1F_MapEvents:

@@ -79,51 +79,43 @@ WillsRoom_EnterMovement:
 	step_end
 
 WillScript_WillBeforeText:
-	text "Welcome to #MON"
-	line "LEAGUE, <PLAYER>."
+	text "歡迎來到"
+	line "寶可夢聯盟，"
+	cont "<PLAYER>。"
 
-	para "Allow me to intro-"
-	line "duce myself. I am"
-	cont "WILL."
+	para "容我自我介紹。"
+	line "我是四天王一樹。"
 
-	para "I have trained all"
-	line "around the world,"
+	para "我在世界各地修行，"
+	line "讓我的超能力屬性"
+	cont "寶可夢變得強大。"
 
-	para "making my psychic"
-	line "#MON powerful."
+	para "最後我終於獲得認可"
+	line "加入了四天王。"
 
-	para "And, at last, I've"
-	line "been accepted into"
-	cont "the ELITE FOUR."
+	para "我只會變得更強！"
 
-	para "I can only keep"
-	line "getting better!"
-
-	para "Losing is not an"
-	line "option!"
+	para "輸掉這種事，"
+	line "不在我的選項裡！"
 	done
 
 WillScript_WillBeatenText:
-	text "I… I can't…"
-	line "believe it…"
+	text "我……我簡直……"
+	line "不敢相信……"
 	done
 
 WillScript_WillDefeatText:
-	text "Even though I was"
-	line "defeated, I won't"
-	cont "change my course."
+	text "雖然輸了，"
+	line "但我不會改變"
+	cont "我的道路。"
 
-	para "I will continue"
-	line "battling until I"
+	para "我會不斷對戰，"
+	line "直到我站在所有"
+	cont "訓練家的頂點！"
 
-	para "stand above all"
-	line "trainers!"
-
-	para "Now, <PLAYER>, move"
-	line "on and experience"
-
-	para "the true ferocity"
-	line "of the ELITE FOUR."
+	para "去吧，<PLAYER>，"
+	line "前進去親身體會"
+	cont "四天王的實力吧。"
 	done
 
 WillsRoom_MapEvents:
