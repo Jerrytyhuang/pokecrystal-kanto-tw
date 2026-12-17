@@ -68,25 +68,7 @@ ENDR
 	jr nz, .delay
 	ret
 
-SECTION "Kanto TW Font A", ROMX
-
-TWFontA::
-	INCBIN "gfx/kanto_tw/font_12x12_a.bin"
-
-SECTION "Kanto TW Font B", ROMX
-
-TWFontB::
-	INCBIN "gfx/kanto_tw/font_12x12_b.bin"
-
-SECTION "Kanto TW Font C", ROMX
-
-TWFontC::
-	INCBIN "gfx/kanto_tw/font_12x12_c.bin"
-
-SECTION "Kanto TW Font D", ROMX
-
-TWFontD::
-	INCBIN "gfx/kanto_tw/font_12x12_d.bin"
+INCLUDE "data/kanto_tw/font_data.asm"
 
 
 SECTION "Kanto TW Save Names", ROMX

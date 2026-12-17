@@ -67,87 +67,74 @@ PewterCityFruitTree2:
 	fruittree FRUITTREE_PEWTER_CITY_2
 
 PewterCityCooltrainerFText:
-	text "Have you visited"
-	line "PEWTER GYM?"
+	text "你去過深灰道館"
+	line "了嗎？"
 
-	para "The LEADER uses"
-	line "rock-type #MON."
+	para "館主擅長使用岩石"
+	line "屬性的寶可夢喔。"
 	done
 
 PewterCityBugCatcherText:
-	text "At night, CLEFAIRY"
-	line "come out to play"
-	cont "at MT.MOON."
+	text "到了晚上，皮皮會"
+	line "在月見山出來玩。"
 
-	para "But not every"
-	line "night."
+	para "不過不是每天晚上"
+	line "都會出來喔。"
 	done
 
 PewterCityGrampsText:
-	text "Ah, you came all"
-	line "the way out here"
-	cont "from JOHTO?"
+	text "啊，你是從城都"
+	line "遠道而來的嗎？"
 
-	para "That brings back"
-	line "memories. When I"
+	para "真是令人懷念啊。"
+	line "我年輕時也曾經去"
+	cont "城都修行呢。"
 
-	para "was young, I went"
-	line "to JOHTO to train."
+	para "你讓我想到年輕時"
+	line "的自己啊。"
 
-	para "You remind me so"
-	line "much of what I was"
-
-	para "like as a young"
-	line "man."
-
-	para "Here. I want you"
-	line "to have this item"
-	cont "I found in JOHTO."
+	para "來，這是我以前在"
+	line "城都找到的東西，"
+	cont "送給你吧。"
 	done
 
 PewterCityGrampsText_GotSilverWing:
-	text "Going to new, un-"
-	line "known places and"
-	cont "seeing new people…"
+	text "前往未知的新地方，"
+	line "遇見各種新朋友……"
 
-	para "Those are the joys"
-	line "of travel."
+	para "就是旅行的樂趣啊。"
 	done
 
 PewterCitySignText:
-	text "PEWTER CITY"
-	line "A Stone Gray City"
+	text "深灰市"
+	line "石頭般的灰色城市"
 	done
 
 PewterGymSignText:
-	text "PEWTER CITY"
-	line "#MON GYM"
-	cont "LEADER: BROCK"
+	text "深灰市 寶可夢道館"
+	line "館主：小剛"
 
-	para "The Rock Solid"
-	line "#MON Trainer"
+	para "意志如岩石般的"
+	line "寶可夢訓練家"
 	done
 
 PewterMuseumSignText:
-	text "There's a notice"
-	line "here…"
+	text "這裡貼著一張公告…"
 
-	para "PEWTER MUSEUM OF"
-	line "SCIENCE is closed"
-	cont "for renovations…"
+	para "深灰科學博物館"
+	line "正在整修中，暫不"
+	cont "開放參觀……"
 	done
 
 PewterCityMtMoonGiftShopSignText:
-	text "There's a notice"
-	line "here…"
+	text "這裡貼著一張公告…"
 
-	para "MT.MOON GIFT SHOP"
-	line "NOW OPEN!"
+	para "月見山紀念品店"
+	line "現正熱烈開幕中！"
 	done
 
 PewterCityWelcomeSignText:
-	text "WELCOME TO"
-	line "PEWTER CITY!"
+	text "歡迎來到深灰市！"
 	done
 
 PewterCity_MapEvents:

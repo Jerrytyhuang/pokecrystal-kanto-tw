@@ -307,50 +307,17 @@ TW_BuildLatinPair:
 ; hl = glyph index, de = WRAM destination: copy the 24-byte glyph there.
 TW_FetchGlyph:
 	push de
-	; Pick font bank (682 glyphs per bank) and copy 24 bytes to WRAM.
+	; chunk = hl >> 7 (128 glyphs per chunk), index_in_chunk = l & $7f
 	ld a, l
-	sub LOW(TW_FONT0_COUNT)
-	ld e, a
+	add a
 	ld a, h
-	sbc HIGH(TW_FONT0_COUNT)
-	jr c, .font_a
-	ld l, e
-	ld h, a
-	; second bank boundary
+	adc a
+	ld e, a
 	ld a, l
-	sub LOW(TW_FONT0_COUNT)
-	ld e, a
-	ld a, h
-	sbc HIGH(TW_FONT0_COUNT)
-	jr c, .font_b
-	ld l, e
-	ld h, a
-	; third bank boundary
-	ld a, l
-	sub LOW(TW_FONT0_COUNT)
-	ld e, a
-	ld a, h
-	sbc HIGH(TW_FONT0_COUNT)
-	jr c, .font_c
-	ld l, e
-	ld h, a
-	ld de, TWFontD
-	ld a, BANK(TWFontD)
-	jr .got_font
-.font_c
-	ld de, TWFontC
-	ld a, BANK(TWFontC)
-	jr .got_font
-.font_b
-	ld de, TWFontB
-	ld a, BANK(TWFontB)
-	jr .got_font
-.font_a
-	ld de, TWFontA
-	ld a, BANK(TWFontA)
-.got_font
-	push af
-	; offset = index * 24 = index*16 + index*8
+	and $7f
+	ld l, a
+	ld h, 0
+	; offset = index_in_chunk * 24 = index*16 + index*8
 	add hl, hl
 	add hl, hl
 	add hl, hl ; *8
@@ -358,11 +325,27 @@ TW_FetchGlyph:
 	ld c, l
 	add hl, hl ; *16
 	add hl, bc ; *24
-	add hl, de
-	pop af
+	push hl
+	; look up chunk entry in TWFontChunks (3 bytes: db bank, dw addr)
+	ld l, e
+	ld h, 0
+	ld b, h
+	ld c, l
+	add hl, hl ; *2
+	add hl, bc ; *3
+	ld bc, TWFontChunks
+	add hl, bc
+	ld a, [hli]
+	ld c, [hl]
+	inc hl
+	ld b, [hl]
+	pop hl
+	add hl, bc
 	pop de
 	ld bc, TW_GLYPH_SIZE
 	jp FarCopyBytes
+
+INCLUDE "data/kanto_tw/font_table.asm"
 
 ; hl = 24-byte 12x12 1bpp glyph (this bank)
 TW_BlitGlyph:

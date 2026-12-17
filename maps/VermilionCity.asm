@@ -124,145 +124,127 @@ VermilionCityHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_VERMILION_CITY_HIDDEN_FULL_HEAL
 
 VermilionCityTeacherText:
-	text "VERMILION PORT is"
-	line "KANTO's seaside"
-	cont "gateway."
+	text "枯葉港是關都的"
+	line "海上門戶。"
 
-	para "Luxury liners from"
-	line "around the world"
-	cont "dock here."
+	para "來自世界各地的"
+	line "豪華郵輪都會停靠"
+	cont "在這裡喔。"
 	done
 
 VermilionMachopOwnerText:
-	text "My #MON is"
-	line "preparing the land"
-	cont "for construction."
+	text "我的寶可夢正在"
+	line "幫忙整地準備蓋房。"
 
-	para "But I have no"
-	line "money to start the"
-	cont "project…"
+	para "但我沒有錢可以"
+	line "開始動工……"
 	done
 
 VermilionMachopText1:
-	text "MACHOP: Guooh"
-	line "gogogoh!"
+	text "腕力：咕喔喔喔！"
 	done
 
 VermilionMachopText2:
-	text "A MACHOP is growl-"
-	line "ing while stomping"
-	cont "the ground flat."
+	text "腕力一邊吼叫，"
+	line "一邊用力把地面"
+	cont "踩平。"
 	done
 
 VermilionCitySuperNerdText:
-	text "There are eight"
-	line "GYMS in KANTO."
+	text "關都有八個道館。"
 
-	para "That big building"
-	line "is VERMILION's"
-	cont "#MON GYM."
+	para "那棟大建築就是"
+	line "枯葉寶可夢道館。"
 	done
 
 VermilionCitySnorlaxSleepingText:
-	text "SNORLAX is snoring"
-	line "peacefully…"
+	text "卡比獸正在安詳地"
+	line "打呼……"
 	done
 
 VermilionCityRadioNearSnorlaxText:
-	text "The #GEAR was"
-	line "placed near the"
-	cont "sleeping SNORLAX…"
+	text "把寶可夢齒輪靠近"
+	line "睡著的卡比獸……"
 
-	para "…"
+	para "……"
 
-	para "SNORLAX woke up!"
+	para "卡比獸醒過來了！"
 	done
 
 VermilionCityBadgeGuyTrainerText:
-	text "Skilled trainers"
-	line "gather in KANTO."
+	text "關都聚集了許多"
+	line "厲害的訓練家。"
 
-	para "GYM LEADERS are"
-	line "especially strong."
+	para "道館館主們更是"
+	line "特別強大。"
 
-	para "They won't be easy"
-	line "to defeat."
+	para "想打敗他們可不"
+	line "容易喔。"
 	done
 
 VermilionCityBadgeGuySomeBadgesText:
-	text "You've started to"
-	line "collect KANTO GYM"
-	cont "BADGES?"
+	text "你已經開始收集"
+	line "關都的道館徽章"
+	cont "了嗎？"
 
-	para "Don't you agree"
-	line "that the trainers"
-	cont "here are tough?"
+	para "這裡的訓練家都很"
+	line "強，對吧？"
 	done
 
 VermilionCityBadgeGuyMostBadgesText:
-	text "I guess you'll be"
-	line "finished with your"
+	text "看來你很快就能"
+	line "征服所有關都道館"
+	cont "了呢。"
 
-	para "conquest of KANTO"
-	line "GYMS soon."
-
-	para "Let me know if"
-	line "you get all eight"
-	cont "BADGES."
+	para "集齊八個徽章的話"
+	line "記得跟我說一聲喔。"
 	done
 
 VermilionCityBadgeGuyAllBadgesText:
-	text "Congratulations!"
+	text "恭喜你！"
 
-	para "You got all the"
-	line "KANTO GYM BADGES."
+	para "你集齊了所有關都"
+	line "的道館徽章！"
 
-	para "I've got a reward"
-	line "for your efforts."
+	para "我要送你一個獎勵，"
+	line "肯定你的努力！"
 	done
 
 VermilionCityBadgeGuyBattleEdgeText:
-	text "Having a variety"
-	line "of #MON types"
+	text "培育各種不同屬性"
+	line "的寶可夢，在對戰"
+	cont "中會很有優勢喔。"
 
-	para "should give you an"
-	line "edge in battle."
-
-	para "I'm sure the KANTO"
-	line "GYM BADGES will"
-	cont "help you."
+	para "關都的道館徽章"
+	line "一定也能幫上忙。"
 	done
 
 VermilionCitySignText:
-	text "VERMILION CITY"
+	text "枯葉市"
 
-	para "The Port of"
-	line "Exquisite Sunsets"
+	para "夕陽美景的港口"
 	done
 
 VermilionGymSignText:
-	text "VERMILION CITY"
-	line "#MON GYM"
-	cont "LEADER: LT.SURGE"
+	text "枯葉市 寶可夢道館"
+	line "館主：馬志士"
 
-	para "The Lightning"
-	line "American"
+	para "閃電般的美利堅男子"
 	done
 
 PokemonFanClubSignText:
-	text "#MON FAN CLUB"
+	text "寶可夢俱樂部"
 
-	para "All #MON Fans"
-	line "Welcome!"
+	para "歡迎所有熱愛"
+	line "寶可夢的朋友！"
 	done
 
 VermilionCityDiglettsCaveSignText:
-	text "DIGLETT'S CAVE"
+	text "地鼠洞穴"
 	done
 
 VermilionCityPortSignText:
-	text "VERMILION PORT"
-	line "ENTRANCE"
+	text "枯葉港入口"
 	done
 
 VermilionCity_MapEvents:

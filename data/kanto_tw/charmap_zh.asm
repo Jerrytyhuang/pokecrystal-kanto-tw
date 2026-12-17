@@ -2477,3 +2477,9 @@
 	charmap "澎", $0a, $bd
 	charmap "省", $0a, $be
 	charmap "磋", $0a, $bf
+	charmap "哀", $0a, $c0
+	charmap "塘", $0a, $c1
+	charmap "巷", $0a, $c2
+	charmap "廳", $0a, $c3
+	charmap "池", $0a, $c4
+	charmap "糗", $0a, $c5

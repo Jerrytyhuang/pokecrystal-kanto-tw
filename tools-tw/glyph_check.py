@@ -17,10 +17,10 @@ def _font():
         labs = {}
         for l in open(sym):
             p = l.split()
-            if len(p) == 2 and p[1] in ("TWFontA", "TWFontB", "TWFontC", "TWFontD"):
+            if len(p) == 2 and p[1].startswith("TWFont") and p[1][6:].isdigit():
                 b, a = p[0].split(":")
-                labs[p[1]] = int(b, 16) * 0x4000 + int(a, 16) - 0x4000
-        _FONT = [labs[k] for k in ("TWFontA", "TWFontB", "TWFontC", "TWFontD")]
+                labs[int(p[1][6:])] = int(b, 16) * 0x4000 + int(a, 16) - 0x4000
+        _FONT = [labs[i] for i in sorted(labs)]
     return _FONT
 
 
@@ -28,7 +28,7 @@ def glyph_bits(index):
     """12x12 glyph `index` (0-based) as a set of (x, y) ink pixels."""
     f = _font()
     rom = _rom()
-    off = f[index // 682] + (index % 682) * 24
+    off = f[index // 128] + (index % 128) * 24
     px = set()
     for y in range(12):
         w = rom[off + 2 * y] << 8 | rom[off + 2 * y + 1]
