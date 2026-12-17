@@ -22,52 +22,38 @@ SoulHouseGrannyScript:
 	jumptextfaceplayer SoulHouseGrannyText
 
 MrFujiText:
-	text "MR.FUJI: Welcome."
+	text "富士：歡迎你。"
 
-	para "Hmm… You appear to"
-	line "be raising your"
+	para "嗯…看得出你對"
+	line "寶可夢十分溫柔。"
 
-	para "#MON in a kind"
-	line "and loving manner."
+	para "喜愛寶可夢的人"
+	line "都會來這裡祭拜"
+	cont "逝去的寶可夢。"
 
-	para "#MON lovers"
-	line "come here to pay"
-
-	para "their respects to"
-	line "departed #MON."
-
-	para "Please offer con-"
-	line "dolences for the"
-
-	para "souls of the de-"
-	line "parted #MON."
-
-	para "I'm sure that will"
-	line "make them happy."
+	para "請也為牠們的靈魂"
+	line "哀悼祈禱吧。"
 	done
 
 SoulHouseTeacherText:
-	text "There are other"
-	line "graves of #MON"
-	cont "here, I think."
+	text "這裡應該還有其他"
+	line "寶可夢的墓地。"
 
-	para "There are many"
-	line "chambers that only"
-	cont "MR.FUJI may enter."
+	para "有很多房間只有"
+	line "富士老人能進去。"
 	done
 
 SoulHouseLassText:
-	text "I came with my mom"
-	line "to visit #MON"
-	cont "graves…"
+	text "我跟媽媽一起來"
+	line "替寶可夢掃墓…"
 	done
 
 SoulHouseGrannyText:
-	text "The #MON that"
-	line "lived with me…"
+	text "陪我一起生活的"
+	line "那些寶可夢…"
 
-	para "I loved them like"
-	line "my grandchildren…"
+	para "我愛牠們就像愛"
+	line "自己的孫子一樣…"
 	done
 
 SoulHouse_MapEvents:

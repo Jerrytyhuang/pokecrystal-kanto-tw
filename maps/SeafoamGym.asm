@@ -61,98 +61,65 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "BLAINE: Waaah!"
+	text "夏伯：哇啊啊！"
 
-	para "My GYM in CINNABAR"
-	line "burned down."
+	para "我在紅蓮島的道館"
+	line "被火山噴發燒掉了。"
 
-	para "My fire-breathing"
-	line "#MON and I are"
+	para "但我現在在這洞窟"
+	line "重新當起道館館主。"
 
-	para "homeless because"
-	line "of the volcano."
+	para "只要贏了我，"
+	line "就給你徽章！"
 
-	para "Waaah!"
-
-	para "But I'm back in"
-	line "business as a GYM"
-
-	para "LEADER here in"
-	line "this cave."
-
-	para "If you can beat"
-	line "me, I'll give you"
-	cont "a BADGE."
-
-	para "Ha! You'd better"
-	line "have BURN HEAL!"
+	para "哈！你最好先準備"
+	line "灼傷藥！"
 	done
 
 BlaineWinLossText:
-	text "BLAINE: Awesome."
-	line "I've burned out…"
+	text "夏伯：真厲害。"
+	line "我已經燒盡了…"
 
-	para "You've earned"
-	line "VOLCANOBADGE!"
+	para "收下深紅徽章吧！"
 	done
 
 ReceivedVolcanoBadgeText:
-	text "<PLAYER> received"
-	line "VOLCANOBADGE."
+	text "<PLAYER>獲得了"
+	line "深紅徽章！"
 	done
 
 BlaineAfterBattleText:
-	text "BLAINE: I did lose"
-	line "this time, but I'm"
+	text "夏伯：這次我輸了，"
+	line "但下次不會輸。"
 
-	para "going to win the"
-	line "next time."
-
-	para "When I rebuild my"
-	line "CINNABAR GYM,"
-
-	para "we'll have to have"
-	line "a rematch."
+	para "等紅蓮道館重建好，"
+	line "我們再來比一場！"
 	done
 
 BlaineFightDoneText:
-	text "BLAINE: My fire"
-	line "#MON will be"
-
-	para "even stronger."
-	line "Just you watch!"
+	text "夏伯：我的火屬性"
+	line "寶可夢會變得更強。"
+	cont "等著瞧吧！"
 	done
 
 SeafoamGymGuideWinText:
-	text "Yo!"
+	text "唷！"
 
-	para "… Huh? It's over"
-	line "already?"
+	para "…咦？已經結束了？"
 
-	para "Sorry, sorry!"
+	para "抱歉抱歉！紅蓮道館"
+	line "不見了，我一直找"
+	cont "不到你在哪。"
 
-	para "CINNABAR GYM was"
-	line "gone, so I didn't"
-
-	para "know where to find"
-	line "you."
-
-	para "But, hey, you're"
-	line "plenty strong even"
-
-	para "without my advice."
-	line "I knew you'd win!"
+	para "不過就算沒我建議，"
+	line "你也強得沒話說！"
 	done
 
 SeafoamGymGuideWinText2:
-	text "A #MON GYM can"
-	line "be anywhere as"
+	text "只要道館館主在，"
+	line "哪裡都能當道館。"
 
-	para "long as the GYM"
-	line "LEADER is there."
-
-	para "There's no need"
-	line "for a building."
+	para "不需要什麼建築物。"
 	done
 
 SeafoamGym_MapEvents:

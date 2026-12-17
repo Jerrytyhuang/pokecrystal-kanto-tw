@@ -48,7 +48,7 @@ LavRadioTower1FGentlemanScript:
 	end
 
 .expncardname
-	db "EXPN CARD@"
+	db "擴充卡@"
 
 LavRadioTower1FSuperNerd2Script:
 	faceplayer
@@ -76,147 +76,101 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 	jumptext LavRadioTower1FReferenceLibraryText
 
 LavRadioTower1FReceptionistText:
-	text "Welcome!"
-	line "Feel free to look"
-
-	para "around anywhere on"
-	line "this floor."
+	text "歡迎光臨！"
+	line "請自由參觀這一層。"
 	done
 
 LavRadioTower1FOfficerText:
-	text "Sorry, but you can"
-	line "only tour the"
-	cont "ground floor."
+	text "抱歉，目前只開放"
+	line "參觀一樓。"
 
-	para "Ever since JOHTO's"
-	line "RADIO TOWER was"
-
-	para "taken over by a"
-	line "criminal gang, we"
-
-	para "have had to step"
-	line "up our security."
+	para "自從城都的電台"
+	line "被壞蛋佔領後，"
+	cont "我們加強了警備。"
 	done
 
 LavRadioTower1FSuperNerd1Text:
-	text "Many people are"
-	line "hard at work here"
+	text "這裡有很多人"
+	line "正在努力工作。"
 
-	para "in the RADIO"
-	line "TOWER."
-
-	para "They must be doing"
-	line "their best to put"
-	cont "on good shows."
+	para "一定都在為製作好"
+	line "節目而打拚吧。"
 	done
 
 LavRadioTower1FGentlemanText:
-	text "Oh, no, no, no!"
+	text "喔不，這下糟了！"
 
-	para "We've been off the"
-	line "air ever since the"
+	para "發電廠停擺後，"
+	line "我們就無法廣播了。"
 
-	para "POWER PLANT shut"
-	line "down."
-
-	para "All my efforts to"
-	line "start this station"
-
-	para "would be wasted if"
-	line "I can't broadcast."
-
-	para "I'll be ruined!"
+	para "要是不能廣播，我的"
+	line "心血就全都白費了！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
-	text "Ah! So you're the"
-	line "<PLAY_G> who solved"
+	text "啊！你就是解決"
+	line "發電廠問題的"
+	cont "<PLAY_G>吧！"
 
-	para "the POWER PLANT's"
-	line "problem?"
+	para "多虧了你，我保住了"
+	line "工作！真是大恩人！"
 
-	para "Thanks to you, I"
-	line "never lost my job."
-
-	para "I tell you, you're"
-	line "a real lifesaver!"
-
-	para "Please take this"
-	line "as my thanks."
+	para "請收下這個"
+	line "當作謝禮。"
 	done
 
 LavRadioTower1FGentlemanText_GotExpnCard:
-	text "With that thing,"
-	line "you can tune into"
+	text "有了它，就能收聽"
+	line "關都的廣播節目了。"
 
-	para "the radio programs"
-	line "here in KANTO."
-
-	para "Gahahahaha!"
+	para "嘎哈哈哈哈！"
 	done
 
 LavRadioTower1FSuperNerd2Text:
-	text "Hey there!"
+	text "嗨！我是超級"
+	line "音樂總監！"
 
-	para "I am the super"
-	line "MUSIC DIRECTOR!"
+	para "咦？你的寶可裝置"
+	line "聽不到我的節目？"
 
-	para "Huh? Your #GEAR"
-	line "can't tune into my"
-
-	para "music programs."
-	line "How unfortunate!"
-
-	para "If you get an EXPN"
-	line "CARD upgrade, you"
-
-	para "can tune in. You'd"
-	line "better get one!"
+	para "拿到擴充卡後就能"
+	line "收聽囉！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
-	text "Hey there!"
+	text "嗨！我是超級"
+	line "音樂總監！"
 
-	para "I am the super"
-	line "MUSIC DIRECTOR!"
+	para "空中播放的美妙旋律"
+	line "都是我負責的！"
 
-	para "I'm responsible"
-	line "for the gorgeous"
-
-	para "melodies that go"
-	line "out over the air."
-
-	para "Don't be square."
-	line "Grab your music"
-	cont "off the air!"
+	para "快打開收音機"
+	line "享受音樂吧！"
 	done
 
 LavRadioTower1FDirectoryText:
-	text "1F RECEPTION"
-	line "2F SALES"
+	text "１樓：櫃台"
+	line "２樓：營業部"
 
-	para "3F PERSONNEL"
-	line "4F PRODUCTION"
+	para "３樓：總務部"
+	line "４樓：製作部"
 
-	para "5F DIRECTOR'S"
-	line "   OFFICE"
+	para "５樓：局長室"
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "Perk Up #MON"
-	line "with Mellow Sounds"
+	text "２０頻道：寶可夢"
+	line "之笛的溫柔樂聲"
 
-	para "of the # FLUTE"
-	line "on CHANNEL 20"
+	para "讓寶可夢精神百倍！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
-	text "Wow! A full rack"
-	line "of #MON CDs and"
-	cont "videos."
+	text "哇！整架子的寶可夢"
+	line "ＣＤ和錄影帶。"
 
-	para "This must be the"
-	line "reference library."
+	para "這裡應該是"
+	line "資料室吧。"
 	done
 
 LavRadioTower1F_MapEvents:

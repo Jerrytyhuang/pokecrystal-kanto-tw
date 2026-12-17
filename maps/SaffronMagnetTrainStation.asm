@@ -125,92 +125,68 @@ SaffronMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 SaffronMagnetTrainStationOfficerTrainIsntOperatingText:
-	text "I'm sorry, but the"
-	line "MAGNET TRAIN isn't"
-	cont "operating now."
+	text "抱歉，磁浮列車"
+	line "現在沒有行駛。"
 	done
 
 SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
-	text "We'll soon depart"
-	line "for GOLDENROD."
+	text "往滿金市的列車"
+	line "即將發車。"
 
-	para "Are you coming on"
-	line "board?"
+	para "您要搭車嗎？"
 	done
 
 SaffronMagnetTrainStationOfficerRightThisWayText:
-	text "May I see your"
-	line "rail PASS, please?"
+	text "請出示您的"
+	line "磁浮車票。"
 
-	para "OK. Right this"
-	line "way, please."
+	para "好的，請往這邊走。"
 	done
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
-	text "Sorry, but you"
-	line "don't have a PASS."
+	text "抱歉，您沒有"
+	line "磁浮車票。"
 	done
 
 SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "We hope to see you"
-	line "again."
+	text "期待您再次搭乘。"
 	done
 
 SaffronMagnetTrainStationOfficerArrivedInSaffronText:
-	text "We have arrived in"
-	line "SAFFRON."
+	text "抵達金黃市了。"
 
-	para "We hope to see you"
-	line "again."
+	para "期待您再次搭乘。"
 	done
 
 SaffronMagnetTrainStationGymGuideText:
-	text "The MAGNET TRAIN"
-	line "is a super-modern"
+	text "磁浮列車是用電力"
+	line "與磁力驅動的"
+	cont "超高速列車。"
 
-	para "rail liner that"
-	line "uses electricity"
-
-	para "and magnets to"
-	line "attain incredible"
-	cont "speed."
-
-	para "However, if there"
-	line "isn't any elec-"
-	cont "tricity…"
+	para "不過一旦沒有電…"
 	done
 
 SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart:
-	text "Whew…"
+	text "呼…"
 
-	para "How many times"
-	line "have I gone back"
-
-	para "and forth between"
-	line "KANTO and JOHTO?"
+	para "我已經在關都和城都"
+	line "之間來回幾次了呢？"
 	done
 
 SaffronMagnetTrainStationTeacherText:
-	text "Before the MAGNET"
-	line "TRAIN STATION was"
+	text "在蓋磁浮車站之前，"
+	line "那裡原本有間房子。"
 
-	para "built, there was a"
-	line "house there."
-
-	para "A little girl"
-	line "named COPYCAT used"
-	cont "to live there."
+	para "以前住著一個叫做"
+	line "模仿少女的女孩。"
 	done
 
 SaffronMagnetTrainStationLassText:
-	text "Hi. Do you have a"
-	line "rail PASS? I have"
+	text "嗨！你有車票嗎？"
+	line "我有一張喔！"
 
-	para "one. All the peo-"
-	line "ple in SAFFRON who"
-
-	para "ride the MAGNET"
-	line "TRAIN have PASSES."
+	para "常搭車的金黃市民"
+	line "人人都有一張呢。"
 	done
 
 SaffronMagnetTrainStation_MapEvents:

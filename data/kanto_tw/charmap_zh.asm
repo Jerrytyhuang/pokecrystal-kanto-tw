@@ -2483,3 +2483,7 @@
 	charmap "廳", $0a, $c3
 	charmap "池", $0a, $c4
 	charmap "糗", $0a, $c5
+	charmap "債", $0a, $c6
+	charmap "嚐", $0a, $c7
+	charmap "掃", $0a, $c8
+	charmap "監", $0a, $c9
