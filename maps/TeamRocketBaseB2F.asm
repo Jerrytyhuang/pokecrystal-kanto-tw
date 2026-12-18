@@ -558,352 +558,281 @@ RocketBasePlayerLeavesElectrodesMovement3:
 	step_end
 
 RocketBaseExecutiveFHoldItText:
-	text "Hold it right"
-	line "there!"
+	text "給我站住！"
 	done
 
 RocketBaseBossFThrashText:
-	text "We can't have a"
-	line "brat like you on"
-	cont "the loose."
+	text "我們不能放任像你"
+	line "這種小鬼到處亂闖"
 
-	para "It's harmful to"
-	line "TEAM ROCKET's"
-	cont "pride, you see."
+	para "這會損害火箭隊的"
+	line "尊嚴。"
 
-	para "However strong you"
-	line "may be, you can't"
+	para "不管你有多強，"
+	line "都不可能同時打贏"
+	cont "我們兩個人。"
 
-	para "take both of us at"
-	line "the same time."
-
-	para "Sorry, baby. Now"
-	line "get ready to be"
-	cont "thrashed."
+	para "抱歉啦，寶貝。"
+	line "準備好挨揍吧。"
 	done
 
 RocketBaseLanceShareFunText:
-	text "Hey! Don't be so"
-	line "selfish. Spread"
-	cont "the fun around."
+	text "喂！別這麼自私，"
+	line "好玩的也分我一份"
 	done
 
 RocketBaseBossDontMeddleText:
-	text "What? You had an"
-	line "accomplice?"
+	text "什麼？你居然還有"
+	line "同夥？"
 
-	para "Where is your"
-	line "sense of honor?"
+	para "你們的榮譽感去哪"
+	line "了？"
 
-	para "As the interim"
-	line "boss in place of"
+	para "身為暫代坂木老大"
+	line "的臨時頭目，"
 
-	para "GIOVANNI, I'll"
-	line "show you how wrong"
-
-	para "it is to meddle"
-	line "with TEAM ROCKET!"
+	para "我要讓你知道招惹"
+	line "火箭隊的下場！"
 	done
 
 RocketBaseBossWinText:
-	text "Tch, you really"
-	line "are strong."
+	text "嘖，你真的挺強的"
 
-	para "It's too bad."
+	para "真是可惜。"
 
-	para "If you were to"
-	line "join TEAM ROCKET,"
+	para "如果你肯加入"
+	line "火箭隊的話，"
 
-	para "you could become"
-	line "an EXECUTIVE."
+	para "一定能當上幹部。"
 	done
 
 RocketBaseBossRetreatText:
-	text "…This hideout is"
-	line "done for…"
+	text "…這個據點算是"
+	line "完了…"
 
-	para "But that's fine."
-	line "The broadcast ex-"
-	cont "periment was a"
-	cont "total success."
+	para "不過沒關係。"
+	line "電波實驗已經大功"
+	cont "告成了。"
 
-	para "It doesn't matter"
-	line "what happens to"
-	cont "this hideout now."
+	para "這個據點之後會"
+	line "怎樣都無所謂。"
 
-	para "We have much big-"
-	line "ger plans."
+	para "我們還有更龐大的"
+	line "計畫。"
 
-	para "You'll come to"
-	line "appreciate TEAM"
+	para "你很快就會見識到"
+	line "火箭隊真正的力量"
 
-	para "ROCKET's true"
-	line "power soon enough."
+	para "趁現在好好享受"
+	line "吧…"
 
-	para "Enjoy yourself"
-	line "while you can…"
-
-	para "Fufufufu…"
+	para "呵呵呵呵…"
 	done
 
 RocketBaseLancePostBattleText:
-	text "LANCE: That did"
-	line "it. We defeated"
+	text "渡：搞定了。"
+	line "這裡的火箭隊都被"
+	cont "打敗了。"
 
-	para "all the ROCKETS"
-	line "here."
-
-	para "But I'm concerned"
-	line "about the young"
-
-	para "guy I battled in"
-	line "the process…"
+	para "不過我有點擔心"
+	line "剛才對戰過的那個"
+	cont "年輕人…"
 	done
 
 RocketBaseLancePowerOffText:
-	text "Sorry, <PLAY_G>."
-	line "I saw how well you"
+	text "抱歉，<PLAY_G>。"
+	line "我看你表現得這麼"
 
-	para "were doing, so I"
-	line "just hung back."
+	para "好，就先在後面"
+	line "觀戰了。"
 
-	para "Now all there is"
-	line "left to do is to"
-
-	para "turn off that odd"
-	line "radio signal."
+	para "現在只剩下關掉"
+	line "那個奇怪的電波了"
 	done
 
 RockerBaseLanceElectrodeFaintText:
-	text "It's this machine"
-	line "that's causing all"
-	cont "the problems."
+	text "造成這一切問題的"
+	line "就是這台機器。"
 
-	para "I don't see a"
-	line "switch on it…"
+	para "可是上面找不到"
+	line "開關…"
 
-	para "We have no choice."
-	line "We have to make"
+	para "沒辦法了。"
+	line "我們只好讓所有的"
+	cont "頑皮雷彈失去戰力"
 
-	para "all the ELECTRODE"
-	line "faint."
+	para "這樣應該就能阻止"
+	line "這台機器繼續發送"
+	cont "奇怪的電波。"
 
-	para "That should stop"
-	line "this machine from"
+	para "這並不是寶可夢的"
+	line "錯，讓我覺得很"
+	cont "過意不去。"
 
-	para "transmitting that"
-	line "strange signal."
-
-	para "It's no fault of"
-	line "the #MON, so it"
-
-	para "makes me feel"
-	line "guilty."
-
-	para "<PLAY_G>, let's"
-	line "split the job."
+	para "<PLAY_G>，我們"
+	line "分頭行動吧。"
 	done
 
 RocketBaseLancesSideText:
-	text "LANCE: Leave this"
-	line "side to me."
+	text "渡：這邊交給我。"
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "LANCE: That odd"
-	line "signal has finally"
-	cont "stopped."
+	text "渡：那個奇怪的"
+	line "電波終於停止了。"
 
-	para "The LAKE should be"
-	line "back to normal."
+	para "憤怒之湖應該也能"
+	line "恢復正常了。"
 
-	para "You're the hero!"
-	line "Let me thank you"
+	para "你是大英雄！"
+	line "請讓我代表所有的"
+	cont "寶可夢向你道謝。"
 
-	para "on behalf of all"
-	line "the #MON."
+	para "對了，這個你收下"
+	line "吧。"
 
-	para "Oh, yes. You"
-	line "should take this."
-
-	para "I found it here,"
-	line "but I don't have"
-	cont "any need for it."
+	para "我在這裡撿到的，"
+	line "但我用不著。"
 	done
 
 RocketBaseReceivedHM06Text: ; unreferenced
-	text "<PLAYER> received"
-	line "HM06."
+	text "<PLAYER>收下了"
+	line "秘傳機器06。"
 	done
 
 RocketBaseLanceWhirlpoolText:
-	text "That's WHIRLPOOL."
-	line "Teach it to a"
+	text "這是潮旋。"
+	line "讓寶可夢學會就能"
+	cont "渡過激流。"
 
-	para "#MON to get"
-	line "across wild water."
+	para "不過請記住。"
 
-	para "But keep this in"
-	line "mind."
-
-	para "You can use that"
-	line "out of battle only"
-
-	para "with the BADGE"
-	line "from MAHOGANY GYM."
+	para "必須先拿到卡吉道"
+	line "館的徽章，才能在"
+	cont "對戰外使用喔。"
 	done
 
 RocketBaseLanceMonMasterText:
 	text "<PLAY_G>…"
 
-	para "The journey to be-"
-	line "coming the #MON"
+	para "成為寶可夢大師的"
+	line "旅程既漫長又艱辛"
 
-	para "MASTER is long and"
-	line "difficult."
-
-	para "Knowing that, will"
-	line "you keep going?"
+	para "即使如此，你還是"
+	line "會繼續前進嗎？"
 
 	para "…"
 
-	para "I see. No, you're"
-	line "right."
+	para "我懂了。說得也是"
 
-	para "If you would give"
-	line "up that easily,"
+	para "如果你這麼容易"
+	line "放棄，當初就不會"
 
-	para "you would have"
-	line "never chased that"
+	para "去追尋這個夢想了"
 
-	para "dream in the first"
-	line "place."
-
-	para "I look forward to"
-	line "seeing you again!"
+	para "期待再次與你見面"
 	done
 
 LanceHealsText1:
-	text "LANCE: Are you all"
-	line "right?"
+	text "渡：你還好嗎？"
 
-	para "Your #MON are"
-	line "hurt and tired."
+	para "你的寶可夢都受傷"
+	line "而且累壞了。"
 
-	para "Here, give them"
-	line "some of my medi-"
-	cont "cine."
+	para "來，用一點我帶的"
+	line "藥吧。"
 	done
 
 LanceHealsText2:
-	text "LANCE: <PLAY_G>,"
-	line "let's give it our"
-	cont "best for #MON."
+	text "渡：<PLAY_G>，"
+	line "為了寶可夢，我們"
+	cont "一起努力吧。"
 	done
 
 GruntM17SeenText:
-	text "The door won't"
-	line "open?"
+	text "門打不開嗎？"
 
-	para "Well, duh."
-	line "It has to have a"
-
-	para "password that only"
-	line "TEAM ROCKET knows."
+	para "那是當然的。"
+	line "這道門需要只有"
+	cont "火箭隊知道的密碼"
 	done
 
 GruntM17BeatenText:
-	text "What? I lost?"
+	text "什麼？我輸了？"
 	done
 
 GruntM17AfterBattleText:
-	text "Heh, I'm just a"
-	line "GRUNT."
+	text "哼，我只是個手下"
 
-	para "I don't know the"
-	line "password. Too bad"
-	cont "for you."
+	para "我不知道密碼。"
+	line "算你倒楣。"
 	done
 
 GruntM18SeenText:
-	text "Oh, a kid? I don't"
-	line "really like this,"
+	text "喔，是小鬼啊？"
+	line "雖然我不太喜歡，"
 
-	para "but eliminate you"
-	line "I must."
+	para "但還是得解決掉你"
 	done
 
 GruntM18BeatenText:
-	text "I knew I'd lose…"
+	text "我就知道會輸…"
 	done
 
 GruntM18AfterBattleText:
-	text "I got wiped out on"
-	line "the last mission"
-	cont "by a kid too."
+	text "我上次任務也是"
+	line "被一個小鬼打趴。"
 
-	para "When we were ab-"
-	line "ducting #MON,"
+	para "我們正在抓寶可夢"
+	line "的時候，"
 
-	para "this kid with long"
-	line "red hair and mean-"
-
-	para "looking eyes just"
-	line "creamed me…"
+	para "一個紅長髮、眼神"
+	line "很兇的小鬼把我"
+	cont "狠狠教訓了一頓…"
 	done
 
 GruntM19SeenText:
-	text "You rotten little"
-	line "pest!"
+	text "你這個討人厭的"
+	line "小蟲子！"
 	done
 
 GruntM19BeatenText:
-	text "Grrrr…"
+	text "唔唔唔…"
 	done
 
 GruntM19AfterBattleText:
-	text "Heh, only the boss"
-	line "knows the password"
-	cont "for that door."
+	text "哼，只有老大知道"
+	line "那道門的密碼。"
 
-	para "Where's the boss?"
-	line "Who knows? Go look"
-	cont "for yourself."
+	para "老大在哪？誰知道"
+	line "你自己去找吧。"
 	done
 
 RocketBaseDoorNoPasswordText:
-	text "The door's closed…"
+	text "門關著…"
 
-	para "It needs a pass-"
-	line "word to open."
+	para "需要密碼才能打開"
 	done
 
 RocketBaseDoorKnowPasswordText:
-	text "The door's closed…"
+	text "門關著…"
 
-	para "<PLAYER> entered"
-	line "the password."
+	para "<PLAYER>輸入了"
+	line "密碼。"
 
-	para "The door opened!"
+	para "門打開了！"
 	done
 
 RocketBaseB2FTransmitterText:
-	text "It's the radio"
-	line "transmitter that's"
+	text "這就是正在發送"
+	line "邪惡電波的機器。"
 
-	para "sending the"
-	line "sinister signal."
-
-	para "It's working at"
-	line "full capacity."
+	para "它正全功率運作中"
 	done
 
 RocketBaseB2FDeactivateTransmitterText:
-	text "The radio trans-"
-	line "mitter has finally"
-
-	para "stopped its evil"
-	line "broadcast."
+	text "電波發射器終於"
+	line "停止邪惡廣播了。"
 	done
 
 TeamRocketBaseB2F_MapEvents:

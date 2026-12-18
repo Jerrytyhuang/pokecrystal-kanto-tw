@@ -2507,3 +2507,12 @@
 	charmap "衷", $0a, $db
 	charmap "輾", $0a, $dc
 	charmap "駕", $0a, $dd
+	charmap "僵", $0a, $de
+	charmap "惑", $0a, $df
+	charmap "挨", $0a, $e0
+	charmap "橫", $0a, $e1
+	charmap "瘋", $0a, $e2
+	charmap "譜", $0a, $e3
+	charmap "譽", $0a, $e4
+	charmap "跤", $0a, $e5
+	charmap "阱", $0a, $e6

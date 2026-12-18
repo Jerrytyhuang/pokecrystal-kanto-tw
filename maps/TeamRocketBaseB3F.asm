@@ -317,250 +317,206 @@ RocketBaseRivalShovesPlayerMovement:
 	step_end
 
 LanceGetPasswordText:
-	text "LANCE: It takes"
-	line "two passwords to"
+	text "渡：要進入老大的"
+	line "房間需要兩組密碼"
 
-	para "get into the"
-	line "boss's quarters."
+	para "那些密碼只有少數"
+	line "火箭隊成員知道。"
 
-	para "Those passwords"
-	line "are known only to"
-	cont "a few ROCKETS."
+	para "那邊的火箭隊非常"
+	line "好心地告訴了我。"
 
-	para "That ROCKET there"
-	line "very graciously"
-	cont "told me so."
-
-	para "<PLAY_G>, let's go"
-	line "get the passwords."
+	para "<PLAY_G>，我們去"
+	line "把密碼弄到手吧。"
 	done
 
 TeamRocketBaseB3FRocketText:
-	text "Urrggh… The guy"
-	line "in the cape is"
-	cont "incredibly tough…"
+	text "唔喔…那個披披風"
+	line "的傢伙強得離譜…"
 	done
 
 RocketBaseRivalText:
 	text "…"
 
-	para "Didn't I tell you"
-	line "that I was going"
+	para "我不是說過我要"
+	line "毀掉火箭隊嗎？"
 
-	para "to destroy TEAM"
-	line "ROCKET?"
+	para "…告訴我，那個披"
+	line "著披風、使用龍系"
+	cont "寶可夢的人是誰？"
 
-	para "…Tell me, who was"
-	line "the guy in the"
+	para "我的寶可夢完全"
+	line "不是他的對手。"
 
-	para "cape who used"
-	line "dragon #MON?"
+	para "輸掉倒無所謂，"
+	line "只要抓更強的寶可"
+	cont "夢就能贏他。"
 
-	para "My #MON were no"
-	line "match at all."
+	para "讓我在意的是他"
+	line "說的話…"
 
-	para "I don't care that"
-	line "I lost. I can beat"
+	para "他說我對寶可夢的"
+	line "愛與信任不夠。"
 
-	para "him by getting"
-	line "stronger #MON."
+	para "居然輸給那種滿嘴"
+	line "大道理的爛好人，"
+	cont "真是火大！"
 
-	para "It's what he said"
-	line "that bothers me…"
-
-	para "He told me that"
-	line "I don't love and"
-
-	para "trust my #MON"
-	line "enough."
-
-	para "I'm furious that I"
-	line "lost to a bleeding"
-	cont "heart like him."
-
-	para "…Humph! I don't"
-	line "have the time for"
-	cont "the likes of you!"
+	para "…哼！我沒時間"
+	line "理你這種傢伙！"
 	done
 
 ExecutiveM4BeforeText:
-	text "What? Who are you?"
-	line "This is the office"
+	text "什麼？你是誰？"
+	line "這裡是我們老大"
+	cont "坂木的辦公室。"
 
-	para "of our leader,"
-	line "GIOVANNI."
+	para "三年前解散火箭隊"
+	line "後，他一直在修行"
 
-	para "Since disbanding"
-	line "TEAM ROCKET three"
+	para "但我們深信有一天"
+	line "他會回來重新指揮"
+	cont "大家。"
 
-	para "years ago, he has"
-	line "been in training."
+	para "所以我們才會守在"
+	line "這裡。"
 
-	para "But we're certain"
-	line "he will be back"
-
-	para "some day to assume"
-	line "command again."
-
-	para "That's why we're"
-	line "standing guard."
-
-	para "I won't let any-"
-	line "one disturb this"
-	cont "place!"
+	para "我絕不允許任何人"
+	line "打擾這個地方！"
 	done
 
 ExecutiveM4BeatenText:
-	text "I… I couldn't do a"
-	line "thing…"
+	text "我…我什麼都辦"
+	line "不到…"
 
-	para "GIOVANNI, please"
-	line "forgive me…"
+	para "坂木老大，請原諒"
+	line "我…"
 	done
 
 ExecutiveM4AfterText:
-	text "No, I can't let"
-	line "this affect me."
+	text "不行，我不能被"
+	line "這件事影響。"
 
-	para "I have to inform"
-	line "the others…"
+	para "我得去通知其他人"
+	line "才行…"
 	done
 
 RocketBaseMurkrowText:
-	text "MURKROW: The"
-	line "password is…"
+	text "黑暗鴉：密碼是…"
 
-	para "HAIL GIOVANNI."
+	para "坂木萬歲。"
 	done
 
 GruntF5SeenText:
-	text "Do I know the"
-	line "password?"
+	text "問我知道密碼嗎？"
 
-	para "Maybe."
+	para "也許吧。"
 
-	para "But no weakling's"
-	line "going to get it!"
+	para "不過弱者是別想"
+	line "問出來的！"
 	done
 
 GruntF5BeatenText:
-	text "All right. Stop."
-	line "I'll tell you."
+	text "好啦，停手。"
+	line "我告訴你。"
 	done
 
 GruntF5AfterBattleText:
-	text "The password to"
-	line "the boss's room is"
+	text "老大房間的密碼是"
 
-	para "SLOWPOKETAIL."
+	para "呆呆獸的尾巴。"
 
-	para "But it's useless"
-	line "unless you have"
-	cont "two passwords."
+	para "不過只有一組密碼"
+	line "是沒用的喔。"
 	done
 
 GruntM28SeenText:
-	text "Hyuck-hyuck-hyuck!"
+	text "嘿嘿嘿！"
 
-	para "You're challenging"
-	line "me to a battle?"
+	para "你要向我挑戰嗎？"
 
-	para "Hah! You're nuts,"
-	line "but you have guts!"
+	para "哈！你真是瘋了，"
+	line "但很有膽識！"
 
-	para "I like that!"
+	para "我喜歡！"
 
-	para "If you can beat"
-	line "me, I'll tell you"
-
-	para "a password to the"
-	line "boss's room!"
+	para "如果你能打贏我，"
+	line "我就告訴你老大"
+	cont "房間的密碼！"
 	done
 
 GruntM28BeatenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "You're good!"
+	text "嘿嘿嘿！"
+	line "你挺厲害的嘛！"
 	done
 
 GruntM28AfterBattleText:
-	text "Hyuck-hyuck-hyuck!"
+	text "嘿嘿嘿！"
 
-	para "The password to"
-	line "the boss's room…"
+	para "老大房間的密碼…"
 
-	para "Uh…, I think it is"
-	line "RATICATE TAIL."
+	para "呃…我想應該是"
+	line "拉達的尾巴吧。"
 	done
 
 ScientistRossSeenText:
-	text "I used to work for"
-	line "SILPH, but now I"
+	text "我以前在西爾佛"
+	line "工作，現在則負責"
+	cont "火箭隊的研究。"
 
-	para "run research for"
-	line "TEAM ROCKET."
-
-	para "A meddlesome child"
-	line "like you needs to"
-	cont "be punished."
+	para "像你這種愛管閒事"
+	line "的小孩得教訓一下"
 	done
 
 ScientistRossBeatenText:
-	text "A mere tactical"
-	line "error cost me…"
+	text "只是戰術失誤才"
+	line "輸給你的…"
 	done
 
 ScientistRossAfterBattleText:
-	text "A radio signal"
-	line "that drives #-"
-	cont "MON mad…"
+	text "能讓寶可夢發狂的"
+	line "電波…"
 
-	para "My experiment is a"
-	line "complete success."
+	para "我的實驗徹底成功"
+	line "了。"
 
-	para "My promotion is"
-	line "assured. This loss"
-
-	para "means absolutely"
-	line "nothing."
+	para "我升遷有望，這場"
+	line "敗北根本不算什麼"
 	done
 
 ScientistMitchSeenText:
-	text "I don't care that"
-	line "#MON are hurt"
-	cont "by our experiment."
+	text "實驗會不會傷害到"
+	line "寶可夢，我才不在"
+	cont "乎呢。"
 	done
 
 ScientistMitchBeatenText:
-	text "Thinking is my"
-	line "strong suit, not"
-	cont "battling."
+	text "我擅長的是思考，"
+	line "不是對戰。"
 	done
 
 ScientistMitchAfterBattleText:
-	text "If we turn up the"
-	line "power of our radio"
+	text "如果把這電波增強"
+	line "向全國廣播的話…"
 
-	para "signal for broad-"
-	line "cast nationwide…"
-
-	para "The very thought"
-	line "excites me!"
+	para "光是想像就讓人"
+	line "興奮不已！"
 	done
 
 TeamRocketBaseB3FLockedDoorNeedsPasswordText:
-	text "The door's closed…"
+	text "門關著…"
 
-	para "It needs two"
-	line "passwords to open."
+	para "需要兩組密碼才能"
+	line "打開。"
 	done
 
 TeamRocketBaseB3FLockedDoorOpenSesameText:
-	text "The door's closed…"
+	text "門關著…"
 
-	para "<PLAYER> entered"
-	line "the two passwords."
+	para "<PLAYER>輸入了"
+	line "兩組密碼。"
 
-	para "The door opened!"
+	para "門打開了！"
 	done
 
 TeamRocketBaseB3F_MapEvents:
