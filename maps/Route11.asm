@@ -64,43 +64,39 @@ Route11HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 YoungsterOwenSeenText:
-	text "There's no cheat-"
-	line "ing in #MON."
+	text "寶可夢對戰不能"
+	line "作弊！"
 
-	para "Let's keep it fair"
-	line "and square!"
+	para "我們來光明正大"
+	line "一決勝負吧！"
 	done
 
 YoungsterOwenBeatenText:
-	text "Huh? How did this"
-	line "happen?"
+	text "咦？怎麼會"
+	line "變成這樣？"
 	done
 
 YoungsterOwenAfterBattleText:
-	text "I fought fair and"
-	line "square with honor."
+	text "我光明正大地"
+	line "堂堂正正戰鬥了。"
 
-	para "I don't regret"
-	line "this at all."
+	para "我一點也不後悔！"
 	done
 
 YoungsterJasonSeenText:
-	text "It itches and"
-	line "tickles a bit when"
-
-	para "I wear shorts in"
-	line "the grass."
+	text "穿短褲走進草叢"
+	line "感覺有點癢癢的"
+	cont "呢。"
 	done
 
 YoungsterJasonBeatenText:
-	text "Aiyaaah!"
-	line "I got stomped!"
+	text "哎呀呀！"
+	line "我被輾壓了！"
 	done
 
 YoungsterJasonAfterBattleText:
-	text "I'm going to catch"
-	line "more #MON in"
-	cont "the grass."
+	text "我要去草叢裡"
+	line "抓更多寶可夢！"
 	done
 
 PsychicHermanSeenText:
@@ -114,33 +110,32 @@ PsychicHermanBeatenText:
 PsychicHermanAfterBattleText:
 	text "…"
 
-	para "I lost while I had"
-	line "my eyes closed…"
+	para "我居然閉著眼睛"
+	line "輸掉了…"
 	done
 
 PsychicFidelSeenText:
-	text "I can see it…"
+	text "我看見了…"
 
-	para "Everything to see"
-	line "about you…"
+	para "關於你的一切"
+	line "我都看見了…"
 	done
 
 PsychicFidelBeatenText:
-	text "I couldn't foresee"
-	line "your power…"
+	text "我沒預料到你會"
+	line "這麼強…"
 	done
 
 PsychicFidelAfterBattleText:
-	text "Strength in con-"
-	line "viction…"
+	text "信念的力量…"
 
-	para "You're strong be-"
-	line "cause you believe"
-	cont "in your #MON."
+	para "你是因為相信"
+	line "自己的寶可夢"
+	cont "才會這麼強。"
 	done
 
 Route11SignText:
-	text "ROUTE 11"
+	text "11號道路"
 	done
 
 Route11_MapEvents:

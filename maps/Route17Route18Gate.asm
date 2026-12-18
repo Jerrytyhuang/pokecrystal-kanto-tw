@@ -34,19 +34,19 @@ Route17Route18GateCannotPassMovement:
 	step_end
 
 Route17Route18GateOfficerText:
-	text "CYCLING ROAD"
-	line "Uphill Starts Here"
+	text "自行車道"
+	line "上坡起點"
 	done
 
 Route17Route18GateCannotPassText:
-	text "Hang on! Don't you"
-	line "have a BICYCLE?"
+	text "等一下！你沒有"
+	line "自行車嗎？"
 
-	para "The CYCLING ROAD"
-	line "is beyond here."
+	para "前面就是自行車道"
+	line "了。"
 
-	para "You have to have a"
-	line "BICYCLE to go on."
+	para "必須有自行車才能"
+	line "進去喔。"
 	done
 
 Route17Route18Gate_MapEvents:

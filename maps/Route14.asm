@@ -51,66 +51,64 @@ TrainerPokefanmTrevor:
 	end
 
 PokefanmCarterSeenText:
-	text "Let me tell you,"
-	line "I had a hard time"
+	text "告訴你，我可是"
+	line "費了好大一番功夫"
 
-	para "catching my prized"
-	line "#MON."
+	para "才抓到這些心愛的"
+	line "寶可夢。"
 	done
 
 PokefanmCarterBeatenText:
-	text "Awaaah!"
+	text "啊哇哇！"
 	done
 
 PokefanmCarterAfterBattleText:
-	text "SQUIRTLE, CHARMAN-"
-	line "DER and BULBASAUR…"
+	text "傑尼龜、小火龍"
+	line "還有妙蛙種子…"
 
-	para "I think that's a"
-	line "well-balanced mix."
+	para "我覺得這組合"
+	line "非常均衡。"
 	done
 
 BirdKeeperRoySeenText:
-	text "My dream is to fly"
-	line "with my beloved"
-	cont "bird #MON."
+	text "我的夢想是和心愛"
+	line "的鳥寶可夢一起"
+	cont "飛上天空。"
 	done
 
 BirdKeeperRoyBeatenText:
-	text "I can dream, but I"
-	line "can't ever fly…"
+	text "雖然能做夢，但我"
+	line "永遠飛不起來…"
 	done
 
 BirdKeeperRoyAfterBattleText:
-	text "You have #MON"
-	line "that know the HM"
+	text "你有會秘傳招式"
+	line "飛翔的寶可夢吧？"
 
-	para "move FLY, don't"
-	line "you? I envy you."
+	para "真羨慕你。"
 	done
 
 PokefanmTrevorSeenText:
-	text "Hi. Did you know…?"
+	text "嗨，你知道嗎…？"
 
-	para "#MON get more"
-	line "friendly if you"
+	para "在寶可夢記憶中的"
+	line "地方訓練牠們，"
 
-	para "train them in a"
-	line "place that they"
-	cont "remember."
+	para "牠們會變得更加"
+	line "親密喔。"
 	done
 
 PokefanmTrevorBeatenText:
-	text "Where did I meet"
-	line "this PSYDUCK?"
+	text "我是在哪裡遇到"
+	line "這隻可達鴨的？"
 	done
 
 PokefanmTrevorAfterBattleText:
-	text "If only there were"
-	line "an easy way to"
+	text "如果有個簡單的"
+	line "方法能知道寶可夢"
 
-	para "identify where I"
-	line "got my #MON…"
+	para "是在哪裡收服的"
+	line "就好了…"
 	done
 
 Route14_MapEvents:

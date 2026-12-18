@@ -42,49 +42,45 @@ TrainerFisherArnold:
 	end
 
 SwimmermSethSeenText:
-	text "Land ho! Gotta"
-	line "keep going!"
+	text "看到陸地了！繼續"
+	line "加油！"
 	done
 
 SwimmermSethBeatenText:
-	text "Glug…"
+	text "咕嚕…"
 	done
 
 SwimmermSethAfterBattleText:
-	text "This arrogant guy"
-	line "was at CINNABAR's"
-	cont "volcano."
+	text "紅蓮島的火山上有"
+	line "個很囂張的傢伙。"
 	done
 
 SwimmerfNikkiSeenText:
-	text "If I win, you have"
-	line "to help me with my"
-	cont "suntan lotion!"
+	text "如果我贏了，你要"
+	line "幫我擦防曬油喔！"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "I'm worried about"
-	line "sunburn…"
+	text "好擔心會曬傷…"
 	done
 
 SwimmerfNikkiAfterBattleText:
-	text "I have to watch"
-	line "out for blemishes"
-	cont "caused by the sun."
+	text "我得小心別被太陽"
+	line "曬出斑來才行。"
 	done
 
 FisherArnoldSeenText:
-	text "I'm bored by fish-"
-	line "ing. Let's battle!"
+	text "釣魚釣得有點無聊"
+	line "來對戰吧！"
 	done
 
 FisherArnoldBeatenText:
-	text "Utter failure…"
+	text "徹底失敗…"
 	done
 
 FisherArnoldAfterBattleText:
-	text "I'll just go back"
-	line "to fishing…"
+	text "我還是乖乖回去"
+	line "釣魚吧…"
 	done
 
 Route21_MapEvents:

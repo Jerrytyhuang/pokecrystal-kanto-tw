@@ -10,26 +10,25 @@ Route7LockedDoor:
 	jumptext Route7LockedDoorText
 
 Route7UndergroundPathSignText:
-	text "What's this flyer?"
+	text "這張傳單寫什麼？"
 
-	para "… Uncouth trainers"
-	line "have been holding"
+	para "…有些沒禮貌的"
+	line "訓練家一直在"
 
-	para "battles in the"
-	line "UNDERGROUND PATH."
+	para "地下通道裡舉行"
+	line "寶可夢對戰。"
 
-	para "Because of rising"
-	line "complaints by lo-"
-	cont "cal residents, the"
-	cont "UNDERGROUND PATH"
-	cont "has been sealed"
-	cont "indefinitely."
+	para "由於當地居民投訴"
+	line "不斷，地下通道"
 
-	para "CELADON POLICE"
+	para "即日起無限期"
+	line "封閉。"
+
+	para "玉蟲市警局"
 	done
 
 Route7LockedDoorText:
-	text "It's locked…"
+	text "門鎖上了…"
 	done
 
 Route7_MapEvents:

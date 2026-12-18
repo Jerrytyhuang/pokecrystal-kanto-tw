@@ -50,64 +50,59 @@ CinnabarGymSign:
 	jumptext CinnabarGymSignText
 
 SwimmerfNicoleSeenText:
-	text "I feel so much"
-	line "lighter in water."
+	text "在水裡感覺身體"
+	line "變輕好多呢。"
 	done
 
 SwimmerfNicoleBeatenText:
-	text "Oh, no!"
+	text "啊，糟了！"
 	done
 
 SwimmerfNicoleAfterBattleText:
-	text "Swimming exercises"
-	line "your full body."
+	text "游泳可以鍛鍊到"
+	line "全身喔。"
 
-	para "It's really good"
-	line "for you."
+	para "對身體真的很好。"
 	done
 
 SwimmerfLoriSeenText:
-	text "What an impressive"
-	line "collection of GYM"
+	text "收集了這麼多道館"
+	line "徽章，真了不起！"
 
-	para "BADGES. We should"
-	line "battle!"
+	para "我們來對戰吧！"
 	done
 
 SwimmerfLoriBeatenText:
-	text "No!"
+	text "不會吧！"
 	done
 
 SwimmerfLoriAfterBattleText:
-	text "SURF is no longer"
-	line "the only HM move"
-	cont "you use in water."
+	text "衝浪已經不是水裡"
+	line "唯一能用的秘傳"
+	cont "招式了喔。"
 	done
 
 SwimmermCameronSeenText:
-	text "I guess it's im-"
-	line "possible to swim"
-
-	para "all the way to"
-	line "JOHTO."
+	text "要一路游到城都"
+	line "果然還是不可能吧"
 	done
 
 SwimmermCameronBeatenText:
-	text "Aiyah!"
+	text "哎呀！"
 	done
 
 SwimmermCameronAfterBattleText:
-	text "Besides the sea, I"
-	line "can also swim in"
-	cont "ponds and rivers."
+	text "除了大海之外，"
+	line "我也能在池塘和"
+	cont "河流裡游泳。"
 	done
 
 CinnabarGymSignText:
-	text "What does this"
-	line "sign say?"
+	text "這塊牌子上寫著"
+	line "什麼？"
 
-	para "CINNABAR GYM"
-	line "LEADER: BLAINE"
+	para "紅蓮道館"
+	line "館主：夏伯"
 	done
 
 Route20_MapEvents:

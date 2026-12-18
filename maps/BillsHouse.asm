@@ -258,7 +258,7 @@ BillsGrandpaComeAgainText:
 BillsGrandpaShownAllThePokemonText:
 	text "謝謝你讓我看了"
 	line "這麼多可愛的"
-	cont "#MON."
+	cont "寶可夢。"
 
 	para "我今天真的很開心。"
 	line "能活這麼久真好。"
@@ -318,7 +318,7 @@ BillsGrandpaVulpixText:
 BillsGrandpaPichuText:
 	text "你知道那隻超人氣"
 	line "的"
-	cont "#MON?"
+	cont "寶可夢嗎？"
 
 	para "黃色身體、紅色"
 	line "臉頰的寶可夢。"

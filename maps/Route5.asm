@@ -16,25 +16,23 @@ HouseForSaleSign:
 	jumptext HouseForSaleSignText
 
 Route5PokefanMText:
-	text "The road is closed"
-	line "until the problem"
-
-	para "at the POWER PLANT"
-	line "is solved."
+	text "在發電廠的問題"
+	line "解決之前，這條路"
+	cont "暫時封閉了。"
 	done
 
 Route5UndergroundPathSignText:
-	text "UNDERGROUND PATH"
+	text "地下通道"
 
-	para "CERULEAN CITY -"
-	line "VERMILION CITY"
+	para "華藍市 －"
+	line "枯葉市"
 	done
 
 HouseForSaleSignText:
-	text "What's this?"
+	text "這是什麼？"
 
-	para "House for Sale…"
-	line "Nobody lives here."
+	para "房屋出售中…"
+	line "沒有人住在這裡。"
 	done
 
 Route5_MapEvents:

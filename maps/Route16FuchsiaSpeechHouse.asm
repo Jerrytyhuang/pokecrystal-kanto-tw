@@ -13,11 +13,11 @@ Route16FuchsiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 Route16FuchsiaSpeechHouseSuperNerdText:
-	text "If you cruise down"
-	line "CYCLING ROAD, you"
+	text "沿著自行車道"
+	line "一路往下滑行，"
 
-	para "will end up in"
-	line "FUCHSIA CITY."
+	para "最後就會到達"
+	line "淺紅市喔。"
 	done
 
 Route16FuchsiaSpeechHouse_MapEvents:

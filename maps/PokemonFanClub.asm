@@ -123,15 +123,15 @@ PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
 	line "的會長！"
 
 	para "我培育過超過"
-	line "150 #MON."
+	line "150隻寶可夢。"
 
 	para "我對寶可夢可是"
 	line "非常講究的！"
-	cont "#MON."
+	cont "寶可夢。"
 
 	para "你是專程來聽我"
 	line "聊聊寶可夢的嗎？"
-	cont "#MON?"
+	cont "寶可夢嗎？"
 	done
 
 PokemonFanClubChairmanRapidashText:

@@ -2496,3 +2496,14 @@
 	charmap "臣", $0a, $d0
 	charmap "莎", $0a, $d1
 	charmap "采", $0a, $d2
+	charmap "咿", $0a, $d3
+	charmap "堵", $0a, $d4
+	charmap "捏", $0a, $d5
+	charmap "斑", $0a, $d6
+	charmap "暢", $0a, $d7
+	charmap "癢", $0a, $d8
+	charmap "絨", $0a, $d9
+	charmap "莽", $0a, $da
+	charmap "衷", $0a, $db
+	charmap "輾", $0a, $dc
+	charmap "駕", $0a, $dd

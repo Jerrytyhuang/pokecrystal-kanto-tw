@@ -23,24 +23,22 @@ Route19FuchsiaGateOfficerScript:
 	end
 
 Route19FuchsiaGateOfficerText:
-	text "CINNABAR's volcano"
-	line "erupted."
+	text "紅蓮島的火山"
+	line "噴發了。"
 
-	para "It hurled boulders"
-	line "that cut off ROUTE"
-	cont "19 indefinitely."
+	para "噴出的巨石把"
+	line "19號水道無限期"
+	cont "堵住了。"
 
-	para "I wonder if the"
-	line "people of CINNABAR"
-	cont "are safe…"
+	para "不知道紅蓮島上的"
+	line "居民安不安全…"
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "No CINNABAR citi-"
-	line "zens were injured"
+	text "這次噴發沒有任何"
+	line "紅蓮島居民受傷。"
 
-	para "by the eruption."
-	line "That's great!"
+	para "真是太好了！"
 	done
 
 Route19FuchsiaGate_MapEvents:

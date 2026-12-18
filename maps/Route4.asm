@@ -52,54 +52,47 @@ Route4HiddenUltraBall:
 	hiddenitem ULTRA_BALL, EVENT_ROUTE_4_HIDDEN_ULTRA_BALL
 
 BirdKeeperHankSeenText:
-	text "I'm raising my"
-	line "#MON. Want to"
-	cont "battle with me?"
+	text "我正在培育寶可夢"
+	line "要不要和我對戰？"
 	done
 
 BirdKeeperHankBeatenText:
-	text "Ack! I lost that"
-	line "one…"
+	text "唔！這場輸掉了…"
 	done
 
 BirdKeeperHankAfterBattleText:
-	text "If you have a"
-	line "specific #MON"
+	text "如果有特別想培育"
+	line "的寶可夢，"
 
-	para "that you want to"
-	line "raise, put it out"
+	para "就先派牠上場，"
+	line "然後馬上換下來。"
 
-	para "first, then switch"
-	line "it right away."
-
-	para "That's how to do"
-	line "it."
+	para "這樣做就對了。"
 	done
 
 PicnickerHopeSeenText:
-	text "I have a feeling"
-	line "that I can win."
+	text "我有種會贏的"
+	line "預感呢。"
 
-	para "Let's see if I'm"
-	line "right!"
+	para "看看我猜得"
+	line "對不對吧！"
 	done
 
 PicnickerHopeBeatenText:
-	text "Aww, you are too"
-	line "strong."
+	text "啊，你太強了啦。"
 	done
 
 PicnickerHopeAfterBattleText:
-	text "I heard CLEFAIRY"
-	line "appear at MT.MOON."
+	text "聽說月見山有皮皮"
+	line "會出現。"
 
-	para "But where could"
-	line "they be?"
+	para "可是牠們到底在"
+	line "哪裡呢？"
 	done
 
 PicnickerSharonSeenText:
-	text "Um…"
-	line "I…"
+	text "嗯…"
+	line "我…"
 	done
 
 PicnickerSharonBeatenText:
@@ -107,15 +100,15 @@ PicnickerSharonBeatenText:
 	done
 
 PicnickerSharonAfterBattleText:
-	text "……I'll go train"
-	line "some more…"
+	text "……我再去多訓練"
+	line "一下吧…"
 	done
 
 MtMoonSquareSignText:
-	text "MT.MOON SQUARE"
+	text "月見山廣場"
 
-	para "Just go up the"
-	line "stairs."
+	para "沿著樓梯往上走"
+	line "就到了。"
 	done
 
 Route4_MapEvents:
