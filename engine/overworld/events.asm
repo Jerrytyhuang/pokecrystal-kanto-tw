@@ -968,6 +968,16 @@ DoSafariStep:
 	cp MAP_SAFARI_ZONE_SECRET_HOUSE_G1 + 1
 	ret nc
 
+	ld a, [wSafariBallsRemaining]
+	and a
+	jr nz, .check_steps
+	ld a, BANK(SafariBallsOutScript)
+	ld hl, SafariBallsOutScript
+	call CallScript
+	scf
+	ret
+
+.check_steps
 	ld hl, wSafariTimeRemaining
 	ld a, [hli]
 	ld e, a

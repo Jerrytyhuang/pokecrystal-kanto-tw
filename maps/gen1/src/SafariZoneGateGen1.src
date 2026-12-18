@@ -94,8 +94,8 @@ SafariGateG1BackMovement:
 
 NPC SafariGateG1SafariZoneWorker2Script: 狩獵地帶裡有/４個區域。|每個區域的/寶可夢都不一樣。|一般入場¥500/限500步；VIP/¥5000無限步數！
 T SafariGateG1WelcomeText: 歡迎來到/狩獵地帶！
-T SafariGateG1JoinText: 正常¥500限500步，/VIP¥5000無限步數/且可用自己精靈球！|要選哪一種？
-T SafariGateG1NormalOkText: 祝你好運！/限時500步喔！
+T SafariGateG1JoinText: 正常¥500限500步/送30顆狩獵球！|VIP¥5000無限步數/且可用自己精靈球！|要選哪一種？
+T SafariGateG1NormalOkText: 祝你好運！/給你30顆狩獵球，/限時500步喔！
 T SafariGateG1VipOkText: 感謝購買VIP！/無限步數，請盡情/抓寶可夢吧！
 T SafariGateG1NoMoneyText: 哎呀！/錢不夠喔！
 T SafariGateG1ComeAgainText: 好的！/歡迎再來！

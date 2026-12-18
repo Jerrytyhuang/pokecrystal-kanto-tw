@@ -562,6 +562,18 @@ DetermineMoveOrder:
 
 CheckContestBattleOver:
 	ld a, [wBattleType]
+	cp BATTLETYPE_SAFARI
+	jr nz, .check_contest
+	ld a, [wSafariBallsRemaining]
+	and a
+	jr nz, .contest_not_over
+	ld a, [wBattleResult]
+	and BATTLERESULT_BITMASK
+	add DRAW
+	ld [wBattleResult], a
+	scf
+	ret
+.check_contest
 	cp BATTLETYPE_CONTEST
 	jr nz, .contest_not_over
 	ld a, [wParkBallsRemaining]
@@ -3702,6 +3714,8 @@ TryToRunAwayFromBattle:
 	jp z, .can_escape
 	cp BATTLETYPE_CONTEST
 	jp z, .can_escape
+	cp BATTLETYPE_SAFARI
+	jp z, .can_escape
 	cp BATTLETYPE_TRAP
 	jp z, .cant_escape
 	cp BATTLETYPE_CELEBI
@@ -4977,11 +4991,28 @@ BattleMenu:
 .ok
 
 .loop
+	farcall TW_InitSafariBattleType
 	ld a, [wBattleType]
+	cp BATTLETYPE_SAFARI
+	jr z, .safari_loop
 	cp BATTLETYPE_CONTEST
 	jr nz, .not_contest
 	farcall ContestBattleMenu
 	jr .next
+.safari_loop
+	farcall SafariBattleMenu
+	ld a, $1
+	ldh [hBGMapMode], a
+	ld a, [wBattleMenuCursorPosition]
+	cp $1
+	jp z, BattleMenu_SafariBall
+	cp $2
+	jp z, BattleMenu_SafariMud
+	cp $3
+	jp z, BattleMenu_SafariBait
+	cp $4
+	jp z, BattleMenu_Run
+	jr .safari_loop
 .not_contest
 
 	; Auto input: choose "ITEM"
@@ -5006,6 +5037,35 @@ BattleMenu:
 	cp $4
 	jp z, BattleMenu_Run
 	jr .loop
+
+BattleMenu_SafariBall:
+	ld a, [wSafariBallsRemaining]
+	and a
+	jr z, .no_balls
+	ld a, SAFARI_BALL
+	ld [wCurItem], a
+	call DoItemEffect
+	call BattleMenu_Pack.UseItem
+	ret c
+	ld a, [wSafariBallsRemaining]
+	and a
+	jr z, .no_balls
+	farcall TW_SafariEnemyTurn
+	ret c
+	jp BattleMenu.safari_loop
+.no_balls
+	farcall TW_SafariBallsOutAction
+	ret
+
+BattleMenu_SafariMud:
+	farcall TW_SafariMudAction
+	ret c
+	jp BattleMenu.safari_loop
+
+BattleMenu_SafariBait:
+	farcall TW_SafariBaitAction
+	ret c
+	jp BattleMenu.safari_loop
 
 BattleMenu_Fight:
 	xor a

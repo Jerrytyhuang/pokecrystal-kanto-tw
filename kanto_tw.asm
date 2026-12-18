@@ -84,3 +84,8 @@ INCLUDE "engine/kanto_tw/continue_objects.asm"
 SECTION "Kanto TW Ghost", ROMX
 
 INCLUDE "engine/kanto_tw/gen1_ghost.asm"
+
+
+SECTION "Kanto TW Safari Battle", ROMX
+
+INCLUDE "engine/kanto_tw/safari_battle.asm"

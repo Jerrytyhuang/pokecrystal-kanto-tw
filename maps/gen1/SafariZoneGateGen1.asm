@@ -113,15 +113,16 @@ SafariGateG1WelcomeText:
 
 SafariGateG1JoinText:
 	text "正常¥500限500步"
-	line "，"
-	cont "VIP¥5000無限步數"
-	cont "且可用自己精靈球！"
+	line "送30顆狩獵球！"
+	para "VIP¥5000無限步數"
+	line "且可用自己精靈球！"
 	para "要選哪一種？"
 	done
 
 SafariGateG1NormalOkText:
 	text "祝你好運！"
-	line "限時500步喔！"
+	line "給你30顆狩獵球，"
+	cont "限時500步喔！"
 	done
 
 SafariGateG1VipOkText:

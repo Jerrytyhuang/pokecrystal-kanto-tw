@@ -702,6 +702,8 @@ PokeBallEffect:
 	ret z
 	cp BATTLETYPE_CONTEST
 	jr z, .used_park_ball
+	cp BATTLETYPE_SAFARI
+	jr z, .used_safari_ball
 
 	ld a, [wWildMon]
 	and a
@@ -718,6 +720,14 @@ PokeBallEffect:
 
 .used_park_ball
 	ld hl, wParkBallsRemaining
+	dec [hl]
+	ret
+
+.used_safari_ball
+	ld hl, wSafariBallsRemaining
+	ld a, [hl]
+	and a
+	ret z
 	dec [hl]
 	ret
 
@@ -744,6 +754,27 @@ UltraBallMultiplier:
 	ret
 
 SafariBallMultiplier:
+	ld a, [wBattleType]
+	cp BATTLETYPE_SAFARI
+	jr nz, GreatBallMultiplier
+	ld a, [wEnemyFuryCutterCount] ; Safari state: 0=normal, 1=eating(bait), 2=angry(mud)
+	cp 1
+	jr z, .safari_bait
+	cp 2
+	jr z, .safari_mud
+	jr GreatBallMultiplier
+.safari_bait
+	srl b
+	jr nz, GreatBallMultiplier
+	ld b, 1
+	jr GreatBallMultiplier
+.safari_mud
+	ld a, b
+	srl a
+	add b
+	ld b, a
+	jr nc, GreatBallMultiplier
+	ld b, $ff
 GreatBallMultiplier:
 ParkBallMultiplier:
 ; multiply catch rate by 1.5

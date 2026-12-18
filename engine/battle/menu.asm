@@ -55,20 +55,21 @@ SafariBattleMenuHeader:
 	db 1 ; default option
 
 .MenuData:
-	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
+; Kanto TW: glyphs are two rows tall, so match ContestBattleMenuHeader
+	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
 	dn 2, 2 ; rows, columns
-	db 11 ; spacing
+	db 12 ; spacing
 	dba .Text
 	dba .PrintSafariBallsRemaining
 
 .Text:
-	db "サファりボール×　　@" ; "SAFARI BALL×  @"
-	db "エサをなげる@" ; "THROW BAIT"
-	db "いしをなげる@" ; "THROW ROCK"
-	db "にげる@" ; "RUN"
+	db "狩獵球×  @"
+	db "丟泥巴@"
+	db "丟餌@"
+	db "逃走@"
 
 .PrintSafariBallsRemaining:
-	hlcoord 17, 13
+	hlcoord 9, 13
 	ld de, wSafariBallsRemaining
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNum
