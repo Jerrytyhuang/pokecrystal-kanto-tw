@@ -103,11 +103,20 @@ DanceTheaterSurfGuy:
 	end
 
 .GetSurf:
+	checkitem HM_SURF
+	iftrue .AlreadyHaveSurfHM
 	writetext SurfGuyLikeADanceText
 	promptbutton
 	verbosegiveitem HM_SURF
 	setevent EVENT_GOT_HM03_SURF
 	writetext SurfGuySurfExplanationText
+	waitbutton
+	closetext
+	end
+
+.AlreadyHaveSurfHM:
+	writetext DanceTheaterAlreadyHaveHMText
+	setevent EVENT_GOT_HM03_SURF
 	waitbutton
 	closetext
 	end
@@ -316,6 +325,11 @@ DanceTheaterFancyPanelText:
 	text "這是一面用花朵"
 	line "裝飾得非常華麗的"
 	cont "屏風。"
+	done
+
+DanceTheaterAlreadyHaveHMText:
+	text "啊，你已經有啦？"
+	line "那我就給有緣人啦。"
 	done
 
 DanceTheater_MapEvents:

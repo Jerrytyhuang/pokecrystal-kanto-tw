@@ -13,10 +13,19 @@ OlivineCafeStrengthSailorScript:
 	opentext
 	checkevent EVENT_GOT_HM04_STRENGTH
 	iftrue .GotStrength
+	checkitem HM_STRENGTH
+	iftrue .AlreadyHaveStrengthHM
 	writetext OlivineCafeStrengthSailorText
 	promptbutton
 	verbosegiveitem HM_STRENGTH
 	setevent EVENT_GOT_HM04_STRENGTH
+	sjump .GotStrength
+.AlreadyHaveStrengthHM:
+	writetext OlivineCafeAlreadyHaveHMText
+	setevent EVENT_GOT_HM04_STRENGTH
+	waitbutton
+	closetext
+	end
 .GotStrength:
 	writetext OlivineCafeStrengthSailorText_GotStrength
 	waitbutton
@@ -74,6 +83,11 @@ OlivineCafeSailorText:
 
 	para "stronger. I can't"
 	line "stop eating!"
+	done
+
+OlivineCafeAlreadyHaveHMText:
+	text "啊，你已經有啦？"
+	line "那我就給有緣人啦。"
 	done
 
 OlivineCafe_MapEvents:

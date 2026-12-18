@@ -251,8 +251,8 @@ ItemNames::
 	li "ＨＭ０５"
 	li "ＨＭ０６"
 	li "ＨＭ０７"
+	li "ＨＭ０８"
 	assert_list_length NUM_ITEMS + NUM_TMS + 2 + NUM_HMS ; count ITEM_C3 and ITEM_DC
-	li "？？？"
 	li "？？？"
 	li "？？？"
 	li "？？？"

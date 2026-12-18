@@ -49,7 +49,7 @@ SSAnne1FG1Girl2Script:
 SSAnne1FG1AgentScript:
 	jumptextfaceplayer SSAnne1FG1AgentScriptText
 SSAnne1FG1TM08:
-	itemball TM_ROCK_SMASH
+	itemball TM_CONFUSION
 
 TrainerSSAnne1FG1GentlemanASeenText:
 	text "我總是一個人旅行！"

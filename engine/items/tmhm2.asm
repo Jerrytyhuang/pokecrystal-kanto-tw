@@ -6,6 +6,8 @@ CanLearnTMHMMove:
 	push hl
 
 	ld a, [wPutativeTMHMMove]
+	cp CONFUSION
+	jr z, .learnable_all
 	ld b, a
 	ld c, 0
 	ld hl, TMHMMoves
@@ -25,6 +27,12 @@ CanLearnTMHMMove:
 	ld d, 0
 	predef SmallFarFlagAction
 	pop de
+	ret
+
+.learnable_all
+	pop hl
+	ld c, 1
+	and c
 	ret
 
 .end

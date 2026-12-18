@@ -74,12 +74,22 @@ SageLiScript:
 	startbattle
 	reloadmapafterbattle
 	opentext
+	checkitem HM_FLASH
+	iftrue .AlreadyHaveFlashHM
 	writetext SageLiTakeThisFlashText
 	promptbutton
 	verbosegiveitem HM_FLASH
 	setevent EVENT_GOT_HM05_FLASH
 	setevent EVENT_BEAT_SAGE_LI
 	writetext SageLiFlashExplanationText
+	waitbutton
+	closetext
+	end
+
+.AlreadyHaveFlashHM:
+	writetext SproutTowerAlreadyHaveHMText
+	setevent EVENT_GOT_HM05_FLASH
+	setevent EVENT_BEAT_SAGE_LI
 	waitbutton
 	closetext
 	end
@@ -284,6 +294,11 @@ SproutTower3FPaintingText:
 SproutTower3FStatueText:
 	text "寶可夢的雕像……"
 	para "看起來非常莊嚴。"
+	done
+
+SproutTowerAlreadyHaveHMText:
+	text "啊，你已經有啦？"
+	line "那我就給有緣人啦。"
 	done
 
 SproutTower3F_MapEvents:

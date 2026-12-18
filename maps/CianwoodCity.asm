@@ -95,6 +95,8 @@ CianwoodCityChucksWife:
 	end
 
 .BeatChuck:
+	checkitem HM_FLY
+	iftrue .AlreadyHaveFlyHM
 	writetext ChucksWifeGiveHMText
 	promptbutton
 	verbosegiveitem HM_FLY
@@ -102,6 +104,13 @@ CianwoodCityChucksWife:
 	setevent EVENT_GOT_HM02_FLY
 	writetext ChucksWifeFlySpeechText
 	promptbutton
+	sjump .GotFly
+.AlreadyHaveFlyHM:
+	writetext CianwoodAlreadyHaveHMText
+	setevent EVENT_GOT_HM02_FLY
+	waitbutton
+	closetext
+	end
 .GotFly:
 	writetext ChucksWifeChubbyText
 	waitbutton
@@ -354,6 +363,11 @@ CianwoodPhotoStudioSignText:
 CianwoodPokeSeerSignText:
 	text "前方就是"
 	line "寶可夢占卜屋"
+	done
+
+CianwoodAlreadyHaveHMText:
+	text "啊，你已經有啦？"
+	line "那我就給有緣人啦。"
 	done
 
 CianwoodCity_MapEvents:

@@ -28,7 +28,7 @@ NPC SSAnne1FG1Girl2Script: 我們正在搭船/環遊世界。
 NPC SSAnne1FG1AgentScript: 噓！我是/國際刑警！|我正在追查/火箭隊的行蹤！
 T SSAnne1FG1WigglytuffText: 胖可丁：噗噗/噗嚕～！
 SSAnne1FG1TM08:
-	itemball TM_ROCK_SMASH
+	itemball TM_CONFUSION
 
 ;;TEXTS
 SSAnne1FRoomsGen1_MapEvents:
