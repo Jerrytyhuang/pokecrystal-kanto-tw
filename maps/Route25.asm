@@ -236,195 +236,165 @@ Route25MistyLeavesMovement:
 	step_end
 
 Route25MistyDateText:
-	text "MISTY: Aww! Why"
-	line "did you have to"
+	text "小霞：啊！幹嘛在"
+	line "這時跑來打擾我們？"
 
-	para "show up and bug us"
-	line "now?"
+	para "你知道這種人"
+	line "叫什麼嗎？"
 
-	para "Do you know what"
-	line "they call people"
-	cont "like you?"
-
-	para "Pests! You heard"
-	line "me right, pest!"
+	para "討厭鬼！沒錯，"
+	line "你就是討厭鬼！"
 
 	para "…"
 
-	para "…Oh? Those BADGES"
-	line "you have… Are they"
-	cont "JOHTO GYM BADGES?"
+	para "…咦？你的徽章…"
+	line "是城都道館的徽章？"
 
-	para "If you have eight,"
-	line "you must be good."
+	para "收集了八個，"
+	line "實力應該很不錯吧。"
 
-	para "OK, then. Come to"
-	line "CERULEAN GYM."
-
-	para "I'll be happy to"
-	line "take you on."
-
-	para "I'm MISTY, the"
-	line "GYM LEADER in"
-	cont "CERULEAN."
+	para "好，來華藍道館吧。"
+	line "我是館主小霞！"
 	done
 
 SchoolboyDudleySeenText:
-	text "Beat the six of us"
-	line "trainers to win a"
-	cont "fabulous prize!"
+	text "打敗我們六名訓練家"
+	line "就能獲得豪華獎品！"
 
-	para "Think you've got"
-	line "what it takes?"
+	para "有膽量挑戰嗎？"
 	done
 
 SchoolboyDudleyBeatenText:
-	text "Whoo! Good stuff."
+	text "哇！真不錯！"
 	done
 
 SchoolboyDudleyAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "我已經盡力了，"
+	line "沒有任何遺憾。"
 	done
 
 LassEllenSeenText:
-	text "I'm second."
-	line "Now it's serious!"
+	text "我是第二位。"
+	line "要動真格囉！"
 	done
 
 LassEllenBeatenText:
-	text "How could I lose?"
+	text "我怎麼會輸？"
 	done
 
 LassEllenAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "我已經盡力了，"
+	line "沒有任何遺憾。"
 	done
 
 SchoolboyJoeSeenText:
-	text "Here's No. 3!"
-	line "I won't be easy."
+	text "我是第三位！"
+	line "我可沒那麼好對付。"
 	done
 
 SchoolboyJoeBeatenText:
-	text "Ow! Stomped flat!"
+	text "痛！輸慘了！"
 	done
 
 SchoolboyJoeAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "我已經盡力了，"
+	line "沒有任何遺憾。"
 	done
 
 LassLauraSeenText:
-	text "I'm No. 4!"
-	line "Getting tired?"
+	text "我是第四位！"
+	line "累了嗎？"
 	done
 
 LassLauraBeatenText:
-	text "I lost too…"
+	text "我也輸了…"
 	done
 
 LassLauraAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "我已經盡力了，"
+	line "沒有任何遺憾。"
 	done
 
 CamperLloydSeenText:
-	text "OK! I'm No. 5."
-	line "I'll stomp you!"
+	text "好！我是第五位！"
+	line "我要打敗你！"
 	done
 
 CamperLloydBeatenText:
-	text "Whoa! Too much."
+	text "哇！太強了！"
 	done
 
 CamperLloydAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "我已經盡力了，"
+	line "沒有任何遺憾。"
 	done
 
 LassShannonSeenText:
-	text "I'm the last in"
-	line "line, but I tell"
-	cont "you, I'm tough!"
+	text "我是最後一位，"
+	line "但我可是很強的！"
 	done
 
 LassShannonBeatenText:
-	text "You're kidding."
+	text "騙人的吧。"
 	done
 
 LassShannonAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "我已經盡力了，"
+	line "沒有任何遺憾。"
 	done
 
 SupernerdPatSeenText:
-	text "Mufufufu…"
+	text "唔呼呼呼…"
 
-	para "I have nothing to"
-	line "do with the six-"
-	cont "pack trainers."
+	para "我跟那六個人無關。"
 
-	para "I waited here to"
-	line "beat you when you"
-
-	para "were tired out by"
-	line "all the battles."
+	para "我是等著你對戰完"
+	line "疲憊不堪時偷襲的！"
 	done
 
 SupernerdPatBeatenText:
-	text "Aren't you tired"
-	line "at all?"
+	text "你難道一點都不累？"
 	done
 
 SupernerdPatAfterBattleText:
-	text "I'm sorry… I won't"
-	line "cheat anymore…"
+	text "對不起…我再也不"
+	line "偷襲作弊了…"
 	done
 
 CooltrainermKevinNuggetText:
-	text "You took on one"
-	line "more battle than"
+	text "雖然比預想的多打了"
+	line "一場，你還是贏了。"
 
-	para "you expected, but"
-	line "you won anyway."
-
-	para "As promised, you"
-	line "win a prize."
+	para "照約定，這是獎品！"
 	done
 
 CooltrainermKevinSeenText:
-	text "But after seeing"
-	line "how you battle, I"
+	text "看過你的實力後，"
+	line "我也想試試自己能"
+	cont "撐到什麼程度。"
 
-	para "want to see how"
-	line "I'll fare."
-
-	para "How about it? Let"
-	line "me take you on."
+	para "來跟我對戰一場吧！"
 	done
 
 CooltrainermKevinBeatenText:
-	text "I've never had a"
-	line "battle this good!"
+	text "我從未打過這麼"
+	line "精采的對戰！"
 	done
 
 CooltrainermKevinAfterBattleText:
-	text "That was a great"
-	line "battle!"
+	text "真是場好對戰！"
 
-	para "You and your #-"
-	line "MON are truly out-"
-	cont "standing!"
+	para "你和寶可夢真的"
+	line "非常優秀！"
 	done
 
 BillsHouseSignText:
-	text "SEA COTTAGE"
-	line "BILL'S HOUSE"
+	text "海邊小屋"
+	line "正輝的家"
 	done
 
 UnusedBillsHouseSignText: ; unreferenced
-	text "BILL'S HOUSE"
+	text "正輝的家"
 	done
 
 Route25_MapEvents:

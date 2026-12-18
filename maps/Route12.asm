@@ -71,97 +71,75 @@ Route12HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_12_HIDDEN_ELIXER
 
 FisherMartinSeenText:
-	text "Patience is the"
-	line "key to both fish-"
-	cont "ing and #MON."
+	text "釣魚和寶可夢一樣，"
+	line "都需要耐心。"
 	done
 
 FisherMartinBeatenText:
-	text "Gwaaah!"
+	text "哇啊啊！"
 	done
 
 FisherMartinAfterBattleText:
-	text "I'm too impatient"
-	line "for fishing…"
+	text "我太沒耐心了，"
+	line "不適合釣魚…"
 	done
 
 FisherStephenSeenText:
-	text "I feel so content,"
-	line "fishing while lis-"
-	cont "tening to some"
-	cont "tunes on my radio."
+	text "邊聽收音機邊釣魚，"
+	line "真是太愜意了。"
 	done
 
 FisherStephenBeatenText:
-	text "My stupid radio"
-	line "distracted me!"
+	text "都是收音機害我"
+	line "分心了！"
 	done
 
 FisherStephenAfterBattleText:
-	text "Have you checked"
-	line "out KANTO's radio"
-
-	para "programs? We get a"
-	line "good variety here."
+	text "你聽過關都的廣播"
+	line "節目嗎？很豐富喔。"
 	done
 
 FisherBarneySeenText:
-	text "What's most impor-"
-	line "tant in our every-"
-	cont "day lives?"
+	text "日常生活中最重要的"
+	line "是什麼呢？"
 	done
 
 FisherBarneyBeatenText:
-	text "The answer is"
-	line "coming up next!"
+	text "答案馬上揭曉！"
 	done
 
 FisherBarneyAfterBattleText:
-	text "I think electric-"
-	line "ity is the most"
+	text "我覺得生活中最重要"
+	line "的是電力。"
 
-	para "important thing in"
-	line "our daily lives."
-
-	para "If it weren't,"
-	line "people wouldn't"
-
-	para "have made such a"
-	line "fuss when the"
-
-	para "POWER PLANT went"
-	line "out of commission."
+	para "不然發電廠停擺時，"
+	line "大家也不會那麼慌。"
 	done
 
 FisherKyleSeenText:
-	text "Do you remember?"
+	text "你還記得嗎？"
 	done
 
 FisherKyleBeatenText:
-	text "You do remember?"
+	text "你真的記得嗎？"
 	done
 
 FisherKyleAfterBattleText:
-	text "The tug you feel"
-	line "on the ROD when"
+	text "釣竿感覺到拉力的"
+	line "那一瞬間…"
 
-	para "you hook a #-"
-	line "MON…"
-
-	para "That's the best"
-	line "feeling ever for"
-	cont "an angler like me."
+	para "對釣客來說是最棒"
+	line "的感覺！"
 	done
 
 Route12SignText:
-	text "ROUTE 12"
+	text "１２號道路"
 
-	para "NORTH TO LAVENDER"
-	line "TOWN"
+	para "北往紫苑鎮"
 	done
 
 FishingSpotSignText:
-	text "FISHING SPOT"
+	text "垂釣地點"
 	done
 
 Route12_MapEvents:

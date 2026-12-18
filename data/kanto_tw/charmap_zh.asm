@@ -2487,3 +2487,12 @@
 	charmap "嚐", $0a, $c7
 	charmap "掃", $0a, $c8
 	charmap "監", $0a, $c9
+	charmap "嘲", $0a, $ca
+	charmap "堪", $0a, $cb
+	charmap "憊", $0a, $cc
+	charmap "溺", $0a, $cd
+	charmap "碾", $0a, $ce
+	charmap "署", $0a, $cf
+	charmap "臣", $0a, $d0
+	charmap "莎", $0a, $d1
+	charmap "采", $0a, $d2

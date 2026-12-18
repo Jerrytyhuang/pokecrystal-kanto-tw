@@ -35,85 +35,52 @@ Route24RocketScript:
 	end
 
 Route24RocketSeenText:
-	text "Hey, kid! Me am a"
-	line "TEAM ROCKET member"
-	cont "kind of guy!"
+	text "喂，小鬼！我可是"
+	line "火箭隊的成員的說！"
 
-	para "Come from another"
-	line "country, a trainer"
-	cont "number one, me!"
+	para "從別國來的，訓練家"
+	line "世界第一，我的說！"
 
-	para "Think I did, if"
-	line "stop the energy,"
+	para "只要讓發電廠停擺，"
+	line "這裡就會大混亂！"
 
-	para "be big panic for"
-	line "here people!"
+	para "秘密不能告訴你！"
+	line "但你贏了我的話，"
+	cont "就告訴你秘密！"
 
-	para "Secret it is my"
-	line "mission, so tell"
-	cont "you I not!"
-
-	para "But! If win you do"
-	line "versus me, a man I"
-
-	para "be and mine secret"
-	line "to you I tell."
-
-	para "Hey, kid! Battle"
-	line "begin we do!"
+	para "喂，小鬼！開戰吧！"
 	done
 
 Route24RocketBeatenText:
-	text "Ayieeeh! No, no,"
-	line "no, believe it I"
-	cont "can't!"
+	text "哎呀！不、不會吧，"
+	line "真不敢相信！"
 
-	para "Strong very much"
-	line "be you! Match I am"
-	cont "not to you!"
+	para "你非常強！我完全"
+	line "不是對手的說！"
 	done
 
 Route24RocketAfterBattleText:
-	text "OK. Tell you mine"
-	line "secret will I."
+	text "好吧，告訴你秘密。"
 
-	para "MACHINE PART steal"
-	line "by me, hide it I"
+	para "發電機零件被我偷走"
+	line "藏在華藍道館了。"
 
-	para "did in GYM of the"
-	line "CERULEAN."
+	para "我丟進水池裡了。"
+	line "去水池中間找吧。"
 
-	para "Inside water put"
-	line "it I did. Look for"
-
-	para "in water center of"
-	line "GYM at."
-
-	para "But you forget me"
-	line "not!"
-
-	para "Beat you for sure"
-	line "will TEAM ROCKET."
-
-	para "Come from JOHTO"
-	line "will they, mine"
-
-	para "friends, yes. Will"
-	line "revenge they are."
+	para "不過別忘了我！"
+	line "城都的火箭隊夥伴"
+	cont "一定會來復仇的！"
 	done
 
 Route24RocketDisappearsText:
 	text "…"
 
-	para "You say what? TEAM"
-	line "ROCKET bye-bye a"
+	para "你說什麼？火箭隊"
+	line "已經解散拜拜了？"
 
-	para "go-go? Broken it"
-	line "is says you?"
-
-	para "Oh, no! Should I"
-	line "do what now on"
-	cont "from, me?"
+	para "喔不！那我今後"
+	line "該怎麼辦才好的說？"
 	done
 
 Route24_MapEvents:

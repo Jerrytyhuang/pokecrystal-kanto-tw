@@ -76,98 +76,85 @@ Route8FruitTree:
 	fruittree FRUITTREE_ROUTE_8
 
 BikerDwayneSeenText:
-	text "We're the KANTO"
-	line "#MON FEDERATION"
-	cont "trainer group."
+	text "我們是關都寶可夢"
+	line "聯盟的暴走族！"
 
-	para "We'll drive you"
-	line "under our wheels!"
+	para "要把你碾在輪子下！"
 	done
 
 BikerDwayneBeatenText:
-	text "S-sorry!"
+	text "對、對不起！"
 	done
 
 BikerDwayneAfterBattleText:
-	text "The KANTO #MON"
-	line "FEDERATION will"
-	cont "never fall!"
+	text "關都寶可夢聯盟"
+	line "永遠不會倒下！"
 	done
 
 BikerHarrisSeenText:
-	text "The cops shut down"
-	line "our UNDERGROUND"
-
-	para "PATH! That really"
-	line "fries me!"
+	text "警察把地下通道"
+	line "封起來了！真火大！"
 	done
 
 BikerHarrisBeatenText:
-	text "F-forgive me!"
+	text "請、請原諒我！"
 	done
 
 BikerHarrisAfterBattleText:
-	text "Wiped out by some"
-	line "punk from JOHTO…"
+	text "竟然輸給城都來的"
+	line "小鬼…"
 	done
 
 BikerZekeSeenText:
-	text "We're the KANTO"
-	line "#MON FEDERA-"
-	cont "TION!"
-	cont "Right on!"
+	text "我們是關都寶可夢"
+	line "聯盟！帥呆了！"
 	done
 
 BikerZekeBeatenText:
-	text "Yikes! Sorry!"
+	text "哇啊！抱歉！"
 	done
 
 BikerZekeAfterBattleText:
-	text "We'll try not to"
-	line "disturb anyone"
-	cont "from now on…"
+	text "今後我們會盡量"
+	line "不打擾別人的…"
 	done
 
 SupernerdSamSeenText:
-	text "How does the MAG-"
-	line "NET TRAIN work?"
+	text "磁浮列車到底是"
+	line "怎麼跑起來的？"
 	done
 
 SupernerdSamBeatenText:
-	text "I just want to see"
-	line "the MAGNET TRAIN…"
+	text "我只是想看一看"
+	line "磁浮列車嘛…"
 	done
 
 SupernerdSamAfterBattleText:
-	text "The power of mag-"
-	line "nets is awesome!"
+	text "磁鐵的力量真驚人！"
 	done
 
 SupernerdTomSeenText:
-	text "Hm… You've got"
-	line "many GYM BADGES."
+	text "嗯…你收集了不少"
+	line "道館徽章呢。"
 	done
 
 SupernerdTomBeatenText:
-	text "Just as I thought…"
-	line "You're tough!"
+	text "果然如我所料…"
+	line "你很強！"
 	done
 
 SupernerdTomAfterBattleText:
-	text "GYM BADGES give"
-	line "you advantages in"
-	cont "battles."
+	text "道館徽章在對戰中"
+	line "能帶來許多優勢。"
 	done
 
 Route8LockedDoorText:
-	text "It's locked…"
+	text "門鎖上了…"
 	done
 
 Route8UndergroundPathSignText:
-	text "The flyer's torn."
-
-	para "It's impossible to"
-	line "read…"
+	text "傳單已經破掉了。"
+	line "看不清楚上面的字…"
 	done
 
 Route8_MapEvents:
