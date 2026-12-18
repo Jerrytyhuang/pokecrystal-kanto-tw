@@ -136,203 +136,186 @@ DanceTheaterFancyPanel:
 	jumptext DanceTheaterFancyPanelText
 
 KimonoGirlNaokoSeenText:
-	text "You have lovely"
-	line "#MON. May I see"
-	cont "them in battle?"
+	text "你的寶可夢真可愛。"
+	line "能讓我在對戰中"
+	cont "看看牠們的模樣嗎？"
 	done
 
 KimonoGirlNaokoBeatenText:
-	text "Oh, you are very"
-	line "strong."
+	text "哇，你好強喔。"
 	done
 
 KimonoGirlNaokoAfterBattleText:
-	text "I enjoyed that"
-	line "bout. I would like"
-	cont "to see you again."
+	text "這場對戰很開心。"
+	line "希望下次還能再"
+	cont "見到你。"
 	done
 
 KimonoGirlSayoSeenText:
-	text "I always dance"
-	line "with my #MON."
+	text "我總是和寶可夢"
+	line "一起跳舞。"
 
-	para "Of course, I also"
-	line "train them."
+	para "當然，我也會好好"
+	line "鍛鍊牠們的。"
 	done
 
 KimonoGirlSayoBeatenText:
-	text "Oh, so close!"
-	line "I almost had you."
+	text "啊，好可惜！"
+	line "差一點就贏了。"
 	done
 
 KimonoGirlSayoAfterBattleText:
-	text "Rhythm is impor-"
-	line "tant for both"
+	text "無論是跳舞還是"
+	line "寶可夢對戰，"
 
-	para "dancing and #-"
-	line "MON."
+	para "節奏感都是非常"
+	line "重要的喔。"
 	done
 
 KimonoGirlZukiSeenText:
-	text "Isn't my barrette"
-	line "pretty?"
+	text "我的髮夾是不是"
+	line "很漂亮呀？"
 
-	para "Oh. A #MON"
-	line "battle?"
+	para "哎呀，你要跟我"
+	line "進行寶可夢對戰嗎？"
 	done
 
 KimonoGirlZukiBeatenText:
-	text "I don't have any"
-	line "#MON left…"
+	text "我已經沒有能"
+	line "戰鬥的寶可夢了…"
 	done
 
 KimonoGirlZukiAfterBattleText:
-	text "I put a different"
-	line "flower in my bar-"
-	cont "rette every month."
+	text "我每個月都會在"
+	line "髮夾上換不同的花。"
 	done
 
 KimonoGirlKuniSeenText:
-	text "Oh, you're a cute"
-	line "trainer. Would you"
-	cont "like to battle?"
+	text "哇，真是位可愛的"
+	line "訓練家。要不要"
+	cont "跟我對戰一場？"
 	done
 
 KimonoGirlKuniBeatenText:
-	text "You're stronger"
-	line "than you look."
+	text "你比看起來"
+	line "還要強得多呢。"
 	done
 
 KimonoGirlKuniAfterBattleText:
-	text "I trained a lot,"
-	line "so I thought I was"
+	text "我明明很努力練習，"
+	line "還以為自己很強，"
 
-	para "a capable trainer."
-	line "I guess I'm not."
+	para "看來還不夠呢。"
 	done
 
 KimonoGirlMikiSeenText:
-	text "Do you like my"
-	line "dancing? I'm good"
-	cont "at #MON too."
+	text "你喜歡我的舞嗎？"
+	line "我對寶可夢對戰"
+	cont "也很拿手喔。"
 	done
 
 KimonoGirlMikiBeatenText:
-	text "Ooh, you're good"
-	line "at #MON too."
+	text "哇，你連寶可夢"
+	line "對戰都這麼厲害！"
 	done
 
 KimonoGirlMikiAfterBattleText:
-	text "I can keep dancing"
-	line "because there are"
+	text "因為有喜歡看我"
+	line "跳舞的觀眾，"
+	cont "我才能一直跳下去。"
 
-	para "people who enjoy"
-	line "what I do."
-
-	para "My #MON keep my"
-	line "spirits up too."
+	para "寶可夢也一直"
+	line "在身邊鼓勵我呢。"
 	done
 
 SurfGuyNeverLeftAScratchText:
-	text "Not only are the"
-	line "KIMONO GIRLS great"
+	text "舞妓們不只舞藝"
+	line "精湛，連寶可夢"
 
-	para "dancers, they're"
-	line "also skilled at"
-	cont "#MON."
+	para "對戰也都非常厲害。"
 
-	para "I always challenge"
-	line "them, but I've"
-
-	para "never even left a"
-	line "scratch…"
+	para "我每次都來挑戰，"
+	line "卻連牠們一根寒毛"
+	cont "都碰不到……"
 	done
 
 SurfGuyLadGiftText:
-	text "Lad! If you can"
-	line "defeat all the"
+	text "小弟！要是你能"
+	line "打敗所有的舞妓，"
 
-	para "KIMONO GIRLS, I'll"
-	line "give you a gift."
+	para "我就送你一份"
+	line "禮物喔。"
 	done
 
 SurfGuyLassieGiftText:
-	text "Lassie, if you can"
-	line "defeat all the"
+	text "小妹！要是你能"
+	line "打敗所有的舞妓，"
 
-	para "KIMONO GIRLS, I'll"
-	line "give you a gift."
+	para "我就送你一份"
+	line "禮物喔。"
 	done
 
 SurfGuyLikeADanceText:
-	text "The way you bat-"
-	line "tled, it was like"
-	cont "watching a dance."
+	text "你剛才的對戰方式"
+	line "簡直就像在跳舞！"
 
-	para "It was a rare"
-	line "treat to see!"
+	para "真是太難得見到的"
+	line "精彩場面了！"
 
-	para "I want you to have"
-	line "this. Don't worry"
-	cont "--take it!"
+	para "我想把這個送給你。"
+	line "別客氣，收下吧！"
 	done
 
 SurfGuySurfExplanationText:
-	text "That's SURF."
+	text "這是「衝浪」。"
 
-	para "It's a move that"
-	line "lets #MON swim"
-	cont "across water."
+	para "能讓寶可夢游過"
+	line "水面的招式喔。"
 	done
 
 SurfGuyElegantKimonoGirlsText:
-	text "I wish my #MON"
-	line "were as elegant as"
-	cont "the KIMONO GIRLS…"
+	text "真希望我的寶可夢"
+	line "也能像舞妓一樣"
+	cont "優雅呢……"
 	done
 
 RhydonText:
-	text "RHYDON: Gugooh"
-	line "gugogooh!"
+	text "鑽角犀獸：吼嚕"
+	line "吼嚕嚕嚕！"
 	done
 
 DanceTheaterCooltrainerMText:
-	text "That man's always"
-	line "with his RHYDON."
+	text "那位先生總是帶著"
+	line "他的鑽角犀獸。"
 
-	para "Says he wants a"
-	line "#MON that can"
-	cont "SURF and dance."
+	para "他說想要一隻會"
+	line "衝浪又會跳舞的"
+	cont "寶可夢。"
 
-	para "Is he trying to"
-	line "make a synchro-"
-	cont "nized swimming"
-	cont "#MON?"
+	para "難道他想培養"
+	line "水上芭蕾寶可夢嗎？"
 	done
 
 DanceTheaterGrannyText:
-	text "The KIMONO GIRLS"
-	line "are so beautiful…"
+	text "舞妓們真的"
+	line "好漂亮啊……"
 
-	para "But they have to"
-	line "go through rigor-"
-	cont "ous training."
+	para "不過，她們可是"
+	line "經歷過非常嚴格的"
+	cont "訓練呢。"
 
-	para "And they have to"
-	line "learn to follow"
+	para "還要學會各種禮儀，"
+	line "才能登台表演。"
 
-	para "customs before ap-"
-	line "pearing in public."
-
-	para "But if you love"
-	line "something, any-"
-	cont "thing is possible."
+	para "只要真心熱愛，"
+	line "沒有什麼是辦不到"
+	cont "的喔。"
 	done
 
 DanceTheaterFancyPanelText:
-	text "It's a fancy panel"
-	line "that's decorated"
-	cont "with flowers."
+	text "這是一面用花朵"
+	line "裝飾得非常華麗的"
+	cont "屏風。"
 	done
 
 DanceTheater_MapEvents:

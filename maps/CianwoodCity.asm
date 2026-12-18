@@ -180,201 +180,180 @@ CianwoodCityEusineDepartMovement:
 	step_end
 
 ChucksWifeEasierToFlyText:
-	text "You crossed the"
-	line "sea to get here?"
+	text "你是渡海來到"
+	line "這裡的嗎？"
 
-	para "That must have"
-	line "been hard."
+	para "那一定很辛苦吧。"
 
-	para "It would be much"
-	line "easier if your"
+	para "如果寶可夢會"
+	line "「飛翔」的話，"
 
-	para "#MON knew how"
-	line "to FLY…"
+	para "移動就會輕鬆"
+	line "多了……"
 	done
 
 ChucksWifeBeatChuckText:
-	text "But you can't use"
-	line "FLY without this"
-	cont "city's GYM BADGE."
+	text "不過，沒有這座"
+	line "城市的道館徽章，"
+	cont "是不能用飛翔的。"
 
-	para "If you beat the"
-	line "GYM LEADER here,"
-	cont "come see me."
+	para "要是你打贏了這裡"
+	line "的道館館主，"
+	cont "再來找我吧。"
 
-	para "I'll have a nice"
-	line "gift for you."
+	para "我會送你一份"
+	line "好禮物喔。"
 	done
 
 ChucksWifeGiveHMText:
-	text "That's CIANWOOD's"
-	line "GYM BADGE!"
+	text "那是湛藍道館的"
+	line "徽章啊！"
 
-	para "Then you should"
-	line "take this HM."
+	para "那麼，這個秘傳"
+	line "學習器就給你吧。"
 	done
 
 ChucksWifeFlySpeechText:
-	text "Teach FLY to your"
-	line "#MON."
+	text "讓寶可夢學會"
+	line "「飛翔」吧。"
 
-	para "You will be able"
-	line "to FLY instantly"
-
-	para "to anywhere you "
-	line "have visited."
+	para "只要是去過的地方，"
+	line "都可以一瞬間飛"
+	cont "過去喔。"
 	done
 
 ChucksWifeChubbyText:
-	text "My husband lost to"
-	line "you, so he needs"
-	cont "to train harder."
+	text "我老公輸給你了，"
+	line "得更努力修行才行。"
 
-	para "That's good, since"
-	line "he was getting a"
-	cont "little chubby."
+	para "正好，他最近"
+	line "變得有點發福了呢。"
 	done
 
 CianwoodCityYoungsterText:
-	text "If you use FLY,"
-	line "you can get back"
-
-	para "to OLIVINE in-"
-	line "stantly."
+	text "只要用「飛翔」，"
+	line "馬上就能飛回"
+	cont "淺黃市喔。"
 	done
 
 CianwoodCityPokefanMText:
-	text "Boulders to the"
-	line "north of town can"
-	cont "be crushed."
+	text "鎮北邊的那些"
+	line "岩石是可以敲碎的。"
 
-	para "They may be hiding"
-	line "something."
+	para "裡面說不定藏著"
+	line "什麼東西喔。"
 
-	para "Your #MON could"
-	line "use ROCK SMASH to"
-	cont "break them."
+	para "可以讓寶可夢使用"
+	line "「碎岩」把岩石"
+	cont "打破。"
 	done
 
 CianwoodCityLassText:
-	text "CHUCK, the GYM"
-	line "LEADER, spars with"
-
-	para "his fighting #-"
-	line "MON."
+	text "道館館主阿四"
+	line "平常都跟格鬥屬性"
+	cont "的寶可夢對練。"
 	done
 
 CianwoodCityUnusedText:
-	text "There are several"
-	line "islands between"
-	cont "here and OLIVINE."
+	text "這裡和淺黃市之間"
+	line "有好幾座小島。"
 
-	para "A mythical sea"
-	line "creature supposed-"
-	cont "ly lives there."
+	para "聽說那裡住著"
+	line "傳說中的海獸呢。"
 	done
 
 EusineSuicuneText:
-	text "EUSINE: Yo,"
-	line "<PLAYER>."
+	text "米那君：呦，"
+	line "<PLAYER>。"
 
-	para "Wasn't that"
-	line "SUICUNE just now?"
+	para "剛才那是水君吧？"
 
-	para "I only caught a"
-	line "quick glimpse, but"
+	para "雖然只看到一瞬間，"
+	line "但我好像看見水君"
 
-	para "I thought I saw"
-	line "SUICUNE running on"
-	cont "the waves."
+	para "在海浪上奔跑的"
+	line "身影了。"
 
-	para "SUICUNE is beau-"
-	line "tiful and grand."
+	para "水君既美麗又高貴。"
 
-	para "And it races"
-	line "through towns and"
+	para "而且牠穿梭在城鎮"
+	line "與道路之間的速度"
 
-	para "roads at simply"
-	line "awesome speeds."
+	para "真是令人驚嘆……"
 
-	para "It's wonderful…"
+	para "太美妙了……"
 
-	para "I want to see"
-	line "SUICUNE up close…"
+	para "真想再近距離看看"
+	line "水君啊……"
 
-	para "I've decided."
+	para "我決定了。"
 
-	para "I'll battle you as"
-	line "a trainer to earn"
-	cont "SUICUNE's respect!"
+	para "我要以訓練家的"
+	line "身分向你挑戰，"
+	cont "贏得水君的認同！"
 
-	para "Come on, <PLAYER>."
-	line "Let's battle now!"
+	para "來吧，<PLAYER>。"
+	line "現在就來對戰吧！"
 	done
 
 EusineBeatenText:
-	text "I hate to admit"
-	line "it, but you win."
+	text "雖然很不甘心，"
+	line "但的確是你贏了。"
 	done
 
 EusineAfterText:
-	text "You're amazing,"
-	line "<PLAYER>!"
+	text "你真厲害，"
+	line "<PLAYER>！"
 
-	para "No wonder #MON"
-	line "gravitate to you."
+	para "難怪寶可夢都會"
+	line "被你吸引。"
 
-	para "I get it now."
+	para "我現在明白了。"
 
-	para "I'm going to keep"
-	line "searching for"
-	cont "SUICUNE."
+	para "我會繼續尋找"
+	line "水君的。"
 
-	para "I'm sure we'll see"
-	line "each other again."
+	para "我們一定還會"
+	line "再見面的。"
 
-	para "See you around!"
+	para "後會有期！"
 	done
 
 CianwoodCitySignText:
-	text "CIANWOOD CITY"
+	text "湛藍市"
 
-	para "A Port Surrounded"
-	line "by Rough Seas"
+	para "被洶湧海浪包圍的"
+	line "港口城市"
 	done
 
 CianwoodGymSignText:
-	text "CIANWOOD CITY"
-	line "#MON GYM"
+	text "湛藍市"
+	line "寶可夢道館"
 
-	para "LEADER: CHUCK"
+	para "館主：阿四"
 
-	para "His Roaring Fists"
-	line "Do the Talking"
+	para "用咆哮的鐵拳"
+	line "來說話的男人"
 	done
 
 CianwoodPharmacySignText:
-	text "500 Years of"
-	line "Tradition"
+	text "傳承五百年歷史"
 
-	para "CIANWOOD CITY"
-	line "PHARMACY"
+	para "湛藍市藥局"
 
-	para "We Await Your"
-	line "Medicinal Queries"
+	para "歡迎前來諮詢"
+	line "各種藥方問題"
 	done
 
 CianwoodPhotoStudioSignText:
-	text "CIANWOOD CITY"
-	line "PHOTO STUDIO"
+	text "湛藍市照相館"
 
-	para "Take a Snapshot as"
-	line "a Keepsake!"
+	para "拍張紀念照留念吧！"
 	done
 
 CianwoodPokeSeerSignText:
-	text "THE # SEER"
-	line "AHEAD"
+	text "前方就是"
+	line "寶可夢占卜屋"
 	done
 
 CianwoodCity_MapEvents:

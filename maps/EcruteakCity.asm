@@ -89,171 +89,147 @@ EcruteakCityHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_ECRUTEAK_CITY_HIDDEN_HYPER_POTION
 
 UnusedMissingDaughterText: ; unreferenced
-	text "Oh, no. Oh, no…"
+	text "怎麼辦、怎麼辦……"
 
-	para "My daughter is"
-	line "missing."
+	para "我女兒不見了。"
 
-	para "No… She couldn't"
-	line "have gone to the"
-	cont "BURNED TOWER."
+	para "不會吧……她應該"
+	line "沒有跑去燒焦塔吧？"
 
-	para "I told her not to"
-	line "go near it…"
+	para "我明明告誡過她"
+	line "不要靠近那裡……"
 
-	para "People seem to"
-	line "disappear there…"
+	para "聽說有人在那裡"
+	line "失蹤了啊……"
 
-	para "Oh, what should I"
-	line "do…?"
+	para "這可怎麼辦才好？"
 	done
 
 EcruteakCityGramps1Text:
-	text "ECRUTEAK used to"
-	line "have two towers:"
+	text "緣朱市從前有"
+	line "兩座高塔："
 
-	para "one each in the"
-	line "east and west."
+	para "東邊和西邊"
+	line "各有一座。"
 	done
 
 EcruteakCityGramps2Text:
-	text "Ah, child."
-	line "Have you learned"
+	text "啊，小朋友。"
+	line "你有學會像舞妓"
+	cont "那樣跳舞了嗎？"
 
-	para "to dance like the"
-	line "KIMONO GIRLS?"
+	para "聽說如果去她們的"
+	line "歌舞場，有個怪老頭"
 
-	para "If you go to their"
-	line "DANCE THEATER, an"
-
-	para "odd old man will"
-	line "give you something"
-	cont "nice, I hear."
+	para "會送你很不錯的"
+	line "東西喔。"
 	done
 
 EcruteakCityLass1Text:
-	text "I'm going to prac-"
-	line "tice at the DANCE"
-
-	para "THEATER. Care to"
-	line "join me?"
+	text "我正要去歌舞場"
+	line "練習呢。要不要"
+	cont "一起來？"
 	done
 
 EcruteakCityLass2Text:
-	text "The tower that"
-	line "used to be here…"
+	text "以前在這裡的"
+	line "那座塔啊……"
 
-	para "My grandma told me"
-	line "it used to be much"
-	cont "taller."
+	para "我奶奶說它以前"
+	line "比現在還要高很多。"
 	done
 
 EcruteakCityLass2Text_ReleasedBeasts:
-	text "Three big #MON"
-	line "ran off in differ-"
-	cont "ent directions."
-	cont "What were they?"
+	text "有三隻巨大的"
+	line "寶可夢分別朝不同"
+	cont "方向跑走了。"
+
+	para "牠們到底是什麼呢？"
 	done
 
 EcruteakCityFisherText:
-	text "I heard a rumor"
-	line "about OLIVINE"
-	cont "LIGHTHOUSE."
+	text "我聽說了關於"
+	line "淺黃燈塔的傳聞。"
 
-	para "The #MON that"
-	line "serves as the"
-
-	para "beacon fell ill."
-	line "Sounds like they"
-	cont "are in trouble."
+	para "負責照明的那隻"
+	line "寶可夢好像生病了，"
+	cont "聽起來情況不妙呢。"
 	done
 
 EcruteakCityFisherText_JasmineReturned:
-	text "The #MON at"
-	line "OLIVINE LIGHTHOUSE"
-	cont "has been cured."
+	text "淺黃燈塔的寶可夢"
+	line "已經康復了。"
 
-	para "Boats can safely"
-	line "sail out to sea at"
-	cont "night again."
+	para "船隻又可以安心地"
+	line "在夜晚出海囉。"
 	done
 
 EcruteakCityYoungsterText:
-	text "I hear #MON are"
-	line "rampaging at the"
+	text "聽說憤怒之湖有"
+	line "寶可夢在大鬧。"
 
-	para "LAKE OF RAGE. I'd"
-	line "like to see that."
+	para "真想去親眼看看呢。"
 	done
 
 EcruteakCityGramps3Text:
-	text "In the distant"
-	line "past…"
+	text "在遙遠的過去……"
 
-	para "This tower burned"
-	line "in a fire. Three"
+	para "這座塔遭遇了一場"
+	line "大火，有三隻無名的"
 
-	para "nameless #MON"
-	line "perished in it."
+	para "寶可夢不幸喪生。"
 
-	para "A rainbow-colored"
-	line "#MON descended"
+	para "後來，一隻彩虹色"
+	line "的寶可夢從天而降，"
 
-	para "from the sky and"
-	line "resurrected them…"
+	para "讓牠們復活了……"
 
-	para "It's a legend that"
-	line "has been passed"
+	para "這是緣朱道館歷代"
+	line "館主流傳下來的"
+	cont "傳說。"
 
-	para "down by ECRUTEAK"
-	line "GYM LEADERS."
+	para "我嗎？"
 
-	para "Me?"
-
-	para "I was a trainer"
-	line "way back when."
-	cont "Hohoho!"
+	para "我以前也是個"
+	line "訓練家喔。呵呵呵！"
 	done
 
 EcruteakCitySignText:
-	text "ECRUTEAK CITY"
-	line "A Historical City"
+	text "緣朱市"
+	line "歷史悠久的古都"
 
-	para "Where the Past"
-	line "Meets the Present"
+	para "過去與現在交會"
+	line "之城"
 	done
 
 TinTowerSignText:
-	text "TIN TOWER"
+	text "鈴鐺塔"
 
-	para "A legendary #-"
-	line "MON is said to"
-	cont "roost here."
+	para "據說有傳說中的"
+	line "寶可夢棲息於此。"
 	done
 
 EcruteakGymSignText:
-	text "ECRUTEAK CITY"
-	line "#MON GYM"
-	cont "LEADER: MORTY"
+	text "緣朱市"
+	line "寶可夢道館"
+	cont "館主：松葉"
 
-	para "The Mystic Seer of"
-	line "the Future"
+	para "能看見未來的"
+	line "千里眼修行者"
 	done
 
 EcruteakDanceTheaterSignText:
-	text "ECRUTEAK DANCE"
-	line "THEATER"
+	text "緣朱歌舞場"
 	done
 
 BurnedTowerSignText:
-	text "BURNED TOWER"
+	text "燒焦塔"
 
-	para "It was destroyed"
-	line "by a mysterious"
-	cont "fire."
+	para "因為一場神秘的"
+	line "大火而燒毀。"
 
-	para "Please stay away,"
-	line "as it is unsafe."
+	para "內部相當危險，"
+	line "請勿隨意靠近。"
 	done
 
 EcruteakCity_MapEvents:

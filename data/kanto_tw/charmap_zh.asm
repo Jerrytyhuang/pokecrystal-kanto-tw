@@ -2533,3 +2533,15 @@
 	charmap "賜", $0a, $f5
 	charmap "赴", $0a, $f6
 	charmap "輊", $0a, $f7
+	charmap "串", $0a, $f8
+	charmap "卜", $0a, $f9
+	charmap "占", $0a, $fa
+	charmap "堡", $0a, $fb
+	charmap "敲", $0a, $fc
+	charmap "洶", $0a, $fd
+	charmap "湧", $0a, $fe
+	charmap "詢", $0a, $ff
+	charmap "誡", $0b, $01
+	charmap "諮", $0b, $02
+	charmap "鄰", $0b, $03
+	charmap "驕", $0b, $04
