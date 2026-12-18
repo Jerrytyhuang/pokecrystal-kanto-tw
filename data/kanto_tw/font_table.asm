@@ -42,3 +42,5 @@ TWFontChunks::
 	dw TWFont19
 	db BANK(TWFont20)
 	dw TWFont20
+	db BANK(TWFont21)
+	dw TWFont21

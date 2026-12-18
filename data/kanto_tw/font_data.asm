@@ -82,3 +82,7 @@ TWFont19::
 SECTION "Kanto TW Font 20", ROMX
 TWFont20::
 	INCBIN "gfx/kanto_tw/font_12x12_20.bin"
+
+SECTION "Kanto TW Font 21", ROMX
+TWFont21::
+	INCBIN "gfx/kanto_tw/font_12x12_21.bin"

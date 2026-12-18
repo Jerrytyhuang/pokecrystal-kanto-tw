@@ -143,171 +143,151 @@ BlackthornCityMartSign:
 	jumpstd MartSignScript
 
 Text_ClairIsOut:
-	text "I am sorry."
+	text "非常抱歉。"
 
-	para "CLAIR, our GYM"
-	line "LEADER, entered"
+	para "我們道館館主小椿"
+	line "進到道館後面的"
+	cont "龍穴裡去了。"
 
-	para "the DRAGON'S DEN"
-	line "behind the GYM."
-
-	para "I have no idea"
-	line "when our LEADER"
-	cont "will return."
+	para "我也說不準館主"
+	line "什麼時候會回來。"
 	done
 
 Text_ClairIsIn:
-	text "CLAIR, our GYM"
-	line "LEADER, is waiting"
-	cont "for you."
+	text "道館館主小椿"
+	line "正在等你呢。"
 
-	para "However, it would"
-	line "be impossible for"
-
-	para "a run-of-the-mill"
-	line "trainer to win."
+	para "不過，普通的訓練家"
+	line "是不可能贏過她的。"
 	done
 
 Text_ClairIsBeaten:
-	text "You defeated"
-	line "CLAIR?"
+	text "你打敗小椿了？"
 
-	para "That's amazing!"
+	para "真是太厲害了！"
 
-	para "I've never heard"
-	line "of her losing to"
-
-	para "anyone other than"
-	line "LANCE."
+	para "除了阿渡以外，"
+	line "我從沒聽過她"
+	cont "輸給任何人。"
 	done
 
 BlackthornGrampsRefusesEntryText:
-	text "No. Only chosen"
-	line "trainers may train"
-
-	para "here."
-	line "Please leave."
+	text "不行。只有被選中的"
+	line "訓練家才能在這裡"
+	cont "修行。請回吧。"
 	done
 
 BlackthornGrampsGrantsEntryText:
-	text "If CLAIR allows"
-	line "it, her grand-"
-	cont "father--our MASTER"
-	cont "--will also."
+	text "既然小椿同意了，"
+	line "她的祖父——"
+	cont "也就是我們的長老，"
+	cont "也會同意的。"
 
-	para "You may enter."
+	para "你可以進去了。"
 	done
 
 BlackBeltText_WeirdRadio:
-	text "My radio's busted?"
-	line "Lately, I only get"
-	cont "this weird signal."
+	text "收音機壞掉了嗎？"
+	line "最近只收得到"
+	cont "這種奇怪的訊號。"
 	done
 
 BlackBeltText_VoicesInMyHead:
-	text "Arooo! Voices in"
-	line "my head!"
+	text "嗚喔喔！腦海裡"
+	line "有奇怪的聲音！"
 
-	para "Huh? I'm listening"
-	line "to my radio!"
+	para "咦？我在聽"
+	line "收音機啦！"
 	done
 
 BlackthornCooltrainerF1Text:
-	text "Are you going to"
-	line "make your #MON"
-	cont "forget some moves?"
+	text "你也要讓寶可夢"
+	line "忘記招式嗎？"
 	done
 
 BlackthornYoungsterText:
-	text "Dragon masters all"
-	line "come from the city"
-	cont "of BLACKTHORN."
+	text "御龍高手全都是"
+	line "從煙墨市出身的。"
 	done
 
 MeetSantosText:
-	text "SANTOS: …"
+	text "薩托斯：……"
 
-	para "It's Saturday…"
+	para "今天是星期六……"
 
-	para "I'm SANTOS of"
-	line "Saturday…"
+	para "我是星期六的"
+	line "薩托斯……"
 	done
 
 SantosGivesGiftText:
-	text "You can have this…"
+	text "這個給你吧……"
 	done
 
 SantosGaveGiftText:
-	text "SANTOS: …"
+	text "薩托斯：……"
 
-	para "SPELL TAG…"
+	para "詛咒之符……"
 
-	para "Ghost-type moves"
-	line "get stronger…"
+	para "幽靈屬性的招式"
+	line "威力會變強……"
 
-	para "It will frighten"
-	line "you…"
+	para "會讓人覺得"
+	line "毛骨悚然……"
 	done
 
 SantosSaturdayText:
-	text "SANTOS: …"
+	text "薩托斯：……"
 
-	para "See you again on"
-	line "another Saturday…"
+	para "等下個星期六"
+	line "再見吧……"
 
-	para "I won't have any"
-	line "more gifts…"
+	para "我不會再送你"
+	line "別的禮物了……"
 	done
 
 SantosNotSaturdayText:
-	text "SANTOS: Today's"
-	line "not Saturday…"
+	text "薩托斯：今天"
+	line "不是星期六……"
 	done
 
 BlackthornCooltrainerF2Text:
-	text "Wow, you came"
-	line "through the ICE"
-	cont "PATH?"
+	text "哇，你是從"
+	line "冰之路過來的嗎？"
 
-	para "You must be a real"
-	line "hotshot trainer!"
+	para "你一定是位很厲害的"
+	line "訓練家呢！"
 	done
 
 BlackthornCitySignText:
-	text "BLACKTHORN CITY"
+	text "煙墨市"
 
-	para "A Quiet Mountain"
-	line "Retreat"
+	para "寧靜的山間隱居地"
 	done
 
 BlackthornGymSignText:
-	text "BLACKTHORN CITY"
-	line "#MON GYM"
-	cont "LEADER: CLAIR"
+	text "煙墨市寶可夢道館"
+	line "館主：小椿"
 
-	para "The Blessed User"
-	line "of Dragon #MON"
+	para "受眷顧的龍屬性"
+	line "寶可夢使者"
 	done
 
 MoveDeletersHouseSignText:
-	text "MOVE DELETER'S"
-	line "HOUSE"
+	text "招式遺忘師的家"
 	done
 
 DragonDensSignText:
-	text "DRAGON'S DEN"
-	line "AHEAD"
+	text "前方是龍穴"
 	done
 
 BlackthornCityTrainerTipsText:
-	text "TRAINER TIPS"
+	text "訓練家小提示"
 
-	para "A #MON holding"
-	line "a MIRACLEBERRY"
+	para "讓寶可夢攜帶"
+	line "奇蹟果的話，"
 
-	para "will cure itself"
-	line "of any status"
-	cont "problem."
+	para "牠會自己治好"
+	line "所有異常狀態喔。"
 	done
 
 BlackthornCity_MapEvents:

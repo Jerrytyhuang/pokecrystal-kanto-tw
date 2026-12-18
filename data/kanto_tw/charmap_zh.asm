@@ -2545,3 +2545,11 @@
 	charmap "諮", $0b, $02
 	charmap "鄰", $0b, $03
 	charmap "驕", $0b, $04
+	charmap "例", $0b, $05
+	charmap "御", $0b, $06
+	charmap "眷", $0b, $07
+	charmap "祀", $0b, $08
+	charmap "籍", $0b, $09
+	charmap "薩", $0b, $0a
+	charmap "諦", $0b, $0b
+	charmap "賠", $0b, $0c
