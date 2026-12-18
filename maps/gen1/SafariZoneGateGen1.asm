@@ -8,7 +8,7 @@ SafariZoneGateGen1_MapScripts:
 	def_callbacks
 
 
-; Round 1: the Safari Game is a ¥500 entry; inside, battles are normal wild battles with the
+; Round 1: the Safari Game is a ¥5000 entry; inside, battles are normal wild battles with the
 ; player's own balls (Crystal has no Safari battle mode). No step limit.
 SafariGateG1SafariZoneWorker1Script:
 	faceplayer
@@ -19,9 +19,9 @@ SafariGateG1SafariZoneWorker1Script:
 	special PlaceMoneyTopRight
 	yesorno
 	iffalse .no
-	checkmoney YOUR_MONEY, 500
+	checkmoney YOUR_MONEY, 5000
 	ifequal HAVE_LESS, .poor
-	takemoney YOUR_MONEY, 500
+	takemoney YOUR_MONEY, 5000
 	special PlaceMoneyTopRight
 	playsound SFX_TRANSACTION
 	writetext SafariGateG1GoodLuckText
@@ -77,9 +77,9 @@ SafariGateG1WelcomeText:
 	done
 
 SafariGateG1JoinText:
-	text "只要¥500，"
-	line "園內的寶可夢"
-	cont "隨你抓！"
+	text "花費¥5000，"
+	line "無限步數且可用"
+	cont "自己的精靈球抓！"
 	para "要參加嗎？"
 	done
 

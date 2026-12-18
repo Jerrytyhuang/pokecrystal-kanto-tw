@@ -178,210 +178,171 @@ EcruteakGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "Good of you to"
-	line "have come."
+	text "歡迎你來到這裡。"
 
-	para "Here in ECRUTEAK,"
-	line "#MON have been"
-	cont "revered."
+	para "在圓朱市，人們一直"
+	line "都非常敬重寶可夢。"
 
-	para "It's said that a"
-	line "rainbow-colored"
+	para "據說有一隻虹色"
+	line "寶可夢會降臨在"
+	cont "真正強大的訓練家"
+	cont "面前。"
 
-	para "#MON will come"
-	line "down to appear"
+	para "我相信這個傳說，"
+	line "所以一直以來都在"
+	cont "這裡默默修行。"
 
-	para "before a truly"
-	line "powerful trainer."
+	para "因此我現在能看見"
+	line "別人看不到的東西。"
 
-	para "I believed that"
-	line "tale, so I have"
+	para "再差一點…"
 
-	para "secretly trained"
-	line "here all my life."
+	para "只要再強一點，"
+	line "我就能看見自己遇見"
+	cont "虹色寶可夢的未來。"
 
-	para "As a result, I can"
-	line "now see what"
-	cont "others cannot."
-
-	para "Just a bit more…"
-
-	para "With a little"
-	line "more, I could see"
-
-	para "a future in which"
-	line "I meet the #MON"
-	cont "of rainbow colors."
-
-	para "You're going to"
-	line "help me reach that"
-	cont "level!"
+	para "你就要幫我到達"
+	line "那個境界！"
 	done
 
 MortyWinLossText:
-	text "I'm not good"
-	line "enough yet…"
+	text "我還不夠強啊…"
 
-	para "All right. This"
-	line "BADGE is yours."
+	para "好吧，這枚徽章"
+	line "就交給你了。"
 	done
 
 Text_ReceivedFogBadge:
-	text "<PLAYER> received"
-	line "FOGBADGE."
+	text "<PLAYER>獲得了"
+	line "魅影徽章！"
 	done
 
 MortyText_FogBadgeSpeech:
-	text "By having FOG-"
-	line "BADGE, #MON up"
+	text "有了魅影徽章，"
+	line "等級５０以下的"
+	cont "寶可夢都會聽話。"
 
-	para "to L50 will obey"
-	line "you."
+	para "而且會衝浪的寶可夢"
+	line "隨時都能在場外"
+	cont "使用這個招式了。"
 
-	para "Also, #MON that"
-	line "know SURF will be"
-
-	para "able to use that"
-	line "move anytime."
-
-	para "I want you to have"
-	line "this too."
+	para "這個也送給你。"
 	done
 
 MortyText_ShadowBallSpeech:
-	text "It's SHADOW BALL."
-	line "It causes damage"
+	text "這是暗影球。"
+	line "能造成傷害，還有"
+	cont "機率降低對方特防。"
 
-	para "and may reduce"
-	line "SPCL.DEF."
-
-	para "Use it if it"
-	line "appeals to you."
+	para "喜歡的話就用吧。"
 	done
 
 MortyFightDoneText:
-	text "I see…"
+	text "原來如此…"
 
-	para "Your journey has"
-	line "taken you to far-"
-	cont "away places."
+	para "你的旅程已經去過"
+	line "許多遙遠的地方。"
 
-	para "And you have wit-"
-	line "nessed much more"
-	cont "than I."
+	para "見識到的事物也比"
+	line "我還要多得多。"
 
-	para "I envy you for"
-	line "that…"
+	para "我真的很羨慕你呢…"
 	done
 
 SageJeffreySeenText:
-	text "I spent the spring"
-	line "with my #MON."
+	text "我與寶可夢一起"
+	line "度過了春天。"
 
-	para "Then summer, fall"
-	line "and winter…"
+	para "然後是夏天、秋天"
+	line "和冬天…"
 
-	para "Then spring came"
-	line "again. We have"
-
-	para "lived together"
-	line "for a long time."
+	para "轉眼又到了春天。"
+	line "我們已經一起生活"
+	cont "很久很久了。"
 	done
 
 SageJeffreyBeatenText:
-	text "Wins and losses, I"
-	line "experienced both."
+	text "勝敗我都體驗過了。"
 	done
 
 SageJeffreyAfterBattleText:
-	text "Where did #MON"
-	line "come from?"
+	text "寶可夢究竟是從"
+	line "哪裡來的呢？"
 	done
 
 SagePingSeenText:
-	text "Can you inflict"
-	line "any damage on our"
-	cont "#MON?"
+	text "你能傷到我們的"
+	line "寶可夢嗎？"
 	done
 
 SagePingBeatenText:
-	text "Ah! Well done!"
+	text "啊！做得很好！"
 	done
 
 SagePingAfterBattleText:
-	text "We use only ghost-"
-	line "type #MON."
+	text "我們只使用幽靈屬性"
+	line "的寶可夢。"
 
-	para "No normal-type"
-	line "attack can harm"
-	cont "them!"
+	para "一般屬性的攻擊"
+	line "是打不到牠們的！"
 	done
 
 MediumMarthaSeenText:
-	text "I shall win!"
+	text "我一定會贏！"
 	done
 
 MediumMarthaBeatenText:
-	text "I, I, I lost!"
+	text "我、我、我輸了！"
 	done
 
 MediumMarthaAfterBattleText:
-	text "The one who wants"
-	line "to win most--will!"
+	text "最渴望勝利的人"
+	line "就會獲得勝利！"
 	done
 
 MediumGraceSeenText:
-	text "Stumped by our in-"
-	line "visible floor?"
+	text "被我們看不見的地板"
+	line "難住了嗎？"
 
-	para "Defeat me if you"
-	line "want a hint!"
+	para "想要提示的話，"
+	line "就先打贏我吧！"
 	done
 
 MediumGraceBeatenText:
-	text "Wha-what?"
+	text "什、什麼？"
 	done
 
 MediumGraceAfterBattleText:
-	text "Fine. I shall tell"
-	line "you the secret of"
+	text "好吧，我告訴你"
+	line "隱形地板的秘密。"
 
-	para "the invisible"
-	line "floor."
-
-	para "The path is right"
-	line "before our eyes!"
+	para "路就在眼前喔！"
 	done
 
 EcruteakGymGuideText:
-	text "The trainers here"
-	line "have secret mo-"
-	cont "tives."
+	text "這裡的訓練家都"
+	line "藏著一些秘密。"
 
-	para "If you win, they"
-	line "may tell you some"
-
-	para "deep secrets about"
-	line "ECRUTEAK."
+	para "贏了的話，他們或許"
+	line "會告訴你關於圓朱市"
+	cont "的秘密喔。"
 	done
 
 EcruteakGymGuideWinText:
-	text "Whew, <PLAYER>."
-	line "You did great!"
+	text "呼，<PLAYER>。"
+	line "你做得太棒了！"
 
-	para "I was cowering in"
-	line "the corner out of"
-	cont "pure terror!"
+	para "我剛才嚇得躲在"
+	line "角落發抖呢！"
 	done
 
 EcruteakGymClosedText:
-	text "MORTY, the GYM"
-	line "LEADER, is absent."
+	text "道館館主松葉"
+	line "現在不在這裡。"
 
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "抱歉，請先回去吧。"
 
-	para "Hohohoho."
+	para "呵呵呵呵。"
 	done
 
 EcruteakGym_MapEvents:

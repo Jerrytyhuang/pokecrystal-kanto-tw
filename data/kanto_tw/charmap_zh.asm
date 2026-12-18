@@ -2516,3 +2516,20 @@
 	charmap "譽", $0a, $e4
 	charmap "跤", $0a, $e5
 	charmap "阱", $0a, $e6
+	charmap "丫", $0a, $e7
+	charmap "剔", $0a, $e8
+	charmap "召", $0a, $e9
+	charmap "喏", $0a, $ea
+	charmap "嘆", $0a, $eb
+	charmap "嘉", $0a, $ec
+	charmap "惘", $0a, $ed
+	charmap "昇", $0a, $ee
+	charmap "椿", $0a, $ef
+	charmap "煉", $0a, $f0
+	charmap "甦", $0a, $f1
+	charmap "脈", $0a, $f2
+	charmap "葬", $0a, $f3
+	charmap "蛤", $0a, $f4
+	charmap "賜", $0a, $f5
+	charmap "赴", $0a, $f6
+	charmap "輊", $0a, $f7
