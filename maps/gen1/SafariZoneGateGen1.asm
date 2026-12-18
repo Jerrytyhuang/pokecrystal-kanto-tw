@@ -8,8 +8,10 @@ SafariZoneGateGen1_MapScripts:
 	def_callbacks
 
 
-; Round 1: the Safari Game is a ¥5000 entry; inside, battles are normal wild battles with the
-; player's own balls (Crystal has no Safari battle mode). No step limit.
+; Round 1: two-tier Safari Zone entry:
+;   ¥500 normal: 500-step limit (wSafariTimeRemaining = 500).
+;   ¥5000 VIP: unlimited steps (wSafariTimeRemaining = 0).
+; Inside, battles are normal wild battles with the player's own balls (Crystal has no Safari battle mode).
 SafariGateG1SafariZoneWorker1Script:
 	faceplayer
 	opentext
@@ -17,14 +19,32 @@ SafariGateG1SafariZoneWorker1Script:
 	promptbutton
 	writetext SafariGateG1JoinText
 	special PlaceMoneyTopRight
-	yesorno
-	iffalse .no
+	loadmenu SafariGateG1MenuHeader
+	verticalmenu
+	closewindow
+	ifequal 1, .normal
+	ifequal 2, .vip
+	sjump .no
+.normal
+	checkmoney YOUR_MONEY, 500
+	ifequal HAVE_LESS, .poor
+	takemoney YOUR_MONEY, 500
+	special PlaceMoneyTopRight
+	playsound SFX_TRANSACTION
+	callasm SetSafariNormalSteps
+	writetext SafariGateG1NormalOkText
+	waitbutton
+	closetext
+	setevent EVENT_SAFARI_PAID_G1
+	end
+.vip
 	checkmoney YOUR_MONEY, 5000
 	ifequal HAVE_LESS, .poor
 	takemoney YOUR_MONEY, 5000
 	special PlaceMoneyTopRight
 	playsound SFX_TRANSACTION
-	writetext SafariGateG1GoodLuckText
+	callasm ClearSafariSteps
+	writetext SafariGateG1VipOkText
 	waitbutton
 	closetext
 	setevent EVENT_SAFARI_PAID_G1
@@ -40,6 +60,19 @@ SafariGateG1SafariZoneWorker1Script:
 	closetext
 	end
 
+SafariGateG1MenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 7, 4, SCREEN_WIDTH - 1, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 3 ; items
+	db "正常 ¥500@"
+	db "VIP ¥5000@"
+	db "不參加@"
+
 SafariGateG1BlockScript:
 	checkevent EVENT_SAFARI_PAID_G1
 	iftrue .ok
@@ -53,6 +86,7 @@ SafariGateG1BlockScript:
 
 SafariGateG1ExitScript:
 	clearevent EVENT_SAFARI_PAID_G1
+	callasm ClearSafariSteps
 	end
 
 SafariGateG1BackMovement:
@@ -67,8 +101,9 @@ SafariGateG1SafariZoneWorker2ScriptText:
 	line "４個區域。"
 	para "每個區域的"
 	line "寶可夢都不一樣。"
-	para "在裡面盡情地"
-	line "抓寶可夢吧！"
+	para "一般入場¥500"
+	line "限500步；VIP"
+	cont "¥5000無限步數！"
 	done
 
 SafariGateG1WelcomeText:
@@ -77,14 +112,22 @@ SafariGateG1WelcomeText:
 	done
 
 SafariGateG1JoinText:
-	text "花費¥5000，"
-	line "無限步數且可用"
-	cont "自己的精靈球抓！"
-	para "要參加嗎？"
+	text "正常¥500限500步"
+	line "，"
+	cont "VIP¥5000無限步數"
+	cont "且可用自己精靈球！"
+	para "要選哪一種？"
 	done
 
-SafariGateG1GoodLuckText:
+SafariGateG1NormalOkText:
 	text "祝你好運！"
+	line "限時500步喔！"
+	done
+
+SafariGateG1VipOkText:
+	text "感謝購買VIP！"
+	line "無限步數，請盡情"
+	cont "抓寶可夢吧！"
 	done
 
 SafariGateG1NoMoneyText:

@@ -8,3 +8,33 @@ RepelWoreOffScript::
 .RepelWoreOffText:
 	text_far _RepelWoreOffText
 	text_end
+
+SetSafariNormalSteps::
+	ld hl, wSafariTimeRemaining
+	ld a, LOW(500)
+	ld [hli], a
+	ld [hl], HIGH(500)
+	ret
+
+ClearSafariSteps::
+	xor a
+	ld hl, wSafariTimeRemaining
+	ld [hli], a
+	ld [hl], a
+	ret
+
+SafariTimeUpScript::
+	playsound SFX_ELEVATOR_END
+	opentext
+	writetext .TimeUpText
+	waitbutton
+	closetext
+	clearevent EVENT_SAFARI_PAID_G1
+	warp SAFARI_ZONE_GATE_G1, 3, 4
+	end
+
+.TimeUpText:
+	text "時間到了！"
+	line "狩獵時間結束，"
+	cont "請回到櫃台！"
+	done

@@ -7,8 +7,10 @@ SafariZoneGateGen1_MapScripts:
 	def_callbacks
 
 
-; Round 1: the Safari Game is a ¥5000 entry; inside, battles are normal wild battles with the
-; player's own balls (Crystal has no Safari battle mode). No step limit.
+; Round 1: two-tier Safari Zone entry:
+;   ¥500 normal: 500-step limit (wSafariTimeRemaining = 500).
+;   ¥5000 VIP: unlimited steps (wSafariTimeRemaining = 0).
+; Inside, battles are normal wild battles with the player's own balls (Crystal has no Safari battle mode).
 SafariGateG1SafariZoneWorker1Script:
 	faceplayer
 	opentext
@@ -16,14 +18,32 @@ SafariGateG1SafariZoneWorker1Script:
 	promptbutton
 	writetext SafariGateG1JoinText
 	special PlaceMoneyTopRight
-	yesorno
-	iffalse .no
+	loadmenu SafariGateG1MenuHeader
+	verticalmenu
+	closewindow
+	ifequal 1, .normal
+	ifequal 2, .vip
+	sjump .no
+.normal
+	checkmoney YOUR_MONEY, 500
+	ifequal HAVE_LESS, .poor
+	takemoney YOUR_MONEY, 500
+	special PlaceMoneyTopRight
+	playsound SFX_TRANSACTION
+	callasm SetSafariNormalSteps
+	writetext SafariGateG1NormalOkText
+	waitbutton
+	closetext
+	setevent EVENT_SAFARI_PAID_G1
+	end
+.vip
 	checkmoney YOUR_MONEY, 5000
 	ifequal HAVE_LESS, .poor
 	takemoney YOUR_MONEY, 5000
 	special PlaceMoneyTopRight
 	playsound SFX_TRANSACTION
-	writetext SafariGateG1GoodLuckText
+	callasm ClearSafariSteps
+	writetext SafariGateG1VipOkText
 	waitbutton
 	closetext
 	setevent EVENT_SAFARI_PAID_G1
@@ -39,6 +59,19 @@ SafariGateG1SafariZoneWorker1Script:
 	closetext
 	end
 
+SafariGateG1MenuHeader:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 7, 4, SCREEN_WIDTH - 1, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 3 ; items
+	db "正常 ¥500@"
+	db "VIP ¥5000@"
+	db "不參加@"
+
 SafariGateG1BlockScript:
 	checkevent EVENT_SAFARI_PAID_G1
 	iftrue .ok
@@ -52,16 +85,18 @@ SafariGateG1BlockScript:
 
 SafariGateG1ExitScript:
 	clearevent EVENT_SAFARI_PAID_G1
+	callasm ClearSafariSteps
 	end
 
 SafariGateG1BackMovement:
 	step DOWN
 	step_end
 
-NPC SafariGateG1SafariZoneWorker2Script: 狩獵地帶裡有/４個區域。|每個區域的/寶可夢都不一樣。|在裡面盡情地/抓寶可夢吧！
+NPC SafariGateG1SafariZoneWorker2Script: 狩獵地帶裡有/４個區域。|每個區域的/寶可夢都不一樣。|一般入場¥500/限500步；VIP/¥5000無限步數！
 T SafariGateG1WelcomeText: 歡迎來到/狩獵地帶！
-T SafariGateG1JoinText: 花費¥5000，/無限步數且可用/自己的精靈球抓！|要參加嗎？
-T SafariGateG1GoodLuckText: 祝你好運！
+T SafariGateG1JoinText: 正常¥500限500步，/VIP¥5000無限步數/且可用自己精靈球！|要選哪一種？
+T SafariGateG1NormalOkText: 祝你好運！/限時500步喔！
+T SafariGateG1VipOkText: 感謝購買VIP！/無限步數，請盡情/抓寶可夢吧！
 T SafariGateG1NoMoneyText: 哎呀！/錢不夠喔！
 T SafariGateG1ComeAgainText: 好的！/歡迎再來！
 T SafariGateG1StopText: 請先到櫃台/付入場費喔！

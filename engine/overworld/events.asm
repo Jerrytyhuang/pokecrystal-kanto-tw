@@ -877,6 +877,10 @@ CountStep:
 	call DoRepelStep
 	jr c, .doscript
 
+	; If normal Safari Zone step limit hit 0, kick player back to gate.
+	call DoSafariStep
+	jr c, .doscript
+
 	; Count the step for poison and total steps
 	ld hl, wPoisonStepCount
 	inc [hl]
@@ -945,6 +949,39 @@ DoRepelStep:
 
 	ld a, BANK(RepelWoreOffScript)
 	ld hl, RepelWoreOffScript
+	call CallScript
+	scf
+	ret
+
+DoSafariStep:
+	ld hl, wSafariTimeRemaining
+	ld a, [hli]
+	or [hl]
+	ret z ; 0 = inactive or VIP unlimited steps
+
+	ld a, [wMapGroup]
+	cp GROUP_SAFARI_ZONE_CENTER_G1
+	ret nz
+	ld a, [wMapNumber]
+	cp MAP_SAFARI_ZONE_CENTER_G1
+	ret c
+	cp MAP_SAFARI_ZONE_SECRET_HOUSE_G1 + 1
+	ret nc
+
+	ld hl, wSafariTimeRemaining
+	ld a, [hli]
+	ld e, a
+	ld d, [hl]
+	dec de
+	ld hl, wSafariTimeRemaining
+	ld a, e
+	ld [hli], a
+	ld [hl], d
+	or d
+	ret nz
+
+	ld a, BANK(SafariTimeUpScript)
+	ld hl, SafariTimeUpScript
 	call CallScript
 	scf
 	ret
