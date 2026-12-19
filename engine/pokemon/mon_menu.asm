@@ -9,13 +9,19 @@ HasNoItems:
 	and a
 	ret nz
 	ld hl, wTMsHMs
-	ld b, NUM_TMS + NUM_HMS
+	ld b, NUM_TMS + NUM_HMS - 1
 .loop
 	ld a, [hli]
 	and a
 	jr nz, .done
 	dec b
 	jr nz, .loop
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	jr nz, .done
 	scf
 	ret
 .done

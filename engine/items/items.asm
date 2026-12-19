@@ -402,6 +402,9 @@ CheckKeyItems:
 	ret
 
 ReceiveTMHM:
+	ld a, c
+	cp NUM_TMS + NUM_HMS
+	jr z, .hm08_receive
 	dec c
 	ld b, 0
 	ld hl, wTMsHMs
@@ -414,11 +417,21 @@ ReceiveTMHM:
 	scf
 	ret
 
+.hm08_receive
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, SET_FLAG
+	call EventFlagAction
+	scf
+	ret
+
 .toomany
 	and a
 	ret
 
 TossTMHM:
+	ld a, c
+	cp NUM_TMS + NUM_HMS
+	jr z, .hm08_toss
 	dec c
 	ld b, 0
 	ld hl, wTMsHMs
@@ -441,16 +454,38 @@ TossTMHM:
 	scf
 	ret
 
+.hm08_toss
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, RESET_FLAG
+	call EventFlagAction
+	xor a
+	ld [wItemQuantity], a
+	scf
+	ret
+
 .nope
 	and a
 	ret
 
 CheckTMHM:
+	ld a, c
+	cp NUM_TMS + NUM_HMS
+	jr z, .hm08_check
 	dec c
 	ld b, $0
 	ld hl, wTMsHMs
 	add hl, bc
 	ld a, [hl]
+	and a
+	ret z
+	scf
+	ret
+
+.hm08_check
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
 	and a
 	ret z
 	scf

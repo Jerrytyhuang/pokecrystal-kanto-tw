@@ -3213,7 +3213,9 @@ wBadges::
 wJohtoBadges:: flag_array NUM_JOHTO_BADGES
 wKantoBadges:: flag_array NUM_KANTO_BADGES
 
-wTMsHMs:: ds NUM_TMS + NUM_HMS
+; Keep vanilla 57-byte size so sGameData/sChecksum offsets stay PKHeX-compatible.
+; HM08 (Rock Smash) ownership is stored in EVENT_HAS_HM08_ROCK_SMASH.
+wTMsHMs:: ds NUM_TMS + NUM_HMS - 1
 
 wNumItems:: db
 wItems:: ds MAX_ITEMS * 2 + 1

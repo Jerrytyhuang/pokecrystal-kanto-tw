@@ -10,11 +10,23 @@ TMHMPocket:
 	ld a, [wCurItem]
 	dec a
 	ld [wCurItemQuantity], a
+	cp NUM_TMS + NUM_HMS - 1
+	jr z, .hm08_qty
 	ld hl, wTMsHMs
 	ld c, a
 	ld b, 0
 	add hl, bc
 	ld a, [hl]
+	jr .got_qty
+.hm08_qty
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	jr z, .got_qty
+	ld a, 1
+.got_qty
 	ld [wItemQuantity], a
 	call .ConvertItemToTMHMNumber
 	scf
@@ -276,7 +288,7 @@ TMHM_CheckHoveringOverCancel:
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
 	jr nc, .okay
-	ld a, [hli]
+	call TMHM_ReadAtC
 	and a
 	jr z, .loop
 	dec b
@@ -319,7 +331,7 @@ TMHM_ScrollPocket:
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
 	jp nc, TMHM_JoypadLoop
-	ld a, [hli]
+	call TMHM_ReadAtC
 	and a
 	jr z, .loop
 	dec b
@@ -345,7 +357,7 @@ TMHM_DisplayPocketItems:
 	ld a, c
 	cp NUM_TMS + NUM_HMS + 1
 	jp nc, .NotTMHM
-	ld a, [hli]
+	call TMHM_ReadAtC
 	and a
 	jr z, .loop2
 	ld b, a
@@ -453,6 +465,30 @@ PlaceMoveNameAfterTMHMName: ; unreferenced
 TMHM_CancelString:
 	db "取消@"
 
+TMHM_ReadAtC:
+; Input: c = 1-based TM/HM number, hl = &wTMsHMs[c-1] when c < NUM_TMS+NUM_HMS
+; Output: a = quantity (advances hl when c < NUM_TMS+NUM_HMS), preserves bc/de
+	ld a, c
+	cp NUM_TMS + NUM_HMS
+	jr z, .hm08
+	ld a, [hli]
+	ret
+.hm08
+	push hl
+	push de
+	push bc
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	pop bc
+	pop de
+	pop hl
+	and a
+	ret z
+	ld a, 1
+	ret
+
 TMHM_GetCurrentPocketPosition:
 	ld hl, wTMsHMs
 	ld a, [wTMHMPocketScrollPosition]
@@ -461,12 +497,16 @@ TMHM_GetCurrentPocketPosition:
 	ld c, 0
 .loop
 	inc c
-	ld a, [hli]
+	call TMHM_ReadAtC
 	and a
 	jr z, .loop
 	dec b
 	jr nz, .loop
+	ld a, c
+	cp NUM_TMS + NUM_HMS
+	jr z, .skip_dec_hl
 	dec hl
+.skip_dec_hl
 	dec c
 	ret
 
@@ -519,6 +559,8 @@ VerboseReceiveTMHM: ; unreferenced
 ConsumeTM:
 	call ConvertCurItemIntoCurTMHM
 	ld a, [wTempTMHM]
+	cp NUM_TMS + NUM_HMS
+	ret z
 	dec a
 	ld hl, wTMsHMs
 	ld b, 0
@@ -539,7 +581,7 @@ ConsumeTM:
 
 CountTMsHMs:
 	ld b, 0
-	ld c, NUM_TMS + NUM_HMS
+	ld c, NUM_TMS + NUM_HMS - 1
 	ld hl, wTMsHMs
 .loop
 	ld a, [hli]
@@ -549,6 +591,16 @@ CountTMsHMs:
 .skip
 	dec c
 	jr nz, .loop
+	push bc
+	ld de, EVENT_HAS_HM08_ROCK_SMASH
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	pop bc
+	and a
+	jr z, .done
+	inc b
+.done
 	ld a, b
 	ld [wTempTMHM], a
 	ret
