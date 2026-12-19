@@ -25,10 +25,17 @@ import gen_rematch as GR  # noqa: E402
 CAP = 65
 EXTRA_MAPS = {"Route26", "Route27", "TohjoFalls", "VictoryRoad"}
 SKIP_CLASSES = {"RED", "CAL", "MYSTICALMAN"}
+# Rival and Team Rocket (incl. Rocket Scientists) keep the previous 1.5x round-2 curve.
+KEEP_15X_CLASSES = {"RIVAL1", "RIVAL2", "GRUNTM", "GRUNTF", "EXECUTIVEM", "EXECUTIVEF", "SCIENTIST"}
 
 
 def r15(l):
     return min((3 * l + 1) // 2, CAP)
+
+
+def r_postgame(l):
+    # Mirror vanilla Crystal Johto->Kanto gap: Falkner 7-9 -> 40-41, Clair 37-40 -> 56-58 (Blue 54-58).
+    return min((55 * l + 50) // 100 + 36, CAP)
 
 
 def parse_groups(text):
@@ -82,14 +89,12 @@ def mon_fields(line, ttype):
     return lv, sp, item, moves
 
 
-def scaled_lines(trainer, data, anchor=False):
+def scaled_lines(trainer, data, keep_15x=False):
     rows = [mon_fields(l, trainer["type"]) for l in trainer["mons"]]
     out = []
-    ace = max(r[0] for r in rows)
+    fn = r15 if keep_15x else r_postgame
     for lv, sp, item, moves in rows:
-        nl = r15(lv)
-        if anchor:
-            nl = min(CAP, CAP - (r15(ace) - r15(lv)))
+        nl = fn(lv)
         sp2 = GR.evolve(sp, nl, data)
         if moves is not None and sp2 != sp:
             moves = GR.moveset(sp2, nl, data)
@@ -134,7 +139,7 @@ def build():
             continue
         src = pret[g][n]
         dst = cur[g][n]
-        lines = scaled_lines(src, data, anchor=(c == "CLAIR"))
+        lines = scaled_lines(src, data, keep_15x=(c in KEEP_15X_CLASSES))
         en = src["name"].rstrip("@")
         name = names.get(en, dst["name"].rstrip("@"))
         head = re.sub(r'db "[^"]*"', f'db "{name}@"', dst["head"], count=1)
