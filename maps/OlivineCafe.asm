@@ -39,50 +39,39 @@ OlivineCafeSailorScript:
 	jumptextfaceplayer OlivineCafeSailorText
 
 OlivineCafeStrengthSailorText:
-	text "Hah! Your #MON"
-	line "sure look like"
-	cont "lightweights!"
+	text "哈！你的寶可夢"
+	line "看起來很單薄嘛！"
 
-	para "They don't have"
-	line "the power to move"
-	cont "boulders aside."
+	para "這樣可沒力氣"
+	line "推開大岩石喔。"
 
-	para "Here, use this"
-	line "and teach them"
-	cont "STRENGTH!"
+	para "來，拿去教牠們"
+	line "學會怪力吧！"
 	done
 
 OlivineCafeStrengthSailorText_GotStrength:
-	text "On the sea, the"
-	line "only thing you can"
+	text "在大海上，唯一"
+	line "能依靠的只有"
+	cont "自己的身體！"
 
-	para "count on is your"
-	line "own good self!"
-
-	para "I'm so proud of my"
-	line "buff bod!"
+	para "我最自豪的就是"
+	line "這身精壯的肌肉啦！"
 	done
 
 OlivineCafeFishingGuruText:
-	text "OLIVINE CAFE's"
-	line "menu is chock full"
-
-	para "of hearty fare for"
-	line "beefy SAILORS!"
+	text "淺蔥咖啡廳的菜單"
+	line "全都是為壯碩水手"
+	cont "準備的豐盛料理！"
 	done
 
 OlivineCafeSailorText:
-	text "Whenever I roll"
-	line "into this town, I"
+	text "每次回到這座城鎮"
+	line "我一定會來"
+	cont "淺蔥咖啡廳。"
 
-	para "always visit the"
-	line "OLIVINE CAFE."
-
-	para "Everything on the"
-	line "menu makes me feel"
-
-	para "stronger. I can't"
-	line "stop eating!"
+	para "這裡的料理吃了就"
+	line "充滿力氣，讓人"
+	cont "停不下來啊！"
 	done
 
 OlivineCafeAlreadyHaveHMText:

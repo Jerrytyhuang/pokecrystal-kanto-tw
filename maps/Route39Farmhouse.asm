@@ -94,102 +94,90 @@ FarmhouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 FarmerMText_SickCow:
-	text "My MILTANK ain't"
-	line "givin' me milk"
-	cont "n'more."
+	text "我家的大奶罐"
+	line "擠不出牛奶來了。"
 
-	para "This here FARM's"
-	line "got famous milk."
+	para "咱們牧場的鮮奶"
+	line "可是很出名的，"
+	cont "大家都搶著喝呢。"
 
-	para "Most everyone"
-	line "wants a drink."
-
-	para "It'll give me lots"
-	line "o' milk if'n I"
-
-	para "feed it lots o'"
-	line "BERRIES, I reckon."
+	para "我想只要多餵牠吃"
+	line "樹果，應該就能"
+	cont "產出滿滿的鮮奶。"
 	done
 
 FarmerMText_BuyMilk:
-	text "How'd you like my"
-	line "MOOMOO MILK?"
+	text "要不要來一瓶"
+	line "哞哞鮮奶啊？"
 
-	para "It's my pride and"
-	line "joy, there."
+	para "這可是我最自豪的"
+	line "招牌鮮奶喔。"
 
-	para "Give it to #MON"
-	line "to restore HP!"
+	para "給寶可夢喝了就能"
+	line "回復ＨＰ！"
 
-	para "I'll give it to ya"
-	line "fer just ¥{d:ROUTE39FARMHOUSE_MILK_PRICE}."
+	para "一瓶只要"
+	line "¥{d:ROUTE39FARMHOUSE_MILK_PRICE}喔。"
 	done
 
 FarmerMText_GotMilk:
-	text "Here ya go!"
-	line "Drink up'n enjoy!"
+	text "來，給你！"
+	line "好好享用吧！"
 	done
 
 FarmerMText_NoMoney:
-	text "Sorry, there."
-	line "No cash, no sale!"
+	text "抱歉啦，"
+	line "錢不夠可不能賣喔！"
 	done
 
 FarmerMText_NoRoom:
-	text "I reckon yer"
-	line "PACK's full."
+	text "你的背包好像"
+	line "裝滿了呢。"
 	done
 
 FarmerMText_NoSale:
-	text "You don't want it?"
-	line "Come again, hear?"
+	text "不買嗎？"
+	line "歡迎下次再來喔！"
 	done
 
 FarmerMText_Milking:
-	text "I best go do my"
-	line "milkin'."
+	text "我也該去擠牛奶"
+	line "囉。"
 	done
 
 FarmerFText_InTrouble:
-	text "Our milk even goes"
-	line "out to KANTO."
+	text "我們家的鮮奶連"
+	line "關都地區都有出貨。"
 
-	para "So if our own"
-	line "MILTANK won't give"
-
-	para "us any milk, we're"
-	line "in trouble."
+	para "要是大奶罐擠不出"
+	line "鮮奶，我們可就"
+	cont "傷腦筋了。"
 	done
 
 FarmerFText_HealedMiltank:
-	text "You fixed our"
-	line "MILTANK, hon. Now"
+	text "你治好了我們家的"
+	line "大奶罐呢！現在又"
+	cont "能擠出哞哞鮮奶了。"
 
-	para "it gives MOOMOO"
-	line "MILK again."
-
-	para "Here's somethin'"
-	line "fer your trouble."
+	para "這點心意就請你"
+	line "收下吧。"
 	done
 
 Text_ReceivedTM13: ; unreferenced
-	text "<PLAYER> received"
-	line "TM13."
+	text "<PLAYER>得到了"
+	line "招式學習器13。"
 	done
 
 FarmerFText_SnoreSpeech:
-	text "That there's"
-	line "SNORE."
+	text "這裡面裝的是"
+	line "打鼾喔。"
 
-	para "It's a rare move"
-	line "that only works"
+	para "那是在寶可夢睡著"
+	line "時才能使出的"
+	cont "稀有招式。"
 
-	para "while the #MON"
-	line "is asleep."
-
-	para "You best think how"
-	line "you ought to use"
-	cont "it, hon."
+	para "好好想想該怎麼"
+	line "運用它吧。"
 	done
 
 Route39Farmhouse_MapEvents:

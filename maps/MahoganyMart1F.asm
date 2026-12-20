@@ -155,67 +155,60 @@ MahoganyMart1FLanceGoDownStairsMovement:
 	step_end
 
 MahoganyMart1FRageCandyBarText: ; unreferenced
-	text "Hello, kiddo!"
+	text "嗨，小鬼！"
 
-	para "How would you like"
-	line "some RAGECANDYBAR?"
+	para "要不要買點"
+	line "憤怒饅頭啊？"
 
-	para "It's the thing to"
-	line "eat in MAHOGANY!"
+	para "那可是卡吉鎮的"
+	line "人氣名產喔！"
 	done
 
 MahoganyMart1FPharmacistText_LanceEntered:
-	text "Arrgh… You found"
-	line "the secret stair-"
-	cont "way…"
+	text "嗚啊……"
+	line "竟然被你們發現"
+	cont "秘密樓梯了……"
 	done
 
 MahoganyMart1FBlackBeltText:
-	text "Heheh! The experi-"
-	line "ment worked like a"
-	cont "charm."
+	text "嘿嘿！實驗進行得"
+	line "非常順利呢。"
 
-	para "MAGIKARP are just"
-	line "worthless, but"
-
-	para "GYARADOS are big"
-	line "moneymakers."
+	para "鯉魚王根本不值錢，"
+	line "但暴鯉龍可是能"
+	cont "大賺一筆啊。"
 	done
 
 MahoganyMart1FBlackBeltText_LanceEntered:
-	text "Urrgh…"
+	text "嗚呃……"
 
-	para "That guy's dragon"
-	line "#MON are tough…"
+	para "那傢伙的龍屬性"
+	line "寶可夢好強……"
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "LANCE: DRAGONITE,"
-	line "HYPER BEAM."
+	text "渡：快龍，"
+	line "使出破壞光線。"
 	done
 
 MahoganyMart1FLanceRadioText:
-	text "What took you,"
-	line "<PLAY_G>?"
+	text "你來得有點晚呢，"
+	line "<PLAY_G>。"
 
-	para "Just as I thought,"
-	line "that strange radio"
-
-	para "signal is coming"
-	line "from here."
+	para "果然不出我所料，"
+	line "那道奇怪的電波"
+	cont "就是從這裡發出的。"
 	done
 
 MahoganyMart1FLanceStairsText:
-	text "The stairs are"
-	line "right here."
+	text "樓梯就在這裡。"
 	done
 
 MahoganyMart1FLanceSplitUpText:
-	text "LANCE: <PLAY_G>, we"
-	line "should split up to"
+	text "渡：<PLAY_G>，我們"
+	line "分頭調查這裡吧。"
 
-	para "check this place."
-	line "I'll go first."
+	para "我先下去一步了。"
 	done
 
 MahoganyMart1F_MapEvents:

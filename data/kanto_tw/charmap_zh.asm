@@ -2571,3 +2571,11 @@
 	charmap "沛", $0b, $1c
 	charmap "泣", $0b, $1d
 	charmap "葷", $0b, $1e
+	charmap "勸", $0b, $1f
+	charmap "咱", $0b, $20
+	charmap "坑", $0b, $21
+	charmap "嬰", $0b, $22
+	charmap "廉", $0b, $23
+	charmap "牧", $0b, $24
+	charmap "繆", $0b, $25
+	charmap "蹦", $0b, $26

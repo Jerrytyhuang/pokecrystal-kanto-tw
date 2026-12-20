@@ -116,106 +116,90 @@ NationalParkBugContestHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 BugCatchingContestant1AText:
-	text "DON: I'm going to"
-	line "win! Don't bother"
-	cont "me."
+	text "阿東：冠軍是我的！"
+	line "別來打擾我。"
 	done
 
 BugCatchingContestant2AText:
-	text "ED: My PARASECT"
-	line "puts #MON to"
-	cont "sleep with SPORE."
+	text "艾德：我的派拉斯特"
+	line "會用蘑菇孢子讓"
+	cont "寶可夢睡著喔。"
 	done
 
 BugCatchingContestant3AText:
-	text "NICK: I'm raising"
-	line "fast #MON for"
-	cont "battles."
+	text "尼克：我在培育"
+	line "速度快的對戰用"
+	cont "寶可夢。"
 	done
 
 BugCatchingContestant4AText:
-	text "WILLIAM: I'm not"
-	line "concerned about"
-	cont "winning."
+	text "威廉：我不在乎"
+	line "輸贏。"
 
-	para "I'm just looking"
-	line "for rare #MON."
+	para "我只是想尋找"
+	line "稀有的寶可夢。"
 	done
 
 BugCatchingContestant5AText:
-	text "BENNY: Ssh! You'll"
-	line "scare off SCYTHER."
+	text "班尼：噓！你會把"
+	line "飛天螳螂嚇跑的。"
 
-	para "I'll talk to you"
-	line "later."
+	para "等一下再聊吧。"
 	done
 
 BugCatchingContestant6AText:
-	text "BARRY: You should"
-	line "weaken bug #MON"
-
-	para "first, then throw"
-	line "a BALL."
+	text "巴瑞：要先削弱"
+	line "蟲寶可夢的體力，"
+	cont "再丟出球喔。"
 	done
 
 BugCatchingContestant7AText:
-	text "CINDY: I love bug"
-	line "#MON."
+	text "辛蒂：我最喜歡"
+	line "蟲寶可夢了。"
 
-	para "I guess you must"
-	line "like them too."
+	para "你一定也很喜歡吧。"
 	done
 
 BugCatchingContestant8AText:
-	text "JOSH: I've been"
-	line "collecting bug"
+	text "喬許：我從嬰兒"
+	line "時期就一直在收集"
+	cont "蟲寶可夢。"
 
-	para "#MON since I"
-	line "was just a baby."
-
-	para "There's no way I'm"
-	line "going to lose!"
+	para "我絕對不可能輸！"
 	done
 
 BugCatchingContestant9AText:
-	text "SAMUEL: If you've"
-	line "got the time to"
-
-	para "chat, go find some"
-	line "bug #MON."
+	text "山繆：有時間聊天"
+	line "的話，還不如快去"
+	cont "找蟲寶可夢吧。"
 	done
 
 BugCatchingContestant10AText:
-	text "KIPP: I've studied"
-	line "about bug #MON"
-	cont "a lot."
+	text "奇普：我對蟲寶可夢"
+	line "做過很多研究。"
 
-	para "I'm going to win"
-	line "for sure."
+	para "我一定會獲勝的。"
 	done
 
 NationalParkBugContestRelaxationSquareText:
-	text "RELAXATION SQUARE"
-	line "NATIONAL PARK"
+	text "自然公園"
+	line "休憩廣場"
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "What is this"
-	line "notice?"
+	text "這是什麼告示？"
 
-	para "Please battle only"
-	line "in the grass."
+	para "請只在草叢裡進行"
+	line "寶可夢對戰。"
 
-	para "NATIONAL PARK"
-	line "WARDEN'S OFFICE"
+	para "自然公園管理處"
 	done
 
 NationalParkBugContestTrainerTipsText:
-	text "TRAINER TIPS"
+	text "訓練家小知識！"
 
-	para "Print out MAIL by"
-	line "opening it then"
-	cont "pressing START."
+	para "打開郵件後按下"
+	line "START鍵就能列印。"
 	done
 
 NationalParkBugContest_MapEvents:

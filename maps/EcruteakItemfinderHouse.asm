@@ -56,108 +56,84 @@ ItemFinderHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakItemfinderAdventureText:
-	text "Ah. You're on an"
-	line "adventure with"
-	cont "your #MON?"
+	text "啊，你正和寶可夢"
+	line "一起冒險嗎？"
 
-	para "Well, what's an"
-	line "adventure without"
-	cont "treasure hunting?"
+	para "說到冒險，怎麼能"
+	line "少了尋寶呢？"
 
-	para "Am I right, or am"
-	line "I right?"
+	para "你說對吧？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "Good! You under-"
-	line "stand the true"
+	text "很好！你很懂"
+	line "冒險的真諦呢。"
 
-	para "spirit of adven-"
-	line "ture."
-
-	para "I like that! Take"
-	line "this with you."
+	para "我喜歡！這個"
+	line "就送給你吧。"
 	done
 
 ItemfinderExplanationText:
-	text "There are many"
-	line "items lying about"
+	text "這世界上有許多"
+	line "肉眼看不見的道具"
+	cont "掉在地上。"
 
-	para "that aren't ob-"
-	line "vious."
+	para "用探寶器就能檢查"
+	line "你附近的地面上"
+	cont "有沒有道具。"
 
-	para "Use ITEMFINDER to"
-	line "check if there is"
+	para "不過它不會標出"
+	line "確切的位置，"
+	cont "得靠你自己找喔。"
 
-	para "an item on the"
-	line "ground near you."
-
-	para "It doesn't show"
-	line "the exact spot,"
-
-	para "so you'll have to"
-	line "look yourself."
-
-	para "Oh yeah--I heard"
-	line "there are items"
-
-	para "in ECRUTEAK's"
-	line "BURNED TOWER."
+	para "對了，聽說緣朱市"
+	line "的燒焦塔裡也藏著"
+	cont "不少道具呢。"
 	done
 
 EcruteakItemfinderToEachHisOwnText:
-	text "Oh… To each his"
-	line "own, I suppose…"
+	text "喔……人各有志，"
+	line "那也沒辦法呢……"
 	done
 
 EcruteakHistoryBookText:
-	text "HISTORY OF"
-	line "ECRUTEAK"
+	text "「緣朱市的歷史」"
 
-	para "Want to read it?"
+	para "要讀讀看嗎？"
 	done
 
 EcruteakTwoTowersText:
-	text "In ECRUTEAK, there"
-	line "were two towers."
+	text "從前，緣朱市裡"
+	line "有兩座高塔。"
 
-	para "Each tower was the"
-	line "roost of powerful"
-	cont "flying #MON."
+	para "兩座塔各自棲息著"
+	line "強大的飛行寶可夢。"
 
-	para "But one of the"
-	line "towers burned to"
-	cont "the ground."
+	para "然而其中一座塔"
+	line "卻被大火燒毀了。"
 
-	para "The two #MON"
-	line "haven't been seen"
-	cont "since…"
+	para "從那之後，那兩隻"
+	line "寶可夢就再也沒有"
+	cont "出現過了……"
 
-	para "Keep reading?"
+	para "要繼續讀下去嗎？"
 	done
 
 EcruteakThreeMonText:
-	text "ECRUTEAK was also"
-	line "home to three"
+	text "緣朱市還曾有三隻"
+	line "在鎮上奔馳的"
+	cont "寶可夢。"
 
-	para "#MON that raced"
-	line "around the town."
+	para "傳說牠們分別誕生"
+	line "自水、雷電與火焰。"
 
-	para "They were said to"
-	line "have been born of"
+	para "但牠們無法控制"
+	line "體內過於強大的"
+	cont "力量。"
 
-	para "water, lightning"
-	line "and fire."
-
-	para "But they could not"
-	line "contain their"
-	cont "excessive power."
-
-	para "So they say the"
-	line "three ran like the"
-
-	para "wind off into the"
-	line "grassland."
+	para "於是三隻寶可夢"
+	line "便如疾風般奔向"
+	cont "遠方的草原了。"
 	done
 
 EcruteakItemfinderHouse_MapEvents:

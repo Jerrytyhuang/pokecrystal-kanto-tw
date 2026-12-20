@@ -73,63 +73,59 @@ MountMortarB1FHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_MOUNT_MORTAR_B1F_HIDDEN_MAX_REVIVE
 
 MountMortarB1FKiyoIntroText:
-	text "Hey!"
+	text "喂！"
 
-	para "I am the KARATE"
-	line "KING!"
+	para "我就是空手道大王！"
 
-	para "I train alone here"
-	line "in the dark!"
+	para "我正在這片黑暗中"
+	line "獨自修行！"
 
-	para "You!"
-	line "Battle with me!"
+	para "那邊的你！"
+	line "跟我來一場對戰吧！"
 
-	para "Hwaaarggh!"
+	para "喝啊──！"
 	done
 
 MountMortarB1FKiyoWinText:
-	text "Waaaarggh!"
-	line "I'm beaten!"
+	text "唔喔喔──！"
+	line "我輸了！"
 	done
 
 MountMortarB1FTyrogueRewardText:
-	text "I… I'm crushed…"
+	text "我、我被打敗了……"
 
-	para "My training is"
-	line "still not enough…"
+	para "看來我的修行"
+	line "還遠遠不夠……"
 
-	para "But a loss is a"
-	line "loss. I admit it."
+	para "不過輸了就是輸了，"
+	line "我願賭服輸。"
 
-	para "As proof that you"
-	line "defeated me, I'll"
-
-	para "give you a rare"
-	line "fighting #MON."
+	para "作為擊敗我的證明，"
+	line "我把稀有的格鬥"
+	cont "寶可夢送給你吧。"
 	done
 
 MountMortarB1FReceiveMonText:
-	text "<PLAYER> received"
-	line "TYROGUE."
+	text "<PLAYER>得到了"
+	line "無畏小子！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "TYROGUE is a"
-	line "fighting-type."
+	text "無畏小子是"
+	line "格鬥屬性的寶可夢。"
 
-	para "It evolves into a"
-	line "tougher #MON."
+	para "牠能進化成更強的"
+	line "寶可夢喔。"
 
-	para "Keep up the hard"
-	line "work. I'll keep"
-	cont "training too."
+	para "請繼續努力吧，"
+	line "我也會繼續修行的。"
 
-	para "Farewell!"
+	para "後會有期！"
 	done
 
 MountMortarB1FKiyoFullPartyText:
-	text "You have no room"
-	line "in your party!"
+	text "你的同行寶可夢"
+	line "已經滿了！"
 	done
 
 MountMortarB1F_MapEvents:

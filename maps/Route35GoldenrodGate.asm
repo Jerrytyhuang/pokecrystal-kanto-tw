@@ -171,21 +171,6 @@ Route35GoldenrodGateFisherText:
 	line "大約有150種左右。"
 	done
 
-
-; Kanto TW (milestone 5 boundary): Route 35 and beyond are not open yet;
-; two officers stand in front of the north exit
-Route35GoldenrodGateOfficerTWScript:
-	jumptextfaceplayer Route35GoldenrodGateOfficerTWText
-
-Route35GoldenrodGateOfficerTWText:
-	text "前面是35號道路。"
-	para "不過前面的道路"
-	line "正在施工，"
-	cont "暫時禁止通行。"
-	para "抱歉，請改天"
-	line "再來吧！"
-	done
-
 Route35GoldenrodGate_MapEvents:
 	db 0, 0 ; filler
 
@@ -203,5 +188,3 @@ Route35GoldenrodGate_MapEvents:
 	object_event  0,  4, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RandyScript, -1
 	object_event  6,  4, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route35GoldenrodGatePokefanFScript, -1
 	object_event  3,  2, SPRITE_FISHER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route35GoldenrodGateFisherScript, -1
-	object_event  4,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route35GoldenrodGateOfficerTWScript, -1
-	object_event  5,  1, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route35GoldenrodGateOfficerTWScript, -1

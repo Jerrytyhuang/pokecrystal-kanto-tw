@@ -136,19 +136,6 @@ PokemaniacCalvinAfterBattleText:
 	line "空木博士一樣出名。"
 	done
 
-; Kanto TW (milestone 4 boundary): the Ruins of Alph are not open yet; hikers stand on
-; the two ladders up to the ruins
-UnionCaveB1FRuinsBlockTWScript:
-	jumptextfaceplayer UnionCaveB1FRuinsBlockTWText
-
-UnionCaveB1FRuinsBlockTWText:
-	text "這上面通往"
-	line "阿露福遺跡。"
-	para "遺跡正在進行"
-	line "調查，暫時"
-	cont "禁止進入喔。"
-	done
-
 UnionCaveB1F_MapEvents:
 	db 0, 0 ; filler
 
@@ -171,6 +158,4 @@ UnionCaveB1F_MapEvents:
 	object_event  2, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, UnionCaveB1FTMSwift, EVENT_UNION_CAVE_B1F_TM_SWIFT
 	object_event  7, 10, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, UnionCaveB1FBoulder, -1
 	object_event 17, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, UnionCaveB1FXDefend, EVENT_UNION_CAVE_B1F_X_DEFEND
-	object_event  3,  3, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, UnionCaveB1FRuinsBlockTWScript, -1
-	object_event  3, 11, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, UnionCaveB1FRuinsBlockTWScript, -1
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

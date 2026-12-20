@@ -148,134 +148,119 @@ RuinsOfAlphOutsidePlayerEnterLabMovement:
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "Hm? That's a #-"
-	line "DEX, isn't it?"
-	cont "May I see it?"
+	text "嗯？那是寶可夢"
+	line "圖鑑吧？"
+	cont "可以借我看一下嗎？"
 
-	para "There are so many"
-	line "kinds of #MON."
+	para "寶可夢的種類"
+	line "真是豐富啊。"
 
-	para "Hm? What's this?"
+	para "嗯？這是什麼？"
 
-	para "What is this"
-	line "#MON?"
+	para "這隻寶可夢"
+	line "是什麼？"
 
-	para "It looks like the"
-	line "strange writing on"
+	para "長得好像遺跡牆上"
+	line "的奇怪文字啊。"
 
-	para "the walls of the"
-	line "RUINS."
+	para "如果那些圖案"
+	line "真的是寶可夢，"
+	cont "應該還有更多種。"
 
-	para "If those drawings"
-	line "are really #-"
-	cont "MON, there should"
-	cont "be many more."
-
-	para "I know! Let me up-"
-	line "grade your #-"
-	cont "DEX. Follow me."
+	para "對了！我來幫你的"
+	line "寶可夢圖鑑升級，"
+	cont "跟我來吧。"
 	done
 
 SuperNerdStanSeenText:
-	text "What do you want?"
-	line "I'm studying--"
-	cont "don't disturb me!"
+	text "幹嘛啊？"
+	line "我正在研究，"
+	cont "別來打擾我！"
 	done
 
 SuperNerdStanBeatenText:
-	text "Sorry…"
-	line "I'm frustrated by"
-
-	para "our lack of real"
-	line "understanding…"
+	text "抱歉……"
+	line "研究一直沒有進展"
+	cont "讓我有點焦躁……"
 	done
 
 SuperNerdStanAfterBattleText:
-	text "The RUINS are from"
-	line "about 1500 years"
-	cont "ago."
+	text "這座遺跡大約是"
+	line "1500年前建的。"
 
-	para "Nobody knows who"
-	line "built them."
+	para "沒人知道是誰"
+	line "建造了這裡。"
 
-	para "It's also not"
-	line "known if the #-"
-	cont "MON statues have"
-	cont "any meaning."
+	para "也不知道這些"
+	line "寶可夢石像有什麼"
+	cont "特別的意義。"
 
-	para "It's all one big"
-	line "mystery…"
+	para "一切都還是個謎……"
 	done
 
 PsychicNathanSeenText:
-	text "Hmmm… This is a"
-	line "strange place."
+	text "嗯……這裡真是個"
+	line "不可思議的地方。"
 	done
 
 PsychicNathanBeatenText:
-	text "…"
+	text "……"
 	done
 
 PsychicNathanAfterBattleText:
-	text "I like thinking"
-	line "here."
+	text "我喜歡在這裡"
+	line "思考事情。"
 	done
 
 RuinsOfAlphOutsideMysteryChamberSignText:
-	text "MYSTERY STONE"
-	line "PANEL CHAMBER"
+	text "神秘石板石室"
 	done
 
 RuinsOfAlphSignText:
-	text "RUINS OF ALPH"
-	line "VISITORS WELCOME"
+	text "阿露福遺跡"
+	line "歡迎參觀"
 	done
 
 RuinsOfAlphResearchCenterSignText:
-	text "RUINS OF ALPH"
-	line "RESEARCH CENTER"
+	text "阿露福遺跡"
+	line "研究所"
 
-	para "THE AUTHORITY ON"
-	line "THE RUINS OF ALPH"
+	para "阿露福遺跡研究的"
+	line "最高權威"
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "While exploring"
-	line "the RUINS, we"
+	text "我們在探索遺跡時"
+	line "突然感覺到一股"
+	cont "詭異的氣息。"
 
-	para "suddenly noticed"
-	line "an odd presence."
+	para "大家嚇得全都"
+	line "逃出來了。"
 
-	para "We all got scared"
-	line "and ran away."
-
-	para "You should be"
-	line "careful too."
+	para "你也要多小心喔。"
 	done
 
 RuinsOfAlphOutsideFisherText2:
-	text "The RUINS hide a"
-	line "huge secret!"
+	text "遺跡裡藏著天大的"
+	line "秘密！"
 
-	para "…I think…"
+	para "……我是這麼想的……"
 	done
 
 RuinsOfAlphOutsideYoungster1Text:
-	text "There are many"
-	line "kinds of UNOWN, so"
-
-	para "we use them for"
-	line "our secret codes."
+	text "未知圖騰有好多種"
+	line "樣子，我們都用牠"
+	cont "來當作秘密暗號喔。"
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "A… H… E… A… D…"
-	line "Hmm…"
+	text "Ａ……Ｈ……Ｅ……"
+	line "Ａ……Ｄ……嗯……"
 
-	para "What?"
+	para "幹嘛？"
 
-	para "I'm decoding this"
-	line "message!"
+	para "我正在解讀這段"
+	line "暗號呢！"
 	done
 
 RuinsOfAlphOutside_MapEvents:
