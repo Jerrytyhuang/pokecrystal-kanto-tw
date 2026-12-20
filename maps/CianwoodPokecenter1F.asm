@@ -36,97 +36,75 @@ CianwoodPokecenter1FSuperNerdScript:
 	jumptextfaceplayer CianwoodPokecenter1FSuperNerdText
 
 CianwoodPokecenter1FLassText:
-	text "Did you meet the"
-	line "#MANIAC?"
+	text "你見過那位"
+	line "寶可夢迷了嗎？"
 
-	para "He's always brag-"
-	line "ging about his"
-	cont "rare #MON."
+	para "他總是到處炫耀"
+	line "自己稀有的寶可夢"
+	cont "呢。"
 	done
 
 CianwoodGymGuideText:
-	text "The #MON GYM"
-	line "trainers here are"
-	cont "macho bullies."
+	text "這裡的道館訓練家"
+	line "全都是肌肉猛男。"
 
-	para "If I stick around,"
-	line "they might come"
-	cont "after me."
+	para "我要是待在裡面，"
+	line "說不定會被他們"
+	cont "盯上呢。"
 
-	para "Here's some ad-"
-	line "vice: the GYM"
+	para "給你一點建議："
+	line "這裡的道館館主"
+	cont "擅長格鬥屬性。"
 
-	para "LEADER uses the"
-	line "fighting-type."
+	para "用超能力屬性去"
+	line "擾亂他最有效了。"
 
-	para "So you should"
-	line "confound him with"
-	cont "psychic #MON."
+	para "趁對方使出蠻力前"
+	line "一口氣解決掉吧！"
 
-	para "Wipe out his #-"
-	line "MON before they"
+	para "還有道館中央的"
+	line "那些大岩石，"
 
-	para "can use their"
-	line "physical strength."
+	para "如果沒有按順序"
+	line "推開，就無法走到"
+	cont "館主面前。"
 
-	para "And those boulders"
-	line "in the middle of"
-	cont "the GYM?"
-
-	para "If you don't move"
-	line "them correctly,"
-
-	para "you won't reach"
-	line "the GYM LEADER."
-
-	para "If you get stuck,"
-	line "go outside."
+	para "要是卡住了，"
+	line "就先出去重置吧。"
 	done
 
 CianwoodGymGuideWinText:
-	text "<PLAYER>! You won!"
-	line "I could tell by"
-	cont "looking at you!"
+	text "<PLAYER>！你贏了！"
+	line "看你的表情就知道"
+	cont "了！"
 	done
 
 CianwoodPokecenter1FUnusedText1: ; unreferenced
-	text "Don't you get the"
-	line "urge to show off"
+	text "你會不會很想向"
+	line "朋友炫耀自己的"
+	cont "寶可夢呢？"
 
-	para "your #MON to"
-	line "friends?"
-
-	para "I wish I could"
-	line "show the #MON I"
-
-	para "raised to my pal"
-	line "in VIOLET."
+	para "我真想把培育好的"
+	line "寶可夢拿給桔梗市"
+	cont "的朋友看。"
 	done
 
 CianwoodPokecenter1FUnusedText2: ; unreferenced
-	text "I've been battling"
-	line "my pal in VIOLET"
+	text "我一直在和桔梗市"
+	line "的朋友連線對戰。"
 
-	para "using a MOBILE"
-	line "ADAPTER link."
-
-	para "I'm down 5-7"
-	line "against him. I've"
-	cont "gotta crank it up!"
+	para "現在是5勝7敗，"
+	line "我得加把勁才行！"
 	done
 
 CianwoodPokecenter1FSuperNerdText:
-	text "I love showing off"
-	line "the #MON that"
+	text "我最喜歡炫耀自己"
+	line "培育的寶可夢了！"
+	cont "你也是吧？"
 
-	para "I've raised."
-	line "Don't you?"
-
-	para "I'm going to get"
-	line "into a bunch of"
-
-	para "battles, and show"
-	line "off my #MON!"
+	para "我要多打幾場對戰"
+	line "好好秀出我的"
+	cont "寶可夢！"
 	done
 
 CianwoodPokecenter1F_MapEvents:

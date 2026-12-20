@@ -132,136 +132,125 @@ FastShipLazySailorLeavesMovement2:
 	step_end
 
 CooltrainermSeanSeenText:
-	text "I'm going to KANTO"
-	line "to test my skills."
+	text "我要去關都測試"
+	line "自己的實力。"
 	done
 
 CooltrainermSeanBeatenText:
-	text "I wanted to win!"
+	text "好不甘心啊！"
 	done
 
 CooltrainermSeanAfterBattleText:
-	text "Trainers from"
-	line "JOHTO can battle"
-
-	para "with KANTO GYM"
-	line "LEADERS."
+	text "城都的訓練家也能"
+	line "挑戰關都的道館"
+	cont "館主呢。"
 	done
 
 CooltrainerfCarolSeenText:
-	text "I'm training to"
-	line "become the CHAMP!"
+	text "為了成為冠軍，"
+	line "我正在努力修行！"
 	done
 
 CooltrainerfCarolBeatenText:
-	text "What's so differ-"
-	line "ent between us?"
+	text "我們之間到底"
+	line "差在哪裡呢？"
 	done
 
 CooltrainerfCarolAfterBattleText:
-	text "I'm going to beat"
-	line "you someday!"
+	text "總有一天我一定要"
+	line "打敗你！"
 	done
 
 PokemaniacEthanSeenText:
-	text "Do you know LILY?"
-	line "She's a hot DJ in"
-	cont "KANTO."
+	text "你知道莉莉嗎？"
+	line "她是關都超人氣的"
+	cont "廣播主持人喔。"
 	done
 
 PokemaniacEthanBeatenText:
-	text "Gyaaaah!"
+	text "呀啊啊啊！"
 	done
 
 PokemaniacEthanAfterBattleText:
-	text "LILY's nice, but"
-	line "MARY's the best!"
+	text "莉莉固然不錯，但"
+	line "還是胡桃最棒了！"
 
-	para "I want to check"
-	line "out JOHTO's radio"
-	cont "programs!"
+	para "我好想聽聽城都的"
+	line "廣播節目喔！"
 	done
 
 HikerNolandSeenText:
-	text "Are you alone?"
-	line "Then let's battle!"
+	text "你一個人嗎？"
+	line "那就來對戰吧！"
 	done
 
 HikerNolandBeatenText:
-	text "That's too much to"
-	line "handle!"
+	text "這也太難纏了！"
 	done
 
 HikerNolandAfterBattleText:
-	text "I wonder if there"
-	line "are any mountains"
-
-	para "worth climbing in"
-	line "KANTO?"
+	text "不知道關都有沒有"
+	line "值得一爬的高山呢"
+	cont "？"
 	done
 
 SailorStanlySeenText:
-	text "Yeah, I'm a sail-"
-	line "or, all right."
+	text "對啦，我就是水手"
+	line "沒錯。"
 
-	para "I wasn't goofing"
-	line "off!"
+	para "我才沒有在摸魚！"
 
-	para "This cabin was"
-	line "vacant, so I just"
-	cont "took a quick nap!"
+	para "只是看這間船艙"
+	line "空著，才稍微"
+	cont "小睡一下而已！"
 
-	para "Ah, forget it!"
-	line "Let's battle!"
+	para "算了別囉嗦！"
+	line "來對戰吧！"
 	done
 
 SailorStanlyBeatenText:
-	text "Sorry! It's all my"
-	line "fault!"
+	text "對不起！都是我的"
+	line "錯！"
 	done
 
 SailorStanlyAfterBattleText:
-	text "Being a sailor, I"
-	line "have to do phys-"
-	cont "ical labor. It's"
-	cont "exhausting!"
+	text "當水手每天都要做"
+	line "體力活，真的很累"
+	cont "人啊！"
 	done
 
 GentlemanEdwardSeenText:
-	text "Oh, no. I've lost"
-	line "something that's"
-	cont "very important."
+	text "糟了，我弄丟了"
+	line "一樣很重要的東西"
+	cont "。"
 	done
 
 GentlemanEdwardBeatenText:
-	text "I… I can't find"
-	line "it…"
+	text "我……找不到……"
 	done
 
 GentlemanEdwardAfterBattleText:
-	text "I give up."
-	line "You don't have to"
-
-	para "look. Just forget"
-	line "about it!"
+	text "算了，我放棄了。"
+	line "你不用幫我找了，"
+	cont "就忘了吧！"
 	done
 
 BurglarCoreySeenText:
-	text "Yeehaw!"
-	line "Lucky!"
+	text "耶呼！"
+	line "賺到了！"
 	done
 
 BurglarCoreyBeatenText:
-	text "How unlucky!"
-	line "I lost!"
+	text "真倒楣！竟然輸了"
+	line "！"
 	done
 
 BurglarCoreyAfterBattleText:
-	text "I found a pretty"
-	line "coin here."
+	text "我在這裡撿到一枚"
+	line "漂亮的硬幣。"
 
-	para "Someone must have"
-	line "lost it…"
+	para "大概是誰弄丟的吧"
+	line "……"
 	done
 
 FastShipCabins_NNW_NNE_NE_MapEvents:

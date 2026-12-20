@@ -160,99 +160,91 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "JASMINE: … This"
-	line "#MON always"
+	text "阿蜜：……這隻"
+	line "寶可夢一直照亮著"
+	cont "夜晚的大海。"
 
-	para "kept the sea lit"
-	line "at night."
+	para "……可是牠突然"
+	line "生病了……"
+	cont "呼吸變得好急促……"
 
-	para "…But it suddenly"
-	line "got sick… It's"
-	cont "gasping for air…"
+	para "……聽說湛藍市有"
+	line "一間很厲害的藥局"
+	cont "……"
 
-	para "…I understand"
-	line "that there is a"
+	para "但那裡在海的對面"
+	line "……"
 
-	para "wonderful PHARMACY"
-	line "in CIANWOOD…"
-
-	para "But that's across"
-	line "the sea…"
-
-	para "And I can't leave"
-	line "AMPHY unattended…"
+	para "我又不能放著光兒"
+	line "不管……"
 	done
 
 JasmineGetSomeMedicineText:
-	text "…May I ask you to"
-	line "get some medicine"
-	cont "for me? Please?"
+	text "……可以拜託你幫"
+	line "我去拿藥嗎？"
+	cont "拜託你了……"
 	done
 
 JasmineCureAmphyText:
-	text "JASMINE: …Will"
-	line "that medicine cure"
-	cont "AMPHY?"
+	text "阿蜜：……這個藥"
+	line "能治好光兒嗎？"
 	done
 
 PlayerHandedSecretpotionText:
-	text "<PLAYER> handed the"
-	line "SECRETPOTION to"
-	cont "JASMINE."
+	text "<PLAYER>將秘傳之藥"
+	line "交給了阿蜜。"
 	done
 
 JasmineDontBeOffendedText:
-	text "JASMINE: …Um,"
-	line "please don't be"
-	cont "offended…"
+	text "阿蜜：……那個，"
+	line "請你別介意……"
 
-	para "…AMPHY will not"
-	line "take anything from"
-	cont "anyone but me…"
+	para "……光兒除了我"
+	line "之外，不吃別人"
+	cont "餵的東西……"
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "JASMINE: …"
+	text "阿蜜：……"
 
-	para "AMPHY, how are you"
-	line "feeling?"
+	para "光兒，你覺得"
+	line "怎麼樣？"
 	done
 
 JasmineThankYouText:
-	text "JASMINE: …Oh, I'm"
-	line "so relieved…"
+	text "阿蜜：……太好了，"
+	line "我終於放心了……"
 
-	para "This is just so"
-	line "wonderful…"
+	para "這真是太棒了……"
 
-	para "Thank you so very,"
-	line "very much."
+	para "真的非常、"
+	line "非常感謝你。"
 
-	para "…I will return to"
-	line "the GYM…"
+	para "……我要回道館了"
+	line "……"
 	done
 
 JasmineISeeText:
-	text "JASMINE: …I see…"
+	text "阿蜜：……這樣啊……"
 	done
 
 JasmineAmphyHangOnText:
-	text "…AMPHY, hang on!"
+	text "……光兒，加油啊！"
 	done
 
 AmphyPalPalooText:
-	text "AMPHY: …"
-	line "…Pa… paloo…"
+	text "光兒：……"
+	line "……電……電嚕……"
 	done
 
 AmphyBreathingLaboredText:
-	text "Its breathing is"
-	line "terribly labored…"
+	text "牠的呼吸非常"
+	line "吃力……"
 	done
 
 AmphyPaluPaluluText:
-	text "AMPHY: Palu!"
-	line "Palulu!"
+	text "光兒：電嚕！"
+	line "電嚕嚕！"
 	done
 
 OlivineLighthouse6F_MapEvents:

@@ -140,107 +140,93 @@ MahoganyTownRageCandyBarMerchantReturnsMovement:
 	step_end
 
 RageCandyBarMerchantTryOneText:
-	text "Hiya, kid!"
+	text "嗨，小朋友！"
 
-	para "I see you're new"
-	line "in MAHOGANY TOWN."
+	para "看你是第一次來到"
+	line "卡吉鎮吧。"
 
-	para "Since you're new,"
-	line "you should try a"
+	para "既然來了，一定要"
+	line "嚐嚐美味的名產"
+	cont "憤怒饅頭！"
 
-	para "yummy RAGECANDY-"
-	line "BAR!"
-
-	para "Right now, it can"
-	line "be yours for just"
-	cont "¥{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}! Want one?"
+	para "現在只要"
+	line "¥{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}！買一個嗎？"
 	done
 
 RageCandyBarMerchantSavorItText:
-	text "Good! Savor it!"
+	text "好！慢慢品嚐吧！"
 	done
 
 RageCandyBarMerchantNotEnoughMoneyText:
-	text "You don't have"
-	line "enough money."
+	text "你的錢不夠喔。"
 	done
 
 RageCandyBarMerchantRefusedText:
-	text "Oh, fine then…"
+	text "喔，那算了……"
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "You don't have"
-	line "room for this."
+	text "你的包包已經"
+	line "放不下了。"
 	done
 
 RageCandyBarMerchantSoldOutText:
-	text "RAGECANDYBAR's"
-	line "sold out."
+	text "憤怒饅頭"
+	line "已經賣完囉。"
 
-	para "I'm packing up."
-	line "Don't bother me,"
-	cont "kiddo."
+	para "我正在收攤，"
+	line "別打擾我，小鬼。"
 	done
 
 MahoganyTownGrampsText:
-	text "Are you off to see"
-	line "the GYARADOS ram-"
-	cont "page at the LAKE?"
+	text "你也要去湖邊看"
+	line "大鬧特鬧的暴鯉龍"
+	cont "嗎？"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "MAGIKARP have"
-	line "returned to LAKE"
-	cont "OF RAGE."
+	text "鯉魚王都回到"
+	line "憤怒之湖了。"
 
-	para "That should be"
-	line "good news for the"
-	cont "anglers there."
+	para "對那裡的釣客來說"
+	line "真是個好消息啊。"
 	done
 
 MahoganyTownFisherText:
-	text "Since you came"
-	line "this far, take the"
+	text "難得來到這裡，"
+	line "不妨好好觀光一下"
+	cont "吧。"
 
-	para "time to do some"
-	line "sightseeing."
-
-	para "You should head"
-	line "north and check"
-
-	para "out LAKE OF RAGE"
-	line "right now."
+	para "你現在應該往北去"
+	line "看看憤怒之湖喔。"
 	done
 
 MahoganyTownLassText:
-	text "Visit Grandma's"
-	line "shop. She sells"
-
-	para "stuff that nobody"
-	line "else has."
+	text "去逛逛老奶奶的"
+	line "店吧！那裡賣很多"
+	cont "別處買不到的東西"
+	cont "喔。"
 	done
 
 MahoganyTownSignText:
-	text "MAHOGANY TOWN"
+	text "卡吉鎮"
 
-	para "Welcome to the"
-	line "Home of the Ninja"
+	para "歡迎來到"
+	line "忍者之鄉"
 	done
 
 MahoganyTownRagecandybarSignText:
-	text "While visiting"
-	line "MAHOGANY TOWN, try"
-	cont "a RAGECANDYBAR!"
+	text "來到卡吉鎮，"
+	line "別忘了嚐嚐"
+	cont "憤怒饅頭！"
 	done
 
 MahoganyGymSignText:
-	text "MAHOGANY TOWN"
-	line "#MON GYM"
-	cont "LEADER: PRYCE"
+	text "卡吉鎮寶可夢道館"
+	line "館主：柳伯"
 
-	para "The Teacher of"
-	line "Winter's Harshness"
+	para "教導嚴冬冷酷的"
+	line "導師"
 	done
 
 MahoganyTown_MapEvents:

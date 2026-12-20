@@ -210,69 +210,57 @@ BurnedTower1FEusineMovement:
 	step_end
 
 BurnedTowerRival_BeforeText:
-	text "<……> <……> <……>"
+	text "…………"
 
-	para "…Oh, it's you."
+	para "……哼，原來是你。"
 
-	para "I came looking for"
-	line "some legendary"
+	para "我聽說這裡棲息著"
+	line "傳說的寶可夢，"
+	cont "才特地跑來找的。"
 
-	para "#MON that they"
-	line "say roosts here."
+	para "結果什麼都沒有！"
 
-	para "But there's"
-	line "nothing here!"
+	para "好不容易來到這種"
+	line "破爛地方，"
+	cont "竟然白跑一趟！"
 
-	para "Nothing after all"
-	line "the trouble of"
-
-	para "coming to this"
-	line "dump? No way!"
-
-	para "It's all your"
-	line "fault!"
+	para "全都怪你！"
 	done
 
 BurnedTowerRival_WinText:
-	text "…Humph!"
+	text "……哼！"
 
-	para "This is why I hate"
-	line "battling wimps."
+	para "我最討厭跟弱者"
+	line "對戰了。"
 
-	para "There's no"
-	line "challenge in it."
+	para "一點挑戰性"
+	line "也沒有。"
 	done
 
 BurnedTowerRival_AfterText1:
-	text "…Aw, whatever."
+	text "……算了，無所謂。"
 
-	para "You would never be"
-	line "able to catch a"
-
-	para "legendary #MON"
-	line "anyway."
+	para "反正就算遇上了，"
+	line "你也不可能收服"
+	cont "傳說的寶可夢。"
 	done
 
 BurnedTowerRival_LossText:
-	text "…Humph!"
+	text "……哼！"
 
-	para "This is why I hate"
-	line "battling wimps."
+	para "我最討厭跟弱者"
+	line "對戰了。"
 
-	para "It's just a waste"
-	line "of my time."
+	para "根本浪費時間。"
 	done
 
 BurnedTowerRival_AfterText2:
-	text "Humph!"
+	text "哼！"
 
-	para "What are you doing"
-	line "falling into a"
+	para "竟然掉進洞裡，"
+	line "你還真是蠢啊！"
 
-	para "hole? Some genius"
-	line "you are!"
-
-	para "Serves you right!"
+	para "活該！"
 	done
 
 BurnedTowerEthan_BeforeText:
@@ -302,55 +290,45 @@ BurnedTowerEthan_AfterText:
 	done
 
 BurnedTower1FEusineIntroText:
-	text "EUSINE: My name's"
-	line "EUSINE."
+	text "米那君：我叫"
+	line "米那君。"
 
-	para "I'm on the trail"
-	line "of a #MON named"
-	cont "SUICUNE."
+	para "我正在追尋名為"
+	line "水君的寶可夢。"
 
-	para "And you are…?"
+	para "請問你是……？"
 
-	para "<PLAYER>? Glad to"
-	line "meet you!"
+	para "<PLAYER>嗎？"
+	line "很高興認識你！"
 
-	para "I heard rumors"
-	line "that SUICUNE is in"
+	para "我聽說水君就在這"
+	line "座燒焦塔裡，"
+	cont "所以特地來找。"
 
-	para "this BURNED TOWER,"
-	line "so I came to look."
-
-	para "But where exactly"
-	line "could it be?"
+	para "不過牠究竟躲在"
+	line "哪裡呢？"
 	done
 
 BurnedTower1FEusineText:
-	text "EUSINE: I heard"
-	line "that SUICUNE is in"
+	text "米那君：我聽說"
+	line "水君就在這座"
+	cont "燒焦塔裡。"
 
-	para "this BURNED TOWER,"
-	line "so I came to look."
-
-	para "But where exactly"
-	line "could it be?"
+	para "不過牠究竟躲在"
+	line "哪裡呢？"
 	done
 
 BurnedTower1FMortyText:
-	text "MORTY: ECRUTEAK's"
-	line "GYM LEADER has to"
+	text "松葉：身為緣朱"
+	line "道館館主，必須"
+	cont "研究傳說寶可夢"
 
-	para "study what are"
-	line "said to be the"
+	para "也就是水君、炎帝"
+	line "與雷公的傳說。"
 
-	para "legendary #MON"
-	line "--SUICUNE, ENTEI"
-	cont "and RAIKOU."
-
-	para "EUSINE is here, so"
-	line "I've decided to"
-
-	para "investigate the"
-	line "TOWER with him."
+	para "正好米那君來了，"
+	line "所以我決定跟他"
+	cont "一起調查這座塔。"
 	done
 
 BurnedTower1F_MapEvents:

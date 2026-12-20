@@ -2553,3 +2553,21 @@
 	charmap "薩", $0b, $0a
 	charmap "諦", $0b, $0b
 	charmap "賠", $0b, $0c
+	charmap "仰", $0b, $0d
+	charmap "促", $0b, $0e
+	charmap "凡", $0b, $0f
+	charmap "澄", $0b, $10
+	charmap "誼", $0b, $11
+	charmap "醉", $0b, $12
+	charmap "伎", $0b, $13
+	charmap "嗅", $0b, $14
+	charmap "床", $0b, $15
+	charmap "批", $0b, $16
+	charmap "攤", $0b, $17
+	charmap "艙", $0b, $18
+	charmap "嗦", $0b, $19
+	charmap "嘶", $0b, $1a
+	charmap "惱", $0b, $1b
+	charmap "沛", $0b, $1c
+	charmap "泣", $0b, $1d
+	charmap "葷", $0b, $1e

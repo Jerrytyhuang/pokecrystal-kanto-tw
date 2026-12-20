@@ -98,110 +98,90 @@ EcruteakPokecenter1FPlayerMovement1:
 	step_end
 
 EcruteakPokecenter1F_BillText1:
-	text "Hi, I'm BILL. And"
-	line "who are you?"
+	text "嗨，我叫正輝。"
+	line "請問你是？"
 
-	para "Hmm, <PLAYER>, huh?"
-	line "You've come at the"
-	cont "right time."
+	para "嗯，<PLAYER>嗎？"
+	line "你來得正好！"
 	done
 
 EcruteakPokecenter1F_BillText2:
-	text "I just finished"
-	line "adjustments on my"
-	cont "TIME CAPSULE."
+	text "我剛完成了"
+	line "時空膠囊的調整。"
 
-	para "You know that"
-	line "#MON can be"
-	cont "traded, right?"
+	para "你知道寶可夢"
+	line "可以交換吧？"
 
-	para "My TIME CAPSULE"
-	line "was developed to"
+	para "我開發的時空膠囊"
+	line "能讓你和過去的"
+	cont "世界交換寶可夢。"
 
-	para "enable trades with"
-	line "the past."
+	para "不過過去不存在的"
+	line "東西是不能傳過去"
+	cont "的喔。"
 
-	para "But you can't send"
-	line "anything that"
+	para "要是硬傳過去，"
+	line "過去的電腦可是"
+	cont "會當機的。"
 
-	para "didn't exist in"
-	line "the past."
+	para "所以必須先把過去"
+	line "沒有的東西取下。"
 
-	para "If you did, the PC"
-	line "in the past would"
-	cont "have a breakdown."
+	para "簡單來說，新發現"
+	line "的寶可夢或招式，"
+	cont "都不能放進"
+	cont "時空膠囊。"
 
-	para "So you have to"
-	line "remove anything"
+	para "別擔心，調整已經"
+	line "全部完成了。"
 
-	para "that wasn't around"
-	line "in the past."
+	para "從明天起，各地的"
+	line "寶可夢中心都會"
+	cont "啟用時空膠囊。"
 
-	para "Put simply, no"
-	line "sending new moves"
+	para "我得趕快回滿金市"
+	line "看看家人了。"
 
-	para "or new #MON in"
-	line "the TIME CAPSULE."
-
-	para "Don't you worry."
-	line "I'm done with the"
-	cont "adjustments."
-
-	para "Tomorrow, TIME"
-	line "CAPSULES will be"
-
-	para "running at all"
-	line "#MON CENTERS."
-
-	para "I have to hurry on"
-	line "back to GOLDENROD"
-	cont "and see my folks."
-
-	para "Buh-bye!"
+	para "那麼再見囉！"
 	done
 
 EcruteakPokecenter1FPokefanMText:
-	text "The way the KIMONO"
-	line "GIRLS dance is"
+	text "舞伎們的舞姿真是"
+	line "太美妙了。"
 
-	para "marvelous. Just"
-	line "like the way they"
-	cont "use their #MON."
+	para "跟她們指揮寶可夢"
+	line "的模樣一模一樣！"
 	done
 
 EcruteakPokecenter1FPokefanMTextMobile:
-	text "You must be hoping"
-	line "to battle more"
+	text "你一定很想和更多"
+	line "人對戰吧？"
 
-	para "people, right?"
-	line "There's apparently"
+	para "聽說有個訓練家"
+	line "聚集的地方喔。"
 
-	para "some place where"
-	line "trainers gather."
+	para "你問在哪裡？"
 
-	para "Where, you ask?"
-
-	para "It's a little past"
-	line "OLIVINE CITY."
+	para "就在淺蔥市再過去"
+	line "一點的地方。"
 	done
 
 EcruteakPokecenter1FCooltrainerFText:
-	text "MORTY, the GYM"
-	line "LEADER, is soooo"
-	cont "cool."
+	text "道館館主松葉"
+	line "實在是太帥了！"
 
-	para "His #MON are"
-	line "really tough too."
+	para "他的寶可夢也"
+	line "非常厲害呢。"
 	done
 
 EcruteakPokecenter1FGymGuideText:
-	text "LAKE OF RAGE…"
+	text "憤怒之湖……"
 
-	para "The appearance of"
-	line "a GYARADOS swarm…"
+	para "突然出現大批的"
+	line "暴鯉龍……"
 
-	para "I smell a conspir-"
-	line "acy. I know it!"
+	para "我嗅到了陰謀的"
+	line "味道！絕對沒錯！"
 	done
 
 EcruteakPokecenter1F_MapEvents:

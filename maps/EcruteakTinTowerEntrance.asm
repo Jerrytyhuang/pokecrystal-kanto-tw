@@ -150,129 +150,113 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 	step_end
 
 EcruteakTinTowerEntranceSageText:
-	text "TIN TOWER is off"
-	line "limits to anyone"
+	text "沒有緣朱道館徽章"
+	line "的人，一律禁止"
+	cont "進入鈴鐺塔。"
 
-	para "without ECRUTEAK"
-	line "GYM's BADGE."
-
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "不好意思，"
+	line "請你離開吧。"
 	done
 
 EcruteakTinTowerEntranceSageText_GotFogBadge:
-	text "TIN TOWER is off"
-	line "limits to anyone"
+	text "沒有緣朱道館徽章"
+	line "的人，一律禁止"
+	cont "進入鈴鐺塔。"
 
-	para "without ECRUTEAK"
-	line "GYM's BADGE."
+	para "啊！"
 
-	para "Ah!"
-
-	para "ECRUTEAK's GYM"
-	line "BADGE! Please, go"
-	cont "right through."
+	para "這是緣朱道館的"
+	line "徽章！請進吧。"
 	done
 
 EcruteakTinTowerEntranceSageText_NoClearBell:
-	text "A momentous event"
-	line "has occurred."
+	text "發生了重大的"
+	line "異變。"
 
-	para "I beg your pardon,"
-	line "but I must ask you"
-	cont "to leave."
+	para "非常抱歉，目前"
+	line "無法讓你通過，"
+	cont "請回吧。"
 
-	para "…What soothes the"
-	line "soul…"
+	para "……能撫慰心靈之"
+	line "物……"
 
-	para "The WISE TRIO say"
-	line "things that are so"
-
-	para "very difficult to"
-	line "understand…"
+	para "三賢者大人說的話"
+	line "總是這麼深奧……"
 	done
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
-	text "A momentous event"
-	line "has occurred."
+	text "發生了重大的"
+	line "異變。"
 
-	para "I beg your pardon,"
-	line "but I must ask you"
-	cont "to leave."
+	para "非常抱歉，目前"
+	line "無法讓你通過，"
+	cont "請回吧。"
 
-	para "<……><……><……>"
+	para "…………"
 
-	para "Ah!"
+	para "啊！"
 
-	para "The sound of that"
-	line "CLEAR BELL!"
+	para "這陣透明鈴鐺的"
+	line "聲音……！"
 
-	para "It… It's sublime!"
+	para "真是……太動聽了！"
 
-	para "I've never heard"
-	line "so beautiful a"
-	cont "sound before!"
+	para "我從未聽過如此"
+	line "澄澈優美的音色！"
 
-	para "That bell's chime"
-	line "is indicative of"
-	cont "the bearer's soul."
+	para "這道鈴聲映照出"
+	line "持有者的心靈。"
 
-	para "You…"
+	para "你……"
 
-	para "You may be able to"
-	line "make it through"
-	cont "TIN TOWER."
+	para "也許真的有資格"
+	line "踏進鈴鐺塔。"
 
-	para "Please, do go on."
+	para "請進吧。"
 	done
 
 EcruteakTinTowerEntranceSageText_PleaseDoGoOn:
-	text "Please, do go on."
+	text "請進吧。"
 	done
 
 EcruteakTinTowerEntranceSageText_HeardClearBell:
-	text "That bell's chime"
-	line "is indicative of"
-	cont "the bearer's soul."
+	text "這道鈴聲映照出"
+	line "持有者的心靈。"
 
-	para "You…"
+	para "你……"
 
-	para "You may be able to"
-	line "make it through"
-	cont "TIN TOWER."
+	para "也許真的有資格"
+	line "踏進鈴鐺塔。"
 
-	para "Please, do go on."
+	para "請進吧。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "The TIN TOWER"
-	line "ahead is a nine-"
+	text "前方的鈴鐺塔是"
+	line "一座神聖而美麗"
+	cont "的九層高塔。"
 
-	para "tier tower of"
-	line "divine beauty."
-
-	para "It soothes the"
-	line "soul of all who"
-	cont "see it."
+	para "凡是仰望它的人，"
+	line "心靈都會獲得"
+	cont "平靜。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "The TIN TOWER"
-	line "shook! A #MON"
+	text "鈴鐺塔震動了！"
 
-	para "must have returned"
-	line "to the top!"
+	para "一定是那隻寶可夢"
+	line "回到塔頂了！"
 	done
 
 EcruteakTinTowerEntranceGrampsText:
-	text "Two towers…"
-	line "Two #MON…"
+	text "兩座高塔……"
+	line "兩隻寶可夢……"
 
-	para "But when one"
-	line "burned down, both"
+	para "但其中一座燒毀"
+	line "之後，兩隻寶可夢"
+	cont "便雙雙飛走，"
 
-	para "#MON flew away,"
-	line "never to return."
+	para "再也沒有回來過。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:
