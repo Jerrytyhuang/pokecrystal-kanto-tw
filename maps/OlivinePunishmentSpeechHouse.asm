@@ -20,21 +20,18 @@ OlivinePunishmentSpeechHouseBookshelf1:
 	jumpstd MagazineBookshelfScript
 
 OlivinePunishmentSpeechHouseDadText:
-	text "Along the way to"
-	line "CIANWOOD, there"
+	text "在前往湛藍市的"
+	line "海路上，有四座"
+	cont "無人的孤島。"
 
-	para "are four deserted"
-	line "islands."
-
-	para "Bad kids are taken"
-	line "to the islands as"
-	cont "punishment!"
+	para "不乖的小孩可是"
+	line "會被帶到島上去"
+	cont "受罰的喔！"
 	done
 
 OlivinePunishmentSpeechHouseDaughterText:
-	text "Whenever I get in"
-	line "trouble, Daddy"
-	cont "always scares me."
+	text "每當我調皮搗蛋，"
+	line "爸爸老是這樣嚇我。"
 	done
 
 OlivinePunishmentSpeechHouse_MapEvents:

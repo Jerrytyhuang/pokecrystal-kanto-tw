@@ -14,17 +14,14 @@ SilverCavePokecenter1FGrannyScript:
 	jumptextfaceplayer SilverCavePokecenter1FGrannyText
 
 SilverCavePokecenter1FGrannyText:
-	text "Trainers who seek"
-	line "power climb MT."
+	text "追求強大的訓練家"
+	line "即使明知危機四伏，"
+	cont "仍會攀登白銀山……"
 
-	para "SILVER despite its"
-	line "many dangers…"
-
-	para "With their trusted"
-	line "#MON, they must"
-
-	para "feel they can go"
-	line "anywhere…"
+	para "只要有信賴的"
+	line "寶可夢相伴，他們"
+	cont "一定覺得哪裡都能"
+	cont "去得了……"
 	done
 
 SilverCavePokecenter1F_MapEvents:

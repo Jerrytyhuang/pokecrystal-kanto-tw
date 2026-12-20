@@ -25,9 +25,8 @@ RuinsOfAlphKabutoItemRoomAncientReplica:
 	jumptext RuinsOfAlphKabutoItemRoomAncientReplicaText
 
 RuinsOfAlphKabutoItemRoomAncientReplicaText:
-	text "It's a replica of"
-	line "an ancient #-"
-	cont "MON."
+	text "這是古代寶可夢的"
+	line "複製品。"
 	done
 
 RuinsOfAlphKabutoItemRoom_MapEvents:

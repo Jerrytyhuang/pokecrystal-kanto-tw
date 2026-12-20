@@ -33,29 +33,24 @@ MahoganyRedGyaradosSpeechHouseUnusedBookshelf2: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 MahoganyRedGyaradosSpeechHouseBlackBeltText:
-	text "I heard that a red"
-	line "GYARADOS appeared"
-	cont "at the LAKE."
+	text "聽說湖裡出現了"
+	line "紅色的暴鯉龍。"
 
-	para "That's odd, since"
-	line "even ordinary"
-
-	para "GYARADOS are rare"
-	line "in that lake…"
+	para "真奇怪，平常連"
+	line "一般的暴鯉龍在"
+	cont "那座湖都很少見……"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText:
-	text "My favorite radio"
-	line "program? I'd say"
-	cont "#MON MUSIC."
+	text "我最喜歡的廣播"
+	line "節目？應該就是"
+	cont "寶可夢音樂吧。"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
-	text "I've been hearing"
-	line "laughter on the"
-
-	para "radio…"
-	line "It's creepy."
+	text "收音機裡一直傳來"
+	line "詭異的笑聲……"
+	cont "聽起來真毛骨悚然。"
 	done
 
 MahoganyRedGyaradosSpeechHouse_MapEvents:

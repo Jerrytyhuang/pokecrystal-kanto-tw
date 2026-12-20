@@ -22,29 +22,23 @@ BlackthornPokecenter1FCooltrainerMScript:
 	jumpstd HappinessCheckScript
 
 BlackthornPokecenter1FGentlemanText:
-	text "Deep inside far-"
-	line "off INDIGO PLATEAU"
+	text "在遙遠的石英高原"
+	line "深處，就是寶可夢"
+	cont "聯盟的所在地。"
 
-	para "is the #MON"
-	line "LEAGUE."
-
-	para "I hear the best"
-	line "trainers gather"
-
-	para "there from around"
-	line "the country."
+	para "聽說全國最頂尖的"
+	line "訓練家都會聚集"
+	cont "在那裡呢。"
 	done
 
 BlackthornPokecenter1FTwinText:
-	text "There was this"
-	line "move I just had"
+	text "有個招式我無論"
+	line "如何都想讓我的"
+	cont "寶可夢學會。"
 
-	para "to teach my #-"
-	line "MON."
-
-	para "So I got the MOVE"
-	line "DELETER to make it"
-	cont "forget an HM move."
+	para "所以我拜託忘記"
+	line "老爺爺，幫牠忘掉"
+	cont "一個秘傳招式了。"
 	done
 
 BlackthornPokecenter1F_MapEvents:

@@ -30,53 +30,45 @@ TrainerSailorKent:
 	end
 
 SailorKentSeenText:
-	text "JASMINE must be"
-	line "worried sick about"
-	cont "the #MON here."
+	text "阿蜜肯定非常擔心"
+	line "這裡的寶可夢。"
 
-	para "She won't even"
-	line "smile these days."
+	para "她最近連笑都"
+	line "笑不出來了。"
 	done
 
 SailorKentBeatenText:
-	text "I can't manage a"
-	line "smile either…"
+	text "我也笑不出來了……"
 	done
 
 SailorKentAfterBattleText:
-	text "Speaking of sick,"
-	line "I've heard there's"
-
-	para "a good PHARMACY in"
-	line "CIANWOOD."
+	text "說到生病，聽說"
+	line "湛藍市有一間很靈"
+	cont "的藥房喔。"
 	done
 
 LassConnie1SeenText:
-	text "JASMINE is this"
-	line "city's GYM LEADER."
+	text "阿蜜是這座城市的"
+	line "道館館主。"
 
-	para "I mean to bring"
-	line "her back with me."
+	para "我是來把她帶回"
+	line "道館的。"
 
-	para "Nobody had better"
-	line "get in my way!"
+	para "誰都不准擋我的路！"
 	done
 
 LassConnie1BeatenText:
-	text "Aaack! My #MON!"
+	text "呀啊！我的寶可夢！"
 	done
 
 LassConnie1AfterBattleText:
-	text "Right. Anybody"
-	line "would be worried"
-	cont "if his or her own"
-	cont "#MON were hurt."
+	text "說得也是，自己的"
+	line "寶可夢生病了，"
+	cont "誰都會很擔心的。"
 
-	para "I'll pray for the"
-	line "#MON here, so"
-
-	para "JASMINE can come"
-	line "back to the GYM."
+	para "我會替這裡的寶可夢"
+	line "祈禱，好讓阿蜜能"
+	cont "早點回到道館。"
 	done
 
 OlivineLighthouse4F_MapEvents:

@@ -65,53 +65,43 @@ MountMortar1FInsideHiddenMaxRepel:
 	hiddenitem MAX_REPEL, EVENT_MOUNT_MORTAR_1F_INSIDE_HIDDEN_MAX_REPEL
 
 PokemaniacMillerSeenText:
-	text "I'm not losing"
-	line "this time!"
+	text "這次我絕對不會"
+	line "輸了！"
 	done
 
 PokemaniacMillerBeatenText:
-	text "I lost to some"
-	line "kid…?"
+	text "我竟然輸給一個"
+	line "小鬼……？"
 	done
 
 PokemaniacMillerAfterBattleText:
-	text "A while back, this"
-	line "karate dude wanted"
+	text "前陣子有個空手道"
+	line "大漢找我們對戰，"
+	cont "他強得太離譜了。"
 
-	para "to battle. He was"
-	line "ridiculously good."
+	para "把我們打得落花"
+	line "流水。"
 
-	para "He just thrashed"
-	line "us silly."
-
-	para "He went in deeper"
-	line "saying it was for"
-
-	para "his training. I"
-	line "wonder how he is?"
+	para "他說要繼續修行，"
+	line "就往洞窟深處去了。"
+	cont "不知道他現在怎樣？"
 	done
 
 SupernerdMarkusSeenText:
-	text "Hey! HUGH!"
+	text "喂！阿修！"
 	done
 
 SupernerdMarkusBeatenText:
-	text "I mistook you for"
-	line "someone else…"
+	text "我認錯人了……"
 	done
 
 SupernerdMarkusAfterBattleText:
-	text "I came to explore"
-	line "MT.MORTAR, but I"
+	text "我來探索擂缽山，"
+	line "卻跟搭檔走散了……"
 
-	para "got separated from"
-	line "my partner…"
-
-	para "Did you run into a"
-	line "trainer who uses a"
-
-	para "SEADRA that knows"
-	line "WATERFALL?"
+	para "你有沒有遇見一個"
+	line "帶著會攀瀑的"
+	cont "海刺龍的訓練家？"
 	done
 
 MountMortar1FInside_MapEvents:

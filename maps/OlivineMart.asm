@@ -21,26 +21,23 @@ OlivineMartLassScript:
 	jumptextfaceplayer OlivineMartLassText
 
 OlivineMartCooltrainerFText:
-	text "Do your #MON"
-	line "already know the"
-
-	para "move for carrying"
-	line "people on water?"
+	text "你的寶可夢已經"
+	line "學會載人渡水的"
+	cont "招式了嗎？"
 	done
 
 OlivineMartLassText:
-	text "My BUTTERFREE came"
-	line "from my boyfriend"
-	cont "overseas."
+	text "我的巴大蝶是海外"
+	line "的男朋友送來的。"
 
-	para "It carried some"
-	line "MAIL from him."
+	para "牠還帶著他寫給"
+	line "我的信呢。"
 
-	para "Want to know what"
-	line "it says?"
+	para "想知道裡面寫了"
+	line "什麼嗎？"
 
-	para "Let's see… Nope!"
-	line "It's a secret!"
+	para "讓我想想……不行！"
+	line "這是秘密！"
 	done
 
 OlivineMart_MapEvents:

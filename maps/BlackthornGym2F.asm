@@ -79,48 +79,45 @@ TrainerCooltrainerfFran:
 	end
 
 CooltrainermCodySeenText:
-	text "It's not as if we"
-	line "all use dragon-"
-	cont "type #MON."
+	text "並不是我們所有人"
+	line "都使用龍屬性"
+	cont "寶可夢喔。"
 	done
 
 CooltrainermCodyBeatenText:
-	text "Rats! If only I"
-	line "had a dragon!"
+	text "可惡！要是我也有"
+	line "龍寶可夢的話！"
 	done
 
 CooltrainermCodyAfterBattleText:
-	text "Members of our"
-	line "dragon-user clan"
+	text "我們馴龍一族的"
+	line "成員，必須獲得"
 
-	para "can use dragon"
-	line "#MON only after"
-
-	para "our MASTER allows"
-	line "it."
+	para "長老的認可，"
+	line "才能使用龍屬性"
+	cont "寶可夢。"
 	done
 
 CooltrainerfFranSeenText:
-	text "I can't allow a"
-	line "nameless trainer"
-	cont "past me!"
+	text "我不能讓無名的"
+	line "訓練家從這裡"
+	cont "通過！"
 
-	para "CLAIR would be"
-	line "livid if I did!"
+	para "不然小椿小姐"
+	line "會氣炸的！"
 	done
 
 CooltrainerfFranBeatenText:
-	text "Awww… I lost…"
+	text "啊嗚……我輸了……"
 	done
 
 CooltrainerfFranAfterBattleText:
-	text "Uh-oh… CLAIR is"
-	line "going to be mad…"
+	text "糟了……小椿小姐"
+	line "一定會生氣的……"
 	done
 
 BlackthornGym2FBoulderFellText:
-	text "The boulder fell"
-	line "through!"
+	text "大岩石掉下去了！"
 	done
 
 BlackthornGym2F_MapEvents:

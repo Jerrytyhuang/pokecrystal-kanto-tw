@@ -191,46 +191,38 @@ BurnedTowerB1FEusineMovement1:
 	step_end
 
 BurnedTowerB1FEusineText:
-	text "EUSINE: I dug a"
-	line "hole here, too…"
+	text "米那君：我也從洞口"
+	line "跳下來了……"
 
-	para "I was shocked!"
+	para "真是嚇了一跳！"
 
-	para "SUICUNE raced by"
-	line "like a blur, right"
+	para "水君就在我的眼前"
+	line "像疾風一樣奔馳"
+	cont "過去了！"
 
-	para "in front of my"
-	line "eyes!"
+	para "我追尋水君整整"
+	line "十年，總算親眼"
+	cont "見到了牠。"
 
-	para "For ten years I"
-	line "chased SUICUNE,"
+	para "感動得說不出話！"
 
-	para "and I finally got"
-	line "to see it."
+	para "<PLAYER>，這全都"
+	line "多虧了你！"
 
-	para "I'm all choked up!"
+	para "謝謝你！"
 
-	para "<PLAYER>, I owe"
-	line "this all to you!"
+	para "聽說圓朱市傳說中的"
+	line "寶可夢，會藉著讓"
+	cont "被選中的人類靠近"
+	cont "來考驗對方。"
 
-	para "Thank you!"
+	para "我要去追尋水君的"
+	line "蹤跡了。"
 
-	para "I heard that the"
-	line "legendary #MON"
+	para "<PLAYER>，我們"
+	line "還會再見面的！"
 
-	para "of ECRUTEAK test"
-	line "chosen humans by"
-
-	para "allowing them to"
-	line "get close."
-
-	para "I'm going to track"
-	line "SUICUNE."
-
-	para "<PLAYER>, let's"
-	line "meet again!"
-
-	para "Farewell!"
+	para "就此告別！"
 	done
 
 BurnedTowerB1F_MapEvents:

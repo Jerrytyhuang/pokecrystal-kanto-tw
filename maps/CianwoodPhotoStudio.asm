@@ -26,24 +26,21 @@ CianwoodPhotoStudioFishingGuruScript:
 	end
 
 CianwoodPhotoStudioFishingGuruText_Question:
-	text "You have magnifi-"
-	line "cent #MON with"
-	cont "you."
+	text "你帶著相當出色的"
+	line "寶可夢呢。"
 
-	para "How about a photo"
-	line "for a souvenir?"
+	para "要不要拍張照片"
+	line "留作紀念呢？"
 	done
 
 CianwoodPhotoStudioFishingGuruText_Yes:
-	text "OK! Big smile now!"
+	text "好！露齒笑一個！"
 	done
 
 CianwoodPhotoStudioFishingGuruText_No:
-	text "Oh, that's too"
-	line "bad. I thought it"
-
-	para "would be a great"
-	line "memento…"
+	text "哎呀，真可惜。"
+	line "我還以為這會是"
+	cont "很棒的回憶呢……"
 	done
 
 CianwoodPhotoStudio_MapEvents:

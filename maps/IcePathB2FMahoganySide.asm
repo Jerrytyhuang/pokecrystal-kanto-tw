@@ -24,8 +24,8 @@ IcePathB2FMahoganySideHiddenCarbos:
 	hiddenitem CARBOS, EVENT_ICE_PATH_B2F_MAHOGANY_SIDE_HIDDEN_CARBOS
 
 IcePathB2FMahoganySideBoulderText:
-	text "It's immovably"
-	line "imbedded in ice."
+	text "被緊緊凍在冰裡，"
+	line "完全推不動。"
 	done
 
 IcePathB2FMahoganySide_MapEvents:

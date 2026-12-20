@@ -2579,3 +2579,11 @@
 	charmap "牧", $0b, $24
 	charmap "繆", $0b, $25
 	charmap "蹦", $0b, $26
+	charmap "副", $0b, $27
+	charmap "敞", $0b, $28
+	charmap "罰", $0b, $29
+	charmap "蔽", $0b, $2a
+	charmap "遮", $0b, $2b
+	charmap "陵", $0b, $2c
+	charmap "顛", $0b, $2d
+	charmap "馭", $0b, $2e

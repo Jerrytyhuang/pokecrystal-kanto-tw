@@ -32,31 +32,25 @@ DarkCaveBlackthornEntranceTMSnore:
 	itemball TM_SNORE
 
 DarkCaveBlackthornEntrancePharmacistText1:
-	text "Whoa! You startled"
-	line "me there!"
+	text "哇啊！你嚇了我"
+	line "一跳！"
 
-	para "I had my BLACK-"
-	line "GLASSES on, so I"
+	para "因為戴著黑色眼鏡，"
+	line "我完全沒注意到你。"
 
-	para "didn't notice you"
-	line "at all."
+	para "我在這裡做什麼？"
 
-	para "What am I doing"
-	line "here?"
+	para "喂，別在意那種"
+	line "小事啦。"
 
-	para "Hey, don't you"
-	line "worry about it."
-
-	para "I'll give you a"
-	line "pair of BLACK-"
-	cont "GLASSES, so forget"
-	cont "you saw me, OK?"
+	para "這副黑色眼鏡送你，"
+	line "你就當作沒見過我"
+	cont "好嗎？"
 	done
 
 DarkCaveBlackthornEntrancePharmacistText2:
-	text "BLACKGLASSES ups"
-	line "the power of dark-"
-	cont "type moves."
+	text "黑色眼鏡能提升"
+	line "惡屬性招式的威力。"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

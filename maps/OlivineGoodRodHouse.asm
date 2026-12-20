@@ -39,44 +39,41 @@ GoodRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferGoodRodText:
-	text "OLIVINE is on the"
-	line "sea!"
+	text "淺蔥市靠著大海！"
 
-	para "And if it's on the"
-	line "sea, there are"
-	cont "bound to be fish!"
+	para "既然靠海，海裡"
+	line "一定有魚！"
 
-	para "I've fished here"
-	line "for 30 years."
+	para "我在這裡已經釣了"
+	line "３０年的魚了。"
 
-	para "Would you like to"
-	line "face the sea and"
-	cont "fish?"
+	para "你也想面向大海"
+	line "享受釣魚嗎？"
 	done
 
 GiveGoodRodText:
-	text "Ah, hahah!"
-	line "We have ourselves"
-	cont "a new angler!"
+	text "啊哈哈！"
+	line "又多了一位新的"
+	cont "釣魚同好啦！"
 	done
 
 GaveGoodRodText:
-	text "Fish aren't found"
-	line "in the sea alone."
+	text "魚可不只是在"
+	line "海裡才有喔。"
 
-	para "They go wherever"
-	line "there is water."
+	para "只要有水的地方，"
+	line "就會有魚的蹤影。"
 	done
 
 DontWantGoodRodText:
-	text "Whaaat? You don't"
-	line "like to fish!?"
-	cont "Incomprehensible!"
+	text "什——麼？你不喜歡"
+	line "釣魚！？"
+	cont "真令人難以理解！"
 	done
 
 HaveGoodRodText:
-	text "How are things?"
-	line "Land the big one?"
+	text "近況如何呀？"
+	line "有釣到大魚嗎？"
 	done
 
 OlivineGoodRodHouse_MapEvents:
