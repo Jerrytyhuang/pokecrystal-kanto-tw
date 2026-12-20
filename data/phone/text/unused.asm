@@ -1,3 +1,3 @@
 UnusedPhoneText:
-	text "Good morning."
+	text "早安。"
 	done

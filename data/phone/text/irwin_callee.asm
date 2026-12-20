@@ -1,56 +1,56 @@
 IrwinAnswerPhoneText:
-	text "Hello? @"
+	text "喂？我是"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "here…"
+	text "……"
 
-	para "Hey, <PLAY_G>!"
+	para "嘿，<PLAY_G>！"
 	done
 
 IrwinAnswerPhoneDayText:
-	text "Hello? @"
+	text "喂？我是"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "here…"
+	text "……"
 
-	para "Wow, <PLAY_G>!"
+	para "哇，<PLAY_G>！"
 	done
 
 IrwinAnswerPhoneNiteText:
-	text "Hello? @"
+	text "喂？我是"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "here…"
+	text "……"
 
-	para "Yippee, <PLAY_G>!"
+	para "耶，<PLAY_G>！"
 	done
 
 IrwinGreetText:
-	text "Uh, hello."
-	line "<PLAY_G>?"
+	text "呃，你好。"
+	line "是<PLAY_G>嗎？"
 
-	para "It's your pal,"
+	para "是你的好朋友"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "啦！"
 	done
 
 IrwinGreetDayText:
-	text "Uh, hello,"
-	line "<PLAY_G>?"
+	text "呃，你好。"
+	line "是<PLAY_G>嗎？"
 
-	para "It's your buddy"
+	para "是你的好哥們"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "啦！"
 	done
 
 IrwinGreetNiteText:
-	text "Uh, hello,"
-	line "<PLAY_G>?"
+	text "呃，你好。"
+	line "是<PLAY_G>嗎？"
 
-	para "It's your sidekick"
+	para "是你的好搭檔"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "啦！"
 	done

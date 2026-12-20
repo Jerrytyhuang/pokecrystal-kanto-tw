@@ -1,72 +1,69 @@
 GavenAnswerPhoneText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "嗨，<PLAY_G>！"
+	line "早安！"
 	done
 
 GavenAnswerPhoneDayText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
+	para "嗨，<PLAY_G>！"
 	done
 
 GavenAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
-	line "Good evening!"
+	para "嗨，<PLAY_G>！"
+	line "晚安！"
 	done
 
 GavenGreetText:
-	text "<PLAY_G>, good"
-	line "morning!"
+	text "<PLAY_G>，早安！"
 
-	para "It's me, @"
+	para "是我，@"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text "。"
+	line "最近還好嗎？"
 	done
 
 GavenGreetDayText:
-	text "Hi, <PLAY_G>!"
+	text "嗨，<PLAY_G>！"
 
-	para "It's me, @"
+	para "是我，@"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text "。"
+	line "最近還好嗎？"
 	done
 
 GavenGreetNiteText:
-	text "<PLAY_G>, good"
-	line "evening!"
+	text "<PLAY_G>，晚安！"
 
-	para "It's me, @"
+	para "是我，@"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text "。"
+	line "最近還好嗎？"
 	done
 
 GavenGenericText:
-	text "How are your"
-	line "#MON doing?"
+	text "你的寶可夢們還好"
+	line "嗎？"
 
-	para "My @"
+	para "我的@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "doing as great as"
-	cont "ever."
+	text_start
+	line "狀況還是一如既往"
+	cont "地絕佳。"
 
-	para "Let's keep at it"
-	line "and become #MON"
-	cont "CHAMPS!"
+	para "我們一起努力，成"
+	line "為寶可夢冠軍吧！"
 	done

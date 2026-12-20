@@ -1,66 +1,68 @@
 GinaAnswerPhoneText:
-	text "Hello? This is"
+	text "喂？我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>!"
-	line "Good morning!"
+	para "啊，<PLAY_G>！"
+	line "早安！"
 	done
 
 GinaAnswerPhoneDayText:
-	text "Hello? This is"
+	text "喂？我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>!"
-	line "Hi, how are you?"
+	para "啊，<PLAY_G>！"
+	line "嗨，最近好嗎？"
 	done
 
 GinaAnswerPhoneNiteText:
-	text "Hello? This is"
+	text "喂？我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>!"
-	line "Good evening!"
+	para "啊，<PLAY_G>！"
+	line "晚安！"
 	done
 
 GinaGreetText:
-	text "<PLAY_G>?"
+	text "<PLAY_G>嗎？"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "Good morning!"
+	text "。"
+	line "早安！"
 	done
 
 GinaGreetDayText:
-	text "<PLAY_G>?"
+	text "<PLAY_G>嗎？"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text ". Is"
-	line "this a bad time?"
+	text "。"
+	line "現在方便講電話嗎"
+	cont "？"
 	done
 
 GinaGreetNiteText:
-	text "<PLAY_G>?"
+	text "<PLAY_G>嗎？"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "Got time to chat?"
+	text "。"
+	line "有空聊聊天嗎？"
 	done
 
 GinaGenericText:
-	text "Are your #MON"
-	line "still tough?"
+	text "你的寶可夢們還是"
+	line "那麼強嗎？"
 
-	para "I train every day"
-	line "with @"
+	para "我每天都跟"
+	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "一起"
+	cont "訓練喔。"
 	done

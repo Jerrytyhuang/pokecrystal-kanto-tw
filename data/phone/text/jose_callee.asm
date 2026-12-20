@@ -1,69 +1,70 @@
 JoseAnswerPhoneText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>?"
-	line "Good morning!"
+	para "啊，是<PLAY_G>嗎？"
+	line "早安！"
 	done
 
 JoseAnswerPhoneDayText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>? Hi!"
+	para "啊，是<PLAY_G>嗎？"
+	line "嗨！"
 	done
 
 JoseAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>?"
-	line "Good evening!"
+	para "啊，是<PLAY_G>嗎？"
+	line "晚安！"
 	done
 
 JoseGreetText:
-	text "Oh, <PLAY_G>?"
+	text "啊，是<PLAY_G>嗎？"
 
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	para "嗶嗶！對，是我，"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 JoseGreetDayText:
-	text "Oh, <PLAY_G>?"
+	text "啊，是<PLAY_G>嗎？"
 
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	para "嗶嗶！對，是我，"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 JoseGreetNiteText:
-	text "Oh, <PLAY_G>?"
+	text "啊，是<PLAY_G>嗎？"
 
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	para "嗶嗶！對，是我，"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 JoseGenericText:
-	text "Are your #MON"
-	line "still cooking?"
+	text "你的寶可夢們狀態"
+	line "都還火熱嗎？"
 
-	para "My @"
+	para "我的@"
 	text_ram wStringBuffer4
-	text " has"
-	line "too much energy."
+	text_start
+	line "精力太充沛了。"
 
-	para "Once it takes off,"
-	line "it won't come back"
-	cont "for a while."
+	para "牠一旦飛出去，好"
+	line "一陣子都不會回來"
+	cont "呢。"
 	done

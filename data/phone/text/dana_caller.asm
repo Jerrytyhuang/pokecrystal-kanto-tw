@@ -1,110 +1,99 @@
 DanaTakingPhotosText:
-	text "My @"
+	text "我的@"
 	text_ram wStringBuffer4
-	text " is"
-	line "getting prettier!"
+	text_start
+	line "越來越漂亮了！"
 
-	para "I've been taking"
-	line "photos galore!"
+	para "我幫牠拍了超多張"
+	line "照片呢！"
 	done
 
 DanaDefeatedMonText:
-	text "It took only an"
-	line "instant to KO a"
-	cont "wild @"
+	text "我一瞬間就打倒了"
+	line "野生的@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "It must be because"
-	line "you gave me some"
-
-	para "battling tips last"
-	line "time."
+	para "一定是因為你上次"
+	line "給了我對戰訣竅的"
+	cont "關係。"
 	done
 
 DanaLostAMonText:
-	text "You know what?"
-	line "A wild @"
+	text "你知道嗎？野生的"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "got away from me"
-	line "again."
+	para "又從我手裡逃走了"
+	line "。"
 
-	para "It was so close!"
-	line "Really, just a"
-
-	para "little bit more,"
-	line "and I would've…"
+	para "就差一點點！真的"
+	line "只差那麼一點點，"
+	cont "我就能……"
 	done
 
 DanaBattleRematchText:
-	text "Right now, I'm on"
+	text "我現在在"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "If you're close"
-	line "by, let's battle!"
+	para "如果你在附近的話"
+	line "，來對戰吧！"
 
-	para "I'll be waiting"
-	line "for you!"
+	para "我等你喔！"
 	done
 
 DanaHangUpText:
-	text "See you!"
+	text "再見！"
 	done
 
 DanaFoundItemText:
-	text "You know what?"
-	line "I got a good gift!"
+	text "你知道嗎？我拿到"
+	line "了很棒的禮物喔！"
 
-	para "As I promised,"
-	line "it's yours!"
+	para "照我約定好的，這"
+	line "個送給你！"
 
-	para "I'm sure you'd"
-	line "like it. Come get"
-
-	para "it! I'm waiting on"
-	line "@"
+	para "你一定會喜歡的。"
+	line "快來拿吧！我在"
+	cont "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "等你！"
 	done
 
 DanaCanYouWaitABitLongerText:
-	text "Oh! You wanted a"
-	line "gift, right?"
+	text "啊！你想要禮物對"
+	line "吧？"
 
-	para "I got one, but I"
-	line "want to keep this."
+	para "我雖然拿到一個，"
+	line "但這個我想自己留"
+	cont "著。"
 
-	para "Can you wait a bit"
-	line "longer?"
+	para "你能再多等一下嗎"
+	line "？"
 	done
 
 DanaReminderText:
-	text "Hi! You haven't"
-	line "forgotten about"
+	text "嗨！你不會忘記答"
+	line "應要跟我對戰了吧"
+	cont "？"
 
-	para "your promise to"
-	line "battle me?"
-
-	para "I'm waiting on"
-	line "@"
+	para "我在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done
 
 DanaComePickUpText:
-	text "Hello?"
+	text "喂？"
 
-	para "If you don't come"
-	line "get your present"
+	para "你要是再不來拿禮"
+	line "物，我就要送給別"
+	cont "人囉。"
 
-	para "soon, I'll give it"
-	line "to someone else."
-
-	para "I'm waiting on"
-	line "@"
+	para "我在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done

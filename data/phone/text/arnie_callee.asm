@@ -1,62 +1,64 @@
 ArnieAnswerPhoneText:
-	text "Yeah, hello."
-	line "This is @"
+	text "喂，你好。這裡是"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "…Huh, <PLAY_G>? Yo!"
+	para "……咦，<PLAY_G>？"
+	line "喲！"
 	done
 
 ArnieAnswerPhoneDayText:
-	text "Yeah, hello, you"
-	line "got @"
+	text "喂，你好。這裡是"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "…Huh, <PLAY_G>? Yo!"
+	para "……咦，<PLAY_G>？"
+	line "喲！"
 	done
 
 ArnieAnswerPhoneNiteText:
-	text "Yeah, hello, you"
-	line "got @"
+	text "喂，你好。這裡是"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "…Huh, <PLAY_G>? Yo!"
+	para "……咦，<PLAY_G>？"
+	line "喲！"
 	done
 
 ArnieGreetText:
-	text "Yeah, hello?"
-	line "@"
+	text "喂，你好？"
+	line "我是@"
 	text_ram wStringBuffer3
-	text " calling."
+	text "。"
 
-	para "What are you up"
-	line "to, <PLAY_G>?"
+	para "<PLAY_G>，你在做"
+	line "什麼呀？"
 	done
 
 ArnieGreetDayText:
-	text "Yeah, hello?"
-	line "@"
+	text "喂，你好？"
+	line "我是@"
 	text_ram wStringBuffer3
-	text " calling."
+	text "。"
 
-	para "Where are you now,"
-	line "<PLAY_G>?"
+	para "<PLAY_G>，你現在"
+	line "在哪裡呀？"
 	done
 
 ArnieGreetNiteText:
-	text "Yeah, hello?"
-	line "@"
+	text "喂，你好？"
+	line "我是@"
 	text_ram wStringBuffer3
-	text " calling."
+	text "。"
 
-	para "Are you awake now,"
-	line "<PLAY_G>?"
+	para "<PLAY_G>，你還醒"
+	line "著嗎？"
 	done
 
 ArnieGenericText:
-	text "I bet your #MON"
-	line "are a lot stronger"
-	cont "than before."
+	text "你的寶可夢一定比"
+	line "以前強很多了吧。"
 	done

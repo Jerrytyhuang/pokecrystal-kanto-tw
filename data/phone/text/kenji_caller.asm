@@ -1,63 +1,55 @@
 KenjiHangUpText:
-	text "Anyway, we'll chat"
-	line "again!"
+	text "總之，我們下次再"
+	line "聊！"
 	done
 
 KenjiRemainDedicatedText:
-	text "Are you still on"
-	line "your journey?"
+	text "你還在旅途中嗎？"
 
-	para "I remain dedicated"
-	line "to my training."
+	para "我依然全心投入在"
+	line "修行之中。"
 
-	para "Oooooaaarrrgh!"
+	para "喔喔喔喔啊——！"
 	done
 
 KenjiCallMeBackAnotherTimeText:
-	text "I'm in training"
-	line "now. I apologize,"
+	text "我現在正在修行，"
+	line "非常抱歉，請改天"
+	cont "再打來吧。"
 
-	para "but call me back"
-	line "another time."
-
-	para "Oooooaaarrrgh!"
+	para "喔喔喔喔啊——！"
 	done
 
 KenjiIllHaveTimeToChatTomorrowText:
-	text "I apologize, but I"
-	line "don't have time to"
+	text "抱歉，我修行時沒"
+	line "辦法聊天！"
 
-	para "chat while I am in"
-	line "training!"
+	para "明天就有時間聊了"
+	line "！"
 
-	para "I'll have time to"
-	line "chat tomorrow!"
-
-	para "Yiiihah!"
+	para "咿哈——！"
 	done
 
 KenjiHangUpMorningText:
-	text "I plan to take a"
-	line "lunch break, so"
-
-	para "come see me then!"
-	line "Ayiiiyah!"
+	text "我打算中午休息一"
+	line "下，到時候過來找"
+	cont "我吧！喝呀——！"
 	done
 
 KenjiTakingABreakText:
-	text "I'm taking a break"
-	line "on ROUTE 45!"
+	text "我正在45號道路休"
+	line "息喔！"
 
-	para "Why not drop by if"
-	line "you are free?"
+	para "有空的話要不要順"
+	line "道過來看看呢？"
 	done
 
 KenjiHangUpNightText:
-	text "I rested up over"
-	line "my lunch break."
+	text "午休時充分休息過"
+	line "了。"
 
-	para "Now it's time to"
-	line "resume training!"
+	para "現在該繼續修行了"
+	line "！"
 
-	para "Oooryaah!"
+	para "喔呀啊——！"
 	done

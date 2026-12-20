@@ -1,136 +1,113 @@
 WadeAreYourMonGrowingText:
-	text "Are your #MON"
-	line "growing?"
+	text "你的寶可夢們有在"
+	line "成長嗎？"
 
-	para "My #MON are"
-	line "growing a bit too"
+	para "我的寶可夢長得太"
+	line "快了，讓我有點招"
+	cont "架不住呢！"
 
-	para "quickly for me."
-	line "It's overwhelming!"
-
-	para "@"
+	para "特別是@"
 	text_ram wStringBuffer4
-	text "'s grow-"
-	line "ing especially"
-
-	para "quickly. I think"
-	line "it'll get tough."
+	text_start
+	line "成長得超快，將來"
+	cont "一定會變得很強。"
 	done
 
 WadeDefeatedMonText:
-	text "Oh yeah, we KO'd a"
-	line "wild @"
+	text "對了，我們剛才一"
+	line "擊就打倒了野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text_start
-	para "with one hit a"
-	line "while back."
+	text "。"
 
-	para "It went down so"
-	line "easily, I felt a"
-
-	para "little sorry for"
-	line "the poor thing."
+	para "牠倒得太乾脆了，"
+	line "害我覺得有點可憐"
+	cont "呢。"
 	done
 
 WadeLostAMonText:
-	text "Oh yeah, a wild"
-	line "@"
+	text "對了，剛才有隻野"
+	line "生的@"
 	text_ram wStringBuffer4
-	text " got"
+	text_start
+	cont "在最後關頭溜掉了"
+	cont "。"
 
-	para "away from me at"
-	line "the last second."
-
-	para "I know it's a"
-	line "common #MON…"
-
-	para "But it does annoy"
-	line "me that it got"
-
-	para "away when I almost"
-	line "had it."
+	para "雖然是很常見的寶"
+	line "可夢……但差一點"
+	cont "就抓到卻跑掉，還"
+	cont "是讓人很火大呢。"
 	done
 
 WadeBattleRematchText:
-	text "Do you feel like a"
-	line "#MON battle?"
+	text "想來場寶可夢對戰"
+	line "嗎？"
 
-	para "It won't be like"
-	line "last time!"
+	para "這次可不會像上次"
+	line "一樣了！"
 
-	para "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'll be."
-
-	para "Let me know when"
-	line "you get there."
+	text_start
+	line "等你，到了再叫我"
+	cont "喔。"
 	done
 
 WadeHangUpText:
-	text "See you later!"
+	text "回頭見！"
 	done
 
 WadeBugCatchingContestText:
-	text "The Bug-Catching"
-	line "Contest is at the"
+	text "今天自然公園有舉"
+	line "辦捕蟲大賽喔。"
 
-	para "NATIONAL PARK"
-	line "today."
+	para "<PLAY_G>，你會去"
+	line "參加嗎？"
 
-	para "Are you going,"
-	line "<PLAY_G>?"
-
-	para "I'm trying to make"
-	line "up my mind."
+	para "我還在猶豫要不要"
+	line "去呢。"
 	done
 
 WadeFoundItemText:
-	text "I found all kinds"
-	line "of BERRIES. If you"
+	text "我撿到了各種樹果"
+	line "。如果你要的話，"
+	cont "我分你一些吧。"
 
-	para "want, I'll share"
-	line "some with you."
-
-	para "I'll be waiting on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "等你。"
 	done
 
 WadeNoBerriesText:
-	text "Huh? BERRIES?"
+	text "咦？樹果嗎？"
 
-	para "Sorry, I haven't"
-	line "found any yet."
+	para "抱歉，我還沒撿到"
+	line "呢。"
 
-	para "I'll call you if I"
-	line "find any. Will you"
-	cont "please wait?"
+	para "一撿到我就打給你"
+	line "，再稍微等一下好"
+	cont "嗎？"
 	done
 
 WadeQuickBattleText:
-	text "Let's battle"
-	line "already!"
+	text "快點來對戰吧！"
 
-	para "@"
+	para "我就在@"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 
-	para "Please get here as"
-	line "soon as you can!"
+	para "拜託你盡快過來吧"
+	line "！"
 	done
 
 WadeComeQuickText:
-	text "How come you're"
-	line "not here yet?"
+	text "你怎麼還沒到呀？"
 
-	para "@"
+	para "我就在@"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 
-	para "Please get here as"
-	line "soon as you can!"
+	para "拜託你盡快過來吧"
+	line "！"
 	done

@@ -1,104 +1,100 @@
 TullyMonHasGrownText:
-	text "My @"
+	text "我的@"
 	text_ram wStringBuffer4
-	text " has"
-	line "grown again."
+	text_start
+	line "又長大了一點。"
 
-	para "It was only about"
-	line "so big when I"
-
-	para "caught it, but now"
-	line "it's way bigger."
+	para "剛抓到時大概才這"
+	line "麼點大，現在變得"
+	cont "超大隻的呢。"
 	done
 
 TullyDefeatedMonText:
-	text "Oh yeah, I KO'd a"
-	line "wild @"
+	text "對了，我打倒了一"
+	line "隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "It was huge, like"
-	line "this big even."
+	para "那隻超大，差不多"
+	line "有這麼大喔。"
 
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	para "嘿，在電話裡比劃"
+	line "你也看不到就是了"
+	cont "……"
 	done
 
 TullyLostAMonText:
-	text "Oh yeah, I lost a"
-	line "wild @"
+	text "對了，我讓一隻野"
+	line "生的@"
 	text_ram wStringBuffer4
-	text "."
+	text_start
+	cont "給溜走了。"
 
-	para "It was huge, like"
-	line "this big even."
+	para "那隻超大，差不多"
+	line "有這麼大喔。"
 
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	para "嘿，在電話裡比劃"
+	line "你也看不到就是了"
+	cont "……"
 	done
 
 TullyBattleRematchText:
-	text "We should get a"
-	line "battle going!"
+	text "我們來對戰一場吧"
+	line "！"
 
-	para "I'll be fishing on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "釣魚。"
 
-	para "Swing by if you"
-	line "have the time."
+	para "有空的話就順道過"
+	line "來吧。"
 	done
 
 TullyHangUpText:
-	text "Well, I'll be"
-	line "seeing you."
+	text "好，那回頭見囉。"
 	done
 
 TullyFoundItemText:
-	text "I picked up a good"
-	line "little thing at"
-	cont "the water's edge."
+	text "我在水邊撿到了好"
+	line "東西喔。"
 
-	para "Like I promised,"
-	line "it's yours."
+	para "照我答應的，這個"
+	line "送給你。"
 
-	para "I'll be waiting on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "等你。"
 	done
 
 TullyNoItemText:
-	text "Have I found"
-	line "anything good?"
+	text "問我有沒有撿到好"
+	line "東西嗎？"
 
-	para "Nope, not yet."
-
-	para "It's like fishing,"
-	line "you need patience."
+	para "還沒呢。這跟釣魚"
+	line "一樣，需要耐心。"
 	done
 
 TullyForwardText:
-	text "Yup, TULLY here…"
+	text "對，我是塔利……"
 
-	para "<PLAY_G>? What?"
-	line "You're lost?"
+	para "<PLAY_G>？什麼？"
+	line "你迷路了嗎？"
 
-	para "Our battle will be"
-	line "on @"
+	para "我們對戰的地點在"
+	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "喔。"
 	done
 
 TullyHurryText:
-	text "I've got something"
-	line "good for you."
+	text "我這裡有好東西要"
+	line "給你。"
 
-	para "Hustle over to"
+	para "快點趕來"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "吧。"
 	done

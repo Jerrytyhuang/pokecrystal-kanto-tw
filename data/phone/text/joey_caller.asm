@@ -1,91 +1,78 @@
 JoeyMonLookingSharperText:
-	text "My @"
+	text "我的@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "looking sharper"
-	cont "than before!"
+	text_start
+	line "比以前更帥氣俐落"
+	cont "了！"
 
-	para "I doubt there's a"
-	line "#MON as cool as"
-
-	para "this guy in your"
-	line "party!"
+	para "你隊伍裡大概沒有"
+	line "比這傢伙更酷的寶"
+	cont "可夢吧！"
 	done
 
 JoeyDefeatedMonText:
-	text "Oh yeah, I took"
-	line "down a @"
+	text "對了，我前幾天打"
+	line "倒了一隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text_start
-	para "in the wild the"
-	line "other day."
+	text "。"
 
-	para "It was a cakewalk."
-	line "Well, I guess it"
-
-	para "can't be helped,"
-	line "us being so tough."
+	para "簡直輕而易舉。沒"
+	line "辦法，誰叫我們這"
+	cont "麼強呢！"
 	done
 
 JoeyLostAMonText:
-	text "Oh yeah, I saw a"
-	line "wild @"
+	text "對了，我看到野生"
+	line "的@"
 	text_ram wStringBuffer4
-	text "!"
+	text "了！"
 
-	para "I thought about"
-	line "going for it, but"
+	para "我原本想抓的，但"
+	line "後來還是決定把唯"
 
-	para "I decided to work"
-	line "with my one-and-"
-
-	para "only right to the"
-	line "extreme end."
+	para "一的夥伴鍛鍊到極"
+	line "致！"
 	done
 
 JoeyBattleRematchText:
-	text "Let's get together"
-	line "and battle!"
+	text "我們約出來對戰吧"
+	line "！"
 
-	para "I promise things"
-	line "will be different!"
+	para "我保證這次會不一"
+	line "樣！"
 
-	para "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'll be."
+	text_start
+	line "等你。"
 
-	para "Give me a shout"
-	line "when you come."
+	para "到了再叫我一聲。"
 	done
 
 JoeyHangUpText:
-	text "All right. Later!"
+	text "好啦，回頭見！"
 	done
 
 JoeyDevisingStrategiesText:
-	text "I'm checking out"
+	text "我正在研究"
 	line "@"
 	text_ram wStringBuffer4
-	text "'s moves"
+	text "的招式"
+	cont "，想一些新戰術。"
 
-	para "and devising some"
-	line "strategies."
-
-	para "When I come up"
-	line "with a good one,"
-	cont "let's battle!"
+	para "等我想出好點子，"
+	line "我們再來對戰吧！"
 	done
 
 JoeyReminderText:
-	text "What's keeping"
-	line "you, <PLAYER>!"
+	text "<PLAYER>，你在拖"
+	line "什麼呀！"
 
-	para "Let's get down and"
-	line "battle already!"
+	para "快點過來對戰吧！"
 
-	para "I'm waiting on"
-	line "@"
+	para "我在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done

@@ -1,81 +1,74 @@
 VanceAnswerPhoneText:
-	text "Yes, hello?"
-	line "@"
+	text "喂，你好？"
+	line "我是@"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Morning, <PLAY_G>!"
+	para "早安，<PLAY_G>！"
 
-	para "Are you using bird"
-	line "#MON?"
+	para "你有在培育鳥寶可"
+	line "夢嗎？"
 	done
 
 VanceAnswerPhoneDayText:
-	text "Yes, hello?"
-	line "@"
+	text "喂，你好？"
+	line "我是@"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Hi, <PLAY_G>!"
+	para "嗨，<PLAY_G>！"
 
-	para "Are your bird"
-	line "#MON flying?"
+	para "你的鳥寶可夢都展"
+	line "翅高飛了嗎？"
 	done
 
 VanceAnswerPhoneNiteText:
-	text "Yes, hello?"
-	line "@"
+	text "喂，你好？"
+	line "我是@"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Evening, <PLAY_G>!"
-	line "Are you letting"
-
-	para "your bird #MON"
-	line "see some action?"
+	para "晚安，<PLAY_G>！"
+	line "你有讓你的鳥寶可"
+	cont "夢好好表現嗎？"
 	done
 
 VanceGreetText:
-	text "Good morning,"
-	line "<PLAY_G>!"
+	text "早安，<PLAY_G>！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "!"
-	line "Good morning!"
+	text "！"
+	line "早安！"
 	done
 
 VanceGreetDayText:
-	text "Hi, <PLAY_G>!"
+	text "嗨，<PLAY_G>！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "!"
-	line "Remember me?"
+	text "！"
+	line "還記得我嗎？"
 	done
 
 VanceGreetNiteText:
-	text "Good evening,"
-	line "<PLAY_G>!"
+	text "晚安，<PLAY_G>！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "!"
-	line "Are you free now?"
+	text "！"
+	line "現在有空嗎？"
 	done
 
 VanceGenericText:
-	text "Are you and your"
-	line "#MON fine?"
+	text "你和你的寶可夢都"
+	line "還好嗎？"
 
-	para "My @"
+	para "我的@"
 	text_ram wStringBuffer4
 	text_start
-	line "looks like it will"
+	line "感覺已經強到能跟"
 
-	para "get tough enough"
-	line "to face and beat"
-
-	para "the legendary bird"
-	line "#MON!"
+	para "傳說的鳥寶可夢一"
+	line "決高下了！"
 	done

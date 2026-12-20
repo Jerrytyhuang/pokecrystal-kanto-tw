@@ -1,70 +1,60 @@
 WadeAskNumber1Text:
-	text "You're awesome!"
-	line "I like you!"
+	text "你超厲害的！我喜"
+	line "歡你！"
 
-	para "I look for #MON"
-	line "here every day."
+	para "我每天都在這裡尋"
+	line "找寶可夢。"
 
-	para "When I'm in the"
-	line "grass, I find all"
-	cont "kinds of BERRIES."
+	para "在草叢裡走的時候"
+	line "常會撿到各種樹果"
+	cont "。"
 
-	para "If you'd like,"
-	line "I'll share some."
-
-	para "Could I get your"
-	line "phone number?"
+	para "如果你要的話，我"
+	line "可以分你一些。能"
+	cont "給我電話號碼嗎？"
 	done
 
 WadeAskNumber2Text:
-	text "When I'm in the"
-	line "grass, I find all"
-	cont "kinds of BERRIES."
+	text "在草叢裡走的時候"
+	line "常會撿到各種樹果"
+	cont "。"
 
-	para "If you'd like,"
-	line "I'll share some."
-
-	para "Could I get your"
-	line "phone number?"
+	para "如果你要的話，我"
+	line "可以分你一些。能"
+	cont "給我電話號碼嗎？"
 	done
 
 WadeNumberAcceptedText:
-	text "You'll hear from"
-	line "me as soon as I"
-
-	para "find anything that"
-	line "you might like."
+	text "只要找到你可能會"
+	line "喜歡的東西，我就"
+	cont "馬上打給你。"
 	done
 
 WadeNumberDeclinedText:
-	text "Oh well. Don't be"
-	line "shy if you want to"
-	cont "get my number."
+	text "好吧。如果你改天"
+	line "想要我的號碼，別"
+	cont "客氣儘管說喔。"
 	done
 
 WadePhoneFullText:
-	text "Your phone list"
-	line "has no room for my"
-	cont "number."
+	text "你的電話簿已經沒"
+	line "有空間存我的號碼"
+	cont "了。"
 	done
 
 WadeRematchText:
-	text "I was waiting for"
-	line "you. Let's battle!"
+	text "我等你很久了！來"
+	line "對戰吧！"
 	done
 
 WadeGiftText:
-	text "Good to see you!"
-	line "See? This is what"
-
-	para "I found."
-	line "It's for you!"
+	text "見到你真好！你看"
+	line "，這就是我撿到的"
+	cont "，送給你！"
 	done
 
 WadePackFullText:
-	text "Oops, your PACK's"
-	line "full. Too bad."
-
-	para "You should come"
-	line "back for it later."
+	text "哎呀，你的包包滿"
+	line "了，真可惜。晚點"
+	cont "再來拿吧。"
 	done

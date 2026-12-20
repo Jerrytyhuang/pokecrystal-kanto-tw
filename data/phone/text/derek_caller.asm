@@ -1,105 +1,97 @@
 DerekCheekPinchingText:
-	text "Listen to this."
-	line "My @"
+	text "聽我說喔。只要我"
+	line "捏我@"
 	text_ram wStringBuffer4
 	text_start
-	para "grins happily when"
-	line "I pinch its cheek."
+	para "的臉頰，牠就會開"
+	line "心地笑呢。"
 
-	para "But it never grins"
-	line "for anyone else."
+	para "但牠對其他人都絕"
+	line "對不笑的。"
 
-	para "I must be special."
+	para "我果然是特別的。"
 	done
 
 DerekDefeatedMonText:
-	text "Oh, and recently,"
-	line "my PIKACHU beat a"
-	cont "wild @"
+	text "對了，最近我的皮"
+	line "卡丘打倒了一隻野"
+	cont "生的@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "A wild @"
+	para "可是野生的"
+	line "@"
 	text_ram wStringBuffer4
-	text ","
-	line "I tell you!"
+	text "喔！"
 
-	para "Don't you think"
-	line "that's astounding?"
+	para "你不覺得太驚人了"
+	line "嗎？"
 
-	para "My PIKACHU is"
-	line "awesome!"
-
-	para "My PIKACHU is the"
-	line "greatest!"
+	para "我的皮卡丘超棒的"
+	line "！我的皮卡丘天下"
+	cont "第一！"
 	done
 
 DerekLostAMonText:
-	text "Oh, and I saw a"
-	line "wild @"
+	text "對了，我剛才看到"
+	line "一隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text " a"
-	cont "little while ago."
+	text "。"
 
-	para "But it wasn't very"
-	line "cute, so I left"
+	para "但牠不夠可愛，所"
+	line "以我就放著不管了"
+	cont "……"
 
-	para "it…"
-	line "#MON have to be"
-
-	para "cute. They're no"
-	line "good otherwise."
+	para "寶可夢就是要可愛"
+	line "才行，不可愛就不"
+	cont "合格。"
 	done
 
 DerekHangUpText:
-	text "Well, let's talk"
-	line "again!"
+	text "好啦，下次再聊喔"
+	line "！"
 	done
 
 DerekBugCatchingContestText:
-	text "Did you remember?"
-	line "The Bug-Catching"
-	cont "Contest is today."
+	text "你還記得嗎？今天"
+	line "有捕蟲大賽喔。"
 
-	para "You're going to"
-	line "go, aren't you?"
+	para "你會去參加對吧？"
 
-	para "I think I'll"
-	line "participate with"
-
-	para "PIKACHU to show"
-	line "off its cuteness."
+	para "我也打算帶著皮卡"
+	line "丘去參加，順便炫"
+	cont "耀牠有多可愛。"
 	done
 
 DerekFoundItemText:
-	text "I'd like you to"
-	line "have a NUGGET."
+	text "我想送你一顆金珠"
+	line "。"
 
-	para "My PIKACHU just"
-	line "loves it."
+	para "我的皮卡丘超愛這"
+	line "個的。"
 
-	para "I'm certain your"
-	line "PIKACHU will love"
-	cont "it too!"
+	para "我保證你的皮卡丘"
+	line "也一定會喜歡！"
 	done
 
 DerekLetsGetTogetherText:
-	text "How is your"
-	line "PIKACHU doing?"
+	text "你的皮卡丘最近好"
+	line "嗎？"
 
-	para "Let's get together"
-	line "and brag about our"
-	cont "PIKACHU!"
+	para "我們找時間聚一聚"
+	line "，互相炫耀彼此的"
+	cont "皮卡丘吧！"
 	done
 
 DerekComePickUpText:
-	text "What's wrong?"
+	text "怎麼了嗎？"
 
-	para "I'm waiting on"
-	line "@"
+	para "我在@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "等你喔。"
 
-	para "Come pick this up"
-	line "anytime."
+	para "隨時都可以過來拿"
+	line "喔。"
 	done

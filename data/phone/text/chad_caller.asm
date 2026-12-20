@@ -1,245 +1,197 @@
 ChadObservingWildText:
-	text "I recently began"
-	line "observing wild"
-	cont "@"
+	text "我最近開始觀察野"
+	line "生的@"
 	text_ram wStringBuffer4
-	text "."
+	text "了。"
 
-	para "I've been learning"
-	line "all sorts of new"
+	para "透過觀察，我學到"
+	line "了各式各樣的新知"
+	cont "識。"
 
-	para "things through my"
-	line "observations."
-
-	para "I wish I could"
-	line "become a #MON"
-
-	para "researcher like"
-	line "PROF.OAK soon."
+	para "真希望能早日成為"
+	line "像大木博士一樣的"
+	cont "寶可夢研究學者。"
 	done
 
 ChadDefeatedMonText:
-	text "Oh yes, I managed"
-	line "to knock out a"
-
-	para "wild @"
+	text "對了，我前陣子打"
+	line "倒了一隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text " a"
-	line "while back."
+	text "。"
 
-	para "Well, considering"
-	line "all the studying I"
-
-	para "do every day, it"
-	line "was inevitable."
+	para "嗯，以我每天這麼"
+	line "努力讀書來說，這"
+	cont "也是必然的結果啦"
+	cont "。"
 	done
 
 ChadLostAMonText:
-	text "Oh yes, I came"
-	line "close to catching"
-
-	para "a wild @"
+	text "對了，我差一點就"
+	line "抓到野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text ","
-	line "but it got away."
+	text "，"
+	cont "結果讓牠溜掉了。"
 
-	para "For the longest"
-	line "time, I've been"
-
-	para "wanting to observe"
-	line "@"
+	para "我一直很想好好觀"
+	line "察@"
 	text_ram wStringBuffer4
-	text ". Rats…"
+	text "的說"
+	cont "。可惡……"
 	done
 
 ChadBattleRematchText:
-	text "Want to battle?"
-	line "I have to battle"
+	text "要來對戰嗎？偶爾"
+	line "還是要對戰一下，"
+	cont "手腳才不會生鏽。"
 
-	para "every so often to"
-	line "avoid rusting out."
-
-	para "I'll be on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done
 
 ChadHangUpText:
-	text "See you later!"
+	text "回頭見！"
 	done
 
 ChadBlueGossipText:
-	text "Do you know BLUE?"
+	text "你知道青綠嗎？"
 
-	para "He's PROF.OAK's"
-	line "grandson and a"
+	para "他是大木博士的孫"
+	line "子，也是前任寶可"
+	cont "夢聯盟冠軍喔！"
 
-	para "former #MON"
-	line "LEAGUE CHAMPION!"
-
-	para "He's one super"
-	line "#MON trainer!"
+	para "他真的是位超強的"
+	line "寶可夢訓練家！"
 	done
 
 ChadDaisyGossipText:
-	text "PROF.OAK has a"
-	line "granddaughter"
-	cont "named DAISY."
+	text "大木博士有位名叫"
+	line "娜娜美的孫女。"
 
-	para "When she's around,"
-	line "even the most"
-
-	para "ferocious #MON"
-	line "calm right down."
+	para "只要有她在身邊，"
+	line "再兇猛的寶可夢都"
+	cont "會立刻平靜下來呢"
+	cont "。"
 	done
 
 ChadProfElmGossipText:
-	text "Everyone's talking"
-	line "about PROF.ELM."
+	text "大家都在談論空木"
+	line "博士呢。"
 
-	para "He used to be an"
-	line "assistant to the"
-	cont "great PROF.OAK!"
+	para "他以前竟然是偉大"
+	line "的大木博士的助手"
+	cont "！"
 
-	para "That is so cool!"
-	line "I envy him!"
+	para "這也太酷了吧！我"
+	line "好羨慕他！"
 	done
 
 ChadProfOaksDreamGossipText:
-	text "PROF.OAK's dream"
-	line "is to compile a"
+	text "大木博士的夢想是"
+	line "完成一本包羅萬象"
+	cont "的寶可夢圖鑑。"
 
-	para "comprehensive"
-	line "#DEX."
-
-	para "I envy you for"
-	line "taking part in"
-	cont "that project…"
+	para "真羨慕你能參與那"
+	line "個計畫……"
 	done
 
 ChadKurtGossipText:
-	text "Do you know KURT,"
-	line "the BALL creator?"
+	text "你知道做精靈球的"
+	line "鋼鐵嗎？"
 
-	para "He and PROF.OAK go"
-	line "back a long way."
+	para "他和大木博士可是"
+	line "多年的老交情了。"
 
-	para "I guess great"
-	line "people attract one"
-	cont "another!"
+	para "我想偉大的人總是"
+	line "會互相吸引吧！"
 	done
 
 ChadLeagueGossipText:
-	text "#MON LEAGUE is"
-	line "the great gather-"
-	cont "ing place for all"
+	text "寶可夢聯盟是所有"
+	line "夢想成為冠軍的訓"
+	cont "練家齊聚的殿堂。"
 
-	para "trainers who wish"
-	line "to become CHAMP."
+	para "大木博士還擔任寶"
+	line "可夢聯盟總部的顧"
+	cont "問呢。"
 
-	para "PROF.OAK acts as"
-	line "an advisor to the"
-
-	para "#MON LEAGUE's"
-	line "headquarters."
-
-	para "He really is a"
-	line "great man."
+	para "他真是位偉大的人"
+	line "物啊。"
 	done
 
 ChadPokemonTalkGossipText:
-	text "PROF.OAK'S #MON"
-	line "TALK is a popular"
-	cont "radio show, right?"
+	text "「大木博士的寶可"
+	line "夢講座」是很受歡"
+	cont "迎的廣播節目吧？"
 
-	para "Did you know that"
-	line "he was going to"
+	para "你知道嗎，他原本"
+	line "打算婉拒這個節目"
+	cont "的喔。"
 
-	para "turn down the show"
-	line "at first?"
+	para "但胡桃的熱情與堅"
+	line "持最後打動了他。"
 
-	para "But MARY's energy"
-	line "and persistence"
-	cont "wore him down."
-
-	para "So we have MARY to"
-	line "thank for it!"
+	para "所以我們真的該好"
+	line "好感謝胡桃呢！"
 	done
 
 ChadProfOakTrainerGossipText:
-	text "PROF.OAK used to"
-	line "be a trainer a"
-	cont "long time ago."
+	text "大木博士很久以前"
+	line "也曾是位訓練家。"
 
-	para "But rather than"
-	line "battling, he found"
+	para "但比起對戰，他覺"
+	line "得寶可夢本身更令"
+	cont "他著迷。"
 
-	para "#MON themselves"
-	line "to be interesting."
-
-	para "So he abandoned"
-	line "his training to"
-
-	para "focus on becoming"
-	line "a researcher."
+	para "於是他放下訓練，"
+	line "專心成為了一名研"
+	cont "究學者。"
 	done
 
 ChadDaisyTeaGossipText:
-	text "PROF.OAK has a"
-	line "granddaughter"
-	cont "named DAISY."
+	text "大木博士有位名叫"
+	line "娜娜美的孫女。"
 
-	para "She has tea every"
-	line "day for an hour"
+	para "她每天下午三點都"
+	line "會喝一小時的下午"
+	cont "茶喔。"
 
-	para "from three in the"
-	line "afternoon."
-
-	para "I wish I could"
-	line "join her for tea"
-
-	para "and chat about"
-	line "PROF.OAK."
+	para "真希望我也能跟她"
+	line "一起喝茶，聊聊大"
+	cont "木博士的事。"
 	done
 
 ChadProfOakTravelingGossipText:
-	text "Did you know?"
-	line "PROF.OAK traveled"
+	text "你知道嗎？大木博"
+	line "士年輕時曾經周遊"
+	cont "世界各地喔。"
 
-	para "all over the world"
-	line "when he was young."
+	para "他在旅途中一定自"
+	line "然而然地學到了許"
+	cont "多寶可夢的知識。"
 
-	para "While traveling,"
-	line "he must've learned"
-
-	para "about #MON"
-	line "naturally."
-
-	para "I envy him…"
-	line "I'd like to travel"
-
-	para "and learn about"
-	line "things too…"
+	para "真羨慕他……我也"
+	line "想四處旅行、增廣"
+	cont "見聞呢……"
 	done
 
 ChadGoingToStudyHardText:
-	text "I'm going to study"
-	line "hard so PROF.OAK"
-
-	para "will make me his"
-	line "assistant!"
+	text "我要更加努力讀書"
+	line "，讓大木博士收我"
+	cont "當助手！"
 	done
 
 ChadReminderText:
-	text "Do you remember"
-	line "about our battle?"
+	text "你還記得我們約好"
+	line "要對戰嗎？"
 
-	para "The place is"
-	line "@"
+	para "地點在@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "Hurry over--I'm"
-	line "waiting."
+	para "快過來吧，我等著"
+	line "你喔。"
 	done

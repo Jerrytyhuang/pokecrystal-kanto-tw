@@ -1,67 +1,65 @@
 ErinMonIsMuchStrongerText:
 	text_ram wStringBuffer3
-	text "'s @"
+	text "的@"
 	text_ram wStringBuffer4
 	text_start
-	line "is much stronger"
-	cont "than before!"
+	line "比以前強上許多囉"
+	cont "！"
 	done
 
 ErinDefeatedMonText:
-	text "And, and…"
-	line "I just battled and"
-	cont "beat @"
+	text "而且、而且……"
+	line "我剛才對戰打倒了"
+	cont "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "I've raised my"
-	line "#MON properly!"
+	para "我真的有把寶可夢"
+	line "培育得很好喔！"
 	done
 
 ErinLostAMonText:
-	text "But, but…"
+	text "可是、可是……"
 
-	para "A wild @"
+	para "野生的@"
 	text_ram wStringBuffer4
 	text_start
-	line "got away from me"
+	line "又從我眼前逃走了"
 
-	para "again. It's just"
-	line "not fair!"
+	para "。真是不公平！"
 	done
 
 ErinBattleRematchText:
-	text "I'm ERIN. Want to"
-	line "battle me again?"
+	text "我是艾琳。要不要"
+	line "再跟我對戰一次？"
 
-	para "I won't lose this"
-	line "time!"
+	para "這次我不會輸了！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done
 
 ErinHangUpText:
-	text "See you. Bye-bye!"
+	text "再見，掰掰！"
 	done
 
 ErinWorkingHardText:
-	text "I'm working hard"
-	line "to raise my"
-	cont "#MON!"
+	text "我正非常努力地培"
+	line "育我的寶可夢！"
 
-	para "Come back for"
-	line "another battle!"
+	para "記得再來跟我對戰"
+	line "喔！"
 	done
 
 ErinComeBattleText:
-	text "Oh, <PLAY_G>!"
-	line "Come battle ERIN!"
+	text "啊，<PLAY_G>！"
+	line "快來跟艾琳對戰吧"
+	cont "！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done

@@ -2615,3 +2615,35 @@
 	charmap "袖", $0b, $48
 	charmap "賦", $0b, $49
 	charmap "齣", $0b, $4a
+	charmap "俐", $0b, $4b
+	charmap "倖", $0b, $4c
+	charmap "偵", $0b, $4d
+	charmap "僥", $0b, $4e
+	charmap "划", $0b, $4f
+	charmap "勾", $0b, $51
+	charmap "卦", $0b, $52
+	charmap "叼", $0b, $53
+	charmap "唸", $0b, $54
+	charmap "嗓", $0b, $55
+	charmap "嗤", $0b, $56
+	charmap "婉", $0b, $57
+	charmap "屁", $0b, $58
+	charmap "帖", $0b, $59
+	charmap "押", $0b, $5a
+	charmap "挫", $0b, $5b
+	charmap "昂", $0b, $5c
+	charmap "津", $0b, $5d
+	charmap "皆", $0b, $5e
+	charmap "眨", $0b, $5f
+	charmap "碗", $0b, $60
+	charmap "穫", $0b, $61
+	charmap "緞", $0b, $62
+	charmap "肥", $0b, $63
+	charmap "莫", $0b, $64
+	charmap "謙", $0b, $65
+	charmap "貫", $0b, $66
+	charmap "蹭", $0b, $67
+	charmap "酸", $0b, $68
+	charmap "銷", $0b, $69
+	charmap "鏽", $0b, $6a
+	charmap "韻", $0b, $6b

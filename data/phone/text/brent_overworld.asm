@@ -1,62 +1,60 @@
 BrentAskNumber1Text:
-	text "By the way, you're"
-	line "a #MANIAC…"
+	text "話說回來，你也是"
+	line "個怪獸狂吧……"
 
-	para "I can tell."
-	line "Yes, you are."
+	para "我看得出來，沒錯"
+	line "，你就是。"
 
-	para "But your knowledge"
-	line "is shallow still!"
+	para "不過你的知識還太"
+	line "淺薄了！"
 
-	para "Do you know BILL?"
-	line "He's an incredible"
+	para "你知道正輝嗎？他"
+	line "是位了不起的怪獸"
+	cont "狂，我超崇拜他。"
 
-	para "#MANIAC."
-	line "I revere him."
+	para "我把我知道關於正"
+	line "輝的一切都教你，"
 
-	para "I'll teach you all"
-	line "I know about BILL,"
-
-	para "so leave me your"
-	line "phone number."
+	para "把你的電話號碼留"
+	line "給我吧。"
 	done
 
 BrentAskNumber2Text:
-	text "I'll teach you all"
-	line "I know about BILL,"
+	text "我把我知道關於正"
+	line "輝的一切都教你，"
 
-	para "so leave me your"
-	line "phone number."
+	para "把你的電話號碼留"
+	line "給我吧。"
 	done
 
 BrentNumberAcceptedText:
-	text "BILL--he's more"
-	line "than amazing!"
+	text "正輝——他簡直太"
+	line "神了！"
 
-	para "To be a #MANIAC"
-	line "like him someday…"
+	para "總有一天成為像他"
+	line "一樣的怪獸狂……"
 
-	para "That's my dream."
+	para "這就是我的夢想。"
 	done
 
 BrentNumberDeclinedText:
-	text "You're going to"
-	line "regret it…"
+	text "你一定會後悔的…"
 
-	para "And I won't care…"
+	para "到時候我可不管你"
+	line "……"
 	done
 
 BrentPhoneFullText:
-	text "Huh? Your phone"
-	line "list's full."
+	text "咦？你的電話簿滿"
+	line "了。"
 
-	para "A #MANIAC has"
-	line "to be more tidy!"
+	para "身為怪獸狂要更懂"
+	line "得整理才行啊！"
 	done
 
 BrentRematchText:
-	text "I've been waiting."
+	text "我等你很久了。"
 
-	para "Look, check out my"
-	line "#MON!"
+	para "看好了，見識一下"
+	line "我的寶可夢吧！"
 	done

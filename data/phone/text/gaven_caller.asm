@@ -1,85 +1,76 @@
 GavenMonGreaterThanImaginedText:
-	text "My @"
+	text "我的@"
 	text_ram wStringBuffer4
 	text_start
-	line "might be greater"
-	cont "than I imagined."
+	line "可能比我想像中還"
+	cont "要優秀。"
 
-	para "I doubt I'll see a"
-	line "@"
+	para "我覺得很難再看到"
+	line "比牠更出色的"
+	cont "@"
 	text_ram wStringBuffer4
-	text " that's"
-	cont "better than mine."
+	text "了。"
 	done
 
 GavenDefeatedMonText:
-	text "Oh, and I managed"
-	line "to barely defeat"
-
-	para "@"
+	text "對了，前幾天我好"
+	line "不容易才打倒一隻"
+	cont "@"
 	text_ram wStringBuffer4
-	text " the"
-	line "other day."
+	text "。"
 
-	para "I've never seen a"
-	line "@"
+	para "我從沒見過那麼強"
+	line "的@"
 	text_ram wStringBuffer4
-	text " get"
-	cont "that strong…"
+	text "……"
 
-	para "You shouldn't let"
-	line "your guard down,"
-
-	para "even against a"
-	line "#MON you're"
-	cont "used to seeing."
+	para "就算是平常看慣的"
+	line "寶可夢，也絕對不"
+	cont "能掉以輕心啊。"
 	done
 
 GavenLostAMonText:
-	text "And a while back,"
-	line "I tried to catch a"
-	cont "wild @"
+	text "還有前陣子，我想"
+	line "收服一隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "But it managed to"
-	line "elude me."
+	para "結果讓牠給溜走了"
+	line "。"
 
-	para "One wrong decision"
-	line "could mean total"
-
-	para "failure… You ought"
-	line "to be careful too."
+	para "一步走錯就滿盤皆"
+	line "輸……你也要多加"
+	cont "小心啊。"
 	done
 
 GavenBattleRematchText:
-	text "Let's battle!"
+	text "來對戰吧！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "等你。"
 
-	para "Give me a shout"
-	line "when you're close."
+	para "到附近時再叫我一"
+	line "聲。"
 	done
 
 GavenHangUpText:
-	text "OK, I'll talk to"
-	line "you soon!"
+	text "好，那回頭再聊！"
 	done
 
 GavenHangUpNotThursdayText:
-	text "I obsess over how"
-	line "to beat you."
+	text "我滿腦子都在想該"
+	line "怎麼打贏你呢。"
 	done
 
 GavenReminderText:
-	text "<PLAY_G>, why"
-	line "aren't you here?"
+	text "<PLAY_G>，你怎麼"
+	line "還沒來？"
 
-	para "I'll take you down"
-	line "with @"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "把你打倒的！"
 	done

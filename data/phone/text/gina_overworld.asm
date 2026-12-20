@@ -1,67 +1,63 @@
 GinaAskNumber1Text:
-	text "Whenever I see a"
-	line "strong trainer, I"
+	text "只要看到強大的訓"
+	line "練家，我就想當他"
+	cont "們的啦啦隊。"
 
-	para "want to be their"
-	line "cheerleader."
+	para "我散步的時候偶爾"
+	line "會撿到道具。"
 
-	para "When I'm on my"
-	line "walk, I sometimes"
-	cont "pick up items."
+	para "如果撿到什麼，就"
+	line "送給你吧！"
 
-	para "If I get anything,"
-	line "you can have it!"
+	para "願意把電話號碼給"
+	line "我嗎？"
 
-	para "Want to give me"
-	line "your number?"
-
-	para "I'll call as soon"
-	line "as I get anything."
+	para "一撿到東西我就馬"
+	line "上打給你。"
 	done
 
 GinaAskNumber2Text:
-	text "If I find an item,"
-	line "you can have it!"
+	text "只要撿到道具就送"
+	line "給你喔！"
 
-	para "Want to give me"
-	line "your number?"
+	para "願意把電話號碼給"
+	line "我嗎？"
 	done
 
 GinaNumberAcceptedText:
-	text "I'll call as soon"
-	line "as I get anything!"
+	text "一撿到東西我就馬"
+	line "上打給你！"
 	done
 
 GinaNumberDeclinedText:
-	text "Is that so? Well,"
-	line "I'll still be"
-	cont "rooting for you!"
+	text "這樣啊？沒關係，"
+	line "我還是會替你加油"
+	cont "的！"
 	done
 
 GinaPhoneFullText:
-	text "But your phone is"
-	line "all filled up!"
+	text "可是你的電話簿已"
+	line "經滿了耶！"
 	done
 
 GinaRematchText:
-	text "I've been waiting!"
+	text "我等你好久了！"
 
-	para "I've gotten a bit"
-	line "better at this!"
+	para "我現在進步了不少"
+	line "喔！"
 	done
 
 GinaGiftText:
-	text "So you're finally"
-	line "here!"
+	text "你終於來啦！"
 
-	para "I think this will"
-	line "make you happy."
+	para "我想這個一定會讓"
+	line "你很開心的。"
 	done
 
 GinaPackFullText:
-	text "Your PACK looks"
-	line "completely full."
+	text "你的包包看起來完"
+	line "全滿了呢。"
 
-	para "I'll have to hold"
-	line "on to this."
+	para "那我先幫你保管吧"
+	line "。"
 	done

@@ -1,71 +1,63 @@
 AlanAskNumber1Text:
-	text "Reading textbooks"
-	line "is worthwhile"
-	cont "every so often."
+	text "偶爾讀讀課本還是"
+	line "很有價值的。"
 
-	para "When I'm reading"
-	line "and walking, I"
-	cont "have to look down."
+	para "我邊走邊看書時，"
+	line "視線都會朝下看，"
 
-	para "So I notice items"
-	line "on the ground."
+	para "所以很容易注意到"
+	line "地上的道具。"
 
-	para "Next time I find"
-	line "something, I'll"
-	cont "give it to you."
+	para "下次我撿到什麼東"
+	line "西，就送給你吧。"
 
-	para "May I have your"
-	line "phone number?"
+	para "可以給我你的電話"
+	line "號碼嗎？"
 	done
 
 AlanAskNumber2Text:
-	text "If I find some-"
-	line "thing, it's yours."
+	text "我只要撿到東西，"
+	line "就送給你。"
 
-	para "So may I have your"
-	line "phone number?"
+	para "所以可以給我你的"
+	line "電話號碼嗎？"
 	done
 
 AlanNumberAcceptedText:
-	text "I'll call you as"
-	line "soon as I find"
-
-	para "something. You can"
-	line "count on it!"
+	text "一撿到東西我就會"
+	line "打電話給你，包在"
+	cont "我身上！"
 	done
 
 AlanNumberDeclinedText:
-	text "Oh… I thought it"
-	line "would be a good"
-
-	para "break to call you"
-	line "when I'm studying…"
+	text "喔……我還以為讀"
+	line "書累了可以打給你"
+	cont "休息一下呢……"
 	done
 
 AlanPhoneFullText:
-	text "There's no room"
-	line "for my number."
+	text "你的電話簿滿了，"
+	line "存不下我的號碼。"
 	done
 
 AlanRematchText:
-	text "I waited around"
-	line "for you!"
+	text "我等你好久了！"
 
-	para "I'm thoroughly"
-	line "prepared today!"
+	para "我今天可是做好萬"
+	line "全準備了喔！"
 	done
 
 AlanGiftText:
-	text "This, this! This"
-	line "is yours! Ta-da!"
+	text "這個、這個！這個"
+	line "給你！登登！"
 	done
 
 AlanPackFullText:
-	text "Whoops!"
+	text "哎呀！"
 
-	para "You can't carry"
-	line "any more items!"
+	para "你的道具已經帶滿"
+	line "了呢！"
 
-	para "I'll hold it until"
-	line "next time."
+	para "我先幫你收著，下"
+	line "次再拿吧。"
 	done

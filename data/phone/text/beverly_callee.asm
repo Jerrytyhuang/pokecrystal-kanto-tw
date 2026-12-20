@@ -1,68 +1,68 @@
 BeverlyAnswerPhoneText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh! Good morning,"
-	line "<PLAYER>."
+	para "啊！早安，"
+	line "<PLAYER>。"
 	done
 
 BeverlyAnswerPhoneDayText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh! Good day,"
-	line "<PLAYER>."
+	para "啊！你好，"
+	line "<PLAYER>。"
 	done
 
 BeverlyAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh! Good evening,"
-	line "<PLAYER>."
+	para "啊！晚安，"
+	line "<PLAYER>。"
 	done
 
 BeverlyGreetText:
-	text "Hello, <PLAYER>."
-	line "Good morning."
+	text "你好，<PLAYER>。"
+	line "早安。"
 
-	para "This is @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "Were you asleep?"
+	text "。"
+	line "你還在睡嗎？"
 	done
 
 BeverlyGreetDayText:
-	text "Hi, <PLAYER>."
-	line "This is @"
+	text "嗨，<PLAYER>。"
+	line "我是@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "How are you doing?"
+	para "最近過得好嗎？"
 	done
 
 BeverlyGreetNiteText:
-	text "Hi, <PLAYER>."
-	line "This is @"
+	text "嗨，<PLAYER>。"
+	line "我是@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Were you awake?"
+	para "你還醒著嗎？"
 	done
 
 BeverlyGenericText:
-	text "Keeping your"
-	line "#MON happy?"
+	text "你的寶可夢們都開"
+	line "心嗎？"
 
-	para "My @"
+	para "我的@"
 	text_ram wStringBuffer4
-	text " is"
-	line "healthy. It eats a"
-	cont "lot every day."
+	text_start
+	line "很健康，每天都吃"
+	cont "很多呢。"
 	done

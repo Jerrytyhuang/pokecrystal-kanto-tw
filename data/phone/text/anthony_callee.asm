@@ -1,73 +1,70 @@
 AnthonyAnswerPhoneText:
-	text "Yeah, @"
+	text "喔，我是登山男"
+	line "@"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
+	text "。"
 
-	para "Ah, <PLAYER>!"
+	para "啊，是<PLAYER>！"
 	done
 
 AnthonyAnswerPhoneDayText:
-	text "Yeah, @"
+	text "喔，我是登山男"
+	line "@"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
+	text "。"
 
-	para "Ah, <PLAYER>,"
-	line "right?"
+	para "啊，是<PLAYER>吧"
+	line "？"
 	done
 
 AnthonyAnswerPhoneNiteText:
-	text "Yeah, @"
+	text "喔，我是登山男"
+	line "@"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
+	text "。"
 
-	para "Ah, <PLAYER>, isn't"
-	line "it?"
+	para "啊，是<PLAYER>對"
+	line "吧？"
 	done
 
 AnthonyGreetText:
-	text "Yo, <PLAYER>?"
+	text "喲，<PLAYER>嗎？"
 
-	para "This is @"
+	para "我是登山男"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "the HIKER!"
+	text "！"
 	done
 
 AnthonyGreetDayText:
-	text "Hey, is this"
-	line "<PLAYER>?"
+	text "嗨，是<PLAYER>嗎"
+	line "？"
 
-	para "This is @"
+	para "我是登山男"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "the HIKER!"
+	text "！"
 	done
 
 AnthonyGreetNiteText:
-	text "<PLAYER>, you still"
-	line "awake?"
+	text "<PLAYER>，你還沒"
+	line "睡嗎？"
 
-	para "This is @"
+	para "我是登山男"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "the HIKER!"
+	text "！"
 	done
 
 AnthonyGenericText:
-	text "Are your #MON"
-	line "as feisty as ever?"
+	text "你的寶可夢還是一"
+	line "樣生龍活虎嗎？"
 
-	para "My @"
+	para "我和@"
 	text_ram wStringBuffer4
-	text " and"
-	line "me--we have energy"
+	text_start
+	line "精力多到用不完，"
 
-	para "to burn. We hike"
-	line "up mountains every"
-
-	para "day to work out"
-	line "all our energy."
+	para "每天都去爬山消耗"
+	line "體力呢！"
 	done

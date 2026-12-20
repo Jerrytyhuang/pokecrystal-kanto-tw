@@ -1,80 +1,69 @@
 HueyAskNumber1Text:
-	text "Cool! That's the"
-	line "first time I've"
-	cont "lost in a while!"
+	text "酷！這是我好久以"
+	line "來第一次輸呢！"
 
-	para "Hey, give me your"
-	line "phone number."
+	para "嘿，把你的電話號"
+	line "碼給我。"
 
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	para "跟你對戰很過癮，"
+	line "等我變強了再打給"
+	cont "你！"
 	done
 
 HueyAskNumber2Text:
-	text "Hey, give me your"
-	line "phone number."
+	text "嘿，把你的電話號"
+	line "碼給我。"
 
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	para "跟你對戰很過癮，"
+	line "等我變強了再打給"
+	cont "你！"
 	done
 
 HueyNumberAcceptedText:
-	text "Hey, let's battle"
-	line "again!"
+	text "嘿，下次再對戰吧"
+	line "！"
 	done
 
 HueyNumberDeclinedText:
-	text "Looks like you're"
-	line "a wimp…"
+	text "看來你是個膽小鬼"
+	line "呢……"
 	done
 
 HueyPhoneFullText:
-	text "Hey! Your phone's"
-	line "already full!"
+	text "嘿！你的電話簿已"
+	line "經滿了啦！"
 	done
 
 HueyRematchText:
-	text "Hey! I'm tired of"
-	line "waiting for you!"
+	text "嘿！我等你等到都"
+	line "快睡著了！"
 	done
 
 HueyPackFullText:
-	text "Oh… Your PACK's"
-	line "full. I'll give it"
-	cont "to you later."
+	text "喔……你的包包滿"
+	line "了，晚點再給你吧"
+	cont "。"
 	done
 
 HueyRematchGiftText:
-	text "Man! You're as"
-	line "tough as ever!"
+	text "天啊！你還是那麼"
+	line "強！"
 
-	para "I've battled you"
-	line "over and over, but"
+	para "<PLAYER>，我跟你"
+	line "打了一次又一次，"
+	cont "卻連一次都沒贏過"
+	cont "。"
 
-	para "<PLAYER>, I haven't"
-	line "won once."
+	para "我買了一堆道具想"
+	line "強化寶可夢，但還"
+	cont "是沒用……"
 
-	para "I bought tons of"
-	line "items to toughen"
+	para "光靠道具果然不是"
+	line "辦法啊。"
 
-	para "up my #MON, but"
-	line "to no avail…"
+	para "一定是這樣沒錯…"
 
-	para "Items alone aren't"
-	line "the answer."
-
-	para "That must be what"
-	line "it is…"
-
-	para "Here, take this,"
-	line "<PLAYER>."
-
-	para "I won't be needing"
-	line "it anymore…"
+	para "拿去吧，<PLAYER>"
+	line "。我已經不需要這"
+	cont "個了……"
 	done

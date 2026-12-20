@@ -1,70 +1,67 @@
 ToddAnswerPhoneText:
-	text "Yes? This is"
+	text "喂？我是"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
+	text "。"
 
-	para "Hey, <PLAY_G>!"
+	para "嘿，<PLAY_G>！"
 	done
 
 ToddAnswerPhoneDayText:
-	text "Yes? This is"
+	text "喂？我是"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
+	text "。"
 
-	para "This must be"
-	line "<PLAY_G>."
+	para "這一定是<PLAY_G>"
+	line "吧。"
 	done
 
 ToddAnswerPhoneNiteText:
-	text "Yes? This is"
+	text "喂？我是"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
+	text "。"
 
-	para "Ah, <PLAY_G>!"
+	para "啊，<PLAY_G>！"
 	done
 
 ToddGreetText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "<PLAY_G>, right?"
+	para "是<PLAY_G>對吧？"
 	done
 
 ToddGreetDayText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "<PLAY_G>, what are"
-	line "you doing?"
+	para "<PLAY_G>，你在做"
+	line "什麼呢？"
 	done
 
 ToddGreetNiteText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "<PLAY_G>, sorry to"
-	line "call you so late."
+	para "<PLAY_G>，抱歉這"
+	line "麼晚還打給你。"
 	done
 
 ToddGenericText:
-	text "How do you raise"
-	line "your #MON?"
+	text "你都是怎麼培育寶"
+	line "可夢的呀？"
 
-	para "I do all sorts"
-	line "of things, like"
+	para "我什麼方法都試過"
+	line "，像是寄放在培育"
 
-	para "leaving them in"
-	line "DAY-CARE and"
-
-	para "toughening them up"
-	line "with items."
+	para "屋，還有用道具強"
+	line "化牠們之類的。"
 	done

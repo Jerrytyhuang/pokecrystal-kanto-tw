@@ -1,62 +1,55 @@
 TiffanyAskNumber1Text:
-	text "Hi! You like"
-	line "CLEFAIRY too?"
+	text "嗨！你也喜歡皮皮"
+	line "嗎？"
 
-	para "They're so very"
-	line "cute, aren't they?"
+	para "牠們真的超級可愛"
+	line "對吧？"
 
-	para "I think we can be"
-	line "good friends!"
+	para "我覺得我們一定能"
+	line "成為好朋友！"
 
-	para "I want to know"
-	line "your phone number!"
-
-	para "Let's talk about"
-	line "CLEFAIRY!"
+	para "我想知道你的電話"
+	line "號碼！我們一起聊"
+	cont "皮皮吧！"
 	done
 
 TiffanyAskNumber2Text:
-	text "I want to know"
-	line "your phone number!"
-
-	para "Let's talk about"
-	line "CLEFAIRY!"
+	text "我想知道你的電話"
+	line "號碼！我們一起聊"
+	cont "皮皮吧！"
 	done
 
 TiffanyNumberAcceptedText:
-	text "Isn't my CLEFAIRY"
-	line "super-adorable?"
+	text "我的皮皮是不是超"
+	line "級無敵可愛呀？"
 	done
 
 TiffanyNumberDeclinedText:
-	text "Aww… Oh well."
-	line "Look for me if you"
-
-	para "want to talk about"
-	line "CLEFAIRY."
+	text "啊……好吧。如果"
+	line "你想聊皮皮的話再"
+	cont "來找我喔。"
 	done
 
 TiffanyPhoneFullText:
-	text "Oh? Your phone"
-	line "registry is full."
+	text "咦？你的電話簿已"
+	line "經滿了呢。"
 	done
 
 TiffanyRematchText:
-	text "There you are!"
+	text "你來啦！"
 
-	para "CLEFAIRY, I want"
-	line "you to try hard!"
+	para "皮皮，要加油喔！"
 	done
 
 TiffanyGiftText:
-	text "You took a long"
-	line "time. See this?"
+	text "你花了好多時間呢"
+	line "。看這個！"
 
-	para "Isn't it cute?"
-	line "It's a PINK BOW."
+	para "是不是很可愛？這"
+	line "是粉紅緞帶喔。"
 	done
 
 TiffanyPackFullText:
-	text "Uh-oh. Your PACK"
-	line "is crammed full."
+	text "哎呀，你的包包塞"
+	line "得滿滿的呢。"
 	done

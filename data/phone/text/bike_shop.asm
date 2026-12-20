@@ -1,19 +1,18 @@
 BikeShopPhoneCallerText:
-	text "Hi, <PLAY_G>!"
-	line "Our BICYCLE sales"
+	text "嗨，<PLAY_G>！"
+	line "我們店的自行車"
 
-	para "have gone through"
-	line "the roof!"
+	para "銷量整個大爆發了"
+	line "呢！"
 
-	para "We owe it all to"
-	line "your advertising"
+	para "這全都要歸功於你"
+	line "騎著我們的自行車"
 
-	para "by riding around"
-	line "on our BICYCLE."
+	para "到處幫忙宣傳的功"
+	line "勞。"
 
-	para "As our way of say-"
-	line "ing thanks, please"
+	para "為了表達感謝，那"
+	line "輛自行車就送給你"
 
-	para "keep that BICYCLE."
-	line "Thanks again!"
+	para "吧。再次謝謝你！"
 	done

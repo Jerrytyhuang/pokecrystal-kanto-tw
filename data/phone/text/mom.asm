@@ -1,165 +1,161 @@
 MomPhoneGreetingText:
-	text "Hello?"
+	text "喂？"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Working hard?"
+	para "啊，是<PLAYER>！"
+	line "旅途還順利嗎？"
 	done
 
 MomPhoneLandmarkText:
-	text "Oh, so you're in"
+	text "喔，你現在在"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "啊……"
 
-	para "Isn't that where"
+	para "那裡不就是"
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "is? Did you go"
-	line "take a look?"
+	para "所在的地方嗎？"
+	line "你有去看看嗎？"
 	done
 
 MomPhoneGenericAreaText:
-	text "Really, you're in"
+	text "真的嗎，你到了"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "？"
 
-	para "I've never gone"
-	line "there. That's kind"
-	cont "of neat, <PLAYER>."
+	para "媽媽從來沒去過那"
+	line "裡呢。聽起來真棒"
+	cont "，<PLAYER>。"
 	done
 
 MomPhoneNewBarkText:
-	text "What? You're in"
+	text "什麼？你現在就在"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "？"
 
-	para "Come see your MOM"
-	line "sometime!"
+	para "有空要記得回家看"
+	line "看媽媽喔！"
 	done
 
 MomPhoneCherrygroveText:
-	text "You're visiting"
+	text "你現在在"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "嗎？"
 
-	para "How about coming"
-	line "home for a bit?"
+	para "要不要順道回家一"
+	line "趟呢？"
 	done
 
 MomOtherAreaText:
-	text "Wow, you're in"
+	text "哇，你現在在"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "嗎？"
 
-	para "Good luck on your"
-	line "#MON quest!"
+	para "寶可夢冒險要加油"
+	line "喔！"
 	done
 
 MomDeterminedText:
-	text "That sounds really"
-	line "tough."
+	text "聽起來真辛苦呢。"
 
-	para "But, <PLAYER>, I"
-	line "know you're really"
+	para "不過，<PLAYER>，"
+	line "我知道你很有決心"
 
-	para "determined. You'll"
-	line "be OK, right?"
+	para "，一定沒問題的，"
+	line "對吧？"
 	done
 
 MomCheckBalanceText:
-	text "By the way, you've"
-	line "saved up ¥@"
+	text "對了，你現在存了"
+	line "¥@"
 	text_ram wStringBuffer3
-	text "."
+	text "喔。"
 
-	para "Do you want to"
-	line "keep on saving?"
+	para "要繼續幫你存錢嗎"
+	line "？"
 	done
 
 MomImportantToSaveText:
-	text "It's important to"
-	line "save your money."
+	text "好好存錢是很重要"
+	line "的喔。"
 	done
 
 MomYoureNotSavingText:
-	text "Oh, <PLAYER>,"
-	line "you're not saving"
+	text "啊，<PLAYER>，你"
+	line "現在沒有在存錢呢"
 
-	para "any money. Would"
-	line "you like to save?"
+	para "。要開始存錢嗎？"
 	done
 
 MomYouveSavedText:
-	text "By the way, you've"
-	line "saved up ¥@"
+	text "對了，你已經存了"
+	line "¥@"
 	text_ram wStringBuffer3
-	text "."
+	text "喔。"
 
-	para "Want to start"
-	line "saving again?"
+	para "要重新開始存錢嗎"
+	line "？"
 	done
 
 MomOKIllSaveText:
-	text "OK. I'll save your"
-	line "money."
+	text "好的，我會幫你存"
+	line "錢。"
 	done
 
 MomPhoneWontSaveMoneyText:
-	text "OK. I won't save"
-	line "your money."
+	text "好的，那就不存錢"
+	line "囉。"
 	done
 
 MomPhoneHangUpText:
-	text "<PLAYER>, keep it"
-	line "up! I'm rooting"
-	cont "for you, baby!"
+	text "<PLAYER>，加油喔"
+	line "！媽媽會一直替你"
+	cont "打氣的！"
 	done
 
 MomPhoneNoPokemonText:
-	text "Hello?"
+	text "喂？"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Wasn't PROF.ELM"
-	cont "waiting for you?"
+	para "啊，是<PLAYER>！"
+	line "空木博士不是正在"
+	cont "等你嗎？"
 	done
 
 MomPhoneNoPokedexText:
-	text "Hello?"
+	text "喂？"
 
-	para "Oh, hi, <PLAYER>!"
-	line "You're on a big"
+	para "啊，是<PLAYER>！"
+	line "你在幫空木博士辦"
 
-	para "mission for PROF."
-	line "ELM? Be good!"
+	para "重要的事嗎？要乖"
+	line "乖的喔！"
 	done
 
 MomPhoneNoGymQuestText:
-	text "Hello?"
+	text "喂？"
 
-	para "Hi, <PLAYER>! If"
-	line "you're done with"
-
-	para "your errand come"
-	line "on home, dear."
+	para "嗨，<PLAYER>！辦"
+	line "完事就記得回家一"
+	cont "趟喔。"
 	done
 
 MomPhoneLectureText:
-	text "Hello?"
+	text "喂？"
 
-	para "…… <PLAYER>?"
-	line "I heard from PROF."
+	para "……<PLAYER>嗎？"
+	line "我聽空木博士說，"
 
-	para "ELM that you went"
-	line "on a long trip."
+	para "你要展開一場長途"
+	line "旅行了。"
 
-	para "I wish you would"
-	line "have told me…"
+	para "真希望你出發前能"
+	line "跟我說一聲呢……"
 
-	para "What about money?"
-	line "Should I save it?"
+	para "那錢的事怎麼辦？"
+	line "要我幫你存嗎？"
 	done

@@ -1,67 +1,56 @@
 ToddAskNumber1Text:
-	text "From here, I can"
-	line "see GOLDENROD's"
+	text "從這裡看得到滿金"
+	line "百貨公司。他們偶"
 
-	para "DEPT.STORE. They"
-	line "have bargain sales"
+	para "爾會在頂樓舉辦大"
+	line "特賣喔。"
 
-	para "up on the rooftop"
-	line "every so often."
+	para "可以給我你的電話"
+	line "號碼嗎？"
 
-	para "Could I get your"
-	line "phone number?"
-
-	para "I'll call you when"
-	line "they have a sale."
+	para "有特賣時我再打電"
+	line "話通知你。"
 	done
 
 ToddAskNumber2Text:
-	text "If you give me"
-	line "your number, I'll"
-
-	para "call you when they"
-	line "have a sale."
+	text "只要給我電話號碼"
+	line "，有特賣時我就會"
+	cont "打給你喔。"
 	done
 
 ToddNumberAcceptedText:
-	text "I check GOLDENROD"
-	line "DEPT.STORE every"
-
-	para "day, so I know"
-	line "when there's a"
-	cont "sale."
+	text "我每天都會去巡滿"
+	line "金百貨公司，所以"
+	cont "特賣情報包在我身"
+	cont "上！"
 	done
 
 ToddNumberDeclinedText:
-	text "Anyway…"
+	text "總之……如果你手"
+	line "頭緊的話，還是記"
+	cont "下我的號碼吧。"
 
-	para "If you're short on"
-	line "money, take down"
-	cont "my number."
-
-	para "I'll call you when"
-	line "there's a sale."
+	para "有特賣時我會打給"
+	line "你喔。"
 	done
 
 ToddPhoneFullText:
-	text "Your phone doesn't"
-	line "have enough memory"
-	cont "for more numbers."
+	text "你的電話簿容量不"
+	line "夠存更多號碼了呢"
+	cont "。"
 	done
 
 ToddRematchText:
-	text "I waited for you!"
-	line "I even cut back my"
-
-	para "shopping to raise"
-	line "my #MON better!"
+	text "我等你好久了！我"
+	line "為了好好培育寶可"
+	cont "夢，連逛街都少去"
+	cont "了呢！"
 	done
 
 ToddSaleText: ; unreferenced
 ; This is a duplicate of CamperToddSaleText in maps/Route34.asm.
-	text "Shopping under the"
-	line "sky!"
+	text "在藍天下購物！"
 
-	para "It feels so nice"
-	line "up on a rooftop."
+	para "在頂樓逛街感覺真"
+	line "棒呢。"
 	done

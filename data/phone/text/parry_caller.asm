@@ -1,69 +1,65 @@
 ParryNothingCanMatchText:
-	text "Nothing can match"
-	line "my @"
+	text "現在沒什麼能贏過"
+	line "我的@"
 	text_ram wStringBuffer4
-	text " now."
+	text "了。"
 	done
 
 ParryDefeatedMonText:
-	text "Yeah, we KO'd a"
-	line "wild @"
+	text "對，我們打倒了一"
+	line "隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "That was OK, but I"
-	line "wanted to get it…"
+	para "雖然也不錯，但我"
+	line "原本想收服牠的說"
+	cont "……"
 	done
 
 ParryLostAMonText:
-	text "And yesterday, we"
-	line "spotted a wild"
-
-	para "@"
+	text "還有昨天，我們發"
+	line "現一隻野生的"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
-	line "We were debating"
+	text "。"
 
-	para "whether to catch"
-	line "it or beat it."
+	para "我們還在猶豫要抓"
+	line "牠還是打倒牠，"
 
-	para "When along came"
-	line "another guy who"
-
-	para "caught it!"
-	line "How about that!"
+	para "結果旁邊突然冒出"
+	line "另一個人把牠抓走"
+	cont "了！真是的！"
 	done
 
 ParryBattleRematchText:
-	text "You're thinking"
-	line "you'd like to"
+	text "你現在心裡正想著"
+	line "要跟我對戰吧？我"
+	cont "猜中了對吧？"
 
-	para "battle me. Am I"
-	line "right or what?"
-
-	para "Yep! We'll meet on"
+	para "沒錯！我們就在"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "見！"
 	done
 
 ParryHangUpText:
-	text "OK, give me a call"
-	line "again!"
+	text "好，有空再打給我"
+	line "喔！"
 	done
 
 ParryBattleWithMeText:
-	text "You'll battle with"
-	line "me again, right?"
+	text "改天還要再跟我對"
+	line "戰喔，好嗎？"
 	done
 
 ParryHaventYouGottenToText:
-	text "Haven't you gotten"
-	line "to @"
+	text "你還沒到"
+	line "@"
 	text_ram wStringBuffer5
-	text "?"
+	text "嗎？"
 
-	para "Waiting here isn't"
-	line "bad, but I'd sure"
-	cont "like to battle!"
+	para "在這裡等也不錯啦"
+	line "，但我好想快點對"
+	cont "戰喔！"
 	done

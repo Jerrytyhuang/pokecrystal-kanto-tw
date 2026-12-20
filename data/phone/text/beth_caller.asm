@@ -1,98 +1,85 @@
 BethExhilaratingRideText:
-	text "Do you remember my"
-	line "sweet @"
+	text "你還記得我可愛的"
+	line "@"
 	text_ram wStringBuffer4
-	text "?"
+	text "嗎？"
 
 	para "@"
 	text_ram wStringBuffer4
-	text " runs"
-	line "very fast."
+	text "跑得"
+	line "非常快喔。"
 
-	para "It's exhilarating"
-	line "to ride on its"
-
-	para "back when it"
-	line "really gets going."
+	para "騎在牠背上全速奔"
+	line "馳時，那種感覺真"
+	cont "是太痛快了！"
 	done
 
 BethDefeatedMonText:
-	text "Oh, have you ever"
-	line "seen a @"
+	text "對了，你以前看過"
+	line "@"
 	text_ram wStringBuffer4
-	text_start
-	cont "before?"
+	text "嗎？"
 
-	para "I just battled"
-	line "one…"
+	para "我剛剛跟一隻對戰"
+	line "過了……"
 
-	para "It was much faster"
-	line "than I expected."
+	para "牠的速度比我想像"
+	line "中快很多，讓我嚇"
+	cont "了一跳。"
 
-	para "I was a little"
-	line "shocked."
-
-	para "I still won, of"
-	line "course."
+	para "當然，最後還是我"
+	line "贏了。"
 	done
 
 BethLostAMonText:
-	text "Oh, I just saw a"
-	line "wild @"
+	text "喔，我剛才看到野"
+	line "生的@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "I was trying to"
-	line "catch it when I"
+	para "我想收服牠的時候"
+	line "，才發現精靈球全"
+	cont "部用光了。"
 
-	para "noticed that I was"
-	line "all out of #"
-	cont "BALLS."
+	para "平常不檢查道具的"
+	line "話，重要關頭可是"
+	cont "會不夠用的。"
 
-	para "If you don't check"
-	line "your items, you"
-
-	para "may run out at the"
-	line "worst time."
-
-	para "I hope you learn"
-	line "from my mistake."
+	para "希望你能從我的失"
+	line "誤中學到教訓。"
 	done
 
 BethBattleRematchText:
-	text "Do you want to"
-	line "battle? I'm going"
-	cont "to win this time!"
+	text "要不要來對戰呢？"
+	line "這次我一定要贏！"
 
-	para "I'll be waiting"
-	line "for you around"
-
-	para "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "."
-	line "Look for me, OK?"
+	text_start
+	line "附近等你，記得來"
+	cont "找我喔！"
 	done
 
 BethHangUpText:
-	text "OK, bye-bye!"
+	text "好的，掰掰！"
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "Let's battle again"
-	line "sometime!"
+	text "改天再一起對戰吧"
+	line "！"
 	done
 
 BethReminderText:
-	text "Um… <PLAY_G>?"
-	line "What's wrong?"
+	text "嗯……<PLAY_G>？"
+	line "怎麼了嗎？"
 
-	para "Did you forget our"
-	line "deal?"
+	para "你忘記我們的約定"
+	line "了嗎？"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "That's where I'm"
-	line "waiting."
+	para "我就在那裡等你喔"
+	line "。"
 	done

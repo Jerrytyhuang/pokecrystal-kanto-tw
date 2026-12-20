@@ -1,119 +1,103 @@
 GinaGettingInSyncWithMonText:
-	text "My @"
+	text "我和@"
 	text_ram wStringBuffer4
-	text " and"
-	line "I are getting more"
-
-	para "in sync with each"
-	line "other."
+	text_start
+	line "的默契變得越來越"
+	cont "好了喔。"
 	done
 
 GinaDefeatedMonText:
-	text "We battled a wild"
+	text "我們跟野生的"
 	line "@"
 	text_ram wStringBuffer4
-	text " and"
+	text "激戰"
+	cont "一番後險勝了！"
 
-	para "managed to drop it"
-	line "in a close match."
-
-	para "We're getting into"
-	line "the groove!"
+	para "我們越來越進入狀"
+	line "況了呢！"
 	done
 
 GinaLostAMonText:
-	text "But, you know?"
+	text "不過，你知道嗎？"
 
-	para "I still haven't"
-	line "caught @"
+	para "我到現在還是沒抓"
+	line "到@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "It's getting past"
-	line "frustrating…"
+	para "真是越來越讓人挫"
+	line "折了……"
 	done
 
 GinaBattleRematchText:
-	text "Would you be my"
-	line "practice partner"
-	cont "again sometime?"
+	text "改天能再當我的練"
+	line "習對手嗎？"
 
-	para "I'll be waiting on"
-	line "@"
+	para "我會在@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "等你喔。"
 
-	para "…Could you take it"
-	line "a little easier on"
-	cont "me next time?"
+	para "……下次能不能對"
+	line "我手下留情一點呢"
+	cont "？"
 	done
 
 GinaHangUpText:
-	text "Bye! Let's chat"
-	line "again!"
+	text "掰掰！下次再聊！"
 	done
 
 GinaRocketTakeoverRumorText:
-	text "Have you heard"
-	line "about TEAM ROCKET?"
+	text "你聽說火箭隊的事"
+	line "了嗎？"
 
-	para "They've taken over"
-	line "the RADIO TOWER in"
-	cont "GOLDENROD."
+	para "他們佔領了滿金市"
+	line "的廣播塔呢。"
 
-	para "Are the people"
-	line "inside safe?"
+	para "裡面的人不知道平"
+	line "不平安？"
 	done
 
 GinaFoundItemText:
-	text "I picked up some-"
-	line "thing nice today."
+	text "我今天撿到了很棒"
+	line "的東西喔。"
 
-	para "I want you to have"
-	line "it, so I called!"
+	para "我想送給你，所以"
+	line "就打電話來了！"
 
-	para "You will come for"
-	line "it, won't you?"
+	para "你會過來拿對吧？"
 
-	para "@"
+	para "我就在@"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 	done
 
 GinaHaventFoundAnythingYetText:
-	text "Sorry, I haven't"
-	line "found anything"
+	text "抱歉，我還沒撿到"
+	line "什麼有用的東西…"
 
-	para "useful yet…"
-	line "I promise, if I"
-
-	para "find anything, you"
-	line "can have it!"
+	para "我保證，只要一找"
+	line "到就送給你！"
 	done
 
 GinaReminderText:
-	text "Oh, <PLAY_G>!"
-	line "How soon can I"
+	text "啊，<PLAY_G>！"
+	line "我們約好的對戰，"
+	cont "你什麼時候會來呢"
+	cont "？"
 
-	para "expect to see you"
-	line "for our battle?"
-
-	para "Don't forget,"
+	para "別忘了，在"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "喔！"
 	done
 
 GinaComePickUpText:
-	text "I'm getting really"
-	line "impatient, waiting"
+	text "為了把禮物送給你"
+	line "，我等得都有點心"
+	cont "急了呢！"
 
-	para "to give you my"
-	line "present!"
-
-	para "Hurry over to"
-	line "@"
+	para "快來@"
 	text_ram wStringBuffer5
-	text "!"
+	text "吧！"
 	done

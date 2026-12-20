@@ -1,71 +1,66 @@
 JoeyAskNumber1Text:
-	text "Listen, can I get"
-	line "your phone number?"
+	text "聽我說，可以給我"
+	line "你的電話號碼嗎？"
 
-	para "I'll ring you for"
-	line "some battles."
+	para "我會打給你約對戰"
+	line "喔。"
 
-	para "I'm a rookie too, "
-	line "so I think it'd be"
-	cont "a good motivator."
+	para "我也是新手，這樣"
+	line "應該能互相激勵！"
 	done
 
 JoeyAskNumber2Text:
-	text "Can I get your"
-	line "phone number?"
+	text "可以給我你的電話"
+	line "號碼嗎？"
 
-	para "I don't want to"
-	line "lose against you!"
-
-	para "We have to battle"
-	line "again, OK?"
+	para "我不想一直輸給你"
+	line "！我們一定要再戰"
+	cont "一場，好嗎？"
 	done
 
 JoeyNumberAcceptedText:
-	text "I'll ring you"
-	line "whenever I get the"
-	cont "urge to battle!"
+	text "只要手癢想對戰，"
+	line "我就會打電話給你"
+	cont "！"
 	done
 
 JoeyNumberDeclinedText:
-	text "Oh, all right…"
+	text "喔，好吧……"
 
-	para "But I won't lose"
-	line "to you again!"
+	para "不過下次我絕對不"
+	line "會再輸給你了！"
 	done
 
 JoeyPhoneFullText:
-	text "Huh, what? Your"
-	line "phone's full."
+	text "咦，什麼？你的電"
+	line "話簿滿了。"
 	done
 
 JoeyRematchText:
-	text "I've been waiting!"
-	line "Let's battle now!"
+	text "我等你好久了！"
+	line "現在就開戰吧！"
 	done
 
 JoeyPackFullText:
-	text "Hey, wait! Your"
-	line "PACK is stuffed!"
+	text "嘿，等等！你的包"
+	line "包塞滿了啦！"
 
-	para "Well, we'll leave"
-	line "it till next time."
+	para "好吧，那留到下次"
+	line "再給你。"
 	done
 
 JoeyRematchGiftText:
-	text "And yet another"
-	line "loss…"
+	text "竟然又輸了……"
 
-	para "No doubt about"
-	line "it--you're tough."
+	para "毫無疑問——你真"
+	line "的很強。"
 
-	para "Being beaten this"
-	line "often actually"
-	cont "feels good now!"
+	para "被你打敗這麼多次"
+	line "，現在反而覺得很"
+	cont "痛快呢！"
 
-	para "Here, take this. "
-	line "Use it to get even"
-
-	para "tougher. That will"
-	line "toughen me up too!"
+	para "來，這個拿去吧。"
+	line "用它變得更強，這"
+	cont "樣我也會跟著變強"
+	cont "！"
 	done

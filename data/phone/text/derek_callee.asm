@@ -1,64 +1,63 @@
 DerekAnswerPhoneText:
-	text "Hi, <PLAY_G>?"
+	text "嗨，<PLAY_G>嗎？"
 
-	para "Good morning pika."
-	line "What's up pika?"
+	para "早安皮卡。最近好"
+	line "嗎皮卡？"
 	done
 
 DerekAnswerPhoneDayText:
-	text "Hi, <PLAY_G>?"
+	text "嗨，<PLAY_G>嗎？"
 
-	para "Good day pika,"
-	line "what's up pika?"
+	para "你好皮卡，最近好"
+	line "嗎皮卡？"
 	done
 
 DerekAnswerPhoneNiteText:
-	text "Hi, <PLAY_G>?"
+	text "嗨，<PLAY_G>嗎？"
 
-	para "Good evening pika,"
-	line "what's up pika?"
+	para "晚安皮卡，最近好"
+	line "嗎皮卡？"
 	done
 
 DerekGreetText:
-	text "<PLAY_G> pika, good"
-	line "morning!"
+	text "<PLAY_G>皮卡，"
+	line "早安！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text ", how"
-	line "pika are you?"
+	text "，"
+	line "你好嗎皮卡？"
 	done
 
 DerekGreetDayText:
-	text "<PLAY_G> pika, good"
-	line "pika day!"
+	text "<PLAY_G>皮卡，"
+	line "你好皮卡！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text ", how"
-	line "pika are you?"
+	text "，"
+	line "你好嗎皮卡？"
 	done
 
 DerekGreetNiteText:
-	text "<PLAY_G> pika, good"
-	line "evening!"
+	text "<PLAY_G>皮卡，"
+	line "晚安！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text ". Were"
-	line "you pika awake?"
+	text "。"
+	line "你還醒著嗎皮卡？"
 	done
 
 DerekGenericText:
-	text "You have to hear"
-	line "this! My lovable"
-
-	para "@"
+	text "你一定要聽我說！"
+	line "我心愛的"
+	cont "@"
 	text_ram wStringBuffer4
-	text " looked"
-	line "at me and grinned!"
+	text_start
+	para "看著我露出笑容了"
+	line "！"
 
-	para "It must be because"
-	line "our hearts beat"
-	cont "together as one!"
+	para "這一定是因為我們"
+	line "心靈相通的關係！"
 	done

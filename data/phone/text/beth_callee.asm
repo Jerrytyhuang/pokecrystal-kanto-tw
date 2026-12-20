@@ -1,79 +1,70 @@
 BethAnswerPhoneText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good morning."
+	para "啊，<PLAY_G>。"
+	line "早安。"
 
 	para ""
 	done
 
 BethAnswerPhoneDayText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh. Hi, <PLAY_G>."
+	para "啊，嗨，<PLAY_G>。"
 	done
 
 BethAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good evening."
+	para "啊，<PLAY_G>。"
+	line "晚安。"
 	done
 
 BethGreetText:
-	text "Good morning,"
-	line "<PLAY_G>!"
+	text "早安，<PLAY_G>！"
 
-	para "This is @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "Were you sleeping?"
+	text "。"
+	line "你還在睡覺嗎？"
 	done
 
 BethGreetDayText:
-	text "<PLAY_G>, hi!"
-	line "This is @"
+	text "<PLAY_G>，嗨！"
+	line "我是@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Do you have some"
-	line "time?"
+	para "現在有空嗎？"
 	done
 
 BethGreetNiteText:
-	text "Hi, <PLAY_G>."
-	line "Good evening."
+	text "嗨，<PLAY_G>。"
+	line "晚安。"
 
-	para "This is @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "I hope you were"
-	line "awake."
+	para "希望你還沒睡。"
 	done
 
 BethGenericText:
-	text "Are you the kind"
-	line "of person who goes"
+	text "你是那種常去寶可"
+	line "夢中心的人嗎？"
 
-	para "to #MON CENTERS"
-	line "often?"
+	para "我每天都會去喔。"
+	line "隨時注意寶可夢的"
 
-	para "I go every day."
-	line "Watching out for"
-
-	para "the health of your"
-	line "#MON is a basic"
-
-	para "part of being a"
-	line "#MON trainer."
+	para "健康，是身為訓練"
+	line "家的基本功呢。"
 	done

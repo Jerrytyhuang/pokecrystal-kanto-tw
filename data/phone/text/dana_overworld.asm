@@ -1,72 +1,66 @@
 DanaAskNumber1Text:
-	text "You're really good"
-	line "at #MON!"
+	text "你的寶可夢實力真"
+	line "厲害！"
 
-	para "Boys give me items"
-	line "after battles, but"
+	para "男生對戰完常會送"
+	line "我道具，但有時候"
+	cont "真的多到拿不完。"
 
-	para "sometimes they"
-	line "give me too much."
-
-	para "Next time, I can"
-	line "share some if you"
-
-	para "want. Let me get"
-	line "your phone number."
+	para "下次你要的話我分"
+	line "你一些。把你的電"
+	cont "話號碼給我吧。"
 	done
 
 DanaAskNumber2Text:
-	text "I'll share my"
-	line "gifts with you."
+	text "我會把禮物分給你"
+	line "的。"
 
-	para "Let me get your"
-	line "phone number."
+	para "把你的電話號碼給"
+	line "我吧。"
 	done
 
 DanaNumberAcceptedText:
-	text "Next time a boy"
-	line "gives me something"
+	text "下次有男生對戰完"
+	line "送我東西，我就分"
+	cont "你一些！"
 
-	para "after a battle,"
-	line "I'll share some!"
-
-	para "Does that make me"
-	line "bad?"
+	para "這樣會不會顯得我"
+	line "很壞呀？"
 	done
 
 DanaNumberDeclinedText:
-	text "Aww, you don't"
-	line "want anything?"
+	text "啊，你什麼都不要"
+	line "嗎？"
 
-	para "But it's all for"
-	line "free…"
+	para "明明都是免費的說"
+	line "……"
 	done
 
 DanaPhoneFullText:
-	text "But your phone's"
-	line "out of memory!"
+	text "可是你的電話簿容"
+	line "量已經滿了耶！"
 	done
 
 DanaRematchText:
-	text "You're really"
-	line "late!"
+	text "你真的遲到好久喔"
+	line "！"
 
-	para "I'm eager to get"
-	line "going!"
+	para "我早就迫不及待要"
+	line "開打了！"
 	done
 
 DanaGiftText:
-	text "Hi! Are you here"
-	line "for your gift?"
+	text "嗨！你是來拿禮物"
+	line "的嗎？"
 
-	para "This should really"
-	line "make your day!"
+	para "這個一定會讓你開"
+	line "心一整天！"
 	done
 
 DanaPackFullText:
-	text "Where are you"
-	line "going to put this?"
+	text "你包包滿了，要把"
+	line "這個放哪裡呀？"
 
-	para "I'll keep it, so"
-	line "come get it later!"
+	para "我先幫你收著，晚"
+	line "點再來拿吧！"
 	done

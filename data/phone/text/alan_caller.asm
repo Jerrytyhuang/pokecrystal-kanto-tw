@@ -1,98 +1,91 @@
 AlanGettingStrongerText:
-	text "My @"
+	text "我的@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "getting stronger,"
+	text_start
+	line "變得更強了，"
 
-	para "exactly as I"
-	line "calculated!"
+	para "完全在我的計算之"
+	line "內！"
 	done
 
 AlanDefeatedMonText:
-	text "By the way, we"
-	line "knocked out a wild"
+	text "對了，我們前幾天"
+	line "打倒了一隻野生的"
 
 	para "@"
 	text_ram wStringBuffer4
-	text " just"
-	line "the other day."
+	text "。"
 
-	para "Studying up in"
-	line "advance worked!"
+	para "事前先預習果然很"
+	line "有用！"
 	done
 
 AlanLostAMonText:
-	text "By the way, a wild"
-	line "@"
+	text "對了，昨天有隻野"
+	line "生的@"
 	text_ram wStringBuffer4
-	text " escaped"
-	cont "on me yesterday."
+	text_start
+	cont "從我眼前逃走了。"
 
-	para "A computational"
-	line "error on my part…"
+	para "這是我計算上的失"
+	line "誤……"
 	done
 
 AlanBattleRematchText:
-	text "I've studied quite"
-	line "a bit since then,"
+	text "自從那次以後我讀"
+	line "了不少書，實力也"
+	cont "進步很多喔！"
 
-	para "and I've gotten a"
-	line "lot better!"
-
-	para "I'm hanging out on"
+	para "我現在在"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "Can you come down"
-	line "for a battle?"
+	para "你能過來跟我對戰"
+	line "一場嗎？"
 	done
 
 AlanHangUpText:
-	text "See you later!"
+	text "回頭見！"
 	done
 
 AlanFoundItemText:
-	text "Hehehe, I picked"
-	line "up something nice!"
+	text "嘿嘿嘿，我撿到了"
+	line "很棒的東西喔！"
 
-	para "You can have it!"
-	line "Why don't you come"
-
-	para "to @"
+	para "可以送給你！要不"
+	line "要來@"
 	text_ram wStringBuffer5
 	text_start
-	line "and pick it up?"
+	cont "找我拿呢？"
 	done
 
 AlanHaventPickedUpAnythingText:
-	text "I haven't picked"
-	line "up anything yet."
+	text "我還沒有撿到什麼"
+	line "東西呢。"
 
-	para "I'll call you if I"
-	line "find something."
+	para "如果找到的話我再"
+	line "打給你。"
 	done
 
 AlanReminderText:
-	text "If we don't battle"
-	line "soon, I'll forget"
-	cont "my strategy!"
+	text "再不快點對戰的話"
+	line "，我要忘記戰術了"
+	cont "！"
 
-	para "I'm waiting on"
-	line "@"
+	para "我在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done
 
 AlanComePickUpGiftText:
-	text "I have to do my"
-	line "homework, so can"
+	text "我還得寫作業，你"
+	line "能馬上來拿禮物嗎"
+	cont "？"
 
-	para "you come get your"
-	line "gift right away?"
-
-	para "I'm waiting on"
-	line "@"
+	para "我在@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "等你喔！"
 	done

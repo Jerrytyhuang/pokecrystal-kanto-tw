@@ -1,78 +1,76 @@
 ChadAnswerPhoneText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "嗨，<PLAY_G>！"
+	line "早安！"
 	done
 
 ChadAnswerPhoneDayText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Hi, <PLAY_G>, good"
-	line "day!"
+	para "嗨，<PLAY_G>！"
+	line "你好！"
 	done
 
 ChadAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "你好，我是"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Hi, <PLAY_G>, good"
-	line "evening!"
+	para "嗨，<PLAY_G>！"
+	line "晚安！"
 	done
 
 ChadGreetText:
-	text "Hi, <PLAY_G>, good"
-	line "morning!"
+	text "嗨，<PLAY_G>！"
+	line "早安！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you?"
+	text "。"
+	line "最近好嗎？"
 	done
 
 ChadGreetDayText:
-	text "Hi, <PLAY_G>, good"
-	line "day!"
+	text "嗨，<PLAY_G>！"
+	line "你好！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you?"
+	text "。"
+	line "最近好嗎？"
 	done
 
 ChadGreetNiteText:
-	text "Hi, <PLAY_G>, good"
-	line "evening!"
+	text "嗨，<PLAY_G>！"
+	line "晚安！"
 
-	para "It's @"
+	para "我是@"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you?"
+	text "。"
+	line "最近好嗎？"
 	done
 
 ChadGenericText:
-	text "How are your"
-	line "#MON doing?"
+	text "你的寶可夢們還好"
+	line "嗎？"
 
-	para "You know PROF.OAK,"
-	line "so of course your"
-	cont "#MON are fine!"
+	para "你認識大木博士，"
+	line "寶可夢當然都很健"
+	cont "康囉！"
 
-	para "My #MON are"
-	line "doing well too."
+	para "我的寶可夢也很有"
+	line "精神喔。"
 
-	para "But then, I am"
-	line "trying to become a"
-
-	para "#MON professor,"
-	line "so that shouldn't"
-	cont "be a big surprise."
+	para "畢竟我的目標是成"
+	line "為寶可夢博士，這"
+	cont "也沒什麼好驚訝的"
+	cont "啦。"
 	done
