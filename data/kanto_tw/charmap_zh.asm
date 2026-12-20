@@ -2596,3 +2596,11 @@
 	charmap "益", $0b, $35
 	charmap "盲", $0b, $36
 	charmap "醇", $0b, $37
+	charmap "僅", $0b, $38
+	charmap "妥", $0b, $39
+	charmap "屆", $0b, $3a
+	charmap "忌", $0b, $3b
+	charmap "抬", $0b, $3c
+	charmap "榜", $0b, $3d
+	charmap "痠", $0b, $3e
+	charmap "蹺", $0b, $3f

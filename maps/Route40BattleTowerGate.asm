@@ -19,53 +19,44 @@ Route40BattleTowerGateTwinScript:
 	jumptextfaceplayer Route40BattleTowerGateTwinText
 
 Route40BattleTowerGateUnusedText1: ; unreferenced
-	text "Did you come to"
-	line "see the BATTLE"
-	cont "TOWER too?"
+	text "你也是來看對戰塔"
+	line "的嗎？"
 
-	para "But I guess you"
-	line "can't go in yet."
+	para "不過現在好像還"
+	line "進不去呢。"
 	done
 
 Route40BattleTowerGateUnusedText2: ; unreferenced
-	text "BATTLE TOWER has"
-	line "opened."
+	text "對戰塔已經開放了"
+	line "。"
 
-	para "I want to go, but"
-	line "I haven't thought"
-
-	para "up a cool line for"
-	line "when I win."
+	para "我也很想去挑戰，"
+	line "可是還沒想好獲勝"
+	cont "時的帥氣台詞呢。"
 	done
 
 Route40BattleTowerGateRockerText:
-	text "Are you going to"
-	line "the BATTLE TOWER?"
+	text "你要去對戰塔嗎？"
 
-	para "This is a secret,"
-	line "but if you win a"
-
-	para "whole lot, you can"
-	line "win special gifts."
+	para "偷偷告訴你，如果"
+	line "連贏很多場，就能"
+	cont "獲得特別的獎品喔"
+	cont "。"
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced
-	text "I'm going to train"
-	line "my #MON so I'll"
-
-	para "be all ready for"
-	line "the BATTLE TOWER."
+	text "我要好好鍛鍊我的"
+	line "寶可夢，為挑戰"
+	cont "對戰塔做好準備。"
 	done
 
 Route40BattleTowerGateTwinText:
-	text "The levels of the"
-	line "#MON I want to"
+	text "我想派上場的"
+	line "寶可夢等級全都"
+	cont "不一樣。"
 
-	para "use are all"
-	line "different."
-
-	para "I have to go train"
-	line "them now!"
+	para "我現在得去好好"
+	line "特訓牠們才行！"
 	done
 
 Route40BattleTowerGate_MapEvents:

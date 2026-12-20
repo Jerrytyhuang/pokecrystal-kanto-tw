@@ -35,104 +35,79 @@ TrainerHouseIllegibleBook:
 	jumptext TrainerHouseIllegibleText
 
 TrainerHouse1FReceptionistText:
-	text "Welcome to TRAINER"
-	line "HOUSE, the newest"
+	text "歡迎來到訓練家"
+	line "之屋，常磐市最新"
+	cont "、最熱門的地方。"
 
-	para "and most happening"
-	line "place in VIRIDIAN."
+	para "這裡僅對訓練家"
+	line "開放。"
 
-	para "We're open to"
-	line "trainers only."
-
-	para "You can battle"
-	line "against the best"
-
-	para "of the best right"
-	line "downstairs."
+	para "您可以在樓下與"
+	line "頂尖好手切磋對戰"
+	cont "。"
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "VIRIDIAN is the"
-	line "town closest to"
-	cont "INDIGO PLATEAU."
+	text "常磐市是距離石英"
+	line "高原最近的城鎮。"
 
-	para "They built this"
-	line "place because so"
-
-	para "many trainers pass"
-	line "through on their"
-
-	para "way up to INDIGO"
-	line "PLATEAU."
+	para "因為有許多訓練家"
+	line "前往石英高原時會"
+	cont "經過這裡，所以才"
+	cont "蓋了這座設施。"
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "They hold practice"
-	line "battles downstairs"
-	cont "here."
+	text "樓下會舉辦練習賽"
+	line "喔。"
 
-	para "I would love to"
-	line "see how well a"
-
-	para "trainer from JOHTO"
-	line "battles."
+	para "我真想見識一下"
+	line "來自城都的訓練家"
+	cont "有多厲害呢。"
 	done
 
 TrainerHouse1FYoungsterText:
-	text "I guess you can't"
-	line "become the CHAMP"
+	text "如果不走遍各地、"
+	line "和形形色色的人"
+	cont "對戰，大概就無法"
+	cont "成為冠軍吧。"
 
-	para "unless you go all"
-	line "over the place and"
-
-	para "battle all kinds"
-	line "of people."
-
-	para "The CHAMPION from"
-	line "PALLET traveled to"
-
-	para "all the cities and"
-	line "towns in KANTO."
+	para "來自真新鎮的冠軍"
+	line "就曾走遍關都的"
+	cont "每一座城鎮呢。"
 	done
 
 TrainerHouse1FGentlemanText:
-	text "Whew… I'm taking a"
-	line "rest from #MON"
-	cont "battles."
+	text "呼……我正在從"
+	line "寶可夢對戰中稍作"
+	cont "休息。"
 	done
 
 TrainerHouseSign1Text:
-	text "Practice battles"
-	line "are held in the"
+	text "樓下的對戰場會"
+	line "舉辦練習賽。"
 
-	para "TRAINING HALL"
-	line "downstairs."
-
-	para "Skilled trainers"
-	line "are invited to"
-	cont "participate."
+	para "歡迎實力堅強的"
+	line "訓練家前來參加。"
 	done
 
 TrainerHouseSign2Text:
-	text "There are no rules"
-	line "or regulations for"
+	text "練習賽沒有任何"
+	line "規則限制。"
 
-	para "practice matches."
-	line "Just like in field"
-
-	para "battles, anything"
-	line "goes!"
+	para "就像在野外對戰"
+	line "一樣，百無禁忌！"
 	done
 
 TrainerHouseIllegibleText:
-	text "…What's this?"
-	line "A strategy memo?"
+	text "……這是什麼？"
+	line "戰術筆記嗎？"
 
-	para "This writing looks"
-	line "like ONIX tracks…"
+	para "這字跡簡直像"
+	line "大岩蛇爬過一樣……"
 
-	para "It's completely"
-	line "illegible…"
+	para "完全看不懂寫了"
+	line "什麼……"
 	done
 
 TrainerHouse1F_MapEvents:
