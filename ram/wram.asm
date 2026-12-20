@@ -196,6 +196,8 @@ wTilePermissions::
 ; bit 0: right
 	db
 
+wRepelType:: db ; Kanto TW: last Repel item ID used (non-saved WRAM0)
+
 
 SECTION "wSpriteAnims", WRAM0
 

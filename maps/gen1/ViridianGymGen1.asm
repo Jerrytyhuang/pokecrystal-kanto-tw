@@ -610,8 +610,8 @@ ViridianGymGen1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 16, 17, VIRIDIAN_CITY, 5
-	warp_event 17, 17, VIRIDIAN_CITY, 5
+	warp_event 16, 17, VIRIDIAN_CITY, 1
+	warp_event 17, 17, VIRIDIAN_CITY, 1
 
 	def_coord_events
 	coord_event 19, 11, -1, ViridianGymSpin1

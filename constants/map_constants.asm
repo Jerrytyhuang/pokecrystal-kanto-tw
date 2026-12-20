@@ -238,6 +238,9 @@ ENDM
 	map_const CERULEAN_CITY,                               20, 18 ; 17
 	; r1maps begin CERULEAN
 	map_const CERULEAN_BIKE_SHOP_G1, 4, 4 ; round 1 only
+	map_const CERULEAN_CAVE_1F_G1, 15, 9 ; post-game
+	map_const CERULEAN_CAVE_2F_G1, 15, 9 ; post-game
+	map_const CERULEAN_CAVE_B1F_G1, 15, 9 ; post-game
 	; r1maps end
 	endgroup
 

@@ -1,0 +1,59 @@
+; Cerulean Cave B1F (Gen 1 Yellow layout) -- Mewtwo Lv.70
+	object_const_def
+	const CCB1FG1_MEWTWO
+	const CCB1FG1_POKE_BALL1
+	const CCB1FG1_POKE_BALL2
+	const CCB1FG1_POKE_BALL3
+	const CCB1FG1_POKE_BALL4
+
+CeruleanCaveB1FGen1_MapScripts:
+	def_scene_scripts
+
+	def_callbacks
+
+CCB1FG1MewtwoScript:
+	faceplayer
+	opentext
+	writetext CCB1FG1MewtwoText
+	cry MEWTWO
+	pause 15
+	closetext
+	loadvar VAR_BATTLETYPE, BATTLETYPE_FORCEITEM
+	loadwildmon MEWTWO, 70
+	startbattle
+	disappear CCB1FG1_MEWTWO
+	setevent EVENT_BEAT_MEWTWO_G1
+	reloadmapafterbattle
+	end
+
+T CCB1FG1MewtwoText: 嗚……！
+
+CCB1FG1UltraBall1:
+	itemball ULTRA_BALL
+
+CCB1FG1UltraBall2:
+	itemball ULTRA_BALL
+
+CCB1FG1MaxRevive:
+	itemball MAX_REVIVE
+
+CCB1FG1MaxElixer:
+	itemball MAX_ELIXER
+
+CeruleanCaveB1FGen1_MapEvents:
+	db 0, 0 ; filler
+
+	def_warp_events
+	warp_event  3,  6, CERULEAN_CAVE_1F_G1, 9
+
+	def_coord_events
+
+	def_bg_events
+
+	def_object_events
+	object_event 27, 13, SPRITE_MONSTER, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, CCB1FG1MewtwoScript, EVENT_BEAT_MEWTWO_G1
+	object_event 26,  1, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, CCB1FG1UltraBall1, EVENT_CCB1F_ULTRA_BALL1_G1
+	object_event  2, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, CCB1FG1UltraBall2, EVENT_CCB1F_ULTRA_BALL2_G1
+	object_event  3, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, CCB1FG1MaxRevive, EVENT_CCB1F_MAX_REVIVE_G1
+	object_event 15,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, CCB1FG1MaxElixer, EVENT_CCB1F_MAX_ELIXER_G1
+	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU

@@ -62,12 +62,18 @@ CheckBadge:
 	text_end
 
 CheckFieldMoveBadgeFlag:
-; CheckEngineFlag de, but in Kanto rounds 1-2 (Gen 1 era) the field moves use Gen 1's
+; CheckEngineFlag de. In Kanto rounds 1-2 (Gen 1 era) the field moves use Gen 1's
 ; Kanto badges: Flash=Boulder, Cut=Cascade, Fly=Thunder, Strength=Rainbow, Surf=Soul,
-; Waterfall=Earth.
+; Waterfall=Earth. In round 3 (KANTO_ERA_GSC), accept EITHER the Johto badge OR its
+; mapped Kanto badge so players who already cleared Kanto never lose HM access.
 	ld a, [wKantoEra]
 	cp KANTO_ERA_GSC
-	jp nc, CheckEngineFlag
+	jr c, .check_kanto_only
+	push de
+	call CheckEngineFlag
+	pop de
+	ret nc
+.check_kanto_only:
 	ld hl, .Era1Badges
 .loop
 	ld a, [hli]

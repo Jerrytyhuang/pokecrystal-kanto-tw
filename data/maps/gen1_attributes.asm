@@ -510,4 +510,9 @@ DEF SaffronPokecenter1FEra1_Blocks EQUS "SaffronPokecenter1F_Blocks"
 DEF FuchsiaPokecenter1FEra1_Blocks EQUS "FuchsiaPokecenter1F_Blocks"
 
 	map_attributes FuchsiaPokecenter1FEra1, FUCHSIA_POKECENTER_1F_ERA1, $00
+	map_attributes CeruleanCave1FGen1, CERULEAN_CAVE_1F_G1, $7d
+
+	map_attributes CeruleanCave2FGen1, CERULEAN_CAVE_2F_G1, $7d
+
+	map_attributes CeruleanCaveB1FGen1, CERULEAN_CAVE_B1F_G1, $7d
 ; r1maps end

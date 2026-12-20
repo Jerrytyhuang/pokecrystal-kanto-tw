@@ -1455,4 +1455,13 @@ ChampionsRoomGen1_Blocks:
 HallOfFameGen1_Blocks:
 	INCBIN "maps/gen1/HallOfFameGen1.blk"
 
+CeruleanCave1FGen1_Blocks:
+	INCBIN "maps/gen1/CeruleanCave1FGen1.blk"
+
+CeruleanCave2FGen1_Blocks:
+	INCBIN "maps/gen1/CeruleanCave2FGen1.blk"
+
+CeruleanCaveB1FGen1_Blocks:
+	INCBIN "maps/gen1/CeruleanCaveB1FGen1.blk"
+
 ; r1maps end

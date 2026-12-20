@@ -1348,6 +1348,89 @@ KantoGen1GrassWildMons:
 	db 42, MACHOKE
 	db 47, GRAVELER
 	end_grass_wildmons
+	def_grass_wildmons CERULEAN_CAVE_1F_G1 ; yellow CeruleanCave1F
+	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
+	; morn
+	db 50, GOLBAT
+	db 55, GOLBAT
+	db 45, GRAVELER
+	db 55, GLOOM
+	db 55, WEEPINBELL
+	db 52, SANDSLASH
+	db 60, DITTO
+	; day
+	db 50, GOLBAT
+	db 55, GOLBAT
+	db 45, GRAVELER
+	db 54, VENOMOTH
+	db 54, PARASECT
+	db 52, SANDSLASH
+	db 60, DITTO
+	; nite
+	db 50, GOLBAT
+	db 55, GOLBAT
+	db 45, GRAVELER
+	db 54, VENOMOTH
+	db 54, PARASECT
+	db 55, DITTO
+	db 60, DITTO
+	end_grass_wildmons
+
+	def_grass_wildmons CERULEAN_CAVE_2F_G1 ; yellow CeruleanCave2F
+	db 15 percent, 15 percent, 15 percent ; encounter rates: morn/day/nite
+	; morn
+	db 52, GOLBAT
+	db 57, GOLBAT
+	db 50, GRAVELER
+	db 56, SANDSLASH
+	db 50, RHYHORN
+	db 60, DITTO
+	db 60, RHYDON
+	; day
+	db 52, GOLBAT
+	db 57, GOLBAT
+	db 50, GRAVELER
+	db 58, GLOOM
+	db 58, WEEPINBELL
+	db 60, DITTO
+	db 60, RHYDON
+	; nite
+	db 52, GOLBAT
+	db 57, GOLBAT
+	db 50, GRAVELER
+	db 56, SANDSLASH
+	db 50, RHYHORN
+	db 60, DITTO
+	db 58, RHYDON
+	end_grass_wildmons
+
+	def_grass_wildmons CERULEAN_CAVE_B1F_G1 ; yellow CeruleanCaveB1F
+	db 25 percent, 25 percent, 25 percent ; encounter rates: morn/day/nite
+	; morn
+	db 54, GOLBAT
+	db 59, GOLBAT
+	db 55, GRAVELER
+	db 52, RHYHORN
+	db 62, RHYDON
+	db 60, DITTO
+	db 56, CHANSEY
+	; day
+	db 54, GOLBAT
+	db 59, GOLBAT
+	db 55, GRAVELER
+	db 55, LICKITUNG
+	db 62, RHYDON
+	db 60, DITTO
+	db 65, DITTO
+	; nite
+	db 54, GOLBAT
+	db 59, GOLBAT
+	db 55, GRAVELER
+	db 50, LICKITUNG
+	db 62, RHYDON
+	db 56, CHANSEY
+	db 65, DITTO
+	end_grass_wildmons
 ; gen1-wild end
 
 	db -1 ; end

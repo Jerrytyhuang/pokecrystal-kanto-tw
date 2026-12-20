@@ -1,13 +1,104 @@
 RepelWoreOffScript::
 	opentext
 	writetext .RepelWoreOffText
+	callasm CheckRemainingRepel
+	iffalse .no_more
+	promptbutton
+	writetext .UseAnotherRepelText
+	yesorno
+	iffalse .done
+	callasm DoReuseRepel
+	playsound SFX_FULL_HEAL
+	writetext .UsedAnotherRepelText
 	waitbutton
+	closetext
+	end
+.no_more
+	waitbutton
+.done
 	closetext
 	end
 
 .RepelWoreOffText:
 	text_far _RepelWoreOffText
 	text_end
+
+.UseAnotherRepelText:
+	text "要再使用"
+	line "@"
+	text_ram wStringBuffer1
+	text "嗎？"
+	done
+
+.UsedAnotherRepelText:
+	text "<PLAYER>使用了"
+	line "@"
+	text_ram wStringBuffer1
+	text "！"
+	done
+
+CheckRemainingRepel:
+	; Prefer the last-used Repel type if still in bag; otherwise fall back to
+	; MAX_REPEL -> SUPER_REPEL -> REPEL (handles reload from save).
+	ld a, [wRepelType]
+	cp REPEL
+	jr z, .try_saved
+	cp SUPER_REPEL
+	jr z, .try_saved
+	cp MAX_REPEL
+	jr nz, .try_fallback
+.try_saved
+	ld [wCurItem], a
+	ld hl, wNumItems
+	call CheckItem
+	jr c, .found
+.try_fallback
+	ld hl, .RepelFallbackList
+.loop
+	ld a, [hli]
+	and a
+	jr z, .not_found
+	push hl
+	ld [wCurItem], a
+	ld hl, wNumItems
+	call CheckItem
+	pop hl
+	jr c, .found
+	jr .loop
+.found
+	ld a, [wCurItem]
+	ld [wRepelType], a
+	ld [wNamedObjectIndex], a
+	call GetItemName
+	ld a, TRUE
+	ld [wScriptVar], a
+	ret
+.not_found
+	xor a
+	ld [wScriptVar], a
+	ret
+
+.RepelFallbackList:
+	db MAX_REPEL, SUPER_REPEL, REPEL, 0
+
+DoReuseRepel:
+	ld a, [wRepelType]
+	ld [wCurItem], a
+	ld b, 100
+	cp REPEL
+	jr z, .set_steps
+	ld b, 200
+	cp SUPER_REPEL
+	jr z, .set_steps
+	ld b, 250
+.set_steps
+	ld a, b
+	ld [wRepelEffect], a
+	ld a, 1
+	ld [wItemQuantityChange], a
+	ld hl, wNumItems
+	call TossItem
+	ret
 
 SetSafariNormalSteps::
 	ld hl, wSafariTimeRemaining

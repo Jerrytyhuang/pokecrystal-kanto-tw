@@ -987,4 +987,13 @@ INCLUDE "maps/gen1/SaffronPokecenter1FEra1.asm"
 
 SECTION "R1 Map FuchsiaPokecenter1FEra1", ROMX
 INCLUDE "maps/gen1/FuchsiaPokecenter1FEra1.asm"
+
+SECTION "R1 Map CeruleanCave1FGen1", ROMX
+INCLUDE "maps/gen1/CeruleanCave1FGen1.asm"
+
+SECTION "R1 Map CeruleanCave2FGen1", ROMX
+INCLUDE "maps/gen1/CeruleanCave2FGen1.asm"
+
+SECTION "R1 Map CeruleanCaveB1FGen1", ROMX
+INCLUDE "maps/gen1/CeruleanCaveB1FGen1.asm"
 ; r1maps end
