@@ -115,124 +115,115 @@ Route37HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_37_HIDDEN_ETHER
 
 TwinsAnnandanne1SeenText:
-	text "ANN: ANNE and I"
-	line "are in this to-"
-	cont "gether!"
+	text "安：我和安妮可是"
+	line "同心協力的喔！"
 	done
 
 TwinsAnnandanne1BeatenText:
-	text "ANN & ANNE: Nnn… A"
-	line "little too strong."
+	text "安與安妮：唔……"
+	line "你稍微太強了點。"
 	done
 
 TwinsAnnandanne1AfterBattleText:
-	text "ANN: I can tell"
-	line "what my sister and"
-
-	para "my #MON are"
-	line "thinking."
+	text "安：我知道妹妹和"
+	line "我的寶可夢心裡"
+	cont "都在想什麼喔。"
 	done
 
 TwinsAnnandanne2SeenText:
-	text "ANNE: ANN and I"
-	line "are in this to-"
-	cont "gether!"
+	text "安妮：我和安可是"
+	line "同心協力的喔！"
 	done
 
 TwinsAnnandanne2BeatenText:
-	text "ANN & ANNE: Nnn… A"
-	line "little too strong."
+	text "安與安妮：唔……"
+	line "你稍微太強了點。"
 	done
 
 TwinsAnnandanne2AfterBattleText:
-	text "ANNE: We share the"
-	line "same feelings as"
-	cont "our #MON."
+	text "安妮：我們和"
+	line "寶可夢的心情都是"
+	cont "相通的喔。"
 	done
 
 PsychicGregSeenText:
-	text "#MON can't do a"
-	line "thing if they are"
-	cont "asleep."
+	text "寶可夢一旦睡著，"
+	line "就什麼都做不了。"
 
-	para "I'll show you how"
-	line "scary that is!"
+	para "就讓你見識一下"
+	line "那有多可怕吧！"
 	done
 
 PsychicGregBeatenText:
-	text "I lost. That's"
-	line "pretty sad…"
+	text "我輸了。真令人"
+	line "難過……"
 	done
 
 PsychicGregAfterBattleText:
-	text "Putting #MON to"
-	line "sleep or paralyz-"
-	cont "ing them are good"
-	cont "battle techniques."
+	text "讓寶可夢睡眠或"
+	line "麻痺，都是很棒的"
+	cont "對戰技巧喔。"
 	done
 
 MeetSunnyText:
-	text "SUNNY: Hi!"
+	text "星琪日：嗨！"
 
-	para "I'm SUNNY of Sun-"
-	line "day, meaning it's"
-	cont "Sunday today!"
+	para "我是星期日的"
+	line "星琪日，也就是說"
+	cont "今天是星期日喔！"
 	done
 
 SunnyGivesGiftText1:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "人家交代我，只要"
+	line "遇見你就要把這個"
+	cont "交給你！"
 	done
 
 SunnyGivesGiftText2:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "人家交代我，只要"
+	line "遇見你就要把這個"
+	cont "交給你！"
 	done
 
 SunnyGaveGiftText:
-	text "SUNNY: That thing…"
+	text "星琪日：那個東西"
+	line "……"
 
-	para "Um…"
+	para "嗯……"
 
-	para "… What was it now…"
+	para "……是什麼來著……"
 
-	para "…"
+	para "……"
 
-	para "Oh! I remember"
-	line "now!"
+	para "喔！我想起來了！"
 
-	para "A #MON that"
-	line "knows electric"
+	para "要讓會電屬性招式"
+	line "的寶可夢帶著它。"
 
-	para "moves should hold"
-	line "it."
-
-	para "My sis MONICA said"
-	line "it powers up"
-	cont "electric moves!"
+	para "星琪一姊姊說它能"
+	line "提升電屬性招式的"
+	cont "威力喔！"
 	done
 
 SunnySundayText:
-	text "SUNNY: My sisters"
-	line "and brothers are"
-	cont "MONICA, TUSCANY,"
-	cont "WESLEY, ARTHUR,"
-	cont "FRIEDA and SANTOS."
+	text "星琪日：我的哥哥"
+	line "姊姊是星琪一、"
+	cont "星琪二、水三、"
+	cont "星琪四、星琪五和"
+	cont "薩托斯。"
 
-	para "They're all older"
-	line "than me!"
+	para "他們全部都比我"
+	line "大喔！"
 	done
 
 SunnyNotSundayText:
-	text "SUNNY: Isn't today"
-	line "Sunday?"
-	cont "Um… I forgot!"
+	text "星琪日：今天不是"
+	line "星期日嗎？"
+	cont "嗯……我忘記了！"
 	done
 
 Route37SignText:
-	text "ROUTE 37"
+	text "37號道路"
 	done
 
 Route37_MapEvents:

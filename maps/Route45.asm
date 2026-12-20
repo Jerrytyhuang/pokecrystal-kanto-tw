@@ -313,220 +313,203 @@ Route45HiddenPpUp:
 	hiddenitem PP_UP, EVENT_ROUTE_45_HIDDEN_PP_UP
 
 HikerErikSeenText:
-	text "Be prepared for"
-	line "anything!"
+	text "隨時都要做好萬全"
+	line "準備！"
 
-	para "Let me see if your"
-	line "#MON have been"
-	cont "raised properly!"
+	para "讓我看看你的"
+	line "寶可夢培育得好"
+	cont "不好吧！"
 	done
 
 HikerErikBeatenText:
-	text "Oh, I lost that!"
+	text "喔，我輸了！"
 	done
 
 HikerErikAfterBattleText:
-	text "I'll head back to"
-	line "BLACKTHORN's ICE"
-
-	para "PATH and train"
-	line "some more."
+	text "我要回煙墨市的"
+	line "冰雪通路再多修行"
+	cont "一下。"
 	done
 
 HikerMichaelSeenText:
-	text "Yo! You're spunky!"
-	line "But you know what?"
+	text "喲！你很有衝勁嘛"
+	line "！不過你知道嗎？"
 
-	para "When it comes to"
-	line "sheer spunkiness,"
-	cont "I'm the man!"
+	para "論衝勁的話，我"
+	line "可是第一名喔！"
 	done
 
 HikerMichaelBeatenText:
-	text "My #MON weren't"
-	line "spunky enough!"
+	text "我的寶可夢衝勁"
+	line "還不夠啊！"
 	done
 
 HikerMichaelAfterBattleText:
-	text "Boy, do I love"
-	line "HP UP! Mmmm, yum!"
+	text "天啊，我超愛喝"
+	line "HP增強劑！好喝！"
 
-	para "I keep drinking my"
-	line "#MON's!"
+	para "我老是偷喝我"
+	line "寶可夢的份！"
 
-	para "I can't help it!"
+	para "實在忍不住啊！"
 	done
 
 HikerParry3SeenText:
-	text "My #MON are"
-	line "power packed!"
+	text "我的寶可夢充滿了"
+	line "力量！"
 	done
 
 HikerParry3BeatenText:
-	text "Wahahah! I'm the"
-	line "big loser!"
+	text "哇哈哈！我慘敗了"
+	line "！"
 	done
 
 HikerParryAfterBattleText:
-	text "I'm not much good"
-	line "at thinking, see?"
+	text "我不太擅長動腦，"
+	line "懂吧？"
 
-	para "So, I just plow"
-	line "ahead with power!"
+	para "所以我都靠力量"
+	line "一路橫衝直撞！"
 	done
 
 HikerTimothySeenText:
-	text "Why do I climb"
-	line "mountains?"
+	text "為什麼我要爬山？"
 
-	para "Because they're"
-	line "there."
+	para "因為山就在那裡。"
 
-	para "Why do I train"
-	line "#MON?"
+	para "為什麼我要培育"
+	line "寶可夢？"
 
-	para "Because they're"
-	line "there!"
+	para "因為牠們就在那裡"
+	line "！"
 	done
 
 HikerTimothyBeatenText:
-	text "Losses…"
-	line "They're there too!"
+	text "敗北……"
+	line "也在那裡啊！"
 	done
 
 HikerTimothyAfterBattleText:
-	text "The best thing to"
-	line "ever happen to me"
-
-	para "was discovering"
-	line "#MON."
+	text "我這輩子遇過最棒"
+	line "的事，就是遇見了"
+	cont "寶可夢。"
 	done
 
 HikerParryGivesIronText:
-	text "I just can't find"
-	line "a way to win!"
+	text "我就是找不到贏你"
+	line "的辦法！"
 
-	para "Keep it up!"
+	para "繼續保持下去！"
 
-	para "Oh, and take this"
-	line "--it's the gift"
-
-	para "you couldn't take"
-	line "when we last met."
+	para "對了，這個拿去吧"
+	line "——這是上次見面時"
+	cont "你沒拿到的禮物。"
 	done
 
 BlackbeltKenji3SeenText:
-	text "I was training"
-	line "here alone."
+	text "我一直獨自在這裡"
+	line "修行。"
 
-	para "Behold the fruits"
-	line "of my labor!"
+	para "見識一下我修行的"
+	line "成果吧！"
 	done
 
 BlackbeltKenji3BeatenText:
-	text "Waaaargh!"
+	text "哇啊啊啊！"
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "This calls for"
-	line "extreme measures."
+	text "看來得採取非常"
+	line "手段了。"
 
-	para "I must take to the"
-	line "hills and train in"
-	cont "solitude."
+	para "我必須進深山閉關"
+	line "苦修才行。"
 	done
 
 BlackbeltKenjiMorningText:
-	text "I'm going to train"
-	line "a bit more before"
-	cont "I break for lunch."
+	text "吃午餐休息之前，"
+	line "我還要再多練一下"
+	cont "。"
 	done
 
 BlackbeltKenjiNightText:
-	text "We had plenty of"
-	line "rest at lunch, so"
+	text "午餐時已經充分"
+	line "休息過了，現在"
+	cont "精力充沛！"
 
-	para "now we're all"
-	line "ready to go again!"
-
-	para "We're going to"
-	line "train again!"
+	para "我們要繼續修行了"
+	line "！"
 	done
 
 CooltrainermRyanSeenText:
-	text "What are your"
-	line "thoughts on rais-"
-	cont "ing #MON?"
+	text "你對培育寶可夢"
+	line "有什麼看法呢？"
 	done
 
 CooltrainermRyanBeatenText:
-	text "You've won my"
-	line "respect."
+	text "你贏得了我的敬意"
+	line "。"
 	done
 
 CooltrainermRyanAfterBattleText:
-	text "I see you're rais-"
-	line "ing your #MON"
-	cont "with care."
+	text "我看得出來你有"
+	line "用心培育寶可夢。"
 
-	para "The bond you build"
-	line "will save you in"
-	cont "tough situations."
+	para "你們建立的羈絆"
+	line "會在關鍵時刻拯救"
+	cont "你的。"
 	done
 
 CooltrainerfKellySeenText:
-	text "What is your"
-	line "battle strategy?"
+	text "你的對戰戰術是"
+	line "什麼？"
 
-	para "It is foolish to"
-	line "use strong moves"
-	cont "indiscriminately."
+	para "盲目使出強力招式"
+	line "是很愚蠢的做法。"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "Fine. I lost."
+	text "好吧，我輸了。"
 	done
 
 CooltrainerfKellyAfterBattleText:
-	text "I'm not in favor"
-	line "of overly power-"
-	cont "ful moves."
+	text "我不喜歡威力過於"
+	line "強大的招式。"
 
-	para "I want to win, but"
-	line "I also don't want"
-	cont "to harm #MON."
+	para "我雖然想贏，但也"
+	line "不想傷害寶可夢。"
 	done
 
 Route45DummyText:
-	text "I'm really, really"
-	line "tough!"
+	text "我真的、真的很強"
+	line "喔！"
 
-	para "Is there anywhere"
-	line "I can prove how"
-	cont "tough I really am?"
+	para "有沒有什麼地方能"
+	line "證明我到底有多強"
+	cont "呢？"
 	done
 
 CamperQuentinSeenText:
-	text "I'm really, really"
-	line "tough!"
+	text "我真的、真的很強"
+	line "喔！"
 	done
 
 CamperQuentinBeatenText:
-	text "I was tough at the"
-	line "BATTLE TOWER…"
+	text "我在對戰塔明明"
+	line "很強的說……"
 	done
 
 CamperQuentinAfterBattleText:
-	text "Have you been to"
-	line "the BATTLE TOWER?"
+	text "你去過對戰塔了嗎"
+	line "？"
 
-	para "I never, ever lose"
-	line "there, but…"
+	para "我在那裡從來沒"
+	line "輸過，可是……"
 	done
 
 Route45SignText:
-	text "ROUTE 45"
-	line "MOUNTAIN RD. AHEAD"
+	text "45號道路"
+	line "前方為山路"
 	done
 
 Route45_MapEvents:

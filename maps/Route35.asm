@@ -275,189 +275,173 @@ Route35FruitTree:
 	fruittree FRUITTREE_ROUTE_35
 
 CamperIvanSeenText:
-	text "I've been getting"
-	line "#MON data off"
+	text "我一直在收聽廣播"
+	line "裡的寶可夢情報。"
 
-	para "my radio. I think"
-	line "I'm good."
+	para "我覺得我變強了。"
 	done
 
 CamperIvanBeatenText:
-	text "I give!"
+	text "我認輸了！"
 	done
 
 CamperIvanAfterBattleText:
-	text "Music on the radio"
-	line "changes the moods"
-	cont "of wild #MON."
+	text "廣播裡的音樂會"
+	line "改變野生寶可夢"
+	cont "的心情喔。"
 	done
 
 CamperElliotSeenText:
-	text "I'm gonna show my"
-	line "girlfriend I'm hot"
-	cont "stuff!"
+	text "我要在女朋友面前"
+	line "展現我的帥氣！"
 	done
 
 CamperElliotBeatenText:
-	text "I wish you would"
-	line "have lost for me…"
+	text "真希望你能讓我"
+	line "贏一次……"
 	done
 
 CamperElliotAfterBattleText:
-	text "I was humiliated"
-	line "in front of my"
-	cont "girlfriend…"
+	text "在女朋友面前"
+	line "丟臉了……"
 	done
 
 PicnickerBrookeSeenText:
-	text "My boyfriend's"
-	line "weak, so I can't"
-	cont "rely on him."
+	text "我男朋友太弱了，"
+	line "根本靠不住。"
 	done
 
 PicnickerBrookeBeatenText:
-	text "Oh, my! You're so"
-	line "strong!"
+	text "天啊！你好強喔！"
 	done
 
 PicnickerBrookeAfterBattleText:
-	text "I can count on my"
-	line "#MON more than"
-	cont "my boyfriend."
+	text "比起男朋友，我的"
+	line "寶可夢可靠多了。"
 	done
 
 PicnickerKimSeenText:
-	text "Are you going to"
-	line "the GYM? Me too!"
+	text "你也要去道館嗎？"
+	line "我也是喔！"
 	done
 
 PicnickerKimBeatenText:
-	text "Oh. I couldn't"
-	line "win…"
+	text "喔，我贏不了……"
 	done
 
 PicnickerKimAfterBattleText:
-	text "The GYM BADGES are"
-	line "pretty. I collect"
-	cont "them."
+	text "道館徽章好漂亮，"
+	line "我正在收集呢。"
 	done
 
 BirdKeeperBryanSeenText:
-	text "What kinds of"
-	line "BALLS do you use?"
+	text "你都用哪一種"
+	line "精靈球呢？"
 	done
 
 BirdKeeperBryanBeatenText:
-	text "Yikes! Not fast"
-	line "enough!"
+	text "哎呀！速度不夠快"
+	line "啊！"
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "Some #MON flee"
-	line "right away."
+	text "有些寶可夢會"
+	line "立刻逃走。"
 
-	para "Try catching them"
-	line "with KURT's FAST"
-	cont "BALL."
+	para "試著用鋼鐵做的"
+	line "速度球收服吧。"
 
-	para "Whenever I find a"
-	line "WHT APRICORN, I"
-	cont "take it to KURT."
+	para "每次撿到白柑果，"
+	line "我都會拿給鋼鐵。"
 
-	para "He turns it into a"
-	line "custom BALL."
+	para "他會幫我做成"
+	line "特製的精靈球。"
 	done
 
 JugglerIrwin1SeenText:
-	text "Behold my graceful"
-	line "BALL dexterity!"
+	text "見識一下我優雅的"
+	line "丟球技巧吧！"
 	done
 
 JugglerIrwin1BeatenText:
-	text "Whew! That was a"
-	line "jolt!"
+	text "呼！真是令人震驚"
+	line "的實力！"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "I was going to"
-	line "dazzle you with my"
-	cont "prize #MON."
+	text "我本來想用自豪的"
+	line "寶可夢驚豔你的。"
 
-	para "But your prowess"
-	line "electrified me!"
+	para "結果反被你的實力"
+	line "給震懾住了！"
 	done
 
 BugCatcherArnieSeenText:
-	text "I'll go anywhere"
-	line "if bug #MON"
-	cont "appear there."
+	text "只要有蟲寶可夢"
+	line "出沒，哪裡我都去"
+	cont "喔！"
 	done
 
 BugCatcherArnieBeatenText:
-	text "Huh? I shouldn't"
-	line "have lost that…"
+	text "咦？我怎麼會輸……"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "My VENONAT won me"
-	line "the Bug-Catching"
-
-	para "Contest at the"
-	line "NATIONAL PARK."
+	text "我的毛球幫我拿過"
+	line "自然公園捕蟲大賽"
+	cont "的冠軍喔！"
 	done
 
 BugCatcherArnieYanmaText:
-	text "Wow… Look at all"
-	line "those YANMA!"
+	text "哇……你看那邊有"
+	line "好多蜻蜻蜓！"
 
-	para "I'm so blown away,"
-	line "I can't move."
+	para "我驚訝得連步子"
+	line "都邁不開了。"
 	done
 
 FirebreatherWaltSeenText:
-	text "I'm practicing my"
-	line "fire breathing."
+	text "我正在練習噴火的"
+	line "特技喔。"
 	done
 
 FirebreatherWaltBeatenText:
-	text "Ow! I scorched the"
-	line "tip of my nose!"
+	text "好燙！差點把鼻頭"
+	line "給烤焦了！"
 	done
 
 FirebreatherWaltAfterBattleText:
-	text "The #MON March"
-	line "on the radio lures"
-	cont "wild #MON."
+	text "廣播播放的寶可夢"
+	line "進行曲能吸引野生"
+	cont "寶可夢靠近喔。"
 	done
 
 OfficerDirkSeenText:
-	text "Danger lurks in"
-	line "the night!"
+	text "夜晚暗藏著危險！"
 	done
 
 OfficerDirkBeatenText:
-	text "Whoops!"
+	text "哎呀呀！"
 	done
 
 OfficerDirkAfterBattleText:
-	text "You know, night-"
-	line "time is fun in its"
-	cont "own ways."
+	text "夜晚確實有夜晚"
+	line "獨特的樂趣。"
 
-	para "But don't overdo"
-	line "it, OK?"
+	para "不過別太勉強了，"
+	line "知道嗎？"
 	done
 
 OfficerDirkPrettyToughText:
-	text "Your #MON look"
-	line "pretty tough."
+	text "你的寶可夢看起來"
+	line "都很可靠呢。"
 
-	para "You could go any-"
-	line "where safely."
+	para "這樣不管去哪裡"
+	line "都很安全了。"
 	done
 
 Route35SignText:
-	text "ROUTE 35"
+	text "35號道路"
 	done
 
 Route35_MapEvents:

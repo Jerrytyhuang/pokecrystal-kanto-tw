@@ -224,96 +224,86 @@ Route42SuicuneMovement:
 	step_end
 
 FisherTullySeenText:
-	text "Let me demonstrate"
-	line "the power of the"
-	cont "#MON I caught!"
+	text "讓你見識一下我"
+	line "釣上來的寶可夢有"
+	cont "多厲害吧！"
 	done
 
 FisherTullyBeatenText:
-	text "What? That's not"
-	line "right."
+	text "什麼？不應該這樣"
+	line "啊。"
 	done
 
 FisherTullyAfterBattleText:
-	text "I want to become"
-	line "the trainer CHAMP"
+	text "我想靠自己釣到的"
+	line "寶可夢成為冠軍。"
 
-	para "using the #MON"
-	line "I caught."
-
-	para "That's the best"
-	line "part of fishing!"
+	para "這才是釣魚最棒的"
+	line "樂趣！"
 	done
 
 HikerBenjaminSeenText:
-	text "Ah, it's good to"
-	line "be outside!"
-	cont "I feel so free!"
+	text "啊，在戶外真是"
+	line "舒服！感覺好自由"
+	cont "！"
 	done
 
 HikerBenjaminBeatenText:
-	text "Gahahah!"
+	text "嘎哈哈哈！"
 	done
 
 HikerBenjaminAfterBattleText:
-	text "Losing feels in-"
-	line "significant if you"
-
-	para "look up at the big"
-	line "sky!"
+	text "只要仰望廣闊的"
+	line "天空，輸掉對戰也"
+	cont "算不了什麼了！"
 	done
 
 PokemaniacShaneSeenText:
-	text "HEY!"
+	text "喂！"
 
-	para "This is my secret"
-	line "place! Get lost,"
-	cont "you outsider!"
+	para "這裡是我的秘密"
+	line "基地！外人快滾！"
 	done
 
 PokemaniacShaneBeatenText:
-	text "I should have used"
-	line "my MOON STONE…"
+	text "早知道就先用我的"
+	line "月之石了……"
 	done
 
 PokemaniacShaneAfterBattleText:
-	text "You're working on"
-	line "a #DEX?"
+	text "你正在收集寶可夢"
+	line "圖鑑嗎？"
 
-	para "Wow, you must know"
-	line "some pretty rare"
-	cont "#MON!"
+	para "哇，你一定見過"
+	line "不少稀有的寶可夢"
+	cont "吧！"
 
-	para "May I please see"
-	line "it. Please?"
+	para "拜託讓我看看嘛。"
+	line "求你了？"
 	done
 
 Route42Sign1Text:
-	text "ROUTE 42"
+	text "42號道路"
 
-	para "ECRUTEAK CITY -"
-	line "MAHOGANY TOWN"
+	para "圓朱市 － 卡吉鎮"
 	done
 
 MtMortarSign1Text:
-	text "MT.MORTAR"
+	text "擂缽山"
 
-	para "WATERFALL CAVE"
-	line "INSIDE"
+	para "洞內有瀑布洞窟"
 	done
 
 MtMortarSign2Text:
-	text "MT.MORTAR"
+	text "擂缽山"
 
-	para "WATERFALL CAVE"
-	line "INSIDE"
+	para "洞內有瀑布洞窟"
 	done
 
 Route42Sign2Text:
-	text "ROUTE 42"
+	text "42號道路"
 
-	para "ECRUTEAK CITY -"
-	line "MAHOGANY TOWN"
+	para "圓朱市 － 卡吉鎮"
 	done
 
 Route42_MapEvents:

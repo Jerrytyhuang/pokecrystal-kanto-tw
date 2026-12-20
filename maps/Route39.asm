@@ -181,164 +181,149 @@ Route39HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
 Route39MiltankText:
-	text "MILTANK: Mooo!"
+	text "大奶罐：哞哞！"
 	done
 
 SailorEugeneSeenText:
-	text "I just got back to"
-	line "OLIVINE."
+	text "我剛回到淺蔥市。"
 
-	para "So how about a"
-	line "#MON battle?"
+	para "來場寶可夢對戰"
+	line "如何？"
 	done
 
 SailorEugeneBeatenText:
-	text "Awaaargh!"
+	text "哇啊啊啊！"
 	done
 
 SailorEugeneAfterBattleText:
-	text "My #MON were"
-	line "caught and raised"
-	cont "overseas."
+	text "我的寶可夢都是在"
+	line "海外收服並培育的"
+	cont "。"
 
-	para "They're my compan-"
-	line "ions on those long"
-	cont "voyages."
+	para "牠們是我漫長航程"
+	line "上的好夥伴。"
 	done
 
 PokefanmDerekSeenText:
-	text "This is a good"
-	line "time to brag about"
-	cont "my PIKACHU!"
+	text "正好趁這個機會"
+	line "炫耀我的皮卡丘！"
 	done
 
 PokefanmDerekBeatenText:
-	text "I had no time to"
-	line "show off PIKACHU…"
+	text "我都還沒來得及"
+	line "炫耀皮卡丘呢……"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "I'm not listening"
-	line "to your bragging!"
+	text "我才不聽你炫耀！"
 
-	para "We # FANS have"
-	line "a policy of not"
-
-	para "listening to other"
-	line "people brag!"
+	para "我們寶可夢迷有個"
+	line "原則，就是絕不聽"
+	cont "別人炫耀！"
 	done
 
 PokefanfRuthSeenText:
-	text "Such darling"
-	line "#MON."
+	text "多麼可愛的寶可夢"
+	line "呀。"
 
-	para "Let's show our"
-	line "#MON together"
-	cont "at the same time."
+	para "我們一起讓彼此的"
+	line "寶可夢亮亮相吧。"
 	done
 
 PokefanfRuthBeatenText:
-	text "I don't mind"
-	line "losing."
+	text "輸了我也沒關係。"
 	done
 
 PokefanfRuthAfterBattleText:
-	text "Do you know about"
-	line "baby #MON?"
+	text "你知道幼年寶可夢"
+	line "嗎？"
 
-	para "I bet they're just"
-	line "adorable!"
+	para "牠們肯定超級可愛"
+	line "的！"
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "PIKACHU is it!"
-	line "Don't you agree?"
+	text "皮卡丘最棒了！"
+	line "你也這麼覺得吧？"
 	done
 
 PsychicNormanSeenText:
-	text "Let me see what"
-	line "your #MON are"
-	cont "capable of."
+	text "讓我看看你的"
+	line "寶可夢有多大能耐"
+	cont "吧。"
 	done
 
 PsychicNormanBeatenText:
-	text "Ooh, your #MON"
-	line "have potential."
+	text "喔，你的寶可夢"
+	line "很有潛力呢。"
 	done
 
 PsychicNormanAfterBattleText:
-	text "You know how #-"
-	line "MON have different"
-	cont "abilities?"
+	text "你知道寶可夢各有"
+	line "不同的能力吧？"
 
-	para "People are like"
-	line "that too. Every-"
-	cont "one has different"
-	cont "potential."
+	para "人類其實也一樣，"
+	line "每個人都有各自的"
+	cont "潛力。"
 	done
 
 PokefanfJaimeHopeItGetsDarkText:
-	text "Ufufufu… I hope it"
-	line "gets dark soon."
+	text "唔呼呼呼……真希望"
+	line "天快點黑下來。"
 	done
 
 PokefanfJaimeSeenText:
-	text "You came at just"
-	line "the right time."
+	text "你來得正是時候。"
 
-	para "Let's battle."
+	para "來對戰吧。"
 	done
 
 PokefanfJaimeBeatenText:
-	text "Oh, how disap-"
-	line "pointing…"
+	text "哎呀，真令人失望"
+	line "……"
 	done
 
 PokefanfJaimeAfterBattleText:
-	text "I met my MEOWTH at"
-	line "night, right here"
-	cont "on ROUTE 39."
+	text "我是在某個夜晚，"
+	line "在這條39號道路上"
+	cont "遇見我的喵喵的。"
 
-	para "I'm not sure why,"
-	line "but it seems to"
+	para "雖然不知道原因，"
+	line "但牠似乎很喜歡"
+	cont "在這裡特訓。"
 
-	para "like it when I"
-	line "train here."
-
-	para "It seems to become"
-	line "friendlier by"
-
-	para "training here than"
-	line "anywhere else."
+	para "在這裡特訓的話，"
+	line "牠好像比在其他"
+	cont "地方更容易親近我"
+	cont "呢。"
 	done
 
 Route39SignText:
-	text "ROUTE 39"
+	text "39號道路"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "淺蔥市 － 圓朱市"
 	done
 
 MoomooFarmSignText:
-	text "MOOMOO FARM"
+	text "哞哞牧場"
 
-	para "Enjoy Our Fresh"
-	line "and Tasty Milk"
+	para "歡迎品嚐新鮮又"
+	line "美味的鮮奶"
 	done
 
 Route39TrainerTipsText:
-	text "TRAINER TIPS"
+	text "訓練家小知識"
 
-	para "Use HEADBUTT on"
-	line "trees to shake"
-	cont "#MON out."
+	para "對樹木使出頭錘，"
+	line "就能把寶可夢震"
+	cont "下來。"
 
-	para "Different kinds of"
-	line "#MON drop out"
-	cont "of trees."
+	para "不同的樹會掉出"
+	line "不同種類的寶可夢"
+	cont "。"
 
-	para "Use HEADBUTT on"
-	line "any tree you see!"
+	para "看到樹就試著使出"
+	line "頭錘看看吧！"
 	done
 
 Route39_MapEvents:

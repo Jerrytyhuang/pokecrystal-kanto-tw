@@ -132,210 +132,197 @@ Route41HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 SwimmermCharlieSeenText:
-	text "The water's warm"
-	line "here. I'm loose"
-	cont "and limber."
+	text "這裡的水好溫暖，"
+	line "身體都放鬆下來了"
+	cont "。"
 
-	para "Sure, I'll take"
-	line "you on!"
+	para "好啊，我來當你的"
+	line "對手！"
 	done
 
 SwimmermCharlieBeatenText:
-	text "Yikes! I've got"
-	line "prune skin!"
+	text "哎呀！我泡水泡到"
+	line "皮膚都起皺了！"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "Isn't it relaxing"
-	line "just floating like"
-	cont "this?"
+	text "像這樣漂在海面上"
+	line "是不是很放鬆呢？"
 	done
 
 SwimmermGeorgeSeenText:
-	text "I'm a bit tired."
-	line "If I win, lend me"
-	cont "your #MON."
+	text "我有點累了。"
+	line "如果我贏了，把"
+	cont "寶可夢借我騎吧。"
 	done
 
 SwimmermGeorgeBeatenText:
-	text "Pant, pant…"
+	text "呼、呼……"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "It's so far to"
-	line "CIANWOOD."
+	text "去湛藍市還好遠啊"
+	line "。"
 
-	para "But it's no easy"
-	line "return trip to"
-	cont "OLIVINE either."
+	para "但游回淺蔥市也"
+	line "不容易。"
 
-	para "What should I do?"
+	para "我該怎麼辦才好？"
 	done
 
 SwimmermBerkeSeenText:
-	text "See those islands"
-	line "that are blocked"
-	cont "by whirlpools?"
+	text "看到那些被漩渦"
+	line "包圍的島嶼了嗎？"
 
-	para "There just has to"
-	line "be a secret!"
+	para "那裡肯定藏著什麼"
+	line "秘密！"
 	done
 
 SwimmermBerkeBeatenText:
-	text "What's the secret"
-	line "to your strength?"
+	text "你這麼強的秘密"
+	line "到底是什麼？"
 	done
 
 SwimmermBerkeAfterBattleText:
-	text "It was a dark and"
-	line "stormy night…"
+	text "那是一個狂風暴雨"
+	line "的夜晚……"
 
-	para "I saw this giant"
-	line "#MON flying"
-	cont "from the islands."
+	para "我看見一隻巨大的"
+	line "寶可夢從島嶼飛出"
+	cont "。"
 
-	para "It was scattering"
-	line "feathers from its"
-	cont "silver wings."
+	para "牠那銀色的翅膀"
+	line "一路飄落著羽毛。"
 	done
 
 SwimmermKirkSeenText:
-	text "The waves are wild"
-	line "here."
+	text "這裡的浪頭很大。"
 
-	para "They tire you out"
-	line "while you swim."
+	para "在這種地方游泳"
+	line "很容易累喔。"
 	done
 
 SwimmermKirkBeatenText:
-	text "I'm beat!"
+	text "我累壞了！"
 	done
 
 SwimmermKirkAfterBattleText:
-	text "The currents keep"
-	line "me from reaching"
-	cont "that island."
+	text "海流太強，讓我"
+	line "沒辦法游到那座島"
+	cont "上去。"
 	done
 
 SwimmermMathewSeenText:
-	text "Are you seeking"
-	line "the secrets of"
-	cont "WHIRL ISLANDS?"
+	text "你也是來尋找"
+	line "漩渦列島秘密的嗎"
+	cont "？"
 	done
 
 SwimmermMathewBeatenText:
-	text "Ooh, you've got"
-	line "great endurance!"
+	text "喔，你的耐力真"
+	line "驚人！"
 	done
 
 SwimmermMathewAfterBattleText:
-	text "A secret about"
-	line "WHIRL ISLANDS…"
+	text "關於漩渦列島的"
+	line "秘密……"
 
-	para "It's pitch-black"
-	line "inside!"
+	para "裡面一片漆黑喔！"
 	done
 
 SwimmerfKayleeSeenText:
-	text "I'm on my way to"
-	line "WHIRL ISLANDS."
+	text "我正在前往漩渦"
+	line "列島的路上。"
 
-	para "I'm going explor-"
-	line "ing with friends."
+	para "我要跟朋友一起去"
+	line "探險。"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "Is that how you do"
-	line "it?"
+	text "原來是這樣對戰的"
+	line "嗎？"
 	done
 
 SwimmerfKayleeAfterBattleText:
-	text "There's supposed"
-	line "to be a big #-"
-	cont "MON deep beneath"
-	cont "WHIRL ISLANDS."
+	text "聽說漩渦列島的"
+	line "最深處棲息著一隻"
+	cont "巨大的寶可夢。"
 
-	para "I wonder what it"
-	line "could be?"
+	para "真好奇那會是什麼"
+	line "寶可夢呢？"
 	done
 
 SwimmerfSusieSeenText:
-	text "You look so ele-"
-	line "gant, riding your"
-	cont "#MON."
+	text "你騎著寶可夢的"
+	line "樣子看起來好優雅"
+	cont "喔。"
 	done
 
 SwimmerfSusieBeatenText:
-	text "I'm crushed…"
+	text "我被打得落花流水"
+	line "……"
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "Wasn't there a hit"
-	line "song about a boy"
-	cont "riding a LAPRAS?"
+	text "以前不是有首熱門"
+	line "歌曲，唱的是男孩"
+	cont "騎著拉普拉斯嗎？"
 	done
 
 SwimmerfDeniseSeenText:
-	text "The weather is so"
-	line "beautiful, I'm in"
-	cont "a daze!"
+	text "天氣這麼好，我都"
+	line "快曬得發呆了！"
 	done
 
 SwimmerfDeniseBeatenText:
-	text "Ohhh!"
+	text "喔喔喔！"
 	done
 
 SwimmerfDeniseAfterBattleText:
-	text "A sunburn is the"
-	line "worst for skin."
+	text "曬傷對皮膚最不好"
+	line "了。"
 
-	para "But I don't use a"
-	line "sunblock."
+	para "但我不會擦防曬乳"
+	line "。"
 
-	para "I won't pollute"
-	line "the water."
+	para "我不想汙染海洋。"
 	done
 
 SwimmerfKaraSeenText:
-	text "If you need to"
-	line "rest, just tread"
-	cont "water."
+	text "想休息的時候，就"
+	line "踩水浮著吧。"
 
-	para "You'll get your"
-	line "wind back, so you"
-
-	para "can keep on going"
-	line "strong."
+	para "這樣就能喘口氣，"
+	line "恢復體力繼續前進"
+	cont "喔。"
 	done
 
 SwimmerfKaraBeatenText:
-	text "Oh! You have more"
-	line "energy than I do."
+	text "喔！你的體力比我"
+	line "還充沛呢。"
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "I heard roars from"
-	line "deep inside the"
-	cont "ISLANDS."
+	text "我聽到島嶼深處"
+	line "傳來咆哮聲喔。"
 	done
 
 SwimmerfWendySeenText:
-	text "At night, STARYU"
-	line "gather near the"
-	cont "water's surface."
+	text "到了晚上，海星星"
+	line "會聚集在海面附近"
+	cont "喔。"
 	done
 
 SwimmerfWendyBeatenText:
-	text "Oh, dear…"
+	text "哎呀呀……"
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "The clusters of"
-	line "STARYU light up"
-	cont "at the same time."
+	text "成群的海星星同時"
+	line "閃閃發光的樣子，"
 
-	para "It's so beautiful,"
-	line "it's scary."
+	para "美得甚至讓人有點"
+	line "害怕呢。"
 	done
 
 Route41_MapEvents:

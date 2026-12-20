@@ -2587,3 +2587,12 @@
 	charmap "陵", $0b, $2c
 	charmap "顛", $0b, $2d
 	charmap "馭", $0b, $2e
+	charmap "妮", $0b, $2f
+	charmap "愚", $0b, $30
+	charmap "懾", $0b, $31
+	charmap "柑", $0b, $32
+	charmap "汙", $0b, $33
+	charmap "皺", $0b, $34
+	charmap "益", $0b, $35
+	charmap "盲", $0b, $36
+	charmap "醇", $0b, $37

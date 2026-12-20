@@ -321,153 +321,136 @@ Route38FruitTree:
 	fruittree FRUITTREE_ROUTE_38
 
 BirdKeeperTobySeenText:
-	text "Fly high into the"
-	line "sky, my beloved"
-	cont "bird #MON!"
+	text "高高飛向天空吧，"
+	line "我心愛的鳥寶可夢"
+	cont "們！"
 	done
 
 BirdKeeperTobyBeatenText:
-	text "I feel like just"
-	line "flying away now."
+	text "我現在真想直接"
+	line "飛走算了。"
 	done
 
 BirdKeeperTobyAfterBattleText:
-	text "I plan to train in"
-	line "CIANWOOD CITY to"
-
-	para "teach my #MON"
-	line "how to FLY."
+	text "我打算去湛藍市"
+	line "修行，教會我的"
+	cont "寶可夢使用飛翔。"
 	done
 
 SchoolboyChad1SeenText:
-	text "Let me try some-"
-	line "thing I learned"
-	cont "today."
+	text "讓我試試看今天"
+	line "剛學到的東西吧。"
 	done
 
 SchoolboyChad1BeatenText:
-	text "I didn't study"
-	line "enough, I guess."
+	text "看來我還讀得不夠"
+	line "用功呢。"
 	done
 
 SchoolboyChadSoManyTestsText:
-	text "I have to take so"
-	line "many tests, I"
+	text "我的考試多得要命"
+	line "，沒什麼時間玩"
+	cont "寶可夢。"
 
-	para "don't have much"
-	line "time for #MON."
-
-	para "So when I do get"
-	line "to play, I really"
-	cont "concentrate."
+	para "所以能玩的時候，"
+	line "我都會非常專心。"
 	done
 
 LassDana1SeenText:
-	text "You seem to be"
-	line "good at #MON."
+	text "你看起來很擅長"
+	line "培育寶可夢呢。"
 
-	para "If you are, how"
-	line "about giving me"
-	cont "some advice?"
+	para "如果真是這樣，能"
+	line "給我一點建議嗎？"
 	done
 
 LassDana1BeatenText:
-	text "I see. So you can"
-	line "battle that way."
+	text "原來如此，還可以"
+	line "用這種方式對戰。"
 	done
 
 LassDanaMoomooMilkText:
-	text "I know something"
-	line "good!"
+	text "告訴你一個好情報"
+	line "喔！"
 
-	para "MOOMOO FARM's milk"
-	line "is famous for its"
-	cont "flavor."
+	para "哞哞牧場的鮮奶"
+	line "以香醇美味聞名。"
 	done
 
 BeautyValerieSeenText:
-	text "Hi! Aren't you a"
-	line "cute trainer!"
+	text "嗨！真是位可愛的"
+	line "訓練家呢！"
 
-	para "May I see your"
-	line "#MON?"
+	para "可以讓我看看你的"
+	line "寶可夢嗎？"
 	done
 
 BeautyValerieBeatenText:
-	text "I'm glad I got to"
-	line "see your #MON!"
+	text "真高興能見到你的"
+	line "寶可夢！"
 	done
 
 BeautyValerieAfterBattleText:
-	text "When I see #-"
-	line "MON, it seems to"
-	cont "soothe my nerves."
+	text "每次看到寶可夢，"
+	line "我的心情就會平靜"
+	cont "下來呢。"
 	done
 
 SailorHarrySeenText:
-	text "I've been over-"
-	line "seas, so I know"
-
-	para "about all sorts of"
-	line "#MON!"
+	text "我去過海外，對"
+	line "各式各樣的寶可夢"
+	cont "都很了解！"
 	done
 
 SailorHarryBeatenText:
-	text "Your skill is"
-	line "world class!"
+	text "你的實力簡直是"
+	line "世界級的！"
 	done
 
 SailorHarryAfterBattleText:
-	text "All kinds of peo-"
-	line "ple around the"
-
-	para "world live happily"
-	line "with #MON."
+	text "世界各地各式各樣"
+	line "的人，都和寶可夢"
+	cont "快樂地生活在一起"
+	cont "呢。"
 	done
 
 BeautyOliviaSeenText:
-	text "Don't you think my"
-	line "#MON and I are"
-	cont "beautiful?"
+	text "你不覺得我和我的"
+	line "寶可夢都很美嗎？"
 	done
 
 BeautyOliviaBeatenText:
-	text "We drink MOOMOO"
-	line "MILK every day."
+	text "我們每天都在喝"
+	line "哞哞鮮奶喔。"
 	done
 
 BeautyOliviaAfterBattleText:
-	text "MOOMOO MILK is"
-	line "good for beauty"
+	text "哞哞鮮奶既美容又"
+	line "健康，可惜的是，"
 
-	para "and health, but"
-	line "inconveniently,"
-
-	para "they only sell a"
-	line "bottle at a time."
+	para "他們每次只肯賣"
+	line "一瓶，真不方便。"
 	done
 
 Route38SignText:
-	text "ROUTE 38"
+	text "38號道路"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "淺蔥市 － 圓朱市"
 	done
 
 Route38TrainerTipsText:
-	text "TRAINER TIPS"
+	text "訓練家小知識"
 
-	para "If a #MON is"
-	line "trying to evolve,"
-	cont "you can stop it."
+	para "當寶可夢正準備"
+	line "進化時，你可以"
+	cont "阻止牠進化。"
 
-	para "Press the B But-"
-	line "ton during evolu-"
-	cont "tion."
+	para "只要在進化過程中"
+	line "按下B鍵就可以了"
+	cont "。"
 
-	para "That startles the"
-	line "#MON and stops"
-	cont "its evolution."
+	para "寶可夢會嚇一跳，"
+	line "進而停止進化。"
 	done
 
 Route38_MapEvents:

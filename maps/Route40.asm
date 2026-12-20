@@ -161,178 +161,161 @@ Route40_StepUp4Movement: ; unreferenced
 	step_end
 
 SwimmermSimonSeenText:
-	text "You have to warm"
-	line "up before going"
-	cont "into the water."
+	text "下水之前一定要"
+	line "先做暖身運動。"
 
-	para "That's basic."
+	para "這是基本常識。"
 	done
 
 SwimmermSimonBeatenText:
-	text "OK! Uncle! I give!"
+	text "好啦！饒了我吧！"
+	line "我投降！"
 	done
 
 SwimmermSimonAfterBattleText:
-	text "CIANWOOD CITY is"
-	line "a good distance"
-	cont "away from here."
+	text "湛藍市距離這裡"
+	line "還有一段路喔。"
 	done
 
 SwimmermRandallSeenText:
-	text "Hey, you're young"
-	line "and fit!"
+	text "嘿，你這麼年輕"
+	line "又有活力！"
 
-	para "Don't ride your"
-	line "#MON! Swim!"
+	para "別騎寶可夢啦！"
+	line "自己游吧！"
 	done
 
 SwimmermRandallBeatenText:
-	text "Uh-oh. I lost…"
+	text "糟了，我輸了……"
 	done
 
 SwimmermRandallAfterBattleText:
-	text "Swimming exercises"
-	line "your entire body."
-	cont "It's healthy."
+	text "游泳能鍛鍊全身，"
+	line "非常有益健康喔。"
 	done
 
 SwimmerfElaineSeenText:
-	text "Are you going to"
-	line "CIANWOOD?"
+	text "你要去湛藍市嗎？"
 
-	para "How about a quick"
-	line "battle first?"
+	para "先來一場快戰"
+	line "怎麼樣？"
 	done
 
 SwimmerfElaineBeatenText:
-	text "I lost that one!"
+	text "這場是我輸了！"
 	done
 
 SwimmerfElaineAfterBattleText:
-	text "I'd say I'm a bet-"
-	line "ter swimmer than"
-	cont "you. Yeah!"
+	text "說到游泳，我可比"
+	line "你厲害多了，沒錯"
+	cont "！"
 	done
 
 SwimmerfPaulaSeenText:
-	text "No inner tube for"
-	line "me."
+	text "我才不需要游泳圈"
+	line "呢。"
 
-	para "I'm hanging on to"
-	line "a sea #MON!"
+	para "我可是抓著海裡的"
+	line "寶可夢游的！"
 	done
 
 SwimmerfPaulaBeatenText:
-	text "Ooh, I'm feeling"
-	line "dizzy!"
+	text "喔，我頭好暈啊！"
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "While I float like"
-	line "this, the waves"
-	cont "carry me along."
+	text "像這樣漂在海面上"
+	line "，海浪就會帶著我"
+	cont "前進喔。"
 	done
 
 Route40Lass1Text:
-	text "Although you can't"
-	line "see it from here,"
-
-	para "CIANWOOD is across"
-	line "the sea."
+	text "雖然從這裡看不見"
+	line "，但海的對岸就是"
+	cont "湛藍市喔。"
 	done
 
 Route40PokefanMText:
-	text "Hm! There's a big"
-	line "building up ahead!"
+	text "嗯！前面有一棟"
+	line "好大的建築物！"
 
-	para "What is it?"
+	para "那是什麼地方呢？"
 	done
 
 Route40PokefanMText_Mobile:
-	text "Hm! Look at all"
-	line "those serious-"
-	cont "looking trainers"
-	cont "streaming in."
+	text "嗯！你看那些神情"
+	line "認真的訓練家，正"
+	cont "源源不絕地走進去"
+	cont "。"
 
-	para "What? What?"
+	para "怎麼了？發生什麼"
+	line "事了？"
 	done
 
 Route40Lass2Text:
-	text "I came to OLIVINE"
-	line "by ship to see the"
+	text "我搭船來淺蔥市"
+	line "觀光，感受這裡的"
+	cont "氣氛。"
 
-	para "sights and soak up"
-	line "the atmosphere."
-
-	para "Being a port, it"
-	line "feels so different"
-	cont "from a big city."
+	para "港口城市的感覺，"
+	line "跟大都市完全不同"
+	cont "呢。"
 	done
 
 Route40StandingYoungsterText:
-	text "Have you gone to"
-	line "the BATTLE TOWER?"
+	text "你去過對戰塔了嗎"
+	line "？"
 
-	para "I think a lot of"
-	line "tough trainers"
+	para "我想那裡已經聚集"
+	line "了許多厲害的訓練"
+	cont "家。"
 
-	para "have gathered"
-	line "there already."
-
-	para "But since you have"
-	line "so many BADGES,"
-
-	para "you shouldn't do"
-	line "badly at all."
+	para "不過你擁有這麼多"
+	line "徽章，表現一定"
+	cont "不會差的。"
 	done
 
 MeetMonicaText:
-	text "MONICA: Glad to"
-	line "meet you. I'm"
+	text "星琪一：很高興"
+	line "認識你。我是"
 
-	para "MONICA of Monday."
+	para "星期一的星琪一。"
 	done
 
 MonicaGivesGiftText:
-	text "As a token of our"
-	line "friendship, I have"
-	cont "a gift for you!"
+	text "為了紀念我們的"
+	line "友誼，這個禮物"
+	cont "送給你！"
 	done
 
 MonicaGaveGiftText:
-	text "MONICA: It's an"
-	line "item that raises"
+	text "星琪一：這個道具"
+	line "能提升飛行屬性"
+	cont "招式的威力。"
 
-	para "the power of fly-"
-	line "ing-type moves."
-
-	para "You should equip a"
-	line "bird #MON with"
-	cont "that item."
+	para "你應該讓鳥寶可夢"
+	line "攜帶它喔。"
 	done
 
 MonicaMondayText:
-	text "MONICA: My broth-"
-	line "ers and sisters"
+	text "星琪一：我的兄弟"
+	line "姊妹分散在城都"
+	cont "各地。"
 
-	para "are all over the"
-	line "place."
-
-	para "See if you could"
-	line "find them all!"
+	para "試著把他們全都"
+	line "找出來吧！"
 	done
 
 MonicaNotMondayText:
-	text "MONICA: I don't"
-	line "think today is"
-	cont "Monday. How sad…"
+	text "星琪一：今天好像"
+	line "不是星期一呢。"
+	cont "真令人難過……"
 	done
 
 Route40SignText:
-	text "ROUTE 40"
+	text "40號道路"
 
-	para "CIANWOOD CITY -"
-	line "OLIVINE CITY"
+	para "湛藍市 － 淺蔥市"
 	done
 
 Route40_MapEvents:
