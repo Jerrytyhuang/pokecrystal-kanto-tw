@@ -1,11 +1,11 @@
 _NoPhotoText::
-	text "Oh, no picture?"
-	line "Come again, OK?"
+	text "喔，不拍照了嗎？"
+	line "歡迎下次再來喔！"
 	done
 
 _EggPhotoText::
-	text "An EGG? My talent"
-	line "is worth more…"
+	text "蛋？我的攝影技術"
+	line "可不只值這個……"
 	done
 
 _NameRaterHelloText::
@@ -207,82 +207,77 @@ _ReceivedTMHMText::
 	prompt
 
 _MysteryGiftCanceledText::
-	text "The link has been"
-	line "cancelled."
+	text "連線已取消。"
 	prompt
 
 _MysteryGiftCommErrorText::
-	text "Communication"
-	line "error."
+	text "通訊發生錯誤。"
 	prompt
 
 _RetrieveMysteryGiftText::
-	text "Must retrieve GIFT"
-	line "at #MON CENTER."
+	text "請先到寶可夢中心"
+	line "領取禮物。"
 	prompt
 
 _YourFriendIsNotReadyText::
-	text "Your friend isn't"
-	line "ready."
+	text "朋友尚未準備好。"
 	prompt
 
 _MysteryGiftFiveADayText::
-	text "Sorry--only five"
-	line "GIFTS a day."
+	text "抱歉，每天最多"
+	line "只能收五份禮物。"
 	prompt
 
 _MysteryGiftOneADayText::
-	text "Sorry. One GIFT"
-	line "a day per person."
+	text "抱歉，每人每天"
+	line "只能交換一次禮物"
+	cont "。"
 	prompt
 
 _MysteryGiftSentText::
 	text_ram wMysteryGiftPartnerName
-	text " sent"
+	text "送來了"
 	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text "。"
 	prompt
 
 _MysteryGiftSentHomeText::
 	text_ram wMysteryGiftPartnerName
-	text " sent"
+	text "把"
 	line "@"
 	text_ram wStringBuffer1
 	text_start
-	cont "to @"
+	cont "送到@"
 	text_ram wMysteryGiftPlayerName
-	text "'s home."
+	text "家了。"
 	prompt
 
 _NameCardReceivedCardText::
-	text "Received"
-	line "@"
+	text "收到了@"
 	text_ram wMysteryGiftCardHolderName
-	text "'s CARD."
+	text_start
+	line "的卡片。"
 	prompt
 
 _NameCardListedCardText::
 	text_ram wMysteryGiftCardHolderName
-	text "'s CARD was"
-	line "listed as no.@"
+	text "的卡片"
+	line "已登錄為第@"
 	text_decimal wTextDecimalByte, 1, 2
-	text "."
+	text "號。"
 	prompt
 
 _NameCardNotRegisteredCardText::
-	text "The CARD was not"
-	line "registered."
+	text "卡片未能登錄。"
 	prompt
 
 _NameCardLinkCancelledText::
-	text "The link has been"
-	line "cancelled."
+	text "連線已取消。"
 	prompt
 
 _NameCardLinkCommErrorText::
-	text "Communication"
-	line "error."
+	text "通訊發生錯誤。"
 	prompt
 
 _BadgeRequiredText::
@@ -468,8 +463,8 @@ _RodNothingText::
 	prompt
 
 _UnusedNothingHereText::
-	text "Looks like there's"
-	line "nothing here."
+	text "這裡看起來什麼也"
+	line "沒有。"
 	prompt
 
 _CantGetOffBikeText::
@@ -555,16 +550,16 @@ _SweetScentNothingText::
 	done
 
 _SquirtbottleNothingText::
-	text "<PLAYER> sprinkled"
-	line "water."
+	text "<PLAYER>灑了些水"
+	line "。"
 
-	para "But nothing"
-	line "happened…"
+	para "但是什麼事也沒有"
+	line "發生……"
 	done
 
 _UseSacredAshText::
-	text "<PLAYER>'s #MON"
-	line "were all healed!"
+	text "<PLAYER>的寶可夢"
+	line "全都恢復健康了！"
 	done
 
 _AnEggCantHoldAnItemText::
@@ -778,52 +773,51 @@ _BreedAskNicknameText::
 	done
 
 _LeftWithDayCareLadyText::
-	text "It's @"
+	text "這是寄放在"
+	line "培育屋老奶奶那的"
+	cont "@"
 	text_ram wBreedMon2Nickname
-	text_start
-	line "that was left with"
-	cont "the DAY-CARE LADY."
+	text "。"
 	done
 
 _LeftWithDayCareManText::
-	text "It's @"
+	text "這是寄放在"
+	line "培育屋老爺爺那的"
+	cont "@"
 	text_ram wBreedMon1Nickname
-	text_start
-	line "that was left with"
-	cont "the DAY-CARE MAN."
+	text "。"
 	done
 
 _BreedBrimmingWithEnergyText::
-	text "It's brimming with"
-	line "energy."
+	text "牠精力充沛呢。"
 	prompt
 
 _BreedNoInterestText::
-	text "It has no interest"
-	line "in @"
+	text "牠對@"
 	text_ram wStringBuffer1
-	text "."
+	text_start
+	line "似乎毫無興趣。"
 	prompt
 
 _BreedAppearsToCareForText::
-	text "It appears to care"
-	line "for @"
+	text "牠看起來很關心"
+	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text "。"
 	prompt
 
 _BreedFriendlyText::
-	text "It's friendly with"
-	line "@"
+	text "牠和@"
 	text_ram wStringBuffer1
-	text "."
+	text_start
+	line "相處得非常融洽。"
 	prompt
 
 _BreedShowsInterestText::
-	text "It shows interest"
-	line "in @"
+	text "牠對@"
 	text_ram wStringBuffer1
-	text "."
+	text_start
+	line "似乎有點興趣。"
 	prompt
 
 _EmptyMailboxText::
@@ -832,8 +826,8 @@ _EmptyMailboxText::
 	prompt
 
 _MailClearedPutAwayText::
-	text "The cleared MAIL"
-	line "was put away."
+	text "已將清除內容的"
+	line "郵件收好了。"
 	prompt
 
 _MailPackFullText::
@@ -841,27 +835,26 @@ _MailPackFullText::
 	prompt
 
 _MailMessageLostText::
-	text "The MAIL's message"
-	line "will be lost. OK?"
+	text "郵件的內容將會"
+	line "消失，可以嗎？"
 	done
 
 _MailAlreadyHoldingItemText::
-	text "It's already hold-"
-	line "ing an item."
+	text "牠已經攜帶著"
+	line "道具了。"
 	prompt
 
 _MailEggText::
-	text "An EGG can't hold"
-	line "any MAIL."
+	text "蛋無法攜帶郵件。"
 	prompt
 
 _MailMovedFromBoxText::
-	text "The MAIL was moved"
-	line "from the MAILBOX."
+	text "已將郵件從信箱"
+	line "移出。"
 	prompt
 
 _YesPromptText:: ; unreferenced
-	text "Yes"
+	text "是"
 	prompt
 
 _NoPromptText:: ; unreferenced
@@ -873,14 +866,14 @@ _AnimationTypeText:: ; unreferenced
 	text " @"
 	text_ram wStringBuffer1
 	text_start
-	line "Animation type @"
+	line "動畫類型@"
 	text_ram wStringBuffer2
 	text_end
 
 	text_end ; unreferenced
 
 _MonNumberText:: ; unreferenced
-	text "#MON number?"
+	text "寶可夢編號？"
 	done
 
 _WasSentToBillsPCText::
@@ -922,104 +915,103 @@ _PCCantTakeText::
 	prompt
 
 _ContestCaughtMonText::
-	text "Caught @"
+	text "捉到了@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	prompt
 
 _ContestAskSwitchText::
-	text "Switch #MON?"
+	text "要替換寶可夢嗎？"
 	done
 
 _ContestAlreadyCaughtText::
-	text "You already caught"
-	line "a @"
+	text "你已經捉到一隻"
+	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text "了。"
 	prompt
 
 _ContestJudging_FirstPlaceText::
-	text "This Bug-Catching"
-	line "Contest winner is@"
+	text "本次捕蟲大賽的"
+	line "冠軍是@"
 	text_pause
-	text "…"
+	text "……"
 
-	para "@"
-	text_ram wBugContestWinnerName
-	text ","
-	line "who caught a"
-	cont "@"
+	para "捉到@"
 	text_ram wStringBuffer1
-	text "!@"
+	text "的"
+	line "@"
+	text_ram wBugContestWinnerName
+	text "！@"
 	text_end
 
 _ContestJudging_FirstPlaceScoreText::
 	text_start
 
-	para "The winning score"
-	line "was @"
+	para "奪冠分數是"
+	line "@"
 	text_decimal wBugContestFirstPlaceScore, 2, 3
-	text " points!"
+	text "分！"
 	prompt
 
 _ContestJudging_SecondPlaceText::
-	text "Placing second was"
+	text "第二名是"
 	line "@"
 	text_ram wBugContestWinnerName
-	text ","
+	text "，"
 
-	para "who caught a"
+	para "捉到了"
 	line "@"
 	text_ram wStringBuffer1
-	text "!@"
+	text "！@"
 	text_end
 
 _ContestJudging_SecondPlaceScoreText::
 	text_start
 
-	para "The score was"
+	para "分數是"
 	line "@"
 	text_decimal wBugContestSecondPlaceScore, 2, 3
-	text " points!"
+	text "分！"
 	prompt
 
 _ContestJudging_ThirdPlaceText::
-	text "Placing third was"
+	text "第三名是"
 	line "@"
 	text_ram wBugContestWinnerName
-	text ","
+	text "，"
 
-	para "who caught a"
+	para "捉到了"
 	line "@"
 	text_ram wStringBuffer1
-	text "!@"
+	text "！@"
 	text_end
 
 _ContestJudging_ThirdPlaceScoreText::
 	text_start
 
-	para "The score was"
+	para "分數是"
 	line "@"
 	text_decimal wBugContestThirdPlaceScore, 2, 3
-	text " points!"
+	text "分！"
 	prompt
 
 _MagikarpGuruMeasureText::
-	text "Let me measure"
-	line "that MAGIKARP."
+	text "讓我量量看那隻"
+	line "鯉魚王吧。"
 
-	para "…Hm, it measures"
+	para "……嗯，量起來是"
 	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text "。"
 	prompt
 
 _KarpGuruRecordText::
-	text "CURRENT RECORD"
+	text "目前紀錄"
 
 	para "@"
 	text_ram wStringBuffer1
-	text " caught by"
+	text " 保持人："
 	line "@"
 	text_ram wMagikarpRecordHoldersName
 	text_promptbutton
@@ -1028,27 +1020,23 @@ _KarpGuruRecordText::
 	text_end ; unreferenced
 
 _LuckyNumberMatchPartyText::
-	text "Congratulations!"
+	text "恭喜你！"
 
-	para "We have a match"
-	line "with the ID number"
-
-	para "of @"
+	para "同行隊伍中"
+	line "@"
 	text_ram wStringBuffer1
-	text " in"
-	line "your party."
+	text "的"
+	cont "ID號碼中獎了！"
 	prompt
 
 _LuckyNumberMatchPCText::
-	text "Congratulations!"
+	text "恭喜你！"
 
-	para "We have a match"
-	line "with the ID number"
-
-	para "of @"
+	para "電腦盒子裡"
+	line "@"
 	text_ram wStringBuffer1
-	text " in"
-	line "your PC BOX."
+	text "的"
+	cont "ID號碼中獎了！"
 	prompt
 
 _CaughtAskNicknameText::
@@ -1302,37 +1290,37 @@ _OakPCText4::
 	done
 
 _TrainerRankingExplanationText:: ; unreferenced
-	text "Triple-theme"
-	line "trainer ranking!"
+	text "三項主題的訓練家"
+	line "排行榜！"
 
-	para "The SAVE file you"
-	line "just sent might"
-	cont "make the rankings!"
+	para "您剛傳送的紀錄"
+	line "或許能榜上有名喔"
+	cont "！"
 
 	para ""
 	done
 
 _TrainerRankingNoDataText:: ; unreferenced
-	text "There is no"
-	line "ranking data."
+	text "目前沒有排行資料"
+	line "。"
 
-	para "Link to obtain"
-	line "ranking data."
+	para "請連線取得排行"
+	line "資料。"
 
 	para ""
 	done
 
 _MemoryGameYeahText::
-	text " , yeah!"
+	text "，太棒了！"
 	done
 
 _MemoryGameDarnText::
-	text "Darn…"
+	text "可惡……"
 	done
 
 _StartMenuContestEndText::
-	text "Would you like to"
-	line "end the Contest?"
+	text "要結束捕蟲大賽嗎"
+	line "？"
 	done
 
 _ItemsTossOutHowManyText::
@@ -1434,35 +1422,35 @@ _ItemCantHeldText::
 	prompt
 
 _MailLoseMessageText::
-	text "The MAIL will lose"
-	line "its message. OK?"
+	text "郵件的內容將會"
+	line "消失，可以嗎？"
 	done
 
 _MailDetachedText::
-	text "MAIL detached from"
-	line "@"
+	text "從@"
 	text_ram wStringBuffer1
-	text "."
+	text "身上"
+	line "取下了郵件。"
 	prompt
 
 _MailNoSpaceText::
-	text "There's no space"
-	line "for removing MAIL."
+	text "沒有空間可以收起"
+	line "取下的郵件。"
 	prompt
 
 _MailAskSendToPCText::
-	text "Send the removed"
-	line "MAIL to your PC?"
+	text "要將取下的郵件"
+	line "傳送到電腦嗎？"
 	done
 
 _MailboxFullText::
-	text "Your PC's MAILBOX"
-	line "is full."
+	text "電腦的信箱已經"
+	line "滿了。"
 	prompt
 
 _MailSentToPCText::
-	text "The MAIL was sent"
-	line "to your PC."
+	text "已將郵件傳送到"
+	line "電腦了。"
 	prompt
 
 _PokemonNotEnoughHPText::

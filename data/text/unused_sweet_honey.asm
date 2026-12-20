@@ -9,60 +9,55 @@
 ; The last text is associated with a second NPC, probably a Butterfree.
 
 UnusedSweetHoneyText: ; unreferenced
-	text "My #MON is an"
-	line "expert at collect-"
-	cont "ing SWEET HONEY."
+	text "我的寶可夢很擅長"
+	line "收集甜甜蜜。"
 
-	para "I'll share some"
-	line "with you."
+	para "分你一點吧。"
 	done
 
 UnusedSweetHoneyBagFullText: ; unreferenced
-	text "I want to give you"
-	line "some SWEET HONEY,"
-
-	para "but you have no"
-	line "room for it."
+	text "本來想給你一些"
+	line "甜甜蜜的，但你的"
+	cont "包包已經滿了。"
 	done
 
 UnusedSweetHoneyGiveText: ; unreferenced
-	text "Here you go! Have"
-	line "some SWEET HONEY!"
+	text "來，給你！"
+	line "拿去用這些甜甜蜜"
+	cont "吧！"
 	done
 
 UnusedGotSweetHoneyText: ; unreferenced
-	text "<PLAYER> received"
-	line "SWEET HONEY."
+	text "<PLAYER>獲得了"
+	line "甜甜蜜。"
 	done
 
 UnusedSweetHoneyAfterText1: ; unreferenced
-	text "My little brother"
-	line "takes SWEET HONEY"
+	text "我弟弟總是拿著"
+	line "甜甜蜜跑到某個"
+	cont "地方去。"
 
-	para "and goes somewhere"
-	line "with it."
-
-	para "I wonder what he's"
-	line "up to?"
+	para "真不知道他在打"
+	line "什麼主意呢？"
 	done
 
 UnusedSweetHoneyAfterText2: ; unreferenced
-	text "Did you put SWEET"
-	line "HONEY on a tree?"
+	text "你有把甜甜蜜塗在"
+	line "樹上嗎？"
 
-	para "What happened to"
-	line "it?"
+	para "結果發生了什麼事"
+	line "呢？"
 	done
 
 UnusedSweetHoneyAfterText3: ; unreferenced
-	text "Did you put SWEET"
-	line "HONEY on a tree?"
+	text "你有把甜甜蜜塗在"
+	line "樹上嗎？"
 
-	para "It takes about a"
-	line "day for #MON to"
-	cont "be drawn to it."
+	para "大概要等一天，"
+	line "寶可夢才會被吸引"
+	cont "過來喔。"
 	done
 
 UnusedSweetHoneyButterfreeText: ; unreferenced
-	text "BUTTERFREE: Freeh!"
+	text "巴大蝶：巴巴！"
 	done

@@ -2604,3 +2604,14 @@
 	charmap "榜", $0b, $3d
 	charmap "痠", $0b, $3e
 	charmap "蹺", $0b, $3f
+	charmap "傻", $0b, $40
+	charmap "兮", $0b, $41
+	charmap "契", $0b, $42
+	charmap "巔", $0b, $43
+	charmap "攔", $0b, $44
+	charmap "欸", $0b, $45
+	charmap "盃", $0b, $46
+	charmap "臥", $0b, $47
+	charmap "袖", $0b, $48
+	charmap "賦", $0b, $49
+	charmap "齣", $0b, $4a
