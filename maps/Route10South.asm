@@ -41,8 +41,9 @@ HikerJimBeatenText:
 	done
 
 HikerJimAfterBattleText:
-	text "花粉しょうでくしゃみが"
-	line "止まらないんだ！"
+	text "花粉しょうでくしゃ"
+	line "みが"
+	cont "止まらないんだ！"
 	cont "ハッ…ハクション！"
 	done
 
@@ -54,12 +55,14 @@ PokefanmRobertSeenText:
 	done
 
 PokefanmRobertBeatenText:
-	text "ぼくの負けみたいだ。"
+	text "ぼくの負けみたいだ"
+	line "。"
 	done
 
 PokefanmRobertAfterBattleText:
 	text "ぼくのポケモンに"
-	line "なんてことするんだ…"
+	line "なんてことするんだ"
+	cont "…"
 
 	para "絶対に忘れない"
 	line "からな…"

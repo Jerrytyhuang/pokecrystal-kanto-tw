@@ -52,12 +52,14 @@ SwimmermSethBeatenText:
 
 SwimmermSethAfterBattleText:
 	text "グレンの火山に"
-	line "生意気なやつがいた。"
+	line "生意気なやつがいた"
+	cont "。"
 	done
 
 SwimmerfNikkiSeenText:
 	text "私が勝ったら"
-	line "日焼け止めぬってね！"
+	line "日焼け止めぬってね"
+	cont "！"
 	done
 
 SwimmerfNikkiBeatenText:
@@ -66,7 +68,8 @@ SwimmerfNikkiBeatenText:
 
 SwimmerfNikkiAfterBattleText:
 	text "日に焼けてシミに"
-	line "ならないようにしなきゃ"
+	line "ならないようにしな"
+	cont "きゃ"
 	done
 
 FisherArnoldSeenText:

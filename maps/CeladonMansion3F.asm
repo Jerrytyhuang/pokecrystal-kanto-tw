@@ -84,10 +84,12 @@ CeladonMansion3FReferenceMaterial:
 GameFreakGameDesignerText:
 	text "そうか！"
 
-	para "ぼくはゲームデザイナー"
+	para "ぼくはゲームデザイ"
+	line "ナー"
 
 	para "ずかんを完成"
-	line "させるのはたいへんだが"
+	line "させるのはたいへん"
+	cont "だが"
 	cont "あきらめないでね！"
 	done
 
@@ -104,36 +106,45 @@ GameFreakGameDesignerPauseForDiplomaText:
 
 GameFreakGameDesignerAfterDiplomaText:
 	text "グラフィッカーが"
-	line "ひょうしょうじょうを"
+	line "ひょうしょうじょう"
+	cont "を"
 
-	para "いんさつしてくれるよ。"
-	line "みんなにじまんしよう！"
+	para "いんさつしてくれる"
+	line "よ。"
+	cont "みんなにじまんしよ"
+	cont "う！"
 	done
 
 GameFreakGraphicArtistText:
-	text "ぼくはグラフィッカー。"
+	text "ぼくはグラフィッカ"
+	line "ー。"
 
 	para "きみをかいたのさ！"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "ぼくはグラフィッカー。"
+	text "ぼくはグラフィッカ"
+	line "ー。"
 
 	para "おお、ずかんを"
 	line "完成させたのかい？"
 
-	para "ひょうしょうじょうを"
-	line "いんさつしようか？"
+	para "ひょうしょうじょう"
+	line "を"
+	cont "いんさつしようか？"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "いんさつしたいときは"
-	line "いつでもいってね。"
+	text "いんさつしたいとき"
+	line "は"
+	cont "いつでもいってね。"
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "ちょっとぐあいがわるく"
-	line "ちゅうしになっちゃった"
+	text "ちょっとぐあいがわ"
+	line "るく"
+	cont "ちゅうしになっちゃ"
+	cont "った"
 	done
 
 GameFreakProgrammerText:
@@ -148,14 +159,16 @@ GameFreakCharacterDesignerText:
 	text "ふたごちゃんって"
 	line "かわいいよね？"
 
-	para "ミカンもかわいいな。"
+	para "ミカンもかわいいな"
+	line "。"
 
 	para "ああ、だいすきだ！"
 	done
 
 CeladonMansion3FDevRoomSignText:
-	text "ゲーム エフアールイーエーケー"
-	line "かいはつしつ"
+	text "ゲーム エフアール"
+	line "イーエーケー"
+	cont "かいはつしつ"
 	done
 
 CeladonMansion3FDrawingText:
@@ -164,15 +177,17 @@ CeladonMansion3FDrawingText:
 	done
 
 CeladonMansion3FGameProgramText:
-	text "ゲームのプログラムだ。"
-	line "いじるとバグが"
+	text "ゲームのプログラム"
+	line "だ。"
+	cont "いじるとバグが"
 	cont "でちゃうかも！"
 	done
 
 CeladonMansion3FReferenceMaterialText:
 	text "いろんなしりょうが"
 	line "ぎっしりつまって"
-	cont "ピッピのにんぎょうも。"
+	cont "ピッピのにんぎょう"
+	cont "も。"
 	done
 
 CeladonMansion3F_MapEvents:

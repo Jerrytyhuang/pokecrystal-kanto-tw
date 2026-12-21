@@ -146,19 +146,23 @@ MountMoonEthanTextBefore:
 
 MountMoonEthanTextWin:
 	text "ヒビキ「ふう……"
-	line "あとすこしだったのに"
+	line "あとすこしだったの"
+	cont "に"
 	done
 
 MountMoonEthanTextLoss:
 	text "ヒビキ「やったー！"
-	line "ぼくもせいちょうした"
+	line "ぼくもせいちょうし"
+	cont "た"
 	done
 
 MountMoonEthanTextAfter:
 	text "ヒビキ「ポケモンと"
-	line "つよくなるのはいい。"
-	para "つぎはセキエイこうげ"
-	line "んで勝負しよう！"
+	line "つよくなるのはいい"
+	cont "。"
+	para "つぎはセキエイこう"
+	line "げ"
+	cont "んで勝負しよう！"
 	done
 
 MountMoonRivalTextBefore:
@@ -168,7 +172,8 @@ MountMoonRivalTextBefore:
 	line "<PLAYER>。"
 
 	para "…まけてからずっと"
-	line "自分にたりないものを"
+	line "自分にたりないもの"
+	cont "を"
 	cont "かんがえていた…"
 
 	para "やっと答えが出た。"
@@ -181,21 +186,26 @@ MountMoonRivalTextWin:
 	para "さいこうにそだてた"
 	line "つもりだったのに…"
 
-	para "…まだたりないのか…"
+	para "…まだたりないのか"
+	line "…"
 	done
 
 MountMoonRivalTextAfter:
 	text "<……> <……> <……>"
 
 	para "…どうどうとした"
-	line "しょうりだ。まけた。"
+	line "しょうりだ。"
+	cont "まけた。"
 
-	para "だが終わりじゃない！"
-	line "この仲間がいれば"
-	cont "もっとつよくなれる。"
+	para "だが終わりじゃない"
+	line "！"
+	cont "この仲間がいれば"
+	cont "もっとつよくなれる"
+	cont "。"
 
 	para "いつかぜったいに"
-	line "おまえにかってやる！"
+	line "おまえにかってやる"
+	cont "！"
 	done
 
 MountMoonRivalTextLoss:
@@ -204,7 +214,8 @@ MountMoonRivalTextLoss:
 	para "かりはかえしたぞ。"
 
 	para "仲間といっしょに"
-	line "チャンピオンをたおし"
+	line "チャンピオンをたお"
+	cont "し"
 	cont "世界さい今日だ！"
 	done
 

@@ -374,16 +374,19 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step_end
 
 NewBarkTownWelcomeText:
-	text "ウツギ「おお！きみが"
-	line "カントーから来た"
+	text "ウツギ「おお！"
+	line "きみが"
+	cont "カントーから来た"
 	cont "トレーナーだね？」"
 	para "おめでとう！"
 	line "ジョウト地方への"
 	cont "第一歩だね！"
-	para "ぼくがウツギ博士だよ。"
-	line "オーキド博士から"
+	para "ぼくがウツギ博士だ"
+	line "よ。"
+	cont "オーキド博士から"
 	cont "れんらくをもらって"
-	cont "ずっと待っていたよ。"
+	cont "ずっと待っていたよ"
+	cont "。"
 	para "さあ、まずはぼくの"
 	line "研究所へ入ろう！"
 	done
@@ -395,14 +398,16 @@ NewBarkTownJohtoCardText:
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "かぎがかかっている。"
+	text "かぎがかかっている"
+	line "。"
 	para "クリスは旅に"
 	line "出ているみたいだ。"
 	done
 
 Text_GearIsImpressive:
-	text "ウツギ博士の研究所は"
-	line "すぐ北にあるよ。"
+	text "ウツギ博士の研究所"
+	line "は"
+	cont "すぐ北にあるよ。"
 	para "ポケモンの進化を"
 	line "研究しているすごい"
 	cont "博士なんだ！"
@@ -418,11 +423,13 @@ Text_WhatDoYouThinkYoureDoing:
 
 Text_ItsDangerousToGoAlone:
 	text "ポケモンも持たずに"
-	line "外に出るのは危険よ！"
+	line "外に出るのは危険よ"
+	cont "！"
 	para "次の街へ行く道の"
 	line "草むらからは"
 	cont "野生のポケモンが"
-	cont "飛び出してくるのよ。"
+	cont "飛び出してくるのよ"
+	cont "。"
 	done
 
 Text_YourMonIsAdorable:
@@ -433,13 +440,16 @@ Text_YourMonIsAdorable:
 
 Text_TellMomIfLeaving:
 	text "やあ、<PLAY_G>！"
-	line "また出発するのかい？"
+	line "また出発するのかい"
+	cont "？"
 	para "気をつけてな！"
 	done
 
 Text_CallMomOnGear:
-	text "ポケギアでウツギ博士"
-	line "に電話してきん今日を"
+	text "ポケギアでウツギ博"
+	line "士"
+	cont "に電話してきん今日"
+	cont "を"
 	cont "教えてあげてね。"
 	done
 
@@ -453,12 +463,14 @@ Text_ElmDiscoveredNewMon:
 NewBarkTownRivalText1:
 	text "<……>"
 	para "ここがあの有名な"
-	line "ウツギポケモン研究所"
+	line "ウツギポケモン研究"
+	cont "所"
 	cont "なのか……"
 	done
 
 NewBarkTownRivalText2:
-	text "……何を見てるのさ？"
+	text "……何を見てるのさ"
+	line "？"
 	done
 
 NewBarkTownSignText:
@@ -472,7 +484,8 @@ NewBarkTownPlayersHouseSignText:
 	done
 
 NewBarkTownElmsLabSignText:
-	text "ウツギポケモン研究所"
+	text "ウツギポケモン研究"
+	line "所"
 	done
 
 NewBarkTownElmsHouseSignText:

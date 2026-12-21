@@ -72,26 +72,31 @@ HappinessRatersHouseRadio:
 GoldenrodHappinessRaterTeacherText:
 	text "ポケモンを大切に"
 	line "していればきっと"
-	cont "あいじょうをかえすわ。"
-	para "ん？ちょっとみせて。"
-	line "@"
+	cont "あいじょうをかえす"
+	cont "わ。"
+	para "ん？ちょっとみせて"
+	line "。"
+	cont "@"
 	text_ram wStringBuffer3
 	text "……"
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:
-	text "すごくしあわせそう！"
-	line "だいすきみたいね！"
+	text "すごくしあわせそう"
+	line "！"
+	cont "だいすきみたいね！"
 	done
 
 GoldenrodHappinessRatingText_ReallyTrustsYou:
 	text "あなたをすごく"
-	line "しんらいしてるみたい。"
+	line "しんらいしてるみた"
+	cont "い。"
 	done
 
 GoldenrodHappinessRatingText_SortOfHappy:
 	text "あなたになついてて"
-	line "たのしそうにしてるわ。"
+	line "たのしそうにしてる"
+	cont "わ。"
 	done
 
 GoldenrodHappinessRatingText_QuiteCute:
@@ -100,29 +105,35 @@ GoldenrodHappinessRatingText_QuiteCute:
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "もっとやさしくして。"
-	line "まだなれてないみたい。"
+	text "もっとやさしくして"
+	line "。"
+	cont "まだなれてないみた"
+	cont "い。"
 	cont "。"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
 	text "あまりすきじゃない"
-	line "みたい。こわいかお……"
+	line "みたい。こわいかお"
+	cont "……"
 	done
 
 GoldenrodHappinessRaterPokefanMText:
 	text "勝負にまけてばかり"
-	line "でひんしにさせすぎた。"
+	line "でひんしにさせすぎ"
+	cont "た。"
 	cont "……"
 	para "だからポケモンが"
-	line "なついてくれないのか"
+	line "なついてくれないの"
+	cont "か"
 	cont "しら……"
 	done
 
 GoldenrodHappinessRaterTwinText:
 	text "道具を使うと"
 	line "ポケモンがいつも"
-	cont "すごくよろこぶのよ！"
+	cont "すごくよろこぶのよ"
+	cont "！"
 	done
 
 GoldenrodHappinessRater_MapEvents:

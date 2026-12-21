@@ -111,8 +111,9 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "エリカ:こんにちは…"
-	line "いいお天気ですね、"
+	text "エリカ:こんにちは"
+	line "…"
+	cont "いいお天気ですね、"
 
 	para "気持ちよくて…"
 	line "ねむくなりますね…"
@@ -121,16 +122,21 @@ ErikaBeforeBattleText:
 	line "タマムシジムの"
 	cont "リーダーです。"
 
-	para "…あら？ジョウトから"
-	line "いらっしゃったの？"
+	para "…あら？ジョウトか"
+	line "ら"
+	cont "いらっしゃったの？"
 	cont "めずらしいですね…"
 
-	para "あら、ごめんなさい。"
-	line "ちょうせんにいらしたのに"
-	cont "気づきませんでした。"
+	para "あら、ごめんなさい"
+	line "。"
+	cont "ちょうせんにいらし"
+	cont "たのに"
+	cont "気づきませんでした"
+	cont "。"
 
-	para "でも、私も負けません"
-	line "わよ。"
+	para "でも、私も負けませ"
+	line "ん"
+	cont "わよ。"
 	done
 
 ErikaBeatenText:
@@ -145,15 +151,17 @@ ErikaBeatenText:
 
 PlayerReceivedRainbowBadgeText:
 	text "<PLAYER>は"
-	line "レインボーバッジ入手"
+	line "レインボーバッジ入"
+	cont "手"
 	done
 
 ErikaExplainTMText:
 	text "エリカ:楽しい"
 	line "試合でしたわ。"
 
-	para "私もしげきを受けました"
-	line "このわざマシンを"
+	para "私もしげきを受けま"
+	line "した"
+	cont "このわざマシンを"
 	cont "どうぞ。"
 
 	para "ギガドレインです。"
@@ -205,12 +213,14 @@ PicnickerTanyaBeatenText:
 PicnickerTanyaAfterBattleText:
 	text "まあ、バッジが"
 	line "たくさん！どうりで"
-	cont "勝てないわけですわ！"
+	cont "勝てないわけですわ"
+	cont "！"
 	done
 
 BeautyJuliaSeenText:
-	text "今、花を見てました？"
-	line "それとも私？"
+	text "今、花を見てました"
+	line "？"
+	cont "それとも私？"
 	done
 
 BeautyJuliaBeatenText:
@@ -220,7 +230,8 @@ BeautyJuliaBeatenText:
 BeautyJuliaAfterBattleText:
 	text "どうすればエリカ様"
 	line "みたいに上品な"
-	cont "女性になれるかしら？"
+	cont "女性になれるかしら"
+	cont "？"
 	done
 
 TwinsJoAndZoe1SeenText:
@@ -247,8 +258,9 @@ TwinsJoAndZoe2BeatenText:
 	done
 
 TwinsJoAndZoe2AfterBattleText:
-	text "エリカ様は私たちより"
-	line "ずっとお強いのよ！"
+	text "エリカ様は私たちよ"
+	line "り"
+	cont "ずっとお強いのよ！"
 	done
 
 CeladonGym_MapEvents:

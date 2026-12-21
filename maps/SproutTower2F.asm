@@ -67,8 +67,9 @@ SageEdmondAfterBattleText:
 	text "マダツボミの"
 	line "しなやかなうごきを"
 	cont "まねてみたが……"
-	para "まだまだしゅぎょうが"
-	line "たりないな。"
+	para "まだまだしゅぎょう"
+	line "が"
+	cont "たりないな。"
 	done
 
 SproutTower2FStatueText:

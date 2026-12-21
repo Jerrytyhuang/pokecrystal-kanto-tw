@@ -117,18 +117,23 @@ EcruteakPokecenter1F_BillText2:
 	cont "効果んできるんだ。"
 
 	para "でもかこになかった"
-	line "ものは送れないんだ。"
+	line "ものは送れないんだ"
+	cont "。"
 	cont "きをつけてね。"
 
-	para "むりに送ってしまうと"
-	line "かこのパソコンが"
-	cont "こわれてしまうからね。"
+	para "むりに送ってしまう"
+	line "と"
+	cont "かこのパソコンが"
+	cont "こわれてしまうから"
+	cont "ね。"
 
-	para "だからかこにないものは"
-	line "はずしておいてね。"
+	para "だからかこにないも"
+	line "のは"
+	cont "はずしておいてね。"
 
-	para "つまり新しく見つけた"
-	line "ポケモンやわざは"
+	para "つまり新しく見つけ"
+	line "た"
+	cont "ポケモンやわざは"
 	cont "タイムカプセルには"
 	cont "いれられないんだ。"
 
@@ -137,10 +142,13 @@ EcruteakPokecenter1F_BillText2:
 
 	para "明日からかくちの"
 	line "ポケモンセンターで"
-	cont "つ変えるようになるよ。"
+	cont "つ変えるようになる"
+	cont "よ。"
 
-	para "コガネのかぞくのもとへ"
-	line "いそいでかえらなきゃ。"
+	para "コガネのかぞくのも"
+	line "とへ"
+	cont "いそいでかえらなき"
+	cont "ゃ。"
 
 	para "じゃあまたね！"
 	done
@@ -149,36 +157,45 @@ EcruteakPokecenter1FPokefanMText:
 	text "まいこはんのまいは"
 	line "とってもステキよ。"
 
-	para "ポケモンにしじをだす"
-	line "すがたとそっくり！"
+	para "ポケモンにしじをだ"
+	line "す"
+	cont "すがたとそっくり！"
 	done
 
 EcruteakPokecenter1FPokefanMTextMobile:
 	text "もっといろんな人と"
 	line "たたかいたいだろ？"
 
-	para "トレーナーがあつまる"
-	line "場所があるらしいぞ。"
+	para "トレーナーがあつま"
+	line "る"
+	cont "場所があるらしいぞ"
+	cont "。"
 
 	para "どこかって？"
 
-	para "アサギからもうすこし"
-	line "さきへいったところだ。"
+	para "アサギからもうすこ"
+	line "し"
+	cont "さきへいったところ"
+	cont "だ。"
 	done
 
 EcruteakPokecenter1FCooltrainerFText:
-	text "リーダーのマツバって"
-	line "すっごくクールよね！"
+	text "リーダーのマツバっ"
+	line "て"
+	cont "すっごくクールよね"
+	cont "！"
 
 	para "つれてるポケモンも"
 	line "とってもすごいわ。"
 	done
 
 EcruteakPokecenter1FGymGuideText:
-	text "いかりのみずうみ……"
+	text "いかりのみずうみ…"
+	line "…"
 
 	para "とつぜんあらわれた"
-	line "ギャラドスのむれ……"
+	line "ギャラドスのむれ…"
+	cont "…"
 
 	para "これはいんぼうだ！"
 	line "まちがいないぞ！"

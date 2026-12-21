@@ -33,12 +33,15 @@ MahoganyRedGyaradosSpeechHouseUnusedBookshelf2: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 MahoganyRedGyaradosSpeechHouseBlackBeltText:
-	text "湖に赤いギャラドスが"
-	line "現れたらしいよ。"
+	text "湖に赤いギャラドス"
+	line "が"
+	cont "現れたらしいよ。"
 
 	para "変だな、ふだんは"
-	line "ふつうのギャラドスさえ"
-	cont "めったにいないのに…"
+	line "ふつうのギャラドス"
+	cont "さえ"
+	cont "めったにいないのに"
+	cont "…"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText:
@@ -50,7 +53,8 @@ MahoganyRedGyaradosSpeechHouseTeacherText:
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
 	text "ラジオから変な"
 	line "笑い声が聞こえて…"
-	cont "なんだか不気味だわ。"
+	cont "なんだか不気味だわ"
+	cont "。"
 	done
 
 MahoganyRedGyaradosSpeechHouse_MapEvents:

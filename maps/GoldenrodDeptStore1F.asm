@@ -34,20 +34,26 @@ GoldenrodDeptStore1FReceptionistText:
 
 GoldenrodDeptStore1FGentlemanText:
 	text "このデパートは"
-	line "しなぞろえがすごいわ。"
-	para "ゲームコーナーでしか"
-	line "もらえない物もあるの。"
+	line "しなぞろえがすごい"
+	cont "わ。"
+	para "ゲームコーナーでし"
+	line "か"
+	cont "もらえない物もある"
+	cont "の。"
 	cont "。"
 	done
 
 GoldenrodDeptStore1FPokefanFText:
 	text "今日もはりきって"
-	line "おかいものするわよ！"
+	line "おかいものするわよ"
+	cont "！"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "お母さん、バーゲンが"
-	line "じょうずでいつもやすく"
+	text "お母さん、"
+	line "バーゲンが"
+	cont "じょうずでいつもや"
+	cont "すく"
 	cont "かっているんだよ。"
 	done
 
@@ -58,7 +64,8 @@ GoldenrodDeptStore1FDirectoryText:
 	para "4かい くすりうりば"
 	para "5かい わざマシン"
 	line "うりば"
-	para "6かい いこいのひろば"
+	para "6かい いこいのひろ"
+	line "ば"
 	para "屋上 展望台"
 	done
 

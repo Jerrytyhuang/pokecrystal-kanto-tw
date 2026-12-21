@@ -232,14 +232,16 @@ MomGivesPokegearText:
 	text "ポケモンギア、"
 	line "略してポケギア。"
 
-	para "りっぱなトレーナーに"
-	line "なるにはひっすの"
+	para "りっぱなトレーナー"
+	line "に"
+	cont "なるにはひっすの"
 	cont "道具よね。"
 
 	para "あら、曜日がまだ"
 	line "設定されてないわ"
 
-	para "わすれずにいれてね！"
+	para "わすれずにいれてね"
+	line "！"
 	done
 
 IsItDSTText:
@@ -254,7 +256,8 @@ ComeHomeForDSTText:
 	line "いってね。"
 
 	para "そうそう、電話の"
-	line "つかいかたはわかる？"
+	line "つかいかたはわかる"
+	cont "？"
 	done
 
 KnowTheInstructionsText:
@@ -275,27 +278,31 @@ InstructionsNextText:
 	line "保存されるわ。"
 
 	para "かけたい人を"
-	line "えらぶだけでいいの。"
+	line "えらぶだけでいいの"
+	cont "。"
 
 	para "べんりねえ！"
 	done
 
 HurryUpElmIsWaitingText:
-	text "ウツギ博士がまってる"
+	text "ウツギ博士がまって"
+	line "る"
 
 	para "いってらっしゃい！"
 	done
 
 SoWhatWasProfElmsErrandText:
 	text "そう、ウツギ博士の"
-	line "たのみってそのこと？"
+	line "たのみってそのこと"
+	cont "？"
 
 	para "……"
 
 	para "たいへんそうねえ。"
 
-	para "でもたよられるなんて"
-	line "ほこらしいことよ。"
+	para "でもたよられるなん"
+	line "て"
+	cont "ほこらしいことよ。"
 	cont "<PLAYER>、がんばれ"
 	done
 
@@ -325,10 +332,12 @@ NeighborNiteIntroText:
 
 NeighborText:
 	text "うちのむすめが"
-	line "ウツギ博士のじょしゅ"
+	line "ウツギ博士のじょし"
+	cont "ゅ"
 
-	para "になりたいんだって。"
-	line "ポケモンが本当に"
+	para "になりたいんだって"
+	line "。"
+	cont "ポケモンが本当に"
 
 	para "すきなのねえ！"
 	line "お母さんのとくい"
@@ -342,11 +351,13 @@ PlayersHouse1FStoveText:
 
 PlayersHouse1FSinkText:
 	text "ながしはピカピカ。"
-	line "きれいにしているわ。"
+	line "きれいにしているわ"
+	cont "。"
 	done
 
 PlayersHouse1FFridgeText:
-	text "れいぞうこをのぞいた"
+	text "れいぞうこをのぞい"
+	line "た"
 
 	para "おいしいみずと"
 	line "フルーツオレだ！"
@@ -356,7 +367,8 @@ PlayersHouse1FTVText:
 	text "テレビでえいが:"
 	line "ほしぞらのした"
 
-	para "2にんのしょうねんが"
+	para "2にんのしょうねん"
+	line "が"
 
 	para "ぼうけんへ……"
 	done

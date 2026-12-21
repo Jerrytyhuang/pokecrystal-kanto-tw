@@ -77,32 +77,42 @@ CharcoalKilnRadio:
 
 CharcoalKilnBossText1:
 	text "まちの ヤドンが"
-	line "みんな いなくなった。"
+	line "みんな いなくなっ"
+	cont "た。"
 	para "もりの かみさまが"
-	line "おこって いるのかも"
+	line "おこって"
+	cont "いるのかも"
 	cont "しれない なあ…"
 	para "悪い よかんだ。"
 	line "いえの なかに"
-	cont "いたほうが いいぞ。"
+	cont "いたほうが"
+	cont "いいぞ。"
 	done
 
 CharcoalKilnBossText2:
-	text "ヤドンがもどってきた…"
+	text "ヤドンがもどってき"
+	line "た…"
 	para "でも でしが まだ"
 	line "ウバメのもり から"
-	cont "かえって こないんだ。"
+	cont "かえって"
+	cont "こないんだ。"
 	para "あの なまけものめ"
-	line "どこへ いったんだ？"
+	line "どこへ いったんだ"
+	cont "？"
 	done
 
 CharcoalKilnBossText3:
-	text "ロケットだんをおいはら"
-	line "った うえに、一人で"
+	text "ロケットだんをおい"
+	line "はら"
+	cont "った うえに、"
+	cont "一人で"
 	cont "ウバメのもり へ？"
 	para "ど今日が あるな！"
 	line "きにいった ぞ。"
-	cont "わしらと いっしょに"
-	cont "しゅぎょう するか。"
+	cont "わしらと"
+	cont "いっしょに"
+	cont "しゅぎょう"
+	cont "するか。"
 	done
 
 CharcoalKilnApprenticeText1:
@@ -114,8 +124,10 @@ CharcoalKilnApprenticeText1:
 
 CharcoalKilnApprenticeText2:
 	text "すまない、"
-	line "おれいを わすれてた。"
-	para "わしのやいたもくたん。"
+	line "おれいを"
+	cont "わすれてた。"
+	para "わしのやいたもくた"
+	line "ん。"
 	para "ほのおポケモンに"
 	line "もたせると"
 	cont "よろこぶ ぞ。"

@@ -72,7 +72,8 @@ Route12HiddenElixer:
 
 FisherMartinSeenText:
 	text "つりも ポケモンも"
-	line "にんたいが 大事だ。"
+	line "にんたいが"
+	cont "大事だ。"
 	done
 
 FisherMartinBeatenText:
@@ -81,12 +82,15 @@ FisherMartinBeatenText:
 
 FisherMartinAfterBattleText:
 	text "きが みじかくて"
-	line "つりに むかないな…"
+	line "つりに むかないな"
+	cont "…"
 	done
 
 FisherStephenSeenText:
-	text "ラジオを ききながら"
-	line "つるのは さいこうだ。"
+	text "ラジオを"
+	line "ききながら"
+	cont "つるのは"
+	cont "さいこうだ。"
 	done
 
 FisherStephenBeatenText:
@@ -95,8 +99,10 @@ FisherStephenBeatenText:
 	done
 
 FisherStephenAfterBattleText:
-	text "カントーの ラジオは"
-	line "ばんぐみがゆたかだろ。"
+	text "カントーの"
+	line "ラジオは"
+	cont "ばんぐみがゆたかだ"
+	cont "ろ。"
 	done
 
 FisherBarneySeenText:
@@ -113,7 +119,8 @@ FisherBarneyAfterBattleText:
 	line "一番 大事だな。"
 
 	para "発電所がとまると"
-	line "みんな おおさわぎだ。"
+	line "みんな おおさわぎ"
+	cont "だ。"
 	done
 
 FisherKyleSeenText:

@@ -101,8 +101,9 @@ CamperDeanAfterBattleText:
 	done
 
 PicnickerHeidiSeenText:
-	text "ピクニックしたことは"
-	line "ある？楽しいよ！"
+	text "ピクニックしたこと"
+	line "は"
+	cont "ある？楽しいよ！"
 	done
 
 PicnickerHeidiBeatenText:
@@ -115,7 +116,8 @@ PicnickerHeidiAfterBattleText:
 	done
 
 CamperSidSeenText:
-	text "おい！ポイ捨て禁止！"
+	text "おい！ポイ捨て禁止"
+	line "！"
 	done
 
 CamperSidBeatenText:
@@ -123,8 +125,9 @@ CamperSidBeatenText:
 	done
 
 CamperSidAfterBattleText:
-	text "ごめん かんちがいだ。"
-	line "捨ててなかったね。"
+	text "ごめん かんちがい"
+	line "だ。"
+	cont "捨ててなかったね。"
 	done
 
 PicnickerEdnaSeenText:
@@ -138,7 +141,8 @@ PicnickerEdnaBeatenText:
 
 PicnickerEdnaAfterBattleText:
 	text "節電も大事だけど"
-	line "自然を守るのも大事。"
+	line "自然を守るのも大事"
+	cont "。"
 	done
 
 HikerTimSeenText:
@@ -158,8 +162,9 @@ HikerTimAfterBattleText:
 	done
 
 HikerSidneySeenText:
-	text "秘密を教えてあげる。"
-	line "でも先に勝負ね！"
+	text "秘密を教えてあげる"
+	line "。"
+	cont "でも先に勝負ね！"
 	done
 
 HikerSidneyBeatenText:

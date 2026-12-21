@@ -22,22 +22,28 @@ OlivinePokecenter1FTeacherScript:
 	jumptextfaceplayer OlivinePokecenter1FTeacherText
 
 OlivinePokecenter1FFisherText:
-	text "となりのアサギカフェ"
-	line "のふなのりはいいやつ"
+	text "となりのアサギカフ"
+	line "ェ"
+	cont "のふなのりはいいや"
+	cont "つ"
 
 	para "ぼくのポケモンに"
-	line "かいりきをおしえたぞ"
+	line "かいりきをおしえた"
+	cont "ぞ"
 
-	para "いまはおおきないわも"
-	line "おせるんだ！"
+	para "いまはおおきないわ"
+	line "も"
+	cont "おせるんだ！"
 	done
 
 OlivinePokecenter1FTeacherText:
 	text "うみのむこうの"
 	line "タンバシティに"
 
-	para "めずらしいポケモンを"
-	line "じまんするやつがいる"
+	para "めずらしいポケモン"
+	line "を"
+	cont "じまんするやつがい"
+	cont "る"
 	done
 
 OlivinePokecenter1F_MapEvents:

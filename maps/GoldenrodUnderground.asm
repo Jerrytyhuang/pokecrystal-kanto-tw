@@ -421,8 +421,10 @@ GoldenrodUndergroundHiddenAntidote:
 SupernerdEricSeenText:
 	text "ゲームコーナーから"
 	line "……"
-	para "追い出されちまった。"
-	line "ポケモンでイカサマ…"
+	para "追い出されちまった"
+	line "。"
+	cont "ポケモンでイカサマ"
+	cont "…"
 	done
 
 SupernerdEricBeatenText:
@@ -431,7 +433,8 @@ SupernerdEricBeatenText:
 
 SupernerdEricAfterBattleText:
 	text "やっぱりまじめに"
-	line "遊ばなきゃだめだな…"
+	line "遊ばなきゃだめだな"
+	cont "…"
 	done
 
 SupernerdTeruSeenText:
@@ -447,14 +450,16 @@ SupernerdTeruBeatenText:
 	done
 
 SupernerdTeruAfterBattleText:
-	text "相性はわかってるけど"
-	line "ひとつのタイプしか"
+	text "相性はわかってるけ"
+	line "ど"
+	cont "ひとつのタイプしか"
 	cont "使わないんだよね。"
 	done
 
 PokemaniacIssacSeenText:
-	text "さんぱつしたばかりの"
-	line "！"
+	text "さんぱつしたばかり"
+	line "の"
+	cont "！"
 	para "ポケモンがどれだけ"
 	line "強いか見せてやる！"
 	done
@@ -464,14 +469,16 @@ PokemaniacIssacBeatenText:
 	done
 
 PokemaniacIssacAfterBattleText:
-	text "ポケモンをさんぱつして"
-	line "あげるとすごく"
+	text "ポケモンをさんぱつ"
+	line "して"
+	cont "あげるとすごく"
 	cont "。"
 	done
 
 PokemaniacDonaldSeenText:
-	text "めずらしいポケモンを"
-	line "持ってるみたいだな"
+	text "めずらしいポケモン"
+	line "を"
+	cont "持ってるみたいだな"
 	cont "見せてくれよ！"
 	done
 
@@ -481,16 +488,21 @@ PokemaniacDonaldBeatenText:
 	done
 
 PokemaniacDonaldAfterBattleText:
-	text "ずかんを集めてるのか？"
-	line "いい情報をやろう。"
+	text "ずかんを集めてるの"
+	line "か？"
+	cont "いい情報をやろう。"
 	para "33番道路の登山男"
-	line "アンソニーはいいやつ"
-	cont "めずらしいポケモンを見たら"
-	cont "電話で教えてくれる。"
+	line "アンソニーはいいや"
+	cont "つ"
+	cont "めずらしいポケモン"
+	cont "を見たら"
+	cont "電話で教えてくれる"
+	cont "。"
 	done
 
 GoldenrodUndergroundTheDoorsLockedText:
-	text "かぎがかかってる……"
+	text "かぎがかかってる…"
+	line "…"
 	done
 
 GoldenrodUndergroundTheDoorIsOpenText:
@@ -504,9 +516,11 @@ GoldenrodUndergroundBasementKeyOpenedDoorText:
 
 GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
 	text "いらっしゃいませ！"
-	para "ここはポケモンサロン"
+	para "ここはポケモンサロ"
+	line "ン"
 	para "さんぱつ兄弟のうち"
-	line "うでのいい兄の方だよ。"
+	line "うでのいい兄の方だ"
+	cont "よ。"
 	para "500円でポケモンを"
 	line "きれいに整えるよ"
 	cont "やって見るかい？"
@@ -536,8 +550,9 @@ GoldenrodUndergroundOlderHaircutBrotherYoullNeedMoreMoneyText:
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
-	text "1日に1ひきだけなんだ。"
-	line "今日はもう"
+	text "1日に1ひきだけなん"
+	line "だ。"
+	cont "今日はもう"
 	cont "店じまいだよ。"
 	done
 
@@ -554,7 +569,8 @@ GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
 
 GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
 	text "どのポケモンを"
-	line "カッコよくしようか？"
+	line "カッコよくしようか"
+	cont "？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
@@ -573,26 +589,30 @@ GoldenrodUndergroundYoungerHaircutBrotherHowDisappointingText:
 
 GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
 	text "お金が少し"
-	line "足りないみたいだね。"
+	line "足りないみたいだね"
+	cont "。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:
-	text "1日に1ひきだけなんだ。"
-	line "ごめんよ 今日は"
+	text "1日に1ひきだけなん"
+	line "だ。"
+	cont "ごめんよ 今日は"
 	cont "もう終わりだ。"
 	done
 
 HaircutBrosText_SlightlyHappier:
 	text_ram wStringBuffer3
 	text_start
-	line "ちょっとうれしそうに"
+	line "ちょっとうれしそう"
+	cont "に"
 	cont "している。"
 	done
 
 HaircutBrosText_Happier:
 	text_ram wStringBuffer3
 	text_start
-	line "うれしそうにしている"
+	line "うれしそうにしてい"
+	cont "る"
 	done
 
 HaircutBrosText_MuchHappier:
@@ -606,7 +626,8 @@ GoldenrodUndergroundWeAreNotOpenTodayText:
 	done
 
 GoldenrodUndergroundNoEntryText:
-	text "この先 立ち入り禁止"
+	text "この先 立ち入り禁"
+	line "止"
 	done
 
 GoldenrodUnderground_MapEvents:

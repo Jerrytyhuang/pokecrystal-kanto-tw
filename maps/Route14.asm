@@ -64,15 +64,18 @@ PokefanmCarterBeatenText:
 
 PokefanmCarterAfterBattleText:
 	text "ゼニガメ ヒトカゲ"
-	line "それにフシギダネ……"
+	line "それにフシギダネ…"
+	cont "…"
 
 	para "バランスのいい"
-	line "組み合わせだと思うよ"
+	line "組み合わせだと思う"
+	cont "よ"
 	done
 
 BirdKeeperRoySeenText:
-	text "愛しいとりポケモンと"
-	line "いっしょに空を飛ぶ"
+	text "愛しいとりポケモン"
+	line "と"
+	cont "いっしょに空を飛ぶ"
 	cont "のが夢なんだ。"
 	done
 
@@ -83,13 +86,15 @@ BirdKeeperRoyBeatenText:
 
 BirdKeeperRoyAfterBattleText:
 	text "そらをとぶを覚えた"
-	line "ポケモンがいるのか？"
+	line "ポケモンがいるのか"
+	cont "？"
 
 	para "うらやましいな。"
 	done
 
 PokefanmTrevorSeenText:
-	text "ねえ 知ってる……？"
+	text "ねえ 知ってる……"
+	line "？"
 
 	para "思い出の場所で"
 	line "ポケモンを育てると"

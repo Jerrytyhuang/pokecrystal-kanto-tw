@@ -83,17 +83,20 @@ PokefanmAlexSeenText:
 	done
 
 PokefanmAlexBeatenText:
-	text "おうけをわらうのか！"
+	text "おうけをわらうのか"
+	line "！"
 	done
 
 PokefanmAlexAfterBattleText:
 	text "いつかおうさまに"
-	line "なりたいとおもわない？"
+	line "なりたいとおもわな"
+	cont "い？"
 	done
 
 PokefanmJoshuaSeenText:
 	text "うふふ！かわいい"
-	line "ピカチュウぐんだんと？"
+	line "ピカチュウぐんだん"
+	cont "と？"
 	done
 
 PokefanmJoshuaBeatenText:
@@ -101,17 +104,20 @@ PokefanmJoshuaBeatenText:
 	done
 
 PokefanmJoshuaAfterBattleText:
-	text "いろいろもってるけど"
-	line "ピカチュウが一番！"
+	text "いろいろもってるけ"
+	line "ど"
+	cont "ピカチュウが一番！"
 	done
 
 BirdKeeperPerrySeenText:
-	text "すばやさはとりポケモン"
-	line "の一番のとくちょう"
+	text "すばやさはとりポケ"
+	line "モン"
+	cont "の一番のとくちょう"
 	done
 
 BirdKeeperPerryBeatenText:
-	text "スピードでまけた……"
+	text "スピードでまけた…"
+	line "…"
 	done
 
 BirdKeeperPerryAfterBattleText:
@@ -120,22 +126,28 @@ BirdKeeperPerryAfterBattleText:
 	done
 
 BirdKeeperBretSeenText:
-	text "ぼくのポケモンみてよ！"
-	line "このつやとはねをさ。"
+	text "ぼくのポケモンみて"
+	line "よ！"
+	cont "このつやとはねをさ"
+	cont "。"
 	done
 
 BirdKeeperBretBeatenText:
-	text "くそっ！まだたりない！"
+	text "くそっ！まだたりな"
+	line "い！"
 	done
 
 BirdKeeperBretAfterBattleText:
-	text "ていれをしてあげると"
-	line "ポケモンはよろこぶよ。"
+	text "ていれをしてあげる"
+	line "と"
+	cont "ポケモンはよろこぶ"
+	cont "よ。"
 	done
 
 HikerKennySeenText:
 	text "イワヤマトンネルで"
-	line "イワークをつかまえるぞ"
+	line "イワークをつかまえ"
+	cont "るぞ"
 	done
 
 HikerKennyBeatenText:
@@ -143,8 +155,9 @@ HikerKennyBeatenText:
 	done
 
 HikerKennyAfterBattleText:
-	text "ちけいはかわらないよう"
-	line "にみえてすこしずつ"
+	text "ちけいはかわらない"
+	line "よう"
+	cont "にみえてすこしずつ"
 	cont "かわっていくのさ。"
 	done
 
@@ -158,12 +171,14 @@ Route13TrainerTipsText:
 Route13SignText:
 	text "13ばん道路"
 
-	para "きた ちんもくのはし"
+	para "きた ちんもくのは"
+	line "し"
 	done
 
 Route13DirectionsSignText:
 	text "きた シオンタウン"
-	line "にし セキチクシティ"
+	line "にし セキチクシテ"
+	cont "ィ"
 	done
 
 Route13_MapEvents:

@@ -75,8 +75,9 @@ BikerRileyBeatenText:
 	done
 
 BikerRileyAfterBattleText:
-	text "ちょうしにのるなよ、"
-	line "ジョウトのこぞう！"
+	text "ちょうしにのるなよ"
+	line "、"
+	cont "ジョウトのこぞう！"
 	done
 
 BikerJoelSeenText:
@@ -94,7 +95,8 @@ BikerJoelAfterBattleText:
 	line "弱いと"
 	cont "かっこ悪いな。"
 
-	para "もっときたえなきゃ…"
+	para "もっときたえなきゃ"
+	line "…"
 	done
 
 BikerGlennSeenText:
@@ -114,13 +116,15 @@ BikerGlennAfterBattleText:
 	done
 
 BikerCharlesSeenText:
-	text "おれたちはおそれしらず"
-	line "ロードのほしさ！"
+	text "おれたちはおそれし"
+	line "らず"
+	cont "ロードのほしさ！"
 	done
 
 BikerCharlesBeatenText:
-	text "あわわ！しょうとつして"
-	line "もえてきた！"
+	text "あわわ！しょうとつ"
+	line "して"
+	cont "もえてきた！"
 	done
 
 BikerCharlesAfterBattleText:

@@ -208,8 +208,9 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 	db "やめる@"
 
 CeladonGameCornerPrizeRoomGentlemanText:
-	text "ポリゴンが欲しいのに"
-	line "コインがあと100枚"
+	text "ポリゴンが欲しいの"
+	line "に"
+	cont "コインがあと100枚"
 	cont "足りないんだ……"
 	done
 
@@ -232,8 +233,9 @@ endc
 CeladonPrizeRoom_PrizeVendorIntroText:
 	text "いらっしゃいませ！"
 
-	para "コインをすてきな景品と"
-	line "効果んできますよ！"
+	para "コインをすてきな景"
+	line "品と"
+	cont "効果んできますよ！"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:
@@ -248,7 +250,8 @@ CeladonPrizeRoom_ConfirmPurchaseText:
 	done
 
 CeladonPrizeRoom_HereYouGoText:
-	text "どうぞお受け取りを！"
+	text "どうぞお受け取りを"
+	line "！"
 	done
 
 CeladonPrizeRoom_NotEnoughCoinsText:
@@ -263,12 +266,14 @@ CeladonPrizeRoom_NotEnoughRoomText:
 
 CeladonPrizeRoom_ComeAgainText:
 	text "コインを集めて"
-	line "また来てくださいね！"
+	line "また来てくださいね"
+	cont "！"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:
-	text "あら？コインケースが"
-	line "ないようですよ。"
+	text "あら？コインケース"
+	line "が"
+	cont "ないようですよ。"
 	done
 
 CeladonGameCornerPrizeRoom_MapEvents:

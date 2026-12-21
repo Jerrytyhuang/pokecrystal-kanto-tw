@@ -36,7 +36,8 @@ SuperRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferSuperRodText:
-	text "わしはつりめいじん弟。"
+	text "わしはつりめいじん"
+	line "弟。"
 
 	para "きみもつりが"
 	line "すきそうだな！"
@@ -54,11 +55,13 @@ GiveSuperRodText:
 	done
 
 GaveSuperRodText:
-	text "みずがあればどこでも"
-	line "つりをしてごらん。"
+	text "みずがあればどこで"
+	line "も"
+	cont "つりをしてごらん。"
 
 	para "さおがちがうと"
-	line "つれるポケモンもちがう"
+	line "つれるポケモンもち"
+	cont "がう"
 	done
 
 DontWantSuperRodText:

@@ -525,8 +525,9 @@ YoungsterSamuelMobileText: ; unreferenced
 YoungsterSamuelAfterText:
 	text "おどろいたろ？"
 	line "。"
-	para "もっととっくんするぞ"
-	line "ジムリーダーに"
+	para "もっととっくんする"
+	line "ぞ"
+	cont "ジムリーダーに"
 	done
 
 YoungsterIanSeenText:
@@ -540,14 +541,17 @@ YoungsterIanBeatenText:
 	done
 
 YoungsterIanAfterText:
-	text "トレーナーがいるとは"
-	line "これからもがんばって"
+	text "トレーナーがいると"
+	line "は"
+	cont "これからもがんばっ"
+	cont "て"
 	done
 
 CamperTodd1SeenText:
 	text "クラスの人気者に"
 	line "なるんだ！"
-	cont "そだてかたにはじしん"
+	cont "そだてかたにはじし"
+	cont "ん"
 	done
 
 CamperTodd1BeatenText:
@@ -557,8 +561,10 @@ CamperTodd1BeatenText:
 
 CamperTodd1AfterText:
 	text "そだてかたが"
-	line "まちがっていたのかな"
-	cont "そだてやにあずけたり"
+	line "まちがっていたのか"
+	cont "な"
+	cont "そだてやにあずけた"
+	cont "り"
 	done
 
 CamperToddSaleText:
@@ -569,7 +575,8 @@ CamperToddSaleText:
 
 PicnickerGina1SeenText:
 	text "おかいもの！"
-	para "おくじょうのふんいき"
+	para "おくじょうのふんい"
+	line "き"
 	done
 
 PicnickerGina1BeatenText:
@@ -605,7 +612,8 @@ OfficerKeithDaytimeText:
 
 PokefanmBrandonSeenText:
 	text "わるさはするなよ。"
-	line "パトロールちゅうだ。"
+	line "パトロールちゅうだ"
+	cont "。"
 	para "ふしんしゃが"
 	line "いないかみてるぞ。"
 	done
@@ -615,8 +623,9 @@ PokefanmBrandonBeatenText:
 	done
 
 PokefanmBrandonAfterText:
-	text "ひきとったばかりだ！"
-	line "どれくらいつよく"
+	text "ひきとったばかりだ"
+	line "！"
+	cont "どれくらいつよく"
 	cont "なったかな！"
 	done
 
@@ -638,8 +647,9 @@ CooltrainerfIreneAfterText1:
 CooltrainerfIreneAfterText2:
 	text "エリン「うう…"
 	line "つよすぎるよー！"
-	para "エリン「おねえちゃん"
-	line "がかたきを取るわ！"
+	para "エリン「おねえちゃ"
+	line "ん"
+	cont "がかたきを取るわ！"
 	done
 
 CooltrainerfJennSeenText:
@@ -660,12 +670,14 @@ CooltrainerfJennAfterText1:
 
 CooltrainerfJennAfterText2:
 	text "エリン！まけたわ！"
-	line "ジェーン「ちょうしに"
+	line "ジェーン「ちょうし"
+	cont "に"
 	done
 
 CooltrainerfKateSeenText:
 	text "のらないでね！"
-	line "おねえさまは強いわ！"
+	line "おねえさまは強いわ"
+	cont "！"
 	done
 
 CooltrainerfKateBeatenText:
@@ -674,8 +686,9 @@ CooltrainerfKateBeatenText:
 	done
 
 CooltrainerfKateOfferSoftSandText:
-	text "ケイト「いもうとたち"
-	line "になにしたのよ！"
+	text "ケイト「いもうとた"
+	line "ち"
+	cont "になにしたのよ！"
 	para "ケイト「まさか！"
 	line "負けるなんて……"
 	done
@@ -684,7 +697,8 @@ CooltrainerfKateAfterText:
 	text "ケイト「強いわね。"
 	line "かなわないわ。"
 	para "これをあげる。"
-	line "うけとるしかくありよ"
+	line "うけとるしかくあり"
+	cont "よ"
 	cont "ケイト「いきなり"
 	done
 
@@ -694,12 +708,14 @@ Route34IlexForestSignText:
 
 Route34SignText:
 	text "ここまでくる人が"
-	para "いるとはおもわなくて"
+	para "いるとはおもわなく"
+	line "て"
 	para "おどろいたわ。"
 	done
 
 Route34TrainerTipsText:
-	text "このさき ウバメのもり"
+	text "このさき"
+	line "ウバメのもり"
 	para "34ばん道路"
 	line "コガネーヒワダ"
 	para "ウバメのもりけいゆ"
@@ -709,7 +725,8 @@ Route34TrainerTipsText:
 DayCareSignText:
 	text "きのみのきは毎日"
 	para "新しいみをつける"
-	line "どのきになにがなるか"
+	line "どのきになにがなる"
+	cont "か"
 	done
 
 Route34_MapEvents:

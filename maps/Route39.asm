@@ -181,11 +181,13 @@ Route39HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
 Route39MiltankText:
-	text "ミルタンク「モーモー」"
+	text "ミルタンク「モーモ"
+	line "ー」"
 	done
 
 SailorEugeneSeenText:
-	text "アサギにもどったばかり"
+	text "アサギにもどったば"
+	line "かり"
 
 	para "ポケモン勝負は"
 	line "いかがかな？"
@@ -196,8 +198,10 @@ SailorEugeneBeatenText:
 	done
 
 SailorEugeneAfterBattleText:
-	text "おれのポケモンは海外で"
-	line "つかまえて育てたんだ。"
+	text "おれのポケモンは海"
+	line "外で"
+	cont "つかまえて育てたん"
+	cont "だ。"
 	cont "。"
 
 	para "長い船旅の"
@@ -205,20 +209,25 @@ SailorEugeneAfterBattleText:
 	done
 
 PokefanmDerekSeenText:
-	text "じまんのピカチュウを"
-	line "見せびらかすチャンス"
+	text "じまんのピカチュウ"
+	line "を"
+	cont "見せびらかすチャン"
+	cont "ス"
 	done
 
 PokefanmDerekBeatenText:
 	text "まだピカチュウを"
-	line "見せてもないのに……"
+	line "見せてもないのに…"
+	cont "…"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "じまん話は聞かないわ！"
+	text "じまん話は聞かない"
+	line "わ！"
 
-	para "他人のじまんを聞かない"
-	line "のがファン同士の"
+	para "他人のじまんを聞か"
+	line "ない"
+	cont "のがファン同士の"
 	cont "ルールなのよ！"
 	done
 
@@ -226,8 +235,10 @@ PokefanfRuthSeenText:
 	text "なんてかわいい"
 	line "ポケモンなの。"
 
-	para "おたがいにポケモンを"
-	line "見せ合いましょうよ。"
+	para "おたがいにポケモン"
+	line "を"
+	cont "見せ合いましょうよ"
+	cont "。"
 	done
 
 PokefanfRuthBeatenText:
@@ -235,16 +246,19 @@ PokefanfRuthBeatenText:
 	done
 
 PokefanfRuthAfterBattleText:
-	text "ベイビィポケモンって"
-	line "知ってる？"
+	text "ベイビィポケモンっ"
+	line "て"
+	cont "知ってる？"
 
-	para "きっとちょうかわいい"
-	line "わよね！"
+	para "きっとちょうかわい"
+	line "い"
+	cont "わよね！"
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "ピカチュウは最高よ！"
-	line "そう思わない？"
+	text "ピカチュウは最高よ"
+	line "！"
+	cont "そう思わない？"
 	done
 
 PsychicNormanSeenText:
@@ -259,8 +273,10 @@ PsychicNormanBeatenText:
 	done
 
 PsychicNormanAfterBattleText:
-	text "ポケモンにはそれぞれ"
-	line "ちがう才能があるだろう"
+	text "ポケモンにはそれぞ"
+	line "れ"
+	cont "ちがう才能があるだ"
+	cont "ろう"
 
 	para "人間も同じだ。"
 	line "だれにだって自分の"
@@ -284,12 +300,15 @@ PokefanfJaimeBeatenText:
 	done
 
 PokefanfJaimeAfterBattleText:
-	text "ある夜この39番道路で"
-	line "ニャースと出会ったの"
+	text "ある夜この39番道路"
+	line "で"
+	cont "ニャースと出会った"
+	cont "の"
 	cont "よ。"
 
-	para "理由は分からないけど"
-	line "ここで特訓するのが"
+	para "理由は分からないけ"
+	line "ど"
+	cont "ここで特訓するのが"
 	cont "好きみたいでね。"
 
 	para "ここできたえると"
@@ -318,12 +337,14 @@ Route39TrainerTipsText:
 	line "ポケモンが落ちて"
 	cont "くるぞ。"
 
-	para "木によってちがう種類の"
-	line "ポケモンが出るから"
+	para "木によってちがう種"
+	line "類の"
+	cont "ポケモンが出るから"
 	cont "。"
 
-	para "気になる木はどんどん"
-	line "ずつきしよう！"
+	para "気になる木はどんど"
+	line "ん"
+	cont "ずつきしよう！"
 	done
 
 Route39_MapEvents:

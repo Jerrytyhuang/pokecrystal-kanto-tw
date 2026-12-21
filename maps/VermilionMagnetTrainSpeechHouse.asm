@@ -17,15 +17,19 @@ VermilionMagnetTrainSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 VermilionMagnetTrainSpeechHousePokefanFText:
-	text "リニアを知ってるかい"
+	text "リニアを知ってるか"
+	line "い"
 
-	para "ジョウトのコガネまで"
-	line "通っている列車だよ。"
+	para "ジョウトのコガネま"
+	line "で"
+	cont "通っている列車だよ"
+	cont "。"
 	done
 
 VermilionMagnetTrainSpeechHouseYoungsterText:
 	text "ヤマブキまで行って"
-	line "リニアを見てみたいな"
+	line "リニアを見てみたい"
+	cont "な"
 	done
 
 VermilionMagnetTrainSpeechHouse_MapEvents:

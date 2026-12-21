@@ -42,7 +42,8 @@ CeladonDeptStore5FElevatorButton:
 CeladonDeptStore5FGentlemanText:
 	text "能力をあげる"
 	line "道具がほしいけど"
-	cont "おかねがたりない……"
+	cont "おかねがたりない…"
+	cont "…"
 	done
 
 CeladonDeptStore5FSailorText:

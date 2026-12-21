@@ -50,8 +50,9 @@ RuinsOfAlphInnerChamberFisherText:
 	done
 
 RuinsOfAlphInnerChamberTeacherText:
-	text "しんぴてきなくうかん"
-	line "だよな。"
+	text "しんぴてきなくうか"
+	line "ん"
+	cont "だよな。"
 
 	para "よのなかとはちがう"
 	line "かんじがするぜ。"
@@ -59,10 +60,13 @@ RuinsOfAlphInnerChamberTeacherText:
 
 RuinsOfAlphInnerChamberGrampsText:
 	text "こだいのたてものは"
-	line "おうさまのおはかだった"
+	line "おうさまのおはかだ"
+	cont "った"
 
-	para "ことがおおいんだよ。"
-	line "ピラミッドみたいにね。"
+	para "ことがおおいんだよ"
+	line "。"
+	cont "ピラミッドみたいに"
+	cont "ね。"
 	done
 
 RuinsOfAlphInnerChamberStatueText:

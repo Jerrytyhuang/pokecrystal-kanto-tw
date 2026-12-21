@@ -87,20 +87,24 @@ GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
 	line "うごく不思議な木を"
 	cont "見たことある？"
 	para "妹ったら聞いてすぐ"
-	line "見に行っちゃって……"
+	line "見に行っちゃって…"
+	cont "…"
 	para "心配だわ……危なく"
 	line "ないのかしら？"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "じょうろ借りたいの？"
-	line "危ないことには"
-	cont "使ってほしくないな。"
+	text "じょうろ借りたいの"
+	line "？"
+	cont "危ないことには"
+	cont "使ってほしくないな"
+	cont "。"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "あら アカネちゃんに"
-	line "勝ったのね……"
+	text "あら アカネちゃん"
+	line "に"
+	cont "勝ったのね……"
 	para "それなら安心だわ。"
 	line "ゼニガメじょうろを"
 	cont "貸してあげるね！"
@@ -113,27 +117,32 @@ GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
 
 GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText:
 	text "ラララ ララララ。"
-	line "お水たくさん飲んでね"
+	line "お水たくさん飲んで"
+	cont "ね"
 	cont "かわいいお花たち！"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "お姉ちゃんに木のこと"
-	line "話したら危ないって"
+	text "お姉ちゃんに木のこ"
+	line "と"
+	cont "話したら危ないって"
 	cont "言われたの。"
-	para "アカネちゃんに勝てば"
-	line "じょうろを貸して"
+	para "アカネちゃんに勝て"
+	line "ば"
+	cont "じょうろを貸して"
 	cont "くれるかな……"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "えっ アカネちゃんに"
-	line "勝ったの？すごい！"
+	text "えっ アカネちゃん"
+	line "に"
+	cont "勝ったの？すごい！"
 	done
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
 	text "あれ本当に"
-	line "ポケモンだったんだ！"
+	line "ポケモンだったんだ"
+	cont "！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

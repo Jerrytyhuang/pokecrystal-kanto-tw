@@ -48,10 +48,13 @@ GoldenrodBikeShopBicycle:
 GoldenrodBikeShopClerkIntroText:
 	text "……はあ……みせを"
 	line "ひらいたのに自転車"
-	cont "がぜんぜんうれない。"
+	cont "がぜんぜんうれない"
+	cont "。"
 	cont "なんでかなあ？"
-	para "ぼくのかわりにのって"
-	line "せんでんしてくれない？"
+	para "ぼくのかわりにのっ"
+	line "て"
+	cont "せんでんしてくれな"
+	cont "い？"
 	done
 
 GoldenrodBikeShopClerkAgreedText:
@@ -68,13 +71,16 @@ BorrowedABicycleText:
 
 GoldenrodBikeShopClerkFirstRateBikesText:
 	text "ぼくの自転車は"
-	line "さいこうだぞ！どこでも"
-	cont "のっていけるからね。"
+	line "さいこうだぞ！"
+	cont "どこでも"
+	cont "のっていけるからね"
+	cont "。"
 	done
 
 GoldenrodBikeShopClerkRefusedText:
-	text "……はあ……やさしい"
-	line "人はいないのか……"
+	text "……はあ……"
+	line "やさしい"
+	cont "人はいないのか……"
 	done
 
 GoldenrodBikeShopJustReleasedCompactBikeText:

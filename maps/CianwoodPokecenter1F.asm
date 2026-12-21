@@ -37,24 +37,32 @@ CianwoodPokecenter1FSuperNerdScript:
 
 CianwoodPokecenter1FLassText:
 	text "ポケモンじまんの"
-	line "マニアにはあったかい？"
+	line "マニアにはあったか"
+	cont "い？"
 
-	para "めずらしいポケモンを"
-	line "いつもみんなに"
-	cont "みせびらかしてるぜ。"
+	para "めずらしいポケモン"
+	line "を"
+	cont "いつもみんなに"
+	cont "みせびらかしてるぜ"
+	cont "。"
 	done
 
 CianwoodGymGuideText:
-	text "ここのジムトレーナーは"
-	line "みんなムキムキだぜ。"
+	text "ここのジムトレーナ"
+	line "ーは"
+	cont "みんなムキムキだぜ"
+	cont "。"
 
 	para "ぼくがはいったら"
 	line "ねらわれちゃうかも"
 	cont "しれないなあ。"
 
-	para "アドバイスをしてやる。"
-	line "ここのジムリーダーは"
-	cont "かくとうタイプつかい。"
+	para "アドバイスをしてや"
+	line "る。"
+	cont "ここのジムリーダー"
+	cont "は"
+	cont "かくとうタイプつか"
+	cont "い。"
 
 	para "エスパータイプで"
 	line "ほんろうするのが"
@@ -63,19 +71,24 @@ CianwoodGymGuideText:
 	line "力まかせにくるまえ"
 
 	para "にかたづけよう。"
-	line "ジムのおおきないわは"
+	line "ジムのおおきないわ"
+	cont "は"
 
 	para "じゅんばんに"
-	line "おさないとリーダーの"
-	cont "まえにすすめないぞ。"
+	line "おさないとリーダー"
+	cont "の"
+	cont "まえにすすめないぞ"
+	cont "。"
 
 	para "つまったらいったん"
-	line "そとにでてやりなおせ。"
+	line "そとにでてやりなお"
+	cont "せ。"
 	done
 
 CianwoodGymGuideWinText:
-	text "<PLAYER>！かったね！"
-	line "かおをみればすぐに"
+	text "<PLAYER>！かったね"
+	line "！"
+	cont "かおをみればすぐに"
 	cont "わかるよ！"
 	done
 
@@ -86,20 +99,24 @@ CianwoodPokecenter1FUnusedText1: ; unreferenced
 
 	para "そだてたポケモンを"
 	line "キキョウの友達に"
-	cont "みせてあげたいんだ。"
+	cont "みせてあげたいんだ"
+	cont "。"
 	done
 
 CianwoodPokecenter1FUnusedText2: ; unreferenced
 	text "キキョウの友達と"
 	line "通信対戦してる"
 
-	para "いまは5しょう7はい。"
-	line "もっとがんばらなきゃ！"
+	para "いまは5しょう7はい"
+	line "。"
+	cont "もっとがんばらなき"
+	cont "ゃ！"
 	done
 
 CianwoodPokecenter1FSuperNerdText:
 	text "そだてたポケモンを"
-	line "みせるのがだいすき！"
+	line "みせるのがだいすき"
+	cont "！"
 	cont "きみもそうだろ？"
 
 	para "もっと勝負して"

@@ -50,7 +50,8 @@ CeladonDeptStore2FPokefanMText:
 CeladonDeptStore2FYoungsterText:
 	text "パパは道具の名前や"
 	line "使い方を覚えるので"
-	cont "もうヘトヘトだよ……"
+	cont "もうヘトヘトだよ…"
+	cont "…"
 	done
 
 CeladonDeptStore2FDirectoryText:

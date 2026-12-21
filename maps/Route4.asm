@@ -52,8 +52,9 @@ Route4HiddenUltraBall:
 	hiddenitem ULTRA_BALL, EVENT_ROUTE_4_HIDDEN_ULTRA_BALL
 
 BirdKeeperHankSeenText:
-	text "そだてちゅうなんだ。"
-	line "勝負しないか？"
+	text "そだてちゅうなんだ"
+	line "。"
+	cont "勝負しないか？"
 	done
 
 BirdKeeperHankBeatenText:
@@ -61,11 +62,13 @@ BirdKeeperHankBeatenText:
 	done
 
 BirdKeeperHankAfterBattleText:
-	text "そだてたいポケモンが"
-	line "いるなら"
+	text "そだてたいポケモン"
+	line "が"
+	cont "いるなら"
 
 	para "せんとうにだして"
-	line "すぐひっこめるんだ。"
+	line "すぐひっこめるんだ"
+	cont "。"
 
 	para "それがコツだぞ。"
 	done
@@ -79,7 +82,8 @@ PicnickerHopeSeenText:
 	done
 
 PicnickerHopeBeatenText:
-	text "ああ、つよすぎだわ。"
+	text "ああ、つよすぎだわ"
+	line "。"
 	done
 
 PicnickerHopeAfterBattleText:

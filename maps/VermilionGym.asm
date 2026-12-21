@@ -111,51 +111,63 @@ LtSurgeIntroText:
 	cont "ねえか！"
 
 	para "電気 ポケモンなら"
-	line "おれが ナンバー1 だ！"
+	line "おれが ナンバー1"
+	cont "だ！"
 
 	para "せんじょうでも"
-	line "まけたこと ねえぜ！"
+	line "まけたこと"
+	cont "ねえぜ！"
 
 	para "てきと おなじに"
-	line "シビれさせて やる！"
+	line "シビれさせて"
+	cont "やる！"
 	done
 
 LtSurgeWinLossText:
 	text "マチス「うおーー！"
 	line "強いじゃ ねえか！"
 
-	para "よし！ オレンジバッジ"
-	line "おまえの ものだ！"
+	para "よし！ オレンジバ"
+	line "ッジ"
+	cont "おまえの ものだ！"
 	done
 
 ReceivedThunderBadgeText:
 	text "<PLAYER>は"
-	line "オレンジバッジジーイーティー！"
+	line "オレンジバッジジー"
+	cont "イーティー！"
 	done
 
 LtSurgeThunderBadgeText:
-	text "マチス「オレンジバッジ"
-	line "は ポケモンの"
-	cont "すばやさが あがるぞ。"
+	text "マチス「オレンジバ"
+	line "ッジ"
+	cont "は ポケモンの"
+	cont "すばやさが"
+	cont "あがるぞ。"
 
-	para "おれに かったあかしだ"
-	line "ほこりを もって"
+	para "おれに かったあか"
+	line "しだ"
+	cont "ほこりを もって"
 	cont "もってろよ！"
 	done
 
 LtSurgeFightDoneText:
-	text "マチス「ヘイ、ぼうず！"
-	line "がんばってる か？"
+	text "マチス「ヘイ、"
+	line "ぼうず！"
+	cont "がんばってる か？"
 
-	para "おれたちも まだまだ"
-	line "たたかい つづけるぜ！"
+	para "おれたちも"
+	line "まだまだ"
+	cont "たたかい"
+	cont "つづけるぜ！"
 	done
 
 GentlemanGregorySeenText:
 	text "マチスに かちたい"
 	line "のか？"
 
-	para "そうは させねえぜ！"
+	para "そうは させねえぜ"
+	line "！"
 	done
 
 GentlemanGregoryBeatenText:
@@ -164,8 +176,10 @@ GentlemanGregoryBeatenText:
 	done
 
 GentlemanGregoryAfterBattleText:
-	text "ぐんたいに いたころ"
-	line "マチスに たすけられた"
+	text "ぐんたいに"
+	line "いたころ"
+	cont "マチスに"
+	cont "たすけられた"
 	done
 
 GuitaristVincentSeenText:
@@ -190,7 +204,8 @@ GuitaristVincentAfterBattleText:
 
 JugglerHortonSeenText:
 	text "たおして やる！"
-	line "しびれさせて やるぜ！"
+	line "しびれさせて"
+	cont "やるぜ！"
 	done
 
 JugglerHortonBeatenText:
@@ -204,15 +219,20 @@ JugglerHortonAfterBattleText:
 	done
 
 VermilionGymGuideText:
-	text "未来のチャンピオン！"
+	text "未来のチャンピオン"
+	line "！"
 
-	para "こんかいはラッキーだな"
+	para "こんかいはラッキー"
+	line "だな"
 
-	para "マチスはようじんぶかく"
-	line "わなを しかけてる。"
+	para "マチスはようじんぶ"
+	line "かく"
+	cont "わなを しかけてる"
+	cont "。"
 
-	para "でも へへっ、いまは"
-	line "うごいて ないぞ。"
+	para "でも へへっ、"
+	line "いまは"
+	cont "うごいて ないぞ。"
 
 	para "そのまま マチスに"
 	line "いどめる ぞ！"

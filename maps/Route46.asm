@@ -206,8 +206,9 @@ CamperTedBeatenText:
 CamperTedAfterBattleText:
 	text "がんばったけど"
 	line "あとすこしだった。"
-	para "いいわけはしないわ。"
-	line "あたしのまけよ。"
+	para "いいわけはしないわ"
+	line "。"
+	cont "あたしのまけよ。"
 	done
 
 PicnickerErin1SeenText:

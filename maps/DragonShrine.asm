@@ -415,12 +415,14 @@ DragonShrineElderGreetingText:
 
 DragonShrineQuestion1Text:
 	text "おまえにとって"
-	line "ポケモンとはなんだ？"
+	line "ポケモンとはなんだ"
+	cont "？"
 	done
 
 DragonShrineQuestion2Text:
 	text "勝負にかつのに"
-	line "たすけになるものは？"
+	line "たすけになるものは"
+	cont "？"
 	done
 
 DragonShrineQuestion3Text:
@@ -465,7 +467,8 @@ DragonShrineMustIInformLanceText:
 	line "りっぱなものじゃ！"
 
 	para "まけをみとめて"
-	line "ライジングバッジわたせ！"
+	line "ライジングバッジわ"
+	cont "たせ！"
 
 	para "…それともワタルに"
 	line "いってお効果の？"
@@ -481,7 +484,8 @@ DragonShrineElderScoldsClairText:
 
 DragonShrineComeAgainText:
 	text "またきたければ"
-	line "いつでもくるがよい。"
+	line "いつでもくるがよい"
+	cont "。"
 	done
 
 DragonShrineTakeThisDratiniText:
@@ -494,39 +498,47 @@ DragonShrineTakeThisDratiniText:
 	line "ものがあるのだ。"
 
 	para "このミニリュウを"
-	line "みとめたあかしとして"
+	line "みとめたあかしとし"
+	cont "て"
 	cont "うけ取るがよい。"
 	done
 
 DragonShrinePlayerReceivedDratiniText:
 	text "<PLAYER>は"
-	line "ミニリュウをもらった！"
+	line "ミニリュウをもらっ"
+	cont "た！"
 	done
 
 DragonShrinePartyFullText:
 	text "む？てもちが"
-	line "いっぱいのようじゃな。"
+	line "いっぱいのようじゃ"
+	cont "な。"
 	done
 
 DragonShrineSymbolicDragonText:
 	text "ドラゴンポケモンは"
-	line "わがいちぞくのほこり。"
+	line "わがいちぞくのほこ"
+	cont "り。"
 
-	para "おまえならまかせられる"
-	line "とわかったぞ。"
+	para "おまえならまかせら"
+	line "れる"
+	cont "とわかったぞ。"
 	done
 
 DragonShrineClairsGrandfatherText:
 	text "イブキもおまえから"
-	line "いいことを学んだよう。"
+	line "いいことを学んだよ"
+	cont "う。"
 
 	para "そふとして"
 	line "れいをいうぞ。"
 	done
 
 DragonShrineRivalIsInTrainingText:
-	text "おまえとおなじ年ごろの"
-	line "しょうねんもきている。"
+	text "おまえとおなじ年ご"
+	line "ろの"
+	cont "しょうねんもきてい"
+	cont "る。"
 
 	para "昔のイブキに"
 	line "そっくりで"
@@ -548,7 +560,8 @@ DragonShrineRightAnswerText:
 
 DragonShrineElder2Text:
 	text "ちょうろうさまに"
-	line "ここまで認められたのは"
+	line "ここまで認められた"
+	cont "のは"
 	cont "ひさしぶりじゃ。"
 
 	para "ワタルさまいらい"
@@ -559,8 +572,9 @@ DragonShrineElder3Text:
 	text "わかいワタルさまを"
 	line "しっておるか？"
 
-	para "ちょうろうの若いころに"
-	line "そっくりなのだ。"
+	para "ちょうろうの若いこ"
+	line "ろに"
+	cont "そっくりなのだ。"
 
 	para "ちはあらそえぬな。"
 	done
@@ -571,9 +585,11 @@ DragonShrineClairYouPassedText:
 	para "聞くまでも"
 	line "なかったわね。"
 
-	para "だめだったんでしょ？"
+	para "だめだったんでしょ"
+	line "？"
 
-	para "<……><……><……><……><……><……>"
+	para "<……><……><……><……>"
+	line "<……><……>"
 
 	para "…えっ？ごうかく？"
 	done
@@ -586,7 +602,8 @@ DragonShrineClairYoureLyingText:
 	text "うそをつかないで！"
 
 	para "あたしだってまだ"
-	line "みとめられてないのに！"
+	line "みとめられてないの"
+	cont "に！"
 	done
 
 DragonShrineIUnderstandText:
@@ -597,18 +614,23 @@ DragonShrineHereRisingBadgeText:
 	text "ほら、これが"
 	line "ライジングバッジ…"
 
-	para "はやくうけとりなさい！"
+	para "はやくうけとりなさ"
+	line "い！"
 	done
 
 DragonShrinePlayerReceivedRisingBadgeText:
 	text "<PLAYER>は"
-	line "ライジングバッジかくとく！"
+	line "ライジングバッジか"
+	cont "くとく！"
 	done
 
 DragonShrineRisingBadgeExplanationText:
-	text "ライジングバッジあれば"
-	line "ポケモンがたきのぼりを"
-	cont "つ変えるようになるわ。"
+	text "ライジングバッジあ"
+	line "れば"
+	cont "ポケモンがたきのぼ"
+	cont "りを"
+	cont "つ変えるようになる"
+	cont "わ。"
 
 	para "それにすべての"
 	line "ポケモンがあなたの"
@@ -616,7 +638,8 @@ DragonShrineRisingBadgeExplanationText:
 	done
 
 DragonShrineSpeechlessText:
-	text "<……><……><……><……><……><……>"
+	text "<……><……><……><……>"
+	line "<……><……>"
 	done
 
 DragonShrine_MapEvents:

@@ -6,8 +6,9 @@ _OakText7::
 	text "<PLAYER>、"
 	line "準備は いいか？"
 
-	para "きみだけの ポケモン"
-	line "ものがたりが、"
+	para "きみだけの"
+	line "ポケモン"
+	cont "ものがたりが、"
 	para "いま 始まる。"
 
 	para "うれしい ことも"
@@ -19,14 +20,17 @@ _OakText7::
 	para "いざ出発！"
 
 	para "いってらっしゃい！"
-	line "また あとで あおう！"
+	line "また あとで"
+	cont "あおう！"
 	done
 
 _ClockTimeMayBeWrongText::
-	text "時計が くるっている"
-	line "かも しれません。"
+	text "時計が くるってい"
+	line "る"
+	cont "かも しれません。"
 
-	para "じこくをあわせなおして"
+	para "じこくをあわせなお"
+	line "して"
 	prompt
 
 _ClockSetWithControlPadText::
@@ -37,29 +41,35 @@ _ClockSetWithControlPadText::
 	done
 
 _ClockIsThisOKText::
-	text "これで いいですか？"
+	text "これで いいですか"
+	line "？"
 	done
 
 _ClockHasResetText::
-	text "時計をあわせました。"
+	text "時計をあわせました"
+	line "。"
 	done
 
 _LinkTimeoutText::
-	text "時間がたちすぎました"
-	line "もういちどためしてね。"
+	text "時間がたちすぎまし"
+	line "た"
+	cont "もういちどためして"
+	cont "ね。"
 	prompt
 
 _LinkTradeCantBattleText::
 	text "この ポケモンを"
 	line "効果ん すると"
-	cont "たたかえなく なるよ。"
+	cont "たたかえなく"
+	cont "なるよ。"
 	prompt
 
 _LinkAbnormalMonText::
 	text "友達の @"
 	text_ram wStringBuffer1
 	text_start
-	line "が おかしい みたいだ！"
+	line "が おかしい"
+	cont "みたいだ！"
 	prompt
 
 _LinkAskTradeForText::
@@ -68,7 +78,8 @@ _LinkAskTradeForText::
 	text_start
 	line "と @"
 	text_ram wStringBuffer1
-	text "を 効果んしますか？"
+	text "を 効果んしますか"
+	line "？"
 	done
 
 _MobileBattleMustPickThreeMonText::
@@ -76,7 +87,8 @@ _MobileBattleMustPickThreeMonText::
 	line "3びき えらんで"
 	cont "たたかいます。"
 
-	para "これで いいですか？"
+	para "これで いいですか"
+	line "？"
 	done
 
 _MobileBattleMoreInfoText::
@@ -87,19 +99,24 @@ _MobileBattleMoreInfoText::
 
 _MobileBattleRulesText::
 	text "モバイル 対戦は"
-	line "3びきを えらびます。"
+	line "3びきを えらびます"
+	cont "。"
 
 	para "1にちに 10ぷんまで"
 	line "対戦 できます。"
 	cont "。"
 
-	para "時間ないにきまらぬ時"
-	line "たおれた数が 少ない"
+	para "時間ないにきまらぬ"
+	line "時"
+	cont "たおれた数が"
+	cont "少ない"
 	cont "ほうが かち です。"
 	cont "。"
 
-	para "おなじ かずの ときは"
-	line "へった 体力が すくない"
+	para "おなじ かずの"
+	line "ときは"
+	cont "へった 体力が"
+	cont "すくない"
 	cont "。"
 	done
 
@@ -118,41 +135,49 @@ _WantAQuickMobileBattleText::
 	text "ふん"
 	line "しか ありません。"
 
-	para "いそいで やりますか？"
+	para "いそいで"
+	line "やりますか？"
 	done
 
 _WantToRushThroughAMobileBattleText::
 	text "今日は あと 1ぷん"
 	line "しか ありません！"
 
-	para "いそいで やりますか？"
+	para "いそいで"
+	line "やりますか？"
 	done
 
 _PleaseTryAgainTomorrowText::
 	text "今日ののこり時間は"
-	line "1ぷんを きりました！"
+	line "1ぷんを きりました"
+	cont "！"
 
-	para "また 明日 ためしてね"
+	para "また 明日"
+	line "ためしてね"
 	done
 
 _TryAgainUsingSameSettingsText::
 	text "おなじ 設定で"
-	line "もういちどためしますか"
+	line "もういちどためしま"
+	cont "すか"
 	done
 
 _MobileBattleLessThanOneMinuteLeftText::
 	text "今日ののこり時間は"
-	line "1ぷんを きりました！"
+	line "1ぷんを きりました"
+	cont "！"
 	done
 
 _MobileBattleNoTimeLeftForLinkingText::
 	text "今日の通信時間"
-	line "は もう ありません。"
+	line "は もう ありません"
+	cont "。"
 	done
 
 _PickThreeMonForMobileBattleText::
 	text "対戦に だす"
-	line "3びきを えらんでね。"
+	line "3びきを えらんでね"
+	cont "。"
 	done
 
 _MobileBattleRemainingTimeText::
@@ -163,61 +188,77 @@ _MobileBattleRemainingTimeText::
 	done
 
 _WouldYouLikeToSaveTheGameText::
-	text "レポートにかきますか？"
+	text "レポートにかきます"
+	line "か？"
 	done
 
 _SavingDontTurnOffThePowerText::
-	text "レポートかきこみ中…"
-	line "でんげんをきらないで！"
+	text "レポートかきこみ中"
+	line "…"
+	cont "でんげんをきらない"
+	cont "で！"
 	done
 
 _SavedTheGameText::
-	text "<PLAYER>は レポートに"
-	line "しっかり かきこんだ！"
+	text "<PLAYER>は レポー"
+	line "トに"
+	cont "しっかり"
+	cont "かきこんだ！"
 	done
 
 _AlreadyASaveFileText::
 	text "まえに かかれた"
-	line "レポートが あります。"
+	line "レポートが"
+	cont "あります。"
 	done
 
 _AnotherSaveFileText::
 	text "べつの レポートが"
-	line "あり。うわがきする？"
+	line "あり。うわがきする"
+	cont "？"
 	done
 
 _SaveFileCorruptedText::
-	text "レポートがこわれてる！"
+	text "レポートがこわれて"
+	line "る！"
 	prompt
 
 _ChangeBoxSaveText::
-	text "ボックスを 変えるとき"
-	line "レポートを かきますが"
+	text "ボックスを"
+	line "変えるとき"
+	cont "レポートを"
+	cont "かきますが"
 	cont "よろしい ですか？"
 	done
 
 _MoveMonWOMailSaveText::
-	text "ポケモンをうごかすたび"
-	line "レポートを かきますが"
+	text "ポケモンをうごかす"
+	line "たび"
+	cont "レポートを"
+	cont "かきますが"
 	cont "よろしい ですか？"
 	done
 
 _WindowAreaExceededErrorText:: ; unreferenced
 	text "ウィンドウ 保存"
-	line "じょうげんをこえました"
+	line "じょうげんをこえま"
+	cont "した"
 	done
 
 _WindowPoppingErrorText::
-	text "とじる ウィンドウが"
-	line "ありません。"
+	text "とじる ウィンドウ"
+	line "が"
+	cont "ありません。"
 	done
 
 _CorruptedEventText:: ; unreferenced
-	text "イベントデータいじょう"
+	text "イベントデータいじ"
+	line "ょう"
 	prompt
 
 _ObjectEventText::
-	text "オブジェクト イベント"
+	text "オブジェクト"
+	line "イベント"
 	done
 
 _BGEventText::
@@ -253,16 +294,20 @@ _PocketIsFullText::
 
 _SeerSeeAllText::
 	text "なんでも みえる。"
-	line "なんでも しってる…"
+	line "なんでも"
+	cont "しってる…"
 
-	para "きみのポケモンのことも"
-	line "もちろんおみとおしだ！"
+	para "きみのポケモンのこ"
+	line "とも"
+	cont "もちろんおみとおし"
+	cont "だ！"
 	cont "！"
 	done
 
 _SeerCantTellAThingText::
 	text "な、なにぃ？"
-	line "まったく みえない！"
+	line "まったく"
+	cont "みえない！"
 
 	para "どうして わしに"
 	line "わからないのじゃ？"
@@ -275,7 +320,8 @@ _SeerNameLocationText::
 	text_start
 	cont "で @"
 	text_ram wSeerNickname
-	text "に あったのじゃな！"
+	text "に あったのじゃな"
+	line "！"
 	prompt
 
 _SeerTimeLevelText::
@@ -284,13 +330,15 @@ _SeerTimeLevelText::
 	text_ram wSeerTimeOfDay
 	text "！"
 
-	para "そのときの レベルは"
-	line "@"
+	para "そのときの"
+	line "レベルは"
+	cont "@"
 	text_ram wSeerCaughtLevelString
 	text "！"
 
-	para "どうじゃ？あたりかの？"
-	line "？"
+	para "どうじゃ？"
+	line "あたりかの？"
+	cont "？"
 	prompt
 
 _SeerTradeText::
@@ -300,7 +348,8 @@ _SeerTradeText::
 	line "@"
 	text_ram wSeerOT
 	text "と"
-	cont "効果んしたのじゃな？"
+	cont "効果んしたのじゃな"
+	cont "？"
 
 	para "@"
 	text_ram wSeerOT
@@ -310,46 +359,55 @@ _SeerTradeText::
 	text_start
 	cont "で @"
 	text_ram wSeerNickname
-	text "に あったのじゃな！"
+	text "に あったのじゃな"
+	line "！"
 	prompt
 
 _SeerNoLocationText::
-	text "なんと！ おどろいた！"
-	line "！"
+	text "なんと！"
+	line "おどろいた！"
+	cont "！"
 
 	para "理由は わからぬが"
 	line "すごい ことじゃ！"
-	cont "とくべつな こ じゃな。"
+	cont "とくべつな こ"
+	cont "じゃな。"
 
 	para "あった 場所は"
-	line "わからぬが、そのときの"
+	line "わからぬが、"
+	cont "そのときの"
 	cont "レベルは @"
 	text_ram wSeerCaughtLevelString
 	text "。"
 
-	para "どうじゃ？あたりかの？"
-	line "？"
+	para "どうじゃ？"
+	line "あたりかの？"
+	cont "？"
 	prompt
 
 _SeerEggText::
 	text "こらっ！"
 
-	para "それは タマゴ じゃ！"
+	para "それは タマゴ"
+	line "じゃ！"
 
 	para "まだ あったとは"
 	line "いえぬぞ…"
 	done
 
 _SeerDoNothingText::
-	text "ふふふ！ なにもしない"
-	line "のも おみとおしじゃ！"
+	text "ふふふ！"
+	line "なにもしない"
+	cont "のも おみとおしじ"
+	cont "ゃ！"
 	done
 
 _SeerMoreCareText::
 	text "そうそう…"
 
 	para "もっと 大切に"
-	line "育ててやるんじゃぞ。"
+	line "育ててやるんじゃぞ"
+	cont "。"
 	cont "。"
 	done
 
@@ -362,7 +420,8 @@ _SeerMoreConfidentText::
 	para "@"
 	text_ram wSeerNickname
 	text "まえより じしんが"
-	line "ついた みたいじゃ。"
+	line "ついた みたいじゃ"
+	cont "。"
 	done
 
 _SeerMuchStrengthText::
@@ -371,7 +430,8 @@ _SeerMuchStrengthText::
 	para "@"
 	text_ram wSeerNickname
 	text "そだって"
-	line "だいぶつよくなったな。"
+	line "だいぶつよくなった"
+	cont "な。"
 	cont "。"
 	done
 
@@ -379,13 +439,15 @@ _SeerMightyText::
 	text "そうそう…"
 
 	para "たしかに かなり"
-	line "つよく なったのう！"
+	line "つよく なったのう"
+	cont "！"
 
 	para "この @"
 	text_ram wSeerNickname
 	text_start
 	line "は たくさんの 勝負"
-	cont "を くぐりぬけたな。"
+	cont "を くぐりぬけたな"
+	cont "。"
 
 	para "とても じしんに"
 	line "あふれて おる。"
@@ -394,8 +456,9 @@ _SeerMightyText::
 _SeerImpressedText::
 	text "そうそう…"
 
-	para "きみの ねっしんさには"
-	line "かんしん するぞ。"
+	para "きみの ねっしんさ"
+	line "には"
+	cont "かんしん するぞ。"
 
 	para "こんなに"
 	line "強い @"
@@ -412,8 +475,9 @@ _SeerImpressedText::
 	done
 
 _CongratulationsYourPokemonText::
-	text "おめでとう！ きみの"
-	line "@"
+	text "おめでとう！"
+	line "きみの"
+	cont "@"
 	text_ram wStringBuffer2
 	text_end
 
@@ -442,7 +506,8 @@ _EvolvingText::
 	done
 
 _MartHowManyText::
-	text "いくつ かいますか？"
+	text "いくつ かいますか"
+	line "？"
 	done
 
 _MartFinalPriceText::
@@ -459,19 +524,24 @@ _HerbShopLadyIntroText::
 	text "ようこそ ぼうや。"
 
 	para "やすく て よく聞く"
-	line "かんぽうやく だよ。"
+	line "かんぽうやく"
+	cont "だよ。"
 
-	para "ききめは ばつぐんだが"
-	line "すこし にがいからね。"
+	para "ききめは"
+	line "ばつぐんだが"
+	cont "すこし にがいから"
+	cont "ね。"
 
-	para "ポケモンはいやがるかも"
-	line "しれないよ。"
+	para "ポケモンはいやがる"
+	line "かも"
+	cont "しれないよ。"
 
 	para "ふぉっふぉっふぉ…"
 	done
 
 _HerbalLadyHowManyText::
-	text "いくつ かいますか？"
+	text "いくつ かいますか"
+	line "？"
 	done
 
 _HerbalLadyFinalPriceText::
@@ -496,7 +566,8 @@ _HerbalLadyPackFullText::
 
 _HerbalLadyNoMoneyText::
 	text "ふぉっふぉっ…"
-	line "おかねが たりないよ。"
+	line "おかねが"
+	cont "たりないよ。"
 	done
 
 _HerbalLadyComeAgainText::
@@ -505,11 +576,13 @@ _HerbalLadyComeAgainText::
 	done
 
 _BargainShopIntroText::
-	text "ねえ、おかいどく品を"
-	line "みて いかないか？"
+	text "ねえ、おかいどく品"
+	line "を"
+	cont "みて いかないか？"
 
 	para "よそでは かえない"
-	line "めずらしい道具だよ。"
+	line "めずらしい道具だよ"
+	cont "。"
 
 	para "ただし 1こずつ"
 	line "しか ないからね。"
@@ -529,17 +602,20 @@ _BargainShopThanksText::
 
 _BargainShopPackFullText::
 	text "おっと、リュックが"
-	line "いっぱい みたいだな。"
+	line "いっぱい"
+	cont "みたいだな。"
 	done
 
 _BargainShopSoldOutText::
-	text "それは もう うりきれ。"
-	line "ほかを みてくれ。"
+	text "それは もう"
+	line "うりきれ。"
+	cont "ほかを みてくれ。"
 	done
 
 _BargainShopNoFundsText::
 	text "おっと、おかねが"
-	line "たりない みたいだな。"
+	line "たりない"
+	cont "みたいだな。"
 	done
 
 _BargainShopComeAgainText::
@@ -548,12 +624,14 @@ _BargainShopComeAgainText::
 	done
 
 _PharmacyIntroText::
-	text "どうした？ くすりが"
-	line "ひつよう なのか？"
+	text "どうした？"
+	line "くすりが"
+	cont "ひつよう なのか？"
 	done
 
 _PharmacyHowManyText::
-	text "いくつ かいますか？"
+	text "いくつ かいますか"
+	line "？"
 	done
 
 _PharmacyFinalPriceText::
@@ -577,7 +655,8 @@ _PharmacyPackFullText::
 
 _PharmacyNoMoneyText::
 	text "おや？ おかねが"
-	line "たりない ようじゃ。"
+	line "たりない"
+	cont "ようじゃ。"
 	done
 
 _PharmacyComeAgainText::
@@ -591,7 +670,8 @@ _NothingToSellText::
 	prompt
 
 _MartSellHowManyText::
-	text "いくつ うりますか？"
+	text "いくつ うりますか"
+	line "？"
 	done
 
 _MartSellPriceText::
@@ -605,22 +685,27 @@ _MartSellPriceText::
 
 _MartWelcomeText::
 	text "いらっしゃいませ！"
-	line "なにか ごようですか？"
+	line "なにか ごようです"
+	cont "か？"
 	done
 
 _MartThanksText::
 	text "はい どうぞ。"
-	line "ありがとうございます！"
+	line "ありがとうございま"
+	cont "す！"
 	done
 
 _MartNoMoneyText::
 	text "おかねが"
-	line "たりない ようです。"
+	line "たりない"
+	cont "ようです。"
 	done
 
 _MartPackFullText::
-	text "これいじょう 道具を"
-	line "もてない ようです。"
+	text "これいじょう"
+	line "道具を"
+	cont "もてない"
+	cont "ようです。"
 	done
 
 _MartCantBuyText::
@@ -629,7 +714,8 @@ _MartCantBuyText::
 	prompt
 
 _MartComeAgainText::
-	text "また おこしください！"
+	text "また おこしくださ"
+	line "い！"
 	done
 
 _MartAskMoreText::
@@ -646,7 +732,8 @@ _MartBoughtText::
 	done
 
 _SlotsBetHowManyCoinsText::
-	text "コインを なんまい？"
+	text "コインを"
+	line "なんまい？"
 	done
 
 _SlotsStartText::
@@ -654,12 +741,14 @@ _SlotsStartText::
 	done
 
 _SlotsNotEnoughCoinsText::
-	text "コインが たりません。"
+	text "コインが"
+	line "たりません。"
 	prompt
 
 _SlotsRanOutOfCoinsText::
-	text "くそっ… コインぎれだ"
-	line "……"
+	text "くそっ…"
+	line "コインぎれだ"
+	cont "……"
 	done
 
 _SlotsPlayAgainText::
@@ -678,27 +767,35 @@ _SlotsDarnText::
 	done
 
 _MobileStadiumEntryText::
-	text "エヌ64 ポケモンスタジアム"
-	line "きんぎんの モバイル"
-	cont "スタジアムをよみます。"
+	text "エヌ64 ポケモンス"
+	line "タジアム"
+	cont "きんぎんの"
+	cont "モバイル"
+	cont "スタジアムをよみま"
+	cont "す。"
 	cont "。"
 
 	para "よみこみますか？"
 	done
 
 _MobileStadiumSuccessText::
-	text "てんそう かんりょう。"
+	text "てんそう"
+	line "かんりょう。"
 
-	para "エヌ64 ポケモンスタジアム"
-	line "きんぎんで モバイル"
-	cont "スタジアムをたのしんで"
+	para "エヌ64 ポケモンス"
+	line "タジアム"
+	cont "きんぎんで"
+	cont "モバイル"
+	cont "スタジアムをたのし"
+	cont "んで"
 	cont "ください。"
 
 	para ""
 	done
 
 _MainMenuTimeUnknownText::
-	text "じこくが ふめいです。"
+	text "じこくが"
+	line "ふめいです。"
 	done
 
 _DeleteSavedLoginPasswordText::
@@ -707,12 +804,14 @@ _DeleteSavedLoginPasswordText::
 	done
 
 _DeletedTheLoginPasswordText::
-	text "パスワードをけしました"
+	text "パスワードをけしま"
+	line "した"
 	done
 
 _MobilePickThreeMonForBattleText::
 	text "対戦に だす"
-	line "3びきを えらんでね。"
+	line "3びきを えらんでね"
+	cont "。"
 	prompt
 
 _MobileUseTheseThreeMonText::
@@ -725,8 +824,9 @@ _MobileUseTheseThreeMonText::
 	text_ram wMobileParticipant3Nickname
 	text "。"
 
-	para "この 3びきで いい？"
-	line "？"
+	para "この 3びきで"
+	line "いい？"
+	cont "？"
 	done
 
 _MobileOnlyThreeMonMayEnterText::
@@ -738,15 +838,18 @@ _MobileCardFolderIntro1Text::
 	text "カードフォルダには"
 	line "自分と 友達の"
 
-	para "カードを しまえます。"
-	line "名前や電話番号"
-	cont "などが かいて あります"
+	para "カードを"
+	line "しまえます。"
+	cont "名前や電話番号"
+	cont "などが かいて"
+	cont "あります"
 
 	para ""
 	done
 
 _MobileCardFolderIntro2Text::
-	text "これがあなたのカード。"
+	text "これがあなたのカー"
+	line "ド。"
 
 	para "電話番号をいれて"
 	line "友達と カードを"
@@ -757,16 +860,20 @@ _MobileCardFolderIntro2Text::
 
 _MobileCardFolderIntro3Text::
 	text "友達の カードで"
-	line "ポケモンセンター2かい"
+	line "ポケモンセンター2"
+	cont "かい"
 	cont "電話 から"
-	cont "かけることができます。"
+	cont "かけることができま"
+	cont "す。"
 
 	para ""
 	done
 
 _MobileCardFolderIntro4Text::
-	text "カードを 守るため、"
-	line "フォルダにパスワードを"
+	text "カードを"
+	line "守るため、"
+	cont "フォルダにパスワー"
+	cont "ドを"
 	cont "つけて ください。"
 	cont "。"
 
@@ -774,16 +881,19 @@ _MobileCardFolderIntro4Text::
 	done
 
 _MobileCardFolderAskDeleteText::
-	text "フォルダを けすと、"
-	line "なかの カードと"
+	text "フォルダを"
+	line "けすと、"
+	cont "なかの カードと"
 	cont "パスワードも"
-	cont "きえて しまいます。"
+	cont "きえて しまいます"
+	cont "。"
 
 	para "いちど けすと"
 	line "もどせません。"
 	cont "注意してください。"
 
-	para "フォルダをけしますか？"
+	para "フォルダをけします"
+	line "か？"
 	done
 
 _MobileCardFolderDeleteAreYouSureText::
@@ -791,14 +901,16 @@ _MobileCardFolderDeleteAreYouSureText::
 	done
 
 _MobileCardFolderDeletedText::
-	text "フォルダをけしました。"
+	text "フォルダをけしまし"
+	line "た。"
 
 	para ""
 	done
 
 _MobileCardFolderAskOpenOldText::
 	text "まえの ぼうけんの"
-	line "フォルダが あります。"
+	line "フォルダが"
+	cont "あります。"
 
 	para "ひらきますか？"
 	done
@@ -809,13 +921,16 @@ _MobileCardFolderAskDeleteOldText::
 	done
 
 _MobileCardFolderFinishRegisteringCardsText::
-	text "とうろくを終わりますか"
-	line "？"
+	text "とうろくを終わりま"
+	line "すか"
+	cont "？"
 	done
 
 _PhoneWrongNumberText::
-	text "あれ？ ごめんなさい"
-	line "かけまちがえ ました！"
+	text "あれ？ ごめんなさ"
+	line "い"
+	cont "かけまちがえ"
+	cont "ました！"
 	done
 
 _PhoneClickText::
@@ -832,8 +947,9 @@ _PhoneOutOfAreaText::
 	done
 
 _PhoneJustTalkToThemText::
-	text "ちょくせつ はなして"
-	line "みよう！"
+	text "ちょくせつ"
+	line "はなして"
+	cont "みよう！"
 	done
 
 _PhoneThankYouText::
@@ -845,21 +961,26 @@ _SpaceSpaceColonText:: ; unreferenced
 	done
 
 _PasswordAskResetText::
-	text "パスワード せいかい！"
-	line "続きから を えらんで"
+	text "パスワード"
+	line "せいかい！"
+	cont "続きから を"
+	cont "えらんで"
 	cont "設定をなおしてね。"
 	prompt
 
 _PasswordWrongText::
-	text "パスワードが ちがう！"
+	text "パスワードが"
+	line "ちがう！"
 	prompt
 
 _PasswordAskResetClockText::
-	text "時計をなおしますか？"
+	text "時計をなおしますか"
+	line "？"
 	done
 
 _PasswordAskEnterText::
-	text "パスワードをいれてね。"
+	text "パスワードをいれて"
+	line "ね。"
 	done
 
 _ClearAllSaveDataText::
@@ -892,7 +1013,8 @@ _StopLearningMoveText::
 _DidNotLearnMoveText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "は おぼえなかった。"
+	line "は おぼえなかった"
+	cont "。"
 	cont "@"
 	text_ram wStringBuffer2
 	text "。"
@@ -901,7 +1023,8 @@ _DidNotLearnMoveText::
 _AskForgetMoveText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "を おぼえさせたい！"
+	line "を おぼえさせたい"
+	cont "！"
 	cont "@"
 	text_ram wStringBuffer2
 	text "。"
@@ -910,8 +1033,9 @@ _AskForgetMoveText::
 	text_start
 	line "は わざを 4つしか"
 	cont "覚えられない。"
-	para "どれか わすれさせて"
-	line "@"
+	para "どれか わすれさせ"
+	line "て"
+	cont "@"
 	text_ram wStringBuffer2
 	text "を おぼえますか？"
 	done
@@ -942,16 +1066,19 @@ _MoveCantForgetHMText::
 	prompt
 
 _CardFlipPlayWithThreeCoinsText::
-	text "コイン3まいで 1かい"
-	line "あそびますか？"
+	text "コイン3まいで"
+	line "1かい"
+	cont "あそびますか？"
 	done
 
 _CardFlipNotEnoughCoinsText::
-	text "コインが たりません…"
+	text "コインが"
+	line "たりません…"
 	prompt
 
 _CardFlipChooseACardText::
-	text "カードを えらんでね。"
+	text "カードを"
+	line "えらんでね。"
 	done
 
 _CardFlipPlaceYourBetText::
@@ -963,7 +1090,8 @@ _CardFlipPlayAgainText::
 	done
 
 _CardFlipShuffledText::
-	text "カードを切りなおした。"
+	text "カードを切りなおし"
+	line "た。"
 	prompt
 
 _CardFlipYeahText::
@@ -994,7 +1122,8 @@ _PokegearAskWhoCallText::
 	done
 
 _PokegearPressButtonText::
-	text "なにか ボタンを おして"
+	text "なにか ボタンを"
+	line "おして"
 	done
 
 _PokegearAskDeleteText::
@@ -1011,7 +1140,8 @@ _BuenaIsThatRightText::
 	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "で よろしい ですか？"
+	line "で よろしい"
+	cont "ですか？"
 	done
 
 _BuenaHereYouGoText::
@@ -1021,7 +1151,8 @@ _BuenaHereYouGoText::
 	done
 
 _BuenaNotEnoughPointsText::
-	text "ポイントがたりません。"
+	text "ポイントがたりませ"
+	line "ん。"
 
 	para ""
 	done
@@ -1034,8 +1165,9 @@ _BuenaNoRoomText::
 	done
 
 _BuenaComeAgainText::
-	text "また おこしください！"
-	line "！"
+	text "また おこしくださ"
+	line "い！"
+	cont "！"
 	done
 
 _BTExcuseMeText::
@@ -1046,19 +1178,22 @@ _BTExcuseMeText::
 
 _ExcuseMeYoureNotReadyText::
 	text "すみません。準備が"
-	line "できて いないようです"
+	line "できて いないよう"
+	cont "です"
 
 	para ""
 	done
 
 _BattleTowerReturnWhenReadyText::
 	text "準備が できたら"
-	line "また きてくださいね。"
+	line "また きてください"
+	cont "ね。"
 	done
 
 _NeedAtLeastThreeMonText::
 	text "さんかには 3びき"
-	line "いじょうひつようです。"
+	line "いじょうひつようで"
+	cont "す。"
 
 	para ""
 	done
@@ -1072,7 +1207,8 @@ _EggDoesNotQualifyText::
 
 _OnlyThreeMonMayBeEnteredText::
 	text "3びき しか"
-	line "さんか できません。"
+	line "さんか できません"
+	cont "。"
 
 	para ""
 	done
@@ -1098,35 +1234,42 @@ _TheMonMustNotHoldTheSameItemsText::
 	done
 
 _YouCantTakeAnEggText::
-	text "タマゴは ダメですよ！"
+	text "タマゴは"
+	line "ダメですよ！"
 
 	para ""
 	done
 
 _BallDodgedText::
-	text "ボールを かわされた！"
-	line "この ポケモンは"
+	text "ボールを"
+	line "かわされた！"
+	cont "この ポケモンは"
 	cont "つかまえられない！"
 	prompt
 
 _BallMissedText::
-	text "うまく あたらなかった"
-	line "ぞ！"
+	text "うまく あたらなか"
+	line "った"
+	cont "ぞ！"
 	prompt
 
 _BallBrokeFreeText::
-	text "だめだ！ ポケモンが"
-	line "ボールから でてきた！"
+	text "だめだ！"
+	line "ポケモンが"
+	cont "ボールから"
+	cont "でてきた！"
 	prompt
 
 _BallAppearedCaughtText::
-	text "ああ！ つかまえたと"
-	line "おもった のに！"
+	text "ああ！ つかまえた"
+	line "と"
+	cont "おもった のに！"
 	prompt
 
 _BallAlmostHadItText::
 	text "ざんねん！"
-	line "もうすこし だったのに"
+	line "もうすこし"
+	cont "だったのに"
 	prompt
 
 _BallSoCloseText::
@@ -1135,8 +1278,9 @@ _BallSoCloseText::
 	prompt
 
 Text_BallCaught::
-	text "やったー！ つかまえた"
-	line "@"
+	text "やったー！"
+	line "つかまえた"
+	cont "@"
 	text_ram wEnemyMonNickname
 	text "！@"
 	sound_caught_mon
@@ -1151,8 +1295,9 @@ _WaitButtonText::
 
 _BallSentToPCText::
 	text_ram wMonOrItemNameBuffer
-	text "は マサキの パソコンに"
-	line "てんそう された。"
+	text "は マサキの"
+	line "パソコンに"
+	cont "てんそう された。"
 	prompt
 
 _NewDexDataText::
@@ -1169,7 +1314,8 @@ _AskGiveNicknameText::
 	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "にニックネームつける？"
+	line "にニックネームつけ"
+	cont "る？"
 	done
 
 _ItemStatRoseText::
@@ -1188,23 +1334,28 @@ _ItemCantUseOnMonText::
 _RepelUsedEarlierIsStillInEffectText::
 	text "まえに つかった"
 	line "むしよけスプレーの"
-	cont "効果が のこっている"
+	cont "効果が のこってい"
+	cont "る"
 	prompt
 
 _PlayedFluteText::
-	text "ポケモンのふえを ふく"
-	para "うーん、いい ねいろだ"
-	line "なぁ！"
+	text "ポケモンのふえを"
+	line "ふく"
+	para "うーん、いい"
+	line "ねいろだ"
+	cont "なぁ！"
 	prompt
 
 _FluteWakeUpText::
-	text "ねていた ポケモンが"
-	line "みんな おきた！"
+	text "ねていた"
+	line "ポケモンが"
+	cont "みんな おきた！"
 	prompt
 
 Text_PlayedPokeFlute::
 	text "<PLAYER>は"
-	line "ポケモンのふえを ふく@"
+	line "ポケモンのふえを"
+	cont "ふく@"
 	text_promptbutton
 	text_end
 	text_end ; unreferenced
@@ -1225,13 +1376,15 @@ _CoinCaseCountText::
 	text_end ; unreferenced
 
 _RaiseThePPOfWhichMoveText::
-	text "どの わざの ピーピーを"
-	line "あげますか？"
+	text "どの わざの"
+	line "ピーピーを"
+	cont "あげますか？"
 	done
 
 _RestoreThePPOfWhichMoveText::
-	text "どの わざの ピーピーを"
-	line "回復 しますか？"
+	text "どの わざの"
+	line "ピーピーを"
+	cont "回復 しますか？"
 	done
 
 _PPIsMaxedOutText::
@@ -1247,11 +1400,13 @@ _PPsIncreasedText::
 	prompt
 
 _PPRestoredText::
-	text "ピーピーが 回復した。"
+	text "ピーピーが"
+	line "回復した。"
 	prompt
 
 _SentTrophyHomeText::
-	text "トロフィーが ある！@"
+	text "トロフィーが"
+	line "ある！@"
 	sound_dex_fanfare_50_79
 	text_start
 
@@ -1271,9 +1426,11 @@ _ItemCantUseOnEggText::
 	prompt
 
 _ItemOakWarningText::
-	text "オーキド「<PLAYER>！"
-	line "いまは"
-	cont "使うときではないぞ！"
+	text "オーキド「<PLAYER>"
+	line "！"
+	cont "いまは"
+	cont "使うときではないぞ"
+	cont "！"
 	prompt
 
 _ItemBelongsToSomeoneElseText::
@@ -1287,12 +1444,14 @@ _ItemWontHaveEffectText::
 	prompt
 
 _BallBlockedText::
-	text "トレーナーに ボールを"
-	line "はじかれた！"
+	text "トレーナーに"
+	line "ボールを"
+	cont "はじかれた！"
 	prompt
 
 _BallDontBeAThiefText::
-	text "どろぼうはいけません！"
+	text "どろぼうはいけませ"
+	line "ん！"
 	prompt
 
 _NoCyclingText::
@@ -1308,8 +1467,9 @@ _ItemCantGetOnText::
 	prompt
 
 _BallBoxFullText::
-	text "ボックスが いっぱいで"
-	line "いまは"
+	text "ボックスが"
+	line "いっぱいで"
+	cont "いまは"
 	cont "つかえません。"
 	prompt
 
@@ -1344,7 +1504,8 @@ _KnowsMoveText::
 
 _MoveKnowsOneText::
 	text "この ポケモンは"
-	line "わざを 1つしかおぼえぬ"
+	line "わざを 1つしかおぼ"
+	cont "えぬ"
 	done
 
 _AskDeleteMoveText::
@@ -1356,12 +1517,14 @@ _AskDeleteMoveText::
 
 _DeleterForgotMoveText::
 	text "よし！ ポケモンは"
-	line "そのわざを 忘れた！"
+	line "そのわざを"
+	cont "忘れた！"
 	done
 
 _DeleterEggText::
 	text "タマゴは わざを"
-	line "おぼえて いないぞ！"
+	line "おぼえて"
+	cont "いないぞ！"
 	done
 
 _DeleterNoComeAgainText::
@@ -1371,12 +1534,15 @@ _DeleterNoComeAgainText::
 
 _DeleterAskWhichMoveText::
 	text "どの わざを"
-	line "わすれさせるんじゃ？"
+	line "わすれさせるんじゃ"
+	cont "？"
 	prompt
 
 _DeleterIntroText::
-	text "うーん… そうじゃ、"
-	line "わしは わすれおやじ。"
+	text "うーん…"
+	line "そうじゃ、"
+	cont "わしは わすれおや"
+	cont "じ。"
 	para "ポケモンの わざを"
 	line "わすれさせられる。"
 	para "わざを"
@@ -1384,17 +1550,20 @@ _DeleterIntroText::
 	done
 
 _DeleterAskWhichMonText::
-	text "どの ポケモンじゃ？"
+	text "どの ポケモンじゃ"
+	line "？"
 	prompt
 
 _DSTIsThatOKText::
 	text " サマータイムに"
-	line "なります。いいですか？"
+	line "なります。"
+	cont "いいですか？"
 	done
 
 _TimeAskOkayText::
 	text "、"
-	line "これで いいですか？"
+	line "これで いいですか"
+	cont "？"
 	done
 
 _TimesetAskDSTText::
@@ -1404,7 +1573,8 @@ _TimesetAskDSTText::
 
 _TimesetDSTText::
 	text "時計を 1時間"
-	line "すすめて おきました。"
+	line "すすめて"
+	cont "おきました。"
 	prompt
 
 _TimesetAskNotDSTText::
@@ -1414,7 +1584,8 @@ _TimesetAskNotDSTText::
 
 _TimesetNotDSTText::
 	text "時計を 1時間"
-	line "もどして おきました。"
+	line "もどして"
+	cont "おきました。"
 	prompt
 
 _TimesetAskAdjustDSTText::
@@ -1424,7 +1595,8 @@ _TimesetAskAdjustDSTText::
 
 _MomLostGearBookletText::
 	text "ポケギアの 説明書"
-	line "なくしちゃったんだ。"
+	line "なくしちゃったんだ"
+	cont "。"
 
 	para "もうすこし あとで"
 	line "また きてね。"

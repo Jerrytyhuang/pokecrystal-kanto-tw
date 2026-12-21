@@ -40,7 +40,8 @@ CianwoodPharmacyBookshelf:
 
 PharmacistGiveSecretpotionText:
 	text "きみのポケモンは"
-	line "みんな元気そうじゃ。"
+	line "みんな元気そうじゃ"
+	cont "。"
 
 	para "何か困ったことでも"
 	line "あるのかね？"
@@ -58,15 +59,17 @@ PharmacistGiveSecretpotionText:
 
 ReceivedSecretpotionText:
 	text "<PLAYER>は"
-	line "秘伝の薬をもらった！"
+	line "秘伝の薬をもらった"
+	cont "！"
 	done
 
 PharmacistDescribeSecretpotionText:
 	text "わしの秘伝の薬は"
 	line "効き目が強すぎる。"
 
-	para "いざというときにしか"
-	line "わたさないのじゃ。"
+	para "いざというときにし"
+	line "か"
+	cont "わたさないのじゃ。"
 	done
 
 CianwoodPharmacy_MapEvents:

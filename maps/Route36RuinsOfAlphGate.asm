@@ -15,15 +15,18 @@ Route36RuinsOfAlphGateGrampsScript:
 
 Route36RuinsOfAlphGateOfficerText:
 	text "案内せきをだれが"
-	line "なんのためにつくった"
-	cont "のかきにならないか？"
+	line "なんのためにつくっ"
+	cont "た"
+	cont "のかきにならないか"
+	cont "？"
 	done
 
 Route36RuinsOfAlphGateGrampsText:
 	text "みちのへんなきを"
 	line "みたかい？"
 	para "あれのせいで"
-	line "アルフのいせきにくる"
+	line "アルフのいせきにく"
+	cont "る"
 	cont "人がへったのかも。"
 	done
 

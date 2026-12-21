@@ -566,7 +566,8 @@ RocketBaseBossFThrashText:
 	line "うろつかれては"
 
 	para "ロケット団の"
-	line "プライドにか変わる。"
+	line "プライドにか変わる"
+	cont "。"
 
 	para "どんなにつよくても"
 	line "二人相手では"
@@ -577,8 +578,10 @@ RocketBaseBossFThrashText:
 	done
 
 RocketBaseLanceShareFunText:
-	text "おい！一人じめするな"
-	line "おれにもたのしませろ！"
+	text "おい！一人じめする"
+	line "な"
+	cont "おれにもたのしませ"
+	cont "ろ！"
 	done
 
 RocketBaseBossDontMeddleText:
@@ -588,11 +591,14 @@ RocketBaseBossDontMeddleText:
 	para "ほこりはないのか"
 	line "おまえたち？"
 
-	para "サカキさまのかわりに"
-	line "ひきいるものとして"
+	para "サカキさまのかわり"
+	line "に"
+	cont "ひきいるものとして"
 
-	para "ロケット団にてむかう"
-	line "こわさをみせてやる！"
+	para "ロケット団にてむか"
+	line "う"
+	cont "こわさをみせてやる"
+	cont "！"
 	done
 
 RocketBaseBossWinText:
@@ -600,10 +606,12 @@ RocketBaseBossWinText:
 
 	para "おしいことだ。"
 
-	para "ロケット団にはいれば"
-	line "すぐに"
+	para "ロケット団にはいれ"
+	line "ば"
+	cont "すぐに"
 
-	para "かんぶになれたのにな。"
+	para "かんぶになれたのに"
+	line "な。"
 	done
 
 RocketBaseBossRetreatText:
@@ -621,7 +629,8 @@ RocketBaseBossRetreatText:
 	line "けいかくがある。"
 
 	para "すぐにおもいしるさ"
-	line "ロケット団のほんきを！"
+	line "ロケット団のほんき"
+	cont "を！"
 
 	para "いまのうちに"
 	line "たのしんでおけ…"
@@ -630,8 +639,9 @@ RocketBaseBossRetreatText:
 	done
 
 RocketBaseLancePostBattleText:
-	text "ワタル:かたづいたな。"
-	line "ここのロケット団は"
+	text "ワタル:かたづいた"
+	line "な。"
+	cont "ここのロケット団は"
 	cont "ぜんぶたおしたぞ。"
 
 	para "だがさっきの"
@@ -646,8 +656,9 @@ RocketBaseLancePowerOffText:
 	para "うしろでみていた"
 	line "だけなんだ。"
 
-	para "あとはへんなでんぱを"
-	line "とめるだけだな。"
+	para "あとはへんなでんぱ"
+	line "を"
+	cont "とめるだけだな。"
 	done
 
 RockerBaseLanceElectrodeFaintText:
@@ -659,7 +670,8 @@ RockerBaseLanceElectrodeFaintText:
 
 	para "しかたない。"
 	line "マルマインたちを"
-	cont "ぜんぶたおすしかない。"
+	cont "ぜんぶたおすしかな"
+	cont "い。"
 
 	para "そうすればでんぱも"
 	line "とまる"
@@ -674,19 +686,24 @@ RockerBaseLanceElectrodeFaintText:
 	done
 
 RocketBaseLancesSideText:
-	text "ワタル:ここはまかせろ"
+	text "ワタル:ここはまか"
+	line "せろ"
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "ワタル:やっとでんぱが"
-	line "とまったな。"
+	text "ワタル:やっとでん"
+	line "ぱが"
+	cont "とまったな。"
 
 	para "いかりのみずうみも"
-	line "もとにもどるはずだ。"
+	line "もとにもどるはずだ"
+	cont "。"
 
 	para "きみはえいゆうだ！"
-	line "すべてのポケモンから"
-	cont "れいをいわせてくれ。"
+	line "すべてのポケモンか"
+	cont "ら"
+	cont "れいをいわせてくれ"
+	cont "。"
 
 	para "そうだ、これを"
 	line "もっていってくれ。"
@@ -705,10 +722,12 @@ RocketBaseLanceWhirlpoolText:
 	line "おぼえさせれば"
 	cont "うずもわたれるぞ。"
 
-	para "ただしおぼえておけ。"
+	para "ただしおぼえておけ"
+	line "。"
 
-	para "チョウジジムのバッジが"
-	line "ないとそとでは"
+	para "チョウジジムのバッ"
+	line "ジが"
+	cont "ないとそとでは"
 	cont "つかえないぞ。"
 	done
 
@@ -723,38 +742,47 @@ RocketBaseLanceMonMasterText:
 
 	para "…"
 
-	para "わかった。そうだな。"
+	para "わかった。"
+	line "そうだな。"
 
-	para "かんたんにあきらめる"
-	line "ならはじめから"
+	para "かんたんにあきらめ"
+	line "る"
+	cont "ならはじめから"
 
 	para "ゆめをおわないな。"
 
-	para "またあうひをまつぞ。"
+	para "またあうひをまつぞ"
+	line "。"
 	done
 
 LanceHealsText1:
-	text "ワタル:大事ょうぶか？"
+	text "ワタル:大事ょうぶ"
+	line "か？"
 
 	para "ポケモンが傷ついて"
 	line "つかれているな。"
 
-	para "ほれ、わしのくすりを"
-	line "使ってくれ。"
+	para "ほれ、わしのくすり"
+	line "を"
+	cont "使ってくれ。"
 	done
 
 LanceHealsText2:
 	text "ワタル:<PLAY_G>、"
 	line "ポケモンのために"
-	cont "いっしょにがんばろう。"
+	cont "いっしょにがんばろ"
+	cont "う。"
 	done
 
 GruntM17SeenText:
-	text "とびらがあかないか？"
+	text "とびらがあかないか"
+	line "？"
 
 	para "とうぜんだ。"
-	line "ロケット団しかしらない"
-	cont "パスワードが必要だ。"
+	line "ロケット団しかしら"
+	cont "ない"
+	cont "パスワードが必要だ"
+	cont "。"
 	done
 
 GruntM17BeatenText:
@@ -764,30 +792,36 @@ GruntM17BeatenText:
 GruntM17AfterBattleText:
 	text "ふん、したっぱだし"
 
-	para "パスワードはしらん。"
-	line "ざんねんだったな。"
+	para "パスワードはしらん"
+	line "。"
+	cont "ざんねんだったな。"
 	done
 
 GruntM18SeenText:
 	text "なんだ、ガキか？"
 	line "すきじゃないが"
 
-	para "かたづけるしかないな。"
+	para "かたづけるしかない"
+	line "な。"
 	done
 
 GruntM18BeatenText:
-	text "負けるとおもったよ…"
+	text "負けるとおもったよ"
+	line "…"
 	done
 
 GruntM18AfterBattleText:
 	text "まえのにんむでも"
-	line "ガキにやられたんだ。"
+	line "ガキにやられたんだ"
+	cont "。"
 
-	para "ポケモンをつかまえて"
-	line "いたときに"
+	para "ポケモンをつかまえ"
+	line "て"
+	cont "いたときに"
 
-	para "あかいかみでめのこわい"
-	line "ガキにおもいきり"
+	para "あかいかみでめのこ"
+	line "わい"
+	cont "ガキにおもいきり"
 	cont "やられたんだ…"
 	done
 
@@ -801,38 +835,47 @@ GruntM19BeatenText:
 	done
 
 GruntM19AfterBattleText:
-	text "パスワードはボスしか"
-	line "しらないぞ。"
+	text "パスワードはボスし"
+	line "か"
+	cont "しらないぞ。"
 
-	para "ボスの場所？しらん。"
-	line "自分でさがしな。"
+	para "ボスの場所？"
+	line "しらん。"
+	cont "自分でさがしな。"
 	done
 
 RocketBaseDoorNoPasswordText:
-	text "とびらはしまっている…"
+	text "とびらはしまってい"
+	line "る…"
 
-	para "パスワードが必要だ。"
+	para "パスワードが必要だ"
+	line "。"
 	done
 
 RocketBaseDoorKnowPasswordText:
-	text "とびらはしまっている…"
+	text "とびらはしまってい"
+	line "る…"
 
-	para "<PLAYER>はパスワードを"
-	line "いれた。"
+	para "<PLAYER>はパスワー"
+	line "ドを"
+	cont "いれた。"
 
 	para "とびらがひらいた！"
 	done
 
 RocketBaseB2FTransmitterText:
-	text "これがへんなでんぱを"
-	line "だしているきかいだ。"
+	text "これがへんなでんぱ"
+	line "を"
+	cont "だしているきかいだ"
+	cont "。"
 
 	para "全力でうごいてる！"
 	done
 
 RocketBaseB2FDeactivateTransmitterText:
-	text "やっとへんなでんぱが"
-	line "とまったぞ。"
+	text "やっとへんなでんぱ"
+	line "が"
+	cont "とまったぞ。"
 	done
 
 TeamRocketBaseB2F_MapEvents:

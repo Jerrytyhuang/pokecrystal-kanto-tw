@@ -39,7 +39,8 @@ GoodRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferGoodRodText:
-	text "アサギは海に面してる"
+	text "アサギは海に面して"
+	line "る"
 
 	para "海があるなら"
 	line "魚がいるはずじゃ！"
@@ -54,7 +55,8 @@ OfferGoodRodText:
 GiveGoodRodText:
 	text "ガハハハ！"
 	line "また新しい"
-	cont "つり仲間ができたぞ！"
+	cont "つり仲間ができたぞ"
+	cont "！"
 	done
 
 GaveGoodRodText:
@@ -67,7 +69,8 @@ GaveGoodRodText:
 
 DontWantGoodRodText:
 	text "な、なんだと？"
-	line "つりがきらいだと！？"
+	line "つりがきらいだと！"
+	cont "？"
 	cont "信じられんわい！"
 	done
 

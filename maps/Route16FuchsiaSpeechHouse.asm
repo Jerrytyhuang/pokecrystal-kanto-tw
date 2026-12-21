@@ -13,8 +13,10 @@ Route16FuchsiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 Route16FuchsiaSpeechHouseSuperNerdText:
-	text "サイクリングロードを"
-	line "ずっとくだっていくと"
+	text "サイクリングロード"
+	line "を"
+	cont "ずっとくだっていく"
+	cont "と"
 
 	para "セキチクシティに"
 	line "つくんだよ。"

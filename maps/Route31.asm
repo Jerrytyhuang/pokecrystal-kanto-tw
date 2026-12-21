@@ -275,7 +275,8 @@ Route31PokeBall:
 	itemball POKE_BALL
 
 Route31CooltrainerMText:
-	text "くらやみのほらあな…"
+	text "くらやみのほらあな"
+	line "…"
 	para "なかをてらせる"
 	line "ポケモンがいれば"
 	cont "探検したいな。"
@@ -293,7 +294,8 @@ BugCatcherWade1BeatenText:
 
 BugCatcherWade1AfterText:
 	text "6ぴきもっていても"
-	line "まだつかまえられるぞ"
+	line "まだつかまえられる"
+	cont "ぞ"
 	cont "つかまえたら"
 	para "じどうでボックスへ"
 	line "おくらられるんだ。"
@@ -316,8 +318,9 @@ Text_Route31SleepyMan:
 Text_Route31SleepyManGotMail:
 	text "ん？"
 	line "なんだ？"
-	para "ぼくへのメールかい？"
-	line "<PLAYER>はメールを"
+	para "ぼくへのメールかい"
+	line "？"
+	cont "<PLAYER>はメールを"
 	done
 
 Text_Route31HandOverMailMon:
@@ -327,9 +330,11 @@ Text_Route31HandOverMailMon:
 	done
 
 Text_Route31ReadingMail:
-	text "…くらやみのほらあな"
-	para "べつのみちへつづく…"
-	line "いいことを"
+	text "…くらやみのほらあ"
+	line "な"
+	para "べつのみちへつづく"
+	line "…"
+	cont "いいことを"
 	para "しったよ。"
 	line "とどけてくれて"
 	para "ありがとう。"
@@ -355,8 +360,10 @@ Text_Route31DescribeNightmare:
 	done
 
 Text_Route31WrongMail:
-	text "ぼくあてじゃないよ。"
-	line "このポケモンになにか"
+	text "ぼくあてじゃないよ"
+	line "。"
+	cont "このポケモンになに"
+	cont "か"
 	done
 
 Text_Route31MissingMail:
@@ -374,7 +381,8 @@ Text_Route31DeclinedToHandOverMail:
 Text_Route31CantTakeLastMon:
 	text "もらっちゃったら"
 	line "なにで戦うんだ？"
-	cont "くらやみのほらあなで"
+	cont "くらやみのほらあな"
+	cont "で"
 	done
 
 Route31YoungsterText:
@@ -383,8 +391,9 @@ Route31YoungsterText:
 	cont "よく育てて"
 	para "ハヤトにいどむぞ。"
 	line "キキョウシティの"
-	para "ジムリーダーなんだ。"
-	line "31ばん道路"
+	para "ジムリーダーなんだ"
+	line "。"
+	cont "31ばん道路"
 	done
 
 Route31SignText:

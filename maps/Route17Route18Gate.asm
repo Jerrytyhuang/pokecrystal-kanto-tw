@@ -42,8 +42,9 @@ Route17Route18GateCannotPassText:
 	text "まって！ 自転車"
 	line "もって ないのか？"
 
-	para "さきは サイクリング"
-	line "ロード だぞ。"
+	para "さきは サイクリン"
+	line "グ"
+	cont "ロード だぞ。"
 
 	para "自転車が ないと"
 	line "とおれない ぞ。"

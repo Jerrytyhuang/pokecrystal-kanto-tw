@@ -25,18 +25,22 @@ GoldenrodPPSpeechHouseRadio:
 GoldenrodPPSpeechHouseFisherText:
 	text "勝負のときに"
 	line "ポケモンがわざを"
-	cont "だせなくなったんだ。"
-	para "どうやらわざのピーピーが"
-	line "ぜんぶなくなった"
+	cont "だせなくなったんだ"
+	cont "。"
+	para "どうやらわざのピー"
+	line "ピーが"
+	cont "ぜんぶなくなった"
 	cont "らしいんだ！"
 	done
 
 GoldenrodPPSpeechHouseLassText:
 	text "体力があっても"
-	line "わざがだせないことも"
+	line "わざがだせないこと"
+	cont "も"
 	cont "あるんだね。"
-	para "そんなときはセンターか"
-	line "道具で回復"
+	para "そんなときはセンタ"
+	line "ーか"
+	cont "道具で回復"
 	cont "すればいいんだよ。"
 	done
 

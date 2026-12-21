@@ -112,7 +112,8 @@ SaffronCityLass1Text:
 
 	para "はなしかけた人の"
 	line "まねをするから"
-	cont "ちょっとこんらんするわ"
+	cont "ちょっとこんらんす"
+	cont "るわ"
 	done
 
 SaffronCityLass1Text_ReturnedMachinePart:
@@ -120,18 +121,22 @@ SaffronCityLass1Text_ReturnedMachinePart:
 	line "かなしそうなの。"
 
 	para "お気に入りのピッピ"
-	line "にんぎょうをなくしたの"
+	line "にんぎょうをなくし"
+	cont "たの"
 	done
 
 SaffronCityPokefanMText:
-	text "ジョウトからきたの？"
+	text "ジョウトからきたの"
+	line "？"
 
 	para "リニアがうごけば"
-	line "すぐにかえれるのにね。"
+	line "すぐにかえれるのに"
+	cont "ね。"
 	done
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "ジョウトからきたの？"
+	text "ジョウトからきたの"
+	line "？"
 
 	para "リニアにのれば"
 	line "すぐにかえれるね。"
@@ -139,19 +144,23 @@ SaffronCityPokefanMText_ReturnedMachinePart:
 
 SaffronCityCooltrainerMText:
 	text "勝負したくて"
-	line "ジムにいったのに……"
+	line "ジムにいったのに…"
+	cont "…"
 
 	para "となりのつかわれて"
 	line "いないふるいジムに"
-	cont "まちがえてはいったの。"
+	cont "まちがえてはいった"
+	cont "の。"
 
 	para "はずかしかったわ。"
 	done
 
 SaffronCityCooltrainerFText:
-	text "ここがポケモングッズで"
-	line "ゆうめいな"
-	cont "シルフカンパニーだ。"
+	text "ここがポケモングッ"
+	line "ズで"
+	cont "ゆうめいな"
+	cont "シルフカンパニーだ"
+	cont "。"
 
 	para "昔ロケットだんが"
 	line "のっとろうとした"
@@ -162,41 +171,51 @@ SaffronCityFisherText:
 	text "もぐ…もぐ…"
 
 	para "発電所でなにか"
-	line "たいへんなことがあった"
+	line "たいへんなことがあ"
+	cont "った"
 
 	para "もぐ…もぐ…"
 	done
 
 SaffronCityFisherText_ReturnedMachinePart:
-	text "らしいよ。もぐ…もぐ…"
+	text "らしいよ。もぐ…"
+	line "もぐ…"
 
 	para "もぐ…もぐ…"
 	line "発電所でまえに"
 
-	para "大事けんがあったんだ"
-	line "もぐ…もぐ…"
+	para "大事けんがあったん"
+	line "だ"
+	cont "もぐ…もぐ…"
 	done
 
 SaffronCityYoungster1Text:
-	text "ふあ、ごちそうさま！"
-	line "はじめてのろじうらは"
+	text "ふあ、ごちそうさま"
+	line "！"
+	cont "はじめてのろじうら"
+	cont "は"
 	done
 
 SaffronCityYoungster2Text:
-	text "なんだかどきどきするわ"
-	line "トキワシティに"
+	text "なんだかどきどきす"
+	line "るわ"
+	cont "トキワシティに"
 
-	para "トレーナーハウスがある"
-	line "かく力トレーナーが"
+	para "トレーナーハウスが"
+	line "ある"
+	cont "かく力トレーナーが"
 	done
 
 SaffronCityLass2Text:
-	text "あつまっているんだ。"
-	line "わたしたちのまちが"
+	text "あつまっているんだ"
+	line "。"
+	cont "わたしたちのまちが"
 
 	para "ラジオにでたんだ。"
-	line "ほめられるとうれしい"
-	cont "けどちょっとてれるね。"
+	line "ほめられるとうれし"
+	cont "い"
+	cont "けどちょっとてれる"
+	cont "ね。"
 	done
 
 SaffronCitySignText:
@@ -207,8 +226,9 @@ SaffronCitySignText:
 	done
 
 SaffronGymSignText:
-	text "ヤマブキ ポケモンジム"
-	line "リーダー ナツメ"
+	text "ヤマブキ"
+	line "ポケモンジム"
+	cont "リーダー ナツメ"
 
 	para "エスパーマスター！"
 	done
@@ -224,7 +244,8 @@ SilphCoSignText:
 	done
 
 MrPsychicsHouseSignText:
-	text "エスパーおやじのいえ"
+	text "エスパーおやじのい"
+	line "え"
 	done
 
 SaffronCityMagnetTrainStationSignText:

@@ -197,14 +197,17 @@ FakeDirectorTextBefore1:
 
 FakeDirectorTextBefore2:
 	text "とでも思ったか？"
-	para "ざんねん！にせものさ！"
-	para "乗っ取りの準備のため"
-	line "局長に化けていた"
+	para "ざんねん！"
+	line "にせものさ！"
+	para "乗っ取りの準備のた"
+	line "め"
+	cont "局長に化けていた"
 	cont "のさ。"
 	para "本物の局長がどこに"
 	line "いるか知りたいか？"
-	para "教えてやってもいいが"
-	line "おれに勝って体な！"
+	para "教えてやってもいい"
+	line "が"
+	cont "おれに勝って体な！"
 	done
 
 FakeDirectorWinText:
@@ -214,18 +217,23 @@ FakeDirectorWinText:
 
 FakeDirectorTextAfter:
 	text "本物の局長は"
-	line "地下倉庫にとじこめた"
+	line "地下倉庫にとじこめ"
+	cont "た"
 	para "地下通路の一番おく"
 	line "にあるぜ。"
-	para "そこまで行けるかな？"
-	line "ま、無理だろうがな。"
+	para "そこまで行けるかな"
+	line "？"
+	cont "ま、無理だろうがな"
+	cont "。"
 	done
 
 Executivef1SeenText:
 	text "チョウジのアジトで"
-	line "戦ったの覚えてるか？"
+	line "戦ったの覚えてるか"
+	cont "？"
 	para "あのときは負けたが"
-	line "今度は絶対に負けぬ！"
+	line "今度は絶対に負けぬ"
+	cont "！"
 	done
 
 Executivef1BeatenText:
@@ -236,8 +244,10 @@ Executivef1BeatenText:
 
 Executivef1AfterBattleText:
 	text "<PLAYER>だったな？"
-	para "お前みたいなガキには"
-	line "ロケット団の素晴らし"
+	para "お前みたいなガキに"
+	line "は"
+	cont "ロケット団の素晴ら"
+	cont "し"
 	cont "さは分かるまい。"
 	para "お前の実力は"
 	line "おしいものだな。"
@@ -246,18 +256,24 @@ Executivef1AfterBattleText:
 RadioTower5FRocketBossBeforeText:
 	text "ほう、ここまで"
 	line "たどり着いたか？"
-	para "たいしたトレーナーだ"
-	line "な。"
-	para "このラジオ局をうばい、"
-	line "全国に向けてわれわれの"
+	para "たいしたトレーナー"
+	line "だ"
+	cont "な。"
+	para "このラジオ局をうば"
+	line "い、"
+	cont "全国に向けてわれわ"
+	cont "れの"
 	cont "復活を宣言する。"
 	para "そうすれば修行中の"
 	line "サカキ様もきっと"
 	cont "おもどりになる。"
-	para "かつての栄光を再び！"
-	line "。"
-	para "だれにもわれわれの計画を"
-	line "じゃまさせはしない！"
+	para "かつての栄光を再び"
+	line "！"
+	cont "。"
+	para "だれにもわれわれの"
+	line "計画を"
+	cont "じゃまさせはしない"
+	cont "！"
 	done
 
 RadioTower5FRocketBossWinText:
@@ -272,8 +288,10 @@ RadioTower5FRocketBossAfterText:
 	para "しょせんわしには"
 	line "荷が重すぎたな。"
 	para "かつてサカキ様が"
-	line "されたように今日ここ"
-	cont "で解散を宣言しよう。"
+	line "されたように今日こ"
+	cont "こ"
+	cont "で解散を宣言しよう"
+	cont "。"
 	para "さらばだ。"
 	done
 
@@ -283,32 +301,43 @@ RadioTower5FDirectorThankYouText:
 	para "きみの勇気が全国の"
 	line "ポケモンを救った！"
 	para "つまらないものだが"
-	line "これを受け取ってくれ"
+	line "これを受け取ってく"
+	cont "れ"
 	cont "。"
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
 	text "昔このコガネにも"
-	line "古いとうがあったのだ。"
-	para "だがろうきゅう化して"
-	line "とりこわし、ラジオとうを"
+	line "古いとうがあったの"
+	cont "だ。"
+	para "だがろうきゅう化し"
+	line "て"
+	cont "とりこわし、"
+	cont "ラジオとうを"
 	cont "建てたのさ。"
-	para "工事のときに地下から"
-	line "あのすずが出土した。"
+	para "工事のときに地下か"
+	line "ら"
+	cont "あのすずが出土した"
+	cont "。"
 	para "昔のコガネには"
 	line "いろんなポケモンが"
 	cont "。"
 	para "いたそうだ……"
-	para "あのすずもエンジュの"
-	line "スズのとうと関係が……"
+	para "あのすずもエンジュ"
+	line "の"
+	cont "スズのとうと関係が"
+	cont "……"
 	para "あっ！"
 	para "そういえば……"
 	para "ロケット団の話を"
-	line "ぬすみぎきしたのだが。"
+	line "ぬすみぎきしたのだ"
+	cont "が。"
 	para "スズのとうで何か"
-	line "異変が起きてるらしい"
-	para "くわしくは分からぬが"
-	line "様子を見に行って"
+	line "異変が起きてるらし"
+	cont "い"
+	para "くわしくは分からぬ"
+	line "が"
+	cont "様子を見に行って"
 	cont "見るといい。"
 	para "では局長室へ"
 	line "もどるとしよう。"
@@ -322,13 +351,16 @@ RadioTower5FDirectorText:
 	para "この愛を伝えたくて"
 	line "ラジオとうを建てた"
 	cont "のさ。"
-	para "みんなに番組を好きに"
-	line "なってもらいたいね。"
+	para "みんなに番組を好き"
+	line "に"
+	cont "なってもらいたいね"
+	cont "。"
 	done
 
 BenText:
 	text "ベン「ぼくの音楽、"
-	line "聞いてくれてるかい？」"
+	line "聞いてくれてるかい"
+	cont "？」"
 	done
 
 RadioTower5FDirectorsOfficeSignText:

@@ -95,15 +95,19 @@ FarmhouseBookshelf:
 
 FarmerMText_SickCow:
 	text "うちのミルタンクが"
-	line "ミルクをださないんだ。"
+	line "ミルクをださないん"
+	cont "だ。"
 
 	para "ここのミルクは"
 	line "すごくゆうめいで"
-	cont "みんなほしがるのにな。"
+	cont "みんなほしがるのに"
+	cont "な。"
 
 	para "きのみをたくさん"
-	line "あげればまたいっぱいの"
-	cont "ミルクをだすはずさ。"
+	line "あげればまたいっぱ"
+	cont "いの"
+	cont "ミルクをだすはずさ"
+	cont "。"
 	done
 
 FarmerMText_BuyMilk:
@@ -111,10 +115,12 @@ FarmerMText_BuyMilk:
 	line "いっぽんどうだい？"
 
 	para "わしじまんの"
-	line "かんばんミルクだよ。"
+	line "かんばんミルクだよ"
+	cont "。"
 
-	para "ポケモンにのませれば"
-	line "体力が回復する！"
+	para "ポケモンにのませれ"
+	line "ば"
+	cont "体力が回復する！"
 
 	para "いっぽんたったの"
 	line "円{d:ROUTE39FARMHOUSE_MILK_PRICE}だよ。"
@@ -127,12 +133,14 @@ FarmerMText_GotMilk:
 
 FarmerMText_NoMoney:
 	text "悪いが"
-	line "おかねがたりないぞ！"
+	line "おかねがたりないぞ"
+	cont "！"
 	done
 
 FarmerMText_NoRoom:
 	text "持ち物が"
-	line "いっぱいみたいだね。"
+	line "いっぱいみたいだね"
+	cont "。"
 	done
 
 FarmerMText_NoSale:
@@ -147,17 +155,22 @@ FarmerMText_Milking:
 
 FarmerFText_InTrouble:
 	text "ここのミルクは"
-	line "カントーにもだしてる。"
+	line "カントーにもだして"
+	cont "る。"
 
-	para "ミルタンクがださないと"
-	line "こまってしまう"
+	para "ミルタンクがださな"
+	line "いと"
+	cont "こまってしまう"
 	cont "んだよなあ。"
 	done
 
 FarmerFText_HealedMiltank:
-	text "ミルタンクをなおして"
-	line "くれたな！またミルクが"
-	cont "とれるようになったよ。"
+	text "ミルタンクをなおし"
+	line "て"
+	cont "くれたな！"
+	cont "またミルクが"
+	cont "とれるようになった"
+	cont "よ。"
 
 	para "おれいにこれを"
 	line "うけとっておくれ。"
@@ -165,7 +178,8 @@ FarmerFText_HealedMiltank:
 
 Text_ReceivedTM13: ; unreferenced
 	text "<PLAYER>は"
-	line "わざマシン13をえた！"
+	line "わざマシン13をえた"
+	cont "！"
 	done
 
 FarmerFText_SnoreSpeech:

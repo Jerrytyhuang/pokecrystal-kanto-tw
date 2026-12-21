@@ -246,97 +246,125 @@ LakeOfRageLanceForcedToEvolveText:
 	text "この湖はギャラドス"
 	line "ばかりだ……"
 
-	para "コイキングがむりやり"
-	line "進化させられたのか……"
+	para "コイキングがむりや"
+	line "り"
+	cont "進化させられたのか"
+	cont "……"
 	done
 
 LakeOfRageLanceIntroText:
-	text "きみもうわさをきいて"
-	line "ここにきたのかい？"
+	text "きみもうわさをきい"
+	line "て"
+	cont "ここにきたのかい？"
 
 	para "きみは<PLAYER>か？"
-	line "オレはワタル。きみと"
-	cont "おなじトレーナーだ。"
+	line "オレはワタル。"
+	cont "きみと"
+	cont "おなじトレーナーだ"
+	cont "。"
 
-	para "へんなうわさをきいて"
-	line "しらべにきたんだ……"
+	para "へんなうわさをきい"
+	line "て"
+	cont "しらべにきたんだ…"
+	cont "…"
 
 	para "さっきのたたかい、"
-	line "みさせてもらったよ<PLAY_G>"
+	line "みさせてもらったよ"
+	cont "<PLAY_G>"
 
-	para "きみはかなりのうでの"
-	line "トレーナーだと"
+	para "きみはかなりのうで"
+	line "の"
+	cont "トレーナーだと"
 	cont "みうけた。"
 
-	para "よかったらちょうさを"
-	line "てつだってくれないか？"
+	para "よかったらちょうさ"
+	line "を"
+	cont "てつだってくれない"
+	cont "か？"
 	done
 
 LakeOfRageLanceRadioSignalText:
 	text "ワタル「よし、感謝"
 
-	para "どうやらコイキングが"
-	line "無理やり進化している。"
+	para "どうやらコイキング"
+	line "が"
+	cont "無理やり進化してい"
+	cont "る。"
 
-	para "チョウジタウンからの"
-	line "あやしい電波が原因だ。"
+	para "チョウジタウンから"
+	line "の"
+	cont "あやしい電波が原因"
+	cont "だ。"
 
 	para "チョウジで待つぞ。"
 	line "<PLAY_G>。"
 	done
 
 LakeOfRageLanceRefusedText:
-	text "そうか…きがかわったら"
-	line "またてつだってくれ。"
+	text "そうか…きがかわっ"
+	line "たら"
+	cont "またてつだってくれ"
+	cont "。"
 	cont "……"
 	done
 
 LakeOfRageLanceAskHelpText:
 	text "よお。"
-	line "ワタル「ん？てつだって"
+	line "ワタル「ん？"
+	cont "てつだって"
 	done
 
 LakeOfRageGyaradosCryText:
-	text "くれる気になったかい？"
+	text "くれる気になったか"
+	line "い？"
 	done
 
 LakeOfRageGotRedScaleText:
 	text "<PLAYER>は"
-	line "赤いウロコを手に入れた"
+	line "赤いウロコを手に入"
+	cont "れた"
 	done
 
 LakeOfRageGrampsText:
-	text "ギャラドスがおこってる！"
+	text "ギャラドスがおこっ"
+	line "てる！"
 
 	para "ふきつな前ぶれだ！"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
 	text "ふきつ名前ぶれだ！"
-	line "ははっ！コイキングが"
+	line "ははっ！コイキング"
+	cont "が"
 	done
 
 LakeOfRageSuperNerdText:
 	text "つれはじめたぞ！"
-	line "あばれたギャラドスが"
-	cont "つくったみずうみだと"
+	line "あばれたギャラドス"
+	cont "が"
+	cont "つくったみずうみだ"
+	cont "と"
 
 	para "きいたことがある。"
 	line "こんかいのことと"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "かんけいあるのかな？"
-	line "みまちがいか？"
+	text "かんけいあるのかな"
+	line "？"
+	cont "みまちがいか？"
 	cont "みずうみにあかい"
 
-	para "ギャラドスがいたぞ……"
-	line "ふつうギャラドスは"
+	para "ギャラドスがいたぞ"
+	line "……"
+	cont "ふつうギャラドスは"
 	done
 
 FisherAndreSeenText:
-	text "あおいんじゃないのか？"
-	line "つりたてのポケモンで"
+	text "あおいんじゃないの"
+	line "か？"
+	cont "つりたてのポケモン"
+	cont "で"
 	done
 
 FisherAndreBeatenText:
@@ -346,15 +374,18 @@ FisherAndreBeatenText:
 	done
 
 FisherAndreAfterBattleText:
-	text "にがてなんだよなあ……"
-	line "つりならまけないぜ。"
+	text "にがてなんだよなあ"
+	line "……"
+	cont "つりならまけないぜ"
+	cont "。"
 	cont "1日中ポケモンを"
 	done
 
 FisherRaymondSeenText:
 	text "つってるからな。"
 	line "なんどつっても"
-	cont "おなじポケモンばかり"
+	cont "おなじポケモンばか"
+	cont "り"
 	done
 
 FisherRaymondBeatenText:
@@ -362,26 +393,31 @@ FisherRaymondBeatenText:
 	done
 
 FisherRaymondAfterBattleText:
-	text "糸がからまっちまった！"
-	line "なんでいいポケモンが"
+	text "糸がからまっちまっ"
+	line "た！"
+	cont "なんでいいポケモン"
+	cont "が"
 	done
 
 CooltrainermAaronSeenText:
 	text "つれないんだ？"
-	line "トレーナーと目が合えば"
+	line "トレーナーと目が合"
+	cont "えば"
 	cont "勝負しなくては"
 
 	para "ならない。"
 	done
 
 CooltrainermAaronBeatenText:
-	text "それがうんめいなのだ！"
-	line "ふう……"
+	text "それがうんめいなの"
+	line "だ！"
+	cont "ふう……"
 	done
 
 CooltrainermAaronAfterBattleText:
 	text "いい勝負だった。"
-	line "ポケモンもトレーナーも"
+	line "ポケモンもトレーナ"
+	cont "ーも"
 	cont "たたかいをとおして"
 	done
 
@@ -392,7 +428,8 @@ CooltrainerfLoisSeenText:
 	para "いなくなってる？"
 
 	para "にげたのか？"
-	line "むだあしだったのか？"
+	line "むだあしだったのか"
+	cont "？"
 
 	para "そういえば、勝負"
 	line "しようぜ！"
@@ -404,7 +441,8 @@ CooltrainerfLoisBeatenText:
 
 CooltrainerfLoisAfterBattleText:
 	text "そういえば昔"
-	line "ピンクのバタフリーを"
+	line "ピンクのバタフリー"
+	cont "を"
 	cont "みたことがあるぞ。"
 	done
 
@@ -417,33 +455,41 @@ MeetWesleyText:
 
 WesleyGivesGiftText:
 	text "よろしくね。"
-	line "記念にこれをどうぞ！"
+	line "記念にこれをどうぞ"
+	cont "！"
 	done
 
 WesleyGaveGiftText:
 	text "ミズオ「くろおびは"
-	line "かくとうタイプのわざの"
-	cont "いりょくをあげるよ。"
+	line "かくとうタイプのわ"
+	cont "ざの"
+	cont "いりょくをあげるよ"
+	cont "。"
 	done
 
 WesleyWednesdayText:
-	text "ミズオ「ボクを見つけた"
-	line "なんて、もしかして"
+	text "ミズオ「ボクを見つ"
+	line "けた"
+	cont "なんて、もしかして"
 
 	para "ほかの今日だいにも"
 	line "あったのかな。"
 
-	para "それともぐうぜんかな？"
+	para "それともぐうぜんか"
+	line "な？"
 	done
 
 WesleyNotWednesdayText:
-	text "ミズオ「今日はすいよう"
-	line "じゃないから残念だ。"
+	text "ミズオ「今日はすい"
+	line "よう"
+	cont "じゃないから残念だ"
+	cont "。"
 	done
 
 LakeOfRageSignText:
 	text "いかりのみずうみ"
-	line "べつめいギャラドスこ。"
+	line "べつめいギャラドス"
+	cont "こ。"
 	done
 
 FishingGurusHouseSignText:

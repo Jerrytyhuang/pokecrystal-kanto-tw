@@ -22,7 +22,8 @@ BlackthornMartBlackBeltScript:
 
 BlackthornMartCooltrainerMText:
 	text "元気のかたまりは"
-	line "ショップにはないけど"
+	line "ショップにはないけ"
+	cont "ど"
 	cont "ひんしのポケモンを"
 	cont "ぜん回復するぞ。"
 
@@ -35,8 +36,9 @@ BlackthornMartBlackBeltText:
 	text "ゴールドスプレーは"
 	line "弱いポケモンが"
 
-	para "よってくるのをふせぐ"
-	line "一番ながく聞くぞ"
+	para "よってくるのをふせ"
+	line "ぐ"
+	cont "一番ながく聞くぞ"
 	done
 
 BlackthornMart_MapEvents:

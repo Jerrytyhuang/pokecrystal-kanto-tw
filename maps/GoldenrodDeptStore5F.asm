@@ -139,60 +139,77 @@ GoldenrodDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
-	text "こんにちは。あら、その"
-	line "ポケモン…"
+	text "こんにちは。あら、"
+	line "その"
+	cont "ポケモン…"
 	done
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
-	text "よく なついて ますね。"
+	text "よく なついて"
+	line "ますね。"
 	para "なかよしな 二人に"
-	line "ぴったりなわざマシンよ"
+	line "ぴったりなわざマシ"
+	cont "ンよ"
 	cont "！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
 	text "かわいい わね！"
 	para "いい わざマシンを"
-	line "おぼえさせてあげてね。"
+	line "おぼえさせてあげて"
+	cont "ね。"
 	done
 
 GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
-	text "ちょっと こわいかな…"
-	line "この わざマシンなんて"
+	text "ちょっと"
+	line "こわいかな…"
+	cont "この わざマシンな"
+	cont "んて"
 	cont "どう？"
 	done
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
 	text "きっと ぴったりな"
-	line "わざマシンがあるわよ。"
+	line "わざマシンがあるわ"
+	cont "よ。"
 	cont "。"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
-	text "不思議な おくりもの！"
+	text "不思議な"
+	line "おくりもの！"
 	para "ピッとする だけで"
-	line "プレゼントがもらえるよ"
+	line "プレゼントがもらえ"
+	cont "るよ"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
-	text "不思議なおくりもの は"
-	line "ゲームボーイカラーで"
+	text "不思議なおくりもの"
+	line "は"
+	cont "ゲームボーイカラー"
+	cont "で"
 	cont "つかえます。"
 	done
 
 GoldenrodDeptStore5FLassText:
 	text "にち曜日 に"
-	line "お姉さんがポケモンを"
+	line "お姉さんがポケモン"
+	cont "を"
 	cont "みに くるのよ。"
-	para "わざマシンもくれること"
-	line "が あるのよ！"
+	para "わざマシンもくれる"
+	line "こと"
+	cont "が あるのよ！"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "効果んしたポケモンの"
-	line "名前はかえられない。"
-	para "まえの トレーナーの"
-	line "おもいがこもってるの。"
+	text "効果んしたポケモン"
+	line "の"
+	cont "名前はかえられない"
+	cont "。"
+	para "まえの トレーナー"
+	line "の"
+	cont "おもいがこもってる"
+	cont "の。"
 	done
 
 GoldenrodDeptStore5FDirectoryText:

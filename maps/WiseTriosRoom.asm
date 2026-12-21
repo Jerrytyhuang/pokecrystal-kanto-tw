@@ -131,24 +131,31 @@ WiseTriosRoomSageAllowsPassageMovement:
 WiseTriosRoomSage1Text:
 	text "おどろきじゃ！"
 
-	para "スイクン、エンテイ、"
-	line "ライコウがめざめたか…"
+	para "スイクン、"
+	line "エンテイ、"
+	cont "ライコウがめざめた"
+	cont "か…"
 
 	para "伝説は本当か？"
 	done
 
 WiseTriosRoomSage2Text:
-	text "やけたとうでしゅぎょう"
-	line "しておるがあんなあなは"
+	text "やけたとうでしゅぎ"
+	line "ょう"
+	cont "しておるがあんなあ"
+	cont "なは"
 	cont "きいたことがない。"
 
 	para "だれかがわざと"
-	line "あけたにちがいない。"
+	line "あけたにちがいない"
+	cont "。"
 	done
 
 WiseTriosRoomSage3BlocksExitText:
-	text "エンジュジムのバッジを"
-	line "持つものはスズのとうに"
+	text "エンジュジムのバッ"
+	line "ジを"
+	cont "持つものはスズのと"
+	cont "うに"
 	cont "はいれる。"
 
 	para "だがスイクンたちが"
@@ -157,8 +164,9 @@ WiseTriosRoomSage3BlocksExitText:
 	done
 
 WiseTriosRoomSage3Text:
-	text "われら3にんのぼんずは"
-	line "伝説のポケモンの"
+	text "われら3にんのぼん"
+	line "ずは"
+	cont "伝説のポケモンの"
 	cont "まもりてじゃ。"
 	done
 
@@ -167,40 +175,48 @@ SageGakuSeenText:
 	line "ふれるトレーナーが"
 	cont "あらわれるとき"
 
-	para "スズのとうでポケモンが"
-	line "ためすという。"
+	para "スズのとうでポケモ"
+	line "ンが"
+	cont "ためすという。"
 
 	para "伝説が本当に！"
 
 	para "伝説のスイクンが"
 	line "あらわれたのじゃ！"
 
-	para "おまえにしかくがあるか"
-	line "われらがためす！"
+	para "おまえにしかくがあ"
+	line "るか"
+	cont "われらがためす！"
 	done
 
 SageGakuBeatenText:
-	text "おもったより強いか？"
-	line "そうかもしれぬ……"
+	text "おもったより強いか"
+	line "？"
+	cont "そうかもしれぬ……"
 	done
 
 SageGakuAfterBattleText:
-	text "ねむっている3びきを"
-	line "みたというのは"
+	text "ねむっている3びき"
+	line "を"
+	cont "みたというのは"
 	cont "おまえのことか？"
 
 	para "しんじられぬ！"
 
-	para "ねむっているすがたは"
-	line "みえないはずなのじゃ…"
+	para "ねむっているすがた"
+	line "は"
+	cont "みえないはずなのじ"
+	cont "ゃ…"
 	done
 
 SageMasaSeenText:
-	text "しんじつをたくしても"
-	line "よいものか？"
+	text "しんじつをたくして"
+	line "も"
+	cont "よいものか？"
 
 	para "おまえのしかくを"
-	line "たしかめねばならぬ。"
+	line "たしかめねばならぬ"
+	cont "。"
 	done
 
 SageMasaBeatenText:
@@ -212,18 +228,23 @@ SageMasaAfterBattleText:
 	text "昔ここには9かいの"
 	line "とうが2つあった。"
 
-	para "ポケモンをめざめさせる"
-	line "かねのとうと"
+	para "ポケモンをめざめさ"
+	line "せる"
+	cont "かねのとうと"
 
-	para "ポケモンをやすませる"
-	line "スズのとうじゃ。"
+	para "ポケモンをやすませ"
+	line "る"
+	cont "スズのとうじゃ。"
 
 	para "うえからのながめは"
-	line "それはみごとだったろう"
+	line "それはみごとだった"
+	cont "ろう"
 
-	para "かねのとうのてっぺん"
-	line "にはぎんいろの"
-	cont "おおきなポケモンがいた"
+	para "かねのとうのてっぺ"
+	line "ん"
+	cont "にはぎんいろの"
+	cont "おおきなポケモンが"
+	cont "いた"
 
 	para "しかし……"
 
@@ -231,11 +252,14 @@ SageMasaAfterBattleText:
 	line "ひとつのとうに"
 	cont "かみなりがおちた。"
 
-	para "ほのおは3にちのあいだ"
-	line "もえつづけた。"
+	para "ほのおは3にちのあ"
+	line "いだ"
+	cont "もえつづけた。"
 
-	para "とつぜんのおおあめで"
-	line "ようやくひがきえた。"
+	para "とつぜんのおおあめ"
+	line "で"
+	cont "ようやくひがきえた"
+	cont "。"
 
 	para "それがやけたとうの"
 	line "はじまりじゃ。"
@@ -253,7 +277,8 @@ SageKojiBeatenText:
 
 SageKojiAfterBattleQuestionText:
 	text "おまえが……伝説の"
-	line "まつトレーナーなのか？"
+	line "まつトレーナーなの"
+	cont "か？"
 	done
 
 SageKojiAfterBattleSpeechText:
@@ -268,17 +293,20 @@ SageKojiAfterBattleSpeechText:
 	cont "とおすのじゃ。"
 
 	para "すすむがよい。"
-	line "スズのとうへはいれ。"
+	line "スズのとうへはいれ"
+	cont "。"
 
 	para "スイクンがそこで"
-	line "おまえをためすだろう。"
+	line "おまえをためすだろ"
+	cont "う。"
 	done
 
 SageKojiAfterBattleFinalText:
 	text "すすむがよい。"
 
 	para "スイクンがそこで"
-	line "おまえをためすだろう。"
+	line "おまえをためすだろ"
+	cont "う。"
 	done
 
 WiseTriosRoom_MapEvents:

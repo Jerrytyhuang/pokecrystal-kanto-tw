@@ -248,14 +248,16 @@ SSAquaCaptainExhaustingText:
 
 SSAquaCaptainHowDoYouLikeText:
 	text "アクアごうの"
-	line "のりごこちはどうだい？"
+	line "のりごこちはどうだ"
+	cont "い？"
 
 	para "なみのうえをすべる"
 	line "ようだろう！"
 	done
 
 SSAquaCantFindGranddaughterText:
-	text "ああ、こんにちは……"
+	text "ああ、こんにちは…"
+	line "…"
 
 	para "まだまごむすめが"
 	line "みつからないんだ。"
@@ -265,21 +267,24 @@ SSAquaCantFindGranddaughterText:
 
 	para "元気なこだし"
 	line "だれかにめいわく"
-	cont "かけていないか心配で"
+	cont "かけていないか心配"
+	cont "で"
 	cont "……"
 	done
 
 SSAquaEntertainedGranddaughterText:
 	text "<PLAY_G>だね？"
 	line "まごのあそび相手を"
-	cont "してくれたそうだね。"
+	cont "してくれたそうだね"
+	cont "。"
 
 	para "ありがとう！"
 	done
 
 SSAquaGrandpaHaveThisText:
 	text "そうだ！おれいに"
-	line "これをうけとってくれ！"
+	line "これをうけとってく"
+	cont "れ！"
 	done
 
 SSAquaGrandpaTravellingText:
@@ -288,37 +293,45 @@ SSAquaGrandpaTravellingText:
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "せんちょう、遊んで！"
-	line "ねえ、いいでしょ？"
+	text "せんちょう、"
+	line "遊んで！"
+	cont "ねえ、いいでしょ？"
 
 	para "つまんないよ！"
 	line "もっとあそびたい！"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "やあ！遊んでくれる？"
+	text "やあ！遊んでくれる"
 	line "？"
+	cont "？"
 
 	para "……えっ！"
 
 	para "じいちゃんが心配？"
 
-	para "はやくもどらなきゃ！"
-
-	para "おじいちゃんのとこへ！"
+	para "はやくもどらなきゃ"
 	line "！"
+
+	para "おじいちゃんのとこ"
+	line "へ！"
+	cont "！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
-	text "おじいちゃん、ここよ！"
-	line "せんちょうとお兄ちゃん"
+	text "おじいちゃん、"
+	line "ここよ！"
+	cont "せんちょうとお兄ち"
+	cont "ゃん"
 	cont "と遊んでいた"
 	cont "の！"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
-	text "おじいちゃん、ここよ！"
-	line "せんちょうとお姉ちゃん"
+	text "おじいちゃん、"
+	line "ここよ！"
+	cont "せんちょうとお姉ち"
+	cont "ゃん"
 	cont "と遊んでいた"
 	cont "の！"
 	done
@@ -356,12 +369,14 @@ TwinsMegandpeg1BeatenText:
 
 TwinsMegandpeg1AfterBattleText:
 	text "女の子にあかちゃん"
-	line "なんてしつれいだぞ！"
+	line "なんてしつれいだぞ"
+	cont "！"
 	done
 
 TwinsMegandpeg2SeenText:
-	text "あかちゃんじゃないわ！"
-	line "！"
+	text "あかちゃんじゃない"
+	line "わ！"
+	cont "！"
 
 	para "レディにたいして"
 	line "しつれいよ！"
@@ -377,12 +392,14 @@ TwinsMegandpeg2AfterBattleText:
 	done
 
 PsychicRodneySeenText:
-	text "しっ！ラジオでんぱを"
-	line "頭がうけとってる！"
+	text "しっ！ラジオでんぱ"
+	line "を"
+	cont "頭がうけとってる！"
 	done
 
 PsychicRodneyBeatenText:
-	text "……きこえてきたぞ！"
+	text "……きこえてきたぞ"
+	line "！"
 	done
 
 PsychicRodneyAfterBattleText:
@@ -393,12 +410,14 @@ PsychicRodneyAfterBattleText:
 
 PokefanmJeremySeenText:
 	text "どう？わたしの"
-	line "ポケモンきれいよね？"
+	line "ポケモンきれいよね"
+	cont "？"
 	done
 
 PokefanmJeremyBeatenText:
 	text "ああっ！うつくしい"
-	line "わたしのポケモンが！"
+	line "わたしのポケモンが"
+	cont "！"
 	done
 
 PokefanmJeremyAfterBattleText:
@@ -413,14 +432,16 @@ PokefanfGeorgiaSeenText:
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "あれ、なんだったっけ？"
-	line "わすれちゃったわ。"
+	text "あれ、なんだったっ"
+	line "け？"
+	cont "わすれちゃったわ。"
 	done
 
 PokefanfGeorgiaAfterBattleText:
 	text "そうだ！そだてやに"
 	line "あずけたポケモンを"
-	cont "むかえにいかなきゃ！"
+	cont "むかえにいかなきゃ"
+	cont "！"
 	done
 
 SupernerdShawnSeenText:
@@ -429,19 +450,22 @@ SupernerdShawnSeenText:
 	done
 
 SupernerdShawnBeatenText:
-	text "まって！やめてくれ！"
-	line "たのむよ！"
+	text "まって！やめてくれ"
+	line "！"
+	cont "たのむよ！"
 	done
 
 SupernerdShawnAfterBattleText:
 	text "場所にあわせて"
 	line "てきとうなボールを"
-	cont "つかいわけるといいよ。"
+	cont "つかいわけるといい"
+	cont "よ。"
 	done
 
 SSAquaHasArrivedVermilionText:
 	text "アクアごうは"
-	line "クチバシティについた！"
+	line "クチバシティについ"
+	cont "た！"
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

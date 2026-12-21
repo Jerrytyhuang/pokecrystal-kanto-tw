@@ -115,15 +115,18 @@ ViridianCityMartSign:
 
 ViridianCityCoffeeGrampsQuestionText:
 	text "やあ若いの！"
-	line "コーヒーを2ばい飲んで"
+	line "コーヒーを2ばい飲"
+	cont "んで"
 
 	para "目がさえてるぞ！"
 
 	para "話し相手が欲しい"
-	line "お前でがまんしよう！"
+	line "お前でがまんしよう"
+	cont "！"
 
 	para "こう見えてわしは"
-	line "昔ポケモンつかまえの"
+	line "昔ポケモンつかまえ"
+	cont "の"
 	cont "名人だったのだ。"
 
 	para "信じるかね？"
@@ -145,12 +148,14 @@ ViridianCityCoffeeGrampsDoubtedText:
 
 ViridianCityGrampsNearGymText:
 	text "このジムは最近"
-	line "リーダーが決まった。"
+	line "リーダーが決まった"
+	cont "。"
 
 	para "マサラの若者が"
 	line "リーダーになったが"
 
-	para "よく留守にしてるよ。"
+	para "よく留守にしてるよ"
+	line "。"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
@@ -167,7 +172,8 @@ ViridianCityDreamEaterFisherText:
 	line "ねてたみたいだ。"
 
 	para "…スリープにゆめを"
-	line "食われるゆめを見た。"
+	line "食われるゆめを見た"
+	cont "。"
 	cont "みょうだなあ。"
 
 	para "おや？"
@@ -189,7 +195,8 @@ ViridianCityDreamEaterFisherGotDreamEaterText:
 
 ViridianCityYoungsterText:
 	text "トキワの森には"
-	line "いろいろ落ちてるらしい。"
+	line "いろいろ落ちてるら"
+	cont "しい。"
 	done
 
 ViridianCitySignText:

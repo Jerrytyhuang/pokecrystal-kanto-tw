@@ -45,13 +45,16 @@ Route10Pokecenter1FGymGuideText:
 	text "発電所の所長が"
 	line "強い人を探してる。"
 
-	para "何かぬすまれたみたいで"
-	line "取り返したいらしい。"
+	para "何かぬすまれたみた"
+	line "いで"
+	cont "取り返したいらしい"
+	cont "。"
 	done
 
 Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
-	text "ロケット団がジョウト"
-	line "で復活したがすぐ"
+	text "ロケット団がジョウ"
+	line "ト"
+	cont "で復活したがすぐ"
 	cont "解散したらしい。"
 
 	para "知らなかったよ。"
@@ -59,9 +62,11 @@ Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
 
 Route10Pokecenter1FCooltrainerFText:
 	text "外に出ると大きな"
-	line "建物の屋根が見える。"
+	line "建物の屋根が見える"
+	cont "。"
 
-	para "そこが無人発電所だ。"
+	para "そこが無人発電所だ"
+	line "。"
 	done
 
 Route10Pokecenter1F_MapEvents:

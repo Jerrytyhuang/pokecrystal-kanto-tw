@@ -25,7 +25,8 @@ CeladonMansion2FComputerText:
 	line "ぜひ来てほしい。"
 
 	para "すっかり様子が"
-	line "変わっておどろくぞ。"
+	line "変わっておどろくぞ"
+	cont "。"
 
 	para "ジョウトにはいない"
 	line "ポケモンにも"
@@ -37,8 +38,9 @@ CeladonMansion2FComputerText:
 	done
 
 CeladonMansion2FMeetingRoomSignText:
-	text "ゲーム エフアールイーエーケー"
-	line "会議室"
+	text "ゲーム エフアール"
+	line "イーエーケー"
+	cont "会議室"
 	done
 
 CeladonMansion2F_MapEvents:

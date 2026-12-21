@@ -428,38 +428,50 @@ UsedSquirtbottleText:
 SudowoodoAttackedText:
 	text "つかった。"
 	line "へんな木は"
-	para "じょうろをいやがった！"
-	line "へんな木が"
+	para "じょうろをいやがっ"
+	line "た！"
+	cont "へんな木が"
 	done
 
 FloriaText1:
-	text "おそいかかってきた！"
+	text "おそいかかってきた"
+	line "！"
 	para "はなやのミキよ！"
 	para "きいて、きいて！"
 	line "うごく木にみずを"
-	cont "かけたら、とびはねたの"
-	para "きっとポケモンだわ。"
-	line "みずをかけたら"
-	para "おどろいてしょうたいを"
-	line "あらわすわよ！"
-	cont "そうだ！おねえちゃんに"
-	para "じょうろをかりてくるわ"
-	line "あの木のこと"
+	cont "かけたら、"
+	cont "とびはねたの"
+	para "きっとポケモンだわ"
+	line "。"
+	cont "みずをかけたら"
+	para "おどろいてしょうた"
+	line "いを"
+	cont "あらわすわよ！"
+	cont "そうだ！おねえちゃ"
+	cont "んに"
+	para "じょうろをかりてく"
+	line "るわ"
+	cont "あの木のこと"
 	done
 
 FloriaText2:
-	text "おねえちゃんにはなした"
-	line "らあぶないっていうの。"
+	text "おねえちゃんにはな"
+	line "した"
+	cont "らあぶないっていう"
+	cont "の。"
 	cont "アカネにかてば"
-	para "じょうろをかしてくれる"
-	line "かしら……"
+	para "じょうろをかしてく"
+	line "れる"
+	cont "かしら……"
 	cont "うひょー！"
 	done
 
 RockSmashGuyText1:
-	text "オレのせいけんづきで"
+	text "オレのせいけんづき"
+	line "で"
 	para "あの木をへしおって"
-	line "やろうとおもったんだ。"
+	line "やろうとおもったん"
+	cont "だ。"
 	cont "でもダメだった！"
 	para "オレって弱いなあ！"
 	line "あのじゃまな木を"
@@ -468,8 +480,9 @@ RockSmashGuyText1:
 RockSmashGuyText2:
 	text "かたづけたのか？"
 	line "すごいな！"
-	para "これ、きみにやるよ。"
-	line "これ、やるよ。"
+	para "これ、きみにやるよ"
+	line "。"
+	cont "これ、やるよ。"
 	done
 
 Text_ReceivedTM08: ; unreferenced
@@ -478,38 +491,47 @@ Text_ReceivedTM08: ; unreferenced
 	done
 
 RockSmashGuyText3:
-	text "それはいわくだきだ。"
+	text "それはいわくだきだ"
+	line "。"
 	para "よくねらえば"
 	line "いちげきでいわを"
-	cont "くだくことができる。"
-	para "いわがじゃましていたら"
-	line "どんどんくだいて"
+	cont "くだくことができる"
+	cont "。"
+	para "いわがじゃましてい"
+	line "たら"
+	cont "どんどんくだいて"
 	cont "すすむといいぞ！"
 	done
 
 UnusedOddTreeText: ; unreferenced
-	text "へんなくさがじゃまして"
-	line "コガネシティに"
+	text "へんなくさがじゃま"
+	line "して"
+	cont "コガネシティに"
 	cont "いけないのよね。"
 	para "あたらしくできた"
 	line "おおきなセンターを"
-	cont "みにいきたかったのに…"
+	cont "みにいきたかったの"
+	cont "に…"
 	done
 
 Route36LassText:
-	text "へんなくさがじゃまして"
-	line "コガネシティに"
+	text "へんなくさがじゃま"
+	line "して"
+	cont "コガネシティに"
 	cont "いけないんだよね。"
 	para "かいものに"
-	line "いけないじゃないか。"
-	para "なんとかならないかな。"
+	line "いけないじゃないか"
+	cont "。"
+	para "なんとかならないか"
+	line "な。"
 	done
 
 Route36LassText_ClearedSudowoodo:
 	text "あのへんな木が"
 	line "きえちゃったよ。"
 	para "えっ！あの木は"
-	line "ポケモンだったのかい？"
+	line "ポケモンだったのか"
+	cont "い？"
 	done
 
 PsychicMarkSeenText:
@@ -542,25 +564,31 @@ SchoolboyAlanBooksText:
 	line "毎日5時間も"
 	cont "勉強してるのに。"
 	para "勉強はほんを"
-	line "よむだけじゃないんだな"
+	line "よむだけじゃないん"
+	cont "だな"
 	done
 
 MeetArthurText:
-	text "モクオ「きみはだれ？"
+	text "モクオ「きみはだれ"
+	line "？"
 	para "ボクはもく曜日の"
 	line "モクオだよ。"
 	done
 
 ArthurGivesGiftText:
-	text "はい、これあげるよ。"
+	text "はい、これあげるよ"
+	line "。"
 	done
 
 ArthurGaveGiftText:
-	text "モクオ「いわタイプの"
-	line "わざを使うポケモンに"
+	text "モクオ「いわタイプ"
+	line "の"
+	cont "わざを使うポケモン"
+	cont "に"
 	cont "もたせてごらん。"
-	para "いわタイプのこうげきが"
-	line "つよくなるよ。"
+	para "いわタイプのこうげ"
+	line "きが"
+	cont "つよくなるよ。"
 	done
 
 ArthurThursdayText:
@@ -599,8 +627,9 @@ Route36TrainerTips1Text:
 
 Route36TrainerTips2Text:
 	text "おとくなけいじばん"
-	para "あなをほるをつかえば"
-	line "いつでもいりぐちに"
+	para "あなをほるをつかえ"
+	line "ば"
+	cont "いつでもいりぐちに"
 	cont "もどれる。"
 	para "どうくつなどの"
 	line "探検にべんりだ。"

@@ -236,7 +236,8 @@ FisherTullyBeatenText:
 
 FisherTullyAfterBattleText:
 	text "自分でつった"
-	line "ポケモンで王者になる"
+	line "ポケモンで王者にな"
+	cont "る"
 
 	para "それがつりの"
 	line "だいご味だぜ！"
@@ -274,8 +275,9 @@ PokemaniacShaneAfterBattleText:
 	text "ポケモンずかんを"
 	line "集めているのかい？"
 
-	para "すごいな、めずらしい"
-	line "ポケモンにも"
+	para "すごいな、"
+	line "めずらしい"
+	cont "ポケモンにも"
 	cont "会ったんだろうな！"
 
 	para "見せてくれよ。"
@@ -291,13 +293,15 @@ Route42Sign1Text:
 MtMortarSign1Text:
 	text "スリバチやま"
 
-	para "中にたきのどうくつあり"
+	para "中にたきのどうくつ"
+	line "あり"
 	done
 
 MtMortarSign2Text:
 	text "スリバチやま"
 
-	para "中にたきのどうくつあり"
+	para "中にたきのどうくつ"
+	line "あり"
 	done
 
 Route42Sign2Text:

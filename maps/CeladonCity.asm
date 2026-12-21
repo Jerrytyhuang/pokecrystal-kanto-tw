@@ -77,14 +77,16 @@ CeladonCityHiddenPpUp:
 
 CeladonCityFisherText:
 	text "このニョロボンは"
-	line "あたしのあいぼうよ。"
+	line "あたしのあいぼうよ"
+	cont "。"
 
 	para "カエルのポケモンに"
 	line "進化するのかな？"
 	done
 
 CeladonCityPoliwrathText:
-	text "ニョロボン:グワッ！"
+	text "ニョロボン:グワッ"
+	line "！"
 	done
 
 CeladonCityTeacher1Text:
@@ -93,10 +95,12 @@ if DEF(_CRYSTAL_AU)
 	line "まけちゃったわ。"
 	done
 else
-	text "またまけちゃった……"
+	text "またまけちゃった…"
+	line "…"
 
-	para "いまどきはあたしたち"
-	line "女の子もスロットを"
+	para "いまどきはあたした"
+	line "ち"
+	cont "女の子もスロットを"
 
 	para "たのしむのよ。"
 	done
@@ -108,10 +112,12 @@ CeladonCityGramps1Text:
 
 	para "いえのまえのいけも"
 	line "いまはベトベターが"
-	cont "いっぱいすんでるの。"
+	cont "いっぱいすんでるの"
+	cont "。"
 
-	para "どこからきたのかしら？"
-	line "問題だわ……"
+	para "どこからきたのかし"
+	line "ら？"
+	cont "問題だわ……"
 	done
 
 CeladonCityGramps2Text:
@@ -121,25 +127,31 @@ CeladonCityGramps2Text:
 	done
 
 CeladonCityYoungster1Text:
-	text "秘密をおしえようか？"
+	text "秘密をおしえようか"
+	line "？"
 
-	para "タマムシマンションには"
-	line "うらぐちがあるのよ。"
+	para "タマムシマンション"
+	line "には"
+	cont "うらぐちがあるのよ"
+	cont "。"
 	done
 
 CeladonCityYoungster2Text:
 	text "レストランで"
 	line "おおぐいたいかいを"
 
-	para "やってるの。みている"
-	line "だけでおなかが"
-	cont "いっぱいになるわ……"
+	para "やってるの。"
+	line "みている"
+	cont "だけでおなかが"
+	cont "いっぱいになるわ…"
+	cont "…"
 	done
 
 CeladonCityTeacher2Text:
 	text "タマムシデパートは"
 	line "一番おおきくて"
-	cont "しなぞろえもさいこう。"
+	cont "しなぞろえもさいこ"
+	cont "う。"
 
 	para "ここにないものは"
 	line "どこにもないわよ。"
@@ -149,21 +161,26 @@ CeladonCityTeacher2Text:
 	done
 
 CeladonCityLassText_Mobile: ; unreferenced
-	text "たかいビルにかこまれる"
-	line "かんじがすきなんだ！"
+	text "たかいビルにかこま"
+	line "れる"
+	cont "かんじがすきなんだ"
+	cont "！"
 
 	para "コガネのセンターが"
-	line "すごくおおきくなった"
+	line "すごくおおきくなっ"
+	cont "た"
 	cont "って本当？"
 
 	para "すごいなあ！"
 	line "カントーにもそんな"
-	cont "のができるといいな……"
+	cont "のができるといいな"
+	cont "……"
 	done
 
 CeladonCityLassText:
 	text "地面をみて歩くと"
-	line "めがまわっちゃうよ。"
+	line "めがまわっちゃうよ"
+	cont "。"
 	done
 
 CeladonCitySignText:
@@ -181,8 +198,9 @@ CeladonGymSignText:
 	done
 
 CeladonCityDeptStoreSignText:
-	text "なにかさがしものなら"
-	line "タマムシデパートへ"
+	text "なにかさがしものな"
+	line "ら"
+	cont "タマムシデパートへ"
 	cont "どうぞ！"
 	done
 

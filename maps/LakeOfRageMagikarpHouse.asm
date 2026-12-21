@@ -92,22 +92,26 @@ MagikarpHouseBookshelf:
 MagikarpLengthRaterText_LakeOfRageHistory:
 	text "いかりの湖は暴れた"
 	line "ギャラドスが作った"
-	cont "クレーターだったんだ"
+	cont "クレーターだったん"
+	cont "だ"
 
 	para "そこに雨水がたまり"
-	line "この湖になったという"
+	line "この湖になったとい"
+	cont "う"
 	cont "話だよ。"
 
 	para "おじいさんのさらに"
 	line "おじいさんから"
 	cont "伝わっている話さ。"
 
-	para "昔は元気なコイキング"
-	line "がよくつれたのに"
+	para "昔は元気なコイキン"
+	line "グ"
+	cont "がよくつれたのに"
 	cont "なあ……"
 
 	para "今どうなってるのか"
-	line "さっぱり分からないよ"
+	line "さっぱり分からない"
+	cont "よ"
 	done
 
 MagikarpLengthRaterText_MenInBlack:
@@ -123,12 +127,15 @@ MagikarpLengthRaterText_WorldsLargestMagikarp:
 	para "コイキングたちも"
 	line "もどってきたしね。"
 
-	para "世界一のコイキングを"
-	line "見る夢がかなうかも"
+	para "世界一のコイキング"
+	line "を"
+	cont "見る夢がかなうかも"
 	cont "しれないな！"
 
-	para "つりざおを持ってる？"
-	line "ぜひ手伝ってくれよ。"
+	para "つりざおを持ってる"
+	line "？"
+	cont "ぜひ手伝ってくれよ"
+	cont "。"
 	done
 
 MagikarpLengthRaterText_YouHaveAMagikarp:
@@ -148,7 +155,8 @@ MagikarpLengthRaterText_Memento:
 	done
 
 MagikarpLengthRaterText_Bonus:
-	text "記録が何より大切さ。"
+	text "記録が何より大切さ"
+	line "。"
 
 	para "これはおまけの"
 	line "ごほうびだよ！"
@@ -158,14 +166,17 @@ MagikarpLengthRaterText_TooShort:
 	text "うわっ！すごい"
 	line "コイキングだ！"
 
-	para "……と言いたいところ"
-	line "だが、もっと大きい"
-	cont "のを見たことがあるよ"
+	para "……と言いたいとこ"
+	line "ろ"
+	cont "だが、もっと大きい"
+	cont "のを見たことがある"
+	cont "よ"
 	done
 
 MagikarpLengthRaterText_NotMagikarp:
 	text "なんだ？そいつは"
-	line "コイキングじゃないぞ"
+	line "コイキングじゃない"
+	cont "ぞ"
 	done
 
 MagikarpLengthRaterText_Refused:

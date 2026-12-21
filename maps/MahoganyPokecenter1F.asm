@@ -23,19 +23,23 @@ MahoganyPokecenter1FCooltrainerFScript:
 
 MahoganyPokecenter1FPokefanMText:
 	text "どうしたんだ？"
-	line "ロケット団がまたか？"
+	line "ロケット団がまたか"
+	cont "？"
 
 	para "いかりのみずうみで"
-	line "くろいふくのおとこを"
-	cont "なんにんもみたぞ……"
+	line "くろいふくのおとこ"
+	cont "を"
+	cont "なんにんもみたぞ…"
+	cont "…"
 	done
 
 MahoganyPokecenter1FYoungsterText:
 	text "ぼくはポケモンを"
 	line "はやめに進化"
 
-	para "させないようにしてる"
-	line "覚えたいワザを"
+	para "させないようにして"
+	line "る"
+	cont "覚えたいワザを"
 	cont "おぼえてからさ。"
 	done
 

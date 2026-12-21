@@ -117,7 +117,8 @@ NationalParkBugContestHiddenFullHeal:
 
 BugCatchingContestant1AText:
 	text "タケオ「優勝は"
-	line "ぼくのもの！じゃますな"
+	line "ぼくのもの！"
+	cont "じゃますな"
 	done
 
 BugCatchingContestant2AText:
@@ -136,47 +137,59 @@ BugCatchingContestant4AText:
 	text "ウィル「かちまけは"
 	line "きに しないんだ。"
 
-	para "めずらしい ポケモンを"
-	line "探してる だけさ。"
+	para "めずらしい"
+	line "ポケモンを"
+	cont "探してる だけさ。"
 	done
 
 BugCatchingContestant5AText:
 	text "ベニー「シーッ！"
-	line "ストライクがにげるぞ。"
+	line "ストライクがにげる"
+	cont "ぞ。"
 
 	para "あとで はなそう。"
 	done
 
 BugCatchingContestant6AText:
-	text "バリー「体力けずってから"
-	line "ボールを なげるのが"
+	text "バリー「体力けずっ"
+	line "てから"
+	cont "ボールを"
+	cont "なげるのが"
 	cont "コツ だぞ。"
 	done
 
 BugCatchingContestant7AText:
-	text "シンディ「むしポケモン"
-	line "だいすき なの。"
+	text "シンディ「むしポケ"
+	line "モン"
+	cont "だいすき なの。"
 
-	para "きみも すきだよね。"
+	para "きみも すきだよね"
+	line "。"
 	done
 
 BugCatchingContestant8AText:
-	text "ジョシュ「あかちゃんの"
-	line "ころから むしポケモン"
+	text "ジョシュ「あかちゃ"
+	line "んの"
+	cont "ころから"
+	cont "むしポケモン"
 	cont "あつめて るんだ。"
 
-	para "ぜったい まけないぞ！"
+	para "ぜったい"
+	line "まけないぞ！"
 	done
 
 BugCatchingContestant9AText:
-	text "サム「しゃべってるなら"
-	line "はやく むしポケモンを"
+	text "サム「しゃべってる"
+	line "なら"
+	cont "はやく むしポケモ"
+	cont "ンを"
 	cont "さがそう よ。"
 	done
 
 BugCatchingContestant10AText:
-	text "チップ「むしポケモンの"
-	line "研究 したんだ。"
+	text "チップ「むしポケモ"
+	line "ンの"
+	cont "研究 したんだ。"
 
 	para "ぜったい 勝つぞ。"
 	done
@@ -187,19 +200,24 @@ NationalParkBugContestRelaxationSquareText:
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "なにが かいてある？"
+	text "なにが かいてある"
+	line "？"
 
 	para "勝負は 草むらで"
-	line "おこなって ください。"
+	line "おこなって"
+	cont "ください。"
 
-	para "自然こうえん 事務所"
+	para "自然こうえん"
+	line "事務所"
 	done
 
 NationalParkBugContestTrainerTipsText:
-	text "トレーナー 豆知識！"
+	text "トレーナー"
+	line "豆知識！"
 
 	para "メールを ひらいて"
-	line "スタートで いんさつ！"
+	line "スタートで"
+	cont "いんさつ！"
 	done
 
 NationalParkBugContest_MapEvents:

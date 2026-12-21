@@ -481,17 +481,20 @@ Route36NationalParkGateOfficer1AskToParticipateText:
 	cont "かいさい日です。"
 
 	para "ルールは簡単。"
-	line "ポケモンを1ひき連れて"
+	line "ポケモンを1ひき連"
+	cont "れて"
 
-	para "むしポケモンをつかまえ"
-	line "点数を競います。"
+	para "むしポケモンをつか"
+	line "まえ"
+	cont "点数を競います。"
 
 	para "参加しますか？"
 	done
 
 Route36NationalParkGateOfficer1GiveParkBallsText:
 	text "大会専用の"
-	line "パークボールをどうぞ"
+	line "パークボールをどう"
+	cont "ぞ"
 	done
 
 Route36NationalParkGatePlayerReceivedParkBallsText:
@@ -500,31 +503,40 @@ Route36NationalParkGatePlayerReceivedParkBallsText:
 	done
 
 Route36NationalParkGateOfficer1ExplainsRulesText:
-	text "一番強いむしポケモン"
-	line "をつかまえたら優勝です"
+	text "一番強いむしポケモ"
+	line "ン"
+	cont "をつかまえたら優勝"
+	cont "です"
 
 	para "制限時間は"
 	line "{d:BUG_CONTEST_MINUTES}ぷんです。"
 
-	para "ボールがなくなっても"
-	line "しゅうりょうとなります。"
+	para "ボールがなくなって"
+	line "も"
+	cont "しゅうりょうとなり"
+	cont "ます。"
 
 	para "最後につかまえた"
-	line "ポケモンはもらえます"
+	line "ポケモンはもらえま"
+	cont "す"
 
-	para "最強のむしポケモンを"
-	line "つかまえてくださいね！"
+	para "最強のむしポケモン"
+	line "を"
+	cont "つかまえてください"
+	cont "ね！"
 	done
 
 Route36NationalParkGateOfficer1AskToUseFirstMonText:
 	text "おっと……"
-	line "2ひき以上のポケモンを"
+	line "2ひき以上のポケモ"
+	cont "ンを"
 	cont "お持ちですね。"
 
 	para "先頭の"
 	line "@"
 	text_ram wStringBuffer3
-	text "だけで参加となります"
+	text "だけで参加となりま"
+	line "す"
 
 	para "よろしいですか？"
 	done
@@ -544,7 +556,8 @@ Route36NationalParkGatePlayersMonLeftWithHelperText:
 Route36NationalParkGateOfficer1ChooseMonAndComeBackText:
 	text "参加するポケモンを"
 	line "選んでから"
-	cont "またおこしください。"
+	cont "またおこしください"
+	cont "。"
 	done
 
 Route36NationalParkGateOfficer1TakePartInFutureText:
@@ -559,7 +572,8 @@ Route36NationalParkGateOfficer1FirstMonCantBattleText:
 
 	para "別のポケモンを"
 	line "選んでから"
-	cont "またおこしください。"
+	cont "またおこしください"
+	cont "。"
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
@@ -567,11 +581,13 @@ Route36NationalParkGateOfficer1MakeRoomText:
 	line "手持ちもボックスも"
 	cont "いっぱいですね。"
 
-	para "むしポケモンをとって"
-	line "もあずかれません。"
+	para "むしポケモンをとっ"
+	line "て"
+	cont "もあずかれません。"
 
 	para "空きを作ってから"
-	line "またおこしください。"
+	line "またおこしください"
+	cont "。"
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
@@ -580,14 +596,16 @@ Route36NationalParkGateOfficer1EggAsFirstMonText:
 
 	para "別のポケモンを"
 	line "選んでから"
-	cont "またおこしください。"
+	cont "またおこしください"
+	cont "。"
 	done
 
 Route36NationalParkGateOfficer1WantToFinishText:
 	text "あと残り@"
 	text_ram wStringBuffer3
 	text "ぷんです。"
-	line "ここでしゅうりょうしますか？"
+	line "ここでしゅうりょう"
+	cont "しますか？"
 	done
 
 Route36NationalParkGateOfficer1WaitHereForAnnouncementText:
@@ -602,7 +620,8 @@ Route36NationalParkGateOfficer1OkGoFinishText:
 
 Route36NationalParkGateOfficer1ContestIsOverText:
 	text "今日の虫取り大会は"
-	line "しゅうりょうしました。"
+	line "しゅうりょうしまし"
+	cont "た。"
 	cont "また参加してね。"
 	done
 
@@ -622,12 +641,14 @@ BugCatchingContestant1BStillCompetingText:
 	line "大事だよな。"
 
 	para "どんなポケモンに"
-	line "出会えるかわからない"
+	line "出会えるかわからな"
+	cont "い"
 	done
 
 BugCatchingContestant2BText:
-	text "エド:うらやましいよ"
-	line "今回はおまえに"
+	text "エド:うらやましい"
+	line "よ"
+	cont "今回はおまえに"
 	cont "勝てなかったな。"
 	done
 
@@ -644,69 +665,87 @@ BugCatchingContestant3BText:
 	done
 
 BugCatchingContestant3BStillCompetingText:
-	text "ニック:めずらしい色だと"
-	line "点数が高くなるのか"
+	text "ニック:めずらしい"
+	line "色だと"
+	cont "点数が高くなるのか"
 	cont "なあ？"
 	done
 
 BugCatchingContestant4BText:
-	text "ウィリアム:優勝かい"
-	line "何をつかまえたんだい？"
+	text "ウィリアム:優勝か"
+	line "い"
+	cont "何をつかまえたんだ"
+	cont "い？"
 	done
 
 BugCatchingContestant4BStillCompetingText:
-	text "ウィリアム:欲しいの"
-	line "をつかまえられ宝"
+	text "ウィリアム:欲しい"
+	line "の"
+	cont "をつかまえられ宝"
 	cont "満足さ。"
 	done
 
 BugCatchingContestant5BText:
-	text "ベニー:おめでとう！"
-	line "心から感心したよ！"
+	text "ベニー:おめでとう"
+	line "！"
+	cont "心から感心したよ！"
 	done
 
 BugCatchingContestant5BStillCompetingText:
-	text "ベニー:昔ストライク"
-	line "をつかまえたけど"
-	cont "優勝できなかったよ。"
+	text "ベニー:昔ストライ"
+	line "ク"
+	cont "をつかまえたけど"
+	cont "優勝できなかったよ"
+	cont "。"
 	done
 
 BugCatchingContestant6BText:
-	text "バリー:きみがとった"
-	line "そのポケモン……"
+	text "バリー:きみがとっ"
+	line "た"
+	cont "そのポケモン……"
 	cont "すごすぎるよ！"
 	done
 
 BugCatchingContestant6BStillCompetingText:
-	text "バリー:レベルが高い"
-	line "むしポケモンの方が"
-	cont "勝ちやすいみたいだ。"
+	text "バリー:レベルが高"
+	line "い"
+	cont "むしポケモンの方が"
+	cont "勝ちやすいみたいだ"
+	cont "。"
 
-	para "でもしんさはほかにも"
-	line "見るところがあるね。"
+	para "でもしんさはほかに"
+	line "も"
+	cont "見るところがあるね"
+	cont "。"
 	done
 
 BugCatchingContestant7BText:
-	text "シンディ:優勝したの"
-	line "すごいわね！"
+	text "シンディ:優勝した"
+	line "の"
+	cont "すごいわね！"
 
 	para "いっしょにむし"
-	line "ポケモンを探さない？"
+	line "ポケモンを探さない"
+	cont "？"
 	done
 
 BugCatchingContestant7BStillCompetingText:
 	text "シンディ:わたし"
-	line "むしポケモン大好き！"
+	line "むしポケモン大好き"
+	cont "！"
 	done
 
 BugCatchingContestant8BText:
 	text "ジョシュ:まさか"
-	line "虫取りで負けるとは…"
+	line "虫取りで負けるとは"
+	cont "…"
 	done
 
 BugCatchingContestant8BStillCompetingText:
-	text "ジョシュ:キャタピー"
-	line "で優勝した人もいたぞ"
+	text "ジョシュ:キャタピ"
+	line "ー"
+	cont "で優勝した人もいた"
+	cont "ぞ"
 	done
 
 BugCatchingContestant9BText:
@@ -715,8 +754,9 @@ BugCatchingContestant9BText:
 	done
 
 BugCatchingContestant9BStillCompetingText:
-	text "サミュエル:ちくしょ"
-	line "もっと高い点数だと"
+	text "サミュエル:ちくし"
+	line "ょ"
+	cont "もっと高い点数だと"
 	cont "思ったのに……"
 	done
 
@@ -729,19 +769,23 @@ BugCatchingContestant10BText:
 	done
 
 BugCatchingContestant10BStillCompetingText:
-	text "キップ:研究したけど"
-	line "それだけでは"
-	cont "勝てないみたいだね。"
+	text "キップ:研究したけ"
+	line "ど"
+	cont "それだけでは"
+	cont "勝てないみたいだね"
+	cont "。"
 	done
 
 UnusedSilphScope2Text: ; unreferenced
 ; This text is referring to Sudowoodo.
 ; The SILPHSCOPE2 was later reworked into the SQUIRTBOTTLE.
 	text "木にそっくりな"
-	line "ポケモンがいるらしい"
+	line "ポケモンがいるらし"
+	cont "い"
 
-	para "シルバースコープ2で"
-	line "正体がわかるって"
+	para "シルバースコープ2"
+	line "で"
+	cont "正体がわかるって"
 	cont "聞いたよ。"
 	done
 
@@ -749,11 +793,13 @@ UnusedBugCatchingContestExplanationText:
 ; duplicate of BugCatchingContestExplanationText in Route35NationalParkGate.asm
 	text "虫取り大会は"
 	line "火曜と木曜と"
-	cont "土曜にかいさいします。"
+	cont "土曜にかいさいしま"
+	cont "す。"
 
 	para "参加すれば賞品も"
 	line "あり最後の1ひきも"
-	cont "お持ち帰りできます。"
+	cont "お持ち帰りできます"
+	cont "。"
 	done
 
 Route36NationalParkGateOfficer1WellHoldPrizeText:
@@ -761,10 +807,12 @@ Route36NationalParkGateOfficer1WellHoldPrizeText:
 	line "いっぱいですね。"
 
 	para "賞品は今日じゅうに"
-	line "お受け取りください。"
+	line "お受け取りください"
+	cont "。"
 
 	para "空きを作ってから"
-	line "またおこしください。"
+	line "またおこしください"
+	cont "。"
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:

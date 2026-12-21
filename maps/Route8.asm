@@ -79,7 +79,8 @@ BikerDwayneSeenText:
 	text "カントーポケモン"
 	line "れんごうだ！"
 
-	para "ひきつぶしてやるぜ！"
+	para "ひきつぶしてやるぜ"
+	line "！"
 	done
 
 BikerDwayneBeatenText:
@@ -92,8 +93,9 @@ BikerDwayneAfterBattleText:
 	done
 
 BikerHarrisSeenText:
-	text "けいさつがち勝つうろ"
-	line "ふうさしやがった！"
+	text "けいさつがち勝つう"
+	line "ろ"
+	cont "ふうさしやがった！"
 	done
 
 BikerHarrisBeatenText:
@@ -107,16 +109,20 @@ BikerHarrisAfterBattleText:
 
 BikerZekeSeenText:
 	text "カントーポケモン"
-	line "れんごう！最高だぜ！"
+	line "れんごう！"
+	cont "最高だぜ！"
 	done
 
 BikerZekeBeatenText:
-	text "うわっ！すみません！"
+	text "うわっ！すみません"
+	line "！"
 	done
 
 BikerZekeAfterBattleText:
-	text "これからはめいわくを"
-	line "かけないようにする…"
+	text "これからはめいわく"
+	line "を"
+	cont "かけないようにする"
+	cont "…"
 	done
 
 SupernerdSamSeenText:
@@ -126,7 +132,8 @@ SupernerdSamSeenText:
 
 SupernerdSamBeatenText:
 	text "リニアをちょっと"
-	line "みたかっただけだよ…"
+	line "みたかっただけだよ"
+	cont "…"
 	done
 
 SupernerdSamAfterBattleText:
@@ -139,8 +146,9 @@ SupernerdTomSeenText:
 	done
 
 SupernerdTomBeatenText:
-	text "ずいぶんあつめたな。"
-	line "やっぱり強いか…"
+	text "ずいぶんあつめたな"
+	line "。"
+	cont "やっぱり強いか…"
 	done
 
 SupernerdTomAfterBattleText:

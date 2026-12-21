@@ -355,7 +355,8 @@ CooltrainermBlakeAfterBattleText:
 	cont "しんじつがみえる！"
 	para "へへ、ごめん。"
 	line "かっこいいことを"
-	cont "いいたかっただけさ。"
+	cont "いいたかっただけさ"
+	cont "。"
 	done
 
 CooltrainermBrianSeenText:
@@ -403,8 +404,9 @@ CooltrainerfMeganBeatenText:
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "ポケモンの進化まえと"
-	line "進化ごのちがいを"
+	text "ポケモンの進化まえ"
+	line "と"
+	cont "進化ごのちがいを"
 	cont "しらべてるんだ。"
 	para "進化すればたしかに"
 	line "つよくなる。"
@@ -420,7 +422,8 @@ PsychicGilbertSeenText:
 	para "うーん……"
 	para "わかったぞ！"
 	line "ポケモンリーグに"
-	cont "ちょうせんするんだろ！"
+	cont "ちょうせんするんだ"
+	cont "ろ！"
 	done
 
 PsychicGilbertBeatenText:
@@ -428,8 +431,9 @@ PsychicGilbertBeatenText:
 	done
 
 PsychicGilbertAfterBattleText:
-	text "きみのじつりょくなら"
-	line "リーグでもきっと"
+	text "きみのじつりょくな"
+	line "ら"
+	cont "リーグでもきっと"
 	cont "かつやくできるぜ。"
 	para "オレのかんが"
 	line "そういっているよ。"
@@ -445,15 +449,18 @@ BirdKeeperJose2BeatenText:
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "オレたちとりつかいは"
-	line "なきまねでポケモンに"
+	text "オレたちとりつかい"
+	line "は"
+	cont "なきまねでポケモン"
+	cont "に"
 	cont "しじをだすんだ。"
 	done
 
 TohjoFallsSignText:
 	text "トージョウのたき"
-	para "カントーとジョウトを"
-	line "つなぐ場所"
+	para "カントーとジョウト"
+	line "を"
+	cont "つなぐ場所"
 	done
 
 Route27_MapEvents:

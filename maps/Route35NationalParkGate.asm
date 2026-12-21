@@ -232,20 +232,24 @@ Route35NationalParkGateOfficer1AskToParticipateText:
 	para "ルールはかんたん。"
 	line "1ぴきだけもって"
 
-	para "むしポケモンをつかみ"
-	line "てんすうをきそいます"
+	para "むしポケモンをつか"
+	line "み"
+	cont "てんすうをきそいま"
+	cont "す"
 
 	para "さんかしますか？"
 	done
 
 Route35NationalParkGateOfficer1GiveParkBallsText:
 	text "たいかいせんようの"
-	line "コンペボールをどうぞ"
+	line "コンペボールをどう"
+	cont "ぞ"
 	done
 
 Route35NationalParkGatePlayerReceivedParkBallsText:
 	text "<PLAYER>は"
-	line "ボールを{d:BUG_CONTEST_BALLS}こえた！"
+	line "ボールを{d:BUG_CONTEST_BALLS}こえた"
+	cont "！"
 	done
 
 Route35NationalParkGateOfficer1ExplainsRulesText:
@@ -259,7 +263,8 @@ Route35NationalParkGateOfficer1ExplainsRulesText:
 	line "しゅうりょうです。"
 
 	para "最後につかまえた"
-	line "ポケモンはもてます。"
+	line "ポケモンはもてます"
+	cont "。"
 
 	para "強いむしポケモンを"
 	line "つかまえてね！"
@@ -280,20 +285,25 @@ Route35NationalParkGateOfficer1AskToUseFirstMonText:
 
 Route35NationalParkGateOfficer1WellHoldYourMonText:
 	text "それでいいですか？"
-	line "はい、ほかのポケモン"
-	cont "はおあずかりします。"
+	line "はい、ほかのポケモ"
+	cont "ン"
+	cont "はおあずかりします"
+	cont "。"
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>はポケモンを"
-	line "あずけた。"
-	cont "さんかするポケモンを"
+	text "<PLAYER>はポケモン"
+	line "を"
+	cont "あずけた。"
+	cont "さんかするポケモン"
+	cont "を"
 	done
 
 Route35NationalParkGateOfficer1ChooseMonAndComeBackText:
 	text "えらんでから"
 	line "またきてね。"
-	cont "はい、またのごさんか"
+	cont "はい、またのごさん"
+	cont "か"
 	done
 
 Route35NationalParkGateOfficer1TakePartInFutureText:
@@ -302,8 +312,9 @@ Route35NationalParkGateOfficer1TakePartInFutureText:
 	done
 
 Route35NationalParkGateOfficer1FirstMonCantBattleText:
-	text "せんとうのポケモンが"
-	line "たたかえません。"
+	text "せんとうのポケモン"
+	line "が"
+	cont "たたかえません。"
 	cont "かえてから"
 
 	para "またきてね。"
@@ -313,14 +324,16 @@ Route35NationalParkGateOfficer1FirstMonCantBattleText:
 
 Route35NationalParkGateOfficer1MakeRoomText:
 	text "いっぱいです。"
-	line "それではむしポケモン"
+	line "それではむしポケモ"
+	cont "ン"
 	cont "がもてません。"
 
 	para "あきをつくってから"
 	line "またきてね。"
 
 	para "おっと……"
-	line "せんとうはタマゴです"
+	line "せんとうはタマゴで"
+	cont "す"
 	done
 
 Route35NationalParkGateOfficer1EggAsFirstMonText:
@@ -351,7 +364,8 @@ Route35NationalParkGateOfficer1OkGoFinishText:
 
 Route35NationalParkGateOfficer1ContestIsOverText:
 	text "こうえんでていきに"
-	line "たいかいをひらきます"
+	line "たいかいをひらきま"
+	cont "す"
 	cont "ぜひさんかしてね。"
 	done
 

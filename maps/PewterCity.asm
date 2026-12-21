@@ -70,16 +70,20 @@ PewterCityCooltrainerFText:
 	text "ニビジムにはもう"
 	line "いったのかい？"
 
-	para "リーダーはいわタイプの"
-	line "使い手だよ。"
+	para "リーダーはいわタイ"
+	line "プの"
+	cont "使い手だよ。"
 	done
 
 PewterCityBugCatcherText:
-	text "よるになるとピッピが"
-	line "おつきみ山で遊ぶんだ"
+	text "よるになるとピッピ"
+	line "が"
+	cont "おつきみ山で遊ぶん"
+	cont "だ"
 
 	para "でもまいばん"
-	line "でるわけじゃないよ。"
+	line "でるわけじゃないよ"
+	cont "。"
 	done
 
 PewterCityGrampsText:
@@ -88,7 +92,8 @@ PewterCityGrampsText:
 
 	para "なつかしいなあ。"
 	line "わしもわかいころ"
-	cont "ジョウトへいったよ。"
+	cont "ジョウトへいったよ"
+	cont "。"
 
 	para "わかいころのわしを"
 	line "おもいだすよ。"
@@ -99,42 +104,51 @@ PewterCityGrampsText:
 	done
 
 PewterCityGrampsText_GotSilverWing:
-	text "しらないまちへいって"
-	line "新しい友達に"
+	text "しらないまちへいっ"
+	line "て"
+	cont "新しい友達に"
 
-	para "であうのがたびだね。"
+	para "であうのがたびだね"
+	line "。"
 	done
 
 PewterCitySignText:
 	text "ニビシティ"
-	line "いしのように灰色のまち"
+	line "いしのように灰色の"
+	cont "まち"
 	done
 
 PewterGymSignText:
-	text "ニビシティポケモンジム"
-	line "リーダー:タケシ"
+	text "ニビシティポケモン"
+	line "ジム"
+	cont "リーダー:タケシ"
 
 	para "いしのようにかたい"
 	line "トレーナー"
 	done
 
 PewterMuseumSignText:
-	text "お知らせがはってある…"
+	text "お知らせがはってあ"
+	line "る…"
 
 	para "ニビかがく博物館"
-	line "ただいまこうじ中のため"
+	line "ただいまこうじ中の"
+	cont "ため"
 	cont "おやすみです……"
 	done
 
 PewterCityMtMoonGiftShopSignText:
-	text "お知らせがはってある…"
+	text "お知らせがはってあ"
+	line "る…"
 
-	para "おつきみやまみやげ店"
-	line "オープンしました！"
+	para "おつきみやまみやげ"
+	line "店"
+	cont "オープンしました！"
 	done
 
 PewterCityWelcomeSignText:
-	text "ようこそニビシティへ！"
+	text "ようこそニビシティ"
+	line "へ！"
 	done
 
 PewterCity_MapEvents:

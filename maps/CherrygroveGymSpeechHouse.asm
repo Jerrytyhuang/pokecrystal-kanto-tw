@@ -21,13 +21,15 @@ CherrygroveGymSpeechHousePokefanMText:
 	line "じつりょくを"
 	cont "しりたいのかい？"
 	para "それならジョウトの"
-	line "ポケモンジムをまわって"
+	line "ポケモンジムをまわ"
+	cont "って"
 	cont "バッジをあつめな。"
 	done
 
 CherrygroveGymSpeechHouseBugCatcherText:
 	text "大きくなったら"
-	line "ジムリーダーになるぞ！"
+	line "ジムリーダーになる"
+	cont "ぞ！"
 	para "友達のポケモンと"
 	line "勝負して"
 	cont "つよくしているん"

@@ -55,18 +55,22 @@ SandstormHouseWomanLoyalText:
 	cont "しんらいしてるね。"
 	para "いいトレーナーに"
 	line "あえてうれしいよ。"
-	para "ほれ、これをやろう。"
-	line "きをつけていくんだよ。"
+	para "ほれ、これをやろう"
+	line "。"
+	cont "きをつけていくんだ"
+	cont "よ。"
 	done
 
 SandstormHouseSandstormDescription:
 	text "わざマシン37は"
 	line "すなあらしだ。"
-	para "りょうほうにダメージを"
-	line "あたえるわざさ。"
+	para "りょうほうにダメー"
+	line "ジを"
+	cont "あたえるわざさ。"
 	para "上級者むけだ。"
-	para "ためして見るがいい。"
-	line "がんばってね！"
+	para "ためして見るがいい"
+	line "。"
+	cont "がんばってね！"
 	done
 
 SandstormHouseWomanDisloyalText:
@@ -75,7 +79,8 @@ SandstormHouseWomanDisloyalText:
 	cont "このさき"
 	cont "たいへんだよ。"
 	para "しんらいこそ"
-	line "ポケモンとトレーナーの"
+	line "ポケモンとトレーナ"
+	cont "ーの"
 	cont "きずなだからね。"
 	done
 

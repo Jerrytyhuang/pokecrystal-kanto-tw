@@ -170,37 +170,47 @@ OlivineCityRivalText:
 
 	para "またおまえか？"
 
-	para "ビビるな、おまえなど"
-	line "相手にするきもない。"
+	para "ビビるな、"
+	line "おまえなど"
+	cont "相手にするきもない"
+	cont "。"
 
 	para "弱いといえばここの"
 	line "ジムリーダーはいま"
 	cont "ここにはいないぞ。"
 
-	para "とうだいでびょうきの"
-	line "ポケモンをかいほう"
+	para "とうだいでびょうき"
+	line "の"
+	cont "ポケモンをかいほう"
 	cont "しているらしい。"
 
 	para "フン！くだらない！"
-	line "びょうきのポケモンは"
-	cont "にがしてしまえばいい！"
+	line "びょうきのポケモン"
+	cont "は"
+	cont "にがしてしまえばい"
+	cont "い！"
 
-	para "たたかえないポケモンに"
-	line "かちなんてないんだ！"
+	para "たたかえないポケモ"
+	line "ンに"
+	cont "かちなんてないんだ"
+	cont "！"
 
 	para "おまえもとうだいで"
-	line "きたえてきたらどうだ？"
+	line "きたえてきたらどう"
+	cont "だ？"
 
 	para "すこしはまともに"
-	line "なるかもしれないぞ！"
+	line "なるかもしれないぞ"
+	cont "！"
 	done
 
 OlivineCitySailor1Text:
 	text "よるのくらいみちも"
 	line "あぶないけれど"
 
-	para "まっくらなよるのうみは"
-	line "もっと危険なのよ！"
+	para "まっくらなよるのう"
+	line "みは"
+	cont "もっと危険なのよ！"
 
 	para "とうだいの光が"
 	line "みちをしめさないと"
@@ -211,7 +221,8 @@ OlivineCitySailor1Text:
 OlivineCityStandingYoungsterPokegearText:
 	text "それって……"
 	line "ポケギアじゃない？"
-	cont "わあ、かっこいいな！"
+	cont "わあ、かっこいいな"
+	cont "！"
 	done
 
 OlivineCityStandingYoungsterPokedexText:
@@ -224,11 +235,14 @@ OlivineCityStandingYoungsterPokedexText:
 OlivineCitySailor2Text:
 	text "うみはいいなあ！"
 
-	para "うみにしずむゆうひは"
-	line "みとれちゃうよな！"
+	para "うみにしずむゆうひ"
+	line "は"
+	cont "みとれちゃうよな！"
 
-	para "いっしょにうたおう！"
-	line "ヨーホー！なみをこえ…"
+	para "いっしょにうたおう"
+	line "！"
+	cont "ヨーホー！"
+	cont "なみをこえ…"
 	done
 
 OlivineCitySignText:
@@ -247,7 +261,8 @@ OlivineGymSignText:
 	text "アサギシティジム"
 	line "リーダー:ミカン"
 
-	para "てっぺきのガードガール"
+	para "てっぺきのガードガ"
+	line "ール"
 	done
 
 OlivineLighthouseSignText:
@@ -256,13 +271,15 @@ OlivineLighthouseSignText:
 	done
 
 OlivineCityBattleTowerSignText:
-	text "このさきバトルタワー"
-	line "オープンちゅう！"
+	text "このさきバトルタワ"
+	line "ー"
+	cont "オープンちゅう！"
 	done
 
 OlivineCityBattleTowerSignText_NotYetOpen: ; unreferenced
 ; originally shown when the Battle Tower was closed
-	text "このさきバトルタワー"
+	text "このさきバトルタワ"
+	line "ー"
 	done
 
 OlivineCity_MapEvents:

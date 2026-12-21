@@ -57,37 +57,46 @@ ItemFinderHouseRadio:
 
 EcruteakItemfinderAdventureText:
 	text "おお ポケモンと"
-	line "ぼうけん中なのかい？"
+	line "ぼうけん中なのかい"
+	cont "？"
 
 	para "ぼうけんといったら"
-	line "宝探しは欠かせないよ"
+	line "宝探しは欠かせない"
+	cont "よ"
 
 	para "そう思うだろ？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
 	text "よし！ぼうけんの"
-	line "だいご味を知ってるな。"
+	line "だいご味を知ってる"
+	cont "な。"
 
 	para "気に入った！これを"
 	line "きみにあげよう。"
 	done
 
 ItemfinderExplanationText:
-	text "世の中には目に見えん"
-	line "道具がたくさん"
+	text "世の中には目に見え"
+	line "ん"
+	cont "道具がたくさん"
 	cont "地面に落ちている。"
 
-	para "ダウジングマシンなら"
-	line "近くの地面に道具が"
-	cont "あるか調べられるぞ。"
+	para "ダウジングマシンな"
+	line "ら"
+	cont "近くの地面に道具が"
+	cont "あるか調べられるぞ"
+	cont "。"
 
 	para "ただ正確な場所まで"
-	line "教えてはくれないから"
+	line "教えてはくれないか"
+	cont "ら"
 	cont "自分で探してね。"
 
-	para "そうそう エンジュの"
-	line "焼けたとうにも道具が"
+	para "そうそう"
+	line "エンジュの"
+	cont "焼けたとうにも道具"
+	cont "が"
 	cont "あるらしいよ。"
 	done
 
@@ -104,13 +113,17 @@ EcruteakHistoryBookText:
 
 EcruteakTwoTowersText:
 	text "昔 エンジュには"
-	line "2つのとうがあった。"
+	line "2つのとうがあった"
+	cont "。"
 
-	para "それぞれのとうに強い"
-	line "とりポケモンがいた。"
+	para "それぞれのとうに強"
+	line "い"
+	cont "とりポケモンがいた"
+	cont "。"
 
 	para "だが片方のとうが"
-	line "火事で焼けてしまった"
+	line "火事で焼けてしまっ"
+	cont "た"
 
 	para "それ以来 2ひきの"
 	line "ポケモンは姿を"
@@ -124,8 +137,9 @@ EcruteakThreeMonText:
 	line "かけめぐる3ひきの"
 	cont "ポケモンもいた。"
 
-	para "水とかみなりとほのおから"
-	line "生まれたと伝わる。"
+	para "水とかみなりとほの"
+	line "おから"
+	cont "生まれたと伝わる。"
 
 	para "だが強すぎる力を"
 	line "おさえきれず"

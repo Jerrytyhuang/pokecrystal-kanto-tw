@@ -289,35 +289,47 @@ GoldenrodCityPokefanMText:
 
 GoldenrodCityYoungster1Text:
 	text "新しい自転車やが"
-	line "できたってきいたけど"
+	line "できたってきいたけ"
+	cont "ど"
 	cont "どこにあるのかな？"
 	done
 
 GoldenrodCityCooltrainerF1Text:
-	text "あのくろいふくのひと、"
-	line "ロケットだんのコスプレ"
-	cont "かな？おもしろいね！"
+	text "あのくろいふくのひ"
+	line "と、"
+	cont "ロケットだんのコス"
+	cont "プレ"
+	cont "かな？おもしろいね"
+	cont "！"
 	done
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
-	text "あのくろいふくのひと、"
-	line "本当にロケットだん"
-	cont "なんて信じられない！"
+	text "あのくろいふくのひ"
+	line "と、"
+	cont "本当にロケットだん"
+	cont "なんて信じられない"
+	cont "！"
 	done
 
 GoldenrodCityCooltrainerF2Text:
-	text "コガネのラジオとうは"
-	line "このまちのめいぶつさ。"
+	text "コガネのラジオとう"
+	line "は"
+	cont "このまちのめいぶつ"
+	cont "さ。"
 	para "いまキャンペーンを"
 	line "やってるんだよ。"
-	para "ポケギアをもっていくと"
-	line "ラジオカードがもらえる"
+	para "ポケギアをもってい"
+	line "くと"
+	cont "ラジオカードがもら"
+	cont "える"
 	cont "んだぜ！"
 	done
 
 GoldenrodCityCooltrainerF2Text_GotRadioCard:
-	text "おっ！もうポケギアに"
-	line "ラジオがついてるね！"
+	text "おっ！もうポケギア"
+	line "に"
+	cont "ラジオがついてるね"
+	cont "！"
 	done
 
 GoldenrodCityYoungster2Text:
@@ -328,62 +340,76 @@ GoldenrodCityYoungster2Text:
 	done
 
 GoldenrodCityLassText:
-	text "あのいえのおじさんは"
-	line "ポケモンの名前を"
-	cont "うらなったり、かえて"
-	cont "くれたりするんだよ。"
+	text "あのいえのおじさん"
+	line "は"
+	cont "ポケモンの名前を"
+	cont "うらなったり、"
+	cont "かえて"
+	cont "くれたりするんだよ"
+	cont "。"
 	done
 
 GoldenrodCityGrampsText:
-	text "ふう……大きなまちだな"
-	line "どこになにがあるのか"
+	text "ふう……大きなまち"
+	line "だな"
+	cont "どこになにがあるの"
+	cont "か"
 	cont "よくわからないよ。"
 	done
 
 GoldenrodCityRocketScoutText1:
-	text "ここがラジオとうか……"
+	text "ここがラジオとうか"
+	line "……"
 	done
 
 GoldenrodCityRocketScoutText2:
-	text "ガキ、なにみてんだ？"
-	line "あっちいけ！"
+	text "ガキ、なにみてんだ"
+	line "？"
+	cont "あっちいけ！"
 	done
 
 GoldenrodCityRocket1Text:
-	text "じゃますんな！どけ！"
+	text "じゃますんな！"
+	line "どけ！"
 	done
 
 GoldenrodCityRocket2Text:
-	text "ラジオとうのっとりは…"
+	text "ラジオとうのっとり"
+	line "は…"
 	para "なに？おまえには"
 	line "！"
 	done
 
 GoldenrodCityRocket3Text:
 	text "かんけいないだろ！"
-	line "ポケモン？かねもうけの"
+	line "ポケモン？"
+	cont "かねもうけの"
 	done
 
 GoldenrodCityRocket4Text:
 	text "道具にすぎないさ！"
 	line "もうすぐオレたちの"
 	para "ゆめがかなう……"
-	line "長い戦いだったぜ……"
+	line "長い戦いだったぜ…"
+	cont "…"
 	done
 
 GoldenrodCityRocket5Text:
 	text "おいガキ！ここは"
-	line "おまえのくる場所じゃ"
+	line "おまえのくる場所じ"
+	cont "ゃ"
 	cont "！"
 	done
 
 GoldenrodCityRocket6Text:
 	text "ない！かえりな！"
-	line "ロケットだんのこわさ"
+	line "ロケットだんのこわ"
+	cont "さ"
 	done
 
 GoldenrodCityStationSignText:
-	text "をおもいしらせてやる！"
+	text "をおもいしらせてや"
+	line "る！"
 	done
 
 GoldenrodCityRadioTowerSignText:
@@ -398,7 +424,8 @@ GoldenrodDeptStoreSignText:
 
 GoldenrodGymSignText:
 	text "コガネデパート"
-	para "コガネ ポケモンジム"
+	para "コガネ ポケモンジ"
+	line "ム"
 	para "リーダー アカネ"
 	done
 
@@ -408,7 +435,8 @@ GoldenrodCitySignText:
 	done
 
 GoldenrodCityBikeShopSignText:
-	text "にぎやかなはなのみやこ"
+	text "にぎやかなはなのみ"
+	line "やこ"
 	para "世界は自転車みち！"
 	done
 
@@ -418,33 +446,41 @@ GoldenrodCityGameCornerSignText:
 	done
 
 GoldenrodCityNameRaterSignText:
-	text "コガネゲームコーナー"
+	text "コガネゲームコーナ"
+	line "ー"
 	para "せいめいはんだんし"
-	line "ニックネームをうらなう"
+	line "ニックネームをうら"
+	cont "なう"
 	done
 
 GoldenrodCityUndergroundSignNorthText:
-	text "ちかつうろ いりぐち"
+	text "ちかつうろ"
+	line "いりぐち"
 	done
 
 GoldenrodCityUndergroundSignSouthText:
-	text "ちかつうろ いりぐち"
+	text "ちかつうろ"
+	line "いりぐち"
 	done
 
 GoldenrodCityPokeComCenterSignText: ; unreferenced
 	text "通信の勉強なら"
-	para "ポケモン通信センター"
+	para "ポケモン通信センタ"
+	line "ー"
 	done
 
 GoldenrodCityFlowerShopSignText:
-	text "花さくフラワーショップ"
+	text "花さくフラワーショ"
+	line "ップ"
 	done
 
 GoldenrodCityMoveTutorAskTeachAMoveText:
 	text "きみさえよければ"
-	line "ポケモンにすごいわざを"
+	line "ポケモンにすごいわ"
+	cont "ざを"
 	cont "教えてあげようか？"
-	para "技を教えてほしいか？"
+	para "技を教えてほしいか"
+	line "？"
 	done
 
 GoldenrodCityMoveTutorAsk4000CoinsOkayText:
@@ -459,14 +495,17 @@ GoldenrodCityMoveTutorAwwButTheyreAmazingText:
 
 GoldenrodCityMoveTutorWhichMoveShouldITeachText:
 	text "わっはっは！"
-	line "効果いはさせないよ！"
+	line "効果いはさせないよ"
+	cont "！"
 	para "どのわざにする？"
 	done
 
 GoldenrodCityMoveTutorHmTooBadText:
 	text "うむ、ざんねん。"
-	line "実家からおこづかいを"
-	cont "もらってこようかな……"
+	line "実家からおこづかい"
+	cont "を"
+	cont "もらってこようかな"
+	cont "……"
 	done
 
 GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
@@ -486,7 +525,8 @@ GoldenrodCityMoveTutorBButText:
 	done
 
 GoldenrodCityMoveTutorYouDontHaveEnoughCoinsText:
-	text "…コインが足りないよ…"
+	text "…コインが足りない"
+	line "よ…"
 	done
 
 GoldenrodCityMoveTutorMoveText:

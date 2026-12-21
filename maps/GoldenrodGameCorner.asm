@@ -341,23 +341,28 @@ GoldenrodGameCornerPrizeVendorHereYouGoText:
 	done
 
 GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
-	text "すみません！コインが"
-	line "たりないようです。"
+	text "すみません！"
+	line "コインが"
+	cont "たりないようです。"
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "これ以上もてないわ。"
-	line "もてないようです。"
+	text "これ以上もてないわ"
+	line "。"
+	cont "もてないようです。"
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
 	text "では、またコインを"
-	line "ためてきてくださいね！"
+	line "ためてきてください"
+	cont "ね！"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
-	text "おや？コインケースを"
-	line "おもちでないようです。"
+	text "おや？コインケース"
+	line "を"
+	cont "おもちでないようで"
+	cont "す。"
 	done
 
 GoldenrodGameCornerPharmacistText:
@@ -367,21 +372,25 @@ if DEF(_CRYSTAL_AU)
 	done
 else
 	text "このスロットで"
-	line "ずっと遊んでるんだ。"
+	line "ずっと遊んでるんだ"
+	cont "。"
 
-	para "ほかのよりあたりやすい"
-	line "きがするんだよね。"
+	para "ほかのよりあたりや"
+	line "すい"
+	cont "きがするんだよね。"
 	done
 endc
 
 GoldenrodGameCornerPokefanM1Text:
 if DEF(_CRYSTAL_AU)
 	text "タマムシのとは"
-	line "だいがいっしょじゃないね"
+	line "だいがいっしょじゃ"
+	cont "ないね"
 	done
 else
-	text "この新しいスロットが"
-	line "だいすきなの！"
+	text "この新しいスロット"
+	line "が"
+	cont "だいすきなの！"
 
 	para "タマムシのより"
 	line "やりがいがあるわ。"
@@ -390,12 +399,15 @@ endc
 
 GoldenrodGameCornerCooltrainerMText:
 if DEF(_CRYSTAL_AU)
-	text "ここではなにがおきるか"
-	line "わからないよ。"
+	text "ここではなにがおき"
+	line "るか"
+	cont "わからないよ。"
 	done
 else
-	text "人生はギャンブルだ。"
-	line "たおれるまでカードを"
+	text "人生はギャンブルだ"
+	line "。"
+	cont "たおれるまでカード"
+	cont "を"
 	cont "めくりつづけるぜ！"
 	done
 endc
@@ -408,49 +420,60 @@ if DEF(_CRYSTAL_AU)
 	line "ちょっとちがうね。"
 	done
 else
-	para "スロットよりこっちの"
-	line "ほうがかくりつを"
-	cont "けいさんしやすいんだ。"
+	para "スロットよりこっち"
+	line "の"
+	cont "ほうがかくりつを"
+	cont "けいさんしやすいん"
+	cont "だ。"
 
-	para "配当は少ないけどな。"
+	para "配当は少ないけどな"
+	line "。"
 	done
 endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "勝つまではぜったいに"
-	line "あきらめないぞ！"
+	text "勝つまではぜったい"
+	line "に"
+	cont "あきらめないぞ！"
 	done
 
 GoldenrodGameCornerGentlemanText:
 	text "ポケモンにふぶきを"
 	line "おぼえさせたんだ。"
-	para "コインためるのは大変"
-	line "だがかいがあったぜ！"
+	para "コインためるのは大"
+	line "変"
+	cont "だがかいがあったぜ"
+	cont "！"
 	done
 
 GoldenrodGameCornerPokefanM2Text:
 if DEF(_CRYSTAL_AU)
 	text "コインケース？"
-	line "ちかつうろにすてたよ。"
+	line "ちかつうろにすてた"
+	cont "よ。"
 	done
 else
 	text "スロットでもまけて"
 	line "カードめくりでも"
 	cont "ぜんぶすってね……"
 
-	para "くやしくてちかつうろに"
-	line "すてちまったんだ。"
+	para "くやしくてちかつう"
+	line "ろに"
+	cont "すてちまったんだ。"
 	done
 endc
 
 MoveTutorInsideText:
-	text "わっはっは！コインが"
-	line "ザクザクたまるぜ！"
+	text "わっはっは！"
+	line "コインが"
+	cont "ザクザクたまるぜ！"
 	done
 
 GoldenrodGameCornerLeftTheirDrinkText:
-	text "飲みかけのジュースだ。"
-	line "あまいにおいがする。"
+	text "飲みかけのジュース"
+	line "だ。"
+	cont "あまいにおいがする"
+	cont "。"
 	done
 
 GoldenrodGameCorner_MapEvents:

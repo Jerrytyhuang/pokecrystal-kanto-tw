@@ -105,8 +105,9 @@ PokecomCenterAdminOfficeMobileComputer3:
 	jumptext PokecomCenterAdminOfficeMobileComputer3Text
 
 PokecomCenterAdminOfficeMobileScientist1Text:
-	text "ポケセンとモバイルは"
-	line "とおくのひとや"
+	text "ポケセンとモバイル"
+	line "は"
+	cont "とおくのひとや"
 	cont "しらない人とも"
 
 	para "効果んや対戦が"
@@ -128,7 +129,8 @@ PokecomCenterAdminOfficeMobileScientist3Text:
 	text "むせん通信の"
 	line "しんぽのおかげで"
 	cont "こんなに大きな"
-	cont "しせつができたんだ。"
+	cont "しせつができたんだ"
+	cont "。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text:
@@ -168,8 +170,10 @@ PokecomCenterAdminOfficeMobileComputer2Text:
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
-	text "ケータイとアダプタを"
-	line "しっかりつないでね。"
+	text "ケータイとアダプタ"
+	line "を"
+	cont "しっかりつないでね"
+	cont "。"
 	cont "。"
 
 	para "でんぱのいい場所で"
@@ -180,21 +184,26 @@ PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
-	text "こみあっているときは"
-	line "つながりにくいかも。"
+	text "こみあっているとき"
+	line "は"
+	cont "つながりにくいかも"
+	cont "。"
 
-	para "少しおいてかけなおして"
+	para "少しおいてかけなお"
+	line "して"
 
 	para "つながらないときは"
 	line "サポートへ"
-	cont "おといあわせいただくか"
+	cont "おといあわせいただ"
+	cont "くか"
 	cont "説明しょをみてね。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer3Text:
 	text "かんりしつに"
 	line "メールがきている。"
-	cont "なかにかいてあるのは…"
+	cont "なかにかいてあるの"
+	cont "は…"
 
 	para "<……> <……> <……>"
 
@@ -206,7 +215,8 @@ PokecomCenterAdminOfficeMobileComputer3Text:
 	cont "つながりました。"
 
 	para "これからもがんばり"
-	line "世界じゅうのみんなが"
+	line "世界じゅうのみんな"
+	cont "が"
 	cont "つながるひを"
 	cont "めざしましょう！"
 

@@ -31,19 +31,24 @@ GoldenrodDeptStore3FSuperNerdText:
 	text "お、おれはとにかく"
 	line "せっかちなんだ！"
 	para "勝負ではいつも"
-	line "スピーダーを使うぜ。"
+	line "スピーダーを使うぜ"
+	cont "。"
 	cont "！"
 	done
 
 GoldenrodDeptStore3FRockerText:
-	text "なあ！スペシャルアップ"
-	line "って使ってるかい？"
-	para "あれはいいぞ！とくこう"
-	line "がグーンとあがるんだ！"
+	text "なあ！スペシャルア"
+	line "ップ"
+	cont "って使ってるかい？"
+	para "あれはいいぞ！"
+	line "とくこう"
+	cont "がグーンとあがるん"
+	cont "だ！"
 	done
 
 GoldenrodDeptStore3FDirectoryText:
-	text "しょうりをめざすきみに"
+	text "しょうりをめざすき"
+	line "みに"
 	para "3階 バトルフロア"
 	done
 

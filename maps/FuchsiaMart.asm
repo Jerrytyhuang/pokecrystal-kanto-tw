@@ -23,12 +23,14 @@ FuchsiaMartCooltrainerFScript:
 FuchsiaMartFisherText:
 	text "サファリのおみやげ"
 	line "かいたかったのに"
-	cont "おやすみなんだって……"
+	cont "おやすみなんだって"
+	cont "……"
 	done
 
 FuchsiaMartCooltrainerFText:
 	text "えんちょうのまごが"
-	line "このまちにすんでるよ。"
+	line "このまちにすんでる"
+	cont "よ。"
 	done
 
 FuchsiaMart_MapEvents:

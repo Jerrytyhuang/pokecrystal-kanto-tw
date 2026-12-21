@@ -65,8 +65,9 @@ MountMortar1FInsideHiddenMaxRepel:
 	hiddenitem MAX_REPEL, EVENT_MOUNT_MORTAR_1F_INSIDE_HIDDEN_MAX_REPEL
 
 PokemaniacMillerSeenText:
-	text "こんどこそ ぜったい"
-	line "まけない ぞ！"
+	text "こんどこそ"
+	line "ぜったい"
+	cont "まけない ぞ！"
 	done
 
 PokemaniacMillerBeatenText:
@@ -75,15 +76,18 @@ PokemaniacMillerBeatenText:
 	done
 
 PokemaniacMillerAfterBattleText:
-	text "こないだ カラテおうに"
-	line "勝負 いどまれたが"
-	cont "むちゃくちゃつよかった"
+	text "こないだ"
+	line "カラテおうに"
+	cont "勝負 いどまれたが"
+	cont "むちゃくちゃつよか"
+	cont "った"
 
 	para "ぼこぼこに"
 	line "やられた ぜ。"
 
-	para "しゅぎょう するって"
-	line "おくへ いったけど"
+	para "しゅぎょう"
+	line "するって"
+	cont "おくへ いったけど"
 	cont "どうしてる かな？"
 	done
 
@@ -92,15 +96,20 @@ SupernerdMarkusSeenText:
 	done
 
 SupernerdMarkusBeatenText:
-	text "ひとちがい だった…"
+	text "ひとちがい"
+	line "だった…"
 	done
 
 SupernerdMarkusAfterBattleText:
-	text "スリバチやま にきたら"
-	line "あいぼうと はぐれた…"
+	text "スリバチやま"
+	line "にきたら"
+	cont "あいぼうと"
+	cont "はぐれた…"
 
-	para "たきのぼりの シードラ"
-	line "つれた トレーナーを"
+	para "たきのぼりの"
+	line "シードラ"
+	cont "つれた トレーナー"
+	cont "を"
 	cont "みなかった か？"
 	done
 

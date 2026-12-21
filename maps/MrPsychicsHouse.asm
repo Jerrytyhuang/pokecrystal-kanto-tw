@@ -47,7 +47,8 @@ MrPsychicText1:
 
 	para "……わかったぞ！"
 
-	para "きみが欲しいのはこれだ"
+	para "きみが欲しいのはこ"
+	line "れだ"
 	done
 
 MrPsychicYellowText1:
@@ -62,8 +63,9 @@ MrPsychicYellowText2:
 	text "わざマシン29は"
 	line "サイコキネシス！"
 
-	para "相手のとくしゅ能力を"
-	line "下げることもある。"
+	para "相手のとくしゅ能力"
+	line "を"
+	cont "下げることもある。"
 	done
 
 MrPsychicText2:
@@ -71,7 +73,8 @@ MrPsychicText2:
 	line "サイコキネシス！"
 
 	para "相手の特防を"
-	line "下げることもあるぞ。"
+	line "下げることもあるぞ"
+	cont "。"
 	done
 
 MrPsychicsHouse_MapEvents:

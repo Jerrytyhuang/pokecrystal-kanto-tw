@@ -14,21 +14,29 @@ OlivineLighthouse1FPokefanFScript:
 	jumptextfaceplayer OlivineLighthouse1FPokefanFText
 
 OlivineLighthouse1FSailorText:
-	text "みんな この とうだいで"
-	line "きたえて いるのよ。"
+	text "みんな この"
+	line "とうだいで"
+	cont "きたえて"
+	cont "いるのよ。"
 
-	para "トレーナーが おおくて"
-	line "のぼるのが たいへん。"
+	para "トレーナーが"
+	line "おおくて"
+	cont "のぼるのが"
+	cont "たいへん。"
 	done
 
 OlivineLighthouse1FPokefanFText:
 	text "昔は よるになると"
-	line "ポケモンが アサギの"
-	cont "うみをてらしてたんだ。"
+	line "ポケモンが"
+	cont "アサギの"
+	cont "うみをてらしてたん"
+	cont "だ。"
 
 	para "この とうだいは"
-	line "その ポケモンを 記念"
-	cont "して たてられたのよ。"
+	line "その ポケモンを"
+	cont "記念"
+	cont "して たてられたの"
+	cont "よ。"
 	done
 
 OlivineLighthouse1F_MapEvents:

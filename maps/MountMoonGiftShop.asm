@@ -21,7 +21,8 @@ MountMoonGiftShopLassScript:
 
 MountMoonGiftShopLassText:
 	text "お日様がしずんだら"
-	line "ピッピが遊びに来るの"
+	line "ピッピが遊びに来る"
+	cont "の"
 	done
 
 MountMoonGiftShop_MapEvents:

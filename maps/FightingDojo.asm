@@ -22,18 +22,22 @@ FightingDojoFocusBand:
 FightingDojoBlackBeltText:
 	text "やあ！"
 
-	para "どうじょうの しはん"
-	line "カラテおうは いま"
-	cont "ジョウトでしゅぎょう中"
+	para "どうじょうの"
+	line "しはん"
+	cont "カラテおうは いま"
+	cont "ジョウトでしゅぎょ"
+	cont "う中"
 	done
 
 FightingDojoSign1Text:
 	text "おこなった ことが"
-	line "そのまま 変えるぞ！"
+	line "そのまま"
+	cont "変えるぞ！"
 	done
 
 FightingDojoSign2Text:
-	text "あちこちにてきがいる！"
+	text "あちこちにてきがい"
+	line "る！"
 	done
 
 FightingDojo_MapEvents:

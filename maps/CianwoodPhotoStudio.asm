@@ -34,7 +34,8 @@ CianwoodPhotoStudioFishingGuruText_Question:
 	done
 
 CianwoodPhotoStudioFishingGuruText_Yes:
-	text "よし！笑ってチーズ！"
+	text "よし！笑ってチーズ"
+	line "！"
 	done
 
 CianwoodPhotoStudioFishingGuruText_No:

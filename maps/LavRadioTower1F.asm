@@ -77,15 +77,19 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 
 LavRadioTower1FReceptionistText:
 	text "ようこそ！"
-	line "この階は自由に見学を"
+	line "この階は自由に見学"
+	cont "を"
 	done
 
 LavRadioTower1FOfficerText:
 	text "すみません、今は"
-	line "1階のみ公開中です。"
+	line "1階のみ公開中です"
+	cont "。"
 
-	para "ジョウトのラジオとうが"
-	line "悪者にせんりょうされて"
+	para "ジョウトのラジオと"
+	line "うが"
+	cont "悪者にせんりょうさ"
+	cont "れて"
 	cont "警備を強化中です。"
 	done
 
@@ -98,13 +102,15 @@ LavRadioTower1FSuperNerd1Text:
 	done
 
 LavRadioTower1FGentlemanText:
-	text "ああ、大変なことに！"
+	text "ああ、大変なことに"
+	line "！"
 
 	para "発電所が止まって"
 	line "放送できないんだ。"
 
 	para "このままじゃ私の"
-	line "努力がみずのあわだ！"
+	line "努力がみずのあわだ"
+	cont "！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
@@ -112,8 +118,10 @@ LavRadioTower1FGentlemanText_ReturnedMachinePart:
 	line "発電所を直した"
 	cont "<PLAY_G>だね！"
 
-	para "おかげでクビにならず"
-	line "に済んだ！大恩人だ！"
+	para "おかげでクビになら"
+	line "ず"
+	cont "に済んだ！"
+	cont "大恩人だ！"
 
 	para "お礼にこれを"
 	line "受け取ってくれ。"
@@ -128,21 +136,26 @@ LavRadioTower1FGentlemanText_GotExpnCard:
 
 LavRadioTower1FSuperNerd2Text:
 	text "やあ！ぼくは"
-	line "音楽ディレクターさ！"
+	line "音楽ディレクターさ"
+	cont "！"
 
 	para "おや？ポケギアで"
-	line "番組がきけないのか？"
+	line "番組がきけないのか"
+	cont "？"
 
 	para "拡張カードがあれば"
-	line "きけるようになるよ！"
+	line "きけるようになるよ"
+	cont "！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
 	text "やあ！ぼくは"
-	line "音楽ディレクターさ！"
+	line "音楽ディレクターさ"
+	cont "！"
 
-	para "流れるすてきな音楽は"
-	line "ぼくの担当なのさ！"
+	para "流れるすてきな音楽"
+	line "は"
+	cont "ぼくの担当なのさ！"
 
 	para "ラジオをつけて"
 	line "楽しんでね！"
@@ -159,15 +172,17 @@ LavRadioTower1FDirectoryText:
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "20シーエイチ:ポケモン"
-	line "の笛の優しい音色"
+	text "20シーエイチ:ポケ"
+	line "モン"
+	cont "の笛の優しい音色"
 
 	para "ポケモンも元気に！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
 	text "たなにたくさんの"
-	line "シーディーとビデオがある。"
+	line "シーディーとビデオ"
+	cont "がある。"
 
 	para "ここは資料室"
 	line "みたいだ。"

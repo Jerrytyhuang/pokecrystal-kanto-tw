@@ -44,26 +44,34 @@ MrFujisHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrFujisHouseSuperNerdText:
-	text "フジ老人はここですが"
-	line "いまはるすにしている。"
+	text "フジ老人はここです"
+	line "が"
+	cont "いまはるすにしてい"
+	cont "る。"
 
-	para "たましいのいえにいるよ"
+	para "たましいのいえにい"
+	line "るよ"
 	done
 
 MrFujisHouseLassText:
-	text "ポケモンをすててしまう"
-	line "つめたいひともいます。"
+	text "ポケモンをすててし"
+	line "まう"
+	cont "つめたいひともいま"
+	cont "す。"
 
 	para "おじいさんはそんな"
-	line "ポケモンをせわしている"
+	line "ポケモンをせわして"
+	cont "いる"
 	done
 
 MrFujisPsyduckText:
-	text "コダック「グ、グァ？"
+	text "コダック「グ、"
+	line "グァ？"
 	done
 
 MrFujisNidorinoText:
-	text "ニドリーノ「グオッ！"
+	text "ニドリーノ「グオッ"
+	line "！"
 	done
 
 MrFujisPidgeyText:

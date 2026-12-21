@@ -148,7 +148,8 @@ CeruleanCityHiddenBerserkGene:
 	hiddenitem BERSERK_GENE, EVENT_FOUND_BERSERK_GENE_IN_CERULEAN_CITY
 
 CeruleanCityCooltrainerMText1:
-	text "カントーの発電所かい"
+	text "カントーの発電所か"
+	line "い"
 
 	para "ここから東へ進んだ"
 	line "9番道路の先だよ。"
@@ -172,7 +173,8 @@ CeruleanCitySuperNerdText:
 	done
 
 CeruleanCitySlowbroText:
-	text "ヤドラン:ヤドーン？"
+	text "ヤドラン:ヤドーン"
+	line "？"
 	done
 
 CeruleanCityCooltrainerFText1:
@@ -182,7 +184,8 @@ CeruleanCityCooltrainerFText1:
 
 CeruleanCityCooltrainerFText2:
 	text "ヤドラン！"
-	line "ねんりきを見せてやれ"
+	line "ねんりきを見せてや"
+	cont "れ"
 	done
 
 CeruleanCityCooltrainerFText3:
@@ -190,8 +193,9 @@ CeruleanCityCooltrainerFText3:
 	done
 
 CeruleanCityFisherText:
-	text "ハナダジムのカスミの"
-	line "大ファンなのよ！"
+	text "ハナダジムのカスミ"
+	line "の"
+	cont "大ファンなのよ！"
 	done
 
 CeruleanCityFisherRocketTipText:
@@ -201,9 +205,11 @@ CeruleanCityFisherRocketTipText:
 	done
 
 CeruleanCityYoungsterText1:
-	text "昔ここにどうくつがあって"
-	line "ものすごく強い"
-	cont "ポケモンがいたんだ。"
+	text "昔ここにどうくつが"
+	line "あって"
+	cont "ものすごく強い"
+	cont "ポケモンがいたんだ"
+	cont "。"
 	done
 
 CeruleanCityYoungsterText2:
@@ -221,8 +227,9 @@ CeruleanCitySignText:
 	done
 
 CeruleanGymSignText:
-	text "ハナダ ポケモンジム"
-	line "リーダー:カスミ"
+	text "ハナダ ポケモンジ"
+	line "ム"
+	cont "リーダー:カスミ"
 
 	para "おてんば人魚"
 	done
@@ -231,7 +238,8 @@ CeruleanBikeShopSignText:
 	text "はり紙がある……"
 
 	para "サイクルショップは"
-	line "コガネへ移転した……"
+	line "コガネへ移転した…"
+	cont "…"
 	done
 
 CeruleanPoliceSignText:
@@ -244,11 +252,13 @@ CeruleanPoliceSignText:
 	done
 
 CeruleanCapeSignText:
-	text "この先 ハナダみさき"
+	text "この先 ハナダみさ"
+	line "き"
 	done
 
 CeruleanLockedDoorText:
-	text "かぎがかかってる……"
+	text "かぎがかかってる…"
+	line "…"
 	done
 
 CeruleanCity_MapEvents:

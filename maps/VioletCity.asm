@@ -180,13 +180,15 @@ VioletCitySpinningEarl_MovementData:
 Text_EarlAsksIfYouBeatFalkner:
 	text "ハロー！"
 	line "トレーナーですか？"
-	para "ジムリーダーにかって"
-	line "きましたか？"
+	para "ジムリーダーにかっ"
+	line "て"
+	cont "きましたか？"
 	done
 
 Text_VeryNiceIndeed:
 	text "オーララ！"
-	line "とってもナイスですね！"
+	line "とってもナイスです"
+	cont "ね！"
 	done
 
 Text_FollowEarl:
@@ -203,25 +205,30 @@ Text_HereTeacherIAm:
 	done
 
 VioletCityLassText:
-	text "マダツボミのとうには"
-	line "ゴーストがでるって。"
-	para "ノーマルタイプのわざは"
-	line "ゴーストには"
+	text "マダツボミのとうに"
+	line "は"
+	cont "ゴーストがでるって"
+	cont "。"
+	para "ノーマルタイプのわ"
+	line "ざは"
+	cont "ゴーストには"
 	cont "きかないらしいよ。"
 	done
 
 VioletCitySuperNerdText:
 	text "やあ、ポケモンの"
 	line "トレーナーかい？"
-	para "ここのジムリーダーに"
-	line "かてれば"
+	para "ここのジムリーダー"
+	line "に"
+	cont "かてれば"
 	cont "いちにんまえだよ！"
 	done
 
 VioletCityGrampsText:
 	text "キキョウジムの"
 	line "ハヤトは"
-	cont "すごいトレーナーさ！"
+	cont "すごいトレーナーさ"
+	cont "！"
 	para "お父さんのジムを"
 	line "ひきついで"
 	cont "がんばってるんだ。"
@@ -231,7 +238,8 @@ VioletCityYoungsterText:
 	text "むこうでうごく木を"
 	line "みたんだよ！"
 	para "さわったら"
-	line "くねくねおどりだした！"
+	line "くねくねおどりだし"
+	cont "た！"
 	cont "かっこいいな！"
 	done
 
@@ -242,15 +250,18 @@ VioletCitySignText:
 	done
 
 VioletGymSignText:
-	text "キキョウ ポケモンジム"
-	line "リーダー ハヤト"
-	para "かれいな飛行ポケモン"
-	line "のつかいて！"
+	text "キキョウ"
+	line "ポケモンジム"
+	cont "リーダー ハヤト"
+	para "かれいな飛行ポケモ"
+	line "ン"
+	cont "のつかいて！"
 	done
 
 SproutTowerSignText:
 	text "マダツボミのとう"
-	para "ポケモンのみちをしる"
+	para "ポケモンのみちをし"
+	line "る"
 	done
 
 EarlsPokemonAcademySignText:

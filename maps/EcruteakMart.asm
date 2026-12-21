@@ -22,10 +22,12 @@ EcruteakMartGrannyScript:
 
 EcruteakMartSuperNerdText:
 	text "おれのイーブイは"
-	line "エーフィに進化した。"
+	line "エーフィに進化した"
+	cont "。"
 
 	para "でも友達のは"
-	line "ブラッキーになった。"
+	line "ブラッキーになった"
+	cont "。"
 
 	para "同じように育てた"
 	line "はずなのになあ……"
@@ -33,8 +35,9 @@ EcruteakMartSuperNerdText:
 	done
 
 EcruteakMartGrannyText:
-	text "元気のかけらがあれば"
-	line "ひんしのポケモンも"
+	text "元気のかけらがあれ"
+	line "ば"
+	cont "ひんしのポケモンも"
 	cont "すぐ元気だぞ。"
 	done
 

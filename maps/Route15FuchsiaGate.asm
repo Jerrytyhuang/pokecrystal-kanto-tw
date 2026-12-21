@@ -11,10 +11,12 @@ Route15FuchsiaGateOfficerScript:
 
 Route15FuchsiaGateOfficerText:
 	text "ポケモンずかんを"
-	line "つくっているのかい？"
+	line "つくっているのかい"
+	cont "？"
 
 	para "すごいなあ。"
-	line "あきらめずがんばれよ！"
+	line "あきらめずがんばれ"
+	cont "よ！"
 	done
 
 Route15FuchsiaGate_MapEvents:

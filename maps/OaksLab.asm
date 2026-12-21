@@ -325,34 +325,42 @@ OaksLabOakThisIsTheOneText:
 	done
 
 OaksLabOakTakePikachuText:
-	text "オーキド「もっていけ、"
-	line "きみの ものだ！"
+	text "オーキド「もってい"
+	line "け、"
+	cont "きみの ものだ！"
 	done
 
 OaksLabOakAfterGiveText:
 	text "オーキド「野生の"
-	line "ポケモンが でたら、"
+	line "ポケモンが"
+	cont "でたら、"
 	para "きみの ポケモンで"
 	line "たた変える ぞ！"
 
-	para "そして つぎの まちへ"
-	line "すすむ のだ。"
+	para "そして つぎの"
+	line "まちへ"
+	cont "すすむ のだ。"
 	done
 
 OaksLabRivalWantsOneText:
-	text "？？？「じいちゃん！"
-	line "まちくたびれた ぞ！"
+	text "？？？「じいちゃん"
+	line "！"
+	cont "まちくたびれた"
+	cont "ぞ！"
 
-	para "おれにも ポケモンを"
-	line "くれよ！"
+	para "おれにも"
+	line "ポケモンを"
+	cont "くれよ！"
 	done
 
 OaksLabOakWhoIsHeText:
-	text "オーキド「おお、これは"
-	line "わしの まごじゃ。"
+	text "オーキド「おお、"
+	line "これは"
+	cont "わしの まごじゃ。"
 
-	para "名前は なんといった"
-	line "かな？"
+	para "名前は なんといっ"
+	line "た"
+	cont "かな？"
 	done
 
 OaksLabOakRivalNamedText:
@@ -360,12 +368,15 @@ OaksLabOakRivalNamedText:
 	line "<RIVAL> だ！"
 
 	para "この イーブイは"
-	line "<RIVAL> に やろう。"
+	line "<RIVAL> に"
+	cont "やろう。"
 	done
 
 OaksLabRivalTakesEeveeText:
-	text "<RIVAL>「やったぜ！"
-	line "イーブイ もらうぞ！"
+	text "<RIVAL>「やったぜ"
+	line "！"
+	cont "イーブイ"
+	cont "もらうぞ！"
 
 	para "<PLAYER>、"
 	line "じゃまするな よ！"
@@ -375,19 +386,23 @@ OaksLabRivalChallengeText:
 	text "<RIVAL>「まてよ、"
 	line "<PLAYER>！"
 
-	para "どっちの ポケモンが"
-	line "強いか"
-	cont "くらべて みようぜ！"
+	para "どっちの"
+	line "ポケモンが"
+	cont "強いか"
+	cont "くらべて"
+	cont "みようぜ！"
 	done
 
 OaksLabRivalWinText:
 	text "なんだと！？"
-	line "イーブイが まけた？"
+	line "イーブイが"
+	cont "まけた？"
 	done
 
 OaksLabRivalLossText:
 	text "ハハッ！"
-	line "イーブイの ほうが強い"
+	line "イーブイの"
+	cont "ほうが強い"
 	done
 
 OaksLabRivalAfterWinText:
@@ -397,8 +412,9 @@ OaksLabRivalAfterWinText:
 	line "もっと つよく"
 	cont "してやる ぜ！"
 
-	para "<PLAYER> じいちゃん！"
-	line "またな！"
+	para "<PLAYER> じいちゃ"
+	line "ん！"
+	cont "またな！"
 	done
 
 OaksLabRivalAfterLossText:
@@ -407,15 +423,19 @@ OaksLabRivalAfterLossText:
 	cont "ほうが 強いだろ！"
 
 	para "たくさん 戦って"
-	line "もっと つよくするぜ！"
+	line "もっと つよくする"
+	cont "ぜ！"
 
-	para "<PLAYER> じいちゃん！"
-	line "またな！"
+	para "<PLAYER> じいちゃ"
+	line "ん！"
+	cont "またな！"
 	done
 
 OaksLabOakGoToViridianText:
-	text "オーキド「きたのトキワ"
-	line "へ いって 見るのだ。"
+	text "オーキド「きたのト"
+	line "キワ"
+	cont "へ いって"
+	cont "見るのだ。"
 	done
 
 OaksLabOakBeforeStarterText:
@@ -431,32 +451,42 @@ OaksLabDeliverParcelText1:
 	line "<PLAYER>！"
 
 	para "わしの あいぼうも"
-	line "きみが すき みたいだ。"
+	line "きみが すき"
+	cont "みたいだ。"
 
-	para "トレーナーのさいのうが"
-	line "ある ぞ！"
+	para "トレーナーのさいの"
+	line "うが"
+	cont "ある ぞ！"
 
 	para "なに？ わしに"
-	line "わたすもの が ある？"
+	line "わたすもの が"
+	cont "ある？"
 
 	para "<PLAYER>はおとどけ"
-	line "を オーキドに わたした"
+	line "を オーキドに"
+	cont "わたした"
 	done
 
 OaksLabDeliverParcelText2:
-	text "おお！ たのんでおいた"
-	line "とくせい ボールだ！"
-	para "ありがとう <PLAYER>！"
+	text "おお！ たのんでお"
+	line "いた"
+	cont "とくせい"
+	cont "ボールだ！"
+	para "ありがとう"
+	line "<PLAYER>！"
 	done
 
 OaksLabGivePokedexText:
 	text "そうだ、ひとつ"
 	line "たのみが ある。"
 
-	para "これがポケモンずかん。"
-	line "見つけた ポケモンや"
-	para "つかまえた ポケモンが"
-	line "記録 される。"
+	para "これがポケモンずか"
+	line "ん。"
+	cont "見つけた"
+	cont "ポケモンや"
+	para "つかまえた"
+	line "ポケモンが"
+	cont "記録 される。"
 
 	para "この み完成の"
 	line "ずかんを完成させて"
@@ -464,7 +494,8 @@ OaksLabGivePokedexText:
 
 OaksLabGotPokedexText:
 	text "<PLAYER>は"
-	line "ずかんを もらった！"
+	line "ずかんを"
+	cont "もらった！"
 	done
 
 OaksLabGiveBallsText:
@@ -472,7 +503,8 @@ OaksLabGiveBallsText:
 	line "わけて やろう。"
 
 	para "野生の ポケモンに"
-	line "なげて つかまえろ。"
+	line "なげて つかまえろ"
+	cont "。"
 	done
 
 OaksLabAfterBallsText:
@@ -486,65 +518,81 @@ OaksLabAfterBallsText:
 OaksLabOakCallsPlayerText:
 	text "オーキド「おお、"
 	line "<PLAYER>！"
-	cont "ちょうど よかった！"
+	cont "ちょうど"
+	cont "よかった！"
 	done
 
 OaksLabOakChampionText:
-	text "オーキド「<PLAYER>、"
-	line "でんどういり"
+	text "オーキド「<PLAYER>"
+	line "、"
+	cont "でんどういり"
 	cont "おめでとう！"
 
-	para "きみと ピカチュウは"
-	line "本当に すごいぞ！"
+	para "きみと ピカチュウ"
+	line "は"
+	cont "本当に すごいぞ！"
 
 	para "わしの でしの"
-	line "ウツギ博士がジョウト"
+	line "ウツギ博士がジョウ"
+	cont "ト"
 	cont "の ワカバに いる。"
 
-	para "ジョウトにはカントーに"
-	line "いない ポケモンが"
+	para "ジョウトにはカント"
+	line "ーに"
+	cont "いない ポケモンが"
 	cont "たくさん いるぞ！"
 
-	para "ジョウトへいってみろ！"
-	line "これを やろう！"
+	para "ジョウトへいってみ"
+	line "ろ！"
+	cont "これを やろう！"
 	done
 
 OaksLabOakWaterfallText:
 	text "たきのぼり じゃ。"
-	line "たきを のぼれるぞ。"
+	line "たきを のぼれるぞ"
+	cont "。"
 
 	para "22ばん道路の"
-	line "うけつけから みなみへ"
+	line "うけつけから"
+	cont "みなみへ"
 	cont "むかうと、"
 
-	para "トージョウのたき を"
-	line "こえて ジョウトの"
-	cont "ワカバタウン じゃ！"
+	para "トージョウのたき"
+	line "を"
+	cont "こえて ジョウトの"
+	cont "ワカバタウン"
+	cont "じゃ！"
 
-	para "ウツギにも はなして"
-	line "おいて やろう！"
+	para "ウツギにも"
+	line "はなして"
+	cont "おいて やろう！"
 	done
 
 OaksLabOakGoToJohtoText:
-	text "オーキド「22ばんから"
-	line "みなみへ すすめば"
+	text "オーキド「22ばんか"
+	line "ら"
+	cont "みなみへ すすめば"
 	cont "ジョウト じゃ！"
 
 	para "ウツギ博士が"
-	line "ワカバで まってるぞ！"
+	line "ワカバで"
+	cont "まってるぞ！"
 	done
 
 OaksLabOakCheckDexText:
-	text "オーキド「そうじゃ、"
-	line "ずかんの ぐあいは"
+	text "オーキド「そうじゃ"
+	line "、"
+	cont "ずかんの ぐあいは"
 	cont "どうじゃ？"
 
-	para "みせて くれるかな？"
+	para "みせて くれるかな"
+	line "？"
 	done
 
 OaksLabOakAfterDexText:
 	text "オーキド「野生の"
-	line "ポケモンが でたら、"
+	line "ポケモンが"
+	cont "でたら、"
 	para "きみの ポケモンで"
 	line "たた変える ぞ！"
 
@@ -555,44 +603,53 @@ OaksLabOakAfterDexText:
 OaksLabRivalWaitingText:
 	text "<RIVAL>「おい、"
 	line "<PLAYER>！"
-	para "じいちゃん まだかよ！"
+	para "じいちゃん"
+	line "まだかよ！"
 	done
 
 OaksLabRivalAfterText:
 	text "<RIVAL>:"
 	line "おれの ポケモンの"
-	cont "ほうが つよそうだぜ！"
+	cont "ほうが つよそうだ"
+	cont "ぜ！"
 	done
 
 OaksAssistant1Text:
 	text "博士の ラジオは"
-	line "ここでは きけません。"
+	line "ここでは"
+	cont "きけません。"
 
-	para "ききたかった のになあ"
-	line "ざんねん。"
+	para "ききたかった"
+	line "のになあ"
+	cont "ざんねん。"
 	done
 
 OaksAssistant2Text:
-	text "ずかんの しりょうが"
-	line "あつまって、"
+	text "ずかんの"
+	line "しりょうが"
+	cont "あつまって、"
 	para "博士の 研究が"
-	line "はかどって います。"
+	line "はかどって"
+	cont "います。"
 	done
 
 OaksAssistant3Text:
 	text "ないしょ だけど、"
 	line "オーキド博士の"
 	para "ラジオは じつは"
-	line "なまほうそうじゃない。"
+	line "なまほうそうじゃな"
+	cont "い。"
 	done
 
 OaksLabPoster1Text:
 	text "スタートボタンで"
-	line "メニューが ひらくぞ。"
+	line "メニューが"
+	cont "ひらくぞ。"
 	done
 
 OaksLabPoster2Text:
-	text "なかにレポートがある。"
+	text "なかにレポートがあ"
+	line "る。"
 
 	para "こまめに かいて"
 	line "おこう な。"
@@ -603,16 +660,18 @@ OaksLabTrashcanText:
 	done
 
 OaksLabPCText:
-	text "パソコンに メールが"
-	line "とどいて いる。"
+	text "パソコンに"
+	line "メールが"
+	cont "とどいて いる。"
 
 	para "……"
 
 	para "オーキド博士、"
 	line "研究は順調か？"
 
-	para "こちらもがんばってる。"
-	line "ナナミ"
+	para "こちらもがんばって"
+	line "る。"
+	cont "ナナミ"
 	done
 
 OaksLab_MapEvents:

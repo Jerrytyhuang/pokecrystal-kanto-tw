@@ -634,29 +634,36 @@ CameraGrunt1SeenText:
 	done
 
 CameraGrunt1BeatenText:
-	text "くそっ…しくじった…"
+	text "くそっ…しくじった"
+	line "…"
 	done
 
 CameraGrunt2SeenText:
 	text "おれの番だぜ！"
-	line "もうにげられないぞ！"
+	line "もうにげられないぞ"
+	cont "！"
 	done
 
 CameraGrunt2BeatenText:
-	text "像の中にかんしカメラが"
-	line "しかけてあるのだ。"
+	text "像の中にかんしカメ"
+	line "ラが"
+	cont "しかけてあるのだ。"
 
-	para "秘密スイッチをおさぬ"
-	line "限り何度でも"
+	para "秘密スイッチをおさ"
+	line "ぬ"
+	cont "限り何度でも"
 	cont "現れるぞ。"
 	done
 
 ScientistJedSeenText:
-	text "ここは昔、にんじゃの"
-	line "かくれがだったのだ。"
+	text "ここは昔、"
+	line "にんじゃの"
+	cont "かくれがだったのだ"
+	cont "。"
 
-	para "しんにゅう者をまどわすわなが"
-	line "あちこちにあるぞ。"
+	para "しんにゅう者をまど"
+	line "わすわなが"
+	cont "あちこちにあるぞ。"
 	done
 
 ScientistJedBeatenText:
@@ -664,8 +671,9 @@ ScientistJedBeatenText:
 	done
 
 ScientistJedAfterBattleText:
-	text "よし、アジトの秘密を"
-	line "教えてやろう。"
+	text "よし、アジトの秘密"
+	line "を"
+	cont "教えてやろう。"
 
 	para "前のゆかにあるのは"
 	line "ワープパネルだ。"
@@ -682,8 +690,10 @@ GruntM16SeenText:
 	para "度胸があるならあと"
 	line "一歩進んでみろ。"
 
-	para "ゆかにはわながびっしり"
-	line "しかけてあるからな！"
+	para "ゆかにはわながびっ"
+	line "しり"
+	cont "しかけてあるからな"
+	cont "！"
 	done
 
 GruntM16BeatenText:
@@ -691,8 +701,10 @@ GruntM16BeatenText:
 	done
 
 GruntM16AfterBattleText:
-	text "どこにわながあるかは"
-	line "おれにも分からんのだ。"
+	text "どこにわながあるか"
+	line "は"
+	cont "おれにも分からんの"
+	cont "だ。"
 
 	para "勇気を出して自分で"
 	line "歩いて見るんだな。"
@@ -711,7 +723,8 @@ TeamRocketBaseB1FSecretSwitchText:
 	done
 
 TeamRocketBaseB1FSwitchOffText:
-	text "スイッチは切ってある"
+	text "スイッチは切ってあ"
+	line "る"
 	done
 
 TeamRocketBaseB1F_MapEvents:

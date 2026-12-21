@@ -49,12 +49,14 @@ SupernerdHughSeenText:
 	done
 
 SupernerdHughBeatenText:
-	text "すまん、ひとちがいだ。"
+	text "すまん、ひとちがい"
+	line "だ。"
 	done
 
 SupernerdHughAfterBattleText:
 	text "スリバチやまを"
-	line "しらべているんだが。"
+	line "しらべているんだが"
+	cont "。"
 
 	para "かいりきのヤドンを"
 	line "つれたトレーナーを"

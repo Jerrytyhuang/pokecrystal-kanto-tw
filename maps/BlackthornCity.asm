@@ -143,38 +143,47 @@ BlackthornCityMartSign:
 	jumpstd MartSignScript
 
 Text_ClairIsOut:
-	text "もうしわけありません。"
+	text "もうしわけありませ"
+	line "ん。"
 
-	para "リーダーのイブキなら"
-	line "ジムのうらのりゅうの"
+	para "リーダーのイブキな"
+	line "ら"
+	cont "ジムのうらのりゅう"
+	cont "の"
 	cont "あなにいきました。"
 
-	para "いつもどってくるかは"
-	line "わかりません。"
+	para "いつもどってくるか"
+	line "は"
+	cont "わかりません。"
 	done
 
 Text_ClairIsIn:
 	text "リーダーのイブキが"
 	line "まっていますよ。"
 
-	para "まあ、ふつうのやつじゃ"
-	line "かてないだろうけどな。"
+	para "まあ、ふつうのやつ"
+	line "じゃ"
+	cont "かてないだろうけど"
+	cont "な。"
 	done
 
 Text_ClairIsBeaten:
-	text "イブキに勝つたのか？"
+	text "イブキに勝つたのか"
+	line "？"
 
 	para "そりゃすごい！"
 
 	para "ワタルいがいには"
-	line "だれにもまけたことが"
+	line "だれにもまけたこと"
+	cont "が"
 	cont "ないってきいたぞ。"
 	done
 
 BlackthornGrampsRefusesEntryText:
 	text "だめだ。えらばれた"
 	line "ものしかここでは"
-	cont "しゅぎょうできない。"
+	cont "しゅぎょうできない"
+	cont "。"
 	done
 
 BlackthornGrampsGrantsEntryText:
@@ -188,13 +197,15 @@ BlackthornGrampsGrantsEntryText:
 
 BlackBeltText_WeirdRadio:
 	text "ラジオこわれたか？"
-	line "最近へんのでんぱしか"
+	line "最近へんのでんぱし"
+	cont "か"
 	cont "きこえないんだ。"
 	done
 
 BlackBeltText_VoicesInMyHead:
 	text "うわっ！頭の中に"
-	line "へんのこえがきこえる！"
+	line "へんのこえがきこえ"
+	cont "る！"
 
 	para "あれ？ラジオを"
 	line "きいてただけか！"
@@ -206,8 +217,10 @@ BlackthornCooltrainerF1Text:
 	done
 
 BlackthornYoungsterText:
-	text "ドラゴンつかいはみんな"
-	line "フスベしゅっしんだ。"
+	text "ドラゴンつかいはみ"
+	line "んな"
+	cont "フスベしゅっしんだ"
+	cont "。"
 	done
 
 MeetSantosText:
@@ -228,8 +241,9 @@ SantosGaveGiftText:
 
 	para "のろいのおふだ……"
 
-	para "ゴーストタイプのわざが"
-	line "つよくなるよ……"
+	para "ゴーストタイプのわ"
+	line "ざが"
+	cont "つよくなるよ……"
 
 	para "なんだか"
 	line "ぶきみだよね……"
@@ -255,13 +269,15 @@ BlackthornCooltrainerF2Text:
 	line "からきたの？"
 
 	para "すごく強い"
-	line "トレーナーなんだね！"
+	line "トレーナーなんだね"
+	cont "！"
 	done
 
 BlackthornCitySignText:
 	text "フスベシティ"
 
-	para "しずかな山あいのまち"
+	para "しずかな山あいのま"
+	line "ち"
 	done
 
 BlackthornGymSignText:
@@ -277,14 +293,17 @@ MoveDeletersHouseSignText:
 	done
 
 DragonDensSignText:
-	text "このさきりゅうのあな"
+	text "このさきりゅうのあ"
+	line "な"
 	done
 
 BlackthornCityTrainerTipsText:
-	text "おとくなけいじばん！"
+	text "おとくなけいじばん"
+	line "！"
 
-	para "ポケモンにきせきのみを"
-	line "もたせておくと"
+	para "ポケモンにきせきの"
+	line "みを"
+	cont "もたせておくと"
 
 	para "すべてのいじょうを"
 	line "なおしてくれるぞ。"

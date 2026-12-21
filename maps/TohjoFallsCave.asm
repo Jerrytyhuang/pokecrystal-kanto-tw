@@ -43,36 +43,46 @@ TohjoFallsCaveRadioScript:
 	end
 
 TohjoFallsCaveGiovanniIntroText:
-	text "た昨日えのほらあなを"
-	line "見つけるとはな。"
+	text "た昨日えのほらあな"
+	line "を"
+	cont "見つけるとはな。"
 
 	para "……きこえるか？"
-	line "ラジオからのよびかけが"
+	line "ラジオからのよびか"
+	cont "けが"
 
-	para "ロケットだんはきえても"
-	line "オレの力はそのまま"
+	para "ロケットだんはきえ"
+	line "ても"
+	cont "オレの力はそのまま"
 
 	para "もういちどサカキに"
-	line "いどむかくごはあるか？"
+	line "いどむかくごはある"
+	cont "か？"
 	done
 
 TohjoFallsCaveGiovanniAcceptText:
 	text "いいだろう！"
-	line "じつりょくをみせろ！"
+	line "じつりょくをみせろ"
+	cont "！"
 	done
 
 TohjoFallsCaveGiovanniWinText:
 	text "……みごとだ！"
-	line "ここまでたどりついた"
-	cont "ここまでのうでまえだな。"
+	line "ここまでたどりつい"
+	cont "た"
+	cont "ここまでのうでまえ"
+	cont "だな。"
 	done
 
 TohjoFallsCaveGiovanniAfterText:
-	text "このラジオがなりつづけ"
-	line "ているかぎり、"
+	text "このラジオがなりつ"
+	line "づけ"
+	cont "ているかぎり、"
 
-	para "オレはここでいつでも"
-	line "おまえをまちつづける。"
+	para "オレはここでいつで"
+	line "も"
+	cont "おまえをまちつづけ"
+	cont "る。"
 	done
 
 TohjoFallsCaveGiovanniDeclineText:
@@ -81,11 +91,14 @@ TohjoFallsCaveGiovanniDeclineText:
 	done
 
 TohjoFallsCaveRadioText:
-	text "ザザッ……ザザッ……"
-	line "ロケットだんほうそうだ"
+	text "ザザッ……ザザッ…"
+	line "…"
+	cont "ロケットだんほうそ"
+	cont "うだ"
 
 	para "サカキさま……"
-	line "どうかおかえりください"
+	line "どうかおかえりくだ"
+	cont "さい"
 	done
 
 TohjoFallsCave_MapEvents:

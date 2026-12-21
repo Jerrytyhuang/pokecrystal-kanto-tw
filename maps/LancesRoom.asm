@@ -211,25 +211,31 @@ LanceBattleIntroText:
 	para "<PLAY_G>！"
 
 	para "いたぞ。"
-	line "きみのじつりょくなら"
+	line "きみのじつりょくな"
+	cont "ら"
 
-	para "かならずここへくると"
-	line "しんじていた。"
+	para "かならずここへくる"
+	line "と"
+	cont "しんじていた。"
 
 	para "いまさら"
 	line "言葉はいらぬ。"
 	cont "どちらが強いか"
 
 	para "勝負で"
-	line "きめようではないか。"
+	line "きめようではないか"
+	cont "。"
 	cont "さい今日トレーナー"
 
-	para "そしてポケモンリーグ"
-	line "チャンピオンとして…"
+	para "そしてポケモンリー"
+	line "グ"
+	cont "チャンピオンとして"
+	cont "…"
 	done
 
 LanceBattleWinText:
-	text "ドラゴンつかいのワタル"
+	text "ドラゴンつかいのワ"
+	line "タル"
 
 	para "いどみをうけよう！"
 	line "……おわったな。"
@@ -239,23 +245,27 @@ LanceBattleWinText:
 	cont "まけてくやしいとは"
 
 	para "おもわない。"
-	line "むしろ、うれしいぞ。"
+	line "むしろ、うれしいぞ"
+	cont "。"
 	cont "新しい王者の"
 	done
 
 LanceBattleAfterText:
-	text "たんじょうにたちあえ"
+	text "たんじょうにたちあ"
+	line "え"
 
 	para "てよかった！"
 	line "……ふう。"
 
 	para "本当につよく"
 	line "なったな<PLAY_G>。"
-	cont "きみのつよくまっすぐ"
+	cont "きみのつよくまっす"
+	cont "ぐ"
 
 	para "な心にポケモンが"
 	line "答えたんだ。"
-	cont "これからもポケモンと"
+	cont "これからもポケモン"
+	cont "と"
 	done
 
 LancesRoomMaryOhNoOakText:
@@ -270,7 +280,8 @@ LancesRoomOakCongratulationsText:
 	text "オーキド博士が歩く"
 	line "<PLAY_G>！"
 
-	para "のがおそいからよ……"
+	para "のがおそいからよ…"
+	line "…"
 
 	para "オーキド「おお、"
 	line "ひさしぶりじゃな。"
@@ -280,8 +291,10 @@ LancesRoomOakCongratulationsText:
 
 	para "リーグせいは"
 	line "みごとじゃぞ！"
-	cont "ポケモンへのどりょく"
-	cont "しんらいとあいじょう"
+	cont "ポケモンへのどりょ"
+	cont "く"
+	cont "しんらいとあいじょ"
+	cont "う"
 
 	para "があればこそじゃ。"
 	line "ポケモンたちも"

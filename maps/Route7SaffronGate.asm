@@ -26,16 +26,20 @@ Route7SaffronGuardPowerPlantText:
 	text "発電所のじけん"
 	line "きいたか？"
 
-	para "ひがしにあるシオンの"
-	line "ちかくさ。"
+	para "ひがしにあるシオン"
+	line "の"
+	cont "ちかくさ。"
 	done
 
 Route7SaffronGuardSeriousText:
 	text "けいびの仕事は"
-	line "まじめにやってるぞ。"
+	line "まじめにやってるぞ"
+	cont "。"
 
-	para "おっ！ずかんがあるな。"
-	line "よし、とおっていいぞ。"
+	para "おっ！ずかんがある"
+	line "な。"
+	cont "よし、とおっていい"
+	cont "ぞ。"
 	done
 
 Route7SaffronGate_MapEvents:

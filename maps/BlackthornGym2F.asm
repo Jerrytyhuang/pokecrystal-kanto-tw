@@ -81,7 +81,8 @@ TrainerCooltrainerfFran:
 CooltrainermCodySeenText:
 	text "みんながみんな"
 	line "ドラゴンポケモンを"
-	cont "使ってるわけじゃない"
+	cont "使ってるわけじゃな"
+	cont "い"
 	done
 
 CooltrainermCodyBeatenText:
@@ -90,8 +91,9 @@ CooltrainermCodyBeatenText:
 	done
 
 CooltrainermCodyAfterBattleText:
-	text "りゅうつかい一族の者は"
-	line "長老に認められて"
+	text "りゅうつかい一族の"
+	line "者は"
+	cont "長老に認められて"
 
 	para "初めてドラゴンを"
 	line "あ使うことが"
@@ -108,12 +110,15 @@ CooltrainerfFranSeenText:
 	done
 
 CooltrainerfFranBeatenText:
-	text "あうっ……負けたわ…"
+	text "あうっ……"
+	line "負けたわ…"
 	done
 
 CooltrainerfFranAfterBattleText:
-	text "まずい……イブキ様に"
-	line "おこられちゃうわ……"
+	text "まずい……"
+	line "イブキ様に"
+	cont "おこられちゃうわ…"
+	cont "…"
 	done
 
 BlackthornGym2FBoulderFellText:

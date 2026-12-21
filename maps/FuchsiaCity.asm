@@ -53,40 +53,48 @@ FuchsiaCityFruitTree:
 FuchsiaCityYoungsterText:
 	text "いまの四天王には"
 	line "昔セキチクジムの"
-	cont "リーダーだったひとよ。"
+	cont "リーダーだったひと"
+	cont "よ。"
 	done
 
 FuchsiaCityPokefanMText:
 	text "キョウがいってから"
-	line "むすめがジムリーダーを"
-	cont "ひきついだんだって。"
+	line "むすめがジムリーダ"
+	cont "ーを"
+	cont "ひきついだんだって"
+	cont "。"
 	done
 
 FuchsiaCityTeacherText:
 	text "サファリゾーンが"
 	line "しまっちゃった……"
-	cont "ゆうめいだったのにね。"
+	cont "ゆうめいだったのに"
+	cont "ね。"
 	done
 
 FuchsiaCitySignText:
 	text "セキチクシティ"
 
-	para "みよ！これがじょうねつ"
-	line "のセキチクいろだ！"
+	para "みよ！これがじょう"
+	line "ねつ"
+	cont "のセキチクいろだ！"
 	done
 
 FuchsiaGymSignText:
 	text "セキチクシティジム"
 	line "リーダー:アンズ"
 
-	para "どくをしこむにんじゃ"
+	para "どくをしこむにんじ"
+	line "ゃ"
 	done
 
 SafariZoneOfficeSignText:
-	text "おしらせがはってある…"
+	text "おしらせがはってあ"
+	line "る…"
 
 	para "サファリゾーンは"
-	line "ただいまきゅうぎょう"
+	line "ただいまきゅうぎょ"
+	cont "う"
 	cont "ちゅうです。"
 	done
 
@@ -103,10 +111,12 @@ SafariZoneClosedSignText:
 	done
 
 NoLitteringSignText:
-	text "ゴミはすてないこと。"
+	text "ゴミはすてないこと"
+	line "。"
 
 	para "ゴミは自分で"
-	line "もちかえりましょう。"
+	line "もちかえりましょう"
+	cont "。"
 	done
 
 FuchsiaCity_MapEvents:

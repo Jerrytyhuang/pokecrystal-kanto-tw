@@ -132,8 +132,9 @@ SwimmermTuckerBeatenText:
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "かのじょとセキチクまで"
-	line "泳ぐことに…はあ…"
+	text "かのじょとセキチク"
+	line "まで"
+	cont "泳ぐことに…はあ…"
 	done
 
 SwimmerfDawnSeenText:
@@ -147,33 +148,41 @@ SwimmerfDawnBeatenText:
 	done
 
 SwimmerfDawnAfterBattleText:
-	text "セキチクからふたご島"
-	line "すぐそこなのに…"
+	text "セキチクからふたご"
+	line "島"
+	cont "すぐそこなのに…"
 
-	para "まったく、かれ氏って"
-	line "情けないわね！"
+	para "まったく、"
+	line "かれ氏って"
+	cont "情けないわね！"
 	done
 
 SwimmermJeromeSeenText:
-	text "泳ぐのはにがてなの。"
-	line "浅い所で遊んでるわ。"
+	text "泳ぐのはにがてなの"
+	line "。"
+	cont "浅い所で遊んでるわ"
+	cont "。"
 	done
 
 SwimmermJeromeBeatenText:
-	text "勝てると思ったのに。"
+	text "勝てると思ったのに"
+	line "。"
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "泳ぐのはにがてだけど"
-	line "海は大好きなの。"
+	text "泳ぐのはにがてだけ"
+	line "ど"
+	cont "海は大好きなの。"
 	done
 
 Route19Fisher1Text:
-	text "すみません、工事中で"
-	line "通行止めです。"
+	text "すみません、"
+	line "工事中で"
+	cont "通行止めです。"
 
 	para "グレン島へは"
-	line "マサラから南下して。"
+	line "マサラから南下して"
+	cont "。"
 	done
 
 Route19Fisher1Text_RocksCleared:
@@ -188,13 +197,15 @@ Route19Fisher2Text:
 
 Route19Fisher2Text_RocksCleared:
 	text "工事が終わったぞ。"
-	line "またつりができるな。"
+	line "またつりができるな"
+	cont "。"
 	done
 
 Route19SignText:
 	text "19ばんすいどう"
 
-	para "セキチクーふたごじま"
+	para "セキチクーふたごじ"
+	line "ま"
 	done
 
 CarefulSwimmingSignText:

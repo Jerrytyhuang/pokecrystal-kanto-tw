@@ -115,40 +115,50 @@ Route37HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_37_HIDDEN_ETHER
 
 TwinsAnnandanne1SeenText:
-	text "アン「アンと わたしは"
-	line "いき ぴったり なの！"
+	text "アン「アンと"
+	line "わたしは"
+	cont "いき ぴったり"
+	cont "なの！"
 	done
 
 TwinsAnnandanne1BeatenText:
 	text "二人「うーん…"
-	line "ちょっと 強いわね。"
+	line "ちょっと"
+	cont "強いわね。"
 	done
 
 TwinsAnnandanne1AfterBattleText:
 	text "アン「いもうとの"
-	line "こともポケモンのことも"
+	line "こともポケモンのこ"
+	cont "とも"
 	cont "ぜんぶ わかるの。"
 	done
 
 TwinsAnnandanne2SeenText:
-	text "アニ「アンと わたしは"
-	line "いき ぴったり なの！"
+	text "アニ「アンと"
+	line "わたしは"
+	cont "いき ぴったり"
+	cont "なの！"
 	done
 
 TwinsAnnandanne2BeatenText:
 	text "二人「うーん…"
-	line "ちょっと 強いわね。"
+	line "ちょっと"
+	cont "強いわね。"
 	done
 
 TwinsAnnandanne2AfterBattleText:
 	text "アニ「わたしたちと"
-	line "ポケモンの 気持ちは"
+	line "ポケモンの"
+	cont "気持ちは"
 	cont "ひとつ なの。"
 	done
 
 PsychicGregSeenText:
-	text "ポケモンは ねむると"
-	line "なにも できないぞ。"
+	text "ポケモンは"
+	line "ねむると"
+	cont "なにも できないぞ"
+	cont "。"
 
 	para "その こわさを"
 	line "みせて やる！"
@@ -169,7 +179,8 @@ MeetSunnyText:
 	text "ニチコ「やあ！"
 
 	para "にち曜日の"
-	line "ニチコ だよ。つまり"
+	line "ニチコ だよ。"
+	cont "つまり"
 	cont "今日は にち曜日！"
 	done
 
@@ -195,10 +206,12 @@ SunnyGaveGiftText:
 
 	para "……"
 
-	para "あっ！ おもいだした！"
+	para "あっ！ おもいだし"
+	line "た！"
 
 	para "電気 タイプの"
-	line "ポケモンに もたせて。"
+	line "ポケモンに"
+	cont "もたせて。"
 
 	para "ツキコねえちゃんが"
 	line "電気 わざが"
@@ -218,7 +231,8 @@ SunnySundayText:
 
 SunnyNotSundayText:
 	text "ニチコ「今日は"
-	line "にち曜日 じゃない？"
+	line "にち曜日"
+	cont "じゃない？"
 	cont "あれ… 忘れた！"
 	done
 

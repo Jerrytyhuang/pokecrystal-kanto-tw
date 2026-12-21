@@ -38,7 +38,8 @@ Chris:
 PewterPokecenter1FTeacherText:
 	text "……そうなんだ、"
 	line "グレンとうのジムも"
-	cont "なくなったんだって。"
+	cont "なくなったんだって"
+	cont "。"
 
 	para "本当におどろいた。"
 
@@ -52,8 +53,10 @@ PewterJigglypuffText:
 	done
 
 PewterPokecenter1FBugCatcherText:
-	text "プリンのうたを聞くと"
-	line "ほとんどのポケモンが"
+	text "プリンのうたを聞く"
+	line "と"
+	cont "ほとんどのポケモン"
+	cont "が"
 	cont "ねむくなるんだ。"
 
 	para "ねている間だけ"

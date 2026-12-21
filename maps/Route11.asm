@@ -84,8 +84,9 @@ YoungsterOwenAfterBattleText:
 	done
 
 YoungsterJasonSeenText:
-	text "たんパンで 草むらに"
-	line "はいると チクチク"
+	text "たんパンで"
+	line "草むらに"
+	cont "はいると チクチク"
 	cont "するな。"
 	done
 
@@ -96,7 +97,8 @@ YoungsterJasonBeatenText:
 
 YoungsterJasonAfterBattleText:
 	text "草むらで もっと"
-	line "つかまえて くるぞ！"
+	line "つかまえて"
+	cont "くるぞ！"
 	done
 
 PsychicHermanSeenText:
@@ -129,8 +131,9 @@ PsychicFidelBeatenText:
 PsychicFidelAfterBattleText:
 	text "しんじる 力…"
 
-	para "ポケモンをしんじるから"
-	line "こんなに 強い"
+	para "ポケモンをしんじる"
+	line "から"
+	cont "こんなに 強い"
 	cont "んだな。"
 	done
 

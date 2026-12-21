@@ -282,19 +282,22 @@ YoungsterJoey1SeenText:
 	text "さっきまけ宝"
 	line "もっとポケモン"
 	cont "あつめたいんだ。"
-	para "おっ、よわそうだな！"
-	line "よし、"
+	para "おっ、よわそうだな"
+	line "！"
+	cont "よし、"
 	cont "勝負だ！"
 	done
 
 YoungsterJoey1BeatenText:
-	text "ああっ！またまけた！"
-	line "くそっ！"
+	text "ああっ！またまけた"
+	line "！"
+	cont "くそっ！"
 	done
 
 YoungsterJoey1AfterText:
-	text "ポケモンがおおいほうが"
-	line "強いのかな？"
+	text "ポケモンがおおいほ"
+	line "うが"
+	cont "強いのかな？"
 	para "いや！どうあっても"
 	line "このこといっしょに"
 	cont "がんばるぞ！"
@@ -308,12 +311,14 @@ YoungsterMikeySeenText:
 
 YoungsterMikeyBeatenText:
 	text "おかしいな。"
-	line "ずっとかってたのに。"
+	line "ずっとかってたのに"
+	cont "。"
 	done
 
 YoungsterMikeyAfterText:
 	text "強いトレーナーに"
-	line "なるのはむずかしいな。"
+	line "なるのはむずかしい"
+	cont "な。"
 	para "もっといろんな人と"
 	line "戦うぞ。"
 	done
@@ -330,15 +335,19 @@ BugCatcherDonBeatenText:
 	done
 
 BugCatcherDonAfterText:
-	text "ポケモンつかまえてたら"
-	line "ボールが"
+	text "ポケモンつかまえて"
+	line "たら"
+	cont "ボールが"
 	cont "なくなっちゃった。"
-	para "もっとかえばよかった…"
+	para "もっとかえばよかっ"
+	line "た…"
 	done
 
 Route30YoungsterText_DirectionsToMrPokemonsHouse:
-	text "ポケモンじいさんの家？"
-	line "もうすこしさきだよ。"
+	text "ポケモンじいさんの"
+	line "家？"
+	cont "もうすこしさきだよ"
+	cont "。"
 	done
 
 Route30YoungsterText_EveryoneIsBattling:
@@ -360,27 +369,32 @@ Route30SignText:
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "ポケモンじいさんのいえ"
-	line "このさき！"
+	text "ポケモンじいさんの"
+	line "いえ"
+	cont "このさき！"
 	done
 
 MrPokemonsHouseSignText:
-	text "ポケモンじいさんのいえ"
+	text "ポケモンじいさんの"
+	line "いえ"
 	done
 
 Route30TrainerTipsText:
 	text "トレーナーのヒント"
 	para "人のポケモンは"
-	line "ぬすんではいけない！"
+	line "ぬすんではいけない"
+	cont "！"
 	para "ボールは野生の"
-	line "ポケモンになげよう！"
+	line "ポケモンになげよう"
+	cont "！"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
 	text "またまけた……"
 	line "強いな！"
 	para "そうだ、これ"
-	line "わたすのわすれてた。"
+	line "わたすのわすれてた"
+	cont "。"
 	para "これでポケモンを"
 	line "つよくしてね！"
 	para "ぼくももっと"

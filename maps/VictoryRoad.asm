@@ -223,17 +223,20 @@ VictoryRoadRivalBattleExitMovement2:
 VictoryRoadEthanBeforeText:
 	text "ヒビキ「<PLAYER>！"
 	line "リーグのまえに"
-	cont "もうひとつかんもんだ！"
+	cont "もうひとつかんもん"
+	cont "だ！"
 	para "シルバーとおなじで"
 	line "きみをこえるために"
 	cont "きたえてきたんだ。"
-	para "ぜんりょくの6ひきで"
-	line "相手をしてやるぜ！"
+	para "ぜんりょくの6ひき"
+	line "で"
+	cont "相手をしてやるぜ！"
 	done
 
 VictoryRoadEthanDefeatText:
-	text "ヒビキ「やっぱり……"
-	line "かてないか！"
+	text "ヒビキ「やっぱり…"
+	line "…"
+	cont "かてないか！"
 	done
 
 VictoryRoadEthanVictoryText:
@@ -243,27 +246,34 @@ VictoryRoadEthanVictoryText:
 
 VictoryRoadEthanAfterText:
 	text "ヒビキ「12ひきもの"
-	line "せいえいをたおすとは"
-	cont "さすが<PLAYER>だな！"
+	line "せいえいをたおすと"
+	cont "は"
+	cont "さすが<PLAYER>だな"
+	cont "！"
 	para "セキエイこうげんは"
-	line "もうすぐだ、がんばれ！"
+	line "もうすぐだ、"
+	cont "がんばれ！"
 	done
 
 VictoryRoadRivalBeforeText:
 	text "まちやがれ。"
 
-	para "……ポケモンリーグに"
-	line "ちょうせんするきか？"
+	para "……ポケモンリーグ"
+	line "に"
+	cont "ちょうせんするきか"
+	cont "？"
 
 	para "……わらわせるな。"
 
-	para "おまえはオレより弱い"
+	para "おまえはオレより弱"
+	line "い"
 
 	para "まえのオレとは"
 	line "ちがうんだ。"
 
 	para "いまはさい今日の"
-	line "ポケモンをつれている。"
+	line "ポケモンをつれてい"
+	cont "る。"
 	cont "オレはむてきだ！"
 
 	para "<PLAYER>！"
@@ -271,7 +281,8 @@ VictoryRoadRivalBeforeText:
 	done
 
 VictoryRoadRivalDefeatText:
-	text "……負けるなんて……"
+	text "……負けるなんて…"
+	line "…"
 
 	para "ぜんりょくを"
 	line "だしたのに……"
@@ -279,9 +290,11 @@ VictoryRoadRivalDefeatText:
 	para "おまえにあって"
 	line "オレにないもの……"
 
-	para "あのドラゴンつかいが"
-	line "いっていたことが"
-	cont "すこしわかってきた……"
+	para "あのドラゴンつかい"
+	line "が"
+	cont "いっていたことが"
+	cont "すこしわかってきた"
+	cont "……"
 	done
 
 VictoryRoadRivalAfterText:
@@ -291,23 +304,27 @@ VictoryRoadRivalAfterText:
 
 	para "なぜまけたのかを"
 	line "みつけだして"
-	cont "もっとつよくなる……"
+	cont "もっとつよくなる…"
+	cont "…"
 
 	para "そしたらまた"
 	line "勝負をいどむ。"
 
-	para "ぜんりょくでおまえを"
-	line "たおしてみせる。"
+	para "ぜんりょくでおまえ"
+	line "を"
+	cont "たおしてみせる。"
 
 	para "……ふん！それまで"
-	line "しっかりきたえておけよ"
+	line "しっかりきたえてお"
+	cont "けよ"
 	done
 
 VictoryRoadRivalVictoryText:
 	text "……ふん！"
 
 	para "けっきょく本当の"
-	line "つよさにかてるものは"
+	line "つよさにかてるもの"
+	cont "は"
 	cont "ないんだ。"
 
 	para "ほかにはなにも"

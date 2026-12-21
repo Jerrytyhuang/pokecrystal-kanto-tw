@@ -102,15 +102,20 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 ManiaText_AskLookAfterShuckle:
 	text "こ、こわかったよ！"
 
-	para "きみくらいのねんれいで"
-	line "目つきの悪いちょうはつの"
-	cont "男がおしいったんだ。"
+	para "きみくらいのねんれ"
+	line "いで"
+	cont "目つきの悪いちょう"
+	cont "はつの"
+	cont "男がおしいったんだ"
+	cont "。"
 
 	para "こわくて大事な"
-	line "ポケモンをわたしたよ！"
+	line "ポケモンをわたした"
+	cont "よ！"
 
-	para "もう1ひき残ってるけど"
-	line "また来られたら"
+	para "もう1ひき残ってる"
+	line "けど"
+	cont "また来られたら"
 	cont "どうしよう？"
 
 	para "きみ、強そうだから"
@@ -121,12 +126,14 @@ ManiaText_AskLookAfterShuckle:
 ManiaText_TakeCareOfShuckle:
 	text "ああ、ありがとう！"
 
-	para "大事にしてあげてね！"
+	para "大事にしてあげてね"
+	line "！"
 	done
 
 ManiaText_GotShuckle:
 	text "<PLAYER>は"
-	line "ポケモンを預かった。"
+	line "ポケモンを預かった"
+	cont "。"
 	done
 
 ManiaText_PartyFull:
@@ -136,12 +143,14 @@ ManiaText_PartyFull:
 
 ManiaText_IfHeComesBack:
 	text "ああ…また来たら"
-	line "どうすればいいんだ？"
+	line "どうすればいいんだ"
+	cont "？"
 	done
 
 ManiaText_CanIHaveMyMonBack:
 	text "やあ！ぼくの"
-	line "ポケモンは元気かい？"
+	line "ポケモンは元気かい"
+	cont "？"
 
 	para "もう安全そうだし"
 	line "返してくれるかい？"
@@ -152,19 +161,23 @@ ManiaText_ThankYou:
 	done
 
 ManiaText_ShuckleNotThere:
-	text "あれ？ぼくのポケモン"
-	line "持ってないみたいだ。"
+	text "あれ？ぼくのポケモ"
+	line "ン"
+	cont "持ってないみたいだ"
+	cont "。"
 	done
 
 ManiaText_ShuckleLikesYou:
 	text "すっかりきみに"
-	line "なついてるみたいだね。"
+	line "なついてるみたいだ"
+	cont "ね。"
 
 	para "よし、この子は"
 	line "きみにあげるよ。"
 
 	para "でも絶対に"
-	line "大切にしてあげてね！"
+	line "大切にしてあげてね"
+	cont "！"
 	done
 
 ManiaText_SameAsBeingRobbed:
@@ -175,13 +188,16 @@ ManiaText_SameAsBeingRobbed:
 
 ManiaText_HappinessSpeech:
 	text "優しい飼い主と"
-	line "いっしょならポケモンも"
+	line "いっしょならポケモ"
+	cont "ンも"
 	cont "幸せなんだよ。"
 	done
 
 ManiaText_ShuckleIsYourLastMon:
-	text "ぼくが返してもらうと"
-	line "きみは何で戦うんだい？"
+	text "ぼくが返してもらう"
+	line "と"
+	cont "きみは何で戦うんだ"
+	cont "い？"
 	cont "困るだろう？"
 	done
 

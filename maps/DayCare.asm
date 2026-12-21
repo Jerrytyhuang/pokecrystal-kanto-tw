@@ -80,26 +80,39 @@ Text_GrampsLookingForYou:
 
 Text_DayCareManTalksAboutEggTicket: ; unreferenced
 	text "きみを探してたよ。"
-	para "育て屋のじいさんじゃ。"
-	line "コガネシティに「効果ん」"
-	para "の場所ができたんじゃ。"
-	line "「不思議なたまご」が"
-	para "もらえる券があるんじゃ"
-	line "わしらは育て屋じゃから"
-	cont "おまえさんにやるよ！"
+	para "育て屋のじいさんじ"
+	line "ゃ。"
+	cont "コガネシティに「効"
+	cont "果ん」"
+	para "の場所ができたんじ"
+	line "ゃ。"
+	cont "「不思議なたまご」"
+	cont "が"
+	para "もらえる券があるん"
+	line "じゃ"
+	cont "わしらは育て屋じゃ"
+	cont "から"
+	cont "おまえさんにやるよ"
+	cont "！"
 	done
 
 DayCareManText_GiveOddEgg:
-	text "育て屋のじいさんじゃ。"
-	para "「タマゴ」知ってるか？"
-	para "ばあさんとポケモンの"
-	line "せわをしていたら"
-	cont "タマゴを見つけたんだ！"
+	text "育て屋のじいさんじ"
+	line "ゃ。"
+	para "「タマゴ」"
+	line "知ってるか？"
+	para "ばあさんとポケモン"
+	line "の"
+	cont "せわをしていたら"
+	cont "タマゴを見つけたん"
+	cont "だ！"
 	para "不思議じゃろう？"
-	para "どうじゃ、このタマゴを"
-	line "うけとって見るか？"
+	para "どうじゃ、"
+	line "このタマゴを"
+	cont "うけとって見るか？"
 	para "よし、きまりじゃ！"
-	line "このタマゴをやるよ！"
+	line "このタマゴをやるよ"
+	cont "！"
 	done
 
 DayCareText_ComeAgain: ; unreferenced
@@ -112,17 +125,24 @@ DayCareText_GotOddEgg:
 	done
 
 DayCareText_DescribeOddEgg:
-	text "前に他のトレーナーの"
-	line "ポケモンを預かったとき"
+	text "前に他のトレーナー"
+	line "の"
+	cont "ポケモンを預かった"
+	cont "とき"
 	cont "に見つけたんじゃ。"
-	para "でもそのトレーナーは"
-	line "いらないといったんで"
-	cont "もっていたんじゃよ。"
+	para "でもそのトレーナー"
+	line "は"
+	cont "いらないといったん"
+	cont "で"
+	cont "もっていたんじゃよ"
+	cont "。"
 	done
 
 DayCareText_PartyFull:
-	text "これいじょうポケモンを"
-	line "もてないようじゃな。"
+	text "これいじょうポケモ"
+	line "ンを"
+	cont "もてないようじゃな"
+	cont "。"
 	done
 
 DayCare_MapEvents:

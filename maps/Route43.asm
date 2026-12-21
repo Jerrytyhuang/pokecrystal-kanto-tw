@@ -323,8 +323,9 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "ポケモンが大好きさ！"
+	text "ポケモンが大好きさ"
 	line "！"
+	cont "！"
 
 	para "だから集め始めたし"
 	line "これからもずっと"
@@ -338,15 +339,17 @@ PokemaniacBenBeatenText:
 
 PokemaniacBenAfterBattleText:
 	text "ポケモンのほかに"
-	line "好きなものがあるか？"
+	line "好きなものがあるか"
+	cont "？"
 
 	para "ラジオのクルミさ。"
 	line "きっとかわいいぞ！"
 	done
 
 PokemaniacBrentSeenText:
-	text "おっ めずらしいポケモン"
-	line "持ってないかい？"
+	text "おっ めずらしいポ"
+	line "ケモン"
+	cont "持ってないかい？"
 	done
 
 PokemaniacBrentBeatenText:
@@ -355,8 +358,9 @@ PokemaniacBrentBeatenText:
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "めずらしいポケモンを"
-	line "1ひき持っていれば"
+	text "めずらしいポケモン"
+	line "を"
+	cont "1ひき持っていれば"
 	cont "満足なんだ。"
 	done
 
@@ -368,7 +372,8 @@ PokemaniacRonSeenText:
 	cont "バカにしたんだ！"
 
 	para "くそっ！"
-	line "じまんのポケモンなのに"
+	line "じまんのポケモンな"
+	cont "のに"
 	done
 
 PokemaniacRonBeatenText:
@@ -378,11 +383,13 @@ PokemaniacRonBeatenText:
 
 PokemaniacRonAfterBattleText:
 	text "人それぞれ好きな"
-	line "ポケモンがちがうのは"
+	line "ポケモンがちがうの"
+	cont "は"
 	cont "当たり前さ。"
 
 	para "一番強い子だけを"
-	line "持っていればいいわけ"
+	line "持っていればいいわ"
+	cont "け"
 	cont "じゃないんだよ。"
 	done
 
@@ -394,7 +401,8 @@ FisherMarvinSeenText:
 	line "かなあ。"
 
 	para "ひと勝負して"
-	line "気分てんかんしようぜ！"
+	line "気分てんかんしよう"
+	cont "ぜ！"
 	done
 
 FisherMarvinBeatenText:
@@ -405,26 +413,31 @@ FisherMarvinBeatenText:
 FisherMarvinAfterBattleText:
 	text "鋼のルアーボール"
 	line "はつったポケモンを"
-	cont "つかまえるのに最適だ。"
+	cont "つかまえるのに最適"
+	cont "だ。"
 
 	para "ハイパーボールより"
 	line "ずっと効くぞ。"
 	done
 
 CamperSpencerSeenText:
-	text "ポケモンとできること"
-	line "ってたくさんあって"
-	cont "すっごく楽しいよね！"
+	text "ポケモンとできるこ"
+	line "と"
+	cont "ってたくさんあって"
+	cont "すっごく楽しいよね"
+	cont "！"
 	done
 
 CamperSpencerBeatenText:
-	text "負けは楽しくないよ。"
-	line "……"
+	text "負けは楽しくないよ"
+	line "。"
+	cont "……"
 	done
 
 CamperSpencerAfterBattleText:
 	text "いかりの湖で"
-	line "何が起きたんだろう？"
+	line "何が起きたんだろう"
+	cont "？"
 
 	para "キャンプに行く"
 	line "予定だったのに。"
@@ -457,25 +470,29 @@ PicnickerTiffanyClefairyText:
 Route43Sign1Text:
 	text "43番道路"
 
-	para "いかりの湖ーチョウジ"
+	para "いかりの湖ーチョウ"
+	line "ジ"
 	done
 
 Route43Sign2Text:
 	text "43番道路"
 
-	para "いかりの湖ーチョウジ"
+	para "いかりの湖ーチョウ"
+	line "ジ"
 	done
 
 Route43TrainerTipsText:
 	text "おとくなけいじ板"
 
-	para "すべてのポケモンには"
-	line "タイプによる"
+	para "すべてのポケモンに"
+	line "は"
+	cont "タイプによる"
 	cont "有利不利がある。"
 
 	para "相性が悪いと"
 	line "レベルが高くても"
-	cont "負けることがあるぞ。"
+	cont "負けることがあるぞ"
+	cont "。"
 
 	para "どのタイプが有利か"
 	line "不利かしっかり"

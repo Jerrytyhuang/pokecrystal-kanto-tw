@@ -37,23 +37,29 @@ TrainerHouseIllegibleBook:
 TrainerHouse1FReceptionistText:
 	text "トレーナーハウスへ"
 	line "ようこそ！トキワで"
-	cont "一番人気のしせつです。"
+	cont "一番人気のしせつで"
+	cont "す。"
 
 	para "トレーナーの方のみ"
 	line "入場できます。"
 
-	para "地下でうでききの相手と"
-	line "練習試合ができますよ"
+	para "地下でうでききの相"
+	line "手と"
+	cont "練習試合ができます"
+	cont "よ"
 	cont "。"
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "トキワはセキエイ高原"
-	line "に一番近い街です。"
+	text "トキワはセキエイ高"
+	line "原"
+	cont "に一番近い街です。"
 
 	para "多くのトレーナーが"
-	line "高原へ行く前にここを"
-	cont "通るため、このしせつが"
+	line "高原へ行く前にここ"
+	cont "を"
+	cont "通るため、"
+	cont "このしせつが"
 	cont "建てられました。"
 	done
 
@@ -61,14 +67,16 @@ TrainerHouse1FCooltrainerFText:
 	text "地下で練習試合が"
 	line "行われているのよ。"
 
-	para "ジョウトのトレーナー"
-	line "がどれほど強いか"
+	para "ジョウトのトレーナ"
+	line "ー"
+	cont "がどれほど強いか"
 	cont "見てみたいわね。"
 	done
 
 TrainerHouse1FYoungsterText:
-	text "いろんな場所を旅して"
-	line "戦わないと王者には"
+	text "いろんな場所を旅し"
+	line "て"
+	cont "戦わないと王者には"
 	cont "なれないのかも"
 	cont "しれないな。"
 
@@ -80,15 +88,18 @@ TrainerHouse1FYoungsterText:
 TrainerHouse1FGentlemanText:
 	text "ふう……バトルの"
 	line "合間にちょっと"
-	cont "きゅうけい中なんだ。"
+	cont "きゅうけい中なんだ"
+	cont "。"
 	done
 
 TrainerHouseSign1Text:
 	text "地下のバトル場で"
-	line "練習試合ができるぞ。"
+	line "練習試合ができるぞ"
+	cont "。"
 
-	para "うでに自信のある者は"
-	line "ぜひ参加してくれ。"
+	para "うでに自信のある者"
+	line "は"
+	cont "ぜひ参加してくれ。"
 	done
 
 TrainerHouseSign2Text:

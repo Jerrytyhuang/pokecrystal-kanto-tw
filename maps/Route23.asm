@@ -15,9 +15,11 @@ IndigoPlateauSignText:
 	text "セキエイこうげん"
 
 	para "トレーナー たちの"
-	line "さいしゅうもくひょう！"
+	line "さいしゅうもくひょ"
+	cont "う！"
 
-	para "ポケモンリーグ ほんぶ"
+	para "ポケモンリーグ"
+	line "ほんぶ"
 	done
 
 Route23_MapEvents:

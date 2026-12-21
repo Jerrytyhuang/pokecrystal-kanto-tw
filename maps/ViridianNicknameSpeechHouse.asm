@@ -36,8 +36,9 @@ ViridianNicknameSpeechHousePokefanMText:
 	text "ポケモンに名前を"
 	line "つけるのすきかい？"
 
-	para "いいニックネームなら"
-	line "効果んするときも"
+	para "いいニックネームな"
+	line "ら"
+	cont "効果んするときも"
 	cont "楽しいぞ。"
 	done
 
@@ -48,7 +49,8 @@ ViridianNicknameSpeechHouseLassText:
 	done
 
 SpearyText:
-	text "オニ:チュチュチュ！"
+	text "オニ:チュチュチュ"
+	line "！"
 	done
 
 RatteyText:

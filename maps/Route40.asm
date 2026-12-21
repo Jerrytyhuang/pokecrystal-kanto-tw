@@ -168,8 +168,9 @@ SwimmermSimonSeenText:
 	done
 
 SwimmermSimonBeatenText:
-	text "わかった！まいったよ！"
-	line "タンバシティは"
+	text "わかった！"
+	line "まいったよ！"
+	cont "タンバシティは"
 	done
 
 SwimmermSimonAfterBattleText:
@@ -179,14 +180,17 @@ SwimmermSimonAfterBattleText:
 
 SwimmermRandallSeenText:
 	text "元気いっぱいだな！"
-	line "ポケモンにのらないで"
+	line "ポケモンにのらない"
+	cont "で"
 
 	para "自分でおよげよ！"
-	line "しまった、まけた……"
+	line "しまった、まけた…"
+	cont "…"
 	done
 
 SwimmermRandallBeatenText:
-	text "すいえいはぜんしんを"
+	text "すいえいはぜんしん"
+	line "を"
 	done
 
 SwimmermRandallAfterBattleText:
@@ -224,20 +228,24 @@ SwimmerfPaulaBeatenText:
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "おっと、めがまわる！"
-	line "こうしてうみにうかべば"
+	text "おっと、めがまわる"
+	line "！"
+	cont "こうしてうみにうか"
+	cont "べば"
 	cont "なみがわたしを"
 	done
 
 Route40Lass1Text:
 	text "はこんでくれるの。"
-	line "ここからはみえないけど"
+	line "ここからはみえない"
+	cont "けど"
 	cont "うみのむこうが"
 	done
 
 Route40PokefanMText:
 	text "タンバシティよ。"
-	line "おっ！まえにでっかい"
+	line "おっ！まえにでっか"
+	cont "い"
 
 	para "たてものがあるぞ！"
 	done
@@ -245,7 +253,8 @@ Route40PokefanMText:
 Route40PokefanMText_Mobile:
 	text "なんだろうあそこ？"
 	line "みろよ！しんけんな"
-	cont "トレーナーがぞくぞく"
+	cont "トレーナーがぞくぞ"
+	cont "く"
 	cont "。"
 
 	para "はいっていくぜ。"
@@ -254,11 +263,14 @@ Route40PokefanMText_Mobile:
 
 Route40Lass2Text:
 	text "なにかあったのか？"
-	line "ふねでアサギシティへ"
-	cont "かんこうにきたんだ。"
+	line "ふねでアサギシティ"
+	cont "へ"
+	cont "かんこうにきたんだ"
+	cont "。"
 
-	para "みなとまちのふんいきは"
-	line "とかいとはぜんぜん"
+	para "みなとまちのふんい"
+	line "きは"
+	cont "とかいとはぜんぜん"
 	cont "ちがうな。"
 	done
 
@@ -267,17 +279,22 @@ Route40StandingYoungsterText:
 	line "？"
 
 	para "もういったのかい？"
-	line "きっとすごいトレーナー"
-	cont "がたくさんあつまって"
+	line "きっとすごいトレー"
+	cont "ナー"
+	cont "がたくさんあつまっ"
+	cont "て"
 
 	para "いるんだろうな。"
-	line "でもバッジをそんなに"
+	line "でもバッジをそんな"
+	cont "に"
 	cont "もってるきみなら"
 	done
 
 MeetMonicaText:
-	text "きっとやれるはずさ。"
-	line "ツキコ「はじめまして。"
+	text "きっとやれるはずさ"
+	line "。"
+	cont "ツキコ「はじめまし"
+	cont "て。"
 
 	para "わたしは"
 	done
@@ -293,14 +310,16 @@ MonicaGaveGiftText:
 	line "ツキコ「この道具は"
 	cont "飛行タイプのわざの"
 
-	para "いりょくをあげるわ。"
-	line "とりポケモンに"
+	para "いりょくをあげるわ"
+	line "。"
+	cont "とりポケモンに"
 	done
 
 MonicaMondayText:
 	text "もたせてあげてね。"
 	line "ツキコ「わたしの"
-	cont "今日だいはジョウトの"
+	cont "今日だいはジョウト"
+	cont "の"
 
 	para "かくちにいるわ。"
 	line "みんなで探してみて"

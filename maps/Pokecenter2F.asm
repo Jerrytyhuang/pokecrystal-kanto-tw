@@ -809,7 +809,8 @@ Text_TradeReceptionistMobile:
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
-	text "モバイルルームはこちら"
+	text "モバイルルームはこ"
+	line "ちら"
 	done
 
 Text_BattleReceptionistIntro:
@@ -850,7 +851,8 @@ YourFriendIsNotReadyText:
 
 Text_MustSaveGame:
 	text "通信のまえに"
-	line "レポートをかきます。"
+	line "レポートをかきます"
+	cont "。"
 	done
 
 Text_PleaseWait:
@@ -858,8 +860,10 @@ Text_PleaseWait:
 	done
 
 Text_LinkTimedOut:
-	text "時間がたちすぎたため"
-	line "せつぞくがきれました。"
+	text "時間がたちすぎたた"
+	line "め"
+	cont "せつぞくがきれまし"
+	cont "た。"
 
 	para "お友達とれんらくを"
 	line "とってください。"
@@ -898,15 +902,17 @@ Text_PleaseEnter: ; unreferenced
 
 Text_RejectNewMon:
 	text "すみませんーー"
-	line "つれてはいれません。"
+	line "つれてはいれません"
+	cont "。"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_RejectMonWithNewMove:
-	text "わすれてきてください"
-	line "@"
+	text "わすれてきてくださ"
+	line "い"
+	cont "@"
 	text_ram wStringBuffer2
 	text "を覚えた"
 	cont "@"
@@ -916,20 +922,23 @@ Text_RejectMonWithNewMove:
 
 Text_RejectMonWithMail:
 	text "メールをもった"
-	line "ポケモンはダメです。"
+	line "ポケモンはダメです"
+	cont "。"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_TimeCapsuleClosed:
-	text "調整中のタイムカプセル"
-	line "ただいま調整中"
+	text "調整中のタイムカプ"
+	line "セル"
+	cont "ただいま調整中"
 	done
 
 Text_TradeRoomClosed:
-	text "調整中の効果んマシン"
-	line "ただいま調整中"
+	text "調整中の効果んマシ"
+	line "ン"
+	cont "ただいま調整中"
 	done
 
 Text_BattleRoomClosed:
@@ -939,27 +948,34 @@ Text_BattleRoomClosed:
 
 Text_MysteryGiftDeliveryGuy_Intro:
 	text "こんにちは！きみが"
-	line "<PLAYER>さんですね？"
+	line "<PLAYER>さんですね"
+	cont "？"
 
-	para "こちらをおわたしする"
-	line "ようにたのまれている。"
+	para "こちらをおわたしす"
+	line "る"
+	cont "ようにたのまれてい"
+	cont "る。"
 	done
 
 Text_MysteryGiftDeliveryGuy_HereYouGo:
-	text "どうぞうけとって下さい"
+	text "どうぞうけとって下"
+	line "さい"
 	done
 
 Text_MysteryGiftDeliveryGuy_Outro:
 	text "またのごりようを"
-	line "おまちしております。"
+	line "おまちしております"
+	cont "。"
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
 	text "あ、持ち物が"
-	line "いっぱいのようですね。"
+	line "いっぱいのようです"
+	cont "ね。"
 
 	para "かくちのセンターで"
-	line "うけとってください。"
+	line "うけとってください"
+	cont "。"
 	done
 
 Text_MysteryGiftDeliveryGuy_SaidNo:
@@ -984,11 +1000,13 @@ Text_LikeTheLook:
 Text_BrokeStadiumRules:
 	text "いかがでしょうか？"
 
-	para "もうしわけありません！"
-	line "ポケモンをごようい"
+	para "もうしわけありませ"
+	line "ん！"
+	cont "ポケモンをごようい"
 
 	para "ください。"
-	line "タマゴはのぞきます。"
+	line "タマゴはのぞきます"
+	cont "。"
 
 	para "6ひきはすべて"
 	line "べつべつの種類で"
@@ -997,7 +1015,8 @@ Text_BrokeStadiumRules:
 	line "もたせられません。"
 
 	para "準備ができたら"
-	line "またおこしください。"
+	line "またおこしください"
+	cont "。"
 	done
 
 Pokecenter2F_MapEvents:

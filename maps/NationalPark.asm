@@ -309,8 +309,9 @@ NationalParkLassText:
 	text "ほら！わたしの"
 	line "カバンを見てよ！"
 
-	para "ずかんのお気に入りを"
-	line "プリントして"
+	para "ずかんのお気に入り"
+	line "を"
+	cont "プリントして"
 	cont "はってるの。"
 	done
 
@@ -343,31 +344,37 @@ NationalParkTeacher1Text_GotQuickClaw:
 	done
 
 NationalParkYoungster1Text:
-	text "ずかんからプリントした"
-	line "シールで遊んでるの。"
+	text "ずかんからプリント"
+	line "した"
+	cont "シールで遊んでるの"
+	cont "。"
 	done
 
 NationalParkYoungster2Text:
 	text "勝ったら相手の"
-	line "シールがもらえるよ。"
+	line "シールがもらえるよ"
+	cont "。"
 	done
 
 NationalParkTeacher2Text:
 	text "公園のお散歩は好き"
 	line "だけど草むらには"
-	cont "入らないようにしてる"
+	cont "入らないようにして"
+	cont "る"
 
 	para "トレーナーにすぐ"
 	line "見つかるからね……"
 	done
 
 NationalParkPersianText:
-	text "ペルシアン:シャア！"
+	text "ペルシアン:シャア"
+	line "！"
 	done
 
 NationalParkGameboyKidText:
 	text "ポケモンずかんを"
-	line "プリントしてるとこ。"
+	line "プリントしてるとこ"
+	cont "。"
 
 	para "メールやボックスも"
 	line "プリントできるよ。"
@@ -375,10 +382,12 @@ NationalParkGameboyKidText:
 
 SchoolboyJack1SeenText:
 	text "ポケモンの世界は"
-	line "とってもおくぶかい。"
+	line "とってもおくぶかい"
+	cont "。"
 
-	para "まだわからないことも"
-	line "たくさんある。"
+	para "まだわからないこと"
+	line "も"
+	cont "たくさんある。"
 
 	para "でもきみよりは"
 	line "くわしいはずさ！"
@@ -394,20 +403,26 @@ SchoolboyJackTradeMonText:
 
 	para "たとえば……"
 
-	para "わざマシンはぜんぶで"
-	line "{d:NUM_TMS}種ある。"
+	para "わざマシンはぜんぶ"
+	line "で"
+	cont "{d:NUM_TMS}種ある"
+	cont "。"
 
-	para "効果んしたポケモンは"
-	line "育ちが早いんだよ。"
+	para "効果んしたポケモン"
+	line "は"
+	cont "育ちが早いんだよ。"
 	done
 
 PokefanfBeverly1SeenText:
 	text "わたしのポケモン"
-	line "すごくかわいいでしょ。"
+	line "すごくかわいいでし"
+	cont "ょ。"
 
-	para "どれだけじまんの子か"
-	line "教えてあげるわ。"
-	cont "うつくしい子たちなの"
+	para "どれだけじまんの子"
+	line "か"
+	cont "教えてあげるわ。"
+	cont "うつくしい子たちな"
+	cont "の"
 	done
 
 PokefanfBeverly1BeatenText:
@@ -417,20 +432,24 @@ PokefanfBeverly1BeatenText:
 
 PokefanBeverlyCuteMonText:
 	text "きみのポケモンも"
-	line "なかなかかわいいわね。"
+	line "なかなかかわいいわ"
+	cont "ね。"
 	done
 
 PokefanmWilliamSeenText:
-	text "たとえ好かれなくても"
-	line "わたしたちは"
+	text "たとえ好かれなくて"
+	line "も"
+	cont "わたしたちは"
 	cont "愛し続けるの。"
 
-	para "それがポケモンファン"
-	line "ってものさ。"
+	para "それがポケモンファ"
+	line "ン"
+	cont "ってものさ。"
 	done
 
 PokefanmWilliamBeatenText:
-	text "わ、わたしのポケモン"
+	text "わ、わたしのポケモ"
+	line "ン"
 	done
 
 PokefanmWilliamAfterBattleText:
@@ -443,7 +462,8 @@ PokefanFBeverlyMarillFriendText:
 	text "友達がマリルを"
 	line "飼ってるの！"
 
-	para "すごくかわいいのよ。"
+	para "すごくかわいいのよ"
+	line "。"
 
 	para "ああ わたしも"
 	line "マリルほしいな……"
@@ -461,8 +481,9 @@ LassKriseBeatenText:
 	done
 
 LassKriseAfterBattleText:
-	text "かわいいから見てるのか"
-	line "と思っちゃった！"
+	text "かわいいから見てる"
+	line "のか"
+	cont "と思っちゃった！"
 	done
 
 NationalParkRelaxationSquareText:
@@ -484,7 +505,8 @@ NationalParkTrainerTipsText:
 	text "おとくなけいじ板"
 
 	para "メールを開いて"
-	line "スタートでプリント。"
+	line "スタートでプリント"
+	cont "。"
 	done
 
 NationalPark_MapEvents:

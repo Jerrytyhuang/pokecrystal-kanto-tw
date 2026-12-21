@@ -122,11 +122,14 @@ SabrinaIntroText:
 	para "あたしのバッジが"
 	line "ほしいのね。"
 
-	para "たたかいはすきじゃない"
-	line "けどリーダーだから"
+	para "たたかいはすきじゃ"
+	line "ない"
+	cont "けどリーダーだから"
 
-	para "つよさをしめすひとには"
-	line "バッジをわたすぎむが"
+	para "つよさをしめすひと"
+	line "には"
+	cont "バッジをわたすぎむ"
+	cont "が"
 
 	para "あるの。"
 	line "のぞむならあたしの"
@@ -140,7 +143,8 @@ SabrinaWinLossText:
 	line "こえていたわ……"
 
 	para "みらいはすべて"
-	line "よめるわけじゃない……"
+	line "よめるわけじゃない"
+	cont "……"
 
 	para "いいわ、かちよ。"
 	line "ゴールドバッジよ。"
@@ -148,12 +152,14 @@ SabrinaWinLossText:
 
 ReceivedMarshBadgeText:
 	text "<PLAYER>は"
-	line "ゴールドバッジをえた！"
+	line "ゴールドバッジをえ"
+	cont "た！"
 	done
 
 SabrinaMarshBadgeText:
-	text "ナツメ:ゴールドバッジ"
-	line "はひめられた"
+	text "ナツメ:ゴールドバ"
+	line "ッジ"
+	cont "はひめられた"
 	cont "力をひきだすわ……"
 
 	para "あなたのつよさは"
@@ -161,12 +167,14 @@ SabrinaMarshBadgeText:
 	cont "ひとつだけわかる。"
 
 	para "みんなにあいされる"
-	line "チャンピオンになるわ！"
+	line "チャンピオンになる"
+	cont "わ！"
 	done
 
 SabrinaFightDoneText:
-	text "ナツメ:ポケモンへの"
-	line "あいがちょう能力"
+	text "ナツメ:ポケモンへ"
+	line "の"
+	cont "あいがちょう能力"
 	cont "をこえたのね……"
 
 	para "あいの力もひとつの"
@@ -186,7 +194,8 @@ MediumRebeccaBeatenText:
 
 MediumRebeccaAfterBattleText:
 	text "その力のみなもとは"
-	line "いったいなんなんだ？"
+	line "いったいなんなんだ"
+	cont "？"
 	done
 
 PsychicFranklinSeenText:
@@ -206,7 +215,8 @@ PsychicFranklinAfterBattleText:
 
 MediumDorisSeenText:
 	text "フフフフ……"
-	line "ぜんぶおみとおしよ。"
+	line "ぜんぶおみとおしよ"
+	cont "。"
 
 	para "心がみえるの！"
 	done
@@ -217,23 +227,28 @@ MediumDorisBeatenText:
 	done
 
 MediumDorisAfterBattleText:
-	text "くやしい！負けることも"
-	line "よちしていたのに……"
+	text "くやしい！"
+	line "負けることも"
+	cont "よちしていたのに…"
+	cont "…"
 	done
 
 PsychicJaredSeenText:
-	text "となりのかくとうジムは"
-	line "昔このまちの"
+	text "となりのかくとうジ"
+	line "ムは"
+	cont "昔このまちの"
 	cont "ジムだったのよ。"
 	done
 
 PsychicJaredBeatenText:
-	text "まるでかなわない……"
+	text "まるでかなわない…"
+	line "…"
 	done
 
 PsychicJaredAfterBattleText:
-	text "かくとうジムのリーダー"
-	line "カラテだいおうは"
+	text "かくとうジムのリー"
+	line "ダー"
+	cont "カラテだいおうは"
 
 	para "ナツメにあっさり"
 	line "やられたのよ。"
@@ -247,7 +262,8 @@ SaffronGymGuideText:
 
 	para "エスパータイプの"
 	line "たたかいかたなんて"
-	cont "おしえなくてもいいな？"
+	cont "おしえなくてもいい"
+	cont "な？"
 
 	para "きたいしてるぜ！"
 	line "がんばれよ！"

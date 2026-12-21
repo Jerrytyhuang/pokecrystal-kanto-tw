@@ -48,50 +48,62 @@ CinnabarIslandBlueText:
 	para "おれはグリーンだ。"
 
 	para "ほんの少しだが"
-	line "チャンピオンだった…"
+	line "チャンピオンだった"
+	cont "…"
 
-	para "おせっかいなレッドに"
-	line "じゃまされたがな……"
+	para "おせっかいなレッド"
+	line "に"
+	cont "じゃまされたがな…"
+	cont "…"
 
-	para "それで なんの用だ？"
-	line "戦いたいのか？"
+	para "それで なんの用だ"
+	line "？"
+	cont "戦いたいのか？"
 
 	para "……認めたくないが"
-	line "いまはそんな気分じゃ"
+	line "いまはそんな気分じ"
+	cont "ゃ"
 
-	para "まわりを見てみろ……"
+	para "まわりを見てみろ…"
+	line "…"
 
 	para "火山がふんかして"
 	line "街がひとつ丸ごと"
 	cont "消えてしまった。"
 
 	para "ポケモン勝負で"
-	line "勝った負けたと言っても"
+	line "勝った負けたと言っ"
+	cont "ても"
 
 	para "自然がおこれば"
-	line "いっしゅんで全部消える。"
+	line "いっしゅんで全部消"
+	cont "える。"
 
 	para "……"
 
 	para "そういうことだ……"
 
 	para "でも おれだって"
-	line "トレーナーのはしくれ。"
+	line "トレーナーのはしく"
+	cont "れ。"
 
 	para "強い相手を見れば"
 	line "戦いたくもなる。"
 
 	para "勝負したいなら"
-	line "トキワのジムに来い。"
+	line "トキワのジムに来い"
+	cont "。"
 
-	para "そのとき相手するぜ。"
+	para "そのとき相手するぜ"
+	line "。"
 	done
 
 CinnabarIslandGymSignText:
 	text "はり紙がある……"
 
 	para "グレンジムは"
-	line "フタゴ島へ移転した。"
+	line "フタゴ島へ移転した"
+	cont "。"
 
 	para "カツラより"
 	done

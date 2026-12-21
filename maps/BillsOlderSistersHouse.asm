@@ -15,12 +15,15 @@ BillsOlderSistersHouseYoungsterScript:
 
 BillsOlderSisterText:
 	text "おじいちゃんは今"
-	line "兄マサキの家にいるわ"
+	line "兄マサキの家にいる"
+	cont "わ"
 	done
 
 BillsOlderSistersHouseYoungsterText:
-	text "サイクリングロードで"
-	line "のろまなポケモン見た"
+	text "サイクリングロード"
+	line "で"
+	cont "のろまなポケモン見"
+	cont "た"
 	done
 
 BillsOlderSistersHouse_MapEvents:

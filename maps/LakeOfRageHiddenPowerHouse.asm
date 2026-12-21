@@ -32,32 +32,38 @@ HiddenPowerHouseBookshelf:
 
 HiddenPowerGuyText1:
 	text "…よく こんな"
-	line "とおくまで きたな…"
+	line "とおくまで"
+	cont "きたな…"
 
 	para "ここで めいそうし"
 	line "あらたな 力が"
 	cont "めざめた のじゃ。"
 
-	para "きみの ポケモンにも"
-	line "わけて やろう。"
-	cont "うけとれ、わかものよ。"
+	para "きみの ポケモンに"
+	line "も"
+	cont "わけて やろう。"
+	cont "うけとれ、"
+	cont "わかものよ。"
 	done
 
 HiddenPowerGuyText2:
 	text "みたか？ それが"
-	line "めざめるパワー じゃ！"
+	line "めざめるパワー"
+	cont "じゃ！"
 
 	para "ポケモンの ひめた"
 	line "力を ひきだして"
 	cont "こうげき するぞ。"
 
-	para "タイプや いりょくは"
-	line "ポケモンごとに"
+	para "タイプや"
+	line "いりょくは"
+	cont "ポケモンごとに"
 	cont "変わるのじゃ。"
 	done
 
 HiddenPowerGuyText3:
-	text "めいそう ちゅうじゃ…"
+	text "めいそう"
+	line "ちゅうじゃ…"
 	done
 
 LakeOfRageHiddenPowerHouse_MapEvents:

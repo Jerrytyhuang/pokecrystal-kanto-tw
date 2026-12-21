@@ -44,13 +44,15 @@ CeladonMansion1FBookshelf:
 
 CeladonMansionManagerText:
 	text "愛しいポケモンが"
-	line "いつもいっしょだから"
+	line "いつもいっしょだか"
+	cont "ら"
 
 	para "ちっとも"
 	line "さみしくないのよ。"
 
 	para "ニャースなんて"
-	line "お金を拾ってくるわ。"
+	line "お金を拾ってくるわ"
+	cont "。"
 	done
 
 CeladonMansion1FMeowthText:

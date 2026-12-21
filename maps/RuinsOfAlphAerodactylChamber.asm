@@ -108,8 +108,9 @@ RuinsOfAlphAerodactylChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphAerodactylChamberWallPatternLeftText:
-	text "かべに不思議な模様が"
-	line "うかびあがった……"
+	text "かべに不思議な模様"
+	line "が"
+	cont "うかびあがった……"
 	done
 
 RuinsOfAlphAerodactylChamberUnownText: ; unreferenced
@@ -117,12 +118,14 @@ RuinsOfAlphAerodactylChamberUnownText: ; unreferenced
 	done
 
 RuinsOfAlphAerodactylChamberWallPatternRightText:
-	text "かべに不思議な模様が"
-	line "うかびあがった……"
+	text "かべに不思議な模様"
+	line "が"
+	cont "うかびあがった……"
 	done
 
 RuinsOfAlphAerodactylChamberWallHoleText:
-	text "かべに大きな穴がある"
+	text "かべに大きな穴があ"
+	line "る"
 	done
 
 RuinsOfAlphAerodactylChamberAncientReplicaText:
@@ -131,9 +134,11 @@ RuinsOfAlphAerodactylChamberAncientReplicaText:
 	done
 
 RuinsOfAlphAerodactylChamberDescriptionText:
-	text "ノコギリのようなきばで"
-	line "えものをおそう"
-	cont "古代のとりポケモン。"
+	text "ノコギリのようなき"
+	line "ばで"
+	cont "えものをおそう"
+	cont "古代のとりポケモン"
+	cont "。"
 	done
 
 RuinsOfAlphAerodactylChamber_MapEvents:

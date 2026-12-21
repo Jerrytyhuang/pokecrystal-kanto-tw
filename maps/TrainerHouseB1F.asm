@@ -113,8 +113,9 @@ TrainerHouseB1FIntroText:
 	text "ようこそ"
 	line "トレーニング場へ。"
 
-	para "1日に1回トレーナーと"
-	line "勝負できます。"
+	para "1日に1回トレーナー"
+	line "と"
+	cont "勝負できます。"
 	done
 
 TrainerHouseB1FYourOpponentIsText:
@@ -145,7 +146,8 @@ TrainerHouseB1FPleaseComeAgainText:
 TrainerHouseB1FSecondChallengeDeniedText:
 	text "申し訳ありません。"
 	line "今日のちょうせんは"
-	cont "もうしゅうりょうしています。"
+	cont "もうしゅうりょうし"
+	cont "ています。"
 
 	para "ご利用は1日1回まで"
 	line "となっております。"

@@ -102,8 +102,9 @@ GoldenrodVendingText:
 	done
 
 GoldenrodClangText:
-	text "ガタン！出てきたぞ！"
-	line "@"
+	text "ガタン！出てきたぞ"
+	line "！"
+	cont "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
@@ -113,21 +114,26 @@ GoldenrodVendingNoMoneyText:
 	done
 
 GoldenrodVendingNoSpaceText:
-	text "バッグがいっぱいだ。"
+	text "バッグがいっぱいだ"
+	line "。"
 	done
 
 GoldenrodDeptStore6FLassText:
-	text "ラッキーチャンネルは"
-	line "聞いてるかい？"
+	text "ラッキーチャンネル"
+	line "は"
+	cont "聞いてるかい？"
 	para "当てたいなら"
-	line "いろんな人と効果んして"
-	cont "いろんなアイディーを"
+	line "いろんな人と効果ん"
+	cont "して"
+	cont "いろんなアイディー"
+	cont "を"
 	cont "集めるんだぞ！"
 	done
 
 GoldenrodDeptStore6FSuperNerdText:
 	text "買い物につかれたら"
-	line "じはん機のジュースさ。"
+	line "じはん機のジュース"
+	cont "さ。"
 	cont "ポケモンもきっと"
 	cont "喜ぶぞ。"
 	done
@@ -135,7 +141,8 @@ GoldenrodDeptStore6FSuperNerdText:
 GoldenrodDeptStore6FDirectoryText:
 	text "一休みしよう！"
 	line "6階 きゅうけい広場"
-	para "自動はんばい機コーナー"
+	para "自動はんばい機コー"
+	line "ナー"
 	done
 
 GoldenrodDeptStore6F_MapEvents:

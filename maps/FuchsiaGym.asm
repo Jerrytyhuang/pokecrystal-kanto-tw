@@ -256,7 +256,8 @@ JanineText_ToughOne:
 
 Text_ReceivedSoulBadge:
 	text "<PLAYER>は"
-	line "ピンクバッジを得た！"
+	line "ピンクバッジを得た"
+	cont "！"
 	done
 
 JanineText_ToxicSpeech:
@@ -266,22 +267,26 @@ JanineText_ToxicSpeech:
 
 	para "どくどくは相手を"
 	line "どんどん重くなる"
-	cont "もうどく状態にする技よ。"
+	cont "もうどく状態にする"
+	cont "技よ。"
 	done
 
 JanineText_ApplyMyself:
 	text "アンズ:わたしも"
-	line "もっと修行しなきゃ！"
+	line "もっと修行しなきゃ"
+	cont "！"
 
 	para "お父様やあなたより"
-	line "強くなってみせるわ！"
+	line "強くなってみせるわ"
+	cont "！"
 	done
 
 LassAliceBeforeText:
 	text "フフフッ！"
 
-	para "わたしがジムリーダー"
-	line "のアンズよ！"
+	para "わたしがジムリーダ"
+	line "ー"
+	cont "のアンズよ！"
 
 	para "なーんてね！"
 	line "ひっかかったわね！"
@@ -327,7 +332,8 @@ PicnickerCindyBeatenText:
 
 PicnickerCindyAfterText:
 	text "もうそろそろ"
-	line "つかれたころかしら。"
+	line "つかれたころかしら"
+	cont "。"
 	done
 
 CamperBarryBeforeText:
@@ -348,13 +354,16 @@ CamperBarryAfterText:
 	done
 
 FuchsiaGymGuideText:
-	text "おーす！未来の王者！"
+	text "おーす！未来の王者"
+	line "！"
 
 	para "おいおい まわりを"
 	line "よく見てみろよ！"
 
-	para "ここのトレーナー全員"
-	line "アンズに変装してる。"
+	para "ここのトレーナー全"
+	line "員"
+	cont "アンズに変装してる"
+	cont "。"
 
 	para "いったいどれが"
 	line "本物のアンズかな？"
@@ -362,7 +371,8 @@ FuchsiaGymGuideText:
 
 FuchsiaGymGuideWinText:
 	text "いい勝負だったぜ"
-	line "ジョウトのトレーナー"
+	line "ジョウトのトレーナ"
+	cont "ー"
 	done
 
 FuchsiaGym_MapEvents:

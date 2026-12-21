@@ -104,8 +104,9 @@ RadioTower4FStudio2Sign:
 	jumptext RadioTower4FStudio2SignText
 
 RadioTower4FFisherText:
-	text "いせきでラジオきいたら"
-	line "へんなでんぱが"
+	text "いせきでラジオきい"
+	line "たら"
+	cont "へんなでんぱが"
 	cont "ながれてきたんだ。"
 	done
 
@@ -113,19 +114,22 @@ RadioTower4FDJMaryText:
 	text "クルミ:どうして？"
 	line "こんなめにあうの？"
 	cont "？"
-	para "ニャース、たすけて！"
+	para "ニャース、"
+	line "たすけて！"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
 	text "クルミ:おお！"
-	line "ちいさなすくいぬし！"
+	line "ちいさなすくいぬし"
+	cont "！"
 	para "おれいにこれを"
 	line "うけとってくれる？"
 	done
 
 RadioTower4FDJMaryText_GivePinkBow:
-	text "クルミ:ノーマルわざを"
-	line "使うポケモンに"
+	text "クルミ:ノーマルわ"
+	line "ざを"
+	cont "使うポケモンに"
 	cont "ぴったりよ。"
 	done
 
@@ -136,7 +140,8 @@ RadioTower4FDJMaryText_After:
 	done
 
 RadioTowerMeowthText:
-	text "ニャース:ニャア……"
+	text "ニャース:ニャア…"
+	line "…"
 	done
 
 GruntM10SeenText:
@@ -146,17 +151,21 @@ GruntM10SeenText:
 	done
 
 GruntM10BeatenText:
-	text "うそだ！しんじられない"
+	text "うそだ！しんじられ"
+	line "ない"
 	done
 
 GruntM10AfterBattleText:
 	text "しんじられない！"
-	line "オレが負けるなんて！"
+	line "オレが負けるなんて"
+	cont "！"
 	done
 
 Executivem2SeenText:
-	text "とまれ！オレさまこそ"
-	line "ロケット団のとりでだ！"
+	text "とまれ！オレさまこ"
+	line "そ"
+	cont "ロケット団のとりで"
+	cont "だ！"
 	para "いっぽもとおさん！"
 	done
 
@@ -173,38 +182,47 @@ Executivem2AfterBattleText:
 	done
 
 GruntF4SeenText:
-	text "ポケモンがかわいいか"
-	line "だって？"
+	text "ポケモンがかわいい"
+	line "か"
+	cont "だって？"
 	para "きみにかったら"
 	line "かわいいとおもって"
 	cont "あげるわ！"
 	done
 
 GruntF4BeatenText:
-	text "あーあ、やくたたず！"
+	text "あーあ、やくたたず"
 	line "！"
+	cont "！"
 	done
 
 GruntF4AfterBattleText:
-	text "一番すきなのは自分！"
-	line "ポケモンなんてしらん！"
+	text "一番すきなのは自分"
+	line "！"
+	cont "ポケモンなんてしら"
+	cont "ん！"
 	done
 
 ScientistRichSeenText:
-	text "かんぺきだ、このとうで"
-	line "わたしたちのけいかくが"
+	text "かんぺきだ、"
+	line "このとうで"
+	cont "わたしたちのけいか"
+	cont "くが"
 	cont "じつげんする。"
 	done
 
 ScientistRichBeatenText:
 	text "うむ……"
 	para "どんなけいかくにも"
-	line "じゃまはあるものね。"
+	line "じゃまはあるものね"
+	cont "。"
 	done
 
 ScientistRichAfterBattleText:
-	text "ロケット団をとめられる"
-	line "とでもおもってるの？"
+	text "ロケット団をとめら"
+	line "れる"
+	cont "とでもおもってるの"
+	cont "？"
 	done
 
 RadioTower4FProductionSignText:
@@ -212,7 +230,8 @@ RadioTower4FProductionSignText:
 	done
 
 RadioTower4FStudio2SignText:
-	text "4かい だい2スタジオ"
+	text "4かい だい2スタジ"
+	line "オ"
 	done
 
 RadioTower4F_MapEvents:

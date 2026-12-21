@@ -107,8 +107,9 @@ GruntM24BeatenText:
 	done
 
 GruntM24AfterBattleText:
-	text "サカキさまのきかんを"
-	line "まちつづけるのが"
+	text "サカキさまのきかん"
+	line "を"
+	cont "まちつづけるのが"
 	cont "ロケット団だ。"
 	para "なにがあっても"
 	line "あきらめないぞ。"
@@ -127,12 +128,14 @@ GruntM14BeatenText:
 
 GruntM14AfterBattleText:
 	text "まけた……"
-	para "サカキさま、ゆるして"
-	line "！"
+	para "サカキさま、"
+	line "ゆるして"
+	cont "！"
 	done
 
 GruntM15SeenText:
-	text "ヘヘヘ！おぼえてるぜ！"
+	text "ヘヘヘ！おぼえてる"
+	line "ぜ！"
 	para "アジトでひどいめに"
 	line "あわせてくれたな！"
 	done
@@ -144,35 +147,49 @@ GruntM15BeatenText:
 
 GruntM15AfterBattleText:
 	text "ヘヘヘ！いい勝負"
-	line "だったな！わすれんぞ！"
+	line "だったな！"
+	cont "わすれんぞ！"
 	done
 
 DirectorIntroText:
-	text "きょくちょう:だれだ？"
-	line "助けにきてくれたのか？"
+	text "きょくちょう:だれ"
+	line "だ？"
+	cont "助けにきてくれたの"
+	cont "か？"
 	para "ありがとう！"
-	para "そうだ、ラジオとうは"
-	line "どうなっているんだ？"
-	para "せんきょされたのか？"
-	para "さあ、このカードキーを"
-	line "！"
+	para "そうだ、ラジオとう"
+	line "は"
+	cont "どうなっているんだ"
+	cont "？"
+	para "せんきょされたのか"
+	line "？"
+	para "さあ、このカードキ"
+	line "ーを"
+	cont "！"
 	done
 
 DirectorCardKeyText:
-	text "きょくちょう:これで"
-	line "3階のとびらがひらく。"
+	text "きょくちょう:これ"
+	line "で"
+	cont "3階のとびらがひら"
+	cont "く。"
 	done
 
 DirectorAfterText:
 	text "どうかたのんだぞ。"
-	para "電波とうをうばわれたら"
-	line "なにがおこるか"
+	para "電波とうをうばわれ"
+	line "たら"
+	cont "なにがおこるか"
 	cont "わからない！"
 	para "とくしゅなでんぱで"
-	line "ポケモンをあやつるかも"
-	para "たのめるのはきみだけだ。"
-	para "ラジオとうとぜんこくの"
-	line "ポケモンをすくって！"
+	line "ポケモンをあやつる"
+	cont "かも"
+	para "たのめるのはきみだ"
+	line "けだ。"
+	para "ラジオとうとぜんこ"
+	line "くの"
+	cont "ポケモンをすくって"
+	cont "！"
 	done
 
 GoldenrodUndergroundWarehouse_MapEvents:

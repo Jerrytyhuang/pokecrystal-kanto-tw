@@ -21,17 +21,20 @@ OlivineMartLassScript:
 	jumptextfaceplayer OlivineMartLassText
 
 OlivineMartCooltrainerFText:
-	text "海をわたる技を覚えた"
-	line "ポケモンはもう"
+	text "海をわたる技を覚え"
+	line "た"
+	cont "ポケモンはもう"
 	cont "持っているかい？"
 	done
 
 OlivineMartLassText:
 	text "このバタフリーは"
-	line "海外のかれ氏からもらっ"
+	line "海外のかれ氏からも"
+	cont "らっ"
 
 	para "たの。"
-	line "手紙も持ってたのよ。"
+	line "手紙も持ってたのよ"
+	cont "。"
 
 	para "何て書いてあったか"
 	line "知りたい？"

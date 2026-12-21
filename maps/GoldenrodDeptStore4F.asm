@@ -38,30 +38,39 @@ GoldenrodDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore4FCooltrainerMText:
-	text "オレは強いポケモンが"
-	line "だいすきなんだ。"
+	text "オレは強いポケモン"
+	line "が"
+	cont "だいすきなんだ。"
 	para "タウリンをのませて"
-	line "こうげきをきたえるぜ！"
+	line "こうげきをきたえる"
+	cont "ぜ！"
 	cont "。"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
 	text "ブロムヘキシンは"
-	line "ぼうぎょをたかめるぞ。"
+	line "ぼうぎょをたかめる"
+	cont "ぞ。"
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
 	text "通信効果んで"
-	line "進化するポケモンもいる"
-	para "ゴーリキー、ユンゲラー"
-	line "ゴースト、ゴローン。"
-	cont "それくらいはしってるぜ"
+	line "進化するポケモンも"
+	cont "いる"
+	para "ゴーリキー、"
+	line "ユンゲラー"
+	cont "ゴースト、"
+	cont "ゴローン。"
+	cont "それくらいはしって"
+	cont "るぜ"
 	cont "。"
-	para "ほかにもいるらしいぞ。"
+	para "ほかにもいるらしい"
+	line "ぞ。"
 	done
 
 GoldenrodDeptStore4FDirectoryText:
-	text "ポケモンをつよくする！"
+	text "ポケモンをつよくす"
+	line "る！"
 	para "4かい くすりうりば"
 	done
 

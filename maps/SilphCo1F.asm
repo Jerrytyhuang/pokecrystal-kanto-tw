@@ -29,15 +29,18 @@ SilphCoOfficerScript:
 
 SilphCoReceptionistText:
 	text "いらっしゃいませ！"
-	line "シルフカンパニー本社"
+	line "シルフカンパニー本"
+	cont "社"
 	done
 
 SilphCoOfficerText:
 	text "上の階は関係者以外"
 	line "立ち入り禁止です。"
 
-	para "でもせっかくですので"
-	line "記念にこれをどうぞ。"
+	para "でもせっかくですの"
+	line "で"
+	cont "記念にこれをどうぞ"
+	cont "。"
 	done
 
 SilphCoOfficerText_GotUpGrade:

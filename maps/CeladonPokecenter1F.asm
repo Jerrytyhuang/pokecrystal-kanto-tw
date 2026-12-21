@@ -71,26 +71,30 @@ CeladonEusine:
 	step_end
 
 CeladonPokecenter1FCooltrainerFText:
-	text "エリカはくさタイプの"
-	line "マスターだよ。"
+	text "エリカはくさタイプ"
+	line "の"
+	cont "マスターだよ。"
 
 	para "ゆだんしていると"
 	line "ひどいめにあうぞ。"
 	done
 
 CeladonPokecenter1FPharmacistText:
-	text "ロケット団のアジトは"
-	line "コーナーのちかだ。"
+	text "ロケット団のアジト"
+	line "は"
+	cont "コーナーのちかだ。"
 
 	para "おっと、それは"
-	line "3ねんまえの話だった。"
+	line "3ねんまえの話だっ"
+	cont "た。"
 	done
 
 CeladonEusineText1:
 	text "ミナキ:やあ！"
 
-	para "ひさしぶりにこ今日へ"
-	line "もどってきたのさ。"
+	para "ひさしぶりにこ今日"
+	line "へ"
+	cont "もどってきたのさ。"
 	done
 
 EusineLeavesCeladonText:
@@ -98,7 +102,8 @@ EusineLeavesCeladonText:
 	line "きいたかい？"
 
 	para "スズのとうに"
-	line "にじいろのポケモンが"
+	line "にじいろのポケモン"
+	cont "が"
 	cont "あらわれたらしい。"
 
 	para "体力も回復した"

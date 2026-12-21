@@ -32,31 +32,42 @@ WardensHomeBookshelf:
 	jumpstd PictureBookshelfScript
 
 WardensGranddaughterText1:
-	text "おじいちゃんはサファリ"
-	line "の えんちょう だった。"
+	text "おじいちゃんはサフ"
+	line "ァリ"
+	cont "の えんちょう"
+	cont "だった。"
 
 	para "とつぜん 旅行する"
-	line "と かいがいへ いった。"
+	line "と かいがいへ"
+	cont "いった。"
 
-	para "そのまま サファリを"
-	line "しめて しまったの。"
+	para "そのまま"
+	line "サファリを"
+	cont "しめて しまったの"
+	cont "。"
 	done
 
 WardensGranddaughterText2:
-	text "みんな ざんねんだった"
-	line "けど おじいちゃんは"
-	cont "がんこ だからなあ…"
+	text "みんな ざんねんだ"
+	line "った"
+	cont "けど おじいちゃん"
+	cont "は"
+	cont "がんこ だからなあ"
+	cont "…"
 	done
 
 WardenPhotoText:
-	text "えがおの おじいさんと"
-	line "まわりの ポケモンの"
+	text "えがおの"
+	line "おじいさんと"
+	cont "まわりの"
+	cont "ポケモンの"
 	cont "写真 だ。"
 	done
 
 SafariZonePhotoText:
 	text "ひろい そうげんで"
-	line "めずらしい ポケモンが"
+	line "めずらしい"
+	cont "ポケモンが"
 	cont "遊ぶ 写真 だ。"
 	done
 

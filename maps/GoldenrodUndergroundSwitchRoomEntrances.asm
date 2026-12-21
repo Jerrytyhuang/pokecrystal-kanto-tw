@@ -594,23 +594,29 @@ UndergroundEthanBeforeText:
 	line "シルバーと特訓を"
 	cont "してきたんだよ。"
 	para "いまから全力の"
-	line "6ひきでちょうせんするよ！"
+	line "6ひきでちょうせん"
+	cont "するよ！"
 	done
 
 UndergroundEthanWinText:
-	text "ヒビキ:すごいな……"
-	line "これがチャンピオンの"
-	cont "本当の実力なのか……"
+	text "ヒビキ:すごいな…"
+	line "…"
+	cont "これがチャンピオン"
+	cont "の"
+	cont "本当の実力なのか…"
+	cont "…"
 	done
 
 UndergroundEthanLossText:
 	text "ヒビキ:やったぞ！"
-	line "ついに追いついたよ！"
+	line "ついに追いついたよ"
+	cont "！"
 	done
 
 UndergroundEthanAfterText:
-	text "ヒビキ:さすがだな！"
-	line "ロケット団のことは"
+	text "ヒビキ:さすがだな"
+	line "！"
+	cont "ロケット団のことは"
 	cont "きみに任せるよ！"
 	done
 
@@ -618,20 +624,23 @@ UndergroundRivalBeforeText:
 	text "待て！"
 	para "きみを見つけ宝"
 	line "あとをつけてきた。"
-	para "ロケット団をたおすのに"
-	line "じゃまなやつは"
+	para "ロケット団をたおす"
+	line "のに"
+	cont "じゃまなやつは"
 	cont "いらないんだ。"
 	para "……前に一度おれに"
 	line "勝ったよな？"
 	para "あれはただの"
 	line "まぐれだ。"
 	para "あの借りは"
-	line "きっちり返してもらう"
+	line "きっちり返してもら"
+	cont "う"
 	done
 
 UndergroundRivalWinText:
-	text "……なぜだ……なぜまた"
-	line "負けたんだ？"
+	text "……なぜだ……"
+	line "なぜまた"
+	cont "負けたんだ？"
 	para "最強のポケモンを"
 	line "そろえて手加減も"
 	cont "しなかったのに。"
@@ -640,8 +649,9 @@ UndergroundRivalWinText:
 
 UndergroundRivalAfterText:
 	text "……わからない……"
-	para "ワタルの言ったことは"
-	line "本当なのか？"
+	para "ワタルの言ったこと"
+	line "は"
+	cont "本当なのか？"
 	para "ポケモンを大切に"
 	line "していないって……"
 	para "愛……しんらい……"
@@ -654,8 +664,9 @@ UndergroundRivalAfterText:
 	line "終わらないぞ！"
 	para "ここでは絶対に"
 	line "終わらせない！"
-	para "世界最強のトレーナー"
-	line "になる夢は"
+	para "世界最強のトレーナ"
+	line "ー"
+	cont "になる夢は"
 	cont "あきらめない！"
 	done
 
@@ -678,42 +689,50 @@ GoldenrodUndergroundSwitchRoomEntrances_TeacherText:
 	text "下に店がいくつか"
 	line "あるけどな……"
 	para "トレーナーも多い。"
-	para "もう降りたくないよ。"
+	para "もう降りたくないよ"
+	line "。"
 	done
 
 GruntM11SeenText:
 	text "ひとつ開ければ"
-	line "べつのとびらが閉まる。"
+	line "べつのとびらが閉ま"
+	cont "る。"
 	para "うまく進めるか"
 	line "やってみろ！"
 	done
 
 GruntM11BeatenText:
-	text "くそっ！迷っちまった"
-	line "のがいけなかった！"
+	text "くそっ！迷っちまっ"
+	line "た"
+	cont "のがいけなかった！"
 	done
 
 GruntM11AfterBattleText:
-	text "おれもわからなくなった"
-	line "一番おくのスイッチから"
+	text "おれもわからなくな"
+	line "った"
+	cont "一番おくのスイッチ"
+	cont "から"
 	cont "おすんだよな……"
 	done
 
 GruntM25SeenText:
-	text "ワハハ！シャッターで"
-	line "目が回ったか？"
+	text "ワハハ！シャッター"
+	line "で"
+	cont "目が回ったか？"
 	para "おれに勝ったら"
 	line "秘密を教えてやる！"
 	done
 
 GruntM25BeatenText:
-	text "うわあ……やっちった"
+	text "うわあ……"
+	line "やっちった"
 	done
 
 GruntM25AfterBattleText:
 	text "よし ヒントだ！"
 	para "おす順番を変えると"
-	line "シャッターの開き方も"
+	line "シャッターの開き方"
+	cont "も"
 	cont "変わるんだぜ。"
 	done
 
@@ -727,14 +746,17 @@ BurglarDuncanBeatenText:
 	done
 
 BurglarDuncanAfterBattleText:
-	text "ぬすんで売る！それが"
-	line "悪党の基本だぜ"
+	text "ぬすんで売る！"
+	line "それが"
+	cont "悪党の基本だぜ"
 	cont "ボウズ！"
 	done
 
 BurglarEddieSeenText:
-	text "ここは工事がとちゅうで"
-	line "ほったらかしなんだ。"
+	text "ここは工事がとちゅ"
+	line "うで"
+	cont "ほったらかしなんだ"
+	cont "。"
 	para "お宝が残ってないか"
 	line "探してるのさ。"
 	done
@@ -753,7 +775,8 @@ GruntM13SeenText:
 	text "迷子かどうかは"
 	line "知らねえよ。"
 	para "ここに現れたなら"
-	line "ただじゃおかないぜ！"
+	line "ただじゃおかないぜ"
+	cont "！"
 	cont "！"
 	done
 
@@ -764,20 +787,23 @@ GruntM13BeatenText:
 
 GruntM13AfterBattleText:
 	text "ロケット団に逆らう"
-	line "なんていい度胸だぜ！"
+	line "なんていい度胸だぜ"
+	cont "！"
 	cont "。"
 	done
 
 SwitchRoomText_Switch1:
-	text "「スイッチ1」とある。"
+	text "「スイッチ1」"
+	line "とある。"
 	done
 
 GruntF3SeenText:
 	text "迷子か？いや 全然"
 	line "こわがってないから"
 	cont "ちがうみたいだな。"
-	para "それならこわがらせて"
-	line "やろうじゃねえか！"
+	para "それならこわがらせ"
+	line "て"
+	cont "やろうじゃねえか！"
 	done
 
 GruntF3BeatenText:
@@ -800,16 +826,19 @@ SwitchRoomText_OnTurnOff:
 	done
 
 SwitchRoomText_Switch2:
-	text "「スイッチ2」とある。"
+	text "「スイッチ2」"
+	line "とある。"
 	done
 
 SwitchRoomText_Switch3:
-	text "「スイッチ3」とある。"
+	text "「スイッチ3」"
+	line "とある。"
 	done
 
 SwitchRoomText_Emergency:
-	text "「きんきゅうスイッチ」だ。"
-	line "。"
+	text "「きんきゅうスイッ"
+	line "チ」だ。"
+	cont "。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

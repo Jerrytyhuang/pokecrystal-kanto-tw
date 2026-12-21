@@ -266,7 +266,8 @@ BurnedTowerRival_AfterText2:
 BurnedTowerEthan_BeforeText:
 	text "ヒビキ:<PLAYER>！"
 	line "ぼくも調べて"
-	cont "焼けたとうに来たんだ。"
+	cont "焼けたとうに来たん"
+	cont "だ。"
 	para "会ったついでだ、"
 	line "ぼくに実力を"
 	cont "試させてよ！"
@@ -274,17 +275,20 @@ BurnedTowerEthan_BeforeText:
 
 BurnedTowerEthan_WinText:
 	text "ヒビキ:うわあ…"
-	line "進化しても勝てない！"
+	line "進化しても勝てない"
+	cont "！"
 	done
 
 BurnedTowerEthan_LossText:
 	text "ヒビキ:やったあ！"
-	line "ぼくも強くなったね！"
+	line "ぼくも強くなったね"
+	cont "！"
 	done
 
 BurnedTowerEthan_AfterText:
-	text "ヒビキ:きみと戦うと"
-	line "いつも燃えるよ！"
+	text "ヒビキ:きみと戦う"
+	line "と"
+	cont "いつも燃えるよ！"
 	para "あっ、待ってーー"
 	line "足元がゆれてない？"
 	done
@@ -294,7 +298,8 @@ BurnedTower1FEusineIntroText:
 	line "ミナキという者だ。"
 
 	para "スイクンという"
-	line "ポケモンを追っている"
+	line "ポケモンを追ってい"
+	cont "る"
 
 	para "きみは……？"
 
@@ -306,7 +311,8 @@ BurnedTower1FEusineIntroText:
 	cont "聞いて来たんだ。"
 
 	para "だが一体どこに"
-	line "かくれているんだろう？"
+	line "かくれているんだろ"
+	cont "う？"
 	done
 
 BurnedTower1FEusineText:
@@ -315,7 +321,8 @@ BurnedTower1FEusineText:
 	cont "いると聞いたんだ。"
 
 	para "だが一体どこに"
-	line "かくれているんだろう？"
+	line "かくれているんだろ"
+	cont "う？"
 	done
 
 BurnedTower1FMortyText:
@@ -327,7 +334,8 @@ BurnedTower1FMortyText:
 	line "ライコウの伝説だ。"
 
 	para "ミナキが来たので"
-	line "いっしょにこのとうを"
+	line "いっしょにこのとう"
+	cont "を"
 	cont "調べてるんだよ。"
 	done
 

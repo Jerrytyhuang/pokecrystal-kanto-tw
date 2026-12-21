@@ -35,7 +35,8 @@ Route16GateCannotPassMovement:
 
 Route16GateOfficerText:
 	text "ここからさきは"
-	line "サイクリングロードだ。"
+	line "サイクリングロード"
+	cont "だ。"
 
 	para "ずっとくだりざかで"
 	line "気持ちいいぞ。"
@@ -49,7 +50,8 @@ Route16GateCannotPassText:
 	text "おい！まて！"
 
 	para "自転車がないと"
-	line "サイクリングロードには"
+	line "サイクリングロード"
+	cont "には"
 	cont "はいれないぞ。"
 	done
 

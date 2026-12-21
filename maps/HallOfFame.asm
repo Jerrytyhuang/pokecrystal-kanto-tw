@@ -65,36 +65,45 @@ HallOfFame_SlowlyApproachMachine:
 	step_end
 
 HallOfFame_LanceText:
-	text "ワタル「ここへくるのは"
-	line "ひさしぶりだな。"
+	text "ワタル「ここへくる"
+	line "のは"
+	cont "ひさしぶりだな。"
 	cont "そうここは。"
 
 	para "歴代チャンピオンを"
-	line "えいえんにのこし続ける"
+	line "えいえんにのこし続"
+	cont "ける"
 	cont "場所だ。"
 
-	para "そのゆうかんなポケモンも"
-	line "いっしょに記録される"
+	para "そのゆうかんなポケ"
+	line "モンも"
+	cont "いっしょに記録され"
+	cont "る"
 	cont "のだ。"
 
 	para "今日、ここに"
-	line "新しいチャンピオンが"
+	line "新しいチャンピオン"
+	cont "が"
 	cont "たんじょうした……"
 
 	para "すべてのポケモンに"
-	line "あいじょうとしんらいを"
+	line "あいじょうとしんら"
+	cont "いを"
 	cont "いだくトレーナー。"
 
 	para "どりょくとけついで"
-	line "しょうりをつかみとった"
+	line "しょうりをつかみと"
+	cont "った"
 	cont "トレーナー。"
 
-	para "すぐれたチャンピオンの"
-	line "しかくを持つ新しい"
+	para "すぐれたチャンピオ"
+	line "ンの"
+	cont "しかくを持つ新しい"
 	cont "新チャンピオンだ！"
 
 	para "<PLAY_G>、きみと"
-	line "仲間たちをでんどういり"
+	line "仲間たちをでんどう"
+	cont "いり"
 	cont "として記録しよう！"
 	done
 

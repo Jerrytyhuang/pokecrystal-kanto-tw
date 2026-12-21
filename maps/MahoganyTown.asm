@@ -150,19 +150,23 @@ RageCandyBarMerchantTryOneText:
 	cont "食べてみなよ！"
 
 	para "いまならたったの"
-	line "円{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}だ！買うかい？"
+	line "円{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}だ！買うかい"
+	cont "？"
 	done
 
 RageCandyBarMerchantSavorItText:
-	text "よし！じっくりあじわえ"
+	text "よし！じっくりあじ"
+	line "わえ"
 	done
 
 RageCandyBarMerchantNotEnoughMoneyText:
-	text "おかねがたりないぞ。"
+	text "おかねがたりないぞ"
+	line "。"
 	done
 
 RageCandyBarMerchantRefusedText:
-	text "そうか、ざんねんだ。"
+	text "そうか、ざんねんだ"
+	line "。"
 	done
 
 RageCandyBarMerchantNoRoomText:
@@ -175,21 +179,26 @@ RageCandyBarMerchantSoldOutText:
 	line "うりきれだよ。"
 
 	para "かたづけちゅうだ、"
-	line "じゃまするなぼうず。"
+	line "じゃまするなぼうず"
+	cont "。"
 	done
 
 MahoganyTownGrampsText:
-	text "あばれてるギャラドス"
-	line "をみにいくのかい？"
-	cont "コイキングがいかりの"
+	text "あばれてるギャラド"
+	line "ス"
+	cont "をみにいくのかい？"
+	cont "コイキングがいかり"
+	cont "の"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "みずうみにもどったぞ"
-	line "つりびとには"
+	text "みずうみにもどった"
+	line "ぞ"
+	cont "つりびとには"
 
 	para "いいニュースだな。"
-	line "せっかくきたんだから"
+	line "せっかくきたんだか"
+	cont "ら"
 	done
 
 MahoganyTownFisherText:
@@ -197,13 +206,17 @@ MahoganyTownFisherText:
 	line "くれよな。"
 	cont "いまならきたの"
 
-	para "いかりのみずうみへ。"
-	line "いかりのみずうみへ。"
+	para "いかりのみずうみへ"
+	line "。"
+	cont "いかりのみずうみへ"
+	cont "。"
 	done
 
 MahoganyTownLassText:
-	text "おばあちゃんの店にも"
-	line "よってみな！ほかでは"
+	text "おばあちゃんの店に"
+	line "も"
+	cont "よってみな！"
+	cont "ほかでは"
 	cont "かえないものが"
 	cont "うってるぞ。"
 	done

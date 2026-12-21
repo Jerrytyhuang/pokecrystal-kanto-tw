@@ -27,14 +27,18 @@ Route6SaffronGuardScript:
 	end
 
 Route6SaffronGuardWelcomeText:
-	text "リニアの街ヤマブキへ"
-	line "ようこそ！"
+	text "リニアの街ヤマブキ"
+	line "へ"
+	cont "ようこそ！"
 
-	para "……と言いたいところ"
-	line "だが今運休中なんだ。"
+	para "……と言いたいとこ"
+	line "ろ"
+	cont "だが今運休中なんだ"
+	cont "。"
 
 	para "発電所のトラブルで"
-	line "電気が来てなくてね。"
+	line "電気が来てなくてね"
+	cont "。"
 	done
 
 Route6SaffronGuardMagnetTrainText:

@@ -31,7 +31,8 @@ TrainerSailorKent:
 
 SailorKentSeenText:
 	text "ミカンさんここの"
-	line "ポケモン心配してる。"
+	line "ポケモン心配してる"
+	cont "。"
 
 	para "最近は笑うことも"
 	line "なくなっちゃった。"
@@ -44,7 +45,8 @@ SailorKentBeatenText:
 SailorKentAfterBattleText:
 	text "病気といえば、"
 	line "タンバシティに"
-	cont "いい薬局があるらしい"
+	cont "いい薬局があるらし"
+	cont "い"
 	done
 
 LassConnie1SeenText:
@@ -54,17 +56,20 @@ LassConnie1SeenText:
 	para "ジムへつれもどしに"
 	line "来たんだよ。"
 
-	para "じゃまはさせないぜ！"
+	para "じゃまはさせないぜ"
+	line "！"
 	done
 
 LassConnie1BeatenText:
-	text "うわっ！ポケモンが！"
+	text "うわっ！ポケモンが"
+	line "！"
 	done
 
 LassConnie1AfterBattleText:
 	text "確かに自分の子が"
 	line "病気になったら"
-	cont "だれでも心配するな。"
+	cont "だれでも心配するな"
+	cont "。"
 
 	para "ミカンがジムに"
 	line "もどれるよう"

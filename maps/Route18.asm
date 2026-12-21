@@ -47,8 +47,10 @@ BirdKeeperBorisAfterBattleText:
 	done
 
 BirdKeeperBobSeenText:
-	text "サイクリングロードは"
-	line "タマムシへのちかみち。"
+	text "サイクリングロード"
+	line "は"
+	cont "タマムシへのちかみ"
+	cont "ち。"
 	done
 
 BirdKeeperBobBeatenText:

@@ -86,8 +86,10 @@ Route2HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_2_HIDDEN_REVIVE
 
 BugCatcherRobSeenText:
-	text "むしポケモン 強いぞ"
-	line "負ける かくご しろ！"
+	text "むしポケモン"
+	line "強いぞ"
+	cont "負ける かくご"
+	cont "しろ！"
 	done
 
 BugCatcherRobBeatenText:
@@ -100,8 +102,10 @@ BugCatcherRobAfterBattleText:
 	done
 
 BugCatcherEdSeenText:
-	text "たんパンで 草むらに"
-	line "はいると キズだらけ"
+	text "たんパンで"
+	line "草むらに"
+	cont "はいると"
+	cont "キズだらけ"
 	cont "に なるかな？"
 	done
 
@@ -116,7 +120,8 @@ BugCatcherEdAfterBattleText:
 
 BugCatcherDougSeenText:
 	text "なんで 女の子は"
-	line "むしが きらいなんだ？"
+	line "むしが きらいなん"
+	cont "だ？"
 	done
 
 BugCatcherDougBeatenText:
@@ -124,10 +129,12 @@ BugCatcherDougBeatenText:
 	done
 
 BugCatcherDougAfterBattleText:
-	text "むしのおなか おすと"
-	line "ぷにぷに して"
+	text "むしのおなか"
+	line "おすと"
+	cont "ぷにぷに して"
 
-	para "ぬいぐるみ みたいだ。"
+	para "ぬいぐるみ"
+	line "みたいだ。"
 
 	para "あの さわりごこち"
 	line "だいすき なんだ！"

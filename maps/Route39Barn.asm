@@ -126,7 +126,8 @@ MoomooScript:
 	end
 
 Route39BarnTwinMoomooIsSickText:
-	text "モーモーが病気なの…"
+	text "モーモーが病気なの"
+	line "…"
 
 	para "きのみをたくさん"
 	line "食べさせないと……"
@@ -138,20 +139,24 @@ Route39BarnTwinWereFeedingMoomooText:
 	done
 
 MoomooWeakMooText:
-	text "ミルタンク:……モオ…"
+	text "ミルタンク:……"
+	line "モオ…"
 	done
 
 Route39BarnItsCryIsWeakText:
-	text "よわよわしい鳴き声だ"
+	text "よわよわしい鳴き声"
+	line "だ"
 	done
 
 MoomooHappyMooText:
-	text "ミルタンク:モー！！"
+	text "ミルタンク:モー！"
+	line "！"
 	done
 
 Route39BarnAskGiveBerryText:
-	text "ミルタンクにきのみを"
-	line "あげますか？"
+	text "ミルタンクにきのみ"
+	line "を"
+	cont "あげますか？"
 	done
 
 Route39BarnGaveBerryText:
@@ -170,8 +175,9 @@ Route39BarnQuiteHealthyText:
 	done
 
 Route39BarnTotallyHealthyText:
-	text "ミルタンクはすっかり"
-	line "元気になった！"
+	text "ミルタンクはすっか"
+	line "り"
+	cont "元気になった！"
 	done
 
 Route39BarnNoBerriesText:

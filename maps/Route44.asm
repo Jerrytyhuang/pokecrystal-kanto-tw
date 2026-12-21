@@ -319,10 +319,13 @@ Route44HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_44_HIDDEN_ELIXER
 
 FisherWilton1SeenText:
-	text "あっ！ぼくのニョロモが"
-	line "にげちゃったじゃないか"
+	text "あっ！ぼくのニョロ"
+	line "モが"
+	cont "にげちゃったじゃな"
+	cont "いか"
 
-	para "どうしてくれるんだ？"
+	para "どうしてくれるんだ"
+	line "？"
 	done
 
 FisherWilton1BeatenText:
@@ -330,12 +333,15 @@ FisherWilton1BeatenText:
 	done
 
 FisherWiltonHugePoliwagText:
-	text "いまにげたニョロモ……"
-	line "ものすごく"
+	text "いまにげたニョロモ"
+	line "……"
+	cont "ものすごく"
 	cont "おおきかったんだ。"
 
-	para "5メートルはあったって"
-	line "ぜったいいいれるぞ！"
+	para "5メートルはあった"
+	line "って"
+	cont "ぜったいいいれるぞ"
+	cont "！"
 	done
 
 FisherEdgarSeenText:
@@ -343,7 +349,8 @@ FisherEdgarSeenText:
 	line "つりつづけるぞ。"
 
 	para "たおれるまで"
-	line "たたかいつづけるぞ。"
+	line "たたかいつづけるぞ"
+	cont "。"
 
 	para "それがぼくらの"
 	line "きずななんだ。"
@@ -373,8 +380,10 @@ BirdKeeperVance1BeatenText:
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "フリーザー、サンダー、"
-	line "ファイヤーが3びきの"
+	text "フリーザー、"
+	line "サンダー、"
+	cont "ファイヤーが3びき"
+	cont "の"
 	cont "伝説のとりだ。"
 	cont "。"
 
@@ -387,8 +396,10 @@ BirdKeeperVance2BeatenText:
 	text "どうしてきみに"
 	line "かてないんだろう？"
 
-	para "そうだ、これをあげる。"
-	line "まえにわたせなかった"
+	para "そうだ、これをあげ"
+	line "る。"
+	cont "まえにわたせなかっ"
+	cont "た"
 	cont "プレゼントだよ。"
 	done
 
@@ -397,29 +408,35 @@ PsychicPhilSeenText:
 	done
 
 PsychicPhilBeatenText:
-	text "あ……このまけかたは"
-	line "ショックだ……"
+	text "あ……このまけかた"
+	line "は"
+	cont "ショックだ……"
 	done
 
 PsychicPhilAfterBattleText:
-	text "勝つとしんじることが"
-	line "大切なのよ。"
+	text "勝つとしんじること"
+	line "が"
+	cont "大切なのよ。"
 	done
 
 PokemaniacZachSeenText:
-	text "めずらしいポケモンの"
-	line "ためならなんでも"
+	text "めずらしいポケモン"
+	line "の"
+	cont "ためならなんでも"
 	cont "するわよ！"
 	done
 
 PokemaniacZachBeatenText:
-	text "あら、あなたのポケモン"
-	line "ステキね。"
+	text "あら、あなたのポケ"
+	line "モン"
+	cont "ステキね。"
 	done
 
 PokemaniacZachAfterBattleText:
-	text "ふだんとちがういろの"
-	line "ポケモンってとっても"
+	text "ふだんとちがういろ"
+	line "の"
+	cont "ポケモンってとって"
+	cont "も"
 	cont "かちがあるのよ。"
 
 	para "え？ちがうって"
@@ -427,11 +444,14 @@ PokemaniacZachAfterBattleText:
 	done
 
 CooltrainermAllenSeenText:
-	text "みればわかる、きみは"
-	line "すごいトレーナーだ。"
+	text "みればわかる、"
+	line "きみは"
+	cont "すごいトレーナーだ"
+	cont "。"
 
-	para "ぼくもそこそこだから"
-	line "わかるのさ。きみも"
+	para "ぼくもそこそこだか"
+	line "ら"
+	cont "わかるのさ。きみも"
 	cont "たつじんだね。"
 	done
 
@@ -441,12 +461,15 @@ CooltrainermAllenBeatenText:
 	done
 
 CooltrainermAllenAfterBattleText:
-	text "わあ、バッジいっぱい。"
-	line "さすがに強いな。"
+	text "わあ、バッジいっぱ"
+	line "い。"
+	cont "さすがに強いな。"
 	cont "。"
 
-	para "エンジュジムのマツバは"
-	line "まだしゅぎょうしてる"
+	para "エンジュジムのマツ"
+	line "バは"
+	cont "まだしゅぎょうして"
+	cont "る"
 	cont "のかなあ？"
 
 	para "昔コテンパンに"
@@ -456,8 +479,9 @@ CooltrainermAllenAfterBattleText:
 CooltrainerfCybilSeenText:
 	text "つよそうだな。"
 
-	para "すぐれたトレーナーは"
-	line "ほんのうで強い相手"
+	para "すぐれたトレーナー"
+	line "は"
+	cont "ほんのうで強い相手"
 	cont "を探すものだ。"
 	done
 
@@ -471,8 +495,10 @@ CooltrainerfCybilAfterBattleText:
 	line "つよくなるんだ。"
 	cont "。"
 
-	para "おれもいくせんをこえて"
-	line "エリートになったのさ。"
+	para "おれもいくせんをこ"
+	line "えて"
+	cont "エリートになったの"
+	cont "さ。"
 	cont "。"
 	done
 

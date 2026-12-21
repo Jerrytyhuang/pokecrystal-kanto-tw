@@ -73,8 +73,10 @@ FuchsiaPokecenter1FCooltrainerFText:
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText1:
-	text "あたしアンズ！変身！"
-	line "ぐるぐる……ドロン！"
+	text "あたしアンズ！"
+	line "変身！"
+	cont "ぐるぐる……"
+	cont "ドロン！"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText2:

@@ -81,11 +81,14 @@ KarensRoom_EnterMovement:
 KarenScript_KarenBeforeText:
 	text "あたしは四天王の"
 
-	para "カリン。<PLAYER>ね？"
-	line "おもしろいこね。"
+	para "カリン。"
+	line "<PLAYER>ね？"
+	cont "おもしろいこね。"
 
-	para "あたしはあくタイプの"
-	line "ポケモンがすきなの。"
+	para "あたしはあくタイプ"
+	line "の"
+	cont "ポケモンがすきなの"
+	cont "。"
 
 	para "野生てきでタフな"
 	line "ところがステキだし"
@@ -100,8 +103,9 @@ KarenScript_KarenBeforeText:
 	done
 
 KarenScript_KarenBeatenText:
-	text "あら、すごいじゃない。"
-	line "そういうトレーナー"
+	text "あら、すごいじゃな"
+	line "い。"
+	cont "そういうトレーナー"
 	cont "すきよ。"
 	done
 
@@ -116,14 +120,17 @@ KarenScript_KarenDefeatText:
 	para "本当に強い"
 	line "トレーナーなら"
 	cont "すきなポケモンで"
-	cont "かてるようにがんばる。"
+	cont "かてるようにがんば"
+	cont "る。"
 
 	para "あたし、あなたの"
 	line "やりかたがすきよ。"
-	cont "大事なことがわかる。"
+	cont "大事なことがわかる"
+	cont "。"
 
-	para "さあ、チャンピオンが"
-	line "まっているわ。"
+	para "さあ、チャンピオン"
+	line "が"
+	cont "まっているわ。"
 	done
 
 KarensRoom_MapEvents:

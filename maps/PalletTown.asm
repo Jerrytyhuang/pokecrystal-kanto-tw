@@ -98,7 +98,8 @@ PalletTownOakWaitText:
 	done
 
 PalletTownOakCloseText:
-	text "オーキド「危なかった！"
+	text "オーキド「危なかっ"
+	line "た！"
 
 	para "草むらには野生の"
 	line "ポケモンがいるぞ！"
@@ -106,34 +107,42 @@ PalletTownOakCloseText:
 
 PalletTownOakCaughtText:
 	text "オーキド「ふう……"
-	line "今のはピカチュウじゃ。"
+	line "今のはピカチュウじ"
+	cont "ゃ。"
 
 	para "モンスターボールで"
-	line "つかまえておいたぞ。"
+	line "つかまえておいたぞ"
+	cont "。"
 	done
 
 PalletTownOakComeWithMeText:
-	text "オーキド「草むらでは"
-	line "とびだしてくるぞ。"
+	text "オーキド「草むらで"
+	line "は"
+	cont "とびだしてくるぞ。"
 
 	para "みを守るためにも"
-	line "自分のポケモンがいる。"
+	line "自分のポケモンがい"
+	cont "る。"
 
-	para "そうだ！ついてこい！"
+	para "そうだ！ついてこい"
+	line "！"
 	done
 
 PalletTownTeacherText:
-	text "わたしも育ててるわ。"
+	text "わたしも育ててるわ"
+	line "。"
 
 	para "つよくなれば"
 	line "守ってくれるわ。"
 	done
 
 PalletTownFisherText:
-	text "科学の力ってすげー！"
+	text "科学の力ってすげー"
+	line "！"
 
 	para "パソコンに道具や"
-	line "ポケモンを預けられる。"
+	line "ポケモンを預けられ"
+	cont "る。"
 	para "んだぜ。"
 	done
 
@@ -148,7 +157,8 @@ RedsHouseSignText:
 	done
 
 OaksLabSignText:
-	text "オーキドポケモン研究"
+	text "オーキドポケモン研"
+	line "究"
 	done
 
 BluesHouseSignText:

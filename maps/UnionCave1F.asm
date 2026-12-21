@@ -85,9 +85,11 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "ヒワダへ行くのかい？"
+	text "ヒワダへ行くのかい"
+	line "？"
 	para "勝負する資格が"
-	line "あるかおれのポケモンで"
+	line "あるかおれのポケモ"
+	cont "ンで"
 	cont "試してやるぜ！"
 	done
 
@@ -104,7 +106,8 @@ HikerRussellAfterBattleText:
 
 PokemaniacLarrySeenText:
 	text "ポケモンを探して"
-	line "あちこち歩いてるの。"
+	line "あちこち歩いてるの"
+	cont "。"
 	para "きみも探してるの？"
 	para "なら収集のライバル"
 	line "ってわけだね！"
@@ -112,52 +115,63 @@ PokemaniacLarrySeenText:
 
 PokemaniacLarryBeatenText:
 	text "ううっ……"
-	line "かわいいポケモンが…"
+	line "かわいいポケモンが"
+	cont "…"
 	done
 
 PokemaniacLarryAfterBattleText:
 	text "毎週金曜日になると"
-	line "どうくつのおくから鳴き声が"
+	line "どうくつのおくから"
+	cont "鳴き声が"
 	cont "聞こえるんだって。"
 	done
 
 HikerDanielSeenText:
-	text "うわっ！おどろいた！"
+	text "うわっ！おどろいた"
+	line "！"
 	para "こんな所に人が"
 	line "いるとはな！"
 	done
 
 HikerDanielBeatenText:
-	text "うわっ！ざんぱいだぜ！"
+	text "うわっ！ざんぱいだ"
+	line "ぜ！"
 	done
 
 HikerDanielAfterBattleText:
 	text "おいしいシッポを"
-	line "だまされて買ったんだ。"
+	line "だまされて買ったん"
+	cont "だ。"
 	para "あのポケモンが"
 	line "かわいそうだよ。"
 	done
 
 FirebreatherBillSeenText:
-	text "ズバットのちょうおん"
-	line "ぱでおれのポケモンが"
+	text "ズバットのちょうお"
+	line "ん"
+	cont "ぱでおれのポケモン"
+	cont "が"
 	cont "混乱しっぱなしだ。"
 	para "ムカつくぜ！"
 	done
 
 FirebreatherBillBeatenText:
-	text "おれのほのおが消えた！"
+	text "おれのほのおが消え"
+	line "た！"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "週末になるとどうくつの"
-	line "おくから変な鳴き声が"
+	text "週末になるとどうく"
+	line "つの"
+	cont "おくから変な鳴き声"
+	cont "が"
 	cont "聞こえてくるんだ。"
 	done
 
 FirebreatherRaySeenText:
 	text "明かりがあれば"
-	line "どうくつもこわくない。"
+	line "どうくつもこわくな"
+	cont "い。"
 	para "強ければポケモンも"
 	line "こわくないんだ。"
 	done
@@ -167,8 +181,10 @@ FirebreatherRayBeatenText:
 	done
 
 FirebreatherRayAfterBattleText:
-	text "このどうくつを照らすのは"
-	line "おれのポケモンがはく"
+	text "このどうくつを照ら"
+	line "すのは"
+	cont "おれのポケモンがは"
+	cont "く"
 	cont "ほのおなんだぜ。"
 	done
 

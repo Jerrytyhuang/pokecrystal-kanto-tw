@@ -74,32 +74,41 @@ PewterGymStatue:
 	jumpstd GymStatue2Script
 
 BrockIntroText:
-	text "タケシ「おお、ジョウト"
-	line "からの ちょうせんしゃ"
-	cont "とは めずらしいな。"
+	text "タケシ「おお、"
+	line "ジョウト"
+	cont "からの ちょうせん"
+	cont "しゃ"
+	cont "とは めずらしいな"
+	cont "。"
 
-	para "おれはニビジムリーダー"
-	line "タケシ だ。"
+	para "おれはニビジムリー"
+	line "ダー"
+	cont "タケシ だ。"
 
 	para "いわ タイプの"
 	line "エキスパート だ。"
 
 	para "おれの ポケモンの"
-	line "まもりは かたいぞ。"
+	line "まもりは"
+	cont "かたいぞ。"
 
-	para "かんたんにはダメージを"
-	line "あたえ られないぜ！"
+	para "かんたんにはダメー"
+	line "ジを"
+	cont "あたえ られないぜ"
+	cont "！"
 
 	para "かかって こい！"
 	done
 
 BrockWinLossText:
-	text "タケシ「いわのような"
-	line "まもりを とっぱ"
+	text "タケシ「いわのよう"
+	line "な"
+	cont "まもりを とっぱ"
 	cont "されるとは…"
 
-	para "おもった いじょうの"
-	line "つよさ だぜ…"
+	para "おもった"
+	line "いじょうの"
+	cont "つよさ だぜ…"
 
 	para "この バッジを"
 	line "うけとれ！"
@@ -107,7 +116,8 @@ BrockWinLossText:
 
 ReceivedBoulderBadgeText:
 	text "<PLAYER>は"
-	line "グレーバッジをもらった"
+	line "グレーバッジをもら"
+	cont "った"
 	done
 
 BrockBoulderBadgeText:
@@ -117,15 +127,19 @@ BrockBoulderBadgeText:
 	para "くやしい けど"
 	line "楽しい勝負だった"
 
-	para "その グレーバッジで"
-	line "きみの ポケモンが"
-	cont "もっと つよくなるぞ。"
+	para "その グレーバッジ"
+	line "で"
+	cont "きみの ポケモンが"
+	cont "もっと つよくなる"
+	cont "ぞ。"
 	done
 
 BrockFightDoneText:
-	text "タケシ「世界はひろく"
-	line "きみみたいな 強い"
-	cont "トレーナーがいるんだな"
+	text "タケシ「世界はひろ"
+	line "く"
+	cont "きみみたいな 強い"
+	cont "トレーナーがいるん"
+	cont "だな"
 
 	para "みてろよ！"
 	line "おれも もっと"
@@ -133,12 +147,14 @@ BrockFightDoneText:
 	done
 
 CamperJerrySeenText:
-	text "この ジムの トレーナー"
-	line "は いわタイプを"
+	text "この ジムの"
+	line "トレーナー"
+	cont "は いわタイプを"
 	cont "使って くる。"
 
-	para "いわタイプは まもりが"
-	line "とても たかい。"
+	para "いわタイプは"
+	line "まもりが"
+	cont "とても たかい。"
 
 	para "ながびく かも"
 	line "しれないが、準備は"
@@ -160,24 +176,31 @@ CamperJerryAfterBattleText:
 	done
 
 PewterGymGuideText:
-	text "未来のチャンピオン！"
-	line "いい ちょうしだぜ！"
+	text "未来のチャンピオン"
+	line "！"
+	cont "いい ちょうしだぜ"
+	cont "！"
 
-	para "カントーのジムリーダー"
-	line "に いどんでる のか？"
+	para "カントーのジムリー"
+	line "ダー"
+	cont "に いどんでる"
+	cont "のか？"
 
-	para "ジョウトと おなじで"
-	line "みんな つよくて"
+	para "ジョウトと"
+	line "おなじで"
+	cont "みんな つよくて"
 	cont "ねっしん だぜ。"
 	done
 
 PewterGymGuideWinText:
-	text "未来のチャンピオン！"
-	line "ここは らくらく"
+	text "未来のチャンピオン"
+	line "！"
+	cont "ここは らくらく"
 	cont "とっぱ だな。"
 
-	para "みごとな たたかいぶり"
-	line "本当に"
+	para "みごとな"
+	line "たたかいぶり"
+	cont "本当に"
 	cont "すごい ぞ！"
 	done
 

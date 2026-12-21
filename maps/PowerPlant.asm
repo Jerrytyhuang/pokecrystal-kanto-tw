@@ -215,129 +215,163 @@ PowerPlantOfficer1ReturnToPostMovement:
 PowerPlantOfficer1AThiefBrokeInText:
 	text "発電所にどろぼう"
 
-	para "……よのなかもわるく"
-	line "なったものだ。"
+	para "……よのなかもわる"
+	line "く"
+	cont "なったものだ。"
 	done
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
 	text "ハナダシティから"
-	line "れんらくがはいった。"
+	line "れんらくがはいった"
+	cont "。"
 
-	para "あやしいやつがこのへん"
-	line "をうろついてるらしい。"
+	para "あやしいやつがこの"
+	line "へん"
+	cont "をうろついてるらし"
+	cont "い。"
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "ちょうさに今日りょく"
-	line "してくれないか？"
+	text "ちょうさに今日りょ"
+	line "く"
+	cont "してくれないか？"
 	done
 
 PowerPlantOfficer1HaveToBeefUpSecurityText:
 	text "ここのけいびを"
-	line "もっとかためなきゃな。"
+	line "もっとかためなきゃ"
+	cont "な。"
 	done
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
 	text "はつ電気の大事な"
-	line "ぶひんがぬすまれた。"
+	line "ぶひんがぬすまれた"
+	cont "。"
 
 	para "あれがないと新しい"
-	line "はつ電気がうごかない"
+	line "はつ電気がうごかな"
+	cont "い"
 	done
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
 	text "はつ電気はちょうし"
-	line "バッチリ！じゅうぶんだ"
+	line "バッチリ！"
+	cont "じゅうぶんだ"
 	done
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
 	text "ここは昔"
-	line "すてられていたんだ。"
+	line "すてられていたんだ"
+	cont "。"
 
-	para "リニアをうごかすため"
-	line "もういちどつ変えるよう"
+	para "リニアをうごかすた"
+	line "め"
+	cont "もういちどつ変える"
+	cont "よう"
 	cont "にしたのさ。"
 	done
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "またうごきだしたぞ！"
+	text "またうごきだしたぞ"
+	line "！"
 	done
 
 PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
-	text "しょちょうはこのおくに"
-	line "いるよ。"
+	text "しょちょうはこのお"
+	line "くに"
+	cont "いるよ。"
 
-	para "はつ電気をこわされて"
-	line "しょちょうは悲しいし"
-	cont "おこっているんだ……"
+	para "はつ電気をこわされ"
+	line "て"
+	cont "しょちょうは悲しい"
+	cont "し"
+	cont "おこっているんだ…"
+	cont "…"
 	done
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
 	text "はつ電気がなおって"
-	line "しょちょうもごきげんさ"
+	line "しょちょうもごきげ"
+	cont "んさ"
 	done
 
 PowerPlantGymGuide4MagnetTrainConsumesElectricityText:
-	text "リニアにはものすごい"
-	line "電気がいるんだ。"
+	text "リニアにはものすご"
+	line "い"
+	cont "電気がいるんだ。"
 
 	para "はつ電気がとまって"
-	line "いるとうごけないんだ"
+	line "いるとうごけないん"
+	cont "だ"
 	done
 
 PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
 	text "やった！リニアが"
-	line "またうごくようになった"
+	line "またうごくようにな"
+	cont "った"
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "しょちょう:ぷんすか！"
+	text "しょちょう:ぷんす"
+	line "か！"
 
 	para "大事なはつ電気を"
-	line "こわしたのはどいつだ！"
+	line "こわしたのはどいつ"
+	cont "だ！"
 
 	para "つかまえたらおれの"
-	line "でんじほうをくらわせて"
+	line "でんじほうをくらわ"
+	cont "せて"
 	cont "やるからな！"
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "しょちょう:ゆるさん！"
+	text "しょちょう:ゆるさ"
+	line "ん！"
 
-	para "なきながらあやまっても"
-	line "なぐってやるぞ！"
+	para "なきながらあやまっ"
+	line "ても"
+	cont "なぐってやるぞ！"
 
 	para "ガハハハハッ！"
 	done
 
 PowerPlantManagerThatsThePartText:
-	text "しょちょう:おっ！そう"
+	text "しょちょう:おっ！"
+	line "そう"
 
 	para "それがぬすまれた"
-	line "はつ電気のぶひんだ！"
-	cont "みつけてくれたのか！"
+	line "はつ電気のぶひんだ"
+	cont "！"
+	cont "みつけてくれたのか"
+	cont "！"
 	done
 
 PowerPlantManagerTakeThisTMText:
-	text "わはは！ありがとう！"
+	text "わはは！ありがとう"
+	line "！"
 
 	para "おれいにこの"
-	line "わざマシンをやろう！"
+	line "わざマシンをやろう"
+	cont "！"
 	done
 
 PowerPlantManagerTM07IsZapCannonText:
-	text "しょちょう:わざマシン"
-	line "07はでんじほうだ。"
+	text "しょちょう:わざマ"
+	line "シン"
+	cont "07はでんじほうだ。"
 
 	para "あたりにくいけど"
-	line "いりょくはバツグンだ！"
+	line "いりょくはバツグン"
+	cont "だ！"
 	done
 
 PowerPlantManagerMyBelovedGeneratorText:
 	text "しょちょう:わしの"
 	line "はつ電気よ！"
 
-	para "これからもがんばれよ！"
+	para "これからもがんばれ"
+	line "よ！"
 	done
 
 PowerPlant_MapEvents:

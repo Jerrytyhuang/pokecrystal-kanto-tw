@@ -160,47 +160,56 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "ミカン:……このこは"
-	line "よるのうみを"
+	text "ミカン:……"
+	line "このこは"
+	cont "よるのうみを"
 	cont "てらしてきました。"
 
 	para "……でもとつぜん"
 	line "びょうきに……"
-	cont "くるしそうなんです……"
-
-	para "……タンバには"
-	line "いいくすりやがあると"
+	cont "くるしそうなんです"
 	cont "……"
 
-	para "でもうみのむこう……"
-	line "……"
+	para "……タンバには"
+	line "いいくすりやがある"
+	cont "と"
+	cont "……"
 
-	para "アカリちゃんをおいて"
-	line "いけません……"
+	para "でもうみのむこう…"
+	line "…"
+	cont "……"
+
+	para "アカリちゃんをおい"
+	line "て"
+	cont "いけません……"
 	done
 
 JasmineGetSomeMedicineText:
-	text "……くすりをとってきて"
-	line "くれませんか？"
+	text "……くすりをとって"
+	line "きて"
+	cont "くれませんか？"
 	cont "おねがいします……"
 	done
 
 JasmineCureAmphyText:
-	text "ミカン:……そのくすり"
-	line "ききますか？"
+	text "ミカン:……"
+	line "そのくすり"
+	cont "ききますか？"
 	done
 
 PlayerHandedSecretpotionText:
 	text "<PLAYER>は"
-	line "ひでんのくすりわたした。"
+	line "ひでんのくすりわた"
+	cont "した。"
 	done
 
 JasmineDontBeOffendedText:
 	text "ミカン:……あの、"
 	line "きにしないで……"
 
-	para "……わたしからでないと"
-	line "くすりをのんで"
+	para "……わたしからでな"
+	line "いと"
+	cont "くすりをのんで"
 	cont "くれないんです……"
 	done
 
@@ -212,20 +221,23 @@ JasmineAmphyHowAreYouFeelingText:
 	done
 
 JasmineThankYouText:
-	text "ミカン:……よかった、"
-	line "安心しました……"
+	text "ミカン:……"
+	line "よかった、"
+	cont "安心しました……"
 
 	para "本当に……"
 
 	para "ありがとう"
 	line "ございました。"
 
-	para "……ジムにもどります。"
-	line "……"
+	para "……ジムにもどりま"
+	line "す。"
+	cont "……"
 	done
 
 JasmineISeeText:
-	text "ミカン:……そうですか"
+	text "ミカン:……"
+	line "そうですか"
 	done
 
 JasmineAmphyHangOnText:
@@ -234,7 +246,8 @@ JasmineAmphyHangOnText:
 
 AmphyPalPalooText:
 	text "アカリ:……"
-	line "……デン……デンリュ…"
+	line "……デン……"
+	cont "デンリュ…"
 	done
 
 AmphyBreathingLaboredText:

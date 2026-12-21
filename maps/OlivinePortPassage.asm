@@ -11,8 +11,10 @@ OlivinePortPassagePokefanMScript:
 
 OlivinePortPassagePokefanMText:
 	text "高速船アクア号は"
-	line "げつようときんように"
-	cont "カントーへ出航です。"
+	line "げつようときんよう"
+	cont "に"
+	cont "カントーへ出航です"
+	cont "。"
 	done
 
 OlivinePortPassage_MapEvents:

@@ -308,8 +308,9 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "ミナキ:すばらしい！"
-	line "さいこうだ！"
+	text "ミナキ:すばらしい"
+	line "！"
+	cont "さいこうだ！"
 
 	para "こんなすごい勝負は"
 	line "はじめてみた。"
@@ -317,13 +318,15 @@ TinTower1FEusineSuicuneText:
 	para "むねがアツくなる"
 	line "たたかいだったよ。"
 
-	para "スイクンもすごいけど"
-	line "<PLAYER>、きみは"
+	para "スイクンもすごいけ"
+	line "ど"
+	cont "<PLAYER>、きみは"
 	cont "もっとすごい！"
 
 	para "スイクンの不思議な"
 	line "力がにじいろの"
-	cont "ポケモンをよぶという。"
+	cont "ポケモンをよぶとい"
+	cont "う。"
 
 	para "もしかしたら"
 	line "今日のことで"
@@ -333,7 +336,8 @@ TinTower1FEusineSuicuneText:
 	line "しらべて見るよ。"
 
 	para "いい勝負を"
-	line "みせてくれてありがとう"
+	line "みせてくれてありが"
+	cont "とう"
 
 	para "またな、<PLAYER>！"
 	done
@@ -344,8 +348,10 @@ TinTower1FSage1Text:
 	para "人とポケモンの"
 	line "心がかよいあうとき"
 
-	para "にじいろのポケモンが"
-	line "まいおりるという……"
+	para "にじいろのポケモン"
+	line "が"
+	cont "まいおりるという…"
+	cont "…"
 
 	para "伝説のポケモンが"
 	line "ぼくら人をためして"
@@ -353,48 +359,58 @@ TinTower1FSage1Text:
 	done
 
 TinTower1FSage2Text:
-	text "かねのとうがもえたとき"
-	line "なもない3びきの"
+	text "かねのとうがもえた"
+	line "とき"
+	cont "なもない3びきの"
 	cont "ポケモンがしんだ。"
 
 	para "悲しいことじゃ。"
 
 	para "しかし……"
 
-	para "にじいろのポケモン……"
+	para "にじいろのポケモン"
+	line "……"
 
 	para "つまり……"
 
-	para "ホウオウがまいおりて"
-	line "3びきのポケモンに"
+	para "ホウオウがまいおり"
+	line "て"
+	cont "3びきのポケモンに"
 	cont "いのちをさずけた。"
 
 	para "それが……"
 
-	para "スイクン、エンテイ、"
+	para "スイクン、"
+	line "エンテイ、"
 
 	para "ライコウなのじゃ。"
 	done
 
 TinTower1FSage3Text:
 	text "2つのとうは人と"
-	line "ポケモンのゆうじょうと"
+	line "ポケモンのゆうじょ"
+	cont "うと"
 	cont "希望をはぐくむため"
 	cont "たてられたという。"
 
-	para "700ねんまえのはなし"
-	line "だがそのおもいはいまも"
+	para "700ねんまえのはな"
+	line "し"
+	cont "だがそのおもいはい"
+	cont "まも"
 	cont "かわっておらん。"
 	done
 
 TinTower1FSage4Text1:
-	text "ホウオウがこのスズの"
-	line "とうにおりたったぞ！"
+	text "ホウオウがこのスズ"
+	line "の"
+	cont "とうにおりたったぞ"
+	cont "！"
 	done
 
 TinTower1FSage5Text1:
-	text "これがおまえを守る。"
-	line "うけとれ。"
+	text "これがおまえを守る"
+	line "。"
+	cont "うけとれ。"
 	done
 
 TinTower1FSage5Text2:
@@ -413,8 +429,10 @@ TinTower1FEusineHoOhText:
 	text "やっぱりな。"
 
 	para "<PLAYER>ならきっと"
-	line "にじいろのポケモンに"
-	cont "あえるとおもってたよ。"
+	line "にじいろのポケモン"
+	cont "に"
+	cont "あえるとおもってた"
+	cont "よ。"
 
 	para "すべてぼくの"
 	line "おもったとおりだ。"
@@ -422,17 +440,20 @@ TinTower1FEusineHoOhText:
 	para "研究のせいかも"
 	line "なかなかだろ。"
 
-	para "これからもポケモンを"
-	line "おいかけるぞ！"
+	para "これからもポケモン"
+	line "を"
+	cont "おいかけるぞ！"
 	done
 
 TinTower1FSage4Text2:
 	text "伝説のポケモンは"
 	line "3つの力をあらわす"
 
-	para "とうをうったいかずち。"
+	para "とうをうったいかず"
+	line "ち。"
 
-	para "とうをやいたほのお。"
+	para "とうをやいたほのお"
+	line "。"
 
 	para "ひをけしたあめ……"
 	done
@@ -447,24 +468,30 @@ TinTower1FSage5Text3:
 	para "さらに……"
 
 	para "むだとはしらずに"
-	line "こうげきしたものもいた"
+	line "こうげきしたものも"
+	cont "いた"
 
 	para "伝説のポケモンは"
-	line "それをしってひとびとを"
+	line "それをしってひとび"
+	cont "とを"
 	cont "はなれていった。"
 	done
 
 TinTower1FSage6Text2:
-	text "スイクンとホウオウは"
-	line "とくにしたしいと"
+	text "スイクンとホウオウ"
+	line "は"
+	cont "とくにしたしいと"
 	cont "いわれている。"
 
 	para "アンノーンとも"
-	line "かんけいがあるらしい。"
+	line "かんけいがあるらし"
+	cont "い。"
 
-	para "アンノーンとスイクンは"
-	line "きっと不思議な"
-	cont "きずなでむすばれてる。"
+	para "アンノーンとスイク"
+	line "ンは"
+	cont "きっと不思議な"
+	cont "きずなでむすばれて"
+	cont "る。"
 	done
 
 TinTower1F_MapEvents:

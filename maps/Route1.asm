@@ -86,7 +86,8 @@ Route1OakWaitText:
 	done
 
 Route1OakCloseText:
-	text "オーキド:あぶない！"
+	text "オーキド:あぶない"
+	line "！"
 
 	para "草むらには野生の"
 	line "ポケモンがいる！"
@@ -94,7 +95,8 @@ Route1OakCloseText:
 
 Route1OakCaughtText:
 	text "オーキド:ふう……"
-	line "いまのはピカチュウだ。"
+	line "いまのはピカチュウ"
+	cont "だ。"
 
 	para "ボールでつかまえて"
 	line "おいたぞ。"
@@ -102,12 +104,14 @@ Route1OakCaughtText:
 
 Route1OakComeWithMeText:
 	text "草むらではいつでも"
-	line "ポケモンがとびだす。"
+	line "ポケモンがとびだす"
+	cont "。"
 
 	para "自分のポケモンで"
 	line "みを守るんだ。"
 
-	para "そうだ！ついてこい！"
+	para "そうだ！ついてこい"
+	line "！"
 	done
 
 DEF EVENT_ROUTE1_GOT_POTION EQU EVENT_BEAT_SCHOOLBOY_DANNY ; reused flag, trainer removed
@@ -140,7 +144,8 @@ Route1FruitTree:
 
 Route1ClerkText:
 	text "やあ！フレンドリィ"
-	line "ショップのてんいんだよ"
+	line "ショップのてんいん"
+	cont "だよ"
 
 	para "トキワシティにも"
 	line "おみせがあるんだ。"
@@ -158,10 +163,12 @@ Route1YoungsterText:
 	text "みちのわきの"
 	line "だんさがみえるか？"
 
-	para "そこからとびおりれば"
-	line "ちかみちで"
+	para "そこからとびおりれ"
+	line "ば"
+	cont "ちかみちで"
 
-	para "マサラへもどれるぞ！"
+	para "マサラへもどれるぞ"
+	line "！"
 	done
 
 Route1SignText:

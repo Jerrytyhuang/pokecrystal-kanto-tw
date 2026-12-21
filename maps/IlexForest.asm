@@ -766,9 +766,11 @@ IlexForestApprenticeIntroText:
 IlexForestApprenticeAfterText:
 	text "わあ！"
 	line "本当にありがとう！"
-	para "ぼくバッジがないから"
-	line "親方のポケモンは"
-	cont "言うこと聞かないんだ"
+	para "ぼくバッジがないか"
+	line "ら"
+	cont "親方のポケモンは"
+	cont "言うこと聞かないん"
+	cont "だ"
 	done
 
 Text_ItsTheMissingPokemon:
@@ -781,7 +783,8 @@ Text_Kwaaaa:
 	done
 
 Text_CharcoalMasterIntro:
-	text "あ！うちのカモネギ！"
+	text "あ！うちのカモネギ"
+	line "！"
 	para "きみが見つけて"
 	line "くれたのかい？"
 	cont "助かったよ！"
@@ -816,13 +819,15 @@ Text_HeadbuttIntro:
 	para "ずつきで木を"
 	line "ゆらしてるんだ。"
 	para "面白いぞ。"
-	line "きみもやってみろよ！"
+	line "きみもやってみろよ"
+	cont "！"
 	done
 
 Text_HeadbuttOutro:
 	text "ずつきでゆらすと"
 	para "たまにねている"
-	line "ポケモンが落ちるんだ"
+	line "ポケモンが落ちるん"
+	cont "だ"
 	done
 
 Text_IlexForestLass:
@@ -839,13 +844,15 @@ IlexForestSignpostText:
 	done
 
 Text_IlexForestShrine:
-	text "ウバメの森のほこら…"
+	text "ウバメの森のほこら"
+	line "…"
 	para "森の守り神を"
 	line "まつっているんだ…"
 	done
 
 Text_ShrineCelebiEvent:
-	text "ウバメの森のほこら…"
+	text "ウバメの森のほこら"
+	line "…"
 	para "森の守り神を"
 	line "まつっているんだ…"
 	para "おや？何だろう？"
@@ -858,25 +865,29 @@ Text_ShrineCelebiEvent:
 
 Text_InsertGSBall:
 	text "<PLAYER>は"
-	line "ジーエスボールを入れた。"
+	line "ジーエスボールを入"
+	cont "れた。"
 	done
 
 Text_KurtCaughtCelebi:
-	text "ふう、すごかったな！"
+	text "ふう、すごかったな"
+	line "！"
 	para "<PLAYER>、"
 	line "ありがとうよ！"
 	para "ほこらの伝説は"
 	line "本当だったんだな。"
 	para "さっきの光景で"
 	line "ひらめいたぞ。"
-	para "もっとすごいボールを"
-	line "作れそうだ！"
+	para "もっとすごいボール"
+	line "を"
+	cont "作れそうだ！"
 	para "じゃあな！"
 	done
 
 BugCatcherWayneSeenText:
 	text "そっと近づくなよ！"
-	line "おどろくじゃないか！"
+	line "おどろくじゃないか"
+	cont "！"
 	para "ポケモンが"
 	line "にげちまったぞ！"
 	done
@@ -928,5 +939,6 @@ IlexForest_MapEvents:
 
 IlexForestAlreadyHaveHMText:
 	text "もう持ってるのか？"
-	line "じゃあ別の人にやるよ"
+	line "じゃあ別の人にやる"
+	cont "よ"
 	done

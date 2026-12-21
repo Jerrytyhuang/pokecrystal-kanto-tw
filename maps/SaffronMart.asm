@@ -30,25 +30,30 @@ SaffronMartCooltrainerFScript:
 
 SaffronMartYellowSuperNerdText:
 	text "ゴールドスプレーは"
-	line "シルバースプレーより"
+	line "シルバースプレーよ"
+	cont "り"
 	cont "ながもちして弱い"
-	cont "ポケモンをよせつけない"
+	cont "ポケモンをよせつけ"
+	cont "ない"
 	done
 
 SaffronMartYellowCooltrainerFText:
 	text "元気のかたまりは"
 	line "たかいけどひんしの"
-	cont "ポケモンをふっ勝つ！"
+	cont "ポケモンをふっ勝つ"
+	cont "！"
 	done
 
 SaffronMartCooltrainerMText:
 	text "シオンタウンに"
-	line "おおきなラジオとうだ！"
+	line "おおきなラジオとう"
+	cont "だ！"
 	done
 
 SaffronMartCooltrainerFText:
-	text "もっとつよくなりたいが"
-	line "まだまだだな……"
+	text "もっとつよくなりた"
+	line "いが"
+	cont "まだまだだな……"
 
 	para "こんどコツを"
 	line "教えてくれないか？"

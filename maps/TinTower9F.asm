@@ -10,11 +10,13 @@ TinTower9FHPUp:
 	itemball HP_UP
 
 TinTower9FUnusedHoOhText: ; unreferenced
-	text "ホウオウ「ギャオーン！"
+	text "ホウオウ「ギャオー"
+	line "ン！"
 	done
 
 TinTower9FUnusedLugiaText: ; unreferenced
-	text "ルギア「ギャアアーッ！"
+	text "ルギア「ギャアアー"
+	line "ッ！"
 	done
 
 TinTower9F_MapEvents:

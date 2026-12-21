@@ -317,14 +317,17 @@ RocketBaseRivalShovesPlayerMovement:
 	step_end
 
 LanceGetPasswordText:
-	text "ワタル「ボスの へやに"
-	line "はいるには パスワード"
+	text "ワタル「ボスの"
+	line "へやに"
+	cont "はいるには"
+	cont "パスワード"
 
 	para "が ふたつ いる。"
 	line "したっぱの ほんの"
 
-	para "いちぶしか しらない。"
-	line "そいつが 教えて"
+	para "いちぶしか"
+	line "しらない。"
+	cont "そいつが 教えて"
 
 	para "<PLAY_G>、いくぞ！"
 	line "いこう！"
@@ -332,47 +335,61 @@ LanceGetPasswordText:
 
 TeamRocketBaseB3FRocketText:
 	text "くそっ… マントの"
-	line "やつは つよすぎた…"
+	line "やつは つよすぎた"
+	cont "…"
 	done
 
 RocketBaseRivalText:
 	text "…"
 
-	para "ロケットだんを つぶす"
-	line "って いったよな？"
+	para "ロケットだんを"
+	line "つぶす"
+	cont "って いったよな？"
 
 	para "…おしえろ、あの"
 	line "ドラゴンを 使う"
-	cont "マントのやつ だれだ？"
+	cont "マントのやつ"
+	cont "だれだ？"
 
-	para "おれの ポケモンじゃ"
-	line "ぜんぜん はがたたねえ"
+	para "おれの ポケモンじ"
+	line "ゃ"
+	cont "ぜんぜん"
+	cont "はがたたねえ"
 
 	para "負けるのは いい。"
 	line "もっと 強いやつを"
-	cont "つかまえれば いい。"
+	cont "つかまえれば"
+	cont "いい。"
 
-	para "きになるのは あいつの"
-	line "言葉 だ…"
+	para "きになるのは"
+	line "あいつの"
+	cont "言葉 だ…"
 
 	para "あいと しんらいが"
 	line "たりない だと。"
 
-	para "あんな あまいこという"
-	line "やつに 負けるなんて"
+	para "あんな あまいこと"
+	line "いう"
+	cont "やつに 負けるなん"
+	cont "て"
 	cont "はらが たつぜ！"
 
-	para "…ふん！ おまえなんか"
-	line "かまって られねえ！"
+	para "…ふん！"
+	line "おまえなんか"
+	cont "かまって"
+	cont "られねえ！"
 	done
 
 ExecutiveM4BeforeText:
 	text "なんだ？ だれだ？"
-	line "ここは ボス サカキの"
+	line "ここは ボス"
+	cont "サカキの"
 	cont "オフィス だ。"
 
-	para "3ねんまえに かいさん"
-	line "して しゅぎょうちゅう"
+	para "3ねんまえに"
+	line "かいさん"
+	cont "して しゅぎょうち"
+	cont "ゅう"
 
 	para "いつか もどって"
 	line "しきを 取ると"
@@ -390,7 +407,8 @@ ExecutiveM4BeatenText:
 	line "できなかった…"
 
 	para "サカキさま、"
-	line "おゆるし ください…"
+	line "おゆるし"
+	cont "ください…"
 	done
 
 ExecutiveM4AfterText:
@@ -402,13 +420,15 @@ ExecutiveM4AfterText:
 	done
 
 RocketBaseMurkrowText:
-	text "ヤミカラス「パスワード"
+	text "ヤミカラス「パスワ"
+	line "ード"
 
 	para "サカキ ばんざい。"
 	done
 
 GruntF5SeenText:
-	text "パスワード しってるか"
+	text "パスワード"
+	line "しってるか"
 
 	para "さあな。"
 
@@ -417,14 +437,16 @@ GruntF5SeenText:
 	done
 
 GruntF5BeatenText:
-	text "わかった、わかった。"
-	line "教えて やるよ。"
+	text "わかった、"
+	line "わかった。"
+	cont "教えて やるよ。"
 	done
 
 GruntF5AfterBattleText:
 	text "ボスの へやは…"
 
-	para "ヤドンのしっぽ だ。"
+	para "ヤドンのしっぽ"
+	line "だ。"
 
 	para "ただし ひとつじゃ"
 	line "ひらかない ぞ。"
@@ -433,10 +455,12 @@ GruntF5AfterBattleText:
 GruntM28SeenText:
 	text "ヒヒヒ！"
 
-	para "おれに いどむのか？"
+	para "おれに いどむのか"
+	line "？"
 
-	para "ハハッ！ ムチャだが"
-	line "ど今日は あるな！"
+	para "ハハッ！"
+	line "ムチャだが"
+	cont "ど今日は あるな！"
 
 	para "きにいった ぞ！"
 
@@ -456,16 +480,20 @@ GruntM28AfterBattleText:
 	para "パスワードは…"
 
 	para "えーっと…"
-	line "ラッタのしっぽ だ。"
+	line "ラッタのしっぽ"
+	cont "だ。"
 	done
 
 ScientistRossSeenText:
-	text "もとは シルフにいたが"
-	line "いまは ロケットだんの"
+	text "もとは シルフにい"
+	line "たが"
+	cont "いまは ロケットだ"
+	cont "んの"
 	cont "研究いん さ。"
 
 	para "せわやきの 子供は"
-	line "おしおき してやる。"
+	line "おしおき"
+	cont "してやる。"
 	done
 
 ScientistRossBeatenText:
@@ -474,47 +502,57 @@ ScientistRossBeatenText:
 	done
 
 ScientistRossAfterBattleText:
-	text "ポケモンを あばれさす"
-	line "でんぱ…"
+	text "ポケモンを"
+	line "あばれさす"
+	cont "でんぱ…"
 
 	para "じっけんはだい成功"
 	line "だった ぞ。"
 
-	para "しゅっせ まちがいなし"
-	line "まけたのは いいさ。"
+	para "しゅっせ"
+	line "まちがいなし"
+	cont "まけたのは"
+	cont "いいさ。"
 	done
 
 ScientistMitchSeenText:
-	text "ポケモンが どうなろう"
-	line "と しったことか"
+	text "ポケモンが"
+	line "どうなろう"
+	cont "と しったことか"
 	cont "な。"
 	done
 
 ScientistMitchBeatenText:
-	text "かんがえるのが とくい"
-	line "勝負は べつさ。"
+	text "かんがえるのが"
+	line "とくい"
+	cont "勝負は べつさ。"
 	done
 
 ScientistMitchAfterBattleText:
-	text "この でんぱを ぜんこく"
-	line "に ながしたら…"
+	text "この でんぱを"
+	line "ぜんこく"
+	cont "に ながしたら…"
 
 	para "かんがえる だけで"
 	line "ワクワク するぞ！"
 	done
 
 TeamRocketBaseB3FLockedDoorNeedsPasswordText:
-	text "とびらが しまってる…"
+	text "とびらが"
+	line "しまってる…"
 
-	para "ふたつの パスワードが"
-	line "ひつよう だ。"
+	para "ふたつの"
+	line "パスワードが"
+	cont "ひつよう だ。"
 	done
 
 TeamRocketBaseB3FLockedDoorOpenSesameText:
-	text "とびらが しまってる…"
+	text "とびらが"
+	line "しまってる…"
 
-	para "<PLAYER>は パスワード"
-	line "を ふたつ いれた。"
+	para "<PLAYER>は パスワ"
+	line "ード"
+	cont "を ふたつ いれた。"
 
 	para "とびらが あいた！"
 	done

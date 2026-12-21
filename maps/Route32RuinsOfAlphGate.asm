@@ -20,20 +20,24 @@ Route32RuinsOfAlphGateYoungsterScript:
 Route32RuinsOfAlphGateOfficerText:
 	text "アルフの いせき"
 	para "みて さわれる"
-	line "かんこう スポット。"
+	line "かんこう"
+	cont "スポット。"
 	para "よって いってね！"
 	done
 
 Route32RuinsOfAlphGatePokefanMText:
 	text "いせき 研究？"
-	para "みらいの かがくしゃ"
-	line "みたい だね。"
+	para "みらいの"
+	line "かがくしゃ"
+	cont "みたい だね。"
 	done
 
 Route32RuinsOfAlphGateYoungsterText:
-	text "せきばんに えがある。"
-	para "うごかして みたけど"
-	line "なんだろう な。"
+	text "せきばんに"
+	line "えがある。"
+	para "うごかして"
+	line "みたけど"
+	cont "なんだろう な。"
 	done
 
 Route32RuinsOfAlphGate_MapEvents:

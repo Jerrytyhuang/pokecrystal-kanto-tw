@@ -284,8 +284,9 @@ OlivinePortApproachFastShipAfterHOFRightMovement:
 	step_end
 
 OlivinePortSailorGetOnBoardText:
-	text "まもなくしゅっこうです"
-	line "おいそぎください。"
+	text "まもなくしゅっこう"
+	line "です"
+	cont "おいそぎください。"
 	done
 
 OlivinePortCantBoardText:
@@ -294,14 +295,16 @@ OlivinePortCantBoardText:
 	done
 
 OlivinePortAskBoardText:
-	text "こうそくせんアクアごう"
-	line "へようこそ。"
+	text "こうそくせんアクア"
+	line "ごう"
+	cont "へようこそ。"
 
 	para "今日はのりますか？"
 	done
 
 OlivinePortAskTicketText:
-	text "ふねのチケットをどうぞ"
+	text "ふねのチケットをど"
+	line "うぞ"
 	done
 
 OlivinePortComeAgainText:
@@ -313,18 +316,23 @@ OlivinePortFlashTicketText:
 	text "<PLAYER>は"
 	line "チケットをみせた。"
 
-	para "かくにんできました。"
-	line "ありがとうございます！"
+	para "かくにんできました"
+	line "。"
+	cont "ありがとうございま"
+	cont "す！"
 	done
 
 OlivinePortNoTicketText:
-	text "<PLAYER>はチケットを"
-	line "みせようとした……"
+	text "<PLAYER>はチケット"
+	line "を"
+	cont "みせようとした……"
 
-	para "しかしもっていない！"
+	para "しかしもっていない"
+	line "！"
 
-	para "すみません！チケットが"
-	line "ないとのれません。"
+	para "すみません！"
+	line "チケットが"
+	cont "ないとのれません。"
 	done
 
 OlivinePortMondayShipText:
@@ -338,30 +346,39 @@ OlivinePortFridayShipText:
 	done
 
 OlivinePortFishingGuru1Text:
-	text "ここではシェルダーが"
-	line "よくつれるんだよ。"
+	text "ここではシェルダー"
+	line "が"
+	cont "よくつれるんだよ。"
 
 	para "ほかの場所だと"
-	line "めずらしいんだって。"
+	line "めずらしいんだって"
+	cont "。"
 	done
 
 OlivinePortFishingGuru2Text:
 	text "つりざおはなんぼん"
 
-	para "もってる？さおによって"
-	line "つれるものがちがうぞ"
+	para "もってる？"
+	line "さおによって"
+	cont "つれるものがちがう"
+	cont "ぞ"
 	done
 
 OlivinePortYoungsterText:
-	text "アクアごうはジェットで"
-	line "うみのうえをとぶんだ！"
+	text "アクアごうはジェッ"
+	line "トで"
+	cont "うみのうえをとぶん"
+	cont "だ！"
 	done
 
 OlivinePortCooltrainerFText:
-	text "カントーにはいろんな"
-	line "ポケモンがいるんだな。"
+	text "カントーにはいろん"
+	line "な"
+	cont "ポケモンがいるんだ"
+	cont "な。"
 
-	para "いってみたいなあ……"
+	para "いってみたいなあ…"
+	line "…"
 	done
 
 OlivinePortSailorBeforeHOFText:

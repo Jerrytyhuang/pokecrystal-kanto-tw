@@ -215,15 +215,20 @@ RadioTower1FReceptionistWelcomeText:
 	done
 
 RadioTower1FReceptionistNoToursText:
-	text "もうしわけありません"
-	line "今日は見学できません"
+	text "もうしわけありませ"
+	line "ん"
+	cont "今日は見学できませ"
+	cont "ん"
 	done
 
 RadioTower1FLuckyNumberManAskToPlayText:
-	text "こんにちは ラッキー"
-	line "ナンバーショーです！"
-	para "ポケモンのアイディー番号を"
-	line "確認しますか？"
+	text "こんにちは"
+	line "ラッキー"
+	cont "ナンバーショーです"
+	cont "！"
+	para "ポケモンのアイディ"
+	line "ー番号を"
+	cont "確認しますか？"
 	para "見事あたれば"
 	line "賞品をプレゼント！"
 	done
@@ -247,51 +252,62 @@ RadioTower1FLuckyNumberManDotDotDotText:
 
 RadioTower1FLuckyNumberManComeAgainText:
 	text "また来週"
-	line "ちょうせんしてくださいね！"
+	line "ちょうせんしてくだ"
+	cont "さいね！"
 	done
 
 RadioTower1FLuckyNumberManPerfectMatchText:
 	text "わあ！5ケタ"
 	line "すべていっちです！"
 	para "特賞が出ました！"
-	para "マスターボールどうぞ"
+	para "マスターボールどう"
+	line "ぞ"
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "おっ 下3ケタいっち！"
+	text "おっ 下3ケタいっち"
 	line "！"
+	cont "！"
 	para "2等のがくしゅう"
 	line "そうちをどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "あっ 下2ケタいっち！"
+	text "あっ 下2ケタいっち"
 	line "！"
-	para "3等のポイントアップ"
-	line "をどうぞ！"
+	cont "！"
+	para "3等のポイントアッ"
+	line "プ"
+	cont "をどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManNoneOfYourIDNumbersMatchText:
-	text "残念ですがいっちした"
-	line "アイディーはありませんでした"
+	text "残念ですがいっちし"
+	line "た"
+	cont "アイディーはありま"
+	cont "せんでした"
 	done
 
 RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
 	text "バッグがいっぱいで"
 	line "受け取れませんよ。"
 	para "空きを作ってから"
-	line "また来てくださいね。"
+	line "また来てくださいね"
+	cont "。"
 	done
 
 RadioTower1FRadioCardWomanOfferQuizText:
 	text "ただいま特別クイズ"
 	line "をかいさい中です！"
 	para "5問続けて正解で"
-	line "ラジオカードしんてい！"
+	line "ラジオカードしんて"
+	cont "い！"
 	para "ポケギアにさせば"
 	line "いつでもどこでも"
-	cont "ラジオがきけますよ！"
-	para "ちょうせんしますか？"
+	cont "ラジオがきけますよ"
+	cont "！"
+	para "ちょうせんしますか"
+	line "？"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
@@ -303,8 +319,9 @@ RadioTower1FRadioCardWomanQuestion1Text:
 RadioTower1FRadioCardWomanQuestion2Text:
 	text "正解！第2問:"
 	para "これは本当？"
-	para "「ショップではきのみ"
-	line "は買えない。」"
+	para "「ショップではきの"
+	line "み"
+	cont "は買えない。」"
 	done
 
 RadioTower1FRadioCardWomanQuestion3Text:
@@ -324,59 +341,72 @@ RadioTower1FRadioCardWomanQuestion4Text:
 RadioTower1FRadioCardWomanQuestion5Text:
 	text "すごい！また正解！"
 	line "最後の問題です:"
-	para "コガネゲームコーナー"
-	line "のスロットのえがらに"
+	para "コガネゲームコーナ"
+	line "ー"
+	cont "のスロットのえがら"
+	cont "に"
 	cont "ヒトカゲはある？"
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
-	text "ピンポーン！全問正解"
-	line "！"
-	para "賞品のラジオカードを"
-	line "どうぞ！"
+	text "ピンポーン！"
+	line "全問正解"
+	cont "！"
+	para "賞品のラジオカード"
+	line "を"
+	cont "どうぞ！"
 	done
 
 RadioTower1FPokegearIsARadioText:
 	text "<PLAYER>のポケギア"
 	line "がラジオとして"
-	cont "使えるようになった！"
+	cont "使えるようになった"
+	cont "！"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:
 	text "これからもラジオを"
-	line "よろしくおねがいします"
+	line "よろしくおねがいし"
+	cont "ます"
 	done
 
 RadioTower1FRadioCardWomanWrongAnswerText:
-	text "あーっ 残念はずれ！"
-	line "またちょうせんしてね。"
+	text "あーっ 残念はずれ"
+	line "！"
+	cont "またちょうせんして"
+	cont "ね。"
 	cont "！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
 	text "そうですか。気が"
-	line "向いたらまたどうぞ。"
+	line "向いたらまたどうぞ"
+	cont "。"
 	cont "。"
 	done
 
 RadioTower1FLassText:
-	text "マイクっていいディージェイね"
-	line "あまい声でうっとり"
+	text "マイクっていいディ"
+	line "ージェイね"
+	cont "あまい声でうっとり"
 	cont "しちゃうわ！"
 	done
 
 RadioTower1FYoungsterText:
 	text "ポケモン講座の"
-	line "クルミちゃん大好き！"
-	para "まだ声しかきいたこと"
-	line "ないんだけどね。"
+	line "クルミちゃん大好き"
+	cont "！"
+	para "まだ声しかきいたこ"
+	line "と"
+	cont "ないんだけどね。"
 	done
 
 GruntM3SeenText:
 	text "ラジオとうを"
 	line "乗っ取ったぜ！"
 	para "ロケット団の本当の"
-	line "おそろしさを教えてやる"
+	line "おそろしさを教えて"
+	cont "やる"
 	cont "！"
 	para "おれたちの強さを"
 	line "思い知らせてやる！"
@@ -388,8 +418,9 @@ GruntM3BeatenText:
 	done
 
 GruntM3AfterBattleText:
-	text "計画がじゃまされる。"
-	line "ほかのやつらに"
+	text "計画がじゃまされる"
+	line "。"
+	cont "ほかのやつらに"
 	cont "知らせないと……"
 	done
 
@@ -402,11 +433,14 @@ RadioTower1FDirectoryText:
 	done
 
 RadioTower1FLuckyChannelSignText:
-	text "ラッキーチャンネル！"
-	para "アイディー番号で賞品を"
-	line "当てよう！"
+	text "ラッキーチャンネル"
+	line "！"
+	para "アイディー番号で賞"
+	line "品を"
+	cont "当てよう！"
 	para "どんどん効果んして"
-	line "いろんなアイディー番号を"
+	line "いろんなアイディー"
+	cont "番号を"
 	cont "集めよう！"
 	done
 

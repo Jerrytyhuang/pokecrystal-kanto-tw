@@ -63,18 +63,22 @@ ViridianGymStatue:
 
 LeaderBlueBeforeText:
 	text "グリーン:よう！"
-	line "ついにここまで来たか"
+	line "ついにここまで来た"
+	cont "か"
 
 	para "グレン島では"
-	line "気乗りがしなかったが"
+	line "気乗りがしなかった"
+	cont "が"
 
 	para "今は戦う準備が"
-	line "バッチリできてるぜ！"
+	line "バッチリできてるぜ"
+	cont "！"
 
 	para "……"
 
 	para "ジョウトのジムを"
-	line "全部せいはしたって？"
+	line "全部せいはしたって"
+	cont "？"
 
 	para "ふん！ジョウトの"
 	line "ジムもたいした"
@@ -91,7 +95,8 @@ LeaderBlueBeforeText:
 	done
 
 LeaderBlueWinText:
-	text "グリーン:なんだと？"
+	text "グリーン:なんだと"
+	line "？"
 
 	para "このおれが"
 	line "負けるなんて…"
@@ -105,18 +110,21 @@ LeaderBlueWinText:
 
 Text_ReceivedEarthBadge:
 	text "<PLAYER>は"
-	line "グリーンバッジ入手！"
+	line "グリーンバッジ入手"
+	cont "！"
 	done
 
 LeaderBlueAfterText:
 	text "グリーン:……"
 
-	para "おれのみこみちがいだ。"
-	line "確かにうでのある"
+	para "おれのみこみちがい"
+	line "だ。"
+	cont "確かにうでのある"
 	cont "トレーナーだな。"
 
 	para "だがいつか必ず"
-	line "お前をたおしてやる！"
+	line "お前をたおしてやる"
+	cont "！"
 
 	para "忘れるなよ！"
 	done
@@ -125,8 +133,10 @@ LeaderBlueEpilogueText:
 	text "グリーン:いいか。"
 
 	para "おれがたおすまで"
-	line "他のやつに負けんじゃ"
-	cont "ねえぞ！わかったな？"
+	line "他のやつに負けんじ"
+	cont "ゃ"
+	cont "ねえぞ！わかったな"
+	cont "？"
 	done
 
 ViridianGymGuideText:
@@ -137,7 +147,8 @@ ViridianGymGuideText:
 
 	para "ここのリーダーは"
 	line "3年前王者と"
-	cont "激戦をくりひろげた男だ"
+	cont "激戦をくりひろげた"
+	cont "男だ"
 
 	para "手強い相手だぞ。"
 
@@ -148,8 +159,9 @@ ViridianGymGuideText:
 ViridianGymGuideWinText:
 	text "すごいな、お前…"
 
-	para "なみだが出そうなほど"
-	line "熱い勝負だったぜ。"
+	para "なみだが出そうなほ"
+	line "ど"
+	cont "熱い勝負だったぜ。"
 	cont "感動したぞ。"
 	done
 

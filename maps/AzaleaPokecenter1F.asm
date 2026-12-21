@@ -35,11 +35,13 @@ AzaleaPokecenter1FGentlemanText:
 
 AzaleaPokecenter1FUnusedText: ; unreferenced
 	text "つ変えるんだぞ。"
-	line "ポケモンをパソコンに"
+	line "ポケモンをパソコン"
+	cont "に"
 	cont "あずけるしくみを"
 	cont "つくったのは"
-	para "マサキさんってひと。"
-	line "マサキのパソコンは"
+	para "マサキさんってひと"
+	line "。"
+	cont "マサキのパソコンは"
 	cont "1つのボックスに"
 	done
 
@@ -53,12 +55,14 @@ AzaleaPokecenter1FPokefanFText:
 	text "20ぴきあずけられる"
 	para "ぼんぐりは"
 	line "知っているかい？"
-	cont "わってなかをくりぬき"
+	cont "わってなかをくりぬ"
+	cont "き"
 	para "とくべつなしかけを"
 	line "つけると"
 	para "ポケモンがつかまる"
 	line "ボールになるんだ。"
-	cont "ボールができるまえは"
+	cont "ボールができるまえ"
+	cont "は"
 	done
 
 AzaleaPokecenter1F_MapEvents:

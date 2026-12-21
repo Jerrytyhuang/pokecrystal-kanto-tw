@@ -184,10 +184,12 @@ BridgetWalksAwayMovement:
 
 WhitneyBeforeText:
 	text "やあ！私はアカネ！"
-	para "みんなポケモンやってる"
-	line "から私も始めたの！"
-	para "ちょうカワイイよね！"
+	para "みんなポケモンやっ"
+	line "てる"
+	cont "から私も始めたの！"
+	para "ちょうカワイイよね"
 	line "！"
+	cont "！"
 	para "私と戦うの？"
 	line "強いんだからね！"
 	done
@@ -212,18 +214,21 @@ WhitneyWhatDoYouWantText:
 	para "え？なに？"
 	line "バッジのこと？"
 	para "あ、忘れてた。"
-	line "レギュラーバッジよ。"
+	line "レギュラーバッジよ"
+	cont "。"
 	done
 
 PlayerReceivedPlainBadgeText:
 	text "<PLAYER>は"
-	line "バッジを受け取った！"
+	line "バッジを受け取った"
+	cont "！"
 	done
 
 WhitneyPlainBadgeText:
 	text "バッジがあれば"
 	line "せんとうの外でも"
-	cont "かいりきが使えるよ。"
+	cont "かいりきが使えるよ"
+	cont "。"
 	para "それに素早さも"
 	line "アップするよ！"
 	para "そうだ、これも"
@@ -232,7 +237,8 @@ WhitneyPlainBadgeText:
 
 WhitneyAttractText:
 	text "それはメロメロ！"
-	line "ポケモンのみりょくを"
+	line "ポケモンのみりょく"
+	cont "を"
 	cont "引き出す技よ。"
 	para "私みたいな美少女に"
 	line "ピッタリでしょ？"
@@ -258,7 +264,8 @@ LassCarrieBeatenText:
 
 LassCarrieAfterBattleText:
 	text "私のポケモンも私を"
-	line "かわいいって思うかな"
+	line "かわいいって思うか"
+	cont "な"
 	done
 
 LassBridgetSeenText:
@@ -274,18 +281,22 @@ LassBridgetBeatenText:
 	done
 
 LassBridgetAfterBattleText:
-	text "アカネに勝ちたいのに"
-	line "…くやしいわ。"
-	para "大事ょうぶ！負けたら"
-	line "またがんばればいいの！"
+	text "アカネに勝ちたいの"
+	line "に"
+	cont "…くやしいわ。"
+	para "大事ょうぶ！"
+	line "負けたら"
+	cont "またがんばればいい"
+	cont "の！"
 	cont "！"
 	done
 
 BridgetWhitneyCriesText:
 	text "アカネを泣かせちゃ"
 	line "ったわね。"
-	para "大事ょうぶ、すぐ泣き"
-	line "やむわ。負けると"
+	para "大事ょうぶ、"
+	line "すぐ泣き"
+	cont "やむわ。負けると"
 	cont "いつも泣くの。"
 	done
 
@@ -309,7 +320,8 @@ BeautyVictoriaAfterBattleText:
 
 BeautySamanthaSeenText:
 	text "本気を出さないと"
-	line "こてんぱんにするわ！"
+	line "こてんぱんにするわ"
+	cont "！"
 	done
 
 BeautySamanthaBeatenText:
@@ -318,8 +330,9 @@ BeautySamanthaBeatenText:
 	done
 
 BeautySamanthaAfterBattleText:
-	text "いろいろなタイプ用に"
-	line "技を覚えさせたの。"
+	text "いろいろなタイプ用"
+	line "に"
+	cont "技を覚えさせたの。"
 	cont "……"
 	done
 
@@ -333,8 +346,9 @@ GoldenrodGymGuideText:
 	done
 
 GoldenrodGymGuideWinText:
-	text "勝ったのか！すごい！"
-	line "オレはお姉さん達を"
+	text "勝ったのか！"
+	line "すごい！"
+	cont "オレはお姉さん達を"
 	cont "ながめてたぜ。"
 	done
 

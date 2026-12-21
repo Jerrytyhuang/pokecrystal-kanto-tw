@@ -162,14 +162,16 @@ BugsyText_ResearchIncomplete:
 	text "わあ、すごい！"
 	line "ポケモン博士だね！"
 	para "ぼくの研究も"
-	line "まだとちゅうだった。"
+	line "まだとちゅうだった"
+	cont "。"
 	para "わかった、負けだ。"
 	line "これを受け取って。"
 	done
 
 Text_ReceivedHiveBadge:
 	text "<PLAYER>は"
-	line "インセクトバッジ入手"
+	line "インセクトバッジ入"
+	cont "手"
 	done
 
 BugsyText_HiveBadgeSpeech:
@@ -181,7 +183,8 @@ BugsyText_HiveBadgeSpeech:
 	line "言うことを聞くよ。"
 	para "いあいぎりを"
 	line "せんとうの外でも"
-	cont "使えるようになるよ。"
+	cont "使えるようになるよ"
+	cont "。"
 	para "ほら、これも"
 	line "あげるよ。"
 	done
@@ -195,7 +198,8 @@ BugsyText_FuryCutterSpeech:
 	para "戦いが長引くほど"
 	line "強くなるよ。"
 	para "すごいでしょ？"
-	line "ぼくが見つけたんだ！"
+	line "ぼくが見つけたんだ"
+	cont "！"
 	done
 
 BugsyText_BugMonsAreDeep:
@@ -220,7 +224,8 @@ BugCatcherBennyBeatenText:
 
 BugCatcherBennyAfterBattleText:
 	text "進化すれば"
-	line "ポケモンは強くなる。"
+	line "ポケモンは強くなる"
+	cont "。"
 	cont "本当だよ！"
 	done
 
@@ -238,7 +243,8 @@ BugCatcherAlBeatenText:
 BugCatcherAlAfterBattleText:
 	text "むしポケモンは"
 	line "カッコいいのに"
-	cont "女の子には不人気さ。"
+	cont "女の子には不人気さ"
+	cont "。"
 	para "なんでかなあ…"
 	done
 
@@ -261,13 +267,15 @@ BugCatcherJoshAfterBattleText:
 
 TwinsAmyandmay1SeenText:
 	text "アヤ:やあ！"
-	line "リーダーにいどむの？"
+	line "リーダーにいどむの"
+	cont "？"
 	cont "だめだよ！"
 	done
 
 TwinsAmyandmay1BeatenText:
 	text "アヤとミチ:"
-	line "二人とも負けちゃった"
+	line "二人とも負けちゃっ"
+	cont "た"
 	done
 
 TwinsAmyandmay1AfterBattleText:
@@ -277,12 +285,14 @@ TwinsAmyandmay1AfterBattleText:
 
 TwinsAmyandmay2SeenText:
 	text "ミチ:リーダーに？"
-	line "先に私たちをたおして！"
+	line "先に私たちをたおし"
+	cont "て！"
 	done
 
 TwinsAmyandmay2BeatenText:
 	text "アヤとミチ:"
-	line "二人とも負けちゃった"
+	line "二人とも負けちゃっ"
+	cont "た"
 	done
 
 TwinsAmyandmay2AfterBattleText:
@@ -292,14 +302,16 @@ TwinsAmyandmay2AfterBattleText:
 	done
 
 AzaleaGymGuideText:
-	text "よう、ちょうせん者！"
+	text "よう、ちょうせん者"
+	line "！"
 	para "ツクシは若いが"
 	line "むしポケモンの"
 	cont "知識は本物だぜ。"
 	para "オレの助言なしじゃ"
 	line "苦戦するかもな。"
 	para "そうだな…"
-	line "むしはほのおに弱いぞ。"
+	line "むしはほのおに弱い"
+	cont "ぞ。"
 	para "飛行タイプの技も"
 	line "効果ばつぐんだぜ。"
 	done

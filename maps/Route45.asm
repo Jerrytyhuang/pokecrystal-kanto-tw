@@ -322,18 +322,21 @@ HikerErikSeenText:
 	done
 
 HikerErikBeatenText:
-	text "おっ、おれの負けだ！"
+	text "おっ、おれの負けだ"
+	line "！"
 	done
 
 HikerErikAfterBattleText:
-	text "フスベの氷のぬけみちで"
-	line "もう一回修行し直し"
+	text "フスベの氷のぬけみ"
+	line "ちで"
+	cont "もう一回修行し直し"
 	cont "てくるぜ。"
 	done
 
 HikerMichaelSeenText:
-	text "よう！気合入ってるな"
-	line "でも知ってるか？"
+	text "よう！気合入ってる"
+	line "な"
+	cont "でも知ってるか？"
 
 	para "気合ならおれが"
 	line "一番だぜ！"
@@ -348,8 +351,9 @@ HikerMichaelAfterBattleText:
 	text "マックスアップって"
 	line "うまいよなあ！"
 
-	para "ついポケモンの分まで"
-	line "飲んじまうんだ！"
+	para "ついポケモンの分ま"
+	line "で"
+	cont "飲んじまうんだ！"
 
 	para "たまらんぜ！"
 	done
@@ -401,8 +405,10 @@ HikerParryGivesIronText:
 
 	para "その調子だぞ！"
 
-	para "そうだ、これを持って"
-	line "いきな。前にわたせな"
+	para "そうだ、これを持っ"
+	line "て"
+	cont "いきな。前にわたせ"
+	cont "な"
 	cont "かったお礼だ。"
 	done
 
@@ -422,8 +428,9 @@ BlackbeltKenjiAfterBattleText:
 	text "どうやら非常手段が"
 	line "必要なようだな。"
 
-	para "もっとやまおくにこもって"
-	line "修行してくるぞ。"
+	para "もっとやまおくにこ"
+	line "もって"
+	cont "修行してくるぞ。"
 	done
 
 BlackbeltKenjiMorningText:
@@ -442,8 +449,9 @@ BlackbeltKenjiNightText:
 	done
 
 CooltrainermRyanSeenText:
-	text "ポケモン育成について"
-	line "どう考えている？"
+	text "ポケモン育成につい"
+	line "て"
+	cont "どう考えている？"
 	done
 
 CooltrainermRyanBeatenText:
@@ -452,11 +460,13 @@ CooltrainermRyanBeatenText:
 	done
 
 CooltrainermRyanAfterBattleText:
-	text "大切に育てているのが"
-	line "よく分かるよ。"
+	text "大切に育てているの"
+	line "が"
+	cont "よく分かるよ。"
 
-	para "そのきずながいざという"
-	line "ときにきみを救って"
+	para "そのきずながいざと"
+	line "いう"
+	cont "ときにきみを救って"
 	cont "くれるだろう。"
 	done
 
@@ -464,12 +474,14 @@ CooltrainerfKellySeenText:
 	text "きみの戦術は"
 	line "どんなものかな？"
 
-	para "ただ強い技をうつのは"
-	line "おろかなことだぜ。"
+	para "ただ強い技をうつの"
+	line "は"
+	cont "おろかなことだぜ。"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "よし、おれの負けだ。"
+	text "よし、おれの負けだ"
+	line "。"
 	done
 
 CooltrainerfKellyAfterBattleText:
@@ -477,7 +489,8 @@ CooltrainerfKellyAfterBattleText:
 	line "好きじゃないんだ。"
 
 	para "勝ちたいけど"
-	line "傷つけたくないのさ。"
+	line "傷つけたくないのさ"
+	cont "。"
 	done
 
 Route45DummyText:
@@ -496,15 +509,18 @@ CamperQuentinSeenText:
 
 CamperQuentinBeatenText:
 	text "バトルタワーじゃ"
-	line "強かったのになあ……"
+	line "強かったのになあ…"
+	cont "…"
 	done
 
 CamperQuentinAfterBattleText:
-	text "バトルタワー行った？"
+	text "バトルタワー行った"
 	line "？"
+	cont "？"
 
-	para "あそこじゃ負けたこと"
-	line "ないのに……"
+	para "あそこじゃ負けたこ"
+	line "と"
+	cont "ないのに……"
 	done
 
 Route45SignText:

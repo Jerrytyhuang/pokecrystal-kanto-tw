@@ -192,13 +192,15 @@ BurnedTowerB1FEusineMovement1:
 
 BurnedTowerB1FEusineText:
 	text "ミナキ:わたしも"
-	line "穴からおりてきた……"
+	line "穴からおりてきた…"
+	cont "…"
 
 	para "おどろいたぞ！"
 
 	para "スイクンが目の前を"
 	line "しっぷうのように"
-	cont "はしりぬけていった！"
+	cont "はしりぬけていった"
+	cont "！"
 
 	para "10年も追い続けた"
 	line "スイクンをとうとう"
@@ -217,7 +219,8 @@ BurnedTowerB1FEusineText:
 	cont "試すらしい。"
 
 	para "わたしはスイクンの"
-	line "あとを追って見るよ。"
+	line "あとを追って見るよ"
+	cont "。"
 
 	para "<PLAYER> また"
 	line "いつか会おう！"

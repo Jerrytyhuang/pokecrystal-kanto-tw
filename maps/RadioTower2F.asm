@@ -345,19 +345,24 @@ RadioTower2FPlayerWalksToMicrophoneMovement:
 
 RadioTower2FSuperNerdText:
 	text "どこでもラジオは"
-	line "きけるわよ。周波数を"
+	line "きけるわよ。"
+	cont "周波数を"
 	cont "合わせてみてね！"
 	done
 
 RadioTower2FTeacherText:
-	text "ラジオの子守うたなら"
-	line "ポケモンもねむるかも"
+	text "ラジオの子守うたな"
+	line "ら"
+	cont "ポケモンもねむるか"
+	cont "も"
 	cont "しれないね。"
 	done
 
 RadioTower2FTeacherText_Rockets:
-	text "どうしてラジオとうを"
-	line "せんりょうするんだろう？"
+	text "どうしてラジオとう"
+	line "を"
+	cont "せんりょうするんだ"
+	cont "ろう？"
 	done
 
 RadioTowerJigglypuffText:
@@ -366,26 +371,30 @@ RadioTowerJigglypuffText:
 
 RadioTower2FBlackBelt1Text:
 	text "すみません、関係者"
-	line "以外は立入禁止です。"
+	line "以外は立入禁止です"
+	cont "。"
 	para "前はちがったのに…"
 	line "局長の様子が"
 	cont "おかしいんです…"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "ご自由に見学どうぞ！"
+	text "ご自由に見学どうぞ"
+	line "！"
 	para "局長も元のように"
 	line "優しくなりました。"
 	done
 
 GruntM4SeenText:
-	text "3年前に解散させられ"
-	line "たが、ここで再び"
+	text "3年前に解散させら"
+	line "れ"
+	cont "たが、ここで再び"
 	cont "復活するのだ！"
 	done
 
 GruntM4BeatenText:
-	text "うわ！調子に乗るな！"
+	text "うわ！調子に乗るな"
+	line "！"
 	done
 
 GruntM4AfterBattleText:
@@ -394,8 +403,9 @@ GruntM4AfterBattleText:
 	done
 
 GruntM5SeenText:
-	text "ポケモンをうばいとる"
-	line "ロケット団だ！"
+	text "ポケモンをうばいと"
+	line "る"
+	cont "ロケット団だ！"
 	para "悪事は楽しいぜ！"
 	line "こわいか？"
 	done
@@ -406,13 +416,15 @@ GruntM5BeatenText:
 	done
 
 GruntM5AfterBattleText:
-	text "毎日悪事してる訳じゃ"
-	line "ない。好きなことを"
+	text "毎日悪事してる訳じ"
+	line "ゃ"
+	cont "ない。好きなことを"
 	cont "やってるだけさ。"
 	done
 
 GruntM6SeenText:
-	text "おいおいじゃまだぜ！"
+	text "おいおいじゃまだぜ"
+	line "！"
 	done
 
 GruntM6BeatenText:
@@ -420,17 +432,21 @@ GruntM6BeatenText:
 	done
 
 GruntM6AfterBattleText:
-	text "幹部がここをせんりょう"
-	line "している。"
+	text "幹部がここをせんり"
+	line "ょう"
+	cont "している。"
 	para "大きな計画がある"
-	line "みたいだけど何かな？"
+	line "みたいだけど何かな"
+	cont "？"
 	done
 
 GruntF2SeenText:
 	text "ハハハ！"
-	para "つまらんな、せんりょうも"
-	line "簡単すぎるぜ！"
-	para "たいくつしのぎになれ！"
+	para "つまらんな、"
+	line "せんりょうも"
+	cont "簡単すぎるぜ！"
+	para "たいくつしのぎにな"
+	line "れ！"
 	done
 
 GruntF2BeatenText:
@@ -439,19 +455,24 @@ GruntF2BeatenText:
 
 GruntF2AfterBattleText:
 	text "オレに勝つとは…"
-	line "この借りは忘れないぞ"
+	line "この借りは忘れない"
+	cont "ぞ"
 	done
 
 RadioTower2FBuenaShowIntroductionText:
-	text "アオイ:やあアオイよ"
+	text "アオイ:やあアオイ"
+	line "よ"
 	para "「あい言葉」という"
-	line "ラジオ番組知ってる？"
+	line "ラジオ番組知ってる"
+	cont "？"
 	para "番組で言った言葉を"
 	line "教えてくれたら"
-	cont "ポイントをあげるの。"
+	cont "ポイントをあげるの"
+	cont "。"
 	para "ポイントを集めたら"
 	line "あそこのお姉さんと"
-	cont "景品に効果んできるよ！"
+	cont "景品に効果んできる"
+	cont "よ！"
 	para "ほら、これが専用の"
 	line "ポイントカードよ！"
 	done
@@ -470,9 +491,11 @@ RadioTower2FBuenaDoYouKnowPasswordText:
 RadioTower2FBuenaJoinTheShowText:
 	text "アオイ:わあ感謝！"
 	para "お名前は？"
-	para "……<PLAY_G>、オーケー！"
-	para "さあ<PLAY_G>、いっしょに"
-	line "参加しよう！"
+	para "……<PLAY_G>、オーケー"
+	line "！"
+	para "さあ<PLAY_G>、いっしょ"
+	line "に"
+	cont "参加しよう！"
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
@@ -485,7 +508,8 @@ RadioTower2FBuenaEveryoneSayPasswordText:
 
 RadioTower2FBuenaComeBackAfterListeningText:
 	text "アオイ:きいてから"
-	line "また来てね！オーケー？"
+	line "また来てね！"
+	cont "オーケー？"
 	cont "！"
 	done
 
@@ -493,14 +517,17 @@ RadioTower2FBuenaAlreadyPlayedText:
 	text "アオイ:ごめんね…"
 	para "1日1回だけなの。"
 	line "。"
-	para "また明日ちょうせんしてね！"
+	para "また明日ちょうせん"
+	line "してね！"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
 	text "アオイ:正解！"
-	para "本当にきいてるのね！"
-	line "うれしいわ！"
-	para "1点ゲット！おめでとう"
+	para "本当にきいてるのね"
+	line "！"
+	cont "うれしいわ！"
+	para "1点ゲット！"
+	line "おめでとう"
 	done
 
 RadioTower2FBuenaDidYouForgetText:
@@ -519,8 +546,9 @@ RadioTower2FBuenaThanksForComingText:
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "アオイ:え？今日は…"
-	line "？"
+	text "アオイ:え？"
+	line "今日は…"
+	cont "？"
 	para "「たすけて」だよ！"
 	done
 
@@ -540,8 +568,9 @@ RadioTower2FBuenaTuneInAfterSixText:
 	done
 
 RadioTower2FBuenaNoBlueCardText:
-	text "アオイ:ブルーカード"
-	line "忘れちゃった？"
+	text "アオイ:ブルーカー"
+	line "ド"
+	cont "忘れちゃった？"
 	para "カードがないと"
 	line "あげられないの。"
 	done
@@ -554,7 +583,8 @@ RadioTower2FBuenaOfferPhoneNumberText:
 	line "んだけど…"
 	para "<PLAY_G>はよく"
 	line "来てくれるから"
-	cont "特別サービスするよ！"
+	cont "特別サービスするよ"
+	cont "！"
 	para "電話番号を"
 	line "効果んしない？"
 	done
@@ -593,8 +623,9 @@ RadioTower2FBuenaReceptionistPointsForPrizesText:
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
-	text "ブルーカードがないと"
-	line "効果んできないよ。"
+	text "ブルーカードがない"
+	line "と"
+	cont "効果んできないよ。"
 	cont "忘れないでね！"
 	done
 

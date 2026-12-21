@@ -121,8 +121,9 @@ FirebreatherLyleBeatenText:
 	done
 
 FirebreatherLyleAfterBattleText:
-	text "うみの上だとほのおは"
-	line "弱いのかな。"
+	text "うみの上だとほのお"
+	line "は"
+	cont "弱いのかな。"
 
 	para "かんけいない？"
 	line "ほんとか？"
@@ -130,7 +131,8 @@ FirebreatherLyleAfterBattleText:
 
 BugCatcherKenSeenText:
 	text "おばあちゃんちで"
-	line "むしとりもするんだ。"
+	line "むしとりもするんだ"
+	cont "。"
 	cont "！"
 	done
 
@@ -140,7 +142,8 @@ BugCatcherKenBeatenText:
 
 BugCatcherKenAfterBattleText:
 	text "ジョウトのきには"
-	line "ポケモンがいっぱいだ"
+	line "ポケモンがいっぱい"
+	cont "だ"
 	cont "！"
 	done
 
@@ -164,7 +167,8 @@ BeautyCassieAfterBattleText:
 
 GuitaristClydeSeenText:
 	text "ヒマがないわ。"
-	line "コガネのラジオきょく"
+	line "コガネのラジオきょ"
+	cont "く"
 	cont "でじさくのうたを"
 	done
 
@@ -174,23 +178,27 @@ GuitaristClydeBeatenText:
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "うわ！うらがえった。"
-	line "バトルタワーで"
+	text "うわ！うらがえった"
+	line "。"
+	cont "バトルタワーで"
 
-	para "デビューしたかった…"
-	line "クチバにもどって"
+	para "デビューしたかった"
+	line "…"
+	cont "クチバにもどって"
 	done
 
 GuitaristClydeAfterBattleText:
 	text "きたえなおすか……"
 
 	para "ラジオといえば、"
-	line "こんしゅうのラッキー"
+	line "こんしゅうのラッキ"
+	cont "ー"
 	done
 
 FastShipBedText1:
-	text "ナンバーなんだっけ？"
-	line "いいベッドだな！"
+	text "ナンバーなんだっけ"
+	line "？"
+	cont "いいベッドだな！"
 	done
 
 FastShipBedText2:
@@ -200,12 +208,15 @@ FastShipBedText2:
 
 FastShipArrivedOlivineText:
 	text "になったぞ！"
-	line "こうそくせんアクアは"
+	line "こうそくせんアクア"
+	cont "は"
 	done
 
 FastShipArrivedVermilionText:
-	text "アサギにつきました。"
-	line "こうそくせんアクアは"
+	text "アサギにつきました"
+	line "。"
+	cont "こうそくせんアクア"
+	cont "は"
 	done
 
 FastShipCabins_SW_SSW_NW_MapEvents:

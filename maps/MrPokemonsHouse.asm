@@ -194,7 +194,8 @@ MrPokemonIntroText3:
 	line "しりあいのふうふが"
 	cont "いるんだよ。"
 	para "そのタマゴは"
-	line "そのふうふにもらった。"
+	line "そのふうふにもらっ"
+	cont "た。"
 	para "きになってね、"
 	line "ウツギ博士に"
 	cont "手紙をかいたのさ。"
@@ -213,14 +214,17 @@ MrPokemonIntroText5:
 	text "わたしのよそうが"
 	line "あたっていれば"
 	cont "ウツギ博士なら"
-	cont "きっとわかるはずさ。"
+	cont "きっとわかるはずさ"
+	cont "。"
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
-	text "ウツギ博士のところへ"
-	line "もどるのかい？"
+	text "ウツギ博士のところ"
+	line "へ"
+	cont "もどるのかい？"
 	para "ポケモンをすこし"
-	line "やすませていってね。"
+	line "やすませていってね"
+	cont "。"
 	done
 
 MrPokemonText_ImDependingOnYou:
@@ -228,21 +232,26 @@ MrPokemonText_ImDependingOnYou:
 	done
 
 MrPokemonText_AlwaysNewDiscoveries:
-	text "じんせいはすばらしい！"
-	line "毎日が発見だ！"
+	text "じんせいはすばらし"
+	line "い！"
+	cont "毎日が発見だ！"
 	done
 
 MrPokemonsHouse_OakText1:
 	text "オーキド:ほう！"
 	line "<PLAY_G>！"
-	cont "ジョウトにきたのか！"
+	cont "ジョウトにきたのか"
+	cont "！"
 	para "ふるくからの友達の"
 	line "ポケモンじいさんに"
 	para "あいにきてな。"
 	line "ウツギのおつかいと"
-	cont "きいてまっていたよ。"
-	para "おっ！これはなんだ？"
-	line "めずらしいポケモンだ！"
+	cont "きいてまっていたよ"
+	cont "。"
+	para "おっ！これはなんだ"
+	line "？"
+	cont "めずらしいポケモン"
+	cont "だ！"
 	para "みせておくれ……"
 	para "ふむ、なるほど！"
 	para "ウツギがきみに"
@@ -251,43 +260,53 @@ MrPokemonsHouse_OakText1:
 	para "わしら研究しゃに"
 	line "とってポケモンは"
 	cont "友達だからな。"
-	para "きみならあいじょうを"
-	line "もって育てて"
-	cont "くれるとみたんだろう。"
+	para "きみならあいじょう"
+	line "を"
+	cont "もって育てて"
+	cont "くれるとみたんだろ"
+	cont "う。"
 	para "……そうだ！"
 	para "<PLAY_G>、"
 	line "ずかんをすこし"
 	cont "かしてくれないか。"
-	para "さいしんのかたちにして"
-	line "ジョウトのポケモンも"
+	para "さいしんのかたちに"
+	line "して"
+	cont "ジョウトのポケモン"
+	cont "も"
 	cont "記録できるように"
 	cont "してやろう。"
 	para "これでジョウトで"
-	line "見つけたりつかまえた"
+	line "見つけたりつかまえ"
+	cont "た"
 	cont "ポケモンがじどうで"
 	cont "記録されるぞ！"
 	done
 
 MrPokemonsHouse_GetDexText:
 	text "<PLAYER>のずかんが"
-	line "バージョンアップした！"
+	line "バージョンアップし"
+	cont "た！"
 	done
 
 MrPokemonsHouse_OakText2:
-	text "たくさんのポケモンに"
-	line "あってずかんを"
+	text "たくさんのポケモン"
+	line "に"
+	cont "あってずかんを"
 	cont "完成させてくれ！"
-	para "おっと、ながいしたな。"
+	para "おっと、ながいした"
+	line "な。"
 	para "これからコガネで"
-	line "ラジオのしゅうろくが"
+	line "ラジオのしゅうろく"
+	cont "が"
 	cont "あるんだった。"
 	para "<PLAY_G>、"
 	line "たのんだよ！"
 	done
 
 MrPokemonText_GimmeTheScale:
-	text "おっ？そのウロコは！"
-	line "それはなんだい？"
+	text "おっ？そのウロコは"
+	line "！"
+	cont "それはなんだい？"
 	cont "あかいギャラドス？"
 	para "めずらしい！"
 	line "ほ、ほしいなあ……"
@@ -307,17 +326,21 @@ MrPokemonText_Disappointed:
 
 MrPokemonsHouse_ForeignMagazinesText:
 	text "がいこくのざっしが"
-	para "ぎっしり。タイトルも"
-	line "よめないや……"
+	para "ぎっしり。"
+	line "タイトルも"
+	cont "よめないや……"
 	done
 
 MrPokemonsHouse_BrokenComputerText:
-	text "おおきなパソコンだ。"
-	line "ん……こわれている。"
+	text "おおきなパソコンだ"
+	line "。"
+	cont "ん……こわれている"
+	cont "。"
 	done
 
 MrPokemonsHouse_StrangeCoinsText:
-	text "不思議なコインだらけ！"
+	text "不思議なコインだら"
+	line "け！"
 	para "がいこくのものかも"
 	line "しれない……"
 	done

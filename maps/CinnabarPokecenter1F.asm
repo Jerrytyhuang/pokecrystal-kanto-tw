@@ -18,14 +18,18 @@ CinnabarPokecenter1FFisherScript:
 	jumptextfaceplayer CinnabarPokecenter1FFisherText
 
 CinnabarPokecenter1FCooltrainerFText:
-	text "グレンジムのカツラは"
-	line "フタゴ島のどうくつに"
-	cont "一人で住んでるらしい"
+	text "グレンジムのカツラ"
+	line "は"
+	cont "フタゴ島のどうくつ"
+	cont "に"
+	cont "一人で住んでるらし"
+	cont "い"
 	done
 
 CinnabarPokecenter1FFisherText:
 	text "火山がふんかして"
-	line "もう1年たつんだね。"
+	line "もう1年たつんだね"
+	cont "。"
 	done
 
 CinnabarPokecenter1F_MapEvents:

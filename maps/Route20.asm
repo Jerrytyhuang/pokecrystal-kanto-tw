@@ -83,8 +83,9 @@ SwimmerfLoriAfterBattleText:
 	done
 
 SwimmermCameronSeenText:
-	text "ジョウトまで泳ぐのは"
-	line "やっぱりムリかな。"
+	text "ジョウトまで泳ぐの"
+	line "は"
+	cont "やっぱりムリかな。"
 	done
 
 SwimmermCameronBeatenText:

@@ -36,10 +36,13 @@ Route30BerrySpeechHouseMonEatBerriesText:
 	done
 
 Route30BerrySpeechHouseCheckTreesText:
-	text "はい、きみにも1こ！"
-	line "きのみを木から"
-	cont "探して見るといいよ。"
-	cont "ぽろっとおちてくるよ。"
+	text "はい、きみにも1こ"
+	line "！"
+	cont "きのみを木から"
+	cont "探して見るといいよ"
+	cont "。"
+	cont "ぽろっとおちてくる"
+	cont "よ。"
 	done
 
 Route30BerryHouse_MapEvents:

@@ -28,7 +28,8 @@ CeruleanPokecenter1FSuperNerdText:
 	cont "ポケモンがいいな。"
 
 	para "つかまえたてより"
-	line "すこしよわくてもね。"
+	line "すこしよわくてもね"
+	cont "。"
 	done
 
 CeruleanPokecenter1FSuperNerdText_Mobile:
@@ -45,8 +46,10 @@ CeruleanPokecenter1FGymGuideText:
 	line "スピードがでるから"
 	cont "あっというまに"
 
-	para "ジョウトにいけるぞ！"
-	line "べんりになったよな！"
+	para "ジョウトにいけるぞ"
+	line "！"
+	cont "べんりになったよな"
+	cont "！"
 	done
 
 CeruleanPokecenter1F_MapEvents:

@@ -152,8 +152,9 @@ TrainerSailorHuey:
 	end
 
 SailorHueySeenText:
-	text "うみの おとこは いつも"
-	line "あつい 勝負を"
+	text "うみの おとこは"
+	line "いつも"
+	cont "あつい 勝負を"
 	cont "もとめて いるぜ！"
 	done
 
@@ -170,8 +171,9 @@ SailorHueyUnusedText: ; unreferenced
 	done
 
 GentlemanAlfredSeenText:
-	text "ん？ ここは あそびば"
-	line "じゃない ぞ。"
+	text "ん？ ここは"
+	line "あそびば"
+	cont "じゃない ぞ。"
 	done
 
 GentlemanAlfredBeatenText:
@@ -181,19 +183,24 @@ GentlemanAlfredBeatenText:
 
 GentlemanAlfredAfterBattleText:
 	text "うえに とうだいを"
-	line "てらすポケモンがいる。"
+	line "てらすポケモンがい"
+	cont "る。"
 
-	para "びょうき らしくて、"
-	line "ふつうの くすりじゃ"
-	cont "なおらない らしい。"
+	para "びょうき"
+	line "らしくて、"
+	cont "ふつうの"
+	cont "くすりじゃ"
+	cont "なおらない"
+	cont "らしい。"
 	done
 
 SailorHueyGiveProteinText:
 	text "おや！ やっぱり"
 	line "すごい ね！"
 
-	para "そうだ、まえにいってた"
-	line "くすり だぞ。"
+	para "そうだ、まえにいっ"
+	line "てた"
+	cont "くすり だぞ。"
 	done
 
 OlivineLighthouse2F_MapEvents:

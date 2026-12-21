@@ -94,11 +94,13 @@ HikerLeonardBeatenText:
 	done
 
 HikerLeonardAfterBattleText:
-	text "この下にすんでるんだ。"
+	text "この下にすんでるん"
+	line "だ。"
 	para "よかったら"
 	line "すんでいいぞ。"
 	para "場所は"
-	line "たっぷりあるからな。"
+	line "たっぷりあるからな"
+	cont "。"
 	done
 
 PokemaniacAndrewSeenText:
@@ -112,9 +114,11 @@ PokemaniacAndrewBeatenText:
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "ぼくとポケモンだけ。"
-	line "それだけで"
-	cont "しあわせすぎるんだ。"
+	text "ぼくとポケモンだけ"
+	line "。"
+	cont "それだけで"
+	cont "しあわせすぎるんだ"
+	cont "。"
 	done
 
 PokemaniacCalvinSeenText:
@@ -131,9 +135,11 @@ PokemaniacCalvinBeatenText:
 
 PokemaniacCalvinAfterBattleText:
 	text "研究のせいかを"
-	line "はっぴょうしなきゃ。"
+	line "はっぴょうしなきゃ"
+	cont "。"
 	para "ウツギ博士みたいに"
-	line "ゆうめいになれるかも。"
+	line "ゆうめいになれるか"
+	cont "も。"
 	done
 
 UnionCaveB1F_MapEvents:

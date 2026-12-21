@@ -398,8 +398,9 @@ ElmsLab_EthanLeavesMovement:
 	step_end
 
 EthanLabIntroText:
-	text "ヒビキ「ウツギ博士、"
-	line "きたよ！"
+	text "ヒビキ「ウツギ博士"
+	line "、"
+	cont "きたよ！"
 	para "おっ！きみが"
 	line "カントーからきた"
 	cont "<PLAY_G>かな？"
@@ -409,42 +410,53 @@ EthanLabIntroText:
 	done
 
 ElmWelcomeEthanText:
-	text "ウツギ「おお！ヒビキ"
-	line "いいところにきたな！"
-	para "テーブルにあと2ひき"
-	line "いるから"
+	text "ウツギ「おお！"
+	line "ヒビキ"
+	cont "いいところにきたな"
+	cont "！"
+	para "テーブルにあと2ひ"
+	line "き"
+	cont "いるから"
 	cont "すきなのをえらべ！"
 	done
 
 EthanPicksCyndaquilText:
-	text "ヒビキ「じゃあぼくは"
-	line "ほのおタイプの"
-	cont "ヒノアラシにするよ！"
+	text "ヒビキ「じゃあぼく"
+	line "は"
+	cont "ほのおタイプの"
+	cont "ヒノアラシにするよ"
+	cont "！"
 	done
 
 EthanPicksTotodileText:
-	text "ヒビキ「じゃあぼくは"
-	line "みずタイプの"
+	text "ヒビキ「じゃあぼく"
+	line "は"
+	cont "みずタイプの"
 	cont "ワニノコにするよ！"
 	done
 
 EthanPicksChikoritaText:
-	text "ヒビキ「じゃあぼくは"
-	line "くさタイプの"
-	cont "チコリータにするよ！"
+	text "ヒビキ「じゃあぼく"
+	line "は"
+	cont "くさタイプの"
+	cont "チコリータにするよ"
+	cont "！"
 	done
 
 EthanChallengeText:
 	text "ヒビキ「<PLAY_G>、"
 	line "さっそくポケモンを"
 	cont "勝負しようよ！"
-	para "カントーチャンピオン"
-	line "の力、みたいんだ！"
+	para "カントーチャンピオ"
+	line "ン"
+	cont "の力、みたいんだ！"
 	done
 
 EthanLabWinText:
-	text "ヒビキ「わあ！さすが"
-	line "カントーチャンピオン"
+	text "ヒビキ「わあ！"
+	line "さすが"
+	cont "カントーチャンピオ"
+	cont "ン"
 	cont "やっぱり強いなあ！"
 	done
 
@@ -458,8 +470,10 @@ EthanAfterBattleText:
 	text "ヒビキ「きみとの"
 	line "勝負はあついね！"
 	para "ぼくもこのこを"
-	line "つれてジョウトのジム"
-	cont "にちょうせんするよ！"
+	line "つれてジョウトのジ"
+	cont "ム"
+	cont "にちょうせんするよ"
+	cont "！"
 	para "またジョウトの"
 	line "どこであおうね！"
 	done
@@ -964,7 +978,8 @@ ElmText_Intro:
 	para "オーキド博士から"
 	line "きみのことは"
 	cont "きいてるよ。"
-	cont "カントーチャンピオン"
+	cont "カントーチャンピオ"
+	cont "ン"
 	para "とはすごいな！"
 	line "じつはきみに"
 	para "たのみがあるんだ。"
@@ -973,21 +988,25 @@ ElmText_Intro:
 	cont "てつだって"
 	para "もらえないかな？"
 	para "じつは……"
-	line "学会ではっぴょうする"
+	line "学会ではっぴょうす"
+	cont "る"
 	cont "ろんぶんを"
 	para "かいているんだ。"
 	line "でもまだ"
 	cont "わからないことが"
 	para "たくさんあってね。"
 	para "そこで！"
-	line "最近ぼくがつかまえた"
+	line "最近ぼくがつかまえ"
+	cont "た"
 	cont "ポケモンを"
 	done
 
 ElmText_PokegearFromOak:
 	text "育ててほしいんだ。"
-	line "そうだ、オーキド博士"
-	cont "からこれをわたすよう"
+	line "そうだ、オーキド博"
+	cont "士"
+	cont "からこれをわたすよ"
+	cont "う"
 	para "たのまれていたよ。"
 	line "ジョウトのたびで"
 	done
@@ -1013,30 +1032,35 @@ ElmText_Refused:
 	done
 
 ElmText_ResearchAmbitions:
-	text "きみの力が必要なんだ"
-	line "はっぴょうできれば"
+	text "きみの力が必要なん"
+	line "だ"
+	cont "はっぴょうできれば"
 	cont "きっとポケモンの"
 	cont "なぞがもっと"
 	para "わかるようになる。"
 	done
 
 ElmText_GotAnEmail:
-	text "たのしみにしててね！"
-	line "おっ！"
+	text "たのしみにしててね"
+	line "！"
+	cont "おっ！"
 	para "<……><……><……>"
 	line "メールがきたぞ！"
-	para "ふむ……ふむふむ……"
+	para "ふむ……ふむふむ…"
+	line "…"
 	done
 
 ElmText_MissionFromMrPokemon:
 	text "よし……"
 	para "ねえ、きいてくれ。"
 	line "しりあいにポケモン"
-	para "じいさんがいるんだ。"
-	line "よくへんものを"
+	para "じいさんがいるんだ"
+	line "。"
+	cont "よくへんものを"
 	cont "みつけては"
-	para "おおさわぎするんだが"
-	line "さっきメールがきて"
+	para "おおさわぎするんだ"
+	line "が"
+	cont "さっきメールがきて"
 	cont "こんどはほんもの"
 	para "だっていうんだ。"
 	line "きになるんだけど"
@@ -1044,7 +1068,8 @@ ElmText_MissionFromMrPokemon:
 	para "いそがしくて……"
 	para "そうだ！"
 	para "<PLAY_G>、"
-	line "いいことおもいついた"
+	line "いいことおもいつい"
+	cont "た"
 	cont "かわりにいってきて"
 	done
 
@@ -1061,7 +1086,8 @@ ElmText_ChooseAPokemon:
 ElmText_LetYourMonBattleIt:
 	text "さあ、えらんで！"
 	line "野生のポケモンが"
-	cont "でたらそのポケモンで"
+	cont "でたらそのポケモン"
+	cont "で"
 	cont "たたかえばいいよ！"
 	done
 
@@ -1071,32 +1097,38 @@ LabWhereGoingText:
 	done
 
 TakeCyndaquilText:
-	text "ウツギ「ほのおタイプ"
-	line "のヒノアラシに"
+	text "ウツギ「ほのおタイ"
+	line "プ"
+	cont "のヒノアラシに"
 	cont "するんだね？"
 	done
 
 TakeTotodileText:
-	text "ウツギ「みずタイプの"
-	line "ワニノコに"
+	text "ウツギ「みずタイプ"
+	line "の"
+	cont "ワニノコに"
 	cont "するんだね？"
 	done
 
 TakeChikoritaText:
-	text "ウツギ「くさタイプの"
-	line "チコリータに"
+	text "ウツギ「くさタイプ"
+	line "の"
+	cont "チコリータに"
 	cont "するんだね？"
 	done
 
 DidntChooseStarterText:
-	text "ウツギ「よくかんがえ"
-	line "てきめるんだよ。"
-	para "パートナーは大事だ。"
+	text "ウツギ「よくかんが"
+	line "え"
+	cont "てきめるんだよ。"
+	para "パートナーは大事だ"
+	line "。"
 	done
 
 ChoseStarterText:
-	text "ウツギ「ぼくもとても"
-	line "いいポケモンだと"
+	text "ウツギ「ぼくもとて"
+	line "も"
+	cont "いいポケモンだと"
 	done
 
 ReceivedStarterText:
@@ -1107,8 +1139,9 @@ ReceivedStarterText:
 	done
 
 ElmDirectionsText1:
-	text "<PLAYER>はもらった！"
-	line "ポケモンじいさんは"
+	text "<PLAYER>はもらった"
+	line "！"
+	cont "ポケモンじいさんは"
 	cont "となりのヨシノの"
 	cont "すこしさきに"
 	para "すんでいるよ。"
@@ -1122,8 +1155,9 @@ ElmDirectionsText1:
 	done
 
 ElmDirectionsText2:
-	text "ポケモンがつかれたら"
-	line "このマシンで"
+	text "ポケモンがつかれた"
+	line "ら"
+	cont "このマシンで"
 	cont "回復してね。"
 	para "いつでも"
 	line "使っていいよ。"
@@ -1151,7 +1185,8 @@ ElmDescribesMrPokemonText:
 
 ElmPokeBallText:
 	text "たたないんだ……"
-	line "ウツギ博士がつかまえ"
+	line "ウツギ博士がつかま"
+	cont "え"
 	done
 
 ElmsLabHealingMachineText1:
@@ -1177,14 +1212,16 @@ ElmAfterTheftText2:
 	done
 
 ElmAfterTheftText3:
-	text "ウツギ博士にわたした"
+	text "ウツギ博士にわたし"
+	line "た"
 	done
 
 ElmAfterTheftText4:
 	text "ウツギ「これは？"
 	line "でも……"
-	para "ポケモンのタマゴか？"
-	line "そうだとすれば"
+	para "ポケモンのタマゴか"
+	line "？"
+	cont "そうだとすれば"
 	cont "これはすごい"
 	done
 
@@ -1194,31 +1231,37 @@ ElmAfterTheftText5:
 	line "オーキド博士が"
 	cont "ずかんを"
 	para "<PLAY_G>、"
-	line "パワーアップしたって"
+	line "パワーアップしたっ"
+	cont "て"
 	cont "本当かい？"
 	para "す、すごいなあ！"
 	line "さすが人をみるめ"
 	para "があるね。"
-	para "さすがチャンピオンだ"
-	line "ポケモンとも"
+	para "さすがチャンピオン"
+	line "だ"
+	cont "ポケモンとも"
 	para "なかよさそうだね。"
 	line "ジョウトのジムにも"
-	para "ちょうせんしないかい"
-	line "ちかくのジムは"
+	para "ちょうせんしないか"
+	line "い"
+	cont "ちかくのジムは"
 	done
 
 ElmAfterTheftText6:
 	text "……<PLAY_G>。"
-	para "キキョウシティだよ。"
-	line "ジョウトのみちのりも"
+	para "キキョウシティだよ"
+	line "。"
+	cont "ジョウトのみちのり"
+	cont "も"
 	cont "ながくなるだろう。"
 	para "しっかり準備して"
 	line "いくんだよ。"
 	done
 
 ElmStudyingEggText:
-	text "ウツギ「あきらめるな"
-	line "タマゴのことが"
+	text "ウツギ「あきらめる"
+	line "な"
+	cont "タマゴのことが"
 	cont "わかったら電話する"
 	done
 
@@ -1230,9 +1273,11 @@ ElmAideHasEggText:
 	line "キキョウの"
 	cont "ポケモンセンターに"
 	cont "いるはずなんだが。"
-	para "すれちがったのかな。"
-	line "いってみてくれ。"
-	cont "ウツギ「やあ、タマゴ"
+	para "すれちがったのかな"
+	line "。"
+	cont "いってみてくれ。"
+	cont "ウツギ「やあ、"
+	cont "タマゴ"
 	done
 
 ElmWaitingEggHatchText:
@@ -1244,7 +1289,8 @@ ElmThoughtEggHatchedText:
 	text "<PLAY_G>？"
 	line "かえったと"
 	cont "おもってたよ。"
-	para "ポケモンはどこだい？"
+	para "ポケモンはどこだい"
+	line "？"
 	done
 
 ShowElmTogepiText1:
@@ -1258,13 +1304,16 @@ ShowElmTogepiText2:
 	done
 
 ShowElmTogepiText3:
-	text "タマゴがかえったのか"
-	line "ポケモンはタマゴから"
+	text "タマゴがかえったの"
+	line "か"
+	cont "ポケモンはタマゴか"
+	cont "ら"
 	cont "うまれるんだ……"
 	para "いや、ぜんぶじゃ"
 	line "ないかもしれない。"
 	para "まだまだ研究"
-	line "することがあるなあ。"
+	line "することがあるなあ"
+	cont "。"
 	done
 
 ElmGiveEverstoneText1:
@@ -1305,8 +1354,9 @@ AideText_AfterTheft:
 	done
 
 ElmGiveMasterBallText1:
-	text "られるとわるくなる。"
-	line "！"
+	text "られるとわるくなる"
+	line "。"
+	cont "！"
 	cont "ウツギ「<PLAY_G>、"
 	cont "おかげで研究が"
 	para "どんどんすすむよ！"
@@ -1316,20 +1366,25 @@ ElmGiveMasterBallText1:
 ElmGiveMasterBallText2:
 	text "うけとってくれ。"
 	line "マスターボールは"
-	para "さいこうのボールだ！"
-	line "きゅうきょくのボール"
+	para "さいこうのボールだ"
+	line "！"
+	cont "きゅうきょくのボー"
+	cont "ル"
 	cont "どんなポケモンも"
-	para "かならずつかまるぞ。"
-	line "みとめられた"
+	para "かならずつかまるぞ"
+	line "。"
+	cont "みとめられた"
 	cont "研究しゃしか"
 	para "もてないんだ。"
-	line "ぼくよりきみのほうが"
+	line "ぼくよりきみのほう"
+	cont "が"
 	cont "<PLAY_G>！"
 	done
 
 ElmGiveTicketText1:
-	text "うまくつ変えるだろう"
-	line "ウツギ「<PLAY_G>！"
+	text "うまくつ変えるだろ"
+	line "う"
+	cont "ウツギ「<PLAY_G>！"
 	para "きてくれたか！"
 	line "電話したのは"
 	cont "わたしたいものが"
@@ -1370,7 +1425,8 @@ AideText_AlwaysBusy:
 
 AideText_TheftTestimony:
 	text "二人きりだから"
-	line "いつもいそがしいよ。"
+	line "いつもいそがしいよ"
+	cont "。"
 	para "そとで大きなおとが"
 	line "したんだ……"
 	cont "みにいったら"
@@ -1388,28 +1444,34 @@ AideText_TheftTestimony:
 AideText_GiveYouBalls:
 	text "<PLAY_G>！"
 	para "悪いひとにそだて"
-	line "られるとわるくなる。"
+	line "られるとわるくなる"
+	cont "。"
 	done
 
 AideText_ExplainBalls:
 	text "ジョウトのずかんを"
-	line "あつめるときつかえ！"
+	line "あつめるときつかえ"
+	cont "！"
 	para "ずかんをうめるには"
-	line "ポケモンをつかまえろ"
+	line "ポケモンをつかまえ"
+	cont "ろ"
 	cont "野生のポケモンに"
 	done
 
 ElmsLabOfficerText1:
 	text "ボールをなげれば"
 	line "つかまるぞ。"
-	para "ポケモンがぬすまれた"
-	line "ときいたんだ……"
+	para "ポケモンがぬすまれ"
+	line "た"
+	cont "ときいたんだ……"
 	para "いまウツギ博士から"
-	line "じじょうをきいたよ。"
+	line "じじょうをきいたよ"
+	cont "。"
 	cont "はんにんはあかい"
 	para "ながいかみの"
-	para "しょうねんだって……"
-	line "なに？"
+	para "しょうねんだって…"
+	line "…"
+	cont "なに？"
 	para "そんなトレーナーと"
 	line "たたかったのか？"
 	done

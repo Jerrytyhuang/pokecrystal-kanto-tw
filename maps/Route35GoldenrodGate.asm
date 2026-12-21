@@ -96,11 +96,14 @@ Route35GoldenrodGateFisherScript:
 
 Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText:
 	text "おっと ぼうず！"
-	line "たのまれてくれないか？"
+	line "たのまれてくれない"
+	cont "か？"
 	para "メールを もった"
 	line "ポケモンを 友達に"
-	cont "とどけて ほしいんだ。"
-	para "31ばん道路 にいる。"
+	cont "とどけて"
+	cont "ほしいんだ。"
+	para "31ばん道路"
+	line "にいる。"
 	done
 
 Route35GoldenrodGateRandyThanksText:
@@ -113,13 +116,16 @@ Route35GoldenrodGateRandyThanksText:
 	done
 
 Route35GoldenrodGatePlayerReceivedAMonWithMailText:
-	text "<PLAYER>は メールつき"
-	line "ポケモンをうけとった。"
+	text "<PLAYER>は メール"
+	line "つき"
+	cont "ポケモンをうけとっ"
+	cont "た。"
 	done
 
 Route35GoldenrodGateRandyWeirdTreeBlockingRoadText:
 	text "よんでも いいけど"
-	line "なくすなよ！ 場所は"
+	line "なくすなよ！"
+	cont "場所は"
 	cont "31ばん 道路 だ！"
 	para "さきに へんなきが"
 	line "あったけど"
@@ -128,45 +134,55 @@ Route35GoldenrodGateRandyWeirdTreeBlockingRoadText:
 
 Route35GoldenrodGateRandyCantCarryAnotherMonText:
 	text "これいじょう"
-	line "もてない みたいだな…"
+	line "もてない"
+	cont "みたいだな…"
 	done
 
 Route35GoldenrodGateRandyOhNeverMindThenText:
-	text "そうか…しかたないな…"
+	text "そうか…しかたない"
+	line "な…"
 	done
 
 Route35GoldenrodGateRandySomethingForYourTroubleText:
 	text "ありがとう！"
-	line "とどけて くれたな！"
+	line "とどけて"
+	cont "くれたな！"
 	para "おれいに これを"
 	line "やる よ！"
 	done
 
 Route35GoldenrodGateRandyMyPalWasSnoozingRightText:
-	text "やっぱり ねむそうに"
-	line "してただろ？ ヘヘッ"
+	text "やっぱり"
+	line "ねむそうに"
+	cont "してただろ？"
+	cont "ヘヘッ"
 	cont "あたり だったな！"
 	done
 
 Route35GoldenrodGatePokefanFText:
 	text "さきに へんな きが"
-	line "じゃま してるんだ。"
+	line "じゃま してるんだ"
+	cont "。"
 	para "はなしかけると"
-	line "くねくね うごくぞ。"
-	para "ゼニガメじょうろ で"
-	line "みずを かけたら"
+	line "くねくね"
+	cont "うごくぞ。"
+	para "ゼニガメじょうろ"
+	line "で"
+	cont "みずを かけたら"
 	cont "いきなり あばれ"
 	cont "だした らしい。"
 	done
 
 Route35GoldenrodGatePokefanFText_FoughtSudowoodo:
-	text "ラジオの こもりうたが"
-	line "すき なんだ。"
+	text "ラジオの"
+	line "こもりうたが"
+	cont "すき なんだ。"
 	done
 
 Route35GoldenrodGateFisherText:
 	text "世界に なん種類"
-	line "ポケモンがいるのかな。"
+	line "ポケモンがいるのか"
+	cont "な。"
 	para "3ねんまえは"
 	line "150種類 だった。"
 	done

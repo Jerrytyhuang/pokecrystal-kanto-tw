@@ -399,9 +399,11 @@ GuideGentTourText1:
 	done
 
 GuideGentPokecenterText:
-	text "ポケモンセンター だ。"
-	line "すぐに ポケモンを"
-	cont "なおして くれるぞ。"
+	text "ポケモンセンター"
+	line "だ。"
+	cont "すぐに ポケモンを"
+	cont "なおして"
+	cont "くれるぞ。"
 	para "よく 使うから"
 	line "おぼえて おくと"
 	cont "べんり じゃ。"
@@ -409,7 +411,8 @@ GuideGentPokecenterText:
 
 GuideGentMartText:
 	text "ここは"
-	line "フレンドリィショップ。"
+	line "フレンドリィショッ"
+	cont "プ。"
 	para "モンスターボールや"
 	line "べんりな 道具を"
 	cont "うって いる"
@@ -420,66 +423,81 @@ GuideGentRoute30Text:
 	text "この さきは"
 	line "30ばん 道路だ。"
 	para "トレーナーたちが"
-	line "じまんの ポケモンで"
+	line "じまんの"
+	cont "ポケモンで"
 	cont "勝負 してくるぞ。"
 	done
 
 GuideGentSeaText:
-	text "みれば わかるとおり"
-	line "ここは うみだ。"
+	text "みれば わかるとお"
+	line "り"
+	cont "ここは うみだ。"
 	para "みずの なかにしか"
-	line "いないポケモンもいる。"
+	line "いないポケモンもい"
+	cont "る。"
 	done
 
 GuideGentGiftText:
 	text "ここが…"
 	para "わしの いえだ！"
-	line "つきあってありがとう。"
-	para "おれいを あげよう。"
+	line "つきあってありがと"
+	cont "う。"
+	para "おれいを"
+	line "あげよう。"
 	done
 
 GotMapCardText:
-	text "<PLAYER>の ポケギアに"
-	line "マップカードが"
+	text "<PLAYER>の ポケギ"
+	line "アに"
+	cont "マップカードが"
 	cont "はいった！"
 	done
 
 GuideGentPokegearText:
-	text "ポケギアは カードが"
-	line "ふえるほど"
+	text "ポケギアは"
+	line "カードが"
+	cont "ふえるほど"
 	cont "べんりに なるぞ。"
 	para "よい たびを！"
 	done
 
 GuideGentNoText:
 	text "おお…"
-	line "しゅみ なんだがな…"
-	para "まあ きたくなったら"
-	line "いつでも きてくれ。"
+	line "しゅみ なんだがな"
+	cont "…"
+	para "まあ きたくなった"
+	line "ら"
+	cont "いつでも"
+	cont "きてくれ。"
 	done
 
 CherrygroveRivalText_Seen:
 	text "<……> <……> <……>"
 	para "研究所で"
-	line "ポケモン もらったのか"
+	line "ポケモン"
+	cont "もらったのか"
 	para "もったいない。"
-	line "おまえみたいな弱いや"
+	line "おまえみたいな弱い"
+	cont "や"
 	para "<……> <……> <……>"
 	para "わからん のか？"
 	line "？"
 	para "ふん、おれだって"
-	line "強いポケモンもってる"
+	line "強いポケモンもって"
+	cont "る"
 	para "みせて やるよ！"
 	done
 
 RivalCherrygroveWinText:
 	text "ふん。"
-	line "かって うれしいか？"
+	line "かって うれしいか"
+	cont "？"
 	done
 
 CherrygroveRivalText_YouLost:
 	text "<……> <……> <……>"
-	para "おれのなは ？？？。"
+	para "おれのなは ？？？"
+	line "。"
 	para "世界で 一番"
 	line "強い トレーナーに"
 	cont "なって やる。"
@@ -492,7 +510,8 @@ RivalCherrygroveLossText:
 
 CherrygroveRivalText_YouWon:
 	text "<……> <……> <……>"
-	para "おれのなは ？？？。"
+	para "おれのなは ？？？"
+	line "。"
 	para "世界で 一番"
 	line "強い トレーナーに"
 	cont "なって やる。"
@@ -500,74 +519,97 @@ CherrygroveRivalText_YouWon:
 
 CherrygroveEthanBeforeText:
 	text "ヒビキ「<PLAYER>！"
-	line "さっきの ひと だれ？"
-	para "でも ここに いるなら"
-	line "ついでに ぼくとも"
+	line "さっきの ひと"
+	cont "だれ？"
+	para "でも ここに"
+	line "いるなら"
+	cont "ついでに ぼくとも"
 	cont "勝負 しようよ！"
 	done
 
 CherrygroveEthanWinText:
-	text "ヒビキ「2れんせんでも"
-	line "やっぱり 強いなぁ…"
+	text "ヒビキ「2れんせん"
+	line "でも"
+	cont "やっぱり"
+	cont "強いなぁ…"
 	done
 
 CherrygroveEthanLossText:
 	text "ヒビキ「やった！"
-	line "リズムを つかんだよ！"
+	line "リズムを"
+	cont "つかんだよ！"
 	done
 
 CherrygroveEthanAfterWinText:
 	text "ヒビキ「さすがだ！"
 	line "ピカチュウも新しい"
-	cont "仲間も てごわいな…"
-	para "ぼくも きたえるから"
-	line "つぎに あうときは"
-	cont "もっと つよくなるよ！"
+	cont "仲間も てごわいな"
+	cont "…"
+	para "ぼくも きたえるか"
+	line "ら"
+	cont "つぎに あうときは"
+	cont "もっと つよくなる"
+	cont "よ！"
 	done
 
 CherrygroveEthanAfterLossText:
-	text "ヒビキ「へへ、さっきの"
-	line "あとで ずるいかも"
-	cont "しれないけどかちはかち"
-	para "おたがい つよくなって"
-	line "また 勝負 しよう！"
+	text "ヒビキ「へへ、"
+	line "さっきの"
+	cont "あとで ずるいかも"
+	cont "しれないけどかちは"
+	cont "かち"
+	para "おたがい"
+	line "つよくなって"
+	cont "また 勝負 しよう！"
 	done
 
 CherrygroveTeacherText_NoMapCard:
 	text "ポケモンセンターの"
-	line "となりの おじいさんに"
+	line "となりの"
+	cont "おじいさんに"
 	cont "はなした かい？"
-	para "ポケギアに ジョウトの"
-	line "マップを いれて"
+	para "ポケギアに"
+	line "ジョウトの"
+	cont "マップを いれて"
 	cont "くれる よ。"
 	done
 
 CherrygroveTeacherText_HaveMapCard:
-	text "ポケモンといっしょなら"
-	line "どこでも 楽しいよ。"
+	text "ポケモンといっしょ"
+	line "なら"
+	cont "どこでも"
+	cont "楽しいよ。"
 	done
 
 CherrygroveYoungsterText_NoPokedex:
-	text "ポケモンじいさんのいえ"
-	line "は もっと さきだよ。"
+	text "ポケモンじいさんの"
+	line "いえ"
+	cont "は もっと"
+	cont "さきだよ。"
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "みちの トレーナーと"
-	line "勝負 したんだ。"
+	text "みちの トレーナー"
+	line "と"
+	cont "勝負 したんだ。"
 	para "ぼくの ポケモン"
-	line "ボロボロに まけたよ！"
+	line "ボロボロに"
+	cont "まけたよ！"
 	para "ポケモンセンターへ"
 	line "いかなきゃ なあ。"
 	done
 
 MysticWaterGuyTextBefore:
-	text "つかまえた ポケモンが"
-	line "道具をもってたんだ。"
+	text "つかまえた"
+	line "ポケモンが"
+	cont "道具をもってたんだ"
+	cont "。"
 	para "たしか"
-	line "しんぴのしずく かな。"
-	para "ぼくは つかわないけど"
-	line "きみ いる？"
+	line "しんぴのしずく"
+	cont "かな。"
+	para "ぼくは つかわない"
+	line "けど"
+	cont "きみ いる？"
 	done
 
 MysticWaterGuyTextAfter:

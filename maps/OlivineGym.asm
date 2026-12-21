@@ -96,12 +96,15 @@ Jasmine_SteelTypeIntro:
 	text "……とうだいでは"
 	line "ありがとう……"
 
-	para "でもここはジムだから"
-	line "あらためてじこしょう"
+	para "でもここはジムだか"
+	line "ら"
+	cont "あらためてじこしょ"
+	cont "う"
 	cont "かいしますね。"
 
-	para "ジムリーダーのミカン"
-	line "鋼タイプです。"
+	para "ジムリーダーのミカ"
+	line "ン"
+	cont "鋼タイプです。"
 
 	para "……鋼タイプって"
 	line "しってますか？"
@@ -110,35 +113,41 @@ Jasmine_SteelTypeIntro:
 	line "新しいタイプです"
 
 	para "……あの……"
-	line "はじめていいですか？"
+	line "はじめていいですか"
+	cont "？"
 	done
 
 Jasmine_BetterTrainer:
 	text "……つよさも"
 	line "やさしさも"
-	cont "あなたのほうがうえ。"
+	cont "あなたのほうがうえ"
+	cont "。"
 
-	para "リーグのきまりなので"
-	line "このバッジを"
+	para "リーグのきまりなの"
+	line "で"
+	cont "このバッジを"
 	cont "おわたしします。"
 	done
 
 Text_ReceivedMineralBadge:
 	text "<PLAYER>は"
-	line "スチールバッジをえた"
+	line "スチールバッジをえ"
+	cont "た"
 	done
 
 Jasmine_BadgeSpeech:
 	text "スチールバッジで"
-	line "ポケモンのぼうぎょが"
+	line "ポケモンのぼうぎょ"
+	cont "が"
 
 	para "あがります。"
 	line "……あの……"
 	done
 
 Text_ReceivedTM09: ; unreferenced
-	text "これもうけとって……"
-	line "<PLAYER>は"
+	text "これもうけとって…"
+	line "…"
+	cont "<PLAYER>は"
 	done
 
 Jasmine_IronTailSpeech:
@@ -149,7 +158,8 @@ Jasmine_IronTailSpeech:
 
 Jasmine_GoodLuck:
 	text "おぼえられます。"
-	line "あの……うまくいえず"
+	line "あの……うまくいえ"
+	cont "ず"
 	cont "ごめんなさい……"
 	done
 
@@ -178,8 +188,10 @@ OlivineGymGuidePreText:
 	para "リーダーのミカンは"
 	line "いまとうだいだよ。"
 
-	para "びょうきのポケモンを"
-	line "かんびょうしてるんだ"
+	para "びょうきのポケモン"
+	line "を"
+	cont "かんびょうしてるん"
+	cont "だ"
 	cont "つよくてやさしい"
 	done
 

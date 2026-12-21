@@ -247,25 +247,30 @@ DudeMovementData2b:
 	step_end
 
 CatchingTutorialBoxFullText:
-	text "ポケモンは 草むらに"
-	line "かくれて いるぞ。"
+	text "ポケモンは"
+	line "草むらに"
+	cont "かくれて いるぞ。"
 	para "いつ とびだすか"
-	line "わからない からな…"
+	line "わからない"
+	cont "からな…"
 	done
 
 CatchingTutorialIntroText:
 	text "なんどか みたぞ。"
-	para "なんびき つかまえた？"
-	line "まだ なら"
+	para "なんびき"
+	line "つかまえた？"
+	cont "まだ なら"
 	para "つかまえかたを"
 	line "みせて やろうか？"
 	cont "どうだい？"
 	done
 
 CatchingTutorialDebriefText:
-	text "こうして つかまえる。"
-	para "さきに 体力を へらすと"
-	line "つかまえ やすく"
+	text "こうして"
+	line "つかまえる。"
+	para "さきに 体力を"
+	line "へらすと"
+	cont "つかまえ やすく"
 	cont "なる ぞ。"
 	done
 
@@ -276,30 +281,37 @@ CatchingTutorialDeclinedText:
 	done
 
 CatchingTutorialRepeatText:
-	text "え？ つかまえかたを"
-	line "みせて ほしいのか？"
+	text "え？ つかまえかた"
+	line "を"
+	cont "みせて ほしいのか"
+	cont "？"
 	done
 
 Route29YoungsterText:
 	text "よっ。"
-	line "ポケモンは 元気か？"
+	line "ポケモンは"
+	cont "元気か？"
 	para "よわって いるなら"
 	line "むりをして"
-	cont "草むらへはいるなよ。"
+	cont "草むらへはいるなよ"
+	cont "。"
 	done
 
 Route29TeacherText:
-	text "あのがけ みえるか？"
-	line "とびおりるのは"
+	text "あのがけ"
+	line "みえるか？"
+	cont "とびおりるのは"
 	cont "こわい よな。"
 	para "でも 草むらを"
-	line "とおらずに ワカバへ"
+	line "とおらずに"
+	cont "ワカバへ"
 	cont "いける ぞ。"
 	done
 
 Route29FisherText:
-	text "ちょっと きゅうけい"
-	line "するから レポート"
+	text "ちょっと"
+	line "きゅうけい"
+	cont "するから レポート"
 	cont "かいて おいたぞ。"
 	done
 
@@ -325,8 +337,9 @@ MeetTuscanyText:
 	text "ヒコ「はじめまして"
 	line "かな？"
 	cont "ぼくです。"
-	para "しょうかい します。"
-	line "ぼくは"
+	para "しょうかい"
+	line "します。"
+	cont "ぼくは"
 	para "か曜日の"
 	line "ヒコ です。"
 	done
@@ -341,22 +354,27 @@ TuscanyGaveGiftText:
 	text "ヒコ「かわいい"
 	line "だろう？"
 	para "ノーマル タイプの"
-	line "わざが つよくなる。"
+	line "わざが つよくなる"
+	cont "。"
 	para "きっと やくだつと"
 	line "おもう よ。"
 	done
 
 TuscanyTuesdayText:
-	text "ヒコ「おねえちゃんの"
-	line "ツキコに あった？"
-	para "おとうとの ミズオは？"
-	para "ぼくは 7にん今日だい"
-	line "の 2ばんめ さ。"
+	text "ヒコ「おねえちゃん"
+	line "の"
+	cont "ツキコに あった？"
+	para "おとうとの"
+	line "ミズオは？"
+	para "ぼくは 7にん今日だ"
+	line "い"
+	cont "の 2ばんめ さ。"
 	done
 
 TuscanyNotTuesdayText:
 	text "ヒコ「今日は"
-	line "火曜日 じゃないね。"
+	line "火曜日 じゃないね"
+	cont "。"
 	cont "ざんねん…"
 	done
 

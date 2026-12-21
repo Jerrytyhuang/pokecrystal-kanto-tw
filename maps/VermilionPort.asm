@@ -227,8 +227,9 @@ VermilionPortApproachFastShipRightMovement:
 	step_end
 
 VermilionPortDepartingText:
-	text "まもなくしゅっこうです"
-	line "おいそぎください。"
+	text "まもなくしゅっこう"
+	line "です"
+	cont "おいそぎください。"
 	done
 
 VermilionPortCantBoardText:
@@ -237,8 +238,9 @@ VermilionPortCantBoardText:
 	done
 
 VermilionPortAskBoardingText:
-	text "こうそくせんアクアごう"
-	line "へようこそ。"
+	text "こうそくせんアクア"
+	line "ごう"
+	cont "へようこそ。"
 
 	para "今日はのりますか？"
 	done
@@ -248,24 +250,28 @@ VermilionPortAskTicketText:
 	done
 
 VermilionPortComeAgainText:
-	text "またおまちしてます！"
+	text "またおまちしてます"
+	line "！"
 	done
 
 VermilionPortSSTicketText:
 	text "<PLAYER>は"
 	line "チケットをみせた。"
 
-	para "かくにんオーケーです！"
+	para "かくにんオーケーで"
+	line "す！"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER>はチケットを"
-	line "だそうとした……"
+	text "<PLAYER>はチケット"
+	line "を"
+	cont "だそうとした……"
 
 	para "しかもっていない！"
 
-	para "すみません！チケットが"
-	line "ないとのれません。"
+	para "すみません！"
+	line "チケットが"
+	cont "ないとのれません。"
 	done
 
 VermilionPortSailWednesdayText:
@@ -279,10 +285,13 @@ VermilionPortSailSundayText:
 	done
 
 VermilionPortSuperNerdText:
-	text "ジョウトからきたの？"
+	text "ジョウトからきたの"
+	line "？"
 
-	para "めずらしいポケモンが"
-	line "いっぱいいるらしいね。"
+	para "めずらしいポケモン"
+	line "が"
+	cont "いっぱいいるらしい"
+	cont "ね。"
 	done
 
 VermilionPort_MapEvents:

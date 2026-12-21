@@ -39,14 +39,18 @@ OlivineCafeSailorScript:
 	jumptextfaceplayer OlivineCafeSailorText
 
 OlivineCafeStrengthSailorText:
-	text "ハッ！おまえのポケモン"
-	line "ちょっとひょろいな！"
+	text "ハッ！おまえのポケ"
+	line "モン"
+	cont "ちょっとひょろいな"
+	cont "！"
 
-	para "それじゃあおおきないわ"
-	line "はおせないぞ。"
+	para "それじゃあおおきな"
+	line "いわ"
+	cont "はおせないぞ。"
 
 	para "ほれ、これを使って"
-	line "かいりきをおぼえさせろ"
+	line "かいりきをおぼえさ"
+	cont "せろ"
 	done
 
 OlivineCafeStrengthSailorText_GotStrength:
@@ -55,28 +59,35 @@ OlivineCafeStrengthSailorText_GotStrength:
 	cont "体だけだ！"
 
 	para "じまんはこの"
-	line "きたえたきんにくだぜ！"
+	line "きたえたきんにくだ"
+	cont "ぜ！"
 	done
 
 OlivineCafeFishingGuruText:
 	text "ここのメニューは"
-	line "たくましいふなのりの"
-	cont "ボリュームりょうりだ！"
+	line "たくましいふなのり"
+	cont "の"
+	cont "ボリュームりょうり"
+	cont "だ！"
 	done
 
 OlivineCafeSailorText:
 	text "このまちにもどると"
-	line "かならずアサギカフェに"
+	line "かならずアサギカフ"
+	cont "ェに"
 	cont "たちよるんだ。"
 
-	para "ここのりょうりをくうと"
-	line "力がわいて"
+	para "ここのりょうりをく"
+	line "うと"
+	cont "力がわいて"
 	cont "とまらないぜ！"
 	done
 
 OlivineCafeAlreadyHaveHMText:
-	text "もうもっているのか？"
-	line "じゃあべつのやつに。"
+	text "もうもっているのか"
+	line "？"
+	cont "じゃあべつのやつに"
+	cont "。"
 	done
 
 OlivineCafe_MapEvents:

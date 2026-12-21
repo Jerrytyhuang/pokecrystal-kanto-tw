@@ -20,10 +20,12 @@ Kyle:
 
 VioletKylesHousePokefanMText:
 	text "効果んでもらった"
-	line "ポケモンはよくそだつ。"
+	line "ポケモンはよくそだ"
+	cont "つ。"
 	para "でもあうバッジが"
 	line "ないと"
-	cont "いうこときかないかも。"
+	cont "いうこときかないか"
+	cont "も。"
 	done
 
 VioletKylesHouse_MapEvents:

@@ -180,24 +180,30 @@ ClairText_GoToDragonsDen:
 
 	para "負けたとはいえ、"
 	line "ポケモンリーグに"
-	cont "いどむ資格はないわ。"
+	cont "いどむ資格はないわ"
+	cont "。"
 
-	para "そう、りゅうつかいの"
-	line "試練を受けなさい。"
+	para "そう、りゅうつかい"
+	line "の"
+	cont "試練を受けなさい。"
 
 	para "このジムの裏にある"
-	line "りゅうの穴へ行くのよ。"
+	line "りゅうの穴へ行くの"
+	cont "よ。"
 
 	para "そこの真ん中に"
-	line "小さなほこらがあるわ。"
+	line "小さなほこらがある"
+	cont "わ。"
 	cont "そこへ行きなさい。"
 
-	para "気をゆるめてないって"
-	line "証明できたら、"
+	para "気をゆるめてないっ"
+	line "て"
+	cont "証明できたら、"
 	cont "あなたを認めて"
 
 	para "このジムバッジに"
-	line "ふさわしいと認める！"
+	line "ふさわしいと認める"
+	cont "！"
 	done
 
 ClairText_TooMuchToExpect:
@@ -210,12 +216,14 @@ ClairText_TooMuchToExpect:
 BlackthornGymClairText_YouKeptMeWaiting:
 	text "待たせたわね！"
 
-	para "ほら！受け取りなさい"
+	para "ほら！受け取りなさ"
+	line "い"
 	done
 
 BlackthornGymText_ReceivedTM24:
 	text "<PLAYER>は"
-	line "わざマシン24を得た！"
+	line "わざマシン24を得た"
+	cont "！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
@@ -226,7 +234,8 @@ BlackthornGymClairText_DescribeTM24:
 	line "関係ないんだから！"
 
 	para "いらないなら"
-	line "持たなくてもいいのよ"
+	line "持たなくてもいいの"
+	cont "よ"
 	done
 
 BlackthornGymClairText_BagFull:
@@ -238,16 +247,20 @@ BlackthornGymClairText_League:
 	text "どうしたの？"
 
 	para "ポケモンリーグに"
-	line "ちょうせんするんでしょ？"
+	line "ちょうせんするんで"
+	cont "しょ？"
 
 	para "場所を知らない"
-	line "わけじゃないわよね？"
+	line "わけじゃないわよね"
+	cont "？"
 
 	para "ここからまず"
-	line "ワカバタウンへもどって"
+	line "ワカバタウンへもど"
+	cont "って"
 
-	para "東へなみのりしなさい"
-	line "険しい道よ。"
+	para "東へなみのりしなさ"
+	line "い"
+	cont "険しい道よ。"
 
 	para "ポケモンリーグで"
 	line "負けないでよね！"
@@ -274,7 +287,8 @@ CooltrainermPaulBeatenText:
 
 CooltrainermPaulAfterBattleText:
 	text "ワタル様がまた"
-	line "あなたに会いたいって"
+	line "あなたに会いたいっ"
+	cont "て"
 	cont "ありえないわ！"
 	done
 
@@ -288,10 +302,13 @@ CooltrainermMikeBeatenText:
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "自分に足りないものが"
-	line "分かった気がするわ。"
+	text "自分に足りないもの"
+	line "が"
+	cont "分かった気がするわ"
+	cont "。"
 
-	para "教えてくれて感謝ね！"
+	para "教えてくれて感謝ね"
+	line "！"
 	done
 
 CooltrainerfLolaSeenText:
@@ -302,7 +319,8 @@ CooltrainerfLolaSeenText:
 	line "満ちあふれている。"
 
 	para "本気でいどまないと"
-	line "勝つことはできぬぞ。"
+	line "勝つことはできぬぞ"
+	cont "。"
 	done
 
 CooltrainerfLolaBeatenText:
@@ -311,7 +329,8 @@ CooltrainerfLolaBeatenText:
 
 CooltrainerfLolaAfterBattleText:
 	text "ドラゴンポケモンは"
-	line "ドラゴン技がにがてだ。"
+	line "ドラゴン技がにがて"
+	cont "だ。"
 	done
 
 BlackthornGymGuideText:
@@ -323,10 +342,12 @@ BlackthornGymGuideText:
 
 	para "イブキが使うのは"
 	line "神秘的で神聖な"
-	cont "ドラゴンポケモンだ。"
+	cont "ドラゴンポケモンだ"
+	cont "。"
 
-	para "ダメージをあたえるのも"
-	line "一苦労だぞ。"
+	para "ダメージをあたえる"
+	line "のも"
+	cont "一苦労だぞ。"
 
 	para "でも知ってるか？"
 	line "氷タイプの技が"
@@ -337,8 +358,9 @@ BlackthornGymGuideWinText:
 	text "イブキに勝つとは"
 	line "さすがだな！"
 
-	para "あとはポケモンリーグ"
-	line "にいどむだけだ。"
+	para "あとはポケモンリー"
+	line "グ"
+	cont "にいどむだけだ。"
 
 	para "チャンピオンまで"
 	line "あと一歩だぞ！"

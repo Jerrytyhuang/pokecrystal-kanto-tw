@@ -29,7 +29,8 @@ DayOfWeekSiblingsHousePokedexText1:
 DayOfWeekSiblingsHousePokedexText2:
 	text "弟・妹たちへ"
 	para "わたしたちは"
-	line "トレーナーの役に立つ"
+	line "トレーナーの役に立"
+	cont "つ"
 	cont "のがほこりです。"
 	para "話しかけられたら"
 	line "便利な道具を"

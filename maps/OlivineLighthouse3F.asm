@@ -46,28 +46,33 @@ OlivineLighthouse3FEther:
 	itemball ETHER
 
 BirdKeeperTheoSeenText:
-	text "なにをしにきたんだ？"
-	line "ひやかしなら"
+	text "なにをしにきたんだ"
+	line "？"
+	cont "ひやかしなら"
 	cont "さっさとかえれ！"
 	done
 
 BirdKeeperTheoBeatenText:
 	text "本当に"
-	line "心配してるんだな……"
+	line "心配してるんだな…"
+	cont "…"
 	done
 
 BirdKeeperTheoAfterBattleText:
 	text "どうやってうえに"
 	line "いくんだろう？"
 
-	para "びょうきのポケモンを"
-	line "みまいしたいのに"
-	cont "のぼれないんだよ……"
+	para "びょうきのポケモン"
+	line "を"
+	cont "みまいしたいのに"
+	cont "のぼれないんだよ…"
+	cont "…"
 	done
 
 SailorTerrellSeenText:
-	text "ふなのりはやさしくて"
-	line "強いんだ。"
+	text "ふなのりはやさしく"
+	line "て"
+	cont "強いんだ。"
 	cont "きみはどうだい？"
 	done
 
@@ -77,17 +82,21 @@ SailorTerrellBeatenText:
 	done
 
 SailorTerrellAfterBattleText:
-	text "アサギにもどるたびに"
-	line "ジムをのぞくんだが、"
+	text "アサギにもどるたび"
+	line "に"
+	cont "ジムをのぞくんだが"
+	cont "、"
 
 	para "いつのまにか"
 	line "リーダーの使う"
-	cont "タイプがかわってたぜ。"
+	cont "タイプがかわってた"
+	cont "ぜ。"
 	done
 
 GentlemanPrestonSeenText:
-	text "世界じゅうをたびして"
-	line "きたえている。"
+	text "世界じゅうをたびし"
+	line "て"
+	cont "きたえている。"
 	cont "ひと勝負たのむ。"
 	done
 
@@ -98,8 +107,10 @@ GentlemanPrestonBeatenText:
 
 GentlemanPrestonAfterBattleText:
 	text "ミカンは昔"
-	line "イワークみたいないわ"
-	cont "タイプを使ってたんだ。"
+	line "イワークみたいない"
+	cont "わ"
+	cont "タイプを使ってたん"
+	cont "だ。"
 	done
 
 OlivineLighthouse3F_MapEvents:

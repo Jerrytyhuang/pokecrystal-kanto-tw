@@ -81,20 +81,24 @@ KogasRoom_EnterMovement:
 KogaScript_KogaBeforeText:
 	text "フォッフォッフォ！"
 
-	para "わしが四天王キョウ。"
+	para "わしが四天王キョウ"
+	line "。"
 
 	para "やみにひそむ"
 	line "しのびの者じゃ！"
 
-	para "こうみょうなにんじゅつで"
-	line "混乱させ"
-	cont "うちたおしてくれよう！"
+	para "こうみょうなにんじ"
+	line "ゅつで"
+	cont "混乱させ"
+	cont "うちたおしてくれよ"
+	cont "う！"
 
 	para "混乱、ねむり、"
 	line "もうどく……"
 
-	para "わしのおそろしい技を"
-	line "受けて見るがよい！"
+	para "わしのおそろしい技"
+	line "を"
+	cont "受けて見るがよい！"
 
 	para "フォッフォッフォ！"
 

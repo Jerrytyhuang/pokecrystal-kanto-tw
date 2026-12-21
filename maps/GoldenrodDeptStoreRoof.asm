@@ -94,20 +94,24 @@ PokeDollVendingMachine:
 
 GoldenrodDeptStoreRoofPokefanFText:
 	text "ふう、つかれた。"
-	para "ときどき おくじょうで"
-	line "やすんで いるの。"
+	para "ときどき"
+	line "おくじょうで"
+	cont "やすんで いるの。"
 	done
 
 GoldenrodDeptStoreRoofFisherText:
 	text "え？ 大人だって"
-	line "すきでも いいでしょ？"
+	line "すきでも"
+	cont "いいでしょ？"
 	para "ぬいぐるみ ぜんぶ"
-	line "あつめるんだ から！"
+	line "あつめるんだ"
+	cont "から！"
 	done
 
 GoldenrodDeptStoreRoofTwinText:
 	text "ときどき ここで"
-	line "とくばいをするんだよ。"
+	line "とくばいをするんだ"
+	cont "よ。"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
@@ -120,38 +124,50 @@ GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "ほしいものが あるけど"
-	line "おかねが たりない…"
+	text "ほしいものが"
+	line "あるけど"
+	cont "おかねが"
+	cont "たりない…"
 	para "きのみを うって"
-	line "おかねに しようかな…"
+	line "おかねに"
+	cont "しようかな…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
 	text "もう どれも"
-	line "やすくて びっくり！"
-	para "かいすぎて リュックが"
-	line "いっぱい だよ！"
+	line "やすくて"
+	cont "びっくり！"
+	para "かいすぎて"
+	line "リュックが"
+	cont "いっぱい だよ！"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "いつも 大事なときに"
-	line "まひや どくになる…"
+	text "いつも 大事なとき"
+	line "に"
+	cont "まひや どくになる"
+	cont "…"
 	para "なんでもなおし を"
-	line "かいきたが まだあるか"
+	line "かいきたが"
+	cont "まだあるか"
 	cont "？"
 	done
 
 Binoculars1Text:
 	text "ぼうえん今日 で"
-	line "とおくまで みえるぞ。"
-	para "いえが みえるかも…"
-	line "あの みどりの やねの"
+	line "とおくまで"
+	cont "みえるぞ。"
+	para "いえが みえるかも"
+	line "…"
+	cont "あの みどりの"
+	cont "やねの"
 	cont "いえ かな？"
 	done
 
 Binoculars2Text:
-	text "おい！ トレーナーが"
-	line "勝負 してるぞ！"
+	text "おい！ トレーナー"
+	line "が"
+	cont "勝負 してるぞ！"
 	para "はっぱカッターを"
 	line "だした ぞ！"
 	para "みてたら 勝負"
@@ -159,20 +175,25 @@ Binoculars2Text:
 	done
 
 Binoculars3Text:
-	text "つりびとがコイキングを"
-	line "いっぱい つったぞ…"
+	text "つりびとがコイキン"
+	line "グを"
+	cont "いっぱい"
+	cont "つったぞ…"
 	para "はねて いるぞ！"
-	para "しぶきが すごいな。"
-	line "！"
+	para "しぶきが"
+	line "すごいな。"
+	cont "！"
 	done
 
 PokeDollVendingMachineText:
 	text "ぬいぐるみの"
 	line "じはんき かな？"
-	para "おかねを いれて まわす"
-	line "……"
-	para "でも もう からっぽ。"
-	line "……"
+	para "おかねを いれて"
+	line "まわす"
+	cont "……"
+	para "でも もう"
+	line "からっぽ。"
+	cont "……"
 	done
 
 GoldenrodDeptStoreRoof_MapEvents:

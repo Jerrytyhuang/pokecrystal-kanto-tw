@@ -21,22 +21,28 @@ PewterMartSuperNerdScript:
 	jumptextfaceplayer PewterMartSuperNerdText
 
 PewterMartYoungsterText:
-	text "やあ！ぼくのギャラドス"
-	line "をみてくれよ！"
+	text "やあ！ぼくのギャラ"
+	line "ドス"
+	cont "をみてくれよ！"
 
-	para "コイキングからそだてた"
-	line "んだ。こんなにつよく"
-	cont "なるなんておどろきだよ"
+	para "コイキングからそだ"
+	line "てた"
+	cont "んだ。こんなにつよ"
+	cont "く"
+	cont "なるなんておどろき"
+	cont "だよ"
 	done
 
 PewterMartSuperNerdText:
 	text "昔へんなおじさんが"
-	line "コイキングをうっていた"
+	line "コイキングをうって"
+	cont "いた"
 	cont "んだよ。"
 
 	para "いかりのみずうみの"
 	line "コイキングは"
-	cont "とくべつなんだって。"
+	cont "とくべつなんだって"
+	cont "。"
 	done
 
 PewterMart_MapEvents:

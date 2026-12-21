@@ -15,7 +15,8 @@ Route31VioletGateCooltrainerFScript:
 
 Route31VioletGateOfficerText:
 	text "やあ！"
-	line "マダツボミのとうには"
+	line "マダツボミのとうに"
+	cont "は"
 	cont "もういったかい？"
 	done
 

@@ -133,7 +133,8 @@ FastShipLazySailorLeavesMovement2:
 
 CooltrainermSeanSeenText:
 	text "カントーで"
-	line "じつりょくをためす。"
+	line "じつりょくをためす"
+	cont "。"
 	done
 
 CooltrainermSeanBeatenText:
@@ -141,14 +142,18 @@ CooltrainermSeanBeatenText:
 	done
 
 CooltrainermSeanAfterBattleText:
-	text "ジョウトのトレーナー"
-	line "もカントーのジムに"
-	cont "ちょうせんできるぞ。"
+	text "ジョウトのトレーナ"
+	line "ー"
+	cont "もカントーのジムに"
+	cont "ちょうせんできるぞ"
+	cont "。"
 	done
 
 CooltrainerfCarolSeenText:
-	text "チャンピオンめざして"
-	line "しゅぎょうちゅうだ！"
+	text "チャンピオンめざし"
+	line "て"
+	cont "しゅぎょうちゅうだ"
+	cont "！"
 	done
 
 CooltrainerfCarolBeatenText:
@@ -163,8 +168,10 @@ CooltrainerfCarolAfterBattleText:
 
 PokemaniacEthanSeenText:
 	text "アオイちゃんって"
-	line "しってる？カントーの"
-	cont "にんきディージェイなのよ。"
+	line "しってる？"
+	cont "カントーの"
+	cont "にんきディージェイ"
+	cont "なのよ。"
 	done
 
 PokemaniacEthanBeatenText:
@@ -173,7 +180,8 @@ PokemaniacEthanBeatenText:
 
 PokemaniacEthanAfterBattleText:
 	text "アオイもいいけど"
-	line "やっぱりクルミよね！"
+	line "やっぱりクルミよね"
+	cont "！"
 
 	para "ジョウトのラジオも"
 	line "きいてみたいなあ！"
@@ -189,8 +197,10 @@ HikerNolandBeatenText:
 	done
 
 HikerNolandAfterBattleText:
-	text "カントーにのぼりがい"
-	line "のあるやまはあるかな"
+	text "カントーにのぼりが"
+	line "い"
+	cont "のあるやまはあるか"
+	cont "な"
 	cont "？"
 	done
 
@@ -198,7 +208,8 @@ SailorStanlySeenText:
 	text "ああ、ふなのりだ"
 	line "とも。"
 
-	para "サボってなんかない！"
+	para "サボってなんかない"
+	line "！"
 
 	para "このへやが"
 	line "相手宝"
@@ -226,7 +237,8 @@ GentlemanEdwardSeenText:
 	done
 
 GentlemanEdwardBeatenText:
-	text "……みつからない……"
+	text "……みつからない…"
+	line "…"
 	done
 
 GentlemanEdwardAfterBattleText:
@@ -241,16 +253,19 @@ BurglarCoreySeenText:
 	done
 
 BurglarCoreyBeatenText:
-	text "ついてない！まけた。"
-	line "！"
+	text "ついてない！"
+	line "まけた。"
+	cont "！"
 	done
 
 BurglarCoreyAfterBattleText:
 	text "ここでキレイな"
-	line "コインをひろったんだ"
+	line "コインをひろったん"
+	cont "だ"
 
-	para "だれかおとしたのかな"
-	line "……"
+	para "だれかおとしたのか"
+	line "な"
+	cont "……"
 	done
 
 FastShipCabins_NNW_NNE_NE_MapEvents:

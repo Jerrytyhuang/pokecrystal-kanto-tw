@@ -31,20 +31,24 @@ ElmsWifeText:
 
 ElmsSonText:
 	text "大きくなったら"
-	line "パパのお手伝いする！"
-	para "すごいポケモン博士に"
-	line "なるんだ！"
+	line "パパのお手伝いする"
+	cont "！"
+	para "すごいポケモン博士"
+	line "に"
+	cont "なるんだ！"
 	done
 
 ElmsHouseLabFoodText: ; unreferenced
-	text "食べ物が置いてある。"
-	line "研究所の備品"
+	text "食べ物が置いてある"
+	line "。"
+	cont "研究所の備品"
 	cont "みたいだ。"
 	done
 
 ElmsHousePokemonFoodText: ; unreferenced
-	text "食べ物が置いてある。"
-	line "ポケモンのエサ"
+	text "食べ物が置いてある"
+	line "。"
+	cont "ポケモンのエサ"
 	cont "みたいだ。"
 	done
 
@@ -52,8 +56,10 @@ ElmsHousePCText:
 	text "ポケモン。"
 	line "どこから来たのか？"
 	para "どこへ行くのか？"
-	para "なぜ生まれたしゅんかんを"
-	line "だれも見たことがない？"
+	para "なぜ生まれたしゅん"
+	line "かんを"
+	cont "だれも見たことがな"
+	cont "い？"
 	para "知りたい！"
 	line "人生をかけて"
 	cont "研究するのだ！"

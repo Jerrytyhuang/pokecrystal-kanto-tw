@@ -75,10 +75,13 @@ MountMortarB1FHiddenMaxRevive:
 MountMortarB1FKiyoIntroText:
 	text "おおっ！"
 
-	para "わしはカラテだいおう！"
+	para "わしはカラテだいお"
+	line "う！"
 
-	para "このくらやみのなかで"
-	line "しゅぎょうしている！"
+	para "このくらやみのなか"
+	line "で"
+	cont "しゅぎょうしている"
+	cont "！"
 
 	para "そこのおまえ！"
 	line "わしと勝負せよ！"
@@ -92,13 +95,17 @@ MountMortarB1FKiyoWinText:
 	done
 
 MountMortarB1FTyrogueRewardText:
-	text "ま、まけてしまった……"
+	text "ま、まけてしまった"
+	line "……"
 
-	para "まだまだしゅぎょうが"
-	line "たりぬということか……"
+	para "まだまだしゅぎょう"
+	line "が"
+	cont "たりぬということか"
+	cont "……"
 
 	para "だがまけはまけだ、"
-	line "いさぎよくみとめよう。"
+	line "いさぎよくみとめよ"
+	cont "う。"
 
 	para "かったあかしに"
 	line "めずらしいかくとう"
@@ -107,18 +114,23 @@ MountMortarB1FTyrogueRewardText:
 
 MountMortarB1FReceiveMonText:
 	text "<PLAYER>は"
-	line "バルキーをもらった！"
+	line "バルキーをもらった"
+	cont "！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
 	text "バルキーはかくとう"
-	line "タイプのポケモンだ。"
+	line "タイプのポケモンだ"
+	cont "。"
 
-	para "もっと強いポケモンに"
-	line "進化するぞ。"
+	para "もっと強いポケモン"
+	line "に"
+	cont "進化するぞ。"
 
-	para "これからもがんばって。"
-	line "わしもきたえなおすぞ。"
+	para "これからもがんばっ"
+	line "て。"
+	cont "わしもきたえなおす"
+	cont "ぞ。"
 
 	para "さらばじゃ！"
 	done

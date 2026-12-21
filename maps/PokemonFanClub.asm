@@ -119,30 +119,37 @@ PokemonFanClubBraggingSign:
 	jumptext PokemonFanClubBraggingSignText
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "わしはファンクラブの"
-	line "会長じゃ！"
+	text "わしはファンクラブ"
+	line "の"
+	cont "会長じゃ！"
 
 	para "150ひき以上"
-	line "育てたことがあるぞ。"
+	line "育てたことがあるぞ"
+	cont "。"
 
 	para "ポケモンには"
 	line "うるさいぞ！"
-	cont "ポケモンが大好きだ。"
+	cont "ポケモンが大好きだ"
+	cont "。"
 
-	para "わしのポケモンじまんを"
-	line "聞きに来たのか？"
+	para "わしのポケモンじま"
+	line "んを"
+	cont "聞きに来たのか？"
 	cont "そうなのか？"
 	done
 
 PokemonFanClubChairmanRapidashText:
 	text "よし！よく聞け！"
 
-	para "一番好きなギャロップ"
-	line "かわいくてかしこくて…"
+	para "一番好きなギャロッ"
+	line "プ"
+	cont "かわいくてかしこく"
+	cont "て…"
 	cont "最高にカッコいい！"
 
-	para "ねるときいだくと暖かく"
-	line "気持ちよくて…"
+	para "ねるときいだくと暖"
+	line "かく"
+	cont "気持ちよくて…"
 	cont "もうかんぺきじゃ！"
 
 	para "おお、こんな時間！"
@@ -158,8 +165,9 @@ PokemonFanClubChairmanItsARareCandyText:
 	text "ポケモンが強くなる"
 	line "不思議なアメじゃ。"
 
-	para "わしは戦って育てる派"
-	line "だからやるぞ。"
+	para "わしは戦って育てる"
+	line "派"
+	cont "だからやるぞ。"
 	done
 
 PokemonFanClubChairmanMoreTalesToTellText:
@@ -168,14 +176,16 @@ PokemonFanClubChairmanMoreTalesToTellText:
 	para "またわしの話を"
 	line "聞きに来たのか？"
 
-	para "ちがうのか？まだまだ"
-	line "話はあるのになあ…"
+	para "ちがうのか？"
+	line "まだまだ"
+	cont "話はあるのになあ…"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
 	text "残念じゃ…"
 
-	para "聞きたくなったら来い"
+	para "聞きたくなったら来"
+	line "い"
 	done
 
 PokemonFanClubReceptionistText:
@@ -184,15 +194,18 @@ PokemonFanClubReceptionistText:
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "ピッピがゆびをふるで"
-	line "指をゆらす仕草が"
+	text "ピッピがゆびをふる"
+	line "で"
+	cont "指をゆらす仕草が"
 	cont "ちょうかわいいの！"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
 	text "ピッピが好きだけど"
-	line "つかまえられないから"
-	cont "拾った人形をいだいてる"
+	line "つかまえられないか"
+	cont "ら"
+	cont "拾った人形をいだい"
+	cont "てる"
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
@@ -202,30 +215,36 @@ PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
 	para "わかったわ、これを"
 	line "返してあげてね。"
 
-	para "いつか本物のピッピと"
-	line "友達になるから"
+	para "いつか本物のピッピ"
+	line "と"
+	cont "友達になるから"
 	cont "心配しないで！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:
 	text "<PLAYER>は"
-	line "ピッピ人形を受け取る"
+	line "ピッピ人形を受け取"
+	cont "る"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "見ててね、必ず本物の"
-	line "ピッピと友達になる！"
+	text "見ててね、"
+	line "必ず本物の"
+	cont "ピッピと友達になる"
+	cont "！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "荷物がいっぱいだよ。"
+	text "荷物がいっぱいだよ"
+	line "。"
 	done
 
 PokemonFanClubTeacherText:
 	text "見て、かわいい"
 	line "ベイリーフよ！"
 
-	para "頭の葉っぱかわいい！"
+	para "頭の葉っぱかわいい"
+	line "！"
 	done
 
 PokemonFanClubClefairyDollText:
@@ -235,17 +254,21 @@ PokemonFanClubClefairyDollText:
 	done
 
 PokemonFanClubBayleefText:
-	text "ベイリーフ:リリーフ！"
+	text "ベイリーフ:リリー"
+	line "フ！"
 	done
 
 PokemonFanClubListenSignText:
-	text "人の話はれいぎ正しく"
-	line "聞きましょうね。"
+	text "人の話はれいぎ正し"
+	line "く"
+	cont "聞きましょうね。"
 	done
 
 PokemonFanClubBraggingSignText:
-	text "だれかがじまんしたら"
-	line "じまんし返せばいいの！"
+	text "だれかがじまんした"
+	line "ら"
+	cont "じまんし返せばいい"
+	cont "の！"
 	done
 
 PokemonFanClub_MapEvents:

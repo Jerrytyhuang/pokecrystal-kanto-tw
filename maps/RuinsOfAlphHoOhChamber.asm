@@ -110,20 +110,24 @@ RuinsOfAlphHoOhChamberSkyfallTopMovement:
 
 RuinsOfAlphHoOhChamberWallPatternLeftText:
 	text "かべに不思議な"
-	line "もようがうかんだ……"
+	line "もようがうかんだ…"
+	cont "…"
 	done
 
 RuinsOfAlphHoOhChamberUnownText: ; unreferenced
-	text "アンノーンのもじだ！"
+	text "アンノーンのもじだ"
+	line "！"
 	done
 
 RuinsOfAlphHoOhChamberWallPatternRightText:
 	text "かべに不思議な"
-	line "もようがうかんだ……"
+	line "もようがうかんだ…"
+	cont "…"
 	done
 
 RuinsOfAlphHoOhChamberWallHoleText:
-	text "かべに大きなあなが！"
+	text "かべに大きなあなが"
+	line "！"
 	done
 
 RuinsOfAlphHoOhChamberAncientReplicaText:

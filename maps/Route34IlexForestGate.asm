@@ -112,12 +112,14 @@ Route34IlexForestGateTeacher_ForestIsRestless:
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "バタフリー:フゥッ！"
+	text "バタフリー:フゥッ"
+	line "！"
 	done
 
 Route34IlexForestGateLassText:
-	text "守り神をまつるほこらは"
-	line "もう見たかしら？"
+	text "守り神をまつるほこ"
+	line "らは"
+	cont "もう見たかしら？"
 	para "じくうをこえて"
 	line "森を守ってるの。"
 	para "きっと草タイプの"

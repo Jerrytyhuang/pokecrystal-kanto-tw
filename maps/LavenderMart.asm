@@ -21,20 +21,25 @@ LavenderMartRockerScript:
 	jumptextfaceplayer LavenderMartRockerText
 
 LavenderMartPokefanMText:
-	text "どうくつを探検するなら"
-	line "むしよけスプレーひっす"
+	text "どうくつを探検する"
+	line "なら"
+	cont "むしよけスプレーひ"
+	cont "っす"
 
 	para "探検は好きだけど"
-	line "まだ全部のどうくつは"
+	line "まだ全部のどうくつ"
+	cont "は"
 	cont "回ってないんだ。"
 	done
 
 LavenderMartRockerText:
 	text "ジョウトのヒワダに"
 	line "ボールを手作りする"
-	cont "職人がいるらしいよ。"
+	cont "職人がいるらしいよ"
+	cont "。"
 
-	para "いくつか欲しいなあ！"
+	para "いくつか欲しいなあ"
+	line "！"
 	done
 
 LavenderMart_MapEvents:

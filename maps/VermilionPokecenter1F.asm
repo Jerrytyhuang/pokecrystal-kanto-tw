@@ -36,15 +36,20 @@ VermilionPokecenter1FBugCatcherScript:
 
 VermilionPokecenter1FFishingGuruText:
 	text "ディグダの穴の前で"
-	line "ポケモンがねてるよ。"
+	line "ポケモンがねてるよ"
+	cont "。"
 
-	para "つかまえるチャンスだが"
-	line "どうやって起こそう？"
+	para "つかまえるチャンス"
+	line "だが"
+	cont "どうやって起こそう"
+	cont "？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
-	text "前ディグダの穴の前に"
-	line "ねてるポケモンがいた"
+	text "前ディグダの穴の前"
+	line "に"
+	cont "ねてるポケモンがい"
+	cont "た"
 
 	para "もういなくなった"
 	line "みたいだね。"
@@ -58,10 +63,12 @@ VermilionPokecenter1FSailorText:
 
 VermilionPokecenter1FBugCatcherText:
 	text "おっ、見たことない"
-	line "バッジを持ってるね。"
+	line "バッジを持ってるね"
+	cont "。"
 
 	para "ああ、なるほど！"
-	line "ジョウトのバッジだね"
+	line "ジョウトのバッジだ"
+	cont "ね"
 	done
 
 VermilionPokecenter1F_MapEvents:

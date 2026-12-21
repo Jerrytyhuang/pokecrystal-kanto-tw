@@ -21,16 +21,21 @@ VermilionMartBeautyScript:
 	jumptextfaceplayer VermilionMartBeautyText
 
 VermilionMartSuperNerdText:
-	text "ロケットだんは もう"
-	line "カントーに いないの。"
+	text "ロケットだんは"
+	line "もう"
+	cont "カントーに"
+	cont "いないの。"
 
-	para "それだけで うれしい"
-	line "きぶん だわ！"
+	para "それだけで"
+	line "うれしい"
+	cont "きぶん だわ！"
 	done
 
 VermilionMartBeautyText:
-	text "ヤマブキで かいもの"
-	line "しようかな と おもって"
+	text "ヤマブキで"
+	line "かいもの"
+	cont "しようかな と"
+	cont "おもって"
 	done
 
 VermilionMart_MapEvents:

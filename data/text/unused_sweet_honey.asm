@@ -10,15 +10,19 @@
 
 UnusedSweetHoneyText: ; unreferenced
 	text "うちの ポケモンは"
-	line "あまいミツ集めが 得意"
+	line "あまいミツ集めが"
+	cont "得意"
 
-	para "少し わけてあげるよ"
+	para "少し わけてあげる"
+	line "よ"
 	done
 
 UnusedSweetHoneyBagFullText: ; unreferenced
-	text "あまいミツを あげたい"
-	line "けど リュックが"
-	cont "いっぱい みたいだね"
+	text "あまいミツを"
+	line "あげたい"
+	cont "けど リュックが"
+	cont "いっぱい"
+	cont "みたいだね"
 	done
 
 UnusedSweetHoneyGiveText: ; unreferenced
@@ -29,12 +33,14 @@ UnusedSweetHoneyGiveText: ; unreferenced
 
 UnusedGotSweetHoneyText: ; unreferenced
 	text "<PLAYER>は"
-	line "あまいミツを もらった"
+	line "あまいミツを"
+	cont "もらった"
 	done
 
 UnusedSweetHoneyAfterText1: ; unreferenced
 	text "弟は いつも"
-	line "あまいミツを 持って"
+	line "あまいミツを"
+	cont "持って"
 	cont "どこかへ 行くの"
 
 	para "いったい なにを"
@@ -45,8 +51,9 @@ UnusedSweetHoneyAfterText2: ; unreferenced
 	text "あまいミツを 木に"
 	line "ぬって みたかい？"
 
-	para "なにか おもしろいこと"
-	line "あったかい？"
+	para "なにか おもしろい"
+	line "こと"
+	cont "あったかい？"
 	done
 
 UnusedSweetHoneyAfterText3: ; unreferenced
@@ -54,7 +61,8 @@ UnusedSweetHoneyAfterText3: ; unreferenced
 	line "ぬって みたかい？"
 
 	para "1日くらい 待つと"
-	line "ポケモンが 寄ってくる"
+	line "ポケモンが"
+	cont "寄ってくる"
 	cont "みたいだよ"
 	done
 

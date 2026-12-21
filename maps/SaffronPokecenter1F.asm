@@ -40,38 +40,50 @@ SaffronPokecenter1FYoungsterScript:
 	jumptextfaceplayer SaffronPokecenter1FYoungsterText
 
 SaffronPokecenter1FTeacherText:
-	text "ジョウトのセンターは"
-	line "どんな感じなのかしら"
+	text "ジョウトのセンター"
+	line "は"
+	cont "どんな感じなのかし"
+	cont "ら"
 
 	para "……なるほど、ここ"
-	line "とあまり変わらないの"
+	line "とあまり変わらない"
+	cont "の"
 
 	para "それなら安心して"
-	line "ジョウトへ旅立てるわ"
+	line "ジョウトへ旅立てる"
+	cont "わ"
 	done
 
 SaffronPokecenter1FTeacherMobileText:
-	text "ジョウトのセンターは"
-	line "どんな感じなのかしら"
+	text "ジョウトのセンター"
+	line "は"
+	cont "どんな感じなのかし"
+	cont "ら"
 
-	para "……へえ、遠くの人と"
-	line "通信できるんだ！"
+	para "……へえ、"
+	line "遠くの人と"
+	cont "通信できるんだ！"
 
 	para "ジョウトの友達に"
-	line "マリルをたのもうかな！"
+	line "マリルをたのもうか"
+	cont "な！"
 	done
 
 SaffronPokecenter1FFisherText:
-	text "さっきイワヤマを通っ"
-	line "たら発電所の方で"
-	cont "何かさわぎがあったよ。"
+	text "さっきイワヤマを通"
+	line "っ"
+	cont "たら発電所の方で"
+	cont "何かさわぎがあった"
+	cont "よ。"
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "どうくつはくずれやすいのさ"
+	text "どうくつはくずれや"
+	line "すいのさ"
 
 	para "ここ数年でハナダの"
-	line "どうくつみたいに消えた"
+	line "どうくつみたいに消"
+	cont "えた"
 	cont "場所もあるからな。"
 
 	para "プロの登山家には"
@@ -79,8 +91,9 @@ SaffronPokecenter1FFisherReturnedMachinePartText:
 	done
 
 SaffronPokecenter1FYoungsterText:
-	text "シルフ本社とリニア駅"
-	line "はヤマブキの"
+	text "シルフ本社とリニア"
+	line "駅"
+	cont "はヤマブキの"
 	cont "見どころだぞ。"
 	done
 

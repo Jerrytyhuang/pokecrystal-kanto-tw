@@ -16,16 +16,19 @@ CeladonMansionRoofFisherText:
 	text "たかいところが"
 	line "だいすきさ！"
 
-	para "おれよりたかいところ"
-	line "がすきなのは"
+	para "おれよりたかいとこ"
+	line "ろ"
+	cont "がすきなのは"
 	cont "けむりくらいだぜ！"
 	done
 
 CeladonMansionRoofGraffitiText:
-	text "カベにラクガキだ……"
+	text "カベにラクガキだ…"
+	line "…"
 
 	para "<PLAYER>は"
-	line "ヒゲをかきくわえた！"
+	line "ヒゲをかきくわえた"
+	cont "！"
 	done
 
 CeladonMansionRoof_MapEvents:

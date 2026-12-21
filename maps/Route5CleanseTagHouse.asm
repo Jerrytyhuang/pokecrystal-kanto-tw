@@ -37,20 +37,25 @@ Route5CleanseTagHouseGrannyText1:
 	line "きみに とりついて"
 	cont "おるぞ。"
 
-	para "これで おはらいしろ！"
+	para "これで おはらいし"
+	line "ろ！"
 	done
 
 Route5CleanseTagHouseGrannyText2:
-	text "あぶない ところだった"
-	line "でも もう"
-	cont "まもられて いるぞ。"
+	text "あぶない"
+	line "ところだった"
+	cont "でも もう"
+	cont "まもられて"
+	cont "いるぞ。"
 	done
 
 Route5CleanseTagHouseTeacherText:
 	text "おばあちゃんは"
-	line "あくりょう ばらいが"
+	line "あくりょう"
+	cont "ばらいが"
 
-	para "びっくりさせてごめん。"
+	para "びっくりさせてごめ"
+	line "ん。"
 	done
 
 Route5CleanseTagHouse_MapEvents:

@@ -162,45 +162,57 @@ SproutTower3FRivalLeavesElderMovement:
 	step_end
 
 SproutTowerElderLecturesRivalText:
-	text "ちょうろう「トレーナー"
-	line "としての うでは"
+	text "ちょうろう「トレー"
+	line "ナー"
+	cont "としての うでは"
 	cont "たしか だな。"
 	para "約束 どおり"
 	line "ひでんマシンを"
 	cont "やろう。"
-	para "しかし ひとこという:"
-	line "ポケモンを もっと"
+	para "しかし ひとことい"
+	line "う:"
+	cont "ポケモンを もっと"
 	cont "大切に せい。"
 	para "たたかいかたが"
 	line "きびし すぎる。"
-	para "ポケモンは 道具では"
-	line "ない のだ…"
+	para "ポケモンは"
+	line "道具では"
+	cont "ない のだ…"
 	done
 
 SproutTowerRivalOnlyCareAboutStrongText:
 	text "……"
 	line "…ふん！"
-	para "ちょうろうと なのって"
-	line "このていど かよ。"
+	para "ちょうろうと"
+	line "なのって"
+	cont "このていど かよ。"
 	para "あたりまえ だ。"
-	para "ポケモンを やさしく"
-	line "しろなんて バカな"
-	cont "ヤツには まけないぞ。"
-	para "かてる 強いポケモン"
-	line "だけ あればいい。"
-	para "弱い ポケモンなんか"
-	line "しらない ね。"
+	para "ポケモンを"
+	line "やさしく"
+	cont "しろなんて バカな"
+	cont "ヤツには"
+	cont "まけないぞ。"
+	para "かてる 強いポケモ"
+	line "ン"
+	cont "だけ あればいい。"
+	para "弱い ポケモンなん"
+	line "か"
+	cont "しらない ね。"
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
 	text "シルバーは"
-	line "あなぬけのヒモを使う"
+	line "あなぬけのヒモを使"
+	cont "う"
 	done
 
 SageLiSeenText:
-	text "よく ここまで きた！"
-	para "マダツボミのとう は"
-	line "しゅぎょうの 場所。"
+	text "よく ここまで"
+	line "きた！"
+	para "マダツボミのとう"
+	line "は"
+	cont "しゅぎょうの"
+	cont "場所。"
 	para "人と ポケモンが"
 	line "きずなを ためし、"
 	cont "あかるい みらいを"
@@ -212,52 +224,64 @@ SageLiSeenText:
 	done
 
 SageLiBeatenText:
-	text "おお、みごと じゃ！"
+	text "おお、みごと"
+	line "じゃ！"
 	done
 
 SageLiTakeThisFlashText:
 	text "きみたち なら"
-	line "この わざを むりなく"
+	line "この わざを"
+	cont "むりなく"
 	cont "つ変える だろう。"
 	para "フラッシュの"
 	line "ひでんマシンじゃ。"
 	done
 
 SageLiFlashExplanationText:
-	text "フラッシュはくらやみを"
-	line "あかるく てらす。"
-	para "ただし いどうちゅうに"
-	line "使う なら"
+	text "フラッシュはくらや"
+	line "みを"
+	cont "あかるく てらす。"
+	para "ただし いどうちゅ"
+	line "うに"
+	cont "使う なら"
 	cont "キキョウジムの"
 	cont "バッジが いるぞ。"
 	done
 
 SageLiAfterBattleText:
 	text "たびを つづけて"
-	line "せいちょう するのじゃ"
+	line "せいちょう"
+	cont "するのじゃ"
 	done
 
 SageJinSeenText:
-	text "ポケモンと いっしょに"
-	line "さとりを ひらくぞ！"
+	text "ポケモンと"
+	line "いっしょに"
+	cont "さとりを"
+	cont "ひらくぞ！"
 	done
 
 SageJinBeatenText:
-	text "まだまだ しゅぎょうが"
-	line "たりない…"
+	text "まだまだ"
+	line "しゅぎょうが"
+	cont "たりない…"
 	done
 
 SageJinAfterBattleText:
-	text "ポケモンがつよくなると"
-	line "トレーナーもつよくなる"
+	text "ポケモンがつよくな"
+	line "ると"
+	cont "トレーナーもつよく"
+	cont "なる"
 	para "いや、まて。"
 	line "トレーナーが強いと"
-	cont "ポケモンも つよくなる"
+	cont "ポケモンも"
+	cont "つよくなる"
 	done
 
 SageTroySeenText:
-	text "ポケモンを しんじる"
-	line "心を みせてみよ。"
+	text "ポケモンを"
+	line "しんじる"
+	cont "心を みせてみよ。"
 	done
 
 SageTroyBeatenText:
@@ -271,8 +295,9 @@ SageTroyAfterBattleText:
 	done
 
 SageNealSeenText:
-	text "ちょうろうの マシンは"
-	line "まっくらな やみも"
+	text "ちょうろうの"
+	line "マシンは"
+	cont "まっくらな やみも"
 	cont "てらせる ぞ。"
 	done
 
@@ -288,17 +313,21 @@ SageNealAfterBattleText:
 
 SproutTower3FPaintingText:
 	text "いさましい"
-	line "マダツボミの えだ。"
+	line "マダツボミの"
+	cont "えだ。"
 	done
 
 SproutTower3FStatueText:
 	text "ポケモンの ぞう…"
-	para "おごそかな かんじだ。"
+	para "おごそかな"
+	line "かんじだ。"
 	done
 
 SproutTowerAlreadyHaveHMText:
-	text "もう もってるのか？"
-	line "べつの ひとへ やろう。"
+	text "もう もってるのか"
+	line "？"
+	cont "べつの ひとへ"
+	cont "やろう。"
 	done
 
 SproutTower3F_MapEvents:

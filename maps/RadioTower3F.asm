@@ -155,36 +155,47 @@ RadioTower3FPokemonMusicSign:
 	jumptext RadioTower3FPokemonMusicSignText
 
 RadioTower3FSuperNerdText:
-	text "み使ってるポケモンの"
-	line "なきごえをぜんぶ"
+	text "み使ってるポケモン"
+	line "の"
+	cont "なきごえをぜんぶ"
 	cont "200種類ろくおん"
 	done
 
 RadioTower3FGymGuideText_Rockets:
 	text "トレーナーにとって"
-	line "ポケモンはあいぼうだ。"
-	para "あやつろうとするなんて"
-	line "ロケットだんはひどい！"
+	line "ポケモンはあいぼう"
+	cont "だ。"
+	para "あやつろうとするな"
+	line "んて"
+	cont "ロケットだんはひど"
+	cont "い！"
 	cont "。"
 	done
 
 RadioTower3FGymGuideText:
 	text "24時間ねむらずに"
-	line "ほうそうしているんだ。"
+	line "ほうそうしているん"
+	cont "だ。"
 	para "ぼくもそれくらい"
 	line "がんばらないとな！"
 	done
 
 RadioTower3FCooltrainerFPleaseSaveDirectorText:
-	text "ロケットだんのボスが"
-	line "なかにとじこもってる。"
-	para "きょくちょうがあけかた"
-	line "をしってる。5階だ。"
-	para "たすけてあげてくれ！"
+	text "ロケットだんのボス"
+	line "が"
+	cont "なかにとじこもって"
+	cont "る。"
+	para "きょくちょうがあけ"
+	line "かた"
+	cont "をしってる。"
+	cont "5階だ。"
+	para "たすけてあげてくれ"
+	line "！"
 	done
 
 RadioTower3FCooltrainerFIsDirectorSafeText:
-	text "きょくちょうはぶじか？"
+	text "きょくちょうはぶじ"
+	line "か？"
 	done
 
 RadioTower3FCooltrainerFYoureMyHeroText:
@@ -194,19 +205,26 @@ RadioTower3FCooltrainerFYoureMyHeroText:
 	done
 
 RadioTower3FCooltrainerFItsSunnyDayText:
-	text "にほんばれだ。しばらく"
-	line "ほのおタイプのわざの"
-	cont "いりょくがあがるんだ。"
+	text "にほんばれだ。"
+	line "しばらく"
+	cont "ほのおタイプのわざ"
+	cont "の"
+	cont "いりょくがあがるん"
+	cont "だ。"
 	done
 
 RadioTower3FCooltrainerFYouWereMarvelousText:
-	text "さっきはかっこよかった"
+	text "さっきはかっこよか"
+	line "った"
 	done
 
 GruntM7SeenText:
-	text "ロケットだんにさからう"
-	line "やつはぜんぶつぶせって"
-	cont "めいれいされてんだ！"
+	text "ロケットだんにさか"
+	line "らう"
+	cont "やつはぜんぶつぶせ"
+	cont "って"
+	cont "めいれいされてんだ"
+	cont "！"
 	done
 
 GruntM7BeatenText:
@@ -215,27 +233,33 @@ GruntM7BeatenText:
 
 GruntM7AfterBattleText:
 	text "失敗した……きゅう"
-	line "りょうをへらされる……"
+	line "りょうをへらされる"
+	cont "……"
 	done
 
 GruntM8SeenText:
 	text "ポケモンでわるさを"
-	line "するのはさいこうだな。"
+	line "するのはさいこうだ"
+	cont "な。"
 	done
 
 GruntM8BeatenText:
-	text "じょうだんじゃないぞ！"
+	text "じょうだんじゃない"
+	line "ぞ！"
 	done
 
 GruntM8AfterBattleText:
 	text "負けるのはいやだ！"
 	line "くそっ！つかえない"
-	cont "ポケモンだいきらいだ！"
+	cont "ポケモンだいきらい"
+	cont "だ！"
 	done
 
 GruntM9SeenText:
-	text "シャッターが相手る？"
-	line "まさかおまえのしわざ"
+	text "シャッターが相手る"
+	line "？"
+	cont "まさかおまえのしわ"
+	cont "ざ"
 	cont "なのか？"
 	done
 
@@ -245,34 +269,40 @@ GruntM9BeatenText:
 
 GruntM9AfterBattleText:
 	text "なにぃ？ちかの仲間"
-	line "までたおしたってのか？"
+	line "までたおしたっての"
+	cont "か？"
 	cont "うそだろ？"
 	done
 
 ScientistMarcSeenText:
 	text "しらない子供が"
-	line "うろうろするな。だれだ"
+	line "うろうろするな。"
+	cont "だれだ"
 	cont "？"
 	done
 
 ScientistMarcBeatenText:
-	text "ちっ！あまくみたぜ！"
+	text "ちっ！あまくみたぜ"
+	line "！"
 	done
 
 ScientistMarcAfterBattleText:
 	text "プハハッ……"
-	para "ここからならいくらでも"
-	line "強いでんぱを"
+	para "ここからならいくら"
+	line "でも"
+	cont "強いでんぱを"
 	cont "だせるんだぜ！"
 	done
 
 RadioTower3FCardKeySlotText:
-	text "カードキーのさしぐちだ"
+	text "カードキーのさしぐ"
+	line "ちだ"
 	done
 
 InsertedTheCardKeyText:
-	text "<PLAYER>はカードキーを"
-	line "さしこんだ！"
+	text "<PLAYER>はカードキ"
+	line "ーを"
+	cont "さしこんだ！"
 	done
 
 RadioTower3FPersonnelSignText:
@@ -280,8 +310,10 @@ RadioTower3FPersonnelSignText:
 	done
 
 RadioTower3FPokemonMusicSignText:
-	text "ポケモンミュージック"
-	para "パーソナリティ セージ"
+	text "ポケモンミュージッ"
+	line "ク"
+	para "パーソナリティ"
+	line "セージ"
 	done
 
 RadioTower3F_MapEvents:

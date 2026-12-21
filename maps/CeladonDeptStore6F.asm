@@ -127,7 +127,8 @@ CeladonVendingNoSpaceText:
 
 CeladonDeptStore6FSuperNerdText:
 	text "ルーレット付きの"
-	line "自動はんばい機か……"
+	line "自動はんばい機か…"
+	cont "…"
 
 	para "最近はめったに"
 	line "見ないわね。"

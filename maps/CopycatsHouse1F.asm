@@ -36,17 +36,20 @@ CopycatsHouse1FBlisseyScript:
 	end
 
 CopycatsHouse1FPokefanMText:
-	text "むすめは人のマネをする"
-	line "のが大好きなのよ。"
+	text "むすめは人のマネを"
+	line "する"
+	cont "のが大好きなのよ。"
 
 	para "あまりに上手だから"
 	line "ご近所さんからは"
-	cont "モノマネむすめとよばれる"
+	cont "モノマネむすめとよ"
+	cont "ばれる"
 	done
 
 CopycatsHouse1FPokefanFText:
 	text "あの子ったら"
-	line "マイペースすぎて……"
+	line "マイペースすぎて…"
+	cont "…"
 
 	para "友達がほとんど"
 	line "いないのよね。"
@@ -54,16 +57,19 @@ CopycatsHouse1FPokefanFText:
 
 CopycatsHouse1FPokefanFText_ReturnedMachinePart:
 	text "3年前に男の子から"
-	line "もらったピッピ人形を"
+	line "もらったピッピ人形"
+	cont "を"
 	cont "なくしちゃったの。"
 
 	para "それからは"
 	line "モノマネのうでが"
-	cont "ますます上がったわ…"
+	cont "ますます上がったわ"
+	cont "…"
 	done
 
 CopycatsHouse1FBlisseyText:
-	text "ハピナス:ハピナー！"
+	text "ハピナス:ハピナー"
+	line "！"
 	done
 
 CopycatsHouse1F_MapEvents:

@@ -10,7 +10,8 @@ Route7LockedDoor:
 	jumptext Route7LockedDoorText
 
 Route7UndergroundPathSignText:
-	text "チラシになにかいてある"
+	text "チラシになにかいて"
+	line "ある"
 
 	para "…マナーの悪い"
 	line "トレーナーが"

@@ -25,19 +25,24 @@ MrFujiText:
 	text "フジ「よくきたな。"
 
 	para "うむ……きみは"
-	line "ポケモンにやさしいな。"
+	line "ポケモンにやさしい"
+	cont "な。"
 
-	para "ポケモンをあいするひと"
-	line "がここへきて"
-	cont "はかまいりをするんだ。"
+	para "ポケモンをあいする"
+	line "ひと"
+	cont "がここへきて"
+	cont "はかまいりをするん"
+	cont "だ。"
 
 	para "たましいに"
-	line "いのりをささげてくれ。"
+	line "いのりをささげてく"
+	cont "れ。"
 	done
 
 SoulHouseTeacherText:
 	text "ここにはほかにも"
-	line "ポケモンのぼちがある。"
+	line "ポケモンのぼちがあ"
+	cont "る。"
 
 	para "フジろうじんしか"
 	line "はいれないへやも"
@@ -45,12 +50,14 @@ SoulHouseTeacherText:
 
 SoulHouseLassText:
 	text "たくさんあるんだ。"
-	line "お母さんといっしょに"
+	line "お母さんといっしょ"
+	cont "に"
 	done
 
 SoulHouseGrannyText:
-	text "おはかまいりにきたの…"
-	line "いっしょにくらした"
+	text "おはかまいりにきた"
+	line "の…"
+	cont "いっしょにくらした"
 
 	para "ポケモンたち……"
 	line "まごのように大事に"

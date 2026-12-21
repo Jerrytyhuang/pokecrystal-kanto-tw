@@ -86,20 +86,25 @@ DaisyHelloText:
 
 	para "ジムリーダーなの。"
 
-	para "でもよくでかけるから"
-	line "トレーナーのみんなが"
+	para "でもよくでかけるか"
+	line "ら"
+	cont "トレーナーのみんな"
+	cont "が"
 	para "こまってるみたい。"
 	done
 
 DaisyOfferGroomingText:
 	text "ナナミ「ちょうど"
-	line "いいところにきたわ！"
-	para "いまお茶をいれるの。"
+	line "いいところにきたわ"
+	cont "！"
+	para "いまお茶をいれるの"
+	line "。"
 
 	para "いっしょにどう？"
 
 	para "あら、ポケモンが"
-	line "すこしよごれてるわ。"
+	line "すこしよごれてるわ"
+	cont "。"
 
 	para "1ぴきブラッシング"
 	line "してあげようか？"
@@ -112,7 +117,8 @@ DaisyWhichMonText:
 
 DaisyAlrightText:
 	text "ナナミ「よし、"
-	line "すぐにきれいにするわ"
+	line "すぐにきれいにする"
+	cont "わ"
 	done
 
 GroomedMonLooksContentText:
@@ -126,7 +132,8 @@ DaisyAllDoneText:
 	line "できあがり！"
 
 	para "みてみて、"
-	line "きれいになったでしょ"
+	line "きれいになったでし"
+	cont "ょ"
 
 	para "とってもかわいい"
 	line "ポケモンね。"
@@ -148,7 +155,8 @@ DaisyRefusedText:
 
 DaisyCantGroomEggText:
 	text "ナナミ「ごめんね、"
-	line "タマゴはできないの。"
+	line "タマゴはできないの"
+	cont "。"
 	done
 
 BluesHouse_MapEvents:

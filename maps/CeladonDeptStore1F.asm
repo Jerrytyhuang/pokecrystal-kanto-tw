@@ -25,10 +25,12 @@ CeladonDeptStore1FElevatorButton:
 
 CeladonDeptStore1FReceptionistText:
 	text "いらっしゃいませ！"
-	line "タマムシデパートです"
+	line "タマムシデパートで"
+	cont "す"
 
 	para "フロアガイドは"
-	line "カベにはってあります"
+	line "カベにはってありま"
+	cont "す"
 	done
 
 CeladonDeptStore1FGentlemanText:
@@ -37,7 +39,8 @@ CeladonDeptStore1FGentlemanText:
 	cont "おなじチェーンよ。"
 
 	para "おなじじきに"
-	line "りニューアルしたの。"
+	line "りニューアルしたの"
+	cont "。"
 	done
 
 CeladonDeptStore1FTeacherText:

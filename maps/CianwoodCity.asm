@@ -194,17 +194,20 @@ ChucksWifeEasierToFlyText:
 
 	para "たいへんだったね。"
 
-	para "ポケモンがそらをとぶ"
-	line "をおぼえていれば"
+	para "ポケモンがそらをと"
+	line "ぶ"
+	cont "をおぼえていれば"
 
 	para "いどうもぐっと"
-	line "らくになるんだけどね。"
+	line "らくになるんだけど"
+	cont "ね。"
 	done
 
 ChucksWifeBeatChuckText:
 	text "でもこのまちの"
 	line "ジムバッジがないと"
-	cont "つかいこなせないの。"
+	cont "つかいこなせないの"
+	cont "。"
 
 	para "ここのリーダーに"
 	line "かったらまた"
@@ -218,25 +221,30 @@ ChucksWifeGiveHMText:
 	text "それはタンバジムの"
 	line "バッジね！"
 
-	para "じゃあひでんマシンを"
-	line "あげるわね。"
+	para "じゃあひでんマシン"
+	line "を"
+	cont "あげるわね。"
 	done
 
 ChucksWifeFlySpeechText:
 	text "ポケモンに"
-	line "「そらをとぶ」をおぼえ"
+	line "「そらをとぶ」"
+	cont "をおぼえ"
 
-	para "いちどいったまちなら"
-	line "いっしゅんでとんで"
+	para "いちどいったまちな"
+	line "ら"
+	cont "いっしゅんでとんで"
 	cont "いけるわよ。"
 	done
 
 ChucksWifeChubbyText:
 	text "だんながまけたなら"
-	line "もっとしゅぎょうだね。"
+	line "もっとしゅぎょうだ"
+	cont "ね。"
 
 	para "ちょうど最近"
-	line "ふとりぎみだったし。"
+	line "ふとりぎみだったし"
+	cont "。"
 	done
 
 CianwoodCityYoungsterText:
@@ -250,7 +258,8 @@ CianwoodCityPokefanMText:
 	line "くだけるらしいぞ。"
 
 	para "なかになにか"
-	line "かくれているかもな。"
+	line "かくれているかもな"
+	cont "。"
 
 	para "ポケモンに"
 	line "「いわくだき」で"
@@ -260,30 +269,36 @@ CianwoodCityPokefanMText:
 CianwoodCityLassText:
 	text "リーダーのシジマは"
 	line "かくとうポケモンと"
-	cont "いつもきたえているんだ。"
+	cont "いつもきたえている"
+	cont "んだ。"
 	done
 
 CianwoodCityUnusedText:
-	text "ここアサギのあいだには"
-	line "いくつか島がある。"
+	text "ここアサギのあいだ"
+	line "には"
+	cont "いくつか島がある。"
 
 	para "そこには伝説の"
-	line "海の神さまがいるとさ"
+	line "海の神さまがいると"
+	cont "さ"
 	done
 
 EusineSuicuneText:
 	text "ミナキ:よお、"
 	line "<PLAYER>。"
 
-	para "いまのスイクンだろ？"
+	para "いまのスイクンだろ"
+	line "？"
 
-	para "いっしゅんだったけど"
-	line "なみのうえを走る"
+	para "いっしゅんだったけ"
+	line "ど"
+	cont "なみのうえを走る"
 
 	para "スイクンのすがたが"
 	line "みえたんだ。"
 
-	para "うつくしくけだかい。"
+	para "うつくしくけだかい"
+	line "。"
 
 	para "まちや道路を"
 	line "かけぬけるはやさは"
@@ -293,13 +308,15 @@ EusineSuicuneText:
 	para "すばらしい……"
 
 	para "もっとちかくで"
-	line "みてみたいものだ……"
+	line "みてみたいものだ…"
+	cont "…"
 
 	para "きめたぞ。"
 
 	para "きみと勝負して"
 	line "スイクンに"
-	cont "みとめさせてみせる！"
+	cont "みとめさせてみせる"
+	cont "！"
 
 	para "さあ、<PLAYER>。"
 	line "いまここで勝負だ！"
@@ -315,7 +332,8 @@ EusineAfterText:
 	line "<PLAYER>！"
 
 	para "ポケモンたちが"
-	line "きみにひかれるわけだ。"
+	line "きみにひかれるわけ"
+	cont "だ。"
 
 	para "いまわかったよ。"
 
@@ -331,8 +349,9 @@ EusineAfterText:
 CianwoodCitySignText:
 	text "タンバシティ"
 
-	para "あらいなみにかこまれた"
-	line "みなとまち"
+	para "あらいなみにかこま"
+	line "れた"
+	cont "みなとまち"
 	done
 
 CianwoodGymSignText:
@@ -366,8 +385,10 @@ CianwoodPokeSeerSignText:
 	done
 
 CianwoodAlreadyHaveHMText:
-	text "お、もうもってるか。"
-	line "なら他のひとにやるよ。"
+	text "お、もうもってるか"
+	line "。"
+	cont "なら他のひとにやる"
+	cont "よ。"
 	done
 
 CianwoodCity_MapEvents:

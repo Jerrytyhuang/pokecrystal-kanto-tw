@@ -132,8 +132,9 @@ Route41HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 SwimmermCharlieSeenText:
-	text "ここは あたたかくて"
-	line "いい きぶん だわ。"
+	text "ここは あたたかく"
+	line "て"
+	cont "いい きぶん だわ。"
 	cont "。"
 
 	para "いいよ、相手に"
@@ -146,14 +147,18 @@ SwimmermCharlieBeatenText:
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "うみに うかんでると"
-	line "リラックスするでしょ？"
+	text "うみに うかんでる"
+	line "と"
+	cont "リラックスするでし"
+	cont "ょ？"
 	done
 
 SwimmermGeorgeSeenText:
 	text "つかれ ちゃった。"
-	line "かったら ポケモンに"
-	cont "のせて もらおうかな。"
+	line "かったら"
+	cont "ポケモンに"
+	cont "のせて もらおうか"
+	cont "な。"
 	done
 
 SwimmermGeorgeBeatenText:
@@ -161,18 +166,21 @@ SwimmermGeorgeBeatenText:
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "タンバは まだとおいな"
-	line "。"
+	text "タンバは"
+	line "まだとおいな"
+	cont "。"
 
-	para "アサギへ もどるのも"
-	line "たいへん だ。"
+	para "アサギへ"
+	line "もどるのも"
+	cont "たいへん だ。"
 
 	para "どうしよう かな？"
 	done
 
 SwimmermBerkeSeenText:
-	text "うずまきに かこまれた"
-	line "しまが みえるか？"
+	text "うずまきに"
+	line "かこまれた"
+	cont "しまが みえるか？"
 
 	para "きっと なにか"
 	line "秘密が あるぞ！"
@@ -187,16 +195,21 @@ SwimmermBerkeAfterBattleText:
 	text "あらしの よる…"
 	line "のこと だ…"
 
-	para "おおきな ポケモンが"
-	line "しまから とびだした。"
+	para "おおきな"
+	line "ポケモンが"
+	cont "しまから"
+	cont "とびだした。"
 	cont "。"
 
-	para "ぎんいろの つばさから"
-	line "はねが おちていたぞ。"
+	para "ぎんいろの"
+	line "つばさから"
+	cont "はねが おちていた"
+	cont "ぞ。"
 	done
 
 SwimmermKirkSeenText:
-	text "ここは なみが たかい。"
+	text "ここは なみが"
+	line "たかい。"
 
 	para "泳ぐと すぐ"
 	line "つかれる ぞ。"
@@ -227,12 +240,14 @@ SwimmermMathewAfterBattleText:
 	text "うずまきじまの"
 	line "秘密 だけど…"
 
-	para "なかは まっくら ぞ！"
+	para "なかは まっくら"
+	line "ぞ！"
 	done
 
 SwimmerfKayleeSeenText:
 	text "うずまきじまへ"
-	line "むかって いるんだ。"
+	line "むかって"
+	cont "いるんだ。"
 
 	para "友達と 探検"
 	line "するんだよ。"
@@ -244,8 +259,10 @@ SwimmerfKayleeBeatenText:
 	done
 
 SwimmerfKayleeAfterBattleText:
-	text "うずまきじまの おくに"
-	line "おおきな ポケモンが"
+	text "うずまきじまの"
+	line "おくに"
+	cont "おおきな"
+	cont "ポケモンが"
 	cont "いる らしいよ。"
 
 	para "どんな ポケモンか"
@@ -253,8 +270,10 @@ SwimmerfKayleeAfterBattleText:
 	done
 
 SwimmerfSusieSeenText:
-	text "ポケモンに のるすがた"
-	line "とっても エレガント"
+	text "ポケモンに"
+	line "のるすがた"
+	cont "とっても"
+	cont "エレガント"
 	cont "ね。"
 	done
 
@@ -266,7 +285,8 @@ SwimmerfSusieBeatenText:
 SwimmerfSusieAfterBattleText:
 	text "昔 ラプラスに"
 	line "のった 男の子の"
-	cont "うたが あったよね。"
+	cont "うたが あったよね"
+	cont "。"
 	done
 
 SwimmerfDeniseSeenText:
@@ -285,7 +305,8 @@ SwimmerfDeniseAfterBattleText:
 	para "でも ぬらないぞ。"
 	line "。"
 
-	para "うみを よごさないぞ。"
+	para "うみを よごさない"
+	line "ぞ。"
 	done
 
 SwimmerfKaraSeenText:
@@ -304,12 +325,15 @@ SwimmerfKaraBeatenText:
 
 SwimmerfKaraAfterBattleText:
 	text "しまの おくから"
-	line "なきごえが きこえたぞ"
+	line "なきごえが"
+	cont "きこえたぞ"
 	done
 
 SwimmerfWendySeenText:
-	text "よるになるとヒトデマン"
-	line "が かいめんちかくに"
+	text "よるになるとヒトデ"
+	line "マン"
+	cont "が かいめんちかく"
+	cont "に"
 	cont "あつまる んだ。"
 	done
 
@@ -318,8 +342,9 @@ SwimmerfWendyBeatenText:
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "ヒトデマンの むれが"
-	line "ひかる ようすは、"
+	text "ヒトデマンの"
+	line "むれが"
+	cont "ひかる ようすは、"
 
 	para "こわい くらい"
 	line "きれい なのよ。"

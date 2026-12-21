@@ -134,7 +134,8 @@ RuinsOfAlphOmanyteChamberAncientReplicaText:
 RuinsOfAlphOmanyteChamberDescriptionText:
 	text "10本のしょくしゅを"
 	line "くねらせて海を"
-	cont "ただよっていたポケモン。"
+	cont "ただよっていたポケ"
+	cont "モン。"
 	done
 
 RuinsOfAlphOmanyteChamber_MapEvents:

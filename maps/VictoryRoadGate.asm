@@ -74,8 +74,9 @@ VictoryRoadGateEightBadgesText:
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "このみちはシロガネやま"
-	line "へつづいている。"
+	text "このみちはシロガネ"
+	line "やま"
+	cont "へつづいている。"
 
 	para "すごく強い"
 	line "ポケモンがいるぞ。"

@@ -35,12 +35,14 @@ RedsHouse1FBookshelf:
 
 RedsMomBeforeText:
 	text "ママ:そうそう。"
-	line "テレビでも言ってたけど"
+	line "テレビでも言ってた"
+	cont "けど"
 	para "男の子はいつか"
 	line "旅に出るのよ。"
 
-	para "となりのオーキド博士が"
-	line "探していたわよ。"
+	para "となりのオーキド博"
+	line "士が"
+	cont "探していたわよ。"
 	done
 
 RedsMomAfterText:
@@ -52,8 +54,9 @@ RedsMomAfterText:
 	done
 
 RedsHouse1FTVText:
-	text "ジョウトでは見れない"
-	line "番組があるけど…"
+	text "ジョウトでは見れな"
+	line "い"
+	cont "番組があるけど…"
 
 	para "出かける方が先ね！"
 	done

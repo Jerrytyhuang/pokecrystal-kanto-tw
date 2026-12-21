@@ -14,17 +14,20 @@ Route29Route46GateYoungsterScript:
 	jumptextfaceplayer Route29Route46GateYoungsterText
 
 Route29Route46GateOfficerText:
-	text "だんさはのぼれないぞ。"
+	text "だんさはのぼれない"
+	line "ぞ。"
 	para "でもうえから"
-	line "とびおりられるんだ。"
+	line "とびおりられるんだ"
+	cont "。"
 	done
 
 Route29Route46GateYoungsterText:
 	text "このさきには"
 	line "べつの種類の"
 	cont "ポケモンがいるよ。"
-	para "ぜんぶあつめたいなら"
-	line "いろいろ探してね。"
+	para "ぜんぶあつめたいな"
+	line "ら"
+	cont "いろいろ探してね。"
 	done
 
 Route29Route46Gate_MapEvents:

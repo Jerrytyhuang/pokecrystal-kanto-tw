@@ -49,25 +49,29 @@ CeladonDeptStore3FDirectory:
 
 CeladonDeptStore3FYoungsterText:
 	text "このわざマシンを"
-	line "どのポケモンに使うか"
+	line "どのポケモンに使う"
+	cont "か"
 	cont "まよっちゃうな……"
 	cont "…"
 	done
 
 CeladonDeptStore3FGameboyKid1Text:
-	text "しまった！アップグレ"
-	line "をはずさないまま"
+	text "しまった！"
+	line "アップグレ"
+	cont "をはずさないまま"
 	cont "効果んにだして"
 	cont "しまったよ！"
 	done
 
 CeladonDeptStore3FGameboyKid2Text:
 	text "やった！ついに"
-	line "ポリゴンを手に入れた！"
+	line "ポリゴンを手に入れ"
+	cont "た！"
 
 	para "スロットがへたで"
 	line "なかなかコインが"
-	cont "たまらなかったんだ。"
+	cont "たまらなかったんだ"
+	cont "。"
 	cont "……"
 
 	para "……あれっ？"
@@ -78,8 +82,9 @@ CeladonDeptStore3FGameboyKid2Text:
 	done
 
 CeladonDeptStore3FSuperNerdText:
-	text "わざマシンうりばには"
-	line "めずらしいわざも"
+	text "わざマシンうりばに"
+	line "は"
+	cont "めずらしいわざも"
 	cont "うってるよ。"
 	done
 

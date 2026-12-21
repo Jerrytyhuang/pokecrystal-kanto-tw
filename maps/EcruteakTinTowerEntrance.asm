@@ -152,7 +152,8 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 EcruteakTinTowerEntranceSageText:
 	text "エンジュバッジを"
 	line "持たない者は"
-	cont "スズのとうに入れぬ。"
+	cont "スズのとうに入れぬ"
+	cont "。"
 
 	para "すまないが"
 	line "引き取ってくれ。"
@@ -161,7 +162,8 @@ EcruteakTinTowerEntranceSageText:
 EcruteakTinTowerEntranceSageText_GotFogBadge:
 	text "エンジュバッジを"
 	line "持たない者は"
-	cont "スズのとうに入れぬ。"
+	cont "スズのとうに入れぬ"
+	cont "。"
 
 	para "あっ！"
 
@@ -174,14 +176,18 @@ EcruteakTinTowerEntranceSageText_NoClearBell:
 	line "起きたのだ。"
 
 	para "申し訳ないが今は"
-	line "通すことができない。"
+	line "通すことができない"
+	cont "。"
 	cont "もどってくれ。"
 
-	para "……心をしずめるもの…"
-	line "…"
+	para "……心をしずめるも"
+	line "の…"
+	cont "…"
 
-	para "三けんじゃ様の言葉は"
-	line "いつもおくぶかい……"
+	para "三けんじゃ様の言葉"
+	line "は"
+	cont "いつもおくぶかい…"
+	cont "…"
 	done
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
@@ -189,15 +195,17 @@ EcruteakTinTowerEntranceSageText_HearsClearBell:
 	line "起きたのだ。"
 
 	para "申し訳ないが今は"
-	line "通すことができない。"
+	line "通すことができない"
+	cont "。"
 	cont "もどってくれ。"
 
 	para "…………"
 
 	para "あっ！"
 
-	para "このとうめいなすずの"
-	line "音色は……！"
+	para "このとうめいなすず"
+	line "の"
+	cont "音色は……！"
 
 	para "なんと美しい！"
 
@@ -210,7 +218,8 @@ EcruteakTinTowerEntranceSageText_HearsClearBell:
 	para "きみなら……"
 
 	para "スズのとうに入る"
-	line "資格があるかもしれぬ"
+	line "資格があるかもしれ"
+	cont "ぬ"
 
 	para "お通りください。"
 	done
@@ -226,14 +235,16 @@ EcruteakTinTowerEntranceSageText_HeardClearBell:
 	para "きみなら……"
 
 	para "スズのとうに入る"
-	line "資格があるかもしれぬ"
+	line "資格があるかもしれ"
+	cont "ぬ"
 
 	para "お通りください。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "この先のスズのとうは"
-	line "神聖で美しい"
+	text "この先のスズのとう"
+	line "は"
+	cont "神聖で美しい"
 	cont "九重のとうだ。"
 
 	para "見上げるだけで"
@@ -242,7 +253,8 @@ EcruteakTinTowerEntranceWanderingSageText:
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "スズのとうがゆれた！"
+	text "スズのとうがゆれた"
+	line "！"
 
 	para "あのポケモンが"
 	line "もどってきたのだ！"
@@ -250,13 +262,17 @@ EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
 
 EcruteakTinTowerEntranceGrampsText:
 	text "二つのとう……"
-	line "二ひきのポケモン……"
+	line "二ひきのポケモン…"
+	cont "…"
 
-	para "だが一つのとうが焼け"
-	line "二ひきは共に飛び去り"
+	para "だが一つのとうが焼"
+	line "け"
+	cont "二ひきは共に飛び去"
+	cont "り"
 	cont "二度と"
 
-	para "もどらなかったのだ。"
+	para "もどらなかったのだ"
+	line "。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:

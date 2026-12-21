@@ -554,13 +554,17 @@ Route32CooltrainerMText_AideIsWaiting:
 	done
 
 Route32CooltrainerMText_UnusedSproutTower:
-	text "マダツボミのとうには"
-	line "いったのか？"
-	para "キキョウシティにきたら"
-	line "みんなそこで"
-	cont "しゅぎょうするんだ。"
-	para "トレーナーのきほんだ。"
-	line "マダツボミのとうへ"
+	text "マダツボミのとうに"
+	line "は"
+	cont "いったのか？"
+	para "キキョウシティにき"
+	line "たら"
+	cont "みんなそこで"
+	cont "しゅぎょうするんだ"
+	cont "。"
+	para "トレーナーのきほん"
+	line "だ。"
+	cont "マダツボミのとうへ"
 	cont "いくといいぞ！"
 	done
 
@@ -579,7 +583,8 @@ Route32CooltrainerMText_HaveThisSeed:
 	para "しっかりきたえた"
 	line "みたいだな。"
 	para "ジムのしゅぎょうが"
-	line "やくだったんだろう。"
+	line "やくだったんだろう"
+	cont "。"
 	para "これをやろう、"
 	line "キキョウの記念だ。"
 	para "くさタイプのわざが"
@@ -587,14 +592,16 @@ Route32CooltrainerMText_HaveThisSeed:
 	done
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:
-	text "キキョウでのけいけんは"
-	line "これからのたびの"
+	text "キキョウでのけいけ"
+	line "んは"
+	cont "これからのたびの"
 	cont "やくにたつだろう。"
 	done
 
 Text_MillionDollarSlowpokeTail:
-	text "おいしくてえいような"
-	line "ヤドンのシッポは"
+	text "おいしくてえいよう"
+	line "な"
+	cont "ヤドンのシッポは"
 	cont "いかがかな？"
 	para "いまだけなんと"
 	line "1000000えんだ！"
@@ -603,7 +610,8 @@ Text_MillionDollarSlowpokeTail:
 
 Text_ThoughtKidsWereLoaded:
 	text "ちっ！いまのガキは"
-	line "かねもちだとおもったが"
+	line "かねもちだとおもっ"
+	cont "たが"
 	done
 
 Text_RefusedToBuySlowpokeTail:
@@ -622,14 +630,17 @@ FisherJustinBeatenText:
 	done
 
 FisherJustinAfterText:
-	text "れいせい、ちんちゃく…"
-	line "つりとポケモンの"
-	cont "しんずいはおなじだ。"
+	text "れいせい、"
+	line "ちんちゃく…"
+	cont "つりとポケモンの"
+	cont "しんずいはおなじだ"
+	cont "。"
 	done
 
 FisherRalph1SeenText:
 	text "つりもポケモンも"
-	line "どっちもとくいなんだ。"
+	line "どっちもとくいなん"
+	cont "だ。"
 	para "子供には"
 	line "まけないぞ！"
 	done
@@ -642,8 +653,9 @@ FisherRalph1BeatenText:
 FisherRalphAfterText:
 	text "つりはいっしょうの"
 	line "じょうねつだ。"
-	para "ポケモンはいっしょうの"
-	line "友達だ！"
+	para "ポケモンはいっしょ"
+	line "うの"
+	cont "友達だ！"
 	done
 
 FisherRalphSwarmText:
@@ -657,8 +669,9 @@ FisherRalphSwarmText:
 	done
 
 Route32UnusedFisher1SeenText: ; unreferenced
-	text "おなじポケモンばっかり"
-	line "つれるんだよな……"
+	text "おなじポケモンばっ"
+	line "かり"
+	cont "つれるんだよな……"
 	para "勝負をしたら"
 	line "うんが変わるかも。"
 	done
@@ -670,7 +683,8 @@ Route32UnusedFisher1BeatenText: ; unreferenced
 
 Route32UnusedFisher1AfterText: ; unreferenced
 	text "なんでとなりの人は"
-	line "いつもいいポケモンを"
+	line "いつもいいポケモン"
+	cont "を"
 	cont "つれるんだろう？"
 	done
 
@@ -682,18 +696,21 @@ Route32UnusedFisher2SeenText: ; unreferenced
 
 Route32UnusedFisher2BeatenText: ; unreferenced
 	text "うむ。"
-	line "こんかいはふうんか。"
+	line "こんかいはふうんか"
+	cont "。"
 	done
 
 Route32UnusedFisher2AfterText: ; unreferenced
-	text "いいポケモンをつるには"
-	line "いいつりざおが"
+	text "いいポケモンをつる"
+	line "には"
+	cont "いいつりざおが"
 	cont "ひつようなんだ。"
 	done
 
 FisherHenrySeenText:
 	text "ぼくのポケモン？"
-	line "いまつったばかりさ！"
+	line "いまつったばかりさ"
+	cont "！"
 	done
 
 FisherHenryBeatenText:
@@ -703,7 +720,8 @@ FisherHenryBeatenText:
 FisherHenryAfterText:
 	text "つったばかりの"
 	line "ポケモンは"
-	cont "ちゃんとそだてたやつに"
+	cont "ちゃんとそだてたや"
+	cont "つに"
 	cont "かなわないんだね。"
 	done
 
@@ -719,7 +737,8 @@ YoungsterAlbertBeatenText:
 
 YoungsterAlbertAfterText:
 	text "すきなポケモンで"
-	line "さい今日になるんだ。"
+	line "さい今日になるんだ"
+	cont "。"
 	para "みんなが使ってる"
 	line "強いだけのやつは"
 	cont "つかわないぞ。"
@@ -735,12 +754,14 @@ YoungsterGordonSeenText:
 
 YoungsterGordonBeatenText:
 	text "くそっ。"
-	line "かてるとおもったのに。"
+	line "かてるとおもったの"
+	cont "に。"
 	done
 
 YoungsterGordonAfterText:
-	text "草むらはくっつくもの"
-	line "がいっぱい"
+	text "草むらはくっつくも"
+	line "の"
+	cont "がいっぱい"
 	cont "なんだよね。"
 	done
 
@@ -761,12 +782,14 @@ CamperRolandAfterText:
 	done
 
 PicnickerLiz1SeenText:
-	text "うんうん。そうそう、"
-	line "それできいた？……"
+	text "うんうん。"
+	line "そうそう、"
+	cont "それできいた？……"
 	para "え？勝負？"
 	line "電話ちゅうなのよ。"
 	para "まあいいわ。"
-	line "てみじかにしてよね。"
+	line "てみじかにしてよね"
+	cont "。"
 	done
 
 PicnickerLiz1BeatenText:
@@ -782,8 +805,10 @@ PicnickerLiz1AfterText:
 
 BirdKeeperPeterSeenText:
 	text "そのバッジ！"
-	line "キキョウのものだな！"
-	para "ハヤトにかてたのか？"
+	line "キキョウのものだな"
+	cont "！"
+	para "ハヤトにかてたのか"
+	line "？"
 	done
 
 BirdKeeperPeterBeatenText:
@@ -792,19 +817,22 @@ BirdKeeperPeterBeatenText:
 	done
 
 BirdKeeperPeterAfterText:
-	text "キキョウジムでもっと"
-	line "きたえなおすよ。"
+	text "キキョウジムでもっ"
+	line "と"
+	cont "きたえなおすよ。"
 	done
 
 Route32UnusedText: ; unreferenced
-	text "つりびとのじゃまをして"
-	line "おこられちゃった"
+	text "つりびとのじゃまを"
+	line "して"
+	cont "おこられちゃった"
 	cont "んだよ……"
 	done
 
 Text_RoarIntro:
 	text "ガオーッ！"
-	line "おれがほえるとみんな"
+	line "おれがほえるとみん"
+	cont "な"
 	cont "にげていくんだ！"
 	para "でもおまえは"
 	line "よってきた！"
@@ -829,12 +857,15 @@ MeetFriedaText:
 	done
 
 FriedaGivesGiftText:
-	text "どくバリをあげるね！"
+	text "どくバリをあげるね"
+	line "！"
 	done
 
 FriedaGaveGiftText:
-	text "カネコ:どくタイプの"
-	line "わざを使うポケモンに"
+	text "カネコ:どくタイプ"
+	line "の"
+	cont "わざを使うポケモン"
+	cont "に"
 	cont "もたせてね。"
 	para "おおっ！"
 	para "すごいわよ！"
@@ -854,7 +885,8 @@ FriedaFridayText:
 
 FriedaNotFridayText:
 	text "カネコ:今日って"
-	line "きん曜日じゃないの？"
+	line "きん曜日じゃないの"
+	cont "？"
 	para "きん曜日じゃないと"
 	line "たいくつだわ！"
 	done
@@ -870,7 +902,8 @@ Route32RuinsSignText:
 	done
 
 Route32UnionCaveSignText:
-	text "このさきつながりのどう"
+	text "このさきつながりの"
+	line "どう"
 	done
 
 Route32_MapEvents:

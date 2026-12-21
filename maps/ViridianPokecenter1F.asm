@@ -41,15 +41,19 @@ ViridianPokecenter1FBugCatcherScript:
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
 ViridianPokecenter1FCooltrainerMText:
-	text "トキワのジムリーダー"
-	line "一体どこへ行ったんだ"
+	text "トキワのジムリーダ"
+	line "ー"
+	cont "一体どこへ行ったん"
+	cont "だ"
 
-	para "ちょうせんしたかったのにな"
+	para "ちょうせんしたかっ"
+	line "たのにな"
 	done
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
 	text "トキワジムには他の"
-	line "トレーナーがいない。"
+	line "トレーナーがいない"
+	cont "。"
 
 	para "部下は置かず独りで"
 	line "勝つのがリーダーの"
@@ -58,15 +62,18 @@ ViridianPokecenter1FCooltrainerMText_BlueReturned:
 
 ViridianPokecenter1FCooltrainerFText:
 	text "グレンのジムは"
-	line "なくなっちまったそう"
+	line "なくなっちまったそ"
+	cont "う"
 
 	para "だ。カツラさんは"
-	line "どうなったんだろうな"
+	line "どうなったんだろう"
+	cont "な"
 	done
 
 ViridianPokecenter1FBugCatcherText:
-	text "おれの夢はジムリーダー"
-	line "になることだぜ。"
+	text "おれの夢はジムリー"
+	line "ダー"
+	cont "になることだぜ。"
 	done
 
 ViridianPokecenter1F_MapEvents:

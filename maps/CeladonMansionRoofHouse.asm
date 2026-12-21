@@ -39,8 +39,10 @@ CeladonMansionRoofHousePharmacistIntroText:
 	done
 
 CeladonMansionRoofHousePharmacistNotNightText:
-	text "でもそとがあかるいと"
-	line "あんまりこわくないな。"
+	text "でもそとがあかるい"
+	line "と"
+	cont "あんまりこわくない"
+	cont "な。"
 	cont "日がしずんだあとに"
 
 	para "またきてくれよな！"
@@ -52,18 +54,23 @@ CeladonMansionRoofHousePharmacistStoryText:
 	line "新しい自転車を"
 
 	para "もらったんだ……"
-	line "男の子はおおよろこびで"
+	line "男の子はおおよろこ"
+	cont "びで"
 
 	para "すぐにそとへ"
 	line "のりだした……"
 
-	para "む中でこいでいるうち"
-	line "日がしずんだことにも"
+	para "む中でこいでいるう"
+	line "ち"
+	cont "日がしずんだことに"
+	cont "も"
 	cont "きづかなかった……"
 
-	para "まっくらなよるみちを"
-	line "かえっていると"
-	cont "きゅうにおもくなった！"
+	para "まっくらなよるみち"
+	line "を"
+	cont "かえっていると"
+	cont "きゅうにおもくなっ"
+	cont "た！"
 
 	para "ペダルがすごく"
 	line "おもくてこげない！"
@@ -74,7 +81,8 @@ CeladonMansionRoofHousePharmacistStoryText:
 
 	para "まるで自転車に"
 	line "のろいがかかって"
-	cont "ひきずりこまれそう！"
+	cont "ひきずりこまれそう"
+	cont "！"
 
 	para "……"
 
@@ -83,11 +91,14 @@ CeladonMansionRoofHousePharmacistStoryText:
 	para "ぎゃああああっ！"
 
 	para "実はサイクリング道"
-	line "のさかみちをのぼって"
-	cont "いただけだったんだ！"
+	line "のさかみちをのぼっ"
+	cont "て"
+	cont "いただけだったんだ"
+	cont "！"
 
 	para "……"
-	line "ドンドコ、ドンドコ！"
+	line "ドンドコ、"
+	cont "ドンドコ！"
 
 	para "聞いてくれて感謝！"
 	line "お礼にわざマシン03"
@@ -98,9 +109,11 @@ CeladonMansionRoofHousePharmacistCurseText:
 	text "わざマシン03は"
 	line "「のろい」だ。"
 
-	para "相手の体力を少しずつ"
-	line "けずっていく"
-	cont "おそろしいわざだぞ。"
+	para "相手の体力を少しず"
+	line "つ"
+	cont "けずっていく"
+	cont "おそろしいわざだぞ"
+	cont "。"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

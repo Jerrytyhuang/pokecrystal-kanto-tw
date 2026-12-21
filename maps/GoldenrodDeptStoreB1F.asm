@@ -77,24 +77,29 @@ GoldenrodDeptStoreB1FBlackBelt1Text:
 	text "おいガキ！"
 	line "じゃまだぞ！"
 	para "おれたちは裏で働く"
-	line "のがポリシーなんだ！"
+	line "のがポリシーなんだ"
+	cont "！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt2Text:
 	text "見られてると"
-	line "やる気がなくなるぜ。"
+	line "やる気がなくなるぜ"
+	cont "。"
 	para "さっさと帰れ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt3Text:
-	text "おっはー！おっはー！"
-	para "落ちてる物はゴミだ。"
-	line "欲しけりゃ持って"
+	text "おっはー！"
+	line "おっはー！"
+	para "落ちてる物はゴミだ"
+	line "。"
+	cont "欲しけりゃ持って"
 	cont "いけよ！"
 	done
 
 GoldenrodDeptStoreB1FMachokeText:
-	text "ゴーリキー「ゴーリ！」"
+	text "ゴーリキー「ゴーリ"
+	line "！」"
 	done
 
 GoldenrodDeptStoreB1F_MapEvents:

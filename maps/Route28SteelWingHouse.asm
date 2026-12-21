@@ -43,28 +43,35 @@ CelebrityHouseBookshelf:
 
 CelebrityText1:
 	text "あらあら、"
-	line "みつかっちゃったわ。"
+	line "みつかっちゃったわ"
+	cont "。"
 
-	para "あたしのことはだれにも"
-	line "いわないでね。"
+	para "あたしのことはだれ"
+	line "にも"
+	cont "いわないでね。"
 
-	para "ないしょにしてくれる"
-	line "おれいにこれあげるから"
+	para "ないしょにしてくれ"
+	line "る"
+	cont "おれいにこれあげる"
+	cont "から"
 	cont "いいかしら？"
 	done
 
 CelebrityText2:
-	text "スターもたいへんなの。"
+	text "スターもたいへんな"
+	line "の。"
 
 	para "どこにいっても"
-	line "みんなおいかけてくる。"
+	line "みんなおいかけてく"
+	cont "る。"
 
 	para "ちょっとしずかに"
 	line "一人でいたいの……"
 	done
 
 CelebritysFearowText:
-	text "オニドリル:フィーロ！"
+	text "オニドリル:フィー"
+	line "ロ！"
 	done
 
 Route28SteelWingHouse_MapEvents:

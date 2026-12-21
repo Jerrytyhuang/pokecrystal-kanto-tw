@@ -107,16 +107,23 @@ BillsHouseRadio:
 	jumpstd Radio2Script
 
 BillTakeThisEeveeText:
-	text "マサキ:やあ <PLAYER>"
-	line "このイーブイを"
-	cont "もらってくれないか。"
-	para "タイムカプセルを"
-	line "調整してたら来たんだ"
-	para "だれかがめんどうをみないと"
-	line "でも外に出るのはにがて"
+	text "マサキ:やあ"
+	line "<PLAYER>"
+	cont "このイーブイを"
+	cont "もらってくれないか"
 	cont "。"
-	para "いっしょにぼうけんして"
-	line "くれないか <PLAYER>？"
+	para "タイムカプセルを"
+	line "調整してたら来たん"
+	cont "だ"
+	para "だれかがめんどうを"
+	line "みないと"
+	cont "でも外に出るのはに"
+	cont "がて"
+	cont "。"
+	para "いっしょにぼうけん"
+	line "して"
+	cont "くれないか"
+	cont "<PLAYER>？"
 	done
 
 BillImCountingOnYouText:
@@ -124,8 +131,10 @@ BillImCountingOnYouText:
 	line "くれると思ったよ！"
 	para "やったね！やっぱり"
 	line "きみでよかったよ！"
-	para "それじゃあよろしく！"
-	line "大切にしてやってな！"
+	para "それじゃあよろしく"
+	line "！"
+	cont "大切にしてやってな"
+	cont "！"
 	done
 
 ReceivedEeveeText:
@@ -134,15 +143,18 @@ ReceivedEeveeText:
 	done
 
 BillEeveeMayEvolveText:
-	text "マサキ:ウツギ博士が"
-	line "イーブイには新しい"
-	cont "進化があると言ってた"
+	text "マサキ:ウツギ博士"
+	line "が"
+	cont "イーブイには新しい"
+	cont "進化があると言って"
+	cont "た"
 	done
 
 BillPartyFullText:
 	text "あっ 待ってくれ。"
 	line "手持ちのポケモンが"
-	cont "いっぱいみたいだぞ。"
+	cont "いっぱいみたいだぞ"
+	cont "。"
 	done
 
 BillNoEeveeText:
@@ -157,19 +169,25 @@ BillPopWontWorkText:
 	done
 
 BillsMomText_BeforeEcruteak:
-	text "あら ポケモン集め？"
-	line "息子のマサキなら"
+	text "あら ポケモン集め"
+	line "？"
+	cont "息子のマサキなら"
 	cont "その専門家なのよ。"
-	para "さっきエンジュシティ"
-	line "のセンターに呼ばれた"
-	para "主人はだれにも呼ばれ"
-	line "ないのにゲームコーナ"
+	para "さっきエンジュシテ"
+	line "ィ"
+	cont "のセンターに呼ばれ"
+	cont "た"
+	para "主人はだれにも呼ば"
+	line "れ"
+	cont "ないのにゲームコー"
+	cont "ナ"
 	cont "ーへ行ったわ……"
 	done
 
 BillsMomText_AfterEcruteak:
 	text "主人は昔ポケモン"
-	line "マニアと呼ばれてたの"
+	line "マニアと呼ばれてた"
+	cont "の"
 	cont "マサキはお父さんに"
 	cont "似たのね。"
 	done
@@ -177,7 +195,8 @@ BillsMomText_AfterEcruteak:
 BillsYoungerSisterUsefulNumberText:
 	text "きみトレーナー？"
 	para "それなら便利な"
-	line "電話番号をあげるよ！"
+	line "電話番号をあげるよ"
+	cont "！"
 	cont "。"
 	done
 
@@ -190,7 +209,8 @@ BillsYoungerSisterRefusedNumberText:
 	text "兄はポケモンの"
 	line "パソコンシステムを"
 	cont "作ったの。番号を"
-	cont "教えたかったのに……"
+	cont "教えたかったのに…"
+	cont "…"
 	done
 
 BillsYoungerSisterPhoneFullText:
@@ -201,7 +221,8 @@ BillsYoungerSisterPhoneFullText:
 BillsYoungerSisterStorageSystemText:
 	text "兄のマサキは"
 	line "パソコンのあずかり"
-	cont "システムを作ったよ！"
+	cont "システムを作ったよ"
+	cont "！"
 	done
 
 BillsFamilysHouse_MapEvents:

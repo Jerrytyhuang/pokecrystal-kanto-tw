@@ -149,13 +149,17 @@ RuinsOfAlphOutsidePlayerEnterLabMovement:
 
 RuinsOfAlphOutsideScientistText:
 	text "ん？ それは"
-	line "ポケモンずかん か？"
-	cont "みせて くれないか？"
+	line "ポケモンずかん"
+	cont "か？"
+	cont "みせて くれないか"
+	cont "？"
 
-	para "いろんな ポケモンが"
-	line "いるんだ なあ。"
+	para "いろんな"
+	line "ポケモンが"
+	cont "いるんだ なあ。"
 
-	para "ん？ これはなんだ？"
+	para "ん？ これはなんだ"
+	line "？"
 
 	para "この ポケモンは"
 	line "なんだ？"
@@ -165,10 +169,13 @@ RuinsOfAlphOutsideScientistText:
 
 	para "もし 本当に"
 	line "ポケモン なら"
-	cont "もっと いるはずだ。"
+	cont "もっと いるはずだ"
+	cont "。"
 
-	para "ずかんを バージョン"
-	line "アップ してやろう。"
+	para "ずかんを"
+	line "バージョン"
+	cont "アップ してやろう"
+	cont "。"
 	cont "ついて こい。"
 	done
 
@@ -181,18 +188,21 @@ SuperNerdStanSeenText:
 SuperNerdStanBeatenText:
 	text "すまない…"
 	line "すすま なくて"
-	cont "イライラ してたんだ。"
+	cont "イライラ"
+	cont "してたんだ。"
 	done
 
 SuperNerdStanAfterBattleText:
 	text "この いせきは"
-	line "1500ねんまえ らしい。"
+	line "1500ねんまえ"
+	cont "らしい。"
 
 	para "だれが つくったか"
 	line "わからない。"
 
-	para "ポケモンの せきぞうの"
-	line "いみも まったく"
+	para "ポケモンの"
+	line "せきぞうの"
+	cont "いみも まったく"
 	cont "わからない んだ。"
 
 	para "すべてが なぞ だ…"
@@ -208,12 +218,14 @@ PsychicNathanBeatenText:
 	done
 
 PsychicNathanAfterBattleText:
-	text "ここで かんがえるのが"
-	line "すき なんだ。"
+	text "ここで かんがえる"
+	line "のが"
+	cont "すき なんだ。"
 	done
 
 RuinsOfAlphOutsideMysteryChamberSignText:
-	text "なぞの せきばんしつ"
+	text "なぞの せきばんし"
+	line "つ"
 	done
 
 RuinsOfAlphSignText:
@@ -226,18 +238,23 @@ RuinsOfAlphResearchCenterSignText:
 	line "研究所"
 
 	para "アルフの いせきの"
-	line "けんい が そろってる"
+	line "けんい が"
+	cont "そろってる"
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "いせきを しらべてたら"
-	line "なんだか へんな"
-	cont "けはいが したんだ。"
+	text "いせきを"
+	line "しらべてたら"
+	cont "なんだか へんな"
+	cont "けはいが"
+	cont "したんだ。"
 
-	para "みんな こわくなって"
-	line "にげて きたよ。"
+	para "みんな こわくなっ"
+	line "て"
+	cont "にげて きたよ。"
 
-	para "きみも きをつけてね。"
+	para "きみも きをつけて"
+	line "ね。"
 	done
 
 RuinsOfAlphOutsideFisherText2:
@@ -248,14 +265,18 @@ RuinsOfAlphOutsideFisherText2:
 	done
 
 RuinsOfAlphOutsideYoungster1Text:
-	text "アンノーンは たくさん"
-	line "種類が あるから"
-	cont "あんごうに 使うぞ。"
+	text "アンノーンは"
+	line "たくさん"
+	cont "種類が あるから"
+	cont "あんごうに"
+	cont "使うぞ。"
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "エー……エイチ……イー……"
-	line "エー… ディー… うーん…"
+	text "エー……エイチ……"
+	line "イー……"
+	cont "エー… ディー…"
+	cont "うーん…"
 
 	para "なんだ？"
 

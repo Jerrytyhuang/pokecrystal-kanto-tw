@@ -35,17 +35,21 @@ SlowpokeWellB2FGymGuideText:
 	line "ところを"
 	cont "まって いるんだ。"
 	para "みて いたら"
-	line "きづいた ことがある。"
-	para "おうじゃのしるし を"
-	line "もった ヤドンは"
+	line "きづいた"
+	cont "ことがある。"
+	para "おうじゃのしるし"
+	line "を"
+	cont "もった ヤドンは"
 	para "よく シェルダーに"
 	line "かまれる んだ。"
-	para "はい、おうじゃのしるし"
-	line "ひとつ あげるよ。"
+	para "はい、おうじゃのし"
+	line "るし"
+	cont "ひとつ あげるよ。"
 	done
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
-	text "ヤドンの まねをする。"
+	text "ヤドンの"
+	line "まねをする。"
 	para "進化する まで"
 	line "じっと まつぞ。"
 	done

@@ -88,14 +88,17 @@ CooltrainermNickBeatenText:
 
 CooltrainermNickAfterBattleText:
 	text "みとめよう、きみの"
-	line "スタイルはあざやかで"
+	line "スタイルはあざやか"
+	cont "で"
 	cont "カラフルだ。"
-	para "もっとつよくなるぞ！"
+	para "もっとつよくなるぞ"
+	line "！"
 	done
 
 CooltrainerfGwenSeenText:
-	text "しゅぎょうちゅうだ。"
-	line "勝負するか？"
+	text "しゅぎょうちゅうだ"
+	line "。"
+	cont "勝負するか？"
 	done
 
 CooltrainerfGwenBeatenText:
@@ -117,14 +120,17 @@ CooltrainerfEmmaSeenText:
 	done
 
 CooltrainerfEmmaBeatenText:
-	text "それよりかわいいこを"
-	line "なでていたいのにな！"
+	text "それよりかわいいこ"
+	line "を"
+	cont "なでていたいのにな"
+	cont "！"
 	done
 
 CooltrainerfEmmaAfterBattleText:
 	text "いっしゅうかんに"
 	line "いちどだけみずべに"
-	cont "ポケモンがくるらしい"
+	cont "ポケモンがくるらし"
+	cont "い"
 	para "みてみたいなあ"
 	line "そのポケモン……"
 	done

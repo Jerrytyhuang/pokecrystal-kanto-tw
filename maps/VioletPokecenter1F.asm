@@ -106,12 +106,14 @@ MovementData_AideFinishesLeavingPokecenter:
 VioletPokecenterElmsAideFavorText:
 	text "<PLAY_G>、"
 	line "ひさしぶりです。"
-	para "ウツギ博士にたのまれ"
-	line "てきました。"
+	para "ウツギ博士にたのま"
+	line "れ"
+	cont "てきました。"
 	para "もうひとつおねがい"
 	line "があるそうです。"
 	para "このタマゴをもって"
-	line "いってくれませんか？"
+	line "いってくれませんか"
+	cont "？"
 	done
 
 VioletPokecenterElmsAideGiveEggText:
@@ -119,22 +121,27 @@ VioletPokecenterElmsAideGiveEggText:
 	line "そだってから"
 	cont "変えるらしいです。"
 	para "元気なポケモンと"
-	line "いっしょにいることが"
+	line "いっしょにいること"
+	cont "が"
 	cont "大事だそうで。"
 	para "<PLAY_G>、"
 	line "たよれるのは"
 	cont "きみだけです。"
-	para "かえったらウツギ博士"
-	line "に電話してね！"
+	para "かえったらウツギ博"
+	line "士"
+	cont "に電話してね！"
 	cont "おっと、"
 	done
 
 VioletCityElmsAideFullPartyText:
 	text "もうこれいじょう"
-	line "もてないみたいですね"
-	cont "ここであけてくれるの"
-	para "をまっていますから。"
-	line "で、でも……"
+	line "もてないみたいです"
+	cont "ね"
+	cont "ここであけてくれる"
+	cont "の"
+	para "をまっていますから"
+	line "。"
+	cont "で、でも……"
 	cont "ウツギ博士がたのむ"
 	done
 
@@ -170,16 +177,19 @@ VioletPokecenter1FGameboyKidText:
 	text "マサキって人が"
 	line "つくったんだって。"
 	cont "ちょっとまえに"
-	cont "ロケット団がカントー"
+	cont "ロケット団がカント"
+	cont "ー"
 	done
 
 VioletPokecenter1FGentlemanText:
 	text "で悪いことを"
 	line "していたらしい。"
-	cont "でもせいぎがかった。"
+	cont "でもせいぎがかった"
+	cont "。"
 	cont "一人のしょうねんが"
 	para "たおしたんだって。"
-	line "ポケモンはかしこい。"
+	line "ポケモンはかしこい"
+	cont "。"
 	cont "そんけいできない"
 	done
 
@@ -189,7 +199,8 @@ VioletPokecenter1FYoungsterText:
 	cont "ジムバッジがないと"
 	cont "いうことを"
 	para "きかないぞ。"
-	line "ちゃんとあつめよう。"
+	line "ちゃんとあつめよう"
+	cont "。"
 	cont "がんばれよ！"
 	done
 

@@ -157,13 +157,13 @@ StartMenu::
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 10, 0, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	menu_coords 8, 0, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
 	dw .MenuData
 	db 1 ; default selection
 
 .ContestMenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 10, 2, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	menu_coords 8, 2, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
 	dw .MenuData
 	db 1 ; default selection
 
@@ -186,7 +186,7 @@ StartMenu::
 	dw StartMenu_Pokegear, .PokegearString, .PokegearDesc
 	dw StartMenu_Quit,     .QuitString,     .QuitDesc
 
-.PokedexString:  db "ポケモンずかん@"
+.PokedexString:  db "ずかん@"
 .PartyString:    db "ポケモン@"
 .PackString:     db "バッグ@"
 .StatusString:   db "<PLAYER>@"
@@ -197,40 +197,39 @@ StartMenu::
 .QuitString:     db "やめる@"
 
 .PokedexDesc:
-	db   "ポケモンの"
-	next "データべース@"
+	db   "ポケモン"
+	next "ずかん@"
 
 .PartyDesc:
-	db   "てもちの ポケモンの"
-	next "状態@"
+	db   "てもちの"
+	next "ポケモン@"
 
 .PackDesc:
 	db   "道具を"
-	next "使う 見る@"
+	next "使う@"
 
 .PokegearDesc:
-	db   "トレーナーの"
-	next "べんりグッズ@"
+	db   "べんりな"
+	next "道具@"
 
 .StatusDesc:
 	db   "自分の"
 	next "状態@"
 
 .SaveDesc:
-	db   "これまでの 記録を"
+	db   "記録を"
 	next "のこす@"
 
 .OptionDesc:
-	db   "ゲームの 設定を"
+	db   "設定を"
 	next "変える@"
 
 .ExitDesc:
-	db   "この メニューを"
-	next "とじる@"
+	db   "とじる@"
 
 .QuitDesc:
-	db   "キューユーアイティー エーエヌディー"
-	next "ビーイー ジェイユーディージーイーディー.@"
+	db   "たいかい"
+	next "終了@"
 
 .OpenMenu:
 	ld a, [wMenuSelection]
@@ -374,11 +373,11 @@ endr
 	call .IsMenuAccountOn
 	ret z
 	hlcoord 0, 13
-	lb bc, 5, 10
+	lb bc, 5, 8
 	call ClearBox
 	hlcoord 0, 13
 	ld b, 3
-	ld c, 8
+	ld c, 6
 	jp TextboxPalette
 
 .IsMenuAccountOn:

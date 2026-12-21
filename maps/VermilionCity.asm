@@ -125,7 +125,8 @@ VermilionCityHiddenFullHeal:
 
 VermilionCityTeacherText:
 	text "クチバみなとは"
-	line "カントーのうみの入口。"
+	line "カントーのうみの入"
+	cont "口。"
 
 	para "世界じゅうから"
 	line "ごうかなふねが"
@@ -134,46 +135,57 @@ VermilionCityTeacherText:
 
 VermilionMachopOwnerText:
 	text "ポケモンと"
-	line "とちをならしてるんだ。"
+	line "とちをならしてるん"
+	cont "だ。"
 
 	para "でもおかねがなくて"
-	line "まだたてられない……"
+	line "まだたてられない…"
+	cont "…"
 	done
 
 VermilionMachopText1:
-	text "ワンリキー:グオオー！"
+	text "ワンリキー:グオオ"
+	line "ー！"
 	done
 
 VermilionMachopText2:
-	text "ワンリキーがほえながら"
-	line "地面をふみならして"
+	text "ワンリキーがほえな"
+	line "がら"
+	cont "地面をふみならして"
 	cont "いる。"
 	done
 
 VermilionCitySuperNerdText:
-	text "カントーのジムは8こ。"
+	text "カントーのジムは8"
+	line "こ。"
 
-	para "あの大きいたてものが"
-	line "クチバジムだよ。"
+	para "あの大きいたてもの"
+	line "が"
+	cont "クチバジムだよ。"
 	done
 
 VermilionCitySnorlaxSleepingText:
-	text "カビゴンが気持ちよさ"
-	line "にいびきをかいている…"
+	text "カビゴンが気持ちよ"
+	line "さ"
+	cont "にいびきをかいてい"
+	cont "る…"
 	done
 
 VermilionCityRadioNearSnorlaxText:
 	text "ポケギアをねている"
-	line "カビゴンにちかづけた…"
+	line "カビゴンにちかづけ"
+	cont "た…"
 
 	para "……"
 
-	para "カビゴンが目を覚ました"
+	para "カビゴンが目を覚ま"
+	line "した"
 	done
 
 VermilionCityBadgeGuyTrainerText:
 	text "カントーには強い"
-	line "トレーナーがたくさん。"
+	line "トレーナーがたくさ"
+	cont "ん。"
 
 	para "リーダーたちは"
 	line "とくに強いぞ。"
@@ -184,7 +196,8 @@ VermilionCityBadgeGuyTrainerText:
 
 VermilionCityBadgeGuySomeBadgesText:
 	text "カントーのバッジは"
-	line "もうあつめはじめたか"
+	line "もうあつめはじめた"
+	cont "か"
 	cont "い？"
 
 	para "ここのトレーナーは"
@@ -204,7 +217,8 @@ VermilionCityBadgeGuyAllBadgesText:
 	text "おめでとう！"
 
 	para "カントーのバッジを"
-	line "ぜんぶあつめたんだな！"
+	line "ぜんぶあつめたんだ"
+	cont "な！"
 
 	para "どりょくをたたえて"
 	line "ごほうびをやろう！"
@@ -222,18 +236,21 @@ VermilionCityBadgeGuyBattleEdgeText:
 VermilionCitySignText:
 	text "クチバシティ"
 
-	para "ゆうやけのみえるみなと"
+	para "ゆうやけのみえるみ"
+	line "なと"
 	done
 
 VermilionGymSignText:
 	text "クチバシティジム"
 	line "リーダー:マチス"
 
-	para "イナズマアメリカン！"
+	para "イナズマアメリカン"
+	line "！"
 	done
 
 PokemonFanClubSignText:
-	text "ポケモンだいすきクラブ"
+	text "ポケモンだいすきク"
+	line "ラブ"
 
 	para "ポケモンずきなら"
 	line "だれでもかんげい！"

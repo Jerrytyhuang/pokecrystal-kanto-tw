@@ -112,10 +112,13 @@ VioletGymStatue:
 
 FalknerIntroText:
 	text "キキョウジムの"
-	line "リーダーのハヤトだ！"
-	para "でんげきでとりのはねを"
-	line "おれるなどと"
-	cont "いうやつがいるが……"
+	line "リーダーのハヤトだ"
+	cont "！"
+	para "でんげきでとりのは"
+	line "ねを"
+	cont "おれるなどと"
+	cont "いうやつがいるが…"
+	cont "…"
 	para "とりポケモンを"
 	line "バカにするな！"
 	para "とりポケモンの"
@@ -136,7 +139,8 @@ FalknerWinLossText:
 
 ReceivedZephyrBadgeText:
 	text "<PLAYER>は"
-	line "ウイングバッジかくとく！"
+	line "ウイングバッジかく"
+	cont "とく！"
 	done
 
 FalknerZephyrBadgeText:
@@ -144,7 +148,8 @@ FalknerZephyrBadgeText:
 	line "こうげきがあがる。"
 	para "それにいつでも"
 	line "フラッシュが"
-	cont "つ変えるようになるぞ。"
+	cont "つ変えるようになる"
+	cont "ぞ。"
 	para "ほれ、これも"
 	line "もっていけ。"
 	done
@@ -169,17 +174,22 @@ FalknerFightDoneText:
 	text "このさきのまちにも"
 	line "ジムはある。"
 	para "そこでうでを"
-	line "ためして見るがいい。"
+	line "ためして見るがいい"
+	cont "。"
 	para "おれももっと"
 	line "しゅぎょうして"
-	cont "最強のとりつかいだ！"
+	cont "最強のとりつかいだ"
+	cont "！"
 	done
 
 BirdKeeperRodSeenText:
-	text "大事なのはこんじょう！"
+	text "大事なのはこんじょ"
+	line "う！"
 	para "みんな毎日"
-	line "とりマスターをめざして"
-	cont "しゅぎょうしている。"
+	line "とりマスターをめざ"
+	cont "して"
+	cont "しゅぎょうしている"
+	cont "。"
 	para "いくぞ！"
 	done
 
@@ -188,8 +198,9 @@ BirdKeeperRodBeatenText:
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "ハヤトのじつりょくは"
-	line "ほんものだぞ！"
+	text "ハヤトのじつりょく"
+	line "は"
+	cont "ほんものだぞ！"
 	para "おれにかっ宝と"
 	line "ゆだんするなよ！"
 	done
@@ -215,7 +226,8 @@ VioletGymGuideText:
 	line "してやるよ！"
 	cont "きいてくれ！"
 	para "おれをしんじろ！"
-	line "信じればチャンピオンの"
+	line "信じればチャンピオ"
+	cont "ンの"
 	cont "ゆめもかなうぞ。"
 	para "しんじるかい？"
 	line "じゃあきけよ。"

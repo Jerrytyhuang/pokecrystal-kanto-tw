@@ -35,13 +35,15 @@ CeladonDeptStore4FElevatorButton:
 
 CeladonDeptStore4FSuperNerdText:
 	text "なみのりメールを"
-	line "かのじょに買うんだ。"
+	line "かのじょに買うんだ"
+	cont "。"
 	cont "。"
 	done
 
 CeladonDeptStore4FYoungsterText:
 	text "ラブリーメールは"
-	line "ここでしか買えないよ"
+	line "ここでしか買えない"
+	cont "よ"
 	done
 
 CeladonDeptStore4FDirectoryText:

@@ -79,26 +79,31 @@ ViridianMartPlayerWalksToClerkMovement:
 	step_end
 
 ViridianMartClerkHeyText:
-	text "てんいん「おい！ きみ"
-	line "マサラタウンからかい？"
+	text "てんいん「おい！"
+	line "きみ"
+	cont "マサラタウンからか"
+	cont "い？"
 	done
 
 ViridianMartParcelQuestText:
 	text "オーキド博士から"
 	line "おとどけものの注文"
 
-	para "とどけて くれないか？"
-	line "たのむよ！"
+	para "とどけて"
+	line "くれないか？"
+	cont "たのむよ！"
 	done
 
 ViridianMartClerkPleaseDeliverText:
-	text "これをオーキド博士に"
-	line "わたして くれよ！"
+	text "これをオーキド博士"
+	line "に"
+	cont "わたして くれよ！"
 	done
 
 ViridianMartLassText:
-	text "ここの ジムリーダーは"
-	line "すごく 強いぞ。"
+	text "ここの ジムリーダ"
+	line "ーは"
+	cont "すごく 強いぞ。"
 	done
 
 ViridianMartCooltrainerMText:

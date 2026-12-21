@@ -13,11 +13,14 @@ LavenderSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 LavenderSpeechHousePokefanFText:
-	text "シオンタウンはやまの"
-	line "ふもとの静かなまち。"
+	text "シオンタウンはやま"
+	line "の"
+	cont "ふもとの静かなまち"
+	cont "。"
 
 	para "ラジオとうができて"
-	line "すこしにぎやかだよ。"
+	line "すこしにぎやかだよ"
+	cont "。"
 	done
 
 LavenderSpeechHouse_MapEvents:

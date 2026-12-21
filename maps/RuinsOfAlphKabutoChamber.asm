@@ -146,31 +146,39 @@ RuinsOfAlphKabutoChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphKabutoChamberReceptionistText:
-	text "このせきしつへようこそ"
+	text "このせきしつへよう"
+	line "こそ"
 
 	para "こだいの人がかいた"
 	line "ポケモンのえの"
-	cont "スライドパネルがある。"
+	cont "スライドパネルがあ"
+	cont "る。"
 
 	para "パネルをうごかして"
 	line "えを完成させろ。"
 
-	para "みぎがわにポケモンの"
-	line "説明がかいてある。"
+	para "みぎがわにポケモン"
+	line "の"
+	cont "説明がかいてある。"
 
 	para "おくの研究いんが"
-	line "あたらしくみつかった"
-	cont "もようをしらべてるよ。"
+	line "あたらしくみつかっ"
+	cont "た"
+	cont "もようをしらべてる"
+	cont "よ。"
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
 	text "最近かべにへんな"
-	line "もようがうかんだんだ。"
+	line "もようがうかんだん"
+	cont "だ。"
 
 	para "すこしまえまでは"
-	line "なにもなかったのに……"
+	line "なにもなかったのに"
+	cont "……"
 
-	para "きみもかべをみてごらん"
+	para "きみもかべをみてご"
+	line "らん"
 	done
 
 RuinsOfAlphKabutoChamberScientistHoleText:
@@ -185,34 +193,42 @@ RuinsOfAlphKabutoChamberScientistTremorText:
 	text "さっきのじしんは"
 	line "びっくりしたな！"
 
-	para "でももっときになるのは"
-	line "このかべだ……"
+	para "でももっときになる"
+	line "のは"
+	cont "このかべだ……"
 	done
 
 RuinsOfAlphKabutoChamberUnusedText: ; unreferenced
 	text "かべのもようが"
 	line "もじにみえるんだ！"
 
-	para "あのスライドパネルも"
-	line "なにかのあいずらしい。"
+	para "あのスライドパネル"
+	line "も"
+	cont "なにかのあいずらし"
+	cont "い。"
 
 	para "なにかのポケモンが"
-	line "あらわれるとおもうが"
-	cont "まだよくわからない……"
+	line "あらわれるとおもう"
+	cont "が"
+	cont "まだよくわからない"
+	cont "……"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternLeftText:
 	text "かべに不思議な"
-	line "模様がうかんでいる…"
+	line "模様がうかんでいる"
+	cont "…"
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
-	text "アンノーンのもじだ！"
+	text "アンノーンのもじだ"
+	line "！"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:
 	text "かべに不思議な"
-	line "模様がうかんでいる…"
+	line "模様がうかんでいる"
+	cont "…"
 	done
 
 RuinsOfAlphKabutoChamberWallHoleText:

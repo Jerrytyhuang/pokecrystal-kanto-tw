@@ -48,8 +48,9 @@ SailorErnestSeenText:
 	text "ミカンと勝負"
 	line "したかったんだけど"
 
-	para "いまはムリみたいだ。"
-	line "きみが相手する？"
+	para "いまはムリみたいだ"
+	line "。"
+	cont "きみが相手する？"
 	done
 
 SailorErnestBeatenText:
@@ -66,21 +67,27 @@ SailorErnestAfterBattleText:
 	done
 
 BirdKeeperDenisSeenText:
-	text "ここはけっこうたかい。"
-	line "ぼくのとりポケモンの"
-	cont "ちょうしもさいこうだ！"
+	text "ここはけっこうたか"
+	line "い。"
+	cont "ぼくのとりポケモン"
+	cont "の"
+	cont "ちょうしもさいこう"
+	cont "だ！"
 	done
 
 BirdKeeperDenisBeatenText:
-	text "あちゃ……ついらく……"
+	text "あちゃ……"
+	line "ついらく……"
 	done
 
 BirdKeeperDenisAfterBattleText:
 	text "タンバシティで"
-	line "そらをとぶを覚えた。"
+	line "そらをとぶを覚えた"
+	cont "。"
 
-	para "まけたしうみをこえて"
-	line "かえろうかな……"
+	para "まけたしうみをこえ"
+	line "て"
+	cont "かえろうかな……"
 	done
 
 OlivineLighthouse5F_MapEvents:

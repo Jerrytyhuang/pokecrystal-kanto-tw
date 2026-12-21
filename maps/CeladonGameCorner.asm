@@ -149,13 +149,15 @@ CeladonGameCornerUnusedMovementData: ; unreferenced
 CeladonGameCornerReceptionistText:
 	text "いらっしゃいませ！"
 
-	para "となりの買うんたーで"
-	line "けいひんと効果ん。"
+	para "となりの買うんたー"
+	line "で"
+	cont "けいひんと効果ん。"
 	done
 
 CeladonGameCornerPokefanMText:
 	text "ここのスロットは"
-	line "すべてさいしんがた。"
+	line "すべてさいしんがた"
+	cont "。"
 	done
 
 CeladonGameCornerTeacherText:
@@ -164,7 +166,8 @@ if DEF(_CRYSTAL_AU)
 	line "とてもいいわね。"
 	done
 else
-	text "このだいにきめたぞ。"
+	text "このだいにきめたぞ"
+	line "。"
 
 	para "昨日はぜんぶすった"
 	line "今日はでるはずだ。"
@@ -173,15 +176,18 @@ endc
 
 CeladonGameCornerFishingGuruText:
 if DEF(_CRYSTAL_AU)
-	text "ほかのだいとちがいは"
-	line "わからないけど……"
+	text "ほかのだいとちがい"
+	line "は"
+	cont "わからないけど……"
 	done
 else
 	text "このスロットは"
-	line "おおあたりしそう……"
+	line "おおあたりしそう…"
+	cont "…"
 
-	para "だいによってでやすさが"
-	line "ちがうらしいわよ。"
+	para "だいによってでやす"
+	line "さが"
+	cont "ちがうらしいわよ。"
 	done
 endc
 
@@ -198,24 +204,28 @@ if DEF(_CRYSTAL_AU)
 else
 	text "ガハハハッ！"
 
-	para "コインがとまらないぜ！"
+	para "コインがとまらない"
+	line "ぜ！"
 
 	para "ん？ぼうずも"
 	line "やりたいのか？"
 
-	para "ラッキーをわけてやる！"
+	para "ラッキーをわけてや"
+	line "る！"
 	done
 endc
 
 CeladonGameCornerFisherText2:
 	text "ガハハハッ！"
 
-	para "ひとにしんせつにすると"
-	line "気持ちがいいなあ！"
+	para "ひとにしんせつにす"
+	line "ると"
+	cont "気持ちがいいなあ！"
 	done
 
 CeladonGameCornerFisherNoCoinCaseText:
-	text "コインケースがないぞ。"
+	text "コインケースがない"
+	line "ぞ。"
 
 	para "それじゃあコインを"
 	line "あげられないな。"
@@ -227,8 +237,10 @@ if DEF(_CRYSTAL_AU)
 	line "いっぱいだぜ。"
 	done
 else
-	text "おっと、コインケースが"
-	line "いっぱいだぞぼうず。"
+	text "おっと、コインケー"
+	line "スが"
+	cont "いっぱいだぞぼうず"
+	cont "。"
 
 	para "そっちもツイてる"
 	line "みたいだな！"
@@ -236,7 +248,8 @@ else
 endc
 
 CeladonGymGuideText:
-	text "やあ！チャンピオン！"
+	text "やあ！チャンピオン"
+	line "！"
 
 	para "きみも"
 if DEF(_CRYSTAL_AU)
@@ -245,8 +258,9 @@ else
 	line "スロットをね。"
 endc
 
-	para "けいひんのポケモンを"
-	line "もらいたいんだけど"
+	para "けいひんのポケモン"
+	line "を"
+	cont "もらいたいんだけど"
 
 	para "まだコインが"
 	line "たりないんだ……"
@@ -258,8 +272,9 @@ if DEF(_CRYSTAL_AU)
 	line "かわらないのかな？"
 	done
 else
-	text "うーん……ピカチュウが"
-	line "でやすそうだけど"
+	text "うーん……"
+	line "ピカチュウが"
+	cont "でやすそうだけど"
 	cont "どうしようかな？"
 	done
 endc
@@ -267,7 +282,8 @@ endc
 CeladonGameCornerPoster1Text:
 	text "おっ！"
 
-	para "ポスターのしたは……"
+	para "ポスターのしたは…"
+	line "…"
 
 	para "なにもない！"
 	done
@@ -275,20 +291,24 @@ CeladonGameCornerPoster1Text:
 CeladonGameCornerPoster2Text:
 	text "おっ！"
 
-	para "ポスターのしたは……"
+	para "ポスターのしたは…"
+	line "…"
 
 	para "なにもない！"
 	done
 
 CeladonGameCornerLighterText:
-	text "ライターがおちている。"
+	text "ライターがおちてい"
+	line "る。"
 	done
 
 CeladonGameCornerSodaCanText:
-	text "ジュースのかんだ……"
+	text "ジュースのかんだ…"
+	line "…"
 
 	para "だれかのもかな……"
-	line "なんだ、からっぽだ！"
+	line "なんだ、からっぽだ"
+	cont "！"
 	done
 
 CeladonGameCorner_MapEvents:

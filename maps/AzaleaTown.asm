@@ -308,18 +308,23 @@ AzaleaTownPlayerLeavesKurtsHouseMovement:
 AzaleaTownRivalBeforeText:
 	text "……おまえに聞く。"
 	para "ロケットだんが"
-	line "ふっ勝つしたってのは"
+	line "ふっ勝つしたっての"
+	cont "は"
 	para "本当か？"
-	line "なんだと？たおした？"
-	cont "ハッ！ウソをつくな。"
-	para "ほんきでいってるのか？"
-	line "ならおまえの"
+	line "なんだと？"
+	cont "たおした？"
+	cont "ハッ！ウソをつくな"
+	cont "。"
+	para "ほんきでいってるの"
+	line "か？"
+	cont "ならおまえの"
 	cont "うでをみてやろう。"
 	done
 
 AzaleaTownRivalWinText:
 	text "……フン！"
-	line "やくたたずのポケモンめ"
+	line "やくたたずのポケモ"
+	cont "ンめ"
 	para "いいか、おまえは"
 	line "おれのポケモンが"
 	cont "よわかっただけだ。"
@@ -333,15 +338,18 @@ AzaleaTownRivalAfterText:
 	para "おれはつよくなって"
 	line "弱いやつをぜんぶ"
 	cont "けしさってやる。"
-	para "ロケットだんもそうだ。"
+	para "ロケットだんもそう"
+	line "だ。"
 	para "むれているときは"
-	line "えらそうにしているが"
+	line "えらそうにしている"
+	cont "が"
 	para "一人になったとたん"
 	line "よわっちくなる。"
 	para "どいつもこいつも"
 	para "じゃまだ、どけ！"
 	line "おまえみたいな"
-	cont "弱いやつはじゃまだ。"
+	cont "弱いやつはじゃまだ"
+	cont "。"
 	done
 
 AzaleaTownRivalLossText:
@@ -351,13 +359,16 @@ AzaleaTownRivalLossText:
 
 AzaleaTownEthanBeforeText:
 	text "ヒビキ:<PLAYER>！"
-	line "こんどはピカチュウだけ"
+	line "こんどはピカチュウ"
+	cont "だけ"
 	cont "じゃかたせないぞ！"
 	para "32ばん道路で"
-	line "電気がきかないウパー"
+	line "電気がきかないウパ"
+	cont "ー"
 	cont "をつかまえたんだ！"
-	para "たたかったばかりだが"
-	line "勝負だ！"
+	para "たたかったばかりだ"
+	line "が"
+	cont "勝負だ！"
 	done
 
 AzaleaTownEthanWinText:
@@ -367,14 +378,17 @@ AzaleaTownEthanWinText:
 
 AzaleaTownEthanLossText:
 	text "ヒビキ:やったあ！"
-	line "とっくんのせいかだ！"
+	line "とっくんのせいかだ"
+	cont "！"
 	done
 
 AzaleaTownEthanAfterText:
-	text "ヒビキ:さすがだな、"
-	line "チャンピオンには"
+	text "ヒビキ:さすがだな"
+	line "、"
+	cont "チャンピオンには"
 	para "まだかなわないや。"
-	line "もっときたえてくるよ！"
+	line "もっときたえてくる"
+	cont "よ！"
 	done
 
 AzaleaTownRocket1Text:
@@ -386,21 +400,24 @@ AzaleaTownRocket1Text:
 
 AzaleaTownRocket2Text:
 	text "おいしいシッポって"
-	line "しってるか？うまいぞ！"
+	line "しってるか？"
+	cont "うまいぞ！"
 	para "いいことを教えて"
 	line "やっただろ？"
 	done
 
 AzaleaTownGrampsTextBefore:
 	text "まちのヤドンたちが"
-	line "いなくなったんだ……"
+	line "いなくなったんだ…"
+	cont "…"
 	para "シッポがどこかで"
 	line "うられているという"
 	cont "うわさがあるんだ。"
 	done
 
 AzaleaTownGrampsTextAfter:
-	text "ヤドンがもどってきた。"
+	text "ヤドンがもどってき"
+	line "た。"
 	para "どこかでさぼって"
 	line "いただけなのかも"
 	cont "しれないね。"
@@ -410,7 +427,8 @@ AzaleaTownTeacherText:
 	text "ガンテツにボールを"
 	line "つくってもらいに"
 	para "きたのかい？"
-	line "そういう人がおおいよ"
+	line "そういう人がおおい"
+	cont "よ"
 	done
 
 AzaleaTownYoungsterText:
@@ -420,7 +438,8 @@ AzaleaTownYoungsterText:
 	line "じゃましていて"
 	cont "とおれないんだ。"
 	para "すみやのおじさんの"
-	line "ポケモンがいあいぎりで"
+	line "ポケモンがいあいぎ"
+	cont "りで"
 	cont "きってくれるよ。"
 	done
 
@@ -446,13 +465,16 @@ AzaleaTownKurtText1:
 
 AzaleaTownKurtText2:
 	text "<PLAYER>、"
-	line "ジーエスボールをかえすよ！"
+	line "ジーエスボールをか"
+	cont "えすよ！"
 	done
 
 AzaleaTownKurtText3:
 	text "ウバメのもりが"
-	line "どうしてさわがしいのか"
-	cont "みてきてくれないか？"
+	line "どうしてさわがしい"
+	cont "のか"
+	cont "みてきてくれないか"
+	cont "？"
 	done
 
 AzaleaTownSignText:
@@ -476,9 +498,11 @@ AzaleaGymSignText:
 
 SlowpokeWellSignText:
 	text "ヤドンのいど"
-	para "またのなをあまごいいど"
-	para "ヤドンがあくびをすると"
-	line "あめがふるという"
+	para "またのなをあまごい"
+	line "いど"
+	para "ヤドンがあくびをす"
+	line "ると"
+	cont "あめがふるという"
 	cont "いいつたえがある。"
 	para "記録では"
 	line "400ねんまえに"

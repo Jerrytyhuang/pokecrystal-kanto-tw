@@ -83,25 +83,33 @@ WillScript_WillBeforeText:
 	line "ようこそ！"
 	cont "<PLAYER>。"
 
-	para "しょうかい しよう。"
-	line "四天王のイツキだ。"
+	para "しょうかい"
+	line "しよう。"
+	cont "四天王のイツキだ。"
 
-	para "世界中で しゅぎょう"
-	line "して エスパータイプを"
-	cont "きたえあげた のだ。"
+	para "世界中で"
+	line "しゅぎょう"
+	cont "して エスパータイ"
+	cont "プを"
+	cont "きたえあげた"
+	cont "のだ。"
 
-	para "みとめられて とうとう"
-	line "四天王に なった。"
+	para "みとめられて"
+	line "とうとう"
+	cont "四天王に なった。"
 
-	para "もっと つよくなるぞ！"
+	para "もっと つよくなる"
+	line "ぞ！"
 
 	para "負ける ことなど"
-	line "かんがえて いない！"
+	line "かんがえて"
+	cont "いない！"
 	done
 
 WillScript_WillBeatenText:
-	text "し… しんじられない"
-	line "負ける なんて…"
+	text "し… しんじられな"
+	line "い"
+	cont "負ける なんて…"
 	done
 
 WillScript_WillDefeatText:
@@ -110,8 +118,10 @@ WillScript_WillDefeatText:
 	cont "すすむ のみだ。"
 
 	para "たたかい つづけて"
-	line "すべての トレーナーの"
-	cont "ちょうてんに たつぞ！"
+	line "すべての"
+	cont "トレーナーの"
+	cont "ちょうてんに"
+	cont "たつぞ！"
 
 	para "ゆけ <PLAYER>、"
 	line "四天王の 力を"

@@ -48,18 +48,23 @@ LavenderTownPokefanMText:
 	text "立派な建物だろう？"
 
 	para "カントーの"
-	line "ラジオとうなんだよ。"
+	line "ラジオとうなんだよ"
+	cont "。"
 	done
 
 LavenderTownTeacherText:
-	text "カントーにはすてきな"
-	line "ラジオ番組が多いのよ"
+	text "カントーにはすてき"
+	line "な"
+	cont "ラジオ番組が多いの"
+	cont "よ"
 	done
 
 LavenderTownGrampsText:
-	text "亡くなったポケモンの"
-	line "たましいをしのんで"
-	cont "みんなここに来るの。"
+	text "亡くなったポケモン"
+	line "の"
+	cont "たましいをしのんで"
+	cont "みんなここに来るの"
+	cont "。"
 	done
 
 LavenderTownYoungsterText:
@@ -67,7 +72,8 @@ LavenderTownYoungsterText:
 	line "起こすには"
 
 	para "ポケモンのふえだ。"
-	line "トレーナーなら常識さ"
+	line "トレーナーなら常識"
+	cont "さ"
 	done
 
 LavenderTownSignText:
@@ -91,8 +97,9 @@ VolunteerPokemonHouseSignText:
 SoulHouseSignText:
 	text "たましいの家"
 
-	para "ポケモンのたましいよ"
-	line "安らかにねむれ"
+	para "ポケモンのたましい"
+	line "よ"
+	cont "安らかにねむれ"
 	done
 
 LavenderTown_MapEvents:

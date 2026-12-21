@@ -225,10 +225,12 @@ FastShipB1FOnDutySailorText:
 
 	para "どこかでサボってる"
 	line "はずなんだ"
-	cont "まったくナマケモノだ"
+	cont "まったくナマケモノ"
+	cont "だ"
 
 	para "さがしにいきたいが"
-	line "みはりちゅうなんだ。"
+	line "みはりちゅうなんだ"
+	cont "。"
 	done
 
 FastShipB1FOnDutySailorRefusedText:
@@ -239,8 +241,9 @@ FastShipB1FOnDutySailorRefusedText:
 	done
 
 FastShipB1FOnDutySailorThanksText:
-	text "ありがとう、ぼうず！"
-	line "しっかりしかって"
+	text "ありがとう、"
+	line "ぼうず！"
+	cont "しっかりしかって"
 	cont "おい宝"
 	cont "もうサボらんぞ！"
 	done
@@ -253,10 +256,12 @@ FastShipB1FOnDutySailorSawLittleGirlText:
 	done
 
 FastShipB1FOnDutySailorDirectionsText:
-	text "このさきはしょくどう"
+	text "このさきはしょくど"
+	line "う"
 
 	para "おくのかいだんから"
-	line "せんちょうしつだぞ。"
+	line "せんちょうしつだぞ"
+	cont "。"
 	done
 
 SailorJeffSeenText:
@@ -266,7 +271,8 @@ SailorJeffSeenText:
 
 SailorJeffBeatenText:
 	text "かってもまけても"
-	line "きゅうけいは終わりだ"
+	line "きゅうけいは終わり"
+	cont "だ"
 	done
 
 SailorJeffAfterBattleText:
@@ -284,9 +290,11 @@ PicnickerDebraBeatenText:
 	done
 
 PicnickerDebraAfterBattleText:
-	text "ヤマブキにタマムシ…"
-	line "カントーには"
-	cont "おおきなまちが多いな"
+	text "ヤマブキにタマムシ"
+	line "…"
+	cont "カントーには"
+	cont "おおきなまちが多い"
+	cont "な"
 	done
 
 JugglerFritzSeenText:
@@ -299,8 +307,9 @@ JugglerFritzBeatenText:
 	done
 
 JugglerFritzAfterBattleText:
-	text "もうふねはこりごりだ"
-	line "つぎはリニアに"
+	text "もうふねはこりごり"
+	line "だ"
+	cont "つぎはリニアに"
 	cont "のるぞ！"
 	done
 
@@ -329,7 +338,8 @@ FisherJonahSeenText:
 	done
 
 FisherJonahBeatenText:
-	text "た、たいくつじゃない"
+	text "た、たいくつじゃな"
+	line "い"
 	done
 
 FisherJonahAfterBattleText:
@@ -348,18 +358,21 @@ BlackbeltWaiBeatenText:
 	done
 
 BlackbeltWaiAfterBattleText:
-	text "ジョウトにカラテおう"
-	line "がいなかったんだ。"
+	text "ジョウトにカラテお"
+	line "う"
+	cont "がいなかったんだ。"
 
-	para "どうくつでしゅぎょう"
-	line "してるらしいぞ。"
+	para "どうくつでしゅぎょ"
+	line "う"
+	cont "してるらしいぞ。"
 	done
 
 SailorKennethSeenText:
 	text "ふなのりだが"
 
 	para "ポケモンも育てて"
-	line "めざせチャンピオンだ"
+	line "めざせチャンピオン"
+	cont "だ"
 	cont "まだしゅぎょうが"
 	done
 
@@ -401,8 +414,10 @@ SchoolboyNateBeatenText:
 	done
 
 SchoolboyNateAfterBattleText:
-	text "ラジオを聞くとへんな"
-	line "でんぱがきこえるぞ。"
+	text "ラジオを聞くとへん"
+	line "な"
+	cont "でんぱがきこえるぞ"
+	cont "。"
 	cont "アルフのいせきに"
 	done
 
@@ -418,7 +433,8 @@ SchoolboyRickyBeatenText:
 SchoolboyRickyAfterBattleText:
 	text "ほんによったら"
 	line "そのせきばんは"
-	cont "ぜんぶで4まいあるぞ"
+	cont "ぜんぶで4まいある"
+	cont "ぞ"
 	done
 
 FastShipB1F_MapEvents:

@@ -22,7 +22,8 @@ CeruleanMart_CooltrainerF:
 
 CeruleanMart_CooltrainerMText:
 	text "ハナダみさきには"
-	line "トレーナーがいっぱい。"
+	line "トレーナーがいっぱ"
+	cont "い。"
 
 	para "みんなうでだめしを"
 	line "したいんだろうね。"
@@ -30,7 +31,8 @@ CeruleanMart_CooltrainerMText:
 
 CeruleanMart_CooltrainerFText:
 	text "このまちでやつらに"
-	line "かてるのはカスミくらい"
+	line "かてるのはカスミく"
+	cont "らい"
 	cont "だろうね。"
 	done
 

@@ -163,17 +163,20 @@ ChuckIntroText1:
 	done
 
 ChuckIntroText2:
-	text "シジマ「せやあっ！」"
-	line "……"
+	text "シジマ「せやあっ！"
+	line "」"
+	cont "……"
 
 	para "おおおっ！"
 	done
 
 ChuckIntroText3:
-	text "どうだ！おどろいたか！"
+	text "どうだ！おどろいた"
+	line "か！"
 
 	para "なに？"
-	line "ポケモンに関係ない？"
+	line "ポケモンに関係ない"
+	cont "？"
 	cont "それもそうだな！"
 
 	para "よし、勝負だ！"
@@ -184,23 +187,27 @@ ChuckLossText:
 	line "おれが負けた？"
 
 	para "やるじゃないか！"
-	line "お前はショックバッジ"
+	line "お前はショックバッ"
+	cont "ジ"
 	cont "にふさわしいぞ！"
 	done
 
 GetStormBadgeText:
 	text "<PLAYER>は"
-	line "ショックバッジを得た"
+	line "ショックバッジを得"
+	cont "た"
 	done
 
 ChuckExplainBadgeText:
 	text "ショックバッジで"
-	line "効果んしたポケモンも"
+	line "効果んしたポケモン"
+	cont "も"
 	cont "レベル70まで"
 	cont "言うことを聞くぞ。"
 
 	para "さらに外でも"
-	line "そらをとぶが使える！"
+	line "そらをとぶが使える"
+	cont "！"
 
 	para "これも持ってけ！"
 	done
@@ -222,12 +229,14 @@ ChuckAfterText:
 	line "！"
 
 	para "今日からおれは"
-	line "1日24時間修行するぞ"
+	line "1日24時間修行する"
+	cont "ぞ"
 	done
 
 BlackbeltYoshiSeenText:
 	text "おれとポケモンには"
-	line "かたいきずながある。"
+	line "かたいきずながある"
+	cont "。"
 
 	para "このきずなは絶対に"
 	line "くだけやしない！"
@@ -239,27 +248,32 @@ BlackbeltYoshiBeatenText:
 
 BlackbeltYoshiAfterText:
 	text "お前とポケモンにも"
-	line "強いきずながあるよう"
+	line "強いきずながあるよ"
+	cont "う"
 	cont "だな！"
 	done
 
 BlackbeltLaoSeenText:
-	text "おれたちかくとう家に"
-	line "おそれるものなし！"
+	text "おれたちかくとう家"
+	line "に"
+	cont "おそれるものなし！"
 	done
 
 BlackbeltLaoBeatenText:
-	text "なんたるしょうげき！"
+	text "なんたるしょうげき"
+	line "！"
 	done
 
 BlackbeltLaoAfterText:
 	text "かくとうタイプは"
-	line "エスパーがにがてだ……"
+	line "エスパーがにがてだ"
+	cont "……"
 	done
 
 BlackbeltNobSeenText:
 	text "問答無用。"
-	line "こぶしで語り合おうぜ！"
+	line "こぶしで語り合おう"
+	cont "ぜ！"
 	done
 
 BlackbeltNobBeatenText:
@@ -273,7 +287,8 @@ BlackbeltNobAfterText:
 
 BlackbeltLungSeenText:
 	text "おれのてっけんが"
-	line "お前をふんさいするぜ！"
+	line "お前をふんさいする"
+	cont "ぜ！"
 	done
 
 BlackbeltLungBeatenText:

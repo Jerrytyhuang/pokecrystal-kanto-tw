@@ -267,10 +267,12 @@ IndigoPlateauPokecenter1FCooltrainerMText:
 	cont "まちうけている。"
 
 	para "ぜんいんに"
-	line "かたなくてはならない。"
+	line "かたなくてはならな"
+	cont "い。"
 
 	para "まけたら"
-	line "最初からやりなおしだ！"
+	line "最初からやりなおし"
+	cont "だ！"
 	done
 
 PlateauEthanText1:
@@ -284,33 +286,40 @@ PlateauEthanText1:
 
 PlateauEthanWinText:
 	text "ヒビキ「うーん……"
-	line "やっぱりかてないか！"
+	line "やっぱりかてないか"
+	cont "！"
 	done
 
 PlateauEthanLoseText:
 	text "ヒビキ「やったぜ！"
-	line "オレのポケモン最高！"
+	line "オレのポケモン最高"
+	cont "！"
 	done
 
 PlateauEthanText2:
-	text "ヒビキ「ふう、楽しい"
-	line "勝負だったぜ！"
+	text "ヒビキ「ふう、"
+	line "楽しい"
+	cont "勝負だったぜ！"
 	para "四天王相手に"
-	line "おおあばれしてこいよ！"
+	line "おおあばれしてこい"
+	cont "よ！"
 	done
 
 PlateauRivalText1:
 	text "まてよ。"
 
-	para "今からポケモンリーグに"
-	line "ちょうせんするのか？"
+	para "今からポケモンリー"
+	line "グに"
+	cont "ちょうせんするのか"
+	cont "？"
 
 	para "そうはさせないぜ。"
 	line "とめてやるぜ。"
 
 	para "きたえあげた"
 	line "オレのポケモンで"
-	cont "こてんぱんにするぜ。"
+	cont "こてんぱんにするぜ"
+	cont "。"
 
 	para "<PLAYER>！"
 	line "勝負だ！"
@@ -319,12 +328,14 @@ PlateauRivalText1:
 PlateauRivalWinText:
 	text "……"
 
-	para "…くそっ…負けたか…"
+	para "…くそっ…"
+	line "負けたか…"
 	done
 
 PlateauRivalText2:
 	text "……ちくしょう……"
-	line "まだかてないのか……"
+	line "まだかてないのか…"
+	cont "…"
 
 	para "オレ……もっと"
 	line "ポケモンのことを"
@@ -340,30 +351,36 @@ PlateauRivalLoseText:
 	line "仲間といっしょなら"
 
 	para "きっと"
-	line "チャンピオンになれるぜ"
+	line "チャンピオンになれ"
+	cont "るぜ"
 	done
 
 TeleportGuyText1:
 	text "おっ！四天王に"
-	line "ちょうせんするのか？"
+	line "ちょうせんするのか"
+	cont "？"
 	cont "準備はいいのか？"
 
-	para "もっときたえたいなら"
-	line "いいことがあるぜ。"
+	para "もっときたえたいな"
+	line "ら"
+	cont "いいことがあるぜ。"
 
 	para "オレのケーシィが"
 	line "てつだうぞ。"
 
 	para "テレポートで"
-	line "いえまでおくってやる。"
+	line "いえまでおくってや"
+	cont "る。"
 
-	para "いまから変えるかい？"
+	para "いまから変えるかい"
+	line "？"
 	done
 
 TeleportGuyYesText:
 	text "よしよし。"
 	line "いえのことを"
-	cont "おもいうかべろよ……"
+	cont "おもいうかべろよ…"
+	cont "…"
 	done
 
 TeleportGuyNoText:
@@ -372,7 +389,8 @@ TeleportGuyNoText:
 	done
 
 AbraText:
-	text "ケーシィ「ケ…シィ…"
+	text "ケーシィ「ケ…"
+	line "シィ…"
 	done
 
 IndigoPlateauPokecenter1F_MapEvents:

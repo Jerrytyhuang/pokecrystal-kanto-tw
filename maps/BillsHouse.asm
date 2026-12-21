@@ -210,12 +210,15 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "ん？マサキを知ってる"
-	line "わたしの孫じゃよ。"
+	text "ん？マサキを知って"
+	line "る"
+	cont "わたしの孫じゃよ。"
 
 	para "いまジョウトで"
-	line "パソコンの仕事じゃ。"
-	cont "わしが留守番し取る。"
+	line "パソコンの仕事じゃ"
+	cont "。"
+	cont "わしが留守番し取る"
+	cont "。"
 	done
 
 BillsGrandpaAskToSeeMonText:
@@ -252,7 +255,8 @@ BillsGrandpaTokenOfAppreciationText:
 	done
 
 BillsGrandpaComeAgainText:
-	text "また遊びにきてくれ。"
+	text "また遊びにきてくれ"
+	line "。"
 	done
 
 BillsGrandpaShownAllThePokemonText:
@@ -261,19 +265,22 @@ BillsGrandpaShownAllThePokemonText:
 	cont "くれてありがとう。"
 
 	para "今日は楽しかった。"
-	line "長生きはするものじゃ"
+	line "長生きはするものじ"
+	cont "ゃ"
 	done
 
 BillsGrandpaWrongPokemonText:
 	text "ん？"
 
 	para "うわさに聞いたのと"
-	line "ちがうみたいじゃな。"
+	line "ちがうみたいじゃな"
+	cont "。"
 	done
 
 BillsGrandpaLickitungText:
 	text "孫のマサキから"
-	line "ベロの長いポケモンが"
+	line "ベロの長いポケモン"
+	cont "が"
 	cont "いると聞いたぞ。"
 	done
 
@@ -287,20 +294,23 @@ BillsGrandpaOddishText:
 
 BillsGrandpaStaryuText:
 	text "体の中に赤い玉が"
-	line "ある海辺のポケモンを"
+	line "ある海辺のポケモン"
+	cont "を"
 	cont "知っておるか？"
 
 	para "星みたいな形で"
 	line "夜に出るらしい"
 	cont "ポケモンじゃ。"
 
-	para "一度見てみたいのう。"
+	para "一度見てみたいのう"
+	line "。"
 	done
 
 BillsGrandpaGrowlitheText:
 	text "トレーナーに忠実な"
 	line "ポケモンがいると"
-	cont "マサキが言ってたぞ。"
+	cont "マサキが言ってたぞ"
+	cont "。"
 
 	para "ほえるのが"
 	line "得意らしいのう。"
@@ -312,16 +322,19 @@ BillsGrandpaVulpixText:
 	cont "いるらしいぞ。"
 
 	para "そんなかわいい子を"
-	line "いだいてみたいのう。"
+	line "いだいてみたいのう"
+	cont "。"
 	done
 
 BillsGrandpaPichuText:
 	text "すごく人気の"
 	line "あの"
-	cont "ポケモン知ってるか？"
+	cont "ポケモン知ってるか"
+	cont "？"
 
 	para "黄色い体で"
-	line "赤いほっぺの子じゃ。"
+	line "赤いほっぺの子じゃ"
+	cont "。"
 
 	para "進化する前の姿を"
 	line "見てみたいのう。"

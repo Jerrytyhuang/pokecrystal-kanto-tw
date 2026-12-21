@@ -276,7 +276,8 @@ CooltrainermJakeBeatenText:
 CooltrainermJakeAfterBattleText:
 	text "リーグで勝つのは"
 	line "そう簡単じゃない。"
-	para "もっときたえないとな。"
+	para "もっときたえないと"
+	line "な。"
 	para "リーグの四天王は"
 	line "ジムリーダーよりも"
 	cont "強いらしいぞ。"
@@ -296,7 +297,8 @@ CooltrainermGaven3BeatenText:
 CooltrainermGavenAfterText:
 	text "ポケモンリーグへ"
 	line "行くには"
-	cont "チャンピオンロードだ"
+	cont "チャンピオンロード"
+	cont "だ"
 	para "だがそこは"
 	line "とてもけわしい道。"
 	para "めったに人が"
@@ -305,7 +307,8 @@ CooltrainermGavenAfterText:
 
 CooltrainerfJoyceSeenText:
 	text "ここまで来たなら"
-	line "かなり強いんだろうな"
+	line "かなり強いんだろう"
+	cont "な"
 	para "この勝負で"
 	line "全力を出すぜ！"
 	done
@@ -316,20 +319,24 @@ CooltrainerfJoyceBeatenText:
 	done
 
 CooltrainerfJoyceAfterBattleText:
-	text "8人のジムリーダーを"
-	line "たおして"
-	cont "自信があったんだが。"
+	text "8人のジムリーダー"
+	line "を"
+	cont "たおして"
+	cont "自信があったんだが"
+	cont "。"
 	para "次はもっと"
 	line "がんばらなきゃな。"
 	done
 
 CooltrainerfBeth1SeenText:
 	text "シルバーっていう"
-	line "トレーナーに負けた。"
+	line "トレーナーに負けた"
+	cont "。"
 	para "たしかに強い"
 	line "だけど……"
 	para "勝つためなら手段を"
-	line "選ばないみたいだった"
+	line "選ばないみたいだっ"
+	cont "た"
 	para "あの子のポケモンが"
 	line "かわいそうだわ。"
 	done
@@ -347,7 +354,8 @@ CooltrainerfBethAfterText:
 
 PsychicRichardSeenText:
 	text "わあ バッジを"
-	line "たくさん持ってるね！"
+	line "たくさん持ってるね"
+	cont "！"
 	cont "感心したわ。"
 	para "でもバッジを集めた"
 	line "だけで満足"
@@ -368,8 +376,9 @@ PsychicRichardAfterBattleText:
 FisherScottSeenText:
 	text "今日は調子が"
 	line "ばつぐんなんだ！"
-	para "チャンピオンにだって"
-	line "勝てそうだよ！"
+	para "チャンピオンにだっ"
+	line "て"
+	cont "勝てそうだよ！"
 	done
 
 FisherScottBeatenText:
@@ -380,7 +389,8 @@ FisherScottBeatenText:
 FisherScottAfterBattleText:
 	text "つりと同じで"
 	line "ポケモン勝負も"
-	cont "あきらめたら終わりだ"
+	cont "あきらめたら終わり"
+	cont "だ"
 	done
 
 Route26SignText:
