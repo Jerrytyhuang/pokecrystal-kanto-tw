@@ -54,7 +54,7 @@ GoldenrodDeptStore4FBugCatcherText:
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
-	text "通信効果んで"
+	text "通信交換で"
 	line "進化するポケモンも"
 	cont "いる"
 	para "ゴーリキー、"

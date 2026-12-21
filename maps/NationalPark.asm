@@ -408,7 +408,7 @@ SchoolboyJackTradeMonText:
 	cont "{d:NUM_TMS}種ある"
 	cont "。"
 
-	para "効果んしたポケモン"
+	para "交換したポケモン"
 	line "は"
 	cont "育ちが早いんだよ。"
 	done

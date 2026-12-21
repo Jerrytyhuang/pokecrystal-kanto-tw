@@ -11,13 +11,14 @@ VermilionHMHouseG1GentlemanScript:
 	jumptextfaceplayer VermilionHMHouseG1GentlemanScriptText
 
 VermilionHMHouseG1GentlemanScriptText:
-	text "ポケモンが 秘伝技を"
-	line "覚えると"
-	cont "わすれさせる ことが"
-	cont "できないんじゃ。"
-	para "おぼえさせる まえに"
-	line "よく"
-	cont "かんがえるんだぞ。"
+	text "ポケモンが"
+	line "秘伝技を覚えるとわ"
+	cont "すれさせる"
+	cont "ことができないん"
+	cont "じゃ。"
+	para "おぼえさせる"
+	line "まえによくかんがえ"
+	cont "るんだぞ。"
 	done
 VermilionHMHouseEra1_MapEvents:
 	db 0, 0 ; filler

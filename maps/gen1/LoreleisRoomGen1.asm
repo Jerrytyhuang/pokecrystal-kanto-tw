@@ -78,9 +78,9 @@ LoreleiG1IntroText:
 	line "ポケモンリーグへ！"
 	para "わたしは四天王の"
 	line "カンナよ！"
-	para "氷タイプの"
-	line "ポケモンなら"
-	cont "わたしは負けないわ！"
+	para "氷タイプのポケモン"
+	line "ならわたしは負けな"
+	cont "いわ！"
 	para "氷の技は"
 	line "強力なのよ！"
 	para "あなたのポケモンも"
@@ -100,10 +100,10 @@ LoreleiG1AfterText:
 	text "思ったより"
 	line "手ごわいようね！"
 	cont "さあ進みなさい！"
-	para "でもポケモンリーグの"
-	line "本当のおそろしさは"
-	cont "これから味わうことに"
-	cont "なるわよ！"
+	para "でもポケモンリーグ"
+	line "の本当のおそろしさ"
+	cont "はこれから味わうこ"
+	cont "とになるわよ！"
 	done
 
 E4G1DontRunAwayText:

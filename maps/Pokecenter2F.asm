@@ -805,7 +805,7 @@ Text_BattleReceptionistMobile:
 Text_TradeReceptionistMobile:
 	text "通信ケーブルと"
 	line "モバイルのどちらで"
-	cont "効果んしますか？"
+	cont "交換しますか？"
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
@@ -828,9 +828,9 @@ Text_TradeReceptionistIntro:
 	line "ようこそ。"
 
 	para "こちらではお友達と"
-	line "効果んができます。"
+	line "交換ができます。"
 
-	para "効果んしますか？"
+	para "交換しますか？"
 	done
 
 Text_TimeCapsuleReceptionistIntro:
@@ -838,10 +838,10 @@ Text_TimeCapsuleReceptionistIntro:
 	line "ようこそ。"
 
 	para "かこの世界と"
-	line "効果んができます。"
+	line "交換ができます。"
 
 	para "じくうをこえた"
-	line "効果んをしますか？"
+	line "交換をしますか？"
 	done
 
 YourFriendIsNotReadyText:
@@ -936,7 +936,7 @@ Text_TimeCapsuleClosed:
 	done
 
 Text_TradeRoomClosed:
-	text "調整中の効果んマシ"
+	text "調整中の交換マシ"
 	line "ン"
 	cont "ただいま調整中"
 	done

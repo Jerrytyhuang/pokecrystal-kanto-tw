@@ -151,7 +151,7 @@ CeladonGameCornerReceptionistText:
 
 	para "となりの買うんたー"
 	line "で"
-	cont "けいひんと効果ん。"
+	cont "けいひんと交換。"
 	done
 
 CeladonGameCornerPokefanMText:

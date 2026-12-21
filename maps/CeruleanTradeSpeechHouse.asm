@@ -32,7 +32,7 @@ CeruleanTradeSpeechHouseZubatScript:
 	end
 
 CeruleanTradeSpeechHouseGrannyText:
-	text "しゅじんは効果んし"
+	text "しゅじんは交換し"
 	line "た"
 	cont "ポケモンと毎日"
 	cont "たのしく暮らしてる"

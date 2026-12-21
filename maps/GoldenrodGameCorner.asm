@@ -322,7 +322,7 @@ GoldenrodGameCornerCardFlipMachineScript:
 GoldenrodGameCornerPrizeVendorIntroText:
 	text "いらっしゃいませ！"
 	para "こちらでコインを"
-	line "景品と効果んします"
+	line "景品と交換します"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
@@ -333,7 +333,8 @@ GoldenrodGameCornerPrizeVendorWhichPrizeText:
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
 	text "@"
 	text_ram wStringBuffer3
-	text "でいいですか？"
+	text "でいいで"
+	line "すか？"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:

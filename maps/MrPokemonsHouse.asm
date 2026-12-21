@@ -311,11 +311,11 @@ MrPokemonText_GimmeTheScale:
 	para "めずらしい！"
 	line "ほ、ほしいなあ……"
 	para "<PLAY_G>、"
-	line "わたしと効果ん"
+	line "わたしと交換"
 	cont "してくれないかい？"
 	para "オーキド博士に"
 	line "もらったがくしゅう"
-	cont "そうちと効果んだ。"
+	cont "そうちと交換だ。"
 	done
 
 MrPokemonText_Disappointed:

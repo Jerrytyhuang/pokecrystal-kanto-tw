@@ -1,19 +1,22 @@
 DerekAnswerPhoneText:
-	text "やあ <PLAY_G>かな？"
+	text "やあ <PLAY_G>か"
+	line "な？"
 
 	para "おはようピカ。"
 	line "元気ピカ？"
 	done
 
 DerekAnswerPhoneDayText:
-	text "やあ <PLAY_G>かな？"
+	text "やあ <PLAY_G>か"
+	line "な？"
 
 	para "こんにちはピカ。"
 	line "元気ピカ？"
 	done
 
 DerekAnswerPhoneNiteText:
-	text "やあ <PLAY_G>かな？"
+	text "やあ <PLAY_G>か"
+	line "な？"
 
 	para "こんばんはピカ。"
 	line "元気ピカ？"
@@ -58,6 +61,7 @@ DerekGenericText:
 	para "が わらったんだ！"
 	line "！"
 
-	para "気持ちが つうじてる"
-	line "からに ちがいない！"
+	para "気持ちが"
+	line "つうじてるからに"
+	cont "ちがいない！"
 	done

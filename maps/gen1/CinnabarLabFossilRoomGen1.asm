@@ -103,9 +103,9 @@ CinnabarLabFossilRoomG1NoFossilText:
 CinnabarLabFossilRoomG1HelixText:
 	text "おお！それは"
 	line "カイの化石じゃ！"
-	para "ぜつめつした"
-	line "ポケモン オムナイト"
-	cont "の化石じゃぞ！"
+	para "ぜつめつしたポケモ"
+	line "ン オムナイトの化"
+	cont "石じゃぞ！"
 	para "わしの復活マシンで"
 	line "そのポケモンを"
 	cont "生き返らせるぞ！"

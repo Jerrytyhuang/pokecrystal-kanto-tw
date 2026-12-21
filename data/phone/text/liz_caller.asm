@@ -1,31 +1,37 @@
 LizMonAlwaysWantsToNuzzleText:
-	text "ああ、きいてよ。"
-	line "ほんと なんだから。"
+	text "ああ、きいてよ。ほ"
+	line "んと なんだから。"
 
 	para "わたしの @"
 	text_ram wStringBuffer4
 	text_start
-	line "すごく かわいいの！"
+	line "すごく"
+	cont "かわいいの！"
 
-	para "いつも ほっぺを"
-	line "すりすり してくるの！"
+	para "いつも"
+	line "ほっぺをすりすり"
+	cont "してくるの！"
 	done
 
 LizDefeatedMonText:
-	text "それにね、えーっと…"
+	text "それにね、えーっ"
+	line "と…"
 
 	para "さっき いちげきで"
 	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
-	text "たおした んだから。"
+	text "たおした"
+	cont "んだから。"
 
-	para "ちょっと かわいそう"
-	line "だった けどね。"
+	para "ちょっと"
+	line "かわいそうだった"
+	cont "けどね。"
 	done
 
 LizLostAMonText:
-	text "それにね、えーっと…"
+	text "それにね、えーっ"
+	line "と…"
 
 	para "さっき きれいな"
 	line "ポケモンを"
@@ -33,9 +39,10 @@ LizLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "みたのに 電話中で"
-	line "にげられ ちゃった。"
-	cont "もう くやしいっ！"
+	para "みたのに"
+	line "電話中でにげられ"
+	cont "ちゃった。もう"
+	cont "くやしいっ！"
 	done
 
 LizBattleRematchText:
@@ -51,18 +58,21 @@ LizBattleRematchText:
 	text_start
 	line "まってるね。"
 
-	para "ついたら よんでね！"
+	para "ついたら"
+	line "よんでね！"
 	done
 
 LizWrongNumberText:
 	text "もしもし タニア？"
 	line "ユウコ だけど。"
 
-	para "元気？ わたしは"
-	line "ひま すぎて たいへん！"
+	para "元気？"
+	line "わたしはひま"
+	cont "すぎて たいへん！"
 
 	para "あれ… まちがえた？"
-	line "あっ ごめんなさい！"
+	line "あっ ごめんなさ"
+	cont "い！"
 	done
 
 LizHangUpText:
@@ -73,59 +83,65 @@ LizHangUpText:
 LizRuinsOfAlphGossipText:
 	text "きいて、きいて！"
 
-	para "アルフの いせきで"
-	line "ラジオを きいてたら、"
+	para "アルフの"
+	line "いせきでラジオを"
+	cont "きいてたら、"
 
-	para "へん な でんぱが"
-	line "はいってきた のよ！"
-	cont "。"
+	para "へん な"
+	line "でんぱがはいってき"
+	cont "た のよ！。"
 
-	para "あれ なんだったの？"
-	line "こわかった わぁ！"
+	para "あれ なんだった"
+	line "の？こわかった"
+	cont "わぁ！"
 	done
 
 LizFalknerGossipText:
 	text "きいて、きいて！"
 
-	para "キキョウジムの ハヤト"
-	line "かっこいい よね？"
-	cont "？"
+	para "キキョウジムの"
+	line "ハヤトかっこいい"
+	cont "よね？？"
 
-	para "でも しゅぎょう中の"
-	line "お父さんは もっと"
-	cont "かっこいい んだって。"
+	para "でも しゅぎょう中"
+	line "のお父さんは"
+	cont "もっとかっこいい"
+	cont "んだって。"
 
-	para "あって みたいなあ。"
-	line "！"
+	para "あって"
+	line "みたいなあ。！"
 	done
 
 LizEarlGossipText:
 	text "きいて、きいて！"
 
-	para "キキョウの じゅくの"
-	line "ハジメ せんせいを"
-	cont "しってる？"
+	para "キキョウの"
+	line "じゅくのハジメ"
+	cont "せんせいをしって"
+	cont "る？"
 
-	para "はしりながら くるくる"
-	line "まわって いたの。"
-	cont "おかしかった わ！"
+	para "はしりながら"
+	line "くるくるまわって"
+	cont "いたの。おかしかっ"
+	cont "た わ！"
 	done
 
 LizSurfPikachuGossipText:
 	text "きいて、きいて！"
 
-	para "ポケモンの ぬいぐるみ"
-	line "あつめて いるの。"
+	para "ポケモンの"
+	line "ぬいぐるみあつめて"
+	cont "いるの。"
 
-	para "でも なみのり"
-	line "ピカチュウが ないの。"
+	para "でも なみのりピカ"
+	line "チュウが ないの。"
 
-	para "友達も もってない"
-	line "めずらしい みたい。"
-	cont "！"
+	para "友達も"
+	line "もってないめずらし"
+	cont "い みたい。！"
 
-	para "てに いれたら"
-	line "みんなに じまんするの"
+	para "てに いれたらみん"
+	line "なに じまんするの"
 	done
 
 LizMooMooMilkGossipText:
@@ -134,42 +150,48 @@ LizMooMooMilkGossipText:
 	para "モーモーミルクって"
 	line "？"
 
-	para "モーモーぼくじょうで"
-	line "変える んだって。"
+	para "モーモーぼくじょう"
+	line "で変える"
+	cont "んだって。"
 
-	para "けんこうに いいし"
-	line "びようにも いいのよ。"
-	cont "飲んで みたいなあ。"
-	cont "おいしい だろうな！"
+	para "けんこうに"
+	line "いいしびようにも"
+	cont "いいのよ。飲んで"
+	cont "みたいなあ。おいし"
+	cont "い だろうな！"
 	done
 
 LizSalonGossipText:
 	text "きいて、きいて！"
 
-	para "コガネに 今日だいの"
-	line "びようしつが あるの。"
-	cont "。"
+	para "コガネに"
+	line "今日だいのびようし"
+	cont "つが あるの。。"
 
-	para "おにいちゃんは うまい"
-	line "けど おとうとは…"
+	para "おにいちゃんは"
+	line "うまいけど"
+	cont "おとうとは…"
 
-	para "でも たまに おとうと"
-	line "のほうが うまいのよ。"
+	para "でも たまに"
+	line "おとうとのほうが"
+	cont "うまいのよ。"
 
-	para "いつも どちらにするか"
-	line "まよっちゃう のよね。"
-	cont "……"
+	para "いつも"
+	line "どちらにするかま"
+	cont "よっちゃう"
+	cont "のよね。……"
 	done
 
 LizWhitneyGossipText:
 	text "きいて、きいて！"
 
-	para "コガネジムの アカネ、"
-	line "はじめた ばかり"
-	cont "なんだって！"
+	para "コガネジムの"
+	line "アカネ、はじめた"
+	cont "ばかりなんだって！"
 
-	para "なのに もう"
-	line "ジムリーダー なんて！"
+	para "なのに"
+	line "もうジムリーダー"
+	cont "なんて！"
 
 	para "きっと さいのう"
 	line "あるんだ ろうね。"
@@ -178,12 +200,12 @@ LizWhitneyGossipText:
 LizBugCatchingContestGossipText:
 	text "きいて、きいて！"
 
-	para "自然こうえんの"
-	line "むしとりたいかいは？"
+	para "自然こうえんのむし"
+	line "とりたいかいは？"
 
-	para "いちど でたけど"
-	line "キャタピーだけだった"
-	cont "。"
+	para "いちど"
+	line "でたけどキャタピー"
+	cont "だけだった。"
 
 	para "でもね、きいてよ！"
 
@@ -200,11 +222,12 @@ LizBeautifulTrainerGossipText:
 	text_ram wStringBuffer4
 	text "！"
 
-	para "みたの。わたしも"
-	line "あんなふうに きれいな"
-	cont "@"
+	para "みたの。わたしもあ"
+	line "んなふうに"
+	cont "きれいな@"
 	text_ram wStringBuffer4
-	text "に なりたいな。"
+	text "に なり"
+	cont "たいな。"
 	done
 
 LizForgotGossipText:
@@ -213,8 +236,8 @@ LizForgotGossipText:
 	para "えーっと… あれ？"
 	line "！"
 
-	para "わすれ ちゃったわ。"
-	line "！"
+	para "わすれ"
+	line "ちゃったわ。！"
 	done
 
 LizFawningOverMonText:
@@ -240,12 +263,14 @@ LizFawningOverMonText:
 	para "はぁ… すてき…"
 	line "かわいい…"
 
-	para "…あら！ もうこんな"
-	line "時間！ ながばなしね"
+	para "…あら！"
+	line "もうこんな時間！"
+	cont "ながばなしね"
 
-	para "おしゃべり に つきあわ"
-	line "せて ごめんね！"
-	cont "おはなし だいすき！"
+	para "おしゃべり に"
+	line "つきあわせて"
+	cont "ごめんね！おはなし"
+	cont "だいすき！"
 	done
 
 LizReminderText:

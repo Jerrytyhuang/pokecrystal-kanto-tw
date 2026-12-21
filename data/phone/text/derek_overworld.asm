@@ -1,7 +1,8 @@
 DerekAskNumber1Text:
-	text "わあ！ピカチュウだ！"
-	line "ふわふわでやわらかくて"
-	cont "かわいいなあ！"
+	text "わあ！ピカチュウ"
+	line "だ！ふわふわでやわ"
+	cont "らかくてかわいいな"
+	cont "あ！"
 
 	para "友達になろうよ！"
 	line "ピカチュウすきに"
@@ -23,8 +24,8 @@ DerekAskNumber2Text:
 	done
 
 DerekNumberAcceptedText:
-	text "ピカチュウさいこう！"
-	line "なにかあったら"
+	text "ピカチュウさいこ"
+	line "う！なにかあったら"
 	cont "電話するからね。"
 	done
 
@@ -36,14 +37,14 @@ DerekNumberDeclinedText:
 	done
 
 DerekPhoneFullText:
-	text "ちょっと！電話ちょう"
-	line "がいっぱいだぞ！"
+	text "ちょっと！電話ちょ"
+	line "うがいっぱいだぞ！"
 	done
 
 DerekGiftText:
-	text "探してたんだ！"
-	line "ほら、これをみてくれ！"
-	cont "これなんだ！"
+	text "探してたんだ！ほ"
+	line "ら、これをみてく"
+	cont "れ！これなんだ！"
 
 	para "きみのピカチュウも"
 	line "きっとよろこぶと"
@@ -51,7 +52,8 @@ DerekGiftText:
 	done
 
 DerekPackFullText:
-	text "おっといっぱいだね。"
-	line "あとでかならず"
-	cont "とりにきてくれよな。"
+	text "おっといっぱいだ"
+	line "ね。あとでかならず"
+	cont "とりにきてくれよ"
+	cont "な。"
 	done

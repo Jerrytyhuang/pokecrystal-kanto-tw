@@ -438,7 +438,7 @@ RadioTower1FLuckyChannelSignText:
 	para "アイディー番号で賞"
 	line "品を"
 	cont "当てよう！"
-	para "どんどん効果んして"
+	para "どんどん交換して"
 	line "いろんなアイディー"
 	cont "番号を"
 	cont "集めよう！"

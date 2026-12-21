@@ -109,9 +109,10 @@ TrainerRoute21G1DBeatenText:
 	done
 
 TrainerRoute21G1DAfterText:
-	text "トゲの うきわにでも"
-	line "みえるのか？"
-	cont "あっち いけ！"
+	text "トゲの"
+	line "うきわにでもみえる"
+	cont "のか？あっち"
+	cont "いけ！"
 	done
 
 TrainerRoute21G1ESeenText:
@@ -126,13 +127,13 @@ TrainerRoute21G1EBeatenText:
 	done
 
 TrainerRoute21G1EAfterText:
-	text "その ポケモン"
-	line "どこで つかまえた？"
+	text "その ポケモンどこ"
+	line "で つかまえた？"
 	done
 
 TrainerRoute21G1FSeenText:
-	text "トライアスロンに"
-	line "さんかちゅう だぜ！"
+	text "トライアスロンにさ"
+	line "んかちゅう だぜ！"
 	done
 
 TrainerRoute21G1FBeatenText:
@@ -148,8 +149,9 @@ TrainerRoute21G1FAfterText:
 	done
 
 TrainerRoute21G1GSeenText:
-	text "ああっ たいようと"
-	line "海風が 気持ちいい！"
+	text "ああっ"
+	line "たいようと海風が"
+	cont "気持ちいい！"
 	done
 
 TrainerRoute21G1GBeatenText:
@@ -168,13 +170,13 @@ TrainerRoute21G1HSeenText:
 	done
 
 TrainerRoute21G1HBeatenText:
-	text "すまん！"
-	line "わざとじゃ ないんだ！"
+	text "すまん！わざとじゃ"
+	line "ないんだ！"
 	done
 
 TrainerRoute21G1HAfterText:
-	text "ぜんぜん つれなくて"
-	line "イライラ"
+	text "ぜんぜん"
+	line "つれなくてイライラ"
 	cont "してたんだ。"
 	done
 
@@ -184,13 +186,14 @@ TrainerRoute21G1ISeenText:
 	done
 
 TrainerRoute21G1IBeatenText:
-	text "いい"
-	line "ひまつぶしに なった。"
+	text "いいひまつぶしに"
+	line "なった。"
 	done
 
 TrainerRoute21G1IAfterText:
-	text "おおっ まて！"
-	line "きたぞ！ やったあ！"
+	text "おおっ"
+	line "まて！きたぞ！"
+	cont "やったあ！"
 	done
 Route21Gen1_MapEvents:
 	db 0, 0 ; filler

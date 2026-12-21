@@ -1,8 +1,8 @@
 TullyAskNumber1Text:
-	text "やあ、きみも"
-	line "さい今日 めざすか？"
-	cont "おれと おなじだな！"
-	cont "仲間 だぜ！"
+	text "やあ、きみもさい今"
+	line "日 めざすか？おれ"
+	cont "と おなじだな！仲"
+	cont "間 だぜ！"
 
 	para "みずべで 道具を"
 	line "ひろったら わけて"
@@ -22,8 +22,9 @@ TullyAskNumber2Text:
 	done
 
 TullyNumberAcceptedText:
-	text "いいもの ひろったら"
-	line "電話 するよ。"
+	text "いいもの"
+	line "ひろったら電話"
+	cont "するよ。"
 	done
 
 TullyNumberDeclinedText:
@@ -35,8 +36,9 @@ TullyPhoneFullText:
 	text "電話ちょうが"
 	line "。"
 
-	para "いっぱい だね。"
-	line "あけて きてくれよ。"
+	para "いっぱい"
+	line "だね。あけて"
+	cont "きてくれよ。"
 	done
 
 TullyRematchText:
@@ -56,8 +58,9 @@ TullyGiftText:
 	done
 
 TullyPackFullText:
-	text "リュック いっぱいか？"
+	text "リュック"
+	line "いっぱいか？"
 
-	para "あとで とりにきてな。"
-	line "。"
+	para "あとで"
+	line "とりにきてな。。"
 	done

@@ -1021,8 +1021,8 @@ ElmText_PokegearPhone:
 
 ElmText_Accepted:
 	text "えらべばいいよ。"
-	para "ありがとう<PLAY_G>！"
-	line "本当に"
+	para "ありがとう"
+	line "<PLAY_G>！本当に"
 	done
 
 ElmText_Refused:
@@ -1317,10 +1317,11 @@ ShowElmTogepiText3:
 	done
 
 ElmGiveEverstoneText1:
-	text "ありがとう<PLAY_G>！"
-	line "きみのおかげで"
-	cont "ポケモンのなぞが"
-	cont "すこしとけたよ！"
+	text "ありがとう"
+	line "<PLAY_G>！きみのお"
+	cont "かげでポケモンのな"
+	cont "ぞがすこしとけた"
+	cont "よ！"
 	para "これをおれいに"
 	line "うけとってくれ。"
 	done

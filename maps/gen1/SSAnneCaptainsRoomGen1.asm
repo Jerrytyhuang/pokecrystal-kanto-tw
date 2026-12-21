@@ -38,52 +38,53 @@ SSAnneCaptainG1Book:
 	jumptext SSAnneCaptainG1BookText
 
 SSAnneCaptainG1TrashText:
-	text "うわ！"
-	line "みなければよかった！"
+	text "うわ！みなければよ"
+	line "かった！"
 	done
 
 SSAnneCaptainG1BookText:
-	text "「ふなよいなおし」……"
-	line "せんちょうがよんでる！"
+	text "「ふなよいなおし"
+	line "」……せんちょうがよ"
+	cont "んでる！"
 	done
 
 SSAnneCaptainG1SickText:
 	text "せんちょう「うう……"
 	line "くるしい……"
 	cont "ぐえ……ふなよいだ……"
-	para "<PLAYER>はせんちょうの"
-	line "せなかをさすった！"
+	para "<PLAYER>はせんちょ"
+	line "うのせなかをさすっ"
+	cont "た！"
 	para "さすり……"
 	line "さすり……"
 	done
 
 SSAnneCaptainG1BetterText:
 	text "せんちょう「ふう！"
-	line "ありがとう！"
-	cont "だいぶらくになったよ！"
+	line "ありがとう！だいぶ"
+	cont "らくになったよ！"
 	para "ぼくのいあいぎりを"
 	line "みてみたいかい？"
-	para "元気だったら"
-	line "、"
-	cont "みせてあげたんだが……"
+	para "元気だったら、みせ"
+	line "てあげたんだが……"
 	para "そうだ！"
 	line "これをあげよう！"
-	para "ポケモンにおぼえさせば"
-	line "いつでもいあいぎりが"
-	cont "みられるよ！"
+	para "ポケモンにおぼえさ"
+	line "せばいつでもいあい"
+	cont "ぎりがみられるよ！"
 	done
 
 SSAnneCaptainG1NotSickText:
 	text "せんちょう「ふう！"
-	para "ふなよいもなおったし"
-	line "、"
-	cont "しゅっこうの時間だ。"
+	para "ふなよいもなおった"
+	line "し、しゅっこうの時"
+	cont "間だ。"
 	done
 
 SSAnneCaptainG1NoRoomText:
-	text "おっと！"
-	line "道具がいっぱいで"
-	cont "もてないみたいだぞ！"
+	text "おっと！道具がいっ"
+	line "ぱいでもてないみた"
+	cont "いだぞ！"
 	done
 SSAnneCaptainsRoomGen1_MapEvents:
 	db 0, 0 ; filler

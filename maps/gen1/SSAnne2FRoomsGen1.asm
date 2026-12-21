@@ -56,8 +56,8 @@ SSAnne2FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerSSAnne2FG1GentlemanASeenText:
-	text "若者と戦うと"
-	line "若返る気がするのさ。"
+	text "若者と戦うと若返る"
+	line "気がするのさ。"
 	done
 
 TrainerSSAnne2FG1GentlemanABeatenText:
@@ -98,8 +98,9 @@ TrainerSSAnne2FG1GentlemanBBeatenText:
 	done
 
 TrainerSSAnne2FG1GentlemanBAfterText:
-	text "私は強くてめずらしい"
-	line "ポケモンが好みなのだ"
+	text "私は強くてめずらし"
+	line "いポケモンが好みな"
+	cont "のだ"
 	done
 
 TrainerSSAnne2FG1LassSeenText:
@@ -124,15 +125,17 @@ SSAnne2FG1GentlemanFerryScriptText:
 	done
 
 SSAnne2FG1GrampsScriptText:
-	text "ポケモンはいあいぎり"
-	line "で木を切れるんだ。"
+	text "ポケモンはいあいぎ"
+	line "りで木を切れるん"
+	cont "だ。"
 	done
 
 SSAnne2FG1SafariGuyScriptText:
 	text "セキチクシティの"
 	line "サファリゾーンは？"
-	para "めずらしいポケモンが"
-	line "いっぱいいるよ！！"
+	para "めずらしいポケモン"
+	line "がいっぱいいるよ"
+	cont "！！"
 	done
 
 SSAnne2FG1LittleBoyScriptText:
@@ -152,10 +155,10 @@ SSAnne2FG1BeautyScriptText:
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "いろんな場所を旅して"
-	line "、"
-	cont "こんなにねむるポケモン"
-	cont "見たことないよ！"
+	text "いろんな場所を旅し"
+	line "て、こんなにねむる"
+	cont "ポケモン見たことな"
+	cont "いよ！"
 	para "こんな感じかな！"
 	done
 SSAnne2FRoomsGen1_MapEvents:

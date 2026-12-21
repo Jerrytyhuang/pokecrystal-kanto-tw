@@ -158,8 +158,8 @@ Route22Era1RivalBeforeText:
 	line "持ってないんだろ！"
 	para "警備員が"
 	line "通してくれないぜ！"
-	para "ところでポケモン"
-	line "少しは強くなったか？"
+	para "ところでポケモン少"
+	line "しは強くなったか？"
 	done
 
 Route22Era1RivalWinText:
@@ -168,35 +168,38 @@ Route22Era1RivalWinText:
 	prompt
 
 Route22Era1RivalLossText:
-	text "<RIVAL>:なんだよ？"
+	text "<RIVAL>:なんだ"
+	line "よ？"
 	para "なんで2ひきも"
 	line "持ってるのかって？"
-	para "おまえもつかまえろよ！"
+	para "おまえもつかまえろ"
+	line "よ！"
 	prompt
 
 Route22Era1RivalAfterText:
-	text "ポケモンリーグは"
-	line "強敵ばかりらしいぜ！"
+	text "ポケモンリーグは強"
+	line "敵ばかりらしいぜ！"
 	para "勝ち方をちゃんと"
 	line "考えないとな！"
-	para "おまえもダラダラ"
-	line "してないで早くいけ！"
+	para "おまえもダラダラし"
+	line "てないで早くいけ！"
 	done
 
 Route22Era1Rival2BeforeText:
 	text "<RIVAL>:なにっ？"
-	line "<PLAYER>！"
-	cont "こんなところで"
-	cont "会うとは思わなかった"
+	line "<PLAYER>！こんなと"
+	cont "ころで会うとは思わ"
+	cont "なかった"
 	para "ポケモンリーグに"
-	line "ちょうせんするつもりか？"
+	line "ちょうせんするつも"
+	cont "りか？"
 	para "バッジを全部"
 	line "集めたのかよ？"
 	cont "やるじゃねえか！"
 	para "よし！じゃあ"
-	line "<PLAYER>を"
-	cont "ポケモンリーグ前の"
-	cont "うでだめしにしてやる！"
+	line "<PLAYER>をポケモン"
+	cont "リーグ前のうでだめ"
+	cont "しにしてやる！"
 	para "いくぜ！"
 	done
 
@@ -207,18 +210,19 @@ Route22Era1Rival2WinText:
 	prompt
 
 Route22Era1Rival2LossText:
-	text "<RIVAL>:ハハハッ！"
-	line "<PLAYER>！"
-	cont "それが全力かよ？"
-	cont "まだまだだな！"
-	para "もっときたえてこいよ！"
-	line "負け犬め！"
+	text "<RIVAL>:ハハハ"
+	line "ッ！<PLAYER>！それ"
+	cont "が全力かよ？まだま"
+	cont "だだな！"
+	para "もっときたえてこい"
+	line "よ！負け犬め！"
 	prompt
 
 Route22Era1Rival2AfterText:
-	text "いい準備運動だったぜ"
-	line "ポケモンリーグへ"
-	cont "いく準備はばっちりだ"
+	text "いい準備運動だった"
+	line "ぜポケモンリーグへ"
+	cont "いく準備はばっちり"
+	cont "だ"
 	para "<PLAYER>、"
 	line "おまえはまだ"
 	cont "修行が足りないぜ！"

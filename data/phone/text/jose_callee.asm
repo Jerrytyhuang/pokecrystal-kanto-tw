@@ -31,8 +31,8 @@ JoseAnswerPhoneNiteText:
 JoseGreetText:
 	text "あ、<PLAY_G>かい？"
 
-	para "ピピッ！そう、オレ、"
-	line "@"
+	para "ピピッ！そう、オ"
+	line "レ、@"
 	text_ram wStringBuffer3
 	text "。"
 	done
@@ -40,8 +40,8 @@ JoseGreetText:
 JoseGreetDayText:
 	text "あ、<PLAY_G>かい？"
 
-	para "ピピッ！そう、オレ、"
-	line "@"
+	para "ピピッ！そう、オ"
+	line "レ、@"
 	text_ram wStringBuffer3
 	text "。"
 	done
@@ -49,20 +49,22 @@ JoseGreetDayText:
 JoseGreetNiteText:
 	text "あ、<PLAY_G>かい？"
 
-	para "ピピッ！そう、オレ、"
-	line "@"
+	para "ピピッ！そう、オ"
+	line "レ、@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 JoseGenericText:
-	text "きみのポケモンたちは"
-	line "ちょうしはどうだい？"
+	text "きみのポケモンたち"
+	line "はちょうしはどうだ"
+	cont "い？"
 
 	para "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "元気すぎてこまるよ。"
+	line "元気すぎてこまる"
+	cont "よ。"
 
 	para "いちどとびだすと"
 	line "なかなかかえって"

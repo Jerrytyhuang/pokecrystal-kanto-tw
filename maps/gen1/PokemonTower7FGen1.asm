@@ -94,22 +94,25 @@ PokemonTower7FG1BlastOffText:
 	done
 
 PokemonTower7FG1FujiText:
-	text "フジろうじん:おや？"
-	line "助けにきてくれたのか？"
+	text "フジろうじん:お"
+	line "や？助けにきてくれ"
+	cont "たのか？"
 	para "ありがとう。だが"
 	line "わしは 自分で"
 	cont "ここへ きたのだ。"
-	para "カラカラのお母さんの"
-	line "たましいを しずめに"
-	cont "きたのだよ。"
-	para "ガラガラの たましいは"
-	line "もう あのよへ"
-	cont "いったじゃろう。"
+	para "カラカラのお母さん"
+	line "のたましいを"
+	cont "しずめにきたのだ"
+	cont "よ。"
+	para "ガラガラの"
+	line "たましいはもう"
+	cont "あのよへいったじゃ"
+	cont "ろう。"
 	para "心配 かけて"
 	line "すまなかったのう！"
-	para "このとうのふもとにある"
-	line "わしの いえに"
-	cont "きておくれ。"
+	para "このとうのふもとに"
+	line "あるわしの"
+	cont "いえにきておくれ。"
 	done
 PokemonTower7FGen1_MapEvents:
 	db 0, 0 ; filler

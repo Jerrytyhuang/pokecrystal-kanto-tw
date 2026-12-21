@@ -61,8 +61,9 @@ Route25G1TM19:
 	itemball TM_GIGA_DRAIN
 
 TrainerRoute25G1Youngster1SeenText:
-	text "ちかくの トレーナーが"
-	line "練習に来るんだ！"
+	text "ちかくの"
+	line "トレーナーが練習に"
+	cont "来るんだ！"
 	done
 
 TrainerRoute25G1Youngster1BeatenText:
@@ -71,29 +72,34 @@ TrainerRoute25G1Youngster1BeatenText:
 
 TrainerRoute25G1Youngster1AfterText:
 	text "ポケモンには弱点が"
-	line "ある。いろいろなタイプを"
-	cont "育てると いいぞ。"
+	line "ある。いろいろなタ"
+	cont "イプを育てると"
+	cont "いいぞ。"
 	done
 
 TrainerRoute25G1Youngster2SeenText:
-	text "パパと クチバシティの"
-	line "サントアンヌごうの"
-	cont "パーティーに行ったの！"
+	text "パパと"
+	line "クチバシティのサン"
+	cont "トアンヌごうのパー"
+	cont "ティーに行ったの！"
 	done
 
 TrainerRoute25G1Youngster2BeatenText:
-	text "おこって ないもん！"
+	text "おこって"
+	line "ないもん！"
 	done
 
 TrainerRoute25G1Youngster2AfterText:
-	text "サントアンヌごう には"
-	line "世界じゅう の"
-	cont "トレーナーが いたわ。"
+	text "サントアンヌごう"
+	line "には世界じゅう"
+	cont "のトレーナーが"
+	cont "いたわ。"
 	done
 
 TrainerRoute25G1CooltrainerMSeenText:
-	text "おれはクールなんだぜ！"
-	line "かのじょも いるんだ！"
+	text "おれはクールなんだ"
+	line "ぜ！かのじょも"
+	cont "いるんだ！"
 	done
 
 TrainerRoute25G1CooltrainerMBeatenText:
@@ -101,8 +107,9 @@ TrainerRoute25G1CooltrainerMBeatenText:
 	done
 
 TrainerRoute25G1CooltrainerMAfterText:
-	text "まあいいさ かのじょが"
-	line "なぐさめてくれるしな。"
+	text "まあいいさ"
+	line "かのじょがなぐさめ"
+	cont "てくれるしな。"
 	done
 
 TrainerRoute25G1Lass1SeenText:
@@ -115,8 +122,9 @@ TrainerRoute25G1Lass1BeatenText:
 	done
 
 TrainerRoute25G1Lass1AfterText:
-	text "かれ氏もあなたみたいに"
-	line "強かったらいいのに！"
+	text "かれ氏もあなたみた"
+	line "いに強かったらいい"
+	cont "のに！"
 	done
 
 TrainerRoute25G1Youngster3SeenText:
@@ -125,35 +133,37 @@ TrainerRoute25G1Youngster3SeenText:
 	done
 
 TrainerRoute25G1Youngster3BeatenText:
-	text "負けるって分かってたわ"
+	text "負けるって分かって"
+	line "たわ"
 	done
 
 TrainerRoute25G1Youngster3AfterText:
-	text "こんらんや ねむりなら"
-	line "ポケモンをいれかえろ！"
-	cont "！"
+	text "こんらんや"
+	line "ねむりならポケモン"
+	cont "をいれかえろ！！"
 	done
 
 TrainerRoute25G1Lass2SeenText:
-	text "友達が かわいい"
-	line "ポケモンを持ってるの。"
-	cont "！"
+	text "友達が"
+	line "かわいいポケモンを"
+	cont "持ってるの。！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
-	text "もううらやましくないわ。"
+	text "もううらやましくな"
+	line "いわ。"
 	done
 
 TrainerRoute25G1Lass2AfterText:
-	text "おつきみやま から？"
-	line "ピッピ分けてくれない？"
-	cont "？"
+	text "おつきみやま"
+	line "から？ピッピ分けて"
+	cont "くれない？？"
 	done
 
 TrainerRoute25G1Hiker1SeenText:
-	text "おつきみやま から"
-	line "降りたばかりでも平気！"
-	cont "！"
+	text "おつきみやま"
+	line "から降りたばかりで"
+	cont "も平気！！"
 	done
 
 TrainerRoute25G1Hiker1BeatenText:
@@ -161,13 +171,15 @@ TrainerRoute25G1Hiker1BeatenText:
 	done
 
 TrainerRoute25G1Hiker1AfterText:
-	text "くそっ！なかで"
-	line "ズバットにかまれたぜ。"
+	text "くそっ！なかでズ"
+	line "バットにかまれた"
+	cont "ぜ。"
 	done
 
 TrainerRoute25G1Hiker2SeenText:
-	text "みさきの コレクターに"
-	line "あいに いくんだ！"
+	text "みさきの"
+	line "コレクターにあいに"
+	cont "いくんだ！"
 	done
 
 TrainerRoute25G1Hiker2BeatenText:
@@ -176,7 +188,8 @@ TrainerRoute25G1Hiker2BeatenText:
 
 TrainerRoute25G1Hiker2AfterText:
 	text "あの コレクターは"
-	line "レアなポケモンばかりさ"
+	line "レアなポケモンばか"
+	cont "りさ"
 	done
 
 TrainerRoute25G1Hiker3SeenText:

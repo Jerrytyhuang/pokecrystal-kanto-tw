@@ -107,10 +107,10 @@ Route24G1TM45:
 
 
 TrainerRoute24G1Bridge1SeenText:
-	text "ここはおおきな橋だ！"
-	line "ぼくたち5にんにかてば"
-	cont "すごいしょうひんを"
-	cont "あげるぜ！"
+	text "ここはおおきな橋"
+	line "だ！ぼくたち5にん"
+	cont "にかてばすごいしょ"
+	cont "うひんをあげるぜ！"
 	para "じしんはあるか？"
 	line "おお！すごいな！"
 	done
@@ -139,8 +139,9 @@ TrainerRoute24G1Bridge2AfterText:
 	done
 
 TrainerRoute24G1Bridge3SeenText:
-	text "かんたんにはまけんぞ！"
-	line "いてて！やられた！"
+	text "かんたんにはまけん"
+	line "ぞ！いてて！やられ"
+	cont "た！"
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
@@ -168,7 +169,8 @@ TrainerRoute24G1Bridge4AfterText:
 
 TrainerRoute24G1Bridge5SeenText:
 	text "よし！5ばんめだ！"
-	line "たたきのめしてやる！"
+	line "たたきのめしてや"
+	cont "る！"
 	done
 
 TrainerRoute24G1Bridge5BeatenText:
@@ -190,30 +192,34 @@ TrainerRoute24G1GrassBeatenText:
 	done
 
 TrainerRoute24G1GrassAfterText:
-	text "橋のひとたちが"
-	line "こわくてかくれてたんだ"
+	text "橋のひとたちがこわ"
+	line "くてかくれてたんだ"
 	done
 
 Route24G1ContestText:
-	text "おめでとう！5にんの"
-	line "トレーナーにかちぬいた"
-	para "すごいしょうひんをやる"
-	line "！"
+	text "おめでとう！5にん"
+	line "のトレーナーにかち"
+	cont "ぬいた"
+	para "すごいしょうひんを"
+	line "やる！"
 	done
 
 Route24G1JoinRocketText:
-	text "ところでロケットだんに"
-	line "はいらないか？"
-	para "ポケモンで悪いことを"
-	line "するしゅうだんだ！"
+	text "ところでロケットだ"
+	line "んにはいらないか？"
+	para "ポケモンで悪いこと"
+	line "をするしゅうだん"
+	cont "だ！"
 	para "はいらないか？"
 	para "本当にいいのか？"
 	para "さあ、はいれよ！"
-	para "はいれっていってるだろ"
-	para "そうか、ならちょっと"
-	line "せっとくするしかないな"
-	para "ことわれないじょうけん"
-	line "だぞ！"
+	para "はいれっていってる"
+	line "だろ"
+	para "そうか、ならちょっ"
+	line "とせっとくするしか"
+	cont "ないな"
+	para "ことわれないじょう"
+	line "けんだぞ！"
 	done
 
 Route24G1RocketBeatenText:
@@ -221,19 +227,20 @@ Route24G1RocketBeatenText:
 	prompt
 
 Route24G1RocketAfterText:
-	text "きみのじつりょくなら"
-	line "かんぶになれるぞ！"
-	cont "！"
+	text "きみのじつりょくな"
+	line "らかんぶになれる"
+	cont "ぞ！！"
 	done
 
 Route24G1DamianOfferText:
-	text "育てるのがへたなんだ"
-	para "ちゃんとせわができず"
-	line "ヒトカゲをにがそうと"
-	cont "おもってるんだ……"
-	para "大事に育てて"
-	line "くれるならあげるよ。"
-	cont "。"
+	text "育てるのがへたなん"
+	line "だ"
+	para "ちゃんとせわができ"
+	line "ずヒトカゲをにがそ"
+	cont "うとおもってるん"
+	cont "だ……"
+	para "大事に育ててくれる"
+	line "ならあげるよ。。"
 	done
 
 Route24G1DamianTakeCareText:
@@ -247,7 +254,8 @@ Route24G1DamianReleaseText:
 	done
 
 Route24G1DamianHowsItText:
-	text "ヒトカゲは元気かい？"
+	text "ヒトカゲは元気か"
+	line "い？"
 	done
 Route24Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -3126,11 +3126,15 @@ SlideBattlePicOut:
 	cp $8
 	jr nz, .back
 .forward
+	dec c
+	jr z, .forward_blank
 	ld a, [hli]
 	ld [hld], a
 	dec hl
-	dec c
-	jr nz, .forward
+	jr .forward
+.forward_blank
+	inc hl
+	ld [hl], ' '
 	ret
 
 .back

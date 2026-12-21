@@ -2,8 +2,9 @@ HueyBattleRematchText:
 	text "おい、勝負を"
 	line "もうしこむぜ！"
 
-	para "こんどはまえみたいには"
-	line "いかないからな！"
+	para "こんどはまえみたい"
+	line "にはいかないから"
+	cont "な！"
 
 	para "オレ、@"
 	text_ram wStringBuffer5

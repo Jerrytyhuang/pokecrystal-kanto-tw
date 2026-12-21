@@ -1,6 +1,6 @@
 ChadAskNumber1Text:
-	text "え？それってずかん？"
-	line "オーキド博士に"
+	text "え？それってずか"
+	line "ん？オーキド博士に"
 	cont "会ったのかい？"
 
 	para "えっ！会ったの？"

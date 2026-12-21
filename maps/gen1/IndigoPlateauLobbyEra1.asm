@@ -85,22 +85,27 @@ IndigoLobbyG1StepDownMovement:
 IndigoLobbyG1JohtoE4PromptText:
 	text "バッジを 16こ"
 	line "あつめたんだな！"
-	para "いまの リーグは"
-	line "ジョウトの 四天王だ！"
-	para "ジョウトの 四天王に"
-	line "ちょうせん するかい？"
+	para "いまの"
+	line "リーグはジョウトの"
+	cont "四天王だ！"
+	para "ジョウトの"
+	line "四天王にちょうせん"
+	cont "するかい？"
 	done
 
 IndigoLobbyG1JohtoE4DeclineText:
-	text "準備が できたら"
-	line "また きてくれよな！"
+	text "準備が"
+	line "できたらまた"
+	cont "きてくれよな！"
 	done
 
 IndigoLobbyG1GymGuideScriptText:
-	text "よお！ みらいの王者！"
+	text "よお！"
+	line "みらいの王者！"
 	para "ポケモンリーグでは"
-	line "四天王と れんぞくで"
-	cont "戦うことに なる。"
+	line "四天王と"
+	cont "れんぞくで戦うこと"
+	cont "に なる。"
 	para "まけたら"
 	line "最初から"
 	cont "やりなおしだ！"
@@ -109,14 +114,16 @@ IndigoLobbyG1GymGuideScriptText:
 	done
 
 IndigoLobbyG1CooltrainerFScriptText:
-	text "ここから さきは"
-	line "一人ずつ 四天王に"
-	cont "ちょうせんするんだ！"
+	text "ここから"
+	line "さきは一人ずつ"
+	cont "四天王にちょうせん"
+	cont "するんだ！"
 	para "かてば つぎの"
 	line "トレーナーへの"
 	cont "とびらが ひらく！"
 	cont "きを ひきしめろ！"
-	para "こううんを いのる！"
+	para "こううんを"
+	line "いのる！"
 	done
 IndigoPlateauLobbyEra1_MapEvents:
 	db 0, 0 ; filler

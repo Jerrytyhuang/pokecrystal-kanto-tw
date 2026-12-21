@@ -87,8 +87,9 @@ PokemonMansion3FG1HoleTo2FScript:
 
 
 TrainerPokemonMansion3FG1ASeenText:
-	text "ここは めちゃくちゃ"
-	line "ひろいなあ！"
+	text "ここは"
+	line "めちゃくちゃひろい"
+	cont "なあ！"
 	done
 
 TrainerPokemonMansion3FG1ABeatenText:
@@ -101,8 +102,9 @@ TrainerPokemonMansion3FG1AAfterText:
 	done
 
 TrainerPokemonMansion3FG1BSeenText:
-	text "せんせいは 昔"
-	line "ここに すんでたのさ。"
+	text "せんせいは"
+	line "昔ここに"
+	cont "すんでたのさ。"
 	done
 
 TrainerPokemonMansion3FG1BBeatenText:
@@ -111,9 +113,9 @@ TrainerPokemonMansion3FG1BBeatenText:
 	done
 
 TrainerPokemonMansion3FG1BAfterText:
-	text "出られなくなったのか？"
-	line "あそこから"
-	cont "とびおりて みなよ！"
+	text "出られなくなったの"
+	line "か？あそこからとび"
+	cont "おりて みなよ！"
 	done
 
 PokemonMansion3FG1DiaryScriptText:
@@ -131,11 +133,13 @@ PokemonMansion3FG1SwitchText:
 	done
 
 PokemonMansion3FG1SwitchPressedText:
-	text "おさずに いられるか！"
+	text "おさずに"
+	line "いられるか！"
 	done
 
 PokemonMansion3FG1SwitchNotPressedText:
-	text "やっぱり やめよう！"
+	text "やっぱり"
+	line "やめよう！"
 	done
 PokemonMansion3FGen1_MapEvents:
 	db 0, 0 ; filler

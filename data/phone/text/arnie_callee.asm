@@ -59,6 +59,7 @@ ArnieGreetNiteText:
 	done
 
 ArnieGenericText:
-	text "きみのポケモンきっと"
-	line "つよくなっただろうな。"
+	text "きみのポケモンきっ"
+	line "とつよくなっただろ"
+	cont "うな。"
 	done

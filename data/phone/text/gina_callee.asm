@@ -52,8 +52,8 @@ GinaGreetNiteText:
 
 	para "わたし @"
 	text_ram wStringBuffer3
-	text "。"
-	line "おしゃべり できる？"
+	text "。おしゃ"
+	line "べり できる？"
 	done
 
 GinaGenericText:
@@ -63,6 +63,6 @@ GinaGenericText:
 	para "わたしは 毎日"
 	line "@"
 	text_ram wStringBuffer4
-	text "と"
-	cont "とっくん ちゅうよ。"
+	text "ととっく"
+	cont "ん ちゅうよ。"
 	done

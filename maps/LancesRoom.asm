@@ -303,7 +303,8 @@ LancesRoomOakCongratulationsText:
 	line "きみをしんじ宝"
 	cont "こそじゃぞ。"
 
-	para "おめでとう<PLAY_G>！"
+	para "おめでとう"
+	line "<PLAY_G>！"
 	done
 
 LancesRoomMaryInterviewText:

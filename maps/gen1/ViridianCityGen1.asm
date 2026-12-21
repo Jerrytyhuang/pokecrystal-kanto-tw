@@ -101,7 +101,8 @@ ViridianCityG1Youngster1Text:
 	para "きみもポケモンを"
 	line "もってるんだな！"
 	para "いつでもどこでも"
-	line "いっしょにいられるのは"
+	line "いっしょにいられる"
+	cont "のは"
 	done
 
 ViridianCityG1GymClosedText:
@@ -112,74 +113,82 @@ ViridianCityG1GymClosedText:
 	done
 
 ViridianCityG1LeaderReturnedText:
-	text "なんだろうね？"
-	line "トキワジムのリーダーが"
+	text "なんだろうね？トキ"
+	line "ワジムのリーダーが"
 	done
 
 ViridianCityG1CaterpillarQuestionText:
-	text "もどってきたぞ！"
-	line "2種類のむしの"
-	cont "ちがいをしりたいかい？"
+	text "もどってきたぞ！2"
+	line "種類のむしのちがい"
+	cont "をしりたいかい？"
 	done
 
 ViridianCityG1OkThenText:
-	text "そうか、ならいいよ！"
+	text "そうか、ならいい"
+	line "よ！"
 	done
 
 ViridianCityG1CaterpillarAnswerText:
-	text "キャタピーはどくなし、"
-	line "ビードルはどくもちだ。"
+	text "キャタピーはどくな"
+	line "し、ビードルはどく"
+	cont "もちだ。"
 	para "どくばりに"
 	line "きをつけろよ！"
 	done
 
 ViridianCityG1GirlCoffeeText:
-	text "ちょっとおじいちゃん！"
-	line "そんなにおこらないでよ！"
-	para "あさのコーヒーをまだ"
-	line "のんでないのよ。"
+	text "ちょっとおじいちゃ"
+	line "ん！そんなにおこら"
+	cont "ないでよ！"
+	para "あさのコーヒーをま"
+	line "だのんでないのよ。"
 	done
 
 ViridianCityG1GirlForestText:
-	text "ニビシティにかいものに"
-	line "いくときはいつも"
+	text "ニビシティにかいも"
+	line "のにいくときはいつ"
+	cont "も"
 	para "トキワのもりを"
 	line "とおるのよ。"
 	done
 
 ViridianCityG1PrivatePropertyText:
-	text "ここはとおれないぞ！"
+	text "ここはとおれない"
+	line "ぞ！"
 	para "しゆうちだ！"
 	done
 
 ViridianCityG1HadMyCoffeeText:
-	text "ああ、コーヒーをのんで"
-	line "すっきりしたよ！"
+	text "ああ、コーヒーをの"
+	line "んですっきりした"
+	cont "よ！"
 	para "とおっていいぞ！"
 	line "さっきはごめんな。"
-	para "ずかんをもってるのか。"
-	line "たくさんつかまえて"
-	cont "うめるんだぞ！"
+	para "ずかんをもってるの"
+	line "か。たくさんつかま"
+	cont "えてうめるんだぞ！"
 	done
 
 ViridianCityG1GymLockedText:
-	text "ジムのとびらは"
-	line "かぎがかかっている……"
+	text "ジムのとびらはかぎ"
+	line "がかかっている……"
 	done
 
 ViridianCityG1TrainerTips1Text:
 	text "おとくなけいじばん"
 	para "たくさんつかまえて"
-	line "コレクションしよう！"
-	para "おおいほど"
-	line "たたかいがらくになる！"
+	line "コレクションしよ"
+	cont "う！"
+	para "おおいほどたたかい"
+	line "がらくになる！"
 	done
 
 ViridianCityG1TrainerTips2Text:
 	text "おとくなけいじばん"
 	para "ポケモンのワザは"
-	line "ピーピーできまっている。"
-	cont "制限があるんだ。"
+	line "ピーピーできまって"
+	cont "いる。制限があるん"
+	cont "だ。"
 	para "ピーピーを回復する"
 	line "にはセンターで"
 	cont "やすませよう！"

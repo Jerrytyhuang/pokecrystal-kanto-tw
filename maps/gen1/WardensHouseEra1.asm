@@ -49,30 +49,33 @@ WardensHouseG1DisplayText:
 	done
 
 WardensHouseG1MumbleText:
-	text "えんちょう:ヒッホッ"
-	line "ヘヒホッ！"
+	text "えんちょう:ヒッ"
+	line "ホッヘヒホッ！"
 	para "ハッハヒイ"
 	line "ハハヒホ。"
 	cont "ヘヒホッイ！"
 	done
 
 WardensHouseG1GaveTeethText:
-	text "<PLAYER>は金の入れ歯を"
-	line "えんちょうにわたした！"
-	para "えんちょうは いればを"
-	line "はめた！"
+	text "<PLAYER>は金の入れ"
+	line "歯をえんちょうにわ"
+	cont "たした！"
+	para "えんちょうは"
+	line "いればをはめた！"
 	done
 
 WardensHouseG1ThanksText:
-	text "えんちょう:ありがとう"
-	line "ボウズ！ だれにも"
-	cont "言葉が通じなくてな！"
-	para "これをおれいにやろう！"
+	text "えんちょう:ありが"
+	line "とうボウズ！"
+	cont "だれにも言葉が通じ"
+	cont "なくてな！"
+	para "これをおれいにやろ"
+	line "う！"
 	done
 
 WardensHouseG1StrengthText:
-	text "えんちょう:ひでん04"
-	line "は かいりきだ！"
+	text "えんちょう:ひでん0"
+	line "4は かいりきだ！"
 	para "おおきな いわも"
 	line "うごかせるぞ！"
 	done

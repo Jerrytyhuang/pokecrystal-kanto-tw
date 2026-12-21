@@ -316,12 +316,14 @@ ImBehindYouText:
 NeighborMornIntroText:
 	text "あそびにきたわよ！"
 
-	para "こんにちは<PLAY_G>！"
+	para "こんにちは"
+	line "<PLAY_G>！"
 	done
 
 NeighborDayIntroText:
 	text "あそびにきたわよ！"
-	line "こんばんは<PLAY_G>！"
+	line "こんばんは"
+	cont "<PLAY_G>！"
 	done
 
 NeighborNiteIntroText:

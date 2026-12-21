@@ -39,13 +39,13 @@ SafariWestG1Sign:
 	jumptext SafariWestG1SignText
 
 SafariWestG1FoundTeethText:
-	text "<PLAYER>は"
-	line "きんのいればを見つけた"
+	text "<PLAYER>はきんのい"
+	line "ればを見つけた"
 	done
 
 SafariWestG1TeethInfoText:
-	text "<PLAYER>はきんのいれば"
-	line "をしまった。"
+	text "<PLAYER>はきんのい"
+	line "ればをしまった。"
 	done
 
 SafariWestG1RestHouseSignText:
@@ -54,8 +54,8 @@ SafariWestG1RestHouseSignText:
 
 SafariWestG1FindWardensTeethSignText:
 	text "探しています"
-	para "えんちょうのなくした"
-	line "きんのいれば。"
+	para "えんちょうのなくし"
+	line "たきんのいれば。"
 	para "えんちょうより"
 	done
 

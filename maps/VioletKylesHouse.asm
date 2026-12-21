@@ -19,7 +19,7 @@ Kyle:
 	end
 
 VioletKylesHousePokefanMText:
-	text "効果んでもらった"
+	text "交換でもらった"
 	line "ポケモンはよくそだ"
 	cont "つ。"
 	para "でもあうバッジが"

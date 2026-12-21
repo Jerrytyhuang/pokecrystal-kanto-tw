@@ -22,22 +22,24 @@ VermilionPidgeyG1Letter:
 	jumptext VermilionPidgeyG1LetterText
 
 VermilionPidgeyG1YoungsterScriptText:
-	text "ポッポに 手紙を"
-	line "北のヤマブキシティへ"
-	cont "とどけさせるんだ！"
+	text "ポッポに"
+	line "手紙を北のヤマブキ"
+	cont "シティへとどけさせ"
+	cont "るんだ！"
 	done
 
 VermilionPidgeyG1LetterText:
 	text "ピッピへ。すぐに"
 	line "あえると いいな。"
-	para "ヤマブキシティは"
-	line "ロケット団でたいへん"
-	para "クチバシティは"
-	line "まだ安全みたいだよ。"
+	para "ヤマブキシティはロ"
+	line "ケット団でたいへん"
+	para "クチバシティはまだ"
+	line "安全みたいだよ。"
 	done
 
 VermilionPidgeyG1BirdText:
-	text "ポッポ:クルックー！"
+	text "ポッポ:クルック"
+	line "ー！"
 	done
 VermilionPidgeyHouseEra1_MapEvents:
 	db 0, 0 ; filler

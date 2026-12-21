@@ -54,8 +54,8 @@ TrainerRoute6G1CamperABeatenText:
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "こいびとに きらわれる…"
-	line "。"
+	text "こいびとに"
+	line "きらわれる…。"
 	done
 
 TrainerRoute6G1PicnickerASeenText:
@@ -64,18 +64,20 @@ TrainerRoute6G1PicnickerASeenText:
 	done
 
 TrainerRoute6G1PicnickerABeatenText:
-	text "こんなこと"
-	line "今日かしょに ないぞ…"
+	text "こんなこと今日か"
+	line "しょに ないぞ…"
 	done
 
 TrainerRoute6G1PicnickerAAfterText:
-	text "わかった ポケモンは"
-	line "けいさんだけ じゃ"
-	cont "だめ なんだな。"
+	text "わかった"
+	line "ポケモンはけいさん"
+	cont "だけ じゃだめ"
+	cont "なんだな。"
 	done
 
 TrainerRoute6G1BugCatcherASeenText:
-	text "ここは虫が少ないな。"
+	text "ここは虫が少ない"
+	line "な。"
 	done
 
 TrainerRoute6G1BugCatcherABeatenText:
@@ -84,12 +86,14 @@ TrainerRoute6G1BugCatcherABeatenText:
 	done
 
 TrainerRoute6G1BugCatcherAAfterText:
-	text "むしが すきだから"
-	line "トキワの森へ帰ろう。"
+	text "むしが"
+	line "すきだからトキワの"
+	cont "森へ帰ろう。"
 	done
 
 TrainerRoute6G1CamperBSeenText:
-	text "え？はなしかけたの？"
+	text "え？はなしかけた"
+	line "の？"
 	done
 
 TrainerRoute6G1CamperBBeatenText:
@@ -98,8 +102,9 @@ TrainerRoute6G1CamperBBeatenText:
 	done
 
 TrainerRoute6G1CamperBAfterText:
-	text "安全のため もっと"
-	line "ポケモンを持っておこう"
+	text "安全のため"
+	line "もっとポケモンを"
+	cont "持っておこう"
 	done
 
 TrainerRoute6G1PicnickerBSeenText:
@@ -108,18 +113,20 @@ TrainerRoute6G1PicnickerBSeenText:
 	done
 
 TrainerRoute6G1PicnickerBBeatenText:
-	text "やっぱり"
-	line "うまく いかないや！"
+	text "やっぱりうまく"
+	line "いかないや！"
 	done
 
 TrainerRoute6G1PicnickerBAfterText:
-	text "おれも強くなりたい！"
-	line "ヒケツは なんだ？"
+	text "おれも強くなりた"
+	line "い！ヒケツは"
+	cont "なんだ？"
 	done
 
 TrainerRoute6G1BugCatcherBSeenText:
-	text "みかけない かおだな！"
-	line "強いのか？"
+	text "みかけない"
+	line "かおだな！強いの"
+	cont "か？"
 	done
 
 TrainerRoute6G1BugCatcherBBeatenText:
@@ -128,8 +135,9 @@ TrainerRoute6G1BugCatcherBBeatenText:
 	done
 
 TrainerRoute6G1BugCatcherBAfterText:
-	text "おれのポケモンが弱い？"
-	line "それともおれがヘタか？"
+	text "おれのポケモンが弱"
+	line "い？それともおれが"
+	cont "ヘタか？"
 	done
 
 Route6G1UndergroundSignText:

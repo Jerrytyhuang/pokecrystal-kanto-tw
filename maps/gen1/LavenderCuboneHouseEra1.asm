@@ -19,17 +19,18 @@ LavenderCuboneHouseG1GirlScript:
 	jumptextfaceplayer LavenderCuboneHouseG1GirlScriptText
 
 LavenderCuboneHouseG1CuboneText:
-	text "カラカラ「グフーッ」"
-	line "！"
+	text "カラカラ「グフー"
+	line "ッ」！"
 	done
 
 LavenderCuboneHouseG1GirlScriptText:
-	text "ひどいロケット団め！"
-	line "だいきらいだわ！"
-	para "かわいそうな"
-	line "カラカラのお母さんが"
-	para "ロケット団からにげて"
-	line "殺されたのよ！"
+	text "ひどいロケット団"
+	line "め！だいきらいだ"
+	cont "わ！"
+	para "かわいそうなカラカ"
+	line "ラのお母さんが"
+	para "ロケット団からにげ"
+	line "て殺されたのよ！"
 	done
 LavenderCuboneHouseEra1_MapEvents:
 	db 0, 0 ; filler

@@ -5,8 +5,8 @@ JoeyAskNumber1Text:
 	para "勝負したくなったら"
 	line "電話するからさ。"
 
-	para "おれも新人だから"
-	line "おたがいはげみになる"
+	para "おれも新人だからお"
+	line "たがいはげみになる"
 	done
 
 JoeyAskNumber2Text:

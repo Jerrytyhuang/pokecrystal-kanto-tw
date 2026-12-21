@@ -63,10 +63,10 @@ BrunoG1Script:
 BrunoG1IntroText:
 	text "オレは 四天王の"
 	line "シバだ！"
-	para "きびしい しゅぎょうで"
-	line "ひとも ポケモンも"
-	cont "つよく"
-	cont "なれるのだ！"
+	para "きびしい"
+	line "しゅぎょうでひとも"
+	cont "ポケモンもつよくな"
+	cont "れるのだ！"
 	para "オレは ポケモンと"
 	line "いっしょに 毎日"
 	cont "きたえている！"
@@ -78,15 +78,16 @@ BrunoG1IntroText:
 	done
 
 BrunoG1WinText:
-	text "なぜだ！"
-	line "オレが 負けるとは！"
+	text "なぜだ！オレが"
+	line "負けるとは！"
 	prompt
 
 BrunoG1AfterText:
 	text "オレの やくめは"
 	line "おわった！"
-	para "つぎの ちょうせんへ"
-	line "すすむが いい！"
+	para "つぎの"
+	line "ちょうせんへすすむ"
+	cont "が いい！"
 	done
 
 BrunoG1DontRunAwayText:

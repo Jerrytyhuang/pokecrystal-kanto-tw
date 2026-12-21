@@ -1,25 +1,31 @@
 RalphAnswerPhoneText:
-	text "もしもし <PLAY_G>か"
+	text "もしもし"
+	line "<PLAY_G>か"
 
-	para "電話で 名前を"
-	line "いうのは えらいな。"
-	cont "いいこ だぞ。"
+	para "電話で"
+	line "名前をいうのは"
+	cont "えらいな。いいこ"
+	cont "だぞ。"
 	done
 
 RalphAnswerPhoneDayText:
-	text "もしもし <PLAY_G>か"
+	text "もしもし"
+	line "<PLAY_G>か"
 
-	para "電話で 名前を"
-	line "いうのは えらいな。"
-	cont "いいこ だぞ。"
+	para "電話で"
+	line "名前をいうのは"
+	cont "えらいな。いいこ"
+	cont "だぞ。"
 	done
 
 RalphAnswerPhoneNiteText:
-	text "もしもし <PLAY_G>か"
+	text "もしもし"
+	line "<PLAY_G>か"
 
-	para "電話で 名前を"
-	line "いうのは えらいな。"
-	cont "いいこ だぞ。"
+	para "電話で"
+	line "名前をいうのは"
+	cont "えらいな。いいこ"
+	cont "だぞ。"
 	done
 
 RalphGreetText:
@@ -44,8 +50,8 @@ RalphGreetNiteText:
 	done
 
 RalphGenericText:
-	text "ポケモンは 元気か？"
-	line "ちゃんと かわいがって"
-	cont "やるんだ ぞ。"
-	cont "！"
+	text "ポケモンは"
+	line "元気か？ちゃんと"
+	cont "かわいがってやるん"
+	cont "だ ぞ。！"
 	done

@@ -38,7 +38,7 @@ ViridianNicknameSpeechHousePokefanMText:
 
 	para "いいニックネームな"
 	line "ら"
-	cont "効果んするときも"
+	cont "交換するときも"
 	cont "楽しいぞ。"
 	done
 

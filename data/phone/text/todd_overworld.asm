@@ -1,15 +1,18 @@
 ToddAskNumber1Text:
-	text "ここから コガネ"
-	line "ひゃっかてん みえるよ"
+	text "ここから"
+	line "コガネひゃっかてん"
+	cont "みえるよ"
 
 	para "たまにおくじょうで"
-	line "とくばい するんだよ。"
+	line "とくばい"
+	cont "するんだよ。"
 
 	para "電話番号を"
 	line "教えて くれる？"
 
-	para "とくばいが あったら"
-	line "電話 するからさ。"
+	para "とくばいが"
+	line "あったら電話"
+	cont "するからさ。"
 	done
 
 ToddAskNumber2Text:
@@ -19,10 +22,10 @@ ToddAskNumber2Text:
 	done
 
 ToddNumberAcceptedText:
-	text "毎日 コガネ"
-	line "ひゃっかてん みてる"
-	cont "から まかせて"
-	cont "おいて よ！"
+	text "毎日 コガネひゃっ"
+	line "かてん みてるから"
+	cont "まかせておいて"
+	cont "よ！"
 	done
 
 ToddNumberDeclinedText:
@@ -35,22 +38,23 @@ ToddNumberDeclinedText:
 	done
 
 ToddPhoneFullText:
-	text "電話ちょうが"
-	line "いっぱい みたいだね。"
-	cont "。"
+	text "電話ちょうがいっぱ"
+	line "い みたいだね。。"
 	done
 
 ToddRematchText:
-	text "まってた よ！"
-	line "育てる ために"
-	cont "かいもの も へらして"
-	cont "いたんだ から！"
+	text "まってた"
+	line "よ！育てる"
+	cont "ためにかいもの も"
+	cont "へらしていたんだ"
+	cont "から！"
 	done
 
 ToddSaleText: ; unreferenced
 ; This is a duplicate of CamperToddSaleText in maps/Route34.asm.
 	text "あおぞらの したで"
 
-	para "おくじょうの かいもの"
-	line "さいこう だよね。"
+	para "おくじょうの"
+	line "かいものさいこう"
+	cont "だよね。"
 	done

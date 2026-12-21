@@ -126,8 +126,8 @@ FightingDojoG1HitmonchanPokeBallScript:
 
 
 TrainerFightingDojoG1BSeenText:
-	text "うおお！"
-	line "くつを ぬいで あがれ！"
+	text "うおお！くつを"
+	line "ぬいで あがれ！"
 	done
 
 TrainerFightingDojoG1BBeatenText:
@@ -138,13 +138,15 @@ TrainerFightingDojoG1BBeatenText:
 TrainerFightingDojoG1BAfterText:
 	text "しはんに あえば"
 	line "わかるぞ！"
-	para "オレなんか しはんに"
-	line "くらべたら 子供だ！"
+	para "オレなんか"
+	line "しはんにくらべたら"
+	cont "子供だ！"
 	done
 
 TrainerFightingDojoG1CSeenText:
-	text "強いといううわさだ！"
-	line "みせて もらおうか！"
+	text "強いといううわさ"
+	line "だ！みせて"
+	cont "もらおうか！"
 	done
 
 TrainerFightingDojoG1CBeatenText:
@@ -153,15 +155,17 @@ TrainerFightingDojoG1CBeatenText:
 	done
 
 TrainerFightingDojoG1CAfterText:
-	text "オレたちの しはんは"
-	line "プロのかくとうか だ！"
+	text "オレたちの"
+	line "しはんはプロのかく"
+	cont "とうか だ！"
 	done
 
 TrainerFightingDojoG1DSeenText:
 	text "こわいもの など"
 	line "なにも ない！"
-	para "しゅぎょうで いわも"
-	line "くだいてる んだ！"
+	para "しゅぎょうで"
+	line "いわもくだいてる"
+	cont "んだ！"
 	done
 
 TrainerFightingDojoG1DBeatenText:
@@ -170,14 +174,15 @@ TrainerFightingDojoG1DBeatenText:
 	done
 
 TrainerFightingDojoG1DAfterText:
-	text "こわいものがあるとすれば"
-	line "エスパーだけ だな！"
+	text "こわいものがあると"
+	line "すればエスパーだけ"
+	cont "だな！"
 	done
 
 TrainerFightingDojoG1ESeenText:
 	text "ふはっ！"
-	para "おれたちの道場に"
-	line "のりこんで きたな！"
+	para "おれたちの道場にの"
+	line "りこんで きたな！"
 	done
 
 TrainerFightingDojoG1EBeatenText:
@@ -194,10 +199,12 @@ TrainerFightingDojoG1EAfterText:
 FightingDojoG1MasterText:
 	text "むむ！"
 	para "わしがカラテ大王！"
-	line "ここの あるじ じゃ！"
-	para "わしらに いどむとは"
-	line "いいど今日 だ！"
-	cont "ようしゃ せんぞ！"
+	line "ここの あるじ"
+	cont "じゃ！"
+	para "わしらに"
+	line "いどむとはいいど今"
+	cont "日 だ！ようしゃ"
+	cont "せんぞ！"
 	para "うおおおっ！"
 	done
 
@@ -209,41 +216,47 @@ FightingDojoG1MasterBeatenText:
 FightingDojoG1GiveMonText:
 	text "たしかに"
 	line "まけた！"
-	para "だが たのむ！"
-	line "わしらの看板だけは"
-	cont "もって いかんでくれ！"
-	para "かわりに わしの"
-	line "大事な かくとう"
-	cont "ポケモンを やろう！"
+	para "だが たのむ！わし"
+	line "らの看板だけはもっ"
+	cont "て いかんでくれ！"
+	para "かわりに"
+	line "わしの大事な"
+	cont "かくとうポケモンを"
+	cont "やろう！"
 	para "すきな ほうを"
 	line "えらぶが いい！"
 	done
 
 FightingDojoG1StayText:
 	text "うおお！"
-	para "ここに のこって"
-	line "いっしょに カラテを"
-	cont "やらないか！"
+	para "ここに"
+	line "のこっていっしょに"
+	cont "カラテをやらない"
+	cont "か！"
 	done
 
 FightingDojoG1GreedyText:
-	text "あまり よくばらない"
-	line "ほうが いいぞ…"
+	text "あまり"
+	line "よくばらないほうが"
+	cont "いいぞ…"
 	done
 
 FightingDojoG1HitmonleeText:
-	text "キックの サワムラーに"
-	line "するのか？"
+	text "キックの"
+	line "サワムラーにするの"
+	cont "か？"
 	done
 
 FightingDojoG1HitmonchanText:
-	text "パンチの エビワラーに"
-	line "するのか？"
+	text "パンチの"
+	line "エビワラーにするの"
+	cont "か？"
 	done
 
 FightingDojoG1GotMonText:
-	text "<PLAYER>は ポケモンを"
-	line "てにいれた！"
+	text "<PLAYER>は"
+	line "ポケモンをてにいれ"
+	cont "た！"
 	done
 FightingDojoGen1_MapEvents:
 	db 0, 0 ; filler

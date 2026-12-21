@@ -17,23 +17,23 @@ CinnabarPokecenterG1GentlemanScript:
 
 CinnabarPokecenterG1CooltrainerFScriptText:
 	text "進化キャンセルって"
-	para "しってる？"
-	line "、"
-	cont "ポケモンの すがたが"
-	cont "かわらないんだ。"
-	para "育てる テクニックさ"
-	line "。"
+	para "しってる？、ポケモ"
+	line "ンの すがたがかわ"
+	cont "らないんだ。"
+	para "育てる"
+	line "テクニックさ。"
 	done
 
 CinnabarPokecenterG1GentlemanScriptText:
 	text "きみは"
 	line "友達が いるかい？"
-	para "効果んした ポケモンは"
-	line "はやく そだつって"
-	cont "うわさだよ。"
-	para "ためして見る かちが"
-	line "ありそうだな。"
-	cont "。"
+	para "交換した"
+	line "ポケモンははやく"
+	cont "そだつってうわさだ"
+	cont "よ。"
+	para "ためして見る"
+	line "かちがありそうだ"
+	cont "な。。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

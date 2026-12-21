@@ -19,15 +19,17 @@ PokemonTower1FG1ChannelerScript:
 	jumptextfaceplayer PokemonTower1FG1ChannelerScriptText
 
 PokemonTower1FG1ReceptionistScriptText:
-	text "ポケモンタワーは"
-	line "なくなった ポケモンを"
-	cont "まつる とうだよ。"
+	text "ポケモンタワーはな"
+	line "くなった"
+	cont "ポケモンをまつる"
+	cont "とうだよ。"
 	done
 
 PokemonTower1FG1WomanScriptText:
-	text "きみも おまいりに"
-	line "きたのかい？"
-	cont "ごあんねい しますよ！"
+	text "きみも"
+	line "おまいりにきたのか"
+	cont "い？ごあんねい"
+	cont "しますよ！"
 	done
 
 PokemonTower1FG1BaldingGuyScriptText:
@@ -38,14 +40,16 @@ PokemonTower1FG1BaldingGuyScriptText:
 	done
 
 PokemonTower1FG1GirlScriptText:
-	text "わたしの ガーディ…"
-	line "どうして しんだの？"
+	text "わたしの"
+	line "ガーディ…どうして"
+	cont "しんだの？"
 	done
 
 PokemonTower1FG1ChannelerScriptText:
-	text "わたしは きとうしだ！"
-	line "うえで ゆうれいが"
-	cont "あばれておるぞ！"
+	text "わたしは"
+	line "きとうしだ！うえで"
+	cont "ゆうれいがあばれて"
+	cont "おるぞ！"
 	done
 PokemonTower1FGen1_MapEvents:
 	db 0, 0 ; filler

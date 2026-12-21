@@ -30,7 +30,7 @@ CommonBattleMenu:
 
 BattleMenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 2, 12, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	menu_coords 0, 12, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
 	dw .MenuData
 	db 1 ; default option
 
@@ -38,7 +38,7 @@ BattleMenuHeader:
 ; Kanto TW: glyphs are two rows tall, so start one row higher
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
 	dn 2, 2 ; rows, columns
-	db 7 ; spacing
+	db 9 ; spacing
 	dba .Text
 	dbw BANK(@), NULL
 

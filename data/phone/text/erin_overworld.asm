@@ -17,7 +17,7 @@ ErinAskNumber2Text:
 	line "勝負したいの。"
 
 	para "電話番号"
-	line "効果んしない？"
+	line "交換しない？"
 	done
 
 ErinNumberAcceptedText:

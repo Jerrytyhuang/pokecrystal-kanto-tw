@@ -26,9 +26,8 @@ BeverlyLostAMonText:
 	para "よく見たら"
 	line "@"
 	text_ram wStringBuffer4
-	text "。"
-	cont "ちょっぴりおこれたわ"
-	cont "。"
+	text "。ちょっ"
+	cont "ぴりおこれたわ。"
 	done
 
 BeverlyHangUpText:

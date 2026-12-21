@@ -11,8 +11,9 @@ UndergroundPathRoute8G1GirlScript:
 	jumptextfaceplayer UndergroundPathRoute8G1GirlScriptText
 
 UndergroundPathRoute8G1GirlScriptText:
-	text "タマムシのデパートは"
-	line "品ぞろえがすごいよ！"
+	text "タマムシのデパート"
+	line "は品ぞろえがすごい"
+	cont "よ！"
 	done
 UndergroundPathRoute8Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -235,7 +235,7 @@ CeladonPrizeRoom_PrizeVendorIntroText:
 
 	para "コインをすてきな景"
 	line "品と"
-	cont "効果んできますよ！"
+	cont "交換できますよ！"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:

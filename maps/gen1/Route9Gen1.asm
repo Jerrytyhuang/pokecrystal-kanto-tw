@@ -60,8 +60,9 @@ Route9G1TM30:
 	itemball TM_THUNDER
 
 TrainerRoute9G1PicnickerASeenText:
-	text "ポケモンつれてるわね！"
-	line "にがさないわよ！"
+	text "ポケモンつれてるわ"
+	line "ね！にがさないわ"
+	cont "よ！"
 	done
 
 TrainerRoute9G1PicnickerABeatenText:
@@ -70,9 +71,10 @@ TrainerRoute9G1PicnickerABeatenText:
 	done
 
 TrainerRoute9G1PicnickerAAfterText:
-	text "このさきの くらい"
-	line "トンネルを とおるには"
-	cont "光が ひつようよ。"
+	text "このさきの"
+	line "くらいトンネルを"
+	cont "とおるには光が"
+	cont "ひつようよ。"
 	done
 
 TrainerRoute9G1YoungsterAJSeenText:
@@ -86,13 +88,15 @@ TrainerRoute9G1YoungsterAJBeatenText:
 	done
 
 TrainerRoute9G1YoungsterAJAfterText:
-	text "サンドと また"
-	line "100連勝にいどむぞ。"
+	text "サンドと"
+	line "また100連勝にいど"
+	cont "むぞ。"
 	done
 
 TrainerRoute9G1CamperSeenText:
-	text "イワヤマトンネルぬけて"
-	line "シオンへいくんだ……"
+	text "イワヤマトンネルぬ"
+	line "けてシオンへいくん"
+	cont "だ……"
 	done
 
 TrainerRoute9G1CamperBeatenText:
@@ -101,8 +105,8 @@ TrainerRoute9G1CamperBeatenText:
 	done
 
 TrainerRoute9G1CamperAfterText:
-	text "イワヤマトンネルいく？"
-	line "？"
+	text "イワヤマトンネルい"
+	line "く？？"
 	done
 
 TrainerRoute9G1PicnickerBSeenText:
@@ -116,21 +120,21 @@ TrainerRoute9G1PicnickerBBeatenText:
 	done
 
 TrainerRoute9G1PicnickerBAfterText:
-	text "さいのうがあるんだな！"
-	line "がんばってくれよ！"
+	text "さいのうがあるんだ"
+	line "な！がんばってくれ"
+	cont "よ！"
 	done
 
 TrainerRoute9G1HikerASeenText:
-	text "ワハハハ！"
-	line "ちょうどヒマだったんだ"
-	cont "！"
+	text "ワハハハ！ちょうど"
+	line "ヒマだったんだ！"
 	done
 
 TrainerRoute9G1HikerABeatenText:
 	text "かかってこいよ！"
 	para "あ、ちょっとまって"
-	line "ポケモンが"
-	cont "みんな たおれてた！"
+	line "ポケモンがみんな"
+	cont "たおれてた！"
 	done
 
 TrainerRoute9G1HikerAAfterText:
@@ -139,9 +143,8 @@ TrainerRoute9G1HikerAAfterText:
 	done
 
 TrainerRoute9G1HikerBSeenText:
-	text "ハハハ！"
-	line "タフな ボウズだな！"
-	cont "！"
+	text "ハハハ！タフな"
+	line "ボウズだな！！"
 	done
 
 TrainerRoute9G1HikerBBeatenText:
@@ -150,14 +153,14 @@ TrainerRoute9G1HikerBBeatenText:
 	done
 
 TrainerRoute9G1HikerBAfterText:
-	text "ハハハ！"
-	line "子供はタフがなにより！"
+	text "ハハハ！子供はタフ"
+	line "がなにより！"
 	done
 
 TrainerRoute9G1BugCatcherASeenText:
 	text "毎日 はやおきして"
-	line "サナギから育てたんだ！"
-	cont "！"
+	line "サナギから育てたん"
+	cont "だ！！"
 	done
 
 TrainerRoute9G1BugCatcherABeatenText:
@@ -167,9 +170,9 @@ TrainerRoute9G1BugCatcherABeatenText:
 	done
 
 TrainerRoute9G1BugCatcherAAfterText:
-	text "強くなるにはむしだけ"
-	line "あつめてちゃだめだな！"
-	cont "……"
+	text "強くなるにはむしだ"
+	line "けあつめてちゃだめ"
+	cont "だな！……"
 	done
 
 TrainerRoute9G1HikerCSeenText:
@@ -178,19 +181,20 @@ TrainerRoute9G1HikerCSeenText:
 	done
 
 TrainerRoute9G1HikerCBeatenText:
-	text "ハハハハ！"
-	line "せいせいどうどうまけた！"
+	text "ハハハハ！せいせい"
+	line "どうどうまけた！"
 	done
 
 TrainerRoute9G1HikerCAfterText:
-	text "ハハハハ！"
-	line "ごうかいな おとこは"
-	cont "いつも わらうのさ！"
+	text "ハハハハ！ごうかい"
+	line "な おとこはいつも"
+	cont "わらうのさ！"
 	done
 
 TrainerRoute9G1BugCatcherBSeenText:
-	text "ゆけ！ ぼくの"
-	line "スーパーむしポケモン！"
+	text "ゆけ！"
+	line "ぼくのスーパーむし"
+	cont "ポケモン！"
 	done
 
 TrainerRoute9G1BugCatcherBBeatenText:
@@ -199,14 +203,14 @@ TrainerRoute9G1BugCatcherBBeatenText:
 	done
 
 TrainerRoute9G1BugCatcherBAfterText:
-	text "むしポケモン きらい？"
-	line "それは大問題だ！"
-	cont "！"
+	text "むしポケモン"
+	line "きらい？それは大問"
+	cont "題だ！！"
 	done
 
 Route9G1SignText:
-	text "9ばん道路"
-	line "ハナダシティーイワヤマ"
+	text "9ばん道路ハナダシ"
+	line "ティーイワヤマ"
 	done
 Route9Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -21,14 +21,14 @@ WiltonDefeatedMonText:
 	done
 
 WiltonLostAMonText:
-	text "さっき あとすこしで"
-	line "野生の"
-	cont "@"
+	text "さっき"
+	line "あとすこしで野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "つりあげ られたのに！"
-	line "おおき かったんだぞ。"
+	para "つりあげ"
+	line "られたのに！おおき"
+	cont "かったんだぞ。"
 	done
 
 WiltonBattleRematchText:
@@ -58,12 +58,13 @@ WiltonFoundItemText:
 	done
 
 WiltonHaventFoundAnythingText:
-	text "いや、まだ なんにも"
-	line "つれて ないよ。"
-	cont "また こんどな。"
+	text "いや、まだ"
+	line "なんにもつれて"
+	cont "ないよ。また"
+	cont "こんどな。"
 
-	para "あせっては だめだぞ。"
-	line "。"
+	para "あせっては"
+	line "だめだぞ。。"
 	done
 
 WiltonNotBitingText:
@@ -80,15 +81,17 @@ WiltonNotBitingText:
 	done
 
 WiltonWantThisText:
-	text "道具は いらんのか？"
-	line "ないのか？"
+	text "道具は"
+	line "いらんのか？ないの"
+	cont "か？"
 
 	para "え？ 場所が"
 	line "わからん のか？"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "……"
-	line "チョウジから フスベへ"
-	cont "むかえば つくぞ！"
+	text "……チョウ"
+	line "ジから"
+	cont "フスベへむかえば"
+	cont "つくぞ！"
 	done

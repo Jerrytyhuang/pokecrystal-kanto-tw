@@ -65,19 +65,21 @@ Route13G1Sign:
 	jumptext Route13G1SignText
 
 TrainerRoute13G1ASeenText:
-	text "オレの とりポケモンが"
-	line "たたかいたがってるぜ！"
+	text "オレの"
+	line "とりポケモンがたた"
+	cont "かいたがってるぜ！"
 	done
 
 TrainerRoute13G1ABeatenText:
-	text "オレの とりチームが"
-	line "まけたのか？"
+	text "オレの"
+	line "とりチームがまけた"
+	cont "のか？"
 	done
 
 TrainerRoute13G1AAfterText:
-	text "ポケモンたちはまけても"
-	line "なんだか"
-	cont "うれしそうだな。"
+	text "ポケモンたちはまけ"
+	line "てもなんだかうれし"
+	cont "そうだな。"
 	done
 
 TrainerRoute13G1BSeenText:
@@ -108,15 +110,16 @@ TrainerRoute13G1CBeatenText:
 	done
 
 TrainerRoute13G1CAfterText:
-	text "その バッジは"
-	line "ジムリーダーから"
-	cont "もらったね。しってる！"
+	text "その バッジはジム"
+	line "リーダーからもらっ"
+	cont "たね。しってる！"
 	done
 
 TrainerRoute13G1DSeenText:
-	text "かわいい ポケモンが"
-	line "あなたと"
-	cont "なかよくなりたそう。"
+	text "かわいい"
+	line "ポケモンがあなたと"
+	cont "なかよくなりたそ"
+	cont "う。"
 	done
 
 TrainerRoute13G1DBeatenText:
@@ -131,8 +134,9 @@ TrainerRoute13G1DAfterText:
 	done
 
 TrainerRoute13G1ESeenText:
-	text "まえに どうくつで"
-	line "インドメタシン拾った。"
+	text "まえに"
+	line "どうくつでインドメ"
+	cont "タシン拾った。"
 	done
 
 TrainerRoute13G1EBeatenText:
@@ -141,14 +145,15 @@ TrainerRoute13G1EBeatenText:
 	done
 
 TrainerRoute13G1EAfterText:
-	text "インドメタシンは"
-	line "ポケモンの すばやさを"
-	cont "あげてくれるわ。"
+	text "インドメタシンはポ"
+	line "ケモンの"
+	cont "すばやさをあげてく"
+	cont "れるわ。"
 	done
 
 TrainerRoute13G1FSeenText:
-	text "かぜが オレの ほうに"
-	line "ふいてるぜ！"
+	text "かぜが オレの"
+	line "ほうにふいてるぜ！"
 	done
 
 TrainerRoute13G1FBeatenText:
@@ -173,9 +178,10 @@ TrainerRoute13G1GBeatenText:
 	done
 
 TrainerRoute13G1GAfterText:
-	text "オスと メスでは"
-	line "どっちの ポケモンが"
-	cont "強いのかしら？"
+	text "オスと"
+	line "メスではどっちの"
+	cont "ポケモンが強いのか"
+	cont "しら？"
 	done
 
 TrainerRoute13G1HSeenText:
@@ -189,9 +195,9 @@ TrainerRoute13G1HBeatenText:
 	done
 
 TrainerRoute13G1HAfterText:
-	text "ポケモンのことは"
-	line "よくしらないの。"
-	cont "かっこいいのが すき！"
+	text "ポケモンのことはよ"
+	line "くしらないの。かっ"
+	cont "こいいのが すき！"
 	done
 
 TrainerRoute13G1ISeenText:
@@ -209,8 +215,9 @@ TrainerRoute13G1IAfterText:
 	done
 
 TrainerRoute13G1JSeenText:
-	text "いつも とりポケモンを"
-	line "使ってるぜ！"
+	text "いつも"
+	line "とりポケモンを使っ"
+	cont "てるぜ！"
 	done
 
 TrainerRoute13G1JBeatenText:
@@ -225,16 +232,19 @@ TrainerRoute13G1JAfterText:
 	done
 
 Route13G1TrainerTips1Text:
-	text "おとくな けいじばん！"
+	text "おとくな"
+	line "けいじばん！"
 	para "あの はしらの"
 	line "ひだりを みろ！"
 	done
 
 Route13G1TrainerTips2Text:
-	text "おとくな けいじばん！"
-	para "道具の がめんで"
-	line "セレクトボタンをおすと"
-	cont "ならびかえができるぞ！"
+	text "おとくな"
+	line "けいじばん！"
+	para "道具の"
+	line "がめんでセレクトボ"
+	cont "タンをおすとならび"
+	cont "かえができるぞ！"
 	done
 
 Route13G1SignText:

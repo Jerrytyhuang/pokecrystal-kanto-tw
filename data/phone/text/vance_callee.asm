@@ -4,7 +4,8 @@ VanceAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "おはよう、<PLAY_G>！"
+	para "おはよう、"
+	line "<PLAY_G>！"
 
 	para "とりポケモンは"
 	line "育てているか？"
@@ -18,8 +19,9 @@ VanceAnswerPhoneDayText:
 
 	para "やあ、<PLAY_G>！"
 
-	para "きみのとりポケモンは"
-	line "おおぞらをとんでるか？"
+	para "きみのとりポケモン"
+	line "はおおぞらをとんで"
+	cont "るか？"
 	done
 
 VanceAnswerPhoneNiteText:
@@ -28,13 +30,15 @@ VanceAnswerPhoneNiteText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "こんばんは、<PLAY_G>！"
-	line "とりポケモンを"
-	cont "かつやくさせてるか？"
+	para "こんばんは、"
+	line "<PLAY_G>！とりポケ"
+	cont "モンをかつやくさせ"
+	cont "てるか？"
 	done
 
 VanceGreetText:
-	text "おはよう、<PLAY_G>！"
+	text "おはよう、"
+	line "<PLAY_G>！"
 
 	para "オレだ、@"
 	text_ram wStringBuffer3
@@ -52,7 +56,8 @@ VanceGreetDayText:
 	done
 
 VanceGreetNiteText:
-	text "こんばんは、<PLAY_G>！"
+	text "こんばんは、"
+	line "<PLAY_G>！"
 
 	para "オレだ、@"
 	text_ram wStringBuffer3
@@ -69,6 +74,7 @@ VanceGenericText:
 	text_start
 	line "伝説のとりポケモン"
 
-	para "ともわたりあえるほど"
-	line "つよくなったきがするぜ"
+	para "ともわたりあえるほ"
+	line "どつよくなったきが"
+	cont "するぜ"
 	done

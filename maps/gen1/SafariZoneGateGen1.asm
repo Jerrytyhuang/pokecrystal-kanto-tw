@@ -97,43 +97,54 @@ SafariGateG1SafariZoneWorker2Script:
 	jumptextfaceplayer SafariGateG1SafariZoneWorker2ScriptText
 
 SafariGateG1SafariZoneWorker2ScriptText:
-	text "サファリゾーン には"
-	line "4つの エリアが ある。"
-	para "それぞれの エリアに"
-	line "ちがうポケモンがいる。"
-	para "ふつうは 円500 で"
-	line "500ぽ まで。ブイアイピーは"
-	cont "円5000 で むせいげん！"
+	text "サファリゾーン"
+	line "には4つの"
+	cont "エリアが ある。"
+	para "それぞれの"
+	line "エリアにちがうポケ"
+	cont "モンがいる。"
+	para "ふつうは 円500"
+	line "で500ぽ"
+	cont "まで。ブイアイピー"
+	cont "は円5000 で"
+	cont "むせいげん！"
 	done
 
 SafariGateG1WelcomeText:
-	text "ようこそ"
-	line "サファリゾーン へ！"
+	text "ようこそサファリ"
+	line "ゾーン へ！"
 	done
 
 SafariGateG1JoinText:
-	text "ふつう円500 500ぽ まで"
-	line "サファリ球30こ付！"
-	para "ブイアイピー円5000歩数無制限！"
-	line "自分の ボールも オーケー！"
-	para "どちらに しますか？"
+	text "ふつう円500 500ぽ"
+	line "までサファリ球30こ"
+	cont "付！"
+	para "ブイアイピー円5000"
+	line "歩数無制限！自分の"
+	cont "ボールも"
+	cont "オーケー！"
+	para "どちらに"
+	line "しますか？"
 	done
 
 SafariGateG1NormalOkText:
-	text "がんばってくださいね！"
-	line "サファリボール30こ"
-	cont "500ぽ までですよ！"
+	text "がんばってください"
+	line "ね！サファリボール"
+	cont "30こ500ぽ"
+	cont "までですよ！"
 	done
 
 SafariGateG1VipOkText:
-	text "ブイアイピーお買い上げ感謝！"
-	line "ほすうむせいげん で"
-	cont "たっぷりつかまえてね！"
+	text "ブイアイピーお買い"
+	line "上げ感謝！ほすうむ"
+	cont "せいげん"
+	cont "でたっぷりつかまえ"
+	cont "てね！"
 	done
 
 SafariGateG1NoMoneyText:
-	text "あら！"
-	line "お金が足りませんよ！"
+	text "あら！お金が足りま"
+	line "せんよ！"
 	done
 
 SafariGateG1ComeAgainText:
@@ -142,8 +153,9 @@ SafariGateG1ComeAgainText:
 	done
 
 SafariGateG1StopText:
-	text "まず うけつけで"
-	line "おかねを はらってね！"
+	text "まず うけつけでお"
+	line "かねを"
+	cont "はらってね！"
 	done
 SafariZoneGateGen1_MapEvents:
 	db 0, 0 ; filler

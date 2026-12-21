@@ -98,7 +98,8 @@ _NameRaterNamedText::
 	cont "いまから"
 	cont "@"
 	text_ram wStringBuffer1
-	text "と よぶがよい。"
+	text "と よぶ"
+	cont "がよい。"
 	prompt
 
 Text_Gained::
@@ -120,7 +121,8 @@ _ExpPointsText::
 	text_start
 	line "@"
 	text_decimal wStringBuffer2, 2, 4
-	text "経験値をもらった！"
+	text "経験値をも"
+	line "らった！"
 	prompt
 
 _GoMonText::
@@ -137,8 +139,9 @@ _GoForItMonText::
 	text_end
 
 _YourFoesWeakGetmMonText::
-	text "相手が よわってる！"
-	line "チャンスだ！ @"
+	text "相手が"
+	line "よわってる！チャン"
+	cont "スだ！@"
 	text_end
 
 _BattleMonNicknameText::
@@ -153,7 +156,8 @@ _BattleMonNickCommaText::
 
 _ThatsEnoughComeBackText::
 	text_start
-	line "もう いい！ もどれ！@"
+	line "もう いい！"
+	line "もどれ！@"
 	text_end
 
 _OKComeBackText::
@@ -163,7 +167,8 @@ _OKComeBackText::
 
 _GoodComeBackText::
 	text_start
-	line "よくやった！ もどれ！@"
+	line "よくやった！"
+	line "もどれ！@"
 	text_end
 
 _ComeBackText::
@@ -210,7 +215,8 @@ _NoRoomTMHMText::
 	text "もう これいじょう"
 	line "@"
 	text_ram wStringBuffer1
-	text "は もてません。"
+	text "は もて"
+	cont "ません。"
 	prompt
 
 _ReceivedTMHMText::
@@ -265,7 +271,8 @@ _MysteryGiftSentHomeText::
 	text_start
 	cont "を @"
 	text_ram wMysteryGiftPlayerName
-	text "へ おくった！"
+	text "へ お"
+	cont "くった！"
 	prompt
 
 _NameCardReceivedCardText::
@@ -278,10 +285,11 @@ _NameCardReceivedCardText::
 
 _NameCardListedCardText::
 	text_ram wMysteryGiftCardHolderName
-	text "の カードは"
-	line "第 @"
+	text "の カー"
+	line "ドは第@"
 	text_decimal wTextDecimalByte, 1, 2
-	text "ごうに とうろく。"
+	text "ごうに"
+	cont "とうろく。"
 	prompt
 
 _NameCardNotRegisteredCardText::
@@ -330,8 +338,8 @@ _BlindingFlashText::
 
 _UsedSurfText::
 	text_ram wStringBuffer2
-	text "は なみのりを"
-	line "つかった！"
+	text "は なみ"
+	line "のりをつかった！"
 	done
 
 _CantSurfText::
@@ -353,8 +361,8 @@ _AskSurfText::
 
 _UseWaterfallText::
 	text_ram wStringBuffer2
-	text "は たきのぼりを"
-	line "つかった！"
+	text "は たき"
+	line "のぼりをつかった！"
 	done
 
 _HugeWaterfallText::
@@ -369,8 +377,8 @@ _AskWaterfallText::
 
 _UseDigText::
 	text_ram wStringBuffer2
-	text "は あなをほるを"
-	line "つかった！"
+	text "は あな"
+	line "をほるをつかった！"
 	done
 
 _UseEscapeRopeText::
@@ -403,15 +411,15 @@ _AlreadyUsingStrengthText::
 
 _UseStrengthText::
 	text_ram wStringBuffer2
-	text "は かいりきを"
-	line "つかった！"
+	text "は かい"
+	line "りきをつかった！"
 	done
 
 _MoveBoulderText::
 	text_ram wStringBuffer1
-	text "いわを おすことが"
-	line "できるように"
-	cont "なった！"
+	text "いわを"
+	line "おすことができるよ"
+	cont "うになった！"
 	prompt
 
 _AskStrengthText::
@@ -434,8 +442,8 @@ _BouldersMayMoveText::
 
 _UseWhirlpoolText::
 	text_ram wStringBuffer2
-	text "は うずしおを"
-	line "つかった！"
+	text "は うず"
+	line "しおをつかった！"
 	prompt
 
 _MayPassWhirlpoolText::
@@ -453,8 +461,8 @@ _AskWhirlpoolText::
 
 _UseHeadbuttText::
 	text_ram wStringBuffer2
-	text "は ずつきを"
-	line "つかった！"
+	text "は ずつ"
+	line "きをつかった！"
 	prompt
 
 _HeadbuttNothingText::
@@ -471,8 +479,8 @@ _AskHeadbuttText::
 
 _UseRockSmashText::
 	text_ram wStringBuffer2
-	text "は いわくだきを"
-	line "つかった！"
+	text "は いわ"
+	line "くだきをつかった！"
 	prompt
 
 _MaySmashText::
@@ -512,14 +520,16 @@ _GotOnBikeText::
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer2
-	text "に のった！"
+	text "に のっ"
+	cont "た！"
 	done
 
 _GotOffBikeText::
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer2
-	text "から おりた。"
+	text "から お"
+	cont "りた。"
 	done
 
 _AskCutText::
@@ -590,8 +600,9 @@ _PoisonWhiteoutText::
 
 _UseSweetScentText::
 	text_ram wStringBuffer3
-	text "は あまいかおりを"
-	line "つかった！"
+	text "は あま"
+	line "いかおりをつかっ"
+	cont "た！"
 	done
 
 _SweetScentNothingText::
@@ -635,7 +646,8 @@ _AskQuantityThrowAwayText::
 	text "こ"
 	line "@"
 	text_ram wStringBuffer2
-	text "すてますか？"
+	text "すてます"
+	cont "か？"
 	done
 
 _ThrewAwayText::
@@ -818,8 +830,8 @@ _BreedClearboxText::
 
 _BreedEggHatchText::
 	text_ram wStringBuffer1
-	text "タマゴから"
-	line "かえった！ @"
+	text "タマゴか"
+	line "らかえった！@"
 	sound_caught_mon
 	text_promptbutton
 	text_end
@@ -1004,8 +1016,8 @@ _ContestAlreadyCaughtText::
 	text "すでに 1ぴき"
 	line "@"
 	text_ram wStringBuffer1
-	text "つかまえて"
-	line "います。"
+	text "つかまえ"
+	cont "ています。"
 	prompt
 
 _ContestJudging_FirstPlaceText::
@@ -1089,8 +1101,8 @@ _KarpGuruRecordText::
 
 	para "@"
 	text_ram wStringBuffer1
-	text " ほじしゃ:"
-	line "@"
+	text "ほじしゃ"
+	line ":@"
 	text_ram wMagikarpRecordHoldersName
 	text_promptbutton
 	text_end
@@ -1123,8 +1135,8 @@ _CaughtAskNicknameText::
 	text "この"
 	line "@"
 	text_ram wStringBuffer1
-	text "に名前をつけま"
-	line "すか？"
+	text "に名前を"
+	cont "つけますか？"
 	done
 
 _PokecenterPCCantUseText::
@@ -1354,7 +1366,7 @@ _OakRating13::
 	done
 
 _OakRating14::
-	text "友達と 効果んは"
+	text "友達と 交換は"
 	line "して いるか？"
 
 	para "一人では ぜんぶ"
@@ -1456,7 +1468,8 @@ _ItemsThrowAwayText::
 	text "こ"
 	line "@"
 	text_ram wStringBuffer2
-	text "すてますか？"
+	text "すてます"
+	cont "か？"
 	done
 
 _ItemsDiscardedText::

@@ -7,8 +7,9 @@ LizAskNumber1Text:
 	line "電話番号を"
 	cont "教えて くれる？"
 
-	para "たびの おはなしを"
-	line "きかせて ほしいの！"
+	para "たびの"
+	line "おはなしをきかせて"
+	cont "ほしいの！"
 	done
 
 LizAskNumber2Text:
@@ -16,27 +17,29 @@ LizAskNumber2Text:
 	line "電話番号を"
 	cont "教えて くれる？"
 
-	para "たびの おはなしを"
-	line "きかせて ほしいの！"
+	para "たびの"
+	line "おはなしをきかせて"
+	cont "ほしいの！"
 	done
 
 LizNumberAcceptedText:
-	text "おもしろい はなしを"
-	line "きいたら 電話"
-	cont "するからね。"
+	text "おもしろい"
+	line "はなしをきいたら"
+	cont "電話するからね。"
 	done
 
 LizNumberDeclinedText:
-	text "あら… 友達に"
-	line "なって くれないの？"
+	text "あら… 友達になって"
+	line "くれないの？"
 	done
 
 LizPhoneFullText:
-	text "まって！ 電話ちょう"
-	line "が いっぱい だよ！"
+	text "まって！"
+	line "電話ちょうが"
+	cont "いっぱい だよ！"
 	done
 
 LizRematchText:
-	text "おそい わよ！"
-	line "さあ はじめましょ！"
+	text "おそい わよ！さあ"
+	line "はじめましょ！"
 	done

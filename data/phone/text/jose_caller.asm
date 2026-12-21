@@ -2,7 +2,8 @@ JoseMonsStickHasADeliciousAromaText:
 	text "なあ聞いてくれよ。"
 	line "@"
 	text_ram wStringBuffer4
-	text "の持つクキ"
+	text "の持つク"
+	cont "キ"
 
 	para "すごくいいにおいが"
 	line "するんだぜ。"

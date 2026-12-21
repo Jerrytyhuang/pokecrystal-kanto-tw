@@ -8,9 +8,9 @@ ErinMonIsMuchStrongerText:
 	done
 
 ErinDefeatedMonText:
-	text "それにね、それにね…"
-	line "さっき たおしたの"
-	cont "@"
+	text "それにね、それに"
+	line "ね…さっき"
+	cont "たおしたの@"
 	text_ram wStringBuffer4
 	text "！"
 
@@ -24,16 +24,18 @@ ErinLostAMonText:
 	para "野生の @"
 	text_ram wStringBuffer4
 	text_start
-	line "に また にげられたの。"
+	line "に また"
+	cont "にげられたの。"
 
 	para "ずるい よね！"
 	done
 
 ErinBattleRematchText:
-	text "エリンよ。もういちど"
-	line "勝負 しない？"
+	text "エリンよ。もういち"
+	line "ど勝負 しない？"
 
-	para "こんどは まけないよ！"
+	para "こんどは"
+	line "まけないよ！"
 
 	para "場所は @"
 	text_ram wStringBuffer5

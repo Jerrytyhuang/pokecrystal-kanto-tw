@@ -153,8 +153,8 @@ TrainerSilphCo9FG1ABeatenText:
 
 TrainerSilphCo9FG1AAfterText:
 	text "おれもきみくらいの"
-	line "ころからトレーナーに"
-	cont "なっていれば……"
+	line "ころからトレーナー"
+	cont "になっていれば……"
 	done
 
 TrainerSilphCo9FG1BSeenText:
@@ -186,15 +186,15 @@ TrainerSilphCo9FG1CBeatenText:
 	done
 
 TrainerSilphCo9FG1CAfterText:
-	text "兄弟たちが"
-	line "あだをとってくれるぞ！"
+	text "兄弟たちがあだを"
+	line "とってくれるぞ！"
 	done
 
 SilphCo9FG1NurseTiredText:
-	text "なんだか"
-	line "つかれてるみたいね！"
-	cont "すこしおひるね"
-	cont "していくといいわ！"
+	text "なんだかつかれてる"
+	line "みたいね！すこしお"
+	cont "ひるねしていくとい"
+	cont "いわ！"
 	done
 
 SilphCo9FG1NurseDontGiveUpText:
@@ -213,8 +213,8 @@ SilphCo9FG1CardKeyText:
 	done
 
 SilphCo9FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーが必要だ！"
+	text "くそっ！カードキー"
+	line "が必要だ！"
 	done
 SilphCo9FGen1_MapEvents:
 	db 0, 0 ; filler

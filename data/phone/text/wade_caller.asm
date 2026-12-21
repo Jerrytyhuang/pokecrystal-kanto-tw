@@ -1,6 +1,7 @@
 WadeAreYourMonGrowingText:
-	text "きみの ポケモン"
-	line "そだって いるかい？"
+	text "きみの"
+	line "ポケモンそだって"
+	cont "いるかい？"
 
 	para "ぼくの ポケモンは"
 	line "ぐんぐん そだって"
@@ -9,8 +10,9 @@ WadeAreYourMonGrowingText:
 	para "とくに @"
 	text_ram wStringBuffer4
 	text_start
-	line "は のびるのが はやく"
-	cont "つよく なりそうだよ。"
+	line "は のびるのが"
+	cont "はやくつよく"
+	cont "なりそうだよ。"
 	done
 
 WadeDefeatedMonText:
@@ -20,9 +22,10 @@ WadeDefeatedMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "たおした けど"
-	line "ちょっと かわいそう"
-	cont "だった なあ。"
+	para "たおした"
+	line "けどちょっと"
+	cont "かわいそうだった"
+	cont "なあ。"
 	done
 
 WadeLostAMonText:
@@ -30,13 +33,14 @@ WadeLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	cont "に にげられた んだ。"
-	cont "。"
+	cont "に にげられた"
+	cont "んだ。。"
 
-	para "よくいる ポケモン…"
-	line "でも あとすこしで"
-	cont "つかまえ られたのに"
-	cont "くやしい なあ。"
+	para "よくいる"
+	line "ポケモン…でも"
+	cont "あとすこしでつかま"
+	cont "え られたのにくや"
+	cont "しい なあ。"
 	done
 
 WadeBattleRematchText:
@@ -59,19 +63,22 @@ WadeHangUpText:
 
 WadeBugCatchingContestText:
 	text "今日 自然こうえん"
-	line "むしとりたいかい だよ"
+	line "むしとりたいかい"
+	cont "だよ"
 
 	para "<PLAY_G> は"
 	line "でる のかい？"
 
-	para "ぼくも でようか"
-	line "まよって いるんだ。"
+	para "ぼくも"
+	line "でようかまよって"
+	cont "いるんだ。"
 	done
 
 WadeFoundItemText:
-	text "きのみを ひろったよ。"
-	line "よかったら わけて"
-	cont "あげる よ。"
+	text "きのみを"
+	line "ひろったよ。よかっ"
+	cont "たら わけてあげる"
+	cont "よ。"
 
 	para "場所は @"
 	text_ram wStringBuffer5
@@ -80,10 +87,11 @@ WadeFoundItemText:
 	done
 
 WadeNoBerriesText:
-	text "あれ？ きのみかい？"
+	text "あれ？"
+	line "きのみかい？"
 
-	para "ごめんね、まだ"
-	line "ひろって ないんだ。"
+	para "ごめんね、まだひ"
+	line "ろって ないんだ。"
 
 	para "ひろったら 電話"
 	line "するから もう少し"
@@ -97,8 +105,8 @@ WadeQuickBattleText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "はやく きてくれよ！"
-	line "！"
+	para "はやく"
+	line "きてくれよ！！"
 	done
 
 WadeComeQuickText:
@@ -108,6 +116,6 @@ WadeComeQuickText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "はやく きてくれよ！"
-	line "！"
+	para "はやく"
+	line "きてくれよ！！"
 	done

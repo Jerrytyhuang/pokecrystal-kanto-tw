@@ -383,8 +383,8 @@ TrainerViridianGymG1BAfterText:
 	done
 
 TrainerViridianGymG1CSeenText:
-	text "ポケモンといっしょに"
-	line "すばらしい音楽を"
+	text "ポケモンといっしょ"
+	line "にすばらしい音楽を"
 	cont "奏でてるのさ！"
 	done
 
@@ -441,9 +441,9 @@ TrainerViridianGymG1FBeatenText:
 	done
 
 TrainerViridianGymG1FAfterText:
-	text "ポケモンリーグだと？"
-	line "おまえごときが？"
-	cont "調子にのるな！"
+	text "ポケモンリーグだ"
+	line "と？おまえごとき"
+	cont "が？調子にのるな！"
 	done
 
 TrainerViridianGymG1GSeenText:
@@ -482,9 +482,9 @@ TrainerViridianGymG1HAfterText:
 	done
 
 ViridianGymG1GiovanniIntroText:
-	text "サカキ:ファハハハ！"
-	line "ここが"
-	cont "私のアジトだ！"
+	text "サカキ:ファハハ"
+	line "ハ！ここが私のアジ"
+	cont "トだ！"
 	para "ここでロケット団を"
 	line "再び復活させる"
 	cont "つもりだった！"
@@ -508,8 +508,8 @@ ViridianGymG1GiovanniWinText:
 	prompt
 
 ViridianGymG1ReceivedBadgeText:
-	text "<PLAYER>は"
-	line "グリーンバッジを得た"
+	text "<PLAYER>はグリーン"
+	line "バッジを得た"
 	done
 
 ViridianGymG1BadgeInfoText:
@@ -520,8 +520,9 @@ ViridianGymG1BadgeInfoText:
 	para "それはきみが"
 	line "トレーナーとして"
 	cont "強くなった証だ！"
-	para "これでポケモンリーグ"
-	line "へちょうせんできる！"
+	para "これでポケモンリー"
+	line "グへちょうせんでき"
+	cont "る！"
 	done
 
 ViridianGymG1TakeThisText:
@@ -533,11 +534,13 @@ ViridianGymG1TakeThisText:
 ViridianGymG1TMExplanationText:
 	text "わざマシン27は"
 	line "おんがえしだ！"
-	para "ポケモンがなつくほど"
-	line "いりょくが上がるぞ！"
+	para "ポケモンがなつくほ"
+	line "どいりょくが上がる"
+	cont "ぞ！"
 	para "ずっと昔このジムを"
-	line "仕切っていたころから"
-	cont "持っていたものだ…"
+	line "仕切っていたころか"
+	cont "ら持っていたもの"
+	cont "だ…"
 	done
 
 ViridianGymG1NoRoomText:
@@ -560,14 +563,14 @@ ViridianGymG1FarewellText:
 
 ViridianGymG1RematchAskText:
 	text "サカキ:……きみか。"
-	para "また私と"
-	line "手合わせしたいのか？"
+	para "また私と手合わせし"
+	line "たいのか？"
 	done
 
 ViridianGymG1RematchAcceptText:
-	text "いいだろう！"
-	line "もう一度"
-	cont "相手になってやろう！"
+	text "いいだろう！もう一"
+	line "度相手になってやろ"
+	cont "う！"
 	done
 
 ViridianGymG1RematchWinText:
@@ -588,13 +591,14 @@ ViridianGymG1RematchNoText:
 	done
 
 ViridianGymG1GuideText:
-	text "おーす！未来の王者！"
+	text "おーす！未来の王"
+	line "者！"
 	para "トキワのリーダーの"
-	line "正体は"
-	cont "おれも知らないんだ！"
-	para "全リーダーの中で"
-	line "一番手ごわい"
-	cont "相手にちがいないぜ！"
+	line "正体はおれも知らな"
+	cont "いんだ！"
+	para "全リーダーの中で一"
+	line "番手ごわい相手にち"
+	cont "がいないぜ！"
 	para "ここのトレーナーは"
 	line "みんな地面タイプ"
 	cont "のポケモンが"
@@ -602,9 +606,9 @@ ViridianGymG1GuideText:
 	done
 
 ViridianGymG1GuideWonText:
-	text "たまげたなあ！"
-	line "サカキがここの"
-	cont "リーダーだったのか？"
+	text "たまげたなあ！サカ"
+	line "キがここのリーダー"
+	cont "だったのか？"
 	done
 ViridianGymGen1_MapEvents:
 	db 0, 0 ; filler

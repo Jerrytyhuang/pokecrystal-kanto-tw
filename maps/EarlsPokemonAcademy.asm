@@ -228,7 +228,7 @@ EarlsPokemonAcademyYoungster1Text:
 EarlsPokemonAcademyGameboyKid1Text:
 	text "一番強いポケモンを"
 	line "となりの人に"
-	cont "効果んしたんだ。"
+	cont "交換したんだ。"
 	done
 
 EarlsPokemonAcademyGameboyKid2Text:

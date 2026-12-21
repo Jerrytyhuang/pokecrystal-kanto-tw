@@ -471,7 +471,7 @@ RadioTower2FBuenaShowIntroductionText:
 	cont "。"
 	para "ポイントを集めたら"
 	line "あそこのお姉さんと"
-	cont "景品に効果んできる"
+	cont "景品に交換できる"
 	cont "よ！"
 	para "ほら、これが専用の"
 	line "ポイントカードよ！"
@@ -491,19 +491,18 @@ RadioTower2FBuenaDoYouKnowPasswordText:
 RadioTower2FBuenaJoinTheShowText:
 	text "アオイ:わあ感謝！"
 	para "お名前は？"
-	para "……<PLAY_G>、オーケー"
-	line "！"
-	para "さあ<PLAY_G>、いっしょ"
-	line "に"
-	cont "参加しよう！"
+	para "……<PLAY_G>、オー"
+	line "ケー！"
+	para "さあ<PLAY_G>、いっ"
+	line "しょに参加しよう！"
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
 	text "アオイ:みんな"
 	line "準備はいい？"
 	para "みんないっしょに"
-	line "<PLAY_G>のためさけぼう"
-	cont "さけぼう！"
+	line "<PLAY_G>のためさけ"
+	cont "ぼうさけぼう！"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
@@ -556,7 +555,7 @@ RadioTower2FBuenaCardIsFullText:
 	text "アオイ:ポイントが"
 	line "満タンになったよ！"
 	para "すてきな景品と"
-	line "効果んしてね！"
+	line "交換してね！"
 	done
 
 RadioTower2FBuenaTuneInAfterSixText:
@@ -586,7 +585,7 @@ RadioTower2FBuenaOfferPhoneNumberText:
 	cont "特別サービスするよ"
 	cont "！"
 	para "電話番号を"
-	line "効果んしない？"
+	line "交換しない？"
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
@@ -619,13 +618,13 @@ RadioTower2FBuenaYourPhoneIsFullText:
 RadioTower2FBuenaReceptionistPointsForPrizesText:
 	text "貯めたポイントで"
 	line "好きな景品と"
-	cont "効果んできるわよ！"
+	cont "交換できるわよ！"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
 	text "ブルーカードがない"
 	line "と"
-	cont "効果んできないよ。"
+	cont "交換できないよ。"
 	cont "忘れないでね！"
 	done
 

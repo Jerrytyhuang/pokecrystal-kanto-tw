@@ -20,8 +20,8 @@ FuchsiaPokecenterG1RockerScriptText:
 	line "1ひきだけ育てても"
 	cont "強いトレーナーには"
 	para "なれないよ。"
-	para "何ひきかのポケモンを"
-	line "どうじに育てて"
+	para "何ひきかのポケモン"
+	line "をどうじに育てて"
 	para "バランスよく"
 	line "強くするのは"
 	cont "大変だけどね。"
@@ -31,11 +31,11 @@ FuchsiaPokecenterG1CooltrainerFScriptText:
 	text "トキワシティの西に"
 	line "細い道があるでしょ"
 	cont "？"
-	para "その道のおくにあるのが"
-	line "すべてのトレーナーを"
-	cont "束ねる組織"
-	cont "ーー"
-	cont "ポケモンリーグだよ！"
+	para "その道のおくにある"
+	line "のがすべてのトレー"
+	cont "ナーを束ねる組織"
+	cont "ーーポケモンリーグ"
+	cont "だよ！"
 	done
 FuchsiaPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

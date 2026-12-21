@@ -48,7 +48,8 @@ SSAnneKitchenG1Cook1ScriptText:
 
 SSAnneKitchenG1Cook2ScriptText:
 	text "ゴミ箱の中に変な"
-	line "ボールを見つけたぜ。"
+	line "ボールを見つけた"
+	cont "ぜ。"
 	done
 
 SSAnneKitchenG1Cook3ScriptText:
@@ -57,14 +58,16 @@ SSAnneKitchenG1Cook3ScriptText:
 	done
 
 SSAnneKitchenG1Cook4ScriptText:
-	text "フンフンーフンフンー"
+	text "フンフンーフンフ"
+	line "ンー"
 	para "毎日イモの皮むきさ"
 	line "！"
 	cont "フンフン……"
 	done
 
 SSAnneKitchenG1Cook5ScriptText:
-	text "カビゴンを知ってるか？"
+	text "カビゴンを知ってる"
+	line "か？"
 	para "一日中食べてはねる"
 	line "だけなんだぜ！"
 	done
@@ -84,14 +87,14 @@ SSAnneKitchenG1ChefText:
 
 SSAnneKitchenG1SalmonText:
 	text "サーモンサラダ！"
-	para "また魚かと客が文句を"
-	line "言いそうだな！"
+	para "また魚かと客が文句"
+	line "を言いそうだな！"
 	done
 
 SSAnneKitchenG1EelsText:
 	text "うなぎのかばやき！"
-	para "客が暴動を起こすかも"
-	line "しれんぞ。"
+	para "客が暴動を起こすか"
+	line "もしれんぞ。"
 	done
 
 SSAnneKitchenG1BeefText:

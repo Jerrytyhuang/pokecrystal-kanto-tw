@@ -5,9 +5,8 @@ WadeAskNumber1Text:
 	para "毎日ここでポケモン"
 	line "を探してるんだ。"
 
-	para "草むらをあるいてると"
-	line "よくきのみが"
-	cont "。"
+	para "草むらをあるいてる"
+	line "とよくきのみが。"
 
 	para "よかったらわけて"
 	line "あげる。番号を"
@@ -15,9 +14,8 @@ WadeAskNumber1Text:
 	done
 
 WadeAskNumber2Text:
-	text "草むらをあるいてると"
-	line "よくきのみが"
-	cont "。"
+	text "草むらをあるいてる"
+	line "とよくきのみが。"
 
 	para "よかったらわけて"
 	line "あげる。番号を"

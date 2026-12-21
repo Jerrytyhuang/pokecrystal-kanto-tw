@@ -199,15 +199,16 @@ TrainerHideoutB3FRocket1BeatenText:
 	done
 
 TrainerHideoutB3FRocket1AfterText:
-	text "シルフスコープ？"
-	line "ボスがぬすんだ"
-	cont "きかいだ。このへんの"
-	cont "どこかにあるはず。"
+	text "シルフスコープ？ボ"
+	line "スがぬすんだきかい"
+	cont "だ。このへんのどこ"
+	cont "かにあるはず。"
 	done
 
 TrainerHideoutB3FRocket2SeenText:
 	text "うえの階からきみが"
-	line "くるってれんらくだ！"
+	line "くるってれんらく"
+	cont "だ！"
 	done
 
 TrainerHideoutB3FRocket2BeatenText:
@@ -216,9 +217,10 @@ TrainerHideoutB3FRocket2BeatenText:
 	done
 
 TrainerHideoutB3FRocket2AfterText:
-	text "すきにすすめばいい！"
-	line "だがエレベーターには"
-	cont "カギがひつようだぞ！"
+	text "すきにすすめばい"
+	line "い！だがエレベー"
+	cont "ターにはカギがひつ"
+	cont "ようだぞ！"
 	done
 RocketHideoutB3FGen1_MapEvents:
 	db 0, 0 ; filler

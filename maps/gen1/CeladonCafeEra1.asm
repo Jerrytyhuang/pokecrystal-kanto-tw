@@ -50,16 +50,16 @@ CeladonDinerWomanScriptText:
 	done
 
 CeladonDinerManScriptText:
-	text "シーッ！"
-	line "ゲームコーナーの下に"
-	cont "地下室があるんだ。"
+	text "シーッ！ゲームコー"
+	line "ナーの下に地下室が"
+	cont "あるんだ。"
 	done
 
 CeladonDinerFisherScriptText:
 	text "モグモグ…"
-	para "あのテーブルの人"
-	line "スロットで"
-	cont "全部すったらしいよ。"
+	para "あのテーブルの人ス"
+	line "ロットで全部すった"
+	cont "らしいよ。"
 	done
 
 CeladonDinerBustedText:
@@ -69,8 +69,8 @@ CeladonDinerBustedText:
 	para "スロットはもう"
 	line "こりごりだ！"
 	cont "まじめに生きるぞ！"
-	para "これをやろう！"
-	line "もういらないからな！"
+	para "これをやろう！もう"
+	line "いらないからな！"
 	done
 
 CeladonDinerWinItBackText:

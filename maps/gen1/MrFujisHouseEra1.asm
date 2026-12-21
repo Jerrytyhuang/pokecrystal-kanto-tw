@@ -73,20 +73,20 @@ MrFujisHouseG1Pokedex:
 MrFujisHouseG1FujiQuestText:
 	text "フジ老人:"
 	line "<PLAYER>。"
-	para "ポケモンへの愛が"
-	line "なければ"
-	cont "ずかんを完成させるのも"
-	cont "難しいじゃろう。"
+	para "ポケモンへの愛がな"
+	line "ければずかんを完成"
+	cont "させるのも難しい"
+	cont "じゃろう。"
 	para "これがきっと"
 	line "役に立つはずじゃ。"
 	done
 
 MrFujisHouseG1FluteText:
-	text "ポケモンのふえを"
-	line "聞けばねむった"
-	cont "ポケモンが目を覚ます"
-	para "ねむっているポケモン"
-	line "すべてに効くぞ。"
+	text "ポケモンのふえを聞"
+	line "けばねむったポケモ"
+	cont "ンが目を覚ます"
+	para "ねむっているポケモ"
+	line "ンすべてに効くぞ。"
 	done
 
 MrFujisHouseG1NoRoomText:
@@ -105,27 +105,29 @@ MrFujisHouseG1PsyduckText:
 	done
 
 MrFujisHouseG1NidorinoText:
-	text "ニドリーノ:ガオー！"
+	text "ニドリーノ:ガオ"
+	line "ー！"
 	done
 
 MrFujisHouseG1SuperNerdScriptText:
-	text "おかしいわね"
-	line "フジさん留守みたい。"
-	cont "どこへ行ったのかしら"
+	text "おかしいわねフジさ"
+	line "ん留守みたい。どこ"
+	cont "へ行ったのかしら"
 	done
 
 MrFujisHouseG1LittleGirlScriptText:
 	text "ここは本当に"
 	line "フジ老人の家よ。"
-	para "とても優しい方なの！"
-	para "捨てられたり親のない"
-	line "ポケモンのお世話よ。"
-	cont "！"
+	para "とても優しい方な"
+	line "の！"
+	para "捨てられたり親のな"
+	line "いポケモンのお世話"
+	cont "よ。！"
 	done
 
 MrFujisHouseG1PokedexText:
-	text "月刊ポケモン"
-	line "大プレゼントちゅうせん！"
+	text "月刊ポケモン大プレ"
+	line "ゼントちゅうせん！"
 	para "おうぼ用紙は……"
 	para "ない！"
 	line "切り取られている！"

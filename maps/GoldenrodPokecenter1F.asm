@@ -155,19 +155,19 @@ GoldenrodPokecomCenterWelcomeToTradeCornerText: ; unreferenced
 	line "トレードコーナーで"
 	cont "す"
 	para "遠くの人とポケモン"
-	line "を効果んできますよ"
+	line "を交換できますよ"
 	cont "。"
 	done
 
 GoldenrodPokecomCenterWeMustHoldYourMonText: ; unreferenced
-	text "効果んのため一度"
+	text "交換のため一度"
 	line "お預かりしますが"
 	cont "よろしいですか？"
 	done
 
 GoldenrodPokecomCenterWhatMonDoYouWantText: ; unreferenced
 	text "どのポケモンを"
-	line "効果んしますか？"
+	line "交換しますか？"
 	done
 
 GoldenrodPokecomCenterWeWillTradeYourMonForMonText: ; unreferenced
@@ -178,7 +178,7 @@ GoldenrodPokecomCenterWeWillTradeYourMonForMonText: ; unreferenced
 	cont "を相手の@"
 	text_ram wStringBuffer4
 	text "。"
-	para "効果んの間お預かり"
+	para "交換の間お預かり"
 	line "します。部屋の準備"
 	cont "が"
 	cont "できるまでしょうし"
@@ -192,8 +192,8 @@ GoldenrodPokecomCenterWeWillTradeYourMonForNewText: ; unreferenced
 	text_start
 	para "をまだ見ぬポケモン"
 	line "と"
-	cont "効果んします。"
-	para "効果んの間お預かり"
+	cont "交換します。"
+	para "交換の間お預かり"
 	line "します。部屋の準備"
 	cont "が"
 	cont "できるまでしょうし"
@@ -201,7 +201,7 @@ GoldenrodPokecomCenterWeWillTradeYourMonForNewText: ; unreferenced
 	done
 
 GoldenrodPokecomCenterYourMonHasBeenReceivedText: ; unreferenced
-	text "効果んするポケモン"
+	text "交換するポケモン"
 	line "を"
 	cont "お預かりしました。"
 	para "相手が見つかるまで"
@@ -256,7 +256,7 @@ GoldenrodPokecomCenterAlreadyHoldingMonText: ; unreferenced
 	done
 
 GoldenrodPokecomCenterCheckingTheRoomsText: ; unreferenced
-	text "効果ん部屋を確認中"
+	text "交換部屋を確認中"
 	line "です"
 	cont "しょうしょうお待ち"
 	cont "ください。"
@@ -296,7 +296,7 @@ GoldenrodPokecomCenterReturnedYourMonText: ; unreferenced
 	done
 
 GoldenrodPokecomCenterYourMonIsLonelyText: ; unreferenced
-	text "残念ながら効果ん相"
+	text "残念ながら交換相"
 	line "手が"
 	cont "現れませんでした。"
 	para "長く預かっていて"
@@ -333,11 +333,11 @@ GoldenrodPokecomCenterSaveBeforeTradeCornerText: ; unreferenced
 
 GoldenrodPokecomCenterWhichMonToTradeText: ; unreferenced
 	text "どのポケモンを"
-	line "効果んしますか？"
+	line "交換しますか？"
 	done
 
 GoldenrodPokecomCenterTradeCanceledText: ; unreferenced
-	text "残念ですが効果んを"
+	text "残念ですが交換を"
 	line "中止します。"
 	done
 
@@ -346,13 +346,13 @@ GoldenrodPokecomCenterEggTicketText: ; unreferenced
 	para "タマゴけんをお持ち"
 	line "！"
 	para "特別なポケモンと"
-	line "効果んできる特別な"
+	line "交換できる特別な"
 	cont "チケットですよ！"
 	done
 
 GoldenrodPokecomCenterOddEggBriefingText: ; unreferenced
 	text "少し説明しますね。"
-	para "効果んは知らない相"
+	para "交換は知らない相"
 	line "手と"
 	cont "行うので、"
 	cont "時間がかかります。"
@@ -468,12 +468,12 @@ GoldenrodPokecomCenterPerson2Text: ; unreferenced
 	line "面白い思いつき！"
 	para "ポッポにメールを持"
 	line "た"
-	cont "せて効果んに出すの"
+	cont "せて交換に出すの"
 	cont "！"
 	cont "！"
 	para "みんながやれば"
 	line "いろんな人とメール"
-	cont "効果んできるわ！"
+	cont "交換できるわ！"
 	para "名付けてポッポメー"
 	line "ル"
 	cont "！"
@@ -483,7 +483,7 @@ GoldenrodPokecomCenterPerson2Text: ; unreferenced
 	done
 
 GoldenrodPokecomCenterPerson3Text: ; unreferenced
-	text "知らない人と効果ん"
+	text "知らない人と交換"
 	line "が"
 	cont "できるって"
 	cont "聞いたんだけどな。"
@@ -496,7 +496,7 @@ GoldenrodPokecomCenterPerson4Text: ; unreferenced
 	line "ハネッコをもらった"
 	cont "よ"
 	cont "きみも欲しい子を"
-	cont "効果んしてみなよ。"
+	cont "交換してみなよ。"
 	done
 
 GoldenrodPokecomCenterPerson5Text: ; unreferenced

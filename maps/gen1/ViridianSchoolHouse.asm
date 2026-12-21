@@ -20,21 +20,24 @@ ViridianSchoolHouseTwinScript:
 	jumptextfaceplayer ViridianSchoolHouseTwinText
 
 ViridianSchoolHouseTeacherText:
-	text "ふう！ ノートを"
-	line "あんきして るところよ"
+	text "ふう！"
+	line "ノートをあんきして"
+	cont "るところよ"
 	done
 
 ViridianSchoolHouseCooltrainerFText:
 	text "よし！"
-	para "こくばんに かいてある"
-	line "こと よくよんでね！"
+	para "こくばんに"
+	line "かいてあること"
+	cont "よくよんでね！"
 	done
 
 ViridianSchoolHouseTwinText:
-	text "お姉ちゃんが ポケモン"
-	line "やさしく すれば"
-	cont "なついて くれるって"
-	cont "いってたよ。"
+	text "お姉ちゃんが"
+	line "ポケモンやさしく"
+	cont "すればなついて"
+	cont "くれるっていってた"
+	cont "よ。"
 	done
 
 ViridianSchoolHouse_MapEvents:

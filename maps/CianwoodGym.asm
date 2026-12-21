@@ -200,7 +200,7 @@ GetStormBadgeText:
 
 ChuckExplainBadgeText:
 	text "ショックバッジで"
-	line "効果んしたポケモン"
+	line "交換したポケモン"
 	cont "も"
 	cont "レベル70まで"
 	cont "言うことを聞くぞ。"

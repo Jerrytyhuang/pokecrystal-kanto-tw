@@ -59,7 +59,7 @@ CeladonDeptStore3FGameboyKid1Text:
 	text "しまった！"
 	line "アップグレ"
 	cont "をはずさないまま"
-	cont "効果んにだして"
+	cont "交換にだして"
 	cont "しまったよ！"
 	done
 

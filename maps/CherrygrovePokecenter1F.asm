@@ -61,7 +61,7 @@ CherrygrovePokecenter1FTeacherText_CommCenterOpen:
 	text "2かいの通信"
 	line "センターができたの"
 	cont "。"
-	para "さっそく効果ん"
+	para "さっそく交換"
 	line "してきたわ！"
 	done
 

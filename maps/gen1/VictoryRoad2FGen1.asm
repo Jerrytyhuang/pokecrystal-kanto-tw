@@ -144,9 +144,9 @@ VR2FG1MoltresText:
 	done
 
 TrainerVR2FG1ASeenText:
-	text "チャンピオンロードは"
-	line "トレーナーの"
-	cont "最後の しれんだ！"
+	text "チャンピオンロード"
+	line "はトレーナーの最後"
+	cont "の しれんだ！"
 	done
 
 TrainerVR2FG1ABeatenText:
@@ -170,8 +170,8 @@ TrainerVR2FG1BBeatenText:
 	done
 
 TrainerVR2FG1BAfterText:
-	text "<RIVAL>も"
-	line "ここを とおったぞ！"
+	text "<RIVAL>もここを"
+	line "とおったぞ！"
 	done
 
 TrainerVR2FG1CSeenText:
@@ -186,15 +186,15 @@ TrainerVR2FG1CBeatenText:
 	done
 
 TrainerVR2FG1CAfterText:
-	text "チャンピオンロードを"
-	line "歩く しかくが"
-	cont "あるな！"
+	text "チャンピオンロード"
+	line "を歩く"
+	cont "しかくがあるな！"
 	done
 
 TrainerVR2FG1DSeenText:
-	text "ここを ぬけられれば"
-	line "四天王に"
-	cont "あえるぞ！"
+	text "ここを"
+	line "ぬけられれば四天王"
+	cont "にあえるぞ！"
 	done
 
 TrainerVR2FG1DBeatenText:
@@ -203,14 +203,15 @@ TrainerVR2FG1DBeatenText:
 	done
 
 TrainerVR2FG1DAfterText:
-	text "ポケモンの ちしきなら"
-	line "きみにも"
+	text "ポケモンの"
+	line "ちしきならきみにも"
 	cont "まけないぞ！"
 	done
 
 TrainerVR2FG1ESeenText:
-	text "チャンピオンロードは"
-	line "きびしかったかい？"
+	text "チャンピオンロード"
+	line "はきびしかったか"
+	cont "い？"
 	done
 
 TrainerVR2FG1EBeatenText:
@@ -219,9 +220,10 @@ TrainerVR2FG1EBeatenText:
 	done
 
 TrainerVR2FG1EAfterText:
-	text "おおくの トレーナーが"
-	line "ここで あきらめて"
-	cont "いったよ。"
+	text "おおくの"
+	line "トレーナーがここで"
+	cont "あきらめていった"
+	cont "よ。"
 	done
 VictoryRoad2FGen1_MapEvents:
 	db 0, 0 ; filler

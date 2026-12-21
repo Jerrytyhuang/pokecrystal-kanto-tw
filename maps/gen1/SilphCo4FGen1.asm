@@ -108,7 +108,8 @@ TrainerSilphCo4FG1AAfterText:
 
 TrainerSilphCo4FG1BSeenText:
 	text "ぼくのポケモンは"
-	line "ちゅうじつなへいたいだ"
+	line "ちゅうじつなへいた"
+	cont "いだ"
 	done
 
 TrainerSilphCo4FG1BBeatenText:
@@ -118,10 +119,11 @@ TrainerSilphCo4FG1BBeatenText:
 	done
 
 TrainerSilphCo4FG1BAfterText:
-	text "ドアはでんしロックだ！"
-	line "カードキーがないと"
-	cont "あけられないぞ！"
-	cont "しんにゅうしゃだ！"
+	text "ドアはでんしロック"
+	line "だ！カードキーがな"
+	cont "いとあけられない"
+	cont "ぞ！しんにゅうしゃ"
+	cont "だ！"
 	done
 
 TrainerSilphCo4FG1CSeenText:
@@ -146,8 +148,9 @@ SilphCo4FG1SilphWorkerMScriptText:
 	done
 
 SilphCo4FG1SilphWorkerMScriptAfterText:
-	text "あれ？ロケットだんは"
-	line "いなくなったのか？"
+	text "あれ？ロケットだん"
+	line "はいなくなったの"
+	cont "か？"
 	done
 
 SilphCo4FG1CardKeyText:

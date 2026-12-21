@@ -15,19 +15,21 @@ SafariEastRestG1SilphWorkerMScript:
 	jumptextfaceplayer SafariEastRestG1SilphWorkerMScriptText
 
 SafariEastRestG1ScientistScriptText:
-	text "なんびき つかまえた？"
-	line "もう ヘトヘト だよ！"
+	text "なんびき"
+	line "つかまえた？もう"
+	cont "ヘトヘト だよ！"
 	done
 
 SafariEastRestG1RockerScriptText:
-	text "ラッキーをつかまえた！"
+	text "ラッキーをつかまえ"
+	line "た！"
 	para "がんばった かいが"
 	line "あったよ！"
 	done
 
 SafariEastRestG1SilphWorkerMScriptText:
-	text "ふう！"
-	line "あそびつかれた よ！"
+	text "ふう！あそびつかれ"
+	line "た よ！"
 	done
 SafariZoneEastRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

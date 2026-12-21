@@ -52,28 +52,32 @@ FuchsiaCityG1PokeCenterSign:
 	jumpstd PokecenterSignScript
 
 FuchsiaCityG1Youngster1ScriptText:
-	text "サファリゲームやった？"
-	line "そこでしかでない"
-	cont "ポケモンも いるよ。"
+	text "サファリゲームやっ"
+	line "た？そこでしかでな"
+	cont "いポケモンも"
+	cont "いるよ。"
 	done
 
 FuchsiaCityG1GamblerScriptText:
-	text "サファリゾーンの前に"
-	line "動物園があるんだ。"
-	para "そのうらでポケモンを"
-	line "つかまえる ゲームさ。"
+	text "サファリゾーンの前"
+	line "に動物園があるん"
+	cont "だ。"
+	para "そのうらでポケモン"
+	line "をつかまえる"
+	cont "ゲームさ。"
 	done
 
 FuchsiaCityG1ErikScriptText:
-	text "マコト:サラはどこだ？"
-	line "ここで まつって"
-	cont "約束 したのにな。"
+	text "マコト:サラはどこ"
+	line "だ？ここで"
+	cont "まつって約束"
+	cont "したのにな。"
 	done
 
 FuchsiaCityG1Youngster2ScriptText:
-	text "あの なかの"
-	line "モンスターボールは"
-	cont "実はポケモンなんだよ。"
+	text "あの なかのモンス"
+	line "ターボールは実はポ"
+	cont "ケモンなんだよ。"
 	done
 
 FuchsiaCityG1PokemonScriptText:
@@ -81,14 +85,14 @@ FuchsiaCityG1PokemonScriptText:
 	done
 
 FuchsiaCityG1SignText:
-	text "セキチクシティ"
-	line "みよ！"
-	cont "これが ピンクいろ！"
+	text "セキチクシティみ"
+	line "よ！これが"
+	cont "ピンクいろ！"
 	done
 
 FuchsiaCityG1SafariGameSignText:
-	text "サファリゲーム"
-	line "ポケモンとりほうだい！"
+	text "サファリゲームポケ"
+	line "モンとりほうだい！"
 	done
 
 FuchsiaCityG1WardensHomeSignText:
@@ -97,14 +101,17 @@ FuchsiaCityG1WardensHomeSignText:
 	done
 
 FuchsiaCityG1SafariZoneSignText:
-	text "ポケモンの らくえん"
-	line "サファリゾーン"
+	text "ポケモンの"
+	line "らくえんサファリ"
+	cont "ゾーン"
 	done
 
 FuchsiaCityG1GymSignText:
-	text "セキチクシティ ジム"
-	line "リーダー:キョウ"
-	para "どくのにんじゃマスター！"
+	text "セキチクシティ"
+	line "ジムリーダー:キョ"
+	cont "ウ"
+	para "どくのにんじゃマス"
+	line "ター！"
 	done
 
 FuchsiaCityG1ChanseySignText:
@@ -115,8 +122,8 @@ FuchsiaCityG1ChanseySignText:
 
 FuchsiaCityG1VoltorbSignText:
 	text "名前:ビリリダマ"
-	para "まるでモンスターボール"
-	line "そっくりだ。"
+	para "まるでモンスター"
+	line "ボールそっくりだ。"
 	done
 
 FuchsiaCityG1KangaskhanSignText:
@@ -135,14 +142,15 @@ FuchsiaCityG1SlowpokeSignText:
 
 FuchsiaCityG1LaprasSignText:
 	text "名前:ラプラス"
-	para "うみの おうじゃとも"
-	line "よばれている。"
+	para "うみの"
+	line "おうじゃともよばれ"
+	cont "ている。"
 	done
 
 FuchsiaCityG1FossilSignText:
 	text "名前:オムナイト"
-	para "かせきからふっ勝つした"
-	line "ポケモン。"
+	para "かせきからふっ勝つ"
+	line "したポケモン。"
 	done
 FuchsiaCityGen1_MapEvents:
 	db 0, 0 ; filler

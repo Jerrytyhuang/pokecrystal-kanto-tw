@@ -58,8 +58,9 @@ SSAnneB1FG1MaxPotion:
 	itemball MAX_POTION
 
 TrainerSSAnneB1FG1SailorASeenText:
-	text "ふなのりと けんかの"
-	line "はなしを しってるか！"
+	text "ふなのりと"
+	line "けんかのはなしを"
+	cont "しってるか！"
 	done
 
 TrainerSSAnneB1FG1SailorABeatenText:
@@ -73,8 +74,9 @@ TrainerSSAnneB1FG1SailorAAfterText:
 	done
 
 TrainerSSAnneB1FG1SailorBSeenText:
-	text "ふなのりの プライドに"
-	line "かけて まけんぞ！"
+	text "ふなのりの"
+	line "プライドにかけて"
+	cont "まけんぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorBBeatenText:
@@ -83,14 +85,14 @@ TrainerSSAnneB1FG1SailorBBeatenText:
 	done
 
 TrainerSSAnneB1FG1SailorBAfterText:
-	text "クチバの つりおやじに"
-	line "あったか？"
-	cont "？"
+	text "クチバの"
+	line "つりおやじにあった"
+	cont "か？？"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
-	text "ふなのりだって"
-	line "ポケモンを もってるぞ"
+	text "ふなのりだってポケ"
+	line "モンを もってるぞ"
 	done
 
 TrainerSSAnneB1FG1SailorCBeatenText:
@@ -99,8 +101,9 @@ TrainerSSAnneB1FG1SailorCBeatenText:
 	done
 
 TrainerSSAnneB1FG1SailorCAfterText:
-	text "オレたちの ポケモンは"
-	line "みんな うみで つったぞ"
+	text "オレたちの"
+	line "ポケモンはみんな"
+	cont "うみで つったぞ"
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
@@ -115,9 +118,11 @@ TrainerSSAnneB1FG1SailorDBeatenText:
 	done
 
 TrainerSSAnneB1FG1SailorDAfterText:
-	text "うみの ポケモンは"
-	line "ふかいところに いる。"
-	cont "つりざおが いるぞ！"
+	text "うみの"
+	line "ポケモンはふかいと"
+	cont "ころに"
+	cont "いる。つりざおが"
+	cont "いるぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorESeenText:
@@ -131,15 +136,18 @@ TrainerSSAnneB1FG1SailorEBeatenText:
 	done
 
 TrainerSSAnneB1FG1SailorEAfterText:
-	text "クラゲが ときどき"
-	line "ふねに ながれてくる。"
+	text "クラゲが"
+	line "ときどきふねに"
+	cont "ながれてくる。"
 	done
 
 TrainerSSAnneB1FG1FisherSeenText:
 	text "やあ たびのひと！"
-	line "はなしを しようよ！"
-	para "オレの ポケモンは"
-	line "みんな うみの こだ！"
+	line "はなしを"
+	cont "しようよ！"
+	para "オレの"
+	line "ポケモンはみんな"
+	cont "うみの こだ！"
 	done
 
 TrainerSSAnneB1FG1FisherBeatenText:
@@ -148,20 +156,23 @@ TrainerSSAnneB1FG1FisherBeatenText:
 	done
 
 TrainerSSAnneB1FG1FisherAfterText:
-	text "助手に してやろうと"
-	line "おもっていたのに！"
+	text "助手に"
+	line "してやろうとおもっ"
+	cont "ていたのに！"
 	done
 
 SSAnneB1FG1SuperNerdScriptText:
-	text "あいぼうの ゴーリキー"
-	line "力が 強いんだ！"
-	para "かいりきで おおきな"
-	line "いわも おせるぞ！"
+	text "あいぼうの"
+	line "ゴーリキー力が"
+	cont "強いんだ！"
+	para "かいりきで"
+	line "おおきないわも"
+	cont "おせるぞ！"
 	done
 
 SSAnneB1FG1MachokeText:
-	text "ゴーリキー「グオッ！"
-	line "ググオッ！"
+	text "ゴーリキー「グオ"
+	line "ッ！ググオッ！"
 	done
 SSAnneB1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

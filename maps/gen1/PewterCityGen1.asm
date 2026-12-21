@@ -92,21 +92,23 @@ PewterCityG1Sign:
 	jumptext PewterCityG1SignText
 
 PewterCityG1CooltrainerFText:
-	text "ピッピは月から来たと"
-	line "いううわさがあるの！"
+	text "ピッピは月から来た"
+	line "といううわさがある"
+	cont "の！"
 	para "月の石がお月見山に"
 	line "落ちてから"
 	cont "現れたそうよ。"
 	done
 
 PewterCityG1CooltrainerMText:
-	text "ここには本気の"
-	line "トレーナーは少ないぜ"
+	text "ここには本気のト"
+	line "レーナーは少ないぜ"
 	para "みんな虫とり少年"
 	line "みたいな連中だが、"
 	para "ニビジムのタケシは"
-	line "かなり本気の男だぜ！"
-	cont "「ほんとだぞ！」"
+	line "かなり本気の男だ"
+	cont "ぜ！「ほんとだぞ"
+	cont "！」"
 	done
 
 PewterCityG1DidYouCheckMuseumText:
@@ -120,8 +122,8 @@ PewterCityG1FossilsAmazingText:
 	done
 
 PewterCityG1YouHaveToGoText:
-	text "本当かい？"
-	line "ぜひ行って見るといい"
+	text "本当かい？ぜひ行っ"
+	line "て見るといい"
 	para "すぐそこにあるぜ！"
 	line "入館料はかかるけど"
 	cont "見る価値はあるさ！"
@@ -134,44 +136,47 @@ PewterCityG1WhatAmIDoingText:
 	done
 
 PewterCityG1ThatsRightText:
-	text "そうさ！"
-	line "大変な作業なんだぜ！"
+	text "そうさ！大変な作業"
+	line "なんだぜ！"
 	done
 
 PewterCityG1SprayingRepelText:
 	text "むしよけスプレーで"
-	line "庭にポケモンが"
-	cont "来ないようにしてるの"
+	line "庭にポケモンが来な"
+	cont "いようにしてるの"
 	done
 
 PewterCityG1YoungsterFollowMeText:
-	text "きみトレーナーかい？"
-	para "タケシが新しい"
-	line "ちょうせん者を待ってるぞ！"
-	para "まずジムに"
-	line "ちょうせんしてみなよ！"
+	text "きみトレーナーか"
+	line "い？"
+	para "タケシが新しいちょ"
+	line "うせん者を待ってる"
+	cont "ぞ！"
+	para "まずジムにちょうせ"
+	line "んしてみなよ！"
 	done
 
 PewterCityG1YoungsterTakeOnText:
 	text "うでに自信があれば"
-	line "次のジムへ"
-	cont "ちょうせんするといいさ！"
+	line "次のジムへちょうせ"
+	cont "んするといいさ！"
 	done
 
 PewterCityG1TrainerTipsText:
 	text "トレーナーへの助言"
 	para "ほんの少しだけでも"
-	line "勝負に出れば"
-	cont "そのポケモンも"
-	cont "経験値をもらえるぞ！"
+	line "勝負に出ればそのポ"
+	cont "ケモンも経験値をも"
+	cont "らえるぞ！"
 	done
 
 PewterCityG1PoliceNoticeText:
 	text "注意！"
-	para "お月見山で化石を"
-	line "ぬすむどろぼうが出た！"
-	para "情報があれば"
-	line "ニビ警察へれんらくを！"
+	para "お月見山で化石をぬ"
+	line "すむどろぼうが出"
+	cont "た！"
+	para "情報があればニビ警"
+	line "察へれんらくを！"
 	done
 
 PewterCityG1MuseumSignText:
@@ -182,8 +187,8 @@ PewterCityG1GymSignText:
 	text "ニビシティ"
 	line "ポケモンジム"
 	cont "リーダー タケシ"
-	para "かたい意思の"
-	line "ポケモントレーナー！"
+	para "かたい意思のポケモ"
+	line "ントレーナー！"
 	done
 
 PewterCityG1SignText:

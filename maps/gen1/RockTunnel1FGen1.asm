@@ -57,8 +57,9 @@ TrainerRockTunnel1FG1HikerABeatenText:
 	done
 
 TrainerRockTunnel1FG1HikerAAfterText:
-	text "イワークに気をつけろ"
-	line "ぎゅっとしめつくぞ！"
+	text "イワークに気をつけ"
+	line "ろぎゅっとしめつく"
+	cont "ぞ！"
 	done
 
 TrainerRockTunnel1FG1HikerBSeenText:
@@ -68,14 +69,15 @@ TrainerRockTunnel1FG1HikerBSeenText:
 
 TrainerRockTunnel1FG1HikerBBeatenText:
 	text "かんべんしてくれ！"
-	line "何やってんだおれは？"
-	cont "出口はどこだ？"
+	line "何やってんだおれ"
+	cont "は？出口はどこだ？"
 	done
 
 TrainerRockTunnel1FG1HikerBAfterText:
 	text "12番道路のねむった"
 	line "ポケモンのせいで"
-	cont "こっちに回るハメに！"
+	cont "こっちに回るハメ"
+	cont "に！"
 	done
 
 TrainerRockTunnel1FG1HikerCSeenText:
@@ -104,12 +106,14 @@ TrainerRockTunnel1FG1PokemaniacBeatenText:
 
 TrainerRockTunnel1FG1PokemaniacAfterText:
 	text "まあいい、ズバット"
-	line "でもつかまえて帰ろ！"
+	line "でもつかまえて帰"
+	cont "ろ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerASeenText:
-	text "きゃっ！暗いからって"
-	line "変なことしないでよ！"
+	text "きゃっ！暗いからっ"
+	line "て変なことしないで"
+	cont "よ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerABeatenText:
@@ -119,12 +123,13 @@ TrainerRockTunnel1FG1PicnickerABeatenText:
 
 TrainerRockTunnel1FG1PicnickerAAfterText:
 	text "このトンネルの中で"
-	line "ワンリキーを見たの！"
+	line "ワンリキーを見た"
+	cont "の！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBSeenText:
-	text "ポケモンのために"
-	line "こんな遠くまで来たの"
+	text "ポケモンのためにこ"
+	line "んな遠くまで来たの"
 	done
 
 TrainerRockTunnel1FG1PicnickerBBeatenText:
@@ -138,8 +143,8 @@ TrainerRockTunnel1FG1PicnickerBAfterText:
 	done
 
 TrainerRockTunnel1FG1PicnickerCSeenText:
-	text "ポケモン持ってるのね"
-	line "勝負しましょう！"
+	text "ポケモン持ってるの"
+	line "ね勝負しましょう！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCBeatenText:
@@ -148,8 +153,8 @@ TrainerRockTunnel1FG1PicnickerCBeatenText:
 	done
 
 TrainerRockTunnel1FG1PicnickerCAfterText:
-	text "ふう！全身"
-	line "あせだくになっちゃった"
+	text "ふう！全身あせだく"
+	line "になっちゃった"
 	done
 
 RockTunnel1FG1SignText:

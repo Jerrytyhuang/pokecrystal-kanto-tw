@@ -21,16 +21,16 @@ VFSouthGateTwinScript:
 	jumptextfaceplayer VFSouthGateTwinText
 
 VFSouthGateGirlText:
-	text "トキワの森へ行くのか"
-	line "気をつけろよ、"
+	text "トキワの森へ行くの"
+	line "か気をつけろよ、"
 	para "あそこは自然の"
 	line "迷路なんだからな！"
 	done
 
 VFSouthGateTwinText:
-	text "新しいポケモンを"
-	line "つかまえるなら、"
-	cont "あちこち歩くことだ。"
+	text "新しいポケモンをつ"
+	line "かまえるなら、あち"
+	cont "こち歩くことだ。"
 	para "トキワの森の外にも"
 	line "別のポケモンが"
 	cont "いるんだぞ！"
@@ -73,14 +73,15 @@ VFNorthGateGrampsScript:
 
 VFNorthGateSuperNerdText:
 	text "森やどうくつにしか"
-	line "いないポケモンも多い"
-	para "いろいろ探せば"
-	line "いろんな種類に会える"
+	line "いないポケモンも多"
+	cont "い"
+	para "いろいろ探せばいろ"
+	line "んな種類に会える"
 	done
 
 VFNorthGateGrampsText:
-	text "みちばたの小さな木に"
-	line "気づいたかい？"
+	text "みちばたの小さな木"
+	line "に気づいたかい？"
 	para "特別な技を使えば"
 	line "きりたおすことが"
 	cont "できるんだぜ。"

@@ -110,9 +110,10 @@ TrainerRoute12G1BBeatenText:
 	done
 
 TrainerRoute12G1BAfterText:
-	text "いい つりざおがあれば"
-	line "もっと いいポケモンが"
-	cont "つれるのになあ！"
+	text "いい つりざおがあ"
+	line "ればもっと"
+	cont "いいポケモンがつれ"
+	cont "るのになあ！"
 	done
 
 TrainerRoute12G1CSeenText:
@@ -141,8 +142,9 @@ TrainerRoute12G1DBeatenText:
 
 TrainerRoute12G1DAfterText:
 	text "水は電気をとおす！"
-	line "うみの ポケモンには"
-	cont "電気わざを つかえ！"
+	line "うみの"
+	cont "ポケモンには電気わ"
+	cont "ざを つかえ！"
 	done
 
 TrainerRoute12G1ESeenText:
@@ -156,8 +158,9 @@ TrainerRoute12G1EBeatenText:
 	done
 
 TrainerRoute12G1EAfterText:
-	text "ポケモンは まけたけど"
-	line "つりなら まけないぞ！"
+	text "ポケモンは"
+	line "まけたけどつりなら"
+	cont "まけないぞ！"
 	done
 
 TrainerRoute12G1FSeenText:
@@ -171,9 +174,9 @@ TrainerRoute12G1FBeatenText:
 	done
 
 TrainerRoute12G1FAfterText:
-	text "いいさ、"
-	line "かちまけは もう"
-	cont "きにして ないんだ。"
+	text "いいさ、かちまけは"
+	line "もうきにして"
+	cont "ないんだ。"
 	done
 
 TrainerRoute12G1GSeenText:
@@ -198,34 +201,40 @@ Route12G1SignText:
 	done
 
 Route12G1SportFishingSignText:
-	text "スポーツフィッシング"
+	text "スポーツフィッシン"
+	line "グ"
 	done
 
 Route12G1SnorlaxText:
-	text "ねている ポケモンが"
-	line "みちを ふさいでいる！"
+	text "ねている"
+	line "ポケモンがみちを"
+	cont "ふさいでいる！"
 	done
 
 Route12G1FluteAskText:
-	text "ポケモンのふえをふく？"
+	text "ポケモンのふえをふ"
+	line "く？"
 	done
 
 Route12G1FlutePlayText:
-	text "<PLAYER>は"
-	line "ポケモンの笛をふいた！"
+	text "<PLAYER>はポケモン"
+	line "の笛をふいた！"
 	done
 
 Route12G1WokeUpText:
-	text "カビゴンが目を覚ました"
-	para "ねおきが わるくて"
-	line "おそいかかって きた！"
+	text "カビゴンが目を覚ま"
+	line "した"
+	para "ねおきが"
+	line "わるくておそいか"
+	cont "かって きた！"
 	done
 
 Route12G1CalmedText:
-	text "カビゴンは 大人しく"
-	line "なった！"
-	para "おおあくびを して"
-	line "山へかえっていった！"
+	text "カビゴンは"
+	line "大人しくなった！"
+	para "おおあくびを"
+	line "して山へかえって"
+	cont "いった！"
 	done
 Route12Gen1_MapEvents:
 	db 0, 0 ; filler

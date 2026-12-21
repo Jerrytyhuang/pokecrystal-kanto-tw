@@ -59,12 +59,12 @@ ChadGreetNiteText:
 	done
 
 ChadGenericText:
-	text "きみのポケモンたちは"
-	line "元気かい？"
+	text "きみのポケモンたち"
+	line "は元気かい？"
 
-	para "オーキド博士の"
-	line "しりあいだもん、"
-	cont "元気にきまってるね！"
+	para "オーキド博士のしり"
+	line "あいだもん、元気に"
+	cont "きまってるね！"
 
 	para "ボクのポケモンも"
 	line "とっても元気だよ。"

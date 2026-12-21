@@ -89,13 +89,14 @@ PokemonTower2FG1ChannelerScript:
 
 PokemonTower2FG1RivalText:
 	text "<RIVAL>「おい、"
-	line "<PLAYER>！"
-	cont "ここで何してるんだ？"
-	para "お前のポケモン"
-	line "まだ死んでないだろ！"
-	para "ま、気絶させるくらい"
-	line "はしてやれるけどな！"
-	cont "いくぞ、相棒！」"
+	line "<PLAYER>！ここで何"
+	cont "してるんだ？"
+	para "お前のポケモンまだ"
+	line "死んでないだろ！"
+	para "ま、気絶させるくら"
+	line "いはしてやれるけど"
+	cont "な！いくぞ、相棒"
+	cont "！」"
 	done
 
 PokemonTower2FG1RivalWinText:
@@ -110,28 +111,30 @@ PokemonTower2FG1RivalLossText:
 	line "弱っちいポケモン"
 	cont "見せてみろよ！"
 	para "もっときたえてから"
-	line "出直してこいよな！」"
+	line "出直してこいよな"
+	cont "！」"
 	prompt
 
 PokemonTower2FG1RivalDexText:
 	text "ずかんの調子は"
 	line "どうだ、相棒？"
-	para "おれはさっき"
-	line "カラカラをつかまえたぜ"
-	para "でも大人のガラガラは"
-	line "見つからなくてさ！"
-	para "もう一ひきもいないん"
-	line "じゃないか？じゃあな"
-	cont "おれは行くぜ！"
+	para "おれはさっきカラカ"
+	line "ラをつかまえたぜ"
+	para "でも大人のガラガラ"
+	line "は見つからなくて"
+	cont "さ！"
+	para "もう一ひきもいない"
+	line "んじゃないか？じゃ"
+	cont "あなおれは行くぜ！"
 	para "まだまだやる事が"
 	line "たくさんあるんだ！"
 	para "あばよ！"
 	done
 
 PokemonTower2FG1ChannelerScriptText:
-	text "わしらにもあの"
-	line "化けてるゆうれいの正体が"
-	cont "分からんのだ！"
+	text "わしらにもあの化け"
+	line "てるゆうれいの正体"
+	cont "が分からんのだ！"
 	para "シルフスコープが"
 	line "あれば正体が"
 	cont "見えるかもしれん。"

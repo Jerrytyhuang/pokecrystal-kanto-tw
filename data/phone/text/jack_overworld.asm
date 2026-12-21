@@ -1,26 +1,29 @@
 JackAskNumber1Text:
-	text "きみの ちしきは"
-	line "すごいな！ すきだよ！"
+	text "きみの"
+	line "ちしきはすごいな！"
+	cont "すきだよ！"
 
 	para "勝負の コツを"
-	line "効果ん しないかい？"
+	line "交換 しないかい？"
 
 	para "いい じょうほうを"
-	line "きいたら 電話するよ"
+	line "きいたら"
+	cont "電話するよ"
 
-	para "電話番号を"
-	line "教えて くれるかい？"
+	para "電話番号を教えて"
+	line "くれるかい？"
 	done
 
 JackAskNumber2Text:
 	text "勝負の コツを"
-	line "効果ん しないかい？"
+	line "交換 しないかい？"
 
 	para "いい じょうほうを"
-	line "きいたら 電話するよ"
+	line "きいたら"
+	cont "電話するよ"
 
-	para "電話番号を"
-	line "教えて くれるかい？"
+	para "電話番号を教えて"
+	line "くれるかい？"
 	done
 
 JackNumberAcceptedText:
@@ -29,23 +32,26 @@ JackNumberAcceptedText:
 	done
 
 JackNumberDeclinedText:
-	text "そうか、ざんねんだ。"
-	line "……"
+	text "そうか、ざんねん"
+	line "だ。……"
 
-	para "また ほしく なったら"
-	line "こえを かけてくれよ。"
-	cont "いつでも いいぜ！"
+	para "また ほしく"
+	line "なったらこえを"
+	cont "かけてくれよ。いつ"
+	cont "でも いいぜ！"
 	done
 
 JackPhoneFullText:
-	text "あれ？ 電話ちょうが"
-	line "いっぱいで とうろく"
-	cont "できないよ。"
+	text "あれ？"
+	line "電話ちょうがいっぱ"
+	cont "いで とうろくでき"
+	cont "ないよ。"
 	done
 
 JackRematchText:
-	text "やあ、まってた んだよ"
-	line "！"
+	text "やあ、まってた"
+	line "んだよ！"
 
-	para "さっそく はじめよう！"
+	para "さっそく"
+	line "はじめよう！"
 	done

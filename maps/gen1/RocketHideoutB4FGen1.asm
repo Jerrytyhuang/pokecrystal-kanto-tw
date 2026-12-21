@@ -180,21 +180,22 @@ HideoutB4FGiovanniCannotBeText:
 	prompt
 
 HideoutB4FGiovanniMeetAgainText:
-	text "ポケモンを大切に"
-	line "育てているようだな。"
-	para "おまえのようなガキには"
-	line "わたしのねらいは"
-	cont "一生わからないだろう。"
-	para "こんかいは"
-	line "ひきさがってやろう！"
-	para "またあえることを"
-	line "たのしみにしている…"
+	text "ポケモンを大切に育"
+	line "てているようだな。"
+	para "おまえのようなガキ"
+	line "にはわたしのねらい"
+	cont "は一生わからないだ"
+	cont "ろう。"
+	para "こんかいはひきさ"
+	line "がってやろう！"
+	para "またあえることをた"
+	line "のしみにしている…"
 	done
 
 HideoutB4FRocketSeenText:
-	text "エレベーターうごかん？"
-	line "カギは"
-	cont "だれがもってる？"
+	text "エレベーターうごか"
+	line "ん？カギはだれが"
+	cont "もってる？"
 	done
 
 HideoutB4FRocketBeatenText:
@@ -202,24 +203,24 @@ HideoutB4FRocketBeatenText:
 	prompt
 
 HideoutB4FRocketAfterText:
-	text "しまった！"
-	line "エレベーターのカギを"
-	cont "おとしてしまった！"
+	text "しまった！エレベー"
+	line "ターのカギをおとし"
+	cont "てしまった！"
 	done
 
 HideoutB4FFoundScopeText:
-	text "<PLAYER>は"
-	line "スコープを見つけた！"
+	text "<PLAYER>はスコープ"
+	line "を見つけた！"
 	done
 
 HideoutB4FFoundLiftKeyText:
-	text "<PLAYER>は"
-	line "エレベーターのカギだ！"
+	text "<PLAYER>はエレベー"
+	line "ターのカギだ！"
 	done
 
 HideoutB4FPutAwayKeyText:
-	text "<PLAYER>は"
-	line "大切なものにしまった。"
+	text "<PLAYER>は大切なも"
+	line "のにしまった。"
 	done
 RocketHideoutB4FGen1_MapEvents:
 	db 0, 0 ; filler

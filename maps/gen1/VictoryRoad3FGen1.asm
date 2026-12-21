@@ -118,9 +118,9 @@ VR3FG1BoulderFellText:
 	done
 
 TrainerVR3FG1ASeenText:
-	text "てんさい しょうねんの"
-	line "うわさを"
-	cont "きいたぞ！"
+	text "てんさい"
+	line "しょうねんのうわさ"
+	cont "をきいたぞ！"
 	done
 
 TrainerVR3FG1ABeatenText:
@@ -129,13 +129,14 @@ TrainerVR3FG1ABeatenText:
 	done
 
 TrainerVR3FG1AAfterText:
-	text "ロケット団の サカキを"
-	line "たおしたって？"
+	text "ロケット団の"
+	line "サカキをたおしたっ"
+	cont "て？"
 	done
 
 TrainerVR3FG1BSeenText:
-	text "きみの じつりょくを"
-	line "ぼくが"
+	text "きみの"
+	line "じつりょくをぼくが"
 	cont "ためしてやる！"
 	done
 
@@ -145,15 +146,15 @@ TrainerVR3FG1BBeatenText:
 	done
 
 TrainerVR3FG1BAfterText:
-	text "ぼくの じつりょくを"
-	line "思い知ら"
-	cont "されたよ！"
+	text "ぼくの"
+	line "じつりょくを思い知"
+	cont "らされたよ！"
 	done
 
 TrainerVR3FG1CSeenText:
-	text "えらばれた ものだけが"
-	line "ここを"
-	cont "とおれるのさ！"
+	text "えらばれた"
+	line "ものだけがここをと"
+	cont "おれるのさ！"
 	done
 
 TrainerVR3FG1CBeatenText:
@@ -162,10 +163,10 @@ TrainerVR3FG1CBeatenText:
 	done
 
 TrainerVR3FG1CAfterText:
-	text "ここの トレーナーは"
-	line "みんな"
-	cont "ポケモンリーグへいく！"
-	cont "きをつけろ！"
+	text "ここの"
+	line "トレーナーはみんな"
+	cont "ポケモンリーグへい"
+	cont "く！きをつけろ！"
 	done
 
 TrainerVR3FG1DSeenText:
@@ -180,9 +181,9 @@ TrainerVR3FG1DBeatenText:
 	done
 
 TrainerVR3FG1DAfterText:
-	text "きびしい たたかいを"
-	line "のりこえて"
-	cont "つよくなるのさ！"
+	text "きびしい"
+	line "たたかいをのりこえ"
+	cont "てつよくなるのさ！"
 	done
 VictoryRoad3FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -23,33 +23,41 @@ CeruleanBadgeHouseG1ManScript:
 
 
 CeruleanBadgeHouseG1IntroText:
-	text "強いトレーナーだけが"
-	line "ポケモンバッジを"
+	text "強いトレーナーだけ"
+	line "がポケモンバッジを"
 	cont "もてるのさ。"
-	para "ひとつは もってるな。"
-	para "バッジにはおどろくべき"
-	line "秘密が あるのさ！"
+	para "ひとつは"
+	line "もってるな。"
+	para "バッジにはおどろく"
+	line "べき秘密が"
+	cont "あるのさ！"
 	done
 
 CeruleanBadgeHouseG1BoulderText:
-	text "グレーバッジ:みんなの"
-	line "こうげきが すこし"
-	cont "。"
-	para "フラッシュも いつでも"
-	line "使えるようになるぞ。"
+	text "グレーバッジ:みん"
+	line "なのこうげきが"
+	cont "すこし。"
+	para "フラッシュも"
+	line "いつでも使えるよう"
+	cont "になるぞ。"
 	done
 
 CeruleanBadgeHouseG1CascadeText:
-	text "ブルーバッジ:レベル30まで"
-	line "の ポケモンが いうこと"
-	cont "を 聞くように なるぞ。"
-	para "いあいぎりも そとで"
-	line "使えるようになるぞ。"
+	text "ブルーバッジ:レベ"
+	line "ル30までの"
+	cont "ポケモンが"
+	cont "いうことを"
+	cont "聞くように"
+	cont "なるぞ。"
+	para "いあいぎりも"
+	line "そとで使えるように"
+	cont "なるぞ。"
 	done
 
 CeruleanBadgeHouseG1VisitText:
-	text "ほかの バッジのことも"
-	line "また ききにおいで。"
+	text "ほかの"
+	line "バッジのこともまた"
+	cont "ききにおいで。"
 	done
 CeruleanBadgeHouseEra1_MapEvents:
 	db 0, 0 ; filler

@@ -72,16 +72,16 @@ TrainerRoute14G1ABeatenText:
 	done
 
 TrainerRoute14G1AAfterText:
-	text "ひでんマシン持ってるか"
-	line "その技はポケモンが"
-	cont "ずっと忘れられないぞ"
-	cont "。"
+	text "ひでんマシン持って"
+	line "るかその技はポケモ"
+	cont "ンがずっと忘れられ"
+	cont "ないぞ。"
 	done
 
 TrainerRoute14G1BSeenText:
-	text "おれのとりポケモンは"
-	line "戦いの準備"
-	cont "ばんたんだぜ。"
+	text "おれのとりポケモン"
+	line "は戦いの準備ばんた"
+	cont "んだぜ。"
 	done
 
 TrainerRoute14G1BBeatenText:
@@ -95,10 +95,11 @@ TrainerRoute14G1BAfterText:
 	done
 
 TrainerRoute14G1CSeenText:
-	text "タマムシでわざマシンが"
-	line "売ってるぜ！"
-	cont "でもひでんマシンは"
-	cont "めったに手に入らねえ"
+	text "タマムシでわざマシ"
+	line "ンが売ってるぜ！で"
+	cont "もひでんマシンは"
+	cont "めったに手に入らね"
+	cont "え"
 	done
 
 TrainerRoute14G1CBeatenText:
@@ -107,9 +108,9 @@ TrainerRoute14G1CBeatenText:
 	done
 
 TrainerRoute14G1CAfterText:
-	text "同じタイプの技を"
-	line "覚えさせると"
-	cont "いりょくが上がるんだぜ。"
+	text "同じタイプの技を覚"
+	line "えさせるといりょく"
+	cont "が上がるんだぜ。"
 	done
 
 TrainerRoute14G1DSeenText:
@@ -129,8 +130,8 @@ TrainerRoute14G1DAfterText:
 	done
 
 TrainerRoute14G1ESeenText:
-	text "伝説のポケモンの"
-	line "うわさを聞いたことが"
+	text "伝説のポケモンのう"
+	line "わさを聞いたことが"
 	cont "あるかい？"
 	done
 
@@ -140,9 +141,9 @@ TrainerRoute14G1EBeatenText:
 	done
 
 TrainerRoute14G1EAfterText:
-	text "伝説の3ひきは"
-	line "どれもすごい"
-	cont "とりポケモンなんだ。"
+	text "伝説の3ひきはどれ"
+	line "もすごいとりポケモ"
+	cont "ンなんだ。"
 	done
 
 TrainerRoute14G1FSeenText:
@@ -169,8 +170,8 @@ TrainerRoute14G1GSeenText:
 	done
 
 TrainerRoute14G1GBeatenText:
-	text "あっ！"
-	line "負けた！あっち行け！"
+	text "あっ！負けた！あっ"
+	line "ち行け！"
 	done
 
 TrainerRoute14G1GAfterText:
@@ -179,9 +180,9 @@ TrainerRoute14G1GAfterText:
 	done
 
 TrainerRoute14G1HSeenText:
-	text "いいぜ！"
-	line "ちょうどひまつぶしを"
-	cont "探してたんだ！"
+	text "いいぜ！ちょうどひ"
+	line "まつぶしを探してた"
+	cont "んだ！"
 	done
 
 TrainerRoute14G1HBeatenText:
@@ -196,8 +197,8 @@ TrainerRoute14G1HAfterText:
 
 TrainerRoute14G1ISeenText:
 	text "ここは道が広いから"
-	line "バイクを走らせるのに"
-	cont "最高なんだぜ！"
+	line "バイクを走らせるの"
+	cont "に最高なんだぜ！"
 	done
 
 TrainerRoute14G1IBeatenText:
@@ -223,8 +224,8 @@ TrainerRoute14G1JBeatenText:
 	done
 
 TrainerRoute14G1JAfterText:
-	text "1対1なら"
-	line "どっちが勝つか分かる"
+	text "1対1ならどっちが勝"
+	line "つか分かる"
 	done
 
 Route14G1SignText:

@@ -373,13 +373,15 @@ RegisteredNumber1Text:
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "を とうろくした。"
+	text "を とう"
+	cont "ろくした。"
 	done
 
 RegisteredNumber2Text:
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "を とうろくした。"
+	text "を とう"
+	cont "ろくした。"
 	done
 

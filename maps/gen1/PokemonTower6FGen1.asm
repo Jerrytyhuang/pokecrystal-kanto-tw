@@ -96,8 +96,8 @@ PokemonTower6FG1NoScopeText:
 	done
 
 PokemonTower6FG1CalmedText:
-	text "お母さんのたましいは"
-	line "しずまった。"
+	text "お母さんのたましい"
+	line "はしずまった。"
 	para "そして あのよへ"
 	line "たびだった！"
 	done

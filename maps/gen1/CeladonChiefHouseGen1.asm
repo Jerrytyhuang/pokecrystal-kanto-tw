@@ -15,25 +15,28 @@ CeladonChiefHouseSailorScript:
 	jumptextfaceplayer CeladonChiefHouseSailorScriptText
 
 CeladonChiefHouseChiefScriptText:
-	text "ひっひっひ！"
-	line "スロットで かねが"
-	cont "ザクザク もうかるぜ！"
+	text "ひっひっひ！スロッ"
+	line "トで かねがザクザ"
+	cont "ク もうかるぜ！"
 	done
 
 CeladonChiefHouseRocketScriptText:
 	text "ボス！"
-	para "けいひんの ポケモン"
-	line "2000ひき を"
-	cont "さっき おくった"
-	cont "ところで あります！"
+	para "けいひんの"
+	line "ポケモン2000ひき"
+	cont "をさっき"
+	cont "おくったところで"
+	cont "あります！"
 	done
 
 CeladonChiefHouseSailorScriptText:
-	text "ゲームコーナーの"
-	line "ポスターに さわるな！"
-	para "ポスターの うらに"
-	line "秘密の スイッチなど"
-	cont "ないからな！"
+	text "ゲームコーナーのポ"
+	line "スターに"
+	cont "さわるな！"
+	para "ポスターの"
+	line "うらに秘密の"
+	cont "スイッチなどないか"
+	cont "らな！"
 	done
 CeladonChiefHouseGen1_MapEvents:
 	db 0, 0 ; filler

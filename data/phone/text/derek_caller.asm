@@ -4,12 +4,15 @@ DerekCheekPinchingText:
 	text_ram wStringBuffer4
 	text_start
 	para "のほっぺをつねると"
-	line "うれしそうにわらうんだ"
+	line "うれしそうにわらう"
+	cont "んだ"
 
 	para "でもほかのひとには"
-	line "ぜったいわらわない。"
+	line "ぜったいわらわな"
+	cont "い。"
 
-	para "ぼくはとくべつなんだ。"
+	para "ぼくはとくべつなん"
+	line "だ。"
 	done
 
 DerekDefeatedMonText:
@@ -24,64 +27,67 @@ DerekDefeatedMonText:
 	text_ram wStringBuffer4
 	text "だぞ！"
 
-	para "すごいとおもわないか？"
-	line "ねえ？"
+	para "すごいとおもわない"
+	line "か？ねえ？"
 
 	para "ぼくのピカチュウは"
-	line "さいこうだ！世界いち"
-	cont "なんだ！"
+	line "さいこうだ！世界い"
+	cont "ちなんだ！"
 	done
 
 DerekLostAMonText:
-	text "さっき野生の"
-	line "ポケモンをみかけた。"
-	cont "@"
+	text "さっき野生のポケモ"
+	line "ンをみかけた。@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "でもかわいくなかった"
-	line "からほっといたよ。"
-	cont "……"
+	para "でもかわいくなかっ"
+	line "たからほっといた"
+	cont "よ。……"
 
 	para "ポケモンはかわいく"
-	line "なきゃダメだ！"
-	cont "ごうかくできないね。"
+	line "なきゃダメだ！ごう"
+	cont "かくできないね。"
 	done
 
 DerekHangUpText:
-	text "じゃあまたあとでね！"
-	line "！"
+	text "じゃあまたあとで"
+	line "ね！！"
 	done
 
 DerekBugCatchingContestText:
 	text "おぼえてる？今日は"
-	line "むしとりたいかいだよ。"
+	line "むしとりたいかいだ"
+	cont "よ。"
 
-	para "きみもでるんだろう？"
+	para "きみもでるんだろ"
+	line "う？"
 
 	para "ぼくもピカチュウを"
-	line "つれていってかわいさ"
-	cont "をじまんするんだ。"
+	line "つれていってかわい"
+	cont "さをじまんするん"
+	cont "だ。"
 	done
 
 DerekFoundItemText:
 	text "きんのたまをきみに"
 	line "。"
 
-	para "あげたいんだ。"
-	line "ピカチュウのだいこうぶ"
+	para "あげたいんだ。ピカ"
+	line "チュウのだいこうぶ"
 
-	para "つなんだよ。"
-	line "きみのピカチュウにも"
+	para "つなんだよ。きみの"
+	line "ピカチュウにも"
 	done
 
 DerekLetsGetTogetherText:
 	text "きっときにいるよ！"
 	line "元気かい？"
 
-	para "こんどあつまって"
-	line "おたがいのピカチュウ"
-	cont "をじまんしあおうよ！"
+	para "こんどあつまってお"
+	line "たがいのピカチュウ"
+	cont "をじまんしあおう"
+	cont "よ！"
 	done
 
 DerekComePickUpText:

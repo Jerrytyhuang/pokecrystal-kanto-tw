@@ -103,12 +103,14 @@ PewterMuseum1FTicketText:
 	done
 
 PewterMuseum1FThankYouText:
-	text "はい50円ですね！"
-	line "ありがとうございます！"
+	text "はい50円ですね！あ"
+	line "りがとうございま"
+	cont "す！"
 	done
 
 PewterMuseum1FNoMoneyText:
-	text "お金が足りませんよ。"
+	text "お金が足りません"
+	line "よ。"
 	done
 
 PewterMuseum1FComeAgainText:
@@ -121,15 +123,16 @@ PewterMuseum1FBackWayText:
 	para "まあいいか！"
 	line "コハクって"
 	cont "知ってるかな？"
-	para "木の樹液が"
-	line "化石になったものさ。"
+	para "木の樹液が化石に"
+	line "なったものさ。"
 	para "どこかの研究所で"
 	line "コハクから古代の"
 	cont "ポケモンを復活する"
 	done
 
 PewterMuseum1FTakeYourTimeText:
-	text "ゆっくり見ていって！"
+	text "ゆっくり見ていっ"
+	line "て！"
 	done
 
 PewterMuseum1FGentlemanText:
@@ -139,12 +142,14 @@ PewterMuseum1FGentlemanText:
 
 PewterMuseum1FAmberScientistText:
 	text "シーッ！このコハク"
-	line "ポケモンのディーエヌエーが"
-	cont "入ってると思うんだ！"
-	para "でもどうりょうはだれも"
-	line "相手にしないんだ……"
-	para "よし！"
-	line "これを持っていきな！"
+	line "ポケモンのディーエ"
+	cont "ヌエーが入ってると"
+	cont "思うんだ！"
+	para "でもどうりょうはだ"
+	line "れも相手にしないん"
+	cont "だ……"
+	para "よし！これを持って"
+	line "いきな！"
 	para "ポケモン研究所へ"
 	line "持って調べてくれ！"
 	done
@@ -155,14 +160,14 @@ PewterMuseum1FGotOldAmberText:
 	done
 
 PewterMuseum1FAmberScientistAfterText:
-	text "シーッ！コハクのこと"
-	line "ないしょだぞ！"
+	text "シーッ！コハクのこ"
+	line "とないしょだぞ！"
 	done
 
 PewterMuseum1FScientist3Text:
-	text "当館じまんの"
-	line "貴重な古代ポケモン"
-	cont "化石が2つあります！"
+	text "当館じまんの貴重な"
+	line "古代ポケモン化石が"
+	cont "2つあります！"
 	done
 
 PewterMuseum1FFossil1Text:
@@ -176,8 +181,9 @@ PewterMuseum1FFossil2Text:
 	done
 
 PewterMuseum1FAmberText:
-	text "コハクはすきとおって"
-	line "金色にかがやいている！"
+	text "コハクはすきとおっ"
+	line "て金色にかがやいて"
+	cont "いる！"
 	done
 
 PewterMuseum1FAmberTakenText:
@@ -253,8 +259,8 @@ PewterMuseum2FYoungsterText:
 PewterMuseum2FGrampsText:
 	text "人類がはじめて月に"
 	line "降り立った日"
-	para "わたしはわざわざ"
-	line "カラーテレビを買った"
+	para "わたしはわざわざカ"
+	line "ラーテレビを買った"
 	done
 
 PewterMuseum2FScientistText:
@@ -265,8 +271,8 @@ PewterMuseum2FScientistText:
 PewterMuseum2FTeacherText:
 	text "ピカチュウほしい！"
 	line "かわいいもん！"
-	para "パパにお願いして"
-	line "つかまえてもらうの！"
+	para "パパにお願いしてつ"
+	line "かまえてもらうの！"
 	done
 
 PewterMuseum2FPokefanMText:

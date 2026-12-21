@@ -2,7 +2,8 @@ BethExhilaratingRideText:
 	text "あたしのかわいい"
 	line "@"
 	text_ram wStringBuffer4
-	text "おぼえてる？"
+	text "おぼえて"
+	cont "る？"
 
 	para "@"
 	text_ram wStringBuffer4
@@ -23,9 +24,10 @@ BethDefeatedMonText:
 	para "さっき1ぴきと"
 	line "勝負したんだけど…"
 
-	para "おもったよりはやくって"
-	line "びっくりしちゃったわ。"
-	cont "ほんとにおどろいたの。"
+	para "おもったよりはや"
+	line "くってびっくりし"
+	cont "ちゃったわ。ほんと"
+	cont "におどろいたの。"
 
 	para "もちろんかったのは"
 	line "あたしだけどね。"
@@ -37,12 +39,12 @@ BethLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "つかまえようとしたら"
-	line "ボールがぜんぶ"
-	cont "なくなってたのよ。"
+	para "つかまえようとした"
+	line "らボールがぜんぶな"
+	cont "くなってたのよ。"
 
-	para "道具のチェックは"
-	line "いつもしておかないと"
+	para "道具のチェックはい"
+	line "つもしておかないと"
 	cont "こまっちゃうわね。"
 
 	para "あたしの失敗を"
@@ -56,8 +58,8 @@ BethBattleRematchText:
 	para "あたし、@"
 	text_ram wStringBuffer5
 	text_start
-	line "あたりでまってるから"
-	cont "きてよね！"
+	line "あたりでまってるか"
+	cont "らきてよね！"
 	done
 
 BethHangUpText:
@@ -80,6 +82,6 @@ BethReminderText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "そこでまってるわよ！"
-	line "。"
+	para "そこでまってるわ"
+	line "よ！。"
 	done

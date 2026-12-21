@@ -5,9 +5,10 @@ JoeyMonLookingSharperText:
 	line "まえよりずっと"
 	cont "かっこいいんだぜ！"
 
-	para "きみのてもちにも"
-	line "こいつよりクールな"
-	cont "ポケモンはいないだろ！"
+	para "きみのてもちにもこ"
+	line "いつよりクールなポ"
+	cont "ケモンはいないだ"
+	cont "ろ！"
 	done
 
 JoeyDefeatedMonText:
@@ -18,18 +19,19 @@ JoeyDefeatedMonText:
 	text "。"
 
 	para "よゆうだったよ。"
-	line "ま、オレたちこんなに"
-	cont "強いしな！"
+	line "ま、オレたちこんな"
+	cont "に強いしな！"
 	done
 
 JoeyLostAMonText:
 	text "そういえば野生の"
 	line "@"
 	text_ram wStringBuffer4
-	text "をみたぞ！"
+	text "をみた"
+	cont "ぞ！"
 
-	para "つかまえようかと"
-	line "おもったけどやっぱり"
+	para "つかまえようかとお"
+	line "もったけどやっぱり"
 
 	para "こいつをきわめる"
 	line "ことにしたんだ！"
@@ -47,7 +49,8 @@ JoeyBattleRematchText:
 	text_start
 	line "でまってるからな。"
 
-	para "ついたらこえかけてくれ"
+	para "ついたらこえかけて"
+	line "くれ"
 	done
 
 JoeyHangUpText:
@@ -61,13 +64,15 @@ JoeyDevisingStrategiesText:
 	text "のわざを"
 	cont "研究してるんだ。"
 
-	para "いいのがおもいついたら"
-	line "また勝負しようぜ！"
+	para "いいのがおもいつい"
+	line "たらまた勝負しよう"
+	cont "ぜ！"
 	done
 
 JoeyReminderText:
-	text "<PLAYER>、おそいぞ！"
-	line "なにしてるんだ！"
+	text "<PLAYER>、おそい"
+	line "ぞ！なにしてるん"
+	cont "だ！"
 
 	para "はやく勝負しにこい"
 

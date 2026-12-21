@@ -19,12 +19,13 @@ CinnabarLabG1TestingRoomSign:
 	jumptext CinnabarLabG1TestingRoomSignText
 
 CinnabarLabG1FishingGuruScriptText:
-	text "ここでは ポケモンを"
-	line "くわしく 研究"
-	cont "しています。"
-	para "めずらしい ポケモンを"
-	line "しらべてほしいと"
-	cont "よく もってきますよ。"
+	text "ここでは"
+	line "ポケモンをくわしく"
+	cont "研究しています。"
+	para "めずらしい"
+	line "ポケモンをしらべて"
+	cont "ほしいとよく"
+	cont "もってきますよ。"
 	done
 
 CinnabarLabG1PhotoText:

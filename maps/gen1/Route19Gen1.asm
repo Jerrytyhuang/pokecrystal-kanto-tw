@@ -124,8 +124,8 @@ TrainerRoute19G1DAfterText:
 
 TrainerRoute19G1ESeenText:
 	text "もぐってポケモンを"
-	line "つかまえようとしたけど"
-	cont "ダメだったよ！"
+	line "つかまえようとした"
+	cont "けどダメだったよ！"
 	done
 
 TrainerRoute19G1EBeatenText:
@@ -133,8 +133,8 @@ TrainerRoute19G1EBeatenText:
 	done
 
 TrainerRoute19G1EAfterText:
-	text "海のポケモンは"
-	line "つりでねらうんだな！"
+	text "海のポケモンはつり"
+	line "でねらうんだな！"
 	done
 
 TrainerRoute19G1FSeenText:
@@ -148,14 +148,14 @@ TrainerRoute19G1FBeatenText:
 	done
 
 TrainerRoute19G1FAfterText:
-	text "海をながめて"
-	line "全部忘れたいんだよ！"
+	text "海をながめて全部忘"
+	line "れたいんだよ！"
 	done
 
 TrainerRoute19G1GSeenText:
-	text "乗ってるポケモン"
-	line "かわいいね！"
-	cont "勝ったらちょうだい？"
+	text "乗ってるポケモンか"
+	line "わいいね！勝ったら"
+	cont "ちょうだい？"
 	done
 
 TrainerRoute19G1GBeatenText:
@@ -180,8 +180,8 @@ TrainerRoute19G1HBeatenText:
 
 TrainerRoute19G1HAfterText:
 	text "わたしのカレったら"
-	line "フタゴ島まで"
-	cont "泳いでいくんだって。"
+	line "フタゴ島まで泳いで"
+	cont "いくんだって。"
 	done
 
 TrainerRoute19G1ISeenText:
@@ -210,9 +210,9 @@ TrainerRoute19G1JBeatenText:
 	done
 
 TrainerRoute19G1JAfterText:
-	text "ラプラスは大きいから"
-	line "背中に乗っても"
-	cont "ぬれないんだろうね。"
+	text "ラプラスは大きいか"
+	line "ら背中に乗ってもぬ"
+	cont "れないんだろうね。"
 	done
 
 Route19G1SignText:

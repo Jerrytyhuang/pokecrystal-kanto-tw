@@ -229,9 +229,9 @@ SilphCo7FG1Door3Script:
 
 
 TrainerSilphCo7FG1ASeenText:
-	text "ははは！"
-	line "ちびネズミの においが"
-	cont "したぜ！"
+	text "ははは！ちびネズミ"
+	line "の においがした"
+	cont "ぜ！"
 	done
 
 TrainerSilphCo7FG1ABeatenText:
@@ -247,8 +247,9 @@ TrainerSilphCo7FG1AAfterText:
 
 TrainerSilphCo7FG1BSeenText:
 	text "へへっ！"
-	para "シルフの しゃいんだと"
-	line "おもったのかい？"
+	para "シルフの"
+	line "しゃいんだとおもっ"
+	cont "たのかい？"
 	done
 
 TrainerSilphCo7FG1BBeatenText:
@@ -263,13 +264,13 @@ TrainerSilphCo7FG1BAfterText:
 	done
 
 TrainerSilphCo7FG1CSeenText:
-	text "ロケットよん今日だい"
-	line "の 一人だぜ！"
+	text "ロケットよん今日だ"
+	line "いの 一人だぜ！"
 	done
 
 TrainerSilphCo7FG1CBeatenText:
-	text "うわっ！"
-	line "今日だい、まけたぞ！"
+	text "うわっ！今日だい、"
+	line "まけたぞ！"
 	done
 
 TrainerSilphCo7FG1CAfterText:
@@ -279,8 +280,9 @@ TrainerSilphCo7FG1CAfterText:
 	done
 
 TrainerSilphCo7FG1DSeenText:
-	text "子供の しんにゅう者とは"
-	line "おまえの ことか！"
+	text "子供の"
+	line "しんにゅう者とはお"
+	cont "まえの ことか！"
 	done
 
 TrainerSilphCo7FG1DBeatenText:
@@ -295,33 +297,35 @@ TrainerSilphCo7FG1DAfterText:
 	done
 
 SilphCo7FG1LaprasOfferText:
-	text "おおっ！ ロケットだん"
-	line "じゃないんだな！"
-	cont "たすけに きたのかい？"
-	cont "ありがとう！"
+	text "おおっ！"
+	line "ロケットだんじゃな"
+	cont "いんだな！たすけに"
+	cont "きたのかい？ありが"
+	cont "とう！"
 	para "おれいに この"
 	line "ポケモンを"
 	cont "あげよう。"
 	done
 
 SilphCo7FG1GotLaprasText:
-	text "<PLAYER>は"
-	line "ラプラスを もらった！"
+	text "<PLAYER>はラプラス"
+	line "を もらった！"
 	done
 
 SilphCo7FG1LaprasInfoText:
-	text "ラプラスだよ。"
-	line "とても かしこいんだ。"
-	para "研究しつで"
-	line "育てて いたけど"
-	cont "きみの ところに"
-	cont "いったほうが いい！"
-	para "きみなら いい"
-	line "トレーナーに"
-	cont "なれると おもうよ！"
-	para "およぎが とくいで"
-	line "みずの うえを"
-	cont "はこんで くれるぞ！"
+	text "ラプラスだよ。とて"
+	line "も かしこいんだ。"
+	para "研究しつで育てて"
+	line "いたけどきみの"
+	cont "ところにいったほう"
+	cont "が いい！"
+	para "きみなら"
+	line "いいトレーナーにな"
+	cont "れると おもうよ！"
+	para "およぎが"
+	line "とくいでみずの"
+	cont "うえをはこんで"
+	cont "くれるぞ！"
 	done
 
 SilphCo7FG1PartyFullText:
@@ -330,10 +334,10 @@ SilphCo7FG1PartyFullText:
 	done
 
 SilphCo7FG1BossWentUpText:
-	text "ロケットだんの ボスが"
-	line "かいぎしつへ いった！"
-	cont "しゃちょうは"
-	cont "ぶじ だろうか？"
+	text "ロケットだんの"
+	line "ボスがかいぎしつへ"
+	cont "いった！しゃちょう"
+	cont "はぶじ だろうか？"
 	done
 
 SilphCo7FG1SavedText:
@@ -350,28 +354,32 @@ SilphCo7FG1RivalText:
 	line "てこずったか？"
 	cont "おそかったな！"
 	cont "まあ いいけどさ！"
-	para "ヤマブキで 見かけて"
-	line "つよく なったか"
-	cont "ためして やるよ！"
+	para "ヤマブキで"
+	line "見かけてつよく"
+	cont "なったかためして"
+	cont "やるよ！"
 	done
 
 SilphCo7FG1RivalWinText:
 	text "なるほどな！"
-	para "ロケットだんの ボスに"
-	line "いどむ 準備は"
-	cont "できてるって わけか！"
+	para "ロケットだんの"
+	line "ボスにいどむ"
+	cont "準備はできてるって"
+	cont "わけか！"
 	prompt
 
 SilphCo7FG1RivalLossText:
 	text "<RIVAL>「なんて"
-	line "いったら いいかな？"
-	para "オレたちの レベルじゃ"
-	line "まだ 速いって"
-	cont "ことさ！"
+	line "いったら"
+	cont "いいかな？"
+	para "オレたちの"
+	line "レベルじゃまだ"
+	cont "速いってことさ！"
 	prompt
 
 SilphCo7FG1RivalAfterText:
-	text "じゃあな <PLAYER>！"
+	text "じゃあな"
+	line "<PLAYER>！"
 	para "オレは うえへ"
 	line "すすむぜ！"
 	para "ずかんを みてると"
@@ -392,23 +400,25 @@ SilphCo7FG1RivalAfterText:
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptText:
-	text "ロケットだんは"
-	line "どんな ポケモンも"
-	cont "つかまえる ボールを"
-	cont "ねらってるんだ！"
+	text "ロケットだんはどん"
+	line "な ポケモンもつか"
+	cont "まえる"
+	cont "ボールをねらってる"
+	cont "んだ！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptAfterText:
-	text "ロケットだんの せいで"
-	line "マスターボールの"
-	cont "けいかくは ちゅうしよ"
+	text "ロケットだんの"
+	line "せいでマスターボー"
+	cont "ルのけいかくは"
+	cont "ちゅうしよ"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptText:
-	text "シルフや ポケモンが"
-	line "ロケットだんに"
-	cont "のっとられたら"
-	cont "たいへんだ！"
+	text "シルフや"
+	line "ポケモンがロケット"
+	cont "だんにのっとられた"
+	cont "らたいへんだ！"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptAfterText:
@@ -418,10 +428,11 @@ SilphCo7FG1SilphWorkerM3ScriptAfterText:
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptText:
-	text "あっ！ ここは"
-	line "あぶないぞ！"
-	cont "たすけに きたの？"
-	cont "むりしちゃ ダメだ！"
+	text "あっ！"
+	line "ここはあぶないぞ！"
+	cont "たすけに"
+	cont "きたの？むりしちゃ"
+	cont "ダメだ！"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptAfterText:
@@ -436,8 +447,8 @@ SilphCo7FG1CardKeyText:
 	done
 
 SilphCo7FG1NeedCardKeyText:
-	text "ちくしょう！"
-	line "カードキーが いるぞ！"
+	text "ちくしょう！カード"
+	line "キーが いるぞ！"
 	done
 SilphCo7FGen1_MapEvents:
 	db 0, 0 ; filler

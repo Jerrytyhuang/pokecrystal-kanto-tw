@@ -8,9 +8,10 @@ BrentAskNumber1Text:
 	para "だが まだ ちしきが"
 	line "あさいな！"
 
-	para "マサキを しってるか？"
-	line "すごい マニアで"
-	cont "あこがれ なんだ。"
+	para "マサキを"
+	line "しってるか？すごい"
+	cont "マニアであこがれ"
+	cont "なんだ。"
 
 	para "マサキの ことを"
 	line "教えて やるから、"
@@ -45,16 +46,19 @@ BrentNumberDeclinedText:
 	done
 
 BrentPhoneFullText:
-	text "おや？ 電話ちょうが"
-	line "いっぱいだ。"
+	text "おや？"
+	line "電話ちょうがいっぱ"
+	cont "いだ。"
 
-	para "マニアなら ちゃんと"
-	line "せいり しろよ！"
+	para "マニアなら"
+	line "ちゃんとせいり"
+	cont "しろよ！"
 	done
 
 BrentRematchText:
 	text "まって いたぞ。"
 
-	para "みせて やるよ、"
-	line "ぼくの ポケモンをな！"
+	para "みせて"
+	line "やるよ、ぼくの"
+	cont "ポケモンをな！"
 	done

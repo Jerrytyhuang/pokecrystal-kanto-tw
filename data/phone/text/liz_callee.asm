@@ -66,12 +66,14 @@ LizGenericText:
 	para "毎日"
 	line "@"
 	text_ram wStringBuffer4
-	text "をキキョウ"
-	cont "のセンターにつれてく"
+	text "をキキョ"
+	cont "ウのセンターにつれ"
+	cont "てく"
 
 	para "からいつでも"
 	line "バッチリ元気よ！"
 
 	para "うけつけのお姉さん"
-	line "ともなかよしなのよ！"
+	line "ともなかよしなの"
+	cont "よ！"
 	done

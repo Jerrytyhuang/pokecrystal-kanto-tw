@@ -92,9 +92,9 @@ TrainerSilphCo10FG1BBeatenText:
 	done
 
 TrainerSilphCo10FG1BAfterText:
-	text "おれをたおして満足か？"
-	line "さっさと家に"
-	cont "帰りやがれ！"
+	text "おれをたおして満足"
+	line "か？さっさと家に帰"
+	cont "りやがれ！"
 	done
 
 SilphCo10FG1SilphWorkerFScriptText:
@@ -103,8 +103,8 @@ SilphCo10FG1SilphWorkerFScriptText:
 	done
 
 SilphCo10FG1SilphWorkerFScriptAfterText:
-	text "泣いてたことは"
-	line "ないしょにしてくれよ！"
+	text "泣いてたことはない"
+	line "しょにしてくれよ！"
 	done
 
 SilphCo10FG1CardKeyText:
@@ -114,8 +114,8 @@ SilphCo10FG1CardKeyText:
 	done
 
 SilphCo10FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーが必要だ！"
+	text "くそっ！カードキー"
+	line "が必要だ！"
 	done
 SilphCo10FGen1_MapEvents:
 	db 0, 0 ; filler

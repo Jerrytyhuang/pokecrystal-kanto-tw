@@ -82,19 +82,20 @@ Route3Era1SuperNerdText:
 	line "やすませてくれ…"
 	cont "はぁ…"
 
-	para "ハナダからの"
-	line "トンネルは"
-	cont "ほんとに つかれたよ！"
+	para "ハナダからのトンネ"
+	line "ルはほんとに"
+	cont "つかれたよ！"
 	done
 
 Route3Era1SignText:
-	text "3ばん道路"
-	line "このさき おつきみやま"
+	text "3ばん道路このさき"
+	line "おつきみやま"
 	done
 
 R3BugCatcher1SeenText:
-	text "やあ！ トキワのもりで"
-	line "あったよな！"
+	text "やあ！"
+	line "トキワのもりであっ"
+	cont "たよな！"
 	done
 
 R3BugCatcher1BeatenText:
@@ -103,14 +104,16 @@ R3BugCatcher1BeatenText:
 	done
 
 R3BugCatcher1AfterText:
-	text "もりには いない"
-	line "ポケモンも"
-	cont "たくさん いるんだぜ！"
+	text "もりには"
+	line "いないポケモンもた"
+	cont "くさん"
+	cont "いるんだぜ！"
 	done
 
 R3Youngster1SeenText:
-	text "やあ！ たんパンが"
-	line "うごきやすくて すきさ"
+	text "やあ！"
+	line "たんパンがうごきや"
+	cont "すくて すきさ"
 	done
 
 R3Youngster1BeatenText:
@@ -118,10 +121,11 @@ R3Youngster1BeatenText:
 	done
 
 R3Youngster1AfterText:
-	text "パソコンに ポケモンを"
-	line "あずけてるかい？"
-	cont "1つの ボックスに"
-	cont "20ぴき はいるんだぜ"
+	text "パソコンに"
+	line "ポケモンをあずけて"
+	cont "るかい？1つの"
+	cont "ボックスに20ぴき"
+	cont "はいるんだぜ"
 	done
 
 R3Lass1SeenText:
@@ -145,14 +149,16 @@ R3BugCatcher2SeenText:
 	done
 
 R3BugCatcher2BeatenText:
-	text "新しい ポケモンが"
-	line "いれば かてたのにな！"
+	text "新しい"
+	line "ポケモンがいれば"
+	cont "かてたのにな！"
 	done
 
 R3BugCatcher2AfterText:
-	text "パソコンの ボックスが"
-	line "いっぱいに なったら"
-	cont "かえれば いいのさ！"
+	text "パソコンの"
+	line "ボックスがいっぱい"
+	cont "に なったらかえれ"
+	cont "ば いいのさ！"
 	done
 
 R3Lass2SeenText:
@@ -166,14 +172,15 @@ R3Lass2BeatenText:
 	done
 
 R3Lass2AfterText:
-	text "たたかいたくないなら"
-	line "みつからないように"
-	cont "するのね！"
+	text "たたかいたくないな"
+	line "らみつからないよう"
+	cont "にするのね！"
 	done
 
 R3Youngster2SeenText:
-	text "あれっ！ きみは"
-	line "たんパンじゃないのか！"
+	text "あれっ！"
+	line "きみはたんパンじゃ"
+	cont "ないのか！"
 	done
 
 R3Youngster2BeatenText:
@@ -182,9 +189,10 @@ R3Youngster2BeatenText:
 	done
 
 R3Youngster2AfterText:
-	text "オレは いちねんじゅう"
-	line "ふゆでも たんパン"
-	cont "なんだぜ！"
+	text "オレは"
+	line "いちねんじゅうふゆ"
+	cont "でも たんパンなん"
+	cont "だぜ！"
 	done
 
 R3BugCatcher3SeenText:
@@ -198,9 +206,10 @@ R3BugCatcher3BeatenText:
 	done
 
 R3BugCatcher3AfterText:
-	text "そだてた ポケモンは"
-	line "野生より"
-	cont "つよく なるんだぜ！"
+	text "そだてた"
+	line "ポケモンは野生より"
+	cont "つよく"
+	cont "なるんだぜ！"
 	done
 
 R3Lass3SeenText:
@@ -213,8 +222,8 @@ R3Lass3BeatenText:
 	done
 
 R3Lass3AfterText:
-	text "4ばん道路は"
-	line "おつきみやまの ふもと"
+	text "4ばん道路はおつき"
+	line "みやまの ふもと"
 	done
 
 Route3Era1_MapEvents:

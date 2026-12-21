@@ -59,7 +59,7 @@ _LinkTimeoutText::
 
 _LinkTradeCantBattleText::
 	text "この ポケモンを"
-	line "効果ん すると"
+	line "交換 すると"
 	cont "たたかえなく"
 	cont "なるよ。"
 	prompt
@@ -78,7 +78,8 @@ _LinkAskTradeForText::
 	text_start
 	line "と @"
 	text_ram wStringBuffer1
-	text "を 交換しますか？"
+	text "を 交換"
+	cont "しますか？"
 	done
 
 _MobileBattleMustPickThreeMonText::
@@ -273,7 +274,8 @@ _PutItemInPocketText::
 	text "を"
 	cont "@"
 	text_ram wStringBuffer3
-	text "に しまった！"
+	text "に し"
+	cont "まった！"
 	prompt
 
 _PocketIsFullText::
@@ -337,7 +339,7 @@ _SeerTradeText::
 	line "@"
 	text_ram wSeerOT
 	text "と"
-	cont "効果んしたのじ"
+	cont "交換したのじ"
 	cont "ゃな？"
 
 	para "@"
@@ -406,9 +408,9 @@ _SeerMoreConfidentText::
 
 	para "@"
 	text_ram wSeerNickname
-	text "まえより じしんが"
-	line "ついた"
-	cont "みたいじゃ。"
+	text "まえより"
+	line "じしんがついたみた"
+	cont "いじゃ。"
 	done
 
 _SeerMuchStrengthText::
@@ -460,8 +462,8 @@ _SeerImpressedText::
 	done
 
 _CongratulationsYourPokemonText::
-	text "おめでとう！ きみの"
-	line "@"
+	text "おめでとう！"
+	line "きみの@"
 	text_ram wStringBuffer2
 	text_end
 
@@ -577,7 +579,8 @@ _BargainShopFinalPriceText::
 	text_start
 	line "は @"
 	text_decimal hMoneyTemp, 3, 6
-	text "えん。買うかい？"
+	text "えん。買うか"
+	line "い？"
 	done
 
 _BargainShopThanksText::
@@ -712,7 +715,8 @@ _MartBoughtText::
 	text_start
 	line "@"
 	text_decimal hMoneyTemp, 3, 6
-	text "えん に なった。"
+	text "えん に"
+	line "なった。"
 	done
 
 _SlotsBetHowManyCoinsText::
@@ -742,7 +746,8 @@ _SlotsLinedUpText::
 	text "そろった！"
 	line "コイン @"
 	text_ram wStringBuffer2
-	text "まい ゲット！"
+	text "まい"
+	cont "ゲット！"
 	done
 
 _SlotsDarnText::
@@ -834,7 +839,7 @@ _MobileCardFolderIntro2Text::
 
 	para "電話番号をいれて"
 	line "友達と カードを"
-	cont "効果ん できます。"
+	cont "交換 できます。"
 
 	para ""
 	done
@@ -969,8 +974,8 @@ _ClearAllSaveDataText::
 
 _LearnedMoveText::
 	text_ram wMonOrItemNameBuffer
-	text "を 覚えた！"
-	line "@"
+	text "を 覚え"
+	line "た！@"
 	text_ram wStringBuffer2
 	text "！@"
 	sound_dex_fanfare_50_79
@@ -986,7 +991,8 @@ _StopLearningMoveText::
 	text "覚えるのを"
 	line "@"
 	text_ram wStringBuffer2
-	text "やめますか？"
+	text "やめます"
+	cont "か？"
 	done
 
 _DidNotLearnMoveText::
@@ -1016,7 +1022,8 @@ _AskForgetMoveText::
 	line "て"
 	cont "@"
 	text_ram wStringBuffer2
-	text "を おぼえますか？"
+	text "を おぼ"
+	cont "えますか？"
 	done
 
 Text_MoveForgetCount::
@@ -1032,8 +1039,8 @@ _MoveForgotText::
 	text_start
 	para "@"
 	text_ram wMonOrItemNameBuffer
-	text "を 忘れた！"
-	line "@"
+	text "を 忘れ"
+	line "た！@"
 	text_ram wStringBuffer1
 	text "。"
 	para "そして…"
@@ -1112,7 +1119,7 @@ _PokegearAskDeleteText::
 
 _BuenaAskWhichPrizeText::
 	text "どの けいひんと"
-	line "効果ん しますか？"
+	line "交換 しますか？"
 	done
 
 _BuenaIsThatRightText::
@@ -1194,9 +1201,10 @@ _OnlyThreeMonMayBeEnteredText::
 _TheMonMustAllBeDifferentKindsText::
 	text "この @"
 	text_ram wStringBuffer2
-	text "びきの ポケモンは"
-	line "ぜんぶ ちがう"
-	cont "種類にしてください"
+	text "びきの"
+	line "ポケモンはぜんぶ"
+	cont "ちがう種類にしてく"
+	cont "ださい"
 
 	para ""
 	done
@@ -1204,9 +1212,10 @@ _TheMonMustAllBeDifferentKindsText::
 _TheMonMustNotHoldTheSameItemsText::
 	text "この @"
 	text_ram wStringBuffer2
-	text "びきの ポケモンは"
-	line "おなじ 道具を"
-	cont "もたせられません。"
+	text "びきの"
+	line "ポケモンはおなじ"
+	cont "道具をもたせられま"
+	cont "せん。"
 
 	para ""
 	done
@@ -1272,15 +1281,16 @@ _WaitButtonText::
 
 _BallSentToPCText::
 	text_ram wMonOrItemNameBuffer
-	text "は マサキの"
-	line "パソコンに"
-	cont "てんそう された。"
+	text "は マサ"
+	line "キのパソコンにてん"
+	cont "そう された。"
 	prompt
 
 _NewDexDataText::
 	text_ram wEnemyMonNickname
-	text "の データが"
-	line "ずかんに とうろく！@"
+	text "の デー"
+	line "タがずかんに"
+	cont "とうろく！@"
 	sound_slot_machine_start
 	text_promptbutton
 	text_end
@@ -1299,7 +1309,8 @@ _ItemStatRoseText::
 	text "の"
 	line "@"
 	text_ram wStringBuffer2
-	text "が あがった。"
+	text "が あ"
+	cont "がった。"
 	prompt
 
 _ItemCantUseOnMonText::
@@ -1329,8 +1340,8 @@ _FluteWakeUpText::
 	prompt
 
 Text_PlayedPokeFlute::
-	text "<PLAYER>は"
-	line "ポケモンのふえを ふいた！@"
+	text "<PLAYER>はポケモン"
+	line "のふえを ふいた！@"
 	text_promptbutton
 	text_end
 	text_end ; unreferenced
@@ -1339,7 +1350,8 @@ _BlueCardBalanceText::
 	text "げんざいの"
 	line "@"
 	text_decimal wBlueCardBalance, 1, 2
-	text "ポイント です。"
+	text "ポイント"
+	cont "です。"
 	done
 
 _CoinCaseCountText::
@@ -1364,14 +1376,15 @@ _RestoreThePPOfWhichMoveText::
 
 _PPIsMaxedOutText::
 	text_ram wStringBuffer2
-	text "の ピーピーは"
-	line "もう いっぱいだ。"
+	text "の ピー"
+	line "ピーはもう"
+	cont "いっぱいだ。"
 	prompt
 
 _PPsIncreasedText::
 	text_ram wStringBuffer2
-	text "の ピーピーが"
-	line "ふえた。"
+	text "の ピー"
+	line "ピーがふえた。"
 	prompt
 
 _PPRestoredText::
@@ -1387,8 +1400,9 @@ _SentTrophyHomeText::
 
 	para "@"
 	text_ram wPlayerName
-	text "トロフィーを"
-	line "いえに おくった。"
+	text "トロフ"
+	line "ィーをいえに"
+	cont "おくった。"
 	prompt
 
 _ItemLooksBitterText::
@@ -1474,7 +1488,8 @@ _KnowsMoveText::
 	text_start
 	line "は すでに @"
 	text_ram wStringBuffer2
-	text "を おぼえている。"
+	text "を おぼ"
+	line "えている。"
 	prompt
 
 _MoveKnowsOneText::
@@ -1487,7 +1502,8 @@ _AskDeleteMoveText::
 	text "おお、それを"
 	line "@"
 	text_ram wStringBuffer1
-	text "わすれさせますか？"
+	text "わすれさ"
+	cont "せますか？"
 	done
 
 _DeleterForgotMoveText::

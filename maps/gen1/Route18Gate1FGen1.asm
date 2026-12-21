@@ -46,15 +46,16 @@ Route18Gate1FG1ExcuseText:
 	done
 
 Route18Gate1FG1NeedBikeText:
-	text "サイクリングロードは"
-	line "自転車が"
-	cont "ひつようですよ！"
+	text "サイクリングロード"
+	line "は自転車がひつよう"
+	cont "ですよ！"
 	done
 
 Route18Gate1FG1UphillText:
-	text "ここから さきの"
-	line "サイクリングロードは"
-	cont "のぼりざか ですよ。"
+	text "ここから"
+	line "さきのサイクリング"
+	cont "ロードはのぼりざか"
+	cont "ですよ。"
 	done
 Route18Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

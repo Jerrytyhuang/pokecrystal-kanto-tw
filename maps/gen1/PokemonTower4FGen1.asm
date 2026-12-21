@@ -31,8 +31,8 @@ PokemonTower4FG1HPUp:
 	itemball HP_UP
 
 TrainerPokemonTower4FG1ASeenText:
-	text "ゆうれいだ！いやあ！"
-	line "ぎゃあああ！"
+	text "ゆうれいだ！いや"
+	line "あ！ぎゃあああ！"
 	done
 
 TrainerPokemonTower4FG1ABeatenText:
@@ -72,8 +72,9 @@ TrainerPokemonTower4FG1CBeatenText:
 	done
 
 TrainerPokemonTower4FG1CAfterText:
-	text "なくなった ポケモンの"
-	line "やすらかなねむりを……"
+	text "なくなった"
+	line "ポケモンのやすらか"
+	cont "なねむりを……"
 	done
 PokemonTower4FGen1_MapEvents:
 	db 0, 0 ; filler

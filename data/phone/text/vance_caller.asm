@@ -2,38 +2,39 @@ VanceMonHasBecomeTougherText:
 	text "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "もっとつよくなったぞ。"
+	line "もっとつよくなった"
+	cont "ぞ。"
 
-	para "うまくそらをとびはじ"
-	line "めたってわけだ！"
+	para "うまくそらをとびは"
+	line "じめたってわけだ！"
 	done
 
 VanceDefeatedMonText:
-	text "いまならラクショーで"
-	line "たおせるぜ@"
+	text "いまならラクショー"
+	line "でたおせるぜ@"
 	text_ram wStringBuffer4
-	text "……えっ、きみもか？"
+	text "……えっ、"
+	cont "きみもか？"
 
 	para "それはすごいな！"
 	line "でもきいてくれよ、"
 	done
 
 VanceLostAMonText:
-	text "さっき野生の"
-	line "をあとすこしのところで"
-	cont "@"
+	text "さっき野生のをあと"
+	line "すこしのところで@"
 	text_ram wStringBuffer4
-	text "にがしちゃったんだ。"
-	cont "そらをとぶで"
-	cont "。"
+	text "にがし"
+	cont "ちゃったんだ。そら"
+	cont "をとぶで。"
 
-	para "おっかけたかったぜ…"
-	line "オレはいま"
+	para "おっかけたかった"
+	line "ぜ…オレはいま"
 	done
 
 VanceBattleRematchText:
-	text "はじめてあった場所、"
-	line "@"
+	text "はじめてあった場"
+	line "所、@"
 	text_ram wStringBuffer5
 	text "。"
 
@@ -49,8 +50,8 @@ VanceHangUpText:
 	done
 
 VanceLookingForwardText:
-	text "つぎの勝負を"
-	line "たのしみにしてるぜ！"
+	text "つぎの勝負をたのし"
+	line "みにしてるぜ！"
 	done
 
 VanceHurryHurryText:
@@ -59,6 +60,6 @@ VanceHurryHurryText:
 
 	para "@"
 	text_ram wStringBuffer5
-	text "！"
-	line "そらをとぶできてくれ！"
+	text "！そらを"
+	line "とぶできてくれ！"
 	done

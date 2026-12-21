@@ -99,8 +99,8 @@ VFBugCatcher1SeenText:
 	done
 
 VFBugCatcher1BeatenText:
-	text "うそだろ！"
-	line "キャタピーじゃ無理だ"
+	text "うそだろ！キャタ"
+	line "ピーじゃ無理だ"
 	done
 
 VFBugCatcher1AfterText:
@@ -109,9 +109,9 @@ VFBugCatcher1AfterText:
 	done
 
 VFBugCatcher2SeenText:
-	text "よーし！トレーナーは"
-	line "サボってちゃ"
-	cont "ダメなんだぜ！"
+	text "よーし！トレーナー"
+	line "はサボってちゃダメ"
+	cont "なんだぜ！"
 	done
 
 VFBugCatcher2BeatenText:
@@ -121,12 +121,14 @@ VFBugCatcher2BeatenText:
 
 VFBugCatcher2AfterText:
 	text "くそっ！もっと強い"
-	line "ポケモンつかまえよ！"
+	line "ポケモンつかまえ"
+	cont "よ！"
 	done
 
 VFBugCatcher3SeenText:
-	text "おい、ちょっと待て！"
-	line "何を急いでるんだ？"
+	text "おい、ちょっと待"
+	line "て！何を急いでるん"
+	cont "だ？"
 	done
 
 VFBugCatcher3BeatenText:
@@ -142,8 +144,8 @@ VFBugCatcher3AfterText:
 	done
 
 VFLassSeenText:
-	text "やあ、きみ"
-	line "ピカチュウ持ってる？"
+	text "やあ、きみピカチュ"
+	line "ウ持ってる？"
 	done
 
 VFLassBeatenText:
@@ -153,8 +155,9 @@ VFLassBeatenText:
 
 VFLassAfterText:
 	text "ずっと探してるけど"
-	line "ここではピカチュウが"
-	cont "見つからないんだ！"
+	line "ここではピカチュウ"
+	cont "が見つからないん"
+	cont "だ！"
 	done
 
 VFBugCatcher4SeenText:
@@ -163,21 +166,23 @@ VFBugCatcher4SeenText:
 	done
 
 VFBugCatcher4BeatenText:
-	text "あんなにがんばったのに"
+	text "あんなにがんばった"
+	line "のに"
 	done
 
 VFBugCatcher4AfterText:
-	text "トランセルはかっこいい"
-	line "こうげきそのものが"
-	cont "ぼうぎょなんだからな！"
+	text "トランセルはかっこ"
+	line "いいこうげきそのも"
+	cont "のがぼうぎょなんだ"
+	cont "からな！"
 	done
 
 VFYoungster2Text:
 	text "ボールがなくなって"
-	line "ポケモンがつかまえられ"
-	cont "ないんだ！"
-	para "多めに持ってくる方が"
-	line "いいぞ！"
+	line "ポケモンがつかまえ"
+	cont "られないんだ！"
+	para "多めに持ってくる方"
+	line "がいいぞ！"
 	done
 
 VFTrainerTips1Text:
@@ -189,32 +194,32 @@ VFTrainerTips1Text:
 VFAntidoteSignText:
 	text "毒になったら"
 	line "どくけしを使おう！"
-	para "フレンドリィショップ"
-	line "で売っているぞ！"
+	para "フレンドリィショッ"
+	line "プで売っているぞ！"
 	done
 
 VFTrainerTips2Text:
 	text "トレーナーへの助言"
-	para "パソコンからオーキド"
-	line "博士にれんらくすると"
-	cont "ずかんを評価して"
-	cont "もらえるぞ！"
+	para "パソコンからオーキ"
+	line "ド博士にれんらくす"
+	cont "るとずかんを評価し"
+	cont "てもらえるぞ！"
 	done
 
 VFTrainerTips3Text:
 	text "トレーナーへの助言"
-	para "人のポケモンを"
-	line "うばってはいけない！"
-	para "野生のポケモンだけを"
-	line "つかまえよう！"
+	para "人のポケモンをう"
+	line "ばってはいけない！"
+	para "野生のポケモンだけ"
+	line "をつかまえよう！"
 	done
 
 VFTrainerTips4Text:
 	text "トレーナーへの助言"
 	para "つかまえる前にまず"
 	line "弱らせよう！"
-	para "元気なままだと"
-	line "にげることもあるぞ！"
+	para "元気なままだとにげ"
+	line "ることもあるぞ！"
 	done
 
 VFLeavingSignText:

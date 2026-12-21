@@ -25,16 +25,17 @@ FuchsiaBillHouseG1MiddleAgedWomanScriptText:
 FuchsiaBillHouseG1BillsGrandpaScriptText:
 	text "え？マサキに"
 	line "会ったのかい？"
-	para "あいつはわしの孫さ！"
-	para "昔からいろんなものを"
-	line "集めるのが好きで"
+	para "あいつはわしの孫"
+	line "さ！"
+	para "昔からいろんなもの"
+	line "を集めるのが好きで"
 	cont "困ったもんじゃ！"
 	done
 
 FuchsiaBillHouseG1YoungsterScriptText:
-	text "マサキは自分の"
-	line "ポケモンデータを"
-	cont "パソコンにため取る！"
+	text "マサキは自分のポケ"
+	line "モンデータをパソコ"
+	cont "ンにため取る！"
 	para "見せてくれたかい？"
 	done
 FuchsiaBillHouseEra1_MapEvents:

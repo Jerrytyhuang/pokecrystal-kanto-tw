@@ -70,12 +70,11 @@ Route5GateG1TryDrinkScript:
 
 
 Route5GateG1ParchedText:
-	text "おっ ぼうや！"
-	line "のどが カラカラだ！"
-	para "……"
-	line "えっ？これを"
-	cont "オレに くれるのか？"
-	cont "おお ありがとう！"
+	text "おっ ぼうや！のど"
+	line "が カラカラだ！"
+	para "……えっ？これをオレ"
+	line "に くれるのか？お"
+	cont "お ありがとう！"
 	done
 
 Route5GateG1GoThroughText:
@@ -83,22 +82,24 @@ Route5GateG1GoThroughText:
 	para "…プハーッ！"
 	para "ヤマブキシティ に"
 	line "いきたい なら…"
-	para "…とおって いいぞ。"
-	line "ほかの けいびいんにも"
-	cont "わけて やるからな！"
+	para "…とおって"
+	line "いいぞ。ほかの"
+	cont "けいびいんにもわけ"
+	cont "て やるからな！"
 	done
 
 Route5GateG1ThanksText:
-	text "やあ つめたい"
-	line "のみもの ありがとう！"
+	text "やあ つめたいのみ"
+	line "もの ありがとう！"
 	done
 
 Route5GateG1ThirstyText:
 	text "おれは見張り中だ。"
-	para "だが のどが かわいた！"
-	para "おい まてよ"
-	line "このみちは"
-	cont "つうこうどめ だぜ。"
+	para "だが のどが"
+	line "かわいた！"
+	para "おい まてよこのみ"
+	line "ちはつうこうどめ"
+	cont "だぜ。"
 	done
 Route5SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

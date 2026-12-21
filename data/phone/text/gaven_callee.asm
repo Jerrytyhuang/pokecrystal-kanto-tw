@@ -46,7 +46,8 @@ GavenGreetDayText:
 	done
 
 GavenGreetNiteText:
-	text "<PLAY_G>、こんばんは"
+	text "<PLAY_G>、こんばん"
+	line "は"
 
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3
@@ -64,6 +65,7 @@ GavenGenericText:
 	line "はいつもどおり"
 	cont "絶好調さ。"
 
-	para "おたがいチャンピオン"
-	line "目指してがんばろう"
+	para "おたがいチャンピオ"
+	line "ン目指してがんばろ"
+	cont "う"
 	done

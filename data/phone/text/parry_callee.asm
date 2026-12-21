@@ -34,8 +34,8 @@ ParryGreetText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "あさごはん くったか？"
-	line "？"
+	para "あさごはん"
+	line "くったか？？"
 	done
 
 ParryGreetDayText:
@@ -44,8 +44,8 @@ ParryGreetDayText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "ひるごはん くったか？"
-	line "？"
+	para "ひるごはん"
+	line "くったか？？"
 	done
 
 ParryGreetNiteText:
@@ -54,8 +54,8 @@ ParryGreetNiteText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "ばんごはん くったか？"
-	line "？"
+	para "ばんごはん"
+	line "くったか？？"
 	done
 
 ParryGenericText:

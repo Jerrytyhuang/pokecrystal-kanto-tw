@@ -212,8 +212,8 @@ Route23G1NoEarthText:
 	text "グリーンバッジを"
 	line "持っている人しか"
 	cont "ここは通れないぞ！"
-	para "まだグリーンバッジを"
-	line "持っていないな！"
+	para "まだグリーンバッジ"
+	line "を持っていないな！"
 	para "ポケモンリーグへは"
 	line "必ず必要なんだ！"
 	done
@@ -224,16 +224,17 @@ Route23G1PassEarthText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "グリーンバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1NoVolcanoText:
 	text "クリムゾンバッジを"
 	line "持っている人しか"
 	cont "ここは通れないぞ！"
-	para "まだクリムゾンバッジを"
-	line "持っていないな！"
+	para "まだクリムゾンバッ"
+	line "ジを持っていない"
+	cont "な！"
 	para "ポケモンリーグへは"
 	line "必ず必要なんだ！"
 	done
@@ -244,16 +245,16 @@ Route23G1PassVolcanoText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "クリムゾンバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1NoMarshText:
 	text "ゴールドバッジを"
 	line "持っている人しか"
 	cont "ここは通れないぞ！"
-	para "まだゴールドバッジを"
-	line "持っていないな！"
+	para "まだゴールドバッジ"
+	line "を持っていないな！"
 	para "ポケモンリーグへは"
 	line "必ず必要なんだ！"
 	done
@@ -264,8 +265,8 @@ Route23G1PassMarshText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "ゴールドバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1NoSoulText:
@@ -284,16 +285,17 @@ Route23G1PassSoulText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "ピンクバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1NoRainbowText:
 	text "レインボーバッジを"
 	line "持っている人しか"
 	cont "ここは通れないぞ！"
-	para "まだレインボーバッジを"
-	line "持っていないな！"
+	para "まだレインボーバッ"
+	line "ジを持っていない"
+	cont "な！"
 	para "ポケモンリーグへは"
 	line "必ず必要なんだ！"
 	done
@@ -304,16 +306,16 @@ Route23G1PassRainbowText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "レインボーバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1NoThunderText:
 	text "オレンジバッジを"
 	line "持っている人しか"
 	cont "ここは通れないぞ！"
-	para "まだオレンジバッジを"
-	line "持っていないな！"
+	para "まだオレンジバッジ"
+	line "を持っていないな！"
 	para "ポケモンリーグへは"
 	line "必ず必要なんだ！"
 	done
@@ -324,8 +326,8 @@ Route23G1PassThunderText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "オレンジバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1NoCascadeText:
@@ -344,13 +346,14 @@ Route23G1PassCascadeText:
 	cont "ここは通れないぞ！"
 	para "おおっ！"
 	line "ブルーバッジ！"
-	para "よし！"
-	line "そのまま通っていいぞ！"
+	para "よし！そのまま通っ"
+	line "ていいぞ！"
 	done
 
 Route23G1SignText:
-	text "チャンピオンロード関所"
-	line "ーポケモンリーグ"
+	text "チャンピオンロード"
+	line "関所ーポケモンリー"
+	cont "グ"
 	done
 Route23Gen1_MapEvents:
 	db 0, 0 ; filler

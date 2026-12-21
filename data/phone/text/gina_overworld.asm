@@ -55,9 +55,10 @@ GinaGiftText:
 	done
 
 GinaPackFullText:
-	text "リュックが いっぱい"
-	line "みたい だね。"
+	text "リュックが"
+	line "いっぱいみたい"
+	cont "だね。"
 
-	para "あずかって おくね。"
-	line "。"
+	para "あずかって"
+	line "おくね。。"
 	done

@@ -2,10 +2,11 @@ ArnieMonIsSoCuteText:
 	text "ぼくはいつも"
 	line "@"
 	text_ram wStringBuffer4
-	text "といっしょさ！"
+	text "といっ"
+	cont "しょさ！"
 
-	para "すごくかわいいんだ。"
-	line "大好きだよ！"
+	para "すごくかわいいん"
+	line "だ。大好きだよ！"
 	done
 
 ArnieDefeatedMonText:
@@ -22,7 +23,8 @@ ArnieLostAMonText:
 	text "ちょっと聞くけど"
 	line "@"
 	text_ram wStringBuffer4
-	text "持ってる？"
+	text "持って"
+	cont "る？"
 
 	para "全然つかまらない。"
 	line "弱点はいったい"
@@ -77,15 +79,16 @@ ArnieReminderText:
 	para "勝負しよう！ぼくは"
 	line "@"
 	text_ram wStringBuffer5
-	text "で待ってるよ！"
+	text "で待って"
+	cont "るよ！"
 	done
 
 ArnieHurryText:
 	text "もしもし？"
 	line "こないのかい？"
 
-	para "はやくないと"
-	line "ヤンヤンマのがすよ。"
+	para "はやくないとヤンヤ"
+	line "ンマのがすよ。"
 
 	para "35ばん道路へ！"
 	line "！"

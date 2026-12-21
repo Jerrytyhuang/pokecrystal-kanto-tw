@@ -24,7 +24,8 @@ WiltonAnswerPhoneNiteText:
 	text "……"
 
 	para "ああ、これは"
-	line "<PLAY_G>ではないか。"
+	line "<PLAY_G>ではない"
+	cont "か。"
 	done
 
 WiltonGreetText:
@@ -48,13 +49,13 @@ WiltonGreetNiteText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "おそくにすまないな。"
-	line "。"
+	para "おそくにすまない"
+	line "な。。"
 	done
 
 WiltonGenericText:
-	text "きみのポケモンは"
-	line "すこしそだったかな？"
+	text "きみのポケモンはす"
+	line "こしそだったかな？"
 
 	para "わしの@"
 	text_ram wStringBuffer4

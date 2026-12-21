@@ -33,9 +33,9 @@ Route18G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute18G1ASeenText:
-	text "草むらはぜんぶ"
-	line "しらべて新しい"
-	cont "ポケモンを探すんだ。"
+	text "草むらはぜんぶしら"
+	line "べて新しいポケモン"
+	cont "を探すんだ。"
 	done
 
 TrainerRoute18G1ABeatenText:
@@ -65,8 +65,8 @@ TrainerRoute18G1BAfterText:
 	done
 
 TrainerRoute18G1CSeenText:
-	text "ここはぼくの場所だ！"
-	line "でてけ！"
+	text "ここはぼくの場所"
+	line "だ！でてけ！"
 	done
 
 TrainerRoute18G1CBeatenText:

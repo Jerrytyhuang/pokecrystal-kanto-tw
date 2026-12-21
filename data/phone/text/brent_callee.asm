@@ -57,12 +57,13 @@ BrentGreetNiteText:
 
 BrentGenericText:
 	text "そういえばせんじつ"
-	line "ポケモンセンターから"
-	cont "でてきたのみたぞ。"
+	line "ポケモンセンターか"
+	cont "らでてきたのみた"
+	cont "ぞ。"
 
-	para "よく回復させて"
-	line "いるんだな。かんしん"
-	cont "するよ。"
+	para "よく回復させている"
+	line "んだな。かんしんす"
+	cont "るよ。"
 
 	para "ふふん、おれの@"
 	text_ram wStringBuffer4

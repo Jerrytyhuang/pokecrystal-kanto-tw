@@ -2,11 +2,12 @@ TiffanyMonIsAdorableText:
 	text "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "とってもかわいいって"
-	cont "おもわない？"
+	line "とってもかわいいっ"
+	cont "ておもわない？"
 
-	para "いっしょにねてるの。"
-	line "ふわふわあったかいの！"
+	para "いっしょにねてる"
+	line "の。ふわふわあった"
+	cont "かいの！"
 	done
 
 TiffanyDefeatedMonText:
@@ -16,15 +17,16 @@ TiffanyDefeatedMonText:
 	text_ram wStringBuffer4
 	text "……"
 
-	para "にピッピがやられそうに"
-	line "なったのよ！"
+	para "にピッピがやられそ"
+	line "うになったのよ！"
 
 	para "ひどくない？"
 
 	para "あのいやな"
 	line "@"
 	text_ram wStringBuffer4
-	text "だいきらい！"
+	text "だいきら"
+	cont "い！"
 	done
 
 TiffanyLostAMonText:
@@ -44,14 +46,15 @@ TiffanyLostAMonText:
 	done
 
 TiffanyBattleRematchText:
-	text "びっくりするかもだけど"
-	line "勝負してみない？"
-	cont "どうかな？"
+	text "びっくりするかもだ"
+	line "けど勝負してみな"
+	cont "い？どうかな？"
 
 	para "ピッピといっしょに"
 	line "@"
 	text_ram wStringBuffer5
-	text "でまってる。"
+	text "でまって"
+	cont "る。"
 	done
 
 TiffanyItsAwfulText:
@@ -61,7 +64,8 @@ TiffanyItsAwfulText:
 	para "たいへん！ピッピが"
 	line "もう……"
 
-	para "えっ？<PLAY_G>なの？"
+	para "えっ？<PLAY_G>な"
+	line "の？"
 
 	para "あ、ごめんね！"
 	line "あわてちゃって……"
@@ -73,8 +77,8 @@ TiffanyHangUpText:
 	done
 
 TiffanyFoundItemText:
-	text "コガネひゃっかてんで"
-	line "ピンクのリボンを"
+	text "コガネひゃっかてん"
+	line "でピンクのリボンを"
 	cont "かったんだ。"
 
 	para "かいすぎちゃっ宝"
@@ -110,8 +114,8 @@ TiffanyHurryText:
 	line "ないのかな？"
 
 	para "あなたのピッピにも"
-	line "きっとにあうとおもう"
-	cont "。"
+	line "きっとにあうとおも"
+	cont "う。"
 
 	para "はやくきてね"
 	line "@"

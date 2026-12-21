@@ -146,22 +146,24 @@ VermilionCityG1HarborSign:
 
 
 VermilionCityG1BeautyScriptText:
-	text "ここはかん今日おせんに"
-	line "気をつけてるの！"
-	para "ベトベターは毒の"
-	line "おでいで増えるそうよ！"
+	text "ここはかん今日おせ"
+	line "んに気をつけてる"
+	cont "の！"
+	para "ベトベターは毒のお"
+	line "でいで増えるそう"
+	cont "よ！"
 	done
 
 VermilionCityG1Gambler2ScriptText:
-	text "この土地に家を建てる"
-	line "予定なんだ。"
+	text "この土地に家を建て"
+	line "る予定なんだ。"
 	para "ポケモンが地面を"
 	line "ふみかためてるよ。"
 	done
 
 VermilionCityG1Sailor2ScriptText:
-	text "サントアンヌ号は"
-	line "有名なごうか客船さ。"
+	text "サントアンヌ号は有"
+	line "名なごうか客船さ。"
 	para "毎年一回クチバ港に"
 	line "寄港するんだ。"
 	done
@@ -176,20 +178,23 @@ VermilionCityG1NoticeSignText:
 	para "12番道路はねむった"
 	line "ポケモンに道を"
 	cont "ふさがれています。"
-	para "イワヤマトンネルから"
-	line "シオンへうかいを。"
+	para "イワヤマトンネルか"
+	line "らシオンへうかい"
+	cont "を。"
 	para "クチバ警察署"
 	done
 
 VermilionCityG1FanClubSignText:
-	text "ポケモン大好きクラブ"
-	line "ファンみんな大かんげい！"
+	text "ポケモン大好きクラ"
+	line "ブファンみんな大か"
+	cont "んげい！"
 	done
 
 VermilionCityG1GymSignText:
 	text "クチバポケモンジム"
 	line "リーダー マチス"
-	para "いなずまアメリカン！"
+	para "いなずまアメリカ"
+	line "ン！"
 	done
 
 VermilionCityG1HarborSignText:
@@ -209,9 +214,10 @@ VermilionCityG1FlashedTicketText:
 	done
 
 VermilionCityG1NoTicketText:
-	text "<PLAYER>はチケットを"
-	line "持っていない。"
-	para "申し訳ございません！"
+	text "<PLAYER>はチケット"
+	line "を持っていない。"
+	para "申し訳ございませ"
+	line "ん！"
 	para "チケットがない方は"
 	line "ご乗船できません。"
 	done
@@ -221,42 +227,44 @@ VermilionCityG1ShipSailedText:
 	done
 
 VermilionCityG1Gambler1Text:
-	text "港に停まっていた"
-	line "サントアンヌ号見た？"
+	text "港に停まっていたサ"
+	line "ントアンヌ号見た？"
 	done
 
 VermilionCityG1Gambler1LeftText:
-	text "サントアンヌ号はもう"
-	line "出港しちゃったよ！"
-	para "もどってくるのは来年"
-	line "だろうね。"
+	text "サントアンヌ号はも"
+	line "う出港しちゃった"
+	cont "よ！"
+	para "もどってくるのは来"
+	line "年だろうね。"
 	done
 
 VermilionCityG1MachopText:
-	text "ワンリキー「グオッ！"
-	line "ググオーッ！」"
+	text "ワンリキー「グオ"
+	line "ッ！ググオーッ！」"
 	done
 
 VermilionCityG1MachopStompText:
-	text "地面をふみかためてる。"
-	line "。"
+	text "地面をふみかためて"
+	line "る。。"
 	done
 
 VermilionCityG1JennyText:
-	text "いたずら好きの"
-	line "ゼニガメを保護したの"
+	text "いたずら好きのゼニ"
+	line "ガメを保護したの"
 	para "いいトレーナーに"
 	line "しつけてほしいの。"
 	done
 
 VermilionCityG1JennyOfferText:
-	text "オレンジバッジを！？"
-	para "きみはすごい"
-	line "トレーナーなんだね！"
-	para "いたずら好きの"
-	line "ゼニガメを保護したの"
-	para "めんどうを見てくれるかい"
-	line "？"
+	text "オレンジバッジを"
+	line "！？"
+	para "きみはすごいトレー"
+	line "ナーなんだね！"
+	para "いたずら好きのゼニ"
+	line "ガメを保護したの"
+	para "めんどうを見てくれ"
+	line "るかい？"
 	done
 
 VermilionCityG1JennyTakeText:

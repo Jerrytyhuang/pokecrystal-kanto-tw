@@ -70,14 +70,15 @@ TrainerRoute20G1ABeatenText:
 	done
 
 TrainerRoute20G1AAfterText:
-	text "あたしも ポケモンに"
-	line "のって みたいな。"
+	text "あたしも"
+	line "ポケモンにのって"
+	cont "みたいな。"
 	done
 
 TrainerRoute20G1BSeenText:
-	text "ふたごじまは"
-	line "しずかな"
-	cont "バカンスに さいこう！"
+	text "ふたごじまはしずか"
+	line "なバカンスに"
+	cont "さいこう！"
 	done
 
 TrainerRoute20G1BBeatenText:
@@ -85,14 +86,16 @@ TrainerRoute20G1BBeatenText:
 	done
 
 TrainerRoute20G1BAfterText:
-	text "この しまの したには"
-	line "おおきな どうくつが"
-	cont "あるんだよ。"
+	text "この しまの"
+	line "したにはおおきな"
+	cont "どうくつがあるんだ"
+	cont "よ。"
 	done
 
 TrainerRoute20G1CSeenText:
-	text "さかなと いっしょに"
-	line "ぷかぷか うかぶのすき"
+	text "さかなと"
+	line "いっしょにぷかぷか"
+	cont "うかぶのすき"
 	done
 
 TrainerRoute20G1CBeatenText:
@@ -115,8 +118,9 @@ TrainerRoute20G1DBeatenText:
 	done
 
 TrainerRoute20G1DAfterText:
-	text "ふたごじまは 昔"
-	line "ひとつの しまだった！"
+	text "ふたごじまは"
+	line "昔ひとつの"
+	cont "しまだった！"
 	done
 
 TrainerRoute20G1ESeenText:
@@ -129,9 +133,10 @@ TrainerRoute20G1EBeatenText:
 	done
 
 TrainerRoute20G1EAfterText:
-	text "自分 じゃなく"
-	line "ポケモンを きたえる"
-	cont "べきだったぜ！"
+	text "自分 じゃなくポケ"
+	line "モンを"
+	cont "きたえるべきだった"
+	cont "ぜ！"
 	done
 
 TrainerRoute20G1FSeenText:
@@ -141,8 +146,8 @@ TrainerRoute20G1FSeenText:
 	done
 
 TrainerRoute20G1FBeatenText:
-	text "うわっ！"
-	line "ぎょらいに あたった！"
+	text "うわっ！ぎょらいに"
+	line "あたった！"
 	done
 
 TrainerRoute20G1FAfterText:
@@ -151,9 +156,9 @@ TrainerRoute20G1FAfterText:
 	done
 
 TrainerRoute20G1GSeenText:
-	text "とりポケモンに のって"
-	line "ここまで"
-	cont "きたのよ！"
+	text "とりポケモンに"
+	line "のってここまできた"
+	cont "のよ！"
 	done
 
 TrainerRoute20G1GBeatenText:
@@ -168,8 +173,9 @@ TrainerRoute20G1GAfterText:
 	done
 
 TrainerRoute20G1HSeenText:
-	text "かれしに おおきな"
-	line "しんじゅを もらったの！"
+	text "かれしに"
+	line "おおきなしんじゅを"
+	cont "もらったの！"
 	done
 
 TrainerRoute20G1HBeatenText:
@@ -178,9 +184,10 @@ TrainerRoute20G1HBeatenText:
 	done
 
 TrainerRoute20G1HAfterText:
-	text "しんじゅを パルシェンに"
-	line "いれたら おおきく"
-	cont "なるのかな？"
+	text "しんじゅを"
+	line "パルシェンにいれた"
+	cont "ら おおきくなるの"
+	cont "かな？"
 	done
 
 TrainerRoute20G1ISeenText:
@@ -194,15 +201,17 @@ TrainerRoute20G1IBeatenText:
 	done
 
 TrainerRoute20G1IAfterText:
-	text "グレンに ある やしき"
-	line "いまは ポケモンが"
-	cont "すみついてるらしい！"
+	text "グレンに ある"
+	line "やしきいまは"
+	cont "ポケモンがすみつい"
+	cont "てるらしい！"
 	done
 
 TrainerRoute20G1JSeenText:
-	text "にしの グレンタウンに"
-	line "ポケモン研究じょ"
-	cont "が あるよ。"
+	text "にしの"
+	line "グレンタウンにポケ"
+	cont "モン研究じょが"
+	cont "あるよ。"
 	done
 
 TrainerRoute20G1JBeatenText:

@@ -412,7 +412,8 @@ _MonWasSentToText::
 	text "が"
 	line "@"
 	text_ram wOTTrademonSenderName
-	text "に おくられた。"
+	text "に おく"
+	cont "られた。"
 	done
 
 _MonNameSentToText::
@@ -496,7 +497,8 @@ _MobilePlayersMonTradeText::
 	text "の"
 	line "@"
 	text_ram wPlayerTrademonSpeciesName
-	text "効果ん ちゅう…"
+	text "交換"
+	cont "ちゅう…"
 	done
 
 _MobileTakeGoodCareOfMonText::
@@ -511,7 +513,8 @@ _MobilePlayersMonTrade2Text::
 	text "の"
 	line "@"
 	text_ram wPlayerTrademonSpeciesName
-	text "効果ん ちゅう…"
+	text "交換"
+	cont "ちゅう…"
 	done
 
 _MobileTakeGoodCareOfText::
@@ -523,7 +526,8 @@ _MobileTakeGoodCareOfText::
 
 _MobileTradeCameBackText::
 	text_ram wOTTrademonSpeciesName
-	text "が もどってきた！"
+	text "が も"
+	line "どってきた！"
 	done
 
 ; Oak's Pokémon Talk
@@ -561,8 +565,8 @@ _OPT_OakText3::
 	text_start
 	line "@"
 	text_ram wStringBuffer1
-	text "の あたりに"
-	line "いるぞ。"
+	text "の あた"
+	line "りにいるぞ。"
 	done
 
 _OPT_MaryText1::
@@ -1170,8 +1174,8 @@ _EnemyUsedOnText::
 	text "<ENEMY>は"
 	line "@"
 	text_ram wEnemyMonNickname
-	text "に つかった！"
-	cont "@"
+	text "に つ"
+	cont "かった！@"
 	text_ram wMonOrItemNameBuffer
 	text "！"
 	prompt
@@ -1295,10 +1299,11 @@ _PutCardInCardFolderText::
 
 _CardWasListedText::
 	text_ram wStringBuffer2
-	text "の カードは"
-	line "第 @"
+	text "の カー"
+	line "ドは第@"
 	text_decimal wStringBuffer1, 1, 2
-	text "ごうに とうろく。"
+	text "ごうに"
+	cont "とうろく。"
 	prompt
 
 _StartingLinkText::
@@ -1334,7 +1339,7 @@ _TradingMonForOTMonText::
 	text "@"
 	text_ram wStringBuffer2
 	text_start
-	line "を 効果んちゅう @"
+	line "を 交換ちゅう @"
 	text_ram wStringBuffer1
 	text "……"
 	done
@@ -1439,7 +1444,7 @@ Text_NPCTraded::
 	text "<PLAYER>は @"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "を 効果んした @"
+	line "を 交換した @"
 	text_ram wStringBuffer2
 	text "。@"
 	text_end
@@ -1462,11 +1467,12 @@ _NPCTradeIntroText1::
 	para "ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "と 効果んしない？"
+	text "と 交換"
+	cont "しない？"
 	done
 
 _NPCTradeCancelText1::
-	text "効果ん"
+	text "交換"
 	line "しないのか？"
 	cont "ちぇっ…"
 	done
@@ -1492,7 +1498,8 @@ _NPCTradeAfterText1::
 	text "やあ！ ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "元気 してる？"
+	text "元気 し"
+	cont "てる？"
 	done
 
 _NPCTradeIntroText2::
@@ -1508,7 +1515,8 @@ _NPCTradeIntroText2::
 	para "ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "と 効果んしない？"
+	text "と 交換"
+	cont "しない？"
 	done
 
 _NPCTradeCancelText2::
@@ -1522,8 +1530,8 @@ _NPCTradeWrongText2::
 	text "きみは"
 	line "@"
 	text_ram wStringBuffer1
-	text "もってないの？"
-	cont "ざんねん。"
+	text "もってな"
+	cont "いの？ざんねん。"
 	done
 
 _NPCTradeCompleteText2::
@@ -1546,22 +1554,25 @@ _NPCTradeAfterText2::
 
 _NPCTradeIntroText3::
 	text_ram wMonOrItemNameBuffer
-	text "かわいいけど"
-	line "もって ないんだ。"
+	text "かわいい"
+	line "けどもって"
+	cont "ないんだ。"
 
 	para "きみは"
 	line "@"
 	text_ram wStringBuffer1
-	text "もってる？"
+	text "もって"
+	cont "る？"
 
 	para "ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "と 効果んしない？"
+	text "と 交換"
+	cont "しない？"
 	done
 
 _NPCTradeCancelText3::
-	text "効果ん しないの？"
+	text "交換 しないの？"
 	line "ざんねん だなぁ…"
 	done
 
@@ -1572,7 +1583,7 @@ _NPCTradeWrongText3::
 	text "。"
 
 	para "もし もっていたら"
-	line "効果ん してね。"
+	line "交換 してね。"
 	done
 
 _NPCTradeCompleteText3::
@@ -1594,7 +1605,8 @@ _NPCTradeAfterText3::
 
 	para "きみの @"
 	text_ram wMonOrItemNameBuffer
-	text "かわいいね！"
+	text "かわいい"
+	line "ね！"
 	done
 
 _NPCTradeCompleteText4::
@@ -1603,7 +1615,7 @@ _NPCTradeCompleteText4::
 	done
 
 _NPCTradeAfterText4::
-	text "効果んって"
+	text "交換って"
 	line "不思議…"
 
 	para "まだまだ"
@@ -1845,7 +1857,8 @@ _IllRaiseYourMonText::
 	text "よし、それでは"
 	line "@"
 	text_ram wStringBuffer1
-	text "を あずかるぞ。"
+	text "を あず"
+	cont "かるぞ。"
 	prompt
 
 _ComeBackLaterText::

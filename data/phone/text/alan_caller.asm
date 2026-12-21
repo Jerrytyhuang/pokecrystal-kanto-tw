@@ -4,8 +4,8 @@ AlanGettingStrongerText:
 	text_start
 	line "つよくなったんだ"
 
-	para "すべてぼくのけいさん"
-	line "どおりさ！"
+	para "すべてぼくのけいさ"
+	line "んどおりさ！"
 	done
 
 AlanDefeatedMonText:
@@ -27,14 +27,14 @@ AlanLostAMonText:
 	text_start
 	cont "ににげられちゃった"
 
-	para "これはけいさんちがい"
-	line "だったよ……"
+	para "これはけいさんちが"
+	line "いだったよ……"
 	done
 
 AlanBattleRematchText:
-	text "あれからたくさん"
-	line "ほんをよんでじつりょく"
-	cont "もあがったんだ！"
+	text "あれからたくさんほ"
+	line "んをよんでじつりょ"
+	cont "くもあがったんだ！"
 
 	para "いまぼくは"
 	line "@"
@@ -50,8 +50,8 @@ AlanHangUpText:
 	done
 
 AlanFoundItemText:
-	text "へへへ、すてきな"
-	line "ものをひろったんだ！"
+	text "へへへ、すてきなも"
+	line "のをひろったんだ！"
 
 	para "きみにあげるよ！"
 	line "よかったら@"
@@ -69,9 +69,8 @@ AlanHaventPickedUpAnythingText:
 	done
 
 AlanReminderText:
-	text "はやく勝負"
-	line "しないとせんじゅつを"
-	cont "！"
+	text "はやく勝負しないと"
+	line "せんじゅつを！"
 
 	para "わすれちゃうよ！@"
 	text_ram wStringBuffer5

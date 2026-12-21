@@ -49,8 +49,8 @@ Route22GateG1NoBadgeText:
 	cont "ここを通れるのだ。"
 	para "まだグレーバッジを"
 	line "持っておらぬな！"
-	para "決まりは決まりだ"
-	line "通すわけにはいかぬ。"
+	para "決まりは決まりだ通"
+	line "すわけにはいかぬ。"
 	done
 
 Route22GateG1GoAheadText:

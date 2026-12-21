@@ -98,8 +98,8 @@ SilphCo6FG1Door1Script:
 
 
 TrainerSilphCo6FG1ASeenText:
-	text "おれはロケット四兄弟"
-	line "の一人だ！"
+	text "おれはロケット四兄"
+	line "弟の一人だ！"
 	done
 
 TrainerSilphCo6FG1ABeatenText:
@@ -108,16 +108,17 @@ TrainerSilphCo6FG1ABeatenText:
 	done
 
 TrainerSilphCo6FG1AAfterText:
-	text "かまわん！"
-	line "兄貴たちがきっと"
-	cont "あだを取ってくれる！"
+	text "かまわん！兄貴たち"
+	line "がきっとあだを取っ"
+	cont "てくれる！"
 	done
 
 TrainerSilphCo6FG1BSeenText:
 	text "あのにくたらしい"
 	line "社長め！"
 	para "おれをチクシ支店へ"
-	line "飛ばそうとしたんだ！"
+	line "飛ばそうとしたん"
+	cont "だ！"
 	done
 
 TrainerSilphCo6FG1BBeatenText:
@@ -141,15 +142,15 @@ TrainerSilphCo6FG1CBeatenText:
 	done
 
 TrainerSilphCo6FG1CAfterText:
-	text "正義の味方に立つなら"
-	line "悪にとっては"
-	cont "裏切り者なのさ！"
+	text "正義の味方に立つな"
+	line "ら悪にとっては裏切"
+	cont "り者なのさ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptText:
-	text "ロケット団がおしいり"
-	line "このビルを"
-	cont "せんりょうしたんだ！"
+	text "ロケット団がおしい"
+	line "りこのビルをせん"
+	cont "りょうしたんだ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptAfterText:
@@ -163,13 +164,13 @@ SilphCo6FG1SilphWorkerM2ScriptText:
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptAfterText:
-	text "わたし達こんやくしたの！"
-	line "うふふっ！"
+	text "わたし達こんやくし"
+	line "たの！うふふっ！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptText:
-	text "かれを見てよ！"
-	line "ほんとにこわがりなの！"
+	text "かれを見てよ！ほん"
+	line "とにこわがりなの！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptAfterText:
@@ -179,20 +180,20 @@ SilphCo6FG1SilphWorkerF1ScriptAfterText:
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptText:
-	text "ロケット団はポケモン"
-	line "で世界せいふくを"
+	text "ロケット団はポケモ"
+	line "ンで世界せいふくを"
 	cont "たくらんでるんだ！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptAfterText:
-	text "きみのおかげで"
-	line "ロケット団がにげたよ"
+	text "きみのおかげでロ"
+	line "ケット団がにげたよ"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptText:
-	text "やつらのねらいはきっと"
-	line "シルフ社の"
-	cont "ポケモン製品だな。"
+	text "やつらのねらいは"
+	line "きっとシルフ社のポ"
+	cont "ケモン製品だな。"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptAfterText:
@@ -208,8 +209,8 @@ SilphCo6FG1CardKeyText:
 	done
 
 SilphCo6FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーが必要だ！"
+	text "くそっ！カードキー"
+	line "が必要だ！"
 	done
 SilphCo6FGen1_MapEvents:
 	db 0, 0 ; filler

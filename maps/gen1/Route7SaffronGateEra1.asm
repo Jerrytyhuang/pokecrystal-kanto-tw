@@ -69,8 +69,9 @@ Route7GateG1TryDrinkScript:
 
 
 Route7GateG1ParchedText:
-	text "いやあ 子供！"
-	line "のどが かわいたよ！"
+	text "いやあ"
+	line "子供！のどが"
+	cont "かわいたよ！"
 	para "……"
 	line "え？ こののみもの"
 	cont "くれるのかい？"
@@ -82,19 +83,23 @@ Route7GateG1GoThroughText:
 	para "…ぷはぁっ…"
 	para "ヤマブキシティに"
 	line "いきたいなら…"
-	para "…とおって いいよ。"
-	line "ほかの けいびいんにも"
-	cont "わけて あげるよ！"
+	para "…とおって"
+	line "いいよ。ほかの"
+	cont "けいびいんにもわけ"
+	cont "て あげるよ！"
 	done
 
 Route7GateG1ThanksText:
-	text "やあ！ つめたい"
-	line "のみもの ありがとう！"
+	text "やあ！"
+	line "つめたいのみもの"
+	cont "ありがとう！"
 	done
 
 Route7GateG1ThirstyText:
-	text "みはりちゅう なんだ。"
-	para "でも のどかわいたよ！"
+	text "みはりちゅう"
+	line "なんだ。"
+	para "でも のどかわいた"
+	line "よ！"
 	para "おい、まて！"
 	line "このさきは"
 	cont "とおれないぞ。"

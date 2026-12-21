@@ -108,16 +108,16 @@ TrainerSilphCo3FG1BBeatenText:
 
 TrainerSilphCo3FG1BAfterText:
 	text "ふん……"
-	para "ロケット団に協力すれば"
-	line "ポケモンの研究を"
-	cont "させてくれるって"
+	para "ロケット団に協力す"
+	line "ればポケモンの研究"
+	cont "をさせてくれるって"
 	cont "言われたのさ！"
 	done
 
 SilphCo3FG1SilphWorkerMScriptText:
 	text "わたしはシルフ社の"
-	line "社員です。"
-	cont "どうすればいいんだ？"
+	line "社員です。どうすれ"
+	cont "ばいいんだ？"
 	done
 
 SilphCo3FG1SilphWorkerMScriptAfterText:
@@ -133,8 +133,8 @@ SilphCo3FG1CardKeyText:
 	done
 
 SilphCo3FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーが必要だ！"
+	text "くそっ！カードキー"
+	line "が必要だ！"
 	done
 SilphCo3FGen1_MapEvents:
 	db 0, 0 ; filler

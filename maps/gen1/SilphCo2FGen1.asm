@@ -108,9 +108,9 @@ TrainerSilphCo2FG1ABeatenText:
 	done
 
 TrainerSilphCo2FG1AAfterText:
-	text "シルフとロケットだん"
-	line "りょうほうではたらいて"
-	cont "いるんだぜ！"
+	text "シルフとロケットだ"
+	line "んりょうほうではた"
+	cont "らいているんだぜ！"
 	done
 
 TrainerSilphCo2FG1BSeenText:

@@ -26,9 +26,9 @@ FuchsiaMartG1MiddleAgedManScriptText:
 	done
 
 FuchsiaMartG1CooltrainerFScriptText:
-	text "スピーダーは"
-	line "ためしたか？せんとうで"
-	cont "すばやさがあがるぞ！"
+	text "スピーダーはためし"
+	line "たか？せんとうです"
+	cont "ばやさがあがるぞ！"
 	done
 FuchsiaMartEra1_MapEvents:
 	db 0, 0 ; filler

@@ -1,25 +1,26 @@
 BillPhoneMornGreetingText:
-	text "おはようございます！"
+	text "おはようございま"
+	line "す！"
 
-	para "こちらはポケモン"
-	line "あずかりシステムです！"
-	cont "。"
+	para "こちらはポケモンあ"
+	line "ずかりシステムで"
+	cont "す！。"
 	done
 
 BillPhoneDayGreetingText:
 	text "こんにちは！"
 
-	para "こちらはポケモン"
-	line "あずかりシステムです！"
-	cont "。"
+	para "こちらはポケモンあ"
+	line "ずかりシステムで"
+	cont "す！。"
 	done
 
 BillPhoneNiteGreetingText:
 	text "こんばんは！"
 
-	para "こちらはポケモン"
-	line "あずかりシステムです！"
-	cont "。"
+	para "こちらはポケモンあ"
+	line "ずかりシステムで"
+	cont "す！。"
 	done
 
 BillPhoneGenericText:
@@ -27,7 +28,8 @@ BillPhoneGenericText:
 	line "しょうか？"
 
 	para "<PLAY_G>ですか？"
-	line "しょうしょうおまちを…"
+	line "しょうしょうおまち"
+	cont "を…"
 
 	para "<……>"
 	line "<……>"
@@ -36,54 +38,59 @@ BillPhoneGenericText:
 BillPhoneNotFullText:
 	text "おまたせしました！"
 
-	para "<PLAY_G>のボックスは"
-	line "あと@"
+	para "<PLAY_G>のボックス"
+	line "はあと@"
 	text_ram wStringBuffer3
-	text "ひきの"
-	cont "ポケモンが入りますよ。"
+	text "ひきのポ"
+	cont "ケモンが入ります"
+	cont "よ。"
 
-	para "じゃんじゃんつかまえて"
-	line "くださいね！"
+	para "じゃんじゃんつかま"
+	line "えてくださいね！"
 	done
 
 BillPhoneNearlyFullText:
 	text "おまたせしました！"
 
-	para "<PLAY_G>のボックスは"
-	line "あと@"
+	para "<PLAY_G>のボックス"
+	line "はあと@"
 	text_ram wStringBuffer3
 	text "ひきしか"
 	cont "入りませんよ。"
 
 	para "そろそろボックスを"
-	line "かえたほうがいいよ。"
+	line "かえたほうがいい"
+	cont "よ。"
 	done
 
 BillPhoneFullText:
 	text "おまたせしました！"
 
-	para "<PLAY_G>のボックスは"
-	line "いっぱいです！"
+	para "<PLAY_G>のボックス"
+	line "はいっぱいです！"
 
-	para "もっとつかまえるなら"
-	line "ボックスをかえて"
+	para "もっとつかまえるな"
+	line "らボックスをかえて"
 	cont "くださいね。"
 	done
 
 BillPhoneNewlyFullText:
 	text "やあ、<PLAY_G>か？"
-	line "オレだ、マサキだよ！"
+	line "オレだ、マサキだ"
+	cont "よ！"
 
 	para "いつもシステムを"
 	line "いつもサンキュ！"
 
-	para "さっきおくったやつで"
-	line "ボックスがいっぱいに"
-	cont "なっちまったぞ。"
+	para "さっきおくったやつ"
+	line "でボックスがいっぱ"
+	cont "いになっちまった"
+	cont "ぞ。"
 
-	para "もっとつかまえるなら"
-	line "ボックスをかえてからに"
-	cont "してくれよな。"
+	para "もっとつかまえるな"
+	line "らボックスをかえて"
+	cont "からにしてくれよ"
+	cont "な。"
 
 	para "じゃあ、またな！"
 	done

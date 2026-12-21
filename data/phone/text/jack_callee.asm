@@ -4,7 +4,8 @@ JackAnswerPhoneText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "おはよう、<PLAY_G>！"
+	para "おはよう、"
+	line "<PLAY_G>！"
 	done
 
 JackAnswerPhoneDayText:
@@ -61,8 +62,9 @@ JackGenericText:
 	para "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "こうきしんがつよくて"
+	line "こうきしんがつよく"
+	cont "て"
 
-	para "こまってるよ。ぼくに"
-	line "にたのかなあ……"
+	para "こまってるよ。ぼく"
+	line "ににたのかなあ……"
 	done

@@ -71,10 +71,9 @@ Route8GateG1TryDrinkScript:
 Route8GateG1ParchedText:
 	text "ああ、ぼうず！"
 	line "のどがカラカラだ！"
-	para "……"
-	line "えっ？そののみものを"
-	cont "くれるのか？"
-	cont "ありがとうよ！"
+	para "……えっ？そののみも"
+	line "のをくれるのか？あ"
+	cont "りがとうよ！"
 	done
 
 Route8GateG1GoThroughText:
@@ -83,17 +82,18 @@ Route8GateG1GoThroughText:
 	para "ヤマブキシティに"
 	line "いきたいのか……"
 	para "……とおっていいぞ。"
-	line "ほかのけいびいんにも"
-	cont "わけてやるよ！"
+	line "ほかのけいびいんに"
+	cont "もわけてやるよ！"
 	done
 
 Route8GateG1ThanksText:
-	text "おう、つめたいのみもの"
-	line "ありがとうな！"
+	text "おう、つめたいのみ"
+	line "ものありがとうな！"
 	done
 
 Route8GateG1ThirstyText:
-	text "けいびちゅうなんだ。"
+	text "けいびちゅうなん"
+	line "だ。"
 	para "のどがかわいたぜ！"
 	para "おい、まて、"
 	line "このみちは"

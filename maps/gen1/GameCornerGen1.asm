@@ -251,46 +251,52 @@ GameCornerG1SomeonesKeysScriptText:
 
 GameCornerG1Beauty1ScriptText:
 	text "ようこそ！"
-	para "コインは となりで"
-	line "けいひんと効果んできる。"
+	para "コインは"
+	line "となりでけいひんと"
+	cont "交換できる。"
 	done
 
 GameCornerG1Man1ScriptText:
 	text "しーっ しずかに。"
-	para "ここは ロケット団が"
-	line "やっているらしいぜ。"
+	para "ここは"
+	line "ロケット団がやって"
+	cont "いるらしいぜ。"
 	done
 
 GameCornerG1Beauty2ScriptText:
-	text "台ごとにあたりやすさが"
-	line "ちがうきがするんだよ。"
+	text "台ごとにあたりやす"
+	line "さがちがうきがする"
+	cont "んだよ。"
 	done
 
 GameCornerG1WomanScriptText:
-	text "たのしくてたまらない！"
+	text "たのしくてたまらな"
+	line "い！"
 	done
 
 GameCornerG1GamblerScriptText:
-	text "ギャンブルはこわいぞ！"
-	line "すぐ はまっちまう！"
+	text "ギャンブルはこわい"
+	line "ぞ！すぐ"
+	cont "はまっちまう！"
 	done
 
 GameCornerG1GymGuideText:
 	text "おい！"
 	para "チャンピオンめ！"
-	line "もっと 大事なことが"
-	cont "あるだろう！"
-	para "タマムシのリーダーは"
-	line "エリカだ！"
-	cont "くさポケモンを 使う"
-	cont "！"
+	line "もっと"
+	cont "大事なことがあるだ"
+	cont "ろう！"
+	para "タマムシのリーダー"
+	line "はエリカだ！くさポ"
+	cont "ケモンを 使う！"
 	para "おっとり みえても"
 	line "ゆだんするなよ！"
 	done
 
 GameCornerG1GymGuideWonText:
-	text "コインで レアな"
-	line "ポケモンがもらえるんだ"
+	text "コインで"
+	line "レアなポケモンがも"
+	cont "らえるんだ"
 	para "でも ぜんぜん"
 	line "かてないんだよな！"
 	done
@@ -301,8 +307,8 @@ GameCornerG1Guru1AskText:
 	done
 
 GameCornerG1Got10Text:
-	text "<PLAYER>は"
-	line "コイン10まいもらった！"
+	text "<PLAYER>はコイン10"
+	line "まいもらった！"
 	done
 
 GameCornerG1DontNeedText:
@@ -316,35 +322,39 @@ GameCornerG1Guru1AfterText:
 	done
 
 GameCornerG1Man2AskText:
-	text "どうした？"
-	line "コインが ほしいのか？"
+	text "どうした？コインが"
+	line "ほしいのか？"
 	done
 
 GameCornerG1Got20Text:
-	text "<PLAYER>は"
-	line "コイン20まいもらった！"
+	text "<PLAYER>はコイン20"
+	line "まいもらった！"
 	done
 
 GameCornerG1LotsOfCoinsText:
-	text "コインなら いっぱい"
-	line "もってるじゃないか！"
+	text "コインなら"
+	line "いっぱいもってる"
+	cont "じゃないか！"
 	done
 
 GameCornerG1Man2AfterText:
-	text "ちくしょう！ ほしい"
-	line "ポケモンまで コインが"
-	cont "まだまだ たりない！"
+	text "ちくしょう！"
+	line "ほしいポケモンまで"
+	cont "コインがまだまだ"
+	cont "たりない！"
 	done
 
 GameCornerG1Guru2AskText:
-	text "なんだよ？"
-	line "きが ちるじゃないか！"
-	cont "これやるからあっちいけ"
+	text "なんだよ？きが"
+	line "ちるじゃないか！こ"
+	cont "れやるからあっちい"
+	cont "け"
 	done
 
 GameCornerG1OwnCoinsText:
-	text "自分で コインを"
-	line "もってるじゃないか！"
+	text "自分で"
+	line "コインをもってる"
+	cont "じゃないか！"
 	done
 
 GameCornerG1Guru2AfterText:
@@ -353,13 +363,14 @@ GameCornerG1Guru2AfterText:
 	done
 
 GameCornerG1NoCoinCaseText:
-	text "コインケースがないぞ！"
+	text "コインケースがない"
+	line "ぞ！"
 	done
 
 GameCornerG1RocketSeenText:
-	text "ポスターを見張ってる。"
-	line "あっちへいけ！"
-	cont "！"
+	text "ポスターを見張って"
+	line "る。あっちへいけ"
+	cont "！！"
 	done
 
 GameCornerG1RocketBeatenText:
@@ -367,16 +378,18 @@ GameCornerG1RocketBeatenText:
 	prompt
 
 GameCornerG1RocketAfterText:
-	text "アジトがみつかるかも！"
-	line "いそいで ボスに"
-	cont "ほうこく しなくては！"
+	text "アジトがみつかるか"
+	line "も！いそいで"
+	cont "ボスにほうこく"
+	cont "しなくては！"
 	done
 
 GameCornerG1SwitchText:
 	text "おやっ！"
-	para "ポスターの うしろに"
-	line "スイッチが ある！？"
-	cont "おしてみよう！"
+	para "ポスターの"
+	line "うしろにスイッチが"
+	cont "ある！？おしてみよ"
+	cont "う！"
 	done
 GameCornerGen1_MapEvents:
 	db 0, 0 ; filler

@@ -650,8 +650,9 @@ RocketBaseLancePostBattleText:
 	done
 
 RocketBaseLancePowerOffText:
-	text "すまない、<PLAY_G>。"
-	line "きみがつよかっ宝"
+	text "すまない、"
+	line "<PLAY_G>。きみがつ"
+	cont "よかっ宝"
 
 	para "うしろでみていた"
 	line "だけなんだ。"

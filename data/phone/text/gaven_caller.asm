@@ -5,11 +5,11 @@ GavenMonGreaterThanImaginedText:
 	line "おもっていたよりも"
 	cont "ずっとすごいんだ。"
 
-	para "あれいじょうの"
-	line "すばらしいポケモンは"
-	cont "@"
+	para "あれいじょうのすば"
+	line "らしいポケモンは@"
 	text_ram wStringBuffer4
-	text "いないかもな。"
+	text "いないか"
+	cont "もな。"
 	done
 
 GavenDefeatedMonText:
@@ -19,13 +19,13 @@ GavenDefeatedMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "をたおしたんだ。あんな"
-	line "強い@"
+	para "をたおしたんだ。あ"
+	line "んな強い@"
 	text_ram wStringBuffer4
 	text "……"
 
-	para "はじめてみたよ。"
-	line "みのがせないやつだ。"
+	para "はじめてみたよ。み"
+	line "のがせないやつだ。"
 	cont "ゆだんできないな。"
 	done
 
@@ -36,12 +36,12 @@ GavenLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "にがしちゃったんだ。"
-	line "。"
+	para "にがしちゃったん"
+	line "だ。。"
 
 	para "いっぽまちがえると"
-	line "ぜんぶパーだ……"
-	cont "きみもきをつけろよ。"
+	line "ぜんぶパーだ……きみ"
+	cont "もきをつけろよ。"
 	done
 
 GavenBattleRematchText:
@@ -57,17 +57,20 @@ GavenBattleRematchText:
 	done
 
 GavenHangUpText:
-	text "よし、またあとでな！"
+	text "よし、またあとで"
+	line "な！"
 	done
 
 GavenHangUpNotThursdayText:
-	text "どうやってきみに"
-	line "勝つかかんがえてるよ。"
+	text "どうやってきみに勝"
+	line "つかかんがえてる"
+	cont "よ。"
 	done
 
 GavenReminderText:
-	text "<PLAY_G>、どうした？"
-	line "まだこないのか？"
+	text "<PLAY_G>、どうし"
+	line "た？まだこないの"
+	cont "か？"
 
 	para "おれは@"
 	text_ram wStringBuffer5

@@ -15,28 +15,29 @@ SafariOfficeG1SafariZoneWorker3Script:
 	jumptextfaceplayer SafariOfficeG1SafariZoneWorker3ScriptText
 
 SafariOfficeG1SafariZoneWorker1ScriptText:
-	text "えんちょうのあだなは"
-	line "ヤドンなんだ。"
-	para "ヤドンみたいに"
-	line "ぼんやりした"
-	cont "かおをしてるからさ！"
+	text "えんちょうのあだな"
+	line "はヤドンなんだ。"
+	para "ヤドンみたいにぼん"
+	line "やりしたかおをして"
+	cont "るからさ！"
 	done
 
 SafariOfficeG1SafariZoneWorker2ScriptText:
 	text "ヤドンえんちょうは"
-	line "ポケモンにくわしいんだ"
-	cont "ぜつめつした"
-	para "めずらしいカセキまで"
-	line "もってるらしいぞ！"
-	cont "えんちょうはきたけど"
+	line "ポケモンにくわしい"
+	cont "んだぜつめつした"
+	para "めずらしいカセキま"
+	line "でもってるらしい"
+	cont "ぞ！えんちょうはき"
+	cont "たけど"
 	done
 
 SafariOfficeG1SafariZoneWorker3ScriptText:
 	text "なにをいってるか"
 	line "わからなかったよ。"
 	cont "はなしかたが"
-	para "ちょっとへんなんだな！"
-	line "本当に。"
+	para "ちょっとへんなんだ"
+	line "な！本当に。"
 	done
 SafariOfficeEra1_MapEvents:
 	db 0, 0 ; filler

@@ -55,16 +55,20 @@ PokemonTower5FG1Nugget:
 	itemball NUGGET
 
 PokemonTower5FG1PurifiedText:
-	text "きよめられた まもりの"
-	line "くうきに つつまれた！"
-	para "<PLAYER>の ポケモンは"
-	line "すっかり元気になった！"
+	text "きよめられた"
+	line "まもりのくうきに"
+	cont "つつまれた！"
+	para "<PLAYER>の"
+	line "ポケモンはすっかり"
+	cont "元気になった！"
 	done
 
 PokemonTower5FG1ChannelerScriptText:
-	text "子供よ こっちへ！"
-	line "しろいまほうで ここを"
-	cont "ふういん したのじゃ！"
+	text "子供よ"
+	line "こっちへ！しろいま"
+	cont "ほうで"
+	cont "ここをふういん"
+	cont "したのじゃ！"
 	para "ここで やすんで"
 	line "いきなさい！"
 	done

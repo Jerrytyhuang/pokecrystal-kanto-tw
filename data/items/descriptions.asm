@@ -768,7 +768,7 @@ MachinePartDesc:
 	next "機械の部品。@"
 
 EggTicketDesc:
-	db   "コガネの効果ん所で"
+	db   "コガネの交換所で"
 	next "使える。@"
 
 LostItemDesc:

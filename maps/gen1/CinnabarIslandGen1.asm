@@ -46,22 +46,23 @@ CinnabarIslandG1StepDownMovement:
 
 
 CinnabarIslandG1GirlScriptText:
-	text "グレンジムの カツラは"
-	line "かわりもので"
-	cont "ここに 何十年も"
-	cont "すんでいるんだよ。"
+	text "グレンジムの"
+	line "カツラはかわりもの"
+	cont "でここに"
+	cont "何十年もすんでいる"
+	cont "んだよ。"
 	done
 
 CinnabarIslandG1GamblerScriptText:
-	text "かがくしゃが もえた"
-	line "たてもので"
-	cont "実験を しているよ。"
+	text "かがくしゃが"
+	line "もえたたてもので実"
+	cont "験を しているよ。"
 	done
 
 CinnabarIslandG1SignText:
-	text "グレンタウン"
-	line "あつい じょうねつの"
-	cont "ほのおの まち"
+	text "グレンタウンあつい"
+	line "じょうねつのほのお"
+	cont "の まち"
 	done
 
 CinnabarIslandG1PokemonLabSignText:
@@ -76,7 +77,8 @@ CinnabarIslandG1GymSignText:
 	done
 
 CinnabarIslandG1DoorLockedText:
-	text "カギが かかっている…"
+	text "カギが"
+	line "かかっている…"
 	done
 CinnabarIslandGen1_MapEvents:
 	db 0, 0 ; filler

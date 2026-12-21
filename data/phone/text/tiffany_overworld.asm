@@ -20,8 +20,8 @@ TiffanyAskNumber2Text:
 	done
 
 TiffanyNumberAcceptedText:
-	text "わたしのピッピ"
-	line "とってもかわいいでしょ"
+	text "わたしのピッピとっ"
+	line "てもかわいいでしょ"
 	done
 
 TiffanyNumberDeclinedText:

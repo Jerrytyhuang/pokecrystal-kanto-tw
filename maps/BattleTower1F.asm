@@ -730,7 +730,8 @@ Text_AMonLevelExceeds:
 	line "。"
 	cont "手持ちにレベル@"
 	text_decimal wScriptVar, 1, 3
-	text "より上のポケモンが"
+	text "より上のポケ"
+	cont "モンが"
 	done
 
 Text_MayNotEnterABattleRoomUnderL70:

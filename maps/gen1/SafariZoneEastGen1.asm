@@ -31,9 +31,11 @@ SafariEastG1RestHouseSignText:
 	done
 
 SafariEastG1TrainerTipsText:
-	text "トレーナーの ヒント"
-	para "園内の 道具は"
-	line "ひろった もんがちだ！"
+	text "トレーナーの"
+	line "ヒント"
+	para "園内の"
+	line "道具はひろった"
+	cont "もんがちだ！"
 	done
 
 SafariEastG1SignText:

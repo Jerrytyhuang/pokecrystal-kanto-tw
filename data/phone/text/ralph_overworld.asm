@@ -1,16 +1,18 @@
 RalphAskNumber1Text:
-	text "いまどきのわかものは"
-	line "つりをしないのか？"
+	text "いまどきのわかもの"
+	line "はつりをしないの"
+	cont "か？"
 
-	para "つりをしているとたまに"
-	line "めずらしいポケモンが…"
+	para "つりをしているとた"
+	line "まにめずらしいポケ"
+	cont "モンが…"
 
-	para "わかものはこういうの"
-	line "がすきなんだろ？"
+	para "わかものはこういう"
+	line "のがすきなんだろ？"
 
-	para "番号を効果ん"
-	line "しないか？見つけたら"
-	cont "教えてやるぞ。"
+	para "番号を交換しない"
+	line "か？見つけたら教え"
+	cont "てやるぞ。"
 	done
 
 RalphAskNumber2Text:
@@ -20,27 +22,30 @@ RalphAskNumber2Text:
 	done
 
 RalphNumberAcceptedText:
-	text "よし、めずらしいのを"
-	line "見つけたられんらく"
+	text "よし、めずらしいの"
+	line "を見つけたられんら"
+	cont "く"
 
 	para "してやるからな。"
 	line "わすれないぞ！"
 	done
 
 RalphNumberDeclinedText:
-	text "おお……自分の"
-	line "子供にも番号"
-	cont "教えてもらえんのに…"
+	text "おお……自分の子供に"
+	line "も番号教えてもらえ"
+	cont "んのに…"
 
-	para "いまどきのわかものは"
-	line "みんなこうなのか？"
+	para "いまどきのわかもの"
+	line "はみんなこうなの"
+	cont "か？"
 	done
 
 RalphPhoneFullText:
-	text "いっぱいみたいだな。"
+	text "いっぱいみたいだ"
+	line "な。"
 
-	para "いまどきはみんな"
-	line "ポケギアをもっている"
+	para "いまどきはみんなポ"
+	line "ケギアをもっている"
 	cont "んだな。"
 	done
 

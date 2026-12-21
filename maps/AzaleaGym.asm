@@ -179,7 +179,7 @@ BugsyText_HiveBadgeSpeech:
 	line "効果を知ってる？"
 	para "レベル30以下の"
 	line "ポケモンが"
-	para "効果んしたものも"
+	para "交換したものも"
 	line "言うことを聞くよ。"
 	para "いあいぎりを"
 	line "せんとうの外でも"

@@ -1,7 +1,7 @@
 ParryAskNumber1Text:
-	text "うわ、すごいこうげき"
-	line "だったな！ぜひまた"
-	cont "あいたいものだ！"
+	text "うわ、すごいこうげ"
+	line "きだったな！ぜひま"
+	cont "たあいたいものだ！"
 
 	para "番号を教えて"
 	line "くれないか？"
@@ -14,33 +14,38 @@ ParryAskNumber2Text:
 	done
 
 ParryNumberAcceptedText:
-	text "たたかいたくなったら"
-	line "電話するぜ！"
+	text "たたかいたくなった"
+	line "ら電話するぜ！"
 	done
 
 ParryNumberDeclinedText:
-	text "ダメか？かまわんよ。"
+	text "ダメか？かまわん"
+	line "よ。"
 
 	para "ハッキリことわられ"
-	line "るとせいせいするな！"
+	line "るとせいせいする"
+	cont "な！"
 
-	para "たたかいたくなったら"
-	line "いつでもここにいるぞ。"
+	para "たたかいたくなった"
+	line "らいつでもここにい"
+	cont "るぞ。"
 	done
 
 ParryPhoneFullText:
 	text "おや？電話ちょうに"
-	line "あきがないみたいだな。"
-	cont "はいりきらないぞ。"
+	line "あきがないみたいだ"
+	cont "な。はいりきらない"
+	cont "ぞ。"
 	done
 
 ParryRematchText:
-	text "おっ、ぼうずがきた！"
-	line "いくぜ！"
+	text "おっ、ぼうずがき"
+	line "た！いくぜ！"
 
 	para "おれのかんがえない"
-	line "ぜんりょくアタックを"
-	cont "うけるかくごはあるか？"
+	line "ぜんりょくアタック"
+	cont "をうけるかくごはあ"
+	cont "るか？"
 	done
 
 ParryPackFullText:
@@ -52,8 +57,9 @@ ParryPackFullText:
 	done
 
 ParryRematchGiftText:
-	text "うむ、やはりおまえは"
-	line "ひとあじちがうな。"
+	text "うむ、やはりおまえ"
+	line "はひとあじちがう"
+	cont "な。"
 
 	para "もっとわかいう力"
 	line "ポケモンをはじめて"

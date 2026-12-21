@@ -2,8 +2,9 @@ GinaGettingInSyncWithMonText:
 	text "わたしと @"
 	text_ram wStringBuffer4
 	text_start
-	line "の いきが ぴったり"
-	cont "あうように なったの。"
+	line "の いきが"
+	cont "ぴったりあうように"
+	cont "なったの。"
 	done
 
 GinaDefeatedMonText:
@@ -13,8 +14,9 @@ GinaDefeatedMonText:
 	text "と"
 	cont "戦って かったよ！"
 
-	para "だんだん ちょうしが"
-	line "でてきた みたい！"
+	para "だんだん"
+	line "ちょうしがでてきた"
+	cont "みたい！"
 	done
 
 GinaLostAMonText:
@@ -25,8 +27,9 @@ GinaLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "つかまえ られないの…"
-	line "くやしい なぁ…"
+	para "つかまえ"
+	line "られないの…くやし"
+	cont "い なぁ…"
 	done
 
 GinaBattleRematchText:
@@ -44,23 +47,25 @@ GinaBattleRematchText:
 	done
 
 GinaHangUpText:
-	text "バイバイ！ またね！"
+	text "バイバイ！"
+	line "またね！"
 	done
 
 GinaRocketTakeoverRumorText:
-	text "ロケットだん の こと"
-	line "きいた？"
+	text "ロケットだん の"
+	line "こときいた？"
 
-	para "コガネの ラジオとうが"
-	line "のっとられた のよ。"
+	para "コガネの"
+	line "ラジオとうがのっと"
+	cont "られた のよ。"
 
 	para "なかの ひとたち"
 	line "大事ょうぶ かな？"
 	done
 
 GinaFoundItemText:
-	text "今日ね、すごいものを"
-	line "ひろった のよ。"
+	text "今日ね、すごいもの"
+	line "をひろった のよ。"
 
 	para "あげたくて"
 	line "電話 したの！"
@@ -73,11 +78,12 @@ GinaFoundItemText:
 	done
 
 GinaHaventFoundAnythingYetText:
-	text "ごめんね、まだ"
-	line "なにもひろってないの…"
+	text "ごめんね、まだなに"
+	line "もひろってないの…"
 
-	para "見つけたら ぜったい"
-	line "あげる からね！"
+	para "見つけたら"
+	line "ぜったいあげる"
+	cont "からね！"
 	done
 
 GinaReminderText:
@@ -93,9 +99,10 @@ GinaReminderText:
 	done
 
 GinaComePickUpText:
-	text "プレゼントあげたくて"
-	line "もう まちきれないよ！"
-	cont "はやくとりにきて！"
+	text "プレゼントあげたく"
+	line "てもう"
+	cont "まちきれないよ！は"
+	cont "やくとりにきて！"
 
 	para "場所は @"
 	text_ram wStringBuffer5

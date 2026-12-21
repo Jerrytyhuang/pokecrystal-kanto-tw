@@ -64,7 +64,7 @@ Route15G1Sign:
 	jumptext Route15G1SignText
 
 TrainerRoute15G1ASeenText:
-	text "効果んしたばかりの"
+	text "交換したばかりの"
 	line "ポケモンを"
 	cont "ためさせてくれ！"
 	done
@@ -75,11 +75,12 @@ TrainerRoute15G1ABeatenText:
 	done
 
 TrainerRoute15G1AAfterText:
-	text "効果んでえた"
-	line "ポケモンは"
-	cont "名前をかえられない。"
-	para "もとのトレーナーしか"
-	line "かえられないんだ。"
+	text "交換でえたポケモン"
+	line "は名前をかえられな"
+	cont "い。"
+	para "もとのトレーナーし"
+	line "かかえられないん"
+	cont "だ。"
 	done
 
 TrainerRoute15G1BSeenText:
@@ -94,9 +95,9 @@ TrainerRoute15G1BBeatenText:
 	done
 
 TrainerRoute15G1BAfterText:
-	text "ぼうそうぞくって"
-	line "こわいのよね、"
-	cont "みためもらんぼうだし！"
+	text "ぼうそうぞくってこ"
+	line "わいのよね、みため"
+	cont "もらんぼうだし！"
 	done
 
 TrainerRoute15G1CSeenText:
@@ -128,8 +129,8 @@ TrainerRoute15G1DBeatenText:
 
 TrainerRoute15G1DAfterText:
 	text "じしんなどのワザは"
-	line "とりにはきかないって"
-	cont "しってるかい？"
+	line "とりにはきかないっ"
+	cont "てしってるかい？"
 	done
 
 TrainerRoute15G1ESeenText:
@@ -167,8 +168,8 @@ TrainerRoute15G1FAfterText:
 
 TrainerRoute15G1GSeenText:
 	text "おいガキ！こいよ！"
-	line "こいつらを"
-	cont "てにいれたばかりさ！"
+	line "こいつらをてにいれ"
+	cont "たばかりさ！"
 	done
 
 TrainerRoute15G1GBeatenText:
@@ -177,10 +178,10 @@ TrainerRoute15G1GBeatenText:
 	done
 
 TrainerRoute15G1GAfterText:
-	text "じんせいいちどきり、"
-	line "わるものとして"
-	cont "いきるんだ！"
-	cont "ロケットだんばんざい！"
+	text "じんせいいちどき"
+	line "り、わるものとして"
+	cont "いきるんだ！ロケッ"
+	cont "トだんばんざい！"
 	done
 
 TrainerRoute15G1HSeenText:
@@ -200,18 +201,19 @@ TrainerRoute15G1HAfterText:
 	done
 
 TrainerRoute15G1ISeenText:
-	text "かっこいいものって？"
-	line "ポケモン効果んだ！"
+	text "かっこいいものっ"
+	line "て？ポケモン交換"
+	cont "だ！"
 	done
 
 TrainerRoute15G1IBeatenText:
-	text "効果んって"
+	text "交換って"
 	line "いっただろ！"
 	done
 
 TrainerRoute15G1IAfterText:
 	text "いつも友達と"
-	line "効果んしてるんだ！"
+	line "交換してるんだ！"
 	done
 
 TrainerRoute15G1JSeenText:
@@ -230,8 +232,8 @@ TrainerRoute15G1JAfterText:
 	done
 
 Route15G1SignText:
-	text "15ばん道路"
-	line "にし セキチクシティ"
+	text "15ばん道路にし"
+	line "セキチクシティ"
 	done
 Route15Gen1_MapEvents:
 	db 0, 0 ; filler

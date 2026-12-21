@@ -28,13 +28,15 @@ Route16Gate2FG1LittleGirlScriptText:
 	done
 
 Route16Gate2FG1LeftBinocularsText:
-	text "ぼうえん今日をみた。"
+	text "ぼうえん今日をみ"
+	line "た。"
 	para "タマムシデパート"
 	line "がみえる！"
 	done
 
 Route16Gate2FG1RightBinocularsText:
-	text "ぼうえん今日をみた。"
+	text "ぼうえん今日をみ"
+	line "た。"
 	para "ながいうみの"
 	line "みちがある！"
 	done

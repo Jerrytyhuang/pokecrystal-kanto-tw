@@ -13,8 +13,9 @@ Route15Gate1FG1GuardScript:
 Route15Gate1FG1GuardScriptText:
 	text "ずかんを"
 	line "つくってるの？"
-	para "オーキド博士の 助手が"
-	line "ここに きたよ。"
+	para "オーキド博士の"
+	line "助手がここに"
+	cont "きたよ。"
 	done
 Route15Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

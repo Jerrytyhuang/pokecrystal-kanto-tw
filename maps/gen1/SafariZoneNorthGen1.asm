@@ -30,8 +30,8 @@ SafariNorthG1RestHouseSignText:
 
 SafariNorthG1TrainerTips1Text:
 	text "おたずねもの"
-	para "園長が落とした"
-	line "金の入れ歯を探して！"
+	para "園長が落とした金の"
+	line "入れ歯を探して！"
 	para "園長より"
 	done
 
@@ -47,9 +47,9 @@ SafariNorthG1TrainerTips2Text:
 
 SafariNorthG1TrainerTips3Text:
 	text "トレーナーへの助言"
-	para "秘密ハウスを見つけて"
-	line "無料でひでんマシンを"
-	cont "もらおう！"
+	para "秘密ハウスを見つけ"
+	line "て無料でひでんマシ"
+	cont "ンをもらおう！"
 	done
 SafariZoneNorthGen1_MapEvents:
 	db 0, 0 ; filler

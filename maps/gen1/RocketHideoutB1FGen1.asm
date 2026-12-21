@@ -58,9 +58,10 @@ RocketHideoutB1FHyperPotion:
 	itemball HYPER_POTION
 
 TrainerHideoutB1FRocket1SeenText:
-	text "なんだ きみは？"
-	line "どうやって"
-	cont "ここに はいったんだ？"
+	text "なんだ"
+	line "きみは？どうやって"
+	cont "ここに"
+	cont "はいったんだ？"
 	done
 
 TrainerHideoutB1FRocket1BeatenText:
@@ -83,8 +84,8 @@ TrainerHideoutB1FRocket2BeatenText:
 	done
 
 TrainerHideoutB1FRocket2AfterText:
-	text "こぞう、ここから"
-	line "にがしは しないぞ！"
+	text "こぞう、ここからに"
+	line "がしは しないぞ！"
 	done
 
 TrainerHideoutB1FRocket3SeenText:
@@ -96,8 +97,8 @@ TrainerHideoutB1FRocket3BeatenText:
 	done
 
 TrainerHideoutB1FRocket3AfterText:
-	text "シルフスコープ？"
-	line "どこに あるかなんて"
+	text "シルフスコープ？ど"
+	line "こに あるかなんて"
 	cont "しるかよ！"
 	done
 
@@ -112,8 +113,9 @@ TrainerHideoutB1FRocket4BeatenText:
 
 TrainerHideoutB1FRocket4AfterText:
 	text "わかった、話すよ！"
-	line "エレベーターに のれば"
-	cont "ボスに あえるぞ！"
+	line "エレベーターに"
+	cont "のればボスに"
+	cont "あえるぞ！"
 	done
 
 TrainerHideoutB1FRocket5SeenText:

@@ -90,63 +90,71 @@ SaffronCityG1Rocket3ScriptText:
 	done
 
 SaffronCityG1Rocket4ScriptText:
-	text "ヤマブキシティは"
-	line "ロケットだんのものだ！"
+	text "ヤマブキシティはロ"
+	line "ケットだんのもの"
+	cont "だ！"
 	done
 
 SaffronCityG1Rocket5ScriptText:
 	text "悪いことをしてると"
-	line "いきているってかんじさ"
+	line "いきているってかん"
+	cont "じさ"
 	done
 
 SaffronCityG1Rocket6ScriptText:
-	text "いてっ！"
-	line "まえをみてあるけよ！"
+	text "いてっ！まえをみて"
+	line "あるけよ！"
 	done
 
 SaffronCityG1Rocket7ScriptText:
-	text "シルフをてにいれれば"
-	line "世界じゅうのポケモン"
-	cont "をあやつれるんだ！"
-	cont "一人だけでロケット"
+	text "シルフをてにいれれ"
+	line "ば世界じゅうのポケ"
+	cont "モンをあやつれるん"
+	cont "だ！一人だけでロ"
+	cont "ケット"
 	done
 
 SaffronCityG1ScientistScriptText:
-	text "だんをおいはらったの？"
-	line "すごすぎるわ！"
-	cont "やった！ロケットだんが"
+	text "だんをおいはらった"
+	line "の？すごすぎるわ！"
+	cont "やった！ロケットだ"
+	cont "んが"
 	done
 
 SaffronCityG1SilphWorkerMScriptText:
-	text "いなくなった！"
-	line "これでまた安心して"
-	cont "でかけられるわ！"
-	cont "みんなヤマブキシティに"
+	text "いなくなった！これ"
+	line "でまた安心してでか"
+	cont "けられるわ！みんな"
+	cont "ヤマブキシティに"
 	done
 
 SaffronCityG1SilphWorkerFScriptText:
-	text "もどってくるだろうな。"
-	line "シルフのニュースをみて"
-	cont "ピジョットでとんできた"
+	text "もどってくるだろう"
+	line "な。シルフのニュー"
+	cont "スをみてピジョット"
+	cont "でとんできた"
 	done
 
 SaffronCityG1GentlemanScriptText:
 	text "もうおわったのか？"
-	line "しゅざいのタイミングを"
-	cont "のがしたよ。"
-	para "ピジョット「ピピーー！"
-	line "ロケットだんのボスが"
-	cont "のがしたよ。"
+	line "しゅざいのタイミン"
+	cont "グをのがしたよ。"
+	para "ピジョット「ピピ"
+	line "ーー！ロケットだん"
+	cont "のボスがのがした"
+	cont "よ。"
 	done
 
 SaffronCityG1PidgeotScriptText:
-	text "ピジョット「ピピーー！"
+	text "ピジョット「ピピ"
+	line "ーー！"
 	done
 
 SaffronCityG1RockerScriptText:
-	text "ロケットだんのボスが"
-	line "シルフのビルから"
-	cont "にげていくのをみたぞ。"
+	text "ロケットだんのボス"
+	line "がシルフのビルから"
+	cont "にげていくのをみた"
+	cont "ぞ。"
 	done
 
 SaffronCityG1Rocket8ScriptText:

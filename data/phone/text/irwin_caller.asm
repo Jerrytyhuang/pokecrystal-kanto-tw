@@ -2,23 +2,25 @@ IrwinHangUpText:
 	text "電話をきるのが"
 	line "おしいなあ！"
 
-	para "またあとでかけるよ！"
+	para "またあとでかける"
+	line "よ！"
 	done
 
 IrwinRocketTakeoverRumorText:
-	text "<PLAY_G>、きいたかい？"
-	line "本当かい？"
+	text "<PLAY_G>、きいたか"
+	line "い？本当かい？"
 
-	para "コガネのラジオとうを"
-	line "ロケットだんがのっとり"
+	para "コガネのラジオとう"
+	line "をロケットだんが"
+	cont "のっとり"
 
 	para "…えっ…ロケットだん"
 	line "ってなんだっけ？"
 	done
 
 IrwinPlainBadgeGossipText:
-	text "<PLAY_G>、きいたよ！"
-	line "本当かい？"
+	text "<PLAY_G>、きいた"
+	line "よ！本当かい？"
 
 	para "あのアカネに"
 	line "かったんだって？"
@@ -31,8 +33,9 @@ IrwinJasmineReturnedGossipText:
 	text "おい、きみのうわさ"
 	line "きいたよ！"
 
-	para "とうだいのポケモンを"
-	line "たすけたんだって？"
+	para "とうだいのポケモン"
+	line "をたすけたんだっ"
+	cont "て？"
 
 	para "<PLAY_G>、ボクが"
 	line "カゼでねたら"
@@ -41,45 +44,50 @@ IrwinJasmineReturnedGossipText:
 	done
 
 IrwinRocketHideoutGossipText:
-	text "きいたよ、きいたよ、"
-	line "きいちゃったよ！"
+	text "きいたよ、きいた"
+	line "よ、きいちゃった"
+	cont "よ！"
 
-	para "ロケットだんの"
-	line "アジトをつぶしたって！"
+	para "ロケットだんのアジ"
+	line "トをつぶしたって！"
 
-	para "まるでえいがの"
-	line "ヒーローみたいだな！"
+	para "まるでえいがのヒー"
+	line "ローみたいだな！"
 
-	para "ところで…ロケットだん"
-	line "ってなんなんだっけ？"
+	para "ところで…ロケット"
+	line "だんってなんなん"
+	cont "だっけ？"
 	done
 
 IrwinRadioTowerGossipText:
-	text "きいたよ、きいたよ、"
-	line "きいちゃったよ！"
+	text "きいたよ、きいた"
+	line "よ、きいちゃった"
+	cont "よ！"
 
-	para "ラジオとうをすくった"
-	line "んだって！本当に"
+	para "ラジオとうをすくっ"
+	line "たんだって！本当に"
 	cont "かっこいいなあ！"
 	done
 
 IrwinRisingBadgeGossipText:
 	text "みたよ、みたよ！"
 
-	para "きみがりゅうのあなに"
-	line "入っていくのをみたよ！"
+	para "きみがりゅうのあな"
+	line "に入っていくのをみ"
+	cont "たよ！"
 
-	para "しけんにもごうかくした"
-	line "んだろう？けんそん"
-	cont "するなよ！きみが"
-	cont "失敗するわけない！"
+	para "しけんにもごうかく"
+	line "したんだろう？けん"
+	cont "そんするなよ！きみ"
+	cont "が失敗するわけな"
+	cont "い！"
 	done
 
 IrwinEliteFourGossipText:
 	text "昨日ワカバタウンへ"
 	line "いったんだ。"
-	cont "<PLAY_G>にそっくりな"
-	cont "いたんだよ。"
+	cont "<PLAY_G>にそっくり"
+	cont "ないたんだよ。"
 
 	para "えっ、お母さん"
 	line "だったのか？"
@@ -87,14 +95,13 @@ IrwinEliteFourGossipText:
 	para "あいさつすれば"
 	line "よかったなあ！"
 
-	para "お母さんもきみの"
-	line "かつやくをじまんに"
-	cont "おもってるだろうな。"
+	para "お母さんもきみのか"
+	line "つやくをじまんにお"
+	cont "もってるだろうな。"
 
-	para "ボクがきみのお母さん"
-	line "だったらすごく"
-	cont "じまんしちゃうよ！"
-	cont "！"
+	para "ボクがきみのお母さ"
+	line "んだったらすごくじ"
+	cont "まんしちゃうよ！！"
 	done
 
 IrwinVermilionCityGossipText:
@@ -104,28 +111,31 @@ IrwinVermilionCityGossipText:
 	para "<PLAY_G>がふねに"
 	line "のりこむすがた！"
 
-	para "うみをバックにしたきみ"
-	line "はさいこうにかっこいい"
+	para "うみをバックにした"
+	line "きみはさいこうに"
+	cont "かっこいい"
 	done
 
 IrwinTrainPassGossipText:
-	text "きいたよ、きいたよ！"
+	text "きいたよ、きいた"
+	line "よ！"
 
 	para "リニアパスを"
 	line "もらったんだって！"
 
 	para "ふねででかけるのを"
-	line "みてしばらくあえない"
-	cont "とおもってさびしかった"
-	cont "んだ。"
+	line "みてしばらくあえな"
+	cont "いとおもってさびし"
+	cont "かったんだ。"
 
-	para "でもパスがあれば"
-	line "いつでもすぐもどって"
-	cont "これるね！安心だよ"
-	cont "！"
+	para "でもパスがあればい"
+	line "つでもすぐもどって"
+	cont "これるね！安心だ"
+	cont "よ！"
 
 	para "えっ？そらをとぶで"
-	line "いつでももどれるって？"
+	line "いつでももどれるっ"
+	cont "て？"
 
 	para "そらをとぶって"
 	line "なんのことだい？"
@@ -134,15 +144,15 @@ IrwinTrainPassGossipText:
 IrwinSnorlaxGossipText:
 	text "みたよ、みたよ！"
 
-	para "カビゴンをおこすのを"
-	line "みたんだ！"
+	para "カビゴンをおこすの"
+	line "をみたんだ！"
 
-	para "とおくにい宝"
-	line "なにしたのかよく"
-	cont "わからなかったけど。"
+	para "とおくにい宝なにし"
+	line "たのかよくわからな"
+	cont "かったけど。"
 
-	para "ふえをふいておこした"
-	line "のかい？"
+	para "ふえをふいておこし"
+	line "たのかい？"
 
 	para "わあ！まるできせき"
 	line "みたいだね！"
@@ -152,15 +162,17 @@ IrwinMtSilverGossipText:
 	text "あちこちできみの"
 	line "うわさを聞くよ。"
 
-	para "かんしんしちゃうなあ"
-	line "<PLAY_G>。"
+	para "かんしんしちゃうな"
+	line "あ<PLAY_G>。"
 
 	para "どうしてそんなにも"
-	line "つよくなれたんだい？"
+	line "つよくなれたんだ"
+	cont "い？"
 
 	para "世界チャンピオンを"
 	line "めざしてがんばれ！"
-	cont "ずっとおうえんしてるよ"
+	cont "ずっとおうえんして"
+	cont "るよ"
 	done
 
 IrwinCalledRightAwayText:
@@ -168,56 +180,62 @@ IrwinCalledRightAwayText:
 	line "電話しちゃった！"
 
 	para "ボクら、いい友達に"
-	line "なれそうなきがするよ！"
+	line "なれそうなきがする"
+	cont "よ！"
 	done
 
 IrwinFogBadgeGossipText:
 	text "みたよ、きいたよ！"
 
-	para "エンジュジムのマツバに"
-	line "かったんだって！"
+	para "エンジュジムのマツ"
+	line "バにかったんだっ"
+	cont "て！"
 
 	para "しんじられないよ！"
 	line "ほんとすごいな！"
 
-	para "じつはじむのまえまで"
-	line "おうえんにいったんだ"
-	cont "しってたかい？"
+	para "じつはじむのまえま"
+	line "でおうえんにいった"
+	cont "んだしってたかい？"
 
 	para "でもみんなちゅうに"
 	line "ういててゴースト"
 
-	para "だらけでさ！こわくて"
-	line "にげかえっちゃったよ！"
-	cont "……"
+	para "だらけでさ！こわく"
+	line "てにげかえっちゃっ"
+	cont "たよ！……"
 	done
 
 IrwinMarshBadgeGossipText:
-	text "<PLAY_G>、きいたよ！"
-	line "本当かい？"
+	text "<PLAY_G>、きいた"
+	line "よ！本当かい？"
 
-	para "カントーでおおあばれ"
-	line "してるんだって！"
-	cont "さぞすごいんだろうな！"
+	para "カントーでおおあば"
+	line "れしてるんだって！"
+	cont "さぞすごいんだろう"
+	cont "な！"
 
-	para "きみはほんとすごいよ！"
+	para "きみはほんとすごい"
+	line "よ！"
 	done
 
 IrwinYourEscapadesRockText:
-	text "きみのぼうけんばなしを"
-	line "聞くとワクワクして"
-	cont "たまらなくなるよ！"
+	text "きみのぼうけんばな"
+	line "しを聞くとワクワク"
+	cont "してたまらなくなる"
+	cont "よ！"
 	done
 
 IrwinGoodMatchText:
-	text "電話をもらえて"
-	line "とってもうれしいよ！"
+	text "電話をもらえてとっ"
+	line "てもうれしいよ！"
 
 	para "ボクもちょうど"
 	line "！"
 
-	para "かけようとしてたんだ"
-	line "きがあうみたいだね！"
+	para "かけようとしてたん"
+	line "だきがあうみたいだ"
+	cont "ね！"
 	done
 
 IrwinSoMuchToChatAboutText:
@@ -225,12 +243,14 @@ IrwinSoMuchToChatAboutText:
 
 	para "なにしてるの？"
 
-	para "いまどこにいるんだい？"
+	para "いまどこにいるんだ"
+	line "い？"
 
-	para "バッジいくつあつめた？"
-	line "？"
+	para "バッジいくつあつめ"
+	line "た？？"
 
-	para "おかねいくらためた？"
+	para "おかねいくらため"
+	line "た？"
 
 	para "お母さんは元気？"
 
@@ -239,7 +259,7 @@ IrwinSoMuchToChatAboutText:
 
 	para "明日ははれるかな？"
 
-	para "あー、はなしたいことが"
-	line "おおすぎてはなしきれ"
-	cont "ないよお！"
+	para "あー、はなしたいこ"
+	line "とがおおすぎてはな"
+	cont "しきれないよお！"
 	done

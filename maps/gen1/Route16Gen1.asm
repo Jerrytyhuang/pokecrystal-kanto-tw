@@ -102,8 +102,8 @@ TrainerRoute16G1BBeatenText:
 	done
 
 TrainerRoute16G1BAfterText:
-	text "ちぇっ、おまえの"
-	line "自転車なんかいらね！"
+	text "ちぇっ、おまえの自"
+	line "転車なんかいらね！"
 	done
 
 TrainerRoute16G1CSeenText:
@@ -153,7 +153,8 @@ TrainerRoute16G1EAfterText:
 	done
 
 TrainerRoute16G1FSeenText:
-	text "いいぜ、相手になる！"
+	text "いいぜ、相手にな"
+	line "る！"
 	done
 
 TrainerRoute16G1FBeatenText:
@@ -162,9 +163,10 @@ TrainerRoute16G1FBeatenText:
 	done
 
 TrainerRoute16G1FAfterText:
-	text "おれの今日あくな"
-	line "ポケモンでみんなを"
-	cont "おどろかすのが好きだ！"
+	text "おれの今日あくなポ"
+	line "ケモンでみんなをお"
+	cont "どろかすのが好き"
+	cont "だ！"
 	done
 
 Route16G1CyclingRoadSignText:
@@ -178,12 +180,14 @@ Route16G1SignText:
 	done
 
 Route16G1SnorlaxText:
-	text "ねむっているポケモンが"
-	line "道をふさいでいる！"
+	text "ねむっているポケモ"
+	line "ンが道をふさいでい"
+	cont "る！"
 	done
 
 Route16G1FluteAskText:
-	text "ポケモンのふえふく？"
+	text "ポケモンのふえふ"
+	line "く？"
 	done
 
 Route16G1FlutePlayText:
@@ -193,8 +197,8 @@ Route16G1FlutePlayText:
 
 Route16G1WokeUpText:
 	text "カビゴンが起きた！"
-	para "おこって"
-	line "おそいかかってきた！"
+	para "おこっておそいか"
+	line "かってきた！"
 	done
 
 Route16G1CalmedText:

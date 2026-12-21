@@ -114,8 +114,8 @@ TrainerPokemonMansionB1FG1ABeatenText:
 	done
 
 TrainerPokemonMansionB1FG1AAfterText:
-	text "あちこちに"
-	line "いろいろおちてるぞ。"
+	text "あちこちにいろいろ"
+	line "おちてるぞ。"
 	done
 
 TrainerPokemonMansionB1FG1BSeenText:
@@ -144,13 +144,13 @@ PokemonMansionB1FG1DiaryScriptText:
 	done
 
 PokemonMansionB1FG1FoundKeyText:
-	text "<PLAYER>は"
-	line "秘密のカギを見つけた"
+	text "<PLAYER>は秘密のカ"
+	line "ギを見つけた"
 	done
 
 PokemonMansionB1FG1KeyInfoText:
-	text "<PLAYER>は"
-	line "大切なものにしまった。"
+	text "<PLAYER>は大切なも"
+	line "のにしまった。"
 	done
 
 PokemonMansionB1FG1SwitchText:
@@ -159,11 +159,13 @@ PokemonMansionB1FG1SwitchText:
 	done
 
 PokemonMansionB1FG1SwitchPressedText:
-	text "おさないわけがない！"
+	text "おさないわけがな"
+	line "い！"
 	done
 
 PokemonMansionB1FG1SwitchNotPressedText:
-	text "やっぱりやめておこう"
+	text "やっぱりやめておこ"
+	line "う"
 	done
 PokemonMansionB1FGen1_MapEvents:
 	db 0, 0 ; filler

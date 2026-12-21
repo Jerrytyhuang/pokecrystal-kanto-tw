@@ -20,17 +20,21 @@ CeruleanMartG1CooltrainerFScript:
 
 CeruleanMartG1CooltrainerMScriptText:
 	text "むしよけスプレーを"
-	line "つかえば むしや 弱い"
-	cont "ポケモンをおいはらえる。"
+	line "つかえば むしや"
+	cont "弱いポケモンをおい"
+	cont "はらえる。"
 	para "一番強いポケモンを"
-	line "せんとうに すると"
-	cont "効果バツグン だぜ！"
+	line "せんとうに"
+	cont "すると効果バツグン"
+	cont "だぜ！"
 	done
 
 CeruleanMartG1CooltrainerFScriptText:
-	text "不思議なアメ知ってる？"
-	para "ポケモンが レベル1つ"
-	line "あがる らしいわよ！"
+	text "不思議なアメ知って"
+	line "る？"
+	para "ポケモンが"
+	line "レベル1つあがる"
+	cont "らしいわよ！"
 	done
 CeruleanMartEra1_MapEvents:
 	db 0, 0 ; filler

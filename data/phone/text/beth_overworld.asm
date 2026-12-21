@@ -1,5 +1,6 @@
 BethAskNumber1Text:
-	text "負けるのひさしぶり…"
+	text "負けるのひさしぶ"
+	line "り…"
 
 	para "あなたとっても"
 	line "強いのね。"
@@ -48,6 +49,6 @@ BethPhoneFullText:
 	done
 
 BethRematchText:
-	text "まちくたびれたわよ！"
-	line "はじめましょ！"
+	text "まちくたびれたわ"
+	line "よ！はじめましょ！"
 	done

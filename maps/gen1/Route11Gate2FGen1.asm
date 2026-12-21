@@ -43,29 +43,33 @@ Route11Gate2FG1OaksAideScript:
 
 
 Route11Gate2FG1YoungsterScriptText:
-	text "ポケモン 効果んの"
+	text "ポケモン 交換の"
 	line "相手を 探してるの"
 	para "でも 今日は だれも"
 	line "いなさそうね。"
 	done
 
 Route11Gate2FG1LeftBinocularsText:
-	text "望遠鏡を のぞいた。"
-	para "おおきな ポケモンが"
-	line "みちで ねている！"
+	text "望遠鏡を"
+	line "のぞいた。"
+	para "おおきな"
+	line "ポケモンがみちで"
+	cont "ねている！"
 	done
 
 Route11Gate2FG1RightBinocularsText:
-	text "望遠鏡を のぞいた。"
-	para "ハナダから シオンへは"
-	line "イワヤマトンネルを"
-	cont "とおるしかない。"
+	text "望遠鏡を"
+	line "のぞいた。"
+	para "ハナダから"
+	line "シオンへはイワヤマ"
+	cont "トンネルをとおるし"
+	cont "かない。"
 	done
 
 Route11Gate2FG1AideAskText:
-	text "やあ！ おぼえてる？"
-	line "オーキド博士の"
-	cont "。"
+	text "やあ！"
+	line "おぼえてる？オーキ"
+	cont "ド博士の。"
 	para "ポケモンを 30種類"
 	line "つかまえていたら"
 	para "いい 道具を"
@@ -86,13 +90,16 @@ Route11Gate2FG1AideNotEnoughText:
 	done
 
 Route11Gate2FG1AideItemfinderText:
-	text "みえない 道具が"
-	line "落ちてることも ある。"
+	text "みえない"
+	line "道具が落ちてること"
+	cont "も ある。"
 	para "ダウジングマシンは"
-	line "近くに 反応するよ。"
-	para "場所までは わからない"
-	line "自分で 探して"
-	cont "みてくれよな！"
+	line "近くに"
+	cont "反応するよ。"
+	para "場所までは"
+	line "わからない自分で"
+	cont "探してみてくれよ"
+	cont "な！"
 	done
 Route11Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

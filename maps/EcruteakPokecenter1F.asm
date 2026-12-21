@@ -109,12 +109,12 @@ EcruteakPokecenter1F_BillText2:
 	text "タイムカプセルの"
 	line "調整がおわったよ。"
 
-	para "ポケモン効果んは"
+	para "ポケモン交換は"
 	line "しってるよね？"
 
 	para "タイムカプセルなら"
 	line "かこの世界と"
-	cont "効果んできるんだ。"
+	cont "交換できるんだ。"
 
 	para "でもかこになかった"
 	line "ものは送れないんだ"

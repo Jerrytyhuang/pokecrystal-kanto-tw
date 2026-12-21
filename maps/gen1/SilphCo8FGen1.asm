@@ -124,8 +124,8 @@ SilphCo8FG1CardKeyText:
 	done
 
 SilphCo8FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーが必要だ！"
+	text "くそっ！カードキー"
+	line "が必要だ！"
 	done
 SilphCo8FGen1_MapEvents:
 	db 0, 0 ; filler

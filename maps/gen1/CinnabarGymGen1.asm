@@ -656,9 +656,10 @@ CinnabarGymG1Quiz6Script:
 
 
 TrainerCinnabarGymG1BSeenText:
-	text "ポケモンの ほのおが"
-	line "どれくらい あついか"
-	cont "しってるかい？"
+	text "ポケモンの"
+	line "ほのおがどれくらい"
+	cont "あついかしってるか"
+	cont "い？"
 	done
 
 TrainerCinnabarGymG1BBeatenText:
@@ -674,9 +675,10 @@ TrainerCinnabarGymG1BAfterText:
 	done
 
 TrainerCinnabarGymG1CSeenText:
-	text "昔はドロボウだったが"
-	line "トレーナーになって"
-	cont "まっとうに なったぞ！"
+	text "昔はドロボウだった"
+	line "がトレーナーになっ"
+	cont "てまっとうに"
+	cont "なったぞ！"
 	done
 
 TrainerCinnabarGymG1CBeatenText:
@@ -686,14 +688,15 @@ TrainerCinnabarGymG1CBeatenText:
 
 TrainerCinnabarGymG1CAfterText:
 	text "でも人のポケモンを"
-	line "ぬすみたくなる"
-	cont "くせは ぬけないな！"
+	line "ぬすみたくなるくせ"
+	cont "は ぬけないな！"
 	done
 
 TrainerCinnabarGymG1DSeenText:
 	text "かてるわけないよ！"
-	line "ポケモンを てっていに"
-	cont "研究してるんだ！"
+	line "ポケモンを"
+	cont "てっていに研究して"
+	cont "るんだ！"
 	done
 
 TrainerCinnabarGymG1DBeatenText:
@@ -718,15 +721,15 @@ TrainerCinnabarGymG1EBeatenText:
 	prompt
 
 TrainerCinnabarGymG1EAfterText:
-	text "ドロボウポケモンって"
-	line "いないのかな！"
-	cont "いたら 使うのに！"
+	text "ドロボウポケモンっ"
+	line "ていないのかな！い"
+	cont "たら 使うのに！"
 	done
 
 TrainerCinnabarGymG1FSeenText:
-	text "カツラが トレーナーに"
-	line "なった 理由を"
-	cont "しってるぜ！"
+	text "カツラが"
+	line "トレーナーになった"
+	cont "理由をしってるぜ！"
 	done
 
 TrainerCinnabarGymG1FBeatenText:
@@ -734,10 +737,10 @@ TrainerCinnabarGymG1FBeatenText:
 	prompt
 
 TrainerCinnabarGymG1FAfterText:
-	text "カツラが山でまよって"
-	line "いたとき、ファイヤーが"
-	cont "あらわれた"
-	cont "らしいんだ。"
+	text "カツラが山でまよっ"
+	line "ていたとき、ファイ"
+	cont "ヤーがあらわれたら"
+	cont "しいんだ。"
 	para "その光でカツラは"
 	line "おりる みちを"
 	cont "見つけたんだって！"
@@ -755,9 +758,9 @@ TrainerCinnabarGymG1GBeatenText:
 	prompt
 
 TrainerCinnabarGymG1GAfterText:
-	text "ほのおファンは"
-	line "ポニータやキュウコンが"
-	cont "すきなんだ！"
+	text "ほのおファンはポ"
+	line "ニータやキュウコン"
+	cont "がすきなんだ！"
 	done
 
 TrainerCinnabarGymG1HSeenText:
@@ -771,18 +774,21 @@ TrainerCinnabarGymG1HBeatenText:
 
 TrainerCinnabarGymG1HAfterText:
 	text "水はほのおに強い！"
-	line "でもほのおは氷の"
-	cont "ポケモンをとかせるぞ！"
+	line "でもほのおは氷のポ"
+	cont "ケモンをとかせる"
+	cont "ぞ！"
 	done
 
 CinnabarGymG1Question1Text:
-	text "キャタピーは進化して"
-	line "バタフリーになる？"
+	text "キャタピーは進化し"
+	line "てバタフリーにな"
+	cont "る？"
 	done
 
 CinnabarGymG1Question2Text:
 	text "ポケモンリーグの"
-	line "バッジは 9こ ある？"
+	line "バッジは 9こ"
+	cont "ある？"
 	done
 
 CinnabarGymG1Question3Text:
@@ -812,29 +818,31 @@ CinnabarGymG1BlaineIntroText:
 	para "ワシは カツラ！"
 	line "グレンジムの"
 	cont "リーダーだ！"
-	para "ワシの熱いポケモンで"
-	line "ちょうせんしゃを"
-	cont "やきつくしてやるわい！"
-	para "ハッ！やけどなおしを"
-	line "もっておけよ！"
+	para "ワシの熱いポケモン"
+	line "でちょうせんしゃを"
+	cont "やきつくしてやるわ"
+	cont "い！"
+	para "ハッ！やけどなおし"
+	line "をもっておけよ！"
 	done
 
 CinnabarGymG1BlaineWinText:
 	text "もえつきたぞ！"
-	para "おまえの かちだ！"
-	line "クリムゾンバッジだ！"
+	para "おまえの"
+	line "かちだ！クリムゾン"
+	cont "バッジだ！"
 	prompt
 
 CinnabarGymG1ReceivedBadgeText:
-	text "<PLAYER>は"
-	line "クリムゾンバッジかくとく！"
+	text "<PLAYER>はクリムゾ"
+	line "ンバッジかくとく！"
 	done
 
 CinnabarGymG1BadgeInfoText:
 	text "ハッ！"
 	para "クリムゾンバッジは"
-	line "ポケモンの"
-	cont "とくしゅを たかめる！"
+	line "ポケモンのとくしゅ"
+	cont "を たかめる！"
 	done
 
 CinnabarGymG1TakeThisText:
@@ -845,15 +853,16 @@ CinnabarGymG1TakeThisText:
 CinnabarGymG1TMExplanationText:
 	text "わざマシン38は"
 	line "だいもんじだ！"
-	para "ほのおタイプの"
-	line "ポケモンに覚えさせろ！"
-	para "リザードやポニータなら"
-	line "ぴったりだぞ！"
+	para "ほのおタイプのポケ"
+	line "モンに覚えさせろ！"
+	para "リザードやポニータ"
+	line "ならぴったりだぞ！"
 	done
 
 CinnabarGymG1NoRoomText:
-	text "ワシの おくりものを"
-	line "いれる場所をあけろ！"
+	text "ワシの"
+	line "おくりものをいれる"
+	cont "場所をあけろ！"
 	done
 
 CinnabarGymG1AfterText:
@@ -867,8 +876,9 @@ CinnabarGymG1AfterText:
 
 CinnabarGymG1RematchAskText:
 	text "カツラ:ハッ！"
-	para "また ワシの ほのおに"
-	line "いどみに きたか？"
+	para "また ワシの"
+	line "ほのおにいどみに"
+	cont "きたか？"
 	done
 
 CinnabarGymG1RematchAcceptText:
@@ -889,32 +899,35 @@ CinnabarGymG1RematchAfterText:
 	done
 
 CinnabarGymG1GuideText:
-	text "おう！チャンピオンめ！"
-	para "ねっけつおやじカツラは"
-	line "ほのおポケモンの"
-	cont "プロだ！"
+	text "おう！チャンピオン"
+	line "め！"
+	para "ねっけつおやじカツ"
+	line "ラはほのおポケモン"
+	cont "のプロだ！"
 	para "みずで きあいごと"
 	line "ひやしてやれ！"
-	para "やけどなおしを 多めに"
-	line "もっていくといいぞ！"
+	para "やけどなおしを"
+	line "多めにもっていくと"
+	cont "いいぞ！"
 	done
 
 CinnabarGymG1GuideWonText:
-	text "<PLAYER>！"
-	line "あの ねっけつおやじに"
+	text "<PLAYER>！あの"
+	line "ねっけつおやじに"
 	cont "かったんだな！"
 	done
 
 CinnabarGymG1QuizIntroText:
 	text "ポケモンクイズ！"
-	para "せいかいすれば"
-	line "つぎの へやの ドアが"
-	cont "ひらくぞ！"
+	para "せいかいすればつぎ"
+	line "の へやの"
+	cont "ドアがひらくぞ！"
 	done
 
 CinnabarGymG1CorrectText:
 	text "だいせいかい！"
-	para "さあ すすんでくれ！"
+	para "さあ すすんでく"
+	line "れ！"
 	done
 
 CinnabarGymG1WrongText:

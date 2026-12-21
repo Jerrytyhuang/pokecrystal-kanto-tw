@@ -1,9 +1,10 @@
 UnknownGenericText:
-	text "きみのポケモンたちは"
-	line "元気かい？"
+	text "きみのポケモンたち"
+	line "は元気かい？"
 
 	para "ボクのポケモンは"
-	line "ちょっと元気すぎるよ"
+	line "ちょっと元気すぎる"
+	cont "よ"
 
 	para "とくに"
 	line "@"
@@ -24,6 +25,6 @@ UnknownTougherThanEverText:
 	line "まえよりたくましく"
 	cont "なってきたよ。"
 
-	para "ボクより強いかもな。"
-	line "！"
+	para "ボクより強いかも"
+	line "な。！"
 	done

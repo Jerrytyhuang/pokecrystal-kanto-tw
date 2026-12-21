@@ -9,8 +9,8 @@ DanaTakingPhotosText:
 	done
 
 DanaDefeatedMonText:
-	text "いっしゅんでたおした"
-	line "野生の@"
+	text "いっしゅんでたおし"
+	line "た野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
@@ -24,12 +24,13 @@ DanaLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "にまたにげられたの！"
-	line "。"
+	para "にまたにげられた"
+	line "の！。"
 
-	para "あとすこしだったのに"
-	line "ほんのちょっとで"
-	cont "つかまえられたのに…"
+	para "あとすこしだったの"
+	line "にほんのちょっとで"
+	cont "つかまえられたの"
+	cont "に…"
 	done
 
 DanaBattleRematchText:
@@ -50,16 +51,18 @@ DanaHangUpText:
 
 DanaFoundItemText:
 	text "ねえねえ！すてきな"
-	line "プレゼントもらった！"
+	line "プレゼントもらっ"
+	cont "た！"
 
 	para "約束どおり"
 	line "これをあげるね！"
 
-	para "きっときにいるはず。"
-	line "はやくとりにきて！"
-	cont "@"
+	para "きっときにいるは"
+	line "ず。はやくとりにき"
+	cont "て！@"
 	text_ram wStringBuffer5
-	text "でまってる！"
+	text "でまって"
+	cont "る！"
 	done
 
 DanaCanYouWaitABitLongerText:
@@ -70,8 +73,8 @@ DanaCanYouWaitABitLongerText:
 	line "これは自分のぶん"
 	cont "にしておくの。"
 
-	para "もうちょっとまってね"
-	line "？"
+	para "もうちょっとまって"
+	line "ね？"
 	done
 
 DanaReminderText:
@@ -88,8 +91,8 @@ DanaReminderText:
 DanaComePickUpText:
 	text "もしもし？"
 
-	para "はやくとりにこないと"
-	line "ほかのひとにあげ"
+	para "はやくとりにこない"
+	line "とほかのひとにあげ"
 	cont "ちゃうからね。"
 
 	para "あたしは@"

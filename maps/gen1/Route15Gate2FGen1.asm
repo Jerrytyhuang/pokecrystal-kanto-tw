@@ -39,15 +39,16 @@ Route15Gate2FG1OaksAideScript:
 
 
 Route15Gate2FG1BinocularsText:
-	text "望遠鏡を のぞいた。"
+	text "望遠鏡を"
+	line "のぞいた。"
 	para "ちいさな しまが"
 	line "みえる！"
 	done
 
 Route15Gate2FG1AideAskText:
-	text "やあ！ おぼえてる？"
-	line "オーキド博士の"
-	cont "。"
+	text "やあ！"
+	line "おぼえてる？オーキ"
+	cont "ド博士の。"
 	para "ポケモンを 50種類"
 	line "つかまえていたら"
 	para "いい 道具を"
@@ -69,8 +70,9 @@ Route15Gate2FG1AideNotEnoughText:
 
 Route15Gate2FG1AideExpText:
 	text "がくしゅうそうちは"
-	line "もたせた ポケモンにも"
-	cont "経験値が 入るぞ！"
+	line "もたせた"
+	cont "ポケモンにも経験値"
+	cont "が 入るぞ！"
 	para "たたかわなくても"
 	line "もらえるんだ。"
 	done

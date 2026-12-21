@@ -176,9 +176,9 @@ TrainerFuchsiaGymG1BAfterText:
 	done
 
 TrainerFuchsiaGymG1CSeenText:
-	text "にんじゃになりたくて"
-	line "このジムに"
-	cont "はいったんだ！"
+	text "にんじゃになりたく"
+	line "てこのジムにはいっ"
+	cont "たんだ！"
 	done
 
 TrainerFuchsiaGymG1CBeatenText:
@@ -204,10 +204,10 @@ TrainerFuchsiaGymG1DBeatenText:
 	done
 
 TrainerFuchsiaGymG1DAfterText:
-	text "どくやねむりの"
-	line "ワザがすきさ。"
-	cont "たたかいがおわっても"
-	cont "効果がのこるからな"
+	text "どくやねむりのワザ"
+	line "がすきさ。たたかい"
+	cont "がおわっても効果が"
+	cont "のこるからな"
 	done
 
 TrainerFuchsiaGymG1ESeenText:
@@ -224,16 +224,16 @@ TrainerFuchsiaGymG1EBeatenText:
 TrainerFuchsiaGymG1EAfterText:
 	text "みごとなものだ！"
 	line "ヒントをやろう！"
-	para "みえないカベの"
-	line "すきまをよくさがせ！"
+	para "みえないカベのすき"
+	line "まをよくさがせ！"
 	done
 
 TrainerFuchsiaGymG1FSeenText:
-	text "おれもキョウせんせい"
-	line "からにんじゅつを"
+	text "おれもキョウせんせ"
+	line "いからにんじゅつを"
 	cont "まなんでいる！"
-	para "昔からにんじゃは"
-	line "どうぶつをつかった！"
+	para "昔からにんじゃはど"
+	line "うぶつをつかった！"
 	done
 
 TrainerFuchsiaGymG1FBeatenText:
@@ -265,16 +265,17 @@ TrainerFuchsiaGymG1GAfterText:
 	done
 
 FuchsiaGymG1KogaIntroText:
-	text "キョウ「わっはっは！"
-	para "おまえのようなガキが"
-	line "このおれに"
-	cont "いどむとはな！"
-	para "よかろう、にんじゃの"
-	line "本当の今日ふを"
-	cont "みせてやろう！"
-	para "どくやねむりのワザの"
-	line "おそろしさを"
-	cont "あじわうがいい！"
+	text "キョウ「わっはっ"
+	line "は！"
+	para "おまえのようなガキ"
+	line "がこのおれにいどむ"
+	cont "とはな！"
+	para "よかろう、にんじゃ"
+	line "の本当の今日ふをみ"
+	cont "せてやろう！"
+	para "どくやねむりのワザ"
+	line "のおそろしさをあじ"
+	cont "わうがいい！"
 	done
 
 FuchsiaGymG1KogaWinText:
@@ -286,16 +287,17 @@ FuchsiaGymG1KogaWinText:
 	prompt
 
 FuchsiaGymG1ReceivedBadgeText:
-	text "<PLAYER>は"
-	line "ピンクバッジをえた！"
+	text "<PLAYER>はピンク"
+	line "バッジをえた！"
 	done
 
 FuchsiaGymG1BadgeInfoText:
-	text "ピンクバッジがあれば"
-	line "ポケモンのぼうぎょが"
-	cont "アップするぞ！"
-	para "さらに外でも"
-	line "なみのりがつ変える！"
+	text "ピンクバッジがあれ"
+	line "ばポケモンのぼう"
+	cont "ぎょがアップする"
+	cont "ぞ！"
+	para "さらに外でもなみの"
+	line "りがつ変える！"
 	done
 
 FuchsiaGymG1TakeThisText:
@@ -326,7 +328,8 @@ FuchsiaGymG1AfterText:
 	done
 
 FuchsiaGymG1RematchAskText:
-	text "キョウ「わっはっは！"
+	text "キョウ「わっはっ"
+	line "は！"
 	para "またにんじゅつを"
 	line "あじわいたいか？"
 	done
@@ -337,8 +340,8 @@ FuchsiaGymG1RematchAcceptText:
 	done
 
 FuchsiaGymG1RematchWinText:
-	text "ふむ！"
-	line "またつよくなったな！"
+	text "ふむ！またつよく"
+	line "なったな！"
 	prompt
 
 FuchsiaGymG1RematchAfterText:
@@ -348,11 +351,12 @@ FuchsiaGymG1RematchAfterText:
 	done
 
 FuchsiaGymG1GuideText:
-	text "よう！みらいの王者！"
+	text "よう！みらいの王"
+	line "者！"
 	para "セキチクジムは"
 	line "みえないカベだらけ"
-	para "キョウはちかくに"
-	line "みえるがじゃまされる"
+	para "キョウはちかくにみ"
+	line "えるがじゃまされる"
 	para "カベのすきまを"
 	line "探して"
 	cont "すすめ！"

@@ -123,7 +123,7 @@ GoldenrodDeptStore6FLassText:
 	line "は"
 	cont "聞いてるかい？"
 	para "当てたいなら"
-	line "いろんな人と効果ん"
+	line "いろんな人と交換"
 	cont "して"
 	cont "いろんなアイディー"
 	cont "を"

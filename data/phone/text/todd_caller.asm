@@ -3,27 +3,30 @@ ToddLooksCuteLikeMeText:
 	text_ram wStringBuffer4
 	text_start
 	line "どんどんボクににて"
-	cont "かわいくなってきたよ！"
-	cont "！"
+	cont "かわいくなってきた"
+	cont "よ！！"
 	done
 
 ToddDefeatedMonText:
-	text "それとね、しってる？"
+	text "それとね、しって"
+	line "る？"
 
 	para "いまではもう"
 	line "よゆうで@"
 	text_ram wStringBuffer4
-	text "に勝てるよ。"
+	text "に勝てる"
+	cont "よ。"
 
-	para "そろそろコガネジムに"
-	line "ちょうせんしようかな。"
+	para "そろそろコガネジム"
+	line "にちょうせんしよう"
+	cont "かな。"
 	done
 
 ToddLostAMonText:
-	text "それとね、しってる？"
-	line "さっきあともうすこし"
-	cont "でかてそうだった"
-	cont "@"
+	text "それとね、しって"
+	line "る？さっきあともう"
+	cont "すこしでかてそう"
+	cont "だった@"
 	text_ram wStringBuffer4
 	text "のに。"
 
@@ -33,11 +36,12 @@ ToddLostAMonText:
 
 ToddBattleRematchText:
 	text "きみはいまきっと"
-	line "ずっとつよくなってるね"
+	line "ずっとつよくなって"
+	cont "るね"
 
-	para "勝負でその力を"
-	line "みせてくれないかい？"
-	cont "たのしみにしてるよ！"
+	para "勝負でその力をみせ"
+	line "てくれないかい？た"
+	cont "のしみにしてるよ！"
 
 	para "ボク、@"
 	text_ram wStringBuffer5
@@ -51,10 +55,12 @@ ToddHangUpText:
 
 ToddDepartmentStoreBargainSaleText:
 	text "ついにやってきた！"
-	line "みんなのイベントだ！"
+	line "みんなのイベント"
+	cont "だ！"
 
 	para "コガネデパートの"
-	line "バーゲンが始まるよ！"
+	line "バーゲンが始まる"
+	cont "よ！"
 
 	para "やすい！お得！"
 	line "コガネシティの"
@@ -63,17 +69,19 @@ ToddDepartmentStoreBargainSaleText:
 	para "あれ？おみせのひと"
 	line "みたいだったかい？"
 
-	para "まあ、まねしてみたん"
-	line "だけどね……"
+	para "まあ、まねしてみた"
+	line "んだけどね……"
 
 	para "とにかくぜったいに"
-	line "いってみたほうがいいよ"
+	line "いってみたほうがい"
+	cont "いよ"
 	done
 
 ToddSavingUpForBargainSaleText:
-	text "つぎのバーゲンにむけて"
-	line "ちょきんしてるんだ。"
-	cont "つぎはいつかなあ？"
+	text "つぎのバーゲンにむ"
+	line "けてちょきんしてる"
+	cont "んだ。つぎはいつか"
+	cont "なあ？"
 	done
 
 ToddLookingForwardToBattleText:
@@ -89,11 +97,12 @@ ToddLookingForwardToBattleText:
 	done
 
 ToddHaveYouGoneToDepartmentStoreText:
-	text "まだコガネデパートへ"
-	line "いってないのかい？"
-	cont "ボクはもうみてきたよ！"
+	text "まだコガネデパート"
+	line "へいってないのか"
+	cont "い？ボクはもうみて"
+	cont "きたよ！"
 
-	para "おトクなものいっぱい"
-	line "だからはやくいこうよ！"
-	cont "！"
+	para "おトクなものいっぱ"
+	line "いだからはやくいこ"
+	cont "うよ！！"
 	done

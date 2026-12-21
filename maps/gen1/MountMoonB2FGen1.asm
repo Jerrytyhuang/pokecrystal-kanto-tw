@@ -177,8 +177,9 @@ MtMoonB2FTM01:
 
 
 TrainerMtMoonB2FRocket1SeenText:
-	text "おれたちロケット団は"
-	line "ポケモンマフィアだ！"
+	text "おれたちロケット団"
+	line "はポケモンマフィア"
+	cont "だ！"
 	done
 
 TrainerMtMoonB2FRocket1BeatenText:
@@ -191,8 +192,9 @@ TrainerMtMoonB2FRocket1AfterText:
 	done
 
 TrainerMtMoonB2FRocket2SeenText:
-	text "おれたちはデカい仕事"
-	line "中だ！ガキは消えろ！"
+	text "おれたちはデカい仕"
+	line "事中だ！ガキは消え"
+	cont "ろ！"
 	done
 
 TrainerMtMoonB2FRocket2BeatenText:
@@ -200,8 +202,8 @@ TrainerMtMoonB2FRocket2BeatenText:
 	done
 
 TrainerMtMoonB2FRocket2AfterText:
-	text "化石を見つけたら"
-	line "よこしてとっとと消え"
+	text "化石を見つけたらよ"
+	line "こしてとっとと消え"
 	done
 
 TrainerMtMoonB2FRocket3SeenText:
@@ -214,32 +216,35 @@ TrainerMtMoonB2FRocket3BeatenText:
 	done
 
 TrainerMtMoonB2FRocket3AfterText:
-	text "人間が生まれる前から"
-	line "ポケモンはここにいた"
+	text "人間が生まれる前か"
+	line "らポケモンはここに"
+	cont "いた"
 	done
 
 MtMoonB2FBothMineText:
 	text "おい、待てよ！"
-	para "この化石はおれが先に"
-	line "見つけた！どっちもおれ"
+	para "この化石はおれが先"
+	line "に見つけた！どっち"
+	cont "もおれ"
 	done
 
 MtMoonB2FShareText:
-	text "分かった！分けてやる"
-	line "！"
+	text "分かった！分けてや"
+	line "る！"
 	done
 
 MtMoonB2FEachTakeOneText:
-	text "一つずつな！欲張るな"
-	line "よ！"
+	text "一つずつな！欲張る"
+	line "なよ！"
 	done
 
 MtMoonB2FLabText:
-	text "遠くのグレンタウンに"
-	line "ポケモン研究所がある"
-	cont "。"
-	para "そこで化石を復元する"
-	line "研究をしてるんだ。"
+	text "遠くのグレンタウン"
+	line "にポケモン研究所が"
+	cont "ある。"
+	para "そこで化石を復元す"
+	line "る研究をしてるん"
+	cont "だ。"
 	done
 
 MtMoonB2FThisIsMineText:
@@ -248,7 +253,8 @@ MtMoonB2FThisIsMineText:
 	done
 
 MtMoonB2FWantDomeText:
-	text "こうらの化石にする？"
+	text "こうらの化石にす"
+	line "る？"
 	done
 
 MtMoonB2FWantHelixText:
@@ -256,8 +262,8 @@ MtMoonB2FWantHelixText:
 	done
 
 MtMoonB2FGotDomeText:
-	text "<PLAYER>は"
-	line "こうらの化石を手に入"
+	text "<PLAYER>はこうらの"
+	line "化石を手に入"
 	done
 
 MtMoonB2FGotHelixText:
@@ -270,19 +276,21 @@ MtMoonB2FStopRightThereText:
 	done
 
 MtMoonB2FFossilIsRocketsText:
-	text "その化石はロケット団"
-	line "のものだ！"
+	text "その化石はロケット"
+	line "団のものだ！"
 	para "大人しくわたすか、"
 	line "勝負するか選べ！"
 	done
 
 MtMoonB2FBratBeatUsText:
-	text "ガキに負けるなんて？"
+	text "ガキに負けるなん"
+	line "て？"
 	done
 
 MtMoonB2FBlastOffText:
-	text "またやな感じーっ！！"
-	line "「ブッ飛んだ！」"
+	text "またやな感じーっ"
+	line "！！「ブッ飛んだ"
+	cont "！」"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

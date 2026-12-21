@@ -19,20 +19,25 @@ VermilionMartG1CooltrainerFScript:
 	jumptextfaceplayer VermilionMartG1CooltrainerFScriptText
 
 VermilionMartG1CooltrainerMScriptText:
-	text "ポケモンを 悪事に"
-	line "使う やつが いるの。"
-	para "ロケットだんは レアな"
-	line "ポケモンを 売買する"
-	para "人気のない 使えない"
-	line "ポケモンは"
-	cont "すてちゃうん だって。"
+	text "ポケモンを"
+	line "悪事に使う やつが"
+	cont "いるの。"
+	para "ロケットだんは"
+	line "レアなポケモンを"
+	cont "売買する"
+	para "人気のない"
+	line "使えないポケモンは"
+	cont "すてちゃうん"
+	cont "だって。"
 	done
 
 VermilionMartG1CooltrainerFScriptText:
-	text "ポケモンに 良い悪い"
-	line "も ないとおもうの。"
-	cont "トレーナーの あつかい"
-	cont "しだい よね。"
+	text "ポケモンに"
+	line "良い悪いも"
+	cont "ないとおもうの。ト"
+	cont "レーナーの"
+	cont "あつかいしだい"
+	cont "よね。"
 	done
 VermilionMartEra1_MapEvents:
 	db 0, 0 ; filler

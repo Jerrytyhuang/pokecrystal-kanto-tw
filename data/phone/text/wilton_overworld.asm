@@ -2,8 +2,9 @@ WiltonAskNumber1Text:
 	text "うむ、なかなか"
 	line "楽しい勝負だった"
 
-	para "つりをしてるとたまに"
-	line "道具をつるんだよ。"
+	para "つりをしてるとたま"
+	line "に道具をつるんだ"
+	cont "よ。"
 
 	para "いるかい？電話"
 	line "番号教えて。"

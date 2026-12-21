@@ -29,8 +29,9 @@ BeverlyAnswerPhoneNiteText:
 	done
 
 BeverlyGreetText:
-	text "こんにちは<PLAYER>。"
-	line "おはよう。"
+	text "こんにちは"
+	line "<PLAYER>。おはよ"
+	cont "う。"
 
 	para "あたし@"
 	text_ram wStringBuffer3
@@ -63,6 +64,6 @@ BeverlyGenericText:
 	para "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "とっても元気で"
-	cont "たくさん食べてるわ。"
+	line "とっても元気でたく"
+	cont "さん食べてるわ。"
 	done

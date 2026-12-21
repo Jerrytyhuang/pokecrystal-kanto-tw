@@ -19,7 +19,8 @@ SafariNorthRestG1ScientistScriptText:
 	line "みんな持って"
 	cont "帰っていいよ。"
 	para "全部拾おうとすると"
-	line "時間が足りないけどね"
+	line "時間が足りないけど"
+	cont "ね"
 	done
 
 SafariNorthRestG1SafariZoneWorkerScriptText:
@@ -30,10 +31,11 @@ SafariNorthRestG1SafariZoneWorkerScriptText:
 
 SafariNorthRestG1GentlemanScriptText:
 	text "ぼくのイーブイは"
-	line "ブースターになったよ"
-	para "でも友達のイーブイは"
-	line "シャワーズだった！"
-	cont "なんでかな？"
+	line "ブースターになった"
+	cont "よ"
+	para "でも友達のイーブイ"
+	line "はシャワーズだっ"
+	cont "た！なんでかな？"
 	done
 SafariZoneNorthRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

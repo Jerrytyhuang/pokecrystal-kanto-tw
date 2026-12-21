@@ -110,7 +110,7 @@ PokecomCenterAdminOfficeMobileScientist1Text:
 	cont "とおくのひとや"
 	cont "しらない人とも"
 
-	para "効果んや対戦が"
+	para "交換や対戦が"
 	line "できるように"
 	cont "つくられたんだ。"
 	done

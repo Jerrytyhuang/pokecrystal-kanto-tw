@@ -52,9 +52,10 @@ SSAnne1FG1TM08:
 	itemball TM_CONFUSION
 
 TrainerSSAnne1FG1GentlemanASeenText:
-	text "わしはいつも一人旅！"
-	para "ポケモンだけが わしの"
-	line "友達じゃ！"
+	text "わしはいつも一人"
+	line "旅！"
+	para "ポケモンだけが"
+	line "わしの友達じゃ！"
 	done
 
 TrainerSSAnne1FG1GentlemanABeatenText:
@@ -67,23 +68,25 @@ TrainerSSAnne1FG1GentlemanAAfterText:
 	done
 
 TrainerSSAnne1FG1GentlemanBSeenText:
-	text "こぞう！"
-	line "かってに はいるな！"
+	text "こぞう！かってに"
+	line "はいるな！"
 	done
 
 TrainerSSAnne1FG1GentlemanBBeatenText:
-	text "ふんっ！"
-	line "しつけがなってない子だ"
+	text "ふんっ！しつけが"
+	line "なってない子だ"
 	done
 
 TrainerSSAnne1FG1GentlemanBAfterText:
-	text "一人に してほしい！"
-	line "でていけ！"
+	text "一人に"
+	line "してほしい！でてい"
+	cont "け！"
 	done
 
 TrainerSSAnne1FG1YoungsterSeenText:
-	text "ポケモンが だいすき！"
-	line "あなたは？"
+	text "ポケモンが"
+	line "だいすき！あなた"
+	cont "は？"
 	done
 
 TrainerSSAnne1FG1YoungsterBeatenText:
@@ -94,14 +97,14 @@ TrainerSSAnne1FG1YoungsterBeatenText:
 TrainerSSAnne1FG1YoungsterAfterText:
 	text "友達に ならない？"
 	line "？"
-	para "それでポケモン効果ん"
+	para "それでポケモン交換"
 	line "できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
-	text "世界じゅうから"
-	line "あつめたポケモンだぞ！"
-	cont "！"
+	text "世界じゅうからあつ"
+	line "めたポケモンだぞ"
+	cont "！！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
@@ -111,35 +114,41 @@ TrainerSSAnne1FG1LassBeatenText:
 	done
 
 TrainerSSAnne1FG1LassAfterText:
-	text "世界をしるポケモンを"
-	line "きずつけたな！"
+	text "世界をしるポケモン"
+	line "をきずつけたな！"
 	para "ポケモンセンターで"
-	line "なおしてやって くれ！"
+	line "なおしてやって"
+	cont "くれ！"
 	done
 
 SSAnne1FG1Girl1ScriptText:
-	text "ウェイターさん、"
-	line "チェリーパイをひとつ！"
+	text "ウェイターさん、チ"
+	line "ェリーパイをひと"
+	cont "つ！"
 	done
 
 SSAnne1FG1ManScriptText:
-	text "ふねの たびは"
-	line "ゆうがでいいですわね！"
+	text "ふねの"
+	line "たびはゆうがでいい"
+	cont "ですわね！"
 	done
 
 SSAnne1FG1LittleGirlScriptText:
-	text "どこへ いくにも"
-	line "プクリンといっしょよ！"
+	text "どこへ"
+	line "いくにもプクリンと"
+	cont "いっしょよ！"
 	done
 
 SSAnne1FG1Girl2ScriptText:
-	text "ふねで 世界を"
-	line "たびして いるのよ。"
+	text "ふねで"
+	line "世界をたびして"
+	cont "いるのよ。"
 	done
 
 SSAnne1FG1AgentScriptText:
-	text "しっ！ わたくしは"
-	line "こくさいけいさつ だ！"
+	text "しっ！"
+	line "わたくしはこくさい"
+	cont "けいさつ だ！"
 	para "ロケット団を"
 	line "おうて いるのだ！"
 	done

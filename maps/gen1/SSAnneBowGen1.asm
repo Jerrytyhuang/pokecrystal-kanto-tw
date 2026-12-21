@@ -51,15 +51,17 @@ TrainerSSAnneBowG1SailorBBeatenText:
 	done
 
 TrainerSSAnneBowG1SailorBAfterText:
-	text "とうさんはポケモンは"
-	line "100種類だと。"
-	cont "もっといそうだけどな。"
+	text "とうさんはポケモン"
+	line "は100種類だと。"
+	cont "もっといそうだけど"
+	cont "な。"
 	done
 
 SSAnneBowG1SuperNerdScriptText:
-	text "パーティは終わりだ。"
-	line "このふねももうすぐ"
-	cont "しゅっこうするよ。"
+	text "パーティは終わり"
+	line "だ。このふねももう"
+	cont "すぐしゅっこうする"
+	cont "よ。"
 	done
 
 SSAnneBowG1Sailor1ScriptText:
@@ -69,7 +71,8 @@ SSAnneBowG1Sailor1ScriptText:
 
 SSAnneBowG1CooltrainerMScriptText:
 	text "うう……気持ち悪い。"
-	para "そとでかぜにあたってる"
+	para "そとでかぜにあたっ"
+	line "てる"
 	done
 SSAnneBowGen1_MapEvents:
 	db 0, 0 ; filler

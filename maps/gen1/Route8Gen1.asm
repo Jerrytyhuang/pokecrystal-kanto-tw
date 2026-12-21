@@ -69,8 +69,8 @@ TrainerRoute8G1SuperNerdABeatenText:
 	done
 
 TrainerRoute8G1SuperNerdAAfterText:
-	text "バトルより"
-	line "勉強のほうが得意さ！"
+	text "バトルより勉強のほ"
+	line "うが得意さ！"
 	done
 
 TrainerRoute8G1GamblerASeenText:
@@ -84,8 +84,8 @@ TrainerRoute8G1GamblerABeatenText:
 	done
 
 TrainerRoute8G1GamblerAAfterText:
-	text "今日は運の女神が"
-	line "ほほえんでくれない！"
+	text "今日は運の女神がほ"
+	line "ほえんでくれない！"
 	done
 
 TrainerRoute8G1SuperNerdBSeenText:
@@ -116,12 +116,13 @@ TrainerRoute8G1LassABeatenText:
 TrainerRoute8G1LassAAfterText:
 	text "ポケモンって大きく"
 	line "なると可愛くない！"
-	para "進化しないでほしい！"
+	para "進化しないでほし"
+	line "い！"
 	done
 
 TrainerRoute8G1SuperNerdCSeenText:
-	text "学校も楽しいけど"
-	line "ポケモンも楽しいよ。"
+	text "学校も楽しいけどポ"
+	line "ケモンも楽しいよ。"
 	done
 
 TrainerRoute8G1SuperNerdCBeatenText:
@@ -131,8 +132,8 @@ TrainerRoute8G1SuperNerdCBeatenText:
 
 TrainerRoute8G1SuperNerdCAfterText:
 	text "ヤマブキのゲートで"
-	line "足止めされてるのよ。"
-	cont "。"
+	line "足止めされてるの"
+	cont "よ。。"
 	done
 
 TrainerRoute8G1LassBSeenText:
@@ -151,7 +152,8 @@ TrainerRoute8G1LassBAfterText:
 
 TrainerRoute8G1LassCSeenText:
 	text "こうして立ってると"
-	line "ちょっとマヌケよね！"
+	line "ちょっとマヌケよ"
+	cont "ね！"
 	done
 
 TrainerRoute8G1LassCBeatenText:

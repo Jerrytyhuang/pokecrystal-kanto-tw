@@ -65,71 +65,80 @@ VermilionFanClubG1ReceptionistScript:
 
 
 VermilionFanClubG1ClefairyFanScriptText:
-	text "ピッピの しっぽって"
-	line "かわいくない？"
+	text "ピッピの"
+	line "しっぽってかわいく"
+	cont "ない？"
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "パウワウが だいすき！"
-	line "！"
-	para "だっこすると キュンと"
-	line "なくのよ！"
+	text "パウワウが"
+	line "だいすき！！"
+	para "だっこすると"
+	line "キュンとなくのよ！"
 	done
 
 VermilionFanClubG1ReceptionistScriptText:
-	text "会長は ポケモンの"
-	line "はなしが だいすきなの"
+	text "会長は"
+	line "ポケモンのはなしが"
+	cont "だいすきなの"
 	done
 
 VermilionFanClubG1IntroText:
-	text "わしが ポケモン好き"
-	line "クラブの 会長じゃ！"
-	para "100ぴき いじょう"
-	line "みんな だいすきじゃ！"
-	cont "！"
-	para "ポケモンには とにかく"
-	line "うるさいんじゃよ！"
+	text "わしが"
+	line "ポケモン好きクラブ"
+	cont "の 会長じゃ！"
+	para "100ぴき"
+	line "いじょうみんな"
+	cont "だいすきじゃ！！"
+	para "ポケモンには"
+	line "とにかくうるさいん"
+	cont "じゃよ！"
 	para "それで…"
-	para "わしの じまんの はなし"
-	line "ききたいのか？"
+	para "わしの じまんの"
+	line "はなしききたいの"
+	cont "か？"
 	done
 
 VermilionFanClubG1StoryText:
 	text "よし！ よくきけよ"
 	line "！"
-	para "わしの ギャロップは…"
-	para "かわいい… きれい…"
-	line "かしこい…"
-	cont "しかも… すごいんだ…"
+	para "わしの"
+	line "ギャロップは…"
+	para "かわいい…"
+	line "きれい…かしこい…し"
+	cont "かも… すごいんだ…"
 	para "そうおもうだろ？…"
 	line "いやあ… ほんと…"
 	cont "みりょくてき…"
 	para "やさしくて…"
 	line "だいすきじゃ！"
-	para "ねるとき だきしめると"
-	line "……"
-	cont "あったかいんじゃ…"
-	para "…おっと！ もうこんな"
-	line "時間か！"
-	cont "ながばなし だったな！"
-	para "聞いてくれて 感謝！"
-	line "これを あげよう！"
+	para "ねるとき"
+	line "だきしめると……あっ"
+	cont "たかいんじゃ…"
+	para "…おっと！"
+	line "もうこんな時間か！"
+	cont "ながばなし"
+	cont "だったな！"
+	para "聞いてくれて"
+	line "感謝！これを"
+	cont "あげよう！"
 	done
 
 VermilionFanClubG1VoucherText:
-	text "<PLAYER>は"
-	line "ひきかえけん 入手！"
+	text "<PLAYER>はひきかえ"
+	line "けん 入手！"
 	done
 
 VermilionFanClubG1ExplainText:
-	text "自転車と 効果ん"
+	text "自転車と 交換"
 	line "しておいで！"
-	para "わしは オニドリルが"
-	line "そらをとんで くれる"
-	cont "！"
+	para "わしは"
+	line "オニドリルがそらを"
+	cont "とんで くれる！"
 	para "自転車は いらんよ"
 	line "！"
-	para "たのしんで くれよ！"
+	para "たのしんで"
+	line "くれよ！"
 	done
 
 VermilionFanClubG1NoStoryText:
@@ -140,9 +149,10 @@ VermilionFanClubG1NoStoryText:
 
 VermilionFanClubG1FinalText:
 	text "やあ <PLAYER>！"
-	para "また 話を聞きにきた？"
-	line "？"
-	para "ちがうのか！ ざんねん"
+	para "また 話を聞きにき"
+	line "た？？"
+	para "ちがうのか！"
+	line "ざんねん"
 	done
 
 VermilionFanClubG1ClefairyText:
@@ -150,7 +160,8 @@ VermilionFanClubG1ClefairyText:
 	done
 
 VermilionFanClubG1SeelText:
-	text "パウワウ「キュウー！"
+	text "パウワウ「キュウ"
+	line "ー！"
 	done
 VermilionFanClubEra1_MapEvents:
 	db 0, 0 ; filler

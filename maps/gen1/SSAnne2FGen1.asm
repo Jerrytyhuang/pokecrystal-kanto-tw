@@ -80,50 +80,54 @@ SSAnne2FG1WaiterScriptText:
 	text "この船はトレーナー"
 	line "専用のごうか客船"
 	cont "なんだよ！"
-	para "寄港するたびに"
-	line "トレーナーを招いて"
-	cont "パーティーを開くのさ！"
+	para "寄港するたびにト"
+	line "レーナーを招いて"
+	cont "パーティーを開くの"
+	cont "さ！"
 	done
 
 SSAnne2FG1RivalText:
-	text "<RIVAL>「ボンジュール！"
-	line "<PLAYER>！"
-	para "こんなところで会うとは"
-	line "思わなかったぜ！"
+	text "<RIVAL>「ボンジ"
+	line "ュール！<PLAYER>！"
+	para "こんなところで会う"
+	line "とは思わなかった"
+	cont "ぜ！"
 	para "<PLAYER>、本当に"
 	line "招待されたのか？"
 	para "ずかんの方は"
 	line "どれくらい進んだ？"
-	para "おれはもう40種だぜ！"
-	para "いろんな場所に"
-	line "ポケモンはいるんだぜ！"
+	para "おれはもう40種だ"
+	line "ぜ！"
+	para "いろんな場所にポケ"
+	line "モンはいるんだぜ！"
 	para "草むらをもっと"
 	line "探してみろよな！」"
 	done
 
 SSAnne2FG1RivalWinText:
 	text "ふんっ！"
-	para "ちゃんと育ててるのは"
-	line "認めてやるよ！"
+	para "ちゃんと育ててるの"
+	line "は認めてやるよ！"
 	prompt
 
 SSAnne2FG1RivalLossText:
-	text "<PLAYER>！どうした"
-	line "、"
-	cont "ふなよいでもしたか？"
+	text "<PLAYER>！どうし"
+	line "た、ふなよいでもし"
+	cont "たか？"
 	para "しっかりしろよな！"
 	prompt
 
 SSAnne2FG1RivalCutText:
 	text "<RIVAL>「この船に"
-	line "居合切りの達人が"
-	cont "いるって聞いたんだ。"
+	line "居合切りの達人がい"
+	cont "るって聞いたんだ。"
 	para "行ってみたらただの"
-	line "ふなよいじじいだった！"
-	para "でもいあいぎり自体は"
-	line "すごく便利だぜ！"
-	para "お前も行ってみろよ！"
-	line "じゃあな！」"
+	line "ふなよいじじいだっ"
+	cont "た！"
+	para "でもいあいぎり自体"
+	line "はすごく便利だぜ！"
+	para "お前も行ってみろ"
+	line "よ！じゃあな！」"
 	done
 SSAnne2FGen1_MapEvents:
 	db 0, 0 ; filler

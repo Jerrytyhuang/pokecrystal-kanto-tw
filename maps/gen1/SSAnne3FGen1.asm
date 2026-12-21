@@ -13,8 +13,8 @@ SSAnne3FG1SailorScript:
 SSAnne3FG1SailorScriptText:
 	text "うちらの船長は"
 	line "けんの達人なんだ！"
-	para "ポケモンにいあいぎり"
-	line "も教えられるぜ！"
+	para "ポケモンにいあいぎ"
+	line "りも教えられるぜ！"
 	done
 SSAnne3FGen1_MapEvents:
 	db 0, 0 ; filler

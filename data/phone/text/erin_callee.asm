@@ -63,6 +63,7 @@ ErinGenericText:
 	text "の"
 	line "@"
 	text_ram wStringBuffer4
-	text "ちょうしが"
-	cont "とってもいいのよ！"
+	text "ちょうし"
+	cont "がとってもいいの"
+	cont "よ！"
 	done

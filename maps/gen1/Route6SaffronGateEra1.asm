@@ -70,12 +70,11 @@ Route6GateG1TryDrinkScript:
 
 
 Route6GateG1ParchedText:
-	text "やあボウズ！"
-	line "のどがカラカラだよ！"
-	para "……"
-	line "えっ？その飲み物"
-	cont "くれるのか？"
-	cont "うわあ ありがとう！"
+	text "やあボウズ！のどが"
+	line "カラカラだよ！"
+	para "……えっ？その飲み物"
+	line "くれるのか？うわあ"
+	cont "ありがとう！"
 	done
 
 Route6GateG1GoThroughText:
@@ -95,7 +94,8 @@ Route6GateG1ThanksText:
 
 Route6GateG1ThirstyText:
 	text "警備中なんだ。"
-	para "でものどがかわくぜ！"
+	para "でものどがかわく"
+	line "ぜ！"
 	para "おい ちょっと待て"
 	line "この先は"
 	cont "通行止めだ。"

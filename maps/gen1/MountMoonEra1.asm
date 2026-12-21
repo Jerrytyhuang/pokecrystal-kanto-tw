@@ -67,13 +67,13 @@ MtMoon1FTM12:
 	itemball TM_SWEET_SCENT
 
 TrainerMtMoon1FHikerSeenText:
-	text "うわっ！おどかすなよ"
-	line "なんだ、子供か"
-	cont "！"
+	text "うわっ！おどかすな"
+	line "よなんだ、子供か！"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
-	text "うわっ！またおどろいた"
+	text "うわっ！またおどろ"
+	line "いた"
 	done
 
 TrainerMtMoon1FHikerAfterText:
@@ -100,16 +100,18 @@ TrainerMtMoon1FLass1SeenText:
 	done
 
 TrainerMtMoon1FLass1BeatenText:
-	text "ああ！まけちゃった！"
+	text "ああ！まけちゃっ"
+	line "た！"
 	done
 
 TrainerMtMoon1FLass1AfterText:
-	text "どうやってでるんだ？"
+	text "どうやってでるん"
+	line "だ？"
 	done
 
 TrainerMtMoon1FSuperNerdSeenText:
-	text "なんだ！こっそり"
-	line "ちかづくじゃないか！"
+	text "なんだ！こっそりち"
+	line "かづくじゃないか！"
 	done
 
 TrainerMtMoon1FSuperNerdBeatenText:
@@ -131,13 +133,14 @@ TrainerMtMoon1FLass2BeatenText:
 	done
 
 TrainerMtMoon1FLass2AfterText:
-	text "ここにめずらしい"
-	line "カセキがあるらしい。"
+	text "ここにめずらしいカ"
+	line "セキがあるらしい。"
 	done
 
 TrainerMtMoon1FBugCatcher1SeenText:
 	text "どうくつにあやしい"
-	line "おとこがいる。きみは？"
+	line "おとこがいる。きみ"
+	cont "は？"
 	done
 
 TrainerMtMoon1FBugCatcher1BeatenText:
@@ -145,13 +148,15 @@ TrainerMtMoon1FBugCatcher1BeatenText:
 	done
 
 TrainerMtMoon1FBugCatcher1AfterText:
-	text "みたぞ！きっとあいつら"
-	line "ロケットだんだ！"
+	text "みたぞ！きっとあい"
+	line "つらロケットだん"
+	cont "だ！"
 	done
 
 TrainerMtMoon1FBugCatcher2SeenText:
-	text "このどうくつをぬけると"
-	line "ハナダシティだ！"
+	text "このどうくつをぬけ"
+	line "るとハナダシティ"
+	cont "だ！"
 	done
 
 TrainerMtMoon1FBugCatcher2BeatenText:
@@ -159,9 +164,10 @@ TrainerMtMoon1FBugCatcher2BeatenText:
 	done
 
 TrainerMtMoon1FBugCatcher2AfterText:
-	text "ズバットはやっかいだ！"
-	line "でも1ぴきつかまえると"
-	cont "やくにたつぞ。"
+	text "ズバットはやっかい"
+	line "だ！でも1ぴきつか"
+	cont "まえるとやくにたつ"
+	cont "ぞ。"
 	done
 
 MtMoon1FZubatSignText:

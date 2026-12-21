@@ -98,11 +98,13 @@ PokemonMansion1FG1SwitchText:
 	done
 
 PokemonMansion1FG1SwitchPressedText:
-	text "おさないわけがない！"
+	text "おさないわけがな"
+	line "い！"
 	done
 
 PokemonMansion1FG1SwitchNotPressedText:
-	text "やっぱりやめておこう"
+	text "やっぱりやめておこ"
+	line "う"
 	done
 PokemonMansion1FGen1_MapEvents:
 	db 0, 0 ; filler

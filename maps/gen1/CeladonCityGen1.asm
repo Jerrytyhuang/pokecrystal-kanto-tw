@@ -81,17 +81,19 @@ CeladonCityG1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 CeladonCityG1LittleGirlScriptText:
-	text "あたしの ドガースは"
-	line "友達にもらったの！"
+	text "あたしの"
+	line "ドガースは友達にも"
+	cont "らったの！"
 	para "やさしく して宝"
 	line "いまは とっても"
 	cont "なかよし なんだ！"
 	done
 
 CeladonCityG1Gramps1ScriptText:
-	text "へへ！この ジムは"
-	line "さいこう だぜ！"
-	cont "中は女の子だらけだ！"
+	text "へへ！この"
+	line "ジムはさいこう"
+	cont "だぜ！中は女の子だ"
+	cont "らけだ！"
 	done
 
 CeladonCityG1GirlScriptText:
@@ -102,15 +104,18 @@ CeladonCityG1GirlScriptText:
 CeladonCityG1Gramps2ScriptText:
 	text "ああ！スロットで"
 	line "おかねを ぜんぶ"
-	para "コインを けいひんに"
-	line "かえれば よかった！"
+	para "コインを"
+	line "けいひんにかえれば"
+	cont "よかった！"
 	done
 
 CeladonCityG1FisherScriptText:
-	text "こいつは たよりになる"
-	line "ニョロボン だぜ！"
-	para "みずのいし で"
-	line "ニョロゾを進化した！"
+	text "こいつは"
+	line "たよりになるニョロ"
+	cont "ボン だぜ！"
+	para "みずのいし"
+	line "でニョロゾを進化し"
+	cont "た！"
 	done
 
 CeladonCityG1Rocket1ScriptText:
@@ -118,7 +123,8 @@ CeladonCityG1Rocket1ScriptText:
 	done
 
 CeladonCityG1Rocket2ScriptText:
-	text "ロケット団のじゃまだ！"
+	text "ロケット団のじゃま"
+	line "だ！"
 	done
 
 CeladonCityG1PoliwrathText:
@@ -128,34 +134,40 @@ CeladonCityG1PoliwrathText:
 
 CeladonCityG1GiftText:
 	text "やあ こんにちは！"
-	para "よく みかける けど"
-	line "なかなか 話す"
-	cont "きかいが なかったね！"
-	para "これは プレゼントさ。"
-	line "来てくれてありがとう！"
+	para "よく みかける"
+	line "けどなかなか"
+	cont "話すきかいが"
+	cont "なかったね！"
+	para "これは"
+	line "プレゼントさ。来て"
+	cont "くれてありがとう！"
 	done
 
 CeladonCityG1TM41Text:
-	text "わざマシン41 は"
-	line "かみなりパンチ だ！"
-	para "あなたの ポケモンに"
-	line "おぼえさせてね！"
+	text "わざマシン41"
+	line "はかみなりパンチ"
+	cont "だ！"
+	para "あなたの"
+	line "ポケモンにおぼえさ"
+	cont "せてね！"
 	done
 
 CeladonCityG1NoRoomText:
-	text "あら 持ち物が"
-	line "いっぱい みたいね！"
+	text "あら 持ち物がいっ"
+	line "ぱい みたいね！"
 	done
 
 CeladonCityG1SignText:
-	text "タマムシシティ"
-	line "にじいろ ゆめの まち"
+	text "タマムシシティにじ"
+	line "いろ ゆめの まち"
 	done
 
 CeladonCityG1GymSignText:
-	text "タマムシ ポケモンジム"
-	line "リーダー:エリカ"
-	para "自然を愛するおひめ様！"
+	text "タマムシ"
+	line "ポケモンジムリー"
+	cont "ダー:エリカ"
+	para "自然を愛するおひめ"
+	line "様！"
 	done
 
 CeladonCityG1MansionSignText:
@@ -163,33 +175,39 @@ CeladonCityG1MansionSignText:
 	done
 
 CeladonCityG1DeptStoreSignText:
-	text "ほしいものが なんでも"
-	line "タマムシデパート！"
+	text "ほしいものが"
+	line "なんでもタマムシデ"
+	cont "パート！"
 	done
 
 CeladonCityG1TrainerTips2Text:
-	text "トレーナーの ヒント"
+	text "トレーナーの"
+	line "ヒント"
 	para "エフェクトガードは"
-	line "ほのおや みずなどの"
-	cont "こうげきから守るぞ！"
+	line "ほのおや"
+	cont "みずなどのこうげき"
+	cont "から守るぞ！"
 	para "タマムシデパートで"
 	line "道具を かおう！"
 	done
 
 CeladonCityG1PrizeSignText:
-	text "コインと景品効果ん！"
-	line "けいひん効果んじょ"
+	text "コインと景品交換！"
+	line "けいひん交換じょ"
 	done
 
 CeladonCityG1GameCornerSignText:
-	text "ロケットゲームコーナー"
-	line "大人の あそびば！"
+	text "ロケットゲームコー"
+	line "ナー大人の"
+	cont "あそびば！"
 	done
 
 CeladonCityG1TrainerTips1Text:
-	text "トレーナーの ヒント"
-	para "ヨクアタールは わざの"
-	line "命中率を上げる！"
+	text "トレーナーの"
+	line "ヒント"
+	para "ヨクアタールは"
+	line "わざの命中率を上げ"
+	cont "る！"
 	para "クリティカットは"
 	line "急所率を上げる！"
 	para "タマムシデパートで"

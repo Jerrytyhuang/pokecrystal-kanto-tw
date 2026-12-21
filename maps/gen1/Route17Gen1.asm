@@ -87,9 +87,9 @@ TrainerRoute17G1ABeatenText:
 	done
 
 TrainerRoute17G1AAfterText:
-	text "サイクリングロードに"
-	line "いいもんが"
-	cont "たくさん落ちてるぜ！"
+	text "サイクリングロード"
+	line "にいいもんがたくさ"
+	cont "ん落ちてるぜ！"
 	done
 
 TrainerRoute17G1BSeenText:
@@ -102,8 +102,8 @@ TrainerRoute17G1BBeatenText:
 	done
 
 TrainerRoute17G1BAfterText:
-	text "おれの腹で"
-	line "ふっ飛ばしてやるぜ！"
+	text "おれの腹でふっ飛ば"
+	line "してやるぜ！"
 	done
 
 TrainerRoute17G1CSeenText:
@@ -163,9 +163,9 @@ TrainerRoute17G1FBeatenText:
 	done
 
 TrainerRoute17G1FAfterText:
-	text "進化の石を"
-	line "使わないと進化しない"
-	cont "ポケモンもいるかも。"
+	text "進化の石を使わない"
+	line "と進化しないポケモ"
+	cont "ンもいるかも。"
 	done
 
 TrainerRoute17G1GSeenText:
@@ -192,8 +192,8 @@ TrainerRoute17G1HBeatenText:
 	done
 
 TrainerRoute17G1HAfterText:
-	text "信念のために"
-	line "いつでも戦えるように"
+	text "信念のためにいつで"
+	line "も戦えるように"
 	done
 
 TrainerRoute17G1ISeenText:
@@ -233,8 +233,8 @@ Route17G1NoticeSign1Text:
 
 Route17G1TrainerTips1Text:
 	text "おとくなけいじ板"
-	para "ポケモンは1ひきずつ"
-	line "こせいがちがう。"
+	para "ポケモンは1ひきず"
+	line "つこせいがちがう。"
 	para "タイプとレベルが"
 	line "同じでも強さの"
 	cont "のび方はちがうぞ。"
@@ -244,7 +244,8 @@ Route17G1TrainerTips2Text:
 	text "おとくなけいじ板"
 	para "坂道でエーボタンか"
 	line "ビーボタンをおすと"
-	cont "止まることができる。"
+	cont "止まることができ"
+	cont "る。"
 	done
 
 Route17G1SignText:

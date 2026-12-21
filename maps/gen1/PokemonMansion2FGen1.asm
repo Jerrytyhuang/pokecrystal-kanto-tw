@@ -75,9 +75,10 @@ PokemonMansion2FG1Redraw:
 
 
 TrainerPokemonMansion2FG1ASeenText:
-	text "でられない！"
-	line "この ふるい やしきは"
-	cont "まるで めいろだ！"
+	text "でられない！この"
+	line "ふるい"
+	cont "やしきはまるで"
+	cont "めいろだ！"
 	done
 
 TrainerPokemonMansion2FG1ABeatenText:
@@ -92,18 +93,20 @@ TrainerPokemonMansion2FG1AAfterText:
 	done
 
 PokemonMansion2FG1Diary1ScriptText:
-	text "にっき:7がつ 5か"
-	line "みなみアメリカ ギアナ"
-	para "ジャングルの おくちで"
-	line "新しい ポケモンを"
-	cont "発見 した。"
+	text "にっき:7がつ"
+	line "5かみなみアメリカ"
+	cont "ギアナ"
+	para "ジャングルの"
+	line "おくちで新しい"
+	cont "ポケモンを発見"
+	cont "した。"
 	done
 
 PokemonMansion2FG1Diary2ScriptText:
-	text "にっき:7がつ 10か"
-	line "あたらしく 見つけた"
-	cont "ポケモンに ミュウと"
-	cont "なづけた。"
+	text "にっき:7がつ"
+	line "10かあたらしく"
+	cont "見つけたポケモンに"
+	cont "ミュウとなづけた。"
 	done
 
 PokemonMansion2FG1SwitchText:
@@ -112,7 +115,8 @@ PokemonMansion2FG1SwitchText:
 	done
 
 PokemonMansion2FG1SwitchPressedText:
-	text "おさずに いられるか！"
+	text "おさずに"
+	line "いられるか！"
 	done
 
 PokemonMansion2FG1SwitchNotPressedText:

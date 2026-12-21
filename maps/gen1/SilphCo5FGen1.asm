@@ -134,9 +134,10 @@ TrainerSilphCo5FG1ABeatenText:
 	done
 
 TrainerSilphCo5FG1AAfterText:
-	text "ロケットだんにさからう"
-	line "なんてかしこくないな！"
-	cont "このフロアでは"
+	text "ロケットだんにさか"
+	line "らうなんてかしこく"
+	cont "ないな！このフロア"
+	cont "では"
 	done
 
 TrainerSilphCo5FG1BSeenText:
@@ -184,16 +185,18 @@ TrainerSilphCo5FG1DBeatenText:
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "ドガースは進化すると"
-	para "マタドガスになるぞ！"
-	line "ポケモンレポートだ！"
+	text "ドガースは進化する"
+	line "と"
+	para "マタドガスになる"
+	line "ぞ！ポケモンレポー"
+	cont "トだ！"
 	done
 
 SilphCo5FG1PokemonReport1ScriptText:
 	text "ポケモン"
 	line "レポートだ！"
-	para "ポケモン研究じょ"
-	line "がつくりだした最初の"
+	para "ポケモン研究じょが"
+	line "つくりだした最初の"
 	cont "バーチャルポケモン"
 	cont "それがポリゴンだ。"
 	done
@@ -201,30 +204,31 @@ SilphCo5FG1PokemonReport1ScriptText:
 SilphCo5FG1PokemonReport2ScriptText:
 	text "ポケモン"
 	line "レポートだ！"
-	para "160しゅいじょう"
-	line "のワザがこれまでに"
-	cont "かくにんされている。"
+	para "160しゅいじょうの"
+	line "ワザがこれまでにか"
+	cont "くにんされている。"
 	done
 
 SilphCo5FG1PokemonReport3ScriptText:
 	text "ポケモン"
 	line "レポートだ！"
 	para "4しゅのポケモンは"
-	line "通信効果んでしか"
+	line "通信交換でしか"
 	cont "進化しない。"
 	done
 
 SilphCo5FG1SilphWorkerMScriptText:
-	text "しんにゅうしゃのせいで"
-	line "ロケットだんが"
-	cont "おおさわぎだ。"
-	cont "きみのことかい？"
+	text "しんにゅうしゃのせ"
+	line "いでロケットだんが"
+	cont "おおさわぎだ。きみ"
+	cont "のことかい？"
 	done
 
 SilphCo5FG1SilphWorkerMScriptAfterText:
-	text "ロケットだんがにげた！"
-	line "きみはぼくらの"
-	cont "ヒーローだ！ありがとう"
+	text "ロケットだんがにげ"
+	line "た！きみはぼくらの"
+	cont "ヒーローだ！ありが"
+	cont "とう"
 	done
 
 SilphCo5FG1CardKeyText:

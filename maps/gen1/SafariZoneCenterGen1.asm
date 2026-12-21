@@ -20,7 +20,8 @@ SafariCenterG1RestHouseSignText:
 	done
 
 SafariCenterG1TrainerTipsSignText:
-	text "おとくな けいじばん！"
+	text "おとくな"
+	line "けいじばん！"
 	para "きゅうけいじょで"
 	line "ひといき つこう！"
 	done

@@ -29,14 +29,15 @@ R4LassSeenText:
 	done
 
 R4LassBeatenText:
-	text "ああ！かわいい"
-	line "キノコ ポケモンが！"
+	text "ああ！かわいいキノ"
+	line "コ ポケモンが！"
 	done
 
 R4LassAfterText:
-	text "ここには もう"
-	line "キノコは ないかな"
-	cont "とりつくした かも。"
+	text "ここには"
+	line "もうキノコは"
+	cont "ないかなとりつくし"
+	cont "た かも。"
 	done
 
 Route4Era1MtMoonSignText:

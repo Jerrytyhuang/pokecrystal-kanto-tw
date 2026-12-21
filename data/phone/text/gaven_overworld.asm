@@ -1,7 +1,7 @@
 GavenAskNumber1Text:
-	text "うわ、強いな。"
-	line "こんなにほんきで"
-	cont "たたかったのひさしぶり"
+	text "うわ、強いな。こん"
+	line "なにほんきでたた"
+	cont "かったのひさしぶり"
 
 	para "番号を教えて"
 	line "くれないか？"
@@ -35,13 +35,15 @@ GavenNumberAcceptedText:
 GavenNumberDeclinedText:
 	text "そうか……わかった。"
 	line "でもきがかわったら"
-	cont "いつでもこえかけろよ"
+	cont "いつでもこえかけろ"
+	cont "よ"
 	done
 
 GavenPhoneFullText:
 	text "とうろくするあきが"
-	line "いっぱいみたいだぞ。"
-	cont "はいりきらないよ。"
+	line "いっぱいみたいだ"
+	cont "ぞ。はいりきらない"
+	cont "よ。"
 	done
 
 GavenRematchText:

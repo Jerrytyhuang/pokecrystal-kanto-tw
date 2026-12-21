@@ -15,19 +15,22 @@ Route18Gate2FG1RightBinoculars:
 	jumptext Route18Gate2FG1RightBinocularsText
 
 Route18Gate2FG1CookScriptText:
-	text "サイクリングロードで"
-	line "あぶない はしりかたを"
-	cont "する人が いるわね。"
+	text "サイクリングロード"
+	line "であぶない"
+	cont "はしりかたをする人"
+	cont "が いるわね。"
 	done
 
 Route18Gate2FG1LeftBinocularsText:
-	text "望遠鏡を のぞいた。"
+	text "望遠鏡を"
+	line "のぞいた。"
 	para "マサラタウンは"
 	line "にしに ある！"
 	done
 
 Route18Gate2FG1RightBinocularsText:
-	text "望遠鏡を のぞいた。"
+	text "望遠鏡を"
+	line "のぞいた。"
 	para "だれかが"
 	line "およいでいる！"
 	done

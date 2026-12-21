@@ -27,8 +27,8 @@ ReenaNumberAcceptedText:
 	done
 
 ReenaNumberDeclinedText:
-	text "信じられない！"
-	line "あとで効果いするわよ"
+	text "信じられない！あと"
+	line "で効果いするわよ"
 	done
 
 ReenaPhoneFullText:

@@ -163,9 +163,10 @@ CeruleanCityG1GymSign:
 
 
 CeruleanCityG1CooltrainerMScriptText:
-	text "きみも トレーナー？"
-	line "あつめて 戦うって"
-	cont "たいへんだよね。"
+	text "きみも"
+	line "トレーナー？あつめ"
+	cont "て 戦うってたいへ"
+	cont "んだよね。"
 	done
 
 CeruleanCityG1SuperNerd1ScriptText:
@@ -176,8 +177,9 @@ CeruleanCityG1SuperNerd1ScriptText:
 	done
 
 CeruleanCityG1SuperNerd2ScriptText:
-	text "ポケモンの ずかんを"
-	line "つくってるの？ いいね"
+	text "ポケモンの"
+	line "ずかんをつくってる"
+	cont "の？ いいね"
 	done
 
 CeruleanCityG1OfficerScriptText:
@@ -185,23 +187,25 @@ CeruleanCityG1OfficerScriptText:
 	line "。"
 	para "ロケットだんの"
 	line "しわざだ！"
-	para "けいさつでも"
-	line "てが だせないんだ！"
+	para "けいさつでもてが"
+	line "だせないんだ！"
 	done
 
 CeruleanCityG1CooltrainerF2ScriptText:
 	text "まっかな 自転車が"
 	line "ほしいな！"
-	para "よごれないように"
-	line "いえに おいとくよ！"
+	para "よごれないようにい"
+	line "えに おいとくよ！"
 	done
 
 CeruleanCityG1SuperNerd3ScriptText:
-	text "ここは ハナダどうくつ"
-	line "強い ポケモンが"
-	cont "すんでいるんだ！"
-	para "リーグの チャンピオン"
-	line "しか はいれないよ！"
+	text "ここは"
+	line "ハナダどうくつ強い"
+	cont "ポケモンがすんでい"
+	cont "るんだ！"
+	para "リーグの"
+	line "チャンピオンしか"
+	cont "はいれないよ！"
 	done
 
 CeruleanCityG1SignText:
@@ -211,117 +215,142 @@ CeruleanCityG1SignText:
 	done
 
 CeruleanCityG1TrainerTipsText:
-	text "トレーナーの ヒント"
-	para "進化の とちゅうで"
-	line "ビーボタンで キャンセル！"
-	cont "。"
+	text "トレーナーの"
+	line "ヒント"
+	para "進化の"
+	line "とちゅうでビーボタ"
+	cont "ンで キャンセル"
+	cont "！。"
 	done
 
 CeruleanCityG1BikeShopSignText:
-	text "くさも どうくつも"
-	line "らくらく とおれる！"
-	cont "サイクルショップ"
+	text "くさも"
+	line "どうくつもらくらく"
+	cont "とおれる！サイクル"
+	cont "ショップ"
 	done
 
 CeruleanCityG1GymSignText:
 	text "ハナダシティ ジム"
 	line "リーダー カスミ"
-	para "おてんば マーメイド！"
+	para "おてんば"
+	line "マーメイド！"
 	done
 
 CeruleanCityG1RivalBeforeText:
 	text "<RIVAL>「よお！"
 	line "<PLAYER>！"
-	para "まだ こんなところで"
-	line "うろうろ してんのか？"
-	para "オレは 順調だ！"
-	line "つよくて かしこい"
-	cont "ポケモンが たくさん！"
-	para "どんな ポケモンか"
-	line "みせてみろよ <PLAYER>"
-	cont "！"
+	para "まだ こんなところ"
+	line "でうろうろ"
+	cont "してんのか？"
+	para "オレは"
+	line "順調だ！つよくて"
+	cont "かしこいポケモンが"
+	cont "たくさん！"
+	para "どんな"
+	line "ポケモンかみせてみ"
+	cont "ろよ <PLAYER>！"
 	done
 
 CeruleanCityG1RivalWinText:
-	text "おっと！ まけたか！"
-	line "勝負あり だな！"
+	text "おっと！"
+	line "まけたか！勝負あり"
+	cont "だな！"
 	prompt
 
 CeruleanCityG1RivalLossText:
-	text "ふん！ てんさいの"
-	line "オレには かなわん！"
+	text "ふん！"
+	line "てんさいのオレには"
+	cont "かなわん！"
 	prompt
 
 CeruleanCityG1RivalBillText:
 	text "<RIVAL>「そういや"
 	line "しってるか？"
-	para "マサキの とこにいって"
-	line "めずらしい ポケモンを"
-	cont "みせてもらったぜ！"
-	para "おかげで ずかんの"
-	line "ページが ふえたよ！"
-	para "マサキは 世界てきな"
-	line "ポケモンマニア さ！"
-	para "パソコンの あずかり"
-	line "システムを 作ったぞ！"
-	para "使ってるなら"
-	line "お礼を 言いに行けよ！"
-	para "じゃ オレは いくぜ！"
-	line "バイバイ！"
+	para "マサキの"
+	line "とこにいってめずら"
+	cont "しい ポケモンをみ"
+	cont "せてもらったぜ！"
+	para "おかげで"
+	line "ずかんのページが"
+	cont "ふえたよ！"
+	para "マサキは"
+	line "世界てきなポケモン"
+	cont "マニア さ！"
+	para "パソコンの"
+	line "あずかりシステムを"
+	cont "作ったぞ！"
+	para "使ってるならお礼を"
+	line "言いに行けよ！"
+	para "じゃ オレは"
+	line "いくぜ！バイバイ！"
 	done
 
 CeruleanCityG1RocketText:
-	text "こら！ はいるな！"
-	line "よその にわじゃ ないぞ"
-	cont "え？ オレの ことか？"
-	para "ただの 通りすがりだ！"
-	line "しんじられないのか？"
+	text "こら！"
+	line "はいるな！よその"
+	cont "にわじゃ"
+	cont "ないぞえ？ オレの"
+	cont "ことか？"
+	para "ただの"
+	line "通りすがりだ！しん"
+	cont "じられないのか？"
 	done
 
 CeruleanCityG1RocketGiveUpText:
-	text "参った！ 降参だ！"
-	line "大人しく 出ていく！"
+	text "参った！"
+	line "降参だ！大人しく"
+	cont "出ていく！"
 	prompt
 
 CeruleanCityG1RocketReturnTMText:
-	text "ぬすんだ わざマシン"
-	line "かえしてやるよ！"
+	text "ぬすんだ"
+	line "わざマシンかえして"
+	cont "やるよ！"
 	done
 
 CeruleanCityG1RocketByeText:
-	text "はやく にげなきゃ！"
-	line "あばよ！"
+	text "はやく"
+	line "にげなきゃ！あば"
+	cont "よ！"
 	done
 
 CeruleanCityG1RocketNoRoomText:
-	text "荷物が いっぱいだぞ！"
+	text "荷物が"
+	line "いっぱいだぞ！"
 	para "わたさないと"
 	line "にげられないだろ！"
 	done
 
 CeruleanCityG1ElectrodeText1:
-	text "いけ！ マルマイン！"
-	line "ソニックブームだ！"
+	text "いけ！"
+	line "マルマイン！ソニッ"
+	cont "クブームだ！"
 	para "おい マルマイン"
-	line "しゅうちゅう しろよ！"
+	line "しゅうちゅう"
+	cont "しろよ！"
 	done
 
 CeruleanCityG1ElectrodeText2:
-	text "マルマイン たいあたり"
+	text "マルマイン"
+	line "たいあたり"
 	para "ちがう！ また 失敗"
 	done
 
 CeruleanCityG1ElectrodeText3:
-	text "マルマイン スピード！"
-	line "！"
-	para "ちがう！ そうじゃない"
+	text "マルマイン"
+	line "スピード！！"
+	para "ちがう！"
+	line "そうじゃない"
 	para "育てるのは 難しい"
-	para "いうことを 聞くかは"
-	line "トレーナーの うでしだい"
+	para "いうことを"
+	line "聞くかはトレーナー"
+	cont "の うでしだい"
 	done
 
 CeruleanCityG1ElectrodeLoafText:
-	text "マルマインは なまけてる"
+	text "マルマインは"
+	line "なまけてる"
 	done
 CeruleanCityGen1_MapEvents:
 	db 0, 0 ; filler

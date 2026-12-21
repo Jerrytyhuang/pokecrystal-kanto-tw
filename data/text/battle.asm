@@ -4,7 +4,8 @@ BattleText_PlayerPickedUpPayDayMoney:
 	text "<PLAYER>は"
 	line "@"
 	text_decimal wPayDayMoney, 3, 6
-	text "えん 手に入れた！"
+	text "えん を"
+	cont "手に入れた！"
 	prompt
 
 WildPokemonAppearedText:
@@ -123,15 +124,16 @@ BattleText_SafeguardFaded:
 
 BattleText_MonsLightScreenFell:
 	text_ram wStringBuffer1
-	text "ポケモンの"
-	line "光のかべが 消えた"
+	text "ポケモン"
+	line "の光のかべが"
+	cont "消えた"
 	prompt
 
 BattleText_MonsReflectFaded:
 	text_ram wStringBuffer1
-	text "ポケモンの"
-	line "リフレクターが"
-	cont "消えた"
+	text "ポケモン"
+	line "のリフレクターが消"
+	cont "えた"
 	prompt
 
 BattleText_RainContinuesToFall:
@@ -170,7 +172,8 @@ GotMoneyForWinningText:
 	text "<PLAYER>は"
 	line "@"
 	text_decimal wBattleReward, 3, 6
-	text "えん 手に入れた！"
+	text "えん を"
+	cont "手に入れた！"
 	prompt
 
 BattleText_EnemyWasDefeated:
@@ -187,8 +190,9 @@ SentSomeToMomText:
 	text "<PLAYER>は"
 	line "@"
 	text_decimal wBattleReward, 3, 6
-	text "えん 手に入れた！"
-	cont "少し 母に送った！"
+	text "えん を"
+	cont "手に入れた！少し"
+	cont "母に送った！"
 	prompt
 
 SentHalfToMomText:
@@ -241,7 +245,8 @@ BattleText_EnemySentOut:
 	text "<ENEMY>は"
 	line "@"
 	text_ram wEnemyMonNickname
-	text "を くりだした！"
+	text "を くり"
+	cont "だした！"
 	done
 
 BattleText_TheresNoWillToBattle:
@@ -790,13 +795,15 @@ BlownAwayText:
 PlayerHitTimesText:
 	text "@"
 	text_decimal wPlayerDamageTaken, 1, 1
-	text "回 当たった！"
+	text "回 当たっ"
+	line "た！"
 	prompt
 
 EnemyHitTimesText:
 	text "@"
 	text_decimal wEnemyDamageTaken, 1, 1
-	text "回 当たった！"
+	text "回 当たっ"
+	line "た！"
 	prompt
 
 MistText:
@@ -891,7 +898,8 @@ TransformedTypeText:
 	line "に"
 	cont "@"
 	text_ram wStringBuffer1
-	text "タイプに なった！"
+	text "タイプに"
+	cont "なった！"
 	prompt
 
 EliminatedStatsText:
@@ -976,7 +984,8 @@ ProtectedByText:
 	text "<TARGET>は"
 	line "@"
 	text_ram wStringBuffer1
-	text "で 守られた！"
+	text "で 守ら"
+	cont "れた！"
 	prompt
 
 MirrorMoveFailedText:

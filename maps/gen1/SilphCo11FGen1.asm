@@ -147,36 +147,41 @@ TrainerSilphCo11FG1BBeatenText:
 	done
 
 TrainerSilphCo11FG1BAfterText:
-	text "きを つけろよ"
-	line "ボスは強いポケモンが"
-	cont "すき なんだ！"
+	text "きを つけろよボス"
+	line "は強いポケモンがす"
+	cont "き なんだ！"
 	done
 
 SilphCo11FG1PresidentText:
-	text "しゃちょう:シルフを"
-	line "救ってくれて感謝する！"
+	text "しゃちょう:シルフ"
+	line "を救ってくれて感謝"
+	cont "する！"
 	para "危機を救われた事"
 	line "わしは いっしょう"
 	cont "わすれんぞ！"
-	para "ぜひとも"
-	line "おれいを させてくれ！"
-	para "わしは かねもちだ！"
-	line "なんでも やれるぞ！"
-	cont "さあ これだ！"
+	para "ぜひともおれいを"
+	line "させてくれ！"
+	para "わしは"
+	line "かねもちだ！なんで"
+	cont "も やれるぞ！さあ"
+	cont "これだ！"
 	para "これで どうじゃ？"
 	line "うけとって くれ！"
 	done
 
 SilphCo11FG1MasterBallText:
 	text "しゃちょう:それは"
-	line "どこにも うっていない"
-	cont "しろもの じゃ！"
-	para "秘密に かいはつした"
-	line "マスターボール試作品！"
-	para "どんな ポケモンでも"
-	line "必ずつかまえられる！"
-	para "使う ときは"
-	line "こっそり つかえよ。"
+	line "どこにも"
+	cont "うっていないしろも"
+	cont "の じゃ！"
+	para "秘密に"
+	line "かいはつしたマス"
+	cont "ターボール試作品！"
+	para "どんな"
+	line "ポケモンでも必ずつ"
+	cont "かまえられる！"
+	para "使う ときはこっそ"
+	line "り つかえよ。"
 	done
 
 SilphCo11FG1JJText1:
@@ -185,10 +190,12 @@ SilphCo11FG1JJText1:
 	done
 
 SilphCo11FG1JJText2:
-	text "わしらの ボスは"
-	line "いま かいぎちゅうだ！"
-	para "じゃまを しない"
-	line "ほうが みのためだぞ！"
+	text "わしらの"
+	line "ボスはいま"
+	cont "かいぎちゅうだ！"
+	para "じゃまを"
+	line "しないほうが"
+	cont "みのためだぞ！"
 	done
 
 SilphCo11FG1JJText3:
@@ -207,32 +214,35 @@ SilphCo11FG1GiovanniText:
 	text "おお <PLAYER>！"
 	line "また あったな！"
 	para "いま しゃちょうと"
-	line "大事な しょうだんの"
-	cont "さいちゅう なんだ。"
+	line "大事な"
+	cont "しょうだんのさい"
+	cont "ちゅう なんだ。"
 	para "大人の じじょうに"
 	line "子供は でるな…"
-	para "さもなくば"
-	line "いたいめを 見るぞ！"
+	para "さもなくばいたいめ"
+	line "を 見るぞ！"
 	done
 
 SilphCo11FG1GiovanniWinText:
-	text "ぐわっ！"
-	line "また まけたのか！？"
+	text "ぐわっ！また"
+	line "まけたのか！？"
 	prompt
 
 SilphCo11FG1GiovanniAfterText:
-	text "くそっ！"
-	line "シルフの けいかくを"
-	cont "だいなしに しおって！"
+	text "くそっ！シルフの"
+	line "けいかくをだいなし"
+	cont "に しおって！"
 	para "だが ロケット団は"
-	line "けっして ほろびんぞ！"
-	para "<PLAYER>！"
-	line "すべての ポケモンは"
-	cont "ロケット団の ために"
-	cont "あることを忘れるな！"
-	para "ここは ひきあげるが"
-	line "かならず もどって"
-	cont "くるぞ！"
+	line "けっして"
+	cont "ほろびんぞ！"
+	para "<PLAYER>！すべての"
+	line "ポケモンはロケット"
+	cont "団の ためにあるこ"
+	cont "とを忘れるな！"
+	para "ここは"
+	line "ひきあげるがかなら"
+	cont "ず もどってくる"
+	cont "ぞ！"
 	done
 
 SilphCo11FG1CardKeyText:
@@ -242,8 +252,8 @@ SilphCo11FG1CardKeyText:
 	done
 
 SilphCo11FG1NeedCardKeyText:
-	text "だめだ！"
-	line "カードキーが いるぞ！"
+	text "だめだ！カードキー"
+	line "が いるぞ！"
 	done
 SilphCo11FGen1_MapEvents:
 	db 0, 0 ; filler

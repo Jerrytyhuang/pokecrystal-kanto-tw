@@ -41,7 +41,8 @@ FuchsiaGoodRodG1AskText:
 	line "兄何時ゃ！"
 	para "つりがもう大ー好き"
 	line "でのう！"
-	para "きみはつりずきかい？"
+	para "きみはつりずきか"
+	line "い？"
 	done
 
 FuchsiaGoodRodG1YesText:

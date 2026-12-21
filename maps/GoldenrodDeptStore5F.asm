@@ -202,7 +202,7 @@ GoldenrodDeptStore5FLassText:
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "効果んしたポケモン"
+	text "交換したポケモン"
 	line "の"
 	cont "名前はかえられない"
 	cont "。"

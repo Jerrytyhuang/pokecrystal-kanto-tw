@@ -33,29 +33,32 @@ Route16FlyHouseG1BrunetteGirlScript:
 
 
 Route16FlyHouseG1FearowScriptText:
-	text "オニドリル「キューン！"
+	text "オニドリル「キュー"
+	line "ン！"
 	done
 
 Route16FlyHouseG1SecretText:
-	text "あら、秘密きちを"
-	line "みつけちゃったのね！"
-	para "私が ここにいること"
-	line "ないしょに してね。"
-	cont "おれいに これを"
-	cont "あげるわ！"
+	text "あら、秘密きちをみ"
+	line "つけちゃったのね！"
+	para "私が ここにいるこ"
+	line "とないしょに"
+	cont "してね。おれいに"
+	cont "これをあげるわ！"
 	done
 
 Route16FlyHouseG1FlyText:
-	text "ひでんマシン02は"
-	line "そらをとぶ よ。"
-	cont "行ったことの ある町へ"
-	cont "とべるのよ。"
+	text "ひでんマシン02はそ"
+	line "らをとぶ"
+	cont "よ。行ったことの"
+	cont "ある町へとべるの"
+	cont "よ。"
 	para "大切に 使ってね！"
 	done
 
 Route16FlyHouseG1NoRoomText:
-	text "にもつが いっぱいで"
-	line "もてないみたい。"
+	text "にもつが"
+	line "いっぱいでもてない"
+	cont "みたい。"
 	done
 Route16FlyHouseGen1_MapEvents:
 	db 0, 0 ; filler
