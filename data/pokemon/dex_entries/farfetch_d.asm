@@ -1,10 +1,9 @@
 	db "かるがも@" ; species name
 	dw 8, 150 ; height (dm), weight (hg)
 
-	db   "ぜつめつさせないため"
-	next "最近では"
-	next "カモネギを育てる"
+	db   "ぜつめつさせないた"
+	next "め最近ではカモネギ"
+	next "を育てるひとたちが"
 
-	page "ひとたちが"
-	next "ふえてきている"
-	next "らしい。@"
+	page "ふえてきているらし"
+	next "い。@"

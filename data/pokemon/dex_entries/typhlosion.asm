@@ -1,10 +1,10 @@
 	db "かざん@" ; species name
 	dw 17, 795 ; height (dm), weight (hg)
 
-	db   "体から放たれる"
-	next "激しい高熱で、"
-	next "周りの空気まで"
+	db   "体から放たれる激し"
+	next "い高熱で、周りの空"
+	next "気までゆらゆらゆれ"
 
-	page "ゆらゆらゆれ出したら"
-	next "全力で戦う準備が"
-	next "整った合図だ。@"
+	page "出したら全力で戦う"
+	next "準備が整った合図"
+	next "だ。@"

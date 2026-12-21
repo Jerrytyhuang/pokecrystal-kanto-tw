@@ -1,10 +1,9 @@
 	db "とかげ@" ; species name
 	dw 6, 85 ; height (dm), weight (hg)
 
-	db   "元気であれば"
-	next "すこしぬれても"
-	next "しっぽのさきにもえる"
+	db   "元気であればすこし"
+	next "ぬれてもしっぽのさ"
+	next "きにもえるほのおは"
 
-	page "ほのおは"
-	next "いきおいよくもえて"
+	page "いきおいよくもえて"
 	next "きえることはない。@"

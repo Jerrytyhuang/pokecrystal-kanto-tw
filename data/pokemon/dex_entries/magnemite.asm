@@ -1,10 +1,9 @@
 	db "じしゃく@" ; species name
 	dw 3, 60 ; height (dm), weight (hg)
 
-	db   "体のさゆうの"
-	next "ユニット体す"
-	next "電気によって"
+	db   "体のさゆうのユニッ"
+	next "ト体す電気によって"
+	next "ぜんしんが今日りょ"
 
-	page "ぜんしんが"
-	next "今日りょくな"
-	next "じしゃくになるのだ。@"
+	page "くなじしゃくになる"
+	next "のだ。@"

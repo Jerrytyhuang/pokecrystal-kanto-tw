@@ -1,10 +1,10 @@
 	db "おたま@" ; species name
 	dw 10, 200 ; height (dm), weight (hg)
 
-	db   "陸の上を歩くのも"
-	next "かなり上手だが、"
-	next "危険の少ない水の中で"
+	db   "陸の上を歩くのもか"
+	next "なり上手だが、危険"
+	next "の少ない水の中での"
 
-	page "のんびりと暮らす方が"
+	page "んびりと暮らす方が"
 	next "ずっと好きみたいで"
 	next "よくもぐっている。@"

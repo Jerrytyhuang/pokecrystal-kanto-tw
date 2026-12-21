@@ -1,10 +1,10 @@
 	db "ときわたり@" ; species name
 	dw 6, 50 ; height (dm), weight (hg)
 
-	db   "もりのかみさまと"
-	next "あがめられるポケモン。"
-	next "うつくしいもりが"
+	db   "もりのかみさまとあ"
+	next "がめられるポケモン"
+	next "。うつくしいもりが"
 
-	page "あるところに"
-	next "セレビィはあらわれ"
-	next "だいちを守る。@"
+	page "あるところにセレビ"
+	next "ィはあらわれだいち"
+	next "を守る。@"

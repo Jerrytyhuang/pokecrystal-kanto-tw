@@ -1,10 +1,10 @@
 	db "ほのお@" ; species name
 	dw 9, 250 ; height (dm), weight (hg)
 
-	db   "たいないにじゅうぶんな"
-	next "ねつがたまると"
-	next "たいおんは"
+	db   "たいないにじゅうぶ"
+	next "んなねつがたまると"
+	next "たいおんは900どち"
 
-	page "900どちかくまで"
-	next "あがってしまう"
-	next "こともあるのだ。@"
+	page "かくまであがってし"
+	next "まうこともあるの"
+	next "だ。@"

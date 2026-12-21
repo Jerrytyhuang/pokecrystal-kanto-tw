@@ -1,10 +1,10 @@
 	db "かせき@" ; species name
 	dw 18, 590 ; height (dm), weight (hg)
 
-	db   "おお昔のそらを"
-	next "このポケモンは"
-	next "おそれることなく"
+	db   "おお昔のそらをこの"
+	next "ポケモンはおそれる"
+	next "ことなくじゆうにと"
 
-	page "じゆうにとびまわった"
-	next "そらのおうじゃとも"
-	next "よばれるポケモン。@"
+	page "びまわったそらのお"
+	next "うじゃともよばれる"
+	next "ポケモン。@"

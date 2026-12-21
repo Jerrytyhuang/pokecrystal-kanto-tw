@@ -1,10 +1,9 @@
 	db "おおあご@" ; species name
 	dw 23, 888 ; height (dm), weight (hg)
 
-	db   "おおきな体でも"
-	next "力づよい"
-	next "うしろあしのおかげで"
+	db   "おおきな体でも力づ"
+	next "よいうしろあしのお"
+	next "かげでりくじょうで"
 
-	page "りくじょうでも"
-	next "すばやく"
-	next "うごけるのだ。@"
+	page "もすばやくうごける"
+	next "のだ。@"

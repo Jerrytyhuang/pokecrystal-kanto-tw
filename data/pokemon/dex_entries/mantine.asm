@@ -1,10 +1,10 @@
 	db "カイト@" ; species name
 	dw 21, 2200 ; height (dm), weight (hg)
 
-	db   "うみをゆうゆうと"
-	next "およぎながら"
-	next "くちのなかにながれ"
+	db   "うみをゆうゆうとお"
+	next "よぎながらくちのな"
+	next "かにながれこんだも"
 
-	page "こんだものを食べる。"
-	next "はだざわりは"
-	next "かなりざらざらだ。@"
+	page "のを食べる。はだざ"
+	next "わりはかなりざらざ"
+	next "らだ。@"

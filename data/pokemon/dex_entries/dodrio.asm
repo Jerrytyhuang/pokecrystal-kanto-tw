@@ -1,10 +1,10 @@
 	db "みつごどり@" ; species name
 	dw 18, 852 ; height (dm), weight (hg)
 
-	db   "3つの頭のうち"
-	next "ひとつでもゆだんし"
-	next "めをはなしてしまうと"
+	db   "3つの頭のうちひと"
+	next "つでもゆだんしめを"
+	next "はなしてしまうとい"
 
-	page "いっしゅんのうちに"
-	next "はげしくつつかれて"
-	next "しまうぞ。@"
+	page "っしゅんのうちには"
+	next "げしくつつかれてし"
+	next "まうぞ。@"

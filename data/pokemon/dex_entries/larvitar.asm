@@ -1,10 +1,9 @@
 	db "いわはだ@" ; species name
 	dw 6, 720 ; height (dm), weight (hg)
 
-	db   "ちちゅうふかくで"
-	next "うまれる。やまひとつ"
-	next "ぶんのつちを"
+	db   "ちちゅうふかくでう"
+	next "まれる。やまひとつ"
+	next "ぶんのつちをたべ終"
 
-	page "たべ終わると"
-	next "体を作るため"
+	page "わると体を作るため"
 	next "さなぎになるのだ。@"

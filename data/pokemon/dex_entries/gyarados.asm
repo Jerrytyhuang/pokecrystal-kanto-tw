@@ -1,10 +1,10 @@
 	db "今日あく@" ; species name
 	dw 65, 2350 ; height (dm), weight (hg)
 
-	db   "あらそいがおこるたび"
-	next "どこからかあらわれて"
-	next "あたりいちめんを"
+	db   "あらそいがおこるた"
+	next "びどこからかあらわ"
+	next "れてあたりいちめん"
 
-	page "もやしつくす"
-	next "というおそろしい"
-	next "伝説がある。@"
+	page "をもやしつくすとい"
+	next "うおそろしい伝説が"
+	next "ある。@"

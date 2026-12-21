@@ -1,10 +1,10 @@
 	db "さなぎ@" ; species name
 	dw 7, 99 ; height (dm), weight (hg)
 
-	db   "進化する前の姿。"
-	next "このときはかたくなる"
-	next "くらいしかできない。"
+	db   "進化する前の姿。こ"
+	next "のときはかたくなる"
+	next "くらいしかできない"
 
-	page "こうげきされないように"
-	next "じっと動かずに"
-	next "たえている。@"
+	page "。こうげきされない"
+	next "ようにじっと動かず"
+	next "にたえている。@"

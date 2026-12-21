@@ -1,10 +1,10 @@
 	db "ぶたざる@" ; species name
 	dw 5, 280 ; height (dm), weight (hg)
 
-	db   "昨日えのむれで"
-	next "暮らしている。"
-	next "仲間からはぐれて"
+	db   "昨日えのむれで暮ら"
+	next "している。仲間から"
+	next "はぐれて1ぴきにな"
 
-	page "1ぴきになると"
-	next "さみしくなって"
-	next "おこりだしてしまう。@"
+	page "るとさみしくなって"
+	next "おこりだしてしま"
+	next "う。@"

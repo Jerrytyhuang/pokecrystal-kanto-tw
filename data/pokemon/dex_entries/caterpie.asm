@@ -1,10 +1,10 @@
 	db "いもむし@" ; species name
 	dw 3, 29 ; height (dm), weight (hg)
 
-	db   "しげった草むらや"
-	next "きのはのなかへもぐり"
-	next "自分とおなじ"
+	db   "しげった草むらやき"
+	next "のはのなかへもぐり"
+	next "自分とおなじいろの"
 
-	page "いろのはっぱにかくれ"
-	next "てきからみをまもり"
-	next "暮らしている。@"
+	page "はっぱにかくれてき"
+	next "からみをまもり暮ら"
+	next "している。@"

@@ -1138,9 +1138,9 @@ Pokedex_DrawMainScreenBG:
 	ret
 
 String_SEEN:
-	db "見つけた@"
+	db "見た@"
 String_OWN:
-	db "つかまえた@"
+	db "入手@"
 String_SELECT_OPTION:
 	db $3b, $48, $49, $4a, $44, $45, $46, $47 ; SELECT > OPTION
 	; fallthrough
@@ -1541,6 +1541,7 @@ Pokedex_PrintListing:
 	pop af
 	dec a
 	jr nz, .loop
+	farcall TW_FixGlyphAttrs ; drop stale bank-1 attrs on unseen rows
 	call Pokedex_LoadSelectedMonTiles
 	ret
 
@@ -1557,7 +1558,7 @@ Pokedex_PrintListing:
 	push hl
 	call GetPokemonName
 	pop hl
-	ld bc, -SCREEN_WIDTH + 3
+	ld bc, -SCREEN_WIDTH + 2
 	add hl, bc
 	ld a, $80
 	ld [wTWInvert], a

@@ -266,8 +266,8 @@ BattleText_TheresNoEscapeFromTrainerBattle:
 	prompt
 
 BattleText_GotAwaySafely:
-	text "うまく にげきれた"
-	line "！"
+	text "うまく"
+	line "にげきれた！"
 	prompt
 
 BattleText_UserFledUsingAStringBuffer1:
@@ -358,8 +358,8 @@ BattleText_WildMonIsEating:
 	text "野生の @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "エサを 食べている"
-	cont "！"
+	line "エサを"
+	cont "食べている！"
 	prompt
 
 BattleText_WildMonIsAngry:
@@ -436,8 +436,8 @@ BattleText_ItemHealedConfusion:
 
 AlreadyConfusedText:
 	text "<TARGET>"
-	line "すでに こんらん中"
-	cont "！"
+	line "すでに"
+	cont "こんらん中！"
 	prompt
 
 BattleText_UsersHurtByStringBuffer1:
@@ -622,8 +622,7 @@ UnaffectedText:
 
 DoesntAffectText:
 	text "<TARGET>には"
-	line "効果が ないようだ"
-	cont "…"
+	line "効果が ないようだ…"
 	prompt
 
 CriticalHitText:
@@ -635,8 +634,8 @@ OneHitKOText:
 	prompt
 
 SuperEffectiveText:
-	text "効果は ばつぐんだ"
-	line "！"
+	text "効果は"
+	line "ばつぐんだ！"
 	prompt
 
 NotVeryEffectiveText:
@@ -711,8 +710,8 @@ FellAsleepText:
 
 AlreadyAsleepText:
 	text "<TARGET>"
-	line "もう ねむっている"
-	cont "！"
+	line "もう"
+	cont "ねむっている！"
 	prompt
 
 WasPoisonedText:
@@ -864,8 +863,8 @@ MimicLearnedMoveText:
 
 WasSeededText:
 	text "<TARGET>"
-	line "タネを うえつけた"
-	cont "！"
+	line "タネを"
+	cont "うえつけた！"
 	prompt
 
 EvadedText:
@@ -936,14 +935,12 @@ ItFailedText:
 
 DidntAffect1Text:
 	text "<TARGET>には"
-	line "効果が ないようだ"
-	cont "…"
+	line "効果が ないようだ…"
 	prompt
 
 DidntAffect2Text:
 	text "<TARGET>には"
-	line "効果が ないようだ"
-	cont "…"
+	line "効果が ないようだ…"
 	prompt
 
 HPIsFullText:
@@ -971,8 +968,8 @@ FullyParalyzedText:
 
 AlreadyParalyzedText:
 	text "<TARGET>"
-	line "もう まひしている"
-	cont "！"
+	line "もう"
+	cont "まひしている！"
 	prompt
 
 ProtectedByText:
@@ -1101,8 +1098,8 @@ BlewSpikesText:
 	prompt
 
 DownpourText:
-	text "雨が 降りはじめた"
-	line "！"
+	text "雨が"
+	line "降りはじめた！"
 	prompt
 
 SunGotBrightText:

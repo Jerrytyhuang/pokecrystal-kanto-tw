@@ -39,8 +39,8 @@ _NameRaterBetterNameText::
 	cont "名前に するか？"
 
 	para "もっと いい 名前を"
-	line "つけて あげようか"
-	cont "？"
+	line "つけて"
+	cont "あげようか？"
 	done
 
 _NameRaterWhatNameText::
@@ -73,8 +73,8 @@ _NameRaterPerfectNameText::
 	para "これからも 大事に"
 	line "@"
 	text_ram wStringBuffer1
-	text "して やるんじゃよ"
-	line "。"
+	text "して"
+	line "やるんじゃよ。"
 	done
 
 _NameRaterEggText::
@@ -214,10 +214,10 @@ _NoRoomTMHMText::
 	prompt
 
 _ReceivedTMHMText::
-	text "を 手に入れた！"
-	line "@"
+	text "@"
 	text_ram wStringBuffer1
-	text "！"
+	text "を"
+	line "手に入れた！"
 	prompt
 
 _MysteryGiftCanceledText::
@@ -247,7 +247,6 @@ _MysteryGiftOneADayText::
 	text "ごめんね。"
 	line "おなじ人と"
 	cont "1にち 1かいまで。"
-	cont "。"
 	prompt
 
 _MysteryGiftSentText::
@@ -440,8 +439,8 @@ _UseWhirlpoolText::
 	prompt
 
 _MayPassWhirlpoolText::
-	text "すごい うずしおだ"
-	line "！"
+	text "すごい"
+	line "うずしおだ！"
 	para "ポケモンなら"
 	line "こえられる かも。"
 	done
@@ -510,19 +509,17 @@ _CantGetOffBikeText::
 	done
 
 _GotOnBikeText::
-	text "<PLAYER>は のった"
-	line "。"
-	cont "@"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer2
-	text "。"
+	text "に のった！"
 	done
 
 _GotOffBikeText::
-	text "<PLAYER>は おりた"
-	line "。"
-	cont "@"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer2
-	text "。"
+	text "から おりた。"
 	done
 
 _AskCutText::
@@ -545,7 +542,8 @@ _FoundItemText::
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "！"
+	text "を"
+	cont "見つけた！"
 	done
 
 _CantCarryItemText::
@@ -603,8 +601,7 @@ _SweetScentNothingText::
 
 _SquirtbottleNothingText::
 	text "<PLAYER>は水をかけ"
-	line "た"
-	cont "。"
+	line "た。"
 
 	para "しかし なにも"
 	line "おこらなかった…"
@@ -623,13 +620,13 @@ _AnEggCantHoldAnItemText::
 	prompt
 
 _PackNoItemText::
-	text "道具が ありません"
-	line "。"
+	text "道具が"
+	line "ありません。"
 	done
 
 _AskThrowAwayText::
-	text "いくつ すてますか"
-	line "？"
+	text "いくつ"
+	line "すてますか？"
 	done
 
 _AskQuantityThrowAwayText::
@@ -856,8 +853,8 @@ _LeftWithDayCareManText::
 	done
 
 _BreedBrimmingWithEnergyText::
-	text "元気が あふれてる"
-	line "。"
+	text "元気が"
+	line "あふれてる。"
 	prompt
 
 _BreedNoInterestText::
@@ -1126,8 +1123,8 @@ _CaughtAskNicknameText::
 	text "この"
 	line "@"
 	text_ram wStringBuffer1
-	text "に名前をつけますか"
-	line "？"
+	text "に名前をつけま"
+	line "すか？"
 	done
 
 _PokecenterPCCantUseText::
@@ -1169,8 +1166,8 @@ _PlayersPCNoRoomWithdrawText::
 	prompt
 
 _PlayersPCNoItemsText::
-	text "道具が ありません"
-	line "！"
+	text "道具が"
+	line "ありません！"
 	prompt
 
 _PlayersPCHowManyDepositText::
@@ -1232,8 +1229,8 @@ _PokecenterPCOaksClosedText::
 
 _OakPCText1::
 	text "ずかんを ひょうか"
-	line "して もらいますか"
-	cont "？"
+	line "して"
+	cont "もらいますか？"
 	done
 
 _OakPCText2::
@@ -1352,8 +1349,8 @@ _OakRating12::
 _OakRating13::
 	text "おお！ まえの"
 	line "研究 より"
-	cont "おおく 見つけたな"
-	cont "！"
+	cont "おおく"
+	cont "見つけたな！"
 	done
 
 _OakRating14::
@@ -1416,16 +1413,14 @@ _TrainerRankingExplanationText:: ; unreferenced
 	para "いま おくった"
 	line "記録が"
 	cont "ランクイン"
-	cont "するかも？"
-	cont "！"
+	cont "するかも？！"
 
 	para ""
 	done
 
 _TrainerRankingNoDataText:: ; unreferenced
 	text "ランキング"
-	line "データが"
-	cont "。"
+	line "データが。"
 
 	para "通信 して"
 	line "しゅとくしてくださ"
@@ -1444,13 +1439,12 @@ _MemoryGameDarnText::
 
 _StartMenuContestEndText::
 	text "むしとり"
-	line "たいかいを"
-	cont "？"
+	line "たいかいを？"
 	done
 
 _ItemsTossOutHowManyText::
-	text "いくつ すてますか"
-	line "？"
+	text "いくつ"
+	line "すてますか？"
 	cont "@"
 	text_ram wStringBuffer2
 	text "？"
@@ -1473,8 +1467,8 @@ _ItemsDiscardedText::
 	prompt
 
 _ItemsTooImportantText::
-	text "それは大事なものだ"
-	line "。"
+	text "それは大事なも"
+	line "のだ。"
 	cont "すてることはできな"
 	cont "い！"
 	prompt

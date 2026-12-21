@@ -1,10 +1,10 @@
 	db "あしか@" ; species name
 	dw 17, 1200 ; height (dm), weight (hg)
 
-	db   "ひるまはあさいうみの"
-	next "そこでねむり"
-	next "さむいよるになると"
+	db   "ひるまはあさいうみ"
+	next "のそこでねむりさむ"
+	next "いよるになるとめを"
 
-	page "めをさまして"
-	next "うみをおよぎながら"
-	next "エサを探すのだ。@"
+	page "さましてうみをおよ"
+	next "ぎながらエサを探す"
+	next "のだ。@"

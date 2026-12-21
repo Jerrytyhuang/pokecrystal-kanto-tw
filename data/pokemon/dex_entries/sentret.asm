@@ -1,10 +1,10 @@
 	db "みはり@" ; species name
 	dw 8, 60 ; height (dm), weight (hg)
 
-	db   "見張りの役目を"
-	next "しているときに"
-	next "危険を見つけると、"
+	db   "見張りの役目をして"
+	next "いるときに危険を見"
+	next "つけると、するどい"
 
-	page "するどい鳴き声を出して"
-	next "しっぽで地面をたたき"
-	next "仲間に知らせる。@"
+	page "鳴き声を出してしっ"
+	next "ぽで地面をたたき仲"
+	next "間に知らせる。@"

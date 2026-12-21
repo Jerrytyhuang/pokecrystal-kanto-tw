@@ -1,10 +1,10 @@
 	db "わたげ@" ; species name
 	dw 6, 78 ; height (dm), weight (hg)
 
-	db   "ふわふわのたいもうに"
-	next "たくさんのくうきを"
-	next "ためこむので"
+	db   "ふわふわのたいもう"
+	next "にたくさんのくうき"
+	next "をためこむのであつ"
 
-	page "あついなつはすずしく"
-	next "さむいふゆも"
-	next "あったかなのだ。@"
+	page "いなつはすずしくさ"
+	next "むいふゆもあったか"
+	next "なのだ。@"

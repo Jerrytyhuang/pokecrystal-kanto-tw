@@ -1,10 +1,10 @@
 	db "ようせい@" ; species name
 	dw 6, 75 ; height (dm), weight (hg)
 
-	db   "ふだんはめったに"
-	next "みつからないのに"
-	next "まんげつのよるは"
+	db   "ふだんはめったにみ"
+	next "つからないのにまん"
+	next "げつのよるはなぜか"
 
-	page "なぜかあつまってきて"
-	next "みつけやすくなる"
-	next "不思議なポケモン。@"
+	page "あつまってきてみつ"
+	next "けやすくなる不思議"
+	next "なポケモン。@"

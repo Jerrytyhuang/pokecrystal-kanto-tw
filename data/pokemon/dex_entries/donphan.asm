@@ -1,10 +1,10 @@
 	db "よろい@" ; species name
 	dw 11, 1200 ; height (dm), weight (hg)
 
-	db   "ひふがものすごく"
-	next "かたくぶあついので"
-	next "ふつうのこうげきでは"
+	db   "ひふがものすごくか"
+	next "たくぶあついのでふ"
+	next "つうのこうげきでは"
 
-	page "体に"
-	next "かすりキズひとつ"
-	next "つけられないのだ。@"
+	page "体にかすりキズひと"
+	next "つつけられないの"
+	next "だ。@"

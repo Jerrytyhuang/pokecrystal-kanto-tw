@@ -1,10 +1,10 @@
 	db "フラワー@" ; species name
 	dw 7, 40 ; height (dm), weight (hg)
 
-	db   "まわりでうごくものに"
-	next "きづくとすぐに"
-	next "ツルをのばして"
+	db   "まわりでうごくもの"
+	next "にきづくとすぐにツ"
+	next "ルをのばしてその相"
 
-	page "その相手に"
-	next "いきおいよくうちつけ"
-	next "こうげきをする。@"
+	page "手にいきおいよくう"
+	next "ちつけこうげきをす"
+	next "る。@"

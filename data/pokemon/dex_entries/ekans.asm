@@ -1,10 +1,10 @@
 	db "へび@" ; species name
 	dw 20, 69 ; height (dm), weight (hg)
 
-	db   "ほそながいしたを"
-	next "チロチロだして"
-	next "においをさぐりだす。"
+	db   "ほそながいしたをチ"
+	next "ロチロだしてにおい"
+	next "をさぐりだす。みつ"
 
-	page "みつけだしたら"
-	next "くちをおおきくあけ"
-	next "まるのみにしてしまう。@"
+	page "けだしたらくちをお"
+	next "おきくあけまるのみ"
+	next "にしてしまう。@"

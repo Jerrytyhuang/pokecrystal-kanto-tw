@@ -1,10 +1,10 @@
 	db "バーチャル@" ; species name
 	dw 8, 365 ; height (dm), weight (hg)
 
-	db   "長い研究の末に"
-	next "作り出された人工の"
-	next "ポケモンである。"
+	db   "長い研究の末に作り"
+	next "出された人工のポケ"
+	next "モンである。プログ"
 
-	page "プログラムされた"
-	next "決まった動作しか"
-	next "することができない。@"
+	page "ラムされた決まった"
+	next "動作しかすることが"
+	next "できない。@"

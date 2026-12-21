@@ -1,10 +1,10 @@
 	db "こどく@" ; species name
 	dw 4, 65 ; height (dm), weight (hg)
 
-	db   "うまれてすぐに"
-	next "ははおやをなくした。"
-	next "いつもははのホネを"
+	db   "うまれてすぐにはは"
+	next "おやをなくした。い"
+	next "つもははのホネをか"
 
-	page "かぶっているので"
-	next "すがおをだれにも"
-	next "みせたことがない。@"
+	page "ぶっているのですが"
+	next "おをだれにもみせた"
+	next "ことがない。@"

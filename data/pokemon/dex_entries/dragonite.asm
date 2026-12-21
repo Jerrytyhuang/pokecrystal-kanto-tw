@@ -1,10 +1,10 @@
 	db "ドラゴン@" ; species name
 	dw 22, 2100 ; height (dm), weight (hg)
 
-	db   "ひろいうみのどこかに"
-	next "カイリューたちだけが"
-	next "あつまって暮らす"
+	db   "ひろいうみのどこか"
+	next "にカイリューたちだ"
+	next "けがあつまって暮ら"
 
-	page "不思議なしまが"
-	next "あるという伝説が"
-	next "のこっている。@"
+	page "す不思議なしまがあ"
+	next "るという伝説がのこ"
+	next "っている。@"

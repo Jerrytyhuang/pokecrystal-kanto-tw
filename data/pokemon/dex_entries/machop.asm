@@ -1,10 +1,10 @@
 	db "かいりき@" ; species name
 	dw 8, 195 ; height (dm), weight (hg)
 
-	db   "やまのなかで"
-	next "おおきないわをあげて"
-	next "体をきたえている。"
+	db   "やまのなかでおおき"
+	next "ないわをあげて体を"
+	next "きたえている。おも"
 
-	page "おもいゴローンも"
-	next "かるがると"
-	next "もちあげられるのだ。@"
+	page "いゴローンもかるが"
+	next "るともちあげられる"
+	next "のだ。@"

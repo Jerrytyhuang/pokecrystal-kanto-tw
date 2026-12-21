@@ -1,10 +1,10 @@
 	db "ふんしゃ@" ; species name
 	dw 6, 120 ; height (dm), weight (hg)
 
-	db   "敵のついせきからにげる"
-	next "ため、口から強く"
-	next "水をふきだし、"
+	db   "敵のついせきからに"
+	next "げるため、口から強"
+	next "く水をふきだし、そ"
 
-	page "その激しい反動を"
-	next "利用して後ろへ"
-	next "素早く泳ぎ去る。@"
+	page "の激しい反動を利用"
+	next "して後ろへ素早く泳"
+	next "ぎ去る。@"

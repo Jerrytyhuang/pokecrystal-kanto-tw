@@ -1,10 +1,10 @@
 	db "さんご@" ; species name
 	dw 6, 50 ; height (dm), weight (hg)
 
-	db   "頭のえだから"
-	next "きれいなうみの"
-	next "えいようをすいとる。"
+	db   "頭のえだからきれい"
+	next "なうみのえいようを"
+	next "すいとる。よごれた"
 
-	page "よごれたうみでは"
-	next "いきていくことが"
-	next "できないのだ。@"
+	page "うみではいきていく"
+	next "ことができないの"
+	next "だ。@"

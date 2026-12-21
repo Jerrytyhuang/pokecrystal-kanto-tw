@@ -1,10 +1,10 @@
 	db "伝説@" ; species name
 	dw 19, 1550 ; height (dm), weight (hg)
 
-	db   "ふるいえまきには"
-	next "おおそうげんを"
-	next "かけまわるすがたに"
+	db   "ふるいえまきにはお"
+	next "おそうげんをかけま"
+	next "わるすがたにひとび"
 
-	page "ひとびとがみとれたと"
-	next "しるされており"
-	next "昔からあいされた。@"
+	page "とがみとれたとしる"
+	next "されており昔からあ"
+	next "いされた。@"

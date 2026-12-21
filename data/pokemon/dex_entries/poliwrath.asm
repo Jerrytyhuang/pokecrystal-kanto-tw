@@ -1,10 +1,10 @@
 	db "おたま@" ; species name
 	dw 13, 540 ; height (dm), weight (hg)
 
-	db   "きたえあげられた手足を"
-	next "使って、水の上を"
-	next "しずまずに少しの間"
+	db   "きたえあげられた手"
+	next "足を使って、水の上"
+	next "をしずまずに少しの"
 
-	page "はしりぬけることが"
-	next "できるほど優れた"
+	page "間はしりぬけること"
+	next "ができるほど優れた"
 	next "身体能力を持つ。@"

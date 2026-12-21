@@ -1,10 +1,10 @@
 	db "こうもり@" ; species name
 	dw 8, 75 ; height (dm), weight (hg)
 
-	db   "昼間はたくさんの"
-	next "仲間と集まって、"
-	next "古い建物のかげや"
+	db   "昼間はたくさんの仲"
+	next "間と集まって、古い"
+	next "建物のかげや暗いど"
 
-	page "暗いどうくつの天井に"
-	next "逆さまにぶら下がり"
-	next "ねむっている。@"
+	page "うくつの天井に逆さ"
+	next "まにぶら下がりねむ"
+	next "っている。@"

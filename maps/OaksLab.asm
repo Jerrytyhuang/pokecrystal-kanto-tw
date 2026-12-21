@@ -462,9 +462,9 @@ OaksLabDeliverParcelText1:
 	line "わたすもの が"
 	cont "ある？"
 
-	para "<PLAYER>はおとどけ"
-	line "を オーキドに"
-	cont "わたした"
+	para "<PLAYER>は"
+	line "おとどけものを"
+	cont "オーキドに わたした"
 	done
 
 OaksLabDeliverParcelText2:

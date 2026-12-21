@@ -1,10 +1,10 @@
 	db "こいぬ@" ; species name
 	dw 7, 190 ; height (dm), weight (hg)
 
-	db   "かなりひろいなわばり"
-	next "をもっている。"
-	next "しらないにおいが"
+	db   "かなりひろいなわば"
+	next "りをもっている。し"
+	next "らないにおいがする"
 
-	page "するとおおごえで"
-	next "ほえたてて"
-	next "おいはらうのだ。@"
+	page "とおおごえでほえた"
+	next "てておいはらうの"
+	next "だ。@"

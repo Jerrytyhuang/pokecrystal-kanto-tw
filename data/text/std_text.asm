@@ -50,8 +50,8 @@ PokeComNurseNiteText:
 NurseAskHealText:
 	text "ここでは"
 	line "ポケモンの"
-	cont "体力を 回復します"
-	cont "。"
+	cont "体力を"
+	cont "回復します。"
 	para "あなたの"
 	line "ポケモンを"
 	cont "休ませますか？"
@@ -160,8 +160,8 @@ LookTownMapText:
 	done
 
 WindowText:
-	text "自分が うつってる"
-	line "！"
+	text "自分が"
+	line "うつってる！"
 	cont "なかなか"
 	cont "いい感じ！"
 	done
@@ -175,7 +175,6 @@ HomepageText:
 	line "ずっと こうしんさ"
 	cont "れて"
 	para "いない みたいだ…"
-	line "…"
 	done
 
 	; not used
@@ -240,13 +239,14 @@ ReceivedItemText:
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer4
-	text "。"
+	text "を"
+	cont "もらった！"
 	done
 
 ContestResults_JoinUsNextTimeText:
 	text "つぎの 大会にも"
-	line "さんか してくれよ"
-	cont "！"
+	line "さんか"
+	cont "してくれよ！"
 	done
 
 ContestResults_ConsolationPrizeText:
@@ -257,8 +257,8 @@ ContestResults_ConsolationPrizeText:
 	done
 
 ContestResults_DidNotWinText:
-	text "つぎは がんばれよ"
-	line "！"
+	text "つぎは"
+	line "がんばれよ！"
 	cont "がんばって！"
 	done
 
@@ -288,8 +288,8 @@ GymStatue_WinningTrainersText:
 	text "リーダー:@"
 	text_ram wStringBuffer4
 	text_start
-	para "かちぬいたトレーナ"
-	line "ー:"
+	para "かちぬいた"
+	line "トレーナー:"
 	cont "<PLAYER>"
 	done
 
@@ -303,8 +303,8 @@ CoinVendor_NoCoinCaseText:
 	line "かいますか？"
 	para "おや、コインケース"
 	line "を"
-	cont "もって いませんね"
-	cont "。"
+	cont "もって"
+	cont "いませんね。"
 	done
 
 CoinVendor_IntroText:

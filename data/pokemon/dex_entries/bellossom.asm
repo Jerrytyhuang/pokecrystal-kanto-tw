@@ -1,10 +1,10 @@
 	db "フラワー@" ; species name
 	dw 4, 58 ; height (dm), weight (hg)
 
-	db   "キレイハナがあつまり"
-	next "おどり始めると"
-	next "はなびらどうしが"
+	db   "キレイハナがあつま"
+	next "りおどり始めるとは"
+	next "なびらどうしがふれ"
 
-	page "ふれあって"
-	next "ここちよいきれいな"
-	next "おとがひびくのだ。@"
+	page "あってここちよいき"
+	next "れいなおとがひびく"
+	next "のだ。@"

@@ -1,10 +1,10 @@
 	db "あひる@" ; species name
 	dw 17, 766 ; height (dm), weight (hg)
 
-	db   "すきなしずかなかわや"
-	next "ながれのおそい"
-	next "みずうみのなかを"
+	db   "すきなしずかなかわ"
+	next "やながれのおそいみ"
+	next "ずうみのなかをゆう"
 
-	page "ゆうがに"
-	next "およいでいるすがたが"
-	next "よくみられる。@"
+	page "がにおよいでいるす"
+	next "がたがよくみられ"
+	next "る。@"

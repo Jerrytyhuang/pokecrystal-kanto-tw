@@ -1,10 +1,10 @@
 	db "ヘドロ@" ; species name
 	dw 9, 300 ; height (dm), weight (hg)
 
-	db   "2ひきの体が"
-	next "まざりあうことで"
-	next "たいないのせいぶんが"
+	db   "2ひきの体がまざり"
+	next "あうことでたいない"
+	next "のせいぶんがはんの"
 
-	page "はんのうをおこし"
-	next "新しいどくそが"
-	next "うまれてしまう。@"
+	page "うをおこし新しいど"
+	next "くそがうまれてしま"
+	next "う。@"

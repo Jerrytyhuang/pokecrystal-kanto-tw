@@ -1,10 +1,10 @@
 	db "おなが@" ; species name
 	dw 8, 115 ; height (dm), weight (hg)
 
-	db   "きようなしっぽで"
-	next "えだにぶらさがり"
-	next "はずみをつけて"
+	db   "きようなしっぽでえ"
+	next "だにぶらさがりはず"
+	next "みをつけてきからき"
 
-	page "きからきへと"
-	next "かるやかにとびうつる"
-	next "すばやいポケモン。@"
+	page "へとかるやかにとび"
+	next "うつるすばやいポケ"
+	next "モン。@"

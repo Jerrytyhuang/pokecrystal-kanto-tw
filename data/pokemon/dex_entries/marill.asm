@@ -1,10 +1,9 @@
 	db "みずねずみ@" ; species name
 	dw 4, 85 ; height (dm), weight (hg)
 
-	db   "みずをはじく"
-	next "たいもうをしている。"
-	next "みずのなかで"
+	db   "みずをはじくたいも"
+	next "うをしている。みず"
+	next "のなかでおもいきり"
 
-	page "おもいきり遊んでも"
-	next "体はいつも"
+	page "遊んでも体はいつも"
 	next "さらさらなのだ。@"

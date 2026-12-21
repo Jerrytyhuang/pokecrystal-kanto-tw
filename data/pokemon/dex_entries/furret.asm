@@ -1,10 +1,10 @@
 	db "どうなが@" ; species name
 	dw 18, 325 ; height (dm), weight (hg)
 
-	db   "ほそながい体に"
-	next "ぴったりサイズの"
-	next "せまいすあなにすむ。"
+	db   "ほそながい体にぴっ"
+	next "たりサイズのせまい"
+	next "すあなにすむ。おく"
 
-	page "おくへほるほど"
-	next "めいろのように"
-	next "なっていくのだ。@"
+	page "へほるほどめいろの"
+	next "ようになっていくの"
+	next "だ。@"

@@ -1,10 +1,10 @@
 	db "とびさそり@" ; species name
 	dw 11, 648 ; height (dm), weight (hg)
 
-	db   "けわしいがけのうえに"
-	next "すをつくっている。"
-	next "そらをかっくう"
+	db   "けわしいがけのうえ"
+	next "にすをつくっている"
+	next "。そらをかっくうし"
 
-	page "したあとは"
-	next "地面をぴょんぴょん"
-	next "はねてすへもどる。@"
+	page "たあとは地面をぴょ"
+	next "んぴょんはねてすへ"
+	next "もどる。@"

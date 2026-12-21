@@ -1,10 +1,10 @@
 	db "せんすい@" ; species name
 	dw 52, 2160 ; height (dm), weight (hg)
 
-	db   "はげしいあらしを"
-	next "しずめるほどの"
-	next "すごいパワーを持つ。"
+	db   "はげしいあらしをし"
+	next "ずめるほどのすごい"
+	next "パワーを持つ。あら"
 
-	page "あらしがおこるとき"
-	next "ルギアのすがたが"
-	next "みられるという。@"
+	page "しがおこるときルギ"
+	next "アのすがたがみられ"
+	next "るという。@"

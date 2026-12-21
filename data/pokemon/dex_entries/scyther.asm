@@ -1,10 +1,10 @@
 	db "かまきり@" ; species name
 	dw 15, 560 ; height (dm), weight (hg)
 
-	db   "じまんの素早さに"
-	next "強いほこりを持つ。"
-	next "何が起きたのかさえ"
+	db   "じまんの素早さに強"
+	next "いほこりを持つ。何"
+	next "が起きたのかさえ相"
 
-	page "相手が理解する"
-	next "前に、すでに"
-	next "たおしてしまっている。@"
+	page "手が理解する前に、"
+	next "すでにたおしてしま"
+	next "っている。@"

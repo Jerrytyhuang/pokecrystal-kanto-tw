@@ -1,10 +1,10 @@
 	db "ひねずみ@" ; species name
 	dw 5, 79 ; height (dm), weight (hg)
 
-	db   "おこったときには"
-	next "せなかからふきだす"
-	next "ほのおがもっとも"
+	db   "おこったときにはせ"
+	next "なかからふきだすほ"
+	next "のおがもっともはげ"
 
-	page "はげしくもえあがる。"
-	next "そのほのおで"
-	next "てきをいかくする。@"
+	page "しくもえあがる。そ"
+	next "のほのおでてきをい"
+	next "かくする。@"

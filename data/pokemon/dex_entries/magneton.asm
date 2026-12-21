@@ -1,10 +1,9 @@
 	db "じしゃく@" ; species name
 	dw 10, 600 ; height (dm), weight (hg)
 
-	db   "たくさんのレアコイルが"
-	next "あつまると"
-	next "そのときにうまれる"
+	db   "たくさんのレアコイ"
+	next "ルがあつまるとその"
+	next "ときにうまれる強い"
 
-	page "強いじばが"
-	next "でんぱをみだして"
-	next "しまうのだ。@"
+	page "じばがでんぱをみだ"
+	next "してしまうのだ。@"
