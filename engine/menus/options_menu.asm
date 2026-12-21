@@ -83,7 +83,7 @@ StringOptions:
 	db "サウンド：<LF><LF>"
 	db "プリント：<LF><LF>"
 	db "メニューせつめい：<LF><LF>"
-	db "ウインドウ：タイプ<LF><LF>"
+	db "ウインドウ：<LF>　　　　　　　　　タイプ<LF>"
 	db "やめる@"
 
 GetOptionPointer:
@@ -472,7 +472,7 @@ Options_Frame:
 	ld [hl], a
 UpdateFrame:
 	ld a, [wTextboxFrame]
-	hlcoord 16, 15 ; where on the screen the number is drawn
+	hlcoord 15, 15 ; where on the screen the number is drawn
 	add '1'
 	ld [hl], a
 	call LoadFontsExtra
