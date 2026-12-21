@@ -132,7 +132,7 @@ AnimateHallOfFame:
 	ret
 
 .String_NewHallOfFamer:
-	db "New Hall of Famer!@"
+	db "しん でんどういり！@"
 
 GetHallOfFameParty:
 	ld hl, wHallOfFamePokemonList
@@ -400,10 +400,10 @@ _HallOfFamePC:
 	db "@"
 
 .HOFMaster:
-	db "    HOF Master!@"
+	db "  でんどうマスター！@"
 
 .TimeFamer:
-	db "    -Time Famer@"
+	db "  かいめのでんどういり@"
 
 LoadHOFTeam:
 	ld a, [wJumptableIndex]
@@ -602,4 +602,4 @@ HOF_AnimatePlayerPic:
 	ret
 
 .PlayTime:
-	db "PLAY TIME@"
+	db "プレイじかん@"

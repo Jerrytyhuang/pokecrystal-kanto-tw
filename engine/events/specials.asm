@@ -88,7 +88,7 @@ NameRival:
 	ld a, [wMenuCursorY]
 	dec a
 	jr z, .NewName
-	ld a, "@"
+	ld a, '@'
 	ld bc, NAME_LENGTH
 	ld hl, wRivalName
 	call ByteFill
@@ -106,7 +106,7 @@ NameRival:
 	ret
 
 .DefaultName:
-	db "BLUE@"
+	db "グリーン@"
 
 NameRater:
 	farcall _NameRater

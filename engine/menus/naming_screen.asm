@@ -117,7 +117,7 @@ NamingScreenJumptable:
 	ret
 
 .NicknameStrings:
-	db "'S@"
+	db "の@"
 	db "ニックネームは？@"
 
 .Player:

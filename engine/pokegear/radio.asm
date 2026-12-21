@@ -571,7 +571,7 @@ OaksPKMNTalk11:
 	jp PlaceRadioString
 
 .pokemon_string
-	db "#MON@"
+	db "ポケモン@"
 
 OaksPKMNTalk12:
 	ld hl, wRadioTextDelay
@@ -583,7 +583,7 @@ OaksPKMNTalk12:
 	jp PlaceRadioString
 
 .pokemon_channel_string
-	db "#MON Channel@"
+	db "ポケモンチャンネル@"
 
 OaksPKMNTalk13:
 	ld hl, wRadioTextDelay

@@ -604,7 +604,7 @@ ExchangeBytes:
 	ret
 
 String_PleaseWait:
-	db "PLEASE WAIT!@"
+	db "しばらく おまちください@"
 
 ClearLinkData:
 	ld hl, wLinkData
@@ -1579,7 +1579,7 @@ LinkTrade_TradeStatsMenu:
 	text_end
 
 .String_Stats_Trade:
-	db "STATS     TRADE@"
+	db "つよさ     こうかん@"
 
 .LinkAbnormalMonText:
 	text_far _LinkAbnormalMonText
@@ -1672,7 +1672,7 @@ GSPlaceTradeScreenFooter: ; unreferenced
 	jp PlaceString
 
 .CancelString:
-	db "CANCEL@"
+	db "やめる@"
 
 LinkTradePlaceArrow:
 ; Indicates which pokemon the other player has selected to trade
@@ -2068,19 +2068,19 @@ InitTradeMenuDisplay_Delay:
 	jp InitTradeMenuDisplay
 
 String_TradeCancel:
-	db   "TRADE"
-	next "CANCEL@"
+	db   "こうかん"
+	next "やめる@"
 
 LinkAskTradeForText:
 	text_far _LinkAskTradeForText
 	text_end
 
 String_TradeCompleted:
-	db   "Trade completed!@"
+	db   "こうかん せいりつ！@"
 
 String_TooBadTheTradeWasCanceled:
-	db   "Too bad! The trade"
-	next "was canceled!@"
+	db   "ざんねん！ こうかんは"
+	next "ちゅうしに なりました！@"
 
 LinkTextboxAtHL:
 	ld d, h

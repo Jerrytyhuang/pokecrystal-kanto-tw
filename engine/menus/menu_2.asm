@@ -196,13 +196,13 @@ StartMenu_PrintBugContestStatus:
 .BallsJPString: ; unreferenced
 	db "ボール　　　こ@"
 .CaughtString:
-	db "CAUGHT@"
+	db "つかまえた@"
 .BallsString:
-	db "BALLS:@"
+	db "ボール：@"
 .NoneString:
-	db "None@"
+	db "なし@"
 .LevelString:
-	db "LEVEL@"
+	db "レベル@"
 
 FindApricornsInBag:
 ; Checks the bag for Apricorns.

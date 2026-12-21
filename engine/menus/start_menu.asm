@@ -229,8 +229,8 @@ StartMenu::
 	next "とじる@"
 
 .QuitDesc:
-	db   "Quit and"
-	next "be judged.@"
+	db   "たいかいを"
+	next "やめる@"
 
 .OpenMenu:
 	ld a, [wMenuSelection]

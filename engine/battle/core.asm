@@ -5769,7 +5769,7 @@ MoveInfoBox:
 	ld [wStringBuffer1], a
 	call .PrintPP
 
-	hlcoord 1, 9
+	hlcoord 1, 10
 	ld de, .Type
 	call PlaceString
 
@@ -5779,7 +5779,7 @@ MoveInfoBox:
 	callfar UpdateMoveData
 	ld a, [wPlayerMoveStruct + MOVE_ANIM]
 	ld b, a
-	hlcoord 2, 10
+	hlcoord 5, 10
 	predef PrintMoveType
 
 .done

@@ -647,7 +647,7 @@ BankOfMom_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "GET@"
-	db "SAVE@"
-	db "CHANGE@"
-	db "CANCEL@"
+	db "もらう@"
+	db "あずける@"
+	db "きりかえ@"
+	db "やめる@"

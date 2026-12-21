@@ -408,23 +408,17 @@
 	charmap "リ", $d8
 	charmap "ベ", $3d
 	charmap "ペ", $47
-	charmap "ぃ", $b2
-	charmap "ぅ", $b3
 	charmap "ヴ", $1b
 	charmap "、", $7f
 	charmap "〜", $e3
 	charmap "～", $e3
-	charmap "『", $72
 	charmap "（", $70
 	charmap "）", $71
 	charmap "：", $6d
 	charmap "／", $f3
-	charmap "×", $f1
 	charmap "．", $f2
 
 
-	charmap "．", $f2
-	charmap "／", $f3
 
 	charmap "ォ", $f4
 

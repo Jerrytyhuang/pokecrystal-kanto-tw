@@ -80,11 +80,11 @@ _BillsPC:
 	dw .strings
 
 .strings
-	db "WITHDRAW <PK><MN>@"
-	db "DEPOSIT <PK><MN>@"
-	db "CHANGE BOX@"
-	db "MOVE <PK><MN> W/O MAIL@"
-	db "SEE YA!@"
+	db "ポケモンを つれていく@"
+	db "ポケモンを あずける@"
+	db "ボックスを かえる@"
+	db "メールなしで いどう@"
+	db "さようなら！@"
 
 .Jumptable:
 	dw BillsPC_WithdrawMenu

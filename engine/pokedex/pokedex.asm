@@ -1744,8 +1744,8 @@ Pokedex_DisplayModeDescription:
 	next "ならべています@"
 
 .UnownMode:
-	db   "UNOWN are listed"
-	next "in catching order.@"
+	db   "アンノーンは つかまえた"
+	next "じゅんに ならんでいます@"
 
 Pokedex_DisplayChangingModesMessage:
 	xor a
@@ -1967,8 +1967,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	ret
 
 .TypeNotFound:
-	db   "The specified type"
-	next "was not found.@"
+	db   "していした タイプは"
+	next "みつかりませんでした@"
 
 Pokedex_UpdateCursorOAM:
 	ld a, [wCurDexMode]

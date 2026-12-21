@@ -80,11 +80,11 @@ DisplayCaughtContestMonStats:
 	ret
 
 .Health:
-	db "HEALTH@"
+	db "たいりょく@"
 .Stock:
-	db " STOCK <PKMN> @"
+	db " あずけ<PKMN> @"
 .This:
-	db " THIS <PKMN>  @"
+	db " この<PKMN>  @"
 
 ContestAskSwitchText:
 	text_far _ContestAskSwitchText

@@ -153,8 +153,7 @@ BuenaPrintText::
 
 PrintTextboxText::
 	bccoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	call PrintTextboxTextAt
-	ret
+	jp PrintTextboxTextAt
 
 SetUpTextbox::
 	push hl
@@ -241,15 +240,10 @@ ENDM
 	dict '<USER>',    PlaceMoveUsersName
 	dict '<ENEMY>',   PlaceEnemysName
 	dict '<PLAY_G>',  PlaceGenderedPlayerName
-	dict 'ﾟ',         .place ; should be .diacritic
-	dict 'ﾞ',         .place ; should be .diacritic
-	jr .not_diacritic
-
-.diacritic ; unreferenced
-	ld b, a
-	call Diacritic
-	jp NextChar
-
+	cp 'ﾟ'
+	jr z, .place
+	cp 'ﾞ'
+	jr z, .place
 .not_diacritic
 	cp FIRST_REGULAR_TEXT_CHAR
 	jr nc, .place
@@ -267,8 +261,7 @@ ENDM
 	add 'か' - 'が'
 .place_dakuten
 	ld b, 'ﾞ' ; dakuten
-	call Diacritic
-	jr .place
+	jr .place_diacritic
 
 .handakuten
 	cp 'ぱ'
@@ -281,6 +274,7 @@ ENDM
 	add 'は' - 'ぱ'
 .place_handakuten
 	ld b, 'ﾟ' ; handakuten
+.place_diacritic
 	call Diacritic
 
 .place
@@ -606,8 +600,7 @@ TextScroll::
 	ld bc, TEXTBOX_INNERW
 	call ByteFill
 	ld c, 5
-	call DelayFrames
-	ret
+	jp DelayFrames
 
 Text_WaitBGMap::
 	push bc
@@ -624,16 +617,36 @@ Text_WaitBGMap::
 	ret
 
 Diacritic::
-	push af
+	push de
 	push hl
-	push bc
-	ld a, b
-	ld bc, -SCREEN_WIDTH
-	add hl, bc
-	ld [hl], a
-	pop bc
+	ld c, a
+	ld a, h
+	cp HIGH(wTilemap)
+	jr nz, .not_row0
+	ld a, l
+	sub LOW(wTilemap)
+	cp SCREEN_WIDTH
+	jr c, .inline
+.not_row0
+	ld de, -SCREEN_WIDTH
+	add hl, de
+	ld a, [hl]
+	cp ' '
+	jr z, .above
+	cp b
+	jr nz, .inline
+.above
+	ld [hl], b
+	ld a, c
 	pop hl
-	pop af
+	pop de
+	ret
+.inline
+	pop hl
+	pop de
+	ld [hl], c
+	inc hl
+	ld a, b
 	ret
 
 LoadBlinkingCursor::

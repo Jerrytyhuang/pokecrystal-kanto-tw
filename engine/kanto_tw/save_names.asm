@@ -497,10 +497,10 @@ TWN_SpeciesFallback:
 	ret
 
 TWN_PlayerFallback:
-	db "RED@@@@@@@@"
+	db "レッド@@@@@@@@"
 TWN_RivalFallback:
-	db "BLUE@@@@@@@"
+	db "グリーン@@@@@@@"
 TWN_EggFallback:
-	db "EGG@@@@@@@@"
+	db "タマゴ@@@@@@@@"
 
 INCLUDE "data/kanto_tw/english_mon_names.asm"

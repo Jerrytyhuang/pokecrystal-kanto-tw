@@ -114,11 +114,11 @@ PrintTempMonStats:
 	ret
 
 .StatNames:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPCL.ATK"
-	next "SPCL.DEF"
-	next "SPEED"
+	db   "こうげき"
+	next "ぼうぎょ"
+	next "とくこう"
+	next "とくぼう"
+	next "すばやさ"
 	next "@"
 
 GetGender:

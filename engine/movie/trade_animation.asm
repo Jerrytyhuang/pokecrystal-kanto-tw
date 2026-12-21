@@ -939,7 +939,7 @@ TrademonStats_MonTemplate:
 .OTMonData:
 	db   "─── №."
 	next ""
-	next "OT/"
+	next "おや／"
 	next "<ID>№.@"
 
 TrademonStats_Egg:
@@ -958,8 +958,8 @@ TrademonStats_Egg:
 	ret
 
 .EggData:
-	db   "EGG"
-	next "OT/?????"
+	db   "タマゴ"
+	next "おや／？？？？？"
 	next "<ID>№.?????@"
 
 TrademonStats_WaitBGMap:

@@ -244,12 +244,12 @@ GetTMHMName::
 	ret
 
 .TMText:
-	db "TM"
+	db "わざ"
 .TMTextEnd:
 	db "@"
 
 .HMText:
-	db "HM"
+	db "ひでん"
 .HMTextEnd:
 	db "@"
 

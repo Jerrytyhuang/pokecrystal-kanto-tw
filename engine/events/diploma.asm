@@ -36,17 +36,17 @@ PlaceDiplomaOnScreen:
 	ret
 
 .Player:
-	db "PLAYER@"
+	db "プレイヤー@"
 
 .EmptyString:
 	db "@"
 
 .Certification:
-	db   "This certifies"
-	next "that you have"
-	next "completed the"
-	next "new #DEX."
-	next "Congratulations!"
+	db   "ポケモンずかんを"
+	next "みごと かんせいさせた"
+	next "いぎょうを たたえ"
+	next "ここに ひょうしょう"
+	next "いたします！"
 	db   "@"
 
 PrintDiplomaPage2:

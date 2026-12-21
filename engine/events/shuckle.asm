@@ -66,10 +66,10 @@ GiveShuckle:
 	ret
 
 SpecialShuckleOT:
-	db "MANIA@"
+	db "マニア@"
 
 SpecialShuckleNickname:
-	db "SHUCKIE@"
+	db "ネッシー@"
 
 ReturnShuckie:
 	farcall SelectMonFromParty
