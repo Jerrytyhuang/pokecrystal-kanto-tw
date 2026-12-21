@@ -114,6 +114,8 @@
 	const MUSIC_SILPH_CO_GEN1                ; 6c
 	const MUSIC_SAFARI_ZONE_GEN1             ; 6d
 	const MUSIC_MEET_JESSIE_JAMES_GEN1       ; 6e
+	const MUSIC_YELLOW_INTRO_GEN1            ; 6f
+	const MUSIC_TITLE_SCREEN_GEN1            ; 70
 DEF NUM_MUSIC_SONGS EQU const_value
 
 ; GetMapMusic picks music for this value (see home/map.asm)

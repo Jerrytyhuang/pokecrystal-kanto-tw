@@ -320,6 +320,14 @@ SECTION "Kanto TW Yellow Credits", ROMX
 
 INCLUDE "audio/music/gen1/creditsgen1.asm"
 
+SECTION "Kanto TW Yellow YellowIntro", ROMX
+
+INCLUDE "audio/music/gen1/yellowintrogen1.asm"
+
+SECTION "Kanto TW Yellow TitleScreen", ROMX
+
+INCLUDE "audio/music/gen1/titlescreengen1.asm"
+
 
 SECTION "Sound Effects", ROMX
 

@@ -116,6 +116,8 @@ Music:
 	dba Music_SilphCoGen1
 	dba Music_SafariZoneGen1
 	dba Music_MeetJessieJamesGen1
+	dba Music_YellowIntroGen1
+	dba Music_TitleScreenGen1
 	assert_table_length NUM_MUSIC_SONGS
 
 ; Kanto TW Round 1 (before EVENT_GOT_HM07_FROM_OAK_TW):

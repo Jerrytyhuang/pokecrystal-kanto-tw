@@ -52,6 +52,8 @@ SONGS = [
     ("defeatedgymleader.asm", "DefeatedGymLeader"),
     ("halloffame.asm", "HallOfFame"),
     ("credits.asm", "Credits"),
+    ("yellowintro.asm", "YellowIntro"),
+    ("titlescreen.asm", "TitleScreen"),
 ]
 
 KIT0 = {i: i for i in range(1, 13)}

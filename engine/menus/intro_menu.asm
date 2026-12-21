@@ -983,6 +983,11 @@ DEF NUM_TITLESCREENOPTIONS EQU const_value
 IntroSequence:
 	callfar SplashScreen
 	jr c, StartTitleScreen
+	farcall IsRound2SaveActive
+	jr c, .crystal_intro
+	farcall YellowIntro
+	jr StartTitleScreen
+.crystal_intro
 	farcall CrystalIntro
 
 	; fallthrough
@@ -993,11 +998,17 @@ StartTitleScreen:
 	ld a, BANK(wLYOverrides)
 	ldh [rWBK], a
 
+	farcall IsRound2SaveActive
+	jr c, .crystal_title
+	farcall RunYellowTitleScreen
+	jr .title_done
+.crystal_title
 	call .TitleScreen
 	call DelayFrame
 .loop
 	call RunTitleScreen
 	jr nc, .loop
+.title_done
 
 	call ClearSprites
 	call ClearBGPalettes
