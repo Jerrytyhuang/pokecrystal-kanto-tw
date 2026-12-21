@@ -286,113 +286,107 @@ LakeOfRageLanceRadioSignalText:
 	done
 
 LakeOfRageLanceRefusedText:
-	text "そうか…きがかわったら"
-	line "またてつだってくれ。"
-	cont "……"
+	text "そうか…… きが かわったら"
+	line "また てつだってくれ。"
 	done
 
 LakeOfRageLanceAskHelpText:
-	text "よお。"
-	line "ワタル「ん？てつだって"
+	text "ワタル「ん？ てつだって"
+	line "くれるきに なったかい？"
 	done
 
 LakeOfRageGyaradosCryText:
-	text "くれるきになったかい？"
+	text "ギャラドス「ギャオース！"
 	done
 
 LakeOfRageGotRedScaleText:
 	text "<PLAYER>は"
-	line "あかいウロコをてにいれた"
+	line "あかいウロコを てにいれた！"
 	done
 
 LakeOfRageGrampsText:
-	text "ギャラドスがおこってる！"
-
-	para "ふきつなまえぶれだ！"
+	text "ギャラドスが おこってる！"
+	line "ふきつな まえぶれだ！"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
-	text "ふきつなまえぶれだ！"
-	line "ははっ！コイキングが"
+	text "ははっ！ コイキングが"
+	line "つれはじめたぞ！"
 	done
 
 LakeOfRageSuperNerdText:
-	text "つれはじめたぞ！"
-	line "あばれたギャラドスが"
-	cont "つくったみずうみだと"
+	text "あばれた ギャラドスが"
+	line "つくった みずうみだと"
+	cont "きいたことが ある。"
 
-	para "きいたことがある。"
-	line "こんかいのことと"
+	para "こんかいの ことと"
+	line "かんけい あるのかな？"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "かんけいあるのかな？"
-	line "みまちがいか？"
-	cont "みずうみにあかい"
+	text "みまちがいか？"
+	line "みずうみに あかい"
+	cont "ギャラドスが いたぞ……"
 
-	para "ギャラドスがいたぞ……"
-	line "ふつうギャラドスは"
+	para "ふつう ギャラドスは"
+	line "あおいんじゃないのか？"
 	done
 
 FisherAndreSeenText:
-	text "あおいんじゃないのか？"
-	line "つりたてのポケモンで"
+	text "つりたての ポケモンで"
+	line "しょうぶだ！"
 	done
 
 FisherAndreBeatenText:
-	text "しょうぶだ！"
-	line "つりはじょうずだが"
-	cont "ポケモンしょうぶは"
+	text "つりは じょうずだが"
+	line "ポケモンしょうぶは"
+	cont "にがてなんだよなあ……"
 	done
 
 FisherAndreAfterBattleText:
-	text "にがてなんだよなあ……"
-	line "つりならまけないぜ。"
-	cont "1かちゅうポケモンを"
+	text "つりなら まけないぜ。"
+	line "1にちじゅう ポケモンを"
+	cont "つってるからな。"
 	done
 
 FisherRaymondSeenText:
-	text "つってるからな。"
-	line "なんどつっても"
-	cont "おなじポケモンばかり"
+	text "なんど つっても"
+	line "おなじ ポケモンばかり"
+	cont "つれるんだ……"
 	done
 
 FisherRaymondBeatenText:
-	text "つれるんだ……"
+	text "いとが からまっちまった！"
 	done
 
 FisherRaymondAfterBattleText:
-	text "いとがからまっちまった！"
-	line "なんでいいポケモンが"
+	text "なんで いいポケモンが"
+	line "つれないんだ？"
 	done
 
 CooltrainermAaronSeenText:
-	text "つれないんだ？"
-	line "トレーナーとめがあえば"
-	cont "しょうぶしなくては"
-
-	para "ならない。"
+	text "トレーナーと めが あえば"
+	line "しょうぶ しなくては ならない。"
+	cont "それが うんめいなのだ！"
 	done
 
 CooltrainermAaronBeatenText:
-	text "それがうんめいなのだ！"
-	line "ふう……"
+	text "ふう……"
+	line "いい しょうぶだった。"
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "いいしょうぶだった。"
-	line "ポケモンもトレーナーも"
-	cont "たたかいをとおして"
+	text "ポケモンも トレーナーも"
+	line "たたかいを とおして"
+	cont "つよくなるのだ。"
 	done
 
 CooltrainerfLoisSeenText:
-	text "つよくなるのだ。"
-	line "あかいギャラドスが"
-
-	para "いなくなってる？"
+	text "あかいギャラドスが"
+	line "いなくなってる？"
 
 	para "にげたのか？"
-	line "むだあしだったのか？"
+	line "むだあし だったのか？"
 
 	para "そういえば しょうぶ"
 	line "しようぜ！"

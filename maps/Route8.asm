@@ -130,17 +130,16 @@ SupernerdSamBeatenText:
 	done
 
 SupernerdSamAfterBattleText:
-	text "じしゃくのちからは"
+	text "じしゃくの ちからは すごいな！"
 	done
 
 SupernerdTomSeenText:
-	text "すごいな！"
-	line "ふん…バッジを"
+	text "ふん…… バッジを"
+	line "ずいぶん あつめたな。"
 	done
 
 SupernerdTomBeatenText:
-	text "ずいぶんあつめたな。"
-	line "やっぱりつよいか…"
+	text "やっぱり つよいか……"
 	done
 
 SupernerdTomAfterBattleText:

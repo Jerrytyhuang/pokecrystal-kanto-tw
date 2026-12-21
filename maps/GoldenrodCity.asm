@@ -354,73 +354,70 @@ GoldenrodCityRocket1Text:
 	done
 
 GoldenrodCityRocket2Text:
-	text "ラジオとうのっとりは…"
-	para "なに？おまえには"
-	line "！"
+	text "ラジオとう のっとりは…"
+	line "なに？ おまえには"
+	cont "かんけい ないだろ！"
 	done
 
 GoldenrodCityRocket3Text:
-	text "かんけいないだろ！"
-	line "ポケモン？かねもうけの"
+	text "ポケモン？ かねもうけの"
+	line "どうぐに すぎないさ！"
 	done
 
 GoldenrodCityRocket4Text:
-	text "どうぐにすぎないさ！"
-	line "もうすぐオレたちの"
-	para "ゆめがかなう……"
-	line "ながいたたかいだったぜ……"
+	text "もうすぐ オレたちの"
+	line "ゆめが かなう……"
+	cont "ながい たたかいだったぜ……"
 	done
 
 GoldenrodCityRocket5Text:
-	text "おいガキ！ここは"
-	line "おまえのくるばしょじゃ"
-	cont "！"
+	text "おい ガキ！ ここは"
+	line "おまえの くるばしょじゃ"
+	cont "ない！ かえりな！"
 	done
 
 GoldenrodCityRocket6Text:
-	text "ない！かえりな！"
-	line "ロケットだんのこわさ"
+	text "ロケットだんの こわさを"
+	line "おもいしらせて やる！"
 	done
 
 GoldenrodCityStationSignText:
-	text "をおもいしらせてやる！"
-	done
-
-GoldenrodCityRadioTowerSignText:
 	text "コガネシティ えき"
 	done
 
+GoldenrodCityRadioTowerSignText:
+	text "コガネシティ ラジオとう"
+	done
+
 GoldenrodDeptStoreSignText:
-	text "コガネのラジオとう"
-	line "！"
-	para "ポケモングッズなら"
+	text "ポケモングッズ なら"
+	line "コガネデパート！"
 	done
 
 GoldenrodGymSignText:
-	text "コガネデパート"
-	para "コガネ ポケモンジム"
-	para "リーダー アカネ"
+	text "コガネシティ ポケモンジム"
+	line "リーダー アカネ"
+	cont "ダイナマイト プリティー！"
 	done
 
 GoldenrodCitySignText:
-	text "プリティーガール！"
-	para "コガネシティ"
+	text "コガネシティ"
+	line "にぎやかな はなのみやこ"
 	done
 
 GoldenrodCityBikeShopSignText:
-	text "にぎやかなはなのみやこ"
-	para "せかいはじてんしゃみち！"
+	text "せかいは じてんしゃみち！"
+	line "ミラクルサイクル"
 	done
 
 GoldenrodCityGameCornerSignText:
-	text "ミラクルサイクル"
-	para "みんなのあそびば！"
+	text "みんなの あそびば！"
+	line "コガネ ゲームコーナー"
 	done
 
 GoldenrodCityNameRaterSignText:
-	text "コガネゲームコーナー"
-	para "せいめいはんだんし"
-	line "ニックネームをうらなう"
+	text "せいめい はんだんし"
+	line "ニックネームを うらなう"
 	done
 
 GoldenrodCityUndergroundSignNorthText:
@@ -486,7 +483,7 @@ GoldenrodCityMoveTutorBButText:
 	done
 
 GoldenrodCityMoveTutorYouDontHaveEnoughCoinsText:
-	text "…コインがあしりないよ…"
+	text "…コインが たりないよ…"
 	done
 
 GoldenrodCityMoveTutorMoveText:

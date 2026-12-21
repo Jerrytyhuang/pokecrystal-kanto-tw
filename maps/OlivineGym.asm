@@ -130,57 +130,53 @@ Text_ReceivedMineralBadge:
 
 Jasmine_BadgeSpeech:
 	text "スチールバッジで"
-	line "ポケモンのぼうぎょが"
+	line "ポケモンの ぼうぎょが"
+	cont "あがります。"
 
-	para "あがります。"
-	line "……あの……"
+	para "……あの……"
+	line "これも うけとって……"
 	done
 
 Text_ReceivedTM09: ; unreferenced
-	text "これもうけとって……"
-	line "<PLAYER>は"
+	text "<PLAYER>は"
+	line "わざマシン23を もらった！"
 	done
 
 Jasmine_IronTailSpeech:
-	text "わざマシン０９をえた"
-	line "……そのマシンで"
-	cont "アイアンテールを"
+	text "……その マシンで"
+	line "アイアンテールを"
+	cont "おぼえられます。"
 	done
 
 Jasmine_GoodLuck:
-	text "おぼえられます。"
-	line "あの……うまくいえず"
-	cont "ごめんなさい……"
+	text "あの…… うまく いえず"
+	line "ごめんなさい……"
+	cont "がんばってね……"
 	done
 
 OlivineGymGuideText:
-	text "がんばってね……"
-	line "ミカンはあたらしく"
+	text "ミカンは あたらしく"
+	line "みつかった はがねタイプを"
+	cont "つかいこなすんだ。"
 
-	para "みつかったはがねを"
-	line "つかいこなす。"
+	para "じつは ぼくも まだ"
+	line "よく しらないんだ。"
 	done
 
 OlivineGymGuideWinText:
-	text "じつはぼくもまだ"
-
-	para "よくしらないんだ。"
-
-	para "すばらしい！"
+	text "すばらしい！"
 	line "はがねタイプ……"
-	cont "みちのタイプとの"
+	cont "みちの タイプとの"
+	cont "せっきん しょうぶだったな！"
 	done
 
 OlivineGymGuidePreText:
-	text "せっきんしょうぶ"
-	line "だったな！"
+	text "リーダーの ミカンは"
+	line "いま とうだいだよ。"
 
-	para "リーダーのミカンは"
-	line "いまとうだいだよ。"
-
-	para "びょうきのポケモンを"
-	line "かんびょうしてるんだ"
-	cont "つよくてやさしい"
+	para "びょうきの ポケモンを"
+	line "かんびょう してるんだ。"
+	cont "つよくて やさしい ひとだよ。"
 	done
 
 OlivineGym_MapEvents:

@@ -179,26 +179,23 @@ RageCandyBarMerchantSoldOutText:
 	done
 
 MahoganyTownGrampsText:
-	text "あばれてるギャラドス"
-	line "をみにいくのかい？"
-	cont "コイキングがいかりの"
+	text "あばれてる ギャラドスを"
+	line "みに いくのかい？"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "みずうみにもどったぞ"
-	line "つりびとには"
-
-	para "いいニュースだな。"
-	line "せっかくきたんだから"
+	text "コイキングが いかりの"
+	line "みずうみに もどったぞ。"
+	cont "つりびとには いいニュースだな。"
 	done
 
 MahoganyTownFisherText:
-	text "かんこうしていって"
-	line "くれよな。"
-	cont "いまならきたの"
+	text "せっかく きたんだから"
+	line "かんこう していってくれよな。"
 
-	para "いかりのみずうみへ"
-	line "いってみるといいぞ。"
+	para "いまなら きたの"
+	line "いかりのみずうみへ"
+	cont "いってみるといいぞ。"
 	done
 
 MahoganyTownLassText:

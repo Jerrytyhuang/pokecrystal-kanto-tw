@@ -111,50 +111,48 @@ TrainerRoute24G1Bridge1SeenText:
 	line "ぼくたち５にんにかてば"
 	cont "すごいしょうひんを"
 	cont "あげるぜ！"
-	para "じしんはあるか？"
-	line "おお！すごいな！"
+	para "じしんは あるか？"
 	done
 
 TrainerRoute24G1Bridge1BeatenText:
-	text "ぜんちからをだしたから"
+	text "おお！ すごいな！"
 	done
 
 TrainerRoute24G1Bridge1AfterText:
-	text "くいはないよ！"
-	line "ぼくが２ばんめだ！"
+	text "ぜんちからを だしたから"
+	line "くいは ないよ！"
 	done
 
 TrainerRoute24G1Bridge2SeenText:
-	text "ほんきでいくぞ！"
-	line "まけるなんて？"
+	text "ぼくが 2ばんめだ！"
+	line "ほんきで いくぞ！"
 	done
 
 TrainerRoute24G1Bridge2BeatenText:
-	text "ぜんちからをだしたから"
+	text "まけるなんて……！"
 	done
 
 TrainerRoute24G1Bridge2AfterText:
-	text "くいはないよ！"
-	line "３ばんめだ！"
+	text "ぜんちからを だしたから"
+	line "くいは ないよ！"
 	done
 
 TrainerRoute24G1Bridge3SeenText:
-	text "かんたんにはまけんぞ！"
-	line "いてて！やられた！"
+	text "3ばんめだ！"
+	line "かんたんには まけんぞ！"
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
-	text "ぜんちからをだしたから"
+	text "いてて！ やられた！"
 	done
 
 TrainerRoute24G1Bridge3AfterText:
-	text "くいはないよ！"
-	line "４ばんめだ！"
+	text "ぜんちからを だしたから"
+	line "くいは ないよ！"
 	done
 
 TrainerRoute24G1Bridge4SeenText:
-	text "つかれたか？"
-	line "？"
+	text "4ばんめだ！ つかれたか？"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:

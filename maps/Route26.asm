@@ -324,12 +324,12 @@ CooltrainerfJoyceAfterBattleText:
 	done
 
 CooltrainerfBeth1SeenText:
-	text "シルバーっていう"
-	line "トレーナーにまけた。"
-	para "たしかにつよい"
-	line "だけど……"
-	para "かつためならてだんを"
-	line "えらばないみたいだった"
+	text "<RIVAL>っていう"
+	line "トレーナーに まけた。"
+
+	para "たしかに つよい だけど……"
+	line "かつためなら しゅだんを"
+	cont "えらばない みたいだった。"
 	para "あのこのポケモンが"
 	line "かわいそうだわ。"
 	done

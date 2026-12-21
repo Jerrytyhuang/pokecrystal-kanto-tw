@@ -561,15 +561,18 @@ GoldenrodPokecomCenterNewsMachineNotYetText: ; unreferenced
 GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
 	text "あら バッグが"
 	line "パンパンみたいね！"
+
 	para "イーブイメールを"
 	line "おもちかしら？"
-	para "むすめがずっとほしがって"
-	line "るの。わけてくれない"
-	cont "？"
+
+	para "むすめが ずっと"
+	line "ほしがってるの。"
+	cont "わけてくれない？"
 	done
 
 GoldenrodPokecenter1FAskGiveAwayAnEonMailText:
 	text "イーブイメールを"
+	line "あげますか？"
 	done
 
 GoldenrodPokecenter1FPokefanFThisIsForYouText:
@@ -590,7 +593,7 @@ GoldenrodPokecenter1FPokefanFTooBadText:
 	done
 
 GoldenrodPokecenter1FPokefanFAnotherTimeThenText:
-	text "そう……またいまたびね。"
+	text "そう……また こんどね。"
 	line "バイバイ！"
 	done
 

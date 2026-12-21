@@ -129,7 +129,7 @@ SpeechTextbox::
 	jp Textbox
 
 GameFreakText:: ; unreferenced
-	text "ゲームフりーク！" ; "GAMEFREAK!"
+	text "ゲームフリーク！" ; "GAMEFREAK!"
 	done
 
 RadioTerminator::

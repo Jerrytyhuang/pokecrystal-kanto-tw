@@ -468,7 +468,7 @@ NewBarkTownSignText:
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "クリスのいえ"
+	text "<PLAYER>の いえ"
 	done
 
 NewBarkTownElmsLabSignText:

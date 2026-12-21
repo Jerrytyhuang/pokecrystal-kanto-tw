@@ -421,55 +421,49 @@ UseSquirtbottleText:
 	done
 
 UsedSquirtbottleText:
-	text "<PLAYER>は"
-	line "ゼニガメじょうろを"
+	text "<PLAYER>は ゼニガメじょうろを"
+	line "つかった！"
 	done
 
 SudowoodoAttackedText:
-	text "つかった。"
-	line "へんなきは"
-	para "じょうろをいやがった！"
-	line "へんなきが"
+	text "へんな きは じょうろを"
+	line "いやがった！"
+	cont "へんな きが おそいかかってきた！"
 	done
 
 FloriaText1:
-	text "おそいかかってきた！"
-	para "はなやのミキよ！"
-	para "きいて きいて！"
-	line "うごくきにみずを"
-	cont "かけたら とびはねたの"
-	para "きっとポケモンだわ。"
-	line "みずをかけたら"
-	para "おどろいてしょうたいを"
-	line "あらわすわよ！"
-	cont "そうだ！おねえちゃんに"
-	para "じょうろをかりてくるわ"
-	line "あのきのこと"
+	text "はなやの ミキよ！"
+	line "きいて きいて！"
+
+	para "うごく きに みずを かけたら"
+	line "とびはねたの！ きっと ポケモンよ。"
+
+	para "みずを かけたら おどろいて"
+	line "しょうたいを あらわすわよ！"
+	cont "そうだ！ おねえちゃんに"
+	cont "じょうろを かりてくるわ！"
 	done
 
 FloriaText2:
-	text "おねえちゃんにはなした"
-	line "らあぶないっていうの。"
-	cont "アカネにかてば"
-	para "じょうろをかしてくれる"
-	line "かしら……"
-	cont "うひょー！"
+	text "あの きのこと おねえちゃんに"
+	line "はなしたら あぶないっていうの。"
+
+	para "アカネに かてば じょうろを"
+	line "かしてくれる かしら……"
 	done
 
 RockSmashGuyText1:
-	text "オレのせいけんづきで"
-	para "あのきをへしおって"
-	line "やろうとおもったんだ。"
-	cont "でもダメだった！"
-	para "オレってよわいなあ！"
-	line "あのじゃまなきを"
+	text "うひょー！"
+	line "オレの せいけんづきで あのきを"
+	cont "へしおって やろうとおもったんだ。"
+
+	para "でも ダメだった！"
+	line "オレって よわいなあ！"
 	done
 
 RockSmashGuyText2:
-	text "かたづけたのか？"
-	line "すごいな！"
-	para "これ きみにやるよ。"
-	line "これ やるよ。"
+	text "あの じゃまなきを かたづけたのか？"
+	line "すごいな！ これ きみに やるよ。"
 	done
 
 Text_ReceivedTM08: ; unreferenced

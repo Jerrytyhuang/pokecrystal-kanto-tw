@@ -423,7 +423,7 @@ MaxReviveDesc:
 	next "する。@"
 
 GuardSpecDesc:
-	db   "のうちからていかをふせぐ。"
+	db   "のうりょくていかをふせぐ。"
 	next "「せんとうちゅうのみ」@"
 
 SuperRepelDesc:

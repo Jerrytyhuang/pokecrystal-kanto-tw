@@ -3465,7 +3465,7 @@ MobileEZChatCategoryPointers:
 	db "らくしょう", $8e, $5, $0
 	db "りーダー@", $9e, $5, $0
 	db "ルール@@", $a0, $5, $0
-	db "レべル@@", $a6, $5, $0
+	db "レベル@@", $a6, $5, $0
 	db "わざ@@@", $be, $5, $0
 
 .Exclamations:

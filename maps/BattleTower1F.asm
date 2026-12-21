@@ -531,47 +531,45 @@ Text_CantBeRegistered:
 	done
 
 Text_CantBeRegistered_PreviousRecordDeleted:
-	text "まえのルームのきろくは"
-	line "とうろくできません。"
+	text "まえのルームの きろくは"
+	line "とうろく できません。"
 
-	para "いまのきろくもきえますが"
+	para "いまの きろくも きえますが"
 	line "よろしいですか？"
-	cont "リーダーのリストを"
 	done
 
 Text_CheckTheLeaderHonorRoll: ; unreferenced
-	text "みますか？"
-	line "バトルタワーのルールが"
+	text "リーダーの リストを"
+	line "みますか？"
 	done
 
 Text_ReadBattleTowerRules:
-	text "かかれている。"
-	line "ルールをみますか？"
-
-	para "3ひきのポケモンを"
+	text "バトルタワーの ルールが"
+	line "かかれている。"
+	cont "ルールを みますか？"
 	done
 
 Text_BattleTowerRules:
-	text "えらんでたたかいます。"
-	line "3ひきはべつべつの"
+	text "3ひきの ポケモンを"
+	line "えらんで たたかいます。"
 
-	para "しゅるいはべつべつにしてください"
-	line "もたせるどうぐも"
+	para "3ひきは べつべつの"
+	line "しゅるいに してください。"
 
-	para "べつべつにします。"
-	line "レベルせいげんのある"
+	para "もたせる どうぐも"
+	line "べつべつに します。"
 
-	para "ルームもあります。"
-	line "もうしわけありません！"
+	para "レベルせいげんの ある"
+	line "ルームも あります。"
 	done
 
 Text_BattleTower_LeftWithoutSaving:
-	text "ルームをでるまえに"
-	line "きろくがかかれてません"
-	cont "ざんねんですがこんかいの"
+	text "もうしわけ ありません！"
+	line "ルームを でるまえに"
+	cont "きろくが かかれてません。"
 
-	para "もうしわけありません。"
-	line "ちょうせんはむこうと"
+	para "ざんねんですが こんかいの"
+	line "ちょうせんは むこうと"
 	cont "なります。"
 	done
 
@@ -652,52 +650,50 @@ Text_RegisterRecordTimedOut_Mobile: ; unreferenced
 	done
 
 Text_AMonLevelExceeds:
-	text "とうろくできません。"
-	line "てもちにレベル@"
+	text "レベル@"
 	text_decimal wScriptVar, 1, 3
-	text "よりうえのポケモンが"
+	text "より うえの"
+	line "ポケモンが います。"
 	done
 
 Text_MayNotEnterABattleRoomUnderL70:
 	text_ram wcd49
-	text "います。"
-	line "レベル70いかの"
-	cont "ルームには"
+	text "は レベル70いかの"
+	line "バトルルームには"
+	cont "いれません。"
 
-	para "いれません。"
-	line "このルームは@"
+	para "この バトルルームは"
+	line "レベル@"
 	text_decimal wScriptVar, 1, 3
-	text "レベル"
+	text " せんようです。"
 	done
 
 Text_BattleTowerYoungster:
-	text "せんようです。"
-	line "ひとりめにあっさり"
-	cont "まけてしまった……"
+	text "ひとりめに あっさり"
+	line "まけてしまった……"
+	cont "ダメだなあ……"
 	done
 
 Text_BattleTowerCooltrainerF:
-	text "ダメだなあ……"
-	line "ルームはおおくあるけど"
-	cont "ぜんぶせいはしてやるぜ！"
+	text "ルームは おおくあるけど"
+	line "ぜんぶ せいはしてやるぜ！"
 	done
 
 Text_BattleTowerGranny:
-	text "どうぐをつかえないのは"
-	line "きびしいルールだな。"
-	cont "ポケモンにどうぐを"
+	text "どうぐを つかえないのは"
+	line "きびしい ルールだな。"
 
-	para "もたせるのが"
-	line "しょうぶのカギだぞ。"
-	cont "むしポケモンだけで"
+	para "ポケモンに どうぐを"
+	line "もたせるのが"
+	cont "しょうぶの カギだぞ。"
 	done
 
 Text_BattleTowerBugCatcher:
-	text "どこまでいけるか"
-	line "ためしてみるぜ！"
-	cont "。"
+	text "むしポケモン だけで"
+	line "どこまで いけるか"
+	cont "ためしてみるぜ！"
 
-	para "ほのおタイプにだけは"
+	para "ほのおタイプに だけは"
 	line "あたりたくないなあ……"
 	done
 

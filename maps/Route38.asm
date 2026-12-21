@@ -391,66 +391,55 @@ BeautyValerieBeatenText:
 	done
 
 BeautyValerieAfterBattleText:
-	text "ポケモンをみると"
-	line "きもちがおちつくのよ"
-	cont "かいがいにもいったし"
+	text "ポケモンを みると"
+	line "きもちが おちつくのよ。"
 	done
 
 SailorHarrySeenText:
-	text "いろんなポケモンに"
-	line "くわしいんだぞ！"
-	cont "きみのつよさは"
+	text "かいがいにも いったし"
+	line "いろんな ポケモンに くわしいぞ！"
 	done
 
 SailorHarryBeatenText:
-	text "せかいクラスだな！"
-	line "せかいじゅうのひとが"
+	text "きみの つよさは せかいクラスだな！"
 	done
 
 SailorHarryAfterBattleText:
-	text "ポケモンとたのしく"
-	line "くらしているんだ。"
-	cont "わたしたちきれいで"
-	cont "すてきでしょ？"
+	text "せかいじゅうの ひとが"
+	line "ポケモンと たのしく くらしてる。"
 	done
 
 BeautyOliviaSeenText:
-	text "まいにちモーモー"
-	line "ミルクをのんでるの。"
+	text "わたしたち きれいで すてきでしょ？"
+	line "まいにち モーモーミルクを"
+	cont "のんでるの。"
 	done
 
 BeautyOliviaBeatenText:
-	text "びようにもけんこうに"
-	line "もいいんだけど"
+	text "モーモーミルク……"
+	line "のんだのに まけたわ……"
 	done
 
 BeautyOliviaAfterBattleText:
-	text "１ぽんずつしか"
-	line "うってくれないのよね"
-
-	para "３８ばんどうろ"
-	line "アサギーエンジュ"
+	text "びようにも けんこうにも いいけど"
+	line "1ぽんずつしか うってくれないの。"
 	done
 
 Route38SignText:
-	text "おとくなけいじばん"
-
-	para "ポケモンがしんか"
+	text "38ばんどうろ"
+	line "アサギ - エンジュ"
 	done
 
 Route38TrainerTipsText:
-	text "しそうになったら"
+	text "おとくな けいじばん！"
 
-	para "とめられるぞ。"
-	line "しんかのとちゅうに"
-	cont "ビーボタンをおすんだ。"
+	para "ポケモンが しんかしそうになったら"
+	line "とめられるぞ。"
 
-	para "ポケモンがおどろいて"
-	line "しんかをやめるぞ。"
-	cont "。"
-
-	para "おぼえておこう。"
-	line "さあ すすもう！"
+	para "しんかの とちゅうに"
+	line "Bボタンを おすんだ。"
+	cont "ポケモンが おどろいて しんかを"
+	cont "やめるぞ。"
 	done
 
 Route38_MapEvents:

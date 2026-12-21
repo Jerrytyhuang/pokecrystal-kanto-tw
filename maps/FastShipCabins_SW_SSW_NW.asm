@@ -154,58 +154,56 @@ BeautyCassieBeatenText:
 	done
 
 BeautyCassieAfterBattleText:
-	text "しつれんのたびには"
-	line "ふねがいちばんだわ。"
+	text "しつれんの たびには"
+	line "ふねが いちばんだわ。"
 
-	para "でもこうそくせんは"
-	line "はやすぎてかなしむ"
-	cont "。"
+	para "でも こうそくせんは"
+	line "はやすぎて かなしむ"
+	cont "ヒマが ないわ。"
 	done
 
 GuitaristClydeSeenText:
-	text "ヒマがないわ。"
-	line "コガネのラジオきょく"
-	cont "でじさくのうたを"
+	text "コガネの ラジオきょくで"
+	line "じさくの うたを"
+	cont "うたうんだ！"
 	done
 
 GuitaristClydeBeatenText:
-	text "うたうんだ！"
-	line "！"
+	text "うわ！ うらがえった！"
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "うわ！うらがえった。"
-	line "バトルタワーで"
+	text "バトルタワーで"
+	line "デビュー したかった…"
 
-	para "デビューしたかった…"
-	line "クチバにもどって"
+	para "クチバに もどって"
+	line "きたえなおすか……"
 	done
 
 GuitaristClydeAfterBattleText:
-	text "きたえなおすか……"
-
-	para "ラジオといえば "
-	line "こんしゅうのラッキー"
+	text "ラジオと いえば"
+	line "こんしゅうの ラッキー"
+	cont "ナンバー なんだっけ？"
 	done
 
 FastShipBedText1:
-	text "ナンバーなんだっけ？"
-	line "いいベッドだな！"
+	text "いい ベッドだな！"
+	line "ちょっと ねよう……"
 	done
 
 FastShipBedText2:
-	text "ちょっとねよう……"
-	line "ああ げんきいっぱい"
+	text "ああ げんきいっぱいに"
+	line "なったぞ！"
 	done
 
 FastShipArrivedOlivineText:
-	text "になったぞ！"
-	line "こうそくせんアクアは"
+	text "こうそくせん アクアは"
+	line "アサギに つきました。"
 	done
 
 FastShipArrivedVermilionText:
-	text "アサギにつきました。"
-	line "こうそくせんアクアは"
+	text "こうそくせん アクアは"
+	line "クチバに つきました。"
 	done
 
 FastShipCabins_SW_SSW_NW_MapEvents:

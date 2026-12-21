@@ -124,73 +124,63 @@ VioletPokecenterElmsAideGiveEggText:
 	para "<PLAY_G> "
 	line "たよれるのは"
 	cont "きみだけです。"
-	para "かえったらウツギはかせ"
-	line "にでんわしてね！"
-	cont "おっと "
+	para "かえったら ウツギはかせに"
+	line "でんわしてね！"
 	done
 
 VioletCityElmsAideFullPartyText:
-	text "もうこれいじょう"
-	line "もてないみたいですね"
-	cont "ここであけてくれるの"
-	para "をまっていますから。"
-	line "で でも……"
-	cont "ウツギはかせがたのむ"
+	text "おっと もう これいじょう"
+	line "もてない みたいですね。"
+	cont "ここで あけてくれるのを"
+	cont "まっていますから。"
 	done
 
 VioletPokecenterElmsAideRefuseText:
-	text "のはきみだけで……"
-	line "このタマゴを"
-	cont "もっていきますか？"
+	text "で でも……"
+	line "ウツギはかせが たのむのは"
+	cont "きみだけで……"
 	done
 
 VioletPokecenterElmsAideAskEggText:
-	text "<PLAY_G> "
-	line "とおくのともだちと"
-	cont "つうしんたいせん"
+	text "<PLAY_G> この タマゴを"
+	line "もっていきますか？"
 	done
 
 VioletPokecenterFarawayLinkText: ; unreferenced
-	text "できたらいいのにと"
-	line "おもっていたんだ。"
-	cont "いまタンバのともだち"
-	cont "とたいせんしたよ。"
+	text "とおくの ともだちと"
+	line "つうしん たいせん できたら"
+	cont "いいのにと おもっていたんだ。"
 	done
 
 VioletPokecenterMobileAdapterText: ; unreferenced
-	text "モバイルアダプタが"
-	line "あればとおくの"
-	para "ともだちとも"
-	line "つながるんだね。"
-	cont "パソコンのあずかり"
-	cont "システムは"
+	text "モバイルアダプタが あれば"
+	line "とおくの ともだちとも"
+	cont "つながるんだね。"
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "マサキってひとが"
-	line "つくったんだって。"
-	cont "ちょっとまえに"
-	cont "ロケットだんがカントー"
+	text "パソコンの あずかりシステムは"
+	line "マサキってひとが つくったんだって。"
 	done
 
 VioletPokecenter1FGentlemanText:
-	text "でわるいことを"
-	line "していたらしい。"
-	cont "でもせいぎがかった。"
-	cont "ひとりのしょうねんが"
-	para "たおしたんだって。"
-	line "ポケモンはかしこい。"
-	cont "そんけいできない"
+	text "ちょっとまえに ロケットだんが"
+	line "カントーで わるいことを"
+	cont "していたらしい。"
+
+	para "でも せいぎが かった。"
+	line "ひとりの しょうねんが"
+	cont "たおしたんだって。"
 	done
 
 VioletPokecenter1FYoungsterText:
-	text "トレーナーには"
-	line "したがわないんだ。"
-	cont "ジムバッジがないと"
-	cont "いうことを"
-	para "きかないぞ。"
-	line "ちゃんとあつめよう。"
-	cont "がんばれよ！"
+	text "ポケモンは かしこい。"
+	line "そんけい できない トレーナーには"
+	cont "したがわないんだ。"
+
+	para "ジムバッジが ないと"
+	line "いうことを きかないぞ。"
+	cont "ちゃんと あつめよう。"
 	done
 
 VioletPokecenter1F_MapEvents:

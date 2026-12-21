@@ -162,32 +162,30 @@ SlowpokeWellB1FKurtText:
 	done
 
 KurtLeaveSlowpokeWellText:
-	text "ガンテツ「よくやった。"
+	text "ガンテツ「よく やった"
 	line "<PLAYER>！"
-	para "ガンテツ「よくやった。"
-	para "ロケットだんはにげた。"
-	line "こしもおさまってきた。"
+
+	para "ロケットだんは にげた。"
+	line "こしも おさまってきた。"
+	cont "さあ そとへ でよう。"
 	done
 
 GruntM29SeenText:
-	text "さあ そとへでよう。"
-	line "くそっ！うえで"
-	para "みはりをしてたら "
-	line "じじいにどなられて"
-	para "おどろいたんだ。"
-	line "そのひょうしに"
-	para "ここへおちちまった。"
-	line "おまえにあたって"
+	text "くそっ！ うえで みはりを"
+	line "してたら じじいに どなられて"
+	cont "おどろいたんだ。"
+
+	para "その ひょうしに ここへ"
+	line "おちちまった。"
+	cont "おまえで きをはらしてやる！"
 	done
 
 GruntM29BeatenText:
-	text "きをはらしてやる！"
-	line "ああっ！"
+	text "ああっ！ きょうは ついてないぜ！"
 	done
 
 GruntM29AfterBattleText:
-	text "きょうはついてないぜ！"
-	line "そうさ オレたちが"
+	text "そうさ オレたちが"
 	cont "ヤドンのしっぽを"
 	para "きってうってるんだ。"
 	line "ぜんぶかねのためさ。"

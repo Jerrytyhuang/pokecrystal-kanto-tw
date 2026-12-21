@@ -198,7 +198,7 @@ StartMenu::
 
 .PokedexDesc:
 	db   "ポケモンの"
-	next "データべース@"
+	next "データベース@"
 
 .PartyDesc:
 	db   "てもちの　ポケモンの"

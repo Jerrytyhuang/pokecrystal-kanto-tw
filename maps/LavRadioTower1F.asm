@@ -77,7 +77,8 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 
 LavRadioTower1FReceptionistText:
 	text "ようこそ！"
-	line "このきざはしはじゆうにけんがくを"
+	line "このフロアは じゆうに"
+	cont "ごけんがくください。"
 	done
 
 LavRadioTower1FOfficerText:

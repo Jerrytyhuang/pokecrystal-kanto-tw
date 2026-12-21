@@ -314,82 +314,71 @@ Text_Route31SleepyMan:
 	done
 
 Text_Route31SleepyManGotMail:
-	text "ん？"
-	line "なんだ？"
-	para "ぼくへのメールかい？"
-	line "<PLAYER>はメールを"
+	text "ん？ なんだ？"
+	line "ぼくへの メールかい？"
 	done
 
 Text_Route31HandOverMailMon:
-	text "もったポケモンを"
-	line "わたした。"
-	cont "どれどれ……"
+	text "<PLAYER>は メールを"
+	line "もった ポケモンを わたした。"
 	done
 
 Text_Route31ReadingMail:
-	text "…くらやみのほらあな"
-	para "べつのみちへつづく…"
-	line "いいことを"
-	para "しったよ。"
-	line "とどけてくれて"
-	para "ありがとう。"
-	line "ともだちもいいやつで"
-	para "きみもすてきだな！"
-	line "なにかおれいを"
-	para "したいな！"
-	line "そうだ！"
-	para "これをあげよう！"
-	line "わざマシン５０は"
+	text "どれどれ……"
+
+	para "…くらやみのほらあな"
+	line "べつの みちへ つづく…"
+
+	para "いいことを しったよ。"
+	line "とどけてくれて ありがとう。"
+
+	para "ともだちも いいやつで"
+	line "きみも すてきだな！"
+
+	para "なにか おれいを したいな！"
+	line "そうだ！ これを あげよう！"
 	done
 
 Text_Route31DescribeNightmare:
-	text "あくむだよ。"
-	line "ねているあいての"
-	para "たいりょくをけずる"
-	line "こわいワザさ。"
-	cont "うう……"
-	para "こわいな……"
-	line "あくむなんて"
-	para "みたくないよ。"
-	line "このメールは"
+	text "わざマシン50は あくむだよ。"
+	line "ねている あいての"
+	cont "たいりょくを けずる こわいワザさ。"
+
+	para "うう…… こわいな……"
+	line "あくむなんて みたくないよ。"
 	done
 
 Text_Route31WrongMail:
-	text "ぼくあてじゃないよ。"
-	line "このポケモンになにか"
+	text "この メールは ぼくあてじゃ"
+	line "ないよ。"
 	done
 
 Text_Route31MissingMail:
-	text "とくべつなことが？"
-	line "メールをもって"
-	para "ないみたいだよ。"
-	line "なに？"
+	text "この ポケモンに なにか"
+	line "とくべつなことが？"
+	cont "メールを もってないみたいだよ。"
 	done
 
 Text_Route31DeclinedToHandOverMail:
-	text "なにもいらないの？"
-	line "このポケモンを"
+	text "なに？ なにも いらないの？"
 	done
 
 Text_Route31CantTakeLastMon:
-	text "もらっちゃったら"
-	line "なにでたたかうんだ？"
-	cont "くらやみのほらあなで"
+	text "この ポケモンを もらっちゃったら"
+	line "なにで たたかうんだ？"
 	done
 
 Route31YoungsterText:
-	text "いいポケモンを"
-	line "みつけたんだ。"
-	cont "よくそだてて"
-	para "ハヤトにいどむぞ。"
-	line "キキョウシティの"
-	para "ジムリーダーなんだ。"
-	line "３１ばんどうろ"
+	text "くらやみのほらあなで"
+	line "いい ポケモンを みつけたんだ。"
+
+	para "よく そだてて ハヤトに いどむぞ。"
+	line "キキョウの ジムリーダーなんだ。"
 	done
 
 Route31SignText:
-	text "キキョウーヨシノ"
-	para "くらやみのほらあな"
+	text "31ばんどうろ"
+	line "キキョウ - ヨシノ"
 	done
 
 DarkCaveSignText:

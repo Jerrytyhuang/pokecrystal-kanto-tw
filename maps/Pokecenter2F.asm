@@ -969,26 +969,23 @@ Text_MysteryGiftDeliveryGuy_SaidNo:
 
 Text_OhPleaseWait:
 	text "あ しょうしょう"
+	line "おまちください。"
 	done
 
 Text_ChangeTheLook:
-	text "おまちください。"
-	line "すこしみためを"
+	text "すこし みためを"
+	line "かえますね……"
 	done
 
 Text_LikeTheLook:
-	text "かえますね……"
-	line "こんなかんじで"
+	text "こんな かんじで"
+	line "いかがでしょうか？"
 	done
 
 Text_BrokeStadiumRules:
-	text "いかがでしょうか？"
-
-	para "もうしわけありません！"
-	line "ポケモンをごようい"
-
-	para "ください。"
-	line "タマゴはのぞきます。"
+	text "もうしわけ ありません！"
+	line "ポケモンを ごよういください。"
+	cont "タマゴは のぞきます。"
 
 	para "6ひきはすべて"
 	line "べつべつのしゅるいで"

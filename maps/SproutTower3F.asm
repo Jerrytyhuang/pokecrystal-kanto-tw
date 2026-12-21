@@ -193,8 +193,8 @@ SproutTowerRivalOnlyCareAboutStrongText:
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
-	text "シルバーは"
-	line "あなぬけのヒモをつかう"
+	text "<RIVAL>は"
+	line "あなぬけのヒモを つかった！"
 	done
 
 SageLiSeenText:

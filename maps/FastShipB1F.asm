@@ -356,59 +356,56 @@ BlackbeltWaiAfterBattleText:
 	done
 
 SailorKennethSeenText:
-	text "ふなのりだが"
-
-	para "ポケモンもそだてて"
-	line "めざせチャンピオンだ"
-	cont "まだしゅぎょうが"
+	text "ふなのり だが"
+	line "ポケモンも そだてて"
+	cont "めざせ チャンピオンだ！"
 	done
 
 SailorKennethBeatenText:
-	text "たりないなあ……"
-	line "バッジが８こ！"
+	text "まだ しゅぎょうが"
+	line "たりないなあ……"
 	done
 
 SailorKennethAfterBattleText:
-	text "ジムリーダーに"
-	line "かったあかしだな。"
-	cont "つよいわけだ！"
-
-	para "せいとには"
+	text "バッジが 8こ！"
+	line "ジムリーダーに かった"
+	cont "あかしだな。つよいわけだ！"
 	done
 
 TeacherShirleySeenText:
-	text "てをださせないぞ！"
-	line "きゃあ！"
+	text "せいとには"
+	line "てを ださせないわよ！"
 	done
 
 TeacherShirleyBeatenText:
-	text "キキョウのはずれの"
+	text "きゃあ！"
 	done
 
 TeacherShirleyAfterBattleText:
-	text "いせきへけんがくに"
-	line "いくのよ。"
-	cont "アルフのいせきを"
+	text "キキョウの はずれの"
+	line "いせきへ けんがくに"
+	cont "いくのよ。"
 	done
 
 SchoolboyNateSeenText:
-	text "しってるかい？"
-	line "うわっ！"
+	text "アルフの いせきを"
+	line "しってるかい？"
 	done
 
 SchoolboyNateBeatenText:
-	text "いせきのなかで"
+	text "うわっ！"
 	done
 
 SchoolboyNateAfterBattleText:
-	text "ラジオをきくとへんな"
-	line "でんぱがきこえるぞ。"
-	cont "アルフのいせきに"
+	text "いせきの なかで"
+	line "ラジオを きくと へんな"
+	cont "でんぱが きこえるぞ。"
 	done
 
 SchoolboyRickySeenText:
-	text "へんなせきばんの"
-	line "パズルがあるの。"
+	text "アルフの いせきに"
+	line "へんな せきばんの"
+	cont "パズルが あるんだ。"
 	done
 
 SchoolboyRickyBeatenText:

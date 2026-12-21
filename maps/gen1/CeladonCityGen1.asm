@@ -95,13 +95,14 @@ CeladonCityG1Gramps1ScriptText:
 	done
 
 CeladonCityG1GirlScriptText:
-	text "ゲームコーナーは"
-	line "まちの いめーじを"
+	text "ゲームコーナーは まちの"
+	line "イメージを わるくしてるわ！"
 	done
 
 CeladonCityG1Gramps2ScriptText:
-	text "ああ！スロットで"
-	line "おかねを ぜんぶ"
+	text "ああ！ スロットで"
+	line "おかねを ぜんぶ つかった！"
+
 	para "コインを けいひんに"
 	line "かえれば よかった！"
 	done

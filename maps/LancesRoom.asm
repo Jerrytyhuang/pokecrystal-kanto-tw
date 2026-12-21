@@ -205,92 +205,74 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "ワタル「まって"
-	line "まってたぞ。"
+	text "ワタル「まっていたぞ"
+	line "<PLAY_G>！"
 
-	para "<PLAY_G>！"
+	para "きみの じつりょくなら"
+	line "かならず ここへ くると"
+	cont "しんじていた。"
 
-	para "いたぞ。"
-	line "きみのじつりょくなら"
+	para "いまさら ことばは いらぬ。"
+	line "どちらが つよいか"
+	cont "しょうぶで きめよう！"
 
-	para "かならずここへくると"
-	line "しんじていた。"
-
-	para "いまさら"
-	line "ことばはいらぬ。"
-	cont "どちらがつよいか"
-
-	para "しょうぶで"
-	line "きめようではないか。"
-	cont "さいきょうトレーナー"
-
-	para "そしてポケモンリーグ"
-	line "チャンピオンとして…"
+	para "ポケモンリーグの"
+	line "チャンピオン として"
+	cont "いどみを うけよう！"
 	done
 
 LanceBattleWinText:
-	text "ドラゴンつかいのワタル"
+	text "……おわったな。"
+	line "だが ふしぎな きもちだ。"
 
-	para "いどみをうけよう！"
-	line "……おわったな。"
+	para "まけて くやしいとは"
+	line "おもわない。"
+	cont "むしろ うれしいぞ。"
 
-	para "だがふしぎな"
-	line "きもちだ。"
-	cont "まけてくやしいとは"
-
-	para "おもわない。"
-	line "むしろ うれしいぞ。"
-	cont "あたらしいおうじゃの"
+	para "あたらしい おうじゃの"
+	line "たんじょうに たちあえて"
+	cont "よかった！"
 	done
 
 LanceBattleAfterText:
-	text "たんじょうにたちあえ"
+	text "……ふう。"
+	line "ほんとうに つよく"
+	cont "なったな <PLAY_G>。"
 
-	para "てよかった！"
-	line "……ふう。"
+	para "きみの つよく まっすぐな"
+	line "こころに ポケモンが"
+	cont "こたえたんだ。"
 
-	para "ほんとうにつよく"
-	line "なったな<PLAY_G>。"
-	cont "きみのつよくまっすぐ"
-
-	para "なこころにポケモンが"
-	line "こたえたんだ。"
-	cont "これからもポケモンと"
+	para "これからも ポケモンと"
+	line "いっしょに"
+	cont "つよくなっていけ。"
 	done
 
 LancesRoomMaryOhNoOakText:
-	text "いっしょに"
-	line "つよくなっていけ。"
-
-	para "クルミ「ああっ！"
+	text "クルミ「ああっ！"
 	line "おわっちゃった！"
+
+	para "オーキドはかせが あるくのが"
+	line "おそいからよ……"
 	done
 
 LancesRoomOakCongratulationsText:
-	text "オーキドはかせがあるく"
-	line "<PLAY_G>！"
-
-	para "のがおそいからよ……"
-
-	para "オーキド「おお "
+	text "オーキド「おお <PLAY_G>！"
 	line "ひさしぶりじゃな。"
 
-	para "ますますりっぱに"
+	para "ますます りっぱに"
 	line "なったのう。"
 
-	para "リーグせいは"
-	line "みごとじゃぞ！"
-	cont "ポケモンへのどりょく"
-	cont "しんらいとあいじょう"
+	para "リーグせいは みごとじゃぞ！"
+	line "ポケモンへの どりょくと"
+	cont "しんらいと あいじょうの"
+	cont "おかげじゃな。"
 
-	para "があればこそじゃ。"
-	line "ポケモンたちも"
-
-	para "よくがんばった。"
-	line "きみをしんじたから"
+	para "ポケモンたちも よくがんばった。"
+	line "きみを しんじたから"
 	cont "こそじゃぞ。"
 
-	para "おめでとう<PLAY_G>！"
+	para "おめでとう <PLAY_G>！"
 	done
 
 LancesRoomMaryInterviewText:

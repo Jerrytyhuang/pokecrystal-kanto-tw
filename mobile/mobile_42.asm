@@ -1708,7 +1708,7 @@ DebugMobileTrade: ; unreferenced
 	dw $0123
 	dname "かびーん", NAME_LENGTH_JAPANESE ; "KABIIN"
 	db CHARIZARD
-	dname "クりーチャ", NAME_LENGTH_JAPANESE ; "CREATURE"
+	dname "クリーチャ", NAME_LENGTH_JAPANESE ; "CREATURE"
 	dw $0456
 	dname "マツミヤ", NAME_LENGTH_JAPANESE ; "MATSUMIYA"
 

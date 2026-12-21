@@ -134,59 +134,51 @@ TrainerSilphCo5FG1ABeatenText:
 	done
 
 TrainerSilphCo5FG1AAfterText:
-	text "ロケットだんにさからう"
-	line "なんてかしこくないな！"
-	cont "このフロアでは"
+	text "ロケットだんに さからうなんて"
+	line "かしこくないな！"
 	done
 
 TrainerSilphCo5FG1BSeenText:
-	text "モンスターボールを"
-	line "けんきゅうしているぞ！"
-	cont "くそっ！"
+	text "この フロアでは モンスターボールを"
+	line "けんきゅう しているぞ！"
 	done
 
 TrainerSilphCo5FG1BBeatenText:
-	text "むかつくな！"
-	line "どんなポケモンも"
+	text "くそっ！ むかつくな！"
 	done
 
 TrainerSilphCo5FG1BAfterText:
-	text "つかまるさいきょうの"
-	line "ボールをかいはつちゅうだ！"
-	cont "なに？ここに"
+	text "どんな ポケモンも つかまる"
+	line "さいきょうの ボールを"
+	cont "かいはつちゅうだ！"
 	done
 
 TrainerSilphCo5FG1CSeenText:
-	text "こどもがいるはず"
-	line "ないんだぞ！"
-	cont "なんて"
+	text "なに？ ここに こどもが"
+	line "いるはず ないんだぞ！"
 	done
 
 TrainerSilphCo5FG1CBeatenText:
-	text "ことだ！"
-	line "まだ５かいだぞ。"
+	text "なんて ことだ！"
 	done
 
 TrainerSilphCo5FG1CAfterText:
-	text "ボスのところまでは"
-	line "まだまだとおいぞ！"
-	cont "ロケットだんに"
+	text "まだ 5かいだぞ。"
+	line "ボスの ところまでは"
+	cont "まだまだ とおいぞ！"
 	done
 
 TrainerSilphCo5FG1DSeenText:
-	text "けいいをはらえ！"
-	line "ゴホッ……"
+	text "ロケットだんに けいいを はらえ！"
 	done
 
 TrainerSilphCo5FG1DBeatenText:
-	text "ゴホッ……"
-	line "そういえば。"
+	text "ゴホッ…… ゴホッ……"
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "ドガースはしんかすると"
-	para "マタドガスになるぞ！"
-	line "ポケモンレポートだ！"
+	text "そういえば ドガースは しんかすると"
+	line "マタドガスに なるぞ！"
 	done
 
 SilphCo5FG1PokemonReport1ScriptText:

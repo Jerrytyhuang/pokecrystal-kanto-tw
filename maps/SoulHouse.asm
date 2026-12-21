@@ -36,24 +36,22 @@ MrFujiText:
 	done
 
 SoulHouseTeacherText:
-	text "ここにはほかにも"
-	line "ポケモンのぼちがある。"
+	text "ここには ほかにも"
+	line "ポケモンの ぼちがある。"
 
-	para "フジろうじんしか"
-	line "はいれないへやも"
+	para "フジろうじんしか はいれない"
+	line "へやも たくさん あるんだ。"
 	done
 
 SoulHouseLassText:
-	text "たくさんあるんだ。"
-	line "おかあさんといっしょに"
+	text "おかあさんと いっしょに"
+	line "おはかまいりに きたの……"
 	done
 
 SoulHouseGrannyText:
-	text "おはかまいりにきたの…"
-	line "いっしょにくらした"
-
-	para "ポケモンたち……"
-	line "まごのようにだいじに"
+	text "いっしょに くらした"
+	line "ポケモンたち……"
+	cont "まごのように だいじに していたよ。"
 	done
 
 SoulHouse_MapEvents:

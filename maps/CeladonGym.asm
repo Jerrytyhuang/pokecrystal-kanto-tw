@@ -225,7 +225,8 @@ BeautyJuliaAfterBattleText:
 
 TwinsJoAndZoe1SeenText:
 	text "エリカさまにならった"
-	line "ポケモンのわざを"
+	line "ポケモンの わざを"
+	cont "みせてあげるわ！"
 	done
 
 TwinsJoAndZoe1BeatenText:

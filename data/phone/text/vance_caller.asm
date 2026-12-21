@@ -45,7 +45,7 @@ VanceBattleRematchText:
 	done
 
 VanceHangUpText:
-	text "つぎのしょうぶを"
+	text "じゃあ またな！"
 	done
 
 VanceLookingForwardText:

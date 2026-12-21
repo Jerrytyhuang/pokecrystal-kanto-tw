@@ -159,44 +159,36 @@ SaffronCityCooltrainerFText:
 	done
 
 SaffronCityFisherText:
-	text "もぐ…もぐ…"
+	text "もぐ… もぐ…"
 
-	para "はつでんしょでなにか"
-	line "たいへんなことがあった"
-
-	para "もぐ…もぐ…"
+	para "はつでんしょで なにか"
+	line "たいへんなことが あったらしいよ。"
+	cont "もぐ… もぐ…"
 	done
 
 SaffronCityFisherText_ReturnedMachinePart:
-	text "らしいよ。もぐ…もぐ…"
+	text "もぐ… もぐ…"
 
-	para "もぐ…もぐ…"
-	line "はつでんしょでまえに"
-
-	para "だいじけんがあったんだ"
-	line "もぐ…もぐ…"
+	para "はつでんしょで まえに"
+	line "だいじけんが あったんだ。"
+	cont "ふあ ごちそうさま！"
 	done
 
 SaffronCityYoungster1Text:
-	text "ふあ ごちそうさま！"
-	line "はじめてのろじうらは"
+	text "はじめての ろじうらは"
+	line "なんだか どきどきするわ！"
 	done
 
 SaffronCityYoungster2Text:
-	text "なんだかどきどきするわ"
-	line "トキワシティに"
-
-	para "トレーナーハウスがある"
-	line "かくちからトレーナーが"
+	text "トキワシティに トレーナーハウスが"
+	line "あるんだ。かくちから トレーナーが"
+	cont "あつまっているんだ。"
 	done
 
 SaffronCityLass2Text:
-	text "あつまっているんだ。"
-	line "わたしたちのまちが"
-
-	para "ラジオにでたんだ。"
-	line "ほめられるとうれしい"
-	cont "けどちょっとてれるね。"
+	text "わたしたちの まちが ラジオに"
+	line "でたんだ。ほめられると うれしいけど"
+	cont "ちょっと てれるね。"
 	done
 
 SaffronCitySignText:

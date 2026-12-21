@@ -330,7 +330,7 @@ Mobile_CopyDefaultOTName:
 	ret
 
 Mobile5F_PlayersName:
-	dname "クりス", NAME_LENGTH_JAPANESE - 1
+	dname "クリス", NAME_LENGTH_JAPANESE - 1
 
 Mobile_CopyDefaultNickname:
 	ld hl, .DefaultNickname

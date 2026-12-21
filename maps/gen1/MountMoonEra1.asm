@@ -113,7 +113,7 @@ TrainerMtMoon1FSuperNerdSeenText:
 	done
 
 TrainerMtMoon1FSuperNerdBeatenText:
-	text "ぼくのポケモンじゃ"
+	text "ぼくの ポケモンじゃ だめか！"
 	done
 
 TrainerMtMoon1FSuperNerdAfterText:

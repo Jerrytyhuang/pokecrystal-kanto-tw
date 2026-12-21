@@ -96,30 +96,26 @@ ViridianCityG1TrainerTips2:
 	jumptext ViridianCityG1TrainerTips2Text
 
 ViridianCityG1Youngster1Text:
-	text "こしのベルトに"
-	line "モンスターボール！"
-	para "きみもポケモンを"
-	line "もってるんだな！"
-	para "いつでもどこでも"
-	line "いっしょにいられるのは"
+	text "こしの ベルトに モンスターボール！"
+	line "きみも ポケモンを もってるんだな！"
+
+	para "いつでも どこでも いっしょに"
+	line "いられるのは いいことだな！"
 	done
 
 ViridianCityG1GymClosedText:
-	text "いいことだな！"
-	line "このジムはずっと"
-	para "しまっているんだ。"
-	line "リーダーはだれ"
+	text "このジムは ずっと しまってるんだ。"
+	line "リーダーは だれなんだろうね？"
 	done
 
 ViridianCityG1LeaderReturnedText:
-	text "なんだろうね？"
-	line "トキワジムのリーダーが"
+	text "トキワジムの リーダーが"
+	line "もどってきたぞ！"
 	done
 
 ViridianCityG1CaterpillarQuestionText:
-	text "もどってきたぞ！"
-	line "２しゅるいのむしの"
-	cont "ちがいをしりたいかい？"
+	text "2しゅるいの むしの ちがいを"
+	line "しりたいかい？"
 	done
 
 ViridianCityG1OkThenText:

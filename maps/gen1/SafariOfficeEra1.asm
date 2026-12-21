@@ -23,20 +23,16 @@ SafariOfficeG1SafariZoneWorker1ScriptText:
 	done
 
 SafariOfficeG1SafariZoneWorker2ScriptText:
-	text "ヤドンえんちょうは"
-	line "ポケモンにくわしいんだ"
-	cont "ぜつめつした"
-	para "めずらしいカセキまで"
-	line "もってるらしいぞ！"
-	cont "えんちょうはきたけど"
+	text "ヤドンえんちょうは ポケモンに"
+	line "くわしいんだ。"
+	cont "ぜつめつした めずらしい カセキまで"
+	cont "もってるらしいぞ！"
 	done
 
 SafariOfficeG1SafariZoneWorker3ScriptText:
-	text "なにをいってるか"
-	line "わからなかったよ。"
-	cont "はなしかたが"
-	para "ちょっとへんなんだな！"
-	line "ほんとうに。"
+	text "えんちょうは きたけど"
+	line "なにを いってるか わからなかった。"
+	cont "はなしかたが ちょっと へんなんだ！"
 	done
 SafariOfficeEra1_MapEvents:
 	db 0, 0 ; filler

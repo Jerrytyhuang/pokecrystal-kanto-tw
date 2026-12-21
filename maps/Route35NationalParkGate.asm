@@ -273,108 +273,95 @@ Route35NationalParkGateOfficer1AskToUseFirstMonText:
 	para "せんとうの"
 	line "@"
 	text_ram wStringBuffer3
-	text "１ぴきだけ"
-
-	para "つれていけます。"
+	text " 1ぴきだけ"
+	cont "つれていけます。"
+	cont "それで いいですか？"
 	done
 
 Route35NationalParkGateOfficer1WellHoldYourMonText:
-	text "それでいいですか？"
-	line "はい ほかのポケモン"
-	cont "はおあずかりします。"
+	text "はい ほかの ポケモンは"
+	line "おあずかり します。"
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>はポケモンを"
+	text "<PLAYER>は ポケモンを"
 	line "あずけた。"
-	cont "さんかするポケモンを"
 	done
 
 Route35NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "えらんでから"
-	line "またきてね。"
-	cont "はい またのごさんか"
+	text "さんかする ポケモンを"
+	line "えらんでから また きてね。"
 	done
 
 Route35NationalParkGateOfficer1TakePartInFutureText:
-	text "おまちしています。"
-	line "おっと……"
+	text "はい またの ごさんかを"
+	line "おまち しています。"
 	done
 
 Route35NationalParkGateOfficer1FirstMonCantBattleText:
-	text "せんとうのポケモンが"
-	line "たたかえません。"
-	cont "かえてから"
-
-	para "またきてね。"
-	line "おっと……"
-	cont "てもちもボックスも"
+	text "おっと……"
+	line "せんとうの ポケモンが"
+	cont "たたかえません。"
+	cont "かえてから また きてね。"
 	done
 
 Route35NationalParkGateOfficer1MakeRoomText:
-	text "いっぱいです。"
-	line "それではむしポケモン"
-	cont "がもてません。"
+	text "おっと……"
+	line "てもちも ボックスも"
+	cont "いっぱいです。"
 
-	para "あきをつくってから"
-	line "またきてね。"
-
-	para "おっと……"
-	line "せんとうはタマゴです"
+	para "それでは むしポケモンが"
+	line "もてません。"
+	cont "あきを つくってから また きてね。"
 	done
 
 Route35NationalParkGateOfficer1EggAsFirstMonText:
-	text "かえてから"
-	line "またきてね。"
-
-	para "のこりじかんは@"
-	line "ぷんです。"
-	cont "いまやめますか？"
+	text "おっと……"
+	line "せんとうは タマゴです。"
+	cont "かえてから また きてね。"
 	done
 
 Route35NationalParkGateOfficer1WantToFinishText:
-	text "ではきたのゲートで"
+	text "のこりじかんは @"
 	text_ram wStringBuffer3
-	text "けっかをまってね。"
-	line "ではこうえんで"
+	text "ぷんです。"
+	line "いま やめますか？"
 	done
 
 Route35NationalParkGateOfficer1WaitAtNorthGateText:
-	text "つづけてください。"
-	line "きょうのたいかいは"
+	text "では きたのゲートで"
+	line "けっかを まってね。"
 	done
 
 Route35NationalParkGateOfficer1OkGoFinishText:
-	text "おわりました。"
-	line "またさんかしてね。"
+	text "では こうえんで"
+	line "つづけて ください。"
 	done
 
 Route35NationalParkGateOfficer1ContestIsOverText:
-	text "こうえんでていきに"
-	line "たいかいをひらきます"
-	cont "ぜひさんかしてね。"
+	text "きょうの たいかいは"
+	line "おわりました。"
+	cont "また さんかしてね。"
 	done
 
 Route35NationalParkGateOfficer1WeHoldContestsText:
-	text "つぎのたいかいは"
-	line "いつかな？"
-	cont "むしとりたいかいは"
+	text "こうえんで ていきてきに"
+	line "たいかいを ひらきます。"
+	cont "ぜひ さんかしてね。"
 	done
 
 Route35NationalParkGateYoungsterText:
-	text "かようび もくようび"
-	line "どようびにひらきます"
+	text "つぎの たいかいは いつかな？"
 	done
 
 BugCatchingContestExplanationText:
-	text "さんかするだけで"
-	line "しょうひんがあるし"
-	cont "おわったらむしを"
-	para "もってかえれるよ。"
-	line "さんかしょうもあるぞ。"
-	para "ぜひきてね！"
-	line "むしポケモンは"
-	cont "すきかい？"
+	text "むしとり たいかいは"
+	line "かようび もくようび どようびに"
+	cont "ひらきます。"
+
+	para "さんか するだけで しょうひんが"
+	line "あるし おわったら つかまえた"
+	cont "むしを もって かえれるよ！"
 	done
 
 Route35NationalParkGate_MapEvents:

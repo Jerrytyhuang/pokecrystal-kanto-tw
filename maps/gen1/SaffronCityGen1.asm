@@ -105,38 +105,32 @@ SaffronCityG1Rocket6ScriptText:
 	done
 
 SaffronCityG1Rocket7ScriptText:
-	text "シルフをてにいれれば"
-	line "せかいじゅうのポケモン"
-	cont "をあやつれるんだ！"
-	cont "ひとりだけでロケット"
+	text "シルフを てにいれれば"
+	line "せかいじゅうの ポケモンを"
+	cont "あやつれるんだ！"
 	done
 
 SaffronCityG1ScientistScriptText:
-	text "だんをおいはらったの？"
-	line "すごすぎるわ！"
-	cont "やった！ロケットだんが"
+	text "ひとりだけで ロケットだんを"
+	line "おいはらったの？ すごすぎるわ！"
 	done
 
 SaffronCityG1SilphWorkerMScriptText:
-	text "いなくなった！"
-	line "これでまたあんしんして"
+	text "やった！ ロケットだんが にげたぞ！"
+	line "これで また あんしんして"
 	cont "でかけられるわ！"
-	cont "みんなヤマブキシティに"
 	done
 
 SaffronCityG1SilphWorkerFScriptText:
-	text "もどってくるだろうな。"
-	line "シルフのニュースをみて"
-	cont "ピジョットでとんできた"
+	text "これで みんな ヤマブキシティに"
+	line "もどってくるだろうな。"
 	done
 
 SaffronCityG1GentlemanScriptText:
-	text "もうおわったのか？"
-	line "しゅざいのタイミングを"
-	cont "のがしたよ。"
-	para "ピジョット「ピピーー！"
-	line "ロケットだんのボスが"
-	cont "のがしたよ。"
+	text "シルフの ニュースを みて"
+	line "ピジョットで とんできたのに"
+	cont "もう おわったのか？"
+	cont "しゅざいの タイミングを のがした。"
 	done
 
 SaffronCityG1PidgeotScriptText:
