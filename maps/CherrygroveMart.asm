@@ -41,27 +41,32 @@ CherrygroveMartYoungsterScript:
 	jumptextfaceplayer CherrygroveMartYoungsterText
 
 CherrygroveMartCooltrainerMText:
-	text "精靈球賣完了！"
-	para "什麼時候才會"
-	line "再進貨啊？"
+	text "They're fresh out"
+	line "of # BALLS!"
+
+	para "When will they get"
+	line "more of them?"
 	done
 
 CherrygroveMartCooltrainerMText_PokeBallsInStock:
-	text "精靈球進貨了！"
-	line "這下我可以"
-	cont "抓寶可夢了！"
+	text "# BALLS are in"
+	line "stock! Now I can"
+	cont "catch #MON!"
 	done
 
 CherrygroveMartYoungsterText:
-	text "我在草叢裡走的時候"
-	line "，"
-	cont "蟲寶可夢讓我的"
-	cont "寶可夢中毒了！"
-	para "我繼續往前走，"
-	line "結果我的寶可夢"
-	cont "就倒下了。"
-	para "你最好隨身帶著"
-	line "解毒藥。"
+	text "When I was walking"
+	line "in the grass, a"
+
+	para "bug #MON poi-"
+	line "soned my #MON!"
+
+	para "I just kept going,"
+	line "but then my"
+	cont "#MON fainted."
+
+	para "You should keep an"
+	line "ANTIDOTE with you."
 	done
 
 CherrygroveMart_MapEvents:

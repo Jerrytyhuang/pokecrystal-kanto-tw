@@ -19,17 +19,20 @@ PewterMartG1SuperNerdScript:
 	jumptextfaceplayer PewterMartG1SuperNerdScriptText
 
 PewterMartG1YoungsterScriptText:
-	text "有個可疑的老伯"
-	line "騙我買了一隻"
-	cont "很奇怪的魚寶可夢！"
-	para "牠超弱的，"
-	line "還花了我５００元！"
+	text "A shady old man"
+	line "got me to buy this"
+	cont "really weird fish"
+	cont "#MON!"
+	para "It's totally weak"
+	line "and it cost ¥500!"
 	done
 
 PewterMartG1SuperNerdScriptText:
-	text "只要用心培育，"
-	line "就算是弱小的寶可夢"
-	cont "也會有好事發生！"
+	text "Good things can"
+	line "happen if you"
+	cont "raise #MON"
+	cont "diligently, even"
+	cont "the weak ones!"
 	done
 PewterMartEra1_MapEvents:
 	db 0, 0 ; filler

@@ -11,7 +11,6 @@
 DEF NUM_OPTIONS EQU const_value ; 8
 
 _Option:
-	call TWEnableAltRing
 ; BUG: Options menu fails to clear joypad state on initialization (see docs/bugs_and_glitches.md)
 	ld hl, hInMenu
 	ld a, [hl]
@@ -22,7 +21,7 @@ _Option:
 	ld b, SCREEN_HEIGHT - 2
 	ld c, SCREEN_WIDTH - 2
 	call Textbox
-	hlcoord 2, 1
+	hlcoord 2, 2
 	ld de, StringOptions
 	call PlaceString
 	xor a
@@ -76,16 +75,21 @@ _Option:
 	ret
 
 StringOptions:
-; Kanto TW: 12x12 glyphs are two rows tall, so each label and its value
-; share one line (label at col 2, value at col 11), two rows apart
-	db "文字速度：<LF><LF>"
-	db "戰鬥動畫：<LF><LF>"
-	db "對戰方式：<LF><LF>"
-	db "聲音    ：<LF><LF>"
-	db "列印    ：<LF><LF>"
-	db "選單說明：<LF><LF>"
-	db "視窗    ：種類<LF><LF>"
-	db "取消@"
+	db "TEXT SPEED<LF>"
+	db "        :<LF>"
+	db "BATTLE SCENE<LF>"
+	db "        :<LF>"
+	db "BATTLE STYLE<LF>"
+	db "        :<LF>"
+	db "SOUND<LF>"
+	db "        :<LF>"
+	db "PRINT<LF>"
+	db "        :<LF>"
+	db "MENU ACCOUNT<LF>"
+	db "        :<LF>"
+	db "FRAME<LF>"
+	db "        :TYPE<LF>"
+	db "CANCEL@"
 
 GetOptionPointer:
 	jumptable .Pointers, wJumptableIndex
@@ -148,7 +152,7 @@ Options_TextSpeed:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 1
+	hlcoord 11, 3
 	call PlaceString
 	and a
 	ret
@@ -159,9 +163,9 @@ Options_TextSpeed:
 	dw .Mid
 	dw .Slow
 
-.Fast: db "快  @"
-.Mid:  db "中  @"
-.Slow: db "慢  @"
+.Fast: db "FAST@"
+.Mid:  db "MID @"
+.Slow: db "SLOW@"
 
 GetTextSpeed:
 ; converts TEXT_DELAY_* value in a to OPT_TEXT_SPEED_* value in c,
@@ -218,13 +222,13 @@ Options_BattleScene:
 	ld de, .Off
 
 .Display:
-	hlcoord 11, 3
+	hlcoord 11, 5
 	call PlaceString
 	and a
 	ret
 
-.On:  db "開 @"
-.Off: db "關 @"
+.On:  db "ON @"
+.Off: db "OFF@"
 
 Options_BattleStyle:
 	ld hl, wOptions
@@ -256,13 +260,13 @@ Options_BattleStyle:
 	ld de, .Set
 
 .Display:
-	hlcoord 11, 5
+	hlcoord 11, 7
 	call PlaceString
 	and a
 	ret
 
-.Shift: db "替換  @"
-.Set:   db "固定  @"
+.Shift: db "SHIFT@"
+.Set:   db "SET  @"
 
 Options_Sound:
 	ld hl, wOptions
@@ -301,13 +305,13 @@ Options_Sound:
 	ld de, .Stereo
 
 .Display:
-	hlcoord 11, 7
+	hlcoord 11, 9
 	call PlaceString
 	and a
 	ret
 
-.Mono:   db "單聲道@"
-.Stereo: db "立體聲@"
+.Mono:   db "MONO  @"
+.Stereo: db "STEREO@"
 
 	const_def
 	const OPT_PRINT_LIGHTEST ; 0
@@ -355,7 +359,7 @@ Options_Print:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 9
+	hlcoord 11, 11
 	call PlaceString
 	and a
 	ret
@@ -368,11 +372,11 @@ Options_Print:
 	dw .Darker
 	dw .Darkest
 
-.Lightest: db "最淺    @"
-.Lighter:  db "較淺    @"
-.Normal:   db "普通    @"
-.Darker:   db "較深    @"
-.Darkest:  db "最深    @"
+.Lightest: db "LIGHTEST@"
+.Lighter:  db "LIGHTER @"
+.Normal:   db "NORMAL  @"
+.Darker:   db "DARKER  @"
+.Darkest:  db "DARKEST @"
 
 GetPrinterSetting:
 ; converts GBPRINTER_* value in a to OPT_PRINT_* value in c,
@@ -441,13 +445,13 @@ Options_MenuAccount:
 	ld de, .On
 
 .Display:
-	hlcoord 11, 11
+	hlcoord 11, 13
 	call PlaceString
 	and a
 	ret
 
-.Off: db "關 @"
-.On:  db "開 @"
+.Off: db "OFF@"
+.On:  db "ON @"
 
 Options_Frame:
 	ld hl, wTextboxFrame
@@ -473,12 +477,9 @@ Options_Frame:
 	ld [hl], a
 UpdateFrame:
 	ld a, [wTextboxFrame]
-	inc a
-	ld [wStringBuffer2], a
-	hlcoord 16, 13 ; where on the screen the number is drawn (12 px digit)
-	ld de, wStringBuffer2
-	lb bc, 1, 2 ; two columns: PrintNum pads a lone digit with blanks
-	call PrintNumBig
+	hlcoord 16, 15 ; where on the screen the number is drawn
+	add '1'
+	ld [hl], a
 	call LoadFontsExtra
 	and a
 	ret
@@ -551,7 +552,7 @@ Options_UpdateCursorPosition:
 	add hl, de
 	dec c
 	jr nz, .loop
-	hlcoord 1, 1
+	hlcoord 1, 2
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, [wJumptableIndex]
 	call AddNTimes

@@ -10,9 +10,11 @@ OlivinePortPassagePokefanMScript:
 	jumptextfaceplayer OlivinePortPassagePokefanMText
 
 OlivinePortPassagePokefanMText:
-	text "高速船水流號會在"
-	line "每週一與週五"
-	cont "開往關都地區喔。"
+	text "FAST SHIP S.S.AQUA"
+	line "sails to KANTO on"
+
+	para "Mondays and Fri-"
+	line "days."
 	done
 
 OlivinePortPassage_MapEvents:

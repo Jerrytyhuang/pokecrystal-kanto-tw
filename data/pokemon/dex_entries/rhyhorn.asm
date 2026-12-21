@@ -1,10 +1,10 @@
-	db "尖刺@" ; species name
-	dw 10, 1150 ; height (dm), weight (hg)
+	db "SPIKES@" ; species name
+	dw 303, 2540 ; height, weight
 
-	db   "腦袋一次只能記住"
-	next "一件事情。"
-	next "一旦開始朝著前方"
+	db   "It can remember"
+	next "only one thing at"
+	next "a time. Once it"
 
-	page "猛衝起來，很快就會"
-	next "忘記自己當初是"
-	next "為了什麼而衝刺。@"
+	page "starts rushing, it"
+	next "forgets why it"
+	next "started.@"

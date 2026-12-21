@@ -151,452 +151,655 @@ GoldenrodPokeCenter1FLinkReceptionistWalkToStairsFromRightDoorwayTileMovement:
 	step_end
 
 GoldenrodPokecomCenterWelcomeToTradeCornerText: ; unreferenced
-	text "您好！歡迎來到寶可"
-	line "夢通訊中心交換處。"
-	para "在這裡可以和遠方的"
-	line "玩家交換寶可夢喔。"
+	text "Hello! Welcome to"
+	line "#COM CENTER"
+	cont "TRADE CORNER."
+
+	para "You can trade"
+	line "#MON with other"
+	cont "people far away."
 	done
 
 GoldenrodPokecomCenterWeMustHoldYourMonText: ; unreferenced
-	text "進行交換需要暫時寄"
-	line "放您的寶可夢，確定"
-	cont "要交換嗎？"
+	text "To make a trade,"
+	line "we must hold your"
+	cont "#MON."
+
+	para "Would you like to"
+	line "trade?"
 	done
 
 GoldenrodPokecomCenterWhatMonDoYouWantText: ; unreferenced
-	text "您想要交換哪一種寶"
-	line "可夢？"
+	text "What kind of"
+	line "#MON do you"
+	cont "want in return?"
 	done
 
 GoldenrodPokecomCenterWeWillTradeYourMonForMonText: ; unreferenced
-	text "好的，我們會試著用"
-	line "您的@"
+	text "Fine. We will try"
+	line "to trade your"
+
+	para "@"
 	text_ram wStringBuffer3
-	text_start
-	cont "交換對方的@"
+	text " for"
+	line "@"
 	text_ram wStringBuffer4
-	text "。"
-	para "交換期間需要寄放您"
-	line "的寶可夢，請稍候我"
-	cont "們準備交換室。"
+	text "."
+
+	para "We'll have to hold"
+	line "your #MON"
+	cont "during the trade."
+
+	para "Please wait while"
+	line "we prepare the"
+	cont "room for it."
 	done
 
 GoldenrodPokecomCenterWeWillTradeYourMonForNewText: ; unreferenced
-	text "好的，我們會試著用"
-	line "您的@"
+	text "Fine. We will try"
+	line "to trade your"
+
+	para "@"
 	text_ram wStringBuffer3
-	text_start
-	para "交換您從未見過的"
-	line "寶可夢。"
-	para "交換期間需要寄放您"
-	line "的寶可夢，請稍候我"
-	cont "們準備交換室。"
+	text " for a"
+	line "#MON that you"
+	cont "have never seen."
+
+	para "We'll have to hold"
+	line "your #MON"
+	cont "during the trade."
+
+	para "Please wait while"
+	line "we prepare the"
+	cont "room for it."
 	done
 
 GoldenrodPokecomCenterYourMonHasBeenReceivedText: ; unreferenced
-	text "已收到您要交換的寶"
-	line "可夢。"
-	para "尋找交換對象需要一"
-	line "點時間，請過一段時"
-	cont "間再來。"
+	text "Your trade #MON"
+	line "has been received."
+
+	para "It will take time"
+	line "to find a trade"
+
+	para "partner. Please"
+	line "come back later."
 	done
 
 GoldenrodPokecomCenterYouHaveOnlyOneMonText: ; unreferenced
-	text "哎呀？您同行只有一"
-	line "隻寶可夢。"
-	para "請多帶幾隻寶可夢再"
-	line "來吧。"
+	text "Oh? You have only"
+	line "one #MON in"
+	cont "your party. "
+
+	para "Please come back"
+	line "once you've in-"
+	cont "creased the size"
+	cont "of your party."
 	done
 
 GoldenrodPokecomCenterWeHopeToSeeYouAgainText: ; unreferenced
-	text "期待您的再次光臨。"
+	text "We hope to see you"
+	line "again."
 	done
 
 GoldenrodPokecomCenterCommunicationErrorText: ; unreferenced
-	text "通訊發生錯誤……"
+	text "Communication"
+	line "error…"
 	done
 
 GoldenrodPokecomCenterCantAcceptLastMonText: ; unreferenced
-	text "如果收下這隻寶可夢"
-	line "，您就沒有寶可夢可"
-	cont "以對戰了喔？"
+	text "If we accept that"
+	line "#MON, what will"
+	cont "you battle with?"
 	done
 
 GoldenrodPokecomCenterCantAcceptEggText: ; unreferenced
-	text "抱歉，我們無法受理"
-	line "寶可夢的蛋。"
+	text "Sorry. We can't"
+	line "accept an EGG."
 	done
 
 GoldenrodPokecomCenterCantAcceptAbnormalMonText: ; unreferenced
-	text "抱歉，您的寶可夢似"
-	line "乎有些異常，無法受"
-	cont "理。"
+	text "Sorry, but your"
+	line "#MON appears to"
+
+	para "be abnormal. We"
+	line "can't accept it."
 	done
 
 GoldenrodPokecomCenterAlreadyHoldingMonText: ; unreferenced
-	text "哎呀？我們不是已經"
-	line "在替您保管寶可夢了"
-	cont "嗎？"
+	text "Oh? Aren't we"
+	line "already holding a"
+	cont "#MON of yours?"
 	done
 
 GoldenrodPokecomCenterCheckingTheRoomsText: ; unreferenced
-	text "正在確認交換室狀況"
-	line "，請稍候。"
+	text "We'll check the"
+	line "rooms."
+
+	para "Please wait."
 	done
 
 GoldenrodPokecomCenterTradePartnerHasBeenFoundText: ; unreferenced
-	text "久等了，已經為您找"
-	line "到交換對象囉！"
+	text "Thank you for your"
+	line "patience."
+
+	para "A trade partner"
+	line "has been found."
 	done
 
 GoldenrodPokecomCenterItsYourNewPartnerText: ; unreferenced
-	text "這就是您的新夥伴。"
-	para "請好好愛護牠喔！"
-	para "期待您的再次光臨。"
+	text "It's your new"
+	line "partner."
+
+	para "Please take care"
+	line "of it with love."
+
+	para "We hope to see you"
+	line "again."
 	done
 
 GoldenrodPokecomCenterYourPartyIsFullText: ; unreferenced
-	text "糟糕，您的同行寶可"
-	line "夢已經滿了。"
-	para "請空出位子後再來領"
-	line "取。"
+	text "Uh-oh. Your party"
+	line "is already full."
+
+	para "Please come back"
+	line "when you have room"
+	cont "in your party."
 	done
 
 GoldenrodPokecomCenterNoTradePartnerFoundText: ; unreferenced
-	text "很遺憾，目前還沒有"
-	line "人前來交換。"
-	para "您要把寶可夢領回去"
-	line "嗎？"
+	text "It's unfortunate,"
+	line "but no one has"
+
+	para "come forward as a"
+	line "trade partner."
+
+	para "Would you like"
+	line "your #MON back?"
 	done
 
 GoldenrodPokecomCenterReturnedYourMonText: ; unreferenced
-	text "已將您的寶可夢歸還"
-	line "給您。"
+	text "We have returned"
+	line "your #MON."
 	done
 
 GoldenrodPokecomCenterYourMonIsLonelyText: ; unreferenced
-	text "很遺憾，一直沒有人"
-	line "前來交換。"
-	para "我們保管了太久，牠"
-	line "好像覺得很寂寞呢。"
-	para "抱歉，只好先把牠還"
-	line "給您了。"
+	text "It's unfortunate,"
+	line "but no one has"
+
+	para "come forward as a"
+	line "trade partner."
+
+	para "We've held your"
+	line "#MON for a long"
+
+	para "time. As a result,"
+	line "it is very lonely."
+
+	para "Sorry, but we must"
+	line "return it to you."
 	done
 
 GoldenrodPokecenter1FWeHopeToSeeYouAgainText_2: ; unreferenced
-	text "期待您的再次光臨。"
+	text "We hope to see you"
+	line "again."
 	done
 
 GoldenrodPokecomCenterContinueToHoldYourMonText: ; unreferenced
-	text "好的，我們會繼續為"
-	line "您保管寶可夢。"
+	text "Fine. We will"
+	line "continue to hold"
+	cont "your #MON."
 	done
 
 GoldenrodPokecomCenterRecentlyLeftYourMonText: ; unreferenced
-	text "哎呀？您才剛把寶可"
-	line "夢寄放在這裡不久，"
-	cont "請過一段時間再來吧"
-	cont "。"
+	text "Oh? You left your"
+	line "#MON with us"
+	cont "only recently."
+
+	para "Please come back"
+	line "later."
 	done
 
 GoldenrodPokecomCenterSaveBeforeTradeCornerText: ; unreferenced
-	text "連線至通訊中心前，"
-	line "會先記錄目前的冒險"
-	cont "進度。"
+	text "We'll SAVE before"
+	line "connecting to the"
+	cont "CENTER."
 	done
 
 GoldenrodPokecomCenterWhichMonToTradeText: ; unreferenced
-	text "您想要交換哪一隻寶"
-	line "可夢？"
+	text "Which #MON do"
+	line "you want to trade?"
 	done
 
 GoldenrodPokecomCenterTradeCanceledText: ; unreferenced
-	text "抱歉，只好取消這次"
-	line "交換了。"
+	text "Sorry, but we must"
+	line "cancel the trade."
 	done
 
 GoldenrodPokecomCenterEggTicketText: ; unreferenced
-	text "喔！"
-	para "我看見您有蛋券呢！"
-	para "這是特別的人才能用"
-	line "來兌換特別寶可夢的"
-	cont "票券！"
+	text "Oh!"
+
+	para "I see you have an"
+	line "EGG TICKET!"
+
+	para "It's a coupon that"
+	line "special people can"
+
+	para "redeem for a"
+	line "special #MON!"
 	done
 
 GoldenrodPokecomCenterOddEggBriefingText: ; unreferenced
-	text "容我簡單說明一下。"
-	para "交換處是在彼此不知"
-	line "對方身分的情況下進"
-	cont "行交換。"
-	para "因此通常需要一些時"
-	line "間。"
-	para "不過我們剛好為您準"
-	line "備了一顆奇異蛋，可"
-	cont "以立刻送給您！"
-	para "請從中心的房間裡選"
-	line "一間，奇異蛋就會從"
-	cont "那間房傳送過來。"
+	text "Let me give you a"
+	line "quick briefing."
+
+	para "Trades held at the"
+	line "TRADE CORNER are"
+
+	para "between two"
+	line "trainers who don't"
+
+	para "know each other's"
+	line "identity."
+
+	para "As a result, it"
+	line "may take time."
+
+	para "However, an ODD"
+	line "EGG is available"
+	cont "just for you."
+
+	para "It will be sent to"
+	line "you right away."
+
+	para "Please choose one"
+	line "of the rooms in"
+
+	para "the CENTER."
+	line "An ODD EGG will be"
+
+	para "sent from the"
+	line "chosen room."
 	done
 
 GoldenrodPokecomCenterPleaseWaitAMomentText: ; unreferenced
-	text "請稍候片刻。"
+	text "Please wait a"
+	line "moment."
 	done
 
 GoldenrodPokecomCenterHereIsYourOddEggText: ; unreferenced
-	text "久等了，我們已收到"
-	line "您的奇異蛋！"
-	para "請收下吧！"
-	para "請用愛心好好培育牠"
-	line "喔。"
+	text "Thank you for"
+	line "waiting."
+
+	para "We received your"
+	line "ODD EGG."
+
+	para "Here it is!"
+
+	para "Please raise it"
+	line "with loving care."
 	done
 
 GoldenrodPokecomCenterNoEggTicketServiceText: ; unreferenced
-	text "非常抱歉，蛋券兌換"
-	line "服務目前尚未開放。"
+	text "I'm awfully sorry."
+
+	para "The EGG TICKET"
+	line "exchange service"
+	cont "isn't running now."
 	done
 
 GoldenrodPokecomCenterNewsMachineText: ; unreferenced
-	text "這是一台寶可夢新聞"
-	line "機。"
+	text "It's a #MON"
+	line "NEWS MACHINE."
 	done
 
 GoldenrodPokecomCenterWhatToDoText: ; unreferenced
-	text "請問要做什麼？"
+	text "What would you"
+	line "like to do?"
 	done
 
 GoldenrodPokecomCenterNewsMachineExplanationText: ; unreferenced
-	text "寶可夢新聞是彙整自"
-	line "各位訓練家存檔的新"
-	cont "聞。"
-	para "讀取新聞時，您的存"
-	line "檔資料也可能會被傳"
-	cont "送出去。"
-	para "傳送的資料包含您的"
-	line "冒險紀錄與行動裝置"
-	cont "個人檔案，但不會傳"
-	cont "送電話號碼。"
-	para "新聞內容會依照您與"
-	line "其他訓練家傳送的資"
-	cont "料而變化，說不定您"
-	cont "也會登上新聞喔！"
+	text "#MON NEWS is"
+	line "news compiled from"
+
+	para "the SAVE files of"
+	line "#MON trainers."
+
+	para "When reading the"
+	line "NEWS, your SAVE"
+
+	para "file may be sent"
+	line "out."
+
+	para "The SAVE file data"
+	line "will contain your"
+
+	para "adventure log and"
+	line "mobile profile."
+
+	para "Your phone number"
+	line "will not be sent."
+
+	para "The contents of"
+	line "the NEWS will vary"
+
+	para "depending on the"
+	line "SAVE files sent by"
+
+	para "you and the other"
+	line "#MON trainers."
+
+	para "You might even be"
+	line "in the NEWS!"
 	done
 
 GoldenrodPokecomCenterWouldYouLikeTheNewsText: ; unreferenced
-	text "您想要讀取最新的新"
-	line "聞嗎？"
+	text "Would you like to"
+	line "get the NEWS?"
 	done
 
 GoldenrodPokecomCenterReadingTheLatestNewsText: ; unreferenced
-	text "正在讀取最新新聞……"
-	line "請稍候。"
+	text "Reading the latest"
+	line "NEWS… Please wait."
 	done
 
 GoldenrodPokecomCenterNoOldNewsText: ; unreferenced
-	text "沒有舊的新聞紀錄……"
+	text "There is no old"
+	line "NEWS…"
 	done
 
 GoldenrodPokecomCenterCorruptedNewsDataText: ; unreferenced
-	text "新聞資料已損毀，請"
-	line "重新下載新聞。"
+	text "The NEWS data is"
+	line "corrupted."
+
+	para "Please download"
+	line "the NEWS again."
 	done
 
 GoldenrodPokecomCenterMakingPreparationsText: ; unreferenced
-	text "目前正在準備中，請"
-	line "過一段時間再來。"
+	text "We're making"
+	line "preparations."
+
+	para "Please come back"
+	line "later."
 	done
 
 GoldenrodPokecomCenterSaveBeforeNewsMachineText: ; unreferenced
-	text "啟動新聞機前，會先"
-	line "記錄目前的冒險進度"
-	cont "。"
+	text "We will SAVE your"
+	line "progress before"
+
+	para "starting the NEWS"
+	line "MACHINE."
 	done
 
 GoldenrodPokecomCenterPerson1Text: ; unreferenced
-	text "哇，這間寶可夢中心"
-	line "好大啊！"
-	para "聽說是剛蓋好的，還"
-	line "裝了好多新機器呢。"
+	text "Whoa, this #MON"
+	line "CENTER is huge."
+
+	para "They just built"
+	line "this place. They"
+
+	para "installed lots of"
+	line "new machines too."
 	done
 
 GoldenrodPokecomCenterPerson2Text: ; unreferenced
-	text "我想到一個在交換處"
-	line "超好玩的點子！"
-	para "讓波波帶著郵件，然"
-	line "後放上去跟別人交換"
-	cont "！"
-	para "如果大家都這麼做，"
-	line "就能和各種人交換郵"
-	cont "件了！"
-	para "我稱之為「波波郵件」"
-	line "！"
-	para "要是流行起來，我就"
-	line "能交到好多新朋友了"
-	cont "！"
+	text "I thought up a fun"
+	line "new thing for the"
+	cont "TRADE CORNER!"
+
+	para "I make a PIDGEY"
+	line "hold MAIL, then"
+
+	para "put it up for"
+	line "trade for another"
+	cont "one!"
+
+	para "If everyone did"
+	line "that, MAIL could"
+
+	para "be traded with all"
+	line "sorts of people!"
+
+	para "I call it PIDGEY"
+	line "MAIL!"
+
+	para "If it becomes"
+	line "popular, I might"
+
+	para "make lots of new"
+	line "friends!"
 	done
 
 GoldenrodPokecomCenterPerson3Text: ; unreferenced
-	text "聽說在上面可以跟素"
-	line "昧平生的人交換寶可"
-	cont "夢。"
-	para "不過系統好像還在調"
-	line "整中。"
+	text "They said you can"
+	line "trade #MON with"
+
+	para "total strangers up"
+	line "here."
+
+	para "But they're still"
+	line "adjusting things."
 	done
 
 GoldenrodPokecomCenterPerson4Text: ; unreferenced
-	text "有個不認識的女生傳"
-	line "了一隻毽子草給我。"
-	cont "你也去交換想要的寶"
-	cont "可夢看看吧。"
+	text "Some girl I don't"
+	line "know sent me her"
+
+	para "HOPPIP."
+	line "You should trade"
+
+	para "for a #MON that"
+	line "you want."
 	done
 
 GoldenrodPokecomCenterPerson5Text: ; unreferenced
-	text "我收到了一隻母的毽"
-	line "子草，可是牠的名字"
-	cont "叫史丹利！"
-	para "那是我爸爸的名字耶"
-	line "！"
+	text "I received a"
+	line "female HOPPIP, but"
+	cont "its named STANLEY!"
+
+	para "That's my dad's"
+	line "name!"
 	done
 
 GoldenrodPokecomCenterPerson6Text: ; unreferenced
-	text "新聞機是什麼啊？"
-	para "它收到的新聞範圍比"
-	line "廣播還要廣嗎？"
+	text "What is the NEWS"
+	line "MACHINE?"
+
+	para "Does it get news"
+	line "from a wider area"
+	cont "than the radio?"
 	done
 
 GoldenrodPokecomCenterPerson7Text: ; unreferenced
-	text "通訊中心會用無線網"
-	line "路把所有寶可夢中心"
-	cont "連起來。"
-	para "也就是說，以後就能"
-	line "跟各式各樣的人連線"
-	cont "了呢。"
+	text "The #COM CENTER"
+	line "will link with all"
+
+	para "#MON CENTERS in"
+	line "a wireless net."
+
+	para "That must mean"
+	line "I'll be able to"
+
+	para "link with all"
+	line "sorts of people."
 	done
 
 GoldenrodPokecomCenterPerson8Text: ; unreferenced
-	text "這裡的機器還不能用"
-	line "。"
-	para "不過能比別人早一步"
-	line "來這麼時髦的地方也"
-	cont "不錯啦。"
+	text "The machines here"
+	line "can't be used yet."
+
+	para "Still, it's nice"
+	line "coming to a trendy"
+
+	para "place before other"
+	line "people."
 	done
 
 GoldenrodPokecomCenterPerson9Text: ; unreferenced
-	text "我朋友前陣子上了新"
-	line "聞呢！我嚇了好大一"
-	cont "跳！"
+	text "My friend was in"
+	line "the NEWS a while"
+
+	para "back. I was really"
+	line "surprised!"
 	done
 
 GoldenrodPokecomCenterPerson10Text: ; unreferenced
-	text "不看最新新聞的話，"
-	line "我就會覺得心裡毛毛"
-	cont "的！"
+	text "I get anxious if I"
+	line "don't check out"
+	cont "the latest NEWS!"
 	done
 
 GoldenrodPokecomCenterPerson11Text: ; unreferenced
-	text "要是我上了新聞變成"
-	line "名人，大家一定會超"
-	cont "崇拜我的。"
-	para "要怎樣才能上新聞呢"
-	line "？"
+	text "If I get in the"
+	line "NEWS and become"
+
+	para "famous, I bet I'll"
+	line "be adored."
+
+	para "I wonder how I"
+	line "could get in the"
+	cont "NEWS?"
 	done
 
 GoldenrodPokecenter1FGameboyKidText:
-	text "樓上的對戰競技場可"
-	line "以連線對戰。"
-	para "戰績會公布在牆上，"
-	line "所以我絕對不能輸。"
+	text "The COLOSSEUM"
+	line "upstairs is for"
+	cont "link battles."
+
+	para "Battle records are"
+	line "posted on the"
+
+	para "wall, so I can't"
+	line "afford to lose."
 	done
 
 GoldenrodPokecomCenterPerson12Text: ; unreferenced
-	text "我聽說滿金市的寶可"
-	line "夢中心裝了從沒見過"
-	cont "的新機器，才特地跑"
-	cont "來看看。"
-	para "不過看樣子還在準備"
-	line "中呢……"
+	text "I came over here"
+	line "when I got word"
+
+	para "that GOLDENROD's"
+	line "#MON CENTER has"
+
+	para "new machines that"
+	line "no one's ever seen"
+	cont "before."
+
+	para "But it looks like"
+	line "they're still busy"
+
+	para "with all their"
+	line "preparations…"
 	done
 
 GoldenrodPokecomCenterPerson13Text: ; unreferenced
-	text "光是看到這麼多新奇"
-	line "的東西，就覺得自己"
-	cont "都變年輕了！"
+	text "Just seeing all"
+	line "these new things"
+
+	para "here makes me feel"
+	line "younger!"
 	done
 
 GoldenrodPokecenter1FLassText:
-	text "等級高的寶可夢也不"
-	line "一定會贏喔。"
-	para "畢竟還是有屬性相剋"
-	line "的問題嘛。"
-	para "我覺得沒有任何一隻"
-	line "寶可夢是絕對無敵的"
-	cont "。"
+	text "A higher level"
+	line "#MON doesn't"
+	cont "always win."
+
+	para "After all, it may"
+	line "have a type dis-"
+	cont "advantage."
+
+	para "I don't think"
+	line "there is a single"
+
+	para "#MON that is"
+	line "the toughest."
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseAcceptGSBallText:
-	text "請問是<PLAYER>嗎？"
-	para "恭喜您！"
-	para "這是一份特別贈禮，"
-	line "專程為您寄來的GS球"
-	cont "！"
-	para "請收下吧！"
+	text "<PLAYER>, isn't it?"
+
+	para "Congratulations!"
+
+	para "As a special deal,"
+	line "a GS BALL has been"
+	cont "sent just for you!"
+
+	para "Please accept it!"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseDoComeAgainText:
-	text "歡迎您再次光臨！"
+	text "Please do come"
+	line "again!"
 	done
 
 GoldenrodPokecomCenterSignText: ; unreferenced
-	text "通訊中心 1樓導覽"
-	para "左側：櫃台管理處"
-	para "中央：交換處"
-	para "右側：寶可夢新聞"
+	text "#COM CENTER"
+	line "1F INFORMATION"
+
+	para "Left:"
+	line "ADMINISTRATION"
+
+	para "Center:"
+	line "TRADE CORNER"
+
+	para "Right:"
+	line "#MON NEWS"
 	done
 
 GoldenrodPokecomCenterNewsMachineNotYetText: ; unreferenced
-	text "是寶可夢新聞機！"
-	para "不過現在還沒開始運"
-	line "作……"
+	text "It's a #MON"
+	line "NEWS MACHINE!"
+
+	para "It's not in"
+	line "operation yet…"
 	done
 
 GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
-	text "哎呀，你的包包看起"
-	line "來好鼓喔！"
-	para "哦！你剛好有叫做伊"
-	line "布郵件的東西嗎？"
-	para "我女兒一直很想要一"
-	line "張，可以分我一張嗎"
-	cont "？"
+	text "Oh my, your pack"
+	line "looks so heavy!"
+
+	para "Oh! Do you happen"
+	line "to have something"
+	cont "named EON MAIL?"
+
+	para "My daughter is"
+	line "after one."
+
+	para "You can part with"
+	line "one, can't you?"
 	done
 
 GoldenrodPokecenter1FAskGiveAwayAnEonMailText:
-	text "要送出伊布郵件嗎？"
+	text "Give away an EON"
+	line "MAIL?"
 	done
 
 GoldenrodPokecenter1FPokefanFThisIsForYouText:
-	text "喔，真是太好了！謝"
-	line "謝你，小甜心！"
-	para "來，這是我給你的謝"
-	line "禮！"
+	text "Oh, that's great!"
+	line "Thank you, honey!"
+
+	para "Here, this is for"
+	line "you in return!"
 	done
 
 GoldenrodPokecenter1FPokefanFDaughterWillBeDelightedText:
-	text "我女兒一定會高興壞"
-	line "了！"
+	text "My daughter will"
+	line "be delighted!"
 	done
 
 GoldenrodPokecenter1FPokefanFTooBadText:
-	text "咦？你沒有嗎？真可"
-	line "惜。"
+	text "Oh? You don't have"
+	line "one? Too bad."
 	done
 
 GoldenrodPokecenter1FPokefanFAnotherTimeThenText:
-	text "喔……那下次有機會再"
-	line "說吧。"
+	text "Oh… Well, another"
+	line "time, then."
 	done
 
 GoldenrodPokecenter1FPlayerGaveAwayTheEonMailText:
-	text "<PLAYER>送出了伊布"
-	line "郵件。"
+	text "<PLAYER> gave away"
+	line "the EON MAIL."
 	done
 
 GoldenrodPokecenter1F_MapEvents:

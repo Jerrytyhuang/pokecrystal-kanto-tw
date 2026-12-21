@@ -157,211 +157,228 @@ FuchsiaGymG1GymGuideScript:
 
 
 TrainerFuchsiaGymG1BSeenText:
-	text "寶可夢的關鍵"
-	line "不是力量！"
-	para "是戰略！"
-	para "我讓你看看戰略"
-	line "怎麼打敗蠻力！"
+	text "Strength isn't the"
+	line "key for #MON!"
+	para "It's strategy!"
+	para "I'll show you how"
+	line "strategy can beat"
+	cont "brute strength!"
 	done
 
 TrainerFuchsiaGymG1BBeatenText:
-	text "什麼？"
-	line "太厲害了！"
+	text "What?"
+	line "Extraordinary!"
 	done
 
 TrainerFuchsiaGymG1BAfterText:
-	text "原來你是有勇"
-	line "又有謀啊？"
-	cont "好戰略！"
+	text "So, you mix brawn"
+	line "with brains? Good"
+	cont "strategy!"
 	done
 
 TrainerFuchsiaGymG1CSeenText:
-	text "我想成為忍者，"
-	line "所以加入了"
-	cont "這個道館！"
+	text "I wanted to become"
+	line "a ninja, so I"
+	cont "joined this GYM!"
 	done
 
 TrainerFuchsiaGymG1CBeatenText:
-	text "我完蛋"
-	line "了！"
+	text "I'm done"
+	line "for!"
 	done
 
 TrainerFuchsiaGymG1CAfterText:
-	text "我會繼續在"
-	line "阿桔師父門下"
-	cont "修行！"
+	text "I will keep on"
+	line "training under"
+	cont "KOGA, my ninja"
+	cont "master!"
 	done
 
 TrainerFuchsiaGymG1DSeenText:
-	text "看你能不能打敗"
-	line "我的特殊"
-	cont "技巧！"
+	text "Let's see you beat"
+	line "my special"
+	cont "techniques!"
 	done
 
 TrainerFuchsiaGymG1DBeatenText:
-	text "我被你"
-	line "騙了！"
+	text "You"
+	line "had me fooled!"
 	done
 
 TrainerFuchsiaGymG1DAfterText:
-	text "我喜歡毒和"
-	line "睡眠的招式，"
-	cont "戰鬥後還會"
-	cont "持續生效！"
+	text "I like poison and"
+	line "sleep techniques,"
+	cont "as they linger"
+	cont "after battle!"
 	done
 
 TrainerFuchsiaGymG1ESeenText:
-	text "站住！"
-	para "我們的隱形牆"
-	line "讓你很頭痛吧？"
+	text "Stop right there!"
+	para "Our invisible"
+	line "walls have you"
+	cont "frustrated?"
 	done
 
 TrainerFuchsiaGymG1EBeatenText:
-	text "哇！"
-	line "被他破解了！"
+	text "Whoa!"
+	line "He's got it!"
 	done
 
 TrainerFuchsiaGymG1EAfterText:
-	text "你真讓我佩服！"
-	line "給你個提示！"
-	para "仔細找找"
-	line "隱形牆的縫隙！"
+	text "You impressed me!"
+	line "Here's a hint!"
+	para "Look very closely"
+	line "for gaps in the"
+	cont "invisible walls!"
 	done
 
 TrainerFuchsiaGymG1FSeenText:
-	text "我也跟著阿桔"
-	line "師父學習"
-	cont "忍者之道！"
-	para "忍者自古以來"
-	line "就會驅使動物！"
+	text "I also study the"
+	line "way of the ninja"
+	cont "with master KOGA!"
+	para "Ninja have a long"
+	line "history of using"
+	cont "animals!"
 	done
 
 TrainerFuchsiaGymG1FBeatenText:
-	text "嗷嗚！"
+	text "Awoo!"
 	done
 
 TrainerFuchsiaGymG1FAfterText:
-	text "我還有很多"
-	line "要學的！"
+	text "I still have much"
+	line "to learn!"
 	done
 
 TrainerFuchsiaGymG1GSeenText:
-	text "阿桔師父出身"
-	line "忍者世家！"
-	para "你的祖先"
-	line "是什麼人？"
+	text "Master KOGA comes"
+	line "from a long line"
+	cont "of ninjas!"
+	para "What did you"
+	line "descend from?"
 	done
 
 TrainerFuchsiaGymG1GBeatenText:
-	text "我的球"
-	line "掉了！"
+	text "Dropped"
+	line "my balls!"
 	done
 
 TrainerFuchsiaGymG1GAfterText:
-	text "有光的地方，"
-	line "就有影子！"
-	para "光與影！"
-	line "你選哪一個？"
+	text "Where there is"
+	line "light, there is"
+	cont "shadow!"
+	para "Light and shadow!"
+	line "Which do you"
+	cont "choose?"
 	done
 
 FuchsiaGymG1KogaIntroText:
-	text "阿桔：哇哈哈哈！"
-	para "像你這樣的小鬼"
-	line "也敢來"
-	cont "挑戰我？"
-	para "很好，我就讓你"
-	line "見識忍者大師"
-	cont "真正的恐怖！"
-	para "你就好好體會"
-	line "毒與睡眠招式"
-	cont "帶來的絕望吧！"
+	text "KOGA: Fwahahaha!"
+	para "A mere child like"
+	line "you dares to"
+	cont "challenge me?"
+	para "Very well, I shall"
+	line "show you true"
+	cont "terror as a ninja"
+	cont "master!"
+	para "You shall feel the"
+	line "despair of poison"
+	cont "and sleep"
+	cont "techniques!"
 	done
 
 FuchsiaGymG1KogaWinText:
-	text "哼！"
-	line "你證明了"
-	cont "你的實力！"
-	para "拿去吧！"
-	line "這是粉紅徽章！"
+	text "Humph! You have"
+	line "proven your worth!"
+	para "Here! Take the"
+	line "SOULBADGE!"
 	prompt
 
 FuchsiaGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "粉紅徽章！"
+	text "<PLAYER> received"
+	line "the SOULBADGE!"
 	done
 
 FuchsiaGymG1BadgeInfoText:
-	text "有了粉紅徽章，"
-	line "你的寶可夢的"
-	cont "防禦力會提升！"
-	para "在戰鬥以外"
-	line "也能使用衝浪了！"
+	text "Now that you have"
+	line "the SOULBADGE, the"
+	cont "DEFENSE of your"
+	cont "#MON increases!"
+	para "It also lets you"
+	line "SURF outside of"
+	cont "battle!"
 	done
 
 FuchsiaGymG1TakeThisText:
-	text "啊！"
-	line "這個也拿去吧！"
+	text "Ah!"
+	line "Take this too!"
 	done
 
 FuchsiaGymG1TMExplanationText:
-	text "招式學習器06"
-	line "是劇毒！"
-	para "這是流傳了"
-	line "４００年以上的"
-	cont "秘傳招式！"
+	text "TM06 contains"
+	line "TOXIC!"
+	para "It is a secret"
+	line "technique over 400"
+	cont "years old!"
 	done
 
 FuchsiaGymG1NoRoomText:
-	text "孩子，"
-	line "先騰出空間"
-	cont "來放這個！"
+	text "Make space for"
+	line "this, child!"
 	done
 
 FuchsiaGymG1AfterText:
-	text "中了劇毒的"
-	line "寶可夢，隨著戰鬥"
-	cont "進行會越來越痛苦！"
-	para "一定能讓敵人"
-	line "聞風喪膽！"
+	text "When afflicted by"
+	line "TOXIC, #MON"
+	cont "suffer more and"
+	cont "more as battle"
+	cont "progresses!"
+	para "It will surely"
+	line "terrorize foes!"
 	done
 
 FuchsiaGymG1RematchAskText:
-	text "阿桔：哇哈哈！"
-	para "想再嘗嘗"
-	line "忍術的滋味嗎？"
+	text "KOGA: Fwahahaha!"
+	para "Want another taste"
+	line "of my ninja arts?"
 	done
 
 FuchsiaGymG1RematchAcceptText:
-	text "很好！"
-	line "放馬過來吧！"
+	text "Very well!"
+	line "Bring it on!"
 	done
 
 FuchsiaGymG1RematchWinText:
-	text "哼！"
-	line "你又變強了！"
+	text "Humph! You grew"
+	line "stronger again!"
 	prompt
 
 FuchsiaGymG1RematchAfterText:
-	text "有光的地方"
-	line "就有影子……"
-	cont "你果然是光啊。"
+	text "Where there is"
+	line "light, there is"
+	cont "shadow... You"
+	cont "truly are the"
+	cont "light."
 	done
 
 FuchsiaGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "淺紅道館到處都是"
-	line "隱形的牆壁！"
-	para "阿桔看起來很近，"
-	line "其實被擋住了！"
-	para "你得找出牆壁的"
-	line "縫隙才能到他"
-	cont "那裡！"
+	text "Yo! Champ in"
+	line "making!"
+	para "FUCHSIA GYM is"
+	line "riddled with"
+	cont "invisible walls!"
+	para "KOGA might appear"
+	line "close, but he's"
+	cont "blocked off!"
+	para "You have to find"
+	line "gaps in the walls"
+	cont "to reach him!"
 	done
 
 FuchsiaGymG1GuideWonText:
-	text "忍者到了現代"
-	line "還是這麼可怕，"
-	cont "真是驚人！"
+	text "It's amazing how"
+	line "ninja can terrify"
+	cont "even now!"
 	done
 FuchsiaGymGen1_MapEvents:
 	db 0, 0 ; filler

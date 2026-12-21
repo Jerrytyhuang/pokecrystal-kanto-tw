@@ -77,53 +77,55 @@ SSAnne2FG1WaiterScript:
 
 
 SSAnne2FG1WaiterScriptText:
-	text "這艘船是專為"
-	line "訓練家打造的豪華郵"
-	cont "輪！"
-	para "每到一個港口，"
-	line "我們都會邀請訓練家"
-	cont "來參加派對！"
+	text "This ship, she is"
+	line "a luxury liner"
+	cont "for trainers!"
+	para "At every port, we"
+	line "hold parties with"
+	cont "invited trainers!"
 	done
 
 SSAnne2FG1RivalText:
-	text "<RIVAL>：日安！"
-	line "<PLAYER>！"
-	para "真沒想到會在這裡"
-	line "遇到你！"
-	para "<PLAYER>，你真的"
-	line "有被邀請嗎？"
-	para "你的寶可夢圖鑑"
-	line "進展得怎麼樣？"
-	para "我已經抓到40種了！"
-	para "到處都有"
-	line "各種不同的寶可夢！"
-	para "去草叢裡"
-	line "多找找吧！"
+	text "<RIVAL>: Bonjour!"
+	line "<PLAYER>!"
+	para "Imagine seeing"
+	line "you here!"
+	para "<PLAYER>, were you"
+	line "really invited?"
+	para "So how's your"
+	line "#DEX coming?"
+	para "I already caught"
+	line "40 kinds, pal!"
+	para "Different kinds"
+	line "are everywhere!"
+	para "Crawl around in"
+	line "grassy areas!"
 	done
 
 SSAnne2FG1RivalWinText:
-	text "哼！"
-	para "至少你有在"
-	line "好好培育寶可夢嘛！"
+	text "Humph!"
+	para "At least you're"
+	line "raising your"
+	cont "#MON!"
 	prompt
 
 SSAnne2FG1RivalLossText:
-	text "<PLAYER>！你怎麼了"
-	line "，"
-	cont "暈船了嗎？"
-	para "給我振作一點啊！"
+	text "<PLAYER>! What are"
+	line "you, seasick?"
+	para "You should shape"
+	line "up, pal!"
 	prompt
 
 SSAnne2FG1RivalCutText:
-	text "<RIVAL>：我聽說船"
-	line "上"
-	cont "有位居合斬大師。"
-	para "結果他只是個"
-	line "暈船的老頭子！"
-	para "不過，居合斬本身"
-	line "真的很有用！"
-	para "你也去找他吧！"
-	line "再見啦！"
+	text "<RIVAL>: I heard"
+	line "there was a CUT"
+	cont "master on board."
+	para "But, he was just a"
+	line "seasick, old man!"
+	para "But, CUT itself is"
+	line "really useful!"
+	para "You should go see"
+	line "him! Smell ya!"
 	done
 SSAnne2FGen1_MapEvents:
 	db 0, 0 ; filler

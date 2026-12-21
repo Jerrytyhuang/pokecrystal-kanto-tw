@@ -54,143 +54,137 @@ TrainerRoute21G1I:
 	jumptextfaceplayer TrainerRoute21G1IAfterText
 
 TrainerRoute21G1ASeenText:
-	text "你想知道"
-	line "魚有沒有"
-	cont "上鉤嗎？"
+	text "You want to know"
+	line "if the fish are"
+	cont "biting?"
 	done
 
 TrainerRoute21G1ABeatenText:
-	text "可惡！"
+	text "Dang!"
 	done
 
 TrainerRoute21G1AAfterText:
-	text "我什麼好東西"
-	line "都釣不到！"
+	text "I can't catch"
+	line "anything good!"
 	done
 
 TrainerRoute21G1BSeenText:
-	text "我大豐收喔！"
-	line "要來比比看嗎？"
+	text "I got a big haul!"
+	line "Wanna go for it?"
 	done
 
 TrainerRoute21G1BBeatenText:
-	text "可惡的"
-	line "鯉魚王！"
+	text "Darn MAGIKARP!"
 	done
 
 TrainerRoute21G1BAfterText:
-	text "我好像只釣得到"
-	line "鯉魚王！"
+	text "I seem to only"
+	line "catch MAGIKARP!"
 	done
 
 TrainerRoute21G1CSeenText:
-	text "大海能洗滌"
-	line "我的身體"
-	cont "和心靈！"
+	text "The sea cleanses"
+	line "my body and soul!"
 	done
 
 TrainerRoute21G1CBeatenText:
-	text "哎呀！"
+	text "Ayah!"
 	done
 
 TrainerRoute21G1CAfterText:
-	text "我也喜歡"
-	line "山喔！"
+	text "I like the"
+	line "mountains too!"
 	done
 
 TrainerRoute21G1DSeenText:
-	text "我游泳"
-	line "有什麼不對？"
+	text "What's wrong with"
+	line "me swimming?"
 	done
 
 TrainerRoute21G1DBeatenText:
-	text "卑鄙"
-	line "的偷襲！"
+	text "Cheap shot!"
 	done
 
 TrainerRoute21G1DAfterText:
-	text "我看起來像什麼？"
-	line "鑲釘的游泳圈？"
-	cont "滾開啦！"
+	text "I look like what?"
+	line "A studded inner"
+	cont "tube? Get lost!"
 	done
 
 TrainerRoute21G1ESeenText:
-	text "我的寶可夢"
-	line "全都是在海上"
-	cont "抓到的！"
+	text "I caught all my"
+	line "#MON at sea!"
 	done
 
 TrainerRoute21G1EBeatenText:
-	text "潛水！！"
-	line "下去！！"
+	text "Diver!! Down!!"
 	done
 
 TrainerRoute21G1EAfterText:
-	text "你的寶可夢"
-	line "是在哪抓的？"
+	text "Where'd you catch"
+	line "your #MON?"
 	done
 
 TrainerRoute21G1FSeenText:
-	text "我現在正在"
-	line "參加鐵人三項！"
+	text "Right now, I'm in"
+	line "a triathlon meet!"
 	done
 
 TrainerRoute21G1FBeatenText:
-	text "呼……"
-	line "呼……呼……"
+	text "Pant..."
+	line "pant...pant..."
 	done
 
 TrainerRoute21G1FAfterText:
-	text "我累壞了！"
-	line "可是還剩"
-	cont "自行車和"
-	cont "馬拉松啊！"
+	text "I'm beat! But, I"
+	line "still have the"
+	cont "bike race and"
+	cont "marathon left!"
 	done
 
 TrainerRoute21G1GSeenText:
-	text "啊！感受"
-	line "陽光和海風吧！"
+	text "Ahh! Feel the sun"
+	line "and the wind!"
 	done
 
 TrainerRoute21G1GBeatenText:
-	text "哇！"
-	line "我輸了！"
+	text "Yow! I lost!"
 	done
 
 TrainerRoute21G1GAfterText:
-	text "我曬到"
-	line "快焦了！"
+	text "I'm sunburnt to a"
+	line "crisp!"
 	done
 
 TrainerRoute21G1HSeenText:
-	text "喂，別把魚"
-	line "嚇跑啦！"
+	text "Hey, don't scare"
+	line "away the fish!"
 	done
 
 TrainerRoute21G1HBeatenText:
-	text "抱歉！"
-	line "我不是故意的！"
+	text "Sorry! I didn't"
+	line "mean it!"
 	done
 
 TrainerRoute21G1HAfterText:
-	text "我只是氣自己"
-	line "什麼都"
-	cont "釣不到。"
+	text "I was just angry"
+	line "that I couldn't"
+	cont "catch anything."
 	done
 
 TrainerRoute21G1ISeenText:
-	text "陪我一下，"
-	line "等魚上鉤吧！"
+	text "Keep me company"
+	line "'til I get a hit!"
 	done
 
 TrainerRoute21G1IBeatenText:
-	text "這樣"
-	line "打發了點時間。"
+	text "That burned some"
+	line "time."
 	done
 
 TrainerRoute21G1IAfterText:
-	text "喔，等等！"
-	line "上鉤了！耶！"
+	text "Oh wait! I got a"
+	line "bite! Yeah!"
 	done
 Route21Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -41,32 +41,38 @@ ViridianPokecenter1FBugCatcherScript:
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
 ViridianPokecenter1FCooltrainerMText:
-	text "常磐市的道館館主"
-	line "到底跑到哪裡去了？"
+	text "Where in the world"
+	line "is VIRIDIAN's GYM"
 
-	para "我本來想挑戰他的。"
+	para "LEADER? I wanted"
+	line "to challenge him."
 	done
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
-	text "常磐道館裡沒有其他"
-	line "訓練家。"
+	text "There are no GYM"
+	line "TRAINERS at the"
+	cont "VIRIDIAN GYM."
 
-	para "館主說，他的方針"
-	line "是不帶手下，"
-	cont "獨自取勝。"
+	para "The LEADER claims"
+	line "his policy is to"
+
+	para "win without having"
+	line "any underlings."
 	done
 
 ViridianPokecenter1FCooltrainerFText:
-	text "聽說紅蓮鎮的道館"
-	line "已經沒了。"
+	text "I heard that the"
+	line "GYM in CINNABAR is"
+	cont "gone."
 
-	para "不知道館主夏伯"
-	line "後來怎麼了。"
+	para "I wonder what be-"
+	line "came of BLAINE,"
+	cont "the GYM LEADER."
 	done
 
 ViridianPokecenter1FBugCatcherText:
-	text "我的夢想是成為"
-	line "道館館主。"
+	text "My dream is to be-"
+	line "come a GYM LEADER."
 	done
 
 ViridianPokecenter1F_MapEvents:

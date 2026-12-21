@@ -111,124 +111,172 @@ VioletGymStatue:
 	jumpstd GymStatue2Script
 
 FalknerIntroText:
-	text "我是桔梗市寶可夢"
-	line "道館的館主阿速！"
-	para "有人說只要用電擊，"
-	line "就能折斷飛行系"
-	cont "寶可夢的翅膀……"
-	para "我絕不容許有人"
-	line "這樣侮辱鳥寶可夢！"
-	para "我就讓你見識"
-	line "威武的鳥寶可夢"
-	cont "真正的力量！"
+	text "I'm FALKNER, the"
+	line "VIOLET #MON GYM"
+	cont "leader!"
+
+	para "People say you can"
+	line "clip flying-type"
+
+	para "#MON's wings"
+	line "with a jolt of"
+	cont "electricity…"
+
+	para "I won't allow such"
+	line "insults to bird"
+	cont "#MON!"
+
+	para "I'll show you the"
+	line "real power of the"
+
+	para "magnificent bird"
+	line "#MON!"
 	done
 
 FalknerWinLossText:
-	text "……可惡！"
-	line "父親珍愛的"
-	cont "鳥寶可夢……"
-	para "好吧，"
-	line "收下這個。"
-	para "這是寶可夢聯盟"
-	line "正式認可的"
-	cont "疾風徽章。"
+	text "…Darn! My dad's"
+	line "cherished bird"
+	cont "#MON…"
+
+	para "All right."
+	line "Take this."
+
+	para "It's the official"
+	line "#MON LEAGUE"
+	cont "ZEPHYRBADGE."
 	done
 
 ReceivedZephyrBadgeText:
-	text "<PLAYER>得到了"
-	line "疾風徽章。"
+	text "<PLAYER> received"
+	line "ZEPHYRBADGE."
 	done
 
 FalknerZephyrBadgeText:
-	text "疾風徽章能提升"
-	line "寶可夢的攻擊力。"
-	para "還能讓寶可夢"
-	line "隨時使用閃光，"
-	cont "如果牠會的話。"
-	para "來，這個也"
-	line "收下吧。"
+	text "ZEPHYRBADGE"
+	line "raises the attack"
+	cont "power of #MON."
+
+	para "It also enables"
+	line "#MON to use"
+
+	para "FLASH, if they"
+	line "have it, anytime."
+
+	para "Here--take this"
+	line "too."
 	done
 
 FalknerTMMudSlapText:
-	text "使用招式學習器，"
-	line "寶可夢就能立刻"
-	cont "學會新招式。"
-	para "招式學習器只能"
-	line "用一次，"
-	cont "使用前要想清楚。"
-	para "招式學習器31"
-	line "是擲泥。"
-	para "它在造成傷害的"
-	line "同時，還能降低"
-	cont "對手的命中率。"
-	para "換句話說，"
-	line "它攻守兼備。"
+	text "By using a TM, a"
+	line "#MON will"
+
+	para "instantly learn a"
+	line "new move."
+
+	para "Think before you"
+	line "act--a TM can be"
+	cont "used only once."
+
+	para "TM31 contains"
+	line "MUD-SLAP."
+
+	para "It reduces the"
+	line "enemy's accuracy"
+
+	para "while it causes"
+	line "damage."
+
+	para "In other words, it"
+	line "is both defensive"
+	cont "and offensive."
 	done
 
 FalknerFightDoneText:
-	text "前方的城市和城鎮"
-	line "還有寶可夢道館。"
-	para "去那些道館"
-	line "試試你的實力吧。"
-	para "我也要更加努力"
-	line "修行，成為最強的"
-	cont "鳥使！"
+	text "There are #MON"
+	line "GYMS in cities and"
+	cont "towns ahead."
+
+	para "You should test"
+	line "your skills at"
+	cont "these GYMS."
+
+	para "I'm going to train"
+	line "harder to become"
+
+	para "the greatest bird"
+	line "master!"
 	done
 
 BirdKeeperRodSeenText:
-	text "關鍵是毅力！"
-	para "這裡的人日夜"
-	line "修行，為的是成為"
-	cont "鳥寶可夢高手。"
-	para "來吧！"
+	text "The keyword is"
+	line "guts!"
+
+	para "Those here are"
+	line "training night and"
+
+	para "day to become bird"
+	line "#MON masters."
+
+	para "Come on!"
 	done
 
 BirdKeeperRodBeatenText:
-	text "嘎啊啊！"
+	text "Gaaah!"
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "阿速的實力"
-	line "可是真的！"
-	para "別因為贏了我"
-	line "就得意忘形！"
+	text "FALKNER's skills"
+	line "are for real!"
+
+	para "Don't get cocky"
+	line "just because you"
+	cont "beat me!"
 	done
 
 BirdKeeperAbeSeenText:
-	text "讓我看看你"
-	line "夠不夠格"
-	cont "挑戰阿速！"
+	text "Let me see if you"
+	line "are good enough to"
+	cont "face FALKNER!"
 	done
 
 BirdKeeperAbeBeatenText:
-	text "怎麼可能！"
+	text "This can't be"
+	line "true!"
 	done
 
 BirdKeeperAbeAfterBattleText:
-	text "竟然輸給"
-	line "新手訓練家，"
-	cont "真是太丟臉了……"
+	text "This is pathetic,"
+	line "losing to some"
+	cont "rookie trainer…"
 	done
 
 VioletGymGuideText:
-	text "嘿！我不是訓練家，"
-	line "不過可以給你"
-	cont "一些建議！"
-	para "相信我！"
-	line "只要相信，冠軍"
-	cont "的夢想就會成真。"
-	para "你相信嗎？"
-	line "那就聽好了。"
-	para "草屬性怕"
-	line "飛行屬性。"
-	cont "要記住這一點喔。"
+	text "Hey! I'm no train-"
+	line "er but I can give"
+	cont "some advice!"
+
+	para "Believe me!"
+	line "If you believe, a"
+
+	para "championship dream"
+	line "can come true."
+
+	para "You believe?"
+	line "Then listen."
+
+	para "The grass-type is"
+	line "weak against the"
+
+	para "flying-type. Keep"
+	line "this in mind."
 	done
 
 VioletGymGuideWinText:
-	text "打得好！"
-	line "繼續保持，"
-	cont "你很快就會成為"
-	cont "冠軍的！"
+	text "Nice battle! Keep"
+	line "it up, and you'll"
+
+	para "be the CHAMP in no"
+	line "time at all!"
 	done
 
 VioletGym_MapEvents:

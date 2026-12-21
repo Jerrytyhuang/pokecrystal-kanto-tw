@@ -155,133 +155,175 @@ RadioTower3FPokemonMusicSign:
 	jumptext RadioTower3FPokemonMusicSignText
 
 RadioTower3FSuperNerdText:
-	text "我們錄下了所有已發"
-	line "現寶可夢的叫聲，大"
-	cont "概有200種左右吧。"
+	text "We have recordings"
+	line "of the cries of"
+
+	para "all #MON that"
+	line "have been found."
+
+	para "We must have about"
+	line "200 kinds."
 	done
 
 RadioTower3FGymGuideText_Rockets:
-	text "對訓練家來說，寶可"
-	line "夢是最心愛的夥伴。"
-	para "火箭隊竟然想控制寶"
-	line "可夢，真是太過分了"
-	cont "。"
+	text "To trainers, #-"
+	line "MON are their"
+	cont "beloved partners."
+
+	para "It's terrible how"
+	line "TEAM ROCKET is"
+
+	para "trying to control"
+	line "#MON."
 	done
 
 RadioTower3FGymGuideText:
-	text "我們24小時全年無休"
-	line "地播放精彩節目。"
-	para "我也要像這樣全天候"
-	line "努力！"
+	text "We run 24 hours a"
+	line "day to broadcast"
+
+	para "entertaining pro-"
+	line "grams."
+
+	para "I'll do my best to"
+	line "run around the"
+	cont "clock too!"
 	done
 
 RadioTower3FCooltrainerFPleaseSaveDirectorText:
-	text "火箭隊的老大把自己"
-	line "反鎖在裡面了。"
-	para "不過局長知道怎麼打"
-	line "開，他在5樓。"
-	para "拜託你去救救他！"
+	text "The TEAM ROCKET"
+	line "boss has locked"
+	cont "himself in."
+
+	para "But the DIRECTOR"
+	line "can open it."
+
+	para "He's up on the"
+	line "fifth floor."
+
+	para "Please save him!"
 	done
 
 RadioTower3FCooltrainerFIsDirectorSafeText:
-	text "局長他沒事吧？"
+	text "Is the DIRECTOR"
+	line "safe?"
 	done
 
 RadioTower3FCooltrainerFYoureMyHeroText:
-	text "謝謝你！你是我的英"
-	line "雄！"
-	para "這是我的一點謝意。"
+	text "Thank you!"
+	line "You're my hero!"
+
+	para "This is a token of"
+	line "my appreciation."
 	done
 
 RadioTower3FCooltrainerFItsSunnyDayText:
-	text "這是「大晴天」，能在"
-	line "一段時間內提升火屬"
-	cont "性招式的威力喔。"
+	text "It's SUNNY DAY."
+	line "It powers up fire-"
+	cont "type moves for a"
+	cont "while."
 	done
 
 RadioTower3FCooltrainerFYouWereMarvelousText:
-	text "你剛才真是太帥了！"
+	text "You were simply"
+	line "marvelous!"
 	done
 
 GruntM7SeenText:
-	text "我接到了嚴格的命令"
-	line "，要徹底擊潰任何敢"
-	cont "挑戰火箭隊的傢伙！"
+	text "I've been given"
+	line "strict orders."
+
+	para "I'm to crush any-"
+	line "one who challenges"
+	cont "TEAM ROCKET!"
 	done
 
 GruntM7BeatenText:
-	text "什麼？！"
+	text "What?!"
 	done
 
 GruntM7AfterBattleText:
-	text "我辜負了任務……會被"
-	line "扣薪水的啦……"
+	text "I failed in my"
+	line "duties…"
+
+	para "I'll be docked pay"
+	line "for this…"
 	done
 
 GruntM8SeenText:
-	text "指揮寶可夢去做壞事"
-	line "真是太爽了。"
+	text "It feels great"
+	line "ordering #MON"
+	cont "to commit crimes."
 	done
 
 GruntM8BeatenText:
-	text "開什麼玩笑！"
+	text "You're kidding!"
 	done
 
 GruntM8AfterBattleText:
-	text "輸掉的感覺真差！可"
-	line "惡！最討厭沒用的寶"
-	cont "可夢了！"
+	text "I feel lousy over"
+	line "losing!"
+
+	para "Darn it! I hate"
+	line "useless #MON!"
 	done
 
 GruntM9SeenText:
-	text "鐵門為什麼打開了？"
-	line "該不會是你幹的好事"
-	cont "吧？"
+	text "Why did the shut-"
+	line "ter open? Did you"
+
+	para "have something to"
+	line "do with this?"
 	done
 
 GruntM9BeatenText:
-	text "完了……"
+	text "I'm done for!"
 	done
 
 GruntM9AfterBattleText:
-	text "什麼？！你連地下通"
-	line "道裡的弟兄都打贏了"
-	cont "？怎麼可能？"
+	text "What?! You made it"
+	line "past our men in"
+	cont "the UNDERGROUND?"
+
+	para "How could you?"
 	done
 
 ScientistMarcSeenText:
-	text "一個不認識的小鬼在"
-	line "這裡晃什麼？你是誰"
-	cont "？"
+	text "An unknown child"
+	line "wandering here?"
+
+	para "Who are you?"
 	done
 
 ScientistMarcBeatenText:
-	text "嘖！小看你了！"
+	text "Tch! I took you"
+	line "too lightly!"
 	done
 
 ScientistMarcAfterBattleText:
-	text "噗哈哈……"
-	para "只要在這裡，我就能"
-	line "發射要多強有多強的"
-	cont "電波！"
+	text "Bwahahaha…"
+
+	para "I can transmit as"
+	line "strong a signal as"
+	cont "I need from here."
 	done
 
 RadioTower3FCardKeySlotText:
-	text "是鑰匙卡的插槽。"
+	text "It's the CARD KEY"
+	line "slot."
 	done
 
 InsertedTheCardKeyText:
-	text "<PLAYER>插入了鑰匙"
-	line "卡！"
+	text "<PLAYER> inserted"
+	line "the CARD KEY."
 	done
 
 RadioTower3FPersonnelSignText:
-	text "3樓 人事部"
+	text "3F PERSONNEL"
 	done
 
 RadioTower3FPokemonMusicSignText:
-	text "寶可夢音樂"
-	para "主持人 DJ阿Ben"
+	text "#MON MUSIC with"
+	line "Host DJ BEN"
 	done
 
 RadioTower3F_MapEvents:

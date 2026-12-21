@@ -74,111 +74,136 @@ PewterGymStatue:
 	jumpstd GymStatue2Script
 
 BrockIntroText:
-	text "小剛：喔，很少有"
-	line "從城都來的"
-	cont "挑戰者呢。"
+	text "BROCK: Wow, it's"
+	line "not often that we"
 
-	para "我是深灰道館館主"
-	line "小剛。"
+	para "get a challenger"
+	line "from JOHTO."
 
-	para "我是岩石屬性"
-	line "寶可夢的專家。"
+	para "I'm BROCK, the"
+	line "PEWTER GYM LEADER."
 
-	para "我的寶可夢防禦"
-	line "非常堅固，"
+	para "I'm an expert on"
+	line "rock-type #MON."
 
-	para "想對牠們造成傷害"
-	line "可沒那麼容易！"
+	para "My #MON are im-"
+	line "pervious to most"
 
-	para "放馬過來吧！"
+	para "physical attacks."
+	line "You'll have a hard"
+
+	para "time inflicting"
+	line "any damage."
+
+	para "Come on!"
 	done
 
 BrockWinLossText:
-	text "小剛：你的寶可夢"
-	line "竟然突破了我如"
-	cont "岩石般的防禦……"
+	text "BROCK: Your #-"
+	line "MON's powerful at-"
+	cont "tacks overcame my"
+	cont "rock-hard defense…"
 
-	para "你比我想像中"
-	line "還要強呢……"
+	para "You're stronger"
+	line "than I expected…"
 
-	para "來，收下這個"
-	line "徽章吧。"
+	para "Go ahead--take"
+	line "this BADGE."
 	done
 
 ReceivedBoulderBadgeText:
-	text "<PLAYER>獲得了"
-	line "灰色徽章！"
+	text "<PLAYER> received"
+	line "BOULDERBADGE."
 	done
 
 BrockBoulderBadgeText:
-	text "小剛：<PLAY_G>，"
-	line "謝謝你。"
+	text "BROCK: <PLAY_G>,"
+	line "thanks. I enjoyed"
 
-	para "雖然有點不甘心，"
-	line "但跟你對戰很開心。"
+	para "battling you, even"
+	line "though I am a bit"
+	cont "upset."
 
-	para "那個灰色徽章會讓"
-	line "你的寶可夢變得"
-	cont "更加強大喔。"
+	para "That BOULDERBADGE"
+	line "will make your"
+
+	para "#MON even more"
+	line "powerful."
 	done
 
 BrockFightDoneText:
-	text "小剛：世界真大，"
-	line "還有很多像你一樣"
-	cont "強大的訓練家呢。"
+	text "BROCK: The world"
+	line "is huge. There are"
 
-	para "你等著瞧吧！"
-	line "我也會變得"
-	cont "更加強大的！"
+	para "still many strong"
+	line "trainers like you."
+
+	para "Just wait and see."
+	line "I'm going to be-"
+	cont "come a lot strong-"
+	cont "er too."
 	done
 
 CamperJerrySeenText:
-	text "這個道館的訓練家"
-	line "都使用岩石屬性"
-	cont "寶可夢。"
+	text "The trainers of"
+	line "this GYM use rock-"
+	cont "type #MON."
 
-	para "岩石屬性的防禦"
-	line "非常高。"
+	para "The rock-type has"
+	line "high DEFENSE."
 
-	para "戰鬥可能會打得很"
-	line "持久，你準備好"
-	cont "了嗎？"
+	para "Battles could end"
+	line "up going a long"
+
+	para "time. Are you"
+	line "ready for this?"
 	done
 
 CamperJerryBeatenText:
-	text "我一定要贏下"
-	line "這些對戰……"
+	text "I have to win"
+	line "these battles…"
 	done
 
 CamperJerryAfterBattleText:
-	text "喂！城都來的"
-	line "訓練家！"
+	text "Hey, you! Trainer"
+	line "from JOHTO! BROCK"
 
-	para "小剛非常強喔。"
-	line "你要是不認真對待，"
-	cont "會被他好好教訓的！"
+	para "is tough. He'll"
+	line "punish you if you"
+
+	para "don't take him"
+	line "seriously."
 	done
 
 PewterGymGuideText:
-	text "呦！未來的冠軍！"
-	line "你的表現真棒！"
+	text "Yo! CHAMP in"
+	line "making! You're"
 
-	para "你正在挑戰關都的"
-	line "道館館主嗎？"
+	para "really rocking."
+	line "Are you battling"
 
-	para "他們跟城都的館主"
-	line "一樣，都很強大"
-	cont "又敬業喔。"
+	para "the GYM LEADERS of"
+	line "KANTO?"
+
+	para "They're strong and"
+	line "dedicated people,"
+
+	para "just like JOHTO's"
+	line "GYM LEADERS."
 	done
 
 PewterGymGuideWinText:
-	text "呦！未來的冠軍！"
-	line "這個道館完全"
-	cont "難不倒你呢。"
+	text "Yo! CHAMP in"
+	line "making! That GYM"
 
-	para "你掌控全場的樣子"
-	line "真是令人佩服，"
-	cont "我說真的！"
+	para "didn't give you"
+	line "much trouble."
+
+	para "The way you took"
+	line "charge was really"
+
+	para "inspiring. I mean"
+	line "that seriously."
 	done
 
 PewterGym_MapEvents:

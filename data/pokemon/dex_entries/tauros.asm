@@ -1,10 +1,10 @@
-	db "暴牛@" ; species name
-	dw 14, 884 ; height (dm), weight (hg)
+	db "WILD BULL@" ; species name
+	dw 407, 1950 ; height, weight
 
-	db   "這些性情暴躁的"
-	next "寶可夢會和自己"
-	next "牛群裡的同伴互相"
+	db   "These violent"
+	next "#MON fight"
+	next "with other mem-"
 
-	page "衝撞搏鬥，"
-	next "藉此向大家證明"
-	next "自己的實力與強大。@"
+	page "bers of their herd"
+	next "in order to prove"
+	next "their strength.@"

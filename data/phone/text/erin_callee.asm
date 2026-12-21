@@ -1,68 +1,68 @@
 ErinAnswerPhoneText:
-	text "喂，我是"
+	text "Yes, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，嗨，<PLAY_G>！"
-	line "早安！"
+	para "Oh. Hi, <PLAY_G>!"
+	line "Good morning!"
 	done
 
 ErinAnswerPhoneDayText:
-	text "喂，我是"
+	text "Yes, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，嗨，<PLAY_G>！"
-	line "呀呼！"
+	para "Oh, hi, <PLAY_G>!"
+	line "Yahoo!"
 	done
 
 ErinAnswerPhoneNiteText:
-	text "喂，我是"
+	text "Yes, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，嗨，<PLAY_G>！"
+	para "Oh, hi, <PLAY_G>!"
 	done
 
 ErinGreetText:
-	text "<PLAY_G>！"
+	text "<PLAY_G>!"
 
-	para "我是@"
+	para "It's @"
 	text_ram wStringBuffer3
-	text "！"
-	line "早安！"
+	text "!"
+	line "Good morning!"
 	done
 
 ErinGreetDayText:
-	text "<PLAY_G>！"
+	text "<PLAY_G>!"
 
-	para "我是@"
+	para "It's @"
 	text_ram wStringBuffer3
-	text "！"
-	line "有在努力嗎？"
+	text "!"
+	line "Working hard?"
 	done
 
 ErinGreetNiteText:
-	text "<PLAY_G>！"
+	text "<PLAY_G>!"
 
-	para "我是@"
+	para "It's @"
 	text_ram wStringBuffer3
-	text "！"
-	line "你還沒睡嗎？"
+	text "!"
+	line "Were you up?"
 	done
 
 ErinGenericText:
-	text "你有好好培育寶可"
-	line "夢嗎？"
+	text "Are you raising"
+	line "your #MON?"
 
-	para "嘿，@"
+	para "Hey, @"
 	text_ram wStringBuffer3
-	text "的"
+	text "'s"
 	line "@"
 	text_ram wStringBuffer4
-	text "狀態"
-	cont "超棒的喔！"
+	text " is"
+	cont "looking good!"
 	done

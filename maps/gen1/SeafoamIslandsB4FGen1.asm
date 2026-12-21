@@ -51,23 +51,23 @@ SeafoamB4FG1DangerSign:
 	jumptext SeafoamB4FG1DangerSignText
 
 SeafoamB4FG1StaticBoulderText:
-	text "巨石擋住了"
-	line "水流。"
+	text "A boulder blocks"
+	line "the current."
 	done
 
 SeafoamB4FG1ArticunoText:
-	text "嘎啊！"
+	text "Gyaoo!"
 	done
 
 SeafoamB4FG1BouldersSignText:
-	text "巨石也許能"
-	line "改變水流的"
-	cont "方向！"
+	text "Boulders might"
+	line "change the flow of"
+	cont "water!"
 	done
 
 SeafoamB4FG1DangerSignText:
-	text "危險"
-	line "水流湍急！"
+	text "DANGER"
+	line "Fast current!"
 	done
 SeafoamIslandsB4FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,420 +1,452 @@
 _OakText6::
-	text "那麼，你叫什麼"
-	line "名字呢？"
+	text "Now, what did you"
+	line "say your name was?"
 	prompt
 
 _OakText7::
-	text "<PLAYER>，"
-	line "準備好了嗎？"
+	text "<PLAYER>, are you"
+	line "ready?"
 
-	para "屬於你自己的"
-	line "寶可夢故事，"
-	para "現在就要開始了。"
+	para "Your very own"
+	line "#MON story is"
+	cont "about to unfold."
 
-	para "你會遇到開心的事，"
-	line "也會面對艱難的"
-	para "挑戰。"
+	para "You'll face fun"
+	line "times and tough"
+	cont "challenges."
 
-	para "充滿夢想和冒險的"
-	line "寶可夢世界，"
-	para "正等著你！"
+	para "A world of dreams"
+	line "and adventures"
 
-	para "出發吧！"
-	line "我們稍後見！"
+	para "with #MON"
+	line "awaits! Let's go!"
+
+	para "I'll be seeing you"
+	line "later!"
 	done
 
 _ClockTimeMayBeWrongText::
-	text "時鐘的時間可能有"
-	line "誤。"
+	text "The clock's time"
+	line "may be wrong."
 
-	para "請重新設定時間。"
+	para "Please reset the"
+	line "time."
 	prompt
 
 _ClockSetWithControlPadText::
-	text "請用方向鍵設定。"
+	text "Set with the"
+	line "Control Pad."
 
-	para "確定：Ａ鍵"
-	line "取消：Ｂ鍵"
+	para "Confirm: A Button"
+	line "Cancel:  B Button"
 	done
 
 _ClockIsThisOKText::
-	text "這樣可以嗎？"
+	text "Is this OK?"
 	done
 
 _ClockHasResetText::
-	text "時鐘已重新設定。"
+	text "The clock has been"
+	line "reset."
 	done
 
 _LinkTimeoutText::
-	text "已經過了太長時間"
-	line "，請再試一次。"
+	text "Too much time has"
+	line "elapsed. Please"
+	cont "try again."
 	prompt
 
 _LinkTradeCantBattleText::
-	text "交換這隻寶可夢的"
-	line "話，會變得無法"
-	cont "對戰喔。"
+	text "If you trade that"
+	line "#MON, you won't"
+	cont "be able to battle."
 	prompt
 
 _LinkAbnormalMonText::
-	text "朋友的@"
+	text "Your friend's"
+	line "@"
 	text_ram wStringBuffer1
-	text_start
-	line "似乎有異常！"
+	text " appears"
+	cont "to be abnormal!"
 	prompt
 
 _LinkAskTradeForText::
-	text "要用@"
+	text "Trade @"
 	text_ram wBufferTrademonNickname
 	text_start
-	line "交換@"
+	line "for @"
 	text_ram wStringBuffer1
-	text "嗎？"
+	text "?"
 	done
 
 _MobileBattleMustPickThreeMonText::
-	text "參加行動對戰時，"
-	line "必須選出三隻"
-	cont "寶可夢。"
+	text "To enter a mobile"
+	line "battle, you must"
 
-	para "這樣可以嗎？"
+	para "pick a team of"
+	line "three #MON."
+
+	para "Is that OK?"
 	done
 
 _MobileBattleMoreInfoText::
-	text "要聽取更多關於"
-	line "行動對戰的說明嗎"
-	cont "？"
+	text "Need more info on"
+	line "mobile battles?"
 	done
 
 _MobileBattleRulesText::
-	text "行動對戰需選出"
-	line "三隻寶可夢。"
+	text "For a mobile"
+	line "battle, choose"
+	cont "three #MON."
 
-	para "每位連線玩家每天"
-	line "最多可對戰十分鐘"
-	cont "。"
+	para "The maximum daily"
+	line "play time is ten"
 
-	para "若在時限內未能分"
-	line "出勝負，倒下較少"
-	cont "寶可夢的一方獲勝"
-	cont "。"
+	para "minutes for each"
+	line "linked player."
 
-	para "若平手，則損失"
-	line "HP較少的一方獲勝"
-	cont "。"
+	para "If a battle isn't"
+	line "finished within"
+
+	para "the time limit,"
+	line "the player with"
+
+	para "the fewest fainted"
+	line "#MON wins."
+
+	para "If tied, the team"
+	line "that lost the"
+
+	para "least amount of HP"
+	line "wins."
 	done
 
 _WouldYouLikeToMobileBattleText::
-	text "今天剩餘的對戰"
-	line "時間為@"
+	text "Today's remaining"
+	line "time is @"
 	text_decimal wStringBuffer2, 1, 2
-	text "分鐘。"
+	text " min."
 
-	para "要進行對戰嗎？"
+	para "Would you like to"
+	line "battle?"
 	done
 
 _WantAQuickMobileBattleText::
-	text "今天只剩下@"
+	text "There are only @"
 	text_decimal wStringBuffer2, 1, 2
-	text "分鐘"
-	line "了。"
+	text_start
+	line "min. left today."
 
-	para "要快速打一場嗎？"
+	para "Want a quick"
+	line "battle?"
 	done
 
 _WantToRushThroughAMobileBattleText::
-	text "今天只剩下1分鐘"
-	line "了！"
+	text "There is only"
+	line "1 min. left today!"
 
-	para "要趕快打一場嗎？"
+	para "Want to rush"
+	line "through a battle?"
 	done
 
 _PleaseTryAgainTomorrowText::
-	text "今天剩餘時間已"
-	line "不足1分鐘！"
+	text "There is less than"
+	line "1 min. left today!"
 
-	para "請明天再試。"
+	para "Please try again"
+	line "tomorrow."
 	done
 
 _TryAgainUsingSameSettingsText::
-	text "要以相同設定再試"
-	line "一次嗎？"
+	text "Try again using"
+	line "the same settings?"
 	done
 
 _MobileBattleLessThanOneMinuteLeftText::
-	text "今天剩餘時間已"
-	line "不足1分鐘！"
+	text "There is less than"
+	line "1 min. left today!"
 	done
 
 _MobileBattleNoTimeLeftForLinkingText::
-	text "今天已經沒有剩餘"
-	line "的連線時間了。"
+	text "No time left for"
+	line "linking today."
 	done
 
 _PickThreeMonForMobileBattleText::
-	text "請選出三隻要參加"
-	line "對戰的寶可夢。"
+	text "Pick three #MON"
+	line "for battle."
 	done
 
 _MobileBattleRemainingTimeText::
-	text "今天剩餘的對戰"
-	line "時間為@"
+	text "Today's remaining"
+	line "time is @"
 	text_decimal wStringBuffer2, 1, 2
-	text "分鐘。"
+	text " min."
 	done
 
 _WouldYouLikeToSaveTheGameText::
-	text "要紀錄進度嗎？"
+	text "Would you like to"
+	line "save the game?"
 	done
 
 _SavingDontTurnOffThePowerText::
-	text "紀錄中……"
-	line "請勿切斷電源。"
+	text "SAVING… DON'T TURN"
+	line "OFF THE POWER."
 	done
 
 _SavedTheGameText::
-	text "<PLAYER>紀錄了"
-	line "遊戲進度。"
+	text "<PLAYER> saved"
+	line "the game."
 	done
 
 _AlreadyASaveFileText::
-	text "已經有紀錄檔了。"
-	line "可以覆蓋嗎？"
+	text "There is already a"
+	line "save file. Is it"
+	cont "OK to overwrite?"
 	done
 
 _AnotherSaveFileText::
-	text "還有另一份紀錄檔。"
-	line "可以覆蓋嗎？"
+	text "There is another"
+	line "save file. Is it"
+	cont "OK to overwrite?"
 	done
 
 _SaveFileCorruptedText::
-	text "存檔已經損毀了！"
+	text "The save file is"
+	line "corrupted!"
 	prompt
 
 _ChangeBoxSaveText::
-	text "更換寶可夢箱子時"
-	line "會儲存資料，"
-	cont "可以嗎？"
+	text "When you change a"
+	line "#MON BOX, data"
+	cont "will be saved. OK?"
 	done
 
 _MoveMonWOMailSaveText::
-	text "每次移動寶可夢"
-	line "都會儲存資料，"
-	cont "可以嗎？"
+	text "Each time you move"
+	line "a #MON, data"
+	cont "will be saved. OK?"
 	done
 
 _WindowAreaExceededErrorText:: ; unreferenced
-	text "已超出視窗儲存"
-	line "區域上限。"
+	text "The window save"
+	line "area was exceeded."
 	done
 
 _WindowPoppingErrorText::
-	text "沒有可供彈出的"
-	line "視窗。"
+	text "No windows avail-"
+	line "able for popping."
 	done
 
 _CorruptedEventText:: ; unreferenced
-	text "事件資料毀損！"
+	text "Corrupted event!"
 	prompt
 
 _ObjectEventText::
-	text "物件事件"
+	text "Object event"
 	done
 
 _BGEventText::
-	text "背景事件"
+	text "BG event"
 	done
 
 _CoordinatesEventText::
-	text "座標事件"
+	text "Coordinates event"
 	done
 
 _ReceivedItemText::
-	text "<PLAYER>得到了"
+	text "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer4
-	text "。"
+	text "."
 	done
 
 _PutItemInPocketText::
-	text "<PLAYER>把@"
+	text "<PLAYER> put the"
+	line "@"
 	text_ram wStringBuffer1
-	text_start
-	line "放進了@"
+	text " in"
+	cont "the @"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 	prompt
 
 _PocketIsFullText::
-	text "@"
+	text "The @"
 	text_ram wStringBuffer3
 	text_start
-	line "已經滿了……"
+	line "is full…"
 	prompt
 
 _SeerSeeAllText::
-	text "我無所不見。"
-	line "我無所不知……"
+	text "I see all."
+	line "I know all…"
 
-	para "你的寶可夢的事，"
-	line "我當然也一清二楚"
-	cont "！"
+	para "Certainly, I know"
+	line "of your #MON!"
 	done
 
 _SeerCantTellAThingText::
-	text "什、什麼？我竟然"
-	line "一點也看不透！"
+	text "Whaaaat? I can't"
+	line "tell a thing!"
 
-	para "我怎麼會不知道"
-	line "這件事呢？"
+	para "How could I not"
+	line "know of this?"
 	done
 
 _SeerNameLocationText::
-	text "嗯……我看到你是在"
+	text "Hm… I see you met"
 	line "@"
-	text_ram wSeerCaughtLocation
-	text_start
-	cont "遇見@"
 	text_ram wSeerNickname
-	text "的！"
+	text " here:"
+	cont "@"
+	text_ram wSeerCaughtLocation
+	text "!"
 	prompt
 
 _SeerTimeLevelText::
-	text "當時的時間是"
+	text "The time was"
 	line "@"
 	text_ram wSeerTimeOfDay
-	text "！"
+	text "!"
 
-	para "牠當時的等級是"
-	line "@"
+	para "Its level was @"
 	text_ram wSeerCaughtLevelString
-	text "！"
+	text "!"
 
-	para "我是不是很神準啊"
-	line "？"
+	para "Am I good or what?"
 	prompt
 
 _SeerTradeText::
-	text "嗯……@"
+	text "Hm… @"
 	text_ram wSeerNickname
-	text "是"
-	line "從@"
+	text_start
+	line "came from @"
 	text_ram wSeerOT
-	text "那裡"
-	cont "交換來的吧？"
+	text_start
+	cont "in a trade?"
 
 	para "@"
-	text_ram wSeerOT
-	text "是在"
-	line "@"
 	text_ram wSeerCaughtLocation
 	text_start
-	cont "遇見@"
+	line "was where @"
+	text_ram wSeerOT
+	text_start
+	cont "met @"
 	text_ram wSeerNickname
-	text "的！"
+	text "!"
 	prompt
 
 _SeerNoLocationText::
-	text "什麼！？太驚人了"
-	line "！"
+	text "What!? Incredible!"
 
-	para "雖然不明白原因，"
-	line "但真是太神奇了！"
-	cont "你很特別呢。"
+	para "I don't understand"
+	line "how, but it is"
 
-	para "我看不出你在哪裡"
-	line "遇見牠的，但當時"
-	cont "牠是等級@"
+	para "incredible!"
+	line "You are special."
+
+	para "I can't tell where"
+	line "you met it, but it"
+	cont "was at level @"
 	text_ram wSeerCaughtLevelString
-	text "。"
+	text "."
 
-	para "我是不是很神準啊"
-	line "？"
+	para "Am I good or what?"
 	prompt
 
 _SeerEggText::
-	text "喂！"
+	text "Hey!"
 
-	para "這是一顆蛋啊！"
+	para "That's an EGG!"
 
-	para "還不能算是你們"
-	line "已經相遇了呢……"
+	para "You can't say that"
+	line "you've met it yet…"
 	done
 
 _SeerDoNothingText::
-	text "呼呼呼！我早算出"
-	line "你什麼都不會做！"
+	text "Fufufu! I saw that"
+	line "you'd do nothing!"
 	done
 
 _SeerMoreCareText::
-	text "順帶一提……"
+	text "Incidentally…"
 
-	para "多用點心照顧你的"
-	line "寶可夢會比較好喔"
-	cont "。"
+	para "It would be wise"
+	line "to raise your"
+
+	para "#MON with a"
+	line "little more care."
 	done
 
 _SeerMoreConfidentText::
-	text "順帶一提……"
+	text "Incidentally…"
 
-	para "牠似乎稍微成長了"
-	line "一些呢。"
+	para "It seems to have"
+	line "grown a little."
 
 	para "@"
 	text_ram wSeerNickname
-	text "看起來"
-	line "變得更有自信了。"
+	text " seems"
+	line "to be becoming"
+	cont "more confident."
 	done
 
 _SeerMuchStrengthText::
-	text "順帶一提……"
+	text "Incidentally…"
 
 	para "@"
 	text_ram wSeerNickname
-	text "成長了"
-	line "，變得強壯許多呢"
-	cont "。"
+	text " has"
+	line "grown. It's gained"
+	cont "much strength."
 	done
 
 _SeerMightyText::
-	text "順帶一提……"
+	text "Incidentally…"
 
-	para "牠確實變得相當"
-	line "強大了呢！"
+	para "It certainly has"
+	line "grown mighty!"
 
-	para "這隻@"
+	para "This @"
 	text_ram wSeerNickname
 	text_start
-	line "肯定經歷了無數場"
-	cont "寶可夢對戰。"
+	line "must have come"
 
-	para "牠看起來充滿了"
-	line "自信呢。"
+	para "through numerous"
+	line "#MON battles."
+
+	para "It looks brimming"
+	line "with confidence."
 	done
 
 _SeerImpressedText::
-	text "順帶一提……"
+	text "Incidentally…"
 
-	para "你的用心真令人"
-	line "佩服。"
+	para "I'm impressed by"
+	line "your dedication."
 
-	para "我已經好久沒見過"
-	line "像這隻@"
+	para "It's been a long"
+	line "time since I've"
+
+	para "seen a #MON as"
+	line "mighty as this"
+	cont "@"
+	text_ram wSeerNickname
+	text "."
+
+	para "I'm sure that"
+	line "seeing @"
 	text_ram wSeerNickname
 	text_start
-	cont "這麼強的寶可夢了"
-	cont "。"
 
-	para "相信無論誰看到"
-	line "@"
-	text_ram wSeerNickname
-	text "對戰，"
-	cont "都會熱血沸騰的。"
+	para "in battle would"
+	line "excite anyone."
 	done
 
 _CongratulationsYourPokemonText::
-	text "恭喜！你的"
-	line "@"
+	text "Congratulations!"
+	line "Your @"
 	text_ram wStringBuffer2
 	text_end
 
@@ -422,405 +454,437 @@ _CongratulationsYourPokemonText::
 
 _EvolvedIntoText::
 	text_start
-	para "進化成了"
+
+	para "evolved into"
 	line "@"
 	text_ram wStringBuffer1
-	text "！"
+	text "!"
 	done
 
 _StoppedEvolvingText::
-	text "咦？@"
+	text "Huh? @"
 	text_ram wStringBuffer2
 	text_start
-	line "停止進化了！"
+	line "stopped evolving!"
 	prompt
 
 _EvolvingText::
-	text "什麼？@"
+	text "What? @"
 	text_ram wStringBuffer2
 	text_start
-	line "要進化了！"
+	line "is evolving!"
 	done
 
 _MartHowManyText::
-	text "要買幾個？"
+	text "How many?"
 	done
 
 _MartFinalPriceText::
 	text_decimal wItemQuantityChange, 1, 2
-	text "個@"
+	text " @"
 	text_ram wStringBuffer2
-	text_start
-	line "一共@"
+	text "(S)"
+	line "will be ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "元。"
+	text "."
 	done
 
 _HerbShopLadyIntroText::
-	text "你好啊，孩子。"
+	text "Hello, dear."
 
-	para "我賣的是便宜的"
-	line "漢方藥。"
+	para "I sell inexpensive"
+	line "herbal medicine."
 
-	para "效果不錯，"
-	line "就是有點苦。"
+	para "They're good, but"
+	line "a trifle bitter."
 
-	para "你的寶可夢"
-	line "可能不喜歡喔。"
+	para "Your #MON may"
+	line "not like them."
 
-	para "呵呵呵呵……"
+	para "Hehehehe…"
 	done
 
 _HerbalLadyHowManyText::
-	text "要買幾個？"
+	text "How many?"
 	done
 
 _HerbalLadyFinalPriceText::
 	text_decimal wItemQuantityChange, 1, 2
-	text "個@"
+	text " @"
 	text_ram wStringBuffer2
-	text_start
-	line "一共@"
+	text "(S)"
+	line "will be ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "元。"
+	text "."
 	done
 
 _HerbalLadyThanksText::
-	text "謝謝你，孩子。"
-	line "呵呵呵呵……"
+	text "Thank you, dear."
+	line "Hehehehe…"
 	done
 
 _HerbalLadyPackFullText::
-	text "哎呀？你的背包"
-	line "滿了呢，孩子。"
+	text "Oh? Your PACK is"
+	line "full, dear."
 	done
 
 _HerbalLadyNoMoneyText::
-	text "呵呵呵……你的"
-	line "錢不夠喔。"
+	text "Hehehe… You don't"
+	line "have the money."
 	done
 
 _HerbalLadyComeAgainText::
-	text "歡迎再來，孩子。"
-	line "呵呵呵呵……"
+	text "Come again, dear."
+	line "Hehehehe…"
 	done
 
 _BargainShopIntroText::
-	text "嘿！要不要看看"
-	line "特價商品？"
+	text "Hiya! Care to see"
+	line "some bargains?"
 
-	para "我賣的是別處"
-	line "買不到的稀有道具，"
+	para "I sell rare items"
+	line "that nobody else"
 
-	para "不過每種道具"
-	line "只有一個喔。"
+	para "carries--but only"
+	line "one of each item."
 	done
 
 _BargainShopFinalPriceText::
 	text_ram wStringBuffer2
-	text_start
-	line "要@"
+	text " costs"
+	line "¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "元。要買嗎？"
+	text ". Want it?"
 	done
 
 _BargainShopThanksText::
-	text "謝啦。"
+	text "Thanks."
 	done
 
 _BargainShopPackFullText::
-	text "糟糕，你的背包"
-	line "已經塞滿了。"
+	text "Uh-oh, your PACK"
+	line "is chock-full."
 	done
 
 _BargainShopSoldOutText::
-	text "那個你已經買過了，"
-	line "我已經賣完囉。"
+	text "You bought that"
+	line "already. I'm all"
+	cont "sold out of it."
 	done
 
 _BargainShopNoFundsText::
-	text "糟糕，你的錢"
-	line "不夠喔。"
+	text "Uh-oh, you're"
+	line "short on funds."
 	done
 
 _BargainShopComeAgainText::
-	text "下次再來"
-	line "逛逛吧。"
+	text "Come by again"
+	line "sometime."
 	done
 
 _PharmacyIntroText::
-	text "怎麼了？需要"
-	line "藥品嗎？"
+	text "What's up? Need"
+	line "some medicine?"
 	done
 
 _PharmacyHowManyText::
-	text "要買幾個？"
+	text "How many?"
 	done
 
 _PharmacyFinalPriceText::
 	text_decimal wItemQuantityChange, 1, 2
-	text "個@"
+	text " @"
 	text_ram wStringBuffer2
-	text_start
-	line "一共@"
+	text "(S)"
+	line "will cost ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "元。"
+	text "."
 	done
 
 _PharmacyThanksText::
-	text "多謝惠顧！"
+	text "Thanks much!"
 	done
 
 _PharmacyPackFullText::
-	text "你已經沒有"
-	line "多餘的空間了。"
+	text "You don't have any"
+	line "more space."
 	done
 
 _PharmacyNoMoneyText::
-	text "咦？這點錢"
-	line "不夠喔。"
+	text "Huh? That's not"
+	line "enough money."
 	done
 
 _PharmacyComeAgainText::
-	text "好吧，"
-	line "回頭見。"
+	text "All right."
+	line "See you around."
 	done
 
 _NothingToSellText::
-	text "你沒有可以"
-	line "賣的東西。"
+	text "You don't have"
+	line "anything to sell."
 	prompt
 
 _MartSellHowManyText::
-	text "要賣幾個？"
+	text "How many?"
 	done
 
 _MartSellPriceText::
-	text "我可以付你"
-	line "@"
+	text "I can pay you"
+	line "¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "元。"
+	text "."
 
-	para "這樣可以嗎？"
+	para "Is that OK?"
 	done
 
 _MartWelcomeText::
-	text "歡迎光臨！有什麼"
-	line "需要的嗎？"
+	text "Welcome! How may I"
+	line "help you?"
 	done
 
 _MartThanksText::
-	text "給你。"
-	line "謝謝惠顧！"
+	text "Here you are."
+	line "Thank you!"
 	done
 
 _MartNoMoneyText::
-	text "你的錢"
-	line "不夠喔。"
+	text "You don't have"
+	line "enough money."
 	done
 
 _MartPackFullText::
-	text "你不能再帶"
-	line "更多道具了。"
+	text "You can't carry"
+	line "any more items."
 	done
 
 _MartCantBuyText::
-	text "抱歉，我不收"
-	line "這個東西。"
+	text "Sorry, I can't buy"
+	line "that from you."
 	prompt
 
 _MartComeAgainText::
-	text "歡迎再來！"
+	text "Please come again!"
 	done
 
 _MartAskMoreText::
-	text "還有什麼"
-	line "需要幫忙的嗎？"
+	text "Can I do anything"
+	line "else for you?"
 	done
 
 _MartBoughtText::
-	text_ram wStringBuffer2
-	text_start
-	line "換得@"
+	text "Got ¥@"
 	text_decimal hMoneyTemp, 3, 6
-	text "元。"
+	text " for"
+	line "@"
+	text_ram wStringBuffer2
+	text "(S)."
 	done
 
 _SlotsBetHowManyCoinsText::
-	text "要下注幾枚代幣？"
+	text "Bet how many"
+	line "coins?"
 	done
 
 _SlotsStartText::
-	text "開始！"
+	text "Start!"
 	done
 
 _SlotsNotEnoughCoinsText::
-	text "代幣不夠。"
+	text "Not enough"
+	line "coins."
 	prompt
 
 _SlotsRanOutOfCoinsText::
-	text "可惡……代幣用光了"
-	line "……"
+	text "Darn… Ran out of"
+	line "coins…"
 	done
 
 _SlotsPlayAgainText::
-	text "要再玩一次嗎？"
+	text "Play again?"
 	done
 
 _SlotsLinedUpText::
-	text "連線了！"
-	line "贏得@"
+	text "lined up!"
+	line "Won @"
 	text_ram wStringBuffer2
-	text "枚代幣！"
+	text " coins!"
 	done
 
 _SlotsDarnText::
-	text "可惡！"
+	text "Darn!"
 	done
 
 _MobileStadiumEntryText::
-	text "這裡可讀取N64"
-	line "寶可夢競技場金銀"
-	cont "的行動競技場資料"
-	cont "。"
+	text "Data for use in"
+	line "the MOBILE STADIUM"
 
-	para "要讀取資料嗎？"
+	para "of the N64 #MON"
+	line "STADIUM 2 can be"
+	cont "read here."
+
+	para "Read the data?"
 	done
 
 _MobileStadiumSuccessText::
-	text "資料傳輸完成。"
+	text "Data transfer is"
+	line "complete."
 
-	para "祝您在N64寶可夢"
-	line "競技場金銀中盡情"
-	cont "享受行動競技場的"
-	cont "對戰。"
+	para "We hope you enjoy"
+	line "MOBILE STADIUM"
+
+	para "battles in the N64"
+	line "#MON STADIUM 2."
 
 	para ""
 	done
 
 _MainMenuTimeUnknownText::
-	text "時鐘時間不明"
+	text "Clock time unknown"
 	done
 
 _DeleteSavedLoginPasswordText::
-	text "要刪除已儲存的"
-	line "登入密碼嗎？"
+	text "Delete the saved"
+	line "LOG-IN PASSWORD?"
 	done
 
 _DeletedTheLoginPasswordText::
-	text "已刪除登入密碼。"
+	text "Deleted the LOG-IN"
+	line "PASSWORD."
 	done
 
 _MobilePickThreeMonForBattleText::
-	text "請選出三隻要參加"
-	line "對戰的寶可夢。"
+	text "Pick three #MON"
+	line "for battle."
 	prompt
 
 _MobileUseTheseThreeMonText::
 	text_ram wMobileParticipant1Nickname
-	text "、"
+	text ","
 	line "@"
 	text_ram wMobileParticipant2Nickname
-	text "和"
+	text " and"
 	cont "@"
 	text_ram wMobileParticipant3Nickname
-	text "。"
+	text "."
 
-	para "要派這三隻出場嗎"
-	line "？"
+	para "Use these three?"
 	done
 
 _MobileOnlyThreeMonMayEnterText::
-	text "只能派三隻寶可夢"
-	line "出場。"
+	text "Only three #MON"
+	line "may enter."
 	prompt
 
 _MobileCardFolderIntro1Text::
-	text "卡片夾可收納自己"
-	line "和朋友的卡片。"
+	text "The CARD FOLDER"
+	line "stores your and"
 
-	para "卡片上記錄了姓名"
-	line "、電話號碼與個人"
-	cont "資料等資訊。"
+	para "your friends'"
+	line "CARDS."
+
+	para "A CARD contains"
+	line "information like"
+
+	para "the person's name,"
+	line "phone number and"
+	cont "profile."
 
 	para ""
 	done
 
 _MobileCardFolderIntro2Text::
-	text "這是您的卡片。"
+	text "This is your CARD."
 
-	para "輸入電話號碼後，"
-	line "就能與朋友交換"
-	cont "卡片。"
+	para "Once you've"
+	line "entered your phone"
+
+	para "number, you can"
+	line "trade CARDS with"
+	cont "your friends."
 
 	para ""
 	done
 
 _MobileCardFolderIntro3Text::
-	text "擁有朋友的卡片後"
-	line "，便能在寶可夢"
-	cont "中心二樓用手機"
-	cont "撥打電話給對方。"
+	text "If you have your"
+	line "friend's CARD, you"
+
+	para "can use it to make"
+	line "a call from a"
+
+	para "mobile phone on"
+	line "the 2nd floor of a"
+	cont "#MON CENTER."
 
 	para ""
 	done
 
 _MobileCardFolderIntro4Text::
-	text "為了妥善保管您"
-	line "收集的卡片，必須"
-	cont "為卡片夾設定密碼"
-	cont "。"
+	text "To safely store"
+	line "your collection of"
+
+	para "CARDS, you must"
+	line "set a PASSCODE for"
+	cont "your CARD FOLDER."
 
 	para ""
 	done
 
 _MobileCardFolderAskDeleteText::
-	text "若刪除卡片夾，"
-	line "裡面的所有卡片與"
-	cont "密碼也都會一併"
-	cont "刪除。"
+	text "If the CARD FOLDER"
+	line "is deleted, all"
 
-	para "請注意，卡片夾"
-	line "一旦刪除便無法"
-	cont "復原。"
+	para "its CARDS and the"
+	line "PASSCODE will also"
+	cont "be deleted."
 
-	para "要刪除卡片夾嗎？"
+	para "Beware--a deleted"
+	line "CARD FOLDER can't"
+	cont "be restored."
+
+	para "Want to delete"
+	line "your CARD FOLDER?"
 	done
 
 _MobileCardFolderDeleteAreYouSureText::
-	text "您確定要刪除嗎？"
+	text "Are you sure you"
+	line "want to delete it?"
 	done
 
 _MobileCardFolderDeletedText::
-	text "已刪除卡片夾。"
+	text "The CARD FOLDER"
+	line "has been deleted."
 
 	para ""
 	done
 
 _MobileCardFolderAskOpenOldText::
-	text "發現先前冒險留下"
-	line "的舊卡片夾。"
+	text "There is an older"
+	line "CARD FOLDER from a"
+	cont "previous journey."
 
-	para "要開啟它嗎？"
+	para "Do you want to"
+	line "open it?"
 	done
 
 _MobileCardFolderAskDeleteOldText::
-	text "要刪除舊的卡片夾"
-	line "嗎？"
+	text "Delete the old"
+	line "CARD FOLDER?"
 	done
 
 _MobileCardFolderFinishRegisteringCardsText::
-	text "要結束卡片登錄嗎"
-	line "？"
+	text "Finish registering"
+	line "CARDS?"
 	done
 
 _PhoneWrongNumberText::
-	text "咦？抱歉，"
-	line "打錯了！"
+	text "Huh? Sorry, wrong"
+	line "number!"
 	done
 
 _PhoneClickText::
-	text "喀嚓！"
+	text "Click!"
 	done
 
 _PhoneEllipseText::
@@ -828,17 +892,17 @@ _PhoneEllipseText::
 	done
 
 _PhoneOutOfAreaText::
-	text "您撥的號碼"
-	line "不在服務區內。"
+	text "That number is out"
+	line "of the area."
 	done
 
 _PhoneJustTalkToThemText::
-	text "直接去跟"
-	line "那個人說話吧！"
+	text "Just go talk to"
+	line "that person!"
 	done
 
 _PhoneThankYouText::
-	text "謝謝！"
+	text "Thank you!"
 	done
 
 _SpaceSpaceColonText:: ; unreferenced
@@ -846,133 +910,143 @@ _SpaceSpaceColonText:: ; unreferenced
 	done
 
 _PasswordAskResetText::
-	text "密碼正確。請選擇"
-	line "「繼續遊戲」以"
-	cont "重設設定。"
+	text "Password OK."
+	line "Select CONTINUE &"
+	cont "reset settings."
 	prompt
 
 _PasswordWrongText::
-	text "密碼錯誤！"
+	text "Wrong password!"
 	prompt
 
 _PasswordAskResetClockText::
-	text "要重設時鐘嗎？"
+	text "Reset the clock?"
 	done
 
 _PasswordAskEnterText::
-	text "請輸入密碼。"
+	text "Please enter the"
+	line "password."
 	done
 
 _ClearAllSaveDataText::
-	text "要清除所有紀錄"
-	line "資料嗎？"
+	text "Clear all save"
+	line "data?"
 	done
 
 _LearnedMoveText::
 	text_ram wMonOrItemNameBuffer
-	text "學會了"
+	text " learned"
 	line "@"
 	text_ram wStringBuffer2
-	text "！@"
+	text "!@"
 	sound_dex_fanfare_50_79
 	text_promptbutton
 	text_end
 
+	text_end ; unreferenced
+
 _MoveAskForgetText::
-	text "要忘記"
-	next "哪個招式？"
+	text "Which move should"
+	next "be forgotten?"
 	done
 
 _StopLearningMoveText::
-	text "要放棄學習"
+	text "Stop learning"
 	line "@"
 	text_ram wStringBuffer2
-	text "嗎？"
+	text "?"
 	done
 
 _DidNotLearnMoveText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "沒有學會"
+	line "did not learn"
 	cont "@"
 	text_ram wStringBuffer2
-	text "。"
+	text "."
 	prompt
 
 _AskForgetMoveText::
 	text_ram wMonOrItemNameBuffer
-	text_start
-	line "想要學習"
+	text " is"
+	line "trying to learn"
 	cont "@"
 	text_ram wStringBuffer2
-	text "。"
-	para "但是@"
+	text "."
+
+	para "But @"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "最多只能記住"
-	cont "４個招式。"
-	para "要忘記舊招式來"
-	line "學習@"
+	line "can't learn more"
+	cont "than four moves."
+
+	para "Delete an older"
+	line "move to make room"
+	cont "for @"
 	text_ram wStringBuffer2
-	text "嗎？"
+	text "?"
 	done
 
 Text_MoveForgetCount::
-	text "１、２……@"
+	text "1, 2 and…@"
 	text_pause
 	text_end
 
 	text_end ; unreferenced
 
 _MoveForgotText::
-	text "噗！@"
+	text " Poof!@"
 	text_pause
 	text_start
+
 	para "@"
 	text_ram wMonOrItemNameBuffer
-	text "忘記了"
+	text " forgot"
 	line "@"
 	text_ram wStringBuffer1
-	text "。"
-	para "然後……"
+	text "."
+
+	para "And…"
 	prompt
 
 _MoveCantForgetHMText::
-	text "秘傳招式現在"
-	line "不能忘記。"
+	text "HM moves can't be"
+	line "forgotten now."
 	prompt
 
 _CardFlipPlayWithThreeCoinsText::
-	text "要花3枚代幣玩"
-	line "一局嗎？"
+	text "Play with three"
+	line "coins?"
 	done
 
 _CardFlipNotEnoughCoinsText::
-	text "代幣不夠……"
+	text "Not enough coins…"
 	prompt
 
 _CardFlipChooseACardText::
-	text "請選擇一張牌。"
+	text "Choose a card."
 	done
 
 _CardFlipPlaceYourBetText::
-	text "請下注。"
+	text "Place your bet."
 	done
 
 _CardFlipPlayAgainText::
-	text "要再玩一次嗎？"
+	text "Want to play"
+	line "again?"
 	done
 
 _CardFlipShuffledText::
-	text "已經重新洗牌了。"
+	text "The cards have"
+	line "been shuffled."
 	prompt
 
 _CardFlipYeahText::
-	text "太棒了！"
+	text "Yeah!"
 	done
 
 _CardFlipDarnText::
-	text "可惡……"
+	text "Darn…"
 	done
 
 _GearTodayText::
@@ -986,162 +1060,168 @@ _GearEllipseText::
 	done
 
 _GearOutOfServiceText::
-	text "你在服務區外。"
+	text "You're out of the"
+	line "service area."
 	prompt
 
 _PokegearAskWhoCallText::
-	text "你要打電話"
-	line "給誰？"
+	text "Whom do you want"
+	line "to call?"
 	done
 
 _PokegearPressButtonText::
-	text "按任意鍵離開。"
+	text "Press any button"
+	line "to exit."
 	done
 
 _PokegearAskDeleteText::
-	text "要刪除這個"
-	line "電話號碼嗎？"
+	text "Delete this stored"
+	line "phone number?"
 	done
 
 _BuenaAskWhichPrizeText::
-	text "您想要兌換哪個"
-	line "獎品呢？"
+	text "Which prize would"
+	line "you like?"
 	done
 
 _BuenaIsThatRightText::
-	text "要兌換@"
 	text_ram wStringBuffer1
-	text_start
-	line "沒錯嗎？"
+	text "?"
+	line "Is that right?"
 	done
 
 _BuenaHereYouGoText::
-	text "請收下！"
+	text "Here you go!"
 
 	para ""
 	done
 
 _BuenaNotEnoughPointsText::
-	text "您的點數不夠喔。"
+	text "You don't have"
+	line "enough points."
 
 	para ""
 	done
 
 _BuenaNoRoomText::
-	text "您沒有空位可以"
-	line "收下它喔。"
+	text "You have no room"
+	line "for it."
 
 	para ""
 	done
 
 _BuenaComeAgainText::
-	text "喔，歡迎下次再來"
-	line "！"
+	text "Oh. Please come"
+	line "back again!"
 	done
 
 _BTExcuseMeText::
-	text "不好意思！"
+	text "Excuse me!"
 
 	para ""
 	done
 
 _ExcuseMeYoureNotReadyText::
-	text "不好意思，您尚未"
-	line "準備就緒。"
+	text "Excuse me."
+	line "You're not ready."
 
 	para ""
 	done
 
 _BattleTowerReturnWhenReadyText::
-	text "請準備好之後再"
-	line "回來。"
+	text "Please return when"
+	line "you're ready."
 	done
 
 _NeedAtLeastThreeMonText::
-	text "至少需要三隻"
-	line "寶可夢才能參加。"
+	text "You need at least"
+	line "three #MON."
 
 	para ""
 	done
 
 _EggDoesNotQualifyText::
-	text "抱歉，蛋不符合"
-	line "參賽資格。"
+	text "Sorry, an EGG"
+	line "doesn't qualify."
 
 	para ""
 	done
 
 _OnlyThreeMonMayBeEnteredText::
-	text "只能派三隻寶可夢"
-	line "參賽。"
+	text "Only three #MON"
+	line "may be entered."
 
 	para ""
 	done
 
 _TheMonMustAllBeDifferentKindsText::
-	text "這@"
+	text "The @"
 	text_ram wStringBuffer2
-	text "隻寶可夢"
-	line "必須全部是不同"
-	cont "種類。"
+	text " #MON"
+	line "must all be"
+	cont "different kinds."
 
 	para ""
 	done
 
 _TheMonMustNotHoldTheSameItemsText::
-	text "這@"
+	text "The @"
 	text_ram wStringBuffer2
-	text "隻寶可夢"
-	line "不能攜帶相同的"
-	cont "道具。"
+	text " #MON"
+	line "must not hold the"
+	cont "same items."
 
 	para ""
 	done
 
 _YouCantTakeAnEggText::
-	text "不能帶蛋參賽喔！"
+	text "You can't take an"
+	line "EGG!"
 
 	para ""
 	done
 
 _BallDodgedText::
-	text "球被躲開了！"
-	line "這隻寶可夢"
-	cont "不能捕捉！"
+	text "It dodged the"
+	line "thrown BALL!"
+
+	para "This #MON"
+	line "can't be caught!"
 	prompt
 
 _BallMissedText::
-	text "沒有丟中"
-	line "寶可夢！"
+	text "You missed the"
+	line "#MON!"
 	prompt
 
 _BallBrokeFreeText::
-	text "哎呀！寶可夢"
-	line "掙脫出來了！"
+	text "Oh no! The #MON"
+	line "broke free!"
 	prompt
 
 _BallAppearedCaughtText::
-	text "啊！好像"
-	line "已經抓到了！"
+	text "Aww! It appeared"
+	line "to be caught!"
 	prompt
 
 _BallAlmostHadItText::
-	text "啊啊！"
-	line "差一點就抓到了！"
+	text "Aargh!"
+	line "Almost had it!"
 	prompt
 
 _BallSoCloseText::
-	text "可惡！"
-	line "就差那麼一點！"
+	text "Shoot! It was so"
+	line "close too!"
 	prompt
 
 Text_BallCaught::
-	text "太好了！抓到了"
-	line "@"
+	text "Gotcha! @"
 	text_ram wEnemyMonNickname
-	text "！@"
+	text_start
+	line "was caught!@"
 	sound_caught_mon
 	text_end
+
 	text_end ; unreferenced
 
 _WaitButtonText::
@@ -1152,73 +1232,77 @@ _WaitButtonText::
 
 _BallSentToPCText::
 	text_ram wMonOrItemNameBuffer
-	text "被送到了"
-	line "正輝的電腦。"
+	text " was"
+	line "sent to BILL's PC."
 	prompt
 
 _NewDexDataText::
 	text_ram wEnemyMonNickname
-	text "的資料"
-	line "已新增到"
-	cont "圖鑑中。@"
+	text "'s data"
+	line "was newly added to"
+	cont "the #DEX.@"
 	sound_slot_machine_start
 	text_promptbutton
 	text_end
+
 	text_end ; unreferenced
 
 _AskGiveNicknameText::
-	text "要幫@"
+	text "Give a nickname to"
+	line "@"
 	text_ram wStringBuffer1
-	text_start
-	line "取綽號嗎？"
+	text "?"
 	done
 
 _ItemStatRoseText::
 	text_ram wStringBuffer1
-	text "的"
+	text "'s"
 	line "@"
 	text_ram wStringBuffer2
-	text "提升了。"
+	text " rose."
 	prompt
 
 _ItemCantUseOnMonText::
-	text "這個無法對"
-	line "這隻寶可夢使用。"
+	text "That can't be used"
+	line "on this #MON."
 	prompt
 
 _RepelUsedEarlierIsStillInEffectText::
-	text "先前使用的"
-	line "除蟲噴霧"
-	cont "效果還在。"
+	text "The REPEL used"
+	line "earlier is still"
+	cont "in effect."
 	prompt
 
 _PlayedFluteText::
-	text "吹了寶可夢笛。"
-	para "哇，好動聽的"
-	line "旋律啊！"
+	text "Played the #"
+	line "FLUTE."
+
+	para "Now, that's a"
+	line "catchy tune!"
 	prompt
 
 _FluteWakeUpText::
-	text "所有睡著的"
-	line "寶可夢都醒了。"
+	text "All sleeping"
+	line "#MON woke up."
 	prompt
 
 Text_PlayedPokeFlute::
-	text "<PLAYER>吹了"
-	line "寶可夢笛。@"
+	text "<PLAYER> played the"
+	line "# FLUTE.@"
 	text_promptbutton
 	text_end
+
 	text_end ; unreferenced
 
 _BlueCardBalanceText::
-	text "您目前擁有"
+	text "You now have"
 	line "@"
 	text_decimal wBlueCardBalance, 1, 2
-	text "點。"
+	text " points."
 	done
 
 _CoinCaseCountText::
-	text "代幣："
+	text "Coins:"
 	line "@"
 	text_decimal wCoins, 2, 4
 	text_end
@@ -1226,207 +1310,217 @@ _CoinCaseCountText::
 	text_end ; unreferenced
 
 _RaiseThePPOfWhichMoveText::
-	text "要提升哪個招式"
-	line "的PP？"
+	text "Raise the PP of"
+	line "which move?"
 	done
 
 _RestoreThePPOfWhichMoveText::
-	text "要恢復哪個招式"
-	line "的PP？"
+	text "Restore the PP of"
+	line "which move?"
 	done
 
 _PPIsMaxedOutText::
 	text_ram wStringBuffer2
-	text "的PP"
-	line "已經到達上限。"
+	text "'s PP"
+	line "is maxed out."
 	prompt
 
 _PPsIncreasedText::
 	text_ram wStringBuffer2
-	text "的PP"
-	line "增加了。"
+	text "'s PP"
+	line "increased."
 	prompt
 
 _PPRestoredText::
-	text "PP恢復了。"
+	text "PP was restored."
 	prompt
 
 _SentTrophyHomeText::
-	text "裡面有一座獎盃！@"
+	text "There was a trophy"
+	line "inside!@"
 	sound_dex_fanfare_50_79
 	text_start
 
 	para "@"
 	text_ram wPlayerName
-	text "把獎盃"
-	line "寄回家了。"
+	text " sent the"
+	line "trophy home."
 	prompt
 
 _ItemLooksBitterText::
-	text "看起來好苦……"
+	text "It looks bitter…"
 	prompt
 
 _ItemCantUseOnEggText::
-	text "這個無法對"
-	line "蛋使用。"
+	text "That can't be used"
+	line "on an EGG."
 	prompt
 
 _ItemOakWarningText::
-	text "大木：<PLAYER>！"
-	line "現在不是"
-	cont "用這個的時候！"
+	text "OAK: <PLAYER>!"
+	line "This isn't the"
+	cont "time to use that!"
 	prompt
 
 _ItemBelongsToSomeoneElseText::
-	text "那是別人的"
-	line "東西！"
+	text "That belongs to"
+	line "someone else!"
 	prompt
 
 _ItemWontHaveEffectText::
-	text "使用了也"
-	line "沒有效果。"
+	text "It won't have any"
+	line "effect."
 	prompt
 
 _BallBlockedText::
-	text "訓練家擋下了"
-	line "精靈球！"
+	text "The trainer"
+	line "blocked the BALL!"
 	prompt
 
 _BallDontBeAThiefText::
-	text "不可以當小偷！"
+	text "Don't be a thief!"
 	prompt
 
 _NoCyclingText::
-	text "這裡不能"
-	line "騎自行車。"
+	text "Cycling isn't"
+	line "allowed here."
 	prompt
 
 _ItemCantGetOnText::
-	text "現在無法騎上"
+	text "Can't get on your"
 	line "@"
 	text_ram wStringBuffer1
-	text "。"
+	text " now."
 	prompt
 
 _BallBoxFullText::
-	text "寶可夢箱子"
-	line "已經滿了，現在"
-	cont "無法使用。"
+	text "The #MON BOX"
+	line "is full. That"
+	cont "can't be used now."
 	prompt
 
 _ItemUsedText::
-	text "<PLAYER>使用了@"
+	text "<PLAYER> used the@"
 	text_low
 	text_ram wStringBuffer2
-	text "。"
+	text "."
 	done
 
 _ItemGotOnText::
-	text "<PLAYER>騎上了@"
+	text "<PLAYER> got on the@"
 	text_low
 	text_ram wStringBuffer2
-	text "。"
+	text "."
 	prompt
 
 _ItemGotOffText::
-	text "<PLAYER>跳下了@"
+	text "<PLAYER> got off@"
 	text_low
+	text "the @"
 	text_ram wStringBuffer2
-	text "。"
+	text "."
 	prompt
 
 _KnowsMoveText::
 	text_ram wStringBuffer1
-	text_start
-	line "已經會@"
+	text " knows"
+	line "@"
 	text_ram wStringBuffer2
-	text "了。"
+	text "."
 	prompt
 
 _MoveKnowsOneText::
-	text "這隻寶可夢"
-	line "只會一個招式。"
+	text "That #MON knows"
+	line "only one move."
 	done
 
 _AskDeleteMoveText::
-	text "哦，要讓牠忘記"
+	text "Oh, make it forget"
 	line "@"
 	text_ram wStringBuffer1
-	text "嗎？"
+	text "?"
 	done
 
 _DeleterForgotMoveText::
-	text "好了！你的寶可夢"
-	line "忘記那個招式了。"
+	text "Done! Your #MON"
+	line "forgot the move."
 	done
 
 _DeleterEggText::
-	text "蛋不會"
-	line "任何招式喔！"
+	text "An EGG doesn't"
+	line "know any moves!"
 	done
 
 _DeleterNoComeAgainText::
-	text "不要嗎？"
-	line "歡迎再來找我。"
+	text "No? Come visit me"
+	line "again."
 	done
 
 _DeleterAskWhichMoveText::
-	text "那麼，要讓牠忘記"
-	line "哪個招式呢？"
+	text "Which move should"
+	line "it forget, then?"
 	prompt
 
 _DeleterIntroText::
-	text "嗯……喔對，我是"
-	line "遺忘老人。"
-	para "我可以讓寶可夢"
-	line "忘記招式。"
-	para "要讓寶可夢"
-	line "忘記招式嗎？"
+	text "Um… Oh, yes, I'm"
+	line "the MOVE DELETER."
+
+	para "I can make #MON"
+	line "forget moves."
+
+	para "Shall I make a"
+	line "#MON forget?"
 	done
 
 _DeleterAskWhichMonText::
-	text "哪一隻寶可夢？"
+	text "Which #MON?"
 	prompt
 
 _DSTIsThatOKText::
-	text " 夏令時間，"
-	line "這樣可以嗎？"
+	text " DST,"
+	line "is that OK?"
 	done
 
 _TimeAskOkayText::
-	text "，"
-	line "這樣可以嗎？"
+	text ","
+	line "is that OK?"
 	done
 
 _TimesetAskDSTText::
-	text "要切換為夏令時間"
-	line "嗎？"
+	text "Do you want to"
+	line "switch to Daylight"
+	cont "Saving Time?"
 	done
 
 _TimesetDSTText::
-	text "已將時鐘調快"
-	line "一小時。"
+	text "I set the clock"
+	line "forward by one"
+	cont "hour."
 	prompt
 
 _TimesetAskNotDSTText::
-	text "夏令時間已經結束"
-	line "了嗎？"
+	text "Is Daylight Saving"
+	line "Time over?"
 	done
 
 _TimesetNotDSTText::
-	text "已將時鐘調慢"
-	line "一小時。"
+	text "I put the clock"
+	line "back one hour."
 	prompt
 
 _TimesetAskAdjustDSTText::
-	text "要配合夏令時間"
-	line "調整時鐘嗎？"
+	text "Do you want to"
+	line "adjust your clock"
+
+	para "for Daylight"
+	line "Saving Time?"
 	done
 
 _MomLostGearBookletText::
-	text "我把寶可夢裝置的"
-	line "說明書弄丟了。"
+	text "I lost the in-"
+	line "struction booklet"
+	cont "for the #GEAR."
 
-	para "過一陣子再回來"
-	line "看看吧。"
+	para "Come back again in"
+	line "a while."
 	prompt

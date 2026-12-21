@@ -78,31 +78,32 @@ PokemonMansion1FG1Redraw:
 
 
 TrainerPokemonMansion1FG1ASeenText:
-	text "你是誰？"
-	line "這裡不應該"
-	cont "有人才對。"
+	text "Who are you? There"
+	line "shouldn't be"
+	cont "anyone here."
 	done
 
 TrainerPokemonMansion1FG1ABeatenText:
-	text "好痛！"
+	text "Ouch!"
 	done
 
 TrainerPokemonMansion1FG1AAfterText:
-	text "鑰匙？我不知道"
-	line "你在說什麼。"
+	text "A key? I don't"
+	line "know what you're"
+	cont "talking about."
 	done
 
 PokemonMansion1FG1SwitchText:
-	text "秘密開關！"
-	para "要按下去嗎？"
+	text "A secret switch!"
+	para "Press it?"
 	done
 
 PokemonMansion1FG1SwitchPressedText:
-	text "誰會不按呢？"
+	text "Who wouldn't?"
 	done
 
 PokemonMansion1FG1SwitchNotPressedText:
-	text "還是先不要！"
+	text "Not quite yet!"
 	done
 PokemonMansion1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -146,86 +146,93 @@ VictoryRoadEntranceSignEra1:
 
 
 Route22Era1LeagueSignText:
-	text "寶可夢聯盟"
-	line "正門"
+	text "#MON LEAGUE"
+	line "Front Gate"
 	done
 
 Route22Era1RivalBeforeText:
-	text "<RIVAL>：喂！"
-	line "<PLAYER>！"
-	para "你要去寶可夢聯盟？"
-	para "算了吧！你應該連一"
-	line "個徽章都沒有吧！"
-	para "警衛是不會讓你過去"
-	line "的！"
-	para "對了，你的寶可夢有"
-	line "變強一點嗎？"
+	text "<RIVAL>: Hey!"
+	line "<PLAYER>!"
+	para "You're going to"
+	line "#MON LEAGUE?"
+	para "Forget it! You"
+	line "probably don't"
+	cont "have any BADGEs!"
+	para "The guard won't"
+	line "let you through!"
+	para "By the way, did"
+	line "your #MON"
+	cont "get any stronger?"
 	done
 
 Route22Era1RivalWinText:
-	text "唉唷！你只是運氣好"
-	line "啦！"
+	text "Awww!"
+	line "You just lucked"
+	cont "out!"
 	prompt
 
 Route22Era1RivalLossText:
-	text "<RIVAL>：怎樣？"
-	para "我為什麼有兩隻寶可"
-	line "夢？"
-	para "你也該多抓幾隻啦！"
+	text "<RIVAL>: What?"
+	line "Why do I have 2"
+	cont "#MON?"
+	para "You should catch"
+	line "some more too!"
 	prompt
 
 Route22Era1RivalAfterText:
-	text "聽說寶可夢聯盟有很"
-	line "多厲害的訓練家！"
-	para "我得想想怎麼打贏他"
-	line "們才行！"
-	para "你也別再拖拖拉拉了"
-	line "，快點出發吧！"
+	text "I heard #MON"
+	line "LEAGUE has many"
+	cont "tough trainers!"
+	para "I have to figure"
+	line "out how to get"
+	cont "past them!"
+	para "You should quit"
+	line "dawdling and get"
+	cont "a move on!"
 	done
 
 Route22Era1Rival2BeforeText:
-	text "<RIVAL>：什麼？"
-	line "<PLAYER>！"
-	cont "真沒想到會在"
-	cont "這裡遇到你！"
-	para "所以你要去"
-	line "寶可夢聯盟？"
-	para "你也收集到"
-	line "所有徽章了？"
-	cont "真了不起！"
-	para "那我就拿你，"
-	line "<PLAYER>，來當作"
-	cont "寶可夢聯盟的"
-	cont "熱身吧！"
-	para "來吧！"
+	text "<RIVAL>: What?"
+	line "<PLAYER>! What a"
+	cont "surprise to see"
+	cont "you here!"
+	para "So you're going to"
+	line "#MON LEAGUE?"
+	para "You collected all"
+	line "the BADGEs too?"
+	cont "That's cool!"
+	para "Then I'll whip"
+	line "you, <PLAYER>, as"
+	cont "a warmup for"
+	cont "#MON LEAGUE!"
+	para "Come on!"
 	done
 
 Route22Era1Rival2WinText:
-	text "什麼！？"
-	para "我只是"
-	line "一時大意！"
+	text "What!?"
+	para "I was just"
+	line "careless!"
 	prompt
 
 Route22Era1Rival2LossText:
-	text "<RIVAL>：哈哈哈！"
-	line "<PLAYER>！"
-	cont "那就是你的全力？"
-	cont "你差我差得遠了！"
-	para "再去多練練吧！"
-	line "手下敗將！"
+	text "<RIVAL>: Hahaha!"
+	line "<PLAYER>! That's"
+	cont "your best? You're"
+	cont "nowhere near as"
+	cont "good as me, pal!"
+	para "Go train some"
+	line "more! You loser!"
 	prompt
 
 Route22Era1Rival2AfterText:
-	text "這下熱身完了！"
-	line "我準備好挑戰"
-	cont "寶可夢聯盟了！"
-	para "<PLAYER>，"
-	line "你還需要"
-	cont "多加練習！"
-	para "不過，這你"
-	line "自己也知道吧！"
-	cont "我先走啦！"
-	cont "拜啦！"
+	text "That loosened me"
+	line "up! I'm ready for"
+	cont "#MON LEAGUE!"
+	para "<PLAYER>, you need"
+	line "more practice!"
+	para "But hey, you know"
+	line "that! I'm out of"
+	cont "here. Smell ya!"
 	done
 Route22Era1_MapEvents:
 	db 0, 0 ; filler

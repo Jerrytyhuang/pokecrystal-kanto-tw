@@ -107,147 +107,158 @@ Route24G1TM45:
 
 
 TrainerRoute24G1Bridge1SeenText:
-	text "這裡是金色大橋！只"
-	line "要打贏我們5個訓練"
-	cont "家，就能贏得超棒的"
-	cont "獎品！"
-	para "你覺得你有這個本事"
-	line "嗎？"
+	text "This is NUGGET"
+	line "BRIDGE! Beat us 5"
+	cont "trainers and win a"
+	cont "fabulous prize!"
+	para "Do you think you"
+	line "got what it takes?"
 	done
 
 TrainerRoute24G1Bridge1BeatenText:
-	text "哇！真厲害！"
+	text "Whoo! Good stuff!"
 	done
 
 TrainerRoute24G1Bridge1AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "I did my best, I"
+	line "have no regrets!"
 	done
 
 TrainerRoute24G1Bridge2SeenText:
-	text "我是第2個！現在開"
-	line "始認真了！"
+	text "I'm second! Now"
+	line "it's serious!"
 	done
 
 TrainerRoute24G1Bridge2BeatenText:
-	text "我怎麼會輸？"
+	text "How could I lose?"
 	done
 
 TrainerRoute24G1Bridge2AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "I did my best, I"
+	line "have no regrets!"
 	done
 
 TrainerRoute24G1Bridge3SeenText:
-	text "我是第3個！我可沒"
-	line "那麼好對付！"
+	text "I'm No. 3! I won't"
+	line "be easy!"
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
-	text "好痛！被打扁了！"
+	text "Ow! Stomped flat!"
 	done
 
 TrainerRoute24G1Bridge3AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "I did my best, I"
+	line "have no regrets!"
 	done
 
 TrainerRoute24G1Bridge4SeenText:
-	text "我是第4個！累了嗎"
-	line "？"
+	text "I'm fourth!"
+	line "Getting tired?"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:
-	text "我也輸了！"
+	text "I lost too!"
 	done
 
 TrainerRoute24G1Bridge4AfterText:
-	text "我已經盡力了，所以"
-	line "沒有遺憾！"
+	text "I did my best, so"
+	line "I've no regrets!"
 	done
 
 TrainerRoute24G1Bridge5SeenText:
-	text "好！我是第5個！我"
-	line "要把你踩扁！"
+	text "OK! I'm No. 5!"
+	line "I'll stomp you!"
 	done
 
 TrainerRoute24G1Bridge5BeatenText:
-	text "哇！太強了！"
+	text "Whoa! Too much!"
 	done
 
 TrainerRoute24G1Bridge5AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "I did my best, I"
+	line "have no regrets!"
 	done
 
 TrainerRoute24G1GrassSeenText:
-	text "我在草叢裡看到你的"
-	line "表現了！"
+	text "I saw your feat"
+	line "from the grass!"
 	done
 
 TrainerRoute24G1GrassBeatenText:
-	text "果然不行！"
+	text "I thought not!"
 	done
 
 TrainerRoute24G1GrassAfterText:
-	text "我躲起來是因為橋上"
-	line "的人好可怕！"
+	text "I hid because the"
+	line "people on the"
+	cont "bridge scared me!"
 	done
 
 Route24G1ContestText:
-	text "恭喜你！你打贏了我"
-	line "們5個比賽訓練家！"
-	para "你贏得了超棒的獎品"
-	line "！"
+	text "Congratulations!"
+	line "You beat our 5"
+	cont "contest trainers!"
+	para "You just earned a"
+	line "fabulous prize!"
 	done
 
 Route24G1JoinRocketText:
-	text "對了，你想不想加入"
-	line "火箭隊？"
-	para "我們是利用寶可夢做"
-	line "壞事的集團！"
-	para "想加入嗎？"
-	para "你確定？"
-	para "來嘛，加入我們！"
-	para "我叫你加入啦！"
-	para "好吧，看來得說服你"
-	line "一下！"
-	para "我會開出讓你無法拒"
-	line "絕的條件！"
+	text "By the way, would"
+	line "you like to join"
+	cont "TEAM ROCKET?"
+	para "We're a group"
+	line "dedicated to evil"
+	cont "using #MON!"
+	para "Want to join?"
+	para "Are you sure?"
+	para "Come on, join us!"
+	para "I'm telling you to"
+	line "join!"
+	para "OK, you need"
+	line "convincing!"
+	para "I'll make you an"
+	line "offer you can't"
+	cont "refuse!"
 	done
 
 Route24G1RocketBeatenText:
-	text "啊啊！你真厲害！"
+	text "Arrgh! You are"
+	line "good!"
 	prompt
 
 Route24G1RocketAfterText:
-	text "以你的實力，在火箭"
-	line "隊一定能當上大幹部"
-	cont "！"
+	text "With your ability,"
+	line "you could become a"
+	cont "top leader in TEAM"
+	cont "ROCKET!"
 	done
 
 Route24G1DamianOfferText:
-	text "我不太會養寶可夢。"
-	para "我想要放生我的小火"
-	line "龍，因為我沒能好好"
-	cont "照顧牠……"
-	para "如果你答應會好好照"
-	line "顧牠，牠就是你的了"
-	cont "。"
+	text "I'm not good at"
+	line "raising #MON."
+	para "I ought to release"
+	line "my CHARMANDER"
+	cont "because I haven't"
+	cont "raised it well..."
+	para "If you promise me"
+	line "you'll care for"
+	cont "it, it's yours."
 	done
 
 Route24G1DamianTakeCareText:
-	text "請好好照顧我的小火"
-	line "龍！"
+	text "Please take care"
+	line "of my CHARMANDER!"
 	done
 
 Route24G1DamianReleaseText:
-	text "喔……那我只好放生牠"
-	line "了。"
+	text "Oh... I'd better"
+	line "release it then."
 	done
 
 Route24G1DamianHowsItText:
-	text "小火龍還好嗎？"
+	text "How's CHARMANDER"
+	line "doing?"
 	done
 Route24Gen1_MapEvents:
 	db 0, 0 ; filler

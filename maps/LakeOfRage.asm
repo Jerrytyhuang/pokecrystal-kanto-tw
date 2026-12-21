@@ -243,211 +243,252 @@ LakeOfRageLanceTeleportIntoSkyMovement:
 	step_end
 
 LakeOfRageLanceForcedToEvolveText:
-	text "這座湖裡全是暴鯉"
-	line "龍，沒有別的…"
+	text "This lake is full"
+	line "of GYARADOS but"
+	cont "nothing else…"
 
-	para "難道鯉魚王是被"
-	line "強迫進化的嗎…"
+	para "So the MAGIKARP"
+	line "are being forced"
+	cont "to evolve…"
 	done
 
 LakeOfRageLanceIntroText:
-	text "你也是聽到傳聞"
-	line "才來這裡的嗎？"
+	text "Did you come here"
+	line "because of the"
+	cont "rumors?"
 
-	para "你叫<PLAYER>嗎？"
-	line "我叫渡，跟你一樣"
-	cont "是訓練家。"
+	para "You're <PLAYER>?"
+	line "I'm LANCE, a"
+	cont "trainer like you."
 
-	para "我聽到一些傳聞，"
-	line "所以過來調查…"
+	para "I heard some ru-"
+	line "mors, so I came to"
+	cont "investigate…"
 
-	para "我看到你剛才的"
-	line "對戰了，<PLAY_G>"
+	para "I saw the way you"
+	line "battled earlier,"
+	cont "<PLAY_G>."
 
-	para "我看得出你是一位"
-	line "實力相當出色的"
-	cont "訓練家。"
+	para "I can tell that"
+	line "you're a trainer"
 
-	para "如果不介意的話，"
-	line "能幫我一起調查嗎"
+	para "with considerable"
+	line "skill."
+
+	para "If you don't mind,"
+	line "could you help me"
+	cont "investigate?"
 	done
 
 LakeOfRageLanceRadioSignalText:
-	text "渡：太好了！"
+	text "LANCE: Excellent!"
 
-	para "看來這座湖的鯉魚"
-	line "王是被強迫進化的"
+	para "It seems that the"
+	line "LAKE's MAGIKARP"
 
-	para "原因好像是從卡吉"
-	line "鎮傳來的神秘電波"
+	para "are being forced"
+	line "to evolve."
 
-	para "我在卡吉鎮等你，"
-	line "<PLAY_G>。"
+	para "A mysterious radio"
+	line "broadcast coming"
+
+	para "from MAHOGANY is"
+	line "the cause."
+
+	para "I'll be waiting"
+	line "for you, <PLAY_G>."
 	done
 
 LakeOfRageLanceRefusedText:
-	text "這樣啊…如果你"
-	line "改變心意了，請再"
-	cont "來幫我吧。"
+	text "Oh… Well, if you"
+	line "change your mind,"
+	cont "please help me."
 	done
 
 LakeOfRageLanceAskHelpText:
-	text "渡：嗯？你願意"
-	line "幫我了嗎？"
+	text "LANCE: Hm? Are you"
+	line "going to help me?"
 	done
 
 LakeOfRageGyaradosCryText:
-	text "暴鯉龍：嘎嗚嗚！"
+	text "GYARADOS: Gyashaa!"
 	done
 
 LakeOfRageGotRedScaleText:
-	text "<PLAYER>獲得了"
-	line "紅色鱗片。"
+	text "<PLAYER> obtained a"
+	line "RED SCALE."
 	done
 
 LakeOfRageGrampsText:
-	text "暴鯉龍在生氣啊！"
+	text "The GYARADOS are"
+	line "angry!"
 
-	para "這是不祥之兆！"
+	para "It's a bad omen!"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
-	text "哈哈！鯉魚王開始"
-	line "上鉤了！"
+	text "Hahah! The MAGI-"
+	line "KARP are biting!"
 	done
 
 LakeOfRageSuperNerdText:
-	text "聽說這座湖是由"
-	line "暴走的暴鯉龍造成"
-	cont "的。"
+	text "I heard this lake"
+	line "was made by ram-"
+	cont "paging GYARADOS."
 
-	para "不知道和這次大量"
-	line "出現有沒有關係？"
+	para "I wonder if there"
+	line "is any connection"
+
+	para "to their mass out-"
+	line "break now?"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "是我眼花了嗎？"
-	line "我在湖裡看到紅色"
-	cont "的暴鯉龍…"
+	text "Did my eyes de-"
+	line "ceive me? I saw a"
 
-	para "可是暴鯉龍平常"
-	line "不是藍色的嗎？"
+	para "red GYARADOS in"
+	line "the LAKE…"
+
+	para "But I thought"
+	line "GYARADOS were"
+	cont "usually blue?"
 	done
 
 FisherAndreSeenText:
-	text "讓我用剛釣到的"
-	line "寶可夢跟你對戰！"
+	text "Let me battle with"
+	line "the #MON I just"
+	cont "caught!"
 	done
 
 FisherAndreBeatenText:
-	text "我可能是個釣魚"
-	line "高手，但當寶可夢"
-	cont "訓練家就很糟糕…"
+	text "I might be an ex-"
+	line "pert angler, but"
+
+	para "I stink as a #-"
+	line "MON trainer…"
 	done
 
 FisherAndreAfterBattleText:
-	text "論釣魚我不會輸的"
-	line "我一整天都在釣"
-	cont "寶可夢呢。"
+	text "I won't lose as an"
+	line "angler! I catch"
+	cont "#MON all day."
 	done
 
 FisherRaymondSeenText:
-	text "不管怎麼釣，釣到"
-	line "的都是同一種"
-	cont "寶可夢…"
+	text "No matter what I"
+	line "do, all I catch"
+
+	para "are the same #-"
+	line "MON…"
 	done
 
 FisherRaymondBeatenText:
-	text "我的釣線全打結了"
+	text "My line's all"
+	line "tangled up…"
 	done
 
 FisherRaymondAfterBattleText:
-	text "為什麼我釣不到"
-	line "好寶可夢呢？"
+	text "Why can't I catch"
+	line "any good #MON?"
 	done
 
 CooltrainermAaronSeenText:
-	text "訓練家只要視線"
-	line "對上，就一定要"
-	cont "進行對戰。"
+	text "If a trainer spots"
+	line "another trainer,"
 
-	para "這就是我們的宿命"
+	para "he has to make a"
+	line "challenge."
+
+	para "That is our"
+	line "destiny."
 	done
 
 CooltrainermAaronBeatenText:
-	text "呼…"
-	line "真是場好對戰。"
+	text "Whew…"
+	line "Good battle."
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "寶可夢和訓練家"
-	line "都是透過不斷對戰"
-	cont "而變強的。"
+	text "#MON and their"
+	line "trainer become"
+
+	para "powerful through"
+	line "constant battling."
 	done
 
 CooltrainerfLoisSeenText:
-	text "紅色暴鯉龍怎麼"
-	line "不見了？"
+	text "What happened to"
+	line "the red GYARADOS?"
 
-	para "已經走了嗎？"
+	para "It's gone?"
 
-	para "唉呀，我白跑一趟"
-	line "了嗎？"
+	para "Oh, darn. I came"
+	line "here for nothing?"
 
-	para "對了，我們來對戰"
-	line "吧！"
+	para "I know--let's"
+	line "battle!"
 	done
 
 CooltrainerfLoisBeatenText:
-	text "幹得好！"
+	text "Good going!"
 	done
 
 CooltrainerfLoisAfterBattleText:
-	text "說起來，我曾經"
-	line "看過粉紅色的"
-	cont "巴大蝶喔。"
+	text "Come to think of"
+	line "it, I've seen a"
+	cont "pink BUTTERFREE."
 	done
 
 MeetWesleyText:
-	text "水三：你好啊！"
+	text "WESLEY: Well, how"
+	line "do you do?"
 
-	para "今天是星期三，"
-	line "我是星期三的水三"
+	para "Seeing as how it's"
+	line "Wednesday today,"
+
+	para "I'm WESLEY of"
+	line "Wednesday."
 	done
 
 WesleyGivesGiftText:
-	text "很高興認識你。"
-	line "請收下這個紀念品"
+	text "Pleased to meet"
+	line "you. Please take a"
+	cont "souvenir."
 	done
 
 WesleyGaveGiftText:
-	text "水三：黑帶能提升"
-	line "格鬥屬性招式的"
-	cont "威力喔。"
+	text "WESLEY: BLACKBELT"
+	line "beefs up the power"
+	cont "of fighting moves."
 	done
 
 WesleyWednesdayText:
-	text "水三：既然你能"
-	line "找到我，想必已經"
+	text "WESLEY: Since you"
+	line "found me, you must"
 
-	para "見過我的兄弟姊妹"
-	line "了吧。"
+	para "have met my broth-"
+	line "ers and sisters."
 
-	para "還是只是運氣好呢"
+	para "Or did you just"
+	line "get lucky?"
 	done
 
 WesleyNotWednesdayText:
-	text "水三：今天不是"
-	line "星期三，真可惜。"
+	text "WESLEY: Today's"
+	line "not Wednesday."
+	cont "That's too bad."
 	done
 
 LakeOfRageSignText:
-	text "憤怒之湖"
-	line "別名暴鯉龍湖。"
+	text "LAKE OF RAGE,"
+	line "also known as"
+	cont "GYARADOS LAKE."
 	done
 
 FishingGurusHouseSignText:
-	text "釣魚達人的家"
+	text "FISHING GURU'S"
+	line "HOUSE"
 	done
 
 LakeOfRage_MapEvents:

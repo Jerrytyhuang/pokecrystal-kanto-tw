@@ -126,65 +126,64 @@ MoomooScript:
 	end
 
 Route39BarnTwinMoomooIsSickText:
-	text "哞哞生病了……"
+	text "MOOMOO is sick…"
 
-	para "牠需要吃好多好多"
-	line "樹果才行。"
+	para "She needs lots of"
+	line "BERRIES."
 	done
 
 Route39BarnTwinWereFeedingMoomooText:
-	text "我們正在餵哞哞"
-	line "吃東西！"
+	text "We're feeding"
+	line "MOOMOO!"
 	done
 
 MoomooWeakMooText:
-	text "大奶罐：……哞……"
+	text "MILTANK: …Moo…"
 	done
 
 Route39BarnItsCryIsWeakText:
-	text "叫聲好虛弱……"
+	text "Its cry is weak…"
 	done
 
 MoomooHappyMooText:
-	text "大奶罐：哞——！"
+	text "MILTANK: Mooo!"
 	done
 
 Route39BarnAskGiveBerryText:
-	text "要給大奶罐吃"
-	line "樹果嗎？"
+	text "Give a BERRY to"
+	line "MILTANK?"
 	done
 
 Route39BarnGaveBerryText:
-	text "<PLAYER>給了"
-	line "大奶罐一顆樹果。"
+	text "<PLAYER> gave a"
+	line "BERRY to MILTANK."
 	done
 
 Route39BarnLittleHealthierText:
-	text "大奶罐變得稍微"
-	line "有精神一點了！"
+	text "MILTANK became a"
+	line "little healthier!"
 	done
 
 Route39BarnQuiteHealthyText:
-	text "大奶罐變得相當"
-	line "有精神了！"
+	text "MILTANK became"
+	line "quite healthy!"
 	done
 
 Route39BarnTotallyHealthyText:
-	text "大奶罐變得完全"
-	line "健康有活力了！"
+	text "MILTANK became"
+	line "totally healthy!"
 	done
 
 Route39BarnNoBerriesText:
-	text "<PLAYER>身上"
-	line "沒有樹果……"
+	text "<PLAYER> has no"
+	line "BERRIES…"
 	done
 
 Route39BarnRefusedBerryText:
-	text "<PLAYER>沒有"
-	line "給牠樹果。"
+	text "<PLAYER> wouldn't"
+	line "give a BERRY."
 
-	para "大奶罐看起來"
-	line "好難過。"
+	para "MILTANK looks sad."
 	done
 
 Route39Barn_MapEvents:

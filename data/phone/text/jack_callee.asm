@@ -1,68 +1,71 @@
 JackAnswerPhoneText:
-	text "你好，我是"
+	text "Hello. This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "早安，<PLAY_G>！"
+	para "Good morning,"
+	line "<PLAY_G>!"
 	done
 
 JackAnswerPhoneDayText:
-	text "你好，我是"
+	text "Hello. This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "<PLAY_G>，最近過"
-	line "得還好嗎？"
+	para "How's it going,"
+	line "<PLAY_G>?"
 	done
 
 JackAnswerPhoneNiteText:
-	text "你好，我是"
+	text "Hello. This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "晚安，<PLAY_G>！"
+	para "Good evening,"
+	line "<PLAY_G>!"
 	done
 
 JackGreetText:
-	text "<PLAY_G>，早安！"
+	text "<PLAY_G>, good"
+	line "morning!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "。"
-	line "最近過得如何？"
+	text "."
+	line "How are you doing?"
 	done
 
 JackGreetDayText:
-	text "<PLAY_G>，你好呀"
-	line "！"
+	text "<PLAY_G>, howdy!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "。"
-	line "外面天氣真好吧？"
+	text "."
+	line "Isn't it nice out?"
 	done
 
 JackGreetNiteText:
-	text "<PLAY_G>，晚安！"
+	text "<PLAY_G>, good"
+	line "evening!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "。"
-	line "現在有空嗎？"
+	text "."
+	line "Got a minute?"
 	done
 
 JackGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "How are your"
+	line "#MON doing?"
 
-	para "我的@"
+	para "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "好奇心強到讓我很"
+	text " is"
+	line "so curious, it's a"
 
-	para "傷腦筋。說不定是"
-	line "像到我了吧……"
+	para "problem. Maybe"
+	line "it's like me…"
 	done

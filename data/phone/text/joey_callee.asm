@@ -1,71 +1,73 @@
 JoeyAnswerPhoneText:
-	text "嗨，我是@"
+	text "Hi, @"
 	text_ram wStringBuffer3
-	text "！"
+	text " here!"
 
-	para "啊，是<PLAYER>嗎？"
-	line "最近還好嗎？"
+	para "Oh, <PLAYER>? You"
+	line "doing well?"
 	done
 
 JoeyAnswerPhoneDayText:
-	text "嗨，我是@"
+	text "Hi, @"
 	text_ram wStringBuffer3
-	text "！"
+	text " here!"
 
-	para "啊，是<PLAYER>嗎？"
-	line "最近還好嗎？"
+	para "Oh, <PLAYER>? You"
+	line "doing well?"
 	done
 
 JoeyAnswerPhoneNiteText:
-	text "嗨，我是@"
+	text "Hi, @"
 	text_ram wStringBuffer3
-	text "！"
+	text " here!"
 
-	para "啊，是<PLAYER>嗎？"
-	line "最近還好嗎？"
+	para "Oh, <PLAYER>? You"
+	line "doing well?"
 	done
 
 JoeyGreetText:
-	text "喲，<PLAYER>！"
-	line "最近好嗎？"
+	text "Yo, <PLAYER>!"
+	line "How're you doing?"
 
-	para "我是@"
+	para "This is @"
 	text_ram wStringBuffer3
-	text "，"
-	line "現在有空嗎？"
+	text ","
+	line "got a minute?"
 	done
 
 JoeyGreetDayText:
-	text "喲，<PLAYER>！"
-	line "過得怎樣？"
+	text "Yo, <PLAYER>! How's"
+	line "it going?"
 
-	para "我是@"
+	para "This is @"
 	text_ram wStringBuffer3
-	text "。"
-	line "現在有空嗎？"
+	text "."
+	line "Got a minute?"
 	done
 
 JoeyGreetNiteText:
-	text "喲，<PLAYER>！"
-	line "最近好嗎？"
+	text "Yo, <PLAYER>!"
+	line "How're you doing?"
 
-	para "我是@"
+	para "This is @"
 	text_ram wStringBuffer3
-	text "，"
-	line "現在有空嗎？"
+	text ","
+	line "got a minute?"
 	done
 
 JoeyGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "How are your"
+	line "#MON doing?"
 
-	para "我的@"
+	para "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "跟平常一樣鬥志高"
-	cont "昂喔。"
+	text "'s"
+	line "raring to go, just"
+	cont "like always."
 
-	para "牠是我唯一的夥伴"
-	line "，我要跟牠一起成"
-	cont "為厲害的訓練家！"
+	para "It's the only one"
+	line "I have. I'm going"
+
+	para "to become a great"
+	line "trainer with it!"
 	done

@@ -44,37 +44,43 @@ WardensHouseG1WardenScript:
 
 
 WardensHouseG1DisplayText:
-	text "寶可夢的照片"
-	line "和化石。"
+	text "#MON photos"
+	line "and fossils."
 	done
 
 WardensHouseG1MumbleText:
-	text "園長：嘻呼呼"
-	line "嘿嘻呼！"
-	para "哈囉哈嘻伊"
-	line "哈哈嘻呼。"
-	cont "嘿嘻呼伊！"
+	text "WARDEN: Hif fuff"
+	line "hefifoo!"
+	para "Ha lof ha feef ee"
+	line "hafahi ho. Heff"
+	cont "hee fwee!"
 	done
 
 WardensHouseG1GaveTeethText:
-	text "<PLAYER>把金假牙"
-	line "交給了園長！"
-	para "園長戴上了"
-	line "假牙！"
+	text "<PLAYER> gave the"
+	line "GOLD TEETH to the"
+	cont "WARDEN!"
+	para "The WARDEN popped"
+	line "in his teeth!"
 	done
 
 WardensHouseG1ThanksText:
-	text "園長：謝謝你，"
-	line "孩子！都沒有人"
-	cont "聽得懂我在說什麼！"
-	para "這是我的謝禮！"
+	text "WARDEN: Thanks,"
+	line "kid! No one could"
+	cont "understand a word"
+	cont "that I said."
+	para "Let me give you"
+	line "something for"
+	cont "your trouble."
 	done
 
 WardensHouseG1StrengthText:
-	text "園長：秘傳學習器04"
-	line "是怪力！"
-	para "它能讓寶可夢"
-	line "推動巨大的岩石！"
+	text "WARDEN: HM04"
+	line "teaches STRENGTH!"
+	para "It lets #MON"
+	line "move boulders"
+	cont "when you're"
+	cont "outside of battle."
 	done
 WardensHouseEra1_MapEvents:
 	db 0, 0 ; filler

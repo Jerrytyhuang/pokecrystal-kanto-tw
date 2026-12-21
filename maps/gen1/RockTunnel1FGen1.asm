@@ -47,114 +47,119 @@ RockTunnel1FG1Sign:
 	jumptext RockTunnel1FG1SignText
 
 TrainerRockTunnel1FG1HikerASeenText:
-	text "這條隧道很長喔，"
-	line "小子！"
+	text "This tunnel goes"
+	line "a long way, kid!"
 	done
 
 TrainerRockTunnel1FG1HikerABeatenText:
-	text "唉喲！"
-	line "你贏了！"
+	text "Doh!"
+	line "You win!"
 	done
 
 TrainerRockTunnel1FG1HikerAAfterText:
-	text "小心大岩蛇！"
-	line "牠會把你緊緊勒住！"
+	text "Watch for ONIX!"
+	line "It can put the"
+	cont "squeeze on you!"
 	done
 
 TrainerRockTunnel1FG1HikerBSeenText:
-	text "嗯，我好像"
-	line "在這裡迷路了……"
+	text "Hmm. Maybe I'm"
+	line "lost in here..."
 	done
 
 TrainerRockTunnel1FG1HikerBBeatenText:
-	text "手下留情！"
-	line "我在幹嘛？"
-	cont "出口在哪裡？"
+	text "Ease up!"
+	line "What am I doing?"
+	cont "Which way is out?"
 	done
 
 TrainerRockTunnel1FG1HikerBAfterText:
-	text "12號道路上那隻"
-	line "睡著的寶可夢，"
-	cont "害我只能繞這條路。"
+	text "That sleeping"
+	line "#MON on ROUTE"
+	cont "12 forced me to"
+	cont "take this detour."
 	done
 
 TrainerRockTunnel1FG1HikerCSeenText:
-	text "你這種外地人"
-	line "要對我放尊重點！"
+	text "Outsiders like"
+	line "you need to show"
+	cont "me some respect!"
 	done
 
 TrainerRockTunnel1FG1HikerCBeatenText:
-	text "我認輸！"
+	text "I give!"
 	done
 
 TrainerRockTunnel1FG1HikerCAfterText:
-	text "你的本事"
-	line "夠格來登山了！"
+	text "You're talented"
+	line "enough to hike!"
 	done
 
 TrainerRockTunnel1FG1PokemaniacSeenText:
-	text "寶可夢對戰！"
-	line "預備，開始！"
+	text "#MON fight!"
+	line "Ready, go!"
 	done
 
 TrainerRockTunnel1FG1PokemaniacBeatenText:
-	text "遊戲"
-	line "結束！"
+	text "Game"
+	line "over!"
 	done
 
 TrainerRockTunnel1FG1PokemaniacAfterText:
-	text "算了，我邊走邊"
-	line "抓隻超音蝠吧！"
+	text "Oh well, I'll get"
+	line "a ZUBAT as I go!"
 	done
 
 TrainerRockTunnel1FG1PicnickerASeenText:
-	text "呀！別想趁暗"
-	line "對我亂來！"
+	text "Eek! Don't try"
+	line "anything funny in"
+	cont "the dark!"
 	done
 
 TrainerRockTunnel1FG1PicnickerABeatenText:
-	text "太"
-	line "暗了啦！"
+	text "It"
+	line "was too dark!"
 	done
 
 TrainerRockTunnel1FG1PicnickerAAfterText:
-	text "我在這條隧道裡"
-	line "看到了腕力！"
+	text "I saw a MACHOP"
+	line "in this tunnel!"
 	done
 
 TrainerRockTunnel1FG1PicnickerBSeenText:
-	text "我是為了寶可夢"
-	line "才走這麼遠的！"
+	text "I came this far"
+	line "for #MON!"
 	done
 
 TrainerRockTunnel1FG1PicnickerBBeatenText:
-	text "我的寶可夢"
-	line "都倒下了！"
+	text "I'm"
+	line "out of #MON!"
 	done
 
 TrainerRockTunnel1FG1PicnickerBAfterText:
-	text "你看起來明明"
-	line "可愛又無害的！"
+	text "You looked cute"
+	line "and harmless!"
 	done
 
 TrainerRockTunnel1FG1PicnickerCSeenText:
-	text "你有寶可夢！"
-	line "我們開始吧！"
+	text "You have #MON!"
+	line "Let's start!"
 	done
 
 TrainerRockTunnel1FG1PicnickerCBeatenText:
-	text "你"
-	line "玩得真狠！"
+	text "You"
+	line "play hard!"
 	done
 
 TrainerRockTunnel1FG1PicnickerCAfterText:
-	text "呼！我全身"
-	line "都是汗了！"
+	text "Whew! I'm all"
+	line "sweaty now!"
 	done
 
 RockTunnel1FG1SignText:
-	text "岩山隧道"
-	line "華藍市－紫苑鎮"
+	text "ROCK TUNNEL"
+	line "CERULEAN CITY -"
+	cont "LAVENDER TOWN"
 	done
 RockTunnel1FGen1_MapEvents:
 	db 0, 0 ; filler

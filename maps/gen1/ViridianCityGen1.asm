@@ -96,93 +96,106 @@ ViridianCityG1TrainerTips2:
 	jumptext ViridianCityG1TrainerTips2Text
 
 ViridianCityG1Youngster1Text:
-	text "你腰上掛著"
-	line "寶貝球！"
-	para "原來你也有"
-	line "寶可夢啊！"
-	para "能隨時隨地帶著"
-	line "寶可夢真棒！"
+	text "Those # BALLs"
+	line "at your waist!"
+	para "You have #MON!"
+	para "It's great that"
+	line "you can carry and"
+	cont "use #MON"
+	cont "anytime, anywhere!"
 	done
 
 ViridianCityG1GymClosedText:
-	text "這間寶可夢道館"
-	line "一直都沒開。"
-	para "不知道館主"
-	line "是誰呢？"
+	text "This #MON GYM"
+	line "is always closed."
+	para "I wonder who the"
+	line "LEADER is?"
 	done
 
 ViridianCityG1LeaderReturnedText:
-	text "常磐道館的館主"
-	line "回來了！"
+	text "VIRIDIAN GYM's"
+	line "LEADER returned!"
 	done
 
 ViridianCityG1CaterpillarQuestionText:
-	text "你想知道兩種"
-	line "毛蟲寶可夢的"
-	cont "差別嗎？"
+	text "You want to know"
+	line "about the 2 kinds"
+	cont "of caterpillar"
+	cont "#MON?"
 	done
 
 ViridianCityG1OkThenText:
-	text "喔，好吧！"
+	text "Oh, OK then!"
 	done
 
 ViridianCityG1CaterpillarAnswerText:
-	text "綠毛蟲沒有毒，"
-	line "但獨角蟲有毒。"
-	para "小心牠的"
-	line "毒針喔！"
+	text "CATERPIE has no"
+	line "poison, but WEEDLE"
+	cont "does."
+	para "Watch out for its"
+	line "POISON STING!"
 	done
 
 ViridianCityG1GirlCoffeeText:
-	text "唉呀爺爺！"
-	line "別那麼兇嘛！"
-	para "他還沒喝到"
-	line "早上的咖啡。"
+	text "Oh Grandpa! Don't"
+	line "be so mean!"
+	para "He hasn't had his"
+	line "coffee yet."
 	done
 
 ViridianCityG1GirlForestText:
-	text "我要去尼比市"
-	line "買東西時，"
-	para "都得穿過常磐"
-	line "森林的小路。"
+	text "When I go shop in"
+	line "PEWTER CITY,"
+	para "I have to take the"
+	line "winding trail in"
+	cont "VIRIDIAN FOREST."
 	done
 
 ViridianCityG1PrivatePropertyText:
-	text "這裡不准過去！"
-	para "這是私人土地！"
+	text "You can't go"
+	line "through here!"
+	para "This is private"
+	line "property!"
 	done
 
 ViridianCityG1HadMyCoffeeText:
-	text "啊，喝過咖啡"
-	line "精神好多了！"
-	para "可以過去喔！"
-	line "剛才真抱歉。"
-	para "你帶著圖鑑嘛。"
-	line "要多捉寶可夢"
-	cont "把它填滿喔！"
+	text "Ahh, I've had my"
+	line "coffee now and I"
+	cont "feel great!"
+	para "Sure, you can go"
+	line "through! Sorry I"
+	cont "was rude!"
+	para "I see you're using"
+	line "a #DEX. Catch"
+	cont "lots of #MON to"
+	cont "fill it up!"
 	done
 
 ViridianCityG1GymLockedText:
-	text "道館的門"
-	line "鎖住了……"
+	text "The GYM's doors"
+	line "are locked..."
 	done
 
 ViridianCityG1TrainerTips1Text:
-	text "訓練家小提示"
-	para "多捉一些寶可夢，"
-	line "充實你的收藏！"
-	para "寶可夢越多，"
-	line "對戰就越輕鬆！"
+	text "TRAINER TIPS"
+	para "Catch #MON and"
+	line "expand your"
+	cont "collection!"
+	para "The more you have,"
+	line "the easier it is"
+	cont "to fight!"
 	done
 
 ViridianCityG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "寶可夢的招式"
-	line "受招式點數ＰＰ"
-	cont "限制。"
-	para "要恢復ＰＰ，"
-	line "就讓寶可夢在"
-	cont "寶可夢中心休息！"
+	text "TRAINER TIPS"
+	para "The battle moves"
+	line "of #MON are"
+	cont "limited by their"
+	cont "PP."
+	para "To replenish PP,"
+	line "rest your #MON"
+	cont "at a #MON"
+	cont "CENTER!"
 	done
 
 ViridianCityGen1_MapEvents:

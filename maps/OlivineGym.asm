@@ -93,94 +93,106 @@ OlivineGymStatue:
 	jumpstd GymStatue2Script
 
 Jasmine_SteelTypeIntro:
-	text "……謝謝你在燈塔"
-	line "幫了我大忙……"
+	text "…Thank you for"
+	line "your help at the"
+	cont "LIGHTHOUSE…"
 
-	para "不過現在情況不同"
-	line "了，請容我重新"
-	cont "自我介紹。"
+	para "But this is dif-"
+	line "ferent. Please"
 
-	para "我是道館館主阿蜜"
-	line "擅長鋼屬性。"
+	para "allow me to intro-"
+	line "duce myself."
 
-	para "……你知道鋼屬性"
-	line "嗎？"
+	para "I am JASMINE, a"
+	line "GYM LEADER. I use"
+	cont "the steel-type."
 
-	para "那是最近才剛被"
-	line "發現的新屬性。"
+	para "…Do you know about"
+	line "the steel-type?"
 
-	para "……那個……"
-	line "可以開始了嗎？"
+	para "It's a type that"
+	line "was only recently"
+	cont "discovered."
+
+	para "…Um… May I begin?"
 	done
 
 Jasmine_BetterTrainer:
-	text "……無論是實力"
-	line "還是溫柔的心，"
-	cont "你都比我更優秀。"
+	text "…You are a better"
+	line "trainer than me,"
 
-	para "依照聯盟的規定，"
-	line "我要把這枚徽章"
-	cont "頒發給你。"
+	para "in both skill and"
+	line "kindness."
+
+	para "In accordance with"
+	line "LEAGUE rules, I"
+
+	para "confer upon you"
+	line "this BADGE."
 	done
 
 Text_ReceivedMineralBadge:
-	text "<PLAYER>獲得了"
-	line "鋼鐵徽章！"
+	text "<PLAYER> received"
+	line "MINERALBADGE."
 	done
 
 Jasmine_BadgeSpeech:
-	text "鋼鐵徽章能提升"
-	line "寶可夢的防禦力。"
+	text "MINERALBADGE"
+	line "raises #MON's"
+	cont "DEFENSE."
 
-	para "……那個……"
-	line "這個也請你收下……"
+	para "…Um… Please take"
+	line "this too…"
 	done
 
 Text_ReceivedTM09: ; unreferenced
-	text "<PLAYER>獲得了"
-	line "招式學習器09！"
+	text "<PLAYER> received"
+	line "TM09."
 	done
 
 Jasmine_IronTailSpeech:
-	text "……用那個招式"
-	line "學習器，可以教"
-	cont "寶可夢學會鐵尾。"
+	text "…You could use"
+	line "that TM to teach"
+	cont "IRON TAIL."
 	done
 
 Jasmine_GoodLuck:
-	text "那個……我不太會"
-	line "表達，總之……"
-	cont "祝你順利……"
+	text "Um… I don't know"
+	line "how to say this,"
+	cont "but good luck…"
 	done
 
 OlivineGymGuideText:
-	text "阿蜜擅長的是最新"
-	line "發現的鋼屬性。"
+	text "JASMINE uses the"
+	line "newly discovered"
+	cont "steel-type."
 
-	para "老實說我對這個"
-	line "屬性也不太熟呢。"
+	para "I don't know very"
+	line "much about it."
 	done
 
 OlivineGymGuideWinText:
-	text "真是太精彩了！"
+	text "That was awesome."
 
-	para "鋼屬性啊……"
+	para "The steel-type,"
+	line "huh?"
 
-	para "這可真是與未知"
-	line "屬性的近距離接觸"
-	cont "呢！"
+	para "That was a close"
+	line "encounter of an"
+	cont "unknown kind!"
 	done
 
 OlivineGymGuidePreText:
-	text "道館館主阿蜜"
-	line "現在在燈塔那裡。"
+	text "JASMINE, the GYM"
+	line "LEADER, is at the"
+	cont "LIGHTHOUSE."
 
-	para "她一直在照顧"
-	line "生病的寶可夢。"
+	para "She's been tending"
+	line "to a sick #MON."
 
-	para "強大的訓練家也"
-	line "必須擁有一顆溫柔"
-	cont "的心啊。"
+	para "A strong trainer"
+	line "has to be compas-"
+	cont "sionate."
 	done
 
 OlivineGym_MapEvents:

@@ -21,19 +21,21 @@ VFSouthGateTwinScript:
 	jumptextfaceplayer VFSouthGateTwinText
 
 VFSouthGateGirlText:
-	text "你要去常磐森林"
-	line "嗎？小心喔，"
-	para "那裡是天然的"
-	line "迷宮！"
+	text "Many #MON live"
+	line "only in forests "
+	cont "and caves."
+	para "You need to look"
+	line "everywhere to get"
+	cont "different kinds!"
 	done
 
 VFSouthGateTwinText:
-	text "要捉新種類的"
-	line "寶可夢，就得"
-	cont "到處走走。"
-	para "常磐森林外面"
-	line "也有別種寶可夢"
-	cont "喔！"
+	text "Have you noticed"
+	line "the bushes on the"
+	cont "roadside?"
+	para "They can be cut"
+	line "down by a special"
+	cont "#MON move."
 	done
 
 ViridianForestSouthGate_MapEvents:
@@ -72,18 +74,19 @@ VFNorthGateGrampsScript:
 	jumptextfaceplayer VFNorthGateGrampsText
 
 VFNorthGateSuperNerdText:
-	text "很多寶可夢只住在"
-	line "森林和洞窟裡。"
-	para "要到處找找，才能"
-	line "捉到不同種類！"
+	text "Are you going to"
+	line "VIRIDIAN FOREST?"
+	cont "Be careful, it's"
+	cont "a natural maze!"
 	done
 
 VFNorthGateGrampsText:
-	text "你注意到路邊的"
-	line "小樹了嗎？"
-	para "用特殊的寶可夢"
-	line "招式就能把它們"
-	cont "砍掉喔。"
+	text "You have to roam"
+	line "far to get new"
+	cont "kinds of #MON."
+	para "Look for other"
+	line "types outside of"
+	cont "VIRIDIAN FOREST."
 	done
 
 ViridianForestNorthGate_MapEvents:

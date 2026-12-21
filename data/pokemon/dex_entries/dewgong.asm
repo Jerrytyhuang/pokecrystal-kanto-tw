@@ -1,10 +1,10 @@
-	db "海獅@" ; species name
-	dw 17, 1200 ; height (dm), weight (hg)
+	db "SEA LION@" ; species name
+	dw 507, 2650 ; height, weight
 
-	db   "白天會在淺海的"
-	next "海底睡覺休息，"
-	next "到了氣溫寒冷的"
+	db   "It sleeps under"
+	next "shallow ocean"
+	next "waters during the"
 
-	page "夜晚就會醒過來，"
-	next "在海中游動並"
-	next "尋找食物。@"
+	page "day, then looks"
+	next "for food at night"
+	next "when it's cold.@"

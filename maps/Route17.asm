@@ -66,66 +66,68 @@ Route17HiddenMaxElixer:
 	hiddenitem MAX_ELIXER, EVENT_ROUTE_17_HIDDEN_MAX_ELIXER
 
 BikerRileySeenText:
-	text "喂，你！你是從"
-	line "城都來的吧？"
+	text "Hey, you! You're"
+	line "from JOHTO, huh?"
 	done
 
 BikerRileyBeatenText:
-	text "哇，你挺厲害的！"
+	text "Whoa, you kick!"
 	done
 
 BikerRileyAfterBattleText:
-	text "別太囂張啊，"
-	line "城都來的小子！"
+	text "Don't get cocky,"
+	line "you JOHTO punk!"
 	done
 
 BikerJoelSeenText:
-	text "哇，這輛自行車"
-	line "真酷啊！"
+	text "Wow. That's a cool"
+	line "BICYCLE!"
 	done
 
 BikerJoelBeatenText:
-	text "原來你不是只有"
-	line "外表酷而已…"
+	text "But you don't just"
+	line "look cool…"
 	done
 
 BikerJoelAfterBattleText:
-	text "我雖然看起來酷，"
-	line "但實力太弱，"
-	cont "其實一點也不酷。"
+	text "I look cool, but"
+	line "I'm weak, so I'm"
+	cont "not really cool."
 
-	para "我得更努力訓練…"
+	para "I have to train"
+	line "harder…"
 	done
 
 BikerGlennSeenText:
-	text "嘿！要不要來場"
-	line "速度對決？"
+	text "Hey! Want to have"
+	line "a speed battle?"
 	done
 
 BikerGlennBeatenText:
-	text "天啊！你的加速力"
-	line "太猛了吧！"
+	text "Yikes! You've got"
+	line "awesome torque!"
 	done
 
 BikerGlennAfterBattleText:
-	text "在自行車道上"
-	line "放開雙手騎車"
-	cont "才是帥氣！"
+	text "Hands-free riding"
+	line "is considered cool"
+	cont "on CYCLING ROAD."
 	done
 
 BikerCharlesSeenText:
-	text "我們是無所畏懼的"
-	line "公路之星！"
+	text "We're fearless"
+	line "highway stars!"
 	done
 
 BikerCharlesBeatenText:
-	text "啊喔！撞車起火"
-	line "啦！"
+	text "Arrrgh! Crash and"
+	line "burn!"
 	done
 
 BikerCharlesAfterBattleText:
-	text "魯莽駕駛會發生"
-	line "事故的！慢點騎！"
+	text "Reckless driving"
+	line "causes accidents!"
+	cont "Take it easy!"
 	done
 
 Route17_MapEvents:

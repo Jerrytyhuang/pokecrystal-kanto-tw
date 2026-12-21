@@ -1,10 +1,10 @@
-	db "長鼻@" ; species name
-	dw 5, 335 ; height (dm), weight (hg)
+	db "LONG NOSE@" ; species name
+	dw 108, 740 ; height, weight
 
-	db   "在清晨幾乎沒有人"
-	next "煙的寧靜時分，"
-	next "會來到水邊的岸上"
+	db   "During the desert-"
+	next "ed morning hours,"
+	next "it comes ashore"
 
-	page "並靈巧地用長鼻子"
-	next "吸水往身上噴灑，"
-	next "痛快地洗個澡。@"
+	page "where it deftly"
+	next "uses its trunk to"
+	next "take a shower.@"

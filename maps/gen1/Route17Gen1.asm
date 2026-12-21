@@ -77,190 +77,188 @@ Route17G1AlwaysOnBikeCallback:
 	endcallback
 
 TrainerRoute17G1ASeenText:
-	text "跟小孩打架"
-	line "又賺不到錢！"
+	text "There's no money"
+	line "in fighting kids!"
 	done
 
 TrainerRoute17G1ABeatenText:
-	text "燃燒"
-	line "殆盡了！"
+	text "Burned out!"
 	done
 
 TrainerRoute17G1AAfterText:
-	text "自行車道上"
-	line "掉了很多"
-	cont "好東西喔！"
+	text "Good stuff is"
+	line "lying around on"
+	cont "CYCLING ROAD!"
 	done
 
 TrainerRoute17G1BSeenText:
-	text "你想幹嘛，"
-	line "小鬼？"
+	text "What do you want,"
+	line "kiddo?"
 	done
 
 TrainerRoute17G1BBeatenText:
-	text "嗚呼！"
+	text "Whoo!"
 	done
 
 TrainerRoute17G1BAfterText:
-	text "我用肚子就能"
-	line "把你撞飛！"
+	text "I could belly-bump"
+	line "you outta here!"
 	done
 
 TrainerRoute17G1CSeenText:
-	text "你要去"
-	line "淺紅市嗎？"
+	text "You heading to"
+	line "FUCHSIA?"
 	done
 
 TrainerRoute17G1CBeatenText:
-	text "翻車"
-	line "爆炸！"
+	text "Crash and burn!"
 	done
 
 TrainerRoute17G1CAfterText:
-	text "我最愛"
-	line "衝下坡了！"
+	text "I love racing"
+	line "downhill!"
 	done
 
 TrainerRoute17G1DSeenText:
-	text "我們是飆車族！"
-	line "公路之星！"
+	text "We're BIKERs!"
+	line "Highway stars!"
 	done
 
 TrainerRoute17G1DBeatenText:
-	text "冒煙了！"
+	text "Smoked!"
 	done
 
 TrainerRoute17G1DAfterText:
-	text "你在尋找"
-	line "冒險嗎？"
+	text "Are you looking"
+	line "for adventure?"
 	done
 
 TrainerRoute17G1ESeenText:
-	text "讓霹靂電球"
-	line "電你一下！"
+	text "Let VOLTORB"
+	line "electrify you!"
 	done
 
 TrainerRoute17G1EBeatenText:
-	text "被接地"
-	line "了！"
+	text "Grounded out!"
 	done
 
 TrainerRoute17G1EAfterText:
-	text "我的霹靂電球"
-	line "是在廢棄的"
-	cont "發電廠抓到的。"
+	text "I got my VOLTORB"
+	line "at the abandoned"
+	cont "POWER PLANT."
 	done
 
 TrainerRoute17G1FSeenText:
-	text "我的寶可夢"
-	line "都不進化！"
-	cont "為什麼？"
+	text "My #MON won't"
+	line "evolve! Why?"
 	done
 
 TrainerRoute17G1FBeatenText:
-	text "可惡，"
-	line "你！"
+	text "Why, you!"
 	done
 
 TrainerRoute17G1FAfterText:
-	text "也許有些寶可夢"
-	line "需要用進化之石"
-	cont "才能進化。"
+	text "Maybe some #MON"
+	line "need element"
+	cont "STONES to evolve."
 	done
 
 TrainerRoute17G1GSeenText:
-	text "我需要"
-	line "運動一下！"
+	text "I need a little"
+	line "exercise!"
 	done
 
 TrainerRoute17G1GBeatenText:
-	text "呼！"
-	line "練得真爽！"
+	text "Whew! Good"
+	line "workout!"
 	done
 
 TrainerRoute17G1GAfterText:
-	text "我一定"
-	line "瘦了不少！"
+	text "I'm sure I lost"
+	line "weight there!"
 	done
 
 TrainerRoute17G1HSeenText:
-	text "當個叛逆者吧！"
+	text "Be a rebel!"
 	done
 
 TrainerRoute17G1HBeatenText:
-	text "啊啊啊！"
+	text "Aaaargh!"
 	done
 
 TrainerRoute17G1HAfterText:
-	text "要隨時準備好"
-	line "為信念而戰！"
+	text "Be ready to fight"
+	line "for your beliefs!"
 	done
 
 TrainerRoute17G1ISeenText:
-	text "好棒的自行車！"
-	line "騎起來怎樣？"
+	text "Nice BIKE! How's"
+	line "it handle?"
 	done
 
 TrainerRoute17G1IBeatenText:
-	text "可惡！"
+	text "Shoot!"
 	done
 
 TrainerRoute17G1IAfterText:
-	text "斜坡讓方向"
-	line "很難控制！"
+	text "The slope makes it"
+	line "hard to steer!"
 	done
 
 TrainerRoute17G1JSeenText:
-	text "滾開，小鬼！"
-	line "我累死了！"
+	text "Get lost kid! I'm"
+	line "bushed!"
 	done
 
 TrainerRoute17G1JBeatenText:
-	text "你滿意了"
-	line "吧？"
+	text "Are you satisfied?"
 	done
 
 TrainerRoute17G1JAfterText:
-	text "我要去"
-	line "睡一下……"
+	text "I need to catch a"
+	line "few Zs..."
 	done
 
 Route17G1NoticeSign1Text:
-	text "是告示！"
-	para "小心路上"
-	line "被丟棄的道具！"
+	text "It's a notice!"
+	para "Watch out for"
+	line "discarded items!"
 	done
 
 Route17G1TrainerTips1Text:
-	text "訓練家小提示"
-	para "每隻寶可夢"
-	line "都是獨一無二的。"
-	para "即使屬性和等級"
-	line "相同，成長的"
-	cont "速度也不同。"
+	text "TRAINER TIPS"
+	para "All #MON are"
+	line "unique."
+	para "Even #MON of"
+	line "the same type and"
+	cont "level grow at"
+	cont "different rates."
 	done
 
 Route17G1TrainerTips2Text:
-	text "訓練家小提示"
-	para "在斜坡上按Ａ鈕"
-	line "或Ｂ鈕，就可以"
-	cont "停在原地。"
+	text "TRAINER TIPS"
+	para "Press the A or B"
+	line "Button to stay in"
+	cont "place while on a"
+	cont "slope."
 	done
 
 Route17G1SignText:
-	text "１７號道路"
-	line "玉虹市－淺紅市"
+	text "ROUTE 17 CELADON"
+	line "CITY - FUCHSIA"
+	cont "CITY"
 	done
 
 Route17G1NoticeSign2Text:
-	text "是告示！"
-	para "別丟掉比賽，"
-	line "丟精靈球吧！"
+	text "It's a notice!"
+	para "Don't throw the"
+	line "game, throw #"
+	cont "BALLs instead!"
 	done
 
 Route17G1CyclingRoadEndsSignText:
-	text "自行車道"
-	line "斜坡到此結束！"
+	text "CYCLING ROAD Slope"
+	line "ends here!"
 	done
 Route17Gen1_MapEvents:
 	db 0, 0 ; filler

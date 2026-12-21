@@ -1,59 +1,60 @@
 BeverlyAskNumber1Text:
-	text "你的瑪力露真是可"
-	line "愛又討人喜歡！"
+	text "Your MARILL is so"
+	line "cute and adorable!"
 
-	para "你一定跟我一樣超"
-	line "喜歡寶可夢吧！"
+	para "You love #MON"
+	line "just like I do!"
 
-	para "要不要交換電話號"
-	line "碼呢？"
+	para "Want to trade"
+	line "phone numbers?"
 
-	para "一起聊天一定會很"
-	line "開心的！"
+	para "Let's chat! It'll"
+	line "be so much fun!"
 	done
 
 BeverlyAskNumber2Text:
-	text "你的瑪力露真是可"
-	line "愛又討人喜歡！"
+	text "Your MARILL is so"
+	line "cute and adorable!"
 
-	para "我們一起聊天一定"
-	line "會很開心。"
+	para "We should chat, it"
+	line "will be fun."
 
-	para "可以給我你的電話"
-	line "號碼嗎？"
+	para "Can I have your"
+	line "phone number?"
 	done
 
 BeverlyNumberAcceptedText:
-	text "老實說，我也好想"
-	line "要一隻瑪力露。"
+	text "To be honest, I"
+	line "want a MARILL."
 
-	para "不過有可愛的布魯"
-	line "陪著我也滿足了。"
+	para "But I make do with"
+	line "my cute SNUBBULL."
 	done
 
 BeverlyNumberDeclinedText:
-	text "喔……真令人失望"
-	line "……"
+	text "Oh… That's"
+	line "disappointing…"
 
-	para "再見了，瑪力露…"
+	para "Goodbye, MARILL…"
 	done
 
 BeverlyPhoneFullText:
-	text "咦？你的電話簿容"
-	line "量已經滿了呢。"
+	text "Oh? Your phone's"
+	line "memory is full."
 	done
 
 BeverlyGiftText:
-	text "啊？是<PLAYER>嗎"
-	line "？我在這裡等你呢"
+	text "Oh? <PLAYER>? "
+	line "I waited here for"
 
-	para "。我帶了一點小禮"
-	line "物給你。"
+	para "you. I brought you"
+	line "a little gift."
 	done
 
 BeverlyPackFullText:
-	text "咦？你的包包滿了"
-	line "呢。"
+	text "Oh?"
+	line "You have no room."
 
-	para "晚點再過來拿吧。"
+	para "Please come back"
+	line "for it later."
 	done

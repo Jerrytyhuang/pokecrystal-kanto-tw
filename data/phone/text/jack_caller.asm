@@ -1,164 +1,193 @@
 JackIntelligenceKeepsRisingText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "智商越來越高了，"
-	cont "搞不好比你的還要"
-	cont "聰明喔！"
+	text "'s"
+	line "intelligence keeps"
+
+	para "rising. It might"
+	line "be smarter than"
+	cont "yours!"
 	done
 
 JackDefeatedMonText:
-	text "前幾天，我輕鬆打"
-	line "倒了一隻@"
+	text "The other day, I"
+	line "easily defeated a"
+	cont "@"
 	text_ram wStringBuffer4
-	text "。"
+	text "."
 
-	para "看來跟你交流對戰"
-	line "訣竅開始見效了呢"
-	cont "。"
+	para "I think swapping"
+	line "tips with you is"
+	cont "starting to help."
 	done
 
 JackLostAMonText:
-	text "喔，聽我說。我只"
-	line "差一點點就能收服"
-	cont "@"
-	text_ram wStringBuffer4
-	text "了。"
+	text "Oh, and listen."
+	line "I missed catching"
 
-	para "如果我事先多查點"
-	line "資料，一定就能抓"
-	cont "到牠了……"
+	para "a @"
+	text_ram wStringBuffer4
+	text " by"
+	line "just a tiny bit."
+
+	para "If I'd been a bit"
+	line "more informed, I'm"
+
+	para "sure I would've"
+	line "caught it…"
 	done
 
 JackBattleRematchText:
-	text "要來對戰嗎？讓我"
-	line "示範什麼叫有邏輯"
-	cont "的對戰吧。"
+	text "Do you want to"
+	line "battle? I'll show"
 
-	para "我會在@"
+	para "you how to battle"
+	line "logically."
+
+	para "I'll be in"
+	line "@"
 	text_ram wStringBuffer5
-	text "。"
+	text "."
 
-	para "如果在附近的話就"
-	line "叫我一聲吧。"
+	para "Give me a shout if"
+	line "you're nearby."
 	done
 
 JackHangUpText:
-	text "回頭見！"
+	text "See you later!"
 	done
 
 JackThunderTriviaText:
-	text "你知道嗎？"
+	text "Did you know?"
 
-	para "下雨天的時候，「"
-	line "打雷」可是必定命"
-	cont "中的喔。"
+	para "When it's raining,"
+	line "THUNDER is sure to"
+	cont "strike."
 	done
 
 JackRolloutTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "先使用「變圓」的"
-	line "話，「滾動」的威"
-	cont "力會大幅提升喔。"
+	para "If you use DEFENSE"
+	line "CURL, ROLLOUT's"
+
+	para "power goes way up"
+	line "past normal."
 	done
 
 JackSolarbeamTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "陽光強烈的時候，"
-	line "「日光束」不需要"
-	cont "蓄力就能直接使出"
-	cont "喔。"
+	para "If the sunlight is"
+	line "harsh, SOLARBEAM"
+
+	para "doesn't need to be"
+	line "charged up."
 	done
 
 JackStompTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "如果對手使用了「"
-	line "變小」，你的「踩"
-	cont "踏」威力會變強喔"
-	cont "。"
+	para "If the opponent"
+	line "uses MINIMIZE,"
+
+	para "your STOMP becomes"
+	line "more powerful."
 	done
 
 JackGustTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "對手在「飛翔」時"
-	line "，你的「起風」威"
-	cont "力會大幅提升喔。"
+	para "If your opponent"
+	line "is FLYing, your"
+
+	para "GUST becomes much"
+	line "more powerful."
 	done
 
 JackTwisterTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "對手在「飛翔」時"
-	line "，你的「龍捲風」"
-	cont "威力會變強喔。"
+	para "If your opponent"
+	line "is FLYing, your"
+
+	para "TWISTER becomes"
+	line "more powerful."
 	done
 
 JackEarthquakeTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "對手使用「挖洞」"
-	line "時，你的「地震」"
-	cont "威力會變強喔。"
+	para "If your opponent"
+	line "uses DIG, your"
+
+	para "EARTHQUAKE becomes"
+	line "more powerful."
 	done
 
 JackMagnitudeTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "對手使用「挖洞」"
-	line "時，你的「震級」"
-	cont "威力會變強喔。"
+	para "If your opponent"
+	line "uses DIG, your"
+
+	para "MAGNITUDE becomes"
+	line "more powerful."
 	done
 
 JackSandstormTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "岩石、地面和鋼屬"
-	line "性的寶可夢不會受"
-	cont "到「沙暴」傷害喔"
-	cont "。"
+	para "The rock, ground"
+	line "and steel types"
+
+	para "can't be hurt by"
+	line "SANDSTORM."
 	done
 
 JackSunnyDayTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "陽光強烈的時候，"
-	line "水屬性招式的威力"
-	cont "會大幅減弱喔。"
+	para "If the sunlight is"
+	line "harsh, water-type"
+
+	para "moves become much"
+	line "weaker."
 	done
 
 JackRainDanceTriviaText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "下雨天的時候，火"
-	line "屬性招式的威力會"
-	cont "比平常弱很多喔。"
+	para "When it's raining,"
+	line "fire-type moves"
+
+	para "become much weaker"
+	line "than usual."
 	done
 
 JackHeardSomeGreatTipsText:
-	text "我朋友聽說了一些"
-	line "超棒的訣竅。"
+	text "My friend heard"
+	line "some great tips."
 
-	para "他待會要告訴我。"
+	para "He's going to let"
+	line "me in on some."
 
-	para "等他跟我說了，我"
-	line "就馬上打電話轉告"
-	cont "你。"
+	para "When he tells me,"
+	line "I'll call right"
+	cont "away and tell you."
 	done
 
 JackReminderText:
-	text "嘿，<PLAY_G>！"
+	text "Hey, <PLAY_G>!"
 
-	para "你還記得我們的約"
-	line "定嗎？"
+	para "Do you remember"
+	line "your promise?"
 
-	para "我們得趕快對戰一"
-	line "場！"
+	para "We have to battle"
+	line "soon!"
 
-	para "我會在@"
+	para "I'll be at"
+	line "@"
 	text_ram wStringBuffer5
-	text "。"
+	text "."
 	done

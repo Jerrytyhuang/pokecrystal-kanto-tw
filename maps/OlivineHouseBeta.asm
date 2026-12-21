@@ -25,13 +25,16 @@ OlivineHouseBetaBookshelf2:
 	jumpstd MagazineBookshelfScript
 
 OlivineHouseBetaTeacherText:
-	text "我的寶可夢生病時，"
-	line "圓朱市的藥師幫我"
-	cont "配了藥呢。"
+	text "When my #MON"
+	line "got sick, the"
+
+	para "PHARMACIST in"
+	line "ECRUTEAK made some"
+	cont "medicine for me."
 	done
 
 OlivineHouseBetaRhydonText:
-	text "鑽角犀獸：吼哦！"
+	text "RHYDON: Gugooh!"
 	done
 
 OlivineHouseBeta_MapEvents:

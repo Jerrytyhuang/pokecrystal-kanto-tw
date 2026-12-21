@@ -1,10 +1,10 @@
-	db "親子@" ; species name
-	dw 22, 800 ; height (dm), weight (hg)
+	db "PARENT@" ; species name
+	dw 703, 1760 ; height, weight
 
-	db   "為了避免在睡覺時"
-	next "不小心壓傷裝在"
-	next "肚子育兒袋裡的"
+	db   "To avoid"
+	next "crushing the"
+	next "baby it carries in"
 
-	page "小寶寶，"
-	next "牠每天晚上總是"
-	next "站著睡覺。@"
+	page "its pouch, it"
+	next "always sleeps"
+	next "standing up.@"

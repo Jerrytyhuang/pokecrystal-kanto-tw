@@ -24,45 +24,51 @@ CeladonDeptStore1FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore1FReceptionistText:
-	text "您好！歡迎光臨"
-	line "玉蟲百貨公司！"
+	text "Hello! Welcome to"
+	line "CELADON DEPT."
+	cont "STORE!"
 
-	para "樓層導覽就貼在"
-	line "牆上喔。"
+	para "The directory is"
+	line "on the wall."
 	done
 
 CeladonDeptStore1FGentlemanText:
-	text "這家百貨公司和"
-	line "滿金市的那一家"
-	cont "是同一家連鎖店。"
+	text "This DEPT.STORE is"
+	line "part of the same"
 
-	para "兩家店還是在同"
-	line "一個時期翻新的。"
+	para "chain as the one"
+	line "in GOLDENROD CITY."
+
+	para "They were both"
+	line "renovated at the"
+	cont "same time."
 	done
 
 CeladonDeptStore1FTeacherText:
-	text "這是我第一次來"
-	line "這裡。"
+	text "This is my first"
+	line "time here."
 
-	para "裡面好大喔……"
+	para "It's so big…"
 
-	para "真擔心會不會"
-	line "迷路。"
+	para "I'm afraid I'll"
+	line "get lost."
 	done
 
 CeladonDeptStore1FDirectoryText:
-	text "1樓 服務櫃台"
+	text "1F: SERVICE"
+	line "    COUNTER"
 
-	para "2樓 訓練家賣場"
+	para "2F: TRAINER'S"
+	line "    MARKET"
 
-	para "3樓 招式學習器"
-	line "    專區"
+	para "3F: TM SHOP"
 
-	para "4樓 賢者禮品"
+	para "4F: WISEMAN GIFTS"
 
-	para "5樓 藥品專區"
+	para "5F: DRUG STORE"
 
-	para "6樓 頂樓廣場"
+	para "6F: ROOFTOP"
+	line "    SQUARE"
 	done
 
 CeladonDeptStore1F_MapEvents:

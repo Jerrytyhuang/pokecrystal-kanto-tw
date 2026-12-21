@@ -11,9 +11,9 @@ UndergroundPathRoute7G1ManScript:
 	jumptextfaceplayer UndergroundPathRoute7G1ManScriptText
 
 UndergroundPathRoute7G1ManScriptText:
-	text "聽說玉虹市附近"
-	line "出現了一隻"
-	cont "愛睡覺的寶可夢。"
+	text "I heard a sleepy"
+	line "#MON appeared"
+	cont "near CELADON CITY."
 	done
 UndergroundPathRoute7Gen1_MapEvents:
 	db 0, 0 ; filler

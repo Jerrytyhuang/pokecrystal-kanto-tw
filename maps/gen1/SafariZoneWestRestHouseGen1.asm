@@ -15,23 +15,23 @@ SafariWestRestG1SilphWorkerFScript:
 	jumptextfaceplayer SafariWestRestG1SilphWorkerFScriptText
 
 SafariWestRestG1ScientistScriptText:
-	text "在狩獵遊戲裡"
-	line "向寶可夢丟石頭，"
-	cont "牠可能會逃跑，"
-	para "不過也會"
-	line "比較好抓。"
+	text "Tossing ROCKs at"
+	line "#MON might make"
+	cont "them run,"
+	para "but they'll be"
+	line "easier to catch."
 	done
 
 SafariWestRestG1CooltrainerMScriptText:
-	text "用誘餌的話，"
-	line "寶可夢會"
-	cont "比較好抓。"
+	text "Using BAIT will"
+	line "make #MON"
+	cont "easier to catch."
 	done
 
 SafariWestRestG1SilphWorkerFScriptText:
-	text "我走了好多路，"
-	line "可是沒看到我想要的"
-	cont "寶可夢。"
+	text "I hiked a lot, but"
+	line "I didn't see any"
+	cont "#MON I wanted."
 	done
 SafariZoneWestRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

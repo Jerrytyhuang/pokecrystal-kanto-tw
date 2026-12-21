@@ -20,46 +20,63 @@ ElmsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 ElmsWifeText:
-	text "嗨，<PLAY_G>！"
-	line "我先生總是"
-	cont "那麼忙，"
-	cont "真希望他沒事。"
-	para "他一投入寶可夢"
-	line "的研究，"
-	cont "連吃飯都會忘記。"
+	text "Hi, <PLAY_G>! My"
+	line "husband's always"
+
+	para "so busy--I hope"
+	line "he's OK."
+
+	para "When he's caught"
+	line "up in his #MON"
+
+	para "research, he even"
+	line "forgets to eat."
 	done
 
 ElmsSonText:
-	text "等我長大了，"
-	line "我要幫爸爸的忙！"
-	para "我要成為很厲害的"
-	line "寶可夢博士！"
+	text "When I grow up,"
+	line "I'm going to help"
+	cont "my dad!"
+
+	para "I'm going to be a"
+	line "great #MON"
+	cont "professor!"
 	done
 
 ElmsHouseLabFoodText: ; unreferenced
-	text "這裡有一些食物。"
-	line "應該是研究所"
-	cont "要用的吧。"
+	text "There's some food"
+	line "here. It must be"
+	cont "for the LAB."
 	done
 
 ElmsHousePokemonFoodText: ; unreferenced
-	text "這裡有一些食物。"
-	line "應該是給寶可夢"
-	cont "吃的吧。"
+	text "There's some food"
+	line "here. This must be"
+	cont "for #MON."
 	done
 
 ElmsHousePCText:
-	text "寶可夢。"
-	line "牠們從哪裡來？"
-	para "又要往哪裡去？"
-	para "為什麼從來沒有人"
-	line "見過寶可夢出生？"
-	para "我想知道！"
-	line "我要把一生奉獻給"
-	cont "寶可夢的研究！"
-	para "……"
-	para "這是空木博士的"
-	line "研究論文的一部分。"
+	text "#MON. Where do"
+	line "they come from? "
+
+	para "Where are they"
+	line "going?"
+
+	para "Why has no one"
+	line "ever witnessed a"
+	cont "#MON's birth?"
+
+	para "I want to know! I"
+	line "will dedicate my"
+
+	para "life to the study"
+	line "of #MON!"
+
+	para "…"
+
+	para "It's a part of"
+	line "PROF.ELM's re-"
+	cont "search papers."
 	done
 
 ElmsHouse_MapEvents:

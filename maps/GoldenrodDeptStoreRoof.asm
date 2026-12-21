@@ -93,86 +93,120 @@ PokeDollVendingMachine:
 	jumptext PokeDollVendingMachineText
 
 GoldenrodDeptStoreRoofPokefanFText:
-	text "呼，逛得好累。"
-	para "我有時候會來頂樓休"
-	line "息一下。"
+	text "Whew, I'm tired."
+
+	para "I sometimes come"
+	line "up to the rooftop"
+
+	para "to take a break"
+	line "from shopping."
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "什麼？誰說大人就不"
-	line "能喜歡這些的？"
-	para "我每天都要來把所有"
-	line "玩偶都收集齊全！"
+	text "Pardon? Who says"
+	line "an adult can't get"
+	cont "into this?"
+
+	para "I'm going to be"
+	line "back every day to"
+
+	para "collect all the"
+	line "dolls!"
 	done
 
 GoldenrodDeptStoreRoofTwinText:
-	text "這裡每隔一段時間就"
-	line "會舉辦特賣會喔。"
+	text "They have bargain"
+	line "sales here every"
+	cont "so often."
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
-	text "喔喔，好厲害！"
+	text "Oh, wow!"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
-	text "可以不要一直打擾我"
-	line "嗎？"
+	text "Will you quit"
+	line "bothering me?"
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "有個東西我好想要，"
-	line "但手頭現金不夠……"
-	para "乾脆把我收集的樹果"
-	line "拿去賣掉算了……"
+	text "There's something"
+	line "I really want, but"
+
+	para "I don't have the"
+	line "necessary cash…"
+
+	para "Maybe I'll sell"
+	line "off the BERRIES"
+	cont "I've collected…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
-	text "哎呀，每樣東西都好"
-	line "便宜喔！"
-	para "我買了太多，包包都"
-	line "塞爆了！"
+	text "Oh, everything is"
+	line "so cheap!"
+
+	para "I bought so much,"
+	line "my PACK's crammed!"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "我的寶可夢總是在關"
-	line "鍵時刻麻痺或中毒……"
-	para "所以我來買點萬靈藥"
-	line "，不知道還有沒有剩"
-	cont "？"
+	text "My #MON always"
+	line "get paralyzed or"
+
+	para "poisoned when the"
+	line "chips are down…"
+
+	para "So I came to buy"
+	line "some FULL HEAL."
+
+	para "I wonder if"
+	line "there's any left?"
 	done
 
 Binoculars1Text:
-	text "用這台望遠鏡可以看"
-	line "到好遠的地方。"
-	para "說不定能看到我家……"
-	line "是那個綠色屋頂的房"
-	cont "子嗎？"
+	text "These binoculars"
+	line "let me see far"
+
+	para "away. Maybe I can"
+	line "see my own house."
+
+	para "Is it the one with"
+	line "the green roof?"
 	done
 
 Binoculars2Text:
-	text "嘿！路上有訓練家在"
-	line "對戰！"
-	para "有隻寶可夢使出了飛"
-	line "葉快刀！"
-	para "看得我都想馬上去對"
-	line "戰了！"
+	text "Hey! Some trainers"
+	line "are battling on"
+	cont "the road!"
+
+	para "A #MON fired a"
+	line "flurry of leaves!"
+
+	para "That makes me feel"
+	line "like battling"
+	cont "right now!"
 	done
 
 Binoculars3Text:
-	text "有個釣客釣到了好多"
-	line "鯉魚王……"
-	para "牠們正在一起躍起！"
-	para "看那水花四濺的樣子"
-	line "！"
+	text "A FISHER caught a"
+	line "lot of MAGIKARP…"
+
+	para "They're SPLASHing"
+	line "at the same time!"
+
+	para "Look at the water"
+	line "going everywhere!"
 	done
 
 PokeDollVendingMachineText:
-	text "是賣寶可夢玩偶的販"
-	line "賣機？"
-	para "投進零錢再轉動轉盤"
-	line "……"
-	para "可是裡面已經快空了"
-	line "……"
+	text "A vending machine"
+	line "for #MON dolls?"
+
+	para "Insert money, then"
+	line "turn the crank…"
+
+	para "But it's almost"
+	line "empty…"
 	done
 
 GoldenrodDeptStoreRoof_MapEvents:

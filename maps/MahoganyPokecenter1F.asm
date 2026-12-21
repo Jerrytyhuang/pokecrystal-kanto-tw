@@ -22,29 +22,33 @@ MahoganyPokecenter1FCooltrainerFScript:
 	jumptextfaceplayer MahoganyPokecenter1FCooltrainerFText
 
 MahoganyPokecenter1FPokefanMText:
-	text "怎麼回事？火箭隊"
-	line "又捲土重來了嗎？"
+	text "What's this? TEAM"
+	line "ROCKET has come"
+	cont "back?"
 
-	para "我在憤怒之湖看到"
-	line "好幾個穿黑衣的"
-	cont "男人……"
+	para "I saw some men in"
+	line "black at LAKE OF"
+	cont "RAGE…"
 	done
 
 MahoganyPokecenter1FYoungsterText:
-	text "我會刻意不讓我的"
-	line "寶可夢太早進化。"
+	text "I stop my #MON"
+	line "from evolving too"
+	cont "early."
 
-	para "等牠們學會特定的"
-	line "招式之後，再讓"
-	cont "牠們進化。"
+	para "I make them learn"
+	line "certain moves be-"
+	cont "fore I let them"
+	cont "evolve."
 	done
 
 MahoganyPokecenter1FCooltrainerFText:
-	text "寶可夢進化之後"
-	line "確實會變強，"
+	text "#MON do become"
+	line "stronger when they"
 
-	para "但學會新招式的"
-	line "速度也會變慢喔。"
+	para "evolve, but they"
+	line "also learn moves"
+	cont "more slowly."
 	done
 
 MahoganyPokecenter1F_MapEvents:

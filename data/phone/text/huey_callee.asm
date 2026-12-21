@@ -1,59 +1,59 @@
 HueyAnswerPhoneText:
-	text "喂，我是"
+	text "Yeah, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "嗯？<PLAYER>，有"
-	line "什麼事嗎？"
+	para "Huh? What's up,"
+	line "<PLAYER>?"
 	done
 
 HueyAnswerPhoneDayText:
-	text "喂，我是"
+	text "Yeah, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "嗯？<PLAYER>，有"
-	line "什麼事嗎？"
+	para "Huh? What's up"
+	line "<PLAYER>?"
 	done
 
 HueyAnswerPhoneNiteText:
-	text "喂，我是"
+	text "Yeah, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "嗯？<PLAYER>，有"
-	line "什麼事嗎？"
+	para "Huh? What's up"
+	line "<PLAYER>?"
 	done
 
 HueyGreetText:
-	text "喲，<PLAYER>！"
-	line "起床了沒？"
+	text "Yo, <PLAYER>!"
+	line "You awake?"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
-	line "最近過得怎樣？"
+	text "!"
+	line "How's it going?"
 	done
 
 HueyGreetDayText:
-	text "喲，<PLAYER>！現"
-	line "在有空嗎？"
+	text "Yo, <PLAYER>! You"
+	line "free right now?"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
-	line "最近過得怎樣？"
+	text "!"
+	line "How's it going?"
 	done
 
 HueyGreetNiteText:
-	text "喲，<PLAYER>！"
-	line "你睡了嗎？"
+	text "Yo, <PLAYER>!"
+	line "Were you asleep?"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
-	line "最近過得怎樣？"
+	text "!"
+	line "How's it going?"
 	done

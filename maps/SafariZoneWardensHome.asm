@@ -32,32 +32,46 @@ WardensHomeBookshelf:
 	jumpstd PictureBookshelfScript
 
 WardensGranddaughterText1:
-	text "我爺爺是狩獵地帶的"
-	line "園長……至少以前是。"
+	text "My grandpa is the"
+	line "SAFARI ZONE WAR-"
+	cont "DEN."
 
-	para "他突然說要去度假，"
-	line "自己一個人出國了。"
+	para "At least he was…"
 
-	para "就這樣把狩獵地帶"
-	line "收起來不經營了。"
+	para "He decided to go"
+	line "on a vacation and"
+
+	para "took off overseas"
+	line "all by himself."
+
+	para "He quit running"
+	line "SAFARI ZONE just"
+	cont "like that."
 	done
 
 WardensGranddaughterText2:
-	text "大家對狩獵地帶休園"
-	line "都很失望，但爺爺"
-	cont "就是這麼固執……"
+	text "Many people were"
+	line "disappointed that"
+
+	para "SAFARI ZONE closed"
+	line "down, but Grandpa"
+	cont "is so stubborn…"
 	done
 
 WardenPhotoText:
-	text "照片裡有位笑瞇瞇的"
-	line "老爺爺，身邊圍滿了"
-	cont "寶可夢。"
+	text "It's a photo of a"
+	line "grinning old man"
+
+	para "who's surrounded"
+	line "by #MON."
 	done
 
 SafariZonePhotoText:
-	text "照片裡是大片草原，"
-	line "還有許多稀有寶可夢"
-	cont "在裡面嬉戲。"
+	text "It's a photo of a"
+	line "huge grassy plain"
+
+	para "with rare #MON"
+	line "frolicking in it."
 	done
 
 SafariZoneWardensHome_MapEvents:

@@ -46,60 +46,68 @@ OlivineLighthouse3FEther:
 	itemball ETHER
 
 BirdKeeperTheoSeenText:
-	text "你來這裡做什麼？"
-	line "只是來看熱鬧的話，"
-	cont "勸你趕快離開！"
+	text "Why are you here?"
+	line "Are you just going"
+
+	para "to gawk? I suggest"
+	line "that you leave!"
 	done
 
 BirdKeeperTheoBeatenText:
-	text "原來你是真心"
-	line "擔心牠啊……"
+	text "You really are"
+	line "concerned…"
 	done
 
 BirdKeeperTheoAfterBattleText:
-	text "到底要怎麼往樓上"
-	line "走啊？"
+	text "How the heck do"
+	line "you go up?"
 
-	para "我也想去看生病的"
-	line "寶可夢，可是怎麼"
-	cont "都上不去……"
+	para "I want to visit"
+	line "the sick #MON,"
+
+	para "but I can't get up"
+	line "there…"
 	done
 
 SailorTerrellSeenText:
-	text "水手可是既溫柔"
-	line "又強壯的。"
-	cont "你呢？"
+	text "Sailors are both"
+	line "kind and strong."
+	cont "How about you?"
 	done
 
 SailorTerrellBeatenText:
-	text "你也既溫柔"
-	line "又強大呢……"
+	text "You are both kind"
+	line "and strong…"
 	done
 
 SailorTerrellAfterBattleText:
-	text "我每次回到淺蔥市"
-	line "都會去參觀道館。"
+	text "Every time I come"
+	line "back to OLIVINE, I"
+	cont "visit the GYM."
 
-	para "不知不覺間，道館"
-	line "館主使用的寶可夢"
-	cont "屬性竟然改變了。"
+	para "The GYM LEADER's"
+	line "#MON type has"
+
+	para "changed without me"
+	line "noticing."
 	done
 
 GentlemanPrestonSeenText:
-	text "我環遊世界鍛鍊"
-	line "寶可夢。請務必與"
-	cont "我對戰一場。"
+	text "I travel the world"
+	line "to train my #-"
+	cont "MON. I wish to"
+	cont "battle with you."
 	done
 
 GentlemanPrestonBeatenText:
-	text "……唉……看來我"
-	line "還得更加精進……"
+	text "…sigh… I must"
+	line "train some more…"
 	done
 
 GentlemanPrestonAfterBattleText:
-	text "阿蜜以前使用的"
-	line "是大岩蛇那樣的"
-	cont "岩石屬性寶可夢呢。"
+	text "JASMINE used to"
+	line "use rock #MON"
+	cont "like ONIX."
 	done
 
 OlivineLighthouse3F_MapEvents:

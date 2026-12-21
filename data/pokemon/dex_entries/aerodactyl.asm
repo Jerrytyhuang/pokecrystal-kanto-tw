@@ -1,10 +1,10 @@
-	db "化石@" ; species name
-	dw 18, 590 ; height (dm), weight (hg)
+	db "FOSSIL@" ; species name
+	dw 511, 1300 ; height, weight
 
-	db   "在遠古時代的"
-	next "天空中，這種寶可夢"
-	next "曾經毫無畏懼地"
+	db   "In prehistoric"
+	next "times, this"
+	next "#MON flew"
 
-	page "自由自在翱翔，"
-	next "是稱霸天空的"
-	next "古代猛禽。@"
+	page "freely and"
+	next "fearlessly through"
+	next "the skies.@"

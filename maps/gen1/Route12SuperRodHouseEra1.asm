@@ -39,40 +39,42 @@ Route12SuperRodG1FishingGuruScript:
 
 
 Route12SuperRodG1AskText:
-	text "我是釣魚大師的"
-	line "弟弟！"
-	para "我超～愛"
-	line "釣魚的！"
-	para "你喜歡釣魚嗎？"
+	text "I'm the FISHING"
+	line "GURU's brother!"
+	para "I simply Looove"
+	line "fishing!"
+	para "Do you like to"
+	line "fish?"
 	done
 
 Route12SuperRodG1YesText:
-	text "太棒了！我喜歡"
-	line "你的作風！"
-	para "拿去釣魚吧，"
-	line "年輕人！"
+	text "Grand! I like your"
+	line "style!"
+	para "Take this and"
+	line "fish, young one!"
 	done
 
 Route12SuperRodG1WayOfLifeText:
-	text "釣魚是一種"
-	line "生活方式！"
-	para "從大海到河川，"
-	line "出發去釣大魚吧！"
+	text "Fishing is a way"
+	line "of life!"
+	para "From the seas to"
+	line "rivers, go out and"
+	cont "land the big one!"
 	done
 
 Route12SuperRodG1NoText:
-	text "唉……"
-	line "真是太令人"
-	cont "失望了……"
+	text "Oh... That's so"
+	line "disappointing..."
 	done
 
 Route12SuperRodG1AfterText:
-	text "你好啊，<PLAYER>！"
-	para "在任何水域都能"
-	line "用厲害釣竿！"
-	para "可以釣到"
-	line "各種不同的"
-	cont "寶可夢。"
+	text "Hello there,"
+	line "<PLAYER>!"
+	para "Use the SUPER ROD"
+	line "in any water!"
+	para "You can catch"
+	line "different kinds of"
+	cont "#MON."
 	done
 Route12SuperRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

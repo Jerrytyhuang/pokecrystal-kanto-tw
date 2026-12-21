@@ -21,39 +21,51 @@ DayOfWeekSiblingsHousePokedexScript:
 	end
 
 DayOfWeekSiblingsHousePokedexText1:
-	text "這裡寫著"
-	line "一些字。"
-	para "要讀嗎？"
+	text "There's something"
+	line "written here."
+
+	para "Read it?"
 	done
 
 DayOfWeekSiblingsHousePokedexText2:
-	text "給弟弟妹妹們："
-	para "我們以服務"
-	line "寶可夢訓練家"
-	cont "為榮。"
-	para "訓練家跟你們"
-	line "說話時，"
-	cont "要送他們有用的"
-	cont "東西喔。"
-	para "愛你們的星琪一"
-	para "要繼續讀嗎？"
+	text "To my brothers and"
+	line "sisters:"
+
+	para "We take pride in"
+	line "serving #MON"
+	cont "trainers."
+
+	para "When trainers talk"
+	line "to you, give them"
+	cont "something useful."
+
+	para "Love,"
+	line "MONICA"
+
+	para "Keep reading?"
 	done
 
 DayOfWeekSiblingsHousePokedexText3:
-	text "星期一 星琪一"
-	line "40號道路"
-	para "星期二 星琪二"
-	line "29號道路"
-	para "星期三 星琪三"
-	line "憤怒之湖"
-	para "星期四 星琪四"
-	line "36號道路"
-	para "星期五 星琪五"
-	line "32號道路"
-	para "星期六 星琪六"
-	line "煙墨市"
-	para "星期日 星琪日"
-	line "37號道路"
+	text "Monday, MONICA"
+	line "ROUTE 40"
+
+	para "Tuesday, TUSCANY"
+	line "ROUTE 29"
+
+	para "Wednesday, WESLEY"
+	line "LAKE OF RAGE"
+
+	para "Thursday, ARTHUR"
+	line "ROUTE 36"
+
+	para "Friday, FRIEDA"
+	line "ROUTE 32"
+
+	para "Saturday, SANTOS"
+	line "BLACKTHORN CITY"
+
+	para "Sunday, SUNNY"
+	line "ROUTE 37"
 	done
 
 DayOfWeekSiblingsHouse_MapEvents:

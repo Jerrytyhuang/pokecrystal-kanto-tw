@@ -250,8 +250,8 @@ Route31MailRecipientScript:
 	end
 
 ReceivedSpearowMailText:
-	db   "黑暗洞穴通往"
-	next "另一條路@"
+	db   "DARK CAVE leads"
+	next "to another road@"
 
 Route31YoungsterScript:
 	jumptextfaceplayer Route31YoungsterText
@@ -275,125 +275,153 @@ Route31PokeBall:
 	itemball POKE_BALL
 
 Route31CooltrainerMText:
-	text "黑暗洞穴……"
-	para "如果有寶可夢"
-	line "能把裡面照亮，"
-	cont "我就想去探險。"
+	text "DARK CAVE…"
+
+	para "If #MON could"
+	line "light it up, I'd"
+	cont "explore it."
 	done
 
 BugCatcherWade1SeenText:
-	text "我抓了好多"
-	line "寶可夢。"
-	cont "跟我對戰吧！"
+	text "I caught a bunch"
+	line "of #MON. Let me"
+	cont "battle with you!"
 	done
 
 BugCatcherWade1BeatenText:
-	text "嗚哇哇哇……"
+	text "Awwwww…"
 	done
 
 BugCatcherWade1AfterText:
-	text "就算身上已經帶著"
-	line "六隻寶可夢，"
-	cont "也還是能抓。"
-	para "抓到的話，"
-	line "會自動送到"
-	cont "盒子裡。"
+	text "You can catch"
+	line "#MON even if"
+
+	para "you have six with"
+	line "you."
+
+	para "If you catch one,"
+	line "it'll go to your"
+	cont "BOX automatically."
 	done
 
 Text_Route31SleepyMan:
-	text "……呼嚕……"
-	line "咦？"
-	para "我今天為了找"
-	line "寶可夢走太遠了。"
-	para "腳好痛，"
-	line "又好睏……"
-	para "如果我是野生"
-	line "寶可夢，"
-	cont "一定很容易抓……"
-	para "……呼呼……"
+	text "… Hnuurg… Huh?"
+
+	para "I walked too far"
+	line "today looking for"
+	cont "#MON."
+
+	para "My feet hurt and"
+	line "I'm sleepy…"
+
+	para "If I were a wild"
+	line "#MON, I'd be"
+	cont "easy to catch…"
+
+	para "…Zzzz…"
 	done
 
 Text_Route31SleepyManGotMail:
-	text "……呼呼……"
-	line "咦？"
-	para "那是什麼？"
-	line "有給我的郵件？"
+	text "…Zzzz… Huh?"
+
+	para "What's that? You"
+	line "have MAIL for me?"
 	done
 
 Text_Route31HandOverMailMon:
-	text "<PLAYER>交出了"
-	line "攜帶郵件的"
-	cont "寶可夢。"
+	text "<PLAYER> handed"
+	line "over the #MON"
+	cont "holding the MAIL."
 	done
 
 Text_Route31ReadingMail:
-	text "我看看……"
-	para "……黑暗洞穴"
-	line "通往另一條路……"
-	para "知道這個"
-	line "真是太好了。"
-	para "謝謝你幫我"
-	line "送來。"
-	para "我朋友人很好，"
-	line "你也很棒！"
-	para "我也想回報你"
-	line "一下！"
-	para "有了！"
-	line "這個送你！"
+	text "Let's see…"
+
+	para "…DARK CAVE leads"
+	line "to another road…"
+
+	para "That's good to"
+	line "know."
+
+	para "Thanks for bring-"
+	line "ing this to me."
+
+	para "My friend's a good"
+	line "guy, and you're"
+	cont "swell too!"
+
+	para "I'd like to do"
+	line "something good in"
+	cont "return too!"
+
+	para "I know! I want you"
+	line "to have this!"
 	done
 
 Text_Route31DescribeNightmare:
-	text "招式學習器50"
-	line "是惡夢。"
-	para "那是會讓睡著的"
-	line "對手不斷減少"
-	cont "ＨＰ的邪惡招式。"
-	para "嗚嗚……"
-	line "好可怕……"
-	para "我可不想"
-	line "做惡夢。"
+	text "TM50 is NIGHTMARE."
+
+	para "It's a wicked move"
+	line "that steadily cuts"
+
+	para "the HP of a sleep-"
+	line "ing enemy."
+
+	para "Ooooh…"
+	line "That's scary…"
+
+	para "I don't want to"
+	line "have bad dreams."
 	done
 
 Text_Route31WrongMail:
-	text "這封郵件"
-	line "不是給我的。"
+	text "This MAIL isn't"
+	line "for me."
 	done
 
 Text_Route31MissingMail:
-	text "這隻寶可夢"
-	line "有什麼特別的？"
-	para "牠身上沒有"
-	line "郵件啊。"
+	text "Why is this #-"
+	line "MON so special?"
+
+	para "It doesn't have"
+	line "any MAIL."
 	done
 
 Text_Route31DeclinedToHandOverMail:
-	text "什麼？"
-	line "你什麼都不要？"
+	text "What? You don't"
+	line "want anything?"
 	done
 
 Text_Route31CantTakeLastMon:
-	text "要是我拿走了"
-	line "那隻寶可夢，"
-	cont "你要用什麼對戰？"
+	text "If I take that"
+	line "#MON from you,"
+
+	para "what are you going"
+	line "to use in battle?"
 	done
 
 Route31YoungsterText:
-	text "我在黑暗洞穴"
-	line "找到了很棒的"
-	cont "寶可夢。"
-	para "我要把牠培育好，"
-	line "去挑戰阿速。"
-	para "他是桔梗市"
-	line "道館的館主。"
+	text "I found a good"
+	line "#MON in DARK"
+	cont "CAVE."
+
+	para "I'm going to raise"
+	line "it to take on"
+	cont "FALKNER."
+
+	para "He's the leader of"
+	line "VIOLET CITY's GYM."
 	done
 
 Route31SignText:
-	text "31號道路"
-	para "桔梗市－吉花市"
+	text "ROUTE 31"
+
+	para "VIOLET CITY -"
+	line "CHERRYGROVE CITY"
 	done
 
 DarkCaveSignText:
-	text "黑暗洞穴"
+	text "DARK CAVE"
 	done
 
 Route31_MapEvents:

@@ -14,17 +14,22 @@ Route36RuinsOfAlphGateGrampsScript:
 	jumptextfaceplayer Route36RuinsOfAlphGateGrampsText
 
 Route36RuinsOfAlphGateOfficerText:
-	text "你不好奇是誰"
-	line "做出那種遺跡的嗎？"
-	cont "又是為了什麼？"
+	text "Don't you wonder"
+	line "who'd make some-"
+	cont "thing like this?"
+	cont "And why?"
 	done
 
 Route36RuinsOfAlphGateGrampsText:
-	text "你有看到路上"
-	line "那棵奇怪的樹嗎？"
-	para "也許就是因為那樣，"
-	line "來阿露福遺跡的人"
-	cont "才變少了。"
+	text "Did you see that"
+	line "strange tree in"
+	cont "the road?"
+
+	para "That may explain"
+	line "why fewer people"
+
+	para "are visiting the"
+	line "RUINS OF ALPH."
 	done
 
 Route36RuinsOfAlphGate_MapEvents:

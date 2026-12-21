@@ -1,10 +1,10 @@
-	db "火馬@" ; species name
-	dw 10, 300 ; height (dm), weight (hg)
+	db "FIRE HORSE@" ; species name
+	dw 303, 660 ; height, weight
 
-	db   "每天藉由跳過越長"
-	next "越高的草叢來進行"
-	next "反覆的跳躍訓練，"
+	db   "Training by"
+	next "jumping over grass"
+	next "that grows longer"
 
-	page "讓牠成為了擁有"
-	next "世界頂級彈跳力的"
-	next "跳躍高手。@"
+	page "every day has made"
+	next "it a world-class"
+	next "jumper.@"

@@ -1,10 +1,10 @@
-	db "鉤爪@" ; species name
-	dw 9, 280 ; height (dm), weight (hg)
+	db "SHARP CLAW@" ; species name
+	dw 211, 620 ; height, weight
 
-	db   "這隻性格狡猾的"
-	next "寶可夢會藏身在"
-	next "黑暗的掩護之下，"
+	db   "This cunning"
+	next "#MON hides"
+	next "under the cover"
 
-	page "靜靜地潛伏等待，"
-	next "伺機向經過的獵物"
-	next "發動突襲。@"
+	page "of darkness,"
+	next "waiting to attack"
+	next "its prey.@"

@@ -1,10 +1,10 @@
-	db "鴨子@" ; species name
-	dw 17, 766 ; height (dm), weight (hg)
+	db "DUCK@" ; species name
+	dw 507, 1690 ; height, weight
 
-	db   "在牠最喜歡的靜謐"
-	next "河川與緩慢流動的"
-	next "清澈湖泊之中，"
+	db   "It swims grace-"
+	next "fully along on the"
+	next "quiet, slow-moving"
 
-	page "總是能看見牠那"
-	next "優雅且從容不迫的"
-	next "游泳姿態。@"
+	page "rivers and lakes"
+	next "of which it is so"
+	next "fond.@"

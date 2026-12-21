@@ -1,64 +1,64 @@
 VanceMonHasBecomeTougherText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "變得更強壯了。"
+	text "'s"
+	line "become tougher."
 
-	para "我們已經順利起飛"
-	line "囉！"
+	para "We've achieved"
+	line "liftoff!"
 	done
 
 VanceDefeatedMonText:
-	text "我們現在可以輕鬆"
-	line "打倒@"
+	text "We can easily beat"
+	line "@"
 	text_ram wStringBuffer4
-	text "了！"
+	text "!"
 
-	para "……咦？你也是嗎"
-	line "？那真是太棒了！"
+	para "…Huh? You too?"
+	line "Isn't that great?"
 	done
 
 VanceLostAMonText:
-	text "不過聽我說，剛才"
-	line "有隻野生的"
-	cont "@"
+	text "But get this, a"
+	line "wild @"
 	text_ram wStringBuffer4
-	text "差點"
-	cont "被我們抓到卻溜了"
-	cont "。"
+	text_start
+	para "just barely eluded"
+	line "us."
 
-	para "我真想用「飛翔」"
-	line "追上去……"
+	para "I wanted to FLY"
+	line "after it…"
 	done
 
 VanceBattleRematchText:
-	text "我現在在"
+	text "Right now, I'm on"
 	line "@"
 	text_ram wStringBuffer5
-	text "。"
+	text "."
 
-	para "就是我們初次見面"
-	line "的地方，記得吧？"
+	para "You know, where I"
+	line "first met you?"
 
-	para "要來對戰嗎？我在"
-	line "這裡等你。"
+	para "Want to battle?"
+	line "I'll wait here."
 	done
 
 VanceHangUpText:
-	text "好，先掰掰囉！"
+	text "OK, bye for now!"
 	done
 
 VanceLookingForwardText:
-	text "我很期待我們的下"
-	line "一場對戰喔！"
+	text "I'll be looking"
+	line "forward to our"
+	cont "next battle!"
 	done
 
 VanceHurryHurryText:
-	text "啊，<PLAY_G>！"
-	line "快點、快點！"
+	text "Oh, <PLAY_G>!"
+	line "Hurry, hurry!"
 
-	para "在@"
+	para "@"
 	text_ram wStringBuffer5
-	text "！"
-	line "快用飛翔過來吧！"
+	text "!"
+	line "FLY over now!"
 	done

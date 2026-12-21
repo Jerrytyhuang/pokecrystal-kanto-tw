@@ -39,40 +39,41 @@ Route15Gate2FG1OaksAideScript:
 
 
 Route15Gate2FG1BinocularsText:
-	text "看了看望遠鏡。"
-	para "看起來像是"
-	line "一座小島！"
+	text "Looked into the"
+	line "binoculars."
+	para "It looks like a"
+	line "small island!"
 	done
 
 Route15Gate2FG1AideAskText:
-	text "嗨！還記得我嗎？"
-	line "我是大木博士的助手"
-	cont "。"
-	para "如果你已經抓到"
-	line "50種寶可夢，"
-	para "我就把一樣道具"
-	line "交給你。"
+	text "Hi! Remember me?"
+	line "I'm PROF.OAK's"
+	cont "AIDE!"
+	para "If you caught 50"
+	line "kinds of #MON,"
+	para "I'm supposed to"
+	line "give you an item."
 	done
 
 Route15Gate2FG1AideGiveText:
-	text "太好了！"
-	line "你已經抓到"
-	cont "50種以上了！"
-	cont "這個給你！"
+	text "Great! You've"
+	line "caught 50 or more!"
+	cont "Here you go!"
 	done
 
 Route15Gate2FG1AideNotEnoughText:
-	text "還不到50種啊……"
-	line "等你抓到了"
-	cont "再來找我吧！"
+	text "Not 50 yet... Come"
+	line "back when you"
+	cont "catch more!"
 	done
 
 Route15Gate2FG1AideExpText:
-	text "學習裝置能讓"
-	line "帶著它的寶可夢"
-	cont "也分到經驗值，"
-	para "就算牠沒有"
-	line "上場戰鬥。"
+	text "EXP.SHARE gives"
+	line "EXP points to the"
+	cont "#MON holding"
+	cont "it,"
+	para "even if it didn't"
+	line "battle."
 	done
 Route15Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

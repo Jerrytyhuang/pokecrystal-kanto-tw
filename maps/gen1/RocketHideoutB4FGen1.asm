@@ -145,81 +145,82 @@ RocketHideoutB4FIron:
 	itemball IRON
 
 HideoutB4FNotAnotherStepText:
-	text "小鬼，"
-	line "不准再往前"
-	cont "一步！"
+	text "Not another step,"
+	line "brat!"
 	done
 
 HideoutB4FPaybackText:
-	text "竟敢在月見山"
-	line "讓我們丟臉！"
-	para "小鬼，"
-	line "報仇的時候"
-	cont "到了！"
+	text "How dare you"
+	line "humiliate us at"
+	cont "MT.MOON!"
+	para "It's payback time,"
+	line "you brat!"
 	done
 
 HideoutB4FDreadfulTwerpText:
-	text "真是個"
-	line "可怕的小鬼！"
+	text "Such a dreadful"
+	line "twerp!"
 	prompt
 
 HideoutB4FBlastOffText:
-	text "火箭隊又要"
-	line "飛到天邊去了～！"
+	text "Looks like TEAM"
+	line "ROCKET's blasting"
+	cont "off again!"
 	done
 
 HideoutB4FGiovanniImpressedText:
-	text "哼！我得說，"
-	line "你能來到這裡"
-	cont "真令我佩服！"
+	text "So! I must say, I"
+	line "am impressed you"
+	cont "got here!"
 	done
 
 HideoutB4FGiovanniCannotBeText:
-	text "什麼！"
-	line "這不可能！"
+	text "WHAT! This cannot"
+	line "be!"
 	prompt
 
 HideoutB4FGiovanniMeetAgainText:
-	text "看得出來你很"
-	line "用心培育寶可夢。"
-	para "像你這樣的小孩，"
-	line "永遠不會明白"
-	cont "我想達成的目標。"
-	para "這次我就"
-	line "先退一步吧！"
-	para "希望我們"
-	line "還會再見面…"
+	text "I see that you"
+	line "raise #MON with"
+	cont "utmost care."
+	para "A child like you"
+	line "would never"
+	cont "understand what I"
+	cont "hope to achieve."
+	para "I shall step aside"
+	line "this time!"
+	para "I hope we meet"
+	line "again..."
 	done
 
 HideoutB4FRocketSeenText:
-	text "電梯不能動？"
-	line "升降機鑰匙"
-	cont "在誰那裡？"
+	text "The elevator"
+	line "doesn't work? Who"
+	cont "has the LIFT KEY?"
 	done
 
 HideoutB4FRocketBeatenText:
-	text "不！"
+	text "No!"
 	prompt
 
 HideoutB4FRocketAfterText:
-	text "糟了！我把"
-	line "升降機鑰匙"
-	cont "弄掉了！"
+	text "Oh no! I dropped"
+	line "the LIFT KEY!"
 	done
 
 HideoutB4FFoundScopeText:
-	text "<PLAYER>找到了"
-	line "西爾佛檢視鏡！"
+	text "<PLAYER> found"
+	line "SILPH SCOPE!"
 	done
 
 HideoutB4FFoundLiftKeyText:
-	text "<PLAYER>找到了"
-	line "升降機鑰匙！"
+	text "<PLAYER> found LIFT"
+	line "KEY!"
 	done
 
 HideoutB4FPutAwayKeyText:
-	text "<PLAYER>把它收進了"
-	line "重要物品裡。"
+	text "<PLAYER> put it in"
+	line "the KEY POCKET."
 	done
 RocketHideoutB4FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -37,50 +37,56 @@ Route6UndergroundPathSign:
 	jumptext Route6UndergroundPathSignText
 
 Route6PokefanMText:
-	text "在發電廠的問題"
-	line "解決之前，這條路"
-	cont "暫時封閉了。"
+	text "The road is closed"
+	line "until the problem"
+
+	para "at the POWER PLANT"
+	line "is solved."
 	done
 
 Route6UndergroundPathSignText:
-	text "地下通道"
+	text "UNDERGROUND PATH"
 
-	para "華藍市 －"
-	line "枯葉市"
+	para "CERULEAN CITY -"
+	line "VERMILION CITY"
 	done
 
 PokefanmRexSeenText:
-	text "我的小小象是"
-	line "全世界最可愛的！"
+	text "My PHANPY is the"
+	line "cutest in the"
+	cont "world."
 	done
 
 PokefanmRexBeatenText:
-	text "我的小小象！"
+	text "My PHANPY!"
 	done
 
 PokefanmRexAfterBattleText:
-	text "快看我的小小象"
-	line "有多可愛！"
+	text "Look how adorable"
+	line "my PHANPY acts!"
 
-	para "可愛到心都要融化"
-	line "了吧？"
+	para "Isn't it cute"
+	line "enough to make"
+	cont "your heart melt?"
 	done
 
 PokefanmAllanSeenText:
-	text "我的熊寶寶是"
-	line "全世界最可愛的！"
+	text "My TEDDIURSA is"
+	line "the cutest in the"
+	cont "world."
 	done
 
 PokefanmAllanBeatenText:
-	text "我的熊寶寶！"
+	text "My TEDDIURSA!"
 	done
 
 PokefanmAllanAfterBattleText:
-	text "快看我的熊寶寶"
-	line "有多可愛！"
+	text "Look how adorable"
+	line "my TEDDIURSA acts!"
 
-	para "可愛到心都要融化"
-	line "了吧？"
+	para "Isn't it cute"
+	line "enough to make"
+	cont "your heart melt?"
 	done
 
 Route6_MapEvents:

@@ -1,10 +1,10 @@
-	db "氣球@" ; species name
-	dw 10, 120 ; height (dm), weight (hg)
+	db "BALLOON@" ; species name
+	dw 303, 260 ; height, weight
 
-	db   "覆蓋在全身的豐厚"
-	next "蓬鬆體毛摸起來"
-	next "實在太舒服了，"
+	db   "The rich, fluffy"
+	next "fur that covers"
+	next "its body feels so"
 
-	page "無論是誰只要摸過"
-	next "一次，就會愛不釋手"
-	next "怎麼樣都停不下來。@"
+	page "good that anyone"
+	next "who feels it can't"
+	next "stop touching it.@"

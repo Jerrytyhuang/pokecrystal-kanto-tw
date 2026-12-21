@@ -40,43 +40,55 @@ SandstormHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 SandstormHouseWomanText1:
-	text "你帶著寶可夢"
-	line "要去哪裡呢？"
-	para "寶可夢聯盟？"
-	para "你的寶可夢"
-	line "對你夠忠心，"
-	cont "足以讓你獲勝嗎？"
-	para "讓我看看……"
+	text "Where are you off"
+	line "to with #MON?"
+
+	para "#MON LEAGUE?"
+
+	para "Are your #MON"
+	line "loyal enough for"
+	cont "you to win?"
+
+	para "Let me see…"
 	done
 
 SandstormHouseWomanLoyalText:
-	text "啊！"
-	line "你的寶可夢"
-	cont "非常信任你。"
-	para "能看到好的"
-	line "訓練家真開心。"
-	para "來，這個送你，"
-	line "祝你旅途順利。"
+	text "Ah! Your #MON"
+	line "trusts you very"
+	cont "much."
+
+	para "It's nice to see a"
+	line "good trainer."
+
+	para "Here. A gift for"
+	line "your journey."
 	done
 
 SandstormHouseSandstormDescription:
-	text "招式學習器37"
-	line "是沙暴。"
-	para "這是會讓對戰雙方"
-	line "都受到傷害的招式。"
-	para "只適合高手使用。"
-	para "有膽量就試試看吧。"
-	line "祝你好運！"
+	text "TM37 happens to be"
+	line "SANDSTORM."
+
+	para "It's a move that"
+	line "inflicts damage on"
+	cont "both battlers."
+
+	para "It's for advanced"
+	line "trainers only."
+
+	para "Use it if you"
+	line "dare. Good luck!"
 	done
 
 SandstormHouseWomanDisloyalText:
-	text "如果牠不更加"
-	line "信任你的話，"
-	cont "接下來可能會"
-	cont "很辛苦喔。"
-	para "信任是連結"
-	line "寶可夢與訓練家"
-	cont "的羈絆。"
+	text "If it doesn't come"
+	line "to trust you some"
+
+	para "more, it could be"
+	line "tough going."
+
+	para "Trust is the tie"
+	line "that binds #MON"
+	cont "and trainers."
 	done
 
 Route27SandstormHouse_MapEvents:

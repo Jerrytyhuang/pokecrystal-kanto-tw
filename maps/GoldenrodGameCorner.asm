@@ -152,10 +152,10 @@ GoldenrodGameCornerTMVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "學習器25 {d:GOLDENRODGAMECORNER_TM25_COINS}@"
-	db "學習器14 {d:GOLDENRODGAMECORNER_TM14_COINS}@"
-	db "學習器38 {d:GOLDENRODGAMECORNER_TM38_COINS}@"
-	db "取消@"
+	db "TM25         {d:GOLDENRODGAMECORNER_TM25_COINS}@"
+	db "TM14         {d:GOLDENRODGAMECORNER_TM14_COINS}@"
+	db "TM38         {d:GOLDENRODGAMECORNER_TM38_COINS}@"
+	db "CANCEL@"
 
 GoldenrodGameCornerPrizeMonVendorScript:
 	faceplayer
@@ -238,10 +238,10 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "凱西       {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
-	db "卡拉卡拉   {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
-	db "果然翁    {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
-	db "取消@"
+	db "ABRA         {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
+	db "CUBONE       {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
+	db "WOBBUFFET    {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
+	db "CANCEL@"
 
 GoldenrodGameCornerPharmacistScript:
 	faceplayer
@@ -320,137 +320,141 @@ GoldenrodGameCornerCardFlipMachineScript:
 	end
 
 GoldenrodGameCornerPrizeVendorIntroText:
-	text "歡迎光臨！"
-	para "這裡可以用遊戲代幣"
-	line "兌換豪華獎品喔！"
+	text "Welcome!"
+
+	para "We exchange your"
+	line "game coins for"
+	cont "fabulous prizes!"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
-	text "您想要兌換哪一項獎"
-	line "品呢？"
+	text "Which prize would"
+	line "you like?"
 	done
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
-	text "要兌換@"
 	text_ram wStringBuffer3
-	text "嗎？"
+	text "."
+	line "Is that right?"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:
-	text "來，請拿好！"
+	text "Here you go!"
 	done
 
 GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
-	text "抱歉！您的代幣不夠"
-	line "喔。"
+	text "Sorry! You need"
+	line "more coins."
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "抱歉，您已經拿不下"
-	line "更多東西了。"
+	text "Sorry. You can't"
+	line "carry any more."
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
-	text "好的，歡迎存夠代幣"
-	line "再來玩喔！"
+	text "OK. Please save"
+	line "your coins and"
+	cont "come again!"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
-	text "哎呀？您沒有代幣盒"
-	line "呢。"
+	text "Oh? You don't have"
+	line "a COIN CASE."
 	done
 
 GoldenrodGameCornerPharmacistText:
 if DEF(_CRYSTAL_AU)
-	text "這台機台看起來"
-	line "跟其他的沒兩樣呢。"
+	text "This machine looks"
+	line "like the others."
 	done
 else
-	text "我一直都在玩這台"
-	line "吃角子老虎機。"
-
-	para "我覺得這台比其他"
-	line "機台更容易中獎。"
+	text "I always play this"
+	line "slot machine."
+	para "It pays out more"
+	line "than others, I'd"
+	cont "say."
 	done
 endc
 
 GoldenrodGameCornerPokefanM1Text:
 if DEF(_CRYSTAL_AU)
-	text "這裡的機台看起來"
-	line "跟玉虹市的不一樣！"
+	text "These machines"
+	line "differ from CELADON!"
 	done
 else
-	text "我超愛這台新款的"
-	line "吃角子老虎機。"
-
-	para "比玉虹市那邊的"
-	line "更有挑戰性呢。"
+	text "I love this new"
+	line "slot machine."
+	para "It's more of a"
+	line "challenge than the"
+	cont "ones in CELADON."
 	done
 endc
 
 GoldenrodGameCornerCooltrainerMText:
 if DEF(_CRYSTAL_AU)
-	text "在這裡一切都很難"
-	line "說呢。"
+	text "Nothing is certain"
+	line "in this area."
 	done
 else
-	text "人生就是一場賭博。"
-	line "我要一直翻牌翻到"
-	cont "倒下為止！"
+	text "Life is a gamble."
+	line "I'm going to flip"
+	cont "till I drop!"
 	done
 endc
 
 GoldenrodGameCornerPokefanFText:
-	text "翻牌遊戲……"
-
-if DEF(_CRYSTAL_AU)
-	para "跟其他機台不太"
-	line "一樣呢。"
+	text "Card flip..."
+	para "I prefer it over"
+	line "the slots because"
+	cont "it's easier to"
+	cont "figure the odds."
+	para "But the payout is"
+	line "much lower."
 	done
-else
-	para "比起老虎機，我更"
-	line "喜歡翻牌遊戲，"
-	cont "因為比較好算機率。"
-
-	para "只是賠率低了點。"
-	done
-endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "在贏之前我絕對不會"
-	line "放棄！"
+	text "I won't quit until"
+	line "I win!"
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "我讓寶可夢學會了"
-	line "暴風雪。"
-	para "雖然存代幣很辛苦，"
-	line "但一切都值得了。"
+	text "I taught BLIZZARD"
+	line "to my #MON."
+
+	para "It was hard to get"
+	line "enough coins for"
+
+	para "it, but it was"
+	line "worth it."
 	done
 
 GoldenrodGameCornerPokefanM2Text:
 if DEF(_CRYSTAL_AU)
-	text "代幣盒？我把它"
-	line "丟在地下通道了。"
+	text "COIN CASE? I threw"
+	line "it away underground."
 	done
 else
-	text "老虎機贏不了，"
-	line "連翻牌遊戲也輸個"
-	cont "精光……"
-
-	para "我氣得把代幣盒"
-	line "丟在地下通道裡了。"
+	text "I couldn't win at"
+	line "the slots, and I"
+	cont "blew it on card"
+	cont "flipping..."
+	para "I got so furious,"
+	line "I tossed my COIN"
+	cont "CASE underground."
 	done
 endc
 
 MoveTutorInsideText:
-	text "哇哈哈！代幣源源不"
-	line "絕地進帳啊！"
+	text "Wahahah! The coins"
+	line "keep rolling in!"
 	done
 
 GoldenrodGameCornerLeftTheirDrinkText:
-	text "有人把飲料忘在這裡"
-	line "了，聞起來甜甜的。"
+	text "Someone left their"
+	line "drink."
+
+	para "It smells sweet."
 	done
 
 GoldenrodGameCorner_MapEvents:

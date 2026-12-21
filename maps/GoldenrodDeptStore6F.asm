@@ -97,45 +97,56 @@ GoldenrodDeptStore6FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodVendingText:
-	text "是一台自動販賣機！"
-	line "上面寫著菜單。"
+	text "A vending machine!"
+	line "Here's the menu."
 	done
 
 GoldenrodClangText:
-	text "哐當！掉出了一罐"
+	text "Clang! A can of"
 	line "@"
 	text_ram wStringBuffer3
-	text "！"
+	text_start
+	cont "popped out!"
 	done
 
 GoldenrodVendingNoMoneyText:
-	text "哎呀，錢不夠了。"
+	text "Oops, not enough"
+	line "money."
 	done
 
 GoldenrodVendingNoSpaceText:
-	text "包包已經裝不下了。"
+	text "There's no more"
+	line "room for stuff."
 	done
 
 GoldenrodDeptStore6FLassText:
-	text "你有聽過「幸運頻道」"
-	line "嗎？"
-	para "想中獎的話，就盡量"
-	line "跟不同的人交換寶可"
-	cont "夢，收集各種不同的"
-	cont "ID號碼吧！"
+	text "Do you listen to"
+	line "LUCKY CHANNEL?"
+
+	para "If you want to"
+	line "win, trade #MON"
+
+	para "with as many peo-"
+	line "ple as possible to"
+
+	para "get different ID"
+	line "numbers."
 	done
 
 GoldenrodDeptStore6FSuperNerdText:
-	text "逛累了的話，試試看"
-	line "販賣機的飲料吧，你"
-	cont "的寶可夢也會很喜歡"
-	cont "喔。"
+	text "If you're tired,"
+	line "try the vending"
+	cont "machine's drinks."
+
+	para "Your #MON will"
+	line "love them too."
 	done
 
 GoldenrodDeptStore6FDirectoryText:
-	text "逛街累了嗎？來歇口"
-	line "氣吧！"
-	para "6樓 休憩廣場"
+	text "Take a Break from"
+	line "Shopping!"
+
+	para "6F TRANQUIL SQUARE"
 	done
 
 GoldenrodDeptStore6F_MapEvents:

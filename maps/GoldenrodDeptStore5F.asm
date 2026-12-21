@@ -139,66 +139,80 @@ GoldenrodDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
-	text "您好。哎呀，您的寶"
-	line "可夢……"
+	text "Hello. Oh, your"
+	line "#MON…"
 	done
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
-	text "牠非常親近您呢。"
-	para "這個招式一定非常適"
-	line "合感情這麼好的你們"
-	cont "！"
+	text "It's very attached"
+	line "to you."
+
+	para "This move should"
+	line "be perfect for a"
+	cont "pair like you."
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
-	text "真是太可愛了！"
-	para "請教牠厲害的招式學"
-	line "習器吧。"
+	text "It's adorable!"
+
+	para "You should teach"
+	line "it good TM moves."
 	done
 
 GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
-	text "牠看起來有點邪惡呢"
-	line "……教牠這招學習器怎"
-	cont "麼樣？"
+	text "It looks evil. How"
+	line "about this TM for"
+	cont "it?"
 	done
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
-	text "這裡一定有最適合您"
-	line "寶可夢的招式學習器"
-	cont "。"
+	text "There are sure to"
+	line "be TMs that are"
+
+	para "just perfect for"
+	line "your #MON."
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
-	text "神秘禮物！"
-	para "只要嗶一聲，就能收"
-	line "到一份小禮物喔。"
+	text "MYSTERY GIFT."
+
+	para "With just a"
+	line "little beep, you"
+	cont "get a gift."
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
-	text "「神秘禮物」功能需要"
-	line "使用 Game Boy Colo"
-	cont "r 主機。"
+	text "The MYSTERY GIFT"
+	line "option requires a"
+	cont "Game Boy Color."
 	done
 
 GoldenrodDeptStore5FLassText:
-	text "每逢星期天，會有位"
-	line "大姐姐來看大家的寶"
-	cont "可夢。"
-	para "她甚至還會送招式學"
-	line "習器喔！"
+	text "On Sundays, a lady"
+	line "comes to check out"
+	cont "#MON."
+
+	para "She even gives"
+	line "away TMs!"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "交換來的寶可夢是不"
-	line "能改名字的。"
-	para "那名字寄託著原本訓"
-	line "練家的心意呢。"
+	text "You can't rename a"
+	line "#MON you get in"
+	cont "a trade."
+
+	para "The name is a re-"
+	line "flection of the"
+
+	para "original trainer's"
+	line "feelings for it."
 	done
 
 GoldenrodDeptStore5FDirectoryText:
-	text "打造專屬你的寶可夢"
-	para "5樓 招式學習器專"
-	line "區"
+	text "Customize Your"
+	line "#MON"
+
+	para "5F TM CORNER"
 	done
 
 GoldenrodDeptStore5F_MapEvents:

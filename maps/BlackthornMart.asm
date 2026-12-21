@@ -21,22 +21,27 @@ BlackthornMartBlackBeltScript:
 	jumptextfaceplayer BlackthornMartBlackBeltText
 
 BlackthornMartCooltrainerMText:
-	text "活力塊在商店裡"
-	line "買不到，但它能讓"
-	cont "瀕死的寶可夢"
-	cont "完全恢復體力。"
+	text "You can't buy MAX"
+	line "REVIVE, but it"
 
-	para "但要注意，它無法"
-	line "恢復招式所需的"
-	cont "ＰＰ喔。"
+	para "fully restores a"
+	line "fainted #MON."
+
+	para "Beware--it won't"
+	line "restore PP, the"
+
+	para "POWER POINTS"
+	line "needed for moves."
 	done
 
 BlackthornMartBlackBeltText:
-	text "黃金噴霧能讓弱小"
-	line "的寶可夢遠離你。"
+	text "MAX REPEL keeps"
+	line "weak #MON away"
+	cont "from you."
 
-	para "它是所有噴霧之中"
-	line "效果持續最久的。"
+	para "It's the longest"
+	line "lasting of the"
+	cont "REPEL sprays."
 	done
 
 BlackthornMart_MapEvents:

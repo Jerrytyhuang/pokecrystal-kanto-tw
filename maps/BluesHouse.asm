@@ -72,83 +72,89 @@ DaisyScript:
 	end
 
 DaisyHelloEra1Text:
-	text "奈奈美：寶可夢也"
-	line "是有生命的喔！"
-
-	para "如果牠們累了，"
-	line "就讓牠們好好"
-	cont "休息吧。"
+	text "DAISY: #MON are"
+	line "living things!"
+	para "If they get tired,"
+	line "give them a rest!"
 	done
 
 DaisyHelloText:
-	text "奈奈美：嗨！我弟"
-	line "弟是常磐市的"
+	text "DAISY: Hi! My kid"
+	line "brother is the GYM"
 
-	para "道館館主。"
+	para "LEADER in VIRIDIAN"
+	line "CITY."
 
-	para "可是他常常出門，"
-	line "害訓練家們"
-	para "很困擾。"
+	para "But he goes out"
+	line "of town so often,"
+
+	para "it causes problems"
+	line "for the trainers."
 	done
 
 DaisyOfferGroomingText:
-	text "奈奈美：嗨！來得"
-	line "正好，我正要"
-	para "喝茶。"
+	text "DAISY: Hi! Good"
+	line "timing. I'm about"
+	cont "to have some tea."
 
-	para "要不要一起喝？"
+	para "Would you like to"
+	line "join me?"
 
-	para "啊，你的寶可夢"
-	line "有點髒了。"
+	para "Oh, your #MON"
+	line "are a bit dirty."
 
-	para "要我幫忙梳理"
-	line "一隻嗎？"
+	para "Would you like me"
+	line "to groom one?"
 	done
 
 DaisyWhichMonText:
-	text "奈奈美：要梳理"
-	line "哪一隻呢？"
+	text "DAISY: Which one"
+	line "should I groom?"
 	done
 
 DaisyAlrightText:
-	text "奈奈美：好，"
-	line "馬上就給你梳好。"
+	text "DAISY: OK, I'll"
+	line "get it looking"
+	cont "nice in no time."
 	done
 
 GroomedMonLooksContentText:
 	text_ram wStringBuffer3
-	text "看起來"
-	line "很舒服。"
+	text " looks"
+	line "content."
 	done
 
 DaisyAllDoneText:
-	text "奈奈美：好了，"
-	line "梳完囉！"
+	text "DAISY: There you"
+	line "go! All done."
 
-	para "你看，是不是"
-	line "很漂亮？"
+	para "See? Doesn't it"
+	line "look nice?"
 
-	para "真是可愛的"
-	line "寶可夢。"
+	para "It's such a cute"
+	line "#MON."
 	done
 
 DaisyAlreadyGroomedText:
-	text "奈奈美：我總是在"
-	line "這個時間喝茶。"
+	text "DAISY: I always"
+	line "have tea around"
 
-	para "來一起喝吧。"
+	para "this time. Come"
+	line "join me."
 	done
 
 DaisyRefusedText:
-	text "奈奈美：不想梳理"
-	line "嗎？那我們就"
+	text "DAISY: You don't"
+	line "want to have one"
 
-	para "喝茶吧。"
+	para "groomed? OK, we'll"
+	line "just have tea."
 	done
 
 DaisyCantGroomEggText:
-	text "奈奈美：抱歉，"
-	line "蛋沒辦法梳理。"
+	text "DAISY: Oh, sorry."
+	line "I honestly can't"
+	cont "groom an EGG."
 	done
 
 BluesHouse_MapEvents:

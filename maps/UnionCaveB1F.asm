@@ -66,74 +66,88 @@ UnionCaveB1FBoulder:
 	jumpstd StrengthBoulderScript
 
 HikerPhillipSeenText:
-	text "好久沒看到"
-	line "其他人了。"
-	para "別害羞，"
-	line "我們來對戰吧！"
+	text "It's been a while"
+	line "since I last saw"
+	cont "another person."
+
+	para "Don't be shy."
+	line "Let's battle!"
 	done
 
 HikerPhillipBeatenText:
-	text "嗚嗚……"
+	text "Uurggh…"
 	done
 
 HikerPhillipAfterBattleText:
-	text "我已經迷路"
-	line "好久了……"
-	para "待在這裡是不錯，"
-	line "可是我好餓喔！"
+	text "I've been lost for"
+	line "a long time…"
+
+	para "I don't mind it"
+	line "here, but I am"
+	cont "soooo hungry!"
 	done
 
 HikerLeonardSeenText:
-	text "哎呀！"
-	line "有客人來了！"
+	text "What do you know!"
+	line "A visitor!"
 	done
 
 HikerLeonardBeatenText:
-	text "哇哈哈！"
-	line "你真有氣勢！"
+	text "Wahahah! You're a"
+	line "feisty one!"
 	done
 
 HikerLeonardAfterBattleText:
-	text "我就住在這下面。"
-	para "你要的話"
-	line "也可以住下來。"
-	para "這裡空間"
-	line "可大得很呢。"
+	text "I live down here."
+
+	para "You can, too, if"
+	line "you'd like."
+
+	para "There's plenty of"
+	line "room, you see."
 	done
 
 PokemaniacAndrewSeenText:
-	text "是誰？"
-	para "別來打擾我和"
-	line "我的寶可夢！"
+	text "Who's there?"
+
+	para "Leave me and my"
+	line "#MON alone!"
 	done
 
 PokemaniacAndrewBeatenText:
-	text "走……走開啦！"
+	text "Go…"
+	line "Go away!"
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "只有我和我的"
-	line "寶可夢。"
-	cont "我開心得快昏了。"
+	text "Just me and my"
+	line "#MON. I'm de-"
+	cont "lirious with joy."
 	done
 
 PokemaniacCalvinSeenText:
-	text "我特地來這裡"
-	line "做寶可夢研究。"
-	para "讓我用實戰"
-	line "展示我的成果吧！"
+	text "I came all the way"
+	line "here to conduct my"
+	cont "#MON research."
+
+	para "Let me demonstrate"
+	line "my findings in a"
+	cont "real battle!"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "反倒是你"
-	line "展示給我看了！"
+	text "You demonstrated"
+	line "on me!"
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "我應該把研究成果"
-	line "整理好發表。"
-	para "說不定我也會像"
-	line "空木博士一樣出名。"
+	text "I should compile"
+	line "and announce my"
+	cont "study findings."
+
+	para "I might even be-"
+	line "come famous like"
+	cont "PROF.ELM."
 	done
 
 UnionCaveB1F_MapEvents:

@@ -36,8 +36,8 @@ HideoutElevatorFloors:
 
 
 HideoutElevatorNeedKeyText:
-	text "好像需要"
-	line "鑰匙才能啟動。"
+	text "It appears to need"
+	line "a key."
 	done
 RocketHideoutElevatorGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,77 +1,81 @@
 LizAnswerPhoneText:
-	text "你好，我是"
-	line "@"
+	text "Hello, @"
 	text_ram wStringBuffer3
-	text "。"
+	text_start
+	line "speaking."
 
-	para "啊，<PLAY_G>。"
-	line "早安。"
+	para "Oh, <PLAY_G>."
+	line "Good morning."
 	done
 
 LizAnswerPhoneDayText:
-	text "你好，我是"
-	line "@"
+	text "Hello, @"
 	text_ram wStringBuffer3
-	text "。"
+	text_start
+	line "speaking."
 
-	para "啊，<PLAY_G>。"
-	line "最近好嗎？"
+	para "Oh, <PLAY_G>."
+	line "How are you?"
 	done
 
 LizAnswerPhoneNiteText:
-	text "你好，我是"
-	line "@"
+	text "Hello, @"
 	text_ram wStringBuffer3
-	text "。"
+	text_start
+	line "speaking."
 
-	para "啊，<PLAY_G>。"
-	line "晚安。"
+	para "Oh, <PLAY_G>."
+	line "Good evening."
 	done
 
 LizGreetText:
-	text "早安，<PLAY_G>。"
+	text "Good morning,"
+	line "<PLAY_G>."
 
-	para "我是@"
+	para "This is @"
 	text_ram wStringBuffer3
-	text "。"
-	line "你還在睡覺嗎？"
+	text "."
+	line "Were you sleeping?"
 	done
 
 LizGreetDayText:
-	text "嗨，<PLAY_G>。"
-	line "我是@"
+	text "Hi, <PLAY_G>."
+	line "This is @"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "你最近過得怎麼樣"
-	line "呀？"
+	para "How are things"
+	line "going for you?"
 	done
 
 LizGreetNiteText:
-	text "晚安，<PLAY_G>。"
+	text "Good evening,"
+	line "<PLAY_G>."
 
-	para "我是@"
+	para "This is @"
 	text_ram wStringBuffer3
-	text "。"
-	line "你還醒著嗎？"
+	text "."
+	line "Are you awake?"
 	done
 
 LizGenericText:
-	text "我剛好有點空，就"
-	line "打電話給你了。"
+	text "I had some time,"
+	line "so I called you."
 
-	para "對了，你的寶可夢"
-	line "們還好嗎？"
+	para "So anyway, how are"
+	line "your #MON?"
 
-	para "我每天都會帶"
+	para "Me, I take my"
 	line "@"
 	text_ram wStringBuffer4
-	text "去桔梗"
-	cont "市的寶可夢中心，"
+	text " to the"
 
-	para "所以牠的狀況超級"
-	line "棒喔！"
+	para "#MON CENTER in"
+	line "VIOLET every day,"
 
-	para "我跟櫃台小姐都變"
-	line "成好朋友了呢！"
+	para "so it's doing just"
+	line "fantastic!"
+
+	para "I'm friends with"
+	line "the receptionist!"
 	done

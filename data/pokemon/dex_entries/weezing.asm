@@ -1,10 +1,10 @@
-	db "毒氣@" ; species name
-	dw 12, 95 ; height (dm), weight (hg)
+	db "POISON GAS@" ; species name
+	dw 311, 210 ; height, weight
 
-	db   "當牠從垃圾堆裡"
-	next "吸進大量的毒氣"
-	next "之後，身體就會"
+	db   "When it inhales"
+	next "poisonous gases"
+	next "from garbage, its"
 
-	page "隨之膨脹變大，"
-	next "體內散發出的臭味"
-	next "也會變得更難聞。@"
+	page "body expands, and"
+	next "its insides smell"
+	next "much worse.@"

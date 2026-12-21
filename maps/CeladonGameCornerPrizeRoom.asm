@@ -116,10 +116,10 @@ CeladonPrizeRoom_TMMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "學習器32 {d:CELADONGAMECORNERPRIZEROOM_TM32_COINS}@"
-	db "學習器29 {d:CELADONGAMECORNERPRIZEROOM_TM29_COINS}@"
-	db "學習器15 {d:CELADONGAMECORNERPRIZEROOM_TM15_COINS}@"
-	db "取消@"
+	db "TM32         {d:CELADONGAMECORNERPRIZEROOM_TM32_COINS}@"
+	db "TM29         {d:CELADONGAMECORNERPRIZEROOM_TM29_COINS}@"
+	db "TM15         {d:CELADONGAMECORNERPRIZEROOM_TM15_COINS}@"
+	db "CANCEL@"
 
 CeladonGameCornerPrizeRoomPokemonVendor:
 	faceplayer
@@ -202,73 +202,74 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "皮卡丘     {d:CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS}@"
-	db "多邊獸     {d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
-	db "幼基拉斯   {d:CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS}@"
-	db "取消@"
+	db "PIKACHU      {d:CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS}@"
+	db "PORYGON      {d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
+	db "LARVITAR     {d:CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS}@"
+	db "CANCEL@"
 
 CeladonGameCornerPrizeRoomGentlemanText:
-	text "我想要多邊獸，"
-	line "可是代幣還差"
-	cont "１００枚……"
+	text "I wanted PORYGON,"
+	line "but I was short by"
+	cont "100 coins…"
 	done
 
 CeladonGameCornerPrizeRoomPharmacistText:
 if DEF(_CRYSTAL_AU)
-	text "我不想把代幣"
-	line "輸光。"
+	text "I don't want to"
+	line "lose my coins."
 	done
 else
-	text "呼……"
-
-	para "我得保持冷靜……"
-
-	para "要是失去冷靜，"
-	line "錢就會全部"
-	cont "輸光……"
+	text "Whew..."
+	para "I've got to stay"
+	line "calm and cool..."
+	para "Losing my cool"
+	line "will cost me all"
+	cont "my money..."
 	done
 endc
 
 CeladonPrizeRoom_PrizeVendorIntroText:
-	text "歡迎光臨！"
+	text "Welcome!"
 
-	para "這裡可以用代幣"
-	line "兌換很棒的獎品！"
+	para "We exchange your"
+	line "coins for fabulous"
+	cont "prizes!"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:
-	text "你想要哪個獎品？"
+	text "Which prize would"
+	line "you like?"
 	done
 
 CeladonPrizeRoom_ConfirmPurchaseText:
-	text "你要的是"
-	line "@"
+	text "OK, so you wanted"
+	line "a @"
 	text_ram wStringBuffer3
-	text "嗎？"
+	text "?"
 	done
 
 CeladonPrizeRoom_HereYouGoText:
-	text "請收下！"
+	text "Here you go!"
 	done
 
 CeladonPrizeRoom_NotEnoughCoinsText:
-	text "你的代幣"
-	line "不夠喔。"
+	text "You don't have"
+	line "enough coins."
 	done
 
 CeladonPrizeRoom_NotEnoughRoomText:
-	text "你已經沒有地方"
-	line "可以放了。"
+	text "You have no room"
+	line "for it."
 	done
 
 CeladonPrizeRoom_ComeAgainText:
-	text "哎呀，請帶著"
-	line "代幣再來喔！"
+	text "Oh. Please come"
+	line "back with coins!"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:
-	text "咦？你沒有"
-	line "代幣盒啊。"
+	text "Oh? You don't have"
+	line "a COIN CASE."
 	done
 
 CeladonGameCornerPrizeRoom_MapEvents:

@@ -78,143 +78,148 @@ Route3Era1Sign:
 	jumptext Route3Era1SignText
 
 Route3Era1SuperNerdText:
-	text "呼……我得先"
-	line "休息一下……"
-	cont "唉……"
-
-	para "從華藍市過來的"
-	line "那條隧道，"
-	cont "真是累死人了！"
+	text "Whew... I better"
+	line "take a rest..."
+	cont "Groan..."
+	para "That tunnel from"
+	line "CERULEAN takes a"
+	cont "lot out of you!"
 	done
 
 Route3Era1SignText:
-	text "3號道路"
-	line "前方是月見山"
+	text "ROUTE 3"
+	line "MT.MOON AHEAD"
 	done
 
 R3BugCatcher1SeenText:
-	text "嘿！我在常磐"
-	line "森林見過你！"
+	text "Hey! I met you in"
+	line "VIRIDIAN FOREST!"
 	done
 
 R3BugCatcher1BeatenText:
-	text "你又打敗"
-	line "我了！"
+	text "You"
+	line "beat me again!"
 	done
 
 R3BugCatcher1AfterText:
-	text "世上還有很多"
-	line "森林裡沒有的"
-	cont "寶可夢喔！"
+	text "There are other"
+	line "kinds of #MON"
+	cont "than those found"
+	cont "in the forest!"
 	done
 
 R3Youngster1SeenText:
-	text "嗨！我最愛短褲！"
-	line "又舒服又好穿！"
+	text "Hi! I like shorts!"
+	line "They're comfy and"
+	cont "easy to wear!"
 	done
 
 R3Youngster1BeatenText:
-	text "不敢相信！"
+	text "I don't"
+	line "believe it!"
 	done
 
 R3Youngster1AfterText:
-	text "你有把寶可夢"
-	line "存進電腦嗎？"
-	cont "一個箱子能放"
-	cont "二十隻喔！"
+	text "Are you storing"
+	line "your #MON on"
+	cont "PC? Each BOX can"
+	cont "hold 20 #MON!"
 	done
 
 R3Lass1SeenText:
-	text "你剛才看我了，"
-	line "對不對？"
+	text "You looked at me,"
+	line "didn't you?"
 	done
 
 R3Lass1BeatenText:
-	text "你好壞！"
+	text "You're"
+	line "mean!"
 	done
 
 R3Lass1AfterText:
-	text "不想打的話，"
-	line "就別一直"
-	cont "盯著人看！"
+	text "Quit staring if"
+	line "you don't want to"
+	cont "fight!"
 	done
 
 R3BugCatcher2SeenText:
-	text "你是訓練家嗎？"
-	line "來對戰吧！"
+	text "Are you a trainer?"
+	line "Let's fight!"
 	done
 
 R3BugCatcher2BeatenText:
-	text "要是我有新的"
-	line "寶可夢就贏了！"
+	text "If I"
+	line "had new #MON,"
+	cont "I would've won!"
 	done
 
 R3BugCatcher2AfterText:
-	text "電腦裡的箱子"
-	line "滿了的話，"
-	cont "換一個就好！"
+	text "If a #MON BOX"
+	line "on the PC gets"
+	cont "full, just switch"
+	cont "to another BOX!"
 	done
 
 R3Lass2SeenText:
-	text "你剛才的眼神，"
-	line "好讓人在意喔！"
+	text "That look you"
+	line "gave me, it's so"
+	cont "intriguing!"
 	done
 
 R3Lass2BeatenText:
-	text "對人家溫柔"
-	line "一點嘛！"
+	text "Be nice!"
 	done
 
 R3Lass2AfterText:
-	text "想避開戰鬥，"
-	line "就別讓人"
-	cont "看到你！"
+	text "Avoid fights by"
+	line "not letting"
+	cont "people see you!"
 	done
 
 R3Youngster2SeenText:
-	text "嘿！你居然"
-	line "沒穿短褲！"
+	text "Hey! You're not"
+	line "wearing shorts!"
 	done
 
 R3Youngster2BeatenText:
-	text "輸了！"
-	line "輸了！輸了！"
+	text "Lost!"
+	line "Lost! Lost!"
 	done
 
 R3Youngster2AfterText:
-	text "我一年到頭"
-	line "都穿短褲，"
-	cont "連冬天也一樣！"
+	text "I always wear"
+	line "shorts, even in"
+	cont "winter!"
 	done
 
 R3BugCatcher3SeenText:
-	text "來跟我的新"
-	line "寶可夢對戰吧！"
+	text "You can fight my"
+	line "new #MON!"
 	done
 
 R3BugCatcher3BeatenText:
-	text "被打得像"
-	line "晚餐一樣慘！"
+	text "Done"
+	line "like dinner!"
 	done
 
 R3BugCatcher3AfterText:
-	text "訓練過的寶可夢"
-	line "比野生的"
-	cont "還要強喔！"
+	text "Trained #MON"
+	line "are stronger than"
+	cont "the wild ones!"
 	done
 
 R3Lass3SeenText:
-	text "呀！你是不是"
-	line "碰到我了？"
+	text "Eek! Did you"
+	line "touch me?"
 	done
 
 R3Lass3BeatenText:
-	text "就這樣嗎？"
+	text "That's it?"
 	done
 
 R3Lass3AfterText:
-	text "4號道路就在"
-	line "月見山的山腳。"
+	text "ROUTE 4 is at the"
+	line "foot of MT.MOON."
 	done
 
 Route3Era1_MapEvents:

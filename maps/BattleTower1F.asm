@@ -348,357 +348,448 @@ MovementData_BattleTowerBattleRoomPlayerTurnsToFaceNextOpponent:
 	step_end
 
 Text_BattleTowerWelcomesYou:
-	text "歡迎來到對戰塔！"
+	text "BATTLE TOWER"
+	line "welcomes you!"
 
-	para "我可以為您引導至"
-	line "對戰室。"
+	para "I could show you"
+	line "to a BATTLE ROOM."
 	done
 
 Text_WantToGoIntoABattleRoom:
-	text "您要進入對戰室"
-	line "挑戰嗎？"
+	text "Want to go into a"
+	line "BATTLE ROOM?"
 	done
 
 Text_RightThisWayToYourBattleRoom:
-	text "請往這邊走，前往"
-	line "您的對戰室。"
+	text "Right this way to"
+	line "your BATTLE ROOM."
 	done
 
 Text_BattleTowerIntroduction_1: ; unreferenced
-	text "對戰塔是專為"
-	line "寶可夢對戰而設的"
-	cont "設施。"
+	text "BATTLE TOWER is a"
+	line "facility made for"
+	cont "#MON battles."
 
-	para "來自各地的無數"
-	line "寶可夢訓練家齊聚"
-	cont "於此，在特製的"
-	cont "對戰室中展開對決"
-	cont "。"
+	para "Countless #MON"
+	line "trainers gather"
 
-	para "對戰塔內設有多間"
-	line "對戰室。"
+	para "from all over to"
+	line "hold battles in"
 
-	para "每間對戰室都有"
-	line "七位訓練家。"
+	para "specially designed"
+	line "BATTLE ROOMS."
 
-	para "若擊敗對戰室中的"
-	line "七位對手且戰績"
-	cont "優異，您就能成為"
-	cont "該對戰室的室長。"
+	para "There are many"
+	line "BATTLE ROOMS in"
+	cont "the BATTLE TOWER."
 
-	para "歷代室長都會記載"
-	line "於榮譽榜上留名。"
+	para "Each ROOM holds"
+	line "seven trainers."
 
-	para "您每天最多可以"
-	line "挑戰五間對戰室。"
+	para "If you defeat the"
+	line "seven in a ROOM,"
 
-	para "不過同一間對戰室"
-	line "每天只能挑戰一次"
-	cont "。"
+	para "and you have a"
+	line "good record, you"
 
-	para "若想中斷挑戰，"
-	line "請務必先記錄。"
+	para "could become the"
+	line "ROOM's LEADER."
 
-	para "否則將無法繼續"
-	line "該對戰室的挑戰。"
+	para "All LEADERS will"
+	line "be recorded in the"
+
+	para "HONOR ROLL for"
+	line "posterity."
+
+	para "You may challenge"
+	line "in up to five"
+
+	para "BATTLE ROOMS each"
+	line "day."
+
+	para "However, you may"
+	line "battle only once a"
+
+	para "day in any given"
+	line "ROOM."
+
+	para "To interrupt a"
+	line "session, you must"
+
+	para "SAVE. If not, you"
+	line "won't be able to"
+
+	para "resume your ROOM"
+	line "challenge."
 
 	para ""
 	done
 
 Text_BattleTowerIntroduction_2:
-	text "對戰塔是專為"
-	line "寶可夢對戰而設的"
-	cont "設施。"
+	text "BATTLE TOWER is a"
+	line "facility made for"
+	cont "#MON battles."
 
-	para "來自各地的無數"
-	line "寶可夢訓練家齊聚"
-	cont "於此，在特製的"
-	cont "對戰室中展開對決"
-	cont "。"
+	para "Countless #MON"
+	line "trainers gather"
 
-	para "對戰塔內設有多間"
-	line "對戰室。"
+	para "from all over to"
+	line "hold battles in"
 
-	para "每間對戰室都有"
-	line "七位訓練家。"
+	para "specially designed"
+	line "BATTLE ROOMS."
 
-	para "將他們全數擊敗，"
-	line "就能贏得獎品。"
+	para "There are many"
+	line "BATTLE ROOMS in"
+	cont "the BATTLE TOWER."
 
-	para "若想中斷挑戰，"
-	line "請務必先記錄。"
+	para "Each ROOM holds"
+	line "seven trainers."
 
-	para "否則將無法繼續"
-	line "該對戰室的挑戰。"
+	para "Beat them all, and"
+	line "win a prize."
+
+	para "To interrupt a"
+	line "session, you must"
+
+	para "SAVE. If not, you"
+	line "won't be able to"
+
+	para "resume your ROOM"
+	line "challenge."
 
 	para ""
 	done
 
 Text_ReceivedAListOfLeadersOnTheHonorRoll:
-	text "收到了榮譽榜上的"
-	line "室長名單。"
+	text "Received a list of"
+	line "LEADERS on the"
+	cont "HONOR ROLL."
 
 	para ""
 	done
 
 Text_PleaseConfirmOnThisMonitor:
-	text "請在這個螢幕上"
-	line "確認。"
+	text "Please confirm on"
+	line "this monitor."
 	done
 
 Text_ThankYou: ; unreferenced
-	text "非常感謝！"
+	text "Thank you!"
 
 	para ""
 	done
 
 Text_ThanksForVisiting:
-	text "感謝您的光臨！"
+	text "Thanks for"
+	line "visiting!"
 	done
 
 Text_BeatenAllTheTrainers_Mobile: ; unreferenced
-	text "恭喜您！"
+	text "Congratulations!"
 
-	para "您已擊敗所有"
-	line "訓練家！"
+	para "You've beaten all"
+	line "the trainers!"
 
-	para "<PLAYER>的這份"
-	line "佳績值得登錄，"
+	para "Your feat may be"
+	line "worth registering,"
 
-	para "您或許會被選為"
-	line "對戰室室長喔。"
+	para "<PLAYER>. With your"
+	line "results, you may"
+
+	para "be chosen as a"
+	line "ROOM LEADER."
 
 	para ""
 	done
 
 Text_CongratulationsYouveBeatenAllTheTrainers:
-	text "恭喜您！"
+	text "Congratulations!"
 
-	para "您已擊敗所有"
-	line "訓練家！"
+	para "You've beaten all"
+	line "the trainers!"
 
-	para "這份豐厚的獎品"
-	line "就頒發給您！"
+	para "For that, you get"
+	line "this great prize!"
 
 	para ""
 	done
 
 Text_AskRegisterRecord_Mobile: ; unreferenced
-	text "您想將這份紀錄"
-	line "登錄至中心嗎？"
+	text "Would you like to"
+	line "register your"
+
+	para "record with the"
+	line "CENTER?"
 	done
 
 Text_PlayerGotFive:
-	text "<PLAYER>獲得了5個"
+	text "<PLAYER> got five"
 	line "@"
 	text_ram wStringBuffer4
-	text "！@"
+	text "!@"
 	sound_item
 	text_promptbutton
 	text_end
 
 Text_YourPackIsStuffedFull:
-	text "哎呀，您的包包"
-	line "已經塞滿了。"
+	text "Oops, your PACK is"
+	line "stuffed full."
 
-	para "請騰出空間後"
-	line "再回來領取。"
+	para "Please make room"
+	line "and come back."
 	done
 
 Text_YourRegistrationIsComplete: ; unreferenced
-	text "您的登錄已完成。"
+	text "Your registration"
+	line "is complete."
 
-	para "歡迎下次再來！"
+	para "Please come again!"
 	done
 
 Text_WeHopeToServeYouAgain:
-	text "期待再次為您服務。"
+	text "We hope to serve"
+	line "you again."
 	done
 
 Text_PleaseStepThisWay:
-	text "請往這邊走。"
+	text "Please step this"
+	line "way."
 	done
 
 Text_WouldYouLikeToHearAboutTheBattleTower:
-	text "您需要聽取關於"
-	line "對戰塔的說明嗎？"
+	text "Would you like to"
+	line "hear about the"
+	cont "BATTLE TOWER?"
 	done
 
 Text_CantBeRegistered:
-	text "上一間對戰室的"
-	line "紀錄將無法登錄，"
-	cont "可以嗎？"
+	text "Your record from"
+	line "the previous"
+
+	para "BATTLE ROOM can't"
+	line "be registered. OK?"
 	done
 
 Text_CantBeRegistered_PreviousRecordDeleted:
-	text "上一間對戰室的"
-	line "紀錄將無法登錄。"
+	text "Your record from"
+	line "the previous"
 
-	para "此外，現有的紀錄"
-	line "也會被刪除，可以"
-	cont "嗎？"
+	para "BATTLE ROOM can't"
+	line "be registered."
+
+	para "Also, the existing"
+	line "record will be"
+	cont "deleted. OK?"
 	done
 
 Text_CheckTheLeaderHonorRoll: ; unreferenced
-	text "要查看室長榮譽榜"
-	line "嗎？"
+	text "Check the LEADER"
+	line "HONOR ROLL?"
 	done
 
 Text_ReadBattleTowerRules:
-	text "上面寫著對戰塔的"
-	line "規則。"
+	text "BATTLE TOWER rules"
+	line "are written here."
 
-	para "要閱讀規則嗎？"
+	para "Read the rules?"
 	done
 
 Text_BattleTowerRules:
-	text "可派出三隻寶可夢"
-	line "參加對戰。"
+	text "Three #MON may"
+	line "enter battles."
 
-	para "三隻寶可夢必須"
-	line "各不相同。"
+	para "All three must be"
+	line "different."
 
-	para "牠們攜帶的道具"
-	line "也必須各不相同。"
+	para "The items they"
+	line "hold must also be"
+	cont "different."
 
-	para "部分寶可夢可能"
-	line "還會有等級限制。"
+	para "Certain #MON"
+	line "may also have"
+
+	para "level restrictions"
+	line "placed on them."
 	done
 
 Text_BattleTower_LeftWithoutSaving:
-	text "不好意思！"
-	line "您在離開對戰室前"
-	cont "沒有記錄。"
+	text "Excuse me!"
+	line "You didn't SAVE"
 
-	para "非常抱歉，您本次"
-	line "的挑戰將被判定為"
-	cont "無效。"
+	para "before exiting"
+	line "the BATTLE ROOM."
+
+	para "I'm awfully sorry,"
+	line "but your challenge"
+
+	para "will be declared"
+	line "invalid."
 	done
 
 Text_YourMonWillBeHealedToFullHealth:
-	text "將為您的寶可夢"
-	line "完全恢復體力。"
+	text "Your #MON will"
+	line "be healed to full"
+	cont "health."
 	done
 
 Text_NextUpOpponentNo:
-	text "接下來是第@"
+	text "Next up, opponent"
+	line "no.@"
 	text_ram wStringBuffer3
-	text "位"
-	line "對手。準備好了嗎？"
+	text ". Ready?"
 	done
 
 Text_SaveBeforeConnecting_Mobile: ; unreferenced
-	text "連線至中心之前，"
-	line "將會先記錄進度。"
+	text "Your session will"
+	line "be SAVED before"
+
+	para "connecting with"
+	line "the CENTER."
 	done
 
 Text_SaveBeforeEnteringBattleRoom:
-	text "進入對戰室之前，"
-	line "將會先記錄您的"
-	cont "進度。"
+	text "Before entering"
+	line "the BATTLE ROOM,"
+
+	para "your progress will"
+	line "be saved."
 	done
 
 Text_SaveAndEndTheSession:
-	text "要記錄並結束本次"
-	line "挑戰嗎？"
+	text "SAVE and end the"
+	line "session?"
 	done
 
 Text_SaveBeforeReentry:
-	text "重新進入上一間"
-	line "對戰室前，將會先"
-	cont "記錄您的進度。"
+	text "Your record will"
+	line "be SAVED before"
+
+	para "you go back into"
+	line "the previous ROOM."
 	done
 
 Text_CancelYourBattleRoomChallenge:
-	text "要放棄本次對戰室"
-	line "的挑戰嗎？"
+	text "Cancel your BATTLE"
+	line "ROOM challenge?"
 	done
 
 Text_RegisterRecordOnFile_Mobile: ; unreferenced
-	text "我們留有您先前的"
-	line "紀錄，要將它登錄"
-	cont "至中心嗎？"
+	text "We have your"
+	line "previous record on"
+
+	para "file. Would you"
+	line "like to register"
+	cont "it at the CENTER?"
 	done
 
 Text_WeveBeenWaitingForYou:
-	text "恭候您多時了。"
-	line "請往這邊前往對戰"
-	cont "室。"
+	text "We've been waiting"
+	line "for you. This way"
+
+	para "to a BATTLE ROOM,"
+	line "please."
 	done
 
 Text_FiveDayBattleLimit_Mobile:
-	text "每天最多只能進入"
-	line "五間對戰室。"
+	text "You may enter only"
+	line "five BATTLE ROOMS"
+	cont "each day."
 
-	para "請明天再來挑戰。"
+	para "Please come back"
+	line "tomorrow."
 	done
 
 Text_TooMuchTimeElapsedNoRegister:
-	text "非常抱歉，距離您"
-	line "開始挑戰已過了"
-	cont "太長時間，"
+	text "Sorry, but it's"
+	line "not possible to"
 
-	para "因此無法將本次"
-	line "紀錄登錄至中心。"
+	para "register your"
+	line "current record at"
+
+	para "the CENTER because"
+	line "too much time has"
+
+	para "elapsed since the"
+	line "start of your"
+	cont "challenge."
 	done
 
 Text_RegisterRecordTimedOut_Mobile: ; unreferenced
-	text "非常抱歉，距離您"
-	line "開始挑戰已過了"
-	cont "太長時間，"
+; duplicate of Text_TooMuchTimeElapsedNoRegister
+	text "Sorry, but it's"
+	line "not possible to"
 
-	para "因此無法將最近的"
-	line "紀錄登錄至中心。"
+	para "register your most"
+	line "recent record at"
+
+	para "the CENTER because"
+	line "too much time has"
+
+	para "elapsed since the"
+	line "start of your"
+	cont "challenge."
 	done
 
 Text_AMonLevelExceeds:
-	text "你的寶可夢中有"
-	line "等級超過@"
+	text "One or more of"
+	line "your #MON's"
+	cont "levels exceeds @"
 	text_decimal wScriptVar, 1, 3
-	text "的。"
+	text "."
 	done
 
 Text_MayNotEnterABattleRoomUnderL70:
 	text_ram wcd49
-	text "無法"
-	line "進入等級70以下的"
-	cont "對戰室。"
+	text " may not"
+	line "enter a BATTLE"
+	cont "ROOM under L70."
 
-	para "這間對戰室是"
-	line "等級@"
+	para "This BATTLE ROOM"
+	line "is for L@"
 	text_decimal wScriptVar, 1, 3
-	text "專用。"
+	text "."
 	done
 
 Text_BattleTowerYoungster:
-	text "才剛遇上第一位"
-	line "對手就瞬間慘敗……"
-	cont "我真沒用……"
+	text "Destroyed by the"
+	line "first opponent in"
+
+	para "no time at all…"
+	line "I'm no good…"
 	done
 
 Text_BattleTowerCooltrainerF:
-	text "雖然這裡有好多間"
-	line "對戰室，但我打算"
-	cont "全部稱霸！"
+	text "There are lots of"
+	line "BATTLE ROOMS, but"
+
+	para "I'm going to win"
+	line "them all!"
 	done
 
 Text_BattleTowerGranny:
-	text "對戰中不能使用"
-	line "道具，真是嚴苛的"
-	cont "考驗呢。"
+	text "It's a grueling"
+	line "task, not being"
 
-	para "讓寶可夢攜帶道具"
-	line "正是克敵制勝的"
-	cont "關鍵喔。"
+	para "able to use items"
+	line "in battle."
+
+	para "Making your"
+	line "#MON hold items"
+
+	para "is the key to"
+	line "winning battles."
 	done
 
 Text_BattleTowerBugCatcher:
-	text "我想試試看只靠蟲"
-	line "寶可夢能走到多遠"
-	cont "。"
+	text "I'm trying to see"
+	line "how far I can go"
 
-	para "千萬別遇上火屬性"
-	line "寶可夢啊……"
+	para "using just bug"
+	line "#MON."
+
+	para "Don't let there be"
+	line "any fire #MON…"
 	done
 
 BattleTower1F_MapEvents:

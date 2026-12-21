@@ -96,96 +96,93 @@ SilphCo2FG1Door2Script:
 
 
 TrainerSilphCo2FG1ASeenText:
-	text "救命啊！"
-	line "我是西爾佛公司的"
-	cont "員工。"
+	text "Help! I'm a SILPH"
+	line "employee."
 	done
 
 TrainerSilphCo2FG1ABeatenText:
-	text "你怎麼"
-	line "知道我是"
-	cont "火箭隊的？"
+	text "How did you know"
+	line "I was a ROCKET?"
 	done
 
 TrainerSilphCo2FG1AAfterText:
-	text "我同時在"
-	line "西爾佛公司和"
-	cont "火箭隊工作！"
+	text "I work for both"
+	line "SILPH and TEAM"
+	cont "ROCKET!"
 	done
 
 TrainerSilphCo2FG1BSeenText:
-	text "這裡禁止進入！"
-	line "回家去吧！"
+	text "It's off limits"
+	line "here! Go home!"
 	done
 
 TrainerSilphCo2FG1BBeatenText:
-	text "你很"
-	line "厲害。"
+	text "You're"
+	line "good."
 	done
 
 TrainerSilphCo2FG1BAfterText:
-	text "你解得開"
-	line "這裡的迷宮嗎？"
+	text "Can you solve the"
+	line "maze in here?"
 	done
 
 TrainerSilphCo2FG1CSeenText:
-	text "小孩子"
-	line "不准進來！"
+	text "No kids are"
+	line "allowed in here!"
 	done
 
 TrainerSilphCo2FG1CBeatenText:
-	text "好強！"
+	text "Tough!"
 	done
 
 TrainerSilphCo2FG1CAfterText:
-	text "菱形的地板"
-	line "是傳送板！"
-	para "那可是"
-	line "高科技的"
-	cont "傳送裝置！"
+	text "Diamond shaped"
+	line "tiles are tele-"
+	cont "port blocks!"
+	para "They're hi-tech"
+	line "transporters!"
 	done
 
 TrainerSilphCo2FG1DSeenText:
-	text "喂，小鬼！"
-	line "你在這裡"
-	cont "做什麼？"
+	text "Hey kid! What are"
+	line "you doing here?"
 	done
 
 TrainerSilphCo2FG1DBeatenText:
-	text "我搞砸了！"
+	text "I goofed!"
 	done
 
 TrainerSilphCo2FG1DAfterText:
-	text "西爾佛公司"
-	line "將會被"
-	cont "火箭隊併吞！"
+	text "SILPH CO. will be"
+	line "merged with TEAM"
+	cont "ROCKET!"
 	done
 
 SilphCo2FG1WorkerFGiveText:
-	text "呀！"
-	line "不要傷害我！"
-	para "我、我把這個"
-	line "給你就是了！"
+	text "Eeek! No! Stop!"
+	line "Help!"
+	para "Oh, you're not"
+	line "with TEAM ROCKET."
+	cont "Here, take this!"
 	done
 
 SilphCo2FG1WorkerFTMText:
-	text "招式學習器３６"
-	line "是污泥炸彈！"
-	para "用毒性的污泥"
-	line "攻擊對手，"
-	cont "有時會讓對方"
-	cont "中毒！"
+	text "TM36 is"
+	line "SLUDGE BOMB!"
+	para "It hurls toxic"
+	line "sludge that may"
+	cont "poison the foe!"
 	done
 
 SilphCo2FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo2FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo2FGen1_MapEvents:
 	db 0, 0 ; filler

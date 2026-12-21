@@ -31,23 +31,32 @@ SlowpokeWellB2FTMRainDance:
 	itemball TM_RAIN_DANCE
 
 SlowpokeWellB2FGymGuideText:
-	text "我在等著看"
-	line "呆呆獸進化的"
-	cont "那一刻。"
-	para "經過觀察，"
-	line "我有了新發現。"
-	para "帶著王者之證的"
-	line "呆呆獸，"
-	para "常常會被"
-	line "大舌貝咬住。"
-	para "來，這個王者之證"
-	line "分你一個。"
+	text "I'm waiting to see"
+	line "SLOWPOKE's moment"
+	cont "of evolution."
+
+	para "Through observa-"
+	line "tion, I made a new"
+	cont "discovery."
+
+	para "A SLOWPOKE with a"
+	line "KING'S ROCK often"
+
+	para "gets bitten by a"
+	line "SHELLDER."
+
+	para "Here, I'll share a"
+	line "KING'S ROCK with"
+	cont "you."
 	done
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
-	text "我要學呆呆獸。"
-	para "我會耐心等待，"
-	line "直到看見牠進化。"
+	text "I'm going to be"
+	line "like SLOWPOKE."
+
+	para "I'll wait patient-"
+	line "ly, so I can see"
+	cont "one evolve."
 	done
 
 SlowpokeWellB2F_MapEvents:

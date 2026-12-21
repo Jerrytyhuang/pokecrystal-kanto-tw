@@ -46,46 +46,56 @@ GoldenrodBikeShopBicycle:
 	jumptext GoldenrodBikeShopBicycleText
 
 GoldenrodBikeShopClerkIntroText:
-	text "……唉……我搬來這裡開"
-	line "店，但自行車卻一台"
-	cont "都賣不出去。為什麼"
-	cont "呢？"
-	para "你可以幫我騎著自行"
-	line "車出去打廣告嗎？"
+	text "…sigh… I moved"
+	line "here, but I can't"
+
+	para "sell my BICYCLES."
+	line "Why is that?"
+
+	para "Could you ride a"
+	line "BICYCLE and adver-"
+	cont "tise for me?"
 	done
 
 GoldenrodBikeShopClerkAgreedText:
-	text "真的嗎？太棒了！"
-	para "把你的名字和電話留"
-	line "給我，我就借你一台"
-	cont "自行車！"
+	text "Really? Great!"
+
+	para "Give me your name"
+	line "and phone number,"
+
+	para "and I'll loan you"
+	line "a BICYCLE."
 	done
 
 BorrowedABicycleText:
-	text "<PLAYER>借到了一台"
-	line "自行車！"
+	text "<PLAYER> borrowed a"
+	line "BICYCLE."
 	done
 
 GoldenrodBikeShopClerkFirstRateBikesText:
-	text "我的自行車可是一流"
-	line "的！不管去哪裡都能"
-	cont "騎喔。"
+	text "My BICYCLES are"
+	line "first-rate! You"
+
+	para "can ride them"
+	line "anywhere."
 	done
 
 GoldenrodBikeShopClerkRefusedText:
-	text "……唉……這世上還有好"
-	line "心人嗎……"
+	text "…sigh… Oh, for"
+	line "the kindness of"
+	cont "people…"
 	done
 
 GoldenrodBikeShopJustReleasedCompactBikeText:
-	text "全新發售！"
-	para "頂級輕巧折疊自行車"
-	line "！"
+	text "Just released!"
+
+	para "First-rate compact"
+	line "BICYCLES!"
 	done
 
 GoldenrodBikeShopBicycleText:
-	text "是一台閃閃發亮的新"
-	line "自行車！"
+	text "It's a shiny new"
+	line "BICYCLE!"
 	done
 
 GoldenrodBikeShop_MapEvents:

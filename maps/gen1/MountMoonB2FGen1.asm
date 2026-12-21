@@ -177,112 +177,125 @@ MtMoonB2FTM01:
 
 
 TrainerMtMoonB2FRocket1SeenText:
-	text "我們火箭隊是寶可夢"
-	line "黑幫！"
+	text "We, TEAM ROCKET,"
+	line "are #MON"
+	cont "gangsters!"
 	done
 
 TrainerMtMoonB2FRocket1BeatenText:
-	text "搞砸了！"
+	text "I blew it!"
 	done
 
 TrainerMtMoonB2FRocket1AfterText:
-	text "可惡！我的同伴不會"
-	line "放過你的！"
+	text "Darn it all! My"
+	line "associates won't"
+	cont "stand for this!"
 	done
 
 TrainerMtMoonB2FRocket2SeenText:
-	text "我們在這裡幹一票大"
-	line "的！小鬼，滾開！"
+	text "We're pulling a"
+	line "big job here! Get"
+	cont "lost, kid!"
 	done
 
 TrainerMtMoonB2FRocket2BeatenText:
-	text "你還真行啊。"
+	text "So, you are good."
 	done
 
 TrainerMtMoonB2FRocket2AfterText:
-	text "如果找到化石就交給"
-	line "我，然後快滾！"
+	text "If you find a"
+	line "fossil, give it to"
+	cont "me and scram!"
 	done
 
 TrainerMtMoonB2FRocket3SeenText:
-	text "小孩子不要管大人的"
-	line "事！"
+	text "Little kids"
+	line "shouldn't be"
+	cont "messing around"
+	cont "with grown-ups!"
 	done
 
 TrainerMtMoonB2FRocket3BeatenText:
-	text "氣死我了！"
+	text "I'm steamed!"
 	done
 
 TrainerMtMoonB2FRocket3AfterText:
-	text "在人類出現以前，寶"
-	line "可夢就住在這裡了。"
+	text "#MON lived here"
+	line "long before people"
+	cont "came."
 	done
 
 MtMoonB2FBothMineText:
-	text "喂，站住！"
-	para "這些化石是我先找到"
-	line "的！兩個都是我的！"
+	text "Hey, stop!"
+	para "I found these"
+	line "fossils! They're"
+	cont "both mine!"
 	done
 
 MtMoonB2FShareText:
-	text "好啦！我分你就是了"
-	line "！"
+	text "OK! I'll share!"
 	done
 
 MtMoonB2FEachTakeOneText:
-	text "我們一人拿一個！不"
-	line "准貪心喔！"
+	text "We'll each take"
+	line "one! No being"
+	cont "greedy!"
 	done
 
 MtMoonB2FLabText:
-	text "在很遠的紅蓮島上，"
-	line "有一間寶可夢研究所"
-	cont "。"
-	para "他們在研究讓化石復"
-	line "活的方法。"
+	text "Far away, on"
+	line "CINNABAR ISLAND,"
+	cont "there's a #MON"
+	cont "LAB."
+	para "They do research"
+	line "on regenerating"
+	cont "fossils."
 	done
 
 MtMoonB2FThisIsMineText:
-	text "好吧。那這個就是我"
-	line "的了！"
+	text "All right. Then"
+	line "this is mine!"
 	done
 
 MtMoonB2FWantDomeText:
-	text "你要拿甲殼化石嗎？"
+	text "Do you want the"
+	line "DOME FOSSIL?"
 	done
 
 MtMoonB2FWantHelixText:
-	text "你要拿貝殼化石嗎？"
+	text "Do you want the"
+	line "HELIX FOSSIL?"
 	done
 
 MtMoonB2FGotDomeText:
-	text "<PLAYER>得到了"
-	line "甲殼化石！"
+	text "<PLAYER> got the"
+	line "DOME FOSSIL!"
 	done
 
 MtMoonB2FGotHelixText:
-	text "<PLAYER>得到了"
-	line "貝殼化石！"
+	text "<PLAYER> got the"
+	line "HELIX FOSSIL!"
 	done
 
 MtMoonB2FStopRightThereText:
-	text "給我站住！"
+	text "Stop right there!"
 	done
 
 MtMoonB2FFossilIsRocketsText:
-	text "那個化石是我們火箭"
-	line "隊的！"
-	para "乖乖投降，不然就準"
-	line "備開打吧！"
+	text "That fossil is"
+	line "TEAM ROCKET's!"
+	para "Surrender now, or"
+	line "prepare to fight!"
 	done
 
 MtMoonB2FBratBeatUsText:
-	text "竟然輸給一個小鬼？"
+	text "A brat beat us?"
 	done
 
 MtMoonB2FBlastOffText:
-	text "火箭隊又要被打飛了"
-	line "啦～！"
+	text "TEAM ROCKET, blast"
+	line "off at the speed"
+	cont "of light!"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

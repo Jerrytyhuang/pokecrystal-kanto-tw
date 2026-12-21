@@ -351,260 +351,264 @@ ViridianGymG1Revive:
 
 
 TrainerViridianGymG1ASeenText:
-	text "嘿！"
-	line "你應該已經"
-	cont "快沒力了吧！"
+	text "Heh! You must be"
+	line "running out of"
+	cont "steam by now!"
 	done
 
 TrainerViridianGymG1ABeatenText:
-	text "我沒力"
-	line "了！"
+	text "I ran out"
+	line "of gas!"
 	done
 
 TrainerViridianGymG1AAfterText:
-	text "要跟上我們的"
-	line "館主，"
-	cont "得要有實力！"
+	text "You need power to"
+	line "keep up with our"
+	cont "GYM LEADER!"
 	done
 
 TrainerViridianGymG1BSeenText:
-	text "吼喔喔喔！"
-	line "我要讓自己"
-	cont "怒火中燒！"
+	text "Rrrroar! I'm"
+	line "working myself"
+	cont "into a rage!"
 	done
 
 TrainerViridianGymG1BBeatenText:
-	text "哇啊！"
+	text "Wargh!"
 	done
 
 TrainerViridianGymG1BAfterText:
-	text "我還不夠"
-	line "格啊！"
+	text "I'm still not"
+	line "worthy!"
 	done
 
 TrainerViridianGymG1CSeenText:
-	text "我和寶可夢"
-	line "一起演奏出"
-	cont "美妙的音樂！"
+	text "#MON and I, we"
+	line "make wonderful"
+	cont "music together!"
 	done
 
 TrainerViridianGymG1CBeatenText:
-	text "你們真是"
-	line "完美的和聲！"
+	text "You are in"
+	line "perfect harmony!"
 	done
 
 TrainerViridianGymG1CAfterText:
-	text "你知道我們"
-	line "館主的真實"
-	cont "身分嗎？"
+	text "Do you know the"
+	line "identity of our"
+	cont "GYM LEADER?"
 	done
 
 TrainerViridianGymG1DSeenText:
-	text "空手道是"
-	line "武術的"
-	cont "最高境界！"
+	text "Karate is the"
+	line "ultimate form of"
+	cont "martial arts!"
 	done
 
 TrainerViridianGymG1DBeatenText:
-	text "阿嚏！"
+	text "Atcho!"
 	done
 
 TrainerViridianGymG1DAfterText:
-	text "要是我的寶可夢"
-	line "空手道跟我"
-	cont "一樣厲害……"
+	text "If my #MON"
+	line "were as good at"
+	cont "Karate as I..."
 	done
 
 TrainerViridianGymG1ESeenText:
-	text "真正有才華的人"
-	line "會贏得"
-	cont "很漂亮！"
+	text "The truly"
+	line "talented win with"
+	cont "style!"
 	done
 
 TrainerViridianGymG1EBeatenText:
-	text "我失手"
-	line "了！"
+	text "I lost"
+	line "my grip!"
 	done
 
 TrainerViridianGymG1EAfterText:
-	text "館主會罵我的！"
+	text "The LEADER will"
+	line "scold me!"
 	done
 
 TrainerViridianGymG1FSeenText:
-	text "我是空手道王！"
-	line "你的命運"
-	cont "掌握在我手中！"
+	text "I'm the KARATE"
+	line "KING! Your fate"
+	cont "rests with me!"
 	done
 
 TrainerViridianGymG1FBeatenText:
-	text "啊呀！"
+	text "Ayah!"
 	done
 
 TrainerViridianGymG1FAfterText:
-	text "寶可夢聯盟？"
-	line "就憑你？"
-	cont "別太囂張了！"
+	text "#MON LEAGUE?"
+	line "You? Don't get"
+	cont "cocky!"
 	done
 
 TrainerViridianGymG1GSeenText:
-	text "我的鞭子一響，"
-	line "你的寶可夢"
-	cont "就會嚇得發抖！"
+	text "Your #MON will"
+	line "cower at the"
+	cont "crack of my whip!"
 	done
 
 TrainerViridianGymG1GBeatenText:
-	text "好痛！"
-	line "揮鞭反彈了！"
+	text "Yowch!"
+	line "Whiplash!"
 	done
 
 TrainerViridianGymG1GAfterText:
-	text "等等！"
-	line "我只是"
-	cont "一時大意！"
+	text "Wait! I was just"
+	line "careless!"
 	done
 
 TrainerViridianGymG1HSeenText:
-	text "常磐道館關閉了"
-	line "很久，"
-	cont "但現在我們的"
-	cont "館主回來了！"
+	text "VIRIDIAN GYM was"
+	line "closed for a long"
+	cont "time, but now our"
+	cont "LEADER is back!"
 	done
 
 TrainerViridianGymG1HBeatenText:
-	text "我輸了？"
+	text "I was beaten?"
 	done
 
 TrainerViridianGymG1HAfterText:
-	text "只有打敗我們的"
-	line "館主，"
-	cont "才能前往"
-	cont "寶可夢聯盟！"
+	text "You can go onto"
+	line "#MON LEAGUE"
+	cont "only by defeating"
+	cont "our GYM LEADER!"
 	done
 
 ViridianGymG1GiovanniIntroText:
-	text "坂木：哇哈哈哈！"
-	line "這裡是"
-	cont "我的根據地！"
-	para "我本來打算在這裡"
-	line "讓火箭隊"
-	cont "東山再起！"
-	para "可是又被你"
-	line "找到了！"
-	cont "也罷！"
-	para "這次我不會"
-	line "再手下留情了！"
-	para "再一次，"
-	line "你將面對最強的"
-	cont "訓練家坂木！"
+	text "GIOVANNI: Fwaha-"
+	line "haha! This is my"
+	cont "hideout!"
+	para "I planned to"
+	line "resurrect TEAM"
+	cont "ROCKET here!"
+	para "But, you have"
+	line "caught me again!"
+	cont "So be it!"
+	para "This time, I'm"
+	line "not holding back!"
+	para "Once more, you"
+	line "shall face"
+	cont "GIOVANNI, the"
+	cont "greatest trainer!"
 	done
 
 ViridianGymG1GiovanniWinText:
-	text "哈！"
-	line "真是一場"
-	cont "激烈的戰鬥！"
-	para "你贏了！"
-	line "作為證明，"
-	cont "這是綠色徽章！"
+	text "Ha! That was a"
+	line "truly intense"
+	cont "fight!"
+	para "You have won!"
+	line "As proof, here is"
+	cont "the EARTHBADGE!"
 	prompt
 
 ViridianGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "綠色徽章！"
+	text "<PLAYER> received"
+	line "the EARTHBADGE!"
 	done
 
 ViridianGymG1BadgeInfoText:
-	text "有了綠色徽章，"
-	line "任何等級的"
-	cont "寶可夢都會"
-	cont "聽你的話！"
-	para "這是你身為"
-	line "寶可夢訓練家的"
-	cont "實力證明！"
-	para "有了它，你就能"
-	line "進入寶可夢聯盟！"
+	text "The EARTHBADGE"
+	line "makes #MON of"
+	cont "any level obey!"
+	para "It is evidence of"
+	line "your mastery as a"
+	cont "#MON trainer!"
+	para "With it, you can"
+	line "enter the #MON"
+	cont "LEAGUE!"
 	done
 
 ViridianGymG1TakeThisText:
-	text "這是我送你"
-	line "挑戰寶可夢聯盟的"
-	cont "禮物！"
+	text "It is my gift for"
+	line "your #MON"
+	cont "LEAGUE challenge!"
 	done
 
 ViridianGymG1TMExplanationText:
-	text "招式學習器27"
-	line "是報恩！"
-	para "寶可夢越親近你，"
-	line "威力就越強！"
-	para "我很久以前"
-	line "經營這座道館時"
-	cont "就留著它了……"
+	text "TM27 is RETURN!"
+	para "The more your"
+	line "#MON likes you,"
+	cont "the stronger it"
+	cont "gets!"
+	para "I kept it from"
+	line "when I ran this"
+	cont "GYM long ago..."
 	done
 
 ViridianGymG1NoRoomText:
-	text "你沒有地方"
-	line "放這個！"
+	text "You do not have"
+	line "space for this!"
 	done
 
 ViridianGymG1FarewellText:
-	text "輸了的我，"
-	line "已經沒臉面對"
-	cont "手下了！"
-	para "火箭隊"
-	line "永遠解散了！"
-	para "我要把餘生"
-	line "奉獻給"
-	cont "寶可夢的研究！"
-	para "後會有期！"
-	line "再會了！"
+	text "Having lost, I"
+	line "cannot face my"
+	cont "underlings!"
+	para "TEAM ROCKET is"
+	line "finished forever!"
+	para "I will dedicate"
+	line "my life to the"
+	cont "study of #MON!"
+	para "Let us meet again"
+	line "some day!"
+	cont "Farewell!"
 	done
 
 ViridianGymG1RematchAskText:
-	text "坂木：……是你啊。"
-	para "想再跟我"
-	line "較量一次嗎？"
+	text "GIOVANNI: ..."
+	line "So it's you."
+	para "Do you wish to"
+	line "battle me again?"
 	done
 
 ViridianGymG1RematchAcceptText:
-	text "很好！"
-	line "我就再陪你"
-	cont "打一場！"
+	text "Very well! I'll"
+	line "take you on one"
+	cont "more time!"
 	done
 
 ViridianGymG1RematchWinText:
-	text "呵……"
-	line "你果然是"
-	cont "真正的強者。"
+	text "Heh... You truly"
+	line "are a formidable"
+	cont "trainer."
 	prompt
 
 ViridianGymG1RematchAfterText:
-	text "你的實力，"
-	line "連我都"
-	cont "不得不承認。"
+	text "Even I must"
+	line "acknowledge your"
+	cont "strength."
 	done
 
 ViridianGymG1RematchNoText:
-	text "是嗎。"
-	line "那就去吧。"
+	text "I see. Then go."
 	done
 
 ViridianGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "連我也不知道"
-	line "常磐館主的"
-	cont "真實身分！"
-	para "這會是所有"
-	line "館主裡"
-	cont "最難纏的一位！"
-	para "聽說這裡的"
-	line "訓練家都喜歡"
-	cont "地面屬性的"
-	cont "寶可夢！"
+	text "Yo! Champ in"
+	line "making!"
+	para "Even I don't know"
+	line "VIRIDIAN LEADER's"
+	cont "identity!"
+	para "This will be the"
+	line "toughest of all"
+	cont "the GYM LEADERs!"
+	para "I heard that the"
+	line "trainers here"
+	cont "like ground-type"
+	cont "#MON!"
 	done
 
 ViridianGymG1GuideWonText:
-	text "太讓人吃驚了！"
-	line "坂木竟然是"
-	cont "這裡的館主？"
+	text "Blow me away!"
+	line "GIOVANNI was the"
+	cont "GYM LEADER here?"
 	done
 ViridianGymGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "漩渦@" ; species name
-	dw 10, 350 ; height (dm), weight (hg)
+	db "SPIRAL@" ; species name
+	dw 303, 770 ; height, weight
 
-	db   "過於沉重的甲殼"
-	next "讓牠只能勉強捕捉"
-	next "附近的食物來吃。"
+	db   "Its heavy shell"
+	next "allowed it to"
+	next "reach only nearby"
 
-	page "這或許正是導致"
-	next "牠們最終走向滅絕"
-	next "的真正原因。@"
+	page "food. This could"
+	next "be the reason it"
+	next "is extinct.@"

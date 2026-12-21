@@ -247,127 +247,169 @@ DudeMovementData2b:
 	step_end
 
 CatchingTutorialBoxFullText:
-	text "寶可夢會躲在"
-	line "草叢裡。"
-	para "誰也不知道牠們"
-	line "什麼時候會跳出來……"
+	text "#MON hide in"
+	line "the grass. Who"
+
+	para "knows when they'll"
+	line "pop out…"
 	done
 
 CatchingTutorialIntroText:
-	text "我看過你好幾次了。"
-	para "你抓了幾隻"
-	line "寶可夢了？"
-	para "要不要我示範"
-	line "怎麼捕捉寶可夢"
-	cont "給你看？"
+	text "I've seen you a"
+	line "couple times. How"
+
+	para "many #MON have"
+	line "you caught?"
+
+	para "Would you like me"
+	line "to show you how to"
+	cont "catch #MON?"
 	done
 
 CatchingTutorialDebriefText:
-	text "就是這樣抓的。"
-	para "先削弱牠們的體力，"
-	line "寶可夢就比較"
-	cont "容易抓到。"
+	text "That's how you do"
+	line "it."
+
+	para "If you weaken them"
+	line "first, #MON are"
+	cont "easier to catch."
 	done
 
 CatchingTutorialDeclinedText:
-	text "喔，那好吧。"
-	para "總之，想抓寶可夢"
-	line "就得多走走。"
+	text "Oh. Fine, then."
+
+	para "Anyway, if you"
+	line "want to catch"
+
+	para "#MON, you have"
+	line "to walk a lot."
 	done
 
 CatchingTutorialRepeatText:
-	text "咦？你要我示範"
-	line "怎麼捕捉寶可夢嗎？"
+	text "Huh? You want me"
+	line "to show you how to"
+	cont "catch #MON?"
 	done
 
 Route29YoungsterText:
-	text "喲。"
-	line "你的寶可夢還好嗎？"
-	para "如果牠們很弱，"
-	line "還沒準備好對戰，"
-	cont "就別走進草叢。"
+	text "Yo. How are your"
+	line "#MON?"
+
+	para "If they're weak"
+	line "and not ready for"
+
+	para "battle, keep out"
+	line "of the grass."
 	done
 
 Route29TeacherText:
-	text "看到那些斷崖了嗎？"
-	line "從上面跳下去"
-	cont "好可怕。"
-	para "不過這樣不用"
-	line "穿過草叢也能"
-	cont "到若葉鎮喔。"
+	text "See those ledges?"
+	line "It's scary to jump"
+	cont "off them."
+
+	para "But you can go to"
+	line "NEW BARK without"
+
+	para "walking through"
+	line "the grass."
 	done
 
 Route29FisherText:
-	text "我想休息一下，"
-	line "所以先記錄了"
-	cont "目前的進度。"
+	text "I wanted to take a"
+	line "break, so I saved"
+
+	para "to record my"
+	line "progress."
 	done
 
 Route29CooltrainerMText_WaitingForDay: ; unreferenced
-	text "我在等只有"
-	line "白天才會出現的"
-	cont "寶可夢。"
+	text "I'm waiting for"
+	line "#MON that"
+
+	para "appear only in the"
+	line "daytime."
 	done
 
 Route29CooltrainerMText_WaitingForNight:
-	text "我在等只有"
-	line "晚上才會出現的"
-	cont "寶可夢。"
+	text "I'm waiting for"
+	line "#MON that"
+
+	para "appear only at"
+	line "night."
 	done
 
 Route29CooltrainerMText_WaitingForMorning:
-	text "我在等只有"
-	line "早上才會出現的"
-	cont "寶可夢。"
+	text "I'm waiting for"
+	line "#MON that"
+
+	para "appear only in the"
+	line "morning."
 	done
 
 MeetTuscanyText:
-	text "星琪二：我們"
-	line "應該是第一次"
-	cont "見面吧？"
-	para "請容我"
-	line "自我介紹。"
-	para "我是星期二的"
-	line "星琪二。"
+	text "TUSCANY: I do be-"
+	line "lieve that this is"
+
+	para "the first time"
+	line "we've met?"
+
+	para "Please allow me to"
+	line "introduce myself."
+
+	para "I am TUSCANY of"
+	line "Tuesday."
 	done
 
 TuscanyGivesGiftText:
-	text "作為見面禮，"
-	line "請收下這個"
-	cont "粉紅色蝴蝶結。"
+	text "By way of intro-"
+	line "duction, please"
+
+	para "accept this gift,"
+	line "a PINK BOW."
 	done
 
 TuscanyGaveGiftText:
-	text "星琪二：你不覺得"
-	line "它非常可愛嗎？"
-	para "它能增強一般屬性"
-	line "招式的威力。"
-	para "我相信它一定"
-	line "派得上用場。"
+	text "TUSCANY: Wouldn't"
+	line "you agree that it"
+	cont "is most adorable?"
+
+	para "It strengthens"
+	line "normal-type moves."
+
+	para "I am certain it"
+	line "will be of use."
 	done
 
 TuscanyTuesdayText:
-	text "星琪二：你見過"
-	line "我姊姊星琪一嗎？"
-	para "還是我弟弟星琪三？"
-	para "我是七個兄弟姊妹"
-	line "中的老二。"
+	text "TUSCANY: Have you"
+	line "met MONICA, my"
+	cont "older sister?"
+
+	para "Or my younger"
+	line "brother, WESLEY?"
+
+	para "I am the second of"
+	line "seven children."
 	done
 
 TuscanyNotTuesdayText:
-	text "星琪二：今天"
-	line "不是星期二。"
-	cont "真是遺憾……"
+	text "TUSCANY: Today is"
+	line "not Tuesday. That"
+	cont "is unfortunate…"
 	done
 
 Route29Sign1Text:
-	text "29號道路"
-	para "吉花市－若葉鎮"
+	text "ROUTE 29"
+
+	para "CHERRYGROVE CITY -"
+	line "NEW BARK TOWN"
 	done
 
 Route29Sign2Text:
-	text "29號道路"
-	para "吉花市－若葉鎮"
+	text "ROUTE 29"
+
+	para "CHERRYGROVE CITY -"
+	line "NEW BARK TOWN"
 	done
 
 Route29_MapEvents:

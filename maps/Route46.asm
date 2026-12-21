@@ -175,73 +175,83 @@ Route46FruitTree2:
 	fruittree FRUITTREE_ROUTE_46_2
 
 HikerBaileySeenText:
-	text "好啦！"
-	line "讓你見識山上"
-	cont "寶可夢的力量！"
+	text "Awright! I'll show"
+	line "you the power of"
+	cont "mountain #MON!"
 	done
 
 HikerBaileyBeatenText:
-	text "饒了我吧！"
-	line "我見識到"
-	cont "你的力量了！"
+	text "Mercy! You showed"
+	line "me your power!"
 	done
 
 HikerBaileyAfterBattleText:
-	text "結束了。"
-	line "我不在意。"
-	cont "我們登山男"
-	cont "就是這樣。"
+	text "It's over. I don't"
+	line "mind. We HIKERS"
+	cont "are like that."
 	done
 
 CamperTedSeenText:
-	text "我也在培育"
-	line "寶可夢！"
-	para "要跟我對戰嗎？"
+	text "I'm raising #-"
+	line "MON too!"
+
+	para "Will you battle"
+	line "with me?"
 	done
 
 CamperTedBeatenText:
-	text "什……？"
+	text "Wha…?"
 	done
 
 CamperTedAfterBattleText:
-	text "我盡力了，"
-	line "可是還差一點。"
-	para "不找藉口，"
-	line "我承認我輸了。"
+	text "I did my best but"
+	line "came up short."
+
+	para "No excuses--I"
+	line "admit I lost."
 	done
 
 PicnickerErin1SeenText:
-	text "我也在培育"
-	line "寶可夢！"
-	para "要跟我對戰嗎？"
+	text "I raise #MON"
+	line "too!"
+
+	para "Will you battle"
+	line "with me?"
 	done
 
 PicnickerErin1BeatenText:
-	text "哎呀，可惡！"
+	text "Oh, rats!"
 	done
 
 PicnickerErinAfterBattleText:
-	text "我去過很多道館，"
-	line "不過我最喜歡"
-	cont "滿金市的道館。"
-	para "裡面開滿了"
-	line "漂亮的花！"
+	text "I've been to many"
+	line "GYMS, but the GYM"
+
+	para "in GOLDENROD is my"
+	line "favorite."
+
+	para "It's filled with"
+	line "pretty flowers!"
 	done
 
 PicnickerErin2BeatenText:
-	text "嗚……"
-	line "我老是輸！"
-	para "只好更努力了！"
-	para "總之，謝謝你"
-	line "一次又一次"
-	cont "跟我對戰。"
-	cont "這是上次說好"
-	cont "的禮物。"
+	text "Aww… I keep losing"
+	line "all the time!"
+
+	para "I'll just have to"
+	line "try harder!"
+
+	para "Anyway, thanks for"
+	line "battling me again"
+
+	para "and again. Here's"
+	line "that present from"
+	cont "the other time."
 	done
 
 Route46SignText:
-	text "46號道路"
-	para "前方是山路"
+	text "ROUTE 46"
+	line "MOUNTAIN RD. AHEAD"
 	done
 
 Route46_MapEvents:

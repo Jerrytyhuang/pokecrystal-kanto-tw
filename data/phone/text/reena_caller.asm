@@ -1,80 +1,88 @@
 ReenaMonsIsAPerfectMatchText:
-	text "聽我說，親愛的…"
+	text "Listen, dear…"
 
-	para "你還記得我的"
+	para "Do you recall my"
 	line "@"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "?"
 
-	para "對，沒錯，就是那"
-	line "隻迷人的"
-	cont "@"
+	para "Yes, exactly. That"
+	line "lovely @"
 	text_ram wStringBuffer4
-	text "。"
+	text "."
 
-	para "你不覺得牠跟我簡"
-	line "直是天作之合嗎？"
+	para "Wouldn't you agree"
+	line "it's a perfect"
+	cont "match for me?"
 	done
 
 ReenaDefeatedMonText:
-	text "我遇過野生的"
-	line "@"
+	text "Have I ever faced"
+	line "a wild @"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "?"
 
-	para "這還用問嗎？"
+	para "You need to ask?"
 
 	para "@"
 	text_ram wStringBuffer4
-	text "我都"
-	line "打敗過不知道幾次"
-	cont "了！"
+	text " I've"
+	line "beaten on numerous"
+	cont "occasions!"
 	done
 
 ReenaLostAMonText:
-	text "我有收服野生寶可"
-	line "夢失敗過嗎？"
+	text "Have I ever failed"
+	line "to catch a wild"
+	cont "#MON?"
 
-	para "這還用問嗎？"
+	para "You need to ask?"
 
-	para "我絕對不可能抓不"
-	line "到野生的"
-	cont "@"
+	para "I would never fail"
+	line "to catch a wild"
+
+	para "@"
 	text_ram wStringBuffer4
-	text "……"
-	cont "啊！當我沒說！"
+	text "…"
+	line "Oh! Never mind!"
 	done
 
 ReenaBattleRematchText:
-	text "我們來對戰吧！"
+	text "We are going to"
+	line "battle!"
 
-	para "地點就定在"
+	para "The place shall be"
 	line "@"
 	text_ram wStringBuffer5
-	text "！"
+	text "!"
 
-	para "別讓我久等！懂嗎"
-	line "？"
+	para "Don't make me"
+	line "wait! Got it?"
 	done
 
 ReenaHangUpText:
-	text "行了，你可以退下"
-	line "了。"
+	text "Fine, you may go."
 	done
 
 ReenaForwardText:
-	text "別以為偶然贏了我"
-	line "一次就得意忘形…"
+	text "Don't be too proud"
+	line "just because you"
 
-	para "那只是僥倖罷了！"
+	para "happened to beat"
+	line "me… "
+
+	para "It was a fluke!"
 	done
 
 ReenaHurryText:
-	text "你在磨蹭什麼呀？"
+	text "What are you"
+	line "doing?"
 
-	para "我不是說了地點在"
-	line "@"
+	para "I told you that"
+	line "the place was"
+
+	para "@"
 	text_ram wStringBuffer5
-	text "嗎！"
-	cont "別想臨陣脫逃喔！"
+	text "!"
+	line "Don't try to run!"
 	done

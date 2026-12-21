@@ -205,112 +205,134 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "阿渡：我已經"
-	line "等你很久了。"
+	text "LANCE: I've been"
+	line "waiting for you."
 
-	para "<PLAY_G>！"
+	para "<PLAY_G>!"
 
-	para "我知道憑你的實力"
-	line "遲早會來到我面前。"
+	para "I knew that you,"
+	line "with your skills,"
 
-	para "現在不需要"
-	line "多說什麼了。"
+	para "would eventually"
+	line "reach me here."
 
-	para "我們就用對戰來"
-	line "決定我們兩個人"
-	cont "誰才是更強的。"
+	para "There's no need"
+	line "for words now."
 
-	para "身為最強的訓練家"
-	line "以及寶可夢聯盟"
-	cont "的冠軍……"
+	para "We will battle to"
+	line "determine who is"
 
-	para "我龍使者阿渡，"
-	line "接受你的挑戰！"
+	para "the stronger of"
+	line "the two of us."
+
+	para "As the most power-"
+	line "ful trainer and as"
+
+	para "the #MON LEAGUE"
+	line "CHAMPION…"
+
+	para "I, LANCE the drag-"
+	line "on master, accept"
+	cont "your challenge!"
 	done
 
 LanceBattleWinText:
-	text "……結束了。"
+	text "…It's over."
 
-	para "不過感覺"
-	line "真不可思議。"
+	para "But it's an odd"
+	line "feeling."
 
-	para "我並不為輸掉"
-	line "而感到生氣。"
-	cont "事實上，我很開心。"
+	para "I'm not angry that"
+	line "I lost. In fact, I"
+	cont "feel happy."
 
-	para "很開心能親眼見證"
-	line "一位偉大的新冠軍"
-	cont "誕生了！"
+	para "Happy that I"
+	line "witnessed the rise"
+
+	para "of a great new"
+	line "CHAMPION!"
 	done
 
 LanceBattleAfterText:
-	text "……呼。"
+	text "…Whew."
 
-	para "你真的變得非常"
-	line "強大了，<PLAY_G>。"
+	para "You have become"
+	line "truly powerful,"
+	cont "<PLAY_G>."
 
-	para "你的寶可夢回應了"
-	line "你堅強又正直的"
-	cont "內心。"
+	para "Your #MON have"
+	line "responded to your"
 
-	para "身為訓練家，你會"
-	line "繼續和你的寶可夢"
-	cont "一起變得更強。"
+	para "strong and up-"
+	line "standing nature."
+
+	para "As a trainer, you"
+	line "will continue to"
+
+	para "grow strong with"
+	line "your #MON."
 	done
 
 LancesRoomMaryOhNoOakText:
-	text "胡桃：哎呀！"
-	line "已經結束了！"
+	text "MARY: Oh, no!"
+	line "It's all over!"
 
-	para "大木博士，都怪你"
-	line "走得太慢了啦……"
+	para "PROF.OAK, if you"
+	line "weren't so slow…"
 	done
 
 LancesRoomOakCongratulationsText:
-	text "大木：啊，"
-	line "<PLAY_G>！"
+	text "PROF.OAK: Ah,"
+	line "<PLAY_G>!"
 
-	para "好久不見了。"
+	para "It's been a long"
+	line "while."
 
-	para "你看起來果然"
-	line "更有架勢了呢。"
+	para "You certainly look"
+	line "more impressive."
 
-	para "你能稱霸聯盟"
-	line "真是太棒了！"
+	para "Your conquest of"
+	line "the LEAGUE is just"
+	cont "fantastic!"
 
-	para "都是因為你對"
-	line "寶可夢的付出、"
-	cont "信任與愛才成就了"
-	cont "這一切。"
+	para "Your dedication,"
+	line "trust and love for"
 
-	para "你的寶可夢也"
-	line "表現得非常出色。"
+	para "your #MON made"
+	line "this happen."
 
-	para "正因為牠們相信"
-	line "你這位訓練家，"
-	cont "才能堅持到最後。"
+	para "Your #MON were"
+	line "outstanding too."
 
-	para "恭喜你，<PLAY_G>！"
+	para "Because they be-"
+	line "lieved in you as a"
+
+	para "trainer, they per-"
+	line "severed."
+
+	para "Congratulations,"
+	line "<PLAY_G>!"
 	done
 
 LancesRoomMaryInterviewText:
-	text "胡桃：我們快來"
-	line "採訪新誕生的冠軍"
-	cont "吧！"
+	text "MARY: Let's inter-"
+	line "view the brand new"
+	cont "CHAMPION!"
 	done
 
 LancesRoomNoisyText:
-	text "阿渡：這裡變得"
-	line "有點太吵了……"
+	text "LANCE: This is"
+	line "getting to be a"
+	cont "bit too noisy…"
 
-	para "<PLAY_G>，能跟我"
-	line "來一下嗎？"
+	para "<PLAY_G>, could you"
+	line "come with me?"
 	done
 
 LancesRoomMaryNoInterviewText:
-	text "胡桃：啊，等等！"
-	line "我們還沒進行採訪"
-	cont "呢！"
+	text "MARY: Oh, wait!"
+	line "We haven't done"
+	cont "the interview!"
 	done
 
 LancesRoom_MapEvents:

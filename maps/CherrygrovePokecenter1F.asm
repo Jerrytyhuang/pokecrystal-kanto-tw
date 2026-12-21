@@ -35,30 +35,35 @@ CherrygrovePokecenter1FTeacherScript:
 	end
 
 CherrygrovePokecenter1FFisherText:
-	text "真棒。"
-	line "不管多少寶可夢"
-	cont "都能寄放，"
-	cont "而且全部免費。"
+	text "It's great. I can"
+	line "store any number"
+
+	para "of #MON, and"
+	line "it's all free."
 	done
 
 CherrygrovePokecenter1FGentlemanText:
-	text "那台電腦"
-	line "任何訓練家"
-	cont "都能免費使用。"
+	text "That PC is free"
+	line "for any trainer"
+	cont "to use."
 	done
 
 CherrygrovePokecenter1FTeacherText:
-	text "樓上的通訊中心"
-	line "才剛蓋好。"
-	para "不過還在做"
-	line "最後的整理。"
+	text "The COMMUNICATION"
+	line "CENTER upstairs"
+	cont "was just built."
+
+	para "But they're still"
+	line "finishing it up."
 	done
 
 CherrygrovePokecenter1FTeacherText_CommCenterOpen:
-	text "樓上的通訊中心"
-	line "才剛蓋好。"
-	para "我已經在那裡"
-	line "交換過寶可夢了！"
+	text "The COMMUNICATION"
+	line "CENTER upstairs"
+	cont "was just built."
+
+	para "I traded #MON"
+	line "there already!"
 	done
 
 CherrygrovePokecenter1F_MapEvents:

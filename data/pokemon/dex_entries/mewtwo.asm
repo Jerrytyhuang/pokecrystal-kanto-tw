@@ -1,10 +1,10 @@
-	db "基因@" ; species name
-	dw 20, 1220 ; height (dm), weight (hg)
+	db "GENETIC@" ; species name
+	dw 607, 2690 ; height, weight
 
-	db   "據說靜靜地沉睡在"
-	next "無人發現的深邃"
-	next "洞窟之中。"
+	db   "Said to rest qui-"
+	next "etly in an"
+	next "undiscovered cave,"
 
-	page "這種寶可夢是為了"
-	next "戰鬥而被人類給"
-	next "創造出來的。@"
+	page "this #MON was"
+	next "created solely for"
+	next "battling.@"

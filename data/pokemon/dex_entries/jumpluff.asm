@@ -1,10 +1,10 @@
-	db "棉草@" ; species name
-	dw 8, 30 ; height (dm), weight (hg)
+	db "COTTONWEED@" ; species name
+	dw 207, 70 ; height, weight
 
-	db   "即使身處在再猛烈"
-	next "的狂風之中，"
-	next "牠也能自由地操縱"
+	db   "Even in the fierc-"
+	next "est wind, it can"
+	next "control its fluff"
 
-	page "身上的棉絮，"
-	next "隨心所欲前往世界"
-	next "上的任何地方。@"
+	page "to make its way to"
+	next "any place in the"
+	next "world it wants.@"

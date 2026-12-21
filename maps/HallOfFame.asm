@@ -65,37 +65,49 @@ HallOfFame_SlowlyApproachMachine:
 	step_end
 
 HallOfFame_LanceText:
-	text "阿渡：我已經"
-	line "好久沒有來到"
-	cont "這裡了。"
+	text "LANCE: It's been a"
+	line "long time since I"
+	cont "last came here."
 
-	para "這裡是將歷代"
-	line "聯盟冠軍永遠銘記"
-	cont "下來的殿堂。"
+	para "This is where we"
+	line "honor the LEAGUE"
 
-	para "牠們勇敢的寶可夢"
-	line "也會一同被記錄"
-	cont "在這裡。"
+	para "CHAMPIONS for all"
+	line "eternity."
 
-	para "今天，我們在這裡"
-	line "見證了一位新聯盟"
-	cont "冠軍的誕生……"
+	para "Their courageous"
+	line "#MON are also"
+	cont "inducted."
 
-	para "一位對所有寶可夢"
-	line "都懷抱著關愛與"
-	cont "信任的訓練家。"
+	para "Here today, we"
+	line "witnessed the rise"
 
-	para "一位靠著毅力與"
-	line "決心獲得成功的"
-	cont "訓練家。"
+	para "of a new LEAGUE"
+	line "CHAMPION--a"
 
-	para "具備成為偉大冠軍"
-	line "一切條件的新任"
-	cont "聯盟冠軍！"
+	para "trainer who feels"
+	line "compassion for,"
 
-	para "<PLAY_G>，請讓我"
-	line "將你和你的夥伴們"
-	cont "登錄進殿堂吧！"
+	para "and trust toward,"
+	line "all #MON."
+
+	para "A trainer who"
+	line "succeeded through"
+
+	para "perseverance and"
+	line "determination."
+
+	para "The new LEAGUE"
+	line "CHAMPION who has"
+
+	para "all the makings"
+	line "of greatness!"
+
+	para "<PLAY_G>, allow me"
+	line "to register you"
+
+	para "and your partners"
+	line "as CHAMPIONS!"
 	done
 
 HallOfFame_MapEvents:

@@ -1,335 +1,388 @@
 NurseMornText:
-	text "早安！"
-	line "歡迎來到"
-	cont "寶可夢中心。"
+	text "Good morning!"
+	line "Welcome to our"
+	cont "#MON CENTER."
 	done
 
 NurseDayText:
-	text "你好！"
-	line "歡迎來到"
-	cont "寶可夢中心。"
+	text "Hello!"
+	line "Welcome to our"
+	cont "#MON CENTER."
 	done
 
 NurseNiteText:
-	text "晚安！"
-	line "這麼晚還在外面呀。"
-	para "歡迎來到"
-	line "寶可夢中心。"
+	text "Good evening!"
+	line "You're out late."
+
+	para "Welcome to our"
+	line "#MON CENTER."
 	done
 
 PokeComNurseMornText:
-	text "早安！"
-	para "這裡是寶可夢"
-	line "通訊中心，"
-	para "也就是"
-	line "寶可通訊中心。"
+	text "Good morning!"
+
+	para "This is the #-"
+	line "MON COMMUNICATION"
+
+	para "CENTER--or the"
+	line "#COM CENTER."
 	done
 
 PokeComNurseDayText:
-	text "你好！"
-	para "這裡是寶可夢"
-	line "通訊中心，"
-	para "也就是"
-	line "寶可通訊中心。"
+	text "Hello!"
+
+	para "This is the #-"
+	line "MON COMMUNICATION"
+
+	para "CENTER--or the"
+	line "#COM CENTER."
 	done
 
 PokeComNurseNiteText:
-	text "這麼晚還在"
-	line "努力呀。"
-	para "這裡是寶可夢"
-	line "通訊中心，"
-	para "也就是"
-	line "寶可通訊中心。"
+	text "Good to see you"
+	line "working so late."
+
+	para "This is the #-"
+	line "MON COMMUNICATION"
+
+	para "CENTER--or the"
+	line "#COM CENTER."
 	done
 
 NurseAskHealText:
-	text "我們可以讓你的"
-	line "寶可夢恢復健康。"
-	para "要幫你的寶可夢"
-	line "恢復嗎？"
+	text "We can heal your"
+	line "#MON to perfect"
+	cont "health."
+
+	para "Shall we heal your"
+	line "#MON?"
 	done
 
 NurseTakePokemonText:
-	text "好的，請把寶可夢"
-	line "交給我。"
+	text "OK, may I see your"
+	line "#MON?"
 	done
 
 NurseReturnPokemonText:
-	text "讓你久等了。"
-	para "你的寶可夢"
-	line "都恢復健康了。"
+	text "Thank you for"
+	line "waiting."
+
+	para "Your #MON are"
+	line "fully healed."
 	done
 
 NurseGoodbyeText:
-	text "歡迎再度光臨。"
+	text "We hope to see you"
+	line "again."
 	done
 
-	; not used
-	text "歡迎再度光臨。"
+; not used
+	text "We hope to see you"
+	line "again."
 	done
 
 NursePokerusText:
-	text "你的寶可夢"
-	line "好像感染了"
-	para "微小的生物。"
-	para "寶可夢都很健康，"
-	line "看起來沒事。"
-	para "但在寶可夢中心"
-	line "沒辦法告訴你"
-	cont "更多了。"
+	text "Your #MON"
+	line "appear to be"
+
+	para "infected by tiny"
+	line "life forms."
+
+	para "Your #MON are"
+	line "healthy and seem"
+	cont "to be fine."
+
+	para "But we can't tell"
+	line "you anything more"
+
+	para "at a #MON"
+	line "CENTER."
 	done
 
 PokeComNursePokerusText:
-	text "你的寶可夢"
-	line "好像感染了"
-	para "微小的生物。"
-	para "寶可夢都很健康，"
-	line "看起來沒事。"
-	para "但我沒辦法告訴你"
-	line "更多了。"
+	text "Your #MON"
+	line "appear to be"
+
+	para "infected by tiny"
+	line "life forms."
+
+	para "Your #MON are"
+	line "healthy and seem"
+	cont "to be fine."
+
+	para "But we can't tell"
+	line "you anything more."
 	done
 
 DifficultBookshelfText:
-	text "擺滿了"
-	line "艱深的書。"
+	text "It's full of"
+	line "difficult books."
 	done
 
 PictureBookshelfText:
-	text "整排的"
-	line "寶可夢圖畫書！"
+	text "A whole collection"
+	line "of #MON picture"
+	cont "books!"
 	done
 
 MagazineBookshelfText:
-	text "寶可夢雜誌……"
-	line "寶可夢之友、"
-	para "寶可夢手冊、"
-	line "寶可夢畫報……"
+	text "#MON magazines…"
+	line "#MON PAL,"
+
+	para "#MON HANDBOOK,"
+	line "#MON GRAPH…"
 	done
 
 TeamRocketOathText:
-	text "火箭隊誓詞"
-	para "偷寶可夢"
-	line "來賺錢！"
-	para "利用寶可夢"
-	line "來賺錢！"
-	para "所有寶可夢都是"
-	line "為了火箭隊的"
-	cont "榮耀而存在！"
+	text "TEAM ROCKET OATH"
+
+	para "Steal #MON for"
+	line "profit!"
+
+	para "Exploit #MON"
+	line "for profit!"
+
+	para "All #MON exist"
+	line "for the glory of"
+	cont "TEAM ROCKET!"
 	done
 
 IncenseBurnerText:
-	text "這是什麼？"
-	para "喔，是香爐！"
+	text "What is this?"
+
+	para "Oh, it's an"
+	line "incense burner!"
 	done
 
 MerchandiseShelfText:
-	text "好多寶可夢的"
-	line "周邊商品！"
+	text "Lots of #MON"
+	line "merchandise!"
 	done
 
 LookTownMapText:
-	text "是城鎮地圖。"
+	text "It's the TOWN MAP."
 	done
 
 WindowText:
-	text "我的倒影！"
-	line "看起來不錯！"
+	text "My reflection!"
+	line "Lookin' good!"
 	done
 
 TVText:
-	text "是電視。"
+	text "It's a TV."
 	done
 
 HomepageText:
-	text "寶可夢日報"
-	line "首頁……"
-	para "好像很久"
-	line "沒更新了……"
+	text "#MON JOURNAL"
+	line "HOME PAGE…"
+
+	para "It hasn't been"
+	line "updated…"
 	done
 
-	; not used
-	text "寶可夢廣播！"
-	para "現在就打電話"
-	line "來點播吧！"
+; not used
+	text "#MON RADIO!"
+
+	para "Call in with your"
+	line "requests now!"
 	done
 
 TrashCanText:
-	text "裡面什麼都"
-	line "沒有……"
+	text "There's nothing in"
+	line "here…"
 	done
 
-	; not used
-	text "寶可夢也許能"
-	line "推動這個。"
+; not used
+	text "A #MON may be"
+	line "able to move this."
 	done
 
-	; not used
-	text "寶可夢也許能"
-	line "打碎這個。"
+; not used
+	text "Maybe a #MON"
+	line "can break this."
 	done
 
 PokecenterSignText:
-	text "治療你的寶可夢！"
-	line "寶可夢中心"
+	text "Heal Your #MON!"
+	line "#MON CENTER"
 	done
 
 MartSignText:
-	text "寶可夢需要的"
-	line "東西都在這裡"
-	para "友好商店"
+	text "For All Your"
+	line "#MON Needs"
+
+	para "#MON MART"
 	done
 
 ContestResults_ReadyToJudgeText:
-	text "現在開始評審"
-	line "大家捉到的"
-	cont "寶可夢。"
+	text "We will now judge"
+	line "the #MON you've"
+	cont "caught."
+
 	para "<……>"
 	line "<……>"
-	para "得獎者已經"
-	line "選出來了！"
-	para "準備好了嗎？"
+
+	para "We have chosen the"
+	line "winners!"
+
+	para "Are you ready for"
+	line "this?"
 	done
 
 ContestResults_PlayerWonAPrizeText:
-	text "第@"
+	text "<PLAYER>, the No.@"
 	text_ram wStringBuffer3
-	text "名的"
-	line "<PLAYER>，"
-	cont "獲得@"
+	text_start
+	line "finisher, wins"
+	cont "@"
 	text_ram wStringBuffer4
-	text "！"
+	text "!"
 	done
 
 ReceivedItemText:
-	text "<PLAYER>得到了"
+	text "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer4
-	text "。"
+	text "."
 	done
 
 ContestResults_JoinUsNextTimeText:
-	text "下次比賽也請"
-	line "踴躍參加！"
+	text "Please join us for"
+	line "the next Contest!"
 	done
 
 ContestResults_ConsolationPrizeText:
-	text "其他參加者都能"
-	line "得到樹果作為"
-	cont "參加獎！"
+	text "Everyone else gets"
+	line "a BERRY as a con-"
+	cont "solation prize!"
 	done
 
 ContestResults_DidNotWinText:
-	text "希望你下次"
-	line "表現得更好。"
+	text "We hope you do"
+	line "better next time."
 	done
 
 ContestResults_ReturnPartyText:
-	text "把寄放的"
-	line "寶可夢還給你。"
-	para "請收下！"
+	text "We'll return the"
+	line "#MON we kept"
+
+	para "for you."
+	line "Here you go!"
 	done
 
 ContestResults_PartyFullText:
-	text "你的隊伍滿了，"
-	line "所以寶可夢"
-	para "被送到正輝的"
-	line "電腦箱子裡了。"
+	text "Your party's full,"
+	line "so the #MON was"
+
+	para "sent to your BOX"
+	line "in BILL's PC."
 	done
 
 GymStatue_CityGymText:
 	text_ram wStringBuffer3
 	text_start
-	line "寶可夢道館"
+	line "#MON GYM"
 	done
 
 GymStatue_WinningTrainersText:
-	text "館主：@"
+	text "LEADER: @"
 	text_ram wStringBuffer4
 	text_start
-	para "獲勝的訓練家："
+	para "WINNING TRAINERS:"
 	line "<PLAYER>"
 	done
 
 CoinVendor_WelcomeText:
-	text "歡迎來到"
-	line "遊戲城。"
+	text "Welcome to the"
+	line "GAME CORNER."
 	done
 
 CoinVendor_NoCoinCaseText:
-	text "需要代幣嗎？"
-	para "喔，你沒有"
-	line "代幣盒呢。"
+	text "Do you need game"
+	line "coins?"
+
+	para "Oh, you don't have"
+	line "a COIN CASE for"
+	cont "your coins."
 	done
 
 CoinVendor_IntroText:
-	text "需要代幣嗎？"
-	para "１０００元可以"
-	line "換５０枚代幣。"
-	cont "要換嗎？"
+	text "Do you need some"
+	line "game coins?"
+
+	para "It costs ¥1000 for"
+	line "50 coins. Do you"
+	cont "want some?"
 	done
 
 CoinVendor_Buy50CoinsText:
-	text "謝謝！"
-	line "這是５０枚代幣。"
+	text "Thank you!"
+	line "Here are 50 coins."
 	done
 
 CoinVendor_Buy500CoinsText:
-	text "謝謝！"
-	line "這是５００枚代幣。"
+	text "Thank you! Here"
+	line "are 500 coins."
 	done
 
 CoinVendor_NotEnoughMoneyText:
-	text "你的錢不夠。"
+	text "You don't have"
+	line "enough money."
 	done
 
 CoinVendor_CoinCaseFullText:
-	text "哎呀！你的"
-	line "代幣盒滿了。"
+	text "Whoops! Your COIN"
+	line "CASE is full."
 	done
 
 CoinVendor_CancelText:
-	text "不換代幣嗎？"
-	line "歡迎再來！"
+	text "No coins for you?"
+	line "Come again!"
 	done
 
 BugContestPrizeNoRoomText:
-	text "咦？你的包包"
-	line "滿了。"
-	para "今天先幫你保管，"
-	line "整理好包包後"
-	cont "再來拿吧。"
+	text "Oh? Your PACK is"
+	line "full."
+
+	para "We'll keep this"
+	line "for you today, so"
+
+	para "come back when you"
+	line "make room for it."
 	done
 
 HappinessText3:
-	text "哇！你和你的"
-	line "寶可夢感情"
-	cont "真好！"
+	text "Wow! You and your"
+	line "#MON are really"
+	cont "close!"
 	done
 
 HappinessText2:
-	text "和寶可夢多相處，"
-	line "牠就會跟你"
-	cont "更親近。"
+	text "#MON get more"
+	line "friendly if you"
+
+	para "spend time with"
+	line "them."
 	done
 
 HappinessText1:
-	text "你的寶可夢"
-	line "還跟你不熟。"
-	para "對牠不好的話，"
-	line "牠會鬧脾氣喔。"
+	text "You haven't tamed"
+	line "your #MON."
+
+	para "If you aren't"
+	line "nice, it'll pout."
 	done
 
 RegisteredNumber1Text:
-	text "<PLAYER>登錄了"
+	text "<PLAYER> registered"
 	line "@"
 	text_ram wStringBuffer3
-	text "的號碼。"
+	text "'s number."
 	done
 
 RegisteredNumber2Text:
-	text "<PLAYER>登錄了"
+	text "<PLAYER> registered"
 	line "@"
 	text_ram wStringBuffer3
-	text "的號碼。"
+	text "'s number."
 	done
-

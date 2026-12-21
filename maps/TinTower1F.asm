@@ -308,163 +308,216 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "米那君：太棒了！"
-	line "簡直棒呆了！"
+	text "EUSINE: Awesome!"
+	line "Too awesome, even!"
 
-	para "我從沒看過這麼"
-	line "精彩的對戰。"
+	para "I've never seen a"
+	line "battle that great."
 
-	para "看得真是讓人"
-	line "熱血沸騰啊。"
+	para "That was truly"
+	line "inspiring to see."
 
-	para "水君雖然很強，"
-	line "但<PLAYER>你"
-	cont "更加了不起！"
+	para "SUICUNE was tough,"
+	line "but you were even"
 
-	para "聽說水君神秘的"
-	line "力量能召喚出"
-	cont "虹色的寶可夢。"
+	para "more incredible,"
+	line "<PLAYER>."
 
-	para "說不定、說不定"
-	line "今天發生的事"
-	cont "會讓牠現身呢。"
+	para "I heard SUICUNE's"
+	line "mystic power"
 
-	para "我要去更深入研究"
-	line "這些傳說了。"
+	para "summons a rainbow-"
+	line "colored #MON."
 
-	para "謝謝你讓我看到"
-	line "這麼棒的對戰。"
+	para "Maybe, just maybe,"
+	line "what went on today"
 
-	para "再見，<PLAYER>！"
+	para "will cause that"
+	line "#MON to appear."
+
+	para "I'm going to study"
+	line "the legends more."
+
+	para "Thanks for showing"
+	line "me that fantastic"
+	cont "battle."
+
+	para "Later, <PLAYER>!"
 	done
 
 TinTower1FSage1Text:
-	text "根據傳說…"
+	text "According to"
+	line "legend…"
 
-	para "當寶可夢與人類的"
-	line "心靈相通時，"
+	para "When the souls of"
+	line "#MON and humans"
 
-	para "虹色寶可夢就會"
-	line "從天而降…"
+	para "commune, from the"
+	line "heavens descends a"
 
-	para "這是不是代表"
-	line "傳說的寶可夢正在"
-	cont "考驗我們人類呢？"
+	para "#MON of rainbow"
+	line "colors…"
+
+	para "Could it mean the"
+	line "legendary #MON"
+
+	para "are testing us"
+	line "humans?"
 	done
 
 TinTower1FSage2Text:
-	text "鐘之塔燒毀時，"
-	line "據說有三隻無名的"
-	cont "寶可夢葬身火海。"
+	text "When the BRASS"
+	line "TOWER burned down,"
 
-	para "真是悲劇啊。"
+	para "three nameless"
+	line "#MON were said"
 
-	para "然而…"
+	para "to have perished."
+	line "It was tragic."
 
-	para "虹色的寶可夢…"
+	para "However…"
 
-	para "也就是說…"
+	para "A rainbow-colored"
+	line "#MON…"
 
-	para "鳳王從天而降，"
-	line "賜予那三隻寶可夢"
-	cont "全新的生命。"
+	para "In other words…"
 
-	para "牠們就是…"
+	para "HO-OH descended"
+	line "from the sky and"
 
-	para "水君、炎帝和雷公。"
+	para "gave new life to"
+	line "the three #MON."
 
-	para "人們都是這麼說的。"
+	para "They are…"
+
+	para "SUICUNE, ENTEI and"
+	line "RAIKOU."
+
+	para "That is what they"
+	line "say."
 	done
 
 TinTower1FSage3Text:
-	text "據說建造這兩座塔"
-	line "是為了培養寶可夢"
-	cont "與人類之間的友情"
-	cont "和希望。"
+	text "The two TOWERS are"
+	line "said to have been"
 
-	para "那是七百年前的事，"
-	line "但那份理想至今"
-	cont "仍然十分重要。"
+	para "built to foster"
+	line "friendship and"
+
+	para "hope between #-"
+	line "MON and people."
+
+	para "That was 700 years"
+	line "ago, but the ideal"
+
+	para "still remains"
+	line "important today."
 	done
 
 TinTower1FSage4Text1:
-	text "鳳王似乎已經降臨"
-	line "在這座鈴鐺塔上了！"
+	text "HO-OH appears to"
+	line "have descended"
+
+	para "upon this, the TIN"
+	line "TOWER!"
 	done
 
 TinTower1FSage5Text1:
-	text "這個能保護你。"
-	line "收下吧。"
+	text "This will protect"
+	line "you. Take it."
 	done
 
 TinTower1FSage5Text2:
-	text "好了，去吧。"
+	text "Now, go."
 	done
 
 TinTower1FSage6Text1:
-	text "我相信你正在"
-	line "接受考驗。"
+	text "I believe you are"
+	line "being tested."
 
-	para "拋開心中的迷惘，"
-	line "繼續前進吧。"
+	para "Free your mind"
+	line "from uncertainty,"
+	cont "and advance."
 	done
 
 TinTower1FEusineHoOhText:
-	text "我就知道。"
+	text "I knew it."
 
-	para "我就知道<PLAYER>"
-	line "一定能見到虹色"
-	cont "寶可夢。"
+	para "I knew you'd get"
+	line "to see the #MON"
 
-	para "一切都跟我想像中"
-	line "一模一樣。"
+	para "of rainbow colors,"
+	line "<PLAYER>."
 
-	para "我的研究還算"
-	line "不錯吧。"
+	para "It happened just"
+	line "as I envisioned."
 
-	para "我要繼續研究寶可夢"
-	line "成為寶可夢狂！"
+	para "My research isn't"
+	line "bad, I might say."
+
+	para "I'm going to keep"
+	line "studying #MON"
+
+	para "to become a famous"
+	line "#MANIAC!"
 	done
 
 TinTower1FSage4Text2:
-	text "據說傳說的寶可夢"
-	line "代表著三種力量…"
+	text "The legendary"
+	line "#MON are said"
 
-	para "擊中塔的雷電。"
+	para "to embody three"
+	line "powers…"
 
-	para "燒毀塔的烈火。"
+	para "The lightning that"
+	line "struck the TOWER."
 
-	para "以及熄滅大火的雨…"
+	para "The fire that"
+	line "burned the TOWER."
+
+	para "And the rain that"
+	line "put out the fire…"
 	done
 
 TinTower1FSage5Text3:
-	text "傳說的寶可夢"
-	line "出現的時候…"
+	text "When the legendary"
+	line "#MON appeared…"
 
-	para "看到牠們現身的人"
-	line "都感到十分恐懼。"
+	para "They struck terror"
+	line "in those who saw"
+	cont "their rise."
 
-	para "甚至…"
+	para "And…"
 
-	para "有些人還發動了"
-	line "徒勞無功的攻擊。"
+	para "Some even took to"
+	line "futile attacks."
 
-	para "傳說的寶可夢知道"
-	line "自己的力量，便不理"
-	cont "恐慌的人們離開了。"
+	para "The legendary"
+	line "#MON, knowing"
+
+	para "their own power,"
+	line "fled, ignoring the"
+	cont "frightened people."
 	done
 
 TinTower1FSage6Text2:
-	text "在傳說的寶可夢中，"
-	line "據說水君和鳳王"
-	cont "最為親近。"
+	text "Of the legendary"
+	line "#MON, SUICUNE"
 
-	para "我也聽說這可能跟"
-	line "未知圖騰有關。"
+	para "is said to be the"
+	line "closest to HO-OH."
 
-	para "未知圖騰一定與水君"
-	line "之間有著某種"
-	cont "合作的羈絆。"
+	para "I hear there may"
+	line "also be a link to"
+
+	para "#MON known as"
+	line "UNOWN."
+
+	para "The #MON UNOWN"
+	line "must be sharing a"
+
+	para "cooperative bond"
+	line "with SUICUNE."
 	done
 
 TinTower1F_MapEvents:

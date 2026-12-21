@@ -88,40 +88,50 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "哎呀，"
-	line "你在做圖鑑嗎？"
-	para "寶可夢不出現"
-	line "的話一定很辛苦。"
-	cont "試試這個招式"
-	cont "學習器吧。"
+	text "Oh, honey. You're"
+	line "making a #DEX?"
+
+	para "It must be hard if"
+	line "#MON won't"
+
+	para "appear. Try using"
+	line "this TM."
 	done
 
 Route34IlexForestGateTeacher_GotSweetScent:
-	text "那是甜甜香氣。"
-	para "在會出現寶可夢的"
-	line "地方使用，"
-	para "寶可夢就會"
-	line "被吸引過來。"
+	text "It's SWEET SCENT."
+
+	para "Use it wherever"
+	line "#MON appear."
+
+	para "#MON will be"
+	line "enticed by it."
 	done
 
 Route34IlexForestGateTeacher_ForestIsRestless:
-	text "櫟樹林裡好像"
-	line "怪怪的……"
-	para "你現在最好"
-	line "別靠近那裡。"
+	text "Something's wrong"
+	line "in ILEX FOREST…"
+
+	para "You should stay"
+	line "away right now."
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "巴大蝶：咻呼！"
+	text "BUTTERFREE: Freeh!"
 	done
 
 Route34IlexForestGateLassText:
-	text "你看過供奉"
-	line "守護神的祠堂了嗎？"
-	para "祂穿越時空，"
-	line "守護著這座森林。"
-	para "我想祂一定是"
-	line "草屬性的寶可夢。"
+	text "Did you see the"
+	line "shrine honoring"
+	cont "the protector?"
+
+	para "It watches over"
+	line "the FOREST from"
+	cont "across time."
+
+	para "I think that it"
+	line "must be a grass-"
+	cont "type #MON."
 	done
 
 

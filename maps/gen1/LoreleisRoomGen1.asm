@@ -74,41 +74,40 @@ E4G1StepUpMovement:
 
 
 LoreleiG1IntroText:
-	text "歡迎來到"
-	line "寶可夢聯盟！"
-	para "我是四天王的"
-	line "科拿！"
-	para "說到冰屬性的"
-	line "寶可夢，"
-	cont "沒有人能贏過我！"
-	para "冰凍類招式"
-	line "可是很強的！"
-	para "你的寶可夢"
-	line "一旦被凍住，"
-	cont "就只能任我"
-	cont "宰割了！"
-	para "哈哈哈！"
-	line "準備好了嗎？"
+	text "Welcome to"
+	line "#MON LEAGUE!"
+	para "I am LORELEI of"
+	line "the ELITE FOUR!"
+	para "No one can best"
+	line "me when it comes"
+	cont "to icy #MON!"
+	para "Freezing moves"
+	line "are powerful!"
+	para "Your #MON will"
+	line "be at my mercy"
+	cont "when they are"
+	cont "frozen solid!"
+	para "Hahaha!"
+	line "Are you ready?"
 	done
 
 LoreleiG1WinText:
-	text "你怎麼"
-	line "敢！"
+	text "How"
+	line "dare you!"
 	prompt
 
 LoreleiG1AfterText:
-	text "你比我想像的"
-	line "還要強！"
-	cont "繼續前進吧！"
-	para "你只是嘗到了"
-	line "寶可夢聯盟"
-	cont "實力的一點"
-	cont "滋味而已！"
+	text "You're better"
+	line "than I thought!"
+	cont "Go on ahead!"
+	para "You only got a"
+	line "taste of #MON"
+	cont "LEAGUE power!"
 	done
 
 E4G1DontRunAwayText:
-	text "某人的聲音："
-	line "不要逃跑！"
+	text "Someone's voice:"
+	line "Don't run away!"
 	done
 LoreleisRoomGen1_MapEvents:
 	db 0, 0 ; filler

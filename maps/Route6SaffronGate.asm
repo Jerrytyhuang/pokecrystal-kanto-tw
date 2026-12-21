@@ -27,19 +27,32 @@ Route6SaffronGuardScript:
 	end
 
 Route6SaffronGuardWelcomeText:
-	text "歡迎來到磁浮列車"
-	line "所在地的金黃市！"
+	text "Welcome to SAFFRON"
+	line "CITY, home of the"
+	cont "MAGNET TRAIN!"
 
-	para "……平常是這樣說，"
-	line "但列車現在停駛中。"
+	para "…That's what I'd"
+	line "normally say, but"
 
-	para "因為發電廠出問題，"
-	line "現在沒有電力供應。"
+	para "the MAGNET TRAIN"
+	line "isn't running now."
+
+	para "It's not getting"
+	line "any electricity"
+
+	para "because there's"
+	line "something wrong"
+
+	para "with the POWER"
+	line "PLANT."
 	done
 
 Route6SaffronGuardMagnetTrainText:
-	text "磁浮列車是金黃市"
-	line "最有名的特色了。"
+	text "The MAGNET TRAIN"
+	line "is the most famous"
+
+	para "thing about SAF-"
+	line "FRON."
 	done
 
 Route6SaffronGate_MapEvents:

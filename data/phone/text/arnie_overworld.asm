@@ -1,49 +1,59 @@
 ArnieAskNumber1Text:
-	text "你不覺得這附近稀"
-	line "有寶可夢變多了嗎"
-	cont "？"
+	text "Do you get the"
+	line "feeling that there"
 
-	para "我非常確定有，所"
-	line "以我一直在找。"
+	para "are more rare"
+	line "#MON around?"
 
-	para "只要找到了，我就"
-	line "想把好消息分享給"
-	cont "認識的每個人。"
+	para "I'm positive there"
+	line "are, so I look all"
+	cont "the time."
 
-	para "對了！把你的電話"
-	line "號碼給我吧。"
+	para "If I find one, I"
+	line "want to share the"
+
+	para "good news with"
+	line "everyone I know."
+
+	para "I know! Give me"
+	line "your phone number."
 	done
 
 ArnieAskNumber2Text:
-	text "看到稀有寶可夢時"
-	line "我想通知大家。"
+	text "I want to let"
+	line "people know if I"
+	cont "see rare #MON."
 
-	para "請給我你的電話號"
-	line "碼吧！"
+	para "Please give me"
+	line "your phone number!"
 	done
 
 ArnieNumberAcceptedText:
-	text "如果發現超讚的寶"
-	line "可夢，我一定會打"
-	cont "電話給你！"
+	text "If I spot any"
+	line "awesome #MON,"
+
+	para "I'll be sure to"
+	line "give you a call!"
 	done
 
 ArnieNumberDeclinedText:
-	text "啊！我好想找人分"
-	line "享我的發現喔！"
+	text "Aww! I want to"
+	line "tell someone about"
+	cont "my discoveries!"
 	done
 
 ArniePhoneFullText:
-	text "沒有空間存我的號"
-	line "碼了。"
+	text "There's no space"
+	line "for my number."
 
-	para "清出空位後記得登"
-	line "錄我喔！"
+	para "If you make room,"
+	line "register me!"
 	done
 
 ArnieRematchText:
-	text "這次輪到我贏了！"
+	text "It's my turn to"
+	line "win now!"
 
-	para "我已經徹底脫胎換"
-	line "骨了！"
+	para "I've turned over a"
+	line "new leaf!"
 	done

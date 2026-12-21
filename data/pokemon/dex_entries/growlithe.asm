@@ -1,10 +1,10 @@
-	db "小狗@" ; species name
-	dw 7, 190 ; height (dm), weight (hg)
+	db "PUPPY@" ; species name
+	dw 204, 420 ; height, weight
 
-	db   "支配著一片相當"
-	next "廣大的地盤。"
-	next "一旦聞到陌生的"
+	db   "It controls a big"
+	next "territory. If it"
+	next "detects an unknown"
 
-	page "氣味，就會發出"
-	next "震耳欲聾的咆哮聲"
-	next "把入侵者給趕出去。@"
+	page "smell, it roars"
+	next "loudly to force"
+	next "out the intruder.@"

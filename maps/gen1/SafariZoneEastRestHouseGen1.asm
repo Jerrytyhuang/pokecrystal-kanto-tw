@@ -15,19 +15,21 @@ SafariEastRestG1SilphWorkerMScript:
 	jumptextfaceplayer SafariEastRestG1SilphWorkerMScriptText
 
 SafariEastRestG1ScientistScriptText:
-	text "你抓到幾隻了？"
-	line "我已經累壞了！"
+	text "How many did you"
+	line "catch? I'm bushed"
+	cont "from the work!"
 	done
 
 SafariEastRestG1RockerScriptText:
-	text "我抓到吉利蛋了！"
-	para "這樣一切都"
-	line "值得了！"
+	text "I caught a"
+	line "CHANSEY!"
+	para "That makes this"
+	line "all worthwhile!"
 	done
 
 SafariEastRestG1SilphWorkerMScriptText:
-	text "呼！"
-	line "玩得好累啊！"
+	text "Whew! I'm tired"
+	line "from all the fun!"
 	done
 SafariZoneEastRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

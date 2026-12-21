@@ -1,47 +1,52 @@
 AnthonyAskNumber1Text:
-	text "話說回來，我是登"
-	line "山男，常跑山裡和"
-	cont "洞窟。"
+	text "By the way, I'm a"
+	line "HIKER, so I often"
 
-	para "偶爾會看到稀有的"
-	line "寶可夢呢。"
+	para "go to mountains"
+	line "and caves."
 
-	para "下次看到的時候，"
-	line "我可以打電話通知"
-	cont "你。"
+	para "I occasionally see"
+	line "rare #MON."
 
-	para "要不要交換電話號"
-	line "碼呢？"
+	para "I could call you"
+	line "the next time I"
+	cont "see one."
+
+	para "Feel like swapping"
+	line "phone numbers?"
 	done
 
 AnthonyAskNumber2Text:
-	text "看到稀有寶可夢時"
-	line "我可以打給你喔。"
+	text "I could call you"
+	line "when I see some"
+	cont "rare #MON."
 
-	para "要不要交換電話號"
-	line "碼呢？"
+	para "Feel like swapping"
+	line "phone numbers?"
 	done
 
 AnthonyNumberAcceptedText:
-	text "耐心等著吧，我會"
-	line "幫你找到稀有寶可"
-	cont "夢的！"
+	text "Be patient. I'll"
+	line "find some rare"
+	cont "#MON for you!"
 	done
 
 AnthonyNumberDeclinedText:
-	text "真冷淡啊。那我還"
-	line "是去爬山好了……"
+	text "You're cold. I may"
+	line "as well head to"
+	cont "the mountains…"
 	done
 
 AnthonyPhoneFullText:
-	text "你的電話簿滿了，"
-	line "登錄不了我的號碼"
-	cont "呢。"
+	text "Your phone's full."
+
+	para "It can't register"
+	line "my phone number."
 	done
 
 AnthonyRematchText:
-	text "好極了！"
+	text "All righty, then!"
 
-	para "我和我的寶可夢都"
-	line "迫不及待了！"
+	para "My #MON and I"
+	line "are raring to go!"
 	done

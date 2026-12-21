@@ -1,10 +1,10 @@
-	db "岩石膚@" ; species name
-	dw 6, 720 ; height (dm), weight (hg)
+	db "ROCK SKIN@" ; species name
+	dw 200, 1590 ; height, weight
 
-	db   "誕生在地底深處。"
-	next "當牠吃下足夠堆成"
-	next "一座大山的泥土"
+	db   "Born deep under-"
+	next "ground, this"
+	next "#MON becomes a"
 
-	page "之後，"
-	next "身體就會成長並"
-	next "化身為蛹。@"
+	page "pupa after eating"
+	next "enough dirt to"
+	next "make a mountain.@"

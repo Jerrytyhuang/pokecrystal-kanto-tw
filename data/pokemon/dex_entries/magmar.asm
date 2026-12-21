@@ -1,10 +1,10 @@
-	db "吐火@" ; species name
-	dw 13, 445 ; height (dm), weight (hg)
+	db "SPITFIRE@" ; species name
+	dw 403, 980 ; height, weight
 
-	db   "在炎熱的地方活動"
-	next "會變得更加頻繁。"
-	next "就算受了傷，只要"
+	db   "It moves more"
+	next "frequently in hot"
+	next "areas. It can heal"
 
-	page "把傷口浸泡在滾燙"
-	next "的岩漿裡面就能"
-	next "迅速痊癒。@"
+	page "itself by dipping"
+	next "its wound into"
+	next "lava.@"

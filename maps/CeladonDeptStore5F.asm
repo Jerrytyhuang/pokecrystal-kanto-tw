@@ -40,30 +40,33 @@ CeladonDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore5FGentlemanText:
-	text "好想買提升寶可"
-	line "夢能力的道具，"
-	cont "可是錢不夠……"
+	text "I want to buy some"
+	line "items that raise"
+
+	para "#MON stats, but"
+	line "I don't have"
+	cont "enough money…"
 	done
 
 CeladonDeptStore5FSailorText:
-	text "真想要能提升招"
-	line "式ＰＰ的ＰＰ提"
-	cont "升劑，可惜買不"
-	cont "到……"
+	text "I want PP UP, so I"
+	line "can raise the PP"
+
+	para "of moves. But you"
+	line "can't buy it…"
 	done
 
 CeladonDeptStore5FTeacherText:
-	text "對寶可夢使用道"
-	line "具會讓牠們很開"
-	cont "心喔。"
+	text "Using items on"
+	line "them makes #-"
+	cont "MON happy."
 
-	para "不過也有牠們討"
-	line "厭的道具就是了"
-	cont "……"
+	para "They hate certain"
+	line "items, though…"
 	done
 
 CeladonDeptStore5FDirectoryText:
-	text "5樓 藥品專區"
+	text "5F: DRUG STORE"
 	done
 
 CeladonDeptStore5F_MapEvents:

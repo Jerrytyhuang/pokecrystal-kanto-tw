@@ -57,77 +57,77 @@ Route3MtMoonSquareSign:
 	jumptext Route3MtMoonSquareSignText
 
 FirebreatherOtisSeenText:
-	text "啊！天氣還是"
-	line "一樣好呢。"
+	text "Ah! The weather's"
+	line "as fine as ever."
 	done
 
 FirebreatherOtisBeatenText:
-	text "明明是大晴天，"
-	line "我卻全身濕透……"
+	text "It's sunny, but"
+	line "I'm all wet…"
 	done
 
 FirebreatherOtisAfterBattleText:
-	text "下雨的時候，"
-	line "很難點得著"
-	cont "火……"
+	text "When it rains,"
+	line "it's hard to get"
+	cont "ignition…"
 	done
 
 YoungsterWarrenSeenText:
-	text "嗯……我不知道"
-	line "該怎麼辦……"
+	text "Hmmm… I don't know"
+	line "what to do…"
 	done
 
 YoungsterWarrenBeatenText:
-	text "我就知道會輸……"
+	text "I knew I'd lose…"
 	done
 
 YoungsterWarrenAfterBattleText:
-	text "你看起來很強。"
+	text "You looked strong."
 
-	para "我不敢和你"
-	line "對戰……"
+	para "I was afraid to"
+	line "take you on…"
 	done
 
 YoungsterJimmySeenText:
-	text "我跑起來"
-	line "像風一樣快！"
+	text "I can run like the"
+	line "wind!"
 	done
 
 YoungsterJimmyBeatenText:
-	text "被吹跑了！"
+	text "Blown away!"
 	done
 
 YoungsterJimmyAfterBattleText:
-	text "我一年到頭"
-	line "都穿短褲。"
+	text "I wear shorts the"
+	line "whole year round."
 
-	para "這是我的"
-	line "時尚原則。"
+	para "That's my fashion"
+	line "policy."
 	done
 
 FirebreatherBurtSeenText:
-	text "快來快來，"
-	line "看一看喔！"
+	text "Step right up and"
+	line "take a look!"
 	done
 
 FirebreatherBurtBeatenText:
-	text "哇！好燙！"
+	text "Yow! That's hot!"
 	done
 
 FirebreatherBurtAfterBattleText:
-	text "關東最厲害的"
-	line "噴火人，"
-	cont "就是我。"
+	text "The greatest fire-"
+	line "breather in KANTO,"
+	cont "that's me."
 
-	para "但不是最強的"
-	line "訓練家……"
+	para "But not the best"
+	line "trainer…"
 	done
 
 Route3MtMoonSquareSignText:
-	text "月見山廣場"
+	text "MT.MOON SQUARE"
 
-	para "只要沿著"
-	line "階梯往上走。"
+	para "Just go up the"
+	line "stairs."
 	done
 
 Route3_MapEvents:

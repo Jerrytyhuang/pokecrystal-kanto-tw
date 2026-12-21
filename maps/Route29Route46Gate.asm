@@ -14,17 +14,24 @@ Route29Route46GateYoungsterScript:
 	jumptextfaceplayer Route29Route46GateYoungsterText
 
 Route29Route46GateOfficerText:
-	text "斷崖是爬不上去的。"
-	para "不過可以從上面"
-	line "跳下來抄近路。"
+	text "You can't climb"
+	line "ledges."
+
+	para "But you can jump"
+	line "down from them to"
+	cont "take a shortcut."
 	done
 
 Route29Route46GateYoungsterText:
-	text "從這裡過去"
-	line "會出現不同種類的"
-	cont "寶可夢。"
-	para "想要全部抓到的話，"
-	line "就得到處找找。"
+	text "Different kinds of"
+	line "#MON appear"
+	cont "past here."
+
+	para "If you want to"
+	line "catch them all,"
+
+	para "you have to look"
+	line "everywhere."
 	done
 
 Route29Route46Gate_MapEvents:

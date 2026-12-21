@@ -58,148 +58,157 @@ Route8G1UndergroundSign:
 	jumptext Route8G1UndergroundSignText
 
 TrainerRoute8G1SuperNerdASeenText:
-	text "你寶可夢看起來很厲"
-	line "害，"
-	cont "不過化學呢？"
+	text "You look good at"
+	line "#MON, but how's"
+	cont "your chem?"
 	done
 
 TrainerRoute8G1SuperNerdABeatenText:
-	text "好痛！"
-	line "爐心熔毀了！"
+	text "Ow!"
+	line "Meltdown!"
 	done
 
 TrainerRoute8G1SuperNerdAAfterText:
-	text "我讀書比對戰"
-	line "還要拿手！"
+	text "I am better at"
+	line "school than this!"
 	done
 
 TrainerRoute8G1GamblerASeenText:
-	text "好！"
-	line "來擲骰子吧！"
+	text "All right! Let's"
+	line "roll the dice!"
 	done
 
 TrainerRoute8G1GamblerABeatenText:
-	text "可惡！"
-	line "點數不夠！"
+	text "Drat!"
+	line "Came up short!"
 	done
 
 TrainerRoute8G1GamblerAAfterText:
-	text "幸運女神今天"
-	line "不站在我這邊！"
+	text "Lady Luck's not"
+	line "with me today!"
 	done
 
 TrainerRoute8G1SuperNerdBSeenText:
-	text "要贏得勝利"
-	line "就需要策略！"
+	text "You need strategy"
+	line "to win at this!"
 	done
 
 TrainerRoute8G1SuperNerdBBeatenText:
-	text "這不"
-	line "合邏輯！"
+	text "It's"
+	line "not logical!"
 	done
 
 TrainerRoute8G1SuperNerdBAfterText:
-	text "先派臭泥……然後……"
-	line "……然後……再來……"
+	text "Go with GRIMER"
+	line "first...and..."
+	cont "...and...then..."
 	done
 
 TrainerRoute8G1LassASeenText:
-	text "我喜歡尼多蘭，"
-	line "所以專門收集牠們！"
+	text "I like NIDORAN, so"
+	line "I collect them!"
 	done
 
 TrainerRoute8G1LassABeatenText:
-	text "為什麼？"
-	line "為什麼啦？"
+	text "Why? Why??"
 	done
 
 TrainerRoute8G1LassAAfterText:
-	text "寶可夢長大後"
-	line "就變醜了！"
-	para "牠們不應該進化的！"
+	text "When #MON grow"
+	line "up they get ugly!"
+	para "They shouldn't"
+	line "evolve!"
 	done
 
 TrainerRoute8G1SuperNerdCSeenText:
-	text "上學很好玩，"
-	line "寶可夢也很好玩。"
+	text "School is fun, but"
+	line "so are #MON."
 	done
 
 TrainerRoute8G1SuperNerdCBeatenText:
-	text "我還是"
-	line "專心上學好了。"
+	text "I'll"
+	line "stay with school."
 	done
 
 TrainerRoute8G1SuperNerdCAfterText:
-	text "因為金黃市的閘門，"
-	line "我們都被困在這裡了"
-	cont "。"
+	text "We're stuck here"
+	line "because of the"
+	cont "gates at SAFFRON."
 	done
 
 TrainerRoute8G1LassBSeenText:
-	text "喵喵好可愛喔，"
-	line "喵、喵、喵！"
+	text "MEOWTH is so cute,"
+	line "meow, meow, meow!"
 	done
 
 TrainerRoute8G1LassBBeatenText:
-	text "喵！"
+	text "Meow!"
 	done
 
 TrainerRoute8G1LassBAfterText:
-	text "我覺得波波和小拉達"
-	line "也很可愛！"
+	text "I think PIDGEY and"
+	line "RATTATA are cute"
+	cont "too!"
 	done
 
 TrainerRoute8G1LassCSeenText:
-	text "我們這樣站在這裡"
-	line "看起來一定很蠢！"
+	text "We must look silly"
+	line "standing here like"
+	cont "this!"
 	done
 
 TrainerRoute8G1LassCBeatenText:
-	text "看你"
-	line "做了什麼好事！"
+	text "Look what"
+	line "you did!"
 	done
 
 TrainerRoute8G1LassCAfterText:
-	text "金黃市的守衛"
-	line "不讓我們通過。"
-	para "他好壞喔！"
+	text "SAFFRON's gate-"
+	line "keeper won't let"
+	cont "us through."
+	para "He's so mean!"
 	done
 
 TrainerRoute8G1GamblerBSeenText:
-	text "我是四處漂泊的"
-	line "賭徒！"
+	text "I'm a rambling,"
+	line "gambling dude!"
 	done
 
 TrainerRoute8G1GamblerBBeatenText:
-	text "錯過"
-	line "大獎了！"
+	text "Missed"
+	line "the big score!"
 	done
 
 TrainerRoute8G1GamblerBAfterText:
-	text "賭博和寶可夢"
-	line "就像吃花生一樣！"
-	para "根本停不下來！"
+	text "Gambling and"
+	line "#MON are like"
+	cont "eating peanuts!"
+	para "Just can't stop!"
 	done
 
 TrainerRoute8G1LassDSeenText:
-	text "圓圓的、毛茸茸的"
-	line "可愛寶可夢是什麼？"
+	text "What's a cute,"
+	line "round and fluffy"
+	cont "#MON?"
 	done
 
 TrainerRoute8G1LassDBeatenText:
-	text "住手！"
-	para "不要對我的皮皮"
-	line "這麼兇！"
+	text "Stop!"
+	para "Don't be so mean"
+	line "to my CLEFAIRY!"
 	done
 
 TrainerRoute8G1LassDAfterText:
-	text "聽說皮皮碰到"
-	line "月之石就會進化。"
+	text "I heard that"
+	line "CLEFAIRY evolves"
+	cont "when it's exposed"
+	cont "to a MOON STONE."
 	done
 
 Route8G1UndergroundSignText:
-	text "地下通道"
-	line "玉虹市－紫苑鎮"
+	text "UNDERGROUND PATH"
+	line "CELADON CITY -"
+	cont "LAVENDER TOWN"
 	done
 Route8Gen1_MapEvents:
 	db 0, 0 ; filler

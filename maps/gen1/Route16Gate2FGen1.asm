@@ -17,26 +17,28 @@ Route16Gate2FG1RightBinoculars:
 	jumptext Route16Gate2FG1RightBinocularsText
 
 Route16Gate2FG1LittleBoyScriptText:
-	text "我要跟我的"
-	line "女朋友去"
-	cont "騎自行車！"
+	text "I'm going for a"
+	line "ride with my girl"
+	cont "friend!"
 	done
 
 Route16Gate2FG1LittleGirlScriptText:
-	text "我們要一起"
-	line "去騎車！"
+	text "We're going"
+	line "riding together!"
 	done
 
 Route16Gate2FG1LeftBinocularsText:
-	text "看了看望遠鏡。"
-	para "是玉虹百貨"
-	line "公司！"
+	text "Looked into the"
+	line "binoculars."
+	para "It's CELADON DEPT."
+	line "STORE!"
 	done
 
 Route16Gate2FG1RightBinocularsText:
-	text "看了看望遠鏡。"
-	para "有一條很長的"
-	line "水上道路！"
+	text "Looked into the"
+	line "binoculars."
+	para "There's a long"
+	line "path over water!"
 	done
 Route16Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

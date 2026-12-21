@@ -474,304 +474,378 @@ Route36NationalParkGatePlayerWaitWithContestantsMovement:
 	step_end
 
 Route36NationalParkGateOfficer1AskToParticipateText:
-	text "今天是@"
+	text "Today's @"
 	text_ram wStringBuffer3
-	text "。"
-	line "也就是捕蟲大會"
-	cont "舉辦的日子。"
+	text "."
+	line "That means the"
 
-	para "規則非常簡單。"
-	line "只帶一隻寶可夢，"
+	para "Bug-Catching Con-"
+	line "test is on today."
 
-	para "去收服一隻"
-	line "蟲寶可夢來評分。"
+	para "The rules are sim-"
+	line "ple."
 
-	para "你要參加嗎？"
+	para "Using one of your"
+	line "#MON, catch a"
+
+	para "bug #MON to be"
+	line "judged."
+
+	para "Would you like to"
+	line "give it a try?"
 	done
 
 Route36NationalParkGateOfficer1GiveParkBallsText:
-	text "這是大會專用的"
-	line "公園球，請收下。"
+	text "Here are the PARK"
+	line "BALLS for the"
+	cont "Contest."
 	done
 
 Route36NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER>得到了"
-	line "{d:BUG_CONTEST_BALLS}個公園球！"
+	text "<PLAYER> received"
+	line "{d:BUG_CONTEST_BALLS} PARK BALLS."
 	done
 
 Route36NationalParkGateOfficer1ExplainsRulesText:
-	text "抓到最強蟲寶可夢"
-	line "的人就是冠軍。"
+	text "The person who"
+	line "gets the strong-"
+	cont "est bug #MON"
+	cont "is the winner."
 
-	para "限制時間是"
-	line "{d:BUG_CONTEST_MINUTES}分鐘。"
+	para "You have {d:BUG_CONTEST_MINUTES}"
+	line "minutes."
 
-	para "如果公園球用完了"
-	line "比賽也會結束。"
+	para "If you run out of"
+	line "PARK BALLS, you're"
+	cont "done."
 
-	para "最後收服的那隻"
-	line "寶可夢可以帶走。"
+	para "You can keep the"
+	line "last #MON you"
+	cont "catch as your own."
 
-	para "去抓一隻最強的"
-	line "蟲寶可夢吧！"
+	para "Go out and catch"
+	line "the strongest bug"
+
+	para "#MON you can"
+	line "find!"
 	done
 
 Route36NationalParkGateOfficer1AskToUseFirstMonText:
-	text "哎呀……"
-	line "你帶著兩隻以上的"
-	cont "寶可夢呢。"
+	text "Uh-oh…"
 
-	para "你只能派排頭的"
+	para "You have more than"
+	line "one #MON."
+
+	para "You'll have to use"
 	line "@"
 	text_ram wStringBuffer3
-	text "上場。"
+	text ", the"
 
-	para "這樣可以嗎？"
+	para "first #MON in"
+	line "your party."
+
+	para "Is that OK with"
+	line "you?"
 	done
 
 Route36NationalParkGateOfficer1WellHoldYourMonText:
-	text "好的，比賽期間"
-	line "其他的寶可夢就由"
-	cont "我們代為保管。"
+	text "Fine, we'll hold"
+	line "your other #MON"
+	cont "while you compete."
 	done
 
 Route36NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>把寶可夢"
-	line "寄放在工作人員"
-	cont "那裡了。"
+	text "<PLAYER>'s #MON"
+	line "were left with the"
+	cont "CONTEST HELPER."
 	done
 
 Route36NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "請選好要參賽的"
-	line "寶可夢之後，"
-	cont "再來找我吧。"
+	text "Please choose the"
+	line "#MON to be used"
+
+	para "in the Contest,"
+	line "then come see me."
 	done
 
 Route36NationalParkGateOfficer1TakePartInFutureText:
-	text "好的，歡迎下次"
-	line "再來參加喔。"
+	text "OK. We hope you'll"
+	line "take part in the"
+	cont "future."
 	done
 
 Route36NationalParkGateOfficer1FirstMonCantBattleText:
-	text "哎呀……"
-	line "你隊伍排頭的"
-	cont "寶可夢無法戰鬥。"
+	text "Uh-oh…"
+	line "The first #MON"
 
-	para "請換一隻想派上場"
-	line "的寶可夢之後，"
-	cont "再來找我吧。"
+	para "in your party"
+	line "can't battle."
+
+	para "Please switch it"
+	line "with the #MON"
+
+	para "you want to use,"
+	line "then come see me."
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
-	text "哎呀……"
-	line "你的同行寶可夢"
-	cont "和電腦盒子都滿了。"
+	text "Uh-oh…"
+	line "Both your party"
 
-	para "這樣抓到蟲寶可夢"
-	line "也沒地方放呢。"
+	para "and your PC BOX"
+	line "are full."
 
-	para "請先清出空位之後"
-	line "再來找我吧。"
+	para "You have no room"
+	line "to put the bug"
+	cont "#MON you catch."
+
+	para "Please make room"
+	line "in your party or"
+
+	para "your PC BOX, then"
+	line "come see me."
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
-	text "哎呀……"
-	line "你隊伍排頭的是蛋。"
+	text "Uh-oh…"
+	line "You have an EGG as"
 
-	para "請換一隻想派上場"
-	line "的寶可夢之後，"
-	cont "再來找我吧。"
+	para "the first #MON"
+	line "in your party."
+
+	para "Please switch it"
+	line "with the #MON"
+
+	para "you want to use,"
+	line "then come see me."
 	done
 
 Route36NationalParkGateOfficer1WantToFinishText:
-	text "現在還剩下@"
+	text "You still have @"
 	text_ram wStringBuffer3
-	text "分鐘。"
-	line "要現在結束嗎？"
+	text_start
+	line "minute(s) left."
+
+	para "Do you want to"
+	line "finish now?"
 	done
 
 Route36NationalParkGateOfficer1WaitHereForAnnouncementText:
-	text "好的，請在這裡"
-	line "等候成績發表。"
+	text "OK. Please wait"
+	line "here for the"
+
+	para "announcement of"
+	line "the winners."
 	done
 
 Route36NationalParkGateOfficer1OkGoFinishText:
-	text "好的，請回公園"
-	line "繼續比賽吧。"
+	text "OK. Please go back"
+	line "outside and finish"
+	cont "up."
 	done
 
 Route36NationalParkGateOfficer1ContestIsOverText:
-	text "今天的捕蟲大會"
-	line "已經結束了。"
-	cont "歡迎下次再來參加。"
+	text "Today's Contest is"
+	line "over. We hope you"
+
+	para "will participate"
+	line "in the future."
 	done
 
 Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText:
-	text "有些寶可夢"
-	line "只有在自然公園裡"
-	cont "才遇得到喔。"
+	text "Some #MON can"
+	line "only be seen in"
+	cont "the PARK."
 	done
 
 BugCatchingContestant1BText:
-	text "阿東：哇，你贏了"
-	line "我呢，真有一套。"
+	text "DON: Wow, you beat"
+	line "me. You're pretty"
+	cont "good."
 	done
 
 BugCatchingContestant1BStillCompetingText:
-	text "阿東：這比賽運氣"
-	line "也很重要。"
+	text "DON: Luck plays a"
+	line "big part in this."
 
-	para "誰也不知道會遇到"
-	line "什麼寶可夢呢。"
+	para "You never know"
+	line "what #MON will"
+	cont "appear."
 	done
 
 BugCatchingContestant2BText:
-	text "艾德：真羨慕你，"
-	line "我這次就是沒辦法"
-	cont "贏過你。"
+	text "ED: I envy you."
+	line "I just couldn't"
+	cont "do it this time."
 	done
 
 BugCatchingContestant2BStillCompetingText:
-	text "艾德：是不是抓到"
-	line "體型大的寶可夢"
-	cont "就容易贏啊？"
+	text "ED: Maybe you win"
+	line "with big #MON?"
 	done
 
 BugCatchingContestant3BText:
-	text "尼克：做得好！"
-	line "我也要把寶可夢"
-	cont "培育得更強。"
+	text "NICK: Well done!"
+	line "I'm going to raise"
+	cont "my #MON better."
 	done
 
 BugCatchingContestant3BStillCompetingText:
-	text "尼克：抓到顏色"
-	line "稀有的寶可夢，"
-	cont "分數會不會更高呢？"
+	text "NICK: Maybe you"
+	line "get a higher score"
+
+	para "for a #MON of"
+	line "an unusual color."
 	done
 
 BugCatchingContestant4BText:
-	text "威廉：你是冠軍？"
-	line "你抓到了什麼呢？"
+	text "WILLIAM: You're"
+	line "the winner? What"
+	cont "did you catch?"
 	done
 
 BugCatchingContestant4BStillCompetingText:
-	text "威廉：抓到想要的"
-	line "寶可夢，我就很"
-	cont "滿足了。"
+	text "WILLIAM: Well, I'm"
+	line "satisfied because"
+
+	para "I caught a #MON"
+	line "that I wanted."
 	done
 
 BugCatchingContestant5BText:
-	text "班尼：恭喜你！"
-	line "我真心佩服你！"
+	text "BENNY: Congrats!"
+	line "You have earned my"
+	cont "respect!"
 	done
 
 BugCatchingContestant5BStillCompetingText:
-	text "班尼：我以前抓過"
-	line "飛天螳螂，"
-	cont "但還是沒拿冠軍。"
+	text "BENNY: I caught a"
+	line "SCYTHER before,"
+	cont "but I didn't win."
 	done
 
 BugCatchingContestant6BText:
-	text "巴瑞：你抓到的"
-	line "那隻寶可夢……"
-	cont "太厲害了！"
+	text "BARRY: That #-"
+	line "MON you caught…"
+	cont "it's awesome!"
 	done
 
 BugCatchingContestant6BStillCompetingText:
-	text "巴瑞：抓到高等級"
-	line "的蟲寶可夢好像"
-	cont "比較容易獲勝。"
+	text "BARRY: It's easier"
+	line "to win if you get"
 
-	para "不過我想評審也會"
-	line "看其他地方吧。"
+	para "a high-level bug"
+	line "#MON."
+
+	para "But I think they"
+	line "also consider some"
+	cont "other points."
 	done
 
 BugCatchingContestant7BText:
-	text "辛蒂：你贏了嗎？"
-	line "太棒了！"
+	text "CINDY: You won?"
+	line "That's great!"
 
-	para "要不要跟我一起"
-	line "去找蟲寶可夢呢？"
+	para "Do you feel like"
+	line "looking for bug"
+	cont "#MON with me?"
 	done
 
 BugCatchingContestant7BStillCompetingText:
-	text "辛蒂：我最喜歡"
-	line "蟲寶可夢了！"
+	text "CINDY: I really"
+	line "love bug #MON!"
 	done
 
 BugCatchingContestant8BText:
-	text "喬許：我……竟然"
-	line "在捕蟲比賽輸了……"
+	text "JOSH: I… I can't"
+	line "believe I lost at"
+	cont "bug-catching…"
 	done
 
 BugCatchingContestant8BStillCompetingText:
-	text "喬許：聽說有人"
-	line "用綠毛蟲拿過冠軍！"
+	text "JOSH: I heard that"
+	line "somebody won with"
+	cont "a CATERPIE!"
 	done
 
 BugCatchingContestant9BText:
-	text "山繆：下一次"
-	line "一定換我拿冠軍。"
+	text "SAMUEL: Next time,"
+	line "I'm going to win."
 	done
 
 BugCatchingContestant9BStillCompetingText:
-	text "山繆：可惡，"
-	line "我還以為分數會"
-	cont "更高的……"
+	text "SAMUEL: Darn."
+	line "I thought I would"
+	cont "score higher…"
 	done
 
 BugCatchingContestant10BText:
-	text "奇普：可以教我"
-	line "一些訣竅嗎？"
+	text "KIPP: Could you"
+	line "give me some tips?"
 
-	para "我想研究一下"
-	line "你的方法。"
+	para "I want to study"
+	line "your style."
 	done
 
 BugCatchingContestant10BStillCompetingText:
-	text "奇普：我研究得很"
-	line "透徹了，但光這樣"
-	cont "還不足以獲勝呢。"
+	text "KIPP: I study a"
+	line "lot, but that's"
+
+	para "not good enough to"
+	line "win."
 	done
 
 UnusedSilphScope2Text: ; unreferenced
 ; This text is referring to Sudowoodo.
 ; The SILPHSCOPE2 was later reworked into the SQUIRTBOTTLE.
-	text "聽說有一種寶可夢"
-	line "長得跟樹一模一樣。"
+	text "I hear there's a"
+	line "#MON that looks"
+	cont "just like a tree."
 
-	para "用西爾佛透視鏡2"
-	line "就能看穿牠的"
-	cont "真面目。"
+	para "You can reveal its"
+	line "identity using a"
+	cont "SILPHSCOPE 2."
 	done
 
 UnusedBugCatchingContestExplanationText:
 ; duplicate of BugCatchingContestExplanationText in Route35NationalParkGate.asm
-	text "捕蟲大會在"
-	line "星期二、星期四"
-	cont "和星期六舉行。"
+	text "The Bug-Catching"
+	line "Contest is held on"
 
-	para "只要參加就能得獎，"
-	line "最後抓到的蟲寶可夢"
-	cont "也可以帶回家喔。"
+	para "Tuesday, Thursday"
+	line "and Saturday."
+
+	para "Not only do you"
+	line "earn a prize just"
+
+	para "for participating,"
+	line "you also get to"
+
+	para "keep the bug"
+	line "#MON you may"
+
+	para "have at the end of"
+	line "the contest."
 	done
 
 Route36NationalParkGateOfficer1WellHoldPrizeText:
-	text "哎呀……你的背包"
-	line "已經滿了。"
+	text "Uh-oh… Your PACK"
+	line "is full."
 
-	para "獎品只幫你保留"
-	line "到今天為止。"
+	para "We'll hold on to"
+	line "your prize, but"
+	cont "only for today."
 
-	para "請先清出空位，"
-	line "再來找我領取吧。"
+	para "Please make room,"
+	line "then come see me."
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:
-	text "是<PLAYER>吧？"
+	text "<PLAYER>?"
 
-	para "這是幫你保留的"
-	line "獎品，請收下。"
+	para "Here's the prize"
+	line "we were holding"
+	cont "for you."
 	done
 
 Route36NationalParkGate_MapEvents:

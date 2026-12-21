@@ -79,51 +79,55 @@ KarensRoom_EnterMovement:
 	step_end
 
 KarenScript_KarenBeforeText:
-	text "我是四天王梨花。"
+	text "I am KAREN of the"
+	line "ELITE FOUR."
 
-	para "你就是<PLAYER>？"
-	line "真有意思。"
+	para "You're <PLAYER>?"
+	line "How amusing."
 
-	para "我最喜歡惡屬性"
-	line "的寶可夢了。"
+	para "I love dark-type"
+	line "#MON."
 
-	para "牠們那種狂野又"
-	line "強悍的樣子"
-	cont "非常迷人，"
-	cont "而且還非常強。"
+	para "I find their wild,"
+	line "tough image to be"
 
-	para "你覺得你贏得了"
-	line "牠們嗎？"
-	cont "試著讓我開心吧。"
+	para "so appealing. And"
+	line "they're so strong."
 
-	para "開始囉。"
+	para "Think you can take"
+	line "them? Just try to"
+	cont "entertain me."
+
+	para "Let's go."
 	done
 
 KarenScript_KarenBeatenText:
-	text "哎呀，真厲害呢。"
-	line "我喜歡你這樣的"
-	cont "訓練家。"
+	text "Well, aren't you"
+	line "good. I like that"
+	cont "in a trainer."
 	done
 
 KarenScript_KarenDefeatText:
-	text "強的寶可夢。"
+	text "Strong #MON."
 
-	para "弱的寶可夢。"
+	para "Weak #MON."
 
-	para "那都只是人類"
-	line "自私的想法罷了。"
+	para "That is only the"
+	line "selfish perception"
+	cont "of people."
 
-	para "真正厲害的訓練家"
-	line "應該試著用自己"
-	cont "喜歡的寶可夢"
-	cont "去贏得勝利。"
+	para "Truly skilled"
+	line "trainers should"
 
-	para "我喜歡你的作風。"
-	line "你懂得什麼才是"
-	cont "最重要的。"
+	para "try to win with"
+	line "their favorites."
 
-	para "去吧，冠軍"
-	line "正在等你呢。"
+	para "I like your style."
+	line "You understand"
+	cont "what's important."
+
+	para "Go on--the CHAM-"
+	line "PION is waiting."
 	done
 
 KarensRoom_MapEvents:

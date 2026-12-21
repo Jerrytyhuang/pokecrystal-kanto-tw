@@ -1,10 +1,10 @@
-	db "火山@" ; species name
-	dw 9, 190 ; height (dm), weight (hg)
+	db "VOLCANO@" ; species name
+	dw 211, 420 ; height, weight
 
-	db   "在開始戰鬥之前，"
-	next "會先把背對著對手"
-	next "轉過去，以此向對方"
+	db   "Before battle, it"
+	next "turns its back on"
+	next "its opponent to"
 
-	page "展示自己背上的"
-	next "火焰燃燒得有多麼"
-	next "猛烈熾熱。@"
+	page "demonstrate how"
+	next "ferociously its"
+	next "fire blazes.@"

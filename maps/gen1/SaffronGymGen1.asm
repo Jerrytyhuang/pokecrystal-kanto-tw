@@ -163,238 +163,245 @@ SaffronGymG1GymGuideScript:
 
 
 TrainerSaffronGymG1BSeenText:
-	text "娜姿雖然"
-	line "比我年輕，"
-	cont "但我很尊敬她！"
+	text "SABRINA is younger"
+	line "than I, but I"
+	cont "respect her!"
 	done
 
 TrainerSaffronGymG1BBeatenText:
-	text "還"
-	line "不夠好！"
+	text "Not"
+	line "good enough!"
 	done
 
 TrainerSaffronGymG1BAfterText:
-	text "實力相當的"
-	line "對戰中，意志"
-	cont "較強的一方會贏！"
-	para "想打倒娜姿的話，"
-	line "就專注在"
-	cont "勝利上吧！"
+	text "In a battle of"
+	line "equals, the one"
+	cont "with the stronger"
+	cont "will wins!"
+	para "If you wish"
+	line "to beat SABRINA,"
+	cont "focus on winning!"
 	done
 
 TrainerSaffronGymG1CSeenText:
-	text "看不見的力量"
-	line "讓你害怕嗎？"
+	text "Does our unseen"
+	line "power scare you?"
 	done
 
 TrainerSaffronGymG1CBeatenText:
-	text "我完全"
-	line "沒預料到！"
+	text "I never"
+	line "foresaw this!"
 	done
 
 TrainerSaffronGymG1CAfterText:
-	text "超能力寶可夢"
-	line "只怕蟲而已！"
+	text "Psychic #MON"
+	line "fear only bugs!"
 	done
 
 TrainerSaffronGymG1DSeenText:
-	text "寶可夢會變得"
-	line "跟訓練家很像。"
-	para "那你的寶可夢"
-	line "一定很強悍！"
+	text "#MON take on"
+	line "the appearance of"
+	cont "their trainers."
+	para "Your #MON must"
+	line "be tough, then!"
 	done
 
 TrainerSaffronGymG1DBeatenText:
-	text "我就"
-	line "知道！"
+	text "I knew"
+	line "it!"
 	done
 
 TrainerSaffronGymG1DAfterText:
-	text "我得教我的"
-	line "寶可夢更好的"
-	cont "招式才行！"
+	text "I must teach"
+	line "better techniques"
+	cont "to my #MON!"
 	done
 
 TrainerSaffronGymG1ESeenText:
-	text "你知道光靠"
-	line "力量是不夠的吧！"
+	text "You know that"
+	line "power alone isn't"
+	cont "enough!"
 	done
 
 TrainerSaffronGymG1EBeatenText:
-	text "我不敢"
-	line "相信！"
+	text "I don't"
+	line "believe this!"
 	done
 
 TrainerSaffronGymG1EAfterText:
-	text "娜姿剛剛才把"
-	line "隔壁的空手道"
-	cont "大王打得落花流水！"
+	text "SABRINA just wiped"
+	line "out the KARATE"
+	cont "MASTER next door!"
 	done
 
 TrainerSaffronGymG1FSeenText:
-	text "你和我，"
-	line "我們的寶可夢"
-	cont "來決一勝負吧！"
+	text "You and I, our"
+	line "#MON shall"
+	cont "fight!"
 	done
 
 TrainerSaffronGymG1FBeatenText:
-	text "我果然"
-	line "輸了！"
+	text "I lost"
+	line "after all!"
 	done
 
 TrainerSaffronGymG1FAfterText:
-	text "我早就知道"
-	line "會發生這種事。"
+	text "I knew that this"
+	line "was going to take"
+	cont "place."
 	done
 
 TrainerSaffronGymG1GSeenText:
-	text "娜姿雖然年輕，"
-	line "但她是我們的"
-	cont "館主！"
-	para "你沒那麼容易"
-	line "見到她的！"
+	text "SABRINA is young,"
+	line "but she's also"
+	cont "our LEADER!"
+	para "You won't reach"
+	line "her easily!"
 	done
 
 TrainerSaffronGymG1GBeatenText:
-	text "我失去"
-	line "專注力了！"
+	text "I lost"
+	line "my concentration!"
 	done
 
 TrainerSaffronGymG1GAfterText:
-	text "金黃市以前"
-	line "有兩間道館。"
-	para "隔壁的格鬥道場"
-	line "被我們打敗後，"
-	cont "就失去了"
-	cont "道館的資格！"
+	text "There used to be"
+	line "2 #MON GYMs in"
+	cont "SAFFRON."
+	para "The FIGHTING DOJO"
+	line "next door lost"
+	cont "its GYM status"
+	cont "when we beat them!"
 	done
 
 TrainerSaffronGymG1HSeenText:
-	text "金黃市道館"
-	line "以超能力者"
-	cont "聞名！"
-	para "你想見娜姿吧！"
-	line "我看得出來！"
+	text "SAFFRON #MON"
+	line "GYM is famous for"
+	cont "its psychics!"
+	para "You want to see"
+	line "SABRINA!"
+	cont "I can tell!"
 	done
 
 TrainerSaffronGymG1HBeatenText:
-	text "啊啊啊！"
+	text "Arrrgh!"
 	done
 
 TrainerSaffronGymG1HAfterText:
-	text "沒錯！我用"
-	line "心電感應"
-	cont "讀了你的心！"
+	text "That's right! I"
+	line "used telepathy to"
+	cont "read your mind!"
 	done
 
 SaffronGymG1SabrinaIntroText:
-	text "我早就預見了"
-	line "你的到來！"
-	para "我從小就有"
-	line "超能力。"
-	para "一開始我學會了"
-	line "用意念"
-	cont "把湯匙折彎。"
-	para "我不喜歡戰鬥，"
-	line "但如果你希望，"
-	cont "我就讓你見識"
-	cont "我的力量！"
+	text "I had a vision of"
+	line "your arrival!"
+	para "I have had psychic"
+	line "powers since I"
+	cont "was a child."
+	para "I first learned"
+	line "to bend spoons"
+	cont "with my mind."
+	para "I dislike fight-"
+	line "ing, but if you"
+	cont "wish, I will show"
+	cont "you my powers!"
 	done
 
 SaffronGymG1SabrinaWinText:
-	text "我好震驚！"
-	line "但輸了就是輸了。"
-	para "我承認我"
-	line "不夠努力！"
-	para "你贏得了"
-	line "金色徽章！"
+	text "I'm shocked!"
+	line "But, a loss is a"
+	cont "loss."
+	para "I admit I didn't"
+	line "work hard enough!"
+	para "You earned the"
+	line "MARSHBADGE!"
 	prompt
 
 SaffronGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "金色徽章！"
+	text "<PLAYER> received"
+	line "MARSHBADGE!"
 	done
 
 SaffronGymG1BadgeInfoText:
-	text "有了金色徽章，"
-	line "等級７０以下的"
-	cont "寶可夢都會"
-	cont "聽你的話！"
-	para "更強的寶可夢"
-	line "會變得野性難馴，"
-	cont "在戰鬥中"
-	cont "不聽指揮！"
-	para "別把寶可夢"
-	line "練得太強就好！"
+	text "The MARSHBADGE"
+	line "makes #MON up"
+	cont "to L70 obey you!"
+	para "Stronger #MON"
+	line "will become wild,"
+	cont "ignoring your"
+	cont "orders in battle!"
+	para "Just don't raise"
+	line "your #MON too"
+	cont "much!"
 	done
 
 SaffronGymG1TakeThisText:
-	text "請等一下，"
-	line "把這個招式學習器"
-	cont "也帶走吧！"
+	text "Wait, please take"
+	line "this TM with you!"
 	done
 
 SaffronGymG1TMExplanationText:
-	text "招式學習器４６"
-	line "是小偷！"
-	para "攻擊的同時"
-	line "可能會偷走對方"
-	cont "攜帶的道具！"
+	text "TM46 is THIEF!"
+	para "It attacks and may"
+	line "steal the foe's"
+	cont "held item!"
 	done
 
 SaffronGymG1NoRoomText:
-	text "你的包包"
-	line "已經裝滿"
-	cont "其他道具了！"
+	text "Your pack is full"
+	line "of other items!"
 	done
 
 SaffronGymG1AfterText:
-	text "每個人都有"
-	line "超能力！"
-	para "只是大家"
-	line "都沒有察覺"
-	cont "而已！"
+	text "Everyone has"
+	line "psychic power!"
+	para "People just don't"
+	line "realize it!"
 	done
 
 SaffronGymG1RematchAskText:
-	text "娜姿：我預見了"
-	line "這一刻。"
-	para "要再跟我"
-	line "對戰一次嗎？"
+	text "SABRINA: I foresaw"
+	line "this moment."
+	para "Shall we battle"
+	line "once more?"
 	done
 
 SaffronGymG1RematchAcceptText:
-	text "那就讓我看看"
-	line "你的未來吧。"
+	text "Then let me see"
+	line "your future."
 	done
 
 SaffronGymG1RematchWinText:
-	text "你的力量"
-	line "超越了我的預知……"
+	text "Your power goes"
+	line "beyond my sight..."
 	prompt
 
 SaffronGymG1RematchAfterText:
-	text "你的未來"
-	line "閃閃發光呢。"
+	text "Your future"
+	line "shines brightly."
 	done
 
 SaffronGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "娜姿的寶可夢"
-	line "用的是超能力，"
-	cont "不是蠻力！"
-	para "格鬥寶可夢"
-	line "怕超能力寶可夢！"
-	para "拳頭還沒"
-	line "揮出去，就被"
-	cont "打趴了！"
+	text "Yo! Champ in"
+	line "making!"
+	para "SABRINA's #MON"
+	line "use psychic power"
+	cont "instead of force!"
+	para "Fighting #MON"
+	line "are weak against"
+	cont "psychic #MON!"
+	para "They get creamed"
+	line "before they can"
+	cont "even aim a punch!"
 	done
 
 SaffronGymG1GuideWonText:
-	text "超能力啊……"
-	para "如果我也有，"
-	line "在拉霸機那裡"
-	cont "一定賺翻了！"
+	text "Psychic power,"
+	line "huh?"
+	para "If I had that,"
+	line "I'd make a bundle"
+	cont "at the slots!"
 	done
 SaffronGymGen1_MapEvents:
 	db 0, 0 ; filler

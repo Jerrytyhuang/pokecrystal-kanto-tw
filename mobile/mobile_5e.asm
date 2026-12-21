@@ -525,7 +525,7 @@ Function17a99e:
 
 String_17a9b2:
 	db   "でんわばんごうが　ただしく"
-	next "はいって　いません!"
+	next "はいって　いません！"
 	db   "@"
 
 Function17a9cb:

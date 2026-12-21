@@ -1,74 +1,79 @@
 BrentAnswerPhoneText:
-	text "喂？我是@"
+	text "Yes? @"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "啊，是<PLAYER>。"
-	line "有什麼事嗎？"
+	para "Ah, <PLAYER>. What"
+	line "can I do for you?"
 	done
 
 BrentAnswerPhoneDayText:
-	text "喂？我是@"
+	text "Yes? @"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "啊，是<PLAYER>。"
-	line "有什麼事嗎？"
+	para "Ah, <PLAYER>. What"
+	line "can I do for you?"
 	done
 
 BrentAnswerPhoneNiteText:
-	text "喂？我是@"
+	text "Yes? @"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "啊，是<PLAYER>。"
-	line "有什麼事嗎？"
+	para "Ah, <PLAYER>. What"
+	line "can I do for you?"
 	done
 
 BrentGreetText:
-	text "嗨，<PLAYER>，最"
-	line "近好嗎？"
+	text "Hiya, <PLAYER>. How"
+	line "are you doing?"
 
-	para "嘿！是我，"
+	para "Hey! It's me,"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦。"
+	text "."
 	done
 
 BrentGreetDayText:
-	text "嗨，<PLAYER>，最"
-	line "近好嗎？"
+	text "Hiya, <PLAYER>, how"
+	line "are you doing?"
 
-	para "嘿！是我，"
+	para "Hey, it's me,"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦。"
+	text "."
 	done
 
 BrentGreetNiteText:
-	text "嗨，<PLAYER>，最"
-	line "近好嗎？"
+	text "Hiya, <PLAYER>, how"
+	line "are you doing?"
 
-	para "嘿！是我，"
+	para "Hey, it's me,"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦。"
+	text "."
 	done
 
 BrentGenericText:
-	text "對了，前幾天我看"
-	line "到你從寶可夢中心"
-	cont "走出來。"
+	text "Oh yeah, I saw you"
+	line "coming out of a"
 
-	para "你很常幫寶可夢治"
-	line "療對吧？真令人佩"
-	cont "服。"
+	para "#MON CENTER the"
+	line "other day."
 
-	para "哼，我的@"
+	para "You heal your"
+	line "#MON regularly,"
+
+	para "don't you?"
+	line "I'm impressed."
+
+	para "Heh, my @"
 	text_ram wStringBuffer4
 	text_start
-	line "超耐打，根本不用"
+	line "is so tough, it"
 
-	para "常跑寶可夢中心呢"
-	line "。嘿嘿！"
+	para "doesn't need to go"
+	line "to #MON CENTERS"
+	cont "often. Heheh!"
 	done

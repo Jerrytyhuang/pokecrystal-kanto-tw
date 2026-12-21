@@ -1,57 +1,61 @@
 DerekAskNumber1Text:
-	text "哇啊！是皮卡丘！"
-	line "毛茸茸的好軟好可"
-	cont "愛喔！"
+	text "Oh, wow! PIKACHU!"
+	line "It's so soft and"
+	cont "furry! How cute!"
 
-	para "我們當朋友吧！喜"
-	line "歡皮卡丘的人絕對"
-	cont "不是壞人！"
+	para "Let's be friends!"
+	line "PIKACHU-lovers are"
+	cont "never bad people!"
 
-	para "我們一起聊皮卡丘"
-	line "吧！"
+	para "Let's chat about"
+	line "PIKACHU!"
 
-	para "能給我你的電話號"
-	line "碼嗎？"
+	para "Can I get your"
+	line "phone number?"
 	done
 
 DerekAskNumber2Text:
-	text "我們一起聊皮卡丘"
-	line "吧！"
+	text "Let's chat about"
+	line "PIKACHU!"
 
-	para "能給我你的電話號"
-	line "碼嗎？"
+	para "Can I get your"
+	line "phone number?"
 	done
 
 DerekNumberAcceptedText:
-	text "皮卡丘最棒了！有"
-	line "什麼事我會再打電"
-	cont "話給你喔。"
+	text "PIKACHU is the"
+	line "one! If anything"
+
+	para "comes up, I'll"
+	line "give you a jingle."
 	done
 
 DerekNumberDeclinedText:
-	text "你……"
+	text "You…"
 
-	para "你該不會其實不喜"
-	line "歡皮卡丘吧……"
+	para "I bet you don't"
+	line "even like PIKACHU…"
 	done
 
 DerekPhoneFullText:
-	text "等一下！你的電話"
-	line "簿滿了耶！"
+	text "Wait a sec! Your"
+	line "phone list's full!"
 	done
 
 DerekGiftText:
-	text "我一直在找你呢！"
-	line "來，你看這個！就"
-	cont "是這個！"
+	text "I've been looking"
+	line "for you! Here, see"
+	cont "this? This is it!"
 
-	para "我保證你的皮卡丘"
-	line "也一定會喜歡我送"
-	cont "的禮物！"
+	para "I'm certain your"
+	line "PIKACHU will love"
+	cont "my gift too!"
 	done
 
 DerekPackFullText:
-	text "哎呀，真可惜，你"
-	line "的包包滿了。晚點"
-	cont "一定要來拿喔。"
+	text "Uh-oh, too bad."
+	line "You don't have any"
+
+	para "room. Be sure to"
+	line "get it later."
 	done

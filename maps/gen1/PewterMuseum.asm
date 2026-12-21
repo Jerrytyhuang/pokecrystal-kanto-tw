@@ -98,91 +98,102 @@ PewterMuseum1FAmber:
 	jumptext PewterMuseum1FAmberTakenText
 
 PewterMuseum1FTicketText:
-	text "兒童票是５０元。"
-	para "要參觀嗎？"
+	text "It's ¥50 for a"
+	line "child's ticket."
+	para "Would you like to"
+	line "come in?"
 	done
 
 PewterMuseum1FThankYouText:
-	text "好的，５０元！"
-	line "謝謝光臨！"
+	text "Right, ¥50!"
+	line "Thank you!"
 	done
 
 PewterMuseum1FNoMoneyText:
-	text "你的錢不夠喔。"
+	text "You don't have"
+	line "enough money."
 	done
 
 PewterMuseum1FComeAgainText:
-	text "歡迎再來！"
+	text "Come again!"
 	done
 
 PewterMuseum1FBackWayText:
-	text "不可以從後門"
-	line "偷溜進來喔！"
-	para "唉，算了！"
-	line "你知道琥珀"
-	cont "是什麼嗎？"
-	para "琥珀是樹脂"
-	line "變成的化石。"
-	para "聽說某處的研究所"
-	line "想用琥珀讓古代"
-	cont "寶可夢復活。"
+	text "You can't sneak"
+	line "in the back way!"
+	para "Oh, whatever!"
+	line "Do you know what"
+	cont "AMBER is?"
+	para "AMBER is fossil-"
+	line "ized tree sap."
+	para "There is a LAB"
+	line "somewhere trying"
+	cont "to resurrect"
+	cont "ancient #MON"
+	cont "from AMBER."
 	done
 
 PewterMuseum1FTakeYourTimeText:
-	text "請慢慢參觀！"
+	text "Take plenty of"
+	line "time to look!"
 	done
 
 PewterMuseum1FGentlemanText:
-	text "真是壯觀的"
-	line "化石啊！"
+	text "That is one"
+	line "magnificent"
+	cont "fossil!"
 	done
 
 PewterMuseum1FAmberScientistText:
-	text "噓！我覺得這塊"
-	line "琥珀裡有寶可夢"
-	cont "的ＤＮＡ！"
-	para "可是同事們都"
-	line "不理我……"
-	para "既然這樣，"
-	line "你拿去吧！"
-	para "幫我拿去寶可夢"
-	line "研究所鑑定！"
+	text "Ssh! I think that"
+	line "this chunk of"
+	cont "AMBER contains"
+	cont "#MON DNA!"
+	para "But my colleagues"
+	line "just ignore me..."
+	para "So I have a favor"
+	line "to ask! Take this!"
+	para "Get it examined"
+	line "at a #MON LAB!"
 	done
 
 PewterMuseum1FGotOldAmberText:
-	text "<PLAYER>獲得了"
-	line "秘密琥珀！"
+	text "<PLAYER> received"
+	line "OLD AMBER!"
 	done
 
 PewterMuseum1FAmberScientistAfterText:
-	text "噓！秘密琥珀的事"
-	line "要保密喔！"
+	text "Ssh! Get the OLD"
+	line "AMBER checked!"
 	done
 
 PewterMuseum1FScientist3Text:
-	text "我們以兩具非常"
-	line "珍貴的史前寶可夢"
-	cont "化石為傲！"
+	text "We are proud of 2"
+	line "fossils of very"
+	cont "rare, prehistoric"
+	cont "#MON!"
 	done
 
 PewterMuseum1FFossil1Text:
-	text "化翼龍的化石"
-	para "古代的寶可夢"
+	text "AERODACTYL Fossil"
+	para "An ancient"
+	line "#MON."
 	done
 
 PewterMuseum1FFossil2Text:
-	text "鐮刀盔的化石"
-	para "古代的寶可夢"
+	text "KABUTOPS Fossil"
+	para "An ancient"
+	line "#MON."
 	done
 
 PewterMuseum1FAmberText:
-	text "琥珀清澈又"
-	line "閃著金光！"
+	text "The AMBER is"
+	line "clear and gold!"
 	done
 
 PewterMuseum1FAmberTakenText:
-	text "秘密琥珀已經"
-	line "拿走了。"
+	text "The OLD AMBER is"
+	line "already taken."
 	done
 
 PewterMuseum1F_MapEvents:
@@ -245,44 +256,44 @@ PewterMuseum2FMoonStoneSign:
 	jumptext PewterMuseum2FMoonStoneText
 
 PewterMuseum2FYoungsterText:
-	text "月之石？"
-	para "那有什麼"
-	line "特別的？"
+	text "MOON STONE?"
+	para "What's so special"
+	line "about it?"
 	done
 
 PewterMuseum2FGrampsText:
-	text "人類第一次登陸"
-	line "月球的那天，"
-	para "我還特地買了"
-	line "彩色電視來看！"
+	text "The day humans"
+	line "first landed on"
+	cont "the moon,"
+	para "I bought a color"
+	line "TV to watch it!"
 	done
 
 PewterMuseum2FScientistText:
-	text "我們現在有"
-	line "太空展喔。"
+	text "We have a space"
+	line "exhibit now."
 	done
 
 PewterMuseum2FTeacherText:
-	text "我想要皮卡丘！"
-	line "好可愛喔！"
-	para "我拜託爸爸"
-	line "幫我捉一隻！"
+	text "I want a PIKACHU!"
+	line "It's so cute!"
+	para "I asked my Daddy"
+	line "to catch me one!"
 	done
 
 PewterMuseum2FPokefanMText:
-	text "好啦，很快就幫你"
-	line "捉皮卡丘，"
-	cont "我保證！"
+	text "Yeah, a PIKACHU"
+	line "soon, I promise!"
 	done
 
 PewterMuseum2FShuttleText:
-	text "太空梭"
+	text "SPACE SHUTTLE"
 	done
 
 PewterMuseum2FMoonStoneText:
-	text "掉落在月見山的"
-	line "隕石。"
-	para "（月之石？）"
+	text "Meteorite that"
+	line "fell on MT.MOON."
+	para "(MOON STONE?)"
 	done
 
 PewterMuseum2F_MapEvents:

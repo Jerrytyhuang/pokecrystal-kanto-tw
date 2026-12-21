@@ -1,89 +1,101 @@
 BillPhoneMornGreetingText:
-	text "早安！"
+	text "Good morning!"
 
-	para "這裡是寶可夢寄放"
-	line "系統管理服務中心"
-	cont "。"
+	para "This is the #-"
+	line "MON STORAGE SYSTEM"
+
+	para "ADMINISTRATION"
+	line "SERVICE."
 	done
 
 BillPhoneDayGreetingText:
-	text "你好！"
+	text "Good day!"
 
-	para "這裡是寶可夢寄放"
-	line "系統管理服務中心"
-	cont "。"
+	para "This is the #-"
+	line "MON STORAGE SYSTEM"
+
+	para "ADMINISTRATION"
+	line "SERVICE."
 	done
 
 BillPhoneNiteGreetingText:
-	text "晚安！"
+	text "Good evening!"
 
-	para "這裡是寶可夢寄放"
-	line "系統管理服務中心"
-	cont "。"
+	para "This is the #-"
+	line "MON STORAGE SYSTEM"
+
+	para "ADMINISTRATION"
+	line "SERVICE."
 	done
 
 BillPhoneGenericText:
-	text "請問是哪位打來的"
-	line "呢？"
+	text "Who's calling?"
 
-	para "是<PLAY_G>嗎？"
-	line "請稍等一下……"
+	para "<PLAY_G>, is it?"
+	line "Hang on a sec…"
 
 	para "<……>"
 	line "<……>"
 	done
 
 BillPhoneNotFullText:
-	text "久等了！"
+	text "Thanks for"
+	line "waiting!"
 
-	para "<PLAY_G>，你的盒"
-	line "子還能再放@"
+	para "<PLAY_G>, your BOX"
+	line "has room for @"
 	text_ram wStringBuffer3
-	text "隻"
-	cont "寶可夢喔。"
+	text_start
+	cont "more #MON."
 
-	para "快出門去把它裝滿"
-	line "吧！"
+	para "Get out there and"
+	line "fill it up!"
 	done
 
 BillPhoneNearlyFullText:
-	text "久等了！"
+	text "Thanks for"
+	line "waiting!"
 
-	para "<PLAY_G>，你的盒"
-	line "子只剩下@"
+	para "<PLAY_G>, your BOX"
+	line "has room for only"
+	cont "@"
 	text_ram wStringBuffer3
-	text "個"
-	cont "空位了喔。"
+	text " more #MON."
 
-	para "差不多該切換盒子"
-	line "了呢。"
+	para "Maybe you should"
+	line "switch your BOX."
 	done
 
 BillPhoneFullText:
-	text "久等了！"
+	text "Thanks for"
+	line "waiting!"
 
-	para "<PLAY_G>，你的盒"
-	line "子已經滿了！"
+	para "<PLAY_G>, your BOX"
+	line "is full!"
 
-	para "如果要繼續收服寶"
-	line "可夢，記得要先切"
-	cont "換盒子喔。"
+	para "You'll have to"
+	line "switch BOXES if"
+
+	para "you want to catch"
+	line "more #MON."
 	done
 
 BillPhoneNewlyFullText:
-	text "嗨，<PLAY_G>嗎？"
-	line "是我，正輝啦！"
+	text "Hi, <PLAY_G>?"
+	line "It's me, BILL!"
 
-	para "謝謝你使用我開發"
-	line "的寄放系統。"
+	para "Thanks for using"
+	line "my STORAGE SYSTEM."
 
-	para "你剛才傳過來的那"
-	line "隻寶可夢，把盒子"
-	cont "裝滿囉。"
+	para "That last #MON"
+	line "you sent filled"
+	cont "your BOX up."
 
-	para "如果想再收服寶可"
-	line "夢，記得要先切換"
-	cont "盒子喔。"
+	para "You'll have to"
+	line "switch BOXES if"
 
-	para "先這樣，掰掰！"
+	para "you want to catch"
+	line "more #MON."
+
+	para "Bye now!"
 	done

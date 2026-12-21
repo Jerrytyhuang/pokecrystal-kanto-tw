@@ -1,10 +1,10 @@
-	db "蝌蚪@" ; species name
-	dw 13, 540 ; height (dm), weight (hg)
+	db "TADPOLE@" ; species name
+	dw 403, 1190 ; height, weight
 
-	db   "能夠憑藉著鍛鍊得"
-	next "十分發達的手腳，"
-	next "在水面上飛快地"
+	db   "It can use its"
+	next "well-developed"
+	next "arms and legs to"
 
-	page "奔跑好一小段距離"
-	next "而不至於沉進水裡，"
-	next "體能非常驚人。@"
+	page "run on the surface"
+	next "of the water for a"
+	next "split second.@"

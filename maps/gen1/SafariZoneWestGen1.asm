@@ -39,35 +39,37 @@ SafariWestG1Sign:
 	jumptext SafariWestG1SignText
 
 SafariWestG1FoundTeethText:
-	text "<PLAYER>找到了"
-	line "金假牙！"
+	text "<PLAYER> found GOLD"
+	line "TEETH!"
 	done
 
 SafariWestG1TeethInfoText:
-	text "<PLAYER>把金假牙"
-	line "收進了重要物品裡。"
+	text "<PLAYER> put the"
+	line "GOLD TEETH in the"
+	cont "KEY POCKET."
 	done
 
 SafariWestG1RestHouseSignText:
-	text "休息小屋"
+	text "REST HOUSE"
 	done
 
 SafariWestG1FindWardensTeethSignText:
-	text "尋人啟事"
-	para "請找出園長"
-	line "遺失的金假牙。"
-	para "園長"
+	text "REQUEST NOTICE"
+	para "Please find the"
+	line "WARDEN's lost GOLD"
+	cont "TEETH."
+	para "WARDEN"
 	done
 
 SafariWestG1TrainerTipsText:
-	text "訓練家小提示"
-	para "秘密小屋"
-	line "就在這附近！"
+	text "TRAINER TIPS"
+	para "The SECRET HOUSE"
+	line "is nearby!"
 	done
 
 SafariWestG1SignText:
-	text "第３區"
-	line "東：中央區域"
+	text "AREA 3"
+	line "EAST: CENTER AREA"
 	done
 SafariZoneWestGen1_MapEvents:
 	db 0, 0 ; filler

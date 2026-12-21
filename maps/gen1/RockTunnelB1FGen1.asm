@@ -49,123 +49,131 @@ TrainerRockTunnelB1FG1PokemaniacC:
 	jumptextfaceplayer TrainerRockTunnelB1FG1PokemaniacCAfterText
 
 TrainerRockTunnelB1FG1PicnickerASeenText:
-	text "登山客會留下樹枝"
-	line "當作路標。"
+	text "Hikers leave twigs"
+	line "as trail markers."
 	done
 
 TrainerRockTunnelB1FG1PicnickerABeatenText:
-	text "噢！"
-	line "我盡力了！"
+	text "Ohhh!"
+	line "I did my best!"
 	done
 
 TrainerRockTunnelB1FG1PicnickerAAfterText:
-	text "我想回家！"
+	text "I want to go home!"
 	done
 
 TrainerRockTunnelB1FG1HikerASeenText:
-	text "哈哈哈！你能"
-	line "勝過我的力量嗎？"
+	text "Hahaha! Can you"
+	line "beat my power?"
 	done
 
 TrainerRockTunnelB1FG1HikerABeatenText:
-	text "唉呀！"
-	line "力氣輸了！"
+	text "Oops!"
+	line "Out-muscled!"
 	done
 
 TrainerRockTunnelB1FG1HikerAAfterText:
-	text "我喜歡靠蠻力，"
-	line "因為我討厭動腦！"
+	text "I go for power"
+	line "because I hate"
+	cont "thinking!"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacASeenText:
-	text "你有寶可夢圖鑑？"
-	line "我也想要一本！"
+	text "You have a"
+	line "#DEX? I want"
+	cont "one too!"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacABeatenText:
-	text "可惡！"
-	line "我好羨慕！"
+	text "Shoot!"
+	line "I'm so jealous!"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacAAfterText:
-	text "等你完成圖鑑，"
-	line "可以送給我嗎？"
+	text "When you finish"
+	line "your #DEX, can"
+	cont "I have it?"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBSeenText:
-	text "你知道"
-	line "角色扮演玩家嗎？"
+	text "Do you know about"
+	line "costume players?"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBBeatenText:
-	text "好吧，"
-	line "就這樣了。"
+	text "Well,"
+	line "that's that."
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBAfterText:
-	text "角色扮演玩家會"
-	line "打扮成寶可夢來玩。"
+	text "Costume players"
+	line "dress up as"
+	cont "#MON for fun."
 	done
 
 TrainerRockTunnelB1FG1HikerBSeenText:
-	text "我的寶可夢招式"
-	line "會讓你哭出來！"
+	text "My #MON"
+	line "techniques will"
+	cont "leave you crying!"
 	done
 
 TrainerRockTunnelB1FG1HikerBBeatenText:
-	text "我認輸！"
-	line "你的技術比我好！"
+	text "I give! You're a"
+	line "better technician!"
 	done
 
 TrainerRockTunnelB1FG1HikerBAfterText:
-	text "在山裡常常能找到"
-	line "岩石屬性的寶可夢。"
+	text "In mountains,"
+	line "you'll often find"
+	cont "rock-type #MON."
 	done
 
 TrainerRockTunnelB1FG1PicnickerBSeenText:
-	text "我不常來這裡，"
-	line "不過我會跟你打！"
+	text "I don't often come"
+	line "here, but I will"
+	cont "fight you."
 	done
 
 TrainerRockTunnelB1FG1PicnickerBBeatenText:
-	text "噢！"
-	line "我輸了！"
+	text "Oh!"
+	line "I lost!"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBAfterText:
-	text "我喜歡小隻的寶可夢"
-	line "，"
-	cont "大隻的太可怕了！"
+	text "I like tiny"
+	line "#MON, big ones"
+	cont "are too scary!"
 	done
 
 TrainerRockTunnelB1FG1HikerCSeenText:
-	text "用你最強的招式"
-	line "打過來吧！"
+	text "Hit me with your"
+	line "best shot!"
 	done
 
 TrainerRockTunnelB1FG1HikerCBeatenText:
-	text "全力"
-	line "出擊了！"
+	text "Fired"
+	line "away!"
 	done
 
 TrainerRockTunnelB1FG1HikerCAfterText:
-	text "我會把寶可夢練到"
-	line "能打敗你的，小子！"
+	text "I'll raise my"
+	line "#MON to beat"
+	cont "yours, kid!"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCSeenText:
-	text "我在家都會"
-	line "畫寶可夢。"
+	text "I draw #MON"
+	line "when I'm home."
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCBeatenText:
-	text "呼！"
-	line "我累壞了！"
+	text "Whew!"
+	line "I'm exhausted!"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCAfterText:
-	text "我是畫家，"
-	line "不是戰士。"
+	text "I'm an artist,"
+	line "not a fighter."
 	done
 RockTunnelB1FGen1_MapEvents:
 	db 0, 0 ; filler

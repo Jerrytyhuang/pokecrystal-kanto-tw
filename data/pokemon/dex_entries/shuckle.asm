@@ -1,10 +1,10 @@
-	db "發酵@" ; species name
-	dw 6, 205 ; height (dm), weight (hg)
+	db "MOLD@" ; species name
+	dw 200, 450 ; height, weight
 
-	db   "腳趾分泌出的液體"
-	next "能夠在岩石上腐蝕"
-	next "挖洞來築巢，"
+	db   "The fluid secreted"
+	next "by its toes carves"
+	next "holes in rocks for"
 
-	page "把這種液體與樹果"
-	next "混合在一起還能"
-	next "釀成美味的飲料。@"
+	page "nesting and can be"
+	next "mixed with BERRIES"
+	next "to make a drink.@"

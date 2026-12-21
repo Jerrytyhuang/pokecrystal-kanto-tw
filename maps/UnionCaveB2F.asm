@@ -75,58 +75,68 @@ UnionCaveB2FHyperPotion:
 	itemball HYPER_POTION
 
 CooltrainermNickSeenText:
-	text "世上有兩種人。"
-	para "有品味的人，"
-	line "和沒品味的人。"
-	para "你是哪一種？"
+	text "There are two"
+	line "kinds of people."
+
+	para "Those who have"
+	line "style, and those"
+	cont "who don't."
+
+	para "What kind of"
+	line "person are you?"
 	done
 
 CooltrainermNickBeatenText:
-	text "你的品味"
-	line "真是耀眼！"
+	text "You've got"
+	line "dazzling style!"
 	done
 
 CooltrainermNickAfterBattleText:
-	text "我承認，你的"
-	line "寶可夢風格"
-	cont "既亮眼又多彩。"
-	para "你一定會越來越強！"
+	text "Your #MON style"
+	line "is stunning and"
+	cont "colorful, I admit."
+
+	para "You'll just keep"
+	line "getting better!"
 	done
 
 CooltrainerfGwenSeenText:
-	text "我正在修行。"
-	line "要不要來一場？"
+	text "I'm in training."
+	line "Care for a round?"
 	done
 
 CooltrainerfGwenBeatenText:
-	text "啊，不會吧！"
-	line "你對我來說太強了。"
+	text "Aww, no! You're"
+	line "too good for me."
 	done
 
 CooltrainerfGwenAfterBattleText:
-	text "在變強之前，"
-	line "我要自己好好修行。"
+	text "I'm going to train"
+	line "by myself until I"
+	cont "improve."
 	done
 
 CooltrainerfEmmaSeenText:
-	text "只要有我喜歡的"
-	line "寶可夢，"
-	cont "去哪裡我都願意。"
-	para "這才是真正的"
-	line "訓練家。"
+	text "If the #MON I"
+	line "liked were there,"
+	cont "I'd go anywhere."
+
+	para "That's what a real"
+	line "trainer does."
 	done
 
 CooltrainerfEmmaBeatenText:
-	text "比起這個，我還寧願"
-	line "去摸摸我的寶貝們！"
+	text "I'd rather pet my"
+	line "babies than this!"
 	done
 
 CooltrainerfEmmaAfterBattleText:
-	text "每週只有一次，"
-	line "會有寶可夢"
-	cont "來到水邊。"
-	para "我好想看看"
-	line "那隻寶可夢……"
+	text "Just once a week,"
+	line "a #MON comes to"
+	cont "the water's edge."
+
+	para "I wanted to see"
+	line "that #MON…"
 	done
 
 UnionCaveB2F_MapEvents:

@@ -64,58 +64,57 @@ SilphCo10FG1Door1Script:
 
 
 TrainerSilphCo10FG1ASeenText:
-	text "歡迎來到"
-	line "１０樓！"
-	cont "真高興你來"
-	cont "陪我玩！"
+	text "Welcome to the"
+	line "10F! So good of"
+	cont "you to join me!"
 	done
 
 TrainerSilphCo10FG1ABeatenText:
-	text "我"
-	line "嚇呆了！"
+	text "I'm"
+	line "stunned!"
 	done
 
 TrainerSilphCo10FG1AAfterText:
-	text "可惜，"
-	line "會議室還要"
-	cont "再上一層樓！"
+	text "Nice try, but the"
+	line "boardroom is up"
+	cont "one more floor!"
 	done
 
 TrainerSilphCo10FG1BSeenText:
-	text "別再玩這種"
-	line "無聊的遊戲了！"
+	text "Enough of your"
+	line "silly games!"
 	done
 
 TrainerSilphCo10FG1BBeatenText:
-	text "沒有"
-	line "接關了！"
+	text "No"
+	line "continues left!"
 	done
 
 TrainerSilphCo10FG1BAfterText:
-	text "打敗我"
-	line "你滿意了吧？"
-	cont "那就回家去吧！"
+	text "Are you satisfied"
+	line "with beating me?"
+	cont "Then go on home!"
 	done
 
 SilphCo10FG1SilphWorkerFScriptText:
-	text "哇啊啊啊！"
-	line "我好怕！"
+	text "Waaaaa!"
+	line "I'm scared!"
 	done
 
 SilphCo10FG1SilphWorkerFScriptAfterText:
-	text "我哭的事"
-	line "請幫我保密！"
+	text "Please keep quiet"
+	line "about my crying!"
 	done
 
 SilphCo10FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo10FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn!"
+	line "Need a CARD KEY!"
 	done
 SilphCo10FGen1_MapEvents:
 	db 0, 0 ; filler

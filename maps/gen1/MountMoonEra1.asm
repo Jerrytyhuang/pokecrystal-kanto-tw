@@ -67,106 +67,123 @@ MtMoon1FTM12:
 	itemball TM_SWEET_SCENT
 
 TrainerMtMoon1FHikerSeenText:
-	text "哇！嚇我一跳！什麼"
-	line "嘛，原來只是個小孩"
-	cont "！"
+	text "WHOA! You shocked"
+	line "me! Oh, you're"
+	cont "just a kid!"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
-	text "哇！又被嚇到了！"
+	text "Wow!"
+	line "Shocked again!"
 	done
 
 TrainerMtMoon1FHikerAfterText:
-	text "像你這樣的小孩不應"
-	line "該來這裡！"
+	text "Kids like you"
+	line "shouldn't be"
+	cont "here!"
 	done
 
 TrainerMtMoon1FYoungsterSeenText:
-	text "你也是來探險的嗎？"
+	text "Did you come to"
+	line "explore too?"
 	done
 
 TrainerMtMoon1FYoungsterBeatenText:
-	text "輸了真不甘心！"
+	text "Losing"
+	line "stinks!"
 	done
 
 TrainerMtMoon1FYoungsterAfterText:
-	text "我是為了在女生面前"
-	line "耍帥才來這裡的。"
+	text "I came down here"
+	line "to show off to"
+	cont "girls."
 	done
 
 TrainerMtMoon1FLass1SeenText:
-	text "哇！裡面比我想像的"
-	line "還要大！"
+	text "Wow! It's way"
+	line "bigger in here"
+	cont "than I thought!"
 	done
 
 TrainerMtMoon1FLass1BeatenText:
-	text "啊！我輸了！"
+	text "Oh!"
+	line "I lost it!"
 	done
 
 TrainerMtMoon1FLass1AfterText:
-	text "要怎麼走出去啊？"
+	text "How do you get"
+	line "out of here?"
 	done
 
 TrainerMtMoon1FSuperNerdSeenText:
-	text "什麼！不要偷偷摸摸"
-	line "地靠近我！"
+	text "What! Don't sneak"
+	line "up on me!"
 	done
 
 TrainerMtMoon1FSuperNerdBeatenText:
-	text "我的寶可夢不夠力！"
+	text "My"
+	line "#MON won't do!"
 	done
 
 TrainerMtMoon1FSuperNerdAfterText:
-	text "我得去找更強的寶可"
-	line "夢才行。"
+	text "I have to find"
+	line "stronger #MON."
 	done
 
 TrainerMtMoon1FLass2SeenText:
-	text "什麼？我在這裡等朋"
-	line "友來找我。"
+	text "What? I'm waiting"
+	line "for my friends to"
+	cont "find me here."
 	done
 
 TrainerMtMoon1FLass2BeatenText:
-	text "我輸了？"
+	text "I lost?"
 	done
 
 TrainerMtMoon1FLass2AfterText:
-	text "聽說這裡有非常稀有"
-	line "的化石。"
+	text "I heard there are"
+	line "some very rare"
+	cont "fossils here."
 	done
 
 TrainerMtMoon1FBugCatcher1SeenText:
-	text "洞窟裡有可疑的男人"
-	line "。你呢？"
+	text "Suspicious men"
+	line "are in the cave."
+	cont "What about you?"
 	done
 
 TrainerMtMoon1FBugCatcher1BeatenText:
-	text "被你打敗了！"
+	text "You"
+	line "got me!"
 	done
 
 TrainerMtMoon1FBugCatcher1AfterText:
-	text "我看到了！他們一定"
-	line "是火箭隊的人！"
+	text "I saw them! I'm"
+	line "sure they're from"
+	cont "TEAM ROCKET!"
 	done
 
 TrainerMtMoon1FBugCatcher2SeenText:
-	text "穿過這個洞窟就能到"
-	line "華藍市！"
+	text "Go through this"
+	line "cave to get to"
+	cont "CERULEAN CITY!"
 	done
 
 TrainerMtMoon1FBugCatcher2BeatenText:
-	text "我輸了。"
+	text "I"
+	line "lost."
 	done
 
 TrainerMtMoon1FBugCatcher2AfterText:
-	text "超音蝠很難纏！不過"
-	line "抓到一隻的話會很有"
-	cont "用。"
+	text "ZUBAT is tough!"
+	line "But, it can be"
+	cont "useful if you"
+	cont "catch one."
 	done
 
 MtMoon1FZubatSignText:
-	text "注意！超音蝠會吸血"
-	line "！"
+	text "Beware! ZUBAT is"
+	line "a bloodsucker!"
 	done
 MountMoonEra1_MapEvents:
 	db 0, 0 ; filler

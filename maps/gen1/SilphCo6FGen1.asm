@@ -98,118 +98,121 @@ SilphCo6FG1Door1Script:
 
 
 TrainerSilphCo6FG1ASeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "I am one of the 4"
+	line "ROCKET BROTHERS!"
 	done
 
 TrainerSilphCo6FG1ABeatenText:
-	text "熄火"
-	line "了！"
+	text "Flame"
+	line "out!"
 	done
 
 TrainerSilphCo6FG1AAfterText:
-	text "沒關係！"
-	line "我的兄弟們"
-	cont "會替我報仇！"
+	text "No matter!"
+	line "My brothers will"
+	cont "avenge me!"
 	done
 
 TrainerSilphCo6FG1BSeenText:
-	text "那個可惡的"
-	line "社長！"
-	para "竟然想把我"
-	line "調到季克西分公司！"
+	text "That rotten"
+	line "PRESIDENT!"
+	para "He shouldn't have"
+	line "sent me to the"
+	cont "TIKSI BRANCH!"
 	done
 
 TrainerSilphCo6FG1BBeatenText:
-	text "可惡！"
+	text "Shoot!"
 	done
 
 TrainerSilphCo6FG1BAfterText:
-	text "季克西分公司？"
-	line "那可是在俄羅斯的"
-	cont "無人之地啊！"
+	text "TIKSI BRANCH?"
+	line "It's in Russian"
+	cont "no man's land!"
 	done
 
 TrainerSilphCo6FG1CSeenText:
-	text "你敢背叛"
-	line "火箭隊？"
+	text "You dare betray"
+	line "TEAM ROCKET?"
 	done
 
 TrainerSilphCo6FG1CBeatenText:
-	text "你這"
-	line "叛徒！"
+	text "You"
+	line "traitor!"
 	done
 
 TrainerSilphCo6FG1CAfterText:
-	text "如果你站在"
-	line "正義那邊，"
-	cont "就是背叛邪惡！"
+	text "If you stand for"
+	line "justice, you"
+	cont "betray evil!"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptText:
-	text "火箭隊衝進來"
-	line "佔領了"
-	cont "這棟大樓！"
+	text "The ROCKETs came"
+	line "and took over the"
+	cont "building!"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptAfterText:
-	text "好啦，"
-	line "該回去工作了！"
+	text "Well, better get"
+	line "back to work!"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptText:
-	text "天啊，天啊。"
-	line "救救我！"
+	text "Oh dear, oh dear."
+	line "Help me please!"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptAfterText:
-	text "我們訂婚了！"
-	line "嘿嘿！"
+	text "We got engaged!"
+	line "Heheh!"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptText:
-	text "你看他！"
-	line "真是個膽小鬼！"
+	text "Look at him! He's"
+	line "such a coward!"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptAfterText:
-	text "他太可憐了，"
-	line "我只好"
-	cont "嫁給他了！"
+	text "I feel so sorry"
+	line "for him, I have"
+	cont "to marry him!"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptText:
-	text "火箭隊想用"
-	line "寶可夢征服"
-	cont "全世界！"
+	text "TEAM ROCKET is"
+	line "trying to conquer"
+	cont "the world using"
+	cont "#MON!"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptAfterText:
-	text "火箭隊因為你"
-	line "逃走了！"
+	text "TEAM ROCKET ran"
+	line "because of you!"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptText:
-	text "他們一定是"
-	line "看上了西爾佛的"
-	cont "寶可夢產品。"
+	text "They must have"
+	line "targeted SILPH"
+	cont "for our #MON"
+	cont "products."
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptAfterText:
-	text "等你長大了，"
-	line "來西爾佛公司"
-	cont "上班吧！"
+	text "Come work for"
+	line "SILPH when you"
+	cont "get older!"
 	done
 
 SilphCo6FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo6FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo6FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "吐泡@" ; species name
-	dw 10, 290 ; height (dm), weight (hg)
+	db "BUBBLE JET@" ; species name
+	dw 303, 640 ; height, weight
 
-	db   "當牠擺動尾巴前端"
-	next "的尾鰭在水中游泳"
-	next "的時候，"
+	db   "As it uses the"
+	next "fins on the tip"
+	next "of its tail to"
 
-	page "身形就會完美地"
-	next "融化並隱沒在"
-	next "周圍的水波之中。@"
+	page "swim, it blends"
+	next "with the water"
+	next "perfectly.@"

@@ -24,24 +24,26 @@ Route4Era1MtMoonSign:
 	jumptext Route4Era1MtMoonSignText
 
 R4LassSeenText:
-	text "我是來採我的"
-	line "蘑菇寶可夢的！"
+	text "I came to get my"
+	line "mushroom #MON!"
 	done
 
 R4LassBeatenText:
-	text "啊！我可愛的"
-	line "蘑菇寶可夢！"
+	text "Oh! My cute"
+	line "mushroom #MON!"
 	done
 
 R4LassAfterText:
-	text "這裡大概沒有"
-	line "蘑菇了，"
-	cont "我想我都採完了。"
+	text "There might not"
+	line "be any more"
+	cont "mushrooms here."
+	para "I think I got"
+	line "them all."
 	done
 
 Route4Era1MtMoonSignText:
-	text "月見山"
-	line "隧道入口"
+	text "MT.MOON"
+	line "Tunnel Entrance"
 	done
 
 Route4Era1_MapEvents:

@@ -1,452 +1,529 @@
 BuenaPhoneMorningAnswerText:
-	text "嗨，我是葵妍……"
+	text "Hi, this is BUENA…"
 
-	para "啊！早安，"
-	line "<PLAY_G>！"
+	para "Oh! Good morning,"
+	line "<PLAY_G>!"
 
-	para "我早上有點迷迷糊"
-	line "糊的呢……"
+	para "I'm kind of foggy"
+	line "in the morning…"
 	done
 
 BuenaPhoneDayAnswerText:
-	text "嗨，我是葵妍……"
-	line "啊！嗨，<PLAY_G>！"
+	text "Hi, this is BUENA…"
+	line "Oh! Hi, <PLAY_G>!"
 
-	para "你有收聽葵妍的節"
-	line "目嗎？"
+	para "Do you tune into"
+	line "BUENA's show?"
 	done
 
 BuenaPhoneMidnightAnswerText:
-	text "我是葵妍。我現在"
-	line "沒辦法接電話。"
+	text "This is BUENA."
+	line "I can't come to"
 
-	para "如果想聊天的話，"
-	line "請先收聽廣播的"
+	para "the phone right"
+	line "now."
 
-	para "「葵妍的暗號秀」"
-	line "，午夜過後再打給"
-	cont "我吧！"
+	para "If you want to"
+	line "chat, tune into"
+
+	para "BUENA's PASSWORD"
+	line "on the radio and"
+
+	para "give me a call"
+	line "after midnight!"
 	done
 
 BuenaPhoneNiteAnswerText:
-	text "嗨，我是葵妍……"
-	line "啊！嗨，<PLAY_G>！"
+	text "Hi, this is BUENA…"
+	line "Oh! Hi, <PLAY_G>!"
 
-	para "我剛剛才下班呢。"
+	para "I just got off"
+	line "work. "
 
-	para "老實說，我累壞了"
-	line "！"
+	para "Let me tell you,"
+	line "I'm exhausted!"
 	done
 
 BuenaPhoneMorningText:
-	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	text "<PLAY_G>!"
+	line "Hi, it's BUENA!"
 
-	para "我今天起得很早，"
-	line "就決定打給你囉！"
+	para "I got up early, so"
+	line "I decided to call!"
 	done
 
 BuenaPhoneDayText:
-	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	text "<PLAY_G>!"
+	line "Hi, it's BUENA!"
 
-	para "我想找個人聊聊天"
-	line "嘛！"
+	para "I needed someone"
+	line "to chat with!"
 	done
 
 BuenaPhoneMidnightText:
-	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	text "<PLAY_G>!"
+	line "Hi, it's BUENA!"
 
-	para "我現在正好在休息"
-	line "時間喔。"
+	para "I'm just on my"
+	line "break."
 	done
 
 BuenaPhoneNiteText:
-	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	text "<PLAY_G>!"
+	line "Hi, it's BUENA!"
 
-	para "我睡不著，所以就"
-	line "打給你啦。"
+	para "I couldn't sleep,"
+	line "so I called you."
 	done
 
 BuenaPhoneRocketText:
-	text "喔，嗨，<PLAY_G>！"
+	text "Oh. Hi, <PLAY_G>!"
 
-	para "你好嗎你？"
+	para "You are how?"
 
-	para "呀啊！現在可不是"
-	line "講冷笑話打招呼的"
-	cont "時候！"
+	para "Aiyee! This isn't"
+	line "the time for me to"
 
-	para "廣播塔出大事了！"
+	para "be cracking silly"
+	line "gag greetings!"
 
-	para "<PLAY_G>，你也要"
-	line "多加小心喔！"
+	para "The RADIO TOWER is"
+	line "in deep trouble!"
+
+	para "<PLAY_G>, you'd"
+	line "better be careful!"
 	done
 
 BuenaPhoneWentOutWithBenText:
-	text "前幾天，我跟DJ"
-	line "阿Ben一起去吃飯"
-	cont "了！是不是很棒？"
+	text "The other day, I"
+	line "went out to eat"
 
-	para "而且他還稱讚我節"
-	line "目的音樂很酷呢！"
+	para "with DJ BEN!"
+	line "Isn't it great?"
 
-	para "天啊！我該怎麼辦"
-	line "才好呢？"
+	para "Not only that, he"
+	line "said the music on"
 
-	para "……哎呀，我得去"
-	line "準備錄節目了！"
-	cont "回頭見囉！"
+	para "my program is"
+	line "cool!"
+
+	para "Oh, wow! Like,"
+	line "what should I do?"
+
+	para "…Oops, I have to"
+	line "get ready for my"
+
+	para "show! I'll catch"
+	line "you later!"
 	done
 
 BuenaPhoneReceptionistText:
-	text "你知道廣播塔的櫃"
-	line "台小姐嗎？"
+	text "You know the"
+	line "receptionist at"
+	cont "the RADIO TOWER?"
 
-	para "她平常都只會說「"
-	line "歡迎光臨」。"
+	para "'Welcome,' is all"
+	line "she ever says."
 
-	para "但其實她是整個廣"
-	line "播塔最愛聊天的人"
-	cont "呢。"
+	para "But she's really"
+	line "the chattiest"
 
-	para "所以她一定忍得很"
-	line "辛苦吧。"
+	para "person at the"
+	line "RADIO TOWER."
 
-	para "知道這個小秘密是"
-	line "不是很促咪呀？"
+	para "So she must be"
+	line "holding back."
 
-	para "回頭見囉！"
+	para "Isn't that fun to"
+	line "know?"
+
+	para "Catch you later!"
 	done
 
 BuenaPhoneLuckyNumberShowText:
-	text "告訴我，<PLAY_G>。"
-	line "你有在幸運號碼秀"
-	cont "中過獎嗎？"
+	text "Tell me, <PLAY_G>."
+	line "Have you ever won"
 
-	para "主持人一直在碎唸"
-	line "自己從沒中過獎，"
+	para "a prize on the"
+	line "LUCKY NUMBER SHOW?"
 
-	para "還發誓在中獎之前"
-	line "絕對不會停播呢。"
+	para "REED moans that"
+	line "he's never won, so"
 
-	para "下次再聊喔！"
+	para "he vows to keep"
+	line "the show on the"
+	cont "air till he does."
+
+	para "Let's chat again!"
 	done
 
 BuenaPhoneStressedFromWorkText:
-	text "你知道嗎，昨天晚"
-	line "上……"
+	text "You know, last"
+	line "night…"
 
-	para "我工作壓力太大，"
-	line "吃了一大堆零食！"
+	para "I was so stressed"
+	line "out from work, I"
 
-	para "我跟胡桃還約好要"
-	line "一起減肥的說……"
+	para "ate a ton of junk"
+	line "food!"
 
-	para "這下糟了……"
+	para "MARY and I have"
+	line "this deal about"
+	cont "losing weight…"
 
-	para "咦？問體重是多少"
-	line "嗎？"
+	para "This won't do…"
 
-	para "這可是絕對機密喔"
-	line "！"
+	para "Huh? What's the"
+	line "weight?"
 
-	para "胡桃的體重是……"
+	para "This has to be a"
+	line "total secret!"
 
-	para "呀啊！胡、胡桃！"
+	para "MARY weighs…"
 
-	para "呃、那個……抱歉"
-	line "，你打錯電話了！"
+	para "Aiyee! M-MARY!"
+
+	para "Uh… Um… I… Sorry,"
+	line "wrong number!"
 	done
 
 BuenaPhoneProfessorOakText:
-	text "昨天大木博士來錄"
-	line "音室錄他的節目。"
+	text "Yesterday, PROF."
+	line "OAK was in the"
 
-	para "我就主動過去自我"
-	line "介紹了。"
+	para "studio to tape his"
+	line "show."
 
-	para "你猜怎麼著——他"
-	line "也有聽我的節目喔"
-	cont "！"
+	para "So I went over and"
+	line "introduced myself."
 
-	para "啊！大木博士又走"
-	line "過來了！"
+	para "Get this--he tunes"
+	line "in to my program!"
 
-	para "我要再去跟他聊一"
-	line "會兒！"
+	para "Oh! Here comes"
+	line "PROF.OAK again!"
 
-	para "回頭見囉！"
+	para "I'm going to chat"
+	line "him up again!"
+
+	para "Catch you later!"
 	done
 
 BuenaPhoneGotAColdText:
-	text "……咳、咳！"
+	text "…Cough, cough!"
 
-	para "抱歉我現在有點感"
-	line "冒鼻塞了。"
+	para "Uhm sorry uh got"
+	line "uh code dite now."
 
-	para "不過我是專業的，"
-	line "上節目時一定要掩"
+	para "Buh uma pro so uh"
+	line "hav to cover id ub"
 
-	para "飾好，不能讓聽眾"
-	line "聽出來。"
+	para "so no un notice"
+	line "while uhm on air."
 
-	para "我現在清一下嗓子"
-	line "。"
+	para "Uh fidz muh voice"
+	line "now."
 
-	para "空中再相會囉，以"
-	line "上是葵妍！"
+	para "I'll catch you on"
+	line "the fly. This has"
+	cont "been BUENA!"
 	done
 
 BuenaPhoneRadioCardQuestionsText:
-	text "嗨，<PLAY_G>。"
-	line "你在櫃台答對問答"
+	text "Hey, <PLAY_G>."
+	line "You won that RADIO"
 
-	para "拿到了廣播卡，對"
-	line "吧？"
+	para "CARD by beating"
+	line "the quiz at the"
 
-	para "你猜怎麼著？那些"
-	line "題目都是我出的喔"
-	cont "！"
+	para "reception desk,"
+	line "didn't you?"
 
-	para "……對你來說是不"
-	line "是太簡單了？"
+	para "Guess what? I made"
+	line "up the questions!"
 
-	para "好啦，下次再聊！"
+	para "…Were they too"
+	line "easy for you?"
+
+	para "Well, let's chat"
+	line "again!"
 	done
 
 BuenaPhonePikachuFanClubText:
-	text "越來越多人參加我"
-	line "的暗號秀，我真的"
-	cont "好開心喔。"
+	text "I'm elated that"
+	line "more people are"
 
-	para "不過上次暗號是「"
-	line "皮卡丘」的時候，"
+	para "taking part in my"
+	line "PASSWORD show."
 
-	para "嗯……呼……真是"
-	line "有點招架不住呢。"
+	para "But when PIKACHU"
+	line "was the password,"
 
-	para "同好會的人成群結"
-	line "隊衝進來，不停大"
+	para "it was uh… whew…"
+	line "overwhelming."
 
-	para "喊「皮卡丘！」，"
-	line "聲音真的超大。"
+	para "FAN CLUB people"
+	line "came in out in"
 
-	para "當時有收聽廣播的"
-	line "人，一定都被那陣"
-	cont "吵鬧聲嚇壞了吧！"
+	para "droves, shouting"
+	line "'PIKACHU!' over"
 
-	para "總之，我該回去工"
-	line "作了！"
+	para "and over. I mean,"
+	line "they were loud."
 
-	para "下次再聊喔！"
+	para "Anyone tuning in"
+	line "around then must"
+
+	para "have been shocked"
+	line "by the racket!"
+
+	para "Anyway, back to"
+	line "work for me!"
+
+	para "Let's chat again!"
 	done
 
 BuenaPhoneRadioTowerDirectorText:
-	text "你猜怎麼著？廣播"
-	line "塔的台長其實是個"
-	cont "超級電視迷！"
+	text "Guess what?"
+	line "The RADIO TOWER's"
 
-	para "前陣子電視的時尚"
-	line "節目說現在流行黑"
-	cont "色西裝。"
+	para "DIRECTOR is a big"
+	line "fan of TV!"
 
-	para "結果他現在每天都"
-	line "只穿黑色西裝呢。"
+	para "A while ago, a"
+	line "fashion show on TV"
 
-	para "不過台長喜歡看電"
-	line "視是個秘密，你見"
+	para "said that black"
+	line "suits were in."
 
-	para "到他千萬別說溜嘴"
-	line "喔！"
+	para "Now all he wears"
+	line "are black suits."
 
-	para "啊！台長馬上就要"
-	line "過來了！"
+	para "But it's a secret"
+	line "that our DIRECTOR"
 
-	para "先掛了！記得收聽"
-	line "我的節目喔！"
+	para "is a TV fan, so if"
+	line "you see him, don't"
+
+	para "you dare mention"
+	line "it!"
+
+	para "Oh! The DIRECTOR"
+	line "will be here soon!"
+
+	para "Later! Tune into"
+	line "my show!"
 	done
 
 BuenaPhoneWhenDoYouRelaxText:
-	text "<PLAY_G>，告訴我"
-	line "吧。"
+	text "<PLAY_G>, tell me."
 
-	para "你什麼時候最覺得"
-	line "放鬆呢？"
+	para "When do you relax"
+	line "the most?"
 
-	para "我的話，一定是在"
-	line "節目結束後，待在"
+	para "For me, it has to"
+	line "be in the studio"
 
-	para "錄音室裡悠閒地喝"
-	line "一杯熱茶的時候。"
+	para "right after my"
+	line "show, enjoying a"
 
-	para "那種感覺太舒服了"
-	line "，會讓人漸漸想睡"
-	cont "覺呢……"
+	para "nice cup of tea."
+	line "It's so pleasant"
+
+	para "that it gradually"
+	line "makes me drowsy…"
 
 	para "<……> <……> <……>"
 
-	para "<……> <……> <……>呼呼"
+	para "<……> <……> <……>Zzz"
 
-	para "哎呀，光是用想的"
-	line "就不小心打瞌睡了"
+	para "Oops, I drifted"
+	line "off just thinking"
 
-	para "！真是……好丟臉"
-	line "喔！"
+	para "about it! How, uh…"
+	line "embarrassing!"
 
-	para "請忘掉剛才的事！"
-	line "先掛了！"
+	para "Please forget this"
+	line "happened! Later!"
 	done
 
 BuenaPhoneStarterPokemonText:
-	text "<PLAY_G>，你第一"
-	line "隻收服的寶可夢是"
-	cont "什麼呢？"
+	text "<PLAY_G>, what was"
+	line "the first #MON"
+	cont "you ever caught?"
 
-	para "……喔，真的嗎？"
+	para "…Oh, really?"
 
-	para "我平常看過好多寶"
-	line "可夢，但自己還沒"
-	cont "收服過呢。"
+	para "I've seen lots of"
+	line "#MON around,"
 
-	para "改天我也該試試看"
-	line "。"
+	para "but I've never"
+	line "caught one."
 
-	para "你知道胡桃第一隻"
-	line "收服的寶可夢是催"
-	cont "眠貘嗎？"
+	para "I should give it a"
+	line "try sometime."
 
-	para "是不是跟她的形象"
-	line "很反差呀？"
+	para "Did you know that"
+	line "the first #MON"
 
-	para "不過那隻催眠貘老"
-	line "是讓她在工作時睡"
+	para "MARY caught was a"
+	line "DROWZEE?"
 
-	para "著，後來她就跟粉"
-	line "絲交換成喵喵了。"
+	para "Isn't that so out"
+	line "of character?"
 
-	para "下次再一起聊寶可"
-	line "夢吧！"
+	para "But MARY's DROWZEE"
+	line "kept making her"
 
-	para "掰掰！"
+	para "fall asleep on the"
+	line "job, so she traded"
+
+	para "with a fan for a"
+	line "MEOWTH."
+
+	para "Let's chat about"
+	line "#MON again!"
+
+	para "Bye-bye!"
 	done
 
 BuenaPhoneCompanyVacationText:
-	text "你猜怎麼著？廣播"
-	line "塔全員要一起去員"
+	text "Guess what? All of"
+	line "us from the RADIO"
 
-	para "工旅遊，地點竟然"
-	line "是紫苑鎮的廣播塔"
-	cont "。"
+	para "TOWER are going on"
+	line "a company vacation"
 
-	para "好不容易放假，竟"
-	line "然要浪費在去另一"
-	cont "座廣播塔？"
+	para "to the RADIO TOWER"
+	line "in LAVENDER."
 
-	para "我寧願去海邊玩啊"
-	line "！"
+	para "We're wasting our"
+	line "vacation on a trip"
 
-	para "<PLAY_G>，希望你"
-	line "在旅途中連我的份"
-	cont "一起玩個痛快喔！"
+	para "to another RADIO"
+	line "TOWER?"
 
-	para "掰掰！"
+	para "I'd much rather go"
+	line "to the beach!"
+
+	para "<PLAY_G>, I hope"
+	line "you have enough"
+
+	para "fun for both of us"
+	line "on your journey!"
+
+	para "Bye-bye!"
 	done
 
 BuenaPhoneBenAndFernText:
-	text "你知道嗎……？"
+	text "Did you know…?"
 
-	para "阿Ben和阿綠經常"
-	line "在電話裡聊好幾個"
+	para "BEN and FERN talk"
+	line "on the phone for"
 
-	para "小時，討論星期幾"
-	line "該放什麼寶可夢音"
-	cont "樂。"
+	para "hours about what"
+	line "#MON music they"
 
-	para "有一次，阿Ben還"
-	line "莫名其妙被阿綠的"
-	cont "饒舌風格傳染了。"
+	para "should play on"
+	line "different days of"
+	cont "the week."
 
-	para "害我們忍受了好一"
-	line "陣子阿Ben在那邊"
+	para "One time, FERN's"
+	line "rapping style kind"
 
-	para "唸著奇怪又冷場的"
-	line "押韻台詞呢。"
+	para "of rubbed off on"
+	line "BEN weirdly."
 
-	para "下次再聊喔！"
+	para "So we ended up"
+	line "enduring BEN's"
+
+	para "silly, chilly, a"
+	line "willy-nilly jive-"
+	cont "talking shtick for"
+	cont "a while."
+
+	para "Let's chat again!"
 	done
 
 BuenaPhoneGoingShoppingText:
-	text "我近期打算跟胡桃"
-	line "還有莉莉一起去逛"
-	cont "街。"
+	text "I'm going shopping"
+	line "with MARY and LILY"
+	cont "soon."
 
-	para "如果那時候滿金百"
-	line "貨公司剛好在特賣"
-	cont "就好了……"
+	para "It'll be great if"
+	line "GOLDENROD DEPT."
 
-	para "<PLAY_G>，說不定"
-	line "我們也能約一起呢"
-	cont "！"
+	para "STORE has a sale"
+	line "on when we go…"
 
-	para "回頭見囉！"
+	para "<PLAY_G>, maybe we"
+	line "can hook up too!"
+
+	para "Catch you later!"
 	done
 
 BuenaPhoneFavoriteSlotMachineAnswerText:
-	text "我打算明天去遊戲"
-	line "城玩玩。好久沒去"
-	cont "了呢。"
+	text "I'm thinking of"
+	line "going to the GAME"
+
+	para "CORNER tomorrow."
+	line "It's been a while."
 
 if DEF(_CRYSTAL_AU)
-	para "有些機台很容易出"
-	line "大獎喔。"
+	para "Some machines pays"
+	line "out a lot."
 else
-	para "其實我有一台最喜"
-	line "歡的機台……"
+	para "You see, I have my"
+	line "favorite machine…"
 
-	para "那台真的超容易中"
-	line "大獎，不騙你！"
+	para "It pays out a lot,"
+	line "I kid you not!"
 endc
 
-	para "咦？不行不行，那"
-	line "是我的秘密！"
+	para "Huh? Nuh-uh, it's"
+	line "my secret!"
 
-	para "你自己去找找看吧"
-	line "！"
+	para "You have to find"
+	line "it yourself!"
 
-	para "回頭見囉！"
+	para "Catch you later!"
 	done
 
 BuenaPhonePokegearAnswerText:
-	text "嗨，<PLAY_G>。你"
-	line "都是用寶可夢裝置"
-	cont "聽廣播的吧？"
+	text "Hey, <PLAY_G>. You"
+	line "use your #GEAR"
 
-	para "我聽說寶可夢裝置"
-	line "甚至還能顯示城鎮"
-	cont "地圖呢。"
+	para "to listen to the"
+	line "radio, right?"
 
-	para "我方向感很差，有"
-	line "個寶可夢裝置的話"
-	cont "一定很方便……"
+	para "I heard that you"
+	line "can even display"
 
-	para "總之，謝謝你打電"
-	line "話來！掰掰！"
+	para "town maps with"
+	line "#GEAR."
+
+	para "I have a bad sense"
+	line "of direction, so"
+
+	para "#GEAR would be"
+	line "handy…"
+
+	para "Anyway, thanks for"
+	line "calling! Later!"
 	done
 
 BuenaPhoneCoopedUpInRadioTowerAnswerText:
-	text "今天外面天氣晴朗"
-	line "嗎？"
+	text "Is it sunny"
+	line "outside today?"
 
-	para "像我這樣整天關在"
-	line "廣播塔裡，都快跟"
+	para "When you're cooped"
+	line "up in the RADIO"
 
-	para "外面的世界脫節了"
-	line "。有時候真無聊呢"
-	cont "。"
+	para "TOWER as much as I"
+	line "am, you lose touch"
 
-	para "請記得再打給我喔"
-	line "！"
+	para "with the outside."
+	line "It can be boring."
+
+	para "Please call again!"
 	done

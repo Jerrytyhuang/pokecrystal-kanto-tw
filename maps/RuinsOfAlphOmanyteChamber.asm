@@ -109,32 +109,36 @@ RuinsOfAlphOmanyteChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphOmanyteChamberWallPatternLeftText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "Patterns appeared"
+	line "on the walls…"
 	done
 
 RuinsOfAlphOmanyteChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "It's UNOWN text!"
 	done
 
 RuinsOfAlphOmanyteChamberWallPatternRightText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "Patterns appeared"
+	line "on the walls…"
 	done
 
 RuinsOfAlphOmanyteChamberWallHoleText:
-	text "牆上有個大洞！"
+	text "There's a big hole"
+	line "in the wall!"
 	done
 
 RuinsOfAlphOmanyteChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "It's a replica of"
+	line "an ancient #-"
+	cont "MON."
 	done
 
 RuinsOfAlphOmanyteChamberDescriptionText:
-	text "這隻寶可夢會扭動"
-	line "十根觸手在海中"
-	cont "漂浮游動。"
+	text "This #MON"
+	line "drifted in the"
+
+	para "sea by twisting"
+	line "its ten tentacles."
 	done
 
 RuinsOfAlphOmanyteChamber_MapEvents:

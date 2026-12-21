@@ -38,50 +38,52 @@ CeladonDinerTrashcanScript:
 	jumptext CeladonDinerTrashcanScriptText
 
 CeladonDinerCookScriptText:
-	text "嗨！"
-	para "我們現在"
-	line "休息中。"
+	text "Hi!"
+	para "We're taking a"
+	line "break now."
 	done
 
 CeladonDinerWomanScriptText:
-	text "我的寶可夢"
-	line "很弱，所以我"
-	cont "常常要去藥妝店。"
+	text "My #MON are"
+	line "weak, so I often"
+	cont "have to go to the"
+	cont "DRUG STORE."
 	done
 
 CeladonDinerManScriptText:
-	text "噓！遊戲城的"
-	line "下面有個"
-	cont "地下室喔。"
+	text "Psst! There's a"
+	line "basement under the"
+	cont "GAME CORNER."
 	done
 
 CeladonDinerFisherScriptText:
-	text "嚼嚼…"
-	para "那桌的男人"
-	line "玩拉霸機"
-	cont "輸光了。"
+	text "Munch..."
+	para "The man at that"
+	line "table lost it all"
+	cont "at the slots."
 	done
 
 CeladonDinerBustedText:
-	text "笑吧！儘管笑吧！"
-	para "我已經"
-	line "輸得精光了！"
-	para "我再也不玩"
-	line "拉霸機了！"
-	cont "我要重新做人！"
-	para "這個給你！"
-	line "我已經用不到了！"
+	text "Go ahead! Laugh!"
+	para "I'm flat out"
+	line "busted!"
+	para "No more slots for"
+	line "me! I'm going"
+	cont "straight!"
+	para "Here! I won't be"
+	line "needing this any-"
+	cont "more!"
 	done
 
 CeladonDinerWinItBackText:
-	text "我一直以為"
-	line "自己能把錢"
-	cont "贏回來的…"
+	text "I always thought I"
+	line "was going to win"
+	cont "it back..."
 	done
 
 CeladonDinerTrashcanScriptText:
-	text "裡面什麼都"
-	line "沒有……"
+	text "There's nothing in"
+	line "here..."
 	done
 CeladonCafeEra1_MapEvents:
 	db 0, 0 ; filler

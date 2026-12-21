@@ -31,49 +31,49 @@ PokemonTower4FG1HPUp:
 	itemball HP_UP
 
 TrainerPokemonTower4FG1ASeenText:
-	text "是幽靈！不要！"
-	line "咕哇啊！"
+	text "GHOST! No!"
+	line "Kwaaah!"
 	done
 
 TrainerPokemonTower4FG1ABeatenText:
-	text "幽靈"
-	line "在哪裡？"
+	text "Where"
+	line "is the GHOST?"
 	done
 
 TrainerPokemonTower4FG1AAfterText:
-	text "我一定是"
-	line "在做夢……"
+	text "I must have been"
+	line "dreaming..."
 	done
 
 TrainerPokemonTower4FG1BSeenText:
-	text "跟我一起"
-	line "受詛咒吧！"
-	cont "咕哇啊！"
+	text "Be cursed with me!"
+	line "Kwaaah!"
 	done
 
 TrainerPokemonTower4FG1BBeatenText:
-	text "什麼！"
+	text "What!"
 	done
 
 TrainerPokemonTower4FG1BAfterText:
-	text "我們看不穿"
-	line "那些幽靈的"
-	cont "真面目。"
+	text "We can't crack the"
+	line "identity of the"
+	cont "GHOSTs."
 	done
 
 TrainerPokemonTower4FG1CSeenText:
-	text "呼呼呼……"
-	line "不要打我！"
+	text "Huhuhu..."
+	line "Beat me not!"
 	done
 
 TrainerPokemonTower4FG1CBeatenText:
-	text "咦？"
-	line "誰？什麼？"
+	text "Huh?"
+	line "Who? What?"
 	done
 
 TrainerPokemonTower4FG1CAfterText:
-	text "願逝去的寶可夢"
-	line "安息……"
+	text "May the departed"
+	line "souls of #MON"
+	cont "rest in peace..."
 	done
 PokemonTower4FGen1_MapEvents:
 	db 0, 0 ; filler

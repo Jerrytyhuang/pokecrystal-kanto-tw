@@ -1,211 +1,57 @@
-# 寶可夢水晶版・關都開場（繁體中文）
+# Pokémon Crystal: Kanto Chronicles — English Edition (`kanto-en`)
 
-在 [pret/pokecrystal](https://github.com/pret/pokecrystal)（第二世代金銀水晶引擎）上打造的**非商業同人改編**：以赤紅與跟隨在身後的皮卡丘從關都真新鎮展開《寶可夢 黃》冒險，全程支援 **12×12 台灣繁體中文**與官方譯名，並在打完一週目關都名人堂後，無縫銜接城都二週目與金銀時期關都三週目。
+An expanded Game Boy Color ROM hack built on [`pret/pokecrystal`](https://github.com/pret/pokecrystal) that lets you play **three full chronological eras** on a single 2 MB MBC3+RTC cartridge in **native 8×8 English**:
 
-> **免責聲明**：本專案**不提供任何 ROM**。請自行準備合法取得的官方《寶可夢 水晶版》美版 ROM（v1.0 或 v1.1），再套用本專案提供的補丁。請勿在網路上散佈套用後的 ROM。
+1. **Round 1 — Gen 1 Kanto (Pokémon Yellow Era)**: Full 18-scene Pokémon Yellow opening intro & Pikachu title screen with Yellow intro/title BGM, Pikachu follower with voice PCM, Era-1 Kanto maps/trainers/gyms/Team Rocket/Safari Zone battle & HM08 Rock Smash, ending at the Indigo Plateau Champion battle.
+2. **Round 2 — Johto (Pokémon Crystal Era)**: Three years later — automatically switches to the Crystal opening intro & Suicune title screen on SRAM boot, carrying over your Pokédex and legacy while playing through Johto.
+3. **Round 3 — Post-Game GSC Kanto**: Return to Kanto three years after Round 1, plus Mt. Silver and all 16 badges.
 
----
-
-## 遊戲實機截圖
-
-### 一週目《黃版》片頭與皮卡丘標題畫面（二週目自動切換水晶版）
-![黃版片頭與標題畫面（含二週目水晶版自動切換）](docs/img/v1.0-m7.4_yellow_title_grid.png)
-
-### 一週目關都冒險（初代地圖・跟隨皮卡丘・四天王與關都徽章）
-![一週目關都實機截圖](docs/img/round1_m2_overview_grid.png)
-
-### 二週目城都與 12×12 繁體中文介面（電腦系統・戰鬥・訓練家卡）
-![二週目城都與繁中介面實機截圖](docs/img/round2_m4_overview_grid.png)
+> **Language Branches**
+> - **`kanto-en` (this branch)**: Pure English edition using stock Pokémon Crystal's native 8×8 font engine (no 12×12 DFS overhead).
+> - **`kanto-tw`**: Traditional Chinese (Taiwan) edition with 12×12 DFS font engine.
+> - **`kanto-jp`**: Japanese edition (Kanji + Hiragana/Katakana) using the 12×12 DFS font engine.
 
 ---
 
-## 核心特色
+## Screenshots
 
-### 1. 三階段冒險流程（一週目 → 二週目 → 三週目）
-- **一週目（關都・初代時期）**：從真新鎮《黃版》開場一路挑戰關都 8 座道館、四天王與冠軍，登錄名人堂。使用初代地圖配置與《黃版》訓練家陣容。
-- **二週目（城都地區）**：通關後回真新鎮向大木博士領取「攀瀑」，經 22 號道路四岔路口進入若葉鎮展開城都冒險。訓練家與野生寶可夢依曲線調整等級（上限 L65），收齊 16 枚徽章後開啟城都四天王與聯盟。
-- **三週目（關都・金銀時期）**：制霸城都後，關都切換為金銀版時代地圖（詳見 [docs/kanto_eras.md](docs/kanto_eras.md)）。
-
-### 2. 一／二週目自動切換片頭、標題與配樂
-- **一週目（無存檔或尚未進入城都）**：
-  - 完整移植《寶可夢 黃》18 幕片頭動畫與黃版片頭 BGM。
-  - 黃版皮卡丘標題畫面（LOGO 彈跳、「Pika!」氣泡、眨眼動畫、黃版標題 BGM 與皮卡丘 PCM 叫聲）。
-  - 全關都原野、城鎮、戰鬥與道館配樂全面替換為黃版原版音樂。
-- **二週目起（已領取攀瀑進入城都）**：
-  - 自動切換回《寶可夢 水晶》原版水君片頭動畫、水晶版標題畫面與水晶版配樂。
-
-### 3. 全遊戲 100% 繁體中文化
-- 採用 **Fusion Pixel 12px** 等寬正體中文字形，全遊戲 **389 / 389 張地圖**、全部圖鑑、道具／招式說明、電腦系統、對戰塔、通用系統訊息與電話對話皆已完成繁中化，並依 52poke 台灣官方譯名對齊全部 251 隻寶可夢。
-- 介面與數字全面針對 12×12 字寬重新排版，支援長名稱自動擠壓顯示，避免截斷或破框。
-
-### 4. 原版硬體規格與 PKHeX 相容
-- 維持零售版相同的 **2 MB MBC3＋即時時鐘（RTC）** 規格，晝夜與星期事件正常運作；相容 mGBA、BGB、SameBoy、PyBoy 與 MBC3 實體燒錄卡。
-- 存檔維持原版水晶格式（SAV2 C），中文主角名、勁敵名與暱稱會透過 SRAM 對照表在存讀檔時自動與英文後備名雙向轉換，可直接以 **PKHeX** 開啟與驗證。
+![kanto-en showcase](docs/img/kanto_en_showcase.png)
 
 ---
 
-## 下載與套用補丁
+## Patching & Checksums
 
-最新版本補丁可在 [GitHub Releases](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/latest) 下載，或直接取用本倉庫 `patches/` 目錄中的檔案。
+Apply either patch to a clean **Pokémon Crystal (USA) v1.0** ROM (`SHA-1: f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`). The IPS patch also supports **USA v1.1** (`f2f52230b536214ef7c9924f483392993e226cfb`).
 
-### 基準 ROM（官方美版《寶可夢 水晶》）
-
-| 版本 | SHA-1 |
-| --- | --- |
-| 美版 v1.0 | `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133` |
-| 美版 v1.1 | `f2f52230b536214ef7c9924f483392993e226cfb` |
-
-### 最新版本補丁（`v1.0-m7.4`）
-
-| 檔案 | 適用基準 ROM | SHA-1 |
+| File | Size | SHA-1 |
 | --- | --- | --- |
-| `patches/pokecrystal-kanto-tw.bps`（建議） | 僅 v1.0（會驗證 CRC32） | `e8f08b76f32ccabd62f6d046b0adb7476ac500cb` |
-| `patches/pokecrystal-kanto-tw.ips` | v1.0 或 v1.1 皆可 | `a271fd4bdf4c8843d2d11e8623529702e64c69e8` |
-| 套用後產出之 `pokecrystal.gbc` | — | `c6f0818bc05b750746f02b49ba1917e4461f6ea1` |
+| `pokecrystal.gbc` (built ROM) | 2,097,152 B (2 MB) | `e98530042134ea724229e548719d707d57144914` |
+| `patches/pokecrystal-kanto-en.bps` | ~901 KB | `111893f4c10f59f844f4ea5652a4f361f55f5c10` |
+| `patches/pokecrystal-kanto-en.ips` | ~1018 KB | `66b8b1219b2665b6af083af9bcfc1cac2c721d50` |
 
-### 套用方式
-- **圖形工具**：使用 [Floating IPS (Flips)](https://github.com/Alcaro/Flips) 或支援 BPS／IPS 的工具套用補丁。
-- **命令列（內建驗證器）**：
-
-```sh
-python3 tools-tw/apply_patch.py 你的水晶版.gbc patches/pokecrystal-kanto-tw.bps 輸出.gbc
-sha1sum 輸出.gbc
+```bash
+python3 tools-tw/apply_patch.py pokecrystal-us-v10.gbc patches/pokecrystal-kanto-en.bps pokecrystal-kanto-en.gbc
 ```
 
 ---
 
-## 自行組建
+## Building from Source
 
-需要安裝 [rgbds](https://rgbds.gbdev.io/) 1.0.x 與 Python 3。在專案根目錄執行：
+Requires `rgbds` (`rgbasm`, `rgblink`, `rgbfix`, `rgbgfx`) and Python 3:
 
-```sh
-python3 tools-tw/build_font.py   # 掃描譯文並由 Fusion Pixel 產生字形與 charmap
-make pokecrystal.gbc
+```bash
+make -j4 pokecrystal.gbc
+python3 tools-tw/check_script_banks.py
 ```
 
-> 組建產物 `pokecrystal.gbc` 已被 `.gitignore` 忽略，請勿提交 ROM 檔案。
+### Build Verification Checks
+- `tools-tw/check_rom_layout.py`: Verifies 2 MB MBC3+RTC layout with all banks `< $80`.
+- `tools-tw/check_era1_trainers.py`: Verifies all 347 Era-1 Kanto trainer parties match Pokémon Yellow.
+- `tools-tw/check_script_banks.py`: Verifies 0 cross-bank script pointer mismatches.
 
 ---
 
-## 卡帶與記憶體架構解析（背景知識）
+## Key Architecture Notes (`kanto-en` vs `kanto-tw`)
 
-Game Boy Color 的 CPU（Sharp LR35902）只有 **16 位元位址匯流排**，一次最多只能直接看見 **64 KB（`$0000`–`$FFFF`）** 的位址空間。為了把長達兩大地區的資料、中文龐大字形庫、兩套關都地圖與雙版本音樂／語音全部塞進一張 2 MB 卡帶裡，遊戲必須靠卡帶上的 **MBC3（Memory Bank Controller 3）** 晶片動態切換頁面（Bank Switching）。
-
-### 1. 卡帶硬體規格（ROM 標頭 `$0100`–`$014F`）
-
-| 標頭位址 | 數值 | 意義 |
-| --- | --- | --- |
-| `$0143`（CGB 旗標） | `$C0` | **Game Boy Color 專用模式**：啟用 8.38 MHz 雙倍時脈、雙 VRAM Bank 與 8 組背景／精靈調色盤 |
-| `$0147`（卡帶類型） | `$10` | **`MBC3 + TIMER + RAM + BATTERY`**：支援 ROM／SRAM 切頁、硬體即時時鐘（RTC）與電池存檔 |
-| `$0148`（ROM 容量） | `$06` | **2 MB（2,097,152 B）**，共 **128 個 16 KB Bank（`$00`–`$7F`）** |
-| `$0149`（SRAM 容量） | `$03` | **32 KB（32,768 B）**，共 **4 個 8 KB 電池記憶 Bank（`$00`–`$03`）** |
-
-> **為什麼堅持 2 MB MBC3 而不用 4 MB MBC30？**
-> 只有日版水晶使用特製的 4 MB MBC30 晶片；許多經典模擬器與市售 MBC3 實體燒錄卡只支援標準 2 MB（Bank `< $80`）。本專案在每次編譯時都會以 `check_rom_layout` 強制驗證不超過 2 MB，以確保最高相容性。
-
-### 2. CPU 16 位元記憶體地圖與本專案實際使用狀況
-
-| 區域 | CPU 位址範圍 | 實體總容量 | 目前剩餘空間 | 用途說明 |
-| --- | --- | --- | --- | --- |
-| **ROM0** | `$0000`–`$3FFF` | 16 KB（Bank `$00` 固定） | **137 B** | 永遠常駐不切換；存放中斷向量、跨 Bank 呼叫（`FarCall`）、字形引擎核心與高頻共用函式 |
-| **ROMX** | `$4000`–`$7FFF` | 2,032 KB（127 × 16 KB 切換） | **60,095 B**（58.7 KB） | 依需要由 MBC3 切頁；存放地圖、事件腳本、繁中文本、12×12 字形庫、初代關都圖磚、黃版片頭／標題、皮卡丘 PCM 語音與雙版本配樂 |
-| **VRAM** | `$8000`–`$9FFF` | 16 KB（2 × 8 KB 切換） | —（動態使用） | **Bank 0**：一般圖磚、精靈圖與畫面配置（Tilemap）；**Bank 1**：CGB 色盤屬性表與動態載入的 **12×12 繁中字形快取** |
-| **SRAM** | `$A000`–`$BFFF` | 32 KB（4 × 8 KB 切換） | 依 Bank 配置 | 電池記憶存檔區（詳見下方 SRAM 拆解） |
-| **WRAM0** | `$C000`–`$CFFF` | 4 KB（Bank 0 固定） | **3 B** | 永遠常駐的工作記憶體；存放遊戲核心狀態、音訊引擎、玩家座標與即時旗標 |
-| **WRAMX** | `$D000`–`$DFFF` | 28 KB（7 × 4 KB 切換） | **2,074 B** | 分頁工作記憶體；含地圖區塊緩衝（`wOverworldMapBlocks`）、事件旗標、隊伍資料，以及 Bank 5 的 CGB 色盤／掃描線緩衝（`wBGPals2`、`wLYOverrides`） |
-| **OAM** | `$FE00`–`$FE9F` | 160 B | —（硬體固定） | 物件屬性記憶體，同時可顯示最多 40 個 8×8／8×16 硬體精靈（每條掃描線上限 10 個） |
-| **HRAM** | `$FF80`–`$FFFE` | 127 B | **0 B** | CPU 內部高速記憶體；放置 OAM DMA 搬運程式與極高頻暫存變數 |
-
-### 3. SRAM 電池存檔分區配置（32 KB）
-
-| SRAM Bank | 內容與用途 |
-| --- | --- |
-| **Bank `$00`** | 暫存區（`Scratch`）、系統設定／郵件、**本專案中文名稱對照表（`Kanto TW Names`）**、備份存檔（`Backup Save`，`$B200` 起） |
-| **Bank `$01`** | **主存檔（`Save`）**：含驗證碼（`sCheckValue1`/`sCheckValue2`）、玩家資料、全部事件旗標與主隊伍；另含目前使用中的電腦盒子（`Active Box`）、名人堂、對戰塔與水晶專屬資料 |
-| **Bank `$02`** | 電腦盒子 1–7（`Boxes 1-7`） |
-| **Bank `$03`** | 電腦盒子 8–14（`Boxes 8-14`） |
-
-### 4. 本專案在極限空間下的關鍵工程技巧
-- **零額外消耗稀有記憶體**：因為 `ROM0`（137 B）、`WRAM0`（3 B）與 `HRAM`（0 B）已逼近硬體天花板，所有新增大型功能（如黃版 18 幕片頭、皮卡丘標題畫面、雙套配樂路由）皆放在浮動 `ROMX` 區段；片頭與標題執行時則安全借用開機階段尚未使用的 `wOverworldMapBlocks`（`$C800`）作為臨時工作區，不佔用任何永久 RAM。
-- **12×12 中文字形動態快取**：原版英文字只需 8×8 圖塊且直接放進 VRAM Bank 0；繁體中文有數千字，無法一次塞進 VRAM。本專案把完整字形壓縮存在 `ROMX`，畫面上出現哪幾個字就即時解碼至 **VRAM Bank 1**，並在切換 VRAM Bank 前關閉中斷，防止 VBlank 誤寫屬性表造成花屏。
-- **大體積多媒體資產分頁收納**：卡帶內除完整水晶版原內容外，還額外納入了初代關都圖磚（約 15.9 KB）、10 段皮卡丘 PCM 語音（約 90 KB）、皮卡丘表情互動圖（約 22 KB）、黃版片頭與標題圖資及程式碼（約 10 KB）與多首黃版原版音樂，仍保留約 **58.7 KB** `ROMX` 餘裕。
-- **開機秒判一／二週目**：開機進入片頭與標題畫面之前，系統會短暫開啟 SRAM Bank `$01` 檢查存檔驗證碼與 `EVENT_GOT_HM07_FROM_OAK_TW`（向大木博士領取攀瀑的旗標），在不載入完整存檔的情況下即決定播放黃版或水晶版開場。
-- **中文存檔與 PKHeX 雙向相容**：主存檔（Bank `$01`）保持與官方美版完全一致的欄位位移與英文後備名稱；中文主角名、勁敵名與暱稱另存於 Bank `$00` 的 `Kanto TW Names` 並附校驗碼，讀檔時自動還原，即使存檔經 PKHeX 修改也不會損壞。
-
----
-
-## 相關文件
-
-- [docs/kanto_eras.md](docs/kanto_eras.md)：關都時代切換（初代／金銀）設計說明
-- [PROGRESS.md](PROGRESS.md)：詳細開發進度與系統規格
-- [INSTALL.md](INSTALL.md)：原版 pokecrystal 建置環境說明
-- [FAQ.md](FAQ.md) / [STYLE.md](STYLE.md)：常見問題與編碼規範
-- [ATTRIBUTION.md](ATTRIBUTION.md)：完整授權與引用清單
-
----
-
-## 授權與致謝
-
-詳見 [ATTRIBUTION.md](ATTRIBUTION.md)：
-- **引擎與反組譯**：[pret/pokecrystal](https://github.com/pret/pokecrystal)
-- **一週目資料來源**：由 pret/pokeyellow、pokered 反組譯資料於組建時轉換
-- **字形**：Fusion Pixel 12px 等寬正體中文／8px 選單標籤（SIL OFL 1.1）
-- **台灣譯名表**：52poke 資料（CC BY-NC-SA 3.0，僅限非商業、相同方式分享）
-- **技術參考（未複製程式碼／字形／譯文）**：SnDream/pokecrystal_cn、TomJinW/pokegoldCHS
-- 《寶可夢》著作權屬於 The Pokémon Company、Nintendo、GAME FREAK。本專案為非商業同人作品。
-
----
-
-## 更新紀錄（Changelog / Log）
-
-### v1.0-m7 系列（全譯完工、邏輯健檢、黃版視聽還原）
-- **`v1.0-m7.4`**（2026-12-21）：移植《寶可夢 黃》完整 18 幕片頭動畫與皮卡丘標題畫面（含原版片頭／標題 BGM 與皮卡丘語音），並依 SRAM 存檔狀態在一週目與二週目之間自動切換黃版／水晶版開場。零額外佔用 `ROM0`/`WRAM0`/`HRAM`。
-- **`v1.0-m7.3`**（2026-12-21）：一週目全面替換《寶可夢 黃》原版音樂，二週目起自動切換為《寶可夢 水晶》配樂。
-- **`v1.0-m7.2`**（2026-12-21）：全面深度邏輯健檢與修復，修正寶可夢裝置電話 UI 與 VRAM 顯示問題。
-- **`v1.0-m7.1`**（2026-12-20）：全遊戲電話文本 100% 繁中化，達成全劇情與對話完譯里程碑。
-- **`v1.0-m7.0`**（2026-12-20）：通用系統對話與對戰塔訓練家全面繁中化。
-
-### v1.0-m6 系列（全地圖 100% 繁中化與關都／城都體驗修正）
-- **`v1.0-m6.10`**（2026-12-20）：達成全遊戲 **389 / 389（100%）** 地圖中文化。
-- **`v1.0-m6.9`**（2026-12-20）：城都地區全部道路（35、37–45 號道路）中文化完工。
-- **`v1.0-m6.8`**（2026-12-20）：城都劇情迷宮、寶可夢中心、商店、洞窟與阿露福遺跡全中文化（46 張地圖）。
-- **`v1.0-m6.7`**（2026-12-20）：城都批次 15–17 翻譯（14 張地圖）並移除 6 處過時路障。
-- **`v1.0-m6.6`**（2026-12-20）：城都主線劇情與高速船水流號全線繁中翻譯（批次 12–14，共 15 張地圖）。
-- **`v1.0-m6.5`**（2026-12-20）：新增華藍洞窟，修正飛翔落點、三週目秘傳招式、建築出口與噴霧續用提示。
-- **`v1.0-m6.4`**（2026-12-19）：調整城都二週目訓練家等級曲線（勁敵與火箭隊維持 1.5×）。
-- **`v1.0-m6.3`**（2026-12-19）：修正洞穴上緣與冠軍之路 2F 機關通道碰撞問題（[對照圖](docs/img/v1.0-m6.3_vr_cavern_fix_grid.png)）。
-- **`v1.0-m6.2`**（2026-12-19）：修正月見山邊緣樓梯傳送與武藏小次郎擋路問題（[對照圖](docs/img/v1.0-m6.2_mtmoon_fix_grid.png)）。
-- **`v1.0-m6.1`**（2026-12-19）：修正存檔結構與 PKHeX 相容性並保留秘傳 08 碎岩（[對照圖](docs/img/v1.0-m6.1_pkhex_fix_grid.png)）。
-- **`v1.0-m6.0`**（2026-12-18）：加入狩獵地帶對戰模式、秘傳 08 碎岩、關都穿牆修正與第 2–11 批繁中化（[總覽圖](docs/img/v1.0-m6.0_overview_grid.png)）。
-
-### v1.0-m5 系列（城都滿金市、16 徽章聯盟、圖鑑與配樂修正）
-- **`v1.0-m5.9`**（2026-12-17）：16 枚徽章後切換城都四天王，聯盟全中文化。
-- **`v1.0-m5.7` – `m5.8`**（2026-12-16）：關都配樂清查與金黃市配樂修正。
-- **`v1.0-m5.6`**（2026-12-16）：寶可夢圖鑑繁中化與亂碼修正。
-- **`v1.0-m5.3` – `m5.5`**（2026-12-16）：移植第一代紅蓮島專用音樂與多項細部修正。
-- **`v1.0-m5.2`**（2026-12-16）：修正一週目阿桔稱號與配樂、百貨進化石、大木圖鑑評價與奈奈美對話。
-- **`v1.0-m5.1`**（2026-12-16）：修正對戰色差、玉蟲百貨漢化與選單加速。
-- **`v1.0-m5`**（2026-12-16）：開放 34 號道路與滿金市（含阿銀＋阿響雙人車輪戰與城都開場改版）。
-
-<details>
-<summary>展開早期開發紀錄（M4 / M3 / M2 / 切片 1–2 與早期修正）</summary>
-
-#### M4：32 號道路南段 → 互連洞 → 檜皮鎮（阿筆）→ 櫟樹林
-- 開放桔梗市領神秘蛋、正輝的電腦全中文化、32/33 號道路、互連洞、檜皮鎮、呆呆獸之井、檜皮道館（阿筆）、阿銀戰與櫟樹林（[M4 總覽圖](docs/img/round2_m4_overview_grid.png)）。
-- 修正升級能力框關閉後 HP 條色偏、文字捲動時 VRAM 屬性表未同步捲動、電腦子選單殘留文字、寶可夢塔音樂與幽靈判定、以及多處英文殘留。
-- 加入衝浪皮卡丘與 10 級學衝浪（[對照圖](docs/img/surf_pikachu_before_after_grid.png)）。
-
-#### M3：名人堂後 → 城都開場 → 桔梗道館（隼人）
-- 建立一週目名人堂銜接城都二週目劇情：大木博士贈送攀瀑、22 號道路四岔路口、若葉鎮城都樣式訓練家卡、空木博士領御三家、吉花市阿銀戰、喇叭芽之塔與桔梗道館隼人（[M3 總覽圖](docs/img/round1_m3_overview_grid.png)）。
-- 關都徽章改用《黃版》原版圖樣並上色；修正飛腿郎 PKHeX 合法招式與坂木頭像。
-
-#### M2：一週目關都完結（常磐道館 → 寶可夢聯盟名人堂）
-- 完成常磐道館（坂木）、22/23 號道路、冠軍之路 1F–3F、石英高原四天王與冠軍戰、名人堂與製作群名單（[第一輪完結總覽](docs/img/round1_m2_overview_grid.png)）。
-- 訓練家圖改用《黃版》原圖（青綠、武藏小次郎、坂木、科拿、菊子等，[對照圖](docs/img/m2_trainer_pics_before_after.png)）；新增 `check_script_banks.py` 防止跨 Bank 腳本錯誤。
-
-#### 第一輪前段（真新鎮 → 夏伯）與切片 1–2 基礎建設
-- 完成真新鎮至紅蓮道館夏伯主線（[第一輪總覽](docs/img/round1_overview_grid.png)），以真實按鍵在 PyBoy 與 mGBA 全程通過驗證並通過 PKHeX.Core 檢查。
-- 確立 12×12 字形渲染、12 px 數字（`PrintNumBig`）、長名字擠壓顯示（`place_string_sq`）、2 MB MBC3+RTC 規格、跟隨皮卡丘 VRAM 保護與中文存檔對照表機制。
-- 歷史修正對照圖：[mGBA 修正對照](docs/img/mgba_intro_battle_grid.png)、[排版與字體修正](docs/img/polish_before_after_grid.png)、[能力頁色彩修正](docs/img/polish_color_before_after_grid.png)、[研究所與徽章修正](docs/img/round3_before_after_grid.png)、[跟隨皮卡丘與看板修正](docs/img/round4_follower_sign_grid.png)。
-
-</details>
+- **Native 8×8 Stock English Text Engine**: Removes the 12×12 DFS Chinese font renderer, Chinese naming grid, and `Kanto TW Names` SRAM table while preserving 100% of Kanto Chronicles gameplay systems, audio, maps, sprites, and the blank-SRAM `sBox` PKHeX compatibility fix.
+- **Full Authentic English Localization**: Stock Crystal Johto/GSC Kanto text, Pokédex, moves, items, trainers, phone calls, and UI restored directly from upstream `pret/pokecrystal` (`9ce4c4e50`), plus complete English localization of all 166 `maps/gen1/*.asm` Kanto Era-1 scripts, 29 hybrid maps, 213 Era-1 trainer names, and custom Kanto items (`OAK'S PARCEL`, `POKé FLUTE`, `HM08`).

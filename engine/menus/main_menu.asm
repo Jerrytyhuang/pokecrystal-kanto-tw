@@ -52,7 +52,7 @@ MainMenu:
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 16, 8 ; Kanto TW: 12x12 items reach one row lower
+	menu_coords 0, 0, 16, 7
 	dw .MenuData
 	db 1 ; default option
 
@@ -65,14 +65,14 @@ MainMenu:
 
 .Strings:
 ; entries correspond to MAINMENUITEM_* constants
-	db "繼續@"
-	db "新遊戲@"
-	db "設定@"
-	db "神秘禮物@"
-	db "行動裝置@"
-	db "行動競技場@"
+	db "CONTINUE@"
+	db "NEW GAME@"
+	db "OPTION@"
+	db "MYSTERY GIFT@"
+	db "MOBILE@"
+	db "MOBILE STUDIUM@"
 if DEF(_DEBUG)
-	db "除錯房間@"
+	db "DEBUG ROOM@"
 endc
 
 .Jumptable:
@@ -305,27 +305,19 @@ MainMenu_PrintCurrentTimeAndDay:
 	ld b, a
 	decoord 1, 15
 	call .PrintDayOfWeek
-	; Kanto TW: 24-hour digits after the three 12x12 weekday glyphs. No
-	; time-of-day word here (PrintHour draws it as 12x12 glyphs on the row
-	; above, which would hit the box border).
-	hlcoord 8, 15
-	ld de, hHours
-	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNumBig
-	ld de, .colon
-	call PlaceString
-	ld h, b
-	ld l, c
+	decoord 4, 16
+	ldh a, [hHours]
+	ld c, a
+	farcall PrintHour
+	ld [hl], ':'
+	inc hl
 	ld de, hMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNumBig
+	call PrintNum
 	ret
 
-.colon
-	db "：@"
-
 .minString: ; unreferenced
-	db "分@"
+	db "min.@"
 
 .PrintTimeNotSet:
 	hlcoord 1, 14
@@ -334,7 +326,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .TimeNotSetString:
-	db "時間未設定@"
+	db "TIME NOT SET@"
 
 .MainMenuTimeUnknownText: ; unreferenced
 	text_far _MainMenuTimeUnknownText
@@ -356,15 +348,15 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .Days:
-	db "星期日@"
-	db "星期一@"
-	db "星期二@"
-	db "星期三@"
-	db "星期四@"
-	db "星期五@"
-	db "星期六@"
+	db "SUN@"
+	db "MON@"
+	db "TUES@"
+	db "WEDNES@"
+	db "THURS@"
+	db "FRI@"
+	db "SATUR@"
 .Day:
-	db "@"
+	db "DAY@"
 
 ClearTilemapEtc:
 	xor a

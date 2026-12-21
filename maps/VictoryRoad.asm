@@ -221,97 +221,107 @@ VictoryRoadRivalBattleExitMovement2:
 	step_end
 
 VictoryRoadEthanBeforeText:
-	text "響：<PLAYER>！"
-	line "在挑戰聯盟之前，"
-	cont "最後還有一關喔！"
-	para "我和銀一樣，"
-	line "為了超越你這座高牆"
-	cont "努力變強了。"
-	para "就讓我用全力六隻"
-	line "考驗你的實力吧！"
+	text "ETHAN: <PLAYER>!"
+	line "One last test"
+	cont "before the LEAGUE!"
+	para "SILVER and I both"
+	line "trained hard to"
+	cont "surpass you."
+	para "Let my full team"
+	line "test your strength!"
 	done
 
 VictoryRoadEthanDefeatText:
-	text "響：果然……"
-	line "還是贏不了你啊！"
+	text "ETHAN: Still..."
+	line "I can't beat you!"
 	done
 
 VictoryRoadEthanVictoryText:
-	text "響：太棒了！"
-	line "我終於贏過你了！"
+	text "ETHAN: Awesome!"
+	line "I finally beat you!"
 	done
 
 VictoryRoadEthanAfterText:
-	text "響：連打十二隻"
-	line "精銳都能站到最後，"
-	cont "真不愧是<PLAYER>！"
-	para "石英高原的舞台"
-	line "就在前面，加油！"
+	text "ETHAN: Twelve top"
+	line "#MON in a row"
+	cont "and you still stand!"
+	para "INDIGO PLATEAU is"
+	line "just ahead. Go!"
 	done
 
 VictoryRoadRivalBeforeText:
-	text "給我站住。"
+	text "Hold it."
 
-	para "……你打算去挑戰"
-	line "寶可夢聯盟嗎？"
+	para "…Are you going to"
+	line "take the #MON"
+	cont "LEAGUE challenge?"
 
-	para "……別笑死人了。"
+	para "…Don't make me"
+	line "laugh."
 
-	para "你比我弱多了。"
+	para "You're so much"
+	line "weaker than I am."
 
-	para "我跟以前已經"
-	line "不一樣了。"
+	para "I'm not like I was"
+	line "before."
 
-	para "我現在帶著最棒、"
-	line "最強的寶可夢，"
-	cont "我是無敵的！"
+	para "I now have the"
+	line "best and strongest"
 
-	para "<PLAYER>！"
-	line "我要向你挑戰！"
+	para "#MON with me."
+	line "I'm invincible!"
+
+	para "<PLAYER>!"
+	line "I challenge you!"
 	done
 
 VictoryRoadRivalDefeatText:
-	text "……我居然輸了……"
+	text "…I couldn't win…"
 
-	para "我已經使出"
-	line "全部的實力了……"
+	para "I gave it every-"
+	line "thing I had…"
 
-	para "你所擁有的，"
-	line "以及我缺少的……"
+	para "What you possess,"
+	line "and what I lack…"
 
-	para "我好像開始明白"
-	line "那個龍使者"
-	cont "對我說的話了……"
+	para "I'm beginning to"
+	line "understand what"
+
+	para "that dragon master"
+	line "said to me…"
 	done
 
 VictoryRoadRivalAfterText:
-	text "……我不會放棄"
-	line "成為最強訓練家"
-	cont "的目標……"
+	text "…I haven't given up"
+	line "on becoming the"
+	cont "greatest trainer…"
 
-	para "我要找出自己"
-	line "為什麼贏不了，"
-	cont "然後變得更強……"
+	para "I'm going to find"
+	line "out why I can't"
 
-	para "到時候，"
-	line "我會再向你挑戰。"
+	para "win and become"
+	line "stronger…"
 
-	para "我會用全部的力量"
-	line "打倒你。"
+	para "When I do, I will"
+	line "challenge you."
 
-	para "……哼！在那之前"
-	line "你就繼續加油吧。"
+	para "And I'll beat you"
+	line "down with all my"
+	cont "power."
+
+	para "…Humph! You keep"
+	line "at it until then."
 	done
 
 VictoryRoadRivalVictoryText:
-	text "……哼！"
+	text "…Humph!"
 
-	para "說到底，"
-	line "沒有什麼能贏過"
-	cont "真正的力量。"
+	para "When it comes down"
+	line "to it, nothing can"
+	cont "beat power."
 
-	para "我不需要"
-	line "其他東西。"
+	para "I don't need any-"
+	line "thing else."
 	done
 
 VictoryRoad_MapEvents:

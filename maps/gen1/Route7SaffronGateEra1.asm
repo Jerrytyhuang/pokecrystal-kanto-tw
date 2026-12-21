@@ -69,35 +69,35 @@ Route7GateG1TryDrinkScript:
 
 
 Route7GateG1ParchedText:
-	text "哇，小朋友！"
-	line "我渴死了！"
-	para "……"
-	line "咦？這瓶飲料"
-	cont "要給我嗎？"
-	cont "哇，謝啦！"
+	text "Whoa, boy! I'm"
+	line "parched!"
+	para "... Huh? I can"
+	line "have this drink?"
+	cont "Gee, thanks!"
 	done
 
 Route7GateG1GoThroughText:
-	text "……咕嚕，咕嚕……"
-	para "……咕嘟……"
-	para "你想去"
-	line "金黃市的話……"
-	para "……可以通過了。"
-	line "我會分給其他"
-	cont "警衛喝的！"
+	text "...Glug, glug..."
+	para "...Gulp..."
+	para "If you want to go"
+	line "to SAFFRON CITY..."
+	para "...You can go on"
+	line "through. I'll"
+	cont "share this with"
+	cont "the other guards!"
 	done
 
 Route7GateG1ThanksText:
-	text "嗨，謝謝你的"
-	line "冰涼飲料！"
+	text "Hi, thanks for the"
+	line "cool drinks!"
 	done
 
 Route7GateG1ThirstyText:
-	text "我正在站崗。"
-	para "不過好渴啊！"
-	para "喂，等一下，"
-	line "這條路"
-	cont "封鎖了。"
+	text "I'm on guard duty."
+	para "Gee, I'm thirsty,"
+	line "though!"
+	para "Oh, wait there,"
+	line "the road's closed."
 	done
 Route7SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

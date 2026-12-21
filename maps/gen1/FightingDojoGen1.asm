@@ -126,124 +126,126 @@ FightingDojoG1HitmonchanPokeBallScript:
 
 
 TrainerFightingDojoG1BSeenText:
-	text "喝啊！"
-	line "把鞋子脫掉！"
+	text "Hoargh! Take your"
+	line "shoes off!"
 	done
 
 TrainerFightingDojoG1BBeatenText:
-	text "我認"
-	line "輸！"
+	text "I give up!"
 	done
 
 TrainerFightingDojoG1BAfterText:
-	text "等你見到"
-	line "我們師父就知道！"
-	para "我跟他比起來"
-	line "只是小角色！"
+	text "You wait 'til you"
+	line "see our Master!"
+	para "I'm a small fry"
+	line "compared to him!"
 	done
 
 TrainerFightingDojoG1CSeenText:
-	text "聽說你很強！"
-	line "讓我見識一下！"
+	text "I hear you're"
+	line "good! Show me!"
 	done
 
 TrainerFightingDojoG1CBeatenText:
-	text "裁判！"
-	line "一本！"
+	text "Judge! 1 point!"
 	done
 
 TrainerFightingDojoG1CAfterText:
-	text "我們師父是"
-	line "職業格鬥家！"
+	text "Our Master is a"
+	line "pro fighter!"
 	done
 
 TrainerFightingDojoG1DSeenText:
-	text "我天不怕"
-	line "地不怕！"
-	para "我修行時"
-	line "還會劈大石頭！"
+	text "Nothing tough"
+	line "frightens me!"
+	para "I break boulders"
+	line "for training!"
 	done
 
 TrainerFightingDojoG1DBeatenText:
-	text "呀！"
-	line "手指撞到了！"
+	text "Yow! Stubbed"
+	line "fingers!"
 	done
 
 TrainerFightingDojoG1DAfterText:
-	text "我們唯一害怕的"
-	line "就是超能力！"
+	text "The only thing"
+	line "that frightens us"
+	cont "is psychic power!"
 	done
 
 TrainerFightingDojoG1ESeenText:
-	text "呼哈！"
-	para "你擅闖我們的"
-	line "格鬥道場！"
+	text "Hoohah!"
+	para "You're trespassing"
+	line "in our FIGHTING"
+	cont "DOJO!"
 	done
 
 TrainerFightingDojoG1EBeatenText:
-	text "噢！"
-	line "我認輸！"
+	text "Oof! I give up!"
 	done
 
 TrainerFightingDojoG1EAfterText:
-	text "全國頂尖的"
-	line "格鬥家都在"
-	cont "這裡修行。"
+	text "The prime fighters"
+	line "across the land"
+	cont "train here."
 	done
 
 FightingDojoG1MasterText:
-	text "哼！"
-	para "我是空手道大王！"
-	line "這裡由我作主！"
-	para "你想挑戰"
-	line "我們嗎？"
-	cont "休想我手下留情！"
-	para "喝啊啊！"
+	text "Grunt!"
+	para "I am the KARATE"
+	line "MASTER! I am the"
+	cont "LEADER here!"
+	para "You wish to"
+	line "challenge us?"
+	cont "Expect no mercy!"
+	para "Fwaaa!"
 	done
 
 FightingDojoG1MasterBeatenText:
-	text "哈！"
-	line "啊啊！我輸了！"
+	text "Hwa! Arrgh!"
+	line "Beaten!"
 	prompt
 
 FightingDojoG1GiveMonText:
-	text "我確實"
-	line "輸了！"
-	para "但是，我懇求你，"
-	line "不要把我們的"
-	cont "招牌拿走！"
-	para "作為交換，"
-	line "我送你一隻"
-	cont "珍貴的格鬥寶可夢！"
-	para "喜歡哪隻"
-	line "就選哪隻吧！"
+	text "Indeed, I have"
+	line "lost!"
+	para "But, I beseech"
+	line "you, do not take"
+	cont "our emblem as your"
+	cont "trophy!"
+	para "In return, I will"
+	line "give you a prized"
+	cont "fighting #MON!"
+	para "Choose whichever"
+	line "one you like!"
 	done
 
 FightingDojoG1StayText:
-	text "吼！"
-	para "留下來跟我們"
-	line "一起修行"
-	cont "空手道吧！"
+	text "Ho!"
+	para "Stay and train at"
+	line "Karate with us!"
 	done
 
 FightingDojoG1GreedyText:
-	text "還是不要"
-	line "太貪心比較好……"
+	text "Better not get"
+	line "greedy..."
 	done
 
 FightingDojoG1HitmonleeText:
-	text "你想要會踢腿的"
-	line "沙瓦郎嗎？"
+	text "You want the"
+	line "hard-kicking"
+	cont "HITMONLEE?"
 	done
 
 FightingDojoG1HitmonchanText:
-	text "你想要會連續出拳"
-	line "的艾比郎嗎？"
+	text "You want the"
+	line "piston-punching"
+	cont "HITMONCHAN?"
 	done
 
 FightingDojoG1GotMonText:
-	text "<PLAYER>得到了"
-	line "寶可夢！"
+	text "<PLAYER> received a"
+	line "#MON!"
 	done
 FightingDojoGen1_MapEvents:
 	db 0, 0 ; filler

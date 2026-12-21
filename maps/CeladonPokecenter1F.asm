@@ -71,60 +71,76 @@ CeladonEusine:
 	step_end
 
 CeladonPokecenter1FCooltrainerFText:
-	text "莉佳是草屬性"
-	line "寶可夢的高手。"
+	text "ERIKA is a master"
+	line "of grass #MON."
 
-	para "不小心點的話，"
-	line "會吃足苦頭喔。"
+	para "She'll make you"
+	line "pay if you don't"
+	cont "watch yourself."
 	done
 
 CeladonPokecenter1FPharmacistText:
-	text "火箭隊的基地就在"
-	line "遊戲城的地下室。"
+	text "TEAM ROCKET's"
+	line "hideout is in the"
 
-	para "喔等等，那是"
-	line "三年前的事了。"
+	para "basement of the"
+	line "GAME CORNER."
+
+	para "Oh, wait. That was"
+	line "three years ago."
 	done
 
 CeladonEusineText1:
-	text "米那君：嗨！"
+	text "EUSINE: Hi!"
 
-	para "我回故鄉看看，"
-	line "真的好久沒回來。"
+	para "I'm back visiting"
+	line "my hometown."
+
+	para "It's been quite a"
+	line "while."
 	done
 
 EusineLeavesCeladonText:
-	text "<PLAYER>，"
-	line "你聽說了嗎？"
+	text "<PLAYER>, have you"
+	line "heard?"
 
-	para "最近傳聞鈴鐺塔"
-	line "出現了彩虹色的"
-	cont "寶可夢。"
+	para "There have been"
+	line "fresh rumors of a"
 
-	para "我剛恢復完體力，"
-	line "準備前往圓朱市。"
+	para "rainbow-colored"
+	line "#MON appearing"
+	cont "at TIN TOWER."
 
-	para "我們之後再見啦，"
-	line "<PLAYER>！"
+	para "I've just had my"
+	line "party healed, so"
+
+	para "now I'm headed to"
+	line "ECRUTEAK."
+
+	para "I'll be seeing"
+	line "you, <PLAYER>!"
 	done
 
 NoBeastsText:
-	text "喔，對了，"
+	text "Oh, by the way,"
 	line "<PLAYER>."
 
-	para "你抓到傳說的"
-	line "寶可夢雷公和炎帝"
-	cont "了嗎？"
+	para "Have you caught"
+	line "the legendary"
+
+	para "#MON RAIKOU and"
+	line "ENTEI?"
 
 	para "<……><……><……>"
 
-	para "這樣啊……"
+	para "Okay…"
 
-	para "如果抓到其中一隻，"
-	line "記得告訴我一聲。"
+	para "If you catch even"
+	line "one, I hope that"
+	cont "you'll inform me."
 
-	para "拜託你了，"
-	line "<PLAYER>！"
+	para "I'm counting on"
+	line "you, <PLAYER>!"
 	done
 
 CeladonPokecenter1F_MapEvents:

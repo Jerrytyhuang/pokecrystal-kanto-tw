@@ -114,13 +114,14 @@ SeafoamB3FG1StaticBoulderScript:
 
 
 SeafoamB3FG1BoulderFellText:
-	text "巨石掉進"
-	line "洞裡了！"
+	text "The boulder fell"
+	line "into the hole!"
 	done
 
 SeafoamB3FG1StaticBoulderText:
-	text "巨石擋住了"
-	line "水流。"
+	text "Boulders might"
+	line "change the flow"
+	cont "of water!"
 	done
 SeafoamIslandsB3FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -19,33 +19,34 @@ PokemonTower1FG1ChannelerScript:
 	jumptextfaceplayer PokemonTower1FG1ChannelerScriptText
 
 PokemonTower1FG1ReceptionistScriptText:
-	text "寶可夢塔是為了"
-	line "紀念死去的"
-	cont "寶可夢而建的。"
+	text "#MON TOWER was"
+	line "erected in the"
+	cont "memory of #MON"
+	cont "that had died."
 	done
 
 PokemonTower1FG1WomanScriptText:
-	text "你也是來"
-	line "祭拜的嗎？"
-	cont "願你平安！"
+	text "Did you come to"
+	line "pay respects?"
+	cont "Bless you!"
 	done
 
 PokemonTower1FG1BaldingGuyScriptText:
-	text "我是來為我的"
-	line "皮皮祈禱的。"
-	para "嗚……我一直"
-	line "止不住眼淚……"
+	text "I came to pray for"
+	line "my CLEFAIRY."
+	para "Sniff! I can't"
+	line "stop crying..."
 	done
 
 PokemonTower1FG1GirlScriptText:
-	text "我的卡蒂狗……"
-	line "你為什麼死了？"
+	text "My GROWLITHE..."
+	line "Why did you die?"
 	done
 
 PokemonTower1FG1ChannelerScriptText:
-	text "我是祈禱師！"
-	line "上面有幽靈"
-	cont "在作怪！"
+	text "I am a CHANNELER!"
+	line "There are spirits"
+	cont "up to mischief!"
 	done
 PokemonTower1FGen1_MapEvents:
 	db 0, 0 ; filler

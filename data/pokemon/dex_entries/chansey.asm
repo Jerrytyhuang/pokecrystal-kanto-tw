@@ -1,10 +1,10 @@
-	db "蛋@" ; species name
-	dw 11, 346 ; height (dm), weight (hg)
+	db "EGG@" ; species name
+	dw 307, 760 ; height, weight
 
-	db   "人們為了得到牠那"
-	next "營養價值極高的蛋"
-	next "而想捕捉牠，"
+	db   "People try to"
+	next "catch it for its"
+	next "extremely"
 
-	page "但這種寶可夢非常"
-	next "稀少，幾乎很難"
-	next "遇見牠的蹤影。@"
+	page "nutritious eggs,"
+	next "but it rarely can"
+	next "be found.@"

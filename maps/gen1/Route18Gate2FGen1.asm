@@ -15,21 +15,23 @@ Route18Gate2FG1RightBinoculars:
 	jumptext Route18Gate2FG1RightBinocularsText
 
 Route18Gate2FG1CookScriptText:
-	text "自行車道上"
-	line "有些人騎得"
-	cont "很危險呢。"
+	text "Some people ride"
+	line "dangerously on"
+	cont "Cycling Road."
 	done
 
 Route18Gate2FG1LeftBinocularsText:
-	text "看了看望遠鏡。"
-	para "真新鎮"
-	line "在西邊！"
+	text "Looked into the"
+	line "binoculars."
+	para "PALLET TOWN is in"
+	line "the west!"
 	done
 
 Route18Gate2FG1RightBinocularsText:
-	text "看了看望遠鏡。"
-	para "有人在"
-	line "游泳！"
+	text "Looked into the"
+	line "binoculars."
+	para "There are people"
+	line "swimming!"
 	done
 Route18Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

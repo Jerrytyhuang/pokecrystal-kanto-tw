@@ -1,10 +1,10 @@
-	db "妖貓@" ; species name
-	dw 4, 42 ; height (dm), weight (hg)
+	db "SCRATCHCAT@" ; species name
+	dw 104, 90 ; height, weight
 
-	db   "非常喜歡閃閃發亮"
-	next "的東西。"
-	next "當牠看見亮晶晶的"
+	db   "It loves things"
+	next "that sparkle. When"
+	next "it sees a shiny"
 
-	page "物體時，額頭上的"
-	next "金幣也會跟著一起"
-	next "綻放出耀眼光芒。@"
+	page "object, the gold"
+	next "coin on its head"
+	next "shines too.@"

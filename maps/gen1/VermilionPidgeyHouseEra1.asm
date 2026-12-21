@@ -22,22 +22,24 @@ VermilionPidgeyG1Letter:
 	jumptext VermilionPidgeyG1LetterText
 
 VermilionPidgeyG1YoungsterScriptText:
-	text "我要讓我的波波"
-	line "把信送到北邊的金黃"
-	cont "市！"
+	text "I'm getting my"
+	line "PIDGEY to fly a"
+	cont "letter to SAFFRON"
+	cont "in the north!"
 	done
 
 VermilionPidgeyG1LetterText:
-	text "親愛的皮皮，希望很"
-	line "快就能見到你。"
-	para "聽說金黃市被火箭隊"
-	line "搞得很頭痛。"
-	para "枯葉市這邊看起來還"
-	line "很安全。"
+	text "Dear PIPPI, I hope"
+	line "to see you soon."
+	para "I heard SAFFRON"
+	line "has problems with"
+	cont "TEAM ROCKET."
+	para "VERMILION appears"
+	line "to be safe."
 	done
 
 VermilionPidgeyG1BirdText:
-	text "波波：咕嚕咕～！"
+	text "PIDGEY: Kurukkoo!"
 	done
 VermilionPidgeyHouseEra1_MapEvents:
 	db 0, 0 ; filler

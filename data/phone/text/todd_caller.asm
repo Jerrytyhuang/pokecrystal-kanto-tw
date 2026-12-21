@@ -1,99 +1,117 @@
 ToddLooksCuteLikeMeText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "長得越來越像我了"
-	cont "，也越來越可愛了"
-	cont "！"
+	text " is"
+	line "looking more and"
+
+	para "more like me. It's"
+	line "getting cuter!"
 	done
 
 ToddDefeatedMonText:
-	text "還有，你知道嗎？"
+	text "And, you know?"
 
-	para "我們現在可以輕鬆"
-	line "打倒@"
+	para "Now we can KO"
+	line "@"
 	text_ram wStringBuffer4
-	text "了。"
+	text " easily."
 
-	para "我也該去挑戰滿金"
-	line "道館了呢。"
+	para "I should challenge"
+	line "the GOLDENROD GYM."
 	done
 
 ToddLostAMonText:
-	text "還有，你知道嗎？"
-	line "我們剛才只差一點"
-	cont "點就能贏"
-	cont "@"
-	text_ram wStringBuffer4
-	text "了。"
+	text "And, you know?"
+	line "We just failed to"
 
-	para "我猜我的寶可夢等"
-	line "級還不夠高吧……"
+	para "beat @"
+	text_ram wStringBuffer4
+	text " by"
+	line "a tiny margin."
+
+	para "I'm guessing my"
+	line "#MON's levels"
+
+	para "aren't high enough"
+	line "yet…"
 	done
 
 ToddBattleRematchText:
-	text "你現在一定變強很"
-	line "多了吧？"
+	text "You must be a lot"
+	line "better now, huh?"
 
-	para "要不要在實戰中向"
-	line "我展示一下你的本"
-	cont "事呢？"
+	para "How about showing"
+	line "me your technique"
 
-	para "我會在@"
+	para "in a real battle"
+	line "with me?"
+
+	para "I'll be waiting on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你。"
+	text "."
 	done
 
 ToddHangUpText:
-	text "回頭見！"
+	text "See you later!"
 	done
 
 ToddDepartmentStoreBargainSaleText:
-	text "就是這個——大家"
-	line "期待已久的活動！"
+	text "This is it--the"
+	line "one we've all been"
+	cont "waiting for!"
 
-	para "滿金百貨公司大特"
-	line "賣現在開跑啦！"
+	para "GOLDENROD DEPT."
+	line "STORE's bargain"
+	cont "sale is on now!"
 
-	para "想要便宜？想要大"
-	line "碗？千萬別錯過滿"
-	cont "金市的絕佳機會！"
+	para "Want it cheap?"
+	line "Want it lots?"
 
-	para "咦？我聽起來像叫"
-	line "賣的小販？"
+	para "Don't miss this"
+	line "GOLDENROD chance!"
 
-	para "嗯對啦，我剛剛在"
-	line "模仿他們……"
+	para "Huh? I sound like"
+	line "a huckster?"
 
-	para "總之，你一定要趕"
-	line "快過去看看喔！"
+	para "Well, yeah. I was"
+	line "mimicking them…"
+
+	para "Anyway, you've got"
+	line "to get there as"
+	cont "soon as you can!"
 	done
 
 ToddSavingUpForBargainSaleText:
-	text "我正在存錢等下一"
-	line "次大特賣。下次什"
-	cont "麼時候開賣呢？"
+	text "I'm saving up for"
+	line "the next bargain"
+
+	para "sale. When's the"
+	line "next one?"
 	done
 
 ToddLookingForwardToBattleText:
-	text "你在哪裡呀？"
+	text "Where are you?"
 
-	para "我們快點來對戰吧"
-	line "！"
+	para "Let's have our"
+	line "battle soon!"
 
-	para "我會在@"
+	para "I'll be waiting on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你。"
+	text "."
 	done
 
 ToddHaveYouGoneToDepartmentStoreText:
-	text "你還沒去滿金百貨"
-	line "公司嗎？我已經先"
-	cont "去偵查過了喔！"
+	text "Haven't you gone"
+	line "to GOLDENROD DEPT."
 
-	para "有好多超划算的商"
-	line "品，你趕快過去吧"
-	cont "！"
+	para "STORE? I've scoped"
+	line "it out already!"
+
+	para "They had some real"
+	line "bargains."
+
+	para "You should get"
+	line "there quickly."
 	done

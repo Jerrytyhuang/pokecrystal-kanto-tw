@@ -278,13 +278,13 @@ BattleMonMenu:
 
 .MenuHeader:
 	db 0 ; flags
-	menu_coords 11, 10, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1 ; Kanto TW: room for 2-row glyphs
+	menu_coords 11, 11, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 3 ; items
-	db "交換@"
-	db "能力@"
-	db "取消@"
+	db "SWITCH@"
+	db "STATS@"
+	db "CANCEL@"

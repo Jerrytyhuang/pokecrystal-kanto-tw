@@ -13,11 +13,17 @@ LavenderSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 LavenderSpeechHousePokefanFText:
-	text "紫苑鎮是座落在山腳"
-	line "的寧靜小鎮。"
+	text "LAVENDER is a"
+	line "tiny, quiet town"
 
-	para "自從蓋了廣播塔後，"
-	line "稍微熱鬧了一點。"
+	para "at the foot of the"
+	line "mountains."
+
+	para "It's gotten a bit"
+	line "busier since the"
+
+	para "RADIO TOWER was"
+	line "built."
 	done
 
 LavenderSpeechHouse_MapEvents:

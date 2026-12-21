@@ -1,10 +1,10 @@
-	db "甲殼@" ; species name
-	dw 16, 855 ; height (dm), weight (hg)
+	db "SHELLFISH@" ; species name
+	dw 503, 1890 ; height, weight
 
-	db   "在從背上的噴射口"
-	next "猛力噴出水流前，"
-	next "會先將雙腳穩穩地"
+	db   "It firmly plants"
+	next "its feet on the"
+	next "ground before"
 
-	page "踩在地面上，"
-	next "以承受強大後座力"
-	next "帶來的衝擊。@"
+	page "shooting water"
+	next "from the jets on"
+	next "its back.@"

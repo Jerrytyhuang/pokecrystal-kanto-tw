@@ -93,14 +93,6 @@ VBlank_Normal::
 	; There's only time to call one of these in one vblank.
 	; Calls are in order of priority.
 
-	; Kanto TW: a whole screen (attributes + tile ids) staged by TW_GDMAScreen
-	ld a, [wTWGDMA]
-	and a
-	jr z, .no_tw_gdma
-	call TW_VBlankGDMA
-	jr .done
-.no_tw_gdma
-
 	call UpdateBGMapBuffer
 	jr c, .done
 	call UpdatePalsIfCGB

@@ -85,95 +85,116 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "你要去檜皮鎮嗎？"
-	para "讓我的寶可夢"
-	line "看看你夠不夠格"
-	cont "和我們對戰！"
+	text "You're headed to"
+	line "AZALEA, are you?"
+
+	para "Let my #MON see"
+	line "if you are good"
+	cont "enough to battle."
 	done
 
 HikerRussellBeatenText:
-	text "哦、哦、哦！"
+	text "Oh, oh, oh!"
 	done
 
 HikerRussellAfterBattleText:
-	text "好吧！我決定了。"
-	para "在我的寶可夢"
-	line "變強之前，"
-	cont "我絕不離開這裡！"
+	text "All right, then!"
+	line "I've decided."
+
+	para "I'm not leaving"
+	line "until my #MON"
+	cont "get tougher!"
 	done
 
 PokemaniacLarrySeenText:
-	text "我為了尋找寶可夢"
-	line "走遍了各地。"
-	para "你也在找寶可夢嗎？"
-	para "那你就是我的"
-	line "收集對手了！"
+	text "I roam far and"
+	line "wide in search of"
+	cont "#MON."
+
+	para "Are you looking"
+	line "for #MON too?"
+
+	para "Then you're my"
+	line "collecting rival!"
 	done
 
 PokemaniacLarryBeatenText:
-	text "唔……"
-	line "我可憐的寶可夢……"
+	text "Ugh. My poor #-"
+	line "MON…"
 	done
 
 PokemaniacLarryAfterBattleText:
-	text "每到星期五，"
-	line "就能聽到洞窟深處"
-	cont "傳來寶可夢的吼聲。"
+	text "Every Friday, you"
+	line "can hear #MON"
+
+	para "roars from deep"
+	line "inside the cave."
 	done
 
 HikerDanielSeenText:
-	text "哇！嚇我一跳！"
-	para "沒想到這裡"
-	line "會有人！"
+	text "Whoa! What a"
+	line "surprise!"
+
+	para "I didn't expect to"
+	line "see anyone here!"
 	done
 
 HikerDanielBeatenText:
-	text "哇！我輸慘了！"
+	text "Whoa! I'm beaten"
+	line "big time!"
 	done
 
 HikerDanielAfterBattleText:
-	text "我被騙買了"
-	line "美味尾巴。"
-	para "那隻寶可夢"
-	line "真是太可憐了。"
+	text "I was conned into"
+	line "buying a SLOWPOKE-"
+	cont "TAIL."
+
+	para "I feel sorry for"
+	line "the poor #MON."
 	done
 
 FirebreatherBillSeenText:
-	text "超音蝠的超音波"
-	line "害我的寶可夢"
-	cont "一直混亂。"
-	para "我真的很火大！"
+	text "ZUBAT's SUPERSONIC"
+	line "keeps confusing"
+	cont "my #MON."
+
+	para "I'm seriously"
+	line "upset about that!"
 	done
 
 FirebreatherBillBeatenText:
-	text "我的火熄了！"
+	text "I flamed out!"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "到了週末，"
-	line "就能聽到洞窟深處"
-	cont "傳來奇怪的吼聲。"
+	text "On weekends, you"
+	line "can hear strange"
+
+	para "roars from deep in"
+	line "the cave."
 	done
 
 FirebreatherRaySeenText:
-	text "有光的話，"
-	line "洞窟就不可怕。"
-	para "只要夠強，"
-	line "寶可夢就不可怕。"
+	text "If it's light, a"
+	line "cave isn't scary."
+
+	para "If you're strong,"
+	line "#MON aren't"
+	cont "scary."
 	done
 
 FirebreatherRayBeatenText:
-	text "閃光！"
+	text "FLASH!"
 	done
 
 FirebreatherRayAfterBattleText:
-	text "照亮這個洞窟的，"
-	line "就是我的寶可夢"
-	cont "噴出的火焰。"
+	text "It's my #MON's"
+	line "fire that lights"
+	cont "up this cave."
 	done
 
 UnionCave1FUnusedSignText:
-	text "互連洞"
+	text "UNION CAVE"
 	done
 
 UnionCave1F_MapEvents:

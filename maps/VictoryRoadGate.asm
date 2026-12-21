@@ -52,44 +52,47 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "只有證明過自己"
-	line "實力的訓練家"
-	cont "才能通過。"
+	text "Only trainers who"
+	line "have proven them-"
+	cont "selves may pass."
 	done
 
 VictoryRoadGateNotEnoughBadgesText:
-	text "你還沒有集齊"
-	line "八枚徽章。"
+	text "You don't have all"
+	line "the GYM BADGES of"
+	cont "JOHTO."
 
-	para "很抱歉，"
-	line "我不能讓你過去。"
+	para "I'm sorry, but I"
+	line "can't let you go"
+	cont "through."
 	done
 
 VictoryRoadGateEightBadgesText:
-	text "喔！"
-	line "八枚徽章！"
+	text "Oh! The eight"
+	line "BADGES of JOHTO!"
 
-	para "請直接"
-	line "過去吧！"
+	para "Please, go right"
+	line "on through!"
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "這條路通往"
-	line "白銀山。"
+	text "This way leads to"
+	line "MT.SILVER."
 
-	para "那裡有非常強的"
-	line "寶可夢喔。"
+	para "You'll see scary-"
+	line "strong #MON out"
+	cont "there."
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "你要去寶可夢"
-	line "聯盟嗎？"
+	text "Off to the #MON"
+	line "LEAGUE, are you?"
 
-	para "四天王強得"
-	line "嚇人，"
+	para "The ELITE FOUR are"
+	line "so strong it's"
 
-	para "而且他們已經"
-	line "準備好迎戰你了！"
+	para "scary, and they're"
+	line "ready for you!"
 	done
 
 VictoryRoadGate_MapEvents:

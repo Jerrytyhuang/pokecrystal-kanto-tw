@@ -1,10 +1,10 @@
-	db "狐狸@" ; species name
-	dw 11, 199 ; height (dm), weight (hg)
+	db "FOX@" ; species name
+	dw 307, 440 ; height, weight
 
-	db   "據說能活上一千年"
-	next "之久，而且牠的"
-	next "每一根尾巴之中，"
+	db   "It is said to live"
+	next "a thousand years,"
+	next "and each of its"
 
-	page "都蘊藏著神祕而"
-	next "強大的超自然"
-	next "神奇力量。@"
+	page "tails is loaded"
+	next "with supernatural"
+	next "powers.@"

@@ -23,20 +23,22 @@ CeruleanDiglett:
 	end
 
 CeruleanPoliceStationFishingGuruText:
-	text "聽說附近有可疑人物"
-	line "在鬼鬼祟祟地晃。"
+	text "I heard that some"
+	line "shady character is"
+	cont "skulking about."
 
-	para "如果他是小偷，"
-	line "我絕對不會放過他！"
+	para "I won't stand for"
+	line "it if he turns out"
+	cont "to be a thief."
 	done
 
 CeruleanPoliceStationPokefanFText:
-	text "我們以前也曾經"
-	line "被強盜搶劫過。"
+	text "We were held up by"
+	line "robbers before."
 	done
 
 CeruleanDiglettText:
-	text "地鼠：地鼠地鼠。"
+	text "DIGLETT: Dug dug."
 	done
 
 CeruleanPoliceStation_MapEvents:

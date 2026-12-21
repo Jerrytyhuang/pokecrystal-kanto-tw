@@ -100,89 +100,102 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 ManiaText_AskLookAfterShuckle:
-	text "我、我嚇壞了！"
+	text "I, I'm in shock!"
 
-	para "剛剛有個跟你差不"
-	line "多大、眼神很兇的"
-	cont "長髮男生闖進來。"
+	para "A guy about your"
+	line "age with piercing"
 
-	para "他嚇得我把珍愛的"
-	line "寶可夢交給他了！"
+	para "eyes and long hair"
+	line "came in."
 
-	para "我身邊還剩一隻，"
-	line "要是他又回來怎麼"
-	cont "辦？"
+	para "He scared me into"
+	line "giving him my"
+	cont "prized #MON!"
 
-	para "你看起來很強，"
-	line "能幫我暫時照顧"
-	cont "這隻寶可夢嗎？"
+	para "I still have one"
+	line "left, but what if"
+	cont "he comes back?"
+
+	para "You look strong."
+	line "Could you look"
+
+	para "after my #MON"
+	line "for a while?"
 	done
 
 ManiaText_TakeCareOfShuckle:
-	text "喔，太感謝你了！"
+	text "Oh, thank you!"
 
-	para "請你好好照顧牠喔！"
+	para "Take good care of"
+	line "it, please!"
 	done
 
 ManiaText_GotShuckle:
-	text "<PLAYER>收下了"
-	line "一隻寶可夢。"
+	text "<PLAYER> received a"
+	line "#MON."
 	done
 
 ManiaText_PartyFull:
-	text "你的同行寶可夢"
-	line "已經滿了呢。"
+	text "Your #MON party"
+	line "is full."
 	done
 
 ManiaText_IfHeComesBack:
-	text "糟了……要是他"
-	line "又回來該怎麼辦？"
+	text "Oh, no… What'll"
+	line "I do if he comes"
+	cont "back?"
 	done
 
 ManiaText_CanIHaveMyMonBack:
-	text "嗨！我的寶可夢"
-	line "過得還好嗎？"
+	text "Hi! How's my #-"
+	line "MON?"
 
-	para "現在應該安全了，"
-	line "可以把牠還給我嗎？"
+	para "I think I'm safe"
+	line "now, so may I have"
+	cont "it back?"
 	done
 
 ManiaText_ThankYou:
-	text "謝謝你！"
+	text "Thank you!"
 	done
 
 ManiaText_ShuckleNotThere:
-	text "咦？你身上沒有帶"
-	line "我的寶可夢耶。"
+	text "Hey, you don't"
+	line "have my #MON"
+	cont "with you."
 	done
 
 ManiaText_ShuckleLikesYou:
-	text "我的寶可夢已經"
-	line "很喜歡你了呢。"
+	text "My #MON has"
+	line "come to like you."
 
-	para "好吧，這隻寶可夢"
-	line "就送給你吧。"
+	para "All right, you"
+	line "should keep it."
 
-	para "但要答應我，"
-	line "一定要好好待牠喔！"
+	para "But promise to"
+	line "be good to it!"
 	done
 
 ManiaText_SameAsBeingRobbed:
-	text "不行、不行啦……"
-	line "這樣跟被搶走"
-	cont "有什麼兩樣啊。"
+	text "Oh, no, no… That's"
+	line "the same as being"
+	cont "robbed."
 	done
 
 ManiaText_HappinessSpeech:
-	text "對寶可夢來說，"
-	line "能跟溫柔的主人"
-	cont "在一起就是幸福。"
+	text "For #MON, hap-"
+	line "piness is being"
+
+	para "with a person who"
+	line "treats them well."
 	done
 
 ManiaText_ShuckleIsYourLastMon:
-	text "如果我把寶可夢"
-	line "收回去，你要用"
-	cont "什麼來對戰呢？"
+	text "If I take my #-"
+	line "MON back, what are"
+
+	para "you going to use"
+	line "in battle?"
 	done
 
 ManiasHouse_MapEvents:

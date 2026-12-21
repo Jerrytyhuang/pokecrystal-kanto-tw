@@ -23,14 +23,17 @@ Route43MahoganyGateOfficer:
 	end
 
 Route43MahoganyGateOfficerText:
-	text "最近經過這裡的人"
-	line "全都是要前往"
-	cont "憤怒之湖的。"
+	text "Only people headed"
+	line "up to LAKE OF RAGE"
+
+	para "have been through"
+	line "here lately."
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:
-	text "最近已經沒什麼人"
-	line "去憤怒之湖了。"
+	text "Nobody goes up to"
+	line "LAKE OF RAGE these"
+	cont "days."
 	done
 
 Route43MahoganyGate_MapEvents:

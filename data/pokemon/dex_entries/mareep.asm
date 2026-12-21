@@ -1,10 +1,10 @@
-	db "綿毛@" ; species name
-	dw 6, 78 ; height (dm), weight (hg)
+	db "WOOL@" ; species name
+	dw 200, 170 ; height, weight
 
-	db   "會在柔軟蓬鬆的"
-	next "體毛裡儲存大量的"
-	next "空氣，"
+	db   "It stores lots of"
+	next "air in its soft"
+	next "fur, allowing it"
 
-	page "讓牠在炎熱的夏天"
-	next "感到涼爽，在寒冷"
-	next "的冬天也能保暖。@"
+	page "to stay cool in"
+	next "summer and warm"
+	next "in winter.@"

@@ -21,35 +21,42 @@ CianwoodLugiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CianwoodLugiaSpeechHouseTeacherText:
-	text "你是從淺蔥市"
-	line "過來的嗎？"
+	text "You came from"
+	line "OLIVINE?"
 
-	para "還記得沿途經過的"
-	line "那四座島嶼嗎？"
+	para "Do you remember"
+	line "the four islands"
+	cont "along the way?"
 
-	para "聽說有一隻傳說中"
-	line "的海洋生物正躲藏"
-	cont "在島嶼裡頭呢。"
+	para "I heard that a "
+	line "mythical sea crea-"
+	cont "ture is hiding in"
+	cont "them."
 	done
 
 CianwoodLugiaSpeechHouseLassText:
-	text "聽說必須擁有"
-	line "銀色之羽，才能"
-	cont "見得到牠。"
+	text "I heard that you"
+	line "can only see it if"
 
-	para "那羽毛上一定帶有"
-	line "和那隻生物相同的"
-	cont "氣息吧。"
+	para "you have a SILVER"
+	line "WING."
+
+	para "It must have the"
+	line "same scent as the"
+	cont "creature."
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
-	text "聽說島嶼周圍的"
-	line "漩渦，都是那隻"
-	cont "海洋生物引起的。"
+	text "I've heard that"
+	line "the whirlpools"
 
-	para "想要越過漩渦，"
-	line "或許需要某種"
-	cont "特別的招式呢。"
+	para "around the islands"
+	line "are caused by the"
+	cont "sea creature."
+
+	para "You might need a"
+	line "special move to"
+	cont "get past them."
 	done
 
 CianwoodLugiaSpeechHouse_MapEvents:

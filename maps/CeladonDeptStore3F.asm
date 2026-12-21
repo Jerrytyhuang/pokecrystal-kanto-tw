@@ -48,47 +48,48 @@ CeladonDeptStore3FDirectory:
 	jumptext CeladonDeptStore3FDirectoryText
 
 CeladonDeptStore3FYoungsterText:
-	text "不知道這個招式"
-	line "學習器該給哪隻"
-	cont "寶可夢用才好…"
-	cont "…"
+	text "I can't decide"
+	line "which #MON I"
+
+	para "should use this TM"
+	line "on…"
 	done
 
 CeladonDeptStore3FGameboyKid1Text:
-	text "糟了！我忘了把"
-	line "升級資料拿下來"
-	cont "就把寶可夢交換"
-	cont "出去了。"
+	text "Uh-oh! I traded my"
+	line "#MON without"
+
+	para "removing the UP-"
+	line "GRADE from it."
 	done
 
 CeladonDeptStore3FGameboyKid2Text:
-	text "太好了！終於拿"
-	line "到多邊獸了！"
+	text "Yeah! I'm finally"
+	line "getting a PORYGON!"
 
-	para "我不太會玩角子"
-	line "老虎機，一直存"
-	cont "不到足夠的代幣"
-	cont "……"
+	para "I'm no good at the"
+	line "slots, so I could"
 
-	para "……咦？"
+	para "never get enough"
+	line "coins…"
 
-	para "交換過來的多邊"
-	line "獸變成別的寶可"
-	cont "夢了！"
+	para "…Huh?"
+
+	para "The traded PORYGON"
+	line "turned into a dif-"
+	cont "ferent #MON!"
 	done
 
 CeladonDeptStore3FSuperNerdText:
-	text "招式學習器專區"
-	line "有賣一些很稀有的"
-	cont "招式喔。"
+	text "The TM SHOP sells"
+	line "some rare moves."
 	done
 
 CeladonDeptStore3FDirectoryText:
-	text "3樓 招式學習器"
-	line "    專區"
+	text "3F: TM SHOP"
 
-	para "讓你的寶可夢變"
-	line "得更強大！"
+	para "Make Your #MON"
+	line "Stronger!"
 	done
 
 CeladonDeptStore3F_MapEvents:

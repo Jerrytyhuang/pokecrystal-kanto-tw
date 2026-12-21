@@ -43,98 +43,108 @@ Route6G1UndergroundSign:
 	jumptext Route6G1UndergroundSignText
 
 TrainerRoute6G1CamperASeenText:
-	text "我是為了愛才這麼做"
-	line "的！"
-	cont "別管我！"
+	text "I'm doing this"
+	line "out of love."
+	cont "Leave me alone!"
 	done
 
 TrainerRoute6G1CamperABeatenText:
-	text "不，"
-	line "怎麼會這樣……"
+	text "No,"
+	line "this can't be..."
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "我的愛人會嫌棄我的"
-	line "。"
+	text "My love will leave"
+	line "me in disgust."
 	done
 
 TrainerRoute6G1PicnickerASeenText:
-	text "我在為了愛人特訓！"
-	line "別來打擾我！"
+	text "I'm training for"
+	line "my love. Don't"
+	cont "bother me!"
 	done
 
 TrainerRoute6G1PicnickerABeatenText:
-	text "我的"
-	line "課本上可沒寫這個……"
+	text "My"
+	line "textbook never..."
 	done
 
 TrainerRoute6G1PicnickerAAfterText:
-	text "我懂了，寶可夢可不"
-	line "是"
-	cont "靠計算數字就行的。"
+	text "Now I understand,"
+	line "#MON isn't"
+	cont "about calculated"
+	cont "numbers."
 	done
 
 TrainerRoute6G1BugCatcherASeenText:
-	text "這裡的蟲子不多呢。"
+	text "There aren't many"
+	line "bugs out here."
 	done
 
 TrainerRoute6G1BugCatcherABeatenText:
-	text "不！"
-	line "你在開玩笑吧！"
+	text "No!"
+	line "You're kidding!"
 	done
 
 TrainerRoute6G1BugCatcherAAfterText:
-	text "我喜歡蟲子，所以要"
-	line "回常青森林去了。"
+	text "I like bugs, so"
+	line "I'm going back to"
+	cont "VIRIDIAN FOREST."
 	done
 
 TrainerRoute6G1CamperBSeenText:
-	text "咦？你想跟我說話？"
+	text "Huh? You want"
+	line "to talk to me?"
 	done
 
 TrainerRoute6G1CamperBBeatenText:
-	text "又不是"
-	line "我先動手的！"
+	text "I"
+	line "didn't start it!"
 	done
 
 TrainerRoute6G1CamperBAfterText:
-	text "為了安全，我應該多"
-	line "帶幾隻寶可夢。"
+	text "I should carry"
+	line "more #MON with"
+	cont "me for safety."
 	done
 
 TrainerRoute6G1PicnickerBSeenText:
-	text "我？好吧，"
-	line "那就來玩玩！"
+	text "Me? Well, OK."
+	line "I'll play!"
 	done
 
 TrainerRoute6G1PicnickerBBeatenText:
-	text "就是"
-	line "行不通啊！"
+	text "Just"
+	line "didn't work!"
 	done
 
 TrainerRoute6G1PicnickerBAfterText:
-	text "我也想變強！"
-	line "你的秘訣是什麼？"
+	text "I want to get"
+	line "stronger! What's"
+	cont "your secret?"
 	done
 
 TrainerRoute6G1BugCatcherBSeenText:
-	text "沒見過你耶！"
-	line "你很厲害嗎？"
+	text "I've never seen"
+	line "you around!"
+	cont "Are you good?"
 	done
 
 TrainerRoute6G1BugCatcherBBeatenText:
-	text "你"
-	line "真的太強了！"
+	text "You"
+	line "are too good!"
 	done
 
 TrainerRoute6G1BugCatcherBAfterText:
-	text "是我的寶可夢太弱？"
-	line "還是我太差勁？"
+	text "Are my #MON"
+	line "weak? Or, am I"
+	cont "just bad?"
 	done
 
 Route6G1UndergroundSignText:
-	text "地下通道"
-	line "華藍市－枯葉市"
+	text "UNDERGROUND PATH"
+	line "CERULEAN CITY -"
+	cont "VERMILION CITY"
 	done
 Route6Gen1_MapEvents:
 	db 0, 0 ; filler

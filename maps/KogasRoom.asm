@@ -79,47 +79,52 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "哇哈哈哈！"
+	text "Fwahahahaha!"
 
-	para "我是四天王阿桔。"
+	para "I am KOGA of the"
+	line "ELITE FOUR."
 
-	para "我可是潛伏在"
-	line "黑暗中的忍者！"
+	para "I live in shadows,"
+	line "a ninja!"
 
-	para "我精妙的忍術"
-	line "會讓你陷入混亂"
-	cont "並徹底擊潰你！"
+	para "My intricate style"
+	line "will confound and"
+	cont "destroy you!"
 
-	para "混亂、睡眠、"
-	line "劇毒……"
+	para "Confusion, sleep,"
+	line "poison…"
 
-	para "準備好承受我"
-	line "陰險的絕招吧！"
+	para "Prepare to be the"
+	line "victim of my sin-"
+	cont "ister technique!"
 
-	para "哇哈哈哈！"
+	para "Fwahahahaha!"
 
-	para "寶可夢對戰可不"
-	line "只是蠻力而已，"
-	cont "你很快就會明白！"
+	para "#MON is not"
+	line "merely about brute"
+
+	para "force--you shall"
+	line "see soon enough!"
 	done
 
 KogaScript_KogaBeatenText:
-	text "啊！"
-	line "你證明了自己的"
-	cont "價值！"
+	text "Ah!"
+	line "You have proven"
+	cont "your worth!"
 	done
 
 KogaScript_KogaDefeatText:
-	text "我已經使出了"
-	line "渾身解數。"
+	text "I subjected you to"
+	line "everything I could"
+	cont "muster."
 
-	para "但我的努力還是"
-	line "失敗了。我必須"
-	cont "再磨練我的技藝。"
+	para "But my efforts"
+	line "failed. I must"
+	cont "hone my skills."
 
-	para "去下一個房間，"
-	line "繼續考驗你的"
-	cont "實力吧！"
+	para "Go on to the next"
+	line "room, and put your"
+	cont "abilities to test!"
 	done
 
 KogasRoom_MapEvents:

@@ -1,76 +1,85 @@
 GavenMonGreaterThanImaginedText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
 	text_start
-	line "可能比我想像中還"
-	cont "要優秀。"
+	line "might be greater"
+	cont "than I imagined."
 
-	para "我覺得很難再看到"
-	line "比牠更出色的"
-	cont "@"
+	para "I doubt I'll see a"
+	line "@"
 	text_ram wStringBuffer4
-	text "了。"
+	text " that's"
+	cont "better than mine."
 	done
 
 GavenDefeatedMonText:
-	text "對了，前幾天我好"
-	line "不容易才打倒一隻"
-	cont "@"
-	text_ram wStringBuffer4
-	text "。"
+	text "Oh, and I managed"
+	line "to barely defeat"
 
-	para "我從沒見過那麼強"
-	line "的@"
+	para "@"
 	text_ram wStringBuffer4
-	text "……"
+	text " the"
+	line "other day."
 
-	para "就算是平常看慣的"
-	line "寶可夢，也絕對不"
-	cont "能掉以輕心啊。"
+	para "I've never seen a"
+	line "@"
+	text_ram wStringBuffer4
+	text " get"
+	cont "that strong…"
+
+	para "You shouldn't let"
+	line "your guard down,"
+
+	para "even against a"
+	line "#MON you're"
+	cont "used to seeing."
 	done
 
 GavenLostAMonText:
-	text "還有前陣子，我想"
-	line "收服一隻野生的"
-	cont "@"
+	text "And a while back,"
+	line "I tried to catch a"
+	cont "wild @"
 	text_ram wStringBuffer4
-	text "。"
+	text "."
 
-	para "結果讓牠給溜走了"
-	line "。"
+	para "But it managed to"
+	line "elude me."
 
-	para "一步走錯就滿盤皆"
-	line "輸……你也要多加"
-	cont "小心啊。"
+	para "One wrong decision"
+	line "could mean total"
+
+	para "failure… You ought"
+	line "to be careful too."
 	done
 
 GavenBattleRematchText:
-	text "來對戰吧！"
+	text "Let's battle!"
 
-	para "我會在@"
+	para "I'll be waiting on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你。"
+	text "."
 
-	para "到附近時再叫我一"
-	line "聲。"
+	para "Give me a shout"
+	line "when you're close."
 	done
 
 GavenHangUpText:
-	text "好，那回頭再聊！"
+	text "OK, I'll talk to"
+	line "you soon!"
 	done
 
 GavenHangUpNotThursdayText:
-	text "我滿腦子都在想該"
-	line "怎麼打贏你呢。"
+	text "I obsess over how"
+	line "to beat you."
 	done
 
 GavenReminderText:
-	text "<PLAY_G>，你怎麼"
-	line "還沒來？"
+	text "<PLAY_G>, why"
+	line "aren't you here?"
 
-	para "我會在@"
+	para "I'll take you down"
+	line "with @"
 	text_ram wStringBuffer5
-	text_start
-	line "把你打倒的！"
+	text "!"
 	done

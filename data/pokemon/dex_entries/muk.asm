@@ -1,10 +1,10 @@
-	db "污泥@" ; species name
-	dw 12, 300 ; height (dm), weight (hg)
+	db "SLUDGE@" ; species name
+	dw 311, 660 ; height, weight
 
-	db   "隨著牠移動的腳步，"
-	next "體內會不斷滲出"
-	next "極為強烈的劇毒，"
+	db   "As it moves, a"
+	next "very strong poison"
+	next "leaks from it,"
 
-	page "導致牠所經過的"
-	next "土地長達三年都"
-	next "變得寸草不生。@"
+	page "making the ground"
+	next "there barren for"
+	next "three years.@"

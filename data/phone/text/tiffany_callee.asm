@@ -1,74 +1,78 @@
 TiffanyAnswerPhoneText:
-	text "喂？我是"
+	text "Yes? This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "啊，<PLAY_G>。"
-	line "早安。"
+	para "Oh, <PLAY_G>."
+	line "Good morning."
 	done
 
 TiffanyAnswerPhoneDayText:
-	text "喂？我是"
+	text "Yes? This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "啊，<PLAY_G>。"
-	line "你好。"
+	para "Oh, <PLAY_G>."
+	line "Hello."
 	done
 
 TiffanyAnswerPhoneNiteText:
-	text "喂？我是"
+	text "Yes? This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 
-	para "啊，<PLAY_G>，晚"
-	line "安。"
+	para "Oh, <PLAY_G>, good"
+	line "evening."
 	done
 
 TiffanyGreetText:
-	text "是<PLAY_G>嗎？"
+	text "Is this <PLAY_G>?"
 
-	para "早安，我是"
-	line "@"
+	para "Good morning. This"
+	line "is @"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 	done
 
 TiffanyGreetDayText:
-	text "是<PLAY_G>嗎？"
+	text "Is this <PLAY_G>?"
 
-	para "嗨，我是"
-	line "@"
+	para "Hi, it's @"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 	done
 
 TiffanyGreetNiteText:
-	text "是<PLAY_G>嗎？"
+	text "Is this <PLAY_G>?"
 
-	para "晚安，我是"
-	line "@"
+	para "Good evening. This"
+	line "is @"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 	done
 
 TiffanyGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "Are your #MON"
+	line "doing well?"
 
-	para "希望你每天都有帶"
-	line "牠們去寶可夢中心"
-	cont "喔，別太勉強牠們"
-	cont "了。"
+	para "I hope you take"
+	line "them to a #MON"
+	cont "CENTER every day."
 
-	para "我的@"
+	para "Don't push them"
+	line "too hard."
+
+	para "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "之所以這麼可愛又"
-	cont "活潑，就是因為我"
-	cont "每天都帶牠去治療"
-	cont "呢。"
+	text " is"
+	line "cute and lively"
+
+	para "precisely because"
+	line "I take it to a"
+
+	para "#MON CENTER"
+	line "every day."
 	done

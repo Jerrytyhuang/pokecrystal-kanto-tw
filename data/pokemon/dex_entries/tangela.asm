@@ -1,10 +1,10 @@
-	db "藤蔓@" ; species name
-	dw 10, 350 ; height (dm), weight (hg)
+	db "VINE@" ; species name
+	dw 303, 770 ; height, weight
 
-	db   "在戰鬥的過程中，"
-	next "會不斷地扭動身上"
-	next "纏繞著的藍色藤蔓"
+	db   "During battle, it"
+	next "constantly moves"
+	next "the vines that"
 
-	page "來擾亂對手的視線，"
-	next "藉此讓敵人感到"
-	next "心煩意亂。@"
+	page "cover its body in"
+	next "order to annoy its"
+	next "opponent.@"

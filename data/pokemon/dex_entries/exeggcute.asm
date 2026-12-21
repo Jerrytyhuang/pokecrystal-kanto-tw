@@ -1,10 +1,10 @@
-	db "蛋@" ; species name
-	dw 4, 25 ; height (dm), weight (hg)
+	db "EGG@" ; species name
+	dw 104, 60 ; height, weight
 
-	db   "即使只有一顆蛋"
-	next "從群體中走散了，"
-	next "六顆蛋之間強烈的"
+	db   "If even one is"
+	next "separated from the"
+	next "group, the energy"
 
-	page "能量牽絆也會讓"
-	next "牠們在轉瞬間"
-	next "重新聚集在一起。@"
+	page "bond between the"
+	next "six will make them"
+	next "rejoin instantly.@"

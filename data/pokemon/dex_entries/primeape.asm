@@ -1,10 +1,10 @@
-	db "豬猴@" ; species name
-	dw 10, 320 ; height (dm), weight (hg)
+	db "PIG MONKEY@" ; species name
+	dw 303, 710 ; height, weight
 
-	db   "無論是誰只要惹怒"
-	next "了牠，就算得要"
-	next "追趕到天涯海角"
+	db   "It will beat up"
+	next "anyone who makes"
+	next "it mad, even if it"
 
-	page "也絕對不肯罷休，"
-	next "一定要把對方痛揍"
-	next "一頓才會甘心。@"
+	page "has to chase them"
+	next "until the end of"
+	next "the world.@"

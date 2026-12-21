@@ -1,10 +1,10 @@
-	db "鎧甲@" ; species name
-	dw 11, 1200 ; height (dm), weight (hg)
+	db "ARMOR@" ; species name
+	dw 307, 2650 ; height, weight
 
-	db   "因為這種寶可夢的"
-	next "皮膚極為堅硬厚實，"
-	next "普通的攻擊根本"
+	db   "Because this"
+	next "#MON's skin is"
+	next "so tough, a normal"
 
-	page "無法在牠的身上"
-	next "留下任何一道"
-	next "微小的傷痕。@"
+	page "attack won't even"
+	next "leave a scratch on"
+	next "it.@"

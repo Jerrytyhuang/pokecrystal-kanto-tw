@@ -38,52 +38,53 @@ SSAnneCaptainG1Book:
 	jumptext SSAnneCaptainG1BookText
 
 SSAnneCaptainG1TrashText:
-	text "噁！"
-	line "不該看的！"
+	text "Yuck! Shouldn't"
+	line "have looked!"
 	done
 
 SSAnneCaptainG1BookText:
-	text "《如何克服暈船》……"
-	line "船長正在讀這本書！"
+	text "How to Conquer"
+	line "Seasickness... The"
+	cont "CAPTAIN's reading"
+	cont "this!"
 	done
 
 SSAnneCaptainG1SickText:
-	text "船長：嗚喔……"
-	line "好難受……"
-	cont "嘔……暈船了……"
-	para "<PLAYER>幫船長"
-	line "拍了拍背！"
-	para "拍拍……"
-	line "拍拍……"
+	text "CAPTAIN: Ooargh..."
+	line "I feel hideous..."
+	cont "Urrp! Seasick..."
+	para "<PLAYER> rubbed the"
+	line "CAPTAIN's back!"
+	para "Rub-rub..."
+	line "Rub-rub..."
 	done
 
 SSAnneCaptainG1BetterText:
-	text "船長：呼！"
-	line "謝謝你！"
-	cont "我舒服多了！"
-	para "你想看看我的"
-	line "居合斬技巧嗎？"
-	para "要不是我身體不舒服"
-	line "，"
-	cont "就能表演給你看了……"
-	para "有了！"
-	line "這個給你吧！"
-	para "教給你的寶可夢，"
-	line "就能隨時看到居合斬"
-	cont "了！"
+	text "CAPTAIN: Whew!"
+	line "Thank you! I feel"
+	cont "much better!"
+	para "You want to see my"
+	line "CUT technique?"
+	para "I could show you"
+	line "if I wasn't ill..."
+	para "I know! You can"
+	line "have this!"
+	para "Teach it to your"
+	line "#MON and you"
+	cont "can see it CUT"
+	cont "anytime!"
 	done
 
 SSAnneCaptainG1NotSickText:
-	text "船長：呼！"
-	para "既然我已經不暈船了"
-	line "，"
-	cont "看來也該出航了。"
+	text "CAPTAIN: Whew!"
+	para "Now that I'm not"
+	line "sick anymore, I"
+	cont "guess it's time."
 	done
 
 SSAnneCaptainG1NoRoomText:
-	text "哎呀！"
-	line "你的包包"
-	cont "放不下了！"
+	text "Oh no! You have no"
+	line "room for this!"
 	done
 SSAnneCaptainsRoomGen1_MapEvents:
 	db 0, 0 ; filler

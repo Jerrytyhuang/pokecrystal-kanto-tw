@@ -656,270 +656,271 @@ CinnabarGymG1Quiz6Script:
 
 
 TrainerCinnabarGymG1BSeenText:
-	text "你知道寶可夢"
-	line "噴出的火焰"
-	cont "有多燙嗎？"
+	text "Do you know how"
+	line "hot #MON fire"
+	cont "breath can get?"
 	done
 
 TrainerCinnabarGymG1BBeatenText:
-	text "哇！"
-	line "燙燙燙！"
+	text "Yow! Hot, hot,"
+	line "hot!"
 	prompt
 
 TrainerCinnabarGymG1BAfterText:
-	text "火，或者更精確"
-	line "地說是燃燒……"
-	para "嘰哩呱啦，"
-	line "嘰哩呱啦……"
+	text "Fire, or to be"
+	line "more precise,"
+	cont "combustion..."
+	para "Blah, blah, blah,"
+	line "blah..."
 	done
 
 TrainerCinnabarGymG1CSeenText:
-	text "我以前是小偷，"
-	line "當了訓練家後"
-	cont "就改邪歸正了！"
+	text "I was a thief, but"
+	line "I became legit as"
+	cont "a trainer!"
 	done
 
 TrainerCinnabarGymG1CBeatenText:
-	text "我"
-	line "投降！"
+	text "I surrender!"
 	prompt
 
 TrainerCinnabarGymG1CAfterText:
-	text "我還是忍不住"
-	line "想偷別人的"
-	cont "寶可夢！"
+	text "I can't help"
+	line "stealing other"
+	cont "people's #MON!"
 	done
 
 TrainerCinnabarGymG1DSeenText:
-	text "你贏不了的！"
-	line "我把寶可夢"
-	cont "徹底研究過了！"
+	text "You can't win! I"
+	line "have studied"
+	cont "#MON totally!"
 	done
 
 TrainerCinnabarGymG1DBeatenText:
-	text "哇啊！"
-	line "我的研究！"
+	text "Waah! My studies!"
 	prompt
 
 TrainerCinnabarGymG1DAfterText:
-	text "我的理論"
-	line "對你來說"
-	cont "太複雜了！"
+	text "My theories are"
+	line "too complicated"
+	cont "for you!"
 	done
 
 TrainerCinnabarGymG1ESeenText:
-	text "我就是喜歡用"
-	line "火屬性寶可夢！"
+	text "I just like using"
+	line "fire #MON!"
 	done
 
 TrainerCinnabarGymG1EBeatenText:
-	text "太燙了"
-	line "受不了！"
+	text "Too hot to handle!"
 	prompt
 
 TrainerCinnabarGymG1EAfterText:
-	text "真希望有"
-	line "小偷寶可夢！"
-	cont "我一定會用！"
+	text "I wish there was a"
+	line "thief #MON! I'd"
+	cont "use that!"
 	done
 
 TrainerCinnabarGymG1FSeenText:
-	text "我知道夏伯"
-	line "成為訓練家"
-	cont "的原因喔！"
+	text "I know why BLAINE"
+	line "became a trainer!"
 	done
 
 TrainerCinnabarGymG1FBeatenText:
-	text "好痛！"
+	text "Ow!"
 	prompt
 
 TrainerCinnabarGymG1FAfterText:
-	text "夏伯在山裡"
-	line "迷路時，出現了"
-	cont "一隻火焰鳥"
-	cont "寶可夢。"
-	para "牠的光芒讓夏伯"
-	line "找到了下山"
-	cont "的路！"
+	text "When BLAINE was"
+	line "lost in the"
+	cont "mountains, a fiery"
+	cont "bird #MON"
+	cont "appeared."
+	para "Its light enabled"
+	line "BLAINE to find his"
+	cont "way down!"
 	done
 
 TrainerCinnabarGymG1GSeenText:
-	text "我去過很多"
-	line "道館，但這裡"
-	cont "是我的最愛！"
+	text "I've been to many"
+	line "GYMs, but this is"
+	cont "my favorite!"
 	done
 
 TrainerCinnabarGymG1GBeatenText:
-	text "哇！"
-	line "太燙了！"
+	text "Yowza! Too hot!"
 	prompt
 
 TrainerCinnabarGymG1GAfterText:
-	text "我們火屬性迷"
-	line "最喜歡小火馬"
-	cont "和九尾了！"
+	text "Us fire #MON"
+	line "fans like PONYTA"
+	cont "and NINETALES!"
 	done
 
 TrainerCinnabarGymG1HSeenText:
-	text "火怕水！"
+	text "Fire is weak"
+	line "against H2O!"
 	done
 
 TrainerCinnabarGymG1HBeatenText:
-	text "噢！"
-	line "被澆熄了！"
+	text "Oh! Snuffed out!"
 	prompt
 
 TrainerCinnabarGymG1HAfterText:
-	text "水剋火！"
-	line "但是火能融化"
-	cont "冰屬性寶可夢！"
+	text "Water beats fire!"
+	line "But, fire melts"
+	cont "ice #MON!"
 	done
 
 CinnabarGymG1Question1Text:
-	text "綠毛蟲會進化成"
-	line "巴大蝶？"
+	text "CATERPIE evolves"
+	line "into BUTTERFREE?"
 	done
 
 CinnabarGymG1Question2Text:
-	text "寶可夢聯盟認證的"
-	line "徽章共有９個？"
+	text "There are 9"
+	line "certified #MON"
+	cont "LEAGUE BADGEs?"
 	done
 
 CinnabarGymG1Question3Text:
-	text "蚊香蝌蚪會進化"
-	line "３次？"
+	text "POLIWAG evolves 3"
+	line "times?"
 	done
 
 CinnabarGymG1Question4Text:
-	text "電屬性招式對"
-	line "地面屬性寶可夢"
-	cont "有效？"
+	text "Are thunder moves"
+	line "effective against"
+	cont "ground element-"
+	cont "type #MON?"
 	done
 
 CinnabarGymG1Question5Text:
-	text "同種類、同等級的"
-	line "寶可夢並不是"
-	cont "完全一樣的？"
+	text "#MON of the"
+	line "same kind and"
+	cont "level are not"
+	cont "identical?"
 	done
 
 CinnabarGymG1Question6Text:
-	text "招式學習器２８"
-	line "是墓碑攻擊？"
+	text "TM28 contains"
+	line "TOMBSTONY?"
 	done
 
 CinnabarGymG1BlaineIntroText:
-	text "哈！"
-	para "我是夏伯！"
-	line "紅蓮道館的"
-	cont "館主！"
-	para "我火熱的寶可夢"
-	line "會把挑戰者"
-	cont "全部燒成灰燼！"
-	para "哈！你最好"
-	line "帶好灼傷藥！"
+	text "Hah!"
+	para "I am BLAINE! I am"
+	line "the LEADER of"
+	cont "CINNABAR GYM!"
+	para "My fiery #MON"
+	line "will incinerate"
+	cont "all challengers!"
+	para "Hah! You better"
+	line "have BURN HEAL!"
 	done
 
 CinnabarGymG1BlaineWinText:
-	text "我燃燒殆盡了！"
-	para "你贏得了"
-	line "深紅徽章！"
+	text "I have burnt out!"
+	para "You have earned"
+	line "the VOLCANOBADGE!"
 	prompt
 
 CinnabarGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "深紅徽章！"
+	text "<PLAYER> received"
+	line "the VOLCANOBADGE!"
 	done
 
 CinnabarGymG1BadgeInfoText:
-	text "哈！"
-	para "深紅徽章能提升"
-	line "寶可夢的"
-	cont "特殊能力！"
+	text "Hah!"
+	para "The VOLCANOBADGE"
+	line "heightens the"
+	cont "SPECIAL abilities"
+	cont "of your #MON!"
 	done
 
 CinnabarGymG1TakeThisText:
-	text "這個也"
-	line "送給你吧！"
+	text "Here, you can have"
+	line "this too!"
 	done
 
 CinnabarGymG1TMExplanationText:
-	text "招式學習器３８"
-	line "是大字爆炎！"
-	para "教給火屬性的"
-	line "寶可夢吧！"
-	para "火恐龍或小火馬"
-	line "都是不錯的選擇！"
+	text "TM38 contains FIRE"
+	line "BLAST!"
+	para "Teach it to fire-"
+	line "type #MON!"
+	para "CHARMELEON or"
+	line "PONYTA would be"
+	cont "good bets!"
 	done
 
 CinnabarGymG1NoRoomText:
-	text "先騰出空間"
-	line "放我的禮物！"
+	text "Make space for my"
+	line "gift!"
 	done
 
 CinnabarGymG1AfterText:
-	text "大字爆炎是"
-	line "最強的"
-	cont "火屬性招式！"
-	para "別浪費在"
-	line "水屬性寶可夢"
-	cont "身上啊！"
+	text "FIRE BLAST is the"
+	line "ultimate fire"
+	cont "technique!"
+	para "Don't waste it on"
+	line "water #MON!"
 	done
 
 CinnabarGymG1RematchAskText:
-	text "夏伯：哈！"
-	para "又來挑戰"
-	line "我的火焰了嗎？"
+	text "BLAINE: Hah!"
+	para "Back to test my"
+	line "flames again?"
 	done
 
 CinnabarGymG1RematchAcceptText:
-	text "很好！"
-	line "燃燒吧！"
+	text "Great! Let's turn"
+	line "up the heat!"
 	done
 
 CinnabarGymG1RematchWinText:
-	text "我又燃燒"
-	line "殆盡了！"
+	text "I have burnt out"
+	line "again!"
 	prompt
 
 CinnabarGymG1RematchAfterText:
-	text "哈！"
-	line "你的鬥志"
-	cont "比我的火焰"
-	cont "還要熱啊！"
+	text "Hah! Your fighting"
+	line "spirit burns"
+	cont "hotter than my"
+	cont "flames!"
 	done
 
 CinnabarGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "火爆的夏伯是"
-	line "火屬性寶可夢的"
-	cont "專家！"
-	para "用水澆熄他的"
-	line "氣勢吧！"
-	para "你最好多帶點"
-	line "灼傷藥喔！"
+	text "Yo! Champ in"
+	line "making!"
+	para "The hot-headed"
+	line "BLAINE is a fire"
+	cont "#MON pro!"
+	para "Douse his spirits"
+	line "with water!"
+	para "You better take"
+	line "some BURN HEALs!"
 	done
 
 CinnabarGymG1GuideWonText:
-	text "<PLAYER>！"
-	line "你打敗了那個"
-	cont "火爆男！"
+	text "<PLAYER>! You beat"
+	line "that fire brand!"
 	done
 
 CinnabarGymG1QuizIntroText:
-	text "寶可夢猜謎！"
-	para "答對了，通往"
-	line "下個房間的門"
-	cont "就會打開！"
+	text "#MON Quiz!"
+	para "Get it right and"
+	line "the door opens to"
+	cont "the next room!"
 	done
 
 CinnabarGymG1CorrectText:
-	text "完全正確！"
-	para "請通過吧！"
+	text "You're absolutely"
+	line "correct!"
+	para "Go on through!"
 	done
 
 CinnabarGymG1WrongText:
-	text "抱歉！"
-	line "答錯了！"
+	text "Sorry! Bad call!"
 	done
 CinnabarGymGen1_MapEvents:
 	db 0, 0 ; filler

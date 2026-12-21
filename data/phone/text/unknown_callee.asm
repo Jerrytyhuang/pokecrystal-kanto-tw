@@ -1,29 +1,30 @@
 UnknownGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "How are your"
+	line "#MON doing?"
 
-	para "我的寶可夢們有點"
-	line "太有活力了呢。"
+	para "My #MON are a"
+	line "bit too energetic."
 
-	para "特別是"
-	line "@"
+	para "@"
 	text_ram wStringBuffer4
-	text "。"
+	text ","
+	line "especially."
 
-	para "每次一看到訓練家"
-	line "就非要對戰不可。"
+	para "Every time it"
+	line "spots a trainer,"
+	cont "it has to battle."
 
-	para "對我來說還真有點"
-	line "吃不消呢！"
+	para "It gets to be a"
+	line "bit much for me!"
 	done
 
 UnknownTougherThanEverText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "看起來比以前更強"
-	cont "壯了。"
+	text "'s"
+	line "looking tougher"
+	cont "than ever."
 
-	para "感覺比我還要壯呢"
-	line "！"
+	para "It looks even"
+	line "tougher than me!"
 	done

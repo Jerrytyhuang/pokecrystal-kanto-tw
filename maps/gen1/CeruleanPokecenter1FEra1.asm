@@ -16,20 +16,24 @@ CeruleanPokecenterG1GentlemanScript:
 	jumptextfaceplayer CeruleanPokecenterG1GentlemanScriptText
 
 CeruleanPokecenterG1SuperNerdScriptText:
-	text "那個正輝啊！"
-	para "聽說他為了得到稀有"
-	line "的寶可夢，什麼事都"
-	cont "做得出來！"
+	text "That BILL!"
+	para "I heard that"
+	line "he'll do whatever"
+	cont "it takes to get"
+	cont "rare #MON!"
 	done
 
 CeruleanPokecenterG1GentlemanScriptText:
-	text "你聽說過正輝嗎？"
-	para "大家都叫他寶可夢狂"
-	line "！"
-	para "不過我覺得大家只是"
-	line "在嫉妒他。"
-	para "誰不想炫耀自己的寶"
-	line "可夢呢？"
+	text "Have you heard"
+	line "about BILL?"
+	para "Everyone calls"
+	line "him a #MANIAC!"
+	para "I think people"
+	line "are just jealous"
+	cont "of BILL, though."
+	para "Who wouldn't want"
+	line "to boast about"
+	cont "their #MON?"
 	done
 CeruleanPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

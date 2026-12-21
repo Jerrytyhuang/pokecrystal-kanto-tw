@@ -33,61 +33,62 @@ Route18G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute18G1ASeenText:
-	text "我一定會檢查"
-	line "每片草叢，"
-	cont "找新的寶可夢。"
+	text "I always check"
+	line "every grassy area"
+	cont "for new #MON."
 	done
 
 TrainerRoute18G1ABeatenText:
-	text "嘖！"
+	text "Tch!"
 	done
 
 TrainerRoute18G1AAfterText:
-	text "真希望我有"
-	line "自行車！"
+	text "I wish I had a"
+	line "BIKE!"
 	done
 
 TrainerRoute18G1BSeenText:
-	text "咕嚕咕～！"
-	line "我的鳥叫聲"
-	cont "怎麼樣？"
+	text "Kurukkoo!"
+	line "How do you like"
+	cont "my bird call?"
 	done
 
 TrainerRoute18G1BBeatenText:
-	text "被我"
-	line "煩到了吧！"
+	text "I"
+	line "had to bug you!"
 	done
 
 TrainerRoute18G1BAfterText:
-	text "週末我也會"
-	line "收集海裡的"
-	cont "寶可夢！"
+	text "I also collect sea"
+	line "#MON on"
+	cont "weekends!"
 	done
 
 TrainerRoute18G1CSeenText:
-	text "這是我的地盤！"
-	line "滾出去！"
+	text "This is my turf!"
+	line "Get out of here!"
 	done
 
 TrainerRoute18G1CBeatenText:
-	text "可惡！"
+	text "Darn!"
 	done
 
 TrainerRoute18G1CAfterText:
-	text "這裡是我最愛的"
-	line "抓寶可夢"
-	cont "地點！"
+	text "This is my fave"
+	line "#MON hunting"
+	cont "area!"
 	done
 
 Route18G1SignText:
-	text "１８號道路"
-	line "玉虹市－淺紅市"
+	text "ROUTE 18"
+	line "CELADON CITY -"
+	cont "FUCHSIA CITY"
 	done
 
 Route18G1CyclingRoadSignText:
-	text "自行車道"
-	line "禁止行人"
-	cont "通行！"
+	text "CYCLING ROAD"
+	line "No pedestrians"
+	cont "permitted!"
 	done
 Route18Gen1_MapEvents:
 	db 0, 0 ; filler

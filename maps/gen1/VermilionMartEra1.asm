@@ -19,20 +19,25 @@ VermilionMartG1CooltrainerFScript:
 	jumptextfaceplayer VermilionMartG1CooltrainerFScriptText
 
 VermilionMartG1CooltrainerMScriptText:
-	text "有些壞人會利用寶可"
-	line "夢去犯罪。"
-	para "火箭隊就在走私稀有"
-	line "的寶可夢。"
-	para "他們還會拋棄那些他"
-	line "們認為不受歡迎、沒"
-	cont "有用的寶可夢。"
+	text "There are evil"
+	line "people who will"
+	cont "use #MON for"
+	cont "criminal acts."
+	para "TEAM ROCKET"
+	line "traffics in rare"
+	cont "#MON."
+	para "They also abandon"
+	line "#MON that they"
+	cont "consider not to"
+	cont "be popular or"
+	cont "useful."
 	done
 
 VermilionMartG1CooltrainerFScriptText:
-	text "我覺得寶可夢沒有好"
-	line "壞之分，"
-	cont "要看訓練家怎麼對待"
-	cont "牠們。"
+	text "I think #MON"
+	line "can be good or"
+	cont "evil. It depends"
+	cont "on the trainer."
 	done
 VermilionMartEra1_MapEvents:
 	db 0, 0 ; filler

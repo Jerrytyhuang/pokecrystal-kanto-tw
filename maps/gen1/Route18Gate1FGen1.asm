@@ -42,19 +42,18 @@ Route18Gate1FG1PushMovement:
 
 
 Route18Gate1FG1ExcuseText:
-	text "不好意思！"
+	text "You need a BICYCLE"
+	line "for CYCLING ROAD!"
 	done
 
 Route18Gate1FG1NeedBikeText:
-	text "要騎自行車"
-	line "才能走"
-	cont "自行車道喔！"
+	text "CYCLING ROAD is"
+	line "all uphill from"
+	cont "here."
 	done
 
 Route18Gate1FG1UphillText:
-	text "從這裡開始，"
-	line "自行車道"
-	cont "一路都是上坡。"
+	text "Excuse me!"
 	done
 Route18Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

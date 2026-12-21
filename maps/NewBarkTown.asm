@@ -374,109 +374,123 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step_end
 
 NewBarkTownWelcomeText:
-	text "空木：喔！你就是"
-	line "從關都過來的"
-	cont "訓練家吧？"
-	para "恭喜你！"
-	line "你已經踏上城都"
-	cont "地區的第一步了！"
-	para "我是空木博士，"
-	line "大木博士已經"
-	cont "跟我聯絡過了，"
-	cont "我一直在等你呢。"
-	para "來，先跟我進"
-	line "研究所再說吧！"
+	text "ELM: Oh! You must"
+	line "be the trainer"
+	cont "from KANTO!"
+	para "Congratulations!"
+	line "You've taken your"
+	cont "first step in JOHTO!"
+	para "I'm PROF.ELM. OAK"
+	line "told me all about"
+	cont "you. I've been"
+	cont "waiting for you."
+	para "Come on, let's"
+	line "head to my lab!"
 	done
 
 NewBarkTownJohtoCardText:
-	text "<PLAYER>的訓練家"
-	line "卡片換成了"
-	cont "城都的樣式！"
+	text "<PLAYER>'s TRAINER"
+	line "CARD switched to"
+	cont "JOHTO style!"
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "門上了鎖。"
-	para "克莉絲好像"
-	line "出門旅行了。"
+	text "The door is locked."
+	para "KRIS seems to be"
+	line "away on a journey."
 	done
 
 Text_GearIsImpressive:
-	text "空木博士的研究所"
-	line "就在北邊喔。"
-	para "聽說他是研究"
-	line "寶可夢進化的"
-	cont "專家呢！"
+	text "Wow, your #GEAR"
+	line "is impressive!"
+
+	para "Did your mom get"
+	line "it for you?"
 	done
 
 Text_WaitPlayer:
-	text "等一下，<PLAY_G>！"
+	text "Wait, <PLAY_G>!"
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "你想做什麼？"
+	text "What do you think"
+	line "you're doing?"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "沒有帶寶可夢"
-	line "就出門很危險！"
-	para "在前往下一個城鎮"
-	line "的路上，"
-	cont "野生寶可夢會從"
-	cont "草叢裡跳出來。"
+	text "It's dangerous to"
+	line "go out without a"
+	cont "#MON!"
+
+	para "Wild #MON"
+	line "jump out of the"
+
+	para "grass on the way"
+	line "to the next town."
 	done
 
 Text_YourMonIsAdorable:
-	text "哇！你的寶可夢"
-	line "好可愛！"
-	cont "真希望我也有一隻！"
+	text "Oh! Your #MON"
+	line "is adorable!"
+	cont "I wish I had one!"
 	done
 
 Text_TellMomIfLeaving:
-	text "嗨，<PLAY_G>！"
-	line "又要出發了嗎？"
-	para "路上小心喔！"
+	text "Hi, <PLAY_G>!"
+	line "Leaving again?"
+
+	para "You should tell"
+	line "your mom if you"
+	cont "are leaving."
 	done
 
 Text_CallMomOnGear:
-	text "記得用寶可夢裝置"
-	line "打電話給空木博士，"
-	cont "告訴他你的近況喔。"
+	text "Call your mom on"
+	line "your #GEAR to"
+
+	para "let her know how"
+	line "you're doing."
 	done
 
 Text_ElmDiscoveredNewMon:
-	text "喲，<PLAYER>！"
-	para "聽說空木博士"
-	line "發現了一些"
-	cont "新的寶可夢喔。"
+	text "Yo, <PLAYER>!"
+
+	para "I hear PROF.ELM"
+	line "discovered some"
+	cont "new #MON."
 	done
 
 NewBarkTownRivalText1:
 	text "<……>"
-	para "這裡就是有名的"
-	line "空木寶可夢研究所"
-	cont "啊……"
+
+	para "So this is the"
+	line "famous ELM #MON"
+	cont "LAB…"
 	done
 
 NewBarkTownRivalText2:
-	text "……你在看什麼？"
+	text "…What are you"
+	line "staring at?"
 	done
 
 NewBarkTownSignText:
-	text "若葉鎮"
-	para "吹著新開始之風"
-	line "的城鎮"
+	text "NEW BARK TOWN"
+
+	para "The Town Where the"
+	line "Winds of a New"
+	cont "Beginning Blow"
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "克莉絲的家"
+	text "<PLAYER>'s House"
 	done
 
 NewBarkTownElmsLabSignText:
-	text "空木寶可夢研究所"
+	text "ELM #MON LAB"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "空木博士的家"
+	text "ELM'S HOUSE"
 	done
 
 NewBarkTown_MapEvents:

@@ -27,18 +27,19 @@ SafariEastG1Sign:
 	jumptext SafariEastG1SignText
 
 SafariEastG1RestHouseSignText:
-	text "休息小屋"
+	text "REST HOUSE"
 	done
 
 SafariEastG1TrainerTipsText:
-	text "訓練家小提示"
-	para "園內的道具"
-	line "找到就是你的！"
+	text "TRAINER TIPS"
+	para "The remaining time"
+	line "declines only"
+	cont "while you walk!"
 	done
 
 SafariEastG1SignText:
-	text "中央區域"
-	line "北：第２區"
+	text "CENTER AREA"
+	line "NORTH: AREA 2"
 	done
 SafariZoneEastGen1_MapEvents:
 	db 0, 0 ; filler

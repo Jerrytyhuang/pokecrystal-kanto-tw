@@ -797,207 +797,226 @@ Pokecenter2FMovementData_ReceptionistStepsRightLooksLeft_2:
 	step_end
 
 Text_BattleReceptionistMobile:
-	text "要使用對戰連接線"
-	line "還是行動電話進行"
-	cont "對戰呢？"
+	text "Would you like to"
+	line "battle over a GAME"
+
+	para "LINK cable or by"
+	line "mobile phone?"
 	done
 
 Text_TradeReceptionistMobile:
-	text "要使用對戰連接線"
-	line "還是行動電話進行"
-	cont "交換呢？"
+	text "Would you like to"
+	line "trade over a GAME"
+
+	para "LINK cable or by"
+	line "mobile phone?"
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
-	text "行動房間請往這邊。"
+	text "This way to the"
+	line "MOBILE ROOM."
 	done
 
 Text_BattleReceptionistIntro:
-	text "歡迎來到連接線"
-	line "對戰競技場。"
+	text "Welcome to CABLE"
+	line "CLUB COLOSSEUM."
 
-	para "您可以在這裡與"
-	line "朋友進行對戰。"
+	para "You may battle a"
+	line "friend here."
 
-	para "要進行對戰嗎？"
+	para "Would you like to"
+	line "battle?"
 	done
 
 Text_TradeReceptionistIntro:
-	text "歡迎來到連接線"
-	line "交換中心。"
+	text "Welcome to CABLE"
+	line "TRADE CENTER."
 
-	para "您可以在這裡與"
-	line "朋友交換寶可夢。"
+	para "You may trade your"
+	line "#MON here with"
+	cont "a friend."
 
-	para "要進行交換嗎？"
+	para "Would you like to"
+	line "trade?"
 	done
 
 Text_TimeCapsuleReceptionistIntro:
-	text "歡迎來到連接線"
-	line "時空膠囊。"
+	text "Welcome to CABLE"
+	line "CLUB TIME CAPSULE."
 
-	para "您可以前往過去"
-	line "交換寶可夢。"
+	para "You can travel to"
+	line "the past and trade"
+	cont "your #MON."
 
-	para "要進行跨時空"
-	line "交換嗎？"
+	para "Would you like to"
+	line "trade across time?"
 	done
 
 YourFriendIsNotReadyText:
-	text "您的朋友尚未"
-	line "準備就緒。"
+	text "Your friend is not"
+	line "ready."
 	prompt
 
 Text_MustSaveGame:
-	text "開啟連線前，"
-	line "必須先寫入紀錄。"
+	text "Before opening the"
+	line "link, you must"
+	cont "save your game."
 	done
 
 Text_PleaseWait:
-	text "請稍候。"
+	text "Please wait."
 	done
 
 Text_LinkTimedOut:
-	text "因長時間無動作，"
-	line "連線已中斷。"
+	text "The link has been"
+	line "closed because of"
+	cont "inactivity."
 
-	para "請與朋友聯絡後"
-	line "再來利用。"
+	para "Please contact"
+	line "your friend and"
+	cont "come again."
 	prompt
 
 Text_PleaseComeAgain:
-	text "歡迎再次光臨。"
+	text "Please come again."
 	prompt
 
 Text_PleaseComeInDuplicate: ; unreferenced
-	text "請進。"
+	text "Please come in."
 	prompt
 
 Text_TemporaryStagingInLinkRoom: ; unreferenced
-	text "請先到連線房間"
-	line "稍作等候。"
+	text "We'll put you in"
+	line "the link room for"
+	cont "the time being."
 	done
 
 Text_CantLinkToThePast:
-	text "這裡無法與"
-	line "過去進行連線。"
+	text "You can't link to"
+	line "the past here."
 	prompt
 
 Text_IncompatibleRooms:
-	text "雙方選擇了"
-	line "不相容的房間。"
+	text "Incompatible rooms"
+	line "were chosen."
 	prompt
 
 Text_PleaseComeIn:
-	text "請進。"
+	text "Please come in."
 	done
 
 Text_PleaseEnter: ; unreferenced
-	text "請進。"
+	text "Please enter."
 	prompt
 
 Text_RejectNewMon:
-	text "抱歉——"
-	line "無法帶入"
-	cont "@"
+	text "Sorry--@"
 	text_ram wStringBuffer1
-	text "。"
+	text_start
+	line "can't be taken."
 	prompt
 
 Text_RejectMonWithNewMove:
-	text "無法帶入學會了"
+	text "You can't take the"
 	line "@"
-	text_ram wStringBuffer2
-	text "的"
-	cont "@"
 	text_ram wStringBuffer1
-	text "。"
+	text " with a"
+	cont "@"
+	text_ram wStringBuffer2
+	text "."
 	prompt
 
 Text_RejectMonWithMail:
-	text "無法帶入攜帶著"
-	line "郵件的"
-	cont "@"
+	text "You can't take the"
+	line "@"
 	text_ram wStringBuffer1
-	text "。"
+	text " that"
+	cont "has MAIL with you."
 	prompt
 
 Text_TimeCapsuleClosed:
-	text "抱歉——時空膠囊"
-	line "目前正在調整中。"
+	text "I'm sorry--the"
+	line "TIME CAPSULE is"
+	cont "being adjusted."
 	done
 
 Text_TradeRoomClosed:
-	text "抱歉——交換機器"
-	line "目前正在調整中。"
+	text "I'm sorry--the"
+	line "TRADE MACHINE is"
+	cont "being adjusted."
 	done
 
 Text_BattleRoomClosed:
-	text "抱歉——對戰機器"
-	line "目前正在調整中。"
+	text "I'm sorry--the"
+	line "BATTLE MACHINE is"
+	cont "being adjusted."
 	done
 
 Text_MysteryGiftDeliveryGuy_Intro:
-	text "你好！你就是"
-	line "<PLAYER>對吧？"
+	text "Hello! You're"
+	line "<PLAYER>, right?"
 
-	para "這裡有東西"
-	line "要交給你喔。"
+	para "I have some-"
+	line "thing for you."
 	done
 
 Text_MysteryGiftDeliveryGuy_HereYouGo:
-	text "請收下吧！"
+	text "Here you go!"
 	done
 
 Text_MysteryGiftDeliveryGuy_Outro:
-	text "期待再次為您"
-	line "服務。"
+	text "We hope to serve"
+	line "you again."
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
-	text "啊，你的包包"
-	line "已經滿了呢。"
+	text "Oh, you have no"
+	line "space for this."
 
-	para "請到各地的"
-	line "寶可夢中心領取。"
+	para "Stop in at any"
+	line "#MON CENTER"
+
+	para "across the country"
+	line "to pick it up."
 	done
 
 Text_MysteryGiftDeliveryGuy_SaidNo:
-	text "不要嗎？"
-	line "真是奇怪……"
+	text "No? That's very"
+	line "strange…"
 	done
 
 Text_OhPleaseWait:
-	text "啊，請稍等一下。"
+	text "Oh, please wait."
 	done
 
 Text_ChangeTheLook:
-	text "我們需要調整一下"
-	line "這裡的外觀……"
+	text "We need to change"
+	line "the look here…"
 	done
 
 Text_LikeTheLook:
-	text "這樣的風格"
-	line "您還喜歡嗎？"
+	text "How does this"
+	line "style look to you?"
 	done
 
 Text_BrokeStadiumRules:
-	text "不好意思！"
+	text "Excuse me!"
 
-	para "依競技場規則，"
-	line "請帶六隻不同的"
+	para "For STADIUM rules,"
+	line "please bring six"
 
-	para "寶可夢參賽，"
-	line "蛋除外。"
+	para "different #MON,"
+	line "excluding EGGS."
 
-	para "這六隻寶可夢"
-	line "種類不可重複，"
+	para "The six #MON"
+	line "must be different."
 
-	para "而且也不可攜帶"
-	line "相同的道具。"
+	para "Also, they must"
+	line "not be holding"
+	cont "identical items."
 
-	para "準備好之後"
-	line "請再過來吧。"
+	para "Please come back"
+	line "when you're ready."
 	done
 
 Pokecenter2F_MapEvents:

@@ -106,130 +106,161 @@ SaffronCityMartSign:
 	jumpstd MartSignScript
 
 SaffronCityLass1Text:
-	text "這裡住著一個非常"
-	line "擅長模仿別人的"
-	cont "小女孩喔。"
+	text "A little girl who"
+	line "is an expert at"
 
-	para "她連跟她對話的人"
-	line "都會模仿，真是讓人"
-	cont "有點搞混呢。"
+	para "mimicking people"
+	line "lives here."
+
+	para "She even mimics"
+	line "the people she's"
+
+	para "conversing with."
+	line "It's confusing."
 	done
 
 SaffronCityLass1Text_ReturnedMachinePart:
-	text "那個模仿女孩看起來"
-	line "很不開心。"
+	text "The COPYCAT girl"
+	line "looked unhappy."
 
-	para "她說她弄丟了最喜歡"
-	line "的皮皮布偶。"
+	para "She said she lost"
+	line "her favorite #"
+	cont "DOLL--CLEFAIRY."
 	done
 
 SaffronCityPokefanMText:
-	text "你是從城都來的嗎？"
+	text "You came out from"
+	line "JOHTO?"
 
-	para "如果磁浮列車有開，"
-	line "一下子就能回家囉。"
+	para "You can zip back"
+	line "home if the MAGNET"
+	cont "TRAIN's running."
 	done
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "你是從城都來的嗎？"
+	text "You came out from"
+	line "JOHTO?"
 
-	para "只要搭上磁浮列車，"
-	line "一下子就能回家囉。"
+	para "You can zip back"
+	line "home by hopping on"
+	cont "the MAGNET TRAIN."
 	done
 
 SaffronCityCooltrainerMText:
-	text "我興沖沖地去道館"
-	line "想找訓練家對戰……"
+	text "I went to the GYM,"
+	line "raring for battles"
+	cont "against trainers…"
 
-	para "結果不小心走進了"
-	line "隔壁已經沒有使用的"
-	cont "舊道館。"
+	para "It turns out, I"
+	line "stumbled into the"
 
-	para "哎呀，真是太糗了。"
+	para "unused GYM next"
+	line "door."
+
+	para "Boy, I was pretty"
+	line "embarrassed."
 	done
 
 SaffronCityCooltrainerFText:
-	text "這裡就是以寶可夢"
-	line "商品聞名的"
-	cont "西爾佛公司。"
+	text "This is SILPH CO.,"
+	line "famous for #MON"
+	cont "merchandise."
 
-	para "過去火箭隊就是因為"
-	line "這樣才想佔領這家"
-	cont "公司的。"
+	para "In the past, TEAM"
+	line "ROCKET wanted the"
+
+	para "company because of"
+	line "that."
 	done
 
 SaffronCityFisherText:
-	text "嚼…嚼…"
+	text "Chew… Chew…"
 
-	para "我聽說發電廠那邊"
-	line "好像出了大事。"
+	para "I hear there's big"
+	line "trouble brewing at"
+	cont "the POWER PLANT."
 
-	para "嚼…嚼…"
+	para "Chew… Chew…"
 	done
 
 SaffronCityFisherText_ReturnedMachinePart:
-	text "嚼…嚼…"
+	text "Chew… Chew…"
 
-	para "聽說發電廠那邊"
-	line "之前發生了大事呢。"
+	para "I hear there was"
+	line "big trouble at the"
+	cont "POWER PLANT."
 
-	para "嚼…嚼…"
-	line "哈啊，吃飽了！"
+	para "Chew… Chew…"
+	line "Haaah, I'm full!"
 	done
 
 SaffronCityYoungster1Text:
-	text "第一次走進暗巷，"
-	line "總覺得有點不安呢。"
+	text "Going into an"
+	line "alley for the"
+
+	para "first time makes"
+	line "me sorta anxious."
 	done
 
 SaffronCityYoungster2Text:
-	text "常磐市有個叫做"
-	line "訓練家之家的地方，"
+	text "There's a place"
+	line "called TRAINER"
 
-	para "聚集了來自各地的"
-	line "訓練家喔。"
+	para "HOUSE in VIRIDIAN"
+	line "where trainers"
+
+	para "gather from all"
+	line "over the place."
 	done
 
 SaffronCityLass2Text:
-	text "我們的城市上了"
-	line "廣播節目呢。"
+	text "Our city was"
+	line "featured on a"
+	cont "radio program."
 
-	para "聽到大家稱讚自己的"
-	line "城市很開心，但也"
-	cont "有點不好意思呢。"
+	para "It's nice to hear"
+	line "praise for your"
+
+	para "city, but it's a"
+	line "bit embarrassing"
+	cont "too."
 	done
 
 SaffronCitySignText:
-	text "金黃市"
+	text "SAFFRON CITY"
 
-	para "閃耀著金色光芒的"
-	line "商業之都"
+	para "Shining, Golden"
+	line "Land of Commerce"
 	done
 
 SaffronGymSignText:
-	text "金黃市 寶可夢道館"
-	line "館主：娜姿"
+	text "SAFFRON CITY"
+	line "#MON GYM"
+	cont "LEADER: SABRINA"
 
-	para "超能力寶可夢大師！"
+	para "The Master of"
+	line "Psychic #MON!"
 	done
 
 FightingDojoSignText:
-	text "歡迎大家！"
-	line "格鬥道館"
+	text "Everyone Welcome!"
+	line "FIGHTING DOJO"
 	done
 
 SilphCoSignText:
-	text "西爾佛公司"
-	line "辦公大樓"
+	text "SILPH CO."
+	line "OFFICE BUILDING"
 	done
 
 MrPsychicsHouseSignText:
-	text "超能力大叔的家"
+	text "MR.PSYCHIC'S"
+	line "HOUSE"
 	done
 
 SaffronCityMagnetTrainStationSignText:
-	text "金黃市"
-	line "磁浮列車車站"
+	text "SAFFRON CITY"
+	line "MAGNET TRAIN"
+	cont "STATION"
 	done
 
 SaffronCity_MapEvents:

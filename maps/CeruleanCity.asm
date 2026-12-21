@@ -148,107 +148,129 @@ CeruleanCityHiddenBerserkGene:
 	hiddenitem BERSERK_GENE, EVENT_FOUND_BERSERK_GENE_IN_CERULEAN_CITY
 
 CeruleanCityCooltrainerMText1:
-	text "關都的發電廠嗎？"
+	text "KANTO's POWER"
+	line "PLANT?"
 
-	para "它就在從這裡往東走"
-	line "的９號道路盡頭。"
+	para "It's near the end"
+	line "of ROUTE 9, the"
 
-	para "我聽說那裡好像"
-	line "發生了什麼事故。"
+	para "road that heads"
+	line "east from here."
+
+	para "I think there was"
+	line "an accident of"
+	cont "some sort there."
 	done
 
 CeruleanCityCooltrainerMText2:
-	text "你在收集所有種類的"
-	line "寶可夢嗎？"
+	text "You're collecting"
+	line "every single kind"
+	cont "of #MON?"
 
-	para "那一定很有挑戰性，"
-	line "不過聽起來很有趣。"
+	para "That must be quite"
+	line "a challenge, but"
+	cont "it sounds fun too."
 	done
 
 CeruleanCitySuperNerdText:
-	text "北邊的海岬可是個"
-	line "約會的好地方。"
-	cont "女孩子都很喜歡喔！"
+	text "The CAPE in the"
+	line "north is a good"
+
+	para "place for dates."
+	line "Girls like it!"
 	done
 
 CeruleanCitySlowbroText:
-	text "呆殼獸：呀啦？"
+	text "SLOWBRO: Yarah?"
 	done
 
 CeruleanCityCooltrainerFText1:
-	text "我和呆殼獸的組合"
-	line "可是超強的喔！"
+	text "My SLOWBRO and I"
+	line "make an awesome"
+	cont "combination!"
 	done
 
 CeruleanCityCooltrainerFText2:
-	text "呆殼獸，施展你的"
-	line "念力給我看吧！"
+	text "SLOWBRO, show me"
+	line "your CONFUSION!"
 	done
 
 CeruleanCityCooltrainerFText3:
-	text "……"
+	text "…"
 	done
 
 CeruleanCityFisherText:
-	text "我是華藍道館小霞的"
-	line "超級粉絲喔！"
+	text "I'm a huge fan of"
+	line "CERULEAN GYM's"
+	cont "MISTY."
 	done
 
 CeruleanCityFisherRocketTipText:
-	text "我看到一個可疑的人"
-	line "往華藍岬的方向"
-	cont "走過去了。"
+	text "I saw this shady"
+	line "guy go off toward"
+	cont "CERULEAN's CAPE."
 	done
 
 CeruleanCityYoungsterText1:
-	text "以前這裡有個洞窟，"
-	line "裡面棲息著非常"
-	cont "強大的寶可夢。"
+	text "There used to be a"
+	line "cave here that had"
+
+	para "horribly powerful"
+	line "#MON in it."
 	done
 
 CeruleanCityYoungsterText2:
-	text "咦？"
+	text "Ayuh?"
 
-	para "我的探寶器"
-	line "有反應了……"
+	para "My ITEMFINDER is"
+	line "responding…"
 	done
 
 CeruleanCitySignText:
-	text "華藍市"
+	text "CERULEAN CITY"
 
-	para "被神秘藍色光輝"
-	line "圍繞的城市"
+	para "A Mysterious Blue"
+	line "Aura Surrounds It"
 	done
 
 CeruleanGymSignText:
-	text "華藍市 寶可夢道館"
-	line "館主：小霞"
+	text "CERULEAN CITY"
+	line "#MON GYM"
+	cont "LEADER: MISTY"
 
-	para "男孩子氣的人魚公主"
+	para "The Tomboyish"
+	line "Mermaid"
 	done
 
 CeruleanBikeShopSignText:
-	text "這裡貼著一張公告…"
+	text "There's a notice"
+	line "here…"
 
-	para "腳踏車店已經搬遷到"
-	line "城都的滿金市了……"
+	para "The BIKE SHOP has"
+	line "moved to GOLDENROD"
+	cont "CITY in JOHTO…"
 	done
 
 CeruleanPoliceSignText:
-	text "這裡貼著一張公告…"
+	text "There's a notice"
+	line "here…"
 
-	para "杜絕竊盜，讓城市"
-	line "更友善也更快樂！"
+	para "Stamp out thievery"
+	line "and make the city"
 
-	para "華藍警察局 留"
+	para "a friendlier, more"
+	line "cheerful place!"
+
+	para "CERULEAN POLICE"
 	done
 
 CeruleanCapeSignText:
-	text "前方為 華藍岬"
+	text "CERULEAN CAPE"
+	line "AHEAD"
 	done
 
 CeruleanLockedDoorText:
-	text "門鎖上了……"
+	text "It's locked…"
 	done
 
 CeruleanCity_MapEvents:

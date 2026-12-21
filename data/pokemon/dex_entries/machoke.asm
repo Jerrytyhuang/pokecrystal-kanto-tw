@@ -1,10 +1,10 @@
-	db "怪力@" ; species name
-	dw 15, 705 ; height (dm), weight (hg)
+	db "SUPERPOWER@" ; species name
+	dw 411, 1550 ; height, weight
 
-	db   "這隻體格強壯的"
-	next "寶可夢總是能保持"
-	next "在最佳的戰鬥狀態。"
+	db   "This tough #MON"
+	next "always stays in"
+	next "the zone. Its"
 
-	page "每經歷一場對戰，"
-	next "牠身上的肌肉就會"
-	next "變得更加結實厚重。@"
+	page "muscles become"
+	next "thicker after"
+	next "every battle.@"

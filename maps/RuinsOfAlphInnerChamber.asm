@@ -40,34 +40,38 @@ RuinsOfAlphInnerChamberStatue:
 	jumptext RuinsOfAlphInnerChamberStatueText
 
 RuinsOfAlphStrangePresenceText:
-	text "這裡有股不可思議"
-	line "的氣息……"
+	text "There is a strange"
+	line "presence here…"
 	done
 
 RuinsOfAlphInnerChamberFisherText:
-	text "這房間好寬敞，"
-	line "可是什麼也沒有啊。"
+	text "This is a big"
+	line "room, but there's"
+	cont "nothing here."
 	done
 
 RuinsOfAlphInnerChamberTeacherText:
-	text "這個地方散發著"
-	line "神秘的氛圍。"
+	text "This place has a"
+	line "mystical quality"
+	cont "to it."
 
-	para "甚至有種超凡脫俗"
-	line "的感覺呢。"
+	para "It feels sort of"
+	line "ethereal even."
 	done
 
 RuinsOfAlphInnerChamberGrampsText:
-	text "古代的建築物往往"
-	line "都是君王的陵墓。"
+	text "Ancient buildings"
+	line "are often tombs of"
+	cont "kings."
 
-	para "就像是金字塔"
-	line "那樣喔。"
+	para "Like the pyramids,"
+	line "for instance."
 	done
 
 RuinsOfAlphInnerChamberStatueText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "It's a replica of"
+	line "an ancient #-"
+	cont "MON."
 	done
 
 RuinsOfAlphInnerChamber_MapEvents:

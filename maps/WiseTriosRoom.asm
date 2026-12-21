@@ -129,156 +129,217 @@ WiseTriosRoomSageAllowsPassageMovement:
 	step_end
 
 WiseTriosRoomSage1Text:
-	text "令人驚嘆…"
+	text "Astounding…"
 
-	para "水君、炎帝和雷公"
-	line "竟從沉睡中甦醒了…"
+	para "SUICUNE, ENTEI and"
+	line "RAIKOU have arisen"
+	cont "from their sleep…"
 
-	para "傳說要成真了嗎？"
+	para "Is the legend"
+	line "coming true?"
 	done
 
 WiseTriosRoomSage2Text:
-	text "我們平常在燒焦塔"
-	line "修行，但從沒聽說過"
-	cont "那裡有出現洞。"
+	text "We train at the"
+	line "BURNED TOWER, but"
 
-	para "一定是有人故意"
-	line "弄出來的。"
+	para "we've never heard"
+	line "of a hole opening"
+
+	para "up there before."
+	line "It must have been"
+
+	para "deliberately made"
+	line "by someone."
 	done
 
 WiseTriosRoomSage3BlocksExitText:
-	text "擁有圓朱道館"
-	line "徽章的人可以進入"
-	cont "鈴鐺塔。"
+	text "TIN TOWER may be"
+	line "entered by those"
 
-	para "不過，既然水君、"
-	line "雷公和炎帝已經"
-	cont "甦醒，請不要進去！"
+	para "bearing ECRUTEAK's"
+	line "GYM BADGE."
+
+	para "However, now that"
+	line "SUICUNE, RAIKOU"
+
+	para "and ENTEI have"
+	line "arisen, I ask you"
+
+	para "to refrain from"
+	line "entering!"
 	done
 
 WiseTriosRoomSage3Text:
-	text "我們三賢者"
-	line "是傳說寶可夢的"
-	cont "守護者。"
+	text "We, the WISE TRIO,"
+	line "are the protectors"
+
+	para "of the legendary"
+	line "#MON."
 	done
 
 SageGakuSeenText:
-	text "傳說當能觸動"
-	line "寶可夢心靈的訓練家"
-	cont "出現時，"
+	text "Legend has it that"
+	line "upon the emergence"
 
-	para "會有寶可夢現身"
-	line "在鈴鐺塔考驗他。"
+	para "of a trainer who"
+	line "has the ability to"
 
-	para "傳說成真了！"
+	para "touch the souls of"
+	line "#MON, a #MON"
 
-	para "傳說的寶可夢水君"
-	line "已經降臨了！"
+	para "will come forth to"
+	line "put that trainer"
 
-	para "我們三賢者將測試"
-	line "你是否有資格進入！"
+	para "to test at the TIN"
+	line "TOWER."
+
+	para "The legend has"
+	line "come true!"
+
+	para "The legendary"
+	line "#MON SUICUNE"
+	cont "has arrived!"
+
+	para "We, the WISE TRIO,"
+	line "shall test your"
+
+	para "worthiness to go"
+	line "inside!"
 	done
 
 SageGakuBeatenText:
-	text "比我們想的還強？"
-	line "或許吧…"
+	text "Stronger than we"
+	line "thought? Perhaps…"
 	done
 
 SageGakuAfterBattleText:
-	text "啊，說看到睡著的"
-	line "水君、炎帝和雷公的"
-	cont "人就是你嗎？"
+	text "Ah, so it is you"
+	line "who claim to have"
 
-	para "真令人難以置信！"
+	para "seen SUICUNE,"
+	line "ENTEI and RAIKOU"
+	cont "while they slept?"
 
-	para "傳說牠們在沉睡時"
-	line "是不可能被看到的…"
+	para "Unbelievable!"
+
+	para "Legend has it that"
+	line "they can't be seen"
+	cont "while they sleep…"
 	done
 
 SageMasaSeenText:
-	text "你能被託付"
-	line "真相嗎？"
+	text "Can you be trusted"
+	line "with the truth?"
 
-	para "我必須確認"
-	line "你的資格。"
+	para "I must ascertain"
+	line "your worthiness."
 	done
 
 SageMasaBeatenText:
-	text "…我就告訴你"
-	line "真相吧…"
+	text "…I will tell you"
+	line "the truth…"
 	done
 
 SageMasaAfterBattleText:
-	text "過去，這裡有兩座"
-	line "九層高塔。"
+	text "In the past, there"
+	line "were two nine-tier"
+	cont "towers here."
 
-	para "據說能喚醒寶可夢的"
-	line "鐘之塔，"
+	para "The BRASS TOWER,"
+	line "which was said to"
 
-	para "以及據說讓寶可夢"
-	line "棲息的鈴鐺塔。"
+	para "awaken #MON,"
+	line "and the TIN TOWER,"
 
-	para "從塔頂看出去的景色"
-	line "一定非常壯麗吧。"
+	para "where #MON were"
+	line "said to rest."
 
-	para "當時有一隻巨大的"
-	line "銀色寶可夢棲息在"
-	cont "鐘之塔頂端。"
+	para "The view from the"
+	line "tops of the TOWERS"
 
-	para "然而…"
+	para "must have been"
+	line "magnificent."
 
-	para "約一百五十年前，"
-	line "一道閃電擊中了"
-	cont "其中一座塔。"
+	para "At the time, an"
+	line "immense, silver-"
 
-	para "熊熊烈火燃燒了"
-	line "整整三天。"
+	para "colored #MON"
+	line "was said to make"
 
-	para "最後一場突如其來的"
-	line "大雨才熄滅了火勢。"
+	para "its roost atop the"
+	line "BRASS TOWER."
 
-	para "那就是燒焦塔的"
-	line "由來。"
+	para "However…"
+
+	para "About 150 years"
+	line "ago, a lightning"
+
+	para "bolt struck one of"
+	line "the TOWERS."
+
+	para "It was engulfed in"
+	line "flames that raged"
+	cont "for three days."
+
+	para "A sudden downpour"
+	line "finally put out"
+	cont "the blaze."
+
+	para "And that is how"
+	line "the BURNED TOWER"
+	cont "came to be."
 	done
 
 SageKojiSeenText:
-	text "讓我見識一下"
-	line "你的力量吧！"
+	text "Let me see your"
+	line "power!"
 	done
 
 SageKojiBeatenText:
-	text "太強了！"
-	line "為什麼？"
+	text "Too strong!"
+	line "Why?"
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "你…就是傳說寶可夢"
-	line "等待的訓練家嗎？"
+	text "You… Are you the"
+	line "trainer who is"
+
+	para "awaited by the"
+	line "legendary #MON?"
 	done
 
 SageKojiAfterBattleSpeechText:
-	text "我明白了…"
+	text "I see…"
 
-	para "我們三賢者肩負著"
-	line "守護傳說寶可夢的"
-	cont "責任。"
+	para "We, the WISE TRIO,"
+	line "have been given "
 
-	para "只有擁有真正力量與"
-	line "真誠心靈的人，"
-	cont "我們才會放行。"
+	para "the responsibility"
+	line "of protecting the"
 
-	para "請往前走，"
-	line "進入鈴鐺塔吧。"
+	para "legendary #MON."
+	line "We are to allow"
 
-	para "水君會在那裡"
-	line "考驗你的。"
+	para "passage only to"
+	line "those people who"
+
+	para "possess the power"
+	line "and soul of truth."
+
+	para "Please, do go on"
+	line "and enter the TIN"
+	cont "TOWER ahead."
+
+	para "SUICUNE will put"
+	line "you to the test."
 	done
 
 SageKojiAfterBattleFinalText:
-	text "請往前走吧。"
+	text "Please, do go on."
 
-	para "水君會在那裡"
-	line "考驗你的。"
+	para "SUICUNE will put"
+	line "you to the test."
 	done
 
 WiseTriosRoom_MapEvents:

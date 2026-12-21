@@ -1,51 +1,55 @@
 JackAskNumber1Text:
-	text "你的知識真是令人"
-	line "佩服！我喜歡！"
+	text "Your knowledge is"
+	line "impressive!"
 
-	para "要不要互相交流對"
-	line "戰訣竅呢？"
+	para "I like that!"
 
-	para "我得到好情報就會"
-	line "打給你。"
+	para "Want to trade"
+	line "battle tips?"
 
-	para "能告訴我你的電話"
-	line "號碼嗎？"
+	para "I'll phone if I"
+	line "get good info."
+
+	para "Would you tell me"
+	line "your number?"
 	done
 
 JackAskNumber2Text:
-	text "要不要互相交流對"
-	line "戰訣竅呢？"
+	text "Want to trade"
+	line "battle tips?"
 
-	para "我得到好情報就會"
-	line "打給你。"
+	para "I'll phone if I"
+	line "get good info."
 
-	para "能告訴我你的電話"
-	line "號碼嗎？"
+	para "Would you tell me"
+	line "your number?"
 	done
 
 JackNumberAcceptedText:
-	text "聽到什麼好情報我"
-	line "就會打電話給你！"
+	text "I'll call you if I"
+	line "hear anything!"
 	done
 
 JackNumberDeclinedText:
-	text "喔，好吧，真可惜"
-	line "……"
+	text "Oh, OK. Too bad…"
 
-	para "如果你之後想要我"
-	line "的號碼，再來找我"
-	cont "吧！"
+	para "Well, if you ever"
+	line "want my number,"
+	cont "come see me, OK?"
 	done
 
 JackPhoneFullText:
-	text "咦？你的電話簿滿"
-	line "了，登錄不了我的"
-	cont "號碼。"
+	text "Oh?"
+	line "Your phone's full."
+
+	para "It can't register"
+	line "my number."
 	done
 
 JackRematchText:
-	text "嗨，我等你很久了"
-	line "！"
+	text "Hi, I was waiting"
+	line "for you to show!"
 
-	para "我們馬上開始吧！"
+	para "Let's get started"
+	line "right away!"
 	done

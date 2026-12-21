@@ -16,26 +16,22 @@ FuchsiaPokecenterG1CooltrainerFScript:
 	jumptextfaceplayer FuchsiaPokecenterG1CooltrainerFScriptText
 
 FuchsiaPokecenterG1RockerScriptText:
-	text "只集中培育"
-	line "１隻寶可夢"
-	cont "是沒辦法成為"
-	para "強大的訓練家的。"
-	para "雖說要同時培育"
-	line "好幾隻寶可夢，"
-	para "還要讓牠們"
-	line "均衡成長，"
-	cont "也不是件容易的事。"
+	text "You can't win"
+	line "with just one"
+	cont "strong #MON."
+	para "It's tough, but"
+	line "you have to raise"
+	cont "them evenly."
 	done
 
 FuchsiaPokecenterG1CooltrainerFScriptText:
-	text "常青市的西邊"
-	line "有一條狹窄的小路吧"
-	cont "？"
-	para "在那條路深處的就是"
-	line "統籌所有"
-	cont "寶可夢訓練家的組織"
-	cont "——"
-	cont "寶可夢聯盟哦！"
+	text "There's a narrow"
+	line "trail west of"
+	cont "VIRIDIAN CITY."
+	para "It goes to #MON"
+	line "LEAGUE HQ."
+	cont "The HQ governs"
+	cont "all trainers."
 	done
 FuchsiaPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

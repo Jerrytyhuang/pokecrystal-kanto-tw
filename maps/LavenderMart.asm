@@ -21,20 +21,28 @@ LavenderMartRockerScript:
 	jumptextfaceplayer LavenderMartRockerText
 
 LavenderMartPokefanMText:
-	text "要去探索洞穴的話，"
-	line "除蟲噴霧絕對必備。"
+	text "REPEL is a neces-"
+	line "sity if you are"
 
-	para "雖然我喜歡探險，"
-	line "但還是沒走遍"
-	cont "所有的洞穴呢。"
+	para "going to explore a"
+	line "cave."
+
+	para "Even though I like"
+	line "exploring, I still"
+
+	para "haven't made it to"
+	line "all the caves."
 	done
 
 LavenderMartRockerText:
-	text "聽說城都的檜皮鎮"
-	line "有位能手工製作"
-	cont "精靈球的工匠。"
+	text "I heard about a"
+	line "craftsman who"
 
-	para "真希望能拿到幾顆！"
+	para "makes custom BALLS"
+	line "in the JOHTO town"
+
+	para "of AZALEA. I wish"
+	line "I had some."
 	done
 
 LavenderMart_MapEvents:

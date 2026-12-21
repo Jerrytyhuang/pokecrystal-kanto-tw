@@ -213,131 +213,177 @@ PowerPlantOfficer1ReturnToPostMovement:
 	step_end
 
 PowerPlantOfficer1AThiefBrokeInText:
-	text "有小偷闖進發電廠…"
+	text "A thief broke into"
+	line "the POWER PLANT…"
 
-	para "這世道真是越來越"
-	line "不像話了。"
+	para "What is the world"
+	line "coming to?"
 	done
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
-	text "我剛收到華藍市"
-	line "傳來的消息。"
+	text "I just got word"
+	line "from CERULEAN."
 
-	para "聽說有可疑的人物"
-	line "在附近徘徊。"
+	para "It appears that a"
+	line "shady character"
+
+	para "has been loitering"
+	line "around."
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "能請你協助"
-	line "我們調查嗎？"
+	text "Could I ask for"
+	line "your cooperation?"
 	done
 
 PowerPlantOfficer1HaveToBeefUpSecurityText:
-	text "我們必須加強"
-	line "這裡的警備。"
+	text "We'll have to beef"
+	line "up our security"
+	cont "presence."
 	done
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
-	text "有人偷走了發電機"
-	line "的重要零件。"
+	text "Someone made off"
+	line "with a part that's"
 
-	para "少了那個，新發電機"
-	line "就完全沒用了！"
+	para "essential for the"
+	line "generator."
+
+	para "Without it, the"
+	line "new generator's"
+	cont "useless!"
 	done
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
-	text "發電機運作正常，"
-	line "電力還多得用不完！"
+	text "The generator's up"
+	line "and running. It's"
+
+	para "making electricity"
+	line "to spare."
 	done
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
-	text "這座發電廠過去"
-	line "曾被廢棄。"
+	text "This POWER PLANT"
+	line "had been abandoned"
+	cont "in the past."
 
-	para "為了供給磁浮列車"
-	line "電力，我們才讓它"
-	cont "重新運作。"
+	para "We got it back up"
+	line "and running to"
+
+	para "provide power to"
+	line "the MAGNET TRAIN."
 	done
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "發電機又動起來了！"
+	text "The generator's"
+	line "running again!"
 	done
 
 PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
-	text "發電廠的廠長"
-	line "就在前面。"
+	text "The POWER PLANT's"
+	line "MANAGER is up"
+	cont "ahead."
 
-	para "但自從有人破壞了"
-	line "發電機，他又難過"
-	cont "又憤怒…"
+	para "But since someone"
+	line "wrecked the gener-"
+	cont "ator, he's been"
+	cont "both sad and"
+	cont "furious…"
 	done
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
-	text "自從發電機修好後，"
-	line "廠長的心情好多了。"
+	text "Since the gener-"
+	line "ator's been fixed,"
+
+	para "the MANAGER has"
+	line "been cheerful."
 	done
 
 PowerPlantGymGuide4MagnetTrainConsumesElectricityText:
-	text "磁浮列車需要"
-	line "龐大的電力。"
+	text "The MAGNET TRAIN"
+	line "consumes a lot of"
+	cont "electricity."
 
-	para "如果新發電機沒開，"
-	line "它根本動不了。"
+	para "It can't move if"
+	line "the new generator"
+	cont "isn't operating."
 	done
 
 PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
-	text "太好了！磁浮列車"
-	line "終於能恢復行駛了！"
+	text "All right! We can"
+	line "finally get the"
+
+	para "MAGNET TRAIN"
+	line "running again."
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "廠長：我氣炸了！"
+	text "MANAGER: I, I, I'm"
+	line "ready to blast"
+	cont "someone!"
 
-	para "是誰敢破壞我辛苦"
-	line "裝好的發電機！"
+	para "Who would dare"
+	line "ruin my generator?"
 
-	para "如果讓我抓到他，"
-	line "我一定要讓他嚐嚐"
-	cont "電磁砲的滋味！"
+	para "I spent so much"
+	line "time on it!"
+
+	para "If I catch him,"
+	line "he's going to get"
+
+	para "a taste of my ZAP"
+	line "CANNON!"
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "廠長：絕不原諒！"
+	text "MANAGER: I won't"
+	line "forgive him!"
 
-	para "就算犯人哭著道歉，"
-	line "我也照樣扁他！"
+	para "The culprit can"
+	line "cry and apologize,"
 
-	para "嘎哈哈哈哈！"
+	para "but I'll still"
+	line "hammer him!"
+
+	para "Gahahahah!"
 	done
 
 PowerPlantManagerThatsThePartText:
-	text "廠長：啊！對！"
+	text "MANAGER: Ah! Yeah!"
 
-	para "那就是我心愛發電機"
-	line "失蹤的零件！"
-	cont "你幫我找到了嗎？"
+	para "That's the missing"
+	line "PART from my be-"
+	cont "loved generator!"
+	cont "You found it?"
 	done
 
 PowerPlantManagerTakeThisTMText:
-	text "哇哈！太感謝了！"
+	text "Wahah! Thanks!"
 
-	para "這招式學習器"
-	line "送給你當謝禮！"
+	para "Here! Take this TM"
+	line "as a reward!"
 	done
 
 PowerPlantManagerTM07IsZapCannonText:
-	text "廠長：招式學習器"
-	line "07是電磁砲。"
+	text "MANAGER: TM07 is"
+	line "my ZAP CANNON."
 
-	para "雖然命中率不太高，"
-	line "但威力非常強大！"
+	para "It's a powerful"
+	line "technique!"
+
+	para "It's not what any-"
+	line "one would consider"
+
+	para "accurate, but it"
+	line "packs a wallop!"
 	done
 
 PowerPlantManagerMyBelovedGeneratorText:
-	text "廠長：我心愛的"
-	line "發電機啊！"
+	text "MANAGER: My be-"
+	line "loved generator!"
 
-	para "繼續賣力發電吧！"
+	para "Keep pumping the"
+	line "electricity out!"
 	done
 
 PowerPlant_MapEvents:

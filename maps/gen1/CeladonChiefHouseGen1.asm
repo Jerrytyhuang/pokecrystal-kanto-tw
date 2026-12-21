@@ -15,25 +15,24 @@ CeladonChiefHouseSailorScript:
 	jumptextfaceplayer CeladonChiefHouseSailorScriptText
 
 CeladonChiefHouseChiefScriptText:
-	text "嘿嘿嘿！"
-	line "拉霸機讓錢"
-	cont "滾滾而來啊！"
+	text "Hehehe! The slots"
+	line "just reel in the"
+	cont "dough, big time!"
 	done
 
 CeladonChiefHouseRocketScriptText:
-	text "老大！"
-	para "我們剛把"
-	line "２０００隻寶可夢"
-	cont "當成拉霸獎品"
-	cont "運出去了！"
+	text "CHIEF!"
+	para "We just shipped"
+	line "2000 #MON as"
+	cont "slot prizes!"
 	done
 
 CeladonChiefHouseSailorScriptText:
-	text "別碰遊戲城的"
-	line "海報！"
-	para "海報後面"
-	line "才沒有什麼"
-	cont "祕密開關呢！"
+	text "Don't touch the"
+	line "poster at the GAME"
+	cont "CORNER!"
+	para "There's no secret"
+	line "switch behind it!"
 	done
 CeladonChiefHouseGen1_MapEvents:
 	db 0, 0 ; filler

@@ -52,97 +52,103 @@ FuchsiaCityG1PokeCenterSign:
 	jumpstd PokecenterSignScript
 
 FuchsiaCityG1Youngster1ScriptText:
-	text "你玩過狩獵遊戲"
-	line "了嗎？有些寶可夢"
-	cont "只能在那裡抓到。"
+	text "Did you try the"
+	line "SAFARI GAME? Some"
+	cont "#MON can only"
+	cont "be caught there."
 	done
 
 FuchsiaCityG1GamblerScriptText:
-	text "狩獵地帶的入口"
-	line "前面有個動物園。"
-	para "後面就是抓寶可夢"
-	line "的狩獵遊戲。"
+	text "SAFARI ZONE has a"
+	line "zoo in front of"
+	cont "the entrance."
+	para "Out back is the"
+	line "SAFARI GAME for"
+	cont "catching #MON."
 	done
 
 FuchsiaCityG1ErikScriptText:
-	text "阿誠：沙拉"
-	line "在哪裡？我說好"
-	cont "要在這裡等她的。"
+	text "ERIK: Where's"
+	line "SARA? I said I'd"
+	cont "meet her here."
 	done
 
 FuchsiaCityG1Youngster2ScriptText:
-	text "那裡面的"
-	line "精靈球，"
-	cont "其實是寶可夢喔。"
+	text "That item ball in"
+	line "there is really a"
+	cont "#MON."
 	done
 
 FuchsiaCityG1PokemonScriptText:
-	text "！"
+	text "!"
 	done
 
 FuchsiaCityG1SignText:
-	text "淺紅市"
-	line "看吧！"
-	cont "這就是熱情的粉紅！"
+	text "FUCHSIA CITY"
+	line "Behold! It's"
+	cont "Passion Pink!"
 	done
 
 FuchsiaCityG1SafariGameSignText:
-	text "狩獵遊戲"
-	line "盡情捕捉寶可夢！"
+	text "SAFARI GAME"
+	line "#MON-U-CATCH!"
 	done
 
 FuchsiaCityG1WardensHomeSignText:
-	text "狩獵地帶"
-	line "園長的家"
+	text "SAFARI ZONE"
+	line "WARDEN's HOME"
 	done
 
 FuchsiaCityG1SafariZoneSignText:
-	text "寶可夢的樂園"
-	line "狩獵地帶"
+	text "#MON PARADISE"
+	line "SAFARI ZONE"
 	done
 
 FuchsiaCityG1GymSignText:
-	text "淺紅市寶可夢道館"
-	line "館主：阿桔"
-	para "劇毒的忍者大師！"
+	text "FUCHSIA CITY"
+	line "#MON GYM"
+	cont "LEADER: KOGA"
+	para "The Poisonous"
+	line "Ninja Master!"
 	done
 
 FuchsiaCityG1ChanseySignText:
-	text "名稱：吉利蛋"
-	para "能不能抓到"
-	line "全憑運氣。"
+	text "Name: CHANSEY"
+	para "Catching one is"
+	line "all up to chance."
 	done
 
 FuchsiaCityG1VoltorbSignText:
-	text "名稱：霹靂電球"
-	para "簡直就是"
-	line "精靈球的翻版。"
+	text "Name: VOLTORB"
+	para "The very image of"
+	line "a # BALL."
 	done
 
 FuchsiaCityG1KangaskhanSignText:
-	text "名稱：袋獸"
-	para "把孩子放在"
-	line "肚子的袋子裡"
-	cont "養育的母親"
-	cont "寶可夢。"
+	text "Name: KANGASKHAN"
+	para "A maternal #MON"
+	line "that raises its"
+	cont "young in a pouch"
+	cont "on its belly."
 	done
 
 FuchsiaCityG1SlowpokeSignText:
-	text "名稱：呆呆獸"
-	para "友善又"
-	line "動作緩慢。"
+	text "Name: SLOWPOKE"
+	para "Friendly and very"
+	line "slow moving."
 	done
 
 FuchsiaCityG1LaprasSignText:
-	text "名稱：拉普拉斯"
-	para "又稱為"
-	line "海之王者。"
+	text "Name: LAPRAS"
+	para "A.K.A. the king"
+	line "of the seas."
 	done
 
 FuchsiaCityG1FossilSignText:
-	text "名稱：菊石獸"
-	para "用化石復活的"
-	line "寶可夢。"
+	text "Name: OMANYTE"
+	para "A #MON that"
+	line "was resurrected"
+	cont "from a fossil."
 	done
 FuchsiaCityGen1_MapEvents:
 	db 0, 0 ; filler

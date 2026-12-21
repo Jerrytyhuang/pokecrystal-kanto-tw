@@ -16,15 +16,17 @@ Route10PokecenterG1FisherScript:
 	jumptextfaceplayer Route10PokecenterG1FisherScriptText
 
 Route10PokecenterG1GentlemanScriptText:
-	text "寶可夢的屬性"
-	line "會讓牠們對某些屬性"
-	cont "比較強，對另一些"
-	cont "比較弱！"
+	text "The element types"
+	line "of #MON make"
+	cont "them stronger"
+	cont "than some types"
+	cont "and weaker than"
+	cont "others!"
 	done
 
 Route10PokecenterG1FisherScriptText:
-	text "我把沒用的金珠"
-	line "賣了５０００元！"
+	text "I sold a useless"
+	line "NUGGET for ¥5000!"
 	done
 Route10Pokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

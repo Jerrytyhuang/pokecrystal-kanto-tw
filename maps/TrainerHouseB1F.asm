@@ -110,55 +110,61 @@ Movement_TrainerHouseTurnBack:
 	step_end
 
 TrainerHouseB1FIntroText:
-	text "您好，歡迎來到"
-	line "我們的對戰場。"
+	text "Hi. Welcome to our"
+	line "TRAINING HALL."
 
-	para "您每天可以和一位"
-	line "訓練家進行對戰。"
+	para "You may battle a"
+	line "trainer once per"
+	cont "day."
 	done
 
 TrainerHouseB1FYourOpponentIsText:
-	text "今天的對手是"
-	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text " is your"
+	line "opponent today."
 	done
 
 TrainerHouseB1FAskWantToBattleText:
-	text "請問您要進行對戰"
-	line "嗎？"
+	text "Would you like to"
+	line "battle?"
 	done
 
 TrainerHouseB1FGoRightInText:
-	text "請直接往裡走。"
+	text "Please go right"
+	line "through."
 
-	para "現在就能馬上開始"
-	line "對戰。"
+	para "You may begin"
+	line "right away."
 	done
 
 TrainerHouseB1FPleaseComeAgainText:
-	text "抱歉，只有準備"
-	line "進行對戰的訓練家"
-	cont "才能進入。"
+	text "Sorry. Only those"
+	line "trainers who will"
+
+	para "be battling are"
+	line "allowed to go in."
 	done
 
 TrainerHouseB1FSecondChallengeDeniedText:
-	text "非常抱歉，這已經"
-	line "是您今天第二次"
-	cont "挑戰了。"
+	text "I'm sorry."
+	line "This would be your"
 
-	para "每天僅限入場一次"
-	line "喔。"
+	para "second time today."
+	line "You're permitted"
+
+	para "to enter just once"
+	line "a day."
 	done
 
 TrainerHouseB1FCalBeatenText:
-	text "我輸了……"
-	line "可惡……"
+	text "I lost…"
+	line "Darn…"
 	done
 
 TrainerHouseB1FCalBeforeText:
-	text "我是特地遠道而來"
-	line "想和你對戰的。"
+	text "I traveled out"
+	line "here just so I"
+	cont "could battle you."
 	done
 
 TrainerHouseB1F_MapEvents:

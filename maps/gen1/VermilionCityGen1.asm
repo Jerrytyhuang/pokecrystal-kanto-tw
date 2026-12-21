@@ -146,131 +146,149 @@ VermilionCityG1HarborSign:
 
 
 VermilionCityG1BeautyScriptText:
-	text "我們很注意環境污染"
-	line "喔！"
-	para "聽說臭泥會在有毒的"
-	line "污泥裡繁殖！"
+	text "We're careful"
+	line "about pollution!"
+	para "We've heard GRIMER"
+	line "multiplies in"
+	cont "toxic sludge!"
 	done
 
 VermilionCityG1Gambler2ScriptText:
-	text "我要在這塊地上蓋房"
-	line "子。"
-	para "我的寶可夢正在幫忙"
-	line "把地踩平。"
+	text "I'm putting up a"
+	line "building on this"
+	cont "plot of land."
+	para "My #MON is"
+	line "tamping the land."
 	done
 
 VermilionCityG1Sailor2ScriptText:
-	text "聖特安努號是有名的"
-	line "豪華郵輪。"
-	para "我們每年會來枯葉市"
-	line "一次。"
+	text "S.S.ANNE is a"
+	line "famous luxury"
+	cont "cruise ship."
+	para "We visit VERMILION"
+	line "once a year."
 	done
 
 VermilionCityG1SignText:
-	text "枯葉市"
-	line "夕陽映照的港口"
+	text "VERMILION CITY"
+	line "The Port of"
+	cont "Exquisite Sunsets"
 	done
 
 VermilionCityG1NoticeSignText:
-	text "注意！"
-	para "１２號道路可能被一隻"
-	line "正在睡覺的寶可夢擋"
-	cont "住了。"
-	para "請經由岩山隧道繞道"
-	line "前往紫苑鎮。"
-	para "枯葉市警察局"
+	text "NOTICE!"
+	para "ROUTE 12 may be"
+	line "blocked off by a"
+	cont "sleeping #MON."
+	para "Detour through"
+	line "ROCK TUNNEL to"
+	cont "LAVENDER TOWN."
+	para "VERMILION POLICE"
 	done
 
 VermilionCityG1FanClubSignText:
-	text "寶可夢愛好者俱樂部"
-	line "歡迎所有寶可夢迷！"
+	text "#MON FAN CLUB"
+	line "All #MON fans"
+	cont "welcome!"
 	done
 
 VermilionCityG1GymSignText:
-	text "枯葉市寶可夢道館"
-	line "館主：馬志士"
-	para "閃電美國人！"
+	text "VERMILION CITY"
+	line "#MON GYM"
+	cont "LEADER: LT.SURGE"
+	para "The Lightning"
+	line "American!"
 	done
 
 VermilionCityG1HarborSignText:
-	text "枯葉港"
+	text "VERMILION HARBOR"
 	done
 
 VermilionCityG1WelcomeText:
-	text "歡迎搭乘聖特安努號"
-	line "！"
+	text "Welcome to S.S."
+	line "ANNE!"
 	done
 
 VermilionCityG1FlashedTicketText:
-	text "<PLAYER>出示了"
-	line "船票！"
-	para "太好了！歡迎搭乘聖"
-	line "特安努號！"
+	text "<PLAYER> flashed"
+	line "the S.S.TICKET!"
+	para "Great! Welcome to"
+	line "S.S.ANNE!"
 	done
 
 VermilionCityG1NoTicketText:
-	text "<PLAYER>沒有"
-	line "船票。"
-	para "不好意思！"
-	para "沒有船票是不能上船"
-	line "的。"
+	text "<PLAYER> doesn't"
+	line "have the needed"
+	cont "S.S.TICKET."
+	para "Sorry!"
+	para "You need a ticket"
+	line "to get aboard."
 	done
 
 VermilionCityG1ShipSailedText:
-	text "船已經開走了。"
+	text "The ship set sail."
 	done
 
 VermilionCityG1Gambler1Text:
-	text "你看到停在港口的聖"
-	line "特安努號了嗎？"
+	text "Did you see S.S."
+	line "ANNE moored in the"
+	cont "harbor?"
 	done
 
 VermilionCityG1Gambler1LeftText:
-	text "聖特安努號已經出航"
-	line "了啊！"
-	para "大概一年後才會回來"
-	line "吧。"
+	text "So, S.S.ANNE has"
+	line "departed!"
+	para "She'll be back in"
+	line "about a year."
 	done
 
 VermilionCityG1MachopText:
-	text "腕力：咕喔！"
-	line "咕咕喔！"
+	text "MACHOP: Guoh!"
+	line "Gogogoh!"
 	done
 
 VermilionCityG1MachopStompText:
-	text "腕力正在把地面踩平"
-	line "。"
+	text "A MACHOP is"
+	line "stomping the land"
+	cont "flat."
 	done
 
 VermilionCityG1JennyText:
-	text "我剛抓到一隻老是在"
-	line "搗蛋的傑尼龜。"
-	para "我想牠需要一位好訓"
-	line "練家來好好管教。"
+	text "I just caught a"
+	line "SQUIRTLE that was"
+	cont "always getting"
+	cont "into mischief."
+	para "I think it needs a"
+	line "good trainer to"
+	cont "set it straight."
 	done
 
 VermilionCityG1JennyOfferText:
-	text "你有橘色徽章！？"
-	para "你一定是位很厲害的"
-	line "訓練家！"
-	para "我剛抓到一隻老是在"
-	line "搗蛋的傑尼龜。"
-	para "你願意好好照顧牠嗎"
-	line "？"
+	text "You have the"
+	line "THUNDERBADGE!?"
+	para "You must be a good"
+	line "trainer!"
+	para "I just caught a"
+	line "SQUIRTLE that was"
+	cont "always getting"
+	cont "into mischief."
+	para "Would you take"
+	line "good care of it?"
 	done
 
 VermilionCityG1JennyTakeText:
-	text "好！請好好對待傑尼"
-	line "龜！"
+	text "OK! Please treat"
+	line "SQUIRTLE right!"
 	done
 
 VermilionCityG1JennyNoText:
-	text "唉……那我該怎麼辦才"
-	line "好？"
+	text "Oh... What am I to"
+	line "do now?"
 	done
 
 VermilionCityG1JennyHowText:
-	text "傑尼龜過得好嗎？"
+	text "How is SQUIRTLE"
+	line "doing?"
 	done
 VermilionCityGen1_MapEvents:
 	db 0, 0 ; filler

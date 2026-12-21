@@ -14,15 +14,18 @@ IlexForestAzaleaGateGrannyScript:
 	jumptextfaceplayer IlexForestAzaleaGateGrannyText
 
 IlexForestAzaleaGateOfficerText:
-	text "櫟樹林很大，"
-	line "要小心！"
-	cont "別迷路了。"
+	text "ILEX FOREST is"
+	line "big. Be careful!"
+	cont "Don't get lost."
 	done
 
 IlexForestAzaleaGateGrannyText:
-	text "這座森林有"
-	line "守護神在看守著。"
-	para "可別調皮搗蛋喔！"
+	text "The FOREST is"
+	line "watched over by"
+	cont "its protector."
+
+	para "Stay out of"
+	line "mischief!"
 	done
 
 IlexForestAzaleaGate_MapEvents:

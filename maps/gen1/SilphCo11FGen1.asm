@@ -129,121 +129,125 @@ SilphCo11FG1Door1Script:
 
 
 SilphCo11FG1BeautyScriptText:
-	text "秘書：謝謝你"
-	line "救了我們"
-	cont "大家！"
-	para "我們都很佩服"
-	line "你的勇氣。"
+	text "SECRETARY: Thank"
+	line "you for saving us!"
+	para "We all admire your"
+	line "courage."
 	done
 
 TrainerSilphCo11FG1BSeenText:
-	text "站住！你跟"
-	line "老大有約嗎？"
+	text "Stop! Do you have"
+	line "an appointment"
+	cont "with my BOSS?"
 	done
 
 TrainerSilphCo11FG1BBeatenText:
-	text "嘎啊！"
-	line "被打垮了！"
+	text "Gaah! Demolished!"
 	done
 
 TrainerSilphCo11FG1BAfterText:
-	text "小心點，"
-	line "老大喜歡"
-	cont "強悍的寶可夢！"
+	text "Watch your step,"
+	line "my BOSS likes his"
+	cont "#MON tough!"
 	done
 
 SilphCo11FG1PresidentText:
-	text "社長：謝謝你"
-	line "拯救了西爾佛！"
-	para "你在我們危急時"
-	line "救了我們，"
-	cont "我永遠不會忘記！"
-	para "我一定要"
-	line "好好答謝你！"
-	para "我很有錢，"
-	line "什麼都可以"
-	cont "給你！"
-	para "來，這個"
-	line "應該可以吧！"
+	text "PRESIDENT: Thank"
+	line "you for saving"
+	cont "SILPH!"
+	para "I will never"
+	line "forget you saved"
+	cont "us in our moment"
+	cont "of peril!"
+	para "I have to thank"
+	line "you in some way!"
+	para "Because I am rich,"
+	line "I can give you"
+	cont "anything!"
+	para "Here, maybe this"
+	line "will do!"
 	done
 
 SilphCo11FG1MasterBallText:
-	text "社長：那可是"
-	line "在哪裡都"
-	cont "買不到的喔！"
-	para "這是我們秘密的"
-	line "大師球試作品！"
-	para "不管什麼寶可夢"
-	line "都一定抓得到！"
-	para "不過使用的時候"
-	line "要低調一點喔。"
+	text "PRESIDENT: You"
+	line "can't buy that"
+	cont "anywhere!"
+	para "It's our secret"
+	line "prototype MASTER"
+	cont "BALL!"
+	para "It will catch any"
+	line "#MON without"
+	cont "fail!"
+	para "You should be"
+	line "quiet about using"
+	cont "it, though."
 	done
 
 SilphCo11FG1JJText1:
-	text "給我站住，"
-	line "臭小鬼！"
+	text "Hold it right"
+	line "there, brat!"
 	done
 
 SilphCo11FG1JJText2:
-	text "我們老大"
-	line "正在開會！"
-	para "你最好"
-	line "別去打擾他！"
+	text "Our BOSS is in a"
+	line "meeting!"
+	para "You'd better not"
+	line "disturb him!"
 	done
 
 SilphCo11FG1JJText3:
-	text "又是"
-	line "這樣……"
+	text "Like always..."
 	prompt
 
 SilphCo11FG1JJText4:
-	text "火箭隊"
-	line "以光速"
-	cont "飛走了！"
-	para "又來了……"
+	text "TEAM ROCKET, blast"
+	line "off at the speed"
+	cont "of light!"
+	para "Again..."
 	done
 
 SilphCo11FG1GiovanniText:
-	text "啊，<PLAYER>！"
-	line "我們又見面了！"
-	para "我正在跟社長"
-	line "討論一項"
-	cont "重要的生意。"
-	para "大人的事"
-	line "小孩子別插手……"
-	para "否則，就讓你"
-	line "嘗嘗痛苦的滋味！"
+	text "Ah, <PLAYER>! So we"
+	line "meet again!"
+	para "The PRESIDENT and"
+	line "I are discussing a"
+	cont "vital business"
+	cont "proposition."
+	para "Keep your nose out"
+	line "of grown-up"
+	cont "matters..."
+	para "or, experience a"
+	line "world of pain!"
 	done
 
 SilphCo11FG1GiovanniWinText:
-	text "啊啊！！"
-	line "我又輸了！？"
+	text "Arrgh!! I lost"
+	line "again!?"
 	prompt
 
 SilphCo11FG1GiovanniAfterText:
-	text "可惡！"
-	line "你毀了我們"
-	cont "對西爾佛的計畫！"
-	para "但是，火箭隊"
-	line "絕對不會倒下！"
-	para "<PLAYER>！"
-	line "別忘了，所有的"
-	cont "寶可夢都是為了"
-	cont "火箭隊而存在的！"
-	para "我得走了，"
-	line "但我一定會"
-	cont "回來的！"
+	text "Blast it all! You"
+	line "ruined our plans"
+	cont "for SILPH!"
+	para "But, TEAM ROCKET"
+	line "will never fall!"
+	para "<PLAYER>! Never"
+	line "forget that all"
+	cont "#MON exist for"
+	cont "TEAM ROCKET!"
+	para "I must go, but I"
+	line "shall return!"
 	done
 
 SilphCo11FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo11FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo11FGen1_MapEvents:
 	db 0, 0 ; filler

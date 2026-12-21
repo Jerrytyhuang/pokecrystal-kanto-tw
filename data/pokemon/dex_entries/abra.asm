@@ -1,9 +1,10 @@
-	db "念力@" ; species name
-	dw 9, 195 ; height (dm), weight (hg)
+	db "PSI@" ; species name
+	dw 211, 430 ; height, weight
 
-	db   "會對自己施展催眠，"
-	next "因此就算在睡覺，"
-	next "只要察覺到危險，"
+	db   "It hypnotizes"
+	next "itself so that it"
+	next "can teleport away"
 
-	page "也能立刻使出"
-	next "瞬間移動逃離現場。@"
+	page "when it senses"
+	next "danger, even"
+	next "if it is asleep.@"

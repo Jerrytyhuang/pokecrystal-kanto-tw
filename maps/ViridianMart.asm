@@ -79,33 +79,35 @@ ViridianMartPlayerWalksToClerkMovement:
 	step_end
 
 ViridianMartClerkHeyText:
-	text "店員：嘿！你是從"
-	line "真新鎮來的吧？"
+	text "CLERK: Hey! You"
+	line "came from PALLET?"
 	done
 
 ViridianMartParcelQuestText:
-	text "大木博士向我們訂了"
-	line "一個包裹。"
-
-	para "你能幫我帶過去"
-	line "給他嗎？"
+	text "You know PROF.OAK,"
+	line "right? His order"
+	cont "came in."
+	para "Will you take it"
+	line "to him?"
 	done
 
 ViridianMartClerkPleaseDeliverText:
-	text "麻煩你把這個包裹"
-	line "交給大木博士！"
+	text "Okay! Say hi to"
+	line "PROF.OAK for me!"
 	done
 
 ViridianMartLassText:
-	text "這裡的道館館主"
-	line "超厲害的。"
+	text "The GYM LEADER"
+	line "here is totally"
+	cont "cool."
 	done
 
 ViridianMartCooltrainerMText:
-	text "你去過紅蓮鎮嗎？"
+	text "Have you been to"
+	line "CINNABAR?"
 
-	para "就在南邊很遠的"
-	line "一座島上。"
+	para "It's an island way"
+	line "south of here."
 	done
 
 ViridianMart_MapEvents:

@@ -148,200 +148,240 @@ BlackthornGymStatue:
 	jumpstd GymStatue2Script
 
 ClairIntroText:
-	text "我是小椿。"
+	text "I am CLAIR."
 
-	para "世界最強的"
-	line "龍屬性訓練家。"
+	para "The world's best"
+	line "dragon master."
 
-	para "就連寶可夢聯盟的"
-	line "四天王，"
-	cont "我也能不分軒輊。"
+	para "I can hold my own"
+	line "against even the"
 
-	para "這樣你還想"
-	line "挑戰我嗎？"
+	para "#MON LEAGUE's"
+	line "ELITE FOUR."
 
-	para "……好吧。"
-	line "來吧！"
+	para "Do you still want"
+	line "to take me on?"
 
-	para "身為道館館主，"
-	line "不管對手是誰，"
-	cont "我都會全力以赴！"
+	para "…Fine."
+	line "Let's do it!"
+
+	para "As a GYM LEADER,"
+	line "I will use my full"
+
+	para "power against any"
+	line "opponent!"
 	done
 
 ClairWinText:
-	text "我輸了？"
+	text "I lost?"
 
-	para "真不敢相信。"
-	line "一定是哪裡出錯了…"
+	para "I don't believe"
+	line "it. There must be"
+	cont "some mistake…"
 	done
 
 ClairText_GoToDragonsDen:
-	text "我才不承認呢。"
+	text "I won't admit"
+	line "this."
 
-	para "雖然我輸了，"
-	line "但你還沒有資格"
-	cont "挑戰寶可夢聯盟。"
+	para "I may have lost,"
+	line "but you're still"
 
-	para "對了，你去接受"
-	line "龍使的試煉吧。"
+	para "not ready for the"
+	line "#MON LEAGUE."
 
-	para "這間道館的後面"
-	line "有個叫龍穴的地方。"
+	para "I know. You should"
+	line "take the dragon"
+	cont "user challenge."
 
-	para "那裡的中央"
-	line "有一座小祠堂。"
-	cont "去那裡吧。"
+	para "Behind this GYM is"
+	line "a place called"
+	cont "DRAGON'S DEN."
 
-	para "只要你能證明自己"
-	line "沒有鬆懈，"
-	cont "我就會承認你"
+	para "There is a small"
+	line "shrine at its"
 
-	para "配得上擁有"
-	line "這枚道館徽章！"
+	para "center."
+	line "Go there."
+
+	para "If you can prove"
+	line "that you've lost"
+
+	para "your lazy ideals,"
+	line "I will recognize"
+
+	para "you as a trainer"
+	line "worthy of a GYM"
+	cont "BADGE!"
 	done
 
 ClairText_TooMuchToExpect:
-	text "怎麼了？"
+	text "What's the matter?"
 
-	para "對你來說"
-	line "太困難了嗎？"
+	para "Is it too much to"
+	line "expect of you?"
 	done
 
 BlackthornGymClairText_YouKeptMeWaiting:
-	text "讓我等很久了！"
+	text "You've kept me"
+	line "waiting!"
 
-	para "喏！拿去吧！"
+	para "Here! Take this!"
 	done
 
 BlackthornGymText_ReceivedTM24:
-	text "<PLAYER>獲得了"
-	line "招式學習器２４！"
+	text "<PLAYER> received"
+	line "TM24."
 	done
 
 BlackthornGymClairText_DescribeTM24:
-	text "裡面裝的是"
-	line "龍息。"
+	text "That contains"
+	line "DRAGONBREATH."
 
-	para "不，這跟我的口氣"
-	line "沒有任何關係。"
+	para "No, it doesn't"
+	line "have anything to"
+	cont "do with my breath."
 
-	para "不要的話，"
-	line "不拿也可以喔。"
+	para "If you don't want"
+	line "it, you don't have"
+	cont "to take it."
 	done
 
 BlackthornGymClairText_BagFull:
-	text "什麼嘛，你的包包"
-	line "裝不下了嗎？"
+	text "What is this? You"
+	line "don't have room?"
 	done
 
 BlackthornGymClairText_League:
-	text "怎麼了？"
+	text "What's the matter?"
 
-	para "你不是要去挑戰"
-	line "寶可夢聯盟嗎？"
+	para "Aren't you headed"
+	line "to the #MON"
+	cont "LEAGUE?"
 
-	para "難道你不知道"
-	line "在哪裡嗎？"
+	para "Don't you know"
+	line "where it is?"
 
-	para "從這裡回到"
-	line "若葉鎮。"
+	para "From here, go to"
+	line "NEW BARK TOWN."
 
-	para "然後往東衝浪。"
-	line "那條路非常艱險。"
+	para "Then SURF east."
+	line "The route there is"
+	cont "very tough."
 
-	para "你可不准在"
-	line "寶可夢聯盟輸掉喔！"
+	para "Don't you dare"
+	line "lose at the #-"
+	cont "MON LEAGUE!"
 
-	para "要是輸了，"
-	line "輸給你的我會"
-	cont "更不甘心的！"
+	para "If you do, I'll"
+	line "feel even worse"
 
-	para "全力以赴吧。"
+	para "about having lost"
+	line "to you!"
+
+	para "Give it every-"
+	line "thing you've got."
 	done
 
 CooltrainermPaulSeenText:
-	text "第一次跟龍屬性"
-	line "對戰嗎？"
+	text "Your first battle"
+	line "against dragons?"
 
-	para "讓我見識一下"
-	line "牠們有多強吧！"
+	para "I'll show you how"
+	line "tough they are!"
 	done
 
 CooltrainermPaulBeatenText:
-	text "我的龍寶可夢"
-	line "輸了？"
+	text "My dragon #MON"
+	line "lost?"
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "渡說他還想"
-	line "再見到你？"
-	cont "怎麼可能！"
+	text "LANCE told you"
+	line "that he'd like to"
+
+	para "see you again?"
+	line "Not a chance!"
 	done
 
 CooltrainermMikeSeenText:
-	text "我輸掉的機率？"
-	line "連百分之一都沒有！"
+	text "My chance of"
+	line "losing? Not even"
+	cont "one percent!"
 	done
 
 CooltrainermMikeBeatenText:
-	text "真奇怪。"
+	text "That's odd."
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "我現在明白自己的"
-	line "不足之處了。"
+	text "I know my short-"
+	line "comings now."
 
-	para "謝謝你讓我知道！"
+	para "Thanks for showing"
+	line "me!"
 	done
 
 CooltrainerfLolaSeenText:
-	text "龍是神聖的"
-	line "寶可夢。"
+	text "Dragons are sacred"
+	line "#MON."
 
-	para "牠們充滿了"
-	line "生命能量。"
+	para "They are full of"
+	line "life energy."
 
-	para "如果不認真點，"
-	line "你是打不贏牠們的。"
+	para "If you're not"
+	line "serious, you won't"
+
+	para "be able to beat"
+	line "them."
 	done
 
 CooltrainerfLolaBeatenText:
-	text "做得好！"
+	text "Way to go!"
 	done
 
 CooltrainerfLolaAfterBattleText:
-	text "龍屬性寶可夢"
-	line "很怕龍屬性的招式。"
+	text "Dragons are weak"
+	line "against dragon-"
+	cont "type moves."
 	done
 
 BlackthornGymGuideText:
-	text "喲！未來的冠軍！"
+	text "Yo! CHAMP in"
+	line "making!"
 
-	para "漫長的旅程，"
-	line "終於快要到終點了！"
-	cont "包在我身上！"
+	para "It's been a long"
+	line "journey, but we"
 
-	para "小椿使用的是"
-	line "神秘又神聖的"
-	cont "龍屬性寶可夢。"
+	para "are almost done!"
+	line "Count on me!"
 
-	para "要對牠們造成傷害"
-	line "可不簡單。"
+	para "CLAIR uses the"
+	line "mythical and sac-"
+	cont "red dragon-type"
+	cont "#MON."
 
-	para "不過你知道嗎，"
-	line "據說牠們很怕"
-	cont "冰屬性的招式喔。"
+	para "You can't damage"
+	line "them very easily."
+
+	para "But you know,"
+	line "they're supposed"
+
+	para "to be weak against"
+	line "ice-type moves."
 	done
 
 BlackthornGymGuideWinText:
-	text "能打贏小椿，"
-	line "你真是太棒了！"
+	text "You were great to"
+	line "beat CLAIR!"
 
-	para "接下來只剩下挑戰"
-	line "寶可夢聯盟了。"
+	para "All that's left is"
+	line "the #MON LEAGUE"
+	cont "challenge."
 
-	para "你離成為寶可夢冠軍"
-	line "只差一步了！"
+	para "You're on the way"
+	line "to becoming the"
+	cont "#MON CHAMPION!"
 	done
 
 BlackthornGym1F_MapEvents:

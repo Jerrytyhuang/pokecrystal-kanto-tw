@@ -7,7 +7,7 @@ ItemPocketNames:
 	dw .TM
 	assert_table_length NUM_ITEM_TYPES
 
-.Item: db "道具口袋@"
-.Key:  db "重要口袋@"
-.Ball: db "球類口袋@"
-.TM:   db "招式機口袋@"
+.Item: db "ITEM POCKET@"
+.Key:  db "KEY POCKET@"
+.Ball: db "BALL POCKET@"
+.TM:   db "TM POCKET@"

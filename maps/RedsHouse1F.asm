@@ -34,28 +34,26 @@ RedsHouse1FBookshelf:
 	jumpstd PictureBookshelfScript
 
 RedsMomBeforeText:
-	text "媽媽：對了。"
-	line "電視上也說，"
-	para "男孩總有一天"
-	line "要離家。"
-
-	para "隔壁的大木博士"
-	line "正在找你呢。"
+	text "MOM: Right. All"
+	line "boys leave home"
+	cont "some day. It said"
+	cont "so on TV."
+	para "PROF.OAK, next"
+	line "door, is looking"
+	cont "for you."
 	done
 
 RedsMomAfterText:
-	text "媽媽：<PLAYER>，"
-	line "要加油喔。"
-
-	para "你的皮卡丘看起來"
-	line "也充滿精神！"
+	text "MOM: Do your best,"
+	line "<PLAYER>!"
+	para "Your PIKACHU looks"
+	line "full of energy!"
 	done
 
 RedsHouse1FTVText:
-	text "有些節目是城都地區"
-	line "看不到的……"
-
-	para "先出門比較重要！"
+	text "They have programs"
+	line "that aren't shown"
+	cont "in JOHTO…"
 	done
 
 RedsHouse1F_MapEvents:

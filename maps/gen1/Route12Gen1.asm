@@ -83,149 +83,153 @@ Route12G1SnorlaxScript:
 
 
 TrainerRoute12G1ASeenText:
-	text "好耶！"
-	line "有魚上鉤了！"
+	text "Yeah! I got a"
+	line "bite, here!"
 	done
 
 TrainerRoute12G1ABeatenText:
-	text "嘖！"
-	line "只是小魚！"
+	text "Tch!"
+	line "Just a small fry!"
 	done
 
 TrainerRoute12G1AAfterText:
-	text "等等！"
-	line "我的釣線"
-	cont "卡住了！"
+	text "Hang on! My line's"
+	line "snagged!"
 	done
 
 TrainerRoute12G1BSeenText:
-	text "要有耐心！"
-	line "釣魚就是"
-	cont "等待的遊戲！"
+	text "Be patient!"
+	line "Fishing is a"
+	cont "waiting game!"
 	done
 
 TrainerRoute12G1BBeatenText:
-	text "那隻"
-	line "跑掉了！"
+	text "That"
+	line "one got away!"
 	done
 
 TrainerRoute12G1BAfterText:
-	text "要是有更好的"
-	line "釣竿，我就能釣到"
-	cont "更好的寶可夢！"
+	text "With a better ROD,"
+	line "I could catch"
+	cont "better #MON!"
 	done
 
 TrainerRoute12G1CSeenText:
-	text "你有找到"
-	line "月之石嗎？"
+	text "Have you found a"
+	line "MOON STONE?"
 	done
 
 TrainerRoute12G1CBeatenText:
-	text "嗚！"
+	text "Oww!"
 	done
 
 TrainerRoute12G1CAfterText:
-	text "我本來可以用"
-	line "月之石讓寶可夢"
-	cont "進化的！"
+	text "I could have made"
+	line "my #MON evolve"
+	cont "with MOON STONE!"
 	done
 
 TrainerRoute12G1DSeenText:
-	text "電是我的"
-	line "專長！"
+	text "Electricity is my"
+	line "specialty!"
 	done
 
 TrainerRoute12G1DBeatenText:
-	text "斷電了！"
+	text "Unplugged!"
 	done
 
 TrainerRoute12G1DAfterText:
-	text "水會導電，"
-	line "所以要用電擊"
-	cont "對付海裡的寶可夢！"
+	text "Water conducts"
+	line "electricity, so"
+	cont "you should zap sea"
+	cont "#MON!"
 	done
 
 TrainerRoute12G1ESeenText:
-	text "釣魚狂人"
-	line "對上寶可夢小子！"
+	text "The FISHING FOOL"
+	line "vs. #MON KID!"
 	done
 
 TrainerRoute12G1EBeatenText:
-	text "太強"
-	line "了！"
+	text "Too"
+	line "much!"
 	done
 
 TrainerRoute12G1EAfterText:
-	text "寶可夢我輸給你，"
-	line "但我很會釣魚！"
+	text "You beat me at"
+	line "#MON, but I'm"
+	cont "good at fishing!"
 	done
 
 TrainerRoute12G1FSeenText:
-	text "我寧願"
-	line "去工作！"
+	text "I'd rather be"
+	line "working!"
 	done
 
 TrainerRoute12G1FBeatenText:
-	text "真"
-	line "不容易……"
+	text "It's"
+	line "not easy..."
 	done
 
 TrainerRoute12G1FAfterText:
-	text "沒關係，"
-	line "我已經"
-	cont "不在乎輸贏了。"
+	text "It's all right."
+	line "Losing doesn't bug"
+	cont "me anymore."
 	done
 
 TrainerRoute12G1GSeenText:
-	text "你永遠不知道"
-	line "會釣到什麼！"
+	text "You never know"
+	line "what you could"
+	cont "catch!"
 	done
 
 TrainerRoute12G1GBeatenText:
-	text "跑掉"
-	line "了！"
+	text "Lost"
+	line "it!"
 	done
 
 TrainerRoute12G1GAfterText:
-	text "我一直釣到"
-	line "鯉魚王，"
-	cont "可是牠們好弱！"
+	text "I catch MAGIKARP"
+	line "all the time, but"
+	cont "they're so weak!"
 	done
 
 Route12G1SignText:
-	text "１２號道路"
-	line "往北是紫苑鎮"
+	text "ROUTE 12"
+	line "North to LAVENDER"
 	done
 
 Route12G1SportFishingSignText:
-	text "運動釣魚區"
+	text "SPORT FISHING AREA"
 	done
 
 Route12G1SnorlaxText:
-	text "有隻睡著的寶可夢"
-	line "擋住了去路！"
+	text "A sleeping #MON"
+	line "blocks the way!"
 	done
 
 Route12G1FluteAskText:
-	text "要吹寶可夢之笛嗎？"
+	text "Play the #"
+	line "FLUTE?"
 	done
 
 Route12G1FlutePlayText:
-	text "<PLAYER>吹起了"
-	line "寶可夢之笛！"
+	text "<PLAYER> played the"
+	line "# FLUTE!"
 	done
 
 Route12G1WokeUpText:
-	text "卡比獸醒了！"
-	para "牠氣沖沖地"
-	line "攻擊過來了！"
+	text "SNORLAX woke up!"
+	para "It attacked in a"
+	line "grumpy rage!"
 	done
 
 Route12G1CalmedText:
-	text "卡比獸冷靜"
-	line "下來了！"
-	para "牠打了個大呵欠，"
-	line "回山上去了！"
+	text "SNORLAX calmed"
+	line "down!"
+	para "With a big yawn,"
+	line "it returned to the"
+	cont "mountains!"
 	done
 Route12Gen1_MapEvents:
 	db 0, 0 ; filler

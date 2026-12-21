@@ -323,163 +323,179 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "我最喜歡寶可夢了"
-	line "！"
+	text "I love #MON!"
 
-	para "這就是我開始收集"
-	line "、也會一直收集"
-	cont "寶可夢的原因！"
+	para "That's why I"
+	line "started--and why"
+
+	para "I'll keep on col-"
+	line "lecting #MON!"
 	done
 
 PokemaniacBenBeatenText:
-	text "你怎麼能這樣對我"
-	line "？"
+	text "How could you do"
+	line "this to me?"
 	done
 
 PokemaniacBenAfterBattleText:
-	text "除了寶可夢之外，"
-	line "我還喜歡什麼呢？"
+	text "What else do I"
+	line "like besides"
+	cont "#MON?"
 
-	para "廣播裡的胡桃呀。"
-	line "她一定很可愛！"
+	para "MARY on the radio."
+	line "I bet she's cute!"
 	done
 
 PokemaniacBrentSeenText:
-	text "嘿！你有沒有什麼"
-	line "稀有的寶可夢啊？"
+	text "Hey! Do you have"
+	line "any rare #MON?"
 	done
 
 PokemaniacBrentBeatenText:
-	text "喔，我可憐的寶貝"
-	line "寶可夢們！"
+	text "Oh, my poor #-"
+	line "MON! Darlings!"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "只要能擁有一隻"
-	line "稀有的寶可夢，我"
-	cont "就心滿意足了。"
+	text "I'd be happy just"
+	line "to own a single"
+	cont "rare #MON."
 	done
 
 PokemaniacRonSeenText:
-	text "你聽聽看嘛！"
+	text "Would you get"
+	line "this?"
 
-	para "有個叫<RIVAL>的"
-	line "傢伙竟然嘲笑我的"
-	cont "寶可夢！"
+	para "Some <RIVAL> guy"
+	line "made fun of my"
+	cont "#MON!"
 
-	para "可惡！我的寶可夢"
-	line "明明很棒啊！"
+	para "Darn it! My #-"
+	line "MON's great!"
 	done
 
 PokemaniacRonBeatenText:
-	text "我的尼多王表現得"
-	line "挺不錯的嘛！"
+	text "My NIDOKING did"
+	line "pretty right on!"
 	done
 
 PokemaniacRonAfterBattleText:
-	text "每個人喜歡不同"
-	line "類型的寶可夢，這"
-	cont "並沒有錯。"
+	text "It's okay for"
+	line "people to like"
 
-	para "寶可夢並不是只要"
-	line "擁有最強的那隻"
-	cont "就好了。"
+	para "different types"
+	line "of #MON."
+
+	para "#MON isn't just"
+	line "about having the"
+	cont "most powerful one."
 	done
 
 FisherMarvinSeenText:
-	text "我最近陷入低潮了"
-	line "。"
+	text "I'm in a slump."
 
-	para "也許是釣具的問題"
-	line "吧。"
+	para "Maybe it's the"
+	line "gear I'm using."
 
-	para "來場對戰轉換一下"
-	line "心情吧！"
+	para "Let's battle for a"
+	line "change of pace!"
 	done
 
 FisherMarvinBeatenText:
-	text "雖然輸了，但心情"
-	line "還是變好多了。"
+	text "I lost, but I feel"
+	line "better anyway."
 	done
 
 FisherMarvinAfterBattleText:
-	text "鋼鐵做的誘餌球"
-	line "最適合拿來收服"
-	cont "釣上來的寶可夢。"
+	text "KURT's LURE BALL"
+	line "is the best for"
 
-	para "效果比高級球還要"
-	line "好得多喔。"
+	para "catching hooked"
+	line "#MON."
+
+	para "It's much more"
+	line "effective than a"
+	cont "ULTRA BALL."
 	done
 
 CamperSpencerSeenText:
-	text "跟寶可夢一起可以"
-	line "做這麼多事，真是"
-	cont "超級好玩的！"
+	text "I can do so much"
+	line "with my #MON--"
+	cont "it's super-fun!"
 	done
 
 CamperSpencerBeatenText:
-	text "輸掉一點都不好玩"
-	line "……"
+	text "Losing isn't fun"
+	line "at all…"
 	done
 
 CamperSpencerAfterBattleText:
-	text "憤怒之湖到底發生"
-	line "什麼事了？"
+	text "What is going on"
+	line "at LAKE OF RAGE?"
 
-	para "我們原本打算去"
-	line "那裡露營的呢。"
+	para "We were planning"
+	line "to camp there."
 	done
 
 PicnickerTiffanySeenText:
-	text "你也要去憤怒之湖"
-	line "嗎？"
+	text "Are you going to"
+	line "LAKE OF RAGE too?"
 
-	para "先一起玩一下吧！"
+	para "Let's play for a "
+	line "little while!"
 	done
 
 PicnickerTiffanyBeatenText:
-	text "哎呀，玩過頭了！"
+	text "I played too much!"
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "我正在跟寶可夢"
-	line "一起野餐喔。"
+	text "I'm having a pic-"
+	line "nic with #MON."
 
-	para "要加入我們嗎？"
+	para "Won't you join us?"
 	done
 
 PicnickerTiffanyClefairyText:
-	text "我的皮皮是不是"
-	line "全世界最可愛的"
-	cont "寶可夢呢？"
+	text "Isn't my CLEFAIRY"
+	line "just the most"
+	cont "adorable thing?"
 	done
 
 Route43Sign1Text:
-	text "43號道路"
+	text "ROUTE 43"
 
-	para "憤怒之湖 － 卡吉鎮"
+	para "LAKE OF RAGE -"
+	line "MAHOGANY TOWN"
 	done
 
 Route43Sign2Text:
-	text "43號道路"
+	text "ROUTE 43"
 
-	para "憤怒之湖 － 卡吉鎮"
+	para "LAKE OF RAGE -"
+	line "MAHOGANY TOWN"
 	done
 
 Route43TrainerTipsText:
-	text "訓練家小知識"
+	text "TRAINER TIPS"
 
-	para "所有寶可夢依據"
-	line "屬性不同，各有"
-	cont "優缺點。"
+	para "All #MON have"
+	line "pros and cons"
 
-	para "如果屬性不同，"
-	line "等級較高的寶可夢"
-	cont "也可能會輸掉。"
+	para "depending on their"
+	line "types."
 
-	para "記住哪些屬性對"
-	line "自己寶可夢有利或"
-	cont "不利吧。"
+	para "If their types"
+	line "differ, a higher-"
+
+	para "level #MON may"
+	line "lose in battle."
+
+	para "Learn which types"
+	line "are strong and"
+
+	para "weak against your"
+	line "#MON's type."
 	done
 
 Route43_MapEvents:

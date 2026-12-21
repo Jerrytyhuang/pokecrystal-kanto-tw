@@ -1,10 +1,10 @@
-	db "黑暗@" ; species name
-	dw 5, 21 ; height (dm), weight (hg)
+	db "DARKNESS@" ; species name
+	dw 108, 50 ; height, weight
 
-	db   "會把找到的任何"
-	next "閃亮物品藏在秘密"
-	next "的藏身處裡面。"
+	db   "It hides any shiny"
+	next "object it finds in"
+	next "a secret location."
 
-	page "黑暗鴉與喵喵之間"
-	next "常常會互相洗劫"
-	next "對方的寶藏庫。@"
+	page "MURKROW and"
+	next "MEOWTH loot one"
+	next "another's stashes.@"

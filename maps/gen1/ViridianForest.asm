@@ -86,140 +86,148 @@ ViridianForestLeavingSign:
 	jumptext VFLeavingSignText
 
 VFYoungster1Text:
-	text "我跟朋友們"
-	line "一起來的！"
-	para "他們都在這裡"
-	line "進行寶可夢對戰！"
+	text "I came here with"
+	line "some friends!"
+	para "They're out for"
+	line "#MON fights!"
 	done
 
 VFBugCatcher1SeenText:
-	text "嘿！你有寶可夢！"
-	line "來吧！"
-	cont "我們來對戰！"
+	text "Hey! You have"
+	line "#MON! Come on!"
+	cont "Let's battle 'em!"
 	done
 
 VFBugCatcher1BeatenText:
-	text "不會吧！"
-	line "綠毛蟲不行啦！"
+	text "No! CATERPIE can't"
+	line "cut it!"
 	done
 
 VFBugCatcher1AfterText:
-	text "噓！你會把"
-	line "蟲子嚇跑啦！"
+	text "Ssh! You'll scare"
+	line "the bugs away!"
 	done
 
 VFBugCatcher2SeenText:
-	text "喲！當寶可夢"
-	line "訓練家可不能"
-	cont "偷懶喔！"
+	text "Yo! You can't jam"
+	line "out if you're a"
+	cont "#MON trainer!"
 	done
 
 VFBugCatcher2BeatenText:
-	text "咦？我的寶可夢"
-	line "都倒下了！"
+	text "Huh? I ran out of"
+	line "#MON!"
 	done
 
 VFBugCatcher2AfterText:
-	text "可惡！我要去捉"
-	line "更強的寶可夢！"
+	text "Darn! I'm going to"
+	line "catch some"
+	cont "stronger ones!"
 	done
 
 VFBugCatcher3SeenText:
-	text "嘿，等一下！"
-	line "你在急什麼？"
+	text "Hey, wait up!"
+	line "What's the hurry?"
 	done
 
 VFBugCatcher3BeatenText:
-	text "我認輸！"
-	line "你很厲害嘛！"
+	text "I give! You're"
+	line "good at this!"
 	done
 
 VFBugCatcher3AfterText:
-	text "有時候在地上"
-	line "能找到道具喔！"
-	para "我正在找我"
-	line "掉的東西！"
+	text "Sometimes, you can"
+	line "find stuff on the"
+	cont "ground!"
+	para "I'm looking for"
+	line "the stuff I"
+	cont "dropped!"
 	done
 
 VFLassSeenText:
-	text "嗨，你有"
-	line "皮卡丘嗎？"
+	text "Hi, do you have a"
+	line "PIKACHU?"
 	done
 
 VFLassBeatenText:
-	text "不會吧，"
-	line "真的有？"
+	text "Oh no,"
+	line "really?"
 	done
 
 VFLassAfterText:
-	text "我找了好久，"
-	line "都沒在這裡"
-	cont "找到皮卡丘！"
+	text "I looked forever,"
+	line "but I never found"
+	cont "a PIKACHU here!"
 	done
 
 VFBugCatcher4SeenText:
-	text "我要成為最強的！"
-	line "你絕對贏不了我！"
+	text "I'm gonna be the"
+	line "best. You just"
+	cont "can't beat me!"
 	done
 
 VFBugCatcher4BeatenText:
-	text "我那麼努力……"
+	text "After all I did..."
 	done
 
 VFBugCatcher4AfterText:
-	text "鐵甲蛹很酷，"
-	line "因為牠的攻擊"
-	cont "就是防禦！"
+	text "A METAPOD is cool"
+	line "because its attack"
+	cont "is its defense!"
 	done
 
 VFYoungster2Text:
-	text "我的寶貝球"
-	line "用完了，捉不了"
-	cont "寶可夢！"
-	para "你最好多帶"
-	line "幾顆喔！"
+	text "I ran out of #"
+	line "BALLs to catch"
+	cont "#MON with!"
+	para "You should carry"
+	line "extras!"
 	done
 
 VFTrainerTips1Text:
-	text "訓練家小提示"
-	para "不想對戰的話，"
-	line "就別走進草叢！"
+	text "TRAINER TIPS"
+	para "If you want to"
+	line "avoid battles,"
+	cont "stay away from"
+	cont "grassy areas!"
 	done
 
 VFAntidoteSignText:
-	text "中毒時請用"
-	line "解毒藥！"
-	para "寶可夢商店"
-	line "有販售！"
+	text "For poison, use"
+	line "ANTIDOTE!"
+	para "Get it at #MON"
+	line "MARTs!"
 	done
 
 VFTrainerTips2Text:
-	text "訓練家小提示"
-	para "用電腦聯絡"
-	line "大木博士，"
-	cont "就能請他評價"
-	cont "你的圖鑑！"
+	text "TRAINER TIPS"
+	para "Contact PROF.OAK"
+	line "via PC to get your"
+	cont "#DEX evaluated!"
 	done
 
 VFTrainerTips3Text:
-	text "訓練家小提示"
-	para "不可以搶別人的"
-	line "寶可夢！"
-	para "只能捉野生的"
-	line "寶可夢！"
+	text "TRAINER TIPS"
+	para "No stealing of"
+	line "#MON from other"
+	cont "trainers!"
+	para "Catch only wild"
+	line "#MON!"
 	done
 
 VFTrainerTips4Text:
-	text "訓練家小提示"
-	para "捕捉前要先"
-	line "削弱寶可夢！"
-	para "牠還很有精神時"
-	line "可能會逃走！"
+	text "TRAINER TIPS"
+	para "Weaken #MON"
+	line "before attempting"
+	cont "capture!"
+	para "When healthy, they"
+	line "may escape!"
 	done
 
 VFLeavingSignText:
-	text "常磐森林出口"
-	para "前方是尼比市"
+	text "LEAVING"
+	line "VIRIDIAN FOREST"
+	para "PEWTER CITY AHEAD"
 	done
 
 ViridianForest_MapEvents:

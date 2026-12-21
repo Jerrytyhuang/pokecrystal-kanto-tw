@@ -17,26 +17,29 @@ LugiaSpeechHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakLugiaSpeechHouseGrampsText:
-	text "那是我年輕時"
-	line "發生的事。"
+	text "This happened when"
+	line "I was young."
 
-	para "天空突然一片漆黑，"
-	line "一隻巨大的飛行"
-	cont "寶可夢遮蔽了太陽。"
+	para "The sky suddenly"
+	line "turned black. A"
 
-	para "那究竟是什麼"
-	line "寶可夢呢？"
+	para "giant flying #-"
+	line "MON was blocking"
+	cont "out the sun."
 
-	para "牠長得既像鳥，"
-	line "又像一條龍。"
+	para "I wonder what that"
+	line "#MON was? "
+
+	para "It was like a bird"
+	line "and a dragon."
 	done
 
 EcruteakLugiaSpeechHouseYoungsterText:
-	text "真的有那麼巨大的"
-	line "寶可夢嗎？"
+	text "Is there really a"
+	line "#MON that big?"
 
-	para "如果真的存在，"
-	line "一定非常強大吧。"
+	para "If it exists, it"
+	line "must be powerful."
 	done
 
 EcruteakLugiaSpeechHouse_MapEvents:

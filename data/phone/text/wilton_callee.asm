@@ -1,64 +1,64 @@
 WiltonAnswerPhoneText:
-	text "你好，你打給了"
-	line "@"
+	text "Hello, you have"
+	line "reached @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，是<PLAY_G>。"
+	para "Ah, <PLAY_G>."
 	done
 
 WiltonAnswerPhoneDayText:
-	text "你好，你打給了"
-	line "@"
+	text "Hello, you have"
+	line "reached @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，是<PLAY_G>吧"
-	line "？"
+	para "Ah, <PLAY_G>, is"
+	line "it?"
 	done
 
 WiltonAnswerPhoneNiteText:
-	text "你好，你打給了"
-	line "@"
+	text "Hello, you have"
+	line "reached @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，這不是"
-	line "<PLAY_G>嗎。"
+	para "Ah, if it isn't"
+	line "<PLAY_G>."
 	done
 
 WiltonGreetText:
-	text "啊，我是@"
+	text "Ah, it's @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "現在方便嗎？"
+	para "Have you got a"
+	line "moment?"
 	done
 
 WiltonGreetDayText:
-	text "啊，我是@"
+	text "Ah, it's @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "現在方便說話嗎？"
+	para "Can you talk now?"
 	done
 
 WiltonGreetNiteText:
-	text "啊，我是@"
+	text "Ah, it's @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "抱歉這麼晚打擾你"
-	line "。"
+	para "Sorry for calling"
+	line "so late."
 	done
 
 WiltonGenericText:
-	text "你的寶可夢有長大"
-	line "一點嗎？"
+	text "Have your #MON"
+	line "grown any?"
 
-	para "我的@"
+	para "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "倒是長大了不少呢"
-	cont "。"
+	text " has"
+	line "grown quite a bit."
 	done

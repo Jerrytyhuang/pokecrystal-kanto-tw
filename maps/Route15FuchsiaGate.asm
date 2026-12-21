@@ -10,11 +10,11 @@ Route15FuchsiaGateOfficerScript:
 	jumptextfaceplayer Route15FuchsiaGateOfficerText
 
 Route15FuchsiaGateOfficerText:
-	text "你在製作寶可夢"
-	line "圖鑑嗎？"
+	text "You're working on"
+	line "a #DEX? That's"
 
-	para "真是了不起。"
-	line "別放棄，加油喔！"
+	para "really something."
+	line "Don't give up!"
 	done
 
 Route15FuchsiaGate_MapEvents:

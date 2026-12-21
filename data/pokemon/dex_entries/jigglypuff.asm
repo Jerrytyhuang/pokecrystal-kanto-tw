@@ -1,10 +1,10 @@
-	db "氣球@" ; species name
-	dw 5, 55 ; height (dm), weight (hg)
+	db "BALLOON@" ; species name
+	dw 108, 120 ; height, weight
 
-	db   "會一邊骨碌碌地"
-	next "轉動著可愛的大眼，"
-	next "一邊唱起安詳的"
+	db   "It rolls its cute"
+	next "eyes as it sings a"
+	next "soothing lullaby."
 
-	page "搖籃曲。無論是誰"
-	next "聽到這溫柔的歌聲"
-	next "都會沉沉睡去。@"
+	page "Its gentle song"
+	next "puts anyone who"
+	next "hears it to sleep.@"

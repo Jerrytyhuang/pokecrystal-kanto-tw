@@ -21,21 +21,26 @@ EcruteakMartGrannyScript:
 	jumptextfaceplayer EcruteakMartGrannyText
 
 EcruteakMartSuperNerdText:
-	text "我的伊布進化成了"
-	line "太陽伊布。"
+	text "My EEVEE evolved"
+	line "into an ESPEON."
 
-	para "但我朋友的伊布卻"
-	line "進化成了月亮伊布。"
+	para "But my friend's"
+	line "EEVEE turned into"
+	cont "an UMBREON."
 
-	para "真是奇怪，我們"
-	line "明明都用一樣的"
-	cont "方式培育伊布啊……"
+	para "I wonder why? We"
+	line "both were raising"
+
+	para "our EEVEE in the"
+	line "same way…"
 	done
 
 EcruteakMartGrannyText:
-	text "只要使用活力碎片，"
-	line "瀕死的寶可夢"
-	cont "馬上就會清醒喔。"
+	text "If you use REVIVE,"
+	line "a #MON that's"
+
+	para "fainted will wake"
+	line "right up."
 	done
 
 EcruteakMart_MapEvents:

@@ -80,61 +80,58 @@ SilphCo3FG1Door2Script:
 
 
 TrainerSilphCo3FG1ASeenText:
-	text "別來搗亂，"
-	line "小鬼！"
+	text "Quit messing with"
+	line "us, kid!"
 	done
 
 TrainerSilphCo3FG1ABeatenText:
-	text "我"
-	line "投降！"
+	text "I give up!"
 	done
 
 TrainerSilphCo3FG1AAfterText:
-	text "給你個提示？"
-	line "用萬用鑰匙"
-	cont "就能打開門！"
+	text "A hint? You can"
+	line "open doors with a"
+	cont "CARD KEY!"
 	done
 
 TrainerSilphCo3FG1BSeenText:
-	text "比起西爾佛公司，"
-	line "我更支持"
-	cont "火箭隊！"
+	text "I support TEAM"
+	line "ROCKET more than I"
+	cont "support SILPH!"
 	done
 
 TrainerSilphCo3FG1BBeatenText:
-	text "你真的"
-	line "打敗我了！"
+	text "You really got me!"
 	done
 
 TrainerSilphCo3FG1BAfterText:
-	text "哼……"
-	para "火箭隊說只要"
-	line "我幫他們，"
-	cont "就讓我研究"
-	cont "寶可夢！"
+	text "Humph..."
+	para "TEAM ROCKET said"
+	line "that if I helped"
+	cont "them, they'd let"
+	cont "me study #MON!"
 	done
 
 SilphCo3FG1SilphWorkerMScriptText:
-	text "我是西爾佛公司的"
-	line "員工。"
-	cont "我該怎麼辦？"
+	text "I work for SILPH."
+	line "What should I do?"
 	done
 
 SilphCo3FG1SilphWorkerMScriptAfterText:
-	text "<PLAYER>！"
-	line "你和你的"
-	cont "寶可夢救了我們！"
+	text "<PLAYER>! You and"
+	line "your #MON saved"
+	cont "us!"
 	done
 
 SilphCo3FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo3FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo3FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "火鼠@" ; species name
-	dw 5, 79 ; height (dm), weight (hg)
+	db "FIRE MOUSE@" ; species name
+	dw 108, 170 ; height, weight
 
-	db   "生氣的時候，"
-	next "從背部噴出的火焰"
-	next "會燃燒得最為猛烈。"
+	db   "The fire that"
+	next "spouts from its"
+	next "back burns hottest"
 
-	page "熊熊竄起的火勢"
-	next "能夠用來威嚇並"
-	next "逼退敵人。@"
+	page "when it is angry."
+	next "The flaring flames"
+	next "intimidate foes.@"

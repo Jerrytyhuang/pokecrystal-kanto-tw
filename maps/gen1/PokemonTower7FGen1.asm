@@ -70,46 +70,50 @@ PokemonTower7FG1FujiScript:
 
 
 PokemonTower7FG1StopText:
-	text "站住！"
+	text "Stop!"
 	done
 
 PokemonTower7FG1GrampaText:
-	text "這個老爺爺"
-	line "想跟我們抱怨，"
-	cont "所以我們正在"
-	cont "好好教訓他。"
-	para "識相的話就"
-	line "快點消失，"
-	cont "不然就準備戰鬥吧！"
+	text "This old man came"
+	line "to complain, so"
+	cont "we're setting him"
+	cont "straight."
+	para "If you know what's"
+	line "good, make"
+	cont "yourself scarce,"
+	cont "or fight!"
 	done
 
 PokemonTower7FG1RegretText:
-	text "你會"
-	line "後悔的！"
+	text "You'll regret"
+	line "this!"
 	prompt
 
 PokemonTower7FG1BlastOffText:
-	text "火箭隊又要"
-	line "飛到天邊去了～！"
+	text "TEAM ROCKET is"
+	line "blasting off"
+	cont "again!"
 	done
 
 PokemonTower7FG1FujiText:
-	text "富士老人：咦？"
-	line "你是來救我的嗎？"
-	para "謝謝你。不過，"
-	line "我是自己"
-	cont "來這裡的。"
-	para "我是來安撫"
-	line "卡拉卡拉媽媽的"
-	cont "靈魂的。"
-	para "我想嘎啦嘎啦的"
-	line "靈魂已經前往"
-	cont "另一個世界了。"
-	para "謝謝你的"
-	line "關心！"
-	para "跟我一起"
-	line "到我家吧，就在"
-	cont "這座塔的山腳下。"
+	text "MR.FUJI: Heh? You"
+	line "came to save me?"
+	para "Thank you. But, I"
+	line "came here of my"
+	cont "own free will."
+	para "I came to calm the"
+	line "soul of CUBONE's"
+	cont "mother."
+	para "I think MAROWAK's"
+	line "spirit has gone to"
+	cont "the afterlife."
+	para "I must thank you"
+	line "for your kind"
+	cont "concern!"
+	para "Follow me to my"
+	line "home, #MON"
+	cont "HOUSE at the foot"
+	cont "of this tower."
 	done
 PokemonTower7FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -78,92 +78,115 @@ Route13HiddenCalcium:
 	hiddenitem CALCIUM, EVENT_ROUTE_13_HIDDEN_CALCIUM
 
 PokefanmAlexSeenText:
-	text "在我高貴的寶可夢"
-	line "面前臣服吧！"
+	text "Bow down before my"
+	line "regal #MON!"
 	done
 
 PokefanmAlexBeatenText:
-	text "竟、竟敢嘲笑王室！"
+	text "How… How dare you"
+	line "mock royalty!"
 	done
 
 PokefanmAlexAfterBattleText:
-	text "誰不想有朝一日"
-	line "成為國王呢？"
+	text "Doesn't everyone"
+	line "wish to someday be"
+	cont "a king?"
 	done
 
 PokefanmJoshuaSeenText:
-	text "嘻嘻！要跟我可愛的"
-	line "皮卡丘軍團對戰嗎？"
+	text "Nihihi! Would you"
+	line "like to battle my"
+	cont "PIKACHU gang?"
 	done
 
 PokefanmJoshuaBeatenText:
-	text "皮、皮卡丘！"
+	text "PI-PIKACHU!"
 	done
 
 PokefanmJoshuaAfterBattleText:
-	text "你好像有好多寶可夢"
-	line "但皮卡丘還是最棒！"
+	text "You look like you"
+	line "have many #MON,"
+
+	para "but PIKACHU is"
+	line "still the best."
 	done
 
 BirdKeeperPerrySeenText:
-	text "敏捷是鳥寶可夢"
-	line "最重要的特色。"
+	text "Agility is the key"
+	line "attribute of bird"
+	cont "#MON."
 	done
 
 BirdKeeperPerryBeatenText:
-	text "你用速度贏了我…"
+	text "You beat me with"
+	line "your speed…"
 	done
 
 BirdKeeperPerryAfterBattleText:
-	text "你的寶可夢訓練得"
-	line "非常出色呢。"
+	text "Your #MON are"
+	line "remarkably well-"
+	cont "trained."
 	done
 
 BirdKeeperBretSeenText:
-	text "快看我的寶可夢！"
-	line "瞧這色澤和羽毛。"
+	text "Check out my #-"
+	line "MON. Just look at"
+
+	para "their coloring and"
+	line "their plumage."
 	done
 
 BirdKeeperBretBeatenText:
-	text "可惡！還不夠強！"
+	text "Shoot!"
+	line "Not good enough!"
 	done
 
 BirdKeeperBretAfterBattleText:
-	text "替寶可夢整理儀容，"
-	line "牠們會很開心喔。"
+	text "If you groom them,"
+	line "#MON get happy."
 	done
 
 HikerKennySeenText:
-	text "我該去岩山隧道"
-	line "抓一隻大岩蛇了。"
+	text "I should go to"
+	line "ROCK TUNNEL to get"
+	cont "myself an ONIX."
 	done
 
 HikerKennyBeatenText:
-	text "我輸了…"
+	text "I lost…"
 	done
 
 HikerKennyAfterBattleText:
-	text "地形看似一成不變，"
-	line "但其實正一點一點地"
-	cont "悄悄改變。"
+	text "Geological fea-"
+	line "tures don't appear"
+	cont "to change."
+
+	para "But they actually"
+	line "change, little by"
+	cont "little."
 	done
 
 Route13TrainerTipsText:
-	text "訓練家秘訣"
+	text "TRAINER TIPS"
 
-	para "看！就在這柱子"
-	line "的左邊！"
+	para "Look! Right there,"
+	line "at the left side"
+	cont "of the post."
 	done
 
 Route13SignText:
-	text "１３號道路"
+	text "ROUTE 13"
 
-	para "北通沉默之橋"
+	para "NORTH TO SILENCE"
+	line "BRIDGE"
 	done
 
 Route13DirectionsSignText:
-	text "北往紫苑鎮"
-	line "西往淺紅市"
+	text "NORTH TO LAVENDER"
+	line "TOWN"
+
+	para "WEST TO FUCHSIA"
+	line "CITY"
 	done
 
 Route13_MapEvents:

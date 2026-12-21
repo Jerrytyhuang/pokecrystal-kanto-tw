@@ -231,182 +231,204 @@ VermilionGymG1GuideScript:
 
 
 TrainerGentlemanVermilionGymG1SeenText:
-	text "我在軍中服役的時候"
-	line "，"
-	cont "馬志士是我嚴格的長"
-	cont "官！"
+	text "When I was in the"
+	line "Army, LT.SURGE was"
+	cont "my strict CO!"
 	done
 
 TrainerGentlemanVermilionGymG1BeatenText:
-	text "停！"
-	line "你很強嘛！"
+	text "Stop! You're very"
+	line "good!"
 	done
 
 TrainerGentlemanVermilionGymG1AfterText:
-	text "門打不開？"
-	para "馬志士一向都很謹慎"
-	line "！"
+	text "The door won't"
+	line "open?"
+	para "LT.SURGE always"
+	line "was cautious!"
 	done
 
 TrainerGuitaristVermilionGymG1SeenText:
-	text "我雖然是輕量級，"
-	line "但我很擅長用電！"
+	text "I'm a lightweight,"
+	line "but I'm good with"
+	cont "electricity!"
 	done
 
 TrainerGuitaristVermilionGymG1BeatenText:
-	text "被電焦了！"
+	text "Fried!"
 	done
 
 TrainerGuitaristVermilionGymG1AfterText:
-	text "好啦，我說！"
-	para "馬志士說他把門的開"
-	line "關"
-	cont "藏在某個東西裡面！"
+	text "OK, I'll talk!"
+	para "LT.SURGE said he"
+	line "hid door switches"
+	cont "inside something!"
 	done
 
 TrainerSailorVermilionGymG1SeenText:
-	text "這裡可不是小孩子"
-	line "該來的地方！"
+	text "This is no place"
+	line "for kids!"
 	done
 
 TrainerSailorVermilionGymG1BeatenText:
-	text "哇！"
-	line "嚇了我一跳！"
+	text "Whoa! Surprised"
+	line "me!"
 	done
 
 TrainerSailorVermilionGymG1AfterText:
-	text "馬志士設了兩道鎖！"
-	line "給你個提示吧！"
-	para "打開第1道鎖後，第"
-	line "2道鎖"
-	cont "就在它的旁邊！"
+	text "LT.SURGE set up"
+	line "double locks!"
+	cont "Here's a hint!"
+	para "When you open the"
+	line "1st lock, the 2nd"
+	cont "lock is right next"
+	cont "to it!"
 	done
 
 VermilionGymG1TrashText:
-	text "不行！裡面只有垃圾"
-	line "！"
+	text "Nope! There's only"
+	line "trash here."
 	done
 
 VermilionGymG1Lock1Text:
-	text "咦！垃圾桶底下"
-	line "有個開關！"
-	para "按下去吧！"
-	para "第1道電子鎖打開了"
-	line "！"
+	text "Hey! There's a"
+	line "switch under the"
+	cont "trash!"
+	para "Turn it on!"
+	para "The 1st electric"
+	line "lock opened!"
 	done
 
 VermilionGymG1Lock2Text:
-	text "垃圾桶底下"
-	line "還有一個開關！"
-	para "按下去吧！"
-	para "第2道電子鎖打開了"
-	line "！"
-	para "機關門打開了！"
+	text "There's another"
+	line "switch under the"
+	cont "trash!"
+	para "Turn it on!"
+	para "The 2nd electric"
+	line "lock opened!"
+	para "The motorized door"
+	line "opened!"
 	done
 
 VermilionGymG1FailText:
-	text "不行！裡面只有垃圾"
-	line "！"
-	para "咦？電子鎖"
-	line "重新鎖上了！"
+	text "Nope! There's only"
+	line "trash here."
+	para "Hey! The electric"
+	line "locks were reset!"
 	done
 
 VermilionGymG1SurgeIntroText:
-	text "立正！歡迎來到"
-	line "枯葉市道館！"
-	para "看看這是誰，"
-	line "一個小不點挑戰者！"
-	para "哈哈哈！憑你那點"
-	line "微不足道的力量，"
-	cont "膽子倒是不小嘛！"
-	para "寶可夢對戰就是戰爭"
-	line "！"
-	cont "讓我教教你，老百姓"
-	cont "！"
-	para "我要把你電到投降！"
+	text "Ten-hut! Welcome"
+	line "to VERMILION GYM!"
+	para "Will you look at"
+	line "that, a pint-size"
+	cont "challenger!"
+	para "Hahaha! You've got"
+	line "big and brassy"
+	cont "nerves to take me"
+	cont "on with your puny"
+	cont "power!"
+	para "A #MON battle"
+	line "is war! I'll show"
+	cont "you, civilian!"
+	para "I'll shock you"
+	line "into surrender!"
 	done
 
 VermilionGymG1SurgeWinText:
-	text "哇！"
-	para "你是真材實料的，"
-	line "小鬼！"
-	para "好吧，"
-	line "橘色徽章就給你了！"
+	text "Whoa!"
+	para "You're the real"
+	line "deal, kid!"
+	para "Fine then, take"
+	line "the THUNDERBADGE!"
 	prompt
 
 VermilionGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "橘色徽章！"
+	text "<PLAYER> received"
+	line "the THUNDERBADGE!"
 	done
 
 VermilionGymG1BadgeInfoText:
-	text "有了橘色徽章，"
-	line "寶可夢的速度會提升"
-	cont "！"
-	para "而且你的寶可夢隨時"
-	line "都能"
-	cont "使用飛翔了，小鬼！"
-	para "你很特別，小鬼！"
-	line "這個拿去！"
+	text "The THUNDERBADGE"
+	line "cranks up your"
+	cont "#MON's SPEED!"
+	para "It also lets your"
+	line "#MON FLY"
+	cont "anytime, kid!"
+	para "You're special,"
+	line "kid! Take this!"
 	done
 
 VermilionGymG1TMExplanationText:
-	text "學習器２４是龍息！"
-	para "給點小建議，小鬼！"
-	para "電雖然很強大，"
-	line "但對地面屬性寶可夢"
-	cont "完全沒用！"
+	text "TM24 contains"
+	line "DRAGONBREATH!"
+	para "A little word of"
+	line "advice, kid!"
+	para "Electricity is"
+	line "sure powerful, but"
+	cont "it's useless"
+	cont "against"
+	cont "ground-type"
+	cont "#MON!"
 	done
 
 VermilionGymG1NoRoomText:
-	text "喂，小鬼，"
-	line "把你的包包整理一下"
-	cont "！"
+	text "Yo kid, make room"
+	line "in your pack!"
 	done
 
 VermilionGymG1RematchAskText:
-	text "喲，小鬼！"
-	para "我的部隊也練得更強"
-	line "了。"
-	para "要再打一場嗎？"
+	text "Yo, kid!"
+	para "My squad's gotten"
+	line "even stronger."
+	para "Want another"
+	line "round?"
 	done
 
 VermilionGymG1RematchAcceptText:
-	text "很好！準備被電吧！"
+	text "Good! Get ready to"
+	line "be shocked!"
 	done
 
 VermilionGymG1RematchWinText:
-	text "你果然是真材實料！"
+	text "You really are the"
+	line "real deal!"
 	prompt
 
 VermilionGymG1RematchAfterText:
-	text "打得好，小鬼！"
-	line "隨時再來！"
+	text "Good fight, kid!"
+	line "Come back anytime!"
 	done
 
 VermilionGymG1RematchDeclineText:
-	text "準備好了再來吧，小"
-	line "鬼！"
+	text "Come back when"
+	line "you're ready, kid!"
 	done
 
 VermilionGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "馬志士有個綽號，"
-	line "大家都叫他"
-	cont "閃電美國人！"
-	para "他是電屬性寶可夢的"
-	line "高手！"
-	para "鳥和水屬性寶可夢"
-	line "都很危險！"
-	cont "也要小心麻痺！"
-	para "馬志士非常謹慎！"
-	para "你得先解開機關"
-	line "才能見到他！"
+	text "Yo! Champ in"
+	line "making!"
+	para "LT.SURGE has a"
+	line "nickname. People"
+	cont "refer to him as"
+	cont "the Lightning"
+	cont "American!"
+	para "He's an expert on"
+	line "electric #MON!"
+	para "Birds and water"
+	line "#MON are at"
+	cont "risk! Beware of"
+	cont "paralysis too!"
+	para "LT.SURGE is very"
+	line "cautious!"
+	para "You'll have to"
+	line "break a code to"
+	cont "get to him!"
 	done
 
 VermilionGymG1GuideWonText:
-	text "呼！剛才那場對戰"
-	line "真是電力十足！"
+	text "Whew! That match"
+	line "was electric!"
 	done
 VermilionGymGen1_MapEvents:
 	db 0, 0 ; filler

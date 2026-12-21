@@ -17,21 +17,29 @@ CherrygroveGymSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CherrygroveGymSpeechHousePokefanMText:
-	text "你想知道自己"
-	line "身為寶可夢訓練家"
-	cont "有多少實力嗎？"
-	para "那就去城都各地的"
-	line "寶可夢道館"
-	cont "收集徽章吧。"
+	text "You're trying to"
+	line "see how good you"
+
+	para "are as a #MON"
+	line "trainer?"
+
+	para "You better visit"
+	line "the #MON GYMS"
+
+	para "all over JOHTO and"
+	line "collect BADGES."
 	done
 
 CherrygroveGymSpeechHouseBugCatcherText:
-	text "等我長大，"
-	line "我要當道館館主！"
-	para "我讓我的寶可夢"
-	line "跟朋友的寶可夢"
-	cont "對戰，好讓牠們"
-	cont "變得更強！"
+	text "When I get older,"
+	line "I'm going to be a"
+	cont "GYM LEADER!"
+
+	para "I make my #MON"
+	line "battle with my"
+
+	para "friend's to make"
+	line "them tougher!"
 	done
 
 CherrygroveGymSpeechHouse_MapEvents:

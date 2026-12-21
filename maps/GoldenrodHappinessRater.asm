@@ -70,59 +70,68 @@ HappinessRatersHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodHappinessRaterTeacherText:
-	text "只要你用心對待寶可"
-	line "夢，牠們一定也會用"
-	cont "愛回報你的。"
-	para "嗯？讓我看看你的"
-	line "@"
+	text "If you treat your"
+	line "#MON nicely,"
+
+	para "they will love you"
+	line "in return."
+
+	para "Oh? Let me see"
+	line "your @"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:
-	text "牠看起來好開心！一"
-	line "定非常喜歡你喔！"
+	text "It looks really"
+	line "happy! It must"
+	cont "love you a lot."
 	done
 
 GoldenrodHappinessRatingText_ReallyTrustsYou:
-	text "我感覺得到牠非常信"
-	line "任你呢。"
+	text "I get the feeling"
+	line "that it really"
+	cont "trusts you."
 	done
 
 GoldenrodHappinessRatingText_SortOfHappy:
-	text "牠對你很親近，看起"
-	line "來挺開心的。"
+	text "It's friendly to-"
+	line "ward you. It looks"
+	cont "sort of happy."
 	done
 
 GoldenrodHappinessRatingText_QuiteCute:
-	text "真是隻可愛的寶可夢"
-	line "呢。"
+	text "It's quite cute."
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "你要對牠更好一點喔"
-	line "，牠還不太習慣你呢"
-	cont "。"
+	text "You should treat"
+	line "it better. It's"
+	cont "not used to you."
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
-	text "牠好像不太喜歡你，"
-	line "看起來有點兇呢……"
+	text "It doesn't seem to"
+	line "like you at all."
+	cont "It looks mean."
 	done
 
 GoldenrodHappinessRaterPokefanMText:
-	text "我一直輸掉對戰，害"
-	line "我的寶可夢老是瀕死"
-	cont "……"
-	para "也許這就是我的寶可"
-	line "夢不太喜歡我的原因"
-	cont "吧……"
+	text "I keep losing in"
+	line "battles, and my"
+
+	para "#MON end up"
+	line "fainting…"
+
+	para "Maybe that's why"
+	line "my #MON don't"
+	cont "like me much…"
 	done
 
 GoldenrodHappinessRaterTwinText:
-	text "每次我給寶可夢用道"
-	line "具，牠看起來都超開"
-	cont "心的！"
+	text "When I use an item"
+	line "on my #MON, it"
+	cont "acts really glad!"
 	done
 
 GoldenrodHappinessRater_MapEvents:

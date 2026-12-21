@@ -128,7 +128,7 @@ BankOfMom:
 	ld [hli], a
 	ld [hli], a
 	ld [hl], a
-	ld a, 6
+	ld a, 5
 	ld [wMomBankDigitCursorPosition], a
 	call LoadStandardMenuHeader
 	call Mom_SetUpDepositMenu
@@ -194,7 +194,7 @@ BankOfMom:
 	ld [hli], a
 	ld [hli], a
 	ld [hl], a
-	ld a, 6
+	ld a, 5
 	ld [wMomBankDigitCursorPosition], a
 	call LoadStandardMenuHeader
 	call Mom_SetUpWithdrawMenu
@@ -419,23 +419,23 @@ Mom_ContinueMenuSetup:
 	hlcoord 1, 2
 	ld de, Mom_SavedString
 	call PlaceString
-	hlcoord 11, 2
+	hlcoord 12, 2
 	ld de, wMomsMoney
-	lb bc, PRINTNUM_MONEY | 3, 7
+	lb bc, PRINTNUM_MONEY | 3, 6
 	call PrintNum
 	hlcoord 1, 4
 	ld de, Mom_HeldString
 	call PlaceString
-	hlcoord 11, 4
+	hlcoord 12, 4
 	ld de, wMoney
-	lb bc, PRINTNUM_MONEY | 3, 7
+	lb bc, PRINTNUM_MONEY | 3, 6
 	call PrintNum
 	hlcoord 1, 6
 	pop de
 	call PlaceString
-	hlcoord 11, 6
+	hlcoord 12, 6
 	ld de, wStringBuffer2
-	lb bc, PRINTNUM_MONEY | PRINTNUM_LEADINGZEROS | 3, 7
+	lb bc, PRINTNUM_MONEY | PRINTNUM_LEADINGZEROS | 3, 6
 	call PrintNum
 	call UpdateSprites
 	call CGBOnly_CopyTilemapAtOnce
@@ -459,18 +459,18 @@ Mom_WithdrawDepositMenuJoypad:
 	call .dpadaction
 	xor a
 	ldh [hBGMapMode], a
-	hlcoord 11, 6
-	ld bc, 8
+	hlcoord 12, 6
+	ld bc, 7
 	ld a, ' '
 	call ByteFill
-	hlcoord 11, 6
+	hlcoord 12, 6
 	ld de, wStringBuffer2
-	lb bc, PRINTNUM_MONEY | PRINTNUM_LEADINGZEROS | 3, 7
+	lb bc, PRINTNUM_MONEY | PRINTNUM_LEADINGZEROS | 3, 6
 	call PrintNum
 	ldh a, [hVBlankCounter]
 	and $10
 	jr nz, .skip
-	hlcoord 12, 6
+	hlcoord 13, 6
 	ld a, [wMomBankDigitCursorPosition]
 	ld c, a
 	ld b, 0
@@ -517,7 +517,7 @@ Mom_WithdrawDepositMenuJoypad:
 .movecursorright
 	ld hl, wMomBankDigitCursorPosition
 	ld a, [hl]
-	cp 6
+	cp 5
 	ret nc
 	inc [hl]
 	ret
@@ -552,13 +552,13 @@ Mom_WithdrawDepositMenuJoypad:
 	ret
 
 .DigitQuantities:
-	for x, 6, -1, -1
+	for x, 5, -1, -1
 		bigdt 10**x
 	endr
-	for x, 6, -1, -1
+	for x, 5, -1, -1
 		bigdt 10**x
 	endr
-	for x, 6, -1, -1
+	for x, 5, -1, -1
 		bigdt 9 * 10**x
 	endr
 

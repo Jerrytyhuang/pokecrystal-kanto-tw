@@ -1,67 +1,67 @@
 TullyAnswerPhoneText:
-	text "你好，我是"
+	text "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "啊，早安，"
-	line "<PLAY_G>。"
+	para "Oh, Good morning,"
+	line "<PLAY_G>."
 	done
 
 TullyAnswerPhoneDayText:
-	text "你好，我是"
+	text "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "這聲音……是"
-	line "<PLAY_G>對吧？"
+	para "That voice…"
+	line "<PLAY_G>, right?"
 	done
 
 TullyAnswerPhoneNiteText:
-	text "你好，我是"
+	text "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "這一定是<PLAY_G>"
-	line "吧！"
+	para "This must be"
+	line "<PLAY_G>!"
 	done
 
 TullyGreetText:
-	text "你好！"
-	line "我是@"
+	text "Hello!"
+	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "早安！天氣真棒呢"
-	line "！"
+	para "Good morning! The"
+	line "weather's great!"
 	done
 
 TullyGreetDayText:
-	text "你好！"
-	line "我是@"
+	text "Hello!"
+	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "今天真是超適合釣"
-	line "魚的好天氣！"
+	para "What a perfect day"
+	line "for fishing!"
 	done
 
 TullyGreetNiteText:
-	text "你好！"
-	line "我是@"
+	text "Hello!"
+	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "今晚真是超適合夜"
-	line "釣的夜晚！"
+	para "It's a great night"
+	line "for fishing!"
 	done
 
 TullyGenericText:
-	text "你的旅程進行得怎"
-	line "麼樣了？"
+	text "How's your trip"
+	line "coming along?"
 
-	para "我釣魚可是收穫滿"
-	line "滿喔！"
+	para "I can't complain"
+	line "about my fishing!"
 	done

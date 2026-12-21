@@ -28,38 +28,52 @@ GoldenrodDeptStore1FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore1FReceptionistText:
-	text "歡迎光臨滿金百貨公"
-	line "司！"
+	text "Welcome to GOLDEN-"
+	line "ROD DEPT.STORE."
 	done
 
 GoldenrodDeptStore1FGentlemanText:
-	text "這家百貨公司的商品"
-	line "種類真齊全。"
-	para "不過有些東西只有遊"
-	line "戲城的獎品才換得到"
-	cont "。"
+	text "The DEPT.STORE"
+	line "has a decent se-"
+	cont "lection."
+
+	para "But some items"
+	line "are only available"
+
+	para "as GAME CORNER"
+	line "prizes."
 	done
 
 GoldenrodDeptStore1FPokefanFText:
-	text "今天也要卯足全力大"
-	line "買特買！"
+	text "I'm raring to shop"
+	line "again today!"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "媽媽超會撿便宜的，"
-	line "總是能用更低的价格"
-	cont "買到東西。"
+	text "Mom's good at"
+	line "bargain hunting."
+
+	para "She always buys"
+	line "stuff at lower"
+	cont "prices."
 	done
 
 GoldenrodDeptStore1FDirectoryText:
-	text "1樓 服務櫃台"
-	para "2樓 訓練家賣場"
-	para "3樓 對戰專區"
-	para "4樓 藥品專區"
-	para "5樓 招式學習器專"
-	line "區"
-	para "6樓 休憩廣場"
-	para "頂樓 展望台"
+	text "1F SERVICE COUNTER"
+
+	para "2F TRAINER'S"
+	line "   MARKET"
+
+	para "3F BATTLE"
+	line "   COLLECTION"
+
+	para "4F MEDICINE BOX"
+
+	para "5F TM CORNER"
+
+	para "6F TRANQUIL SQUARE"
+
+	para "ROOFTOP LOOKOUT"
 	done
 
 GoldenrodDeptStore1F_MapEvents:

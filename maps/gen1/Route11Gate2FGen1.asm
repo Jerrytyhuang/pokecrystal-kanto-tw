@@ -43,56 +43,65 @@ Route11Gate2FG1OaksAideScript:
 
 
 Route11Gate2FG1YoungsterScriptText:
-	text "我在找人跟我"
-	line "交換寶可夢……"
-	para "不過今天好像"
-	line "沒人要換呢。"
+	text "I'm looking for"
+	line "someone to trade"
+	cont "#MON with..."
+	para "No one seems to"
+	line "be trading today."
 	done
 
 Route11Gate2FG1LeftBinocularsText:
-	text "看了看望遠鏡。"
-	para "有隻巨大的寶可夢"
-	line "睡在路上！"
+	text "Looked into the"
+	line "binoculars."
+	para "A big #MON is"
+	line "sleeping on the"
+	cont "road!"
 	done
 
 Route11Gate2FG1RightBinocularsText:
-	text "看了看望遠鏡。"
-	para "從華藍市到紫苑鎮"
-	line "只能經過"
-	cont "岩山隧道。"
+	text "Looked into the"
+	line "binoculars."
+	para "The only way to"
+	line "get from CERULEAN"
+	cont "to LAVENDER is by"
+	cont "way of the ROCK"
+	cont "TUNNEL."
 	done
 
 Route11Gate2FG1AideAskText:
-	text "嗨！還記得我嗎？"
-	line "我是大木博士的助手"
-	cont "。"
-	para "如果你已經抓到"
-	line "30種寶可夢，"
-	para "我就把一樣道具"
-	line "交給你。"
+	text "Hi! Remember me?"
+	line "I'm PROF.OAK's"
+	cont "AIDE!"
+	para "If you caught 30"
+	line "kinds of #MON,"
+	para "I'm supposed to"
+	line "give you an item!"
 	done
 
 Route11Gate2FG1AideGiveText:
-	text "太好了！"
-	line "你已經抓到"
-	cont "30種以上了！"
-	cont "這個給你！"
+	text "Let's see!"
+	line "You caught over"
+	cont "30 kinds! Here"
+	cont "you go!"
 	done
 
 Route11Gate2FG1AideNotEnoughText:
-	text "還不到30種啊……"
-	line "等你抓到了"
-	cont "再來找我吧！"
+	text "Not 30 yet..."
+	line "Come see me when"
+	cont "you get them!"
 	done
 
 Route11Gate2FG1AideItemfinderText:
-	text "地上有些道具"
-	line "是看不見的。"
-	para "探寶器能探測到"
-	line "你附近的道具。"
-	para "它不能指出確切"
-	line "位置，所以要"
-	cont "自己找找看喔！"
+	text "There are items"
+	line "on the ground"
+	cont "that can't be"
+	cont "seen."
+	para "ITEMFINDER will"
+	line "detect an item"
+	cont "close to you."
+	para "It can't pinpoint"
+	line "it, so you have"
+	cont "to look yourself!"
 	done
 Route11Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

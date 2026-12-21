@@ -11,9 +11,10 @@ SilphCo1FG1LinkReceptionistScript:
 	jumptextfaceplayer SilphCo1FG1LinkReceptionistScriptText
 
 SilphCo1FG1LinkReceptionistScriptText:
-	text "歡迎光臨！"
-	para "社長在１１樓的"
-	line "會議室！"
+	text "Welcome!"
+	para "The PRESIDENT is"
+	line "in the boardroom"
+	cont "on 11F!"
 	done
 SilphCo1FGen1_MapEvents:
 	db 0, 0 ; filler

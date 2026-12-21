@@ -462,11 +462,11 @@ YessNoString_1179c5:
 
 AskSavePasswordString:
 	db   "こ<NO>パスワード<WO>ほぞんして"
-	line "おきますか?@"
+	line "おきますか？@"
 
 EmptyPasswordString:
 	db   "パスワード<GA>にゅうりょく"
-	line "されていません!@"
+	line "されていません！@"
 
 SavedPasswordString:
 	db   "ログインパスワード<WO>ほぞん"

@@ -940,7 +940,7 @@ TrademonStats_MonTemplate:
 	db   "─── №."
 	next ""
 	next "OT/"
-	next "<ID><ID2>@"
+	next "<ID>№.@"
 
 TrademonStats_Egg:
 	call FinishBGMapTransfer
@@ -960,7 +960,7 @@ TrademonStats_Egg:
 .EggData:
 	db   "EGG"
 	next "OT/?????"
-	next "<ID><ID2>?????@"
+	next "<ID>№.?????@"
 
 TrademonStats_WaitBGMap:
 	call WaitBGMap

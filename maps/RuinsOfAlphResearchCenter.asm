@@ -189,159 +189,202 @@ RuinsOfAlphResearchCenterLeavesPlayerMovement:
 	step_end
 
 RuinsOfAlphResearchCenterModifiedDexText:
-	text "完成了！"
+	text "Done!"
 
-	para "我已經幫你的"
-	line "寶可夢圖鑑改造好。"
+	para "I modified your"
+	line "#DEX."
 
-	para "我加裝了能記錄"
-	line "未知圖騰資料的"
-	cont "選配圖鑑。"
+	para "I added an"
+	line "optional #DEX"
 
-	para "它會照你收服的"
-	line "順序記錄下來。"
+	para "to store UNOWN"
+	line "data."
+
+	para "It records them in"
+	line "the sequence that"
+	cont "they were caught."
 	done
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>的圖鑑"
-	line "升級了！"
+	text "<PLAYER>'s #DEX"
+	line "was upgraded."
 	done
 
 RuinsOfAlphResearchCenterScientist3Text:
-	text "你收服的未知圖騰"
-	line "都會被記錄下來。"
+	text "The UNOWN you"
+	line "catch will all be"
+	cont "recorded."
 
-	para "去看看總共有"
-	line "幾種吧。"
+	para "Check to see how"
+	line "many kinds exist."
 	done
 
 RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
-	text "你把所有未知圖騰"
-	line "都收服了嗎？"
+	text "You caught all the"
+	line "UNOWN variations?"
 
-	para "真是了不起的成就！"
+	para "That's a great"
+	line "achievement!"
 
-	para "我已經把這台"
-	line "印表機設定成能"
-	cont "列印未知圖騰了。"
+	para "I've set up the"
+	line "printer here for"
+	cont "handling UNOWN."
 
-	para "隨時都可以用喔。"
+	para "Feel free to use"
+	line "it anytime."
 	done
 
 RuinsOfAlphResearchCenterScientist1Text:
-	text "這座遺跡大約有"
-	line "1500年的歷史了。"
+	text "The RUINS are"
+	line "about 1500 years"
+	cont "old."
 
-	para "但至今沒人知道"
-	line "是誰建造的，"
-	cont "又是為了什麼。"
+	para "But it's not known"
+	line "why they were"
+	cont "built--or by whom."
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotUnownDex:
-	text "遺跡裡究竟住著"
-	line "幾種寶可夢呢？"
+	text "I wonder how many"
+	line "kinds of #MON"
+	cont "are in the RUINS?"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
-	text "遺跡裡出現了"
-	line "寶可夢？"
+	text "#MON appeared"
+	line "in the RUINS?"
 
-	para "這真是驚人的消息！"
+	para "That's incredible"
+	line "news!"
 
-	para "我們得好好調查"
-	line "一下才行。"
+	para "We'll need to"
+	line "investigate this."
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "多虧有你的協助，"
-	line "我們的調查對遺跡"
-	cont "有了更深的認識。"
+	text "Our investigation,"
+	line "with your help, is"
 
-	para "這座遺跡似乎是"
-	line "為了當作寶可夢的"
-	cont "棲息地而建造的。"
+	para "giving us insight"
+	line "into the RUINS."
+
+	para "The RUINS appear"
+	line "to have been built"
+
+	para "as a habitat for"
+	line "#MON."
 	done
 
 RuinsOfAlphResearchCenterScientist2Text:
-	text "遺跡的牆壁上"
-	line "畫著奇怪的圖案。"
+	text "There are odd pat-"
+	line "terns drawn on the"
 
-	para "那一定是解開"
-	line "遺跡之謎的關鍵。"
+	para "walls of the"
+	line "RUINS."
+
+	para "They must be the"
+	line "keys for unravel-"
+	cont "ing the mystery"
+	cont "of the RUINS."
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
-	text "你在遺跡看到的"
-	line "奇怪寶可夢？"
+	text "The strange #-"
+	line "MON you saw in the"
+	cont "RUINS?"
 
-	para "牠們長得很像"
-	line "牆壁上的圖案。"
+	para "They appear to be"
+	line "very much like the"
 
-	para "唔……"
+	para "drawings on the"
+	line "walls there."
 
-	para "那表示牠們應該"
-	line "有很多種吧……"
+	para "Hmm…"
+
+	para "That must mean"
+	line "there are many"
+	cont "kinds of them…"
 	done
 
 RuinsOfAlphResearchCenterUnusedText1: ; unreferenced
-	text "我們認為有什麼東西"
-	line "讓遺跡出現了"
-	cont "神秘的圖案。"
+	text "We think something"
+	line "caused the cryptic"
 
-	para "我們正專注在"
-	line "這個研究上。"
+	para "patterns to appear"
+	line "in the RUINS."
+
+	para "We've focused our"
+	line "studies on that."
 	done
 
 RuinsOfAlphResearchCenterUnusedText2: ; unreferenced
-	text "根據我的研究……"
+	text "According to my"
+	line "research…"
 
-	para "那些神秘圖案是在"
-	line "寶可夢通訊中心"
-	cont "蓋好時出現的。"
+	para "Those mysterious"
+	line "patterns appeared"
 
-	para "這表示電波應該跟"
-	line "牠們有所關聯……"
+	para "when the #COM"
+	line "CENTER was built."
+
+	para "It must mean that"
+	line "radio waves have"
+
+	para "some sort of a"
+	line "link…"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_GotAllUnown:
-	text "為什麼那些古代圖案"
-	line "會在現在出現呢？"
+	text "Why did those"
+	line "ancient patterns"
 
-	para "謎團越來越深了……"
+	para "appear on the wall"
+	line "now?"
+
+	para "The mystery"
+	line "deepens…"
 	done
 
 RuinsOfAlphResearchCenterComputerText:
-	text "阿魯夫遺跡"
+	text "RUINS OF ALPH"
 
-	para "調查第10年"
+	para "Exploration"
+	line "Year 10"
 	done
 
 RuinsOfAlphResearchCenterComputerText_GotAllUnown:
-	text "神秘寶可夢"
-	line "名稱：未知圖騰"
+	text "Mystery #MON"
+	line "Name: UNOWN"
 
-	para "共發現{d:NUM_UNOWN}種。"
+	para "A total of {d:NUM_UNOWN}"
+	line "kinds found."
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "這台好像還"
-	line "不能使用。"
+	text "This doesn't seem"
+	line "to work yet."
 	done
 
 RuinsOfAlphResearchCenterUnownPrinterText:
-	text "可以列印未知圖騰。"
+	text "UNOWN may be"
+	line "printed out."
 	done
 
 RuinsOfAlphResearchCenterProfSilktreePhotoText:
-	text "這是研究所創辦人"
-	line "絲樹博士的照片。"
+	text "It's a photo of"
+	line "the RESEARCH"
+
+	para "CENTER'S founder,"
+	line "PROF.SILKTREE."
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:
-	text "有很多學術書籍。"
+	text "There are many"
+	line "academic books."
 
-	para "古代遺跡……"
-	line "古人之謎……"
+	para "Ancient Ruins…"
+	line "Mysteries of the"
+	cont "Ancients…"
 	done
 
 RuinsOfAlphResearchCenter_MapEvents:

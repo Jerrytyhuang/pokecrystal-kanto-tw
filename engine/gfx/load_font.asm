@@ -16,16 +16,30 @@ Get2bppOptionalHDMA: ; unreferenced
 	jp Get2bpp
 
 _LoadStandardFont::
-; Kanto TW: tiles $80-$DF of vTiles1 belong to the 12x12 DFS glyph ring,
-; so only load punctuation, arrows and digits ($E0-$FF).
-	farcall TW_InvalidateGlyphCache
-	ld de, Font + 96 * TILE_1BPP_SIZE
-	ld hl, vTiles1 tile $60
-	lb bc, BANK(Font), 32 ; '\'' to '9'
+	ld de, Font
+	ld hl, vTiles1
+	lb bc, BANK(Font), 128 ; 'A' to '9'
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	jp z, Copy1bpp
-	jp Get1bppViaHDMA
+
+	ld de, Font
+	ld hl, vTiles1
+	lb bc, BANK(Font), 32 ; 'A' to ']'
+	call Get1bppViaHDMA
+	ld de, Font + 32 * TILE_1BPP_SIZE
+	ld hl, vTiles1 tile $20
+	lb bc, BANK(Font), 32 ; 'a' to $bf
+	call Get1bppViaHDMA
+	ld de, Font + 64 * TILE_1BPP_SIZE
+	ld hl, vTiles1 tile $40
+	lb bc, BANK(Font), 32 ; 'Ä' to '←'
+	call Get1bppViaHDMA
+	ld de, Font + 96 * TILE_1BPP_SIZE
+	ld hl, vTiles1 tile $60
+	lb bc, BANK(Font), 32 ; '\'' to '9'
+	call Get1bppViaHDMA
+	ret
 
 _LoadFontsExtra1::
 	ld de, FontsExtra_SolidBlackGFX

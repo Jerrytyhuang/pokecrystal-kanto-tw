@@ -13,19 +13,22 @@ CeladonMansionRoofGraffiti:
 	jumptext CeladonMansionRoofGraffitiText
 
 CeladonMansionRoofFisherText:
-	text "高高的地方——"
-	line "我最喜歡了！"
+	text "High places--I do"
+	line "love them so!"
 
-	para "要說比我更愛"
-	line "高處的東西，"
-	cont "大概只有煙了吧！"
+	para "I'd say the only"
+	line "thing that loves"
+
+	para "heights as much as"
+	line "me is smoke!"
 	done
 
 CeladonMansionRoofGraffitiText:
-	text "牆上有塗鴉……"
+	text "There's graffiti"
+	line "on the wall…"
 
-	para "<PLAYER>替它"
-	line "加上了小鬍子！"
+	para "<PLAYER> added a"
+	line "moustache!"
 	done
 
 CeladonMansionRoof_MapEvents:

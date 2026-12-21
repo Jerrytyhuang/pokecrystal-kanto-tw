@@ -146,91 +146,109 @@ RuinsOfAlphKabutoChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphKabutoChamberReceptionistText:
-	text "歡迎來到這間石室。"
+	text "Welcome to this"
+	line "chamber."
 
-	para "這裡有古代人畫下"
-	line "寶可夢圖案的"
-	cont "滑動石板。"
+	para "There are sliding"
+	line "panels that depict"
 
-	para "移動這些石板就能"
-	line "拼出原本的圖畫。"
+	para "a #MON drawn by"
+	line "the ancients."
 
-	para "右邊寫著這隻"
-	line "寶可夢的說明。"
+	para "Slide the panels"
+	line "around to form the"
+	cont "picture."
 
-	para "後面的研究員正在"
-	line "調查新發現的"
-	cont "神秘密紋呢。"
+	para "To the right is a"
+	line "description of the"
+	cont "#MON."
+
+	para "Scientists in the"
+	line "back are examining"
+
+	para "some newly found"
+	line "patterns."
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
-	text "最近牆上出現了"
-	line "奇怪的神秘圖紋。"
+	text "Recently, strange,"
+	line "cryptic patterns"
+	cont "have appeared."
 
-	para "真奇怪，不久之前"
-	line "這裡還沒有的……"
+	para "It's odd. They"
+	line "weren't here a"
+	cont "little while ago…"
 
-	para "你也去看看牆壁吧。"
+	para "You should take a"
+	line "look at the walls."
 	done
 
 RuinsOfAlphKabutoChamberScientistHoleText:
-	text "啊！這裡又出現了"
-	line "一個大洞！"
+	text "Ah! Here's another"
+	line "huge hole!"
 
-	para "大到可以讓人直接"
-	line "走過去呢！"
+	para "It's big enough to"
+	line "go through!"
 	done
 
 RuinsOfAlphKabutoChamberScientistTremorText:
-	text "剛才那陣地震"
-	line "真嚇人啊！"
+	text "That tremor was"
+	line "pretty scary!"
 
-	para "不過我更在意的是"
-	line "這面牆壁……"
+	para "But I'm more"
+	line "concerned about"
+	cont "this wall here…"
 	done
 
 RuinsOfAlphKabutoChamberUnusedText: ; unreferenced
-	text "牆壁上的圖紋"
-	line "看起來像是文字！"
+	text "The patterns on"
+	line "the wall appear to"
+	cont "be words!"
 
-	para "那些滑動石板"
-	line "似乎也是某種訊號。"
+	para "And those sliding"
+	line "stone panels seem"
 
-	para "我想那會讓某種"
-	line "寶可夢出現，"
-	cont "但目前還不清楚……"
+	para "to be signals of"
+	line "some kind."
+
+	para "I think they make"
+	line "#MON appear,"
+
+	para "but it's not clear"
+	line "yet…"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternLeftText:
-	text "牆壁上浮現了"
-	line "神秘的圖紋……"
+	text "Patterns appeared"
+	line "on the walls…"
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "It's UNOWN text!"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:
-	text "牆壁上浮現了"
-	line "神秘的圖紋……"
+	text "Patterns appeared"
+	line "on the walls…"
 	done
 
 RuinsOfAlphKabutoChamberWallHoleText:
-	text "牆壁上開了一個"
-	line "大洞！"
+	text "There's a big hole"
+	line "in the wall!"
 	done
 
 RuinsOfAlphKabutoChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "模型。"
+	text "It's a replica of"
+	line "an ancient #-"
+	cont "MON."
 	done
 
 RuinsOfAlphKabutoChamberDescriptionText:
-	text "潛伏在海底的"
-	line "寶可夢。"
+	text "A #MON that hid"
+	line "on the sea floor."
 
-	para "背上的眼睛會不斷"
-	line "掃視周圍。"
+	para "Eyes on its back"
+	line "scanned the area."
 	done
 
 RuinsOfAlphKabutoChamber_MapEvents:

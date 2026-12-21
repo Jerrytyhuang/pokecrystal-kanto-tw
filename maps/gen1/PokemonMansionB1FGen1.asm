@@ -104,66 +104,66 @@ PokemonMansionB1FG1Redraw:
 
 
 TrainerPokemonMansionB1FG1ASeenText:
-	text "糟糕。"
-	line "我現在"
-	cont "在哪裡啊？"
+	text "Uh-oh. Where am"
+	line "I now?"
 	done
 
 TrainerPokemonMansionB1FG1ABeatenText:
-	text "嗚喔！"
+	text "Awooh!"
 	done
 
 TrainerPokemonMansionB1FG1AAfterText:
-	text "這裡到處都"
-	line "找得到東西。"
+	text "You can find stuff"
+	line "lying around."
 	done
 
 TrainerPokemonMansionB1FG1BSeenText:
-	text "這裡是做"
-	line "研究的好地方。"
+	text "This place is"
+	line "ideal for a lab."
 	done
 
 TrainerPokemonMansionB1FG1BBeatenText:
-	text "那是"
-	line "怎樣啦？"
+	text "What"
+	line "was that for?"
 	done
 
 TrainerPokemonMansionB1FG1BAfterText:
-	text "我喜歡這裡！"
-	line "很適合"
-	cont "我的研究！"
+	text "I like it here!"
+	line "It's conducive to"
+	cont "my studies!"
 	done
 
 PokemonMansionB1FG1DiaryScriptText:
-	text "日記：９月１日"
-	line "超夢的力量"
-	cont "實在太強了。"
-	para "我們沒辦法"
-	line "抑制牠凶暴的"
-	cont "本性……"
+	text "Diary; Sept. 1"
+	line "MEWTWO is far too"
+	cont "powerful."
+	para "We have failed to"
+	line "curb its vicious"
+	cont "tendencies..."
 	done
 
 PokemonMansionB1FG1FoundKeyText:
-	text "<PLAYER>找到了"
-	line "秘密鑰匙！"
+	text "<PLAYER> found"
+	line "SECRET KEY!"
 	done
 
 PokemonMansionB1FG1KeyInfoText:
-	text "<PLAYER>把秘密鑰匙"
-	line "收進了重要物品裡。"
+	text "<PLAYER> put the"
+	line "SECRET KEY in the"
+	cont "KEY ITEM pocket."
 	done
 
 PokemonMansionB1FG1SwitchText:
-	text "秘密開關！"
-	para "要按下去嗎？"
+	text "A secret switch!"
+	para "Press it?"
 	done
 
 PokemonMansionB1FG1SwitchPressedText:
-	text "誰會不按呢？"
+	text "Who wouldn't?"
 	done
 
 PokemonMansionB1FG1SwitchNotPressedText:
-	text "還是先不要！"
+	text "Not quite yet!"
 	done
 PokemonMansionB1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -96,83 +96,116 @@ GoldenrodUndergroundWarehouseUltraBall:
 	itemball ULTRA_BALL
 
 GruntM24SeenText:
-	text "你是怎麼闖到這裡來"
-	line "的？"
-	para "沒辦法了，只好把你"
-	line "解決掉。"
+	text "How did you get"
+	line "this far?"
+
+	para "I guess it can't"
+	line "be helped. I'll"
+	cont "dispose of you."
 	done
 
 GruntM24BeatenText:
-	text "反過來被解決了……"
+	text "I got disposed of…"
 	done
 
 GruntM24AfterBattleText:
-	text "火箭隊會繼續堅持下"
-	line "去，等待坂木老大回"
-	cont "來。"
-	para "不管付出什麼代價我"
-	line "們都會做到。"
+	text "TEAM ROCKET will"
+	line "keep going, wait-"
+	cont "ing for the return"
+	cont "of GIOVANNI."
+
+	para "We'll do whatever"
+	line "it takes."
 	done
 
 GruntM14SeenText:
-	text "別想再往前一步！"
-	para "我對敵人可不會手下"
-	line "留情，就算是小鬼也"
-	cont "一樣！"
+	text "You're not going"
+	line "any farther!"
+
+	para "I don't show mercy"
+	line "to my enemies, not"
+	cont "even brats!"
 	done
 
 GruntM14BeatenText:
-	text "可惡！"
+	text "Blast it!"
 	done
 
 GruntM14AfterBattleText:
-	text "我輸了……"
-	para "坂木老大，請原諒我"
-	line "！"
+	text "I lost…"
+
+	para "Please forgive me,"
+	line "GIOVANNI!"
 	done
 
 GruntM15SeenText:
-	text "嘿嘿嘿！我記得你！"
-	para "你在我們基地把我修"
-	line "理得很慘呢！"
+	text "Hyuck-hyuck-hyuck!"
+	line "I remember you!"
+
+	para "You got me good"
+	line "at our hideout!"
 	done
 
 GruntM15BeatenText:
-	text "嘿嘿嘿！原來如此，"
-	line "就這點本事啊？"
+	text "Hyuck-hyuck-hyuck!"
+	line "So, that's how?"
 	done
 
 GruntM15AfterBattleText:
-	text "嘿嘿嘿！打得真痛快"
-	line "！我會記住你的！"
+	text "Hyuck-hyuck-hyuck!"
+	line "That was a blast!"
+	cont "I'll remember you!"
 	done
 
 DirectorIntroText:
-	text "局長：誰？什麼？你"
-	line "是來救我的嗎？"
-	para "太感謝你了！"
-	para "對了，廣播塔！廣播"
-	line "塔現在怎麼樣了？"
-	para "被火箭隊佔領了嗎？"
-	para "來，拿著這張鑰匙卡"
-	line "！"
+	text "DIRECTOR: Who?"
+	line "What? You came to"
+	cont "rescue me?"
+
+	para "Thank you!"
+
+	para "The RADIO TOWER!"
+
+	para "What's happening"
+	line "there?"
+
+	para "Taken over by TEAM"
+	line "ROCKET?"
+
+	para "Here. Take this"
+	line "CARD KEY."
 	done
 
 DirectorCardKeyText:
-	text "局長：用這張卡就能"
-	line "打開3樓的鐵門了。"
+	text "DIRECTOR: Use that"
+	line "to open the shut-"
+	cont "ters on 3F."
 	done
 
 DirectorAfterText:
-	text "拜託你一定要幫忙。"
-	para "要是讓他們控制了發"
-	line "射台，真不知道會做"
-	cont "出什麼事！"
-	para "搞不好他們還能用特"
-	line "殊電波控制寶可夢！"
-	para "我只能拜託你了。"
-	para "請救救廣播塔……還有"
-	line "全國所有的寶可夢！"
+	text "I'm begging you to"
+	line "help."
+
+	para "There's no telling"
+	line "what they'll do if"
+
+	para "they control the"
+	line "transmitter."
+
+	para "They may even be"
+	line "able to control"
+
+	para "#MON using a"
+	line "special signal!"
+
+	para "You're the only"
+	line "one I can call on."
+
+	para "Please save the"
+	line "RADIO TOWER…"
+
+	para "And all the #-"
+	line "MON nationwide!"
 	done
 
 GoldenrodUndergroundWarehouse_MapEvents:

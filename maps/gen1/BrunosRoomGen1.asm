@@ -61,37 +61,36 @@ BrunoG1Script:
 
 
 BrunoG1IntroText:
-	text "我是四天王的"
-	line "希巴！"
-	para "經過嚴格的"
-	line "鍛鍊，人和"
-	cont "寶可夢都能"
-	cont "變得更強！"
-	para "我一直和我的"
-	line "寶可夢一起"
-	cont "做重量訓練！"
-	para "<PLAYER>！"
-	para "我們會用"
-	line "壓倒性的力量"
-	cont "把你擊垮！"
-	para "喝哈！"
+	text "I am BRUNO of"
+	line "the ELITE FOUR!"
+	para "Through rigorous"
+	line "training, people"
+	cont "and #MON can"
+	cont "become stronger!"
+	para "I've weight"
+	line "trained with"
+	cont "my #MON!"
+	para "<PLAYER>!"
+	para "We will grind you"
+	line "down with our"
+	cont "superior power!"
+	para "Hoo hah!"
 	done
 
 BrunoG1WinText:
-	text "為什麼？"
-	line "我怎麼會輸？"
+	text "Why?"
+	line "How could I lose?"
 	prompt
 
 BrunoG1AfterText:
-	text "我的任務"
-	line "完成了！"
-	para "去面對你的"
-	line "下一個挑戰吧！"
+	text "My job is done!"
+	line "Go face your next"
+	cont "challenge!"
 	done
 
 BrunoG1DontRunAwayText:
-	text "某人的聲音："
-	line "不要逃跑！"
+	text "Someone's voice:"
+	line "Don't run away!"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
 BrunoG1WalkInMovement:

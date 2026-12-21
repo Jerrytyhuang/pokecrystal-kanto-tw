@@ -48,109 +48,110 @@ Route10G1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 TrainerRoute10G1PokemaniacASeenText:
-	text "哇，你也是"
-	line "寶可夢狂嗎？"
-	cont "要不要看我的收藏？"
+	text "Wow, are you a"
+	line "#MANIAC too?"
+	cont "Want to see my"
+	cont "collection?"
 	done
 
 TrainerRoute10G1PokemaniacABeatenText:
-	text "哼。"
-	line "我才沒生氣！"
+	text "Humph. I'm not"
+	line "angry!"
 	done
 
 TrainerRoute10G1PokemaniacAAfterText:
-	text "我家裡還有"
-	line "更稀有的寶可夢！"
+	text "I have more rare"
+	line "#MON at home!"
 	done
 
 TrainerRoute10G1HikerASeenText:
-	text "哈—哈哈—啊—哈！"
+	text "Ha-hahah-ah-ha!"
 	done
 
 TrainerRoute10G1HikerABeatenText:
-	text "哈—哈哈！"
-	line "我不是在笑！"
-	cont "是花—花粉症！"
-	cont "哈哈—哈啾！"
+	text "Ha-haha! Not"
+	line "laughing! Ha-hay"
+	cont "fever!"
+	cont "Haha-ha-choo!"
 	done
 
 TrainerRoute10G1HikerAAfterText:
-	text "哈哈—哈啾！"
-	line "哈啾！"
-	cont "吸！吸鼻子！"
+	text "Haha-ha-choo!"
+	line "Ha-choo! Snort!"
+	cont "Snivel!"
 	done
 
 TrainerRoute10G1PokemaniacBSeenText:
-	text "嗨，小朋友，"
-	line "想看我的寶可夢嗎？"
+	text "Hi kid, want to"
+	line "see my #MON?"
 	done
 
 TrainerRoute10G1PokemaniacBBeatenText:
-	text "不！"
-	line "我的寶可夢！"
+	text "Oh no! My #MON!"
 	done
 
 TrainerRoute10G1PokemaniacBAfterText:
-	text "我討厭你，"
-	line "因為你打贏了我！"
+	text "I dislike you for"
+	line "beating me!"
 	done
 
 TrainerRoute10G1PicnickerASeenText:
-	text "我去挑戰過道館"
-	line "好幾次，"
-	cont "但每次都輸了。"
+	text "I've been to a"
+	line "#MON GYM a few"
+	cont "times. But, I lost"
+	cont "each time."
 	done
 
 TrainerRoute10G1PicnickerABeatenText:
-	text "噢！"
-	line "又搞砸了！"
+	text "Ohh! Blew it"
+	line "again!"
 	done
 
 TrainerRoute10G1PicnickerAAfterText:
-	text "我發現有些寶可夢狂"
-	line "在附近徘徊。"
+	text "I noticed some"
+	line "#MANIACs"
+	cont "prowling around."
 	done
 
 TrainerRoute10G1HikerBSeenText:
-	text "啊！山上的空氣"
-	line "真是美味！"
+	text "Ah! This mountain"
+	line "air is delicious!"
 	done
 
 TrainerRoute10G1HikerBBeatenText:
-	text "腦袋"
-	line "清醒多了！"
+	text "That cleared my"
+	line "head!"
 	done
 
 TrainerRoute10G1HikerBAfterText:
-	text "我吸了太多山上的空"
-	line "氣，"
-	cont "肚子都脹了！"
+	text "I feel bloated on"
+	line "mountain air!"
 	done
 
 TrainerRoute10G1PicnickerBSeenText:
-	text "這趟登山太辛苦了，"
-	line "我有點頭暈。"
+	text "I'm feeling a bit"
+	line "faint from this"
+	cont "tough hike."
 	done
 
 TrainerRoute10G1PicnickerBBeatenText:
-	text "我"
-	line "撐不住了！"
+	text "I'm not up to it!"
 	done
 
 TrainerRoute10G1PicnickerBAfterText:
-	text "這裡的寶可夢都好圓"
-	line "滾滾！"
-	cont "應該會有一隻粉紅色"
-	cont "、"
-	cont "帶著花紋的才對！"
+	text "The #MON here"
+	line "are so chunky!"
+	cont "There should be a"
+	cont "pink one with a"
+	cont "floral pattern!"
 	done
 
 Route10G1RockTunnelSignText:
-	text "岩山隧道"
+	text "ROCK TUNNEL"
 	done
 
 Route10G1PowerPlantSignText:
-	text "發電廠"
+	text "POWER PLANT"
 	done
 Route10Gen1_MapEvents:
 	db 0, 0 ; filler

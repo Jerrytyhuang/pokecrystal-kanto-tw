@@ -41,63 +41,67 @@ SSAnneKitchenG1Cook6Script:
 	jumptextfaceplayer SSAnneKitchenG1Cook6ScriptText
 
 SSAnneKitchenG1Cook1ScriptText:
-	text "喂，小傢伙！"
-	line "我們正在忙！"
-	cont "別擋路！"
+	text "You, mon petit!"
+	line "We're busy here!"
+	cont "Out of the way!"
 	done
 
 SSAnneKitchenG1Cook2ScriptText:
-	text "我在垃圾桶裡"
-	line "看到一顆奇怪的球。"
+	text "I saw an odd ball"
+	line "in the trash."
 	done
 
 SSAnneKitchenG1Cook3ScriptText:
-	text "我忙到"
-	line "頭都暈了！"
+	text "I'm so busy I'm"
+	line "getting dizzy!"
 	done
 
 SSAnneKitchenG1Cook4ScriptText:
-	text "哼哼哼～哼哼～"
-	para "我每天都在削馬鈴薯"
-	line "！"
-	cont "哼哼……"
+	text "Hum-de-hum-de-"
+	line "ho..."
+	para "I peel spuds"
+	line "every day!"
+	cont "Hum-hum..."
 	done
 
 SSAnneKitchenG1Cook5ScriptText:
-	text "你聽說過卡比獸嗎？"
-	para "牠成天就只會"
-	line "吃和睡！"
+	text "Did you hear about"
+	line "SNORLAX?"
+	para "All it does is"
+	line "eat and sleep!"
 	done
 
 SSAnneKitchenG1Cook6ScriptText:
-	text "嗚……嗚……"
-	para "我每天都只能"
-	line "切洋蔥……"
-	cont "嗚……"
+	text "Snivel...Sniff..."
+	para "I only get to"
+	line "peel onions..."
+	cont "Snivel..."
 	done
 
 SSAnneKitchenG1ChefText:
-	text "咳咳！我正是"
-	line "這裡的主廚！"
-	para "今天的主菜是……"
+	text "Er-hem! Indeed I"
+	line "am le CHEF!"
+	para "Le main course is"
+	line "..."
 	done
 
 SSAnneKitchenG1SalmonText:
-	text "鮭魚沙拉！"
-	para "客人們大概又要"
-	line "抱怨怎麼又是魚了！"
+	text "Salade de Salmon!"
+	para "Les guests may"
+	line "gripe it's fish"
+	cont "again, however!"
 	done
 
 SSAnneKitchenG1EelsText:
-	text "碳烤鰻魚！"
-	para "恐怕客人們"
-	line "要造反了。"
+	text "Eels au Barbecue!"
+	para "Les guests will"
+	line "mutiny, I fear."
 	done
 
 SSAnneKitchenG1BeefText:
-	text "頂級牛排！"
-	para "可是，牛肉"
-	line "還夠不夠呢？"
+	text "Prime Beef Steak!"
+	para "But, have I enough"
+	line "fillets du beef?"
 	done
 SSAnneKitchenGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,92 +1,106 @@
 ArnieMonIsSoCuteText:
-	text "我一直都跟我的"
+	text "I'm always with my"
 	line "@"
 	text_ram wStringBuffer4
-	text "在一起！"
+	text "!"
 
-	para "牠超可愛的！我最"
-	line "喜歡牠了！"
+	para "It's so cute!"
+	line "I just love it!"
 	done
 
 ArnieDefeatedMonText:
-	text "換個話題，我第一"
-	line "次看到@"
-	text_ram wStringBuffer4
-	text "。"
+	text "Changing the topic"
+	line "here, I saw this"
 
-	para "其實打起來還蠻輕"
-	line "鬆的呢。"
+	para "@"
+	text_ram wStringBuffer4
+	text " for the"
+	line "first time."
+
+	para "It was easy to"
+	line "beat, actually."
 	done
 
 ArnieLostAMonText:
-	text "我想問一下，你手"
-	line "上有@"
+	text "I was wondering,"
+	line "do you happen to"
+	cont "have @"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "?"
 
-	para "我怎麼抓都抓不到"
-	line "。牠的弱點到底是"
-	cont "什麼呢？"
+	para "I can't seem to"
+	line "catch one. What is"
+
+	para "its weakness, I"
+	line "wonder."
 	done
 
 ArnieBattleRematchText:
-	text "嘿，來讓寶可夢對"
-	line "戰吧！"
+	text "Hey, let's battle"
+	line "our #MON!"
 
-	para "不管是對戰還是捕"
-	line "蟲大賽，我都不會"
-	cont "輸給你的！"
+	para "I won't lose to"
+	line "you battling or in"
 
-	para "我會在@"
+	para "the Bug-Catching"
+	line "Contest!"
+
+	para "I'll be here on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你喔！"
+	text "!"
 	done
 
 ArnieHangUpText:
-	text "下次再聊吧！"
+	text "Let's talk again,"
+	line "huh?"
 	done
 
 ArnieSwarmText:
-	text "太好了，聯絡到你"
-	line "了！"
+	text "Boy, am I glad I"
+	line "caught you!"
 
-	para "一大群@"
+	para "A whole bunch of"
+	line "@"
 	text_ram wStringBuffer4
-	text_start
-	line "出現在@"
-	text_ram wStringBuffer5
-	text_start
-	cont "附近了！"
+	text " have"
 
-	para "你一定要來看看！"
+	para "appeared around"
+	line "@"
+	text_ram wStringBuffer5
+	text "!"
+
+	para "You have to see"
+	line "this!"
 	done
 
 ArnieHaventSeenRareMonText:
-	text "我最近沒什麼運氣"
-	line "看到稀有寶可夢…"
+	text "I haven't had any"
+	line "luck seeing rare"
+	cont "#MON lately…"
 
-	para "但我知道牠們一定"
-	line "就在某處！"
+	para "But I know they're"
+	line "out there!"
 	done
 
 ArnieReminderText:
-	text "嘿，你現在在哪裡"
-	line "？"
+	text "Hey, where are you"
+	line "now?"
 
-	para "來對戰吧！我會在"
-	line "@"
+	para "Let's battle. I'll"
+	line "be waiting for you"
+	cont "on @"
 	text_ram wStringBuffer5
-	text "等你！"
+	text "!"
 	done
 
 ArnieHurryText:
-	text "喂？你到底要不要"
-	line "來呀？"
+	text "Hello? Are you"
+	line "coming or what?"
 
-	para "再不來就要錯過蜻"
-	line "蜻蜓了喔！"
+	para "You're missing out"
+	line "on seeing YANMA!"
 
-	para "快點來35號道路吧"
-	line "！"
+	para "Get down to ROUTE"
+	line "35 right now!"
 	done

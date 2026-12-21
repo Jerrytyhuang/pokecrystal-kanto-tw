@@ -24,20 +24,22 @@ VioletNicknameSpeechHouseBirdScript:
 	end
 
 VioletNicknameSpeechHouseTeacherText:
-	text "她會用自己喜歡"
-	line "的食物來取名字。"
-	para "我是說，"
-	line "她給寶可夢"
-	cont "取的暱稱。"
+	text "She uses the names"
+	line "of her favorite"
+	cont "things to eat."
+
+	para "For the nicknames"
+	line "she gives to her"
+	cont "#MON, I mean."
 	done
 
 VioletNicknameSpeechHouseLassText:
-	text "我叫我的波波"
-	line "「草莓」！"
+	text "I call my PIDGEY"
+	line "STRAWBERRY!"
 	done
 
 VioletNicknameSpeechHouseBirdText:
-	text "草莓：啾啾！"
+	text "STRAWBERRY: Pijji!"
 	done
 
 VioletNicknameSpeechHouse_MapEvents:

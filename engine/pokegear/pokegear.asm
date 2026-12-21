@@ -113,7 +113,6 @@ PokeGear:
 
 Pokegear_LoadGFX:
 	call ClearVBank1
-	call TWEnableAltRing ; Kanto TW: full-screen UI, VRAM bank 1 $9000 is free for glyphs
 	ld hl, TownMapGFX
 	ld de, vTiles2
 	ld a, BANK(TownMapGFX)
@@ -321,7 +320,7 @@ InitPokegearTilemap:
 	ret
 
 .switch
-	db " 切換▶@"
+	db " SWITCH▶@"
 
 .Map:
 	ld a, [wPokegearMapPlayerIconLandmark]
@@ -1250,9 +1249,9 @@ PokegearPhoneContactSubmenu:
 .CallDeleteCancelStrings:
 	dwcoord 10, 6
 	db 3
-	db   "打電話"
-	next "刪除"
-	next "取消"
+	db   "CALL"
+	next "DELETE"
+	next "CANCEL"
 	db   "@"
 
 .CallDeleteCancelJumptable:
@@ -1263,8 +1262,8 @@ PokegearPhoneContactSubmenu:
 .CallCancelStrings:
 	dwcoord 10, 8
 	db 2
-	db   "打電話"
-	next "取消"
+	db   "CALL"
+	next "CANCEL"
 	db   "@"
 
 .CallCancelJumptable:
@@ -1612,7 +1611,7 @@ LoadStation_BuenasPassword:
 	ld de, BuenasPasswordName
 	ret
 
-BuenasPasswordName:    db "葵的暗號秀@"
+BuenasPasswordName:    db "BUENA'S PASSWORD@"
 NotBuenasPasswordName: db "@"
 
 LoadStation_UnownRadio:
@@ -1745,15 +1744,15 @@ NoRadioName:
 	call Textbox
 	ret
 
-OaksPKMNTalkName:     db "大木博士的講座@"
-PokedexShowName:      db "寶可夢圖鑑節目@"
-PokemonMusicName:     db "寶可夢音樂@"
-LuckyChannelName:     db "幸運頻道@"
+OaksPKMNTalkName:     db "OAK's <PK><MN> Talk@"
+PokedexShowName:      db "#DEX Show@"
+PokemonMusicName:     db "#MON Music@"
+LuckyChannelName:     db "Lucky Channel@"
 UnownStationName:     db "?????@"
 
-PlacesAndPeopleName:  db "地區與人物@"
-LetsAllSingName:      db "大家一起唱！@"
-PokeFluteStationName: db "寶可夢之笛@"
+PlacesAndPeopleName:  db "Places & People@"
+LetsAllSingName:      db "Let's All Sing!@"
+PokeFluteStationName: db "# FLUTE@"
 
 _TownMap:
 	ld hl, wOptions
@@ -2191,7 +2190,7 @@ TownMapBubble:
 	ret
 
 .Where:
-	db "要去哪裡？@"
+	db "Where?@"
 
 .Name:
 ; We need the map location of the default flypoint
@@ -2517,7 +2516,7 @@ Pokedex_GetArea:
 	ret
 
 .String_SNest:
-	db "的棲息地@"
+	db "'s NEST@"
 
 .GetAndPlaceNest:
 	ld [wTownMapCursorLandmark], a

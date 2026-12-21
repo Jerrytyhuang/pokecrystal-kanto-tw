@@ -31,33 +31,38 @@ HiddenPowerHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 HiddenPowerGuyText1:
-	text "……你走到這麼遠的"
-	line "地方來了啊……"
+	text "…You have strayed"
+	line "far…"
 
-	para "我在此靜心冥想，"
-	line "體內覺醒了一股"
-	cont "全新的力量。"
+	para "Here I have medi-"
+	line "tated. Inside me,"
 
-	para "就讓我把這股力量"
-	line "分享給你的寶可夢。"
-	cont "收下吧，孩子。"
+	para "a new power has"
+	line "been awakened."
+
+	para "Let me share my"
+	line "power with your"
+
+	para "#MON."
+	line "Take this, child."
 	done
 
 HiddenPowerGuyText2:
-	text "看見了嗎？那就是"
-	line "覺醒力量！"
+	text "Do you see it? It"
+	line "is HIDDEN POWER!"
 
-	para "它能引出寶可夢"
-	line "潛藏的力量進行"
-	cont "攻擊。"
+	para "It draws out the"
+	line "power of #MON"
+	cont "for attacking."
 
-	para "切記，它的屬性與"
-	line "威力會依使用的"
-	cont "寶可夢而改變。"
+	para "Remember this: its"
+	line "type and power de-"
+	cont "pend on the #-"
+	cont "MON using it."
 	done
 
 HiddenPowerGuyText3:
-	text "我正在冥想中……"
+	text "I am meditating…"
 	done
 
 LakeOfRageHiddenPowerHouse_MapEvents:

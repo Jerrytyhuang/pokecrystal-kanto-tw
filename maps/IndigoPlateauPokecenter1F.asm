@@ -262,117 +262,128 @@ PlateauRivalLeavesMovement:
 	step_end
 
 IndigoPlateauPokecenter1FCooltrainerMText:
-	text "在寶可夢聯盟，"
-	line "你要接受四天王"
-	cont "的考驗。"
+	text "At the #MON"
+	line "LEAGUE, you'll get"
 
-	para "你必須打敗"
-	line "他們全部的人。"
+	para "tested by the"
+	line "ELITE FOUR."
 
-	para "如果輸了，"
-	line "就得從頭再來！"
+	para "You have to beat"
+	line "them all. If you"
+
+	para "lose, you have to"
+	line "start all over!"
 	done
 
 PlateauEthanText1:
-	text "響：<PLAYER>！"
-	line "我們在石英高原"
-	cont "再次碰頭了呢！"
-	para "既然都要挑戰"
-	line "四天王，就先跟"
-	cont "我再來一場吧！"
+	text "ETHAN: <PLAYER>!"
+	line "We meet again at"
+	cont "INDIGO PLATEAU!"
+	para "Before you face"
+	line "the ELITE FOUR,"
+	cont "battle me once more!"
 	done
 
 PlateauEthanWinText:
-	text "響：唔……"
-	line "還是贏不了你！"
+	text "ETHAN: Ugh..."
+	line "Still can't win!"
 	done
 
 PlateauEthanLoseText:
-	text "響：太棒了！"
-	line "我的夥伴們最棒了！"
+	text "ETHAN: Awesome!"
+	line "My team's the best!"
 	done
 
 PlateauEthanText2:
-	text "響：呼，真是一場"
-	line "痛快的對戰！"
-	para "四天王那邊就靠你"
-	line "去大顯身手囉！"
+	text "ETHAN: Whew, what"
+	line "a great battle!"
+	para "Go show the ELITE"
+	line "FOUR what you got!"
 	done
 
 PlateauRivalText1:
-	text "站住。"
+	text "Hold it."
 
-	para "你現在打算要去"
-	line "挑戰寶可夢聯盟嗎？"
+	para "You're going to"
+	line "take the #MON"
 
-	para "我不會讓你"
-	line "得逞的。"
+	para "LEAGUE challenge"
+	line "now?"
 
-	para "我精心訓練的"
-	line "寶可夢會把你"
-	cont "打得落花流水。"
+	para "That's not going"
+	line "to happen."
 
-	para "<PLAYER>！"
-	line "我要向你挑戰！"
+	para "My super-well-"
+	line "trained #MON"
+
+	para "are going to pound"
+	line "you."
+
+	para "<PLAYER>!"
+	line "I challenge you!"
 	done
 
 PlateauRivalWinText:
-	text "……"
+	text "…"
 
-	para "好吧……我輸了……"
+	para "OK--I lost…"
 	done
 
 PlateauRivalText2:
-	text "……可惡……"
-	line "我還是贏不了……"
+	text "…Darn… I still"
+	line "can't win…"
 
-	para "我……我得再多"
-	line "為我的寶可夢"
-	cont "想想才行……"
+	para "I… I have to think"
+	line "more about my"
+	cont "#MON…"
 
-	para "哼！你可別輸了！"
+	para "Humph! Try not to"
+	line "lose!"
 	done
 
 PlateauRivalLoseText:
-	text "……"
+	text "…"
 
-	para "呼……"
-	line "只要和夥伴一起，"
+	para "Whew…"
+	line "With my partners,"
 
-	para "我一定能成為"
-	line "聯盟冠軍！"
+	para "I'm going to be"
+	line "the CHAMPION!"
 	done
 
 TeleportGuyText1:
-	text "啊！你要去挑戰"
-	line "四天王了嗎？"
-	cont "你確定準備好了？"
+	text "Ah! You're chal-"
+	line "lenging the ELITE"
 
-	para "如果還想多鍛鍊"
-	line "一下的話，"
+	para "FOUR? Are you sure"
+	line "you're ready?"
 
-	para "我的凱西可以"
-	line "幫你喔。"
+	para "If you need to"
+	line "train some more,"
 
-	para "牠能用瞬間移動"
-	line "送你回家。"
+	para "my ABRA can help"
+	line "you."
 
-	para "現在要回家嗎？"
+	para "It can TELEPORT"
+	line "you home."
+
+	para "Would you like to"
+	line "go home now?"
 	done
 
 TeleportGuyYesText:
-	text "好好好。"
-	line "在腦海裡想著"
-	cont "你的家吧……"
+	text "OK, OK. Picture"
+	line "your house in your"
+	cont "mind…"
 	done
 
 TeleportGuyNoText:
-	text "好好好。"
-	line "祝你好運囉！"
+	text "OK, OK. The best"
+	line "of luck to you!"
 	done
 
 AbraText:
-	text "凱西：凱……西……"
+	text "ABRA: Aabra…"
 	done
 
 IndigoPlateauPokecenter1F_MapEvents:

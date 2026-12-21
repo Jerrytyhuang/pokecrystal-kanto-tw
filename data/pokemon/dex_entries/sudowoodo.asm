@@ -1,10 +1,10 @@
-	db "模仿@" ; species name
-	dw 12, 380 ; height (dm), weight (hg)
+	db "IMITATION@" ; species name
+	dw 311, 840 ; height, weight
 
-	db   "如果在完全沒有風"
-	next "的時候看見樹枝在"
-	next "搖晃，那其實不是"
+	db   "If a tree branch"
+	next "shakes when there"
+	next "is no wind, it's a"
 
-	page "樹，而是樹才怪。"
-	next "牠很討厭淋雨，"
-	next "下雨時就會躲起來。@"
+	page "SUDOWOODO, not a"
+	next "tree. It hides"
+	next "from the rain.@"

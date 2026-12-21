@@ -113,76 +113,72 @@ VR3FG1TMExplosion:
 	itemball TM_STEEL_WING ; Gen 1 TM47 (Explosion) -> Crystal TM47 by number
 
 VR3FG1BoulderFellText:
-	text "巨石掉進"
-	line "洞裡了！"
+	text "The boulder fell"
+	line "into the hole!"
 	done
 
 TrainerVR3FG1ASeenText:
-	text "我聽說有個"
-	line "天才少年的"
-	cont "傳聞！"
+	text "I heard rumors of"
+	line "a child prodigy!"
 	done
 
 TrainerVR3FG1ABeatenText:
-	text "傳聞果然"
-	line "是真的！"
+	text "The"
+	line "rumors were true!"
 	done
 
 TrainerVR3FG1AAfterText:
-	text "你打敗了"
-	line "火箭隊的坂木？"
+	text "You beat GIOVANNI"
+	line "of TEAM ROCKET?"
 	done
 
 TrainerVR3FG1BSeenText:
-	text "我來讓你看看"
-	line "你有多少"
-	cont "實力吧！"
+	text "I'll show you just"
+	line "how good you are!"
 	done
 
 TrainerVR3FG1BBeatenText:
-	text "氣死"
-	line "我了！"
+	text "I'm"
+	line "furious!"
 	done
 
 TrainerVR3FG1BAfterText:
-	text "你讓我見識到"
-	line "我自己有多少"
-	cont "實力了！"
+	text "You showed me just"
+	line "how good I was!"
 	done
 
 TrainerVR3FG1CSeenText:
-	text "只有被選中的人"
-	line "才能通過"
-	cont "這裡！"
+	text "Only the chosen"
+	line "can pass here!"
 	done
 
 TrainerVR3FG1CBeatenText:
-	text "我不敢"
-	line "相信！"
+	text "I"
+	line "don't believe it!"
 	done
 
 TrainerVR3FG1CAfterText:
-	text "這裡的訓練家"
-	line "都要前往"
-	cont "寶可夢聯盟！"
-	cont "你要小心！"
+	text "All trainers here"
+	line "are headed to the"
+	cont "#MON LEAGUE!"
+	cont "Be careful!"
 	done
 
 TrainerVR3FG1DSeenText:
-	text "訓練家就是"
-	line "為了尋找更強的"
-	cont "對手而活！"
+	text "Trainers live to"
+	line "seek stronger"
+	cont "opponents!"
 	done
 
 TrainerVR3FG1DBeatenText:
-	text "喔！"
-	line "好強！"
+	text "Oh!"
+	line "So strong!"
 	done
 
 TrainerVR3FG1DAfterText:
-	text "經歷艱苦的"
-	line "戰鬥，"
-	cont "就會變得更強！"
+	text "By fighting tough"
+	line "battles, you get"
+	cont "stronger!"
 	done
 VictoryRoad3FGen1_MapEvents:
 	db 0, 0 ; filler

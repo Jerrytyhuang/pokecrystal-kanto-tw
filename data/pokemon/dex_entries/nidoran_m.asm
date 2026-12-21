@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
-	dw 5, 90 ; height (dm), weight (hg)
+	db "POISON PIN@" ; species name
+	dw 108, 200 ; height, weight
 
-	db   "為了能第一時間"
-	next "察覺周圍的危險，"
-	next "會不斷地朝著四面"
+	db   "It constantly"
+	next "moves its large"
+	next "ears in many"
 
-	page "八方轉動那對大大的"
-	next "耳朵來傾聽"
-	next "周遭的動靜。@"
+	page "directions in"
+	next "order to detect"
+	next "danger right away.@"

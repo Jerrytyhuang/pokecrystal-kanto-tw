@@ -152,48 +152,53 @@ TrainerSailorHuey:
 	end
 
 SailorHueySeenText:
-	text "海上男兒隨時都"
-	line "熱血沸騰地想打"
-	cont "一場好架！"
+	text "Men of the sea are"
+	line "always spoiling"
+	cont "for a good fight!"
 	done
 
 SailorHueyBeatenText:
-	text "唔啊！"
-	line "我輸了！"
+	text "Urf!"
+	line "I lose!"
 	done
 
 SailorHueyUnusedText: ; unreferenced
-	text "好強的力量！"
-	line "要不要跟我一起"
+	text "What power!"
+	line "How would you like"
 
-	para "出海航行呢？"
+	para "to sail the seas"
+	line "with me?"
 	done
 
 GentlemanAlfredSeenText:
-	text "嗯？這裡可不是"
-	line "玩耍的地方。"
+	text "Hm? This is no"
+	line "place for playing."
 	done
 
 GentlemanAlfredBeatenText:
-	text "啊！看來你是"
-	line "認真的呢。"
+	text "Ah! I can see that"
+	line "you're serious."
 	done
 
 GentlemanAlfredAfterBattleText:
-	text "塔頂有一隻負責"
-	line "點亮燈塔的寶可夢。"
+	text "Up top is a #-"
+	line "MON that keeps the"
+	cont "LIGHTHOUSE lit."
 
-	para "但聽說牠現在生病"
-	line "了，普通的藥似乎"
-	cont "治不好牠。"
+	para "But I hear that"
+	line "it's sick now and"
+
+	para "can't be cured by"
+	line "ordinary medicine."
 	done
 
 SailorHueyGiveProteinText:
-	text "哎呀！你還是一樣"
-	line "這麼厲害！"
+	text "Man! You're as"
+	line "tough as ever!"
 
-	para "對了，這個是之前"
-	line "說要給你的藥。"
+	para "Anyway, here's"
+	line "that medicine from"
+	cont "before."
 	done
 
 OlivineLighthouse2F_MapEvents:

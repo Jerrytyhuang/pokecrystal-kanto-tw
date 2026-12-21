@@ -19,17 +19,17 @@ LavenderCuboneHouseG1GirlScript:
 	jumptextfaceplayer LavenderCuboneHouseG1GirlScriptText
 
 LavenderCuboneHouseG1CuboneText:
-	text "卡拉卡拉：咖嚕咕～"
-	line "！"
+	text "CUBONE: Kyarugoo!"
 	done
 
 LavenderCuboneHouseG1GirlScriptText:
-	text "我最討厭那些"
-	line "可怕的火箭隊了！"
-	para "那隻可憐的"
-	line "卡拉卡拉的媽媽……"
-	para "牠為了逃離火箭隊"
-	line "而被殺害了！"
+	text "I hate those"
+	line "horrible ROCKETs!"
+	para "That poor CUBONE's"
+	line "mother..."
+	para "It was killed"
+	line "trying to escape"
+	cont "from TEAM ROCKET!"
 	done
 LavenderCuboneHouseEra1_MapEvents:
 	db 0, 0 ; filler

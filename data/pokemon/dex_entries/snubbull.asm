@@ -1,10 +1,10 @@
-	db "妖精@" ; species name
-	dw 6, 78 ; height (dm), weight (hg)
+	db "FAIRY@" ; species name
+	dw 200, 170 ; height, weight
 
-	db   "其實牠是隻非常"
-	next "膽小的寶可夢。"
-	next "之所以總是拚命地"
+	db   "In truth, it is a"
+	next "cowardly #MON."
+	next "It growls eagerly"
 
-	page "發出低吼聲威嚇，"
-	next "只是為了不讓對手"
-	next "看穿內心的恐懼。@"
+	page "in order to hide"
+	next "its fear from its"
+	next "opponent.@"

@@ -56,107 +56,116 @@ SSAnne2FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerSSAnne2FG1GentlemanASeenText:
-	text "和年輕人比賽，"
-	line "能讓我保持年輕。"
+	text "Competing against"
+	line "the young keeps"
+	cont "me youthful."
 	done
 
 TrainerSSAnne2FG1GentlemanABeatenText:
-	text "打得好！"
-	line "啊，我覺得自己"
-	cont "又年輕起來了！"
+	text "Good fight!"
+	line "Ah, I feel young"
+	cont "again!"
 	done
 
 TrainerSSAnne2FG1GentlemanAAfterText:
-	text "要是15年前，"
-	line "我一定會贏！"
+	text "15 years ago, I"
+	line "would have won!"
 	done
 
 TrainerSSAnne2FG1FisherSeenText:
-	text "來看看我釣到"
-	line "什麼吧！"
+	text "Check out what I"
+	line "fished up!"
 	done
 
 TrainerSSAnne2FG1FisherBeatenText:
-	text "我"
-	line "全部用光了！"
+	text "I'm"
+	line "all out!"
 	done
 
 TrainerSSAnne2FG1FisherAfterText:
-	text "派對？"
-	para "郵輪上的派對"
-	line "應該已經結束了吧。"
+	text "Party?"
+	para "The cruise ship's"
+	line "party should be"
+	cont "over by now."
 	done
 
 TrainerSSAnne2FG1GentlemanBSeenText:
-	text "你喜歡強大的"
-	line "還是稀有的寶可夢？"
+	text "Which do you like,"
+	line "a strong or a"
+	cont "rare #MON?"
 	done
 
 TrainerSSAnne2FG1GentlemanBBeatenText:
-	text "我必須"
-	line "向你致敬！"
+	text "I must"
+	line "salute you!"
 	done
 
 TrainerSSAnne2FG1GentlemanBAfterText:
-	text "我喜歡又強大"
-	line "又稀有的寶可夢。"
+	text "I prefer strong"
+	line "and rare #MON."
 	done
 
 TrainerSSAnne2FG1LassSeenText:
-	text "我在派對上"
-	line "從沒見過你。"
+	text "I never saw you"
+	line "at the party."
 	done
 
 TrainerSSAnne2FG1LassBeatenText:
-	text "放輕鬆"
-	line "一點嘛！"
+	text "Take it"
+	line "easy!"
 	done
 
 TrainerSSAnne2FG1LassAfterText:
-	text "喔，我好喜歡你那些"
-	line "強壯的寶可夢！"
+	text "Oh, I adore your"
+	line "strong #MON!"
 	done
 
 SSAnne2FG1GentlemanFerryScriptText:
-	text "啊，我看過有些寶可"
-	line "夢"
-	cont "會載人渡過水面呢！"
+	text "Ah, I've seen"
+	line "#MON ferry"
+	cont "people across the"
+	cont "water!"
 	done
 
 SSAnne2FG1GrampsScriptText:
-	text "寶可夢可以用居合斬"
-	line "砍掉小樹喔。"
+	text "#MON can CUT"
+	line "down small"
+	cont "bushes."
 	done
 
 SSAnne2FG1SafariGuyScriptText:
-	text "你去過淺紅市的"
-	line "狩獵地帶嗎？"
-	para "那裡有很多"
-	line "稀有的寶可夢！！"
+	text "Have you gone to"
+	line "the SAFARI ZONE"
+	cont "in FUCHSIA CITY?"
+	para "It had many rare"
+	line "kinds of #MON!!"
 	done
 
 SSAnne2FG1LittleBoyScriptText:
-	text "我和爸爸都覺得"
-	line "狩獵地帶超棒的！"
+	text "Me and my Daddy"
+	line "think the SAFARI"
+	cont "ZONE is awesome!"
 	done
 
 SSAnne2FG1BrunetteScriptText:
-	text "船長看起來"
-	line "臉色很差，"
-	cont "好像很不舒服！"
+	text "The CAPTAIN"
+	line "looked really"
+	cont "sick and pale!"
 	done
 
 SSAnne2FG1BeautyScriptText:
-	text "聽說很多人"
-	line "都會暈船！"
+	text "I hear many"
+	line "people get"
+	cont "seasick!"
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "我旅行了這麼多地方"
-	line "，"
-	cont "從沒見過睡成這樣的"
-	cont "寶可夢！"
-	para "大概就像這樣！"
+	text "In all my travels"
+	line "I've never seen"
+	cont "any #MON sleep"
+	cont "like this one!"
+	para "It was something"
+	line "like this!"
 	done
 SSAnne2FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

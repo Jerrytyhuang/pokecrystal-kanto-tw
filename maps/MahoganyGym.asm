@@ -148,184 +148,226 @@ MahoganyGymStatue:
 	jumpstd GymStatue2Script
 
 PryceText_Intro:
-	text "寶可夢和我們一樣"
-	line "在人生中會經歷"
-	cont "許多事情。"
+	text "#MON have many"
+	line "experiences in"
 
-	para "我這一生也見識過"
-	line "承受過不少苦難。"
+	para "their lives, just "
+	line "like we do. "
 
-	para "身為你的前輩，"
-	line "就讓我來告訴你"
-	cont "那是什麼意思。"
+	para "I, too, have seen"
+	line "and suffered much"
+	cont "in my life."
 
-	para "從你還沒出生前，"
-	line "我就一直與寶可夢"
-	cont "為伴了。"
+	para "Since I am your"
+	line "elder, let me show"
+	cont "you what I mean."
 
-	para "我可不會輕易認輸"
+	para "I have been with"
+	line "#MON since"
 
-	para "我，嚴冬的柳伯，"
-	line "就要展現我的力量"
+	para "before you were"
+	line "born."
+
+	para "I do not lose"
+	line "easily."
+
+	para "I, PRYCE--the"
+	line "winter trainer--"
+
+	para "shall demonstrate"
+	line "my power!"
 	done
 
 PryceText_Impressed:
-	text "啊，你的實力真是"
-	line "令我佩服。"
+	text "Ah, I am impressed"
+	line "by your prowess."
 
-	para "憑著你堅強的意志"
-	line "我相信你一定能"
+	para "With your strong"
+	line "will, I know you"
 
-	para "克服人生的所有"
-	line "障礙。"
+	para "will overcome all"
+	line "life's obstacles."
 
-	para "你配得上這枚徽章"
+	para "You are worthy of"
+	line "this BADGE!"
 	done
 
 Text_ReceivedGlacierBadge:
-	text "<PLAYER>獲得了"
-	line "冰凍徽章。"
+	text "<PLAYER> received"
+	line "GLACIERBADGE."
 	done
 
 PryceText_GlacierBadgeSpeech:
-	text "這枚徽章能提升"
-	line "寶可夢的特攻與"
-	cont "特防。"
+	text "That BADGE will"
+	line "raise the SPECIAL"
+	cont "stats of #MON."
 
-	para "同時也能讓寶可夢"
-	line "使用潮旋橫渡激流"
+	para "It also lets your"
+	line "#MON use WHIRL-"
+	cont "POOL to get across"
+	cont "real whirlpools."
 
-	para "還有這個…這是我"
-	line "送你的禮物！"
+	para "And this… This is"
+	line "a gift from me!"
 	done
 
 PryceText_IcyWindSpeech:
-	text "這招式學習器是"
-	line "冰凍之風。"
+	text "That TM contains"
+	line "ICY WIND."
 
-	para "它能造成傷害並"
-	line "降低對手的速度。"
+	para "It inflicts damage"
+	line "and lowers speed."
 
-	para "這正是展現寒冬"
-	line "嚴酷的招式。"
+	para "It demonstrates"
+	line "the harshness of"
+	cont "winter."
 	done
 
 PryceText_CherishYourPokemon:
-	text "當冰雪融化時，"
-	line "春天就會到來。"
+	text "When the ice and"
+	line "snow melt, spring"
+	cont "arrives."
 
-	para "你和寶可夢今後"
-	line "還有很長的歲月要"
-	cont "一起度過。"
+	para "You and your #-"
+	line "MON will be to-"
 
-	para "好好珍惜你們相處"
-	line "的時光吧！"
+	para "gether for many"
+	line "years to come."
+
+	para "Cherish your time"
+	line "together!"
 	done
 
 BoarderRonaldSeenText:
-	text "我要把你的寶可夢"
-	line "凍住，讓你什麼都"
-	cont "做不了！"
+	text "I'll freeze your"
+	line "#MON, so you"
+	cont "can't do a thing!"
 	done
 
 BoarderRonaldBeatenText:
-	text "可惡，什麼都做"
-	line "不到…"
+	text "Darn. I couldn't"
+	line "do a thing."
 	done
 
 BoarderRonaldAfterBattleText:
-	text "我想應該有寶可夢"
-	line "在冰凍狀態下也能"
-	cont "使用的招式吧。"
+	text "I think there's a"
+	line "move a #MON"
+
+	para "can use while it's"
+	line "frozen."
 	done
 
 BoarderBradSeenText:
-	text "這間道館的地板"
-	line "很滑喔。"
+	text "This GYM has a"
+	line "slippery floor."
 
-	para "很有趣對吧？"
+	para "It's fun, isn't"
+	line "it?"
 
-	para "不過我們可不是"
-	line "在這裡玩遊戲的！"
+	para "But hey--we're"
+	line "not playing games"
+	cont "here!"
 	done
 
 BoarderBradBeatenText:
-	text "看出我們有多認真"
-	line "了吧？"
+	text "Do you see how"
+	line "serious we are?"
 	done
 
 BoarderBradAfterBattleText:
-	text "這間道館真棒。"
-	line "我超喜歡和寶可夢"
-	cont "一起滑雪！"
+	text "This GYM is great."
+	line "I love boarding"
+	cont "with my #MON!"
 	done
 
 BoarderDouglasSeenText:
-	text "我知道柳伯的秘密"
+	text "I know PRYCE's"
+	line "secret."
 	done
 
 BoarderDouglasBeatenText:
-	text "好吧，我就告訴你"
-	line "柳伯的秘密。"
+	text "OK. I'll tell you"
+	line "PRYCE's secret."
 	done
 
 BoarderDouglasAfterBattleText:
-	text "柳伯強大的秘密…"
+	text "The secret behind"
+	line "PRYCE's power…"
 
-	para "他每天都會在瀑布"
-	line "下靜坐，鍛鍊自己"
-	cont "的身心。"
+	para "He meditates under"
+	line "a waterfall daily"
+
+	para "to strengthen his"
+	line "mind and body."
 	done
 
 SkierRoxanneSeenText:
-	text "要見我們的館主"
-	line "柳伯，滑冰前得先"
-	cont "動動腦才行。"
+	text "To get to PRYCE,"
+	line "our GYM LEADER,"
+
+	para "you need to think"
+	line "before you skate."
 	done
 
 SkierRoxanneBeatenText:
-	text "論滑雪我是不會"
-	line "輸給你的！"
+	text "I wouldn't lose to"
+	line "you in skiing!"
 	done
 
 SkierRoxanneAfterBattleText:
-	text "如果滑得不夠精準"
-	line "在這間道館是走不"
-	cont "遠的。"
+	text "If you don't skate"
+	line "with precision,"
+
+	para "you won't get far"
+	line "in this GYM."
 	done
 
 SkierClarissaSeenText:
-	text "看我的平行轉彎！"
+	text "Check out my"
+	line "parallel turn!"
 	done
 
 SkierClarissaBeatenText:
-	text "不要啊！害我摔了"
-	line "個大跤！"
+	text "No! You made me"
+	line "wipe out!"
 	done
 
 SkierClarissaAfterBattleText:
-	text "我真不該吹噓自己"
-	line "的滑雪技術…"
+	text "I shouldn't have"
+	line "been bragging"
+	cont "about my skiing…"
 	done
 
 MahoganyGymGuideText:
-	text "柳伯是訓練寶可夢"
-	line "約五十年的老將。"
+	text "PRYCE is a veteran"
+	line "who has trained"
 
-	para "聽說他非常擅長"
-	line "用冰屬性招式把"
-	cont "對手凍僵。"
+	para "#MON for some"
+	line "50 years."
 
-	para "這表示你應該用"
-	line "熾熱的鬥志融化他"
+	para "He's said to be"
+	line "good at freezing"
+
+	para "opponents with"
+	line "ice-type moves."
+
+	para "That means you"
+	line "should melt him"
+
+	para "with your burning"
+	line "ambition!"
 	done
 
 MahoganyGymGuideWinText:
-	text "柳伯確實厲害，"
-	line "但你更了不起！"
+	text "PRYCE is some-"
+	line "thing, but you're"
+	cont "something else!"
 
-	para "真是場跨越世代的"
-	line "熱血對決！"
+	para "That was a hot"
+	line "battle that"
+
+	para "bridged the gen-"
+	line "eration gap!"
 	done
 
 MahoganyGym_MapEvents:

@@ -57,11 +57,11 @@ InitClock:
 	ld b, 2
 	ld c, 15
 	call Textbox
-	hlcoord 9, 7 ; Kanto TW: over the hour digit cell
+	hlcoord 11, 7
 	ld [hl], $1
-	hlcoord 9, 10
+	hlcoord 11, 10
 	ld [hl], $2
-	hlcoord 4, 8 ; Kanto TW: top row of the 12 px glyph line
+	hlcoord 4, 9
 	call DisplayHourOClock
 	ld c, 10
 	call DelayFrames
@@ -87,11 +87,11 @@ InitClock:
 	hlcoord 11, 7
 	lb bc, 2, 7
 	call Textbox
-	hlcoord 13, 7 ; Kanto TW: over the minute digit cell
+	hlcoord 15, 7
 	ld [hl], $1
-	hlcoord 13, 10
+	hlcoord 15, 10
 	ld [hl], $2
-	hlcoord 12, 8
+	hlcoord 12, 9
 	call DisplayMinutesWithMinString
 	ld c, 10
 	call DelayFrames
@@ -169,15 +169,11 @@ SetHour:
 	ld [hl], a
 
 .okay
-	hlcoord 4, 8 ; Kanto TW: glyph row too
-	ld a, ' '
-	ld bc, 15
-	call ByteFill
 	hlcoord 4, 9
 	ld a, ' '
 	ld bc, 15
 	call ByteFill
-	hlcoord 4, 8
+	hlcoord 4, 9
 	call DisplayHourOClock
 	call WaitBGMap
 	and a
@@ -194,7 +190,8 @@ DisplayHourOClock:
 	ld e, l
 	ld d, h
 	call PrintHour
-	ld de, String_oclock ; Kanto TW: 12x12 "點" right after the digit cell
+	inc hl
+	ld de, String_oclock
 	call PlaceString
 	pop hl
 	ret
@@ -261,15 +258,11 @@ SetMinutes:
 	inc a
 	ld [hl], a
 .finish_dpad
-	hlcoord 12, 8 ; Kanto TW: glyph row too
-	ld a, ' '
-	ld bc, 7
-	call ByteFill
 	hlcoord 12, 9
 	ld a, ' '
 	ld bc, 7
 	call ByteFill
-	hlcoord 12, 8
+	hlcoord 12, 9
 	call DisplayMinutesWithMinString
 	call WaitBGMap
 	and a
@@ -279,10 +272,9 @@ SetMinutes:
 	ret
 
 DisplayMinutesWithMinString:
-; hl = top-left tile of the glyph line: 12 px digit cell(s), then "分".
 	ld de, wInitMinuteBuffer
-	lb bc, PRINTNUM_LEFTALIGN | 1, 2
-	call PrintNumBig
+	call PrintTwoDigitNumberLeftAlign
+	inc hl
 	ld de, String_min
 	call PlaceString
 	ret
@@ -306,13 +298,13 @@ OakTimeWhatTimeIsItText:
 	text_end
 
 String_oclock:
-	db "點@"
+	db "o'clock@"
 
 OakTimeWhatHoursText:
 	; What?@ @
 	text_far _OakTimeWhatHoursText
 	text_asm
-	hlcoord 1, 15
+	hlcoord 1, 16
 	call DisplayHourOClock
 	ld hl, .OakTimeHoursQuestionMarkText
 	ret
@@ -326,16 +318,13 @@ OakTimeHowManyMinutesText:
 	text_end
 
 String_min:
-	db "分@"
-
-String_colon:
-	db "：@"
+	db "min.@"
 
 OakTimeWhoaMinutesText:
 	; Whoa!@ @
 	text_far _OakTimeWhoaMinutesText
 	text_asm
-	hlcoord 5, 13
+	hlcoord 7, 14
 	call DisplayMinutesWithMinString
 	ld hl, .OakTimeMinutesQuestionMarkText
 	ret
@@ -346,18 +335,16 @@ OakTimeWhoaMinutesText:
 
 OakText_ResponseToSetTime:
 	text_asm
-	decoord 1, 13
+	decoord 1, 14
 	ld a, [wInitHourBuffer]
 	ld c, a
 	call PrintHour
-	ld de, String_colon
-	call PlaceString
-	ld h, b
-	ld l, c
+	ld [hl], ':'
+	inc hl
 	ld de, wInitMinuteBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNumBig
-	ld b, h ; "！" continues after the minutes
+	call PrintNum
+	ld b, h
 	ld c, l
 	ld a, [wInitHourBuffer]
 	cp MORN_HOUR
@@ -529,13 +516,13 @@ SetDayOfWeek:
 	dw .Saturday
 	dw .Sunday
 
-.Sunday:    db " 星期日@"
-.Monday:    db " 星期一@"
-.Tuesday:   db " 星期二@"
-.Wednesday: db " 星期三@"
-.Thursday:  db " 星期四@"
-.Friday:    db " 星期五@"
-.Saturday:  db " 星期六@"
+.Sunday:    db " SUNDAY@"
+.Monday:    db " MONDAY@"
+.Tuesday:   db " TUESDAY@"
+.Wednesday: db "WEDNESDAY@"
+.Thursday:  db "THURSDAY@"
+.Friday:    db " FRIDAY@"
+.Saturday:  db "SATURDAY@"
 
 .OakTimeWhatDayIsItText:
 	text_far _OakTimeWhatDayIsItText
@@ -686,22 +673,19 @@ MrChrono: ; unreferenced
 	ret
 
 PrintHour:
-; Kanto TW: de = top-left tile of a 12 px glyph line. Draws the
-; time-of-day word (two glyphs), then the hour as 12 px digits.
-; Returns hl = tile after the digits.
-	ld h, d
 	ld l, e
+	ld h, d
 	push bc
 	call GetTimeOfDayString
 	call PlaceString
-	ld h, b
 	ld l, c
+	ld h, b
+	inc hl
 	pop bc
 	call AdjustHourForAMorPM
 	ld [wTextDecimalByte], a
 	ld de, wTextDecimalByte
-	lb bc, PRINTNUM_LEFTALIGN | 1, 2
-	call PrintNumBig
+	call PrintTwoDigitNumberLeftAlign
 	ret
 
 GetTimeOfDayString:
@@ -722,9 +706,9 @@ GetTimeOfDayString:
 	ld de, .day_string
 	ret
 
-.nite_string: db "晚上@"
-.morn_string: db "早上@"
-.day_string:  db "白天@"
+.nite_string: db "NITE@"
+.morn_string: db "MORN@"
+.day_string:  db "DAY@"
 
 AdjustHourForAMorPM:
 ; Convert the hour stored in c (0-23) to a 1-12 value

@@ -21,14 +21,18 @@ FuchsiaMartCooltrainerFScript:
 	jumptextfaceplayer FuchsiaMartCooltrainerFText
 
 FuchsiaMartFisherText:
-	text "本來想買些狩獵地帶"
-	line "的紀念品，可惜現在"
-	cont "已經休園了……"
+	text "I was hoping to"
+	line "buy some SAFARI"
+
+	para "ZONE souvenirs,"
+	line "but it's closed…"
 	done
 
 FuchsiaMartCooltrainerFText:
-	text "狩獵地帶園長的孫女"
-	line "就住在這個鎮上。"
+	text "The SAFARI ZONE"
+	line "WARDEN's grand-"
+	cont "daughter lives in"
+	cont "town."
 	done
 
 FuchsiaMart_MapEvents:

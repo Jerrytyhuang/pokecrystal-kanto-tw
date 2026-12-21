@@ -162,143 +162,184 @@ SproutTower3FRivalLeavesElderMovement:
 	step_end
 
 SproutTowerElderLecturesRivalText:
-	text "長老：你身為"
-	line "訓練家確實"
-	cont "很有實力。"
-	para "依照約定，"
-	line "這個秘傳學習器"
-	cont "給你。"
-	para "不過我要說一句："
-	line "你應該更善待"
-	cont "你的寶可夢。"
-	para "你的戰鬥方式"
-	line "太過嚴苛了。"
-	para "寶可夢不是"
-	line "戰爭的工具……"
+	text "ELDER: You are in-"
+	line "deed skilled as a"
+	cont "trainer."
+
+	para "As promised, here"
+	line "is your HM."
+
+	para "But let me say"
+	line "this: You should"
+
+	para "treat your"
+	line "#MON better."
+
+	para "The way you battle"
+	line "is far too harsh."
+
+	para "#MON are not"
+	line "tools of war…"
 	done
 
 SproutTowerRivalOnlyCareAboutStrongText:
-	text "……"
-	line "……哼！"
-	para "自稱長老，"
-	line "結果這麼弱。"
-	para "這也難怪。"
-	para "我才不會輸給那些"
-	line "滿嘴要善待寶可夢"
-	cont "的笨蛋。"
-	para "我只在乎能贏的"
-	line "強大寶可夢。"
-	para "弱小的寶可夢"
-	line "我才不管。"
+	text "…"
+	line "…Humph!"
+
+	para "He claims to be"
+	line "the ELDER but"
+	cont "he's weak."
+
+	para "It stands to"
+	line "reason."
+
+	para "I'd never lose to"
+	line "fools who babble"
+
+	para "about being nice"
+	line "to #MON."
+
+	para "I only care about"
+	line "strong #MON"
+	cont "that can win."
+
+	para "I really couldn't"
+	line "care less about"
+	cont "weak #MON."
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
-	text "阿銀使用了"
-	line "離洞繩！"
+	text "<RIVAL> used an"
+	line "ESCAPE ROPE!"
 	done
 
 SageLiSeenText:
-	text "你能來真是太好了！"
-	para "喇叭芽之塔"
-	line "是修行的地方。"
-	para "人和寶可夢在這裡"
-	line "考驗彼此的羈絆，"
-	cont "一起創造"
-	cont "光明的未來。"
-	para "我是最後的考驗。"
-	para "讓我看看你和"
-	line "你的寶可夢之間"
-	cont "的羈絆吧！"
+	text "So good of you to"
+	line "come here!"
+
+	para "SPROUT TOWER is a"
+	line "place of training."
+
+	para "People and #MON"
+	line "test their bonds"
+
+	para "to build a bright"
+	line "future together."
+
+	para "I am the final"
+	line "test."
+
+	para "Allow me to check"
+	line "the ties between"
+
+	para "your #MON and"
+	line "you!"
 	done
 
 SageLiBeatenText:
-	text "啊，太出色了！"
+	text "Ah, excellent!"
 	done
 
 SageLiTakeThisFlashText:
-	text "你和你的寶可夢"
-	line "應該能毫無問題地"
-	cont "使用這個招式。"
-	para "收下這個閃光的"
-	line "秘傳學習器吧。"
+	text "You and your #-"
+	line "MON should have"
+
+	para "no problem using"
+	line "this move."
+
+	para "Take this FLASH"
+	line "HM."
 	done
 
 SageLiFlashExplanationText:
-	text "閃光連最黑暗的"
-	line "地方都能照亮。"
-	para "不過要在對戰外"
-	line "使用的話，"
-	cont "需要桔梗市道館"
-	cont "的徽章。"
+	text "FLASH illuminates"
+	line "even the darkest"
+	cont "of all places."
+
+	para "But to use it out"
+	line "of battle, you"
+
+	para "need the BADGE"
+	line "from VIOLET's GYM."
 	done
 
 SageLiAfterBattleText:
-	text "希望你在旅途中"
-	line "不斷學習成長。"
+	text "I hope you learn"
+	line "and grow from your"
+	cont "journey."
 	done
 
 SageJinSeenText:
-	text "我在寶可夢身上"
-	line "修行以求開悟！"
+	text "I train to find"
+	line "enlightenment in"
+	cont "#MON!"
 	done
 
 SageJinBeatenText:
-	text "我的修行"
-	line "還不夠……"
+	text "My training is"
+	line "incomplete…"
 	done
 
 SageJinAfterBattleText:
-	text "寶可夢變強，"
-	line "訓練家也會變強。"
-	para "不，等等。"
-	line "是訓練家變強，"
-	cont "寶可夢也會變強。"
+	text "As #MON grow"
+	line "stronger, so does"
+	cont "the trainer."
+
+	para "No, wait. As the"
+	line "trainer grows"
+
+	para "stronger, so do"
+	line "the #MON."
 	done
 
 SageTroySeenText:
-	text "讓我看看你有多"
-	line "信任你的寶可夢。"
+	text "Let me see how"
+	line "much you trust"
+	cont "your #MON."
 	done
 
 SageTroyBeatenText:
-	text "沒錯，你的信任"
-	line "是真的！"
+	text "Yes, your trust is"
+	line "real!"
 	done
 
 SageTroyAfterBattleText:
-	text "長老就在"
-	line "不遠處了。"
+	text "It is not far to"
+	line "the ELDER."
 	done
 
 SageNealSeenText:
-	text "長老的秘傳學習器"
-	line "連漆黑的黑暗"
-	cont "都能照亮。"
+	text "The ELDER's HM"
+	line "lights even pitch-"
+	cont "black darkness."
 	done
 
 SageNealBeatenText:
-	text "發亮的是"
-	line "我的頭啊！"
+	text "It is my head that"
+	line "is bright!"
 	done
 
 SageNealAfterBattleText:
-	text "願光明照亮"
-	line "你的旅途。"
+	text "Let there be light"
+	line "on your journey."
 	done
 
 SproutTower3FPaintingText:
-	text "一幅氣勢磅礡的"
-	line "喇叭芽畫作。"
+	text "It's a powerful"
+	line "painting of a"
+	cont "BELLSPROUT."
 	done
 
 SproutTower3FStatueText:
-	text "寶可夢的雕像……"
-	para "看起來非常莊嚴。"
+	text "A #MON statue…"
+
+	para "It looks very"
+	line "distinguished."
 	done
 
 SproutTowerAlreadyHaveHMText:
-	text "啊，你已經有啦？"
-	line "那我就給有緣人啦。"
+	text "Oh, you already"
+	line "have that one!"
 	done
 
 SproutTower3F_MapEvents:

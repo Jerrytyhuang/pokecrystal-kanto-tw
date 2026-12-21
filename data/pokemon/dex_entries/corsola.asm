@@ -1,10 +1,10 @@
-	db "珊瑚@" ; species name
-	dw 6, 50 ; height (dm), weight (hg)
+	db "CORAL@" ; species name
+	dw 200, 110 ; height, weight
 
-	db   "頭上的枝角會從"
-	next "乾淨的海水之中"
-	next "吸收養分。"
+	db   "The points on its"
+	next "head absorb"
+	next "nutrients from"
 
-	page "牠們無法在受到"
-	next "污染的海水裡"
-	next "繼續生存下去。@"
+	page "clean water. They"
+	next "cannot survive in"
+	next "polluted water.@"

@@ -51,62 +51,75 @@ FuchsiaCityFruitTree:
 	fruittree FRUITTREE_FUCHSIA_CITY
 
 FuchsiaCityYoungsterText:
-	text "現在的四天王裡，"
-	line "有一位以前是"
-	cont "淺紅道館的館主喔。"
+	text "One of the ELITE"
+	line "FOUR used to be"
+
+	para "the LEADER of"
+	line "FUCHSIA's GYM."
 	done
 
 FuchsiaCityPokefanMText:
-	text "阿桔加入四天王後，"
-	line "由他的女兒繼承了"
-	cont "道館館主之位。"
+	text "KOGA's daughter"
+	line "succeeded him as"
+
+	para "the GYM LEADER"
+	line "after he joined"
+	cont "the ELITE FOUR."
 	done
 
 FuchsiaCityTeacherText:
-	text "狩獵地帶關閉了……"
-	line "它可是淺紅市有名的"
-	cont "景點，真可惜呢。"
+	text "The SAFARI ZONE is"
+	line "closed… It's sad,"
+
+	para "considering it's"
+	line "FUCHSIA's main"
+	cont "attraction."
 	done
 
 FuchsiaCitySignText:
-	text "淺紅市"
+	text "FUCHSIA CITY"
 
-	para "看哪！這就是熱情的"
-	line "淺紅色！"
+	para "Behold! It's"
+	line "Passion Pink!"
 	done
 
 FuchsiaGymSignText:
-	text "淺紅市 寶可夢道館"
-	line "館主：阿杏"
+	text "FUCHSIA CITY"
+	line "#MON GYM"
+	cont "LEADER: JANINE"
 
-	para "帶毒的忍者大師"
+	para "The Poisonous"
+	line "Ninja Master"
 	done
 
 SafariZoneOfficeSignText:
-	text "這裡貼著一張公告…"
+	text "There's a notice"
+	line "here…"
 
-	para "狩獵地帶管理事務所"
-	line "暫停營業，開放時間"
-	cont "另行通知。"
+	para "SAFARI ZONE OFFICE"
+	line "is closed until"
+	cont "further notice."
 	done
 
 WardensHomeSignText:
-	text "狩獵地帶"
-	line "園長的家"
+	text "SAFARI ZONE"
+	line "WARDEN'S HOME"
 	done
 
 SafariZoneClosedSignText:
-	text "園長正在國外旅行。"
+	text "The WARDEN is"
+	line "traveling abroad."
 
-	para "因此狩獵地帶目前"
-	line "暫停開放。"
+	para "Therefore, the"
+	line "SAFARI ZONE is"
+	cont "closed."
 	done
 
 NoLitteringSignText:
-	text "請勿亂丟垃圾。"
+	text "No littering."
 
-	para "請把您的垃圾"
-	line "隨手帶走。"
+	para "Please take your"
+	line "waste with you."
 	done
 
 FuchsiaCity_MapEvents:

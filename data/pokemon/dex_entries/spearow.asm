@@ -1,10 +1,10 @@
-	db "小鳥@" ; species name
-	dw 3, 20 ; height (dm), weight (hg)
+	db "TINY BIRD@" ; species name
+	dw 100, 40 ; height, weight
 
-	db   "為了守護自己的"
-	next "地盤，會一刻也不"
-	next "停歇地在空中四處"
+	db   "To protect its"
+	next "territory, it"
+	next "flies around"
 
-	page "盤旋飛行，並發出"
-	next "尖銳刺耳的高亢"
-	next "鳴叫聲警戒。@"
+	page "ceaselessly,"
+	next "making high-"
+	next "pitched cries.@"

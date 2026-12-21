@@ -210,121 +210,145 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "嗯？你認識正輝？"
-	line "他是我孫子喔。"
+	text "Hm? You know BILL?"
+	line "He's my grandson."
 
-	para "他現在在城都忙著"
-	line "電腦的事，所以我"
-	cont "正在幫他看家。"
+	para "He's in JOHTO. He"
+	line "does something"
+
+	para "with PCs, so I'm"
+	line "house-sitting."
 	done
 
 BillsGrandpaAskToSeeMonText:
-	text "如果你有那隻"
-	line "寶可夢，能讓我"
-	cont "看看嗎？"
+	text "If you have that"
+	line "#MON, may I see"
+	cont "it, please?"
 	done
 
 BillsGrandpaExcitedToSeeText:
-	text "願意讓我看嗎？"
-	line "你人真是太好了！"
+	text "You will show me?"
+	line "How good of you!"
 	done
 
 BillsGrandpaYouDontHaveItTextText:
-	text "你沒有帶在身上嗎？"
-	line "真可惜……"
+	text "You don't have it?"
+	line "That's too bad…"
 	done
 
 BillsGrandpaShownPokemonText:
-	text "啊，原來這就是"
+	text "Ah, so that is"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "真可愛啊！"
-	line "謝謝你特地給我看。"
+	para "Isn't it cute!"
+	line "That's so kind of"
+	cont "you."
 	done
 
 BillsGrandpaTokenOfAppreciationText:
-	text "謝謝！"
+	text "Thanks!"
 
-	para "這個就當作是我的"
-	line "一點謝禮吧。"
+	para "This is a token of"
+	line "my appreciation."
 	done
 
 BillsGrandpaComeAgainText:
-	text "有空再來玩喔。"
+	text "Come visit again"
+	line "sometime."
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "謝謝你讓我看了"
-	line "這麼多可愛的"
-	cont "寶可夢。"
+	text "Thanks for showing"
+	line "me so many cute"
+	cont "#MON."
 
-	para "我今天真的很開心。"
-	line "能活這麼久真好。"
+	para "I really enjoyed"
+	line "myself. I'm glad"
+
+	para "I've lived such a"
+	line "long life."
 	done
 
 BillsGrandpaWrongPokemonText:
-	text "嗯？"
+	text "Hm?"
 
-	para "這好像不是聽說的"
-	line "那隻寶可夢喔。"
+	para "That's not the"
+	line "#MON that I was"
+	cont "told about."
 	done
 
 BillsGrandpaLickitungText:
-	text "我孫子正輝告訴我"
-	line "有隻舌頭很長的"
-	cont "寶可夢。"
+	text "My grandson BILL"
+	line "told me about a"
+
+	para "#MON that has a"
+	line "long tongue."
 	done
 
 BillsGrandpaOddishText:
-	text "我孫子說過有隻"
-	line "圓滾滾、綠色的"
-	cont "寶可夢，"
+	text "Ah, my grandson"
+	line "mentioned a round,"
 
-	para "頭上還長著葉子。"
+	para "green #MON that"
+	line "has leaves growing"
+	cont "on its head."
 	done
 
 BillsGrandpaStaryuText:
-	text "你知道身體裡有顆"
-	line "紅色珠子的海邊"
-	cont "寶可夢嗎？"
+	text "Do you know of a"
+	line "sea #MON that"
 
-	para "就是長得像星星，"
-	line "聽說晚上會出現的"
-	cont "那隻。"
+	para "has a red sphere"
+	line "in its body?"
 
-	para "我真的很想看一眼。"
+	para "You know, the one"
+	line "that's shaped like"
+	cont "a star?"
+
+	para "I heard that it"
+	line "appears at night."
+
+	para "I would surely"
+	line "like to see it."
 	done
 
 BillsGrandpaGrowlitheText:
-	text "正輝跟我提過一隻"
-	line "對訓練家很忠心的"
-	cont "寶可夢。"
+	text "BILL told me about"
+	line "a #MON that is"
 
-	para "聽說牠非常擅長"
-	line "吼叫呢。"
+	para "very loyal to its"
+	line "trainer."
+
+	para "It's supposed to"
+	line "ROAR well."
 	done
 
 BillsGrandpaVulpixText:
-	text "聽說有隻可愛的"
-	line "寶可夢長著六條"
-	cont "尾巴。"
+	text "I heard about a"
+	line "cute #MON that"
+	cont "has six tails."
 
-	para "真想抱抱看那樣"
-	line "可愛的寶可夢呢。"
+	para "I would love to"
+	line "hug a cute #MON"
+	cont "like that."
 	done
 
 BillsGrandpaPichuText:
-	text "你知道那隻超人氣"
-	line "的"
-	cont "寶可夢嗎？"
+	text "Do you know that"
+	line "hugely popular"
+	cont "#MON?"
 
-	para "黃色身體、紅色"
-	line "臉頰的寶可夢。"
+	para "The #MON that"
+	line "has a yellow body"
+	cont "and red cheeks."
 
-	para "我好想看看牠進化"
-	line "前的樣子喔。"
+	para "I would love to"
+	line "see what it looks"
+
+	para "like before it"
+	line "evolves."
 	done
 
 BillsHouse_MapEvents:

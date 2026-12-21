@@ -61,141 +61,153 @@ Route25G1TM19:
 	itemball TM_GIGA_DRAIN
 
 TrainerRoute25G1Youngster1SeenText:
-	text "附近的訓練家都會來"
-	line "這裡練習！"
+	text "Local trainers"
+	line "come here to"
+	cont "practice!"
 	done
 
 TrainerRoute25G1Youngster1BeatenText:
-	text "你還不錯嘛。"
+	text "You're decent."
 	done
 
 TrainerRoute25G1Youngster1AfterText:
-	text "每種寶可夢都有弱點"
-	line "。最好培育各種不同"
-	cont "的寶可夢。"
+	text "All #MON have"
+	line "weaknesses. It's"
+	cont "best to raise"
+	cont "different kinds."
 	done
 
 TrainerRoute25G1Youngster2SeenText:
-	text "爸爸帶我去參加了枯"
-	line "葉市聖特安努號上的"
-	cont "盛大派對！"
+	text "Dad took me to a"
+	line "great party on"
+	cont "S.S.ANNE at"
+	cont "VERMILION CITY!"
 	done
 
 TrainerRoute25G1Youngster2BeatenText:
-	text "我才沒有生氣！"
+	text "I'm not mad!"
 	done
 
 TrainerRoute25G1Youngster2AfterText:
-	text "我在聖特安努號上看"
-	line "到了來自世界各地的"
-	cont "訓練家。"
+	text "On S.S.ANNE, I"
+	line "saw trainers from"
+	cont "around the world."
 	done
 
 TrainerRoute25G1CooltrainerMSeenText:
-	text "我可是很酷的！我有"
-	line "女朋友喔！"
+	text "I'm a cool guy."
+	line "I've got a girl"
+	cont "friend!"
 	done
 
 TrainerRoute25G1CooltrainerMBeatenText:
-	text "唉，可惡……"
+	text "Aww, darn..."
 	done
 
 TrainerRoute25G1CooltrainerMAfterText:
-	text "算了，我女朋友會安"
-	line "慰我的。"
+	text "Oh well. My girl"
+	line "will cheer me up."
 	done
 
 TrainerRoute25G1Lass1SeenText:
-	text "嗨！我男朋友很酷喔"
-	line "！"
+	text "Hi! My boy friend"
+	line "is cool!"
 	done
 
 TrainerRoute25G1Lass1BeatenText:
-	text "我陷入低潮了！"
+	text "I was in bad"
+	line "condition!"
 	done
 
 TrainerRoute25G1Lass1AfterText:
-	text "真希望我男朋友有你"
-	line "這麼強！"
+	text "I wish my guy was"
+	line "as good as you!"
 	done
 
 TrainerRoute25G1Youngster3SeenText:
-	text "我就知道非跟你打一"
-	line "場不可！"
+	text "I knew I had to"
+	line "fight you!"
 	done
 
 TrainerRoute25G1Youngster3BeatenText:
-	text "我也知道我會輸！"
+	text "I knew I'd lose"
+	line "too!"
 	done
 
 TrainerRoute25G1Youngster3AfterText:
-	text "寶可夢混亂或睡著的"
-	line "時候，就把牠換下來"
-	cont "！"
+	text "If your #MON"
+	line "gets confused or"
+	cont "falls asleep,"
+	cont "switch it!"
 	done
 
 TrainerRoute25G1Lass2SeenText:
-	text "我朋友有一隻很可愛"
-	line "的寶可夢。好羨慕喔"
-	cont "！"
+	text "My friend has a"
+	line "cute #MON."
+	cont "I'm so jealous!"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
-	text "我不那麼羨慕了！"
+	text "I'm not so"
+	line "jealous!"
 	done
 
 TrainerRoute25G1Lass2AfterText:
-	text "你是從月見山來的？"
-	line "可以給我一隻皮皮嗎"
-	cont "？"
+	text "You came from MT."
+	line "MOON? May I have"
+	cont "a CLEFAIRY?"
 	done
 
 TrainerRoute25G1Hiker1SeenText:
-	text "我剛從月見山下來，"
-	line "不過我已經準備好了"
-	cont "！"
+	text "I just got down"
+	line "from MT.MOON,"
+	cont "but I'm ready!"
 	done
 
 TrainerRoute25G1Hiker1BeatenText:
-	text "你真努力！"
+	text "You worked hard!"
 	done
 
 TrainerRoute25G1Hiker1AfterText:
-	text "可惡！我在裡面被超"
-	line "音蝠咬了。"
+	text "Drat! A ZUBAT bit"
+	line "me back in there."
 	done
 
 TrainerRoute25G1Hiker2SeenText:
-	text "我要去海角找一位寶"
-	line "可夢收藏家！"
+	text "I'm off to see a"
+	line "#MON collector"
+	cont "at the cape!"
 	done
 
 TrainerRoute25G1Hiker2BeatenText:
-	text "被你打敗了。"
+	text "You got me."
 	done
 
 TrainerRoute25G1Hiker2AfterText:
-	text "那位收藏家有很多稀"
-	line "有的寶可夢。"
+	text "The collector has"
+	line "many rare kinds"
+	cont "of #MON."
 	done
 
 TrainerRoute25G1Hiker3SeenText:
-	text "你要去找正輝？先跟"
-	line "我打一場吧！"
+	text "You're going to"
+	line "see BILL? First,"
+	cont "let's fight!"
 	done
 
 TrainerRoute25G1Hiker3BeatenText:
-	text "你真有一套。"
+	text "You're something."
 	done
 
 TrainerRoute25G1Hiker3AfterText:
-	text "下面那條小路是通往"
-	line "華藍市的捷徑。"
+	text "The trail below"
+	line "is a shortcut to"
+	cont "CERULEAN CITY."
 	done
 
 Route25G1BillSignText:
-	text "海角小屋"
-	line "正輝住在這裡！"
+	text "SEA COTTAGE"
+	line "BILL lives here!"
 	done
 Route25Gen1_MapEvents:
 	db 0, 0 ; filler

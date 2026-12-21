@@ -39,34 +39,35 @@ CianwoodPharmacyBookshelf:
 	jumpstd DifficultBookshelfScript
 
 PharmacistGiveSecretpotionText:
-	text "你的寶可夢看起來"
-	line "都很有精神呢。"
+	text "Your #MON ap-"
+	line "pear to be fine."
 
-	para "是不是有什麼事情"
-	line "讓你煩惱？"
+	para "Is something wor- "
+	line "rying you?"
 
-	para "……"
+	para "…"
 
-	para "燈塔裡的寶可夢"
-	line "生病了嗎？"
+	para "The LIGHTHOUSE"
+	line "#MON is in"
+	cont "trouble?"
 
-	para "我知道了！"
+	para "I got it!"
 
-	para "這個應該能派上"
-	line "用場。"
+	para "This ought to do"
+	line "the trick."
 	done
 
 ReceivedSecretpotionText:
-	text "<PLAYER>獲得了"
-	line "秘傳之藥！"
+	text "<PLAYER> received"
+	line "SECRETPOTION."
 	done
 
 PharmacistDescribeSecretpotionText:
-	text "我的秘傳之藥"
-	line "藥效有點太強了。"
+	text "My SECRETPOTION is"
+	line "a tad too strong."
 
-	para "只有在緊急關頭"
-	line "才會拿出來給人。"
+	para "I only offer it in"
+	line "an emergency."
 	done
 
 CianwoodPharmacy_MapEvents:

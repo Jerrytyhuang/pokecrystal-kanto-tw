@@ -1,10 +1,10 @@
-	db "漩渦@" ; species name
-	dw 4, 75 ; height (dm), weight (hg)
+	db "SPIRAL@" ; species name
+	dw 104, 170 ; height, weight
 
-	db   "在遠古時代曾經"
-	next "在海底四處游動，"
-	next "以浮游生物為食。"
+	db   "In prehistoric"
+	next "times, it swam on"
+	next "the sea floor,"
 
-	page "直到現在偶爾還是"
-	next "能發現牠們遺留下"
-	next "來的古老化石。@"
+	page "eating plankton."
+	next "Its fossils are"
+	next "sometimes found.@"

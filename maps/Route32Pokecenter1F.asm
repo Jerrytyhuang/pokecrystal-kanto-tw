@@ -44,44 +44,52 @@ Route32Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route32Pokecenter1FCooltrainerFText
 
 Route32Pokecenter1FFishingGuruText_Question:
-	text "這裡是很棒的"
-	line "釣魚地點。"
-	para "你看到有人在"
-	line "釣魚了吧？你呢？"
-	para "要不要我送你"
-	line "一根釣竿？"
+	text "This is a great"
+	line "fishing spot."
+
+	para "You saw people"
+	line "fishing? How"
+	cont "about you?"
+
+	para "Would you like one"
+	line "of my RODS?"
 	done
 
 Route32Pokecenter1FFishingGuruText_Yes:
-	text "嘿嘿，"
-	line "真高興聽你這麼說。"
-	para "現在你也是"
-	line "釣魚人了！"
+	text "Heh, that's good"
+	line "to hear."
+
+	para "Now you're an"
+	line "angler too!"
 	done
 
 Route32Pokecenter1FFishingGuruText_GiveOldRod:
-	text "釣魚真棒！"
-	para "只要有水，"
-	line "不管是海還是"
-	cont "小河，都試著"
-	cont "用釣竿釣釣看吧。"
+	text "Fishing is great!"
+
+	para "If there's water,"
+	line "be it the sea or a"
+
+	para "stream, try out"
+	line "your ROD."
 	done
 
 Route32Pokecenter1FFishingGuruText_No:
-	text "喔。"
-	line "真讓人失望……"
+	text "Oh. That's rather"
+	line "disappointing…"
 	done
 
 Route32Pokecenter1FFishingGuruText_After:
-	text "喲，小鬼。"
-	line "魚上鉤了嗎？"
+	text "Yo, kid. How are"
+	line "they biting?"
 	done
 
 Route32Pokecenter1FCooltrainerFText:
-	text "我該讓寶可夢"
-	line "攜帶什麼好呢？"
-	para "也許是能提升"
-	line "攻擊力的道具……"
+	text "What should I make"
+	line "my #MON hold?"
+
+	para "Maybe an item that"
+	line "increases ATTACK"
+	cont "power…"
 	done
 
 Route32Pokecenter1F_MapEvents:

@@ -189,36 +189,39 @@ HideoutB3FSpinMove12:
 	step_end
 
 TrainerHideoutB3FRocket1SeenText:
-	text "少來妨礙"
-	line "火箭隊的事！"
+	text "Stop meddling in"
+	line "TEAM ROCKET's"
+	cont "affairs!"
 	done
 
 TrainerHideoutB3FRocket1BeatenText:
-	text "唔！"
-	line "被打倒了！"
+	text "Oof!"
+	line "Taken down!"
 	done
 
 TrainerHideoutB3FRocket1AfterText:
-	text "西爾佛檢視鏡？"
-	line "是老大偷來的"
-	cont "機器。就在這裡"
-	cont "某個地方。"
+	text "SILPH SCOPE?"
+	line "The machine the"
+	cont "BOSS stole. It's"
+	cont "here somewhere."
 	done
 
 TrainerHideoutB3FRocket2SeenText:
-	text "樓上傳話說"
-	line "你要來了！"
+	text "We got word from"
+	line "upstairs that you"
+	cont "were coming!"
 	done
 
 TrainerHideoutB3FRocket2BeatenText:
-	text "什麼？我輸了？"
-	line "不會吧！"
+	text "What?"
+	line "I lost? No!"
 	done
 
 TrainerHideoutB3FRocket2AfterText:
-	text "想走就走吧！"
-	line "不過要啟動電梯"
-	cont "需要升降機鑰匙！"
+	text "Go ahead and go!"
+	line "But, you need the"
+	cont "LIFT KEY to run"
+	cont "the elevator!"
 	done
 RocketHideoutB3FGen1_MapEvents:
 	db 0, 0 ; filler

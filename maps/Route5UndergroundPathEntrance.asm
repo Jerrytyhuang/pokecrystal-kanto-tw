@@ -10,11 +10,11 @@ Route5UndergroundPathEntranceTeacherScript:
 	jumptextfaceplayer Route5UndergroundPathEntranceTeacherText
 
 Route5UndergroundPathEntranceTeacherText:
-	text "城都地區有很多"
-	line "歷史悠久的城市。"
+	text "Many cities in"
+	line "JOHTO have long"
 
-	para "真想去那裡"
-	line "看看啊！"
+	para "histories. I'd"
+	line "love to visit!"
 	done
 
 Route5UndergroundPathEntrance_MapEvents:

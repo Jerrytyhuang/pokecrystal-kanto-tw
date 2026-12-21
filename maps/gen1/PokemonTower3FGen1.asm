@@ -27,49 +27,47 @@ PokemonTower3FG1EscapeRope:
 	itemball ESCAPE_ROPE
 
 TrainerPokemonTower3FG1ASeenText:
-	text "嗚嗚……啊哇……"
-	line "呼呼……咕啊……"
+	text "Urrg...Awaa..."
+	line "Huhu...graa..."
 	done
 
 TrainerPokemonTower3FG1ABeatenText:
-	text "哇！"
-	line "我得救了！"
+	text "Hwa! I'm saved!"
 	done
 
 TrainerPokemonTower3FG1AAfterText:
-	text "用西爾佛探測鏡"
-	line "就能看穿"
-	cont "幽靈的真面目。"
+	text "The GHOSTs can be"
+	line "identified by the"
+	cont "SILPH SCOPE."
 	done
 
 TrainerPokemonTower3FG1BSeenText:
-	text "嘻嘻嘻……"
-	line "咕哇啊！"
+	text "Kekeke... Kwaaah!"
 	done
 
 TrainerPokemonTower3FG1BBeatenText:
-	text "嗯？"
-	line "我在做什麼？"
+	text "Hmm? What am I"
+	line "doing?"
 	done
 
 TrainerPokemonTower3FG1BAfterText:
-	text "對不起！"
-	line "我剛才被附身了！"
+	text "Sorry! I was"
+	line "possessed!"
 	done
 
 TrainerPokemonTower3FG1CSeenText:
-	text "退散吧！"
-	line "惡靈！"
+	text "Be gone! Evil"
+	line "spirit!"
 	done
 
 TrainerPokemonTower3FG1CBeatenText:
-	text "呼！"
-	line "惡靈離開了！"
+	text "Whew! The spirit"
+	line "left!"
 	done
 
 TrainerPokemonTower3FG1CAfterText:
-	text "我的朋友們"
-	line "也被附身了！"
+	text "My friends were"
+	line "possessed too!"
 	done
 PokemonTower3FGen1_MapEvents:
 	db 0, 0 ; filler

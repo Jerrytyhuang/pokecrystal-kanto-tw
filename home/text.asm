@@ -1,21 +1,7 @@
 ClearBox::
-; Fill a c*b box at hl with blank tiles, and clear the VRAM-bank bit
-; (and X/Y flip) so leftover CJK glyphs in bank 1 disappear.
-; Palette bits are kept: battle pics and HUDs must not be forced onto
-; the text palette (that made the player back pic, or any later send-out /
-; move / bag / switch redraw, go black-and-white).
-; Kanto TW: TW_ClearBox also holds back the glyph slots of the cells it
-; blanks (the LCD still shows them until the BG map is refreshed).
-	; (not farcall: that would clobber hl)
-	ldh a, [hROMBank]
-	push af
-	ld a, BANK(TW_ClearBox)
-	rst Bankswitch
-	call TW_ClearBox
-	pop af
-	rst Bankswitch
-	ret
-
+; Fill a c*b box at hl with blank tiles.
+	ld a, ' '
+	; fallthrough
 
 FillBoxWithByte::
 .row
@@ -142,6 +128,10 @@ SpeechTextbox::
 	ld c, TEXTBOX_INNERW
 	jp Textbox
 
+GameFreakText:: ; unreferenced
+	text "ゲームフりーク！" ; "GAMEFREAK!"
+	done
+
 RadioTerminator::
 	ld hl, .stop
 	ret
@@ -156,7 +146,7 @@ PrintText::
 BuenaPrintText::
 	push hl
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
+	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
 	call ClearBox
 	pop hl
 	; fallthrough
@@ -175,24 +165,17 @@ SetUpTextbox::
 	ret
 
 PlaceString::
-	xor a
-	ld [wTWScanOK], a ; Kanto TW: a new string re-scans the screen for free glyph slots
 	push hl
 	; fallthrough
 
 PlaceNextChar::
 	ld a, [de]
 	cp '@'
-	jr nz, .not_term
+	jr nz, CheckDict
 	ld b, h
 	ld c, l
 	pop hl
 	ret
-
-.not_term
-	call TW_CheckCJK
-	jr nc, CheckDict
-	jp PlaceNextChar
 
 DummyChar:: ; unreferenced
 	pop de
@@ -387,9 +370,8 @@ PlaceEnemysName::
 	jr PlaceCommandCharacter
 
 .rival
-	ld de, wOTClassName ; Kanto TW: GetOTName put the right rival's name here
+	ld de, wRivalName
 	jr PlaceCommandCharacter
-
 
 .linkbattle
 	ld de, wOTClassName
@@ -422,7 +404,7 @@ RocketCharText::  db "ROCKET@"
 PlacePOKeText::   db "POKé@"
 KougekiText::     db "こうげき@"
 SixDotsCharText:: db "……@"
-EnemyText::       db "對方的@"
+EnemyText::       db "Enemy @"
 PlacePKMNText::   db "<PK><MN>@"
 PlacePOKEText::   db "<PO><KE>@"
 String_Space::    db " @"
@@ -492,12 +474,6 @@ LineChar::
 	pop hl
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	push hl
-	push de
-	lb bc, 2, TEXTBOX_INNERW
-	call ClearBox
-	pop de
-	pop hl
-	push hl
 	jp NextChar
 
 Paragraph::
@@ -514,7 +490,7 @@ Paragraph::
 	call Text_WaitBGMap
 	call PromptButton
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
+	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
 	call ClearBox
 	call UnloadBlinkingCursor
 	ld c, 20
@@ -603,15 +579,8 @@ NullChar::
 	jp NextChar
 
 TextScroll::
-; Scroll the inner box up one row (do not write into the top border).
-; Kanto TW: wAttrmap and wTWCellTile scroll with the tile ids
-; (TW_ScrollTextAttrs). Alt-ring glyphs (VRAM bank 1) moved up from the lower
-; line kept the bank-0 attribute of the cell they landed in, so the LCD showed
-; battle pic tiles with those ids (trainer battle 派出 text). Interrupts stay
-; off until both buffers have moved, so no VBlank sends a half-scrolled box.
-	di
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
-	decoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
 	ld a, TEXTBOX_INNERH - 1
 
 .col
@@ -633,12 +602,10 @@ TextScroll::
 	dec a
 	jr nz, .col
 
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	ld a, ' '
 	ld bc, TEXTBOX_INNERW
 	call ByteFill
-	farcall TW_ScrollTextAttrs ; Kanto TW: the glyphs' VRAM-bank bits move too
-	ei
 	ld c, 5
 	call DelayFrames
 	ret
@@ -911,7 +878,7 @@ TextCommand_DECIMAL::
 	swap a
 	set PRINTNUM_LEFTALIGN_F, a
 	ld b, a
-	call PrintNumBig ; Kanto TW: 12 px digits that match the CJK text
+	call PrintNum
 	ld b, h
 	ld c, l
 	pop hl
@@ -1082,11 +1049,11 @@ TextCommand_DAY::
 	dw .Fri
 	dw .Satur
 
-.Sun:    db "週日@"
-.Mon:    db "週一@"
-.Tues:   db "週二@"
-.Wednes: db "週三@"
-.Thurs:  db "週四@"
-.Fri:    db "週五@"
-.Satur:  db "週六@"
-.Day:    db "@"
+.Sun:    db "SUN@"
+.Mon:    db "MON@"
+.Tues:   db "TUES@"
+.Wednes: db "WEDNES@"
+.Thurs:  db "THURS@"
+.Fri:    db "FRI@"
+.Satur:  db "SATUR@"
+.Day:    db "DAY@"

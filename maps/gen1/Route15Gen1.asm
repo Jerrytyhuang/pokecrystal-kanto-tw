@@ -64,174 +64,168 @@ Route15G1Sign:
 	jumptext Route15G1SignText
 
 TrainerRoute15G1ASeenText:
-	text "讓我試試"
-	line "剛交換來的"
-	cont "寶可夢！"
+	text "Let me try out the"
+	line "#MON I just got"
+	cont "in a trade!"
 	done
 
 TrainerRoute15G1ABeatenText:
-	text "不夠"
-	line "好！"
+	text "Not good enough!"
 	done
 
 TrainerRoute15G1AAfterText:
-	text "交換得來的"
-	line "寶可夢"
-	cont "不能改名字。"
-	para "只有原本的"
-	line "訓練家才能改。"
+	text "You can't change"
+	line "the nickname of"
+	cont "any #MON you"
+	cont "get in a trade."
+	para "Only the Original"
+	line "Trainer can."
 	done
 
 TrainerRoute15G1BSeenText:
-	text "你看起來很溫和，"
-	line "我應該"
-	cont "打得贏你！"
+	text "You look gentle,"
+	line "so I think I can"
+	cont "beat you!"
 	done
 
 TrainerRoute15G1BBeatenText:
-	text "不，"
-	line "猜錯了！"
+	text "No, wrong!"
 	done
 
 TrainerRoute15G1BAfterText:
-	text "我好怕"
-	line "暴走族，他們"
-	cont "看起來又醜又兇！"
+	text "I'm afraid of"
+	line "BIKERs, they look"
+	cont "so ugly and mean!"
 	done
 
 TrainerRoute15G1CSeenText:
-	text "只要我吹口哨，"
-	line "就能叫來"
-	cont "鳥寶可夢！"
+	text "When I whistle, I"
+	line "can summon bird"
+	cont "#MON!"
 	done
 
 TrainerRoute15G1CBeatenText:
-	text "嗚！"
-	line "真是悲劇！"
+	text "Ow! That's tragic!"
 	done
 
 TrainerRoute15G1CAfterText:
-	text "也許我不適合"
-	line "對戰吧。"
+	text "Maybe I'm not cut"
+	line "out for battles."
 	done
 
 TrainerRoute15G1DSeenText:
-	text "嗯？我的鳥"
-	line "在發抖！"
-	cont "你很強吧？"
+	text "Hmm? My birds are"
+	line "shivering! You're"
+	cont "good, aren't you?"
 	done
 
 TrainerRoute15G1DBeatenText:
-	text "果然"
-	line "如我所料！"
+	text "Just as I thought!"
 	done
 
 TrainerRoute15G1DAfterText:
-	text "你知道地震"
-	line "之類的招式"
-	cont "對鳥沒有效嗎？"
+	text "Did you know moves"
+	line "like EARTHQUAKE"
+	cont "don't affect"
+	cont "birds?"
 	done
 
 TrainerRoute15G1ESeenText:
-	text "哎呀，"
-	line "好可愛的"
-	cont "小朋友！"
+	text "Oh, you're a"
+	line "little cutie!"
 	done
 
 TrainerRoute15G1EBeatenText:
-	text "你看起來"
-	line "也好可愛！"
+	text "You looked so cute"
+	line "too!"
 	done
 
 TrainerRoute15G1EAfterText:
-	text "我原諒你！"
-	line "我承受得住！"
+	text "I forgive you! I"
+	line "can take it!"
 	done
 
 TrainerRoute15G1FSeenText:
-	text "我一個人住，"
-	line "所以養了"
-	cont "寶可夢！"
+	text "I raise #MON"
+	line "because I live"
+	cont "alone!"
 	done
 
 TrainerRoute15G1FBeatenText:
-	text "我又沒"
-	line "要求這個！"
+	text "I didn't ask for"
+	line "this!"
 	done
 
 TrainerRoute15G1FAfterText:
-	text "我只喜歡回家"
-	line "跟我的寶可夢"
-	cont "在一起！"
+	text "I just like going"
+	line "home to be with my"
+	cont "#MON!"
 	done
 
 TrainerRoute15G1GSeenText:
-	text "喂，小鬼！來啊！"
-	line "我剛拿到"
-	cont "這些傢伙！"
+	text "Hey kid! C'mon! I"
+	line "just got these!"
 	done
 
 TrainerRoute15G1GBeatenText:
-	text "為什麼"
-	line "不行？"
+	text "Why not?"
 	done
 
 TrainerRoute15G1GAfterText:
-	text "人生只有一次，"
-	line "所以我要當"
-	cont "亡命之徒！"
-	cont "火箭隊萬歲！"
+	text "You only live"
+	line "once, so I live as"
+	cont "an outlaw! TEAM"
+	cont "ROCKET RULES!"
 	done
 
 TrainerRoute15G1HSeenText:
-	text "小鬼，輸給我的話"
-	line "就把錢"
-	cont "全部交出來！"
+	text "Fork over all your"
+	line "cash when you lose"
+	cont "to me, kid!"
 	done
 
 TrainerRoute15G1HBeatenText:
-	text "這不"
-	line "可能！"
+	text "That can't be"
+	line "true!"
 	done
 
 TrainerRoute15G1HAfterText:
-	text "我只是在開"
-	line "錢的玩笑啦！"
+	text "I was just joking"
+	line "about the money!"
 	done
 
 TrainerRoute15G1ISeenText:
-	text "什麼最酷？"
-	line "交換寶可夢！"
+	text "What's cool?"
+	line "Trading #MON!"
 	done
 
 TrainerRoute15G1IBeatenText:
-	text "我說"
-	line "交換啦！"
+	text "I said trade!"
 	done
 
 TrainerRoute15G1IAfterText:
-	text "我都跟朋友"
-	line "交換寶可夢！"
+	text "I trade #MON"
+	line "with my friends!"
 	done
 
 TrainerRoute15G1JSeenText:
-	text "想跟我的"
-	line "寶可夢玩嗎？"
+	text "Want to play with"
+	line "my #MON?"
 	done
 
 TrainerRoute15G1JBeatenText:
-	text "我太"
-	line "心急了！"
+	text "I was too"
+	line "impatient!"
 	done
 
 TrainerRoute15G1JAfterText:
-	text "我去找比較弱的"
-	line "人修行好了。"
+	text "I'll go train with"
+	line "weaker people."
 	done
 
 Route15G1SignText:
-	text "１５號道路"
-	line "往西是淺紅市"
+	text "ROUTE 15"
+	line "West to FUCHSIA"
 	done
 Route15Gen1_MapEvents:
 	db 0, 0 ; filler

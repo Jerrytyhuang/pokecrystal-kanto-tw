@@ -227,62 +227,73 @@ VermilionPortApproachFastShipRightMovement:
 	step_end
 
 VermilionPortDepartingText:
-	text "快要開船了。"
-	line "請趕快登船。"
+	text "We're departing"
+	line "soon. Please get"
+	cont "on board."
 	done
 
 VermilionPortCantBoardText:
-	text "抱歉，現在無法"
-	line "登船。"
+	text "Sorry. You can't"
+	line "board now."
 	done
 
 VermilionPortAskBoardingText:
-	text "歡迎搭乘高速船"
-	line "水流號。"
+	text "Welcome to FAST"
+	line "SHIP S.S.AQUA."
 
-	para "您今天要登船嗎？"
+	para "Will you be board-"
+	line "ing today?"
 	done
 
 VermilionPortAskTicketText:
-	text "請出示船票。"
+	text "May I see your"
+	line "S.S.TICKET?"
 	done
 
 VermilionPortComeAgainText:
-	text "期待您再次光臨！"
+	text "We hope to see you"
+	line "again!"
 	done
 
 VermilionPortSSTicketText:
-	text "<PLAYER>出示了"
-	line "船票。"
+	text "<PLAYER> flashed"
+	line "the S.S.TICKET."
 
-	para "確認無誤，感謝您！"
+	para "That's it."
+	line "Thank you!"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER>想出示"
-	line "船票…"
+	text "<PLAYER> tried to"
+	line "show the S.S."
+	cont "TICKET…"
 
-	para "…但身上沒有船票！"
+	para "…But no TICKET!"
 
-	para "抱歉！要有船票"
-	line "才能登船。"
+	para "Sorry!"
+	line "You may board only"
+
+	para "if you have an"
+	line "S.S.TICKET."
 	done
 
 VermilionPortSailWednesdayText:
-	text "高速船將在星期三"
-	line "出航。"
+	text "The FAST SHIP will"
+	line "sail on Wednesday."
 	done
 
 VermilionPortSailSundayText:
-	text "高速船將在下星期日"
-	line "出航。"
+	text "The FAST SHIP will"
+	line "sail next Sunday."
 	done
 
 VermilionPortSuperNerdText:
-	text "你是從城都來的？"
+	text "You came from"
+	line "JOHTO?"
 
-	para "聽說那邊住著很多"
-	line "稀有的寶可夢呢。"
+	para "I hear many rare"
+	line "#MON live over"
+	cont "there."
 	done
 
 VermilionPort_MapEvents:

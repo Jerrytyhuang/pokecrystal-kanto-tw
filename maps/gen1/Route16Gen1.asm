@@ -77,130 +77,133 @@ Route16G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute16G1ASeenText:
-	text "你想幹嘛？"
+	text "What do you want?"
 	done
 
 TrainerRoute16G1ABeatenText:
-	text "不准"
-	line "笑！"
+	text "Don't you"
+	line "dare laugh!"
 	done
 
 TrainerRoute16G1AAfterText:
-	text "我們就喜歡"
-	line "在這裡混，"
-	cont "關你什麼事？"
+	text "We like just"
+	line "hanging here,"
+	cont "what's it to you?"
 	done
 
 TrainerRoute16G1BSeenText:
-	text "好棒的自行車！"
-	line "交出來！"
+	text "Nice BIKE!"
+	line "Hand it over!"
 	done
 
 TrainerRoute16G1BBeatenText:
-	text "被"
-	line "打倒了！"
+	text "Knock-"
+	line "out!"
 	done
 
 TrainerRoute16G1BAfterText:
-	text "算了，誰稀罕"
-	line "你的自行車！"
+	text "Forget it, who"
+	line "needs your BIKE!"
 	done
 
 TrainerRoute16G1CSeenText:
-	text "出來玩吧，"
-	line "小老鼠！"
+	text "Come out and play,"
+	line "little mouse!"
 	done
 
 TrainerRoute16G1CBeatenText:
-	text "你這"
-	line "小老鼠！"
+	text "You"
+	line "little rat!"
 	done
 
 TrainerRoute16G1CAfterText:
-	text "我最討厭輸了！"
-	line "離我遠一點！"
+	text "I hate losing!"
+	line "Get away from me!"
 	done
 
 TrainerRoute16G1DSeenText:
-	text "喂，你剛剛"
-	line "撞到我了！"
+	text "Hey, you just"
+	line "bumped me!"
 	done
 
 TrainerRoute16G1DBeatenText:
-	text "轟！"
+	text "Kaboom!"
 	done
 
 TrainerRoute16G1DAfterText:
-	text "從枯葉市走"
-	line "海岸道路，"
-	cont "也能到淺紅市喔。"
+	text "You can also get"
+	line "to FUCHSIA from"
+	cont "VERMILION using a"
+	cont "coastal road."
 	done
 
 TrainerRoute16G1ESeenText:
-	text "我肚子餓，"
-	line "心情很差！"
+	text "I'm feeling hungry"
+	line "and mean!"
 	done
 
 TrainerRoute16G1EBeatenText:
-	text "糟透了，"
-	line "糟透了！"
+	text "Bad,"
+	line "bad, bad!"
 	done
 
 TrainerRoute16G1EAfterText:
-	text "我喜歡兇猛的"
-	line "寶可夢！牠們會"
-	cont "把敵人撕碎！"
+	text "I like my #MON"
+	line "ferocious! They"
+	cont "tear up enemies!"
 	done
 
 TrainerRoute16G1FSeenText:
-	text "好啊，我奉陪！"
+	text "Sure, I'll go!"
 	done
 
 TrainerRoute16G1FBeatenText:
-	text "別惹"
-	line "我生氣！"
+	text "Don't make"
+	line "me mad!"
 	done
 
 TrainerRoute16G1FAfterText:
-	text "我最喜歡用我"
-	line "兇惡的寶可夢"
-	cont "捉弄別人！"
+	text "I like harassing"
+	line "people with my"
+	cont "vicious #MON!"
 	done
 
 Route16G1CyclingRoadSignText:
-	text "享受下坡吧！"
-	line "自行車道"
+	text "Enjoy the slope!"
+	line "CYCLING ROAD"
 	done
 
 Route16G1SignText:
-	text "１６號道路"
-	line "玉虹市－淺紅市"
+	text "ROUTE 16"
+	line "CELADON CITY -"
+	cont "FUCHSIA CITY"
 	done
 
 Route16G1SnorlaxText:
-	text "有隻睡著的寶可夢"
-	line "擋住了去路！"
+	text "A sleeping #MON"
+	line "blocks the way!"
 	done
 
 Route16G1FluteAskText:
-	text "要吹寶可夢之笛嗎？"
+	text "Play the #"
+	line "FLUTE?"
 	done
 
 Route16G1FlutePlayText:
-	text "<PLAYER>吹起了"
-	line "寶可夢之笛！"
+	text "<PLAYER> played the"
+	line "# FLUTE!"
 	done
 
 Route16G1WokeUpText:
-	text "卡比獸醒了！"
-	para "牠氣沖沖地"
-	line "攻擊過來了！"
+	text "SNORLAX woke up!"
+	para "It attacked in a"
+	line "grumpy rage!"
 	done
 
 Route16G1CalmedText:
-	text "卡比獸打了個"
-	line "大呵欠，"
-	cont "回山上去了！"
+	text "With a big yawn,"
+	line "SNORLAX returned"
+	cont "to the mountains!"
 	done
 Route16Gen1_MapEvents:
 	db 0, 0 ; filler

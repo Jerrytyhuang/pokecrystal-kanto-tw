@@ -1,10 +1,10 @@
-	db "孤獨@" ; species name
-	dw 4, 65 ; height (dm), weight (hg)
+	db "LONELY@" ; species name
+	dw 104, 140 ; height, weight
 
-	db   "在出生後不久便"
-	next "失去了母親。"
-	next "牠總是戴著母親的"
+	db   "It lost its mother"
+	next "after its birth."
+	next "It wears its"
 
-	page "頭骨，從來不讓"
-	next "任何人看見自己"
-	next "真正的面孔。@"
+	page "mother's skull,"
+	next "never revealing"
+	next "its true face.@"

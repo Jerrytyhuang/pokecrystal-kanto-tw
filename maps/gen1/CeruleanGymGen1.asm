@@ -132,127 +132,150 @@ CeruleanGymG1GuideScript:
 
 
 TrainerPicnickerCeruleanGymG1SeenText:
-	text "對付你，我一個人就"
-	line "綽綽有餘了！"
-	para "小霞可以等一等！"
+	text "I'm more than good"
+	line "enough for you!"
+	para "MISTY can wait!"
 	done
 
 TrainerPicnickerCeruleanGymG1BeatenText:
-	text "你把我打垮了！"
+	text "You"
+	line "overwhelmed me!"
 	done
 
 TrainerPicnickerCeruleanGymG1AfterText:
-	text "你得多和其他訓練家"
-	line "對戰，才知道自己真"
-	cont "正的實力。"
+	text "You have to face"
+	line "other trainers to"
+	cont "find out how good"
+	cont "you really are."
 	done
 
 TrainerSwimmerMCeruleanGymG1SeenText:
-	text "嘩啦！"
-	para "我是第一個！上吧！"
+	text "Splash!"
+	para "I'm first up!"
+	line "Let's do it!"
 	done
 
 TrainerSwimmerMCeruleanGymG1BeatenText:
-	text "怎麼可能！"
+	text "That"
+	line "can't be!"
 	done
 
 TrainerSwimmerMCeruleanGymG1AfterText:
-	text "小霞會越來越強的！"
-	para "她才不會輸給你這種"
-	line "人！"
+	text "MISTY is going to"
+	line "keep improving!"
+	para "She won't lose to"
+	line "someone like you!"
 	done
 
 CeruleanGymG1MistyIntroText:
-	text "嗨，你是新面孔吧！"
-	para "你對寶可夢有什麼方"
-	line "針？你的作風是什麼"
-	cont "？"
-	para "我的方針就是用水屬"
-	line "性寶可夢全力進攻！"
-	para "世界知名的美少女小"
-	line "霞，就是你的對手！"
-	para "準備好了嗎，小可愛"
-	line "？"
+	text "Hi, you're a new"
+	line "face!"
+	para "What's your policy"
+	line "on #MON? What"
+	cont "is your approach?"
+	para "My policy is an"
+	line "all-out offensive"
+	cont "with water-type"
+	cont "#MON!"
+	para "MISTY, the world-"
+	line "famous beauty, is"
+	cont "your host!"
+	para "Are you ready,"
+	line "sweetie?"
 	done
 
 CeruleanGymG1MistyWinText:
-	text "真不敢相信我輸了！"
-	para "好吧！"
-	para "就把藍色徽章給你，"
-	line "證明你打贏了我！"
+	text "I can't"
+	line "believe I lost!"
+	para "All right!"
+	para "You can have the"
+	line "CASCADEBADGE to"
+	cont "show you beat me!"
 	prompt
 
 CeruleanGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "藍色徽章！"
+	text "<PLAYER> received"
+	line "CASCADEBADGE!"
 	done
 
 CeruleanGymG1BadgeInfoText:
-	text "有了藍色徽章，等級"
-	line "30以下的寶可夢都會"
-	cont "聽你的話！"
-	para "就連交換來的寶可夢"
-	line "也一樣！"
-	para "而且，現在你隨時都"
-	line "能使用居合斬了！"
-	para "居合斬可以砍掉小樹"
-	line "，開出新的道路！"
-	para "我最喜歡的招式學習"
-	line "器也送給你吧！"
+	text "The CASCADEBADGE"
+	line "makes all #MON"
+	cont "up to L30 obey!"
+	para "That includes"
+	line "even outsiders!"
+	para "There's more, you"
+	line "can now use CUT"
+	cont "anytime!"
+	para "You can CUT down"
+	line "small bushes to"
+	cont "open new paths!"
+	para "You can also have"
+	line "my favorite TM!"
 	done
 
 CeruleanGymG1TMExplanationText:
-	text "學習器１１是大晴天！"
-	para "能讓陽光變強，提升"
-	line "火屬性招式的威力！"
+	text "TM11 is SUNNY DAY!"
+	para "It intensifies the"
+	line "sunlight to boost"
+	cont "fire-type moves!"
 	done
 
 CeruleanGymG1NoRoomText:
-	text "你最好先整理一下包"
-	line "包！"
+	text "You better make"
+	line "room for this!"
 	done
 
 CeruleanGymG1RematchAskText:
-	text "又是你啊！"
-	para "我的寶可夢也變強了"
-	line "。"
-	para "要再比一場嗎？"
+	text "Oh, it's you"
+	line "again!"
+	para "My #MON have"
+	line "gotten stronger."
+	para "Want to have"
+	line "another battle?"
 	done
 
 CeruleanGymG1RematchAcceptText:
-	text "好！這次我可不會手"
-	line "下留情！"
+	text "All right! I won't"
+	line "hold back now!"
 	done
 
 CeruleanGymG1RematchWinText:
-	text "你果然很強！"
+	text "You really are"
+	line "strong!"
 	prompt
 
 CeruleanGymG1RematchAfterText:
-	text "真是場好對戰！隨時"
-	line "再來挑戰！"
+	text "That was a great"
+	line "battle! Come back"
+	cont "anytime!"
 	done
 
 CeruleanGymG1RematchDeclineText:
-	text "下次再來挑戰吧！"
+	text "Come challenge me"
+	line "again next time!"
 	done
 
 CeruleanGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "給你一點建議！"
-	para "館主小霞是使用水屬"
-	line "性寶可夢的高手！"
-	para "你可以用草屬性寶可"
-	line "夢吸乾牠們的水！"
-	para "或是用電擊電暈牠們"
-	line "！"
+	text "Yo! Champ in"
+	line "making!"
+	para "Here's my advice!"
+	para "The LEADER, MISTY,"
+	line "is a pro who uses"
+	cont "water #MON!"
+	para "You can drain all"
+	line "their water with"
+	cont "plant #MON!"
+	para "Or, zap them with"
+	line "electricity!"
 	done
 
 CeruleanGymG1GuideWonText:
-	text "你打贏小霞了！我就"
-	line "說吧！"
-	para "你和我，真是絕佳的"
-	line "組合！"
+	text "You beat MISTY!"
+	line "What'd I tell ya?"
+	para "You and me, kid,"
+	line "we make a pretty"
+	cont "darn good team!"
 	done
 CeruleanGymGen1_MapEvents:
 	db 0, 0 ; filler

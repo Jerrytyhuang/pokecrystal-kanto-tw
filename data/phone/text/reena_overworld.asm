@@ -1,42 +1,45 @@
 ReenaAskNumber1Text:
-	text "還不錯嘛……就算"
-	line "只是僥倖，能打贏"
-	cont "我也挺有兩下子的"
-	cont "……"
+	text "Not bad…"
+	line "It's something to"
 
-	para "我欣賞你！把電話"
-	line "號碼給我！"
+	para "beat me, even by"
+	line "an unlikely fluke…"
 
-	para "就准你當我的練習"
-	line "對手吧！"
+	para "I like you! Give"
+	line "me your number!"
+
+	para "You can be my"
+	line "practice partner!"
 	done
 
 ReenaAskNumber2Text:
-	text "把你的電話號碼給"
-	line "我！"
+	text "Give me your phone"
+	line "number!"
 
-	para "你可是要當我的練"
-	line "習對手的！"
+	para "You are going to"
+	line "be my practice"
+	cont "partner!"
 	done
 
 ReenaNumberAcceptedText:
-	text "別以為打贏我就可"
-	line "以得意忘形！"
+	text "Don't be too proud"
+	line "about beating me!"
 
-	para "那只是僥倖！"
+	para "It was a fluke!"
 	done
 
 ReenaNumberDeclinedText:
-	text "真不敢相信！你一"
-	line "定會後悔的！"
+	text "I don't believe"
+	line "it! You're going"
+	cont "to regret this!"
 	done
 
 ReenaPhoneFullText:
-	text "什麼？你的電話簿"
-	line "竟然沒有空位了！"
+	text "What? Your phone"
+	line "list has no room!"
 	done
 
 ReenaRematchText:
-	text "怎麼花這麼久？馬"
-	line "上開始吧！"
+	text "What took you?"
+	line "Start right away!"
 	done

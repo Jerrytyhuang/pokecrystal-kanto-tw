@@ -81,119 +81,136 @@ CeladonCityG1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 CeladonCityG1LittleGirlScriptText:
-	text "我的瓦斯彈"
-	line "是朋友送我的！"
-	para "我一直對牠很好，"
-	line "所以我們現在"
-	cont "相處得很融洽！"
+	text "I got my KOFFING"
+	line "from my friend!"
+	para "We get along now"
+	line "because I was"
+	cont "very nice to it!"
 	done
 
 CeladonCityG1Gramps1ScriptText:
-	text "嘿嘿！這間道館"
-	line "真是太棒了！"
-	cont "裡面全都是女生！"
+	text "Heheh! This GYM"
+	line "is great! It's"
+	cont "full of women!"
 	done
 
 CeladonCityG1GirlScriptText:
-	text "遊戲城會破壞"
-	line "我們城市的形象！"
+	text "The GAME CORNER"
+	line "is bad for our"
+	cont "city's image!"
 	done
 
 CeladonCityG1Gramps2ScriptText:
-	text "唉！我在拉霸機上"
-	line "把錢全輸光了！"
-	para "早知道就該把代幣"
-	line "拿去換獎品的！"
+	text "Moan! I blew it"
+	line "all at the slots!"
+	para "I knew I should"
+	line "have cashed in my"
+	cont "coins for prizes!"
 	done
 
 CeladonCityG1FisherScriptText:
-	text "這是我信賴的夥伴"
-	line "蚊香泳士！"
-	para "牠是我用水之石"
-	line "讓蚊香君進化的！"
+	text "This is my trusted"
+	line "pal, POLIWRATH!"
+	para "It evolved from"
+	line "POLIWHIRL when I"
+	cont "used WATER STONE!"
 	done
 
 CeladonCityG1Rocket1ScriptText:
-	text "你在看什麼？"
+	text "What are you"
+	line "staring at?"
 	done
 
 CeladonCityG1Rocket2ScriptText:
-	text "別擋火箭隊的路！"
+	text "Keep out of TEAM"
+	line "ROCKET's way!"
 	done
 
 CeladonCityG1PoliwrathText:
-	text "蚊香泳士："
-	line "呱呱呱！"
+	text "POLIWRATH: Ribi"
+	line "twit!"
 	done
 
 CeladonCityG1GiftText:
-	text "你好啊！"
-	para "我常常看到你，"
-	line "卻一直沒機會"
-	cont "跟你說話！"
-	para "這是送你的禮物，"
-	line "謝謝你來看我！"
+	text "Oh, hi!"
+	para "I've seen you,"
+	line "but I never had a"
+	cont "chance to talk!"
+	para "Here's a gift for"
+	line "dropping by!"
 	done
 
 CeladonCityG1TM41Text:
-	text "學習器４１是"
-	line "雷電拳！"
-	para "用它來教你的"
-	line "寶可夢吧！"
+	text "TM41 teaches"
+	line "THUNDERPUNCH!"
+	para "Please teach it"
+	line "to your #MON!"
 	done
 
 CeladonCityG1NoRoomText:
-	text "哎呀，你的包包"
-	line "已經裝滿了！"
+	text "Oh, your pack is"
+	line "full of items!"
 	done
 
 CeladonCityG1SignText:
-	text "玉虹市"
-	line "彩虹與夢想之城"
+	text "CELADON CITY"
+	line "The City of"
+	cont "Rainbow Dreams"
 	done
 
 CeladonCityG1GymSignText:
-	text "玉虹市寶可夢道館"
-	line "館主：莉佳"
-	para "愛好自然的公主！"
+	text "CELADON CITY"
+	line "#MON GYM"
+	cont "LEADER: ERIKA"
+	para "The Nature Loving"
+	line "Princess!"
 	done
 
 CeladonCityG1MansionSignText:
-	text "玉虹公寓"
+	text "CELADON MANSION"
 	done
 
 CeladonCityG1DeptStoreSignText:
-	text "想要的東西"
-	line "都在玉虹百貨！"
+	text "Find what you"
+	line "need at CELADON"
+	cont "DEPT. STORE!"
 	done
 
 CeladonCityG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "能力防守能保護"
-	line "寶可夢，抵擋火、水"
-	cont "之類的特殊攻擊！"
-	para "請到玉虹百貨"
-	line "購買道具！"
+	text "TRAINER TIPS"
+	para "GUARD SPEC."
+	line "protects #MON"
+	cont "against SPECIAL"
+	cont "attacks like fire"
+	cont "and water!"
+	para "Get your items at"
+	line "CELADON DEPT."
+	cont "STORE!"
 	done
 
 CeladonCityG1PrizeSignText:
-	text "用代幣兌換獎品！"
-	line "獎品交換所"
+	text "Coins exchanged"
+	line "for prizes!"
+	cont "PRIZE EXCHANGE"
 	done
 
 CeladonCityG1GameCornerSignText:
-	text "火箭遊戲城"
-	line "大人的遊樂場！"
+	text "ROCKET GAME CORNER"
+	line "The playground"
+	cont "for grown-ups!"
 	done
 
 CeladonCityG1TrainerTips1Text:
-	text "訓練家小提示"
-	para "命中強化能提高"
-	line "招式的命中率！"
-	para "要害攻擊能提高"
-	line "擊中要害的機率！"
-	para "請到玉虹百貨"
-	line "購買道具！"
+	text "TRAINER TIPS"
+	para "X ACCURACY boosts"
+	line "the accuracy of"
+	cont "techniques!"
+	para "DIRE HIT jacks up"
+	line "the likelihood of"
+	cont "critical hits!"
+	para "Get your items at"
+	line "CELADON DEPT."
+	cont "STORE!"
 	done
 CeladonCityGen1_MapEvents:
 	db 0, 0 ; filler

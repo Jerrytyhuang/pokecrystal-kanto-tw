@@ -206,68 +206,81 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToVermilion:
-	text "高速船水流號正在"
-	line "駛往枯葉市。"
+	text "FAST SHIP S.S.AQUA"
+	line "is en route to"
+	cont "VERMILION CITY."
 
-	para "靠岸時將會廣播"
-	line "通知您。"
+	para "We will make an"
+	line "announcement when"
+	cont "we arrive."
 	done
 
 FastShip1FSailor1Text_ToOlivine:
-	text "高速船水流號正在"
-	line "駛往淺蔥市。"
+	text "FAST SHIP S.S.AQUA"
+	line "is en route to"
+	cont "OLIVINE CITY."
 
-	para "靠岸時將會廣播"
-	line "通知您。"
+	para "We will make an"
+	line "announcement when"
+	cont "we arrive."
 	done
 
 FastShip1FSailor2Text_FirstTime:
-	text "這間是您的船艙。"
+	text "Here's your cabin."
 
-	para "如果寶可夢累了，"
-	line "在床上睡一覺"
-	cont "就能恢復體力喔。"
+	para "If your #MON"
+	line "are hurt, take a"
+	cont "nap in the bed."
+
+	para "That will heal"
+	line "them."
 	done
 
 FastShip1FSailor2Text:
-	text "這間是您的船艙。"
+	text "Here's your cabin."
 
-	para "在床上小睡一下"
-	line "就能讓寶可夢恢復"
-	cont "體力。"
+	para "You can heal your"
+	line "#MON by taking"
+	cont "a nap in the bed."
 
-	para "等您睡醒時，"
-	line "船就靠岸了。"
+	para "The ship will"
+	line "arrive while"
+	cont "you're sleeping."
 	done
 
 FastShip1FSailor3Text:
-	text "船上的乘客全都是"
-	line "訓練家呢。"
+	text "The passengers are"
+	line "all trainers."
 
-	para "大家都在船艙裡"
-	line "摩拳擦掌等著對戰"
-	cont "喔！"
+	para "They're all itch-"
+	line "ing to battle in"
+	cont "their cabins."
 	done
 
 FastShip1FGrandpaText:
-	text "哎呀！對不起，"
-	line "我太著急了！"
+	text "Whoa! Excuse me."
+	line "I was in a hurry!"
 
-	para "我的孫女不見了！"
+	para "My granddaughter"
+	line "is missing!"
 
-	para "她還是個小女孩，"
-	line "如果你有看到她，"
-	cont "拜託告訴我一聲！"
+	para "She's just a wee"
+	line "girl. If you see"
+
+	para "her, please let me"
+	line "know!"
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "高速船水流號已經"
-	line "抵達淺蔥市了。"
+	text "FAST SHIP S.S.AQUA"
+	line "has arrived in"
+	cont "OLIVINE CITY."
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "高速船水流號已經"
-	line "抵達枯葉市了。"
+	text "FAST SHIP S.S.AQUA"
+	line "has arrived in"
+	cont "VERMILION CITY."
 	done
 
 FastShip1F_MapEvents:

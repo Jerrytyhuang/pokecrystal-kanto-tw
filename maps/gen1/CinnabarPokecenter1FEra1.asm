@@ -16,24 +16,24 @@ CinnabarPokecenterG1GentlemanScript:
 	jumptextfaceplayer CinnabarPokecenterG1GentlemanScriptText
 
 CinnabarPokecenterG1CooltrainerFScriptText:
-	text "你用過取消進化嗎？"
-	para "在進化的途中取消掉"
-	line "，"
-	cont "這樣寶可夢的外形"
-	cont "就不會變化。"
-	para "這可是培育的技術哦"
-	line "。"
+	text "You can cancel"
+	line "evolution."
+	para "When a #MON is"
+	line "evolving, you can"
+	cont "stop it and leave"
+	cont "it the way it is."
+	para "That's a training"
+	line "technique, too."
 	done
 
 CinnabarPokecenterG1GentlemanScriptText:
-	text "不知道"
-	line "你有沒有朋友呢？"
-	para "據說透過和朋友交換"
-	line "得到的寶可夢"
-	cont "可以快速成長。"
-	para "我覺得這個聽上去"
-	line "還挺值得嘗試一下的"
-	cont "。"
+	text "Do you have any"
+	line "friends?"
+	para "#MON you get"
+	line "in trades grow"
+	cont "very quickly."
+	para "I think it's"
+	line "worth a try!"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

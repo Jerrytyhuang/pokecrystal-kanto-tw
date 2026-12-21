@@ -1,623 +1,623 @@
 _BTGreetingM1Text:
-	text "你好，很高興"
-	line "能認識你！"
+	text "Hello, glad to"
+	line "meet you!"
 
-	para "希望我們能有一場"
-	line "精彩的對戰。"
+	para "I do hope we have"
+	line "a good battle."
 	done
 
 _BTLossM1Text:
-	text "謝謝你！真是場"
-	line "痛快的對戰！"
+	text "Thank you! A most"
+	line "enjoyable battle!"
 	done
 
 _BTWinM1Text:
-	text "謝謝你。"
-	line "你真是強敵。"
+	text "Thank you. You are"
+	line "formidable."
 	done
 
 _BTGreetingM2Text:
-	text "工作、工作、工作…"
-	line "我總是忙得要命！"
+	text "Work, work, work…"
+	line "I'm always busy!"
 	done
 
 _BTLossM2Text:
-	text "不過，對戰時我也是"
-	line "非常拼命的！"
+	text "But, I work hard"
+	line "in battle too!"
 	done
 
 _BTWinM2Text:
-	text "我太忙了，沒空"
-	line "在這裡對戰啊！"
+	text "I'm too busy to be"
+	line "battling!"
 	done
 
 _BTGreetingM3Text:
-	text "準備接招吧！"
-	line "我要全力進攻了！"
+	text "Brace yourself for"
+	line "my all-out attack!"
 	done
 
 _BTLossM3Text:
-	text "真是輕而易舉！"
-	line "你也太弱了吧！"
+	text "What a cakewalk!"
+	line "You're too easy!"
 	done
 
 _BTWinM3Text:
-	text "下次我絕不會輸，"
-	line "給我記住了！"
+	text "I won't lose next"
+	line "time, all right?"
 	done
 
 _BTGreetingM4Text:
-	text "嘿，你的寶可夢"
-	line "看起來挺酷的嘛。"
+	text "Heh, your #MON"
+	line "look pretty cool."
 	done
 
 _BTLossM4Text:
-	text "嘿嘿，別傻了！"
-	line "你不可能贏的！"
+	text "Hey, hey, no way!"
+	line "You won't win!"
 	done
 
 _BTWinM4Text:
-	text "真的假的？"
-	line "你也太狠了吧！"
+	text "You serious?"
+	line "This is brutal!"
 	done
 
 _BTGreetingM5Text:
-	text "每天都要寶可夢！"
-	line "我最愛對戰了！"
+	text "#MON every day!"
+	line "I love battling!"
 	done
 
 _BTLossM5Text:
-	text "我狀態正巔峰，"
-	line "但你就差遠啦！"
+	text "I'm on top of my"
+	line "game, but not you!"
 	done
 
 _BTWinM5Text:
-	text "輸了我也無所謂，"
-	line "真的喔！"
+	text "I don't care that"
+	line "I lost, really!"
 	done
 
 _BTGreetingM6Text:
-	text "嗨！我們來場"
-	line "堂堂正正的對戰！"
+	text "Hi, there! Let's"
+	line "keep this clean!"
 	done
 
 _BTLossM6Text:
-	text "哎呀，不好意思"
-	line "把你打得落花流水！"
+	text "Whoops, sorry for"
+	line "that wipeout!"
 	done
 
 _BTWinM6Text:
-	text "哎呀！拜託，"
-	line "讓我贏一次嘛！"
+	text "Whoops! Come on,"
+	line "let me win one!"
 	done
 
 _BTGreetingM7Text:
-	text "你想見識一下"
-	line "我的對戰實力嗎？"
+	text "Do you want to see"
+	line "my battle level?"
 	done
 
 _BTLossM7Text:
-	text "嘿嘿嘿，我已經"
-	line "摸清你的底細了！"
+	text "Hehehe, I know"
+	line "your level now!"
 	done
 
 _BTWinM7Text:
-	text "嗚…我果然還是"
-	line "太弱了…"
+	text "Ouch… I'm just too"
+	line "weak…"
 	done
 
 _BTGreetingM8Text:
-	text "喂，來對戰吧。"
-	line "我是你的對手。"
+	text "Hey, let's battle."
+	line "I'm your opponent."
 	done
 
 _BTLossM8Text:
-	text "哇，你根本沒有"
-	line "拿出真本事嘛！"
+	text "Wow, you're not"
+	line "serious about it!"
 	done
 
 _BTWinM8Text:
-	text "…唔…完全沒半點"
-	line "值得高興的事…"
+	text "…Urgh… Nothing"
+	line "positive here…"
 	done
 
 _BTGreetingM9Text:
-	text "我是你的"
-	line "對手。"
+	text "I'm your"
+	line "opponent."
 
-	para "做好被痛宰一頓的"
-	line "心理準備吧。"
+	para "Get ready to be"
+	line "hammered."
 	done
 
 _BTLossM9Text:
-	text "哈哈！簡直是"
-	line "不堪一擊啊！"
+	text "Hahah! That was a"
+	line "pushover!"
 	done
 
 _BTWinM9Text:
-	text "不可能！這一定"
-	line "哪裡搞錯了！"
+	text "No way! There has"
+	line "to be a mistake!"
 	done
 
 _BTGreetingM10Text:
-	text "哈！"
-	line "咱們開始吧！"
+	text "Hah!"
+	line "Let's get rolling!"
 	done
 
 _BTLossM10Text:
-	text "哇哈哈哈！"
-	line "連汗都沒流一滴！"
+	text "Wahahaha! Didn't"
+	line "break a sweat!"
 	done
 
 _BTWinM10Text:
-	text "好強！我完全"
-	line "不是你的對手！"
+	text "Tough! I'm no"
+	line "match for you!"
 	done
 
 _BTGreetingM11Text:
 	text "<……><……><……>"
-	line "<……><……>對戰？"
+	line "<……><……>Battle?"
 	done
 
 _BTLossM11Text:
 	text "<……><……><……>"
-	line "<……><……>我贏了？"
+	line "<……><……>I won?"
 	done
 
 _BTWinM11Text:
 	text "<……><……><……>"
-	line "<……><……>我輸了？"
+	line "<……><……>I lost?"
 	done
 
 _BTGreetingM12Text:
-	text "你想成為一名"
-	line "領袖嗎？"
+	text "You want to be a"
+	line "leader?"
 
-	para "那就先讓我"
-	line "會會你吧！"
+	para "Let me battle you,"
+	line "then!"
 	done
 
 _BTLossM12Text:
-	text "我看你還是再去"
-	line "修行個十年，"
+	text "You need another"
+	line "ten years of"
 
-	para "把實力練好點"
-	line "再來吧。"
+	para "training to get"
+	line "better, I'd say."
 	done
 
 _BTWinM12Text:
-	text "你的天賦真是"
-	line "深不可測。"
+	text "You're incredibly"
+	line "talented."
 
-	para "現在已經沒人"
-	line "攔得住你了！"
+	para "No one can touch"
+	line "you now!"
 	done
 
 _BTGreetingM13Text:
-	text "今天，我一定要"
-	line "把你打得慘兮兮。"
+	text "Today, I'm going"
+	line "to whomp you."
 	done
 
 _BTLossM13Text:
-	text "我就知道會贏。"
-	line "我真是太厲害了！"
+	text "I knew I'd win."
+	line "I'm so great!"
 	done
 
 _BTWinM13Text:
-	text "咦？我的計畫"
-	line "全都亂套了…"
+	text "Uh? My plans are"
+	line "out of whack…"
 	done
 
 _BTGreetingM14Text:
-	text "我敢打賭，你絕對"
-	line "贏不了我！"
+	text "I bet you can't"
+	line "beat me!"
 	done
 
 _BTLossM14Text:
-	text "光憑那些寶可夢"
-	line "還不夠看呢！"
+	text "Those #MON"
+	line "aren't enough!"
 	done
 
 _BTWinM14Text:
-	text "我想要你的"
-	line "寶可夢。可以嗎？"
+	text "I want your"
+	line "#MON. Please?"
 	done
 
 _BTGreetingM15Text:
-	text "讓我讓你見識"
-	line "真正的對戰吧！"
+	text "I'll show you a"
+	line "real battle!"
 	done
 
 _BTLossM15Text:
-	text "這場對戰…"
-	line "真是無聊透頂！"
+	text "This battle…"
+	line "I'm bored!"
 	done
 
 _BTWinM15Text:
-	text "…我在對戰中絕不"
-	line "臨陣脫逃！"
+	text "…I won't turn tail"
+	line "in battle!"
 	done
 
 _BTGreetingM16Text:
-	text "上吧！"
-	line "別手下留情！"
+	text "Let's go!"
+	line "No holds barred!"
 	done
 
 _BTLossM16Text:
-	text "抱歉啦！因為我"
-	line "比你更想贏！"
+	text "Sorry! I wanted"
+	line "the win more!"
 	done
 
 _BTWinM16Text:
-	text "哇哈！恭喜你！"
-	line "我已經盡力了！"
+	text "Wahah! Congrats!"
+	line "I can't do better!"
 	done
 
 _BTGreetingM17Text:
-	text "我的寶可夢技術"
-	line "可是出神入化喔！"
+	text "My #MON skills"
+	line "are phenomenal!"
 	done
 
 _BTLossM17Text:
-	text "你還有很長一段"
-	line "路要走呢。"
+	text "You've got a long"
+	line "way to go."
 
-	para "好啦，繼續加油！"
-	line "祝你好運！"
+	para "Well, keep trying!"
+	line "Best of luck!"
 	done
 
 _BTWinM17Text:
-	text "唉…打贏了我之後"
-	line "可別輸給別人啊。"
+	text "Aww… Don't lose"
+	line "after beating me."
 	done
 
 _BTGreetingM18Text:
-	text "你是誰？"
-	line "我不認識你…"
+	text "Who are you?"
+	line "I don't know you…"
 	done
 
 _BTLossM18Text:
-	text "剛才一定是"
-	line "我的錯覺。"
+	text "I must've imagined"
+	line "that."
 
-	para "這裡好像根本"
-	line "沒有半個人…"
+	para "There seems to be"
+	line "no one here…"
 	done
 
 _BTWinM18Text:
-	text "我是誰？"
-	line "我也不知道…"
+	text "Who am I?"
+	line "I don't know…"
 	done
 
 _BTGreetingM19Text:
-	text "嗯…你就是那個…"
-	line "嗯…那位人物嗎？"
+	text "Um… Are you that…"
+	line "um…person?"
 	done
 
 _BTLossM19Text:
-	text "看來好像不是"
-	line "你呢…"
+	text "It doesn't appear"
+	line "to be you…"
 	done
 
 _BTWinM19Text:
-	text "這麼說，你果然"
-	line "就是傳說中的…"
+	text "Then you really"
+	line "are the legendary…"
 	done
 
 _BTGreetingM20Text:
-	text "我聽說你最近"
-	line "非常火紅呢！"
+	text "I heard that"
+	line "you're hot!"
 	done
 
 _BTLossM20Text:
-	text "不錯嘛。我只是"
-	line "稍微強了點而已。"
+	text "Not bad. I was"
+	line "just a bit better."
 	done
 
 _BTWinM20Text:
-	text "欸，你也沒什麼"
-	line "特別的嘛。"
+	text "Eh, you're not"
+	line "that special."
 	done
 
 _BTGreetingM21Text:
-	text "我真擔心接下來"
-	line "會發生什麼事。"
+	text "I'm scared about"
+	line "what might happen."
 
-	para "我的寶可夢實在"
-	line "強得太過頭了。"
+	para "My #MON are way"
+	line "too strong."
 	done
 
 _BTLossM21Text:
-	text "你看吧？我的寶可夢"
-	line "果然太強了。"
+	text "See? My #MON"
+	line "were too strong."
 	done
 
 _BTWinM21Text:
-	text "可惡！我的寶可夢"
-	line "全是膽小鬼！"
+	text "Graa! My #MON"
+	line "were total wimps!"
 	done
 
 _BTGreetingM22Text:
-	text "嘿，你好啊！"
-	line "由我來當你對手！"
+	text "Hey, there!"
+	line "I'll take you on!"
 	done
 
 _BTLossM22Text:
-	text "你就沒有更好一點"
-	line "的戰術嗎？"
+	text "Don't you have a"
+	line "better strategy?"
 	done
 
 _BTWinM22Text:
-	text "你的風格"
-	line "還挺不賴的嘛！"
+	text "You've got decent"
+	line "style!"
 	done
 
 _BTGreetingM23Text:
-	text "不知道我能不能"
-	line "好好打完這場…"
+	text "I wonder if I can"
+	line "battle properly…"
 	done
 
 _BTLossM23Text:
-	text "嗯…抱歉…"
-	line "我好像贏了。"
+	text "Um… Sorry…"
+	line "I think I won."
 	done
 
 _BTWinM23Text:
-	text "看來我的實力"
-	line "還不夠成熟呢…"
+	text "I guess I'm not"
+	line "good enough yet…"
 	done
 
 _BTGreetingM24Text:
-	text "嗚喔喔喔！"
-	line "我絕不會輸！"
+	text "Wrrooar!"
+	line "I won't lose!"
 	done
 
 _BTLossM24Text:
-	text "嗚喔喔喔！我就知道"
-	line "我是個天才！"
+	text "Wrrooar! I knew"
+	line "I was a genius!"
 	done
 
 _BTWinM24Text:
-	text "啊嗚！我最討厭"
-	line "輸掉的感覺了！"
+	text "Arrooh! I hate it"
+	line "when I lose!"
 	done
 
 _BTGreetingM25Text:
-	text "抱歉，這場勝利"
-	line "我就先收下了。"
+	text "Sorry, but I'm"
+	line "going to win."
 	done
 
 _BTLossM25Text:
-	text "耶！我的寶可夢"
-	line "是最棒的！"
+	text "Yeah! My #MON"
+	line "rule!"
 	done
 
 _BTWinM25Text:
-	text "喔，好可惜！"
-	line "就差那麼一點點！"
+	text "Oh, close! I lost"
+	line "by just a bit!"
 	done
 
 _BTGreetingF1Text:
-	text "好，我可不是"
-	line "在開玩笑的喔！"
+	text "OK, I'm not"
+	line "fooling around!"
 	done
 
 _BTLossF1Text:
-	text "耶！太簡單了！"
-	line "真的假的啊！"
+	text "Yay! Too easy!"
+	line "Like, no way!"
 	done
 
 _BTWinF1Text:
-	text "不要啦！"
-	line "怎麼可能嘛！"
+	text "No!"
+	line "Like, no way!"
 	done
 
 _BTGreetingF2Text:
-	text "你看！我的寶可夢"
-	line "是不是超可愛的！"
+	text "Look! My #MON"
+	line "are really cute!"
 	done
 
 _BTLossF2Text:
-	text "牠們是不是真的"
-	line "超級迷人呢？"
+	text "Aren't they really"
+	line "adorable?"
 	done
 
 _BTWinF2Text:
-	text "對不起，這全都是"
-	line "我害的！"
+	text "I'm sorry, it's"
+	line "all my fault!"
 	done
 
 _BTGreetingF3Text:
-	text "來開始我們的"
-	line "對戰吧！"
+	text "Let's get our"
+	line "battle started!"
 	done
 
 _BTLossF3Text:
-	text "對你來說，我會不會"
-	line "太強了一點？"
+	text "Was I too strong"
+	line "for you?"
 	done
 
 _BTWinF3Text:
-	text "喔，你跟我們"
-	line "完全不是同個層級。"
+	text "Ooh, you're in a"
+	line "different class."
 	done
 
 _BTGreetingF4Text:
-	text "我們要對戰了嗎？"
-	line "來吧！"
+	text "Are we going to"
+	line "battle? Let's!"
 	done
 
 _BTLossF4Text:
-	text "喔，你也太弱了。"
-	line "真可惜呢。"
+	text "Oh, you're too"
+	line "weak. Shame."
 	done
 
 _BTWinF4Text:
-	text "哇！這樣你總算"
-	line "滿意了嗎？"
+	text "Wow! Are you quite"
+	line "satisfied?"
 	done
 
 _BTGreetingF5Text:
-	text "喔，你帶著很稀有的"
-	line "寶可夢呢。"
+	text "Oh, you have some"
+	line "rare #MON."
 	done
 
 _BTLossF5Text:
-	text "可以分我一隻"
-	line "你的寶可夢嗎？"
+	text "May I have one of"
+	line "your #MON?"
 	done
 
 _BTWinF5Text:
-	text "…我好想要一隻"
-	line "你的寶可夢喔。"
+	text "…I want one of"
+	line "your #MON."
 	done
 
 _BTGreetingF6Text:
-	text "想聽我聊聊我家"
-	line "可愛的寶可夢嗎？"
+	text "Want to hear about"
+	line "my cute #MON?"
 	done
 
 _BTLossF6Text:
-	text "你覺得我家的"
-	line "小可愛們怎麼樣？"
+	text "What do you think"
+	line "about my cuties?"
 	done
 
 _BTWinF6Text:
-	text "天啊！你真是個"
-	line "討厭的訓練家！"
+	text "Oh! My! You're a"
+	line "dreadful trainer!"
 	done
 
 _BTGreetingF7Text:
-	text "對戰？當然好啊！"
-	line "馬上開始吧！"
+	text "Battle? Sure!"
+	line "Right now!"
 	done
 
 _BTLossF7Text:
-	text "喔，我超愛這個！"
-	line "對戰真是太刺激了！"
+	text "Oh, I love it!"
+	line "Battling is wild!"
 	done
 
 _BTWinF7Text:
-	text "真沒禮貌！下次"
-	line "給我等著瞧！"
+	text "Oh, how rude! Wait"
+	line "till next time!"
 	done
 
 _BTGreetingF8Text:
-	text "拜託讓我贏嘛！"
-	line "好不好？"
+	text "Please let me win!"
+	line "Please?"
 	done
 
 _BTLossF8Text:
-	text "哇，謝謝你！"
-	line "你人真好！"
+	text "Wow, thank you!"
+	line "You're so nice!"
 	done
 
 _BTWinF8Text:
-	text "你好壞！"
-	line "我最討厭壞蛋了！"
+	text "You're mean!"
+	line "I hate meanies!"
 	done
 
 _BTGreetingF9Text:
-	text "那麼，我們可以"
-	line "開始了嗎？"
+	text "Well, can we"
+	line "begin?"
 	done
 
 _BTLossF9Text:
-	text "哎呀，真是"
-	line "不好意思呢…"
+	text "Well, I beg your"
+	line "pardon…"
 	done
 
 _BTWinF9Text:
-	text "嗚嗚…這一點都"
-	line "不公平！"
+	text "Sob… That's not"
+	line "fair!"
 	done
 
 _BTGreetingF10Text:
-	text "我很強喔！"
-	line "你贏不了的。"
+	text "I'm good!"
+	line "You can't win."
 	done
 
 _BTLossF10Text:
-	text "要放棄了嗎？"
-	line "你也太弱了吧！"
+	text "Giving up? You're"
+	line "pretty weak!"
 	done
 
 _BTWinF10Text:
-	text "我無法接受…"
-	line "絕不可能！"
+	text "I won't accept"
+	line "this… No way!"
 	done
 
 _BTGreetingF11Text:
-	text "你有認真在看待"
-	line "這場對戰嗎？"
+	text "Are you treating"
+	line "this seriously?"
 	done
 
 _BTLossF11Text:
-	text "喔，不好意思！"
-	line "看來是我贏了！"
+	text "Oh, sorry! Looks"
+	line "like I won!"
 	done
 
 _BTWinF11Text:
-	text "喔，太過分了！"
-	line "你居然動真格！"
+	text "Oh, how nasty!"
+	line "You were serious!"
 	done
 
 _BTGreetingF12Text:
-	text "啊哈哈！我會對你"
-	line "手下留情的！"
+	text "Ahahah! I'll take"
+	line "it easy on you!"
 	done
 
 _BTLossF12Text:
-	text "哎呀，抱歉！不過"
-	line "我也好開心喔！"
+	text "Oops, sorry! But"
+	line "I'm happy too!"
 	done
 
 _BTWinF12Text:
-	text "啊呀，我輸了！"
-	line "謝謝指教，掰掰！"
+	text "Oh, oh, I lost!"
+	line "Thanks. Bye!"
 	done
 
 _BTGreetingF13Text:
-	text "對戰塔可是個"
-	line "臥虎藏龍的地方！"
+	text "BATTLE TOWER is a"
+	line "tough place!"
 	done
 
 _BTLossF13Text:
-	text "你在這裡可能會"
-	line "吃不少苦頭喔。"
+	text "You might have a"
+	line "hard time."
 	done
 
 _BTWinF13Text:
-	text "喔，你說不定能"
-	line "在這裡連勝呢！"
+	text "Ooh, you might"
+	line "make a run here!"
 	done
 
 _BTGreetingF14Text:
-	text "我想親眼見識"
-	line "你的對戰風格！"
+	text "I want to see your"
+	line "style in action!"
 	done
 
 _BTLossF14Text:
-	text "每一場對戰都是"
-	line "一齣好戲！"
+	text "Every battle is a"
+	line "drama!"
 	done
 
 _BTWinF14Text:
-	text "喔…要不要來"
-	line "交換點什麼？"
+	text "Oh… Want to trade"
+	line "something?"
 	done
 
 _BTGreetingF15Text:
-	text "好，我要上囉！"
-	line "我的氣勢正旺！"
+	text "OK, here goes!"
+	line "I have momentum!"
 	done
 
 _BTLossF15Text:
-	text "你看吧，我一口氣"
-	line "把你壓過去了！"
+	text "See, I rolled"
+	line "right over you!"
 	done
 
 _BTWinF15Text:
-	text "不！這一切一定"
-	line "不是真的！"
+	text "No! This did not"
+	line "happen!"
 	done

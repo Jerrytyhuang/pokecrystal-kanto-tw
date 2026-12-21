@@ -76,135 +76,140 @@ SaffronCityG1ObjectsCallback:
 	endcallback
 
 SaffronCityG1Rocket1ScriptText:
-	text "你想幹嘛？"
-	line "滾開啦！"
+	text "What do you want?"
+	line "Get lost!"
 	done
 
 SaffronCityG1Rocket2ScriptText:
-	text "老大說他要"
-	line "佔領這座城市！"
+	text "BOSS said he'll"
+	line "take this town!"
 	done
 
 SaffronCityG1Rocket3ScriptText:
-	text "別擋路！"
+	text "Get out of the"
+	line "way!"
 	done
 
 SaffronCityG1Rocket4ScriptText:
-	text "金黃市是"
-	line "火箭隊的地盤！"
+	text "SAFFRON belongs"
+	line "to TEAM ROCKET!"
 	done
 
 SaffronCityG1Rocket5ScriptText:
-	text "做壞事讓我"
-	line "覺得活著真好！"
+	text "Being evil makes"
+	line "me feel so alive!"
 	done
 
 SaffronCityG1Rocket6ScriptText:
-	text "好痛！"
-	line "走路看路啦！"
+	text "Ow! Watch where"
+	line "you're walking!"
 	done
 
 SaffronCityG1Rocket7ScriptText:
-	text "只要控制了"
-	line "西爾佛公司，"
-	cont "就能利用全世界的"
-	cont "寶可夢！"
+	text "With SILPH under"
+	line "control, we can"
+	cont "exploit #MON"
+	cont "around the world!"
 	done
 
 SaffronCityG1ScientistScriptText:
-	text "你一個人就"
-	line "打倒了火箭隊？"
-	cont "太厲害了！"
+	text "You beat TEAM"
+	line "ROCKET all alone?"
+	cont "That's amazing!"
 	done
 
 SaffronCityG1SilphWorkerMScriptText:
-	text "好耶！火箭隊"
-	line "走了！"
-	cont "又可以安心"
-	cont "出門了！"
+	text "Yeah! TEAM ROCKET"
+	line "is gone!"
+	cont "It's safe to go"
+	cont "out again!"
 	done
 
 SaffronCityG1SilphWorkerFScriptText:
-	text "大家應該會"
-	line "陸續回到"
-	cont "金黃市了吧。"
+	text "People should be"
+	line "flocking back to"
+	cont "SAFFRON now."
 	done
 
 SaffronCityG1GentlemanScriptText:
-	text "我看到西爾佛公司"
-	line "的新聞，就騎著"
-	cont "大比鳥飛來了。"
-	para "已經結束了？"
-	line "我錯過了"
-	cont "採訪的時機。"
+	text "I flew here on my"
+	line "PIDGEOT when I"
+	cont "read about SILPH."
+	para "It's already over?"
+	line "I missed the"
+	cont "media action."
 	done
 
 SaffronCityG1PidgeotScriptText:
-	text "大比鳥：比比～！"
+	text "PIDGEOT: Bi bibii!"
 	done
 
 SaffronCityG1RockerScriptText:
-	text "我看到火箭隊"
-	line "老大從西爾佛"
-	cont "公司大樓逃走了。"
+	text "I saw ROCKET"
+	line "BOSS escaping"
+	cont "SILPH's building."
 	done
 
 SaffronCityG1Rocket8ScriptText:
-	text "我是警衛。"
-	para "可疑的小孩"
-	line "不准進去！"
+	text "I'm a security"
+	line "guard."
+	para "Suspicious kids I"
+	line "don't allow in!"
 	done
 
 SaffronCityG1SignText:
-	text "金黃市"
-	line "閃耀的金色"
-	cont "商業之城"
+	text "SAFFRON CITY"
+	line "Shining, Golden"
+	cont "Land of Commerce"
 	done
 
 SaffronCityG1FightingDojoSignText:
-	text "格鬥道場"
+	text "FIGHTING DOJO"
 	done
 
 SaffronCityG1GymSignText:
-	text "金黃市寶可夢道館"
-	line "館主：娜姿"
-	para "超能力寶可夢的"
-	line "大師！"
+	text "SAFFRON CITY"
+	line "#MON GYM"
+	cont "LEADER: SABRINA"
+	para "The Master of"
+	line "Psychic #MON!"
 	done
 
 SaffronCityG1TrainerTips1Text:
-	text "訓練家小提示"
-	para "萬靈藥能治好"
-	line "睡眠、灼傷等"
-	cont "所有異常狀態。"
-	para "雖然貴了一點，"
-	line "但是比較方便。"
+	text "TRAINER TIPS"
+	para "FULL HEAL cures"
+	line "all ailments like"
+	cont "sleep and burns."
+	para "It costs a bit"
+	line "more, but it's"
+	cont "more convenient."
 	done
 
 SaffronCityG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "新產品超級球"
-	line "捕獲率更高。"
-	para "用在那些"
-	line "難抓的寶可夢上"
-	cont "試試看吧。"
+	text "TRAINER TIPS"
+	para "New GREAT BALL"
+	line "offers improved"
+	cont "capture rates."
+	para "Try it on those"
+	line "hard-to-catch"
+	cont "#MON."
 	done
 
 SaffronCityG1SilphCoSignText:
-	text "西爾佛公司"
-	line "辦公大樓"
+	text "SILPH CO."
+	line "OFFICE BUILDING"
 	done
 
 SaffronCityG1MrPsychicsHouseSignText:
-	text "超能力先生"
-	line "的家"
+	text "MR.PSYCHIC's"
+	line "HOUSE"
 	done
 
 SaffronCityG1SilphCoLatestProductSignText:
-	text "西爾佛公司的"
-	line "最新產品！"
-	para "上市日期"
-	line "未定……"
+	text "SILPH's latest"
+	line "product!"
+	para "Release to be"
+	line "determined..."
 	done
 SaffronCityGen1_MapEvents:
 	db 0, 0 ; filler

@@ -629,89 +629,99 @@ SecurityCameraMovement9:
 	step_end
 
 CameraGrunt1SeenText:
-	text "喂！"
-	line "有入侵者！"
+	text "Hey!"
+	line "Intruder alert!"
 	done
 
 CameraGrunt1BeatenText:
-	text "可惡…我失敗了…"
+	text "Dang… I failed…"
 	done
 
 CameraGrunt2SeenText:
-	text "輪到我上場了！"
-	line "你無處可逃！"
+	text "It's my turn!"
+	line "There's no escape!"
 	done
 
 CameraGrunt2BeatenText:
-	text "寶可夢雕像裡裝著"
-	line "監視攝影機。"
+	text "Surveillance cams"
+	line "are in the #MON"
+	cont "statues."
 
-	para "只要你沒按下秘密"
-	line "開關，我們就會"
-	cont "一直出現。"
+	para "We'll keep appear-"
+	line "ing until you trip"
+	cont "a secret switch."
 	done
 
 ScientistJedSeenText:
-	text "這裡以前是忍者的"
-	line "據點。"
+	text "This was once a"
+	line "ninja hideout."
 
-	para "到處都有迷惑入侵"
-	line "者的機關喔。"
+	para "There are traps to"
+	line "confound intruders"
+	cont "like you."
 	done
 
 ScientistJedBeatenText:
-	text "我明白了…"
+	text "I get it…"
 	done
 
 ScientistJedAfterBattleText:
-	text "好吧，我就告訴你"
-	line "據點的秘密吧。"
+	text "All right. I'll"
+	line "divulge a secret"
+	cont "about our hideout."
 
-	para "前面地板上的東西"
-	line "是傳送裝置。"
+	para "That thing on the"
+	line "floor up ahead is"
+	cont "a warp panel."
 
-	para "只要踩上去，"
-	line "就會被傳送回入口"
-	cont "喔。"
+	para "If you step on it,"
+	line "you'll be warped"
+
+	para "back to the en-"
+	line "trance."
 	done
 
 GruntM16SeenText:
-	text "嘿嘿，覺得自己"
-	line "運氣不錯嗎？"
+	text "Heheh. Feeling"
+	line "lucky, punk?"
 
-	para "有種就再往前"
-	line "走一步看看。"
+	para "Go ahead, take"
+	line "another step."
 
-	para "地板上可是設滿了"
-	line "陷阱呢！"
+	para "We've got traps"
+	line "set in the floor!"
 	done
 
 GruntM16BeatenText:
-	text "轟隆！"
+	text "Kaboom!"
 	done
 
 GruntM16AfterBattleText:
-	text "連我也不知道陷阱"
-	line "裝在哪裡。"
+	text "I don't even know"
+	line "where the traps"
+	cont "are planted."
 
-	para "你只好鼓起勇氣"
-	line "自己走過去囉。"
+	para "You'll just have"
+	line "to collect your"
+	cont "courage and walk."
 	done
 
 TeamRocketBaseB1FSecurityCameraText:
-	text "這是貓老大雕像…"
+	text "It's a PERSIAN"
+	line "statue…"
 
-	para "牠的眼睛異常地"
-	line "閃閃發光。"
+	para "Its eyes are oddly"
+	line "shiny."
 	done
 
 TeamRocketBaseB1FSecretSwitchText:
-	text "發現秘密開關！"
-	line "快按下去看看。"
+	text "A secret switch!"
+	line "Better press it."
 	done
 
 TeamRocketBaseB1FSwitchOffText:
-	text "開關已經關掉了。"
+	text "The switch is"
+	line "turned off."
 	done
 
 TeamRocketBaseB1F_MapEvents:

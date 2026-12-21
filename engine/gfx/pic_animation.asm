@@ -86,8 +86,6 @@ AnimateFrontpic:
 	farcall HDMATransferTilemapToWRAMBank3
 	pop af
 	jr nc, .loop
-	; Kanto TW: the animation frames in VRAM bank 1 are not needed any more
-	farcall TW_PicFramesEnd
 	ret
 
 LoadMonAnimation:
@@ -817,11 +815,7 @@ PokeAnim_PlaceGraphic:
 	ld l, a
 	ld b, 7
 	ld c, 7
-	; Kanto TW: ClearBox also resets the attributes to the text palette,
-	; which turned every animated Pokemon pic black and white. Only the
-	; tiles are cleared here; the pic keeps its own palette.
-	ld a, ' '
-	call FillBoxWithByte
+	call ClearBox
 	ret
 
 PokeAnim_SetVBank1:

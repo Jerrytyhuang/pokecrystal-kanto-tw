@@ -1,10 +1,10 @@
-	db "虹色@" ; species name
-	dw 38, 1990 ; height (dm), weight (hg)
+	db "RAINBOW@" ; species name
+	dw 1206, 4390 ; height, weight
 
-	db   "會讓那對閃耀著"
-	next "七彩光芒的翅膀"
-	next "綻放出絢麗光輝，"
+	db   "It will reveal"
+	next "itself before a"
+	next "pure-hearted"
 
-	page "並只會在心地純潔"
-	next "的訓練家面前"
-	next "現身展現英姿。@"
+	page "trainer by shining"
+	next "its bright rain-"
+	next "bow-colored wings.@"

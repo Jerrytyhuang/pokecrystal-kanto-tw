@@ -163,165 +163,195 @@ CeruleanCityG1GymSign:
 
 
 CeruleanCityG1CooltrainerMScriptText:
-	text "你也是訓練家嗎？收"
-	line "集、戰鬥，這條路可"
-	cont "真辛苦啊。"
+	text "You're a trainer"
+	line "too? Collecting,"
+	cont "fighting, it's a"
+	cont "tough life."
 	done
 
 CeruleanCityG1SuperNerd1ScriptText:
-	text "商店前面那棵小樹擋"
-	line "住了路。"
-	para "說不定有別的路可以"
-	line "繞過去。"
+	text "That bush in front"
+	line "of the shop is in"
+	cont "the way."
+	para "There might be a"
+	line "way around."
 	done
 
 CeruleanCityG1SuperNerd2ScriptText:
-	text "你在製作寶可夢的圖"
-	line "鑑？聽起來真有趣。"
+	text "You're making an"
+	line "encyclopedia on"
+	cont "#MON? That"
+	cont "sounds amusing."
 	done
 
 CeruleanCityG1OfficerScriptText:
-	text "這裡的居民被搶劫了"
-	line "。"
-	para "我們確信是火箭隊幹"
-	line "的好事。"
-	para "就連我們警察也拿火"
-	line "箭隊沒辦法！"
+	text "These poor people"
+	line "here were robbed."
+	para "We're positive"
+	line "that TEAM ROCKET"
+	cont "is behind this."
+	para "Even our POLICE"
+	line "FORCE has trouble"
+	cont "with the ROCKETs!"
 	done
 
 CeruleanCityG1CooltrainerF2ScriptText:
-	text "我想要一台亮紅色的"
-	line "自行車！"
-	para "我會把它放在家裡，"
-	line "這樣就不會弄髒了！"
+	text "I want a bright"
+	line "red BICYCLE!"
+	para "I'll keep it at"
+	line "home, so it won't"
+	cont "get dirty!"
 	done
 
 CeruleanCityG1SuperNerd3ScriptText:
-	text "這裡是華藍洞窟！裡"
-	line "面住著非常強大的寶"
-	cont "可夢！"
-	para "只有寶可夢聯盟的冠"
-	line "軍才准進去！"
+	text "This is CERULEAN"
+	line "CAVE! Horribly"
+	cont "strong #MON"
+	cont "live in there!"
+	para "The #MON LEAGUE"
+	line "champion is the"
+	cont "only person who is"
+	cont "allowed in!"
 	done
 
 CeruleanCityG1SignText:
-	text "華藍市"
-	line "神秘藍色光環"
-	cont "籠罩的城市"
+	text "CERULEAN CITY"
+	line "A Mysterious,"
+	cont "Blue Aura"
+	cont "Surrounds It"
 	done
 
 CeruleanCityG1TrainerTipsText:
-	text "訓練家小提示"
-	para "在進化的時候按下B"
-	line "鈕，就可以取消進化"
-	cont "。"
+	text "TRAINER TIPS"
+	para "Pressing B Button"
+	line "during evolution"
+	cont "cancels the whole"
+	cont "process."
 	done
 
 CeruleanCityG1BikeShopSignText:
-	text "草叢和洞窟都能輕鬆"
-	line "通過！"
-	cont "自行車店"
+	text "Grass and caves"
+	line "handled easily!"
+	cont "BIKE SHOP"
 	done
 
 CeruleanCityG1GymSignText:
-	text "華藍市寶可夢道館"
-	line "館主：小霞"
-	para "活潑開朗的人魚！"
+	text "CERULEAN CITY"
+	line "#MON GYM"
+	cont "LEADER: MISTY"
+	para "The Tomboyish"
+	line "Mermaid!"
 	done
 
 CeruleanCityG1RivalBeforeText:
-	text "<RIVAL>：喲！"
-	line "<PLAYER>！"
-	para "你還在這種地方慢吞"
-	line "吞地晃啊？"
-	para "我可是順利得很！我"
-	line "抓到了一大堆又強又"
-	cont "聰明的寶可夢！"
-	para "來，讓我看看你抓了"
-	line "些什麼吧，<PLAYER>"
-	cont "！"
+	text "<RIVAL>: Yo!"
+	line "<PLAYER>!"
+	para "You're still"
+	line "struggling along"
+	cont "back here?"
+	para "I'm doing great! I"
+	line "caught a bunch of"
+	cont "strong and smart"
+	cont "#MON!"
+	para "Here, let me see"
+	line "what you caught,"
+	cont "<PLAYER>!"
 	done
 
 CeruleanCityG1RivalWinText:
-	text "喂！放輕鬆點！你已"
-	line "經贏了啦！"
+	text "Hey! Take it easy!"
+	line "You won already!"
 	prompt
 
 CeruleanCityG1RivalLossText:
-	text "哼！你根本不是我這"
-	line "個天才的對手！"
+	text "Heh! You're no"
+	line "match for my"
+	cont "genius!"
 	prompt
 
 CeruleanCityG1RivalBillText:
-	text "<RIVAL>：喂，你知"
-	line "道嗎？"
-	para "我去了正輝那裡，他"
-	line "給我看了很多稀有的"
-	cont "寶可夢！"
-	para "我的圖鑑因此多了好"
-	line "幾頁！"
-	para "正輝可是世界有名的"
-	line "寶可夢狂！"
-	para "他發明了電腦的寶可"
-	line "夢保管系統！"
-	para "既然你也在用他的系"
-	line "統，就去謝謝他吧！"
-	para "好了，我得走了！再"
-	line "見啦！"
+	text "<RIVAL>: Hey,"
+	line "guess what?"
+	para "I went to BILL's"
+	line "and got him to"
+	cont "show me his rare"
+	cont "#MON!"
+	para "That added a lot"
+	line "of pages to my"
+	cont "#DEX!"
+	para "After all, BILL's"
+	line "world famous as a"
+	cont "#MANIAC!"
+	para "He invented the"
+	line "#MON Storage"
+	cont "System on PC!"
+	para "Since you're using"
+	line "his system, go"
+	cont "thank him!"
+	para "Well, I better get"
+	line "rolling! Smell ya"
+	cont "later!"
 	done
 
 CeruleanCityG1RocketText:
-	text "喂！不准進來！這裡"
-	line "又不是你家的院子！"
-	cont "咦？我嗎？"
-	para "我只是個無辜的路人"
-	line "！你不相信我嗎？"
+	text "Hey! Stay out!"
+	line "It's not your"
+	cont "yard! Huh? Me?"
+	para "I'm an innocent"
+	line "bystander! Don't"
+	cont "you believe me?"
 	done
 
 CeruleanCityG1RocketGiveUpText:
-	text "住手！我投降！我會"
-	line "乖乖離開的！"
+	text "Stop! I give up!"
+	line "I'll leave"
+	cont "quietly!"
 	prompt
 
 CeruleanCityG1RocketReturnTMText:
-	text "好啦！我把偷來的招"
-	line "式學習器還你！"
+	text "OK! I'll return"
+	line "the TM I stole!"
 	done
 
 CeruleanCityG1RocketByeText:
-	text "我得快點閃人了！再"
-	line "見！"
+	text "I better get"
+	line "moving! Bye!"
 	done
 
 CeruleanCityG1RocketNoRoomText:
-	text "你的包包滿了！"
-	para "不把它交給你，我就"
-	line "跑不掉啦！"
+	text "Make room for"
+	line "this!"
+	para "I can't run until"
+	line "I give it to you!"
 	done
 
 CeruleanCityG1ElectrodeText1:
-	text "好！頑皮雷彈！使出"
-	line "音爆！"
-	para "拜託你，頑皮雷彈，"
-	line "專心一點啦！"
+	text "OK! ELECTRODE!"
+	line "Use SONICBOOM!"
+	para "Please ELECTRODE,"
+	line "pay attention!"
 	done
 
 CeruleanCityG1ElectrodeText2:
-	text "頑皮雷彈，撞擊！"
-	para "不對！你又搞砸了！"
+	text "ELECTRODE, TACKLE!"
+	para "No! You blew it"
+	line "again!"
 	done
 
 CeruleanCityG1ElectrodeText3:
-	text "頑皮雷彈，高速星星"
-	line "！"
-	para "不對！不是那樣！"
-	para "訓練寶可夢真難！"
-	para "寶可夢聽不聽話，要"
-	line "看訓練家的本事！"
+	text "ELECTRODE, SWIFT!"
+	para "No! That's wrong!"
+	para "Training #MON"
+	line "is difficult!"
+	para "Your #MON's"
+	line "obedience depends"
+	cont "on your abilities"
+	cont "as a trainer!"
 	done
 
 CeruleanCityG1ElectrodeLoafText:
-	text "頑皮雷彈在偷懶……"
+	text "ELECTRODE is"
+	line "loafing around..."
 	done
 CeruleanCityGen1_MapEvents:
 	db 0, 0 ; filler

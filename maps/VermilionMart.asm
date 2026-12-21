@@ -21,16 +21,17 @@ VermilionMartBeautyScript:
 	jumptextfaceplayer VermilionMartBeautyText
 
 VermilionMartSuperNerdText:
-	text "火箭隊已經不在"
-	line "關都地區了。"
+	text "TEAM ROCKET is no"
+	line "longer in KANTO."
 
-	para "光是這樣就讓人"
-	line "覺得好開心！"
+	para "That alone makes"
+	line "me happy."
 	done
 
 VermilionMartBeautyText:
-	text "我正在想是不是該去"
-	line "金黃市逛街買東西。"
+	text "I'm thinking about"
+	line "going shopping in"
+	cont "SAFFRON."
 	done
 
 VermilionMart_MapEvents:

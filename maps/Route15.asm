@@ -85,95 +85,118 @@ Route15PPUp:
 	itemball PP_UP
 
 TeacherColetteSeenText:
-	text "你有忘了什麼嗎？"
+	text "Have you forgotten"
+	line "anything?"
 	done
 
 TeacherColetteBeatenText:
-	text "呀啊！"
+	text "Kyaaah!"
 	done
 
 TeacherColetteAfterBattleText:
-	text "在當老師之前，"
-	line "我常常忘東忘西的。"
+	text "Before I became a"
+	line "teacher, I used to"
+
+	para "forget a lot of"
+	line "things."
 	done
 
 TeacherHillarySeenText:
-	text "天氣好的時候，"
-	line "孩子們一定比較想在"
-	cont "操場玩而不是上課。"
+	text "On sunny days, I"
+	line "think that the"
+
+	para "kids would rather"
+	line "be playing in the"
+
+	para "schoolyard than"
+	line "studying in class."
 	done
 
 TeacherHillaryBeatenText:
-	text "我本來不想輸的…"
+	text "I didn't want to"
+	line "lose…"
 	done
 
 TeacherHillaryAfterBattleText:
-	text "讀書固然重要，"
-	line "運動也一樣重要。"
+	text "Studying is impor-"
+	line "tant, but exercise"
+	cont "is just as vital."
 	done
 
 SchoolboyKippSeenText:
-	text "等一下，我得先"
-	line "打電話給我媽媽。"
+	text "Hang on. I have to"
+	line "phone my mom."
 	done
 
 SchoolboyKippBeatenText:
-	text "對不起，媽媽！"
-	line "我被打敗了！"
+	text "Sorry, Mom!"
+	line "I was beaten!"
 	done
 
 SchoolboyKippAfterBattleText:
-	text "我媽媽非常擔心我，"
-	line "所以我得常打給她。"
+	text "My mom worries so"
+	line "much about me, I"
+
+	para "have to phone her"
+	line "all the time."
 	done
 
 SchoolboyTommySeenText:
-	text "來對戰吧！"
-	line "我不會輸的！"
+	text "Let's battle."
+	line "I won't lose!"
 	done
 
 SchoolboyTommyBeatenText:
-	text "我忘記寫功課了！"
+	text "I forgot to do my"
+	line "homework!"
 	done
 
 SchoolboyTommyAfterBattleText:
-	text "莎喲娜拉！我剛在"
-	line "外語課學到這句話。"
+	text "Sayonara! I just"
+	line "learned that in my"
+	cont "Japanese class."
 	done
 
 SchoolboyJohnnySeenText:
-	text "我們要去紫苑鎮的"
-	line "廣播電台校外教學。"
+	text "We're on a field"
+	line "trip to LAVENDER"
+
+	para "RADIO TOWER for"
+	line "social studies."
 	done
 
 SchoolboyJohnnyBeatenText:
-	text "你強得太誇張了！"
+	text "You're wickedly"
+	line "tough!"
 	done
 
 SchoolboyJohnnyAfterBattleText:
-	text "走得累死了，"
-	line "我想休息一下。"
+	text "I'm tired of walk-"
+	line "ing. I need to"
+	cont "take a break."
 	done
 
 SchoolboyBillySeenText:
-	text "我最喜歡的課是"
-	line "體育課！"
+	text "My favorite class"
+	line "is gym!"
 	done
 
 SchoolboyBillyBeatenText:
-	text "喔不！"
-	line "我怎麼會輸？"
+	text "Oh, no!"
+	line "How could I lose?"
 	done
 
 SchoolboyBillyAfterBattleText:
-	text "如果學校教寶可夢，"
-	line "我一定是第一名！"
+	text "If #MON were a"
+	line "subject at school,"
+	cont "I'd be the best!"
 	done
 
 Route15SignText:
-	text "１５號道路"
+	text "ROUTE 15"
 
-	para "淺紅市－紫苑鎮"
+	para "FUCHSIA CITY -"
+	line "LAVENDER TOWN"
 	done
 
 Route15_MapEvents:

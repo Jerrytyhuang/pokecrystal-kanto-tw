@@ -60,72 +60,71 @@ SilphCo8FG1Door1Script:
 
 
 TrainerSilphCo8FG1ASeenText:
-	text "你就到此"
-	line "為止了！"
+	text "That's as far as"
+	line "you'll go!"
 	done
 
 TrainerSilphCo8FG1ABeatenText:
-	text "毅力"
-	line "不夠！"
+	text "Not"
+	line "enough grit!"
 	done
 
 TrainerSilphCo8FG1AAfterText:
-	text "你要是不回頭，"
-	line "我就要叫"
-	cont "支援了！"
+	text "If you don't turn"
+	line "back, I'll call"
+	cont "for backup!"
 	done
 
 TrainerSilphCo8FG1BSeenText:
-	text "你給我們"
-	line "惹麻煩了！"
+	text "You're causing us"
+	line "problems!"
 	done
 
 TrainerSilphCo8FG1BBeatenText:
-	text "咦？"
-	line "我輸了？"
+	text "Huh?"
+	line "I lost?"
 	done
 
 TrainerSilphCo8FG1BAfterText:
-	text "你覺得西爾佛"
-	line "大樓的迷宮"
-	cont "怎麼樣？"
+	text "So, what do you"
+	line "think of SILPH"
+	cont "BUILDING's maze?"
 	done
 
 TrainerSilphCo8FG1CSeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "I am one of the 4"
+	line "ROCKET BROTHERS!"
 	done
 
 TrainerSilphCo8FG1CBeatenText:
-	text "嗚！"
-	line "兄弟們啊！"
+	text "Whoo!"
+	line "Oh brothers!"
 	done
 
 TrainerSilphCo8FG1CAfterText:
-	text "剩下的就交給"
-	line "我的兄弟們了！"
+	text "I'll leave you up"
+	line "to my brothers!"
 	done
 
 SilphCo8FG1SilphWorkerMScriptText:
-	text "西爾佛公司"
-	line "是不是"
-	cont "完蛋了……"
+	text "I wonder if SILPH"
+	line "is finished..."
 	done
 
 SilphCo8FG1SilphWorkerMScriptAfterText:
-	text "謝謝你"
-	line "救了我們！"
+	text "Thanks for saving"
+	line "us!"
 	done
 
 SilphCo8FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo8FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn!"
+	line "Need a CARD KEY!"
 	done
 SilphCo8FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,65 +1,73 @@
 ParryAskNumber1Text:
-	text "哇，你剛才的攻勢"
-	line "真是不得了！我們"
-	cont "一定要再見面！"
+	text "Sheesh, the way"
+	line "you attacked! That"
 
-	para "要不要把電話號碼"
-	line "給我呢？"
+	para "was something! We"
+	line "should meet again!"
+
+	para "How about giving"
+	line "me your number?"
 	done
 
 ParryAskNumber2Text:
-	text "所以你想登錄我的"
-	line "電話號碼，改天再"
-	cont "來一場對決嗎？"
+	text "So you want to"
+	line "register my phone"
+
+	para "number for a re-"
+	line "match, huh?"
 	done
 
 ParryNumberAcceptedText:
-	text "我想對戰的時候就"
-	line "會打給你喔！"
+	text "I'll call you"
+	line "whenever I feel"
+	cont "like battling!"
 	done
 
 ParryNumberDeclinedText:
-	text "不要嗎？沒關係。"
+	text "No? That's fine."
 
-	para "乾脆拒絕反而讓人"
-	line "痛快！"
+	para "A definite no is"
+	line "easy to take!"
 
-	para "等你想再戰的時候"
-	line "，我隨時都在這。"
+	para "I'll be right here"
+	line "when you're ready"
+	cont "for a rematch."
 	done
 
 ParryPhoneFullText:
-	text "喔？你的電話簿沒"
-	line "空間存我的號碼了"
-	cont "呢。"
+	text "Oh? There's no"
+	line "room to register"
+	cont "my phone number."
 	done
 
 ParryRematchText:
-	text "嘿，小子來了！"
-	line "上吧！"
+	text "Hey, here comes"
+	line "the kid! Let's go!"
 
-	para "準備好迎接我一貫"
-	line "的無腦全力猛攻了"
-	cont "嗎？"
+	para "Ready for my usual"
+	line "no-brainer, all-"
+	cont "out offense?"
 	done
 
 ParryPackFullText:
-	text "你的包包看起來塞"
-	line "得滿滿的！"
+	text "Your PACK looks"
+	line "stuffed full!"
 
-	para "現在拿不下這個呢"
-	line "。"
+	para "You can't have"
+	line "this now."
 	done
 
 ParryRematchGiftText:
-	text "嗯，你果然與眾不"
-	line "同啊。"
+	text "Well, you're"
+	line "special all right."
 
-	para "要是我在更年輕一"
-	line "點時開始接觸寶可"
-	cont "夢就好了……"
+	para "If only I'd begun"
+	line "#MON when I was"
+	cont "a tad younger…"
 
-	para "希望你能連我的份"
-	line "一起努力、獲得成"
-	cont "功。這個收下吧！"
+	para "I want you to work"
+	line "and succeed for"
+
+	para "the both of us."
+	line "So take this, OK?"
 	done

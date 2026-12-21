@@ -93,23 +93,23 @@ PlayersHousePCScript:
 	end
 
 PlayersRadioText1:
-	text "大木博士的寶可夢"
-	line "講座！"
-	cont "下次請繼續收聽！"
+	text "PROF.OAK'S #MON"
+	line "TALK! Please tune"
+	cont "in next time!"
 	done
 
 PlayersRadioText2:
-	text "寶可夢頻道！"
+	text "#MON CHANNEL!"
 	done
 
 PlayersRadioText3:
-	text "我是共同主持人"
-	line "ＤＪ胡桃！"
+	text "This is DJ MARY,"
+	line "your co-host!"
 	done
 
 PlayersRadioText4:
-	text "寶可夢！"
-	line "寶可夢頻道……"
+	text "#MON!"
+	line "#MON CHANNEL…"
 	done
 
 PlayersHouse2F_MapEvents:

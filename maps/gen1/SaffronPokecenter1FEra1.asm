@@ -16,17 +16,18 @@ SaffronPokecenterG1GentlemanScript:
 	jumptextfaceplayer SaffronPokecenterG1GentlemanScriptText
 
 SaffronPokecenterG1BeautyScriptText:
-	text "寶可夢的種類不同，"
-	line "牠們成長的節奏"
-	cont "好像也不太一樣呢。"
+	text "#MON growth"
+	line "rates differ from"
+	cont "species to"
+	cont "species."
 	done
 
 SaffronPokecenterG1GentlemanScriptText:
-	text "雖說西爾佛公司"
-	line "無人不知無人不曉……"
-	para "俗話說樹大招風，"
-	line "被人盯上的風險"
-	cont "也不小啊。"
+	text "SILPH CO. is very"
+	line "famous..."
+	para "That's why it"
+	line "attracted unwanted"
+	cont "attention."
 	done
 SaffronPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

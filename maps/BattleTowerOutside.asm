@@ -31,85 +31,100 @@ BattleTowerOutsideSign:
 	jumptext BattleTowerOutsideSignText
 
 BattleTowerOutsideYoungsterText_NotYetOpen: ; unreferenced
-	text "哇，對戰塔好高大"
-	line "啊！抬頭看到脖子"
-	cont "都痠了。"
+	text "Wow, the BATTLE"
+	line "TOWER is huge! My"
+
+	para "neck is tired from"
+	line "looking up at it."
 	done
 
 BattleTowerOutsideYoungsterText_Mobile: ; unreferenced
-	text "哇，對戰塔好高大"
-	line "啊！"
+	text "Wow, the BATTLE"
+	line "TOWER is huge!"
 
-	para "裡面聚集了那麼多"
-	line "訓練家，肯定也有"
-	cont "各式各樣的寶可夢"
-	cont "吧。"
+	para "Since there are a"
+	line "whole bunch of"
+
+	para "trainers inside,"
+	line "there must also be"
+
+	para "a wide variety of"
+	line "#MON."
 	done
 
 BattleTowerOutsideYoungsterText:
-	text "哇，對戰塔好高大"
-	line "啊！"
+	text "Wow, the BATTLE"
+	line "TOWER is huge!"
 
-	para "裡面一定有好多種"
-	line "寶可夢吧！"
+	para "There must be many"
+	line "kinds of #MON"
+	cont "in there!"
 	done
 
 BattleTowerOutsideBeautyText_NotYetOpen: ; unreferenced
-	text "這裡到底是做什麼"
-	line "的地方呢？"
+	text "What on earth do"
+	line "they do here?"
 
-	para "聽名字的話，應該"
-	line "是進行寶可夢對戰"
-	cont "的地方吧。"
+	para "If the name says"
+	line "anything, I guess"
+
+	para "it must be for"
+	line "#MON battles."
 	done
 
 BattleTowerOutsideBeautyText:
-	text "只能派三隻寶可夢"
-	line "出場。"
+	text "You can use only"
+	line "three #MON."
 
-	para "要決定派哪三隻"
-	line "上場對戰，真是"
-	cont "傷腦筋呢……"
+	para "It's so hard to"
+	line "decide which three"
+
+	para "should go into"
+	line "battle…"
 	done
 
 BattleTowerOutsideSailorText_Mobile: ; unreferenced
-	text "嘿嘿嘿……"
-	line "我是偷偷蹺班跑到"
-	cont "這裡來的。"
+	text "Ehehehe…"
+	line "I sneaked out of"
+	cont "work to come here."
 
-	para "在當上室長之前，"
-	line "我絕對不會放棄！"
+	para "I'm never giving"
+	line "up until I become"
+	cont "a LEADER!"
 	done
 
 BattleTowerOutsideSailorText:
-	text "嘿嘿嘿，我是偷偷"
-	line "蹺班溜出來的。"
+	text "Hehehe, I snuck"
+	line "out from work."
 
-	para "在贏得勝利之前，"
-	line "我絕不罷休！"
+	para "I can't bail out"
+	line "until I've won!"
 
-	para "我一定要全勝奪冠"
-	line "！非贏不可！"
+	para "I have to win it"
+	line "all. That I must!"
 	done
 
 BattleTowerOutsideSignText_NotYetOpen: ; unreferenced
-	text "對戰塔"
+; originally shown when the Battle Tower was closed
+	text "BATTLE TOWER"
 	done
 
 BattleTowerOutsideSignText:
-	text "對戰塔"
+	text "BATTLE TOWER"
 
-	para "迎接終極訓練家"
-	line "挑戰！"
+	para "Take the Ultimate"
+	line "Trainer Challenge!"
 	done
 
 BattleTowerOutsideText_DoorsClosed: ; unreferenced
-	text "對戰塔的大門"
-	line "緊閉著……"
+; originally shown when the Battle Tower was closed
+	text "The BATTLE TOWER's"
+	line "doors are closed…"
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced
-	text "大門開著！"
+; originally shown after the Battle Tower opened
+	text "It's open!"
 	done
 
 BattleTowerOutside_MapEvents:

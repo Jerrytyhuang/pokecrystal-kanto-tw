@@ -1,51 +1,61 @@
 WiltonAskNumber1Text:
-	text "嗯，我們的對戰還"
-	line "挺有趣的……"
+	text "Eh, our battle was"
+	line "fun, I'd say…"
 
-	para "我釣魚時偶爾會勾"
-	line "到別人掉的道具。"
+	para "When I'm fishing,"
+	line "I sometimes snag"
 
-	para "你想要嗎？電話號"
-	line "碼是多少？"
+	para "items that people"
+	line "have dropped."
+
+	para "Do you want them?"
+	line "What's the number?"
 	done
 
 WiltonAskNumber2Text:
-	text "我釣魚勾到道具就"
-	line "送你。你的電話號"
-	cont "碼是多少？"
+	text "If I snag an item"
+	line "while I'm fishing,"
+
+	para "it's yours. What's"
+	line "your number?"
 	done
 
 WiltonNumberAcceptedText:
-	text "如果釣到什麼好東"
-	line "西，我一定通知你"
-	cont "。"
+	text "If I snag anything"
+	line "good, I'll be sure"
+	cont "to let you know."
 	done
 
 WiltonNumberDeclinedText:
-	text "好吧……改變心意"
-	line "的話再回來找我。"
+	text "All right… Come"
+	line "back if you have a"
+	cont "change of heart."
 	done
 
 WiltonPhoneFullText:
-	text "你不能再登錄更多"
-	line "號碼了。"
+	text "You can't register"
+	line "another number."
 	done
 
 WiltonRematchText:
-	text "可惡！你又把蚊香"
-	line "蝌蚪嚇跑了！"
+	text "Argh! You startled"
+	line "POLIWAG into"
+	cont "fleeing again!"
 	done
 
 WiltonGiftText:
-	text "你來啦。"
+	text "So here you are."
 
-	para "看這個，我剛才釣"
-	line "到的，送給你吧。"
+	para "See this?"
+	line "I snagged it just"
+
+	para "a little while"
+	line "ago. It's yours."
 	done
 
 WiltonPackFullText:
-	text "你的包包滿了嗎？"
+	text "Your PACK's full?"
 
-	para "那我晚點再給你吧"
-	line "。"
+	para "I'll give it to"
+	line "you later."
 	done

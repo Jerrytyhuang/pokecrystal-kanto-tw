@@ -28,16 +28,16 @@ PrintDayOfWeek:
 	ret
 
 .Days:
-	db "星期日@"
-	db "星期一@"
-	db "星期二@"
-	db "星期三@"
-	db "星期四@"
-	db "星期五@"
-	db "星期六@"
+	db "SUN@"
+	db "MON@"
+	db "TUES@"
+	db "WEDNES@"
+	db "THURS@"
+	db "FRI@"
+	db "SATUR@"
 
 .Day:
-	db "@"
+	db "DAY@"
 
 NewGame_ClearTilemapEtc:
 	xor a
@@ -275,7 +275,7 @@ InitializeMagikarpHouse:
 	ret
 
 .Ralph:
-	db "阿樂@"
+	db "RALPH@"
 
 InitializeNPCNames:
 	ld hl, .Rival
@@ -298,10 +298,10 @@ InitializeNPCNames:
 	call CopyBytes
 	ret
 
-.Rival:  db "？？？@"
-.Red:    db "赤紅@"
-.Green:  db "青綠@"
-.Mom:    db "媽媽@"
+.Rival:  db "???@"
+.Red:    db "RED@"
+.Green:  db "GREEN@"
+.Mom:    db "MOM@"
 
 InitializeWorld:
 	call ShrinkPlayer
@@ -383,8 +383,6 @@ Continue:
 	ret
 
 .SpawnAfterE4:
-; Kanto TW: the round-1 (Gen 1 Kanto) Hall of Fame continues at Pallet Town; only
-; Crystal's own Elite Four (EVENT_BEAT_ELITE_FOUR) sends the player to New Bark Town.
 	ld de, EVENT_BEAT_ELITE_FOUR
 	ld b, CHECK_FLAG
 	call EventFlagAction
@@ -500,7 +498,7 @@ DisplaySaveInfoOnContinue:
 	ret
 
 DisplaySaveInfoOnSave:
-	lb de, 5, 0 ; Kanto TW: clear of the 5-wide yes/no box at (0, 7)
+	lb de, 4, 0
 	jr DisplayNormalContinueData
 
 DisplayNormalContinueData:
@@ -536,46 +534,46 @@ Continue_LoadMenuHeader:
 
 .MenuHeader_Dex:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 14, 9
+	menu_coords 0, 0, 15, 9
 	dw .MenuData_Dex
 	db 1 ; default option
 
 .MenuData_Dex:
-	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
+	db 0 ; flags
 	db 4 ; items
-	db "主角@"
-	db "徽章@"
-	db "圖鑑@"
-	db "時間@"
+	db "PLAYER@"
+	db "BADGES@"
+	db "#DEX@"
+	db "TIME@"
 
 .MenuHeader_NoDex:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 14, 9
+	menu_coords 0, 0, 15, 9
 	dw .MenuData_NoDex
 	db 1 ; default option
 
 .MenuData_NoDex:
-	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
+	db 0 ; flags
 	db 4 ; items
-	db "主角 <PLAYER>@"
-	db "徽章@"
+	db "PLAYER <PLAYER>@"
+	db "BADGES@"
 	db " @"
-	db "時間@"
+	db "TIME@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
 	push hl
-	decoord 12, 3, 0
+	decoord 13, 4, 0
 	add hl, de
 	call Continue_DisplayBadgeCount
 	pop hl
 	push hl
-	decoord 10, 5, 0 ; 3 digits = 2 big cells
+	decoord 12, 6, 0
 	add hl, de
 	call Continue_DisplayPokedexNumCaught
 	pop hl
 	push hl
-	decoord 6, 1, 0 ; up to 4 glyphs: rel 6-13
+	decoord 8, 2, 0
 	add hl, de
 	ld de, .Player
 	call PlaceString
@@ -586,13 +584,13 @@ Continue_DisplayBadgesDexPlayerName:
 	db "<PLAYER>@"
 
 Continue_PrintGameTime:
-	decoord 6, 7, 0
+	decoord 9, 8, 0
 	add hl, de
 	call Continue_DisplayGameTime
 	ret
 
 Continue_UnknownGameTime:
-	decoord 6, 7, 0
+	decoord 9, 8, 0
 	add hl, de
 	ld de, .three_question_marks
 	call PlaceString
@@ -609,7 +607,7 @@ Continue_DisplayBadgeCount:
 	pop hl
 	ld de, wNumSetBits
 	lb bc, 1, 2
-	jp PrintNumBig
+	jp PrintNum
 
 Continue_DisplayPokedexNumCaught:
 	ld a, [wStatusFlags]
@@ -622,31 +620,22 @@ Continue_DisplayPokedexNumCaught:
 	pop hl
 	ld de, wNumSetBits
 	lb bc, 1, 3
-	jp PrintNumBig
+	jp PrintNum
 
 Continue_DisplayGameTime:
 	ld de, wGameTimeHours
 	lb bc, 2, 3
-	call PrintNumBig
-	ld de, .colon
-	call PlaceString
-	ld h, b
-	ld l, c
+	call PrintNum
+	ld [hl], '<COLON>'
+	inc hl
 	ld de, wGameTimeMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	jp PrintNumBig
-
-.colon
-	db "：@"
+	jp PrintNum
 
 OakSpeech:
 	farcall InitClock
 	call RotateFourPalettesLeft
-	; Kanto TW: the clock dialogue may have put 12x12 glyphs in the VRAM
-	; bank-1 ring; reset the attributes too, or those cells keep pointing at
-	; bank-1 tiles and show as blocks while Oak fades in.
-	call ClearScreen
-	call WaitBGMap2
+	call ClearTilemap
 
 	ld de, MUSIC_ROUTE_30
 	call PlayMusic
@@ -795,9 +784,9 @@ NamePlayer:
 	ret
 
 .Chris:
-	dname "赤紅", NAME_LENGTH
+	dname "RED", NAME_LENGTH
 .Kris:
-	dname "葉子", NAME_LENGTH
+	dname "LEAF", NAME_LENGTH
 
 GSShowPlayerNamingChoices: ; unreferenced
 	call LoadMenuHeader

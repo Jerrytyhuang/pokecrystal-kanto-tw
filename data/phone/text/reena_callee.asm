@@ -1,70 +1,72 @@
 ReenaAnswerPhoneText:
-	text "你好，我是"
+	text "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "喔，嗨，<PLAYER>。"
-	line "有什麼事？"
+	para "Oh. Hi, <PLAYER>."
+	line "What's up?"
 	done
 
 ReenaAnswerPhoneDayText:
-	text "你好，我是"
+	text "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "喔，嗨，<PLAYER>。"
-	line "有什麼事？"
+	para "Oh, hi, <PLAYER>,"
+	line "what's up?"
 	done
 
 ReenaAnswerPhoneNiteText:
-	text "你好，我是"
+	text "Hello, this is"
 	line "@"
 	text_ram wStringBuffer3
-	text "……"
+	text "…"
 
-	para "喔，嗨，<PLAYER>。"
-	line "有什麼事？"
+	para "Oh, hi, <PLAYER>,"
+	line "what's up?"
 	done
 
 ReenaGreetText:
-	text "你好慢喔！快點接"
-	line "電話啦！"
+	text "You're slow! Hurry"
+	line "up and answer!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 ReenaGreetDayText:
-	text "你好慢喔！快點接"
-	line "電話啦！"
+	text "You're slow! Hurry"
+	line "up and answer!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 ReenaGreetNiteText:
-	text "你好慢喔！快點接"
-	line "電話啦！"
+	text "You're slow! Hurry"
+	line "up and answer!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 ReenaGenericText:
-	text "嘿，你的寶可夢們"
-	line "還好嗎？"
+	text "Hey, how are your"
+	line "#MON doing?"
 
-	para "什麼？狀況超棒？"
-	line "這樣啊……"
+	para "What? Great?"
+	line "I see…"
 
-	para "什麼？問我的寶可"
-	line "夢？"
+	para "What? My #MON?"
 
-	para "那當然是絕佳狀態"
-	line "啊！這還用問嗎？"
+	para "Of course they're"
+	line "doing great! What"
+
+	para "kind of a question"
+	line "is that?"
 	done

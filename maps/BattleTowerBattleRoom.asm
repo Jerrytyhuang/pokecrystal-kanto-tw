@@ -133,8 +133,8 @@ Script_ChallengeCanceled: ; unreferenced
 	end
 
 Text_ReturnedAfterSave_Mobile: ; unreferenced
-	text "記錄完成後，"
-	line "就會帶您返回。"
+	text "You'll be returned"
+	line "after you SAVE."
 	done
 
 BattleTowerBattleRoom_MapEvents:

@@ -1,10 +1,10 @@
-	db "蘑菇@" ; species name
-	dw 10, 295 ; height (dm), weight (hg)
+	db "MUSHROOM@" ; species name
+	dw 303, 650 ; height, weight
 
-	db   "當蟲子的體內已經"
-	next "沒有任何養分可吸"
-	next "的時候，背上的"
+	db   "When nothing's"
+	next "left to extract"
+	next "from the bug, the"
 
-	page "大蘑菇就會在蟲卵"
-	next "上面撒下孢子"
-	next "繼續寄生下去。@"
+	page "mushrooms on its"
+	next "back leave spores"
+	next "on the bug's egg.@"

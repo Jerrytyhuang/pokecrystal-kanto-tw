@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
-	dw 4, 70 ; height (dm), weight (hg)
+	db "POISON PIN@" ; species name
+	dw 104, 150 ; height, weight
 
-	db   "體型嬌小且性情"
-	next "非常溫馴。"
-	next "當遭到敵人襲擊時，"
+	db   "Small and very"
+	next "docile, it pro-"
+	next "tects itself with"
 
-	page "會用頭上細小的"
-	next "毒角來保護自己"
-	next "免受傷害。@"
+	page "its small, poison-"
+	next "ous horn when"
+	next "attacked.@"

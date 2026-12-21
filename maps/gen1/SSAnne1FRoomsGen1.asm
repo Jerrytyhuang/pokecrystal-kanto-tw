@@ -52,101 +52,103 @@ SSAnne1FG1TM08:
 	itemball TM_CONFUSION
 
 TrainerSSAnne1FG1GentlemanASeenText:
-	text "我總是一個人旅行！"
-	para "寶可夢是我唯一的朋"
-	line "友！"
+	text "I travel alone on"
+	line "my journeys!"
+	para "My #MON are my"
+	line "only friends!"
 	done
 
 TrainerSSAnne1FG1GentlemanABeatenText:
-	text "唉呀，"
-	line "我的朋友們……"
+	text "My, my friends..."
 	done
 
 TrainerSSAnne1FG1GentlemanAAfterText:
-	text "要好好對待朋友喔！"
+	text "You should be nice"
+	line "to friends!"
 	done
 
 TrainerSSAnne1FG1GentlemanBSeenText:
-	text "你這小鬼！"
-	line "竟敢闖進來！"
+	text "You pup! How dare"
+	line "you barge in!"
 	done
 
 TrainerSSAnne1FG1GentlemanBBeatenText:
-	text "哼！"
-	line "真是沒禮貌的小孩！"
+	text "Humph! You rude"
+	line "child!"
 	done
 
 TrainerSSAnne1FG1GentlemanBAfterText:
-	text "我想一個人靜一靜！"
-	line "出去！"
+	text "I wish to be left"
+	line "alone! Get out!"
 	done
 
 TrainerSSAnne1FG1YoungsterSeenText:
-	text "我最愛寶可夢了！"
-	line "你呢？"
+	text "I love #MON! Do"
+	line "you?"
 	done
 
 TrainerSSAnne1FG1YoungsterBeatenText:
-	text "哇！"
-	line "你好厲害！"
+	text "Wow! You're great!"
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "我們當朋友吧，好嗎"
-	line "？"
-	para "這樣就能交換寶可夢"
-	line "了！"
+	text "Let me be your"
+	line "friend, OK?"
+	para "Then we can trade"
+	line "#MON!"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
-	text "這些寶可夢是我"
-	line "從世界各地收集來的"
-	cont "！"
+	text "I collected these"
+	line "#MON from all"
+	cont "around the world!"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
-	text "不會吧！"
-	line "我可是環遊世界"
-	cont "才找到牠們的！"
+	text "Oh no! I went"
+	line "around the world"
+	cont "for these!"
 	done
 
 TrainerSSAnne1FG1LassAfterText:
-	text "你傷害了我那些"
-	line "見過世面的寶可夢！"
-	para "快帶牠們去"
-	line "寶可夢中心治療！"
+	text "You hurt my poor"
+	line "worldly #MON!"
+	para "I demand that you"
+	line "heal them at a"
+	cont "#MON CENTER!"
 	done
 
 SSAnne1FG1Girl1ScriptText:
-	text "服務生，"
-	line "請給我一份櫻桃派！"
+	text "Waiter, I would"
+	line "like a cherry pie"
+	cont "please!"
 	done
 
 SSAnne1FG1ManScriptText:
-	text "搭郵輪真是"
-	line "既優雅又舒適！"
+	text "A cruise is so"
+	line "elegant yet cozy!"
 	done
 
 SSAnne1FG1LittleGirlScriptText:
-	text "我去哪裡"
-	line "都會帶著胖可丁！"
+	text "I always travel"
+	line "with WIGGLYTUFF!"
 	done
 
 SSAnne1FG1Girl2ScriptText:
-	text "我們正在搭船"
-	line "環遊世界。"
+	text "We are cruising"
+	line "around the world."
 	done
 
 SSAnne1FG1AgentScriptText:
-	text "噓！我是"
-	line "國際刑警！"
-	para "我正在追查"
-	line "火箭隊的行蹤！"
+	text "Ssh! I'm a GLOBAL"
+	line "POLICE agent!"
+	para "I'm on the trail"
+	line "of TEAM ROCKET!"
 	done
 
 SSAnne1FG1WigglytuffText:
-	text "胖可丁：噗噗"
-	line "噗嚕～！"
+	text "WIGGLYTUFF: Puup"
+	line "pupuu!"
 	done
 SSAnne1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

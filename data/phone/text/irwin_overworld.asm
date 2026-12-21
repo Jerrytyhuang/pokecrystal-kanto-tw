@@ -1,46 +1,53 @@
 IrwinAskNumber1Text:
-	text "你是我對戰過最厲"
-	line "害的訓練家！"
+	text "You're the best"
+	line "I've ever battled!"
 
-	para "咦？你就是拯救了"
-	line "所有呆呆獸的那位"
-	cont "嗎？"
+	para "Huh? You're the"
+	line "one who saved all"
+	cont "the SLOWPOKE?"
 
-	para "難怪我打不贏你！"
+	para "Well, no wonder I"
+	line "couldn't beat you!"
 
-	para "可以跟你要電話號"
-	line "碼嗎？"
+	para "Would it be OK to"
+	line "get your number?"
 
-	para "你今後的一舉一動"
-	line "我都不想錯過！"
+	para "I don't want to"
+	line "miss anything you"
+	cont "do from now on!"
 	done
 
 IrwinAskNumber2Text:
-	text "你願意告訴我你的"
-	line "電話號碼嗎？"
+	text "You will tell me"
+	line "your phone number?"
 	done
 
 IrwinNumberAcceptedText:
-	text "哇！太感謝你了！"
-	line "這樣不管有事沒事"
+	text "Wow! Gee, thanks!"
+	line "Now I can call you"
 
-	para "，我隨時都能打給"
-	line "你閒聊囉！"
+	para "anytime, whether"
+	line "anything's up or"
+
+	para "not. You know,"
+	line "just to chat!"
 	done
 
 IrwinNumberDeclinedText:
-	text "喔，可是……我並"
-	line "不是怪人啊！"
+	text "Oh, but…"
+	line "I'm not dangerous!"
 
-	para "我只是想打電話跟"
-	line "你天南地北地聊一"
-	cont "聊而已嘛！"
+	para "I just want to"
+	line "call and chat"
+
+	para "about everything"
+	line "and nothing!"
 	done
 
 IrwinPhoneFullText:
-	text "你的電話簿已經滿"
-	line "了……"
+	text "Your phone list is"
+	line "already full…"
 
-	para "你一定很受歡迎吧"
-	line "……"
+	para "You must be really"
+	line "popular…"
 	done

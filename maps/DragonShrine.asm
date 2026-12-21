@@ -272,9 +272,9 @@ DragonShrineQuestion1_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "夥伴@"
-	db "部下@"
-	db "朋友@"
+	db "Pal@"
+	db "Underling@"
+	db "Friend@"
 
 DragonShrineQuestion2_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -285,9 +285,9 @@ DragonShrineQuestion2_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "策略@"
-	db "培育@"
-	db "作弊@"
+	db "Strategy@"
+	db "Raising@"
+	db "Cheating@"
 
 DragonShrineQuestion3_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -298,9 +298,9 @@ DragonShrineQuestion3_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "弱小的人@"
-	db "強大的人@"
-	db "任何人@"
+	db "Weak person@"
+	db "Tough person@"
+	db "Anybody@"
 
 DragonShrineQuestion4_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -311,9 +311,9 @@ DragonShrineQuestion4_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "愛情@"
-	db "暴力@"
-	db "知識@"
+	db "Love@"
+	db "Violence@"
+	db "Knowledge@"
 
 DragonShrineQuestion5_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -324,9 +324,9 @@ DragonShrineQuestion5_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "強的@"
-	db "都重要@"
-	db "弱的@"
+	db "Tough@"
+	db "Both@"
+	db "Weak@"
 
 DragonShrinePlayerWalkInMovement:
 	slow_step UP
@@ -392,227 +392,263 @@ DragonShrineClairWalkOutMovement:
 	step_end
 
 DragonShrineElderGreetingText:
-	text "唔…歡迎你來到"
-	line "這裡。"
+	text "Hm… Good to see"
+	line "you here."
 
-	para "不必說明你來的"
-	line "理由了。"
+	para "No need to explain"
+	line "why you came."
 
-	para "是小椿叫你"
-	line "來的吧？"
+	para "CLAIR sent you"
+	line "here, didn't she?"
 
-	para "那丫頭真是"
-	line "讓人傷腦筋…"
+	para "That girl is a"
+	line "handful…"
 
-	para "抱歉，老夫必須"
-	line "考驗你一下。"
+	para "I am sorry, but I"
+	line "must test you."
 
-	para "別擔心，只要回答"
-	line "幾個問題就好。"
+	para "Not to worry, you"
+	line "are to answer only"
+	cont "a few questions."
 
-	para "準備好了嗎？"
+	para "Ready?"
 	done
 
 DragonShrineQuestion1Text:
-	text "對你來說，"
-	line "寶可夢是什麼？"
+	text "What are #MON"
+	line "to you?"
 	done
 
 DragonShrineQuestion2Text:
-	text "是什麼幫助你在"
-	line "對戰中獲勝？"
+	text "What helps you to"
+	line "win battles?"
 	done
 
 DragonShrineQuestion3Text:
-	text "你想和哪一種"
-	line "訓練家對戰？"
+	text "What kind of"
+	line "trainer do you"
+	cont "wish to battle?"
 	done
 
 DragonShrineQuestion4Text:
-	text "培育寶可夢"
-	line "最重要的是什麼？"
+	text "What is most"
+	line "important for"
+	cont "raising #MON?"
 	done
 
 DragonShrineQuestion5Text:
-	text "強的寶可夢、"
-	line "弱的寶可夢。"
+	text "Strong #MON."
+	line "Weak #MON."
 
-	para "哪一種更重要？"
+	para "Which is more"
+	line "important?"
 	done
 
 DragonShrinePassedTestText:
-	text "唔…我明白了…"
+	text "Hm… I see…"
 
-	para "你非常疼愛"
-	line "寶可夢。"
+	para "You care deeply"
+	line "for #MON."
 
-	para "非常值得嘉許。"
+	para "Very commendable."
 
-	para "那份信念才是"
-	line "最重要的！"
+	para "That conviction is"
+	line "what is important!"
 
-	para "<PLAYER>，不要"
-	line "忘記這份信念。"
+	para "<PLAYER>, don't"
+	line "lose that belief."
 
-	para "它會引領你通過"
-	line "寶可夢聯盟的考驗。"
+	para "It will see you"
+	line "through at the"
+	cont "#MON LEAGUE."
 	done
 
 DragonShrineMustIInformLanceText:
-	text "小椿！"
+	text "CLAIR!"
 
-	para "這孩子無論技術"
-	line "或心靈都無可挑剔！"
+	para "This child is"
+	line "impeccable, in"
+	cont "skill and spirit!"
 
-	para "承認失敗，把"
-	line "昇龍徽章交出來！"
+	para "Admit defeat and"
+	line "confer the RISING-"
+	cont "BADGE!"
 
-	para "…還是要老夫把這事"
-	line "告訴渡呢？"
+	para "…Or must I inform"
+	line "LANCE of this?"
 	done
 
 DragonShrineElderScoldsClairText:
-	text "小椿…"
+	text "CLAIR…"
 
-	para "好好反省一下，"
-	line "你缺少了什麼"
-	cont "而這孩子卻擁有的。"
+	para "Reflect upon what"
+	line "it is that you"
+
+	para "lack and this"
+	line "child has."
 	done
 
 DragonShrineComeAgainText:
-	text "想再來的話，"
-	line "隨時歡迎。"
+	text "Come again, if you"
+	line "so desire."
 	done
 
 DragonShrineTakeThisDratiniText:
-	text "唔…歡迎你來到"
-	line "這裡。"
+	text "Hm… Good to see"
+	line "you here."
 
-	para "你來得正是時候。"
+	para "Your arrival is"
+	line "most fortunate."
 
-	para "老夫有東西要"
-	line "送給你。"
+	para "I have something"
+	line "for you."
 
-	para "收下這隻迷你龍，"
-	line "當作老夫認可你的"
-	cont "證明吧。"
+	para "Take this DRATINI"
+	line "as proof that I"
+
+	para "have recognized"
+	line "your worth."
 	done
 
 DragonShrinePlayerReceivedDratiniText:
-	text "<PLAYER>獲得了"
-	line "迷你龍！"
+	text "<PLAYER> received"
+	line "DRATINI!"
 	done
 
 DragonShrinePartyFullText:
-	text "唔？你的寶可夢"
-	line "隊伍已經滿了。"
+	text "Hm? Your #MON"
+	line "party is full."
 	done
 
 DragonShrineSymbolicDragonText:
-	text "龍寶可夢是我們"
-	line "一族的象徵。"
+	text "Dragon #MON are"
+	line "symbolic of our"
+	cont "clan."
 
-	para "你已經證明自己"
-	line "值得託付牠了。"
+	para "You have shown"
+	line "that you can be"
+
+	para "entrusted with"
+	line "one."
 	done
 
 DragonShrineClairsGrandfatherText:
-	text "看來小椿從你身上"
-	line "學到了寶貴的一課。"
+	text "CLAIR appears to"
+	line "have learned an"
 
-	para "身為她的爺爺，"
-	line "我向你道謝。"
+	para "invaluable lesson"
+	line "from you."
+
+	para "I thank you as her"
+	line "grandfather."
 	done
 
 DragonShrineRivalIsInTrainingText:
-	text "有個跟你年紀相近"
-	line "的少年也在這修行。"
+	text "A boy close to"
+	line "your age is in"
+	cont "training here."
 
-	para "他很像小椿"
-	line "小時候的樣子。"
-	cont "真有點讓人擔心…"
+	para "He is much like"
+	line "CLAIR when she was"
+
+	para "younger. It is a"
+	line "little worrisome…"
 	done
 
 DragonShrineWrongAnswerText1:
-	text "蛤？老夫沒聽清楚"
-	line "你說什麼…"
+	text "Hah? I didn't"
+	line "quite catch that…"
 	done
 
 DragonShrineWrongAnswerText2:
-	text "你剛剛說什麼？"
+	text "What was it you"
+	line "said?"
 	done
 
 DragonShrineRightAnswerText:
-	text "喔，原來如此…"
+	text "Oh, I understand…"
 	done
 
 DragonShrineElder2Text:
-	text "已經很久沒有訓練家"
-	line "得到大師如此難得"
-	cont "的認可了。"
+	text "It's been quite"
+	line "some time since a"
 
-	para "算起來，渡大人之後"
-	line "你是第一個。"
+	para "trainer has gained"
+	line "our MASTER's rare"
+	cont "approval."
+
+	para "In fact, not since"
+	line "Master LANCE."
 	done
 
 DragonShrineElder3Text:
-	text "你認識年輕的"
-	line "渡大人嗎？"
+	text "You know young"
+	line "Master LANCE?"
 
-	para "他長得非常像"
-	line "大師年輕的時候。"
+	para "He looks so much"
+	line "like our MASTER"
+	cont "did in his youth."
 
-	para "這大概就是血脈吧。"
+	para "It's in their"
+	line "blood."
 	done
 
 DragonShrineClairYouPassedText:
-	text "結果怎麼樣？"
+	text "So how did it go?"
 
-	para "不過好像也沒必要"
-	line "問就是了。"
+	para "I guess there's no"
+	line "point in asking."
 
-	para "你沒通過吧？"
+	para "You did fail?"
 
 	para "<……><……><……><……><……><……>"
 
-	para "…什麼？你通過了？"
+	para "…What? You passed?"
 	done
 
 DragonShrineClairThatCantBeText:
-	text "不可能！"
+	text "That can't be!"
 	done
 
 DragonShrineClairYoureLyingText:
-	text "你在騙人！"
+	text "You're lying!"
 
-	para "連我都還沒得到"
-	line "認可呢！"
+	para "Even I haven't"
+	line "been approved!"
 	done
 
 DragonShrineIUnderstandText:
-	text "我、我知道了…"
+	text "I-I understand…"
 	done
 
 DragonShrineHereRisingBadgeText:
-	text "喏，這就是"
-	line "昇龍徽章…"
+	text "Here, this is the"
+	line "RISINGBADGE…"
 
-	para "快點拿去吧！"
+	para "Hurry up! Take it!"
 	done
 
 DragonShrinePlayerReceivedRisingBadgeText:
-	text "<PLAYER>獲得了"
-	line "昇龍徽章！"
+	text "<PLAYER> received"
+	line "RISINGBADGE."
 	done
 
 DragonShrineRisingBadgeExplanationText:
-	text "有了昇龍徽章，"
-	line "你的寶可夢就能"
-	cont "使出攀瀑這個招式。"
+	text "RISINGBADGE will"
+	line "enable your"
 
-	para "而且所有寶可夢"
-	line "都會認可你的實力，"
-	cont "完全聽從你的指揮。"
+	para "#MON to use the"
+	line "move for climbing"
+	cont "waterfalls."
+
+	para "Also, all #MON"
+	line "will recognize you"
+
+	para "as a trainer and"
+	line "obey your every"
+
+	para "command without"
+	line "question."
 	done
 
 DragonShrineSpeechlessText:

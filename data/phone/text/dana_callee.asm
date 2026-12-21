@@ -1,63 +1,68 @@
 DanaAnswerPhoneText:
-	text "嗨，我是@"
+	text "Hi, @"
 	text_ram wStringBuffer3
-	text "。"
+	text " on the"
+	line "line."
 
-	para "嘿！是<PLAY_G>！"
+	para "Hey! It's <PLAY_G>!"
 	done
 
 DanaAnswerPhoneDayText:
-	text "嗨，我是@"
+	text "Hi, @"
 	text_ram wStringBuffer3
-	text "。"
+	text " on the"
+	line "line."
 
-	para "我知道！一定是"
-	line "<PLAY_G>！"
+	para "I know!"
+	line "It's <PLAY_G>!"
 	done
 
 DanaAnswerPhoneNiteText:
-	text "嗨，我是@"
+	text "Hi, @"
 	text_ram wStringBuffer3
-	text "。"
+	text " on the"
+	line "line."
 
-	para "是<PLAY_G>嗎？"
-	line "最近好嗎？"
+	para "<PLAY_G>?"
+	line "What's up?"
 	done
 
 DanaGreetText:
-	text "呃，<PLAY_G>嗎？"
+	text "Uh, <PLAY_G>?"
 
-	para "是我！是我啦，"
-	line "@"
+	para "It's me!"
+	line "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 DanaGreetDayText:
-	text "呃，<PLAY_G>嗎？"
+	text "Uh, <PLAY_G>?"
 
-	para "是我！是我啦，"
-	line "@"
+	para "It's me!"
+	line "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 DanaGreetNiteText:
-	text "呃，<PLAY_G>嗎？"
+	text "Uh, <PLAY_G>?"
 
-	para "是我！是我啦，"
-	line "@"
+	para "It's me!"
+	line "It's me, @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 DanaGenericText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "活力旺盛到有點可"
-	cont "怕呢。"
+	text " is"
+	line "so full of energy,"
 
-	para "你的寶可夢們還好"
-	line "嗎？"
+	para "it's a little"
+	line "scary."
+
+	para "How are your"
+	line "#MON doing?"
 	done

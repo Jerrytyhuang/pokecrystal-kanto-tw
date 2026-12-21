@@ -1,38 +1,43 @@
 HueyBattleRematchText:
-	text "嘿，我要向你下戰"
-	line "帖！"
+	text "Hey, I challenge"
+	line "you to a battle!"
 
-	para "這次可不會像上次"
-	line "一樣了！"
+	para "It won't be like"
+	line "last time!"
 
-	para "我就在@"
+	para "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你，快點衝過來"
-	cont "吧！"
+	text "'s"
+	line "where I'm waiting"
+
+	para "for you. Hustle"
+	line "over here pronto!"
 	done
 
 HueyHangUpText:
-	text "回頭見！"
+	text "See ya!"
 	done
 
 HueyWeHaveToBattleAgainSometimeText:
-	text "改天一定要再對戰"
-	line "一場。"
+	text "We have to battle"
+	line "again sometime."
 
-	para "在打贏你之前，我"
-	line "可是會一直向你挑"
-	cont "戰的喔！"
+	para "You can bet I'm"
+	line "going to keep"
+
+	para "challenging you"
+	line "till I win."
 	done
 
 HueyReminderText:
-	text "嘿，你最好沒忘記"
-	line "我們約好要對戰！"
+	text "Hey, you'd better"
+	line "not have forgotten"
+	cont "about our battle!"
 
-	para "在@"
+	para "@"
 	text_ram wStringBuffer5
-	text "！"
+	text "!"
 
-	para "快點趕過來！我在"
-	line "等你！"
+	para "Hustle over quick!"
+	line "I'm waiting!"
 	done

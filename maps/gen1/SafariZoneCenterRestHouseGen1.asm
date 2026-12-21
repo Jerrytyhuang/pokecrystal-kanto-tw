@@ -13,15 +13,15 @@ SafariCenterRestG1ScientistScript:
 	jumptextfaceplayer SafariCenterRestG1ScientistScriptText
 
 SafariCenterRestG1GirlScriptText:
-	text "沙拉：我的男朋友"
-	line "阿誠跑去"
-	cont "哪裡了？"
+	text "SARA: Where did"
+	line "my boy friend,"
+	cont "ERIK, go?"
 	done
 
 SafariCenterRestG1ScientistScriptText:
-	text "我在抓寶可夢"
-	line "當作伴手禮"
-	cont "帶回家！"
+	text "I'm catching"
+	line "#MON to take"
+	cont "home as gifts!"
 	done
 SafariZoneCenterRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

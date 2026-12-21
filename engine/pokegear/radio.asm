@@ -571,7 +571,7 @@ OaksPKMNTalk11:
 	jp PlaceRadioString
 
 .pokemon_string
-	db "寶可夢@"
+	db "#MON@"
 
 OaksPKMNTalk12:
 	ld hl, wRadioTextDelay
@@ -583,7 +583,7 @@ OaksPKMNTalk12:
 	jp PlaceRadioString
 
 .pokemon_channel_string
-	db "寶可夢頻道！@"
+	db "#MON Channel@"
 
 OaksPKMNTalk13:
 	ld hl, wRadioTextDelay
@@ -1711,7 +1711,7 @@ BuenasPasswordCheckTime:
 	ret
 
 BuenasPasswordChannelName:
-	db "葵的暗號秀@"
+	db "BUENA'S PASSWORD@"
 
 BuenaRadioText1:
 	text_far _BuenaRadioText1

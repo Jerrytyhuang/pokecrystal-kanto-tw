@@ -104,115 +104,143 @@ RadioTower4FStudio2Sign:
 	jumptext RadioTower4FStudio2SignText
 
 RadioTower4FFisherText:
-	text "我在遺跡那裡聽廣播"
-	line "的時候，收到了一段"
-	cont "奇怪的廣播訊號。"
+	text "I listened to the"
+	line "radio while I was"
+	cont "at the RUINS."
+
+	para "I heard a strange"
+	line "broadcast there."
 	done
 
 RadioTower4FDJMaryText:
-	text "胡桃：為什麼？為什"
-	line "麼我得遭受這種對待"
-	cont "？"
-	para "喵喵，救救我！"
+	text "MARY: Why? Why do"
+	line "I have to suffer"
+	cont "through this?"
+
+	para "MEOWTH, help me!"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
-	text "胡桃：喔！你是我的"
-	line "小小救星！"
-	para "請收下這個作為我的"
-	line "謝禮好嗎？"
+	text "MARY: Oh! You're"
+	line "my little savior!"
+
+	para "Will you take this"
+	line "as my thanks?"
 	done
 
 RadioTower4FDJMaryText_GivePinkBow:
-	text "胡桃：這很適合會使"
-	line "用一般屬性招式的寶"
-	cont "可夢喔。"
+	text "MARY: It's just"
+	line "right for #MON"
+
+	para "that know normal-"
+	line "type moves."
 	done
 
 RadioTower4FDJMaryText_After:
-	text "胡桃：記得在「大木"
-	line "博士的寶可夢講座」"
-	cont "收聽我的節目喔。"
+	text "MARY: Please tune"
+	line "into me on PROF."
+
+	para "OAK'S #MON TALK"
+	line "show."
 	done
 
 RadioTowerMeowthText:
-	text "喵喵：喵……"
+	text "MEOWTH: Meowth…"
 	done
 
 GruntM10SeenText:
-	text "你打算去救局長嗎？"
-	para "那是不可能的，因為"
-	line "我會打倒你！"
+	text "You plan to rescue"
+	line "the DIRECTOR?"
+
+	para "That won't be pos-"
+	line "sible because I'm"
+	cont "going to beat you!"
 	done
 
 GruntM10BeatenText:
-	text "不！難以置信！"
+	text "No! Unbelievable!"
 	done
 
 GruntM10AfterBattleText:
-	text "我不敢相信！我居然"
-	line "被打敗了！"
+	text "I don't believe"
+	line "it! I was beaten!"
 	done
 
 Executivem2SeenText:
-	text "站住！我可是人稱「"
-	line "火箭隊的要塞」！"
-	para "休想再往前走一步！"
+	text "Stop! I'm known as"
+	line "the TEAM ROCKET"
+	cont "fortress!"
+
+	para "You're not taking"
+	line "another step!"
 	done
 
 Executivem2BeatenText:
-	text "要塞陷落了！"
+	text "The fortress came"
+	line "down!"
 	done
 
 Executivem2AfterBattleText:
-	text "你贏得了我的敬意，"
-	line "所以我給你一個忠告"
-	cont "。"
-	para "現在還不算太遲，趁"
-	line "早回頭吧。"
+	text "You've earned my"
+	line "respect, so here's"
+	cont "some advice."
+
+	para "It's not too late."
+	line "You can still turn"
+	cont "back."
 	done
 
 GruntF4SeenText:
-	text "我覺得寶可夢可不可"
-	line "愛？"
-	para "等我的寶可夢打贏你"
-	line "的以後，我就會覺得"
-	cont "牠們很可愛了！"
+	text "Don't I think"
+	line "#MON are cute?"
+
+	para "I'll think my"
+	line "#MON are cute--"
+
+	para "after they beat"
+	line "yours!"
 	done
 
 GruntF4BeatenText:
-	text "哎呀，真是太沒用了"
-	line "！"
+	text "Oh, no! They're so"
+	line "useless!"
 	done
 
 GruntF4AfterBattleText:
-	text "我最愛漂亮的自己了"
-	line "！誰管寶可夢啊？"
+	text "I love my"
+	line "beautiful self!"
+
+	para "Who cares about"
+	line "#MON?"
 	done
 
 ScientistRichSeenText:
-	text "真是太完美了，這座"
-	line "廣播塔將實現我們的"
-	cont "宏大計畫。"
+	text "Most excellent."
+
+	para "This RADIO TOWER"
+	line "will fulfill our"
+	cont "grand design."
 	done
 
 ScientistRichBeatenText:
-	text "嗯……"
-	para "再完美的計畫也總會"
-	line "有阻礙呢。"
+	text "Hmmm…"
+
+	para "All grand plans"
+	line "come with snags."
 	done
 
 ScientistRichAfterBattleText:
-	text "你真的以為自己阻止"
-	line "得了火箭隊嗎？"
+	text "Do you honestly"
+	line "believe you can"
+	cont "stop TEAM ROCKET?"
 	done
 
 RadioTower4FProductionSignText:
-	text "4樓 製作部"
+	text "4F PRODUCTION"
 	done
 
 RadioTower4FStudio2SignText:
-	text "4樓 第2攝影棚"
+	text "4F STUDIO 2"
 	done
 
 RadioTower4F_MapEvents:

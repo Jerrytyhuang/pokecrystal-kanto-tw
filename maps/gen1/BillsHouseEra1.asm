@@ -73,68 +73,81 @@ BillsHouseG1BillScript:
 
 
 BillsHouseG1NotAPokemonText:
-	text "嗨！我是寶可夢……"
-	para "……才怪！"
-	para "叫我正輝！我是如假"
-	line "包換的寶可夢狂！喂"
-	cont "！"
-	para "幹嘛用那種懷疑的眼"
-	line "神看我？"
-	para "我沒騙你，我的實驗"
-	line "失敗，跟寶可夢合體"
-	cont "了！"
-	para "怎麼樣？幫我一下吧"
-	line "！"
+	text "Hiya! I'm a"
+	line "#MON..."
+	para "...No I'm not!"
+	para "Call me BILL!"
+	line "I'm a true blue"
+	cont "#MANIAC! Hey!"
+	para "What's with that"
+	line "skeptical look?"
+	para "I'm not joshing"
+	line "you, I screwed up"
+	cont "an experiment and"
+	cont "got combined with"
+	cont "a #MON!"
+	para "So, how about it?"
+	line "Help me out here!"
 	done
 
 BillsHouseG1GottaHelpText:
-	text "不要！？拜託啦，幫"
-	line "幫我這個大麻煩的人"
-	cont "嘛！"
-	para "你說呢，老兄？拜託"
-	line "？好嗎？好！"
+	text "No!? Come on, you"
+	line "gotta help a guy"
+	cont "in deep trouble!"
+	para "What do you say,"
+	line "chief? Please?"
+	cont "OK? All right!"
 	done
 
 BillsHouseG1UseSeparatorText:
-	text "等我進到傳送裝置裡"
-	line "，你就去我的電腦，"
-	cont "執行細胞分離系統！"
+	text "When I'm in the"
+	line "TELEPORTER, go to"
+	cont "my PC and run the"
+	cont "Cell Separation"
+	cont "System!"
 	done
 
 BillsHouseG1RunSeparatorText:
-	text "<PLAYER>執行了"
-	line "細胞分離系統！"
+	text "<PLAYER> ran the"
+	line "Cell Separation"
+	cont "System!"
 	done
 
 BillsHouseG1PCText:
-	text "是正輝的電腦。"
+	text "It's BILL's PC."
 	done
 
 BillsHouseG1ThankYouText:
-	text "正輝：太好了！"
-	para "謝啦，老兄！我欠你"
-	line "一次！"
-	para "你是來看我的寶可夢"
-	line "收藏的吧？"
-	para "不是嗎？真可惜。"
-	para "我得謝謝你……對了，"
-	line "這個給你吧。"
+	text "BILL: Yeehah!"
+	para "Thanks, bud! I"
+	line "owe you one!"
+	para "So, did you come"
+	line "to see my #MON"
+	cont "collection?"
+	para "You didn't?"
+	line "That's a bummer."
+	para "I've got to thank"
+	line "you... Oh here,"
+	cont "maybe this'll do."
 	done
 
 BillsHouseG1NoRoomText:
-	text "你的東西太多了啦，"
-	line "老兄！"
+	text "You've got too"
+	line "much stuff, bud!"
 	done
 
 BillsHouseG1GoInsteadText:
-	text "那艘豪華客輪聖特安"
-	line "努號停在枯葉市。"
-	para "船上的乘客全都是訓"
-	line "練家！"
-	para "他們邀請我去參加派"
-	line "對，可是我受不了那"
-	cont "種正式場合。"
-	para "你何不替我去呢？"
+	text "That cruise ship,"
+	line "S.S.ANNE, is in"
+	cont "VERMILION CITY."
+	para "Its passengers"
+	line "are all trainers!"
+	para "They invited me"
+	line "to their party,"
+	cont "but I can't stand"
+	cont "fancy do's."
+	para "Why don't you go"
+	line "instead of me?"
 	done
 BillsHouseEra1_MapEvents:
 	db 0, 0 ; filler

@@ -20,21 +20,23 @@ ViridianSchoolHouseTwinScript:
 	jumptextfaceplayer ViridianSchoolHouseTwinText
 
 ViridianSchoolHouseTeacherText:
-	text "呼！我正在努力"
-	line "背筆記呢。"
+	text "Whew! I'm trying"
+	line "to memorize all"
+	cont "my notes."
 	done
 
 ViridianSchoolHouseCooltrainerFText:
-	text "好！"
-	para "記得要仔細看"
-	line "黑板上寫的喔！"
+	text "Okay!"
+	para "Be sure to read"
+	line "the blackboard"
+	cont "carefully!"
 	done
 
 ViridianSchoolHouseTwinText:
-	text "姊姊說只要好好"
-	line "對待寶可夢，"
-	cont "牠們就會變得"
-	cont "很親近。"
+	text "Sis says #MON"
+	line "will become tame"
+	cont "if you treat them"
+	cont "nicely."
 	done
 
 ViridianSchoolHouse_MapEvents:

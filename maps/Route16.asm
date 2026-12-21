@@ -20,10 +20,10 @@ CyclingRoadSign:
 	jumptext CyclingRoadSignText
 
 CyclingRoadSignText:
-	text "自行車道"
+	text "CYCLING ROAD"
 
-	para "一路下坡滑行"
-	line "到底！"
+	para "DOWNHILL COASTING"
+	line "ALL THE WAY!"
 	done
 
 Route16_MapEvents:

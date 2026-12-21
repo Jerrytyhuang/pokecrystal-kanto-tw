@@ -1,10 +1,10 @@
-	db "鎧甲鳥@" ; species name
-	dw 17, 505 ; height (dm), weight (hg)
+	db "ARMOR BIRD@" ; species name
+	dw 507, 1110 ; height, weight
 
-	db   "身上脫落下來的"
-	next "羽毛非常地鋒利。"
-	next "據說在很久以前，"
+	db   "The feathers that"
+	next "it sheds are very"
+	next "sharp. It is said"
 
-	page "人們曾經把這種"
-	next "掉落的羽毛當成"
-	next "銳利的劍來使用。@"
+	page "that people once"
+	next "used the feathers"
+	next "as swords.@"

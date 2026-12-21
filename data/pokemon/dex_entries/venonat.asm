@@ -1,10 +1,10 @@
-	db "昆蟲@" ; species name
-	dw 10, 300 ; height (dm), weight (hg)
+	db "INSECT@" ; species name
+	dw 303, 660 ; height, weight
 
-	db   "牠愛吃的小蟲子們"
-	next "只會在夜晚出現，"
-	next "因此牠白天都會"
+	db   "The small bugs it"
+	next "eats appear only"
+	next "at night, so it"
 
-	page "躲在樹洞裡睡覺，"
-	next "直到夜幕低垂才"
-	next "出來覓食。@"
+	page "sleeps in a hole"
+	next "in a tree until"
+	next "night falls.@"

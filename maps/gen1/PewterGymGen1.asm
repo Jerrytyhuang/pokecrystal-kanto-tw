@@ -126,128 +126,154 @@ PewterGymG1GuideScript:
 	end
 
 PewterGymG1BrockIntroText:
-	text "我是小剛！"
-	line "尼比道館的館主！"
-	para "我相信堅硬的"
-	line "防禦和毅力！"
-	para "所以我的寶可夢"
-	line "全都是岩石屬性！"
-	para "你還是要挑戰我？"
-	line "好吧！讓我看看"
-	cont "你的實力！"
+	text "I'm BROCK! I'm"
+	line "PEWTER's GYM"
+	cont "LEADER!"
+	para "I believe in rock"
+	line "hard defense and"
+	cont "determination!"
+	para "That's why my"
+	line "#MON are all"
+	cont "the rock-type!"
+	para "Do you still want"
+	line "to challenge me?"
+	cont "Fine then! Show me"
+	cont "your best!"
 	done
 
 PewterGymG1BrockWinText:
-	text "我太小看你了。"
+	text "I took you for"
+	line "granted."
 	done
 
 PewterGymG1ReceivedBadgeText:
-	text "這是你勝利的"
-	line "證明，灰色徽章！"
-	para "<PLAYER>得到了"
-	line "灰色徽章！"
+	text "As proof of your"
+	line "victory, here's"
+	cont "the BOULDERBADGE!"
+	para "<PLAYER> received"
+	line "the BOULDERBADGE!"
 	done
 
 PewterGymG1BadgeInfoText:
-	text "那是寶可夢聯盟"
-	line "的正式徽章！"
-	para "擁有它的訓練家，"
-	line "寶可夢會變得"
-	cont "更強！"
+	text "That's an official"
+	line "#MON LEAGUE"
+	cont "BADGE!"
+	para "Its bearer's"
+	line "#MON become"
+	cont "more powerful!"
 	done
 
 PewterGymG1TakeThisText:
-	text "等等！"
-	line "這個也拿去吧！"
+	text "Wait! Take this"
+	line "with you!"
 	done
 
 PewterGymG1TMExplanationText:
-	text "招式學習器裡"
-	line "記錄著招式，"
-	cont "可以教給寶可夢！"
-	para "學習器３４是"
-	line "虛張聲勢！"
-	para "能讓對手混亂，"
-	line "但也會提升對手"
-	cont "的攻擊喔！"
+	text "A TM contains a"
+	line "move that can be"
+	cont "taught to #MON!"
+	para "TM34 contains"
+	line "SWAGGER!"
+	para "It confuses the"
+	line "foe, but it also"
+	cont "raises their"
+	cont "ATTACK!"
 	done
 
 PewterGymG1NoRoomText:
-	text "你的包包"
-	line "放不下了！"
+	text "You don't have"
+	line "room for this!"
 	done
 
 PewterGymG1BrockAdviceText:
-	text "世上有各式各樣"
-	line "的訓練家！"
-	para "有人為了對戰，"
-	line "有人當寵物養。"
-	para "我的目標是成為"
-	line "寶可夢培育家。"
-	para "認真修行的話，"
-	line "就去華藍市的"
-	cont "道館試試身手！"
+	text "There are all"
+	line "kinds of trainers"
+	cont "in the world!"
+	para "Some raise #MON"
+	line "for fights. Some"
+	cont "see them as pets."
+	para "I'm in training to"
+	line "become a #MON"
+	cont "breeder."
+	para "If you take your"
+	line "training"
+	cont "seriously, visit"
+	cont "the GYM in"
+	cont "CERULEAN!"
 	done
 
 PewterGymG1RematchAskText:
-	text "喔，是你啊！"
-	para "我的寶可夢也"
-	line "變強了。"
-	para "要再比一場嗎？"
+	text "Oh, it's you!"
+	para "My #MON have"
+	line "gotten stronger"
+	cont "too."
+	para "Want to battle"
+	line "again?"
 	done
 
 PewterGymG1RematchAcceptText:
-	text "好！這次可"
-	line "不會輸了！"
+	text "All right! I won't"
+	line "lose this time!"
 	done
 
 PewterGymG1RematchWinText:
-	text "你還是那麼強！"
+	text "You're still so"
+	line "strong!"
 	done
 
 PewterGymG1RematchAfterText:
-	text "好對戰！"
-	line "隨時再來挑戰！"
+	text "Great battle! Come"
+	line "back anytime!"
 	done
 
 PewterGymG1CamperSeenText:
-	text "站住，小鬼！"
-	para "你要挑戰小剛"
-	line "還早了好幾光年！"
+	text "Stop right there,"
+	line "kid!"
+	para "You're still light"
+	line "years from facing"
+	cont "BROCK!"
 	done
 
 PewterGymG1CamperBeatenText:
-	text "可惡！"
-	para "光年不是時間，"
-	line "是距離啦！"
+	text "Darn!"
+	para "Light years isn't"
+	line "time! It measures"
+	cont "distance!"
 	done
 
 PewterGymG1CamperAfterText:
-	text "你很強，但還是"
-	line "比不上小剛！"
+	text "You're pretty hot,"
+	line "but not as hot as"
+	cont "BROCK!"
 	done
 
 PewterGymG1GuideText:
-	text "嗨！我看得出你"
-	line "有成為冠軍的"
-	cont "潛力！"
-	para "我不是訓練家，"
-	line "但我能教你"
-	cont "怎麼贏！"
-	para "對戰時第一隻"
-	line "上場的，是隊伍"
-	cont "最上面的寶可夢！"
-	para "調整寶可夢的"
-	line "順序，對戰會"
-	cont "輕鬆很多！"
-	para "電屬性招式對"
-	line "小剛的地面屬性"
-	cont "寶可夢沒用喔！"
+	text "Hiya! I can tell"
+	line "you have what it"
+	cont "takes to become a"
+	cont "champ!"
+	para "I'm no trainer,"
+	line "but I can tell you"
+	cont "how to win!"
+	para "The 1st #MON"
+	line "out in a match is"
+	cont "at the top of the"
+	cont "party!"
+	para "By changing the"
+	line "order of #MON,"
+	cont "matches could be"
+	cont "made easier!"
+	para "Electric attacks"
+	line "are harmless to"
+	cont "BROCK's"
+	cont "ground-type"
+	cont "#MON."
 	done
 
 PewterGymG1GuideWonText:
-	text "果然沒錯！"
-	line "你是冠軍的料！"
+	text "Just as I thought!"
+	line "You're #MON"
+	cont "champ material!"
 	done
 
 PewterGymGen1_MapEvents:

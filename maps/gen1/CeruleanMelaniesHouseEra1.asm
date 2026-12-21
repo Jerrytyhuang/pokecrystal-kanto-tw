@@ -68,44 +68,48 @@ CeruleanMelanieG1SandshrewScript:
 
 
 CeruleanMelanieG1Text1:
-	text "我在照顧受傷的寶可"
-	line "夢。"
-	para "我把這隻妙蛙種子照"
-	line "顧到恢復健康了。"
-	para "現在牠需要一位好的"
-	line "訓練家來照顧牠。"
+	text "I take care of"
+	line "injured #MON."
+	para "I nursed this"
+	line "BULBASAUR back to"
+	cont "health."
+	para "It needs a good"
+	line "trainer to take"
+	cont "care of it now."
 	done
 
 CeruleanMelanieG1Text2:
-	text "對了！你願意照顧這"
-	line "隻妙蛙種子嗎？"
+	text "I know! Would you"
+	line "take care of this"
+	cont "BULBASAUR?"
 	done
 
 CeruleanMelanieG1Text3:
-	text "請好好照顧妙蛙種子"
-	line "！"
+	text "Please take care"
+	line "of BULBASAUR!"
 	done
 
 CeruleanMelanieG1Text4:
-	text "妙蛙種子過得好嗎？"
+	text "Is BULBASAUR doing"
+	line "well?"
 	done
 
 CeruleanMelanieG1Text5:
-	text "喔……那真是太可惜了"
-	line "……"
+	text "Oh... That's too"
+	line "bad..."
 	done
 
 CeruleanMelanieG1BulbasaurText:
-	text "妙蛙種子：種子！種"
-	line "子！"
+	text "BULBASAUR: Bubba!"
+	line "Zoar!"
 	done
 
 CeruleanMelanieG1OddishText:
-	text "走路草：走～路～"
+	text "ODDISH: Orddissh!"
 	done
 
 CeruleanMelanieG1SandshrewText:
-	text "穿山鼠：嘰！"
+	text "SANDSHREW: Pikii!"
 	done
 CeruleanMelaniesHouseEra1_MapEvents:
 	db 0, 0 ; filler

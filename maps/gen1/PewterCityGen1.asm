@@ -92,103 +92,115 @@ PewterCityG1Sign:
 	jumptext PewterCityG1SignText
 
 PewterCityG1CooltrainerFText:
-	text "聽說皮皮是從"
-	line "月亮來的！"
-	para "月之石掉到"
-	line "月見山之後，"
-	cont "牠們就出現了。"
+	text "It's rumored that"
+	line "CLEFAIRYs came"
+	cont "from the moon!"
+	para "They appeared"
+	line "after MOON STONE"
+	cont "fell on MT.MOON."
 	done
 
 PewterCityG1CooltrainerMText:
-	text "這裡認真的"
-	line "訓練家不多！"
-	para "大家都像捕蟲"
-	line "少年那樣玩玩，"
-	para "不過尼比道館的"
-	line "小剛可是非常"
-	cont "投入的！"
+	text "There aren't many"
+	line "serious #MON"
+	cont "trainers here!"
+	para "They're all like"
+	line "BUG CATCHERs,"
+	para "but PEWTER GYM's"
+	line "BROCK is totally"
+	cont "into it!"
 	done
 
 PewterCityG1DidYouCheckMuseumText:
-	text "你去過博物館"
-	line "了嗎？"
+	text "Did you check out"
+	line "the MUSEUM?"
 	done
 
 PewterCityG1FossilsAmazingText:
-	text "月見山的化石"
-	line "很驚人吧？"
+	text "Weren't those"
+	line "fossils from MT."
+	cont "MOON amazing?"
 	done
 
 PewterCityG1YouHaveToGoText:
-	text "真的嗎？"
-	line "你一定要去看看！"
-	para "就在那邊！"
-	line "要買門票，"
-	cont "但很值得喔！"
+	text "Really?"
+	line "You absolutely"
+	cont "have to go!"
+	para "It's right here!"
+	line "You have to pay"
+	cont "to get in, but"
+	cont "it's worth it!"
 	done
 
 PewterCityG1WhatAmIDoingText:
-	text "噓——！"
-	line "你知道我在"
-	cont "做什麼嗎？"
+	text "Psssst!"
+	line "Do you know what"
+	cont "I'm doing?"
 	done
 
 PewterCityG1ThatsRightText:
-	text "沒錯！"
-	line "這可是苦差事！"
+	text "That's right!"
+	line "It's hard work!"
 	done
 
 PewterCityG1SprayingRepelText:
-	text "我在噴除蟲噴霧，"
-	line "不讓寶可夢跑進"
-	cont "我的花園！"
+	text "I'm spraying REPEL"
+	line "to keep #MON"
+	cont "out of my garden!"
 	done
 
 PewterCityG1YoungsterFollowMeText:
-	text "你是訓練家吧？"
-	para "小剛正在找"
-	line "新的挑戰者！"
-	para "先去道館"
-	line "挑戰他吧！"
+	text "You're a trainer,"
+	line "right?"
+	para "BROCK's looking"
+	line "for challengers!"
+	para "Go challenge him"
+	line "at the GYM first!"
 	done
 
 PewterCityG1YoungsterTakeOnText:
-	text "有實力的話，"
-	line "就去挑戰下一個"
-	cont "道館吧！"
+	text "If you have the"
+	line "right stuff, go"
+	cont "take on the next"
+	cont "GYM!"
 	done
 
 PewterCityG1TrainerTipsText:
-	text "訓練家小提示"
-	para "只要上場參加"
-	line "對戰，就算時間"
-	cont "很短，寶可夢也"
-	cont "能得到經驗值！"
+	text "TRAINER TIPS"
+	para "Any #MON that"
+	line "takes part in"
+	cont "battle, however"
+	cont "short, earns EXP!"
 	done
 
 PewterCityG1PoliceNoticeText:
-	text "注意！"
-	para "月見山有小偷"
-	line "在偷寶可夢化石！"
-	para "有任何消息請"
-	line "通報尼比警局！"
+	text "NOTICE!"
+	para "Thieves have been"
+	line "stealing #MON"
+	cont "fossils at MT."
+	cont "MOON!"
+	para "Please call"
+	line "PEWTER POLICE"
+	cont "with any info!"
 	done
 
 PewterCityG1MuseumSignText:
-	text "尼比科學博物館"
+	text "PEWTER MUSEUM"
+	line "OF SCIENCE"
 	done
 
 PewterCityG1GymSignText:
-	text "尼比市"
-	line "寶可夢道館"
-	cont "館主：小剛"
-	para "堅如磐石的"
-	line "寶可夢訓練家！"
+	text "PEWTER CITY"
+	line "#MON GYM"
+	cont "LEADER: BROCK"
+	para "The Rock Solid"
+	line "#MON Trainer!"
 	done
 
 PewterCityG1SignText:
-	text "尼比市"
-	line "灰色岩石之城"
+	text "PEWTER CITY"
+	line "A Stone Gray"
+	cont "City"
 	done
 
 PewterCityGen1_MapEvents:

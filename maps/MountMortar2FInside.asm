@@ -45,20 +45,23 @@ MountMortar2FInsideHiddenFullRestore:
 	hiddenitem FULL_RESTORE, EVENT_MOUNT_MORTAR_2F_INSIDE_HIDDEN_FULL_RESTORE
 
 SupernerdHughSeenText:
-	text "喲！馬庫斯！"
+	text "Yo! MARKUS!"
 	done
 
 SupernerdHughBeatenText:
-	text "抱歉，我認錯人了。"
+	text "Sorry, my mistake."
 	done
 
 SupernerdHughAfterBattleText:
-	text "我正在調查擂缽山，"
-	line "但我的夥伴不見了。"
+	text "I'm investigating"
+	line "MT.MORTAR, but my"
+	cont "pal's gone AWOL."
 
-	para "你有看到一個帶著"
-	line "會怪力的呆呆獸的"
-	cont "訓練家嗎？"
+	para "Have you seen a"
+	line "trainer who has a"
+
+	para "SLOWPOKE that can"
+	line "use STRENGTH?"
 	done
 
 MountMortar2FInside_MapEvents:

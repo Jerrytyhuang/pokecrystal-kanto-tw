@@ -55,74 +55,73 @@ PokemonTower5FG1Nugget:
 	itemball NUGGET
 
 PokemonTower5FG1PurifiedText:
-	text "進入了被淨化的"
-	line "受保護區域！"
-	para "<PLAYER>的寶可夢"
-	line "完全恢復了！"
+	text "Entered purified,"
+	line "protected zone!"
+	para "<PLAYER>'s #MON"
+	line "are fully healed!"
 	done
 
 PokemonTower5FG1ChannelerScriptText:
-	text "孩子，過來！"
-	line "我用白魔法"
-	cont "封印了這塊地方！"
-	para "你可以在這裡"
-	line "休息！"
+	text "Come, child! I"
+	line "sealed this space"
+	cont "with white magic!"
+	para "You can rest here!"
 	done
 
 TrainerPokemonTower5FG1ASeenText:
-	text "把……你的……"
-	line "靈魂……給我……"
+	text "Give...me..."
+	line "your...soul..."
 	done
 
 TrainerPokemonTower5FG1ABeatenText:
-	text "呃！"
+	text "Gasp!"
 	done
 
 TrainerPokemonTower5FG1AAfterText:
-	text "我剛才"
-	line "被附身了！"
+	text "I was under"
+	line "possession!"
 	done
 
 TrainerPokemonTower5FG1BSeenText:
-	text "你……將會……"
-	line "加入……我們……"
+	text "You...shall..."
+	line "join...us..."
 	done
 
 TrainerPokemonTower5FG1BBeatenText:
-	text "真是"
-	line "一場惡夢！"
+	text "What"
+	line "a nightmare!"
 	done
 
 TrainerPokemonTower5FG1BAfterText:
-	text "我被附身了！"
+	text "I was possessed!"
 	done
 
 TrainerPokemonTower5FG1CSeenText:
-	text "殭屍！"
+	text "Zombies!"
 	done
 
 TrainerPokemonTower5FG1CBeatenText:
-	text "哈？"
+	text "Ha?"
 	done
 
 TrainerPokemonTower5FG1CAfterText:
-	text "我恢復"
-	line "神智了！"
+	text "I regained my"
+	line "senses!"
 	done
 
 TrainerPokemonTower5FG1DSeenText:
-	text "嗚咕……"
-	line "嗚呼……"
+	text "Urgah..."
+	line "Urff...."
 	done
 
 TrainerPokemonTower5FG1DBeatenText:
-	text "呼！"
+	text "Whoo!"
 	done
 
 TrainerPokemonTower5FG1DAfterText:
-	text "我修行了這麼久，"
-	line "還是被惡靈"
-	cont "附身了！"
+	text "I fell to evil"
+	line "spirits despite"
+	cont "my training!"
 	done
 PokemonTower5FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -416,7 +416,7 @@ CopyNameFromMenu::
 	ret
 
 YesNoBox::
-	lb bc, SCREEN_WIDTH - 5, 7 ; Kanto TW: 5 wide (see _YesNoBox)
+	lb bc, SCREEN_WIDTH - 6, 7
 
 PlaceYesNoBox::
 	jr _YesNoBox
@@ -442,7 +442,7 @@ _YesNoBox::
 .okay
 	ld a, b
 	ld [wMenuBorderLeftCoord], a
-	add 4 ; Kanto TW: border, cursor, one 12x12 glyph (是/否), border
+	add 5
 	ld [wMenuBorderRightCoord], a
 	ld a, c
 	ld [wMenuBorderTopCoord], a
@@ -472,15 +472,15 @@ InterpretTwoOptionMenu::
 
 YesNoMenuHeader::
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 8, 5, 15, 9
+	menu_coords 10, 5, 15, 9
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2
-	db "是@"
-	db "否@"
+	db "YES@"
+	db "NO@"
 
 OffsetMenuHeader::
 	call _OffsetMenuHeader
@@ -558,7 +558,7 @@ AutomaticGetMenuBottomCoord::
 	ld c, a
 	ld a, [wMenuDataItems]
 	add a
-	add 2 ; Kanto TW: 12x12 rows need one more tile above the border
+	inc a
 	ld b, a
 	ld a, [wMenuBorderTopCoord]
 	add b

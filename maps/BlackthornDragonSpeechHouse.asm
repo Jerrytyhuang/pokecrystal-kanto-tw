@@ -25,17 +25,22 @@ BlackthornDragonSpeechHouseMagazineBookshelf: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 BlackthornDragonSpeechHouseGrannyText:
-	text "能自在駕馭龍的"
-	line "訓練家一族，就住"
-	cont "在這座煙墨市裡。"
+	text "A clan of trainers"
+	line "who can freely"
 
-	para "因此這座城鎮流傳"
-	line "著許多關於龍的"
-	cont "傳說呢。"
+	para "command dragons"
+	line "live right here in"
+	cont "BLACKTHORN."
+
+	para "As a result, there"
+	line "are many legends"
+
+	para "about dragons in"
+	line "this town."
 	done
 
 BlackthornDragonSpeechHouseDratiniText:
-	text "迷你龍：咪嗚！"
+	text "DRATINI: Draa!"
 	done
 
 BlackthornDragonSpeechHouse_MapEvents:

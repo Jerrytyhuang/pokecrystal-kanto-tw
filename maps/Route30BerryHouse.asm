@@ -27,19 +27,21 @@ Route30BerryHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 Route30BerrySpeechHouseMonEatBerriesText:
-	text "你知道嗎，"
-	line "寶可夢會吃樹果喔。"
-	para "我的寶可夢"
-	line "吃了樹果之後"
-	cont "變得更健康了。"
-	para "來，分你一個！"
+	text "You know, #MON"
+	line "eat BERRIES."
+
+	para "Well, my #MON"
+	line "got healthier by"
+	cont "eating a BERRY."
+
+	para "Here. I'll share"
+	line "one with you!"
 	done
 
 Route30BerrySpeechHouseCheckTreesText:
-	text "去樹上找找"
-	line "樹果吧。"
-	cont "它們會直接"
-	cont "掉下來喔。"
+	text "Check trees for"
+	line "BERRIES. They just"
+	cont "drop right off."
 	done
 
 Route30BerryHouse_MapEvents:

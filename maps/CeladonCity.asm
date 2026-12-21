@@ -76,140 +76,172 @@ CeladonCityHiddenPpUp:
 	hiddenitem PP_UP, EVENT_CELADON_CITY_HIDDEN_PP_UP
 
 CeladonCityFisherText:
-	text "這隻蚊香泳士是"
-	line "我的搭檔喔。"
+	text "This POLIWRATH is"
+	line "my partner."
 
-	para "不知道牠會不會"
-	line "進化成青蛙寶可夢。"
+	para "I wonder if it'll"
+	line "ever evolve into a"
+	cont "frog #MON."
 	done
 
 CeladonCityPoliwrathText:
-	text "蚊香泳士：呱！"
+	text "POLIWRATH: Croak!"
 	done
 
 CeladonCityTeacher1Text:
 if DEF(_CRYSTAL_AU)
-	text "我玩拉霸機"
-	line "輸掉了啦。"
+	text "I lost at the"
+	line "machines."
 	done
 else
-	text "玩拉霸機又輸了…"
+	text "I lost at the slot"
+	line "machines again…"
 
-	para "現在連我們女生"
-	line "也會玩拉霸機喔。"
+	para "We girls also play"
+	line "the slots now."
 
-	para "你也去試試看吧。"
+	para "You should check"
+	line "them out too."
 	done
 endc
 
 CeladonCityGramps1Text:
-	text "最近開始出現"
-	line "臭泥了。"
+	text "GRIMER have been"
+	line "appearing lately."
 
-	para "你看房子前面的"
-	line "那個池塘，現在"
-	cont "住滿了臭泥呢。"
+	para "See that pond out"
+	line "in front of the"
 
-	para "牠們是從哪裡來的？"
-	line "這真是個大問題…"
+	para "house? GRIMER live"
+	line "there now."
+
+	para "Where did they"
+	line "come from? This is"
+	cont "a serious problem…"
 	done
 
 CeladonCityGramps2Text:
-	text "嘻嘻嘻！這間道館"
-	line "真棒！這裡只准"
-	cont "女生進去喔！"
+	text "Nihihi! This GYM"
+	line "is great! Only"
+
+	para "girls are allowed"
+	line "here!"
 	done
 
 CeladonCityYoungster1Text:
-	text "想知道一個秘密嗎？"
+	text "Want to know a"
+	line "secret?"
 
-	para "玉蟲大樓其實有一扇"
-	line "隱藏的後門喔。"
+	para "CELADON MANSION"
+	line "has a hidden back"
+	cont "door."
 	done
 
 CeladonCityYoungster2Text:
-	text "餐廳正在舉辦"
-	line "大胃王比賽呢。"
+	text "They're holding an"
+	line "eating contest at"
+	cont "the restaurant."
 
-	para "光是在旁邊看他們"
-	line "狂吃，我都覺得"
-	cont "肚子好脹喔……"
+	para "Just watching them"
+	line "go at it makes me"
+	cont "feel bloated…"
 	done
 
 CeladonCityTeacher2Text:
-	text "玉蟲百貨公司的規模"
-	line "最大，商品種類也"
-	cont "最齊全喔。"
+	text "CELADON DEPT.STORE"
+	line "has the biggest"
 
-	para "這裡都買不到的話，"
-	line "別處也買不到啦。"
+	para "and best selection"
+	line "of merchandise."
 
-	para "哎呀…我聽起來"
-	line "真像個店員呢。"
+	para "If you can't get"
+	line "it there, you"
+
+	para "can't get it any-"
+	line "where."
+
+	para "Gee… I sound like"
+	line "a sales clerk."
 	done
 
 CeladonCityLassText_Mobile: ; unreferenced
-	text "我喜歡被高樓大廈"
-	line "圍繞的感覺！"
+	text "I love being"
+	line "surrounded by tall"
+	cont "buildings!"
 
-	para "聽說滿金市的"
-	line "寶可夢中心變大"
-	cont "非常多，是真的嗎？"
+	para "Isn't it true that"
+	line "GOLDENROD #MON"
 
-	para "真是太棒了！"
-	line "真希望關都也有"
-	cont "那樣的地方呢……"
+	para "CENTER was made"
+	line "much, much bigger?"
+
+	para "That is so neat!"
+	line "I wish we had a"
+
+	para "place like that in"
+	line "KANTO…"
 	done
 
 CeladonCityLassText:
-	text "邊走路邊看地面，"
-	line "害我頭好暈喔。"
+	text "Looking at the"
+	line "ground while I was"
+
+	para "walking made me"
+	line "dizzy."
 	done
 
 CeladonCitySignText:
-	text "玉蟲市"
+	text "CELADON CITY"
 
-	para "彩虹夢境的"
-	line "美麗城市"
+	para "The City of"
+	line "Rainbow Dreams"
 	done
 
 CeladonGymSignText:
-	text "玉蟲市 寶可夢道館"
-	line "館主：莉佳"
+	text "CELADON CITY"
+	line "#MON GYM"
+	cont "LEADER: ERIKA"
 
-	para "熱愛自然的公主"
+	para "The Nature-Loving"
+	line "Princess"
 	done
 
 CeladonCityDeptStoreSignText:
-	text "想找什麼東西，"
-	line "來玉蟲百貨公司"
-	cont "就對了！"
+	text "Find What You"
+	line "Need at CELADON"
+	cont "DEPT.STORE!"
 	done
 
 CeladonCityMansionSignText:
-	text "玉蟲大樓"
+	text "CELADON MANSION"
 	done
 
 CeladonCityGameCornerSignText:
 if DEF(_CRYSTAL_AU)
-	text "大人的遊戲天地"
-	line "玉蟲遊戲城"
+	text "The Game Area for"
+	line "Grown-ups--CELADON"
+	cont "GAME CORNER"
 	done
 else
-	text "大家的歡樂廣場"
-	line "玉蟲遊戲城"
+	text "The Playground for"
+	line "Everybody--CELADON"
+	cont "GAME CORNER"
 	done
 endc
 
 CeladonCityTrainerTipsText:
-	text "訓練家小知識！"
+	text "TRAINER TIPS"
 
-	para "能力防守可以保護"
-	line "寶可夢能力不下降。"
+	para "GUARD SPEC."
+	line "protects #MON"
 
-	para "想買道具的話，"
-	line "歡迎前往玉蟲"
-	cont "百貨公司！"
+	para "against SPECIAL"
+	line "attacks such as"
+	cont "fire and water."
+
+	para "Get your items at"
+	line "CELADON DEPT."
+	cont "STORE!"
 	done
 
 CeladonCity_MapEvents:

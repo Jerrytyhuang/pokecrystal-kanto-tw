@@ -1,10 +1,10 @@
-	db "火焰@" ; species name
-	dw 11, 190 ; height (dm), weight (hg)
+	db "FLAME@" ; species name
+	dw 307, 420 ; height, weight
 
-	db   "在戰鬥中一旦情緒"
-	next "變得亢奮起來，"
-	next "就會從口中噴出"
+	db   "If it becomes"
+	next "agitated during"
+	next "battle, it spouts"
 
-	page "極為熾熱的火焰，"
-	next "將周圍的一切"
-	next "全都燒成焦土。@"
+	page "intense flames,"
+	next "incinerating its"
+	next "surroundings.@"

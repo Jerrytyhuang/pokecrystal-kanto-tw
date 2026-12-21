@@ -61,175 +61,179 @@ Route14G1Sign:
 	jumptext Route14G1SignText
 
 TrainerRoute14G1ASeenText:
-	text "要用招式學習器"
-	line "教寶可夢"
-	cont "好招式！"
+	text "You need to use"
+	line "TMs to teach good"
+	cont "moves to #MON!"
 	done
 
 TrainerRoute14G1ABeatenText:
-	text "不夠"
-	line "好！"
+	text "Not good"
+	line "enough!"
 	done
 
 TrainerRoute14G1AAfterText:
-	text "你有秘傳學習器"
-	line "吧？寶可夢"
-	cont "永遠忘不了那些招式"
-	cont "。"
+	text "You have some HMs"
+	line "right? #MON"
+	cont "can't ever forget"
+	cont "those moves."
 	done
 
 TrainerRoute14G1BSeenText:
-	text "我的鳥寶可夢"
-	line "應該準備好"
-	cont "戰鬥了。"
+	text "My bird #MON"
+	line "should be ready"
+	cont "for battle."
 	done
 
 TrainerRoute14G1BBeatenText:
-	text "還沒"
-	line "準備好！"
+	text "Not ready"
+	line "yet!"
 	done
 
 TrainerRoute14G1BAfterText:
-	text "牠們得學會"
-	line "更好的招式。"
+	text "They need to"
+	line "learn better"
+	cont "moves."
 	done
 
 TrainerRoute14G1CSeenText:
-	text "玉虹市有在賣"
-	line "招式學習器！"
-	cont "不過，有秘傳"
-	cont "學習器的人很少！"
+	text "TMs are on sale"
+	line "in CELADON!"
+	cont "But, only a few"
+	cont "people have HMs!"
 	done
 
 TrainerRoute14G1CBeatenText:
-	text "啊，"
-	line "真倒楣！"
+	text "Aww,"
+	line "bummer!"
 	done
 
 TrainerRoute14G1CAfterText:
-	text "教寶可夢跟自己"
-	line "同屬性的招式，"
-	cont "威力會更強。"
+	text "Teach #MON"
+	line "moves of the same"
+	cont "element type for"
+	cont "more power."
 	done
 
 TrainerRoute14G1DSeenText:
-	text "你有教你的"
-	line "鳥寶可夢"
-	cont "飛翔嗎？"
+	text "Have you taught"
+	line "your bird #MON"
+	cont "how to FLY?"
 	done
 
 TrainerRoute14G1DBeatenText:
-	text "被"
-	line "打下來了！"
+	text "Shot down"
+	line "in flames!"
 	done
 
 TrainerRoute14G1DAfterText:
-	text "鳥寶可夢是"
-	line "我的真愛！"
+	text "Bird #MON are"
+	line "my true love!"
 	done
 
 TrainerRoute14G1ESeenText:
-	text "你聽說過"
-	line "傳說中的"
-	cont "寶可夢嗎？"
+	text "Have you heard of"
+	line "the legendary"
+	cont "#MON?"
 	done
 
 TrainerRoute14G1EBeatenText:
-	text "為什麼？"
-	line "我為什麼會輸？"
+	text "Why?"
+	line "Why'd I lose?"
 	done
 
 TrainerRoute14G1EAfterText:
-	text "三隻傳說中的"
-	line "寶可夢"
-	cont "都是猛禽。"
+	text "The 3 legendary"
+	line "#MON are all"
+	cont "birds of prey."
 	done
 
 TrainerRoute14G1FSeenText:
-	text "我是沒什麼"
-	line "興趣啦，不過"
-	cont "好吧！來吧！"
+	text "I'm not into it,"
+	line "but okay!"
+	cont "Let's go!"
 	done
 
 TrainerRoute14G1FBeatenText:
-	text "我就"
-	line "知道！"
+	text "I knew"
+	line "it!"
 	done
 
 TrainerRoute14G1FAfterText:
-	text "輸也好贏也好，"
-	line "長遠來看"
-	cont "都無所謂！"
+	text "Winning, losing,"
+	line "it doesn't matter"
+	cont "in the long run!"
 	done
 
 TrainerRoute14G1GSeenText:
-	text "快點，快點。"
-	line "上吧，上吧，"
-	cont "上吧！"
+	text "C'mon, c'mon."
+	line "Let's go, let's"
+	cont "go, let's go!"
 	done
 
 TrainerRoute14G1GBeatenText:
-	text "啊！"
-	line "輸了！滾開！"
+	text "Arrg!"
+	line "Lost! Get lost!"
 	done
 
 TrainerRoute14G1GAfterText:
-	text "幹嘛，幹嘛？"
-	line "你想幹嘛？"
+	text "What, what, what?"
+	line "What do you want?"
 	done
 
 TrainerRoute14G1HSeenText:
-	text "太好了！"
-	line "我正想"
-	cont "打發時間！"
+	text "Perfect! I need"
+	line "to burn some"
+	cont "time!"
 	done
 
 TrainerRoute14G1HBeatenText:
-	text "什麼？"
-	line "是你！？"
+	text "What?"
+	line "You!?"
 	done
 
 TrainerRoute14G1HAfterText:
-	text "養寶可夢"
-	line "真麻煩啊，老兄。"
+	text "Raising #MON"
+	line "is a drag, man."
 	done
 
 TrainerRoute14G1ISeenText:
-	text "我們來這裡騎車，"
-	line "因為這裡"
-	cont "比較寬！"
+	text "We ride out here"
+	line "because there's"
+	cont "more room!"
 	done
 
 TrainerRoute14G1IBeatenText:
-	text "翻車了！"
+	text "Wipe out!"
 	done
 
 TrainerRoute14G1IAfterText:
-	text "你把寶可夢"
-	line "練得這麼強，"
-	cont "真酷！"
-	para "力量就是正義！"
-	line "你也懂的！"
+	text "It's cool you"
+	line "made your #MON"
+	cont "so strong!"
+	para "Might is right!"
+	line "And you know it!"
 	done
 
 TrainerRoute14G1JSeenText:
-	text "寶可夢對戰？"
-	line "酷！來打吧！"
+	text "#MON fight?"
+	line "Cool! Rumble!"
 	done
 
 TrainerRoute14G1JBeatenText:
-	text "被轟"
-	line "飛了！"
+	text "Blown"
+	line "away!"
 	done
 
 TrainerRoute14G1JAfterText:
-	text "一對一的話，"
-	line "你知道誰會贏的！"
+	text "You know who'd"
+	line "win, you and me"
+	cont "one on one!"
 	done
 
 Route14G1SignText:
-	text "１４號道路"
-	line "往西是淺紅市"
+	text "ROUTE 14"
+	line "West to FUCHSIA"
+	cont "CITY"
 	done
 Route14Gen1_MapEvents:
 	db 0, 0 ; filler

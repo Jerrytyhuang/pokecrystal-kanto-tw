@@ -1,10 +1,10 @@
-	db "捕蠅@" ; species name
-	dw 10, 64 ; height (dm), weight (hg)
+	db "FLYCATCHER@" ; species name
+	dw 303, 140 ; height, weight
 
-	db   "肚子餓的時候，"
-	next "會揮舞起宛如剃刀"
-	next "般鋒利的葉片，"
+	db   "When it's hungry,"
+	next "it swings its"
+	next "razor-sharp"
 
-	page "將附近任何倒楣"
-	next "經過的東西通通"
-	next "切碎當成食物。@"
+	page "leaves, slicing up"
+	next "any unlucky object"
+	next "nearby for food.@"

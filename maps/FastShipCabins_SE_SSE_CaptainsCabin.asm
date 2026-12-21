@@ -239,209 +239,225 @@ SSAquaGrandpaApproachesPlayerMovement:
 	step_end
 
 SSAquaCaptainExhaustingText:
-	text "呼！謝謝你特地"
-	line "過來一趟。"
+	text "Whew! Thanks for"
+	line "coming along."
 
-	para "陪那位小女孩玩"
-	line "可真是累死我了。"
+	para "Keeping that lit-"
+	line "tle girl amused"
+	cont "was exhausting."
 	done
 
 SSAquaCaptainHowDoYouLikeText:
-	text "水流號搭起來"
-	line "感覺怎麼樣？"
+	text "How do you like"
+	line "S.S.AQUA's ride?"
 
-	para "簡直就像在浪花上"
-	line "滑行一樣吧！"
+	para "She practically"
+	line "skates across the"
+	cont "waves."
 	done
 
 SSAquaCantFindGranddaughterText:
-	text "喔，你好……"
+	text "Oh, hello…"
 
-	para "我還是找不到"
-	line "我的孫女。"
+	para "I still can't find"
+	line "my granddaughter."
 
-	para "只要她還在船上"
-	line "就好……"
+	para "If she's on the"
+	line "ship, that's OK."
 
-	para "她是個精力充沛的"
-	line "孩子，我很擔心她"
-	cont "會不會打擾到別人"
-	cont "……"
+	para "She's an energetic"
+	line "child, so she may"
+
+	para "be bugging some-"
+	line "one. I'm worried…"
 	done
 
 SSAquaEntertainedGranddaughterText:
-	text "是<PLAY_G>吧？"
-	line "聽說你陪我孫女"
-	cont "玩了一會兒。"
+	text "<PLAY_G>, was it?"
+	line "I heard you enter-"
+	cont "tained my grand-"
+	cont "daughter."
 
-	para "真是太感謝你了！"
+	para "I want to thank"
+	line "you for that."
 	done
 
 SSAquaGrandpaHaveThisText:
-	text "對了！請你收下"
-	line "這個當作謝禮！"
+	text "I know! I'd like"
+	line "you to have this!"
 	done
 
 SSAquaGrandpaTravellingText:
-	text "我們正在環遊世界"
-	line "呢。"
+	text "We're traveling"
+	line "around the world."
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "船長，陪我玩嘛，"
-	line "好不好？"
+	text "CAPTAIN, play with"
+	line "me, please?"
 
-	para "好無聊喔！人家還"
-	line "想再多玩一下！"
+	para "I'm bored! I want"
+	line "to play more!"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "嗨！你要陪我玩嗎"
-	line "？"
+	text "Hi! Will you play"
+	line "with me?"
 
-	para "……咦！"
+	para "…Oh!"
 
-	para "爺爺正在擔心我？"
+	para "Grandpa's worried"
+	line "about me?"
 
-	para "我得趕快回去！"
+	para "I have to go!"
 
-	para "我要趕快去找爺爺"
-	line "！"
+	para "I have to go find"
+	line "Grandpa!"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
-	text "爺爺，我在這裡！"
-	line "剛才我跟船長還有"
-	cont "這位大哥哥一起玩"
-	cont "喔！"
+	text "Grandpa, here I"
+	line "am! I was playing"
+
+	para "with the CAPTAIN"
+	line "and this guy!"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
-	text "爺爺，我在這裡！"
-	line "剛才我跟船長還有"
-	cont "這位大姊姊一起玩"
-	cont "喔！"
+	text "Grandpa, here I"
+	line "am! I was playing"
+
+	para "with the CAPTAIN"
+	line "and this big girl!"
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "剛剛玩得好開心喔"
-	line "！"
+	text "I had lots of fun"
+	line "playing!"
 	done
 
 PokefanmColinSeenText:
-	text "喂，小朋友！要跟"
-	line "我來場對戰嗎？"
+	text "Hey, kid! Want to"
+	line "battle with me?"
 	done
 
 PokefanmColinBeatenText:
-	text "你很強耶！"
+	text "You're strong!"
 	done
 
 PokefanmColinAfterBattleText:
-	text "你一個人在旅行嗎"
-	line "？"
+	text "You're traveling"
+	line "all alone?"
 
-	para "你媽媽不會擔心嗎"
-	line "？"
+	para "Isn't your mom"
+	line "worried?"
 	done
 
 TwinsMegandpeg1SeenText:
-	text "你把人家當小寶寶"
-	line "嗎？太過分了！"
+	text "You think I'm a"
+	line "baby?"
+	cont "That's not fair!"
 	done
 
 TwinsMegandpeg1BeatenText:
-	text "啊！我們輸了！"
+	text "Oh! We lost!"
 	done
 
 TwinsMegandpeg1AfterBattleText:
-	text "叫女孩子小寶寶"
-	line "是很沒禮貌的喔！"
+	text "Baby is a rude"
+	line "name to call us"
+	cont "girls!"
 	done
 
 TwinsMegandpeg2SeenText:
-	text "人家才不是小寶寶"
-	line "！"
+	text "I'm not a baby!"
 
-	para "這樣對淑女說話"
-	line "太失禮了！"
+	para "That's not nice to"
+	line "say to a lady!"
 	done
 
 TwinsMegandpeg2BeatenText:
-	text "啊！我們輸了！"
+	text "Oh! We lost!"
 	done
 
 TwinsMegandpeg2AfterBattleText:
-	text "有時候小孩子還比"
-	line "大人聰明呢！"
+	text "Sometimes, kids"
+	line "are smarter than"
+	cont "grown-ups!"
 	done
 
 PsychicRodneySeenText:
-	text "噓！我的大腦正在"
-	line "接收廣播訊號！"
+	text "Ssh! My brain is"
+	line "picking up radio"
+	cont "signals!"
 	done
 
 PsychicRodneyBeatenText:
-	text "……我聽見聲音了！"
+	text "…I hear some-"
+	line "thing!"
 	done
 
 PsychicRodneyAfterBattleText:
-	text "原來如此，在高速"
-	line "船上也能聽見城都"
-	cont "的廣播呢。"
+	text "I get it. You can"
+	line "hear JOHTO's radio"
+	cont "on the FAST SHIP."
 	done
 
 PokefanmJeremySeenText:
-	text "你覺得呢？我的"
-	line "寶可夢很漂亮吧？"
+	text "What do you think?"
+	line "My #MON are"
+	cont "beautiful, yes?"
 	done
 
 PokefanmJeremyBeatenText:
-	text "喔不！我美麗的"
-	line "寶可夢！"
+	text "Oh, no! My beauti-"
+	line "ful #MON!"
 	done
 
 PokefanmJeremyAfterBattleText:
-	text "我得去寶可夢美容"
-	line "院幫牠們好好整理"
-	cont "一下才行！"
+	text "I must go to the"
+	line "#MON SALON and"
+	cont "fix them up nice!"
 	done
 
 PokefanfGeorgiaSeenText:
-	text "我要去百貨公司"
-	line "逛街，然後再……"
+	text "I'm going to shop"
+	line "at the DEPT.STORE"
+	cont "and then…"
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "咦，我剛才說要"
-	line "做什麼來著？"
+	text "What was I going"
+	line "to do?"
 	done
 
 PokefanfGeorgiaAfterBattleText:
-	text "喔對了！我得去"
-	line "培育屋接回我的"
-	cont "寶可夢！"
+	text "Oh, yes! I have to"
+	line "get my #MON out"
+	cont "of DAY-CARE!"
 	done
 
 SupernerdShawnSeenText:
-	text "你身上都帶了哪些"
-	line "精靈球呢？"
+	text "What kinds of #"
+	line "BALLS do you have"
+	cont "with you?"
 	done
 
 SupernerdShawnBeatenText:
-	text "等等！停手！別打"
-	line "了，拜託！"
+	text "Wait! Stop! Don't!"
+	line "Please!"
 	done
 
 SupernerdShawnAfterBattleText:
-	text "應該要依照不同"
-	line "情況，使用合適的"
-	cont "精靈球喔。"
+	text "You should use the"
+	line "right BALLS to fit"
+	cont "the situation."
 	done
 
 SSAquaHasArrivedVermilionText:
-	text "高速船水流號已經"
-	line "抵達枯葉市了。"
+	text "FAST SHIP S.S.AQUA"
+	line "has arrived in"
+	cont "VERMILION CITY."
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

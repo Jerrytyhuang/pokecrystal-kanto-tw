@@ -36,29 +36,33 @@ Chris:
 	end
 
 PewterPokecenter1FTeacherText:
-	text "……對啊，而且"
-	line "紅蓮島的道館"
-	cont "也不見了。"
+	text "…Yeah, and the"
+	line "GYM in CINNABAR's"
 
-	para "我真的嚇了一跳。"
+	para "gone. I was really"
+	line "amazed."
 
-	para "……嗯？我在講電話，"
-	line "走開啦！"
+	para "…Yes? I'm on the"
+	line "phone. Go away!"
 	done
 
 PewterJigglypuffText:
-	text "胖丁：噗～"
-	line "噗噗～"
+	text "JIGGLYPUFF: Puu"
+	line "pupuu."
 	done
 
 PewterPokecenter1FBugCatcherText:
-	text "大多數寶可夢聽到"
-	line "胖丁唱歌，"
-	cont "都會昏昏欲睡。"
+	text "Most #MON get"
+	line "drowsy if they"
 
-	para "有幾個招式只能"
-	line "在寶可夢睡著時"
-	cont "使用。"
+	para "hear a JIGGLYPUFF"
+	line "singing."
+
+	para "There are several"
+	line "moves that can be"
+
+	para "used only while a"
+	line "#MON is asleep."
 	done
 
 PewterPokecenter1F_MapEvents:

@@ -43,49 +43,46 @@ TohjoFallsCaveRadioScript:
 	end
 
 TohjoFallsCaveGiovanniIntroText:
-	text "沒想到會有人找到"
-	line "瀑布上方的小洞。"
-
-	para "……聽到了嗎？"
-	line "收音機裡的呼喚。"
-
-	para "火箭隊雖已解散，"
-	line "但我的力量仍在。"
-
-	para "要再次接受"
-	line "坂木的挑戰嗎？"
+	text "I never expected"
+	line "anyone to find"
+	cont "this hidden cave."
+	para "...Do you hear it?"
+	line "That radio call."
+	para "TEAM ROCKET may be"
+	line "gone, but my power"
+	cont "remains."
+	para "Will you face"
+	line "GIOVANNI again?"
 	done
 
 TohjoFallsCaveGiovanniAcceptText:
-	text "很好！"
-	line "讓我見識你的實力！"
+	text "Very well!"
+	line "Show me your power!"
 	done
 
 TohjoFallsCaveGiovanniWinText:
-	text "……真是精彩！"
-	line "不愧是能來到這的"
-	cont "訓練家。"
+	text "...Magnificent!"
+	line "Worthy of reaching"
+	cont "this place."
 	done
 
 TohjoFallsCaveGiovanniAfterText:
-	text "只要這台收音機"
-	line "還在響著，"
-
-	para "我就會留在這裡，"
-	line "隨時等著你挑戰。"
+	text "As long as this"
+	line "radio keeps calling,"
+	para "I will wait here"
+	line "for your challenge."
 	done
 
 TohjoFallsCaveGiovanniDeclineText:
-	text "準備好了，"
-	line "就再來找我吧。"
+	text "Come back when"
+	line "you are ready."
 	done
 
 TohjoFallsCaveRadioText:
-	text "滋滋……滋滋……"
-	line "這裡是火箭隊廣播"
-
-	para "坂木老大……"
-	line "請快回來……"
+	text "Bzzzt... Bzzzt..."
+	line "TEAM ROCKET RADIO."
+	para "BOSS GIOVANNI..."
+	line "Please return..."
 	done
 
 TohjoFallsCave_MapEvents:

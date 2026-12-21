@@ -1,57 +1,59 @@
 AlanAnswerPhoneText:
-	text "對，我是@"
+	text "Yup, it's @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 
-	para "是<PLAY_G>嗎？"
-	line "早安！"
+	para "Is this <PLAY_G>?"
+	line "Good morning!"
 	done
 
 AlanAnswerPhoneDayText:
-	text "對，我是@"
+	text "Yup, it's @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 
-	para "是<PLAY_G>嗎？"
+	para "Is that <PLAY_G>?"
 	done
 
 AlanAnswerPhoneNiteText:
-	text "對，我是@"
+	text "Yup, it's @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 
-	para "是<PLAY_G>嗎？"
-	line "晚安！"
+	para "Is that <PLAY_G>?"
+	line "Good evening!"
 	done
 
 AlanGreetText:
-	text "你好！是我，"
+	text "Hello! It's me,"
 	line "@"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 AlanGreetDayText:
-	text "你好！是我，"
+	text "Hello! It's me,"
 	line "@"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 AlanGreetNiteText:
-	text "你好！是我，"
+	text "Hello! It's me,"
 	line "@"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 AlanGenericText:
-	text "<PLAY_G>，你有好"
-	line "好培育寶可夢嗎？"
+	text "<PLAY_G>, are you"
+	line "raising your"
+	cont "#MON properly?"
 
-	para "我在書上讀過，收"
-	line "服的寶可夢都要用"
+	para "I read in a book"
+	line "that you should"
 
-	para "愛與細心去培育才"
-	line "行喔。"
+	para "raise any #MON"
+	line "you catch with"
+	cont "love and care."
 	done

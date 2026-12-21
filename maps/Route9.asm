@@ -84,98 +84,123 @@ Route9HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_9_HIDDEN_ETHER
 
 CamperDeanSeenText:
-	text "我是來探索"
-	line "岩山隧道的。"
+	text "I came to explore"
+	line "ROCK TUNNEL."
 	done
 
 CamperDeanBeatenText:
-	text "哇！真危險！"
+	text "Whoa! Danger, man."
 	done
 
 CamperDeanAfterBattleText:
-	text "還沒進岩山隧道，"
-	line "寶可夢就受傷了。"
+	text "My #MON were"
+	line "hurt before even"
 
-	para "還是趕快帶牠們去"
-	line "寶可夢中心吧。"
+	para "entering ROCK"
+	line "TUNNEL."
+
+	para "I'd better take"
+	line "them to a #MON"
+	cont "CENTER right away."
 	done
 
 PicnickerHeidiSeenText:
-	text "你有去野餐過嗎？"
-	line "超好玩的喔！"
+	text "Have you ever been"
+	line "to a picnic?"
+
+	para "They're so much"
+	line "fun!"
 	done
 
 PicnickerHeidiBeatenText:
-	text "喔喔喔！"
+	text "Ohhhh!"
 	done
 
 PicnickerHeidiAfterBattleText:
-	text "我們烤了好多點心"
-	line "分給大家，很好吃！"
+	text "We bake lots of"
+	line "goodies and share"
+
+	para "them all around."
+	line "They're delicious!"
 	done
 
 CamperSidSeenText:
-	text "喂！不准亂丟垃圾！"
+	text "Hey, you!"
+	line "Don't litter!"
 	done
 
 CamperSidBeatenText:
-	text "我只是提醒一下…"
+	text "I was just point-"
+	line "ing out…"
 	done
 
 CamperSidAfterBattleText:
-	text "抱歉，你沒有亂丟，"
-	line "是我誤會了。"
+	text "Sorry. You weren't"
+	line "littering. It was"
+	cont "my mistake."
 	done
 
 PicnickerEdnaSeenText:
-	text "大家都不應該亂丟"
-	line "垃圾才對。"
+	text "People shouldn't"
+	line "leave any litter"
+	cont "behind."
 	done
 
 PicnickerEdnaBeatenText:
-	text "喔…我輸了…"
+	text "Ohh… I lost…"
 	done
 
 PicnickerEdnaAfterBattleText:
-	text "節約能源很重要，"
-	line "但保護環境更重要。"
+	text "Conserving energy"
+	line "is important, but"
+
+	para "the environment is"
+	line "even more vital."
 	done
 
 HikerTimSeenText:
-	text "翻越白銀山的時候～"
+	text "She'll be coming"
+	line "'round MT.SILVER"
+	cont "when she comes…"
 
-	para "白銀山是在城都地區"
-	line "沒錯吧？"
+	para "MT.SILVER is in"
+	line "JOHTO, right?"
 	done
 
 HikerTimBeatenText:
-	text "我光顧著唱歌了…"
+	text "I was too busy"
+	line "singing…"
 	done
 
 HikerTimAfterBattleText:
-	text "對戰最重要的是"
-	line "專注力呢。"
+	text "Battles are about"
+	line "concentration."
 	done
 
 HikerSidneySeenText:
-	text "我告訴你一個秘密。"
-	line "但要先對戰一場！"
+	text "I'll tell you a"
+	line "secret."
+
+	para "But first, we"
+	line "battle!"
 	done
 
 HikerSidneyBeatenText:
-	text "哎呀，真糟糕！"
-	line "我輸掉了…"
+	text "Oh, dang!"
+	line "I lost that…"
 	done
 
 HikerSidneyAfterBattleText:
-	text "發電廠就在那條"
-	line "小河的對面。"
+	text "The POWER PLANT is"
+	line "across a small"
+	cont "river."
 	done
 
 Route9SignText:
-	text "９號道路"
+	text "ROUTE 9"
 
-	para "華藍市－岩山隧道"
+	para "CERULEAN CITY -"
+	line "ROCK TUNNEL"
 	done
 
 Route9_MapEvents:

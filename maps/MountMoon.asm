@@ -137,75 +137,101 @@ MountMoonRivalMovementAfter:
 	step_end
 
 MountMoonEthanTextBefore:
-	text "響：<PLAYER>！"
-	line "好久不見了！"
-	para "既然來到月見山，"
-	line "就讓我也用鍛鍊好的"
-	cont "隊伍跟你再戰一場！"
+	text "ETHAN: <PLAYER>!"
+	line "Long time no see!"
+	para "Since we're at MT."
+	line "MOON, let's battle"
+	cont "with our best!"
 	done
 
 MountMoonEthanTextWin:
-	text "響：呼……"
-	line "果然還是差一點！"
+	text "ETHAN: Whew..."
+	line "Still just short!"
 	done
 
 MountMoonEthanTextLoss:
-	text "響：太好了！"
-	line "我也成長不少吧！"
+	text "ETHAN: Yes! I've"
+	line "grown a lot too!"
 	done
 
 MountMoonEthanTextAfter:
-	text "響：跟夥伴一起"
-	line "變強的感覺真好。"
-	para "下次在石英高原"
-	line "再一決勝負吧！"
+	text "ETHAN: Growing with"
+	line "my team feels great."
+	para "Let's settle it at"
+	line "INDIGO PLATEAU!"
 	done
 
 MountMoonRivalTextBefore:
 	text "<……> <……> <……>"
 
-	para "好久不見了，"
-	line "<PLAYER>。"
+	para "It's been a while,"
+	line "<PLAYER>."
 
-	para "…輸給你之後，"
-	line "我一直思考自己"
-	cont "缺少了什麼…"
+	para "…Since I lost to"
+	line "you, I thought"
 
-	para "現在我找到了答案。"
-	line "讓你見識看看吧！"
+	para "about what I was"
+	line "lacking with my"
+	cont "#MON…"
+
+	para "And we came up"
+	line "with an answer."
+
+	para "<PLAYER>, now we'll"
+	line "show you!"
 	done
 
 MountMoonRivalTextWin:
 	text "<……> <……> <……>"
 
-	para "我以為已經把寶可夢"
-	line "培育到最好了…"
+	para "I thought I raised"
+	line "my #MON to be"
 
-	para "…結果還是不夠…"
+	para "the best they"
+	line "could be…"
+
+	para "…But it still "
+	line "wasn't enough…"
 	done
 
 MountMoonRivalTextAfter:
 	text "<……> <……> <……>"
 
-	para "…你贏得堂堂正正。"
-	line "我認輸了。"
+	para "…You won, fair"
+	line "and square."
 
-	para "但這還沒結束！"
-	line "有這群夥伴支持我，"
-	cont "我會變得更強。"
+	para "I admit it. But"
+	line "this isn't the"
+	cont "end."
 
-	para "總有一天，"
-	line "我一定會贏過你！"
+	para "I'm going to be"
+	line "the greatest #-"
+	cont "MON trainer ever."
+
+	para "Because these guys"
+	line "are behind me."
+
+	para "…Listen, <PLAYER>."
+
+	para "One of these days"
+	line "I'm going to prove"
+
+	para "how good I am by"
+	line "beating you."
 	done
 
 MountMoonRivalTextLoss:
 	text "<……> <……> <……>"
 
-	para "我還清對你的債了。"
+	para "I've repaid my"
+	line "debt to you."
 
-	para "我要和夥伴一起"
-	line "打倒冠軍，成為"
-	cont "世界最強的訓練家！"
+	para "With my #MON,"
+	line "I'm going to beat"
+
+	para "the CHAMPION and"
+	line "become the world's"
+	cont "greatest trainer."
 	done
 
 MountMoon_MapEvents:

@@ -14,21 +14,24 @@ OlivineLighthouse1FPokefanFScript:
 	jumptextfaceplayer OlivineLighthouse1FPokefanFText
 
 OlivineLighthouse1FSailorText:
-	text "大家都會來這座"
-	line "燈塔裡鍛鍊。"
+	text "People train at"
+	line "this LIGHTHOUSE."
 
-	para "因為訓練家很多，"
-	line "想爬上去可不容易。"
+	para "It's not easy to"
+	line "climb because of"
+	cont "all the trainers."
 	done
 
 OlivineLighthouse1FPokefanFText:
-	text "以前每到夜晚，"
-	line "都是由寶可夢來"
-	cont "照亮淺蔥市的海面。"
+	text "In the past, #-"
+	line "MON used to light"
 
-	para "這座燈塔就是為了"
-	line "紀念那些寶可夢"
-	cont "而建造的。"
+	para "the sea around"
+	line "OLIVINE at night."
+
+	para "The LIGHTHOUSE was"
+	line "made in honor of"
+	cont "those #MON."
 	done
 
 OlivineLighthouse1F_MapEvents:

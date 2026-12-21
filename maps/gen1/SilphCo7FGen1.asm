@@ -229,215 +229,206 @@ SilphCo7FG1Door3Script:
 
 
 TrainerSilphCo7FG1ASeenText:
-	text "啊哈！"
-	line "我聞到了"
-	cont "小老鼠的味道！"
+	text "Aha! I smell a"
+	line "little rat!"
 	done
 
 TrainerSilphCo7FG1ABeatenText:
-	text "熄燈"
-	line "了！"
+	text "Lights"
+	line "out!"
 	done
 
 TrainerSilphCo7FG1AAfterText:
-	text "光是到處亂竄，"
-	line "是找不到"
-	cont "老大的！"
+	text "You won't find my"
+	line "BOSS by just"
+	cont "scurrying around!"
 	done
 
 TrainerSilphCo7FG1BSeenText:
-	text "嘿嘿！"
-	para "你把我當成"
-	line "西爾佛的員工了？"
+	text "Heheh!"
+	para "You mistook me for"
+	line "a SILPH worker?"
 	done
 
 TrainerSilphCo7FG1BBeatenText:
-	text "我"
-	line "完了！"
+	text "I'm"
+	line "done!"
 	done
 
 TrainerSilphCo7FG1BAfterText:
-	text "你年紀雖小，"
-	line "卻是個"
-	cont "高明的訓練家！"
+	text "Despite your age,"
+	line "you are a skilled"
+	cont "trainer!"
 	done
 
 TrainerSilphCo7FG1CSeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "I am one of the 4"
+	line "ROCKET BROTHERS!"
 	done
 
 TrainerSilphCo7FG1CBeatenText:
-	text "啊！"
-	line "兄弟們，我輸了！"
+	text "Aack!"
+	line "Brothers, I lost!"
 	done
 
 TrainerSilphCo7FG1CAfterText:
-	text "沒關係。"
-	line "我的兄弟們"
-	cont "會幫我報仇！"
+	text "Doesn't matter."
+	line "My brothers will"
+	cont "repay the favor!"
 	done
 
 TrainerSilphCo7FG1DSeenText:
-	text "小孩入侵者？"
-	line "一定就是你！"
+	text "A child intruder?"
+	line "That must be you!"
 	done
 
 TrainerSilphCo7FG1DBeatenText:
-	text "好吧！"
-	line "我輸了！"
+	text "Fine!"
+	line "I lost!"
 	done
 
 TrainerSilphCo7FG1DAfterText:
-	text "在老大發火"
-	line "之前，"
-	cont "快點回家吧！"
+	text "Go on home"
+	line "before my BOSS"
+	cont "gets ticked off!"
 	done
 
 SilphCo7FG1LaprasOfferText:
-	text "喔！嗨！你不是"
-	line "火箭隊的！"
-	cont "你是來救我們的？"
-	cont "真是謝謝你！"
-	para "為了答謝你，"
-	line "這隻寶可夢"
-	cont "就送給你吧。"
+	text "Oh! Hi! You're"
+	line "not a ROCKET! You"
+	cont "came to save us?"
+	cont "Why, thank you!"
+	para "I want you to"
+	line "have this #MON"
+	cont "for saving us."
 	done
 
 SilphCo7FG1GotLaprasText:
-	text "<PLAYER>得到了"
-	line "拉普拉斯！"
+	text "<PLAYER> got a"
+	line "LAPRAS!"
 	done
 
 SilphCo7FG1LaprasInfoText:
-	text "牠是拉普拉斯。"
-	line "非常聰明喔。"
-	para "我們一直把牠"
-	line "養在研究室裡，"
-	cont "但跟著你"
-	cont "一定會更好！"
-	para "我想你會是"
-	line "拉普拉斯的"
-	cont "好訓練家！"
-	para "牠很會游泳，"
-	line "可以載你"
-	cont "渡過水面喔！"
+	text "It's LAPRAS. It's"
+	line "very intelligent."
+	para "We kept it in our"
+	line "lab, but it will"
+	cont "be much better"
+	cont "off with you!"
+	para "I think you will"
+	line "be a good trainer"
+	cont "for LAPRAS!"
+	para "It's a good"
+	line "swimmer. It'll"
+	cont "give you a lift!"
 	done
 
 SilphCo7FG1PartyFullText:
-	text "你的同伴"
-	line "好像已經滿了。"
+	text "Your party looks"
+	line "full already."
 	done
 
 SilphCo7FG1BossWentUpText:
-	text "火箭隊的老大"
-	line "往會議室去了！"
-	cont "我們的社長"
-	cont "沒事吧？"
+	text "TEAM ROCKET's"
+	line "BOSS went to the"
+	cont "boardroom! Is our"
+	cont "PRESIDENT OK?"
 	done
 
 SilphCo7FG1SavedText:
-	text "終於得救了！"
-	line "謝謝你！"
+	text "Saved at last!"
+	line "Thank you!"
 	done
 
 SilphCo7FG1RivalText:
-	text "<RIVAL>：哈哈哈！"
-	line "我就知道在這裡"
-	cont "等你一定會"
-	cont "出現！"
-	para "看來火箭隊"
-	line "拖慢了你的"
-	cont "速度嘛！"
-	cont "不過我不在乎！"
-	para "我在金黃市"
-	line "看到你，就想看看"
-	cont "你有沒有變強！"
+	text "<RIVAL>: What"
+	line "kept you <PLAYER>?"
 	done
 
 SilphCo7FG1RivalWinText:
-	text "哎呀！"
-	para "這麼說，你已經"
-	line "準備好面對"
-	cont "火箭隊老大了！"
+	text "Oh-oh!"
+	line "So, you are ready"
+	cont "for BOSS ROCKET!"
 	prompt
 
 SilphCo7FG1RivalLossText:
-	text "<RIVAL>：該怎麼"
-	line "說呢？"
-	para "你還不夠格"
-	line "跟我們這些"
-	cont "大人物玩啦！"
+	text "<RIVAL>: How can"
+	line "I put this?"
+	para "You're not good"
+	line "enough to play"
+	cont "with us big boys!"
 	prompt
 
 SilphCo7FG1RivalAfterText:
-	text "好啦，<PLAYER>！"
-	para "我要繼續"
-	line "往上爬了！"
-	para "看著我的圖鑑，"
-	line "我開始明白"
-	cont "什麼寶可夢強，"
-	cont "牠們又怎麼進化！"
-	para "我要去"
-	line "寶可夢聯盟"
-	cont "把四天王"
-	cont "踢下台！"
-	para "我會成為"
-	line "全世界最強的"
-	cont "訓練家！"
-	para "<PLAYER>，"
-	line "祝你好運啦！"
-	cont "別太緊張！"
-	cont "再會啦！"
+	text "Well, <PLAYER>!"
+	para "I'm moving on up"
+	line "and ahead!"
+	para "By checking my"
+	line "#DEX, I'm"
+	cont "starting to see"
+	cont "what's strong and"
+	cont "how they evolve!"
+	para "I'm going to the"
+	line "#MON LEAGUE"
+	cont "to boot out the"
+	cont "ELITE FOUR!"
+	para "I'll become the"
+	line "world's most"
+	cont "powerful trainer!"
+	para "<PLAYER>, well"
+	line "good luck to you!"
+	cont "Don't sweat it!"
+	cont "Smell ya!"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptText:
-	text "火箭隊的目標"
-	line "是什麼寶可夢"
-	cont "都抓得到的"
-	cont "大師球！"
+	text "TEAM ROCKET was"
+	line "after the MASTER"
+	cont "BALL which will"
+	cont "catch any #MON!"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptAfterText:
-	text "因為火箭隊，"
-	line "我們取消了"
-	cont "大師球計畫。"
+	text "We canceled the"
+	line "MASTER BALL"
+	cont "project because"
+	cont "of TEAM ROCKET."
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptText:
-	text "要是火箭隊"
-	line "佔領了西爾佛"
-	cont "或我們的寶可夢"
-	cont "就糟了！"
+	text "It would be bad"
+	line "if TEAM ROCKET"
+	cont "took over SILPH"
+	cont "or our #MON!"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptAfterText:
-	text "哇！你一個人"
-	line "就趕走了"
-	cont "火箭隊？"
+	text "Wow! You chased"
+	line "off TEAM ROCKET"
+	cont "all by yourself?"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptText:
-	text "你！這裡"
-	line "很危險啊！"
-	cont "你是來救我的？"
-	cont "不行啦！"
+	text "You! It's really"
+	line "dangerous here!"
+	cont "You came to save"
+	cont "me? You can't!"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptAfterText:
-	text "終於安全了！"
-	line "謝謝你！"
+	text "Safe at last!"
+	line "Oh thank you!"
 	done
 
 SilphCo7FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo7FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo7FGen1_MapEvents:
 	db 0, 0 ; filler

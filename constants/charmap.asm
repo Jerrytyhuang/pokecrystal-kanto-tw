@@ -79,8 +79,7 @@
 	charmap "<DO>",      $70 ; precomposed hiragana do (ど), unused
 	charmap "◀",         $71
 	charmap "『",         $72 ; Japanese opening quote, unused
-	charmap "<ID>",      $73 ; Kanto TW: 8px 編
-	charmap "<ID2>",     $72 ; Kanto TW: 8px 號 (was the unused 『 tile)
+	charmap "<ID>",      $73
 	charmap "№",         $74
 
 ; Actual characters (from other graphics files)
@@ -394,6 +393,9 @@
 	charmap "ﾟ", $e4
 	charmap "ﾞ", $e5
 
+	charmap "？", $e6
+	charmap "！", $e7
+	charmap "。", $e8
 
 	charmap "ァ", $e9
 	charmap "ゥ", $ea
@@ -416,8 +418,6 @@
 	charmap "７", $fd
 	charmap "８", $fe
 	charmap "９", $ff
-
-INCLUDE "data/kanto_tw/charmap_zh.asm"
 
 ; Unown charmap, for Unown words (see gfx/tilesets/ruins_of_alph.png)
 pushc

@@ -78,22 +78,22 @@ TW_GhostTurn::
 	ret
 
 TWGhostName:
-	dname "幽靈", MON_NAME_LENGTH
+	dname "GHOST", MON_NAME_LENGTH
 
 TWGhostCantBeIDdText:
-	text "不行！無法識破"
-	line "幽靈的真面目！"
+	text "No! The GHOST"
+	line "can't be ID'd!"
 	prompt
 
 TWGhostScaredText:
 	text_ram wBattleMonNickname
-	text "害怕了！"
-	line "無法使出招式！"
+	text "is too scared"
+	line "to move!"
 	prompt
 
 TWGhostGetOutText:
-	text "幽靈：離開吧……"
-	line "離開吧……"
+	text "Get out..."
+	line "Get out..."
 	prompt
 
 TWGhostPicGFX:

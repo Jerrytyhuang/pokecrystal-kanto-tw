@@ -93,66 +93,68 @@ PalletTownOakWalksToPlayerMovement:
 	step_end
 
 PalletTownOakWaitText:
-	text "大木：等等！"
-	line "別出去！"
+	text "OAK: Hey! Wait!"
+	line "Don't go out!"
 	done
 
 PalletTownOakCloseText:
-	text "大木：好險！"
-
-	para "高高的草叢裡住著"
-	line "野生寶可夢！"
+	text "OAK: It's unsafe!"
+	para "Wild #MON live"
+	line "in tall grass!"
 	done
 
 PalletTownOakCaughtText:
-	text "大木：呼……"
-	line "剛才是皮卡丘。"
-
-	para "我先用寶貝球"
-	line "捉住它了。"
+	text "OAK: Whew..."
+	line "That was PIKACHU."
+	para "I caught it in a"
+	line "# BALL first."
 	done
 
 PalletTownOakComeWithMeText:
-	text "大木：高草叢裡隨時"
-	line "都可能跳出寶可夢。"
-
-	para "你需要自己的"
-	line "寶可夢來保護自己。"
-
-	para "對了！跟我來吧！"
+	text "OAK: Wild #MON"
+	line "can jump out anytime."
+	para "You need your own"
+	line "#MON for your"
+	cont "protection."
+	para "I know! Here, come"
+	line "with me!"
 	done
 
 PalletTownTeacherText:
-	text "我也在養寶可夢。"
+	text "I'm raising #-"
+	line "MON too."
 
-	para "牠們變強壯以後，"
-	line "就能保護我了。"
+	para "They serve as my"
+	line "private guards."
 	done
 
 PalletTownFisherText:
-	text "科技真是了不起！"
+	text "Technology is"
+	line "incredible!"
 
-	para "現在可以把道具和"
-	line "寶可夢當成資料，"
-	para "用電腦來存放呢。"
+	para "You can now trade"
+	line "#MON across"
+	cont "time like e-mail."
 	done
 
 PalletTownSignText:
-	text "真新鎮"
-	line "新旅程的色彩在此"
-	para "展開！"
+	text "PALLET TOWN"
+
+	para "A Tranquil Setting"
+	line "of Peace & Purity"
 	done
 
 RedsHouseSignText:
-	text "<PLAYER>的家"
+	text "RED'S HOUSE"
 	done
 
 OaksLabSignText:
-	text "大木寶可夢研究所"
+	text "OAK #MON"
+	line "RESEARCH LAB"
 	done
 
 BluesHouseSignText:
-	text "<RIVAL>的家"
+	text "BLUE'S HOUSE"
 	done
 
 PalletTown_MapEvents:

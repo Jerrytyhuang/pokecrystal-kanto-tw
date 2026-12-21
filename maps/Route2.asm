@@ -86,62 +86,68 @@ Route2HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_2_HIDDEN_REVIVE
 
 BugCatcherRobSeenText:
-	text "我的蟲寶可夢很強"
-	line "做好輸的準備吧！"
+	text "My bug #MON are"
+	line "tough. Prepare to"
+	cont "lose!"
 	done
 
 BugCatcherRobBeatenText:
-	text "我被打敗了…"
+	text "I was whipped…"
 	done
 
 BugCatcherRobAfterBattleText:
-	text "我要去尋找更強的"
-	line "蟲寶可夢！"
+	text "I'm going to look"
+	line "for stronger bug"
+	cont "#MON."
 	done
 
 BugCatcherEdSeenText:
-	text "穿短褲走在草叢裡"
-	line "會不會被割傷"
-	cont "很多小傷口？"
+	text "If you walk in"
+	line "tall grass wearing"
+
+	para "shorts, do you get"
+	line "nicks and cuts?"
 	done
 
 BugCatcherEdBeatenText:
-	text "好痛好痛好痛！"
+	text "Ouch, ouch, ouch!"
 	done
 
 BugCatcherEdAfterBattleText:
-	text "洗澡的時候那些"
-	line "傷口會超刺痛的。"
+	text "They'll really"
+	line "sting when you"
+	cont "take a bath."
 	done
 
 BugCatcherDougSeenText:
-	text "為什麼女孩子都"
-	line "不喜歡蟲寶可夢？"
+	text "Why don't girls"
+	line "like bug #MON?"
 	done
 
 BugCatcherDougBeatenText:
-	text "不行啦！"
+	text "No good!"
 	done
 
 BugCatcherDougAfterBattleText:
-	text "捏蟲寶可夢肚子的"
-	line "時候，軟綿綿的"
+	text "Bug #MON squish"
+	line "like plush toys"
 
-	para "好像絨毛玩偶喔。"
+	para "when you squeeze"
+	line "their bellies."
 
-	para "我超喜歡那種"
-	line "觸感！"
+	para "I love how they"
+	line "feel!"
 	done
 
 Route2SignText:
-	text "2號道路"
+	text "ROUTE 2"
 
-	para "常磐市 －"
-	line "深灰市"
+	para "VIRIDIAN CITY -"
+	line "PEWTER CITY"
 	done
 
 Route2DiglettsCaveSignText:
-	text "地鼠洞穴"
+	text "DIGLETT'S CAVE"
 	done
 
 Route2_MapEvents:

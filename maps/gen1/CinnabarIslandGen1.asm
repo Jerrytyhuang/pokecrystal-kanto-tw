@@ -46,37 +46,40 @@ CinnabarIslandG1StepDownMovement:
 
 
 CinnabarIslandG1GirlScriptText:
-	text "紅蓮道館的夏伯"
-	line "是個怪人，"
-	cont "在這裡住了"
-	cont "好幾十年了。"
+	text "The door is"
+	line "locked..."
 	done
 
 CinnabarIslandG1GamblerScriptText:
-	text "科學家們在那棟"
-	line "燒毀的建築裡"
-	cont "做實驗。"
+	text "CINNABAR GYM's"
+	line "BLAINE is an odd"
+	cont "man who has lived"
+	cont "here for decades."
 	done
 
 CinnabarIslandG1SignText:
-	text "紅蓮島"
-	line "燃燒著熱情的"
-	cont "火焰之鎮"
+	text "Scientists conduct"
+	line "experiments in"
+	cont "the burned-out"
+	cont "building."
 	done
 
 CinnabarIslandG1PokemonLabSignText:
-	text "寶可夢研究所"
+	text "CINNABAR ISLAND"
+	line "The Fiery Town of"
+	cont "Burning Desire"
 	done
 
 CinnabarIslandG1GymSignText:
-	text "紅蓮島寶可夢道館"
-	line "館主：夏伯"
-	para "火爆的"
-	line "猜謎大師！"
+	text "#MON LAB"
 	done
 
 CinnabarIslandG1DoorLockedText:
-	text "門鎖上了……"
+	text "CINNABAR ISLAND"
+	line "#MON GYM"
+	cont "LEADER: BLAINE"
+	para "The Hot-Headed"
+	line "Quiz Master!"
 	done
 CinnabarIslandGen1_MapEvents:
 	db 0, 0 ; filler

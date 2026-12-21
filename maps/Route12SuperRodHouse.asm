@@ -36,34 +36,44 @@ SuperRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferSuperRodText:
-	text "我是釣魚名人弟弟。"
+	text "I'm the FISHING"
+	line "GURU's younger"
+	cont "brother."
 
-	para "一看就知道你也很"
-	line "喜歡釣魚！"
+	para "I can see that you"
+	line "like fishing."
 
-	para "怎麼樣？"
-	line "我沒看錯吧？"
+	para "There's no doubt"
+	line "in my mind at all!"
+
+	para "So? I know I'm"
+	line "right."
 	done
 
 GiveSuperRodText:
-	text "對吧對吧！"
-	line "果然跟我猜的一樣！"
+	text "Yes, yes. Just as"
+	line "I thought!"
 
-	para "拿去吧，釣魚同好！"
-	line "這是高級釣竿！"
+	para "Here, fishing fan!"
+	line "Take this--it's a"
+	cont "SUPER ROD."
 	done
 
 GaveSuperRodText:
-	text "只要有水的地方，"
-	line "都可以試試看釣魚。"
+	text "Try your hand at"
+	line "fishing wherever"
+	cont "there is water."
 
-	para "記住，用不同的釣竿"
-	line "能釣到不同寶可夢。"
+	para "Remember--you can"
+	line "catch different"
+
+	para "#MON using"
+	line "different RODS."
 	done
 
 DontWantSuperRodText:
-	text "咦？難道我的眼睛"
-	line "看走了眼嗎？"
+	text "Huh? My own eyes"
+	line "deceived me?"
 	done
 
 Route12SuperRodHouse_MapEvents:

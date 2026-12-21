@@ -45,54 +45,62 @@ LavenderMartSignText:
 	jumpstd MartSignScript
 
 LavenderTownPokefanMText:
-	text "那棟建築很氣派吧？"
+	text "That's quite some"
+	line "building, eh?"
 
-	para "那就是關都的"
-	line "廣播塔喔。"
+	para "It's KANTO's RADIO"
+	line "TOWER."
 	done
 
 LavenderTownTeacherText:
-	text "關都有很多很棒的"
-	line "廣播節目呢。"
+	text "KANTO has many"
+	line "good radio shows."
 	done
 
 LavenderTownGrampsText:
-	text "大家從各地來這裡，"
-	line "向過世的寶可夢靈魂"
-	cont "致意哀悼。"
+	text "People come from"
+	line "all over to pay"
+
+	para "their respects to"
+	line "the departed souls"
+	cont "of #MON."
 	done
 
 LavenderTownYoungsterText:
-	text "叫醒睡著的寶可夢，"
-	line "需要寶可夢之笛。"
+	text "You need a #"
+	line "FLUTE to wake"
+	cont "sleeping #MON."
 
-	para "這是每個訓練家都"
-	line "必須知道的常識喔！"
+	para "Every trainer has"
+	line "to know that!"
 	done
 
 LavenderTownSignText:
-	text "紫苑鎮"
+	text "LAVENDER TOWN"
 
-	para "高貴的紫色小鎮"
+	para "The Noble Purple"
+	line "Town"
 	done
 
 KantoRadioStationSignText:
-	text "關都廣播電台"
+	text "KANTO RADIO"
+	line "STATION"
 
-	para "您喜愛的節目"
-	line "全天候熱烈放送！"
+	para "Your Favorite"
+	line "Programs On-Air"
+	cont "Around the Clock!"
 	done
 
 VolunteerPokemonHouseSignText:
-	text "紫苑鎮 寶可夢"
-	line "志工之家"
+	text "LAVENDER VOLUNTEER"
+	line "#MON HOUSE"
 	done
 
 SoulHouseSignText:
-	text "魂靈之家"
+	text "SOUL HOUSE"
 
-	para "願寶可夢的靈魂"
-	line "得以安息"
+	para "May the Souls of"
+	line "#MON Rest Easy"
 	done
 
 LavenderTown_MapEvents:

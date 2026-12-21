@@ -1,53 +1,63 @@
 GavenAskNumber1Text:
-	text "哇，你好強。我好"
-	line "久沒這麼認真對戰"
-	cont "過了。"
+	text "Wow, you're tough."
+	line "I haven't battled"
 
-	para "可以給我你的電話"
-	line "號碼嗎？"
+	para "that seriously in"
+	line "a long time."
 
-	para "等我幫@"
+	para "Could I get your"
+	line "phone number?"
+
+	para "I'd like to battle"
+	line "again when I heal"
+
+	para "@"
 	text_ram wStringBuffer4
-	text_start
-	line "和其他夥伴恢復體"
-	cont "力後，想再跟你打"
-	cont "一場。"
+	text " and the"
+	line "rest of my team."
 	done
 
 GavenAskNumber2Text:
-	text "可以給我你的電話"
-	line "號碼嗎？"
+	text "Could I get your"
+	line "phone number?"
 
-	para "等我幫@"
+	para "I'd like to battle"
+	line "again when I heal"
+
+	para "@"
 	text_ram wStringBuffer4
-	text_start
-	line "和其他夥伴恢復體"
-	cont "力後，想再跟你打"
-	cont "一場。"
+	text " and the"
+	line "rest of my team."
 	done
 
 GavenNumberAcceptedText:
-	text "到底要怎麼贏你才"
-	line "好呢？我整天都在"
-	cont "煩惱這件事……"
+	text "How should I beat"
+	line "you? I'm tormented"
+
+	para "by those thoughts"
+	line "all the time…"
 	done
 
 GavenNumberDeclinedText:
-	text "好吧……我明白了"
-	line "……不過要是改變"
-	cont "心意，隨時找我。"
+	text "OK… I understand…"
+	line "But if you change"
+
+	para "your mind, give me"
+	line "a shout anytime."
 	done
 
 GavenPhoneFullText:
-	text "你的電話簿容量滿"
-	line "了，存不下我的號"
-	cont "碼。"
+	text "Your phone's"
+	line "memory is full."
+
+	para "You can't register"
+	line "my number."
 	done
 
 GavenRematchText:
-	text "嗨！我等你很久了"
-	line "！"
+	text "Hi! I've been"
+	line "waiting for you!"
 
-	para "這一次我一定要贏"
-	line "！"
+	para "This time, I'm"
+	line "going to win!"
 	done

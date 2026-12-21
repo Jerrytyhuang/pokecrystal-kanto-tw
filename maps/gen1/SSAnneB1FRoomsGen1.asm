@@ -58,110 +58,114 @@ SSAnneB1FG1MaxPotion:
 	itemball MAX_POTION
 
 TrainerSSAnneB1FG1SailorASeenText:
-	text "你知道大家都怎麼說"
-	line "水手和打架的嗎！"
+	text "You know what they"
+	line "say about sailors"
+	cont "and fighting!"
 	done
 
 TrainerSSAnneB1FG1SailorABeatenText:
-	text "沒錯！"
-	line "打得好，夥伴！"
+	text "Right! Good fight,"
+	line "mate!"
 	done
 
 TrainerSSAnneB1FG1SailorAAfterText:
-	text "哈哈！想不想"
-	line "當水手啊，夥伴？"
+	text "Haha! Want to be a"
+	line "sailor, mate?"
 	done
 
 TrainerSSAnneB1FG1SailorBSeenText:
-	text "這關係到"
-	line "我身為水手的尊嚴！"
+	text "My sailor's pride"
+	line "is at stake!"
 	done
 
 TrainerSSAnneB1FG1SailorBBeatenText:
-	text "你的鬥志"
-	line "把我擊沉了！"
+	text "Your spirit sank"
+	line "me!"
 	done
 
 TrainerSSAnneB1FG1SailorBAfterText:
-	text "你見過"
-	line "枯葉市的釣魚大師嗎"
-	cont "？"
+	text "Did you see the"
+	line "FISHING GURU in"
+	cont "VERMILION CITY?"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
-	text "我們水手"
-	line "也有寶可夢！"
+	text "Us sailors have"
+	line "#MON too!"
 	done
 
 TrainerSSAnneB1FG1SailorCBeatenText:
-	text "好吧，"
-	line "你還不賴嘛。"
+	text "OK, you're not"
+	line "bad."
 	done
 
 TrainerSSAnneB1FG1SailorCAfterText:
-	text "我們的寶可夢"
-	line "全都是在海上抓的！"
+	text "We caught all our"
+	line "#MON while out"
+	cont "at sea!"
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
-	text "我就喜歡"
-	line "你這種有活力的小鬼"
-	cont "！"
+	text "I like feisty kids"
+	line "like you!"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:
-	text "啊！"
-	line "輸掉了！"
+	text "Argh! Lost it!"
 	done
 
 TrainerSSAnneB1FG1SailorDAfterText:
-	text "海裡的寶可夢"
-	line "住在深水區。"
-	cont "你需要釣竿！"
+	text "Sea #MON live"
+	line "in deep water."
+	cont "You'll need a ROD!"
 	done
 
 TrainerSSAnneB1FG1SailorESeenText:
-	text "夥伴，要是輸了，"
-	line "就把你丟下船！"
+	text "Matey, you're"
+	line "walking the plank"
+	cont "if you lose!"
 	done
 
 TrainerSSAnneB1FG1SailorEBeatenText:
-	text "啊！"
-	line "竟然輸給小鬼！"
+	text "Argh! Beaten by a"
+	line "kid!"
 	done
 
 TrainerSSAnneB1FG1SailorEAfterText:
-	text "水母有時候"
-	line "會漂進船裡來。"
+	text "Jellyfish"
+	line "sometimes drift"
+	cont "into the ship."
 	done
 
 TrainerSSAnneB1FG1FisherSeenText:
-	text "你好啊，陌生人！"
-	line "停下來聊聊吧！"
-	para "我的寶可夢"
-	line "全都來自大海！"
+	text "Hello stranger!"
+	line "Stop and chat!"
+	para "All my #MON are"
+	line "from the sea!"
 	done
 
 TrainerSSAnneB1FG1FisherBeatenText:
-	text "可惡！"
-	line "讓牠給跑了！"
+	text "Darn! I let that"
+	line "one get away!"
 	done
 
 TrainerSSAnneB1FG1FisherAfterText:
-	text "我本來還想"
-	line "收你當我的助手呢！"
+	text "I was going to"
+	line "make you my"
+	cont "assistant too!"
 	done
 
 SSAnneB1FG1SuperNerdScriptText:
-	text "我的好夥伴豪力"
-	line "力氣超大的！"
-	para "牠的怪力足以"
-	line "推動大岩石！"
+	text "My buddy, MACHOKE,"
+	line "is super strong!"
+	para "He has enough"
+	line "STRENGTH to move"
+	cont "big rocks!"
 	done
 
 SSAnneB1FG1MachokeText:
-	text "豪力：咕喔！"
-	line "咕咕喔！"
+	text "MACHOKE: Gwoh!"
+	line "Goggoh!"
 	done
 SSAnneB1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

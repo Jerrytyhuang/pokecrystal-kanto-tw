@@ -142,79 +142,75 @@ SilphCo9FG1Door4Script:
 
 
 TrainerSilphCo9FG1ASeenText:
-	text "你的寶可夢"
-	line "好像很喜歡你"
-	cont "呢，小鬼！"
+	text "Your #MON seem"
+	line "to adore you, kid!"
 	done
 
 TrainerSilphCo9FG1ABeatenText:
-	text "嘎啊！"
+	text "Ghaaah!"
 	done
 
 TrainerSilphCo9FG1AAfterText:
-	text "要是我也從你"
-	line "這個年紀就開始"
-	cont "當訓練家……"
+	text "If I had started"
+	line "as a trainer at"
+	cont "your age..."
 	done
 
 TrainerSilphCo9FG1BSeenText:
-	text "你的寶可夢"
-	line "有弱點！"
-	cont "我會狠狠"
-	cont "攻擊那裡！"
+	text "Your #MON have"
+	line "weak points! I can"
+	cont "nail them!"
 	done
 
 TrainerSilphCo9FG1BBeatenText:
-	text "你把我"
-	line "打垮了！"
+	text "You hammered me!"
 	done
 
 TrainerSilphCo9FG1BAfterText:
-	text "攻擊弱點"
-	line "真的有用！"
-	cont "想想屬性吧！"
+	text "Exploiting weak"
+	line "spots does work!"
+	cont "Think about"
+	cont "element types!"
 	done
 
 TrainerSilphCo9FG1CSeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "I am one of the 4"
+	line "ROCKET BROTHERS!"
 	done
 
 TrainerSilphCo9FG1CBeatenText:
-	text "哇！"
-	line "兄弟們，我輸了！"
+	text "Warg! Brothers, I"
+	line "lost!"
 	done
 
 TrainerSilphCo9FG1CAfterText:
-	text "我的兄弟們"
-	line "會替我報仇！"
+	text "My brothers will"
+	line "avenge me!"
 	done
 
 SilphCo9FG1NurseTiredText:
-	text "你看起來"
-	line "好累喔！"
-	cont "稍微小睡"
-	cont "一下吧！"
+	text "You look tired!"
+	line "You should take a"
+	cont "quick nap!"
 	done
 
 SilphCo9FG1NurseDontGiveUpText:
-	text "不要放棄喔！"
+	text "Don't give up!"
 	done
 
 SilphCo9FG1NurseThanksText:
-	text "真的"
-	line "太謝謝你了！"
+	text "Thank you so much!"
 	done
 
 SilphCo9FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo9FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo9FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "貓頭鷹@" ; species name
-	dw 7, 212 ; height (dm), weight (hg)
+	db "OWL@" ; species name
+	dw 204, 470 ; height, weight
 
-	db   "每天都會在完全"
-	next "相同的固定時間"
-	next "開始準時鳴叫。"
+	db   "It begins to hoot"
+	next "at the same time"
+	next "every day. Some"
 
-	page "有些訓練家甚至會"
-	next "把牠們當成時鐘"
-	next "一樣來確認時間。@"
+	page "trainers use them"
+	next "in place of"
+	next "clocks.@"

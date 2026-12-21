@@ -1,120 +1,137 @@
 TiffanyMonIsAdorableText:
-	text "我的@"
+	text "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "超可愛的，你不這"
-	cont "麼覺得嗎？"
+	text "'s"
+	line "adorable, don't"
 
-	para "我都抱著牠睡覺，"
-	line "又蓬鬆又溫暖喔！"
+	para "you think so?"
+	line "I always sleep"
+
+	para "with it--it's so"
+	line "fluffy and warm!"
 	done
 
 TiffanyDefeatedMonText:
-	text "對了，剛才我們碰"
-	line "到一隻野生的"
-	cont "@"
+	text "Oh, and we had to"
+	line "battle a wild"
+
+	para "@"
 	text_ram wStringBuffer4
-	text "……"
+	text " a while"
+	line "ago…"
 
-	para "我的皮皮差點就要"
-	line "昏倒了！"
+	para "My CLEFAIRY came"
+	line "close to fainting!"
 
-	para "是不是太過分了？"
+	para "Isn't that awful?"
 
-	para "我最討厭那些討厭"
-	line "的@"
+	para "I hate those nasty"
+	line "@"
 	text_ram wStringBuffer4
-	text "了！"
+	text "!"
 	done
 
 TiffanyLostAMonText:
-	text "對了，剛才我們碰"
-	line "到一隻野生的"
-	cont "@"
+	text "Oh, and we had to"
+	line "battle a wild"
+
+	para "@"
 	text_ram wStringBuffer4
-	text "……"
+	text " a while"
+	line "ago…"
 
-	para "我的皮皮嚇壞了，"
-	line "所以我們就用最快"
-	cont "的速度逃跑了！"
+	para "My CLEFAIRY got"
+	line "frightened, so we"
 
-	para "我就是忍不住想好"
-	line "好保護我的皮皮嘛"
-	cont "。"
+	para "ran away as fast"
+	line "as we could!"
+
+	para "I just can't help"
+	line "feeling protective"
+	cont "of my CLEFAIRY."
 	done
 
 TiffanyBattleRematchText:
-	text "雖然可能會嚇到你"
-	line "，但要不要來對戰"
-	cont "呢？"
+	text "I know this might"
+	line "surprise you, but"
 
-	para "我會和皮皮在"
-	line "@"
+	para "would you like to"
+	line "battle?"
+
+	para "I'll be waiting"
+	line "with CLEFAIRY on"
+	cont "@"
 	text_ram wStringBuffer5
-	text "等你。"
+	text "."
 	done
 
 TiffanyItsAwfulText:
 	text_ram wStringBuffer4
-	text "！"
+	text "!"
 
-	para "糟糕了，我的皮皮"
-	line "牠……"
+	para "It's awful."
+	line "My CLEFAIRY…"
 
-	para "咦？是<PLAY_G>？"
+	para "Huh? <PLAY_G>?"
 
-	para "啊，抱歉！我太慌"
-	line "張了……我得掛了"
-	cont "！掰掰！"
+	para "Oh, sorry! I was"
+	line "in a hurry, and I…"
+
+	para "I have to go!"
+	line "Bye-bye!"
 	done
 
 TiffanyHangUpText:
-	text "掰掰！"
+	text "Bye-bye!"
 	done
 
 TiffanyFoundItemText:
-	text "我在滿金百貨公司"
-	line "買了幾條粉紅緞帶"
-	cont "給我的皮皮。"
+	text "I bought some PINK"
+	line "BOWS at GOLDENROD"
 
-	para "不小心買太多了，"
-	line "送你一條吧！"
+	para "DEPT.STORE for my"
+	line "CLEFAIRY."
 
-	para "來@"
+	para "I got too many, so"
+	line "I'll give you one!"
+
+	para "Come collect it on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "找我拿喔。"
+	text "."
 	done
 
 TiffanyNoItemText:
-	text "我最喜歡幫我的皮"
-	line "皮打扮了！"
+	text "I love dressing up"
+	line "my CLEFAIRY!"
 	done
 
 TiffanyAsleepText:
-	text "怎麼了嗎？沒辦法"
-	line "過來嗎？"
+	text "What's wrong?"
+	line "Can't you visit?"
 
-	para "皮皮累得睡著了，"
-	line "我不知道叫不叫得"
-	cont "醒牠……"
+	para "CLEFAIRY got tired"
+	line "and fell asleep."
 
-	para "請快點來"
+	para "I'm not sure if I"
+	line "can wake it up…"
+
+	para "Please hurry to"
 	line "@"
 	text_ram wStringBuffer5
-	text "吧！"
+	text "!"
 	done
 
 TiffanyHurryText:
-	text "怎麼了嗎？沒辦法"
-	line "過來嗎？"
+	text "What's wrong?"
+	line "Can't you visit?"
 
-	para "我想這個戴在你皮"
-	line "皮身上一定很適合"
-	cont "。"
+	para "I'm sure this will"
+	line "look good on your"
+	cont "CLEFAIRY."
 
-	para "請快點來"
+	para "Please hurry to"
 	line "@"
 	text_ram wStringBuffer5
-	text "吧！"
+	text "!"
 	done

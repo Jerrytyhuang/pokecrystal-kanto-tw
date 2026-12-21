@@ -1,10 +1,10 @@
-	db "妖精@" ; species name
-	dw 14, 487 ; height (dm), weight (hg)
+	db "FAIRY@" ; species name
+	dw 407, 1070 ; height, weight
 
-	db   "只要把嘴巴大大地"
-	next "張開，露出裡面"
-	next "那對粗壯的大獠牙，"
+	db   "It can make most"
+	next "any #MON run"
+	next "away simply by"
 
-	page "幾乎就能把絕大多"
-	next "數的寶可夢給"
-	next "嚇得落荒而逃。@"
+	page "opening its mouth"
+	next "wide to reveal its"
+	next "big fangs.@"

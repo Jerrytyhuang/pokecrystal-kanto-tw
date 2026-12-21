@@ -1,10 +1,10 @@
-	db "龍@" ; species name
-	dw 22, 2100 ; height (dm), weight (hg)
+	db "DRAGON@" ; species name
+	dw 703, 4630 ; height, weight
 
-	db   "傳說在廣闊海洋的"
-	next "某個角落裡，"
-	next "有著一座只屬於"
+	db   "It is said that"
+	next "somewhere in the"
+	next "ocean lies an"
 
-	page "快龍們聚集棲息的"
-	next "神祕島嶼，"
-	next "沒有其他生物居住。@"
+	page "island where these"
+	next "gather. Only they"
+	next "live there.@"

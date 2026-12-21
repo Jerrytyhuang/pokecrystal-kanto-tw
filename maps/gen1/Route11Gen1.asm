@@ -61,164 +61,165 @@ Route11G1DiglettsCaveSign:
 	jumptext Route11G1DiglettsCaveSignText
 
 TrainerRoute11G1ASeenText:
-	text "不管輸贏"
-	line "還是平手！"
+	text "Win, lose or draw!"
 	done
 
 TrainerRoute11G1ABeatenText:
-	text "唉呀！"
-	line "運氣不好！"
+	text "Atcha!"
+	line "Didn't go my way!"
 	done
 
 TrainerRoute11G1AAfterText:
-	text "寶可夢就是人生！"
-	line "活著就是賭博！"
+	text "#MON is life!"
+	line "And to live is to"
+	cont "gamble!"
 	done
 
 TrainerRoute11G1BSeenText:
-	text "比賽！"
-	line "我永遠"
-	cont "玩不膩！"
+	text "Competition! I"
+	line "can't get enough!"
 	done
 
 TrainerRoute11G1BBeatenText:
-	text "我本來"
-	line "有機會的！"
+	text "I had"
+	line "a chance!"
 	done
 
 TrainerRoute11G1BAfterText:
-	text "在寶可夢的世界"
-	line "可不能當膽小鬼！"
+	text "You can't be a"
+	line "coward in the"
+	cont "world of #MON!"
 	done
 
 TrainerRoute11G1CSeenText:
-	text "來吧，"
-	line "不准作弊喔！"
+	text "Let's go, but"
+	line "don't cheat!"
 	done
 
 TrainerRoute11G1CBeatenText:
-	text "咦？"
-	line "不對吧！"
+	text "Huh?"
+	line "That's not right!"
 	done
 
 TrainerRoute11G1CAfterText:
-	text "我盡力了！"
-	line "沒有遺憾！"
+	text "I did my best! I"
+	line "have no regrets!"
 	done
 
 TrainerRoute11G1DSeenText:
-	text "小心！"
-	line "我正在"
-	cont "鋪電線！"
+	text "Careful!"
+	line "I'm laying down"
+	cont "some cables!"
 	done
 
 TrainerRoute11G1DBeatenText:
-	text "被電到"
-	line "了！"
+	text "That"
+	line "was electric!"
 	done
 
 TrainerRoute11G1DAfterText:
-	text "幫忙宣傳"
-	line "節約能源喔！"
+	text "Spread the word"
+	line "to save energy!"
 	done
 
 TrainerRoute11G1ESeenText:
-	text "我剛成為"
-	line "訓練家！不過，"
-	cont "我覺得我能贏！"
+	text "I just became a"
+	line "trainer! But, I"
+	cont "think I can win!"
 	done
 
 TrainerRoute11G1EBeatenText:
-	text "我的寶可夢"
-	line "不行了！"
+	text "My"
+	line "#MON couldn't!"
 	done
 
 TrainerRoute11G1EAfterText:
-	text "你想怎樣？"
-	line "別理我啦！"
+	text "What do you want?"
+	line "Leave me alone!"
 	done
 
 TrainerRoute11G1FSeenText:
-	text "哇哈哈！"
-	line "我從來沒輸過！"
+	text "Fwahaha! I have"
+	line "never lost!"
 	done
 
 TrainerRoute11G1FBeatenText:
-	text "我第一次"
-	line "輸了！"
+	text "My"
+	line "first loss!"
 	done
 
 TrainerRoute11G1FAfterText:
-	text "只是運氣！"
-	line "純粹是運氣！"
+	text "Luck of the draw!"
+	line "Just luck!"
 	done
 
 TrainerRoute11G1GSeenText:
-	text "我從來"
-	line "沒贏過……"
+	text "I have never won"
+	line "before..."
 	done
 
 TrainerRoute11G1GBeatenText:
-	text "我早就"
-	line "料到了……"
+	text "I saw"
+	line "this coming..."
 	done
 
 TrainerRoute11G1GAfterText:
-	text "只是運氣。"
-	line "純粹是運氣。"
+	text "It's just luck."
+	line "Luck of the draw."
 	done
 
 TrainerRoute11G1HSeenText:
-	text "我是班上"
-	line "最強的！"
+	text "I'm the best in"
+	line "my class!"
 	done
 
 TrainerRoute11G1HBeatenText:
-	text "可惡！"
-	line "我得讓寶可夢"
-	cont "變得更強！"
+	text "Darn!"
+	line "I need to make my"
+	cont "#MON stronger!"
 	done
 
 TrainerRoute11G1HAfterText:
-	text "有隻胖胖的"
-	line "寶可夢會從"
-	cont "山上下來。"
-	para "如果抓得到，"
-	line "牠可是很強的。"
+	text "There's a fat"
+	line "#MON that"
+	cont "comes down from"
+	cont "the mountains."
+	para "It's strong if"
+	line "you can get it."
 	done
 
 TrainerRoute11G1ISeenText:
-	text "小心"
-	line "高壓電！"
+	text "Watch out for"
+	line "live wires!"
 	done
 
 TrainerRoute11G1IBeatenText:
-	text "哇！"
-	line "你真有電！"
+	text "Whoa!"
+	line "You spark plug!"
 	done
 
 TrainerRoute11G1IAfterText:
-	text "好啦，"
-	line "我得回去工作了。"
+	text "Well, better get"
+	line "back to work."
 	done
 
 TrainerRoute11G1JSeenText:
-	text "我的寶可夢"
-	line "應該準備好了！"
+	text "My #MON should"
+	line "be ready by now!"
 	done
 
 TrainerRoute11G1JBeatenText:
-	text "太強了，"
-	line "我還太嫩了！"
+	text "Too"
+	line "much, too young!"
 	done
 
 TrainerRoute11G1JAfterText:
-	text "我還是去找"
-	line "更強的寶可夢吧！"
+	text "I better go find"
+	line "stronger ones!"
 	done
 
 Route11G1DiglettsCaveSignText:
-	text "地鼠洞穴"
+	text "DIGLETT's CAVE"
 	done
 Route11Gen1_MapEvents:
 	db 0, 0 ; filler

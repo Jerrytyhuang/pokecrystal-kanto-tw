@@ -224,86 +224,96 @@ Route42SuicuneMovement:
 	step_end
 
 FisherTullySeenText:
-	text "讓你見識一下我"
-	line "釣上來的寶可夢有"
-	cont "多厲害吧！"
+	text "Let me demonstrate"
+	line "the power of the"
+	cont "#MON I caught!"
 	done
 
 FisherTullyBeatenText:
-	text "什麼？不應該這樣"
-	line "啊。"
+	text "What? That's not"
+	line "right."
 	done
 
 FisherTullyAfterBattleText:
-	text "我想靠自己釣到的"
-	line "寶可夢成為冠軍。"
+	text "I want to become"
+	line "the trainer CHAMP"
 
-	para "這才是釣魚最棒的"
-	line "樂趣！"
+	para "using the #MON"
+	line "I caught."
+
+	para "That's the best"
+	line "part of fishing!"
 	done
 
 HikerBenjaminSeenText:
-	text "啊，在戶外真是"
-	line "舒服！感覺好自由"
-	cont "！"
+	text "Ah, it's good to"
+	line "be outside!"
+	cont "I feel so free!"
 	done
 
 HikerBenjaminBeatenText:
-	text "嘎哈哈哈！"
+	text "Gahahah!"
 	done
 
 HikerBenjaminAfterBattleText:
-	text "只要仰望廣闊的"
-	line "天空，輸掉對戰也"
-	cont "算不了什麼了！"
+	text "Losing feels in-"
+	line "significant if you"
+
+	para "look up at the big"
+	line "sky!"
 	done
 
 PokemaniacShaneSeenText:
-	text "喂！"
+	text "HEY!"
 
-	para "這裡是我的秘密"
-	line "基地！外人快滾！"
+	para "This is my secret"
+	line "place! Get lost,"
+	cont "you outsider!"
 	done
 
 PokemaniacShaneBeatenText:
-	text "早知道就先用我的"
-	line "月之石了……"
+	text "I should have used"
+	line "my MOON STONE…"
 	done
 
 PokemaniacShaneAfterBattleText:
-	text "你正在收集寶可夢"
-	line "圖鑑嗎？"
+	text "You're working on"
+	line "a #DEX?"
 
-	para "哇，你一定見過"
-	line "不少稀有的寶可夢"
-	cont "吧！"
+	para "Wow, you must know"
+	line "some pretty rare"
+	cont "#MON!"
 
-	para "拜託讓我看看嘛。"
-	line "求你了？"
+	para "May I please see"
+	line "it. Please?"
 	done
 
 Route42Sign1Text:
-	text "42號道路"
+	text "ROUTE 42"
 
-	para "圓朱市 － 卡吉鎮"
+	para "ECRUTEAK CITY -"
+	line "MAHOGANY TOWN"
 	done
 
 MtMortarSign1Text:
-	text "擂缽山"
+	text "MT.MORTAR"
 
-	para "洞內有瀑布洞窟"
+	para "WATERFALL CAVE"
+	line "INSIDE"
 	done
 
 MtMortarSign2Text:
-	text "擂缽山"
+	text "MT.MORTAR"
 
-	para "洞內有瀑布洞窟"
+	para "WATERFALL CAVE"
+	line "INSIDE"
 	done
 
 Route42Sign2Text:
-	text "42號道路"
+	text "ROUTE 42"
 
-	para "圓朱市 － 卡吉鎮"
+	para "ECRUTEAK CITY -"
+	line "MAHOGANY TOWN"
 	done
 
 Route42_MapEvents:

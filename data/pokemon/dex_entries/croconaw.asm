@@ -1,10 +1,10 @@
-	db "大顎@" ; species name
-	dw 11, 250 ; height (dm), weight (hg)
+	db "BIG JAW@" ; species name
+	dw 307, 550 ; height, weight
 
-	db   "尖牙的頂端向後方"
-	next "傾斜生長。"
-	next "一旦被那排尖牙給"
+	db   "The tips of its"
+	next "fangs are slanted"
+	next "backward. Once"
 
-	page "緊緊咬住，"
-	next "獵物就再也沒有"
-	next "逃脫的希望了。@"
+	page "those fangs clamp"
+	next "down, the prey has"
+	next "no hope of escape.@"

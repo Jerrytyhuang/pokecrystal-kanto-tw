@@ -19,18 +19,21 @@ CeruleanMartG1CooltrainerFScript:
 	jumptextfaceplayer CeruleanMartG1CooltrainerFScriptText
 
 CeruleanMartG1CooltrainerMScriptText:
-	text "使用除蟲噴霧，就能"
-	line "趕走蟲子和弱小的寶"
-	cont "可夢。"
-	para "把最強的寶可夢放在"
-	line "隊伍最前面，效果最"
-	cont "好！"
+	text "Use REPEL to keep"
+	line "bugs and weak"
+	cont "#MON away."
+	para "Put your strongest"
+	line "#MON at the top"
+	cont "of the list for"
+	cont "best results!"
 	done
 
 CeruleanMartG1CooltrainerFScriptText:
-	text "你看過神奇糖果嗎？"
-	para "聽說它能讓寶可夢升"
-	line "一級！"
+	text "Have you seen any"
+	line "RARE CANDY?"
+	para "It's supposed to"
+	line "make #MON go up"
+	cont "one level!"
 	done
 CeruleanMartEra1_MapEvents:
 	db 0, 0 ; filler

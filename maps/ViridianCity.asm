@@ -114,118 +114,138 @@ ViridianCityMartSign:
 	jumpstd MartSignScript
 
 ViridianCityCoffeeGrampsQuestionText:
-	text "嘿，年輕人！我剛喝"
-	line "了兩杯咖啡，"
+	text "Hey, kid! I just"
+	line "had a double shot"
 
-	para "現在精神好得很！"
+	para "of espresso, and"
+	line "I am wired!"
 
-	para "我得找人說話，"
-	line "就拿你來湊數吧！"
+	para "I need to talk to"
+	line "someone, so you'll"
+	cont "have to do!"
 
-	para "別看我現在這樣，"
-	line "以前可是捕捉寶可夢"
-	cont "的高手。"
+	para "I might not look"
+	line "like much now, but"
 
-	para "你相信嗎？"
+	para "I was an expert at"
+	line "catching #MON."
+
+	para "Do you believe me?"
 	done
 
 ViridianCityCoffeeGrampsBelievedText:
-	text "好好好。是啊，"
-	line "我當年可不是"
-	para "普通人物！"
+	text "Good, good. Yes, I"
+	line "was something out"
+
+	para "of the ordinary,"
+	line "let me tell you!"
 	done
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "什麼？你這小鬼！"
+	text "What? You little"
+	line "whelp!"
 
-	para "要是我再年輕一點，"
-	line "一定給你點顏色"
-	cont "瞧瞧。哼！"
+	para "If I were just a"
+	line "bit younger, I'd"
+
+	para "show you a thing"
+	line "or two. Humph!"
 	done
 
 ViridianCityGrampsNearGymText:
-	text "這間道館直到最近"
-	line "才有館主。"
+	text "This GYM didn't"
+	line "have a LEADER"
+	cont "until recently."
 
-	para "真新鎮來的年輕人"
-	line "當上了館主，"
+	para "A young man from"
+	line "PALLET became the"
 
-	para "但他常常不在。"
+	para "LEADER, but he's"
+	line "often away."
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "你要去挑戰館主嗎？"
+	text "Are you going to"
+	line "battle the LEADER?"
 
-	para "祝你好運。"
-	line "你會需要的。"
+	para "Good luck to you."
+	line "You'll need it."
 	done
 
 ViridianCityDreamEaterFisherText:
-	text "呼啊……"
+	text "Yawn!"
 
-	para "一定是在太陽底下"
-	line "睡著了。"
+	para "I must have dozed"
+	line "off in the sun."
 
-	para "……我夢見催眠貘"
-	line "把我的夢吃掉了。"
-	cont "很奇怪吧？"
+	para "…I had this dream"
+	line "about a DROWZEE"
 
-	para "咦？"
-	line "這是什麼？"
+	para "eating my dream."
+	line "Weird, huh?"
 
-	para "這張招式學習器是"
-	line "從哪裡來的？"
+	para "Huh?"
+	line "What's this?"
 
-	para "真嚇人！這張就給"
-	line "你吧。"
+	para "Where did this TM"
+	line "come from?"
+
+	para "This is spooky!"
+	line "Here, you can have"
+	cont "this TM."
 	done
 
 ViridianCityDreamEaterFisherGotDreamEaterText:
-	text "招式學習器42是"
-	line "食夢……"
+	text "TM42 contains"
+	line "DREAM EATER…"
 
-	para "……呼嚕……"
+	para "…Zzzzz…"
 	done
 
 ViridianCityYoungsterText:
-	text "聽說常磐森林的地上"
-	line "有很多道具。"
+	text "I heard that there"
+	line "are many items on"
+
+	para "the ground in"
+	line "VIRIDIAN FOREST."
 	done
 
 ViridianCitySignText:
-	text "常磐市"
+	text "VIRIDIAN CITY"
 
-	para "永遠翠綠的樂園"
+	para "The Eternally"
+	line "Green Paradise"
 	done
 
 ViridianGymSignText:
-	text "常磐市寶可夢道館"
-	line "館主：……"
+	text "VIRIDIAN CITY"
+	line "#MON GYM"
+	cont "LEADER: …"
 
-	para "後面的字看不清楚"
-	line "了……"
+	para "The rest of the"
+	line "text is illegible…"
 	done
 
 ViridianCityWelcomeSignText:
-	text "歡迎來到常磐市"
+	text "WELCOME TO"
+	line "VIRIDIAN CITY,"
 
-	para "通往石英高原的"
-	line "大門"
+	para "THE GATEWAY TO"
+	line "INDIGO PLATEAU"
 	done
 
 TrainerHouseSignText:
-	text "訓練家之家"
+	text "TRAINER HOUSE"
 
-	para "頂尖訓練家的對戰"
-	line "俱樂部"
+	para "The Club for Top"
+	line "Trainer Battles"
 	done
 
 ViridianCityNorthBlockedText:
-	text "老爺爺正在施展絕招"
-	line "……還沒醒過來。"
-
-	para "暫時沒辦法從北邊"
-	line "離開。"
+	text "The old man is"
+	line "still lying there."
+	para "You can't head"
+	line "north right now."
 	done
 
 ViridianCity_MapEvents:

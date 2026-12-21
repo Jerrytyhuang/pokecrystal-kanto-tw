@@ -171,155 +171,203 @@ MrPokemonsHouse_OakExits:
 	step_end
 
 MrPokemonIntroText1:
-	text "你好你好！"
-	line "你一定就是"
-	cont "<PLAY_G>吧。"
-	para "空木博士說過"
-	line "你會來。"
+	text "Hello, hello! You"
+	line "must be <PLAY_G>."
+
+	para "PROF.ELM said that"
+	line "you would visit."
 	done
 
 MrPokemonIntroText2:
-	text "這就是我想請"
-	line "空木博士調查的"
-	cont "東西。"
+	text "This is what I"
+	line "want PROF.ELM to"
+	cont "examine."
 	done
 
 MrPokemonsHouse_GotEggText:
-	text "<PLAYER>得到了"
-	line "神秘蛋。"
+	text "<PLAYER> received"
+	line "MYSTERY EGG."
 	done
 
 MrPokemonIntroText3:
-	text "我認識一對經營"
-	line "寶可夢培育屋的"
-	cont "夫婦。"
-	para "那顆蛋"
-	line "是他們給我的。"
-	para "我很好奇，"
-	line "就寫信給了"
-	cont "空木博士。"
-	para "說到寶可夢的進化，"
-	line "空木博士可是"
-	cont "權威呢。"
+	text "I know a couple"
+	line "who run a #MON"
+	cont "DAY-CARE service."
+
+	para "They gave me that"
+	line "EGG."
+
+	para "I was intrigued,"
+	line "so I sent mail to"
+	cont "PROF.ELM."
+
+	para "For #MON evolu-"
+	line "tion, PROF.ELM is"
+	cont "the authority."
 	done
 
 MrPokemonIntroText4:
-	text "就連這位"
-	line "大木博士"
-	cont "也認同這一點。"
+	text "Even PROF.OAK here"
+	line "recognizes that."
 	done
 
 MrPokemonIntroText5:
-	text "如果我的推測"
-	line "沒錯的話，"
-	cont "空木博士一定"
-	cont "會知道的。"
+	text "If my assumption"
+	line "is correct, PROF."
+	cont "ELM will know it."
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
-	text "你要回空木博士"
-	line "那裡嗎？"
-	para "來，讓你的寶可夢"
-	line "休息一下吧。"
+	text "You are returning"
+	line "to PROF.ELM?"
+
+	para "Here. Your #MON"
+	line "should have some"
+	cont "rest."
 	done
 
 MrPokemonText_ImDependingOnYou:
-	text "就拜託你了！"
+	text "I'm depending on"
+	line "you!"
 	done
 
 MrPokemonText_AlwaysNewDiscoveries:
-	text "人生真是美好！"
-	line "總是有新的發現！"
+	text "Life is delight-"
+	line "ful! Always, new"
+
+	para "discoveries to be"
+	line "made!"
 	done
 
 MrPokemonsHouse_OakText1:
-	text "大木：哦！"
-	line "<PLAY_G>！"
-	cont "你已經到城都了啊！"
-	para "我來拜訪老朋友"
-	line "寶可夢爺爺，"
-	para "聽說你在幫空木"
-	line "博士跑腿，"
-	cont "就在這裡等你。"
-	para "喔！這是什麼？"
-	line "稀有的寶可夢！"
-	para "讓我看看……"
-	para "嗯，原來如此！"
-	para "我明白空木博士"
-	line "為什麼要交給你"
-	cont "寶可夢去跑腿了。"
-	para "對空木博士和我"
-	line "這樣的研究者來說，"
-	cont "寶可夢是朋友。"
-	para "他看出你一定會"
-	line "用愛心照顧"
-	cont "寶可夢。"
-	para "……對了！"
-	para "<PLAY_G>，"
-	line "把你的圖鑑"
-	cont "借我一下。"
-	para "我幫你換成"
-	line "最新的版本，"
-	cont "加入城都寶可夢的"
-	cont "資料。"
-	para "這樣它就能"
-	line "自動記錄你在城都"
-	cont "看到或捕捉到的"
-	cont "寶可夢了！"
+	text "OAK: Aha! So"
+	line "you're <PLAY_G>!"
+
+	para "I'm OAK! A #MON"
+	line "researcher."
+
+	para "I was just visit-"
+	line "ing my old friend"
+	cont "MR.#MON."
+
+	para "I heard you were"
+	line "running an errand"
+
+	para "for PROF.ELM, so I"
+	line "waited here."
+
+	para "Oh! What's this?"
+	line "A rare #MON!"
+
+	para "Let's see…"
+
+	para "Hm, I see!"
+
+	para "I understand why"
+	line "PROF.ELM gave you"
+
+	para "a #MON for this"
+	line "errand."
+
+	para "To researchers"
+	line "like PROF.ELM and"
+
+	para "I, #MON are our"
+	line "friends."
+
+	para "He saw that you"
+	line "would treat your"
+
+	para "#MON with love"
+	line "and care."
+
+	para "…Ah!"
+
+	para "You seem to be"
+	line "dependable."
+
+	para "How would you like"
+	line "to help me out?"
+
+	para "See? This is the"
+	line "latest version of"
+	cont "#DEX."
+
+	para "It automatically"
+	line "records data on"
+
+	para "#MON you've"
+	line "seen or caught."
+
+	para "It's a hi-tech"
+	line "encyclopedia!"
 	done
 
 MrPokemonsHouse_GetDexText:
-	text "<PLAYER>的寶可夢"
-	line "圖鑑升級了！"
+	text "<PLAYER> received"
+	line "#DEX!"
 	done
 
 MrPokemonsHouse_OakText2:
-	text "去見識各種"
-	line "寶可夢，"
-	cont "完成那本圖鑑吧！"
-	para "不過我待太久了。"
-	para "我得去滿金市"
-	line "上我固定的"
-	cont "廣播節目。"
-	para "<PLAY_G>，"
-	line "就拜託你了！"
+	text "Go meet many kinds"
+	line "of #MON and"
+
+	para "complete that"
+	line "#DEX!"
+
+	para "But I've stayed"
+	line "too long."
+
+	para "I have to get to"
+	line "GOLDENROD for my"
+	cont "usual radio show."
+
+	para "<PLAY_G>, I'm"
+	line "counting on you!"
 	done
 
 MrPokemonText_GimmeTheScale:
-	text "嗯？那片鱗片！"
-	line "那是什麼？"
-	cont "紅色的暴鯉龍？"
-	para "真稀有！"
-	line "我、我想要……"
-	para "<PLAY_G>，"
-	line "你願意跟我"
-	cont "交換嗎？"
-	para "我可以用大木博士"
-	line "給我的學習裝置"
-	cont "跟你換。"
+	text "Hm? That SCALE!"
+	line "What's that?"
+	cont "A red GYARADOS?"
+
+	para "That's rare! "
+	line "I, I want it…"
+
+	para "<PLAY_G>, would you"
+	line "care to trade it?"
+
+	para "I can offer this"
+	line "EXP.SHARE I got"
+	cont "from PROF.OAK."
 	done
 
 MrPokemonText_Disappointed:
-	text "真可惜。"
-	line "那可是非常"
-	cont "稀有的東西。"
+	text "That's disappoint-"
+	line "ing. That happens"
+	cont "to be very rare."
 	done
 
 MrPokemonsHouse_ForeignMagazinesText:
-	text "塞滿了外國雜誌。"
-	para "連標題都"
-	line "看不懂……"
+	text "It's packed with"
+	line "foreign magazines."
+
+	para "Can't even read"
+	line "their titles…"
 	done
 
 MrPokemonsHouse_BrokenComputerText:
-	text "一台很大的電腦。"
-	line "嗯……壞掉了。"
+	text "It's a big com-"
+	line "puter. Hmm. It's"
+	cont "broken."
 	done
 
 MrPokemonsHouse_StrangeCoinsText:
-	text "一大堆奇怪的硬幣！"
-	para "說不定是"
-	line "外國的……"
+	text "A whole pile of"
+	line "strange coins!"
+
+	para "Maybe they're from"
+	line "another country…"
 	done
 
 MrPokemonsHouse_MapEvents:

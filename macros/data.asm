@@ -109,19 +109,15 @@ MACRO? dba_pics ; front, back
 ENDM
 
 MACRO? dname
-; Pad to a fixed byte width. CHARLEN counts charmap units, but CJK
-; entries are two bytes each, so pad/measure by emitted size.
 	if _NARG == 2
 		def n = \2
 	else
 		def n = NAME_LENGTH - 1
 	endc
 	assert STRFIND(\1, "@") == -1, "String terminator \"@\" in name: \1"
-.start\@
+	assert CHARLEN(\1) <= n, "Name longer than {d:n} characters: \1"
 	db \1
-	def _dname_bytes\@ = @ - .start\@
-	assert _dname_bytes\@ <= n, "Name longer than {d:n} bytes: \1"
-	ds n - _dname_bytes\@, "@"
+	ds n - CHARLEN(\1), '@'
 ENDM
 
 MACRO? bcd

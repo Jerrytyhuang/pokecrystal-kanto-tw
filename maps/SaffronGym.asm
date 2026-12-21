@@ -113,149 +113,179 @@ SaffronGymStatue:
 	jumpstd GymStatue2Script
 
 SabrinaIntroText:
-	text "娜姿：我知道你"
-	line "會來……"
+	text "SABRINA: I knew"
+	line "you were coming…"
 
-	para "三年前我就預見到"
-	line "你的到來了。"
+	para "Three years ago I"
+	line "had a vision of"
+	cont "your arrival."
 
-	para "你是為了我的"
-	line "徽章而來的吧。"
+	para "You're after my"
+	line "BADGE."
 
-	para "我雖然不喜歡對戰，"
-	line "但身為道館館主，"
+	para "I don't enjoy bat-"
+	line "tling, but it's my"
 
-	para "有義務把徽章交給"
-	line "證明實力的挑戰者。"
+	para "duty as a LEADER"
+	line "to confer BADGES"
 
-	para "既然你希望如此，"
-	line "就讓你見識我的"
-	cont "超能力吧！"
+	para "on anyone who has"
+	line "proven him- or"
+	cont "herself worthy."
+
+	para "Since you wish it,"
+	line "I will show you my"
+	cont "psychic powers!"
 	done
 
 SabrinaWinLossText:
-	text "娜姿：你的力量…"
+	text "SABRINA: Your"
+	line "power…"
 
-	para "遠遠超過我的"
-	line "預見……"
+	para "It far exceeds"
+	line "what I foresaw…"
 
-	para "也許未來並不是"
-	line "能完全預測的吧…"
+	para "Maybe it isn't"
+	line "possible to fully"
 
-	para "好吧，你贏了。"
-	line "這是黃金徽章。"
+	para "predict what the"
+	line "future holds…"
+
+	para "OK, you win. You"
+	line "earned yourself"
+	cont "MARSHBADGE."
 	done
 
 ReceivedMarshBadgeText:
-	text "<PLAYER>獲得了"
-	line "黃金徽章！"
+	text "<PLAYER> received"
+	line "MARSHBADGE."
 	done
 
 SabrinaMarshBadgeText:
-	text "娜姿：黃金徽章"
-	line "會引出你潛在的"
-	cont "力量……"
+	text "SABRINA: MARSH-"
+	line "BADGE draws out"
 
-	para "雖然我沒能準確"
-	line "預測你的實力，"
-	cont "但有一點我確定："
+	para "your subliminal"
+	line "powers…"
 
-	para "你一定會成為受人"
-	line "敬愛的冠軍！"
+	para "Although I failed"
+	line "to accurately pre-"
+	cont "dict your power,"
+	cont "this much I know"
+	cont "to be true."
+
+	para "You will become a"
+	line "celebrated and"
+	cont "beloved CHAMPION!"
 	done
 
 SabrinaFightDoneText:
-	text "娜姿：你對寶可夢"
-	line "的愛，超越了我的"
-	cont "超能力……"
+	text "SABRINA: Your love"
+	line "for your #MON"
 
-	para "我想，愛的力量"
-	line "也是一種超能力吧…"
+	para "overwhelmed my"
+	line "psychic power…"
+
+	para "The power of love,"
+	line "I think, is also a"
+
+	para "kind of psychic"
+	line "power…"
 	done
 
 MediumRebeccaSeenText:
-	text "所有被你擊敗的人"
-	line "的力量，都匯聚到"
-	cont "我身上了！"
+	text "The power of all"
+	line "those you defeated"
+	cont "comes to me!"
 	done
 
 MediumRebeccaBeatenText:
-	text "好強……"
-	line "實在太強了……"
+	text "Strong…"
+	line "Far too strong…"
 	done
 
 MediumRebeccaAfterBattleText:
-	text "你的力量來源"
-	line "究竟是什麼？"
+	text "What is the source"
+	line "of your power?"
 	done
 
 PsychicFranklinSeenText:
-	text "超能力就是"
-	line "靈魂的力量。"
+	text "Psychic power is"
+	line "the power of your"
+	cont "soul."
 	done
 
 PsychicFranklinBeatenText:
-	text "你的靈魂力量"
-	line "比我更強！"
+	text "Your soul has more"
+	line "power than mine!"
 	done
 
 PsychicFranklinAfterBattleText:
-	text "你不只強化了技巧，"
-	line "連靈魂都變強了。"
+	text "You made your soul"
+	line "stronger, not just"
+	cont "your abilities."
 	done
 
 MediumDorisSeenText:
-	text "呼呼呼呼……"
-	line "我看得一清二楚。"
+	text "Fufufufu…"
+	line "I see it clearly."
 
-	para "我能看透你的靈魂！"
+	para "I can see into"
+	line "your soul!"
 	done
 
 MediumDorisBeatenText:
-	text "雖然看透了你，"
-	line "我還是輸了……"
+	text "Though I read you,"
+	line "I still lost…"
 	done
 
 MediumDorisAfterBattleText:
-	text "可惡！我忘了自己"
-	line "早就預測會輸給你…"
+	text "Darn! I forgot"
+	line "that I predicted I"
+	cont "would lose to you."
 	done
 
 PsychicJaredSeenText:
-	text "隔壁的格鬥道館"
-	line "曾經是這座城市的"
-	cont "道館喔。"
+	text "The FIGHTING DOJO"
+	line "next door was once"
+	cont "this city's GYM."
 	done
 
 PsychicJaredBeatenText:
-	text "我完全不是對手…"
+	text "I was no match…"
 	done
 
 PsychicJaredAfterBattleText:
-	text "格鬥道館的館主"
-	line "空手道大王，"
+	text "KARATE KING, the"
+	line "master of the"
 
-	para "當時直接被娜姿"
-	line "給打敗了。"
+	para "FIGHTING DOJO, was"
+	line "just destroyed by"
+	cont "SABRINA."
 	done
 
 SaffronGymGuideText:
-	text "呦！未來的冠軍！"
+	text "Yo, CHAMP in"
+	line "making!"
 
-	para "像你這麼優秀的"
-	line "訓練家，"
+	para "A trainer as"
+	line "skilled as you"
 
-	para "應該不用我教你"
-	line "怎麼對付超能力"
-	cont "屬性寶可夢了吧？"
+	para "doesn't need to be"
+	line "told how to deal"
 
-	para "我很期待你的表現！"
-	line "祝你好運！"
+	para "with psychic-type"
+	line "#MON, right?"
+
+	para "I expect great"
+	line "things from you!"
+
+	para "Good luck!"
 	done
 
 SaffronGymGuideWinText:
-	text "又是一場精彩絕倫"
-	line "的對戰啊！"
+	text "That was another"
+	line "fantastic battle!"
 	done
 
 SaffronGym_MapEvents:

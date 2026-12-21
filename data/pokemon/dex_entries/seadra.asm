@@ -1,10 +1,10 @@
-	db "龍@" ; species name
-	dw 12, 250 ; height (dm), weight (hg)
+	db "DRAGON@" ; species name
+	dw 311, 550 ; height, weight
 
-	db   "由雄性來負責養育"
-	next "剛出生的幼兒。"
-	next "如果有人敢隨意"
+	db   "The male raises"
+	next "the young. If it"
+	next "is approached, it"
 
-	page "靠近牠們，就會用"
-	next "身上的毒刺將入侵"
-	next "者給徹底擊退。@"
+	page "uses its toxic"
+	next "spikes to fend off"
+	next "the intruder.@"

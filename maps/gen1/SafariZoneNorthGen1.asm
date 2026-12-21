@@ -25,31 +25,33 @@ SafariNorthG1TrainerTips3:
 	jumptext SafariNorthG1TrainerTips3Text
 
 SafariNorthG1RestHouseSignText:
-	text "休息小屋"
+	text "REST HOUSE"
 	done
 
 SafariNorthG1TrainerTips1Text:
-	text "尋人啟事"
-	para "請找出園長"
-	line "遺失的金假牙。"
-	para "園長"
+	text "TRAINER TIPS"
+	para "The SECRET HOUSE"
+	line "is still ahead!"
 	done
 
 SafariNorthG1SignText:
-	text "第２區"
+	text "AREA 2"
 	done
 
 SafariNorthG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "寶可夢會躲在"
-	line "草叢裡！"
+	text "TRAINER TIPS"
+	para "#MON hide in"
+	line "tall grass!"
+	para "Zigzag through"
+	line "grassy areas to"
+	cont "flush them out."
 	done
 
 SafariNorthG1TrainerTips3Text:
-	text "訓練家小提示"
-	para "找到秘密小屋"
-	line "就能免費得到"
-	cont "秘傳學習器！"
+	text "TRAINER TIPS"
+	para "Win a free HM for"
+	line "finding the"
+	cont "SECRET HOUSE!"
 	done
 SafariZoneNorthGen1_MapEvents:
 	db 0, 0 ; filler

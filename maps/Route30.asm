@@ -267,124 +267,147 @@ Route30_MikeysRattataAttacksMovement:
 	step_end
 
 Text_UseTackle:
-	text "上吧，小拉達！"
-	para "撞擊！"
+	text "Go, RATTATA!"
+
+	para "TACKLE!"
 	done
 
 Text_ThisIsABigBattle:
-	text "什麼？"
-	line "這可是一場"
-	cont "重要的對戰！"
-	cont "別來煩我！"
+	text "What? This is a"
+	line "big battle!"
+	cont "Leave me alone!"
 	done
 
 YoungsterJoey1SeenText:
-	text "我剛輸了，"
-	line "所以想再找"
-	cont "更多寶可夢。"
-	para "等等！你看起來"
-	line "很弱嘛！"
-	cont "來吧，對戰吧！"
+	text "I just lost, so"
+	line "I'm trying to find"
+	cont "more #MON."
+
+	para "Wait! You look"
+	line "weak! Come on,"
+	cont "let's battle!"
 	done
 
 YoungsterJoey1BeatenText:
-	text "啊！又輸了！"
-	line "可惡！"
+	text "Ack! I lost again!"
+	line "Doggone it!"
 	done
 
 YoungsterJoey1AfterText:
-	text "要有更多寶可夢"
-	line "才能打得更好嗎？"
-	para "不！不管怎樣，"
-	line "我都要跟這隻"
-	cont "一起努力！"
+	text "Do I have to have"
+	line "more #MON in"
+
+	para "order to battle"
+	line "better?"
+
+	para "No! I'm sticking"
+	line "with this one no"
+	cont "matter what!"
 	done
 
 YoungsterMikeySeenText:
-	text "你是寶可夢"
-	line "訓練家吧？"
-	para "那就非對戰不可！"
+	text "You're a #MON"
+	line "trainer, right?"
+
+	para "Then you have to"
+	line "battle!"
 	done
 
 YoungsterMikeyBeatenText:
-	text "好奇怪。"
-	line "我之前都贏的。"
+	text "That's strange."
+	line "I won before."
 	done
 
 YoungsterMikeyAfterText:
-	text "要成為厲害的"
-	line "訓練家真的很難。"
-	para "我要跟更多人"
-	line "對戰，變得更強。"
+	text "Becoming a good"
+	line "trainer is really"
+	cont "tough."
+
+	para "I'm going to bat-"
+	line "tle other people"
+	cont "to get better."
 	done
 
 BugCatcherDonSeenText:
-	text "沒找到蟲寶可夢，"
-	line "倒是找到了"
-	cont "訓練家！"
+	text "Instead of a bug"
+	line "#MON, I found"
+	cont "a trainer!"
 	done
 
 BugCatcherDonBeatenText:
-	text "啊啊！"
-	line "你太強了！"
+	text "Argh! You're too"
+	line "strong!"
 	done
 
 BugCatcherDonAfterText:
-	text "我抓寶可夢的時候"
-	line "把精靈球"
-	cont "用完了。"
-	para "應該多買一些的……"
+	text "I ran out of #"
+	line "BALLS while I was"
+	cont "catching #MON."
+
+	para "I should've bought"
+	line "some more…"
 	done
 
 Route30YoungsterText_DirectionsToMrPokemonsHouse:
-	text "寶可夢爺爺的家？"
-	line "還要再往前一點。"
+	text "MR.#MON's"
+	line "house? It's a bit"
+	cont "farther ahead."
 	done
 
 Route30YoungsterText_EveryoneIsBattling:
-	text "大家都對戰得"
-	line "很開心！"
-	cont "你也來吧！"
+	text "Everyone's having"
+	line "fun battling!"
+	cont "You should too!"
 	done
 
 Route30CooltrainerFText:
-	text "我不是訓練家。"
-	para "不過只要跟訓練家"
-	line "對上眼，"
-	cont "就要準備對戰喔。"
+	text "I'm not a trainer."
+
+	para "But if you look"
+	line "one in the eyes,"
+	cont "prepare to battle."
 	done
 
 Route30SignText:
-	text "30號道路"
-	para "桔梗市－吉花市"
+	text "ROUTE 30"
+
+	para "VIOLET CITY -"
+	line "CHERRYGROVE CITY"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "寶可夢爺爺的家"
-	line "就在前面！"
+	text "MR.#MON'S HOUSE"
+	line "STRAIGHT AHEAD!"
 	done
 
 MrPokemonsHouseSignText:
-	text "寶可夢爺爺的家"
+	text "MR.#MON'S HOUSE"
 	done
 
 Route30TrainerTipsText:
-	text "訓練家小建議"
-	para "不可以偷別人的"
-	line "寶可夢！"
-	para "精靈球只能丟向"
-	line "野生寶可夢！"
+	text "TRAINER TIPS"
+
+	para "No stealing other"
+	line "people's #MON!"
+
+	para "# BALLS are to"
+	line "be thrown only at"
+	cont "wild #MON!"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
-	text "又輸了……"
-	line "你真強！"
-	para "喔對了，我差點"
-	line "忘了要給你這個。"
-	para "用它讓寶可夢"
-	line "變得更強吧！"
-	para "我也會變得"
-	line "更強的。"
+	text "I lost again…"
+	line "Gee, you're tough!"
+
+	para "Oh yeah, I almost"
+	line "forgot that I had"
+	cont "to give you this."
+
+	para "Use it to get even"
+	line "tougher, OK?"
+
+	para "I'm going to get"
+	line "tougher too."
 	done
 
 Route30_MapEvents:

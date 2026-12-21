@@ -149,43 +149,53 @@ Route33FruitTree:
 	fruittree FRUITTREE_ROUTE_33
 
 HikerAnthony2SeenText:
-	text "我穿過了隧道，"
-	line "可是我還有"
-	cont "很多力氣喔。"
+	text "I came through the"
+	line "tunnel, but I"
+
+	para "still have plenty"
+	line "of energy left."
 	done
 
 HikerAnthony2BeatenText:
-	text "哇！"
-	line "你比我還有活力！"
+	text "Whoa! You've got"
+	line "more zip than me!"
 	done
 
 HikerAnthony2AfterText:
-	text "我們登山男"
-	line "在山裡才最有精神。"
+	text "We HIKERS are at"
+	line "our best in the"
+	cont "mountains."
 	done
 
 HikerAnthonyDunsparceText:
-	text "嘿，你抓到"
-	line "土龍弟弟了嗎？"
-	para "我也抓到一隻。"
-	para "在亮的地方"
-	line "仔細看看，"
-	cont "牠的臉很好笑喔！"
+	text "Hey, did you get a"
+	line "DUNSPARCE?"
+
+	para "I caught one too."
+
+	para "Take a look at it"
+	line "in the light. It's"
+	cont "got a funny face!"
 	done
 
 Route33LassText:
-	text "呼、呼……"
-	para "我終於穿過"
-	line "那個洞窟了。"
-	para "它比我想像的"
-	line "還要大。"
-	para "我累得沒辦法"
-	line "全部探索完，"
-	cont "就先出來了。"
+	text "Pant, pant…"
+
+	para "I finally got"
+	line "through that cave."
+
+	para "It was much bigger"
+	line "than I'd expected."
+
+	para "I got too tired to"
+	line "explore the whole"
+
+	para "thing, so I came"
+	line "outside."
 	done
 
 Route33SignText:
-	text "33號道路"
+	text "ROUTE 33"
 	done
 
 Route33_MapEvents:

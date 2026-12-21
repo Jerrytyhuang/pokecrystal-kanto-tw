@@ -23,13 +23,13 @@ Route2G1HPUp:
 	itemball HP_UP
 
 Route2G1SignText:
-	text "2號道路"
-	para "常磐市　——"
-	line "尼比市"
+	text "ROUTE 2"
+	line "VIRIDIAN CITY -"
+	cont "PEWTER CITY"
 	done
 
 Route2G1DiglettsCaveSignText:
-	text "地鼠洞窟"
+	text "DIGLETT's CAVE"
 	done
 
 Route2Gen1_MapEvents:

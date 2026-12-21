@@ -340,7 +340,7 @@ Mobile_CopyDefaultNickname:
 	ret
 
 .DefaultNickname:
-	dname "?????", NAME_LENGTH_JAPANESE - 1
+	dname "？？？？？", NAME_LENGTH_JAPANESE - 1
 
 Mobile_CopyDefaultMail:
 	ld a, '@'

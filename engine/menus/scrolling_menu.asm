@@ -15,20 +15,10 @@ _InitScrollingMenu::
 
 _ScrollingMenu::
 .loop
-	ld a, [wMenuScrollPosition]
-	push af
 	call ScrollingMenuJoyAction
-	jr c, .exit_pop
-	jr nz, .no_zero
-	pop af
-	ld b, a
-	call .zero
+	jp c, .exit
+	call z, .zero
 	jr .loop
-.no_zero
-	pop af
-	jr .loop
-.exit_pop
-	pop bc
 
 .exit
 	call MenuClickSound
@@ -38,22 +28,10 @@ _ScrollingMenu::
 	ret
 
 .zero
-	ld a, [wMenuScrollPosition]
-	cp b
-	jr z, .cursor_only
 	call ScrollingMenu_InitDisplay
-	jr .transfer
-.cursor_only
-	call ScrollingMenu_InitCursorOnly
-.transfer
 	ld a, 1
 	ldh [hBGMapMode], a
-	ldh a, [hCGB]
-	and a
-	ld c, 1
-	jr nz, .delay
 	ld c, 3
-.delay
 	call DelayFrames
 	xor a
 	ldh [hBGMapMode], a
@@ -62,9 +40,6 @@ _ScrollingMenu::
 ScrollingMenu_InitDisplay:
 	xor a
 	ldh [hBGMapMode], a
-	ld [wTWScanOK], a
-	inc a
-	ld [wTWScanUse], a
 	ld hl, wOptions
 	ld a, [hl]
 	push af
@@ -74,26 +49,6 @@ ScrollingMenu_InitDisplay:
 	call ScrollingMenu_CheckCallFunction3
 	pop af
 	ld [wOptions], a
-	xor a
-	ld [wTWScanUse], a
-	ret
-
-ScrollingMenu_InitCursorOnly:
-	xor a
-	ldh [hBGMapMode], a
-	ld [wTWScanOK], a
-	inc a
-	ld [wTWScanUse], a
-	ld hl, wOptions
-	ld a, [hl]
-	push af
-	set NO_TEXT_SCROLL, [hl]
-	call ScrollingMenu_PlaceCursor
-	call ScrollingMenu_CheckCallFunction3
-	pop af
-	ld [wOptions], a
-	xor a
-	ld [wTWScanUse], a
 	ret
 
 ScrollingMenuJoyAction:
@@ -451,7 +406,7 @@ ScrollingMenu_UpdateDisplay:
 	ret
 
 .CancelString
-	db "取消@"
+	db "CANCEL@"
 
 .call_function
 	ld d, h

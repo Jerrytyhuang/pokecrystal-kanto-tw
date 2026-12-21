@@ -147,202 +147,223 @@ TrainerCeladonGymG1CooltrainerF:
 
 
 TrainerCeladonGymG1LassASeenText:
-	text "喂！"
-	para "這裡不准你進來！"
+	text "Hey!"
+	para "You are not"
+	line "allowed in here!"
 	done
 
 TrainerCeladonGymG1LassABeatenText:
-	text "你太"
-	line "粗魯了！"
+	text "You're too rough!"
 	done
 
 TrainerCeladonGymG1LassAAfterText:
-	text "呸！"
-	line "真希望莉佳"
-	cont "把你打得落花流水！"
+	text "Bleaah! I hope"
+	line "ERIKA wipes you"
+	cont "out!"
 	done
 
 TrainerCeladonGymG1BeautyASeenText:
-	text "我正覺得無聊呢。"
+	text "I was getting"
+	line "bored."
 	done
 
 TrainerCeladonGymG1BeautyABeatenText:
-	text "我的"
-	line "妝啦！"
+	text "My makeup!"
 	done
 
 TrainerCeladonGymG1BeautyAAfterText:
-	text "草屬性寶可夢"
-	line "對水屬性很強！"
-	para "對岩石和地面屬性的"
-	line "寶可夢也很有優勢！"
+	text "Grass-type #MON"
+	line "are tough against"
+	cont "the water-type!"
+	para "They also have an"
+	line "edge on rock and"
+	cont "ground #MON!"
 	done
 
 TrainerCeladonGymG1PicnickerSeenText:
-	text "你該不會就是"
-	line "那個偷窺狂吧？"
+	text "Aren't you the"
+	line "peeping Tom?"
 	done
 
 TrainerCeladonGymG1PicnickerBeatenText:
-	text "嚇死"
-	line "我了！"
+	text "I'm in shock!"
 	done
 
 TrainerCeladonGymG1PicnickerAfterText:
-	text "喔，你不是來偷看的"
-	line "？"
-	cont "這裡常有人來偷看！"
+	text "Oh, you weren't"
+	line "peeping? We get a"
+	cont "lot of gawkers!"
 	done
 
 TrainerCeladonGymG1BeautyBSeenText:
-	text "看看我的"
-	line "草屬性寶可夢！"
-	para "牠們好容易養喔！"
+	text "Look at my grass"
+	line "#MON!"
+	para "They're so easy to"
+	line "raise!"
 	done
 
 TrainerCeladonGymG1BeautyBBeatenText:
-	text "不要！"
+	text "No!"
 	done
 
 TrainerCeladonGymG1BeautyBAfterText:
-	text "我們道館"
-	line "只用草屬性寶可夢！"
-	para "我們也用牠們"
-	line "來插花喔！"
+	text "We only use"
+	line "grass-type #MON"
+	cont "at our GYM!"
+	para "We also use them"
+	line "for making flower"
+	cont "arrangements!"
 	done
 
 TrainerCeladonGymG1LassBSeenText:
-	text "不准帶蟲屬性或"
-	line "火屬性的寶可夢"
-	cont "進來這裡！"
+	text "Don't bring any"
+	line "bugs or fire"
+	cont "#MON in here!"
 	done
 
 TrainerCeladonGymG1LassBBeatenText:
-	text "啊！"
-	line "是你！"
+	text "Oh! You!"
 	done
 
 TrainerCeladonGymG1LassBAfterText:
-	text "我們的館主莉佳"
-	line "雖然很文靜，"
-	cont "實力卻非常堅強！"
+	text "Our LEADER, ERIKA,"
+	line "might be quiet,"
+	cont "but she's also"
+	cont "very skilled!"
 	done
 
 TrainerCeladonGymG1BeautyCSeenText:
-	text "很高興認識你。"
-	line "我的興趣是"
-	cont "培育寶可夢。"
+	text "Pleased to meet"
+	line "you. My hobby is"
+	cont "#MON training."
 	done
 
 TrainerCeladonGymG1BeautyCBeatenText:
-	text "哎呀！"
-	line "真了不起！"
+	text "Oh! Splendid!"
 	done
 
 TrainerCeladonGymG1BeautyCAfterText:
-	text "我快要去相親了，"
-	line "得好好學習"
-	cont "怎麼有禮貌才行。"
+	text "I have a blind"
+	line "date coming up. I"
+	cont "have to learn to"
+	cont "be polite."
 	done
 
 TrainerCeladonGymG1CooltrainerFSeenText:
-	text "歡迎來到"
-	line "玉虹道館！"
-	para "你可別小看"
-	line "女孩子的力量！"
+	text "Welcome to CELADON"
+	line "GYM!"
+	para "You better not"
+	line "underestimate girl"
+	cont "power!"
 	done
 
 TrainerCeladonGymG1CooltrainerFBeatenText:
-	text "哎呀！"
-	line "輸了！"
+	text "Oh! Beaten!"
 	done
 
 TrainerCeladonGymG1CooltrainerFAfterText:
-	text "我今天沒有帶"
-	line "最強的寶可夢來！"
-	para "下次走著瞧！"
+	text "I didn't bring my"
+	line "best #MON!"
+	para "Wait 'til next"
+	line "time!"
 	done
 
 CeladonGymG1ErikaIntroText:
-	text "你好。"
-	line "天氣真好呢，"
-	cont "好舒服喔。"
-	para "……哎呀……"
-	line "我好像打瞌睡了。"
-	cont "歡迎光臨。"
-	para "我叫莉佳，"
-	line "是玉虹道館的館主。"
-	para "我在教授插花的藝術"
-	line "。"
-	cont "我的寶可夢都是"
-	cont "草屬性的。"
-	para "啊，抱歉，"
-	line "我不知道你是想"
-	cont "向我挑戰。"
-	para "好吧，"
-	line "但我是不會輸的。"
+	text "Hello. Lovely"
+	line "weather isn't it?"
+	cont "It's so pleasant."
+	para "...Oh dear... I"
+	line "must have dozed"
+	cont "off. Welcome."
+	para "My name is ERIKA."
+	line "I am the LEADER of"
+	cont "CELADON GYM."
+	para "I teach the art of"
+	line "flower arranging."
+	cont "My #MON are of"
+	cont "the grass-type."
+	para "Oh, I'm sorry, I"
+	line "had no idea that"
+	cont "you wished to"
+	cont "challenge me."
+	para "Very well, but I"
+	line "shall not lose."
 	done
 
 CeladonGymG1ErikaWinText:
-	text "哎呀！"
-	line "我認輸了。"
-	para "你真的非常強。"
-	para "我必須頒給你"
-	line "彩虹徽章。"
+	text "Oh! I concede"
+	line "defeat."
+	para "You are remarkably"
+	line "strong."
+	para "I must confer you"
+	line "the RAINBOWBADGE."
 	prompt
 
 CeladonGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "彩虹徽章！"
+	text "<PLAYER> received"
+	line "the RAINBOWBADGE!"
 	done
 
 CeladonGymG1BadgeInfoText:
-	text "有了彩虹徽章，"
-	line "等級５０以下的"
-	cont "寶可夢都會聽話。"
-	para "也能在對戰以外"
-	line "使用怪力。"
-	para "這個也請你收下。"
+	text "The RAINBOWBADGE"
+	line "will make #MON"
+	cont "up to L50 obey."
+	para "It also allows"
+	line "#MON to use"
+	cont "STRENGTH outside"
+	cont "of battle."
+	para "Please also take"
+	line "this with you."
 	done
 
 CeladonGymG1TMExplanationText:
-	text "學習器２１是遷怒。"
-	para "寶可夢越不親近你，"
-	line "威力就越大。"
+	text "TM21 contains"
+	line "FRUSTRATION."
+	para "The less your"
+	line "#MON likes you,"
+	cont "the stronger it"
+	cont "gets!"
 	done
 
 CeladonGymG1NoRoomText:
-	text "你應該先騰出"
-	line "一些空間。"
+	text "You should make"
+	line "room for this."
 	done
 
 CeladonGymG1AdviceText:
-	text "你在收集寶可夢嗎？"
-	line "真令人佩服。"
-	para "如果寶可夢不漂亮，"
-	line "我是不會收集的。"
+	text "You are cataloging"
+	line "#MON? I must"
+	cont "say I'm impressed."
+	para "I would never"
+	line "collect #MON if"
+	cont "they were"
+	cont "unattractive."
 	done
 
 CeladonGymG1RematchAskText:
-	text "你好，又見面了。"
-	para "我的寶可夢"
-	line "也長得更強壯了。"
-	para "要再比一場嗎？"
+	text "Hello, we meet"
+	line "again."
+	para "My #MON have"
+	line "grown stronger"
+	cont "too."
+	para "Shall we battle"
+	line "again?"
 	done
 
 CeladonGymG1RematchAcceptText:
-	text "那麼，"
-	line "請多指教。"
+	text "Very well, let us"
+	line "begin."
 	done
 
 CeladonGymG1RematchWinText:
-	text "你果然很強呢。"
+	text "You are truly"
+	line "strong."
 	prompt
 
 CeladonGymG1RematchAfterText:
-	text "和你對戰"
-	line "真是愉快。"
-	cont "歡迎隨時再來。"
+	text "That was a lovely"
+	line "battle. Please"
+	cont "come by anytime."
 	done
 CeladonGymGen1_MapEvents:
 	db 0, 0 ; filler

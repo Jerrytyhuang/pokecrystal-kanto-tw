@@ -1,10 +1,10 @@
-	db "火焰@" ; species name
-	dw 20, 600 ; height (dm), weight (hg)
+	db "FLAME@" ; species name
+	dw 607, 1320 ; height, weight
 
-	db   "傳說中的鳥寶可夢。"
-	next "據說每當春天來臨"
-	next "的季節，"
+	db   "Legendary bird"
+	next "#MON. It is"
+	next "said to migrate"
 
-	page "牠就會伴隨著"
-	next "溫暖的春風一起"
-	next "從南方遷徙而來。@"
+	page "from the south"
+	next "along with the"
+	next "spring.@"

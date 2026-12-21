@@ -235,148 +235,160 @@ GameCornerG1PosterScript:
 
 
 GameCornerG1OutOfOrderScriptText:
-	text "故障中"
-	line "暫停營業"
+	text "Out of order."
+	line "This is broken."
 	done
 
 GameCornerG1OutToLunchScriptText:
-	text "午休中"
-	line "這台有人坐了"
+	text "Out to lunch."
+	line "This is reserved."
 	done
 
 GameCornerG1SomeonesKeysScriptText:
-	text "有人把鑰匙"
-	line "忘在這裡了！"
+	text "Someone's keys!"
+	line "They'll be back."
 	done
 
 GameCornerG1Beauty1ScriptText:
-	text "歡迎光臨！"
-	para "代幣可以在隔壁"
-	line "換成很棒的獎品喔。"
+	text "Welcome!"
+	para "You can exchange"
+	line "your coins for"
+	cont "fabulous prizes"
+	cont "next door."
 	done
 
 GameCornerG1Man1ScriptText:
-	text "小聲點。"
-	para "聽說這裡是"
-	line "火箭隊在經營的。"
+	text "Keep this quiet."
+	para "It's rumored that"
+	line "this place is run"
+	cont "by TEAM ROCKET."
 	done
 
 GameCornerG1Beauty2ScriptText:
-	text "我覺得每台機器的"
-	line "中獎機率都不一樣。"
+	text "I think these"
+	line "machines have"
+	cont "different odds."
 	done
 
 GameCornerG1WomanScriptText:
-	text "我玩得好開心喔！"
+	text "I'm having a"
+	line "blast!"
 	done
 
 GameCornerG1GamblerScriptText:
-	text "賭博好可怕！"
-	line "一不小心就會上癮！"
+	text "Gamble safely!"
+	line "It's easy to get"
+	cont "hooked!"
 	done
 
 GameCornerG1GymGuideText:
-	text "喂！"
-	para "未來的冠軍，"
-	line "你還有更重要的事"
-	cont "要做吧！"
-	para "玉虹道館的館主"
-	line "是莉佳！"
-	cont "她使用草屬性寶可夢"
-	cont "！"
-	para "她看起來很溫柔，"
-	line "可別被騙了！"
+	text "Hey!"
+	para "You have better"
+	line "things to do,"
+	cont "champ in making!"
+	para "CELADON GYM's"
+	line "LEADER is ERIKA!"
+	cont "She uses grass-"
+	cont "type #MON!"
+	para "She might appear"
+	line "docile, but don't"
+	cont "be fooled!"
 	done
 
 GameCornerG1GymGuideWonText:
-	text "這裡可以用代幣"
-	line "換到稀有的寶可夢。"
-	para "可是我就是"
-	line "一直贏不了！"
+	text "They offer rare"
+	line "#MON that can"
+	cont "be exchanged for"
+	cont "your coins."
+	para "But, I just can't"
+	line "seem to win!"
 	done
 
 GameCornerG1Guru1AskText:
-	text "小朋友，"
-	line "你想玩嗎？"
+	text "Kid, do you want"
+	line "to play?"
 	done
 
 GameCornerG1Got10Text:
-	text "<PLAYER>得到了"
-	line "１０枚代幣！"
+	text "<PLAYER> received"
+	line "10 coins!"
 	done
 
 GameCornerG1DontNeedText:
-	text "你不需要"
-	line "我的代幣嘛！"
+	text "You don't need my"
+	line "coins!"
 	done
 
 GameCornerG1Guru1AfterText:
-	text "輸贏總是"
-	line "來來去去的。"
+	text "Wins seem to come"
+	line "and go."
 	done
 
 GameCornerG1Man2AskText:
-	text "怎麼啦？"
-	line "想要一些代幣嗎？"
+	text "What's up?"
+	line "Want some coins?"
 	done
 
 GameCornerG1Got20Text:
-	text "<PLAYER>得到了"
-	line "２０枚代幣！"
+	text "<PLAYER> received"
+	line "20 coins!"
 	done
 
 GameCornerG1LotsOfCoinsText:
-	text "你已經有"
-	line "很多代幣了！"
+	text "You have lots of"
+	line "coins!"
 	done
 
 GameCornerG1Man2AfterText:
-	text "可惡！我想要的"
-	line "寶可夢還差好多"
-	cont "代幣才能換！"
+	text "Darn! I need more"
+	line "coins for the"
+	cont "#MON I want!"
 	done
 
 GameCornerG1Guru2AskText:
-	text "喂，幹嘛？"
-	line "你害我分心了！"
-	cont "代幣給你，快走開！"
+	text "Hey, what? You're"
+	line "throwing me off!"
+	cont "Here are some"
+	cont "coins, shoo!"
 	done
 
 GameCornerG1OwnCoinsText:
-	text "你自己就有"
-	line "代幣了嘛！"
+	text "You've got your"
+	line "own coins!"
 	done
 
 GameCornerG1Guru2AfterText:
-	text "訣竅就是"
-	line "要仔細看轉輪！"
+	text "The trick is to"
+	line "watch the reels"
+	cont "closely!"
 	done
 
 GameCornerG1NoCoinCaseText:
-	text "你沒有代幣盒嘛！"
+	text "You forgot the"
+	line "COIN CASE!"
 	done
 
 GameCornerG1RocketSeenText:
-	text "我在看守這張海報！"
-	line "快滾，不然有你好看"
-	cont "！"
+	text "I'm guarding this"
+	line "poster!"
+	cont "Go away, or else!"
 	done
 
 GameCornerG1RocketBeatenText:
-	text "可惡！"
+	text "Dang!"
 	prompt
 
 GameCornerG1RocketAfterText:
-	text "我們的基地可能會"
-	line "被發現！我得趕快"
-	cont "去報告老大！"
+	text "Our hideout might"
+	line "be discovered! I"
+	cont "better tell BOSS!"
 	done
 
 GameCornerG1SwitchText:
-	text "咦！"
-	para "海報後面"
-	line "有個開關！？"
-	cont "按下去吧！"
+	text "Hey!"
+	para "A switch behind"
+	line "the poster!?"
+	cont "Let's push it!"
 	done
 GameCornerGen1_MapEvents:
 	db 0, 0 ; filler

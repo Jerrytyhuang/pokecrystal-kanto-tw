@@ -449,182 +449,229 @@ KurtsHouseKurtGoAroundPlayerThenExitHouseMovement:
 	step_end
 
 KurtsHouseKurtMakingBallsMustWaitText:
-	text "嗯？你是誰？"
-	para "<PLAYER>啊？"
-	line "你要我幫你"
-	cont "做球嗎？"
-	para "抱歉，那得"
-	line "等一等了。"
-	para "你知道火箭隊嗎？"
-	line "啊，沒關係，"
-	cont "我還是告訴你吧。"
-	para "火箭隊是利用"
-	line "寶可夢做壞事的"
-	cont "邪惡組織。"
-	para "他們應該在三年前"
-	line "就解散了才對。"
-	para "總之，他們現在"
-	line "在井裡切下"
-	cont "呆呆獸的尾巴"
-	cont "拿去賣！"
-	para "所以我要去"
-	line "好好教訓他們！"
-	para "撐著點，呆呆獸！"
-	line "鋼鐵爺爺"
-	cont "這就來救你們了！"
+	text "Hm? Who are you?"
+
+	para "<PLAYER>, eh? You"
+	line "want me to make"
+	cont "some BALLS?"
+
+	para "Sorry, but that'll"
+	line "have to wait."
+
+	para "Do you know TEAM"
+	line "ROCKET? Ah, don't"
+
+	para "worry. I'll tell"
+	line "you anyhow."
+
+	para "TEAM ROCKET's an"
+	line "evil gang that"
+
+	para "uses #MON for"
+	line "their dirty work."
+
+	para "They're supposed"
+	line "to have disbanded"
+	cont "three years ago."
+
+	para "Anyway, they're at"
+	line "the WELL, cutting"
+
+	para "off SLOWPOKETAILS"
+	line "for sale!"
+
+	para "So I'm going to"
+	line "go give them a"
+	cont "lesson in pain!"
+
+	para "Hang on, SLOWPOKE!"
+	line "Old KURT is on his"
+	cont "way!"
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
-	text "鋼鐵：嗨，<PLAYER>"
-	line "！"
-	para "你在井裡的表現"
-	line "真像個英雄。"
-	para "我欣賞你！"
-	para "能幫你這樣的"
-	line "訓練家做球，"
-	cont "是我的榮幸。"
-	para "我現在只有這個，"
-	line "你收下吧。"
+	text "KURT: Hi, <PLAYER>!"
+
+	para "You handled your-"
+	line "self like a real"
+	cont "hero at the WELL."
+
+	para "I like your style!"
+
+	para "I would be honored"
+	line "to make BALLS for"
+
+	para "a trainer like"
+	line "you."
+
+	para "This is all I have"
+	line "now, but take it."
 	done
 
 KurtsHouseKurtBallsFromApricornsText:
-	text "鋼鐵：我用球果"
-	line "做球。"
-	para "你從樹上採球果"
-	line "拿來給我，"
-	para "我就幫你"
-	line "做成球。"
+	text "KURT: I make BALLS"
+	line "from APRICORNS."
+
+	para "Collect them from"
+	line "trees and bring"
+	cont "'em to me."
+
+	para "I'll make BALLS"
+	line "out of them."
 	done
 
 KurtsHouseKurtAskYouHaveAnApricornText:
-	text "鋼鐵：你有球果"
-	line "要給我嗎？"
-	para "好！我把它"
-	line "做成球。"
+	text "KURT: You have an"
+	line "APRICORN for me?"
+
+	para "Fine! I'll turn it"
+	line "into a BALL."
 	done
 
 KurtsHouseKurtItWillTakeADayText:
-	text "鋼鐵：做一顆球"
-	line "要花一天的時間。"
-	cont "你晚點再來拿吧。"
+	text "KURT: It'll take a"
+	line "day to make you a"
+
+	para "BALL. Come back"
+	line "for it later."
 	done
 
 KurtsHouseKurtThatsALetdownText:
-	text "鋼鐵：哦……"
-	line "真令人失望。"
+	text "KURT: Oh…"
+	line "That's a letdown."
 	done
 
 KurtsHouseKurtDontBotherMeText:
-	text "鋼鐵：我在工作！"
-	line "別吵我！"
+	text "KURT: I'm working!"
+	line "Don't bother me!"
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "鋼鐵：啊，<PLAYER>"
-	line "！"
-	cont "你的球剛做好。"
-	cont "拿去吧！"
+	text "KURT: Ah, <PLAYER>!"
+	line "I just finished"
+	cont "your BALL. Here!"
 	done
 
 KurtsHouseKurtTurnedOutGreatText:
-	text "鋼鐵：做得很成功。"
-	para "用它來抓"
-	line "寶可夢看看吧。"
+	text "KURT: That turned"
+	line "out great."
+
+	para "Try catching"
+	line "#MON with it."
 	done
 
 KurtsHouseKurtGranddaughterHelpingWorkFasterText:
-	text "鋼鐵：現在有孫女"
-	line "幫忙，我做得"
-	cont "快多了。"
+	text "KURT: Now that my"
+	line "granddaughter is"
+
+	para "helping me, I can"
+	line "work much faster."
 	done
 
 KurtsHouseKurtWhatIsThatText:
-	text "這、這是什麼？"
-	para "我從來沒見過。"
-	para "看起來很像"
-	line "寶貝球，"
-	para "可是好像又是"
-	line "別的東西。"
-	para "我來幫你"
-	line "檢查一下。"
+	text "Wh-what is that?"
+
+	para "I've never seen"
+	line "one before."
+
+	para "It looks a lot"
+	line "like a # BALL,"
+
+	para "but it appears to"
+	line "be something else."
+
+	para "Let me check it"
+	line "for you."
 	done
 
 KurtsHouseKurtImCheckingItNowText:
-	text "我正在檢查。"
+	text "I'm checking it"
+	line "now."
 	done
 
 KurtsHouseKurtAhHaISeeText:
-	text "啊哈！原來如此！"
-	line "所以說……"
+	text "Ah-ha! I see!"
+	line "So…"
 	done
 
 KurtsHouseKurtThisBallStartedToShakeText:
-	text "<PLAYER>！"
-	para "我在檢查的時候，"
-	line "這顆球開始"
-	cont "搖動了。"
-	para "這裡面一定"
-	line "有什麼！"
+	text "<PLAYER>!"
+
+	para "This BALL started"
+	line "to shake while I"
+	cont "was checking it."
+
+	para "There must be"
+	line "something to this!"
 	done
 
 KurtsGranddaughterSlowpokeGoneText:
-	text "呆呆獸都不見了……"
-	line "是被壞人"
-	cont "帶走了嗎？"
+	text "The SLOWPOKE are"
+	line "gone… Were they"
+
+	para "taken away by bad"
+	line "people?"
 	done
 
 KurtsGranddaughterLonelyText:
-	text "爺爺不在……"
-	line "我好寂寞……"
+	text "Grandpa's gone…"
+	line "I'm so lonely…"
 	done
 
 KurtsGranddaughterSlowpokeBackText:
-	text "爸爸送我的呆呆獸"
-	line "回來了！"
-	cont "牠的尾巴也"
-	cont "重新長出來了！"
+	text "The SLOWPOKE my"
+	line "dad gave me came"
+
+	para "back! Its TAIL is"
+	line "growing back too!"
 	done
 
 KurtsGranddaughterDadText:
-	text "爸爸在西爾佛公司"
-	line "研究寶貝球。"
-	para "我要和爺爺"
-	line "還有呆呆獸"
-	cont "一起看家。"
+	text "Dad works at SILPH"
+	line "where he studies"
+	cont "# BALLS."
+
+	para "I have to stay"
+	line "home with Grandpa"
+	cont "and SLOWPOKE."
 	done
 
 KurtsGranddaughterHelpText:
-	text "我現在可以"
-	line "幫爺爺的忙了！"
-	para "我們會幫你做"
-	line "好球的，"
-	cont "請等一下喔！"
+	text "I get to help"
+	line "Grandpa now!"
+
+	para "We'll make good"
+	line "BALLS for you, so"
+	cont "please wait!"
 	done
 
 KurtsGranddaughterFunText:
-	text "做球好好玩！"
+	text "It's fun to make"
+	line "BALLS!"
 	done
 
 KurtsGranddaughterGSBallText:
-	text "爺爺現在正在"
-	line "檢查一顆球。"
-	para "所以我在等他"
-	line "弄完。"
+	text "Grandpa's checking"
+	line "a BALL right now."
+
+	para "So I'm waiting"
+	line "till he's done."
 	done
 
 KurtsHouseSlowpokeText:
-	text "呆呆獸：……"
-	line "呵欠？"
+	text "SLOWPOKE: …"
+	line "Yawn?"
 	done
 
 KurtsHouseOakPhotoText:
-	text "……年輕時的"
-	line "大木博士？"
+	text "…A young PROF."
+	line "OAK?"
 	done
 
 KurtsHouseCelebiStatueText:
-	text "這是森林守護神的"
-	line "雕像。"
+	text "It's a statue of"
+	line "the forest's pro-"
+	cont "tector."
 	done
 
 KurtsHouse_MapEvents:

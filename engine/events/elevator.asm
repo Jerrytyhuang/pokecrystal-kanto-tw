@@ -149,20 +149,19 @@ Elevator_GetCurrentFloorText:
 	set NO_TEXT_SCROLL, [hl]
 	hlcoord 0, 0
 	ld b, 4
-	ld c, 9 ; Kanto TW: 4 full-width cells
+	ld c, 8
 	call Textbox
-	hlcoord 1, 1 ; Kanto TW: 12px glyphs span two tile rows
+	hlcoord 1, 2
 	ld de, Elevator_CurrentFloorText
 	call PlaceString
-	hlcoord 3, 3 ; Kanto TW
+	hlcoord 4, 4
 	call Elevator_GetCurrentFloorString
-	call WaitBGMap ; Kanto TW: push the whole box before the menu opens
 	pop af
 	ld [wOptions], a
 	ret
 
 Elevator_CurrentFloorText:
-	db "目前樓層@" ; Kanto TW (CJK and ASCII both take 2 tiles)
+	db "Now on:@"
 
 Elevator_GetCurrentFloorString:
 	push hl
@@ -178,7 +177,7 @@ Elevator_GetCurrentFloorString:
 
 Elevator_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 11, 1, 19, 9 ; Kanto TW: 3 full-width cells ("10樓")
+	menu_coords 12, 1, 18, 9
 	dw Elevator_MenuData
 	db 1 ; default option
 

@@ -1,1096 +1,1108 @@
 BattleText:: ; used only for BANK(BattleText)
 
 BattleText_PlayerPickedUpPayDayMoney:
-	text "<PLAYER>撿到了"
-	line "@"
+	text "<PLAYER> picked up"
+	line "¥@"
 	text_decimal wPayDayMoney, 3, 6
-	text "元！"
+	text "!"
 	prompt
 
 WildPokemonAppearedText:
-	text "野生的@"
+	text "Wild @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "出現了！"
+	line "appeared!"
 	prompt
 
 HookedPokemonAttackedText:
-	text "上鉤的@"
+	text "The hooked"
+	line "@"
 	text_ram wEnemyMonNickname
 	text_start
-	line "發動了攻擊！"
+	cont "attacked!"
 	prompt
 
 PokemonFellFromTreeText:
 	text_ram wEnemyMonNickname
-	text_start
-	line "從樹上掉下來了！"
+	text " fell"
+	line "out of the tree!"
 	prompt
 
 WildCelebiAppearedText:
-	text "野生的@"
+	text "Wild @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "出現了！"
+	line "appeared!"
 	prompt
 
 WantsToBattleText::
 	text "<ENEMY>"
-	line "想要對戰！"
+	line "wants to battle!"
 	prompt
 
 BattleText_WildFled:
-	text "野生的@"
+	text "Wild @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "逃走了！"
+	line "fled!"
 	prompt
 
 BattleText_EnemyFled:
-	text "對方的@"
+	text "Enemy @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "逃走了！"
+	line "fled!"
 	prompt
 
 HurtByPoisonText:
 	text "<USER>"
-	line "受到了毒的傷害！"
+	line "is hurt by poison!"
 	prompt
 
 HurtByBurnText:
-	text "<USER>"
-	line "受到了灼傷的傷害！"
+	text "<USER>'s"
+	line "hurt by its burn!"
 	prompt
 
 LeechSeedSapsText:
-	text "寄生種子吸取了"
-	line "<USER>的"
-	cont "體力！"
+	text "LEECH SEED saps"
+	line "<USER>!"
 	prompt
 
 HasANightmareText:
 	text "<USER>"
-	line "正在做惡夢！"
+	line "has a NIGHTMARE!"
 	prompt
 
 HurtByCurseText:
-	text "<USER>"
-	line "受到了詛咒！"
+	text "<USER>'s"
+	line "hurt by the CURSE!"
 	prompt
 
 SandstormHitsText:
-	text "沙暴襲擊了"
-	line "<USER>！"
+	text "The SANDSTORM hits"
+	line "<USER>!"
 	prompt
 
 PerishCountText:
-	text "<USER>的"
-	line "滅亡倒數：@"
+	text "<USER>'s"
+	line "PERISH count is @"
 	text_decimal wTextDecimalByte, 1, 1
-	text "！"
+	text "!"
 	prompt
 
 BattleText_TargetRecoveredWithItem:
 	text "<TARGET>"
-	line "用@"
+	line "recovered with"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "回復了！"
+	text "."
 	prompt
 
 BattleText_UserRecoveredPPUsing:
 	text "<USER>"
-	line "用@"
+	line "recovered PP using"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "回復了ＰＰ！"
+	text "."
 	prompt
 
 BattleText_TargetWasHitByFutureSight:
 	text "<TARGET>"
-	line "受到了預知未來的"
-	cont "攻擊！"
+	line "was hit by FUTURE"
+	cont "SIGHT!"
 	prompt
 
 BattleText_SafeguardFaded:
-	text "<USER>的"
-	line "神秘守護消失了！"
+	text "<USER>'s"
+	line "SAFEGUARD faded!"
 	prompt
 
 BattleText_MonsLightScreenFell:
 	text_ram wStringBuffer1
-	text "寶可夢的"
-	line "光牆消失了！"
+	text " #MON's"
+	line "LIGHT SCREEN fell!"
 	prompt
 
 BattleText_MonsReflectFaded:
 	text_ram wStringBuffer1
-	text "寶可夢的"
-	line "反射壁消失了！"
+	text " #MON's"
+	line "REFLECT faded!"
 	prompt
 
 BattleText_RainContinuesToFall:
-	text "雨繼續下著。"
+	text "Rain continues to"
+	line "fall."
 	prompt
 
 BattleText_TheSunlightIsStrong:
-	text "陽光很強烈。"
+	text "The sunlight is"
+	line "strong."
 	prompt
 
 BattleText_TheSandstormRages:
-	text "沙暴正在肆虐。"
+	text "The SANDSTORM"
+	line "rages."
 	prompt
 
 BattleText_TheRainStopped:
-	text "雨停了。"
+	text "The rain stopped."
 	prompt
 
 BattleText_TheSunlightFaded:
-	text "陽光變弱了。"
+	text "The sunlight"
+	line "faded."
 	prompt
 
 BattleText_TheSandstormSubsided:
-	text "沙暴停止了。"
+	text "The SANDSTORM"
+	line "subsided."
 	prompt
 
 BattleText_EnemyMonFainted:
-	text "對方的@"
+	text "Enemy @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "倒下了！"
+	line "fainted!"
 	prompt
 
 GotMoneyForWinningText:
-	text "<PLAYER>贏得了"
-	line "@"
+	text "<PLAYER> got ¥@"
 	text_decimal wBattleReward, 3, 6
-	text "元！"
+	text_start
+	line "for winning!"
 	prompt
 
 BattleText_EnemyWasDefeated:
-	text "打倒了"
-	line "<ENEMY>！"
+	text "<ENEMY>"
+	line "was defeated!"
 	prompt
 
 TiedAgainstText:
-	text "<ENEMY>"
-	line "與你打成平手！"
+	text "Tied against"
+	line "<ENEMY>!"
 	prompt
 
 SentSomeToMomText:
-	text "<PLAYER>贏得了"
-	line "@"
+	text "<PLAYER> got ¥@"
 	text_decimal wBattleReward, 3, 6
-	text "元！"
-	cont "存了一些給媽媽！"
+	text_start
+	line "for winning!"
+	cont "Sent some to MOM!"
 	prompt
 
 SentHalfToMomText:
-	text "存了一半給媽媽！"
+	text "Sent half to MOM!"
 	prompt
 
 SentAllToMomText:
-	text "全部存給媽媽了！"
+	text "Sent all to MOM!"
 	prompt
 
 UnusedRivalLossText: ; unreferenced
-	text "<RIVAL>：咦？"
-	line "早知道就選你的"
-	cont "寶可夢！"
+	text "<RIVAL>: Huh? I"
+	line "should've chosen"
+	cont "your #MON!"
 	prompt
 
 BattleText_MonFainted:
 	text_ram wBattleMonNickname
 	text_start
-	line "倒下了！"
+	line "fainted!"
 	prompt
 
 BattleText_UseNextMon:
-	text "要派出下一隻"
-	line "寶可夢嗎？"
+	text "Use next #MON?"
 	done
 
 UnusedRivalWinText: ; unreferenced
-	text "<RIVAL>：太好了！"
-	line "我果然選對了"
-	cont "寶可夢！"
+	text "<RIVAL>: Yes!"
+	line "I guess I chose a"
+	cont "good #MON!"
 	prompt
 
 LostAgainstText:
-	text "輸給了"
-	line "<ENEMY>！"
+	text "Lost against"
+	line "<ENEMY>!"
 	prompt
 
 BattleText_EnemyIsAboutToUseWillPlayerChangeMon:
 	text "<ENEMY>"
-	line "即將派出"
+	line "is about to use"
 	cont "@"
 	text_ram wEnemyMonNickname
-	text "。"
-	para "<PLAYER>要換"
-	line "寶可夢嗎？"
+	text "."
+
+	para "Will <PLAYER>"
+	line "change #MON?"
 	done
 
 BattleText_EnemySentOut:
 	text "<ENEMY>"
-	line "派出了"
+	line "sent out"
 	cont "@"
 	text_ram wEnemyMonNickname
-	text "！"
+	text "!"
 	done
 
 BattleText_TheresNoWillToBattle:
-	text "已經沒有戰鬥的"
-	line "意志了！"
+	text "There's no will to"
+	line "battle!"
 	prompt
 
 BattleText_AnEGGCantBattle:
-	text "蛋不能戰鬥！"
+	text "An EGG can't"
+	line "battle!"
 	prompt
 
 BattleText_CantEscape2:
-	text "逃不掉！"
+	text "Can't escape!"
 	prompt
 
 BattleText_TheresNoEscapeFromTrainerBattle:
-	text "不行！不能從"
-	line "訓練家對戰中"
-	cont "逃走！"
+	text "No! There's no"
+	line "running from a"
+	cont "trainer battle!"
 	prompt
 
 BattleText_GotAwaySafely:
-	text "順利逃走了！"
+	text "Got away safely!"
 	prompt
 
 BattleText_UserFledUsingAStringBuffer1:
 	text "<USER>"
-	line "用@"
+	line "fled using a"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "逃走了！"
+	text "!"
 	prompt
 
 BattleText_CantEscape:
-	text "逃不掉！"
+	text "Can't escape!"
 	prompt
 
 BattleText_UserHurtBySpikes:
-	text "<USER>"
-	line "受到了撒菱的傷害！"
+	text "<USER>'s"
+	line "hurt by SPIKES!"
 	prompt
 
 RecoveredUsingText:
 	text "<TARGET>"
-	line "用@"
+	line "recovered using a"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "回復了！"
+	text "!"
 	prompt
 
 BattleText_UsersStringBuffer1Activated:
-	text "<USER>的"
+	text "<USER>'s"
 	line "@"
 	text_ram wStringBuffer1
 	text_start
-	cont "發揮了效果！"
+	cont "activated!"
 	prompt
 
 BattleText_ItemsCantBeUsedHere:
-	text "這裡不能"
-	line "使用道具。"
+	text "Items can't be"
+	line "used here."
 	prompt
 
 BattleText_MonIsAlreadyOut:
 	text_ram wBattleMonNickname
 	text_start
-	line "已經在場上了。"
+	line "is already out."
 	prompt
 
 BattleText_MonCantBeRecalled:
 	text_ram wBattleMonNickname
 	text_start
-	line "無法收回來！"
+	line "can't be recalled!"
 	prompt
 
 BattleText_TheresNoPPLeftForThisMove:
-	text "這個招式已經"
-	line "沒有ＰＰ了！"
+	text "There's no PP left"
+	line "for this move!"
 	prompt
 
 BattleText_TheMoveIsDisabled:
-	text "這個招式"
-	line "被封住了！"
+	text "The move is"
+	line "DISABLED!"
 	prompt
 
 BattleText_MonHasNoMovesLeft:
 	text_ram wBattleMonNickname
 	text_start
-	line "沒有招式可用了！"
+	line "has no moves left!"
 	done
 
 BattleText_TargetsEncoreEnded:
-	text "<TARGET>的"
-	line "再來一次結束了！"
+	text "<TARGET>'s"
+	line "ENCORE ended!"
 	prompt
 
 BattleText_StringBuffer1GrewToLevel:
 	text_ram wStringBuffer1
-	text_start
-	line "升到了等級@"
+	text " grew to"
+	line "level @"
 	text_decimal wCurPartyLevel, 1, 3
-	text "！@"
+	text "!@"
 	sound_dex_fanfare_50_79
 	text_end
 
 	text_end ; unreferenced
 
 BattleText_WildMonIsEating:
-	text "野生的@"
+	text "Wild @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "正在吃東西！"
+	line "is eating!"
 	prompt
 
 BattleText_WildMonIsAngry:
-	text "野生的@"
+	text "Wild @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "生氣了！"
+	line "is angry!"
 	prompt
 
 FastAsleepText:
 	text "<USER>"
-	line "正在呼呼大睡！"
+	line "is fast asleep!"
 	prompt
 
 WokeUpText:
 	text "<USER>"
-	line "醒過來了！"
+	line "woke up!"
 	prompt
 
 FrozenSolidText:
 	text "<USER>"
-	line "被凍住了！"
+	line "is frozen solid!"
 	prompt
 
 FlinchedText:
 	text "<USER>"
-	line "畏縮了！"
+	line "flinched!"
 	prompt
 
 MustRechargeText:
 	text "<USER>"
-	line "需要休息！"
+	line "must recharge!"
 	prompt
 
 DisabledNoMoreText:
-	text "<USER>的"
-	line "定身法解除了！"
+	text "<USER>'s"
+	line "disabled no more!"
 	prompt
 
 IsConfusedText:
 	text "<USER>"
-	line "混亂了！"
+	line "is confused!"
 	prompt
 
 HurtItselfText:
-	text "在混亂中"
-	line "攻擊了自己！"
+	text "It hurt itself in"
+	line "its confusion!"
 	prompt
 
 ConfusedNoMoreText:
-	text "<USER>"
-	line "不再混亂了！"
+	text "<USER>'s"
+	line "confused no more!"
 	prompt
 
 BecameConfusedText:
 	text "<TARGET>"
-	line "陷入了混亂！"
+	line "became confused!"
 	prompt
 
 BattleText_ItemHealedConfusion:
-	text "<TARGET>"
-	line "用@"
+	text "A @"
 	text_ram wStringBuffer1
-	text_start
-	cont "治好了混亂。"
+	text " rid"
+	line "<TARGET>"
+	cont "of its confusion."
 	prompt
 
 AlreadyConfusedText:
-	text "<TARGET>"
-	line "已經混亂了！"
+	text "<TARGET>'s"
+	line "already confused!"
 	prompt
 
 BattleText_UsersHurtByStringBuffer1:
-	text "<USER>"
-	line "受到了@"
+	text "<USER>'s"
+	line "hurt by"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "的傷害！"
+	text "!"
 	prompt
 
 BattleText_UserWasReleasedFromStringBuffer1:
 	text "<USER>"
-	line "從@"
+	line "was released from"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "中掙脫了！"
+	text "!"
 	prompt
 
 UsedBindText:
 	text "<USER>"
-	line "綁緊了"
-	cont "<TARGET>！"
+	line "used BIND on"
+	cont "<TARGET>!"
 	prompt
 
 WhirlpoolTrapText:
 	text "<TARGET>"
-	line "被困住了！"
+	line "was trapped!"
 	prompt
 
 FireSpinTrapText:
 	text "<TARGET>"
-	line "被困住了！"
+	line "was trapped!"
 	prompt
 
 WrappedByText:
 	text "<TARGET>"
-	line "被<USER>"
-	cont "緊緊纏住了！"
+	line "was WRAPPED by"
+	cont "<USER>!"
 	prompt
 
 ClampedByText:
 	text "<TARGET>"
-	line "被<USER>"
-	cont "夾住了！"
+	line "was CLAMPED by"
+	cont "<USER>!"
 	prompt
 
 StoringEnergyText:
 	text "<USER>"
-	line "正在積蓄力量！"
+	line "is storing energy!"
 	prompt
 
 UnleashedEnergyText:
 	text "<USER>"
-	line "釋放了力量！"
+	line "unleashed energy!"
 	prompt
 
 HungOnText:
 	text "<TARGET>"
-	line "靠@"
+	line "hung on with"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "撐住了！"
+	text "!"
 	prompt
 
 EnduredText:
 	text "<TARGET>"
-	line "挺住了攻擊！"
+	line "ENDURED the hit!"
 	prompt
 
 InLoveWithText:
 	text "<USER>"
-	line "愛上了"
-	cont "<TARGET>！"
+	line "is in love with"
+	cont "<TARGET>!"
 	prompt
 
 InfatuationText:
-	text "<USER>"
-	line "因為著迷而"
-	cont "無法攻擊！"
+	text "<USER>'s"
+	line "infatuation kept"
+	cont "it from attacking!"
 	prompt
 
 DisabledMoveText:
-	text "<USER>的"
+	text "<USER>'s"
 	line "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "被封住了！"
+	text " is"
+	cont "DISABLED!"
 	prompt
 
 LoafingAroundText:
 	text_ram wBattleMonNickname
-	text_start
-	line "在偷懶。"
+	text " is"
+	line "loafing around."
 	prompt
 
 BeganToNapText:
 	text_ram wBattleMonNickname
-	text_start
-	line "開始打瞌睡！"
+	text " began"
+	line "to nap!"
 	prompt
 
 WontObeyText:
 	text_ram wBattleMonNickname
-	text_start
-	line "不聽指揮！"
+	text " won't"
+	line "obey!"
 	prompt
 
 TurnedAwayText:
 	text_ram wBattleMonNickname
-	text_start
-	line "把頭轉開了！"
+	text " turned"
+	line "away!"
 	prompt
 
 IgnoredOrdersText:
 	text_ram wBattleMonNickname
-	text_start
-	line "無視了命令！"
+	text " ignored"
+	line "orders!"
 	prompt
 
 IgnoredSleepingText:
 	text_ram wBattleMonNickname
-	text_start
-	line "無視命令睡著了！"
+	text " ignored"
+	line "orders…sleeping!"
 	prompt
 
 NoPPLeftText:
-	text "但是這個招式"
-	line "沒有ＰＰ了！"
+	text "But no PP is left"
+	line "for the move!"
 	prompt
 
 HasNoPPLeftText:
-	text "<USER>的"
-	line "@"
+	text "<USER>"
+	line "has no PP left for"
+	cont "@"
 	text_ram wStringBuffer2
-	text_start
-	cont "沒有ＰＰ了！"
+	text "!"
 	prompt
 
 WentToSleepText:
 	text "<USER>"
-	line "睡著了！"
+	line "went to sleep!"
 	done
 
 RestedText:
 	text "<USER>"
-	line "睡著並恢復了"
-	cont "健康！"
+	line "fell asleep and"
+	cont "became healthy!"
 	done
 
 RegainedHealthText:
 	text "<USER>"
-	line "回復了體力！"
+	line "regained health!"
 	prompt
 
 AttackMissedText:
-	text "<USER>的"
-	line "攻擊沒有打中！"
+	text "<USER>'s"
+	line "attack missed!"
 	prompt
 
 AttackMissed2Text:
-	text "<USER>的"
-	line "攻擊沒有打中！"
+	text "<USER>'s"
+	line "attack missed!"
 	prompt
 
 CrashedText:
 	text "<USER>"
-	line "收不住勢"
-	cont "撞了上去！"
+	line "kept going and"
+	cont "crashed!"
 	prompt
 
 UnaffectedText:
-	text "<TARGET>"
-	line "毫無影響！"
+	text "<TARGET>'s"
+	line "unaffected!"
 	prompt
 
 DoesntAffectText:
-	text "對<TARGET>"
-	line "沒有效果！"
+	text "It doesn't affect"
+	line "<TARGET>!"
 	prompt
 
 CriticalHitText:
-	text "擊中了要害！"
+	text "A critical hit!"
 	prompt
 
 OneHitKOText:
-	text "一擊必殺！"
+	text "It's a one-hit KO!"
 	prompt
 
 SuperEffectiveText:
-	text "效果絕佳！"
+	text "It's super-"
+	line "effective!"
 	prompt
 
 NotVeryEffectiveText:
-	text "效果不太理想……"
+	text "It's not very"
+	line "effective…"
 	prompt
 
 TookDownWithItText:
 	text "<TARGET>"
-	line "和<USER>"
-	cont "同歸於盡了！"
+	line "took down with it,"
+	cont "<USER>!"
 	prompt
 
 RageBuildingText:
-	text "<USER>的"
-	line "怒氣上升了！"
+	text "<USER>'s"
+	line "RAGE is building!"
 	prompt
 
 GotAnEncoreText:
 	text "<TARGET>"
-	line "中了再來一次！"
+	line "got an ENCORE!"
 	prompt
 
 SharedPainText:
-	text "雙方分擔了"
-	line "痛楚！"
+	text "The battlers"
+	line "shared pain!"
 	prompt
 
 TookAimText:
 	text "<USER>"
-	line "瞄準了目標！"
+	line "took aim!"
 	prompt
 
 SketchedText:
 	text "<USER>"
-	line "寫生了"
+	line "SKETCHED"
 	cont "@"
 	text_ram wStringBuffer1
-	text "！"
+	text "!"
 	prompt
 
 DestinyBondEffectText:
-	text "<USER>"
-	line "想和對手"
-	cont "同歸於盡！"
+	text "<USER>'s"
+	line "trying to take its"
+	cont "opponent with it!"
 	prompt
 
 SpiteEffectText:
-	text "<TARGET>的"
+	text "<TARGET>'s"
 	line "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "減少了@"
+	text " was"
+	cont "reduced by @"
 	text_decimal wTextDecimalByte, 1, 1
-	text "點ＰＰ！"
+	text "!"
 	prompt
 
 BellChimedText:
-	text "鈴聲響起了！"
+	text "A bell chimed!"
 	line ""
 	prompt
 
 FellAsleepText:
 	text "<TARGET>"
-	line "睡著了！"
+	line "fell asleep!"
 	prompt
 
 AlreadyAsleepText:
-	text "<TARGET>"
-	line "已經睡著了！"
+	text "<TARGET>'s"
+	line "already asleep!"
 	prompt
 
 WasPoisonedText:
 	text "<TARGET>"
-	line "中毒了！"
+	line "was poisoned!"
 	prompt
 
 BadlyPoisonedText:
-	text "<TARGET>"
-	line "中了劇毒！"
+	text "<TARGET>'s"
+	line "badly poisoned!"
 	prompt
 
 AlreadyPoisonedText:
-	text "<TARGET>"
-	line "已經中毒了！"
+	text "<TARGET>'s"
+	line "already poisoned!"
 	prompt
 
 SuckedHealthText:
-	text "吸取了"
-	line "<TARGET>的"
-	cont "體力！"
+	text "Sucked health from"
+	line "<TARGET>!"
 	prompt
 
 DreamEatenText:
-	text "<TARGET>的"
-	line "夢被吃掉了！"
+	text "<TARGET>'s"
+	line "dream was eaten!"
 	prompt
 
 WasBurnedText:
 	text "<TARGET>"
-	line "被灼傷了！"
+	line "was burned!"
 	prompt
 
 DefrostedOpponentText:
 	text "<TARGET>"
-	line "解凍了！"
+	line "was defrosted!"
 	prompt
 
 WasFrozenText:
 	text "<TARGET>"
-	line "被凍住了！"
+	line "was frozen solid!"
 	prompt
 
 WontRiseAnymoreText:
-	text "<USER>的"
+	text "<USER>'s"
 	line "@"
 	text_ram wStringBuffer2
-	text_start
-	cont "無法再提升了！"
+	text " won't"
+	cont "rise anymore!"
 	prompt
 
 WontDropAnymoreText:
-	text "<TARGET>的"
+	text "<TARGET>'s"
 	line "@"
 	text_ram wStringBuffer2
-	text_start
-	cont "無法再降低了！"
+	text " won't"
+	cont "drop anymore!"
 	prompt
 
 FledFromBattleText::
 	text "<USER>"
-	line "從戰鬥中逃走了！"
+	line "fled from battle!"
 	prompt
 
 FledInFearText:
 	text "<TARGET>"
-	line "害怕地逃走了！"
+	line "fled in fear!"
 	prompt
 
 BlownAwayText:
 	text "<TARGET>"
-	line "被吹走了！"
+	line "was blown away!"
 	prompt
 
 PlayerHitTimesText:
-	text "擊中了@"
+	text "Hit @"
 	text_decimal wPlayerDamageTaken, 1, 1
-	text "次！"
+	text " times!"
 	prompt
 
 EnemyHitTimesText:
-	text "擊中了@"
+	text "Hit @"
 	text_decimal wEnemyDamageTaken, 1, 1
-	text "次！"
+	text " times!"
 	prompt
 
 MistText:
-	text "<USER>"
-	line "被白霧包圍了！"
+	text "<USER>'s"
+	line "shrouded in MIST!"
 	prompt
 
 ProtectedByMistText:
-	text "<TARGET>"
-	line "受到白霧保護。"
+	text "<TARGET>'s"
+	line "protected by MIST."
 	prompt
 
 GettingPumpedText:
 	text_pause
-	text "<USER>"
-	line "幹勁十足！"
+	text "<USER>'s"
+	line "getting pumped!"
 	prompt
 
 RecoilText:
-	text "<USER>"
-	line "受到了反作用力！"
+	text "<USER>'s"
+	line "hit with recoil!"
 	prompt
 
 MadeSubstituteText:
 	text "<USER>"
-	line "做出了替身！"
+	line "made a SUBSTITUTE!"
 	prompt
 
 HasSubstituteText:
 	text "<USER>"
-	line "已經有替身了！"
+	line "has a SUBSTITUTE!"
 	prompt
 
 TooWeakSubText:
-	text "體力不足，"
-	line "做不出替身！"
+	text "Too weak to make"
+	line "a SUBSTITUTE!"
 	prompt
 
 SubTookDamageText:
-	text "替身代替"
-	line "<TARGET>"
-	cont "承受了攻擊！"
+	text "The SUBSTITUTE"
+	line "took damage for"
+	cont "<TARGET>!"
 	prompt
 
 SubFadedText:
-	text "<TARGET>的"
-	line "替身消失了！"
+	text "<TARGET>'s"
+	line "SUBSTITUTE faded!"
 	prompt
 
 MimicLearnedMoveText:
 	text "<USER>"
-	line "學會了"
+	line "learned"
 	cont "@"
 	text_ram wStringBuffer1
-	text "！"
+	text "!"
 	prompt
 
 WasSeededText:
 	text "<TARGET>"
-	line "被種下了種子！"
+	line "was seeded!"
 	prompt
 
 EvadedText:
 	text "<TARGET>"
-	line "躲開了攻擊！"
+	line "evaded the attack!"
 	prompt
 
 WasDisabledText:
-	text "<TARGET>的"
+	text "<TARGET>'s"
 	line "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "被封住了！"
+	text " was"
+	cont "DISABLED!"
 	prompt
 
 CoinsScatteredText:
-	text "金幣散落了"
-	line "一地！"
+	text "Coins scattered"
+	line "everywhere!"
 	prompt
 
 TransformedTypeText:
 	text "<USER>"
-	line "變成了"
-	cont "@"
+	line "transformed into"
+	cont "the @"
 	text_ram wStringBuffer1
-	text "屬性！"
+	text "-type!"
 	prompt
 
 EliminatedStatsText:
-	text "所有能力變化"
-	line "都消失了！"
+	text "All stat changes"
+	line "were eliminated!"
 	prompt
 
 TransformedText:
 	text "<USER>"
-	line "變身成了"
+	line "TRANSFORMED into"
 	cont "@"
 	text_ram wStringBuffer1
-	text "！"
+	text "!"
 	prompt
 
 LightScreenEffectText:
-	text "<USER>的"
-	line "特防提升了！"
+	text "<USER>'s"
+	line "SPCL.DEF rose!"
 	prompt
 
 ReflectEffectText:
-	text "<USER>的"
-	line "防禦提升了！"
+	text "<USER>'s"
+	line "DEFENSE rose!"
 	prompt
 
 NothingHappenedText:
-	text "但是什麼事"
-	line "都沒發生。"
+	text "But nothing"
+	line "happened."
 	prompt
 
 ButItFailedText:
-	text "但是失敗了！"
+	text "But it failed!"
 	prompt
 
 ItFailedText:
-	text "失敗了！"
+	text "It failed!"
 	prompt
 
 DidntAffect1Text:
-	text "對<TARGET>"
-	line "沒有效果！"
+	text "It didn't affect"
+	line "<TARGET>!"
 	prompt
 
 DidntAffect2Text:
-	text "對<TARGET>"
-	line "沒有效果！"
+	text "It didn't affect"
+	line "<TARGET>!"
 	prompt
 
 HPIsFullText:
-	text "<USER>的"
-	line "ＨＰ已經滿了！"
+	text "<USER>'s"
+	line "HP is full!"
 	prompt
 
 DraggedOutText:
 	text "<USER>"
-	line "被拖出來了！"
+	line "was dragged out!"
 	prompt
 
 ParalyzedText:
-	text "<TARGET>"
-	line "麻痺了！"
-	cont "可能無法行動！"
+	text "<TARGET>'s"
+	line "paralyzed! Maybe"
+	cont "it can't attack!"
 	prompt
 
 FullyParalyzedText:
-	text "<USER>"
-	line "麻痺得動不了！"
+	text "<USER>'s"
+	line "fully paralyzed!"
 	prompt
 
 AlreadyParalyzedText:
-	text "<TARGET>"
-	line "已經麻痺了！"
+	text "<TARGET>'s"
+	line "already paralyzed!"
 	prompt
 
 ProtectedByText:
-	text "<TARGET>受到"
-	line "@"
+	text "<TARGET>'s"
+	line "protected by"
+	cont "@"
 	text_ram wStringBuffer1
-	text "的保護！"
+	text "!"
 	prompt
 
 MirrorMoveFailedText:
-	text "鸚鵡學舌"
-	next "失敗了！"
+	text "The MIRROR MOVE"
+	next "failed!"
 	prompt
 
 StoleText:
 	text "<USER>"
-	line "從對手那裡偷走了"
-	cont "@"
+	line "stole @"
 	text_ram wStringBuffer1
-	text "！"
+	text_start
+	cont "from its foe!"
 	prompt
 
 CantEscapeNowText:
 	text "<TARGET>"
-	line "逃不掉了！"
+	line "can't escape now!"
 	prompt
 
 StartedNightmareText:
 	text "<TARGET>"
-	line "開始做惡夢了！"
+	line "started to have a"
+	cont "NIGHTMARE!"
 	prompt
 
 WasDefrostedText:
 	text "<USER>"
-	line "解凍了！"
+	line "was defrosted!"
 	prompt
 
 PutACurseText:
 	text "<USER>"
-	line "削減自己的ＨＰ"
-	para "詛咒了"
-	line "<TARGET>！"
+	line "cut its own HP and"
+
+	para "put a CURSE on"
+	line "<TARGET>!"
 	prompt
 
 ProtectedItselfText:
 	text "<USER>"
-	line "守住了自己！"
+	line "PROTECTED itself!"
 	prompt
 
 ProtectingItselfText:
-	text "<TARGET>"
-	line "正在守護自己！"
+	text "<TARGET>'s"
+	line "PROTECTING itself!"
 	done
 
 SpikesText:
-	text "<TARGET>"
-	line "的四周撒滿了"
-	cont "撒菱！"
+	text "SPIKES scattered"
+	line "all around"
+	cont "<TARGET>!"
 	prompt
 
 IdentifiedText:
 	text "<USER>"
-	line "識破了"
-	cont "<TARGET>！"
+	line "identified"
+	cont "<TARGET>!"
 	prompt
 
 StartPerishText:
-	text "雙方的寶可夢"
-	line "將在３回合後"
-	cont "倒下！"
+	text "Both #MON will"
+	line "faint in 3 turns!"
 	prompt
 
 SandstormBrewedText:
-	text "颳起了沙暴！"
+	text "A SANDSTORM"
+	line "brewed!"
 	prompt
 
 BracedItselfText:
 	text "<USER>"
-	line "擺好了架勢！"
+	line "braced itself!"
 	prompt
 
 FellInLoveText:
 	text "<TARGET>"
-	line "墜入愛河了！"
+	line "fell in love!"
 	prompt
 
 CoveredByVeilText:
-	text "<USER>"
-	line "被神秘的帷幕"
-	cont "包覆了！"
+	text "<USER>'s"
+	line "covered by a veil!"
 	prompt
 
 SafeguardProtectText:
 	text "<TARGET>"
-	line "受到神秘守護"
-	cont "的保護！"
+	line "is protected by"
+	cont "SAFEGUARD!"
 	prompt
 
 MagnitudeText:
-	text "震級@"
+	text "Magnitude @"
 	text_decimal wTextDecimalByte, 1, 1
-	text "！"
+	text "!"
 	prompt
 
 ReleasedByText:
 	text "<USER>"
-	line "被<TARGET>"
-	cont "放開了！"
+	line "was released by"
+	cont "<TARGET>!"
 	prompt
 
 ShedLeechSeedText:
 	text "<USER>"
-	line "甩掉了寄生種子！"
+	line "shed LEECH SEED!"
 	prompt
 
 BlewSpikesText:
 	text "<USER>"
-	line "吹走了撒菱！"
+	line "blew away SPIKES!"
 	prompt
 
 DownpourText:
-	text "下起了大雨！"
+	text "A downpour"
+	line "started!"
 	prompt
 
 SunGotBrightText:
-	text "陽光變強了！"
+	text "The sunlight got"
+	line "bright!"
 	prompt
 
 BellyDrumText:
 	text "<USER>"
-	line "削減ＨＰ"
-	cont "攻擊提升到最大！"
+	line "cut its HP and"
+	cont "maximized ATTACK!"
 	prompt
 
 CopiedStatsText:
 	text "<USER>"
-	line "複製了"
-	para "<TARGET>的"
-	line "能力變化！"
+	line "copied the stat"
+
+	para "changes of"
+	line "<TARGET>!"
 	prompt
 
 ForesawAttackText:
 	text "<USER>"
-	line "預知了攻擊！"
+	line "foresaw an attack!"
 	prompt
 
 BeatUpAttackText:
 	text_ram wStringBuffer1
-	text "的"
-	line "攻擊！"
+	text "'s"
+	line "attack!"
 	done
 
 PresentFailedText:
 	text "<TARGET>"
-	line "拒絕了禮物！"
+	line "refused the gift!"
 	prompt
 
 IgnoredOrders2Text:
 	text "<USER>"
-	line "無視了命令！"
+	line "ignored orders!"
 	prompt
 
 BattleText_LinkErrorBattleCanceled:
-	text "連線錯誤……"
-	para "對戰已經"
-	line "取消了……"
+	text "Link error…"
+
+	para "The battle has"
+	line "been canceled…"
 	prompt
 
 BattleText_NoTimeLeftToday: ; unreferenced
-	text "今天已經沒有"
-	line "時間了！"
+	text "There is no time"
+	line "left today!"
 	done
-

@@ -318,301 +318,303 @@ OaksLabRivalReturnsToTableMovement:
 	step_end
 
 OaksLabOakThisIsTheOneText:
-	text "大木：來，"
-	line "<PLAYER>。"
-	para "這就是剛才那隻"
-	line "皮卡丘。"
+	text "OAK: Here,"
+	line "<PLAYER>."
+	para "This is the"
+	line "PIKACHU I caught."
 	done
 
 OaksLabOakTakePikachuText:
-	text "大木：去吧，"
-	line "這是你的了！"
+	text "OAK: Go ahead,"
+	line "it's yours!"
 	done
 
 OaksLabOakAfterGiveText:
-	text "大木：如果野生"
-	line "寶可夢出現，"
-	para "你的寶可夢就能"
-	line "戰鬥！"
-
-	para "然後，再往下一個"
-	line "城鎮前進吧。"
+	text "OAK: If a wild"
+	line "#MON appears,"
+	para "your #MON can"
+	line "fight against it!"
+	para "Afterward, go on"
+	line "to the next town."
 	done
 
 OaksLabRivalWantsOneText:
-	text "？？？：爺爺！"
-	line "我等得不耐煩了！"
-
-	para "我也要一隻"
-	line "寶可夢！"
+	text "???: Gramps!"
+	line "I'm fed up with"
+	cont "waiting!"
+	para "I want a #MON,"
+	line "too!"
 	done
 
 OaksLabOakWhoIsHeText:
-	text "大木：哎呀，這是"
-	line "我的孫子。"
-
-	para "他叫什麼名字"
-	line "來著？"
+	text "OAK: Oh, this is"
+	line "my grandson."
+	para "...Erm, what was"
+	line "his name again?"
 	done
 
 OaksLabOakRivalNamedText:
-	text "大木：對了，"
-	line "是<RIVAL>！"
-
-	para "這隻伊布就交給"
-	line "你了，<RIVAL>。"
+	text "OAK: That's right!"
+	line "It's <RIVAL>!"
+	para "Here, <RIVAL>,"
+	line "you can have this"
+	cont "EEVEE."
 	done
 
 OaksLabRivalTakesEeveeText:
-	text "<RIVAL>：好耶！"
-	line "這隻伊布我收下了！"
+	text "<RIVAL>: Alright!"
+	line "I'll take EEVEE!"
 
-	para "<PLAYER>，"
-	line "別擋我的路！"
+	para "<PLAYER>,"
+	line "Out of my way!"
 	done
 
 OaksLabRivalChallengeText:
-	text "<RIVAL>：等一下，"
-	line "<PLAYER>！"
+	text "<RIVAL>: Wait,"
+	line "<PLAYER>!"
 
-	para "我們來比比看"
-	line "誰的寶可夢"
-	cont "比較強吧！"
+	para "Let's check out"
+	line "our #MON! Come"
+	cont "on, I'll take you!"
 	done
 
 OaksLabRivalWinText:
-	text "什麼？！"
-	line "我的伊布輸了？"
+	text "WHAT? Unbelievable!"
+	line "My EEVEE lost?"
 	done
 
 OaksLabRivalLossText:
-	text "哈哈！"
-	line "我的伊布比較強！"
+	text "Yeah! Am I great"
+	line "or what?"
 	done
 
 OaksLabRivalAfterWinText:
-	text "<RIVAL>：可惡！"
-
-	para "我要讓我的寶可夢"
-	line "多多戰鬥，"
-	cont "變得更強！"
-
-	para "<PLAYER>！爺爺！"
-	line "再見啦！"
+	text "<RIVAL>: Okay!"
+	line "I'll make my"
+	cont "#MON fight to"
+	cont "toughen it up!"
+	para "<PLAYER>! Gramps!"
+	line "Smell ya later!"
 	done
 
 OaksLabRivalAfterLossText:
-	text "<RIVAL>：怎麼樣！"
-	line "我的寶可夢"
-	cont "比較強吧！"
-
-	para "我要讓它多多戰鬥，"
-	line "變得更強！"
-
-	para "<PLAYER>！爺爺！"
-	line "再見啦！"
+	text "<RIVAL>: See? My"
+	line "#MON is tougher!"
+	para "I'll make it fight"
+	line "to toughen it up!"
+	para "<PLAYER>! Gramps!"
+	line "Smell ya later!"
 	done
 
 OaksLabOakGoToViridianText:
-	text "大木：先到北邊的"
-	line "常磐市去看看吧。"
+	text "OAK: Head north to"
+	line "VIRIDIAN CITY."
 	done
 
 OaksLabOakBeforeStarterText:
-	text "大木：外面的高草叢"
-	line "很危險。"
-
-	para "我等一下有話要"
-	line "跟你說。"
+	text "OAK: Tall grass is"
+	line "dangerous."
+	para "I'll talk to you"
+	line "in a moment."
 	done
 
 OaksLabDeliverParcelText1:
-	text "大木：哦，"
-	line "<PLAYER>！"
+	text "OAK: Oh,"
+	line "<PLAYER>!"
 
-	para "我的老夥伴看起來"
-	line "很喜歡你呢。"
-
-	para "你很有成為寶可夢"
-	line "訓練家的天分！"
-
-	para "什麼？你有東西"
-	line "要給我？"
-
-	para "<PLAYER>把大木的"
-	line "包裹交給了大木！"
+	para "How is my old"
+	line "#MON? It seems"
+	cont "to like you a lot."
+	para "You must be gifted"
+	line "as a #MON"
+	cont "trainer!"
+	para "What? You have"
+	line "something for me?"
+	para "<PLAYER> delivered"
+	line "OAK'S PARCEL!"
 	done
 
 OaksLabDeliverParcelText2:
-	text "啊！這就是我訂的"
-	line "特製寶貝球！"
-	para "謝謝你，<PLAYER>！"
+	text "Ah! This is the"
+	line "custom # BALL"
+	cont "I ordered!"
+	para "Thanks, <PLAYER>!"
 	done
 
 OaksLabGivePokedexText:
-	text "對了，我有件事"
-	line "想拜託你。"
-
-	para "這是寶可夢圖鑑。"
-	line "它會自動記錄你"
-	para "見過和捉到的"
-	line "寶可夢。"
-
-	para "把這本未完成的"
-	line "圖鑑完成，好嗎？"
+	text "I have a request"
+	line "of you."
+	para "This is a #DEX!"
+	line "It automatically"
+	cont "records data on"
+	cont "#MON you've"
+	cont "seen or caught!"
+	para "Please complete"
+	line "this #DEX!"
 	done
 
 OaksLabGotPokedexText:
-	text "<PLAYER>得到了"
-	line "寶可夢圖鑑！"
+	text "<PLAYER> received"
+	line "the #DEX!"
 	done
 
 OaksLabGiveBallsText:
-	text "大木：也給你一些"
-	line "寶貝球吧。"
-
-	para "遇到野生寶可夢時，"
-	line "就可以捕捉了。"
+	text "OAK: Here are some"
+	line "# BALLS too."
+	para "Throw them at wild"
+	line "#MON to catch"
+	cont "them!"
 	done
 
 OaksLabAfterBallsText:
-	text "大木：出發吧，"
-	line "<PLAYER>！"
+	text "OAK: Go forth,"
+	line "<PLAYER>!"
 
-	para "這將是一場偉大的"
-	line "寶可夢之旅！"
+	para "A great #MON"
+	line "adventure awaits!"
 	done
 
 OaksLabOakCallsPlayerText:
-	text "大木：喔，"
-	line "<PLAYER>！"
-	cont "你來得正好！"
+	text "OAK: Oh,"
+	line "<PLAYER>!"
+	cont "right on time!"
 	done
 
 OaksLabOakChampionText:
-	text "大木：<PLAYER>，"
-	line "恭喜你登上"
-	cont "名人堂！"
-
-	para "你和皮卡丘"
-	line "真的很了不起！"
-
-	para "我的學生"
-	line "空木博士在城都的"
-	cont "若葉鎮做研究。"
-
-	para "城都有很多"
-	line "關都沒有的"
-	cont "寶可夢喔！"
-
-	para "去城都看看吧！"
-	line "這個送給你！"
+	text "OAK: <PLAYER>,"
+	line "congrats on the"
+	cont "HALL OF FAME!"
+	para "You and PIKACHU"
+	line "are amazing!"
+	para "My student ELM"
+	line "researches in NEW"
+	cont "BARK TOWN, JOHTO."
+	para "Many #MON live"
+	line "there that aren't"
+	cont "in KANTO!"
+	para "Go explore JOHTO!"
+	line "Take this gift!"
 	done
 
 OaksLabOakWaterfallText:
-	text "那是攀瀑。"
-	line "可以爬上瀑布。"
-
-	para "從22號道路的"
-	line "寶可夢聯盟接待處"
-	cont "往南走，"
-
-	para "穿過都城瀑布，"
-	line "就是城都的"
-	cont "若葉鎮了！"
-
-	para "我會先跟空木"
-	line "說一聲的！"
+	text "That's WATERFALL."
+	line "It climbs falls."
+	para "Head south from"
+	line "ROUTE 22's LEAGUE"
+	cont "RECEPTION GATE,"
+	para "pass TOHJO FALLS,"
+	line "and you'll reach"
+	cont "NEW BARK TOWN!"
+	para "I'll let PROF.ELM"
+	line "know you're coming!"
 	done
 
 OaksLabOakGoToJohtoText:
-	text "大木：從22號道路"
-	line "的接待處往南走，"
-	cont "就能到城都了！"
-
-	para "空木博士在"
-	line "若葉鎮等你喔！"
+	text "OAK: Go south from"
+	line "ROUTE 22 GATE to"
+	cont "reach JOHTO!"
+	para "PROF.ELM is waiting"
+	line "in NEW BARK TOWN!"
 	done
 
 OaksLabOakCheckDexText:
-	text "大木：對了，"
-	line "你的圖鑑進展"
-	cont "怎麼樣了？"
-
-	para "要讓我看看嗎？"
+	text "OAK: By the way,"
+	line "how is your #DEX"
+	cont "coming along?"
+	para "Let me take a look!"
 	done
 
 OaksLabOakAfterDexText:
-	text "大木：如果野生"
-	line "寶可夢出現，"
-	para "你的寶可夢就能"
-	line "戰鬥！"
-
-	para "圖鑑的事，就拜託"
-	line "你了。"
+	text "OAK: If a wild"
+	line "#MON appears,"
+	para "your #MON can"
+	line "fight it!"
+	para "I'm counting on"
+	line "you for the #DEX."
 	done
 
 OaksLabRivalWaitingText:
-	text "<RIVAL>：喂，"
-	line "<PLAYER>！"
-	para "爺爺還沒回來呢！"
+	text "<RIVAL>: Yo,"
+	line "<PLAYER>!"
+	para "Gramps isn't around!"
 	done
 
 OaksLabRivalAfterText:
-	text "<RIVAL>："
-	line "我的寶可夢"
-	cont "看起來更強！"
+	text "<RIVAL>:"
+	line "My #MON looks"
+	cont "a lot stronger!"
 	done
 
 OaksAssistant1Text:
-	text "博士的廣播節目"
-	line "在這裡收聽不到。"
+	text "The PROF's #MON"
+	line "TALK radio program"
 
-	para "真可惜，我還想聽"
-	line "呢。"
+	para "isn't aired here"
+	line "in KANTO."
+
+	para "It's a shame--I'd"
+	line "like to hear it."
 	done
 
 OaksAssistant2Text:
-	text "多虧你幫忙收集"
-	line "圖鑑資料，"
-	para "博士的研究"
-	line "順利多了。"
+	text "Thanks to your"
+	line "work on the #-"
+	cont "DEX, the PROF's"
+
+	para "research is coming"
+	line "along great."
 	done
 
 OaksAssistant3Text:
-	text "別告訴別人，"
-	line "大木博士的寶可夢"
-	para "講座其實不是"
-	line "現場播出的。"
+	text "Don't tell anyone,"
+	line "but PROF.OAK'S"
+
+	para "#MON TALK isn't"
+	line "a live broadcast."
 	done
 
 OaksLabPoster1Text:
-	text "按下ＳＴＡＲＴ鍵"
-	line "可以打開選單。"
+	text "Press START to"
+	line "open the MENU."
 	done
 
 OaksLabPoster2Text:
-	text "選單裡有「記錄」。"
+	text "The SAVE option is"
+	line "on the MENU."
 
-	para "記得適時保存"
-	line "進度。"
+	para "Use it in a timely"
+	line "manner."
 	done
 
 OaksLabTrashcanText:
-	text "裡面什麼都沒有……"
+	text "There's nothing in"
+	line "here…"
 	done
 
 OaksLabPCText:
-	text "電腦上有一封"
-	line "電子郵件。"
+	text "There's an e-mail"
+	line "message on the PC."
 
-	para "……"
+	para "…"
 
-	para "大木博士，研究"
-	line "還順利嗎？"
+	para "PROF.OAK, how is"
+	line "your research"
+	cont "coming along?"
 
-	para "我這邊也還在努力。"
-	line "若英"
+	para "I'm still plugging"
+	line "away."
+
+	para "I heard rumors"
+	line "that <PLAY_G> is"
+
+	para "getting quite a"
+	line "reputation."
+
+	para "I'm delighted to"
+	line "hear that."
+
+	para "ELM in NEW BARK"
+	line "TOWN 8-)"
 	done
 
 OaksLab_MapEvents:

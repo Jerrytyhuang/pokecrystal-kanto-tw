@@ -105,110 +105,157 @@ PokecomCenterAdminOfficeMobileComputer3:
 	jumptext PokecomCenterAdminOfficeMobileComputer3Text
 
 PokecomCenterAdminOfficeMobileScientist1Text:
-	text "寶可夢通訊中心與"
-	line "行動中心是為了"
-	cont "滿足大家和遠方、"
+	text "#COM CENTER and"
+	line "MOBILE CENTER were"
 
-	para "甚至素昧平生的"
-	line "訓練家交換與對戰"
-	cont "的需求而建的。"
+	para "built to satisfy"
+	line "demands for trades"
+
+	para "and battles with"
+	line "trainers far away"
+
+	para "and with total"
+	line "strangers."
 	done
 
 PokecomCenterAdminOfficeMobileScientist2Text:
-	text "你第一次透過手機"
-	line "和別人連線時，"
-	cont "是不是很感動呢？"
+	text "When you linked"
+	line "with someone by"
 
-	para "我第一次連線成功"
-	line "的時候，感動得"
-	cont "全身都在發抖呢！"
+	para "mobile phone for"
+	line "the first time,"
+
+	para "weren't you"
+	line "impressed?"
+
+	para "When my first try"
+	line "worked, I was so"
+
+	para "impressed that I"
+	line "got the shakes!"
 	done
 
 PokecomCenterAdminOfficeMobileScientist3Text:
-	text "多虧了無線通訊"
-	line "技術的進步，才能"
-	cont "蓋出這麼龐大的"
-	cont "設施呢。"
+	text "They were able to"
+	line "build this huge"
+
+	para "facility thanks to"
+	line "advances in wire-"
+	cont "less technology."
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text:
-	text "上面寫著行動"
-	line "適配器的使用場所"
-	cont "注意事項……"
+	text "It's a notice"
+	line "about where MOBILE"
+
+	para "ADAPTERS are to be"
+	line "used…"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_PokeComClub:
-	text "每間寶可夢中心的"
-	line "樓上都有寶可夢"
-	cont "通訊俱樂部。"
+	text "There's a #COM"
+	line "CLUB upstairs in"
 
-	para "在那裡可以透過"
-	line "行動適配器，與"
-	cont "遠方的朋友對戰或"
-	cont "交換寶可夢。"
+	para "any #MON"
+	line "CENTER."
 
-	para "連線時，對方必須"
-	line "使用與您相同種類"
-	cont "的行動適配器。"
+	para "There, you can"
+	line "battle or trade"
+
+	para "with a friend far"
+	line "away by using a"
+	cont "MOBILE ADAPTER."
+
+	para "To link up, your"
+	line "friend must have"
+
+	para "the same kind of"
+	line "MOBILE ADAPTER as"
+	cont "you."
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_MobileCenter:
-	text "若要使用交換角或"
-	line "閱讀寶可夢新聞，"
-	cont "需致電行動中心。"
+	text "To use the TRADE"
+	line "CORNER or read the"
 
-	para "連線至行動中心前"
-	line "，必須先完成註冊"
-	cont "手續。"
+	para "#MON NEWS, you"
+	line "need to phone the"
+	cont "MOBILE CENTER."
+
+	para "You must register"
+	line "at the MOBILE"
+
+	para "CENTER before"
+	line "connecting there."
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text:
-	text "上面寫著電話連線"
-	line "的使用注意事項……"
+	text "It's a notice"
+	line "about using the"
+	cont "phone…"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
-	text "請確認手機與行動"
-	line "適配器已妥善連接"
-	cont "。"
+	text "Please ensure that"
+	line "your phone and"
 
-	para "請確認無線電話的"
-	line "訊號強度良好。"
+	para "MOBILE ADAPTER are"
+	line "properly linked."
 
-	para "連線過程中請勿"
-	line "觸碰或掛斷電話。"
+	para "Please make sure"
+	line "the wireless phone"
+	cont "signal is strong."
+
+	para "Don't touch or"
+	line "hang up the phone"
+	cont "while linking."
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
-	text "伺服器忙碌時，"
-	line "可能無法登入。"
+	text "If the server is"
+	line "busy, it may not"
 
-	para "屆時請稍後再撥。"
+	para "be possible to log"
+	line "on."
 
-	para "若無法登入或不明"
-	line "白錯誤訊息的含義"
-	cont "，請洽詢客服中心"
-	cont "或參閱說明書。"
+	para "If so, please call"
+	line "back later."
+
+	para "If you are unable"
+	line "to log on or don't"
+
+	para "understand the"
+	line "error messages,"
+
+	para "call a support"
+	line "center or read the"
+	cont "instructions."
 	done
 
 PokecomCenterAdminOfficeMobileComputer3Text:
-	text "管理室收到了一封"
-	line "電子郵件，內容"
-	cont "寫著……"
+	text "The ADMINISTRATION"
+	line "OFFICE received an"
+	cont "e-mail. It says…"
 
 	para "<……> <……> <……>"
 
-	para "致寶可夢通訊中心"
-	line "全體工作人員……"
+	para "To the #COM"
+	line "CENTER staff…"
 
-	para "無線通訊讓全國的"
-	line "寶可夢訓練家得以"
-	cont "彼此交流。"
+	para "Wireless communi-"
+	line "cation has enabled"
 
-	para "讓我們繼續努力，"
-	line "朝向全世界訓練家"
-	cont "無礙連線的那一天"
-	cont "邁進吧！"
+	para "#MON trainers"
+	line "to interact across"
+
+	para "the nation. Let's"
+	line "keep working for"
+
+	para "the day when all"
+	line "the trainers in"
+
+	para "the world can link"
+	line "without barriers!"
 
 	para "<……> <……> <……>"
 	done

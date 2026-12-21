@@ -211,33 +211,39 @@ RadioTower1FLuckyNumberManReturnToPlayerMovement:
 	step_end
 
 RadioTower1FReceptionistWelcomeText:
-	text "歡迎光臨！"
+	text "Welcome!"
 	done
 
 RadioTower1FReceptionistNoToursText:
-	text "您好，非常抱歉，今"
-	line "天不開放參觀喔。"
+	text "Hello. I'm sorry,"
+	line "but we're not"
+	cont "offering any tours"
+	cont "today."
 	done
 
 RadioTower1FLuckyNumberManAskToPlayText:
-	text "嗨，你是來參加「幸"
-	line "運號碼秀」的嗎？"
-	para "要幫你核對寶可夢的"
-	line "ID 號碼嗎？"
-	para "如果幸運對中了，就"
-	line "能獲得獎品喔。"
+	text "Hi, are you here"
+	line "for the LUCKY NUM-"
+	cont "BER SHOW?"
+
+	para "Want me to check"
+	line "the ID numbers of"
+	cont "your #MON?"
+
+	para "If you get lucky,"
+	line "you win a prize."
 	done
 
 RadioTower1FLuckyNumberManThisWeeksIdIsText:
-	text "本週的幸運號碼是"
-	line "@"
+	text "This week's ID"
+	line "number is @"
 	text_ram wStringBuffer3
-	text "。"
+	text "."
 	done
 
 RadioTower1FLuckyNumberManCheckIfMatchText:
-	text "讓我們來看看有沒有"
-	line "對中吧！"
+	text "Let's see if you"
+	line "have a match."
 	done
 
 RadioTower1FLuckyNumberManDotDotDotText:
@@ -246,168 +252,222 @@ RadioTower1FLuckyNumberManDotDotDotText:
 	done
 
 RadioTower1FLuckyNumberManComeAgainText:
-	text "請下週再來對下一期"
-	line "的幸運號碼喔！"
+	text "Please come back"
+	line "next week for the"
+	cont "next LUCKY NUMBER."
 	done
 
 RadioTower1FLuckyNumberManPerfectMatchText:
-	text "哇！五個數字完全一"
-	line "致！"
-	para "特等獎得主誕生了！"
-	para "恭喜你獲得大師球！"
+	text "Wow! You have a"
+	line "perfect match of"
+	cont "all five numbers!"
+
+	para "We have a grand"
+	line "prize winner!"
+
+	para "You have won a"
+	line "MASTER BALL!"
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "嘿！你對中了末三碼"
-	line "！"
-	para "恭喜獲得二等獎，學"
-	line "習裝置！"
+	text "Hey! You've"
+	line "matched the last"
+	cont "three numbers!"
+
+	para "You've won second"
+	line "prize, an EXP."
+	cont "SHARE!"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "喔，你對中了末兩碼"
-	line "！"
-	para "恭喜獲得三等獎，PP"
-	line "提升劑！"
+	text "Ooh, you've"
+	line "matched the last"
+	cont "two numbers."
+
+	para "You've won third"
+	line "prize, a PP UP."
 	done
 
 RadioTower1FLuckyNumberManNoneOfYourIDNumbersMatchText:
-	text "哎呀，沒有任何一組"
-	line "ID號碼對中呢。"
+	text "Nope, none of your"
+	line "ID numbers match."
 	done
 
 RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
-	text "你的包包已經滿了，"
-	line "無法領取獎品。"
-	para "清出空間後再馬上回"
-	line "來領取吧。"
+	text "You've got no room"
+	line "for your prize."
+
+	para "Make room and come"
+	line "back right away."
 	done
 
 RadioTower1FRadioCardWomanOfferQuizText:
-	text "我們現在正在舉辦特"
-	line "別猜謎活動！"
-	para "只要連續答對五題，"
-	line "就能獲得「廣播卡」。"
-	para "裝進寶可裝置裡，就"
-	line "能隨時隨地收聽廣播"
-	cont "囉！"
-	para "要參加猜謎嗎？"
+	text "We have a special"
+	line "quiz campaign on"
+	cont "right now."
+
+	para "Answer five ques-"
+	line "tions correctly to"
+	cont "win a RADIO CARD."
+
+	para "Slide it into your"
+	line "#GEAR to play"
+
+	para "the radio anytime,"
+	line "anywhere."
+
+	para "Would you like to"
+	line "take the quiz?"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
-	text "第1題："
-	para "有沒有只在早上才會"
-	line "出現的寶可夢？"
+	text "Question 1:"
+
+	para "Is there a #MON"
+	line "that appears only"
+	cont "in the morning?"
 	done
 
 RadioTower1FRadioCardWomanQuestion2Text:
-	text "答對了！第2題："
-	para "這句話正確嗎？"
-	para "「在友好商店裡買不"
-	line "到樹果。」"
+	text "Correct!"
+	line "Question 2:"
+
+	para "Is this statement"
+	line "correct?"
+
+	para "You can't buy a"
+	line "BERRY at a MART."
 	done
 
 RadioTower1FRadioCardWomanQuestion3Text:
-	text "正中紅心！第3題："
-	para "秘傳學習器01裡面裝"
-	line "的招式是閃光嗎？"
+	text "Bull's-eye!"
+	line "Question 3:"
+
+	para "Does HM01 contain"
+	line "the move FLASH?"
 	done
 
 RadioTower1FRadioCardWomanQuestion4Text:
-	text "目前表現很好喔！第"
-	line "4題："
-	para "使用鳥寶可夢的桔梗"
-	line "道館館主，名字叫做"
-	cont "阿速嗎？"
+	text "So far so good!"
+	line "Question 4:"
+
+	para "Is FALKNER the"
+	line "VIOLET GYM LEADER"
+
+	para "who uses bird"
+	line "#MON?"
 	done
 
 RadioTower1FRadioCardWomanQuestion5Text:
-	text "哇！又答對了！最後"
-	line "一題："
-	para "滿金遊戲城的吃角子"
-	line "老虎轉盤上，有小火"
-	cont "龍的圖案嗎？"
+	text "Wow! Right again!"
+	line "Here's the final"
+	cont "question:"
+
+	para "Do GOLDENROD GAME"
+	line "CORNER's slots"
+
+	para "have CHARMANDER"
+	line "on their reels?"
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
-	text "賓果！全對！恭喜你"
-	line "！"
-	para "這是你的獎品，廣播"
-	line "卡！"
+	text "Bingo! You got it!"
+	line "Congratulations!"
+
+	para "Here's your prize,"
+	line "a RADIO CARD!"
 	done
 
 RadioTower1FPokegearIsARadioText:
-	text "<PLAYER>的寶可裝置"
-	line "現在可以當作廣播來"
-	cont "使用了！"
+	text "<PLAYER>'s #GEAR"
+	line "can now double as"
+	cont "a radio!"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:
-	text "請記得收聽我們的廣"
-	line "播節目喔。"
+	text "Please tune in to"
+	line "our radio shows."
 	done
 
 RadioTower1FRadioCardWomanWrongAnswerText:
-	text "哎呀，真可惜，答錯"
-	line "了。請再挑戰一次吧"
-	cont "！"
+	text "Oh, dear."
+	line "Sorry, but you"
+
+	para "got it wrong."
+	line "Please try again!"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
-	text "喔，這樣啊。改變心"
-	line "意的話隨時來找我喔"
-	cont "。"
+	text "Oh. I see. Please"
+	line "see me if you"
+	cont "change your mind."
 	done
 
 RadioTower1FLassText:
-	text "阿Ben是個超棒的DJ"
-	line "，他甜美的聲音聽得"
-	cont "我都快融化了！"
+	text "BEN is a fabulous"
+	line "DJ."
+
+	para "His sweet voice"
+	line "makes me melt!"
 	done
 
 RadioTower1FYoungsterText:
-	text "我超喜歡「寶可夢講"
-	line "座」的胡桃！"
-	para "雖然我只聽過她的聲"
-	line "音就是了。"
+	text "I love MARY, from"
+	line "#MON TALK."
+
+	para "I only know what"
+	line "she sounds like,"
+	cont "though."
 	done
 
 GruntM3SeenText:
-	text "我們終於佔領廣播塔"
-	line "了！"
-	para "現在大家都要見識到"
-	line "火箭隊真正的恐怖了"
-	cont "！"
-	para "讓你看看我們有多可"
-	line "怕！"
+	text "We've finally"
+	line "taken over the"
+	cont "RADIO TOWER!"
+
+	para "Now everyone will"
+	line "get to experience"
+
+	para "the true terror of"
+	line "TEAM ROCKET!"
+
+	para "We'll show you"
+	line "how scary we are!"
 	done
 
 GruntM3BeatenText:
-	text "太強了！我們必須盯"
-	line "緊你……"
+	text "Too strong! We"
+	line "must watch you…"
 	done
 
 GruntM3AfterBattleText:
-	text "你太強了，我們的計"
-	line "畫可能會被破壞，我"
-	cont "得去通知其他人……"
+	text "You're too strong."
+
+	para "Our plan could be"
+	line "ruined. I must"
+	cont "warn the others…"
 	done
 
 RadioTower1FDirectoryText:
-	text "1樓 接待處 2樓 "
-	line "販售部"
-	para "3樓 人事部 4樓 "
-	line "製作部"
-	para "5樓 局長室"
+	text "1F RECEPTION"
+	line "2F SALES"
+
+	para "3F PERSONNEL"
+	line "4F PRODUCTION"
+
+	para "5F DIRECTOR'S"
+	line "   OFFICE"
 	done
 
 RadioTower1FLuckyChannelSignText:
-	text "幸運頻道！"
-	para "用寶可夢的ID號碼贏"
-	line "大獎！"
-	para "多跟別人交換寶可夢"
-	line "來收集不同的ID號碼"
-	cont "吧！"
+	text "LUCKY CHANNEL!"
+
+	para "Win with #MON"
+	line "ID numbers!"
+
+	para "Trade your #MON"
+	line "to collect differ-"
+	cont "ent ID numbers!"
 	done
 
 RadioTower1F_MapEvents:

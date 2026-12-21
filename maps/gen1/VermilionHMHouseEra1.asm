@@ -11,13 +11,14 @@ VermilionHMHouseG1GentlemanScript:
 	jumptextfaceplayer VermilionHMHouseG1GentlemanScriptText
 
 VermilionHMHouseG1GentlemanScriptText:
-	text "寶可夢一旦學會秘傳"
-	line "招式，"
-	cont "就無法忘記那個招式"
-	cont "了。"
-	para "教寶可夢秘傳招式之"
-	line "前，"
-	cont "最好仔細考慮清楚。"
+	text "Once a #MON"
+	line "learns an HM move,"
+	cont "it can't forget"
+	cont "that move."
+	para "Think carefully"
+	line "before teaching"
+	cont "an HM move to"
+	cont "your #MON."
 	done
 VermilionHMHouseEra1_MapEvents:
 	db 0, 0 ; filler

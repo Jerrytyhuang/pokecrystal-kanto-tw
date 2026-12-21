@@ -109,32 +109,36 @@ RuinsOfAlphHoOhChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphHoOhChamberWallPatternLeftText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "Patterns appeared"
+	line "on the walls…"
 	done
 
 RuinsOfAlphHoOhChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "It's UNOWN text!"
 	done
 
 RuinsOfAlphHoOhChamberWallPatternRightText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "Patterns appeared"
+	line "on the walls…"
 	done
 
 RuinsOfAlphHoOhChamberWallHoleText:
-	text "牆上有個大洞！"
+	text "There's a big hole"
+	line "in the wall!"
 	done
 
 RuinsOfAlphHoOhChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "It's a replica of"
+	line "an ancient #-"
+	cont "MON."
 	done
 
 RuinsOfAlphHoOhChamberDescriptionText:
-	text "展動七彩羽翼在"
-	line "空中優雅翱翔的"
-	cont "寶可夢。"
+	text "A #MON that"
+	line "flew gracefully on"
+
+	para "rainbow-colored"
+	line "wings."
 	done
 
 RuinsOfAlphHoOhChamber_MapEvents:

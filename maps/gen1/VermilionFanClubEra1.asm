@@ -65,92 +65,100 @@ VermilionFanClubG1ReceptionistScript:
 
 
 VermilionFanClubG1ClefairyFanScriptText:
-	text "你不覺得我的皮皮"
-	line "尾巴很可愛嗎？"
+	text "Won't you admire"
+	line "my CLEFAIRY's"
+	cont "adorable tail?"
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "我最愛我的小海獅了"
-	line "！"
-	para "抱牠的時候，牠會吱"
-	line "吱叫喔！"
+	text "I just love my"
+	line "SEEL!"
+	para "It squeals when I"
+	line "hug it!"
 	done
 
 VermilionFanClubG1ReceptionistScriptText:
-	text "我們的會長"
-	line "很愛談論寶可夢。"
+	text "Our CHAIRMAN is"
+	line "very vocal about"
+	cont "#MON."
 	done
 
 VermilionFanClubG1IntroText:
-	text "我是寶可夢愛好者俱"
-	line "樂部的會長！"
-	para "我有超過100隻寶可"
-	line "夢，每一隻我都很愛"
-	cont "！"
-	para "說到寶可夢，我可是"
-	line "很講究的！"
-	para "所以……"
-	para "你是來聽我炫耀寶可"
-	line "夢的嗎？"
+	text "I chair the"
+	line "#MON Fan Club!"
+	para "I have more than"
+	line "100 #MON. I"
+	cont "love them all!"
+	para "I'm very fussy"
+	line "when it comes to"
+	cont "#MON!"
+	para "So..."
+	para "Did you come to"
+	line "hear me brag about"
+	cont "my #MON?"
 	done
 
 VermilionFanClubG1StoryText:
-	text "很好！那你仔細聽著"
-	line "！"
-	para "我最喜歡的烈焰馬……"
-	para "牠……可愛……漂亮……聰"
-	line "明……"
-	cont "再加上……超棒的……"
-	para "你也這麼覺得吧？……"
-	line "喔對了……牠……"
-	cont "真是迷人……"
-	para "溫柔……"
-	line "我好愛牠！"
-	para "睡覺的時候……抱著牠"
-	line "……"
-	cont "暖呼呼的……"
-	para "……哎呀！看看現在幾"
-	line "點了！"
-	cont "耽誤你太久了！"
-	para "謝謝你聽我說完！"
-	line "這個送給你！"
+	text "Good! Then listen"
+	line "up!"
+	para "My favorite"
+	line "RAPIDASH..."
+	para "It...cute..."
+	line "lovely...smart..."
+	cont "plus...amazing..."
+	para "you think so?..."
+	line "oh yes...it..."
+	cont "stunning..."
+	para "kindly... love it!"
+	para "Hug it...when..."
+	line "sleeping...warm"
+	cont "and cuddly..."
+	para "...Oops! Look at"
+	line "the time! I kept"
+	cont "you too long!"
+	para "Thanks for hearing"
+	line "me out! I want you"
+	cont "to have this!"
 	done
 
 VermilionFanClubG1VoucherText:
-	text "<PLAYER>得到了"
-	line "自行車兌換券！"
+	text "<PLAYER> received a"
+	line "BIKE VOUCHER!"
 	done
 
 VermilionFanClubG1ExplainText:
-	text "拿它去換一輛自行車"
-	line "吧！"
-	para "別擔心，我的大嘴雀"
-	line "會用飛翔帶我到處去"
-	cont "！"
-	para "所以我用不著自行車"
-	line "！"
-	para "希望你喜歡騎車！"
+	text "Exchange that for"
+	line "a BICYCLE!"
+	para "Don't worry, my"
+	line "FEAROW will FLY me"
+	cont "anywhere!"
+	para "So, I don't need a"
+	line "BICYCLE!"
+	para "I hope you like"
+	line "cycling!"
 	done
 
 VermilionFanClubG1NoStoryText:
-	text "喔。"
-	para "等你想聽我說故事的"
-	line "時候再來吧！"
+	text "Oh."
+	para "Come back when you"
+	line "want to hear my"
+	cont "story!"
 	done
 
 VermilionFanClubG1FinalText:
-	text "你好啊，<PLAYER>！"
-	para "又來找我聊寶可夢嗎"
-	line "？"
-	para "不是？真可惜！"
+	text "Hello, <PLAYER>!"
+	para "Did you come see"
+	line "me about my"
+	cont "#MON again?"
+	para "No? Too bad!"
 	done
 
 VermilionFanClubG1ClefairyText:
-	text "皮皮：皮皮！"
+	text "CLEFAIRY: Pippii!"
 	done
 
 VermilionFanClubG1SeelText:
-	text "小海獅：啾嗚！"
+	text "SEEL: Kyuoo!"
 	done
 VermilionFanClubEra1_MapEvents:
 	db 0, 0 ; filler

@@ -107,101 +107,129 @@ CarefulSwimmingSign:
 	jumptext CarefulSwimmingSignText
 
 SwimmermHaroldSeenText:
-	text "你有在晚上去海邊"
-	line "游過泳嗎？"
+	text "Have you ever gone"
+	line "swimming in the"
+	cont "sea at night?"
 	done
 
 SwimmermHaroldBeatenText:
-	text "咕嚕…"
+	text "Glub…"
 	done
 
 SwimmermHaroldAfterBattleText:
-	text "晚上的大海好漆黑，"
-	line "感覺好像會把人"
-	cont "吞進去一樣。"
+	text "At night, the sea"
+	line "turns black. It"
+
+	para "feels like it will"
+	line "swallow you up."
 	done
 
 SwimmermTuckerSeenText:
-	text "呼、呼…"
-	line "再…一下下…"
-	cont "就到淺紅市了…"
+	text "Pant, pant…"
+	line "Just… a little…"
+
+	para "farther… to…"
+	line "FUCHSIA…"
 	done
 
 SwimmermTuckerBeatenText:
-	text "我要溺水了！"
+	text "I'm drowning!"
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "我…邀女朋友一起"
-	line "游去淺紅市…呼…"
+	text "I… asked my girl-"
+	line "friend to swim to"
+	cont "FUCHSIA… Gasp…"
 	done
 
 SwimmerfDawnSeenText:
-	text "我最討厭沒骨氣的"
-	line "膽小鬼了！"
+	text "I'm disgusted by"
+	line "wimpy people!"
 	done
 
 SwimmerfDawnBeatenText:
-	text "比游泳我可不會"
-	line "輸給你…"
+	text "I could beat you"
+	line "at swimming…"
 	done
 
 SwimmerfDawnAfterBattleText:
-	text "淺紅市到雙子島"
-	line "明明游一下就到了…"
+	text "It's a quick swim"
+	line "between FUCHSIA"
 
-	para "真是的，我男朋友"
-	line "真沒用！"
+	para "and SEAFOAM IS-"
+	line "LANDS…"
+
+	para "Sheesh, some big"
+	line "man my boyfriend"
+
+	para "is! What a wimp!"
 	done
 
 SwimmermJeromeSeenText:
-	text "游泳？我超不會的。"
-	line "我只在淺水區玩水。"
+	text "Swimming?"
+	line "I'm lousy at it."
+
+	para "I'm just splashing"
+	line "around in these"
+	cont "shallow waters."
 	done
 
 SwimmermJeromeBeatenText:
-	text "我以為我會贏的。"
+	text "I thought I could"
+	line "win."
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "我雖然不擅長游泳，"
-	line "但我很喜歡大海。"
+	text "I might be bad at"
+	line "swimming, but I"
+	cont "love the sea."
 	done
 
 Route19Fisher1Text:
-	text "抱歉，這條路正在"
-	line "施工封閉中。"
+	text "Sorry. This road"
+	line "is closed for"
+	cont "construction."
 
-	para "要去紅蓮島的話，"
-	line "請從真新鎮往南走。"
+	para "If you want to get"
+	line "to CINNABAR, you'd"
+
+	para "better go south"
+	line "from PALLET TOWN."
 	done
 
 Route19Fisher1Text_RocksCleared:
-	text "滿身大汗了。"
-	line "來去游泳吧！"
+	text "I'm all sweaty."
+	line "Time for a swim!"
 	done
 
 Route19Fisher2Text:
-	text "不曉得搬完這堆石頭"
-	line "還要多久呢…"
+	text "Who knows how long"
+	line "it would take to"
+	cont "move this boulder…"
 	done
 
 Route19Fisher2Text_RocksCleared:
-	text "道路工程完工了。"
-	line "現在又可以釣魚囉。"
+	text "The roadwork is"
+	line "finally finished."
+
+	para "Now I can go"
+	line "fishing again."
 	done
 
 Route19SignText:
-	text "１９號道路"
+	text "ROUTE 19"
 
-	para "淺紅市－雙子島"
+	para "FUCHSIA CITY -"
+	line "SEAFOAM ISLANDS"
 	done
 
 CarefulSwimmingSignText:
-	text "游泳前往雙子島時"
-	line "請務必小心安全。"
+	text "Please be careful"
+	line "if you are swim-"
+	cont "ming to SEAFOAM"
+	cont "ISLANDS."
 
-	para "淺紅市警署"
+	para "FUCHSIA POLICE"
 	done
 
 Route19_MapEvents:

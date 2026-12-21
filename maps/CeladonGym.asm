@@ -111,144 +111,158 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "莉佳：妳好……"
-	line "今天天氣真好呢，"
+	text "ERIKA: Hello…"
+	line "Lovely weather,"
 
-	para "好舒服喔……"
-	line "讓人好想打瞌睡…"
+	para "isn't it?"
+	line "It's so pleasant…"
 
-	para "我叫做莉佳，"
-	line "是玉蟲道館的"
-	cont "道館館主。"
+	para "…I'm afraid I may"
+	line "doze off…"
 
-	para "……哎呀？你是"
-	line "從城都遠道而來的"
-	cont "嗎？真難得呢……"
+	para "My name is ERIKA."
+	line "I am the LEADER of"
+	cont "CELADON GYM."
 
-	para "喔，抱歉，我沒有"
-	line "注意到你想來"
-	cont "挑戰我呢。"
+	para "…Oh? All the way"
+	line "from JOHTO, you"
+	cont "say? How nice…"
 
-	para "好吧，但我是不會"
-	line "輸的喔。"
+	para "Oh. I'm sorry, I"
+	line "didn't realize"
+
+	para "that you wished to"
+	line "challenge me."
+
+	para "Very well, but I"
+	line "shall not lose."
 	done
 
 ErikaBeatenText:
-	text "莉佳：哎呀！"
-	line "我認輸了……"
+	text "ERIKA: Oh!"
+	line "I concede defeat…"
 
-	para "你真的非常強呢…"
+	para "You are remarkably"
+	line "strong…"
 
-	para "這個彩虹徽章"
-	line "就送給你吧……"
+	para "I shall give you"
+	line "RAINBOWBADGE…"
 	done
 
 PlayerReceivedRainbowBadgeText:
-	text "<PLAYER>獲得了"
-	line "彩虹徽章！"
+	text "<PLAYER> received"
+	line "RAINBOWBADGE."
 	done
 
 ErikaExplainTMText:
-	text "莉佳：這是一場"
-	line "很愉快的對戰呢。"
+	text "ERIKA: That was a"
+	line "delightful match."
 
-	para "我也受到激勵了。"
-	line "請收下這個"
-	cont "招式學習器吧。"
+	para "I felt inspired."
+	line "Please, I wish you"
+	cont "to have this TM."
 
-	para "裡面是終極吸取。"
+	para "It is GIGA DRAIN."
 
-	para "它可以吸取對手"
-	line "一半的傷害，"
-	cont "來回復寶可夢的"
-	cont "體力喔。"
+	para "It is a wonderful"
+	line "move that drains"
 
-	para "如果你喜歡的話，"
-	line "請拿去用吧……"
+	para "half the damage it"
+	line "inflicts to heal"
+	cont "your #MON."
+
+	para "Please use it if"
+	line "it pleases you…"
 	done
 
 ErikaAfterBattleText:
-	text "莉佳：輸了的感覺"
-	line "真不好受呢……"
+	text "ERIKA: Losing"
+	line "leaves a bitter"
+	cont "aftertaste…"
 
-	para "但知道這世上有"
-	line "這麼強的訓練家，"
+	para "But knowing that"
+	line "there are strong"
 
-	para "也會激勵我變得"
-	line "更強喔……"
+	para "trainers spurs me"
+	line "to do better…"
 	done
 
 LassMichelleSeenText:
-	text "你覺得只有女生的"
-	line "道館很稀奇嗎？"
+	text "Do you think a"
+	line "girls-only GYM"
+	cont "is rare?"
 	done
 
 LassMichelleBeatenText:
-	text "啊，討厭啦！"
+	text "Oh, bleah!"
 	done
 
 LassMichelleAfterBattleText:
-	text "我只是不小心"
-	line "大意而已啦！"
+	text "I just got care-"
+	line "less, that's all!"
 	done
 
 PicnickerTanyaSeenText:
-	text "喔，要對戰嗎？"
-	line "雖然有點可怕，"
-	cont "但好吧！"
+	text "Oh, a battle?"
+	line "That's kind of"
+	cont "scary, but OK!"
 	done
 
 PicnickerTanyaBeatenText:
-	text "喔，就這樣嗎？"
+	text "Oh, that's it?"
 	done
 
 PicnickerTanyaAfterBattleText:
-	text "哇，你有這麼多"
-	line "徽章啊！難怪"
-	cont "我贏不了你！"
+	text "Oh, look at all"
+	line "your BADGES. No"
+
+	para "wonder I couldn't"
+	line "win!"
 	done
 
 BeautyJuliaSeenText:
-	text "你剛才是在看花，"
-	line "還是在看我呢？"
+	text "Were you looking"
+	line "at these flowers"
+	cont "or at me?"
 	done
 
 BeautyJuliaBeatenText:
-	text "真討厭！"
+	text "How annoying!"
 	done
 
 BeautyJuliaAfterBattleText:
-	text "要怎麼樣才能變得"
-	line "像莉佳大人一樣"
-	cont "端莊淑女呢？"
+	text "How do I go about"
+	line "becoming ladylike"
+	cont "like ERIKA?"
 	done
 
 TwinsJoAndZoe1SeenText:
-	text "讓你見識莉佳教我們"
-	line "的寶可夢招式吧！"
+	text "We'll show you"
+	line "#MON moves that"
+	cont "ERIKA taught us!"
 	done
 
 TwinsJoAndZoe1BeatenText:
-	text "啊…我們輸了…"
+	text "Oh… We lost…"
 	done
 
 TwinsJoAndZoe1AfterBattleText:
-	text "莉佳大人會幫我們"
-	line "報仇的！"
+	text "ERIKA will get you"
+	line "back for us!"
 	done
 
 TwinsJoAndZoe2SeenText:
-	text "我們會保護好"
-	line "莉佳大人的！"
+	text "We're going to"
+	line "protect ERIKA!"
 	done
 
 TwinsJoAndZoe2BeatenText:
-	text "我們贏不了……"
+	text "We couldn't win…"
 	done
 
 TwinsJoAndZoe2AfterBattleText:
-	text "莉佳大人可是比我們"
-	line "強非常多喔！"
+	text "ERIKA is much,"
+	line "much stronger!"
 	done
 
 CeladonGym_MapEvents:

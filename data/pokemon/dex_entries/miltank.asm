@@ -1,10 +1,10 @@
-	db "奶牛@" ; species name
-	dw 12, 755 ; height (dm), weight (hg)
+	db "MILK COW@" ; species name
+	dw 311, 1660 ; height, weight
 
-	db   "想要幫大奶罐擠出"
-	next "新鮮的牛奶，"
-	next "就必須要掌握一套"
+	db   "In order to milk a"
+	next "MILTANK, one must"
+	next "have a knack for"
 
-	page "有節奏地上下拉動"
-	next "乳房的熟練技巧"
-	next "才行。@"
+	page "rhythmically pull-"
+	next "ing up and down"
+	next "on its udders.@"

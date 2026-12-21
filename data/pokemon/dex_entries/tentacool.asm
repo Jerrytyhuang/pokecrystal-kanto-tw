@@ -1,10 +1,10 @@
-	db "水母@" ; species name
-	dw 9, 455 ; height (dm), weight (hg)
+	db "JELLYFISH@" ; species name
+	dw 211, 1000 ; height, weight
 
-	db   "隨著海浪在海面上"
-	next "載浮載沉的同時，"
-	next "會用帶毒的觸手"
+	db   "As it floats along"
+	next "on the waves, it"
+	next "uses its toxic"
 
-	page "去刺傷任何不小心"
-	next "觸碰到牠的生物，"
-	next "讓對方中毒麻痺。@"
+	page "feelers to stab"
+	next "anything it"
+	next "touches.@"

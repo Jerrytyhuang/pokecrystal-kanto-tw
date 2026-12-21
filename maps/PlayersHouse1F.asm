@@ -211,154 +211,176 @@ MomWalksBackMovement:
 	step_end
 
 ElmsLookingForYouText:
-	text "啊，<PLAYER>！"
-	line "鄰居空木博士"
+	text "Oh, <PLAYER>…! Our"
+	line "neighbor, PROF."
 
-	para "剛才在找你喔。"
+	para "ELM, was looking"
+	line "for you."
 
-	para "他說好像有事情"
-	line "想拜託你幫忙。"
+	para "He said he wanted"
+	line "you to do some-"
+	cont "thing for him."
 
-	para "對了！差點忘了！"
-	line "你的寶可夢裝置"
+	para "Oh! I almost for-"
+	line "got! Your #MON"
 
-	para "已經從修理店"
-	line "拿回來囉。"
+	para "GEAR is back from"
+	line "the repair shop."
 
-	para "拿去吧！"
+	para "Here you go!"
 	done
 
 MomGivesPokegearText:
-	text "寶可夢裝置，"
-	line "簡稱寶可裝置。"
+	text "#MON GEAR, or"
+	line "just #GEAR."
 
-	para "想成為出色的"
-	line "訓練家，這個可"
-	cont "是必備的工具呢。"
+	para "It's essential if"
+	line "you want to be a"
+	cont "good trainer."
 
-	para "啊，星期幾還沒有"
-	line "設定喔。"
+	para "Oh, the day of the"
+	line "week isn't set."
 
-	para "可別忘記設定了！"
+	para "You mustn't forget"
+	line "that!"
 	done
 
 IsItDSTText:
-	text "現在是夏令時間嗎？"
+	text "Is it Daylight"
+	line "Saving Time now?"
 	done
 
 ComeHomeForDSTText:
-	text "如果要調整夏令"
-	line "時間的時鐘，"
+	text "Come home to"
+	line "adjust your clock"
 
-	para "隨時都可以回來"
-	line "找媽媽喔。"
+	para "for Daylight"
+	line "Saving Time."
 
-	para "對了，你知道"
-	line "電話怎麼用嗎？"
+	para "By the way, do you"
+	line "know how to use"
+	cont "the PHONE?"
 	done
 
 KnowTheInstructionsText:
-	text "只要打開寶可裝置，"
-	line "再選擇電話圖示"
-	cont "對吧？"
+	text "Don't you just"
+	line "turn the #GEAR"
+
+	para "on and select the"
+	line "PHONE icon?"
 	done
 
 DontKnowTheInstructionsText:
-	text "我來看一下說明書。"
+	text "I'll read the"
+	line "instructions."
 
-	para "只要打開寶可裝置，"
-	line "再選擇電話圖示。"
+	para "Turn the #GEAR"
+	line "on and select the"
+	cont "PHONE icon."
 	done
 
 InstructionsNextText:
-	text "電話號碼會保存在"
-	line "記憶體裡。"
+	text "Phone numbers are"
+	line "stored in memory."
 
-	para "只要選擇想打給"
-	line "的人就可以了。"
+	para "Just choose a name"
+	line "you want to call."
 
-	para "真是太方便了呢！"
+	para "Gee, isn't that"
+	line "convenient?"
 	done
 
 HurryUpElmIsWaitingText:
-	text "空木博士在等你喔。"
+	text "PROF.ELM is wait-"
+	line "ing for you."
 
-	para "快點過去吧，寶貝！"
+	para "Hurry up, baby!"
 	done
 
 SoWhatWasProfElmsErrandText:
-	text "原來如此，空木博士"
-	line "拜託你的是這件事？"
+	text "So, what was PROF."
+	line "ELM's errand?"
 
-	para "……"
+	para "…"
 
-	para "聽起來確實很辛苦。"
+	para "That does sound"
+	line "challenging."
 
-	para "不過，能被人這樣"
-	line "信賴，應該要覺得"
-	cont "驕傲才對喔。"
+	para "But, you should be"
+	line "proud that people"
+	cont "rely on you."
 	done
 
 ImBehindYouText:
-	text "<PLAYER>，加油！"
+	text "<PLAYER>, do it!"
 
-	para "媽媽永遠都會"
-	line "支持你的！"
+	para "I'm behind you all"
+	line "the way!"
 	done
 
 NeighborMornIntroText:
-	text "早安，<PLAY_G>！"
+	text "Good morning,"
+	line "<PLAY_G>!"
 
-	para "我來串個門子囉！"
+	para "I'm visiting!"
 	done
 
 NeighborDayIntroText:
-	text "你好呀，<PLAY_G>！"
-	line "我來串個門子囉！"
+	text "Hello, <PLAY_G>!"
+	line "I'm visiting!"
 	done
 
 NeighborNiteIntroText:
-	text "晚安，<PLAY_G>！"
+	text "Good evening,"
+	line "<PLAY_G>!"
 
-	para "我來串個門子囉！"
+	para "I'm visiting!"
 	done
 
 NeighborText:
-	text "<PLAY_G>，你聽說"
-	line "了嗎？"
+	text "<PLAY_G>, have you"
+	line "heard?"
 
-	para "我女兒一直說要當"
-	line "空木博士的助手。"
+	para "My daughter is"
+	line "adamant about"
 
-	para "她是真的很喜歡"
-	line "寶可夢呢！"
+	para "becoming PROF."
+	line "ELM's assistant."
+
+	para "She really loves"
+	line "#MON!"
 	done
 
 PlayersHouse1FStoveText:
-	text "媽媽的拿手好菜！"
+	text "Mom's specialty!"
 
-	para "紅蓮火山漢堡！"
+	para "CINNABAR VOLCANO"
+	line "BURGER!"
 	done
 
 PlayersHouse1FSinkText:
-	text "流理台一塵不染。"
-	line "媽媽很愛乾淨。"
+	text "The sink is spot-"
+	line "less. Mom likes it"
+	cont "clean."
 	done
 
 PlayersHouse1FFridgeText:
-	text "看看冰箱裡有什麼…"
+	text "Let's see what's"
+	line "in the fridge…"
 
-	para "美味之水和"
-	line "好喝的果汁牛奶！"
+	para "FRESH WATER and"
+	line "tasty LEMONADE!"
 	done
 
 PlayersHouse1FTVText:
-	text "電視正在播電影："
-	line "星空下，兩個男孩"
+	text "There's a movie on"
+	line "TV: Stars dot the"
 
-	para "搭著火車去冒險……"
+	para "sky as two boys"
+	line "ride on a train…"
 
-	para "我也該出發了！"
+	para "I'd better get"
+	line "rolling too!"
 	done
 
 PlayersHouse1F_MapEvents:

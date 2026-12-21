@@ -65,182 +65,181 @@ Route13G1Sign:
 	jumptext Route13G1SignText
 
 TrainerRoute13G1ASeenText:
-	text "我的鳥寶可夢"
-	line "想打一架！"
+	text "My bird #MON"
+	line "want to scrap!"
 	done
 
 TrainerRoute13G1ABeatenText:
-	text "我的"
-	line "鳥組合輸了？"
+	text "My"
+	line "bird combo lost?"
 	done
 
 TrainerRoute13G1AAfterText:
-	text "我的寶可夢"
-	line "雖然輸了，"
-	cont "看起來還是很開心。"
+	text "My #MON look"
+	line "happy even though"
+	cont "they lost."
 	done
 
 TrainerRoute13G1BSeenText:
-	text "大家都說"
-	line "我以小孩來說"
-	cont "很厲害！"
+	text "I'm told I'm good"
+	line "for a kid!"
 	done
 
 TrainerRoute13G1BBeatenText:
-	text "噢！"
-	line "我輸了！"
+	text "Ohh!"
+	line "I lost!"
 	done
 
 TrainerRoute13G1BAfterText:
-	text "我想成為"
-	line "好的訓練家。"
-	cont "我會努力修行。"
+	text "I want to become"
+	line "a good trainer."
+	cont "I'll train hard."
 	done
 
 TrainerRoute13G1CSeenText:
-	text "哇！你的徽章"
-	line "好酷喔！"
+	text "Wow! Your BADGEs"
+	line "are too cool!"
 	done
 
 TrainerRoute13G1CBeatenText:
-	text "還"
-	line "不夠！"
+	text "Not"
+	line "enough!"
 	done
 
 TrainerRoute13G1CAfterText:
-	text "那些徽章是"
-	line "從道館館主那裡"
-	cont "拿到的吧。我知道！"
+	text "You got those"
+	line "BADGEs from GYM"
+	cont "LEADERs. I know!"
 	done
 
 TrainerRoute13G1DSeenText:
-	text "我可愛的寶可夢"
-	line "想跟你"
-	cont "交個朋友。"
+	text "My cute #MON"
+	line "wish to make your"
+	cont "acquaintance."
 	done
 
 TrainerRoute13G1DBeatenText:
-	text "哇！"
-	line "你完全贏了！"
+	text "Wow!"
+	line "You totally won!"
 	done
 
 TrainerRoute13G1DAfterText:
-	text "要讓寶可夢"
-	line "戰鬥，牠們才會"
-	cont "變強！"
+	text "You have to make"
+	line "#MON fight to"
+	cont "toughen them up!"
 	done
 
 TrainerRoute13G1ESeenText:
-	text "我曾經在洞窟裡"
-	line "找到過敏捷劑。"
+	text "I found CARBOS in"
+	line "a cave once."
 	done
 
 TrainerRoute13G1EBeatenText:
-	text "搞砸"
-	line "了！"
+	text "Just"
+	line "messed up!"
 	done
 
 TrainerRoute13G1EAfterText:
-	text "敏捷劑提升了"
-	line "我的寶可夢的"
-	cont "速度。"
+	text "CARBOS boosted"
+	line "the SPEED of my"
+	cont "#MON."
 	done
 
 TrainerRoute13G1FSeenText:
-	text "風往我這邊"
-	line "吹了！"
+	text "The wind's blowing"
+	line "my way!"
 	done
 
 TrainerRoute13G1FBeatenText:
-	text "風向"
-	line "變了！"
+	text "The"
+	line "wind turned!"
 	done
 
 TrainerRoute13G1FAfterText:
-	text "我輸了。"
-	line "我還是用飛翔"
-	cont "回家吧。"
+	text "I'm beat. I guess"
+	line "I'll FLY home."
 	done
 
 TrainerRoute13G1GSeenText:
-	text "好啊，"
-	line "我陪你玩！"
+	text "Sure, I'll play"
+	line "with you!"
 	done
 
 TrainerRoute13G1GBeatenText:
-	text "噢！"
-	line "你這小野蠻人！"
+	text "Oh!"
+	line "You little brute!"
 	done
 
 TrainerRoute13G1GAfterText:
-	text "不知道公的還是"
-	line "母的寶可夢"
-	cont "比較強呢？"
+	text "I wonder which is"
+	line "stronger, male or"
+	cont "female #MON?"
 	done
 
 TrainerRoute13G1HSeenText:
-	text "你想跟我"
-	line "玩寶可夢嗎？"
+	text "Do you want to"
+	line "#MON with me?"
 	done
 
 TrainerRoute13G1HBeatenText:
-	text "已經"
-	line "結束了？"
+	text "It's over"
+	line "already?"
 	done
 
 TrainerRoute13G1HAfterText:
-	text "我對寶可夢"
-	line "一竅不通。"
-	cont "我只喜歡帥的！"
+	text "I don't know"
+	line "anything about"
+	cont "#MON. I just"
+	cont "like cool ones!"
 	done
 
 TrainerRoute13G1ISeenText:
-	text "你在"
-	line "看什麼啦？"
+	text "What're you"
+	line "lookin' at?"
 	done
 
 TrainerRoute13G1IBeatenText:
-	text "可惡！"
-	line "齒輪脫落了！"
+	text "Dang!"
+	line "Stripped gears!"
 	done
 
 TrainerRoute13G1IAfterText:
-	text "滾開啦！"
+	text "Get lost!"
 	done
 
 TrainerRoute13G1JSeenText:
-	text "我一直都用"
-	line "鳥寶可夢！"
+	text "I always go with"
+	line "bird #MON!"
 	done
 
 TrainerRoute13G1JBeatenText:
-	text "沒"
-	line "力氣了！"
+	text "Out"
+	line "of power!"
 	done
 
 TrainerRoute13G1JAfterText:
-	text "真希望我能像"
-	line "波波和比比鳥"
-	cont "一樣飛翔……"
+	text "I wish I could"
+	line "fly like PIDGEY"
+	cont "and PIDGEOTTO..."
 	done
 
 Route13G1TrainerTips1Text:
-	text "訓練家小提示"
-	para "看看那根柱子的"
-	line "左邊！"
+	text "TRAINER TIPS"
+	para "Look to the left"
+	line "of that post!"
 	done
 
 Route13G1TrainerTips2Text:
-	text "訓練家小提示"
-	para "在道具畫面中按"
-	line "選擇鍵，可以"
-	cont "調換道具的順序！"
+	text "TRAINER TIPS"
+	para "Use SELECT to"
+	line "switch items in"
+	cont "the ITEM window!"
 	done
 
 Route13G1SignText:
-	text "１３號道路"
-	line "往北是"
-	cont "寂靜之橋"
+	text "ROUTE 13"
+	line "North to SILENCE"
+	cont "BRIDGE"
 	done
 Route13Gen1_MapEvents:
 	db 0, 0 ; filler

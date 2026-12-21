@@ -1,47 +1,44 @@
 KenjiAnswerPhoneText:
-	text "我是@"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "<PLAYER>！多美的"
-	line "早晨啊，對吧？"
+	para "<PLAYER>! Beautiful"
+	line "morning, hey?"
 	done
 
 KenjiAnswerPhoneDayText:
-	text "我是@"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "<PLAYER>！天氣真"
-	line "好啊，對吧？"
+	para "<PLAYER>! Beautiful"
+	line "weather, hey?"
 	done
 
 KenjiAnswerPhoneNiteText:
-	text "我是@"
 	text_ram wStringBuffer3
-	text "……"
+	text " here…"
 
-	para "<PLAYER>！月色真"
-	line "美啊，對吧？"
+	para "<PLAYER>! Beautiful"
+	line "moonlight, hey?"
 	done
 
 KenjiGreetText:
-	text "嘿，<PLAYER>！"
-	line "我是@"
+	text "Hey, <PLAYER>!"
+	line "This is @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 KenjiGreetDayText:
-	text "嘿，<PLAYER>！"
-	line "我是@"
+	text "Hey, <PLAYER>!"
+	line "This is @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done
 
 KenjiGreetNiteText:
-	text "嘿，<PLAYER>！"
-	line "我是@"
+	text "Hey, <PLAYER>!"
+	line "This is @"
 	text_ram wStringBuffer3
-	text "！"
+	text "!"
 	done

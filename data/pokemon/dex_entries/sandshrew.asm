@@ -1,10 +1,10 @@
-	db "鼠@" ; species name
-	dw 6, 120 ; height (dm), weight (hg)
+	db "MOUSE@" ; species name
+	dw 200, 260 ; height, weight
 
-	db   "比較喜歡乾燥且"
-	next "充滿沙地的地方，"
-	next "因為在遇到危險的"
+	db   "It prefers dry,"
+	next "sandy places"
+	next "because it uses"
 
-	page "時候，牠可以利用"
-	next "周圍的沙子來掩護"
-	next "並保護自己。@"
+	page "the sand to"
+	next "protect itself"
+	next "when threatened.@"

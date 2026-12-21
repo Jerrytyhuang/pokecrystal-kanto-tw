@@ -1,53 +1,56 @@
 BethAskNumber1Text:
-	text "我好久沒輸過了…"
+	text "It's been a while"
+	line "since I lost…"
 
-	para "你對戰的實力非常"
-	line "厲害呢。"
+	para "You're very good"
+	line "at battling."
 
-	para "改天我們一定要再"
-	line "對戰一次。"
+	para "We should battle"
+	line "again sometime."
 
-	para "藉由挑戰像你這樣"
-	line "強大的訓練家，我"
-	cont "覺得自己也能變強"
-	cont "。"
+	para "By challenging a"
+	line "tough trainer like"
 
-	para "所以怎麼樣？"
+	para "you, I think I can"
+	line "get better too."
 
-	para "能給我你的電話號"
-	line "碼嗎？"
+	para "So how about it?"
+
+	para "Would you give me"
+	line "your phone number?"
 	done
 
 BethAskNumber2Text:
-	text "藉由挑戰像你這樣"
-	line "強大的訓練家，我"
-	cont "覺得自己也能變強"
-	cont "。"
+	text "By challenging a"
+	line "tough trainer like"
 
-	para "所以怎麼樣？"
+	para "you, I think I can"
+	line "get better too."
 
-	para "能給我你的電話號"
-	line "碼嗎？"
+	para "So how about it?"
+
+	para "Would you give me"
+	line "your phone number?"
 	done
 
 BethNumberAcceptedText:
-	text "改天再一起對戰吧"
-	line "！"
+	text "Let's battle again"
+	line "sometime!"
 	done
 
 BethNumberDeclinedText:
-	text "真可惜……"
+	text "That's too bad…"
 
-	para "如果你改變心意了"
-	line "再告訴我吧。"
+	para "Let me know if you"
+	line "change your mind."
 	done
 
 BethPhoneFullText:
-	text "啊呀，你的電話簿"
-	line "容量已經滿了。"
+	text "Oh no. Your phone"
+	line "is out of memory."
 	done
 
 BethRematchText:
-	text "真是讓我好等啊！"
-	line "我們開始吧！"
+	text "You sure kept me"
+	line "waiting! Let's go!"
 	done

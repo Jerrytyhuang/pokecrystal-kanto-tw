@@ -1,51 +1,59 @@
 RalphAnswerPhoneText:
-	text "喂？啊，<PLAY_G>。"
+	text "Yes? Ah, <PLAY_G>."
 
-	para "打電話會先報上名"
-	line "字，真是個懂禮貌"
-	cont "的好孩子呢。"
+	para "You're courteous"
+	line "enough to state"
+
+	para "your name when you"
+	line "call on the phone."
 	done
 
 RalphAnswerPhoneDayText:
-	text "喂？啊，<PLAY_G>。"
+	text "Yes? Ah, <PLAY_G>."
 
-	para "打電話會先報上名"
-	line "字，真是個懂禮貌"
-	cont "的好孩子呢。"
+	para "You're courteous"
+	line "enough to state"
+
+	para "your name when you"
+	line "call on the phone."
 	done
 
 RalphAnswerPhoneNiteText:
-	text "喂？啊，<PLAY_G>。"
+	text "Yes? Ah, <PLAY_G>."
 
-	para "打電話會先報上名"
-	line "字，真是個懂禮貌"
-	cont "的好孩子呢。"
+	para "You're courteous"
+	line "enough to state"
+
+	para "your name when you"
+	line "call on the phone."
 	done
 
 RalphGreetText:
-	text "嗨，我是@"
+	text "Hiya, it's Uncle"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "大叔啦。"
+	text "."
 	done
 
 RalphGreetDayText:
-	text "嗨，我是@"
+	text "Hiya, it's Uncle"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "大叔啦。"
+	text "."
 	done
 
 RalphGreetNiteText:
-	text "嗨，我是@"
+	text "Hiya, it's Uncle"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "大叔啦。"
+	text "."
 	done
 
 RalphGenericText:
-	text "你有好好照顧你的"
-	line "寶可夢嗎？一定要"
-	cont "善待自己的夥伴喔"
-	cont "！"
+	text "Are you taking"
+	line "good care of your"
+
+	para "#MON? You have"
+	line "to be good to your"
+	cont "partners!"
 	done

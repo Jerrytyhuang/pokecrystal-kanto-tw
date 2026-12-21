@@ -29,29 +29,31 @@ SaffronMartCooltrainerFScript:
 	jumptextfaceplayer SaffronMartCooltrainerFText
 
 SaffronMartYellowSuperNerdText:
-	text "黃金噴霧比"
-	line "白銀噴霧更持久，"
-	cont "能讓弱小的"
-	cont "寶可夢不敢靠近！"
+	text "MAX REPEL lasts"
+	line "longer than SUPER"
+	cont "REPEL for keeping"
+	cont "weak #MON away!"
 	done
 
 SaffronMartYellowCooltrainerFText:
-	text "活力碎片很貴，"
-	line "但可以讓瀕死的"
-	cont "寶可夢復活！"
+	text "REVIVE is costly,"
+	line "but it revives"
+	cont "fainted #MON!"
 	done
 
 SaffronMartCooltrainerMText:
-	text "紫苑鎮那邊蓋了"
-	line "一座好大的廣播塔。"
+	text "There's a big"
+	line "RADIO TOWER in"
+	cont "LAVENDER."
 	done
 
 SaffronMartCooltrainerFText:
-	text "我也想變得更強，"
-	line "但現在還不夠格……"
+	text "I want to become"
+	line "stronger, but I'm"
+	cont "not good yet…"
 
-	para "改天能請你教教我"
-	line "訣竅嗎？"
+	para "Could you show me"
+	line "how sometime?"
 	done
 
 SaffronMart_MapEvents:

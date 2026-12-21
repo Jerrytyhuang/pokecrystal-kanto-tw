@@ -16,26 +16,35 @@ FishingDudesHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 FishingDudeText:
-	text "我是釣魚兄弟大哥。"
+	text "I am the FISHING"
+	line "DUDE, the elder of"
+	cont "the FISHING BROS."
 
-	para "你有見過憤怒之湖的"
-	line "釣魚名人嗎？"
+	para "Have you met the"
+	line "FISHING GURU at"
+	cont "LAKE OF RAGE?"
 
-	para "他的夢想是親眼看到"
-	line "世界最大的鯉魚王。"
+	para "He dreams about"
+	line "seeing the world's"
+	cont "greatest MAGIKARP."
 
-	para "你有釣到鯉魚王時，"
-	line "可以拿給他看看喔。"
+	para "If you don't mind,"
+	line "could you show him"
 
-	para "說不定你真的能釣到"
-	line "他夢寐以求的大魚！"
+	para "any MAGIKARP you"
+	line "catch?"
+
+	para "Who knows, you may"
+	line "catch the MAGIKARP"
+	cont "of his dreams."
 	done
 
 FishingDudesHousePhotoText:
-	text "這是人們在釣魚的"
-	line "照片……"
+	text "It's a photo of"
+	line "people fishing…"
 
-	para "大家玩得非常開心。"
+	para "They're having a"
+	line "great time…"
 	done
 
 VermilionFishingSpeechHouse_MapEvents:

@@ -1,72 +1,77 @@
 WadeAnswerPhoneText:
-	text "喂？我是"
+	text "Hello? This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text " speaking."
 
-	para "啊，嗨，<PLAY_G>！"
-	line "早安！"
+	para "Oh. Hi, <PLAY_G>!"
+	line "Good morning!"
 	done
 
 WadeAnswerPhoneDayText:
-	text "喂？我是"
+	text "Hello? This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text " speaking."
 
-	para "啊，嗨，<PLAY_G>！"
+	para "Oh, hi, <PLAY_G>!"
 	done
 
 WadeAnswerPhoneNiteText:
-	text "喂？我是"
+	text "Hello? This is"
 	line "@"
 	text_ram wStringBuffer3
-	text "。"
+	text " speaking."
 
-	para "啊，嗨，<PLAY_G>！"
-	line "晚安！"
+	para "Oh, hi, <PLAY_G>!"
+	line "Good evening!"
 	done
 
 WadeGreetText:
-	text "<PLAY_G>，早安！"
+	text "<PLAY_G>, good"
+	line "morning!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "。"
-	line "外面天氣真好吧？"
+	text "."
+	line "Isn't it nice out?"
 	done
 
 WadeGreetDayText:
-	text "<PLAY_G>，你好呀"
-	line "！"
+	text "<PLAY_G>, howdy!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "。"
-	line "外面天氣真好吧？"
+	text "."
+	line "Isn't it nice out?"
 	done
 
 WadeGreetNiteText:
-	text "晚安，<PLAY_G>！"
+	text "Good evening,"
+	line "<PLAY_G>!"
 
-	para "是我，@"
+	para "It's me, @"
 	text_ram wStringBuffer3
-	text "。"
-	line "你還醒著嗎？"
+	text "."
+	line "Were you awake?"
 	done
 
 WadeGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "How are your"
+	line "#MON doing?"
 
-	para "我的寶可夢精力過"
-	line "剩，讓我好傷腦筋"
-	cont "。"
+	para "My #MON have"
+	line "too much energy to"
 
-	para "其中@"
+	para "burn. It gets to"
+	line "be a problem."
+
+	para "Of all my #MON,"
+	line "@"
 	text_ram wStringBuffer4
-	text_start
-	line "是最難應付的，"
-	cont "陪牠玩都快累死我"
-	cont "了。"
+	text " is the"
+	cont "hardest to handle."
+
+	para "Working with it is"
+	line "exhausting."
 	done

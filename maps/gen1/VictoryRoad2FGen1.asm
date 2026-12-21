@@ -140,88 +140,90 @@ VR2FG1GuardSpec:
 	itemball GUARD_SPEC
 
 VR2FG1MoltresText:
-	text "嘎喔！"
+	text "Gyaoo!"
 	done
 
 TrainerVR2FG1ASeenText:
-	text "冠軍之路是"
-	line "訓練家的"
-	cont "最後考驗！"
+	text "VICTORY ROAD is"
+	line "the final test"
+	cont "for trainers!"
 	done
 
 TrainerVR2FG1ABeatenText:
-	text "啊呀！"
+	text "Aiyah!"
 	done
 
 TrainerVR2FG1AAfterText:
-	text "要是卡住了，"
-	line "就試著推推看"
-	cont "附近的巨石吧！"
+	text "If you get stuck,"
+	line "try moving some"
+	cont "boulders around!"
 	done
 
 TrainerVR2FG1BSeenText:
-	text "啊，所以你想"
-	line "挑戰四天王？"
+	text "Ah, so you wish"
+	line "to challenge the"
+	cont "ELITE FOUR?"
 	done
 
 TrainerVR2FG1BBeatenText:
-	text "被你"
-	line "打敗了！"
+	text "You"
+	line "got me!"
 	done
 
 TrainerVR2FG1BAfterText:
-	text "<RIVAL>也"
-	line "經過這裡了！"
+	text "<RIVAL> also came"
+	line "through here!"
 	done
 
 TrainerVR2FG1CSeenText:
-	text "來吧！"
-	line "我會狠狠"
-	cont "教訓你！"
+	text "Come on! I'll"
+	line "whip you!"
 	done
 
 TrainerVR2FG1CBeatenText:
-	text "我被"
-	line "教訓了！"
+	text "I got"
+	line "whipped!"
 	done
 
 TrainerVR2FG1CAfterText:
-	text "你有資格"
-	line "走在冠軍之路"
-	cont "上了！"
+	text "You earned the"
+	line "right to be on"
+	cont "VICTORY ROAD!"
 	done
 
 TrainerVR2FG1DSeenText:
-	text "只要能通過這裡，"
-	line "你就能去見"
-	cont "四天王了！"
+	text "If you can get"
+	line "through here, you"
+	cont "can go meet the"
+	cont "ELITE FOUR!"
 	done
 
 TrainerVR2FG1DBeatenText:
-	text "不！"
-	line "真不敢相信！"
+	text "No!"
+	line "Unbelievable!"
 	done
 
 TrainerVR2FG1DAfterText:
-	text "說到寶可夢的"
-	line "知識，"
-	cont "我可不會輸你！"
+	text "I can beat you"
+	line "when it comes to"
+	cont "knowledge about"
+	cont "#MON!"
 	done
 
 TrainerVR2FG1ESeenText:
-	text "冠軍之路"
-	line "太難了嗎？"
+	text "Is VICTORY ROAD"
+	line "too tough?"
 	done
 
 TrainerVR2FG1EBeatenText:
-	text "做得"
-	line "好！"
+	text "Well"
+	line "done!"
 	done
 
 TrainerVR2FG1EAfterText:
-	text "很多訓練家都在"
-	line "這裡放棄了"
-	cont "挑戰。"
+	text "Many trainers"
+	line "give up the"
+	cont "challenge here."
 	done
 VictoryRoad2FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -28,24 +28,29 @@ SilphCoOfficerScript:
 	end
 
 SilphCoReceptionistText:
-	text "歡迎光臨！這裡是"
-	line "西爾佛公司的總部。"
+	text "Welcome. This is"
+	line "SILPH CO.'s HEAD"
+	cont "OFFICE BUILDING."
 	done
 
 SilphCoOfficerText:
-	text "樓上只開放給員工"
-	line "進入。"
+	text "Only employees are"
+	line "permitted to go"
+	cont "upstairs."
 
-	para "不過難得你來一趟，"
-	line "這紀念品送給你吧。"
+	para "But since you came"
+	line "such a long way,"
+
+	para "have this neat"
+	line "little souvenir."
 	done
 
 SilphCoOfficerText_GotUpGrade:
-	text "這是西爾佛公司的"
-	line "最新產品。"
+	text "It's SILPH CO.'s"
+	line "latest product."
 
-	para "目前還沒有在市面上"
-	line "販售喔。"
+	para "It's not for sale"
+	line "anywhere yet."
 	done
 
 SilphCo1F_MapEvents:

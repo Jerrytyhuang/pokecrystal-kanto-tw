@@ -148,142 +148,159 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "哇哈哈哈！"
+	text "WAHAHAH!"
 
-	para "你竟然能來到"
-	line "這裡啊！"
+	para "So you've come"
+	line "this far!"
 
-	para "先告訴你，"
-	line "我可是很強的！"
+	para "Let me tell you,"
+	line "I'm tough!"
 
-	para "我的寶可夢能"
-	line "碎岩斷骨！"
+	para "My #MON will"
+	line "crush stones and"
+	cont "shatter bones!"
 
-	para "看好了！"
+	para "Watch this!"
 	done
 
 ChuckIntroText2:
-	text "阿四：喝啊！"
-	line "……"
+	text "CHUCK: Urggh!"
+	line "…"
 
-	para "喔喔喔啊！"
+	para "Oooarrgh!"
 	done
 
 ChuckIntroText3:
-	text "怎樣！嚇到了吧！"
+	text "There! Scared now,"
+	line "are you?"
 
-	para "什麼？"
-	line "這跟寶可夢無關？"
-	cont "說得也是！"
+	para "What?"
+	line "It has nothing to"
 
-	para "來吧，一決勝負！"
+	para "do with #MON?"
+	line "That's true!"
+
+	para "Come on. We shall"
+	line "do battle!"
 	done
 
 ChuckLossText:
-	text "咦？什麼？"
-	line "我輸了？"
+	text "Wha? Huh?"
+	line "I lost?"
 
-	para "真有你的！"
-	line "你配得上這枚"
-	cont "打擊徽章！"
+	para "How about that!"
+	line "You're worthy of"
+	cont "STORMBADGE!"
 	done
 
 GetStormBadgeText:
-	text "<PLAYER>獲得了"
-	line "打擊徽章！"
+	text "<PLAYER> received"
+	line "STORMBADGE."
 	done
 
 ChuckExplainBadgeText:
-	text "擁有打擊徽章，"
-	line "連交換來的寶可夢"
-	cont "在等級70以下"
-	cont "都會乖乖聽話。"
+	text "STORMBADGE makes"
+	line "all #MON up to"
 
-	para "此外，在戰鬥外"
-	line "也能使用飛翔了。"
+	para "L70 obey, even"
+	line "traded ones."
 
-	para "來，這個也拿去！"
+	para "It also lets your"
+	line "#MON use FLY"
+
+	para "when you're not in"
+	line "a battle."
+
+	para "Here, take this"
+	line "too!"
 	done
 
 ChuckExplainTMText:
-	text "裡面裝的是"
-	line "爆裂拳。"
+	text "That is DYNAMIC-"
+	line "PUNCH."
 
-	para "雖然不太容易命中"
-	line "但只要打中，"
-	cont "就能讓對手混亂！"
+	para "It doesn't always"
+	line "hit, but when it"
+
+	para "does, it causes"
+	line "confusion!"
 	done
 
 ChuckAfterText:
-	text "哇哈哈哈！跟你"
-	line "對戰真是痛快！"
+	text "WAHAHAH! I enjoyed"
+	line "battling you!"
 
-	para "不過輸了就是輸了"
-	line "！"
+	para "But a loss is a"
+	line "loss!"
 
-	para "從今天起，我要"
-	line "一天修行24小時！"
+	para "From now on, I'm"
+	line "going to train 24"
+	cont "hours a day!"
 	done
 
 BlackbeltYoshiSeenText:
-	text "我和寶可夢之間"
-	line "有著堅定的羈絆。"
+	text "My #MON and I"
+	line "are bound togeth-"
+	cont "er by friendship."
 
-	para "這份情誼絕不會"
-	line "被打破！"
+	para "Our bond will"
+	line "never be broken!"
 	done
 
 BlackbeltYoshiBeatenText:
-	text "這不是真的！"
+	text "This isn't real!"
 	done
 
 BlackbeltYoshiAfterText:
-	text "看來你和寶可夢"
-	line "之間也有著深厚的"
-	cont "羈絆啊！"
+	text "You seem to have a"
+	line "strong bond with"
+	cont "your #MON too!"
 	done
 
 BlackbeltLaoSeenText:
-	text "我們武道家"
-	line "無所畏懼！"
+	text "We martial artists"
+	line "fear nothing!"
 	done
 
 BlackbeltLaoBeatenText:
-	text "太令人震驚了！"
+	text "That's shocking!"
 	done
 
 BlackbeltLaoAfterText:
-	text "格鬥屬性寶可夢"
-	line "最怕超能力了……"
+	text "Fighting #MON"
+	line "are afraid of psy-"
+	cont "chics…"
 	done
 
 BlackbeltNobSeenText:
-	text "廢話少說。"
-	line "用拳頭來對話吧！"
+	text "Words are useless."
+	line "Let your fists do"
+	cont "the talking!"
 	done
 
 BlackbeltNobBeatenText:
-	text "……"
+	text "…"
 	done
 
 BlackbeltNobAfterText:
-	text "我輸了！"
-	line "無話可說！"
+	text "I lost! "
+	line "I'm speechless!"
 	done
 
 BlackbeltLungSeenText:
-	text "我狂怒的鐵拳會"
-	line "粉碎你的寶可夢！"
+	text "My raging fists"
+	line "will shatter your"
+	cont "#MON!"
 	done
 
 BlackbeltLungBeatenText:
-	text "我反而被粉碎了！"
+	text "I got shattered!"
 	done
 
 BlackbeltLungAfterText:
-	text "我的寶可夢輸了……"
-	line "我的尊嚴也"
-	cont "碎了一地……"
+	text "My #MON lost…"
+	line "My… my pride is"
+	cont "shattered…"
 	done
 
 CianwoodGym_MapEvents:

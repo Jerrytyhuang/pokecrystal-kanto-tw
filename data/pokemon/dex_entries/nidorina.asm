@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
-	dw 8, 200 ; height (dm), weight (hg)
+	db "POISON PIN@" ; species name
+	dw 207, 440 ; height, weight
 
-	db   "天生性格相當溫和。"
-	next "然而一旦感受到"
-	next "敵人的攻擊威脅，"
+	db   "It has a docile"
+	next "nature. If it is"
+	next "threatened with"
 
-	page "就會豎起全身上下"
-	next "的尖刺進入"
-	next "戒備狀態。@"
+	page "attack, it raises"
+	next "the barbs that are"
+	next "all over its body.@"

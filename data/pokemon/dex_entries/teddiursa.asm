@@ -1,10 +1,10 @@
-	db "小熊@" ; species name
-	dw 6, 88 ; height (dm), weight (hg)
+	db "LITTLE BEAR@" ; species name
+	dw 200, 190 ; height, weight
 
-	db   "總是不停地舔著"
-	next "香甜的蜂蜜。"
-	next "因為手掌上早已經"
+	db   "It always licks"
+	next "honey. Its palm"
+	next "tastes sweet"
 
-	page "浸透了大量的蜂蜜，"
-	next "就連舔自己的手掌"
-	next "也覺得甜滋滋的。@"
+	page "because of all the"
+	next "honey it has"
+	next "absorbed.@"

@@ -124,118 +124,115 @@ SilphCo5FG1Door3Script:
 
 
 TrainerSilphCo5FG1ASeenText:
-	text "聽說有個小孩"
-	line "在這裡"
-	cont "到處亂晃。"
+	text "I heard a kid was"
+	line "wandering around."
 	done
 
 TrainerSilphCo5FG1ABeatenText:
-	text "轟！"
+	text "Boom!"
 	done
 
 TrainerSilphCo5FG1AAfterText:
-	text "跟火箭隊作對"
-	line "可不是"
-	cont "聰明的事！"
+	text "It's not smart to"
+	line "pick a fight with"
+	cont "TEAM ROCKET!"
 	done
 
 TrainerSilphCo5FG1BSeenText:
-	text "我們在這層樓"
-	line "研究精靈球"
-	cont "的技術！"
+	text "We study # BALL"
+	line "technology on this"
+	cont "floor!"
 	done
 
 TrainerSilphCo5FG1BBeatenText:
-	text "可惡！"
-	line "氣死我了！"
+	text "Dang! Blast it!"
 	done
 
 TrainerSilphCo5FG1BAfterText:
-	text "我們在研發"
-	line "什麼都抓得到的"
-	cont "終極精靈球！"
+	text "We worked on the"
+	line "ultimate # BALL"
+	cont "which would catch"
+	cont "anything!"
 	done
 
 TrainerSilphCo5FG1CSeenText:
-	text "什麼？這裡"
-	line "不該有"
-	cont "小孩子啊！"
+	text "Whaaat? There"
+	line "shouldn't be any"
+	cont "children here!"
 	done
 
 TrainerSilphCo5FG1CBeatenText:
-	text "哎呀"
-	line "天啊！"
+	text "Oh goodness!"
 	done
 
 TrainerSilphCo5FG1CAfterText:
-	text "你才到５樓。"
-	line "離老大那裡"
-	cont "還遠得很！"
+	text "You're only on 5F."
+	line "It's a long way to"
+	cont "my BOSS!"
 	done
 
 TrainerSilphCo5FG1DSeenText:
-	text "對火箭隊"
-	line "放尊重點！"
+	text "Show TEAM ROCKET a"
+	line "little respect!"
 	done
 
 TrainerSilphCo5FG1DBeatenText:
-	text "咳咳……"
-	line "咳咳……"
+	text "Cough... Cough..."
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "說到這個。"
-	para "瓦斯彈會進化成"
-	line "雙彈瓦斯！"
+	text "Which reminds me."
+	para "KOFFING evolves"
+	line "into WEEZING!"
 	done
 
 SilphCo5FG1PokemonReport1ScriptText:
-	text "這是寶可夢"
-	line "報告！"
-	para "寶可夢研究所"
-	line "製造出了第一隻"
-	cont "虛擬實境寶可夢，"
-	cont "多邊獸。"
+	text "It's a #MON"
+	line "REPORT!"
+	para "#MON LAB"
+	line "created PORYGON,"
+	cont "the first virtual"
+	cont "reality #MON."
 	done
 
 SilphCo5FG1PokemonReport2ScriptText:
-	text "這是寶可夢"
-	line "報告！"
-	para "已經確認了"
-	line "超過１６０種"
-	cont "寶可夢的招式。"
+	text "It's a #MON"
+	line "REPORT!"
+	para "Over 160 #MON"
+	line "techniques have"
+	cont "been confirmed."
 	done
 
 SilphCo5FG1PokemonReport3ScriptText:
-	text "這是寶可夢"
-	line "報告！"
-	para "有４種寶可夢"
-	line "只有透過連接線"
-	cont "交換才會進化。"
+	text "It's a #MON"
+	line "REPORT!"
+	para "4 #MON evolve"
+	line "only when traded"
+	cont "by link-cable."
 	done
 
 SilphCo5FG1SilphWorkerMScriptText:
-	text "火箭隊因為"
-	line "有入侵者"
-	cont "鬧得天翻地覆。"
-	cont "就是你吧？"
+	text "TEAM ROCKET is in"
+	line "an uproar over"
+	cont "some intruder."
+	cont "That's you right?"
 	done
 
 SilphCo5FG1SilphWorkerMScriptAfterText:
-	text "火箭隊逃走了！"
-	line "你是我們的"
-	cont "英雄！謝謝你！"
+	text "TEAM ROCKET took"
+	line "off! You're our"
+	cont "hero! Thank you!"
 	done
 
 SilphCo5FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "Bingo!"
+	para "The CARD KEY"
+	line "opened the door!"
 	done
 
 SilphCo5FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "Darn! It needs a"
+	line "CARD KEY!"
 	done
 SilphCo5FGen1_MapEvents:
 	db 0, 0 ; filler

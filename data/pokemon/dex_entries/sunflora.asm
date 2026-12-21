@@ -1,10 +1,10 @@
-	db "太陽@" ; species name
-	dw 8, 85 ; height (dm), weight (hg)
+	db "SUN@" ; species name
+	dw 207, 190 ; height, weight
 
-	db   "隨著天氣逐漸轉熱"
-	next "的季節來臨，"
-	next "這種寶可夢臉部"
+	db   "As the hot season"
+	next "approaches, the"
+	next "petals on this"
 
-	page "周圍的花瓣就會"
-	next "變得更加鮮豔奪目"
-	next "且充滿生氣。@"
+	page "#MON's face"
+	next "become more vivid"
+	next "and lively.@"

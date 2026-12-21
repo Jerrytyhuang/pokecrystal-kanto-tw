@@ -306,185 +306,209 @@ NationalParkHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 NationalParkLassText:
-	text "你看！看看我的"
-	line "包包！"
+	text "Look! Check out my"
+	line "bag!"
 
-	para "我把圖鑑裡喜歡的"
-	line "寶可夢印出來，"
-	cont "貼在包包上了。"
+	para "I printed out my"
+	line "favorites from my"
+
+	para "#DEX and stuck"
+	line "them on my bag."
 	done
 
 NationalParkPokefanFText:
-	text "這是女兒寄給我的"
-	line "郵件。看了之後"
-	cont "讓我打起精神來了。"
+	text "This is MAIL I got"
+	line "from my daughter."
+	cont "It cheers me up."
 	done
 
 NationalParkTeacher1Text:
-	text "大家注意聽講！"
+	text "Pay attention,"
+	line "please!"
 
-	para "……哎呀，我老是"
-	line "忍不住用老師的"
-	cont "口氣說話。"
+	para "…Oops, I have to"
+	line "quit thinking like"
 
-	para "你一定是寶可夢"
-	line "訓練家吧。"
+	para "a teacher all the"
+	line "time."
 
-	para "看你這麼努力，"
-	line "我想把這個送給你。"
+	para "You must be a"
+	line "#MON trainer."
+
+	para "Since you're work-"
+	line "ing so hard, I"
+
+	para "want you to have"
+	line "this."
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "讓寶可夢攜帶"
-	line "那個先制之爪吧。"
+	text "Let a #MON hold"
+	line "that QUICK CLAW."
 
-	para "對戰時有時候能"
-	line "搶先出招喔。"
+	para "Sometimes it will"
+	line "strike first"
+	cont "during battle."
 	done
 
 NationalParkYoungster1Text:
-	text "我正在玩從圖鑑"
-	line "印出來的貼紙。"
+	text "I'm playing with"
+	line "stickers I printed"
+	cont "from my #DEX."
 	done
 
 NationalParkYoungster2Text:
-	text "贏的人就可以拿走"
-	line "對方的圖鑑貼紙。"
+	text "I get the other"
+	line "guy's #DEX"
+	cont "sticker if I win."
 	done
 
 NationalParkTeacher2Text:
-	text "我喜歡在公園散步，"
-	line "但我絕對不會"
-	cont "走進草叢裡。"
+	text "I take walks in"
+	line "the PARK, but I"
 
-	para "因為訓練家總是"
-	line "會想跟我對戰……"
+	para "never go into the"
+	line "grass."
+
+	para "Trainers always"
+	line "want to battle…"
 	done
 
 NationalParkPersianText:
-	text "貓老大：呼呼夏！"
+	text "PERSIAN: Fufushaa!"
 	done
 
 NationalParkGameboyKidText:
-	text "我正在列印我的"
-	line "寶可夢圖鑑。"
+	text "I'm printing out"
+	line "my #DEX."
 
-	para "你也可以列印郵件"
-	line "和電腦裡的盒子喔。"
+	para "You can also print"
+	line "out stuff like"
+
+	para "MAIL and your PC"
+	line "BOXES."
 	done
 
 SchoolboyJack1SeenText:
-	text "寶可夢的世界"
-	line "非常深奧。"
+	text "The world of"
+	line "#MON is deep."
 
-	para "還有很多我們"
-	line "不知道的事。"
+	para "There are still"
+	line "lots of things we"
+	cont "don't know."
 
-	para "但我知道的肯定"
-	line "比你還多！"
+	para "But I know more"
+	line "than you do!"
 	done
 
 SchoolboyJack1BeatenText:
-	text "什、什、什麼？"
+	text "Wha-wha-what?"
 	done
 
 SchoolboyJackTradeMonText:
-	text "要學的東西"
-	line "還有很多呢。"
+	text "There is a lot"
+	line "to learn."
 
-	para "舉例來說……"
+	para "For example…"
 
-	para "招式學習器總共有"
-	line "{d:NUM_TMS}種。"
+	para "There are {d:NUM_TMS} kinds"
+	line "of TMs."
 
-	para "交換來的寶可夢"
-	line "升級會比較快喔。"
+	para "Traded #MON"
+	line "level up faster."
 	done
 
 PokefanfBeverly1SeenText:
-	text "我的寶可夢"
-	line "真是可愛極了。"
+	text "My #MON are"
+	line "simply darling."
 
-	para "讓我來告訴你，"
-	line "我有多為這些"
-	cont "小寶貝驕傲吧。"
+	para "Let me tell you"
+	line "how proud my"
+	cont "darlings make me."
 	done
 
 PokefanfBeverly1BeatenText:
-	text "雖然在驕傲方面"
-	line "我贏定了，但……"
+	text "I can beat you in"
+	line "pride, but…"
 	done
 
 PokefanBeverlyCuteMonText:
-	text "不得不說，你的"
-	line "寶可夢也蠻可愛的。"
+	text "I must say, your"
+	line "#MON are quite"
+	cont "cute, too."
 	done
 
 PokefanmWilliamSeenText:
-	text "就算寶可夢不喜歡"
-	line "我們，我們還是"
-	cont "很愛牠們。"
+	text "We adore our #-"
+	line "MON, even if they"
+	cont "dislike us."
 
-	para "這就是寶可夢迷"
-	line "的真諦啊。"
+	para "That's what being"
+	line "a FAN is about."
 	done
 
 PokefanmWilliamBeatenText:
-	text "我、我的寶可夢！"
+	text "M-my #MON!"
 	done
 
 PokefanmWilliamAfterBattleText:
-	text "雖然對戰輸了，"
-	line "但我的寶可夢在"
-	cont "可愛度上贏了！"
+	text "I lost the battle,"
+	line "but my #MON win"
+
+	para "the prize for"
+	line "being most lovely."
 	done
 
 PokefanFBeverlyMarillFriendText:
-	text "我朋友養了一隻"
-	line "瑪力露呢！"
+	text "My friend keeps a"
+	line "MARILL!"
 
-	para "我覺得牠非常討喜。"
+	para "I find them very"
+	line "endearing."
 
-	para "啊，我也好想養"
-	line "一隻瑪力露喔……"
+	para "Oh, I wish for a"
+	line "MARILL of my own…"
 	done
 
 LassKriseSeenText:
-	text "你好？你幹嘛"
-	line "一直盯著我看？"
+	text "Hello? Why are you"
+	line "staring at me?"
 
-	para "喔，是要對戰嗎？"
+	para "Oh, a battle?"
 	done
 
 LassKriseBeatenText:
-	text "……唔唔……"
+	text "…Hmmm…"
 	done
 
 LassKriseAfterBattleText:
-	text "我還以為你是因為"
-	line "我可愛才盯著我看！"
+	text "I thought you were"
+	line "staring at me"
+	cont "because I'm cute!"
 	done
 
 NationalParkRelaxationSquareText:
-	text "休憩廣場"
-	line "自然公園"
+	text "RELAXATION SQUARE"
+	line "NATIONAL PARK"
 	done
 
 NationalParkBattleNoticeText:
-	text "這個告示牌"
-	line "寫了什麼？"
+	text "What is this"
+	line "notice?"
 
-	para "請只在草叢裡"
-	line "進行寶可夢對戰。"
+	para "Please battle only"
+	line "in the grass."
 
-	para "自然公園管理室"
+	para "NATIONAL PARK"
+	line "WARDEN'S OFFICE"
 	done
 
 NationalParkTrainerTipsText:
-	text "訓練家小提示"
+	text "TRAINER TIPS"
 
-	para "打開郵件後按下"
-	line "開始鍵就能列印。"
+	para "Print out MAIL by"
+	line "opening it then"
+	cont "pressing START."
 	done
 
 NationalPark_MapEvents:

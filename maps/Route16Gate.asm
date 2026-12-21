@@ -34,23 +34,28 @@ Route16GateCannotPassMovement:
 	step_end
 
 Route16GateOfficerText:
-	text "自行車道從這裡"
-	line "開始。"
+	text "CYCLING ROAD"
+	line "starts here."
 
-	para "一路都是下坡，"
-	line "騎起來非常暢快。"
+	para "It's all downhill,"
+	line "so it's totally"
+	cont "exhilarating."
 
-	para "這是搭船或搭電車"
-	line "都體會不到的"
-	cont "美妙感覺。"
+	para "It's a great sort"
+	line "of feeling that"
+
+	para "you can't get from"
+	line "a ship or train."
 	done
 
 Route16GateCannotPassText:
-	text "喂！哇！停下來！"
+	text "Hey! Whoa! Stop!"
 
-	para "沒有自行車的話，"
-	line "不能進入自行車道"
-	cont "喔。"
+	para "You can't go out"
+	line "on the CYCLING"
+
+	para "ROAD without a"
+	line "BICYCLE."
 	done
 
 Route16Gate_MapEvents:

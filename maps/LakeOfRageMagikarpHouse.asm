@@ -90,98 +90,118 @@ MagikarpHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MagikarpLengthRaterText_LakeOfRageHistory:
-	text "憤怒之湖其實是"
-	line "大鬧的暴鯉龍"
-	cont "砸出來的巨坑。"
+	text "LAKE OF RAGE is"
+	line "actually a crater"
 
-	para "後來巨坑積滿了"
-	line "雨水，就變成了"
-	cont "這座湖泊。"
+	para "made by rampaging"
+	line "GYARADOS."
 
-	para "這是我爺爺的"
-	line "曾曾祖父傳下來的"
-	cont "故事喔。"
+	para "The crater filled"
+	line "up with rainwater"
 
-	para "以前在這裡還能"
-	line "釣到活蹦亂跳的"
-	cont "鯉魚王，可是……"
+	para "and the LAKE was"
+	line "formed."
 
-	para "真搞不懂現在"
-	line "發生了什麼事。"
+	para "That's the story"
+	line "passed on from my"
+
+	para "Grandpa's great-"
+	line "great-grandpa."
+
+	para "It used to be that"
+	line "you could catch"
+
+	para "lively MAGIKARP"
+	line "there, but…"
+
+	para "I don't understand"
+	line "what's happening."
 	done
 
 MagikarpLengthRaterText_MenInBlack:
-	text "自從那些穿黑衣的"
-	line "傢伙來到這裡後，"
-	cont "湖就不太對勁了。"
+	text "The LAKE hasn't"
+	line "been normal since"
+
+	para "those men wearing"
+	line "black arrived."
 	done
 
 MagikarpLengthRaterText_WorldsLargestMagikarp:
-	text "憤怒之湖終於"
-	line "恢復平靜了。"
+	text "LAKE OF RAGE is"
+	line "back to normal."
 
-	para "鯉魚王們也都"
-	line "回來了呢。"
+	para "The MAGIKARP have"
+	line "returned."
 
-	para "看來我親眼見識"
-	line "世界最大鯉魚王的"
-	cont "夢想有望實現了！"
+	para "I may yet realize"
+	line "my dream of see-"
+	cont "ing the world's"
+	cont "largest MAGIKARP."
 
-	para "你有釣竿嗎？"
-	line "有的話請幫幫我吧。"
+	para "Do you have a ROD?"
+	line "Please help me if"
+	cont "you do."
 	done
 
 MagikarpLengthRaterText_YouHaveAMagikarp:
-	text "啊，你有帶鯉魚王！"
-	line "快讓我量量看"
-	cont "這傢伙有多大吧。"
+	text "Ah, you have a"
+	line "MAGIKARP! Let's"
+
+	para "see how big that"
+	line "baby is."
 	done
 
 MagikarpLengthRaterText_Memento:
-	text "哇！這隻鯉魚王"
-	line "真是太驚人了！"
+	text "Wow! This one is"
+	line "outstanding!"
 
-	para "我甘拜下風！"
+	para "I tip my hat to"
+	line "you!"
 
-	para "這個就送給你"
-	line "當作紀念吧！"
+	para "Take this as a"
+	line "memento!"
 	done
 
 MagikarpLengthRaterText_Bonus:
-	text "紀錄才是最重要的。"
+	text "The record is the"
+	line "important thing."
 
-	para "那個就當作是"
-	line "額外的獎賞吧！"
+	para "Think of that as"
+	line "a bonus!"
 	done
 
 MagikarpLengthRaterText_TooShort:
-	text "哇！這隻鯉魚王"
-	line "真是太驚人了！"
+	text "Wow! This one is"
+	line "outstanding!"
 
-	para "……我本來想這麼說"
-	line "的，但我以前看過"
-	cont "更大隻的呢。"
+	para "…I wish I could"
+	line "say that, but I've"
+
+	para "seen a bigger one"
+	line "before."
 	done
 
 MagikarpLengthRaterText_NotMagikarp:
-	text "什麼？那根本不是"
-	line "鯉魚王啊！"
+	text "What? That's not a"
+	line "MAGIKARP!"
 	done
 
 MagikarpLengthRaterText_Refused:
-	text "喔……還沒釣到"
-	line "值得拿給我看的嗎？"
-	cont "那就等下次吧。"
+	text "Oh… So you didn't"
+	line "get one good"
+
+	para "enough to show me?"
+	line "Maybe next time."
 	done
 
 LakeOfRageMagikarpHouseUnusedRecordText:
-	text "目前紀錄"
+	text "CURRENT RECORD"
 
 	para "@"
-	text_ram wStringBuffer4
-	text "釣到的"
-	line "@"
 	text_ram wStringBuffer3
+	text " caught by"
+	line "@"
+	text_ram wStringBuffer4
 	text_end
 
 LakeOfRageMagikarpHouseUnusedDummyText: ; unreferenced

@@ -27,31 +27,36 @@ CeruleanTrashedHouseG1HoleSign:
 	jumptext CeruleanTrashedHouseG1HoleSignText
 
 CeruleanTrashedHouseG1GirlScriptText:
-	text "火箭隊一定是想挖洞"
-	line "去做什麼壞事！"
+	text "Those miserable"
+	line "ROCKETs!"
+	para "Look what they"
+	line "did here!"
+	para "They stole a TM"
+	line "for teaching"
+	cont "#MON how to"
+	cont "DIG holes!"
+	para "That cost me a"
+	line "bundle, it did!"
 	done
 
 CeruleanTrashedHouseG1HoleSignText:
-	text "火箭隊留下了一條逃"
-	line "跑的路！"
+	text "I figure what's"
+	line "lost is lost!"
+	para "I decided to teach"
+	line "DIGLETT how to"
+	cont "DIG without a TM!"
 	done
 
 CeruleanTrashedHouseG1StoleText:
-	text "那些可惡的火箭隊！"
-	para "看看他們把這裡弄成"
-	line "什麼樣子！"
-	para "他們偷走了可以教寶"
-	line "可夢挖洞的招式學習"
-	cont "器！"
-	para "那可是花了我一大筆"
-	line "錢啊！"
+	text "TEAM ROCKET must"
+	line "be trying to DIG"
+	cont "their way into no"
+	cont "good!"
 	done
 
 CeruleanTrashedHouseG1LostText:
-	text "失去的東西就算了！"
-	para "我決定不用招式學習"
-	line "器，自己教地鼠挖洞"
-	cont "！"
+	text "TEAM ROCKET left"
+	line "a way out!"
 	done
 CeruleanTrashedHouseGen1_MapEvents:
 	db 0, 0 ; filler

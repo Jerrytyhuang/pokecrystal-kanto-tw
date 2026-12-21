@@ -1,10 +1,10 @@
-	db "踢腿@" ; species name
-	dw 15, 498 ; height (dm), weight (hg)
+	db "KICKING@" ; species name
+	dw 411, 1100 ; height, weight
 
-	db   "又被世人尊稱為"
-	next "踢擊大師。"
-	next "會運用伸縮自如的"
+	db   "It is also called"
+	next "the Kick Master."
+	next "It uses its"
 
-	page "強韌雙腿，"
-	next "施展出古往今來"
-	next "所有的踢擊招式。@"
+	page "elastic legs to"
+	next "execute every"
+	next "known kick.@"

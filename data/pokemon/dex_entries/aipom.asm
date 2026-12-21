@@ -1,10 +1,10 @@
-	db "長尾@" ; species name
-	dw 8, 115 ; height (dm), weight (hg)
+	db "LONG TAIL@" ; species name
+	dw 207, 250 ; height, weight
 
-	db   "會用靈巧的尾巴"
-	next "掛在樹枝上，"
-	next "並藉著擺盪的勢頭"
+	db   "It uses its tail"
+	next "to hang on to tree"
+	next "branches. It uses"
 
-	page "在樹枝與樹枝之間"
-	next "輕快地穿梭移動，"
-	next "動作十分敏捷。@"
+	page "its momentum to"
+	next "swing from one"
+	next "branch to another.@"

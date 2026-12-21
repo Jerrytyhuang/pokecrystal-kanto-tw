@@ -49,60 +49,62 @@ LavenderTownG1MartSign:
 	jumpstd MartSignScript
 
 LavenderTownG1GhostsText:
-	text "你相信"
-	line "有幽靈嗎？"
+	text "Do you believe in"
+	line "GHOSTs?"
 	done
 
 LavenderTownG1BelieversText:
-	text "真的嗎？"
-	line "原來還是有人相信的"
-	cont "……"
+	text "Really? So there"
+	line "are believers..."
 	done
 
 LavenderTownG1GuessNotText:
-	text "哈哈哈，我想也是。"
-	para "你肩膀上那隻白色的"
-	line "手，"
-	cont "一定不是真的。"
+	text "Hahaha, I guess"
+	line "not."
+	para "That white hand on"
+	line "your shoulder,"
+	cont "it's not real."
 	done
 
 LavenderTownG1CooltrainerMScriptText:
-	text "這個小鎮被稱為"
-	line "寶可夢的墓地。"
-	para "寶可夢塔裡"
-	line "會舉行追悼儀式。"
+	text "This town is known"
+	line "as the grave site"
+	cont "of #MON."
+	para "Memorial services"
+	line "are held in"
+	cont "#MON TOWER."
 	done
 
 LavenderTownG1SuperNerdScriptText:
-	text "寶可夢塔裡"
-	line "出現了幽靈。"
-	para "我想那是被火箭隊"
-	line "殺害的寶可夢的靈魂"
-	cont "。"
+	text "GHOSTs appeared in"
+	line "#MON TOWER."
+	para "I think they're"
+	line "the spirits of"
+	cont "#MON that the"
+	cont "ROCKETs killed."
 	done
 
 LavenderTownG1SignText:
-	text "紫苑鎮"
-	line "高貴的紫色小鎮"
+	text "LAVENDER TOWN The"
+	line "Noble Purple Town"
 	done
 
 LavenderTownG1SilphScopeSignText:
-	text "新產品西爾佛檢視鏡"
-	line "！"
-	para "讓看不見的東西"
-	line "現出原形！"
-	para "西爾佛公司"
+	text "New SILPH SCOPE!"
+	para "Make the Invisible"
+	line "Plain to See!"
+	para "SILPH CO."
 	done
 
 LavenderTownG1VolunteerHouseSignText:
-	text "紫苑寶可夢"
-	line "志工之家"
+	text "LAVENDER VOLUNTEER"
+	line "#MON HOUSE"
 	done
 
 LavenderTownG1TowerSignText:
-	text "願寶可夢的靈魂"
-	line "安息"
-	cont "寶可夢塔"
+	text "May the Souls of"
+	line "#MON Rest Easy"
+	cont "#MON TOWER"
 	done
 LavenderTownGen1_MapEvents:
 	db 0, 0 ; filler

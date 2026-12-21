@@ -44,19 +44,20 @@ Route22GateG1PushBackMovement:
 
 
 Route22GateG1NoBadgeText:
-	text "只有真正有實力的"
-	line "訓練家才能"
-	cont "從這裡通過。"
-	para "你還沒有"
-	line "灰色徽章！"
-	para "規定就是規定，"
-	line "我不能讓你過去。"
+	text "Only truly skilled"
+	line "trainers are"
+	cont "allowed through."
+	para "You don't have the"
+	line "BOULDERBADGE yet!"
+	para "The rules are"
+	line "rules. I can't let"
+	cont "you pass."
 	done
 
 Route22GateG1GoAheadText:
-	text "喔！"
-	line "那是灰色徽章！"
-	cont "請直接過去吧！"
+	text "Oh! That is the"
+	line "BOULDERBADGE! Go"
+	cont "right ahead!"
 	done
 Route22GateGen1_MapEvents:
 	db 0, 0 ; filler

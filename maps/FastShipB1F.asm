@@ -219,206 +219,231 @@ FastShipB1FSailorBlocksLeftMovement:
 	step_end
 
 FastShipB1FOnDutySailorText:
-	text "喂，小朋友，可以"
-	line "幫我找一下我的"
-	cont "夥伴嗎？"
+	text "Hey, kid. Could I"
+	line "get you to look"
+	cont "for my buddy?"
 
-	para "那傢伙不知道又"
-	line "躲去哪裡偷懶了，"
-	cont "真是個懶鬼！"
+	para "He's goofing off"
+	line "somewhere, that"
+	cont "lazy bum!"
 
-	para "我想去找他，但我"
-	line "現在正在值班啊。"
+	para "I want to go find"
+	line "him, but I'm on"
+	cont "duty right now."
 	done
 
 FastShipB1FOnDutySailorRefusedText:
-	text "唉呀……"
+	text "Oh, gee…"
 
-	para "船長一定會"
-	line "氣炸的……"
+	para "The CAPTAIN will"
+	line "be furious…"
 	done
 
 FastShipB1FOnDutySailorThanksText:
-	text "謝啦，小朋友！"
-	line "我已經狠狠教訓他"
-	cont "一頓，叫他別再"
-	cont "摸魚了！"
+	text "Thanks, kid!"
+	line "I chewed him out"
+
+	para "good so he'll quit"
+	line "slacking off!"
 	done
 
 FastShipB1FOnDutySailorSawLittleGirlText:
-	text "小女孩嗎？"
+	text "A little girl?"
 
-	para "我剛才好像有看到"
-	line "她從這裡經過喔。"
+	para "I may have seen"
+	line "her go by here."
 	done
 
 FastShipB1FOnDutySailorDirectionsText:
-	text "前方就是餐廳。"
+	text "The dining room is"
+	line "up ahead."
 
-	para "最裡面的樓梯可以"
-	line "通往船長室。"
+	para "The stairs at the"
+	line "end lead to the"
+	cont "CAPTAIN's cabin."
 	done
 
 SailorJeffSeenText:
-	text "休息時間來場對戰"
-	line "最棒了！"
+	text "Nothing beats a"
+	line "battle when I'm"
+	cont "on my break."
 	done
 
 SailorJeffBeatenText:
-	text "不管輸贏，"
-	line "休息時間結束啦！"
+	text "Win or lose, my"
+	line "break's over!"
 	done
 
 SailorJeffAfterBattleText:
-	text "看來不認真點"
-	line "是贏不了的呢。"
+	text "I guess I can't"
+	line "win if I don't get"
+	cont "serious."
 	done
 
 PicnickerDebraSeenText:
-	text "我好無聊喔。"
-	line "要來對戰嗎？"
+	text "I'm so bored."
+	line "Want to battle?"
 	done
 
 PicnickerDebraBeatenText:
-	text "哇！你太強了！"
+	text "Yow! You're too"
+	line "strong!"
 	done
 
 PicnickerDebraAfterBattleText:
-	text "金黃市、玉虹市……"
-	line "聽說關都有很多"
-	cont "大城市呢。"
+	text "SAFFRON, CELADON…"
+	line "I hear there are"
+
+	para "many big cities"
+	line "in KANTO."
 	done
 
 JugglerFritzSeenText:
-	text "唔喔……"
-	line "我暈船了……"
+	text "Urrf…"
+	line "I'm seasick!"
 	done
 
 JugglerFritzBeatenText:
-	text "我動不了了……"
+	text "I can't move any-"
+	line "more…"
 	done
 
 JugglerFritzAfterBattleText:
-	text "我再也不搭船了。"
-	line "下次我要搭"
-	cont "磁浮列車！"
+	text "No more ships for"
+	line "me. Next time,"
+
+	para "I'm taking the"
+	line "MAGNET TRAIN."
 	done
 
 SailorGarrettSeenText:
-	text "這裡可是我們水手"
-	line "的工作場所！"
+	text "This is where we"
+	line "sailors work!"
 	done
 
 SailorGarrettBeatenText:
-	text "竟然在自家主場"
-	line "輸了……"
+	text "I lost on my home"
+	line "field…"
 	done
 
 SailorGarrettAfterBattleText:
-	text "從枯葉市開往淺蔥"
-	line "市時，船上的乘客"
-	cont "會不一樣喔。"
+	text "We get different"
+	line "passengers from"
+
+	para "VERMILION CITY to"
+	line "OLIVINE CITY."
 	done
 
 FisherJonahSeenText:
-	text "明明都在海上了，"
-	line "卻不能釣魚！"
+	text "Even though we're"
+	line "out on the sea, I"
+	cont "can't fish!"
 
-	para "真無聊！來對戰吧"
-	line "！"
+	para "This is boring!"
+	line "Let's battle!"
 	done
 
 FisherJonahBeatenText:
-	text "我……我不無聊了……"
+	text "I… I'm not bored"
+	line "anymore…"
 	done
 
 FisherJonahAfterBattleText:
-	text "我打算到了枯葉市"
-	line "再去碼頭釣魚。"
+	text "I plan to fish off"
+	line "VERMILION's pier."
 	done
 
 BlackbeltWaiSeenText:
-	text "我正靠著抵抗船身"
-	line "的搖晃來鍛鍊下盤"
-	cont "呢！"
+	text "I'm building up my"
+	line "legs by bracing"
+
+	para "against the ship's"
+	line "rocking!"
 	done
 
 BlackbeltWaiBeatenText:
-	text "被晃得七葷八素！"
+	text "Rocked and rolled"
+	line "over!"
 	done
 
 BlackbeltWaiAfterBattleText:
-	text "我在城都沒找到"
-	line "空手道大王。"
+	text "I couldn't find"
+	line "the KARATE KING in"
+	cont "JOHTO."
 
-	para "聽說他在某個洞窟"
-	line "裡閉關修行呢。"
+	para "He's supposed to"
+	line "be training in a"
+	cont "cave somewhere."
 	done
 
 SailorKennethSeenText:
-	text "我是一名水手！"
+	text "I'm a sailor man!"
 
-	para "但我也在培育"
-	line "寶可夢，目標是"
-	cont "成為冠軍！"
+	para "But I'm training"
+	line "#MON, so I can"
+	cont "become the CHAMP!"
 	done
 
 SailorKennethBeatenText:
-	text "看來我修行還不夠"
-	line "啊……"
+	text "My lack of train-"
+	line "ing is obvious…"
 	done
 
 SailorKennethAfterBattleText:
-	text "八枚徽章！"
-	line "那是你打敗各地"
-	cont "道館館主的證明。"
+	text "Eight BADGES!"
+	line "They must prove"
 
-	para "難怪你這麼強！"
+	para "that you've beaten"
+	line "GYM LEADERS."
+
+	para "No wonder you're"
+	line "so good!"
 	done
 
 TeacherShirleySeenText:
-	text "別想動我的學生"
-	line "一根寒毛！"
+	text "Don't lay a finger"
+	line "on my students!"
 	done
 
 TeacherShirleyBeatenText:
-	text "呀啊！"
+	text "Aaack!"
 	done
 
 TeacherShirleyAfterBattleText:
-	text "我們正要去桔梗市"
-	line "外的遺跡校外教學"
-	cont "呢。"
+	text "We're on a field"
+	line "trip to the RUINS"
+	cont "outside VIOLET."
 	done
 
 SchoolboyNateSeenText:
-	text "你知道阿露福遺跡"
-	line "嗎？"
+	text "Do you know the"
+	line "RUINS OF ALPH?"
 	done
 
 SchoolboyNateBeatenText:
-	text "嗚哇！"
+	text "Yaargh!"
 	done
 
 SchoolboyNateAfterBattleText:
-	text "在遺跡裡面開收音"
-	line "機會收到奇怪的"
-	cont "電波喔。"
+	text "Radios pick up"
+	line "strange signals"
+	cont "inside the RUINS."
 	done
 
 SchoolboyRickySeenText:
-	text "阿露福遺跡裡有"
-	line "奇怪的石板拼圖。"
+	text "There are some odd"
+	line "stone panels in"
+	cont "the RUINS OF ALPH."
 	done
 
 SchoolboyRickyBeatenText:
-	text "輸慘了！"
+	text "I was done in!"
 	done
 
 SchoolboyRickyAfterBattleText:
-	text "我在書上看到，"
-	line "那種石板一共有"
-	cont "四塊喔。"
+	text "I read that there"
+	line "are four of those"
+	cont "stone panels."
 	done
 
 FastShipB1F_MapEvents:

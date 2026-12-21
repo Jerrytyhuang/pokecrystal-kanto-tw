@@ -33,43 +33,44 @@ Route10Sign:
 	jumptext Route10SignText
 
 HikerJimSeenText:
-	text "哈哈哈！"
+	text "Hahahah!"
 	done
 
 HikerJimBeatenText:
-	text "哈哈…哈啾！"
+	text "Hahaha-hachoo!"
 	done
 
 HikerJimAfterBattleText:
-	text "花粉症害我一直"
-	line "打噴嚏！"
-	cont "啊哈…哈啾！"
+	text "Hay fever is"
+	line "making me sneeze!"
+	cont "Ahahah-CHOO!"
 	done
 
 PokefanmRobertSeenText:
-	text "你也喜歡寶可夢"
-	line "對吧？"
+	text "You like #MON,"
+	line "don't you?"
 
-	para "我也是喔！"
+	para "Me too!"
 	done
 
 PokefanmRobertBeatenText:
-	text "看來這場是我輸了"
+	text "I'd have to say"
+	line "that's my loss."
 	done
 
 PokefanmRobertAfterBattleText:
-	text "你看你對我的"
-	line "寶可夢做了什麼…"
+	text "Look what you did"
+	line "to my #MON…"
 
-	para "我不會忘記這件事"
-	line "的…"
+	para "I won't forget"
+	line "this…"
 	done
 
 Route10SignText:
-	text "10號道路"
+	text "ROUTE 10"
 
-	para "華藍市 －"
-	line "紫苑鎮"
+	para "CERULEAN CITY -"
+	line "LAVENDER TOWN"
 	done
 
 Route10South_MapEvents:

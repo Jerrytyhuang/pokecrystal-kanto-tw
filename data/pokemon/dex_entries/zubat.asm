@@ -1,10 +1,10 @@
-	db "蝙蝠@" ; species name
-	dw 8, 75 ; height (dm), weight (hg)
+	db "BAT@" ; species name
+	dw 207, 170 ; height, weight
 
-	db   "到了白天的時候，"
-	next "會和許多同伴們"
-	next "聚集在一起，"
+	db   "During the day, it"
+	next "gathers with"
+	next "others and hangs"
 
-	page "倒吊在古老建築物"
-	next "或是陰暗洞窟的"
-	next "天花板上睡覺休息。@"
+	page "from the ceilings"
+	next "of old buildings"
+	next "and caves.@"

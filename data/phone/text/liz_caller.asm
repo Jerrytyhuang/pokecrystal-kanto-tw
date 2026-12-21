@@ -1,261 +1,308 @@
 LizMonAlwaysWantsToNuzzleText:
-	text "啊，你一定要聽我"
-	line "說。"
+	text "Oh, you have to"
+	line "hear this."
 
-	para "我的@"
+	para "My @"
 	text_ram wStringBuffer4
-	text_start
-	line "真的超可愛的！"
+	text " is"
+	line "so adorable!"
 
-	para "牠老是喜歡拿臉蹭"
-	line "我呢！"
+	para "It always wants to"
+	line "nuzzle me!"
 	done
 
 LizDefeatedMonText:
-	text "還有、還有！嗯…"
+	text "And, and! Um…"
 
-	para "我們剛才只用一擊"
-	line "就打倒了一隻野生"
-	cont "的@"
+	para "We beat a wild"
+	line "@"
 	text_ram wStringBuffer4
-	text "喔。"
+	text " with"
 
-	para "不過感覺牠有點可"
-	line "憐就是了。"
+	para "just one hit a"
+	line "little while ago."
+
+	para "We felt sorry for"
+	line "it, though."
 	done
 
 LizLostAMonText:
-	text "還有、還有！呃…"
+	text "And, and! Uh…"
 
-	para "我們剛才看到一隻"
-	line "超漂亮的"
+	para "We just saw a"
+	line "really gorgeous"
 	cont "@"
 	text_ram wStringBuffer4
-	text "。"
+	text "."
 
-	para "但因為我剛好在講"
-	line "電話，讓牠逃掉了"
-	cont "，氣死我們了！"
+	para "But I was on the"
+	line "phone, so it got"
+
+	para "away. It made us"
+	line "really angry!"
 	done
 
 LizBattleRematchText:
-	text "嗨！你現在有空嗎"
-	line "？"
+	text "Hi! Do you have"
+	line "some free time?"
 
-	para "我時間多的是。如"
-	line "果你有空，要不要"
-	cont "來對戰呢？"
+	para "I've got all sorts"
+	line "of time. If you're"
 
-	para "我會在@"
+	para "free, would you"
+	line "like to battle?"
+
+	para "I'll be waiting on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你。"
+	text "."
 
-	para "到了記得叫我喔！"
+	para "Let me know when"
+	line "you get here!"
 	done
 
 LizWrongNumberText:
-	text "嗨，塔妮亞，最近"
-	line "好嗎？我是莉茲。"
+	text "Hi, TANIA. How are"
+	line "you? This is LIZ."
 
-	para "我很好，只是無聊"
-	line "死了！"
+	para "I'm fine, but I'm"
+	line "bored silly!"
 
-	para "咦……打錯電話了"
-	line "嗎？哎呀！抱歉！"
+	para "Huh… Wrong number?"
+	line "Oops! Sorry!"
 	done
 
 LizHangUpText:
-	text "好，晚點再打給你"
-	line "喔！"
+	text "OK, I'll call you"
+	line "later!"
 	done
 
 LizRuinsOfAlphGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "我在阿露福遺跡聽"
-	line "廣播的時候，正常"
+	para "I was listening to"
+	line "the radio in the"
 
-	para "節目突然被一段奇"
-	line "怪的電波蓋過去了"
-	cont "。"
+	para "RUINS OF ALPH when"
+	line "an odd broadcast"
 
-	para "那到底是什麼呢？"
-	line "真是太詭異了！"
+	para "suddenly cut it on"
+	line "the regular show."
+
+	para "I wonder what it"
+	line "was. So strange!"
 	done
 
 LizFalknerGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "你不覺得桔梗道館"
-	line "的阿速又酷又帥嗎"
-	cont "？"
+	para "Don't you think"
+	line "FALKNER of VIOLET"
 
-	para "但聽說他在外面修"
-	line "行的爸爸比阿速還"
-	cont "要酷、還要帥呢。"
+	para "GYM is cool and"
+	line "handsome?"
 
-	para "真希望能見他一面"
-	line "！"
+	para "But they say his"
+	line "dad, who's out"
+
+	para "training on the"
+	line "road, is even more"
+
+	para "cool and handsome"
+	line "than FALKNER."
+
+	para "I wish I could"
+	line "meet him!"
 	done
 
 LizEarlGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "你知道在桔梗市開"
-	line "寶可夢學院的約爾"
-	cont "老師嗎？"
+	para "Do you know EARL,"
+	line "the teacher who"
 
-	para "我看到他邊跑邊跳"
-	line "芭蕾旋轉，笑死我"
-	cont "了！"
+	para "runs the #MON"
+	line "ACADEMY in VIOLET?"
+
+	para "I saw him doing"
+	line "pirouettes while"
+
+	para "he was running. It"
+	line "was wildly funny!"
 	done
 
 LizSurfPikachuGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "我有在收集寶可夢"
-	line "玩偶。"
+	para "I collect #MON"
+	line "plush dolls."
 
-	para "但我怎麼找都買不"
-	line "到衝浪皮卡丘玩偶"
+	para "But I can't seem"
+	line "to get a hold of a"
 
-	para "。我的朋友也都沒"
-	line "有，一定超稀有的"
-	cont "！"
+	para "SURF PIKACHU DOLL."
+	line "None of my friends"
 
-	para "有的話肯定能好好"
-	line "炫耀一番呢。"
+	para "have it. It must"
+	line "be totally rare!"
+
+	para "You could really"
+	line "brag about it if"
+	cont "you had one."
 	done
 
 LizMooMooMilkGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "你知道哞哞鮮奶嗎"
-	line "？"
+	para "Do you know about"
+	line "MOOMOO MILK?"
 
-	para "在哞哞牧場就能買"
-	line "到喔。"
+	para "You can buy it at"
+	line "MOOMOO FARM."
 
-	para "聽說對健康跟美容"
-	line "都很有幫助。我好"
-	cont "想喝喝看，一定超"
-	cont "好喝的！"
+	para "It's supposed to"
+	line "be good for health"
+
+	para "and beauty."
+	line "I really want to"
+
+	para "try some. I bet"
+	line "it's delicious!"
 	done
 
 LizSalonGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "滿金市有間兩兄弟"
-	line "開的寶可夢理髮廳"
-	cont "。"
+	para "There's a #MON"
+	line "SALON in GOLDENROD"
 
-	para "哥哥的手藝很棒，"
-	line "弟弟就不太行。"
+	para "that's run by two"
+	line "brothers."
 
-	para "但有時候弟弟反而"
-	line "剪得比哥哥還好。"
+	para "The older brother"
+	line "is good, but the"
 
-	para "每次去我都煩惱得"
-	line "不知道該選誰才好"
-	cont "……"
+	para "younger one really"
+	line "isn't."
+
+	para "But sometimes the"
+	line "younger one does a"
+
+	para "better job than"
+	line "his brother."
+
+	para "Every time I go, I"
+	line "have a hard time"
+
+	para "trying to decide"
+	line "whom I should use…"
 	done
 
 LizWhitneyGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "滿金道館的小茜其"
-	line "實才剛開始接觸對"
-	cont "戰沒多久喔！"
+	para "GOLDENROD GYM's"
+	line "WHITNEY began"
 
-	para "結果寶可夢聯盟就"
-	line "選她當館主了！"
+	para "battling only a"
+	line "little while ago!"
 
-	para "她一定超有天分的"
-	line "吧。"
+	para "But the #MON"
+	line "LEAGUE chose her"
+	cont "as a GYM LEADER!"
+
+	para "I bet she must be"
+	line "totally talented."
 	done
 
 LizBugCatchingContestGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "你有參加過自然公"
-	line "園的捕蟲大賽嗎？"
+	para "Have you ever"
+	line "taken part in a"
 
-	para "我參加過一次，但"
-	line "只抓到一隻綠毛蟲"
-	cont "。"
+	para "Bug-Catching"
+	line "Contest at the"
+	cont "NATIONAL PARK?"
 
-	para "不過你猜怎麼著！"
+	para "I did once, but"
+	line "all I could catch"
+	cont "was a CATERPIE."
 
-	para "我竟然靠那隻綠毛"
-	line "蟲拿了冠軍，是不"
-	cont "是很厲害？"
+	para "But guess what!"
+
+	para "I won with that"
+	line "CATERPIE. Isn't"
+	cont "that great?"
 	done
 
 LizBeautifulTrainerGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "我看到一位超美的"
+	para "I saw a beautiful"
 	line "@"
 	text_ram wStringBuffer4
-	text "！"
+	text "!"
 
-	para "真希望我也能變成"
-	line "那麼漂亮的"
+	para "I wish I could"
+	line "become a beautiful"
 	cont "@"
 	text_ram wStringBuffer4
-	text "呢。"
+	text " too."
 	done
 
 LizForgotGossipText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "呃……嗯……哎呀"
-	line "！"
+	para "Uh… Um… Whoops!"
 
-	para "我忘記要說什麼了"
-	line "！"
+	para "I forgot what I"
+	line "was going to say!"
 	done
 
 LizFawningOverMonText:
-	text "聽我說、聽我說！"
+	text "Listen, listen!"
 
-	para "我的@"
+	para "My @"
 	text_ram wStringBuffer4
-	text "……"
-	line "牠……好漂亮……"
+	text "…"
+	line "it… so pretty…"
 
-	para "而且…嘻嘻…超棒"
-	line "的……對呀……"
+	para "and… giggle… so"
+	line "awesome… yes… but…"
 
-	para "真的超……呀啊！"
-	line "又……好可愛……"
+	para "very much… eeek!"
+	line "And… lovely…"
 
-	para "簡直迷死人了……"
-	line "天啊，受不了了！"
+	para "Just ravishing…"
+	line "Oh, too much!"
 
-	para "…抱著牠…睡覺…"
-	line "沒錯……好漂亮…"
+	para "…Hug it… sleeping…"
+	line "That's right…"
 
-	para "唉……好棒……真"
-	line "可愛……"
+	para "pretty… sigh… So"
+	line "nice… Cute…"
 
-	para "…哎呀！看看時間"
-	line "！我聊太久了！"
+	para "…Oops! Look at the"
+	line "time! I chatted"
+	cont "too long!"
 
-	para "抱歉耽誤你這麼多"
-	line "時間！我最愛聊天"
-	cont "了！"
+	para "I'm sorry I took"
+	line "so much of your"
+
+	para "time!"
+	line "I love chatting!"
 	done
 
 LizReminderText:
-	text "我現在閒得發慌呢"
-	line "！"
+	text "I've got too much"
+	line "time on my hands!"
 
-	para "馬上來對戰吧！"
+	para "Let's battle right"
+	line "away!"
 
-	para "我在@"
+	para "I'll be waiting on"
+	line "@"
 	text_ram wStringBuffer5
-	text_start
-	line "等你喔！"
+	text "!"
 	done

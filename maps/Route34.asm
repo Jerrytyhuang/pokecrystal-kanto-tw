@@ -506,210 +506,256 @@ Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
 	step_end
 
 YoungsterSamuelSeenText:
-	text "這裡就是我平時特訓"
-	line "的地方！"
+	text "This is where I do"
+	line "my training!"
 	done
 
 YoungsterSamuelBeatenText:
-	text "居然被路過的人打敗"
-	line "了！"
+	text "Beaten by a"
+	line "passing stranger!"
 	done
 
 YoungsterSamuelMobileText: ; unreferenced
-	text "你去過滿金市了嗎？"
-	para "那裡的寶可夢中心變"
-	line "得超豪華，你沒嚇一"
-	cont "跳嗎？"
+	text "Have you been to"
+	line "GOLDENROD CITY?"
+
+	para "Weren't you amazed"
+	line "by how they've"
+
+	para "changed the"
+	line "#MON CENTER?"
 	done
 
 YoungsterSamuelAfterText:
-	text "我要更努力特訓才行"
-	line "。"
-	para "畢竟我的目標是成為"
-	line "道館館主。"
+	text "I'm going to train"
+	line "even harder."
+
+	para "After all, I'm"
+	line "trying to become"
+	cont "a GYM LEADER."
 	done
 
 YoungsterIanSeenText:
-	text "我是班上寶可夢對戰"
-	line "最強的！"
+	text "I'm the best in my"
+	line "class at #MON."
 	done
 
 YoungsterIanBeatenText:
-	text "不會吧！居然還有更"
-	line "強的訓練家……"
+	text "No! There are bet-"
+	line "ter trainers…"
 	done
 
 YoungsterIanAfterText:
-	text "我會繼續加油，成為"
-	line "班上最耀眼的明星！"
+	text "I'm trying hard so"
+	line "I can be the star"
+	cont "in my class."
 	done
 
 CamperTodd1SeenText:
-	text "我對自己培育寶可夢"
-	line "的實力很有自信，要"
-	cont "見識一下嗎？"
+	text "I'm confident in"
+	line "my ability to"
+	cont "raise #MON."
+
+	para "Want to see?"
 	done
 
 CamperTodd1BeatenText:
-	text "難道我的培育方式出"
-	line "錯了嗎？"
+	text "Did I screw up my"
+	line "training?"
 	done
 
 CamperTodd1AfterText:
-	text "也許我該把寶可夢寄"
-	line "放在培育屋，或是用"
-	cont "些道具試試……"
+	text "Maybe I should"
+	line "take one to a DAY-"
+
+	para "CARE. Or maybe use"
+	line "some items…"
 	done
 
 CamperToddSaleText:
-	text "在藍天下逛街！"
-	para "頂樓的氣氛真是太棒"
-	line "了。"
+	text "Shopping under the"
+	line "sky!"
+
+	para "It feels so nice"
+	line "up on a rooftop."
 	done
 
 PicnickerGina1SeenText:
-	text "你也是訓練家嗎？"
-	para "來一場練習賽吧！"
+	text "Are you a trainer?"
+
+	para "Let's have a"
+	line "practice battle."
 	done
 
 PicnickerGina1BeatenText:
-	text "哎呀，果然還是贏不"
-	line "了……"
+	text "Oh, no! I just"
+	line "can't win…"
 	done
 
 PicnickerGina1AfterText:
-	text "你太強了，當練習對"
-	line "手太勉強了啦。"
+	text "You're too strong"
+	line "to be a practice"
+	cont "partner."
 	done
 
 OfficerKeithSeenText:
-	text "誰在那裡？你想做什"
-	line "麼？"
+	text "Who goes there?"
+	line "What are you up"
+	cont "to?"
 	done
 
 OfficerKeithWinText:
-	text "你這小孩還真有兩下"
-	line "子。"
+	text "You're a tough"
+	line "little kid."
 	done
 
 OfficerKeithAfterText:
-	text "嗯，今天看起來一切"
-	line "正常。你要乖乖的，"
-	cont "別惹麻煩喔。"
+	text "Yep, I see nothing"
+	line "wrong today. You"
+
+	para "be good and stay"
+	line "out of trouble."
 	done
 
 OfficerKeithDaytimeText:
-	text "我正在巡邏，留意有"
-	line "沒有可疑人物。"
+	text "I'm on patrol for"
+	line "suspicious indi-"
+	cont "viduals."
 	done
 
 PokefanmBrandonSeenText:
-	text "我剛把寶可夢從培育"
-	line "屋領回來！"
-	para "來看看牠變強了多少"
-	line "吧！"
+	text "I just got my"
+	line "#MON back from"
+	cont "DAY-CARE."
+
+	para "Let's see how much"
+	line "stronger it got!"
 	done
 
 PokefanmBrandonBeatenText:
-	text "怎麼會變成這樣呢？"
+	text "Why does it end"
+	line "this way?"
 	done
 
 PokefanmBrandonAfterText:
-	text "我的寶可夢學會了我"
-	line "不知道的招式，真是"
-	cont "讓我大吃一驚！"
+	text "My #MON knew"
+	line "moves I didn't"
+	cont "know it had."
+
+	para "That confounded me"
+	line "to no end!"
 	done
 
 CooltrainerfIreneSeenText:
-	text "艾琳：呀啊！被發現"
-	line "了！"
+	text "IRENE: Kyaaah!"
+	line "Someone found us!"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "艾琳：嗚嗚……太強了"
-	line "啦！"
+	text "IRENE: Ohhh!"
+	line "Too strong!"
 	done
 
 CooltrainerfIreneAfterText1:
-	text "艾琳：我姐姐凱特會"
-	line "幫我報仇的！"
+	text "IRENE: My sister"
+	line "KATE will get you"
+	cont "for this!"
 	done
 
 CooltrainerfIreneAfterText2:
-	text "艾琳：這片海灘是不"
-	line "是很棒？"
-	para "這裡是我們的秘密基"
-	line "地喔！"
+	text "IRENE: Isn't this"
+	line "beach great?"
+
+	para "It's our secret"
+	line "little getaway!"
 	done
 
 CooltrainerfJennSeenText:
-	text "小珍：欺負完艾琳就"
-	line "想一走了之嗎！"
+	text "JENN: You can't"
+	line "beat IRENE and go"
+	cont "unpunished!"
 	done
 
 CooltrainerfJennBeatenText:
-	text "小珍：對不起，艾琳"
-	line "！姐姐對不起！"
+	text "JENN: So sorry,"
+	line "IRENE! Sis!"
 	done
 
 CooltrainerfJennAfterText1:
-	text "小珍：別太得意了！"
-	line "我大姐凱特可是很強"
-	cont "的！"
+	text "JENN: Don't get"
+	line "cocky! My sister"
+	cont "KATE is tough!"
 	done
 
 CooltrainerfJennAfterText2:
-	text "小珍：多曬太陽身體"
-	line "才會強壯喔。"
+	text "JENN: Sunlight"
+	line "makes your body"
+	cont "stronger."
 	done
 
 CooltrainerfKateSeenText:
-	text "凱特：你對我可愛的"
-	line "妹妹們做了什麼！"
+	text "KATE: You sure"
+	line "were mean to my"
+	cont "little sisters!"
 	done
 
 CooltrainerfKateBeatenText:
-	text "凱特：不會吧！我居"
-	line "然輸了……"
+	text "KATE: No! I can't"
+	line "believe I lost."
 	done
 
 CooltrainerfKateOfferSoftSandText:
-	text "凱特：你太強了，我"
-	line "完全不是對手。"
-	para "這個就送給你吧，你"
-	line "值得擁有它。"
+	text "KATE: You're too"
+	line "strong. I didn't"
+	cont "stand a chance."
+
+	para "Here. You deserve"
+	line "this."
 	done
 
 CooltrainerfKateAfterText:
-	text "凱特：抱歉剛才突然"
-	line "找你對戰。"
-	para "我們沒想到會有人找"
-	line "到這裡，真是嚇了一"
-	cont "跳。"
+	text "KATE: I'm sorry we"
+	line "jumped you."
+
+	para "We never expected"
+	line "anyone to find us"
+
+	para "here. You sure"
+	line "startled us."
 	done
 
 Route34IlexForestSignText:
-	text "前方閘門通往櫟樹林"
+	text "ILEX FOREST"
+	line "THROUGH THE GATE"
 	done
 
 Route34SignText:
-	text "34號道路"
-	para "滿金市 － 檜皮鎮"
-	para "途經櫟樹林"
+	text "ROUTE 34"
+
+	para "GOLDENROD CITY -"
+	line "AZALEA TOWN"
+
+	para "ILEX FOREST"
+	line "SOMEWHERE BETWEEN"
 	done
 
 Route34TrainerTipsText:
-	text "訓練家小知識"
-	para "樹果樹每天都會結出"
-	line "新的樹果。"
-	para "記得記下哪棵樹會結"
-	line "什麼樹果喔。"
+	text "TRAINER TIPS"
+
+	para "BERRY trees grow"
+	line "new BERRIES"
+	cont "every day."
+
+	para "Make a note of"
+	line "which trees bear"
+	cont "which BERRIES."
 	done
 
 DayCareSignText:
-	text "寶可夢培育屋"
-	para "把寶可夢交給我們照"
-	line "顧吧！"
+	text "DAY-CARE"
+
+	para "LET US RAISE YOUR"
+	line "#MON FOR YOU!"
 	done
 
 Route34_MapEvents:

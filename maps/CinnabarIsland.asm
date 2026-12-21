@@ -40,67 +40,89 @@ CinnabarIslandBlueTeleport:
 	step_end
 
 CinnabarIslandBlueText:
-	text "你是誰？"
+	text "Who are you?"
 
-	para "嗯，一看就知道"
-	line "你是個訓練家……"
+	para "Well, it's plain"
+	line "to see that you're"
+	cont "a trainer…"
 
-	para "我叫青綠。"
+	para "My name's BLUE."
 
-	para "雖然時間很短，"
-	line "但我曾經是冠軍……"
+	para "I was once the"
+	line "CHAMPION, although"
 
-	para "都是那個多管閒事的"
-	line "赤紅害的……"
+	para "it was for only a"
+	line "short time…"
 
-	para "總之，你找我幹嘛？"
-	line "你想挑戰我嗎？"
+	para "That meddling RED"
+	line "did me in…"
 
-	para "……真不想承認，"
-	line "但我現在沒興致打。"
+	para "Anyway, what do"
+	line "you want? You want"
 
-	para "你好好看看四周吧…"
+	para "to challenge me or"
+	line "something?"
 
-	para "火山一噴發，"
-	line "整座城鎮就這樣"
-	cont "消失了。"
+	para "…I hate to say"
+	line "it, but I'm not in"
 
-	para "我們平常在寶可夢"
-	line "對戰中輸贏，"
+	para "the mood for a"
+	line "battle now."
 
-	para "只要大自然一發怒，"
-	line "轉眼就會失去一切。"
+	para "Take a good look"
+	line "around you…"
 
-	para "……"
+	para "A volcano erupts,"
+	line "and just like"
 
-	para "就是這麼回事……"
+	para "that, a whole town"
+	line "disappears."
 
-	para "不過，我終究還是個"
-	line "訓練家。"
+	para "We can go on win-"
+	line "ning and losing in"
 
-	para "看到強大的對手，"
-	line "還是會想對戰啊。"
+	para "#MON. But if"
+	line "nature so much as"
 
-	para "如果你想跟我對戰，"
-	line "就來常磐道館吧。"
+	para "twitches, we can"
+	line "lose in a second."
 
-	para "到時候我再奉陪。"
+	para "…"
+
+	para "That's the way it"
+	line "is…"
+
+	para "But, anyway, I'm"
+	line "still a trainer."
+
+	para "If I see a strong"
+	line "opponent, it makes"
+	cont "me want to battle."
+
+	para "If you want to"
+	line "battle me, come to"
+	cont "the VIRIDIAN GYM."
+
+	para "I'll take you on"
+	line "then."
 	done
 
 CinnabarIslandGymSignText:
-	text "這裡貼著一張公告…"
+	text "There's a notice"
+	line "here…"
 
-	para "紅蓮道館已經搬遷到"
-	line "雙子島去了。"
+	para "CINNABAR GYM has"
+	line "relocated to SEA-"
+	cont "FOAM ISLANDS."
 
-	para "夏伯 留"
+	para "BLAINE"
 	done
 
 CinnabarIslandSignText:
-	text "紅蓮島"
+	text "CINNABAR ISLAND"
 
-	para "燃燒熱情的"
-	line "火焰之島"
+	para "The Fiery Town of"
+	line "Burning Desire"
 	done
 
 CinnabarIsland_MapEvents:

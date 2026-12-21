@@ -1,10 +1,10 @@
-	db "催眠@" ; species name
-	dw 16, 756 ; height (dm), weight (hg)
+	db "HYPNOSIS@" ; species name
+	dw 503, 1670 ; height, weight
 
-	db   "手中拿著的鐘擺"
-	next "擺動的次數越多、"
-	next "時間越久，"
+	db   "The longer it"
+	next "swings its"
+	next "pendulum, the"
 
-	page "牠所施展的催眠術"
-	next "效果就會持續得"
-	next "更加長久。@"
+	page "longer the effects"
+	next "of its hypnosis"
+	next "last.@"

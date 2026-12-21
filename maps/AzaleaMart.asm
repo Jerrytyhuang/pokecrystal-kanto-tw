@@ -21,21 +21,26 @@ AzaleaMartBugCatcherScript:
 	jumptextfaceplayer AzaleaMartBugCatcherText
 
 AzaleaMartCooltrainerMText:
-	text "這裡沒有賣"
-	line "超級球，"
-	cont "只好用寶貝球了。"
-	para "真希望鋼鐵"
-	line "幫我做他的"
-	cont "特製球。"
+	text "There's no GREAT"
+	line "BALL here. #"
+
+	para "BALLS will have"
+	line "to do."
+
+	para "I wish KURT would"
+	line "make me some of"
+	cont "his custom BALLS."
 	done
 
 AzaleaMartBugCatcherText:
-	text "要抓寶可夢，"
-	line "超級球比"
-	cont "寶貝球好用。"
-	para "不過有時候"
-	line "鋼鐵做的球"
-	cont "可能更好喔。"
+	text "A GREAT BALL is"
+	line "better for catch-"
+	cont "ing #MON than a"
+	cont "# BALL."
+
+	para "But KURT's might"
+	line "be better some-"
+	cont "times."
 	done
 
 AzaleaMart_MapEvents:

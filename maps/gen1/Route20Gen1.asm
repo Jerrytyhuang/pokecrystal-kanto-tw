@@ -61,161 +61,161 @@ Route20G1SeafoamIslandsSign:
 	jumptext Route20G1SeafoamIslandsSignText
 
 TrainerRoute20G1ASeenText:
-	text "這裡的水"
-	line "很淺。"
+	text "The water is"
+	line "shallow here."
 	done
 
 TrainerRoute20G1ABeatenText:
-	text "嘩啦！"
+	text "Splash!"
 	done
 
 TrainerRoute20G1AAfterText:
-	text "真希望我也能"
-	line "騎著寶可夢。"
+	text "I wish I could"
+	line "ride my #MON."
 	done
 
 TrainerRoute20G1BSeenText:
-	text "雙子島是個"
-	line "安靜的"
-	cont "度假地點！"
+	text "SEAFOAM is a"
+	line "quiet getaway!"
 	done
 
 TrainerRoute20G1BBeatenText:
-	text "住手啦！"
+	text "Quit it!"
 	done
 
 TrainerRoute20G1BAfterText:
-	text "這座島的地底"
-	line "有個巨大的"
-	cont "洞窟。"
+	text "There's a huge"
+	line "cavern underneath"
+	cont "this island."
 	done
 
 TrainerRoute20G1CSeenText:
-	text "我最愛和魚兒"
-	line "一起漂浮了！"
+	text "I love floating"
+	line "with the fishes!"
 	done
 
 TrainerRoute20G1CBeatenText:
-	text "好痛！"
+	text "Yowch!"
 	done
 
 TrainerRoute20G1CAfterText:
-	text "要不要和我"
-	line "一起漂浮？"
+	text "Want to float"
+	line "with me?"
 	done
 
 TrainerRoute20G1DSeenText:
-	text "你也是來"
-	line "度假的嗎？"
+	text "Are you on"
+	line "vacation too?"
 	done
 
 TrainerRoute20G1DBeatenText:
-	text "一點都"
-	line "不留情！"
+	text "No mercy"
+	line "at all!"
 	done
 
 TrainerRoute20G1DAfterText:
-	text "雙子島以前"
-	line "是一座島喔！"
+	text "SEAFOAM used to"
+	line "be a single"
+	cont "island!"
 	done
 
 TrainerRoute20G1ESeenText:
-	text "看看我"
-	line "結實的身材！"
+	text "Check out my buff"
+	line "physique!"
 	done
 
 TrainerRoute20G1EBeatenText:
-	text "弱爆了！"
+	text "Wimpy!"
 	done
 
 TrainerRoute20G1EAfterText:
-	text "我應該鍛鍊"
-	line "我的寶可夢，"
-	cont "而不是我自己！"
+	text "I should've been"
+	line "buffing up my"
+	cont "#MON, not me!"
 	done
 
 TrainerRoute20G1FSeenText:
-	text "你為什麼"
-	line "騎著寶可夢？"
-	cont "你不會游泳嗎？"
+	text "Why are you"
+	line "riding a #MON?"
+	cont "Can't you swim?"
 	done
 
 TrainerRoute20G1FBeatenText:
-	text "唉唷！"
-	line "被魚雷打中了！"
+	text "Ouch!"
+	line "Torpedoed!"
 	done
 
 TrainerRoute20G1FAfterText:
-	text "騎著寶可夢"
-	line "看起來真好玩！"
+	text "Riding a #MON"
+	line "sure looks fun!"
 	done
 
 TrainerRoute20G1GSeenText:
-	text "我騎著我的"
-	line "鳥寶可夢"
-	cont "來到這裡！"
+	text "I rode my bird"
+	line "#MON here!"
 	done
 
 TrainerRoute20G1GBeatenText:
-	text "喔"
-	line "不！"
+	text "Oh"
+	line "no!"
 	done
 
 TrainerRoute20G1GAfterText:
-	text "我的鳥"
-	line "沒辦法用飛翔"
-	cont "載我回去！"
+	text "My birds can't"
+	line "FLY me back!"
 	done
 
 TrainerRoute20G1HSeenText:
-	text "我男朋友送我"
-	line "好大的珍珠！"
+	text "My boy friend"
+	line "gave me big"
+	cont "pearls!"
 	done
 
 TrainerRoute20G1HBeatenText:
-	text "別碰"
-	line "我的珍珠！"
+	text "Don't touch"
+	line "my pearls!"
 	done
 
 TrainerRoute20G1HAfterText:
-	text "我的珍珠放在"
-	line "刺甲貝裡面"
-	cont "會變大嗎？"
+	text "Will my pearls"
+	line "grow bigger"
+	cont "inside CLOYSTER?"
 	done
 
 TrainerRoute20G1ISeenText:
-	text "我是從紅蓮島"
-	line "游過來的！"
+	text "I swam here from"
+	line "CINNABAR ISLAND!"
 	done
 
 TrainerRoute20G1IBeatenText:
-	text "我"
-	line "好失望！"
+	text "I'm so"
+	line "disappointed!"
 	done
 
 TrainerRoute20G1IAfterText:
-	text "紅蓮島上有棟"
-	line "廢棄的洋館"
-	cont "被寶可夢佔據了！"
+	text "#MON have taken"
+	line "over an abandoned"
+	cont "mansion on"
+	cont "CINNABAR!"
 	done
 
 TrainerRoute20G1JSeenText:
-	text "西邊的紅蓮島"
-	line "有一間寶可夢"
-	cont "研究所。"
+	text "CINNABAR, in the"
+	line "west, has a LAB"
+	cont "for #MON."
 	done
 
 TrainerRoute20G1JBeatenText:
-	text "等一下！"
+	text "Wait a minute!"
 	done
 
 TrainerRoute20G1JAfterText:
-	text "紅蓮島是一座"
-	line "火山島！"
+	text "CINNABAR is a"
+	line "volcanic island!"
 	done
 
 Route20G1SeafoamIslandsSignText:
-	text "雙子島"
+	text "SEAFOAM ISLANDS"
 	done
 Route20Gen1_MapEvents:
 	db 0, 0 ; filler

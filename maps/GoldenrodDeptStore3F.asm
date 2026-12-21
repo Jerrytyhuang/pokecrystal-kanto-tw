@@ -28,23 +28,30 @@ GoldenrodDeptStore3FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore3FSuperNerdText:
-	text "我、我、我這個人超"
-	line "沒耐心的！"
-	para "對戰時我都會用速度"
-	line "強化來讓寶可夢加速"
-	cont "！"
+	text "I, I, I'm really"
+	line "impatient!"
+
+	para "I use X SPEED in"
+	line "battle to speed up"
+	cont "my #MON."
 	done
 
 GoldenrodDeptStore3FRockerText:
-	text "嘿！你對戰的時候會"
-	line "用特攻強化嗎？"
-	para "那超讚的，能讓特攻"
-	line "大幅提升喔！"
+	text "Hey! When you bat-"
+	line "tle, do you use X"
+	cont "SPECIAL?"
+
+	para "It's awesome. It"
+	line "really jacks up"
+	cont "SPECIAL ATTACK!"
 	done
 
 GoldenrodDeptStore3FDirectoryText:
-	text "獻給追求勝利的你"
-	para "3樓 對戰專區"
+	text "For Victory"
+	line "Seekers"
+
+	para "3F BATTLE"
+	line "   COLLECTION"
 	done
 
 GoldenrodDeptStore3F_MapEvents:

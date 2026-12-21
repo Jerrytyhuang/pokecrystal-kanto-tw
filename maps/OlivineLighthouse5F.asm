@@ -45,42 +45,47 @@ OlivineLighthouse5FHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_OLIVINE_LIGHTHOUSE_5F_HIDDEN_HYPER_POTION
 
 SailorErnestSeenText:
-	text "我本來想找阿蜜"
-	line "對戰，但她現在"
+	text "I wanted to battle"
+	line "JASMINE, but she's"
 
-	para "沒辦法應戰。"
-	line "那就換你來吧？"
+	para "not up to it now."
+	line "So, how about you?"
 	done
 
 SailorErnestBeatenText:
-	text "哇、哇啊！你強得"
-	line "太壓倒性了！"
+	text "Whoa, whoa. You're"
+	line "overwhelming!"
 	done
 
 SailorErnestAfterBattleText:
-	text "道館館主可不只是"
-	line "實力強大而已。"
+	text "A GYM LEADER isn't"
+	line "just about being"
 
-	para "館主也必須具備"
-	line "一顆溫柔體貼的心。"
+	para "strong. A LEADER"
+	line "also needs to be"
+	cont "compassionate."
 	done
 
 BirdKeeperDenisSeenText:
-	text "這裡已經很高了。"
-	line "我的鳥寶可夢們"
-	cont "狀態正處於顛峰！"
+	text "We're pretty high"
+	line "up here. My bird"
+
+	para "#MON are in"
+	line "prime form."
 	done
 
 BirdKeeperDenisBeatenText:
-	text "哎呀……墜機了……"
+	text "Oops…They crashed…"
 	done
 
 BirdKeeperDenisAfterBattleText:
-	text "我的寶可夢在湛藍市"
-	line "學會了飛翔。"
+	text "My #MON learned"
+	line "how to use FLY in"
+	cont "CIANWOOD."
 
-	para "既然輸了，那我就"
-	line "飛越大海回去吧……"
+	para "Well, since I'm a"
+	line "loser, I'll FLY"
+	cont "across the sea…"
 	done
 
 OlivineLighthouse5F_MapEvents:

@@ -85,73 +85,79 @@ CinnabarLabFossilRoomG1Scientist2Script:
 
 
 CinnabarLabFossilRoomG1HiyaText:
-	text "嗨呀！"
-	para "我是很重要的"
-	line "博士！"
-	para "我在這裡研究"
-	line "稀有的寶可夢"
-	cont "化石！"
-	para "你！你有化石"
-	line "要給我嗎？"
+	text "Hiya!"
+	para "I am important"
+	line "doctor!"
+	para "I study here rare"
+	line "#MON fossils!"
+	para "You! Have you a"
+	line "fossil for me?"
 	done
 
 CinnabarLabFossilRoomG1NoFossilText:
-	text "沒有！"
-	line "真是太可惜！"
+	text "No! Is too bad!"
 	done
 
 CinnabarLabFossilRoomG1HelixText:
-	text "喔！那是"
-	line "貝殼化石！"
-	para "是已經滅絕的"
-	line "寶可夢菊石獸"
-	cont "的化石！"
-	para "我的復活機器"
-	line "會讓那隻寶可夢"
-	cont "重新活過來！"
+	text "Oh! That is a"
+	line "HELIX FOSSIL! It"
+	cont "is a fossil of"
+	cont "OMANYTE, a #MON"
+	cont "that is already"
+	cont "extinct! My"
+	cont "Resurrection"
+	cont "Machine will make"
+	cont "that #MON live"
+	cont "again!"
 	done
 
 CinnabarLabFossilRoomG1DomeText:
-	text "喔！那是"
-	line "甲殼化石！"
-	para "是已經滅絕的"
-	line "寶可夢化石盔"
-	cont "的化石！"
-	para "我的復活機器"
-	line "會讓那隻寶可夢"
-	cont "重新活過來！"
+	text "Oh! That is a DOME"
+	line "FOSSIL! It is a"
+	cont "fossil of KABUTO,"
+	cont "a #MON that is"
+	cont "already extinct!"
+	cont "My Resurrection"
+	cont "Machine will make"
+	cont "that #MON live"
+	cont "again!"
 	done
 
 CinnabarLabFossilRoomG1AmberText:
-	text "喔！那是"
-	line "秘密琥珀！"
-	para "是已經滅絕的"
-	line "寶可夢化石翼龍"
-	cont "的化石！"
-	para "我的復活機器"
-	line "會讓那隻寶可夢"
-	cont "重新活過來！"
+	text "Oh! That is OLD"
+	line "AMBER! It is a"
+	cont "fossil of"
+	cont "AERODACTYL, a"
+	cont "#MON that is"
+	cont "already extinct!"
+	cont "My Resurrection"
+	cont "Machine will make"
+	cont "that #MON live"
+	cont "again!"
 	done
 
 CinnabarLabFossilRoomG1BackToLifeText:
-	text "你的化石"
-	line "復活了！"
+	text "Where were you?"
+	para "Your fossil is"
+	line "back to life!"
+	para "It was "
+	line "like I think!"
 	done
 
 CinnabarLabFossilRoomG1FullText:
-	text "你的同伴"
-	line "已經滿了！"
+	text "Your party is"
+	line "already full!"
 	done
 
 CinnabarLabFossilRoomG1ComeAgainText:
-	text "哎呀！"
-	line "你再來喔！"
+	text "Aiyah! You come"
+	line "again!"
 	done
 
 CinnabarLabFossilRoomG1Scientist2Text:
-	text "我在研究"
-	line "讓寶可夢化石"
-	cont "復活的機器！"
+	text "I'm studying a"
+	line "machine to revive"
+	cont "#MON fossils!"
 	done
 CinnabarLabFossilRoomGen1_MapEvents:
 	db 0, 0 ; filler

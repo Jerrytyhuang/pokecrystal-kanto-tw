@@ -11,8 +11,8 @@ Route7G1UndergroundSign:
 	jumptext Route7G1UndergroundSignText
 
 Route7G1UndergroundSignText:
-	text "地下通道"
-	line "玉虹市－紫苑鎮"
+	text "UNDERGROUND PATH"
+	line "CELADON-LAVENDER"
 	done
 Route7Gen1_MapEvents:
 	db 0, 0 ; filler

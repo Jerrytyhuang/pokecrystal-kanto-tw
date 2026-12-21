@@ -81,33 +81,31 @@ Route1OakWalksToPlayerMovement:
 	step_end
 
 Route1OakWaitText:
-	text "大木：等等！"
-	line "別出去！"
+	text "OAK: Hey! Wait!"
+	line "Don't go out!"
 	done
 
 Route1OakCloseText:
-	text "大木：好險！"
-
-	para "高高的草叢裡住著"
-	line "野生寶可夢！"
+	text "OAK: It's unsafe!"
+	para "Wild #MON live"
+	line "in tall grass!"
 	done
 
 Route1OakCaughtText:
-	text "大木：呼……"
-	line "剛才是皮卡丘。"
-
-	para "我先用寶貝球"
-	line "捉住它了。"
+	text "OAK: Whew..."
+	line "That was PIKACHU."
+	para "I caught it in a"
+	line "# BALL first."
 	done
 
 Route1OakComeWithMeText:
-	text "大木：高草叢裡隨時"
-	line "都可能跳出寶可夢。"
-
-	para "你需要自己的"
-	line "寶可夢來保護自己。"
-
-	para "對了！跟我來吧！"
+	text "OAK: Wild #MON"
+	line "can jump out anytime."
+	para "You need your own"
+	line "#MON for your"
+	cont "protection."
+	para "I know! Here, come"
+	line "with me!"
 	done
 
 DEF EVENT_ROUTE1_GOT_POTION EQU EVENT_BEAT_SCHOOLBOY_DANNY ; reused flag, trainer removed
@@ -139,36 +137,38 @@ Route1FruitTree:
 	fruittree FRUITTREE_ROUTE_1
 
 Route1ClerkText:
-	text "嗨！我在寶可夢"
-	line "商店工作。"
-
-	para "我們在常磐市"
-	line "開了分店。"
-
-	para "這是試用品，"
-	line "請收下吧！"
+	text "Hi! I work at a"
+	line "#MON MART."
+	para "It's a convenient"
+	line "shop, so please"
+	cont "visit us in"
+	cont "VIRIDIAN CITY."
+	para "I know, I'll give"
+	line "you a sample!"
+	cont "Here you go!"
 	done
 
 Route1ClerkAfterText:
-	text "到常磐市的寶可夢"
-	line "商店逛逛吧！"
+	text "Please visit us in"
+	line "VIRIDIAN CITY!"
 	done
 
 Route1YoungsterText:
-	text "看到路旁的"
-	line "斷崖了嗎？"
-
-	para "從上面跳下去，"
-	line "就能抄捷徑回到"
-
-	para "真新鎮喔！"
+	text "See those ledges"
+	line "along the road?"
+	para "It's a bit scary,"
+	line "but you can jump"
+	cont "from them."
+	para "You can get back"
+	line "to PALLET TOWN"
+	cont "quicker that way."
 	done
 
 Route1SignText:
-	text "1號道路"
+	text "ROUTE 1"
 
-	para "真新鎮　——"
-	line "常磐市"
+	para "PALLET TOWN -"
+	line "VIRIDIAN CITY"
 	done
 
 Route1_MapEvents:

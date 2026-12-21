@@ -23,33 +23,38 @@ CeruleanBadgeHouseG1ManScript:
 
 
 CeruleanBadgeHouseG1IntroText:
-	text "只有實力堅強的訓練"
-	line "家才能擁有寶可夢徽"
-	cont "章。"
-	para "我看你至少有一個。"
-	para "那些徽章藏著驚人的"
-	line "秘密喔！"
+	text "#MON BADGEs are"
+	line "owned only by"
+	cont "skilled trainers."
+	para "I see you have at"
+	line "least one."
+	para "Those BADGEs have"
+	line "amazing secrets!"
 	done
 
 CeruleanBadgeHouseG1BoulderText:
-	text "灰色徽章：能稍微提"
-	line "升所有寶可夢的攻擊"
-	cont "。"
-	para "還能在任何時候使用"
-	line "閃光。"
+	text "BOULDERBADGE: The"
+	line "ATTACK of all"
+	cont "#MON increases"
+	cont "a little bit."
+	para "It also lets you"
+	line "use FLASH any time"
+	cont "you desire."
 	done
 
 CeruleanBadgeHouseG1CascadeText:
-	text "藍色徽章：等級30以"
-	line "下的寶可夢都會聽你"
-	cont "的話。"
-	para "還能在戰鬥以外使用"
-	line "居合斬。"
+	text "CASCADEBADGE:"
+	line "#MON up to L30"
+	cont "will obey you."
+	para "It also lets you"
+	line "use CUT outside of"
+	cont "battle."
 	done
 
 CeruleanBadgeHouseG1VisitText:
-	text "想聽其他徽章的事，"
-	line "隨時再來找我吧。"
+	text "Come visit me any"
+	line "time you wish to"
+	cont "hear about BADGEs."
 	done
 CeruleanBadgeHouseEra1_MapEvents:
 	db 0, 0 ; filler
