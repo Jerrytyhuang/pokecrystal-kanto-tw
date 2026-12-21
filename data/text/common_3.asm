@@ -188,34 +188,28 @@ _MobileBattleRemainingTimeText::
 	done
 
 _WouldYouLikeToSaveTheGameText::
-	text "レポートにかきます"
-	line "か？"
+	text "レポートに"
+	line "かきますか？"
 	done
 
 _SavingDontTurnOffThePowerText::
 	text "レポートかきこみ中"
-	line "…"
-	cont "でんげんをきらない"
-	cont "で！"
+	line "でんげんきらないで"
 	done
 
 _SavedTheGameText::
-	text "<PLAYER>は レポー"
-	line "トに"
-	cont "しっかり"
-	cont "かきこんだ！"
+	text "<PLAYER>は"
+	line "レポートにかいた！"
 	done
 
 _AlreadyASaveFileText::
-	text "まえに かかれた"
-	line "レポートが"
-	cont "あります。"
+	text "まえの レポートが"
+	line "あります。"
 	done
 
 _AnotherSaveFileText::
-	text "べつの レポートが"
-	line "あり。うわがきする"
-	cont "？"
+	text "べつの レポートを"
+	line "うわがきしますか？"
 	done
 
 _SaveFileCorruptedText::

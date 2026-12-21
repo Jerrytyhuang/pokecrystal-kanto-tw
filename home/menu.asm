@@ -440,8 +440,9 @@ _YesNoBox::
 	add 8 ; Kanto JP: border, cursor, three 12x12 glyphs (いいえ), border
 	ld [wMenuBorderRightCoord], a
 	ld a, c
+	dec a ; Kanto JP: room for two 12x12 DFS rows + intact bottom border
 	ld [wMenuBorderTopCoord], a
-	add 4
+	add 5
 	ld [wMenuBorderBottomCoord], a
 	call PushWindow
 

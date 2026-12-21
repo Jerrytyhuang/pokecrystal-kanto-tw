@@ -756,7 +756,7 @@ _InitVerticalMenuCursor::
 	ld hl, w2DMenuCursorInitY
 	ld a, [wMenuBorderTopCoord]
 	inc a
-	; Kanto JP: match GetMenuTextStartCoord (no blank top spacing row)
+	inc a ; Kanto JP: align cursor with lower tile where 10x10/12x12 DFS glyph ink sits
 .skip_offset
 	ld [hli], a
 ; w2DMenuCursorInitX

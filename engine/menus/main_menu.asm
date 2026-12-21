@@ -306,7 +306,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	decoord 1, 15
 	call .PrintDayOfWeek
 	; Kanto JP: 24-hour digits aligned to the 12x12 glyph row (matches kanto-tw).
-	hlcoord 8, 15
+	hlcoord 9, 15
 	ld de, hHours
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNumBig
