@@ -1,70 +1,70 @@
 ReenaAnswerPhoneText:
-	text "你好，我是"
+	text "もしもし"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "喔，嗨，<PLAYER>。"
-	line "有什麼事？"
+	para "ああ <PLAYER>。"
+	line "なにか よう？"
 	done
 
 ReenaAnswerPhoneDayText:
-	text "你好，我是"
+	text "もしもし"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "喔，嗨，<PLAYER>。"
-	line "有什麼事？"
+	para "ああ <PLAYER>。"
+	line "なにか よう？"
 	done
 
 ReenaAnswerPhoneNiteText:
-	text "你好，我是"
+	text "もしもし"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "喔，嗨，<PLAYER>。"
-	line "有什麼事？"
+	para "ああ <PLAYER>。"
+	line "なにか よう？"
 	done
 
 ReenaGreetText:
-	text "你好慢喔！快點接"
-	line "電話啦！"
+	text "おそい わよ！"
+	line "はやく でてよね！"
 
-	para "是我，@"
+	para "わたし @"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ReenaGreetDayText:
-	text "你好慢喔！快點接"
-	line "電話啦！"
+	text "おそい わよ！"
+	line "はやく でてよね！"
 
-	para "是我，@"
+	para "わたし @"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ReenaGreetNiteText:
-	text "你好慢喔！快點接"
-	line "電話啦！"
+	text "おそい わよ！"
+	line "はやく でてよね！"
 
-	para "是我，@"
+	para "わたし @"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ReenaGenericText:
-	text "嘿，你的寶可夢們"
-	line "還好嗎？"
+	text "ねえ、きみのポケモン"
+	line "げんき してる？"
 
-	para "什麼？狀況超棒？"
-	line "這樣啊……"
+	para "え？ ぜっこうちょう？"
+	line "ふーん…"
 
-	para "什麼？問我的寶可"
-	line "夢？"
+	para "なに？ わたしの"
+	line "ポケモンの こと？"
 
-	para "那當然是絕佳狀態"
-	line "啊！這還用問嗎？"
+	para "あたりまえ でしょ！"
+	line "かんぺきよ！"
 	done

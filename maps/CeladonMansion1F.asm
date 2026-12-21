@@ -43,30 +43,30 @@ CeladonMansion1FBookshelf:
 	jumpstd PictureBookshelfScript
 
 CeladonMansionManagerText:
-	text "親愛的寶可夢們"
-	line "一直陪著我，"
+	text "愛しいポケモンが"
+	line "いつも一緒だから"
 
-	para "所以我一點也"
-	line "不會覺得寂寞。"
+	para "ちっとも"
+	line "さみしくないのよ。"
 
-	para "喵喵甚至還會"
-	line "幫我帶錢回來呢。"
+	para "ニャースなんて"
+	line "お金を拾ってくるわ。"
 	done
 
 CeladonMansion1FMeowthText:
-	text "喵喵：喵！"
+	text "ニャース:ニャー！"
 	done
 
 CeladonMansion1FClefairyText:
-	text "皮皮：皮皮！"
+	text "ピッピ:ピッピー！"
 	done
 
 CeladonMansion1FNidoranFText:
-	text "尼多蘭：呀呀嗚！"
+	text "ニドラン:ギャオ！"
 	done
 
 CeladonMansionManagersSuiteSignText:
-	text "玉蟲大廈"
+	text "タマムシマンション"
 	line "管理人室"
 	done
 

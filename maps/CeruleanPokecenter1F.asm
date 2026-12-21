@@ -23,30 +23,30 @@ CeruleanPokecenter1FGymGuideScript:
 	jumptextfaceplayer CeruleanPokecenter1FGymGuideText
 
 CeruleanPokecenter1FSuperNerdText:
-	text "對戰時，我還是想用"
-	line "自己一路培育的"
-	cont "寶可夢。"
+	text "たたかうならやっぱり"
+	line "ずっとそだてた"
+	cont "ポケモンがいいな。"
 
-	para "就算比剛抓到的"
-	line "弱一點也沒關係。"
+	para "つかまえたてより"
+	line "すこしよわくてもね。"
 	done
 
 CeruleanPokecenter1FSuperNerdText_Mobile:
-	text "你有透過手機通訊"
-	line "對戰過嗎？"
+	text "モバイルつうしんで"
+	line "たいせんしたか？"
 
-	para "如果對戰時間到了，"
-	line "等待判定勝負的瞬間"
-	cont "真的很讓人緊張呢。"
+	para "じかんぎれになると"
+	line "はんていをまつのが"
+	cont "ドキドキするよな。"
 	done
 
 CeruleanPokecenter1FGymGuideText:
-	text "磁浮列車時速超過"
-	line "五百公里，往返關都"
-	cont "與城都瞬間就能到。"
+	text "リニアは５００キロも"
+	line "スピードがでるから"
+	cont "あっというまに"
 
-	para "現在去城都"
-	line "真是方便多了！"
+	para "ジョウトにいけるぞ！"
+	line "べんりになったよな！"
 	done
 
 CeruleanPokecenter1F_MapEvents:

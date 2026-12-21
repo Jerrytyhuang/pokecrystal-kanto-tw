@@ -27,19 +27,19 @@ Route6SaffronGuardScript:
 	end
 
 Route6SaffronGuardWelcomeText:
-	text "歡迎來到磁浮列車"
-	line "所在地的金黃市！"
+	text "リニアの街ヤマブキへ"
+	line "ようこそ！"
 
-	para "……平常是這樣說，"
-	line "但列車現在停駛中。"
+	para "……と言いたいところ"
+	line "だが今運休中なんだ。"
 
-	para "因為發電廠出問題，"
-	line "現在沒有電力供應。"
+	para "発電所のトラブルで"
+	line "電気が来てなくてね。"
 	done
 
 Route6SaffronGuardMagnetTrainText:
-	text "磁浮列車是金黃市"
-	line "最有名的特色了。"
+	text "リニアはヤマブキの"
+	line "一番の名物さ。"
 	done
 
 Route6SaffronGate_MapEvents:

@@ -20,8 +20,8 @@ BuenasPasswordTable:
 .Balls:         db BUENA_ITEM,   12, POKE_BALL, GREAT_BALL, ULTRA_BALL
 .Pokemon1:      db BUENA_MON,    10, PIKACHU, RATTATA, GEODUDE
 .Pokemon2:      db BUENA_MON,    10, HOOTHOOT, SPINARAK, DROWZEE
-.JohtoTowns:    db BUENA_STRING, 16, "若葉鎮@", "吉花市@", "檜皮鎮@"
-.Types:         db BUENA_STRING,  6, "飛行@", "蟲@", "草@"
+.JohtoTowns:    db BUENA_STRING, 16, "ワカバタウン@", "ヨシノシティ@", "ヒワダタウン@"
+.Types:         db BUENA_STRING,  6, "ひこう@", "むし@", "くさ@"
 .Moves:         db BUENA_MOVE,   12, TACKLE, GROWL, MUD_SLAP
 .XItems:        db BUENA_ITEM,   12, X_ATTACK, X_DEFEND, X_SPEED
-.RadioStations: db BUENA_STRING, 13, "寶可夢講座@", "寶可夢音樂@", "幸運頻道@"
+.RadioStations: db BUENA_STRING, 13, "ポケモン講座@", "ポケモン音楽@", "ラッキー局@"

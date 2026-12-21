@@ -1,69 +1,69 @@
 GavenAnswerPhoneText:
-	text "你好，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "嗨，<PLAY_G>！"
-	line "早安！"
+	para "やあ、<PLAY_G>！"
+	line "おはよう！"
 	done
 
 GavenAnswerPhoneDayText:
-	text "你好，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "嗨，<PLAY_G>！"
+	para "やあ、<PLAY_G>！"
 	done
 
 GavenAnswerPhoneNiteText:
-	text "你好，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "嗨，<PLAY_G>！"
-	line "晚安！"
+	para "やあ、<PLAY_G>！"
+	line "こんばんは！"
 	done
 
 GavenGreetText:
-	text "<PLAY_G>，早安！"
+	text "<PLAY_G>、おはよう"
 
-	para "是我，@"
+	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "最近還好嗎？"
+	line "元気にしてるかい？"
 	done
 
 GavenGreetDayText:
-	text "嗨，<PLAY_G>！"
+	text "やあ、<PLAY_G>！"
 
-	para "是我，@"
+	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "最近還好嗎？"
+	line "元気にしてるかい？"
 	done
 
 GavenGreetNiteText:
-	text "<PLAY_G>，晚安！"
+	text "<PLAY_G>、こんばんは"
 
-	para "是我，@"
+	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "最近還好嗎？"
+	line "元気にしてるかい？"
 	done
 
 GavenGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "ポケモンたちは"
+	line "元気にしてるかい？"
 
-	para "我的@"
+	para "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "狀況還是一如既往"
-	cont "地絕佳。"
+	line "はいつもどおり"
+	cont "絶好調さ。"
 
-	para "我們一起努力，成"
-	line "為寶可夢冠軍吧！"
+	para "おたがいチャンピオン"
+	line "目指してがんばろう"
 	done

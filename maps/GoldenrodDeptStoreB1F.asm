@@ -74,27 +74,27 @@ GoldenrodDeptStoreB1FUltraBall:
 	itemball ULTRA_BALL
 
 GoldenrodDeptStoreB1FBlackBelt1Text:
-	text "喂，小鬼！你擋到我"
-	line "們了！"
-	para "我們的原則就是在沒"
-	line "人看見的幕後工作！"
+	text "おいガキ！"
+	line "邪魔だぞ！"
+	para "俺たちは裏で働く"
+	line "のがポリシーなんだ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt2Text:
-	text "有人在看的話我就會"
-	line "失去工作的熱情。"
-	para "快點走吧，小鬼！"
+	text "見られてると"
+	line "やる気がなくなるぜ。"
+	para "さっさと帰れ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt3Text:
-	text "哦哈！哦哈！"
-	para "地上的東西都是不要"
-	line "的雜物，想要就拿去"
-	cont "吧！"
+	text "おっはー！おっはー！"
+	para "落ちてる物はゴミだ。"
+	line "欲しけりゃ持って"
+	cont "いけよ！"
 	done
 
 GoldenrodDeptStoreB1FMachokeText:
-	text "豪力：豪力！"
+	text "ゴーリキー「ゴーリ！」"
 	done
 
 GoldenrodDeptStoreB1F_MapEvents:

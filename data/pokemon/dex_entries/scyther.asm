@@ -1,10 +1,10 @@
-	db "螳螂@" ; species name
+	db "かまきり@" ; species name
 	dw 15, 560 ; height (dm), weight (hg)
 
-	db   "對自己引以為傲的"
-	next "敏捷速度相當自豪。"
-	next "移動起來快得連"
+	db   "自慢の素早さに"
+	next "強い誇りを持つ。"
+	next "何が起きたのかさえ"
 
-	page "對手都還沒搞清楚"
-	next "發生了什麼事，"
-	next "就已經被擊倒在地。@"
+	page "相手が理解する"
+	next "前に、すでに"
+	next "倒してしまっている。@"

@@ -250,8 +250,8 @@ Route31MailRecipientScript:
 	end
 
 ReceivedSpearowMailText:
-	db   "黑暗洞穴通往"
-	next "另一條路@"
+	db   "くらやみのほらあなは"
+	next "べつのみちへつづく@"
 
 Route31YoungsterScript:
 	jumptextfaceplayer Route31YoungsterText
@@ -275,125 +275,125 @@ Route31PokeBall:
 	itemball POKE_BALL
 
 Route31CooltrainerMText:
-	text "黑暗洞穴……"
-	para "如果有寶可夢"
-	line "能把裡面照亮，"
-	cont "我就想去探險。"
+	text "くらやみのほらあな…"
+	para "なかをてらせる"
+	line "ポケモンがいれば"
+	cont "たんけんしたいな。"
 	done
 
 BugCatcherWade1SeenText:
-	text "我抓了好多"
-	line "寶可夢。"
-	cont "跟我對戰吧！"
+	text "たくさんポケモンを"
+	line "つかまえたぞ。"
+	cont "しょうぶしよう！"
 	done
 
 BugCatcherWade1BeatenText:
-	text "嗚哇哇哇……"
+	text "うわああああ……"
 	done
 
 BugCatcherWade1AfterText:
-	text "就算身上已經帶著"
-	line "六隻寶可夢，"
-	cont "也還是能抓。"
-	para "抓到的話，"
-	line "會自動送到"
-	cont "盒子裡。"
+	text "６ぴきもっていても"
+	line "まだつかまえられるぞ"
+	cont "つかまえたら"
+	para "じどうでボックスへ"
+	line "おくらられるんだ。"
+	cont "……ぐうぐう……"
 	done
 
 Text_Route31SleepyMan:
-	text "……呼嚕……"
-	line "咦？"
-	para "我今天為了找"
-	line "寶可夢走太遠了。"
-	para "腳好痛，"
-	line "又好睏……"
-	para "如果我是野生"
-	line "寶可夢，"
-	cont "一定很容易抓……"
-	para "……呼呼……"
+	text "ん？"
+	line "ポケモンをさがして"
+	para "あるきすぎたんだ。"
+	line "あしがいたいし"
+	para "ねむいし……"
+	line "やせいのポケモンなら"
+	para "かんたんにつかまり"
+	line "そう……"
+	cont "……ぐう……"
+	para "……ぐう……"
 	done
 
 Text_Route31SleepyManGotMail:
-	text "……呼呼……"
-	line "咦？"
-	para "那是什麼？"
-	line "有給我的郵件？"
+	text "ん？"
+	line "なんだ？"
+	para "ぼくへのメールかい？"
+	line "<PLAYER>はメールを"
 	done
 
 Text_Route31HandOverMailMon:
-	text "<PLAYER>交出了"
-	line "攜帶郵件的"
-	cont "寶可夢。"
+	text "もったポケモンを"
+	line "わたした。"
+	cont "どれどれ……"
 	done
 
 Text_Route31ReadingMail:
-	text "我看看……"
-	para "……黑暗洞穴"
-	line "通往另一條路……"
-	para "知道這個"
-	line "真是太好了。"
-	para "謝謝你幫我"
-	line "送來。"
-	para "我朋友人很好，"
-	line "你也很棒！"
-	para "我也想回報你"
-	line "一下！"
-	para "有了！"
-	line "這個送你！"
+	text "…くらやみのほらあな"
+	para "べつのみちへつづく…"
+	line "いいことを"
+	para "しったよ。"
+	line "とどけてくれて"
+	para "ありがとう。"
+	line "ともだちもいいやつで"
+	para "きみもすてきだな！"
+	line "なにかおれいを"
+	para "したいな！"
+	line "そうだ！"
+	para "これをあげよう！"
+	line "わざマシン５０は"
 	done
 
 Text_Route31DescribeNightmare:
-	text "招式學習器50"
-	line "是惡夢。"
-	para "那是會讓睡著的"
-	line "對手不斷減少"
-	cont "ＨＰ的邪惡招式。"
-	para "嗚嗚……"
-	line "好可怕……"
-	para "我可不想"
-	line "做惡夢。"
+	text "あくむだよ。"
+	line "ねているあいての"
+	para "ＨＰをけずる"
+	line "こわいワザさ。"
+	cont "うう……"
+	para "こわいな……"
+	line "あくむなんて"
+	para "みたくないよ。"
+	line "このメールは"
 	done
 
 Text_Route31WrongMail:
-	text "這封郵件"
-	line "不是給我的。"
+	text "ぼくあてじゃないよ。"
+	line "このポケモンになにか"
 	done
 
 Text_Route31MissingMail:
-	text "這隻寶可夢"
-	line "有什麼特別的？"
-	para "牠身上沒有"
-	line "郵件啊。"
+	text "とくべつなことが？"
+	line "メールをもって"
+	para "ないみたいだよ。"
+	line "なに？"
 	done
 
 Text_Route31DeclinedToHandOverMail:
-	text "什麼？"
-	line "你什麼都不要？"
+	text "なにもいらないの？"
+	line "このポケモンを"
 	done
 
 Text_Route31CantTakeLastMon:
-	text "要是我拿走了"
-	line "那隻寶可夢，"
-	cont "你要用什麼對戰？"
+	text "もらっちゃったら"
+	line "なにでたたかうんだ？"
+	cont "くらやみのほらあなで"
 	done
 
 Route31YoungsterText:
-	text "我在黑暗洞穴"
-	line "找到了很棒的"
-	cont "寶可夢。"
-	para "我要把牠培育好，"
-	line "去挑戰阿速。"
-	para "他是桔梗市"
-	line "道館的館主。"
+	text "いいポケモンを"
+	line "みつけたんだ。"
+	cont "よくそだてて"
+	para "ハヤトにいどむぞ。"
+	line "キキョウシティの"
+	para "ジムリーダーなんだ。"
+	line "３１ばんどうろ"
 	done
 
 Route31SignText:
-	text "31號道路"
-	para "桔梗市－吉花市"
+	text "キキョウ－ヨシノ"
+	para "くらやみのほらあな"
 	done
 
 DarkCaveSignText:
-	text "黑暗洞穴"
+	text "くらやみのほらあな"
 	done
 
 Route31_MapEvents:

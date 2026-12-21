@@ -94,13 +94,13 @@ SeafoamB2FG1StaticBoulderScript:
 
 
 SeafoamB2FG1BoulderFellText:
-	text "巨石掉進"
-	line "洞裡了！"
+	text "いわが あなに"
+	line "おちた！"
 	done
 
 SeafoamB2FG1StaticBoulderText:
-	text "巨石擋住了"
-	line "水流。"
+	text "いわが ながれを"
+	line "せきとめた！"
 	done
 SeafoamIslandsB2FGen1_MapEvents:
 	db 0, 0 ; filler

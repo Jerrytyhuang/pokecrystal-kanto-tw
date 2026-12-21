@@ -88,53 +88,53 @@ PokemonTower2FG1ChannelerScript:
 	jumptextfaceplayer PokemonTower2FG1ChannelerScriptText
 
 PokemonTower2FG1RivalText:
-	text "<RIVAL>：喂，"
+	text "<RIVAL>「おい、"
 	line "<PLAYER>！"
-	cont "你來這裡做什麼？"
-	para "你的寶可夢"
-	line "又還沒死！"
-	para "不過我至少"
-	line "能讓牠們昏過去！"
-	cont "上吧，朋友！"
+	cont "ここで何してるんだ？"
+	para "お前のポケモン"
+	line "まだ死んでないだろ！"
+	para "ま、気絶させるくらい"
+	line "はしてやれるけどな！"
+	cont "いくぞ、相棒！」"
 	done
 
 PokemonTower2FG1RivalWinText:
-	text "什麼？"
-	line "你這傢伙！"
-	para "我可是"
-	line "讓著你的！"
+	text "なんだと？"
+	line "このやろう！"
+	para "おれは手加減して"
+	line "やっただけだぞ！"
 	prompt
 
 PokemonTower2FG1RivalLossText:
-	text "<RIVAL>：看看你"
-	line "那些軟弱的"
-	cont "寶可夢！"
-	para "再把牠們"
-	line "練強一點吧！"
+	text "<RIVAL>「お前の"
+	line "弱っちいポケモン"
+	cont "見せてみろよ！"
+	para "もっと鍛えてから"
+	line "出直してこいよな！」"
 	prompt
 
 PokemonTower2FG1RivalDexText:
-	text "你的圖鑑"
-	line "怎麼樣了，朋友？"
-	para "我剛抓到了"
-	line "卡拉卡拉！"
-	para "可是我一直找不到"
-	line "長大的嘎啦嘎啦！"
-	para "我看大概一隻都"
-	line "不剩了吧！好啦，"
-	cont "我得走了！"
-	para "我還有很多事"
-	line "要做呢，朋友！"
-	para "再會啦！"
+	text "ずかんの調子は"
+	line "どうだ、相棒？"
+	para "おれはさっき"
+	line "カラカラを捕まえたぜ"
+	para "でも大人のガラガラは"
+	line "見つからなくてさ！"
+	para "もう一匹もいないん"
+	line "じゃないか？じゃあな"
+	cont "おれは行くぜ！"
+	para "まだまだやる事が"
+	line "たくさんあるんだ！"
+	para "あばよ！"
 	done
 
 PokemonTower2FG1ChannelerScriptText:
-	text "連我們也無法"
-	line "看穿那些作祟的"
-	cont "幽靈的真面目！"
-	para "也許西爾佛"
-	line "探測鏡能讓牠們"
-	cont "現出原形。"
+	text "わしらにもあの"
+	line "化けてる幽霊の正体が"
+	cont "分からんのだ！"
+	para "シルフスコープが"
+	line "あれば正体が"
+	cont "見えるかもしれん。"
 	done
 PokemonTower2FGen1_MapEvents:
 	db 0, 0 ; filler

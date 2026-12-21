@@ -1,60 +1,60 @@
 BrentAskNumber1Text:
-	text "話說回來，你也是"
-	line "個怪獸狂吧……"
+	text "ところで きみも"
+	line "マニア なんだろ…"
 
-	para "我看得出來，沒錯"
-	line "，你就是。"
+	para "わかるよ、そう"
+	line "きみは マニアだ。"
 
-	para "不過你的知識還太"
-	line "淺薄了！"
+	para "だが まだ ちしきが"
+	line "あさいな！"
 
-	para "你知道正輝嗎？他"
-	line "是位了不起的怪獸"
-	cont "狂，我超崇拜他。"
+	para "マサキを しってるか？"
+	line "すごい マニアで"
+	cont "あこがれ なんだ。"
 
-	para "我把我知道關於正"
-	line "輝的一切都教你，"
+	para "マサキの ことを"
+	line "おしえて やるから、"
 
-	para "把你的電話號碼留"
-	line "給我吧。"
+	para "でんわばんごうを"
+	line "おしえて くれよ。"
 	done
 
 BrentAskNumber2Text:
-	text "我把我知道關於正"
-	line "輝的一切都教你，"
+	text "マサキの ことを"
+	line "おしえて やるから、"
 
-	para "把你的電話號碼留"
-	line "給我吧。"
+	para "でんわばんごうを"
+	line "おしえて くれよ。"
 	done
 
 BrentNumberAcceptedText:
-	text "正輝——他簡直太"
-	line "神了！"
+	text "マサキ… まさに"
+	line "かみさま だな！"
 
-	para "總有一天成為像他"
-	line "一樣的怪獸狂……"
+	para "いつか あんな"
+	line "マニアに なるのが…"
 
-	para "這就是我的夢想。"
+	para "ぼくの ゆめさ。"
 	done
 
 BrentNumberDeclinedText:
-	text "你一定會後悔的…"
+	text "こうかい するぞ…"
 
-	para "到時候我可不管你"
+	para "しらない からな。"
 	line "……"
 	done
 
 BrentPhoneFullText:
-	text "咦？你的電話簿滿"
-	line "了。"
+	text "おや？ でんわちょうが"
+	line "いっぱいだ。"
 
-	para "身為怪獸狂要更懂"
-	line "得整理才行啊！"
+	para "マニアなら ちゃんと"
+	line "せいり しろよ！"
 	done
 
 BrentRematchText:
-	text "我等你很久了。"
+	text "まって いたぞ。"
 
-	para "看好了，見識一下"
-	line "我的寶可夢吧！"
+	para "みせて やるよ、"
+	line "ぼくの ポケモンをな！"
 	done

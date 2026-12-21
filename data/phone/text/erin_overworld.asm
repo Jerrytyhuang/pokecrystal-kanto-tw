@@ -1,62 +1,62 @@
 ErinAskNumber1Text:
-	text "輸掉真的讓我好不"
-	line "甘心喔。"
+	text "負けちゃうなんて"
+	line "くやしいなあ。"
 
-	para "我必須更加努力鍛"
-	line "鍊才行……"
+	para "もっともっと"
+	line "鍛えないとね……"
 
-	para "這是我的號碼，我"
-	line "叫艾琳——別忘了"
+	para "ばんごう教えるね。"
+	line "エリンよ、忘れずに"
 
-	para "喔！要不要再跟我"
-	line "對戰呢？"
+	para "ねえ、またわたしと"
+	line "勝負してくれる？"
 	done
 
 ErinAskNumber2Text:
-	text "我想再跟你對戰一"
-	line "次。"
+	text "またあなたと"
+	line "勝負したいの。"
 
-	para "要不要交換電話號"
-	line "碼呢？"
+	para "でんわばんごう"
+	line "こうかんしない？"
 	done
 
 ErinNumberAcceptedText:
-	text "想再對戰的時候我"
-	line "會記得打電話給你"
-	cont "喔！"
+	text "勝負したくなったら"
+	line "忘れずにでんわ"
+	cont "するからね！"
 	done
 
 ErinNumberDeclinedText:
-	text "喔……好難過……"
-	line "如果你想對戰的話"
+	text "ああん…ざんねん。"
+	line "勝負したくなったら"
 
-	para "，隨時來找我艾琳"
-	line "喔！"
+	para "いつでもエリンに"
+	line "会いにきてね！"
 	done
 
 ErinPhoneFullText:
-	text "糟糕，你的電話簿"
-	line "已經全滿了呢。"
+	text "あーあ、でんわ帳が"
+	line "いっぱいみたいね。"
 	done
 
 ErinRematchText:
-	text "耶！我等你很久了"
-	line "！現在就開始吧！"
+	text "やった！待ってたよ"
+	line "さあはじめよう！"
 	done
 
 ErinPackFullText:
-	text "太可惜了！你的包"
-	line "包沒有空間……"
+	text "ざんねん！バッグが"
+	line "いっぱいみたい……"
 
-	para "我改天再給你吧。"
+	para "また今度あげるね。"
 	done
 
 ErinRematchGiftText:
-	text "啊……我又輸了！"
+	text "あー…また負けた！"
 
-	para "這已經是第幾次了"
-	line "呢……"
+	para "これで何度目かしら"
+	line "もう……"
 
-	para "謝謝你特地過來！"
-	line "這份禮物送給你！"
+	para "わざわざありがとう"
+	line "これ、あげるわね！"
 	done

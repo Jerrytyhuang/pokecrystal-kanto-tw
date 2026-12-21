@@ -189,185 +189,185 @@ CianwoodCityEusineDepartMovement:
 	step_end
 
 ChucksWifeEasierToFlyText:
-	text "你是渡海來到"
-	line "這裡的嗎？"
+	text "うみをわたって"
+	line "ここへきたのかい？"
 
-	para "那一定很辛苦吧。"
+	para "たいへんだったね。"
 
-	para "如果寶可夢會"
-	line "「飛翔」的話，"
+	para "ポケモンがそらをとぶ"
+	line "をおぼえていれば"
 
-	para "移動就會輕鬆"
-	line "多了……"
+	para "いどうもぐっと"
+	line "らくになるんだけどね。"
 	done
 
 ChucksWifeBeatChuckText:
-	text "不過，沒有這座"
-	line "城市的道館徽章，"
-	cont "是不能用飛翔的。"
+	text "でもこのまちの"
+	line "ジムバッジがないと"
+	cont "つかいこなせないの。"
 
-	para "要是你打贏了這裡"
-	line "的道館館主，"
-	cont "再來找我吧。"
+	para "ここのリーダーに"
+	line "かったらまた"
+	cont "話しかけてね。"
 
-	para "我會送你一份"
-	line "好禮物喔。"
+	para "いいものを"
+	line "あげるわよ。"
 	done
 
 ChucksWifeGiveHMText:
-	text "那是湛藍道館的"
-	line "徽章啊！"
+	text "それはタンバジムの"
+	line "バッジね！"
 
-	para "那麼，這個秘傳"
-	line "學習器就給你吧。"
+	para "じゃあひでんマシンを"
+	line "あげるわね。"
 	done
 
 ChucksWifeFlySpeechText:
-	text "讓寶可夢學會"
-	line "「飛翔」吧。"
+	text "ポケモンに"
+	line "「そらをとぶ」をおぼえ"
 
-	para "只要是去過的地方，"
-	line "都可以一瞬間飛"
-	cont "過去喔。"
+	para "いちどいったまちなら"
+	line "いっしゅんでとんで"
+	cont "いけるわよ。"
 	done
 
 ChucksWifeChubbyText:
-	text "我老公輸給你了，"
-	line "得更努力修行才行。"
+	text "だんながまけたなら"
+	line "もっとしゅぎょうだね。"
 
-	para "正好，他最近"
-	line "變得有點發福了呢。"
+	para "ちょうど最近"
+	line "ふとりぎみだったし。"
 	done
 
 CianwoodCityYoungsterText:
-	text "只要用「飛翔」，"
-	line "馬上就能飛回"
-	cont "淺黃市喔。"
+	text "「そらをとぶ」なら"
+	line "アサギシティへも"
+	cont "すぐもどれるわよ。"
 	done
 
 CianwoodCityPokefanMText:
-	text "鎮北邊的那些"
-	line "岩石是可以敲碎的。"
+	text "まちのきたの岩は"
+	line "くだけるらしいぞ。"
 
-	para "裡面說不定藏著"
-	line "什麼東西喔。"
+	para "なかになにか"
+	line "かくれているかもな。"
 
-	para "可以讓寶可夢使用"
-	line "「碎岩」把岩石"
-	cont "打破。"
+	para "ポケモンに"
+	line "「いわくだき」で"
+	cont "わらせるといい。"
 	done
 
 CianwoodCityLassText:
-	text "道館館主阿四"
-	line "平常都跟格鬥屬性"
-	cont "的寶可夢對練。"
+	text "リーダーのシジマは"
+	line "かくとうポケモンと"
+	cont "いつも鍛えているんだ。"
 	done
 
 CianwoodCityUnusedText:
-	text "這裡和淺黃市之間"
-	line "有好幾座小島。"
+	text "ここアサギのあいだには"
+	line "いくつか島がある。"
 
-	para "聽說那裡住著"
-	line "傳說中的海獸呢。"
+	para "そこにはでんせつの"
+	line "海の神さまがいるとさ"
 	done
 
 EusineSuicuneText:
-	text "米那君：呦，"
+	text "ミナキ：よお、"
 	line "<PLAYER>。"
 
-	para "剛才那是水君吧？"
+	para "いまのスイクンだろ？"
 
-	para "雖然只看到一瞬間，"
-	line "但我好像看見水君"
+	para "いっしゅんだったけど"
+	line "なみのうえをはしる"
 
-	para "在海浪上奔跑的"
-	line "身影了。"
+	para "スイクンのすがたが"
+	line "みえたんだ。"
 
-	para "水君既美麗又高貴。"
+	para "うつくしくけだかい。"
 
-	para "而且牠穿梭在城鎮"
-	line "與道路之間的速度"
+	para "まちやどうろを"
+	line "かけぬけるはやさは"
 
-	para "真是令人驚嘆……"
+	para "ほんとうにすごい……"
 
-	para "太美妙了……"
+	para "すばらしい……"
 
-	para "真想再近距離看看"
-	line "水君啊……"
+	para "もっとちかくで"
+	line "みてみたいものだ……"
 
-	para "我決定了。"
+	para "きめたぞ。"
 
-	para "我要以訓練家的"
-	line "身分向你挑戰，"
-	cont "贏得水君的認同！"
+	para "きみとしょうぶして"
+	line "スイクンに"
+	cont "みとめさせてみせる！"
 
-	para "來吧，<PLAYER>。"
-	line "現在就來對戰吧！"
+	para "さあ、<PLAYER>。"
+	line "いまここで勝負だ！"
 	done
 
 EusineBeatenText:
-	text "雖然很不甘心，"
-	line "但的確是你贏了。"
+	text "くやしいけど"
+	line "きみのかちだ。"
 	done
 
 EusineAfterText:
-	text "你真厲害，"
+	text "きみはすごいな、"
 	line "<PLAYER>！"
 
-	para "難怪寶可夢都會"
-	line "被你吸引。"
+	para "ポケモンたちが"
+	line "きみにひかれるわけだ。"
 
-	para "我現在明白了。"
+	para "いまわかったよ。"
 
-	para "我會繼續尋找"
-	line "水君的。"
+	para "ぼくはこれからも"
+	line "スイクンをさがすよ。"
 
-	para "我們一定還會"
-	line "再見面的。"
+	para "きっとまた"
+	line "あえるだろう。"
 
-	para "後會有期！"
+	para "またな！"
 	done
 
 CianwoodCitySignText:
-	text "湛藍市"
+	text "タンバシティ"
 
-	para "被洶湧海浪包圍的"
-	line "港口城市"
+	para "あらいなみにかこまれた"
+	line "みなとまち"
 	done
 
 CianwoodGymSignText:
-	text "湛藍市"
-	line "寶可夢道館"
+	text "タンバシティ"
+	line "ポケモンジム"
 
-	para "館主：阿四"
+	para "リーダー：シジマ"
 
-	para "用咆哮的鐵拳"
-	line "來說話的男人"
+	para "ほえるこぶしで"
+	line "かたるおとこ"
 	done
 
 CianwoodPharmacySignText:
-	text "傳承五百年歷史"
+	text "500ねんのれきし"
 
-	para "湛藍市藥局"
+	para "タンバのくすりや"
 
-	para "歡迎前來諮詢"
-	line "各種藥方問題"
+	para "どんなおくすりも"
+	line "そうだんにのります"
 	done
 
 CianwoodPhotoStudioSignText:
-	text "湛藍市照相館"
+	text "タンバしゃしんかん"
 
-	para "拍張紀念照留念吧！"
+	para "記念写真をどうぞ！"
 	done
 
 CianwoodPokeSeerSignText:
-	text "前方就是"
-	line "寶可夢占卜屋"
+	text "このさき"
+	line "ポケモンうらないや"
 	done
 
 CianwoodAlreadyHaveHMText:
-	text "啊，你已經有啦？"
-	line "那我就給有緣人啦。"
+	text "お、もうもってるか。"
+	line "なら他のひとにやるよ。"
 	done
 
 CianwoodCity_MapEvents:

@@ -1,161 +1,161 @@
 MomPhoneGreetingText:
-	text "喂？"
+	text "もしもし？"
 
-	para "啊，是<PLAYER>！"
-	line "旅途還順利嗎？"
+	para "あら、<PLAYER>！"
+	line "たびはじゅんちょう？"
 	done
 
 MomPhoneLandmarkText:
-	text "喔，你現在在"
+	text "あら、いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "啊……"
+	text "にいるのね……"
 
-	para "那裡不就是"
+	para "そこって"
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "所在的地方嗎？"
-	line "你有去看看嗎？"
+	para "があるところよね？"
+	line "みに行ってきた？"
 	done
 
 MomPhoneGenericAreaText:
-	text "真的嗎，你到了"
+	text "ほんとうに"
 	line "@"
 	text_ram wStringBuffer3
 	text "？"
 
-	para "媽媽從來沒去過那"
-	line "裡呢。聽起來真棒"
+	para "おかあさんいったこと"
+	line "ないわ。たのしそうね！"
 	cont "，<PLAYER>。"
 	done
 
 MomPhoneNewBarkText:
-	text "什麼？你現在就在"
+	text "えっ、いま"
 	line "@"
 	text_ram wStringBuffer3
 	text "？"
 
-	para "有空要記得回家看"
-	line "看媽媽喔！"
+	para "ひまなときはかおを"
+	line "みせにかえってきてね！"
 	done
 
 MomPhoneCherrygroveText:
-	text "你現在在"
+	text "いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "嗎？"
+	text "なの？"
 
-	para "要不要順道回家一"
-	line "趟呢？"
+	para "よっていったら"
+	line "どうかしら？"
 	done
 
 MomOtherAreaText:
-	text "哇，你現在在"
+	text "わあ、いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "嗎？"
+	text "なの？"
 
-	para "寶可夢冒險要加油"
-	line "喔！"
+	para "ポケモンしょうぶ"
+	line "がんばってね！"
 	done
 
 MomDeterminedText:
-	text "聽起來真辛苦呢。"
+	text "たいへんそうね。"
 
-	para "不過，<PLAYER>，"
-	line "我知道你很有決心"
+	para "でも、<PLAYER>は"
+	line "しっかりしてるから"
 
-	para "，一定沒問題的，"
-	line "對吧？"
+	para "きっとだいじょうぶ"
+	line "よね？"
 	done
 
 MomCheckBalanceText:
-	text "對了，你現在存了"
+	text "そういえばいま"
 	line "¥@"
 	text_ram wStringBuffer3
-	text "喔。"
+	text "たまってるわよ。"
 
-	para "要繼續幫你存錢嗎"
+	para "これからもためとく？"
 	line "？"
 	done
 
 MomImportantToSaveText:
-	text "好好存錢是很重要"
-	line "的喔。"
+	text "ちゃんとちょきん"
+	line "しておくのはたいせつよ"
 	done
 
 MomYoureNotSavingText:
-	text "啊，<PLAYER>，你"
-	line "現在沒有在存錢呢"
+	text "あら、<PLAYER>、"
+	line "いまちょきんしてないの"
 
-	para "。要開始存錢嗎？"
+	para "。ちょきんはじめる？"
 	done
 
 MomYouveSavedText:
-	text "對了，你已經存了"
+	text "そういえばすでに"
 	line "¥@"
 	text_ram wStringBuffer3
-	text "喔。"
+	text "たまってるわよ。"
 
-	para "要重新開始存錢嗎"
+	para "またちょきんはじめる？"
 	line "？"
 	done
 
 MomOKIllSaveText:
-	text "好的，我會幫你存"
-	line "錢。"
+	text "はい、ちょきん"
+	line "しておくわね。"
 	done
 
 MomPhoneWontSaveMoneyText:
-	text "好的，那就不存錢"
-	line "囉。"
+	text "はい、じゃあとめて"
+	line "おくわね。"
 	done
 
 MomPhoneHangUpText:
-	text "<PLAYER>，加油喔"
-	line "！媽媽會一直替你"
-	cont "打氣的！"
+	text "<PLAYER>、がんばって"
+	line "おかあさんはいつでも"
+	cont "おうえんしてるわよ！"
 	done
 
 MomPhoneNoPokemonText:
-	text "喂？"
+	text "もしもし？"
 
-	para "啊，是<PLAYER>！"
-	line "空木博士不是正在"
-	cont "等你嗎？"
+	para "あら、<PLAYER>！"
+	line "ウツギはかせが"
+	cont "まってるんじゃないの？"
 	done
 
 MomPhoneNoPokedexText:
-	text "喂？"
+	text "もしもし？"
 
-	para "啊，是<PLAYER>！"
-	line "你在幫空木博士辦"
+	para "あら、<PLAYER>！"
+	line "ウツギはかせのようじ"
 
-	para "重要的事嗎？要乖"
-	line "乖的喔！"
+	para "だいじなこと？"
+	line "ちゃんとやってね！"
 	done
 
 MomPhoneNoGymQuestText:
-	text "喂？"
+	text "もしもし？"
 
-	para "嗨，<PLAYER>！辦"
-	line "完事就記得回家一"
-	cont "趟喔。"
+	para "やあ、<PLAYER>！"
+	line "おわったらかえって"
+	cont "きてね。"
 	done
 
 MomPhoneLectureText:
-	text "喂？"
+	text "もしもし？"
 
-	para "……<PLAYER>嗎？"
-	line "我聽空木博士說，"
+	para "……<PLAYER>なの？"
+	line "ウツギはかせから"
 
-	para "你要展開一場長途"
-	line "旅行了。"
+	para "ながいたびにでるって"
+	line "きいたわよ。"
 
-	para "真希望你出發前能"
-	line "跟我說一聲呢……"
+	para "いくまえにひとこと"
+	line "いってほしかったわ…"
 
-	para "那錢的事怎麼辦？"
-	line "要我幫你存嗎？"
+	para "おかねはどうする？"
+	line "ちょきんしておこうか？"
 	done

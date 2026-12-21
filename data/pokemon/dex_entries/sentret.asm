@@ -1,10 +1,10 @@
-	db "放哨@" ; species name
+	db "みはり@" ; species name
 	dw 8, 60 ; height (dm), weight (hg)
 
-	db   "在擔任放哨警戒的"
-	next "工作的時候，"
-	next "一旦發現有危險"
+	db   "見張りの役目を"
+	next "しているときに"
+	next "危険を見つけると、"
 
-	page "就會發出尖銳叫聲"
-	next "並用尾巴拍打地面"
-	next "來通知同伴逃跑。@"
+	page "鋭い鳴き声を出して"
+	next "尻尾で地面をたたき"
+	next "仲間に知らせる。@"

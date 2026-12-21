@@ -21,19 +21,19 @@ VFSouthGateTwinScript:
 	jumptextfaceplayer VFSouthGateTwinText
 
 VFSouthGateGirlText:
-	text "你要去常磐森林"
-	line "嗎？小心喔，"
-	para "那裡是天然的"
-	line "迷宮！"
+	text "トキワの森へ行くのか"
+	line "気をつけろよ、"
+	para "あそこは自然の"
+	line "迷路なんだからな！"
 	done
 
 VFSouthGateTwinText:
-	text "要捉新種類的"
-	line "寶可夢，就得"
-	cont "到處走走。"
-	para "常磐森林外面"
-	line "也有別種寶可夢"
-	cont "喔！"
+	text "新しいポケモンを"
+	line "捕まえるなら、"
+	cont "あちこち歩くことだ。"
+	para "トキワの森の外にも"
+	line "別のポケモンが"
+	cont "いるんだぞ！"
 	done
 
 ViridianForestSouthGate_MapEvents:
@@ -72,18 +72,18 @@ VFNorthGateGrampsScript:
 	jumptextfaceplayer VFNorthGateGrampsText
 
 VFNorthGateSuperNerdText:
-	text "很多寶可夢只住在"
-	line "森林和洞窟裡。"
-	para "要到處找找，才能"
-	line "捉到不同種類！"
+	text "森や洞窟にしか"
+	line "いないポケモンも多い"
+	para "いろいろ探せば"
+	line "いろんな種類に会える"
 	done
 
 VFNorthGateGrampsText:
-	text "你注意到路邊的"
-	line "小樹了嗎？"
-	para "用特殊的寶可夢"
-	line "招式就能把它們"
-	cont "砍掉喔。"
+	text "道端の小さな木に"
+	line "気づいたかい？"
+	para "特別な技を使えば"
+	line "切り倒すことが"
+	cont "できるんだぜ。"
 	done
 
 ViridianForestNorthGate_MapEvents:

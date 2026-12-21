@@ -146,91 +146,91 @@ RuinsOfAlphKabutoChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphKabutoChamberReceptionistText:
-	text "歡迎來到這間石室。"
+	text "このせきしつへようこそ"
 
-	para "這裡有古代人畫下"
-	line "寶可夢圖案的"
-	cont "滑動石板。"
+	para "こだいのひとがかいた"
+	line "ポケモンのえの"
+	cont "スライドパネルがある。"
 
-	para "移動這些石板就能"
-	line "拼出原本的圖畫。"
+	para "パネルをうごかして"
+	line "えをかんせいさせろ。"
 
-	para "右邊寫著這隻"
-	line "寶可夢的說明。"
+	para "みぎがわにポケモンの"
+	line "せつめいがかいてある。"
 
-	para "後面的研究員正在"
-	line "調查新發現的"
-	cont "神秘密紋呢。"
+	para "おくのけんきゅういんが"
+	line "あたらしくみつかった"
+	cont "もようをしらべてるよ。"
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
-	text "最近牆上出現了"
-	line "奇怪的神秘圖紋。"
+	text "さいきんかべにへんな"
+	line "もようがうかんだんだ。"
 
-	para "真奇怪，不久之前"
-	line "這裡還沒有的……"
+	para "すこしまえまでは"
+	line "なにもなかったのに……"
 
-	para "你也去看看牆壁吧。"
+	para "きみもかべをみてごらん"
 	done
 
 RuinsOfAlphKabutoChamberScientistHoleText:
-	text "啊！這裡又出現了"
-	line "一個大洞！"
+	text "あっ！またおおきな"
+	line "あながあいている！"
 
-	para "大到可以讓人直接"
-	line "走過去呢！"
+	para "ひとがとおれるくらい"
+	line "おおきなあなだぞ！"
 	done
 
 RuinsOfAlphKabutoChamberScientistTremorText:
-	text "剛才那陣地震"
-	line "真嚇人啊！"
+	text "さっきのじしんは"
+	line "びっくりしたな！"
 
-	para "不過我更在意的是"
-	line "這面牆壁……"
+	para "でももっときになるのは"
+	line "このかべだ……"
 	done
 
 RuinsOfAlphKabutoChamberUnusedText: ; unreferenced
-	text "牆壁上的圖紋"
-	line "看起來像是文字！"
+	text "かべのもようが"
+	line "もじにみえるんだ！"
 
-	para "那些滑動石板"
-	line "似乎也是某種訊號。"
+	para "あのスライドパネルも"
+	line "なにかのあいずらしい。"
 
-	para "我想那會讓某種"
-	line "寶可夢出現，"
-	cont "但目前還不清楚……"
+	para "なにかのポケモンが"
+	line "あらわれるとおもうが"
+	cont "まだよくわからない……"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternLeftText:
-	text "牆壁上浮現了"
-	line "神秘的圖紋……"
+	text "かべにふしぎな"
+	line "模様が浮かんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "アンノーンのもじだ！"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:
-	text "牆壁上浮現了"
-	line "神秘的圖紋……"
+	text "かべにふしぎな"
+	line "模様が浮かんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberWallHoleText:
-	text "牆壁上開了一個"
-	line "大洞！"
+	text "かべにおおきな"
+	line "あながあいている！"
 	done
 
 RuinsOfAlphKabutoChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "模型。"
+	text "こだいポケモンの"
+	line "もけいだ。"
 	done
 
 RuinsOfAlphKabutoChamberDescriptionText:
-	text "潛伏在海底的"
-	line "寶可夢。"
+	text "うみのそこにひそむ"
+	line "ポケモン。"
 
-	para "背上的眼睛會不斷"
-	line "掃視周圍。"
+	para "せなかのめでいつも"
+	line "まわりをみている。"
 	done
 
 RuinsOfAlphKabutoChamber_MapEvents:

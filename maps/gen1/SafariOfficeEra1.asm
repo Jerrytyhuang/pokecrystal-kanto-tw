@@ -15,28 +15,28 @@ SafariOfficeG1SafariZoneWorker3Script:
 	jumptextfaceplayer SafariOfficeG1SafariZoneWorker3ScriptText
 
 SafariOfficeG1SafariZoneWorker1ScriptText:
-	text "我們幫園長取了個"
-	line "綽號叫呆呆獸。"
-	para "他跟呆呆獸"
-	line "看起來都一樣"
-	cont "呆呆的！"
+	text "えんちょうのあだなは"
+	line "ヤドンなんだ。"
+	para "ヤドンみたいに"
+	line "ぼんやりした"
+	cont "かおをしてるからさ！"
 	done
 
 SafariOfficeG1SafariZoneWorker2ScriptText:
-	text "呆呆獸園長"
-	line "對寶可夢"
-	cont "非常了解！"
-	para "他甚至有一些"
-	line "稀有又已經絕種的"
-	cont "寶可夢的化石！"
+	text "ヤドンえんちょうは"
+	line "ポケモンにくわしいんだ"
+	cont "ぜつめつした"
+	para "めずらしいカセキまで"
+	line "もってるらしいぞ！"
+	cont "えんちょうはきたけど"
 	done
 
 SafariOfficeG1SafariZoneWorker3ScriptText:
-	text "呆呆獸園長"
-	line "有來過，可是我"
-	cont "聽不懂他在說什麼。"
-	para "我想他說話"
-	line "有點問題吧！"
+	text "なにをいってるか"
+	line "わからなかったよ。"
+	cont "はなしかたが"
+	para "ちょっとへんなんだな！"
+	line "ほんとうに。"
 	done
 SafariOfficeEra1_MapEvents:
 	db 0, 0 ; filler

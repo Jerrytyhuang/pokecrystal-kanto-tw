@@ -61,164 +61,164 @@ Route11G1DiglettsCaveSign:
 	jumptext Route11G1DiglettsCaveSignText
 
 TrainerRoute11G1ASeenText:
-	text "不管輸贏"
-	line "還是平手！"
+	text "かちでも　まけでも"
+	line "ひきわけでも！"
 	done
 
 TrainerRoute11G1ABeatenText:
-	text "唉呀！"
-	line "運氣不好！"
+	text "おっと！"
+	line "うんが　なかったな！"
 	done
 
 TrainerRoute11G1AAfterText:
-	text "寶可夢就是人生！"
-	line "活著就是賭博！"
+	text "ポケモンは人生だ！"
+	line "生はギャンブルさ！"
 	done
 
 TrainerRoute11G1BSeenText:
-	text "比賽！"
-	line "我永遠"
-	cont "玩不膩！"
+	text "しょうぶ！"
+	line "いつでも"
+	cont "たのしいぜ！"
 	done
 
 TrainerRoute11G1BBeatenText:
-	text "我本來"
-	line "有機會的！"
+	text "チャンスは"
+	line "あったのになあ！"
 	done
 
 TrainerRoute11G1BAfterText:
-	text "在寶可夢的世界"
-	line "可不能當膽小鬼！"
+	text "ポケモンの　せかいで"
+	line "びびっちゃ　だめだぞ！"
 	done
 
 TrainerRoute11G1CSeenText:
-	text "來吧，"
-	line "不准作弊喔！"
+	text "さあ、"
+	line "ズルは　なしだぞ！"
 	done
 
 TrainerRoute11G1CBeatenText:
-	text "咦？"
-	line "不對吧！"
+	text "あれ？"
+	line "おかしいな！"
 	done
 
 TrainerRoute11G1CAfterText:
-	text "我盡力了！"
-	line "沒有遺憾！"
+	text "ぜんりょくはつくした！"
+	line "くいは　ないぜ！"
 	done
 
 TrainerRoute11G1DSeenText:
-	text "小心！"
-	line "我正在"
-	cont "鋪電線！"
+	text "きをつけろ！"
+	line "いま　でんせんを"
+	cont "しいてるんだ！"
 	done
 
 TrainerRoute11G1DBeatenText:
-	text "被電到"
-	line "了！"
+	text "しびれた"
+	line "ぞーっ！"
 	done
 
 TrainerRoute11G1DAfterText:
-	text "幫忙宣傳"
-	line "節約能源喔！"
+	text "せつでんを"
+	line "よびかけて　くれよ！"
 	done
 
 TrainerRoute11G1ESeenText:
-	text "我剛成為"
-	line "訓練家！不過，"
-	cont "我覺得我能贏！"
+	text "トレーナーなりたてだ"
+	line "だけど、オレなら"
+	cont "かてると　おもうんだ！"
 	done
 
 TrainerRoute11G1EBeatenText:
-	text "我的寶可夢"
-	line "不行了！"
+	text "オレの　ポケモンが"
+	line "やられた！"
 	done
 
 TrainerRoute11G1EAfterText:
-	text "你想怎樣？"
-	line "別理我啦！"
+	text "なんだよ？"
+	line "ほっといて　くれよ！"
 	done
 
 TrainerRoute11G1FSeenText:
-	text "哇哈哈！"
-	line "我從來沒輸過！"
+	text "ワハハハ！"
+	line "まけたことないんだぜ！"
 	done
 
 TrainerRoute11G1FBeatenText:
-	text "我第一次"
-	line "輸了！"
+	text "はじめて"
+	line "まけちまった！"
 	done
 
 TrainerRoute11G1FAfterText:
-	text "只是運氣！"
-	line "純粹是運氣！"
+	text "まぐれだ！"
+	line "たまたま　まぐれだ！"
 	done
 
 TrainerRoute11G1GSeenText:
-	text "我從來"
-	line "沒贏過……"
+	text "いちども"
+	line "かてない……"
 	done
 
 TrainerRoute11G1GBeatenText:
-	text "我早就"
-	line "料到了……"
+	text "こうなると"
+	line "おもってたよ……"
 	done
 
 TrainerRoute11G1GAfterText:
-	text "只是運氣。"
-	line "純粹是運氣。"
+	text "ただの　うんさ。"
+	line "うんが　よかっただけ。"
 	done
 
 TrainerRoute11G1HSeenText:
-	text "我是班上"
-	line "最強的！"
+	text "クラスで"
+	line "いちばん　つよいんだ！"
 	done
 
 TrainerRoute11G1HBeatenText:
-	text "可惡！"
-	line "我得讓寶可夢"
-	cont "變得更強！"
+	text "くそー！"
+	line "ポケモンを　もっと"
+	cont "つよく　しなきゃ！"
 	done
 
 TrainerRoute11G1HAfterText:
-	text "有隻胖胖的"
-	line "寶可夢會從"
-	cont "山上下來。"
-	para "如果抓得到，"
-	line "牠可是很強的。"
+	text "ふとった　ポケモンが"
+	line "やまから"
+	cont "おりてくるんだ。"
+	para "つかまえたら"
+	line "すごく　つよいぞ。"
 	done
 
 TrainerRoute11G1ISeenText:
-	text "小心"
-	line "高壓電！"
+	text "こうあつでんりゅうに"
+	line "ちゅうい！"
 	done
 
 TrainerRoute11G1IBeatenText:
-	text "哇！"
-	line "你真有電！"
+	text "わあ！"
+	line "ビリビリ　きたな！"
 	done
 
 TrainerRoute11G1IAfterText:
-	text "好啦，"
-	line "我得回去工作了。"
+	text "さて、"
+	line "しごとに　もどるか。"
 	done
 
 TrainerRoute11G1JSeenText:
-	text "我的寶可夢"
-	line "應該準備好了！"
+	text "ポケモンたちの"
+	line "じゅんびはオッケーだ！"
 	done
 
 TrainerRoute11G1JBeatenText:
-	text "太強了，"
-	line "我還太嫩了！"
+	text "つよすぎる！"
+	line "まだまだ　あまかった！"
 	done
 
 TrainerRoute11G1JAfterText:
-	text "我還是去找"
-	line "更強的寶可夢吧！"
+	text "もっと　つよい"
+	line "ポケモンを　さがそう！"
 	done
 
 Route11G1DiglettsCaveSignText:
-	text "地鼠洞穴"
+	text "ディグダのあな"
 	done
 Route11Gen1_MapEvents:
 	db 0, 0 ; filler

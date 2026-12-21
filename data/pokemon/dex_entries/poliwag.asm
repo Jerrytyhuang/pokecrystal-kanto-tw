@@ -1,10 +1,10 @@
-	db "蝌蚪@" ; species name
+	db "おたま@" ; species name
 	dw 6, 124 ; height (dm), weight (hg)
 
-	db   "肚子上的漩渦花紋"
-	next "其實是透過皮膚"
-	next "顯現出來的內臟。"
+	db   "お腹のうずまき模様は"
+	next "皮膚を通して透けた"
+	next "内臓なのだ。"
 
-	page "在吃飽飯之後，"
-	next "那個漩渦看起來會"
-	next "比平常更加清晰。@"
+	page "ごはんを食べた後は"
+	next "いつもより模様が"
+	next "くっきり見える。@"

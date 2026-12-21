@@ -1,115 +1,115 @@
 RalphNeglectingKidsText:
-	text "我最近陪@"
+	text "最近@"
 	text_ram wStringBuffer4
 	text_start
-	line "的時間，比陪自己"
-	cont "小孩的時間還多。"
+	line "といるほうが自分の"
+	cont "むすこより長いな。"
 
-	para "說起來其實有點心"
-	line "酸呢。"
+	para "なんだかちょっぴり"
+	line "さびしいもんじゃ。"
 	done
 
 RalphDefeatedMonText:
-	text "我剛才打倒了一隻"
-	line "野生的@"
+	text "さっき野生のを"
+	line "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "我告訴我兒子，結"
-	line "果他嗤之以鼻地說"
-	cont "他也能輕鬆做到。"
+	para "むすこに話したら"
+	line "じぶんでもできると"
+	cont "わらわれたよ。"
 
-	para "這小子變得越來越"
-	line "臭屁了……"
+	para "だんだんナマイキに"
+	line "なってきたなあ……"
 	done
 
 RalphLostAMonText:
-	text "昨天在兒子面前，"
-	line "有隻野生的"
+	text "きのうむすこの前で"
+	line "野生のを"
 	cont "@"
 	text_ram wStringBuffer4
-	text "從我手"
-	cont "裡溜走了。"
+	text "逃した"
+	cont "んじゃ。"
 
-	para "我原本正沮喪著，"
-	line "結果他竟然分了我"
-	cont "幾顆精靈球。"
+	para "おちこんでいたら"
+	line "ボールをいくつか"
+	cont "わけてくれてな。"
 
-	para "哈哈，害我開心了"
-	line "一整天呢！"
+	para "ハハ、一日じゅう"
+	line "うれしかったよ！"
 	done
 
 RalphBattleRematchText:
-	text "要不要跟我對戰一"
-	line "場呢？"
+	text "ひと勝負してみるか"
+	line "な？"
 
-	para "太好了，你答應了"
+	para "よし、きまりじゃ！"
 	line "！"
 
-	para "年紀輕輕還真好說"
-	line "話呢。"
+	para "若いのに話がわかる"
+	line "ねえ。"
 
-	para "地點就在@"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "！"
 	done
 
 RalphHangUpText:
-	text "平常也要記得打電"
-	line "話給你媽媽喔！"
+	text "たまにはママにも"
+	line "でんわしてやれよ！"
 	done
 
 RalphItemText:
-	text "聽我說，我…好痛"
+	text "聞いてくれ、イタタ"
 	line "！"
 
-	para "呃，抱歉！現在"
+	para "すまん！いま"
 	line "@"
 	text_ram wStringBuffer5
-	text "這裡"
+	text "ここ"
 
-	para "的@"
+	para "の@"
 	text_ram wStringBuffer4
-	text "正瘋"
-	line "狂咬餌呢！"
+	text "が"
+	line "よくつれておる！"
 
-	para "呀啊！好痛！被牠"
-	line "刺了一下！"
+	para "痛ッ！さされた！"
+	line "もう大変じゃ！"
 
-	para "嘿，牠們還真活潑"
-	line "呢！"
+	para "いやあ、元気いい"
+	line "もんじゃのう！"
 
-	para "<PLAY_G>，這可是"
-	line "難得一見的奇景，"
-	cont "快準備釣竿來吧！"
+	para "<PLAY_G>、これは"
+	line "めったにないぞ。"
+	cont "さおを持っておいで"
 	done
 
 RalphNoItemText:
-	text "對，我知道。你在"
-	line "找稀有的寶可夢吧"
+	text "そうじゃな。めずら"
+	line "しいのをさがし中か"
 	cont "。"
 
-	para "不過我最近釣到的"
-	line "全都是鯉魚王……"
+	para "でも最近つれるのは"
+	line "コイキングばかり…"
 	done
 
 RalphReminderText:
-	text "你現在在哪裡呢？"
-	line "我在@"
+	text "いまどこにおる？"
+	line "@"
 	text_ram wStringBuffer5
 	text_start
-	cont "等著你出現呢。"
+	cont "で待っておるぞ。"
 
-	para "可不能讓長輩等太"
-	line "久喔！"
+	para "年よりをあまり"
+	line "待たせるでないぞ！"
 	done
 
 RalphHurryText:
-	text "嘿，你怎麼搞的？"
+	text "おーい、どうした？"
 
-	para "不來釣千針魚了嗎"
+	para "ハリーセンつりに"
 	line "？"
 
-	para "我在32號道路，快"
-	line "點過來吧！"
+	para "32ばんどうろだ。"
+	line "はやくおいで！"
 	done

@@ -152,48 +152,48 @@ TrainerSailorHuey:
 	end
 
 SailorHueySeenText:
-	text "海上男兒隨時都"
-	line "熱血沸騰地想打"
-	cont "一場好架！"
+	text "うみの おとこは いつも"
+	line "あつい しょうぶを"
+	cont "もとめて いるぜ！"
 	done
 
 SailorHueyBeatenText:
-	text "唔啊！"
-	line "我輸了！"
+	text "うわぁ！"
+	line "まけた ぜ！"
 	done
 
 SailorHueyUnusedText: ; unreferenced
-	text "好強的力量！"
-	line "要不要跟我一起"
+	text "すごい ちからだ！"
+	line "おれと いっしょに"
 
-	para "出海航行呢？"
+	para "こうかい しないか？"
 	done
 
 GentlemanAlfredSeenText:
-	text "嗯？這裡可不是"
-	line "玩耍的地方。"
+	text "ん？ ここは あそびば"
+	line "じゃない ぞ。"
 	done
 
 GentlemanAlfredBeatenText:
-	text "啊！看來你是"
-	line "認真的呢。"
+	text "あっ！ ほんき"
+	line "みたい だね。"
 	done
 
 GentlemanAlfredAfterBattleText:
-	text "塔頂有一隻負責"
-	line "點亮燈塔的寶可夢。"
+	text "うえに とうだいを"
+	line "てらすポケモンがいる。"
 
-	para "但聽說牠現在生病"
-	line "了，普通的藥似乎"
-	cont "治不好牠。"
+	para "びょうき らしくて、"
+	line "ふつうの くすりじゃ"
+	cont "なおらない らしい。"
 	done
 
 SailorHueyGiveProteinText:
-	text "哎呀！你還是一樣"
-	line "這麼厲害！"
+	text "おや！ やっぱり"
+	line "すごい ね！"
 
-	para "對了，這個是之前"
-	line "說要給你的藥。"
+	para "そうだ、まえにいってた"
+	line "くすり だぞ。"
 	done
 
 OlivineLighthouse2F_MapEvents:

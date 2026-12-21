@@ -163,165 +163,165 @@ CeruleanCityG1GymSign:
 
 
 CeruleanCityG1CooltrainerMScriptText:
-	text "你也是訓練家嗎？收"
-	line "集、戰鬥，這條路可"
-	cont "真辛苦啊。"
+	text "きみも トレーナー？"
+	line "あつめて たたかうって"
+	cont "たいへんだよね。"
 	done
 
 CeruleanCityG1SuperNerd1ScriptText:
-	text "商店前面那棵小樹擋"
-	line "住了路。"
-	para "說不定有別的路可以"
-	line "繞過去。"
+	text "みせの まえの きが"
+	line "じゃまだね。"
+	para "べつの みちから"
+	line "まわれるかも。"
 	done
 
 CeruleanCityG1SuperNerd2ScriptText:
-	text "你在製作寶可夢的圖"
-	line "鑑？聽起來真有趣。"
+	text "ポケモンの ずかんを"
+	line "つくってるの？ いいね"
 	done
 
 CeruleanCityG1OfficerScriptText:
-	text "這裡的居民被搶劫了"
+	text "ここの ひとが"
 	line "。"
-	para "我們確信是火箭隊幹"
-	line "的好事。"
-	para "就連我們警察也拿火"
-	line "箭隊沒辦法！"
+	para "ロケットだんの"
+	line "しわざだ！"
+	para "けいさつでも"
+	line "てが だせないんだ！"
 	done
 
 CeruleanCityG1CooltrainerF2ScriptText:
-	text "我想要一台亮紅色的"
-	line "自行車！"
-	para "我會把它放在家裡，"
-	line "這樣就不會弄髒了！"
+	text "まっかな じてんしゃが"
+	line "ほしいな！"
+	para "よごれないように"
+	line "いえに おいとくよ！"
 	done
 
 CeruleanCityG1SuperNerd3ScriptText:
-	text "這裡是華藍洞窟！裡"
-	line "面住著非常強大的寶"
-	cont "可夢！"
-	para "只有寶可夢聯盟的冠"
-	line "軍才准進去！"
+	text "ここは ハナダどうくつ"
+	line "つよい ポケモンが"
+	cont "すんでいるんだ！"
+	para "リーグの チャンピオン"
+	line "しか はいれないよ！"
 	done
 
 CeruleanCityG1SignText:
-	text "華藍市"
-	line "神秘藍色光環"
-	cont "籠罩的城市"
+	text "ハナダシティ"
+	line "しんぴの あおい"
+	cont "光に 包まれた町"
 	done
 
 CeruleanCityG1TrainerTipsText:
-	text "訓練家小提示"
-	para "在進化的時候按下B"
-	line "鈕，就可以取消進化"
+	text "トレーナーの ヒント"
+	para "しんかの とちゅうで"
+	line "Bボタンで キャンセル！"
 	cont "。"
 	done
 
 CeruleanCityG1BikeShopSignText:
-	text "草叢和洞窟都能輕鬆"
-	line "通過！"
-	cont "自行車店"
+	text "くさも どうくつも"
+	line "らくらく とおれる！"
+	cont "サイクルショップ"
 	done
 
 CeruleanCityG1GymSignText:
-	text "華藍市寶可夢道館"
-	line "館主：小霞"
-	para "活潑開朗的人魚！"
+	text "ハナダシティ ジム"
+	line "リーダー カスミ"
+	para "おてんば マーメイド！"
 	done
 
 CeruleanCityG1RivalBeforeText:
-	text "<RIVAL>：喲！"
+	text "<RIVAL>「よお！"
 	line "<PLAYER>！"
-	para "你還在這種地方慢吞"
-	line "吞地晃啊？"
-	para "我可是順利得很！我"
-	line "抓到了一大堆又強又"
-	cont "聰明的寶可夢！"
-	para "來，讓我看看你抓了"
-	line "些什麼吧，<PLAYER>"
+	para "まだ こんなところで"
+	line "うろうろ してんのか？"
+	para "オレは 順調だ！"
+	line "つよくて かしこい"
+	cont "ポケモンが たくさん！"
+	para "どんな ポケモンか"
+	line "みせてみろよ <PLAYER>"
 	cont "！"
 	done
 
 CeruleanCityG1RivalWinText:
-	text "喂！放輕鬆點！你已"
-	line "經贏了啦！"
+	text "おっと！ まけたか！"
+	line "しょうぶあり だな！"
 	prompt
 
 CeruleanCityG1RivalLossText:
-	text "哼！你根本不是我這"
-	line "個天才的對手！"
+	text "ふん！ てんさいの"
+	line "オレには かなわん！"
 	prompt
 
 CeruleanCityG1RivalBillText:
-	text "<RIVAL>：喂，你知"
-	line "道嗎？"
-	para "我去了正輝那裡，他"
-	line "給我看了很多稀有的"
-	cont "寶可夢！"
-	para "我的圖鑑因此多了好"
-	line "幾頁！"
-	para "正輝可是世界有名的"
-	line "寶可夢狂！"
-	para "他發明了電腦的寶可"
-	line "夢保管系統！"
-	para "既然你也在用他的系"
-	line "統，就去謝謝他吧！"
-	para "好了，我得走了！再"
-	line "見啦！"
+	text "<RIVAL>「そういや"
+	line "しってるか？"
+	para "マサキの とこにいって"
+	line "めずらしい ポケモンを"
+	cont "みせてもらったぜ！"
+	para "おかげで ずかんの"
+	line "ページが ふえたよ！"
+	para "マサキは せかいてきな"
+	line "ポケモンマニア さ！"
+	para "パソコンの あずかり"
+	line "システムを 作ったぞ！"
+	para "つかってるなら"
+	line "お礼を 言いに行けよ！"
+	para "じゃ オレは いくぜ！"
+	line "バイバイ！"
 	done
 
 CeruleanCityG1RocketText:
-	text "喂！不准進來！這裡"
-	line "又不是你家的院子！"
-	cont "咦？我嗎？"
-	para "我只是個無辜的路人"
-	line "！你不相信我嗎？"
+	text "こら！ はいるな！"
+	line "よその にわじゃ ないぞ"
+	cont "え？ オレの ことか？"
+	para "ただの 通りすがりだ！"
+	line "しんじられないのか？"
 	done
 
 CeruleanCityG1RocketGiveUpText:
-	text "住手！我投降！我會"
-	line "乖乖離開的！"
+	text "参った！ 降参だ！"
+	line "おとなしく 出ていく！"
 	prompt
 
 CeruleanCityG1RocketReturnTMText:
-	text "好啦！我把偷來的招"
-	line "式學習器還你！"
+	text "ぬすんだ わざマシン"
+	line "かえしてやるよ！"
 	done
 
 CeruleanCityG1RocketByeText:
-	text "我得快點閃人了！再"
-	line "見！"
+	text "はやく にげなきゃ！"
+	line "あばよ！"
 	done
 
 CeruleanCityG1RocketNoRoomText:
-	text "你的包包滿了！"
-	para "不把它交給你，我就"
-	line "跑不掉啦！"
+	text "荷物が いっぱいだぞ！"
+	para "わたさないと"
+	line "逃げられないだろ！"
 	done
 
 CeruleanCityG1ElectrodeText1:
-	text "好！頑皮雷彈！使出"
-	line "音爆！"
-	para "拜託你，頑皮雷彈，"
-	line "專心一點啦！"
+	text "いけ！ マルマイン！"
+	line "ソニックブームだ！"
+	para "おい マルマイン"
+	line "しゅうちゅう しろよ！"
 	done
 
 CeruleanCityG1ElectrodeText2:
-	text "頑皮雷彈，撞擊！"
-	para "不對！你又搞砸了！"
+	text "マルマイン たいあたり"
+	para "ちがう！ また しっぱい"
 	done
 
 CeruleanCityG1ElectrodeText3:
-	text "頑皮雷彈，高速星星"
+	text "マルマイン スピード！"
 	line "！"
-	para "不對！不是那樣！"
-	para "訓練寶可夢真難！"
-	para "寶可夢聽不聽話，要"
-	line "看訓練家的本事！"
+	para "ちがう！ そうじゃない"
+	para "育てるのは 難しい"
+	para "いうことを きくかは"
+	line "トレーナーの 腕しだい"
 	done
 
 CeruleanCityG1ElectrodeLoafText:
-	text "頑皮雷彈在偷懶……"
+	text "マルマインは 怠けてる"
 	done
 CeruleanCityGen1_MapEvents:
 	db 0, 0 ; filler

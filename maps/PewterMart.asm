@@ -21,22 +21,22 @@ PewterMartSuperNerdScript:
 	jumptextfaceplayer PewterMartSuperNerdText
 
 PewterMartYoungsterText:
-	text "嗨！看看我的"
-	line "暴鯉龍！"
+	text "やあ！ぼくのギャラドス"
+	line "をみてくれよ！"
 
-	para "牠是我用鯉魚王"
-	line "養大的，真不敢"
-	cont "相信牠變得這麼強。"
+	para "コイキングからそだてた"
+	line "んだ。こんなにつよく"
+	cont "なるなんておどろきだよ"
 	done
 
 PewterMartSuperNerdText:
-	text "以前有個奇怪的"
-	line "老爺爺在賣"
-	cont "鯉魚王。"
+	text "むかしへんなおじさんが"
+	line "コイキングをうっていた"
+	cont "んだよ。"
 
-	para "他說憤怒湖的"
-	line "鯉魚王"
-	cont "特別優秀。"
+	para "いかりのみずうみの"
+	line "コイキングは"
+	cont "とくべつなんだって。"
 	done
 
 PewterMart_MapEvents:

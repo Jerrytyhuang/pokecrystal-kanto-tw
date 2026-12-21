@@ -1,72 +1,72 @@
 WadeAnswerPhoneText:
-	text "喂？我是"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，嗨，<PLAY_G>！"
-	line "早安！"
+	para "あ、<PLAY_G>！"
+	line "おはよう！"
 	done
 
 WadeAnswerPhoneDayText:
-	text "喂？我是"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，嗨，<PLAY_G>！"
+	para "あ、<PLAY_G>！"
 	done
 
 WadeAnswerPhoneNiteText:
-	text "喂？我是"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，嗨，<PLAY_G>！"
-	line "晚安！"
+	para "あ、<PLAY_G>！"
+	line "こんばんは！"
 	done
 
 WadeGreetText:
-	text "<PLAY_G>，早安！"
+	text "<PLAY_G>おはよう！"
 
-	para "是我，@"
+	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "外面天氣真好吧？"
+	line "いいてんきだよね？"
 	done
 
 WadeGreetDayText:
-	text "<PLAY_G>，你好呀"
+	text "<PLAY_G>こんにちは"
 	line "！"
 
-	para "是我，@"
+	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "外面天氣真好吧？"
+	line "いいてんきだよね？"
 	done
 
 WadeGreetNiteText:
-	text "晚安，<PLAY_G>！"
+	text "こんばんは<PLAY_G>"
 
-	para "是我，@"
+	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "你還醒著嗎？"
+	line "まだおきてる？"
 	done
 
 WadeGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "きみのポケモンは"
+	line "げんきにしてる？"
 
-	para "我的寶可夢精力過"
-	line "剩，讓我好傷腦筋"
+	para "ぼくのポケモンは"
+	line "げんきすぎてこまるよ"
 	cont "。"
 
-	para "其中@"
+	para "なかでも@"
 	text_ram wStringBuffer4
 	text_start
-	line "是最難應付的，"
-	cont "陪牠玩都快累死我"
-	cont "了。"
+	line "がいちばんたいへんで"
+	cont "あそぶだけでぼくが"
+	cont "くたくたになるよ。"
 	done

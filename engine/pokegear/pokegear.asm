@@ -321,7 +321,7 @@ InitPokegearTilemap:
 	ret
 
 .switch
-	db " 切換▶@"
+	db " 切替▶@"
 
 .Map:
 	ld a, [wPokegearMapPlayerIconLandmark]
@@ -1250,9 +1250,9 @@ PokegearPhoneContactSubmenu:
 .CallDeleteCancelStrings:
 	dwcoord 10, 6
 	db 3
-	db   "打電話"
-	next "刪除"
-	next "取消"
+	db   "電話"
+	next "削除"
+	next "やめる"
 	db   "@"
 
 .CallDeleteCancelJumptable:
@@ -1263,8 +1263,8 @@ PokegearPhoneContactSubmenu:
 .CallCancelStrings:
 	dwcoord 10, 8
 	db 2
-	db   "打電話"
-	next "取消"
+	db   "電話"
+	next "やめる"
 	db   "@"
 
 .CallCancelJumptable:
@@ -1452,7 +1452,7 @@ LoadPokegearRadioChannelPointer: ; unreferenced
 
 RadioChannels:
 ; entries correspond to constants/radio_constants.asm
-; frequency value given here = 4 × ingame_frequency − 2
+; frequency value given here = 4 × ingame_frequency － 2
 	dbw 16, .PKMNTalkAndPokedexShow ; 04.5
 	dbw 28, .PokemonMusic           ; 07.5
 	dbw 32, .LuckyChannel           ; 08.5
@@ -1612,7 +1612,7 @@ LoadStation_BuenasPassword:
 	ld de, BuenasPasswordName
 	ret
 
-BuenasPasswordName:    db "葵的暗號秀@"
+BuenasPasswordName:    db "アオイのあいことば@"
 NotBuenasPasswordName: db "@"
 
 LoadStation_UnownRadio:
@@ -1745,15 +1745,15 @@ NoRadioName:
 	call Textbox
 	ret
 
-OaksPKMNTalkName:     db "大木博士的講座@"
-PokedexShowName:      db "寶可夢圖鑑節目@"
-PokemonMusicName:     db "寶可夢音樂@"
-LuckyChannelName:     db "幸運頻道@"
+OaksPKMNTalkName:     db "オーキド博士の講座@"
+PokedexShowName:      db "ポケモン図鑑番組@"
+PokemonMusicName:     db "ポケモン音楽@"
+LuckyChannelName:     db "ラッキーチャンネル@"
 UnownStationName:     db "?????@"
 
-PlacesAndPeopleName:  db "地區與人物@"
-LetsAllSingName:      db "大家一起唱！@"
-PokeFluteStationName: db "寶可夢之笛@"
+PlacesAndPeopleName:  db "街と人のうわさ@"
+LetsAllSingName:      db "みんなで歌おう！@"
+PokeFluteStationName: db "ポケモンのふえ@"
 
 _TownMap:
 	ld hl, wOptions
@@ -2191,7 +2191,7 @@ TownMapBubble:
 	ret
 
 .Where:
-	db "要去哪裡？@"
+	db "どこへ行く？@"
 
 .Name:
 ; We need the map location of the default flypoint
@@ -2517,7 +2517,7 @@ Pokedex_GetArea:
 	ret
 
 .String_SNest:
-	db "的棲息地@"
+	db "の生息地@"
 
 .GetAndPlaceNest:
 	ld [wTownMapCursorLandmark], a

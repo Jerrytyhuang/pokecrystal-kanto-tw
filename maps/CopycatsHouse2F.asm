@@ -199,148 +199,148 @@ CopycatSpinAroundMovementData:
 	step_end
 
 CopycatText_Male_1:
-	text "<PLAYER>：嗨！"
-	line "你喜歡寶可夢嗎？"
+	text "<PLAYER>：やあ！"
+	line "ポケモン好きかい？"
 
-	para "<PLAYER>：呃，不，"
-	line "是我問妳的。"
+	para "<PLAYER>：いや、"
+	line "ぼくが聞いたんだよ。"
 
-	para "<PLAYER>：咦？"
-	line "妳這個人真奇怪！"
+	para "<PLAYER>：えっ？"
+	line "変な人だなあ！"
 	done
 
 CopycatText_QuickMimicking:
-	text "模仿少女：嗯？"
-	line "別再模仿了嗎？"
+	text "モノマネ娘：ん？"
+	line "真似をやめろって？"
 
-	para "可是這是我"
-	line "最喜歡的興趣耶！"
+	para "でもこれが一番の"
+	line "趣味なんだもん！"
 	done
 
 CopycatText_Male_2:
-	text "<PLAYER>：嗨！"
-	line "我聽說妳弄丟了"
-	cont "最喜歡的皮皮玩偶。"
+	text "<PLAYER>：やあ！"
+	line "ピッピ人形を"
+	cont "無くしたんだって？"
 
-	para "<PLAYER>：找到的話"
-	line "就會把定期月票"
-	cont "送給我嗎？"
+	para "<PLAYER>：見つけたら"
+	line "リニアパスを"
+	cont "くれるの？"
 
-	para "<PLAYER>：我去幫妳"
-	line "找回來吧。"
+	para "<PLAYER>：探して"
+	line "きてあげるよ。"
 
-	para "妳覺得是在去"
-	line "枯葉市的時候"
-	cont "弄丟的嗎？"
+	para "クチバへ行ったときに"
+	line "無くしたと"
+	cont "思うのかい？"
 	done
 
 CopycatText_Worried:
-	text "模仿少女：什麼？"
+	text "モノマネ娘：えっ？"
 
-	para "我不該隨便決定"
-	line "你要做什麼嗎？"
+	para "人のやること勝手に"
+	line "決めちゃダメって？"
 
-	para "可是我真的很擔心"
-	line "……要是被別人"
-	cont "撿走了怎麼辦？"
+	para "でも心配なの…"
+	line "もし誰かに拾われたら"
+	cont "どうしよう？"
 	done
 
 CopycatText_GiveDoll:
-	text "模仿少女：太棒了！"
-	line "這就是我的"
-	cont "皮皮玩偶！"
+	text "モノマネ娘：やった！"
+	line "これこそ私の"
+	cont "ピッピ人形よ！"
 
-	para "你看右腳縫補過"
-	line "的痕跡！那就是"
-	cont "最好的證明！"
+	para "右足の縫い目が"
+	line "その確かな"
+	cont "証拠なの！"
 	done
 
 CopycatText_GivePass:
-	text "好，照約定把這張"
-	line "磁浮列車定期月票"
-	cont "送給你吧！"
+	text "約束通りこの"
+	line "リニアパスを"
+	cont "あなたにあげるわ！"
 	done
 
 CopycatText_ExplainPass:
-	text "模仿少女：這就是"
-	line "磁浮列車的月票。"
+	text "モノマネ娘：それが"
+	line "リニアパスよ。"
 
-	para "當初鐵路公司的人"
-	line "拆掉我們舊家蓋車"
-	cont "站時送給我的。"
+	para "昔、駅を作るのに"
+	line "前の家を壊したとき"
+	cont "貰ったんだ。"
 	done
 
 CopycatText_Male_3:
-	text "<PLAYER>：嗨！"
-	line "謝謝妳送的月票！"
+	text "<PLAYER>：やあ！"
+	line "パスありがとう！"
 
-	para "<PLAYER>：什麼？"
+	para "<PLAYER>：なに？"
 
-	para "<PLAYER>：連我的"
-	line "一舉一動都要模仿"
-	cont "有這麼好玩嗎？"
+	para "<PLAYER>：真似まで"
+	line "するなんて"
+	cont "そんなに楽しいかい？"
 	done
 
 CopycatText_ItsAScream:
-	text "模仿少女：當然啦！"
-	line "超好玩的！"
+	text "モノマネ娘：当然よ！"
+	line "すごく楽しいわ！"
 	done
 
 CopycatText_Female_1:
-	text "<PLAYER>：嗨！"
-	line "妳一定很愛寶可夢。"
+	text "<PLAYER>：やあ！"
+	line "ポケモン好きでしょ。"
 
-	para "<PLAYER>：不是我，"
-	line "是我問妳啦。"
+	para "<PLAYER>：いや、"
+	line "ぼくが聞いたんだよ。"
 
-	para "<PLAYER>：咦？"
-	line "妳這人真怪耶！"
+	para "<PLAYER>：えっ？"
+	line "変な人だなあ！"
 	done
 
 CopycatText_Female_2:
-	text "<PLAYER>：嗨！"
-	line "妳真的把皮皮玩偶"
-	cont "弄丟了嗎？"
+	text "<PLAYER>：やあ！"
+	line "ピッピ人形を本当に"
+	cont "無くしたのかい？"
 
-	para "<PLAYER>：找到的話"
-	line "真的會把定期月票"
-	cont "送給我嗎？"
+	para "<PLAYER>：見つけたら"
+	line "本当にパスを"
+	cont "くれるのかい？"
 
-	para "<PLAYER>：好啊，"
-	line "我幫妳找找看！"
+	para "<PLAYER>：よし、"
+	line "探してあげるよ！"
 
-	para "妳覺得是在去"
-	line "枯葉市的時候"
-	cont "弄丟的嗎？"
+	para "クチバへ行ったときに"
+	line "無くしたと"
+	cont "思うのかい？"
 	done
 
 CopycatText_Female_3:
-	text "<PLAYER>：謝謝妳"
-	line "送的定期月票！"
+	text "<PLAYER>：パスを"
+	line "ありがとう！"
 
-	para "<PLAYER>：……什麼？"
+	para "<PLAYER>：…なに？"
 
-	para "<PLAYER>：模仿我"
-	line "說的話和動作"
-	cont "真的那麼有趣嗎？"
+	para "<PLAYER>：言葉や"
+	line "動きを真似するの"
+	cont "そんなに面白いかい？"
 	done
 
 CopycatsDodrioText1:
-	text "嘟嘟利：嘟嘟～！"
+	text "ドードリオ：ドード！"
 	done
 
 CopycatsDodrioText2:
-	text "魔鏡啊魔鏡，"
-	line "誰是這世上"
+	text "鏡よ鏡、"
+	line "この世で一番"
 
-	para "最美麗的人呢？"
+	para "美しいのは誰？"
 	done
 
 CopycatsHouse2FDollText:
-	text "這是稀有的"
-	line "寶可夢！……咦？"
+	text "珍しいポケモン！"
+	line "……あれ？"
 
-	para "原來只是玩偶啊…"
+	para "ただの人形か…"
 	done
 
 CopycatsHouse2F_MapEvents:

@@ -1,10 +1,10 @@
-	db "月光@" ; species name
+	db "げっこう@" ; species name
 	dw 10, 270 ; height (dm), weight (hg)
 
-	db   "每當到了滿月夜晚"
-	next "或是情緒變得興奮"
-	next "激動的時候，"
+	db   "満月の夜になったり"
+	next "気持ちがたかぶって"
+	next "興奮したときに、"
 
-	page "身體表面的圓環"
-	next "花紋就會綻放出"
-	next "金黃色的光芒。@"
+	page "体の輪っか模様が"
+	next "黄金色に美しく"
+	next "光り輝くのだ。@"

@@ -78,143 +78,143 @@ Route3Era1Sign:
 	jumptext Route3Era1SignText
 
 Route3Era1SuperNerdText:
-	text "呼……我得先"
-	line "休息一下……"
-	cont "唉……"
+	text "ふぅ… ちょっと"
+	line "やすませてくれ…"
+	cont "はぁ…"
 
-	para "從華藍市過來的"
-	line "那條隧道，"
-	cont "真是累死人了！"
+	para "ハナダからの"
+	line "トンネルは"
+	cont "ほんとに つかれたよ！"
 	done
 
 Route3Era1SignText:
-	text "3號道路"
-	line "前方是月見山"
+	text "3ばんどうろ"
+	line "このさき おつきみやま"
 	done
 
 R3BugCatcher1SeenText:
-	text "嘿！我在常磐"
-	line "森林見過你！"
+	text "やあ！ トキワのもりで"
+	line "あったよな！"
 	done
 
 R3BugCatcher1BeatenText:
-	text "你又打敗"
-	line "我了！"
+	text "また まけて"
+	line "しまった！"
 	done
 
 R3BugCatcher1AfterText:
-	text "世上還有很多"
-	line "森林裡沒有的"
-	cont "寶可夢喔！"
+	text "もりには いない"
+	line "ポケモンも"
+	cont "たくさん いるんだぜ！"
 	done
 
 R3Youngster1SeenText:
-	text "嗨！我最愛短褲！"
-	line "又舒服又好穿！"
+	text "やあ！ たんパンが"
+	line "うごきやすくて すきさ"
 	done
 
 R3Youngster1BeatenText:
-	text "不敢相信！"
+	text "しんじられない！"
 	done
 
 R3Youngster1AfterText:
-	text "你有把寶可夢"
-	line "存進電腦嗎？"
-	cont "一個箱子能放"
-	cont "二十隻喔！"
+	text "パソコンに ポケモンを"
+	line "あずけてるかい？"
+	cont "1つの ボックスに"
+	cont "20ぴき はいるんだぜ"
 	done
 
 R3Lass1SeenText:
-	text "你剛才看我了，"
-	line "對不對？"
+	text "いま あたしを"
+	line "みたでしょ？"
 	done
 
 R3Lass1BeatenText:
-	text "你好壞！"
+	text "ひどいわ！"
 	done
 
 R3Lass1AfterText:
-	text "不想打的話，"
-	line "就別一直"
-	cont "盯著人看！"
+	text "しょうぶが いやなら"
+	line "じっと みつめちゃ"
+	cont "ダメよ！"
 	done
 
 R3BugCatcher2SeenText:
-	text "你是訓練家嗎？"
-	line "來對戰吧！"
+	text "トレーナーかい？"
+	line "しょうぶ しようぜ！"
 	done
 
 R3BugCatcher2BeatenText:
-	text "要是我有新的"
-	line "寶可夢就贏了！"
+	text "あたらしい ポケモンが"
+	line "いれば かてたのにな！"
 	done
 
 R3BugCatcher2AfterText:
-	text "電腦裡的箱子"
-	line "滿了的話，"
-	cont "換一個就好！"
+	text "パソコンの ボックスが"
+	line "いっぱいに なったら"
+	cont "かえれば いいのさ！"
 	done
 
 R3Lass2SeenText:
-	text "你剛才的眼神，"
-	line "好讓人在意喔！"
+	text "いまの めせん、"
+	line "きに なったわ！"
 	done
 
 R3Lass2BeatenText:
-	text "對人家溫柔"
-	line "一點嘛！"
+	text "もうすこし"
+	line "やさしくしてよ！"
 	done
 
 R3Lass2AfterText:
-	text "想避開戰鬥，"
-	line "就別讓人"
-	cont "看到你！"
+	text "たたかいたくないなら"
+	line "みつからないように"
+	cont "するのね！"
 	done
 
 R3Youngster2SeenText:
-	text "嘿！你居然"
-	line "沒穿短褲！"
+	text "あれっ！ きみは"
+	line "たんパンじゃないのか！"
 	done
 
 R3Youngster2BeatenText:
-	text "輸了！"
-	line "輸了！輸了！"
+	text "まけた！"
+	line "まけた！ まけた！"
 	done
 
 R3Youngster2AfterText:
-	text "我一年到頭"
-	line "都穿短褲，"
-	cont "連冬天也一樣！"
+	text "オレは いちねんじゅう"
+	line "ふゆでも たんパン"
+	cont "なんだぜ！"
 	done
 
 R3BugCatcher3SeenText:
-	text "來跟我的新"
-	line "寶可夢對戰吧！"
+	text "あたらしい ポケモンと"
+	line "しょうぶ しようぜ！"
 	done
 
 R3BugCatcher3BeatenText:
-	text "被打得像"
-	line "晚餐一樣慘！"
+	text "ぼろぼろに"
+	line "やられちまった！"
 	done
 
 R3BugCatcher3AfterText:
-	text "訓練過的寶可夢"
-	line "比野生的"
-	cont "還要強喔！"
+	text "そだてた ポケモンは"
+	line "やせいより"
+	cont "つよく なるんだぜ！"
 	done
 
 R3Lass3SeenText:
-	text "呀！你是不是"
-	line "碰到我了？"
+	text "きゃっ！ いま"
+	line "あたったでしょ？"
 	done
 
 R3Lass3BeatenText:
-	text "就這樣嗎？"
+	text "これだけなの？"
 	done
 
 R3Lass3AfterText:
-	text "4號道路就在"
-	line "月見山的山腳。"
+	text "4ばんどうろは"
+	line "おつきみやまの ふもと"
 	done
 
 Route3Era1_MapEvents:

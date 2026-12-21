@@ -157,211 +157,211 @@ FuchsiaGymG1GymGuideScript:
 
 
 TrainerFuchsiaGymG1BSeenText:
-	text "寶可夢的關鍵"
-	line "不是力量！"
-	para "是戰略！"
-	para "我讓你看看戰略"
-	line "怎麼打敗蠻力！"
+	text "ポケモンしょうぶは"
+	line "力だけじゃない！"
+	para "せんりゃくだ！"
+	para "ちからまかせを"
+	line "うわまわる戦法だ！"
 	done
 
 TrainerFuchsiaGymG1BBeatenText:
-	text "什麼？"
-	line "太厲害了！"
+	text "なに？"
+	line "すごいな！"
 	done
 
 TrainerFuchsiaGymG1BAfterText:
-	text "原來你是有勇"
-	line "又有謀啊？"
-	cont "好戰略！"
+	text "ちからもちで"
+	line "あたまもよいのか？"
+	cont "いいせんりゃくだ！"
 	done
 
 TrainerFuchsiaGymG1CSeenText:
-	text "我想成為忍者，"
-	line "所以加入了"
-	cont "這個道館！"
+	text "にんじゃになりたくて"
+	line "このジムに"
+	cont "はいったんだ！"
 	done
 
 TrainerFuchsiaGymG1CBeatenText:
-	text "我完蛋"
-	line "了！"
+	text "やられた"
+	line "ー！"
 	done
 
 TrainerFuchsiaGymG1CAfterText:
-	text "我會繼續在"
-	line "阿桔師父門下"
-	cont "修行！"
+	text "これからもキョウ"
+	line "せんせいのもとで"
+	cont "しゅぎょうするぞ！"
 	done
 
 TrainerFuchsiaGymG1DSeenText:
-	text "看你能不能打敗"
-	line "我的特殊"
-	cont "技巧！"
+	text "ぼくのとくしゅな"
+	line "ワザを"
+	cont "やぶれるかな！"
 	done
 
 TrainerFuchsiaGymG1DBeatenText:
-	text "我被你"
-	line "騙了！"
+	text "だまされた"
+	line "ー！"
 	done
 
 TrainerFuchsiaGymG1DAfterText:
-	text "我喜歡毒和"
-	line "睡眠的招式，"
-	cont "戰鬥後還會"
-	cont "持續生效！"
+	text "どくやねむりの"
+	line "ワザがすきさ。"
+	cont "たたかいがおわっても"
+	cont "こうかがのこるからな"
 	done
 
 TrainerFuchsiaGymG1ESeenText:
-	text "站住！"
-	para "我們的隱形牆"
-	line "讓你很頭痛吧？"
+	text "とまれ！"
+	para "みえないカベに"
+	line "こまっただろう？"
 	done
 
 TrainerFuchsiaGymG1EBeatenText:
-	text "哇！"
-	line "被他破解了！"
+	text "わあ！"
+	line "やぶられたか！"
 	done
 
 TrainerFuchsiaGymG1EAfterText:
-	text "你真讓我佩服！"
-	line "給你個提示！"
-	para "仔細找找"
-	line "隱形牆的縫隙！"
+	text "みごとなものだ！"
+	line "ヒントをやろう！"
+	para "みえないカベの"
+	line "すきまをよくさがせ！"
 	done
 
 TrainerFuchsiaGymG1FSeenText:
-	text "我也跟著阿桔"
-	line "師父學習"
-	cont "忍者之道！"
-	para "忍者自古以來"
-	line "就會驅使動物！"
+	text "おれもキョウせんせい"
+	line "からにんじゅつを"
+	cont "まなんでいる！"
+	para "むかしからにんじゃは"
+	line "どうぶつをつかった！"
 	done
 
 TrainerFuchsiaGymG1FBeatenText:
-	text "嗷嗚！"
+	text "ワオーン！"
 	done
 
 TrainerFuchsiaGymG1FAfterText:
-	text "我還有很多"
-	line "要學的！"
+	text "まだまだ"
+	line "べんきょうぶそくだ！"
 	done
 
 TrainerFuchsiaGymG1GSeenText:
-	text "阿桔師父出身"
-	line "忍者世家！"
-	para "你的祖先"
-	line "是什麼人？"
+	text "キョウせんせいは"
+	line "にんじゃのかけい！"
+	para "きみのせんぞは"
+	line "どんなひとだい？"
 	done
 
 TrainerFuchsiaGymG1GBeatenText:
-	text "我的球"
-	line "掉了！"
+	text "ボールを"
+	line "おとしたぞ！"
 	done
 
 TrainerFuchsiaGymG1GAfterText:
-	text "有光的地方，"
-	line "就有影子！"
-	para "光與影！"
-	line "你選哪一個？"
+	text "ひかりあるところに"
+	line "かげがある！"
+	para "ひかりとかげ！"
+	line "どっちをえらぶ？"
 	done
 
 FuchsiaGymG1KogaIntroText:
-	text "阿桔：哇哈哈哈！"
-	para "像你這樣的小鬼"
-	line "也敢來"
-	cont "挑戰我？"
-	para "很好，我就讓你"
-	line "見識忍者大師"
-	cont "真正的恐怖！"
-	para "你就好好體會"
-	line "毒與睡眠招式"
-	cont "帶來的絕望吧！"
+	text "キョウ「わっはっは！"
+	para "おまえのようなガキが"
+	line "このおれに"
+	cont "いどむとはな！"
+	para "よかろう、にんじゃの"
+	line "ほんとうのきょうふを"
+	cont "みせてやろう！"
+	para "どくやねむりのワザの"
+	line "おそろしさを"
+	cont "あじわうがいい！"
 	done
 
 FuchsiaGymG1KogaWinText:
-	text "哼！"
-	line "你證明了"
-	cont "你的實力！"
-	para "拿去吧！"
-	line "這是粉紅徽章！"
+	text "ふむ！"
+	line "じつりょくを"
+	cont "みとめよう！"
+	para "もってゆけ！"
+	line "ピンクバッジだ！"
 	prompt
 
 FuchsiaGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "粉紅徽章！"
+	text "<PLAYER>は"
+	line "ピンクバッジをえた！"
 	done
 
 FuchsiaGymG1BadgeInfoText:
-	text "有了粉紅徽章，"
-	line "你的寶可夢的"
-	cont "防禦力會提升！"
-	para "在戰鬥以外"
-	line "也能使用衝浪了！"
+	text "ピンクバッジがあれば"
+	line "ポケモンのぼうぎょが"
+	cont "アップするぞ！"
+	para "さらに外でも"
+	line "なみのりがつかえる！"
 	done
 
 FuchsiaGymG1TakeThisText:
-	text "啊！"
-	line "這個也拿去吧！"
+	text "ああ！"
+	line "これももってゆけ！"
 	done
 
 FuchsiaGymG1TMExplanationText:
-	text "招式學習器06"
-	line "是劇毒！"
-	para "這是流傳了"
-	line "４００年以上的"
-	cont "秘傳招式！"
+	text "わざマシン０６は"
+	line "どくどくだ！"
+	para "４００ねんいじょう"
+	line "つたわる"
+	cont "ひでんのワザだ！"
 	done
 
 FuchsiaGymG1NoRoomText:
-	text "孩子，"
-	line "先騰出空間"
-	cont "來放這個！"
+	text "こぞう、"
+	line "もちものを"
+	cont "せいりしてこい！"
 	done
 
 FuchsiaGymG1AfterText:
-	text "中了劇毒的"
-	line "寶可夢，隨著戰鬥"
-	cont "進行會越來越痛苦！"
-	para "一定能讓敵人"
-	line "聞風喪膽！"
+	text "どくどくをうけると"
+	line "たたかうたびに"
+	cont "くるしくなるぞ！"
+	para "てきもおそれる"
+	line "にちがいない！"
 	done
 
 FuchsiaGymG1RematchAskText:
-	text "阿桔：哇哈哈！"
-	para "想再嘗嘗"
-	line "忍術的滋味嗎？"
+	text "キョウ「わっはっは！"
+	para "またにんじゅつを"
+	line "あじわいたいか？"
 	done
 
 FuchsiaGymG1RematchAcceptText:
-	text "很好！"
-	line "放馬過來吧！"
+	text "よかろう！"
+	line "かかってこい！"
 	done
 
 FuchsiaGymG1RematchWinText:
-	text "哼！"
-	line "你又變強了！"
+	text "ふむ！"
+	line "またつよくなったな！"
 	prompt
 
 FuchsiaGymG1RematchAfterText:
-	text "有光的地方"
-	line "就有影子……"
-	cont "你果然是光啊。"
+	text "ひかりあるところに"
+	line "かげがある……"
+	cont "きみはひかりなのだな"
 	done
 
 FuchsiaGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "淺紅道館到處都是"
-	line "隱形的牆壁！"
-	para "阿桔看起來很近，"
-	line "其實被擋住了！"
-	para "你得找出牆壁的"
-	line "縫隙才能到他"
-	cont "那裡！"
+	text "よう！みらいの王者！"
+	para "セキチクジムは"
+	line "みえないカベだらけ"
+	para "キョウはちかくに"
+	line "みえるがじゃまされる"
+	para "カベのすきまを"
+	line "さがして"
+	cont "すすめ！"
 	done
 
 FuchsiaGymG1GuideWonText:
-	text "忍者到了現代"
-	line "還是這麼可怕，"
-	cont "真是驚人！"
+	text "いまもにんじゃが"
+	line "こんなにこわいとは"
+	cont "おどろきだな！"
 	done
 FuchsiaGymGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "長鼻@" ; species name
+	db "ながはな@" ; species name
 	dw 5, 335 ; height (dm), weight (hg)
 
-	db   "在清晨幾乎沒有人"
-	next "煙的寧靜時分，"
-	next "會來到水邊的岸上"
+	db   "人影のない静かな朝、"
+	next "水辺にやってくると"
+	next "長い鼻を器用に使って"
 
-	page "並靈巧地用長鼻子"
-	next "吸水往身上噴灑，"
-	next "痛快地洗個澡。@"
+	page "水を吸い上げ、体に"
+	next "かけて気持ちよさそう"
+	next "に水浴びをする。@"

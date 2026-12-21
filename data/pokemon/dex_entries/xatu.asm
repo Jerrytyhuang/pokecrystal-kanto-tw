@@ -1,10 +1,10 @@
-	db "精靈@" ; species name
+	db "せいれい@" ; species name
 	dw 15, 150 ; height (dm), weight (hg)
 
-	db   "只要在日出的時候"
-	next "開始靜靜地冥想，"
-	next "就會一直保持不動"
+	db   "朝日が昇るころに"
+	next "静かに瞑想を始め、"
+	next "丸一日がすぎるまで"
 
-	page "直到一整天過去"
-	next "才會再次活動"
-	next "身體。@"
+	page "ピクリとも動かずに"
+	next "じっとしたままで"
+	next "すごし続けるのだ。@"

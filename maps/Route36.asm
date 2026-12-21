@@ -415,195 +415,195 @@ Route36SuicuneMovement:
 	step_end
 
 UseSquirtbottleText:
-	text "是一棵奇怪的樹。"
-	line "要使用"
-	cont "可達鴨噴壺嗎？"
+	text "へんな木がある。"
+	line "ゼニガメじょうろを"
+	cont "つかってみますか？"
 	done
 
 UsedSquirtbottleText:
-	text "<PLAYER>使用了"
-	line "可達鴨噴壺。"
+	text "<PLAYER>は"
+	line "ゼニガメじょうろを"
 	done
 
 SudowoodoAttackedText:
-	text "奇怪的樹"
-	line "討厭可達鴨噴壺！"
-	para "奇怪的樹"
-	line "發動了攻擊！"
+	text "つかった。"
+	line "へんな木は"
+	para "じょうろをいやがった！"
+	line "へんな木が"
 	done
 
 FloriaText1:
-	text "我是花店的小花！"
-	para "聽我說，聽我說！"
-	para "我對那棵扭來扭去"
-	line "的樹灑水，"
-	cont "它就跳起來了！"
-	para "那一定是"
-	line "寶可夢。"
-	para "用水澆牠的話，"
-	line "牠一定會嚇得"
-	cont "露出真面目！"
-	para "有了！我去跟姊姊"
-	line "借澆水壺！"
+	text "おそいかかってきた！"
+	para "はなやのミキよ！"
+	para "きいて、きいて！"
+	line "うごく木にみずを"
+	cont "かけたら、とびはねたの"
+	para "きっとポケモンだわ。"
+	line "みずをかけたら"
+	para "おどろいてしょうたいを"
+	line "あらわすわよ！"
+	cont "そうだ！おねえちゃんに"
+	para "じょうろをかりてくるわ"
+	line "あの木のこと"
 	done
 
 FloriaText2:
-	text "我跟姊姊說了"
-	line "那棵晃來晃去的樹，"
-	cont "她說很危險。"
-	para "如果你打贏小茜，"
-	line "不知道她會不會"
-	cont "把澆水壺借你……"
+	text "おねえちゃんにはなした"
+	line "らあぶないっていうの。"
+	cont "アカネにかてば"
+	para "じょうろをかしてくれる"
+	line "かしら……"
+	cont "うひょー！"
 	done
 
 RockSmashGuyText1:
-	text "哇嘿！"
-	para "我本來想用"
-	line "我的直拳"
-	cont "打斷那棵樹。"
-	para "可是做不到！"
-	line "我真沒用！"
+	text "オレのせいけんづきで"
+	para "あの木をへしおって"
+	line "やろうとおもったんだ。"
+	cont "でもダメだった！"
+	para "オレってよわいなあ！"
+	line "あのじゃまな木を"
 	done
 
 RockSmashGuyText2:
-	text "你把那棵討厭的樹"
-	line "解決了？"
-	para "真厲害！"
-	line "這個送你。"
+	text "かたづけたのか？"
+	line "すごいな！"
+	para "これ、きみにやるよ。"
+	line "これ、やるよ。"
 	done
 
 Text_ReceivedTM08: ; unreferenced
-	text "<PLAYER>得到了"
-	line "招式學習器08。"
+	text "<PLAYER>は"
+	line "もらった。"
 	done
 
 RockSmashGuyText3:
-	text "那是碎岩。"
-	para "只要瞄準好"
-	line "一擊就能"
-	cont "打碎岩石。"
-	para "如果有岩石"
-	line "擋路，就把它"
-	cont "打碎吧！"
+	text "それはいわくだきだ。"
+	para "よくねらえば"
+	line "いちげきでいわを"
+	cont "くだくことができる。"
+	para "いわがじゃましていたら"
+	line "どんどんくだいて"
+	cont "すすむといいぞ！"
 	done
 
 UnusedOddTreeText: ; unreferenced
-	text "有一棵奇怪的樹"
-	line "擋住了往滿金市"
-	cont "的路。"
-	para "我本來想去看看"
-	line "他們新開的"
-	cont "大型寶可夢中心……"
+	text "へんなくさがじゃまして"
+	line "コガネシティに"
+	cont "いけないのよね。"
+	para "あたらしくできた"
+	line "おおきなセンターを"
+	cont "みにいきたかったのに…"
 	done
 
 Route36LassText:
-	text "有一棵奇怪的樹"
-	line "擋住了往滿金市"
-	cont "的路。"
-	para "害我沒辦法"
-	line "去買東西。"
-	para "真該想想辦法。"
+	text "へんなくさがじゃまして"
+	line "コガネシティに"
+	cont "いけないんだよね。"
+	para "かいものに"
+	line "いけないじゃないか。"
+	para "なんとかならないかな。"
 	done
 
 Route36LassText_ClearedSudowoodo:
-	text "那棵奇怪的樹"
-	line "消失得無影無蹤。"
-	para "咦！那棵樹"
-	line "原來是寶可夢？"
+	text "あのへんな木が"
+	line "きえちゃったよ。"
+	para "えっ！あの木は"
+	line "ポケモンだったのかい？"
 	done
 
 PsychicMarkSeenText:
-	text "我要讀你的心！"
+	text "きみのこころをよむぞ！"
 	done
 
 PsychicMarkBeatenText:
-	text "我讀錯了！"
+	text "よみまちがえた！"
 	done
 
 PsychicMarkAfterBattleText:
-	text "要是能知道對手"
-	line "在想什麼，"
-	cont "我就會很強了。"
+	text "あいてのかんがえが"
+	line "わかればもっと"
+	cont "つよくなれるのに。"
 	done
 
 SchoolboyAlan1SeenText:
-	text "多虧了用功讀書，"
-	line "不管什麼寶可夢"
-	cont "我都能應付！"
+	text "べんきょうのおかげで"
+	line "どんなポケモンにも"
+	cont "たいおうできるぞ！"
 	done
 
 SchoolboyAlan1BeatenText:
-	text "哎呀！"
-	line "計算錯誤？"
+	text "おっと！"
+	line "けいさんちがいか？"
 	done
 
 SchoolboyAlanBooksText:
-	text "可惡。"
-	line "我每天也讀"
-	cont "五個小時的書。"
-	para "學習可不只是"
-	line "讀書而已。"
+	text "くそっ。"
+	line "まいにち5じかんも"
+	cont "べんきょうしてるのに。"
+	para "べんきょうはほんを"
+	line "よむだけじゃないんだな"
 	done
 
 MeetArthurText:
-	text "星琪四：你是誰？"
-	para "我是星期四的"
-	line "星琪四。"
+	text "モクオ「きみはだれ？"
+	para "ボクはもくようびの"
+	line "モクオだよ。"
 	done
 
 ArthurGivesGiftText:
-	text "來，這個給你。"
+	text "はい、これあげるよ。"
 	done
 
 ArthurGaveGiftText:
-	text "星琪四：讓會"
-	line "岩石屬性招式的"
-	cont "寶可夢攜帶吧。"
-	para "它能增強岩石"
-	line "屬性的攻擊。"
+	text "モクオ「いわタイプの"
+	line "わざをつかうポケモンに"
+	cont "もたせてごらん。"
+	para "いわタイプのこうげきが"
+	line "つよくなるよ。"
 	done
 
 ArthurThursdayText:
-	text "星琪四：我是"
-	line "星期四的星琪四。"
-	para "我是七個兄弟姊妹"
-	line "中的次子。"
+	text "モクオ「ボクは"
+	line "もくようびのモクオ。"
+	para "7にんきょうだいの"
+	line "じなんなんだよ。"
 	done
 
 ArthurNotThursdayText:
-	text "星琪四：今天"
-	line "不是星期四。"
-	cont "真令人失望。"
+	text "モクオ「きょうは"
+	line "もくようびじゃない。"
+	cont "ざんねんだなあ。"
 	done
 
 Route36SignText:
-	text "36號道路"
+	text "36ばんどうろ"
 	done
 
 RuinsOfAlphNorthSignText:
-	text "阿露福遺跡"
-	line "北側入口"
+	text "アルフのいせき"
+	line "きたがわ いりぐち"
 	done
 
 Route36TrainerTips1Text:
-	text "訓練家小建議"
-	para "即使是同一種"
-	line "寶可夢，"
-	cont "能力也各不相同。"
-	para "一開始也許"
-	line "差不多。"
-	para "不過隨著成長，"
-	line "差異就會"
-	cont "越來越明顯。"
+	text "おとくなけいじばん"
+	para "おなじしゅるいの"
+	line "ポケモンでも、"
+	cont "のうりょくはちがう。"
+	para "さいしょはにている"
+	line "かもしれない。"
+	para "でもそだつにつれて"
+	line "だんだんとさが"
+	cont "ついてくるのだ。"
 	done
 
 Route36TrainerTips2Text:
-	text "訓練家小建議"
-	para "使用挖洞就能"
-	line "回到任何地方的"
-	cont "入口。"
-	para "探索洞窟等地方"
-	line "時非常方便。"
+	text "おとくなけいじばん"
+	para "あなをほるをつかえば"
+	line "いつでもいりぐちに"
+	cont "もどれる。"
+	para "どうくつなどの"
+	line "たんけんにべんりだ。"
 	done
 
 Route36_MapEvents:

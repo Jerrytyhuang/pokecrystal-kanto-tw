@@ -107,101 +107,101 @@ CarefulSwimmingSign:
 	jumptext CarefulSwimmingSignText
 
 SwimmermHaroldSeenText:
-	text "你有在晚上去海邊"
-	line "游過泳嗎？"
+	text "夜の海で泳いだこと"
+	line "あるかい？"
 	done
 
 SwimmermHaroldBeatenText:
-	text "咕嚕…"
+	text "ぶくぶく…"
 	done
 
 SwimmermHaroldAfterBattleText:
-	text "晚上的大海好漆黑，"
-	line "感覺好像會把人"
-	cont "吞進去一樣。"
+	text "夜の海は真っ暗で"
+	line "吸い込まれそうで"
+	cont "怖いんだ。"
 	done
 
 SwimmermTuckerSeenText:
-	text "呼、呼…"
-	line "再…一下下…"
-	cont "就到淺紅市了…"
+	text "はあ、はあ…"
+	line "もう…少しで…"
+	cont "セキチクなのに…"
 	done
 
 SwimmermTuckerBeatenText:
-	text "我要溺水了！"
+	text "おぼれちゃうよ！"
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "我…邀女朋友一起"
-	line "游去淺紅市…呼…"
+	text "彼女とセキチクまで"
+	line "泳ぐことに…はあ…"
 	done
 
 SwimmerfDawnSeenText:
-	text "我最討厭沒骨氣的"
-	line "膽小鬼了！"
+	text "根性のない弱虫は"
+	line "大嫌いよ！"
 	done
 
 SwimmerfDawnBeatenText:
-	text "比游泳我可不會"
-	line "輸給你…"
+	text "泳ぎなら君に"
+	line "負けないぞ…"
 	done
 
 SwimmerfDawnAfterBattleText:
-	text "淺紅市到雙子島"
-	line "明明游一下就到了…"
+	text "セキチクからふたご島"
+	line "すぐそこなのに…"
 
-	para "真是的，我男朋友"
-	line "真沒用！"
+	para "まったく、彼氏って"
+	line "情けないわね！"
 	done
 
 SwimmermJeromeSeenText:
-	text "游泳？我超不會的。"
-	line "我只在淺水區玩水。"
+	text "泳ぐのは苦手なの。"
+	line "浅い所で遊んでるわ。"
 	done
 
 SwimmermJeromeBeatenText:
-	text "我以為我會贏的。"
+	text "勝てると思ったのに。"
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "我雖然不擅長游泳，"
-	line "但我很喜歡大海。"
+	text "泳ぐのは苦手だけど"
+	line "海は大好きなの。"
 	done
 
 Route19Fisher1Text:
-	text "抱歉，這條路正在"
-	line "施工封閉中。"
+	text "すみません、工事中で"
+	line "通行止めです。"
 
-	para "要去紅蓮島的話，"
-	line "請從真新鎮往南走。"
+	para "グレン島へは"
+	line "マサラから南下して。"
 	done
 
 Route19Fisher1Text_RocksCleared:
-	text "滿身大汗了。"
-	line "來去游泳吧！"
+	text "汗だくだ。"
+	line "泳ぎに行こう！"
 	done
 
 Route19Fisher2Text:
-	text "不曉得搬完這堆石頭"
-	line "還要多久呢…"
+	text "岩を全部どかすのに"
+	line "まだかかるなあ…"
 	done
 
 Route19Fisher2Text_RocksCleared:
-	text "道路工程完工了。"
-	line "現在又可以釣魚囉。"
+	text "工事が終わったぞ。"
+	line "また釣りができるな。"
 	done
 
 Route19SignText:
-	text "１９號道路"
+	text "19ばんすいどう"
 
-	para "淺紅市－雙子島"
+	para "セキチク—ふたごじま"
 	done
 
 CarefulSwimmingSignText:
-	text "游泳前往雙子島時"
-	line "請務必小心安全。"
+	text "ふたご島へ泳ぐ際は"
+	line "ご注意ください。"
 
-	para "淺紅市警署"
+	para "セキチク警察"
 	done
 
 Route19_MapEvents:

@@ -1,10 +1,10 @@
-	db "蘑菇@" ; species name
+	db "きのこ@" ; species name
 	dw 3, 54 ; height (dm), weight (hg)
 
-	db   "生長在這種寶可夢"
-	next "背上的冬蟲夏草，"
-	next "會操控著寄主去"
+	db   "背中に生えている"
+	next "冬虫夏草が体を操り、"
+	next "大きな木の幹から"
 
-	page "從大樹的樹幹裡"
-	next "吸取樹汁來當作"
-	next "自己的養分。@"
+	page "樹液を吸わせて"
+	next "自分の栄養として"
+	next "吸収している。@"

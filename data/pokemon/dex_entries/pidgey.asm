@@ -1,10 +1,10 @@
-	db "小鳥@" ; species name
+	db "ことり@" ; species name
 	dw 3, 18 ; height (dm), weight (hg)
 
-	db   "會在草叢裡急速拍動"
-	next "翅膀，揚起沙塵，"
-	next "把蟲類獵物趕出來。"
+	db   "草むらで羽ばたいて"
+	next "砂ぼこりを起こし、"
+	next "虫の獲物を追い出す。"
 
-	page "個性溫和，不太喜歡"
-	next "戰鬥，但絕不會允許"
-	next "任何人侵犯其領地。@"
+	page "穏やかで戦いを好まぬ"
+	next "が、縄張りだけは"
+	next "絶対に守ろうとする。@"

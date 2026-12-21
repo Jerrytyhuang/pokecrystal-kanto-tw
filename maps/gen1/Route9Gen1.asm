@@ -60,153 +60,153 @@ Route9G1TM30:
 	itemball TM_THUNDER
 
 TrainerRoute9G1PicnickerASeenText:
-	text "你帶著寶可夢嘛！"
-	line "你逃不掉了！"
+	text "ポケモンつれてるわね！"
+	line "にがさないわよ！"
 	done
 
 TrainerRoute9G1PicnickerABeatenText:
-	text "你"
-	line "騙了我！"
+	text "だまされた"
+	line "わ！"
 	done
 
 TrainerRoute9G1PicnickerAAfterText:
-	text "要通過前面那條漆黑"
-	line "的隧道，"
-	cont "得要有光才行。"
+	text "このさきの　くらい"
+	line "トンネルを　とおるには"
+	cont "ひかりが　ひつようよ。"
 	done
 
 TrainerRoute9G1YoungsterAJSeenText:
-	text "我的目標是成為"
-	line "最強的訓練家！"
+	text "最強のトレーナーを"
+	line "めざしてるんだ！"
 	done
 
 TrainerRoute9G1YoungsterAJBeatenText:
-	text "我的"
-	line "穿山鼠輸了？"
+	text "ぼくの"
+	line "サンドが　まけた？"
 	done
 
 TrainerRoute9G1YoungsterAJAfterText:
-	text "我要和穿山鼠"
-	line "重新挑戰百連勝。"
+	text "サンドと　また"
+	line "100連勝にいどむぞ。"
 	done
 
 TrainerRoute9G1CamperSeenText:
-	text "我要穿過岩山隧道"
-	line "去紫苑鎮……"
+	text "イワヤマトンネルぬけて"
+	line "シオンへいくんだ……"
 	done
 
 TrainerRoute9G1CamperBeatenText:
-	text "比不上"
-	line "你啊！"
+	text "あなたには"
+	line "かなわないわ！"
 	done
 
 TrainerRoute9G1CamperAfterText:
-	text "你也要去岩山隧道嗎"
+	text "イワヤマトンネルいく？"
 	line "？"
 	done
 
 TrainerRoute9G1PicnickerBSeenText:
-	text "你敢小看我"
-	line "試試看！"
+	text "なめてると"
+	line "いたいめ　みるぞ！"
 	done
 
 TrainerRoute9G1PicnickerBBeatenText:
-	text "不！"
-	line "你太強了！"
+	text "うそだろ！"
+	line "つよすぎる！"
 	done
 
 TrainerRoute9G1PicnickerBAfterText:
-	text "你顯然很有天分！"
-	line "祝你好運！"
+	text "さいのうがあるんだな！"
+	line "がんばってくれよ！"
 	done
 
 TrainerRoute9G1HikerASeenText:
-	text "哇哈哈！"
-	line "太好了！我正無聊呢"
+	text "ワハハハ！"
+	line "ちょうどヒマだったんだ"
 	cont "！"
 	done
 
 TrainerRoute9G1HikerABeatenText:
-	text "儘管放馬過來！"
-	para "啊，等等，我的寶可"
-	line "夢"
-	cont "都倒下了！"
+	text "かかってこいよ！"
+	para "あ、ちょっとまって"
+	line "ポケモンが"
+	cont "みんな　たおれてた！"
 	done
 
 TrainerRoute9G1HikerAAfterText:
-	text "你剛才敢跟我對打，"
-	line "真有膽量啊！"
+	text "オレと勝負するとは"
+	line "いい　どきょうだな！"
 	done
 
 TrainerRoute9G1HikerBSeenText:
-	text "哈哈哈！"
-	line "你這小鬼挺強悍的嘛"
+	text "ハハハ！"
+	line "タフな　ボウズだな！"
 	cont "！"
 	done
 
 TrainerRoute9G1HikerBBeatenText:
-	text "這是"
-	line "怎麼回事？"
+	text "いったい"
+	line "どうしたんだ？"
 	done
 
 TrainerRoute9G1HikerBAfterText:
-	text "哈哈哈！"
-	line "小孩子就該強悍！"
+	text "ハハハ！"
+	line "子供はタフがなにより！"
 	done
 
 TrainerRoute9G1BugCatcherASeenText:
-	text "我每天早起，"
-	line "從蛹開始培育寶可夢"
+	text "まいにち　はやおきして"
+	line "サナギから育てたんだ！"
 	cont "！"
 	done
 
 TrainerRoute9G1BugCatcherABeatenText:
-	text "什麼？"
-	para "完全是"
-	line "白費功夫！"
+	text "なんだって？"
+	para "まったく"
+	line "むだだったのか！"
 	done
 
 TrainerRoute9G1BugCatcherAAfterText:
-	text "想變強的話，"
-	line "光收集蟲子是不夠的"
+	text "強くなるにはむしだけ"
+	line "あつめてちゃだめだな！"
 	cont "……"
 	done
 
 TrainerRoute9G1HikerCSeenText:
-	text "哈哈哈哈！"
-	line "來吧，小子！"
+	text "ハハハハ！"
+	line "こいよ、ボウズ！"
 	done
 
 TrainerRoute9G1HikerCBeatenText:
-	text "哈哈哈哈！"
-	line "你贏得光明正大！"
+	text "ハハハハ！"
+	line "正々堂々まけた！"
 	done
 
 TrainerRoute9G1HikerCAfterText:
-	text "哈哈哈哈！"
-	line "我們豪爽的漢子"
-	cont "總是開懷大笑！"
+	text "ハハハハ！"
+	line "ごうかいな　おとこは"
+	cont "いつも　わらうのさ！"
 	done
 
 TrainerRoute9G1BugCatcherBSeenText:
-	text "去吧，我的超級"
-	line "蟲寶可夢！"
+	text "ゆけ！　ぼくの"
+	line "スーパーむしポケモン！"
 	done
 
 TrainerRoute9G1BugCatcherBBeatenText:
-	text "我的"
-	line "蟲子們……"
+	text "ぼくの"
+	line "むしたちが……"
 	done
 
 TrainerRoute9G1BugCatcherBAfterText:
-	text "你不喜歡蟲寶可夢？"
-	line "那可真是蟲蟲危機啊"
+	text "むしポケモン　きらい？"
+	line "それは大もんだいだ！"
 	cont "！"
 	done
 
 Route9G1SignText:
-	text "９號道路"
-	line "華藍市－岩山隧道"
+	text "9ばんどうろ"
+	line "ハナダシティ－イワヤマ"
 	done
 Route9Gen1_MapEvents:
 	db 0, 0 ; filler

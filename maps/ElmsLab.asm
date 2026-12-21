@@ -398,70 +398,70 @@ ElmsLab_EthanLeavesMovement:
 	step_end
 
 EthanLabIntroText:
-	text "響：空木博士，"
-	line "我來了！"
-	para "喔！這位就是"
-	line "從關都來的"
-	cont "<PLAY_G>嗎？"
-	para "我叫響，也是來"
-	line "領取第一隻"
-	cont "寶可夢的！"
+	text "ヒビキ「ウツギ博士、"
+	line "きたよ！"
+	para "おっ！きみが"
+	line "カントーからきた"
+	cont "<PLAY_G>かな？"
+	para "ぼくはヒビキ。"
+	line "さいしょのポケモンを"
+	cont "もらいにきたんだ！"
 	done
 
 ElmWelcomeEthanText:
-	text "空木：哦！響，"
-	line "你來得正好！"
-	para "桌上還有兩隻"
-	line "寶可夢，"
-	cont "你也選一隻吧！"
+	text "ウツギ「おお！ヒビキ"
+	line "いいところにきたな！"
+	para "テーブルにあと２ひき"
+	line "いるから"
+	cont "すきなのをえらべ！"
 	done
 
 EthanPicksCyndaquilText:
-	text "響：那我就選"
-	line "這隻火屬性的"
-	cont "火球鼠了！"
+	text "ヒビキ「じゃあぼくは"
+	line "ほのおタイプの"
+	cont "ヒノアラシにするよ！"
 	done
 
 EthanPicksTotodileText:
-	text "響：那我就選"
-	line "這隻水屬性的"
-	cont "小鋸鱷了！"
+	text "ヒビキ「じゃあぼくは"
+	line "みずタイプの"
+	cont "ワニノコにするよ！"
 	done
 
 EthanPicksChikoritaText:
-	text "響：那我就選"
-	line "這隻草屬性的"
-	cont "菊草葉了！"
+	text "ヒビキ「じゃあぼくは"
+	line "くさタイプの"
+	cont "チコリータにするよ！"
 	done
 
 EthanChallengeText:
-	text "響：<PLAY_G>，"
-	line "既然拿到了夥伴，"
-	cont "就來一場對戰吧！"
-	para "我想看看關都"
-	line "冠軍的實力！"
+	text "ヒビキ「<PLAY_G>、"
+	line "さっそくポケモンを"
+	cont "しょうぶしようよ！"
+	para "カントーチャンピオン"
+	line "の力、みたいんだ！"
 	done
 
 EthanLabWinText:
-	text "響：哇！不愧是"
-	line "關都的冠軍，"
-	cont "果然好強啊！"
+	text "ヒビキ「わあ！さすが"
+	line "カントーチャンピオン"
+	cont "やっぱりつよいなあ！"
 	done
 
 EthanLabLossText:
-	text "響：太好了！"
-	line "我們的第一次對戰"
-	cont "贏下來了！"
+	text "ヒビキ「やったー！"
+	line "はじめてのしょうぶ"
+	cont "かったぞ！"
 	done
 
 EthanAfterBattleText:
-	text "響：跟你對戰"
-	line "真是太熱血了！"
-	para "我也要帶著這隻"
-	line "夥伴去挑戰城都的"
-	cont "道館了！"
-	para "我們在城都的"
-	line "某處再見吧！"
+	text "ヒビキ「きみとの"
+	line "しょうぶはあついね！"
+	para "ぼくもこのこを"
+	line "つれてジョウトのジム"
+	cont "にちょうせんするよ！"
+	para "またジョウトの"
+	line "どこであおうね！"
 	done
 
 ElmDirectionsScript:
@@ -506,7 +506,7 @@ ElmDirectionsScript:
 	end
 
 ElmsLabPokegearName:
-	db "寶可夢裝置@"
+	db "ポケギア@"
 
 ElmsLabReceiveItemStd:
 	jumpstd ReceiveItemScript
@@ -959,523 +959,523 @@ AfterChikoritaMovement:
 	step_end
 
 ElmText_Intro:
-	text "空木：<PLAY_G>！"
-	line "你終於來了！"
-	para "大木博士跟我說過"
-	line "你的事了。"
-	cont "關都的冠軍，"
-	cont "真是了不起！"
-	para "其實我有件事"
-	line "想拜託你。"
-	para "我現在正在進行"
-	line "新的寶可夢研究，"
-	cont "不知道你"
-	cont "願不願意幫忙？"
-	para "是這樣的……"
-	para "我正在寫一篇"
-	line "要在研討會上"
-	cont "發表的論文。"
-	para "可是有些地方"
-	line "我還不是"
-	cont "很明白。"
-	para "所以！"
-	para "我想請你培育"
-	line "一隻我最近"
-	cont "捕捉到的寶可夢。"
+	text "ウツギ「<PLAY_G>！"
+	line "まってたよ！"
+	para "オーキド博士から"
+	line "きみのことは"
+	cont "きいてるよ。"
+	cont "カントーチャンピオン"
+	para "とはすごいな！"
+	line "じつはきみに"
+	para "たのみがあるんだ。"
+	line "あたらしいポケモンの"
+	cont "けんきゅうをしてて"
+	cont "てつだって"
+	para "もらえないかな？"
+	para "じつは……"
+	line "学会ではっぴょうする"
+	cont "ろんぶんを"
+	para "かいているんだ。"
+	line "でもまだ"
+	cont "わからないことが"
+	para "たくさんあってね。"
+	para "そこで！"
+	line "最近ぼくがつかまえた"
+	cont "ポケモンを"
 	done
 
 ElmText_PokegearFromOak:
-	text "對了，大木博士"
-	line "也託我把這個"
-	cont "交給你。"
-	para "在城都旅行的話，"
-	line "一定用得到！"
+	text "そだててほしいんだ。"
+	line "そうだ、オーキド博士"
+	cont "からこれをわたすよう"
+	para "たのまれていたよ。"
+	line "ジョウトのたびで"
 	done
 
 ElmText_PokegearPhone:
-	text "寶可夢裝置"
-	line "也能當電話用。"
-	para "打開寶可夢裝置，"
-	line "選擇電話的圖示"
-	cont "就可以了。"
+	text "きっとやくだつよ！"
+	line "ポケギアは"
+	para "でんわにもなるんだ。"
+	line "ポケギアをひらいて"
+	cont "でんわのアイコンを"
 	done
 
 ElmText_Accepted:
-	text "謝謝你，<PLAY_G>！"
-	para "你真是幫了"
-	line "大忙了！"
+	text "えらべばいいよ。"
+	para "ありがとう<PLAY_G>！"
+	line "ほんとうに"
 	done
 
 ElmText_Refused:
-	text "可是……"
-	line "拜託你，"
-	cont "我需要你的幫忙！"
+	text "たすかるよ！"
+	line "でも……"
+	cont "おねがいだ、"
 	done
 
 ElmText_ResearchAmbitions:
-	text "等我發表研究成果，"
-	line "一定能讓大家"
-	cont "更深入了解"
-	cont "寶可夢的許多謎團。"
-	para "你就拭目以待吧！"
+	text "きみの力が必要なんだ"
+	line "はっぴょうできれば"
+	cont "きっとポケモンの"
+	cont "なぞがもっと"
+	para "わかるようになる。"
 	done
 
 ElmText_GotAnEmail:
-	text "哦，嘿！"
-	line "我收到電子郵件了！"
+	text "たのしみにしててね！"
+	line "おっ！"
 	para "<……><……><……>"
-	line "嗯……嗯嗯……"
-	para "好……"
+	line "メールがきたぞ！"
+	para "ふむ……ふむふむ……"
 	done
 
 ElmText_MissionFromMrPokemon:
-	text "嘿，聽我說。"
-	para "我有個朋友"
-	line "叫寶可夢爺爺。"
-	para "他老是發現一些"
-	line "奇怪的東西，"
-	cont "然後大肆宣揚。"
-	para "總之，他剛剛"
-	line "寄信來說"
-	cont "這次是真的。"
-	para "雖然很有意思，"
-	line "可是我們正忙著"
-	cont "寶可夢的研究……"
-	para "等等！"
-	para "有了！"
+	text "よし……"
+	para "ねえ、きいてくれ。"
+	line "しりあいにポケモン"
+	para "じいさんがいるんだ。"
+	line "よくへんものを"
+	cont "みつけては"
+	para "おおさわぎするんだが"
+	line "さっきメールがきて"
+	cont "こんどはほんもの"
+	para "だっていうんだ。"
+	line "きになるんだけど"
+	cont "いまけんきゅうで"
+	para "いそがしくて……"
+	para "そうだ！"
 	para "<PLAY_G>，"
-	line "你能代替我們"
-	cont "去一趟嗎？"
+	line "いいことおもいついた"
+	cont "かわりにいってきて"
 	done
 
 ElmText_ChooseAPokemon:
-	text "我想請你從這些"
-	line "精靈球裡的寶可夢"
-	cont "之中選一隻來培育。"
-	para "你會成為那隻"
-	line "寶可夢的第一個"
-	cont "夥伴，<PLAY_G>！"
-	para "來吧，選一隻！"
+	text "くれないかな？"
+	line "そこのボールから"
+	cont "１ぴきえらんで"
+	para "そだててほしいんだ。"
+	line "<PLAY_G>がそのこの"
+	cont "さいしょのパートナー"
+	para "になるんだぞ！"
 	done
 
 ElmText_LetYourMonBattleIt:
-	text "如果遇到"
-	line "野生寶可夢，"
-	cont "就讓你的寶可夢"
-	cont "去對戰吧！"
+	text "さあ、えらんで！"
+	line "やせいのポケモンが"
+	cont "でたらそのポケモンで"
+	cont "たたかえばいいよ！"
 	done
 
 LabWhereGoingText:
-	text "空木：等一下！"
-	line "你要去哪裡？"
+	text "ウツギ「ちょっと！"
+	line "どこにいくんだい？"
 	done
 
 TakeCyndaquilText:
-	text "空木：你要選"
-	line "火屬性的寶可夢"
-	cont "火球鼠嗎？"
+	text "ウツギ「ほのおタイプ"
+	line "のヒノアラシに"
+	cont "するんだね？"
 	done
 
 TakeTotodileText:
-	text "空木：你想要"
-	line "水屬性的寶可夢"
-	cont "小鋸鱷嗎？"
+	text "ウツギ「みずタイプの"
+	line "ワニノコに"
+	cont "するんだね？"
 	done
 
 TakeChikoritaText:
-	text "空木：你喜歡"
-	line "草屬性的寶可夢"
-	cont "菊草葉嗎？"
+	text "ウツギ「くさタイプの"
+	line "チコリータに"
+	cont "するんだね？"
 	done
 
 DidntChooseStarterText:
-	text "空木：好好考慮"
-	line "清楚吧。"
-	para "夥伴可是很重要的。"
+	text "ウツギ「よくかんがえ"
+	line "てきめるんだよ。"
+	para "パートナーは大事だ。"
 	done
 
 ChoseStarterText:
-	text "空木：我也覺得"
-	line "那是很棒的寶可夢！"
+	text "ウツギ「ぼくもとても"
+	line "いいポケモンだと"
 	done
 
 ReceivedStarterText:
-	text "<PLAYER>得到了"
+	text "おもうよ！"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ElmDirectionsText1:
-	text "寶可夢爺爺"
-	line "住在隔壁城市"
-	cont "吉花市再過去"
-	cont "一點的地方。"
-	para "幾乎是一路"
-	line "直走就到了，"
-	cont "你不會錯過的。"
-	para "不過為了以防萬一，"
-	line "我把我的電話號碼"
-	cont "給你。"
-	cont "有什麼事就"
-	cont "打給我吧！"
+	text "<PLAYER>はもらった！"
+	line "ポケモンじいさんは"
+	cont "となりのヨシノの"
+	cont "すこしさきに"
+	para "すんでいるよ。"
+	line "ほぼまっすぐだから"
+	cont "すぐわかるよ。"
+	para "ねんのため"
+	line "でんわばんごうを"
+	cont "おしえておくよ。"
+	cont "なにかあったら"
+	cont "でんわしてね！"
 	done
 
 ElmDirectionsText2:
-	text "如果你的寶可夢"
-	line "受傷了，就用這台"
-	cont "機器治療吧。"
-	para "隨時都可以"
-	line "使用喔。"
+	text "ポケモンがつかれたら"
+	line "このマシンで"
+	cont "かいふくしてね。"
+	para "いつでも"
+	line "つかっていいよ。"
 	done
 
 ElmDirectionsText3:
 	text "<PLAY_G>，"
-	line "就拜託你了！"
+	line "たのんだよ！"
 	done
 
 GotElmsNumberText:
-	text "<PLAYER>登記了"
-	line "空木博士的"
-	cont "電話號碼。"
+	text "<PLAYER>は"
+	line "ウツギ博士のでんわ"
+	cont "ばんごうをとうろく。"
 	done
 
 ElmDescribesMrPokemonText:
-	text "寶可夢爺爺到處跑，"
-	line "找到很多稀奇的東西"
+	text "ポケモンじいさんは"
+	line "へんなものばかり"
 	cont "。"
-	para "可惜那些東西"
-	line "只是稀奇，"
-	cont "不太有用……"
+	para "みつけてくるが"
+	line "めずらしいだけで"
+	cont "あまりやくには"
 	done
 
 ElmPokeBallText:
-	text "裡面裝著空木博士"
-	line "捕捉到的寶可夢。"
+	text "たたないんだ……"
+	line "ウツギ博士がつかまえ"
 	done
 
 ElmsLabHealingMachineText1:
-	text "這是做什麼用的呢？"
+	text "たポケモンだ。"
 	done
 
 ElmsLabHealingMachineText2:
-	text "要治療你的"
-	line "寶可夢嗎？"
+	text "なんにつかうのかな？"
+	line "ポケモンを"
 	done
 
 ElmAfterTheftText1:
-	text "空木：<PLAY_G>，"
-	line "大事不好了……"
-	para "喔，對了，寶可夢"
-	line "爺爺的大發現"
-	cont "是什麼呢？"
+	text "かいふくするかい？"
+	line "ウツギ「<PLAY_G>、"
+	para "たいへんなんだ……"
+	line "あっ、そうだ！"
+	cont "じいさんのはっけんは"
 	done
 
 ElmAfterTheftText2:
-	text "<PLAYER>把神秘蛋"
-	line "交給了空木博士。"
+	text "なんだったんだい？"
+	line "<PLAYER>はタマゴを"
 	done
 
 ElmAfterTheftText3:
-	text "空木：這個？"
+	text "ウツギ博士にわたした"
 	done
 
 ElmAfterTheftText4:
-	text "不過……"
-	line "這是寶可夢的蛋嗎？"
-	para "如果是的話，"
-	line "那可是個"
-	cont "大發現啊！"
+	text "ウツギ「これは？"
+	line "でも……"
+	para "ポケモンのタマゴか？"
+	line "そうだとすれば"
+	cont "これはすごい"
 	done
 
 ElmAfterTheftText5:
-	text "空木：什麼？！"
-	para "大木博士幫你把"
-	line "寶可夢圖鑑"
-	cont "升級了？"
+	text "大発見だぞ！"
+	para "ウツギ「なにっ？！"
+	line "オーキド博士が"
+	cont "ずかんを"
 	para "<PLAY_G>，"
-	line "是真的嗎？"
-	cont "太、太厲害了！"
-	para "他看人的眼光"
-	line "一向很準。"
-	para "不愧是關都的冠軍。"
-	para "你和寶可夢"
-	line "也相處得很好呢。"
-	para "要不要也挑戰"
-	line "城都的寶可夢道館？"
-	para "最近的道館"
-	line "在桔梗市。"
+	line "パワーアップしたって"
+	cont "ほんとうかい？"
+	para "す、すごいなあ！"
+	line "さすがひとをみるめ"
+	para "があるね。"
+	para "さすがチャンピオンだ"
+	line "ポケモンとも"
+	para "なかよさそうだね。"
+	line "ジョウトのジムにも"
+	para "ちょうせんしないかい"
+	line "ちかくのジムは"
 	done
 
 ElmAfterTheftText6:
 	text "……<PLAY_G>。"
-	para "城都冠軍之路"
-	line "也會是一段"
-	cont "漫長的旅程。"
-	para "出發前好好"
-	line "做準備吧。"
+	para "キキョウシティだよ。"
+	line "ジョウトのみちのりも"
+	cont "ながくなるだろう。"
+	para "しっかりじゅんびして"
+	line "いくんだよ。"
 	done
 
 ElmStudyingEggText:
-	text "空木：別放棄！"
-	line "我一查到那顆蛋"
-	cont "的事就打給你！"
+	text "ウツギ「あきらめるな"
+	line "タマゴのことが"
+	cont "わかったらでんわする"
 	done
 
 ElmAideHasEggText:
-	text "空木：<PLAY_G>？"
-	line "你沒遇到"
-	cont "我的助手嗎？"
-	para "他應該帶著蛋"
-	line "在桔梗市的"
-	cont "寶可夢中心"
-	cont "等你才對。"
-	para "你們大概"
-	line "剛好錯過了。"
-	cont "去那裡找他吧。"
+	text "ウツギ「<PLAY_G>？"
+	line "じょしゅには"
+	cont "あえたかい？"
+	para "タマゴをもって"
+	line "キキョウの"
+	cont "ポケモンセンターに"
+	cont "いるはずなんだが。"
+	para "すれちがったのかな。"
+	line "いってみてくれ。"
+	cont "ウツギ「やあ、タマゴ"
 	done
 
 ElmWaitingEggHatchText:
-	text "空木：嘿，那顆蛋"
-	line "有沒有什麼變化？"
+	text "になにかへんかは？"
+	line "タマゴがもう"
 	done
 
 ElmThoughtEggHatchedText:
 	text "<PLAY_G>？"
-	line "我以為蛋已經"
-	cont "孵化了。"
-	para "寶可夢在哪裡呢？"
+	line "かえったと"
+	cont "おもってたよ。"
+	para "ポケモンはどこだい？"
 	done
 
 ShowElmTogepiText1:
-	text "空木：<PLAY_G>，"
-	line "你看起來很有精神！"
+	text "ウツギ「<PLAY_G>、"
+	line "げんきそうだね！"
 	done
 
 ShowElmTogepiText2:
-	text "什麼？"
-	line "那隻寶可夢？！"
+	text "なに？"
+	line "そのポケモン？！"
 	done
 
 ShowElmTogepiText3:
-	text "蛋孵化了！"
-	line "原來寶可夢"
-	cont "是從蛋裡出生的……"
-	para "不，或許不是"
-	line "所有寶可夢都這樣。"
-	para "哇，還有好多"
-	line "需要研究的事呢。"
+	text "タマゴがかえったのか"
+	line "ポケモンはタマゴから"
+	cont "うまれるんだ……"
+	para "いや、ぜんぶじゃ"
+	line "ないかもしれない。"
+	para "まだまだけんきゅう"
+	line "することがあるなあ。"
 	done
 
 ElmGiveEverstoneText1:
-	text "謝謝你，<PLAY_G>！"
-	line "多虧了你，"
-	cont "寶可夢的謎團"
-	cont "又解開了一些！"
-	para "這個送你，"
-	line "當作我們的謝禮。"
+	text "ありがとう<PLAY_G>！"
+	line "きみのおかげで"
+	cont "ポケモンのなぞが"
+	cont "すこしとけたよ！"
+	para "これをおれいに"
+	line "うけとってくれ。"
 	done
 
 ElmGiveEverstoneText2:
-	text "那是不變之石。"
-	para "有些寶可夢"
-	line "成長到一定等級"
-	cont "就會進化。"
-	para "攜帶不變之石的"
-	line "寶可夢不會進化。"
-	para "就給你不想讓牠"
-	line "進化的寶可夢"
-	cont "攜帶吧。"
+	text "かわらずのいしだ。"
+	para "ポケモンはレベルが"
+	line "あがるとしんかする"
+	cont "ものもいる。"
+	para "かわらずのいしを"
+	line "もたせると"
+	para "しんかしないんだ。"
+	line "しんかさせたくない"
+	cont "ポケモンにもたせて"
 	done
 
 ElmText_CallYou:
-	text "空木：<PLAY_G>，"
-	line "有什麼事的話"
-	cont "我會打給你。"
+	text "あげるといいよ。"
+	line "ウツギ「<PLAY_G>、"
+	cont "なにかあったら"
 	done
 
 AideText_AfterTheft:
-	text "……唉……"
-	line "那隻被偷走的"
-	cont "寶可夢……"
-	para "不知道牠"
-	line "現在怎麼樣了。"
-	para "聽說被壞人養大的"
-	line "寶可夢也會變壞。"
+	text "でんわするからね。"
+	line "……はあ……"
+	cont "ぬすまれた"
+	para "ポケモン……"
+	line "いまどうしている"
+	para "んだろう。"
+	line "わるいひとにそだて"
 	done
 
 ElmGiveMasterBallText1:
-	text "空木：嗨，<PLAY_G>"
+	text "られるとわるくなる。"
 	line "！"
-	cont "多虧了你，我的"
-	cont "研究進行得很順利！"
-	para "這個送你，"
-	line "當作我的謝禮。"
+	cont "ウツギ「<PLAY_G>、"
+	cont "おかげでけんきゅうが"
+	para "どんどんすすむよ！"
+	line "これをおれいに"
 	done
 
 ElmGiveMasterBallText2:
-	text "大師球是"
-	line "最棒的球！"
-	para "是終極的球！"
-	line "不管什麼寶可夢"
-	cont "都一定抓得到。"
-	para "只有受到認可的"
-	line "寶可夢研究者"
-	cont "才能拿到。"
-	para "我想你一定比我"
-	line "更能善用它，"
+	text "うけとってくれ。"
+	line "マスターボールは"
+	para "さいこうのボールだ！"
+	line "きゅうきょくのボール"
+	cont "どんなポケモンも"
+	para "かならずつかまるぞ。"
+	line "みとめられた"
+	cont "けんきゅうしゃしか"
+	para "もてないんだ。"
+	line "ぼくよりきみのほうが"
 	cont "<PLAY_G>！"
 	done
 
 ElmGiveTicketText1:
-	text "空木：<PLAY_G>！"
-	line "你來了！"
-	para "我打電話給你，"
-	line "是因為有東西"
-	cont "要給你。"
-	para "你看！"
-	line "是船票。"
-	para "這樣你就能"
-	line "搭船回關都了。"
+	text "うまくつかえるだろう"
+	line "ウツギ「<PLAY_G>！"
+	para "きてくれたか！"
+	line "でんわしたのは"
+	cont "わたしたいものが"
+	para "あったからなんだ。"
+	line "ほら！"
+	para "ふねのチケットだ。"
+	line "これでカントーへ"
 	done
 
 ElmGiveTicketText2:
-	text "船從淺蔥市出發。"
-	para "不過你應該"
-	line "早就知道了吧，"
+	text "かえれるよ。"
+	para "ふねはアサギからだ。"
+	line "まあきみなら"
 	cont "<PLAY_G>。"
-	para "畢竟你已經帶著"
-	line "寶可夢走遍了"
-	cont "各地。"
-	para "幫我向關都的"
-	line "大木博士問好！"
+	para "もうしってる"
+	line "だろうけど、"
+	cont "ポケモンといろいろ"
+	para "たびしてきた"
+	line "からな。"
 	done
 
 ElmsLabMonEggText: ; unreferenced
-	text "這是空木博士"
-	line "正在研究的"
-	cont "寶可夢蛋。"
+	text "カントーのオーキド"
+	line "博士によろしくな！"
+	cont "ウツギ博士が"
 	done
 
 AideText_GiveYouPotion:
 	text "<PLAY_G>，"
-	line "這個給你，"
-	cont "跑腿時用吧。"
+	line "けんきゅうしている"
+	cont "タマゴだ。"
 	done
 
 AideText_AlwaysBusy:
-	text "這裡只有我們兩個，"
-	line "所以總是很忙。"
+	text "これをもって"
+	line "いってくれ。"
 	done
 
 AideText_TheftTestimony:
-	text "外面突然傳來"
-	line "很大的聲響……"
-	para "我們去看的時候，"
-	line "有人偷走了"
-	cont "一隻寶可夢。"
-	para "真不敢相信"
-	line "會有人做這種事！"
-	para "……唉……"
-	line "那隻被偷走的"
-	cont "寶可夢……"
-	para "不知道牠"
-	line "現在怎麼樣了。"
-	para "聽說被壞人養大的"
-	line "寶可夢也會變壞。"
+	text "ふたりきりだから"
+	line "いつもいそがしいよ。"
+	para "そとで大きなおとが"
+	line "したんだ……"
+	cont "みにいったら"
+	para "だれかがポケモンを"
+	line "ぬすんでいたんだ。"
+	para "そんなひどいことを"
+	line "するひとがいるなんて"
+	cont "……はあ……"
+	para "ぬすまれた"
+	line "ポケモン……"
+	para "いまどうしている"
+	line "んだろう。"
 	done
 
 AideText_GiveYouBalls:
 	text "<PLAY_G>！"
-	para "收集城都的圖鑑時"
-	line "用這些吧！"
+	para "わるいひとにそだて"
+	line "られるとわるくなる。"
 	done
 
 AideText_ExplainBalls:
-	text "要增加圖鑑的資料，"
-	line "就得捕捉寶可夢。"
-	para "對野生寶可夢"
-	line "丟精靈球"
-	cont "就能抓到牠們。"
+	text "ジョウトのずかんを"
+	line "あつめるときつかえ！"
+	para "ずかんをうめるには"
+	line "ポケモンをつかまえろ"
+	cont "やせいのポケモンに"
 	done
 
 ElmsLabOfficerText1:
-	text "我聽說這裡有"
-	line "寶可夢被偷了……"
-	para "我剛向空木博士"
-	line "問了一些情況。"
-	para "聽說犯人是個"
-	line "留著紅色長髮的"
-	cont "少年……"
-	para "什麼？"
-	para "你跟那樣的"
-	line "訓練家對戰過？"
-	para "你知道他的"
-	line "名字嗎？"
+	text "ボールをなげれば"
+	line "つかまるぞ。"
+	para "ポケモンがぬすまれた"
+	line "ときいたんだ……"
+	para "いまウツギ博士から"
+	line "じじょうをきいたよ。"
+	cont "はんにんはあかい"
+	para "ながいかみの"
+	para "しょうねんだって……"
+	line "なに？"
+	para "そんなトレーナーと"
+	line "たたかったのか？"
 	done
 
 ElmsLabOfficerText2:
-	text "……阿銀？"
-	para "好，我記下了！"
-	line "他叫阿銀啊。"
-	para "謝謝你協助調查！"
+	text "なまえを"
+	para "しってるかい？"
+	line "……シルバーか？"
+	para "よし、おぼえた！"
 	done
 
 ElmsLabWindowText1:
-	text "窗戶開著。"
-	para "舒服的微風"
-	line "吹了進來。"
+	text "シルバーだな。"
+	para "きょうりょく感謝だ！"
+	line "まどがあいている。"
 	done
 
 ElmsLabWindowText2:
-	text "他是從這裡"
-	line "闖進來的！"
+	text "きもちのいいかぜが"
+	line "はいってくる。"
 	done
 
 ElmsLabTravelTip1Text:
-	text "<PLAYER>打開了一本"
-	line "書。"
-	para "旅行小祕訣1："
-	para "按ＳＴＡＲＴ鍵"
-	line "可以打開選單。"
+	text "ここから"
+	line "しのびこんだのか！"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ１："
 	done
 
 ElmsLabTravelTip2Text:
-	text "<PLAYER>打開了一本"
-	line "書。"
-	para "旅行小祕訣2："
-	para "用記錄功能"
-	line "保存你的旅程！"
+	text "スタートボタンで"
+	line "メニューがひらく。"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ２："
 	done
 
 ElmsLabTravelTip3Text:
-	text "<PLAYER>打開了一本"
-	line "書。"
-	para "旅行小祕訣3："
-	para "打開背包後"
-	line "按ＳＥＬＥＣＴ鍵"
-	cont "可以移動道具。"
+	text "レポートで"
+	line "きろくのこそう！"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ３："
+	cont "バッグでセレクト"
 	done
 
 ElmsLabTravelTip4Text:
-	text "<PLAYER>打開了一本"
-	line "書。"
-	para "旅行小祕訣4："
-	para "查看寶可夢的招式。"
-	line "按Ａ鍵可以"
-	cont "調換招式順序。"
+	text "おすとどうぐを"
+	line "いれかえられる。"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ４："
+	cont "ワザをみるとき"
 	done
 
 ElmsLabTrashcanText:
-	text "裡面有空木博士"
-	line "吃完的零食包裝……"
+	text "Ａボタンで"
+	line "ならびかえられる。"
 	done
 
 ElmsLabPCText:
-	text "關於寶可夢進化的"
-	line "觀察報告"
-	para "……螢幕上"
-	line "這麼寫著……"
+	text "ウツギ博士の"
+	line "おかしのごみだ……"
+	para "……と画面に"
+	line "かいてある……"
 	done
 
 ElmsLab_MapEvents:

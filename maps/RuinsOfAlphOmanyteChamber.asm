@@ -109,32 +109,32 @@ RuinsOfAlphOmanyteChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphOmanyteChamberWallPatternLeftText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "壁に不思議な"
+	line "模様が浮かんだ…"
 	done
 
 RuinsOfAlphOmanyteChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "アンノーン文字だ！"
 	done
 
 RuinsOfAlphOmanyteChamberWallPatternRightText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "壁に不思議な"
+	line "模様が浮かんだ…"
 	done
 
 RuinsOfAlphOmanyteChamberWallHoleText:
-	text "牆上有個大洞！"
+	text "壁に大きな穴が！"
 	done
 
 RuinsOfAlphOmanyteChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "古代ポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphOmanyteChamberDescriptionText:
-	text "這隻寶可夢會扭動"
-	line "十根觸手在海中"
-	cont "漂浮游動。"
+	text "10本の触手を"
+	line "くねらせて海を"
+	cont "漂っていたポケモン。"
 	done
 
 RuinsOfAlphOmanyteChamber_MapEvents:

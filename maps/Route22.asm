@@ -7,10 +7,10 @@ VictoryRoadEntranceSign:
 	jumptext VictoryRoadEntranceSignText
 
 VictoryRoadEntranceSignText:
-	text "寶可夢聯盟"
+	text "ポケモンリーグ"
 
-	para "冠軍之路"
-	line "入口"
+	para "チャンピオンロード"
+	line "いりぐち"
 	done
 
 Route22_MapEvents:

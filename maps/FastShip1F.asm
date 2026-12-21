@@ -206,68 +206,68 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToVermilion:
-	text "高速船水流號正在"
-	line "駛往枯葉市。"
+	text "高速船アクア号は"
+	line "クチバシティにむかいる"
 
-	para "靠岸時將會廣播"
-	line "通知您。"
+	para "とうちゃくしましたら"
+	line "おしらせいたします。"
 	done
 
 FastShip1FSailor1Text_ToOlivine:
-	text "高速船水流號正在"
-	line "駛往淺蔥市。"
+	text "高速船アクア号は"
+	line "アサギシティにむかいる"
 
-	para "靠岸時將會廣播"
-	line "通知您。"
+	para "とうちゃくしましたら"
+	line "おしらせいたします。"
 	done
 
 FastShip1FSailor2Text_FirstTime:
-	text "這間是您的船艙。"
+	text "こちらがキャビンです。"
 
-	para "如果寶可夢累了，"
-	line "在床上睡一覺"
-	cont "就能恢復體力喔。"
+	para "ポケモンがつかれたら"
+	line "ベッドでねむれば"
+	cont "げんきになりますよ。"
 	done
 
 FastShip1FSailor2Text:
-	text "這間是您的船艙。"
+	text "こちらがキャビンです。"
 
-	para "在床上小睡一下"
-	line "就能讓寶可夢恢復"
-	cont "體力。"
+	para "ベッドで一休みすれば"
+	line "ポケモンはぜんかいふく"
+	cont "しますよ。"
 
-	para "等您睡醒時，"
-	line "船就靠岸了。"
+	para "目がさめるころには"
+	line "ふねがついていますよ。"
 	done
 
 FastShip1FSailor3Text:
-	text "船上的乘客全都是"
-	line "訓練家呢。"
+	text "じょうきゃくはみんな"
+	line "トレーナーばかりです。"
 
-	para "大家都在船艙裡"
-	line "摩拳擦掌等著對戰"
-	cont "喔！"
+	para "へやの中でみんな"
+	line "うずうずしてまっている"
+	cont "よ！"
 	done
 
 FastShip1FGrandpaText:
-	text "哎呀！對不起，"
-	line "我太著急了！"
+	text "おっと、ごめんよ！"
+	line "あせってたんだ！"
 
-	para "我的孫女不見了！"
+	para "まごがいないんだよ！"
 
-	para "她還是個小女孩，"
-	line "如果你有看到她，"
-	cont "拜託告訴我一聲！"
+	para "ちいさなおんなのこさ。"
+	line "もしみかけたら"
+	cont "おしえてくれないか！"
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "高速船水流號已經"
-	line "抵達淺蔥市了。"
+	text "高速船アクア号は"
+	line "アサギシティに到着！"
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "高速船水流號已經"
-	line "抵達枯葉市了。"
+	text "高速船アクア号は"
+	line "クチバシティに到着！"
 	done
 
 FastShip1F_MapEvents:

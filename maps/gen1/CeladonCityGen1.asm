@@ -81,119 +81,119 @@ CeladonCityG1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 CeladonCityG1LittleGirlScriptText:
-	text "我的瓦斯彈"
-	line "是朋友送我的！"
-	para "我一直對牠很好，"
-	line "所以我們現在"
-	cont "相處得很融洽！"
+	text "あたしの ドガースは"
+	line "友達にもらったの！"
+	para "やさしく してたから"
+	line "いまは とっても"
+	cont "なかよし なんだ！"
 	done
 
 CeladonCityG1Gramps1ScriptText:
-	text "嘿嘿！這間道館"
-	line "真是太棒了！"
-	cont "裡面全都是女生！"
+	text "へへ！この ジムは"
+	line "さいこう だぜ！"
+	cont "中は女の子だらけだ！"
 	done
 
 CeladonCityG1GirlScriptText:
-	text "遊戲城會破壞"
-	line "我們城市的形象！"
+	text "ゲームコーナーは"
+	line "まちの いめーじを"
 	done
 
 CeladonCityG1Gramps2ScriptText:
-	text "唉！我在拉霸機上"
-	line "把錢全輸光了！"
-	para "早知道就該把代幣"
-	line "拿去換獎品的！"
+	text "ああ！スロットで"
+	line "おかねを ぜんぶ"
+	para "コインを けいひんに"
+	line "かえれば よかった！"
 	done
 
 CeladonCityG1FisherScriptText:
-	text "這是我信賴的夥伴"
-	line "蚊香泳士！"
-	para "牠是我用水之石"
-	line "讓蚊香君進化的！"
+	text "こいつは たよりになる"
+	line "ニョロボン だぜ！"
+	para "みずのいし で"
+	line "ニョロゾを進化した！"
 	done
 
 CeladonCityG1Rocket1ScriptText:
-	text "你在看什麼？"
+	text "なに みてんだよ？"
 	done
 
 CeladonCityG1Rocket2ScriptText:
-	text "別擋火箭隊的路！"
+	text "ロケット団の邪魔だ！"
 	done
 
 CeladonCityG1PoliwrathText:
-	text "蚊香泳士："
-	line "呱呱呱！"
+	text "ニョロボン："
+	line "グォォォッ！"
 	done
 
 CeladonCityG1GiftText:
-	text "你好啊！"
-	para "我常常看到你，"
-	line "卻一直沒機會"
-	cont "跟你說話！"
-	para "這是送你的禮物，"
-	line "謝謝你來看我！"
+	text "やあ こんにちは！"
+	para "よく みかける けど"
+	line "なかなか はなす"
+	cont "きかいが なかったね！"
+	para "これは プレゼントさ。"
+	line "来てくれてありがとう！"
 	done
 
 CeladonCityG1TM41Text:
-	text "學習器４１是"
-	line "雷電拳！"
-	para "用它來教你的"
-	line "寶可夢吧！"
+	text "わざマシン41 は"
+	line "かみなりパンチ だ！"
+	para "あなたの ポケモンに"
+	line "おぼえさせてね！"
 	done
 
 CeladonCityG1NoRoomText:
-	text "哎呀，你的包包"
-	line "已經裝滿了！"
+	text "あら もちものが"
+	line "いっぱい みたいね！"
 	done
 
 CeladonCityG1SignText:
-	text "玉虹市"
-	line "彩虹與夢想之城"
+	text "タマムシシティ"
+	line "にじいろ ゆめの まち"
 	done
 
 CeladonCityG1GymSignText:
-	text "玉虹市寶可夢道館"
-	line "館主：莉佳"
-	para "愛好自然的公主！"
+	text "タマムシ ポケモンジム"
+	line "リーダー：エリカ"
+	para "自然を愛するお姫様！"
 	done
 
 CeladonCityG1MansionSignText:
-	text "玉虹公寓"
+	text "タマムシマンション"
 	done
 
 CeladonCityG1DeptStoreSignText:
-	text "想要的東西"
-	line "都在玉虹百貨！"
+	text "ほしいものが なんでも"
+	line "タマムシデパート！"
 	done
 
 CeladonCityG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "能力防守能保護"
-	line "寶可夢，抵擋火、水"
-	cont "之類的特殊攻擊！"
-	para "請到玉虹百貨"
-	line "購買道具！"
+	text "トレーナーの ヒント"
+	para "エフェクトガードは"
+	line "ほのおや みずなどの"
+	cont "攻撃から守るぞ！"
+	para "タマムシデパートで"
+	line "どうぐを かおう！"
 	done
 
 CeladonCityG1PrizeSignText:
-	text "用代幣兌換獎品！"
-	line "獎品交換所"
+	text "コインと景品交換！"
+	line "けいひんこうかんじょ"
 	done
 
 CeladonCityG1GameCornerSignText:
-	text "火箭遊戲城"
-	line "大人的遊樂場！"
+	text "ロケットゲームコーナー"
+	line "おとなの あそびば！"
 	done
 
 CeladonCityG1TrainerTips1Text:
-	text "訓練家小提示"
-	para "命中強化能提高"
-	line "招式的命中率！"
-	para "要害攻擊能提高"
-	line "擊中要害的機率！"
-	para "請到玉虹百貨"
-	line "購買道具！"
+	text "トレーナーの ヒント"
+	para "ヨクアタールは わざの"
+	line "命中率を上げる！"
+	para "クリティカットは"
+	line "急所率を上げる！"
+	para "タマムシデパートで"
+	line "どうぐを かおう！"
 	done
 CeladonCityGen1_MapEvents:
 	db 0, 0 ; filler

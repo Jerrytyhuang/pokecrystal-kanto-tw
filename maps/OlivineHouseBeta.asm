@@ -25,13 +25,13 @@ OlivineHouseBetaBookshelf2:
 	jumpstd MagazineBookshelfScript
 
 OlivineHouseBetaTeacherText:
-	text "我的寶可夢生病時，"
-	line "圓朱市的藥師幫我"
-	cont "配了藥呢。"
+	text "ポケモンが病気のとき"
+	line "エンジュの薬屋さんが"
+	cont "薬を作ってくれたの。"
 	done
 
 OlivineHouseBetaRhydonText:
-	text "鑽角犀獸：吼哦！"
+	text "サイドン「グオオッ！」"
 	done
 
 OlivineHouseBeta_MapEvents:

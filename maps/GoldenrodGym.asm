@@ -183,159 +183,159 @@ BridgetWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "嗨！我是小茜！"
-	para "看大家都在玩寶可夢"
-	line "，我也跟著迷上了！"
-	para "寶可夢真的超可愛的"
+	text "やあ！私はアカネ！"
+	para "みんなポケモンやってる"
+	line "から私も始めたの！"
+	para "超カワイイよね！"
 	line "！"
-	para "你要跟我對戰嗎？先"
-	line "說好，我很強的喔！"
+	para "私と戦うの？"
+	line "強いんだからね！"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "嗚……"
-	para "……哇啊啊啊！你好過"
-	line "分！"
-	para "幹嘛那麼認真嘛！你"
-	line "這個……小氣鬼！"
+	text "うっ…"
+	para "…うわーん！"
+	line "ひどーい！"
+	para "本気出すなんて"
+	line "いじわるっ！"
 	done
 
 WhitneyYouMeanieText:
-	text "哇啊啊啊！"
-	para "哇啊啊啊！"
-	para "……吸鼻、嗚……你這個"
-	line "壞蛋！"
+	text "うわーん！"
+	para "うわーん！"
+	para "…ぐすん…"
+	line "ひどいよぉ！"
 	done
 
 WhitneyWhatDoYouWantText:
-	text "……吸鼻……"
-	para "什麼？你想要什麼？"
-	line "徽章嗎？"
-	para "啊，對喔，我忘了。"
-	line "標準徽章給你啦。"
+	text "…ぐすん…"
+	para "え？なに？"
+	line "バッジのこと？"
+	para "あ、忘れてた。"
+	line "レギュラーバッジよ。"
 	done
 
 PlayerReceivedPlainBadgeText:
-	text "<PLAYER>拿到了標準"
-	line "徽章！"
+	text "<PLAYER>は"
+	line "バッジを受け取った！"
 	done
 
 WhitneyPlainBadgeText:
-	text "有了標準徽章，寶可"
-	line "夢就能在對戰以外的"
-	cont "地方使用怪力了。"
-	para "而且寶可夢的速度也"
-	line "會提升喔！"
-	para "對了，這個也送給你"
-	line "吧！"
+	text "バッジがあれば"
+	line "戦闘の外でも"
+	cont "かいりきが使えるよ。"
+	para "それに素早さも"
+	line "アップするよ！"
+	para "そうだ、これも"
+	line "あげるね！"
 	done
 
 WhitneyAttractText:
-	text "這是「迷人」！能把寶"
-	line "可夢的魅力發揮到極"
-	cont "致。"
-	para "是不是超適合像我這"
-	line "樣的美少女呢？"
+	text "それはメロメロ！"
+	line "ポケモンの魅力を"
+	cont "引き出す技よ。"
+	para "私みたいな美少女に"
+	line "ピッタリでしょ？"
 	done
 
 WhitneyGoodCryText:
-	text "啊～痛快哭一場真舒"
-	line "服！"
-	para "記得再來找我玩喔！"
-	line "掰掰！"
+	text "ああ～泣いたら"
+	line "スッキリした！"
+	para "また遊びに来てね！"
+	line "バイバイ！"
 	done
 
 LassCarrieSeenText:
-	text "別被我家寶可夢可愛"
-	line "的外表騙了，牠們可"
-	cont "是很強的！"
+	text "かわいいからって"
+	line "油断しないで！"
+	cont "強いんだから！"
 	done
 
 LassCarrieBeatenText:
-	text "可惡……我還以為你很"
-	line "弱……"
+	text "くやしい…弱いって"
+	line "思ってたのに…"
 	done
 
 LassCarrieAfterBattleText:
-	text "我的寶可夢是不是也"
-	line "覺得我很可愛呢？"
+	text "私のポケモンも私を"
+	line "かわいいって思うかな"
 	done
 
 LassBridgetSeenText:
-	text "比起強大的寶可夢，"
-	line "我更喜歡可愛的寶可"
-	cont "夢！"
-	para "不過我的寶可夢又可"
-	line "愛又強喔！"
+	text "強いポケモンより"
+	line "かわいいポケモンが"
+	cont "好き！"
+	para "でもうちの子は"
+	line "かわいくて強いよ！"
 	done
 
 LassBridgetBeatenText:
-	text "啊，不要不要不要！"
+	text "いや、いやいや！"
 	done
 
 LassBridgetAfterBattleText:
-	text "我一直想打贏小茜，"
-	line "可是……好沮喪喔。"
-	para "沒關係！輸了的話，"
-	line "下次再更努力就好了"
+	text "アカネに勝ちたいのに"
+	line "…悔しいわ。"
+	para "大丈夫！負けたら"
+	line "また頑張ればいいの！"
 	cont "！"
 	done
 
 BridgetWhitneyCriesText:
-	text "糟糕，你把小茜弄哭"
-	line "了。"
-	para "沒關係啦，她等一下"
-	line "就會停了。她每次輸"
-	cont "掉都會哭。"
+	text "アカネを泣かせちゃ"
+	line "ったわね。"
+	para "大丈夫、すぐ泣き"
+	line "やむわ。負けると"
+	cont "いつも泣くの。"
 	done
 
 BeautyVictoriaSeenText:
-	text "喔，你真是個可愛的"
-	line "小訓練家！"
-	para "我很喜歡你，但我可"
-	line "不會手下留情喔！"
+	text "あらかわいい"
+	line "トレーナーね！"
+	para "気に入ったけど"
+	line "手加減しないわよ！"
 	done
 
 BeautyVictoriaBeatenText:
-	text "讓我看看……哎呀，已"
-	line "經結束了嗎？"
+	text "あれ、もう"
+	line "終わっちゃった？"
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "哇，能打贏我表示你"
-	line "真的很厲害！繼續加"
-	cont "油喔！"
+	text "私に勝つなんて"
+	line "本当に強いわね！"
+	cont "頑張ってね！"
 	done
 
 BeautySamanthaSeenText:
-	text "拿出你的真本事，不"
-	line "然我就把你打趴！"
+	text "本気を出さないと"
+	line "こてんぱんにするわ！"
 	done
 
 BeautySamanthaBeatenText:
-	text "不會吧！啊，喵喵，"
-	line "對不起！"
+	text "うそ！あ、ニャース"
+	line "ごめんね！"
 	done
 
 BeautySamanthaAfterBattleText:
-	text "我為了應付各種屬性"
-	line "，教了喵喵好多招式"
+	text "色々なタイプ用に"
+	line "技を覚えさせたの。"
 	cont "……"
 	done
 
 GoldenrodGymGuideText:
-	text "喲！未來的冠軍！"
-	para "這座道館都是使用一"
-	line "般屬性寶可夢的訓練"
-	cont "家。"
-	para "我建議你派格鬥屬性"
-	line "的寶可夢上場。"
+	text "よう未来の王者！"
+	para "このジムは全員"
+	line "ノーマルタイプの"
+	cont "使い手だぜ。"
+	para "かくとうタイプが"
+	line "オススメだぜ。"
 	done
 
 GoldenrodGymGuideWinText:
-	text "你贏了嗎？太棒了！"
-	line "我剛剛都在欣賞這裡"
-	cont "的小姐們呢。"
+	text "勝ったのか！すごい！"
+	line "オレはお姉さん達を"
+	cont "眺めてたぜ。"
 	done
 
 GoldenrodGym_MapEvents:

@@ -1,52 +1,52 @@
 RalphAskNumber1Text:
-	text "現在的年輕人都不"
-	line "釣魚了嗎？"
+	text "いまどきのわかものは"
+	line "つりをしないのか？"
 
-	para "我釣魚時偶爾會看"
-	line "到稀有的寶可夢…"
+	para "つりをしているとたまに"
+	line "めずらしいポケモンが…"
 
-	para "你們年輕人都喜歡"
-	line "這個對吧？"
+	para "わかものはこういうの"
+	line "がすきなんだろ？"
 
-	para "要不要交換電話號"
-	line "碼？看到什麼我再"
-	cont "通知你。"
+	para "ばんごうをこうかん"
+	line "しないか？みつけたら"
+	cont "おしえてやるぞ。"
 	done
 
 RalphAskNumber2Text:
-	text "嗯？所以你還是希"
-	line "望我看到稀有寶可"
-	cont "夢時打給你吧？"
+	text "ん？めずらしいのが"
+	line "でたらでんわして"
+	cont "ほしいんだろ？"
 	done
 
 RalphNumberAcceptedText:
-	text "好，看到稀有寶可"
-	line "夢我就打給你。"
+	text "よし、めずらしいのを"
+	line "みつけたられんらく"
 
-	para "放心，我不會忘記"
-	line "的！"
+	para "してやるからな。"
+	line "わすれないぞ！"
 	done
 
 RalphNumberDeclinedText:
-	text "喔……連我自己的"
-	line "小孩都不肯給我電"
-	cont "話號碼……"
+	text "おお……じぶんの"
+	line "こどもにもばんごう"
+	cont "おしえてもらえんのに…"
 
-	para "現在的年輕人都是"
-	line "這樣嗎？"
+	para "いまどきのわかものは"
+	line "みんなこうなのか？"
 	done
 
 RalphPhoneFullText:
-	text "你的電話簿滿了。"
+	text "いっぱいみたいだな。"
 
-	para "看來現在的年輕人"
-	line "人手一台寶可夢裝"
-	cont "置呢。"
+	para "いまどきはみんな"
+	line "ポケギアをもっている"
+	cont "んだな。"
 	done
 
 RalphRematchText:
-	text "嘿，小子！"
+	text "よお、ぼうず！"
 
-	para "今天我可不會再輸"
-	line "囉！"
+	para "きょうはまけないぞ！"
+	line "いくぞ！"
 	done

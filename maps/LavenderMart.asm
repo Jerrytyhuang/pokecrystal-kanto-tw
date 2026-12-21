@@ -21,20 +21,20 @@ LavenderMartRockerScript:
 	jumptextfaceplayer LavenderMartRockerText
 
 LavenderMartPokefanMText:
-	text "要去探索洞穴的話，"
-	line "除蟲噴霧絕對必備。"
+	text "洞窟を探検するなら"
+	line "むしよけスプレー必須"
 
-	para "雖然我喜歡探險，"
-	line "但還是沒走遍"
-	cont "所有的洞穴呢。"
+	para "探検は好きだけど"
+	line "まだ全部の洞窟は"
+	cont "回ってないんだ。"
 	done
 
 LavenderMartRockerText:
-	text "聽說城都的檜皮鎮"
-	line "有位能手工製作"
-	cont "精靈球的工匠。"
+	text "ジョウトのヒワダに"
+	line "ボールを手作りする"
+	cont "職人がいるらしいよ。"
 
-	para "真希望能拿到幾顆！"
+	para "いくつか欲しいなあ！"
 	done
 
 LavenderMart_MapEvents:

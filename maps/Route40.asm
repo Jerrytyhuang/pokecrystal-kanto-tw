@@ -161,161 +161,161 @@ Route40_StepUp4Movement: ; unreferenced
 	step_end
 
 SwimmermSimonSeenText:
-	text "下水之前一定要"
-	line "先做暖身運動。"
+	text "うみにはいるまえに"
+	line "必ず準備たいそう"
 
-	para "這是基本常識。"
+	para "をしないとね。"
 	done
 
 SwimmermSimonBeatenText:
-	text "好啦！饒了我吧！"
-	line "我投降！"
+	text "わかった！まいったよ！"
+	line "タンバシティは"
 	done
 
 SwimmermSimonAfterBattleText:
-	text "湛藍市距離這裡"
-	line "還有一段路喔。"
+	text "まだまださきだぜ。"
+	line "おい、わかいのに"
 	done
 
 SwimmermRandallSeenText:
-	text "嘿，你這麼年輕"
-	line "又有活力！"
+	text "げんきいっぱいだな！"
+	line "ポケモンにのらないで"
 
-	para "別騎寶可夢啦！"
-	line "自己游吧！"
+	para "じぶんでおよげよ！"
+	line "しまった、まけた……"
 	done
 
 SwimmermRandallBeatenText:
-	text "糟了，我輸了……"
+	text "すいえいはぜんしんを"
 	done
 
 SwimmermRandallAfterBattleText:
-	text "游泳能鍛鍊全身，"
-	line "非常有益健康喔。"
+	text "きたえるから"
+	line "けんこうにいいぞ。"
 	done
 
 SwimmerfElaineSeenText:
-	text "你要去湛藍市嗎？"
+	text "タンバシティへ"
 
-	para "先來一場快戰"
-	line "怎麼樣？"
+	para "いくのかい？"
+	line "そのまえにひとしょうぶ"
 	done
 
 SwimmerfElaineBeatenText:
-	text "這場是我輸了！"
+	text "どうだい？"
 	done
 
 SwimmerfElaineAfterBattleText:
-	text "說到游泳，我可比"
-	line "你厲害多了，沒錯"
+	text "このしょうぶはまけた！"
+	line "およぎならきみより"
 	cont "！"
 	done
 
 SwimmerfPaulaSeenText:
-	text "我才不需要游泳圈"
-	line "呢。"
+	text "ずっとじょうずさ。"
+	line "うきわなんて"
 
-	para "我可是抓著海裡的"
-	line "寶可夢游的！"
+	para "いらないわ。"
+	line "うみのポケモンに"
 	done
 
 SwimmerfPaulaBeatenText:
-	text "喔，我頭好暈啊！"
+	text "つかまっておよぐの！"
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "像這樣漂在海面上"
-	line "，海浪就會帶著我"
-	cont "前進喔。"
+	text "おっと、めがまわる！"
+	line "こうしてうみにうかべば"
+	cont "なみがわたしを"
 	done
 
 Route40Lass1Text:
-	text "雖然從這裡看不見"
-	line "，但海的對岸就是"
-	cont "湛藍市喔。"
+	text "はこんでくれるの。"
+	line "ここからはみえないけど"
+	cont "うみのむこうが"
 	done
 
 Route40PokefanMText:
-	text "嗯！前面有一棟"
-	line "好大的建築物！"
+	text "タンバシティよ。"
+	line "おっ！まえにでっかい"
 
-	para "那是什麼地方呢？"
+	para "たてものがあるぞ！"
 	done
 
 Route40PokefanMText_Mobile:
-	text "嗯！你看那些神情"
-	line "認真的訓練家，正"
-	cont "源源不絕地走進去"
+	text "なんだろうあそこ？"
+	line "みろよ！しんけんな"
+	cont "トレーナーがぞくぞく"
 	cont "。"
 
-	para "怎麼了？發生什麼"
-	line "事了？"
+	para "はいっていくぜ。"
+	line "どうしたんだ？"
 	done
 
 Route40Lass2Text:
-	text "我搭船來淺蔥市"
-	line "觀光，感受這裡的"
-	cont "氣氛。"
+	text "なにかあったのか？"
+	line "ふねでアサギシティへ"
+	cont "かんこうにきたんだ。"
 
-	para "港口城市的感覺，"
-	line "跟大都市完全不同"
-	cont "呢。"
+	para "みなとまちのふんいきは"
+	line "とかいとはぜんぜん"
+	cont "ちがうな。"
 	done
 
 Route40StandingYoungsterText:
-	text "你去過對戰塔了嗎"
+	text "バトルタワーには"
 	line "？"
 
-	para "我想那裡已經聚集"
-	line "了許多厲害的訓練"
-	cont "家。"
+	para "もういったのかい？"
+	line "きっとすごいトレーナー"
+	cont "がたくさんあつまって"
 
-	para "不過你擁有這麼多"
-	line "徽章，表現一定"
-	cont "不會差的。"
+	para "いるんだろうな。"
+	line "でもバッジをそんなに"
+	cont "もってるきみなら"
 	done
 
 MeetMonicaText:
-	text "星琪一：很高興"
-	line "認識你。我是"
+	text "きっとやれるはずさ。"
+	line "ツキコ「はじめまして。"
 
-	para "星期一的星琪一。"
+	para "わたしは"
 	done
 
 MonicaGivesGiftText:
-	text "為了紀念我們的"
-	line "友誼，這個禮物"
-	cont "送給你！"
+	text "げつようびのツキコ。"
+	line "おともだちのしるしに"
+	cont "このプレゼントを"
 	done
 
 MonicaGaveGiftText:
-	text "星琪一：這個道具"
-	line "能提升飛行屬性"
-	cont "招式的威力。"
+	text "あげるわ！"
+	line "ツキコ「このどうぐは"
+	cont "ひこうタイプのわざの"
 
-	para "你應該讓鳥寶可夢"
-	line "攜帶它喔。"
+	para "いりょくをあげるわ。"
+	line "とりポケモンに"
 	done
 
 MonicaMondayText:
-	text "星琪一：我的兄弟"
-	line "姊妹分散在城都"
-	cont "各地。"
+	text "もたせてあげてね。"
+	line "ツキコ「わたしの"
+	cont "きょうだいはジョウトの"
 
-	para "試著把他們全都"
-	line "找出來吧！"
+	para "かくちにいるわ。"
+	line "みんなでさがしてみて"
 	done
 
 MonicaNotMondayText:
-	text "星琪一：今天好像"
-	line "不是星期一呢。"
-	cont "真令人難過……"
+	text "ちょうだいね！"
+	line "ツキコ「きょうは"
+	cont "悲しいわ……"
 	done
 
 Route40SignText:
-	text "40號道路"
+	text "40ばんどうろ"
 
-	para "湛藍市 － 淺蔥市"
+	para "タンバ - アサギ"
 	done
 
 Route40_MapEvents:

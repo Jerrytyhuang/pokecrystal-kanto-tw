@@ -25,17 +25,17 @@ BlackthornDragonSpeechHouseMagazineBookshelf: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 BlackthornDragonSpeechHouseGrannyText:
-	text "能自在駕馭龍的"
-	line "訓練家一族，就住"
-	cont "在這座煙墨市裡。"
+	text "ドラゴンを あやつる"
+	line "トレーナーのいちぞくが"
+	cont "フスベにすんでいます。"
 
-	para "因此這座城鎮流傳"
-	line "著許多關於龍的"
-	cont "傳說呢。"
+	para "そのため このまちには"
+	line "ドラゴンに まつわる"
+	cont "でんせつがおおいのです"
 	done
 
 BlackthornDragonSpeechHouseDratiniText:
-	text "迷你龍：咪嗚！"
+	text "ミニリュウ「ミュー！"
 	done
 
 BlackthornDragonSpeechHouse_MapEvents:

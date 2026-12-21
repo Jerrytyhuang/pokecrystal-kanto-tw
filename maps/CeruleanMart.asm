@@ -21,17 +21,17 @@ CeruleanMart_CooltrainerF:
 	jumptextfaceplayer CeruleanMart_CooltrainerFText
 
 CeruleanMart_CooltrainerMText:
-	text "往華藍岬的路上，"
-	line "會遇到很多訓練家。"
+	text "ハナダみさきには"
+	line "トレーナーがいっぱい。"
 
-	para "大家都想試試看"
-	line "自己的實力如何。"
+	para "みんなうでだめしを"
+	line "したいんだろうね。"
 	done
 
 CeruleanMart_CooltrainerFText:
-	text "這鎮上大概只有小霞"
-	line "打得贏華藍岬那群"
-	cont "訓練家了吧。"
+	text "このまちでやつらに"
+	line "かてるのはカスミくらい"
+	cont "だろうね。"
 	done
 
 CeruleanMart_MapEvents:

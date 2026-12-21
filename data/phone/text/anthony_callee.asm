@@ -1,70 +1,70 @@
 AnthonyAnswerPhoneText:
-	text "喔，我是登山男"
+	text "おお、やまおとこの"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，是<PLAYER>！"
+	para "ああ、<PLAYER>か！"
 	done
 
 AnthonyAnswerPhoneDayText:
-	text "喔，我是登山男"
+	text "おお、やまおとこの"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，是<PLAYER>吧"
+	para "ああ、<PLAYER>だな"
 	line "？"
 	done
 
 AnthonyAnswerPhoneNiteText:
-	text "喔，我是登山男"
+	text "おお、やまおとこの"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，是<PLAYER>對"
-	line "吧？"
+	para "ああ、<PLAYER>"
+	line "だろう？"
 	done
 
 AnthonyGreetText:
-	text "喲，<PLAYER>嗎？"
+	text "よお、<PLAYER>か？"
 
-	para "我是登山男"
+	para "やまおとこの"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AnthonyGreetDayText:
-	text "嗨，是<PLAYER>嗎"
+	text "やあ、<PLAYER>か"
 	line "？"
 
-	para "我是登山男"
+	para "やまおとこの"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AnthonyGreetNiteText:
-	text "<PLAYER>，你還沒"
-	line "睡嗎？"
+	text "<PLAYER>、まだ"
+	line "ねてないのか？"
 
-	para "我是登山男"
+	para "やまおとこの"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AnthonyGenericText:
-	text "你的寶可夢還是一"
-	line "樣生龍活虎嗎？"
+	text "ポケモンたちは"
+	line "げんきにしてるか？"
 
-	para "我和@"
+	para "わしと@"
 	text_ram wStringBuffer4
 	text_start
-	line "精力多到用不完，"
+	line "げんきがあまって"
 
-	para "每天都去爬山消耗"
-	line "體力呢！"
+	para "まいにちやまにのぼって"
+	line "いるぞ！"
 	done

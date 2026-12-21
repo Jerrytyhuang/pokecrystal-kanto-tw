@@ -119,133 +119,133 @@ PokemonFanClubBraggingSign:
 	jumptext PokemonFanClubBraggingSignText
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "我是寶可夢俱樂部"
-	line "的會長！"
+	text "わしはファンクラブの"
+	line "会長じゃ！"
 
-	para "我培育過超過"
-	line "150隻寶可夢。"
+	para "150匹以上"
+	line "育てたことがあるぞ。"
 
-	para "我對寶可夢可是"
-	line "非常講究的！"
-	cont "寶可夢。"
+	para "ポケモンには"
+	line "うるさいぞ！"
+	cont "ポケモンが大好きだ。"
 
-	para "你是專程來聽我"
-	line "聊聊寶可夢的嗎？"
-	cont "寶可夢嗎？"
+	para "わしのポケモン自慢を"
+	line "聞きに来たのか？"
+	cont "そうなのか？"
 	done
 
 PokemonFanClubChairmanRapidashText:
-	text "太好了！聽好囉！"
+	text "よし！よく聞け！"
 
-	para "我最喜歡的烈焰馬"
-	line "又可愛又聰明……"
-	cont "簡直帥到不行！"
+	para "一番好きなギャロップ"
+	line "かわいくて賢くて…"
+	cont "最高にカッコいい！"
 
-	para "睡覺時抱著牠又暖"
-	line "又舒服……噢，真是"
-	cont "太完美了！"
+	para "寝るとき抱くと暖かく"
+	line "気持ちよくて…"
+	cont "もう完璧じゃ！"
 
-	para "哎呀！看這時間，"
-	line "耽誤你太久了！"
+	para "おお、こんなじかん！"
+	line "話しすぎたな！"
 	done
 
 PokemonFanClubChairmanIWantYouToHaveThisText:
-	text "謝謝你聽我說完，"
-	line "這個送給你吧！"
+	text "聞いてくれたお礼に"
+	line "これをやるぞ！"
 	done
 
 PokemonFanClubChairmanItsARareCandyText:
-	text "這是能讓寶可夢"
-	line "變強的神奇糖果。"
+	text "ポケモンが強くなる"
+	line "ふしぎなアメじゃ。"
 
-	para "我比較喜歡靠對戰"
-	line "培育，就送給你吧。"
+	para "わしは戦って育てる派"
+	line "だからやるぞ。"
 	done
 
 PokemonFanClubChairmanMoreTalesToTellText:
-	text "你好，<PLAY_G>！"
+	text "やあ、<PLAY_G>！"
 
-	para "你又來聽我說"
-	line "寶可夢的故事嗎？"
+	para "またわしの話を"
+	line "聞きに来たのか？"
 
-	para "不是？喔……我還有"
-	line "很多故事能說呢……"
+	para "違うのか？まだまだ"
+	line "話はあるのになあ…"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
-	text "真令人失望……"
+	text "残念じゃ…"
 
-	para "想聽的話再來找我。"
+	para "聞きたくなったら来い"
 	done
 
 PokemonFanClubReceptionistText:
-	text "會長一聊到寶可夢"
-	line "就停不下來呢……"
+	text "会長のポケモン話は"
+	line "止まらないのよ…"
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "我最喜歡皮皮使用"
-	line "揮指時搖動手指的"
-	cont "樣子，超可愛！"
+	text "ピッピがゆびをふるで"
+	line "指を揺らす仕草が"
+	cont "超かわいいの！"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "我很喜歡皮皮，卻"
-	line "一直抓不到，只好"
-	cont "先抱著撿到的玩偶。"
+	text "ピッピが好きだけど"
+	line "捕まえられないから"
+	cont "拾った人形を抱いてる"
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
-	text "喔，原來弄丟玩偶"
-	line "的女孩很傷心啊……"
+	text "あら、無くした子が"
+	line "悲しんでるのね…"
 
-	para "好吧，能請你把這"
-	line "隻玩偶還給她嗎？"
+	para "わかったわ、これを"
+	line "返してあげてね。"
 
-	para "總有一天我會自己"
-	line "交到真正的皮皮"
-	cont "朋友，別擔心！"
+	para "いつか本物のピッピと"
+	line "友達になるから"
+	cont "心配しないで！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:
-	text "<PLAYER>收下了"
-	line "皮皮玩偶。"
+	text "<PLAYER>は"
+	line "ピッピ人形を受け取る"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "等著瞧，我一定會"
-	line "交到真正的皮皮！"
+	text "見ててね、必ず本物の"
+	line "ピッピと友達になる！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "你的背包滿了喔。"
+	text "荷物がいっぱいだよ。"
 	done
 
 PokemonFanClubTeacherText:
-	text "快看我可愛的"
-	line "月桂葉！"
+	text "見て、かわいい"
+	line "ベイリーフよ！"
 
-	para "頭上的葉子好可愛！"
+	para "頭の葉っぱかわいい！"
 	done
 
 PokemonFanClubClefairyDollText:
-	text "是皮皮耶！……咦？"
+	text "ピッピだ！…あれ？"
 
-	para "喔對，是皮皮玩偶。"
+	para "そうか、人形だね。"
 	done
 
 PokemonFanClubBayleefText:
-	text "月桂葉：哩哩夫！"
+	text "ベイリーフ：リリーフ！"
 	done
 
 PokemonFanClubListenSignText:
-	text "大家要禮貌地傾聽"
-	line "其他訓練家說話喔。"
+	text "人の話は礼儀正しく"
+	line "聞きましょうね。"
 	done
 
 PokemonFanClubBraggingSignText:
-	text "如果有人炫耀，"
-	line "就炫耀回去吧！"
+	text "誰かが自慢したら"
+	line "自慢し返せばいいの！"
 	done
 
 PokemonFanClub_MapEvents:

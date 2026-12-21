@@ -23,33 +23,33 @@ CeruleanBadgeHouseG1ManScript:
 
 
 CeruleanBadgeHouseG1IntroText:
-	text "只有實力堅強的訓練"
-	line "家才能擁有寶可夢徽"
-	cont "章。"
-	para "我看你至少有一個。"
-	para "那些徽章藏著驚人的"
-	line "秘密喔！"
+	text "強いトレーナーだけが"
+	line "ポケモンバッジを"
+	cont "もてるのさ。"
+	para "ひとつは もってるな。"
+	para "バッジには驚くべき"
+	line "ひみつが あるのさ！"
 	done
 
 CeruleanBadgeHouseG1BoulderText:
-	text "灰色徽章：能稍微提"
-	line "升所有寶可夢的攻擊"
+	text "グレーバッジ：みんなの"
+	line "こうげきが すこし"
 	cont "。"
-	para "還能在任何時候使用"
-	line "閃光。"
+	para "フラッシュも いつでも"
+	line "使えるようになるぞ。"
 	done
 
 CeruleanBadgeHouseG1CascadeText:
-	text "藍色徽章：等級30以"
-	line "下的寶可夢都會聽你"
-	cont "的話。"
-	para "還能在戰鬥以外使用"
-	line "居合斬。"
+	text "ブルーバッジ：Lv30まで"
+	line "の ポケモンが いうこと"
+	cont "を きくように なるぞ。"
+	para "いあいぎりも そとで"
+	line "使えるようになるぞ。"
 	done
 
 CeruleanBadgeHouseG1VisitText:
-	text "想聽其他徽章的事，"
-	line "隨時再來找我吧。"
+	text "ほかの バッジのことも"
+	line "また ききにおいで。"
 	done
 CeruleanBadgeHouseEra1_MapEvents:
 	db 0, 0 ; filler

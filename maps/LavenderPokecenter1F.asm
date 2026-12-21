@@ -35,34 +35,34 @@ LavenderPokecenter1FYoungsterScript:
 	end
 
 LavenderPokecenter1FGentlemanText:
-	text "紫苑鎮北邊有岩山"
-	line "隧道，穿過它就能到"
-	cont "發電廠了。"
+	text "シオンのきたには"
+	line "イワヤマトンネルがあり"
+	cont "発電所へつづくぞ。"
 	done
 
 LavenderPokecenter1FTeacherText:
-	text "有個廣播節目會播放"
-	line "寶可夢之笛的音樂。"
+	text "ポケモンのふえの"
+	line "ばんぐみがあるんだ。"
 
-	para "喔？你的收音機需要"
-	line "擴充卡才能收聽喔。"
+	para "きくにはラジオの"
+	line "かくちょうカードがね。"
 	done
 
 LavenderPokecenter1FYoungsterText:
-	text "如果發電廠沒運轉，"
-	line "磁浮列車也開不動……"
+	text "はつでんしょがとまると"
+	line "リニアもうごかない……"
 
-	para "就連廣播電台"
-	line "也沒辦法播出節目……"
+	para "ラジオきょくも"
+	line "ほうそうできない……"
 	done
 
 LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
-	text "廣播電台的台長"
-	line "看起來好開心。"
+	text "ラジオきょくちょうが"
+	line "うれしそうだったわ。"
 
-	para "他說因為發電廠"
-	line "恢復正常運作，節目"
-	cont "又能重新開播了！"
+	para "はつでんしょがうごいて"
+	line "ばんぐみがさいかい"
+	cont "できたんだって！"
 	done
 
 LavenderPokecenter1F_MapEvents:

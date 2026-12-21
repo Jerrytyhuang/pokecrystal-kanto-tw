@@ -146,86 +146,86 @@ VictoryRoadEntranceSignEra1:
 
 
 Route22Era1LeagueSignText:
-	text "寶可夢聯盟"
-	line "正門"
+	text "ポケモンリーグ"
+	line "ゲート"
 	done
 
 Route22Era1RivalBeforeText:
-	text "<RIVAL>：喂！"
+	text "<RIVAL>:おう！"
 	line "<PLAYER>！"
-	para "你要去寶可夢聯盟？"
-	para "算了吧！你應該連一"
-	line "個徽章都沒有吧！"
-	para "警衛是不會讓你過去"
-	line "的！"
-	para "對了，你的寶可夢有"
-	line "變強一點嗎？"
+	para "ポケモンリーグか？"
+	para "やめとけ！バッジも"
+	line "持ってないんだろ！"
+	para "警備員が"
+	line "通してくれないぜ！"
+	para "ところでポケモン"
+	line "少しは強くなったか？"
 	done
 
 Route22Era1RivalWinText:
-	text "唉唷！你只是運氣好"
-	line "啦！"
+	text "ちっ！運が"
+	line "よかっただけだぜ！"
 	prompt
 
 Route22Era1RivalLossText:
-	text "<RIVAL>：怎樣？"
-	para "我為什麼有兩隻寶可"
-	line "夢？"
-	para "你也該多抓幾隻啦！"
+	text "<RIVAL>:なんだよ？"
+	para "なんで2匹も"
+	line "持ってるのかって？"
+	para "おまえも捕まえろよ！"
 	prompt
 
 Route22Era1RivalAfterText:
-	text "聽說寶可夢聯盟有很"
-	line "多厲害的訓練家！"
-	para "我得想想怎麼打贏他"
-	line "們才行！"
-	para "你也別再拖拖拉拉了"
-	line "，快點出發吧！"
+	text "ポケモンリーグは"
+	line "強敵ばかりらしいぜ！"
+	para "勝ち方をちゃんと"
+	line "考えないとな！"
+	para "おまえもダラダラ"
+	line "してないで早くいけ！"
 	done
 
 Route22Era1Rival2BeforeText:
-	text "<RIVAL>：什麼？"
+	text "<RIVAL>:なにっ？"
 	line "<PLAYER>！"
-	cont "真沒想到會在"
-	cont "這裡遇到你！"
-	para "所以你要去"
-	line "寶可夢聯盟？"
-	para "你也收集到"
-	line "所有徽章了？"
-	cont "真了不起！"
-	para "那我就拿你，"
-	line "<PLAYER>，來當作"
-	cont "寶可夢聯盟的"
-	cont "熱身吧！"
-	para "來吧！"
+	cont "こんなところで"
+	cont "会うとは思わなかった"
+	para "ポケモンリーグに"
+	line "挑戦するつもりか？"
+	para "バッジを全部"
+	line "集めたのかよ？"
+	cont "やるじゃねえか！"
+	para "よし！じゃあ"
+	line "<PLAYER>を"
+	cont "ポケモンリーグ前の"
+	cont "腕試しにしてやる！"
+	para "いくぜ！"
 	done
 
 Route22Era1Rival2WinText:
-	text "什麼！？"
-	para "我只是"
-	line "一時大意！"
+	text "なにっ！？"
+	para "いまのは"
+	line "うっかりだぜ！"
 	prompt
 
 Route22Era1Rival2LossText:
-	text "<RIVAL>：哈哈哈！"
+	text "<RIVAL>:ハハハッ！"
 	line "<PLAYER>！"
-	cont "那就是你的全力？"
-	cont "你差我差得遠了！"
-	para "再去多練練吧！"
-	line "手下敗將！"
+	cont "それが全力かよ？"
+	cont "まだまだだな！"
+	para "もっと鍛えてこいよ！"
+	line "負け犬め！"
 	prompt
 
 Route22Era1Rival2AfterText:
-	text "這下熱身完了！"
-	line "我準備好挑戰"
-	cont "寶可夢聯盟了！"
+	text "いい準備運動だったぜ"
+	line "ポケモンリーグへ"
+	cont "いく準備はばっちりだ"
 	para "<PLAYER>，"
-	line "你還需要"
-	cont "多加練習！"
-	para "不過，這你"
-	line "自己也知道吧！"
-	cont "我先走啦！"
-	cont "拜啦！"
+	line "おまえはまだ"
+	cont "修行が足りないぜ！"
+	para "まあ自分で"
+	line "わかってるよな！"
+	cont "おれは先に行くぜ！"
+	cont "じゃあな！"
 	done
 Route22Era1_MapEvents:
 	db 0, 0 ; filler

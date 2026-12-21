@@ -177,112 +177,112 @@ MtMoonB2FTM01:
 
 
 TrainerMtMoonB2FRocket1SeenText:
-	text "我們火箭隊是寶可夢"
-	line "黑幫！"
+	text "おれたちロケット団は"
+	line "ポケモンマフィアだ！"
 	done
 
 TrainerMtMoonB2FRocket1BeatenText:
-	text "搞砸了！"
+	text "しくじった！"
 	done
 
 TrainerMtMoonB2FRocket1AfterText:
-	text "可惡！我的同伴不會"
-	line "放過你的！"
+	text "くそっ！仲間が"
+	line "黙ってねえぞ！"
 	done
 
 TrainerMtMoonB2FRocket2SeenText:
-	text "我們在這裡幹一票大"
-	line "的！小鬼，滾開！"
+	text "おれたちはデカい仕事"
+	line "中だ！ガキは消えろ！"
 	done
 
 TrainerMtMoonB2FRocket2BeatenText:
-	text "你還真行啊。"
+	text "やるじゃねえか。"
 	done
 
 TrainerMtMoonB2FRocket2AfterText:
-	text "如果找到化石就交給"
-	line "我，然後快滾！"
+	text "化石を見つけたら"
+	line "よこしてとっとと消え"
 	done
 
 TrainerMtMoonB2FRocket3SeenText:
-	text "小孩子不要管大人的"
-	line "事！"
+	text "ガキは大人の仕事に"
+	line "首をつっこむな！"
 	done
 
 TrainerMtMoonB2FRocket3BeatenText:
-	text "氣死我了！"
+	text "むかつくぜ！"
 	done
 
 TrainerMtMoonB2FRocket3AfterText:
-	text "在人類出現以前，寶"
-	line "可夢就住在這裡了。"
+	text "人間が生まれる前から"
+	line "ポケモンはここにいた"
 	done
 
 MtMoonB2FBothMineText:
-	text "喂，站住！"
-	para "這些化石是我先找到"
-	line "的！兩個都是我的！"
+	text "おい、待てよ！"
+	para "この化石はおれが先に"
+	line "見つけた！どっちも俺"
 	done
 
 MtMoonB2FShareText:
-	text "好啦！我分你就是了"
+	text "分かった！分けてやる"
 	line "！"
 	done
 
 MtMoonB2FEachTakeOneText:
-	text "我們一人拿一個！不"
-	line "准貪心喔！"
+	text "一つずつな！欲張るな"
+	line "よ！"
 	done
 
 MtMoonB2FLabText:
-	text "在很遠的紅蓮島上，"
-	line "有一間寶可夢研究所"
+	text "遠くのグレンタウンに"
+	line "ポケモン研究所がある"
 	cont "。"
-	para "他們在研究讓化石復"
-	line "活的方法。"
+	para "そこで化石を復元する"
+	line "研究をしてるんだ。"
 	done
 
 MtMoonB2FThisIsMineText:
-	text "好吧。那這個就是我"
-	line "的了！"
+	text "よし。じゃあこれは"
+	line "おれがもらうぜ！"
 	done
 
 MtMoonB2FWantDomeText:
-	text "你要拿甲殼化石嗎？"
+	text "こうらの化石にする？"
 	done
 
 MtMoonB2FWantHelixText:
-	text "你要拿貝殼化石嗎？"
+	text "かいの化石にする？"
 	done
 
 MtMoonB2FGotDomeText:
-	text "<PLAYER>得到了"
-	line "甲殼化石！"
+	text "<PLAYER>は"
+	line "こうらの化石を手に入"
 	done
 
 MtMoonB2FGotHelixText:
-	text "<PLAYER>得到了"
-	line "貝殼化石！"
+	text "<PLAYER>は"
+	line "かいの化石を手に入"
 	done
 
 MtMoonB2FStopRightThereText:
-	text "給我站住！"
+	text "待ちやがれ！"
 	done
 
 MtMoonB2FFossilIsRocketsText:
-	text "那個化石是我們火箭"
-	line "隊的！"
-	para "乖乖投降，不然就準"
-	line "備開打吧！"
+	text "その化石はロケット団"
+	line "のものだ！"
+	para "おとなしく渡すか、"
+	line "勝負するか選べ！"
 	done
 
 MtMoonB2FBratBeatUsText:
-	text "竟然輸給一個小鬼？"
+	text "ガキに負けるなんて？"
 	done
 
 MtMoonB2FBlastOffText:
-	text "火箭隊又要被打飛了"
-	line "啦～！"
+	text "またやな感じ〜っ！！"
+	line "（ブッ飛んだ！）"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

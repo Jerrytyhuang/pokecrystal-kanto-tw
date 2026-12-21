@@ -313,203 +313,203 @@ Route45HiddenPpUp:
 	hiddenitem PP_UP, EVENT_ROUTE_45_HIDDEN_PP_UP
 
 HikerErikSeenText:
-	text "隨時都要做好萬全"
-	line "準備！"
+	text "いつでも万全の"
+	line "準備をしておけよ！"
 
-	para "讓我看看你的"
-	line "寶可夢培育得好"
-	cont "不好吧！"
+	para "ちゃんとポケモンを"
+	line "鍛えているか"
+	cont "見てやろう！"
 	done
 
 HikerErikBeatenText:
-	text "喔，我輸了！"
+	text "おっ、俺の負けだ！"
 	done
 
 HikerErikAfterBattleText:
-	text "我要回煙墨市的"
-	line "冰雪通路再多修行"
-	cont "一下。"
+	text "フスベの氷の抜け道で"
+	line "もう一回修行し直し"
+	cont "てくるぜ。"
 	done
 
 HikerMichaelSeenText:
-	text "喲！你很有衝勁嘛"
-	line "！不過你知道嗎？"
+	text "よう！気合入ってるな"
+	line "でも知ってるか？"
 
-	para "論衝勁的話，我"
-	line "可是第一名喔！"
+	para "気合なら俺が"
+	line "一番だぜ！"
 	done
 
 HikerMichaelBeatenText:
-	text "我的寶可夢衝勁"
-	line "還不夠啊！"
+	text "俺のポケモンまだ"
+	line "気合が足りないな！"
 	done
 
 HikerMichaelAfterBattleText:
-	text "天啊，我超愛喝"
-	line "HP增強劑！好喝！"
+	text "マックスアップって"
+	line "うまいよなあ！"
 
-	para "我老是偷喝我"
-	line "寶可夢的份！"
+	para "ついポケモンの分まで"
+	line "飲んじまうんだ！"
 
-	para "實在忍不住啊！"
+	para "たまらんぜ！"
 	done
 
 HikerParry3SeenText:
-	text "我的寶可夢充滿了"
-	line "力量！"
+	text "俺のポケモンは"
+	line "パワー満タンだぜ！"
 	done
 
 HikerParry3BeatenText:
-	text "哇哈哈！我慘敗了"
+	text "わはは！完敗だぜ！"
 	line "！"
 	done
 
 HikerParryAfterBattleText:
-	text "我不太擅長動腦，"
-	line "懂吧？"
+	text "頭を使うのは"
+	line "苦手なんだよな。"
 
-	para "所以我都靠力量"
-	line "一路橫衝直撞！"
+	para "だから力で"
+	line "押し通るのさ！"
 	done
 
 HikerTimothySeenText:
-	text "為什麼我要爬山？"
+	text "なぜ山に登るのか？"
 
-	para "因為山就在那裡。"
+	para "そこに山があるからだ"
 
-	para "為什麼我要培育"
-	line "寶可夢？"
+	para "なぜポケモンを"
+	line "育てるのか？"
 
-	para "因為牠們就在那裡"
+	para "そこにいるからだ！"
 	line "！"
 	done
 
 HikerTimothyBeatenText:
-	text "敗北……"
-	line "也在那裡啊！"
+	text "敗北も……"
+	line "そこにあるのか！"
 	done
 
 HikerTimothyAfterBattleText:
-	text "我這輩子遇過最棒"
-	line "的事，就是遇見了"
-	cont "寶可夢。"
+	text "人生最高の出来事は"
+	line "ポケモンに出会えた"
+	cont "ことだな。"
 	done
 
 HikerParryGivesIronText:
-	text "我就是找不到贏你"
-	line "的辦法！"
+	text "どうやってもきみに"
+	line "勝てないなあ！"
 
-	para "繼續保持下去！"
+	para "その調子だぞ！"
 
-	para "對了，這個拿去吧"
-	line "——這是上次見面時"
-	cont "你沒拿到的禮物。"
+	para "そうだ、これを持って"
+	line "いきな。前に渡せな"
+	cont "かったお礼だ。"
 	done
 
 BlackbeltKenji3SeenText:
-	text "我一直獨自在這裡"
-	line "修行。"
+	text "ここでずっと独りで"
+	line "修行してきたんだ。"
 
-	para "見識一下我修行的"
-	line "成果吧！"
+	para "その成果を"
+	line "見せてやろう！"
 	done
 
 BlackbeltKenji3BeatenText:
-	text "哇啊啊啊！"
+	text "うわあああっ！"
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "看來得採取非常"
-	line "手段了。"
+	text "どうやら非常手段が"
+	line "必要なようだな。"
 
-	para "我必須進深山閉關"
-	line "苦修才行。"
+	para "もっと山奥に籠って"
+	line "修行してくるぞ。"
 	done
 
 BlackbeltKenjiMorningText:
-	text "吃午餐休息之前，"
-	line "我還要再多練一下"
+	text "昼飯の前に"
+	line "もうひと頑張りだ！"
 	cont "。"
 	done
 
 BlackbeltKenjiNightText:
-	text "午餐時已經充分"
-	line "休息過了，現在"
-	cont "精力充沛！"
+	text "昼休みにたっぷり"
+	line "休んだから"
+	cont "絶好調だぞ！"
 
-	para "我們要繼續修行了"
+	para "修行再開だ！"
 	line "！"
 	done
 
 CooltrainermRyanSeenText:
-	text "你對培育寶可夢"
-	line "有什麼看法呢？"
+	text "ポケモン育成について"
+	line "どう考えている？"
 	done
 
 CooltrainermRyanBeatenText:
-	text "你贏得了我的敬意"
+	text "きみは立派だよ！"
 	line "。"
 	done
 
 CooltrainermRyanAfterBattleText:
-	text "我看得出來你有"
-	line "用心培育寶可夢。"
+	text "大切に育てているのが"
+	line "よく分かるよ。"
 
-	para "你們建立的羈絆"
-	line "會在關鍵時刻拯救"
-	cont "你的。"
+	para "その絆がいざという"
+	line "ときにきみを救って"
+	cont "くれるだろう。"
 	done
 
 CooltrainerfKellySeenText:
-	text "你的對戰戰術是"
-	line "什麼？"
+	text "きみの戦術は"
+	line "どんなものかな？"
 
-	para "盲目使出強力招式"
-	line "是很愚蠢的做法。"
+	para "ただ強い技を撃つのは"
+	line "愚かなことだぜ。"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "好吧，我輸了。"
+	text "よし、俺の負けだ。"
 	done
 
 CooltrainerfKellyAfterBattleText:
-	text "我不喜歡威力過於"
-	line "強大的招式。"
+	text "強すぎる技は"
+	line "好きじゃないんだ。"
 
-	para "我雖然想贏，但也"
-	line "不想傷害寶可夢。"
+	para "勝ちたいけど"
+	line "傷つけたくないのさ。"
 	done
 
 Route45DummyText:
-	text "我真的、真的很強"
-	line "喔！"
+	text "私すっごく強いんだ"
+	line "から！"
 
-	para "有沒有什麼地方能"
-	line "證明我到底有多強"
-	cont "呢？"
+	para "どれくらい強いか"
+	line "証明できる場所は"
+	cont "ないかしら？"
 	done
 
 CamperQuentinSeenText:
-	text "我真的、真的很強"
-	line "喔！"
+	text "私すっごく強いんだ"
+	line "から！"
 	done
 
 CamperQuentinBeatenText:
-	text "我在對戰塔明明"
-	line "很強的說……"
+	text "バトルタワーじゃ"
+	line "強かったのになあ……"
 	done
 
 CamperQuentinAfterBattleText:
-	text "你去過對戰塔了嗎"
+	text "バトルタワー行った？"
 	line "？"
 
-	para "我在那裡從來沒"
-	line "輸過，可是……"
+	para "あそこじゃ負けたこと"
+	line "ないのに……"
 	done
 
 Route45SignText:
-	text "45號道路"
-	line "前方為山路"
+	text "45番道路"
+	line "この先山道"
 	done
 
 Route45_MapEvents:

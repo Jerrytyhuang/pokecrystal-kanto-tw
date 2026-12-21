@@ -1,197 +1,197 @@
 ChadObservingWildText:
-	text "我最近開始觀察野"
-	line "生的@"
+	text "最近、野生の"
+	line "@"
 	text_ram wStringBuffer4
-	text "了。"
+	text "を観察中。"
 
-	para "透過觀察，我學到"
-	line "了各式各樣的新知"
-	cont "識。"
+	para "観察してると"
+	line "いろんなことが"
+	cont "わかるんだよ。"
 
-	para "真希望能早日成為"
-	line "像大木博士一樣的"
-	cont "寶可夢研究學者。"
+	para "オーキド博士みたい"
+	line "な研究者に早く"
+	cont "なりたいな。"
 	done
 
 ChadDefeatedMonText:
-	text "對了，我前陣子打"
-	line "倒了一隻野生的"
+	text "そうそう、こないだ"
+	line "野生のを倒したよ。"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "嗯，以我每天這麼"
-	line "努力讀書來說，這"
-	cont "也是必然的結果啦"
+	para "毎日ちゃんと勉強"
+	line "してるから当然の"
+	cont "結果だね！"
 	cont "。"
 	done
 
 ChadLostAMonText:
-	text "對了，我差一點就"
-	line "抓到野生的"
+	text "あとちょっとで"
+	line "つかまえられたのに"
 	cont "@"
 	text_ram wStringBuffer4
 	text "，"
-	cont "結果讓牠溜掉了。"
+	cont "逃げられちゃった。"
 
-	para "我一直很想好好觀"
-	line "察@"
+	para "よく観察したい"
+	line "@"
 	text_ram wStringBuffer4
-	text "的說"
-	cont "。可惡……"
+	text "だったのに"
+	cont "くやしいなあ……"
 	done
 
 ChadBattleRematchText:
-	text "要來對戰嗎？偶爾"
-	line "還是要對戰一下，"
-	cont "手腳才不會生鏽。"
+	text "勝負しない？"
+	line "たまに戦わないと"
+	cont "腕がなまるからね。"
 
-	para "我會在@"
+	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你喔！"
+	line "で待ってるよ！"
 	done
 
 ChadHangUpText:
-	text "回頭見！"
+	text "じゃあまたね！"
 	done
 
 ChadBlueGossipText:
-	text "你知道青綠嗎？"
+	text "グリーン知ってる？"
 
-	para "他是大木博士的孫"
-	line "子，也是前任寶可"
-	cont "夢聯盟冠軍喔！"
+	para "オーキド博士の孫で"
+	line "ポケモンリーグの"
+	cont "元チャンピオンさ！"
 
-	para "他真的是位超強的"
-	line "寶可夢訓練家！"
+	para "すごく強い"
+	line "トレーナーなんだ！"
 	done
 
 ChadDaisyGossipText:
-	text "大木博士有位名叫"
-	line "娜娜美的孫女。"
+	text "オーキド博士には"
+	line "ナナミって孫がいる"
 
-	para "只要有她在身邊，"
-	line "再兇猛的寶可夢都"
-	cont "會立刻平靜下來呢"
+	para "彼女がそばにいると"
+	line "どんなポケモンも"
+	cont "おとなしくなるって"
 	cont "。"
 	done
 
 ChadProfElmGossipText:
-	text "大家都在談論空木"
-	line "博士呢。"
+	text "みんなウツギ博士の"
+	line "話をしてるよ。"
 
-	para "他以前竟然是偉大"
-	line "的大木博士的助手"
+	para "昔オーキド博士の"
+	line "助手だったんだって"
 	cont "！"
 
-	para "這也太酷了吧！我"
-	line "好羨慕他！"
+	para "すごいよね！ぼくも"
+	line "うらやましいな！"
 	done
 
 ChadProfOaksDreamGossipText:
-	text "大木博士的夢想是"
-	line "完成一本包羅萬象"
-	cont "的寶可夢圖鑑。"
+	text "オーキド博士の夢は"
+	line "かんぺきな図鑑を"
+	cont "作ることなんだ。"
 
-	para "真羨慕你能參與那"
-	line "個計畫……"
+	para "手伝えるきみが"
+	line "うらやましいよ……"
 	done
 
 ChadKurtGossipText:
-	text "你知道做精靈球的"
-	line "鋼鐵嗎？"
+	text "ボール職人の"
+	line "ガンテツ知ってる？"
 
-	para "他和大木博士可是"
-	line "多年的老交情了。"
+	para "オーキド博士とは"
+	line "昔からの親友さ。"
 
-	para "我想偉大的人總是"
-	line "會互相吸引吧！"
+	para "すごい人同士は"
+	line "ひかれあうのかな！"
 	done
 
 ChadLeagueGossipText:
-	text "寶可夢聯盟是所有"
-	line "夢想成為冠軍的訓"
-	cont "練家齊聚的殿堂。"
+	text "ポケモンリーグは"
+	line "チャンピオン目指す"
+	cont "人が集まる場所さ。"
 
-	para "大木博士還擔任寶"
-	line "可夢聯盟總部的顧"
-	cont "問呢。"
+	para "オーキド博士も"
+	line "リーグ本部の"
+	cont "相談役なんだって。"
 
-	para "他真是位偉大的人"
-	line "物啊。"
+	para "本当にえらい人"
+	line "だよね。"
 	done
 
 ChadPokemonTalkGossipText:
-	text "「大木博士的寶可"
-	line "夢講座」是很受歡"
-	cont "迎的廣播節目吧？"
+	text "オーキド博士の"
+	line "ポケモン講座って"
+	cont "ラジオ人気だよね。"
 
-	para "你知道嗎，他原本"
-	line "打算婉拒這個節目"
-	cont "的喔。"
+	para "最初はことわる"
+	line "つもりだったらしい"
+	cont "んだけどね。"
 
-	para "但胡桃的熱情與堅"
-	line "持最後打動了他。"
+	para "クルミのねばりで"
+	line "実現したんだって。"
 
-	para "所以我們真的該好"
-	line "好感謝胡桃呢！"
+	para "クルミには本当に"
+	line "感謝しないとね！"
 	done
 
 ChadProfOakTrainerGossipText:
-	text "大木博士很久以前"
-	line "也曾是位訓練家。"
+	text "オーキド博士も昔は"
+	line "トレーナーだった。"
 
-	para "但比起對戰，他覺"
-	line "得寶可夢本身更令"
-	cont "他著迷。"
+	para "でも勝負より"
+	line "ポケモンそのものに"
+	cont "きょうみを持った。"
 
-	para "於是他放下訓練，"
-	line "專心成為了一名研"
-	cont "究學者。"
+	para "それでトレーナーを"
+	line "やめて研究者に"
+	cont "なったんだって。"
 	done
 
 ChadDaisyTeaGossipText:
-	text "大木博士有位名叫"
-	line "娜娜美的孫女。"
+	text "オーキド博士には"
+	line "ナナミって孫がいる"
 
-	para "她每天下午三點都"
-	line "會喝一小時的下午"
-	cont "茶喔。"
+	para "毎日午後三じに"
+	line "お茶を飲むらしい。"
+	cont "一じかんほどね。"
 
-	para "真希望我也能跟她"
-	line "一起喝茶，聊聊大"
-	cont "木博士的事。"
+	para "ぼくも一緒にお茶して"
+	line "博士の話を"
+	cont "聞きたいなあ。"
 	done
 
 ChadProfOakTravelingGossipText:
-	text "你知道嗎？大木博"
-	line "士年輕時曾經周遊"
-	cont "世界各地喔。"
+	text "オーキド博士は昔"
+	line "世界中を旅して"
+	cont "回ったんだって。"
 
-	para "他在旅途中一定自"
-	line "然而然地學到了許"
-	cont "多寶可夢的知識。"
+	para "旅のあいだに"
+	line "たくさんの知識を"
+	cont "身につけたんだね。"
 
-	para "真羨慕他……我也"
-	line "想四處旅行、增廣"
-	cont "見聞呢……"
+	para "いいな……ぼくも"
+	line "旅して見聞を"
+	cont "広めたいなあ……"
 	done
 
 ChadGoingToStudyHardText:
-	text "我要更加努力讀書"
-	line "，讓大木博士收我"
-	cont "當助手！"
+	text "もっと勉強して"
+	line "オーキド博士の"
+	cont "助手になるんだ！"
 	done
 
 ChadReminderText:
-	text "你還記得我們約好"
-	line "要對戰嗎？"
+	text "勝負のやくそく"
+	line "おぼえてるかい？"
 
-	para "地點在@"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "快過來吧，我等著"
-	line "你喔。"
+	para "はやくおいでよ。"
+	line "待ってるからね。"
 	done

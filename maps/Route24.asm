@@ -35,52 +35,52 @@ Route24RocketScript:
 	end
 
 Route24RocketSeenText:
-	text "喂，小鬼！我可是"
-	line "火箭隊的成員的說！"
+	text "おい小僧！オレは"
+	line "ロケット団員だぜ！"
 
-	para "從別國來的，訓練家"
-	line "世界第一，我的說！"
+	para "外国から来た"
+	line "世界一のトレーナー！"
 
-	para "只要讓發電廠停擺，"
-	line "這裡就會大混亂！"
+	para "発電所を止めれば"
+	line "ここは大混乱だ！"
 
-	para "秘密不能告訴你！"
-	line "但你贏了我的話，"
-	cont "就告訴你秘密！"
+	para "秘密は教えんぞ！"
+	line "だがオレに勝ったら"
+	cont "教えてやろう！"
 
-	para "喂，小鬼！開戰吧！"
+	para "いくぞ、小僧！"
 	done
 
 Route24RocketBeatenText:
-	text "哎呀！不、不會吧，"
-	line "真不敢相信！"
+	text "うわ！まさか、"
+	line "信じられない！"
 
-	para "你非常強！我完全"
-	line "不是對手的說！"
+	para "お前強いな！まるで"
+	line "歯が立たないぜ！"
 	done
 
 Route24RocketAfterBattleText:
-	text "好吧，告訴你秘密。"
+	text "よし秘密を教えよう。"
 
-	para "發電機零件被我偷走"
-	line "藏在華藍道館了。"
+	para "発電機の部品は"
+	line "ハナダジムに隠した。"
 
-	para "我丟進水池裡了。"
-	line "去水池中間找吧。"
+	para "プールに放り込んだ。"
+	line "真ん中を探しな。"
 
-	para "不過別忘了我！"
-	line "城都的火箭隊夥伴"
-	cont "一定會來復仇的！"
+	para "だが忘れるなよ！"
+	line "ジョウトの仲間が"
+	cont "必ず復讐するぜ！"
 	done
 
 Route24RocketDisappearsText:
 	text "…"
 
-	para "你說什麼？火箭隊"
-	line "已經解散拜拜了？"
+	para "え？ロケット団は"
+	line "もう解散したのか？"
 
-	para "喔不！那我今後"
-	line "該怎麼辦才好的說？"
+	para "うわ！これからオレ"
+	line "どうすればいいんだ？"
 	done
 
 Route24_MapEvents:

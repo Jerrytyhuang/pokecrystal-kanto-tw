@@ -125,68 +125,68 @@ SaffronMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 SaffronMagnetTrainStationOfficerTrainIsntOperatingText:
-	text "抱歉，磁浮列車"
-	line "現在沒有行駛。"
+	text "申し訳ありません、"
+	line "現在運休中です。"
 	done
 
 SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
-	text "往滿金市的列車"
-	line "即將發車。"
+	text "コガネシティ行きが"
+	line "間もなく発車します。"
 
-	para "您要搭車嗎？"
+	para "ご乗車ですか？"
 	done
 
 SaffronMagnetTrainStationOfficerRightThisWayText:
-	text "請出示您的"
-	line "磁浮車票。"
+	text "リニアパスを"
+	line "拝見いたします。"
 
-	para "好的，請往這邊走。"
+	para "どうぞお進み下さい。"
 	done
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
-	text "抱歉，您沒有"
-	line "磁浮車票。"
+	text "リニアパスをお持ち"
+	line "ではないようです。"
 	done
 
 SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "期待您再次搭乘。"
+	text "またご利用下さい。"
 	done
 
 SaffronMagnetTrainStationOfficerArrivedInSaffronText:
-	text "抵達金黃市了。"
+	text "ヤマブキ到着です。"
 
-	para "期待您再次搭乘。"
+	para "またご利用下さい。"
 	done
 
 SaffronMagnetTrainStationGymGuideText:
-	text "磁浮列車是用電力"
-	line "與磁力驅動的"
-	cont "超高速列車。"
+	text "電気と磁力で走る"
+	line "超高速列車が"
+	cont "リニアなんだ。"
 
-	para "不過一旦沒有電…"
+	para "電気がないとね…"
 	done
 
 SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart:
-	text "呼…"
+	text "ふう…"
 
-	para "我已經在關都和城都"
-	line "之間來回幾次了呢？"
+	para "カントーとジョウトを"
+	line "何往復したかな？"
 	done
 
 SaffronMagnetTrainStationTeacherText:
-	text "在蓋磁浮車站之前，"
-	line "那裡原本有間房子。"
+	text "駅ができる前、"
+	line "あそこに家があった。"
 
-	para "以前住著一個叫做"
-	line "模仿少女的女孩。"
+	para "モノマネ娘という"
+	line "女の子が住んでいた。"
 	done
 
 SaffronMagnetTrainStationLassText:
-	text "嗨！你有車票嗎？"
-	line "我有一張喔！"
+	text "パス持ってる？"
+	line "私は持ってるよ！"
 
-	para "常搭車的金黃市民"
-	line "人人都有一張呢。"
+	para "ヤマブキの人は"
+	line "みんな持ってるんだ。"
 	done
 
 SaffronMagnetTrainStation_MapEvents:

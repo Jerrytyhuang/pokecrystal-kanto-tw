@@ -64,8 +64,8 @@ RandyScript:
 
 GiftSpearowMail:
 	db FLOWER_MAIL
-	db   "黑暗洞穴通往"
-	next "另一條路@"
+	db   "くらやみのほらあな は"
+	next "べつのみちへ つうじる@"
 
 GiftSpearowName:
 	db "KENYA@"
@@ -95,80 +95,80 @@ Route35GoldenrodGateFisherScript:
 	jumptextfaceplayer Route35GoldenrodGateFisherText
 
 Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText:
-	text "借過一下，小朋友！"
-	line "能幫個忙嗎？"
-	para "可以幫我把這隻帶著"
-	line "郵件的寶可夢送到我"
-	cont "朋友那裡嗎？"
-	para "他在31號道路上。"
+	text "おっと ぼうず！"
+	line "たのまれてくれないか？"
+	para "メールを もった"
+	line "ポケモンを ともだちに"
+	cont "とどけて ほしいんだ。"
+	para "31ばんどうろ にいる。"
 	done
 
 Route35GoldenrodGateRandyThanksText:
-	text "你願意嗎？太好了！"
-	line "謝啦，小朋友！"
-	para "我朋友是個胖胖的、"
-	line "整天都在打瞌睡的大"
-	cont "叔，你一眼就能認出"
-	cont "來的！"
+	text "やってくれるか！"
+	line "たすかる よ！"
+	para "ふとって て"
+	line "いつも ねむそうな"
+	cont "おじさん だから"
+	cont "すぐ わかるぞ！"
 	done
 
 Route35GoldenrodGatePlayerReceivedAMonWithMailText:
-	text "<PLAYER>收下了帶著"
-	line "郵件的寶可夢。"
+	text "<PLAYER>は メールつき"
+	line "ポケモンをうけとった。"
 	done
 
 Route35GoldenrodGateRandyWeirdTreeBlockingRoadText:
-	text "郵件內容你可以看，"
-	line "但別弄丟了喔！地點"
-	cont "在31號道路！"
-	para "對了，聽說前面有棵"
-	line "怪樹擋在路中間，不"
-	cont "知道被清掉了沒？"
+	text "よんでも いいけど"
+	line "なくすなよ！ ばしょは"
+	cont "31ばん どうろ だ！"
+	para "さきに へんなきが"
+	line "あったけど"
+	cont "どいた かな？"
 	done
 
 Route35GoldenrodGateRandyCantCarryAnotherMonText:
-	text "你已經帶不下更多寶"
-	line "可夢了……"
+	text "これいじょう"
+	line "もてない みたいだな…"
 	done
 
 Route35GoldenrodGateRandyOhNeverMindThenText:
-	text "喔……那就算了吧……"
+	text "そうか…しかたないな…"
 	done
 
 Route35GoldenrodGateRandySomethingForYourTroubleText:
-	text "謝啦，小朋友！你幫"
-	line "我把信送到囉！"
-	para "這點東西就當作謝禮"
-	line "吧！"
+	text "ありがとう！"
+	line "とどけて くれたな！"
+	para "おれいに これを"
+	line "やる よ！"
 	done
 
 Route35GoldenrodGateRandyMyPalWasSnoozingRightText:
-	text "我朋友果然在打瞌睡"
-	line "對吧？嘿嘿，我說得"
-	cont "沒錯吧？"
+	text "やっぱり ねむそうに"
+	line "してただろ？ ヘヘッ"
+	cont "あたり だったな！"
 	done
 
 Route35GoldenrodGatePokefanFText:
-	text "前面的路上有棵奇怪"
-	line "的樹擋在那裡。"
-	para "跟牠說話牠還會扭來"
-	line "扭去的。"
-	para "我聽說有人用傑尼龜"
-	line "灑水壺對牠澆水後，"
-	cont "牠就突然變得野性大"
-	cont "發了。"
+	text "さきに へんな きが"
+	line "じゃま してるんだ。"
+	para "はなしかけると"
+	line "くねくね うごくぞ。"
+	para "ゼニガメじょうろ で"
+	line "みずを かけたら"
+	cont "いきなり あばれ"
+	cont "だした らしい。"
 	done
 
 Route35GoldenrodGatePokefanFText_FoughtSudowoodo:
-	text "我很喜歡廣播裡播放"
-	line "的「寶可夢搖籃曲」。"
+	text "ラジオの こもりうたが"
+	line "すき なんだ。"
 	done
 
 Route35GoldenrodGateFisherText:
-	text "真好奇世界上到底有"
-	line "多少種寶可夢啊。"
-	para "三年前，大木博士說"
-	line "大約有150種左右。"
+	text "せかいに なんしゅるい"
+	line "ポケモンがいるのかな。"
+	para "3ねんまえは"
+	line "150しゅるい だった。"
 	done
 
 Route35GoldenrodGate_MapEvents:

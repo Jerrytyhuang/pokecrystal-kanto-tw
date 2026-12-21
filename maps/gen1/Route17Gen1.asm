@@ -77,190 +77,190 @@ Route17G1AlwaysOnBikeCallback:
 	endcallback
 
 TrainerRoute17G1ASeenText:
-	text "跟小孩打架"
-	line "又賺不到錢！"
+	text "子どもと戦っても"
+	line "金にならねえぜ！"
 	done
 
 TrainerRoute17G1ABeatenText:
-	text "燃燒"
-	line "殆盡了！"
+	text "燃え"
+	line "尽きたぜ！"
 	done
 
 TrainerRoute17G1AAfterText:
-	text "自行車道上"
-	line "掉了很多"
-	cont "好東西喔！"
+	text "サイクリングロードに"
+	line "いいもんが"
+	cont "たくさん落ちてるぜ！"
 	done
 
 TrainerRoute17G1BSeenText:
-	text "你想幹嘛，"
-	line "小鬼？"
+	text "なんの用だ"
+	line "ボウズ？"
 	done
 
 TrainerRoute17G1BBeatenText:
-	text "嗚呼！"
+	text "うひゃあ！"
 	done
 
 TrainerRoute17G1BAfterText:
-	text "我用肚子就能"
-	line "把你撞飛！"
+	text "おれの腹で"
+	line "ふっ飛ばしてやるぜ！"
 	done
 
 TrainerRoute17G1CSeenText:
-	text "你要去"
-	line "淺紅市嗎？"
+	text "セキチクシティへ"
+	line "いくのかよ？"
 	done
 
 TrainerRoute17G1CBeatenText:
-	text "翻車"
-	line "爆炸！"
+	text "クラッシュ"
+	line "大爆発！"
 	done
 
 TrainerRoute17G1CAfterText:
-	text "我最愛"
-	line "衝下坡了！"
+	text "坂道を"
+	line "ぶっ飛ばすぜ！"
 	done
 
 TrainerRoute17G1DSeenText:
-	text "我們是飆車族！"
-	line "公路之星！"
+	text "おれたち暴走族！"
+	line "公道の星だ！"
 	done
 
 TrainerRoute17G1DBeatenText:
-	text "冒煙了！"
+	text "煙が出てるぜ！"
 	done
 
 TrainerRoute17G1DAfterText:
-	text "你在尋找"
-	line "冒險嗎？"
+	text "スリルを"
+	line "探してるのか？"
 	done
 
 TrainerRoute17G1ESeenText:
-	text "讓霹靂電球"
-	line "電你一下！"
+	text "ビリリダマで"
+	line "しびれさせてやる！"
 	done
 
 TrainerRoute17G1EBeatenText:
-	text "被接地"
-	line "了！"
+	text "アースされ"
+	line "ちまった！"
 	done
 
 TrainerRoute17G1EAfterText:
-	text "我的霹靂電球"
-	line "是在廢棄的"
-	cont "發電廠抓到的。"
+	text "おれのビリリダマ"
+	line "廃墟の発電所で"
+	cont "捕まえたんだぜ。"
 	done
 
 TrainerRoute17G1FSeenText:
-	text "我的寶可夢"
-	line "都不進化！"
-	cont "為什麼？"
+	text "おれのポケモン"
+	line "進化しねえんだ！"
+	cont "なんでだ？"
 	done
 
 TrainerRoute17G1FBeatenText:
-	text "可惡，"
-	line "你！"
+	text "くそっ"
+	line "おまえな！"
 	done
 
 TrainerRoute17G1FAfterText:
-	text "也許有些寶可夢"
-	line "需要用進化之石"
-	cont "才能進化。"
+	text "進化の石を"
+	line "使わないと進化しない"
+	cont "ポケモンもいるかも。"
 	done
 
 TrainerRoute17G1GSeenText:
-	text "我需要"
-	line "運動一下！"
+	text "ちょっと"
+	line "運動しなきゃな！"
 	done
 
 TrainerRoute17G1GBeatenText:
-	text "呼！"
-	line "練得真爽！"
+	text "ふうっ！"
+	line "いい汗かいたぜ！"
 	done
 
 TrainerRoute17G1GAfterText:
-	text "我一定"
-	line "瘦了不少！"
+	text "だいぶ"
+	line "やせたはずだぜ！"
 	done
 
 TrainerRoute17G1HSeenText:
-	text "當個叛逆者吧！"
+	text "反逆者になれ！"
 	done
 
 TrainerRoute17G1HBeatenText:
-	text "啊啊啊！"
+	text "ああああっ！"
 	done
 
 TrainerRoute17G1HAfterText:
-	text "要隨時準備好"
-	line "為信念而戰！"
+	text "信念のために"
+	line "いつでも戦えるように"
 	done
 
 TrainerRoute17G1ISeenText:
-	text "好棒的自行車！"
-	line "騎起來怎樣？"
+	text "いい自転車だな！"
+	line "乗り心地はどうだ？"
 	done
 
 TrainerRoute17G1IBeatenText:
-	text "可惡！"
+	text "ちくしょう！"
 	done
 
 TrainerRoute17G1IAfterText:
-	text "斜坡讓方向"
-	line "很難控制！"
+	text "坂道だとハンドルが"
+	line "むずかしいぜ！"
 	done
 
 TrainerRoute17G1JSeenText:
-	text "滾開，小鬼！"
-	line "我累死了！"
+	text "どけよボウズ！"
+	line "疲れてんだよ！"
 	done
 
 TrainerRoute17G1JBeatenText:
-	text "你滿意了"
-	line "吧？"
+	text "満足した"
+	line "かよ？"
 	done
 
 TrainerRoute17G1JAfterText:
-	text "我要去"
-	line "睡一下……"
+	text "ひと眠り"
+	line "するか……"
 	done
 
 Route17G1NoticeSign1Text:
-	text "是告示！"
-	para "小心路上"
-	line "被丟棄的道具！"
+	text "お知らせ！"
+	para "道に落ちている"
+	line "道具に注意！"
 	done
 
 Route17G1TrainerTips1Text:
-	text "訓練家小提示"
-	para "每隻寶可夢"
-	line "都是獨一無二的。"
-	para "即使屬性和等級"
-	line "相同，成長的"
-	cont "速度也不同。"
+	text "おとくな掲示板"
+	para "ポケモンは1匹ずつ"
+	line "こせいがちがう。"
+	para "タイプとレベルが"
+	line "同じでも強さの"
+	cont "伸び方はちがうぞ。"
 	done
 
 Route17G1TrainerTips2Text:
-	text "訓練家小提示"
-	para "在斜坡上按Ａ鈕"
-	line "或Ｂ鈕，就可以"
-	cont "停在原地。"
+	text "おとくな掲示板"
+	para "坂道でAボタンか"
+	line "Bボタンを押すと"
+	cont "止まることができる。"
 	done
 
 Route17G1SignText:
-	text "１７號道路"
-	line "玉虹市－淺紅市"
+	text "17番道路"
+	line "タマムシーセキチク"
 	done
 
 Route17G1NoticeSign2Text:
-	text "是告示！"
-	para "別丟掉比賽，"
-	line "丟精靈球吧！"
+	text "お知らせ！"
+	para "勝負を投げるな"
+	line "ボールを投げろ！"
 	done
 
 Route17G1CyclingRoadEndsSignText:
-	text "自行車道"
-	line "斜坡到此結束！"
+	text "サイクリングロード"
+	line "下り坂ここまで！"
 	done
 Route17Gen1_MapEvents:
 	db 0, 0 ; filler

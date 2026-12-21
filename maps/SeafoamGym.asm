@@ -61,65 +61,65 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "夏伯：哇啊啊！"
+	text "カツラ「ウオーッ！」"
 
-	para "我在紅蓮島的道館"
-	line "被火山噴發燒掉了。"
+	para "グレンのジムは"
+	line "噴火で焼失したわい。"
 
-	para "但我現在在這洞窟"
-	line "重新當起道館館主。"
+	para "だが今はこの洞窟で"
+	line "ジムを再開しとる。"
 
-	para "只要贏了我，"
-	line "就給你徽章！"
+	para "わしに勝てたなら"
+	line "バッジをやろう！"
 
-	para "哈！你最好先準備"
-	line "灼傷藥！"
+	para "はっ！やけどなおしを"
+	line "用意しておくんだな！"
 	done
 
 BlaineWinLossText:
-	text "夏伯：真厲害。"
-	line "我已經燒盡了…"
+	text "カツラ「お見事じゃ。"
+	line "燃え尽きたわい……」"
 
-	para "收下深紅徽章吧！"
+	para "クリムゾンバッジだ！"
 	done
 
 ReceivedVolcanoBadgeText:
-	text "<PLAYER>獲得了"
-	line "深紅徽章！"
+	text "<PLAYER>はクリムゾン"
+	line "バッジを手に入れた！"
 	done
 
 BlaineAfterBattleText:
-	text "夏伯：這次我輸了，"
-	line "但下次不會輸。"
+	text "カツラ「今回は負けた"
+	line "が次は負けぬぞ。」"
 
-	para "等紅蓮道館重建好，"
-	line "我們再來比一場！"
+	para "グレンジムが再建でき"
+	line "たらまた勝負しよう！"
 	done
 
 BlaineFightDoneText:
-	text "夏伯：我的火屬性"
-	line "寶可夢會變得更強。"
-	cont "等著瞧吧！"
+	text "カツラ「わしの炎は"
+	line "もっと強くなるぞ。"
+	cont "覚えておれよ！」"
 	done
 
 SeafoamGymGuideWinText:
-	text "唷！"
+	text "よっ！"
 
-	para "…咦？已經結束了？"
+	para "…えっ？もう終わった"
 
-	para "抱歉抱歉！紅蓮道館"
-	line "不見了，我一直找"
-	cont "不到你在哪。"
+	para "悪ぃ悪ぃ！ジムがなく"
+	line "なってて探すのに"
+	cont "苦労したぜ。"
 
-	para "不過就算沒我建議，"
-	line "你也強得沒話說！"
+	para "ま、俺の助言なしでも"
+	line "お前は十分強いな！"
 	done
 
 SeafoamGymGuideWinText2:
-	text "只要道館館主在，"
-	line "哪裡都能當道館。"
+	text "リーダーがいれば"
+	line "どこでもジムなのさ。"
 
-	para "不需要什麼建築物。"
+	para "建物など要らぬわい。"
 	done
 
 SeafoamGym_MapEvents:

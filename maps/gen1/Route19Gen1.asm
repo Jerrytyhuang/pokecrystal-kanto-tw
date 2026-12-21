@@ -61,164 +61,164 @@ Route19G1Sign:
 	jumptext Route19G1SignText
 
 TrainerRoute19G1ASeenText:
-	text "游泳之前"
-	line "得先暖身！"
+	text "泳ぐ前に"
+	line "準備運動だ！"
 	done
 
 TrainerRoute19G1ABeatenText:
-	text "暖身"
-	line "完成！"
+	text "準備運動"
+	line "よし！"
 	done
 
 TrainerRoute19G1AAfterText:
-	text "謝啦，小朋友！"
-	line "我準備好"
-	cont "去游泳了！"
+	text "ありがとうよ！"
+	line "これでいつでも"
+	cont "泳げるぜ！"
 	done
 
 TrainerRoute19G1BSeenText:
-	text "等等！"
-	line "你會心臟病"
-	cont "發作的！"
+	text "待てよ！"
+	line "心臓まひ"
+	cont "起こしちまうぞ！"
 	done
 
 TrainerRoute19G1BBeatenText:
-	text "喔！"
-	line "好冰！"
+	text "ひゃあ！"
+	line "つめたい！"
 	done
 
 TrainerRoute19G1BAfterText:
-	text "小心"
-	line "瑪瑙水母！"
+	text "メノクラゲに"
+	line "気をつけな！"
 	done
 
 TrainerRoute19G1CSeenText:
-	text "我最愛游泳了！"
-	line "你呢？"
+	text "泳ぐの大好きさ！"
+	line "きみは？"
 	done
 
 TrainerRoute19G1CBeatenText:
-	text "肚子"
-	line "拍到水了！"
+	text "腹打ち"
+	line "しちまった！"
 	done
 
 TrainerRoute19G1CAfterText:
-	text "比游泳的話"
-	line "我可以贏過"
-	cont "寶可夢！"
+	text "泳ぎなら"
+	line "ポケモンにも"
+	cont "負けないぜ！"
 	done
 
 TrainerRoute19G1DSeenText:
-	text "地平線的另一邊"
-	line "有什麼呢？"
+	text "水平線の向こうには"
+	line "何があるのかな？"
 	done
 
 TrainerRoute19G1DBeatenText:
-	text "咕嚕！"
+	text "ごぼっ！"
 	done
 
 TrainerRoute19G1DAfterText:
-	text "我看到"
-	line "幾座小島！"
+	text "小さな島が"
+	line "いくつか見えたよ！"
 	done
 
 TrainerRoute19G1ESeenText:
-	text "我試著潛水"
-	line "抓寶可夢，"
-	cont "結果不行！"
+	text "もぐってポケモンを"
+	line "捕まえようとしたけど"
+	cont "ダメだったよ！"
 	done
 
 TrainerRoute19G1EBeatenText:
-	text "救命！"
+	text "たすけて！"
 	done
 
 TrainerRoute19G1EAfterText:
-	text "海裡的寶可夢"
-	line "要用釣的啦！"
+	text "海のポケモンは"
+	line "釣りで狙うんだな！"
 	done
 
 TrainerRoute19G1FSeenText:
-	text "我看著大海"
-	line "想要忘掉一切！"
+	text "海をながめて"
+	line "全部忘れたいんだ！"
 	done
 
 TrainerRoute19G1FBeatenText:
-	text "喔！"
-	line "心靈創傷！"
+	text "うっ！"
+	line "トラウマだ！"
 	done
 
 TrainerRoute19G1FAfterText:
-	text "我正看著大海"
-	line "想要忘掉一切！"
+	text "海をながめて"
+	line "全部忘れたいんだよ！"
 	done
 
 TrainerRoute19G1GSeenText:
-	text "喔，我好喜歡"
-	line "你騎的寶可夢！"
-	cont "我贏了能給我嗎？"
+	text "乗ってるポケモン"
+	line "かわいいね！"
+	cont "勝ったらちょうだい？"
 	done
 
 TrainerRoute19G1GBeatenText:
-	text "喔！"
-	line "我輸了！"
+	text "あっ！"
+	line "負けちゃった！"
 	done
 
 TrainerRoute19G1GAfterText:
-	text "到雙子島"
-	line "還有好長一段"
-	cont "路喔。"
+	text "フタゴ島までは"
+	line "まだまだ"
+	cont "遠いよ。"
 	done
 
 TrainerRoute19G1HSeenText:
-	text "游泳很棒！"
-	line "曬傷就不棒了！"
+	text "水泳は最高！"
+	line "日焼けは最悪！"
 	done
 
 TrainerRoute19G1HBeatenText:
-	text "嚇死人！"
+	text "びっくり！"
 	done
 
 TrainerRoute19G1HAfterText:
-	text "我男朋友"
-	line "想游到"
-	cont "雙子島去。"
+	text "わたしのカレったら"
+	line "フタゴ島まで"
+	cont "泳いでいくんだって。"
 	done
 
 TrainerRoute19G1ISeenText:
-	text "這片海域"
-	line "很危險！"
+	text "このあたりは"
+	line "危ないぞ！"
 	done
 
 TrainerRoute19G1IBeatenText:
-	text "喔！"
-	line "好危險！"
+	text "おおっ！"
+	line "あぶねえ！"
 	done
 
 TrainerRoute19G1IAfterText:
-	text "我抽筋了！"
-	line "咕嚕，咕嚕……"
+	text "足がつった！"
+	line "ごぼっ、ごぼっ……"
 	done
 
 TrainerRoute19G1JSeenText:
-	text "我游到這裡，"
-	line "可是好累。"
+	text "ここまで泳いだけど"
+	line "もう疲れたよ。"
 	done
 
 TrainerRoute19G1JBeatenText:
-	text "我"
-	line "筋疲力盡了……"
+	text "もう"
+	line "くたくただよ……"
 	done
 
 TrainerRoute19G1JAfterText:
-	text "拉普拉斯那麼大，"
-	line "騎在上面一定"
-	cont "不會弄濕吧。"
+	text "ラプラスは大きいから"
+	line "背中に乗っても"
+	cont "ぬれないんだろうね。"
 	done
 
 Route19G1SignText:
-	text "水路１９號"
-	line "淺紅市－"
-	cont "雙子島"
+	text "19番水道"
+	line "セキチクシティ"
+	cont "フタゴ島"
 	done
 Route19Gen1_MapEvents:
 	db 0, 0 ; filler

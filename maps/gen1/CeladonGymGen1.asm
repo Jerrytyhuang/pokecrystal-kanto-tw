@@ -147,202 +147,202 @@ TrainerCeladonGymG1CooltrainerF:
 
 
 TrainerCeladonGymG1LassASeenText:
-	text "喂！"
-	para "這裡不准你進來！"
+	text "おい！"
+	para "ここは立入禁止よ！"
 	done
 
 TrainerCeladonGymG1LassABeatenText:
-	text "你太"
-	line "粗魯了！"
+	text "なんて"
+	line "失礼なの！"
 	done
 
 TrainerCeladonGymG1LassAAfterText:
-	text "呸！"
-	line "真希望莉佳"
-	cont "把你打得落花流水！"
+	text "ふんっ！"
+	line "エリカ様がきっと"
+	cont "懲らしめてくれるわ！"
 	done
 
 TrainerCeladonGymG1BeautyASeenText:
-	text "我正覺得無聊呢。"
+	text "退屈してたのよ。"
 	done
 
 TrainerCeladonGymG1BeautyABeatenText:
-	text "我的"
-	line "妝啦！"
+	text "あっ、私の"
+	line "メイクがっ！"
 	done
 
 TrainerCeladonGymG1BeautyAAfterText:
-	text "草屬性寶可夢"
-	line "對水屬性很強！"
-	para "對岩石和地面屬性的"
-	line "寶可夢也很有優勢！"
+	text "くさポケモンは"
+	line "みずに強いのよ！"
+	para "いわやじめんの"
+	line "相手にも有利だわ！"
 	done
 
 TrainerCeladonGymG1PicnickerSeenText:
-	text "你該不會就是"
-	line "那個偷窺狂吧？"
+	text "あんた、もしかして"
+	line "例ののぞき魔？"
 	done
 
 TrainerCeladonGymG1PicnickerBeatenText:
-	text "嚇死"
-	line "我了！"
+	text "びっくり"
+	line "したわ！"
 	done
 
 TrainerCeladonGymG1PicnickerAfterText:
-	text "喔，你不是來偷看的"
+	text "あら、のぞきじゃ"
 	line "？"
-	cont "這裡常有人來偷看！"
+	cont "よくのぞきが来るの！"
 	done
 
 TrainerCeladonGymG1BeautyBSeenText:
-	text "看看我的"
-	line "草屬性寶可夢！"
-	para "牠們好容易養喔！"
+	text "私のくさポケモンを"
+	line "見てよ！"
+	para "育てやすいのよ！"
 	done
 
 TrainerCeladonGymG1BeautyBBeatenText:
-	text "不要！"
+	text "いやーっ！"
 	done
 
 TrainerCeladonGymG1BeautyBAfterText:
-	text "我們道館"
-	line "只用草屬性寶可夢！"
-	para "我們也用牠們"
-	line "來插花喔！"
+	text "このジムは"
+	line "くさポケモン専門よ！"
+	para "生け花にも"
+	line "使ってるのよ！"
 	done
 
 TrainerCeladonGymG1LassBSeenText:
-	text "不准帶蟲屬性或"
-	line "火屬性的寶可夢"
-	cont "進來這裡！"
+	text "むしやほのおの"
+	line "ポケモンはここに"
+	cont "持ち込み禁止よ！"
 	done
 
 TrainerCeladonGymG1LassBBeatenText:
-	text "啊！"
-	line "是你！"
+	text "あっ！"
+	line "あなた！"
 	done
 
 TrainerCeladonGymG1LassBAfterText:
-	text "我們的館主莉佳"
-	line "雖然很文靜，"
-	cont "實力卻非常堅強！"
+	text "リーダーのエリカ様は"
+	line "静かだけど"
+	cont "とっても強いわよ！"
 	done
 
 TrainerCeladonGymG1BeautyCSeenText:
-	text "很高興認識你。"
-	line "我的興趣是"
-	cont "培育寶可夢。"
+	text "はじめまして。"
+	line "私の趣味は"
+	cont "ポケモン育成なの。"
 	done
 
 TrainerCeladonGymG1BeautyCBeatenText:
-	text "哎呀！"
-	line "真了不起！"
+	text "まあ！"
+	line "お見事ね！"
 	done
 
 TrainerCeladonGymG1BeautyCAfterText:
-	text "我快要去相親了，"
-	line "得好好學習"
-	cont "怎麼有禮貌才行。"
+	text "もうすぐお見合いなの"
+	line "お行儀よくしないと"
+	cont "いけないわね。"
 	done
 
 TrainerCeladonGymG1CooltrainerFSeenText:
-	text "歡迎來到"
-	line "玉虹道館！"
-	para "你可別小看"
-	line "女孩子的力量！"
+	text "タマムシジムへ"
+	line "ようこそ！"
+	para "女の子のパワーを"
+	line "あまく見ないでよ！"
 	done
 
 TrainerCeladonGymG1CooltrainerFBeatenText:
-	text "哎呀！"
-	line "輸了！"
+	text "きゃっ！"
+	line "負けたわ！"
 	done
 
 TrainerCeladonGymG1CooltrainerFAfterText:
-	text "我今天沒有帶"
-	line "最強的寶可夢來！"
-	para "下次走著瞧！"
+	text "今日は一番強い子を"
+	line "連れてこなかったの！"
+	para "次は覚えてなさい！"
 	done
 
 CeladonGymG1ErikaIntroText:
-	text "你好。"
-	line "天氣真好呢，"
-	cont "好舒服喔。"
-	para "……哎呀……"
-	line "我好像打瞌睡了。"
-	cont "歡迎光臨。"
-	para "我叫莉佳，"
-	line "是玉虹道館的館主。"
-	para "我在教授插花的藝術"
+	text "こんにちは。"
+	line "いいお天気で"
+	cont "気持ちいいですわね。"
+	para "……あら……"
+	line "うとうとしてました。"
+	cont "いらっしゃいませ。"
+	para "わたくしエリカ、"
+	line "タマムシジムの主です"
+	para "生け花を教えていて"
 	line "。"
-	cont "我的寶可夢都是"
-	cont "草屬性的。"
-	para "啊，抱歉，"
-	line "我不知道你是想"
-	cont "向我挑戰。"
-	para "好吧，"
-	line "但我是不會輸的。"
+	cont "ポケモンもくさタイプ"
+	cont "ばかりですの。"
+	para "あら、ごめんなさい"
+	line "挑戦しに来たとは"
+	cont "知りませんでした。"
+	para "よろしいですわ、"
+	line "でも負けませんことよ"
 	done
 
 CeladonGymG1ErikaWinText:
-	text "哎呀！"
-	line "我認輸了。"
-	para "你真的非常強。"
-	para "我必須頒給你"
-	line "彩虹徽章。"
+	text "まあ！"
+	line "参りましたわ。"
+	para "本当にお強いですね。"
+	para "レインボーバッジを"
+	line "差し上げますわ。"
 	prompt
 
 CeladonGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "彩虹徽章！"
+	text "<PLAYER>は"
+	line "レインボーバッジ得た"
 	done
 
 CeladonGymG1BadgeInfoText:
-	text "有了彩虹徽章，"
-	line "等級５０以下的"
-	cont "寶可夢都會聽話。"
-	para "也能在對戰以外"
-	line "使用怪力。"
-	para "這個也請你收下。"
+	text "レインボーバッジで"
+	line "レベル50までの子が"
+	cont "言うことを聞きます。"
+	para "かいりきも外で"
+	line "使えるようになります"
+	para "こちらもどうぞ。"
 	done
 
 CeladonGymG1TMExplanationText:
-	text "學習器２１是遷怒。"
-	para "寶可夢越不親近你，"
-	line "威力就越大。"
+	text "技マシン21はやつあた"
+	para "懐いていないほど"
+	line "威力が上がりますわ。"
 	done
 
 CeladonGymG1NoRoomText:
-	text "你應該先騰出"
-	line "一些空間。"
+	text "持ち物を少し"
+	line "整理してくださいまし"
 	done
 
 CeladonGymG1AdviceText:
-	text "你在收集寶可夢嗎？"
-	line "真令人佩服。"
-	para "如果寶可夢不漂亮，"
-	line "我是不會收集的。"
+	text "図かんを集めてるの？"
+	line "感心しますわ。"
+	para "わたくしは綺麗でない"
+	line "ポケモンは集めません"
 	done
 
 CeladonGymG1RematchAskText:
-	text "你好，又見面了。"
-	para "我的寶可夢"
-	line "也長得更強壯了。"
-	para "要再比一場嗎？"
+	text "あら、またお会いしま"
+	para "わたくしのポケモンも"
+	line "強くなりましたわ。"
+	para "もう一度勝負します？"
 	done
 
 CeladonGymG1RematchAcceptText:
-	text "那麼，"
-	line "請多指教。"
+	text "それでは、"
+	line "お願いしますわ。"
 	done
 
 CeladonGymG1RematchWinText:
-	text "你果然很強呢。"
+	text "やはりお強いですね。"
 	prompt
 
 CeladonGymG1RematchAfterText:
-	text "和你對戰"
-	line "真是愉快。"
-	cont "歡迎隨時再來。"
+	text "あなたとの勝負は"
+	line "楽しかったですわ。"
+	cont "またいらしてください"
 	done
 CeladonGymGen1_MapEvents:
 	db 0, 0 ; filler

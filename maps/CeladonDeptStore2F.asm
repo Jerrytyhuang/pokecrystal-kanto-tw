@@ -36,28 +36,28 @@ CeladonDeptStore2FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore2FPokefanMText:
-	text "我最近才剛成為"
-	line "訓練家。"
+	text "最近トレーナーに"
+	line "なったばかりでね。"
 
-	para "是兒子要我來試"
-	line "試看的。"
+	para "息子にやってみろと"
+	line "言われたんだ。"
 
-	para "這裡方便的道具"
-	line "種類真是豐富呢"
+	para "ここは便利な道具が"
+	line "たくさんあるね。"
 	cont "。"
 	done
 
 CeladonDeptStore2FYoungsterText:
-	text "我爸爸記道具的"
-	line "名稱和用法記到"
-	cont "頭都昏了……"
+	text "パパは道具の名前や"
+	line "使い方を覚えるので"
+	cont "もうヘトヘトだよ……"
 	done
 
 CeladonDeptStore2FDirectoryText:
-	text "給訓練家的頂級"
-	line "嚴選道具！"
+	text "トレーナーのための"
+	line "厳選グッズ！"
 
-	para "2樓 訓練家賣場"
+	para "2F トレーナーズ"
 	done
 
 CeladonDeptStore2F_MapEvents:

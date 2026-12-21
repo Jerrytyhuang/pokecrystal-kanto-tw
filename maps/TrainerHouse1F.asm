@@ -35,79 +35,79 @@ TrainerHouseIllegibleBook:
 	jumptext TrainerHouseIllegibleText
 
 TrainerHouse1FReceptionistText:
-	text "歡迎來到訓練家"
-	line "之屋，常磐市最新"
-	cont "、最熱門的地方。"
+	text "トレーナーハウスへ"
+	line "ようこそ！トキワで"
+	cont "一番人気の施設です。"
 
-	para "這裡僅對訓練家"
-	line "開放。"
+	para "トレーナーの方のみ"
+	line "入場できます。"
 
-	para "您可以在樓下與"
-	line "頂尖好手切磋對戰"
+	para "地下で腕利きの相手と"
+	line "練習試合ができますよ"
 	cont "。"
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "常磐市是距離石英"
-	line "高原最近的城鎮。"
+	text "トキワはセキエイ高原"
+	line "に一番近い街です。"
 
-	para "因為有許多訓練家"
-	line "前往石英高原時會"
-	cont "經過這裡，所以才"
-	cont "蓋了這座設施。"
+	para "多くのトレーナーが"
+	line "高原へ行く前にここを"
+	cont "通るため、この施設が"
+	cont "建てられました。"
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "樓下會舉辦練習賽"
-	line "喔。"
+	text "地下で練習試合が"
+	line "行われているのよ。"
 
-	para "我真想見識一下"
-	line "來自城都的訓練家"
-	cont "有多厲害呢。"
+	para "ジョウトのトレーナー"
+	line "がどれほど強いか"
+	cont "見てみたいわね。"
 	done
 
 TrainerHouse1FYoungsterText:
-	text "如果不走遍各地、"
-	line "和形形色色的人"
-	cont "對戰，大概就無法"
-	cont "成為冠軍吧。"
+	text "いろんな場所を旅して"
+	line "戦わないと王者には"
+	cont "なれないのかも"
+	cont "しれないな。"
 
-	para "來自真新鎮的冠軍"
-	line "就曾走遍關都的"
-	cont "每一座城鎮呢。"
+	para "マサラ出身の王者は"
+	line "カントー中の街を"
+	cont "回ったそうだよ。"
 	done
 
 TrainerHouse1FGentlemanText:
-	text "呼……我正在從"
-	line "寶可夢對戰中稍作"
-	cont "休息。"
+	text "ふう……バトルの"
+	line "合間にちょっと"
+	cont "休憩中なんだ。"
 	done
 
 TrainerHouseSign1Text:
-	text "樓下的對戰場會"
-	line "舉辦練習賽。"
+	text "地下のバトル場で"
+	line "練習試合ができるぞ。"
 
-	para "歡迎實力堅強的"
-	line "訓練家前來參加。"
+	para "腕に自信のある者は"
+	line "ぜひ参加してくれ。"
 	done
 
 TrainerHouseSign2Text:
-	text "練習賽沒有任何"
-	line "規則限制。"
+	text "練習試合にルールは"
+	line "一切なし。"
 
-	para "就像在野外對戰"
-	line "一樣，百無禁忌！"
+	para "野生の戦いの如く"
+	line "何でもありだぜ！"
 	done
 
 TrainerHouseIllegibleText:
-	text "……這是什麼？"
-	line "戰術筆記嗎？"
+	text "……なんだこれ？"
+	line "戦術メモかな？"
 
-	para "這字跡簡直像"
-	line "大岩蛇爬過一樣……"
+	para "イワークが這った"
+	line "みたいな字だな……"
 
-	para "完全看不懂寫了"
-	line "什麼……"
+	para "さっぱり読めや"
+	line "しないな……"
 	done
 
 TrainerHouse1F_MapEvents:

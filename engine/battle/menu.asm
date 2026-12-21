@@ -43,10 +43,10 @@ BattleMenuHeader:
 	dbw BANK(@), NULL
 
 .Text:
-	db "戰鬥@"
-	db "寶可夢@"
-	db "背包@"
-	db "逃走@"
+	db "たたかう@"
+	db "ポケモン@"
+	db "バッグ@"
+	db "にげる@"
 
 SafariBattleMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -63,10 +63,10 @@ SafariBattleMenuHeader:
 	dba .PrintSafariBallsRemaining
 
 .Text:
-	db "狩獵球×  @"
-	db "丟泥巴@"
-	db "丟餌@"
-	db "逃走@"
+	db "サファリ球×  @"
+	db "石を投げる@"
+	db "エサを投げる@"
+	db "にげる@"
 
 .PrintSafariBallsRemaining:
 	hlcoord 9, 13
@@ -89,10 +89,10 @@ ContestBattleMenuHeader:
 	dba .PrintParkBallsRemaining
 
 .Text:
-	db "戰鬥@"
-	db "寶可夢@"
-	db "園林球×  @"
-	db "逃走@"
+	db "たたかう@"
+	db "ポケモン@"
+	db "パーク球×  @"
+	db "にげる@"
 
 .PrintParkBallsRemaining:
 	hlcoord 13, 15

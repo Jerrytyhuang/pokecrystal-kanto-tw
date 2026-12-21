@@ -1,70 +1,70 @@
 BethAnswerPhoneText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "早安。"
+	para "あら、<PLAY_G>。"
+	line "おはよう。"
 
 	para ""
 	done
 
 BethAnswerPhoneDayText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，嗨，<PLAY_G>。"
+	para "あら、やあ<PLAY_G>。"
 	done
 
 BethAnswerPhoneNiteText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "晚安。"
+	para "あら、<PLAY_G>。"
+	line "こんばんは。"
 	done
 
 BethGreetText:
-	text "早安，<PLAY_G>！"
+	text "おはよう、<PLAY_G>！"
 
-	para "我是@"
+	para "あたし、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "你還在睡覺嗎？"
+	line "まだねむいの？"
 	done
 
 BethGreetDayText:
-	text "<PLAY_G>，嗨！"
-	line "我是@"
+	text "<PLAY_G>、やあ！"
+	line "あたし、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "現在有空嗎？"
+	para "いまひま？"
 	done
 
 BethGreetNiteText:
-	text "嗨，<PLAY_G>。"
-	line "晚安。"
+	text "やあ、<PLAY_G>。"
+	line "こんばんは。"
 
-	para "我是@"
+	para "あたし、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "希望你還沒睡。"
+	para "まだおきてるかしら。"
 	done
 
 BethGenericText:
-	text "你是那種常去寶可"
-	line "夢中心的人嗎？"
+	text "あなたポケモンセンター"
+	line "よくいくほう？"
 
-	para "我每天都會去喔。"
-	line "隨時注意寶可夢的"
+	para "あたしはまいにちよ。"
+	line "ポケモンのけんこうを"
 
-	para "健康，是身為訓練"
-	line "家的基本功呢。"
+	para "きづかうのが"
+	line "トレーナーのきほんよ。"
 	done

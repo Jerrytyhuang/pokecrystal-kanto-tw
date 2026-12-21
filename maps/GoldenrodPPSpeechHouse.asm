@@ -23,21 +23,21 @@ GoldenrodPPSpeechHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodPPSpeechHouseFisherText:
-	text "有一次我在對戰的時"
-	line "候，我的寶可夢突然"
-	cont "使不出任何招式了。"
-	para "原來是招式的「招式"
-	line "點數」，也就是PP全"
-	cont "用光了！"
+	text "しょうぶのときに"
+	line "ポケモンがわざを"
+	cont "だせなくなったんだ。"
+	para "どうやらわざのPPが"
+	line "ぜんぶなくなった"
+	cont "らしいんだ！"
 	done
 
 GoldenrodPPSpeechHouseLassText:
-	text "就算寶可夢的體力還"
-	line "很健康，有時也會使"
-	cont "不出招式。"
-	para "遇到這種情況，去寶"
-	line "可夢中心回復或使用"
-	cont "道具就行了。"
+	text "たいりょくがあっても"
+	line "わざがだせないことも"
+	cont "あるんだね。"
+	para "そんなときはセンターか"
+	line "どうぐでかいふく"
+	cont "すればいいんだよ。"
 	done
 
 GoldenrodPPSpeechHouse_MapEvents:

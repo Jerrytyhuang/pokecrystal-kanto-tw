@@ -181,149 +181,149 @@ Route39HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
 Route39MiltankText:
-	text "大奶罐：哞哞！"
+	text "ミルタンク「モーモー」"
 	done
 
 SailorEugeneSeenText:
-	text "我剛回到淺蔥市。"
+	text "アサギに戻ったばかり"
 
-	para "來場寶可夢對戰"
-	line "如何？"
+	para "ポケモン勝負は"
+	line "いかがかな？"
 	done
 
 SailorEugeneBeatenText:
-	text "哇啊啊啊！"
+	text "うわあああっ！"
 	done
 
 SailorEugeneAfterBattleText:
-	text "我的寶可夢都是在"
-	line "海外收服並培育的"
+	text "俺のポケモンは海外で"
+	line "捕まえて育てたんだ。"
 	cont "。"
 
-	para "牠們是我漫長航程"
-	line "上的好夥伴。"
+	para "長い船旅の"
+	line "いい相棒さ。"
 	done
 
 PokefanmDerekSeenText:
-	text "正好趁這個機會"
-	line "炫耀我的皮卡丘！"
+	text "自慢のピカチュウを"
+	line "見せびらかすチャンス"
 	done
 
 PokefanmDerekBeatenText:
-	text "我都還沒來得及"
-	line "炫耀皮卡丘呢……"
+	text "まだピカチュウを"
+	line "見せてもないのに……"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "我才不聽你炫耀！"
+	text "自慢話は聞かないわ！"
 
-	para "我們寶可夢迷有個"
-	line "原則，就是絕不聽"
-	cont "別人炫耀！"
+	para "他人の自慢を聞かない"
+	line "のがファン同士の"
+	cont "ルールなのよ！"
 	done
 
 PokefanfRuthSeenText:
-	text "多麼可愛的寶可夢"
-	line "呀。"
+	text "なんてかわいい"
+	line "ポケモンなの。"
 
-	para "我們一起讓彼此的"
-	line "寶可夢亮亮相吧。"
+	para "お互いにポケモンを"
+	line "見せ合いましょうよ。"
 	done
 
 PokefanfRuthBeatenText:
-	text "輸了我也沒關係。"
+	text "負けてもいいの。"
 	done
 
 PokefanfRuthAfterBattleText:
-	text "你知道幼年寶可夢"
-	line "嗎？"
+	text "ベイビィポケモンって"
+	line "知ってる？"
 
-	para "牠們肯定超級可愛"
-	line "的！"
+	para "きっと超かわいい"
+	line "わよね！"
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "皮卡丘最棒了！"
-	line "你也這麼覺得吧？"
+	text "ピカチュウは最高よ！"
+	line "そう思わない？"
 	done
 
 PsychicNormanSeenText:
-	text "讓我看看你的"
-	line "寶可夢有多大能耐"
-	cont "吧。"
+	text "きみのポケモンの"
+	line "実力を"
+	cont "見せてもらおうか。"
 	done
 
 PsychicNormanBeatenText:
-	text "喔，你的寶可夢"
-	line "很有潛力呢。"
+	text "ほう、いい素質を"
+	line "持っているな。"
 	done
 
 PsychicNormanAfterBattleText:
-	text "你知道寶可夢各有"
-	line "不同的能力吧？"
+	text "ポケモンにはそれぞれ"
+	line "違う才能があるだろう"
 
-	para "人類其實也一樣，"
-	line "每個人都有各自的"
-	cont "潛力。"
+	para "人間も同じだ。"
+	line "誰にだって自分の"
+	cont "可能性があるのさ。"
 	done
 
 PokefanfJaimeHopeItGetsDarkText:
-	text "唔呼呼呼……真希望"
-	line "天快點黑下來。"
+	text "ふふふ……早く夜に"
+	line "ならないかしら。"
 	done
 
 PokefanfJaimeSeenText:
-	text "你來得正是時候。"
+	text "ちょうどいいわ。"
 
-	para "來對戰吧。"
+	para "勝負しましょう。"
 	done
 
 PokefanfJaimeBeatenText:
-	text "哎呀，真令人失望"
+	text "あら、残念だわ。"
 	line "……"
 	done
 
 PokefanfJaimeAfterBattleText:
-	text "我是在某個夜晚，"
-	line "在這條39號道路上"
-	cont "遇見我的喵喵的。"
+	text "ある夜この39番道路で"
+	line "ニャースと出会ったの"
+	cont "よ。"
 
-	para "雖然不知道原因，"
-	line "但牠似乎很喜歡"
-	cont "在這裡特訓。"
+	para "理由は分からないけど"
+	line "ここで特訓するのが"
+	cont "好きみたいでね。"
 
-	para "在這裡特訓的話，"
-	line "牠好像比在其他"
-	cont "地方更容易親近我"
-	cont "呢。"
+	para "ここで鍛えると"
+	line "よそよりも私に"
+	cont "懐きやすいみたい"
+	cont "なのよね。"
 	done
 
 Route39SignText:
-	text "39號道路"
+	text "39番道路"
 
-	para "淺蔥市 － 圓朱市"
+	para "アサギ － エンジュ"
 	done
 
 MoomooFarmSignText:
-	text "哞哞牧場"
+	text "モーモー牧場"
 
-	para "歡迎品嚐新鮮又"
-	line "美味的鮮奶"
+	para "新鮮でおいしい"
+	line "ミルクをどうぞ"
 	done
 
 Route39TrainerTipsText:
-	text "訓練家小知識"
+	text "トレーナーへの助言"
 
-	para "對樹木使出頭錘，"
-	line "就能把寶可夢震"
-	cont "下來。"
+	para "木にずつきすると"
+	line "ポケモンが落ちて"
+	cont "くるぞ。"
 
-	para "不同的樹會掉出"
-	line "不同種類的寶可夢"
+	para "木によって違う種類の"
+	line "ポケモンが出るから"
 	cont "。"
 
-	para "看到樹就試著使出"
-	line "頭錘看看吧！"
+	para "気になる木はどんどん"
+	line "ずつきしよう！"
 	done
 
 Route39_MapEvents:

@@ -61,161 +61,161 @@ Route20G1SeafoamIslandsSign:
 	jumptext Route20G1SeafoamIslandsSignText
 
 TrainerRoute20G1ASeenText:
-	text "這裡的水"
-	line "很淺。"
+	text "ここの みずは"
+	line "あさいんだよ。"
 	done
 
 TrainerRoute20G1ABeatenText:
-	text "嘩啦！"
+	text "バシャッ！"
 	done
 
 TrainerRoute20G1AAfterText:
-	text "真希望我也能"
-	line "騎著寶可夢。"
+	text "あたしも ポケモンに"
+	line "のって みたいな。"
 	done
 
 TrainerRoute20G1BSeenText:
-	text "雙子島是個"
-	line "安靜的"
-	cont "度假地點！"
+	text "ふたごじまは"
+	line "しずかな"
+	cont "バカンスに さいこう！"
 	done
 
 TrainerRoute20G1BBeatenText:
-	text "住手啦！"
+	text "やめてよお！"
 	done
 
 TrainerRoute20G1BAfterText:
-	text "這座島的地底"
-	line "有個巨大的"
-	cont "洞窟。"
+	text "この しまの したには"
+	line "おおきな どうくつが"
+	cont "あるんだよ。"
 	done
 
 TrainerRoute20G1CSeenText:
-	text "我最愛和魚兒"
-	line "一起漂浮了！"
+	text "さかなと いっしょに"
+	line "ぷかぷか うかぶのすき"
 	done
 
 TrainerRoute20G1CBeatenText:
-	text "好痛！"
+	text "いたっ！"
 	done
 
 TrainerRoute20G1CAfterText:
-	text "要不要和我"
-	line "一起漂浮？"
+	text "いっしょに"
+	line "うかばないかい？"
 	done
 
 TrainerRoute20G1DSeenText:
-	text "你也是來"
-	line "度假的嗎？"
+	text "きみも"
+	line "バカンスかい？"
 	done
 
 TrainerRoute20G1DBeatenText:
-	text "一點都"
-	line "不留情！"
+	text "ようしゃ"
+	line "ないんだな！"
 	done
 
 TrainerRoute20G1DAfterText:
-	text "雙子島以前"
-	line "是一座島喔！"
+	text "ふたごじまは むかし"
+	line "ひとつの しまだった！"
 	done
 
 TrainerRoute20G1ESeenText:
-	text "看看我"
-	line "結實的身材！"
+	text "オレの きたえた"
+	line "からだを みろ！"
 	done
 
 TrainerRoute20G1EBeatenText:
-	text "弱爆了！"
+	text "よわっちい！"
 	done
 
 TrainerRoute20G1EAfterText:
-	text "我應該鍛鍊"
-	line "我的寶可夢，"
-	cont "而不是我自己！"
+	text "じぶん じゃなく"
+	line "ポケモンを きたえる"
+	cont "べきだったぜ！"
 	done
 
 TrainerRoute20G1FSeenText:
-	text "你為什麼"
-	line "騎著寶可夢？"
-	cont "你不會游泳嗎？"
+	text "なんで ポケモンに"
+	line "のってるんだ？"
+	cont "およげないのか？"
 	done
 
 TrainerRoute20G1FBeatenText:
-	text "唉唷！"
-	line "被魚雷打中了！"
+	text "うわっ！"
+	line "ぎょらいに あたった！"
 	done
 
 TrainerRoute20G1FAfterText:
-	text "騎著寶可夢"
-	line "看起來真好玩！"
+	text "ポケモンに のるの"
+	line "たのしそうだな！"
 	done
 
 TrainerRoute20G1GSeenText:
-	text "我騎著我的"
-	line "鳥寶可夢"
-	cont "來到這裡！"
+	text "とりポケモンに のって"
+	line "ここまで"
+	cont "きたのよ！"
 	done
 
 TrainerRoute20G1GBeatenText:
-	text "喔"
-	line "不！"
+	text "ああっ"
+	line "だめっ！"
 	done
 
 TrainerRoute20G1GAfterText:
-	text "我的鳥"
-	line "沒辦法用飛翔"
-	cont "載我回去！"
+	text "この こじゃ"
+	line "そらをとぶで"
+	cont "かえれないよ！"
 	done
 
 TrainerRoute20G1HSeenText:
-	text "我男朋友送我"
-	line "好大的珍珠！"
+	text "かれしに おおきな"
+	line "真珠を もらったの！"
 	done
 
 TrainerRoute20G1HBeatenText:
-	text "別碰"
-	line "我的珍珠！"
+	text "しんじゅに"
+	line "さわらないで！"
 	done
 
 TrainerRoute20G1HAfterText:
-	text "我的珍珠放在"
-	line "刺甲貝裡面"
-	cont "會變大嗎？"
+	text "真珠を パルシェンに"
+	line "いれたら おおきく"
+	cont "なるのかな？"
 	done
 
 TrainerRoute20G1ISeenText:
-	text "我是從紅蓮島"
-	line "游過來的！"
+	text "グレンタウンから"
+	line "およいできたんだ！"
 	done
 
 TrainerRoute20G1IBeatenText:
-	text "我"
-	line "好失望！"
+	text "ああっ"
+	line "がっかりだ！"
 	done
 
 TrainerRoute20G1IAfterText:
-	text "紅蓮島上有棟"
-	line "廢棄的洋館"
-	cont "被寶可夢佔據了！"
+	text "グレンに ある やしき"
+	line "いまは ポケモンが"
+	cont "すみついてるらしい！"
 	done
 
 TrainerRoute20G1JSeenText:
-	text "西邊的紅蓮島"
-	line "有一間寶可夢"
-	cont "研究所。"
+	text "にしの グレンタウンに"
+	line "ポケモンけんきゅうじょ"
+	cont "が あるよ。"
 	done
 
 TrainerRoute20G1JBeatenText:
-	text "等一下！"
+	text "ちょっと まて！"
 	done
 
 TrainerRoute20G1JAfterText:
-	text "紅蓮島是一座"
-	line "火山島！"
+	text "グレンは かざんが"
+	line "ある しまなんだ！"
 	done
 
 Route20G1SeafoamIslandsSignText:
-	text "雙子島"
+	text "ふたごじま"
 	done
 Route20Gen1_MapEvents:
 	db 0, 0 ; filler

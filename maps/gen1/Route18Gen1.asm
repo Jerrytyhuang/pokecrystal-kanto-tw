@@ -33,61 +33,61 @@ Route18G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute18G1ASeenText:
-	text "我一定會檢查"
-	line "每片草叢，"
-	cont "找新的寶可夢。"
+	text "くさむらはぜんぶ"
+	line "しらべてあたらしい"
+	cont "ポケモンをさがすんだ。"
 	done
 
 TrainerRoute18G1ABeatenText:
-	text "嘖！"
+	text "ちぇっ！"
 	done
 
 TrainerRoute18G1AAfterText:
-	text "真希望我有"
-	line "自行車！"
+	text "じてんしゃが"
+	line "ほしいな！"
 	done
 
 TrainerRoute18G1BSeenText:
-	text "咕嚕咕～！"
-	line "我的鳥叫聲"
-	cont "怎麼樣？"
+	text "クルックー！"
+	line "とりのまね"
+	cont "うまいだろ？"
 	done
 
 TrainerRoute18G1BBeatenText:
-	text "被我"
-	line "煩到了吧！"
+	text "うるさかった"
+	line "かな！"
 	done
 
 TrainerRoute18G1BAfterText:
-	text "週末我也會"
-	line "收集海裡的"
-	cont "寶可夢！"
+	text "しゅうまつはうみの"
+	line "ポケモンも"
+	cont "あつめてるんだ！"
 	done
 
 TrainerRoute18G1CSeenText:
-	text "這是我的地盤！"
-	line "滾出去！"
+	text "ここはぼくのばしょだ！"
+	line "でてけ！"
 	done
 
 TrainerRoute18G1CBeatenText:
-	text "可惡！"
+	text "くそっ！"
 	done
 
 TrainerRoute18G1CAfterText:
-	text "這裡是我最愛的"
-	line "抓寶可夢"
-	cont "地點！"
+	text "ここはぼくのお気に"
+	line "いりのポケモン"
+	cont "ポイントなんだ！"
 	done
 
 Route18G1SignText:
-	text "１８號道路"
-	line "玉虹市－淺紅市"
+	text "１８ばんどうろ"
+	line "タマムシ－セキチク"
 	done
 
 Route18G1CyclingRoadSignText:
-	text "自行車道"
-	line "禁止行人"
-	cont "通行！"
+	text "サイクリングロード"
+	line "ほこうしゃは"
+	cont "つうこうきんし！"
 	done
 Route18Gen1_MapEvents:
 	db 0, 0 ; filler

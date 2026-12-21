@@ -114,118 +114,118 @@ ViridianCityMartSign:
 	jumpstd MartSignScript
 
 ViridianCityCoffeeGrampsQuestionText:
-	text "嘿，年輕人！我剛喝"
-	line "了兩杯咖啡，"
+	text "やあ若いの！"
+	line "コーヒーを2杯飲んで"
 
-	para "現在精神好得很！"
+	para "目が冴えてるぞ！"
 
-	para "我得找人說話，"
-	line "就拿你來湊數吧！"
+	para "話し相手が欲しい"
+	line "お前で我慢しよう！"
 
-	para "別看我現在這樣，"
-	line "以前可是捕捉寶可夢"
-	cont "的高手。"
+	para "こう見えてわしは"
+	line "昔ポケモン捕まえの"
+	cont "名人だったのだ。"
 
-	para "你相信嗎？"
+	para "信じるかね？"
 	done
 
 ViridianCityCoffeeGrampsBelievedText:
-	text "好好好。是啊，"
-	line "我當年可不是"
-	para "普通人物！"
+	text "よしよし。そうさ、"
+	line "わしは昔"
+	para "ただ者ではないぞ！"
 	done
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "什麼？你這小鬼！"
+	text "何だと小僧！"
 
-	para "要是我再年輕一點，"
-	line "一定給你點顏色"
-	cont "瞧瞧。哼！"
+	para "もう少し若けりゃ"
+	line "痛い目をみせて"
+	cont "やるのに。ふん！"
 	done
 
 ViridianCityGrampsNearGymText:
-	text "這間道館直到最近"
-	line "才有館主。"
+	text "このジムは最近"
+	line "リーダーが決まった。"
 
-	para "真新鎮來的年輕人"
-	line "當上了館主，"
+	para "マサラの若者が"
+	line "リーダーになったが"
 
-	para "但他常常不在。"
+	para "よく留守にしてるよ。"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "你要去挑戰館主嗎？"
+	text "挑むつもりかね？"
 
-	para "祝你好運。"
-	line "你會需要的。"
+	para "幸運を祈るよ。"
+	line "必要だろうからな。"
 	done
 
 ViridianCityDreamEaterFisherText:
-	text "呼啊……"
+	text "ふわあ…"
 
-	para "一定是在太陽底下"
-	line "睡著了。"
+	para "日の当たる所で"
+	line "寝てたみたいだ。"
 
-	para "……我夢見催眠貘"
-	line "把我的夢吃掉了。"
-	cont "很奇怪吧？"
+	para "…スリープにゆめを"
+	line "食われるゆめを見た。"
+	cont "妙だなあ。"
 
-	para "咦？"
-	line "這是什麼？"
+	para "おや？"
+	line "これは何だ？"
 
-	para "這張招式學習器是"
-	line "從哪裡來的？"
+	para "このわざマシンは"
+	line "どこから出たんだ？"
 
-	para "真嚇人！這張就給"
-	line "你吧。"
+	para "薄気味悪いから"
+	line "お前にやるよ。"
 	done
 
 ViridianCityDreamEaterFisherGotDreamEaterText:
-	text "招式學習器42是"
-	line "食夢……"
+	text "わざマシン42は"
+	line "ゆめくい……"
 
-	para "……呼嚕……"
+	para "……ぐう……"
 	done
 
 ViridianCityYoungsterText:
-	text "聽說常磐森林的地上"
-	line "有很多道具。"
+	text "トキワの森には"
+	line "色々落ちてるらしい。"
 	done
 
 ViridianCitySignText:
-	text "常磐市"
+	text "トキワシティ"
 
-	para "永遠翠綠的樂園"
+	para "緑が永遠に続く楽園"
 	done
 
 ViridianGymSignText:
-	text "常磐市寶可夢道館"
-	line "館主：……"
+	text "トキワポケモンジム"
+	line "リーダー：……"
 
-	para "後面的字看不清楚"
-	line "了……"
+	para "この先の文字が"
+	line "読めない……"
 	done
 
 ViridianCityWelcomeSignText:
-	text "歡迎來到常磐市"
+	text "ようこそトキワへ"
 
-	para "通往石英高原的"
-	line "大門"
+	para "セキエイ高原へ"
+	line "続く玄関口"
 	done
 
 TrainerHouseSignText:
-	text "訓練家之家"
+	text "トレーナーハウス"
 
-	para "頂尖訓練家的對戰"
-	line "俱樂部"
+	para "一流トレーナーの"
+	line "対戦クラブ"
 	done
 
 ViridianCityNorthBlockedText:
-	text "老爺爺正在施展絕招"
-	line "……還沒醒過來。"
+	text "おじいさんが技を"
+	line "使っている…まだ"
 
-	para "暫時沒辦法從北邊"
-	line "離開。"
+	para "北からは"
+	line "出られない。"
 	done
 
 ViridianCity_MapEvents:

@@ -34,19 +34,19 @@ Route17Route18GateCannotPassMovement:
 	step_end
 
 Route17Route18GateOfficerText:
-	text "自行車道"
-	line "上坡起點"
+	text "サイクリングロード"
+	line "さかのぼり ぐち"
 	done
 
 Route17Route18GateCannotPassText:
-	text "等一下！你沒有"
-	line "自行車嗎？"
+	text "まって！ じてんしゃ"
+	line "もって ないのか？"
 
-	para "前面就是自行車道"
-	line "了。"
+	para "さきは サイクリング"
+	line "ロード だぞ。"
 
-	para "必須有自行車才能"
-	line "進去喔。"
+	para "じてんしゃが ないと"
+	line "とおれない ぞ。"
 	done
 
 Route17Route18Gate_MapEvents:

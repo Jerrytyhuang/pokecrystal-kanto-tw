@@ -1,10 +1,10 @@
-	db "鼠@" ; species name
+	db "ねずみ@" ; species name
 	dw 8, 300 ; height (dm), weight (hg)
 
-	db   "如果臉頰電囊裡的"
-	next "電力消耗殆盡了，"
-	next "就會把長長的尾巴"
+	db   "頬の電気袋が空っぽに"
+	next "なると、長い尻尾を"
+	next "まっすぐ立てて"
 
-	page "高高豎起，藉此從"
-	next "大氣之中收集並"
-	next "補充新的電能。@"
+	page "空気中から新しい"
+	next "電気を集めて"
+	next "充電するのだ。@"

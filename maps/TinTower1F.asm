@@ -308,163 +308,163 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "米那君：太棒了！"
-	line "簡直棒呆了！"
+	text "ミナキ：すばらしい！"
+	line "さいこうだ！"
 
-	para "我從沒看過這麼"
-	line "精彩的對戰。"
+	para "こんなすごいしょうぶは"
+	line "はじめてみた。"
 
-	para "看得真是讓人"
-	line "熱血沸騰啊。"
+	para "むねがアツくなる"
+	line "たたかいだったよ。"
 
-	para "水君雖然很強，"
-	line "但<PLAYER>你"
-	cont "更加了不起！"
+	para "スイクンもすごいけど"
+	line "<PLAYER>、きみは"
+	cont "もっとすごい！"
 
-	para "聽說水君神秘的"
-	line "力量能召喚出"
-	cont "虹色的寶可夢。"
+	para "スイクンのふしぎな"
+	line "ちからがにじいろの"
+	cont "ポケモンをよぶという。"
 
-	para "說不定、說不定"
-	line "今天發生的事"
-	cont "會讓牠現身呢。"
+	para "もしかしたら"
+	line "きょうのことで"
+	cont "あらわれるかもな。"
 
-	para "我要去更深入研究"
-	line "這些傳說了。"
+	para "もっとふかくでんせつを"
+	line "しらべてみるよ。"
 
-	para "謝謝你讓我看到"
-	line "這麼棒的對戰。"
+	para "いいしょうぶを"
+	line "みせてくれてありがとう"
 
-	para "再見，<PLAYER>！"
+	para "またな、<PLAYER>！"
 	done
 
 TinTower1FSage1Text:
-	text "根據傳說…"
+	text "でんせつによると……"
 
-	para "當寶可夢與人類的"
-	line "心靈相通時，"
+	para "ひととポケモンの"
+	line "こころがかよいあうとき"
 
-	para "虹色寶可夢就會"
-	line "從天而降…"
+	para "にじいろのポケモンが"
+	line "まいおりるという……"
 
-	para "這是不是代表"
-	line "傳說的寶可夢正在"
-	cont "考驗我們人類呢？"
+	para "でんせつのポケモンが"
+	line "ぼくらひとをためして"
+	cont "いるのかな？"
 	done
 
 TinTower1FSage2Text:
-	text "鐘之塔燒毀時，"
-	line "據說有三隻無名的"
-	cont "寶可夢葬身火海。"
+	text "かねのとうがもえたとき"
+	line "なもない3びきの"
+	cont "ポケモンがしんだ。"
 
-	para "真是悲劇啊。"
+	para "かなしいことじゃ。"
 
-	para "然而…"
+	para "しかし……"
 
-	para "虹色的寶可夢…"
+	para "にじいろのポケモン……"
 
-	para "也就是說…"
+	para "つまり……"
 
-	para "鳳王從天而降，"
-	line "賜予那三隻寶可夢"
-	cont "全新的生命。"
+	para "ホウオウがまいおりて"
+	line "3びきのポケモンに"
+	cont "いのちをさずけた。"
 
-	para "牠們就是…"
+	para "それが……"
 
-	para "水君、炎帝和雷公。"
+	para "スイクン、エンテイ、"
 
-	para "人們都是這麼說的。"
+	para "ライコウなのじゃ。"
 	done
 
 TinTower1FSage3Text:
-	text "據說建造這兩座塔"
-	line "是為了培養寶可夢"
-	cont "與人類之間的友情"
-	cont "和希望。"
+	text "2つのとうはひとと"
+	line "ポケモンのゆうじょうと"
+	cont "きぼうをはぐくむため"
+	cont "たてられたという。"
 
-	para "那是七百年前的事，"
-	line "但那份理想至今"
-	cont "仍然十分重要。"
+	para "700ねんまえのはなし"
+	line "だがそのおもいはいまも"
+	cont "かわっておらん。"
 	done
 
 TinTower1FSage4Text1:
-	text "鳳王似乎已經降臨"
-	line "在這座鈴鐺塔上了！"
+	text "ホウオウがこのスズの"
+	line "とうにおりたったぞ！"
 	done
 
 TinTower1FSage5Text1:
-	text "這個能保護你。"
-	line "收下吧。"
+	text "これがおまえをまもる。"
+	line "うけとれ。"
 	done
 
 TinTower1FSage5Text2:
-	text "好了，去吧。"
+	text "さあ、いけ。"
 	done
 
 TinTower1FSage6Text1:
-	text "我相信你正在"
-	line "接受考驗。"
+	text "おまえはためされて"
+	line "いるのだ。"
 
-	para "拋開心中的迷惘，"
-	line "繼續前進吧。"
+	para "まよいをすてて"
+	line "まえにすすめ。"
 	done
 
 TinTower1FEusineHoOhText:
-	text "我就知道。"
+	text "やっぱりな。"
 
-	para "我就知道<PLAYER>"
-	line "一定能見到虹色"
-	cont "寶可夢。"
+	para "<PLAYER>ならきっと"
+	line "にじいろのポケモンに"
+	cont "あえるとおもってたよ。"
 
-	para "一切都跟我想像中"
-	line "一模一樣。"
+	para "すべてぼくの"
+	line "おもったとおりだ。"
 
-	para "我的研究還算"
-	line "不錯吧。"
+	para "けんきゅうのせいかも"
+	line "なかなかだろ。"
 
-	para "我要繼續研究寶可夢"
-	line "成為寶可夢狂！"
+	para "これからもポケモンを"
+	line "おいかけるぞ！"
 	done
 
 TinTower1FSage4Text2:
-	text "據說傳說的寶可夢"
-	line "代表著三種力量…"
+	text "でんせつのポケモンは"
+	line "3つのちからをあらわす"
 
-	para "擊中塔的雷電。"
+	para "とうをうったいかずち。"
 
-	para "燒毀塔的烈火。"
+	para "とうをやいたほのお。"
 
-	para "以及熄滅大火的雨…"
+	para "ひをけしたあめ……"
 	done
 
 TinTower1FSage5Text3:
-	text "傳說的寶可夢"
-	line "出現的時候…"
+	text "でんせつのポケモンが"
+	line "あらわれたとき……"
 
-	para "看到牠們現身的人"
-	line "都感到十分恐懼。"
+	para "みたひとはみんな"
+	line "おそれおののいた。"
 
-	para "甚至…"
+	para "さらに……"
 
-	para "有些人還發動了"
-	line "徒勞無功的攻擊。"
+	para "むだとはしらずに"
+	line "こうげきしたものもいた"
 
-	para "傳說的寶可夢知道"
-	line "自己的力量，便不理"
-	cont "恐慌的人們離開了。"
+	para "でんせつのポケモンは"
+	line "それをしってひとびとを"
+	cont "はなれていった。"
 	done
 
 TinTower1FSage6Text2:
-	text "在傳說的寶可夢中，"
-	line "據說水君和鳳王"
-	cont "最為親近。"
+	text "スイクンとホウオウは"
+	line "とくにしたしいと"
+	cont "いわれている。"
 
-	para "我也聽說這可能跟"
-	line "未知圖騰有關。"
+	para "アンノーンとも"
+	line "かんけいがあるらしい。"
 
-	para "未知圖騰一定與水君"
-	line "之間有著某種"
-	cont "合作的羈絆。"
+	para "アンノーンとスイクンは"
+	line "きっとふしぎな"
+	cont "きずなでむすばれてる。"
 	done
 
 TinTower1F_MapEvents:

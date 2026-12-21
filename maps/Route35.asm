@@ -275,173 +275,173 @@ Route35FruitTree:
 	fruittree FRUITTREE_ROUTE_35
 
 CamperIvanSeenText:
-	text "我一直在收聽廣播"
-	line "裡的寶可夢情報。"
+	text "ラジオのポケモン講座"
+	line "を聞いてるんだ。"
 
-	para "我覺得我變強了。"
+	para "強くなった気分だぜ。"
 	done
 
 CamperIvanBeatenText:
-	text "我認輸了！"
+	text "参りました！"
 	done
 
 CamperIvanAfterBattleText:
-	text "廣播裡的音樂會"
-	line "改變野生寶可夢"
-	cont "的心情喔。"
+	text "ラジオの音楽で野生の"
+	line "ポケモンの気分が"
+	cont "変わるんだってさ。"
 	done
 
 CamperElliotSeenText:
-	text "我要在女朋友面前"
-	line "展現我的帥氣！"
+	text "彼女の前でカッコいい"
+	line "ところを見せるぞ！"
 	done
 
 CamperElliotBeatenText:
-	text "真希望你能讓我"
-	line "贏一次……"
+	text "一回くらい勝たせて"
+	line "くれてもいいのに……"
 	done
 
 CamperElliotAfterBattleText:
-	text "在女朋友面前"
-	line "丟臉了……"
+	text "彼女の前で恥を"
+	line "かいてしまった……"
 	done
 
 PicnickerBrookeSeenText:
-	text "我男朋友太弱了，"
-	line "根本靠不住。"
+	text "彼氏弱すぎて"
+	line "頼りにならないの。"
 	done
 
 PicnickerBrookeBeatenText:
-	text "天啊！你好強喔！"
+	text "わあ！あなた強いね！"
 	done
 
 PicnickerBrookeAfterBattleText:
-	text "比起男朋友，我的"
-	line "寶可夢可靠多了。"
+	text "彼氏よりポケモンの"
+	line "方が頼りになるわ。"
 	done
 
 PicnickerKimSeenText:
-	text "你也要去道館嗎？"
-	line "我也是喔！"
+	text "あなたもジムに行くの"
+	line "私もよ！"
 	done
 
 PicnickerKimBeatenText:
-	text "喔，我贏不了……"
+	text "ああ、勝てないわ……"
 	done
 
 PicnickerKimAfterBattleText:
-	text "道館徽章好漂亮，"
-	line "我正在收集呢。"
+	text "ジムバッジって綺麗。"
+	line "集めてるのよ。"
 	done
 
 BirdKeeperBryanSeenText:
-	text "你都用哪一種"
-	line "精靈球呢？"
+	text "きみはどのボールを"
+	line "使ってるんだい？"
 	done
 
 BirdKeeperBryanBeatenText:
-	text "哎呀！速度不夠快"
-	line "啊！"
+	text "おっと！速さが"
+	line "足りなかったな！"
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "有些寶可夢會"
-	line "立刻逃走。"
+	text "すぐに逃げ出す"
+	line "ポケモンもいるんだ。"
 
-	para "試著用鋼鐵做的"
-	line "速度球收服吧。"
+	para "ガンテツさんの"
+	line "スピードボールを使う"
 
-	para "每次撿到白柑果，"
-	line "我都會拿給鋼鐵。"
+	para "といいぞ。しろぼんぐ"
+	line "りを渡すといつでも"
 
-	para "他會幫我做成"
-	line "特製的精靈球。"
+	para "特製ボールを"
+	line "作ってくれるんだ。"
 	done
 
 JugglerIrwin1SeenText:
-	text "見識一下我優雅的"
-	line "丟球技巧吧！"
+	text "俺の華麗なボール投げ"
+	line "を見せてやるよ！"
 	done
 
 JugglerIrwin1BeatenText:
-	text "呼！真是令人震驚"
-	line "的實力！"
+	text "ふう！驚きの実力"
+	line "だな！"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "我本來想用自豪的"
-	line "寶可夢驚豔你的。"
+	text "自慢のポケモンで"
+	line "驚かせようと思ったのに"
 
-	para "結果反被你的實力"
-	line "給震懾住了！"
+	para "逆にきみの強さに"
+	line "驚かされたよ！"
 	done
 
 BugCatcherArnieSeenText:
-	text "只要有蟲寶可夢"
-	line "出沒，哪裡我都去"
-	cont "喔！"
+	text "むしポケモンがいれば"
+	line "どこへだって行くぜ！"
+	cont "おっす！"
 	done
 
 BugCatcherArnieBeatenText:
-	text "咦？我怎麼會輸……"
+	text "あれ？なんで負けた？"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "我的毛球幫我拿過"
-	line "自然公園捕蟲大賽"
-	cont "的冠軍喔！"
+	text "俺のコンパンで"
+	line "虫取り大会に"
+	cont "優勝したんだぞ！"
 	done
 
 BugCatcherArnieYanmaText:
-	text "哇……你看那邊有"
-	line "好多蜻蜻蜓！"
+	text "わあ……あそこに"
+	line "ヤンヤンマがいっぱい"
 
-	para "我驚訝得連步子"
-	line "都邁不開了。"
+	para "びっくりして動けなく"
+	line "なっちゃったよ。"
 	done
 
 FirebreatherWaltSeenText:
-	text "我正在練習噴火的"
-	line "特技喔。"
+	text "火吹きの芸を"
+	line "練習してるんだ！"
 	done
 
 FirebreatherWaltBeatenText:
-	text "好燙！差點把鼻頭"
-	line "給烤焦了！"
+	text "あちち！鼻先が"
+	line "焦げそうだったぜ！"
 	done
 
 FirebreatherWaltAfterBattleText:
-	text "廣播播放的寶可夢"
-	line "進行曲能吸引野生"
-	cont "寶可夢靠近喔。"
+	text "ラジオのマーチは"
+	line "野生ポケモンを"
+	cont "引き寄せるんだって。"
 	done
 
 OfficerDirkSeenText:
-	text "夜晚暗藏著危險！"
+	text "夜は危険がいっぱいだ"
 	done
 
 OfficerDirkBeatenText:
-	text "哎呀呀！"
+	text "おやまあ！"
 	done
 
 OfficerDirkAfterBattleText:
-	text "夜晚確實有夜晚"
-	line "獨特的樂趣。"
+	text "夜には夜の"
+	line "楽しさがあるさ。"
 
-	para "不過別太勉強了，"
-	line "知道嗎？"
+	para "でも無理するんじゃ"
+	line "ないぞ？"
 	done
 
 OfficerDirkPrettyToughText:
-	text "你的寶可夢看起來"
-	line "都很可靠呢。"
+	text "頼もしいポケモン"
+	line "たちだなあ。"
 
-	para "這樣不管去哪裡"
-	line "都很安全了。"
+	para "それならどこへ行っても"
+	line "安心だね。"
 	done
 
 Route35SignText:
-	text "35號道路"
+	text "35番道路"
 	done
 
 Route35_MapEvents:

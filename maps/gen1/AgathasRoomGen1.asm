@@ -61,47 +61,47 @@ AgathaG1Script:
 
 
 AgathaG1IntroText:
-	text "我是四天王的"
-	line "菊子！"
-	para "大木對你"
-	line "很感興趣呢，"
-	cont "孩子！"
-	para "那個老糊塗"
-	line "以前也是又強"
-	cont "又帥的！"
-	cont "不過那是幾十年"
-	cont "前的事了！"
-	para "現在他只想"
-	line "擺弄他的"
-	cont "寶可夢圖鑑！"
-	cont "他錯了！"
-	para "寶可夢是"
-	line "用來戰鬥的！"
+	text "わしは してんのうの"
+	line "キクコ じゃ！"
+	para "オーキドが おまえに"
+	line "きょうみを もって"
+	cont "おるようじゃな！"
+	para "あの おいぼれも"
+	line "むかしは つよくて"
+	cont "いいおとこ じゃった！"
+	cont "だが それも なんじゅう"
+	cont "ねんも まえのはなし！"
+	para "いまでは ずかんなぞ"
+	line "いじって ばかりじゃ！"
+	cont "ポケモンずかん など"
+	cont "まちがっておる！"
+	para "ポケモンは"
+	line "たたかうもの じゃ！"
 	para "<PLAYER>！"
-	line "我讓你看看"
-	cont "真正的訓練家"
-	cont "是怎麼戰鬥的！"
+	line "本当のトレーナーの"
+	cont "たたかいという ものを"
+	cont "みせて やろう！"
 	done
 
 AgathaG1WinText:
-	text "呼呼！"
-	line "你真是個"
-	cont "特別的孩子！"
+	text "ほっほっ！"
+	line "おまえは とくべつな"
+	cont "こども じゃな！"
 	prompt
 
 AgathaG1AfterText:
-	text "你贏了！"
-	line "我現在明白"
-	cont "那個老糊塗"
-	cont "看上你哪一點了！"
-	para "我沒什麼"
-	line "好說的了！"
-	cont "快走吧，孩子！"
+	text "おまえの かちじゃ！"
+	line "あの おいぼれが"
+	cont "おまえを みこんだ"
+	cont "わけが わかったぞ！"
+	para "もう わしからは"
+	line "いうことは ない！"
+	cont "さあ いけ、こどもよ！"
 	done
 
 AgathaG1DontRunAwayText:
-	text "某人的聲音："
-	line "不要逃跑！"
+	text "だれの こえか："
+	line "にげるな！"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
 AgathaG1WalkInMovement:

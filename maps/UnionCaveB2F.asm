@@ -75,58 +75,58 @@ UnionCaveB2FHyperPotion:
 	itemball HYPER_POTION
 
 CooltrainermNickSeenText:
-	text "世上有兩種人。"
-	para "有品味的人，"
-	line "和沒品味的人。"
-	para "你是哪一種？"
+	text "よのなかには"
+	para "センスのあるひとと"
+	line "ないひとがいる。"
+	para "きみはどっちだ？"
 	done
 
 CooltrainermNickBeatenText:
-	text "你的品味"
-	line "真是耀眼！"
+	text "きみのセンスは"
+	line "かがやいているぞ！"
 	done
 
 CooltrainermNickAfterBattleText:
-	text "我承認，你的"
-	line "寶可夢風格"
-	cont "既亮眼又多彩。"
-	para "你一定會越來越強！"
+	text "みとめよう、きみの"
+	line "スタイルはあざやかで"
+	cont "カラフルだ。"
+	para "もっとつよくなるぞ！"
 	done
 
 CooltrainerfGwenSeenText:
-	text "我正在修行。"
-	line "要不要來一場？"
+	text "しゅぎょうちゅうだ。"
+	line "しょうぶするか？"
 	done
 
 CooltrainerfGwenBeatenText:
-	text "啊，不會吧！"
-	line "你對我來說太強了。"
+	text "ああ、まさか！"
+	line "つよすぎるよ。"
 	done
 
 CooltrainerfGwenAfterBattleText:
-	text "在變強之前，"
-	line "我要自己好好修行。"
+	text "つよくなるまで"
+	line "ひとりできたえるぞ。"
 	done
 
 CooltrainerfEmmaSeenText:
-	text "只要有我喜歡的"
-	line "寶可夢，"
-	cont "去哪裡我都願意。"
-	para "這才是真正的"
-	line "訓練家。"
+	text "すきなポケモンと"
+	line "いられるなら"
+	cont "どこへでもいくぞ。"
+	para "それがほんとうの"
+	line "トレーナーだ。"
 	done
 
 CooltrainerfEmmaBeatenText:
-	text "比起這個，我還寧願"
-	line "去摸摸我的寶貝們！"
+	text "それよりかわいいこを"
+	line "なでていたいのにな！"
 	done
 
 CooltrainerfEmmaAfterBattleText:
-	text "每週只有一次，"
-	line "會有寶可夢"
-	cont "來到水邊。"
-	para "我好想看看"
-	line "那隻寶可夢……"
+	text "いっしゅうかんに"
+	line "いちどだけみずべに"
+	cont "ポケモンがくるらしい"
+	para "みてみたいなあ"
+	line "そのポケモン……"
 	done
 
 UnionCaveB2F_MapEvents:

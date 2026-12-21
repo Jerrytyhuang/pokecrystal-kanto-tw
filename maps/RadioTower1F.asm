@@ -211,33 +211,33 @@ RadioTower1FLuckyNumberManReturnToPlayerMovement:
 	step_end
 
 RadioTower1FReceptionistWelcomeText:
-	text "歡迎光臨！"
+	text "いらっしゃいませ！"
 	done
 
 RadioTower1FReceptionistNoToursText:
-	text "您好，非常抱歉，今"
-	line "天不開放參觀喔。"
+	text "もうしわけありません"
+	line "きょうは見学できません"
 	done
 
 RadioTower1FLuckyNumberManAskToPlayText:
-	text "嗨，你是來參加「幸"
-	line "運號碼秀」的嗎？"
-	para "要幫你核對寶可夢的"
-	line "ID 號碼嗎？"
-	para "如果幸運對中了，就"
-	line "能獲得獎品喔。"
+	text "こんにちは ラッキー"
+	line "ナンバーショーです！"
+	para "ポケモンのID番号を"
+	line "確認しますか？"
+	para "見事あたれば"
+	line "賞品をプレゼント！"
 	done
 
 RadioTower1FLuckyNumberManThisWeeksIdIsText:
-	text "本週的幸運號碼是"
+	text "今週の番号は"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 RadioTower1FLuckyNumberManCheckIfMatchText:
-	text "讓我們來看看有沒有"
-	line "對中吧！"
+	text "あたっているか"
+	line "調べてみましょう！"
 	done
 
 RadioTower1FLuckyNumberManDotDotDotText:
@@ -246,168 +246,168 @@ RadioTower1FLuckyNumberManDotDotDotText:
 	done
 
 RadioTower1FLuckyNumberManComeAgainText:
-	text "請下週再來對下一期"
-	line "的幸運號碼喔！"
+	text "また来週"
+	line "挑戦してくださいね！"
 	done
 
 RadioTower1FLuckyNumberManPerfectMatchText:
-	text "哇！五個數字完全一"
-	line "致！"
-	para "特等獎得主誕生了！"
-	para "恭喜你獲得大師球！"
+	text "わあ！5ケタ"
+	line "すべて一致です！"
+	para "特賞が出ました！"
+	para "マスターボールどうぞ"
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "嘿！你對中了末三碼"
+	text "おっ 下3ケタ一致！"
 	line "！"
-	para "恭喜獲得二等獎，學"
-	line "習裝置！"
+	para "2等のがくしゅう"
+	line "そうちをどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "喔，你對中了末兩碼"
+	text "あっ 下2ケタ一致！"
 	line "！"
-	para "恭喜獲得三等獎，PP"
-	line "提升劑！"
+	para "3等のポイントアップ"
+	line "をどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManNoneOfYourIDNumbersMatchText:
-	text "哎呀，沒有任何一組"
-	line "ID號碼對中呢。"
+	text "残念ですが一致した"
+	line "IDはありませんでした"
 	done
 
 RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
-	text "你的包包已經滿了，"
-	line "無法領取獎品。"
-	para "清出空間後再馬上回"
-	line "來領取吧。"
+	text "バッグがいっぱいで"
+	line "受け取れませんよ。"
+	para "空きを作ってから"
+	line "また来てくださいね。"
 	done
 
 RadioTower1FRadioCardWomanOfferQuizText:
-	text "我們現在正在舉辦特"
-	line "別猜謎活動！"
-	para "只要連續答對五題，"
-	line "就能獲得「廣播卡」。"
-	para "裝進寶可裝置裡，就"
-	line "能隨時隨地收聽廣播"
-	cont "囉！"
-	para "要參加猜謎嗎？"
+	text "ただいま特別クイズ"
+	line "を開催中です！"
+	para "5問続けて正解で"
+	line "ラジオカード進呈！"
+	para "ポケギアに挿せば"
+	line "いつでもどこでも"
+	cont "ラジオが聴けますよ！"
+	para "挑戦しますか？"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
-	text "第1題："
-	para "有沒有只在早上才會"
-	line "出現的寶可夢？"
+	text "第1問:"
+	para "朝にしか出てこない"
+	line "ポケモンはいる？"
 	done
 
 RadioTower1FRadioCardWomanQuestion2Text:
-	text "答對了！第2題："
-	para "這句話正確嗎？"
-	para "「在友好商店裡買不"
-	line "到樹果。」"
+	text "正解！第2問:"
+	para "これは本当？"
+	para "「ショップではきのみ"
+	line "は買えない。」"
 	done
 
 RadioTower1FRadioCardWomanQuestion3Text:
-	text "正中紅心！第3題："
-	para "秘傳學習器01裡面裝"
-	line "的招式是閃光嗎？"
+	text "大正解！第3問:"
+	para "ひでんマシン01は"
+	line "フラッシュである？"
 	done
 
 RadioTower1FRadioCardWomanQuestion4Text:
-	text "目前表現很好喔！第"
-	line "4題："
-	para "使用鳥寶可夢的桔梗"
-	line "道館館主，名字叫做"
-	cont "阿速嗎？"
+	text "いい調子！第4問:"
+	line "どうぞ！"
+	para "キキョウジムの"
+	line "とり使いリーダーの"
+	cont "名前はハヤト？"
 	done
 
 RadioTower1FRadioCardWomanQuestion5Text:
-	text "哇！又答對了！最後"
-	line "一題："
-	para "滿金遊戲城的吃角子"
-	line "老虎轉盤上，有小火"
-	cont "龍的圖案嗎？"
+	text "すごい！また正解！"
+	line "最後の問題です:"
+	para "コガネゲームコーナー"
+	line "のスロットの絵柄に"
+	cont "ヒトカゲはある？"
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
-	text "賓果！全對！恭喜你"
+	text "ピンポーン！全問正解"
 	line "！"
-	para "這是你的獎品，廣播"
-	line "卡！"
+	para "賞品のラジオカードを"
+	line "どうぞ！"
 	done
 
 RadioTower1FPokegearIsARadioText:
-	text "<PLAYER>的寶可裝置"
-	line "現在可以當作廣播來"
-	cont "使用了！"
+	text "<PLAYER>のポケギア"
+	line "がラジオとして"
+	cont "使えるようになった！"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:
-	text "請記得收聽我們的廣"
-	line "播節目喔。"
+	text "これからもラジオを"
+	line "よろしくおねがいします"
 	done
 
 RadioTower1FRadioCardWomanWrongAnswerText:
-	text "哎呀，真可惜，答錯"
-	line "了。請再挑戰一次吧"
+	text "あーっ 残念はずれ！"
+	line "また挑戦してね。"
 	cont "！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
-	text "喔，這樣啊。改變心"
-	line "意的話隨時來找我喔"
+	text "そうですか。気が"
+	line "向いたらまたどうぞ。"
 	cont "。"
 	done
 
 RadioTower1FLassText:
-	text "阿Ben是個超棒的DJ"
-	line "，他甜美的聲音聽得"
-	cont "我都快融化了！"
+	text "マイクっていいDJね"
+	line "あまい声でうっとり"
+	cont "しちゃうわ！"
 	done
 
 RadioTower1FYoungsterText:
-	text "我超喜歡「寶可夢講"
-	line "座」的胡桃！"
-	para "雖然我只聽過她的聲"
-	line "音就是了。"
+	text "ポケモン講座の"
+	line "クルミちゃん大好き！"
+	para "まだ声しか聴いたこと"
+	line "ないんだけどね。"
 	done
 
 GruntM3SeenText:
-	text "我們終於佔領廣播塔"
-	line "了！"
-	para "現在大家都要見識到"
-	line "火箭隊真正的恐怖了"
+	text "ラジオ塔を"
+	line "乗っ取ったぜ！"
+	para "ロケット団の本当の"
+	line "恐ろしさを教えてやる"
 	cont "！"
-	para "讓你看看我們有多可"
-	line "怕！"
+	para "おれたちの強さを"
+	line "思い知らせてやる！"
 	done
 
 GruntM3BeatenText:
-	text "太強了！我們必須盯"
-	line "緊你……"
+	text "強いな！おまえには"
+	line "注意しないとな……"
 	done
 
 GruntM3AfterBattleText:
-	text "你太強了，我們的計"
-	line "畫可能會被破壞，我"
-	cont "得去通知其他人……"
+	text "計画がじゃまされる。"
+	line "ほかのやつらに"
+	cont "知らせないと……"
 	done
 
 RadioTower1FDirectoryText:
-	text "1樓 接待處 2樓 "
-	line "販售部"
-	para "3樓 人事部 4樓 "
-	line "製作部"
-	para "5樓 局長室"
+	text "1F うけつけ"
+	line "2F はんばいぶ"
+	para "3F じんじぶ"
+	line "4F せいさくぶ"
+	para "5F きょくちょう室"
 	done
 
 RadioTower1FLuckyChannelSignText:
-	text "幸運頻道！"
-	para "用寶可夢的ID號碼贏"
-	line "大獎！"
-	para "多跟別人交換寶可夢"
-	line "來收集不同的ID號碼"
-	cont "吧！"
+	text "ラッキーチャンネル！"
+	para "ID番号で賞品を"
+	line "当てよう！"
+	para "どんどん交換して"
+	line "いろんなID番号を"
+	cont "集めよう！"
 	done
 
 RadioTower1F_MapEvents:

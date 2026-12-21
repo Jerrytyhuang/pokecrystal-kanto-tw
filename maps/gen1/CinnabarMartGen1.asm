@@ -19,14 +19,14 @@ CinnabarMartG1ScientistScript:
 	jumptextfaceplayer CinnabarMartG1ScientistScriptText
 
 CinnabarMartG1SilphWorkerFScriptText:
-	text "這裡沒有賣"
-	line "攻擊強化嗎？"
-	cont "打仗很好用耶！"
+	text "プラスパワーは"
+	line "うっていないのかな？"
+	cont "勝負で 便利だよ！"
 	done
 
 CinnabarMartG1ScientistScriptText:
-	text "多帶點道具"
-	line "總不會吃虧！"
+	text "どうぐは おおめに"
+	line "持ってて 損はないぞ！"
 	done
 CinnabarMartGen1_MapEvents:
 	db 0, 0 ; filler

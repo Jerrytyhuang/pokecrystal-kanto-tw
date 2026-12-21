@@ -30,45 +30,45 @@ TrainerSailorKent:
 	end
 
 SailorKentSeenText:
-	text "阿蜜肯定非常擔心"
-	line "這裡的寶可夢。"
+	text "ミカンさんここの"
+	line "ポケモン心配してる。"
 
-	para "她最近連笑都"
-	line "笑不出來了。"
+	para "最近は笑うことも"
+	line "なくなっちゃった。"
 	done
 
 SailorKentBeatenText:
-	text "我也笑不出來了……"
+	text "私も笑えないよ…"
 	done
 
 SailorKentAfterBattleText:
-	text "說到生病，聽說"
-	line "湛藍市有一間很靈"
-	cont "的藥房喔。"
+	text "病気といえば、"
+	line "タンバシティに"
+	cont "いい薬局があるらしい"
 	done
 
 LassConnie1SeenText:
-	text "阿蜜是這座城市的"
-	line "道館館主。"
+	text "ミカンはこの町の"
+	line "ジムリーダーだ。"
 
-	para "我是來把她帶回"
-	line "道館的。"
+	para "ジムへ連れ戻しに"
+	line "来たんだよ。"
 
-	para "誰都不准擋我的路！"
+	para "邪魔はさせないぜ！"
 	done
 
 LassConnie1BeatenText:
-	text "呀啊！我的寶可夢！"
+	text "うわっ！ポケモンが！"
 	done
 
 LassConnie1AfterBattleText:
-	text "說得也是，自己的"
-	line "寶可夢生病了，"
-	cont "誰都會很擔心的。"
+	text "確かに自分の子が"
+	line "病気になったら"
+	cont "誰でも心配するな。"
 
-	para "我會替這裡的寶可夢"
-	line "祈禱，好讓阿蜜能"
-	cont "早點回到道館。"
+	para "ミカンがジムに"
+	line "戻れるよう"
+	cont "祈っておくよ。"
 	done
 
 OlivineLighthouse4F_MapEvents:

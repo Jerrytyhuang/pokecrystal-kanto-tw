@@ -474,304 +474,304 @@ Route36NationalParkGatePlayerWaitWithContestantsMovement:
 	step_end
 
 Route36NationalParkGateOfficer1AskToParticipateText:
-	text "今天是@"
+	text "きょうは@"
 	text_ram wStringBuffer3
 	text "。"
-	line "也就是捕蟲大會"
-	cont "舉辦的日子。"
+	line "つまり虫取り大会の"
+	cont "開催日です。"
 
-	para "規則非常簡單。"
-	line "只帶一隻寶可夢，"
+	para "ルールは簡単。"
+	line "ポケモンを1匹連れて"
 
-	para "去收服一隻"
-	line "蟲寶可夢來評分。"
+	para "むしポケモンを捕まえ"
+	line "点数を競います。"
 
-	para "你要參加嗎？"
+	para "参加しますか？"
 	done
 
 Route36NationalParkGateOfficer1GiveParkBallsText:
-	text "這是大會專用的"
-	line "公園球，請收下。"
+	text "大会専用の"
+	line "パークボールをどうぞ"
 	done
 
 Route36NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER>得到了"
-	line "{d:BUG_CONTEST_BALLS}個公園球！"
+	text "<PLAYER>は"
+	line "{d:BUG_CONTEST_BALLS}こもらった！"
 	done
 
 Route36NationalParkGateOfficer1ExplainsRulesText:
-	text "抓到最強蟲寶可夢"
-	line "的人就是冠軍。"
+	text "一番強いむしポケモン"
+	line "を捕まえたら優勝です"
 
-	para "限制時間是"
-	line "{d:BUG_CONTEST_MINUTES}分鐘。"
+	para "制限じかんは"
+	line "{d:BUG_CONTEST_MINUTES}ぷんです。"
 
-	para "如果公園球用完了"
-	line "比賽也會結束。"
+	para "ボールがなくなっても"
+	line "終了となります。"
 
-	para "最後收服的那隻"
-	line "寶可夢可以帶走。"
+	para "最後に捕まえた"
+	line "ポケモンはもらえます"
 
-	para "去抓一隻最強的"
-	line "蟲寶可夢吧！"
+	para "最強のむしポケモンを"
+	line "捕まえてくださいね！"
 	done
 
 Route36NationalParkGateOfficer1AskToUseFirstMonText:
-	text "哎呀……"
-	line "你帶著兩隻以上的"
-	cont "寶可夢呢。"
+	text "おっと……"
+	line "2匹以上のポケモンを"
+	cont "お持ちですね。"
 
-	para "你只能派排頭的"
+	para "先頭の"
 	line "@"
 	text_ram wStringBuffer3
-	text "上場。"
+	text "だけで参加となります"
 
-	para "這樣可以嗎？"
+	para "よろしいですか？"
 	done
 
 Route36NationalParkGateOfficer1WellHoldYourMonText:
-	text "好的，比賽期間"
-	line "其他的寶可夢就由"
-	cont "我們代為保管。"
+	text "では大会の間"
+	line "ほかのポケモンを"
+	cont "おあずかりします。"
 	done
 
 Route36NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>把寶可夢"
-	line "寄放在工作人員"
-	cont "那裡了。"
+	text "<PLAYER>はポケモン"
+	line "を係員に"
+	cont "あずけた。"
 	done
 
 Route36NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "請選好要參賽的"
-	line "寶可夢之後，"
-	cont "再來找我吧。"
+	text "参加するポケモンを"
+	line "選んでから"
+	cont "またお越しください。"
 	done
 
 Route36NationalParkGateOfficer1TakePartInFutureText:
-	text "好的，歡迎下次"
-	line "再來參加喔。"
+	text "わかりました。"
+	line "また参加してね。"
 	done
 
 Route36NationalParkGateOfficer1FirstMonCantBattleText:
-	text "哎呀……"
-	line "你隊伍排頭的"
-	cont "寶可夢無法戰鬥。"
+	text "おっと……"
+	line "先頭のポケモンが"
+	cont "戦えません。"
 
-	para "請換一隻想派上場"
-	line "的寶可夢之後，"
-	cont "再來找我吧。"
+	para "別のポケモンを"
+	line "選んでから"
+	cont "またお越しください。"
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
-	text "哎呀……"
-	line "你的同行寶可夢"
-	cont "和電腦盒子都滿了。"
+	text "おっと……"
+	line "手持ちもボックスも"
+	cont "いっぱいですね。"
 
-	para "這樣抓到蟲寶可夢"
-	line "也沒地方放呢。"
+	para "むしポケモンを捕って"
+	line "もあずかれません。"
 
-	para "請先清出空位之後"
-	line "再來找我吧。"
+	para "空きを作ってから"
+	line "またお越しください。"
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
-	text "哎呀……"
-	line "你隊伍排頭的是蛋。"
+	text "おっと……"
+	line "先頭がタマゴです。"
 
-	para "請換一隻想派上場"
-	line "的寶可夢之後，"
-	cont "再來找我吧。"
+	para "別のポケモンを"
+	line "選んでから"
+	cont "またお越しください。"
 	done
 
 Route36NationalParkGateOfficer1WantToFinishText:
-	text "現在還剩下@"
+	text "あと残り@"
 	text_ram wStringBuffer3
-	text "分鐘。"
-	line "要現在結束嗎？"
+	text "ぷんです。"
+	line "ここで終了しますか？"
 	done
 
 Route36NationalParkGateOfficer1WaitHereForAnnouncementText:
-	text "好的，請在這裡"
-	line "等候成績發表。"
+	text "では結果発表まで"
+	line "お待ちください。"
 	done
 
 Route36NationalParkGateOfficer1OkGoFinishText:
-	text "好的，請回公園"
-	line "繼續比賽吧。"
+	text "では公園にもどって"
+	line "続けてください。"
 	done
 
 Route36NationalParkGateOfficer1ContestIsOverText:
-	text "今天的捕蟲大會"
-	line "已經結束了。"
-	cont "歡迎下次再來參加。"
+	text "きょうの虫取り大会は"
+	line "終了しました。"
+	cont "また参加してね。"
 	done
 
 Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText:
-	text "有些寶可夢"
-	line "只有在自然公園裡"
-	cont "才遇得到喔。"
+	text "自然公園にしか"
+	line "いないポケモンも"
+	cont "いるんですよ。"
 	done
 
 BugCatchingContestant1BText:
-	text "阿東：哇，你贏了"
-	line "我呢，真有一套。"
+	text "アズマ:おっ 負けた"
+	line "なかなかやるな。"
 	done
 
 BugCatchingContestant1BStillCompetingText:
-	text "阿東：這比賽運氣"
-	line "也很重要。"
+	text "アズマ:運も"
+	line "大事だよな。"
 
-	para "誰也不知道會遇到"
-	line "什麼寶可夢呢。"
+	para "どんなポケモンに"
+	line "出会えるかわからない"
 	done
 
 BugCatchingContestant2BText:
-	text "艾德：真羨慕你，"
-	line "我這次就是沒辦法"
-	cont "贏過你。"
+	text "エド:うらやましいよ"
+	line "今回はおまえに"
+	cont "勝てなかったな。"
 	done
 
 BugCatchingContestant2BStillCompetingText:
-	text "艾德：是不是抓到"
-	line "體型大的寶可夢"
-	cont "就容易贏啊？"
+	text "エド:大きいほうが"
+	line "やっぱり勝ちやすい"
+	cont "のかなあ？"
 	done
 
 BugCatchingContestant3BText:
-	text "尼克：做得好！"
-	line "我也要把寶可夢"
-	cont "培育得更強。"
+	text "ニック:やるね！"
+	line "ぼくもポケモンを"
+	cont "もっと育てるよ。"
 	done
 
 BugCatchingContestant3BStillCompetingText:
-	text "尼克：抓到顏色"
-	line "稀有的寶可夢，"
-	cont "分數會不會更高呢？"
+	text "ニック:珍しい色だと"
+	line "点数が高くなるのか"
+	cont "なあ？"
 	done
 
 BugCatchingContestant4BText:
-	text "威廉：你是冠軍？"
-	line "你抓到了什麼呢？"
+	text "ウィリアム:優勝かい"
+	line "何を捕まえたんだい？"
 	done
 
 BugCatchingContestant4BStillCompetingText:
-	text "威廉：抓到想要的"
-	line "寶可夢，我就很"
-	cont "滿足了。"
+	text "ウィリアム:欲しいの"
+	line "を捕まえられたから"
+	cont "満足さ。"
 	done
 
 BugCatchingContestant5BText:
-	text "班尼：恭喜你！"
-	line "我真心佩服你！"
+	text "ベニー:おめでとう！"
+	line "心から感心したよ！"
 	done
 
 BugCatchingContestant5BStillCompetingText:
-	text "班尼：我以前抓過"
-	line "飛天螳螂，"
-	cont "但還是沒拿冠軍。"
+	text "ベニー:昔ストライク"
+	line "を捕まえたけど"
+	cont "優勝できなかったよ。"
 	done
 
 BugCatchingContestant6BText:
-	text "巴瑞：你抓到的"
-	line "那隻寶可夢……"
-	cont "太厲害了！"
+	text "バリー:きみが捕った"
+	line "そのポケモン……"
+	cont "すごすぎるよ！"
 	done
 
 BugCatchingContestant6BStillCompetingText:
-	text "巴瑞：抓到高等級"
-	line "的蟲寶可夢好像"
-	cont "比較容易獲勝。"
+	text "バリー:レベルが高い"
+	line "むしポケモンの方が"
+	cont "勝ちやすいみたいだ。"
 
-	para "不過我想評審也會"
-	line "看其他地方吧。"
+	para "でも審査はほかにも"
+	line "見るところがあるね。"
 	done
 
 BugCatchingContestant7BText:
-	text "辛蒂：你贏了嗎？"
-	line "太棒了！"
+	text "シンディ:優勝したの"
+	line "すごいわね！"
 
-	para "要不要跟我一起"
-	line "去找蟲寶可夢呢？"
+	para "いっしょにむし"
+	line "ポケモンを探さない？"
 	done
 
 BugCatchingContestant7BStillCompetingText:
-	text "辛蒂：我最喜歡"
-	line "蟲寶可夢了！"
+	text "シンディ:わたし"
+	line "むしポケモン大好き！"
 	done
 
 BugCatchingContestant8BText:
-	text "喬許：我……竟然"
-	line "在捕蟲比賽輸了……"
+	text "ジョシュ:まさか"
+	line "虫取りで負けるとは…"
 	done
 
 BugCatchingContestant8BStillCompetingText:
-	text "喬許：聽說有人"
-	line "用綠毛蟲拿過冠軍！"
+	text "ジョシュ:キャタピー"
+	line "で優勝した人もいたぞ"
 	done
 
 BugCatchingContestant9BText:
-	text "山繆：下一次"
-	line "一定換我拿冠軍。"
+	text "サミュエル:次は"
+	line "ぼくが優勝するよ。"
 	done
 
 BugCatchingContestant9BStillCompetingText:
-	text "山繆：可惡，"
-	line "我還以為分數會"
-	cont "更高的……"
+	text "サミュエル:ちくしょ"
+	line "もっと高い点数だと"
+	cont "思ったのに……"
 	done
 
 BugCatchingContestant10BText:
-	text "奇普：可以教我"
-	line "一些訣竅嗎？"
+	text "キップ:コツを少し"
+	line "教えてくれないか？"
 
-	para "我想研究一下"
-	line "你的方法。"
+	para "きみのやり方を"
+	line "研究したいんだ。"
 	done
 
 BugCatchingContestant10BStillCompetingText:
-	text "奇普：我研究得很"
-	line "透徹了，但光這樣"
-	cont "還不足以獲勝呢。"
+	text "キップ:研究したけど"
+	line "それだけでは"
+	cont "勝てないみたいだね。"
 	done
 
 UnusedSilphScope2Text: ; unreferenced
 ; This text is referring to Sudowoodo.
 ; The SILPHSCOPE2 was later reworked into the SQUIRTBOTTLE.
-	text "聽說有一種寶可夢"
-	line "長得跟樹一模一樣。"
+	text "木にそっくりな"
+	line "ポケモンがいるらしい"
 
-	para "用西爾佛透視鏡2"
-	line "就能看穿牠的"
-	cont "真面目。"
+	para "シルバースコープ2で"
+	line "正体がわかるって"
+	cont "聞いたよ。"
 	done
 
 UnusedBugCatchingContestExplanationText:
 ; duplicate of BugCatchingContestExplanationText in Route35NationalParkGate.asm
-	text "捕蟲大會在"
-	line "星期二、星期四"
-	cont "和星期六舉行。"
+	text "虫取り大会は"
+	line "火曜と木曜と"
+	cont "土曜に開催します。"
 
-	para "只要參加就能得獎，"
-	line "最後抓到的蟲寶可夢"
-	cont "也可以帶回家喔。"
+	para "参加すれば賞品も"
+	line "あり最後の1匹も"
+	cont "お持ち帰りできます。"
 	done
 
 Route36NationalParkGateOfficer1WellHoldPrizeText:
-	text "哎呀……你的背包"
-	line "已經滿了。"
+	text "おっと……バッグが"
+	line "いっぱいですね。"
 
-	para "獎品只幫你保留"
-	line "到今天為止。"
+	para "賞品はきょうじゅうに"
+	line "お受け取りください。"
 
-	para "請先清出空位，"
-	line "再來找我領取吧。"
+	para "空きを作ってから"
+	line "またお越しください。"
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:
-	text "是<PLAYER>吧？"
+	text "<PLAYER>さんですね"
 
-	para "這是幫你保留的"
-	line "獎品，請收下。"
+	para "おあずかりしていた"
+	line "賞品です。どうぞ。"
 	done
 
 Route36NationalParkGate_MapEvents:

@@ -21,22 +21,22 @@ BlackthornMartBlackBeltScript:
 	jumptextfaceplayer BlackthornMartBlackBeltText
 
 BlackthornMartCooltrainerMText:
-	text "活力塊在商店裡"
-	line "買不到，但它能讓"
-	cont "瀕死的寶可夢"
-	cont "完全恢復體力。"
+	text "げんきのかたまりは"
+	line "ショップにはないけど"
+	cont "ひんしのポケモンを"
+	cont "ぜんかいふくするぞ。"
 
-	para "但要注意，它無法"
-	line "恢復招式所需的"
-	cont "ＰＰ喔。"
+	para "ただしワザの"
+	line "ＰＰはかいふく"
+	cont "できないからな。"
 	done
 
 BlackthornMartBlackBeltText:
-	text "黃金噴霧能讓弱小"
-	line "的寶可夢遠離你。"
+	text "ゴールドスプレーは"
+	line "よわいポケモンが"
 
-	para "它是所有噴霧之中"
-	line "效果持續最久的。"
+	para "よってくるのをふせぐ"
+	line "いちばんながくきくぞ"
 	done
 
 BlackthornMart_MapEvents:

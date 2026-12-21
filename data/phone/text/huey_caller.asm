@@ -1,38 +1,38 @@
 HueyBattleRematchText:
-	text "嘿，我要向你下戰"
-	line "帖！"
+	text "おい、しょうぶを"
+	line "もうしこむぜ！"
 
-	para "這次可不會像上次"
-	line "一樣了！"
+	para "こんどはまえみたいには"
+	line "いかないからな！"
 
-	para "我就在@"
+	para "オレ、@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你，快點衝過來"
-	cont "吧！"
+	line "でまってるぞ！"
+	cont "すっとんでこいよ！"
 	done
 
 HueyHangUpText:
-	text "回頭見！"
+	text "じゃあな！"
 	done
 
 HueyWeHaveToBattleAgainSometimeText:
-	text "改天一定要再對戰"
-	line "一場。"
+	text "またこんどしょうぶ"
+	line "しようぜ。"
 
-	para "在打贏你之前，我"
-	line "可是會一直向你挑"
-	cont "戰的喔！"
+	para "きみにかつまで"
+	line "なんどでもいどんで"
+	cont "やるからな！"
 	done
 
 HueyReminderText:
-	text "嘿，你最好沒忘記"
-	line "我們約好要對戰！"
+	text "おい、しょうぶの"
+	line "やくそくわすれてないな"
 
-	para "在@"
+	para "@"
 	text_ram wStringBuffer5
 	text "！"
 
-	para "快點趕過來！我在"
-	line "等你！"
+	para "はやくこいよ！"
+	line "まってるぜ！"
 	done

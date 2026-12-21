@@ -344,274 +344,274 @@ RadioTower2FPlayerWalksToMicrophoneMovement:
 	step_end
 
 RadioTower2FSuperNerdText:
-	text "不管在哪裡都能收聽"
-	line "廣播喔，記得調頻來"
-	cont "聽！"
+	text "どこでもラジオは"
+	line "聴けるわよ。周波数を"
+	cont "合わせてみてね！"
 	done
 
 RadioTower2FTeacherText:
-	text "廣播裡播放的搖籃曲"
-	line "說不定能讓寶可夢睡"
-	cont "著喔。"
+	text "ラジオの子守唄なら"
+	line "ポケモンも眠るかも"
+	cont "しれないね。"
 	done
 
 RadioTower2FTeacherText_Rockets:
-	text "他們為什麼要佔領廣"
-	line "播塔呢？"
+	text "どうしてラジオ塔を"
+	line "占領するんだろう？"
 	done
 
 RadioTowerJigglypuffText:
-	text "胖丁：胖～丁……"
+	text "プリン：プリ～ン…"
 	done
 
 RadioTower2FBlackBelt1Text:
-	text "抱歉，非相關人員禁"
-	line "止進入。"
-	para "以前明明不是這樣的"
-	line "，局長好像有點不對"
-	cont "勁……"
+	text "すみません、関係者"
+	line "以外は立入禁止です。"
+	para "前は違ったのに…"
+	line "局長の様子が"
+	cont "おかしいんです…"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "請隨意參觀吧！"
-	para "局長又變回以前那樣"
-	line "親切了。"
+	text "ご自由に見学どうぞ！"
+	para "局長も元のように"
+	line "優しくなりました。"
 	done
 
 GruntM4SeenText:
-	text "三年前火箭隊被迫解"
-	line "散，但我們要在這裡"
-	cont "東山再起！"
+	text "3年前に解散させられ"
+	line "たが、ここで再び"
+	cont "復活するのだ！"
 	done
 
 GruntM4BeatenText:
-	text "哇啊！別太囂張！"
+	text "うわ！調子に乗るな！"
 	done
 
 GruntM4AfterBattleText:
-	text "我們絕不允許你破壞"
-	line "我們的復活計畫！"
+	text "復活計画の邪魔は"
+	line "絶対にさせないぞ！"
 	done
 
 GruntM5SeenText:
-	text "我們是剝削寶可夢的"
-	line "火箭隊！"
-	para "做壞事超爽的！怕了"
-	line "嗎？"
+	text "ポケモンを奪い取る"
+	line "ロケット団だ！"
+	para "悪事は楽しいぜ！"
+	line "怖いか？"
 	done
 
 GruntM5BeatenText:
-	text "你以為自己是正義使"
-	line "者嗎？"
+	text "正義の味方の"
+	line "つもりか？"
 	done
 
 GruntM5AfterBattleText:
-	text "我們也不是整天都在"
-	line "做壞事啦，只是想幹"
-	cont "嘛就幹嘛而已。"
+	text "毎日悪事してる訳じゃ"
+	line "ない。好きなことを"
+	cont "やってるだけさ。"
 	done
 
 GruntM6SeenText:
-	text "喂喂！別擋路！"
+	text "おいおい邪魔だぜ！"
 	done
 
 GruntM6BeatenText:
-	text "唔啊，我投降。"
+	text "うわあ、降参だ。"
 	done
 
 GruntM6AfterBattleText:
-	text "我們的幹部正在佔領"
-	line "這裡。"
-	para "他們有個大計畫，不"
-	line "知道是什麼呢？"
+	text "幹部がここを占領"
+	line "している。"
+	para "大きな計画がある"
+	line "みたいだけど何かな？"
 	done
 
 GruntF2SeenText:
-	text "哈哈哈！"
-	para "真無聊，佔領這裡也"
-	line "太輕鬆了吧！"
-	para "來吧，陪我解解悶！"
+	text "ハハハ！"
+	para "つまらんな、占領も"
+	line "簡単すぎるぜ！"
+	para "退屈しのぎになれ！"
 	done
 
 GruntF2BeatenText:
-	text "你、你是誰啊？"
+	text "な、何者だ！？"
 	done
 
 GruntF2AfterBattleText:
-	text "你竟敢打贏我，我不"
-	line "會忘記這筆帳的！"
+	text "オレに勝つとは…"
+	line "この借りは忘れないぞ"
 	done
 
 RadioTower2FBuenaShowIntroductionText:
-	text "葵：嗨！我是葵！"
-	para "你知道「暗號」這個廣"
-	line "播節目嗎？"
-	para "只要你能告訴我節目"
-	line "裡說的暗號，就能獲"
-	cont "得點數。"
-	para "存下點數就可以跟那"
-	line "邊那位親切的小姐兌"
-	cont "換精選獎品喔！"
-	para "給，這是專屬於你的"
-	line "點數卡！"
+	text "アオイ：やあアオイよ"
+	para "「あいことば」という"
+	line "ラジオ番組知ってる？"
+	para "番組で言った言葉を"
+	line "教えてくれたら"
+	cont "ポイントをあげるの。"
+	para "ポイントを集めたら"
+	line "あそこのお姉さんと"
+	cont "景品に交換できるよ！"
+	para "ほら、これが専用の"
+	line "ポイントカードよ！"
 	done
 
 RadioTower2FBuenaTuneInToMyShowText:
-	text "葵：記得收聽我的「"
-	line "暗號秀」喔！"
+	text "アオイ：私の番組を"
+	line "聴いてね！"
 	done
 
 RadioTower2FBuenaDoYouKnowPasswordText:
-	text "葵：嗨！你有收聽我"
-	line "的廣播節目嗎？"
-	para "記得今天的暗號嗎？"
+	text "アオイ：やあ！番組"
+	line "聴いてくれた？"
+	para "今日の合言葉は？"
 	done
 
 RadioTower2FBuenaJoinTheShowText:
-	text "葵：喔哇！謝謝你！"
-	para "請問你叫什麼名字？"
+	text "アオイ：わあ感謝！"
+	para "お名前は？"
 	para "……<PLAY_G>，OK！"
-	para "來吧，<PLAY_G>，一"
-	line "起參加節目！"
+	para "さあ<PLAY_G>、一緒に"
+	line "参加しよう！"
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
-	text "葵：大家都準備好了"
-	line "嗎？"
-	para "我要聽大家一起為"
-	line "<PLAY_G>大聲喊出今"
-	cont "天的暗號！"
+	text "アオイ：みんな"
+	line "準備はいい？"
+	para "みんな一緒に"
+	line "<PLAY_G>のため叫ぼう"
+	cont "叫ぼう！"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
-	text "葵：聽完我的節目再"
-	line "回來喔，OK？待會見"
+	text "アオイ：聴いてから"
+	line "また来てね！OK？"
 	cont "！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
-	text "葵：抱歉……"
-	para "每天只有一次機會喔"
+	text "アオイ：ごめんね…"
+	para "1日1回だけなの。"
 	line "。"
-	para "明天再來挑戰吧！"
+	para "また明日挑戦してね！"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
-	text "葵：耶！答對了！"
-	para "你真的有在聽呢！我"
-	line "好開心！"
-	para "獲得1點！恭喜你！"
+	text "アオイ：正解！"
+	para "本当に聴いてるのね！"
+	line "嬉しいわ！"
+	para "1点ゲット！おめでとう"
 	done
 
 RadioTower2FBuenaDidYouForgetText:
-	text "葵：哎呀……不是這個"
-	line "耶……"
-	para "你忘記暗號了嗎？"
+	text "アオイ：あら…"
+	line "違うみたいよ…"
+	para "忘れちゃったかな？"
 	done
 
 RadioTower2FBuenaThanksForComingText:
-	text "葵：沒錯！今天的來"
-	line "賓是<PLAY_G>，謝謝"
-	cont "你的參與！"
-	para "希望各位聽眾朋友也"
-	line "一起來玩喔！我等你"
-	cont "們！"
+	text "アオイ：大正解！"
+	line "ゲストは<PLAY_G>！"
+	cont "ありがとう！"
+	para "リスナーのみんなも"
+	line "遊びに来てね！"
+	cont "待ってるよ！"
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "葵：咦？今天的暗號"
+	text "アオイ：え？今日は…"
 	line "？"
-	para "當然是「救命」啊！"
+	para "「たすけて」だよ！"
 	done
 
 RadioTower2FBuenaCardIsFullText:
-	text "葵：你的藍卡點數已"
-	line "經集滿了！"
-	para "快去兌換超棒的獎品"
-	line "吧！"
+	text "アオイ：ポイントが"
+	line "満タンになったよ！"
+	para "素敵な景品と"
+	line "交換してね！"
 	done
 
 RadioTower2FBuenaTuneInAfterSixText:
-	text "葵：每晚六點到十二"
-	line "點記得收聽「暗號」喔"
+	text "アオイ：毎晩6じ～"
+	line "0じに聴いてね！"
 	cont "！"
-	para "聽完節目就順道來找"
-	line "我玩吧！"
+	para "終わったらぜひ"
+	line "遊びに来てね！"
 	done
 
 RadioTower2FBuenaNoBlueCardText:
-	text "葵：咦？你忘了帶藍"
-	line "卡嗎？"
-	para "沒有藍卡的話我沒辦"
-	line "法給你點數喔。"
+	text "アオイ：ブルーカード"
+	line "忘れちゃった？"
+	para "カードがないと"
+	line "あげられないの。"
 	done
 
 RadioTower2FBuenaOfferPhoneNumberText:
-	text "葵：喔！你的藍卡今"
-	line "天集滿30點了耶！太"
-	cont "厲害了吧！"
-	para "嗯……雖然集滿30點沒"
-	line "有特別獎品，不過……"
-	para "<PLAY_G>你這麼常來"
-	line "找我，我就給你一個"
-	cont "特別優惠吧！"
-	para "要不要交換我的電話"
-	line "號碼？"
+	text "アオイ：30点も"
+	line "溜まったんだね！"
+	cont "すごいよ！"
+	para "特別な景品はない"
+	line "んだけど…"
+	para "<PLAY_G>はよく"
+	line "来てくれるから"
+	cont "特別サービスするよ！"
+	para "電話番号を"
+	line "交換しない？"
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
-	text "葵：<PLAY_G>，你要"
-	line "登錄我的電話號碼嗎"
+	text "アオイ：<PLAY_G>、"
+	line "番号登録する？"
 	cont "？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
-	text "<PLAYER>登錄了葵的"
-	line "電話號碼！"
+	text "<PLAYER>はアオイの"
+	line "番号を登録した！"
 	done
 
 RadioTower2FBuenaCallMeText:
-	text "葵：我很期待你的來"
-	line "電喔！"
+	text "アオイ：電話"
+	line "待ってるからね！"
 	done
 
 RadioTower2FBuenaSadRejectedText:
-	text "葵：哎呀……這可是特"
-	line "別獎品耶……"
+	text "アオイ：あら…"
+	line "特別なのに…"
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "葵：<PLAY_G>，你的"
-	line "電話簿已經沒有位子"
-	cont "留給我了……"
+	text "アオイ：<PLAY_G>の"
+	line "電話帳いっぱい"
+	cont "みたいね…"
 	done
 
 RadioTower2FBuenaReceptionistPointsForPrizesText:
-	text "你可以用存下來的點"
-	line "數兌換你喜歡的可愛"
-	cont "獎品喔！"
+	text "貯めたポイントで"
+	line "好きな景品と"
+	cont "交換できるわよ！"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
-	text "沒有藍卡就沒辦法兌"
-	line "換點數喔，別忘了帶"
-	cont "藍卡！"
+	text "ブルーカードがないと"
+	line "交換できないよ。"
+	cont "忘れないでね！"
 	done
 
 RadioTower2FSalesSignText:
-	text "2樓 販售部"
+	text "2階　販売部"
 	done
 
 RadioTower2FOaksPKMNTalkSignText:
-	text "大木博士的寶可夢講"
-	line "座"
-	para "廣播界最熱門的節目"
+	text "オーキド博士の"
+	line "ポケモン講座"
+	para "大人気ラジオ番組"
 	line "！"
 	done
 
 RadioTower2FPokemonRadioSignText:
-	text "隨時隨地，寶可夢廣"
-	line "播"
+	text "いつでもどこでも"
+	line "ポケモンラジオ"
 	done
 
 RadioTower2F_MapEvents:

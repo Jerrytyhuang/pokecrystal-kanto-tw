@@ -1,10 +1,10 @@
-	db "種子@" ; species name
+	db "たね@" ; species name
 	dw 3, 18 ; height (dm), weight (hg)
 
-	db   "體質非常脆弱。"
-	next "當遭到敵人襲擊時"
-	next "唯一能做的防禦"
+	db   "とてもか弱い体質。"
+	next "敵に襲われたときに"
+	next "できるのは、"
 
-	page "手段，就是拼命地"
-	next "朝著對手搖晃自己"
-	next "頭上的小葉子。@"
+	page "頭の小さな葉っぱを"
+	next "必死に振り回して"
+	next "追い払うことだけ。@"

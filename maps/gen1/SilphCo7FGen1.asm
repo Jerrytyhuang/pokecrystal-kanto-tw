@@ -229,215 +229,215 @@ SilphCo7FG1Door3Script:
 
 
 TrainerSilphCo7FG1ASeenText:
-	text "啊哈！"
-	line "我聞到了"
-	cont "小老鼠的味道！"
+	text "ははは！"
+	line "ちびネズミの においが"
+	cont "したぜ！"
 	done
 
 TrainerSilphCo7FG1ABeatenText:
-	text "熄燈"
-	line "了！"
+	text "ねんねの"
+	line "じかんだ！"
 	done
 
 TrainerSilphCo7FG1AAfterText:
-	text "光是到處亂竄，"
-	line "是找不到"
-	cont "老大的！"
+	text "うろうろ してても"
+	line "ボスには"
+	cont "あえないぜ！"
 	done
 
 TrainerSilphCo7FG1BSeenText:
-	text "嘿嘿！"
-	para "你把我當成"
-	line "西爾佛的員工了？"
+	text "へへっ！"
+	para "シルフの しゃいんだと"
+	line "おもったのかい？"
 	done
 
 TrainerSilphCo7FG1BBeatenText:
-	text "我"
-	line "完了！"
+	text "やられ"
+	line "ちまった！"
 	done
 
 TrainerSilphCo7FG1BAfterText:
-	text "你年紀雖小，"
-	line "卻是個"
-	cont "高明的訓練家！"
+	text "ちいさいのに"
+	line "すごい"
+	cont "トレーナーだな！"
 	done
 
 TrainerSilphCo7FG1CSeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "ロケットよんきょうだい"
+	line "の ひとりだぜ！"
 	done
 
 TrainerSilphCo7FG1CBeatenText:
-	text "啊！"
-	line "兄弟們，我輸了！"
+	text "うわっ！"
+	line "きょうだい、まけたぞ！"
 	done
 
 TrainerSilphCo7FG1CAfterText:
-	text "沒關係。"
-	line "我的兄弟們"
-	cont "會幫我報仇！"
+	text "かまわないさ。"
+	line "きょうだいが オレの"
+	cont "かたきを うつぜ！"
 	done
 
 TrainerSilphCo7FG1DSeenText:
-	text "小孩入侵者？"
-	line "一定就是你！"
+	text "子供の 侵入者とは"
+	line "おまえの ことか！"
 	done
 
 TrainerSilphCo7FG1DBeatenText:
-	text "好吧！"
-	line "我輸了！"
+	text "わかったよ！"
+	line "まけたよ！"
 	done
 
 TrainerSilphCo7FG1DAfterText:
-	text "在老大發火"
-	line "之前，"
-	cont "快點回家吧！"
+	text "ボスが おこる"
+	line "まえに"
+	cont "いえに かえりな！"
 	done
 
 SilphCo7FG1LaprasOfferText:
-	text "喔！嗨！你不是"
-	line "火箭隊的！"
-	cont "你是來救我們的？"
-	cont "真是謝謝你！"
-	para "為了答謝你，"
-	line "這隻寶可夢"
-	cont "就送給你吧。"
+	text "おおっ！ ロケットだん"
+	line "じゃないんだな！"
+	cont "たすけに きたのかい？"
+	cont "ありがとう！"
+	para "おれいに この"
+	line "ポケモンを"
+	cont "あげよう。"
 	done
 
 SilphCo7FG1GotLaprasText:
-	text "<PLAYER>得到了"
-	line "拉普拉斯！"
+	text "<PLAYER>は"
+	line "ラプラスを もらった！"
 	done
 
 SilphCo7FG1LaprasInfoText:
-	text "牠是拉普拉斯。"
-	line "非常聰明喔。"
-	para "我們一直把牠"
-	line "養在研究室裡，"
-	cont "但跟著你"
-	cont "一定會更好！"
-	para "我想你會是"
-	line "拉普拉斯的"
-	cont "好訓練家！"
-	para "牠很會游泳，"
-	line "可以載你"
-	cont "渡過水面喔！"
+	text "ラプラスだよ。"
+	line "とても かしこいんだ。"
+	para "けんきゅうしつで"
+	line "そだてて いたけど"
+	cont "きみの ところに"
+	cont "いったほうが いい！"
+	para "きみなら いい"
+	line "トレーナーに"
+	cont "なれると おもうよ！"
+	para "およぎが とくいで"
+	line "みずの うえを"
+	cont "はこんで くれるぞ！"
 	done
 
 SilphCo7FG1PartyFullText:
-	text "你的同伴"
-	line "好像已經滿了。"
+	text "てもちが いっぱい"
+	line "みたいだね。"
 	done
 
 SilphCo7FG1BossWentUpText:
-	text "火箭隊的老大"
-	line "往會議室去了！"
-	cont "我們的社長"
-	cont "沒事吧？"
+	text "ロケットだんの ボスが"
+	line "かいぎしつへ いった！"
+	cont "しゃちょうは"
+	cont "ぶじ だろうか？"
 	done
 
 SilphCo7FG1SavedText:
-	text "終於得救了！"
-	line "謝謝你！"
+	text "たすかったよ！"
+	line "ありがとう！"
 	done
 
 SilphCo7FG1RivalText:
-	text "<RIVAL>：哈哈哈！"
-	line "我就知道在這裡"
-	cont "等你一定會"
-	cont "出現！"
-	para "看來火箭隊"
-	line "拖慢了你的"
-	cont "速度嘛！"
-	cont "不過我不在乎！"
-	para "我在金黃市"
-	line "看到你，就想看看"
-	cont "你有沒有變強！"
+	text "<RIVAL>「ははは！"
+	line "ここで まってたら"
+	cont "きみが くると"
+	cont "おもったぜ！"
+	para "ロケットだんに"
+	line "てこずったか？"
+	cont "おそかったな！"
+	cont "まあ いいけどさ！"
+	para "ヤマブキで 見かけて"
+	line "つよく なったか"
+	cont "ためして やるよ！"
 	done
 
 SilphCo7FG1RivalWinText:
-	text "哎呀！"
-	para "這麼說，你已經"
-	line "準備好面對"
-	cont "火箭隊老大了！"
+	text "なるほどな！"
+	para "ロケットだんの ボスに"
+	line "いどむ じゅんびは"
+	cont "できてるって わけか！"
 	prompt
 
 SilphCo7FG1RivalLossText:
-	text "<RIVAL>：該怎麼"
-	line "說呢？"
-	para "你還不夠格"
-	line "跟我們這些"
-	cont "大人物玩啦！"
+	text "<RIVAL>「なんて"
+	line "いったら いいかな？"
+	para "オレたちの レベルじゃ"
+	line "まだ はやいって"
+	cont "ことさ！"
 	prompt
 
 SilphCo7FG1RivalAfterText:
-	text "好啦，<PLAYER>！"
-	para "我要繼續"
-	line "往上爬了！"
-	para "看著我的圖鑑，"
-	line "我開始明白"
-	cont "什麼寶可夢強，"
-	cont "牠們又怎麼進化！"
-	para "我要去"
-	line "寶可夢聯盟"
-	cont "把四天王"
-	cont "踢下台！"
-	para "我會成為"
-	line "全世界最強的"
-	cont "訓練家！"
+	text "じゃあな <PLAYER>！"
+	para "オレは うえへ"
+	line "すすむぜ！"
+	para "ずかんを みてると"
+	line "つよい ポケモンや"
+	cont "しんかの しかたが"
+	cont "わかって くるよ！"
+	para "ポケモンリーグで"
+	line "四天王を"
+	cont "けちらして"
+	cont "やるぜ！"
+	para "せかいで いちばん"
+	line "つよい トレーナーに"
+	cont "なるんだ！"
 	para "<PLAYER>，"
-	line "祝你好運啦！"
-	cont "別太緊張！"
-	cont "再會啦！"
+	line "がんばれよ！"
+	cont "あせるなよ！"
+	cont "じゃーな！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptText:
-	text "火箭隊的目標"
-	line "是什麼寶可夢"
-	cont "都抓得到的"
-	cont "大師球！"
+	text "ロケットだんは"
+	line "どんな ポケモンも"
+	cont "つかまえる ボールを"
+	cont "ねらってるんだ！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptAfterText:
-	text "因為火箭隊，"
-	line "我們取消了"
-	cont "大師球計畫。"
+	text "ロケットだんの せいで"
+	line "マスターボールの"
+	cont "けいかくは ちゅうしよ"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptText:
-	text "要是火箭隊"
-	line "佔領了西爾佛"
-	cont "或我們的寶可夢"
-	cont "就糟了！"
+	text "シルフや ポケモンが"
+	line "ロケットだんに"
+	cont "のっとられたら"
+	cont "たいへんだ！"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptAfterText:
-	text "哇！你一個人"
-	line "就趕走了"
-	cont "火箭隊？"
+	text "1人で ロケット団を"
+	line "おいだしたって"
+	cont "ほんとかい？"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptText:
-	text "你！這裡"
-	line "很危險啊！"
-	cont "你是來救我的？"
-	cont "不行啦！"
+	text "あっ！ ここは"
+	line "あぶないぞ！"
+	cont "たすけに きたの？"
+	cont "むりしちゃ ダメだ！"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptAfterText:
-	text "終於安全了！"
-	line "謝謝你！"
+	text "もう あんぜんだ！"
+	line "ありがとう！"
 	done
 
 SilphCo7FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "とびらが あいた！"
 	done
 
 SilphCo7FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "ちくしょう！"
+	line "カードキーが いるぞ！"
 	done
 SilphCo7FGen1_MapEvents:
 	db 0, 0 ; filler

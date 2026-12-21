@@ -110,55 +110,55 @@ Movement_TrainerHouseTurnBack:
 	step_end
 
 TrainerHouseB1FIntroText:
-	text "您好，歡迎來到"
-	line "我們的對戰場。"
+	text "ようこそ"
+	line "トレーニング場へ。"
 
-	para "您每天可以和一位"
-	line "訓練家進行對戰。"
+	para "1日に1回トレーナーと"
+	line "勝負できます。"
 	done
 
 TrainerHouseB1FYourOpponentIsText:
-	text "今天的對手是"
+	text "きょうの相手は"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 TrainerHouseB1FAskWantToBattleText:
-	text "請問您要進行對戰"
-	line "嗎？"
+	text "勝負なさいますか？"
+	line "どうぞ。"
 	done
 
 TrainerHouseB1FGoRightInText:
-	text "請直接往裡走。"
+	text "どうぞ奥へ"
 
-	para "現在就能馬上開始"
-	line "對戰。"
+	para "お進みください。"
+	line "すぐ始められます。"
 	done
 
 TrainerHouseB1FPleaseComeAgainText:
-	text "抱歉，只有準備"
-	line "進行對戰的訓練家"
-	cont "才能進入。"
+	text "申し訳ありません。"
+	line "勝負する方のみ"
+	cont "ご案内できます。"
 	done
 
 TrainerHouseB1FSecondChallengeDeniedText:
-	text "非常抱歉，這已經"
-	line "是您今天第二次"
-	cont "挑戰了。"
+	text "申し訳ありません。"
+	line "きょうの挑戦は"
+	cont "もう終了しています。"
 
-	para "每天僅限入場一次"
-	line "喔。"
+	para "ご利用は1日1回まで"
+	line "となっております。"
 	done
 
 TrainerHouseB1FCalBeatenText:
-	text "我輸了……"
-	line "可惡……"
+	text "負けた……"
+	line "くそっ……"
 	done
 
 TrainerHouseB1FCalBeforeText:
-	text "我是特地遠道而來"
-	line "想和你對戰的。"
+	text "はるばる遠くから"
+	line "戦いにきたんだぞ。"
 	done
 
 TrainerHouseB1F_MapEvents:

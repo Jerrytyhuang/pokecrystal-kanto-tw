@@ -284,90 +284,90 @@ OlivinePortApproachFastShipAfterHOFRightMovement:
 	step_end
 
 OlivinePortSailorGetOnBoardText:
-	text "我們即將開船，"
-	line "請趕快登船。"
+	text "まもなくしゅっこうです"
+	line "おいそぎください。"
 	done
 
 OlivinePortCantBoardText:
-	text "抱歉，現在無法"
-	line "登船喔。"
+	text "すみません、いまは"
+	line "のれませんよ。"
 	done
 
 OlivinePortAskBoardText:
-	text "歡迎搭乘高速船"
-	line "水流號。"
+	text "こうそくせんアクアごう"
+	line "へようこそ。"
 
-	para "今天要搭船嗎？"
+	para "きょうはのりますか？"
 	done
 
 OlivinePortAskTicketText:
-	text "請出示您的船票。"
+	text "ふねのチケットをどうぞ"
 	done
 
 OlivinePortComeAgainText:
-	text "期待您的再次"
-	line "光臨！"
+	text "またのごりようを"
+	line "おまちしています！"
 	done
 
 OlivinePortFlashTicketText:
-	text "<PLAYER>出示了"
-	line "船票。"
+	text "<PLAYER>は"
+	line "チケットをみせた。"
 
-	para "確認無誤，"
-	line "謝謝您！"
+	para "かくにんできました。"
+	line "ありがとうございます！"
 	done
 
 OlivinePortNoTicketText:
-	text "<PLAYER>試著出示"
-	line "船票……"
+	text "<PLAYER>はチケットを"
+	line "みせようとした……"
 
-	para "……但身上沒有船票！"
+	para "しかしもっていない！"
 
-	para "抱歉！要有船票"
-	line "才能登船喔。"
+	para "すみません！チケットが"
+	line "ないとのれません。"
 	done
 
 OlivinePortMondayShipText:
-	text "高速船下次出航"
-	line "是在星期一。"
+	text "つぎのしゅっこうは"
+	line "げつようびです。"
 	done
 
 OlivinePortFridayShipText:
-	text "高速船下次出航"
-	line "是在星期五。"
+	text "つぎのしゅっこうは"
+	line "きんようびです。"
 	done
 
 OlivinePortFishingGuru1Text:
-	text "在這裡很容易釣到"
-	line "大舌貝喔。"
+	text "ここではシェルダーが"
+	line "よくつれるんだよ。"
 
-	para "在其他地方可是"
-	line "很稀有的呢。"
+	para "ほかのばしょだと"
+	line "めずらしいんだって。"
 	done
 
 OlivinePortFishingGuru2Text:
-	text "你有幾根釣竿呢？"
+	text "つりざおはなんぼん"
 
-	para "不同的釣竿能釣到"
-	line "不同的寶可夢喔。"
+	para "もってる？さおによって"
+	line "つれるものがちがうぞ"
 	done
 
 OlivinePortYoungsterText:
-	text "水流號靠噴射推進"
-	line "在水面上飛馳呢！"
+	text "アクアごうはジェットで"
+	line "うみのうえをとぶんだ！"
 	done
 
 OlivinePortCooltrainerFText:
-	text "關都有好多種"
-	line "寶可夢呢。"
+	text "カントーにはいろんな"
+	line "ポケモンがいるんだな。"
 
-	para "我好想去看看喔……"
+	para "いってみたいなあ……"
 	done
 
 OlivinePortSailorBeforeHOFText:
-	text "怕你掉進海裡，"
-	line "所以現在禁止進入"
-	cont "喔。"
+	text "うみにおちるから"
+	line "いまははいっちゃ"
+	cont "ダメだよ。"
 	done
 
 OlivinePort_MapEvents:

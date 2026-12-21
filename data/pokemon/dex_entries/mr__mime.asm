@@ -1,10 +1,10 @@
-	db "屏障@" ; species name
+	db "バリアー@" ; species name
 	dw 13, 545 ; height (dm), weight (hg)
 
-	db   "會運用指尖上所"
-	next "寄宿著的神祕力量"
-	next "讓空氣凝固起來，"
+	db   "指先に宿る不思議な"
+	next "力で空気を固め、"
+	next "何もない空間に"
 
-	page "藉此在空中製造出"
-	next "一道肉眼看不見的"
-	next "堅固透明牆壁。@"
+	page "目には見えない"
+	next "頑丈な透明の壁を"
+	next "作り出す。@"

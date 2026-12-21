@@ -13,21 +13,21 @@ SSAnne1FG1SailorScript:
 	jumptextfaceplayer SSAnne1FG1SailorScriptText
 
 SSAnne1FG1WaiterScriptText:
-	text "日安！"
-	para "我是這艘船上的服務"
-	line "生！"
-	para "您有什麼需要，"
-	line "我都很樂意為您服務"
+	text "こんにちは！"
+	para "わたくしは　このふねの"
+	line "ウェイターです！"
+	para "ごようめいは　なんでも"
+	line "おもうしつけください。"
 	cont "！"
-	para "啊！原來是個"
-	line "沉默寡言的硬漢！"
+	para "おおっ！　くちかずの"
+	line "少ないタフガイですな！"
 	done
 
 SSAnne1FG1SailorScriptText:
-	text "乘客們都閒得發慌！"
-	para "說不定會有無聊的乘"
-	line "客"
-	cont "找你對戰喔！"
+	text "お客さまはたいくつ！"
+	para "ひまな　おきゃくさまに"
+	line "しょうぶを"
+	cont "いどまれるかもです"
 	done
 SSAnne1FGen1_MapEvents:
 	db 0, 0 ; filler

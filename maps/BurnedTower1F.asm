@@ -212,123 +212,123 @@ BurnedTower1FEusineMovement:
 BurnedTowerRival_BeforeText:
 	text "…………"
 
-	para "……哼，原來是你。"
+	para "…ふん、お前か。"
 
-	para "我聽說這裡棲息著"
-	line "傳說的寶可夢，"
-	cont "才特地跑來找的。"
+	para "伝説のポケモンが"
+	line "いると聞いて"
+	cont "来てみたんだ。"
 
-	para "結果什麼都沒有！"
+	para "なのに何もない！"
 
-	para "好不容易來到這種"
-	line "破爛地方，"
-	cont "竟然白跑一趟！"
+	para "こんなボロい所に"
+	line "わざわざ来たのに"
+	cont "無駄足だったぜ！"
 
-	para "全都怪你！"
+	para "全部お前のせいだ！"
 	done
 
 BurnedTowerRival_WinText:
-	text "……哼！"
+	text "…ふん！"
 
-	para "我最討厭跟弱者"
-	line "對戰了。"
+	para "弱い奴との戦いは"
+	line "嫌いなんだ。"
 
-	para "一點挑戰性"
-	line "也沒有。"
+	para "やりがいが"
+	line "まるでないしな。"
 	done
 
 BurnedTowerRival_AfterText1:
-	text "……算了，無所謂。"
+	text "…まあいい。"
 
-	para "反正就算遇上了，"
-	line "你也不可能收服"
-	cont "傳說的寶可夢。"
+	para "どうせ出会っても"
+	line "お前には伝説を"
+	cont "捕まえられない。"
 	done
 
 BurnedTowerRival_LossText:
-	text "……哼！"
+	text "…ふん！"
 
-	para "我最討厭跟弱者"
-	line "對戰了。"
+	para "弱い奴との戦いは"
+	line "嫌いなんだ。"
 
-	para "根本浪費時間。"
+	para "じかんの無駄だな。"
 	done
 
 BurnedTowerRival_AfterText2:
-	text "哼！"
+	text "ふん！"
 
-	para "竟然掉進洞裡，"
-	line "你還真是蠢啊！"
+	para "穴に落ちるなんて"
+	line "バカな奴だな！"
 
-	para "活該！"
+	para "いい気味だぜ！"
 	done
 
 BurnedTowerEthan_BeforeText:
-	text "響：<PLAYER>！"
-	line "我也跟著調查"
-	cont "來到燒焦塔了。"
-	para "既然都碰面了，"
-	line "就緊接著讓我來"
-	cont "試試你的實力吧！"
+	text "ヒビキ：<PLAYER>！"
+	line "ぼくも調べて"
+	cont "焼けた塔に来たんだ。"
+	para "会ったついでだ、"
+	line "ぼくに実力を"
+	cont "試させてよ！"
 	done
 
 BurnedTowerEthan_WinText:
-	text "響：哇……"
-	line "連進化後也贏不了！"
+	text "ヒビキ：うわあ…"
+	line "進化しても勝てない！"
 	done
 
 BurnedTowerEthan_LossText:
-	text "響：做到了！"
-	line "我也變強了呢！"
+	text "ヒビキ：やったあ！"
+	line "ぼくも強くなったね！"
 	done
 
 BurnedTowerEthan_AfterText:
-	text "響：每次跟你對戰"
-	line "都會覺得好熱血！"
-	para "喂、等一下——"
-	line "腳下是不是在晃？"
+	text "ヒビキ：君と戦うと"
+	line "いつも燃えるよ！"
+	para "あっ、待って——"
+	line "足元が揺れてない？"
 	done
 
 BurnedTower1FEusineIntroText:
-	text "米那君：我叫"
-	line "米那君。"
+	text "ミナキ：ぼくは"
+	line "ミナキという者だ。"
 
-	para "我正在追尋名為"
-	line "水君的寶可夢。"
+	para "スイクンという"
+	line "ポケモンを追っている"
 
-	para "請問你是……？"
+	para "君は……？"
 
-	para "<PLAYER>嗎？"
-	line "很高興認識你！"
+	para "<PLAYER>か！"
+	line "よろしくな！"
 
-	para "我聽說水君就在這"
-	line "座燒焦塔裡，"
-	cont "所以特地來找。"
+	para "スイクンがこの"
+	line "焼けた塔にいると"
+	cont "聞いて来たんだ。"
 
-	para "不過牠究竟躲在"
-	line "哪裡呢？"
+	para "だが一体どこに"
+	line "隠れているんだろう？"
 	done
 
 BurnedTower1FEusineText:
-	text "米那君：我聽說"
-	line "水君就在這座"
-	cont "燒焦塔裡。"
+	text "ミナキ：スイクンが"
+	line "この焼けた塔に"
+	cont "いると聞いたんだ。"
 
-	para "不過牠究竟躲在"
-	line "哪裡呢？"
+	para "だが一体どこに"
+	line "隠れているんだろう？"
 	done
 
 BurnedTower1FMortyText:
-	text "松葉：身為緣朱"
-	line "道館館主，必須"
-	cont "研究傳說寶可夢"
+	text "マツバ：エンジュの"
+	line "リーダーとして"
+	cont "伝説を研究してる。"
 
-	para "也就是水君、炎帝"
-	line "與雷公的傳說。"
+	para "スイクン、エンテイ"
+	line "ライコウの伝説だ。"
 
-	para "正好米那君來了，"
-	line "所以我決定跟他"
-	cont "一起調查這座塔。"
+	para "ミナキが来たので"
+	line "一緒にこの塔を"
+	cont "調べてるんだよ。"
 	done
 
 BurnedTower1F_MapEvents:

@@ -19,11 +19,11 @@ Kyle:
 	end
 
 VioletKylesHousePokefanMText:
-	text "交換得到的寶可夢"
-	line "成長得很快。"
-	para "不過如果沒有"
-	line "合適的道館徽章，"
-	cont "牠可能會不聽話。"
+	text "こうかんでもらった"
+	line "ポケモンはよくそだつ。"
+	para "でもあうバッジが"
+	line "ないと"
+	cont "いうこときかないかも。"
 	done
 
 VioletKylesHouse_MapEvents:

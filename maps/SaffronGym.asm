@@ -113,149 +113,149 @@ SaffronGymStatue:
 	jumpstd GymStatue2Script
 
 SabrinaIntroText:
-	text "娜姿：我知道你"
-	line "會來……"
+	text "ナツメ：くるのは"
+	line "わかっていたわ……"
 
-	para "三年前我就預見到"
-	line "你的到來了。"
+	para "3ねんまえから"
+	line "よちしていたの。"
 
-	para "你是為了我的"
-	line "徽章而來的吧。"
+	para "あたしのバッジが"
+	line "ほしいのね。"
 
-	para "我雖然不喜歡對戰，"
-	line "但身為道館館主，"
+	para "たたかいはすきじゃない"
+	line "けどリーダーだから"
 
-	para "有義務把徽章交給"
-	line "證明實力的挑戰者。"
+	para "つよさをしめすひとには"
+	line "バッジをわたすぎむが"
 
-	para "既然你希望如此，"
-	line "就讓你見識我的"
-	cont "超能力吧！"
+	para "あるの。"
+	line "のぞむならあたしの"
+	cont "ちょうのうりょくを！"
 	done
 
 SabrinaWinLossText:
-	text "娜姿：你的力量…"
+	text "ナツメ：あなたのちから"
 
-	para "遠遠超過我的"
-	line "預見……"
+	para "よちをはるかに"
+	line "こえていたわ……"
 
-	para "也許未來並不是"
-	line "能完全預測的吧…"
+	para "みらいはすべて"
+	line "よめるわけじゃない……"
 
-	para "好吧，你贏了。"
-	line "這是黃金徽章。"
+	para "いいわ、かちよ。"
+	line "ゴールドバッジよ。"
 	done
 
 ReceivedMarshBadgeText:
-	text "<PLAYER>獲得了"
-	line "黃金徽章！"
+	text "<PLAYER>は"
+	line "ゴールドバッジをえた！"
 	done
 
 SabrinaMarshBadgeText:
-	text "娜姿：黃金徽章"
-	line "會引出你潛在的"
-	cont "力量……"
+	text "ナツメ：ゴールドバッジ"
+	line "はひめられた"
+	cont "ちからをひきだすわ……"
 
-	para "雖然我沒能準確"
-	line "預測你的實力，"
-	cont "但有一點我確定："
+	para "あなたのつよさは"
+	line "よめなかったけれど"
+	cont "ひとつだけわかる。"
 
-	para "你一定會成為受人"
-	line "敬愛的冠軍！"
+	para "みんなにあいされる"
+	line "チャンピオンになるわ！"
 	done
 
 SabrinaFightDoneText:
-	text "娜姿：你對寶可夢"
-	line "的愛，超越了我的"
-	cont "超能力……"
+	text "ナツメ：ポケモンへの"
+	line "あいがちょうのうりょく"
+	cont "をこえたのね……"
 
-	para "我想，愛的力量"
-	line "也是一種超能力吧…"
+	para "あいのちからもひとつの"
+	line "ちょうのうりょくかも…"
 	done
 
 MediumRebeccaSeenText:
-	text "所有被你擊敗的人"
-	line "的力量，都匯聚到"
-	cont "我身上了！"
+	text "たおされたみんなの"
+	line "ちからがぼくのなかに"
+	cont "あつまっている！"
 	done
 
 MediumRebeccaBeatenText:
-	text "好強……"
-	line "實在太強了……"
+	text "つよい……"
+	line "つよすぎる……"
 	done
 
 MediumRebeccaAfterBattleText:
-	text "你的力量來源"
-	line "究竟是什麼？"
+	text "そのちからのみなもとは"
+	line "いったいなんなんだ？"
 	done
 
 PsychicFranklinSeenText:
-	text "超能力就是"
-	line "靈魂的力量。"
+	text "ちょうのうりょくとは"
+	line "こころのちからだ。"
 	done
 
 PsychicFranklinBeatenText:
-	text "你的靈魂力量"
-	line "比我更強！"
+	text "きみのこころのほうが"
+	line "ぼくよりつよい！"
 	done
 
 PsychicFranklinAfterBattleText:
-	text "你不只強化了技巧，"
-	line "連靈魂都變強了。"
+	text "わざだけじゃなく"
+	line "こころもつよくなった。"
 	done
 
 MediumDorisSeenText:
-	text "呼呼呼呼……"
-	line "我看得一清二楚。"
+	text "フフフフ……"
+	line "ぜんぶおみとおしよ。"
 
-	para "我能看透你的靈魂！"
+	para "こころがみえるの！"
 	done
 
 MediumDorisBeatenText:
-	text "雖然看透了你，"
-	line "我還是輸了……"
+	text "みとおしていても"
+	line "まけちゃうのね……"
 	done
 
 MediumDorisAfterBattleText:
-	text "可惡！我忘了自己"
-	line "早就預測會輸給你…"
+	text "くやしい！まけることも"
+	line "よちしていたのに……"
 	done
 
 PsychicJaredSeenText:
-	text "隔壁的格鬥道館"
-	line "曾經是這座城市的"
-	cont "道館喔。"
+	text "となりのかくとうジムは"
+	line "むかしこのまちの"
+	cont "ジムだったのよ。"
 	done
 
 PsychicJaredBeatenText:
-	text "我完全不是對手…"
+	text "まるでかなわない……"
 	done
 
 PsychicJaredAfterBattleText:
-	text "格鬥道館的館主"
-	line "空手道大王，"
+	text "かくとうジムのリーダー"
+	line "カラテだいおうは"
 
-	para "當時直接被娜姿"
-	line "給打敗了。"
+	para "ナツメにあっさり"
+	line "やられたのよ。"
 	done
 
 SaffronGymGuideText:
-	text "呦！未來的冠軍！"
+	text "おーす！みらいの"
 
-	para "像你這麼優秀的"
-	line "訓練家，"
+	para "チャンピオン！"
+	line "おまえほどなら"
 
-	para "應該不用我教你"
-	line "怎麼對付超能力"
-	cont "屬性寶可夢了吧？"
+	para "エスパータイプの"
+	line "たたかいかたなんて"
+	cont "おしえなくてもいいな？"
 
-	para "我很期待你的表現！"
-	line "祝你好運！"
+	para "きたいしてるぜ！"
+	line "がんばれよ！"
 	done
 
 SaffronGymGuideWinText:
-	text "又是一場精彩絕倫"
-	line "的對戰啊！"
+	text "またすばらしい"
+	line "しょうぶだったな！"
 	done
 
 SaffronGym_MapEvents:

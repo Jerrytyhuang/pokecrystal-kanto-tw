@@ -111,7 +111,7 @@ PlacePartyNicknames:
 	ret
 
 .CancelString:
-	db "取消@"
+	db "やめる@"
 
 PlacePartyHPBar:
 	xor a
@@ -361,10 +361,10 @@ PlacePartyMonTMHMCompatibility:
 	ret
 
 .string_able
-	db "可以@"
+	db "おぼえる@"
 
 .string_not_able
-	db "不行@"
+	db "むり@"
 
 PlacePartyMonEvoStoneCompatibility:
 	ld a, [wPartyCount]
@@ -443,9 +443,9 @@ PlacePartyMonEvoStoneCompatibility:
 	ret
 
 .string_able
-	db "可以@"
+	db "使える@"
 .string_not_able
-	db "不行@"
+	db "むり@"
 
 PlacePartyMonGender:
 	ld a, [wPartyCount]
@@ -487,10 +487,10 @@ PlacePartyMonGender:
 	ret
 
 .male
-	db "♂…公@"
+	db "♂…オス@"
 
 .female
-	db "♀…母@"
+	db "♀…メス@"
 
 .unknown
 	db "…不明@"
@@ -767,31 +767,31 @@ PartyMenuStrings:
 	dw ToWhichPKMNString
 
 ChooseAMonString:
-	db "選擇一隻寶可夢。@"
+	db "ポケモンを選んで。@"
 
 UseOnWhichPKMNString:
-	db "對哪一隻使用？@"
+	db "どれに使う？@"
 
 WhichPKMNString:
-	db "哪一隻呢？@"
+	db "どれにする？@"
 
 TeachWhichPKMNString:
-	db "要教哪一隻呢？@"
+	db "どれに教える？@"
 
 MoveToWhereString:
-	db "要移到哪裡？@"
+	db "どこに移す？@"
 
 ChooseAFemalePKMNString: ; unreferenced
-	db "選擇♀寶可夢。@"
+	db "♀のポケモン選んで。@"
 
 ChooseAMalePKMNString: ; unreferenced
-	db "選擇♂寶可夢。@"
+	db "♂のポケモン選んで。@"
 
 ToWhichPKMNString:
-	db "給哪一隻呢？@"
+	db "どれに持たせる？@"
 
 YouHaveNoPKMNString:
-	db "沒有寶可夢！@"
+	db "ポケモンがいない！@"
 
 PrintPartyMenuActionText:
 	ld a, [wCurPartyMon]

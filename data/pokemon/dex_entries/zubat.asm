@@ -1,10 +1,10 @@
-	db "蝙蝠@" ; species name
+	db "こうもり@" ; species name
 	dw 8, 75 ; height (dm), weight (hg)
 
-	db   "到了白天的時候，"
-	next "會和許多同伴們"
-	next "聚集在一起，"
+	db   "昼間はたくさんの"
+	next "仲間と集まって、"
+	next "古い建物の陰や"
 
-	page "倒吊在古老建築物"
-	next "或是陰暗洞窟的"
-	next "天花板上睡覺休息。@"
+	page "暗い洞窟の天井に"
+	next "逆さまにぶら下がり"
+	next "眠っている。@"

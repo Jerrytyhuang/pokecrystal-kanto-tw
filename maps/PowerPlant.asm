@@ -213,131 +213,131 @@ PowerPlantOfficer1ReturnToPostMovement:
 	step_end
 
 PowerPlantOfficer1AThiefBrokeInText:
-	text "有小偷闖進發電廠…"
+	text "はつでんしょにどろぼう"
 
-	para "這世道真是越來越"
-	line "不像話了。"
+	para "……よのなかもわるく"
+	line "なったものだ。"
 	done
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
-	text "我剛收到華藍市"
-	line "傳來的消息。"
+	text "ハナダシティから"
+	line "れんらくがはいった。"
 
-	para "聽說有可疑的人物"
-	line "在附近徘徊。"
+	para "あやしいやつがこのへん"
+	line "をうろついてるらしい。"
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "能請你協助"
-	line "我們調查嗎？"
+	text "ちょうさにきょうりょく"
+	line "してくれないか？"
 	done
 
 PowerPlantOfficer1HaveToBeefUpSecurityText:
-	text "我們必須加強"
-	line "這裡的警備。"
+	text "ここのけいびを"
+	line "もっとかためなきゃな。"
 	done
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
-	text "有人偷走了發電機"
-	line "的重要零件。"
+	text "はつでんきのだいじな"
+	line "ぶひんがぬすまれた。"
 
-	para "少了那個，新發電機"
-	line "就完全沒用了！"
+	para "あれがないとあたらしい"
+	line "はつでんきがうごかない"
 	done
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
-	text "發電機運作正常，"
-	line "電力還多得用不完！"
+	text "はつでんきはちょうし"
+	line "バッチリ！じゅうぶんだ"
 	done
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
-	text "這座發電廠過去"
-	line "曾被廢棄。"
+	text "ここはむかし"
+	line "すてられていたんだ。"
 
-	para "為了供給磁浮列車"
-	line "電力，我們才讓它"
-	cont "重新運作。"
+	para "リニアをうごかすため"
+	line "もういちどつかえるよう"
+	cont "にしたのさ。"
 	done
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "發電機又動起來了！"
+	text "またうごきだしたぞ！"
 	done
 
 PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
-	text "發電廠的廠長"
-	line "就在前面。"
+	text "しょちょうはこのおくに"
+	line "いるよ。"
 
-	para "但自從有人破壞了"
-	line "發電機，他又難過"
-	cont "又憤怒…"
+	para "はつでんきをこわされて"
+	line "しょちょうはかなしいし"
+	cont "おこっているんだ……"
 	done
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
-	text "自從發電機修好後，"
-	line "廠長的心情好多了。"
+	text "はつでんきがなおって"
+	line "しょちょうもごきげんさ"
 	done
 
 PowerPlantGymGuide4MagnetTrainConsumesElectricityText:
-	text "磁浮列車需要"
-	line "龐大的電力。"
+	text "リニアにはものすごい"
+	line "でんきがいるんだ。"
 
-	para "如果新發電機沒開，"
-	line "它根本動不了。"
+	para "はつでんきがとまって"
+	line "いるとうごけないんだ"
 	done
 
 PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
-	text "太好了！磁浮列車"
-	line "終於能恢復行駛了！"
+	text "やった！リニアが"
+	line "またうごくようになった"
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "廠長：我氣炸了！"
+	text "しょちょう：ぷんすか！"
 
-	para "是誰敢破壞我辛苦"
-	line "裝好的發電機！"
+	para "だいじなはつでんきを"
+	line "こわしたのはどいつだ！"
 
-	para "如果讓我抓到他，"
-	line "我一定要讓他嚐嚐"
-	cont "電磁砲的滋味！"
+	para "つかまえたらおれの"
+	line "でんじほうをくらわせて"
+	cont "やるからな！"
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "廠長：絕不原諒！"
+	text "しょちょう：ゆるさん！"
 
-	para "就算犯人哭著道歉，"
-	line "我也照樣扁他！"
+	para "なきながらあやまっても"
+	line "なぐってやるぞ！"
 
-	para "嘎哈哈哈哈！"
+	para "ガハハハハッ！"
 	done
 
 PowerPlantManagerThatsThePartText:
-	text "廠長：啊！對！"
+	text "しょちょう：おっ！そう"
 
-	para "那就是我心愛發電機"
-	line "失蹤的零件！"
-	cont "你幫我找到了嗎？"
+	para "それがぬすまれた"
+	line "はつでんきのぶひんだ！"
+	cont "みつけてくれたのか！"
 	done
 
 PowerPlantManagerTakeThisTMText:
-	text "哇哈！太感謝了！"
+	text "わはは！ありがとう！"
 
-	para "這招式學習器"
-	line "送給你當謝禮！"
+	para "おれいにこの"
+	line "わざマシンをやろう！"
 	done
 
 PowerPlantManagerTM07IsZapCannonText:
-	text "廠長：招式學習器"
-	line "07是電磁砲。"
+	text "しょちょう：わざマシン"
+	line "07はでんじほうだ。"
 
-	para "雖然命中率不太高，"
-	line "但威力非常強大！"
+	para "あたりにくいけど"
+	line "いりょくはバツグンだ！"
 	done
 
 PowerPlantManagerMyBelovedGeneratorText:
-	text "廠長：我心愛的"
-	line "發電機啊！"
+	text "しょちょう：わしの"
+	line "はつでんきよ！"
 
-	para "繼續賣力發電吧！"
+	para "これからもがんばれよ！"
 	done
 
 PowerPlant_MapEvents:

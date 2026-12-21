@@ -132,124 +132,124 @@ FastShipLazySailorLeavesMovement2:
 	step_end
 
 CooltrainermSeanSeenText:
-	text "我要去關都測試"
-	line "自己的實力。"
+	text "カントーで"
+	line "じつりょくをためす。"
 	done
 
 CooltrainermSeanBeatenText:
-	text "好不甘心啊！"
+	text "くやしいなあ！"
 	done
 
 CooltrainermSeanAfterBattleText:
-	text "城都的訓練家也能"
-	line "挑戰關都的道館"
-	cont "館主呢。"
+	text "ジョウトのトレーナー"
+	line "もカントーのジムに"
+	cont "ちょうせんできるぞ。"
 	done
 
 CooltrainerfCarolSeenText:
-	text "為了成為冠軍，"
-	line "我正在努力修行！"
+	text "チャンピオンめざして"
+	line "しゅぎょうちゅうだ！"
 	done
 
 CooltrainerfCarolBeatenText:
-	text "我們之間到底"
-	line "差在哪裡呢？"
+	text "いったいなにが"
+	line "ちがうんだろう？"
 	done
 
 CooltrainerfCarolAfterBattleText:
-	text "總有一天我一定要"
-	line "打敗你！"
+	text "いつかぜったいに"
+	line "かってみせるぞ！"
 	done
 
 PokemaniacEthanSeenText:
-	text "你知道莉莉嗎？"
-	line "她是關都超人氣的"
-	cont "廣播主持人喔。"
+	text "アオイちゃんって"
+	line "しってる？カントーの"
+	cont "にんきDJなのよ。"
 	done
 
 PokemaniacEthanBeatenText:
-	text "呀啊啊啊！"
+	text "きゃあああ！"
 	done
 
 PokemaniacEthanAfterBattleText:
-	text "莉莉固然不錯，但"
-	line "還是胡桃最棒了！"
+	text "アオイもいいけど"
+	line "やっぱりクルミよね！"
 
-	para "我好想聽聽城都的"
-	line "廣播節目喔！"
+	para "ジョウトのラジオも"
+	line "きいてみたいなあ！"
 	done
 
 HikerNolandSeenText:
-	text "你一個人嗎？"
-	line "那就來對戰吧！"
+	text "ひとりかい？"
+	line "しょうぶしようぜ！"
 	done
 
 HikerNolandBeatenText:
-	text "這也太難纏了！"
+	text "手ごわすぎるぞ！"
 	done
 
 HikerNolandAfterBattleText:
-	text "不知道關都有沒有"
-	line "值得一爬的高山呢"
+	text "カントーにのぼりがい"
+	line "のあるやまはあるかな"
 	cont "？"
 	done
 
 SailorStanlySeenText:
-	text "對啦，我就是水手"
-	line "沒錯。"
+	text "ああ、ふなのりだ"
+	line "とも。"
 
-	para "我才沒有在摸魚！"
+	para "サボってなんかない！"
 
-	para "只是看這間船艙"
-	line "空著，才稍微"
-	cont "小睡一下而已！"
+	para "このへやが"
+	line "あいてたから"
+	cont "ちょっとひるねだ！"
 
-	para "算了別囉嗦！"
-	line "來對戰吧！"
+	para "ごたくはいい！"
+	line "しょうぶしろ！"
 	done
 
 SailorStanlyBeatenText:
-	text "對不起！都是我的"
-	line "錯！"
+	text "ごめんなさい！"
+	line "ぼくがわるかった！"
 	done
 
 SailorStanlyAfterBattleText:
-	text "當水手每天都要做"
-	line "體力活，真的很累"
-	cont "人啊！"
+	text "ふなのりはまいにち"
+	line "たいりょくしょうぶで"
+	cont "つかれるんだ！"
 	done
 
 GentlemanEdwardSeenText:
-	text "糟了，我弄丟了"
-	line "一樣很重要的東西"
+	text "しまった、たいせつな"
+	line "ものをなくした。"
 	cont "。"
 	done
 
 GentlemanEdwardBeatenText:
-	text "我……找不到……"
+	text "……みつからない……"
 	done
 
 GentlemanEdwardAfterBattleText:
-	text "算了，我放棄了。"
-	line "你不用幫我找了，"
-	cont "就忘了吧！"
+	text "もうあきらめた。"
+	line "さがさなくていい、"
+	cont "わすれてくれ！"
 	done
 
 BurglarCoreySeenText:
-	text "耶呼！"
-	line "賺到了！"
+	text "ヤッホー！"
+	line "もうけたぜ！"
 	done
 
 BurglarCoreyBeatenText:
-	text "真倒楣！竟然輸了"
+	text "ついてない！まけた。"
 	line "！"
 	done
 
 BurglarCoreyAfterBattleText:
-	text "我在這裡撿到一枚"
-	line "漂亮的硬幣。"
+	text "ここでキレイな"
+	line "コインをひろったんだ"
 
-	para "大概是誰弄丟的吧"
+	para "だれかおとしたのかな"
 	line "……"
 	done
 

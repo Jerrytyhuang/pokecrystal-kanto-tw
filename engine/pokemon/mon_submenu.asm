@@ -285,6 +285,6 @@ BattleMonMenu:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 3 ; items
-	db "交換@"
-	db "能力@"
-	db "取消@"
+	db "いれかえ@"
+	db "強さ@"
+	db "やめる@"

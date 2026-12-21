@@ -1,10 +1,10 @@
-	db "時空移動@" ; species name
+	db "ときわたり@" ; species name
 	dw 6, 50 ; height (dm), weight (hg)
 
-	db   "被尊稱為森林之神"
-	next "的寶可夢。"
-	next "只要有美麗的森林"
+	db   "もりのかみさまと"
+	next "あがめられるポケモン。"
+	next "うつくしいもりが"
 
-	page "存在的地方，"
-	next "時拉比就會現身"
-	next "守護那片大地。@"
+	page "あるところに"
+	next "セレビィはあらわれ"
+	next "だいちをまもる。@"

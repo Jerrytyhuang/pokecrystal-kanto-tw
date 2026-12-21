@@ -160,91 +160,91 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "阿蜜：……這隻"
-	line "寶可夢一直照亮著"
-	cont "夜晚的大海。"
+	text "ミカン：……このこは"
+	line "よるのうみを"
+	cont "てらしてきました。"
 
-	para "……可是牠突然"
-	line "生病了……"
-	cont "呼吸變得好急促……"
+	para "……でもとつぜん"
+	line "びょうきに……"
+	cont "くるしそうなんです……"
 
-	para "……聽說湛藍市有"
-	line "一間很厲害的藥局"
+	para "……タンバには"
+	line "いいくすりやがあると"
 	cont "……"
 
-	para "但那裡在海的對面"
+	para "でもうみのむこう……"
 	line "……"
 
-	para "我又不能放著光兒"
-	line "不管……"
+	para "アカリちゃんをおいて"
+	line "いけません……"
 	done
 
 JasmineGetSomeMedicineText:
-	text "……可以拜託你幫"
-	line "我去拿藥嗎？"
-	cont "拜託你了……"
+	text "……くすりをとってきて"
+	line "くれませんか？"
+	cont "おねがいします……"
 	done
 
 JasmineCureAmphyText:
-	text "阿蜜：……這個藥"
-	line "能治好光兒嗎？"
+	text "ミカン：……そのくすり"
+	line "ききますか？"
 	done
 
 PlayerHandedSecretpotionText:
-	text "<PLAYER>將秘傳之藥"
-	line "交給了阿蜜。"
+	text "<PLAYER>は"
+	line "ひでんのくすり渡した。"
 	done
 
 JasmineDontBeOffendedText:
-	text "阿蜜：……那個，"
-	line "請你別介意……"
+	text "ミカン：……あの、"
+	line "きにしないで……"
 
-	para "……光兒除了我"
-	line "之外，不吃別人"
-	cont "餵的東西……"
+	para "……わたしからでないと"
+	line "くすりをのんで"
+	cont "くれないんです……"
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "阿蜜：……"
+	text "ミカン：……"
 
-	para "光兒，你覺得"
-	line "怎麼樣？"
+	para "アカリちゃん、"
+	line "どうですか？"
 	done
 
 JasmineThankYouText:
-	text "阿蜜：……太好了，"
-	line "我終於放心了……"
+	text "ミカン：……よかった、"
+	line "あんしんしました……"
 
-	para "這真是太棒了……"
+	para "ほんとうに……"
 
-	para "真的非常、"
-	line "非常感謝你。"
+	para "ありがとう"
+	line "ございました。"
 
-	para "……我要回道館了"
+	para "……ジムにもどります。"
 	line "……"
 	done
 
 JasmineISeeText:
-	text "阿蜜：……這樣啊……"
+	text "ミカン：……そうですか"
 	done
 
 JasmineAmphyHangOnText:
-	text "……光兒，加油啊！"
+	text "……がんばって！"
 	done
 
 AmphyPalPalooText:
-	text "光兒：……"
-	line "……電……電嚕……"
+	text "アカリ：……"
+	line "……デン……デンリュ…"
 	done
 
 AmphyBreathingLaboredText:
-	text "牠的呼吸非常"
-	line "吃力……"
+	text "いきをするのも"
+	line "くるしそうだ……"
 	done
 
 AmphyPaluPaluluText:
-	text "光兒：電嚕！"
-	line "電嚕嚕！"
+	text "アカリ：デンリュ！"
+	line "デンリュリュー！"
 	done
 
 OlivineLighthouse6F_MapEvents:

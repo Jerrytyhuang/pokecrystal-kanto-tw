@@ -51,23 +51,23 @@ SeafoamB4FG1DangerSign:
 	jumptext SeafoamB4FG1DangerSignText
 
 SeafoamB4FG1StaticBoulderText:
-	text "巨石擋住了"
-	line "水流。"
+	text "いわが　ながれを"
+	line "せきとめた。"
 	done
 
 SeafoamB4FG1ArticunoText:
-	text "嘎啊！"
+	text "ギャアーッ！"
 	done
 
 SeafoamB4FG1BouldersSignText:
-	text "巨石也許能"
-	line "改變水流的"
-	cont "方向！"
+	text "岩で水のながれを"
+	line "かえられるかも"
+	cont "しれないぞ！"
 	done
 
 SeafoamB4FG1DangerSignText:
-	text "危險"
-	line "水流湍急！"
+	text "きけん！"
+	line "ながれが　はやいぞ！"
 	done
 SeafoamIslandsB4FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -21,21 +21,21 @@ VioletMartCooltrainerMScript:
 	jumptextfaceplayer VioletMartCooltrainerMText
 
 VioletMartGrannyText:
-	text "剛抓到的寶可夢"
-	line "也許很弱。"
-	para "不過牠總有一天"
-	line "會變強的。"
-	para "用愛心對待"
-	line "寶可夢是很重要的。"
+	text "つかまえた ばかりの"
+	line "ポケモンはよわいかも。"
+	para "でも いつかは"
+	line "つよく なるよ。"
+	para "あいを もって"
+	line "そだてて あげようね。"
 	done
 
 VioletMartCooltrainerMText:
-	text "寶可夢可以攜帶"
-	line "傷藥或解毒藥"
-	cont "之類的道具。"
-	para "不過牠們好像"
-	line "不懂得怎麼使用"
-	cont "人類做的道具。"
+	text "ポケモンは キズぐすり"
+	line "や どくけしを"
+	cont "もてる んだ。"
+	para "でも にんげんの"
+	line "どうぐは つかいかたが"
+	cont "わからない みたい。"
 	done
 
 VioletMart_MapEvents:

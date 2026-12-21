@@ -351,260 +351,260 @@ ViridianGymG1Revive:
 
 
 TrainerViridianGymG1ASeenText:
-	text "嘿！"
-	line "你應該已經"
-	cont "快沒力了吧！"
+	text "へい！"
+	line "そろそろ息切れ"
+	cont "してきたろ！"
 	done
 
 TrainerViridianGymG1ABeatenText:
-	text "我沒力"
-	line "了！"
+	text "こっちが"
+	line "息切れだ！"
 	done
 
 TrainerViridianGymG1AAfterText:
-	text "要跟上我們的"
-	line "館主，"
-	cont "得要有實力！"
+	text "ここのリーダーに"
+	line "ついていくには"
+	cont "実力がいるぜ！"
 	done
 
 TrainerViridianGymG1BSeenText:
-	text "吼喔喔喔！"
-	line "我要讓自己"
-	cont "怒火中燒！"
+	text "うおおおお！"
+	line "怒りに火を"
+	cont "つけてやる！"
 	done
 
 TrainerViridianGymG1BBeatenText:
-	text "哇啊！"
+	text "うわあ！"
 	done
 
 TrainerViridianGymG1BAfterText:
-	text "我還不夠"
-	line "格啊！"
+	text "まだまだ"
+	line "未熟だな！"
 	done
 
 TrainerViridianGymG1CSeenText:
-	text "我和寶可夢"
-	line "一起演奏出"
-	cont "美妙的音樂！"
+	text "ポケモンと一緒に"
+	line "すばらしい音楽を"
+	cont "奏でてるのさ！"
 	done
 
 TrainerViridianGymG1CBeatenText:
-	text "你們真是"
-	line "完美的和聲！"
+	text "きみたち最高の"
+	line "ハーモニーだな！"
 	done
 
 TrainerViridianGymG1CAfterText:
-	text "你知道我們"
-	line "館主的真實"
-	cont "身分嗎？"
+	text "ここのリーダーの"
+	line "正体を"
+	cont "知ってるかい？"
 	done
 
 TrainerViridianGymG1DSeenText:
-	text "空手道是"
-	line "武術的"
-	cont "最高境界！"
+	text "空手は"
+	line "武術の"
+	cont "極みだ！"
 	done
 
 TrainerViridianGymG1DBeatenText:
-	text "阿嚏！"
+	text "アチャー！"
 	done
 
 TrainerViridianGymG1DAfterText:
-	text "要是我的寶可夢"
-	line "空手道跟我"
-	cont "一樣厲害……"
+	text "わたしのポケモンも"
+	line "わたしぐらい空手が"
+	cont "できればな……"
 	done
 
 TrainerViridianGymG1ESeenText:
-	text "真正有才華的人"
-	line "會贏得"
-	cont "很漂亮！"
+	text "本当の天才は"
+	line "華麗に"
+	cont "勝利するのだ！"
 	done
 
 TrainerViridianGymG1EBeatenText:
-	text "我失手"
-	line "了！"
+	text "しくじった"
+	line "か！"
 	done
 
 TrainerViridianGymG1EAfterText:
-	text "館主會罵我的！"
+	text "ボスに怒られる！"
 	done
 
 TrainerViridianGymG1FSeenText:
-	text "我是空手道王！"
-	line "你的命運"
-	cont "掌握在我手中！"
+	text "おれは空手王だ！"
+	line "おまえの運命は"
+	cont "おれの手の中だ！"
 	done
 
 TrainerViridianGymG1FBeatenText:
-	text "啊呀！"
+	text "あちょー！"
 	done
 
 TrainerViridianGymG1FAfterText:
-	text "寶可夢聯盟？"
-	line "就憑你？"
-	cont "別太囂張了！"
+	text "ポケモンリーグだと？"
+	line "おまえごときが？"
+	cont "調子にのるな！"
 	done
 
 TrainerViridianGymG1GSeenText:
-	text "我的鞭子一響，"
-	line "你的寶可夢"
-	cont "就會嚇得發抖！"
+	text "ムチが鳴れば"
+	line "おまえのポケモンも"
+	cont "震え上がるぞ！"
 	done
 
 TrainerViridianGymG1GBeatenText:
-	text "好痛！"
-	line "揮鞭反彈了！"
+	text "イタッ！"
+	line "跳ね返ってきた！"
 	done
 
 TrainerViridianGymG1GAfterText:
-	text "等等！"
-	line "我只是"
-	cont "一時大意！"
+	text "待て！"
+	line "ちょっと油断"
+	cont "しただけだ！"
 	done
 
 TrainerViridianGymG1HSeenText:
-	text "常磐道館關閉了"
-	line "很久，"
-	cont "但現在我們的"
-	cont "館主回來了！"
+	text "トキワジムは長く"
+	line "閉まっていたが"
+	cont "ついにリーダーが"
+	cont "戻ってきたぞ！"
 	done
 
 TrainerViridianGymG1HBeatenText:
-	text "我輸了？"
+	text "負けたのか？"
 	done
 
 TrainerViridianGymG1HAfterText:
-	text "只有打敗我們的"
-	line "館主，"
-	cont "才能前往"
-	cont "寶可夢聯盟！"
+	text "ここのリーダーを"
+	line "倒した者だけが"
+	cont "ポケモンリーグへ"
+	cont "進めるんだ！"
 	done
 
 ViridianGymG1GiovanniIntroText:
-	text "坂木：哇哈哈哈！"
-	line "這裡是"
-	cont "我的根據地！"
-	para "我本來打算在這裡"
-	line "讓火箭隊"
-	cont "東山再起！"
-	para "可是又被你"
-	line "找到了！"
-	cont "也罷！"
-	para "這次我不會"
-	line "再手下留情了！"
-	para "再一次，"
-	line "你將面對最強的"
-	cont "訓練家坂木！"
+	text "サカキ:ファハハハ！"
+	line "ここが"
+	cont "私のアジトだ！"
+	para "ここでロケット団を"
+	line "再び復活させる"
+	cont "つもりだった！"
+	para "またしても"
+	line "見つけられたか！"
+	cont "まあいい！"
+	para "こんどは手加減"
+	line "しないぞ！"
+	para "もう一度"
+	line "最強のトレーナー"
+	cont "サカキが相手だ！"
 	done
 
 ViridianGymG1GiovanniWinText:
-	text "哈！"
-	line "真是一場"
-	cont "激烈的戰鬥！"
-	para "你贏了！"
-	line "作為證明，"
-	cont "這是綠色徽章！"
+	text "ハッ！"
+	line "すさまじい"
+	cont "戦いだったな！"
+	para "きみの勝ちだ！"
+	line "その証に"
+	cont "グリーンバッジだ！"
 	prompt
 
 ViridianGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "綠色徽章！"
+	text "<PLAYER>は"
+	line "グリーンバッジを得た"
 	done
 
 ViridianGymG1BadgeInfoText:
-	text "有了綠色徽章，"
-	line "任何等級的"
-	cont "寶可夢都會"
-	cont "聽你的話！"
-	para "這是你身為"
-	line "寶可夢訓練家的"
-	cont "實力證明！"
-	para "有了它，你就能"
-	line "進入寶可夢聯盟！"
+	text "グリーンバッジで"
+	line "どんなレベルの"
+	cont "ポケモンも"
+	cont "言うことを聞くぞ！"
+	para "それはきみが"
+	line "トレーナーとして"
+	cont "強くなった証だ！"
+	para "これでポケモンリーグ"
+	line "へ挑戦できる！"
 	done
 
 ViridianGymG1TakeThisText:
-	text "這是我送你"
-	line "挑戰寶可夢聯盟的"
-	cont "禮物！"
+	text "ポケモンリーグへの"
+	line "挑戦の記念に"
+	cont "これを贈ろう！"
 	done
 
 ViridianGymG1TMExplanationText:
-	text "招式學習器27"
-	line "是報恩！"
-	para "寶可夢越親近你，"
-	line "威力就越強！"
-	para "我很久以前"
-	line "經營這座道館時"
-	cont "就留著它了……"
+	text "わざマシン27は"
+	line "おんがえしだ！"
+	para "ポケモンがなつくほど"
+	line "威力が上がるぞ！"
+	para "ずっと昔このジムを"
+	line "仕切っていたころから"
+	cont "持っていたものだ…"
 	done
 
 ViridianGymG1NoRoomText:
-	text "你沒有地方"
-	line "放這個！"
+	text "これ以上"
+	line "持てないようだな！"
 	done
 
 ViridianGymG1FarewellText:
-	text "輸了的我，"
-	line "已經沒臉面對"
-	cont "手下了！"
-	para "火箭隊"
-	line "永遠解散了！"
-	para "我要把餘生"
-	line "奉獻給"
-	cont "寶可夢的研究！"
-	para "後會有期！"
-	line "再會了！"
+	text "負けた私に"
+	line "部下へ合わせる顔は"
+	cont "もうない！"
+	para "ロケット団は"
+	line "永遠に解散だ！"
+	para "残りの人生は"
+	line "ポケモンの研究に"
+	cont "捧げるとしよう！"
+	para "また会う日まで！"
+	line "さらばだ！"
 	done
 
 ViridianGymG1RematchAskText:
-	text "坂木：……是你啊。"
-	para "想再跟我"
-	line "較量一次嗎？"
+	text "サカキ:……きみか。"
+	para "また私と"
+	line "手合わせしたいのか？"
 	done
 
 ViridianGymG1RematchAcceptText:
-	text "很好！"
-	line "我就再陪你"
-	cont "打一場！"
+	text "いいだろう！"
+	line "もう一度"
+	cont "相手になってやろう！"
 	done
 
 ViridianGymG1RematchWinText:
-	text "呵……"
-	line "你果然是"
-	cont "真正的強者。"
+	text "フッ……"
+	line "やはりきみは"
+	cont "本物の強者だな。"
 	prompt
 
 ViridianGymG1RematchAfterText:
-	text "你的實力，"
-	line "連我都"
-	cont "不得不承認。"
+	text "きみの実力は"
+	line "私も認めざるを"
+	cont "えないようだ。"
 	done
 
 ViridianGymG1RematchNoText:
-	text "是嗎。"
-	line "那就去吧。"
+	text "そうか。"
+	line "なら行くがいい。"
 	done
 
 ViridianGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "連我也不知道"
-	line "常磐館主的"
-	cont "真實身分！"
-	para "這會是所有"
-	line "館主裡"
-	cont "最難纏的一位！"
-	para "聽說這裡的"
-	line "訓練家都喜歡"
-	cont "地面屬性的"
-	cont "寶可夢！"
+	text "おーす！未来の王者！"
+	para "トキワのリーダーの"
+	line "正体は"
+	cont "俺も知らないんだ！"
+	para "全リーダーの中で"
+	line "いちばん手ごわい"
+	cont "相手に違いないぜ！"
+	para "ここのトレーナーは"
+	line "みんなじめんタイプ"
+	cont "のポケモンが"
+	cont "好きらしいぜ！"
 	done
 
 ViridianGymG1GuideWonText:
-	text "太讓人吃驚了！"
-	line "坂木竟然是"
-	cont "這裡的館主？"
+	text "たまげたなあ！"
+	line "サカキがここの"
+	cont "リーダーだったのか？"
 	done
 ViridianGymGen1_MapEvents:
 	db 0, 0 ; filler

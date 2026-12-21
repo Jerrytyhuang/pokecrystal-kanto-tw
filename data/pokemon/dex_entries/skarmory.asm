@@ -1,10 +1,10 @@
-	db "鎧甲鳥@" ; species name
+	db "よろいどり@" ; species name
 	dw 17, 505 ; height (dm), weight (hg)
 
-	db   "身上脫落下來的"
-	next "羽毛非常地鋒利。"
-	next "據說在很久以前，"
+	db   "抜け落ちた羽は"
+	next "とても鋭い。"
+	next "大昔の人々は"
 
-	page "人們曾經把這種"
-	next "掉落的羽毛當成"
-	next "銳利的劍來使用。@"
+	page "落ちていたこの羽を"
+	next "拾って、切れ味鋭い"
+	next "剣として使っていた。@"

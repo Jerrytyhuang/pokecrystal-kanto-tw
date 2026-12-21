@@ -168,101 +168,101 @@ OlivineCityPlayerStepsAsideBottomMovement:
 OlivineCityRivalText:
 	text "……"
 
-	para "又是你啊？"
+	para "またおまえか？"
 
-	para "別緊張，我才懶得"
-	line "理會你這種弱者。"
+	para "ビビるな、おまえなど"
+	line "あいてにするきもない。"
 
-	para "說到弱者，這座"
-	line "城市的道館館主"
-	cont "現在不在這裡。"
+	para "よわいといえばここの"
+	line "ジムリーダーはいま"
+	cont "ここにはいないぞ。"
 
-	para "聽說正在燈塔裡"
-	line "照顧生病的寶可夢"
-	cont "呢。"
+	para "とうだいでびょうきの"
+	line "ポケモンをかいほう"
+	cont "しているらしい。"
 
-	para "哼！真可笑！"
-	line "生病的寶可夢直接"
-	cont "放生就好了啊！"
+	para "フン！くだらない！"
+	line "びょうきのポケモンは"
+	cont "にがしてしまえばいい！"
 
-	para "不能對戰的寶可夢"
-	line "一點價值也沒有！"
+	para "たたかえないポケモンに"
+	line "かちなんてないんだ！"
 
-	para "你也去燈塔裡"
-	line "鍛鍊一下如何？"
+	para "おまえもとうだいで"
+	line "きたえてきたらどうだ？"
 
-	para "說不定能讓你"
-	line "變得沒那麼弱！"
+	para "すこしはまともに"
+	line "なるかもしれないぞ！"
 	done
 
 OlivineCitySailor1Text:
-	text "晚上的暗路已經"
-	line "夠危險了。"
+	text "よるのくらいみちも"
+	line "あぶないけれど"
 
-	para "但漆黑夜晚的大海"
-	line "更是險象環生！"
+	para "まっくらなよるのうみは"
+	line "もっときけんなのよ！"
 
-	para "如果沒有燈塔的"
-	line "光芒指引方向，"
-	cont "船隻根本無法航行"
-	cont "呢。"
+	para "とうだいのひかりが"
+	line "みちをしめさないと"
+	cont "ふねはぜんぜん"
+	cont "すすめないのよ。"
 	done
 
 OlivineCityStandingYoungsterPokegearText:
-	text "你拿著的那個……"
-	line "是寶可夢裝置吧？"
-	cont "哇，好帥喔！"
+	text "それって……"
+	line "ポケギアじゃない？"
+	cont "わあ、かっこいいな！"
 	done
 
 OlivineCityStandingYoungsterPokedexText:
-	text "哇，你有"
-	line "寶可夢圖鑑耶！"
+	text "うわあ、ずかんを"
+	line "もってるんだね！"
 
-	para "真是太厲害了！"
+	para "すごいなあ！"
 	done
 
 OlivineCitySailor2Text:
-	text "大海真迷人！"
+	text "うみはいいなあ！"
 
-	para "海上的夕陽真是"
-	line "美得令人陶醉！"
+	para "うみにしずむゆうひは"
+	line "みとれちゃうよな！"
 
-	para "一起唱吧！"
-	line "唷呵！乘風破浪……"
+	para "いっしょにうたおう！"
+	line "ヨーホー！なみをこえ…"
 	done
 
 OlivineCitySignText:
-	text "淺蔥市"
+	text "アサギシティ"
 
-	para "距離遙遠國度"
-	line "最近的港口"
+	para "がいこくにいちばん"
+	line "ちかいみなとまち"
 	done
 
 OlivineCityPortSignText:
-	text "淺蔥港"
-	line "高速船碼頭"
+	text "アサギこう"
+	line "こうそくせんのりば"
 	done
 
 OlivineGymSignText:
-	text "淺蔥市寶可夢道館"
-	line "館主：阿蜜"
+	text "アサギシティジム"
+	line "リーダー：ミカン"
 
-	para "鐵壁般的防守少女"
+	para "てっぺきのガードガール"
 	done
 
 OlivineLighthouseSignText:
-	text "淺蔥燈塔"
-	line "又名「光輝燈塔」"
+	text "アサギのとうだい"
+	line "かがやくとうだい"
 	done
 
 OlivineCityBattleTowerSignText:
-	text "前方即為對戰塔"
-	line "現正開放中！"
+	text "このさきバトルタワー"
+	line "オープンちゅう！"
 	done
 
 OlivineCityBattleTowerSignText_NotYetOpen: ; unreferenced
 ; originally shown when the Battle Tower was closed
-	text "前方即為對戰塔"
+	text "このさきバトルタワー"
 	done
 
 OlivineCity_MapEvents:

@@ -25,31 +25,31 @@ SafariNorthG1TrainerTips3:
 	jumptext SafariNorthG1TrainerTips3Text
 
 SafariNorthG1RestHouseSignText:
-	text "休息小屋"
+	text "休憩ハウス"
 	done
 
 SafariNorthG1TrainerTips1Text:
-	text "尋人啟事"
-	para "請找出園長"
-	line "遺失的金假牙。"
-	para "園長"
+	text "お尋ねもの"
+	para "園長が落とした"
+	line "金の入れ歯を探して！"
+	para "園長より"
 	done
 
 SafariNorthG1SignText:
-	text "第２區"
+	text "エリア2"
 	done
 
 SafariNorthG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "寶可夢會躲在"
-	line "草叢裡！"
+	text "トレーナーへの助言"
+	para "ポケモンは草むらに"
+	line "隠れているぞ！"
 	done
 
 SafariNorthG1TrainerTips3Text:
-	text "訓練家小提示"
-	para "找到秘密小屋"
-	line "就能免費得到"
-	cont "秘傳學習器！"
+	text "トレーナーへの助言"
+	para "秘密ハウスを見つけて"
+	line "無料で秘伝マシンを"
+	cont "もらおう！"
 	done
 SafariZoneNorthGen1_MapEvents:
 	db 0, 0 ; filler

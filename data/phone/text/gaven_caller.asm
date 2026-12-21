@@ -1,76 +1,76 @@
 GavenMonGreaterThanImaginedText:
-	text "我的@"
+	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "可能比我想像中還"
-	cont "要優秀。"
+	line "おもっていたよりも"
+	cont "ずっとすごいんだ。"
 
-	para "我覺得很難再看到"
-	line "比牠更出色的"
+	para "あれいじょうの"
+	line "すばらしいポケモンは"
 	cont "@"
 	text_ram wStringBuffer4
-	text "了。"
+	text "いないかもな。"
 	done
 
 GavenDefeatedMonText:
-	text "對了，前幾天我好"
-	line "不容易才打倒一隻"
+	text "そういえばせんじつ"
+	line "やっとのことで"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "我從沒見過那麼強"
-	line "的@"
+	para "をたおしたんだ。あんな"
+	line "つよい@"
 	text_ram wStringBuffer4
 	text "……"
 
-	para "就算是平常看慣的"
-	line "寶可夢，也絕對不"
-	cont "能掉以輕心啊。"
+	para "はじめてみたよ。"
+	line "みのがせないやつだ。"
+	cont "ゆだんできないな。"
 	done
 
 GavenLostAMonText:
-	text "還有前陣子，我想"
-	line "收服一隻野生的"
+	text "それにこのまえ"
+	line "やせいのやつを"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "結果讓牠給溜走了"
+	para "にがしちゃったんだ。"
 	line "。"
 
-	para "一步走錯就滿盤皆"
-	line "輸……你也要多加"
-	cont "小心啊。"
+	para "いっぽまちがえると"
+	line "ぜんぶパーだ……"
+	cont "きみもきをつけろよ。"
 	done
 
 GavenBattleRematchText:
-	text "來對戰吧！"
+	text "しょうぶしようぜ！"
 
-	para "我會在@"
+	para "おれは@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你。"
+	line "でまってるよ。"
 
-	para "到附近時再叫我一"
-	line "聲。"
+	para "ちかくにきたら"
+	line "こえをかけてくれ。"
 	done
 
 GavenHangUpText:
-	text "好，那回頭再聊！"
+	text "よし、またあとでな！"
 	done
 
 GavenHangUpNotThursdayText:
-	text "我滿腦子都在想該"
-	line "怎麼打贏你呢。"
+	text "どうやってきみに"
+	line "かつかかんがえてるよ。"
 	done
 
 GavenReminderText:
-	text "<PLAY_G>，你怎麼"
-	line "還沒來？"
+	text "<PLAY_G>、どうした？"
+	line "まだこないのか？"
 
-	para "我會在@"
+	para "おれは@"
 	text_ram wStringBuffer5
 	text_start
-	line "把你打倒的！"
+	line "できみをたおすぞ！"
 	done

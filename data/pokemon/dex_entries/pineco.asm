@@ -1,10 +1,10 @@
-	db "蓑衣蟲@" ; species name
+	db "みのむし@" ; species name
 	dw 6, 72 ; height (dm), weight (hg)
 
-	db   "會從口中吐出特殊的"
-	next "體液，用來把樹皮"
-	next "黏貼在自己身上。"
+	db   "口から特別な体液を"
+	next "出して木の皮を"
+	next "体に張りつける。"
 
-	page "這種液體只要一"
-	next "接觸到空氣就會"
-	next "立刻變硬凝固。@"
+	page "その液は空気に触れる"
+	next "とすぐに固まって"
+	next "硬くなるのだ。@"

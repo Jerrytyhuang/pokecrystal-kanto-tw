@@ -71,75 +71,75 @@ Route12HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_12_HIDDEN_ELIXER
 
 FisherMartinSeenText:
-	text "釣魚和寶可夢一樣，"
-	line "都需要耐心。"
+	text "つりも ポケモンも"
+	line "にんたいが だいじだ。"
 	done
 
 FisherMartinBeatenText:
-	text "哇啊啊！"
+	text "うわぁぁ！"
 	done
 
 FisherMartinAfterBattleText:
-	text "我太沒耐心了，"
-	line "不適合釣魚…"
+	text "きが みじかくて"
+	line "つりに むかないな…"
 	done
 
 FisherStephenSeenText:
-	text "邊聽收音機邊釣魚，"
-	line "真是太愜意了。"
+	text "ラジオを ききながら"
+	line "つるのは さいこうだ。"
 	done
 
 FisherStephenBeatenText:
-	text "都是收音機害我"
-	line "分心了！"
+	text "ラジオの せいで"
+	line "きが ちったよ！"
 	done
 
 FisherStephenAfterBattleText:
-	text "你聽過關都的廣播"
-	line "節目嗎？很豐富喔。"
+	text "カントーの ラジオは"
+	line "ばんぐみがゆたかだろ。"
 	done
 
 FisherBarneySeenText:
-	text "日常生活中最重要的"
-	line "是什麼呢？"
+	text "せいかつで いちばん"
+	line "だいじな ものは？"
 	done
 
 FisherBarneyBeatenText:
-	text "答案馬上揭曉！"
+	text "こたえは すぐだ！"
 	done
 
 FisherBarneyAfterBattleText:
-	text "我覺得生活中最重要"
-	line "的是電力。"
+	text "やっぱり でんきが"
+	line "いちばん だいじだな。"
 
-	para "不然發電廠停擺時，"
-	line "大家也不會那麼慌。"
+	para "はつでんしょがとまると"
+	line "みんな おおさわぎだ。"
 	done
 
 FisherKyleSeenText:
-	text "你還記得嗎？"
+	text "おぼえて いるか？"
 	done
 
 FisherKyleBeatenText:
-	text "你真的記得嗎？"
+	text "ほんとうにおぼえてる？"
 	done
 
 FisherKyleAfterBattleText:
-	text "釣竿感覺到拉力的"
-	line "那一瞬間…"
+	text "さおに ひきが くる"
+	line "あの しゅんかん…"
 
-	para "對釣客來說是最棒"
-	line "的感覺！"
+	para "つりびと に は"
+	line "たまらない ぜ！"
 	done
 
 Route12SignText:
-	text "１２號道路"
+	text "12ばん どうろ"
 
-	para "北往紫苑鎮"
+	para "きた シオンタウン"
 	done
 
 FishingSpotSignText:
-	text "垂釣地點"
+	text "つり スポット"
 	done
 
 Route12_MapEvents:

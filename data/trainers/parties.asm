@@ -12,21 +12,21 @@ Trainers:
 
 FalknerGroup:
 	; FALKNER (1)
-	db "阿速@", TRAINERTYPE_MOVES
+	db "ハヤト@", TRAINERTYPE_MOVES
 	db 40, PIDGEOT, GUST, QUICK_ATTACK, WHIRLWIND, WING_ATTACK
 	db 41, PIDGEOT, GUST, QUICK_ATTACK, WHIRLWIND, WING_ATTACK
 	db -1 ; end
 
 WhitneyGroup:
 	; WHITNEY (1)
-	db "WHITNEY@", TRAINERTYPE_MOVES
+	db "アカネ@", TRAINERTYPE_MOVES
 	db 46, CLEFABLE, SING, DOUBLESLAP, METRONOME, MOONLIGHT
 	db 47, MILTANK, ROLLOUT, ATTRACT, STOMP, MILK_DRINK
 	db -1 ; end
 
 BugsyGroup:
 	; BUGSY (1)
-	db "阿筆@", TRAINERTYPE_MOVES
+	db "ツクシ@", TRAINERTYPE_MOVES
 	db 44, BUTTERFREE, CONFUSION, GUST, PSYBEAM, SAFEGUARD
 	db 44, BEEDRILL, TWINEEDLE, PURSUIT, PIN_MISSILE, AGILITY
 	db 45, SCIZOR, FALSE_SWIPE, METAL_CLAW, SLASH, SWORDS_DANCE
@@ -34,7 +34,7 @@ BugsyGroup:
 
 MortyGroup:
 	; MORTY (1)
-	db "MORTY@", TRAINERTYPE_MOVES
+	db "マツバ@", TRAINERTYPE_MOVES
 	db 48, GENGAR, NIGHT_SHADE, CONFUSE_RAY, DREAM_EATER, DESTINY_BOND
 	db 48, GENGAR, NIGHT_SHADE, CONFUSE_RAY, DREAM_EATER, DESTINY_BOND
 	db 50, GENGAR, HYPNOSIS, SHADOW_BALL, MEAN_LOOK, DREAM_EATER
@@ -43,7 +43,7 @@ MortyGroup:
 
 PryceGroup:
 	; PRYCE (1)
-	db "PRYCE@", TRAINERTYPE_MOVES
+	db "ヤナギ@", TRAINERTYPE_MOVES
 	db 51, DEWGONG, AURORA_BEAM, REST, TAKE_DOWN, ICE_BEAM
 	db 52, DEWGONG, HEADBUTT, ICY_WIND, AURORA_BEAM, REST
 	db 53, PILOSWINE, ICY_WIND, FURY_ATTACK, MIST, BLIZZARD
@@ -51,7 +51,7 @@ PryceGroup:
 
 JasmineGroup:
 	; JASMINE (1)
-	db "JASMINE@", TRAINERTYPE_MOVES
+	db "ミカン@", TRAINERTYPE_MOVES
 	db 53, MAGNETON, THUNDERSHOCK, TRI_ATTACK, SCREECH, ZAP_CANNON
 	db 53, MAGNETON, THUNDERSHOCK, TRI_ATTACK, SCREECH, ZAP_CANNON
 	db 55, STEELIX, SCREECH, SUNNY_DAY, ROCK_THROW, IRON_TAIL
@@ -59,14 +59,14 @@ JasmineGroup:
 
 ChuckGroup:
 	; CHUCK (1)
-	db "CHUCK@", TRAINERTYPE_MOVES
+	db "シジマ@", TRAINERTYPE_MOVES
 	db 51, PRIMEAPE, LEER, RAGE, KARATE_CHOP, FURY_SWIPES
 	db 53, POLIWRATH, HYPNOSIS, MIND_READER, SURF, DYNAMICPUNCH
 	db -1 ; end
 
 ClairGroup:
 	; CLAIR (1)
-	db "CLAIR@", TRAINERTYPE_MOVES
+	db "イブキ@", TRAINERTYPE_MOVES
 	db 56, DRAGONITE, DRAGON_RAGE, SLAM, SAFEGUARD, WING_ATTACK
 	db 56, DRAGONITE, DRAGON_RAGE, SLAM, SAFEGUARD, WING_ATTACK
 	db 56, DRAGONITE, DRAGON_RAGE, SLAM, SAFEGUARD, WING_ATTACK
@@ -355,7 +355,7 @@ PokemonProfGroup:
 
 WillGroup:
 	; WILL (1)
-	db "WILL@", TRAINERTYPE_MOVES
+	db "イツキ@", TRAINERTYPE_MOVES
 	db 40, XATU,       QUICK_ATTACK, FUTURE_SIGHT, CONFUSE_RAY, PSYCHIC_M
 	db 41, JYNX,       DOUBLESLAP, LOVELY_KISS, ICE_PUNCH, PSYCHIC_M
 	db 41, EXEGGUTOR,  REFLECT, LEECH_SEED, EGG_BOMB, PSYCHIC_M
@@ -366,7 +366,7 @@ WillGroup:
 	; era1-gen begin
 	; LANCE_G1 (round 1)
 	; yellow LanceData 1
-	db "阿渡@", TRAINERTYPE_MOVES
+	db "ワタル@", TRAINERTYPE_MOVES
 	db 58, GYARADOS, DRAGON_RAGE, LEER, HYDRO_PUMP, HYPER_BEAM
 	db 56, DRAGONAIR, THUNDER_WAVE, SLAM, THUNDERBOLT, HYPER_BEAM
 	db 56, DRAGONAIR, BUBBLEBEAM, WRAP, ICE_BEAM, HYPER_BEAM
@@ -378,51 +378,51 @@ WillGroup:
 
 PKMNTrainerGroup:
 	; CAL (1) - Ethan (響) with Totodile
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db  8, TOTODILE
 	db -1 ; end
 
 	; CAL (2)
-	db "CAL@", TRAINERTYPE_NORMAL
+	db "カル@", TRAINERTYPE_NORMAL
 	db 30, BAYLEEF
 	db 30, QUILAVA
 	db 30, CROCONAW
 	db -1 ; end
 
 	; CAL (3)
-	db "CAL@", TRAINERTYPE_NORMAL
+	db "カル@", TRAINERTYPE_NORMAL
 	db 50, MEGANIUM
 	db 50, TYPHLOSION
 	db 50, FERALIGATR
 	db -1 ; end
 
 	; ETHAN_CHIKORITA (4) - Ethan (響) with Chikorita
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db  8, CHIKORITA
 	db -1 ; end
 
 	; ETHAN_CYNDAQUIL (5) - Ethan (響) with Cyndaquil
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db  8, CYNDAQUIL
 	db -1 ; end
 
 	; ETHAN_1_TOTODILE (Cherrygrove)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db  9, TOTODILE
 	db -1 ; end
 
 	; ETHAN_1_CHIKORITA (Cherrygrove)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db  9, CHIKORITA
 	db -1 ; end
 
 	; ETHAN_1_CYNDAQUIL (Cherrygrove)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db  9, CYNDAQUIL
 	db -1 ; end
 
 	; ETHAN_2_TOTODILE (Azalea)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db 18, TOGEPI
 	db 19, MAREEP
 	db 20, WOOPER
@@ -430,7 +430,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_2_CHIKORITA (Azalea)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db 18, TOGEPI
 	db 19, MAREEP
 	db 20, WOOPER
@@ -438,7 +438,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_2_CYNDAQUIL (Azalea)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db 18, TOGEPI
 	db 19, MAREEP
 	db 20, WOOPER
@@ -446,7 +446,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_3_TOTODILE (Burned Tower)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db 28, TOGETIC
 	db 29, FLAAFFY
 	db 30, QUAGSIRE
@@ -455,7 +455,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_3_CHIKORITA (Burned Tower)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db 28, TOGETIC
 	db 29, FLAAFFY
 	db 30, QUAGSIRE
@@ -464,7 +464,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_3_CYNDAQUIL (Burned Tower)
-	db "響@", TRAINERTYPE_NORMAL
+	db "ヒビキ@", TRAINERTYPE_NORMAL
 	db 28, TOGETIC
 	db 29, FLAAFFY
 	db 30, QUAGSIRE
@@ -473,7 +473,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_4_TOTODILE (Goldenrod Underground)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 43, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 44, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, COTTON_SPORE
 	db 44, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLAM
@@ -483,7 +483,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_4_CHIKORITA (Goldenrod Underground)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 43, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 44, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, COTTON_SPORE
 	db 44, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLAM
@@ -493,7 +493,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_4_CYNDAQUIL (Goldenrod Underground)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 43, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 44, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, COTTON_SPORE
 	db 44, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLAM
@@ -503,7 +503,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_5_TOTODILE (Victory Road)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 52, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 53, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 53, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -513,7 +513,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_5_CHIKORITA (Victory Road)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 52, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 53, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 53, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -523,7 +523,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_5_CYNDAQUIL (Victory Road)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 52, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 53, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 53, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -533,7 +533,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_6_TOTODILE (Mt. Moon)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 60, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 61, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 61, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -543,7 +543,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_6_CHIKORITA (Mt. Moon)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 60, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 61, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 61, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -553,7 +553,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_6_CYNDAQUIL (Mt. Moon)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 60, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 61, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 61, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -563,7 +563,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_7_TOTODILE (Indigo Plateau)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 65, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 66, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 66, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -573,7 +573,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_7_CHIKORITA (Indigo Plateau)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 65, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 66, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 66, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -583,7 +583,7 @@ PKMNTrainerGroup:
 	db -1 ; end
 
 	; ETHAN_7_CYNDAQUIL (Indigo Plateau)
-	db "響@", TRAINERTYPE_MOVES
+	db "ヒビキ@", TRAINERTYPE_MOVES
 	db 65, TOGETIC,    METRONOME, CHARM, ANCIENTPOWER, DOUBLE_EDGE
 	db 66, AMPHAROS,   THUNDERPUNCH, THUNDER_WAVE, LIGHT_SCREEN, IRON_TAIL
 	db 66, QUAGSIRE,   EARTHQUAKE, SURF, AMNESIA, SLUDGE_BOMB
@@ -594,7 +594,7 @@ PKMNTrainerGroup:
 
 BrunoGroup:
 	; BRUNO (1)
-	db "BRUNO@", TRAINERTYPE_MOVES
+	db "シバ@", TRAINERTYPE_MOVES
 	db 42, HITMONTOP,  PURSUIT, QUICK_ATTACK, DIG, DETECT
 	db 42, HITMONLEE,  SWAGGER, DOUBLE_KICK, HI_JUMP_KICK, FORESIGHT
 	db 42, HITMONCHAN, THUNDERPUNCH, ICE_PUNCH, FIRE_PUNCH, MACH_PUNCH
@@ -605,7 +605,7 @@ BrunoGroup:
 	; era1-gen begin
 	; BRUNO_G1 (round 1)
 	; yellow BrunoData 1
-	db "希巴@", TRAINERTYPE_MOVES
+	db "シバ@", TRAINERTYPE_MOVES
 	db 53, ONIX, ROCK_SLIDE, SCREECH, SLAM, DIG
 	db 55, HITMONCHAN, ICE_PUNCH, THUNDERPUNCH, FIRE_PUNCH, DOUBLE_TEAM
 	db 55, HITMONLEE, DOUBLE_KICK, MEGA_KICK, HI_JUMP_KICK, DOUBLE_TEAM
@@ -617,7 +617,7 @@ BrunoGroup:
 
 KarenGroup:
 	; KAREN (1)
-	db "KAREN@", TRAINERTYPE_MOVES
+	db "カリン@", TRAINERTYPE_MOVES
 	db 42, UMBREON,    SAND_ATTACK, CONFUSE_RAY, FAINT_ATTACK, MEAN_LOOK
 	db 42, VILEPLUME,  STUN_SPORE, ACID, MOONLIGHT, PETAL_DANCE
 	db 45, GENGAR,     LICK, SPITE, CURSE, DESTINY_BOND
@@ -628,7 +628,7 @@ KarenGroup:
 	; era1-gen begin
 	; LORELEI_G1 (round 1)
 	; yellow LoreleiData 1
-	db "科拿@", TRAINERTYPE_MOVES
+	db "カンナ@", TRAINERTYPE_MOVES
 	db 54, DEWGONG, BUBBLEBEAM, AURORA_BEAM, REST, TAKE_DOWN
 	db 53, CLOYSTER, SUPERSONIC, CLAMP, ICE_BEAM, SPIKE_CANNON
 	db 54, SLOWBRO, PSYCHIC_M, SURF, WITHDRAW, AMNESIA
@@ -638,7 +638,7 @@ KarenGroup:
 
 	; AGATHA_G1 (round 1)
 	; yellow AgathaData 1
-	db "菊子@", TRAINERTYPE_MOVES
+	db "キクコ@", TRAINERTYPE_MOVES
 	db 56, GENGAR, CONFUSE_RAY, SUBSTITUTE, LICK, MEGA_DRAIN
 	db 56, GOLBAT, SUPERSONIC, TOXIC, WING_ATTACK, LEECH_LIFE
 	db 55, HAUNTER, CONFUSE_RAY, LICK, HYPNOSIS, DREAM_EATER
@@ -650,7 +650,7 @@ KarenGroup:
 
 KogaGroup:
 	; KOGA (1)
-	db "KOGA@", TRAINERTYPE_MOVES
+	db "キョウ@", TRAINERTYPE_MOVES
 	db 40, ARIADOS,    DOUBLE_TEAM, SPIDER_WEB, BATON_PASS, GIGA_DRAIN
 	db 41, VENOMOTH,   SUPERSONIC, GUST, PSYCHIC_M, TOXIC
 	db 43, FORRETRESS, PROTECT, SWIFT, EXPLOSION, SPIKES
@@ -664,7 +664,7 @@ INCLUDE "data/trainers/generated/koga_rematch.asm"
 	; era1-gen begin
 	; KOGA_GEN1 (round 1)
 	; yellow KogaData 1
-	db "阿桔@", TRAINERTYPE_MOVES
+	db "キョウ@", TRAINERTYPE_MOVES
 	db 44, VENONAT, TOXIC, TACKLE, SLEEP_POWDER, PSYCHIC_M
 	db 46, VENONAT, TOXIC, PSYBEAM, SUPERSONIC, PSYCHIC_M
 	db 48, VENONAT, TOXIC, DOUBLE_EDGE, SLEEP_POWDER, PSYCHIC_M
@@ -675,7 +675,7 @@ INCLUDE "data/trainers/generated/koga_rematch.asm"
 
 ChampionGroup:
 	; CHAMPION (1)
-	db "LANCE@", TRAINERTYPE_MOVES
+	db "ワタル@", TRAINERTYPE_MOVES
 	db 44, GYARADOS,   FLAIL, RAIN_DANCE, SURF, HYPER_BEAM
 	db 47, DRAGONITE,  THUNDER_WAVE, TWISTER, THUNDER, HYPER_BEAM
 	db 47, DRAGONITE,  THUNDER_WAVE, TWISTER, BLIZZARD, HYPER_BEAM
@@ -686,7 +686,7 @@ ChampionGroup:
 
 BrockGroup:
 	; BROCK (1)
-	db "BROCK@", TRAINERTYPE_MOVES
+	db "タケシ@", TRAINERTYPE_MOVES
 	db 41, GRAVELER,   DEFENSE_CURL, ROCK_SLIDE, ROLLOUT, EARTHQUAKE
 	db 41, RHYHORN,    FURY_ATTACK, SCARY_FACE, EARTHQUAKE, HORN_DRILL
 	db 42, OMASTAR,    BITE, SURF, PROTECT, SPIKE_CANNON
@@ -696,7 +696,7 @@ BrockGroup:
 
 	; BROCK_GEN1 (round 1, Gen 1 Pewter Gym)
 	; yellow BrockData 1
-	db "小剛@", TRAINERTYPE_MOVES
+	db "タケシ@", TRAINERTYPE_MOVES
 	db 10, GEODUDE,    TACKLE, DEFENSE_CURL, NO_MOVE, NO_MOVE
 	db 12, ONIX,       TACKLE, SCREECH, BIND, BIDE
 	db -1 ; end
@@ -705,7 +705,7 @@ INCLUDE "data/trainers/generated/brock_rematch.asm"
 
 MistyGroup:
 	; MISTY (1)
-	db "MISTY@", TRAINERTYPE_MOVES
+	db "カスミ@", TRAINERTYPE_MOVES
 	db 42, GOLDUCK,    SURF, DISABLE, PSYCH_UP, PSYCHIC_M
 	db 42, QUAGSIRE,   SURF, AMNESIA, EARTHQUAKE, RAIN_DANCE
 	db 44, LAPRAS,     SURF, PERISH_SONG, BLIZZARD, RAIN_DANCE
@@ -714,7 +714,7 @@ MistyGroup:
 
 	; MISTY_GEN1 (round 1, Gen 1 Cerulean Gym)
 	; yellow MistyData 1
-	db "小霞@", TRAINERTYPE_MOVES
+	db "カスミ@", TRAINERTYPE_MOVES
 	db 18, STARYU,     TACKLE, WATER_GUN, NO_MOVE, NO_MOVE
 	db 21, STARMIE,    TACKLE, WATER_GUN, HARDEN, BUBBLEBEAM
 	db -1 ; end
@@ -723,7 +723,7 @@ INCLUDE "data/trainers/generated/misty_rematch.asm"
 
 LtSurgeGroup:
 	; LT_SURGE (1)
-	db "LT.SURGE@", TRAINERTYPE_MOVES
+	db "マチス@", TRAINERTYPE_MOVES
 	db 44, RAICHU,     THUNDER_WAVE, QUICK_ATTACK, THUNDERBOLT, THUNDER
 	db 40, ELECTRODE,  SCREECH, DOUBLE_TEAM, SWIFT, EXPLOSION
 	db 40, MAGNETON,   LOCK_ON, DOUBLE_TEAM, SWIFT, ZAP_CANNON
@@ -732,7 +732,7 @@ LtSurgeGroup:
 	db -1 ; end
 
 	; yellow LtSurgeData 1
-	db "馬志士@", TRAINERTYPE_MOVES
+	db "マチス@", TRAINERTYPE_MOVES
 	db 28, RAICHU,     THUNDERBOLT, MEGA_PUNCH, MEGA_KICK, GROWL
 	db -1 ; end
 
@@ -772,7 +772,7 @@ ScientistGroup:
 	; era1-gen begin
 	; SCIENTIST_SILPH2_G1A (round 1)
 	; yellow ScientistData 2
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 26, GRIMER
 	db 26, WEEZING
 	db 26, KOFFING
@@ -781,7 +781,7 @@ ScientistGroup:
 
 	; SCIENTIST_SILPH2_G1B (round 1)
 	; yellow ScientistData 3
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 28, MAGNEMITE
 	db 28, VOLTORB
 	db 28, MAGNETON
@@ -789,20 +789,20 @@ ScientistGroup:
 
 	; SCIENTIST_SILPH3_G1B (round 1)
 	; yellow ScientistData 4
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 29, ELECTRODE
 	db 29, WEEZING
 	db -1 ; end
 
 	; SCIENTIST_SILPH4_G1B (round 1)
 	; yellow ScientistData 5
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 33, ELECTRODE
 	db -1 ; end
 
 	; SCIENTIST_SILPH5_G1B (round 1)
 	; yellow ScientistData 6
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 26, MAGNETON
 	db 26, KOFFING
 	db 26, WEEZING
@@ -811,7 +811,7 @@ ScientistGroup:
 
 	; SCIENTIST_SILPH6_G1B (round 1)
 	; yellow ScientistData 7
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 25, VOLTORB
 	db 25, KOFFING
 	db 25, MAGNETON
@@ -821,21 +821,21 @@ ScientistGroup:
 
 	; SCIENTIST_SILPH7_G1B (round 1)
 	; yellow ScientistData 8
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 29, ELECTRODE
 	db 29, MUK
 	db -1 ; end
 
 	; SCIENTIST_SILPH8_G1B (round 1)
 	; yellow ScientistData 9
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 29, GRIMER
 	db 29, ELECTRODE
 	db -1 ; end
 
 	; SCIENTIST_SILPH9_G1B (round 1)
 	; yellow ScientistData 10
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 28, VOLTORB
 	db 28, KOFFING
 	db 28, MAGNETON
@@ -843,21 +843,21 @@ ScientistGroup:
 
 	; SCIENTIST_SILPH10_G1B (round 1)
 	; yellow ScientistData 11
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 29, MAGNEMITE
 	db 29, KOFFING
 	db -1 ; end
 
 	; SCIENTIST_MAN1F_G1A (round 1)
 	; yellow ScientistData 4
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, ELECTRODE
 	db 29, WEEZING
 	db -1 ; end
 
 	; SCIENTIST_MAN3F_G1B (round 1)
 	; yellow ScientistData 12
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 33, MAGNEMITE
 	db 33, MAGNETON
 	db 33, VOLTORB
@@ -865,7 +865,7 @@ ScientistGroup:
 
 	; SCIENTIST_MANB1F_G1B (round 1)
 	; yellow ScientistData 13
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 34, MAGNEMITE
 	db 34, ELECTRODE
 	db -1 ; end
@@ -874,7 +874,7 @@ ScientistGroup:
 
 ErikaGroup:
 	; ERIKA (1)
-	db "ERIKA@", TRAINERTYPE_MOVES
+	db "エリカ@", TRAINERTYPE_MOVES
 	db 42, TANGELA,    VINE_WHIP, BIND, GIGA_DRAIN, SLEEP_POWDER
 	db 41, JUMPLUFF,   MEGA_DRAIN, LEECH_SEED, COTTON_SPORE, GIGA_DRAIN
 	db 46, VICTREEBEL, SUNNY_DAY, SYNTHESIS, ACID, RAZOR_LEAF
@@ -883,7 +883,7 @@ ErikaGroup:
 
 	; ERIKA_GEN1 (round 1, Gen 1 Celadon Gym)
 	; yellow ErikaData 1
-	db "莉佳@", TRAINERTYPE_MOVES
+	db "エリカ@", TRAINERTYPE_MOVES
 	db 30, TANGELA,    CONSTRICT, BIND, MEGA_DRAIN, NO_MOVE
 	db 32, WEEPINBELL, RAZOR_LEAF, SLEEP_POWDER, STUN_SPORE, ACID
 	db 32, GLOOM,      PETAL_DANCE, STUN_SPORE, SLEEP_POWDER, ACID
@@ -893,24 +893,24 @@ INCLUDE "data/trainers/generated/erika_rematch.asm"
 
 YoungsterGroup:
 	; YOUNGSTER (1)
-	db "喬伊@", TRAINERTYPE_NORMAL
+	db "ジョイ@", TRAINERTYPE_NORMAL
 	db 38, RATICATE
 	db -1 ; end
 
 	; YOUNGSTER (2)
-	db "麥奇@", TRAINERTYPE_NORMAL
+	db "マイキー@", TRAINERTYPE_NORMAL
 	db 37, PIDGEOT
 	db 38, RATICATE
 	db -1 ; end
 
 	; YOUNGSTER (3)
-	db "亞伯特@", TRAINERTYPE_NORMAL
+	db "アルバート@", TRAINERTYPE_NORMAL
 	db 39, RATICATE
 	db 40, CROBAT
 	db -1 ; end
 
 	; YOUNGSTER (4)
-	db "高登@", TRAINERTYPE_NORMAL
+	db "ゴードン@", TRAINERTYPE_NORMAL
 	db 42, QUAGSIRE
 	db -1 ; end
 
@@ -929,22 +929,22 @@ YoungsterGroup:
 	db -1 ; end
 
 	; YOUNGSTER (7)
-	db "喬伊@", TRAINERTYPE_NORMAL
+	db "ジョイ@", TRAINERTYPE_NORMAL
 	db 44, RATICATE
 	db -1 ; end
 
 	; YOUNGSTER (8)
-	db "喬伊@", TRAINERTYPE_MOVES
+	db "ジョイ@", TRAINERTYPE_MOVES
 	db 48, RATICATE, TAIL_WHIP, QUICK_ATTACK, HYPER_FANG, SCARY_FACE
 	db -1 ; end
 
 	; YOUNGSTER (9)
-	db "華倫@", TRAINERTYPE_NORMAL
+	db "ウォレン@", TRAINERTYPE_NORMAL
 	db 35, FEAROW
 	db -1 ; end
 
 	; YOUNGSTER (10)
-	db "吉米@", TRAINERTYPE_NORMAL
+	db "ジミー@", TRAINERTYPE_NORMAL
 	db 33, RATICATE
 	db 33, ARBOK
 	db -1 ; end
@@ -961,32 +961,32 @@ YoungsterGroup:
 	db -1 ; end
 
 	; YOUNGSTER (13)
-	db "喬伊@", TRAINERTYPE_MOVES
+	db "ジョイ@", TRAINERTYPE_MOVES
 	db 53, RATICATE, TAIL_WHIP, QUICK_ATTACK, HYPER_FANG, PURSUIT
 	db -1 ; end
 
 	; YOUNGSTER (14)
-	db "喬伊@", TRAINERTYPE_MOVES
+	db "ジョイ@", TRAINERTYPE_MOVES
 	db 56, RATICATE, HYPER_BEAM, QUICK_ATTACK, HYPER_FANG, PURSUIT
 	db -1 ; end
 
 	; YOUNGSTER_R3A (Gen 1 Route 3)
 	; yellow YoungsterData 1
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 11, RATTATA
 	db 11, EKANS
 	db -1 ; end
 
 	; YOUNGSTER_R3B
 	; yellow YoungsterData 2
-	db "小廷@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 14, SPEAROW
 	db -1 ; end
 
 	; era1-gen begin
 	; YOUNGSTER_MTMOON (round 1)
 	; yellow YoungsterData 3
-	db "小志@", TRAINERTYPE_NORMAL
+	db "サトシ@", TRAINERTYPE_NORMAL
 	db 10, RATTATA
 	db 10, RATTATA
 	db 10, ZUBAT
@@ -994,7 +994,7 @@ YoungsterGroup:
 
 	; YOUNGSTER_R24_G1 (round 1)
 	; yellow YoungsterData 4
-	db "小輝@", TRAINERTYPE_NORMAL
+	db "ヒカル@", TRAINERTYPE_NORMAL
 	db 14, RATTATA
 	db 14, EKANS
 	db 14, ZUBAT
@@ -1002,52 +1002,52 @@ YoungsterGroup:
 
 	; YOUNGSTER_R25_G1A (round 1)
 	; yellow YoungsterData 5
-	db "小達@", TRAINERTYPE_NORMAL
+	db "タツ@", TRAINERTYPE_NORMAL
 	db 15, RATTATA
 	db 15, SPEAROW
 	db -1 ; end
 
 	; YOUNGSTER_R25_G1B (round 1)
 	; yellow YoungsterData 6
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 17, SLOWPOKE
 	db -1 ; end
 
 	; YOUNGSTER_R25_G1C (round 1)
 	; yellow YoungsterData 7
-	db "小宏@", TRAINERTYPE_NORMAL
+	db "ヒロシ@", TRAINERTYPE_NORMAL
 	db 14, EKANS
 	db 14, SANDSHREW
 	db -1 ; end
 
 	; YOUNGSTER_SS_ANNE_G1 (round 1)
 	; yellow YoungsterData 8
-	db "小宇@", TRAINERTYPE_NORMAL
+	db "ユウタ@", TRAINERTYPE_NORMAL
 	db 21, NIDORAN_M
 	db -1 ; end
 
 	; YOUNGSTER_R9_G1 (round 1)
 	; yellow YoungsterData 14
-	db "阿傑@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 24, SANDSHREW
 	db -1 ; end
 
 	; YOUNGSTER_R11_G1C (round 1)
 	; yellow YoungsterData 9
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 21, EKANS
 	db -1 ; end
 
 	; YOUNGSTER_R11_G1E (round 1)
 	; yellow YoungsterData 10
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 19, SANDSHREW
 	db 19, ZUBAT
 	db -1 ; end
 
 	; YOUNGSTER_R11_G1H (round 1)
 	; yellow YoungsterData 11
-	db "阿成@", TRAINERTYPE_NORMAL
+	db "ナリ@", TRAINERTYPE_NORMAL
 	db 17, RATTATA
 	db 17, RATTATA
 	db 17, RATICATE
@@ -1055,7 +1055,7 @@ YoungsterGroup:
 
 	; YOUNGSTER_R11_G1J (round 1)
 	; yellow YoungsterData 12
-	db "小賢@", TRAINERTYPE_NORMAL
+	db "ケンジ@", TRAINERTYPE_NORMAL
 	db 18, NIDORAN_M
 	db 18, NIDORINO
 	db -1 ; end
@@ -1078,7 +1078,7 @@ SchoolboyGroup:
 	db -1 ; end
 
 	; SCHOOLBOY (3)
-	db "艾倫@", TRAINERTYPE_NORMAL
+	db "アレン@", TRAINERTYPE_NORMAL
 	db 45, TANGELA
 	db -1 ; end
 
@@ -1151,13 +1151,13 @@ SchoolboyGroup:
 	db -1 ; end
 
 	; SCHOOLBOY (15)
-	db "艾倫@", TRAINERTYPE_NORMAL
+	db "アレン@", TRAINERTYPE_NORMAL
 	db 45, TANGELA
 	db 45, YANMA
 	db -1 ; end
 
 	; SCHOOLBOY (16)
-	db "艾倫@", TRAINERTYPE_NORMAL
+	db "アレン@", TRAINERTYPE_NORMAL
 	db 47, XATU
 	db 48, TANGELA
 	db 47, QUAGSIRE
@@ -1191,7 +1191,7 @@ SchoolboyGroup:
 	db -1 ; end
 
 	; SCHOOLBOY (21)
-	db "艾倫@", TRAINERTYPE_NORMAL
+	db "アレン@", TRAINERTYPE_NORMAL
 	db 51, XATU
 	db 51, TANGELA
 	db 53, QUAGSIRE
@@ -1199,7 +1199,7 @@ SchoolboyGroup:
 	db -1 ; end
 
 	; SCHOOLBOY (22)
-	db "艾倫@", TRAINERTYPE_MOVES
+	db "アレン@", TRAINERTYPE_MOVES
 	db 55, XATU, PECK, NIGHT_SHADE, SWIFT, FUTURE_SIGHT
 	db 54, TANGELA, POISONPOWDER, VINE_WHIP, BIND, MEGA_DRAIN
 	db 54, YANMA, QUICK_ATTACK, DOUBLE_TEAM, SONICBOOM, SUPERSONIC
@@ -1220,13 +1220,13 @@ SchoolboyGroup:
 
 BirdKeeperGroup:
 	; BIRD_KEEPER (1)
-	db "羅德@", TRAINERTYPE_NORMAL
+	db "ロッド@", TRAINERTYPE_NORMAL
 	db 40, PIDGEOT
 	db 40, PIDGEOT
 	db -1 ; end
 
 	; BIRD_KEEPER (2)
-	db "亞伯@", TRAINERTYPE_NORMAL
+	db "アベル@", TRAINERTYPE_NORMAL
 	db 41, FEAROW
 	db -1 ; end
 
@@ -1290,19 +1290,19 @@ BirdKeeperGroup:
 	db -1 ; end
 
 	; BIRD_KEEPER (12)
-	db "荷西@", TRAINERTYPE_NORMAL
+	db "ホセ@", TRAINERTYPE_NORMAL
 	db 56, FARFETCH_D
 	db -1 ; end
 
 	; BIRD_KEEPER (13)
-	db "彼得@", TRAINERTYPE_NORMAL
+	db "ピーター@", TRAINERTYPE_NORMAL
 	db 39, PIDGEOT
 	db 39, PIDGEOT
 	db 40, FEAROW
 	db -1 ; end
 
 	; BIRD_KEEPER (14)
-	db "荷西@", TRAINERTYPE_NORMAL
+	db "ホセ@", TRAINERTYPE_NORMAL
 	db 55, FARFETCH_D
 	db -1 ; end
 
@@ -1318,7 +1318,7 @@ BirdKeeperGroup:
 	db -1 ; end
 
 	; BIRD_KEEPER (17)
-	db "荷西@", TRAINERTYPE_MOVES
+	db "ホセ@", TRAINERTYPE_MOVES
 	db 58, FARFETCH_D, FURY_ATTACK, DETECT, FLY, SLASH
 	db -1 ; end
 
@@ -1337,14 +1337,14 @@ BirdKeeperGroup:
 	; era1-gen begin
 	; BIRD_KEEPER_R13_G1A (round 1)
 	; yellow BirdKeeperData 1
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, PIDGEY
 	db 29, PIDGEOTTO
 	db -1 ; end
 
 	; BIRD_KEEPER_R13_G1F (round 1)
 	; yellow BirdKeeperData 2
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 25, SPEAROW
 	db 25, PIDGEY
 	db 25, PIDGEY
@@ -1354,7 +1354,7 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R13_G1J (round 1)
 	; yellow BirdKeeperData 3
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 26, PIDGEY
 	db 26, PIDGEOTTO
 	db 26, SPEAROW
@@ -1363,7 +1363,7 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R14_G1A (round 1)
 	; yellow BirdKeeperData 14
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 28, PIDGEY
 	db 28, DODUO
 	db 28, PIDGEOTTO
@@ -1371,7 +1371,7 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R14_G1B (round 1)
 	; yellow BirdKeeperData 15
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 26, PIDGEY
 	db 26, SPEAROW
 	db 26, PIDGEY
@@ -1380,14 +1380,14 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R14_G1C (round 1)
 	; yellow BirdKeeperData 16
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 29, PIDGEOTTO
 	db 29, FEAROW
 	db -1 ; end
 
 	; BIRD_KEEPER_R14_G1D (round 1)
 	; yellow BirdKeeperData 17
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 28, SPEAROW
 	db 28, DODUO
 	db 28, FEAROW
@@ -1395,20 +1395,20 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R14_G1E (round 1)
 	; yellow BirdKeeperData 4
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 33, FARFETCH_D
 	db -1 ; end
 
 	; BIRD_KEEPER_R14_G1F (round 1)
 	; yellow BirdKeeperData 5
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 29, SPEAROW
 	db 29, FEAROW
 	db -1 ; end
 
 	; BIRD_KEEPER_R15_G1C (round 1)
 	; yellow BirdKeeperData 6
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 26, PIDGEOTTO
 	db 26, FARFETCH_D
 	db 26, DODUO
@@ -1417,7 +1417,7 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R15_G1D (round 1)
 	; yellow BirdKeeperData 7
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 28, DODRIO
 	db 28, DODUO
 	db 28, DODUO
@@ -1425,7 +1425,7 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_ROUTE20_G1G (round 1)
 	; yellow BirdKeeperData 11
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 30, FEAROW
 	db 30, FEAROW
 	db 30, PIDGEOTTO
@@ -1433,20 +1433,20 @@ BirdKeeperGroup:
 
 	; BIRD_KEEPER_R18_G1A (round 1)
 	; yellow BirdKeeperData 8
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, SPEAROW
 	db 29, FEAROW
 	db -1 ; end
 
 	; BIRD_KEEPER_R18_G1B (round 1)
 	; yellow BirdKeeperData 9
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 34, DODRIO
 	db -1 ; end
 
 	; BIRD_KEEPER_R18_G1C (round 1)
 	; yellow BirdKeeperData 10
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 26, SPEAROW
 	db 26, SPEAROW
 	db 26, FEAROW
@@ -1562,34 +1562,34 @@ LassGroup:
 
 	; LASS_VF (Gen 1 Viridian Forest)
 	; yellow LassData 19
-	db "小美@", TRAINERTYPE_NORMAL
+	db "ミカ@", TRAINERTYPE_NORMAL
 	db  6, NIDORAN_F
 	db  6, NIDORAN_M
 	db -1 ; end
 
 	; LASS_R3A (Gen 1 Route 3)
 	; yellow LassData 1
-	db "小琪@", TRAINERTYPE_NORMAL
+	db "チカ@", TRAINERTYPE_NORMAL
 	db  9, PIDGEY
 	db  9, PIDGEY
 	db -1 ; end
 
 	; LASS_R3B
 	; yellow LassData 2
-	db "小雯@", TRAINERTYPE_NORMAL
+	db "フミ@", TRAINERTYPE_NORMAL
 	db 10, RATTATA
 	db 10, NIDORAN_M
 	db -1 ; end
 
 	; LASS_R3C
 	; yellow LassData 3
-	db "小玲@", TRAINERTYPE_NORMAL
+	db "レイ@", TRAINERTYPE_NORMAL
 	db 14, JIGGLYPUFF
 	db -1 ; end
 
 	; LASS_R4 (Gen 1 Route 4)
 	; yellow LassData 4
-	db "小潔@", TRAINERTYPE_NORMAL
+	db "カオリ@", TRAINERTYPE_NORMAL
 	db 31, PARAS
 	db 31, PARAS
 	db 31, PARASECT
@@ -1598,41 +1598,41 @@ LassGroup:
 	; era1-gen begin
 	; LASS_MTMOON1 (round 1)
 	; yellow LassData 5
-	db "小鈴@", TRAINERTYPE_NORMAL
+	db "スズ@", TRAINERTYPE_NORMAL
 	db 11, ODDISH
 	db 11, BELLSPROUT
 	db -1 ; end
 
 	; LASS_MTMOON2 (round 1)
 	; yellow LassData 6
-	db "美穗@", TRAINERTYPE_NORMAL
+	db "ミホ@", TRAINERTYPE_NORMAL
 	db 14, CLEFAIRY
 	db -1 ; end
 
 	; LASS_R24_G1A (round 1)
 	; yellow LassData 7
-	db "小惠@", TRAINERTYPE_NORMAL
+	db "メグミ@", TRAINERTYPE_NORMAL
 	db 16, PIDGEY
 	db 16, NIDORAN_F
 	db -1 ; end
 
 	; LASS_R24_G1B (round 1)
 	; yellow LassData 8
-	db "小莉@", TRAINERTYPE_NORMAL
+	db "リナ@", TRAINERTYPE_NORMAL
 	db 14, PIDGEY
 	db 14, NIDORAN_F
 	db -1 ; end
 
 	; LASS_R25_G1A (round 1)
 	; yellow LassData 9
-	db "小芳@", TRAINERTYPE_NORMAL
+	db "カオル@", TRAINERTYPE_NORMAL
 	db 15, NIDORAN_M
 	db 15, NIDORAN_F
 	db -1 ; end
 
 	; LASS_R25_G1B (round 1)
 	; yellow LassData 10
-	db "小雯@", TRAINERTYPE_NORMAL
+	db "フミ@", TRAINERTYPE_NORMAL
 	db 13, ODDISH
 	db 13, PIDGEY
 	db 13, ODDISH
@@ -1640,27 +1640,27 @@ LassGroup:
 
 	; LASS_SS_ANNE_G1A (round 1)
 	; yellow LassData 11
-	db "小蘭@", TRAINERTYPE_NORMAL
+	db "ラン@", TRAINERTYPE_NORMAL
 	db 18, PIDGEY
 	db 18, NIDORAN_F
 	db -1 ; end
 
 	; LASS_SS_ANNE_G1B (round 1)
 	; yellow LassData 12
-	db "小安@", TRAINERTYPE_NORMAL
+	db "アン@", TRAINERTYPE_NORMAL
 	db 20, JIGGLYPUFF
 	db -1 ; end
 
 	; LASS_R8_G1A (round 1)
 	; yellow LassData 13
-	db "小莉@", TRAINERTYPE_NORMAL
+	db "リナ@", TRAINERTYPE_NORMAL
 	db 23, NIDORAN_F
 	db 23, NIDORINA
 	db -1 ; end
 
 	; LASS_R8_G1B (round 1)
 	; yellow LassData 14
-	db "小咪@", TRAINERTYPE_NORMAL
+	db "ミイ@", TRAINERTYPE_NORMAL
 	db 24, MEOWTH
 	db 24, MEOWTH
 	db 24, MEOWTH
@@ -1668,7 +1668,7 @@ LassGroup:
 
 	; LASS_R8_G1C (round 1)
 	; yellow LassData 15
-	db "小菁@", TRAINERTYPE_NORMAL
+	db "セイコ@", TRAINERTYPE_NORMAL
 	db 19, PIDGEY
 	db 19, RATTATA
 	db 19, NIDORAN_F
@@ -1678,21 +1678,21 @@ LassGroup:
 
 	; LASS_R8_G1D (round 1)
 	; yellow LassData 16
-	db "小月@", TRAINERTYPE_NORMAL
+	db "ルナ@", TRAINERTYPE_NORMAL
 	db 22, CLEFAIRY
 	db 22, CLEFAIRY
 	db -1 ; end
 
 	; LASS_CELADON_GYM_G1A (round 1)
 	; yellow LassData 17
-	db "小葵@", TRAINERTYPE_NORMAL
+	db "アオイ@", TRAINERTYPE_NORMAL
 	db 23, BELLSPROUT
 	db 23, WEEPINBELL
 	db -1 ; end
 
 	; LASS_CELADON_GYM_G1B (round 1)
 	; yellow LassData 18
-	db "小蕾@", TRAINERTYPE_NORMAL
+	db "レナ@", TRAINERTYPE_NORMAL
 	db 23, ODDISH
 	db 23, GLOOM
 	db -1 ; end
@@ -1701,7 +1701,7 @@ LassGroup:
 
 JanineGroup:
 	; JANINE (1)
-	db "JANINE@", TRAINERTYPE_MOVES
+	db "アンズ@", TRAINERTYPE_MOVES
 	db 36, CROBAT,     SCREECH, SUPERSONIC, CONFUSE_RAY, WING_ATTACK
 	db 36, WEEZING,    SMOG, SLUDGE_BOMB, TOXIC, EXPLOSION
 	db 36, WEEZING,    SMOG, SLUDGE_BOMB, TOXIC, EXPLOSION
@@ -1711,7 +1711,7 @@ JanineGroup:
 
 CooltrainerMGroup:
 	; COOLTRAINERM (1)
-	db "尼克@", TRAINERTYPE_MOVES
+	db "ニック@", TRAINERTYPE_MOVES
 	db 50, CHARIZARD, SCARY_FACE, FLAMETHROWER, WING_ATTACK, SLASH
 	db 50, BLASTOISE, TACKLE, WATER_GUN, BITE, RAIN_DANCE
 	db 50, VENUSAUR, TACKLE, VINE_WHIP, RAZOR_LEAF, GROWTH
@@ -1743,14 +1743,14 @@ CooltrainerMGroup:
 	db -1 ; end
 
 	; COOLTRAINERM (6)
-	db "蓋文@", TRAINERTYPE_MOVES
+	db "ギャビン@", TRAINERTYPE_MOVES
 	db 55, VICTREEBEL, WRAP, TOXIC, ACID, RAZOR_LEAF
 	db 55, KINGLER, BUBBLEBEAM, STOMP, GUILLOTINE, PROTECT
 	db 55, FLAREON, SAND_ATTACK, QUICK_ATTACK, BITE, FIRE_SPIN
 	db -1 ; end
 
 	; COOLTRAINERM (7)
-	db "蓋文@", TRAINERTYPE_ITEM_MOVES
+	db "ギャビン@", TRAINERTYPE_ITEM_MOVES
 	db 57, VICTREEBEL, NO_ITEM, GIGA_DRAIN, TOXIC, SLUDGE_BOMB, RAZOR_LEAF
 	db 57, KINGLER, KINGS_ROCK, SURF, STOMP, GUILLOTINE, BLIZZARD
 	db 57, FLAREON, NO_ITEM, FLAMETHROWER, QUICK_ATTACK, BITE, FIRE_SPIN
@@ -1763,27 +1763,27 @@ CooltrainerMGroup:
 	db -1 ; end
 
 	; COOLTRAINERM (9)
-	db "傑克@", TRAINERTYPE_MOVES
+	db "ジャック@", TRAINERTYPE_MOVES
 	db 54, PARASECT, LEECH_LIFE, SPORE, SLASH, SWORDS_DANCE
 	db 55, GOLDUCK, CONFUSION, SCREECH, PSYCH_UP, FURY_SWIPES
 	db -1 ; end
 
 	; COOLTRAINERM (10)
-	db "蓋文@", TRAINERTYPE_MOVES
+	db "ギャビン@", TRAINERTYPE_MOVES
 	db 54, VICTREEBEL, WRAP, TOXIC, ACID, RAZOR_LEAF
 	db 54, KINGLER, BUBBLEBEAM, STOMP, GUILLOTINE, PROTECT
 	db 54, FLAREON, SAND_ATTACK, QUICK_ATTACK, BITE, FIRE_SPIN
 	db -1 ; end
 
 	; COOLTRAINERM (11)
-	db "布雷克@", TRAINERTYPE_MOVES
+	db "ブレイク@", TRAINERTYPE_MOVES
 	db 54, MAGNETON, THUNDERBOLT, SUPERSONIC, SWIFT, SCREECH
 	db 53, QUAGSIRE, WATER_GUN, SLAM, AMNESIA, EARTHQUAKE
 	db 53, EXEGGUTOR, HYPNOSIS, CONFUSION, STOMP, EGG_BOMB
 	db -1 ; end
 
 	; COOLTRAINERM (12)
-	db "布萊恩@", TRAINERTYPE_MOVES
+	db "ブライアン@", TRAINERTYPE_MOVES
 	db 55, SANDSLASH, SAND_ATTACK, POISON_STING, SLASH, SWIFT
 	db -1 ; end
 
@@ -1842,27 +1842,27 @@ CooltrainerMGroup:
 	; era1-gen begin
 	; COOLTRAINERM_VGYM_G1A (round 1)
 	; yellow CooltrainerMData 9
-	db "阿哲@", TRAINERTYPE_NORMAL
+	db "テツ@", TRAINERTYPE_NORMAL
 	db 39, SANDSLASH
 	db 39, DUGTRIO
 	db -1 ; end
 
 	; COOLTRAINERM_VGYM_G1E (round 1)
 	; yellow CooltrainerMData 10
-	db "阿翔@", TRAINERTYPE_NORMAL
+	db "ショウ@", TRAINERTYPE_NORMAL
 	db 43, RHYHORN
 	db -1 ; end
 
 	; COOLTRAINERM_VGYM_G1H (round 1)
 	; yellow CooltrainerMData 1
-	db "阿聖@", TRAINERTYPE_NORMAL
+	db "セイジ@", TRAINERTYPE_NORMAL
 	db 39, NIDORINO
 	db 39, NIDOKING
 	db -1 ; end
 
 	; COOLTRAINERM_VR1F_G1B (round 1)
 	; yellow CooltrainerMData 5
-	db "阿凱@", TRAINERTYPE_NORMAL
+	db "カイ@", TRAINERTYPE_NORMAL
 	db 42, IVYSAUR
 	db 42, WARTORTLE
 	db 42, CHARMELEON
@@ -1871,7 +1871,7 @@ CooltrainerMGroup:
 
 	; COOLTRAINERM_VR3F_G1A (round 1)
 	; yellow CooltrainerMData 2
-	db "阿傑@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 43, EXEGGUTOR
 	db 43, CLOYSTER
 	db 43, ARCANINE
@@ -1879,7 +1879,7 @@ CooltrainerMGroup:
 
 	; COOLTRAINERM_VR3F_G1C (round 1)
 	; yellow CooltrainerMData 3
-	db "阿峰@", TRAINERTYPE_NORMAL
+	db "ミネイ@", TRAINERTYPE_NORMAL
 	db 43, KINGLER
 	db 43, TENTACRUEL
 	db 43, BLASTOISE
@@ -1889,7 +1889,7 @@ CooltrainerMGroup:
 
 CooltrainerFGroup:
 	; COOLTRAINERF (1)
-	db "關恩@", TRAINERTYPE_NORMAL
+	db "グエン@", TRAINERTYPE_NORMAL
 	db 50, JOLTEON
 	db 48, FLAREON
 	db 48, VAPOREON
@@ -1933,32 +1933,32 @@ CooltrainerFGroup:
 	db -1 ; end
 
 	; COOLTRAINERF (8)
-	db "喬伊絲@", TRAINERTYPE_MOVES
+	db "ジョイス@", TRAINERTYPE_MOVES
 	db 56, RAICHU, THUNDERSHOCK, TAIL_WHIP, QUICK_ATTACK, THUNDERBOLT
 	db 54, BLASTOISE, BITE, CURSE, SURF, RAIN_DANCE
 	db -1 ; end
 
 	; COOLTRAINERF (9)
-	db "貝絲@", TRAINERTYPE_MOVES
+	db "ベス@", TRAINERTYPE_MOVES
 	db 56, RAPIDASH, STOMP, FIRE_SPIN, FURY_ATTACK, AGILITY
 	db -1 ; end
 
 	; COOLTRAINERF (10)
-	db "莉娜@", TRAINERTYPE_NORMAL
+	db "リナ@", TRAINERTYPE_NORMAL
 	db 53, STARMIE
 	db 54, NIDOQUEEN
 	db 53, STARMIE
 	db -1 ; end
 
 	; COOLTRAINERF (11)
-	db "梅根@", TRAINERTYPE_MOVES
+	db "ミーガン@", TRAINERTYPE_MOVES
 	db 54, VENUSAUR, TACKLE, VINE_WHIP, RAZOR_LEAF, SYNTHESIS
 	db 54, VENUSAUR, TACKLE, VINE_WHIP, RAZOR_LEAF, SYNTHESIS
 	db 54, VENUSAUR, BODY_SLAM, SLEEP_POWDER, RAZOR_LEAF, SWEET_SCENT
 	db -1 ; end
 
 	; COOLTRAINERF (12)
-	db "貝絲@", TRAINERTYPE_MOVES
+	db "ベス@", TRAINERTYPE_MOVES
 	db 57, RAPIDASH, STOMP, FIRE_SPIN, FURY_ATTACK, AGILITY
 	db -1 ; end
 
@@ -1976,7 +1976,7 @@ CooltrainerFGroup:
 	db -1 ; end
 
 	; COOLTRAINERF (15)
-	db "艾瑪@", TRAINERTYPE_NORMAL
+	db "エマ@", TRAINERTYPE_NORMAL
 	db 51, POLIWRATH
 	db -1 ; end
 
@@ -1993,19 +1993,19 @@ CooltrainerFGroup:
 	db -1 ; end
 
 	; COOLTRAINERF (18)
-	db "貝絲@", TRAINERTYPE_ITEM_MOVES
+	db "ベス@", TRAINERTYPE_ITEM_MOVES
 	db 60, RAPIDASH, FOCUS_BAND, STOMP, FIRE_SPIN, FURY_ATTACK, FIRE_BLAST
 	db -1 ; end
 
 	; COOLTRAINERF (19)
-	db "莉娜@", TRAINERTYPE_NORMAL
+	db "リナ@", TRAINERTYPE_NORMAL
 	db 55, STARMIE
 	db 56, NIDOQUEEN
 	db 55, STARMIE
 	db -1 ; end
 
 	; COOLTRAINERF (20)
-	db "莉娜@", TRAINERTYPE_ITEM_MOVES
+	db "リナ@", TRAINERTYPE_ITEM_MOVES
 	db 57, STARMIE, NO_ITEM, DOUBLE_TEAM, PSYCHIC_M, WATERFALL, CONFUSE_RAY
 	db 58, NIDOQUEEN, PINK_BOW, EARTHQUAKE, DOUBLE_KICK, TOXIC, BODY_SLAM
 	db 57, STARMIE, NO_ITEM, BLIZZARD, PSYCHIC_M, WATERFALL, RECOVER
@@ -2021,7 +2021,7 @@ CooltrainerFGroup:
 	; era1-gen begin
 	; COOLTRAINERF_CELADON_GYM_G1 (round 1)
 	; yellow CooltrainerFData 1
-	db "小蘭@", TRAINERTYPE_NORMAL
+	db "ラン@", TRAINERTYPE_NORMAL
 	db 24, WEEPINBELL
 	db 24, GLOOM
 	db 24, IVYSAUR
@@ -2029,14 +2029,14 @@ CooltrainerFGroup:
 
 	; COOLTRAINERF_VR1F_G1A (round 1)
 	; yellow CooltrainerFData 5
-	db "小萍@", TRAINERTYPE_NORMAL
+	db "ミナ@", TRAINERTYPE_NORMAL
 	db 44, PERSIAN
 	db 44, NINETALES
 	db -1 ; end
 
 	; COOLTRAINERF_VR3F_G1B (round 1)
 	; yellow CooltrainerFData 2
-	db "小晴@", TRAINERTYPE_NORMAL
+	db "ハル@", TRAINERTYPE_NORMAL
 	db 43, BELLSPROUT
 	db 43, WEEPINBELL
 	db 43, VICTREEBEL
@@ -2044,7 +2044,7 @@ CooltrainerFGroup:
 
 	; COOLTRAINERF_VR3F_G1D (round 1)
 	; yellow CooltrainerFData 3
-	db "小雪@", TRAINERTYPE_NORMAL
+	db "ユキ@", TRAINERTYPE_NORMAL
 	db 43, PARASECT
 	db 43, DEWGONG
 	db 43, CHANSEY
@@ -2150,7 +2150,7 @@ BeautyGroup:
 	; era1-gen begin
 	; BEAUTY_CELADON_GYM_G1A (round 1)
 	; yellow BeautyData 1
-	db "美玲@", TRAINERTYPE_NORMAL
+	db "ミレイ@", TRAINERTYPE_NORMAL
 	db 21, ODDISH
 	db 21, BELLSPROUT
 	db 21, ODDISH
@@ -2159,20 +2159,20 @@ BeautyGroup:
 
 	; BEAUTY_CELADON_GYM_G1B (round 1)
 	; yellow BeautyData 2
-	db "美香@", TRAINERTYPE_NORMAL
+	db "ミカ@", TRAINERTYPE_NORMAL
 	db 24, BELLSPROUT
 	db 24, BELLSPROUT
 	db -1 ; end
 
 	; BEAUTY_CELADON_GYM_G1C (round 1)
 	; yellow BeautyData 3
-	db "美雪@", TRAINERTYPE_NORMAL
+	db "ミユキ@", TRAINERTYPE_NORMAL
 	db 26, EXEGGCUTE
 	db -1 ; end
 
 	; BEAUTY_R13_G1G (round 1)
 	; yellow BeautyData 4
-	db "小娟@", TRAINERTYPE_NORMAL
+	db "ケイコ@", TRAINERTYPE_NORMAL
 	db 27, RATTATA
 	db 27, VULPIX
 	db 27, RATTATA
@@ -2180,28 +2180,28 @@ BeautyGroup:
 
 	; BEAUTY_R13_G1H (round 1)
 	; yellow BeautyData 5
-	db "小如@", TRAINERTYPE_NORMAL
+	db "ナルミ@", TRAINERTYPE_NORMAL
 	db 29, CLEFAIRY
 	db 29, MEOWTH
 	db -1 ; end
 
 	; BEAUTY_R15_G1E (round 1)
 	; yellow BeautyData 9
-	db "小萍@", TRAINERTYPE_NORMAL
+	db "ミナ@", TRAINERTYPE_NORMAL
 	db 29, PIDGEOTTO
 	db 29, WIGGLYTUFF
 	db -1 ; end
 
 	; BEAUTY_R15_G1F (round 1)
 	; yellow BeautyData 10
-	db "小慧@", TRAINERTYPE_NORMAL
+	db "サトミ@", TRAINERTYPE_NORMAL
 	db 29, BULBASAUR
 	db 29, IVYSAUR
 	db -1 ; end
 
 	; BEAUTY_ROUTE19_G1G (round 1)
 	; yellow BeautyData 12
-	db "小薇@", TRAINERTYPE_NORMAL
+	db "ミホ@", TRAINERTYPE_NORMAL
 	db 27, POLIWAG
 	db 27, GOLDEEN
 	db 27, SEAKING
@@ -2211,14 +2211,14 @@ BeautyGroup:
 
 	; BEAUTY_ROUTE19_G1H (round 1)
 	; yellow BeautyData 13
-	db "小美@", TRAINERTYPE_NORMAL
+	db "ミカ@", TRAINERTYPE_NORMAL
 	db 30, GOLDEEN
 	db 30, SEAKING
 	db -1 ; end
 
 	; BEAUTY_ROUTE19_G1J (round 1)
 	; yellow BeautyData 14
-	db "小芳@", TRAINERTYPE_NORMAL
+	db "カオル@", TRAINERTYPE_NORMAL
 	db 29, STARYU
 	db 29, STARYU
 	db 29, STARYU
@@ -2226,7 +2226,7 @@ BeautyGroup:
 
 	; BEAUTY_ROUTE20_G1B (round 1)
 	; yellow BeautyData 15
-	db "小薇@", TRAINERTYPE_NORMAL
+	db "ミホ@", TRAINERTYPE_NORMAL
 	db 30, SEADRA
 	db 30, HORSEA
 	db 30, SEADRA
@@ -2234,13 +2234,13 @@ BeautyGroup:
 
 	; BEAUTY_ROUTE20_G1C (round 1)
 	; yellow BeautyData 6
-	db "小美@", TRAINERTYPE_NORMAL
+	db "ミカ@", TRAINERTYPE_NORMAL
 	db 35, SEAKING
 	db -1 ; end
 
 	; BEAUTY_ROUTE20_G1H (round 1)
 	; yellow BeautyData 7
-	db "小婷@", TRAINERTYPE_NORMAL
+	db "ナミ@", TRAINERTYPE_NORMAL
 	db 30, SHELLDER
 	db 30, SHELLDER
 	db 30, CLOYSTER
@@ -2248,7 +2248,7 @@ BeautyGroup:
 
 	; BEAUTY_ROUTE20_G1J (round 1)
 	; yellow BeautyData 8
-	db "小琪@", TRAINERTYPE_NORMAL
+	db "チカ@", TRAINERTYPE_NORMAL
 	db 31, POLIWAG
 	db 31, SEAKING
 	db -1 ; end
@@ -2257,18 +2257,18 @@ BeautyGroup:
 
 PokemaniacGroup:
 	; POKEMANIAC (1)
-	db "賴瑞@", TRAINERTYPE_NORMAL
+	db "ラリー@", TRAINERTYPE_NORMAL
 	db 42, SLOWBRO
 	db -1 ; end
 
 	; POKEMANIAC (2)
-	db "安德魯@", TRAINERTYPE_NORMAL
+	db "アンドリュ@", TRAINERTYPE_NORMAL
 	db 49, MAROWAK
 	db 49, MAROWAK
 	db -1 ; end
 
 	; POKEMANIAC (3)
-	db "卡爾文@", TRAINERTYPE_NORMAL
+	db "カルビン@", TRAINERTYPE_NORMAL
 	db 50, KANGASKHAN
 	db -1 ; end
 
@@ -2339,28 +2339,28 @@ PokemaniacGroup:
 	; era1-gen begin
 	; POKEMANIAC_R10_G1A (round 1)
 	; yellow PokemaniacData 1
-	db "馬克@", TRAINERTYPE_NORMAL
+	db "マーク@", TRAINERTYPE_NORMAL
 	db 30, RHYHORN
 	db 30, LICKITUNG
 	db -1 ; end
 
 	; POKEMANIAC_R10_G1B (round 1)
 	; yellow PokemaniacData 2
-	db "賀伯@", TRAINERTYPE_NORMAL
+	db "ハーブ@", TRAINERTYPE_NORMAL
 	db 20, CUBONE
 	db 20, SLOWPOKE
 	db -1 ; end
 
 	; POKEMANIAC_RT1F_G1 (round 1)
 	; yellow PokemaniacData 7
-	db "阿許@", TRAINERTYPE_NORMAL
+	db "シゲ@", TRAINERTYPE_NORMAL
 	db 23, CUBONE
 	db 23, SLOWPOKE
 	db -1 ; end
 
 	; POKEMANIAC_RTB1F_G1A (round 1)
 	; yellow PokemaniacData 3
-	db "阿史@", TRAINERTYPE_NORMAL
+	db "アツシ@", TRAINERTYPE_NORMAL
 	db 20, SLOWPOKE
 	db 20, SLOWPOKE
 	db 20, SLOWPOKE
@@ -2368,20 +2368,20 @@ PokemaniacGroup:
 
 	; POKEMANIAC_RTB1F_G1B (round 1)
 	; yellow PokemaniacData 4
-	db "阿瑞@", TRAINERTYPE_NORMAL
+	db "ミズキ@", TRAINERTYPE_NORMAL
 	db 22, CHARMANDER
 	db 22, CUBONE
 	db -1 ; end
 
 	; POKEMANIAC_RTB1F_G1C (round 1)
 	; yellow PokemaniacData 5
-	db "阿德@", TRAINERTYPE_NORMAL
+	db "トク@", TRAINERTYPE_NORMAL
 	db 25, SLOWPOKE
 	db -1 ; end
 
 	; POKEMANIAC_VR2F_G1D (round 1)
 	; yellow PokemaniacData 6
-	db "阿達@", TRAINERTYPE_NORMAL
+	db "タツ@", TRAINERTYPE_NORMAL
 	db 40, CHARMELEON
 	db 40, LAPRAS
 	db 40, LICKITUNG
@@ -2391,32 +2391,32 @@ PokemaniacGroup:
 
 GruntMGroup:
 	; GRUNTM (1)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 21, KOFFING
 	db -1 ; end
 
 	; GRUNTM (2)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 11, RATTATA
 	db 14, ZUBAT
 	db 14, ZUBAT
 	db -1 ; end
 
 	; GRUNTM (3)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 36, RATICATE
 	db 36, RATICATE
 	db -1 ; end
 
 	; GRUNTM (4)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 35, GRIMER
 	db 35, GRIMER
 	db 38, MUK
 	db -1 ; end
 
 	; GRUNTM (5)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 32, RATICATE
 	db 32, RATICATE
 	db 35, RATICATE
@@ -2425,13 +2425,13 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (6)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 39, CROBAT
 	db 39, CROBAT
 	db -1 ; end
 
 	; GRUNTM (7)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 35, WEEZING
 	db 35, GRIMER
 	db 35, CROBAT
@@ -2439,54 +2439,54 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (8)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 39, WEEZING
 	db -1 ; end
 
 	; GRUNTM (9)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 36, RATICATE
 	db 39, WEEZING
 	db -1 ; end
 
 	; GRUNTM (10)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 33, CROBAT
 	db 36, CROBAT
 	db 33, GRIMER
 	db -1 ; end
 
 	; GRUNTM (11)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 35, MUK
 	db 35, WEEZING
 	db 38, RATICATE
 	db -1 ; end
 
 	; GRUNTM (12)
-	db "EXECUTIVE@", TRAINERTYPE_NORMAL
+	db "幹部@", TRAINERTYPE_NORMAL
 	db 33, HOUNDOUR
 	db -1 ; end
 
 	; GRUNTM (13)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 41, RATICATE
 	db -1 ; end
 
 	; GRUNTM (14)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 36, RATICATE
 	db 36, CROBAT
 	db -1 ; end
 
 	; GRUNTM (15)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 39, MUK
 	db 35, WEEZING
 	db -1 ; end
 
 	; GRUNTM (16)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 24, RATICATE
 	db 24, RATICATE
 	db 24, RATICATE
@@ -2494,96 +2494,96 @@ GruntMGroup:
 	db -1 ; end
 
 	; GRUNTM (17)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 27, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (18)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 26, RATICATE
 	db 26, GOLBAT
 	db 26, RATICATE
 	db -1 ; end
 
 	; GRUNTM (19)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 27, VENONAT
 	db 27, VENONAT
 	db -1 ; end
 
 	; GRUNTM (20)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 26, HYPNO
 	db 29, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (21)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 24, GOLBAT
 	db 26, GRIMER
 	db 27, RATICATE
 	db -1 ; end
 
 	; GRUNTM (22)
-	db "EXECUTIVE@", TRAINERTYPE_NORMAL
+	db "幹部@", TRAINERTYPE_NORMAL
 	db 36, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (23)
-	db "EXECUTIVE@", TRAINERTYPE_NORMAL
+	db "幹部@", TRAINERTYPE_NORMAL
 	db 30, KOFFING
 	db -1 ; end
 
 	; GRUNTM (24)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 38, WEEZING
 	db 38, WEEZING
 	db -1 ; end
 
 	; GRUNTM (25)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 36, WEEZING
 	db 36, MUK
 	db -1 ; end
 
 	; GRUNTM (26)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 15, RATTATA
 	db 15, RATTATA
 	db -1 ; end
 
 	; GRUNTM (27)
-	db "EXECUTIVE@", TRAINERTYPE_NORMAL
+	db "幹部@", TRAINERTYPE_NORMAL
 	db 22, ZUBAT
 	db -1 ; end
 
 	; GRUNTM (28)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 29, RATICATE
 	db -1 ; end
 
 	; GRUNTM (29)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 14, RATTATA
 	db 14, RATTATA
 	db -1 ; end
 
 	; GRUNTM (30)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 25, GOLBAT
 	db 25, GOLBAT
 	db 30, ARBOK
 	db -1 ; end
 
 	; GRUNTM (31)
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 30, GOLBAT
 	db -1 ; end
 
 	; era1-gen begin
 	; GRUNTM_MTMOON1 (round 1)
 	; yellow RocketData 2
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 11, SANDSHREW
 	db 11, RATTATA
 	db 11, ZUBAT
@@ -2591,56 +2591,56 @@ GruntMGroup:
 
 	; GRUNTM_MTMOON2 (round 1)
 	; yellow RocketData 3
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 12, ZUBAT
 	db 12, EKANS
 	db -1 ; end
 
 	; GRUNTM_MTMOON3 (round 1)
 	; yellow RocketData 1
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 13, RATTATA
 	db 13, ZUBAT
 	db -1 ; end
 
 	; GRUNTM_CERULEAN_G1 (round 1)
 	; yellow RocketData 5
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 17, MACHOP
 	db 17, DROWZEE
 	db -1 ; end
 
 	; GRUNTM_NUGGET_G1 (round 1)
 	; yellow RocketData 6
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 15, EKANS
 	db 15, ZUBAT
 	db -1 ; end
 
 	; GRUNTM_GAME_CORNER_G1 (round 1)
 	; yellow RocketData 7
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 20, RATICATE
 	db 20, ZUBAT
 	db -1 ; end
 
 	; GRUNTM_HIDEOUT_G1A (round 1)
 	; yellow RocketData 8
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 21, DROWZEE
 	db 21, MACHOP
 	db -1 ; end
 
 	; GRUNTM_HIDEOUT_G1B (round 1)
 	; yellow RocketData 9
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 21, RATICATE
 	db 21, RATICATE
 	db -1 ; end
 
 	; GRUNTM_HIDEOUT_G1C (round 1)
 	; yellow RocketData 10
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 20, GRIMER
 	db 20, KOFFING
 	db 20, KOFFING
@@ -2648,7 +2648,7 @@ GruntMGroup:
 
 	; GRUNTM_HIDEOUT_G1D (round 1)
 	; yellow RocketData 11
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 19, RATTATA
 	db 19, RATICATE
 	db 19, RATICATE
@@ -2657,14 +2657,14 @@ GruntMGroup:
 
 	; GRUNTM_HIDEOUT_G1E (round 1)
 	; yellow RocketData 12
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 22, GRIMER
 	db 22, KOFFING
 	db -1 ; end
 
 	; GRUNTM_HIDEOUT_G1F (round 1)
 	; yellow RocketData 13
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 17, ZUBAT
 	db 17, KOFFING
 	db 17, GRIMER
@@ -2674,7 +2674,7 @@ GruntMGroup:
 
 	; GRUNTM_HIDEOUT_G1G (round 1)
 	; yellow RocketData 14
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 20, RATTATA
 	db 20, RATICATE
 	db 20, DROWZEE
@@ -2682,28 +2682,28 @@ GruntMGroup:
 
 	; GRUNTM_HIDEOUT_G1H (round 1)
 	; yellow RocketData 15
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 21, MACHOP
 	db 21, MACHOP
 	db -1 ; end
 
 	; GRUNTM_HIDEOUT_G1I (round 1)
 	; yellow RocketData 18
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 21, KOFFING
 	db 21, ZUBAT
 	db -1 ; end
 
 	; GRUNTM_SILPH2_G1C (round 1)
 	; yellow RocketData 23
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, CUBONE
 	db 29, ZUBAT
 	db -1 ; end
 
 	; GRUNTM_SILPH2_G1D (round 1)
 	; yellow RocketData 24
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 25, GOLBAT
 	db 25, ZUBAT
 	db 25, ZUBAT
@@ -2713,7 +2713,7 @@ GruntMGroup:
 
 	; GRUNTM_SILPH3_G1A (round 1)
 	; yellow RocketData 25
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 28, RATICATE
 	db 28, HYPNO
 	db 28, RATICATE
@@ -2721,14 +2721,14 @@ GruntMGroup:
 
 	; GRUNTM_SILPH4_G1A (round 1)
 	; yellow RocketData 26
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 29, MACHOP
 	db 29, DROWZEE
 	db -1 ; end
 
 	; GRUNTM_SILPH4_G1C (round 1)
 	; yellow RocketData 27
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 28, EKANS
 	db 28, ZUBAT
 	db 28, CUBONE
@@ -2736,26 +2736,26 @@ GruntMGroup:
 
 	; GRUNTM_SILPH5_G1A (round 1)
 	; yellow RocketData 28
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 33, ARBOK
 	db -1 ; end
 
 	; GRUNTM_SILPH5_G1D (round 1)
 	; yellow RocketData 29
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 33, HYPNO
 	db -1 ; end
 
 	; GRUNTM_SILPH6_G1A (round 1)
 	; yellow RocketData 30
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 29, MACHOP
 	db 29, MACHOKE
 	db -1 ; end
 
 	; GRUNTM_SILPH6_G1C (round 1)
 	; yellow RocketData 31
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 28, ZUBAT
 	db 28, ZUBAT
 	db 28, GOLBAT
@@ -2763,7 +2763,7 @@ GruntMGroup:
 
 	; GRUNTM_SILPH7_G1A (round 1)
 	; yellow RocketData 32
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 26, RATICATE
 	db 26, ARBOK
 	db 26, KOFFING
@@ -2772,21 +2772,21 @@ GruntMGroup:
 
 	; GRUNTM_SILPH7_G1C (round 1)
 	; yellow RocketData 33
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, CUBONE
 	db 29, CUBONE
 	db -1 ; end
 
 	; GRUNTM_SILPH7_G1D (round 1)
 	; yellow RocketData 34
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 29, SANDSHREW
 	db 29, SANDSLASH
 	db -1 ; end
 
 	; GRUNTM_SILPH8_G1A (round 1)
 	; yellow RocketData 35
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 26, RATICATE
 	db 26, ZUBAT
 	db 26, GOLBAT
@@ -2795,7 +2795,7 @@ GruntMGroup:
 
 	; GRUNTM_SILPH8_G1C (round 1)
 	; yellow RocketData 36
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 28, WEEZING
 	db 28, GOLBAT
 	db 28, KOFFING
@@ -2803,7 +2803,7 @@ GruntMGroup:
 
 	; GRUNTM_SILPH9_G1A (round 1)
 	; yellow RocketData 37
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 28, DROWZEE
 	db 28, GRIMER
 	db 28, MACHOP
@@ -2811,7 +2811,7 @@ GruntMGroup:
 
 	; GRUNTM_SILPH9_G1C (round 1)
 	; yellow RocketData 38
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 28, GOLBAT
 	db 28, DROWZEE
 	db 28, HYPNO
@@ -2819,13 +2819,13 @@ GruntMGroup:
 
 	; GRUNTM_SILPH10_G1A (round 1)
 	; yellow RocketData 39
-	db "阿忠@", TRAINERTYPE_NORMAL
+	db "タダシ@", TRAINERTYPE_NORMAL
 	db 33, MACHOKE
 	db -1 ; end
 
 	; GRUNTM_SILPH11_G1B (round 1)
 	; yellow RocketData 40
-	db "阿輝@", TRAINERTYPE_NORMAL
+	db "テル@", TRAINERTYPE_NORMAL
 	db 25, RATTATA
 	db 25, RATTATA
 	db 25, ZUBAT
@@ -2866,35 +2866,35 @@ GentlemanGroup:
 	; era1-gen begin
 	; GENTLEMAN_SS_ANNE_G1A (round 1)
 	; yellow GentlemanData 1
-	db "湯瑪士@", TRAINERTYPE_NORMAL
+	db "トーマス@", TRAINERTYPE_NORMAL
 	db 18, GROWLITHE
 	db 18, GROWLITHE
 	db -1 ; end
 
 	; GENTLEMAN_SS_ANNE_G1B (round 1)
 	; yellow GentlemanData 2
-	db "亞瑟@", TRAINERTYPE_NORMAL
+	db "アーサー@", TRAINERTYPE_NORMAL
 	db 19, NIDORAN_M
 	db 19, NIDORAN_F
 	db -1 ; end
 
 	; GENTLEMAN_SS_ANNE_G1C (round 1)
 	; yellow GentlemanData 3
-	db "布魯斯@", TRAINERTYPE_NORMAL
+	db "ブルース@", TRAINERTYPE_NORMAL
 	db 22, VOLTORB
 	db 22, MAGNEMITE
 	db -1 ; end
 
 	; GENTLEMAN_SS_ANNE_G1D (round 1)
 	; yellow GentlemanData 5
-	db "艾德溫@", TRAINERTYPE_NORMAL
+	db "エドウィン@", TRAINERTYPE_NORMAL
 	db 17, GROWLITHE
 	db 17, PONYTA
 	db -1 ; end
 
 	; GENTLEMAN_VERMILION_GYM_G1 (round 1)
 	; yellow GentlemanData 3
-	db "塔克@", TRAINERTYPE_NORMAL
+	db "タッカー@", TRAINERTYPE_NORMAL
 	db 22, VOLTORB
 	db 22, MAGNEMITE
 	db -1 ; end
@@ -2931,7 +2931,7 @@ TeacherGroup:
 
 SabrinaGroup:
 	; SABRINA (1)
-	db "SABRINA@", TRAINERTYPE_MOVES
+	db "ナツメ@", TRAINERTYPE_MOVES
 	db 46, ESPEON,     SAND_ATTACK, QUICK_ATTACK, SWIFT, PSYCHIC_M
 	db 46, MR__MIME,   BARRIER, REFLECT, BATON_PASS, PSYCHIC_M
 	db 48, ALAKAZAM,   RECOVER, FUTURE_SIGHT, PSYCHIC_M, REFLECT
@@ -2942,7 +2942,7 @@ INCLUDE "data/trainers/generated/sabrina_rematch.asm"
 	; era1-gen begin
 	; SABRINA_GEN1 (round 1)
 	; yellow SabrinaData 1
-	db "娜姿@", TRAINERTYPE_MOVES
+	db "ナツメ@", TRAINERTYPE_MOVES
 	db 50, ABRA, FLASH, NO_MOVE, NO_MOVE, NO_MOVE
 	db 50, KADABRA, KINESIS, RECOVER, PSYCHIC_M, PSYWAVE
 	db 50, ALAKAZAM, PSYWAVE, RECOVER, PSYCHIC_M, REFLECT
@@ -2952,7 +2952,7 @@ INCLUDE "data/trainers/generated/sabrina_rematch.asm"
 
 BugCatcherGroup:
 	; BUG_CATCHER (1)
-	db "唐恩@", TRAINERTYPE_NORMAL
+	db "ドーン@", TRAINERTYPE_NORMAL
 	db 38, BUTTERFREE
 	db 38, BUTTERFREE
 	db -1 ; end
@@ -2971,7 +2971,7 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (4)
-	db "韋德@", TRAINERTYPE_NORMAL
+	db "ウェイド@", TRAINERTYPE_NORMAL
 	db 37, BUTTERFREE
 	db 37, BUTTERFREE
 	db 38, BEEDRILL
@@ -2979,20 +2979,20 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (5)
-	db "班尼@", TRAINERTYPE_NORMAL
+	db "ベニー@", TRAINERTYPE_NORMAL
 	db 40, BEEDRILL
 	db 41, BEEDRILL
 	db 43, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER (6)
-	db "艾爾@", TRAINERTYPE_NORMAL
+	db "アル@", TRAINERTYPE_NORMAL
 	db 43, BUTTERFREE
 	db 43, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER (7)
-	db "喬許@", TRAINERTYPE_NORMAL
+	db "ジョシュ@", TRAINERTYPE_NORMAL
 	db 43, PARASECT
 	db -1 ; end
 
@@ -3008,7 +3008,7 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (10)
-	db "韋德@", TRAINERTYPE_NORMAL
+	db "ウェイド@", TRAINERTYPE_NORMAL
 	db 41, BUTTERFREE
 	db 41, BUTTERFREE
 	db 42, BEEDRILL
@@ -3016,7 +3016,7 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (11)
-	db "韋德@", TRAINERTYPE_NORMAL
+	db "ウェイド@", TRAINERTYPE_NORMAL
 	db 44, BUTTERFREE
 	db 44, BUTTERFREE
 	db 44, BEEDRILL
@@ -3039,7 +3039,7 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (15)
-	db "韋德@", TRAINERTYPE_MOVES
+	db "ウェイド@", TRAINERTYPE_MOVES
 	db 49, BUTTERFREE, CONFUSION, POISONPOWDER, SUPERSONIC, WHIRLWIND
 	db 49, BUTTERFREE, CONFUSION, STUN_SPORE, SUPERSONIC, WHIRLWIND
 	db 50, BEEDRILL, FURY_ATTACK, FOCUS_ENERGY, TWINEEDLE, RAGE
@@ -3047,7 +3047,7 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (16)
-	db "韋德@", TRAINERTYPE_MOVES
+	db "ウェイド@", TRAINERTYPE_MOVES
 	db 53, BUTTERFREE, CONFUSION, POISONPOWDER, SUPERSONIC, GUST
 	db 53, BUTTERFREE, CONFUSION, STUN_SPORE, SUPERSONIC, GUST
 	db 54, BEEDRILL, FURY_ATTACK, PURSUIT, TWINEEDLE, DOUBLE_TEAM
@@ -3065,21 +3065,21 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (19)
-	db "韋恩@", TRAINERTYPE_NORMAL
+	db "ウェイン@", TRAINERTYPE_NORMAL
 	db 40, LEDIAN
 	db 42, PARASECT
 	db -1 ; end
 
 	; BUG_CATCHER_VF1 (Gen 1 Viridian Forest)
 	; yellow BugCatcherData 1
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db  7, CATERPIE
 	db  7, CATERPIE
 	db -1 ; end
 
 	; BUG_CATCHER_VF2
 	; yellow BugCatcherData 2
-	db "小偉@", TRAINERTYPE_NORMAL
+	db "カズ@", TRAINERTYPE_NORMAL
 	db  6, METAPOD
 	db  6, CATERPIE
 	db  6, METAPOD
@@ -3087,20 +3087,20 @@ BugCatcherGroup:
 
 	; BUG_CATCHER_VF3
 	; yellow BugCatcherData 3
-	db "阿翔@", TRAINERTYPE_NORMAL
+	db "ショウ@", TRAINERTYPE_NORMAL
 	db 10, CATERPIE
 	db -1 ; end
 
 	; BUG_CATCHER_VF4
 	; yellow BugCatcherData 15
-	db "小凱@", TRAINERTYPE_MOVES
+	db "カイ@", TRAINERTYPE_MOVES
 	db  8, CATERPIE,   TACKLE, STRING_SHOT, NO_MOVE, NO_MOVE
 	db  8, METAPOD,    TACKLE, STRING_SHOT, HARDEN, NO_MOVE
 	db -1 ; end
 
 	; BUG_CATCHER_R3A (Gen 1 Route 3)
 	; yellow BugCatcherData 4
-	db "阿杰@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 10, CATERPIE
 	db 10, WEEDLE
 	db 10, CATERPIE
@@ -3108,7 +3108,7 @@ BugCatcherGroup:
 
 	; BUG_CATCHER_R3B
 	; yellow BugCatcherData 5
-	db "阿達@", TRAINERTYPE_NORMAL
+	db "タツ@", TRAINERTYPE_NORMAL
 	db  9, WEEDLE
 	db  9, KAKUNA
 	db  9, CATERPIE
@@ -3117,7 +3117,7 @@ BugCatcherGroup:
 
 	; BUG_CATCHER_R3C
 	; yellow BugCatcherData 6
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 11, CATERPIE
 	db 11, METAPOD
 	db -1 ; end
@@ -3125,14 +3125,14 @@ BugCatcherGroup:
 	; era1-gen begin
 	; BUG_CATCHER_MTMOON1 (round 1)
 	; yellow BugCatcherData 7
-	db "小健@", TRAINERTYPE_NORMAL
+	db "ケン@", TRAINERTYPE_NORMAL
 	db 11, WEEDLE
 	db 11, KAKUNA
 	db -1 ; end
 
 	; BUG_CATCHER_MTMOON2 (round 1)
 	; yellow BugCatcherData 8
-	db "小勇@", TRAINERTYPE_NORMAL
+	db "ユウ@", TRAINERTYPE_NORMAL
 	db 10, CATERPIE
 	db 10, METAPOD
 	db 10, CATERPIE
@@ -3140,14 +3140,14 @@ BugCatcherGroup:
 
 	; BUG_CATCHER_R24_G1 (round 1)
 	; yellow BugCatcherData 9
-	db "小明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 14, CATERPIE
 	db 14, WEEDLE
 	db -1 ; end
 
 	; BUG_CATCHER_R6_G1A (round 1)
 	; yellow BugCatcherData 10
-	db "小志@", TRAINERTYPE_NORMAL
+	db "サトシ@", TRAINERTYPE_NORMAL
 	db 16, WEEDLE
 	db 16, CATERPIE
 	db 16, WEEDLE
@@ -3155,20 +3155,20 @@ BugCatcherGroup:
 
 	; BUG_CATCHER_R6_G1B (round 1)
 	; yellow BugCatcherData 11
-	db "小翰@", TRAINERTYPE_NORMAL
+	db "マモル@", TRAINERTYPE_NORMAL
 	db 20, BUTTERFREE
 	db -1 ; end
 
 	; BUG_CATCHER_R9_G1A (round 1)
 	; yellow BugCatcherData 13
-	db "小勇@", TRAINERTYPE_NORMAL
+	db "ユウ@", TRAINERTYPE_NORMAL
 	db 19, BEEDRILL
 	db 19, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER_R9_G1B (round 1)
 	; yellow BugCatcherData 14
-	db "小凱@", TRAINERTYPE_NORMAL
+	db "カイ@", TRAINERTYPE_NORMAL
 	db 20, CATERPIE
 	db 20, WEEDLE
 	db 20, VENONAT
@@ -3178,7 +3178,7 @@ BugCatcherGroup:
 
 FisherGroup:
 	; FISHER (1)
-	db "賈斯汀@", TRAINERTYPE_NORMAL
+	db "ジャスティ@", TRAINERTYPE_NORMAL
 	db 39, GYARADOS
 	db 39, GYARADOS
 	db 44, GYARADOS
@@ -3186,7 +3186,7 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (2)
-	db "拉爾夫@", TRAINERTYPE_NORMAL
+	db "ラルフ@", TRAINERTYPE_NORMAL
 	db 42, SEAKING
 	db -1 ; end
 
@@ -3203,7 +3203,7 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (5)
-	db "亨利@", TRAINERTYPE_NORMAL
+	db "ヘンリー@", TRAINERTYPE_NORMAL
 	db 40, POLIWRATH
 	db 40, POLIWRATH
 	db -1 ; end
@@ -3277,12 +3277,12 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (16)
-	db "拉爾夫@", TRAINERTYPE_NORMAL
+	db "ラルフ@", TRAINERTYPE_NORMAL
 	db 45, SEAKING
 	db -1 ; end
 
 	; FISHER (17)
-	db "拉爾夫@", TRAINERTYPE_NORMAL
+	db "ラルフ@", TRAINERTYPE_NORMAL
 	db 45, QWILFISH
 	db 46, SEAKING
 	db -1 ; end
@@ -3307,7 +3307,7 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (21)
-	db "史考特@", TRAINERTYPE_NORMAL
+	db "スコット@", TRAINERTYPE_NORMAL
 	db 53, QWILFISH
 	db 53, QWILFISH
 	db 55, SEAKING
@@ -3321,13 +3321,13 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (23)
-	db "拉爾夫@", TRAINERTYPE_NORMAL
+	db "ラルフ@", TRAINERTYPE_NORMAL
 	db 53, QWILFISH
 	db 54, SEAKING
 	db -1 ; end
 
 	; FISHER (24)
-	db "拉爾夫@", TRAINERTYPE_MOVES
+	db "ラルフ@", TRAINERTYPE_MOVES
 	db 55, QWILFISH, TOXIC, MINIMIZE, SURF, PIN_MISSILE
 	db 57, SEAKING, ENDURE, FLAIL, FURY_ATTACK, WATERFALL
 	db -1 ; end
@@ -3342,7 +3342,7 @@ FisherGroup:
 	; era1-gen begin
 	; FISHER_SS_ANNE_G1A (round 1)
 	; yellow FisherData 1
-	db "阿釣@", TRAINERTYPE_NORMAL
+	db "ツリオ@", TRAINERTYPE_NORMAL
 	db 17, GOLDEEN
 	db 17, TENTACOOL
 	db 17, GOLDEEN
@@ -3350,7 +3350,7 @@ FisherGroup:
 
 	; FISHER_SS_ANNE_G1B (round 1)
 	; yellow FisherData 2
-	db "阿漁@", TRAINERTYPE_NORMAL
+	db "リョウ@", TRAINERTYPE_NORMAL
 	db 17, TENTACOOL
 	db 17, STARYU
 	db 17, SHELLDER
@@ -3358,7 +3358,7 @@ FisherGroup:
 
 	; FISHER_R12_G1A (round 1)
 	; yellow FisherData 3
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 22, GOLDEEN
 	db 22, POLIWAG
 	db 22, GOLDEEN
@@ -3366,20 +3366,20 @@ FisherGroup:
 
 	; FISHER_R12_G1B (round 1)
 	; yellow FisherData 4
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 24, TENTACOOL
 	db 24, GOLDEEN
 	db -1 ; end
 
 	; FISHER_R12_G1E (round 1)
 	; yellow FisherData 5
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 27, GOLDEEN
 	db -1 ; end
 
 	; FISHER_R12_G1F (round 1)
 	; yellow FisherData 6
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 21, POLIWAG
 	db 21, SHELLDER
 	db 21, GOLDEEN
@@ -3388,14 +3388,14 @@ FisherGroup:
 
 	; FISHER_R12_G1G (round 1)
 	; yellow FisherData 11
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 24, MAGIKARP
 	db 24, MAGIKARP
 	db -1 ; end
 
 	; FISHER_ROUTE21_G1A (round 1)
 	; yellow FisherData 7
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 28, SEAKING
 	db 28, GOLDEEN
 	db 28, SEAKING
@@ -3404,7 +3404,7 @@ FisherGroup:
 
 	; FISHER_ROUTE21_G1B (round 1)
 	; yellow FisherData 9
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 27, MAGIKARP
 	db 27, MAGIKARP
 	db 27, MAGIKARP
@@ -3415,14 +3415,14 @@ FisherGroup:
 
 	; FISHER_ROUTE21_G1H (round 1)
 	; yellow FisherData 8
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 31, SHELLDER
 	db 31, CLOYSTER
 	db -1 ; end
 
 	; FISHER_ROUTE21_G1I (round 1)
 	; yellow FisherData 10
-	db "阿翔@", TRAINERTYPE_NORMAL
+	db "ショウ@", TRAINERTYPE_NORMAL
 	db 33, SEAKING
 	db 33, GOLDEEN
 	db -1 ; end
@@ -3573,34 +3573,34 @@ SwimmerMGroup:
 	; era1-gen begin
 	; SWIMMERM_CERULEAN_GYM_G1 (round 1)
 	; yellow SwimmerData 1
-	db "阿海@", TRAINERTYPE_NORMAL
+	db "カイ@", TRAINERTYPE_NORMAL
 	db 16, HORSEA
 	db 16, SHELLDER
 	db -1 ; end
 
 	; SWIMMERM_ROUTE21_G1C (round 1)
 	; yellow SwimmerData 12
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 33, SEADRA
 	db 33, TENTACRUEL
 	db -1 ; end
 
 	; SWIMMERM_ROUTE21_G1E (round 1)
 	; yellow SwimmerData 13
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 37, STARMIE
 	db -1 ; end
 
 	; SWIMMERM_ROUTE21_G1F (round 1)
 	; yellow SwimmerData 14
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 33, STARYU
 	db 33, WARTORTLE
 	db -1 ; end
 
 	; SWIMMERM_ROUTE21_G1G (round 1)
 	; yellow SwimmerData 15
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 32, POLIWHIRL
 	db 32, TENTACOOL
 	db 32, SEADRA
@@ -3608,14 +3608,14 @@ SwimmerMGroup:
 
 	; SWIMMERM_ROUTE19_G1A (round 1)
 	; yellow SwimmerData 2
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 30, TENTACOOL
 	db 30, SHELLDER
 	db -1 ; end
 
 	; SWIMMERM_ROUTE19_G1B (round 1)
 	; yellow SwimmerData 3
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 29, GOLDEEN
 	db 29, HORSEA
 	db 29, STARYU
@@ -3623,14 +3623,14 @@ SwimmerMGroup:
 
 	; SWIMMERM_ROUTE19_G1C (round 1)
 	; yellow SwimmerData 4
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 30, POLIWAG
 	db 30, POLIWHIRL
 	db -1 ; end
 
 	; SWIMMERM_ROUTE19_G1D (round 1)
 	; yellow SwimmerData 5
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 27, HORSEA
 	db 27, TENTACOOL
 	db 27, TENTACOOL
@@ -3639,7 +3639,7 @@ SwimmerMGroup:
 
 	; SWIMMERM_ROUTE19_G1E (round 1)
 	; yellow SwimmerData 6
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 29, GOLDEEN
 	db 29, SHELLDER
 	db 29, SEAKING
@@ -3647,14 +3647,14 @@ SwimmerMGroup:
 
 	; SWIMMERM_ROUTE19_G1F (round 1)
 	; yellow SwimmerData 7
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 30, HORSEA
 	db 30, HORSEA
 	db -1 ; end
 
 	; SWIMMERM_ROUTE19_G1I (round 1)
 	; yellow SwimmerData 8
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 27, TENTACOOL
 	db 27, TENTACOOL
 	db 27, STARYU
@@ -3664,20 +3664,20 @@ SwimmerMGroup:
 
 	; SWIMMERM_ROUTE20_G1A (round 1)
 	; yellow SwimmerData 9
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 31, SHELLDER
 	db 31, CLOYSTER
 	db -1 ; end
 
 	; SWIMMERM_ROUTE20_G1E (round 1)
 	; yellow SwimmerData 10
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 35, STARYU
 	db -1 ; end
 
 	; SWIMMERM_ROUTE20_G1F (round 1)
 	; yellow SwimmerData 11
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 28, HORSEA
 	db 28, HORSEA
 	db 28, SEADRA
@@ -3879,27 +3879,27 @@ SailorGroup:
 	; era1-gen begin
 	; SAILOR_SS_ANNE_G1A (round 1)
 	; yellow SailorData 1
-	db "阿浪@", TRAINERTYPE_NORMAL
+	db "ナミオ@", TRAINERTYPE_NORMAL
 	db 18, MACHOP
 	db 18, SHELLDER
 	db -1 ; end
 
 	; SAILOR_SS_ANNE_G1B (round 1)
 	; yellow SailorData 2
-	db "阿濤@", TRAINERTYPE_NORMAL
+	db "ナミノ@", TRAINERTYPE_NORMAL
 	db 17, MACHOP
 	db 17, TENTACOOL
 	db -1 ; end
 
 	; SAILOR_SS_ANNE_G1C (round 1)
 	; yellow SailorData 3
-	db "阿帆@", TRAINERTYPE_NORMAL
+	db "ホタカ@", TRAINERTYPE_NORMAL
 	db 21, SHELLDER
 	db -1 ; end
 
 	; SAILOR_SS_ANNE_G1D (round 1)
 	; yellow SailorData 4
-	db "阿錨@", TRAINERTYPE_NORMAL
+	db "イカリ@", TRAINERTYPE_NORMAL
 	db 17, HORSEA
 	db 17, SHELLDER
 	db 17, TENTACOOL
@@ -3907,14 +3907,14 @@ SailorGroup:
 
 	; SAILOR_SS_ANNE_G1E (round 1)
 	; yellow SailorData 5
-	db "阿舵@", TRAINERTYPE_NORMAL
+	db "カジオ@", TRAINERTYPE_NORMAL
 	db 18, TENTACOOL
 	db 18, STARYU
 	db -1 ; end
 
 	; SAILOR_SS_ANNE_G1F (round 1)
 	; yellow SailorData 6
-	db "阿槳@", TRAINERTYPE_NORMAL
+	db "カイ@", TRAINERTYPE_NORMAL
 	db 17, HORSEA
 	db 17, HORSEA
 	db 17, HORSEA
@@ -3922,13 +3922,13 @@ SailorGroup:
 
 	; SAILOR_SS_ANNE_G1G (round 1)
 	; yellow SailorData 7
-	db "阿港@", TRAINERTYPE_NORMAL
+	db "ミナト@", TRAINERTYPE_NORMAL
 	db 20, MACHOP
 	db -1 ; end
 
 	; SAILOR_VERMILION_GYM_G1 (round 1)
 	; yellow SailorData 8
-	db "德威@", TRAINERTYPE_NORMAL
+	db "ドワイト@", TRAINERTYPE_NORMAL
 	db 24, MAGNEMITE
 	db -1 ; end
 
@@ -4022,14 +4022,14 @@ SuperNerdGroup:
 	; era1-gen begin
 	; SUPER_NERD_MTMOON1 (round 1)
 	; yellow SuperNerdData 1
-	db "阿誠@", TRAINERTYPE_NORMAL
+	db "マコト@", TRAINERTYPE_NORMAL
 	db 11, MAGNEMITE
 	db 11, VOLTORB
 	db -1 ; end
 
 	; SUPER_NERD_MTMOON2 (round 1)
 	; yellow SuperNerdData 2
-	db "宮田@", TRAINERTYPE_NORMAL
+	db "ミヤタ@", TRAINERTYPE_NORMAL
 	db 12, GRIMER
 	db 12, VOLTORB
 	db 12, KOFFING
@@ -4037,7 +4037,7 @@ SuperNerdGroup:
 
 	; SUPER_NERD_R8_G1A (round 1)
 	; yellow SuperNerdData 3
-	db "阿哲@", TRAINERTYPE_NORMAL
+	db "テツ@", TRAINERTYPE_NORMAL
 	db 20, VOLTORB
 	db 20, KOFFING
 	db 20, VOLTORB
@@ -4046,7 +4046,7 @@ SuperNerdGroup:
 
 	; SUPER_NERD_R8_G1B (round 1)
 	; yellow SuperNerdData 4
-	db "阿理@", TRAINERTYPE_NORMAL
+	db "オサム@", TRAINERTYPE_NORMAL
 	db 22, GRIMER
 	db 22, MUK
 	db 22, GRIMER
@@ -4054,19 +4054,19 @@ SuperNerdGroup:
 
 	; SUPER_NERD_R8_G1C (round 1)
 	; yellow SuperNerdData 5
-	db "阿學@", TRAINERTYPE_NORMAL
+	db "マナブ@", TRAINERTYPE_NORMAL
 	db 26, KOFFING
 	db -1 ; end
 
 	; SUPER_NERD_R11_G1D (round 1)
 	; yellow EngineerData 2
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 21, MAGNEMITE
 	db -1 ; end
 
 	; SUPER_NERD_R11_G1I (round 1)
 	; yellow EngineerData 3
-	db "小偉@", TRAINERTYPE_NORMAL
+	db "カズ@", TRAINERTYPE_NORMAL
 	db 18, MAGNEMITE
 	db 18, MAGNEMITE
 	db 18, MAGNETON
@@ -4074,7 +4074,7 @@ SuperNerdGroup:
 
 	; SUPER_NERD_CGYM_G1B (round 1)
 	; yellow SuperNerdData 9
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 36, VULPIX
 	db 36, VULPIX
 	db 36, NINETALES
@@ -4082,7 +4082,7 @@ SuperNerdGroup:
 
 	; SUPER_NERD_CGYM_G1D (round 1)
 	; yellow SuperNerdData 10
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 34, PONYTA
 	db 34, CHARMANDER
 	db 34, VULPIX
@@ -4091,13 +4091,13 @@ SuperNerdGroup:
 
 	; SUPER_NERD_CGYM_G1F (round 1)
 	; yellow SuperNerdData 11
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 41, RAPIDASH
 	db -1 ; end
 
 	; SUPER_NERD_CGYM_G1H (round 1)
 	; yellow SuperNerdData 12
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 37, GROWLITHE
 	db 37, VULPIX
 	db -1 ; end
@@ -4183,7 +4183,7 @@ GuitaristGroup:
 	; era1-gen begin
 	; GUITARIST_VERMILION_GYM_G1 (round 1)
 	; yellow RockerData 1
-	db "路克@", TRAINERTYPE_NORMAL
+	db "ルーク@", TRAINERTYPE_NORMAL
 	db 20, VOLTORB
 	db 20, VOLTORB
 	db 20, VOLTORB
@@ -4191,7 +4191,7 @@ GuitaristGroup:
 
 	; GUITARIST_R12_G1D (round 1)
 	; yellow RockerData 2
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 29, VOLTORB
 	db 29, ELECTRODE
 	db -1 ; end
@@ -4200,33 +4200,33 @@ GuitaristGroup:
 
 HikerGroup:
 	; HIKER (1)
-	db "安東尼@", TRAINERTYPE_NORMAL
+	db "アンソニー@", TRAINERTYPE_NORMAL
 	db 45, GOLEM
 	db 46, MACHAMP
 	db -1 ; end
 
 	; HIKER (2)
-	db "羅素@", TRAINERTYPE_NORMAL
+	db "ラッセル@", TRAINERTYPE_NORMAL
 	db 38, GRAVELER
 	db 39, GRAVELER
 	db 40, GRAVELER
 	db -1 ; end
 
 	; HIKER (3)
-	db "菲利浦@", TRAINERTYPE_NORMAL
+	db "フィリップ@", TRAINERTYPE_NORMAL
 	db 49, GOLEM
 	db 49, GOLEM
 	db 49, GOLEM
 	db -1 ; end
 
 	; HIKER (4)
-	db "李奧納@", TRAINERTYPE_NORMAL
+	db "レオナルド@", TRAINERTYPE_NORMAL
 	db 49, GOLEM
 	db 50, MACHAMP
 	db -1 ; end
 
 	; HIKER (5)
-	db "安東尼@", TRAINERTYPE_NORMAL
+	db "アンソニー@", TRAINERTYPE_NORMAL
 	db 42, GRAVELER
 	db 42, MACHOKE
 	db -1 ; end
@@ -4265,7 +4265,7 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (11)
-	db "貝利@", TRAINERTYPE_NORMAL
+	db "バリー@", TRAINERTYPE_NORMAL
 	db 43, GRAVELER
 	db 43, GRAVELER
 	db 43, GRAVELER
@@ -4274,7 +4274,7 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (12)
-	db "安東尼@", TRAINERTYPE_NORMAL
+	db "アンソニー@", TRAINERTYPE_NORMAL
 	db 50, GOLEM
 	db 51, GOLEM
 	db 52, MACHAMP
@@ -4313,7 +4313,7 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (18)
-	db "丹尼爾@", TRAINERTYPE_NORMAL
+	db "ダニエル@", TRAINERTYPE_NORMAL
 	db 42, ONIX
 	db -1 ; end
 
@@ -4330,14 +4330,14 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (21)
-	db "安東尼@", TRAINERTYPE_NORMAL
+	db "アンソニー@", TRAINERTYPE_NORMAL
 	db 53, GOLEM
 	db 53, GOLEM
 	db 54, MACHAMP
 	db -1 ; end
 
 	; HIKER (22)
-	db "安東尼@", TRAINERTYPE_MOVES
+	db "アンソニー@", TRAINERTYPE_MOVES
 	db 55, GOLEM, ROCK_THROW, HARDEN, ROLLOUT, EARTHQUAKE
 	db 56, GOLEM, MAGNITUDE, SELFDESTRUCT, DEFENSE_CURL, ROLLOUT
 	db 55, MACHAMP, KARATE_CHOP, VITAL_THROW, CROSS_CHOP, SCARY_FACE
@@ -4346,7 +4346,7 @@ HikerGroup:
 	; era1-gen begin
 	; HIKER_MTMOON (round 1)
 	; yellow HikerData 1
-	db "大山@", TRAINERTYPE_NORMAL
+	db "オオヤマ@", TRAINERTYPE_NORMAL
 	db 10, GEODUDE
 	db 10, GEODUDE
 	db 10, ONIX
@@ -4354,14 +4354,14 @@ HikerGroup:
 
 	; HIKER_R25_G1A (round 1)
 	; yellow HikerData 2
-	db "大石@", TRAINERTYPE_NORMAL
+	db "オオイシ@", TRAINERTYPE_NORMAL
 	db 15, MACHOP
 	db 15, GEODUDE
 	db -1 ; end
 
 	; HIKER_R25_G1B (round 1)
 	; yellow HikerData 3
-	db "大岩@", TRAINERTYPE_NORMAL
+	db "イワオ@", TRAINERTYPE_NORMAL
 	db 13, GEODUDE
 	db 13, GEODUDE
 	db 13, MACHOP
@@ -4370,20 +4370,20 @@ HikerGroup:
 
 	; HIKER_R25_G1C (round 1)
 	; yellow HikerData 4
-	db "大地@", TRAINERTYPE_NORMAL
+	db "ダイチ@", TRAINERTYPE_NORMAL
 	db 17, ONIX
 	db -1 ; end
 
 	; HIKER_R9_G1A (round 1)
 	; yellow HikerData 11
-	db "大雄@", TRAINERTYPE_NORMAL
+	db "ノビタ@", TRAINERTYPE_NORMAL
 	db 20, MACHOP
 	db 20, ONIX
 	db -1 ; end
 
 	; HIKER_R9_G1B (round 1)
 	; yellow HikerData 6
-	db "阿山@", TRAINERTYPE_NORMAL
+	db "ヤマダ@", TRAINERTYPE_NORMAL
 	db 20, GEODUDE
 	db 20, MACHOP
 	db 20, GEODUDE
@@ -4391,28 +4391,28 @@ HikerGroup:
 
 	; HIKER_R9_G1C (round 1)
 	; yellow HikerData 5
-	db "阿岳@", TRAINERTYPE_NORMAL
+	db "タケ@", TRAINERTYPE_NORMAL
 	db 21, GEODUDE
 	db 21, ONIX
 	db -1 ; end
 
 	; HIKER_R10_G1A (round 1)
 	; yellow HikerData 7
-	db "阿峰@", TRAINERTYPE_NORMAL
+	db "ミネイ@", TRAINERTYPE_NORMAL
 	db 21, GEODUDE
 	db 21, ONIX
 	db -1 ; end
 
 	; HIKER_R10_G1B (round 1)
 	; yellow HikerData 8
-	db "阿石@", TRAINERTYPE_NORMAL
+	db "イシダ@", TRAINERTYPE_NORMAL
 	db 19, ONIX
 	db 19, GRAVELER
 	db -1 ; end
 
 	; HIKER_RT1F_G1A (round 1)
 	; yellow HikerData 12
-	db "阿磊@", TRAINERTYPE_NORMAL
+	db "ライ@", TRAINERTYPE_NORMAL
 	db 19, GEODUDE
 	db 19, MACHOP
 	db 19, GEODUDE
@@ -4421,7 +4421,7 @@ HikerGroup:
 
 	; HIKER_RT1F_G1B (round 1)
 	; yellow HikerData 13
-	db "阿嵐@", TRAINERTYPE_NORMAL
+	db "アラシ@", TRAINERTYPE_NORMAL
 	db 20, ONIX
 	db 20, ONIX
 	db 20, GEODUDE
@@ -4429,14 +4429,14 @@ HikerGroup:
 
 	; HIKER_RT1F_G1C (round 1)
 	; yellow HikerData 14
-	db "阿崗@", TRAINERTYPE_NORMAL
+	db "ガク@", TRAINERTYPE_NORMAL
 	db 21, GEODUDE
 	db 21, GRAVELER
 	db -1 ; end
 
 	; HIKER_RTB1F_G1A (round 1)
 	; yellow HikerData 9
-	db "阿龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 21, GEODUDE
 	db 21, GEODUDE
 	db 21, GRAVELER
@@ -4444,13 +4444,13 @@ HikerGroup:
 
 	; HIKER_RTB1F_G1B (round 1)
 	; yellow HikerData 10
-	db "阿勝@", TRAINERTYPE_NORMAL
+	db "マサル@", TRAINERTYPE_NORMAL
 	db 25, GEODUDE
 	db -1 ; end
 
 	; HIKER_RTB1F_G1C (round 1)
 	; yellow HikerData 11
-	db "阿堅@", TRAINERTYPE_NORMAL
+	db "ケン@", TRAINERTYPE_NORMAL
 	db 20, MACHOP
 	db 20, ONIX
 	db -1 ; end
@@ -4519,7 +4519,7 @@ BikerGroup:
 	; era1-gen begin
 	; BIKER_R13_G1I (round 1)
 	; yellow BikerData 1
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 28, KOFFING
 	db 28, KOFFING
 	db 28, KOFFING
@@ -4527,7 +4527,7 @@ BikerGroup:
 
 	; BIKER_R14_G1G (round 1)
 	; yellow BikerData 13
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 26, KOFFING
 	db 26, KOFFING
 	db 26, GRIMER
@@ -4536,7 +4536,7 @@ BikerGroup:
 
 	; BIKER_R14_G1H (round 1)
 	; yellow BikerData 14
-	db "阿成@", TRAINERTYPE_NORMAL
+	db "ナリ@", TRAINERTYPE_NORMAL
 	db 28, GRIMER
 	db 28, GRIMER
 	db 28, KOFFING
@@ -4544,21 +4544,21 @@ BikerGroup:
 
 	; BIKER_R14_G1I (round 1)
 	; yellow BikerData 15
-	db "小偉@", TRAINERTYPE_NORMAL
+	db "カズ@", TRAINERTYPE_NORMAL
 	db 29, KOFFING
 	db 29, MUK
 	db -1 ; end
 
 	; BIKER_R14_G1J (round 1)
 	; yellow BikerData 2
-	db "小賢@", TRAINERTYPE_NORMAL
+	db "ケンジ@", TRAINERTYPE_NORMAL
 	db 29, KOFFING
 	db 29, GRIMER
 	db -1 ; end
 
 	; BIKER_R15_G1G (round 1)
 	; yellow BikerData 3
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 25, KOFFING
 	db 25, KOFFING
 	db 25, WEEZING
@@ -4568,7 +4568,7 @@ BikerGroup:
 
 	; BIKER_R15_G1H (round 1)
 	; yellow BikerData 4
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 28, KOFFING
 	db 28, GRIMER
 	db 28, WEEZING
@@ -4576,7 +4576,7 @@ BikerGroup:
 
 	; BIKER_ROUTE21_G1D (round 1)
 	; yellow CueBallData 9
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 31, TENTACOOL
 	db 31, TENTACOOL
 	db 31, TENTACRUEL
@@ -4584,14 +4584,14 @@ BikerGroup:
 
 	; BIKER_R16_G1A (round 1)
 	; yellow BikerData 5
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, GRIMER
 	db 29, KOFFING
 	db -1 ; end
 
 	; BIKER_R16_G1B (round 1)
 	; yellow CueBallData 1
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 28, MACHOP
 	db 28, MANKEY
 	db 28, MACHOP
@@ -4599,26 +4599,26 @@ BikerGroup:
 
 	; BIKER_R16_G1C (round 1)
 	; yellow CueBallData 2
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 29, MANKEY
 	db 29, MACHOP
 	db -1 ; end
 
 	; BIKER_R16_G1D (round 1)
 	; yellow BikerData 6
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 33, WEEZING
 	db -1 ; end
 
 	; BIKER_R16_G1E (round 1)
 	; yellow CueBallData 3
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 33, MACHOP
 	db -1 ; end
 
 	; BIKER_R16_G1F (round 1)
 	; yellow BikerData 7
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 26, GRIMER
 	db 26, GRIMER
 	db 26, GRIMER
@@ -4627,21 +4627,21 @@ BikerGroup:
 
 	; BIKER_R17_G1A (round 1)
 	; yellow CueBallData 4
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, MANKEY
 	db 29, PRIMEAPE
 	db -1 ; end
 
 	; BIKER_R17_G1B (round 1)
 	; yellow CueBallData 5
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 29, MACHOP
 	db 29, MACHOKE
 	db -1 ; end
 
 	; BIKER_R17_G1C (round 1)
 	; yellow BikerData 8
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 28, WEEZING
 	db 28, KOFFING
 	db 28, WEEZING
@@ -4649,26 +4649,26 @@ BikerGroup:
 
 	; BIKER_R17_G1D (round 1)
 	; yellow BikerData 9
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 33, MUK
 	db -1 ; end
 
 	; BIKER_R17_G1E (round 1)
 	; yellow BikerData 10
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 29, VOLTORB
 	db 29, VOLTORB
 	db -1 ; end
 
 	; BIKER_R17_G1F (round 1)
 	; yellow CueBallData 6
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 33, MACHOKE
 	db -1 ; end
 
 	; BIKER_R17_G1G (round 1)
 	; yellow CueBallData 7
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 26, MANKEY
 	db 26, MANKEY
 	db 26, MACHOKE
@@ -4677,21 +4677,21 @@ BikerGroup:
 
 	; BIKER_R17_G1H (round 1)
 	; yellow CueBallData 8
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 29, PRIMEAPE
 	db 29, MACHOKE
 	db -1 ; end
 
 	; BIKER_R17_G1I (round 1)
 	; yellow BikerData 11
-	db "阿翔@", TRAINERTYPE_NORMAL
+	db "ショウ@", TRAINERTYPE_NORMAL
 	db 29, WEEZING
 	db 29, MUK
 	db -1 ; end
 
 	; BIKER_R17_G1J (round 1)
 	; yellow BikerData 12
-	db "小凱@", TRAINERTYPE_NORMAL
+	db "カイ@", TRAINERTYPE_NORMAL
 	db 25, KOFFING
 	db 25, WEEZING
 	db 25, KOFFING
@@ -4703,7 +4703,7 @@ BikerGroup:
 
 BlaineGroup:
 	; BLAINE (1)
-	db "BLAINE@", TRAINERTYPE_MOVES
+	db "カツラ@", TRAINERTYPE_MOVES
 	db 45, MAGCARGO,   CURSE, SMOG, FLAMETHROWER, ROCK_SLIDE
 	db 45, MAGMAR,     THUNDERPUNCH, FIRE_PUNCH, SUNNY_DAY, CONFUSE_RAY
 	db 50, RAPIDASH,   QUICK_ATTACK, FIRE_SPIN, FURY_ATTACK, FIRE_BLAST
@@ -4714,7 +4714,7 @@ INCLUDE "data/trainers/generated/blaine_rematch.asm"
 	; era1-gen begin
 	; BLAINE_GEN1 (round 1)
 	; yellow BlaineData 1
-	db "夏伯@", TRAINERTYPE_MOVES
+	db "カツラ@", TRAINERTYPE_MOVES
 	db 48, NINETALES, FLAMETHROWER, TAIL_WHIP, QUICK_ATTACK, CONFUSE_RAY
 	db 50, RAPIDASH, STOMP, GROWL, FIRE_SPIN, TAKE_DOWN
 	db 54, ARCANINE, FLAMETHROWER, FIRE_BLAST, REFLECT, TAKE_DOWN
@@ -4747,27 +4747,27 @@ BurglarGroup:
 	; era1-gen begin
 	; BURGLAR_MAN2F_G1A (round 1)
 	; yellow BurglarData 7
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 34, CHARMANDER
 	db 34, CHARMELEON
 	db -1 ; end
 
 	; BURGLAR_MAN3F_G1A (round 1)
 	; yellow BurglarData 8
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 38, NINETALES
 	db -1 ; end
 
 	; BURGLAR_MANB1F_G1A (round 1)
 	; yellow BurglarData 9
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 34, GROWLITHE
 	db 34, PONYTA
 	db -1 ; end
 
 	; BURGLAR_CGYM_G1C (round 1)
 	; yellow BurglarData 4
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 36, GROWLITHE
 	db 36, VULPIX
 	db 36, NINETALES
@@ -4775,13 +4775,13 @@ BurglarGroup:
 
 	; BURGLAR_CGYM_G1E (round 1)
 	; yellow BurglarData 5
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 41, PONYTA
 	db -1 ; end
 
 	; BURGLAR_CGYM_G1G (round 1)
 	; yellow BurglarData 6
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 37, VULPIX
 	db 37, GROWLITHE
 	db -1 ; end
@@ -4790,7 +4790,7 @@ BurglarGroup:
 
 FirebreatherGroup:
 	; FIREBREATHER (1)
-	db "歐提斯@", TRAINERTYPE_NORMAL
+	db "オーティス@", TRAINERTYPE_NORMAL
 	db 29, MAGMAR
 	db 32, WEEZING
 	db 29, MAGMAR
@@ -4809,13 +4809,13 @@ FirebreatherGroup:
 	db -1 ; end
 
 	; FIREBREATHER (4)
-	db "伯特@", TRAINERTYPE_NORMAL
+	db "バート@", TRAINERTYPE_NORMAL
 	db 32, KOFFING
 	db 32, SLUGMA
 	db -1 ; end
 
 	; FIREBREATHER (5)
-	db "比爾@", TRAINERTYPE_NORMAL
+	db "ビル@", TRAINERTYPE_NORMAL
 	db 39, WEEZING
 	db 39, WEEZING
 	db -1 ; end
@@ -4827,7 +4827,7 @@ FirebreatherGroup:
 	db -1 ; end
 
 	; FIREBREATHER (7)
-	db "雷伊@", TRAINERTYPE_NORMAL
+	db "レイ@", TRAINERTYPE_NORMAL
 	db 41, NINETALES
 	db -1 ; end
 
@@ -4889,13 +4889,13 @@ JugglerGroup:
 	; era1-gen begin
 	; JUGGLER_FGYM_G1B (round 1)
 	; yellow JugglerData 7
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 38, HYPNO
 	db -1 ; end
 
 	; JUGGLER_FGYM_G1C (round 1)
 	; yellow JugglerData 3
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 31, DROWZEE
 	db 31, DROWZEE
 	db 31, KADABRA
@@ -4904,28 +4904,28 @@ JugglerGroup:
 
 	; JUGGLER_FGYM_G1D (round 1)
 	; yellow JugglerData 8
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 34, DROWZEE
 	db 34, KADABRA
 	db -1 ; end
 
 	; JUGGLER_FGYM_G1G (round 1)
 	; yellow JugglerData 4
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 34, DROWZEE
 	db 34, HYPNO
 	db -1 ; end
 
 	; JUGGLER_SILPH5_G1C (round 1)
 	; yellow JugglerData 1
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 29, KADABRA
 	db 29, MR__MIME
 	db -1 ; end
 
 	; JUGGLER_VR2F_G1B (round 1)
 	; yellow JugglerData 2
-	db "阿弘@", TRAINERTYPE_NORMAL
+	db "ヒロム@", TRAINERTYPE_NORMAL
 	db 41, DROWZEE
 	db 41, HYPNO
 	db 41, KADABRA
@@ -4934,7 +4934,7 @@ JugglerGroup:
 
 	; JUGGLER_VR2F_G1E (round 1)
 	; yellow JugglerData 5
-	db "阿義@", TRAINERTYPE_NORMAL
+	db "ヨシ@", TRAINERTYPE_NORMAL
 	db 48, MR__MIME
 	db -1 ; end
 
@@ -5001,14 +5001,14 @@ BlackbeltGroup:
 	; era1-gen begin
 	; BLACKBELT_T_DOJO_G1A (round 1)
 	; yellow BlackbeltData 1
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 37, HITMONLEE
 	db 37, HITMONCHAN
 	db -1 ; end
 
 	; BLACKBELT_T_DOJO_G1B (round 1)
 	; yellow BlackbeltData 2
-	db "小傑@", TRAINERTYPE_NORMAL
+	db "ジェイ@", TRAINERTYPE_NORMAL
 	db 31, MANKEY
 	db 31, MANKEY
 	db 31, PRIMEAPE
@@ -5016,20 +5016,20 @@ BlackbeltGroup:
 
 	; BLACKBELT_T_DOJO_G1C (round 1)
 	; yellow BlackbeltData 3
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 32, MACHOP
 	db 32, MACHOKE
 	db -1 ; end
 
 	; BLACKBELT_T_DOJO_G1D (round 1)
 	; yellow BlackbeltData 4
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 36, PRIMEAPE
 	db -1 ; end
 
 	; BLACKBELT_T_DOJO_G1E (round 1)
 	; yellow BlackbeltData 5
-	db "阿豪@", TRAINERTYPE_NORMAL
+	db "ゴウ@", TRAINERTYPE_NORMAL
 	db 31, MACHOP
 	db 31, MANKEY
 	db 31, PRIMEAPE
@@ -5037,20 +5037,20 @@ BlackbeltGroup:
 
 	; BLACKBELT_T_VGYM_G1B (round 1)
 	; yellow BlackbeltData 6
-	db "阿剛@", TRAINERTYPE_NORMAL
+	db "ツヨシ@", TRAINERTYPE_NORMAL
 	db 40, MACHOP
 	db 40, MACHOKE
 	db -1 ; end
 
 	; BLACKBELT_T_VGYM_G1D (round 1)
 	; yellow BlackbeltData 7
-	db "阿德@", TRAINERTYPE_NORMAL
+	db "トク@", TRAINERTYPE_NORMAL
 	db 43, MACHOKE
 	db -1 ; end
 
 	; BLACKBELT_T_VGYM_G1F (round 1)
 	; yellow BlackbeltData 8
-	db "阿武@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 38, MACHOKE
 	db 38, MACHOP
 	db 38, MACHOKE
@@ -5058,7 +5058,7 @@ BlackbeltGroup:
 
 	; BLACKBELT_T_VR2F_G1A (round 1)
 	; yellow BlackbeltData 9
-	db "阿山@", TRAINERTYPE_NORMAL
+	db "ヤマダ@", TRAINERTYPE_NORMAL
 	db 43, MACHOKE
 	db 43, MACHOP
 	db 43, MACHOKE
@@ -5068,19 +5068,19 @@ BlackbeltGroup:
 
 ExecutiveMGroup:
 	; EXECUTIVEM (1)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES
+	db "幹部@", TRAINERTYPE_MOVES
 	db 50, HOUNDOOM, ROAR, BITE, FAINT_ATTACK, FLAMETHROWER
 	db 50, WEEZING, TACKLE, SLUDGE, SMOKESCREEN, HAZE
 	db 53, HOUNDOOM, EMBER, SMOG, BITE, FAINT_ATTACK
 	db -1 ; end
 
 	; EXECUTIVEM (2)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES
+	db "幹部@", TRAINERTYPE_MOVES
 	db 54, CROBAT, BITE, CONFUSE_RAY, WING_ATTACK, MEAN_LOOK
 	db -1 ; end
 
 	; EXECUTIVEM (3)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES
+	db "幹部@", TRAINERTYPE_MOVES
 	db 45, WEEZING, TACKLE, SLUDGE, SMOKESCREEN, HAZE
 	db 45, WEEZING, TACKLE, SLUDGE, SMOKESCREEN, HAZE
 	db 45, WEEZING, TACKLE, SLUDGE, SMOKESCREEN, HAZE
@@ -5090,7 +5090,7 @@ ExecutiveMGroup:
 	db -1 ; end
 
 	; EXECUTIVEM (4)
-	db "EXECUTIVE@", TRAINERTYPE_NORMAL
+	db "幹部@", TRAINERTYPE_NORMAL
 	db 33, CROBAT
 	db 36, RATICATE
 	db 33, KOFFING
@@ -5099,7 +5099,7 @@ ExecutiveMGroup:
 	; era1-gen begin
 	; JESSIE_JAMES_MTMOON (round 1)
 	; yellow RocketData 42
-	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db "ムサコジロ@", TRAINERTYPE_NORMAL
 	db 14, EKANS
 	db 14, MEOWTH
 	db 14, KOFFING
@@ -5107,7 +5107,7 @@ ExecutiveMGroup:
 
 	; JESSIE_JAMES_HIDEOUT (round 1)
 	; yellow RocketData 43
-	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db "ムサコジロ@", TRAINERTYPE_NORMAL
 	db 25, KOFFING
 	db 25, MEOWTH
 	db 25, EKANS
@@ -5115,7 +5115,7 @@ ExecutiveMGroup:
 
 	; GIOVANNI_HIDEOUT (round 1)
 	; yellow GiovanniData 1
-	db "坂木@", TRAINERTYPE_NORMAL
+	db "サカキ@", TRAINERTYPE_NORMAL
 	db 25, ONIX
 	db 24, RHYHORN
 	db 29, PERSIAN
@@ -5123,7 +5123,7 @@ ExecutiveMGroup:
 
 	; JESSIE_JAMES_TOWER (round 1)
 	; yellow RocketData 44
-	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db "ムサコジロ@", TRAINERTYPE_NORMAL
 	db 27, MEOWTH
 	db 27, ARBOK
 	db 27, WEEZING
@@ -5131,7 +5131,7 @@ ExecutiveMGroup:
 
 	; GIOVANNI_SILPH (round 1)
 	; yellow GiovanniData 2
-	db "坂木@", TRAINERTYPE_NORMAL
+	db "サカキ@", TRAINERTYPE_NORMAL
 	db 37, NIDORINO
 	db 35, PERSIAN
 	db 37, RHYHORN
@@ -5140,7 +5140,7 @@ ExecutiveMGroup:
 
 	; JESSIE_JAMES_SILPH (round 1)
 	; yellow RocketData 45
-	db "武藏小次郎@", TRAINERTYPE_NORMAL
+	db "ムサコジロ@", TRAINERTYPE_NORMAL
 	db 31, WEEZING
 	db 31, ARBOK
 	db 31, MEOWTH
@@ -5183,7 +5183,7 @@ PsychicGroup:
 	db -1 ; end
 
 	; PSYCHIC_T (7)
-	db "馬克@", TRAINERTYPE_MOVES
+	db "マーク@", TRAINERTYPE_MOVES
 	db 43, KADABRA, PSYBEAM, RECOVER, FUTURE_SIGHT, PSYCHIC_M
 	db 43, KADABRA, PSYBEAM, RECOVER, FUTURE_SIGHT, PSYCHIC_M
 	db 44, KADABRA, TELEPORT, KINESIS, CONFUSION, NO_MOVE
@@ -5196,12 +5196,12 @@ PsychicGroup:
 	db -1 ; end
 
 	; PSYCHIC_T (9)
-	db "理查@", TRAINERTYPE_NORMAL
+	db "リチャード@", TRAINERTYPE_NORMAL
 	db 56, ESPEON
 	db -1 ; end
 
 	; PSYCHIC_T (10)
-	db "吉爾伯@", TRAINERTYPE_NORMAL
+	db "ギルバート@", TRAINERTYPE_NORMAL
 	db 53, STARMIE
 	db 53, EXEGGUTOR
 	db 55, GIRAFARIG
@@ -5223,7 +5223,7 @@ PsychicGroup:
 	; era1-gen begin
 	; PSYCHIC_T_SGYM_G1C (round 1)
 	; yellow PsychicData 1
-	db "小誠@", TRAINERTYPE_NORMAL
+	db "マコト@", TRAINERTYPE_NORMAL
 	db 31, KADABRA
 	db 31, SLOWPOKE
 	db 31, MR__MIME
@@ -5232,14 +5232,14 @@ PsychicGroup:
 
 	; PSYCHIC_T_SGYM_G1E (round 1)
 	; yellow PsychicData 2
-	db "阿彬@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 34, MR__MIME
 	db 34, KADABRA
 	db -1 ; end
 
 	; PSYCHIC_T_SGYM_G1G (round 1)
 	; yellow PsychicData 3
-	db "小斌@", TRAINERTYPE_NORMAL
+	db "タクミ@", TRAINERTYPE_NORMAL
 	db 33, SLOWPOKE
 	db 33, SLOWPOKE
 	db 33, SLOWBRO
@@ -5247,7 +5247,7 @@ PsychicGroup:
 
 	; PSYCHIC_T_SGYM_G1H (round 1)
 	; yellow PsychicData 4
-	db "小俊@", TRAINERTYPE_NORMAL
+	db "シュン@", TRAINERTYPE_NORMAL
 	db 38, SLOWBRO
 	db -1 ; end
 
@@ -5255,7 +5255,7 @@ PsychicGroup:
 
 PicnickerGroup:
 	; PICNICKER (1)
-	db "莉茲@", TRAINERTYPE_NORMAL
+	db "リズ@", TRAINERTYPE_NORMAL
 	db 41, NIDOQUEEN
 	db -1 ; end
 
@@ -5305,19 +5305,19 @@ PicnickerGroup:
 	db -1 ; end
 
 	; PICNICKER (10)
-	db "艾琳@", TRAINERTYPE_NORMAL
+	db "アイリーン@", TRAINERTYPE_NORMAL
 	db 45, RAPIDASH
 	db 45, RAPIDASH
 	db -1 ; end
 
 	; PICNICKER (11)
-	db "莉茲@", TRAINERTYPE_NORMAL
+	db "リズ@", TRAINERTYPE_NORMAL
 	db 44, VICTREEBEL
 	db 44, NIDOQUEEN
 	db -1 ; end
 
 	; PICNICKER (12)
-	db "莉茲@", TRAINERTYPE_NORMAL
+	db "リズ@", TRAINERTYPE_NORMAL
 	db 46, VICTREEBEL
 	db 46, NIDOKING
 	db 48, NIDOQUEEN
@@ -5353,7 +5353,7 @@ PicnickerGroup:
 	db -1 ; end
 
 	; PICNICKER (18)
-	db "艾琳@", TRAINERTYPE_NORMAL
+	db "アイリーン@", TRAINERTYPE_NORMAL
 	db 54, RAPIDASH
 	db 54, RAPIDASH
 	db -1 ; end
@@ -5369,21 +5369,21 @@ PicnickerGroup:
 	db -1 ; end
 
 	; PICNICKER (21)
-	db "艾琳@", TRAINERTYPE_MOVES
+	db "アイリーン@", TRAINERTYPE_MOVES
 	db 56, RAPIDASH, EMBER, STOMP, TAKE_DOWN, AGILITY
 	db 55, RAICHU, SWIFT, MUD_SLAP, QUICK_ATTACK, THUNDERBOLT
 	db 56, RAPIDASH, EMBER, STOMP, TAKE_DOWN, AGILITY
 	db -1 ; end
 
 	; PICNICKER (22)
-	db "莉茲@", TRAINERTYPE_NORMAL
+	db "リズ@", TRAINERTYPE_NORMAL
 	db 49, VICTREEBEL
 	db 50, NIDOKING
 	db 50, NIDOQUEEN
 	db -1 ; end
 
 	; PICNICKER (23)
-	db "莉茲@", TRAINERTYPE_MOVES
+	db "リズ@", TRAINERTYPE_MOVES
 	db 53, VICTREEBEL, VINE_WHIP, SLEEP_POWDER, SWEET_SCENT, RAZOR_LEAF
 	db 54, NIDOKING, EARTHQUAKE, DOUBLE_KICK, POISON_STING, IRON_TAIL
 	db 54, NIDOQUEEN, EARTHQUAKE, DOUBLE_KICK, TAIL_WHIP, BODY_SLAM
@@ -5411,19 +5411,19 @@ PicnickerGroup:
 	; era1-gen begin
 	; PICNICKER_CERULEAN_GYM_G1 (round 1)
 	; yellow JrTrainerFData 1
-	db "小雅@", TRAINERTYPE_NORMAL
+	db "ミヤビ@", TRAINERTYPE_NORMAL
 	db 19, GOLDEEN
 	db -1 ; end
 
 	; PICNICKER_R6_G1A (round 1)
 	; yellow JrTrainerFData 25
-	db "小雪@", TRAINERTYPE_NORMAL
+	db "ユキ@", TRAINERTYPE_NORMAL
 	db 20, CUBONE
 	db -1 ; end
 
 	; PICNICKER_R6_G1B (round 1)
 	; yellow JrTrainerFData 3
-	db "小琪@", TRAINERTYPE_NORMAL
+	db "チカ@", TRAINERTYPE_NORMAL
 	db 16, PIDGEY
 	db 16, PIDGEY
 	db 16, PIDGEY
@@ -5431,7 +5431,7 @@ PicnickerGroup:
 
 	; PICNICKER_R9_G1A (round 1)
 	; yellow JrTrainerFData 5
-	db "小愛@", TRAINERTYPE_NORMAL
+	db "アイ@", TRAINERTYPE_NORMAL
 	db 18, ODDISH
 	db 18, BELLSPROUT
 	db 18, ODDISH
@@ -5440,34 +5440,34 @@ PicnickerGroup:
 
 	; PICNICKER_R9_G1B (round 1)
 	; yellow JrTrainerFData 6
-	db "小晴@", TRAINERTYPE_NORMAL
+	db "ハル@", TRAINERTYPE_NORMAL
 	db 23, MEOWTH
 	db -1 ; end
 
 	; PICNICKER_R10_G1A (round 1)
 	; yellow JrTrainerFData 7
-	db "小蓮@", TRAINERTYPE_NORMAL
+	db "レン@", TRAINERTYPE_NORMAL
 	db 20, JIGGLYPUFF
 	db 20, CLEFAIRY
 	db -1 ; end
 
 	; PICNICKER_R10_G1B (round 1)
 	; yellow JrTrainerFData 8
-	db "小卉@", TRAINERTYPE_NORMAL
+	db "ハナ@", TRAINERTYPE_NORMAL
 	db 21, PIDGEY
 	db 21, PIDGEOTTO
 	db -1 ; end
 
 	; PICNICKER_RT1F_G1A (round 1)
 	; yellow JrTrainerFData 17
-	db "小琳@", TRAINERTYPE_NORMAL
+	db "リン@", TRAINERTYPE_NORMAL
 	db 22, BELLSPROUT
 	db 22, CLEFAIRY
 	db -1 ; end
 
 	; PICNICKER_RT1F_G1B (round 1)
 	; yellow JrTrainerFData 18
-	db "小玲@", TRAINERTYPE_NORMAL
+	db "レイ@", TRAINERTYPE_NORMAL
 	db 20, MEOWTH
 	db 20, ODDISH
 	db 20, PIDGEY
@@ -5475,7 +5475,7 @@ PicnickerGroup:
 
 	; PICNICKER_RT1F_G1C (round 1)
 	; yellow JrTrainerFData 19
-	db "小安@", TRAINERTYPE_NORMAL
+	db "アン@", TRAINERTYPE_NORMAL
 	db 19, PIDGEY
 	db 19, RATTATA
 	db 19, RATTATA
@@ -5484,7 +5484,7 @@ PicnickerGroup:
 
 	; PICNICKER_RTB1F_G1A (round 1)
 	; yellow JrTrainerFData 9
-	db "小芸@", TRAINERTYPE_NORMAL
+	db "アヤ@", TRAINERTYPE_NORMAL
 	db 21, JIGGLYPUFF
 	db 21, PIDGEY
 	db 21, MEOWTH
@@ -5492,21 +5492,21 @@ PicnickerGroup:
 
 	; PICNICKER_RTB1F_G1B (round 1)
 	; yellow JrTrainerFData 10
-	db "小芳@", TRAINERTYPE_NORMAL
+	db "カオル@", TRAINERTYPE_NORMAL
 	db 22, ODDISH
 	db 22, BULBASAUR
 	db -1 ; end
 
 	; PICNICKER_CELADON_GYM_G1 (round 1)
 	; yellow JrTrainerFData 11
-	db "小蘿@", TRAINERTYPE_NORMAL
+	db "ロラ@", TRAINERTYPE_NORMAL
 	db 24, BULBASAUR
 	db 24, IVYSAUR
 	db -1 ; end
 
 	; PICNICKER_R13_G1B (round 1)
 	; yellow JrTrainerFData 12
-	db "小美@", TRAINERTYPE_NORMAL
+	db "ミカ@", TRAINERTYPE_NORMAL
 	db 24, PIDGEY
 	db 24, MEOWTH
 	db 24, RATTATA
@@ -5516,14 +5516,14 @@ PicnickerGroup:
 
 	; PICNICKER_R13_G1C (round 1)
 	; yellow JrTrainerFData 13
-	db "小婷@", TRAINERTYPE_NORMAL
+	db "ナミ@", TRAINERTYPE_NORMAL
 	db 30, POLIWAG
 	db 30, POLIWAG
 	db -1 ; end
 
 	; PICNICKER_R13_G1D (round 1)
 	; yellow JrTrainerFData 14
-	db "小萍@", TRAINERTYPE_NORMAL
+	db "ミナ@", TRAINERTYPE_NORMAL
 	db 27, PIDGEY
 	db 27, MEOWTH
 	db 27, PIDGEY
@@ -5532,7 +5532,7 @@ PicnickerGroup:
 
 	; PICNICKER_R13_G1E (round 1)
 	; yellow JrTrainerFData 15
-	db "小慧@", TRAINERTYPE_NORMAL
+	db "サトミ@", TRAINERTYPE_NORMAL
 	db 28, GOLDEEN
 	db 28, POLIWAG
 	db 28, HORSEA
@@ -5540,7 +5540,7 @@ PicnickerGroup:
 
 	; PICNICKER_R15_G1A (round 1)
 	; yellow JrTrainerFData 20
-	db "小美@", TRAINERTYPE_NORMAL
+	db "ミカ@", TRAINERTYPE_NORMAL
 	db 28, GLOOM
 	db 28, ODDISH
 	db 28, ODDISH
@@ -5548,20 +5548,20 @@ PicnickerGroup:
 
 	; PICNICKER_R15_G1B (round 1)
 	; yellow JrTrainerFData 21
-	db "小婷@", TRAINERTYPE_NORMAL
+	db "ナミ@", TRAINERTYPE_NORMAL
 	db 29, PIDGEY
 	db 29, PIDGEOTTO
 	db -1 ; end
 
 	; PICNICKER_R15_G1I (round 1)
 	; yellow JrTrainerFData 22
-	db "小娟@", TRAINERTYPE_NORMAL
+	db "ケイコ@", TRAINERTYPE_NORMAL
 	db 33, CLEFAIRY
 	db -1 ; end
 
 	; PICNICKER_R15_G1J (round 1)
 	; yellow JrTrainerFData 23
-	db "小如@", TRAINERTYPE_NORMAL
+	db "ナルミ@", TRAINERTYPE_NORMAL
 	db 29, BELLSPROUT
 	db 29, ODDISH
 	db 29, TANGELA
@@ -5569,7 +5569,7 @@ PicnickerGroup:
 
 	; PICNICKER_ROUTE20_G1D (round 1)
 	; yellow JrTrainerFData 24
-	db "小芳@", TRAINERTYPE_NORMAL
+	db "カオル@", TRAINERTYPE_NORMAL
 	db 30, TENTACOOL
 	db 30, HORSEA
 	db 30, SEEL
@@ -5577,7 +5577,7 @@ PicnickerGroup:
 
 	; PICNICKER_ROUTE20_G1I (round 1)
 	; yellow JrTrainerFData 16
-	db "小雅@", TRAINERTYPE_NORMAL
+	db "ミヤビ@", TRAINERTYPE_NORMAL
 	db 31, GOLDEEN
 	db 31, SEAKING
 	db -1 ; end
@@ -5586,7 +5586,7 @@ PicnickerGroup:
 
 CamperGroup:
 	; CAMPER (1)
-	db "羅蘭@", TRAINERTYPE_NORMAL
+	db "ローラン@", TRAINERTYPE_NORMAL
 	db 41, NIDOKING
 	db -1 ; end
 
@@ -5642,7 +5642,7 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER (11)
-	db "泰德@", TRAINERTYPE_NORMAL
+	db "テッド@", TRAINERTYPE_NORMAL
 	db 45, PRIMEAPE
 	db -1 ; end
 
@@ -5729,7 +5729,7 @@ CamperGroup:
 
 	; CAMPER_PEWTER_GYM (Gen 1 Jr. Trainer)
 	; yellow JrTrainerMData 1
-	db "阿誠@", TRAINERTYPE_NORMAL
+	db "マコト@", TRAINERTYPE_NORMAL
 	db  9, DIGLETT
 	db  9, SANDSHREW
 	db -1 ; end
@@ -5737,40 +5737,40 @@ CamperGroup:
 	; era1-gen begin
 	; CAMPER_R24_G1A (round 1)
 	; yellow JrTrainerMData 2
-	db "阿光@", TRAINERTYPE_NORMAL
+	db "ヒカル@", TRAINERTYPE_NORMAL
 	db 14, RATTATA
 	db 14, EKANS
 	db -1 ; end
 
 	; CAMPER_R24_G1B (round 1)
 	; yellow JrTrainerMData 3
-	db "阿翔@", TRAINERTYPE_NORMAL
+	db "ショウ@", TRAINERTYPE_NORMAL
 	db 18, MANKEY
 	db -1 ; end
 
 	; CAMPER_R25_G1 (round 1)
 	; yellow JrTrainerMData 2
-	db "阿凱@", TRAINERTYPE_NORMAL
+	db "カイ@", TRAINERTYPE_NORMAL
 	db 14, RATTATA
 	db 14, EKANS
 	db -1 ; end
 
 	; CAMPER_R6_G1A (round 1)
 	; yellow JrTrainerMData 10
-	db "阿哲@", TRAINERTYPE_NORMAL
+	db "テツ@", TRAINERTYPE_NORMAL
 	db 16, WEEPINBELL
 	db -1 ; end
 
 	; CAMPER_R6_G1B (round 1)
 	; yellow JrTrainerMData 5
-	db "阿昌@", TRAINERTYPE_NORMAL
+	db "マサ@", TRAINERTYPE_NORMAL
 	db 16, SPEAROW
 	db 16, RATICATE
 	db -1 ; end
 
 	; CAMPER_R9_G1 (round 1)
 	; yellow JrTrainerMData 8
-	db "阿克@", TRAINERTYPE_NORMAL
+	db "カツ@", TRAINERTYPE_NORMAL
 	db 19, RATTATA
 	db 19, DIGLETT
 	db 19, EKANS
@@ -5779,7 +5779,7 @@ CamperGroup:
 
 	; CAMPER_R12_G1C (round 1)
 	; yellow JrTrainerMData 9
-	db "小華@", TRAINERTYPE_NORMAL
+	db "ハナコ@", TRAINERTYPE_NORMAL
 	db 29, NIDORAN_M
 	db 29, NIDORINO
 	db -1 ; end
@@ -5788,14 +5788,14 @@ CamperGroup:
 
 ExecutiveFGroup:
 	; EXECUTIVEF (1)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES
+	db "幹部@", TRAINERTYPE_MOVES
 	db 48, ARBOK, WRAP, POISON_STING, BITE, GLARE
 	db 48, VILEPLUME, ABSORB, SWEET_SCENT, SLEEP_POWDER, ACID
 	db 48, MURKROW, PECK, PURSUIT, HAZE, NIGHT_SHADE
 	db -1 ; end
 
 	; EXECUTIVEF (2)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES
+	db "幹部@", TRAINERTYPE_MOVES
 	db 35, ARBOK, WRAP, LEER, POISON_STING, BITE
 	db 35, GLOOM, ABSORB, SWEET_SCENT, SLEEP_POWDER, ACID
 	db 38, MURKROW, PECK, PURSUIT, HAZE, NO_MOVE
@@ -5803,26 +5803,26 @@ ExecutiveFGroup:
 
 SageGroup:
 	; SAGE (1)
-	db "阿周@", TRAINERTYPE_NORMAL
+	db "シュウ@", TRAINERTYPE_NORMAL
 	db 38, VICTREEBEL
 	db 38, VICTREEBEL
 	db 38, VICTREEBEL
 	db -1 ; end
 
 	; SAGE (2)
-	db "尼可@", TRAINERTYPE_NORMAL
+	db "ニコ@", TRAINERTYPE_NORMAL
 	db 38, VICTREEBEL
 	db 38, VICTREEBEL
 	db 38, VICTREEBEL
 	db -1 ; end
 
 	; SAGE (3)
-	db "阿金@", TRAINERTYPE_NORMAL
+	db "ゴールド@", TRAINERTYPE_NORMAL
 	db 39, VICTREEBEL
 	db -1 ; end
 
 	; SAGE (4)
-	db "特洛伊@", TRAINERTYPE_NORMAL
+	db "トロイ@", TRAINERTYPE_NORMAL
 	db 40, VICTREEBEL
 	db 40, NOCTOWL
 	db -1 ; end
@@ -5842,19 +5842,19 @@ SageGroup:
 	db -1 ; end
 
 	; SAGE (7)
-	db "艾德蒙@", TRAINERTYPE_NORMAL
+	db "エドモンド@", TRAINERTYPE_NORMAL
 	db 38, VICTREEBEL
 	db 38, VICTREEBEL
 	db 38, VICTREEBEL
 	db -1 ; end
 
 	; SAGE (8)
-	db "尼爾@", TRAINERTYPE_NORMAL
+	db "ニール@", TRAINERTYPE_NORMAL
 	db 39, VICTREEBEL
 	db -1 ; end
 
 	; SAGE (9)
-	db "阿李@", TRAINERTYPE_NORMAL
+	db "リョウ@", TRAINERTYPE_NORMAL
 	db 40, VICTREEBEL
 	db 40, VICTREEBEL
 	db 42, NOCTOWL
@@ -5922,68 +5922,68 @@ MediumGroup:
 	; era1-gen begin
 	; MEDIUM_TOWER3_G1A (round 1)
 	; yellow ChannelerData 5
-	db "秀子@", TRAINERTYPE_NORMAL
+	db "ヒデコ@", TRAINERTYPE_NORMAL
 	db 23, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER3_G1B (round 1)
 	; yellow ChannelerData 6
-	db "雅子@", TRAINERTYPE_NORMAL
+	db "マサコ@", TRAINERTYPE_NORMAL
 	db 24, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER3_G1C (round 1)
 	; yellow ChannelerData 8
-	db "文子@", TRAINERTYPE_NORMAL
+	db "フミコ@", TRAINERTYPE_NORMAL
 	db 22, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER4_G1A (round 1)
 	; yellow ChannelerData 9
-	db "春子@", TRAINERTYPE_NORMAL
+	db "ハルコ@", TRAINERTYPE_NORMAL
 	db 24, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER4_G1B (round 1)
 	; yellow ChannelerData 10
-	db "夏子@", TRAINERTYPE_NORMAL
+	db "ナツコ@", TRAINERTYPE_NORMAL
 	db 23, GASTLY
 	db 23, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER4_G1C (round 1)
 	; yellow ChannelerData 12
-	db "秋子@", TRAINERTYPE_NORMAL
+	db "アキコ@", TRAINERTYPE_NORMAL
 	db 22, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER5_G1A (round 1)
 	; yellow ChannelerData 14
-	db "冬子@", TRAINERTYPE_NORMAL
+	db "フユコ@", TRAINERTYPE_NORMAL
 	db 23, HAUNTER
 	db -1 ; end
 
 	; MEDIUM_TOWER5_G1B (round 1)
 	; yellow ChannelerData 16
-	db "菊子@", TRAINERTYPE_NORMAL
+	db "キクコ@", TRAINERTYPE_NORMAL
 	db 22, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER5_G1C (round 1)
 	; yellow ChannelerData 17
-	db "梅子@", TRAINERTYPE_NORMAL
+	db "ウメコ@", TRAINERTYPE_NORMAL
 	db 24, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER5_G1D (round 1)
 	; yellow ChannelerData 18
-	db "竹子@", TRAINERTYPE_NORMAL
+	db "タケコ@", TRAINERTYPE_NORMAL
 	db 22, HAUNTER
 	db -1 ; end
 
 	; MEDIUM_TOWER6_G1A (round 1)
 	; yellow ChannelerData 19
-	db "松子@", TRAINERTYPE_NORMAL
+	db "マツコ@", TRAINERTYPE_NORMAL
 	db 22, GASTLY
 	db 22, GASTLY
 	db 22, GASTLY
@@ -5991,32 +5991,32 @@ MediumGroup:
 
 	; MEDIUM_TOWER6_G1B (round 1)
 	; yellow ChannelerData 20
-	db "蘭子@", TRAINERTYPE_NORMAL
+	db "ランコ@", TRAINERTYPE_NORMAL
 	db 24, GASTLY
 	db -1 ; end
 
 	; MEDIUM_TOWER6_G1C (round 1)
 	; yellow ChannelerData 21
-	db "桃子@", TRAINERTYPE_NORMAL
+	db "モモコ@", TRAINERTYPE_NORMAL
 	db 24, GASTLY
 	db -1 ; end
 
 	; MEDIUM_SGYM_G1B (round 1)
 	; yellow ChannelerData 22
-	db "小真@", TRAINERTYPE_NORMAL
+	db "マコト@", TRAINERTYPE_NORMAL
 	db 34, GASTLY
 	db 34, HAUNTER
 	db -1 ; end
 
 	; MEDIUM_SGYM_G1D (round 1)
 	; yellow ChannelerData 23
-	db "小青@", TRAINERTYPE_NORMAL
+	db "アオイ@", TRAINERTYPE_NORMAL
 	db 38, HAUNTER
 	db -1 ; end
 
 	; MEDIUM_SGYM_G1F (round 1)
 	; yellow ChannelerData 24
-	db "小蓉@", TRAINERTYPE_NORMAL
+	db "ユキコ@", TRAINERTYPE_NORMAL
 	db 33, GASTLY
 	db 33, GASTLY
 	db 33, HAUNTER
@@ -6130,7 +6130,7 @@ PokefanMGroup:
 	; era1-gen begin
 	; GAMBLER_R8_G1A (round 1)
 	; yellow GamblerData 5
-	db "阿財@", TRAINERTYPE_NORMAL
+	db "タカラ@", TRAINERTYPE_NORMAL
 	db 22, POLIWAG
 	db 22, POLIWAG
 	db 22, POLIWHIRL
@@ -6138,49 +6138,49 @@ PokefanMGroup:
 
 	; GAMBLER_R8_G1B (round 1)
 	; yellow GamblerData 7
-	db "阿賭@", TRAINERTYPE_NORMAL
+	db "カケル@", TRAINERTYPE_NORMAL
 	db 24, GROWLITHE
 	db 24, VULPIX
 	db -1 ; end
 
 	; POKEFANM_R11_G1A (round 1)
 	; yellow GamblerData 1
-	db "阿明@", TRAINERTYPE_NORMAL
+	db "アキラ@", TRAINERTYPE_NORMAL
 	db 18, POLIWAG
 	db 18, HORSEA
 	db -1 ; end
 
 	; POKEFANM_R11_G1B (round 1)
 	; yellow GamblerData 2
-	db "阿勇@", TRAINERTYPE_NORMAL
+	db "イサム@", TRAINERTYPE_NORMAL
 	db 18, BELLSPROUT
 	db 18, ODDISH
 	db -1 ; end
 
 	; POKEFANM_R11_G1F (round 1)
 	; yellow GamblerData 3
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 18, VOLTORB
 	db 18, MAGNEMITE
 	db -1 ; end
 
 	; POKEFANM_R11_G1G (round 1)
 	; yellow GamblerData 4
-	db "小剛@", TRAINERTYPE_NORMAL
+	db "タケシ@", TRAINERTYPE_NORMAL
 	db 18, GROWLITHE
 	db 18, VULPIX
 	db -1 ; end
 
 	; POKEFANM_FGYM_G1E (round 1)
 	; yellow TamerData 1
-	db "小龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 34, SANDSLASH
 	db 34, ARBOK
 	db -1 ; end
 
 	; POKEFANM_FGYM_G1F (round 1)
 	; yellow TamerData 2
-	db "阿志@", TRAINERTYPE_NORMAL
+	db "シゲル@", TRAINERTYPE_NORMAL
 	db 33, ARBOK
 	db 33, SANDSLASH
 	db 33, ARBOK
@@ -6188,20 +6188,20 @@ PokefanMGroup:
 
 	; POKEFANM_VGYM_G1C (round 1)
 	; yellow TamerData 3
-	db "阿龍@", TRAINERTYPE_NORMAL
+	db "リュウ@", TRAINERTYPE_NORMAL
 	db 43, RHYHORN
 	db -1 ; end
 
 	; POKEFANM_VGYM_G1G (round 1)
 	; yellow TamerData 4
-	db "阿虎@", TRAINERTYPE_NORMAL
+	db "トラ@", TRAINERTYPE_NORMAL
 	db 39, ARBOK
 	db 39, TAUROS
 	db -1 ; end
 
 	; POKEFANM_VR2F_G1C (round 1)
 	; yellow TamerData 5
-	db "阿威@", TRAINERTYPE_NORMAL
+	db "タカシ@", TRAINERTYPE_NORMAL
 	db 44, PERSIAN
 	db 44, GOLDUCK
 	db -1 ; end
@@ -6243,7 +6243,7 @@ KimonoGirlGroup:
 
 TwinsGroup:
 	; TWINS (1)
-	db "小紅和小綠@", TRAINERTYPE_NORMAL
+	db "アカネアオ@", TRAINERTYPE_NORMAL
 	db 42, ARIADOS
 	db 42, LEDIAN
 	db -1 ; end
@@ -6261,7 +6261,7 @@ TwinsGroup:
 	db -1 ; end
 
 	; TWINS (4)
-	db "小紅和小綠@", TRAINERTYPE_NORMAL
+	db "アカネアオ@", TRAINERTYPE_NORMAL
 	db 42, LEDIAN
 	db 42, ARIADOS
 	db -1 ; end
@@ -6339,7 +6339,7 @@ PokefanFGroup:
 
 RedGroup:
 	; RED (1)
-	db "RED@", TRAINERTYPE_MOVES
+	db "レッド@", TRAINERTYPE_MOVES
 	db 81, PIKACHU,    CHARM, QUICK_ATTACK, THUNDERBOLT, THUNDER
 	db 73, ESPEON,     MUD_SLAP, REFLECT, SWIFT, PSYCHIC_M
 	db 75, SNORLAX,    AMNESIA, SNORE, REST, BODY_SLAM
@@ -6350,7 +6350,7 @@ RedGroup:
 
 BlueGroup:
 	; BLUE (1)
-	db "BLUE@", TRAINERTYPE_MOVES
+	db "グリーン@", TRAINERTYPE_MOVES
 	db 56, PIDGEOT,    QUICK_ATTACK, WHIRLWIND, WING_ATTACK, MIRROR_MOVE
 	db 54, ALAKAZAM,   DISABLE, RECOVER, PSYCHIC_M, REFLECT
 	db 56, RHYDON,     FURY_ATTACK, SANDSTORM, ROCK_SLIDE, EARTHQUAKE
@@ -6364,7 +6364,7 @@ INCLUDE "data/trainers/generated/giovanni_rematch.asm"
 	; era1-gen begin
 	; GIOVANNI_GYM_G1 (round 1)
 	; yellow GiovanniData 3
-	db "坂木@", TRAINERTYPE_MOVES
+	db "サカキ@", TRAINERTYPE_MOVES
 	db 50, DUGTRIO, DIG, SAND_ATTACK, FISSURE, EARTHQUAKE
 	db 53, PERSIAN, SCREECH, DOUBLE_TEAM, FURY_SWIPES, SLASH
 	db 53, NIDOQUEEN, EARTHQUAKE, TAIL_WHIP, THUNDER, DOUBLE_KICK
@@ -6388,24 +6388,24 @@ OfficerGroup:
 
 GruntFGroup:
 	; GRUNTF (1)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 14, ZUBAT
 	db 17, EKANS
 	db -1 ; end
 
 	; GRUNTF (2)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 39, ARBOK
 	db -1 ; end
 
 	; GRUNTF (3)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 38, VILEPLUME
 	db 38, VILEPLUME
 	db -1 ; end
 
 	; GRUNTF (4)
-	db "手下@", TRAINERTYPE_NORMAL
+	db "団員@", TRAINERTYPE_NORMAL
 	db 32, ARBOK
 	db 35, GLOOM
 	db 32, ARBOK
@@ -6413,14 +6413,14 @@ GruntFGroup:
 	db -1 ; end
 
 	; GRUNTF (5)
-	db "手下@", TRAINERTYPE_MOVES
+	db "団員@", TRAINERTYPE_MOVES
 	db 27, ARBOK, LEER, POISON_STING, BITE, GLARE
 	db 27, GLOOM, ABSORB, SWEET_SCENT, STUN_SPORE, SLEEP_POWDER
 	db -1 ; end
 
 MysticalmanGroup:
 	; MYSTICALMAN (1)
-	db "EUSINE@", TRAINERTYPE_MOVES
+	db "ミナキ@", TRAINERTYPE_MOVES
 	db 23, DROWZEE,    DREAM_EATER, HYPNOSIS, DISABLE, CONFUSION
 	db 23, HAUNTER,    LICK, HYPNOSIS, MEAN_LOOK, CURSE
 	db 25, ELECTRODE,  SCREECH, SONICBOOM, THUNDER, ROLLOUT

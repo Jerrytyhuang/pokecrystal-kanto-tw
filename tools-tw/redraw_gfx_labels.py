@@ -76,37 +76,33 @@ def clear(im, x0, x1, y0, y1, bg):
 
 
 def main():
-    g = load_bdf("口袋道具狀態編號開始鍵選項選擇搜尋")
-    # Pack: "◀▶ POCKET" -> "◀▶ 口袋", "▼▲ ITEMS" -> "▼▲ 道具"
+    g = load_bdf("ポケットどうぐステータス開始設定選択検索")
+    # Pack: "◀▶ POCKET" -> "◀▶ ポケット", "▼▲ ITEMS" -> "▼▲ どうぐ"
     p = "gfx/pack/pack_menu.png"
     im = original(p)
-    put(im, g, 10, 2, "口袋  ", 255, 0)
+    put(im, g, 10, 2, "ポケット", 255, 0)
     clear(im, 39, 64, 24, 32, 0)
-    put(im, g, 5, 3, "道具", 255, 0)
+    put(im, g, 5, 3, "どうぐ", 255, 0)
     im.save(ROOT / p)
-    # Trainer card "STATUS" -> "狀態" (black on white, row 0 is the frame line)
+    # Trainer card "STATUS" -> "ステータス" (black on white, row 0 is the frame line)
     p = "gfx/trainer_card/card_status.png"
     im = original(p)
-    put(im, g, 0, 0, "狀態   ", 0, 255, rows=range(1, 8), dy=0)
+    put(im, g, 0, 0, "ステータス", 0, 255, rows=range(1, 8), dy=0)
     im.save(ROOT / p)
-    # Trainer card "ID No." -> "編號"
+    # Trainer card "ID No." -> restore stock "ID No." (standard in Japanese Pokemon)
     p = "gfx/trainer_card/trainer_card.png"
     im = original(p)
-    put(im, g, 0, 2, "編號", 0, 255)
     im.save(ROOT / p)
-    # Pokedex bottom bar: tiles $41-$4e
+    # Pokedex bottom bar: tiles $41-$4e (12 tiles)
     p = "gfx/pokedex/pokedex.png"
     im = original(p)
-    put(im, g, 0, 1, "開始鍵▶選項 選擇鍵▶搜尋 ", 255, 0)
+    put(im, g, 0, 1, "開始▶設定 選択▶検索 ", 255, 0)
     im.save(ROOT / p)
-    # Stats screen / trade / Hall of Fame "<ID>№" -> "<ID><ID2>" = "編號":
-    # $73 (ID) -> 編, the unused 『 tile $72 -> 號; № ($74, dex "No.") stays
+    # Stats screen / trade / Hall of Fame: restore stock "ID" ($73) + "№" ($74)
     p = "gfx/font/font_battle_extra.png"
     im = original(p)
-    put(im, g, 3, 1, "編", 0, 255)
-    put(im, g, 2, 1, "號", 0, 255)
     im.save(ROOT / p)
-    print("redrew 5 label graphics")
+    print("redrew 5 Japanese label graphics")
 
 
 if __name__ == "__main__":

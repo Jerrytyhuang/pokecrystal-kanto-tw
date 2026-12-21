@@ -178,171 +178,171 @@ EcruteakGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "歡迎你來到這裡。"
+	text "よくここへ来たな。"
 
-	para "在圓朱市，人們一直"
-	line "都非常敬重寶可夢。"
+	para "エンジュでは昔から"
+	line "ポケモンを敬ってきた"
 
-	para "據說有一隻虹色"
-	line "寶可夢會降臨在"
-	cont "真正強大的訓練家"
-	cont "面前。"
+	para "虹色のポケモンが"
+	line "真に強いトレーナーの"
+	cont "前に舞い降りるという"
+	cont "伝説がある。"
 
-	para "我相信這個傳說，"
-	line "所以一直以來都在"
-	cont "這裡默默修行。"
+	para "僕はその伝説を信じ、"
+	line "ここでずっと"
+	cont "修行してきた。"
 
-	para "因此我現在能看見"
-	line "別人看不到的東西。"
+	para "おかげで他の人には"
+	line "見えないものが見える"
 
-	para "再差一點…"
+	para "あと少し…"
 
-	para "只要再強一點，"
-	line "我就能看見自己遇見"
-	cont "虹色寶可夢的未來。"
+	para "あと少し強くなれば"
+	line "虹色のポケモンと出会"
+	cont "う未来が見えるはずだ"
 
-	para "你就要幫我到達"
-	line "那個境界！"
+	para "きみは僕をそこへ"
+	line "導く存在だ！"
 	done
 
 MortyWinLossText:
-	text "我還不夠強啊…"
+	text "まだ足りないのか…"
 
-	para "好吧，這枚徽章"
-	line "就交給你了。"
+	para "分かった、このバッジ"
+	line "をきみに渡そう。"
 	done
 
 Text_ReceivedFogBadge:
-	text "<PLAYER>獲得了"
-	line "魅影徽章！"
+	text "<PLAYER>は"
+	line "ファントムバッジ得た"
 	done
 
 MortyText_FogBadgeSpeech:
-	text "有了魅影徽章，"
-	line "等級５０以下的"
-	cont "寶可夢都會聽話。"
+	text "ファントムバッジで"
+	line "レベル50までの子が"
+	cont "言うことを聞く。"
 
-	para "而且會衝浪的寶可夢"
-	line "隨時都能在場外"
-	cont "使用這個招式了。"
+	para "なみのりを覚えた子は"
+	line "外でも自由に"
+	cont "使えるようになるぞ。"
 
-	para "這個也送給你。"
+	para "これもあげよう。"
 	done
 
 MortyText_ShadowBallSpeech:
-	text "這是暗影球。"
-	line "能造成傷害，還有"
-	cont "機率降低對方特防。"
+	text "シャドーボールだ。"
+	line "ダメージを与えつつ"
+	cont "特防を下げられる。"
 
-	para "喜歡的話就用吧。"
+	para "気に入ったら使ってね"
 	done
 
 MortyFightDoneText:
-	text "原來如此…"
+	text "なるほどね…"
 
-	para "你的旅程已經去過"
-	line "許多遙遠的地方。"
+	para "きみの旅はもう"
+	line "遠い場所まで行ってる"
 
-	para "見識到的事物也比"
-	line "我還要多得多。"
+	para "僕よりもずっと"
+	line "多くを見てきたんだ。"
 
-	para "我真的很羨慕你呢…"
+	para "正直羨ましいよ…"
 	done
 
 SageJeffreySeenText:
-	text "我與寶可夢一起"
-	line "度過了春天。"
+	text "ポケモンと一緒に"
+	line "春を過ごした。"
 
-	para "然後是夏天、秋天"
-	line "和冬天…"
+	para "夏も、秋も、"
+	line "冬も……"
 
-	para "轉眼又到了春天。"
-	line "我們已經一起生活"
-	cont "很久很久了。"
+	para "また春が来た。"
+	line "ずっとずっと"
+	cont "一緒にいるのさ。"
 	done
 
 SageJeffreyBeatenText:
-	text "勝敗我都體驗過了。"
+	text "勝ちも負けも知った。"
 	done
 
 SageJeffreyAfterBattleText:
-	text "寶可夢究竟是從"
-	line "哪裡來的呢？"
+	text "ポケモンはどこから"
+	line "やって来るんだろう？"
 	done
 
 SagePingSeenText:
-	text "你能傷到我們的"
-	line "寶可夢嗎？"
+	text "僕たちのポケモンに"
+	line "傷をつけられるかな？"
 	done
 
 SagePingBeatenText:
-	text "啊！做得很好！"
+	text "ああっ！お見事だ！"
 	done
 
 SagePingAfterBattleText:
-	text "我們只使用幽靈屬性"
-	line "的寶可夢。"
+	text "ここはゴーストタイプ"
+	line "専門のジムだ。"
 
-	para "一般屬性的攻擊"
-	line "是打不到牠們的！"
+	para "ノーマルの攻撃は"
+	line "当たらないぞ！"
 	done
 
 MediumMarthaSeenText:
-	text "我一定會贏！"
+	text "勝つのは私よ！"
 	done
 
 MediumMarthaBeatenText:
-	text "我、我、我輸了！"
+	text "ま、ま、負けたわ！"
 	done
 
 MediumMarthaAfterBattleText:
-	text "最渴望勝利的人"
-	line "就會獲得勝利！"
+	text "一番勝ちたいと願う者"
+	line "が勝利をつかむのよ！"
 	done
 
 MediumGraceSeenText:
-	text "被我們看不見的地板"
-	line "難住了嗎？"
+	text "見えない床に"
+	line "困ってるのかしら？"
 
-	para "想要提示的話，"
-	line "就先打贏我吧！"
+	para "ヒントが欲しいなら"
+	line "私に勝ってごらん！"
 	done
 
 MediumGraceBeatenText:
-	text "什、什麼？"
+	text "な、なんだって？"
 	done
 
 MediumGraceAfterBattleText:
-	text "好吧，我告訴你"
-	line "隱形地板的秘密。"
+	text "いいわ、見えない床の"
+	line "秘密を教えてあげる。"
 
-	para "路就在眼前喔！"
+	para "道は目の前よ！"
 	done
 
 EcruteakGymGuideText:
-	text "這裡的訓練家都"
-	line "藏著一些秘密。"
+	text "ここのトレーナーは"
+	line "秘密を持っているわ。"
 
-	para "贏了的話，他們或許"
-	line "會告訴你關於圓朱市"
-	cont "的秘密喔。"
+	para "勝てばエンジュの"
+	line "秘密を教えてくれる"
+	cont "かもしれないわよ。"
 	done
 
 EcruteakGymGuideWinText:
-	text "呼，<PLAYER>。"
-	line "你做得太棒了！"
+	text "ふう、<PLAYER>。"
+	line "すごかったぞ！"
 
-	para "我剛才嚇得躲在"
-	line "角落發抖呢！"
+	para "俺は怖くて隅っこで"
+	line "震えてたぜ！"
 	done
 
 EcruteakGymClosedText:
-	text "道館館主松葉"
-	line "現在不在這裡。"
+	text "リーダーのマツバは"
+	line "今留守にしてます。"
 
-	para "抱歉，請先回去吧。"
+	para "すみませんが帰って。"
 
-	para "呵呵呵呵。"
+	para "ふふふふっ。"
 	done
 
 EcruteakGym_MapEvents:

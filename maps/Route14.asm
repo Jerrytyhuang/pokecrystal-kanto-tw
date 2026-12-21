@@ -51,64 +51,64 @@ TrainerPokefanmTrevor:
 	end
 
 PokefanmCarterSeenText:
-	text "告訴你，我可是"
-	line "費了好大一番功夫"
+	text "ここだけの話だが"
+	line "ずいぶん苦労して"
 
-	para "才抓到這些心愛的"
-	line "寶可夢。"
+	para "可愛いポケモンを"
+	line "集めたんだぞ。"
 	done
 
 PokefanmCarterBeatenText:
-	text "啊哇哇！"
+	text "あわわわ！"
 	done
 
 PokefanmCarterAfterBattleText:
-	text "傑尼龜、小火龍"
-	line "還有妙蛙種子…"
+	text "ゼニガメ ヒトカゲ"
+	line "それにフシギダネ……"
 
-	para "我覺得這組合"
-	line "非常均衡。"
+	para "バランスのいい"
+	line "組み合わせだと思うよ"
 	done
 
 BirdKeeperRoySeenText:
-	text "我的夢想是和心愛"
-	line "的鳥寶可夢一起"
-	cont "飛上天空。"
+	text "愛しいとりポケモンと"
+	line "いっしょに空を飛ぶ"
+	cont "のが夢なんだ。"
 	done
 
 BirdKeeperRoyBeatenText:
-	text "雖然能做夢，但我"
-	line "永遠飛不起來…"
+	text "夢は見られるけど"
+	line "飛べやしないよ……"
 	done
 
 BirdKeeperRoyAfterBattleText:
-	text "你有會秘傳招式"
-	line "飛翔的寶可夢吧？"
+	text "そらをとぶを覚えた"
+	line "ポケモンがいるのか？"
 
-	para "真羨慕你。"
+	para "うらやましいな。"
 	done
 
 PokefanmTrevorSeenText:
-	text "嗨，你知道嗎…？"
+	text "ねえ 知ってる……？"
 
-	para "在寶可夢記憶中的"
-	line "地方訓練牠們，"
+	para "思い出の場所で"
+	line "ポケモンを育てると"
 
-	para "牠們會變得更加"
-	line "親密喔。"
+	para "もっと仲良しに"
+	line "なるらしいよ。"
 	done
 
 PokefanmTrevorBeatenText:
-	text "我是在哪裡遇到"
-	line "這隻可達鴨的？"
+	text "このコダックは"
+	line "どこで会ったかな？"
 	done
 
 PokefanmTrevorAfterBattleText:
-	text "如果有個簡單的"
-	line "方法能知道寶可夢"
+	text "どこで捕まえたか"
+	line "すぐわかる方法が"
 
-	para "是在哪裡收服的"
-	line "就好了…"
+	para "あればいいのに"
+	line "なあ……"
 	done
 
 Route14_MapEvents:

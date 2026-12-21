@@ -113,11 +113,11 @@ PrintTempMonStats:
 	ret
 
 .StatNames:
-	db   "攻擊"
-	next "防禦"
+	db   "攻撃"
+	next "防御"
 	next "特攻"
 	next "特防"
-	next "速度"
+	next "素早さ"
 	next "@"
 
 GetGender:
@@ -382,7 +382,7 @@ PlaceStatusString:
 	ret
 
 FntString:
-	db "瀕死@"
+	db "ひんし@"
 
 CopyStatusString:
 ; Kanto TW: status names are CJK glyphs, so go through PlaceString
@@ -423,8 +423,8 @@ PlaceNonFaintStatus:
 
 SlpString: db "眠@"
 PsnString: db "毒@"
-BrnString: db "傷@"
-FrzString: db "凍@"
+BrnString: db "焼@"
+FrzString: db "氷@"
 ParString: db "痺@"
 
 ListMoves:

@@ -12,8 +12,8 @@ Route5G1UndergroundSign:
 	jumptext Route5G1UndergroundSignText
 
 Route5G1UndergroundSignText:
-	text "地下通道"
-	line "華藍市－枯葉市"
+	text "ちかつうろ"
+	line "ハナダ - クチバ"
 	done
 Route5Gen1_MapEvents:
 	db 0, 0 ; filler

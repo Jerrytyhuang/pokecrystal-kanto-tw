@@ -262,117 +262,117 @@ PlateauRivalLeavesMovement:
 	step_end
 
 IndigoPlateauPokecenter1FCooltrainerMText:
-	text "在寶可夢聯盟，"
-	line "你要接受四天王"
-	cont "的考驗。"
+	text "ポケモンリーグでは"
+	line "してんのうが"
+	cont "まちうけている。"
 
-	para "你必須打敗"
-	line "他們全部的人。"
+	para "ぜんいんに"
+	line "かたなくてはならない。"
 
-	para "如果輸了，"
-	line "就得從頭再來！"
+	para "まけたら"
+	line "最初からやりなおしだ！"
 	done
 
 PlateauEthanText1:
-	text "響：<PLAYER>！"
-	line "我們在石英高原"
-	cont "再次碰頭了呢！"
-	para "既然都要挑戰"
-	line "四天王，就先跟"
-	cont "我再來一場吧！"
+	text "ヒビキ「<PLAYER>！"
+	line "セキエイこうげんで"
+	cont "またあったな！"
+	para "四天王に挑む前に"
+	line "オレとひとしょうぶ"
+	cont "しようぜ！"
 	done
 
 PlateauEthanWinText:
-	text "響：唔……"
-	line "還是贏不了你！"
+	text "ヒビキ「うーん……"
+	line "やっぱりかてないか！"
 	done
 
 PlateauEthanLoseText:
-	text "響：太棒了！"
-	line "我的夥伴們最棒了！"
+	text "ヒビキ「やったぜ！"
+	line "オレのポケモン最高！"
 	done
 
 PlateauEthanText2:
-	text "響：呼，真是一場"
-	line "痛快的對戰！"
-	para "四天王那邊就靠你"
-	line "去大顯身手囉！"
+	text "ヒビキ「ふう、たのしい"
+	line "しょうぶだったぜ！"
+	para "してんのうあいてに"
+	line "おおあばれしてこいよ！"
 	done
 
 PlateauRivalText1:
-	text "站住。"
+	text "まてよ。"
 
-	para "你現在打算要去"
-	line "挑戰寶可夢聯盟嗎？"
+	para "今からポケモンリーグに"
+	line "ちょうせんするのか？"
 
-	para "我不會讓你"
-	line "得逞的。"
+	para "そうはさせないぜ。"
+	line "とめてやるぜ。"
 
-	para "我精心訓練的"
-	line "寶可夢會把你"
-	cont "打得落花流水。"
+	para "きたえあげた"
+	line "オレのポケモンで"
+	cont "こてんぱんにするぜ。"
 
 	para "<PLAYER>！"
-	line "我要向你挑戰！"
+	line "しょうぶだ！"
 	done
 
 PlateauRivalWinText:
 	text "……"
 
-	para "好吧……我輸了……"
+	para "…くそっ…負けたか…"
 	done
 
 PlateauRivalText2:
-	text "……可惡……"
-	line "我還是贏不了……"
+	text "……ちくしょう……"
+	line "まだかてないのか……"
 
-	para "我……我得再多"
-	line "為我的寶可夢"
-	cont "想想才行……"
+	para "オレ……もっと"
+	line "ポケモンのことを"
+	cont "かんがえないと……"
 
-	para "哼！你可別輸了！"
+	para "ふん！負けるなよ！"
 	done
 
 PlateauRivalLoseText:
 	text "……"
 
-	para "呼……"
-	line "只要和夥伴一起，"
+	para "ふう……"
+	line "なかまといっしょなら"
 
-	para "我一定能成為"
-	line "聯盟冠軍！"
+	para "きっと"
+	line "チャンピオンになれるぜ"
 	done
 
 TeleportGuyText1:
-	text "啊！你要去挑戰"
-	line "四天王了嗎？"
-	cont "你確定準備好了？"
+	text "おっ！してんのうに"
+	line "ちょうせんするのか？"
+	cont "じゅんびはいいのか？"
 
-	para "如果還想多鍛鍊"
-	line "一下的話，"
+	para "もっときたえたいなら"
+	line "いいことがあるぜ。"
 
-	para "我的凱西可以"
-	line "幫你喔。"
+	para "オレのケーシィが"
+	line "てつだうぞ。"
 
-	para "牠能用瞬間移動"
-	line "送你回家。"
+	para "テレポートで"
+	line "いえまでおくってやる。"
 
-	para "現在要回家嗎？"
+	para "いまからかえるかい？"
 	done
 
 TeleportGuyYesText:
-	text "好好好。"
-	line "在腦海裡想著"
-	cont "你的家吧……"
+	text "よしよし。"
+	line "いえのことを"
+	cont "おもいうかべろよ……"
 	done
 
 TeleportGuyNoText:
-	text "好好好。"
-	line "祝你好運囉！"
+	text "よしよし。"
+	line "がんばってこいよ！"
 	done
 
 AbraText:
-	text "凱西：凱……西……"
+	text "ケーシィ「ケ…シィ…"
 	done
 
 IndigoPlateauPokecenter1F_MapEvents:

@@ -163,238 +163,238 @@ SaffronGymG1GymGuideScript:
 
 
 TrainerSaffronGymG1BSeenText:
-	text "娜姿雖然"
-	line "比我年輕，"
-	cont "但我很尊敬她！"
+	text "ナツメは オレより"
+	line "としした だが"
+	cont "そんけい している！"
 	done
 
 TrainerSaffronGymG1BBeatenText:
-	text "還"
-	line "不夠好！"
+	text "まだ"
+	line "たりないか！"
 	done
 
 TrainerSaffronGymG1BAfterText:
-	text "實力相當的"
-	line "對戰中，意志"
-	cont "較強的一方會贏！"
-	para "想打倒娜姿的話，"
-	line "就專注在"
-	cont "勝利上吧！"
+	text "ちからが おなじなら"
+	line "いしの つよいほうが"
+	cont "かつ んだ！"
+	para "ナツメに かちたいなら"
+	line "しょうりに"
+	cont "しゅうちゅう しろ！"
 	done
 
 TrainerSaffronGymG1CSeenText:
-	text "看不見的力量"
-	line "讓你害怕嗎？"
+	text "みえない ちからが"
+	line "こわいか？"
 	done
 
 TrainerSaffronGymG1CBeatenText:
-	text "我完全"
-	line "沒預料到！"
+	text "まったく"
+	line "よそうがい だ！"
 	done
 
 TrainerSaffronGymG1CAfterText:
-	text "超能力寶可夢"
-	line "只怕蟲而已！"
+	text "エスパー ポケモンは"
+	line "むし だけ がにがて！"
 	done
 
 TrainerSaffronGymG1DSeenText:
-	text "寶可夢會變得"
-	line "跟訓練家很像。"
-	para "那你的寶可夢"
-	line "一定很強悍！"
+	text "ポケモンはトレーナーに"
+	line "にてくる ものだ。"
+	para "おまえの ポケモンも"
+	line "きっと強いんだろう！"
 	done
 
 TrainerSaffronGymG1DBeatenText:
-	text "我就"
-	line "知道！"
+	text "やっぱり"
+	line "な！"
 	done
 
 TrainerSaffronGymG1DAfterText:
-	text "我得教我的"
-	line "寶可夢更好的"
-	cont "招式才行！"
+	text "ポケモンに もっと"
+	line "いいわざを"
+	cont "おぼえさせ なくちゃ！"
 	done
 
 TrainerSaffronGymG1ESeenText:
-	text "你知道光靠"
-	line "力量是不夠的吧！"
+	text "ちからだけ では"
+	line "駄目だって分かるだろ！"
 	done
 
 TrainerSaffronGymG1EBeatenText:
-	text "我不敢"
-	line "相信！"
+	text "しんじ"
+	line "られない！"
 	done
 
 TrainerSaffronGymG1EAfterText:
-	text "娜姿剛剛才把"
-	line "隔壁的空手道"
-	cont "大王打得落花流水！"
+	text "ナツメは となりの"
+	line "カラテだいおう を"
+	cont "あっさり倒したんだ！"
 	done
 
 TrainerSaffronGymG1FSeenText:
-	text "你和我，"
-	line "我們的寶可夢"
-	cont "來決一勝負吧！"
+	text "おまえと オレの"
+	line "ポケモンで"
+	cont "しょうぶ しようぜ！"
 	done
 
 TrainerSaffronGymG1FBeatenText:
-	text "我果然"
-	line "輸了！"
+	text "やっぱり"
+	line "まけたか！"
 	done
 
 TrainerSaffronGymG1FAfterText:
-	text "我早就知道"
-	line "會發生這種事。"
+	text "こうなる と"
+	line "おもって いたよ。"
 	done
 
 TrainerSaffronGymG1GSeenText:
-	text "娜姿雖然年輕，"
-	line "但她是我們的"
-	cont "館主！"
-	para "你沒那麼容易"
-	line "見到她的！"
+	text "ナツメは わかいけど"
+	line "わしらの ジムの"
+	cont "リーダー なんじゃ！"
+	para "そう かんたんには"
+	line "あわせ られんぞ！"
 	done
 
 TrainerSaffronGymG1GBeatenText:
-	text "我失去"
-	line "專注力了！"
+	text "しゅうちゅうりょく が"
+	line "きれて しまった！"
 	done
 
 TrainerSaffronGymG1GAfterText:
-	text "金黃市以前"
-	line "有兩間道館。"
-	para "隔壁的格鬥道場"
-	line "被我們打敗後，"
-	cont "就失去了"
-	cont "道館的資格！"
+	text "ヤマブキシティ には"
+	line "ジムが 2つ あった。"
+	para "となりの どうじょうは"
+	line "わしらに まけて"
+	cont "ジムの しかくを"
+	cont "うしなった のさ！"
 	done
 
 TrainerSaffronGymG1HSeenText:
-	text "金黃市道館"
-	line "以超能力者"
-	cont "聞名！"
-	para "你想見娜姿吧！"
-	line "我看得出來！"
+	text "ヤマブキジムは"
+	line "ちょうのうりょく で"
+	cont "ゆうめい だ！"
+	para "ナツメに会いたいんだろ"
+	line "わかって いるぞ！"
 	done
 
 TrainerSaffronGymG1HBeatenText:
-	text "啊啊啊！"
+	text "ああっ！"
 	done
 
 TrainerSaffronGymG1HAfterText:
-	text "沒錯！我用"
-	line "心電感應"
-	cont "讀了你的心！"
+	text "そうよ！テレパシーで"
+	line "あなたの こころを"
+	cont "よんだ の！"
 	done
 
 SaffronGymG1SabrinaIntroText:
-	text "我早就預見了"
-	line "你的到來！"
-	para "我從小就有"
-	line "超能力。"
-	para "一開始我學會了"
-	line "用意念"
-	cont "把湯匙折彎。"
-	para "我不喜歡戰鬥，"
-	line "但如果你希望，"
-	cont "我就讓你見識"
-	cont "我的力量！"
+	text "あなたが くることは"
+	line "前から分かってたわ！"
+	para "私は小さい頃から"
+	line "超能力があったの。"
+	para "はじめに おぼえたのは"
+	line "ねんりきで スプーンを"
+	cont "まげる ことだったわ。"
+	para "戦うのは好きじゃない。"
+	line "でも のぞむなら"
+	cont "あたしの ちからを"
+	cont "みせて あげる！"
 	done
 
 SaffronGymG1SabrinaWinText:
-	text "我好震驚！"
-	line "但輸了就是輸了。"
-	para "我承認我"
-	line "不夠努力！"
-	para "你贏得了"
-	line "金色徽章！"
+	text "おどろいたわ！"
+	line "でも まけは まけね。"
+	para "努力が足りなかった"
+	line "と みとめるわ！"
+	para "ゴールドバッジ を"
+	line "てにいれた わよ！"
 	prompt
 
 SaffronGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "金色徽章！"
+	text "<PLAYER>は"
+	line "ゴールドバッジ入手！"
 	done
 
 SaffronGymG1BadgeInfoText:
-	text "有了金色徽章，"
-	line "等級７０以下的"
-	cont "寶可夢都會"
-	cont "聽你的話！"
-	para "更強的寶可夢"
-	line "會變得野性難馴，"
-	cont "在戰鬥中"
-	cont "不聽指揮！"
-	para "別把寶可夢"
-	line "練得太強就好！"
+	text "ゴールドバッジがあれば"
+	line "Lv70 いかの"
+	cont "ポケモンが いうことを"
+	cont "きくように なるわ！"
+	para "それより つよいと"
+	line "てにおえなく なって"
+	cont "たたかいで"
+	cont "言うことを聞かないわ！"
+	para "あまり つよく"
+	line "しすぎない ようにね！"
 	done
 
 SaffronGymG1TakeThisText:
-	text "請等一下，"
-	line "把這個招式學習器"
-	cont "也帶走吧！"
+	text "ちょっと まって"
+	line "この わざマシンも"
+	cont "もっていって！"
 	done
 
 SaffronGymG1TMExplanationText:
-	text "招式學習器４６"
-	line "是小偷！"
-	para "攻擊的同時"
-	line "可能會偷走對方"
-	cont "攜帶的道具！"
+	text "わざマシン46 は"
+	line "どろぼう よ！"
+	para "こうげき しながら"
+	line "あいての もちものを"
+	cont "うばうことが あるわ！"
 	done
 
 SaffronGymG1NoRoomText:
-	text "你的包包"
-	line "已經裝滿"
-	cont "其他道具了！"
+	text "もちものが"
+	line "ほかの どうぐで"
+	cont "いっぱい みたいね！"
 	done
 
 SaffronGymG1AfterText:
-	text "每個人都有"
-	line "超能力！"
-	para "只是大家"
-	line "都沒有察覺"
-	cont "而已！"
+	text "だれに でも"
+	line "超能力はあるわ。"
+	para "ただ みんな"
+	line "きづいて いない"
+	cont "だけ なのよ！"
 	done
 
 SaffronGymG1RematchAskText:
-	text "娜姿：我預見了"
-	line "這一刻。"
-	para "要再跟我"
-	line "對戰一次嗎？"
+	text "ナツメ：この ときを"
+	line "よち していたわ。"
+	para "もういちど あたしと"
+	line "しょうぶ する？"
 	done
 
 SaffronGymG1RematchAcceptText:
-	text "那就讓我看看"
-	line "你的未來吧。"
+	text "それじゃあ あなたの"
+	line "みらいを みせてね。"
 	done
 
 SaffronGymG1RematchWinText:
-	text "你的力量"
-	line "超越了我的預知……"
+	text "あなたの ちからは"
+	line "よちを こえていたわ…"
 	prompt
 
 SaffronGymG1RematchAfterText:
-	text "你的未來"
-	line "閃閃發光呢。"
+	text "あなたの みらいは"
+	line "かがやいて いるわね。"
 	done
 
 SaffronGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "娜姿的寶可夢"
-	line "用的是超能力，"
-	cont "不是蠻力！"
-	para "格鬥寶可夢"
-	line "怕超能力寶可夢！"
-	para "拳頭還沒"
-	line "揮出去，就被"
-	cont "打趴了！"
+	text "よう未来のチャンピオン"
+	para "ナツメの ポケモンは"
+	line "ちからじゃ なく"
+	cont "超能力だぜ！"
+	para "かくとう ポケモンは"
+	line "エスパーが にがてだ！"
+	para "パンチを だすまえに"
+	line "やられちまう ぞ！"
+	cont "きをつけろよ！"
 	done
 
 SaffronGymG1GuideWonText:
-	text "超能力啊……"
-	para "如果我也有，"
-	line "在拉霸機那裡"
-	cont "一定賺翻了！"
+	text "ちょうのうりょく か…"
+	para "オレにも あれば"
+	line "スロットで"
+	cont "おおもうけ だな！"
 	done
 SaffronGymGen1_MapEvents:
 	db 0, 0 ; filler

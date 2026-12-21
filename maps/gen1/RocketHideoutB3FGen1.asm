@@ -189,36 +189,36 @@ HideoutB3FSpinMove12:
 	step_end
 
 TrainerHideoutB3FRocket1SeenText:
-	text "少來妨礙"
-	line "火箭隊的事！"
+	text "ロケットだんの"
+	line "じゃまをするな！"
 	done
 
 TrainerHideoutB3FRocket1BeatenText:
-	text "唔！"
-	line "被打倒了！"
+	text "ぐっ！"
+	line "やられた！"
 	done
 
 TrainerHideoutB3FRocket1AfterText:
-	text "西爾佛檢視鏡？"
-	line "是老大偷來的"
-	cont "機器。就在這裡"
-	cont "某個地方。"
+	text "シルフスコープ？"
+	line "ボスがぬすんだ"
+	cont "きかいだ。このへんの"
+	cont "どこかにあるはず。"
 	done
 
 TrainerHideoutB3FRocket2SeenText:
-	text "樓上傳話說"
-	line "你要來了！"
+	text "うえの階からきみが"
+	line "くるってれんらくだ！"
 	done
 
 TrainerHideoutB3FRocket2BeatenText:
-	text "什麼？我輸了？"
-	line "不會吧！"
+	text "なんだと？まけた？"
+	line "そんなばかな！"
 	done
 
 TrainerHideoutB3FRocket2AfterText:
-	text "想走就走吧！"
-	line "不過要啟動電梯"
-	cont "需要升降機鑰匙！"
+	text "すきにすすめばいい！"
+	line "だがエレベーターには"
+	cont "カギがひつようだぞ！"
 	done
 RocketHideoutB3FGen1_MapEvents:
 	db 0, 0 ; filler

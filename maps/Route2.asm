@@ -86,62 +86,62 @@ Route2HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_2_HIDDEN_REVIVE
 
 BugCatcherRobSeenText:
-	text "我的蟲寶可夢很強"
-	line "做好輸的準備吧！"
+	text "むしポケモン つよいぞ"
+	line "まける かくご しろ！"
 	done
 
 BugCatcherRobBeatenText:
-	text "我被打敗了…"
+	text "まけた ぜ…"
 	done
 
 BugCatcherRobAfterBattleText:
-	text "我要去尋找更強的"
-	line "蟲寶可夢！"
+	text "もっと つよい"
+	line "むしを さがすぞ！"
 	done
 
 BugCatcherEdSeenText:
-	text "穿短褲走在草叢裡"
-	line "會不會被割傷"
-	cont "很多小傷口？"
+	text "たんパンで くさむらに"
+	line "はいると キズだらけ"
+	cont "に なるかな？"
 	done
 
 BugCatcherEdBeatenText:
-	text "好痛好痛好痛！"
+	text "いたた、いたた！"
 	done
 
 BugCatcherEdAfterBattleText:
-	text "洗澡的時候那些"
-	line "傷口會超刺痛的。"
+	text "おふろの ときに"
+	line "しみる んだよな。"
 	done
 
 BugCatcherDougSeenText:
-	text "為什麼女孩子都"
-	line "不喜歡蟲寶可夢？"
+	text "なんで おんなのこは"
+	line "むしが きらいなんだ？"
 	done
 
 BugCatcherDougBeatenText:
-	text "不行啦！"
+	text "ダメ だぁ！"
 	done
 
 BugCatcherDougAfterBattleText:
-	text "捏蟲寶可夢肚子的"
-	line "時候，軟綿綿的"
+	text "むしのおなか おすと"
+	line "ぷにぷに して"
 
-	para "好像絨毛玩偶喔。"
+	para "ぬいぐるみ みたいだ。"
 
-	para "我超喜歡那種"
-	line "觸感！"
+	para "あの さわりごこち"
+	line "だいすき なんだ！"
 	done
 
 Route2SignText:
-	text "2號道路"
+	text "2ばん どうろ"
 
-	para "常磐市 －"
-	line "深灰市"
+	para "トキワシティ －"
+	line "ニビシティ"
 	done
 
 Route2DiglettsCaveSignText:
-	text "地鼠洞穴"
+	text "ディグダのあな"
 	done
 
 Route2_MapEvents:

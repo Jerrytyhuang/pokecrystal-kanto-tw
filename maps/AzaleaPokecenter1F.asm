@@ -26,39 +26,39 @@ AzaleaPokecenter1FPokefanFScript:
 	jumptextfaceplayer AzaleaPokecenter1FPokefanFText
 
 AzaleaPokecenter1FGentlemanText:
-	text "你的寶可夢"
-	line "會秘傳招式嗎？"
-	para "就算寶可夢"
-	line "已經瀕死，"
-	cont "也能使用那些招式。"
+	text "ポケモンに"
+	line "ひでんワザを"
+	para "おぼえさせてる？"
+	line "ひんしの"
+	cont "ポケモンでも"
 	done
 
 AzaleaPokecenter1FUnusedText: ; unreferenced
-	text "把寶可夢存放在"
-	line "電腦裡的系統，"
-	cont "是一個叫"
-	cont "正輝的人發明的。"
-	para "正輝的電腦"
-	line "每個箱子能存放"
-	cont "20隻寶可夢。"
+	text "つかえるんだぞ。"
+	line "ポケモンをパソコンに"
+	cont "あずけるしくみを"
+	cont "つくったのは"
+	para "マサキさんってひと。"
+	line "マサキのパソコンは"
+	cont "１つのボックスに"
 	done
 
 AzaleaPokecenter1FFishingGuruText:
-	text "正輝的電腦"
-	line "每個箱子能存放"
-	cont "20隻寶可夢。"
+	text "２０ぴきあずけられる"
+	line "マサキのパソコンは"
+	cont "１つのボックスに"
 	done
 
 AzaleaPokecenter1FPokefanFText:
-	text "你知道球果嗎？"
-	para "把它剖開、挖空，"
-	line "再裝上特別的"
-	cont "機關，"
-	para "就能用來"
-	line "捕捉寶可夢了。"
-	para "在寶貝球發明"
-	line "之前，大家都是"
-	cont "用球果的。"
+	text "２０ぴきあずけられる"
+	para "ぼんぐりは"
+	line "しっているかい？"
+	cont "わってなかをくりぬき"
+	para "とくべつなしかけを"
+	line "つけると"
+	para "ポケモンがつかまる"
+	line "ボールになるんだ。"
+	cont "ボールができるまえは"
 	done
 
 AzaleaPokecenter1F_MapEvents:

@@ -25,51 +25,51 @@ SSAnneBowG1CooltrainerMScript:
 	jumptextfaceplayer SSAnneBowG1CooltrainerMScriptText
 
 TrainerSSAnneBowG1SailorASeenText:
-	text "嘿，夥伴！"
-	para "一起來跳支"
-	line "水手舞吧！"
+	text "やあ、あいぼう！"
+	para "ふなのりダンスを"
+	line "おどろうぜ！"
 	done
 
 TrainerSSAnneBowG1SailorABeatenText:
-	text "你真"
-	line "了不起！"
+	text "すごいな"
+	line "おまえ！"
 	done
 
 TrainerSSAnneBowG1SailorAAfterText:
-	text "你覺得寶可夢"
-	line "總共有幾種呢？"
+	text "ポケモンはぜんぶで"
+	line "なんしゅるいかな？"
 	done
 
 TrainerSSAnneBowG1SailorBSeenText:
-	text "喂！"
-	line "你暈船了嗎？"
+	text "おい！"
+	line "ふなよいか？"
 	done
 
 TrainerSSAnneBowG1SailorBBeatenText:
-	text "我只是"
-	line "一時大意！"
+	text "ちょっとゆだん"
+	line "しただけだ！"
 	done
 
 TrainerSSAnneBowG1SailorBAfterText:
-	text "我爸說寶可夢"
-	line "有100種。"
-	cont "我覺得應該更多。"
+	text "とうさんはポケモンは"
+	line "１００しゅるいだと。"
+	cont "もっといそうだけどな。"
 	done
 
 SSAnneBowG1SuperNerdScriptText:
-	text "派對結束了。"
-	line "這艘船很快就要"
-	cont "出航了。"
+	text "パーティはおわりだ。"
+	line "このふねももうすぐ"
+	cont "しゅっこうするよ。"
 	done
 
 SSAnneBowG1Sailor1ScriptText:
-	text "刷甲板"
-	line "可是很辛苦的！"
+	text "かんぱんそうじは"
+	line "たいへんなんだ！"
 	done
 
 SSAnneBowG1CooltrainerMScriptText:
-	text "嗚……好難受。"
-	para "我出來透透氣。"
+	text "うう……きもちわるい。"
+	para "そとでかぜにあたってる"
 	done
 SSAnneBowGen1_MapEvents:
 	db 0, 0 ; filler

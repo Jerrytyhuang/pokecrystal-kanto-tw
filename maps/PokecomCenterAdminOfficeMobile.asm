@@ -105,110 +105,110 @@ PokecomCenterAdminOfficeMobileComputer3:
 	jumptext PokecomCenterAdminOfficeMobileComputer3Text
 
 PokecomCenterAdminOfficeMobileScientist1Text:
-	text "寶可夢通訊中心與"
-	line "行動中心是為了"
-	cont "滿足大家和遠方、"
+	text "ポケセンとモバイルは"
+	line "とおくのひとや"
+	cont "しらないひととも"
 
-	para "甚至素昧平生的"
-	line "訓練家交換與對戰"
-	cont "的需求而建的。"
+	para "こうかんやたいせんが"
+	line "できるように"
+	cont "つくられたんだ。"
 	done
 
 PokecomCenterAdminOfficeMobileScientist2Text:
-	text "你第一次透過手機"
-	line "和別人連線時，"
-	cont "是不是很感動呢？"
+	text "はじめてケータイで"
+	line "つないだとき"
+	cont "かんどうしたかい？"
 
-	para "我第一次連線成功"
-	line "的時候，感動得"
-	cont "全身都在發抖呢！"
+	para "初めてつないだとき"
+	line "うれしくて"
+	cont "ふるえちゃったよ！"
 	done
 
 PokecomCenterAdminOfficeMobileScientist3Text:
-	text "多虧了無線通訊"
-	line "技術的進步，才能"
-	cont "蓋出這麼龐大的"
-	cont "設施呢。"
+	text "むせんつうしんの"
+	line "しんぽのおかげで"
+	cont "こんなに大きな"
+	cont "しせつができたんだ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text:
-	text "上面寫著行動"
-	line "適配器的使用場所"
-	cont "注意事項……"
+	text "モバイルアダプタを"
+	line "つかうときの"
+	cont "ちゅういがいっぱい……"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_PokeComClub:
-	text "每間寶可夢中心的"
-	line "樓上都有寶可夢"
-	cont "通訊俱樂部。"
+	text "ポケモンセンターの"
+	line "2かいには"
+	cont "クラブがあるよ。"
 
-	para "在那裡可以透過"
-	line "行動適配器，與"
-	cont "遠方的朋友對戰或"
-	cont "交換寶可夢。"
+	para "そこでは"
+	line "モバイルアダプタで"
+	cont "とおくのともだちと"
+	cont "あそべるんだ。"
 
-	para "連線時，對方必須"
-	line "使用與您相同種類"
-	cont "的行動適配器。"
+	para "あいてとおなじ"
+	line "しゅるいのアダプタが"
+	cont "ひつようだぞ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_MobileCenter:
-	text "若要使用交換角或"
-	line "閱讀寶可夢新聞，"
-	cont "需致電行動中心。"
+	text "トレードコーナーや"
+	line "ポケモンニュースは"
+	cont "モバイルにでんわだ。"
 
-	para "連線至行動中心前"
-	line "，必須先完成註冊"
-	cont "手續。"
+	para "つなぐまえに"
+	line "とうろくをすませて"
+	cont "おくんだよ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text:
-	text "上面寫著電話連線"
-	line "的使用注意事項……"
+	text "でんわせつぞくの"
+	line "ちゅういがかいてある…"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
-	text "請確認手機與行動"
-	line "適配器已妥善連接"
+	text "ケータイとアダプタを"
+	line "しっかりつないでね。"
 	cont "。"
 
-	para "請確認無線電話的"
-	line "訊號強度良好。"
+	para "でんぱのいいばしょで"
+	line "つかってね。"
 
-	para "連線過程中請勿"
-	line "觸碰或掛斷電話。"
+	para "つうしん中に"
+	line "きらないでね。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
-	text "伺服器忙碌時，"
-	line "可能無法登入。"
+	text "こみあっているときは"
+	line "つながりにくいかも。"
 
-	para "屆時請稍後再撥。"
+	para "少しおいてかけなおして"
 
-	para "若無法登入或不明"
-	line "白錯誤訊息的含義"
-	cont "，請洽詢客服中心"
-	cont "或參閱說明書。"
+	para "つながらないときは"
+	line "サポートへ"
+	cont "おといあわせいただくか"
+	cont "せつめいしょをみてね。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer3Text:
-	text "管理室收到了一封"
-	line "電子郵件，內容"
-	cont "寫著……"
+	text "かんりしつに"
+	line "メールがきている。"
+	cont "なかにかいてあるのは…"
 
 	para "<……> <……> <……>"
 
-	para "致寶可夢通訊中心"
-	line "全體工作人員……"
+	para "ポケセンのスタッフ"
+	line "みなさんへ……"
 
-	para "無線通訊讓全國的"
-	line "寶可夢訓練家得以"
-	cont "彼此交流。"
+	para "むせんでぜんこくの"
+	line "トレーナーが"
+	cont "つながりました。"
 
-	para "讓我們繼續努力，"
-	line "朝向全世界訓練家"
-	cont "無礙連線的那一天"
-	cont "邁進吧！"
+	para "これからもがんばり"
+	line "せかいじゅうのみんなが"
+	cont "つながるひを"
+	cont "めざしましょう！"
 
 	para "<……> <……> <……>"
 	done

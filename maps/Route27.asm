@@ -327,133 +327,133 @@ Route27FisherStepLeftOnceMovement:
 	step_end
 
 Route27FisherHeyText:
-	text "嘿！"
+	text "おーい！"
 	done
 
 Route27FisherText:
-	text "你是從關都那邊"
-	line "過來的吧？"
-	para "往西邊一直"
-	line "衝浪過去，"
-	cont "就是若葉鎮了。"
-	para "那裡就是"
-	line "城都地區的入口喔。"
+	text "カントーのほうから"
+	line "きたんだろう？"
+	para "にしへずっと"
+	line "なみのりしていけば"
+	cont "ワカバタウンだぜ。"
+	para "そこがジョウトの"
+	line "いりぐちだよ。"
 	done
 
 CooltrainermBlakeSeenText:
-	text "你看起來挺強的。"
-	line "跟我對戰吧！"
+	text "つよそうだな。"
+	line "しょうぶしようぜ！"
 	done
 
 CooltrainermBlakeBeatenText:
-	text "哇啊！"
+	text "うわあっ！"
 	done
 
 CooltrainermBlakeAfterBattleText:
-	text "只要克服這段"
-	line "艱苦的旅程，"
-	cont "真相就會揭曉！"
-	para "嘿嘿，抱歉，"
-	line "我只是想說句"
-	cont "帥氣的話。"
+	text "このきびしいたびを"
+	line "のりこえたとき"
+	cont "しんじつがみえる！"
+	para "へへ、ごめん。"
+	line "かっこいいことを"
+	cont "いいたかっただけさ。"
 	done
 
 CooltrainermBrianSeenText:
-	text "嗯？"
-	line "你很厲害吧？"
+	text "おや？"
+	line "きみつよいだろう？"
 	done
 
 CooltrainermBrianBeatenText:
-	text "果然如我所料！"
+	text "やっぱりな！"
 	done
 
 CooltrainermBrianAfterBattleText:
-	text "好的訓練家"
-	line "能認出其他"
-	cont "好的訓練家。"
+	text "いいトレーナーは"
+	line "いいトレーナーが"
+	cont "わかるものさ。"
 	done
 
 CooltrainerfReenaSeenText:
-	text "可別小看"
-	line "這一帶的"
-	cont "野生寶可夢喔。"
+	text "このあたりの"
+	line "やせいポケモンを"
+	cont "あまくみるなよ。"
 	done
 
 CooltrainerfReenaBeatenText:
-	text "哎呀！"
-	line "你太強了！"
+	text "おっと！"
+	line "つよすぎるわ！"
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "你雖然還是個孩子，"
-	line "但也一樣"
-	cont "不能小看呢。"
+	text "まだこどもだけど"
+	line "ゆだんできない"
+	cont "あいてね。"
 	done
 
 CooltrainerfMeganSeenText:
-	text "很少有人"
-	line "會來這裡呢。"
-	para "你是一個人"
-	line "在修行嗎？"
+	text "ここへくるひとは"
+	line "すくないんだ。"
+	para "ひとりでしゅぎょう"
+	line "してるのかい？"
 	done
 
 CooltrainerfMeganBeatenText:
-	text "哎呀！"
-	line "你真的很強！"
+	text "おやまあ！"
+	line "ほんとうにつよいな！"
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "我在研究寶可夢"
-	line "進化前與進化後"
-	cont "的差別。"
-	para "進化確實會讓"
-	line "寶可夢變強。"
-	para "不過進化後的型態"
-	line "學會招式的時間"
-	cont "也會比較晚。"
+	text "ポケモンのしんかまえと"
+	line "しんかごのちがいを"
+	cont "しらべてるんだ。"
+	para "しんかすればたしかに"
+	line "つよくなる。"
+	para "だけどわざをおぼえる"
+	line "のがおそくなる"
+	cont "こともあるんだよ。"
 	done
 
 PsychicGilbertSeenText:
-	text "什麼都別說！"
-	para "讓我猜猜"
-	line "你在想什麼。"
-	para "嗯嗯嗯嗯……"
-	para "我知道了！"
-	line "你在挑戰"
-	cont "寶可夢聯盟！"
+	text "なにもいうな！"
+	para "きみの考えを"
+	line "あててみせよう。"
+	para "うーん……"
+	para "わかったぞ！"
+	line "ポケモンリーグに"
+	cont "挑戦するんだろ！"
 	done
 
 PsychicGilbertBeatenText:
-	text "你太厲害了！"
+	text "すごいな！"
 	done
 
 PsychicGilbertAfterBattleText:
-	text "以你的實力，"
-	line "在聯盟一定能"
-	cont "有好表現。"
-	para "我的預感"
-	line "是這麼說的。"
+	text "きみのじつりょくなら"
+	line "リーグでもきっと"
+	cont "かつやくできるぜ。"
+	para "オレのかんが"
+	line "そういっているよ。"
 	done
 
 BirdKeeperJose2SeenText:
-	text "啾！啾！"
-	line "啾啾啾！"
+	text "ピヨ！ピヨ！"
+	line "ピヨピヨピヨ！"
 	done
 
 BirdKeeperJose2BeatenText:
-	text "啾！"
+	text "ピヨ！"
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "像我這樣的養鳥人，"
-	line "會模仿鳥叫聲"
-	cont "來指揮寶可夢。"
+	text "オレたちとりつかいは"
+	line "なきまねでポケモンに"
+	cont "しじをだすんだ。"
 	done
 
 TohjoFallsSignText:
-	text "都城瀑布"
-	para "連接關都與"
-	line "城都的地方"
+	text "トージョウのたき"
+	para "カントーとジョウトを"
+	line "つなぐばしょ"
 	done
 
 Route27_MapEvents:

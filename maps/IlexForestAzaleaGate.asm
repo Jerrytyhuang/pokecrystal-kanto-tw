@@ -14,15 +14,15 @@ IlexForestAzaleaGateGrannyScript:
 	jumptextfaceplayer IlexForestAzaleaGateGrannyText
 
 IlexForestAzaleaGateOfficerText:
-	text "櫟樹林很大，"
-	line "要小心！"
-	cont "別迷路了。"
+	text "ウバメのもりはひろい。"
+	line "きをつけてな！"
+	cont "まよわないように。"
 	done
 
 IlexForestAzaleaGateGrannyText:
-	text "這座森林有"
-	line "守護神在看守著。"
-	para "可別調皮搗蛋喔！"
+	text "このもりには"
+	line "かみさまがいるんだ。"
+	para "いたずらしちゃダメだぞ"
 	done
 
 IlexForestAzaleaGate_MapEvents:

@@ -104,115 +104,115 @@ RadioTower4FStudio2Sign:
 	jumptext RadioTower4FStudio2SignText
 
 RadioTower4FFisherText:
-	text "我在遺跡那裡聽廣播"
-	line "的時候，收到了一段"
-	cont "奇怪的廣播訊號。"
+	text "いせきでラジオきいたら"
+	line "へんなでんぱが"
+	cont "ながれてきたんだ。"
 	done
 
 RadioTower4FDJMaryText:
-	text "胡桃：為什麼？為什"
-	line "麼我得遭受這種對待"
+	text "クルミ：どうして？"
+	line "こんなめにあうの？"
 	cont "？"
-	para "喵喵，救救我！"
+	para "ニャース、たすけて！"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
-	text "胡桃：喔！你是我的"
-	line "小小救星！"
-	para "請收下這個作為我的"
-	line "謝禮好嗎？"
+	text "クルミ：おお！"
+	line "ちいさなすくいぬし！"
+	para "おれいにこれを"
+	line "うけとってくれる？"
 	done
 
 RadioTower4FDJMaryText_GivePinkBow:
-	text "胡桃：這很適合會使"
-	line "用一般屬性招式的寶"
-	cont "可夢喔。"
+	text "クルミ：ノーマルわざを"
+	line "つかうポケモンに"
+	cont "ぴったりよ。"
 	done
 
 RadioTower4FDJMaryText_After:
-	text "胡桃：記得在「大木"
-	line "博士的寶可夢講座」"
-	cont "收聽我的節目喔。"
+	text "クルミ：オーキドの"
+	line "ポケモンこうざも"
+	cont "きいてね！"
 	done
 
 RadioTowerMeowthText:
-	text "喵喵：喵……"
+	text "ニャース：ニャア……"
 	done
 
 GruntM10SeenText:
-	text "你打算去救局長嗎？"
-	para "那是不可能的，因為"
-	line "我會打倒你！"
+	text "局長をたすける？"
+	para "むりだね、オレが"
+	line "たおしてやる！"
 	done
 
 GruntM10BeatenText:
-	text "不！難以置信！"
+	text "うそだ！しんじられない"
 	done
 
 GruntM10AfterBattleText:
-	text "我不敢相信！我居然"
-	line "被打敗了！"
+	text "しんじられない！"
+	line "オレがまけるなんて！"
 	done
 
 Executivem2SeenText:
-	text "站住！我可是人稱「"
-	line "火箭隊的要塞」！"
-	para "休想再往前走一步！"
+	text "とまれ！オレさまこそ"
+	line "ロケット団のとりでだ！"
+	para "いっぽもとおさん！"
 	done
 
 Executivem2BeatenText:
-	text "要塞陷落了！"
+	text "とりでがおちた！"
 	done
 
 Executivem2AfterBattleText:
-	text "你贏得了我的敬意，"
-	line "所以我給你一個忠告"
+	text "みとめてやるから"
+	line "ひとつ忠告だ。"
 	cont "。"
-	para "現在還不算太遲，趁"
-	line "早回頭吧。"
+	para "いまのうちに"
+	line "ひきかえせ。"
 	done
 
 GruntF4SeenText:
-	text "我覺得寶可夢可不可"
-	line "愛？"
-	para "等我的寶可夢打贏你"
-	line "的以後，我就會覺得"
-	cont "牠們很可愛了！"
+	text "ポケモンがかわいいか"
+	line "だって？"
+	para "きみにかったら"
+	line "かわいいとおもって"
+	cont "あげるわ！"
 	done
 
 GruntF4BeatenText:
-	text "哎呀，真是太沒用了"
+	text "あーあ、やくたたず！"
 	line "！"
 	done
 
 GruntF4AfterBattleText:
-	text "我最愛漂亮的自己了"
-	line "！誰管寶可夢啊？"
+	text "一番すきなのは自分！"
+	line "ポケモンなんてしらん！"
 	done
 
 ScientistRichSeenText:
-	text "真是太完美了，這座"
-	line "廣播塔將實現我們的"
-	cont "宏大計畫。"
+	text "かんぺきだ、このとうで"
+	line "わたしたちのけいかくが"
+	cont "じつげんする。"
 	done
 
 ScientistRichBeatenText:
-	text "嗯……"
-	para "再完美的計畫也總會"
-	line "有阻礙呢。"
+	text "うむ……"
+	para "どんなけいかくにも"
+	line "じゃまはあるものね。"
 	done
 
 ScientistRichAfterBattleText:
-	text "你真的以為自己阻止"
-	line "得了火箭隊嗎？"
+	text "ロケット団をとめられる"
+	line "とでもおもってるの？"
 	done
 
 RadioTower4FProductionSignText:
-	text "4樓 製作部"
+	text "4かい　せいさくぶ"
 	done
 
 RadioTower4FStudio2SignText:
-	text "4樓 第2攝影棚"
+	text "4かい　だい2スタジオ"
 	done
 
 RadioTower4F_MapEvents:

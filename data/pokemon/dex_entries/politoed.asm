@@ -1,10 +1,10 @@
-	db "青蛙@" ; species name
+	db "かえる@" ; species name
 	dw 11, 339 ; height (dm), weight (hg)
 
-	db   "當牠鼓起喉嚨、"
-	next "大聲地呱呱唱起"
-	next "曲調的時候，"
+	db   "喉を大きく膨らませて"
+	next "大きな声で歌い出すと"
+	next "近くにいたニョロモや"
 
-	page "附近的蚊香蝌蚪和"
-	next "蚊香君就會立刻"
-	next "紛紛聚集過來。@"
+	page "ニョロゾたちが"
+	next "次々と周りに"
+	next "集まってくる。@"

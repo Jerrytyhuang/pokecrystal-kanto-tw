@@ -52,101 +52,101 @@ SSAnne1FG1TM08:
 	itemball TM_CONFUSION
 
 TrainerSSAnne1FG1GentlemanASeenText:
-	text "我總是一個人旅行！"
-	para "寶可夢是我唯一的朋"
-	line "友！"
+	text "わしはいつも一人旅！"
+	para "ポケモンだけが　わしの"
+	line "ともだちじゃ！"
 	done
 
 TrainerSSAnne1FG1GentlemanABeatenText:
-	text "唉呀，"
-	line "我的朋友們……"
+	text "おおっ、"
+	line "わしの　ともだちが……"
 	done
 
 TrainerSSAnne1FG1GentlemanAAfterText:
-	text "要好好對待朋友喔！"
+	text "友達はだいじにせよ！"
 	done
 
 TrainerSSAnne1FG1GentlemanBSeenText:
-	text "你這小鬼！"
-	line "竟敢闖進來！"
+	text "こぞう！"
+	line "かってに　はいるな！"
 	done
 
 TrainerSSAnne1FG1GentlemanBBeatenText:
-	text "哼！"
-	line "真是沒禮貌的小孩！"
+	text "ふんっ！"
+	line "しつけがなってない子だ"
 	done
 
 TrainerSSAnne1FG1GentlemanBAfterText:
-	text "我想一個人靜一靜！"
-	line "出去！"
+	text "ひとりに　してほしい！"
+	line "でていけ！"
 	done
 
 TrainerSSAnne1FG1YoungsterSeenText:
-	text "我最愛寶可夢了！"
-	line "你呢？"
+	text "ポケモンが　だいすき！"
+	line "あなたは？"
 	done
 
 TrainerSSAnne1FG1YoungsterBeatenText:
-	text "哇！"
-	line "你好厲害！"
+	text "わあ！"
+	line "すっごいのね！"
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "我們當朋友吧，好嗎"
+	text "ともだちに　ならない？"
 	line "？"
-	para "這樣就能交換寶可夢"
-	line "了！"
+	para "それでポケモン交換"
+	line "できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
-	text "這些寶可夢是我"
-	line "從世界各地收集來的"
+	text "せかいじゅうから"
+	line "あつめたポケモンだぞ！"
 	cont "！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
-	text "不會吧！"
-	line "我可是環遊世界"
-	cont "才找到牠們的！"
+	text "うそだろ！"
+	line "せかいを　まわって"
+	cont "あつめたんだぞ！"
 	done
 
 TrainerSSAnne1FG1LassAfterText:
-	text "你傷害了我那些"
-	line "見過世面的寶可夢！"
-	para "快帶牠們去"
-	line "寶可夢中心治療！"
+	text "世界をしるポケモンを"
+	line "きずつけたな！"
+	para "ポケモンセンターで"
+	line "なおしてやって　くれ！"
 	done
 
 SSAnne1FG1Girl1ScriptText:
-	text "服務生，"
-	line "請給我一份櫻桃派！"
+	text "ウェイターさん、"
+	line "チェリーパイをひとつ！"
 	done
 
 SSAnne1FG1ManScriptText:
-	text "搭郵輪真是"
-	line "既優雅又舒適！"
+	text "ふねの　たびは"
+	line "ゆうがでいいですわね！"
 	done
 
 SSAnne1FG1LittleGirlScriptText:
-	text "我去哪裡"
-	line "都會帶著胖可丁！"
+	text "どこへ　いくにも"
+	line "プクリンといっしょよ！"
 	done
 
 SSAnne1FG1Girl2ScriptText:
-	text "我們正在搭船"
-	line "環遊世界。"
+	text "ふねで　せかいを"
+	line "たびして　いるのよ。"
 	done
 
 SSAnne1FG1AgentScriptText:
-	text "噓！我是"
-	line "國際刑警！"
-	para "我正在追查"
-	line "火箭隊的行蹤！"
+	text "しっ！　わたくしは"
+	line "こくさいけいさつ　だ！"
+	para "ロケット団を"
+	line "おうて　いるのだ！"
 	done
 
 SSAnne1FG1WigglytuffText:
-	text "胖可丁：噗噗"
-	line "噗嚕～！"
+	text "プクリン：プップ"
+	line "プルーッ！"
 	done
 SSAnne1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

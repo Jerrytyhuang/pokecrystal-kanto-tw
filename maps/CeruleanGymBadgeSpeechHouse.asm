@@ -10,8 +10,8 @@ CeruleanGymBadgeSpeechHousePokefanMScript:
 	jumptextfaceplayer CeruleanGymBadgeSpeechHousePokefanMText
 
 CeruleanGymBadgeSpeechHousePokefanMText:
-	text "你正在收集"
-	line "關都道館徽章嗎？"
+	text "カントーのジムバッジ"
+	line "を集めているのかい？"
 	done
 
 CeruleanGymBadgeSpeechHouse_MapEvents:

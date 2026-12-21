@@ -21,23 +21,23 @@ OlivineMartLassScript:
 	jumptextfaceplayer OlivineMartLassText
 
 OlivineMartCooltrainerFText:
-	text "你的寶可夢已經"
-	line "學會載人渡水的"
-	cont "招式了嗎？"
+	text "海を渡る技を覚えた"
+	line "ポケモンはもう"
+	cont "持っているかい？"
 	done
 
 OlivineMartLassText:
-	text "我的巴大蝶是海外"
-	line "的男朋友送來的。"
+	text "このバタフリーは"
+	line "海外の彼氏からもらっ"
 
-	para "牠還帶著他寫給"
-	line "我的信呢。"
+	para "たの。"
+	line "手紙も持ってたのよ。"
 
-	para "想知道裡面寫了"
-	line "什麼嗎？"
+	para "何て書いてあったか"
+	line "知りたい？"
 
-	para "讓我想想……不行！"
-	line "這是秘密！"
+	para "うーん……ダメ！"
+	line "ヒミツよ！"
 	done
 
 OlivineMart_MapEvents:

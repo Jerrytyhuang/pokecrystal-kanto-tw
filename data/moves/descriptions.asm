@@ -268,1005 +268,1005 @@ Move00Description:
 	db "?@"
 
 PoundDescription:
-	db   "用前腳或尾巴"
-	next "拍打對手。@"
+	db   "前足やしっぽで"
+	next "相手をたたく。@"
 
 KarateChopDescription:
-	db   "容易擊中"
-	next "要害。@"
+	db   "急所に"
+	next "当たりやすい。@"
 
 DoubleslapDescription:
-	db   "連續拍打"
-	next "2到5次。@"
+	db   "連続で"
+	next "２〜５回たたく。@"
 
 CometPunchDescription:
-	db   "連續出拳"
-	next "2到5次。@"
+	db   "連続で"
+	next "２〜５回なぐる。@"
 
 MegaPunchDescription:
-	db   "用盡全力"
-	next "揮出重拳。@"
+	db   "力をこめて"
+	next "相手をなぐる。@"
 
 PayDayDescription:
-	db   "丟出錢幣攻擊，"
-	next "戰後可撿回。@"
+	db   "小判を投げる。"
+	next "後で拾える。@"
 
 FirePunchDescription:
-	db   "火焰拳頭。"
-	next "有時會灼傷。@"
+	db   "炎のパンチ。"
+	next "ときどきやけどにする。@"
 
 IcePunchDescription:
-	db   "冰凍拳頭。"
-	next "有時會冰凍。@"
+	db   "冷凍のパンチ。"
+	next "ときどきこおりにする。@"
 
 ThunderpunchDescription:
-	db   "帶電的拳頭。"
-	next "有時會麻痺。@"
+	db   "電気のパンチ。"
+	next "ときどきまひにする。@"
 
 ScratchDescription:
-	db   "用尖銳的爪子"
-	next "抓對手。@"
+	db   "鋭いツメで"
+	next "相手をひっかく。@"
 
 VicegripDescription:
-	db   "用強力的鉗子"
-	next "夾住對手。@"
+	db   "強いハサミで"
+	next "相手をはさむ。@"
 
 GuillotineDescription:
-	db   "用鉗子夾擊，"
-	next "一擊必殺。@"
+	db   "ハサミで断つ。"
+	next "一撃ひっさつ。@"
 
 RazorWindDescription:
-	db   "第1回合蓄力，"
-	next "第2回合攻擊。@"
+	db   "１ターン目でため"
+	next "２ターン目で攻撃。@"
 
 SwordsDanceDescription:
-	db   "跳起戰舞，"
-	next "大幅提高攻擊。@"
+	db   "戦いのまいを踊り"
+	next "攻撃をぐーんと上昇。@"
 
 CutDescription:
-	db   "用爪子或鐮刀"
-	next "切斬對手。@"
+	db   "ツメやカマで"
+	next "相手を切りさく。@"
 
 GustDescription:
-	db   "掀起強風"
-	next "攻擊對手。@"
+	db   "強い風をおこして"
+	next "相手を攻撃する。@"
 
 WingAttackDescription:
-	db   "張開翅膀"
-	next "撞擊對手。@"
+	db   "つばさを広げて"
+	next "相手を打つ。@"
 
 WhirlwindDescription:
-	db   "把對手吹走，"
-	next "結束戰鬥。@"
+	db   "相手をふきとばし"
+	next "戦闘を終わらせる。@"
 
 FlyDescription:
-	db   "第1回合飛起，"
-	next "第2回合攻擊。@"
+	db   "１ターン目で飛び"
+	next "２ターン目で攻撃。@"
 
 BindDescription:
-	db   "綁住對手"
-	next "2到5回合。@"
+	db   "相手を"
+	next "２〜５回しばる。@"
 
 SlamDescription:
-	db   "用尾巴或藤蔓"
-	next "摔打對手。@"
+	db   "しっぽやツルで"
+	next "たたきつける。@"
 
 VineWhipDescription:
-	db   "用細長的藤蔓"
-	next "抽打對手。@"
+	db   "細長いツルで"
+	next "相手をむち打つ。@"
 
 StompDescription:
-	db   "踩踏攻擊。"
-	next "有時會畏縮。@"
+	db   "ふみつけ攻撃。"
+	next "ときどきひるませる。@"
 
 DoubleKickDescription:
-	db   "用雙腳"
-	next "連踢2次。@"
+	db   "両足で２回"
+	next "連続でける。@"
 
 MegaKickDescription:
-	db   "用盡全力"
-	next "踢出重腳。@"
+	db   "力をこめて"
+	next "相手をけりつける。@"
 
 JumpKickDescription:
-	db   "沒踢中時"
-	next "自己會受傷。@"
+	db   "外れると自分が"
+	next "ダメージを受ける。@"
 
 RollingKickDescription:
-	db   "高速旋轉"
-	next "踢擊對手。@"
+	db   "高速で回転して"
+	next "相手をけり上げる。@"
 
 SandAttackDescription:
-	db   "向臉上撒沙，"
-	next "降低命中率。@"
+	db   "顔に砂をかけて"
+	next "命中を下げる。@"
 
 HeadbuttDescription:
-	db   "用頭撞擊。"
-	next "有時會畏縮。@"
+	db   "頭突きで攻撃。"
+	next "ときどきひるませる。@"
 
 HornAttackDescription:
-	db   "用尖角"
-	next "刺向對手。@"
+	db   "鋭いツノで"
+	next "相手をつきさす。@"
 
 FuryAttackDescription:
-	db   "用角或嘴"
-	next "連刺2到5次。@"
+	db   "ツノや嘴で連続"
+	next "２〜５回つく。@"
 
 HornDrillDescription:
-	db   "用角鑽擊，"
-	next "一擊必殺。@"
+	db   "ツノでえぐる。"
+	next "一撃ひっさつ。@"
 
 TackleDescription:
-	db   "用整個身體"
-	next "撞向對手。@"
+	db   "体全体で"
+	next "ぶつかっていく。@"
 
 BodySlamDescription:
-	db   "用身體壓住。"
-	next "有時會麻痺。@"
+	db   "体でのしかかる。"
+	next "ときどきまひにする。@"
 
 WrapDescription:
-	db   "纏住對手"
-	next "2到5回合。@"
+	db   "相手にまきつき"
+	next "２〜５回攻撃する。@"
 
 TakeDownDescription:
-	db   "猛烈衝撞，"
-	next "自己也會受傷。@"
+	db   "はげしくぶつかり"
+	next "自分も傷つく。@"
 
 ThrashDescription:
-	db   "亂打2到3回合，"
-	next "之後會混亂。@"
+	db   "２〜３回あばれ"
+	next "後で混乱する。@"
 
 DoubleEdgeDescription:
-	db   "捨身衝撞，"
-	next "自己也會受傷。@"
+	db   "すてみの突撃。"
+	next "自分も傷つく。@"
 
 TailWhipDescription:
-	db   "搖尾巴，"
-	next "降低對手防禦。@"
+	db   "しっぽをふって"
+	next "防御を下げる。@"
 
 PoisonStingDescription:
-	db   "用毒針刺。"
-	next "有時會中毒。@"
+	db   "毒ばりでさす。"
+	next "ときどきどくにする。@"
 
 TwineedleDescription:
-	db   "用2根毒針"
-	next "連刺2次。@"
+	db   "２本の毒ばりで"
+	next "２回連続でさす。@"
 
 PinMissileDescription:
-	db   "射出尖針，"
-	next "連刺2到5次。@"
+	db   "鋭い針を連続"
+	next "２〜５回とばす。@"
 
 LeerDescription:
-	db   "用銳利目光"
-	next "降低對手防禦。@"
+	db   "鋭い目つきで"
+	next "防御を下げる。@"
 
 BiteDescription:
-	db   "用牙齒咬。"
-	next "有時會畏縮。@"
+	db   "歯でかみつく。"
+	next "ときどきひるませる。@"
 
 GrowlDescription:
-	db   "可愛地叫，"
-	next "降低對手攻擊。@"
+	db   "かわいく鳴いて"
+	next "攻撃を下げる。@"
 
 RoarDescription:
-	db   "嚇跑野生的"
-	next "寶可夢。@"
+	db   "ほえて野生の"
+	next "ポケモンを追いはらう@"
 
 SingDescription:
-	db   "唱歌讓對手"
-	next "睡著。@"
+	db   "歌を聞かせて"
+	next "相手をねむらせる。@"
 
 SupersonicDescription:
-	db   "發出超音波，"
-	next "讓對手混亂。@"
+	db   "超音波を出して"
+	next "相手を混乱させる。@"
 
 SonicboomDescription:
-	db   "必定造成"
-	next "20點傷害。@"
+	db   "必ず２０の"
+	next "ダメージを与える。@"
 
 DisableDescription:
-	db   "封住對手"
-	next "剛用過的招式。@"
+	db   "相手の直前の"
+	next "技をふうじる。@"
 
 AcidDescription:
-	db   "噴灑溶解液。"
-	next "有時降低防禦。@"
+	db   "ようかいえき。"
+	next "ときどき防御を下げる。@"
 
 EmberDescription:
-	db   "小小的火焰。"
-	next "有時會灼傷。@"
+	db   "小さな炎を吐く。"
+	next "ときどきやけどにする。@"
 
 FlamethrowerDescription:
-	db   "猛烈的火焰。"
-	next "有時會灼傷。@"
+	db   "激しい炎を吐く。"
+	next "ときどきやけどにする。@"
 
 MistDescription:
-	db   "用白霧防止"
-	next "能力被降低。@"
+	db   "白い霧で能力を"
+	next "下げられなくする。@"
 
 WaterGunDescription:
-	db   "噴出水柱"
-	next "攻擊對手。@"
+	db   "水のたまを撃って"
+	next "相手を攻撃する。@"
 
 HydroPumpDescription:
-	db   "用強力水柱"
-	next "攻擊對手。@"
+	db   "強い水の流れで"
+	next "相手を攻撃する。@"
 
 SurfDescription:
-	db   "掀起大浪"
-	next "攻擊對手。@"
+	db   "大きな波をおこし"
+	next "相手を攻撃する。@"
 
 IceBeamDescription:
-	db   "冰凍光束。"
-	next "有時會冰凍。@"
+	db   "冷凍ビーム。"
+	next "ときどきこおりにする。@"
 
 BlizzardDescription:
-	db   "猛烈的暴風雪。"
-	next "有時會冰凍。@"
+	db   "激しい吹雪。"
+	next "ときどきこおりにする。@"
 
 PsybeamDescription:
-	db   "奇妙的光線。"
-	next "有時會混亂。@"
+	db   "奇妙な光線。"
+	next "ときどき混乱させる。@"
 
 BubblebeamDescription:
-	db   "噴出泡沫。"
-	next "有時降低速度。@"
+	db   "あわを吹き出す。"
+	next "ときどき素早さ下げ。@"
 
 AuroraBeamDescription:
-	db   "彩虹色光束。"
-	next "有時降低攻擊。@"
+	db   "虹色の光線。"
+	next "ときどき攻撃を下げる。@"
 
 HyperBeamDescription:
-	db   "強力攻擊，"
-	next "下回合需休息。@"
+	db   "強力な攻撃だが"
+	next "次のターン休む。@"
 
 PeckDescription:
-	db   "用嘴喙"
-	next "啄對手。@"
+	db   "くちばしで"
+	next "相手をつつく。@"
 
 DrillPeckDescription:
-	db   "旋轉身體"
-	next "用嘴喙刺擊。@"
+	db   "体を回転して"
+	next "嘴でつきさす。@"
 
 SubmissionDescription:
-	db   "捨身摔投，"
-	next "自己也會受傷。@"
+	db   "すてみの投げ技。"
+	next "自分も傷つく。@"
 
 LowKickDescription:
-	db   "踢對手腳下。"
-	next "有時會畏縮。@"
+	db   "足もとをける。"
+	next "ときどきひるませる。@"
 
 CounterDescription:
-	db   "將物理攻擊"
-	next "加倍奉還。@"
+	db   "物理攻撃を"
+	next "倍にして返す。@"
 
 SeismicTossDescription:
-	db   "傷害與"
-	next "自己等級相同。@"
+	db   "自分のレベルと"
+	next "同じダメージ。@"
 
 StrengthDescription:
-	db   "用盡全力"
-	next "毆打對手。@"
+	db   "力をこめて"
+	next "相手をなぐりつける。@"
 
 AbsorbDescription:
-	db   "吸取對手，"
-	next "回復傷害一半。@"
+	db   "ＨＰを吸いとる。"
+	next "半分回復する。@"
 
 MegaDrainDescription:
-	db   "吸取對手，"
-	next "回復傷害一半。@"
+	db   "ＨＰを吸いとる。"
+	next "半分回復する。@"
 
 LeechSeedDescription:
-	db   "種下種子，"
-	next "每回合吸取ＨＰ。@"
+	db   "タネを植えつけ"
+	next "毎ターンＨＰ吸収。@"
 
 GrowthDescription:
-	db   "讓身體長大，"
-	next "提高特攻。@"
+	db   "体を成長させて"
+	next "特攻を上げる。@"
 
 RazorLeafDescription:
-	db   "飛出葉片。"
-	next "容易擊中要害。@"
+	db   "葉をとばす。"
+	next "急所に当たりやすい。@"
 
 SolarbeamDescription:
-	db   "第1回合吸光，"
-	next "第2回合攻擊。@"
+	db   "１ターンで光吸収"
+	next "２ターン目で攻撃。@"
 
 PoisonpowderDescription:
-	db   "撒出毒粉，"
-	next "讓對手中毒。@"
+	db   "毒の粉をまいて"
+	next "どくにする。@"
 
 StunSporeDescription:
-	db   "撒出麻痺粉，"
-	next "讓對手麻痺。@"
+	db   "しびれ粉をまき"
+	next "まひにする。@"
 
 SleepPowderDescription:
-	db   "撒出催眠粉，"
-	next "讓對手睡著。@"
+	db   "ねむり粉をまき"
+	next "ねむらせる。@"
 
 PetalDanceDescription:
-	db   "亂舞2到3回合，"
-	next "之後會混亂。@"
+	db   "２〜３回まい"
+	next "後で混乱する。@"
 
 StringShotDescription:
-	db   "吐絲纏住，"
-	next "降低對手速度。@"
+	db   "糸をまきつけ"
+	next "素早さを下げる。@"
 
 DragonRageDescription:
-	db   "必定造成"
-	next "40點傷害。@"
+	db   "必ず４０の"
+	next "ダメージを与える。@"
 
 FireSpinDescription:
-	db   "用火焰困住"
-	next "對手2到5回合。@"
+	db   "炎のうずの中に"
+	next "２〜５回とじこめる@"
 
 ThundershockDescription:
-	db   "電擊對手。"
-	next "有時會麻痺。@"
+	db   "電気ショック。"
+	next "ときどきまひにする。@"
 
 ThunderboltDescription:
-	db   "強力電擊。"
-	next "有時會麻痺。@"
+	db   "強力な電撃。"
+	next "ときどきまひにする。@"
 
 ThunderWaveDescription:
-	db   "微弱電擊，"
-	next "讓對手麻痺。@"
+	db   "弱い電撃で"
+	next "相手をまひにする。@"
 
 ThunderDescription:
-	db   "落下雷電。"
-	next "有時會麻痺。@"
+	db   "雷を落とす。"
+	next "ときどきまひにする。@"
 
 RockThrowDescription:
-	db   "丟出岩石"
-	next "攻擊對手。@"
+	db   "岩を落として"
+	next "相手を攻撃する。@"
 
 EarthquakeDescription:
-	db   "引發地震。"
-	next "打不到飛行。@"
+	db   "地震をおこす。"
+	next "飛行には当たらぬ。@"
 
 FissureDescription:
-	db   "讓對手掉進"
-	next "裂縫一擊必殺。@"
+	db   "割れ目に落とし"
+	next "一撃ひっさつ。@"
 
 DigDescription:
-	db   "第1回合鑽地，"
-	next "第2回合攻擊。@"
+	db   "１ターンで穴掘り"
+	next "２ターン目で攻撃。@"
 
 ToxicDescription:
-	db   "讓對手中劇毒，"
-	next "傷害逐漸增加。@"
+	db   "もうどくにして"
+	next "ダメージが増える。@"
 
 ConfusionDescription:
-	db   "念力攻擊。"
-	next "有時會混亂。@"
+	db   "念力攻撃。"
+	next "ときどき混乱させる。@"
 
 PsychicMDescription:
-	db   "強力念力。"
-	next "有時降低特防。@"
+	db   "強力な念力。"
+	next "ときどき特防を下げる。@"
 
 HypnosisDescription:
-	db   "催眠術，"
-	next "讓對手睡著。@"
+	db   "さいみんじゅつで"
+	next "相手をねむらせる。@"
 
 MeditateDescription:
-	db   "喚醒潛力，"
-	next "提高攻擊。@"
+	db   "力をひきだし"
+	next "攻撃を上げる。@"
 
 AgilityDescription:
-	db   "放鬆身體，"
-	next "大幅提高速度。@"
+	db   "体を軽くして"
+	next "素早さぐーんと上昇@"
 
 QuickAttackDescription:
-	db   "以極快速度"
-	next "搶先攻擊。@"
+	db   "すごい速さで"
+	next "必ず先制攻撃。@"
 
 RageDescription:
-	db   "受到攻擊時"
-	next "攻擊會提高。@"
+	db   "攻撃をうけると"
+	next "攻撃が上がる。@"
 
 TeleportDescription:
-	db   "從野生寶可夢"
-	next "身邊逃走。@"
+	db   "野生ポケモンから"
+	next "にげられる。@"
 
 NightShadeDescription:
-	db   "傷害與"
-	next "自己等級相同。@"
+	db   "自分のレベルと"
+	next "同じダメージ。@"
 
 MimicDescription:
-	db   "模仿對手"
-	next "用過的招式。@"
+	db   "相手が使った"
+	next "技をまねる。@"
 
 ScreechDescription:
-	db   "刺耳的叫聲，"
-	next "大幅降低防禦。@"
+	db   "いやなおとで"
+	next "防御ぐーんと下降。@"
 
 DoubleTeamDescription:
-	db   "製造分身，"
-	next "提高閃避率。@"
+	db   "分身をつくり"
+	next "回避率を上げる。@"
 
 RecoverDescription:
-	db   "回復最大ＨＰ"
-	next "的一半。@"
+	db   "最大ＨＰの"
+	next "半分を回復する。@"
 
 HardenDescription:
-	db   "讓身體變硬，"
-	next "提高防禦。@"
+	db   "体をかたくして"
+	next "防御を上げる。@"
 
 MinimizeDescription:
-	db   "讓身體變小，"
-	next "提高閃避率。@"
+	db   "体を小さくして"
+	next "回避率を上げる。@"
 
 SmokescreenDescription:
-	db   "噴出煙霧，"
-	next "降低命中率。@"
+	db   "煙を出して"
+	next "命中率を下げる。@"
 
 ConfuseRayDescription:
-	db   "用奇怪的光"
-	next "讓對手混亂。@"
+	db   "怪しい光で"
+	next "相手を混乱させる。@"
 
 WithdrawDescription:
-	db   "縮進殼裡，"
-	next "提高防禦。@"
+	db   "カラにこもり"
+	next "防御を上げる。@"
 
 DefenseCurlDescription:
-	db   "縮起身體，"
-	next "提高防禦。@"
+	db   "体を丸くして"
+	next "防御を上げる。@"
 
 BarrierDescription:
-	db   "製造屏障，"
-	next "大幅提高防禦。@"
+	db   "バリアーをはって"
+	next "防御ぐーんと上昇。@"
 
 LightScreenDescription:
-	db   "製造光牆，"
-	next "提高特防。@"
+	db   "光のカベをはり"
+	next "特防を上げる。@"
 
 HazeDescription:
-	db   "讓所有能力"
-	next "變化復原。@"
+	db   "すべての能力の"
+	next "変化をもどす。@"
 
 ReflectDescription:
-	db   "製造反射壁，"
-	next "提高防禦。@"
+	db   "リフレクターで"
+	next "防御を上げる。@"
 
 FocusEnergyDescription:
-	db   "集中精神，"
-	next "容易擊中要害。@"
+	db   "気合をためて"
+	next "急所に当たりやすい@"
 
 BideDescription:
-	db   "忍耐2到3回合，"
-	next "加倍奉還。@"
+	db   "２〜３回耐えて"
+	next "倍にして返す。@"
 
 MetronomeDescription:
-	db   "隨機使出"
-	next "任何招式。@"
+	db   "どんな技が出るか"
+	next "わからない。@"
 
 MirrorMoveDescription:
-	db   "使出對手"
-	next "剛用過的招式。@"
+	db   "相手の使った技を"
+	next "まねして出す。@"
 
 SelfdestructDescription:
-	db   "強力攻擊，"
-	next "自己會倒下。@"
+	db   "強力な攻撃だが"
+	next "自分が倒れる。@"
 
 EggBombDescription:
-	db   "丟出蛋"
-	next "攻擊對手。@"
+	db   "タマゴを投げて"
+	next "相手を攻撃する。@"
 
 LickDescription:
-	db   "用長舌頭舔。"
-	next "有時會麻痺。@"
+	db   "舌でなめる。"
+	next "ときどきまひにする。@"
 
 SmogDescription:
-	db   "噴出毒氣。"
-	next "有時會中毒。@"
+	db   "どくガスを吐く。"
+	next "ときどきどくにする。@"
 
 SludgeDescription:
-	db   "丟出污泥。"
-	next "有時會中毒。@"
+	db   "ヘドロを投げる。"
+	next "ときどきどくにする。@"
 
 BoneClubDescription:
-	db   "用骨頭打。"
-	next "有時會畏縮。@"
+	db   "ホネでなぐる。"
+	next "ときどきひるませる。@"
 
 FireBlastDescription:
-	db   "大字形火焰。"
-	next "有時會灼傷。@"
+	db   "大字の炎。"
+	next "ときどきやけどにする。@"
 
 WaterfallDescription:
-	db   "以驚人氣勢"
-	next "衝撞對手。@"
+	db   "すごい勢いで"
+	next "相手にぶつかる。@"
 
 ClampDescription:
-	db   "用殼夾住"
-	next "對手2到5回合。@"
+	db   "カラで相手を"
+	next "２〜５回はさむ。@"
 
 SwiftDescription:
-	db   "射出星星，"
-	next "攻擊必定命中。@"
+	db   "星をとばす。"
+	next "攻撃は必ず当たる。@"
 
 SkullBashDescription:
-	db   "第1回合縮頭，"
-	next "第2回合攻擊。@"
+	db   "１ターン頭を下げ"
+	next "２ターン目で攻撃。@"
 
 SpikeCannonDescription:
-	db   "射出尖刺，"
-	next "連刺2到5次。@"
+	db   "トゲを連続"
+	next "２〜５回とばす。@"
 
 ConstrictDescription:
-	db   "用觸手纏住。"
-	next "有時降低速度。@"
+	db   "からみつく。"
+	next "ときどき素早さダウン。@"
 
 AmnesiaDescription:
-	db   "放空腦袋，"
-	next "大幅提高特防。@"
+	db   "頭を空にして"
+	next "特防ぐーんと上昇。@"
 
 KinesisDescription:
-	db   "彎曲湯匙，"
-	next "降低命中率。@"
+	db   "スプーンを曲げて"
+	next "命中を下げる。@"
 
 SoftboiledDescription:
-	db   "回復最大ＨＰ"
-	next "的一半。@"
+	db   "最大ＨＰの"
+	next "半分を回復する。@"
 
 HiJumpKickDescription:
-	db   "沒踢中時"
-	next "自己會受傷。@"
+	db   "外れると自分が"
+	next "ダメージを受ける。@"
 
 GlareDescription:
-	db   "用花紋瞪眼，"
-	next "讓對手麻痺。@"
+	db   "へびにらみで"
+	next "相手をまひにする。@"
 
 DreamEaterDescription:
-	db   "吃掉睡著"
-	next "對手的夢。@"
+	db   "ねむっている"
+	next "相手の夢を食べる。@"
 
 PoisonGasDescription:
-	db   "噴出毒氣，"
-	next "讓對手中毒。@"
+	db   "毒ガスをかけて"
+	next "どくにする。@"
 
 BarrageDescription:
-	db   "丟出圓球，"
-	next "連打2到5次。@"
+	db   "丸いたまを連続"
+	next "２〜５回投げる。@"
 
 LeechLifeDescription:
-	db   "吸血攻擊，"
-	next "回復傷害一半。@"
+	db   "血を吸って"
+	next "半分ＨＰを回復。@"
 
 LovelyKissDescription:
-	db   "可怕的親吻，"
-	next "讓對手睡著。@"
+	db   "こわい顔でキス。"
+	next "相手をねむらせる。@"
 
 SkyAttackDescription:
-	db   "第1回合蓄力，"
-	next "第2回合攻擊。@"
+	db   "１ターン目でため"
+	next "２ターン目で攻撃。@"
 
 TransformDescription:
-	db   "變身成"
-	next "對手的模樣。@"
+	db   "相手のポケモンに"
+	next "へんしんする。@"
 
 BubbleDescription:
-	db   "噴出泡泡。"
-	next "有時降低速度。@"
+	db   "あわをかける。"
+	next "ときどき素早さダウン。@"
 
 DizzyPunchDescription:
-	db   "有節奏地揍。"
-	next "有時會混亂。@"
+	db   "リズミカルに打つ"
+	next "ときどき混乱させる。@"
 
 SporeDescription:
-	db   "撒出孢子，"
-	next "讓對手睡著。@"
+	db   "胞子をまいて"
+	next "相手をねむらせる。@"
 
 FlashDescription:
-	db   "發出強光，"
-	next "降低命中率。@"
+	db   "強い光で"
+	next "命中率を下げる。@"
 
 PsywaveDescription:
-	db   "用念力波攻擊，"
-	next "威力不固定。@"
+	db   "念力の波で攻撃。"
+	next "威力は毎回かわる。@"
 
 SplashDescription:
-	db   "只是在跳，"
-	next "什麼都沒發生。@"
+	db   "はねるだけで"
+	next "何も起こらない。@"
 
 AcidArmorDescription:
-	db   "身體液化，"
-	next "大幅提高防禦。@"
+	db   "体をとかして"
+	next "防御ぐーんと上昇。@"
 
 CrabhammerDescription:
-	db   "用大鉗子揍。"
-	next "容易擊中要害。@"
+	db   "ハサミで打つ。"
+	next "急所に当たりやすい@"
 
 ExplosionDescription:
-	db   "威力極大，"
-	next "自己會倒下。@"
+	db   "すごい威力だが"
+	next "自分が倒れる。@"
 
 FurySwipesDescription:
-	db   "用爪子"
-	next "連抓2到5次。@"
+	db   "ツメで連続"
+	next "２〜５回ひっかく。@"
 
 BonemerangDescription:
-	db   "丟出骨頭，"
-	next "命中2次。@"
+	db   "ホネを投げて"
+	next "２回ダメージ。@"
 
 RestDescription:
-	db   "睡2回合，"
-	next "完全回復。@"
+	db   "２ターン眠って"
+	next "ＨＰすべて回復。@"
 
 RockSlideDescription:
-	db   "落下岩石。"
-	next "有時會畏縮。@"
+	db   "岩を落とす。"
+	next "ときどきひるませる。@"
 
 HyperFangDescription:
-	db   "用門牙咬。"
-	next "有時會畏縮。@"
+	db   "前歯でかむ。"
+	next "ときどきひるませる。@"
 
 SharpenDescription:
-	db   "讓身體變尖，"
-	next "提高攻擊。@"
+	db   "体をかくばらせて"
+	next "攻撃を上げる。@"
 
 ConversionDescription:
-	db   "屬性變成"
-	next "招式的屬性。@"
+	db   "自分のタイプを"
+	next "技と同じにする。@"
 
 TriAttackDescription:
-	db   "同時發射"
-	next "3種光線。@"
+	db   "３種の光線を"
+	next "どうじに発射する。@"
 
 SuperFangDescription:
-	db   "讓對手的ＨＰ"
-	next "減少一半。@"
+	db   "相手のＨＰを"
+	next "半分に減らす。@"
 
 SlashDescription:
-	db   "用爪子劈。"
-	next "容易擊中要害。@"
+	db   "ツメで切りさく。"
+	next "急所に当たりやすい@"
 
 SubstituteDescription:
-	db   "用1/4ＨＰ"
-	next "製造替身。@"
+	db   "ＨＰ１／４で"
+	next "みがわりをつくる。@"
 
 StruggleDescription:
-	db   "ＰＰ用完時"
-	next "才會使用。@"
+	db   "ＰＰがなくなると"
+	next "くり出す技。@"
 
 SketchDescription:
-	db   "永遠學會"
-	next "對手的招式。@"
+	db   "相手の技を"
+	next "ずっと覚えられる。@"
 
 TripleKickDescription:
-	db   "連踢3次，"
-	next "威力逐次提高。@"
+	db   "３回連続でけり"
+	next "威力があがる。@"
 
 ThiefDescription:
-	db   "攻擊時偷走"
-	next "對手的道具。@"
+	db   "攻撃ついでに"
+	next "道具をぬすむ。@"
 
 SpiderWebDescription:
-	db   "用絲纏住，"
-	next "讓對手無法逃。@"
+	db   "糸をからませて"
+	next "にげられなくする。@"
 
 MindReaderDescription:
-	db   "看穿動作，"
-	next "下次必定命中。@"
+	db   "動きを読み"
+	next "次は必ず当たる。@"
 
 NightmareDescription:
-	db   "讓睡著的對手"
-	next "每回合受傷。@"
+	db   "ねむる相手に"
+	next "毎ターンダメージ。@"
 
 FlameWheelDescription:
-	db   "披著火焰衝撞。"
-	next "有時會灼傷。@"
+	db   "炎をまとい突撃。"
+	next "ときどきやけどにする。@"
 
 SnoreDescription:
-	db   "只能在"
-	next "睡著時使用。@"
+	db   "ねているときだけ"
+	next "出せる技。@"
 
 CurseDescription:
-	db   "幽靈屬性時"
-	next "效果不同。@"
+	db   "ゴーストタイプは"
+	next "効果が変わる。@"
 
 FlailDescription:
-	db   "自己ＨＰ越少"
-	next "威力越大。@"
+	db   "ＨＰが少ないほど"
+	next "威力が上がる。@"
 
 Conversion2Description:
-	db   "屬性變成"
-	next "能抵抗的屬性。@"
+	db   "耐性のあるタイプ"
+	next "に変化する。@"
 
 AeroblastDescription:
-	db   "發射氣流。"
-	next "容易擊中要害。@"
+	db   "気流をとばす。"
+	next "急所に当たりやすい@"
 
 CottonSporeDescription:
-	db   "撒出棉花，"
-	next "大幅降低速度。@"
+	db   "わたほうしで"
+	next "素早さぐーんと下降@"
 
 ReversalDescription:
-	db   "自己ＨＰ越少"
-	next "威力越大。@"
+	db   "ＨＰが少ないほど"
+	next "威力が上がる。@"
 
 SpiteDescription:
-	db   "減少對手上次"
-	next "招式的ＰＰ。@"
+	db   "直前の相手の技の"
+	next "ＰＰを減らす。@"
 
 PowderSnowDescription:
-	db   "吹出細雪。"
-	next "有時會冰凍。@"
+	db   "こなゆきを吹く。"
+	next "ときどきこおりにする。@"
 
 ProtectDescription:
-	db   "該回合不受"
-	next "攻擊。可能失敗。@"
+	db   "攻撃をうけない。"
+	next "失敗もある。@"
 
 MachPunchDescription:
-	db   "極快的拳頭，"
-	next "必定先攻。@"
+	db   "高速パンチ。"
+	next "必ず先制攻撃。@"
 
 ScaryFaceDescription:
-	db   "用可怕的臉"
-	next "大幅降低速度。@"
+	db   "こわいかおで"
+	next "素早さぐーんと下降@"
 
 FaintAttackDescription:
-	db   "悄悄接近，"
-	next "攻擊必定命中。@"
+	db   "そっと近づき"
+	next "攻撃は必ず当たる。@"
 
 SweetKissDescription:
-	db   "可愛的親吻，"
-	next "讓對手混亂。@"
+	db   "かわいいキスで"
+	next "相手を混乱させる。@"
 
 BellyDrumDescription:
-	db   "削減ＨＰ，"
-	next "攻擊提到最高。@"
+	db   "ＨＰをけずって"
+	next "攻撃を最大にする。@"
 
 SludgeBombDescription:
-	db   "丟出污泥。"
-	next "有時會中毒。@"
+	db   "ヘドロを投げる。"
+	next "ときどきどくにする。@"
 
 MudSlapDescription:
-	db   "向臉上潑泥，"
-	next "降低命中率。@"
+	db   "顔にどろをかけ"
+	next "命中を下げる。@"
 
 OctazookaDescription:
-	db   "噴出墨汁。"
-	next "有時降低命中。@"
+	db   "スミをとばす。"
+	next "ときどき命中を下げる。@"
 
 SpikesDescription:
-	db   "撒下撒菱，"
-	next "換人時受傷。@"
+	db   "まきびしをまき"
+	next "こうたいじにダメージ。@"
 
 ZapCannonDescription:
-	db   "電磁砲，"
-	next "必定會麻痺。@"
+	db   "電磁砲を撃つ。"
+	next "必ずまひにする。@"
 
 ForesightDescription:
-	db   "讓閃避率"
-	next "提高無效。@"
+	db   "相手の回避率の"
+	next "上昇を無効にする。@"
 
 DestinyBondDescription:
-	db   "自己倒下時"
-	next "對手也會倒下。@"
+	db   "自分が倒れると"
+	next "相手も倒れる。@"
 
 PerishSongDescription:
-	db   "聽到歌的雙方"
-	next "3回合後倒下。@"
+	db   "歌を聞くとお互い"
+	next "３ターン後にひんし@"
 
 IcyWindDescription:
-	db   "冰冷的風，"
-	next "降低對手速度。@"
+	db   "こごえる風で"
+	next "素早さを下げる。@"
 
 DetectDescription:
-	db   "該回合不受"
-	next "攻擊。可能失敗。@"
+	db   "攻撃をうけない。"
+	next "失敗もある。@"
 
 BoneRushDescription:
-	db   "用骨頭"
-	next "連打2到5次。@"
+	db   "ホネで連続"
+	next "２〜５回なぐる。@"
 
 LockOnDescription:
-	db   "鎖定對手，"
-	next "下次必定命中。@"
+	db   "ねらいをさだめ"
+	next "次は必ず当たる。@"
 
 OutrageDescription:
-	db   "亂打2到3回合，"
-	next "之後會混亂。@"
+	db   "２〜３回あばれ"
+	next "後で混乱する。@"
 
 SandstormDescription:
-	db   "捲起沙暴，"
-	next "每回合造成傷害。@"
+	db   "砂嵐をおこし"
+	next "毎ターンダメージ。@"
 
 GigaDrainDescription:
-	db   "吸取對手，"
-	next "回復傷害一半。@"
+	db   "ＨＰを吸いとる。"
+	next "半分回復する。@"
 
 EndureDescription:
-	db   "該回合至少"
-	next "留下1點ＨＰ。@"
+	db   "どんな攻撃でも"
+	next "ＨＰ１は残る。@"
 
 CharmDescription:
-	db   "撒嬌，"
-	next "大幅降低攻擊。@"
+	db   "あまえて相手の"
+	next "攻撃ぐーんと下降。@"
 
 RolloutDescription:
-	db   "滾動5回合，"
-	next "威力逐次提高。@"
+	db   "５回ころがり"
+	next "威力が上がる。@"
 
 FalseSwipeDescription:
-	db   "手下留情，"
-	next "讓對手留1ＨＰ。@"
+	db   "手加減して"
+	next "ＨＰを１だけ残す。@"
 
 SwaggerDescription:
-	db   "讓對手混亂，"
-	next "但提高其攻擊。@"
+	db   "相手を混乱させ"
+	next "攻撃ぐーんと上昇。@"
 
 MilkDrinkDescription:
-	db   "回復最大ＨＰ"
-	next "的一半。@"
+	db   "最大ＨＰの"
+	next "半分を回復する。@"
 
 SparkDescription:
-	db   "帶電衝撞。"
-	next "有時會麻痺。@"
+	db   "電気の体当たり。"
+	next "ときどきまひにする。@"
 
 FuryCutterDescription:
-	db   "連續命中時"
-	next "威力會提高。@"
+	db   "連続で当てると"
+	next "威力が上がる。@"
 
 SteelWingDescription:
-	db   "用堅硬的翅膀"
-	next "攻擊對手。@"
+	db   "かたいつばさで"
+	next "相手を攻撃する。@"
 
 MeanLookDescription:
-	db   "用黑色目光，"
-	next "讓對手無法逃。@"
+	db   "黒いまなざしで"
+	next "にげられなくする。@"
 
 AttractDescription:
-	db   "讓異性的對手"
-	next "著迷。@"
+	db   "異性の相手を"
+	next "メロメロにする。@"
 
 SleepTalkDescription:
-	db   "睡著時"
-	next "隨機使出招式。@"
+	db   "ねている間に"
+	next "技をランダムで出す@"
 
 HealBellDescription:
-	db   "治好全隊的"
-	next "異常狀態。@"
+	db   "味方全員の"
+	next "状態異常をなおす。@"
 
 ReturnDescription:
-	db   "越親密"
-	next "威力越大。@"
+	db   "なついているほど"
+	next "威力が上がる。@"
 
 PresentDescription:
-	db   "送出炸彈。"
-	next "有時會回復。@"
+	db   "ばくだんを渡す。"
+	next "ときどき回復させる。@"
 
 FrustrationDescription:
-	db   "越不親密"
-	next "威力越大。@"
+	db   "なついていない"
+	next "ほど威力が上がる。@"
 
 SafeguardDescription:
-	db   "保護全隊"
-	next "不受異常狀態。@"
+	db   "味方を状態異常"
+	next "から守りぬく。@"
 
 PainSplitDescription:
-	db   "雙方ＨＰ相加"
-	next "再平分。@"
+	db   "お互いのＨＰを"
+	next "たして半分にする。@"
 
 SacredFireDescription:
-	db   "神聖的火焰。"
-	next "有時會灼傷。@"
+	db   "聖なる炎で攻撃。"
+	next "ときどきやけどにする。@"
 
 MagnitudeDescription:
-	db   "引發地震，"
-	next "威力隨機。@"
+	db   "地震をおこす。"
+	next "威力はランダム。@"
 
 DynamicpunchDescription:
-	db   "全力出拳，"
-	next "必定會混亂。@"
+	db   "全力のパンチ。"
+	next "必ず混乱させる。@"
 
 MegahornDescription:
-	db   "用堅硬的角"
-	next "猛烈衝撞。@"
+	db   "かたいツノで"
+	next "はげしくつっこむ。@"
 
 DragonbreathDescription:
-	db   "噴出強力的"
-	next "氣息攻擊。@"
+	db   "強力な息を吐き"
+	next "相手を攻撃する。@"
 
 BatonPassDescription:
-	db   "交換寶可夢，"
-	next "保留能力變化。@"
+	db   "能力変化を残し"
+	next "味方と交代する。@"
 
 EncoreDescription:
-	db   "讓對手重覆"
-	next "同招2到6次。@"
+	db   "同じ技を相手が"
+	next "２〜６回くり返す。@"
 
 PursuitDescription:
-	db   "對手換人時"
-	next "威力加倍。@"
+	db   "相手が交代すると"
+	next "威力が倍になる。@"
 
 RapidSpinDescription:
-	db   "高速旋轉"
-	next "攻擊對手。@"
+	db   "高速で回転して"
+	next "相手を攻撃する。@"
 
 SweetScentDescription:
-	db   "甜甜的香氣，"
-	next "降低閃避率。@"
+	db   "あまいかおりで"
+	next "回避率を下げる。@"
 
 IronTailDescription:
-	db   "用鋼尾巴打。"
-	next "有時降低防禦。@"
+	db   "鋼の尾で打つ。"
+	next "ときどき防御を下げる。@"
 
 MetalClawDescription:
-	db   "用鋼爪抓。"
-	next "有時提高攻擊。@"
+	db   "鋼のツメでかく。"
+	next "ときどき攻撃を上げる。@"
 
 VitalThrowDescription:
-	db   "後發制人，"
-	next "攻擊必定命中。@"
+	db   "後攻になるが"
+	next "攻撃は必ず当たる。@"
 
 MorningSunDescription:
-	db   "回復ＨＰ，"
-	next "回復量隨時間。@"
+	db   "ＨＰを回復する。"
+	next "じかんたいで量変化。@"
 
 SynthesisDescription:
-	db   "回復ＨＰ，"
-	next "回復量隨時間。@"
+	db   "ＨＰを回復する。"
+	next "じかんたいで量変化。@"
 
 MoonlightDescription:
-	db   "回復ＨＰ，"
-	next "回復量隨時間。@"
+	db   "ＨＰを回復する。"
+	next "じかんたいで量変化。@"
 
 HiddenPowerDescription:
-	db   "威力因"
-	next "寶可夢而異。@"
+	db   "ポケモンによって"
+	next "威力が変わる。@"
 
 CrossChopDescription:
-	db   "雙手交叉劈。"
-	next "容易擊中要害。@"
+	db   "十字にチョップ。"
+	next "急所に当たりやすい@"
 
 TwisterDescription:
-	db   "捲起龍捲風"
-	next "攻擊對手。@"
+	db   "たつまきをおこし"
+	next "相手を攻撃する。@"
 
 RainDanceDescription:
-	db   "下雨5回合，"
-	next "水系招式增強。@"
+	db   "５ターンの間"
+	next "水の威力が上がる。@"
 
 SunnyDayDescription:
-	db   "大晴天5回合，"
-	next "火系招式增強。@"
+	db   "５ターンの間"
+	next "炎の威力が上がる。@"
 
 CrunchDescription:
-	db   "用利牙咬碎。"
-	next "有時降低特防。@"
+	db   "鋭い歯でかむ。"
+	next "ときどき特防を下げる。@"
 
 MirrorCoatDescription:
-	db   "將特殊攻擊"
-	next "加倍奉還。@"
+	db   "特殊攻撃を"
+	next "倍にして返す。@"
 
 PsychUpDescription:
-	db   "複製對手的"
-	next "能力變化。@"
+	db   "相手の能力変化を"
+	next "自分にコピーする。@"
 
 ExtremespeedDescription:
-	db   "以神速衝撞，"
-	next "必定先攻。@"
+	db   "しんそくで突撃。"
+	next "必ず先制攻撃。@"
 
 AncientpowerDescription:
-	db   "原始之力。"
-	next "有時全能力升。@"
+	db   "原始の力。"
+	next "ときどき全能力アップ。@"
 
 ShadowBallDescription:
-	db   "丟出黑影。"
-	next "有時降低特防。@"
+	db   "黒い影を投げる。"
+	next "ときどき特防を下げる。@"
 
 FutureSightDescription:
-	db   "2回合後"
-	next "才會命中。@"
+	db   "２ターン後に"
+	next "ダメージを与える。@"
 
 RockSmashDescription:
-	db   "打碎岩石的拳。"
-	next "有時降低防禦。@"
+	db   "岩をくだく拳。"
+	next "ときどき防御を下げる。@"
 
 WhirlpoolDescription:
-	db   "用漩渦困住"
-	next "對手2到5回合。@"
+	db   "うずの中に相手を"
+	next "２〜５回とじこめる@"
 
 BeatUpDescription:
-	db   "同伴寶可夢"
-	next "一起攻擊。@"
+	db   "仲間のポケモン"
+	next "全員で攻撃する。@"

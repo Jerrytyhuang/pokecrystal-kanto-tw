@@ -76,135 +76,135 @@ SaffronCityG1ObjectsCallback:
 	endcallback
 
 SaffronCityG1Rocket1ScriptText:
-	text "你想幹嘛？"
-	line "滾開啦！"
+	text "なんだと？"
+	line "あっちいけ！"
 	done
 
 SaffronCityG1Rocket2ScriptText:
-	text "老大說他要"
-	line "佔領這座城市！"
+	text "ボスはこのまちを"
+	line "のっとるそうだ！"
 	done
 
 SaffronCityG1Rocket3ScriptText:
-	text "別擋路！"
+	text "じゃまするな！"
 	done
 
 SaffronCityG1Rocket4ScriptText:
-	text "金黃市是"
-	line "火箭隊的地盤！"
+	text "ヤマブキシティは"
+	line "ロケットだんのものだ！"
 	done
 
 SaffronCityG1Rocket5ScriptText:
-	text "做壞事讓我"
-	line "覺得活著真好！"
+	text "わるいことをしてると"
+	line "いきているってかんじさ"
 	done
 
 SaffronCityG1Rocket6ScriptText:
-	text "好痛！"
-	line "走路看路啦！"
+	text "いてっ！"
+	line "まえをみてあるけよ！"
 	done
 
 SaffronCityG1Rocket7ScriptText:
-	text "只要控制了"
-	line "西爾佛公司，"
-	cont "就能利用全世界的"
-	cont "寶可夢！"
+	text "シルフをてにいれれば"
+	line "せかいじゅうのポケモン"
+	cont "をあやつれるんだ！"
+	cont "ひとりだけでロケット"
 	done
 
 SaffronCityG1ScientistScriptText:
-	text "你一個人就"
-	line "打倒了火箭隊？"
-	cont "太厲害了！"
+	text "だんをおいはらったの？"
+	line "すごすぎるわ！"
+	cont "やった！ロケットだんが"
 	done
 
 SaffronCityG1SilphWorkerMScriptText:
-	text "好耶！火箭隊"
-	line "走了！"
-	cont "又可以安心"
-	cont "出門了！"
+	text "いなくなった！"
+	line "これでまたあんしんして"
+	cont "でかけられるわ！"
+	cont "みんなヤマブキシティに"
 	done
 
 SaffronCityG1SilphWorkerFScriptText:
-	text "大家應該會"
-	line "陸續回到"
-	cont "金黃市了吧。"
+	text "もどってくるだろうな。"
+	line "シルフのニュースをみて"
+	cont "ピジョットでとんできた"
 	done
 
 SaffronCityG1GentlemanScriptText:
-	text "我看到西爾佛公司"
-	line "的新聞，就騎著"
-	cont "大比鳥飛來了。"
-	para "已經結束了？"
-	line "我錯過了"
-	cont "採訪的時機。"
+	text "もうおわったのか？"
+	line "しゅざいのタイミングを"
+	cont "のがしたよ。"
+	para "ピジョット「ピピーー！"
+	line "ロケットだんのボスが"
+	cont "のがしたよ。"
 	done
 
 SaffronCityG1PidgeotScriptText:
-	text "大比鳥：比比～！"
+	text "ピジョット「ピピーー！"
 	done
 
 SaffronCityG1RockerScriptText:
-	text "我看到火箭隊"
-	line "老大從西爾佛"
-	cont "公司大樓逃走了。"
+	text "ロケットだんのボスが"
+	line "シルフのビルから"
+	cont "にげていくのをみたぞ。"
 	done
 
 SaffronCityG1Rocket8ScriptText:
-	text "我是警衛。"
-	para "可疑的小孩"
-	line "不准進去！"
+	text "けいびちゅうだ。"
+	para "あやしいこどもは"
+	line "とおせないぞ！"
 	done
 
 SaffronCityG1SignText:
-	text "金黃市"
-	line "閃耀的金色"
-	cont "商業之城"
+	text "ヤマブキシティ"
+	line "かがやくきんいろの"
+	cont "しょうぎょうのまち"
 	done
 
 SaffronCityG1FightingDojoSignText:
-	text "格鬥道場"
+	text "かくとうどうじょう"
 	done
 
 SaffronCityG1GymSignText:
-	text "金黃市寶可夢道館"
-	line "館主：娜姿"
-	para "超能力寶可夢的"
-	line "大師！"
+	text "ヤマブキシティジム"
+	line "リーダー：ナツメ"
+	para "エスパーポケモンの"
+	line "たつじん！"
 	done
 
 SaffronCityG1TrainerTips1Text:
-	text "訓練家小提示"
-	para "萬靈藥能治好"
-	line "睡眠、灼傷等"
-	cont "所有異常狀態。"
-	para "雖然貴了一點，"
-	line "但是比較方便。"
+	text "おとくなけいじばん"
+	para "なんでもなおしは"
+	line "ねむりややけどなど"
+	cont "ぜんぶなおせる。"
+	para "すこしたかいけど"
+	line "べんりだぞ。"
 	done
 
 SaffronCityG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "新產品超級球"
-	line "捕獲率更高。"
-	para "用在那些"
-	line "難抓的寶可夢上"
-	cont "試試看吧。"
+	text "おとくなけいじばん"
+	para "スーパーボールは"
+	line "つかまえやすいぞ。"
+	para "つかまえにくい"
+	line "ポケモンに"
+	cont "つかってみよう。"
 	done
 
 SaffronCityG1SilphCoSignText:
-	text "西爾佛公司"
-	line "辦公大樓"
+	text "シルフカンパニー"
+	line "ほんしゃビル"
 	done
 
 SaffronCityG1MrPsychicsHouseSignText:
-	text "超能力先生"
-	line "的家"
+	text "エスパーおやじの"
+	line "いえ"
 	done
 
 SaffronCityG1SilphCoLatestProductSignText:
-	text "西爾佛公司的"
-	line "最新產品！"
-	para "上市日期"
-	line "未定……"
+	text "シルフカンパニーの"
+	line "さいしんせいひん！"
+	para "はつばいびは"
+	line "みてい……"
 	done
 SaffronCityGen1_MapEvents:
 	db 0, 0 ; filler

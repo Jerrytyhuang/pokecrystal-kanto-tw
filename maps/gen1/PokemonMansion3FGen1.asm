@@ -87,55 +87,55 @@ PokemonMansion3FG1HoleTo2FScript:
 
 
 TrainerPokemonMansion3FG1ASeenText:
-	text "這個地方"
-	line "超大的！"
+	text "ここは　めちゃくちゃ"
+	line "ひろいなあ！"
 	done
 
 TrainerPokemonMansion3FG1ABeatenText:
-	text "哎呀！"
+	text "おっと！"
 	done
 
 TrainerPokemonMansion3FG1AAfterText:
-	text "不知道我的"
-	line "搭檔跑哪去了。"
+	text "あいぼうは　どこへ"
+	line "いったんだろうな。"
 	done
 
 TrainerPokemonMansion3FG1BSeenText:
-	text "我的老師以前"
-	line "住在這裡。"
+	text "せんせいは　むかし"
+	line "ここに　すんでたのさ。"
 	done
 
 TrainerPokemonMansion3FG1BBeatenText:
-	text "呼！"
-	line "太強了！"
+	text "ふう！"
+	line "つよいなあ！"
 	done
 
 TrainerPokemonMansion3FG1BAfterText:
-	text "你被困住了？"
-	line "試著從那邊"
-	cont "跳下去吧！"
+	text "出られなくなったのか？"
+	line "あそこから"
+	cont "とびおりて　みなよ！"
 	done
 
 PokemonMansion3FG1DiaryScriptText:
-	text "日記：２月６日"
-	line "夢幻生下了"
-	cont "孩子。"
-	para "我們將這個"
-	line "新生命命名為"
-	cont "超夢。"
+	text "にっき：2がつ6か"
+	line "ミュウが　こどもを"
+	cont "うんだ。"
+	para "その新しい命を"
+	line "ミュウツーと"
+	cont "なづけた。"
 	done
 
 PokemonMansion3FG1SwitchText:
-	text "秘密開關！"
-	para "要按下去嗎？"
+	text "ひみつの　スイッチ！"
+	para "おしてみますか？"
 	done
 
 PokemonMansion3FG1SwitchPressedText:
-	text "誰會不按呢？"
+	text "おさずに　いられるか！"
 	done
 
 PokemonMansion3FG1SwitchNotPressedText:
-	text "還是先不要！"
+	text "やっぱり　やめよう！"
 	done
 PokemonMansion3FGen1_MapEvents:
 	db 0, 0 ; filler

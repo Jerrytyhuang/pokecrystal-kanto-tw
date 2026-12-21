@@ -306,185 +306,185 @@ NationalParkHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 NationalParkLassText:
-	text "你看！看看我的"
-	line "包包！"
+	text "ほら！わたしの"
+	line "カバンを見てよ！"
 
-	para "我把圖鑑裡喜歡的"
-	line "寶可夢印出來，"
-	cont "貼在包包上了。"
+	para "図鑑のお気に入りを"
+	line "プリントして"
+	cont "貼ってるの。"
 	done
 
 NationalParkPokefanFText:
-	text "這是女兒寄給我的"
-	line "郵件。看了之後"
-	cont "讓我打起精神來了。"
+	text "娘からもらった"
+	line "メールだよ。読むと"
+	cont "元気がでるんだ。"
 	done
 
 NationalParkTeacher1Text:
-	text "大家注意聽講！"
+	text "みんなよく聞いて！"
 
-	para "……哎呀，我老是"
-	line "忍不住用老師的"
-	cont "口氣說話。"
+	para "……おっと つい"
+	line "先生のくせが"
+	cont "出てしまうわね。"
 
-	para "你一定是寶可夢"
-	line "訓練家吧。"
+	para "あなたもポケモン"
+	line "トレーナーよね。"
 
-	para "看你這麼努力，"
-	line "我想把這個送給你。"
+	para "がんばっているから"
+	line "これをあげるわ。"
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "讓寶可夢攜帶"
-	line "那個先制之爪吧。"
+	text "ポケモンにその"
+	line "せんせいのツメを"
 
-	para "對戰時有時候能"
-	line "搶先出招喔。"
+	para "持たせてみて。"
+	line "先制できるかも。"
 	done
 
 NationalParkYoungster1Text:
-	text "我正在玩從圖鑑"
-	line "印出來的貼紙。"
+	text "図鑑からプリントした"
+	line "シールで遊んでるの。"
 	done
 
 NationalParkYoungster2Text:
-	text "贏的人就可以拿走"
-	line "對方的圖鑑貼紙。"
+	text "勝ったら相手の"
+	line "シールがもらえるよ。"
 	done
 
 NationalParkTeacher2Text:
-	text "我喜歡在公園散步，"
-	line "但我絕對不會"
-	cont "走進草叢裡。"
+	text "公園のお散歩は好き"
+	line "だけど草むらには"
+	cont "入らないようにしてる"
 
-	para "因為訓練家總是"
-	line "會想跟我對戰……"
+	para "トレーナーにすぐ"
+	line "見つかるからね……"
 	done
 
 NationalParkPersianText:
-	text "貓老大：呼呼夏！"
+	text "ペルシアン:シャア！"
 	done
 
 NationalParkGameboyKidText:
-	text "我正在列印我的"
-	line "寶可夢圖鑑。"
+	text "ポケモン図鑑を"
+	line "プリントしてるとこ。"
 
-	para "你也可以列印郵件"
-	line "和電腦裡的盒子喔。"
+	para "メールやボックスも"
+	line "プリントできるよ。"
 	done
 
 SchoolboyJack1SeenText:
-	text "寶可夢的世界"
-	line "非常深奧。"
+	text "ポケモンの世界は"
+	line "とっても奥深い。"
 
-	para "還有很多我們"
-	line "不知道的事。"
+	para "まだわからないことも"
+	line "たくさんある。"
 
-	para "但我知道的肯定"
-	line "比你還多！"
+	para "でもきみよりは"
+	line "詳しいはずさ！"
 	done
 
 SchoolboyJack1BeatenText:
-	text "什、什、什麼？"
+	text "な、な、なんだと？"
 	done
 
 SchoolboyJackTradeMonText:
-	text "要學的東西"
-	line "還有很多呢。"
+	text "まだまだ学ぶことが"
+	line "たくさんあるね。"
 
-	para "舉例來說……"
+	para "たとえば……"
 
-	para "招式學習器總共有"
-	line "{d:NUM_TMS}種。"
+	para "わざマシンはぜんぶで"
+	line "{d:NUM_TMS}種ある。"
 
-	para "交換來的寶可夢"
-	line "升級會比較快喔。"
+	para "交換したポケモンは"
+	line "育ちが早いんだよ。"
 	done
 
 PokefanfBeverly1SeenText:
-	text "我的寶可夢"
-	line "真是可愛極了。"
+	text "わたしのポケモン"
+	line "すごく可愛いでしょ。"
 
-	para "讓我來告訴你，"
-	line "我有多為這些"
-	cont "小寶貝驕傲吧。"
+	para "どれだけ自慢の子か"
+	line "教えてあげるわ。"
+	cont "うつくしい子たちなの"
 	done
 
 PokefanfBeverly1BeatenText:
-	text "雖然在驕傲方面"
-	line "我贏定了，但……"
+	text "自慢勝負なら"
+	line "負けないけど……"
 	done
 
 PokefanBeverlyCuteMonText:
-	text "不得不說，你的"
-	line "寶可夢也蠻可愛的。"
+	text "きみのポケモンも"
+	line "なかなか可愛いわね。"
 	done
 
 PokefanmWilliamSeenText:
-	text "就算寶可夢不喜歡"
-	line "我們，我們還是"
-	cont "很愛牠們。"
+	text "たとえ好かれなくても"
+	line "わたしたちは"
+	cont "愛し続けるの。"
 
-	para "這就是寶可夢迷"
-	line "的真諦啊。"
+	para "それがポケモンファン"
+	line "ってものさ。"
 	done
 
 PokefanmWilliamBeatenText:
-	text "我、我的寶可夢！"
+	text "わ、わたしのポケモン"
 	done
 
 PokefanmWilliamAfterBattleText:
-	text "雖然對戰輸了，"
-	line "但我的寶可夢在"
-	cont "可愛度上贏了！"
+	text "勝負は負けたけど"
+	line "可愛さなら"
+	cont "わたしの勝ちよ！"
 	done
 
 PokefanFBeverlyMarillFriendText:
-	text "我朋友養了一隻"
-	line "瑪力露呢！"
+	text "友達がマリルを"
+	line "飼ってるの！"
 
-	para "我覺得牠非常討喜。"
+	para "すごく可愛いのよ。"
 
-	para "啊，我也好想養"
-	line "一隻瑪力露喔……"
+	para "ああ わたしも"
+	line "マリルほしいな……"
 	done
 
 LassKriseSeenText:
-	text "你好？你幹嘛"
-	line "一直盯著我看？"
+	text "なあに？どうして"
+	line "じっと見てるの？"
 
-	para "喔，是要對戰嗎？"
+	para "あ 勝負したいの？"
 	done
 
 LassKriseBeatenText:
-	text "……唔唔……"
+	text "……むむっ……"
 	done
 
 LassKriseAfterBattleText:
-	text "我還以為你是因為"
-	line "我可愛才盯著我看！"
+	text "可愛いから見てるのか"
+	line "と思っちゃった！"
 	done
 
 NationalParkRelaxationSquareText:
-	text "休憩廣場"
+	text "いこいの広場"
 	line "自然公園"
 	done
 
 NationalParkBattleNoticeText:
-	text "這個告示牌"
-	line "寫了什麼？"
+	text "なんて書いて"
+	line "あるのかな？"
 
-	para "請只在草叢裡"
-	line "進行寶可夢對戰。"
+	para "ポケモン勝負は"
+	line "草むらの中で。"
 
 	para "自然公園管理室"
 	done
 
 NationalParkTrainerTipsText:
-	text "訓練家小提示"
+	text "おとくな掲示板"
 
-	para "打開郵件後按下"
-	line "開始鍵就能列印。"
+	para "メールを開いて"
+	line "スタートでプリント。"
 	done
 
 NationalPark_MapEvents:

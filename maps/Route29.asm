@@ -247,127 +247,127 @@ DudeMovementData2b:
 	step_end
 
 CatchingTutorialBoxFullText:
-	text "寶可夢會躲在"
-	line "草叢裡。"
-	para "誰也不知道牠們"
-	line "什麼時候會跳出來……"
+	text "ポケモンは くさむらに"
+	line "かくれて いるぞ。"
+	para "いつ とびだすか"
+	line "わからない からな…"
 	done
 
 CatchingTutorialIntroText:
-	text "我看過你好幾次了。"
-	para "你抓了幾隻"
-	line "寶可夢了？"
-	para "要不要我示範"
-	line "怎麼捕捉寶可夢"
-	cont "給你看？"
+	text "なんどか みたぞ。"
+	para "なんびき つかまえた？"
+	line "まだ なら"
+	para "つかまえかたを"
+	line "みせて やろうか？"
+	cont "どうだい？"
 	done
 
 CatchingTutorialDebriefText:
-	text "就是這樣抓的。"
-	para "先削弱牠們的體力，"
-	line "寶可夢就比較"
-	cont "容易抓到。"
+	text "こうして つかまえる。"
+	para "さきに　ＨＰを　へらすと"
+	line "つかまえ やすく"
+	cont "なる ぞ。"
 	done
 
 CatchingTutorialDeclinedText:
-	text "喔，那好吧。"
-	para "總之，想抓寶可夢"
-	line "就得多走走。"
+	text "そうか、わかった。"
+	para "たくさん あるいて"
+	line "さがして みろよ。"
 	done
 
 CatchingTutorialRepeatText:
-	text "咦？你要我示範"
-	line "怎麼捕捉寶可夢嗎？"
+	text "え？ つかまえかたを"
+	line "みせて ほしいのか？"
 	done
 
 Route29YoungsterText:
-	text "喲。"
-	line "你的寶可夢還好嗎？"
-	para "如果牠們很弱，"
-	line "還沒準備好對戰，"
-	cont "就別走進草叢。"
+	text "よっ。"
+	line "ポケモンは げんきか？"
+	para "よわって いるなら"
+	line "むりをして"
+	cont "くさむらへはいるなよ。"
 	done
 
 Route29TeacherText:
-	text "看到那些斷崖了嗎？"
-	line "從上面跳下去"
-	cont "好可怕。"
-	para "不過這樣不用"
-	line "穿過草叢也能"
-	cont "到若葉鎮喔。"
+	text "あのがけ みえるか？"
+	line "とびおりるのは"
+	cont "こわい よな。"
+	para "でも くさむらを"
+	line "とおらずに ワカバへ"
+	cont "いける ぞ。"
 	done
 
 Route29FisherText:
-	text "我想休息一下，"
-	line "所以先記錄了"
-	cont "目前的進度。"
+	text "ちょっと きゅうけい"
+	line "するから レポート"
+	cont "かいて おいたぞ。"
 	done
 
 Route29CooltrainerMText_WaitingForDay: ; unreferenced
-	text "我在等只有"
-	line "白天才會出現的"
-	cont "寶可夢。"
+	text "ひるまに しか"
+	line "でない ポケモンを"
+	cont "まって いるんだ。"
 	done
 
 Route29CooltrainerMText_WaitingForNight:
-	text "我在等只有"
-	line "晚上才會出現的"
-	cont "寶可夢。"
+	text "よるに しか"
+	line "でない ポケモンを"
+	cont "まって いるんだ。"
 	done
 
 Route29CooltrainerMText_WaitingForMorning:
-	text "我在等只有"
-	line "早上才會出現的"
-	cont "寶可夢。"
+	text "あさに しか"
+	line "でない ポケモンを"
+	cont "まって いるんだ。"
 	done
 
 MeetTuscanyText:
-	text "星琪二：我們"
-	line "應該是第一次"
-	cont "見面吧？"
-	para "請容我"
-	line "自我介紹。"
-	para "我是星期二的"
-	line "星琪二。"
+	text "ヒコ「はじめまして"
+	line "かな？"
+	cont "ぼくです。"
+	para "しょうかい します。"
+	line "ぼくは"
+	para "かようびの"
+	line "ヒコ です。"
 	done
 
 TuscanyGivesGiftText:
-	text "作為見面禮，"
-	line "請收下這個"
-	cont "粉紅色蝴蝶結。"
+	text "あった きねんに"
+	line "ピンクのリボン"
+	cont "どうぞ。"
 	done
 
 TuscanyGaveGiftText:
-	text "星琪二：你不覺得"
-	line "它非常可愛嗎？"
-	para "它能增強一般屬性"
-	line "招式的威力。"
-	para "我相信它一定"
-	line "派得上用場。"
+	text "ヒコ「かわいい"
+	line "だろう？"
+	para "ノーマル タイプの"
+	line "わざが つよくなる。"
+	para "きっと やくだつと"
+	line "おもう よ。"
 	done
 
 TuscanyTuesdayText:
-	text "星琪二：你見過"
-	line "我姊姊星琪一嗎？"
-	para "還是我弟弟星琪三？"
-	para "我是七個兄弟姊妹"
-	line "中的老二。"
+	text "ヒコ「おねえちゃんの"
+	line "ツキコに あった？"
+	para "おとうとの ミズオは？"
+	para "ぼくは 7にんきょうだい"
+	line "の 2ばんめ さ。"
 	done
 
 TuscanyNotTuesdayText:
-	text "星琪二：今天"
-	line "不是星期二。"
-	cont "真是遺憾……"
+	text "ヒコ「きょうは"
+	line "かようび じゃないね。"
+	cont "ざんねん…"
 	done
 
 Route29Sign1Text:
-	text "29號道路"
-	para "吉花市－若葉鎮"
+	text "29ばん どうろ"
+	para "ヨシノ － ワカバ"
 	done
 
 Route29Sign2Text:
-	text "29號道路"
-	para "吉花市－若葉鎮"
+	text "29ばん どうろ"
+	para "ヨシノ － ワカバ"
 	done
 
 Route29_MapEvents:

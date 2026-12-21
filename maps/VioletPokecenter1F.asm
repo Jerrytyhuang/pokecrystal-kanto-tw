@@ -53,7 +53,7 @@ VioletPokecenter1F_ElmsAideScript:
 	end
 
 .eggname
-	db "蛋@"
+	db "タマゴ@"
 
 .AideGivesEgg:
 	jumpstd ReceiveTogepiEggScript
@@ -105,92 +105,92 @@ MovementData_AideFinishesLeavingPokecenter:
 
 VioletPokecenterElmsAideFavorText:
 	text "<PLAY_G>，"
-	line "好久不見。"
-	para "空木博士要我"
-	line "來找你。"
-	para "他還有一件事"
-	line "想拜託你。"
-	para "你願意帶著這顆"
-	line "寶可夢的蛋嗎？"
+	line "ひさしぶりです。"
+	para "ウツギ博士にたのまれ"
+	line "てきました。"
+	para "もうひとつおねがい"
+	line "があるそうです。"
+	para "このタマゴをもって"
+	line "いってくれませんか？"
 	done
 
 VioletPokecenterElmsAideGiveEggText:
-	text "我們發現寶可夢"
-	line "要在蛋裡長大"
-	cont "才會孵化。"
-	para "而且還要跟其他"
-	line "活潑的寶可夢"
-	cont "在一起才行。"
+	text "ポケモンはタマゴで"
+	line "そだってから"
+	cont "かえるらしいです。"
+	para "げんきなポケモンと"
+	line "いっしょにいることが"
+	cont "だいじだそうで。"
 	para "<PLAY_G>，"
-	line "我們能依靠的"
-	cont "只有你了。"
-	para "蛋孵化的時候，"
-	line "請打電話給"
-	cont "空木博士！"
+	line "たよれるのは"
+	cont "きみだけです。"
+	para "かえったらウツギ博士"
+	line "にでんわしてね！"
+	cont "おっと、"
 	done
 
 VioletCityElmsAideFullPartyText:
-	text "糟糕，"
-	line "你已經帶不了"
-	cont "更多寶可夢了。"
-	para "我在這裡等你"
-	line "騰出位置"
-	cont "來放這顆蛋。"
+	text "もうこれいじょう"
+	line "もてないみたいですね"
+	cont "ここであけてくれるの"
+	para "をまっていますから。"
+	line "で、でも……"
+	cont "ウツギ博士がたのむ"
 	done
 
 VioletPokecenterElmsAideRefuseText:
-	text "可、可是……"
-	line "空木博士"
-	cont "拜託的是你……"
+	text "のはきみだけで……"
+	line "このタマゴを"
+	cont "もっていきますか？"
 	done
 
 VioletPokecenterElmsAideAskEggText:
 	text "<PLAY_G>，"
-	line "你願意帶著"
-	cont "這顆蛋嗎？"
+	line "とおくのともだちと"
+	cont "つうしんたいせん"
 	done
 
 VioletPokecenterFarawayLinkText: ; unreferenced
-	text "我一直在想，"
-	line "如果能跟住得很遠"
-	cont "的朋友連線對戰"
-	cont "就好了。"
+	text "できたらいいのにと"
+	line "おもっていたんだ。"
+	cont "いまタンバのともだち"
+	cont "とたいせんしたよ。"
 	done
 
 VioletPokecenterMobileAdapterText: ; unreferenced
-	text "我剛剛跟湛藍市的"
-	line "朋友連線對戰。"
-	para "只要接上"
-	line "行動通訊轉接器，"
-	cont "就能跟遠方的"
-	cont "朋友連線喔。"
+	text "モバイルアダプタが"
+	line "あればとおくの"
+	para "ともだちとも"
+	line "つながるんだね。"
+	cont "パソコンのあずかり"
+	cont "システムは"
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "寶可夢的電腦"
-	line "寄放系統，"
-	cont "是一個叫正輝的人"
-	cont "做出來的。"
+	text "マサキってひとが"
+	line "つくったんだって。"
+	cont "ちょっとまえに"
+	cont "ロケット団がカントー"
 	done
 
 VioletPokecenter1FGentlemanText:
-	text "不久之前，"
-	line "火箭隊在關都"
-	cont "利用寶可夢"
-	cont "做盡壞事。"
-	para "不過正義獲勝了，"
-	line "有個年輕人"
-	cont "擊潰了他們。"
+	text "でわるいことを"
+	line "していたらしい。"
+	cont "でもせいぎがかった。"
+	cont "ひとりのしょうねんが"
+	para "たおしたんだって。"
+	line "ポケモンはかしこい。"
+	cont "そんけいできない"
 	done
 
 VioletPokecenter1FYoungsterText:
-	text "寶可夢很聰明。"
-	line "牠們不會聽從"
-	cont "自己不尊敬的"
-	cont "訓練家。"
-	para "沒有合適的道館"
-	line "徽章，牠們就會"
-	cont "為所欲為。"
+	text "トレーナーには"
+	line "したがわないんだ。"
+	cont "ジムバッジがないと"
+	cont "いうことを"
+	para "きかないぞ。"
+	line "ちゃんとあつめよう。"
+	cont "がんばれよ！"
 	done
 
 VioletPokecenter1F_MapEvents:

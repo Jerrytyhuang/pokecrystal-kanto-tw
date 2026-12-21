@@ -37,43 +37,43 @@ SproutTower2FXAccuracy:
 	itemball X_ACCURACY
 
 SageNicoSeenText:
-	text "不管我們打得"
-	line "多激烈，"
-	cont "這座塔都會"
-	cont "屹立不搖。"
+	text "どんなにはげしく"
+	line "たたかっても"
+	cont "このとうは"
+	cont "びくともしない。"
 	done
 
 SageNicoBeatenText:
-	text "我盡力了，"
-	line "可是我太弱了。"
+	text "がんばったが"
+	line "まけてしまった。"
 	done
 
 SageNicoAfterBattleText:
-	text "柔軟的柱子"
-	line "保護著這座塔，"
-	cont "連地震都不怕。"
+	text "しなやかなはしらが"
+	line "このとうをまもり"
+	cont "じしんにもつよい。"
 	done
 
 SageEdmondSeenText:
-	text "……如風中的"
-	line "樹葉般搖曳……"
+	text "……かぜになびく"
+	line "このはのように……"
 	done
 
 SageEdmondBeatenText:
-	text "喔，我太弱了！"
+	text "おお、よわいな！"
 	done
 
 SageEdmondAfterBattleText:
-	text "我試著在對戰中"
-	line "模仿喇叭芽"
-	cont "柔和的動作……"
-	para "可是我的修行"
-	line "還不夠。"
+	text "マダツボミの"
+	line "しなやかなうごきを"
+	cont "まねてみたが……"
+	para "まだまだしゅぎょうが"
+	line "たりないな。"
 	done
 
 SproutTower2FStatueText:
-	text "寶可夢的雕像……"
-	para "看起來非常莊嚴。"
+	text "ポケモンのぞう……"
+	para "おごそかだ。"
 	done
 
 SproutTower2F_MapEvents:

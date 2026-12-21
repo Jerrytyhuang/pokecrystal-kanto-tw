@@ -93,94 +93,94 @@ OlivineGymStatue:
 	jumpstd GymStatue2Script
 
 Jasmine_SteelTypeIntro:
-	text "……謝謝你在燈塔"
-	line "幫了我大忙……"
+	text "……とうだいでは"
+	line "ありがとう……"
 
-	para "不過現在情況不同"
-	line "了，請容我重新"
-	cont "自我介紹。"
+	para "でもここはジムだから"
+	line "あらためてじこしょう"
+	cont "かいしますね。"
 
-	para "我是道館館主阿蜜"
-	line "擅長鋼屬性。"
+	para "ジムリーダーのミカン"
+	line "はがねタイプです。"
 
-	para "……你知道鋼屬性"
-	line "嗎？"
+	para "……はがねタイプって"
+	line "しってますか？"
 
-	para "那是最近才剛被"
-	line "發現的新屬性。"
+	para "さいきんみつかった"
+	line "あたらしいタイプです"
 
-	para "……那個……"
-	line "可以開始了嗎？"
+	para "……あの……"
+	line "はじめていいですか？"
 	done
 
 Jasmine_BetterTrainer:
-	text "……無論是實力"
-	line "還是溫柔的心，"
-	cont "你都比我更優秀。"
+	text "……つよさも"
+	line "やさしさも"
+	cont "あなたのほうがうえ。"
 
-	para "依照聯盟的規定，"
-	line "我要把這枚徽章"
-	cont "頒發給你。"
+	para "リーグのきまりなので"
+	line "このバッジを"
+	cont "おわたしします。"
 	done
 
 Text_ReceivedMineralBadge:
-	text "<PLAYER>獲得了"
-	line "鋼鐵徽章！"
+	text "<PLAYER>は"
+	line "スチールバッジをえた"
 	done
 
 Jasmine_BadgeSpeech:
-	text "鋼鐵徽章能提升"
-	line "寶可夢的防禦力。"
+	text "スチールバッジで"
+	line "ポケモンのぼうぎょが"
 
-	para "……那個……"
-	line "這個也請你收下……"
+	para "あがります。"
+	line "……あの……"
 	done
 
 Text_ReceivedTM09: ; unreferenced
-	text "<PLAYER>獲得了"
-	line "招式學習器09！"
+	text "これもうけとって……"
+	line "<PLAYER>は"
 	done
 
 Jasmine_IronTailSpeech:
-	text "……用那個招式"
-	line "學習器，可以教"
-	cont "寶可夢學會鐵尾。"
+	text "わざマシン０９をえた"
+	line "……そのマシンで"
+	cont "アイアンテールを"
 	done
 
 Jasmine_GoodLuck:
-	text "那個……我不太會"
-	line "表達，總之……"
-	cont "祝你順利……"
+	text "おぼえられます。"
+	line "あの……うまくいえず"
+	cont "ごめんなさい……"
 	done
 
 OlivineGymGuideText:
-	text "阿蜜擅長的是最新"
-	line "發現的鋼屬性。"
+	text "がんばってね……"
+	line "ミカンはあたらしく"
 
-	para "老實說我對這個"
-	line "屬性也不太熟呢。"
+	para "みつかったはがねを"
+	line "つかいこなす。"
 	done
 
 OlivineGymGuideWinText:
-	text "真是太精彩了！"
+	text "じつはぼくもまだ"
 
-	para "鋼屬性啊……"
+	para "よくしらないんだ。"
 
-	para "這可真是與未知"
-	line "屬性的近距離接觸"
-	cont "呢！"
+	para "すばらしい！"
+	line "はがねタイプ……"
+	cont "みちのタイプとの"
 	done
 
 OlivineGymGuidePreText:
-	text "道館館主阿蜜"
-	line "現在在燈塔那裡。"
+	text "せっきんしょうぶ"
+	line "だったな！"
 
-	para "她一直在照顧"
-	line "生病的寶可夢。"
+	para "リーダーのミカンは"
+	line "いまとうだいだよ。"
 
-	para "強大的訓練家也"
-	line "必須擁有一顆溫柔"
-	cont "的心啊。"
+	para "びょうきのポケモンを"
+	line "かんびょうしてるんだ"
+	cont "つよくてやさしい"
 	done
 
 OlivineGym_MapEvents:

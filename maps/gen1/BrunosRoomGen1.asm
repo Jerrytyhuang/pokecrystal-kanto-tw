@@ -61,37 +61,37 @@ BrunoG1Script:
 
 
 BrunoG1IntroText:
-	text "我是四天王的"
-	line "希巴！"
-	para "經過嚴格的"
-	line "鍛鍊，人和"
-	cont "寶可夢都能"
-	cont "變得更強！"
-	para "我一直和我的"
-	line "寶可夢一起"
-	cont "做重量訓練！"
+	text "オレは　してんのうの"
+	line "シバだ！"
+	para "きびしい　しゅぎょうで"
+	line "ひとも　ポケモンも"
+	cont "つよく"
+	cont "なれるのだ！"
+	para "オレは　ポケモンと"
+	line "いっしょに　まいにち"
+	cont "きたえている！"
 	para "<PLAYER>！"
-	para "我們會用"
-	line "壓倒性的力量"
-	cont "把你擊垮！"
-	para "喝哈！"
+	para "圧倒的な力で"
+	line "おまえを"
+	cont "たたきつぶす！"
+	para "ウーッ！"
 	done
 
 BrunoG1WinText:
-	text "為什麼？"
-	line "我怎麼會輸？"
+	text "なぜだ！"
+	line "オレが　まけるとは！"
 	prompt
 
 BrunoG1AfterText:
-	text "我的任務"
-	line "完成了！"
-	para "去面對你的"
-	line "下一個挑戰吧！"
+	text "オレの　やくめは"
+	line "おわった！"
+	para "つぎの　ちょうせんへ"
+	line "すすむが　いい！"
 	done
 
 BrunoG1DontRunAwayText:
-	text "某人的聲音："
-	line "不要逃跑！"
+	text "だれかの　こえ："
+	line "にげるな！"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
 BrunoG1WalkInMovement:

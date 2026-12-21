@@ -40,30 +40,30 @@ CeladonDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore5FGentlemanText:
-	text "好想買提升寶可"
-	line "夢能力的道具，"
-	cont "可是錢不夠……"
+	text "のうりょくをあげる"
+	line "どうぐがほしいけど"
+	cont "おかねがたりない……"
 	done
 
 CeladonDeptStore5FSailorText:
-	text "真想要能提升招"
-	line "式ＰＰ的ＰＰ提"
-	cont "升劑，可惜買不"
-	cont "到……"
+	text "ＰＰをふやす"
+	line "ポイントアップが"
+	cont "ほしいけど"
+	cont "うってない……"
 	done
 
 CeladonDeptStore5FTeacherText:
-	text "對寶可夢使用道"
-	line "具會讓牠們很開"
-	cont "心喔。"
+	text "ポケモンにどうぐを"
+	line "つかうとよろこぶぞ。"
+	cont "ただしきらうどうぐも"
 
-	para "不過也有牠們討"
-	line "厭的道具就是了"
+	para "あるからな。"
+	line "あるからな。"
 	cont "……"
 	done
 
 CeladonDeptStore5FDirectoryText:
-	text "5樓 藥品專區"
+	text "５Ｆ ドラッグストア"
 	done
 
 CeladonDeptStore5F_MapEvents:

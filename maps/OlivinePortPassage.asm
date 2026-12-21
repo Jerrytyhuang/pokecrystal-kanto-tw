@@ -10,9 +10,9 @@ OlivinePortPassagePokefanMScript:
 	jumptextfaceplayer OlivinePortPassagePokefanMText
 
 OlivinePortPassagePokefanMText:
-	text "高速船水流號會在"
-	line "每週一與週五"
-	cont "開往關都地區喔。"
+	text "高速船アクア号は"
+	line "げつようときんように"
+	cont "カントーへ出航です。"
 	done
 
 OlivinePortPassage_MapEvents:

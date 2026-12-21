@@ -1,10 +1,10 @@
-	db "大顎@" ; species name
+	db "おおあご@" ; species name
 	dw 11, 250 ; height (dm), weight (hg)
 
-	db   "尖牙的頂端向後方"
-	next "傾斜生長。"
-	next "一旦被那排尖牙給"
+	db   "キバのさきがうしろに"
+	next "むかってはえている。"
+	next "いちどかみつかれたら"
 
-	page "緊緊咬住，"
-	next "獵物就再也沒有"
-	next "逃脫的希望了。@"
+	page "えものはもう"
+	next "にげだすことは"
+	next "できないのだ。@"

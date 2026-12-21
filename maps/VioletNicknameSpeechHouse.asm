@@ -24,20 +24,20 @@ VioletNicknameSpeechHouseBirdScript:
 	end
 
 VioletNicknameSpeechHouseTeacherText:
-	text "她會用自己喜歡"
-	line "的食物來取名字。"
-	para "我是說，"
-	line "她給寶可夢"
-	cont "取的暱稱。"
+	text "すきなたべものの"
+	line "なまえをつけるのよ。"
+	para "あ、ポケモンの"
+	line "ニックネームの"
+	cont "はなしよ。"
 	done
 
 VioletNicknameSpeechHouseLassText:
-	text "我叫我的波波"
-	line "「草莓」！"
+	text "わたしのポッポは"
+	line "「いちご」なの！"
 	done
 
 VioletNicknameSpeechHouseBirdText:
-	text "草莓：啾啾！"
+	text "いちご「ピピッ！"
 	done
 
 VioletNicknameSpeechHouse_MapEvents:

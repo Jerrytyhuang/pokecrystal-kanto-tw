@@ -52,47 +52,47 @@ Route4HiddenUltraBall:
 	hiddenitem ULTRA_BALL, EVENT_ROUTE_4_HIDDEN_ULTRA_BALL
 
 BirdKeeperHankSeenText:
-	text "我正在培育寶可夢"
-	line "要不要和我對戰？"
+	text "そだてちゅうなんだ。"
+	line "しょうぶしないか？"
 	done
 
 BirdKeeperHankBeatenText:
-	text "唔！這場輸掉了…"
+	text "ぐっ！まけた…"
 	done
 
 BirdKeeperHankAfterBattleText:
-	text "如果有特別想培育"
-	line "的寶可夢，"
+	text "そだてたいポケモンが"
+	line "いるなら"
 
-	para "就先派牠上場，"
-	line "然後馬上換下來。"
+	para "せんとうにだして"
+	line "すぐひっこめるんだ。"
 
-	para "這樣做就對了。"
+	para "それがコツだぞ。"
 	done
 
 PicnickerHopeSeenText:
-	text "我有種會贏的"
-	line "預感呢。"
+	text "かてるよかんが"
+	line "するわ。"
 
-	para "看看我猜得"
-	line "對不對吧！"
+	para "あたるかどうか"
+	line "みててね！"
 	done
 
 PicnickerHopeBeatenText:
-	text "啊，你太強了啦。"
+	text "ああ、つよすぎだわ。"
 	done
 
 PicnickerHopeAfterBattleText:
-	text "聽說月見山有皮皮"
-	line "會出現。"
+	text "おつきみやまに"
+	line "ピッピがいるって。"
 
-	para "可是牠們到底在"
-	line "哪裡呢？"
+	para "でもいったいどこに"
+	line "いるのかな？"
 	done
 
 PicnickerSharonSeenText:
-	text "嗯…"
-	line "我…"
+	text "うーん…"
+	line "ぼくは…"
 	done
 
 PicnickerSharonBeatenText:
@@ -100,15 +100,15 @@ PicnickerSharonBeatenText:
 	done
 
 PicnickerSharonAfterBattleText:
-	text "……我再去多訓練"
-	line "一下吧…"
+	text "…もっとしゅぎょう"
+	line "してくるよ…"
 	done
 
 MtMoonSquareSignText:
-	text "月見山廣場"
+	text "おつきみやまひろば"
 
-	para "沿著樓梯往上走"
-	line "就到了。"
+	para "かいだんをのぼった"
+	line "さきにある。"
 	done
 
 Route4_MapEvents:

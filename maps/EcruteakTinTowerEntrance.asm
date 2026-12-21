@@ -150,113 +150,113 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 	step_end
 
 EcruteakTinTowerEntranceSageText:
-	text "沒有緣朱道館徽章"
-	line "的人，一律禁止"
-	cont "進入鈴鐺塔。"
+	text "エンジュバッジを"
+	line "持たない者は"
+	cont "スズの塔に入れぬ。"
 
-	para "不好意思，"
-	line "請你離開吧。"
+	para "すまないが"
+	line "引き取ってくれ。"
 	done
 
 EcruteakTinTowerEntranceSageText_GotFogBadge:
-	text "沒有緣朱道館徽章"
-	line "的人，一律禁止"
-	cont "進入鈴鐺塔。"
+	text "エンジュバッジを"
+	line "持たない者は"
+	cont "スズの塔に入れぬ。"
 
-	para "啊！"
+	para "あっ！"
 
-	para "這是緣朱道館的"
-	line "徽章！請進吧。"
+	para "それはエンジュの"
+	line "バッジ！お通りを。"
 	done
 
 EcruteakTinTowerEntranceSageText_NoClearBell:
-	text "發生了重大的"
-	line "異變。"
+	text "重大な異変が"
+	line "起きたのだ。"
 
-	para "非常抱歉，目前"
-	line "無法讓你通過，"
-	cont "請回吧。"
+	para "申し訳ないが今は"
+	line "通すことができない。"
+	cont "戻ってくれ。"
 
-	para "……能撫慰心靈之"
-	line "物……"
+	para "……心を鎮めるもの…"
+	line "…"
 
-	para "三賢者大人說的話"
-	line "總是這麼深奧……"
+	para "三賢者様の言葉は"
+	line "いつも奥深い……"
 	done
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
-	text "發生了重大的"
-	line "異變。"
+	text "重大な異変が"
+	line "起きたのだ。"
 
-	para "非常抱歉，目前"
-	line "無法讓你通過，"
-	cont "請回吧。"
+	para "申し訳ないが今は"
+	line "通すことができない。"
+	cont "戻ってくれ。"
 
 	para "…………"
 
-	para "啊！"
+	para "あっ！"
 
-	para "這陣透明鈴鐺的"
-	line "聲音……！"
+	para "この透明な鈴の"
+	line "音色は……！"
 
-	para "真是……太動聽了！"
+	para "なんと美しい！"
 
-	para "我從未聽過如此"
-	line "澄澈優美的音色！"
+	para "これほど澄んだ"
+	line "音色は初めてだ！"
 
-	para "這道鈴聲映照出"
-	line "持有者的心靈。"
+	para "この鈴は持つ者の"
+	line "心を映し出す。"
 
-	para "你……"
+	para "きみなら……"
 
-	para "也許真的有資格"
-	line "踏進鈴鐺塔。"
+	para "スズの塔に入る"
+	line "資格があるかもしれぬ"
 
-	para "請進吧。"
+	para "お通りください。"
 	done
 
 EcruteakTinTowerEntranceSageText_PleaseDoGoOn:
-	text "請進吧。"
+	text "どうぞお通りを。"
 	done
 
 EcruteakTinTowerEntranceSageText_HeardClearBell:
-	text "這道鈴聲映照出"
-	line "持有者的心靈。"
+	text "この鈴は持つ者の"
+	line "心を映し出す。"
 
-	para "你……"
+	para "きみなら……"
 
-	para "也許真的有資格"
-	line "踏進鈴鐺塔。"
+	para "スズの塔に入る"
+	line "資格があるかもしれぬ"
 
-	para "請進吧。"
+	para "お通りください。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "前方的鈴鐺塔是"
-	line "一座神聖而美麗"
-	cont "的九層高塔。"
+	text "この先のスズの塔は"
+	line "神聖で美しい"
+	cont "九重の塔だ。"
 
-	para "凡是仰望它的人，"
-	line "心靈都會獲得"
-	cont "平靜。"
+	para "見上げるだけで"
+	line "心が安らぐと"
+	cont "言われている。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "鈴鐺塔震動了！"
+	text "スズの塔が揺れた！"
 
-	para "一定是那隻寶可夢"
-	line "回到塔頂了！"
+	para "あのポケモンが"
+	line "戻ってきたのだ！"
 	done
 
 EcruteakTinTowerEntranceGrampsText:
-	text "兩座高塔……"
-	line "兩隻寶可夢……"
+	text "二つの塔……"
+	line "二匹のポケモン……"
 
-	para "但其中一座燒毀"
-	line "之後，兩隻寶可夢"
-	cont "便雙雙飛走，"
+	para "だが一つの塔が焼け"
+	line "二匹は共に飛び去り"
+	cont "二度と"
 
-	para "再也沒有回來過。"
+	para "戻らなかったのだ。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:

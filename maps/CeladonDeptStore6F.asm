@@ -90,10 +90,10 @@ CeladonDeptStore6FVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "美味之水　¥200@"
-	db "勁爽汽水　¥300@"
-	db "果汁牛奶　¥350@"
-	db "取消@"
+	db "おいしい水 ¥200@"
+	db "サイコソーダ ¥300@"
+	db "ミックスオレ ¥350@"
+	db "やめる@"
 
 CeladonDeptStore6FDirectory:
 	jumptext CeladonDeptStore6FDirectoryText
@@ -102,47 +102,47 @@ CeladonDeptStore6FElevatorButton: ; unreferenced
 	jumpstd ElevatorButtonScript
 
 CeladonVendingText:
-	text "是自動販賣機！"
-	line "來看看有什麼吧。"
+	text "自動販売機だ！"
+	line "何を買おうかな。"
 	done
 
 CeladonClangText:
-	text "哐啷！"
+	text "ガタン！"
 
 	para "@"
 	text_ram wStringBuffer3
 	text_start
-	line "掉出來了。"
+	line "が出てきた。"
 	done
 
 CeladonVendingNoMoneyText:
-	text "哎呀，"
-	line "錢不夠……"
+	text "おっと、"
+	line "お金が足りない……"
 	done
 
 CeladonVendingNoSpaceText:
-	text "已經放不下"
-	line "更多東西了……"
+	text "これ以上"
+	line "持てないぞ……"
 	done
 
 CeladonDeptStore6FSuperNerdText:
-	text "有輪盤抽獎的"
-	line "自動販賣機……"
+	text "ルーレット付きの"
+	line "自動販売機か……"
 
-	para "現在已經"
-	line "很少見了呢。"
+	para "最近はめったに"
+	line "見ないわね。"
 	done
 
 CeladonDeptStore6FYoungsterText:
-	text "哎！這裡沒有"
-	line "遊戲可以玩！"
+	text "えー！ここはゲーム"
+	line "できないんだ！"
 
-	para "我好想玩喔……"
+	para "遊びたかったのに…"
 	done
 
 CeladonDeptStore6FDirectoryText:
-	text "六樓：頂樓廣場"
-	line "自動販賣機"
+	text "6F 屋上広場"
+	line "自動販売機"
 	done
 
 CeladonDeptStore6F_MapEvents:

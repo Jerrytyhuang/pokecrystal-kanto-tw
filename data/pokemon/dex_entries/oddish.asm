@@ -1,10 +1,10 @@
-	db "雜草@" ; species name
+	db "ざっそう@" ; species name
 	dw 5, 54 ; height (dm), weight (hg)
 
-	db   "白天為了躲避刺眼"
-	next "的陽光，會躲在"
-	next "陰涼的地底下面。"
+	db   "昼間はまぶしい光を"
+	next "避けて涼しい地面の"
+	next "中に潜っている。"
 
-	page "到了夜晚就會透過"
-	next "沐浴月光來吸收"
-	next "能量成長茁壯。@"
+	page "夜になると月の光を"
+	next "たくさん浴びて"
+	next "元気に成長する。@"

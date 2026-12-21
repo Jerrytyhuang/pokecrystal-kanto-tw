@@ -111,144 +111,144 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "莉佳：妳好……"
-	line "今天天氣真好呢，"
+	text "エリカ：こんにちは…"
+	line "いいお天気ですね、"
 
-	para "好舒服喔……"
-	line "讓人好想打瞌睡…"
+	para "気持ちよくて…"
+	line "眠くなりますね…"
 
-	para "我叫做莉佳，"
-	line "是玉蟲道館的"
-	cont "道館館主。"
+	para "私はエリカ、"
+	line "タマムシジムの"
+	cont "リーダーです。"
 
-	para "……哎呀？你是"
-	line "從城都遠道而來的"
-	cont "嗎？真難得呢……"
+	para "…あら？ジョウトから"
+	line "いらっしゃったの？"
+	cont "珍しいですね…"
 
-	para "喔，抱歉，我沒有"
-	line "注意到你想來"
-	cont "挑戰我呢。"
+	para "あら、ごめんなさい。"
+	line "挑戦にいらしたのに"
+	cont "気づきませんでした。"
 
-	para "好吧，但我是不會"
-	line "輸的喔。"
+	para "でも、私も負けません"
+	line "わよ。"
 	done
 
 ErikaBeatenText:
-	text "莉佳：哎呀！"
-	line "我認輸了……"
+	text "エリカ：あらあ！"
+	line "負けましたわ…"
 
-	para "你真的非常強呢…"
+	para "本当に強いですね…"
 
-	para "這個彩虹徽章"
-	line "就送給你吧……"
+	para "レインボーバッジを"
+	line "差し上げますね…"
 	done
 
 PlayerReceivedRainbowBadgeText:
-	text "<PLAYER>獲得了"
-	line "彩虹徽章！"
+	text "<PLAYER>は"
+	line "レインボーバッジ入手"
 	done
 
 ErikaExplainTMText:
-	text "莉佳：這是一場"
-	line "很愉快的對戰呢。"
+	text "エリカ：楽しい"
+	line "試合でしたわ。"
 
-	para "我也受到激勵了。"
-	line "請收下這個"
-	cont "招式學習器吧。"
+	para "私も刺激を受けました"
+	line "このわざマシンを"
+	cont "どうぞ。"
 
-	para "裡面是終極吸取。"
+	para "ギガドレインです。"
 
-	para "它可以吸取對手"
-	line "一半的傷害，"
-	cont "來回復寶可夢的"
-	cont "體力喔。"
+	para "与えたダメージの"
+	line "半分を吸い取って"
+	cont "ポケモンの体力を"
+	cont "回復する技です。"
 
-	para "如果你喜歡的話，"
-	line "請拿去用吧……"
+	para "よろしければ"
+	line "使ってくださいね…"
 	done
 
 ErikaAfterBattleText:
-	text "莉佳：輸了的感覺"
-	line "真不好受呢……"
+	text "エリカ：負けるのは"
+	line "悔しいですね…"
 
-	para "但知道這世上有"
-	line "這麼強的訓練家，"
+	para "でもこんなに強い"
+	line "トレーナーがいると"
 
-	para "也會激勵我變得"
-	line "更強喔……"
+	para "私も強くなろうと"
+	line "思えますわ…"
 	done
 
 LassMichelleSeenText:
-	text "你覺得只有女生的"
-	line "道館很稀奇嗎？"
+	text "女の子だけのジムは"
+	line "珍しいですか？"
 	done
 
 LassMichelleBeatenText:
-	text "啊，討厭啦！"
+	text "もう、いやだわ！"
 	done
 
 LassMichelleAfterBattleText:
-	text "我只是不小心"
-	line "大意而已啦！"
+	text "ちょっと油断"
+	line "しただけですわ！"
 	done
 
 PicnickerTanyaSeenText:
-	text "喔，要對戰嗎？"
-	line "雖然有點可怕，"
-	cont "但好吧！"
+	text "あら、勝負ですか？"
+	line "ちょっと怖いけど"
+	cont "いいですよ！"
 	done
 
 PicnickerTanyaBeatenText:
-	text "喔，就這樣嗎？"
+	text "あら、もう終わり？"
 	done
 
 PicnickerTanyaAfterBattleText:
-	text "哇，你有這麼多"
-	line "徽章啊！難怪"
-	cont "我贏不了你！"
+	text "まあ、バッジが"
+	line "たくさん！どうりで"
+	cont "勝てないわけですわ！"
 	done
 
 BeautyJuliaSeenText:
-	text "你剛才是在看花，"
-	line "還是在看我呢？"
+	text "今、花を見てました？"
+	line "それとも私？"
 	done
 
 BeautyJuliaBeatenText:
-	text "真討厭！"
+	text "もう、いやだわ！"
 	done
 
 BeautyJuliaAfterBattleText:
-	text "要怎麼樣才能變得"
-	line "像莉佳大人一樣"
-	cont "端莊淑女呢？"
+	text "どうすればエリカ様"
+	line "みたいに上品な"
+	cont "女性になれるかしら？"
 	done
 
 TwinsJoAndZoe1SeenText:
-	text "讓你見識莉佳教我們"
-	line "的寶可夢招式吧！"
+	text "エリカ様に習った"
+	line "ポケモンの技を"
 	done
 
 TwinsJoAndZoe1BeatenText:
-	text "啊…我們輸了…"
+	text "ああ…負けたわ…"
 	done
 
 TwinsJoAndZoe1AfterBattleText:
-	text "莉佳大人會幫我們"
-	line "報仇的！"
+	text "エリカ様が仇を"
+	line "討ってくださるわ！"
 	done
 
 TwinsJoAndZoe2SeenText:
-	text "我們會保護好"
-	line "莉佳大人的！"
+	text "私たちはエリカ様を"
+	line "お守りしますの！"
 	done
 
 TwinsJoAndZoe2BeatenText:
-	text "我們贏不了……"
+	text "勝てませんでした…"
 	done
 
 TwinsJoAndZoe2AfterBattleText:
-	text "莉佳大人可是比我們"
-	line "強非常多喔！"
+	text "エリカ様は私たちより"
+	line "ずっとお強いのよ！"
 	done
 
 CeladonGym_MapEvents:

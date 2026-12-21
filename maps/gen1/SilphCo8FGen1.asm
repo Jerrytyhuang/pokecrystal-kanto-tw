@@ -60,72 +60,72 @@ SilphCo8FG1Door1Script:
 
 
 TrainerSilphCo8FG1ASeenText:
-	text "你就到此"
-	line "為止了！"
+	text "おまえもここ"
+	line "までだな！"
 	done
 
 TrainerSilphCo8FG1ABeatenText:
-	text "毅力"
-	line "不夠！"
+	text "根性が"
+	line "足りねえ！"
 	done
 
 TrainerSilphCo8FG1AAfterText:
-	text "你要是不回頭，"
-	line "我就要叫"
-	cont "支援了！"
+	text "引き返さねえなら"
+	line "応援を"
+	cont "呼ぶぞ！"
 	done
 
 TrainerSilphCo8FG1BSeenText:
-	text "你給我們"
-	line "惹麻煩了！"
+	text "おれたちの邪魔"
+	line "しやがって！"
 	done
 
 TrainerSilphCo8FG1BBeatenText:
-	text "咦？"
-	line "我輸了？"
+	text "えっ？"
+	line "負けたのか？"
 	done
 
 TrainerSilphCo8FG1BAfterText:
-	text "你覺得西爾佛"
-	line "大樓的迷宮"
-	cont "怎麼樣？"
+	text "シルフビルの"
+	line "迷路はどうだ？"
+	cont "おもしろいだろ？"
 	done
 
 TrainerSilphCo8FG1CSeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "おれはロケット"
+	line "4兄弟のひとりだ！"
 	done
 
 TrainerSilphCo8FG1CBeatenText:
-	text "嗚！"
-	line "兄弟們啊！"
+	text "ううっ！"
+	line "兄弟たちよ！"
 	done
 
 TrainerSilphCo8FG1CAfterText:
-	text "剩下的就交給"
-	line "我的兄弟們了！"
+	text "あとはほかの"
+	line "兄弟に任せたぜ！"
 	done
 
 SilphCo8FG1SilphWorkerMScriptText:
-	text "西爾佛公司"
-	line "是不是"
-	cont "完蛋了……"
+	text "シルフカンパニーは"
+	line "もうおしまい"
+	cont "なのかしら……"
 	done
 
 SilphCo8FG1SilphWorkerMScriptAfterText:
-	text "謝謝你"
-	line "救了我們！"
+	text "助けてくれて"
+	line "ありがとう！"
 	done
 
 SilphCo8FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "ドアが開いた！"
 	done
 
 SilphCo8FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "くそっ！"
+	line "カードキーが必要だ！"
 	done
 SilphCo8FGen1_MapEvents:
 	db 0, 0 ; filler

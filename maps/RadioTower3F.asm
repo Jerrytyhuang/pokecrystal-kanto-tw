@@ -155,133 +155,133 @@ RadioTower3FPokemonMusicSign:
 	jumptext RadioTower3FPokemonMusicSignText
 
 RadioTower3FSuperNerdText:
-	text "我們錄下了所有已發"
-	line "現寶可夢的叫聲，大"
-	cont "概有200種左右吧。"
+	text "みつかってるポケモンの"
+	line "なきごえをぜんぶ"
+	cont "200しゅるいろくおん"
 	done
 
 RadioTower3FGymGuideText_Rockets:
-	text "對訓練家來說，寶可"
-	line "夢是最心愛的夥伴。"
-	para "火箭隊竟然想控制寶"
-	line "可夢，真是太過分了"
+	text "トレーナーにとって"
+	line "ポケモンはあいぼうだ。"
+	para "あやつろうとするなんて"
+	line "ロケットだんはひどい！"
 	cont "。"
 	done
 
 RadioTower3FGymGuideText:
-	text "我們24小時全年無休"
-	line "地播放精彩節目。"
-	para "我也要像這樣全天候"
-	line "努力！"
+	text "24じかんねむらずに"
+	line "ほうそうしているんだ。"
+	para "ぼくもそれくらい"
+	line "がんばらないとな！"
 	done
 
 RadioTower3FCooltrainerFPleaseSaveDirectorText:
-	text "火箭隊的老大把自己"
-	line "反鎖在裡面了。"
-	para "不過局長知道怎麼打"
-	line "開，他在5樓。"
-	para "拜託你去救救他！"
+	text "ロケットだんのボスが"
+	line "なかにとじこもってる。"
+	para "きょくちょうがあけかた"
+	line "をしってる。5Fだ。"
+	para "たすけてあげてくれ！"
 	done
 
 RadioTower3FCooltrainerFIsDirectorSafeText:
-	text "局長他沒事吧？"
+	text "きょくちょうはぶじか？"
 	done
 
 RadioTower3FCooltrainerFYoureMyHeroText:
-	text "謝謝你！你是我的英"
-	line "雄！"
-	para "這是我的一點謝意。"
+	text "ありがとう！きみは"
+	line "えいゆうだよ！"
+	para "これがおれいだ。"
 	done
 
 RadioTower3FCooltrainerFItsSunnyDayText:
-	text "這是「大晴天」，能在"
-	line "一段時間內提升火屬"
-	cont "性招式的威力喔。"
+	text "にほんばれだ。しばらく"
+	line "ほのおタイプのわざの"
+	cont "いりょくがあがるんだ。"
 	done
 
 RadioTower3FCooltrainerFYouWereMarvelousText:
-	text "你剛才真是太帥了！"
+	text "さっきはかっこよかった"
 	done
 
 GruntM7SeenText:
-	text "我接到了嚴格的命令"
-	line "，要徹底擊潰任何敢"
-	cont "挑戰火箭隊的傢伙！"
+	text "ロケットだんにさからう"
+	line "やつはぜんぶつぶせって"
+	cont "めいれいされてんだ！"
 	done
 
 GruntM7BeatenText:
-	text "什麼？！"
+	text "なんだってーっ？！"
 	done
 
 GruntM7AfterBattleText:
-	text "我辜負了任務……會被"
-	line "扣薪水的啦……"
+	text "しっぱいした……きゅう"
+	line "りょうをへらされる……"
 	done
 
 GruntM8SeenText:
-	text "指揮寶可夢去做壞事"
-	line "真是太爽了。"
+	text "ポケモンでわるさを"
+	line "するのはさいこうだな。"
 	done
 
 GruntM8BeatenText:
-	text "開什麼玩笑！"
+	text "じょうだんじゃないぞ！"
 	done
 
 GruntM8AfterBattleText:
-	text "輸掉的感覺真差！可"
-	line "惡！最討厭沒用的寶"
-	cont "可夢了！"
+	text "まけるのはいやだ！"
+	line "くそっ！つかえない"
+	cont "ポケモンだいきらいだ！"
 	done
 
 GruntM9SeenText:
-	text "鐵門為什麼打開了？"
-	line "該不會是你幹的好事"
-	cont "吧？"
+	text "シャッターがあいてる？"
+	line "まさかおまえのしわざ"
+	cont "なのか？"
 	done
 
 GruntM9BeatenText:
-	text "完了……"
+	text "おわりだ……"
 	done
 
 GruntM9AfterBattleText:
-	text "什麼？！你連地下通"
-	line "道裡的弟兄都打贏了"
-	cont "？怎麼可能？"
+	text "なにぃ？ちかのなかま"
+	line "までたおしたってのか？"
+	cont "うそだろ？"
 	done
 
 ScientistMarcSeenText:
-	text "一個不認識的小鬼在"
-	line "這裡晃什麼？你是誰"
+	text "しらないこどもが"
+	line "うろうろするな。だれだ"
 	cont "？"
 	done
 
 ScientistMarcBeatenText:
-	text "嘖！小看你了！"
+	text "ちっ！あまくみたぜ！"
 	done
 
 ScientistMarcAfterBattleText:
-	text "噗哈哈……"
-	para "只要在這裡，我就能"
-	line "發射要多強有多強的"
-	cont "電波！"
+	text "プハハッ……"
+	para "ここからならいくらでも"
+	line "つよいでんぱを"
+	cont "だせるんだぜ！"
 	done
 
 RadioTower3FCardKeySlotText:
-	text "是鑰匙卡的插槽。"
+	text "カードキーのさしぐちだ"
 	done
 
 InsertedTheCardKeyText:
-	text "<PLAYER>插入了鑰匙"
-	line "卡！"
+	text "<PLAYER>はカードキーを"
+	line "さしこんだ！"
 	done
 
 RadioTower3FPersonnelSignText:
-	text "3樓 人事部"
+	text "3F じんじぶ"
 	done
 
 RadioTower3FPokemonMusicSignText:
-	text "寶可夢音樂"
-	para "主持人 DJ阿Ben"
+	text "ポケモンミュージック"
+	para "パーソナリティ セージ"
 	done
 
 RadioTower3F_MapEvents:

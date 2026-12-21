@@ -1,85 +1,85 @@
 BethExhilaratingRideText:
-	text "你還記得我可愛的"
+	text "あたしのかわいい"
 	line "@"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "おぼえてる？"
 
 	para "@"
 	text_ram wStringBuffer4
-	text "跑得"
-	line "非常快喔。"
+	text "はしるのが"
+	line "とってもはやいの。"
 
-	para "騎在牠背上全速奔"
-	line "馳時，那種感覺真"
-	cont "是太痛快了！"
+	para "せなかにのって"
+	line "ぜんそくりょくで"
+	cont "はしるとさいこうよ！"
 	done
 
 BethDefeatedMonText:
-	text "對了，你以前看過"
+	text "そういえばみたこと"
 	line "@"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "ある？"
 
-	para "我剛剛跟一隻對戰"
-	line "過了……"
+	para "さっき1ぴきと"
+	line "しょうぶしたんだけど…"
 
-	para "牠的速度比我想像"
-	line "中快很多，讓我嚇"
-	cont "了一跳。"
+	para "おもったよりはやくって"
+	line "びっくりしちゃったわ。"
+	cont "ほんとにおどろいたの。"
 
-	para "當然，最後還是我"
-	line "贏了。"
+	para "もちろんかったのは"
+	line "あたしだけどね。"
 	done
 
 BethLostAMonText:
-	text "喔，我剛才看到野"
-	line "生的@"
+	text "あ、さっきやせいの"
+	line "みたの！@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "我想收服牠的時候"
-	line "，才發現精靈球全"
-	cont "部用光了。"
+	para "つかまえようとしたら"
+	line "ボールがぜんぶ"
+	cont "なくなってたのよ。"
 
-	para "平常不檢查道具的"
-	line "話，重要關頭可是"
-	cont "會不夠用的。"
+	para "どうぐのチェックは"
+	line "いつもしておかないと"
+	cont "こまっちゃうわね。"
 
-	para "希望你能從我的失"
-	line "誤中學到教訓。"
+	para "あたしのしっぱいを"
+	line "いかしてね。"
 	done
 
 BethBattleRematchText:
-	text "要不要來對戰呢？"
-	line "這次我一定要贏！"
+	text "しょうぶしない？"
+	line "こんどはかつわよ！"
 
-	para "我會在@"
+	para "あたし、@"
 	text_ram wStringBuffer5
 	text_start
-	line "附近等你，記得來"
-	cont "找我喔！"
+	line "あたりでまってるから"
+	cont "きてよね！"
 	done
 
 BethHangUpText:
-	text "好的，掰掰！"
+	text "じゃあ、またね！"
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "改天再一起對戰吧"
+	text "またこんどしょうぶよ！"
 	line "！"
 	done
 
 BethReminderText:
-	text "嗯……<PLAY_G>？"
-	line "怎麼了嗎？"
+	text "あの…<PLAY_G>？"
+	line "どうしたの？"
 
-	para "你忘記我們的約定"
-	line "了嗎？"
+	para "やくそくわすれちゃった"
+	line "のかしら？"
 
 	para "@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "我就在那裡等你喔"
+	para "そこでまってるわよ！"
 	line "。"
 	done

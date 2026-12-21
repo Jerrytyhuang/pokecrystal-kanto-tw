@@ -148,118 +148,118 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "哇哈哈哈！"
+	text "わっはっは！"
 
-	para "你竟然能來到"
-	line "這裡啊！"
+	para "よくここまで"
+	line "たどり着いたな！"
 
-	para "先告訴你，"
-	line "我可是很強的！"
+	para "先に言っておくが"
+	line "俺は強いぞ！"
 
-	para "我的寶可夢能"
-	line "碎岩斷骨！"
+	para "俺のポケモンは"
+	line "岩をも砕くぜ！"
 
-	para "看好了！"
+	para "見ていろよ！"
 	done
 
 ChuckIntroText2:
-	text "阿四：喝啊！"
+	text "シジマ「せやあっ！」"
 	line "……"
 
-	para "喔喔喔啊！"
+	para "おおおっ！"
 	done
 
 ChuckIntroText3:
-	text "怎樣！嚇到了吧！"
+	text "どうだ！驚いたか！"
 
-	para "什麼？"
-	line "這跟寶可夢無關？"
-	cont "說得也是！"
+	para "なに？"
+	line "ポケモンに関係ない？"
+	cont "それもそうだな！"
 
-	para "來吧，一決勝負！"
+	para "よし、勝負だ！"
 	done
 
 ChuckLossText:
-	text "咦？什麼？"
-	line "我輸了？"
+	text "え？なんだって？"
+	line "俺が負けた？"
 
-	para "真有你的！"
-	line "你配得上這枚"
-	cont "打擊徽章！"
+	para "やるじゃないか！"
+	line "お前はショックバッジ"
+	cont "にふさわしいぞ！"
 	done
 
 GetStormBadgeText:
-	text "<PLAYER>獲得了"
-	line "打擊徽章！"
+	text "<PLAYER>は"
+	line "ショックバッジを得た"
 	done
 
 ChuckExplainBadgeText:
-	text "擁有打擊徽章，"
-	line "連交換來的寶可夢"
-	cont "在等級70以下"
-	cont "都會乖乖聽話。"
+	text "ショックバッジで"
+	line "交換したポケモンも"
+	cont "レベル70まで"
+	cont "言うことを聞くぞ。"
 
-	para "此外，在戰鬥外"
-	line "也能使用飛翔了。"
+	para "さらに外でも"
+	line "そらをとぶが使える！"
 
-	para "來，這個也拿去！"
+	para "これも持ってけ！"
 	done
 
 ChuckExplainTMText:
-	text "裡面裝的是"
-	line "爆裂拳。"
+	text "中身は"
+	line "ばくれつパンチだ。"
 
-	para "雖然不太容易命中"
-	line "但只要打中，"
-	cont "就能讓對手混亂！"
+	para "当たりにくいが"
+	line "当たれば相手を"
+	cont "混乱させられるぞ！"
 	done
 
 ChuckAfterText:
-	text "哇哈哈哈！跟你"
-	line "對戰真是痛快！"
+	text "わっはっは！"
+	line "熱い勝負だったぜ！"
 
-	para "不過輸了就是輸了"
+	para "負けは負けだ。"
 	line "！"
 
-	para "從今天起，我要"
-	line "一天修行24小時！"
+	para "今日から俺は"
+	line "1日24時間修行するぞ"
 	done
 
 BlackbeltYoshiSeenText:
-	text "我和寶可夢之間"
-	line "有著堅定的羈絆。"
+	text "俺とポケモンには"
+	line "堅い絆がある。"
 
-	para "這份情誼絕不會"
-	line "被打破！"
+	para "この絆は絶対に"
+	line "砕けやしない！"
 	done
 
 BlackbeltYoshiBeatenText:
-	text "這不是真的！"
+	text "信じられん！"
 	done
 
 BlackbeltYoshiAfterText:
-	text "看來你和寶可夢"
-	line "之間也有著深厚的"
-	cont "羈絆啊！"
+	text "お前とポケモンにも"
+	line "強い絆があるよう"
+	cont "だな！"
 	done
 
 BlackbeltLaoSeenText:
-	text "我們武道家"
-	line "無所畏懼！"
+	text "俺たち格闘家に"
+	line "恐れるものなし！"
 	done
 
 BlackbeltLaoBeatenText:
-	text "太令人震驚了！"
+	text "なんたる衝撃！"
 	done
 
 BlackbeltLaoAfterText:
-	text "格鬥屬性寶可夢"
-	line "最怕超能力了……"
+	text "かくとうタイプは"
+	line "エスパーが苦手だ……"
 	done
 
 BlackbeltNobSeenText:
-	text "廢話少說。"
-	line "用拳頭來對話吧！"
+	text "問答無用。"
+	line "拳で語り合おうぜ！"
 	done
 
 BlackbeltNobBeatenText:
@@ -267,23 +267,23 @@ BlackbeltNobBeatenText:
 	done
 
 BlackbeltNobAfterText:
-	text "我輸了！"
-	line "無話可說！"
+	text "負けた！"
+	line "文句なしだ！"
 	done
 
 BlackbeltLungSeenText:
-	text "我狂怒的鐵拳會"
-	line "粉碎你的寶可夢！"
+	text "俺の鉄拳が"
+	line "お前を粉砕するぜ！"
 	done
 
 BlackbeltLungBeatenText:
-	text "我反而被粉碎了！"
+	text "逆に砕かれた！"
 	done
 
 BlackbeltLungAfterText:
-	text "我的寶可夢輸了……"
-	line "我的尊嚴也"
-	cont "碎了一地……"
+	text "ポケモンも負けた…"
+	line "俺のプライドも"
+	cont "粉々だ……"
 	done
 
 CianwoodGym_MapEvents:

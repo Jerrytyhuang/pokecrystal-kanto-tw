@@ -1,10 +1,10 @@
-	db "鴨子@" ; species name
+	db "あひる@" ; species name
 	dw 8, 196 ; height (dm), weight (hg)
 
-	db   "只有在牠那沉睡中"
-	next "的腦細胞剛好意外"
-	next "清醒過來的時候，"
+	db   "いつも眠っている"
+	next "脳の細胞が"
+	next "たまたま目覚めたとき"
 
-	page "牠才有辦法使出"
-	next "強大無比的神祕"
-	next "念力招式。@"
+	page "にだけ、強大な"
+	next "不思議な念力を"
+	next "使うことができる。@"

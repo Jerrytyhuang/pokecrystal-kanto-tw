@@ -13,19 +13,19 @@ CeladonMansionRoofGraffiti:
 	jumptext CeladonMansionRoofGraffitiText
 
 CeladonMansionRoofFisherText:
-	text "高高的地方——"
-	line "我最喜歡了！"
+	text "たかいところが"
+	line "だいすきさ！"
 
-	para "要說比我更愛"
-	line "高處的東西，"
-	cont "大概只有煙了吧！"
+	para "おれよりたかいところ"
+	line "がすきなのは"
+	cont "けむりくらいだぜ！"
 	done
 
 CeladonMansionRoofGraffitiText:
-	text "牆上有塗鴉……"
+	text "カベにラクガキだ……"
 
-	para "<PLAYER>替它"
-	line "加上了小鬍子！"
+	para "<PLAYER>は"
+	line "ヒゲをかきくわえた！"
 	done
 
 CeladonMansionRoof_MapEvents:

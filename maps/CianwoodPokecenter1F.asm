@@ -36,75 +36,75 @@ CianwoodPokecenter1FSuperNerdScript:
 	jumptextfaceplayer CianwoodPokecenter1FSuperNerdText
 
 CianwoodPokecenter1FLassText:
-	text "你見過那位"
-	line "寶可夢迷了嗎？"
+	text "ポケモンじまんの"
+	line "マニアにはあったかい？"
 
-	para "他總是到處炫耀"
-	line "自己稀有的寶可夢"
-	cont "呢。"
+	para "めずらしいポケモンを"
+	line "いつもみんなに"
+	cont "みせびらかしてるぜ。"
 	done
 
 CianwoodGymGuideText:
-	text "這裡的道館訓練家"
-	line "全都是肌肉猛男。"
+	text "ここのジムトレーナーは"
+	line "みんなムキムキだぜ。"
 
-	para "我要是待在裡面，"
-	line "說不定會被他們"
-	cont "盯上呢。"
+	para "ぼくがはいったら"
+	line "ねらわれちゃうかも"
+	cont "しれないなあ。"
 
-	para "給你一點建議："
-	line "這裡的道館館主"
-	cont "擅長格鬥屬性。"
+	para "アドバイスをしてやる。"
+	line "ここのジムリーダーは"
+	cont "かくとうタイプつかい。"
 
-	para "用超能力屬性去"
-	line "擾亂他最有效了。"
+	para "エスパータイプで"
+	line "ほんろうするのが"
 
-	para "趁對方使出蠻力前"
-	line "一口氣解決掉吧！"
+	para "いちばんこうかてきだ。"
+	line "ちからまかせにくるまえ"
 
-	para "還有道館中央的"
-	line "那些大岩石，"
+	para "にかたづけよう。"
+	line "ジムのおおきないわは"
 
-	para "如果沒有按順序"
-	line "推開，就無法走到"
-	cont "館主面前。"
+	para "じゅんばんに"
+	line "おさないとリーダーの"
+	cont "まえにすすめないぞ。"
 
-	para "要是卡住了，"
-	line "就先出去重置吧。"
+	para "つまったらいったん"
+	line "そとにでてやりなおせ。"
 	done
 
 CianwoodGymGuideWinText:
-	text "<PLAYER>！你贏了！"
-	line "看你的表情就知道"
-	cont "了！"
+	text "<PLAYER>！かったね！"
+	line "かおをみればすぐに"
+	cont "わかるよ！"
 	done
 
 CianwoodPokecenter1FUnusedText1: ; unreferenced
-	text "你會不會很想向"
-	line "朋友炫耀自己的"
-	cont "寶可夢呢？"
+	text "ともだちにじまんの"
+	line "ポケモンをみせたく"
+	cont "ならない？"
 
-	para "我真想把培育好的"
-	line "寶可夢拿給桔梗市"
-	cont "的朋友看。"
+	para "そだてたポケモンを"
+	line "キキョウのともだちに"
+	cont "みせてあげたいんだ。"
 	done
 
 CianwoodPokecenter1FUnusedText2: ; unreferenced
-	text "我一直在和桔梗市"
-	line "的朋友連線對戰。"
+	text "キキョウのともだちと"
+	line "つうしんたいせんしてる"
 
-	para "現在是5勝7敗，"
-	line "我得加把勁才行！"
+	para "いまは5しょう7はい。"
+	line "もっとがんばらなきゃ！"
 	done
 
 CianwoodPokecenter1FSuperNerdText:
-	text "我最喜歡炫耀自己"
-	line "培育的寶可夢了！"
-	cont "你也是吧？"
+	text "そだてたポケモンを"
+	line "みせるのがだいすき！"
+	cont "きみもそうだろ？"
 
-	para "我要多打幾場對戰"
-	line "好好秀出我的"
-	cont "寶可夢！"
+	para "もっとしょうぶして"
+	line "ぼくのポケモンを"
+	cont "みせびらかすぞ！"
 	done
 
 CianwoodPokecenter1F_MapEvents:

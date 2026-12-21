@@ -540,337 +540,337 @@ Movement_Route32CooltrainerMReset2:
 	step_end
 
 Route32CooltrainerMText_WhatsTheHurry:
-	text "等一下！"
-	line "你在急什麼？"
+	text "ちょっとまて！"
+	line "いそいでいるのか？"
 	done
 
 Route32CooltrainerMText_AideIsWaiting:
-	text "你是<PLAYER>吧？"
-	para "有個戴眼鏡的人"
-	line "在找你喔。"
-	para "你自己去看看吧。"
-	line "他在寶可夢中心"
-	cont "等你。"
+	text "<PLAYER>だな？"
+	para "メガネをかけたひとが"
+	line "さがしていたぞ。"
+	para "じぶんでみにいけ。"
+	line "ポケモンセンターで"
+	cont "まっているぞ。"
 	done
 
 Route32CooltrainerMText_UnusedSproutTower:
-	text "你去過喇叭芽之塔"
-	line "了嗎？"
-	para "如果你來到桔梗市，"
-	line "大家都會希望你"
-	cont "在那裡修行。"
-	para "那可是訓練家的"
-	line "基本功。"
-	cont "去喇叭芽之塔吧！"
+	text "マダツボミのとうには"
+	line "いったのか？"
+	para "キキョウシティにきたら"
+	line "みんなそこで"
+	cont "しゅぎょうするんだ。"
+	para "トレーナーのきほんだ。"
+	line "マダツボミのとうへ"
+	cont "いくといいぞ！"
 	done
 
 Route32CooltrainerMText_VioletGym:
-	text "你去過寶可夢道館"
-	line "了嗎？"
-	para "在那裡可以考驗"
-	line "你和你的寶可夢。"
-	para "這是所有訓練家的"
-	line "必經之路！"
+	text "ポケモンジムには"
+	line "いったのか？"
+	para "おまえとポケモンの"
+	line "ちからをためすところだ"
+	para "トレーナーの"
+	line "とうりゅうもんさ！"
 	done
 
 Route32CooltrainerMText_HaveThisSeed:
-	text "你的寶可夢"
-	line "很不錯嘛。"
-	para "一定是在桔梗市"
-	line "一帶好好鍛鍊過了。"
-	para "道館的修行"
-	line "一定特別有幫助。"
-	para "這個送你，"
-	line "當作桔梗市的紀念。"
-	para "它能增強草屬性"
-	line "招式的威力。"
+	text "いいポケモンだな。"
+	line "キキョウのあたりで"
+	para "しっかりきたえた"
+	line "みたいだな。"
+	para "ジムのしゅぎょうが"
+	line "やくだったんだろう。"
+	para "これをやろう、"
+	line "キキョウのきねんだ。"
+	para "くさタイプのわざが"
+	line "つよくなるぞ。"
 	done
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:
-	text "你在桔梗市的經驗"
-	line "對你的旅程"
-	cont "一定很有幫助。"
+	text "キキョウでのけいけんは"
+	line "これからのたびの"
+	cont "やくにたつだろう。"
 	done
 
 Text_MillionDollarSlowpokeTail:
-	text "要不要來一條"
-	line "美味又營養的"
-	cont "呆呆獸尾巴？"
-	para "現在只要"
-	line "１００００００元！"
-	para "你一定會想要的！"
+	text "おいしくてえいような"
+	line "ヤドンのシッポは"
+	cont "いかがかな？"
+	para "いまだけなんと"
+	line "1000000えんだ！"
+	para "ほしいだろう？"
 	done
 
 Text_ThoughtKidsWereLoaded:
-	text "嘖！還以為現在"
-	line "的小孩都很有錢……"
+	text "ちっ！いまのガキは"
+	line "かねもちだとおもったが"
 	done
 
 Text_RefusedToBuySlowpokeTail:
-	text "你不要？"
-	line "那就走開。"
-	cont "去去去！"
+	text "いらないって？"
+	line "ならあっちへいけ。"
+	cont "しっ、しっ！"
 	done
 
 FisherJustinSeenText:
-	text "哇！"
-	para "你害我的魚跑了！"
+	text "うわあっ！"
+	para "さかながにげたぞ！"
 	done
 
 FisherJustinBeatenText:
-	text "撲通！"
+	text "ドボンッ！"
 	done
 
 FisherJustinAfterText:
-	text "冷靜、沉著……"
-	line "釣魚和寶可夢的"
-	cont "精髓是一樣的。"
+	text "れいせい、ちんちゃく…"
+	line "つりとポケモンの"
+	cont "しんずいはおなじだ。"
 	done
 
 FisherRalph1SeenText:
-	text "我釣魚和寶可夢"
-	line "都很拿手。"
-	para "才不會輸給"
-	line "小孩子！"
+	text "つりもポケモンも"
+	line "どっちもとくいなんだ。"
+	para "こどもには"
+	line "まけないぞ！"
 	done
 
 FisherRalph1BeatenText:
-	text "嘖！"
-	line "我太心急了……"
+	text "ちっ！"
+	line "あせりすぎたか……"
 	done
 
 FisherRalphAfterText:
-	text "釣魚是一輩子"
-	line "的熱情。"
-	para "寶可夢是一輩子"
-	line "的朋友！"
+	text "つりはいっしょうの"
+	line "じょうねつだ。"
+	para "ポケモンはいっしょうの"
+	line "ともだちだ！"
 	done
 
 FisherRalphSwarmText:
-	text "一、二、三……"
-	line "哇哈哈哈，"
-	cont "大豐收！"
-	cont "我釣夠了！"
-	para "小鬼，"
-	line "你想抓多少"
-	cont "就抓多少吧！"
+	text "いち、に、さん……"
+	line "わはははは！"
+	cont "だいりょうだ！"
+	cont "もうまんぞくだ！"
+	para "ぼうず、"
+	line "すきなだけつって"
+	cont "いいぞ！"
 	done
 
 Route32UnusedFisher1SeenText: ; unreferenced
-	text "我一直釣到"
-	line "同樣的寶可夢……"
-	para "也許對戰一下"
-	line "會轉運。"
+	text "おなじポケモンばっかり"
+	line "つれるんだよな……"
+	para "しょうぶをしたら"
+	line "うんがかわるかも。"
 	done
 
 Route32UnusedFisher1BeatenText: ; unreferenced
-	text "我最近真是"
-	line "諸事不順……"
+	text "さいきんぜんぜん"
+	line "ダメだなあ……"
 	done
 
 Route32UnusedFisher1AfterText: ; unreferenced
-	text "為什麼旁邊那個人"
-	line "總是釣到好的"
-	cont "寶可夢？"
+	text "なんでとなりのひとは"
+	line "いつもいいポケモンを"
+	cont "つれるんだろう？"
 	done
 
 Route32UnusedFisher2SeenText: ; unreferenced
-	text "嘿，我今天"
-	line "手氣正旺。"
-	cont "小鬼，來對戰吧？"
+	text "おう、きょうは"
+	line "ツイてるぞ。"
+	cont "ぼうず、しょうぶだ！"
 	done
 
 Route32UnusedFisher2BeatenText: ; unreferenced
-	text "唔。"
-	line "這次運氣不好。"
+	text "うむ。"
+	line "こんかいはふうんか。"
 	done
 
 Route32UnusedFisher2AfterText: ; unreferenced
-	text "想釣到好的"
-	line "寶可夢，就要有"
-	cont "好的釣竿。"
+	text "いいポケモンをつるには"
+	line "いいつりざおが"
+	cont "ひつようなんだ。"
 	done
 
 FisherHenrySeenText:
-	text "我的寶可夢？"
-	line "剛釣上來的！"
+	text "ぼくのポケモン？"
+	line "いまつったばかりさ！"
 	done
 
 FisherHenryBeatenText:
-	text "躍起？"
+	text "はねる？"
 	done
 
 FisherHenryAfterText:
-	text "剛釣上來的"
-	line "寶可夢，"
-	cont "比不上好好培育"
-	cont "過的寶可夢。"
+	text "つったばかりの"
+	line "ポケモンは"
+	cont "ちゃんとそだてたやつに"
+	cont "かなわないんだね。"
 	done
 
 YoungsterAlbertSeenText:
-	text "我沒見過你。"
-	para "你覺得自己"
-	line "很強嗎？"
+	text "みないかおだね。"
+	para "じぶんのことつよいと"
+	line "おもってるのか？"
 	done
 
 YoungsterAlbertBeatenText:
-	text "你好強！"
+	text "つよいなあ！"
 	done
 
 YoungsterAlbertAfterText:
-	text "我要用我喜歡的"
-	line "寶可夢成為最強。"
-	para "我才不用大家都在"
-	line "用的那些強大"
-	cont "寶可夢。"
+	text "すきなポケモンで"
+	line "さいきょうになるんだ。"
+	para "みんながつかってる"
+	line "つよいだけのやつは"
+	cont "つかわないぞ。"
 	done
 
 YoungsterGordonSeenText:
-	text "我在草叢裡"
-	line "找到了很棒的"
-	cont "寶可夢！"
-	para "牠們一定"
-	line "能幫我贏！"
+	text "くさむらですごい"
+	line "ポケモンをみつけた"
+	cont "んだ！"
+	para "ぜったいかてると"
+	line "おもうんだ！"
 	done
 
 YoungsterGordonBeatenText:
-	text "可惡。"
-	line "還以為能贏的。"
+	text "くそっ。"
+	line "かてるとおもったのに。"
 	done
 
 YoungsterGordonAfterText:
-	text "草叢裡全是"
-	line "會黏在身上的"
-	cont "東西。"
+	text "くさむらはくっつくもの"
+	line "がいっぱい"
+	cont "なんだよね。"
 	done
 
 CamperRolandSeenText:
-	text "那個眼神……"
-	line "真有意思。"
+	text "そのめつき……"
+	line "おもしろいな。"
 	done
 
 CamperRolandBeatenText:
-	text "嗯……"
-	line "真令人失望。"
+	text "うーん……"
+	line "がっかりだ。"
 	done
 
 CamperRolandAfterText:
-	text "不想對戰的話，"
-	line "就別跟人"
-	cont "對上眼。"
+	text "しょうぶしたくないなら"
+	line "めをあわせない"
+	cont "ことだね。"
 	done
 
 PicnickerLiz1SeenText:
-	text "嗯嗯。對啊，"
-	line "然後你知道嗎……"
-	para "什麼？對戰？"
-	line "我在講電話耶。"
-	para "唉，好吧。"
-	line "不過要快點。"
+	text "うんうん。そうそう、"
+	line "それできいた？……"
+	para "え？しょうぶ？"
+	line "でんわちゅうなのよ。"
+	para "まあいいわ。"
+	line "てみじかにしてよね。"
 	done
 
 PicnickerLiz1BeatenText:
-	text "哎呀！"
-	line "我得發洩一下"
-	cont "怒氣才行！"
+	text "もうっ！"
+	line "うっぷんばらしを"
+	cont "しなきゃ！"
 	done
 
 PicnickerLiz1AfterText:
-	text "我本來聊得"
-	line "正開心的說。"
+	text "たのしくおしゃべり"
+	line "してたのに。"
 	done
 
 BirdKeeperPeterSeenText:
-	text "那個徽章！"
-	line "是桔梗市的！"
-	para "你打贏阿速了？"
+	text "そのバッジ！"
+	line "キキョウのものだな！"
+	para "ハヤトにかてたのか？"
 	done
 
 BirdKeeperPeterBeatenText:
-	text "我知道我的"
-	line "弱點在哪裡。"
+	text "じぶんのじゃくてんが"
+	line "わかったぞ。"
 	done
 
 BirdKeeperPeterAfterText:
-	text "我應該再去桔梗市"
-	line "的道館修行。"
+	text "キキョウジムでもっと"
+	line "きたえなおすよ。"
 	done
 
 Route32UnusedText: ; unreferenced
-	text "我去打擾那些"
-	line "釣魚的人，"
-	cont "結果被罵了……"
+	text "つりびとのじゃまをして"
+	line "おこられちゃった"
+	cont "んだよ……"
 	done
 
 Text_RoarIntro:
-	text "吼喔喔喔喔！"
-	line "我一吼，大家"
-	cont "都會逃走！"
-	para "可是你卻"
-	line "主動找上門！"
-	para "我很高興！"
-	line "收下這個吧！"
+	text "ガオーッ！"
+	line "おれがほえるとみんな"
+	cont "にげていくんだ！"
+	para "でもおまえは"
+	line "よってきた！"
+	para "うれしいぞ！"
+	line "これをやるよ！"
 	done
 
 Text_RoarOutro:
-	text "吼喔喔喔！"
-	line "這就是吼叫！"
-	para "好的吼叫"
-	line "連寶可夢都會"
-	cont "逃跑！"
+	text "ガオーッ！"
+	line "これがほえるだ！"
+	para "いいほえかたなら"
+	line "ポケモンだって"
+	cont "にげていくぞ！"
 	done
 
 MeetFriedaText:
-	text "星琪五：耶！"
-	line "今天是星期五！"
-	para "我是星期五的"
-	line "星琪五！"
-	para "很高興認識你！"
+	text "カネコ：イェーイ！"
+	line "きょうはきんようび！"
+	para "あたしはきんようびの"
+	line "カネコよ！"
+	para "よろしくね！"
 	done
 
 FriedaGivesGiftText:
-	text "這個毒針送給你！"
+	text "どくバリをあげるね！"
 	done
 
 FriedaGaveGiftText:
-	text "星琪五：把它給"
-	line "會毒屬性招式的"
-	cont "寶可夢攜帶吧。"
-	para "喔！"
-	para "超厲害的！"
-	para "毒屬性招式會"
-	line "變得強到讓你"
-	cont "嚇一跳喔！"
+	text "カネコ：どくタイプの"
+	line "わざをつかうポケモンに"
+	cont "もたせてね。"
+	para "おおっ！"
+	para "すごいわよ！"
+	para "どくタイプのわざが"
+	line "びっくりするくらい"
+	cont "つよくなるの！"
 	done
 
 FriedaFridayText:
-	text "星琪五：嗨呀！"
-	line "你喜歡星期幾？"
-	para "我最喜歡星期五了。"
-	line "絕對是！"
-	para "你不覺得"
-	line "很棒嗎？"
+	text "カネコ：やっほー！"
+	line "なんようびがすき？"
+	para "あたしはきんようび！"
+	line "ぜったいに！"
+	para "ステキだと"
+	line "おもわない？"
 	done
 
 FriedaNotFridayText:
-	text "星琪五：今天"
-	line "不是星期五嗎？"
-	para "不是星期五的話"
-	line "好無聊喔！"
+	text "カネコ：きょうって"
+	line "きんようびじゃないの？"
+	para "きんようびじゃないと"
+	line "たいくつだわ！"
 	done
 
 Route32SignText:
-	text "32號道路"
-	para "桔梗市－檜皮鎮"
+	text "32ばんどうろ"
+	para "キキョウ－ヒワダ"
 	done
 
 Route32RuinsSignText:
-	text "阿露福遺跡"
-	line "東側入口"
+	text "アルフのいせき"
+	line "ひがしぐち"
 	done
 
 Route32UnionCaveSignText:
-	text "前方是互連洞"
+	text "このさきつながりのどう"
 	done
 
 Route32_MapEvents:

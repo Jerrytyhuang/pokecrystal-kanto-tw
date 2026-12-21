@@ -79,45 +79,45 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "我是四天王希巴。"
+	text "わしが四天王シバだ。"
 
-	para "因為我相信自己"
-	line "和寶可夢的潛力，"
-	cont "所以總是進行"
-	cont "極限的鍛鍊。"
+	para "自分とポケモンの"
+	line "可能性を信じて"
+	cont "限界まで鍛え"
+	cont "抜いている。"
 
-	para "我們就是這樣"
-	line "變強的。"
+	para "そうやってわしらは"
+	line "強くなったのだ。"
 
-	para "你承受得住"
-	line "我們的力量嗎？"
+	para "わしらの力に"
+	line "耐えられるかな？"
 
-	para "嗯？我沒在你眼中"
-	line "看到一絲恐懼，"
-	cont "看起來很有決心，"
-	cont "太適合對戰了！"
+	para "む？その目に迷いは"
+	line "ないようだな。"
+	cont "いい覚悟だ。"
+	cont "戦うにふさわしい！"
 
-	para "準備好了嗎，"
+	para "準備はいいか、"
 	line "<PLAYER>？"
 
-	para "準備在我們壓倒性"
-	line "的力量下屈服吧！"
+	para "圧倒的な力の前に"
+	line "ひれ伏すがよい！"
 
-	para "呼哈！"
+	para "ウオオオーッ！"
 	done
 
 BrunoScript_BrunoBeatenText:
-	text "為什麼？"
-	line "我們怎麼會輸？"
+	text "なぜだ？"
+	line "わしらが負けるとは？"
 	done
 
 BrunoScript_BrunoDefeatText:
-	text "既然輸了，"
-	line "我就沒資格再說"
-	cont "什麼了……"
+	text "負けた以上"
+	line "もう何も言う資格は"
+	cont "ない……"
 
-	para "去迎接你的"
-	line "下一個挑戰吧！"
+	para "次の挑戦へ"
+	line "進むがよい！"
 	done
 
 BrunosRoom_MapEvents:

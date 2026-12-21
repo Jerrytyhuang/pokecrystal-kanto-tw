@@ -1,10 +1,10 @@
-	db "鼠@" ; species name
+	db "ねずみ@" ; species name
 	dw 6, 120 ; height (dm), weight (hg)
 
-	db   "比較喜歡乾燥且"
-	next "充滿沙地的地方，"
-	next "因為在遇到危險的"
+	db   "乾いた砂地を好んで"
+	next "棲み処にする。"
+	next "危険が迫ったとき、"
 
-	page "時候，牠可以利用"
-	next "周圍的沙子來掩護"
-	next "並保護自己。@"
+	page "周りの砂を使って"
+	next "身を隠して身を守る"
+	next "ことができるからだ。@"

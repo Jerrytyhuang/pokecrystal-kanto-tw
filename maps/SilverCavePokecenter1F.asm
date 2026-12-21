@@ -14,14 +14,14 @@ SilverCavePokecenter1FGrannyScript:
 	jumptextfaceplayer SilverCavePokecenter1FGrannyText
 
 SilverCavePokecenter1FGrannyText:
-	text "追求強大的訓練家"
-	line "即使明知危機四伏，"
-	cont "仍會攀登白銀山……"
+	text "強さを求める者は"
+	line "危険と知りつつも"
+	cont "シロガネ山へ挑む……"
 
-	para "只要有信賴的"
-	line "寶可夢相伴，他們"
-	cont "一定覺得哪裡都能"
-	cont "去得了……"
+	para "信頼するポケモンと"
+	line "一緒ならどこへでも"
+	cont "行ける気がする"
+	cont "のだろうな……"
 	done
 
 SilverCavePokecenter1F_MapEvents:

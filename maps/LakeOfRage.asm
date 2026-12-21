@@ -243,211 +243,211 @@ LakeOfRageLanceTeleportIntoSkyMovement:
 	step_end
 
 LakeOfRageLanceForcedToEvolveText:
-	text "這座湖裡全是暴鯉"
-	line "龍，沒有別的…"
+	text "この湖はギャラドス"
+	line "ばかりだ……"
 
-	para "難道鯉魚王是被"
-	line "強迫進化的嗎…"
+	para "コイキングがむりやり"
+	line "進化させられたのか……"
 	done
 
 LakeOfRageLanceIntroText:
-	text "你也是聽到傳聞"
-	line "才來這裡的嗎？"
+	text "きみもうわさをきいて"
+	line "ここにきたのかい？"
 
-	para "你叫<PLAYER>嗎？"
-	line "我叫渡，跟你一樣"
-	cont "是訓練家。"
+	para "きみは<PLAYER>か？"
+	line "オレはワタル。きみと"
+	cont "おなじトレーナーだ。"
 
-	para "我聽到一些傳聞，"
-	line "所以過來調查…"
+	para "へんなうわさをきいて"
+	line "しらべにきたんだ……"
 
-	para "我看到你剛才的"
-	line "對戰了，<PLAY_G>"
+	para "さっきのたたかい、"
+	line "みさせてもらったよ<PLAY_G>"
 
-	para "我看得出你是一位"
-	line "實力相當出色的"
-	cont "訓練家。"
+	para "きみはかなりのうでの"
+	line "トレーナーだと"
+	cont "みうけた。"
 
-	para "如果不介意的話，"
-	line "能幫我一起調查嗎"
+	para "よかったらちょうさを"
+	line "てつだってくれないか？"
 	done
 
 LakeOfRageLanceRadioSignalText:
-	text "渡：太好了！"
+	text "ワタル「よし、感謝"
 
-	para "看來這座湖的鯉魚"
-	line "王是被強迫進化的"
+	para "どうやらコイキングが"
+	line "無理やり進化している。"
 
-	para "原因好像是從卡吉"
-	line "鎮傳來的神秘電波"
+	para "チョウジタウンからの"
+	line "怪しい電波が原因だ。"
 
-	para "我在卡吉鎮等你，"
+	para "チョウジで待つぞ。"
 	line "<PLAY_G>。"
 	done
 
 LakeOfRageLanceRefusedText:
-	text "這樣啊…如果你"
-	line "改變心意了，請再"
-	cont "來幫我吧。"
+	text "そうか…きがかわったら"
+	line "またてつだってくれ。"
+	cont "……"
 	done
 
 LakeOfRageLanceAskHelpText:
-	text "渡：嗯？你願意"
-	line "幫我了嗎？"
+	text "よお。"
+	line "ワタル「ん？てつだって"
 	done
 
 LakeOfRageGyaradosCryText:
-	text "暴鯉龍：嘎嗚嗚！"
+	text "くれる気になったかい？"
 	done
 
 LakeOfRageGotRedScaleText:
-	text "<PLAYER>獲得了"
-	line "紅色鱗片。"
+	text "<PLAYER>は"
+	line "赤いウロコを手に入れた"
 	done
 
 LakeOfRageGrampsText:
-	text "暴鯉龍在生氣啊！"
+	text "ギャラドスが怒ってる！"
 
-	para "這是不祥之兆！"
+	para "不吉な前ぶれだ！"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
-	text "哈哈！鯉魚王開始"
-	line "上鉤了！"
+	text "ふきつなまえぶれだ！"
+	line "ははっ！コイキングが"
 	done
 
 LakeOfRageSuperNerdText:
-	text "聽說這座湖是由"
-	line "暴走的暴鯉龍造成"
-	cont "的。"
+	text "つれはじめたぞ！"
+	line "あばれたギャラドスが"
+	cont "つくったみずうみだと"
 
-	para "不知道和這次大量"
-	line "出現有沒有關係？"
+	para "きいたことがある。"
+	line "こんかいのことと"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "是我眼花了嗎？"
-	line "我在湖裡看到紅色"
-	cont "的暴鯉龍…"
+	text "かんけいあるのかな？"
+	line "みまちがいか？"
+	cont "みずうみにあかい"
 
-	para "可是暴鯉龍平常"
-	line "不是藍色的嗎？"
+	para "ギャラドスがいたぞ……"
+	line "ふつうギャラドスは"
 	done
 
 FisherAndreSeenText:
-	text "讓我用剛釣到的"
-	line "寶可夢跟你對戰！"
+	text "あおいんじゃないのか？"
+	line "つりたてのポケモンで"
 	done
 
 FisherAndreBeatenText:
-	text "我可能是個釣魚"
-	line "高手，但當寶可夢"
-	cont "訓練家就很糟糕…"
+	text "しょうぶだ！"
+	line "つりはじょうずだが"
+	cont "ポケモンしょうぶは"
 	done
 
 FisherAndreAfterBattleText:
-	text "論釣魚我不會輸的"
-	line "我一整天都在釣"
-	cont "寶可夢呢。"
+	text "にがてなんだよなあ……"
+	line "つりならまけないぜ。"
+	cont "1日中ポケモンを"
 	done
 
 FisherRaymondSeenText:
-	text "不管怎麼釣，釣到"
-	line "的都是同一種"
-	cont "寶可夢…"
+	text "つってるからな。"
+	line "なんどつっても"
+	cont "おなじポケモンばかり"
 	done
 
 FisherRaymondBeatenText:
-	text "我的釣線全打結了"
+	text "つれるんだ……"
 	done
 
 FisherRaymondAfterBattleText:
-	text "為什麼我釣不到"
-	line "好寶可夢呢？"
+	text "糸がからまっちまった！"
+	line "なんでいいポケモンが"
 	done
 
 CooltrainermAaronSeenText:
-	text "訓練家只要視線"
-	line "對上，就一定要"
-	cont "進行對戰。"
+	text "つれないんだ？"
+	line "トレーナーと目が合えば"
+	cont "しょうぶしなくては"
 
-	para "這就是我們的宿命"
+	para "ならない。"
 	done
 
 CooltrainermAaronBeatenText:
-	text "呼…"
-	line "真是場好對戰。"
+	text "それがうんめいなのだ！"
+	line "ふう……"
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "寶可夢和訓練家"
-	line "都是透過不斷對戰"
-	cont "而變強的。"
+	text "いいしょうぶだった。"
+	line "ポケモンもトレーナーも"
+	cont "たたかいをとおして"
 	done
 
 CooltrainerfLoisSeenText:
-	text "紅色暴鯉龍怎麼"
-	line "不見了？"
+	text "つよくなるのだ。"
+	line "あかいギャラドスが"
 
-	para "已經走了嗎？"
+	para "いなくなってる？"
 
-	para "唉呀，我白跑一趟"
-	line "了嗎？"
+	para "にげたのか？"
+	line "むだあしだったのか？"
 
-	para "對了，我們來對戰"
-	line "吧！"
+	para "そういえば、しょうぶ"
+	line "しようぜ！"
 	done
 
 CooltrainerfLoisBeatenText:
-	text "幹得好！"
+	text "みごとだ！"
 	done
 
 CooltrainerfLoisAfterBattleText:
-	text "說起來，我曾經"
-	line "看過粉紅色的"
-	cont "巴大蝶喔。"
+	text "そういえばむかし"
+	line "ピンクのバタフリーを"
+	cont "みたことがあるぞ。"
 	done
 
 MeetWesleyText:
-	text "水三：你好啊！"
+	text "ミズオ「やあ！"
 
-	para "今天是星期三，"
-	line "我是星期三的水三"
+	para "きょうはすいようび。"
+	line "水曜のミズオだよ！"
 	done
 
 WesleyGivesGiftText:
-	text "很高興認識你。"
-	line "請收下這個紀念品"
+	text "よろしくね。"
+	line "きねんにこれをどうぞ！"
 	done
 
 WesleyGaveGiftText:
-	text "水三：黑帶能提升"
-	line "格鬥屬性招式的"
-	cont "威力喔。"
+	text "ミズオ「くろおびは"
+	line "かくとうタイプのわざの"
+	cont "いりょくをあげるよ。"
 	done
 
 WesleyWednesdayText:
-	text "水三：既然你能"
-	line "找到我，想必已經"
+	text "ミズオ「ボクをみつけた"
+	line "なんて、もしかして"
 
-	para "見過我的兄弟姊妹"
-	line "了吧。"
+	para "ほかのきょうだいにも"
+	line "あったのかな。"
 
-	para "還是只是運氣好呢"
+	para "それともぐうぜんかな？"
 	done
 
 WesleyNotWednesdayText:
-	text "水三：今天不是"
-	line "星期三，真可惜。"
+	text "ミズオ「今日はすいよう"
+	line "じゃないから残念だ。"
 	done
 
 LakeOfRageSignText:
-	text "憤怒之湖"
-	line "別名暴鯉龍湖。"
+	text "いかりのみずうみ"
+	line "べつめいギャラドスこ。"
 	done
 
 FishingGurusHouseSignText:
-	text "釣魚達人的家"
+	text "つりめいじんのいえ"
 	done
 
 LakeOfRage_MapEvents:

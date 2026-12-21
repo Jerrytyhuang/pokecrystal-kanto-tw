@@ -21,35 +21,35 @@ CianwoodLugiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CianwoodLugiaSpeechHouseTeacherText:
-	text "你是從淺蔥市"
-	line "過來的嗎？"
+	text "アサギシティから"
+	line "きたのかい？"
 
-	para "還記得沿途經過的"
-	line "那四座島嶼嗎？"
+	para "とちゅうにあった"
+	line "4つのしまをおぼえてる"
 
-	para "聽說有一隻傳說中"
-	line "的海洋生物正躲藏"
-	cont "在島嶼裡頭呢。"
+	para "あのしまにはでんせつの"
+	line "うみのいきものが"
+	cont "ひそんでるらしいぜ。"
 	done
 
 CianwoodLugiaSpeechHouseLassText:
-	text "聽說必須擁有"
-	line "銀色之羽，才能"
-	cont "見得到牠。"
+	text "ぎんいろのはねが"
+	line "ないとあうことが"
+	cont "できないらしい。"
 
-	para "那羽毛上一定帶有"
-	line "和那隻生物相同的"
-	cont "氣息吧。"
+	para "はねにはそのいきもの"
+	line "とおなじにおいが"
+	cont "ついているんだろうな。"
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
-	text "聽說島嶼周圍的"
-	line "漩渦，都是那隻"
-	cont "海洋生物引起的。"
+	text "しまのまわりのうずは"
+	line "そのいきものが"
+	cont "おこしてるらしい。"
 
-	para "想要越過漩渦，"
-	line "或許需要某種"
-	cont "特別的招式呢。"
+	para "うずをこえるには"
+	line "とくべつなわざが"
+	cont "ひつようかもな。"
 	done
 
 CianwoodLugiaSpeechHouse_MapEvents:

@@ -1,63 +1,63 @@
 AlanAskNumber1Text:
-	text "偶爾讀讀課本還是"
-	line "很有價值的。"
+	text "たまに教科書をよむのも"
+	line "ためになる もんだね。"
 
-	para "我邊走邊看書時，"
-	line "視線都會朝下看，"
+	para "あるきながらよんでると"
+	line "下ばかり みるから、"
 
-	para "所以很容易注意到"
-	line "地上的道具。"
+	para "おちている どうぐに"
+	line "気づき やすいんだ。"
 
-	para "下次我撿到什麼東"
-	line "西，就送給你吧。"
+	para "こんど何かひろったら"
+	line "きみに あげるよ。"
 
-	para "可以給我你的電話"
-	line "號碼嗎？"
+	para "でんわばんごう"
+	line "おしえて くれない？"
 	done
 
 AlanAskNumber2Text:
-	text "我只要撿到東西，"
-	line "就送給你。"
+	text "なにか ひろったら"
+	line "きみに あげるよ。"
 
-	para "所以可以給我你的"
-	line "電話號碼嗎？"
+	para "だから でんわばんごう"
+	line "おしえて くれない？"
 	done
 
 AlanNumberAcceptedText:
-	text "一撿到東西我就會"
-	line "打電話給你，包在"
-	cont "我身上！"
+	text "ひろったら すぐ"
+	line "でんわ するから、"
+	cont "まかせて おいてよ！"
 	done
 
 AlanNumberDeclinedText:
-	text "喔……我還以為讀"
-	line "書累了可以打給你"
-	cont "休息一下呢……"
+	text "あっそ… べんきょうの"
+	line "息ぬきにでんわしようと"
+	cont "おもったのに…"
 	done
 
 AlanPhoneFullText:
-	text "你的電話簿滿了，"
-	line "存不下我的號碼。"
+	text "でんわがいっぱいだよ"
+	line "とうろく できないよ。"
 	done
 
 AlanRematchText:
-	text "我等你好久了！"
+	text "まってた んだよ！"
 
-	para "我今天可是做好萬"
-	line "全準備了喔！"
+	para "きょうは じゅんび"
+	line "ばっちり なんだ！"
 	done
 
 AlanGiftText:
-	text "這個、這個！這個"
-	line "給你！登登！"
+	text "これ、これ！"
+	line "あげるよ！ ジャーン！"
 	done
 
 AlanPackFullText:
-	text "哎呀！"
+	text "おっと！"
 
-	para "你的道具已經帶滿"
-	line "了呢！"
+	para "どうぐが いっぱい"
+	line "みたい だね！"
 
-	para "我先幫你收著，下"
-	line "次再拿吧。"
+	para "あずかって おくから"
+	line "また きてね。"
 	done

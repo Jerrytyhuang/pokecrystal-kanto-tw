@@ -1,94 +1,94 @@
 WiltonMonHasGrownText:
-	text "我的@"
+	text "わしの @"
 	text_ram wStringBuffer4
 	text_start
-	line "長得真出色！"
+	line "よく そだったぞ！"
 
-	para "我的釣魚技術也進"
-	line "步了不少喔！"
+	para "つりの うでも"
+	line "あがった ぞ！"
 	done
 
 WiltonDefeatedMonText:
-	text "我們打倒了一隻野"
-	line "生的@"
+	text "やせいの"
+	line "@"
 	text_ram wStringBuffer4
 	text "……"
 
-	para "說起來，比起打倒"
-	line "野生寶可夢，我還"
-	cont "是覺得釣魚更好玩"
-	cont "呢。"
+	para "たおしたが、やはり"
+	line "しょうぶ より"
+	cont "つりの ほうが"
+	cont "たのしい なあ。"
 	done
 
 WiltonLostAMonText:
-	text "不過剛才我們只差"
-	line "一點點就釣起一隻"
-	cont "野生的@"
+	text "さっき あとすこしで"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "我跟你說，那隻超"
-	line "大的，相信我。"
+	para "つりあげ られたのに！"
+	line "おおき かったんだぞ。"
 	done
 
 WiltonBattleRematchText:
-	text "我正在@"
+	text "いま @"
 	text_ram wStringBuffer5
 	text_start
-	line "釣魚，但今天都沒"
-	cont "魚上鉤。"
+	line "で つってる が、"
+	cont "ぜんぜん つれん！"
 
-	para "過來跟我對戰一場"
-	line "，幫我打發時間吧"
+	para "ひまつぶし に"
+	line "しょうぶ しようぜ！"
 	cont "。"
 	done
 
 WiltonHangUpText:
-	text "好，回頭見。"
+	text "よし、またな。"
 	done
 
 WiltonFoundItemText:
-	text "我釣魚的時候釣到"
-	line "了一個道具。"
+	text "つりを してたら"
+	line "どうぐが つれたぞ。"
 
-	para "來@"
+	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "拿吧。"
+	line "に とりに こいよ。"
 	done
 
 WiltonHaventFoundAnythingText:
-	text "沒有，我還沒釣到"
-	line "什麼值得你跑一趟"
-	cont "的東西。"
+	text "いや、まだ なんにも"
+	line "つれて ないよ。"
+	cont "また こんどな。"
 
-	para "凡事都要有耐心啊"
+	para "あせっては だめだぞ。"
 	line "。"
 	done
 
 WiltonNotBitingText:
-	text "唉……"
+	text "ふう…"
 	line "@"
 	text_ram wStringBuffer5
-	text "這裡"
+	text "ここは"
 
-	para "不像以前那麼容易"
-	line "上鉤了……"
+	para "まえほど つれない"
+	line "なあ…"
 
-	para "你一定要過來跟我"
-	line "對戰啦！"
+	para "ぜひ しょうぶ"
+	line "して くれよ！"
 	done
 
 WiltonWantThisText:
-	text "你不要這個道具了"
-	line "嗎？"
+	text "どうぐは いらんのか？"
+	line "ないのか？"
 
-	para "蛤？你不知道在哪"
-	line "裡？"
+	para "え？ ばしょが"
+	line "わからん のか？"
 
 	para "@"
 	text_ram wStringBuffer5
 	text "……"
-	line "從卡吉鎮往煙墨市"
-	cont "的方向走就到了！"
+	line "チョウジから フスベへ"
+	cont "むかえば つくぞ！"
 	done

@@ -1217,7 +1217,7 @@ GiveEgg::
 	ret
 
 String_Egg:
-	db "蛋@"
+	db "タマゴ@"
 
 RemoveMonFromPartyOrBox:
 	ld hl, wPartyCount

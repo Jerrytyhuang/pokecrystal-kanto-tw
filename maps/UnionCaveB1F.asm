@@ -66,74 +66,74 @@ UnionCaveB1FBoulder:
 	jumpstd StrengthBoulderScript
 
 HikerPhillipSeenText:
-	text "好久沒看到"
-	line "其他人了。"
-	para "別害羞，"
-	line "我們來對戰吧！"
+	text "ひさしぶりに"
+	line "ひとをみたぞ。"
+	para "はずかしがらず"
+	line "しょうぶしよう！"
 	done
 
 HikerPhillipBeatenText:
-	text "嗚嗚……"
+	text "ううっ……"
 	done
 
 HikerPhillipAfterBattleText:
-	text "我已經迷路"
-	line "好久了……"
-	para "待在這裡是不錯，"
-	line "可是我好餓喔！"
+	text "もうずっとまえから"
+	line "まよってるんだ……"
+	para "ここはいいけど"
+	line "おなかがすいたよ！"
 	done
 
 HikerLeonardSeenText:
-	text "哎呀！"
-	line "有客人來了！"
+	text "おや！"
+	line "おきゃくさんだ！"
 	done
 
 HikerLeonardBeatenText:
-	text "哇哈哈！"
-	line "你真有氣勢！"
+	text "ワハハ！"
+	line "げんきがいいな！"
 	done
 
 HikerLeonardAfterBattleText:
-	text "我就住在這下面。"
-	para "你要的話"
-	line "也可以住下來。"
-	para "這裡空間"
-	line "可大得很呢。"
+	text "この下にすんでるんだ。"
+	para "よかったら"
+	line "すんでいいぞ。"
+	para "ばしょは"
+	line "たっぷりあるからな。"
 	done
 
 PokemaniacAndrewSeenText:
-	text "是誰？"
-	para "別來打擾我和"
-	line "我的寶可夢！"
+	text "だれだ？"
+	para "ぼくとポケモンの"
+	line "じゃまをするな！"
 	done
 
 PokemaniacAndrewBeatenText:
-	text "走……走開啦！"
+	text "あ、あっちいけ！"
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "只有我和我的"
-	line "寶可夢。"
-	cont "我開心得快昏了。"
+	text "ぼくとポケモンだけ。"
+	line "それだけで"
+	cont "しあわせすぎるんだ。"
 	done
 
 PokemaniacCalvinSeenText:
-	text "我特地來這裡"
-	line "做寶可夢研究。"
-	para "讓我用實戰"
-	line "展示我的成果吧！"
+	text "ポケモンのけんきゅうに"
+	line "ここへきたんだ。"
+	para "じっせんで"
+	line "せいかをみせるぞ！"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "反倒是你"
-	line "展示給我看了！"
+	text "ぎゃくにみせつけ"
+	line "られたな！"
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "我應該把研究成果"
-	line "整理好發表。"
-	para "說不定我也會像"
-	line "空木博士一樣出名。"
+	text "けんきゅうのせいかを"
+	line "はっぴょうしなきゃ。"
+	para "ウツギはかせみたいに"
+	line "ゆうめいになれるかも。"
 	done
 
 UnionCaveB1F_MapEvents:

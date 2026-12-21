@@ -1,63 +1,63 @@
 DanaAnswerPhoneText:
-	text "嗨，我是@"
+	text "はーい、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "嘿！是<PLAY_G>！"
+	para "あ、<PLAY_G>だ！"
 	done
 
 DanaAnswerPhoneDayText:
-	text "嗨，我是@"
+	text "はーい、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "我知道！一定是"
+	para "わかった！きっと"
 	line "<PLAY_G>！"
 	done
 
 DanaAnswerPhoneNiteText:
-	text "嗨，我是@"
+	text "はーい、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "是<PLAY_G>嗎？"
-	line "最近好嗎？"
+	para "<PLAY_G>かな？"
+	line "げんきしてる？"
 	done
 
 DanaGreetText:
-	text "呃，<PLAY_G>嗎？"
+	text "えっ、<PLAY_G>？"
 
-	para "是我！是我啦，"
+	para "あたし！あたしよ、"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 DanaGreetDayText:
-	text "呃，<PLAY_G>嗎？"
+	text "えっ、<PLAY_G>？"
 
-	para "是我！是我啦，"
+	para "あたし！あたしよ、"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 DanaGreetNiteText:
-	text "呃，<PLAY_G>嗎？"
+	text "えっ、<PLAY_G>？"
 
-	para "是我！是我啦，"
+	para "あたし！あたしよ、"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 DanaGenericText:
-	text "我的@"
+	text "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "活力旺盛到有點可"
-	cont "怕呢。"
+	line "げんきすぎてこわい"
+	cont "くらいなのよ。"
 
-	para "你的寶可夢們還好"
-	line "嗎？"
+	para "きみのポケモンは"
+	line "げんきにしてる？"
 	done

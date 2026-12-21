@@ -656,270 +656,270 @@ CinnabarGymG1Quiz6Script:
 
 
 TrainerCinnabarGymG1BSeenText:
-	text "你知道寶可夢"
-	line "噴出的火焰"
-	cont "有多燙嗎？"
+	text "ポケモンの　ほのおが"
+	line "どれくらい　あついか"
+	cont "しってるかい？"
 	done
 
 TrainerCinnabarGymG1BBeatenText:
-	text "哇！"
-	line "燙燙燙！"
+	text "わあ！"
+	line "あつっ　あつっ！"
 	prompt
 
 TrainerCinnabarGymG1BAfterText:
-	text "火，或者更精確"
-	line "地說是燃燒……"
-	para "嘰哩呱啦，"
-	line "嘰哩呱啦……"
+	text "ほのお、つまり"
+	line "ねんしょうとは……"
+	para "ペラペラ、"
+	line "ペラペラ……"
 	done
 
 TrainerCinnabarGymG1CSeenText:
-	text "我以前是小偷，"
-	line "當了訓練家後"
-	cont "就改邪歸正了！"
+	text "昔はドロボウだったが"
+	line "トレーナーになって"
+	cont "まっとうに　なったぞ！"
 	done
 
 TrainerCinnabarGymG1CBeatenText:
-	text "我"
-	line "投降！"
+	text "まいった！"
+	line "こうさんだ！"
 	prompt
 
 TrainerCinnabarGymG1CAfterText:
-	text "我還是忍不住"
-	line "想偷別人的"
-	cont "寶可夢！"
+	text "でも人のポケモンを"
+	line "ぬすみたくなる"
+	cont "くせは　ぬけないな！"
 	done
 
 TrainerCinnabarGymG1DSeenText:
-	text "你贏不了的！"
-	line "我把寶可夢"
-	cont "徹底研究過了！"
+	text "かてるわけないよ！"
+	line "ポケモンを　てっていに"
+	cont "けんきゅうしてるんだ！"
 	done
 
 TrainerCinnabarGymG1DBeatenText:
-	text "哇啊！"
-	line "我的研究！"
+	text "わああ！"
+	line "オレの　けんきゅうが！"
 	prompt
 
 TrainerCinnabarGymG1DAfterText:
-	text "我的理論"
-	line "對你來說"
-	cont "太複雜了！"
+	text "オレの　りろんは"
+	line "きみには"
+	cont "むずかしすぎたな！"
 	done
 
 TrainerCinnabarGymG1ESeenText:
-	text "我就是喜歡用"
-	line "火屬性寶可夢！"
+	text "ほのおのポケモンが"
+	line "だいすきなんだ！"
 	done
 
 TrainerCinnabarGymG1EBeatenText:
-	text "太燙了"
-	line "受不了！"
+	text "あつすぎて"
+	line "たまらない！"
 	prompt
 
 TrainerCinnabarGymG1EAfterText:
-	text "真希望有"
-	line "小偷寶可夢！"
-	cont "我一定會用！"
+	text "ドロボウポケモンって"
+	line "いないのかな！"
+	cont "いたら　つかうのに！"
 	done
 
 TrainerCinnabarGymG1FSeenText:
-	text "我知道夏伯"
-	line "成為訓練家"
-	cont "的原因喔！"
+	text "カツラが　トレーナーに"
+	line "なった　りゆうを"
+	cont "しってるぜ！"
 	done
 
 TrainerCinnabarGymG1FBeatenText:
-	text "好痛！"
+	text "いてて！"
 	prompt
 
 TrainerCinnabarGymG1FAfterText:
-	text "夏伯在山裡"
-	line "迷路時，出現了"
-	cont "一隻火焰鳥"
-	cont "寶可夢。"
-	para "牠的光芒讓夏伯"
-	line "找到了下山"
-	cont "的路！"
+	text "カツラが山でまよって"
+	line "いたとき、ファイヤーが"
+	cont "あらわれた"
+	cont "らしいんだ。"
+	para "その光でカツラは"
+	line "おりる　みちを"
+	cont "みつけたんだって！"
 	done
 
 TrainerCinnabarGymG1GSeenText:
-	text "我去過很多"
-	line "道館，但這裡"
-	cont "是我的最愛！"
+	text "いろんな　ジムに"
+	line "いったけど"
+	cont "ここが　いちばんだ！"
 	done
 
 TrainerCinnabarGymG1GBeatenText:
-	text "哇！"
-	line "太燙了！"
+	text "わあ！"
+	line "あつすぎる！"
 	prompt
 
 TrainerCinnabarGymG1GAfterText:
-	text "我們火屬性迷"
-	line "最喜歡小火馬"
-	cont "和九尾了！"
+	text "ほのおファンは"
+	line "ポニータやキュウコンが"
+	cont "すきなんだ！"
 	done
 
 TrainerCinnabarGymG1HSeenText:
-	text "火怕水！"
+	text "ひは　みずに　よわい！"
 	done
 
 TrainerCinnabarGymG1HBeatenText:
-	text "噢！"
-	line "被澆熄了！"
+	text "おおっ！"
+	line "けされちまった！"
 	prompt
 
 TrainerCinnabarGymG1HAfterText:
-	text "水剋火！"
-	line "但是火能融化"
-	cont "冰屬性寶可夢！"
+	text "水はほのおに強い！"
+	line "でもほのおはこおりの"
+	cont "ポケモンをとかせるぞ！"
 	done
 
 CinnabarGymG1Question1Text:
-	text "綠毛蟲會進化成"
-	line "巴大蝶？"
+	text "キャタピーは進化して"
+	line "バタフリーになる？"
 	done
 
 CinnabarGymG1Question2Text:
-	text "寶可夢聯盟認證的"
-	line "徽章共有９個？"
+	text "ポケモンリーグの"
+	line "バッジは　9こ　ある？"
 	done
 
 CinnabarGymG1Question3Text:
-	text "蚊香蝌蚪會進化"
-	line "３次？"
+	text "ニョロモは"
+	line "3かい　しんかする？"
 	done
 
 CinnabarGymG1Question4Text:
-	text "電屬性招式對"
-	line "地面屬性寶可夢"
-	cont "有效？"
+	text "でんきわざは"
+	line "じめんポケモンに"
+	cont "こうかが　ある？"
 	done
 
 CinnabarGymG1Question5Text:
-	text "同種類、同等級的"
-	line "寶可夢並不是"
-	cont "完全一樣的？"
+	text "同じしゅるいとレベル"
+	line "でも　ポケモンは"
+	cont "おなじじゃない？"
 	done
 
 CinnabarGymG1Question6Text:
-	text "招式學習器２８"
-	line "是墓碑攻擊？"
+	text "わざマシン28は"
+	line "ぼひアタック？"
 	done
 
 CinnabarGymG1BlaineIntroText:
-	text "哈！"
-	para "我是夏伯！"
-	line "紅蓮道館的"
-	cont "館主！"
-	para "我火熱的寶可夢"
-	line "會把挑戰者"
-	cont "全部燒成灰燼！"
-	para "哈！你最好"
-	line "帶好灼傷藥！"
+	text "ハァーッ！"
+	para "ワシは　カツラ！"
+	line "グレンジムの"
+	cont "リーダーだ！"
+	para "ワシの熱いポケモンで"
+	line "ちょうせんしゃを"
+	cont "やきつくしてやるわい！"
+	para "ハッ！やけどなおしを"
+	line "もっておけよ！"
 	done
 
 CinnabarGymG1BlaineWinText:
-	text "我燃燒殆盡了！"
-	para "你贏得了"
-	line "深紅徽章！"
+	text "もえつきたぞ！"
+	para "おまえの　かちだ！"
+	line "クリムゾンバッジだ！"
 	prompt
 
 CinnabarGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "深紅徽章！"
+	text "<PLAYER>は"
+	line "クリムゾンバッジ獲得！"
 	done
 
 CinnabarGymG1BadgeInfoText:
-	text "哈！"
-	para "深紅徽章能提升"
-	line "寶可夢的"
-	cont "特殊能力！"
+	text "ハッ！"
+	para "クリムゾンバッジは"
+	line "ポケモンの"
+	cont "とくしゅを　たかめる！"
 	done
 
 CinnabarGymG1TakeThisText:
-	text "這個也"
-	line "送給你吧！"
+	text "これも"
+	line "もってけ！"
 	done
 
 CinnabarGymG1TMExplanationText:
-	text "招式學習器３８"
-	line "是大字爆炎！"
-	para "教給火屬性的"
-	line "寶可夢吧！"
-	para "火恐龍或小火馬"
-	line "都是不錯的選擇！"
+	text "わざマシン38は"
+	line "だいもんじだ！"
+	para "ほのおタイプの"
+	line "ポケモンに覚えさせろ！"
+	para "リザードやポニータなら"
+	line "ぴったりだぞ！"
 	done
 
 CinnabarGymG1NoRoomText:
-	text "先騰出空間"
-	line "放我的禮物！"
+	text "ワシの　おくりものを"
+	line "いれる場所をあけろ！"
 	done
 
 CinnabarGymG1AfterText:
-	text "大字爆炎是"
-	line "最強的"
-	cont "火屬性招式！"
-	para "別浪費在"
-	line "水屬性寶可夢"
-	cont "身上啊！"
+	text "だいもんじは"
+	line "さいきょうの"
+	cont "ほのおわざだ！"
+	para "みずポケモンには"
+	line "つかうなよ！"
+	cont "もったいないぞ！"
 	done
 
 CinnabarGymG1RematchAskText:
-	text "夏伯：哈！"
-	para "又來挑戰"
-	line "我的火焰了嗎？"
+	text "カツラ：ハッ！"
+	para "また　ワシの　ほのおに"
+	line "いどみに　きたか？"
 	done
 
 CinnabarGymG1RematchAcceptText:
-	text "很好！"
-	line "燃燒吧！"
+	text "よし！"
+	line "もえるぞ！"
 	done
 
 CinnabarGymG1RematchWinText:
-	text "我又燃燒"
-	line "殆盡了！"
+	text "またもや"
+	line "もえつきたぞ！"
 	prompt
 
 CinnabarGymG1RematchAfterText:
-	text "哈！"
-	line "你的鬥志"
-	cont "比我的火焰"
-	cont "還要熱啊！"
+	text "ハッ！"
+	line "おまえの　とうしは"
+	cont "ワシの　ほのおより"
+	cont "あついぞ！"
 	done
 
 CinnabarGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "火爆的夏伯是"
-	line "火屬性寶可夢的"
-	cont "專家！"
-	para "用水澆熄他的"
-	line "氣勢吧！"
-	para "你最好多帶點"
-	line "灼傷藥喔！"
+	text "おう！チャンピオンめ！"
+	para "ねっけつおやじカツラは"
+	line "ほのおポケモンの"
+	cont "プロだ！"
+	para "みずで　きあいごと"
+	line "ひやしてやれ！"
+	para "やけどなおしを　多めに"
+	line "もっていくといいぞ！"
 	done
 
 CinnabarGymG1GuideWonText:
 	text "<PLAYER>！"
-	line "你打敗了那個"
-	cont "火爆男！"
+	line "あの　ねっけつおやじに"
+	cont "かったんだな！"
 	done
 
 CinnabarGymG1QuizIntroText:
-	text "寶可夢猜謎！"
-	para "答對了，通往"
-	line "下個房間的門"
-	cont "就會打開！"
+	text "ポケモンクイズ！"
+	para "せいかいすれば"
+	line "つぎの　へやの　ドアが"
+	cont "ひらくぞ！"
 	done
 
 CinnabarGymG1CorrectText:
-	text "完全正確！"
-	para "請通過吧！"
+	text "だいせいかい！"
+	para "さあ　すすんでくれ！"
 	done
 
 CinnabarGymG1WrongText:
-	text "抱歉！"
-	line "答錯了！"
+	text "ざんねん！"
+	line "はずれだ！"
 	done
 CinnabarGymGen1_MapEvents:
 	db 0, 0 ; filler

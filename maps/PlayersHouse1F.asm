@@ -211,154 +211,154 @@ MomWalksBackMovement:
 	step_end
 
 ElmsLookingForYouText:
-	text "啊，<PLAYER>！"
-	line "鄰居空木博士"
+	text "あら、<PLAYER>！"
+	line "おとなりのウツギ博士"
 
-	para "剛才在找你喔。"
+	para "がよんでいたわよ。"
 
-	para "他說好像有事情"
-	line "想拜託你幫忙。"
+	para "なにかたのみたい"
+	line "ことがあるみたい。"
 
-	para "對了！差點忘了！"
-	line "你的寶可夢裝置"
+	para "そう！わすれるとこ！"
+	line "あなたのポケギア"
 
-	para "已經從修理店"
-	line "拿回來囉。"
+	para "しゅうりから"
+	line "もどってきたわよ。"
 
-	para "拿去吧！"
+	para "はい、どうぞ！"
 	done
 
 MomGivesPokegearText:
-	text "寶可夢裝置，"
-	line "簡稱寶可裝置。"
+	text "ポケモンギア、"
+	line "略してポケギア。"
 
-	para "想成為出色的"
-	line "訓練家，這個可"
-	cont "是必備的工具呢。"
+	para "りっぱなトレーナーに"
+	line "なるにはひっすの"
+	cont "どうぐよね。"
 
-	para "啊，星期幾還沒有"
-	line "設定喔。"
+	para "あら、ようびがまだ"
+	line "せっていされてないわ"
 
-	para "可別忘記設定了！"
+	para "わすれずにいれてね！"
 	done
 
 IsItDSTText:
-	text "現在是夏令時間嗎？"
+	text "いまサマータイム？"
 	done
 
 ComeHomeForDSTText:
-	text "如果要調整夏令"
-	line "時間的時鐘，"
+	text "サマータイムのとけい"
+	line "をかえたかったら"
 
-	para "隨時都可以回來"
-	line "找媽媽喔。"
+	para "いつでもおかあさんに"
+	line "いってね。"
 
-	para "對了，你知道"
-	line "電話怎麼用嗎？"
+	para "そうそう、でんわの"
+	line "つかいかたはわかる？"
 	done
 
 KnowTheInstructionsText:
-	text "只要打開寶可裝置，"
-	line "再選擇電話圖示"
-	cont "對吧？"
+	text "ポケギアをひらいて"
+	line "でんわのアイコンを"
+	cont "えらぶのよね？"
 	done
 
 DontKnowTheInstructionsText:
-	text "我來看一下說明書。"
+	text "せつめいしょをみるわ"
 
-	para "只要打開寶可裝置，"
-	line "再選擇電話圖示。"
+	para "ポケギアをひらいて"
+	line "でんわのアイコンね。"
 	done
 
 InstructionsNextText:
-	text "電話號碼會保存在"
-	line "記憶體裡。"
+	text "ばんごうはメモリに"
+	line "ほぞんされるわ。"
 
-	para "只要選擇想打給"
-	line "的人就可以了。"
+	para "かけたいひとを"
+	line "えらぶだけでいいの。"
 
-	para "真是太方便了呢！"
+	para "べんりねえ！"
 	done
 
 HurryUpElmIsWaitingText:
-	text "空木博士在等你喔。"
+	text "ウツギ博士がまってる"
 
-	para "快點過去吧，寶貝！"
+	para "いってらっしゃい！"
 	done
 
 SoWhatWasProfElmsErrandText:
-	text "原來如此，空木博士"
-	line "拜託你的是這件事？"
+	text "そう、ウツギ博士の"
+	line "たのみってそのこと？"
 
 	para "……"
 
-	para "聽起來確實很辛苦。"
+	para "たいへんそうねえ。"
 
-	para "不過，能被人這樣"
-	line "信賴，應該要覺得"
-	cont "驕傲才對喔。"
+	para "でもたよられるなんて"
+	line "ほこらしいことよ。"
+	cont "<PLAYER>、がんばれ"
 	done
 
 ImBehindYouText:
-	text "<PLAYER>，加油！"
+	text "おかあさんはいつでも"
 
-	para "媽媽永遠都會"
-	line "支持你的！"
+	para "おうえんしてるわ！"
+	line "おはよう<PLAY_G>！"
 	done
 
 NeighborMornIntroText:
-	text "早安，<PLAY_G>！"
+	text "あそびにきたわよ！"
 
-	para "我來串個門子囉！"
+	para "こんにちは<PLAY_G>！"
 	done
 
 NeighborDayIntroText:
-	text "你好呀，<PLAY_G>！"
-	line "我來串個門子囉！"
+	text "あそびにきたわよ！"
+	line "こんばんは<PLAY_G>！"
 	done
 
 NeighborNiteIntroText:
-	text "晚安，<PLAY_G>！"
+	text "あそびにきたわよ！"
 
-	para "我來串個門子囉！"
+	para "<PLAY_G>、きいた？"
 	done
 
 NeighborText:
-	text "<PLAY_G>，你聽說"
-	line "了嗎？"
+	text "うちのむすめが"
+	line "ウツギ博士のじょしゅ"
 
-	para "我女兒一直說要當"
-	line "空木博士的助手。"
+	para "になりたいんだって。"
+	line "ポケモンがほんとうに"
 
-	para "她是真的很喜歡"
-	line "寶可夢呢！"
+	para "すきなのねえ！"
+	line "おかあさんのとくい"
 	done
 
 PlayersHouse1FStoveText:
-	text "媽媽的拿手好菜！"
+	text "りょうり！"
 
-	para "紅蓮火山漢堡！"
+	para "グレンバーガーよ！"
 	done
 
 PlayersHouse1FSinkText:
-	text "流理台一塵不染。"
-	line "媽媽很愛乾淨。"
+	text "ながしはピカピカ。"
+	line "きれいにしているわ。"
 	done
 
 PlayersHouse1FFridgeText:
-	text "看看冰箱裡有什麼…"
+	text "れいぞうこをのぞいた"
 
-	para "美味之水和"
-	line "好喝的果汁牛奶！"
+	para "おいしいみずと"
+	line "フルーツオレだ！"
 	done
 
 PlayersHouse1FTVText:
-	text "電視正在播電影："
-	line "星空下，兩個男孩"
+	text "テレビでえいが："
+	line "ほしぞらのした"
 
-	para "搭著火車去冒險……"
+	para "２にんのしょうねんが"
 
-	para "我也該出發了！"
+	para "ぼうけんへ……"
 	done
 
 PlayersHouse1F_MapEvents:

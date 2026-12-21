@@ -1,91 +1,91 @@
 AlanGettingStrongerText:
-	text "我的@"
+	text "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "變得更強了，"
+	line "つよくなったんだ"
 
-	para "完全在我的計算之"
-	line "內！"
+	para "すべてぼくのけいさん"
+	line "どおりさ！"
 	done
 
 AlanDefeatedMonText:
-	text "對了，我們前幾天"
-	line "打倒了一隻野生的"
+	text "そういえばせんじつ"
+	line "やせいの"
 
 	para "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "事前先預習果然很"
-	line "有用！"
+	para "よしゅうしておいて"
+	line "よかったよ！"
 	done
 
 AlanLostAMonText:
-	text "對了，昨天有隻野"
-	line "生的@"
+	text "そういえばきのう"
+	line "やせいの@"
 	text_ram wStringBuffer4
 	text_start
-	cont "從我眼前逃走了。"
+	cont "ににげられちゃった"
 
-	para "這是我計算上的失"
-	line "誤……"
+	para "これはけいさんちがい"
+	line "だったよ……"
 	done
 
 AlanBattleRematchText:
-	text "自從那次以後我讀"
-	line "了不少書，實力也"
-	cont "進步很多喔！"
+	text "あれからたくさん"
+	line "ほんをよんでじつりょく"
+	cont "もあがったんだ！"
 
-	para "我現在在"
+	para "いまぼくは"
 	line "@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "你能過來跟我對戰"
-	line "一場嗎？"
+	para "ぼくといっしょに"
+	line "しょうぶしないかい？"
 	done
 
 AlanHangUpText:
-	text "回頭見！"
+	text "じゃあまたね！"
 	done
 
 AlanFoundItemText:
-	text "嘿嘿嘿，我撿到了"
-	line "很棒的東西喔！"
+	text "へへへ、すてきな"
+	line "ものをひろったんだ！"
 
-	para "可以送給你！要不"
-	line "要來@"
+	para "きみにあげるよ！"
+	line "よかったら@"
 	text_ram wStringBuffer5
 	text_start
-	cont "找我拿呢？"
+	cont "までとりにこない？"
 	done
 
 AlanHaventPickedUpAnythingText:
-	text "我還沒有撿到什麼"
-	line "東西呢。"
+	text "まだなにもひろえて"
+	line "ないんだよね。"
 
-	para "如果找到的話我再"
-	line "打給你。"
+	para "みつけたらまた"
+	line "でんわするよ。"
 	done
 
 AlanReminderText:
-	text "再不快點對戰的話"
-	line "，我要忘記戰術了"
+	text "はやくしょうぶ"
+	line "しないとせんじゅつを"
 	cont "！"
 
-	para "我在@"
+	para "わすれちゃうよ！@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你喔！"
+	line "でまってるからね！"
 	done
 
 AlanComePickUpGiftText:
-	text "我還得寫作業，你"
-	line "能馬上來拿禮物嗎"
+	text "しゅくだいもあるし"
+	line "すぐにとりにきて"
 	cont "？"
 
-	para "我在@"
+	para "もらえる？@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你喔！"
+	line "でまってるからね！"
 	done

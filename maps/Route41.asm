@@ -132,197 +132,197 @@ Route41HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 SwimmermCharlieSeenText:
-	text "這裡的水好溫暖，"
-	line "身體都放鬆下來了"
+	text "ここは あたたかくて"
+	line "いい きぶん だわ。"
 	cont "。"
 
-	para "好啊，我來當你的"
-	line "對手！"
+	para "いいよ、あいてに"
+	line "なって あげる！"
 	done
 
 SwimmermCharlieBeatenText:
-	text "哎呀！我泡水泡到"
-	line "皮膚都起皺了！"
+	text "うわ！ ゆびが"
+	line "ふやけ ちゃった！"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "像這樣漂在海面上"
-	line "是不是很放鬆呢？"
+	text "うみに うかんでると"
+	line "リラックスするでしょ？"
 	done
 
 SwimmermGeorgeSeenText:
-	text "我有點累了。"
-	line "如果我贏了，把"
-	cont "寶可夢借我騎吧。"
+	text "つかれ ちゃった。"
+	line "かったら ポケモンに"
+	cont "のせて もらおうかな。"
 	done
 
 SwimmermGeorgeBeatenText:
-	text "呼、呼……"
+	text "ふう、ふう…"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "去湛藍市還好遠啊"
+	text "タンバは まだとおいな"
 	line "。"
 
-	para "但游回淺蔥市也"
-	line "不容易。"
+	para "アサギへ もどるのも"
+	line "たいへん だ。"
 
-	para "我該怎麼辦才好？"
+	para "どうしよう かな？"
 	done
 
 SwimmermBerkeSeenText:
-	text "看到那些被漩渦"
-	line "包圍的島嶼了嗎？"
+	text "うずまきに かこまれた"
+	line "しまが みえるか？"
 
-	para "那裡肯定藏著什麼"
-	line "秘密！"
+	para "きっと なにか"
+	line "ひみつが あるぞ！"
 	done
 
 SwimmermBerkeBeatenText:
-	text "你這麼強的秘密"
-	line "到底是什麼？"
+	text "つよさの ひみつは"
+	line "いったい なんだ？"
 	done
 
 SwimmermBerkeAfterBattleText:
-	text "那是一個狂風暴雨"
-	line "的夜晚……"
+	text "あらしの よる…"
+	line "のこと だ…"
 
-	para "我看見一隻巨大的"
-	line "寶可夢從島嶼飛出"
+	para "おおきな ポケモンが"
+	line "しまから とびだした。"
 	cont "。"
 
-	para "牠那銀色的翅膀"
-	line "一路飄落著羽毛。"
+	para "ぎんいろの つばさから"
+	line "はねが おちていたぞ。"
 	done
 
 SwimmermKirkSeenText:
-	text "這裡的浪頭很大。"
+	text "ここは なみが たかい。"
 
-	para "在這種地方游泳"
-	line "很容易累喔。"
+	para "およぐと すぐ"
+	line "つかれる ぞ。"
 	done
 
 SwimmermKirkBeatenText:
-	text "我累壞了！"
+	text "つかれ はてた！"
 	done
 
 SwimmermKirkAfterBattleText:
-	text "海流太強，讓我"
-	line "沒辦法游到那座島"
-	cont "上去。"
+	text "ながれが つよくて"
+	line "あの しまには"
+	cont "およげ ないぞ。"
 	done
 
 SwimmermMathewSeenText:
-	text "你也是來尋找"
-	line "漩渦列島秘密的嗎"
+	text "うずまきじまの"
+	line "ひみつを さがしに？"
 	cont "？"
 	done
 
 SwimmermMathewBeatenText:
-	text "喔，你的耐力真"
-	line "驚人！"
+	text "おお、スタミナが"
+	line "すごい な！"
 	done
 
 SwimmermMathewAfterBattleText:
-	text "關於漩渦列島的"
-	line "秘密……"
+	text "うずまきじまの"
+	line "ひみつ だけど…"
 
-	para "裡面一片漆黑喔！"
+	para "なかは まっくら ぞ！"
 	done
 
 SwimmerfKayleeSeenText:
-	text "我正在前往漩渦"
-	line "列島的路上。"
+	text "うずまきじまへ"
+	line "むかって いるんだ。"
 
-	para "我要跟朋友一起去"
-	line "探險。"
+	para "ともだちと たんけん"
+	line "するんだよ。"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "原來是這樣對戰的"
-	line "嗎？"
+	text "そうやって たたかう"
+	line "のか？"
 	done
 
 SwimmerfKayleeAfterBattleText:
-	text "聽說漩渦列島的"
-	line "最深處棲息著一隻"
-	cont "巨大的寶可夢。"
+	text "うずまきじまの おくに"
+	line "おおきな ポケモンが"
+	cont "いる らしいよ。"
 
-	para "真好奇那會是什麼"
-	line "寶可夢呢？"
+	para "どんな ポケモンか"
+	line "きに なるなあ。"
 	done
 
 SwimmerfSusieSeenText:
-	text "你騎著寶可夢的"
-	line "樣子看起來好優雅"
-	cont "喔。"
+	text "ポケモンに のるすがた"
+	line "とっても エレガント"
+	cont "ね。"
 	done
 
 SwimmerfSusieBeatenText:
-	text "我被打得落花流水"
+	text "ぼろまけ だわ。"
 	line "……"
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "以前不是有首熱門"
-	line "歌曲，唱的是男孩"
-	cont "騎著拉普拉斯嗎？"
+	text "むかし ラプラスに"
+	line "のった おとこのこの"
+	cont "うたが あったよね。"
 	done
 
 SwimmerfDeniseSeenText:
-	text "天氣這麼好，我都"
-	line "快曬得發呆了！"
+	text "いい てんきで"
+	line "ぼーっと するぜ！"
 	done
 
 SwimmerfDeniseBeatenText:
-	text "喔喔喔！"
+	text "おおおお！"
 	done
 
 SwimmerfDeniseAfterBattleText:
-	text "曬傷對皮膚最不好"
-	line "了。"
+	text "ひやけは はだに"
+	line "わるい からな。"
 
-	para "但我不會擦防曬乳"
+	para "でも ぬらないぞ。"
 	line "。"
 
-	para "我不想汙染海洋。"
+	para "うみを よごさないぞ。"
 	done
 
 SwimmerfKaraSeenText:
-	text "想休息的時候，就"
-	line "踩水浮著吧。"
+	text "つかれたら うみに"
+	line "うかんで やすめ。"
 
-	para "這樣就能喘口氣，"
-	line "恢復體力繼續前進"
-	cont "喔。"
+	para "いきを ととのえて"
+	line "たいりょくを かいふく"
+	cont "できる ぞ。"
 	done
 
 SwimmerfKaraBeatenText:
-	text "喔！你的體力比我"
-	line "還充沛呢。"
+	text "おっ！ たいりょくが"
+	line "おれより あるな。"
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "我聽到島嶼深處"
-	line "傳來咆哮聲喔。"
+	text "しまの おくから"
+	line "なきごえが きこえたぞ"
 	done
 
 SwimmerfWendySeenText:
-	text "到了晚上，海星星"
-	line "會聚集在海面附近"
-	cont "喔。"
+	text "よるになるとヒトデマン"
+	line "が かいめんちかくに"
+	cont "あつまる んだ。"
 	done
 
 SwimmerfWendyBeatenText:
-	text "哎呀呀……"
+	text "あらまぁ…"
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "成群的海星星同時"
-	line "閃閃發光的樣子，"
+	text "ヒトデマンの むれが"
+	line "ひかる ようすは、"
 
-	para "美得甚至讓人有點"
-	line "害怕呢。"
+	para "こわい くらい"
+	line "きれい なのよ。"
 	done
 
 Route41_MapEvents:

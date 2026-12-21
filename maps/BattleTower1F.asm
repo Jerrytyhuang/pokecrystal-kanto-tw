@@ -348,148 +348,148 @@ MovementData_BattleTowerBattleRoomPlayerTurnsToFaceNextOpponent:
 	step_end
 
 Text_BattleTowerWelcomesYou:
-	text "歡迎來到對戰塔！"
+	text "バトルタワーようこそ！"
 
-	para "我可以為您引導至"
-	line "對戰室。"
+	para "バトルルームへ"
+	line "ごあんないします。"
 	done
 
 Text_WantToGoIntoABattleRoom:
-	text "您要進入對戰室"
-	line "挑戰嗎？"
+	text "バトルルームに"
+	line "ちょうせんしますか？"
 	done
 
 Text_RightThisWayToYourBattleRoom:
-	text "請往這邊走，前往"
-	line "您的對戰室。"
+	text "こちらがあなたの"
+	line "バトルルームです。"
 	done
 
 Text_BattleTowerIntroduction_1: ; unreferenced
-	text "對戰塔是專為"
-	line "寶可夢對戰而設的"
-	cont "設施。"
+	text "バトルタワーは"
+	line "ポケモン勝負のための"
+	cont "しせつです。"
 
-	para "來自各地的無數"
-	line "寶可夢訓練家齊聚"
-	cont "於此，在特製的"
-	cont "對戰室中展開對決"
+	para "かくちからたくさんの"
+	line "トレーナーがあつまり"
+	cont "特別なバトルルームで"
+	cont "うでをきそっています。"
 	cont "。"
 
-	para "對戰塔內設有多間"
-	line "對戰室。"
+	para "タワーの中には"
+	line "多くのルームがある"
 
-	para "每間對戰室都有"
-	line "七位訓練家。"
+	para "それぞれのルームには"
+	line "7人のトレーナーがいる"
 
-	para "若擊敗對戰室中的"
-	line "七位對手且戰績"
-	cont "優異，您就能成為"
-	cont "該對戰室的室長。"
+	para "7にんぜんいんにかち"
+	line "すぐれたせいせきを"
+	cont "のこすとそのルームの"
+	cont "リーダーになれます。"
 
-	para "歷代室長都會記載"
-	line "於榮譽榜上留名。"
+	para "れきだいのリーダーは"
+	line "でんどういりします。"
 
-	para "您每天最多可以"
-	line "挑戰五間對戰室。"
+	para "1日5つのルームまで"
+	line "ちょうせんできます。"
 
-	para "不過同一間對戰室"
-	line "每天只能挑戰一次"
+	para "ただしいちどはいった"
+	line "ルームは1日1回です"
 	cont "。"
 
-	para "若想中斷挑戰，"
-	line "請務必先記錄。"
+	para "とちゅうでやめるなら"
+	line "必ずレポートを書いて"
 
-	para "否則將無法繼續"
-	line "該對戰室的挑戰。"
+	para "かかないとそのルームの"
+	line "挑戦は無効です。"
 
 	para ""
 	done
 
 Text_BattleTowerIntroduction_2:
-	text "對戰塔是專為"
-	line "寶可夢對戰而設的"
-	cont "設施。"
+	text "バトルタワーは"
+	line "ポケモン勝負のための"
+	cont "しせつです。"
 
-	para "來自各地的無數"
-	line "寶可夢訓練家齊聚"
-	cont "於此，在特製的"
-	cont "對戰室中展開對決"
+	para "かくちからたくさんの"
+	line "トレーナーがあつまり"
+	cont "特別なバトルルームで"
+	cont "うでをきそっています。"
 	cont "。"
 
-	para "對戰塔內設有多間"
-	line "對戰室。"
+	para "タワーの中には"
+	line "多くのルームがある"
 
-	para "每間對戰室都有"
-	line "七位訓練家。"
+	para "それぞれのルームには"
+	line "7人のトレーナーがいる"
 
-	para "將他們全數擊敗，"
-	line "就能贏得獎品。"
+	para "ぜんいんにかてば"
+	line "けいひんがもらえます。"
 
-	para "若想中斷挑戰，"
-	line "請務必先記錄。"
+	para "とちゅうでやめるなら"
+	line "必ずレポートを書いて"
 
-	para "否則將無法繼續"
-	line "該對戰室的挑戰。"
+	para "かかないとそのルームの"
+	line "挑戦は無効です。"
 
 	para ""
 	done
 
 Text_ReceivedAListOfLeadersOnTheHonorRoll:
-	text "收到了榮譽榜上的"
-	line "室長名單。"
+	text "れきだいリーダーの"
+	line "リストを受け取った。"
 
 	para ""
 	done
 
 Text_PleaseConfirmOnThisMonitor:
-	text "請在這個螢幕上"
-	line "確認。"
+	text "こちらのモニターで"
+	line "かくにんしてください。"
 	done
 
 Text_ThankYou: ; unreferenced
-	text "非常感謝！"
+	text "ありがとう！"
 
 	para ""
 	done
 
 Text_ThanksForVisiting:
-	text "感謝您的光臨！"
+	text "ごりようありがとう！"
 	done
 
 Text_BeatenAllTheTrainers_Mobile: ; unreferenced
-	text "恭喜您！"
+	text "おめでとうございます！"
 
-	para "您已擊敗所有"
-	line "訓練家！"
+	para "ぜんいんに"
+	line "しょうりしました！"
 
-	para "<PLAYER>的這份"
-	line "佳績值得登錄，"
+	para "<PLAYER>のせいせきは"
+	line "登録にふさわしいです"
 
-	para "您或許會被選為"
-	line "對戰室室長喔。"
+	para "つぎのリーダーに"
+	line "選ばれるかも知れません"
 
 	para ""
 	done
 
 Text_CongratulationsYouveBeatenAllTheTrainers:
-	text "恭喜您！"
+	text "おめでとうございます！"
 
-	para "您已擊敗所有"
-	line "訓練家！"
+	para "ぜんいんに"
+	line "しょうりしました！"
 
-	para "這份豐厚的獎品"
-	line "就頒發給您！"
+	para "ごうかけいひんを"
+	line "おわたしします！"
 
 	para ""
 	done
 
 Text_AskRegisterRecord_Mobile: ; unreferenced
-	text "您想將這份紀錄"
-	line "登錄至中心嗎？"
+	text "このきろくをセンターに"
+	line "とうろくしますか？"
 	done
 
 Text_PlayerGotFive:
-	text "<PLAYER>獲得了5個"
+	text "<PLAYER>は5こも"
 	line "@"
 	text_ram wStringBuffer4
 	text "！@"
@@ -498,207 +498,207 @@ Text_PlayerGotFive:
 	text_end
 
 Text_YourPackIsStuffedFull:
-	text "哎呀，您的包包"
-	line "已經塞滿了。"
+	text "おや、もちものが"
+	line "いっぱいのようですね。"
 
-	para "請騰出空間後"
-	line "再回來領取。"
+	para "持ち物を整理してから"
+	line "またきてください。"
 	done
 
 Text_YourRegistrationIsComplete: ; unreferenced
-	text "您的登錄已完成。"
+	text "登録が終わりました。"
 
-	para "歡迎下次再來！"
+	para "またきてください！"
 	done
 
 Text_WeHopeToServeYouAgain:
-	text "期待再次為您服務。"
+	text "またおまちしてます。"
 	done
 
 Text_PleaseStepThisWay:
-	text "請往這邊走。"
+	text "どうぞこちらへ。"
 	done
 
 Text_WouldYouLikeToHearAboutTheBattleTower:
-	text "您需要聽取關於"
-	line "對戰塔的說明嗎？"
+	text "バトルタワーの説明を"
+	line "ききますか？"
 	done
 
 Text_CantBeRegistered:
-	text "上一間對戰室的"
-	line "紀錄將無法登錄，"
-	cont "可以嗎？"
+	text "まえのルームのきろくは"
+	line "とうろくできませんが"
+	cont "よろしいですか？"
 	done
 
 Text_CantBeRegistered_PreviousRecordDeleted:
-	text "上一間對戰室的"
-	line "紀錄將無法登錄。"
+	text "まえのルームのきろくは"
+	line "とうろくできません。"
 
-	para "此外，現有的紀錄"
-	line "也會被刪除，可以"
-	cont "嗎？"
+	para "いまの記録もきえますが"
+	line "よろしいですか？"
+	cont "リーダーのリストを"
 	done
 
 Text_CheckTheLeaderHonorRoll: ; unreferenced
-	text "要查看室長榮譽榜"
-	line "嗎？"
+	text "みますか？"
+	line "バトルタワーのルールが"
 	done
 
 Text_ReadBattleTowerRules:
-	text "上面寫著對戰塔的"
-	line "規則。"
+	text "かかれている。"
+	line "ルールをみますか？"
 
-	para "要閱讀規則嗎？"
+	para "3ひきのポケモンを"
 	done
 
 Text_BattleTowerRules:
-	text "可派出三隻寶可夢"
-	line "參加對戰。"
+	text "えらんでたたかいます。"
+	line "3ひきはべつべつの"
 
-	para "三隻寶可夢必須"
-	line "各不相同。"
+	para "種類は別々にして下さい"
+	line "もたせるどうぐも"
 
-	para "牠們攜帶的道具"
-	line "也必須各不相同。"
+	para "べつべつにします。"
+	line "レベルせいげんのある"
 
-	para "部分寶可夢可能"
-	line "還會有等級限制。"
+	para "ルームもあります。"
+	line "もうしわけありません！"
 	done
 
 Text_BattleTower_LeftWithoutSaving:
-	text "不好意思！"
-	line "您在離開對戰室前"
-	cont "沒有記錄。"
+	text "ルームをでるまえに"
+	line "記録が書かれてません"
+	cont "残念ですがこんかいの"
 
-	para "非常抱歉，您本次"
-	line "的挑戰將被判定為"
-	cont "無效。"
+	para "もうしわけありません。"
+	line "ちょうせんはむこうと"
+	cont "なります。"
 	done
 
 Text_YourMonWillBeHealedToFullHealth:
-	text "將為您的寶可夢"
-	line "完全恢復體力。"
+	text "ポケモンをぜんかいふく"
+	line "いたします。"
 	done
 
 Text_NextUpOpponentNo:
-	text "接下來是第@"
+	text "つぎは@"
 	text_ram wStringBuffer3
-	text "位"
-	line "對手。準備好了嗎？"
+	text "にんめ"
+	line "です。準備はいいですか"
 	done
 
 Text_SaveBeforeConnecting_Mobile: ; unreferenced
-	text "連線至中心之前，"
-	line "將會先記錄進度。"
+	text "センターにつなぐまえに"
+	line "レポートをかきます。"
 	done
 
 Text_SaveBeforeEnteringBattleRoom:
-	text "進入對戰室之前，"
-	line "將會先記錄您的"
-	cont "進度。"
+	text "ルームに入るまえに"
+	line "レポートをかいて"
+	cont "おきます。"
 	done
 
 Text_SaveAndEndTheSession:
-	text "要記錄並結束本次"
-	line "挑戰嗎？"
+	text "レポートをかいて"
+	line "しゅうりょうしますか？"
 	done
 
 Text_SaveBeforeReentry:
-	text "重新進入上一間"
-	line "對戰室前，將會先"
-	cont "記錄您的進度。"
+	text "まえのルームに"
+	line "もどるまえに"
+	cont "レポートをかきます。"
 	done
 
 Text_CancelYourBattleRoomChallenge:
-	text "要放棄本次對戰室"
-	line "的挑戰嗎？"
+	text "こんかいのルームへの"
+	line "挑戦をやめますか？"
 	done
 
 Text_RegisterRecordOnFile_Mobile: ; unreferenced
-	text "我們留有您先前的"
-	line "紀錄，要將它登錄"
-	cont "至中心嗎？"
+	text "まえのきろくが"
+	line "のこっていますが"
+	cont "とうろくしますか？"
 	done
 
 Text_WeveBeenWaitingForYou:
-	text "恭候您多時了。"
-	line "請往這邊前往對戰"
-	cont "室。"
+	text "おまちしておりました。"
+	line "こちらがバトルルーム"
+	cont "でございます。"
 	done
 
 Text_FiveDayBattleLimit_Mobile:
-	text "每天最多只能進入"
-	line "五間對戰室。"
+	text "1にちに入れるルームは"
+	line "5つまでです。"
 
-	para "請明天再來挑戰。"
+	para "また明日きて下さい。"
 	done
 
 Text_TooMuchTimeElapsedNoRegister:
-	text "非常抱歉，距離您"
-	line "開始挑戰已過了"
-	cont "太長時間，"
+	text "もうしわけありません。"
+	line "ちょうせんからじかんが"
+	cont "たちすぎたため、"
 
-	para "因此無法將本次"
-	line "紀錄登錄至中心。"
+	para "こんかいのきろくは"
+	line "とうろくできません。"
 	done
 
 Text_RegisterRecordTimedOut_Mobile: ; unreferenced
-	text "非常抱歉，距離您"
-	line "開始挑戰已過了"
-	cont "太長時間，"
+	text "もうしわけありません。"
+	line "ちょうせんからじかんが"
+	cont "たちすぎたため、"
 
-	para "因此無法將最近的"
-	line "紀錄登錄至中心。"
+	para "さいきんのきろくは"
+	line "とうろくできません。"
 	done
 
 Text_AMonLevelExceeds:
-	text "你的寶可夢中有"
-	line "等級超過@"
+	text "とうろくできません。"
+	line "手持ちにレベル@"
 	text_decimal wScriptVar, 1, 3
-	text "的。"
+	text "より上のポケモンが"
 	done
 
 Text_MayNotEnterABattleRoomUnderL70:
 	text_ram wcd49
-	text "無法"
-	line "進入等級70以下的"
-	cont "對戰室。"
+	text "います。"
+	line "レベル70いかの"
+	cont "ルームには"
 
-	para "這間對戰室是"
-	line "等級@"
+	para "入れません。"
+	line "このルームは@"
 	text_decimal wScriptVar, 1, 3
-	text "專用。"
+	text "レベル"
 	done
 
 Text_BattleTowerYoungster:
-	text "才剛遇上第一位"
-	line "對手就瞬間慘敗……"
-	cont "我真沒用……"
+	text "せんようです。"
+	line "ひとりめにあっさり"
+	cont "まけてしまった……"
 	done
 
 Text_BattleTowerCooltrainerF:
-	text "雖然這裡有好多間"
-	line "對戰室，但我打算"
-	cont "全部稱霸！"
+	text "ダメだなあ……"
+	line "ルームは多くあるけど"
+	cont "全部せいはしてやるぜ！"
 	done
 
 Text_BattleTowerGranny:
-	text "對戰中不能使用"
-	line "道具，真是嚴苛的"
-	cont "考驗呢。"
+	text "どうぐをつかえないのは"
+	line "きびしいルールだな。"
+	cont "ポケモンにどうぐを"
 
-	para "讓寶可夢攜帶道具"
-	line "正是克敵制勝的"
-	cont "關鍵喔。"
+	para "もたせるのが"
+	line "しょうぶのカギだぞ。"
+	cont "むしポケモンだけで"
 	done
 
 Text_BattleTowerBugCatcher:
-	text "我想試試看只靠蟲"
-	line "寶可夢能走到多遠"
+	text "どこまでいけるか"
+	line "ためしてみるぜ！"
 	cont "。"
 
-	para "千萬別遇上火屬性"
-	line "寶可夢啊……"
+	para "ほのおタイプにだけは"
+	line "あたりたくないなあ……"
 	done
 
 BattleTower1F_MapEvents:

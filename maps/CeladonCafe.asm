@@ -117,88 +117,88 @@ CeladonCafeTrashcan:
 	jumpstd TrashCanScript
 
 ChefText_Eatathon:
-	text "你好！"
+	text "いらっしゃいませ！"
 
-	para "本店正在舉辦"
-	line "大胃王比賽。"
+	para "いまおおぐいたいかいを"
+	line "ひらいて おります。"
 
-	para "抱歉，現在沒辦法"
-	line "為您點餐。"
+	para "すみませんがちゅうもん"
+	line "は うけつけて いません"
 	done
 
 Fisher1Text_Snarfle:
-	text "……呼嚕，嚼嚼……"
+	text "…ズズッ、モグモグ…"
 	done
 
 Fisher1Text_Concentration:
-	text "別跟我說話！"
+	text "はなしかけないで！"
 
-	para "你會打斷我的"
-	line "專注力的！"
+	para "しゅうちゅうが"
+	line "きれる だろ！"
 	done
 
 Fisher2Text_GulpChew:
-	text "……咕嚕……嚼嚼……"
+	text "…ゴクン…モグモグ…"
 	done
 
 Fisher2Text_Quantity:
-	text "比起品質，我更"
-	line "重視份量！"
+	text "しつ より"
+	line "りょう だよな！"
 
-	para "吃得飽飽的最幸福！"
+	para "まんぷくが いちばん！"
 	done
 
 Fisher3Text_MunchMunch:
-	text "喀滋、喀滋……"
+	text "ポリポリ、ポリポリ…"
 	done
 
 Fisher3Text_GoldenrodIsBest:
-	text "這裡的菜很好吃，"
-	line "不過滿金市的料理"
-	cont "才是天下第一呢。"
+	text "ここも おいしいけど"
+	line "コガネの りょうりが"
+	cont "せかいいち だね。"
 	done
 
 TeacherText_CrunchCrunch:
-	text "喀滋……喀滋……"
+	text "ポリポリ…ポリポリ…"
 	done
 
 TeacherText_NoCoinCase:
-	text "這裡沒人會給你"
-	line "代幣盒喔。"
+	text "ここではコインケースは"
+	line "もらえない ぞ。"
 
-	para "你應該去城都"
-	line "找找看。"
+	para "ジョウトを さがして"
+	line "みるんだ な。"
 	done
 
 TeacherText_KeepEating:
-	text "喀滋……喀滋……"
+	text "ポリポリ…ポリポリ…"
 
-	para "我還能繼續吃！"
+	para "まだまだたべられるぞ！"
 	done
 
 TeacherText_MoreChef:
-	text "主廚，再來一盤！"
+	text "マスター、おかわり！"
 	done
 
 EatathonContestPosterText:
-	text "大胃王比賽！"
-	line "不限時間！"
+	text "おおぐい たいかい！"
+	line "じかん むせいげん！"
 
-	para "沒有終點的對決！"
-	line "吃最多的人全部"
-	cont "免費招待！"
+	para "おわりのないたたかい！"
+	line "いちばん たべたひとは"
+	cont "ぜんぶ ただ！"
 	done
 
 FoundLeftoversText:
-	text "<PLAYER>發現了"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 NoRoomForLeftoversText:
-	text "但<PLAYER>已經"
-	line "拿不下更多道具……"
+	text "しかし <PLAYER>は"
+	line "これいじょうもてない…"
 	done
 
 CeladonCafe_MapEvents:

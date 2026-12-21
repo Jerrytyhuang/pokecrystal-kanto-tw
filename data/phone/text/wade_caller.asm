@@ -1,113 +1,113 @@
 WadeAreYourMonGrowingText:
-	text "你的寶可夢們有在"
-	line "成長嗎？"
+	text "きみの ポケモン"
+	line "そだって いるかい？"
 
-	para "我的寶可夢長得太"
-	line "快了，讓我有點招"
-	cont "架不住呢！"
+	para "ぼくの ポケモンは"
+	line "ぐんぐん そだって"
+	cont "たいへん だよ！"
 
-	para "特別是@"
+	para "とくに @"
 	text_ram wStringBuffer4
 	text_start
-	line "成長得超快，將來"
-	cont "一定會變得很強。"
+	line "は のびるのが はやく"
+	cont "つよく なりそうだよ。"
 	done
 
 WadeDefeatedMonText:
-	text "對了，我們剛才一"
-	line "擊就打倒了野生的"
+	text "さっき いちげきで"
+	line "やせいの"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "牠倒得太乾脆了，"
-	line "害我覺得有點可憐"
-	cont "呢。"
+	para "たおした けど"
+	line "ちょっと かわいそう"
+	cont "だった なあ。"
 	done
 
 WadeLostAMonText:
-	text "對了，剛才有隻野"
-	line "生的@"
+	text "さっき やせいの"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	cont "在最後關頭溜掉了"
+	cont "に にげられた んだ。"
 	cont "。"
 
-	para "雖然是很常見的寶"
-	line "可夢……但差一點"
-	cont "就抓到卻跑掉，還"
-	cont "是讓人很火大呢。"
+	para "よくいる ポケモン…"
+	line "でも あとすこしで"
+	cont "つかまえ られたのに"
+	cont "くやしい なあ。"
 	done
 
 WadeBattleRematchText:
-	text "想來場寶可夢對戰"
-	line "嗎？"
+	text "ポケモン しょうぶ"
+	line "しない かい？"
 
-	para "這次可不會像上次"
-	line "一樣了！"
+	para "こんどは まえと"
+	line "ちがう からね！"
 
-	para "我會在@"
+	para "場所は @"
 	text_ram wStringBuffer5
 	text_start
-	line "等你，到了再叫我"
-	cont "喔。"
+	line "まってる から"
+	cont "こえを かけてね。"
 	done
 
 WadeHangUpText:
-	text "回頭見！"
+	text "またね！"
 	done
 
 WadeBugCatchingContestText:
-	text "今天自然公園有舉"
-	line "辦捕蟲大賽喔。"
+	text "きょう しぜんこうえん"
+	line "むしとりたいかい だよ"
 
-	para "<PLAY_G>，你會去"
-	line "參加嗎？"
+	para "<PLAY_G> は"
+	line "でる のかい？"
 
-	para "我還在猶豫要不要"
-	line "去呢。"
+	para "ぼくも でようか"
+	line "まよって いるんだ。"
 	done
 
 WadeFoundItemText:
-	text "我撿到了各種樹果"
-	line "。如果你要的話，"
-	cont "我分你一些吧。"
+	text "きのみを ひろったよ。"
+	line "よかったら わけて"
+	cont "あげる よ。"
 
-	para "我會在@"
+	para "場所は @"
 	text_ram wStringBuffer5
 	text_start
-	line "等你。"
+	line "まってる ね。"
 	done
 
 WadeNoBerriesText:
-	text "咦？樹果嗎？"
+	text "あれ？ きのみかい？"
 
-	para "抱歉，我還沒撿到"
-	line "呢。"
+	para "ごめんね、まだ"
+	line "ひろって ないんだ。"
 
-	para "一撿到我就打給你"
-	line "，再稍微等一下好"
-	cont "嗎？"
+	para "ひろったら でんわ"
+	line "するから もう少し"
+	cont "まってて ね。"
 	done
 
 WadeQuickBattleText:
-	text "快點來對戰吧！"
+	text "はやく しょうぶしよ！"
 
-	para "我就在@"
+	para "場所は @"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "拜託你盡快過來吧"
+	para "はやく きてくれよ！"
 	line "！"
 	done
 
 WadeComeQuickText:
-	text "你怎麼還沒到呀？"
+	text "まだ つかないの？"
 
-	para "我就在@"
+	para "場所は @"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "拜託你盡快過來吧"
+	para "はやく きてくれよ！"
 	line "！"
 	done

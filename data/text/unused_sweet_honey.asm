@@ -9,55 +9,55 @@
 ; The last text is associated with a second NPC, probably a Butterfree.
 
 UnusedSweetHoneyText: ; unreferenced
-	text "我的寶可夢很擅長"
-	line "收集甜甜蜜。"
+	text "うちの ポケモンは"
+	line "あまいミツ集めが 得意"
 
-	para "分你一點吧。"
+	para "少し わけてあげるよ"
 	done
 
 UnusedSweetHoneyBagFullText: ; unreferenced
-	text "本來想給你一些"
-	line "甜甜蜜的，但你的"
-	cont "包包已經滿了。"
+	text "あまいミツを あげたい"
+	line "けど リュックが"
+	cont "いっぱい みたいだね"
 	done
 
 UnusedSweetHoneyGiveText: ; unreferenced
-	text "來，給你！"
-	line "拿去用這些甜甜蜜"
-	cont "吧！"
+	text "ほら どうぞ！"
+	line "この あまいミツを"
+	cont "つかって みてね！"
 	done
 
 UnusedGotSweetHoneyText: ; unreferenced
-	text "<PLAYER>獲得了"
-	line "甜甜蜜。"
+	text "<PLAYER>は"
+	line "あまいミツを もらった"
 	done
 
 UnusedSweetHoneyAfterText1: ; unreferenced
-	text "我弟弟總是拿著"
-	line "甜甜蜜跑到某個"
-	cont "地方去。"
+	text "弟は いつも"
+	line "あまいミツを 持って"
+	cont "どこかへ 行くの"
 
-	para "真不知道他在打"
-	line "什麼主意呢？"
+	para "いったい なにを"
+	line "しているのかしら？"
 	done
 
 UnusedSweetHoneyAfterText2: ; unreferenced
-	text "你有把甜甜蜜塗在"
-	line "樹上嗎？"
+	text "あまいミツを 木に"
+	line "ぬって みたかい？"
 
-	para "結果發生了什麼事"
-	line "呢？"
+	para "なにか おもしろいこと"
+	line "あったかい？"
 	done
 
 UnusedSweetHoneyAfterText3: ; unreferenced
-	text "你有把甜甜蜜塗在"
-	line "樹上嗎？"
+	text "あまいミツを 木に"
+	line "ぬって みたかい？"
 
-	para "大概要等一天，"
-	line "寶可夢才會被吸引"
-	cont "過來喔。"
+	para "1日くらい 待つと"
+	line "ポケモンが 寄ってくる"
+	cont "みたいだよ"
 	done
 
 UnusedSweetHoneyButterfreeText: ; unreferenced
-	text "巴大蝶：巴巴！"
+	text "バタフリー「バタ！"
 	done

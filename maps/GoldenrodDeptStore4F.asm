@@ -38,31 +38,31 @@ GoldenrodDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore4FCooltrainerMText:
-	text "嘿，我最喜歡強大的"
-	line "寶可夢了。"
-	para "我都會餵牠們喝攻擊"
-	line "增強劑來提升攻擊力"
+	text "オレはつよいポケモンが"
+	line "だいすきなんだ。"
+	para "タウリンをのませて"
+	line "こうげきをきたえるぜ！"
 	cont "。"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
-	text "防禦增強劑可以提升"
-	line "寶可夢的防禦力喔。"
+	text "ブロムヘキシンは"
+	line "ぼうぎょをたかめるぞ。"
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
-	text "有些寶可夢必須透過"
-	line "連線交換才會進化。"
-	para "我知道的有四種：豪"
-	line "力、勇基拉、鬼斯通"
-	cont "，還有……嗯，隆隆石"
+	text "つうしんこうかんで"
+	line "進化するポケモンもいる"
+	para "ゴーリキー、ユンゲラー"
+	line "ゴースト、ゴローン。"
+	cont "それくらいはしってるぜ"
 	cont "。"
-	para "聽說還有其他的呢。"
+	para "ほかにもいるらしいぞ。"
 	done
 
 GoldenrodDeptStore4FDirectoryText:
-	text "讓寶可夢更強壯！"
-	para "4樓 藥品專區"
+	text "ポケモンをつよくする！"
+	para "4かい くすりうりば"
 	done
 
 GoldenrodDeptStore4F_MapEvents:

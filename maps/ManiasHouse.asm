@@ -100,89 +100,89 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 ManiaText_AskLookAfterShuckle:
-	text "我、我嚇壞了！"
+	text "こ、怖かったよ！"
 
-	para "剛剛有個跟你差不"
-	line "多大、眼神很兇的"
-	cont "長髮男生闖進來。"
+	para "君くらいの年齢で"
+	line "目つきの悪い長髪の"
+	cont "男が押し入ったんだ。"
 
-	para "他嚇得我把珍愛的"
-	line "寶可夢交給他了！"
+	para "怖くて大事な"
+	line "ポケモンを渡したよ！"
 
-	para "我身邊還剩一隻，"
-	line "要是他又回來怎麼"
-	cont "辦？"
+	para "もう1匹残ってるけど"
+	line "また来られたら"
+	cont "どうしよう？"
 
-	para "你看起來很強，"
-	line "能幫我暫時照顧"
-	cont "這隻寶可夢嗎？"
+	para "君、強そうだから"
+	line "この子を預かって"
+	cont "くれないかい？"
 	done
 
 ManiaText_TakeCareOfShuckle:
-	text "喔，太感謝你了！"
+	text "ああ、ありがとう！"
 
-	para "請你好好照顧牠喔！"
+	para "大事にしてあげてね！"
 	done
 
 ManiaText_GotShuckle:
-	text "<PLAYER>收下了"
-	line "一隻寶可夢。"
+	text "<PLAYER>は"
+	line "ポケモンを預かった。"
 	done
 
 ManiaText_PartyFull:
-	text "你的同行寶可夢"
-	line "已經滿了呢。"
+	text "手持ちのポケモンが"
+	line "いっぱいみたいだ。"
 	done
 
 ManiaText_IfHeComesBack:
-	text "糟了……要是他"
-	line "又回來該怎麼辦？"
+	text "ああ…また来たら"
+	line "どうすればいいんだ？"
 	done
 
 ManiaText_CanIHaveMyMonBack:
-	text "嗨！我的寶可夢"
-	line "過得還好嗎？"
+	text "やあ！ぼくの"
+	line "ポケモンは元気かい？"
 
-	para "現在應該安全了，"
-	line "可以把牠還給我嗎？"
+	para "もう安全そうだし"
+	line "返してくれるかい？"
 	done
 
 ManiaText_ThankYou:
-	text "謝謝你！"
+	text "ありがとう！"
 	done
 
 ManiaText_ShuckleNotThere:
-	text "咦？你身上沒有帶"
-	line "我的寶可夢耶。"
+	text "あれ？ぼくのポケモン"
+	line "持ってないみたいだ。"
 	done
 
 ManiaText_ShuckleLikesYou:
-	text "我的寶可夢已經"
-	line "很喜歡你了呢。"
+	text "すっかり君に"
+	line "懐いてるみたいだね。"
 
-	para "好吧，這隻寶可夢"
-	line "就送給你吧。"
+	para "よし、この子は"
+	line "君にあげるよ。"
 
-	para "但要答應我，"
-	line "一定要好好待牠喔！"
+	para "でも絶対に"
+	line "大切にしてあげてね！"
 	done
 
 ManiaText_SameAsBeingRobbed:
-	text "不行、不行啦……"
-	line "這樣跟被搶走"
-	cont "有什麼兩樣啊。"
+	text "だめだよ、そんな…"
+	line "奪われたのと"
+	cont "同じじゃないか。"
 	done
 
 ManiaText_HappinessSpeech:
-	text "對寶可夢來說，"
-	line "能跟溫柔的主人"
-	cont "在一起就是幸福。"
+	text "優しい飼い主と"
+	line "一緒ならポケモンも"
+	cont "幸せなんだよ。"
 	done
 
 ManiaText_ShuckleIsYourLastMon:
-	text "如果我把寶可夢"
-	line "收回去，你要用"
-	cont "什麼來對戰呢？"
+	text "ぼくが返してもらうと"
+	line "君は何で戦うんだい？"
+	cont "困るだろう？"
 	done
 
 ManiasHouse_MapEvents:

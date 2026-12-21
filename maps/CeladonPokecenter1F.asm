@@ -71,59 +71,59 @@ CeladonEusine:
 	step_end
 
 CeladonPokecenter1FCooltrainerFText:
-	text "莉佳是草屬性"
-	line "寶可夢的高手。"
+	text "エリカはくさタイプの"
+	line "マスターだよ。"
 
-	para "不小心點的話，"
-	line "會吃足苦頭喔。"
+	para "ゆだんしていると"
+	line "ひどいめにあうぞ。"
 	done
 
 CeladonPokecenter1FPharmacistText:
-	text "火箭隊的基地就在"
-	line "遊戲城的地下室。"
+	text "ロケット団のアジトは"
+	line "コーナーのちかだ。"
 
-	para "喔等等，那是"
-	line "三年前的事了。"
+	para "おっと、それは"
+	line "3ねんまえの話だった。"
 	done
 
 CeladonEusineText1:
-	text "米那君：嗨！"
+	text "ミナキ：やあ！"
 
-	para "我回故鄉看看，"
-	line "真的好久沒回來。"
+	para "ひさしぶりにこきょうへ"
+	line "もどってきたのさ。"
 	done
 
 EusineLeavesCeladonText:
 	text "<PLAYER>，"
-	line "你聽說了嗎？"
+	line "きいたかい？"
 
-	para "最近傳聞鈴鐺塔"
-	line "出現了彩虹色的"
-	cont "寶可夢。"
+	para "スズのとうに"
+	line "にじいろのポケモンが"
+	cont "あらわれたらしい。"
 
-	para "我剛恢復完體力，"
-	line "準備前往圓朱市。"
+	para "体力もかいふくした"
+	line "エンジュへいくよ。"
 
-	para "我們之後再見啦，"
+	para "またあとであおう、"
 	line "<PLAYER>！"
 	done
 
 NoBeastsText:
-	text "喔，對了，"
+	text "ああ、そうそう、"
 	line "<PLAYER>."
 
-	para "你抓到傳說的"
-	line "寶可夢雷公和炎帝"
-	cont "了嗎？"
+	para "でんせつのライコウと"
+	line "エンテイはもう"
+	cont "つかまえたかい？"
 
 	para "<……><……><……>"
 
-	para "這樣啊……"
+	para "そうか……"
 
-	para "如果抓到其中一隻，"
-	line "記得告訴我一聲。"
+	para "どちらか1ぴきでも"
+	line "つかまえたらおしえて"
 
-	para "拜託你了，"
+	para "たのむよ、"
 	line "<PLAYER>！"
 	done
 

@@ -114,12 +114,12 @@ AcademyBlackboard:
 	dbw BANK(@), NULL
 
 .Text:
-	db "中毒@"
-	db "麻痺@"
-	db "睡眠@"
-	db "灼傷@"
-	db "冰凍@"
-	db "離開@"
+	db "どく@"
+	db "まひ@"
+	db "ねむり@"
+	db "やけど@"
+	db "こおり@"
+	db "やめる@"
 
 AcademyNotebook:
 	opentext
@@ -161,196 +161,196 @@ AcademyEarlSpinMovement:
 	step_end
 
 AcademyEarlIntroText:
-	text "初始，我就是！"
-	para "寶可夢很棒，"
-	line "是的！"
-	para "讓你成為更好的"
-	line "訓練家，教你"
-	cont "我會！"
-	para "想知道什麼你？"
-	line "想成為贏家"
-	cont "是你嗎？"
+	text "はじめ、ワタシ！"
+	para "ポケモンすてき、"
+	line "ハイ！"
+	para "アナタをもっとよい"
+	line "トレーナーに"
+	cont "おしえる、ワタシ！"
+	para "なに知りたいアナタ？"
+	line "かちたいと"
+	cont "おもってる？"
 	done
 
 AcademyEarlTeachHowToWinText:
-	text "很好！"
-	line "教你，我會！"
-	para "對戰時，"
-	line "名單最上面的"
-	cont "寶可夢先出場！"
-	para "改變名單順序，"
-	line "對戰變輕鬆，"
-	cont "也許！"
-	para "還想聽我"
-	line "說更多嗎你？"
+	text "ヨシ！"
+	line "おしえる、ワタシ！"
+	para "たたかうとき、"
+	line "リストのいちばん上の"
+	cont "ポケモンが先に出る！"
+	para "順番をかえると"
+	line "らくに勝てる、"
+	cont "かも！"
+	para "もっとききたい"
+	line "かアナタ？"
 	done
 
 AcademyEarlTeachMoreText:
-	text "那麼，想知道"
-	line "怎麼好好培育"
-	cont "寶可夢嗎？"
+	text "では、じょうずな"
+	line "ポケモンの育て方"
+	cont "しりたいか？"
 	done
 
 AcademyEarlTeachHowToRaiseWellText:
-	text "好！"
-	line "教你，我會！"
-	para "寶可夢只要"
-	line "在對戰中出場，"
-	cont "就算很短，"
-	cont "也能得到經驗值。"
-	para "名單最上面"
-	line "放弱的寶可夢。"
-	para "對戰中快換下！"
-	para "這樣，弱的"
-	line "寶可夢強"
-	cont "就會變！"
+	text "ヨシ！"
+	line "おしえる、ワタシ！"
+	para "ポケモンは"
+	line "すこしでも戦えば"
+	cont "けいけんちを"
+	cont "もらえる！"
+	para "リストの上には"
+	line "よわいポケモンおく。"
+	para "すぐ交替する！"
+	para "そうすれば弱い"
+	line "ポケモンも"
+	cont "つよくなる！"
 	done
 
 AcademyEarlNoMoreToTeachText:
-	text "喔！聰明的學生"
-	line "你是！"
-	cont "沒有更多可以"
-	cont "教了我！"
-	para "對寶可夢好"
-	line "你一定要！"
+	text "おお！かしこい"
+	line "せいと、アナタ！"
+	cont "もうおしえること"
+	cont "ない、ワタシ！"
+	para "ポケモンを大切に"
+	line "する、ゼッタイ！"
 	done
 
 EarlsPokemonAcademyYoungster1Text:
-	text "我在抄老師"
-	line "上課的筆記。"
-	para "黑板上的東西"
-	line "也得抄下來才行。"
+	text "先生のノートの"
+	line "メモをとってるんだ。"
+	para "黒板のことも"
+	line "写さないとな。"
 	done
 
 EarlsPokemonAcademyGameboyKid1Text:
-	text "我把我最強的"
-	line "寶可夢換給了"
-	cont "旁邊的人。"
+	text "一番強いポケモンを"
+	line "隣の人に"
+	cont "交換したんだ。"
 	done
 
 EarlsPokemonAcademyGameboyKid2Text:
-	text "咦？"
-	line "我剛換到的寶可夢"
-	cont "帶著東西！"
+	text "あれ？"
+	line "貰ったポケモンが"
+	cont "道具を持ってる！"
 	done
 
 EarlsPokemonAcademyYoungster2Text:
-	text "攜帶樹果的寶可夢"
-	line "會在對戰中"
-	cont "自己回復。"
-	para "寶可夢還能攜帶"
-	line "很多其他道具……"
-	para "做筆記"
-	line "真的好辛苦……"
+	text "木の実を持たせると"
+	line "戦いの最中に"
+	cont "自分で回復するよ。"
+	para "他にも色々"
+	line "持たせられるけど…"
+	para "ノートをとるのは"
+	line "大変だよ…"
 	done
 
 AcademyBlackboardText:
-	text "黑板上寫著"
-	line "寶可夢在對戰中"
-	cont "的狀態變化。"
+	text "黒板にポケモンの"
+	line "状態異常について"
+	cont "書いてある。"
 	done
 
 AcademyBlackboardText2: ; unreferenced
-	text "要讀哪個主題？"
+	text "どれを読む？"
 	done
 
 AcademyPoisonText:
-	text "中毒的話，"
-	line "寶可夢會不斷"
-	cont "減少ＨＰ。"
-	para "中毒在對戰後"
-	line "也不會消失，"
-	cont "走路時也會"
-	cont "減少ＨＰ。"
-	para "要治療的話，"
-	line "就用解毒藥。"
+	text "どく状態だと"
+	line "どんどんＨＰが"
+	cont "減っていく。"
+	para "戦いの後も"
+	line "消えないし"
+	cont "歩くたびに"
+	cont "ＨＰが減る。"
+	para "治すには"
+	line "どくけしを使おう。"
 	done
 
 AcademyParalysisText:
-	text "麻痺會降低速度，"
-	line "還可能無法行動。"
-	para "對戰後也不會消失，"
-	line "所以要用"
-	cont "解麻藥。"
+	text "まひは素早さが下がり"
+	line "動けないこともある。"
+	para "戦いの後も消えない。"
+	line "治すには"
+	cont "まひなおしを使おう。"
 	done
 
 AcademySleepText:
-	text "睡著的話，"
-	line "寶可夢就"
-	cont "無法行動。"
-	para "睡著的寶可夢"
-	line "在對戰後"
-	cont "也不會醒來。"
-	para "用解眠藥"
-	line "叫醒牠吧。"
+	text "ねむっていると"
+	line "ポケモンは"
+	cont "動けない。"
+	para "戦いの後も"
+	line "起きたりしない。"
+	cont "ねむけざましで"
+	para "起こそう。"
+	line "すぐに起きるぞ。"
 	done
 
 AcademyBurnText:
-	text "灼傷會不斷"
-	line "消耗ＨＰ。"
-	para "還會降低攻擊力。"
-	para "灼傷在對戰後"
-	line "也不會消失。"
-	para "治療要用"
-	line "燒傷藥。"
+	text "やけどはどんどん"
+	line "ＨＰが減る。"
+	para "攻撃力も下がるぞ。"
+	para "戦いの後も"
+	line "消えない。"
+	para "治すには"
+	line "やけどなおしだ。"
 	done
 
 AcademyFreezeText:
-	text "寶可夢被冰凍的話，"
-	line "就什麼都做不了。"
-	para "對戰後也會"
-	line "一直冰凍著。"
-	para "用解凍藥"
-	line "幫牠解凍吧。"
+	text "こおり状態になると"
+	line "何もできない。"
+	para "戦いの後も"
+	line "凍ったままだ。"
+	para "こおりなおしで"
+	line "溶かそう。"
 	done
 
 AcademyNotebookText:
-	text "這是這個孩子"
-	line "的筆記本……"
-	para "用精靈球"
-	line "捕捉寶可夢。"
-	para "隊伍裡最多"
-	line "可以有六隻。"
-	para "要繼續讀嗎？"
+	text "この子のノートだ…"
+	line "のぞいてみよう。"
+	para "モンスターボールで"
+	line "ポケモンを捕まえる。"
+	para "手持ちは6匹まで"
+	line "持てる。"
+	para "続きを読む？"
 	done
 
 AcademyNotebookText1:
-	text "丟精靈球之前，"
-	line "先削弱目標。"
-	para "中毒或灼傷的"
-	line "寶可夢"
-	cont "比較容易抓。"
-	para "要繼續讀嗎？"
+	text "ボールを投げる前に"
+	line "相手を弱らせる。"
+	para "どくややけどなら"
+	line "もっと捕まえ"
+	cont "やすい。"
+	para "続きを読む？"
 	done
 
 AcademyNotebookText2:
-	text "有些招式會讓"
-	line "對手混亂。"
-	para "混亂的寶可夢"
-	line "可能會攻擊自己。"
-	para "離開對戰後，"
-	line "混亂就會解除。"
-	para "要繼續讀嗎？"
+	text "相手をこんらん"
+	line "させる技もある。"
+	para "こんらんすると"
+	line "自分を攻撃する"
+	para "こともある。"
+	line "戦いから出ると治る。"
+	para "続きを読む？"
 	done
 
 AcademyNotebookText3:
-	text "捕捉寶可夢並用來"
-	line "對戰的人，就是"
-	cont "寶可夢訓練家。"
-	para "訓練家應該去"
-	line "寶可夢道館，"
-	cont "打敗其他訓練家。"
-	para "下一頁是……"
-	line "空白的！"
-	para "男孩：嘿嘿嘿……"
-	para "我還沒寫"
-	line "下去啦……"
+	text "ポケモンを捕まえ"
+	line "戦わせる人が"
+	cont "ポケモントレーナー。"
+	para "ジムに行って"
+	line "他のトレーナーを"
+	cont "倒すべき。"
+	para "次のページは…"
+	line "真っ白だ！"
+	para "男の子：えへへ…"
+	para "まだそこまで"
+	line "書いてないんだ…"
 	done
 
 AcademyStickerMachineText:
-	text "這台超級機器"
-	line "能把資料"
-	cont "印成貼紙！"
+	text "データをシールに"
+	line "できるすごい"
+	cont "マシンだ！"
 	done
 
 EarlsPokemonAcademy_MapEvents:

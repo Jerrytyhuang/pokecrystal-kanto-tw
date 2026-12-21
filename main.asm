@@ -62,9 +62,13 @@ INCLUDE "engine/events/repel.asm"
 INCLUDE "engine/events/hidden_item.asm"
 INCLUDE "engine/events/std_collision.asm"
 INCLUDE "engine/events/bug_contest/judging.asm"
-INCLUDE "engine/events/pokerus/apply_pokerus_tick.asm"
 INCLUDE "engine/events/bug_contest/contest_2.asm"
 INCLUDE "engine/pokemon/correct_party_errors.asm"
+
+
+SECTION "bank4 Extra", ROMX
+
+INCLUDE "engine/events/pokerus/apply_pokerus_tick.asm"
 INCLUDE "engine/math/get_square_root.asm"
 
 
@@ -156,11 +160,11 @@ SECTION "Enemy Trainer AI", ROMX
 ; Kanto TW: split from "Enemy Trainers" so the round-1 Yellow parties fit.
 INCLUDE "engine/battle/ai/items.asm"
 INCLUDE "engine/battle/ai/scoring.asm"
+INCLUDE "engine/battle/read_trainer_attributes.asm"
 
 
 SECTION "Enemy Trainers", ROMX
 
-INCLUDE "engine/battle/read_trainer_attributes.asm"
 INCLUDE "engine/battle/read_trainer_party.asm"
 
 
@@ -537,6 +541,11 @@ INCLUDE "mobile/mobile_46.asm"
 SECTION "Battle Tower", ROMX
 
 INCLUDE "engine/events/battle_tower/trainer_text.asm"
+
+
+SECTION "Mobile Fixed Words", ROMX
+
+INCLUDE "mobile/fixed_words.asm"
 
 
 SECTION "bank5B", ROMX

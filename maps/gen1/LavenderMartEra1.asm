@@ -19,22 +19,22 @@ LavenderMartG1CooltrainerMScript:
 	jumptextfaceplayer LavenderMartG1CooltrainerMScriptText
 
 LavenderMartG1BaldingGuyScriptText:
-	text "我在找能在對戰中"
-	line "提升寶可夢能力的道"
-	cont "具。"
-	para "攻擊強化、防禦強化"
+	text "たたかいの中で"
+	line "ポケモンの能力を"
+	cont "上げる道具さがしてる。"
+	para "プラスパワーや"
 	line "、"
-	cont "速度強化和特攻強化"
+	cont "ディフェンダとスピーダ"
 	cont "，"
-	cont "就是我要找的東西。"
-	para "你知道哪裡"
-	line "買得到嗎？"
+	cont "スペシャルアップだ。"
+	para "どこで　かえるか"
+	line "しってるかい？"
 	done
 
 LavenderMartG1CooltrainerMScriptText:
-	text "你知道活力碎片嗎？"
-	line "它能讓任何昏厥的"
-	cont "寶可夢恢復過來！"
+	text "げんきのかけらは"
+	line "ひんしの　ポケモンを"
+	cont "ふっかつ　させるんだ！"
 	done
 LavenderMartEra1_MapEvents:
 	db 0, 0 ; filler

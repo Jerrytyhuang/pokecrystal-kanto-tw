@@ -45,54 +45,54 @@ LavenderMartSignText:
 	jumpstd MartSignScript
 
 LavenderTownPokefanMText:
-	text "那棟建築很氣派吧？"
+	text "立派な建物だろう？"
 
-	para "那就是關都的"
-	line "廣播塔喔。"
+	para "カントーの"
+	line "ラジオ塔なんだよ。"
 	done
 
 LavenderTownTeacherText:
-	text "關都有很多很棒的"
-	line "廣播節目呢。"
+	text "カントーには素敵な"
+	line "ラジオ番組が多いのよ"
 	done
 
 LavenderTownGrampsText:
-	text "大家從各地來這裡，"
-	line "向過世的寶可夢靈魂"
-	cont "致意哀悼。"
+	text "亡くなったポケモンの"
+	line "魂を偲んで"
+	cont "みんなここに来るの。"
 	done
 
 LavenderTownYoungsterText:
-	text "叫醒睡著的寶可夢，"
-	line "需要寶可夢之笛。"
+	text "眠ったポケモンを"
+	line "起こすには"
 
-	para "這是每個訓練家都"
-	line "必須知道的常識喔！"
+	para "ポケモンのふえだ。"
+	line "トレーナーなら常識さ"
 	done
 
 LavenderTownSignText:
-	text "紫苑鎮"
+	text "シオンタウン"
 
-	para "高貴的紫色小鎮"
+	para "気高き紫の街"
 	done
 
 KantoRadioStationSignText:
-	text "關都廣播電台"
+	text "カントーラジオ局"
 
-	para "您喜愛的節目"
-	line "全天候熱烈放送！"
+	para "お気に入りの番組を"
+	line "24時間放送中！"
 	done
 
 VolunteerPokemonHouseSignText:
-	text "紫苑鎮 寶可夢"
-	line "志工之家"
+	text "シオン ポケモン"
+	line "ボランティアハウス"
 	done
 
 SoulHouseSignText:
-	text "魂靈之家"
+	text "たましいの家"
 
-	para "願寶可夢的靈魂"
-	line "得以安息"
+	para "ポケモンの魂よ"
+	line "安らかに眠れ"
 	done
 
 LavenderTown_MapEvents:

@@ -98,91 +98,91 @@ PewterMuseum1FAmber:
 	jumptext PewterMuseum1FAmberTakenText
 
 PewterMuseum1FTicketText:
-	text "兒童票是５０元。"
-	para "要參觀嗎？"
+	text "子どもは50円です。"
+	para "見学しますか？"
 	done
 
 PewterMuseum1FThankYouText:
-	text "好的，５０元！"
-	line "謝謝光臨！"
+	text "はい50円ですね！"
+	line "ありがとうございます！"
 	done
 
 PewterMuseum1FNoMoneyText:
-	text "你的錢不夠喔。"
+	text "お金が足りませんよ。"
 	done
 
 PewterMuseum1FComeAgainText:
-	text "歡迎再來！"
+	text "またどうぞ！"
 	done
 
 PewterMuseum1FBackWayText:
-	text "不可以從後門"
-	line "偷溜進來喔！"
-	para "唉，算了！"
-	line "你知道琥珀"
-	cont "是什麼嗎？"
-	para "琥珀是樹脂"
-	line "變成的化石。"
-	para "聽說某處的研究所"
-	line "想用琥珀讓古代"
-	cont "寶可夢復活。"
+	text "裏口からこっそり"
+	line "入っちゃダメだよ！"
+	para "まあいいか！"
+	line "コハクって"
+	cont "知ってるかな？"
+	para "木の樹液が"
+	line "化石になったものさ。"
+	para "どこかの研究所で"
+	line "コハクから古代の"
+	cont "ポケモンを復活する"
 	done
 
 PewterMuseum1FTakeYourTimeText:
-	text "請慢慢參觀！"
+	text "ゆっくり見ていって！"
 	done
 
 PewterMuseum1FGentlemanText:
-	text "真是壯觀的"
-	line "化石啊！"
+	text "立派な"
+	line "化石だなあ！"
 	done
 
 PewterMuseum1FAmberScientistText:
-	text "噓！我覺得這塊"
-	line "琥珀裡有寶可夢"
-	cont "的ＤＮＡ！"
-	para "可是同事們都"
-	line "不理我……"
-	para "既然這樣，"
-	line "你拿去吧！"
-	para "幫我拿去寶可夢"
-	line "研究所鑑定！"
+	text "シーッ！このコハク"
+	line "ポケモンのＤＮＡが"
+	cont "入ってると思うんだ！"
+	para "でも同僚はだれも"
+	line "相手にしないんだ……"
+	para "よし！"
+	line "これを持っていきな！"
+	para "ポケモン研究所へ"
+	line "持って調べてくれ！"
 	done
 
 PewterMuseum1FGotOldAmberText:
-	text "<PLAYER>獲得了"
-	line "秘密琥珀！"
+	text "<PLAYER>は"
+	line "ひみつのコハクを得た"
 	done
 
 PewterMuseum1FAmberScientistAfterText:
-	text "噓！秘密琥珀的事"
-	line "要保密喔！"
+	text "シーッ！コハクのこと"
+	line "内緒だぞ！"
 	done
 
 PewterMuseum1FScientist3Text:
-	text "我們以兩具非常"
-	line "珍貴的史前寶可夢"
-	cont "化石為傲！"
+	text "当館自慢の"
+	line "貴重な古代ポケモン"
+	cont "化石が2つあります！"
 	done
 
 PewterMuseum1FFossil1Text:
-	text "化翼龍的化石"
-	para "古代的寶可夢"
+	text "プテラの化石"
+	para "古代のポケモン"
 	done
 
 PewterMuseum1FFossil2Text:
-	text "鐮刀盔的化石"
-	para "古代的寶可夢"
+	text "カブトの化石"
+	para "古代のポケモン"
 	done
 
 PewterMuseum1FAmberText:
-	text "琥珀清澈又"
-	line "閃著金光！"
+	text "コハクは透き通って"
+	line "金色に輝いている！"
 	done
 
 PewterMuseum1FAmberTakenText:
-	text "秘密琥珀已經"
-	line "拿走了。"
+	text "ひみつのコハクは"
+	line "もう手に入れた。"
 	done
 
 PewterMuseum1F_MapEvents:
@@ -245,44 +245,44 @@ PewterMuseum2FMoonStoneSign:
 	jumptext PewterMuseum2FMoonStoneText
 
 PewterMuseum2FYoungsterText:
-	text "月之石？"
-	para "那有什麼"
-	line "特別的？"
+	text "月の石？"
+	para "それがどうした"
+	line "っていうんだ？"
 	done
 
 PewterMuseum2FGrampsText:
-	text "人類第一次登陸"
-	line "月球的那天，"
-	para "我還特地買了"
-	line "彩色電視來看！"
+	text "人類がはじめて月に"
+	line "降り立った日"
+	para "わたしはわざわざ"
+	line "カラーテレビを買った"
 	done
 
 PewterMuseum2FScientistText:
-	text "我們現在有"
-	line "太空展喔。"
+	text "ただいま宇宙展を"
+	line "開催中だよ。"
 	done
 
 PewterMuseum2FTeacherText:
-	text "我想要皮卡丘！"
-	line "好可愛喔！"
-	para "我拜託爸爸"
-	line "幫我捉一隻！"
+	text "ピカチュウほしい！"
+	line "かわいいもん！"
+	para "パパにお願いして"
+	line "捕まえてもらうの！"
 	done
 
 PewterMuseum2FPokefanMText:
-	text "好啦，很快就幫你"
-	line "捉皮卡丘，"
-	cont "我保證！"
+	text "わかった、そのうち"
+	line "ピカチュウを"
+	cont "捕まえてやるよ！"
 	done
 
 PewterMuseum2FShuttleText:
-	text "太空梭"
+	text "スペースシャトル"
 	done
 
 PewterMuseum2FMoonStoneText:
-	text "掉落在月見山的"
-	line "隕石。"
-	para "（月之石？）"
+	text "お月見山に落ちた"
+	line "いんせき。"
+	para "（月の石？）"
 	done
 
 PewterMuseum2F_MapEvents:

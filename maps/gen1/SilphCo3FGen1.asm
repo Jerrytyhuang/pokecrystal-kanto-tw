@@ -80,61 +80,61 @@ SilphCo3FG1Door2Script:
 
 
 TrainerSilphCo3FG1ASeenText:
-	text "別來搗亂，"
-	line "小鬼！"
+	text "邪魔をするな、"
+	line "ガキめ！"
 	done
 
 TrainerSilphCo3FG1ABeatenText:
-	text "我"
-	line "投降！"
+	text "参った"
+	line "ぜ！"
 	done
 
 TrainerSilphCo3FG1AAfterText:
-	text "給你個提示？"
-	line "用萬用鑰匙"
-	cont "就能打開門！"
+	text "ヒントをやろうか？"
+	line "カードキーがあれば"
+	cont "扉が開くんだ！"
 	done
 
 TrainerSilphCo3FG1BSeenText:
-	text "比起西爾佛公司，"
-	line "我更支持"
-	cont "火箭隊！"
+	text "シルフ社よりも"
+	line "ロケット団の方が"
+	cont "好きなんだ！"
 	done
 
 TrainerSilphCo3FG1BBeatenText:
-	text "你真的"
-	line "打敗我了！"
+	text "本当に俺を"
+	line "倒しちまった！"
 	done
 
 TrainerSilphCo3FG1BAfterText:
-	text "哼……"
-	para "火箭隊說只要"
-	line "我幫他們，"
-	cont "就讓我研究"
-	cont "寶可夢！"
+	text "ふん……"
+	para "ロケット団に協力すれば"
+	line "ポケモンの研究を"
+	cont "させてくれるって"
+	cont "言われたのさ！"
 	done
 
 SilphCo3FG1SilphWorkerMScriptText:
-	text "我是西爾佛公司的"
-	line "員工。"
-	cont "我該怎麼辦？"
+	text "わたしはシルフ社の"
+	line "社員です。"
+	cont "どうすればいいんだ？"
 	done
 
 SilphCo3FG1SilphWorkerMScriptAfterText:
 	text "<PLAYER>！"
-	line "你和你的"
-	cont "寶可夢救了我們！"
+	line "きみとポケモンに"
+	cont "助けられたよ！"
 	done
 
 SilphCo3FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "扉が開いた！"
 	done
 
 SilphCo3FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "くそっ！"
+	line "カードキーが必要だ！"
 	done
 SilphCo3FGen1_MapEvents:
 	db 0, 0 ; filler

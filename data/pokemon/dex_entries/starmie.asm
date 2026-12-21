@@ -1,10 +1,10 @@
-	db "謎@" ; species name
+	db "なぞの@" ; species name
 	dw 11, 800 ; height (dm), weight (hg)
 
-	db   "據說牠會利用身體"
-	next "中央那顆閃耀著"
-	next "七彩光芒的核心，"
+	db   "体の中央で七色に"
+	next "輝くコアから、"
+	next "遥か宇宙へ向けて"
 
-	page "朝著遙遠的外太空"
-	next "不斷發射出神祕的"
-	next "無線電波。@"
+	page "不思議な電波を"
+	next "絶えず発信している"
+	next "といわれている。@"

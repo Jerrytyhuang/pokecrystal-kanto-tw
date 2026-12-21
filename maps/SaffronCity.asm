@@ -106,130 +106,130 @@ SaffronCityMartSign:
 	jumpstd MartSignScript
 
 SaffronCityLass1Text:
-	text "這裡住著一個非常"
-	line "擅長模仿別人的"
-	cont "小女孩喔。"
+	text "ここにものまねが"
+	line "とくいなおんなのこが"
+	cont "すんでいるのよ。"
 
-	para "她連跟她對話的人"
-	line "都會模仿，真是讓人"
-	cont "有點搞混呢。"
+	para "はなしかけたひとの"
+	line "まねをするから"
+	cont "ちょっとこんらんするわ"
 	done
 
 SaffronCityLass1Text_ReturnedMachinePart:
-	text "那個模仿女孩看起來"
-	line "很不開心。"
+	text "ものまねむすめ、"
+	line "かなしそうなの。"
 
-	para "她說她弄丟了最喜歡"
-	line "的皮皮布偶。"
+	para "お気に入りのピッピ"
+	line "にんぎょうをなくしたの"
 	done
 
 SaffronCityPokefanMText:
-	text "你是從城都來的嗎？"
+	text "ジョウトからきたの？"
 
-	para "如果磁浮列車有開，"
-	line "一下子就能回家囉。"
+	para "リニアがうごけば"
+	line "すぐにかえれるのにね。"
 	done
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "你是從城都來的嗎？"
+	text "ジョウトからきたの？"
 
-	para "只要搭上磁浮列車，"
-	line "一下子就能回家囉。"
+	para "リニアにのれば"
+	line "すぐにかえれるね。"
 	done
 
 SaffronCityCooltrainerMText:
-	text "我興沖沖地去道館"
-	line "想找訓練家對戰……"
+	text "しょうぶしたくて"
+	line "ジムにいったのに……"
 
-	para "結果不小心走進了"
-	line "隔壁已經沒有使用的"
-	cont "舊道館。"
+	para "となりのつかわれて"
+	line "いないふるいジムに"
+	cont "まちがえてはいったの。"
 
-	para "哎呀，真是太糗了。"
+	para "はずかしかったわ。"
 	done
 
 SaffronCityCooltrainerFText:
-	text "這裡就是以寶可夢"
-	line "商品聞名的"
-	cont "西爾佛公司。"
+	text "ここがポケモングッズで"
+	line "ゆうめいな"
+	cont "シルフカンパニーだ。"
 
-	para "過去火箭隊就是因為"
-	line "這樣才想佔領這家"
-	cont "公司的。"
+	para "むかしロケットだんが"
+	line "のっとろうとした"
+	cont "かいしゃだよ。"
 	done
 
 SaffronCityFisherText:
-	text "嚼…嚼…"
+	text "もぐ…もぐ…"
 
-	para "我聽說發電廠那邊"
-	line "好像出了大事。"
+	para "はつでんしょでなにか"
+	line "たいへんなことがあった"
 
-	para "嚼…嚼…"
+	para "もぐ…もぐ…"
 	done
 
 SaffronCityFisherText_ReturnedMachinePart:
-	text "嚼…嚼…"
+	text "らしいよ。もぐ…もぐ…"
 
-	para "聽說發電廠那邊"
-	line "之前發生了大事呢。"
+	para "もぐ…もぐ…"
+	line "はつでんしょでまえに"
 
-	para "嚼…嚼…"
-	line "哈啊，吃飽了！"
+	para "だいじけんがあったんだ"
+	line "もぐ…もぐ…"
 	done
 
 SaffronCityYoungster1Text:
-	text "第一次走進暗巷，"
-	line "總覺得有點不安呢。"
+	text "ふあ、ごちそうさま！"
+	line "はじめてのろじうらは"
 	done
 
 SaffronCityYoungster2Text:
-	text "常磐市有個叫做"
-	line "訓練家之家的地方，"
+	text "なんだかどきどきするわ"
+	line "トキワシティに"
 
-	para "聚集了來自各地的"
-	line "訓練家喔。"
+	para "トレーナーハウスがある"
+	line "かくちからトレーナーが"
 	done
 
 SaffronCityLass2Text:
-	text "我們的城市上了"
-	line "廣播節目呢。"
+	text "あつまっているんだ。"
+	line "わたしたちのまちが"
 
-	para "聽到大家稱讚自己的"
-	line "城市很開心，但也"
-	cont "有點不好意思呢。"
+	para "ラジオにでたんだ。"
+	line "ほめられるとうれしい"
+	cont "けどちょっとてれるね。"
 	done
 
 SaffronCitySignText:
-	text "金黃市"
+	text "ヤマブキシティ"
 
-	para "閃耀著金色光芒的"
-	line "商業之都"
+	para "こんじきにかがやく"
+	line "しょうぎょうのまち"
 	done
 
 SaffronGymSignText:
-	text "金黃市 寶可夢道館"
-	line "館主：娜姿"
+	text "ヤマブキ ポケモンジム"
+	line "リーダー ナツメ"
 
-	para "超能力寶可夢大師！"
+	para "エスパーマスター！"
 	done
 
 FightingDojoSignText:
-	text "歡迎大家！"
-	line "格鬥道館"
+	text "ようこそ！"
+	line "かくとうどうじょう"
 	done
 
 SilphCoSignText:
-	text "西爾佛公司"
-	line "辦公大樓"
+	text "シルフカンパニー"
+	line "ほんしゃビル"
 	done
 
 MrPsychicsHouseSignText:
-	text "超能力大叔的家"
+	text "エスパーおやじのいえ"
 	done
 
 SaffronCityMagnetTrainStationSignText:
-	text "金黃市"
-	line "磁浮列車車站"
+	text "ヤマブキシティ"
+	line "リニアえき"
 	done
 
 SaffronCity_MapEvents:

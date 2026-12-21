@@ -940,7 +940,7 @@ TrademonStats_MonTemplate:
 	db   "─── №."
 	next ""
 	next "OT/"
-	next "<ID><ID2>@"
+	next "<ID>№@"
 
 TrademonStats_Egg:
 	call FinishBGMapTransfer
@@ -960,7 +960,7 @@ TrademonStats_Egg:
 .EggData:
 	db   "EGG"
 	next "OT/?????"
-	next "<ID><ID2>?????@"
+	next "<ID>№?????@"
 
 TrademonStats_WaitBGMap:
 	call WaitBGMap
@@ -1436,8 +1436,8 @@ MACRO debugtrade
 ENDM
 
 .DebugTradeData:
-	debugtrade VENUSAUR,  "ゲーフり",  $0123 ; GAME FREAK
-	debugtrade CHARIZARD, "クりーチャ", $0456 ; Creatures Inc.
+	debugtrade VENUSAUR,  "GF",  $0123 ; GAME FREAK
+	debugtrade CHARIZARD, "CR", $0456 ; Creatures Inc.
 
 TradeGameBoyTilemap:  INCBIN "gfx/trade/game_boy.tilemap" ; 6x8
 TradeLinkTubeTilemap: INCBIN "gfx/trade/link_cable.tilemap" ; 12x3

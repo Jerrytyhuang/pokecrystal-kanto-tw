@@ -61,65 +61,65 @@ CeruleanBikeShopG1Bicycle:
 
 
 CeruleanBikeShopG1WomanScriptText:
-	text "普通的城市自行車對"
-	line "我來說就夠了！"
-	para "登山車上可沒辦法裝"
-	line "購物籃！"
+	text "ふつうの　じてんしゃで"
+	line "じゅうぶんだわ！"
+	para "マウンテンバイクには"
+	line "カゴが　つかないのよ！"
 	done
 
 CeruleanBikeShopG1YoungsterScriptText:
-	text "這些自行車很酷，可"
-	line "是貴得要命！"
+	text "かっこいいけど"
+	line "高すぎるよな！"
 	done
 
 CeruleanBikeShopG1BicycleText:
-	text "是一台閃亮的新自行"
-	line "車！"
+	text "ピカピカの　あたらしい"
+	line "じてんしゃだ！"
 	done
 
 CeruleanBikeShopG1WelcomeText:
-	text "你好！歡迎光臨自行"
-	line "車店。"
-	para "我們有最適合你的自"
-	line "行車！"
+	text "いらっしゃい！"
+	line "ミラクルサイクルへ。"
+	para "きみに　ぴったりの"
+	line "じてんしゃが　あるよ！"
 	done
 
 CeruleanBikeShopG1DoYouLikeItText:
-	text "這是一台很酷的自行"
-	line "車！要買嗎？"
-	cont "價格：1000000圓"
+	text "いい自転車だ！"
+	line "かってみるかい？"
+	cont "1000000円だ"
 	done
 
 CeruleanBikeShopG1CantAffordText:
-	text "抱歉！你的錢不夠！"
+	text "すまん！お金がたりない"
 	done
 
 CeruleanBikeShopG1ComeAgainText:
-	text "歡迎再度光臨！"
+	text "また　きてね！"
 	done
 
 CeruleanBikeShopG1VoucherText:
-	text "喔，那是……"
-	para "自行車兌換券！"
-	para "好的！這個給你！"
+	text "おお、それは……"
+	para "ひきかえけん！"
+	para "よし！これを　どうぞ！"
 	done
 
 CeruleanBikeShopG1ExchangedText:
-	text "<PLAYER>用自行車兌"
-	line "換券"
-	cont "換到了自行車。"
+	text "<PLAYER>は"
+	line "ひきかえけんを"
+	cont "じてんしゃに　かえた。"
 	done
 
 CeruleanBikeShopG1HowDoYouLikeText:
-	text "新的自行車騎起來怎"
-	line "麼樣？"
-	para "它可以在自行車道和"
-	line "洞窟裡騎喔！"
+	text "あたらしい自転車の"
+	line "のりごこちは どう？"
+	para "サイクリングロードや"
+	line "どうくつでものれるよ！"
 	done
 
 CeruleanBikeShopG1BagFullText:
-	text "你最好先整理一下包"
-	line "包！"
+	text "にもつを　せいり"
+	line "したほうが　いいよ！"
 	done
 CeruleanBikeShopGen1_MapEvents:
 	db 0, 0 ; filler

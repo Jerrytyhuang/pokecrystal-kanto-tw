@@ -20,18 +20,18 @@ OlivinePunishmentSpeechHouseBookshelf1:
 	jumpstd MagazineBookshelfScript
 
 OlivinePunishmentSpeechHouseDadText:
-	text "在前往湛藍市的"
-	line "海路上，有四座"
-	cont "無人的孤島。"
+	text "タンバにむかううみに"
+	line "4つのむじんとうが"
+	cont "あるんだよ。"
 
-	para "不乖的小孩可是"
-	line "會被帶到島上去"
-	cont "受罰的喔！"
+	para "わるいこはしまに"
+	line "つれていかれて"
+	cont "おしおきされるんだぞ！"
 	done
 
 OlivinePunishmentSpeechHouseDaughterText:
-	text "每當我調皮搗蛋，"
-	line "爸爸老是這樣嚇我。"
+	text "いたずらするといつも"
+	line "パパにそういわれるの。"
 	done
 
 OlivinePunishmentSpeechHouse_MapEvents:

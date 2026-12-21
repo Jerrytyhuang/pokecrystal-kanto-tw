@@ -1,10 +1,10 @@
-	db "小豬@" ; species name
+	db "いのぶた@" ; species name
 	dw 4, 65 ; height (dm), weight (hg)
 
-	db   "會用鼻子前端來"
-	next "挖掘地下的食物。"
-	next "那隻鼻子堅硬得"
+	db   "鼻先を使って地面の"
+	next "中のエサを掘り出す。"
+	next "とても硬い鼻なので"
 
-	page "就算遇到結凍堅硬"
-	next "的冰凍地面，也"
-	next "完全難不倒牠。@"
+	page "カチカチに凍った"
+	next "地面であっても"
+	next "平気で掘り進む。@"

@@ -17,15 +17,15 @@ VermilionMagnetTrainSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 VermilionMagnetTrainSpeechHousePokefanFText:
-	text "你知道磁浮列車嗎？"
+	text "リニアを知ってるかい"
 
-	para "那是通往城都地區"
-	line "滿金市的鐵路喔。"
+	para "ジョウトのコガネまで"
+	line "通っている列車だよ。"
 	done
 
 VermilionMagnetTrainSpeechHouseYoungsterText:
-	text "我也想去金黃市看看"
-	line "磁浮列車什麼樣子。"
+	text "ヤマブキまで行って"
+	line "リニアを見てみたいな"
 	done
 
 VermilionMagnetTrainSpeechHouse_MapEvents:

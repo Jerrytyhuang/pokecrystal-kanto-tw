@@ -16,19 +16,19 @@ CeladonPokecenterG1BeautyScript:
 	jumptextfaceplayer CeladonPokecenterG1BeautyScriptText
 
 CeladonPokecenterG1GentlemanScriptText:
-	text "寶可夢之笛之所以"
-	line "能讓睡著的寶可夢"
-	cont "醒來，"
-	para "是因為它可以發出"
-	line "人類無法聽到的"
-	cont "特別之音。"
+	text "ポケモンのふえが"
+	line "眠っているポケモンを"
+	cont "起こせるのは、"
+	para "人間には聞こえない"
+	line "特別な音色を"
+	cont "出しているからさ。"
 	done
 
 CeladonPokecenterG1BeautyScriptText:
-	text "我是從淺紅市"
-	line "過來的，"
-	para "從自行車道爬坡"
-	line "騎過來可真累人啊！"
+	text "セキチクシティから"
+	line "来たんだが、"
+	para "サイクリングロードの"
+	line "上り坂は疲れたぜ！"
 	done
 CeladonPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

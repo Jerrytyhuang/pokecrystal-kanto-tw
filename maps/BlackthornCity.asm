@@ -143,151 +143,151 @@ BlackthornCityMartSign:
 	jumpstd MartSignScript
 
 Text_ClairIsOut:
-	text "非常抱歉。"
+	text "もうしわけありません。"
 
-	para "我們道館館主小椿"
-	line "進到道館後面的"
-	cont "龍穴裡去了。"
+	para "リーダーのイブキなら"
+	line "ジムのうらのりゅうの"
+	cont "あなにいきました。"
 
-	para "我也說不準館主"
-	line "什麼時候會回來。"
+	para "いつ戻ってくるかは"
+	line "わかりません。"
 	done
 
 Text_ClairIsIn:
-	text "道館館主小椿"
-	line "正在等你呢。"
+	text "リーダーのイブキが"
+	line "まっていますよ。"
 
-	para "不過，普通的訓練家"
-	line "是不可能贏過她的。"
+	para "まあ、ふつうのやつじゃ"
+	line "かてないだろうけどな。"
 	done
 
 Text_ClairIsBeaten:
-	text "你打敗小椿了？"
+	text "イブキにかつたのか？"
 
-	para "真是太厲害了！"
+	para "そりゃすごい！"
 
-	para "除了阿渡以外，"
-	line "我從沒聽過她"
-	cont "輸給任何人。"
+	para "ワタルいがいには"
+	line "だれにもまけたことが"
+	cont "ないってきいたぞ。"
 	done
 
 BlackthornGrampsRefusesEntryText:
-	text "不行。只有被選中的"
-	line "訓練家才能在這裡"
-	cont "修行。請回吧。"
+	text "だめだ。えらばれた"
+	line "ものしかここでは"
+	cont "しゅぎょうできない。"
 	done
 
 BlackthornGrampsGrantsEntryText:
-	text "既然小椿同意了，"
-	line "她的祖父——"
-	cont "也就是我們的長老，"
-	cont "也會同意的。"
+	text "イブキがいいなら"
+	line "そふのちょうろうも"
+	cont "きっとなっとく"
+	cont "してくれるはずだ。"
 
-	para "你可以進去了。"
+	para "とおっていいぞ。"
 	done
 
 BlackBeltText_WeirdRadio:
-	text "收音機壞掉了嗎？"
-	line "最近只收得到"
-	cont "這種奇怪的訊號。"
+	text "ラジオこわれたか？"
+	line "最近へんのでんぱしか"
+	cont "きこえないんだ。"
 	done
 
 BlackBeltText_VoicesInMyHead:
-	text "嗚喔喔！腦海裡"
-	line "有奇怪的聲音！"
+	text "うわっ！あたまの中に"
+	line "へんのこえがきこえる！"
 
-	para "咦？我在聽"
-	line "收音機啦！"
+	para "あれ？ラジオを"
+	line "きいてただけか！"
 	done
 
 BlackthornCooltrainerF1Text:
-	text "你也要讓寶可夢"
-	line "忘記招式嗎？"
+	text "わざわすれさせに"
+	line "きたのか？"
 	done
 
 BlackthornYoungsterText:
-	text "御龍高手全都是"
-	line "從煙墨市出身的。"
+	text "ドラゴンつかいはみんな"
+	line "フスベしゅっしんだ。"
 	done
 
 MeetSantosText:
-	text "薩托斯：……"
+	text "サトシ：……"
 
-	para "今天是星期六……"
+	para "きょうは土曜日……"
 
-	para "我是星期六的"
-	line "薩托斯……"
+	para "ぼくは土曜日の"
+	line "サトシ……"
 	done
 
 SantosGivesGiftText:
-	text "這個給你吧……"
+	text "これあげる……"
 	done
 
 SantosGaveGiftText:
-	text "薩托斯：……"
+	text "サトシ：……"
 
-	para "詛咒之符……"
+	para "のろいのおふだ……"
 
-	para "幽靈屬性的招式"
-	line "威力會變強……"
+	para "ゴーストタイプのわざが"
+	line "つよくなるよ……"
 
-	para "會讓人覺得"
-	line "毛骨悚然……"
+	para "なんだか"
+	line "ぶきみだよね……"
 	done
 
 SantosSaturdayText:
-	text "薩托斯：……"
+	text "サトシ：……"
 
-	para "等下個星期六"
-	line "再見吧……"
+	para "つぎの土曜日に"
+	line "またあおう……"
 
-	para "我不會再送你"
-	line "別的禮物了……"
+	para "もうべつのものは"
+	line "あげないよ……"
 	done
 
 SantosNotSaturdayText:
-	text "薩托斯：今天"
-	line "不是星期六……"
+	text "サトシ：きょうは"
+	line "土曜日じゃない……"
 	done
 
 BlackthornCooltrainerF2Text:
-	text "哇，你是從"
-	line "冰之路過來的嗎？"
+	text "わあ、こおりのぬけみち"
+	line "からきたの？"
 
-	para "你一定是位很厲害的"
-	line "訓練家呢！"
+	para "すごくつよい"
+	line "トレーナーなんだね！"
 	done
 
 BlackthornCitySignText:
-	text "煙墨市"
+	text "フスベシティ"
 
-	para "寧靜的山間隱居地"
+	para "しずかな山あいのまち"
 	done
 
 BlackthornGymSignText:
-	text "煙墨市寶可夢道館"
-	line "館主：小椿"
+	text "フスベシティジム"
+	line "リーダー：イブキ"
 
-	para "受眷顧的龍屬性"
-	line "寶可夢使者"
+	para "せいなるドラゴン"
+	line "ポケモンのつかい手"
 	done
 
 MoveDeletersHouseSignText:
-	text "招式遺忘師的家"
+	text "わすれおやじのいえ"
 	done
 
 DragonDensSignText:
-	text "前方是龍穴"
+	text "このさきりゅうのあな"
 	done
 
 BlackthornCityTrainerTipsText:
-	text "訓練家小提示"
+	text "おとくなけいじばん！"
 
-	para "讓寶可夢攜帶"
-	line "奇蹟果的話，"
+	para "ポケモンにきせきのみを"
+	line "もたせておくと"
 
-	para "牠會自己治好"
-	line "所有異常狀態喔。"
+	para "すべてのいじょうを"
+	line "なおしてくれるぞ。"
 	done
 
 BlackthornCity_MapEvents:

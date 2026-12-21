@@ -33,43 +33,43 @@ Route10Sign:
 	jumptext Route10SignText
 
 HikerJimSeenText:
-	text "哈哈哈！"
+	text "ハッハッハ！"
 	done
 
 HikerJimBeatenText:
-	text "哈哈…哈啾！"
+	text "ハッ…ハクション！"
 	done
 
 HikerJimAfterBattleText:
-	text "花粉症害我一直"
-	line "打噴嚏！"
-	cont "啊哈…哈啾！"
+	text "花粉症でくしゃみが"
+	line "止まらないんだ！"
+	cont "ハッ…ハクション！"
 	done
 
 PokefanmRobertSeenText:
-	text "你也喜歡寶可夢"
-	line "對吧？"
+	text "君もポケモン"
+	line "好きだろ？"
 
-	para "我也是喔！"
+	para "ぼくもさ！"
 	done
 
 PokefanmRobertBeatenText:
-	text "看來這場是我輸了"
+	text "ぼくの負けみたいだ。"
 	done
 
 PokefanmRobertAfterBattleText:
-	text "你看你對我的"
-	line "寶可夢做了什麼…"
+	text "ぼくのポケモンに"
+	line "なんてことするんだ…"
 
-	para "我不會忘記這件事"
-	line "的…"
+	para "絶対に忘れない"
+	line "からな…"
 	done
 
 Route10SignText:
-	text "10號道路"
+	text "10ばんどうろ"
 
-	para "華藍市 －"
-	line "紫苑鎮"
+	para "ハナダシティ　—"
+	line "シオンタウン"
 	done
 
 Route10South_MapEvents:

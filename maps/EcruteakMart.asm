@@ -21,21 +21,21 @@ EcruteakMartGrannyScript:
 	jumptextfaceplayer EcruteakMartGrannyText
 
 EcruteakMartSuperNerdText:
-	text "我的伊布進化成了"
-	line "太陽伊布。"
+	text "俺のイーブイは"
+	line "エーフィに進化した。"
 
-	para "但我朋友的伊布卻"
-	line "進化成了月亮伊布。"
+	para "でも友達のは"
+	line "ブラッキーになった。"
 
-	para "真是奇怪，我們"
-	line "明明都用一樣的"
-	cont "方式培育伊布啊……"
+	para "同じように育てた"
+	line "はずなのになあ……"
+	cont "不思議だなあ……"
 	done
 
 EcruteakMartGrannyText:
-	text "只要使用活力碎片，"
-	line "瀕死的寶可夢"
-	cont "馬上就會清醒喔。"
+	text "元気のかけらがあれば"
+	line "瀕死のポケモンも"
+	cont "すぐ元気だぞ。"
 	done
 
 EcruteakMart_MapEvents:

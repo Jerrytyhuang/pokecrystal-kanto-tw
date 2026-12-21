@@ -20,46 +20,46 @@ ElmsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 ElmsWifeText:
-	text "嗨，<PLAY_G>！"
-	line "我先生總是"
-	cont "那麼忙，"
-	cont "真希望他沒事。"
-	para "他一投入寶可夢"
-	line "的研究，"
-	cont "連吃飯都會忘記。"
+	text "あら、<PLAY_G>！"
+	line "主人はいつも"
+	cont "忙しそうで"
+	cont "心配なのよ。"
+	para "研究に夢中になると"
+	line "食事も忘れちゃう"
+	cont "んだから。"
 	done
 
 ElmsSonText:
-	text "等我長大了，"
-	line "我要幫爸爸的忙！"
-	para "我要成為很厲害的"
-	line "寶可夢博士！"
+	text "大きくなったら"
+	line "パパのお手伝いする！"
+	para "すごいポケモン博士に"
+	line "なるんだ！"
 	done
 
 ElmsHouseLabFoodText: ; unreferenced
-	text "這裡有一些食物。"
-	line "應該是研究所"
-	cont "要用的吧。"
+	text "食べ物が置いてある。"
+	line "研究所の備品"
+	cont "みたいだ。"
 	done
 
 ElmsHousePokemonFoodText: ; unreferenced
-	text "這裡有一些食物。"
-	line "應該是給寶可夢"
-	cont "吃的吧。"
+	text "食べ物が置いてある。"
+	line "ポケモンのエサ"
+	cont "みたいだ。"
 	done
 
 ElmsHousePCText:
-	text "寶可夢。"
-	line "牠們從哪裡來？"
-	para "又要往哪裡去？"
-	para "為什麼從來沒有人"
-	line "見過寶可夢出生？"
-	para "我想知道！"
-	line "我要把一生奉獻給"
-	cont "寶可夢的研究！"
+	text "ポケモン。"
+	line "どこから来たのか？"
+	para "どこへ行くのか？"
+	para "なぜ生まれた瞬間を"
+	line "誰も見たことがない？"
+	para "知りたい！"
+	line "人生を懸けて"
+	cont "研究するのだ！"
 	para "……"
-	para "這是空木博士的"
-	line "研究論文的一部分。"
+	para "ウツギ博士の論文の"
+	line "一部みたいだ。"
 	done
 
 ElmsHouse_MapEvents:

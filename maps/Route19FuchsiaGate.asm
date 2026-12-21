@@ -23,22 +23,22 @@ Route19FuchsiaGateOfficerScript:
 	end
 
 Route19FuchsiaGateOfficerText:
-	text "紅蓮島的火山"
-	line "噴發了。"
+	text "グレン島の火山が"
+	line "噴火したんだ。"
 
-	para "噴出的巨石把"
-	line "19號水道無限期"
-	cont "堵住了。"
+	para "噴出した岩で19番"
+	line "水道が通行止めに"
+	cont "なっているよ。"
 
-	para "不知道紅蓮島上的"
-	line "居民安不安全…"
+	para "グレンの人たちは"
+	line "無事かなあ……"
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "這次噴發沒有任何"
-	line "紅蓮島居民受傷。"
+	text "今回の噴火で怪我人は"
+	line "いなかったそうだよ。"
 
-	para "真是太好了！"
+	para "本当によかったな！"
 	done
 
 Route19FuchsiaGate_MapEvents:

@@ -1,10 +1,10 @@
-	db "香草@" ; species name
+	db "ハーブ@" ; species name
 	dw 18, 1005 ; height (dm), weight (hg)
 
-	db   "只要站在大竺葵的"
-	next "身邊，就會讓人"
-	next "感到神清氣爽，"
+	db   "メガニウムのそばに"
+	next "いると、気分が"
+	next "すっきりする。"
 
-	page "彷彿置身於陽光"
-	next "普照的森林裡"
-	next "徹底放鬆身心。@"
+	page "まるで日差しあふれる"
+	next "森の中にいるような"
+	next "心地よさになる。@"

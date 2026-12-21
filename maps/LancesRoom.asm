@@ -205,112 +205,112 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "阿渡：我已經"
-	line "等你很久了。"
+	text "ワタル「まって"
+	line "まってたぞ。"
 
 	para "<PLAY_G>！"
 
-	para "我知道憑你的實力"
-	line "遲早會來到我面前。"
+	para "いたぞ。"
+	line "きみのじつりょくなら"
 
-	para "現在不需要"
-	line "多說什麼了。"
+	para "かならずここへくると"
+	line "しんじていた。"
 
-	para "我們就用對戰來"
-	line "決定我們兩個人"
-	cont "誰才是更強的。"
+	para "いまさら"
+	line "ことばはいらぬ。"
+	cont "どちらがつよいか"
 
-	para "身為最強的訓練家"
-	line "以及寶可夢聯盟"
-	cont "的冠軍……"
+	para "しょうぶで"
+	line "きめようではないか。"
+	cont "さいきょうトレーナー"
 
-	para "我龍使者阿渡，"
-	line "接受你的挑戰！"
+	para "そしてポケモンリーグ"
+	line "チャンピオンとして…"
 	done
 
 LanceBattleWinText:
-	text "……結束了。"
+	text "ドラゴンつかいのワタル"
 
-	para "不過感覺"
-	line "真不可思議。"
+	para "いどみをうけよう！"
+	line "……おわったな。"
 
-	para "我並不為輸掉"
-	line "而感到生氣。"
-	cont "事實上，我很開心。"
+	para "だがふしぎな"
+	line "きもちだ。"
+	cont "まけてくやしいとは"
 
-	para "很開心能親眼見證"
-	line "一位偉大的新冠軍"
-	cont "誕生了！"
+	para "おもわない。"
+	line "むしろ、うれしいぞ。"
+	cont "あたらしい王者の"
 	done
 
 LanceBattleAfterText:
-	text "……呼。"
+	text "たんじょうにたちあえ"
 
-	para "你真的變得非常"
-	line "強大了，<PLAY_G>。"
+	para "てよかった！"
+	line "……ふう。"
 
-	para "你的寶可夢回應了"
-	line "你堅強又正直的"
-	cont "內心。"
+	para "ほんとうにつよく"
+	line "なったな<PLAY_G>。"
+	cont "きみのつよくまっすぐ"
 
-	para "身為訓練家，你會"
-	line "繼續和你的寶可夢"
-	cont "一起變得更強。"
+	para "なこころにポケモンが"
+	line "こたえたんだ。"
+	cont "これからもポケモンと"
 	done
 
 LancesRoomMaryOhNoOakText:
-	text "胡桃：哎呀！"
-	line "已經結束了！"
+	text "いっしょに"
+	line "つよくなっていけ。"
 
-	para "大木博士，都怪你"
-	line "走得太慢了啦……"
+	para "クルミ「ああっ！"
+	line "おわっちゃった！"
 	done
 
 LancesRoomOakCongratulationsText:
-	text "大木：啊，"
+	text "オーキド博士があるく"
 	line "<PLAY_G>！"
 
-	para "好久不見了。"
+	para "のがおそいからよ……"
 
-	para "你看起來果然"
-	line "更有架勢了呢。"
+	para "オーキド「おお、"
+	line "ひさしぶりじゃな。"
 
-	para "你能稱霸聯盟"
-	line "真是太棒了！"
+	para "ますますりっぱに"
+	line "なったのう。"
 
-	para "都是因為你對"
-	line "寶可夢的付出、"
-	cont "信任與愛才成就了"
-	cont "這一切。"
+	para "リーグせいは"
+	line "みごとじゃぞ！"
+	cont "ポケモンへのどりょく"
+	cont "しんらいとあいじょう"
 
-	para "你的寶可夢也"
-	line "表現得非常出色。"
+	para "があればこそじゃ。"
+	line "ポケモンたちも"
 
-	para "正因為牠們相信"
-	line "你這位訓練家，"
-	cont "才能堅持到最後。"
+	para "よくがんばった。"
+	line "きみをしんじたから"
+	cont "こそじゃぞ。"
 
-	para "恭喜你，<PLAY_G>！"
+	para "おめでとう<PLAY_G>！"
 	done
 
 LancesRoomMaryInterviewText:
-	text "胡桃：我們快來"
-	line "採訪新誕生的冠軍"
-	cont "吧！"
+	text "クルミ「さあ、"
+	line "しんチャンピオンに"
+	cont "インタビューよ！"
 	done
 
 LancesRoomNoisyText:
-	text "阿渡：這裡變得"
-	line "有點太吵了……"
+	text "ワタル「すこし"
+	line "にぎやかだな……"
 
-	para "<PLAY_G>，能跟我"
-	line "來一下嗎？"
+	para "<PLAY_G>、すこし"
+	line "きてくれるか？"
 	done
 
 LancesRoomMaryNoInterviewText:
-	text "胡桃：啊，等等！"
-	line "我們還沒進行採訪"
-	cont "呢！"
+	text "クルミ「ちょっと！"
+	line "まだインタビューが"
+	cont "おわってないわよ！"
 	done
 
 LancesRoom_MapEvents:

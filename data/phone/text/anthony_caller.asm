@@ -1,116 +1,116 @@
 AnthonyMonAteSomeBerriesText:
-	text "前幾天我看到我的"
+	text "こないだ"
 	line "@"
 	text_ram wStringBuffer4
-	text "在吃"
-	cont "樹果。"
+	text "が きのみを"
+	cont "たべて いたんだ。"
 
-	para "看牠吃得那麼津津"
-	line "有味，我也忍不住"
-	cont "嘗了一口。"
+	para "おいしそうにたべるから"
+	line "おれも ひとくち"
+	cont "かじって みたんだ。"
 
-	para "雖然不知道人能不"
-	line "能吃，但還真美味"
-	cont "呢！"
+	para "人間が たべて いいのか"
+	line "わからんがうまかったぜ"
+	cont "！"
 	done
 
 AnthonyDefeatedMonText:
-	text "最近我常常碰到野"
-	line "生的@"
+	text "さいきん よく"
+	line "やせいの @"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "不過很輕鬆就能搞"
-	line "定牠們啦。"
+	para "にあうが 楽勝だぜ。"
+	line "へっちゃらさ。"
 	done
 
 AnthonyLostAMonText:
-	text "對了，前幾天我正"
-	line "在跟@"
+	text "こないだ"
+	line "やせいの @"
 	text_ram wStringBuffer4
 	text_start
-	cont "對戰的時候……"
+	cont "しょうぶ してたら…"
 
-	para "因為被路過的大姊"
-	line "姊吸引了目光，結"
-	cont "果讓牠溜走了。"
+	para "とおりのおねえさんに"
+	line "みとれて いたら"
+	cont "にげられ ちまったよ。"
 
-	para "你要記取我的教訓"
-	line "——做事一定要專"
-	cont "心啊！"
+	para "おれみたいになるなよ。"
+	line "しゅうちゅう しないと"
+	cont "だめだぜ！"
 	done
 
 AnthonyBattleRematchText:
-	text "來吧，現在就來對"
-	line "戰一場！"
+	text "よし、いまから"
+	line "しょうぶ しようぜ！"
 
-	para "我就在@"
+	para "場所は @"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "有空的話就趕快過"
-	line "來吧！"
+	para "ひまなら すぐ"
+	line "きてくれよな！"
 	done
 
 AnthonyHangUpText:
-	text "那就先這樣囉！"
-	line "保重啊！"
+	text "じゃあな！"
+	line "げんきで やれよ！"
 	done
 
 AnthonySwarmText:
-	text "<PLAYER>！太驚人"
-	line "了！"
+	text "<PLAYER>！"
+	line "すごいぞ！"
 
-	para "我昨天去"
+	para "きのう"
 	line "@"
 	text_ram wStringBuffer5
-	text "爬山"
-	cont "的時候啊，"
+	text "に"
+	cont "のぼって いたら、"
 
-	para "發現了一大群"
+	para "おおぜいの"
 	line "@"
 	text_ram wStringBuffer4
 	text "！"
-	cont "你一定要去看看！"
+	cont "を みつけたんだ！"
 
-	para "我感覺@"
+	para "どうやら @"
 	text_ram wStringBuffer4
 	text_start
-	line "好像很膽小，"
+	line "は おくびょうで、"
 
-	para "在有強大寶可夢出"
-	line "沒的地方都看不到"
-	cont "牠們。"
+	para "つよい ポケモンの"
+	line "いる ばしょには"
+	cont "いない らしいぜ。"
 	done
 
 AnthonyWasntPayingAttentionText:
-	text "稀有的寶可夢嗎？"
+	text "めずらしいポケモンか？"
 
-	para "抱歉啦！我爬山太"
-	line "專心了，沒注意到"
-	cont "呢。"
+	para "わるいな！ のぼるのに"
+	line "むちゅうでみてなかった"
+	cont "よ。"
 	done
 
 AnthonyReminderText:
-	text "喂！你不會忘記我"
-	line "們約好要對戰了吧"
+	text "おい！ しょうぶの"
+	line "やくそくわすれてないか"
 	cont "？"
 
-	para "就在@"
+	para "場所は @"
 	text_ram wStringBuffer5
 	text "！"
-	line "我等著你喔！"
+	line "まってるからな！"
 	done
 
 AnthonyHurryText:
-	text "喂？什麼？土龍弟"
-	line "弟在哪裡？"
+	text "えっ？ ノコッチの"
+	line "いる ばしょか？"
 
-	para "在黑暗穴！快去！"
+	para "くらやみのほらあなだ！"
 
-	para "雖然之前說過了，"
-	line "不過周圍有強大寶"
+	para "まえにも いったが、"
+	line "つよい ポケモンが"
 
-	para "可夢時，土龍弟弟"
-	line "是不會出現的喔。"
+	para "いる ところには"
+	line "ノコッチは でないぞ。"
 	done

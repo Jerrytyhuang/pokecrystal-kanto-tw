@@ -223,158 +223,158 @@ Route35NationalParkGatePlayerEnterParkMovement:
 	step_end
 
 Route35NationalParkGateOfficer1AskToParticipateText:
-	text "今天是@"
+	text "きょうは@"
 	text_ram wStringBuffer3
 	text "。"
-	line "也就是捕蟲大會"
-	cont "舉辦的日子。"
+	line "むしとりたいかいの"
+	cont "ひです。"
 
-	para "規則非常簡單。"
-	line "只帶一隻寶可夢，"
+	para "ルールはかんたん。"
+	line "１ぴきだけもって"
 
-	para "去收服一隻"
-	line "蟲寶可夢來評分。"
+	para "むしポケモンをつかみ"
+	line "てんすうをきそいます"
 
-	para "你要參加嗎？"
+	para "さんかしますか？"
 	done
 
 Route35NationalParkGateOfficer1GiveParkBallsText:
-	text "這是大會專用的"
-	line "公園球，請收下。"
+	text "たいかいせんようの"
+	line "コンペボールをどうぞ"
 	done
 
 Route35NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER>得到了"
-	line "{d:BUG_CONTEST_BALLS}個公園球！"
+	text "<PLAYER>は"
+	line "ボールを{d:BUG_CONTEST_BALLS}こえた！"
 	done
 
 Route35NationalParkGateOfficer1ExplainsRulesText:
-	text "抓到最強蟲寶可夢"
-	line "的人就是冠軍。"
+	text "いちばんつよいむしを"
+	line "つかまえたひとがかち"
 
-	para "限制時間是"
-	line "{d:BUG_CONTEST_MINUTES}分鐘。"
+	para "せいげんじかんは"
+	line "{d:BUG_CONTEST_MINUTES}ぷんです。"
 
-	para "如果公園球用完了"
-	line "比賽也會結束。"
+	para "ボールがなくなると"
+	line "しゅうりょうです。"
 
-	para "最後收服的那隻"
-	line "寶可夢可以帶走。"
+	para "さいごにつかまえた"
+	line "ポケモンはもてます。"
 
-	para "去抓一隻最強的"
-	line "蟲寶可夢吧！"
+	para "つよいむしポケモンを"
+	line "つかまえてね！"
 	done
 
 Route35NationalParkGateOfficer1AskToUseFirstMonText:
-	text "哎呀……"
-	line "你帶著兩隻以上的"
-	cont "寶可夢呢。"
+	text "おっと……"
+	line "２ひきいじょう"
+	cont "もっているね。"
 
-	para "你只能派排頭的"
+	para "せんとうの"
 	line "@"
 	text_ram wStringBuffer3
-	text "上場。"
+	text "１ぴきだけ"
 
-	para "這樣可以嗎？"
+	para "つれていけます。"
 	done
 
 Route35NationalParkGateOfficer1WellHoldYourMonText:
-	text "好的，比賽期間"
-	line "其他的寶可夢就由"
-	cont "我們代為保管。"
+	text "それでいいですか？"
+	line "はい、ほかのポケモン"
+	cont "はおあずかりします。"
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>把寶可夢"
-	line "寄放在工作人員"
-	cont "那裡了。"
+	text "<PLAYER>はポケモンを"
+	line "あずけた。"
+	cont "さんかするポケモンを"
 	done
 
 Route35NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "請選好要參賽的"
-	line "寶可夢之後，"
-	cont "再來找我吧。"
+	text "えらんでから"
+	line "またきてね。"
+	cont "はい、またのごさんか"
 	done
 
 Route35NationalParkGateOfficer1TakePartInFutureText:
-	text "好的，歡迎下次"
-	line "再來參加喔。"
+	text "おまちしています。"
+	line "おっと……"
 	done
 
 Route35NationalParkGateOfficer1FirstMonCantBattleText:
-	text "哎呀……"
-	line "你隊伍排頭的"
-	cont "寶可夢無法戰鬥。"
+	text "せんとうのポケモンが"
+	line "たたかえません。"
+	cont "かえてから"
 
-	para "請換一隻想派上場"
-	line "的寶可夢之後，"
-	cont "再來找我吧。"
+	para "またきてね。"
+	line "おっと……"
+	cont "てもちもボックスも"
 	done
 
 Route35NationalParkGateOfficer1MakeRoomText:
-	text "哎呀……"
-	line "你的同行寶可夢"
-	cont "和電腦盒子都滿了。"
+	text "いっぱいです。"
+	line "それではむしポケモン"
+	cont "がもてません。"
 
-	para "這樣抓到蟲寶可夢"
-	line "也沒地方放呢。"
+	para "あきをつくってから"
+	line "またきてね。"
 
-	para "請先清出空位之後"
-	line "再來找我吧。"
+	para "おっと……"
+	line "せんとうはタマゴです"
 	done
 
 Route35NationalParkGateOfficer1EggAsFirstMonText:
-	text "哎呀……"
-	line "你隊伍排頭的是蛋。"
+	text "かえてから"
+	line "またきてね。"
 
-	para "請換一隻想派上場"
-	line "的寶可夢之後，"
-	cont "再來找我吧。"
+	para "のこりじかんは@"
+	line "ぷんです。"
+	cont "いまやめますか？"
 	done
 
 Route35NationalParkGateOfficer1WantToFinishText:
-	text "現在還剩下@"
+	text "ではきたのゲートで"
 	text_ram wStringBuffer3
-	text "分鐘。"
-	line "要現在結束嗎？"
+	text "けっかをまってね。"
+	line "ではこうえんで"
 	done
 
 Route35NationalParkGateOfficer1WaitAtNorthGateText:
-	text "好的，請到北門"
-	line "等候成績發表。"
+	text "つづけてください。"
+	line "きょうのたいかいは"
 	done
 
 Route35NationalParkGateOfficer1OkGoFinishText:
-	text "好的，請回公園"
-	line "繼續比賽吧。"
+	text "おわりました。"
+	line "またさんかしてね。"
 	done
 
 Route35NationalParkGateOfficer1ContestIsOverText:
-	text "今天的捕蟲大會"
-	line "已經結束了。"
-	cont "歡迎下次再來參加。"
+	text "こうえんでていきに"
+	line "たいかいをひらきます"
+	cont "ぜひさんかしてね。"
 	done
 
 Route35NationalParkGateOfficer1WeHoldContestsText:
-	text "公園裡會定期舉辦"
-	line "捕蟲大會。"
-	cont "你也來試試看吧。"
+	text "つぎのたいかいは"
+	line "いつかな？"
+	cont "むしとりたいかいは"
 	done
 
 Route35NationalParkGateYoungsterText:
-	text "下一次捕蟲大會"
-	line "是什麼時候呢？"
+	text "かようび、もくようび"
+	line "どようびにひらきます"
 	done
 
 BugCatchingContestExplanationText:
-	text "捕蟲大會在"
-	line "星期二、星期四"
-	cont "和星期六舉行。"
-	para "只要參加"
-	line "就能得到獎品，"
-	para "大會結束時"
-	line "身上的蟲寶可夢"
-	cont "也可以留下來。"
+	text "さんかするだけで"
+	line "しょうひんがあるし"
+	cont "おわったらむしを"
+	para "もってかえれるよ。"
+	line "参加賞もあるぞ。"
+	para "ぜひきてね！"
+	line "むしポケモンは"
+	cont "すきかい？"
 	done
 
 Route35NationalParkGate_MapEvents:

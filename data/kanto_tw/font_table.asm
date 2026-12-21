@@ -26,21 +26,3 @@ TWFontChunks::
 	dw TWFont11
 	db BANK(TWFont12)
 	dw TWFont12
-	db BANK(TWFont13)
-	dw TWFont13
-	db BANK(TWFont14)
-	dw TWFont14
-	db BANK(TWFont15)
-	dw TWFont15
-	db BANK(TWFont16)
-	dw TWFont16
-	db BANK(TWFont17)
-	dw TWFont17
-	db BANK(TWFont18)
-	dw TWFont18
-	db BANK(TWFont19)
-	dw TWFont19
-	db BANK(TWFont20)
-	dw TWFont20
-	db BANK(TWFont21)
-	dw TWFont21

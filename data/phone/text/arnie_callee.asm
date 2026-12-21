@@ -1,64 +1,64 @@
 ArnieAnswerPhoneText:
-	text "喂，你好。這裡是"
+	text "もしもし、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "……咦，<PLAY_G>？"
-	line "喲！"
+	para "……あれ、<PLAY_G>？"
+	line "よお！"
 	done
 
 ArnieAnswerPhoneDayText:
-	text "喂，你好。這裡是"
+	text "もしもし、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "……咦，<PLAY_G>？"
-	line "喲！"
+	para "……あれ、<PLAY_G>？"
+	line "よお！"
 	done
 
 ArnieAnswerPhoneNiteText:
-	text "喂，你好。這裡是"
+	text "もしもし、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "……咦，<PLAY_G>？"
-	line "喲！"
+	para "……あれ、<PLAY_G>？"
+	line "よお！"
 	done
 
 ArnieGreetText:
-	text "喂，你好？"
-	line "我是@"
+	text "もしもし？"
+	line "オレだ、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>，你在做"
-	line "什麼呀？"
+	para "<PLAY_G>、なにして"
+	line "るんだ？"
 	done
 
 ArnieGreetDayText:
-	text "喂，你好？"
-	line "我是@"
+	text "もしもし？"
+	line "オレだ、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>，你現在"
-	line "在哪裡呀？"
+	para "<PLAY_G>、いま"
+	line "どこにいるんだ？"
 	done
 
 ArnieGreetNiteText:
-	text "喂，你好？"
-	line "我是@"
+	text "もしもし？"
+	line "オレだ、@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>，你還醒"
-	line "著嗎？"
+	para "<PLAY_G>、まだ"
+	line "おきてるか？"
 	done
 
 ArnieGenericText:
-	text "你的寶可夢一定比"
-	line "以前強很多了吧。"
+	text "きみのポケモンきっと"
+	line "つよくなっただろうな。"
 	done

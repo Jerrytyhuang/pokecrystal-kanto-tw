@@ -86,140 +86,140 @@ ViridianForestLeavingSign:
 	jumptext VFLeavingSignText
 
 VFYoungster1Text:
-	text "我跟朋友們"
-	line "一起來的！"
-	para "他們都在這裡"
-	line "進行寶可夢對戰！"
+	text "友だちとみんなで"
+	line "来たんだ！"
+	para "みんなここで"
+	line "勝負してるんだぜ！"
 	done
 
 VFBugCatcher1SeenText:
-	text "嘿！你有寶可夢！"
-	line "來吧！"
-	cont "我們來對戰！"
+	text "おい！ポケモンだ！"
+	line "よし！"
+	cont "勝負しようぜ！"
 	done
 
 VFBugCatcher1BeatenText:
-	text "不會吧！"
-	line "綠毛蟲不行啦！"
+	text "うそだろ！"
+	line "キャタピーじゃ無理だ"
 	done
 
 VFBugCatcher1AfterText:
-	text "噓！你會把"
-	line "蟲子嚇跑啦！"
+	text "しーっ！虫が逃げて"
+	line "しまうだろ！"
 	done
 
 VFBugCatcher2SeenText:
-	text "喲！當寶可夢"
-	line "訓練家可不能"
-	cont "偷懶喔！"
+	text "よーし！トレーナーは"
+	line "サボってちゃ"
+	cont "ダメなんだぜ！"
 	done
 
 VFBugCatcher2BeatenText:
-	text "咦？我的寶可夢"
-	line "都倒下了！"
+	text "あれ？ポケモンが"
+	line "みんな倒れたぞ！"
 	done
 
 VFBugCatcher2AfterText:
-	text "可惡！我要去捉"
-	line "更強的寶可夢！"
+	text "くそっ！もっと強い"
+	line "ポケモン捕まえよ！"
 	done
 
 VFBugCatcher3SeenText:
-	text "嘿，等一下！"
-	line "你在急什麼？"
+	text "おい、ちょっと待て！"
+	line "何を急いでるんだ？"
 	done
 
 VFBugCatcher3BeatenText:
-	text "我認輸！"
-	line "你很厲害嘛！"
+	text "参ったぜ！"
+	line "お前強いんだな！"
 	done
 
 VFBugCatcher3AfterText:
-	text "有時候在地上"
-	line "能找到道具喔！"
-	para "我正在找我"
-	line "掉的東西！"
+	text "地面に道具が落ちて"
+	line "いることもあるぜ！"
+	para "俺も落とした物を"
+	line "探してるんだ！"
 	done
 
 VFLassSeenText:
-	text "嗨，你有"
-	line "皮卡丘嗎？"
+	text "やあ、きみ"
+	line "ピカチュウ持ってる？"
 	done
 
 VFLassBeatenText:
-	text "不會吧，"
-	line "真的有？"
+	text "うそだろ、"
+	line "本当にいるのか？"
 	done
 
 VFLassAfterText:
-	text "我找了好久，"
-	line "都沒在這裡"
-	cont "找到皮卡丘！"
+	text "ずっと探してるけど"
+	line "ここではピカチュウが"
+	cont "見つからないんだ！"
 	done
 
 VFBugCatcher4SeenText:
-	text "我要成為最強的！"
-	line "你絕對贏不了我！"
+	text "最強を目指すんだ！"
+	line "絶対に負けないぜ！"
 	done
 
 VFBugCatcher4BeatenText:
-	text "我那麼努力……"
+	text "あんなに頑張ったのに"
 	done
 
 VFBugCatcher4AfterText:
-	text "鐵甲蛹很酷，"
-	line "因為牠的攻擊"
-	cont "就是防禦！"
+	text "トランセルはかっこいい"
+	line "攻撃そのものが"
+	cont "防御なんだからな！"
 	done
 
 VFYoungster2Text:
-	text "我的寶貝球"
-	line "用完了，捉不了"
-	cont "寶可夢！"
-	para "你最好多帶"
-	line "幾顆喔！"
+	text "ボールがなくなって"
+	line "ポケモンが捕まえられ"
+	cont "ないんだ！"
+	para "多めに持ってくる方が"
+	line "いいぞ！"
 	done
 
 VFTrainerTips1Text:
-	text "訓練家小提示"
-	para "不想對戰的話，"
-	line "就別走進草叢！"
+	text "トレーナーへの助言"
+	para "勝負したくないなら"
+	line "草むらを避けろ！"
 	done
 
 VFAntidoteSignText:
-	text "中毒時請用"
-	line "解毒藥！"
-	para "寶可夢商店"
-	line "有販售！"
+	text "毒になったら"
+	line "どくけしを使おう！"
+	para "フレンドリィショップ"
+	line "で売っているぞ！"
 	done
 
 VFTrainerTips2Text:
-	text "訓練家小提示"
-	para "用電腦聯絡"
-	line "大木博士，"
-	cont "就能請他評價"
-	cont "你的圖鑑！"
+	text "トレーナーへの助言"
+	para "パソコンからオーキド"
+	line "博士に連絡すると"
+	cont "ずかんを評価して"
+	cont "もらえるぞ！"
 	done
 
 VFTrainerTips3Text:
-	text "訓練家小提示"
-	para "不可以搶別人的"
-	line "寶可夢！"
-	para "只能捉野生的"
-	line "寶可夢！"
+	text "トレーナーへの助言"
+	para "人のポケモンを"
+	line "奪ってはいけない！"
+	para "野生のポケモンだけを"
+	line "捕まえよう！"
 	done
 
 VFTrainerTips4Text:
-	text "訓練家小提示"
-	para "捕捉前要先"
-	line "削弱寶可夢！"
-	para "牠還很有精神時"
-	line "可能會逃走！"
+	text "トレーナーへの助言"
+	para "捕まえる前にまず"
+	line "弱らせよう！"
+	para "元気なままだと"
+	line "逃げることもあるぞ！"
 	done
 
 VFLeavingSignText:
-	text "常磐森林出口"
-	para "前方是尼比市"
+	text "トキワの森出口"
+	para "この先ニビシティ"
 	done
 
 ViridianForest_MapEvents:

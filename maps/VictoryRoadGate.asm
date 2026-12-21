@@ -52,44 +52,44 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "只有證明過自己"
-	line "實力的訓練家"
-	cont "才能通過。"
+	text "実力をみとめられた"
+	line "トレーナーしか"
+	cont "とおれないぞ。"
 	done
 
 VictoryRoadGateNotEnoughBadgesText:
-	text "你還沒有集齊"
-	line "八枚徽章。"
+	text "バッジがまだ8こ"
+	line "そろっていないな。"
 
-	para "很抱歉，"
-	line "我不能讓你過去。"
+	para "すまないが"
+	line "とおせないよ。"
 	done
 
 VictoryRoadGateEightBadgesText:
-	text "喔！"
-	line "八枚徽章！"
+	text "おお！"
+	line "バッジが8こ！"
 
-	para "請直接"
-	line "過去吧！"
+	para "どうぞ"
+	line "とおってくれ！"
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "這條路通往"
-	line "白銀山。"
+	text "このみちはシロガネやま"
+	line "へつづいている。"
 
-	para "那裡有非常強的"
-	line "寶可夢喔。"
+	para "すごくつよい"
+	line "ポケモンがいるぞ。"
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "你要去寶可夢"
-	line "聯盟嗎？"
+	text "ポケモンリーグへ"
+	line "いくのか？"
 
-	para "四天王強得"
-	line "嚇人，"
+	para "してんのうは"
+	line "おそろしくつよいぞ。"
 
-	para "而且他們已經"
-	line "準備好迎戰你了！"
+	para "まちかまえて"
+	line "いるからな！"
 	done
 
 VictoryRoadGate_MapEvents:

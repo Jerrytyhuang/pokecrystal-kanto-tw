@@ -34,73 +34,73 @@ CeladonMansionRoofHousePharmacistScript:
 	end
 
 CeladonMansionRoofHousePharmacistIntroText:
-	text "讓我來講個"
-	line "恐怖的故事吧……"
+	text "こわいはなしを"
+	line "してあげようか……"
 	done
 
 CeladonMansionRoofHousePharmacistNotNightText:
-	text "不過，外面還"
-	line "這麼亮的話，"
-	cont "講起來也不夠嚇人。"
+	text "でもそとがあかるいと"
+	line "あんまりこわくないな。"
+	cont "日がしずんだあとに"
 
-	para "太陽下山之後"
-	line "再來吧，好嗎？"
+	para "またきてくれよな！"
+	line "むかしむかし、"
 	done
 
 CeladonMansionRoofHousePharmacistStoryText:
-	text "從前從前，"
-	line "有個小男孩"
+	text "ある男の子が"
+	line "あたらしいじてんしゃを"
 
-	para "收到了一台"
-	line "全新的腳踏車……"
+	para "もらったんだ……"
+	line "男の子はおおよろこびで"
 
-	para "他迫不及待地"
-	line "馬上騎出門試車……"
+	para "すぐにそとへ"
+	line "のりだした……"
 
-	para "結果騎得太開心，"
-	line "連太陽下山了"
-	cont "都沒發現……"
+	para "む中でこいでいるうち"
+	line "日がしずんだことにも"
+	cont "きづかなかった……"
 
-	para "在伸手不見五指的"
-	line "夜裡騎回家時，"
-	cont "車子突然變慢了！"
+	para "まっくらなよるみちを"
+	line "かえっていると"
+	cont "きゅうにおもくなった！"
 
-	para "踏板變得"
-	line "好重好重！"
+	para "ペダルがすごく"
+	line "おもくてこげない！"
 
-	para "當他停下腳時，"
-	line "腳踏車竟然開始"
-	cont "往後滑動！"
+	para "足を止めたとたん、"
+	line "じてんしゃがうしろに"
+	cont "さがりはじめた！"
 
-	para "簡直就像腳踏車"
-	line "被下了詛咒，"
-	cont "想把他拖進深淵！"
-
-	para "……"
+	para "まるでじてんしゃに"
+	line "のろいがかかって"
+	cont "ひきずりこまれそう！"
 
 	para "……"
 
-	para "呀啊啊啊啊！"
+	para "……"
 
-	para "原來小男孩正在"
-	line "單車道上往山坡"
-	cont "上面騎啦！"
+	para "ぎゃああああっ！"
+
+	para "実はサイクリング道"
+	line "のさかみちをのぼって"
+	cont "いただけだったんだ！"
 
 	para "……"
-	line "咚咚、咚咚！"
+	line "ドンドコ、ドンドコ！"
 
-	para "謝謝你耐心聽完，"
-	line "這個招式學習器"
-	cont "０３就送給你吧！"
+	para "聞いてくれて感謝！"
+	line "お礼にわざマシン03"
+	cont "あげよう！"
 	done
 
 CeladonMansionRoofHousePharmacistCurseText:
-	text "招式學習器０３"
-	line "是詛咒。"
+	text "わざマシン03は"
+	line "「のろい」だ。"
 
-	para "那是個會慢慢"
-	line "削減對手ＨＰ的"
-	cont "恐怖招式喔。"
+	para "相手のHPを少しずつ"
+	line "けずっていく"
+	cont "おそろしいわざだぞ。"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

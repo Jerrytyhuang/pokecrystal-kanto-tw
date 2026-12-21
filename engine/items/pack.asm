@@ -167,8 +167,8 @@ Pack:
 .MenuData_1:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2 ; items
-	db "使用@"
-	db "退出@"
+	db "つかう@"
+	db "やめる@"
 
 .Jumptable1:
 	dw .UseItem
@@ -183,9 +183,9 @@ Pack:
 .MenuData_2:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 3 ; items
-	db "使用@"
-	db "給予@"
-	db "退出@"
+	db "つかう@"
+	db "もたせる@"
+	db "やめる@"
 
 .Jumptable2:
 	dw .UseItem
@@ -318,11 +318,11 @@ MenuHeader_UsableKeyItem:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 5 ; items
-	db "使用@"
-	db "給予@"
-	db "丟棄@"
-	db "登記@"
-	db "退出@"
+	db "つかう@"
+	db "もたせる@"
+	db "すてる@"
+	db "とうろく@"
+	db "やめる@"
 
 Jumptable_UseGiveTossRegisterQuit:
 	dw UseItem
@@ -340,10 +340,10 @@ MenuHeader_UsableItem:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 4 ; items
-	db "使用@"
-	db "給予@"
-	db "丟棄@"
-	db "退出@"
+	db "つかう@"
+	db "もたせる@"
+	db "すてる@"
+	db "やめる@"
 
 Jumptable_UseGiveTossQuit:
 	dw UseItem
@@ -360,8 +360,8 @@ MenuHeader_UnusableItem:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2 ; items
-	db "使用@"
-	db "退出@"
+	db "つかう@"
+	db "やめる@"
 
 Jumptable_UseQuit:
 	dw UseItem
@@ -376,9 +376,9 @@ MenuHeader_UnusableKeyItem:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 3 ; items
-	db "使用@"
-	db "登記@"
-	db "退出@"
+	db "つかう@"
+	db "とうろく@"
+	db "やめる@"
 
 Jumptable_UseRegisterQuit:
 	dw UseItem
@@ -394,10 +394,10 @@ MenuHeader_HoldableKeyItem:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 4 ; items
-	db "給予@"
-	db "丟棄@"
-	db "登記@"
-	db "退出@"
+	db "もたせる@"
+	db "すてる@"
+	db "とうろく@"
+	db "やめる@"
 
 Jumptable_GiveTossRegisterQuit:
 	dw GiveItem
@@ -414,9 +414,9 @@ MenuHeader_HoldableItem:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 3 ; items
-	db "給予@"
-	db "丟棄@"
-	db "退出@"
+	db "もたせる@"
+	db "すてる@"
+	db "やめる@"
 
 Jumptable_GiveTossQuit:
 	dw GiveItem
@@ -816,8 +816,8 @@ TMHMSubmenu:
 .UsableMenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2 ; items
-	db "使用@"
-	db "退出@"
+	db "つかう@"
+	db "やめる@"
 
 .UsableJumptable:
 	dw .Use
@@ -832,7 +832,7 @@ TMHMSubmenu:
 .UnusableMenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 1 ; items
-	db "退出@"
+	db "やめる@"
 
 .UnusableJumptable:
 	dw .Quit
@@ -1410,11 +1410,11 @@ DrawPocketName:
 .Items:
 	db "道具@"
 .Balls:
-	db "球類@"
+	db "ボール@"
 .Key:
-	db "重要@"
+	db "大切@"
 .TMHM:
-	db "招式@"
+	db "わざ@"
 
 Pack_GetItemName:
 	ld a, [wCurItem]

@@ -81,33 +81,33 @@ Route1OakWalksToPlayerMovement:
 	step_end
 
 Route1OakWaitText:
-	text "大木：等等！"
-	line "別出去！"
+	text "オーキド：まて！"
+	line "そとへでるな！"
 	done
 
 Route1OakCloseText:
-	text "大木：好險！"
+	text "オーキド：あぶない！"
 
-	para "高高的草叢裡住著"
-	line "野生寶可夢！"
+	para "くさむらにはやせいの"
+	line "ポケモンがいる！"
 	done
 
 Route1OakCaughtText:
-	text "大木：呼……"
-	line "剛才是皮卡丘。"
+	text "オーキド：ふう……"
+	line "いまのはピカチュウだ。"
 
-	para "我先用寶貝球"
-	line "捉住它了。"
+	para "ボールでつかまえて"
+	line "おいたぞ。"
 	done
 
 Route1OakComeWithMeText:
-	text "大木：高草叢裡隨時"
-	line "都可能跳出寶可夢。"
+	text "くさむらではいつでも"
+	line "ポケモンがとびだす。"
 
-	para "你需要自己的"
-	line "寶可夢來保護自己。"
+	para "じぶんのポケモンで"
+	line "みをまもるんだ。"
 
-	para "對了！跟我來吧！"
+	para "そうだ！ついてこい！"
 	done
 
 DEF EVENT_ROUTE1_GOT_POTION EQU EVENT_BEAT_SCHOOLBOY_DANNY ; reused flag, trainer removed
@@ -139,36 +139,36 @@ Route1FruitTree:
 	fruittree FRUITTREE_ROUTE_1
 
 Route1ClerkText:
-	text "嗨！我在寶可夢"
-	line "商店工作。"
+	text "やあ！フレンドリィ"
+	line "ショップのてんいんだよ"
 
-	para "我們在常磐市"
-	line "開了分店。"
+	para "トキワシティにも"
+	line "おみせがあるんだ。"
 
-	para "這是試用品，"
-	line "請收下吧！"
+	para "これみほんだけど"
+	line "もらってくれ！"
 	done
 
 Route1ClerkAfterText:
-	text "到常磐市的寶可夢"
-	line "商店逛逛吧！"
+	text "トキワのおみせにも"
+	line "あそびにきてね！"
 	done
 
 Route1YoungsterText:
-	text "看到路旁的"
-	line "斷崖了嗎？"
+	text "みちのわきの"
+	line "だんさがみえるか？"
 
-	para "從上面跳下去，"
-	line "就能抄捷徑回到"
+	para "そこからとびおりれば"
+	line "ちかみちで"
 
-	para "真新鎮喔！"
+	para "マサラへもどれるぞ！"
 	done
 
 Route1SignText:
-	text "1號道路"
+	text "1ばんどうろ"
 
-	para "真新鎮　——"
-	line "常磐市"
+	para "マサラタウン　——"
+	line "トキワシティ"
 	done
 
 Route1_MapEvents:

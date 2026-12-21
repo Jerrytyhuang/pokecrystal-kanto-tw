@@ -1,10 +1,10 @@
-	db "毒氣@" ; species name
+	db "どくガス@" ; species name
 	dw 12, 95 ; height (dm), weight (hg)
 
-	db   "當牠從垃圾堆裡"
-	next "吸進大量的毒氣"
-	next "之後，身體就會"
+	db   "ゴミの山からたくさんの"
+	next "毒ガスを吸い込むと、"
+	next "体が大きく膨らみ、"
 
-	page "隨之膨脹變大，"
-	next "體內散發出的臭味"
-	next "也會變得更難聞。@"
+	page "体から出る臭いも"
+	next "さらに耐え難く"
+	next "くさくなっていく。@"

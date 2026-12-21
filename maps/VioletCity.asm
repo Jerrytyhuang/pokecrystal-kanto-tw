@@ -178,83 +178,83 @@ VioletCitySpinningEarl_MovementData:
 	step_end
 
 Text_EarlAsksIfYouBeatFalkner:
-	text "你好！"
-	line "你是訓練家？"
-	para "跟道館館主對戰，"
-	line "你贏了嗎？"
+	text "ハロー！"
+	line "トレーナーですか？"
+	para "ジムリーダーにかって"
+	line "きましたか？"
 	done
 
 Text_VeryNiceIndeed:
-	text "喔啦啦！"
-	line "非常好的確實！"
+	text "オーララ！"
+	line "とってもナイスですね！"
 	done
 
 Text_FollowEarl:
-	text "是這樣嗎？"
-	line "那就學習吧你！"
-	cont "跟我來！"
+	text "そうですか？"
+	line "ならべんきょうですね！"
+	cont "ついてきなさい！"
 	done
 
 Text_HereTeacherIAm:
-	text "這裡，老師"
-	line "我就是。"
-	cont "在這裡學習"
-	cont "你真好！"
+	text "ここ、せんせいは"
+	line "わたしです。"
+	cont "ここでべんきょうする"
+	cont "とてもいいですよ！"
 	done
 
 VioletCityLassText:
-	text "聽說喇叭芽之塔"
-	line "會有幽靈出現。"
-	para "據說一般屬性的"
-	line "寶可夢招式"
-	cont "對幽靈沒有效果。"
+	text "マダツボミのとうには"
+	line "ゴーストがでるって。"
+	para "ノーマルタイプのわざは"
+	line "ゴーストには"
+	cont "きかないらしいよ。"
 	done
 
 VioletCitySuperNerdText:
-	text "嘿，你是寶可夢"
-	line "訓練家嗎？"
-	para "只要打贏這裡的"
-	line "道館館主，"
-	cont "你就能獨當一面了！"
+	text "やあ、ポケモンの"
+	line "トレーナーかい？"
+	para "ここのジムリーダーに"
+	line "かてれば"
+	cont "いちにんまえだよ！"
 	done
 
 VioletCityGrampsText:
-	text "桔梗市寶可夢道館"
-	line "的阿速，"
-	cont "是很優秀的訓練家！"
-	para "他繼承了父親的"
-	line "道館，"
-	cont "經營得非常好。"
+	text "キキョウジムの"
+	line "ハヤトは"
+	cont "すごいトレーナーさ！"
+	para "おとうさんのジムを"
+	line "ひきついで"
+	cont "がんばってるんだ。"
 	done
 
 VioletCityYoungsterText:
-	text "我在前面看到"
-	line "一棵會動的樹！"
-	para "摸它的話，"
-	line "它會扭來扭去"
-	cont "跳舞喔！好酷！"
+	text "むこうでうごく木を"
+	line "みたんだよ！"
+	para "さわったら"
+	line "くねくねおどりだした！"
+	cont "かっこいいな！"
 	done
 
 VioletCitySignText:
-	text "桔梗市"
-	para "令人懷念的"
-	line "香氣之城"
+	text "キキョウシティ"
+	para "なつかしい"
+	line "かおりのまち"
 	done
 
 VioletGymSignText:
-	text "桔梗市寶可夢道館"
-	line "館主：阿速"
-	para "優雅的飛行系"
-	line "寶可夢高手"
+	text "キキョウ ポケモンジム"
+	line "リーダー ハヤト"
+	para "かれいなひこうポケモン"
+	line "のつかいて！"
 	done
 
 SproutTowerSignText:
-	text "喇叭芽之塔"
-	para "體驗寶可夢之道"
+	text "マダツボミのとう"
+	para "ポケモンのみちをしる"
 	done
 
 EarlsPokemonAcademySignText:
-	text "初始寶可夢學校"
+	text "ポケモンがっこう"
 	done
 
 VioletCity_MapEvents:

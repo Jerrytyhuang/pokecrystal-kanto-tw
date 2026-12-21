@@ -103,131 +103,131 @@ VermilionGymStatue:
 	jumpstd GymStatue2Script
 
 LtSurgeIntroText:
-	text "馬志士：嘿！你這個"
-	line "小傢伙！"
+	text "マチス「ヘイ！"
+	line "ベイビー！"
 
-	para "我真佩服你，雖然"
-	line "挑戰我不太聰明，"
-	cont "但你很有膽量！"
+	para "おれに いどむとは"
+	line "いい どきょうじゃ"
+	cont "ねえか！"
 
-	para "說到電屬性寶可夢，"
-	line "我可是第一名！"
+	para "でんき ポケモンなら"
+	line "おれが ナンバー1 だ！"
 
-	para "我在戰場上從來"
-	line "沒輸過！"
+	para "せんじょうでも"
+	line "まけたこと ねえぜ！"
 
-	para "我會像電擊敵人"
-	line "一樣，好好電爆你！"
+	para "てきと おなじに"
+	line "シビれさせて やる！"
 	done
 
 LtSurgeWinLossText:
-	text "馬志士：啊——！"
-	line "你真強啊！"
+	text "マチス「うおーー！"
+	line "つよいじゃ ねえか！"
 
-	para "好吧，小鬼！"
-	line "橘色徽章歸你了！"
+	para "よし！ オレンジバッジ"
+	line "おまえの ものだ！"
 	done
 
 ReceivedThunderBadgeText:
-	text "<PLAYER>獲得了"
-	line "橘色徽章！"
+	text "<PLAYER>は"
+	line "オレンジバッジGET！"
 	done
 
 LtSurgeThunderBadgeText:
-	text "馬志士：橘色徽章"
-	line "能提升寶可夢的"
-	cont "速度。"
+	text "マチス「オレンジバッジ"
+	line "は ポケモンの"
+	cont "すばやさが あがるぞ。"
 
-	para "這就是你打敗我的"
-	line "證明！給我自豪地"
-	cont "戴著它吧，聽到沒？"
+	para "おれに かったあかしだ"
+	line "ほこりを もって"
+	cont "もってろよ！"
 	done
 
 LtSurgeFightDoneText:
-	text "馬志士：嘿，小鬼！"
-	line "還在繼續努力嗎？"
+	text "マチス「ヘイ、ぼうず！"
+	line "がんばってる か？"
 
-	para "我和我的寶可夢"
-	line "也還在奮戰喔！"
+	para "おれたちも まだまだ"
+	line "たたかい つづけるぜ！"
 	done
 
 GentlemanGregorySeenText:
-	text "你是來打倒"
-	line "馬志士的嗎？"
+	text "マチスに かちたい"
+	line "のか？"
 
-	para "有我在，休想得逞！"
+	para "そうは させねえぜ！"
 	done
 
 GentlemanGregoryBeatenText:
-	text "長官，抱歉我"
-	line "讓您失望了！"
+	text "たいちょう、"
+	line "すみません！"
 	done
 
 GentlemanGregoryAfterBattleText:
-	text "我還在軍中服役時，"
-	line "馬志士救過我一命。"
+	text "ぐんたいに いたころ"
+	line "マチスに たすけられた"
 	done
 
 GuitaristVincentSeenText:
-	text "馬志士肯定了我"
-	line "使用電屬性寶可夢"
-	cont "的潛力！"
+	text "マチスは おれの"
+	line "でんき ポケモンの"
+	cont "ちからを みとめたんだ"
 
-	para "你以為你贏得了我"
-	line "嗎？"
+	para "おれに かてると"
+	line "おもってる のか？"
 	done
 
 GuitaristVincentBeatenText:
-	text "喔喔，真是觸電般"
-	line "的震撼！"
+	text "うおお、しびれる"
+	line "しょうぶ だったぜ！"
 	done
 
 GuitaristVincentAfterBattleText:
-	text "要是道館的機關"
-	line "還在運作，你早就"
-	cont "變成烤焦吐司了…"
+	text "ジムの しかけが"
+	line "うごいてたら、もう"
+	cont "丸やき だったぜ…"
 	done
 
 JugglerHortonSeenText:
-	text "我要打倒你！"
-	line "準備被電飛吧！"
+	text "たおして やる！"
+	line "しびれさせて やるぜ！"
 	done
 
 JugglerHortonBeatenText:
-	text "哇啊啊！"
-	line "我輸慘了……"
+	text "うわぁぁ！"
+	line "ぼろまけ だ…"
 	done
 
 JugglerHortonAfterBattleText:
-	text "打贏我可別鬆懈…"
-	line "馬志士很強的。"
+	text "ゆだん するなよ…"
+	line "マチスは つよいぜ。"
 	done
 
 VermilionGymGuideText:
-	text "呦！未來的冠軍！"
+	text "未来のチャンピオン！"
 
-	para "你這次運氣真好！"
+	para "こんかいはラッキーだな"
 
-	para "馬志士非常謹慎，"
-	line "在道館裡設滿機關。"
+	para "マチスはようじんぶかく"
+	line "わなを しかけてる。"
 
-	para "不過嘿嘿，現在"
-	line "機關沒有啟動喔。"
+	para "でも へへっ、いまは"
+	line "うごいて ないぞ。"
 
-	para "你可以直接去找"
-	line "馬志士挑戰！"
+	para "そのまま マチスに"
+	line "いどめる ぞ！"
 	done
 
 VermilionGymGuideWinText:
-	text "呼！真是令人熱血"
-	line "沸騰的對戰啊！"
+	text "ふう！ あつい"
+	line "しょうぶ だったな！"
 
-	para "看得我都緊張了。"
+	para "ドキドキ したぜ。"
 	done
 
 VermilionGymTrashCanText:
-	text "沒有！裡面只有"
-	line "垃圾而已。"
+	text "ちがう！ ただの"
+	line "ゴミ だけだ。"
 	done
 
 VermilionGym_MapEvents:

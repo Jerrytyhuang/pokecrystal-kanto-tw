@@ -67,74 +67,74 @@ PewterCityFruitTree2:
 	fruittree FRUITTREE_PEWTER_CITY_2
 
 PewterCityCooltrainerFText:
-	text "你去過深灰道館"
-	line "了嗎？"
+	text "ニビジムにはもう"
+	line "いったのかい？"
 
-	para "館主擅長使用岩石"
-	line "屬性的寶可夢喔。"
+	para "リーダーはいわタイプの"
+	line "使い手だよ。"
 	done
 
 PewterCityBugCatcherText:
-	text "到了晚上，皮皮會"
-	line "在月見山出來玩。"
+	text "よるになるとピッピが"
+	line "おつきみ山であそぶんだ"
 
-	para "不過不是每天晚上"
-	line "都會出來喔。"
+	para "でもまいばん"
+	line "でるわけじゃないよ。"
 	done
 
 PewterCityGrampsText:
-	text "啊，你是從城都"
-	line "遠道而來的嗎？"
+	text "おお、ジョウトから"
+	line "とおくきたのかい？"
 
-	para "真是令人懷念啊。"
-	line "我年輕時也曾經去"
-	cont "城都修行呢。"
+	para "なつかしいなあ。"
+	line "わしもわかいころ"
+	cont "ジョウトへいったよ。"
 
-	para "你讓我想到年輕時"
-	line "的自己啊。"
+	para "わかいころのわしを"
+	line "おもいだすよ。"
 
-	para "來，這是我以前在"
-	line "城都找到的東西，"
-	cont "送給你吧。"
+	para "ほれ、むかしジョウトで"
+	line "みつけたものじゃ。"
+	cont "もっていきなさい。"
 	done
 
 PewterCityGrampsText_GotSilverWing:
-	text "前往未知的新地方，"
-	line "遇見各種新朋友……"
+	text "しらないまちへいって"
+	line "あたらしいともだちに"
 
-	para "就是旅行的樂趣啊。"
+	para "であうのがたびだね。"
 	done
 
 PewterCitySignText:
-	text "深灰市"
-	line "石頭般的灰色城市"
+	text "ニビシティ"
+	line "いしのように灰色のまち"
 	done
 
 PewterGymSignText:
-	text "深灰市 寶可夢道館"
-	line "館主：小剛"
+	text "ニビシティポケモンジム"
+	line "リーダー：タケシ"
 
-	para "意志如岩石般的"
-	line "寶可夢訓練家"
+	para "いしのようにかたい"
+	line "トレーナー"
 	done
 
 PewterMuseumSignText:
-	text "這裡貼著一張公告…"
+	text "お知らせがはってある…"
 
-	para "深灰科學博物館"
-	line "正在整修中，暫不"
-	cont "開放參觀……"
+	para "ニビかがくはくぶつかん"
+	line "ただいまこうじ中のため"
+	cont "おやすみです……"
 	done
 
 PewterCityMtMoonGiftShopSignText:
-	text "這裡貼著一張公告…"
+	text "お知らせがはってある…"
 
-	para "月見山紀念品店"
-	line "現正熱烈開幕中！"
+	para "おつきみやまみやげ店"
+	line "オープンしました！"
 	done
 
 PewterCityWelcomeSignText:
-	text "歡迎來到深灰市！"
+	text "ようこそニビシティへ！"
 	done
 
 PewterCity_MapEvents:

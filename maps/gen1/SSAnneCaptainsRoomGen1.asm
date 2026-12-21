@@ -38,52 +38,52 @@ SSAnneCaptainG1Book:
 	jumptext SSAnneCaptainG1BookText
 
 SSAnneCaptainG1TrashText:
-	text "噁！"
-	line "不該看的！"
+	text "うわ！"
+	line "みなければよかった！"
 	done
 
 SSAnneCaptainG1BookText:
-	text "《如何克服暈船》……"
-	line "船長正在讀這本書！"
+	text "「ふなよいなおし」……"
+	line "せんちょうがよんでる！"
 	done
 
 SSAnneCaptainG1SickText:
-	text "船長：嗚喔……"
-	line "好難受……"
-	cont "嘔……暈船了……"
-	para "<PLAYER>幫船長"
-	line "拍了拍背！"
-	para "拍拍……"
-	line "拍拍……"
+	text "せんちょう「うう……"
+	line "くるしい……"
+	cont "ぐえ……ふなよいだ……"
+	para "<PLAYER>はせんちょうの"
+	line "せなかをさすった！"
+	para "さすり……"
+	line "さすり……"
 	done
 
 SSAnneCaptainG1BetterText:
-	text "船長：呼！"
-	line "謝謝你！"
-	cont "我舒服多了！"
-	para "你想看看我的"
-	line "居合斬技巧嗎？"
-	para "要不是我身體不舒服"
+	text "せんちょう「ふう！"
+	line "ありがとう！"
+	cont "だいぶらくになったよ！"
+	para "ぼくのいあいぎりを"
+	line "みてみたいかい？"
+	para "げんきだったら"
 	line "，"
-	cont "就能表演給你看了……"
-	para "有了！"
-	line "這個給你吧！"
-	para "教給你的寶可夢，"
-	line "就能隨時看到居合斬"
-	cont "了！"
+	cont "みせてあげたんだが……"
+	para "そうだ！"
+	line "これをあげよう！"
+	para "ポケモンにおぼえさせば"
+	line "いつでもいあいぎりが"
+	cont "みられるよ！"
 	done
 
 SSAnneCaptainG1NotSickText:
-	text "船長：呼！"
-	para "既然我已經不暈船了"
+	text "せんちょう「ふう！"
+	para "ふなよいもなおったし"
 	line "，"
-	cont "看來也該出航了。"
+	cont "しゅっこうのじかんだ。"
 	done
 
 SSAnneCaptainG1NoRoomText:
-	text "哎呀！"
-	line "你的包包"
-	cont "放不下了！"
+	text "おっと！"
+	line "どうぐがいっぱいで"
+	cont "もてないみたいだぞ！"
 	done
 SSAnneCaptainsRoomGen1_MapEvents:
 	db 0, 0 ; filler

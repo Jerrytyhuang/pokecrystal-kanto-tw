@@ -46,37 +46,37 @@ CinnabarIslandG1StepDownMovement:
 
 
 CinnabarIslandG1GirlScriptText:
-	text "紅蓮道館的夏伯"
-	line "是個怪人，"
-	cont "在這裡住了"
-	cont "好幾十年了。"
+	text "グレンジムの カツラは"
+	line "かわりもので"
+	cont "ここに 何十年も"
+	cont "すんでいるんだよ。"
 	done
 
 CinnabarIslandG1GamblerScriptText:
-	text "科學家們在那棟"
-	line "燒毀的建築裡"
-	cont "做實驗。"
+	text "かがくしゃが もえた"
+	line "たてもので"
+	cont "実験を しているよ。"
 	done
 
 CinnabarIslandG1SignText:
-	text "紅蓮島"
-	line "燃燒著熱情的"
-	cont "火焰之鎮"
+	text "グレンタウン"
+	line "あつい じょうねつの"
+	cont "ほのおの まち"
 	done
 
 CinnabarIslandG1PokemonLabSignText:
-	text "寶可夢研究所"
+	text "ポケモンけんきゅうじょ"
 	done
 
 CinnabarIslandG1GymSignText:
-	text "紅蓮島寶可夢道館"
-	line "館主：夏伯"
-	para "火爆的"
-	line "猜謎大師！"
+	text "グレンタウン ジム"
+	line "リーダー カツラ"
+	para "あつい おとこの"
+	line "クイズマスター！"
 	done
 
 CinnabarIslandG1DoorLockedText:
-	text "門鎖上了……"
+	text "カギが かかっている…"
 	done
 CinnabarIslandGen1_MapEvents:
 	db 0, 0 ; filler

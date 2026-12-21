@@ -52,28 +52,28 @@ FuchsiaCityG1PokeCenterSign:
 	jumpstd PokecenterSignScript
 
 FuchsiaCityG1Youngster1ScriptText:
-	text "你玩過狩獵遊戲"
-	line "了嗎？有些寶可夢"
-	cont "只能在那裡抓到。"
+	text "サファリゲームやった？"
+	line "そこでしかでない"
+	cont "ポケモンも　いるよ。"
 	done
 
 FuchsiaCityG1GamblerScriptText:
-	text "狩獵地帶的入口"
-	line "前面有個動物園。"
-	para "後面就是抓寶可夢"
-	line "的狩獵遊戲。"
+	text "サファリゾーンの前に"
+	line "動物園があるんだ。"
+	para "そのうらでポケモンを"
+	line "つかまえる　ゲームさ。"
 	done
 
 FuchsiaCityG1ErikScriptText:
-	text "阿誠：沙拉"
-	line "在哪裡？我說好"
-	cont "要在這裡等她的。"
+	text "マコト：サラはどこだ？"
+	line "ここで　まつって"
+	cont "やくそく　したのにな。"
 	done
 
 FuchsiaCityG1Youngster2ScriptText:
-	text "那裡面的"
-	line "精靈球，"
-	cont "其實是寶可夢喔。"
+	text "あの　なかの"
+	line "モンスターボールは"
+	cont "実はポケモンなんだよ。"
 	done
 
 FuchsiaCityG1PokemonScriptText:
@@ -81,68 +81,68 @@ FuchsiaCityG1PokemonScriptText:
 	done
 
 FuchsiaCityG1SignText:
-	text "淺紅市"
-	line "看吧！"
-	cont "這就是熱情的粉紅！"
+	text "セキチクシティ"
+	line "みよ！"
+	cont "これが　ピンクいろ！"
 	done
 
 FuchsiaCityG1SafariGameSignText:
-	text "狩獵遊戲"
-	line "盡情捕捉寶可夢！"
+	text "サファリゲーム"
+	line "ポケモンとりほうだい！"
 	done
 
 FuchsiaCityG1WardensHomeSignText:
-	text "狩獵地帶"
-	line "園長的家"
+	text "サファリゾーン"
+	line "えんちょうの　いえ"
 	done
 
 FuchsiaCityG1SafariZoneSignText:
-	text "寶可夢的樂園"
-	line "狩獵地帶"
+	text "ポケモンの　らくえん"
+	line "サファリゾーン"
 	done
 
 FuchsiaCityG1GymSignText:
-	text "淺紅市寶可夢道館"
-	line "館主：阿桔"
-	para "劇毒的忍者大師！"
+	text "セキチクシティ　ジム"
+	line "リーダー：キョウ"
+	para "どくの忍者マスター！"
 	done
 
 FuchsiaCityG1ChanseySignText:
-	text "名稱：吉利蛋"
-	para "能不能抓到"
-	line "全憑運氣。"
+	text "なまえ：ラッキー"
+	para "つかまえられるかは"
+	line "うんしだいだ。"
 	done
 
 FuchsiaCityG1VoltorbSignText:
-	text "名稱：霹靂電球"
-	para "簡直就是"
-	line "精靈球的翻版。"
+	text "なまえ：ビリリダマ"
+	para "まるでモンスターボール"
+	line "そっくりだ。"
 	done
 
 FuchsiaCityG1KangaskhanSignText:
-	text "名稱：袋獸"
-	para "把孩子放在"
-	line "肚子的袋子裡"
-	cont "養育的母親"
-	cont "寶可夢。"
+	text "なまえ：ガルーラ"
+	para "おなかの　ふくろで"
+	line "こどもを　そだてる"
+	cont "おかあさん"
+	cont "ポケモン。"
 	done
 
 FuchsiaCityG1SlowpokeSignText:
-	text "名稱：呆呆獸"
-	para "友善又"
-	line "動作緩慢。"
+	text "なまえ：ヤドン"
+	para "のんびり　やさん"
+	line "やさしいぞ。"
 	done
 
 FuchsiaCityG1LaprasSignText:
-	text "名稱：拉普拉斯"
-	para "又稱為"
-	line "海之王者。"
+	text "なまえ：ラプラス"
+	para "うみの　おうじゃとも"
+	line "よばれている。"
 	done
 
 FuchsiaCityG1FossilSignText:
-	text "名稱：菊石獸"
-	para "用化石復活的"
-	line "寶可夢。"
+	text "なまえ：オムナイト"
+	para "かせきからふっかつした"
+	line "ポケモン。"
 	done
 FuchsiaCityGen1_MapEvents:
 	db 0, 0 ; filler

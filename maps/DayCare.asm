@@ -74,55 +74,55 @@ DayCareBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Text_GrampsLookingForYou:
-	text "老爺爺剛剛在找你喔"
+	text "おじいさんが"
 	line "。"
 	done
 
 Text_DayCareManTalksAboutEggTicket: ; unreferenced
-	text "我是培育屋的爺爺。"
-	para "滿金市新開了一個叫"
-	line "「交換處」的地方。"
-	para "我拿到了一張可以換"
-	line "「奇異蛋」的蛋券。"
-	para "不過我們自己就在開"
-	line "培育屋，用不到這張"
-	cont "券，就送給你吧！"
+	text "きみをさがしてたよ。"
+	para "育て屋のじいさんじゃ。"
+	line "コガネシティに「交換」"
+	para "の場所ができたんじゃ。"
+	line "「ふしぎなたまご」が"
+	para "もらえる券があるんじゃ"
+	line "わしらは育て屋じゃから"
+	cont "おまえさんにやるよ！"
 	done
 
 DayCareManText_GiveOddEgg:
-	text "我是培育屋的爺爺。"
-	para "你知道「蛋」嗎？"
-	para "我跟老伴一起照顧寶"
-	line "可夢的時候，意外發"
-	cont "現了一顆蛋！"
-	para "真是太神奇了對吧？"
-	para "怎麼樣，你要不要收"
-	line "下這顆蛋？"
-	para "那就決定了，這顆蛋"
-	line "就送給你！"
+	text "育て屋のじいさんじゃ。"
+	para "「タマゴ」知ってるか？"
+	para "ばあさんとポケモンの"
+	line "せわをしていたら"
+	cont "タマゴをみつけたんだ！"
+	para "ふしぎじゃろう？"
+	para "どうじゃ、このタマゴを"
+	line "うけとってみるか？"
+	para "よし、きまりじゃ！"
+	line "このタマゴをやるよ！"
 	done
 
 DayCareText_ComeAgain: ; unreferenced
-	text "歡迎再來喔。"
+	text "またきてくれよ。"
 	done
 
 DayCareText_GotOddEgg:
-	text "<PLAYER>拿到了奇異"
-	line "蛋！"
+	text "<PLAYER>はふしぎな"
+	line "タマゴをもらった！"
 	done
 
 DayCareText_DescribeOddEgg:
-	text "那是我之前幫別的訓"
-	line "練家照顧寶可夢時發"
-	cont "現的。"
-	para "不過那位訓練家不想"
-	line "要這顆蛋，所以我一"
-	cont "直留著。"
+	text "前に他のトレーナーの"
+	line "ポケモンを預かったとき"
+	cont "にみつけたんじゃ。"
+	para "でもそのトレーナーは"
+	line "いらないといったんで"
+	cont "もっていたんじゃよ。"
 	done
 
 DayCareText_PartyFull:
-	text "你已經帶不下更多寶"
-	line "可夢了。"
+	text "これいじょうポケモンを"
+	line "もてないようじゃな。"
 	done
 
 DayCare_MapEvents:

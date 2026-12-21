@@ -93,23 +93,23 @@ PlayersHousePCScript:
 	end
 
 PlayersRadioText1:
-	text "大木博士的寶可夢"
-	line "講座！"
-	cont "下次請繼續收聽！"
+	text "オーキドはかせの"
+	line "ポケモンこうざ！"
+	cont "じかいもおたのしみに！"
 	done
 
 PlayersRadioText2:
-	text "寶可夢頻道！"
+	text "ポケモンチャンネル！"
 	done
 
 PlayersRadioText3:
-	text "我是共同主持人"
-	line "ＤＪ胡桃！"
+	text "おあいては"
+	line "DJクルミでした！"
 	done
 
 PlayersRadioText4:
-	text "寶可夢！"
-	line "寶可夢頻道……"
+	text "ポケモン！"
+	line "ポケモンチャンネル……"
 	done
 
 PlayersHouse2F_MapEvents:

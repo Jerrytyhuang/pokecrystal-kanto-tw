@@ -26,21 +26,21 @@ CianwoodPhotoStudioFishingGuruScript:
 	end
 
 CianwoodPhotoStudioFishingGuruText_Question:
-	text "你帶著相當出色的"
-	line "寶可夢呢。"
+	text "いいポケモンを"
+	line "連れてるねえ。"
 
-	para "要不要拍張照片"
-	line "留作紀念呢？"
+	para "記念に写真を"
+	line "撮ってみないかい？"
 	done
 
 CianwoodPhotoStudioFishingGuruText_Yes:
-	text "好！露齒笑一個！"
+	text "よし！笑ってチーズ！"
 	done
 
 CianwoodPhotoStudioFishingGuruText_No:
-	text "哎呀，真可惜。"
-	line "我還以為這會是"
-	cont "很棒的回憶呢……"
+	text "あら、残念だわ。"
+	line "いい思い出になると"
+	cont "思ったんだけど……"
 	done
 
 CianwoodPhotoStudio_MapEvents:

@@ -79,51 +79,51 @@ KarensRoom_EnterMovement:
 	step_end
 
 KarenScript_KarenBeforeText:
-	text "我是四天王梨花。"
+	text "あたしはしてんのうの"
 
-	para "你就是<PLAYER>？"
-	line "真有意思。"
+	para "カリン。<PLAYER>ね？"
+	line "おもしろいこね。"
 
-	para "我最喜歡惡屬性"
-	line "的寶可夢了。"
+	para "あたしはあくタイプの"
+	line "ポケモンがすきなの。"
 
-	para "牠們那種狂野又"
-	line "強悍的樣子"
-	cont "非常迷人，"
-	cont "而且還非常強。"
+	para "やせいてきでタフな"
+	line "ところがステキだし"
+	cont "なによりつよいのよ。"
+	cont "……うふふ。"
 
-	para "你覺得你贏得了"
-	line "牠們嗎？"
-	cont "試著讓我開心吧。"
+	para "そのこたちに"
+	line "かてるかしら？"
+	cont "たのしませてよね。"
 
-	para "開始囉。"
+	para "はじめるわよ。"
 	done
 
 KarenScript_KarenBeatenText:
-	text "哎呀，真厲害呢。"
-	line "我喜歡你這樣的"
-	cont "訓練家。"
+	text "あら、すごいじゃない。"
+	line "そういうトレーナー"
+	cont "すきよ。"
 	done
 
 KarenScript_KarenDefeatText:
-	text "強的寶可夢。"
+	text "つよいポケモン。"
 
-	para "弱的寶可夢。"
+	para "よわいポケモン。"
 
-	para "那都只是人類"
-	line "自私的想法罷了。"
+	para "そんなのひとの"
+	line "かって。"
 
-	para "真正厲害的訓練家"
-	line "應該試著用自己"
-	cont "喜歡的寶可夢"
-	cont "去贏得勝利。"
+	para "ほんとうにつよい"
+	line "トレーナーなら"
+	cont "すきなポケモンで"
+	cont "かてるようにがんばる。"
 
-	para "我喜歡你的作風。"
-	line "你懂得什麼才是"
-	cont "最重要的。"
+	para "あたし、あなたの"
+	line "やりかたがすきよ。"
+	cont "だいじなことがわかる。"
 
-	para "去吧，冠軍"
-	line "正在等你呢。"
+	para "さあ、チャンピオンが"
+	line "まっているわ。"
 	done
 
 KarensRoom_MapEvents:

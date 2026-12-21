@@ -1,120 +1,120 @@
 TiffanyMonIsAdorableText:
-	text "我的@"
+	text "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "超可愛的，你不這"
-	cont "麼覺得嗎？"
+	line "とってもかわいいって"
+	cont "おもわない？"
 
-	para "我都抱著牠睡覺，"
-	line "又蓬鬆又溫暖喔！"
+	para "いっしょにねてるの。"
+	line "ふわふわあったかいの！"
 	done
 
 TiffanyDefeatedMonText:
-	text "對了，剛才我們碰"
-	line "到一隻野生的"
+	text "ねえねえ、さっき"
+	line "やせいの"
 	cont "@"
 	text_ram wStringBuffer4
 	text "……"
 
-	para "我的皮皮差點就要"
-	line "昏倒了！"
+	para "にピッピがやられそうに"
+	line "なったのよ！"
 
-	para "是不是太過分了？"
+	para "ひどくない？"
 
-	para "我最討厭那些討厭"
-	line "的@"
+	para "あのいやな"
+	line "@"
 	text_ram wStringBuffer4
-	text "了！"
+	text "だいきらい！"
 	done
 
 TiffanyLostAMonText:
-	text "對了，剛才我們碰"
-	line "到一隻野生的"
+	text "ねえねえ、さっき"
+	line "やせいの"
 	cont "@"
 	text_ram wStringBuffer4
 	text "……"
 
-	para "我的皮皮嚇壞了，"
-	line "所以我們就用最快"
-	cont "的速度逃跑了！"
+	para "にあってピッピが"
+	line "おびえたからいそいで"
+	cont "にげだしたのよ！"
 
-	para "我就是忍不住想好"
-	line "好保護我的皮皮嘛"
+	para "ピッピはちゃんと"
+	line "まもってあげたいの。"
 	cont "。"
 	done
 
 TiffanyBattleRematchText:
-	text "雖然可能會嚇到你"
-	line "，但要不要來對戰"
-	cont "呢？"
+	text "びっくりするかもだけど"
+	line "しょうぶしてみない？"
+	cont "どうかな？"
 
-	para "我會和皮皮在"
+	para "ピッピといっしょに"
 	line "@"
 	text_ram wStringBuffer5
-	text "等你。"
+	text "でまってる。"
 	done
 
 TiffanyItsAwfulText:
 	text_ram wStringBuffer4
 	text "！"
 
-	para "糟糕了，我的皮皮"
-	line "牠……"
+	para "たいへん！ピッピが"
+	line "もう……"
 
-	para "咦？是<PLAY_G>？"
+	para "えっ？<PLAY_G>なの？"
 
-	para "啊，抱歉！我太慌"
-	line "張了……我得掛了"
-	cont "！掰掰！"
+	para "あ、ごめんね！"
+	line "あわてちゃって……"
+	cont "またね！バイバイ！"
 	done
 
 TiffanyHangUpText:
-	text "掰掰！"
+	text "バイバイ！"
 	done
 
 TiffanyFoundItemText:
-	text "我在滿金百貨公司"
-	line "買了幾條粉紅緞帶"
-	cont "給我的皮皮。"
+	text "コガネひゃっかてんで"
+	line "ピンクのリボンを"
+	cont "かったんだ。"
 
-	para "不小心買太多了，"
-	line "送你一條吧！"
+	para "かいすぎちゃったから"
+	line "ひとつあげるね！"
 
-	para "來@"
+	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "找我拿喔。"
+	line "までとりにきてね。"
 	done
 
 TiffanyNoItemText:
-	text "我最喜歡幫我的皮"
-	line "皮打扮了！"
+	text "ピッピをおめかし"
+	line "するのがだいすき！"
 	done
 
 TiffanyAsleepText:
-	text "怎麼了嗎？沒辦法"
-	line "過來嗎？"
+	text "どうしたの？こられ"
+	line "ないのかな？"
 
-	para "皮皮累得睡著了，"
-	line "我不知道叫不叫得"
-	cont "醒牠……"
+	para "ピッピねちゃって"
+	line "おこせるかどうか"
+	cont "わからないの……"
 
-	para "請快點來"
+	para "はやくきてね"
 	line "@"
 	text_ram wStringBuffer5
-	text "吧！"
+	text "でね！"
 	done
 
 TiffanyHurryText:
-	text "怎麼了嗎？沒辦法"
-	line "過來嗎？"
+	text "どうしたの？こられ"
+	line "ないのかな？"
 
-	para "我想這個戴在你皮"
-	line "皮身上一定很適合"
+	para "あなたのピッピにも"
+	line "きっとにあうとおもう"
 	cont "。"
 
-	para "請快點來"
+	para "はやくきてね"
 	line "@"
 	text_ram wStringBuffer5
-	text "吧！"
+	text "でね！"
 	done

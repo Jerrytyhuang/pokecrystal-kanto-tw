@@ -126,65 +126,65 @@ MoomooScript:
 	end
 
 Route39BarnTwinMoomooIsSickText:
-	text "哞哞生病了……"
+	text "モーモーが病気なの…"
 
-	para "牠需要吃好多好多"
-	line "樹果才行。"
+	para "きのみをたくさん"
+	line "食べさせないと……"
 	done
 
 Route39BarnTwinWereFeedingMoomooText:
-	text "我們正在餵哞哞"
-	line "吃東西！"
+	text "モーモーにエサを"
+	line "あげているの！"
 	done
 
 MoomooWeakMooText:
-	text "大奶罐：……哞……"
+	text "ミルタンク:……モオ…"
 	done
 
 Route39BarnItsCryIsWeakText:
-	text "叫聲好虛弱……"
+	text "よわよわしい鳴き声だ"
 	done
 
 MoomooHappyMooText:
-	text "大奶罐：哞——！"
+	text "ミルタンク:モー！！"
 	done
 
 Route39BarnAskGiveBerryText:
-	text "要給大奶罐吃"
-	line "樹果嗎？"
+	text "ミルタンクにきのみを"
+	line "あげますか？"
 	done
 
 Route39BarnGaveBerryText:
-	text "<PLAYER>給了"
-	line "大奶罐一顆樹果。"
+	text "<PLAYER>はきのみ"
+	line "をあげた。"
 	done
 
 Route39BarnLittleHealthierText:
-	text "大奶罐變得稍微"
-	line "有精神一點了！"
+	text "ミルタンクは少し"
+	line "元気になった！"
 	done
 
 Route39BarnQuiteHealthyText:
-	text "大奶罐變得相當"
-	line "有精神了！"
+	text "ミルタンクはかなり"
+	line "元気になった！"
 	done
 
 Route39BarnTotallyHealthyText:
-	text "大奶罐變得完全"
-	line "健康有活力了！"
+	text "ミルタンクはすっかり"
+	line "元気になった！"
 	done
 
 Route39BarnNoBerriesText:
-	text "<PLAYER>身上"
-	line "沒有樹果……"
+	text "<PLAYER>はきのみ"
+	line "を持っていない……"
 	done
 
 Route39BarnRefusedBerryText:
-	text "<PLAYER>沒有"
-	line "給牠樹果。"
+	text "<PLAYER>はきのみ"
+	line "をあげなかった。"
 
-	para "大奶罐看起來"
-	line "好難過。"
+	para "ミルタンクは"
+	line "悲しそうだ。"
 	done
 
 Route39Barn_MapEvents:

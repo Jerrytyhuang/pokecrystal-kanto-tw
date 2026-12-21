@@ -186,51 +186,51 @@ StartMenu::
 	dw StartMenu_Pokegear, .PokegearString, .PokegearDesc
 	dw StartMenu_Quit,     .QuitString,     .QuitDesc
 
-.PokedexString:  db "圖鑑@"
-.PartyString:    db "寶可夢@"
-.PackString:     db "背包@"
+.PokedexString:  db "図鑑@"
+.PartyString:    db "ポケモン@"
+.PackString:     db "バッグ@"
 .StatusString:   db "<PLAYER>@"
-.SaveString:     db "紀錄@"
+.SaveString:     db "レポート@"
 .OptionString:   db "設定@"
-.ExitString:     db "關閉@"
-.PokegearString: db "寶可裝置@"
-.QuitString:     db "退出@"
+.ExitString:     db "とじる@"
+.PokegearString: db "ポケギア@"
+.QuitString:     db "やめる@"
 
 .PokedexDesc:
-	db   "寶可夢"
-	next "圖鑑@"
+	db   "ポケモン"
+	next "図鑑@"
 
 .PartyDesc:
-	db   "隊伍的"
-	next "狀態@"
+	db   "手持ちの"
+	next "状態@"
 
 .PackDesc:
-	db   "裝著各種"
-	next "道具@"
+	db   "いろんな道具"
+	next "が入っている@"
 
 .PokegearDesc:
-	db   "訓練家的"
-	next "重要裝置@"
+	db   "トレーナーの"
+	next "大切なギア@"
 
 .StatusDesc:
-	db   "查看自己"
-	next "的狀態@"
+	db   "自分の"
+	next "状態を見る@"
 
 .SaveDesc:
-	db   "把進度"
-	next "紀錄下來@"
+	db   "ここまでの"
+	next "記録を書く@"
 
 .OptionDesc:
-	db   "變更"
-	next "各種設定@"
+	db   "いろんな"
+	next "設定を変える@"
 
 .ExitDesc:
-	db   "關閉"
-	next "這個選單@"
+	db   "このメニュー"
+	next "をとじる@"
 
 .QuitDesc:
-	db   "退出並"
-	next "接受評分。@"
+	db   "やめて"
+	next "採点する。@"
 
 .OpenMenu:
 	ld a, [wMenuSelection]

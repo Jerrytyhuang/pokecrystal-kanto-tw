@@ -558,281 +558,281 @@ RocketBasePlayerLeavesElectrodesMovement3:
 	step_end
 
 RocketBaseExecutiveFHoldItText:
-	text "給我站住！"
+	text "とまれ！"
 	done
 
 RocketBaseBossFThrashText:
-	text "我們不能放任像你"
-	line "這種小鬼到處亂闖"
+	text "こんなこどもに"
+	line "うろつかれては"
 
-	para "這會損害火箭隊的"
-	line "尊嚴。"
+	para "ロケット団の"
+	line "プライドにかかわる。"
 
-	para "不管你有多強，"
-	line "都不可能同時打贏"
-	cont "我們兩個人。"
+	para "どんなにつよくても"
+	line "ふたりあいてでは"
+	cont "かてっこないぞ。"
 
-	para "抱歉啦，寶貝。"
-	line "準備好挨揍吧。"
+	para "わるいな、ぼうず。"
+	line "かくごしな！"
 	done
 
 RocketBaseLanceShareFunText:
-	text "喂！別這麼自私，"
-	line "好玩的也分我一份"
+	text "おい！ひとりじめするな"
+	line "おれにもたのしませろ！"
 	done
 
 RocketBaseBossDontMeddleText:
-	text "什麼？你居然還有"
-	line "同夥？"
+	text "なに？なかまが"
+	line "いたのか？"
 
-	para "你們的榮譽感去哪"
-	line "了？"
+	para "ほこりはないのか"
+	line "おまえたち？"
 
-	para "身為暫代坂木老大"
-	line "的臨時頭目，"
+	para "サカキさまのかわりに"
+	line "ひきいるものとして"
 
-	para "我要讓你知道招惹"
-	line "火箭隊的下場！"
+	para "ロケット団にてむかう"
+	line "こわさをみせてやる！"
 	done
 
 RocketBaseBossWinText:
-	text "嘖，你真的挺強的"
+	text "ちっ、つよいな。"
 
-	para "真是可惜。"
+	para "おしいことだ。"
 
-	para "如果你肯加入"
-	line "火箭隊的話，"
+	para "ロケット団にはいれば"
+	line "すぐに"
 
-	para "一定能當上幹部。"
+	para "かんぶになれたのにな。"
 	done
 
 RocketBaseBossRetreatText:
-	text "…這個據點算是"
-	line "完了…"
+	text "…このアジトは"
+	line "おしまいだ…"
 
-	para "不過沒關係。"
-	line "電波實驗已經大功"
-	cont "告成了。"
+	para "だがかまわん。"
+	line "でんぱのじっけんは"
+	cont "だいせいこうだ。"
 
-	para "這個據點之後會"
-	line "怎樣都無所謂。"
+	para "ここがどうなろうと"
+	line "しったことか。"
 
-	para "我們還有更龐大的"
-	line "計畫。"
+	para "もっとおおきな"
+	line "けいかくがある。"
 
-	para "你很快就會見識到"
-	line "火箭隊真正的力量"
+	para "すぐにおもいしるさ"
+	line "ロケット団のほんきを！"
 
-	para "趁現在好好享受"
-	line "吧…"
+	para "いまのうちに"
+	line "たのしんでおけ…"
 
-	para "呵呵呵呵…"
+	para "ふふふふ…"
 	done
 
 RocketBaseLancePostBattleText:
-	text "渡：搞定了。"
-	line "這裡的火箭隊都被"
-	cont "打敗了。"
+	text "ワタル：かたづいたな。"
+	line "ここのロケット団は"
+	cont "ぜんぶたおしたぞ。"
 
-	para "不過我有點擔心"
-	line "剛才對戰過的那個"
-	cont "年輕人…"
+	para "だがさっきの"
+	line "しょうねんが"
+	cont "すこしきがかりだ…"
 	done
 
 RocketBaseLancePowerOffText:
-	text "抱歉，<PLAY_G>。"
-	line "我看你表現得這麼"
+	text "すまない、<PLAY_G>。"
+	line "きみがつよかったから"
 
-	para "好，就先在後面"
-	line "觀戰了。"
+	para "うしろでみていた"
+	line "だけなんだ。"
 
-	para "現在只剩下關掉"
-	line "那個奇怪的電波了"
+	para "あとはへんなでんぱを"
+	line "とめるだけだな。"
 	done
 
 RockerBaseLanceElectrodeFaintText:
-	text "造成這一切問題的"
-	line "就是這台機器。"
+	text "げんいんは"
+	line "このきかいだ。"
 
-	para "可是上面找不到"
-	line "開關…"
+	para "しかしスイッチが"
+	line "みつからないな…"
 
-	para "沒辦法了。"
-	line "我們只好讓所有的"
-	cont "頑皮雷彈失去戰力"
+	para "しかたない。"
+	line "マルマインたちを"
+	cont "ぜんぶたおすしかない。"
 
-	para "這樣應該就能阻止"
-	line "這台機器繼續發送"
-	cont "奇怪的電波。"
+	para "そうすればでんぱも"
+	line "とまる"
+	cont "はずだ。"
 
-	para "這並不是寶可夢的"
-	line "錯，讓我覺得很"
-	cont "過意不去。"
+	para "ポケモンのせいじゃ"
+	line "ないから"
+	cont "つらいがな。"
 
-	para "<PLAY_G>，我們"
-	line "分頭行動吧。"
+	para "<PLAY_G>、てわけ"
+	line "してやろう。"
 	done
 
 RocketBaseLancesSideText:
-	text "渡：這邊交給我。"
+	text "ワタル：ここはまかせろ"
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "渡：那個奇怪的"
-	line "電波終於停止了。"
+	text "ワタル：やっとでんぱが"
+	line "とまったな。"
 
-	para "憤怒之湖應該也能"
-	line "恢復正常了。"
+	para "いかりのみずうみも"
+	line "もとにもどるはずだ。"
 
-	para "你是大英雄！"
-	line "請讓我代表所有的"
-	cont "寶可夢向你道謝。"
+	para "きみはえいゆうだ！"
+	line "すべてのポケモンから"
+	cont "れいをいわせてくれ。"
 
-	para "對了，這個你收下"
-	line "吧。"
+	para "そうだ、これを"
+	line "もっていってくれ。"
 
-	para "我在這裡撿到的，"
-	line "但我用不著。"
+	para "ここでひろったが"
+	line "わしにはいらない。"
 	done
 
 RocketBaseReceivedHM06Text: ; unreferenced
-	text "<PLAYER>收下了"
-	line "秘傳機器06。"
+	text "<PLAYER>は"
+	line "ひでん06をうけた。"
 	done
 
 RocketBaseLanceWhirlpoolText:
-	text "這是潮旋。"
-	line "讓寶可夢學會就能"
-	cont "渡過激流。"
+	text "うずしおだ。"
+	line "おぼえさせれば"
+	cont "うずもわたれるぞ。"
 
-	para "不過請記住。"
+	para "ただしおぼえておけ。"
 
-	para "必須先拿到卡吉道"
-	line "館的徽章，才能在"
-	cont "對戰外使用喔。"
+	para "チョウジジムのバッジが"
+	line "ないとそとでは"
+	cont "つかえないぞ。"
 	done
 
 RocketBaseLanceMonMasterText:
 	text "<PLAY_G>…"
 
-	para "成為寶可夢大師的"
-	line "旅程既漫長又艱辛"
+	para "マスターへのみちは"
+	line "ながくてけわしい。"
 
-	para "即使如此，你還是"
-	line "會繼續前進嗎？"
+	para "それでもきみは"
+	line "すすみ続けるのか？"
 
 	para "…"
 
-	para "我懂了。說得也是"
+	para "わかった。そうだな。"
 
-	para "如果你這麼容易"
-	line "放棄，當初就不會"
+	para "かんたんにあきらめる"
+	line "ならはじめから"
 
-	para "去追尋這個夢想了"
+	para "ゆめをおわないな。"
 
-	para "期待再次與你見面"
+	para "またあうひをまつぞ。"
 	done
 
 LanceHealsText1:
-	text "渡：你還好嗎？"
+	text "ワタル：大丈夫か？"
 
-	para "你的寶可夢都受傷"
-	line "而且累壞了。"
+	para "ポケモンが傷ついて"
+	line "つかれているな。"
 
-	para "來，用一點我帶的"
-	line "藥吧。"
+	para "ほれ、わしのくすりを"
+	line "つかってくれ。"
 	done
 
 LanceHealsText2:
-	text "渡：<PLAY_G>，"
-	line "為了寶可夢，我們"
-	cont "一起努力吧。"
+	text "ワタル：<PLAY_G>、"
+	line "ポケモンのために"
+	cont "いっしょにがんばろう。"
 	done
 
 GruntM17SeenText:
-	text "門打不開嗎？"
+	text "とびらがあかないか？"
 
-	para "那是當然的。"
-	line "這道門需要只有"
-	cont "火箭隊知道的密碼"
+	para "とうぜんだ。"
+	line "ロケット団しかしらない"
+	cont "パスワードが必要だ。"
 	done
 
 GruntM17BeatenText:
-	text "什麼？我輸了？"
+	text "なに？まけた？"
 	done
 
 GruntM17AfterBattleText:
-	text "哼，我只是個手下"
+	text "ふん、したっぱだし"
 
-	para "我不知道密碼。"
-	line "算你倒楣。"
+	para "パスワードはしらん。"
+	line "ざんねんだったな。"
 	done
 
 GruntM18SeenText:
-	text "喔，是小鬼啊？"
-	line "雖然我不太喜歡，"
+	text "なんだ、ガキか？"
+	line "すきじゃないが"
 
-	para "但還是得解決掉你"
+	para "かたづけるしかないな。"
 	done
 
 GruntM18BeatenText:
-	text "我就知道會輸…"
+	text "まけるとおもったよ…"
 	done
 
 GruntM18AfterBattleText:
-	text "我上次任務也是"
-	line "被一個小鬼打趴。"
+	text "まえのにんむでも"
+	line "ガキにやられたんだ。"
 
-	para "我們正在抓寶可夢"
-	line "的時候，"
+	para "ポケモンをつかまえて"
+	line "いたときに"
 
-	para "一個紅長髮、眼神"
-	line "很兇的小鬼把我"
-	cont "狠狠教訓了一頓…"
+	para "あかいかみでめのこわい"
+	line "ガキにおもいきり"
+	cont "やられたんだ…"
 	done
 
 GruntM19SeenText:
-	text "你這個討人厭的"
-	line "小蟲子！"
+	text "このじゃまな"
+	line "むしけらめ！"
 	done
 
 GruntM19BeatenText:
-	text "唔唔唔…"
+	text "ぐぐぐ…"
 	done
 
 GruntM19AfterBattleText:
-	text "哼，只有老大知道"
-	line "那道門的密碼。"
+	text "パスワードはボスしか"
+	line "しらないぞ。"
 
-	para "老大在哪？誰知道"
-	line "你自己去找吧。"
+	para "ボスのばしょ？しらん。"
+	line "じぶんでさがしな。"
 	done
 
 RocketBaseDoorNoPasswordText:
-	text "門關著…"
+	text "とびらはしまっている…"
 
-	para "需要密碼才能打開"
+	para "パスワードが必要だ。"
 	done
 
 RocketBaseDoorKnowPasswordText:
-	text "門關著…"
+	text "とびらはしまっている…"
 
-	para "<PLAYER>輸入了"
-	line "密碼。"
+	para "<PLAYER>はパスワードを"
+	line "いれた。"
 
-	para "門打開了！"
+	para "とびらがひらいた！"
 	done
 
 RocketBaseB2FTransmitterText:
-	text "這就是正在發送"
-	line "邪惡電波的機器。"
+	text "これがへんなでんぱを"
+	line "だしているきかいだ。"
 
-	para "它正全功率運作中"
+	para "全力でうごいてる！"
 	done
 
 RocketBaseB2FDeactivateTransmitterText:
-	text "電波發射器終於"
-	line "停止邪惡廣播了。"
+	text "やっとへんなでんぱが"
+	line "とまったぞ。"
 	done
 
 TeamRocketBaseB2F_MapEvents:

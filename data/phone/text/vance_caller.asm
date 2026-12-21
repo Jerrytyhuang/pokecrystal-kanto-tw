@@ -1,64 +1,64 @@
 VanceMonHasBecomeTougherText:
-	text "我的@"
+	text "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "變得更強壯了。"
+	line "もっとつよくなったぞ。"
 
-	para "我們已經順利起飛"
-	line "囉！"
+	para "うまくそらをとびはじ"
+	line "めたってわけだ！"
 	done
 
 VanceDefeatedMonText:
-	text "我們現在可以輕鬆"
-	line "打倒@"
+	text "いまならラクショーで"
+	line "たおせるぜ@"
 	text_ram wStringBuffer4
-	text "了！"
+	text "……えっ、きみもか？"
 
-	para "……咦？你也是嗎"
-	line "？那真是太棒了！"
+	para "それはすごいな！"
+	line "でもきいてくれよ、"
 	done
 
 VanceLostAMonText:
-	text "不過聽我說，剛才"
-	line "有隻野生的"
+	text "さっきやせいの"
+	line "をあとすこしのところで"
 	cont "@"
 	text_ram wStringBuffer4
-	text "差點"
-	cont "被我們抓到卻溜了"
+	text "にがしちゃったんだ。"
+	cont "そらをとぶで"
 	cont "。"
 
-	para "我真想用「飛翔」"
-	line "追上去……"
+	para "おっかけたかったぜ…"
+	line "オレはいま"
 	done
 
 VanceBattleRematchText:
-	text "我現在在"
+	text "はじめてあったばしょ、"
 	line "@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "就是我們初次見面"
-	line "的地方，記得吧？"
+	para "おぼえてるか？"
+	line "しょうぶしないか？"
 
-	para "要來對戰嗎？我在"
-	line "這裡等你。"
+	para "ここでまってるぞ。"
+	line "じゃあ、またな！"
 	done
 
 VanceHangUpText:
-	text "好，先掰掰囉！"
+	text "つぎのしょうぶを"
 	done
 
 VanceLookingForwardText:
-	text "我很期待我們的下"
-	line "一場對戰喔！"
+	text "つぎのしょうぶを"
+	line "たのしみにしてるぜ！"
 	done
 
 VanceHurryHurryText:
-	text "啊，<PLAY_G>！"
-	line "快點、快點！"
+	text "あ、<PLAY_G>！"
+	line "はやく、はやく！"
 
-	para "在@"
+	para "@"
 	text_ram wStringBuffer5
 	text "！"
-	line "快用飛翔過來吧！"
+	line "そらをとぶできてくれ！"
 	done

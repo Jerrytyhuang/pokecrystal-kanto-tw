@@ -28,22 +28,22 @@ Route2NuggetHouseBookshelf: ; unreferenced
 	jumpstd DifficultBookshelfScript
 
 Route2NuggetHouseFisherText:
-	text "嗨！真高興見到你！"
+	text "やあ！よくきたね！"
 
-	para "你是我很久以來"
-	line "遇到的第一位訪客。"
+	para "ひさしぶりにあった"
+	line "おきゃくさんだよ。"
 
-	para "我超開心的！"
-	line "讓我送你一份"
-	cont "小禮物吧。"
+	para "うれしいなあ！"
+	line "おくりものを"
+	cont "させてくれよ。"
 	done
 
 Route2NuggetHouseFisherText_GotNugget:
-	text "那是金珠。"
+	text "それはきんのたまだ。"
 
-	para "我給不了你什麼"
-	line "金玉良言，"
-	cont "就收下這個吧！"
+	para "りっぱなことばは"
+	line "あげられないけど"
+	cont "それをうけとってくれ！"
 	done
 
 Route2NuggetHouse_MapEvents:

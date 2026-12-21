@@ -40,34 +40,34 @@ RuinsOfAlphInnerChamberStatue:
 	jumptext RuinsOfAlphInnerChamberStatueText
 
 RuinsOfAlphStrangePresenceText:
-	text "這裡有股不可思議"
-	line "的氣息……"
+	text "なんだかふしぎな"
+	line "けはいがする……"
 	done
 
 RuinsOfAlphInnerChamberFisherText:
-	text "這房間好寬敞，"
-	line "可是什麼也沒有啊。"
+	text "ひろいへやだけど、"
+	line "なんにもないなあ。"
 	done
 
 RuinsOfAlphInnerChamberTeacherText:
-	text "這個地方散發著"
-	line "神秘的氛圍。"
+	text "しんぴてきなくうかん"
+	line "だよな。"
 
-	para "甚至有種超凡脫俗"
-	line "的感覺呢。"
+	para "よのなかとはちがう"
+	line "かんじがするぜ。"
 	done
 
 RuinsOfAlphInnerChamberGrampsText:
-	text "古代的建築物往往"
-	line "都是君王的陵墓。"
+	text "こだいのたてものは"
+	line "おうさまのおはかだった"
 
-	para "就像是金字塔"
-	line "那樣喔。"
+	para "ことがおおいんだよ。"
+	line "ピラミッドみたいにね。"
 	done
 
 RuinsOfAlphInnerChamberStatueText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "こだいポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphInnerChamber_MapEvents:

@@ -94,90 +94,90 @@ FarmhouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 FarmerMText_SickCow:
-	text "我家的大奶罐"
-	line "擠不出牛奶來了。"
+	text "うちのミルタンクが"
+	line "ミルクをださないんだ。"
 
-	para "咱們牧場的鮮奶"
-	line "可是很出名的，"
-	cont "大家都搶著喝呢。"
+	para "ここのミルクは"
+	line "すごくゆうめいで"
+	cont "みんなほしがるのにな。"
 
-	para "我想只要多餵牠吃"
-	line "樹果，應該就能"
-	cont "產出滿滿的鮮奶。"
+	para "きのみをたくさん"
+	line "あげればまたいっぱいの"
+	cont "ミルクをだすはずさ。"
 	done
 
 FarmerMText_BuyMilk:
-	text "要不要來一瓶"
-	line "哞哞鮮奶啊？"
+	text "モーモーミルクを"
+	line "いっぽんどうだい？"
 
-	para "這可是我最自豪的"
-	line "招牌鮮奶喔。"
+	para "わしじまんの"
+	line "かんばんミルクだよ。"
 
-	para "給寶可夢喝了就能"
-	line "回復ＨＰ！"
+	para "ポケモンにのませれば"
+	line "HPがかいふくする！"
 
-	para "一瓶只要"
-	line "¥{d:ROUTE39FARMHOUSE_MILK_PRICE}喔。"
+	para "いっぽんたったの"
+	line "¥{d:ROUTE39FARMHOUSE_MILK_PRICE}だよ。"
 	done
 
 FarmerMText_GotMilk:
-	text "來，給你！"
-	line "好好享用吧！"
+	text "はいよ！"
+	line "おいしくのんでね！"
 	done
 
 FarmerMText_NoMoney:
-	text "抱歉啦，"
-	line "錢不夠可不能賣喔！"
+	text "わるいが"
+	line "おかねがたりないぞ！"
 	done
 
 FarmerMText_NoRoom:
-	text "你的背包好像"
-	line "裝滿了呢。"
+	text "もちものが"
+	line "いっぱいみたいだね。"
 	done
 
 FarmerMText_NoSale:
-	text "不買嗎？"
-	line "歡迎下次再來喔！"
+	text "かわないのかい？"
+	line "またおいでよ！"
 	done
 
 FarmerMText_Milking:
-	text "我也該去擠牛奶"
-	line "囉。"
+	text "ミルクしぼりに"
+	line "いこうかな。"
 	done
 
 FarmerFText_InTrouble:
-	text "我們家的鮮奶連"
-	line "關都地區都有出貨。"
+	text "ここのミルクは"
+	line "カントーにもだしてる。"
 
-	para "要是大奶罐擠不出"
-	line "鮮奶，我們可就"
-	cont "傷腦筋了。"
+	para "ミルタンクがださないと"
+	line "こまってしまう"
+	cont "んだよなあ。"
 	done
 
 FarmerFText_HealedMiltank:
-	text "你治好了我們家的"
-	line "大奶罐呢！現在又"
-	cont "能擠出哞哞鮮奶了。"
+	text "ミルタンクをなおして"
+	line "くれたな！またミルクが"
+	cont "とれるようになったよ。"
 
-	para "這點心意就請你"
-	line "收下吧。"
+	para "おれいにこれを"
+	line "うけとっておくれ。"
 	done
 
 Text_ReceivedTM13: ; unreferenced
-	text "<PLAYER>得到了"
-	line "招式學習器13。"
+	text "<PLAYER>は"
+	line "わざマシン13をえた！"
 	done
 
 FarmerFText_SnoreSpeech:
-	text "這裡面裝的是"
-	line "打鼾喔。"
+	text "なかみは"
+	line "いびきだよ。"
 
-	para "那是在寶可夢睡著"
-	line "時才能使出的"
-	cont "稀有招式。"
+	para "ねむっているときに"
+	line "つかえるめずらしい"
+	cont "わざなんだ。"
 
-	para "好好想想該怎麼"
-	line "運用它吧。"
+	para "うまくいかして"
+	line "つかってみなよ。"
 	done
 
 Route39Farmhouse_MapEvents:

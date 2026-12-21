@@ -65,92 +65,92 @@ VermilionFanClubG1ReceptionistScript:
 
 
 VermilionFanClubG1ClefairyFanScriptText:
-	text "你不覺得我的皮皮"
-	line "尾巴很可愛嗎？"
+	text "ピッピの しっぽって"
+	line "かわいくない？"
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "我最愛我的小海獅了"
+	text "パウワウが だいすき！"
 	line "！"
-	para "抱牠的時候，牠會吱"
-	line "吱叫喔！"
+	para "だっこすると キュンと"
+	line "なくのよ！"
 	done
 
 VermilionFanClubG1ReceptionistScriptText:
-	text "我們的會長"
-	line "很愛談論寶可夢。"
+	text "会長は ポケモンの"
+	line "はなしが だいすきなの"
 	done
 
 VermilionFanClubG1IntroText:
-	text "我是寶可夢愛好者俱"
-	line "樂部的會長！"
-	para "我有超過100隻寶可"
-	line "夢，每一隻我都很愛"
+	text "わしが ポケモン好き"
+	line "クラブの 会長じゃ！"
+	para "100ぴき いじょう"
+	line "みんな だいすきじゃ！"
 	cont "！"
-	para "說到寶可夢，我可是"
-	line "很講究的！"
-	para "所以……"
-	para "你是來聽我炫耀寶可"
-	line "夢的嗎？"
+	para "ポケモンには とにかく"
+	line "うるさいんじゃよ！"
+	para "それで…"
+	para "わしの じまんの はなし"
+	line "ききたいのか？"
 	done
 
 VermilionFanClubG1StoryText:
-	text "很好！那你仔細聽著"
+	text "よし！ よくきけよ"
 	line "！"
-	para "我最喜歡的烈焰馬……"
-	para "牠……可愛……漂亮……聰"
-	line "明……"
-	cont "再加上……超棒的……"
-	para "你也這麼覺得吧？……"
-	line "喔對了……牠……"
-	cont "真是迷人……"
-	para "溫柔……"
-	line "我好愛牠！"
-	para "睡覺的時候……抱著牠"
+	para "わしの ギャロップは…"
+	para "かわいい… きれい…"
+	line "かしこい…"
+	cont "しかも… すごいんだ…"
+	para "そうおもうだろ？…"
+	line "いやあ… ほんと…"
+	cont "みりょくてき…"
+	para "やさしくて…"
+	line "だいすきじゃ！"
+	para "ねるとき だきしめると"
 	line "……"
-	cont "暖呼呼的……"
-	para "……哎呀！看看現在幾"
-	line "點了！"
-	cont "耽誤你太久了！"
-	para "謝謝你聽我說完！"
-	line "這個送給你！"
+	cont "あったかいんじゃ…"
+	para "…おっと！ もうこんな"
+	line "じかんか！"
+	cont "ながばなし だったな！"
+	para "聞いてくれて 感謝！"
+	line "これを あげよう！"
 	done
 
 VermilionFanClubG1VoucherText:
-	text "<PLAYER>得到了"
-	line "自行車兌換券！"
+	text "<PLAYER>は"
+	line "ひきかえけん 入手！"
 	done
 
 VermilionFanClubG1ExplainText:
-	text "拿它去換一輛自行車"
-	line "吧！"
-	para "別擔心，我的大嘴雀"
-	line "會用飛翔帶我到處去"
+	text "じてんしゃと こうかん"
+	line "しておいで！"
+	para "わしは オニドリルが"
+	line "そらをとんで くれる"
 	cont "！"
-	para "所以我用不著自行車"
+	para "じてんしゃは いらんよ"
 	line "！"
-	para "希望你喜歡騎車！"
+	para "たのしんで くれよ！"
 	done
 
 VermilionFanClubG1NoStoryText:
-	text "喔。"
-	para "等你想聽我說故事的"
-	line "時候再來吧！"
+	text "そうか。"
+	para "ききたくなったら"
+	line "また くるが よい！"
 	done
 
 VermilionFanClubG1FinalText:
-	text "你好啊，<PLAYER>！"
-	para "又來找我聊寶可夢嗎"
+	text "やあ <PLAYER>！"
+	para "また 話を聞きにきた？"
 	line "？"
-	para "不是？真可惜！"
+	para "ちがうのか！ ざんねん"
 	done
 
 VermilionFanClubG1ClefairyText:
-	text "皮皮：皮皮！"
+	text "ピッピ「ピッピ！"
 	done
 
 VermilionFanClubG1SeelText:
-	text "小海獅：啾嗚！"
+	text "パウワウ「キュウー！"
 	done
 VermilionFanClubEra1_MapEvents:
 	db 0, 0 ; filler

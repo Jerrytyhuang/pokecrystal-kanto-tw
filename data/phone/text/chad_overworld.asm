@@ -1,51 +1,51 @@
 ChadAskNumber1Text:
-	text "咦？那是寶可夢圖"
-	line "鑑嗎？你見過大木"
-	cont "博士了嗎？"
+	text "え？それって図鑑？"
+	line "オーキド博士に"
+	cont "会ったのかい？"
 
-	para "蛤？你見過他？"
-	line "那也太酷了吧！"
+	para "えっ！会ったの？"
+	line "すごいなあ！"
 
-	para "我的夢想是成為像"
-	line "大木博士一樣的寶"
-	cont "可夢研究學者。"
+	para "ぼくの夢は博士の"
+	line "ようなポケモン"
+	cont "研究者になること。"
 
-	para "請問可以給我你的"
-	line "電話號碼嗎？"
+	para "でんわばんごうを"
+	line "教えてくれる？"
 
-	para "我們一定要好好聊"
-	line "聊大木博士，一定"
-	cont "會非常開心的！"
+	para "オーキド博士の話"
+	line "たくさんできたら"
+	cont "うれしいな！"
 	done
 
 ChadAskNumber2Text:
-	text "請問可以給我你的"
-	line "電話號碼嗎？"
+	text "でんわばんごうを"
+	line "教えてくれる？"
 
-	para "我們一定要好好聊"
-	line "聊大木博士，一定"
-	cont "會非常開心的！"
+	para "オーキド博士の話"
+	line "たくさんできたら"
+	cont "うれしいな！"
 	done
 
 ChadNumberAcceptedText:
-	text "你平常一定都有聽"
-	line "「大木博士的寶可"
-	cont "夢講座」吧？"
+	text "ラジオの講座は"
+	line "いつも聞いてるん"
+	cont "だよね？"
 	done
 
 ChadNumberDeclinedText:
-	text "喔……真希望我也"
-	line "有機會見到大木博"
-	cont "士……"
+	text "ああ…ぼくも一度"
+	line "オーキド博士に"
+	cont "会いたいなあ……"
 	done
 
 ChadPhoneFullText:
-	text "你的電話簿已經完"
-	line "全滿了！"
+	text "でんわ帳がもう"
+	line "いっぱいだよ！"
 	done
 
 ChadRematchText:
-	text "我等你很久了！"
-	line "現在就開始對戰吧"
+	text "待ってたよ！"
+	line "さあ勝負しよう！"
 	cont "！"
 	done

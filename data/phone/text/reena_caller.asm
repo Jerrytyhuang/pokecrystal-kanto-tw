@@ -1,80 +1,80 @@
 ReenaMonsIsAPerfectMatchText:
-	text "聽我說，親愛的…"
+	text "きいてちょうだい…"
 
-	para "你還記得我的"
+	para "あたしの"
 	line "@"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "おぼえてる？"
 
-	para "對，沒錯，就是那"
-	line "隻迷人的"
+	para "そう、あの"
+	line "ステキな"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "你不覺得牠跟我簡"
-	line "直是天作之合嗎？"
+	para "あたしとおにあいだわ！"
+	line "いいとおもわない？"
 	done
 
 ReenaDefeatedMonText:
-	text "我遇過野生的"
+	text "やせいの"
 	line "@"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "あったことある？"
 
-	para "這還用問嗎？"
+	para "きくまでもないわ！"
 
 	para "@"
 	text_ram wStringBuffer4
-	text "我都"
-	line "打敗過不知道幾次"
-	cont "了！"
+	text "なんど"
+	line "たおしたことか"
+	cont "わからないわよ！"
 	done
 
 ReenaLostAMonText:
-	text "我有收服野生寶可"
-	line "夢失敗過嗎？"
+	text "やせいのポケモンを"
+	line "にがしたことある？"
 
-	para "這還用問嗎？"
+	para "きくまでもないわ！"
 
-	para "我絕對不可能抓不"
-	line "到野生的"
+	para "つかまえられない"
+	line "なんてありえない…"
 	cont "@"
 	text_ram wStringBuffer4
 	text "……"
-	cont "啊！當我沒說！"
+	cont "あ、いまのはなしよ！"
 	done
 
 ReenaBattleRematchText:
-	text "我們來對戰吧！"
+	text "しょうぶしてあげるわ！"
 
-	para "地點就定在"
+	para "ばしょは"
 	line "@"
 	text_ram wStringBuffer5
 	text "！"
 
-	para "別讓我久等！懂嗎"
+	para "またせないでよ！"
 	line "？"
 	done
 
 ReenaHangUpText:
-	text "行了，你可以退下"
-	line "了。"
+	text "もうさがって"
+	line "いいわよ。"
 	done
 
 ReenaForwardText:
-	text "別以為偶然贏了我"
-	line "一次就得意忘形…"
+	text "たまたま1かいかった"
+	line "くらいでうかれるな…"
 
-	para "那只是僥倖罷了！"
+	para "ただのまぐれよ！"
 	done
 
 ReenaHurryText:
-	text "你在磨蹭什麼呀？"
+	text "なにグズグズしてるの？"
 
-	para "我不是說了地點在"
+	para "ばしょは"
 	line "@"
 	text_ram wStringBuffer5
-	text "嗎！"
-	cont "別想臨陣脫逃喔！"
+	text "よ！"
+	cont "にげるきじゃないでしょ"
 	done

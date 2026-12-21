@@ -35,33 +35,33 @@ VermilionPokecenter1FBugCatcherScript:
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 
 VermilionPokecenter1FFishingGuruText:
-	text "地鼠洞穴前面躺著"
-	line "一隻睡著的寶可夢。"
+	text "ディグダの穴の前で"
+	line "ポケモンが寝てるよ。"
 
-	para "雖是收服的好機會，"
-	line "但要怎麼叫醒牠呢？"
+	para "捕まえるチャンスだが"
+	line "どうやって起こそう？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
-	text "以前地鼠洞穴前面"
-	line "有隻睡著的寶可夢。"
+	text "前ディグダの穴の前に"
+	line "寝てるポケモンがいた"
 
-	para "不過牠好像已經"
-	line "不見了。"
+	para "もういなくなった"
+	line "みたいだね。"
 	done
 
 VermilionPokecenter1FSailorText:
-	text "高速船是個遇見各地"
-	line "訓練家、互相對戰的"
-	cont "好地方喔。"
+	text "高速船はいろんな"
+	line "トレーナーと戦える"
+	cont "いい場所だよ。"
 	done
 
 VermilionPokecenter1FBugCatcherText:
-	text "喔？你身上有幾枚"
-	line "我從沒見過的徽章。"
+	text "おっ、見たことない"
+	line "バッジを持ってるね。"
 
-	para "啊，我懂了！"
-	line "是在城都拿到的吧。"
+	para "ああ、なるほど！"
+	line "ジョウトのバッジだね"
 	done
 
 VermilionPokecenter1F_MapEvents:

@@ -107,147 +107,147 @@ Route24G1TM45:
 
 
 TrainerRoute24G1Bridge1SeenText:
-	text "這裡是金色大橋！只"
-	line "要打贏我們5個訓練"
-	cont "家，就能贏得超棒的"
-	cont "獎品！"
-	para "你覺得你有這個本事"
-	line "嗎？"
+	text "ここはおおきな橋だ！"
+	line "ぼくたち５にんにかてば"
+	cont "すごいしょうひんを"
+	cont "あげるぜ！"
+	para "じしんはあるか？"
+	line "おお！すごいな！"
 	done
 
 TrainerRoute24G1Bridge1BeatenText:
-	text "哇！真厲害！"
+	text "全力をだしたから"
 	done
 
 TrainerRoute24G1Bridge1AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "くいはないよ！"
+	line "ぼくが２ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge2SeenText:
-	text "我是第2個！現在開"
-	line "始認真了！"
+	text "ほんきでいくぞ！"
+	line "まけるなんて？"
 	done
 
 TrainerRoute24G1Bridge2BeatenText:
-	text "我怎麼會輸？"
+	text "全力をだしたから"
 	done
 
 TrainerRoute24G1Bridge2AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "くいはないよ！"
+	line "３ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge3SeenText:
-	text "我是第3個！我可沒"
-	line "那麼好對付！"
+	text "かんたんにはまけんぞ！"
+	line "いてて！やられた！"
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
-	text "好痛！被打扁了！"
+	text "全力をだしたから"
 	done
 
 TrainerRoute24G1Bridge3AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "くいはないよ！"
+	line "４ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge4SeenText:
-	text "我是第4個！累了嗎"
+	text "つかれたか？"
 	line "？"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:
-	text "我也輸了！"
+	text "ぼくもまけた！"
 	done
 
 TrainerRoute24G1Bridge4AfterText:
-	text "我已經盡力了，所以"
-	line "沒有遺憾！"
+	text "全力をだしたから"
+	line "くいはないよ！"
 	done
 
 TrainerRoute24G1Bridge5SeenText:
-	text "好！我是第5個！我"
-	line "要把你踩扁！"
+	text "よし！５ばんめだ！"
+	line "たたきのめしてやる！"
 	done
 
 TrainerRoute24G1Bridge5BeatenText:
-	text "哇！太強了！"
+	text "うわ！つよすぎる！"
 	done
 
 TrainerRoute24G1Bridge5AfterText:
-	text "我已經盡力了，沒有"
-	line "遺憾！"
+	text "全力をだしたから"
+	line "くいはないよ！"
 	done
 
 TrainerRoute24G1GrassSeenText:
-	text "我在草叢裡看到你的"
-	line "表現了！"
+	text "くさむらから"
+	line "みてたぞ！"
 	done
 
 TrainerRoute24G1GrassBeatenText:
-	text "果然不行！"
+	text "やっぱりだめだ！"
 	done
 
 TrainerRoute24G1GrassAfterText:
-	text "我躲起來是因為橋上"
-	line "的人好可怕！"
+	text "橋のひとたちが"
+	line "こわくてかくれてたんだ"
 	done
 
 Route24G1ContestText:
-	text "恭喜你！你打贏了我"
-	line "們5個比賽訓練家！"
-	para "你贏得了超棒的獎品"
+	text "おめでとう！５にんの"
+	line "トレーナーにかちぬいた"
+	para "すごいしょうひんをやる"
 	line "！"
 	done
 
 Route24G1JoinRocketText:
-	text "對了，你想不想加入"
-	line "火箭隊？"
-	para "我們是利用寶可夢做"
-	line "壞事的集團！"
-	para "想加入嗎？"
-	para "你確定？"
-	para "來嘛，加入我們！"
-	para "我叫你加入啦！"
-	para "好吧，看來得說服你"
-	line "一下！"
-	para "我會開出讓你無法拒"
-	line "絕的條件！"
+	text "ところでロケットだんに"
+	line "はいらないか？"
+	para "ポケモンでわるいことを"
+	line "するしゅうだんだ！"
+	para "はいらないか？"
+	para "ほんとうにいいのか？"
+	para "さあ、はいれよ！"
+	para "はいれっていってるだろ"
+	para "そうか、ならちょっと"
+	line "せっとくするしかないな"
+	para "ことわれないじょうけん"
+	line "だぞ！"
 	done
 
 Route24G1RocketBeatenText:
-	text "啊啊！你真厲害！"
+	text "ああっ！つよいな！"
 	prompt
 
 Route24G1RocketAfterText:
-	text "以你的實力，在火箭"
-	line "隊一定能當上大幹部"
+	text "きみのじつりょくなら"
+	line "かんぶになれるぞ！"
 	cont "！"
 	done
 
 Route24G1DamianOfferText:
-	text "我不太會養寶可夢。"
-	para "我想要放生我的小火"
-	line "龍，因為我沒能好好"
-	cont "照顧牠……"
-	para "如果你答應會好好照"
-	line "顧牠，牠就是你的了"
+	text "そだてるのがへたなんだ"
+	para "ちゃんとせわができず"
+	line "ヒトカゲをにがそうと"
+	cont "おもってるんだ……"
+	para "だいじにそだてて"
+	line "くれるならあげるよ。"
 	cont "。"
 	done
 
 Route24G1DamianTakeCareText:
-	text "請好好照顧我的小火"
-	line "龍！"
+	text "ヒトカゲをよろしく"
+	line "たのむよ！"
 	done
 
 Route24G1DamianReleaseText:
-	text "喔……那我只好放生牠"
-	line "了。"
+	text "そうか…にがすしか"
+	line "ないな。"
 	done
 
 Route24G1DamianHowsItText:
-	text "小火龍還好嗎？"
+	text "ヒトカゲはげんきかい？"
 	done
 Route24Gen1_MapEvents:
 	db 0, 0 ; filler

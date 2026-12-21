@@ -231,182 +231,182 @@ VermilionGymG1GuideScript:
 
 
 TrainerGentlemanVermilionGymG1SeenText:
-	text "我在軍中服役的時候"
+	text "ぐんたいにいたころ"
 	line "，"
-	cont "馬志士是我嚴格的長"
-	cont "官！"
+	cont "マチスはきびしい"
+	cont "じょうしだった！"
 	done
 
 TrainerGentlemanVermilionGymG1BeatenText:
-	text "停！"
-	line "你很強嘛！"
+	text "とまれ！"
+	line "つよいじゃないか！"
 	done
 
 TrainerGentlemanVermilionGymG1AfterText:
-	text "門打不開？"
-	para "馬志士一向都很謹慎"
+	text "ドアがあかないって？"
+	para "マチスは用心ぶかいから"
 	line "！"
 	done
 
 TrainerGuitaristVermilionGymG1SeenText:
-	text "我雖然是輕量級，"
-	line "但我很擅長用電！"
+	text "おれはかるいけど"
+	line "でんきはとくいさ！"
 	done
 
 TrainerGuitaristVermilionGymG1BeatenText:
-	text "被電焦了！"
+	text "しびれたー！"
 	done
 
 TrainerGuitaristVermilionGymG1AfterText:
-	text "好啦，我說！"
-	para "馬志士說他把門的開"
-	line "關"
-	cont "藏在某個東西裡面！"
+	text "わかった、はなすよ！"
+	para "マチスはドアのスイッチ"
+	line "をなにかのなかに"
+	cont "かくしたらしいぞ！"
 	done
 
 TrainerSailorVermilionGymG1SeenText:
-	text "這裡可不是小孩子"
-	line "該來的地方！"
+	text "ここはこどもの"
+	line "くるところじゃないぞ！"
 	done
 
 TrainerSailorVermilionGymG1BeatenText:
-	text "哇！"
-	line "嚇了我一跳！"
+	text "うわっ！"
+	line "おどろいたぞ！"
 	done
 
 TrainerSailorVermilionGymG1AfterText:
-	text "馬志士設了兩道鎖！"
-	line "給你個提示吧！"
-	para "打開第1道鎖後，第"
-	line "2道鎖"
-	cont "就在它的旁邊！"
+	text "マチスは２じゅうロック"
+	line "をかけた！ヒントだぞ！"
+	para "１つめのスイッチの"
+	line "すぐとなりに"
+	cont "２つめがあるぞ！"
 	done
 
 VermilionGymG1TrashText:
-	text "不行！裡面只有垃圾"
+	text "ちがう！ゴミだけだ。"
 	line "！"
 	done
 
 VermilionGymG1Lock1Text:
-	text "咦！垃圾桶底下"
-	line "有個開關！"
-	para "按下去吧！"
-	para "第1道電子鎖打開了"
+	text "あっ！ゴミバコのしたに"
+	line "スイッチがある！"
+	para "おしてみよう！"
+	para "１つめのロックがあいた"
 	line "！"
 	done
 
 VermilionGymG1Lock2Text:
-	text "垃圾桶底下"
-	line "還有一個開關！"
-	para "按下去吧！"
-	para "第2道電子鎖打開了"
+	text "ゴミバコのしたに"
+	line "もう１つスイッチがある"
+	para "おしてみよう！"
+	para "２つめのロックがあいた"
 	line "！"
-	para "機關門打開了！"
+	para "とびらがひらいた！"
 	done
 
 VermilionGymG1FailText:
-	text "不行！裡面只有垃圾"
+	text "ちがう！ゴミだけだ。"
 	line "！"
-	para "咦？電子鎖"
-	line "重新鎖上了！"
+	para "あれ？でんしロックが"
+	line "またかかってしまった！"
 	done
 
 VermilionGymG1SurgeIntroText:
-	text "立正！歡迎來到"
-	line "枯葉市道館！"
-	para "看看這是誰，"
-	line "一個小不點挑戰者！"
-	para "哈哈哈！憑你那點"
-	line "微不足道的力量，"
-	cont "膽子倒是不小嘛！"
-	para "寶可夢對戰就是戰爭"
+	text "きをつけ！クチバジムへ"
+	line "ようこそ！"
+	para "なんだこいつは、"
+	line "ちびっこチャレンジャー"
+	para "はっはっは！その"
+	line "ちっぽけなちからで"
+	cont "よくいどんできたな！"
+	para "ポケモンしょうぶは"
 	line "！"
-	cont "讓我教教你，老百姓"
+	cont "せんそうだ！みせてやる"
 	cont "！"
-	para "我要把你電到投降！"
+	para "しびれてこうさんしろ！"
 	done
 
 VermilionGymG1SurgeWinText:
-	text "哇！"
-	para "你是真材實料的，"
-	line "小鬼！"
-	para "好吧，"
-	line "橘色徽章就給你了！"
+	text "おおっ！"
+	para "きみはほんものだ、"
+	line "ぼうず！"
+	para "よし、"
+	line "オレンジバッジをやろう"
 	prompt
 
 VermilionGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "橘色徽章！"
+	text "<PLAYER>は"
+	line "オレンジバッジをえた！"
 	done
 
 VermilionGymG1BadgeInfoText:
-	text "有了橘色徽章，"
-	line "寶可夢的速度會提升"
+	text "オレンジバッジがあると"
+	line "すばやさがあがるぞ！"
 	cont "！"
-	para "而且你的寶可夢隨時"
-	line "都能"
-	cont "使用飛翔了，小鬼！"
-	para "你很特別，小鬼！"
-	line "這個拿去！"
+	para "さらにいつでも"
+	line "そらをとぶが"
+	cont "つかえるようになるぞ！"
+	para "とくべつなぼうずだ！"
+	line "これをもっていけ！"
 	done
 
 VermilionGymG1TMExplanationText:
-	text "學習器２４是龍息！"
-	para "給點小建議，小鬼！"
-	para "電雖然很強大，"
-	line "但對地面屬性寶可夢"
-	cont "完全沒用！"
+	text "マシン２４はりゅうの息"
+	para "アドバイスをやろう！"
+	para "でんきはつよいが"
+	line "じめんタイプには"
+	cont "まったくきかないぞ！"
 	done
 
 VermilionGymG1NoRoomText:
-	text "喂，小鬼，"
-	line "把你的包包整理一下"
+	text "おいぼうず、"
+	line "どうぐをせいりしてこい"
 	cont "！"
 	done
 
 VermilionGymG1RematchAskText:
-	text "喲，小鬼！"
-	para "我的部隊也練得更強"
-	line "了。"
-	para "要再打一場嗎？"
+	text "よう、ぼうず！"
+	para "ぼくのぶたいも"
+	line "つよくなったぞ。"
+	para "またしょうぶするか？"
 	done
 
 VermilionGymG1RematchAcceptText:
-	text "很好！準備被電吧！"
+	text "よし！しびれろよ！"
 	done
 
 VermilionGymG1RematchWinText:
-	text "你果然是真材實料！"
+	text "やっぱりほんものだな！"
 	prompt
 
 VermilionGymG1RematchAfterText:
-	text "打得好，小鬼！"
-	line "隨時再來！"
+	text "いいしょうぶだった！"
+	line "いつでもまたこいよ！"
 	done
 
 VermilionGymG1RematchDeclineText:
-	text "準備好了再來吧，小"
-	line "鬼！"
+	text "じゅんびできたらこいよ"
+	line "ぼうず！"
 	done
 
 VermilionGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "馬志士有個綽號，"
-	line "大家都叫他"
-	cont "閃電美國人！"
-	para "他是電屬性寶可夢的"
-	line "高手！"
-	para "鳥和水屬性寶可夢"
-	line "都很危險！"
-	cont "也要小心麻痺！"
-	para "馬志士非常謹慎！"
-	para "你得先解開機關"
-	line "才能見到他！"
+	text "よう！みらいの王者！"
+	para "マチスのあだなは"
+	line "いなずまの"
+	cont "アメリカンだぞ！"
+	para "でんきポケモンの"
+	line "エキスパートだ！"
+	para "とりやみずタイプは"
+	line "あぶないぞ！"
+	cont "まひにもきをつけろ！"
+	para "マチスは用心ぶかい！"
+	para "しかけをといて"
+	line "あいにいけよ！"
 	done
 
 VermilionGymG1GuideWonText:
-	text "呼！剛才那場對戰"
-	line "真是電力十足！"
+	text "ふう！さっきのしょうぶ"
+	line "ビリビリきたぜ！"
 	done
 VermilionGymGen1_MapEvents:
 	db 0, 0 ; filler

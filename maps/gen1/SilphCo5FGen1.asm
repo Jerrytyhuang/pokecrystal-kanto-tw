@@ -124,118 +124,118 @@ SilphCo5FG1Door3Script:
 
 
 TrainerSilphCo5FG1ASeenText:
-	text "聽說有個小孩"
-	line "在這裡"
-	cont "到處亂晃。"
+	text "こどもがここを"
+	line "うろついていると"
+	cont "きいたぞ。"
 	done
 
 TrainerSilphCo5FG1ABeatenText:
-	text "轟！"
+	text "ドカーン！"
 	done
 
 TrainerSilphCo5FG1AAfterText:
-	text "跟火箭隊作對"
-	line "可不是"
-	cont "聰明的事！"
+	text "ロケットだんにさからう"
+	line "なんてかしこくないな！"
+	cont "このフロアでは"
 	done
 
 TrainerSilphCo5FG1BSeenText:
-	text "我們在這層樓"
-	line "研究精靈球"
-	cont "的技術！"
+	text "モンスターボールを"
+	line "けんきゅうしているぞ！"
+	cont "くそっ！"
 	done
 
 TrainerSilphCo5FG1BBeatenText:
-	text "可惡！"
-	line "氣死我了！"
+	text "むかつくな！"
+	line "どんなポケモンも"
 	done
 
 TrainerSilphCo5FG1BAfterText:
-	text "我們在研發"
-	line "什麼都抓得到的"
-	cont "終極精靈球！"
+	text "つかまるさいきょうの"
+	line "ボールを開発中だ！"
+	cont "なに？ここに"
 	done
 
 TrainerSilphCo5FG1CSeenText:
-	text "什麼？這裡"
-	line "不該有"
-	cont "小孩子啊！"
+	text "こどもがいるはず"
+	line "ないんだぞ！"
+	cont "なんて"
 	done
 
 TrainerSilphCo5FG1CBeatenText:
-	text "哎呀"
-	line "天啊！"
+	text "ことだ！"
+	line "まだ５かいだぞ。"
 	done
 
 TrainerSilphCo5FG1CAfterText:
-	text "你才到５樓。"
-	line "離老大那裡"
-	cont "還遠得很！"
+	text "ボスのところまでは"
+	line "まだまだとおいぞ！"
+	cont "ロケットだんに"
 	done
 
 TrainerSilphCo5FG1DSeenText:
-	text "對火箭隊"
-	line "放尊重點！"
+	text "けいいをはらえ！"
+	line "ゴホッ……"
 	done
 
 TrainerSilphCo5FG1DBeatenText:
-	text "咳咳……"
-	line "咳咳……"
+	text "ゴホッ……"
+	line "そういえば。"
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "說到這個。"
-	para "瓦斯彈會進化成"
-	line "雙彈瓦斯！"
+	text "ドガースはしんかすると"
+	para "マタドガスになるぞ！"
+	line "ポケモンレポートだ！"
 	done
 
 SilphCo5FG1PokemonReport1ScriptText:
-	text "這是寶可夢"
-	line "報告！"
-	para "寶可夢研究所"
-	line "製造出了第一隻"
-	cont "虛擬實境寶可夢，"
-	cont "多邊獸。"
+	text "ポケモン"
+	line "レポートだ！"
+	para "ポケモンけんきゅうじょ"
+	line "がつくりだした最初の"
+	cont "バーチャルポケモン"
+	cont "それがポリゴンだ。"
 	done
 
 SilphCo5FG1PokemonReport2ScriptText:
-	text "這是寶可夢"
-	line "報告！"
-	para "已經確認了"
-	line "超過１６０種"
-	cont "寶可夢的招式。"
+	text "ポケモン"
+	line "レポートだ！"
+	para "１６０しゅいじょう"
+	line "のワザがこれまでに"
+	cont "かくにんされている。"
 	done
 
 SilphCo5FG1PokemonReport3ScriptText:
-	text "這是寶可夢"
-	line "報告！"
-	para "有４種寶可夢"
-	line "只有透過連接線"
-	cont "交換才會進化。"
+	text "ポケモン"
+	line "レポートだ！"
+	para "４しゅのポケモンは"
+	line "つうしんこうかんでしか"
+	cont "しんかしない。"
 	done
 
 SilphCo5FG1SilphWorkerMScriptText:
-	text "火箭隊因為"
-	line "有入侵者"
-	cont "鬧得天翻地覆。"
-	cont "就是你吧？"
+	text "しんにゅうしゃのせいで"
+	line "ロケットだんが"
+	cont "おおさわぎだ。"
+	cont "きみのことかい？"
 	done
 
 SilphCo5FG1SilphWorkerMScriptAfterText:
-	text "火箭隊逃走了！"
-	line "你是我們的"
-	cont "英雄！謝謝你！"
+	text "ロケットだんがにげた！"
+	line "きみはぼくらの"
+	cont "ヒーローだ！ありがとう"
 	done
 
 SilphCo5FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ピンポーン！"
+	para "カードキーで"
+	line "ドアがあいた！"
 	done
 
 SilphCo5FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "くそっ！"
+	line "カードキーがいる！"
 	done
 SilphCo5FGen1_MapEvents:
 	db 0, 0 ; filler

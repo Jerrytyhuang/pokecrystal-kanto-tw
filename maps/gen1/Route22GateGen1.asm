@@ -44,19 +44,19 @@ Route22GateG1PushBackMovement:
 
 
 Route22GateG1NoBadgeText:
-	text "只有真正有實力的"
-	line "訓練家才能"
-	cont "從這裡通過。"
-	para "你還沒有"
-	line "灰色徽章！"
-	para "規定就是規定，"
-	line "我不能讓你過去。"
+	text "本当の実力を持つ"
+	line "トレーナーだけが"
+	cont "ここを通れるのだ。"
+	para "まだグレーバッジを"
+	line "持っておらぬな！"
+	para "決まりは決まりだ"
+	line "通すわけにはいかぬ。"
 	done
 
 Route22GateG1GoAheadText:
-	text "喔！"
-	line "那是灰色徽章！"
-	cont "請直接過去吧！"
+	text "おおっ！"
+	line "グレーバッジだな！"
+	cont "さあ通ってよし！"
 	done
 Route22GateGen1_MapEvents:
 	db 0, 0 ; filler

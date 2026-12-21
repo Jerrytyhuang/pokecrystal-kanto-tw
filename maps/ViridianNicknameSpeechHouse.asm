@@ -33,26 +33,26 @@ Rattey:
 	end
 
 ViridianNicknameSpeechHousePokefanMText:
-	text "你會花很多心思"
-	line "幫寶可夢取名字嗎？"
+	text "ポケモンになまえを"
+	line "つけるのすきかい？"
 
-	para "取個好聽的綽號，"
-	line "和別人交換寶可夢"
-	cont "時會更有趣喔。"
+	para "いいニックネームなら"
+	line "こうかんするときも"
+	cont "たのしいぞ。"
 	done
 
 ViridianNicknameSpeechHouseLassText:
-	text "牠們是烈烈，"
-	line "一隻烈雀，還有"
-	cont "拉拉，一隻小拉達。"
+	text "オニドリルのオニと"
+	line "コラッタのラッタが"
+	cont "ここにいるよ。"
 	done
 
 SpearyText:
-	text "烈烈：啾啾啾！"
+	text "オニ：チュチュチュ！"
 	done
 
 RatteyText:
-	text "拉拉：吱吱吱！"
+	text "ラッタ：チチチ！"
 	done
 
 ViridianNicknameSpeechHouse_MapEvents:

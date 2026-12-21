@@ -751,148 +751,148 @@ IlexForestPlayerStepsDownMovement:
 	step_end
 
 IlexForestApprenticeIntroText:
-	text "唉，糟了……"
-	line "老闆一定會"
-	cont "氣炸的……"
-	para "用居合斬砍樹"
-	line "燒炭的大蔥鴨，"
-	cont "從我身邊跑掉了。"
-	para "我沒辦法在櫟樹林"
-	line "裡找牠。"
-	para "這裡又大又暗，"
-	line "好可怕……"
+	text "ああ、まずいな…"
+	line "親方に怒られ"
+	cont "ちゃうよ…"
+	para "炭焼き用の木を切る"
+	line "カモネギが"
+	cont "逃げたんだ。"
+	para "ウバメの森じゃ"
+	line "探せないよ。"
+	para "広くて暗くて"
+	line "怖いし…"
 	done
 
 IlexForestApprenticeAfterText:
-	text "哇！"
-	line "真是太感謝你了！"
-	para "我沒有徽章，"
-	line "所以老闆的寶可夢"
-	cont "都不聽我的話。"
+	text "わあ！"
+	line "本当にありがとう！"
+	para "ぼくバッジがないから"
+	line "親方のポケモンは"
+	cont "言うこと聞かないんだ"
 	done
 
 Text_ItsTheMissingPokemon:
-	text "是那隻走失的"
-	line "寶可夢！"
+	text "いなくなった"
+	line "ポケモンだ！"
 	done
 
 Text_Kwaaaa:
-	text "大蔥鴨：嘎啊！"
+	text "カモネギ：ガアッ！"
 	done
 
 Text_CharcoalMasterIntro:
-	text "啊！我的大蔥鴨！"
-	para "小朋友，"
-	line "是你幫我們"
-	cont "找到牠的嗎？"
-	para "沒有牠，我們就"
-	line "沒辦法用居合斬"
-	cont "砍樹燒炭了。"
-	para "謝謝你啊！"
-	para "該怎麼謝你才好……"
-	para "有了！"
-	line "這個給你。"
+	text "あ！うちのカモネギ！"
+	para "君が見つけて"
+	line "くれたのかい？"
+	cont "助かったよ！"
+	para "こいつがいないと"
+	line "炭焼きの木が"
+	cont "切れないんだ。"
+	para "ありがとうよ！"
+	para "何かお礼を…"
+	para "そうだ！"
+	line "これをやるよ。"
 	done
 
 Text_CharcoalMasterOutro:
-	text "那是居合斬的"
-	line "秘傳學習器。"
-	cont "讓寶可夢學會，"
-	cont "就能砍掉小樹。"
-	para "當然，你得先有"
-	line "檜皮鎮的道館徽章"
-	cont "才能使用。"
+	text "いあいぎりの"
+	line "ひでんマシンだ。"
+	cont "覚えさせれば"
+	cont "細い木を切れるぞ。"
+	para "もちろんヒワダの"
+	line "バッジが必要だ"
+	cont "けどな。"
 	done
 
 Text_CharcoalMasterTalkAfter:
-	text "你要不要來當我的"
-	line "燒炭學徒？"
-	para "十年後你就能"
-	line "獨當一面了！"
+	text "ぼくの炭焼きの"
+	line "弟子になるかい？"
+	para "10年で一人前に"
+	line "なれるぞ！"
 	done
 
 Text_HeadbuttIntro:
-	text "我在做什麼？"
-	para "我在用頭錘"
-	line "搖樹。"
-	para "很好玩喔。"
-	line "來，你也試試看！"
+	text "何してるかって？"
+	para "ずつきで木を"
+	line "揺らしてるんだ。"
+	para "面白いぞ。"
+	line "君もやってみろよ！"
 	done
 
 Text_HeadbuttOutro:
-	text "用頭錘搖樹，"
-	para "有時候睡著的"
-	line "寶可夢會掉下來。"
+	text "ずつきで揺らすと"
+	para "たまに寝ている"
+	line "ポケモンが落ちるんだ"
 	done
 
 Text_IlexForestLass:
-	text "森林的守護神"
-	line "發生什麼事了嗎？"
+	text "森の守り神に"
+	line "何かあったのかな？"
 	done
 
 IlexForestSignpostText:
-	text "櫟樹林裡的樹木"
-	line "太茂密了，"
-	cont "連天空都看不到。"
-	para "請小心別人"
-	line "掉落的道具。"
+	text "ウバメの森の木は"
+	line "茂りすぎて"
+	cont "空が見えない。"
+	para "落とし物には"
+	line "気をつけて。"
 	done
 
 Text_IlexForestShrine:
-	text "櫟樹林祠堂……"
-	para "這是用來供奉"
-	line "森林守護神的……"
+	text "ウバメの森の祠…"
+	para "森の守り神を"
+	line "祀っているんだ…"
 	done
 
 Text_ShrineCelebiEvent:
-	text "櫟樹林祠堂……"
-	para "這是用來供奉"
-	line "森林守護神的……"
-	para "咦？這是什麼？"
-	para "有一個洞。"
-	line "ＧＳ球好像"
-	cont "放得進去。"
-	para "要把ＧＳ球"
-	line "放進去嗎？"
+	text "ウバメの森の祠…"
+	para "森の守り神を"
+	line "祀っているんだ…"
+	para "おや？何だろう？"
+	para "穴が開いてる。"
+	line "ＧＳボールが"
+	cont "入りそうだ。"
+	para "ＧＳボールを"
+	line "入れますか？"
 	done
 
 Text_InsertGSBall:
-	text "<PLAYER>放進了"
-	line "ＧＳ球。"
+	text "<PLAYER>は"
+	line "ＧＳボールを入れた。"
 	done
 
 Text_KurtCaughtCelebi:
-	text "呼，真是太驚人了！"
+	text "ふう、すごかったな！"
 	para "<PLAYER>，"
-	line "太精彩了。謝謝你！"
-	para "那座祠堂的傳說"
-	line "果然是真的。"
-	para "剛才看到的景象"
-	line "給了我靈感。"
-	para "讓我想做出"
-	line "更好的球！"
-	para "我走了！"
+	line "ありがとうよ！"
+	para "祠の伝説は"
+	line "本当だったんだな。"
+	para "さっきの光景で"
+	line "ひらめいたぞ。"
+	para "もっとすごいボールを"
+	line "作れそうだ！"
+	para "じゃあな！"
 	done
 
 BugCatcherWayneSeenText:
-	text "別這樣偷偷"
-	line "靠近我！"
-	para "你把寶可夢"
-	line "嚇跑了啦！"
+	text "そっと近づくなよ！"
+	line "驚くじゃないか！"
+	para "ポケモンが"
+	line "逃げちまったぞ！"
 	done
 
 BugCatcherWayneBeatenText:
-	text "我從來沒見過"
-	line "那隻寶可夢……"
+	text "あんなポケモン"
+	line "見たことないぜ…"
 	done
 
 BugCatcherWayneAfterBattleText:
-	text "我用頭錘的時候，"
-	line "有一隻沒見過的"
-	cont "寶可夢從樹上"
-	cont "掉下來。"
-	para "我也該去別的地方"
-	line "用頭錘試試看。"
+	text "ずつきをしたら"
+	line "見たこともない"
+	cont "ポケモンが木から"
+	cont "落ちてきたんだ。"
+	para "別の場所でも"
+	line "試してみよう。"
 	done
 
 IlexForest_MapEvents:
@@ -927,6 +927,6 @@ IlexForest_MapEvents:
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
 
 IlexForestAlreadyHaveHMText:
-	text "啊，你已經有啦？"
-	line "那我就給有緣人啦。"
+	text "もう持ってるのか？"
+	line "じゃあ別の人にやるよ"
 	done

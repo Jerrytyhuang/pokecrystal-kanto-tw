@@ -79,45 +79,45 @@ TrainerCooltrainerfFran:
 	end
 
 CooltrainermCodySeenText:
-	text "並不是我們所有人"
-	line "都使用龍屬性"
-	cont "寶可夢喔。"
+	text "みんながみんな"
+	line "ドラゴンポケモンを"
+	cont "使ってるわけじゃない"
 	done
 
 CooltrainermCodyBeatenText:
-	text "可惡！要是我也有"
-	line "龍寶可夢的話！"
+	text "くそっ！俺にも"
+	line "ドラゴンがあれば！"
 	done
 
 CooltrainermCodyAfterBattleText:
-	text "我們馴龍一族的"
-	line "成員，必須獲得"
+	text "竜使い一族の者は"
+	line "長老に認められて"
 
-	para "長老的認可，"
-	line "才能使用龍屬性"
-	cont "寶可夢。"
+	para "初めてドラゴンを"
+	line "扱うことが"
+	cont "許されるのだ。"
 	done
 
 CooltrainerfFranSeenText:
-	text "我不能讓無名的"
-	line "訓練家從這裡"
-	cont "通過！"
+	text "無名のトレーナーを"
+	line "ここへ通すわけには"
+	cont "いかないわ！"
 
-	para "不然小椿小姐"
-	line "會氣炸的！"
+	para "イブキ様がきっと"
+	line "激怒されるもの！"
 	done
 
 CooltrainerfFranBeatenText:
-	text "啊嗚……我輸了……"
+	text "あうっ……負けたわ…"
 	done
 
 CooltrainerfFranAfterBattleText:
-	text "糟了……小椿小姐"
-	line "一定會生氣的……"
+	text "まずい……イブキ様に"
+	line "怒られちゃうわ……"
 	done
 
 BlackthornGym2FBoulderFellText:
-	text "大岩石掉下去了！"
+	text "岩が下に落ちた！"
 	done
 
 BlackthornGym2F_MapEvents:

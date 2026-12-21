@@ -234,135 +234,135 @@ Movement_NinjaSpin:
 	step_end
 
 JanineText_DisappointYou:
-	text "呼呼呼呼……"
+	text "フフフフ……"
 
-	para "很抱歉讓你失望…"
+	para "残念だったわね……"
 
-	para "騙你的啦！"
+	para "うそよーだ！"
 
-	para "我才是本尊喔！"
+	para "わたしが本物よ！"
 
-	para "我就是淺紅道館的"
-	line "阿杏！"
+	para "セキチクジムの"
+	line "アンズよ！"
 	done
 
 JanineText_ToughOne:
-	text "阿杏：你好強喔，"
-	line "確實是你贏了……"
+	text "アンズ:お見事ね"
+	line "あなたの勝ちよ……"
 
-	para "這是粉紅徽章，"
-	line "拿去吧！"
+	para "ピンクバッジを"
+	line "受け取りなさい！"
 	done
 
 Text_ReceivedSoulBadge:
-	text "<PLAYER>獲得了"
-	line "粉紅徽章！"
+	text "<PLAYER>は"
+	line "ピンクバッジを得た！"
 	done
 
 JanineText_ToxicSpeech:
-	text "阿杏：你真的好強！"
-	line "送你一個特別的"
-	cont "禮物吧！"
+	text "アンズ:強いわね！"
+	line "特別なプレゼントを"
+	cont "あげるわ！"
 
-	para "這是劇毒，能讓"
-	line "對手陷入越來越"
-	cont "嚴重的劇毒狀態。"
+	para "どくどくは相手を"
+	line "どんどん重くなる"
+	cont "猛毒状態にする技よ。"
 	done
 
 JanineText_ApplyMyself:
-	text "阿杏：我也要更"
-	line "認真磨練技巧了！"
+	text "アンズ:わたしも"
+	line "もっと修行しなきゃ！"
 
-	para "我要變得比父親"
-	line "還有你更強！"
+	para "お父様やあなたより"
+	line "強くなってみせるわ！"
 	done
 
 LassAliceBeforeText:
-	text "呼呼呼！"
+	text "フフフッ！"
 
-	para "我就是道館館主"
-	line "阿杏！"
+	para "わたしがジムリーダー"
+	line "のアンズよ！"
 
-	para "才怪，騙你的！"
-	line "上當了吧！"
+	para "なーんてね！"
+	line "ひっかかったわね！"
 	done
 
 LassAliceBeatenText:
-	text "你被我騙到了呢…"
+	text "だまされたわね……"
 	done
 
 LassAliceAfterText:
-	text "你要怎麼分辨出"
-	line "真正的館主呢？"
+	text "どうやって本物を"
+	line "見分けるのかしら？"
 	done
 
 LassLindaBeforeText:
-	text "騙到你了！"
-	line "哈哈哈！"
+	text "だまされたわね！"
+	line "ハハハッ！"
 	done
 
 LassLindaBeatenText:
-	text "嗚…我輸了…"
-	line "你很強嘛……"
+	text "うっ……負けた……"
+	line "やるわね……"
 	done
 
 LassLindaAfterText:
-	text "怎樣？我的變裝"
-	line "很完美吧？"
+	text "どう？わたしの変装"
+	line "完璧でしょ？"
 	done
 
 PicnickerCindyBeforeText:
-	text "我就是阿杏！"
+	text "わたしがアンズよ！"
 
-	para "你怎麼知道我是"
-	line "本尊的？"
+	para "どうして本物だって"
+	line "わかったのかしら？"
 
-	para "來對戰吧！"
+	para "勝負しましょう！"
 	done
 
 PicnickerCindyBeatenText:
-	text "可惡！"
-	line "真想贏你啊！"
+	text "くやしいっ！"
+	line "勝ちたかったのに！"
 	done
 
 PicnickerCindyAfterText:
-	text "你應該已經"
-	line "覺得累了吧。"
+	text "もうそろそろ"
+	line "疲れたころかしら。"
 	done
 
 CamperBarryBeforeText:
-	text "哇哈哈哈！"
+	text "ワハハハハ！"
 
-	para "沒錯！"
-	line "我就是阿杏！"
+	para "そうよ！"
+	line "わたしがアンズよ！"
 	done
 
 CamperBarryBeatenText:
-	text "我的變裝明明很像"
-	line "啊！真不甘心！"
+	text "そっくりに変装した"
+	line "のに！くやしいわ！"
 	done
 
 CamperBarryAfterText:
-	text "喂，你覺得我的"
-	line "變裝可愛嗎？"
+	text "ねえ わたしの変装"
+	line "かわいいでしょ？"
 	done
 
 FuchsiaGymGuideText:
-	text "呦！未來的冠軍！"
+	text "おーす！未来の王者！"
 
-	para "哎呀！你仔細看看"
-	line "周圍吧！"
+	para "おいおい まわりを"
+	line "よく見てみろよ！"
 
-	para "這裡的訓練家全都"
-	line "打扮成館主阿杏。"
+	para "ここのトレーナー全員"
+	line "アンズに変装してる。"
 
-	para "究竟哪一個才是"
-	line "真正的阿杏呢？"
+	para "いったいどれが"
+	line "本物のアンズかな？"
 	done
 
 FuchsiaGymGuideWinText:
-	text "真是精彩的對戰，"
-	line "來自城都的訓練家！"
+	text "いい勝負だったぜ"
+	line "ジョウトのトレーナー"
 	done
 
 FuchsiaGym_MapEvents:

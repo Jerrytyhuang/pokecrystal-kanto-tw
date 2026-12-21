@@ -15,25 +15,25 @@ SafariNorthRestG1GentlemanScript:
 	jumptextfaceplayer SafariNorthRestG1GentlemanScriptText
 
 SafariNorthRestG1ScientistScriptText:
-	text "在這裡地上找到的"
-	line "道具都可以"
-	cont "帶回去。"
-	para "不過，想全部拿的話"
-	line "時間會不夠喔！"
+	text "落ちてる道具は"
+	line "みんな持って"
+	cont "帰っていいよ。"
+	para "全部拾おうとすると"
+	line "じかんが足りないけどね"
 	done
 
 SafariNorthRestG1SafariZoneWorkerScriptText:
-	text "到狩獵地帶的"
-	line "最深處去吧。"
-	cont "你會贏得獎品喔！"
+	text "サファリゾーンの"
+	line "いちばん奥へいきな。"
+	cont "賞品がもらえるぜ！"
 	done
 
 SafariNorthRestG1GentlemanScriptText:
-	text "我的伊布進化成"
-	line "火伊布了！"
-	para "可是朋友的伊布"
-	line "卻變成了水伊布！"
-	cont "為什麼呢？"
+	text "ぼくのイーブイは"
+	line "ブースターになったよ"
+	para "でも友達のイーブイは"
+	line "シャワーズだった！"
+	cont "なんでかな？"
 	done
 SafariZoneNorthRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

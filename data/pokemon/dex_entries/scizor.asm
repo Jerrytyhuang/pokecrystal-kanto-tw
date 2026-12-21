@@ -1,10 +1,10 @@
-	db "鉗子@" ; species name
+	db "はさみ@" ; species name
 	dw 18, 1180 ; height (dm), weight (hg)
 
-	db   "這種寶可夢那對"
-	next "含有鋼鐵成分的"
-	next "堅硬巨鉗，"
+	db   "鉄の成分を含んだ"
+	next "頑丈な大きなハサミを"
+	next "持っている。"
 
-	page "無論夾住了什麼樣"
-	next "的堅硬物體，都能"
-	next "將其夾個粉碎。@"
+	page "どれほど硬いものでも"
+	next "一度挟み込めば"
+	next "粉々に砕いてしまう。@"

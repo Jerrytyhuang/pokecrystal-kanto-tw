@@ -67,105 +67,105 @@ MtMoon1FTM12:
 	itemball TM_SWEET_SCENT
 
 TrainerMtMoon1FHikerSeenText:
-	text "哇！嚇我一跳！什麼"
-	line "嘛，原來只是個小孩"
+	text "うわっ！おどかすなよ"
+	line "なんだ、こどもか"
 	cont "！"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
-	text "哇！又被嚇到了！"
+	text "うわっ！またおどろいた"
 	done
 
 TrainerMtMoon1FHikerAfterText:
-	text "像你這樣的小孩不應"
-	line "該來這裡！"
+	text "こどもはここは"
+	line "だめだぞ！"
 	done
 
 TrainerMtMoon1FYoungsterSeenText:
-	text "你也是來探險的嗎？"
+	text "きみもたんけんかい？"
 	done
 
 TrainerMtMoon1FYoungsterBeatenText:
-	text "輸了真不甘心！"
+	text "まけてくやしい！"
 	done
 
 TrainerMtMoon1FYoungsterAfterText:
-	text "我是為了在女生面前"
-	line "耍帥才來這裡的。"
+	text "おんなのこにいいとこ"
+	line "みせたいんだ。"
 	done
 
 TrainerMtMoon1FLass1SeenText:
-	text "哇！裡面比我想像的"
-	line "還要大！"
+	text "うわ！おもったより"
+	line "ひろいんだな！"
 	done
 
 TrainerMtMoon1FLass1BeatenText:
-	text "啊！我輸了！"
+	text "ああ！まけちゃった！"
 	done
 
 TrainerMtMoon1FLass1AfterText:
-	text "要怎麼走出去啊？"
+	text "どうやってでるんだ？"
 	done
 
 TrainerMtMoon1FSuperNerdSeenText:
-	text "什麼！不要偷偷摸摸"
-	line "地靠近我！"
+	text "なんだ！こっそり"
+	line "ちかづくじゃないか！"
 	done
 
 TrainerMtMoon1FSuperNerdBeatenText:
-	text "我的寶可夢不夠力！"
+	text "ぼくのポケモンじゃ"
 	done
 
 TrainerMtMoon1FSuperNerdAfterText:
-	text "我得去找更強的寶可"
-	line "夢才行。"
+	text "もっとつよいのを"
+	line "さがさないと。"
 	done
 
 TrainerMtMoon1FLass2SeenText:
-	text "什麼？我在這裡等朋"
-	line "友來找我。"
+	text "なに？ともだちを"
+	line "まってるだけだよ。"
 	done
 
 TrainerMtMoon1FLass2BeatenText:
-	text "我輸了？"
+	text "まけちゃったの？"
 	done
 
 TrainerMtMoon1FLass2AfterText:
-	text "聽說這裡有非常稀有"
-	line "的化石。"
+	text "ここにめずらしい"
+	line "カセキがあるらしい。"
 	done
 
 TrainerMtMoon1FBugCatcher1SeenText:
-	text "洞窟裡有可疑的男人"
-	line "。你呢？"
+	text "どうくつにあやしい"
+	line "おとこがいる。きみは？"
 	done
 
 TrainerMtMoon1FBugCatcher1BeatenText:
-	text "被你打敗了！"
+	text "やられたー！"
 	done
 
 TrainerMtMoon1FBugCatcher1AfterText:
-	text "我看到了！他們一定"
-	line "是火箭隊的人！"
+	text "みたぞ！きっとあいつら"
+	line "ロケットだんだ！"
 	done
 
 TrainerMtMoon1FBugCatcher2SeenText:
-	text "穿過這個洞窟就能到"
-	line "華藍市！"
+	text "このどうくつをぬけると"
+	line "ハナダシティだ！"
 	done
 
 TrainerMtMoon1FBugCatcher2BeatenText:
-	text "我輸了。"
+	text "まけたよ。"
 	done
 
 TrainerMtMoon1FBugCatcher2AfterText:
-	text "超音蝠很難纏！不過"
-	line "抓到一隻的話會很有"
-	cont "用。"
+	text "ズバットはやっかいだ！"
+	line "でも１ぴきつかまえると"
+	cont "やくにたつぞ。"
 	done
 
 MtMoon1FZubatSignText:
-	text "注意！超音蝠會吸血"
+	text "きゅうけつにちゅうい！"
 	line "！"
 	done
 MountMoonEra1_MapEvents:

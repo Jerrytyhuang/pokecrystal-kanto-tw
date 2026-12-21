@@ -40,48 +40,48 @@ SaffronPokecenter1FYoungsterScript:
 	jumptextfaceplayer SaffronPokecenter1FYoungsterText
 
 SaffronPokecenter1FTeacherText:
-	text "城都的寶可夢中心"
-	line "是什麼樣子呢？"
+	text "ジョウトのセンターは"
+	line "どんな感じなのかしら"
 
-	para "……喔，跟關都的"
-	line "差不多啊。"
+	para "……なるほど、ここ"
+	line "とあまり変わらないの"
 
-	para "那我就能安心"
-	line "去城都旅行了！"
+	para "それなら安心して"
+	line "ジョウトへ旅立てるわ"
 	done
 
 SaffronPokecenter1FTeacherMobileText:
-	text "城都的寶可夢中心"
-	line "是什麼樣子呢？"
+	text "ジョウトのセンターは"
+	line "どんな感じなのかしら"
 
-	para "……喔，原來可以"
-	line "跟遠方的人連線啊！"
+	para "……へえ、遠くの人と"
+	line "通信できるんだ！"
 
-	para "那我要請城都朋友"
-	line "抓瑪力露換給我！"
+	para "ジョウトの友達に"
+	line "マリルを頼もうかな！"
 	done
 
 SaffronPokecenter1FFisherText:
-	text "我剛巧經過岩山"
-	line "隧道，發電廠那邊"
-	cont "好像出了點騷動。"
+	text "さっきイワヤマを通っ"
+	line "たら発電所の方で"
+	cont "何か騒ぎがあったよ。"
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "洞穴很容易崩塌。"
+	text "洞窟は崩れやすいのさ"
 
-	para "這幾年有幾個洞穴"
-	line "就這麼消失了，"
-	cont "像是華藍市外的。"
+	para "ここ数年でハナダの"
+	line "洞窟みたいに消えた"
+	cont "場所もあるからな。"
 
-	para "身為專業登山客，"
-	line "這可是基本常識。"
+	para "プロの登山家には"
+	line "常識だぜ。"
 	done
 
 SaffronPokecenter1FYoungsterText:
-	text "西爾佛公司總部"
-	line "和磁浮列車車站，"
-	cont "是金黃市必逛景點。"
+	text "シルフ本社とリニア駅"
+	line "はヤマブキの"
+	cont "見どころだぞ。"
 	done
 
 SaffronPokecenter1F_MapEvents:

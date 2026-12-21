@@ -14,9 +14,9 @@ PewterSnoozeSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 PewterSnoozeSpeechHouseGrampsText:
-	text "我喜歡開著收音機"
-	line "睡午覺……"
-	cont "……呼呼……"
+	text "ラジオを かけながら"
+	line "ひるねが すきなの…"
+	cont "…グゥ…グゥ…"
 	done
 
 PewterSnoozeSpeechHouse_MapEvents:

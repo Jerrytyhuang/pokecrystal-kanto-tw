@@ -1,10 +1,10 @@
-	db "極光@" ; species name
+	db "オーロラ@" ; species name
 	dw 20, 1870 ; height (dm), weight (hg)
 
-	db   "這隻神聖的寶可夢"
-	next "如同清風般在世界"
-	next "各地奔馳巡遊，"
+	db   "風のように世界中を"
+	next "駆け巡っている"
+	next "神聖なポケモン。"
 
-	page "始終不斷地在尋找"
-	next "著清澈純淨的"
-	next "水源地。@"
+	page "いつでも澄み切った"
+	next "きれいな水源を"
+	next "探し続けている。@"

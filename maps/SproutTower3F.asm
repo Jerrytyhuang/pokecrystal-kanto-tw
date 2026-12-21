@@ -162,143 +162,143 @@ SproutTower3FRivalLeavesElderMovement:
 	step_end
 
 SproutTowerElderLecturesRivalText:
-	text "長老：你身為"
-	line "訓練家確實"
-	cont "很有實力。"
-	para "依照約定，"
-	line "這個秘傳學習器"
-	cont "給你。"
-	para "不過我要說一句："
-	line "你應該更善待"
-	cont "你的寶可夢。"
-	para "你的戰鬥方式"
-	line "太過嚴苛了。"
-	para "寶可夢不是"
-	line "戰爭的工具……"
+	text "ちょうろう「トレーナー"
+	line "としての うでは"
+	cont "たしか だな。"
+	para "やくそく どおり"
+	line "ひでんマシンを"
+	cont "やろう。"
+	para "しかし ひとこという："
+	line "ポケモンを もっと"
+	cont "たいせつに せい。"
+	para "たたかいかたが"
+	line "きびし すぎる。"
+	para "ポケモンは どうぐでは"
+	line "ない のだ…"
 	done
 
 SproutTowerRivalOnlyCareAboutStrongText:
 	text "……"
-	line "……哼！"
-	para "自稱長老，"
-	line "結果這麼弱。"
-	para "這也難怪。"
-	para "我才不會輸給那些"
-	line "滿嘴要善待寶可夢"
-	cont "的笨蛋。"
-	para "我只在乎能贏的"
-	line "強大寶可夢。"
-	para "弱小的寶可夢"
-	line "我才不管。"
+	line "…ふん！"
+	para "ちょうろうと なのって"
+	line "このていど かよ。"
+	para "あたりまえ だ。"
+	para "ポケモンを やさしく"
+	line "しろなんて バカな"
+	cont "ヤツには まけないぞ。"
+	para "かてる つよいポケモン"
+	line "だけ あればいい。"
+	para "よわい ポケモンなんか"
+	line "しらない ね。"
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
-	text "阿銀使用了"
-	line "離洞繩！"
+	text "シルバーは"
+	line "あなぬけのヒモをつかう"
 	done
 
 SageLiSeenText:
-	text "你能來真是太好了！"
-	para "喇叭芽之塔"
-	line "是修行的地方。"
-	para "人和寶可夢在這裡"
-	line "考驗彼此的羈絆，"
-	cont "一起創造"
-	cont "光明的未來。"
-	para "我是最後的考驗。"
-	para "讓我看看你和"
-	line "你的寶可夢之間"
-	cont "的羈絆吧！"
+	text "よく ここまで きた！"
+	para "マダツボミのとう は"
+	line "しゅぎょうの ばしょ。"
+	para "ひとと ポケモンが"
+	line "きずなを ためし、"
+	cont "あかるい みらいを"
+	cont "つくる のじゃ。"
+	para "わしが さいごだ。"
+	para "きみと ポケモンの"
+	line "きずなを"
+	cont "みせて みよ！"
 	done
 
 SageLiBeatenText:
-	text "啊，太出色了！"
+	text "おお、みごと じゃ！"
 	done
 
 SageLiTakeThisFlashText:
-	text "你和你的寶可夢"
-	line "應該能毫無問題地"
-	cont "使用這個招式。"
-	para "收下這個閃光的"
-	line "秘傳學習器吧。"
+	text "きみたち なら"
+	line "この わざを むりなく"
+	cont "つかえる だろう。"
+	para "フラッシュの"
+	line "ひでんマシンじゃ。"
 	done
 
 SageLiFlashExplanationText:
-	text "閃光連最黑暗的"
-	line "地方都能照亮。"
-	para "不過要在對戰外"
-	line "使用的話，"
-	cont "需要桔梗市道館"
-	cont "的徽章。"
+	text "フラッシュはくらやみを"
+	line "あかるく てらす。"
+	para "ただし いどうちゅうに"
+	line "つかう なら"
+	cont "キキョウジムの"
+	cont "バッジが いるぞ。"
 	done
 
 SageLiAfterBattleText:
-	text "希望你在旅途中"
-	line "不斷學習成長。"
+	text "たびを つづけて"
+	line "せいちょう するのじゃ"
 	done
 
 SageJinSeenText:
-	text "我在寶可夢身上"
-	line "修行以求開悟！"
+	text "ポケモンと いっしょに"
+	line "さとりを ひらくぞ！"
 	done
 
 SageJinBeatenText:
-	text "我的修行"
-	line "還不夠……"
+	text "まだまだ しゅぎょうが"
+	line "たりない…"
 	done
 
 SageJinAfterBattleText:
-	text "寶可夢變強，"
-	line "訓練家也會變強。"
-	para "不，等等。"
-	line "是訓練家變強，"
-	cont "寶可夢也會變強。"
+	text "ポケモンがつよくなると"
+	line "トレーナーもつよくなる"
+	para "いや、まて。"
+	line "トレーナーがつよいと"
+	cont "ポケモンも つよくなる"
 	done
 
 SageTroySeenText:
-	text "讓我看看你有多"
-	line "信任你的寶可夢。"
+	text "ポケモンを しんじる"
+	line "こころを みせてみよ。"
 	done
 
 SageTroyBeatenText:
-	text "沒錯，你的信任"
-	line "是真的！"
+	text "うむ、しんらいは"
+	line "ほんもの じゃ！"
 	done
 
 SageTroyAfterBattleText:
-	text "長老就在"
-	line "不遠處了。"
+	text "ちょうろうは"
+	line "すぐ そこだ。"
 	done
 
 SageNealSeenText:
-	text "長老的秘傳學習器"
-	line "連漆黑的黑暗"
-	cont "都能照亮。"
+	text "ちょうろうの マシンは"
+	line "まっくらな やみも"
+	cont "てらせる ぞ。"
 	done
 
 SageNealBeatenText:
-	text "發亮的是"
-	line "我的頭啊！"
+	text "ひかって いるのは"
+	line "わしの あたまじゃ！"
 	done
 
 SageNealAfterBattleText:
-	text "願光明照亮"
-	line "你的旅途。"
+	text "たびじに ひかりが"
+	line "あります ように。"
 	done
 
 SproutTower3FPaintingText:
-	text "一幅氣勢磅礡的"
-	line "喇叭芽畫作。"
+	text "いさましい"
+	line "マダツボミの えだ。"
 	done
 
 SproutTower3FStatueText:
-	text "寶可夢的雕像……"
-	para "看起來非常莊嚴。"
+	text "ポケモンの ぞう…"
+	para "おごそかな かんじだ。"
 	done
 
 SproutTowerAlreadyHaveHMText:
-	text "啊，你已經有啦？"
-	line "那我就給有緣人啦。"
+	text "もう もってるのか？"
+	line "べつの ひとへ やろう。"
 	done
 
 SproutTower3F_MapEvents:

@@ -260,537 +260,537 @@ ItemDescriptions:
 	assert_table_length $ff
 
 MasterBallDesc:
-	db   "最好的精靈球。"
-	next "一定能捕捉成功。@"
+	db   "最高性能のボール。"
+	next "必ず捕まえられる。@"
 
 UltraBallDesc:
-	db   "捕捉成功率"
-	next "很高的精靈球。@"
+	db   "ポケモンが捕まえ"
+	next "やすい高性能な球。@"
 
 BrightpowderDesc:
-	db   "降低對手命中率。"
-	next "（攜帶）@"
+	db   "相手の命中を"
+	next "下げる。（持たせる）@"
 
 GreatBallDesc:
-	db   "捕捉成功率"
-	next "不錯的精靈球。@"
+	db   "そこそこ捕まえ"
+	next "やすいボール。@"
 
 PokeBallDesc:
-	db   "用來捕捉"
-	next "寶可夢的球。@"
+	db   "ポケモンを捕まえる"
+	next "ためのボール。@"
 
 TeruSama1Desc:
 	db   "?@"
 
 BicycleDesc:
-	db   "可折疊的自行車，"
-	next "移動很快速。@"
+	db   "折りたたみ自転車。"
+	next "速く移動できる。@"
 
 MoonStoneDesc:
-	db   "讓特定的寶可夢"
-	next "進化。@"
+	db   "特定のポケモンを"
+	next "進化させる。@"
 
 AntidoteDesc:
-	db   "治療中毒的"
-	next "寶可夢。@"
+	db   "毒状態のポケモンを"
+	next "治す。@"
 
 BurnHealDesc:
-	db   "治療灼傷的"
-	next "寶可夢。@"
+	db   "火傷状態のポケモン"
+	next "を治す。@"
 
 IceHealDesc:
-	db   "治療冰凍的"
-	next "寶可夢。@"
+	db   "氷状態のポケモンを"
+	next "治す。@"
 
 AwakeningDesc:
-	db   "叫醒睡著的"
-	next "寶可夢。@"
+	db   "眠っているポケモン"
+	next "を起こす。@"
 
 ParlyzHealDesc:
-	db   "治療麻痺的"
-	next "寶可夢。@"
+	db   "麻痺状態のポケモン"
+	next "を治す。@"
 
 FullRestoreDesc:
-	db   "完全回復ＨＰ"
-	next "與異常狀態。@"
+	db   "HPと状態異常を"
+	next "全回復する。@"
 
 MaxPotionDesc:
-	db   "完全回復"
-	next "寶可夢的ＨＰ。@"
+	db   "ポケモンのHPを"
+	next "全回復する。@"
 
 HyperPotionDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ200。@"
 
 SuperPotionDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ50。@"
 
 PotionDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ20。@"
 
 EscapeRopeDesc:
-	db   "用來逃出"
-	next "洞窟等地方。@"
+	db   "洞窟などから"
+	next "抜け出せる。@"
 
 RepelDesc:
-	db   "100步內不會"
-	next "遇到弱小寶可夢。@"
+	db   "100歩の間"
+	next "弱い敵が出ない。@"
 
 MaxElixerDesc:
-	db   "完全回復一隻"
-	next "寶可夢所有ＰＰ。@"
+	db   "ポケモン1匹のPP"
+	next "をすべて回復する。@"
 
 FireStoneDesc:
-	db   "讓特定的寶可夢"
-	next "進化。@"
+	db   "特定のポケモンを"
+	next "進化させる。@"
 
 ThunderStoneDesc:
-	db   "讓特定的寶可夢"
-	next "進化。@"
+	db   "特定のポケモンを"
+	next "進化させる。@"
 
 WaterStoneDesc:
-	db   "讓特定的寶可夢"
-	next "進化。@"
+	db   "特定のポケモンを"
+	next "進化させる。@"
 
 OaksParcelDesc:
-	db   "大木博士訂的包裹。"
-	next "請送到他的研究所。"
+	db   "オーキド博士の荷物。"
+	next "研究所へ届けよう。"
 	next "@"
 
 TeruSama2Desc:
 	db   "?@"
 
 HPUpDesc:
-	db   "提高一隻寶可夢"
-	next "的ＨＰ。@"
+	db   "ポケモン1匹の"
+	next "HPを高める。@"
 
 ProteinDesc:
-	db   "提高一隻寶可夢"
-	next "的攻擊。@"
+	db   "ポケモン1匹の"
+	next "攻撃を高める。@"
 
 IronDesc:
-	db   "提高一隻寶可夢"
-	next "的防禦。@"
+	db   "ポケモン1匹の"
+	next "防御を高める。@"
 
 CarbosDesc:
-	db   "提高一隻寶可夢"
-	next "的速度。@"
+	db   "ポケモン1匹の"
+	next "素早さを高める。@"
 
 LuckyPunchDesc:
-	db   "提高吉利蛋的"
-	next "擊中要害率。@"
+	db   "ラッキーの急所率を"
+	next "高める。@"
 
 CalciumDesc:
-	db   "提高一隻寶可夢"
-	next "的特殊能力。@"
+	db   "ポケモン1匹の"
+	next "特攻を高める。@"
 
 RareCandyDesc:
-	db   "讓一隻寶可夢"
-	next "升1級。@"
+	db   "ポケモンのレベルを"
+	next "1つ上げる。@"
 
 XAccuracyDesc:
-	db   "提高命中率。"
-	next "（1場戰鬥）@"
+	db   "命中率を上げる。"
+	next "（戦闘中のみ）@"
 
 LeafStoneDesc:
-	db   "讓特定的寶可夢"
-	next "進化。@"
+	db   "特定のポケモンを"
+	next "進化させる。@"
 
 MetalPowderDesc:
-	db   "提高百變怪的"
-	next "防禦。（攜帶）@"
+	db   "メタモンの防御UP。"
+	next "（持たせる）@"
 
 NuggetDesc:
-	db   "純金打造。"
-	next "可以高價賣出。@"
+	db   "純金製。お店で"
+	next "高く売れる。@"
 
 PokeDollDesc:
-	db   "用來逃離"
-	next "野生寶可夢。@"
+	db   "野生ポケモンから"
+	next "逃げられる。@"
 
 FullHealDesc:
-	db   "治療所有的"
-	next "異常狀態。@"
+	db   "すべての状態異常を"
+	next "治す。@"
 
 ReviveDesc:
-	db   "讓瀕死的寶可夢"
-	next "回復一半ＨＰ。@"
+	db   "瀕死のHPを半分"
+	next "回復する。@"
 
 MaxReviveDesc:
-	db   "讓瀕死的寶可夢"
-	next "完全回復。@"
+	db   "瀕死のHPを全回復"
+	next "する。@"
 
 GuardSpecDesc:
-	db   "防止能力下降。"
-	next "（1場戰鬥）@"
+	db   "能力低下を防ぐ。"
+	next "（戦闘中のみ）@"
 
 SuperRepelDesc:
-	db   "200步內不會"
-	next "遇到弱小寶可夢。@"
+	db   "200歩の間"
+	next "弱い敵が出ない。@"
 
 MaxRepelDesc:
-	db   "250步內不會"
-	next "遇到弱小寶可夢。@"
+	db   "250歩の間"
+	next "弱い敵が出ない。@"
 
 DireHitDesc:
-	db   "提高擊中要害率。"
-	next "（1場戰鬥）@"
+	db   "急所に当たりやすい。"
+	next "（戦闘中のみ）@"
 
 TeruSama3Desc:
 	db   "?@"
 
 FreshWaterDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ50。@"
 
 SodaPopDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ60。@"
 
 LemonadeDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ80。@"
 
 XAttackDesc:
-	db   "提高攻擊。"
-	next "（1場戰鬥）@"
+	db   "攻撃を上げる。"
+	next "（戦闘中のみ）@"
 
 TeruSama4Desc:
 	db   "?@"
 
 XDefendDesc:
-	db   "提高防禦。"
-	next "（1場戰鬥）@"
+	db   "防御を上げる。"
+	next "（戦闘中のみ）@"
 
 XSpeedDesc:
-	db   "提高速度。"
-	next "（1場戰鬥）@"
+	db   "素早さを上げる。"
+	next "（戦闘中のみ）@"
 
 XSpecialDesc:
-	db   "提高特攻。"
-	next "（1場戰鬥）@"
+	db   "特攻を上げる。"
+	next "（戦闘中のみ）@"
 
 CoinCaseDesc:
-	db   "最多可裝"
-	next "9999枚代幣。@"
+	db   "コインを9999枚"
+	next "まで入れられる。@"
 
 ItemfinderDesc:
-	db   "尋找附近"
-	next "看不見的道具。@"
+	db   "近くの隠れた"
+	next "道具を探す。@"
 
 TeruSama5Desc:
 	db   "?@"
 
 ExpShareDesc:
-	db   "分享戰鬥的"
-	next "經驗值。（攜帶）@"
+	db   "経験値を分ける。"
+	next "（持たせる）@"
 
 OldRodDesc:
-	db   "在水邊用來"
-	next "釣寶可夢。@"
+	db   "水辺でポケモンを"
+	next "釣れる。@"
 
 GoodRodDesc:
-	db   "釣寶可夢用的"
-	next "好釣竿。@"
+	db   "ポケモンを釣る"
+	next "いい釣り竿。@"
 
 SilverLeafDesc:
-	db   "不可思議的"
-	next "銀色葉子。@"
+	db   "不思議な"
+	next "銀色の葉っぱ。@"
 
 SuperRodDesc:
-	db   "釣寶可夢用的"
-	next "最好的釣竿。@"
+	db   "ポケモンを釣る"
+	next "最高の釣り竿。@"
 
 PPUpDesc:
-	db   "提高一個招式的"
-	next "ＰＰ上限。@"
+	db   "技1つの最大PP"
+	next "を増やす。@"
 
 EtherDesc:
-	db   "回復一個招式"
+	db   "技1つのPPを"
 	next "ＰＰ10。@"
 
 MaxEtherDesc:
-	db   "完全回復一個"
-	next "招式的ＰＰ。@"
+	db   "技1つのPPを"
+	next "全回復する。@"
 
 ElixerDesc:
-	db   "回復所有招式"
+	db   "全技のPPを"
 	next "ＰＰ10。@"
 
 RedScaleDesc:
-	db   "紅色暴鯉龍的"
-	next "鱗片。@"
+	db   "赤いギャラドスの"
+	next "ウロコ。@"
 
 SecretPotionDesc:
-	db   "完全治癒"
-	next "任何寶可夢。@"
+	db   "どんなポケモンも"
+	next "完全に治す。@"
 
 SSTicketDesc:
-	db   "聖特安努號的"
-	next "船票。@"
+	db   "サントアンヌ号の"
+	next "乗船チケット。@"
 
 MysteryEggDesc:
-	db   "從寶可夢爺爺"
-	next "那裡拿到的蛋。@"
+	db   "ポケモンじいさんの"
+	next "預かったタマゴ。@"
 
 ClearBellDesc:
-	db   "發出輕柔的"
-	next "鈴聲。@"
+	db   "やさしい音色が"
+	next "響く鈴。@"
 
 SilverWingDesc:
-	db   "不可思議的"
-	next "銀色羽毛。@"
+	db   "不思議な"
+	next "銀色の羽根。@"
 
 MoomooMilkDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ100。@"
 
 QuickClawDesc:
-	db   "有時能先出手。"
-	next "（攜帶）@"
+	db   "たまに先制する。"
+	next "（持たせる）@"
 
 PsnCureBerryDesc:
-	db   "自己治療中毒。"
-	next "（攜帶）@"
+	db   "自分で毒を治す。"
+	next "（持たせる）@"
 
 GoldLeafDesc:
-	db   "不可思議的"
-	next "金色葉子。@"
+	db   "不思議な"
+	next "金色の葉っぱ。@"
 
 SoftSandDesc:
-	db   "提高地面屬性"
-	next "招式。（攜帶）@"
+	db   "地面技の威力UP。"
+	next "（持たせる）@"
 
 SharpBeakDesc:
-	db   "提高飛行屬性"
-	next "招式。（攜帶）@"
+	db   "飛行技の威力UP。"
+	next "（持たせる）@"
 
 PrzCureBerryDesc:
-	db   "自己治療麻痺。"
-	next "（攜帶）@"
+	db   "自分で麻痺を治す。"
+	next "（持たせる）@"
 
 BurntBerryDesc:
-	db   "自己治療冰凍。"
-	next "（攜帶）@"
+	db   "自分で氷を治す。"
+	next "（持たせる）@"
 
 IceBerryDesc:
-	db   "自己治療灼傷。"
-	next "（攜帶）@"
+	db   "自分で火傷を治す。"
+	next "（持たせる）@"
 
 PoisonBarbDesc:
-	db   "提高毒屬性"
-	next "招式。（攜帶）@"
+	db   "毒技の威力UP。"
+	next "（持たせる）@"
 
 KingsRockDesc:
-	db   "有時讓對手畏縮。"
-	next "（攜帶）@"
+	db   "たまに相手を怯ます。"
+	next "（持たせる）@"
 
 BitterBerryDesc:
-	db   "自己治療混亂。"
-	next "（攜帶）@"
+	db   "自分で混乱を治す。"
+	next "（持たせる）@"
 
 MintBerryDesc:
-	db   "自己從睡眠醒來。"
-	next "（攜帶）@"
+	db   "自分で眠りから醒め"
+	next "る。（持たせる）@"
 
 RedApricornDesc:
-	db   "紅色的"
-	next "球果。@"
+	db   "赤い"
+	next "ぼんぐりの実。@"
 
 TinyMushroomDesc:
-	db   "普通的蘑菇。"
-	next "只能低價賣出。@"
+	db   "普通のキノコ。"
+	next "安く売れる。@"
 
 BigMushroomDesc:
-	db   "稀有的蘑菇。"
-	next "可以高價賣出。@"
+	db   "珍しいキノコ。"
+	next "高く売れる。@"
 
 SilverPowderDesc:
-	db   "提高蟲屬性"
-	next "招式。（攜帶）@"
+	db   "虫技の威力UP。"
+	next "（持たせる）@"
 
 BluApricornDesc:
-	db   "藍色的"
-	next "球果。@"
+	db   "青い"
+	next "ぼんぐりの実。@"
 
 TeruSama6Desc:
 	db   "?@"
 
 AmuletCoinDesc:
-	db   "獲得的獎金"
-	next "加倍。（攜帶）@"
+	db   "賞金が2倍になる。"
+	next "（持たせる）@"
 
 YlwApricornDesc:
-	db   "黃色的"
-	next "球果。@"
+	db   "黄色い"
+	next "ぼんぐりの実。@"
 
 GrnApricornDesc:
-	db   "綠色的"
-	next "球果。@"
+	db   "緑の"
+	next "ぼんぐりの実。@"
 
 CleanseTagDesc:
-	db   "不容易遇到"
-	next "野生寶可夢。@"
+	db   "野生ポケモンと"
+	next "出会いにくくなる。@"
 
 MysticWaterDesc:
-	db   "提高水屬性"
-	next "招式。（攜帶）@"
+	db   "水技の威力UP。"
+	next "（持たせる）@"
 
 TwistedSpoonDesc:
-	db   "提高超能力屬性"
-	next "招式。（攜帶）@"
+	db   "超能力技の威力UP。"
+	next "（持たせる）@"
 
 WhtApricornDesc:
-	db   "白色的"
-	next "球果。@"
+	db   "白い"
+	next "ぼんぐりの実。@"
 
 BlackbeltDesc:
-	db   "提高格鬥屬性"
-	next "招式。（攜帶）@"
+	db   "格闘技の威力UP。"
+	next "（持たせる）@"
 
 BlkApricornDesc:
-	db   "黑色的"
-	next "球果。@"
+	db   "黒い"
+	next "ぼんぐりの実。@"
 
 TeruSama7Desc:
 	db   "?@"
 
 PnkApricornDesc:
-	db   "粉紅色的"
-	next "球果。@"
+	db   "桃色の"
+	next "ぼんぐりの実。@"
 
 BlackGlassesDesc:
-	db   "提高惡屬性"
-	next "招式。（攜帶）@"
+	db   "悪技の威力UP。"
+	next "（持たせる）@"
 
 SlowpokeTailDesc:
-	db   "非常美味。"
-	next "可以高價賣出。@"
+	db   "とても美味しい。"
+	next "高く売れる。@"
 
 PinkBowDesc:
-	db   "提高一般屬性"
-	next "招式。（攜帶）@"
+	db   "ノーマル技威力UP。"
+	next "（持たせる）@"
 
 StickDesc:
-	db   "普通的樹枝。"
-	next "只能低價賣出。@"
+	db   "普通のネギ。"
+	next "安く売れる。@"
 
 SmokeBallDesc:
-	db   "能逃離野生"
-	next "寶可夢。（攜帶）@"
+	db   "野生から逃げられる。"
+	next "（持たせる）@"
 
 NeverMeltIceDesc:
-	db   "提高冰屬性"
-	next "招式。（攜帶）@"
+	db   "氷技の威力UP。"
+	next "（持たせる）@"
 
 MagnetDesc:
-	db   "提高電屬性"
-	next "招式。（攜帶）@"
+	db   "電気技の威力UP。"
+	next "（持たせる）@"
 
 MiracleBerryDesc:
-	db   "治療所有異常"
-	next "狀態。（攜帶）@"
+	db   "状態異常を治す。"
+	next "（持たせる）@"
 
 PearlDesc:
-	db   "美麗的珍珠。"
-	next "只能低價賣出。@"
+	db   "きれいな真珠。"
+	next "安く売れる。@"
 
 BigPearlDesc:
-	db   "又大又美的珍珠。"
-	next "可以高價賣出。@"
+	db   "大きくて美しい真珠。"
+	next "高く売れる。@"
 
 EverStoneDesc:
-	db   "停止進化。"
-	next "（攜帶）@"
+	db   "進化を止める。"
+	next "（持たせる）@"
 
 SpellTagDesc:
-	db   "提高幽靈屬性"
-	next "招式。（攜帶）@"
+	db   "ゴースト技威力UP。"
+	next "（持たせる）@"
 
 RageCandyBarDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ20。@"
 
 GSBallDesc:
-	db   "神秘的"
-	next "精靈球。@"
+	db   "謎めいた"
+	next "モンスターボール。@"
 
 BlueCardDesc:
-	db   "用來累積點數的"
-	next "卡片。@"
+	db   "ポイントを貯める"
+	next "カード。@"
 
 MiracleSeedDesc:
-	db   "提高草屬性"
-	next "招式。（攜帶）@"
+	db   "草技の威力UP。"
+	next "（持たせる）@"
 
 ThickClubDesc:
-	db   "某種骨頭。"
-	next "只能低價賣出。@"
+	db   "何かの骨。"
+	next "安く売れる。@"
 
 FocusBandDesc:
-	db   "有時能撐住"
-	next "不瀕死。（攜帶）@"
+	db   "たまにHP1で耐える。"
+	next "（持たせる）@"
 
 TeruSama8Desc:
 	db   "?@"
 
 EnergyPowderDesc:
-	db   "回復ＨＰ50。"
-	next "很苦。@"
+	db   "HPを50回復。"
+	next "とても苦い。@"
 
 EnergyRootDesc:
-	db   "回復ＨＰ200。"
-	next "很苦。@"
+	db   "HPを200回復。"
+	next "とても苦い。@"
 
 HealPowderDesc:
-	db   "治療所有異常"
-	next "狀態。很苦。@"
+	db   "全状態異常を治す。"
+	next "とても苦い。@"
 
 RevivalHerbDesc:
-	db   "讓瀕死的寶可夢"
-	next "復活。很苦。@"
+	db   "瀕死を復活させる。"
+	next "とても苦い。@"
 
 HardStoneDesc:
-	db   "提高岩石屬性"
-	next "招式。（攜帶）@"
+	db   "岩技の威力UP。"
+	next "（持たせる）@"
 
 LuckyEggDesc:
-	db   "獲得更多"
-	next "經驗值。（攜帶）@"
+	db   "経験値を多く得る。"
+	next "（持たせる）@"
 
 CardKeyDesc:
-	db   "打開廣播塔的"
-	next "鐵門。@"
+	db   "ラジオ塔の鉄の扉を"
+	next "開けるカギ。@"
 
 MachinePartDesc:
-	db   "發電廠的"
-	next "機器零件。@"
+	db   "発電所の"
+	next "機械の部品。@"
 
 EggTicketDesc:
-	db   "可在滿金市的"
-	next "交換處使用。@"
+	db   "コガネの交換所で"
+	next "使える。@"
 
 LostItemDesc:
-	db   "模仿少女弄丟的"
-	next "皮皮玩偶。@"
+	db   "モノマネ娘がなくした"
+	next "ピッピ人形。@"
 
 StardustDesc:
-	db   "美麗的紅沙。"
-	next "可以高價賣出。@"
+	db   "きれいな赤い砂。"
+	next "高く売れる。@"
 
 StarPieceDesc:
-	db   "紅色寶石碎片。"
-	next "能賣很高的價錢。@"
+	db   "赤い宝石のかけら。"
+	next "とても高く売れる。@"
 
 BasementKeyDesc:
-	db   "打開門的"
-	next "鑰匙。@"
+	db   "扉を開ける"
+	next "カギ。@"
 
 PassDesc:
-	db   "磁浮列車的"
-	next "車票。@"
+	db   "リニアの"
+	next "乗車パス。@"
 
 TeruSama9Desc:
 	db   "?@"
@@ -802,16 +802,16 @@ TeruSama11Desc:
 	db   "?@"
 
 CharcoalDesc:
-	db   "提高火屬性"
-	next "招式。（攜帶）@"
+	db   "炎技の威力UP。"
+	next "（持たせる）@"
 
 BerryJuiceDesc:
-	db   "回復寶可夢"
+	db   "ポケモンのHPを"
 	next "ＨＰ20。@"
 
 ScopeLensDesc:
-	db   "提高擊中要害率。"
-	next "（攜帶）@"
+	db   "急所に当たりやすい。"
+	next "（持たせる）@"
 
 TeruSama12Desc:
 	db   "?@"
@@ -820,19 +820,19 @@ TeruSama13Desc:
 	db   "?@"
 
 MetalCoatDesc:
-	db   "提高鋼屬性"
-	next "招式。（攜帶）@"
+	db   "鋼技の威力UP。"
+	next "（持たせる）@"
 
 DragonFangDesc:
-	db   "提高龍屬性"
-	next "招式。（攜帶）@"
+	db   "ドラゴン技威力UP。"
+	next "（持たせる）@"
 
 TeruSama14Desc:
 	db   "?@"
 
 LeftoversDesc:
-	db   "戰鬥中回復ＨＰ。"
-	next "（攜帶）@"
+	db   "戦闘中HP回復。"
+	next "（持たせる）@"
 
 TeruSama15Desc:
 	db   "?@"
@@ -844,16 +844,16 @@ TeruSama17Desc:
 	db   "?@"
 
 MysteryBerryDesc:
-	db   "自己回復ＰＰ。"
-	next "（攜帶）@"
+	db   "自分でPP回復。"
+	next "（持たせる）@"
 
 DragonScaleDesc:
-	db   "稀有的"
-	next "龍屬性道具。@"
+	db   "珍しいドラゴン"
+	next "系の道具。@"
 
 BerserkGeneDesc:
-	db   "提高攻擊"
-	next "但會混亂。@"
+	db   "攻撃が上がるが"
+	next "混乱する。@"
 
 TeruSama18Desc:
 	db   "?@"
@@ -865,136 +865,136 @@ TeruSama20Desc:
 	db   "?@"
 
 SacredAshDesc:
-	db   "讓所有瀕死的"
-	next "寶可夢復活。@"
+	db   "手持ちの瀕死を"
+	next "全員復活させる。@"
 
 HeavyBallDesc:
-	db   "用來捕捉很重的"
-	next "寶可夢。@"
+	db   "重いポケモンを"
+	next "捕まえやすい。@"
 
 FlowerMailDesc:
-	db   "花朵圖案的"
-	next "郵件。（攜帶）@"
+	db   "花柄の"
+	next "メール。（持たせる）@"
 
 LevelBallDesc:
-	db   "用來捕捉等級"
-	next "較低的寶可夢。@"
+	db   "レベルの低い相手を"
+	next "捕まえやすい。@"
 
 LureBallDesc:
-	db   "用來捕捉"
-	next "釣到的寶可夢。@"
+	db   "釣り上げた相手を"
+	next "捕まえやすい。@"
 
 FastBallDesc:
-	db   "用來捕捉很快的"
-	next "寶可夢。@"
+	db   "逃げ足の速い相手を"
+	next "捕まえやすい。@"
 
 TeruSama21Desc:
 	db   "?@"
 
 LightBallDesc:
-	db   "奇妙的電氣球。"
-	next "（攜帶）@"
+	db   "不思議な電気の玉。"
+	next "（持たせる）@"
 
 FriendBallDesc:
-	db   "讓寶可夢變得"
-	next "友好的球。@"
+	db   "ポケモンが懐き"
+	next "やすいボール。@"
 
 MoonBallDesc:
-	db   "用來捕捉月之石"
-	next "進化的寶可夢。@"
+	db   "月の石で進化する"
+	next "相手に効果的。@"
 
 LoveBallDesc:
-	db   "用來捕捉"
-	next "異性的寶可夢。@"
+	db   "異性のポケモンを"
+	next "捕まえやすい。@"
 
 NormalBoxDesc:
-	db   "打開看看"
-	next "裡面有什麼。@"
+	db   "開けて中身を"
+	next "見てみよう。@"
 
 GorgeousBoxDesc:
-	db   "打開看看"
-	next "裡面有什麼。@"
+	db   "開けて中身を"
+	next "見てみよう。@"
 
 SunStoneDesc:
-	db   "讓特定的寶可夢"
-	next "進化。@"
+	db   "特定のポケモンを"
+	next "進化させる。@"
 
 PolkadotBowDesc:
-	db   "提高一般屬性"
-	next "招式。（攜帶）@"
+	db   "ノーマル技威力UP。"
+	next "（持たせる）@"
 
 TeruSama22Desc:
 	db   "?@"
 
 UpGradeDesc:
-	db   "西爾佛公司製造"
-	next "的神秘盒子。@"
+	db   "シルフ社製の"
+	next "不思議な箱。@"
 
 BerryDesc:
-	db   "自己回復ＨＰ10。"
-	next "（攜帶）@"
+	db   "自分でHP10回復。"
+	next "（持たせる）@"
 
 GoldBerryDesc:
-	db   "自己回復ＨＰ30。"
-	next "（攜帶）@"
+	db   "自分でHP30回復。"
+	next "（持たせる）@"
 
 SquirtBottleDesc:
-	db   "用來澆水的"
-	next "水瓶。@"
+	db   "木の実に水をやる"
+	next "じょうろ。@"
 
 TeruSama23Desc:
 	db   "?@"
 
 ParkBallDesc:
-	db   "捕蟲大會用的"
-	next "精靈球。@"
+	db   "虫取り大会用の"
+	next "ボール。@"
 
 RainbowWingDesc:
-	db   "彩虹色的"
-	next "神秘羽毛。@"
+	db   "虹色に輝く"
+	next "不思議な羽根。@"
 
 TeruSama24Desc:
 	db   "?@"
 
 BrickPieceDesc:
-	db   "稀有的"
-	next "瓦片碎片。@"
+	db   "珍しい"
+	next "レンガのかけら。@"
 
 SurfMailDesc:
-	db   "乘龍圖案的"
-	next "郵件。（攜帶）@"
+	db   "ラプラス柄の"
+	next "メール。（持たせる）@"
 
 LiteBlueMailDesc:
-	db   "迷你龍圖案的"
-	next "郵件。（攜帶）@"
+	db   "ミニリュウ柄の"
+	next "メール。（持たせる）@"
 
 PortraitMailDesc:
-	db   "印著主人樣子"
-	next "的郵件。@"
+	db   "持ち主の姿が"
+	next "浮かぶメール。@"
 
 LovelyMailDesc:
-	db   "愛心圖案的"
-	next "郵件。（攜帶）@"
+	db   "ハート柄の"
+	next "メール。（持たせる）@"
 
 EonMailDesc:
-	db   "伊布圖案的"
-	next "郵件。（攜帶）@"
+	db   "イーブイ柄の"
+	next "メール。（持たせる）@"
 
 MorphMailDesc:
-	db   "百變怪圖案的"
-	next "郵件。（攜帶）@"
+	db   "メタモン柄の"
+	next "メール。（持たせる）@"
 
 BlueSkyMailDesc:
-	db   "天空圖案的"
-	next "郵件。（攜帶）@"
+	db   "空柄の"
+	next "メール。（持たせる）@"
 
 MusicMailDesc:
-	db   "天然雀圖案的"
-	next "郵件。（攜帶）@"
+	db   "ネイティ柄の"
+	next "メール。（持たせる）@"
 
 MirageMailDesc:
-	db   "夢幻圖案的"
-	next "郵件。（攜帶）@"
+	db   "ミュウ柄の"
+	next "メール。（持たせる）@"
 
 TeruSama25Desc:
 	db   "?@"

@@ -31,85 +31,85 @@ BattleTowerOutsideSign:
 	jumptext BattleTowerOutsideSignText
 
 BattleTowerOutsideYoungsterText_NotYetOpen: ; unreferenced
-	text "哇，對戰塔好高大"
-	line "啊！抬頭看到脖子"
-	cont "都痠了。"
+	text "わあ バトルタワー"
+	line "すごい高いねえ！"
+	cont "首がいたくなるよ。"
 	done
 
 BattleTowerOutsideYoungsterText_Mobile: ; unreferenced
-	text "哇，對戰塔好高大"
-	line "啊！"
+	text "わあ バトルタワー"
+	line "大きいなあ！"
 
-	para "裡面聚集了那麼多"
-	line "訓練家，肯定也有"
-	cont "各式各樣的寶可夢"
-	cont "吧。"
+	para "あそこにたくさん"
+	line "トレーナーが集まって"
+	cont "いろんなポケモンも"
+	cont "いるんだろうね。"
 	done
 
 BattleTowerOutsideYoungsterText:
-	text "哇，對戰塔好高大"
-	line "啊！"
+	text "わあ バトルタワー"
+	line "大きいなあ！"
 
-	para "裡面一定有好多種"
-	line "寶可夢吧！"
+	para "きっとたくさんの"
+	line "ポケモンがいるよね！"
 	done
 
 BattleTowerOutsideBeautyText_NotYetOpen: ; unreferenced
-	text "這裡到底是做什麼"
-	line "的地方呢？"
+	text "ここっていったい"
+	line "何をする場所なの？"
 
-	para "聽名字的話，應該"
-	line "是進行寶可夢對戰"
-	cont "的地方吧。"
+	para "名前からすると"
+	line "ポケモン勝負をする"
+	cont "場所っぽいよね。"
 	done
 
 BattleTowerOutsideBeautyText:
-	text "只能派三隻寶可夢"
-	line "出場。"
+	text "出られるポケモンは"
+	line "3匹だけなんだ。"
 
-	para "要決定派哪三隻"
-	line "上場對戰，真是"
-	cont "傷腦筋呢……"
+	para "どの3匹を"
+	line "勝負に出すか"
+	cont "なやんじゃうな……"
 	done
 
 BattleTowerOutsideSailorText_Mobile: ; unreferenced
-	text "嘿嘿嘿……"
-	line "我是偷偷蹺班跑到"
-	cont "這裡來的。"
+	text "ふふふ……"
+	line "仕事をさぼって"
+	cont "来ちゃったよ。"
 
-	para "在當上室長之前，"
-	line "我絕對不會放棄！"
+	para "リーダーになるまで"
+	line "あきらめないぞ！"
 	done
 
 BattleTowerOutsideSailorText:
-	text "嘿嘿嘿，我是偷偷"
-	line "蹺班溜出來的。"
+	text "ふふふ、仕事を"
+	line "抜け出してきたよ。"
 
-	para "在贏得勝利之前，"
-	line "我絕不罷休！"
+	para "勝つまでは絶対に"
+	line "やめられないぞ！"
 
-	para "我一定要全勝奪冠"
-	line "！非贏不可！"
+	para "全勝して優勝するぞ！"
+	line "絶対に勝つんだ！"
 	done
 
 BattleTowerOutsideSignText_NotYetOpen: ; unreferenced
-	text "對戰塔"
+	text "バトルタワー"
 	done
 
 BattleTowerOutsideSignText:
-	text "對戰塔"
+	text "バトルタワー"
 
-	para "迎接終極訓練家"
-	line "挑戰！"
+	para "最強のトレーナー"
+	line "挑戦を待つ！"
 	done
 
 BattleTowerOutsideText_DoorsClosed: ; unreferenced
-	text "對戰塔的大門"
-	line "緊閉著……"
+	text "バトルタワーの扉は"
+	line "かたく閉ざされてる…"
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced
-	text "大門開著！"
+	text "扉が開いている！"
 	done
 
 BattleTowerOutside_MapEvents:

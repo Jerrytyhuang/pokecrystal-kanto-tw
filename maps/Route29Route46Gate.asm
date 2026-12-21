@@ -14,17 +14,17 @@ Route29Route46GateYoungsterScript:
 	jumptextfaceplayer Route29Route46GateYoungsterText
 
 Route29Route46GateOfficerText:
-	text "斷崖是爬不上去的。"
-	para "不過可以從上面"
-	line "跳下來抄近路。"
+	text "だんさはのぼれないぞ。"
+	para "でもうえから"
+	line "とびおりられるんだ。"
 	done
 
 Route29Route46GateYoungsterText:
-	text "從這裡過去"
-	line "會出現不同種類的"
-	cont "寶可夢。"
-	para "想要全部抓到的話，"
-	line "就得到處找找。"
+	text "このさきには"
+	line "べつのしゅるいの"
+	cont "ポケモンがいるよ。"
+	para "ぜんぶあつめたいなら"
+	line "いろいろさがしてね。"
 	done
 
 Route29Route46Gate_MapEvents:

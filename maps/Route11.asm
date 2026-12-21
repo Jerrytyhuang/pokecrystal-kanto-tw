@@ -64,39 +64,39 @@ Route11HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 YoungsterOwenSeenText:
-	text "寶可夢對戰不能"
-	line "作弊！"
+	text "しょうぶで ずるは"
+	line "ダメ だぞ！"
 
-	para "我們來光明正大"
-	line "一決勝負吧！"
+	para "どうどうと"
+	line "しょうぶ しようぜ！"
 	done
 
 YoungsterOwenBeatenText:
-	text "咦？怎麼會"
-	line "變成這樣？"
+	text "あれ？ どうして"
+	line "こうなった んだ？"
 	done
 
 YoungsterOwenAfterBattleText:
-	text "我光明正大地"
-	line "堂堂正正戰鬥了。"
+	text "どうどうと"
+	line "たたかった さ。"
 
-	para "我一點也不後悔！"
+	para "くいは ないぜ！"
 	done
 
 YoungsterJasonSeenText:
-	text "穿短褲走進草叢"
-	line "感覺有點癢癢的"
-	cont "呢。"
+	text "たんパンで くさむらに"
+	line "はいると チクチク"
+	cont "するな。"
 	done
 
 YoungsterJasonBeatenText:
-	text "哎呀呀！"
-	line "我被輾壓了！"
+	text "うわああ！"
+	line "やられた ぜ！"
 	done
 
 YoungsterJasonAfterBattleText:
-	text "我要去草叢裡"
-	line "抓更多寶可夢！"
+	text "くさむらで もっと"
+	line "つかまえて くるぞ！"
 	done
 
 PsychicHermanSeenText:
@@ -110,32 +110,32 @@ PsychicHermanBeatenText:
 PsychicHermanAfterBattleText:
 	text "…"
 
-	para "我居然閉著眼睛"
-	line "輸掉了…"
+	para "めを とじたまま"
+	line "まけちまった…"
 	done
 
 PsychicFidelSeenText:
-	text "我看見了…"
+	text "みえた ぞ…"
 
-	para "關於你的一切"
-	line "我都看見了…"
+	para "きみの ことが"
+	line "すべて みえた…"
 	done
 
 PsychicFidelBeatenText:
-	text "我沒預料到你會"
-	line "這麼強…"
+	text "ここまで つよいとは"
+	line "おもわなかった…"
 	done
 
 PsychicFidelAfterBattleText:
-	text "信念的力量…"
+	text "しんじる ちから…"
 
-	para "你是因為相信"
-	line "自己的寶可夢"
-	cont "才會這麼強。"
+	para "ポケモンをしんじるから"
+	line "こんなに つよい"
+	cont "んだな。"
 	done
 
 Route11SignText:
-	text "11號道路"
+	text "11ばん どうろ"
 	done
 
 Route11_MapEvents:

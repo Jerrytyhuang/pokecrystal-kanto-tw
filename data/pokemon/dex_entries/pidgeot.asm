@@ -1,10 +1,10 @@
-	db "鳥@" ; species name
+	db "とり@" ; species name
 	dw 15, 395 ; height (dm), weight (hg)
 
-	db   "極為優秀的視力"
-	next "讓牠即使在高於"
-	next "地面一千公尺的"
+	db   "とても優れた視力を"
+	next "持ち、千メートルの"
+	next "上空を飛びながらも"
 
-	page "高空飛行，也能"
-	next "清楚看見水面上"
-	next "跳躍的鯉魚王。@"
+	page "水面を跳ねる"
+	next "コイキングの姿を"
+	next "見つけられる。@"

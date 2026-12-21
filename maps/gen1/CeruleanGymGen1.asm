@@ -132,127 +132,127 @@ CeruleanGymG1GuideScript:
 
 
 TrainerPicnickerCeruleanGymG1SeenText:
-	text "對付你，我一個人就"
-	line "綽綽有餘了！"
-	para "小霞可以等一等！"
+	text "おまえなんか オレ"
+	line "一人で十分だ！"
+	para "カスミは後回しだ！"
 	done
 
 TrainerPicnickerCeruleanGymG1BeatenText:
-	text "你把我打垮了！"
+	text "やられちまったぜ！"
 	done
 
 TrainerPicnickerCeruleanGymG1AfterText:
-	text "你得多和其他訓練家"
-	line "對戰，才知道自己真"
-	cont "正的實力。"
+	text "ほかの トレーナーとも"
+	line "たたかって じぶんの"
+	cont "実力を知るんだな。"
 	done
 
 TrainerSwimmerMCeruleanGymG1SeenText:
-	text "嘩啦！"
-	para "我是第一個！上吧！"
+	text "ざぱーん！"
+	para "いちばんて！いくわよ！"
 	done
 
 TrainerSwimmerMCeruleanGymG1BeatenText:
-	text "怎麼可能！"
+	text "そんな ばかな！"
 	done
 
 TrainerSwimmerMCeruleanGymG1AfterText:
-	text "小霞會越來越強的！"
-	para "她才不會輸給你這種"
-	line "人！"
+	text "カスミは もっとつよく"
+	para "なるのよ！お前なんかに"
+	line "まけるはず ないわ！"
 	done
 
 CeruleanGymG1MistyIntroText:
-	text "嗨，你是新面孔吧！"
-	para "你對寶可夢有什麼方"
-	line "針？你的作風是什麼"
+	text "やあ初めての顔ね！"
+	para "あなたの ポケモンに"
+	line "たいする ポリシーは？"
 	cont "？"
-	para "我的方針就是用水屬"
-	line "性寶可夢全力進攻！"
-	para "世界知名的美少女小"
-	line "霞，就是你的對手！"
-	para "準備好了嗎，小可愛"
+	para "あたしの ポリシーは"
+	line "水タイプで攻めること！"
+	para "せかいの びしょうじょ"
+	line "カスミが あいてよ！"
+	para "じゅんびは いい？"
 	line "？"
 	done
 
 CeruleanGymG1MistyWinText:
-	text "真不敢相信我輸了！"
-	para "好吧！"
-	para "就把藍色徽章給你，"
-	line "證明你打贏了我！"
+	text "まけちゃった なんて！"
+	para "わかったわ！"
+	para "ブルーバッジをあげる。"
+	line "かたせた しょうこよ！"
 	prompt
 
 CeruleanGymG1ReceivedBadgeText:
-	text "<PLAYER>得到了"
-	line "藍色徽章！"
+	text "<PLAYER>は"
+	line "ブルーバッジ入手！"
 	done
 
 CeruleanGymG1BadgeInfoText:
-	text "有了藍色徽章，等級"
-	line "30以下的寶可夢都會"
-	cont "聽你的話！"
-	para "就連交換來的寶可夢"
-	line "也一樣！"
-	para "而且，現在你隨時都"
-	line "能使用居合斬了！"
-	para "居合斬可以砍掉小樹"
-	line "，開出新的道路！"
-	para "我最喜歡的招式學習"
-	line "器也送給你吧！"
+	text "ブルーバッジで Lv30"
+	line "までの ポケモンが"
+	cont "いうことを きくわ！"
+	para "交換したポケモンも"
+	line "おなじ なのよ！"
+	para "それに いあいぎりも"
+	line "いつでも つかえるわ！"
+	para "いあいぎりで細い木を"
+	line "きって すすめるの！"
+	para "あたしの おきにいりの"
+	line "わざマシンもあげるわ！"
 	done
 
 CeruleanGymG1TMExplanationText:
-	text "學習器１１是大晴天！"
-	para "能讓陽光變強，提升"
-	line "火屬性招式的威力！"
+	text "わざマシン11にほんばれ"
+	para "ひざしを つよくして"
+	line "炎の威力アップ！"
 	done
 
 CeruleanGymG1NoRoomText:
-	text "你最好先整理一下包"
-	line "包！"
+	text "荷物を整理してから"
+	line "きたほうが いいわよ！"
 	done
 
 CeruleanGymG1RematchAskText:
-	text "又是你啊！"
-	para "我的寶可夢也變強了"
+	text "また あなたね！"
+	para "あたしの ポケモンも"
 	line "。"
-	para "要再比一場嗎？"
+	para "もう一度勝負する？"
 	done
 
 CeruleanGymG1RematchAcceptText:
-	text "好！這次我可不會手"
-	line "下留情！"
+	text "よし！こんどは"
+	line "てかげん しないわよ！"
 	done
 
 CeruleanGymG1RematchWinText:
-	text "你果然很強！"
+	text "やっぱり つよいわね！"
 	prompt
 
 CeruleanGymG1RematchAfterText:
-	text "真是場好對戰！隨時"
-	line "再來挑戰！"
+	text "いい勝負だったわ！"
+	line "また挑戦してね！"
 	done
 
 CeruleanGymG1RematchDeclineText:
-	text "下次再來挑戰吧！"
+	text "また こんどね！"
 	done
 
 CeruleanGymG1GuideText:
-	text "喲！未來的冠軍！"
-	para "給你一點建議！"
-	para "館主小霞是使用水屬"
-	line "性寶可夢的高手！"
-	para "你可以用草屬性寶可"
-	line "夢吸乾牠們的水！"
-	para "或是用電擊電暈牠們"
+	text "よう未来のチャンピオン"
+	para "助言してやるぜ！"
+	para "リーダーの カスミは"
+	line "水タイプのプロだぜ！"
+	para "くさタイプで みずを"
+	line "すいとっても いいし"
+	para "電気でしびれさせろ！"
 	line "！"
 	done
 
 CeruleanGymG1GuideWonText:
-	text "你打贏小霞了！我就"
-	line "說吧！"
-	para "你和我，真是絕佳的"
-	line "組合！"
+	text "カスミに勝ったんだな！"
+	line "言った通りだろ！"
+	para "オレと おまえは"
+	line "最高のコンビだぜ！"
 	done
 CeruleanGymGen1_MapEvents:
 	db 0, 0 ; filler

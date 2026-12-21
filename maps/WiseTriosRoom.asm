@@ -129,156 +129,156 @@ WiseTriosRoomSageAllowsPassageMovement:
 	step_end
 
 WiseTriosRoomSage1Text:
-	text "令人驚嘆…"
+	text "おどろきじゃ！"
 
-	para "水君、炎帝和雷公"
-	line "竟從沉睡中甦醒了…"
+	para "スイクン、エンテイ、"
+	line "ライコウがめざめたか…"
 
-	para "傳說要成真了嗎？"
+	para "でんせつはほんとうか？"
 	done
 
 WiseTriosRoomSage2Text:
-	text "我們平常在燒焦塔"
-	line "修行，但從沒聽說過"
-	cont "那裡有出現洞。"
+	text "やけたとうでしゅぎょう"
+	line "しておるがあんなあなは"
+	cont "きいたことがない。"
 
-	para "一定是有人故意"
-	line "弄出來的。"
+	para "だれかがわざと"
+	line "あけたにちがいない。"
 	done
 
 WiseTriosRoomSage3BlocksExitText:
-	text "擁有圓朱道館"
-	line "徽章的人可以進入"
-	cont "鈴鐺塔。"
+	text "エンジュジムのバッジを"
+	line "もつものはスズのとうに"
+	cont "はいれる。"
 
-	para "不過，既然水君、"
-	line "雷公和炎帝已經"
-	cont "甦醒，請不要進去！"
+	para "だがスイクンたちが"
+	line "めざめたからには"
+	cont "はいるな！"
 	done
 
 WiseTriosRoomSage3Text:
-	text "我們三賢者"
-	line "是傳說寶可夢的"
-	cont "守護者。"
+	text "われら3にんのぼんずは"
+	line "でんせつのポケモンの"
+	cont "まもりてじゃ。"
 	done
 
 SageGakuSeenText:
-	text "傳說當能觸動"
-	line "寶可夢心靈的訓練家"
-	cont "出現時，"
+	text "ポケモンのこころに"
+	line "ふれるトレーナーが"
+	cont "あらわれるとき"
 
-	para "會有寶可夢現身"
-	line "在鈴鐺塔考驗他。"
+	para "スズのとうでポケモンが"
+	line "ためすという。"
 
-	para "傳說成真了！"
+	para "でんせつがほんとうに！"
 
-	para "傳說的寶可夢水君"
-	line "已經降臨了！"
+	para "でんせつのスイクンが"
+	line "あらわれたのじゃ！"
 
-	para "我們三賢者將測試"
-	line "你是否有資格進入！"
+	para "おまえにしかくがあるか"
+	line "われらがためす！"
 	done
 
 SageGakuBeatenText:
-	text "比我們想的還強？"
-	line "或許吧…"
+	text "おもったよりつよいか？"
+	line "そうかもしれぬ……"
 	done
 
 SageGakuAfterBattleText:
-	text "啊，說看到睡著的"
-	line "水君、炎帝和雷公的"
-	cont "人就是你嗎？"
+	text "ねむっている3びきを"
+	line "みたというのは"
+	cont "おまえのことか？"
 
-	para "真令人難以置信！"
+	para "しんじられぬ！"
 
-	para "傳說牠們在沉睡時"
-	line "是不可能被看到的…"
+	para "ねむっているすがたは"
+	line "みえないはずなのじゃ…"
 	done
 
 SageMasaSeenText:
-	text "你能被託付"
-	line "真相嗎？"
+	text "しんじつをたくしても"
+	line "よいものか？"
 
-	para "我必須確認"
-	line "你的資格。"
+	para "おまえのしかくを"
+	line "たしかめねばならぬ。"
 	done
 
 SageMasaBeatenText:
-	text "…我就告訴你"
-	line "真相吧…"
+	text "……しんじつを"
+	line "かたろう……"
 	done
 
 SageMasaAfterBattleText:
-	text "過去，這裡有兩座"
-	line "九層高塔。"
+	text "むかしここには9かいの"
+	line "とうが2つあった。"
 
-	para "據說能喚醒寶可夢的"
-	line "鐘之塔，"
+	para "ポケモンをめざめさせる"
+	line "かねのとうと"
 
-	para "以及據說讓寶可夢"
-	line "棲息的鈴鐺塔。"
+	para "ポケモンをやすませる"
+	line "スズのとうじゃ。"
 
-	para "從塔頂看出去的景色"
-	line "一定非常壯麗吧。"
+	para "うえからのながめは"
+	line "それはみごとだったろう"
 
-	para "當時有一隻巨大的"
-	line "銀色寶可夢棲息在"
-	cont "鐘之塔頂端。"
+	para "かねのとうのてっぺん"
+	line "にはぎんいろの"
+	cont "おおきなポケモンがいた"
 
-	para "然而…"
+	para "しかし……"
 
-	para "約一百五十年前，"
-	line "一道閃電擊中了"
-	cont "其中一座塔。"
+	para "150ねんほどまえ"
+	line "ひとつのとうに"
+	cont "かみなりがおちた。"
 
-	para "熊熊烈火燃燒了"
-	line "整整三天。"
+	para "ほのおは3にちのあいだ"
+	line "もえつづけた。"
 
-	para "最後一場突如其來的"
-	line "大雨才熄滅了火勢。"
+	para "とつぜんのおおあめで"
+	line "ようやくひがきえた。"
 
-	para "那就是燒焦塔的"
-	line "由來。"
+	para "それがやけたとうの"
+	line "はじまりじゃ。"
 	done
 
 SageKojiSeenText:
-	text "讓我見識一下"
-	line "你的力量吧！"
+	text "おまえのちからを"
+	line "みせてみよ！"
 	done
 
 SageKojiBeatenText:
-	text "太強了！"
-	line "為什麼？"
+	text "つよい！"
+	line "なぜじゃ？"
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "你…就是傳說寶可夢"
-	line "等待的訓練家嗎？"
+	text "おまえが……でんせつの"
+	line "まつトレーナーなのか？"
 	done
 
 SageKojiAfterBattleSpeechText:
-	text "我明白了…"
+	text "わかった……"
 
-	para "我們三賢者肩負著"
-	line "守護傳說寶可夢的"
-	cont "責任。"
+	para "われらにはでんせつの"
+	line "ポケモンをまもる"
+	cont "せきにんがある。"
 
-	para "只有擁有真正力量與"
-	line "真誠心靈的人，"
-	cont "我們才會放行。"
+	para "ほんとうのちからと"
+	line "こころをもつものだけ"
+	cont "とおすのじゃ。"
 
-	para "請往前走，"
-	line "進入鈴鐺塔吧。"
+	para "すすむがよい。"
+	line "スズのとうへはいれ。"
 
-	para "水君會在那裡"
-	line "考驗你的。"
+	para "スイクンがそこで"
+	line "おまえをためすだろう。"
 	done
 
 SageKojiAfterBattleFinalText:
-	text "請往前走吧。"
+	text "すすむがよい。"
 
-	para "水君會在那裡"
-	line "考驗你的。"
+	para "スイクンがそこで"
+	line "おまえをためすだろう。"
 	done
 
 WiseTriosRoom_MapEvents:

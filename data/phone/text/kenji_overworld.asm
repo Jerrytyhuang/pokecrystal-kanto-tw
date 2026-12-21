@@ -1,61 +1,61 @@
 KenjiAskNumber1Text:
-	text "剛才的對戰真是太"
-	line "精彩了！"
+	text "さっきのしょうぶは"
+	line "みごとだったぞ！"
 
-	para "我想留個紀念好記"
-	line "住你！"
+	para "おまえのことを"
+	line "わすれたくない！"
 
-	para "或許留個電話號碼"
-	line "不錯？"
+	para "でんわばんごうでも"
+	line "こうかんするか？"
 
-	para "雖然我忙著修行不"
-	line "太能常聊天……"
+	para "しゅぎょうちゅうだから"
+	line "たくさんはなせないが…"
 	done
 
 KenjiAskNumber2Text:
-	text "雖然修行時不太方"
-	line "便聊天，但你願意"
-	cont "記下我的號碼嗎？"
+	text "しゅぎょうでいそがしい"
+	line "がおれのばんごうを"
+	cont "おぼえておくか？"
 	done
 
 KenjiNumberAcceptedText:
-	text "我必須更加刻苦修"
-	line "行，成為最強的武"
-	cont "道家！"
+	text "もっとしゅぎょうして"
+	line "さいきょうのからておう"
+	cont "をめざすぞ！"
 	done
 
 KenjiNumberDeclinedText:
-	text "如果你改天想要我"
-	line "的號碼，再來找我"
-	cont "吧。"
+	text "きがかわったらまた"
+	line "おれのところに"
+	cont "こえをかけろよ。"
 	done
 
 KenjiPhoneFullText:
-	text "你的電話簿似乎滿"
-	line "了。"
+	text "でんわちょうが"
+	line "いっぱいみたいだな。"
 
-	para "晚點再來吧！"
+	para "またあとできな！"
 	done
 
 KenjiGiftText:
-	text "<PLAYER>，我想好"
-	line "好謝謝你！"
+	text "<PLAYER>、おれいを"
+	line "いいたかったんだ！"
 
-	para "我一直都是一個人"
-	line "在修行……"
+	para "ずっとひとりきりで"
+	line "しゅぎょうしていた……"
 
-	para "你願意特地打電話"
-	line "給我，我真的很開"
-	cont "心……"
+	para "わざわざでんわを"
+	line "くれてほんとうに"
+	cont "うれしかったぞ……"
 
-	para "這個我想送給你！"
+	para "これをうけとってくれ！"
 	done
 
 KenjiPackFullText:
-	text "以你的腕力已經拿"
-	line "不下更多東西了！"
+	text "おまえのもちものが"
+	line "いっぱいみたいだな！"
 
-	para "等你清出包包空間"
-	line "之前，我先幫你保"
-	cont "管著！"
+	para "あけてくるまでは"
+	line "おれがあずかって"
+	cont "おいてやるぞ！"
 	done

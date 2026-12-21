@@ -224,86 +224,86 @@ Route42SuicuneMovement:
 	step_end
 
 FisherTullySeenText:
-	text "讓你見識一下我"
-	line "釣上來的寶可夢有"
-	cont "多厲害吧！"
+	text "釣り上げた"
+	line "ポケモンの強さを"
+	cont "見せてやろう！"
 	done
 
 FisherTullyBeatenText:
-	text "什麼？不應該這樣"
-	line "啊。"
+	text "なんだって？"
+	line "おかしいなあ。"
 	done
 
 FisherTullyAfterBattleText:
-	text "我想靠自己釣到的"
-	line "寶可夢成為冠軍。"
+	text "自分で釣った"
+	line "ポケモンで王者になる"
 
-	para "這才是釣魚最棒的"
-	line "樂趣！"
+	para "それが釣りの"
+	line "醍醐味だぜ！"
 	done
 
 HikerBenjaminSeenText:
-	text "啊，在戶外真是"
-	line "舒服！感覺好自由"
+	text "外は気持ちいいな！"
+	line "自由って感じだ！"
 	cont "！"
 	done
 
 HikerBenjaminBeatenText:
-	text "嘎哈哈哈！"
+	text "ガハハハハ！"
 	done
 
 HikerBenjaminAfterBattleText:
-	text "只要仰望廣闊的"
-	line "天空，輸掉對戰也"
-	cont "算不了什麼了！"
+	text "広い空を見上げれば"
+	line "勝負に負けても"
+	cont "ちっぽけな事さ！"
 	done
 
 PokemaniacShaneSeenText:
-	text "喂！"
+	text "おい！"
 
-	para "這裡是我的秘密"
-	line "基地！外人快滾！"
+	para "ここはオレの秘密"
+	line "基地だ！出ていけ！"
 	done
 
 PokemaniacShaneBeatenText:
-	text "早知道就先用我的"
-	line "月之石了……"
+	text "つきのいしを先に"
+	line "使っておけば…"
 	done
 
 PokemaniacShaneAfterBattleText:
-	text "你正在收集寶可夢"
-	line "圖鑑嗎？"
+	text "ポケモン図鑑を"
+	line "集めているのかい？"
 
-	para "哇，你一定見過"
-	line "不少稀有的寶可夢"
-	cont "吧！"
+	para "すごいな、珍しい"
+	line "ポケモンにも"
+	cont "会ったんだろうな！"
 
-	para "拜託讓我看看嘛。"
-	line "求你了？"
+	para "見せてくれよ。"
+	line "頼むよ？"
 	done
 
 Route42Sign1Text:
-	text "42號道路"
+	text "42ばんどうろ"
 
-	para "圓朱市 － 卡吉鎮"
+	para "エンジュ—チョウジ"
 	done
 
 MtMortarSign1Text:
-	text "擂缽山"
+	text "スリバチやま"
 
-	para "洞內有瀑布洞窟"
+	para "中に滝の洞窟あり"
 	done
 
 MtMortarSign2Text:
-	text "擂缽山"
+	text "スリバチやま"
 
-	para "洞內有瀑布洞窟"
+	para "中に滝の洞窟あり"
 	done
 
 Route42Sign2Text:
-	text "42號道路"
+	text "42ばんどうろ"
 
-	para "圓朱市 － 卡吉鎮"
+	para "エンジュ—チョウジ"
 	done
 
 Route42_MapEvents:

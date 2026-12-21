@@ -1,77 +1,77 @@
 LizAnswerPhoneText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "早安。"
+	para "あ、<PLAY_G>。"
+	line "おはよう。"
 	done
 
 LizAnswerPhoneDayText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "最近好嗎？"
+	para "あ、<PLAY_G>。"
+	line "げんきにしてる？"
 	done
 
 LizAnswerPhoneNiteText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "晚安。"
+	para "あ、<PLAY_G>。"
+	line "こんばんは。"
 	done
 
 LizGreetText:
-	text "早安，<PLAY_G>。"
+	text "おはよう、<PLAY_G>"
 
-	para "我是@"
+	para "あたし@"
 	text_ram wStringBuffer3
 	text "。"
-	line "你還在睡覺嗎？"
+	line "まだねていたの？"
 	done
 
 LizGreetDayText:
-	text "嗨，<PLAY_G>。"
-	line "我是@"
+	text "やあ、<PLAY_G>。"
+	line "あたし@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "你最近過得怎麼樣"
-	line "呀？"
+	para "さいきんどうしてる"
+	line "かな？"
 	done
 
 LizGreetNiteText:
-	text "晚安，<PLAY_G>。"
+	text "こんばんは<PLAY_G>"
 
-	para "我是@"
+	para "あたし@"
 	text_ram wStringBuffer3
 	text "。"
-	line "你還醒著嗎？"
+	line "まだおきてる？"
 	done
 
 LizGenericText:
-	text "我剛好有點空，就"
-	line "打電話給你了。"
+	text "ちょっとひまだった"
+	line "からでんわしたの。"
 
-	para "對了，你的寶可夢"
-	line "們還好嗎？"
+	para "そういえばきみの"
+	line "ポケモンはげんき？"
 
-	para "我每天都會帶"
+	para "まいにち"
 	line "@"
 	text_ram wStringBuffer4
-	text "去桔梗"
-	cont "市的寶可夢中心，"
+	text "をキキョウ"
+	cont "のセンターにつれてく"
 
-	para "所以牠的狀況超級"
-	line "棒喔！"
+	para "からいつでも"
+	line "バッチリげんきよ！"
 
-	para "我跟櫃台小姐都變"
-	line "成好朋友了呢！"
+	para "うけつけのおねえさん"
+	line "ともなかよしなのよ！"
 	done

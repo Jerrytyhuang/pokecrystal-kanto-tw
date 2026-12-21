@@ -1,10 +1,10 @@
-	db "新種@" ; species name
+	db "しんしゅ@" ; species name
 	dw 4, 40 ; height (dm), weight (hg)
 
-	db   "因為牠能夠學會"
-	next "世上所有的招式，"
-	next "所以有不少學者"
+	db   "あらゆる技を覚える"
+	next "ことができるため、"
+	next "すべてのポケモンの"
 
-	page "開始著手研究牠"
-	next "究竟是不是所有"
-	next "寶可夢的共同祖先。@"
+	page "祖先ではないかと"
+	next "研究を始める学者も"
+	next "多いのだ。@"

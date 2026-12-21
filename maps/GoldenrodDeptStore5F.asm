@@ -139,66 +139,66 @@ GoldenrodDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
-	text "您好。哎呀，您的寶"
-	line "可夢……"
+	text "こんにちは。あら、その"
+	line "ポケモン…"
 	done
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
-	text "牠非常親近您呢。"
-	para "這個招式一定非常適"
-	line "合感情這麼好的你們"
+	text "よく なついて ますね。"
+	para "なかよしな ふたりに"
+	line "ぴったりなわざマシンよ"
 	cont "！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
-	text "真是太可愛了！"
-	para "請教牠厲害的招式學"
-	line "習器吧。"
+	text "かわいい わね！"
+	para "いい わざマシンを"
+	line "おぼえさせてあげてね。"
 	done
 
 GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
-	text "牠看起來有點邪惡呢"
-	line "……教牠這招學習器怎"
-	cont "麼樣？"
+	text "ちょっと こわいかな…"
+	line "この わざマシンなんて"
+	cont "どう？"
 	done
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
-	text "這裡一定有最適合您"
-	line "寶可夢的招式學習器"
+	text "きっと ぴったりな"
+	line "わざマシンがあるわよ。"
 	cont "。"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
-	text "神秘禮物！"
-	para "只要嗶一聲，就能收"
-	line "到一份小禮物喔。"
+	text "ふしぎな おくりもの！"
+	para "ピッとする だけで"
+	line "プレゼントがもらえるよ"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
-	text "「神秘禮物」功能需要"
-	line "使用 Game Boy Colo"
-	cont "r 主機。"
+	text "ふしぎなおくりもの は"
+	line "ゲームボーイカラーで"
+	cont "つかえます。"
 	done
 
 GoldenrodDeptStore5FLassText:
-	text "每逢星期天，會有位"
-	line "大姐姐來看大家的寶"
-	cont "可夢。"
-	para "她甚至還會送招式學"
-	line "習器喔！"
+	text "にちようび に"
+	line "おねえさんがポケモンを"
+	cont "みに くるのよ。"
+	para "わざマシンもくれること"
+	line "が あるのよ！"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "交換來的寶可夢是不"
-	line "能改名字的。"
-	para "那名字寄託著原本訓"
-	line "練家的心意呢。"
+	text "こうかんしたポケモンの"
+	line "なまえはかえられない。"
+	para "まえの トレーナーの"
+	line "おもいがこもってるの。"
 	done
 
 GoldenrodDeptStore5FDirectoryText:
-	text "打造專屬你的寶可夢"
-	para "5樓 招式學習器專"
-	line "區"
+	text "きみの ポケモンを"
+	para "5かい わざマシン"
+	line "コーナー"
 	done
 
 GoldenrodDeptStore5F_MapEvents:

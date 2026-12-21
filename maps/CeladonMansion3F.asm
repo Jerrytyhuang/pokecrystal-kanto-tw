@@ -82,20 +82,20 @@ CeladonMansion3FReferenceMaterial:
 	jumptext CeladonMansion3FReferenceMaterialText
 
 GameFreakGameDesignerText:
-	text "這樣啊！"
+	text "そうか！"
 
-	para "我是遊戲企劃！"
+	para "ぼくはゲームデザイナー"
 
-	para "要收齊圖鑑"
-	line "雖然不容易，"
-	cont "但請別放棄喔！"
+	para "ずかんをかんせい"
+	line "させるのはたいへんだが"
+	cont "あきらめないでね！"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "哇！太厲害了！"
-	line "你完成了圖鑑！"
+	text "うわあ！すごい！"
+	line "ずかんかんせいだな！"
 
-	para "恭喜你！"
+	para "おめでとう！"
 	done
 
 GameFreakGameDesignerPauseForDiplomaText:
@@ -103,76 +103,76 @@ GameFreakGameDesignerPauseForDiplomaText:
 	done
 
 GameFreakGameDesignerAfterDiplomaText:
-	text "美術設計師會為你"
-	line "印製表揚狀喔。"
+	text "グラフィッカーが"
+	line "ひょうしょうじょうを"
 
-	para "快去向大家"
-	line "炫耀一下吧！"
+	para "いんさつしてくれるよ。"
+	line "みんなにじまんしよう！"
 	done
 
 GameFreakGraphicArtistText:
-	text "我是美術設計師。"
+	text "ぼくはグラフィッカー。"
 
-	para "主角就是我畫的！"
+	para "きみをかいたのさ！"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "我是美術設計師。"
+	text "ぼくはグラフィッカー。"
 
-	para "喔，你已經完成"
-	line "寶可夢圖鑑了嗎？"
+	para "おお、ずかんを"
+	line "かんせいさせたのかい？"
 
-	para "要我幫你印出"
-	line "表揚狀嗎？"
+	para "ひょうしょうじょうを"
+	line "いんさつしようか？"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "如果想印表揚狀，"
-	line "隨時告訴我一聲。"
+	text "いんさつしたいときは"
+	line "いつでもいってね。"
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "好像出了點問題，"
-	line "只好取消列印了。"
+	text "ちょっとぐあいがわるく"
+	line "ちゅうしになっちゃった"
 	done
 
 GameFreakProgrammerText:
-	text "我嗎？我是"
-	line "程式設計師。"
+	text "ぼくかい？ぼくは"
+	line "プログラマーさ。"
 
-	para "去玩玩看"
-	line "拉霸機吧！"
+	para "スロットマシンで"
+	line "あそんでみてよ！"
 	done
 
 GameFreakCharacterDesignerText:
-	text "雙胞胎是不是"
-	line "很可愛呢？"
+	text "ふたごちゃんって"
+	line "かわいいよね？"
 
-	para "阿蜜也很漂亮呢。"
+	para "ミカンもかわいいな。"
 
-	para "啊，我好喜歡！"
+	para "ああ、だいすきだ！"
 	done
 
 CeladonMansion3FDevRoomSignText:
 	text "GAME FREAK"
-	line "開發室"
+	line "かいはつしつ"
 	done
 
 CeladonMansion3FDrawingText:
-	text "這是一幅畫得非常"
-	line "細緻的美少女插畫。"
+	text "きれいにえがかれた"
+	line "おんなのこのえだ。"
 	done
 
 CeladonMansion3FGameProgramText:
-	text "這是遊戲程式。"
-	line "亂動的話說不定會"
-	cont "出現程式錯誤喔！"
+	text "ゲームのプログラムだ。"
+	line "いじるとバグが"
+	cont "でちゃうかも！"
 	done
 
 CeladonMansion3FReferenceMaterialText:
-	text "塞滿了各種"
-	line "參考資料。"
-	cont "甚至還有皮皮玩偶。"
+	text "いろんなしりょうが"
+	line "ぎっしりつまって"
+	cont "ピッピのにんぎょうも。"
 	done
 
 CeladonMansion3F_MapEvents:

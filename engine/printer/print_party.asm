@@ -332,7 +332,7 @@ PrintParty_MoveString:
 	db "MOVE@"
 
 PrintParty_IDNoString:
-	db "<ID><ID2>@"
+	db "<ID>№@"
 
 PrintParty_StatsString:
 	db   "ATTACK"

@@ -77,130 +77,130 @@ Route16G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute16G1ASeenText:
-	text "你想幹嘛？"
+	text "なんの用だよ？"
 	done
 
 TrainerRoute16G1ABeatenText:
-	text "不准"
-	line "笑！"
+	text "笑う"
+	line "んじゃねえ！"
 	done
 
 TrainerRoute16G1AAfterText:
-	text "我們就喜歡"
-	line "在這裡混，"
-	cont "關你什麼事？"
+	text "おれたちはここで"
+	line "たむろしてるだけだ"
+	cont "ほっといてくれ！"
 	done
 
 TrainerRoute16G1BSeenText:
-	text "好棒的自行車！"
-	line "交出來！"
+	text "いい自転車だな！"
+	line "よこせや！"
 	done
 
 TrainerRoute16G1BBeatenText:
-	text "被"
-	line "打倒了！"
+	text "やられた"
+	line "ぜ！"
 	done
 
 TrainerRoute16G1BAfterText:
-	text "算了，誰稀罕"
-	line "你的自行車！"
+	text "ちぇっ、おまえの"
+	line "自転車なんかいらね！"
 	done
 
 TrainerRoute16G1CSeenText:
-	text "出來玩吧，"
-	line "小老鼠！"
+	text "出てこいよ"
+	line "ちびネズミ！"
 	done
 
 TrainerRoute16G1CBeatenText:
-	text "你這"
-	line "小老鼠！"
+	text "この"
+	line "ちびネズミめ！"
 	done
 
 TrainerRoute16G1CAfterText:
-	text "我最討厭輸了！"
-	line "離我遠一點！"
+	text "負けるのきらいだ！"
+	line "あっちいけよ！"
 	done
 
 TrainerRoute16G1DSeenText:
-	text "喂，你剛剛"
-	line "撞到我了！"
+	text "おい、いま"
+	line "ぶつかったぞ！"
 	done
 
 TrainerRoute16G1DBeatenText:
-	text "轟！"
+	text "ドカーン！"
 	done
 
 TrainerRoute16G1DAfterText:
-	text "從枯葉市走"
-	line "海岸道路，"
-	cont "也能到淺紅市喔。"
+	text "クチバシティから"
+	line "海岸の道を行けば"
+	cont "セキチクにつくぜ。"
 	done
 
 TrainerRoute16G1ESeenText:
-	text "我肚子餓，"
-	line "心情很差！"
+	text "腹が減って"
+	line "機嫌が悪いんだ！"
 	done
 
 TrainerRoute16G1EBeatenText:
-	text "糟透了，"
-	line "糟透了！"
+	text "最悪だ"
+	line "最悪だ！"
 	done
 
 TrainerRoute16G1EAfterText:
-	text "我喜歡兇猛的"
-	line "寶可夢！牠們會"
-	cont "把敵人撕碎！"
+	text "おれは凶暴な"
+	line "ポケモンが好きだ！"
+	cont "相手を切り裂くぜ！"
 	done
 
 TrainerRoute16G1FSeenText:
-	text "好啊，我奉陪！"
+	text "いいぜ、相手になる！"
 	done
 
 TrainerRoute16G1FBeatenText:
-	text "別惹"
-	line "我生氣！"
+	text "おれを"
+	line "怒らすなよ！"
 	done
 
 TrainerRoute16G1FAfterText:
-	text "我最喜歡用我"
-	line "兇惡的寶可夢"
-	cont "捉弄別人！"
+	text "おれの凶悪な"
+	line "ポケモンでみんなを"
+	cont "驚かすのが好きだ！"
 	done
 
 Route16G1CyclingRoadSignText:
-	text "享受下坡吧！"
-	line "自行車道"
+	text "下り坂を楽しめ！"
+	line "サイクリングロード"
 	done
 
 Route16G1SignText:
-	text "１６號道路"
-	line "玉虹市－淺紅市"
+	text "16番道路"
+	line "タマムシーセキチク"
 	done
 
 Route16G1SnorlaxText:
-	text "有隻睡著的寶可夢"
-	line "擋住了去路！"
+	text "眠っているポケモンが"
+	line "道をふさいでいる！"
 	done
 
 Route16G1FluteAskText:
-	text "要吹寶可夢之笛嗎？"
+	text "ポケモンのふえ吹く？"
 	done
 
 Route16G1FlutePlayText:
-	text "<PLAYER>吹起了"
-	line "寶可夢之笛！"
+	text "<PLAYER>は"
+	line "ふえを吹いた！"
 	done
 
 Route16G1WokeUpText:
-	text "卡比獸醒了！"
-	para "牠氣沖沖地"
-	line "攻擊過來了！"
+	text "カビゴンが起きた！"
+	para "怒って"
+	line "襲いかかってきた！"
 	done
 
 Route16G1CalmedText:
-	text "卡比獸打了個"
-	line "大呵欠，"
-	cont "回山上去了！"
+	text "カビゴンは大きな"
+	line "あくびをして"
+	cont "山へ帰っていった！"
 	done
 Route16Gen1_MapEvents:
 	db 0, 0 ; filler

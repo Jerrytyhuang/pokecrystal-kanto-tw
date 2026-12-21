@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
+	db "どくばり@" ; species name
 	dw 9, 195 ; height (dm), weight (hg)
 
-	db   "情緒很容易變得"
-	next "激動暴躁。"
-	next "只要一發現來犯的"
+	db   "気が荒く怒りっぽい。"
+	next "敵を見つけると"
+	next "すぐに頭にある"
 
-	page "敵人，就會立刻"
-	next "揮舞頭上的堅硬"
-	next "毒角展開猛攻。@"
+	page "硬い毒のツノを"
+	next "振りかざして"
+	next "猛攻を仕掛ける。@"

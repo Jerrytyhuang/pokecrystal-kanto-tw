@@ -72,83 +72,83 @@ DaisyScript:
 	end
 
 DaisyHelloEra1Text:
-	text "奈奈美：寶可夢也"
-	line "是有生命的喔！"
+	text "ナナミ「ポケモンも"
+	line "いきているのよ！"
 
-	para "如果牠們累了，"
-	line "就讓牠們好好"
-	cont "休息吧。"
+	para "つかれたときは"
+	line "ちゃんとやすませて"
+	cont "あげてね。"
 	done
 
 DaisyHelloText:
-	text "奈奈美：嗨！我弟"
-	line "弟是常磐市的"
+	text "ナナミ「やあ！"
+	line "おとうとはトキワの"
 
-	para "道館館主。"
+	para "ジムリーダーなの。"
 
-	para "可是他常常出門，"
-	line "害訓練家們"
-	para "很困擾。"
+	para "でもよくでかけるから"
+	line "トレーナーのみんなが"
+	para "こまってるみたい。"
 	done
 
 DaisyOfferGroomingText:
-	text "奈奈美：嗨！來得"
-	line "正好，我正要"
-	para "喝茶。"
+	text "ナナミ「ちょうど"
+	line "いいところにきたわ！"
+	para "いまお茶をいれるの。"
 
-	para "要不要一起喝？"
+	para "いっしょにどう？"
 
-	para "啊，你的寶可夢"
-	line "有點髒了。"
+	para "あら、ポケモンが"
+	line "すこしよごれてるわ。"
 
-	para "要我幫忙梳理"
-	line "一隻嗎？"
+	para "１ぴきブラッシング"
+	line "してあげようか？"
 	done
 
 DaisyWhichMonText:
-	text "奈奈美：要梳理"
-	line "哪一隻呢？"
+	text "ナナミ「どのこを"
+	line "ブラッシングする？"
 	done
 
 DaisyAlrightText:
-	text "奈奈美：好，"
-	line "馬上就給你梳好。"
+	text "ナナミ「よし、"
+	line "すぐにきれいにするわ"
 	done
 
 GroomedMonLooksContentText:
 	text_ram wStringBuffer3
-	text "看起來"
-	line "很舒服。"
+	text "とっても"
+	line "きもちよさそう。"
 	done
 
 DaisyAllDoneText:
-	text "奈奈美：好了，"
-	line "梳完囉！"
+	text "ナナミ「はい、"
+	line "できあがり！"
 
-	para "你看，是不是"
-	line "很漂亮？"
+	para "みてみて、"
+	line "きれいになったでしょ"
 
-	para "真是可愛的"
-	line "寶可夢。"
+	para "とってもかわいい"
+	line "ポケモンね。"
 	done
 
 DaisyAlreadyGroomedText:
-	text "奈奈美：我總是在"
-	line "這個時間喝茶。"
+	text "ナナミ「まいにち"
+	line "このじかんにお茶なの"
 
-	para "來一起喝吧。"
+	para "いっしょにどうぞ。"
 	done
 
 DaisyRefusedText:
-	text "奈奈美：不想梳理"
-	line "嗎？那我們就"
+	text "ナナミ「しないの？"
+	line "じゃあお茶に"
 
-	para "喝茶吧。"
+	para "しましょう。"
 	done
 
 DaisyCantGroomEggText:
-	text "奈奈美：抱歉，"
-	line "蛋沒辦法梳理。"
+	text "ナナミ「ごめんね、"
+	line "タマゴはできないの。"
 	done
 
 BluesHouse_MapEvents:

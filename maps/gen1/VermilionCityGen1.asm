@@ -146,131 +146,131 @@ VermilionCityG1HarborSign:
 
 
 VermilionCityG1BeautyScriptText:
-	text "我們很注意環境污染"
-	line "喔！"
-	para "聽說臭泥會在有毒的"
-	line "污泥裡繁殖！"
+	text "ここは環境汚染に"
+	line "気をつけてるの！"
+	para "ベトベターは毒の"
+	line "汚泥で増えるそうよ！"
 	done
 
 VermilionCityG1Gambler2ScriptText:
-	text "我要在這塊地上蓋房"
-	line "子。"
-	para "我的寶可夢正在幫忙"
-	line "把地踩平。"
+	text "この土地に家を建てる"
+	line "予定なんだ。"
+	para "ポケモンが地面を"
+	line "踏み固めてるよ。"
 	done
 
 VermilionCityG1Sailor2ScriptText:
-	text "聖特安努號是有名的"
-	line "豪華郵輪。"
-	para "我們每年會來枯葉市"
-	line "一次。"
+	text "サントアンヌ号は"
+	line "有名な豪華客船さ。"
+	para "毎年一回クチバ港に"
+	line "寄港するんだ。"
 	done
 
 VermilionCityG1SignText:
-	text "枯葉市"
-	line "夕陽映照的港口"
+	text "クチバシティ"
+	line "夕焼けの港町"
 	done
 
 VermilionCityG1NoticeSignText:
-	text "注意！"
-	para "１２號道路可能被一隻"
-	line "正在睡覺的寶可夢擋"
-	cont "住了。"
-	para "請經由岩山隧道繞道"
-	line "前往紫苑鎮。"
-	para "枯葉市警察局"
+	text "ちゅうい！"
+	para "12番道路は眠った"
+	line "ポケモンに道を"
+	cont "塞がれています。"
+	para "イワヤマトンネルから"
+	line "シオンへ迂回を。"
+	para "クチバ警察署"
 	done
 
 VermilionCityG1FanClubSignText:
-	text "寶可夢愛好者俱樂部"
-	line "歡迎所有寶可夢迷！"
+	text "ポケモン大好きクラブ"
+	line "ファンみんな大歓迎！"
 	done
 
 VermilionCityG1GymSignText:
-	text "枯葉市寶可夢道館"
-	line "館主：馬志士"
-	para "閃電美國人！"
+	text "クチバポケモンジム"
+	line "リーダー マチス"
+	para "いなずまアメリカン！"
 	done
 
 VermilionCityG1HarborSignText:
-	text "枯葉港"
+	text "クチバ港"
 	done
 
 VermilionCityG1WelcomeText:
-	text "歡迎搭乘聖特安努號"
+	text "サントアンヌ号へ"
 	line "！"
 	done
 
 VermilionCityG1FlashedTicketText:
-	text "<PLAYER>出示了"
-	line "船票！"
-	para "太好了！歡迎搭乘聖"
-	line "特安努號！"
+	text "<PLAYER>は"
+	line "チケットを見せた！"
+	para "よろしい！どうぞ"
+	line "ご乗船ください！"
 	done
 
 VermilionCityG1NoTicketText:
-	text "<PLAYER>沒有"
-	line "船票。"
-	para "不好意思！"
-	para "沒有船票是不能上船"
-	line "的。"
+	text "<PLAYER>はチケットを"
+	line "持っていない。"
+	para "申し訳ございません！"
+	para "チケットがない方は"
+	line "ご乗船できません。"
 	done
 
 VermilionCityG1ShipSailedText:
-	text "船已經開走了。"
+	text "船は出港しました。"
 	done
 
 VermilionCityG1Gambler1Text:
-	text "你看到停在港口的聖"
-	line "特安努號了嗎？"
+	text "港に停まっていた"
+	line "サントアンヌ号見た？"
 	done
 
 VermilionCityG1Gambler1LeftText:
-	text "聖特安努號已經出航"
-	line "了啊！"
-	para "大概一年後才會回來"
-	line "吧。"
+	text "サントアンヌ号はもう"
+	line "出港しちゃったよ！"
+	para "戻ってくるのは来年"
+	line "だろうね。"
 	done
 
 VermilionCityG1MachopText:
-	text "腕力：咕喔！"
-	line "咕咕喔！"
+	text "ワンリキー「グオッ！"
+	line "ググオーッ！」"
 	done
 
 VermilionCityG1MachopStompText:
-	text "腕力正在把地面踩平"
+	text "地面を踏み固めてる。"
 	line "。"
 	done
 
 VermilionCityG1JennyText:
-	text "我剛抓到一隻老是在"
-	line "搗蛋的傑尼龜。"
-	para "我想牠需要一位好訓"
-	line "練家來好好管教。"
+	text "いたずら好きの"
+	line "ゼニガメを保護したの"
+	para "いいトレーナーに"
+	line "しつけてほしいの。"
 	done
 
 VermilionCityG1JennyOfferText:
-	text "你有橘色徽章！？"
-	para "你一定是位很厲害的"
-	line "訓練家！"
-	para "我剛抓到一隻老是在"
-	line "搗蛋的傑尼龜。"
-	para "你願意好好照顧牠嗎"
+	text "オレンジバッジを！？"
+	para "きみはすごい"
+	line "トレーナーなんだね！"
+	para "いたずら好きの"
+	line "ゼニガメを保護したの"
+	para "面倒を見てくれるかい"
 	line "？"
 	done
 
 VermilionCityG1JennyTakeText:
-	text "好！請好好對待傑尼"
-	line "龜！"
+	text "よし！ゼニガメを"
+	line "よろしく頼むよ！"
 	done
 
 VermilionCityG1JennyNoText:
-	text "唉……那我該怎麼辦才"
-	line "好？"
+	text "うーん、困ったな……"
+	line "どうしようか？"
 	done
 
 VermilionCityG1JennyHowText:
-	text "傑尼龜過得好嗎？"
+	text "ゼニガメ元気かい？"
 	done
 VermilionCityGen1_MapEvents:
 	db 0, 0 ; filler

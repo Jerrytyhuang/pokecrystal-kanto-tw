@@ -42,29 +42,29 @@ CelebrityHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 CelebrityText1:
-	text "哎呀呀，"
-	line "被你發現了呢。"
+	text "あらあら、"
+	line "みつかっちゃったわ。"
 
-	para "請不要把我的事"
-	line "告訴任何人。"
+	para "あたしのことはだれにも"
+	line "いわないでね。"
 
-	para "這個送給你當作"
-	line "保守秘密的謝禮，"
-	cont "拜託了？"
+	para "ないしょにしてくれる"
+	line "おれいにこれあげるから"
+	cont "いいかしら？"
 	done
 
 CelebrityText2:
-	text "當大明星真辛苦。"
+	text "スターもたいへんなの。"
 
-	para "不管我去哪裡，"
-	line "都有人追著我跑。"
+	para "どこにいっても"
+	line "みんなおいかけてくる。"
 
-	para "我只是想安靜地"
-	line "獨處一下…"
+	para "ちょっとしずかに"
+	line "ひとりでいたいの……"
 	done
 
 CelebritysFearowText:
-	text "大嘴雀：菲囉！"
+	text "オニドリル：フィーロ！"
 	done
 
 Route28SteelWingHouse_MapEvents:

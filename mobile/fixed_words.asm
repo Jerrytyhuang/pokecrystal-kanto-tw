@@ -1349,10 +1349,10 @@ BCD2String: ; unreferenced
 	farcall Function11a80c
 	pop hl
 	ld a, [wcd63]
-	add '０'
+	add $f6
 	ld [hli], a
 	ld a, [wcd62]
-	add '０'
+	add $f6
 	ld [hli], a
 	ret
 
@@ -3473,9 +3473,9 @@ MobileEZChatCategoryPointers:
 	db "!!@@@", $2, $0, $0
 	db "!?@@@", $4, $0, $0
 	db "?@@@@", $6, $0, $0
-	db "⋯@@@@", $8, $0, $0
-	db "⋯!@@@", $a, $0, $0
-	db "⋯⋯⋯@@", $c, $0, $0
+	db "…@@@@", $8, $0, $0
+	db "…!@@@", $a, $0, $0
+	db "………@@", $c, $0, $0
 	db "ー@@@@", $e, $0, $0
 	db "ーーー@@", $10, $0, $0
 	db "あーあ@@", $14, $0, $0

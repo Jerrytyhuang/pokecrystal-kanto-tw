@@ -75,48 +75,48 @@ PokemonMansion2FG1Redraw:
 
 
 TrainerPokemonMansion2FG1ASeenText:
-	text "我出不去了！"
-	line "這棟老房子"
-	cont "根本是個大迷宮！"
+	text "でられない！"
+	line "この ふるい やしきは"
+	cont "まるで めいろだ！"
 	done
 
 TrainerPokemonMansion2FG1ABeatenText:
-	text "不會吧！"
-	line "我的戰利品！"
+	text "そんなあ！"
+	line "オレの おたからが！"
 	done
 
 TrainerPokemonMansion2FG1AAfterText:
-	text "開關會交替"
-	line "打開和關上"
-	cont "不同的門！"
+	text "スイッチで ドアが"
+	line "あいたり とじたり"
+	cont "するんだぜ！"
 	done
 
 PokemonMansion2FG1Diary1ScriptText:
-	text "日記：７月５日"
-	line "南美洲，蓋亞那"
-	para "在叢林深處"
-	line "發現了新的"
-	cont "寶可夢。"
+	text "にっき：7がつ 5か"
+	line "みなみアメリカ ギアナ"
+	para "ジャングルの おくちで"
+	line "あたらしい ポケモンを"
+	cont "はっけん した。"
 	done
 
 PokemonMansion2FG1Diary2ScriptText:
-	text "日記：７月１０日"
-	line "我們將新發現的"
-	cont "寶可夢命名為"
-	cont "夢幻。"
+	text "にっき：7がつ 10か"
+	line "あたらしく みつけた"
+	cont "ポケモンに ミュウと"
+	cont "なづけた。"
 	done
 
 PokemonMansion2FG1SwitchText:
-	text "秘密開關！"
-	para "要按下去嗎？"
+	text "ひみつの スイッチ！"
+	para "おして みますか？"
 	done
 
 PokemonMansion2FG1SwitchPressedText:
-	text "誰會不按呢？"
+	text "おさずに いられるか！"
 	done
 
 PokemonMansion2FG1SwitchNotPressedText:
-	text "還是先不要！"
+	text "やめとこう！"
 	done
 PokemonMansion2FGen1_MapEvents:
 	db 0, 0 ; filler

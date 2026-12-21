@@ -58,77 +58,77 @@ RocketHideoutB1FHyperPotion:
 	itemball HYPER_POTION
 
 TrainerHideoutB1FRocket1SeenText:
-	text "你是誰？"
-	line "你是怎麼"
-	cont "進來這裡的？"
+	text "なんだ きみは？"
+	line "どうやって"
+	cont "ここに はいったんだ？"
 	done
 
 TrainerHideoutB1FRocket1BeatenText:
-	text "好痛！"
-	line "輸了！"
+	text "いたい！"
+	line "まけたあ！"
 	done
 
 TrainerHideoutB1FRocket1AfterText:
-	text "你瞧不起"
-	line "火箭隊嗎？"
+	text "ロケットだんを"
+	line "なめるなよ！"
 	done
 
 TrainerHideoutB1FRocket2SeenText:
-	text "你闖進了"
-	line "我們的行動基地？"
+	text "アジトに"
+	line "しのびこんだのか？"
 	done
 
 TrainerHideoutB1FRocket2BeatenText:
-	text "燒焦了！"
+	text "やられたあ！"
 	done
 
 TrainerHideoutB1FRocket2AfterText:
-	text "小鬼，你別想"
-	line "就這樣逃走！"
+	text "こぞう、ここから"
+	line "にがしは しないぞ！"
 	done
 
 TrainerHideoutB1FRocket3SeenText:
-	text "有入侵者！"
+	text "しんにゅうしゃだ！"
 	done
 
 TrainerHideoutB1FRocket3BeatenText:
-	text "我不行了！"
+	text "もう ダメだあ！"
 	done
 
 TrainerHideoutB1FRocket3AfterText:
-	text "西爾佛檢視鏡？"
-	line "我不知道"
-	cont "在哪裡！"
+	text "シルフスコープ？"
+	line "どこに あるかなんて"
+	cont "しるかよ！"
 	done
 
 TrainerHideoutB1FRocket4SeenText:
-	text "你來這裡"
-	line "做什麼？"
+	text "ここに なにしに"
+	line "きたんだ？"
 	done
 
 TrainerHideoutB1FRocket4BeatenText:
-	text "這樣不行！"
+	text "これじゃ ダメだ！"
 	done
 
 TrainerHideoutB1FRocket4AfterText:
-	text "好啦，我說！"
-	line "搭電梯就能"
-	cont "見到老大！"
+	text "わかった、はなすよ！"
+	line "エレベーターに のれば"
+	cont "ボスに あえるぞ！"
 	done
 
 TrainerHideoutB1FRocket5SeenText:
-	text "小老鼠，"
-	line "你迷路了嗎？"
+	text "ちびネズミめ"
+	line "まよったのか？"
 	done
 
 TrainerHideoutB1FRocket5BeatenText:
-	text "為什麼…？"
+	text "どうして…？"
 	prompt
 
 TrainerHideoutB1FRocket5AfterText:
-	text "糟了，剛才那場"
-	line "戰鬥把門"
-	cont "打開了！"
+	text "しまった、しょうぶで"
+	line "とびらが"
+	cont "あいちゃったぞ！"
 	done
 RocketHideoutB1FGen1_MapEvents:
 	db 0, 0 ; filler

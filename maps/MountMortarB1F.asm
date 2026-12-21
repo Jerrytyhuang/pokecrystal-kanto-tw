@@ -73,59 +73,59 @@ MountMortarB1FHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_MOUNT_MORTAR_B1F_HIDDEN_MAX_REVIVE
 
 MountMortarB1FKiyoIntroText:
-	text "喂！"
+	text "おおっ！"
 
-	para "我就是空手道大王！"
+	para "わしはカラテだいおう！"
 
-	para "我正在這片黑暗中"
-	line "獨自修行！"
+	para "このくらやみのなかで"
+	line "しゅぎょうしている！"
 
-	para "那邊的你！"
-	line "跟我來一場對戰吧！"
+	para "そこのおまえ！"
+	line "わしとしょうぶせよ！"
 
-	para "喝啊──！"
+	para "せいあああーっ！"
 	done
 
 MountMortarB1FKiyoWinText:
-	text "唔喔喔──！"
-	line "我輸了！"
+	text "ぬわあああっ！"
+	line "まけたーっ！"
 	done
 
 MountMortarB1FTyrogueRewardText:
-	text "我、我被打敗了……"
+	text "ま、まけてしまった……"
 
-	para "看來我的修行"
-	line "還遠遠不夠……"
+	para "まだまだしゅぎょうが"
+	line "たりぬということか……"
 
-	para "不過輸了就是輸了，"
-	line "我願賭服輸。"
+	para "だがまけはまけだ、"
+	line "いさぎよくみとめよう。"
 
-	para "作為擊敗我的證明，"
-	line "我把稀有的格鬥"
-	cont "寶可夢送給你吧。"
+	para "かったあかしに"
+	line "めずらしいかくとう"
+	cont "ポケモンをやろう。"
 	done
 
 MountMortarB1FReceiveMonText:
-	text "<PLAYER>得到了"
-	line "無畏小子！"
+	text "<PLAYER>は"
+	line "バルキーをもらった！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "無畏小子是"
-	line "格鬥屬性的寶可夢。"
+	text "バルキーはかくとう"
+	line "タイプのポケモンだ。"
 
-	para "牠能進化成更強的"
-	line "寶可夢喔。"
+	para "もっとつよいポケモンに"
+	line "しんかするぞ。"
 
-	para "請繼續努力吧，"
-	line "我也會繼續修行的。"
+	para "これからもがんばって。"
+	line "わしもきたえなおすぞ。"
 
-	para "後會有期！"
+	para "さらばじゃ！"
 	done
 
 MountMortarB1FKiyoFullPartyText:
-	text "你的同行寶可夢"
-	line "已經滿了！"
+	text "てもちのポケモンが"
+	line "いっぱいじゃ！"
 	done
 
 MountMortarB1F_MapEvents:

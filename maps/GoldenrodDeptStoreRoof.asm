@@ -93,85 +93,85 @@ PokeDollVendingMachine:
 	jumptext PokeDollVendingMachineText
 
 GoldenrodDeptStoreRoofPokefanFText:
-	text "呼，逛得好累。"
-	para "我有時候會來頂樓休"
-	line "息一下。"
+	text "ふう、つかれた。"
+	para "ときどき おくじょうで"
+	line "やすんで いるの。"
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "什麼？誰說大人就不"
-	line "能喜歡這些的？"
-	para "我每天都要來把所有"
-	line "玩偶都收集齊全！"
+	text "え？ おとなだって"
+	line "すきでも いいでしょ？"
+	para "ぬいぐるみ ぜんぶ"
+	line "あつめるんだ から！"
 	done
 
 GoldenrodDeptStoreRoofTwinText:
-	text "這裡每隔一段時間就"
-	line "會舉辦特賣會喔。"
+	text "ときどき ここで"
+	line "とくばいをするんだよ。"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
-	text "喔喔，好厲害！"
+	text "うわぁ、すごい！"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
-	text "可以不要一直打擾我"
-	line "嗎？"
+	text "じゃま しないで"
+	line "くれるかな？"
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "有個東西我好想要，"
-	line "但手頭現金不夠……"
-	para "乾脆把我收集的樹果"
-	line "拿去賣掉算了……"
+	text "ほしいものが あるけど"
+	line "おかねが たりない…"
+	para "きのみを うって"
+	line "おかねに しようかな…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
-	text "哎呀，每樣東西都好"
-	line "便宜喔！"
-	para "我買了太多，包包都"
-	line "塞爆了！"
+	text "もう どれも"
+	line "やすくて びっくり！"
+	para "かいすぎて リュックが"
+	line "いっぱい だよ！"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "我的寶可夢總是在關"
-	line "鍵時刻麻痺或中毒……"
-	para "所以我來買點萬靈藥"
-	line "，不知道還有沒有剩"
+	text "いつも 大事なときに"
+	line "まひや どくになる…"
+	para "なんでもなおし を"
+	line "かいきたが まだあるか"
 	cont "？"
 	done
 
 Binoculars1Text:
-	text "用這台望遠鏡可以看"
-	line "到好遠的地方。"
-	para "說不定能看到我家……"
-	line "是那個綠色屋頂的房"
-	cont "子嗎？"
+	text "ぼうえんきょう で"
+	line "とおくまで みえるぞ。"
+	para "いえが みえるかも…"
+	line "あの みどりの やねの"
+	cont "いえ かな？"
 	done
 
 Binoculars2Text:
-	text "嘿！路上有訓練家在"
-	line "對戰！"
-	para "有隻寶可夢使出了飛"
-	line "葉快刀！"
-	para "看得我都想馬上去對"
-	line "戰了！"
+	text "おい！ トレーナーが"
+	line "しょうぶ してるぞ！"
+	para "はっぱカッターを"
+	line "だした ぞ！"
+	para "みてたら しょうぶ"
+	line "したく なったよ！"
 	done
 
 Binoculars3Text:
-	text "有個釣客釣到了好多"
-	line "鯉魚王……"
-	para "牠們正在一起躍起！"
-	para "看那水花四濺的樣子"
+	text "つりびとがコイキングを"
+	line "いっぱい つったぞ…"
+	para "はねて いるぞ！"
+	para "しぶきが すごいな。"
 	line "！"
 	done
 
 PokeDollVendingMachineText:
-	text "是賣寶可夢玩偶的販"
-	line "賣機？"
-	para "投進零錢再轉動轉盤"
+	text "ぬいぐるみの"
+	line "じはんき かな？"
+	para "おかねを いれて まわす"
 	line "……"
-	para "可是裡面已經快空了"
+	para "でも もう からっぽ。"
 	line "……"
 	done
 

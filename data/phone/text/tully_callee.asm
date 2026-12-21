@@ -1,67 +1,67 @@
 TullyAnswerPhoneText:
-	text "你好，我是"
+	text "もしもし、おれ"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，早安，"
+	para "ああ、おはよう、"
 	line "<PLAY_G>。"
 	done
 
 TullyAnswerPhoneDayText:
-	text "你好，我是"
+	text "もしもし、おれ"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "這聲音……是"
-	line "<PLAY_G>對吧？"
+	para "この声は……"
+	line "<PLAY_G>だよな？"
 	done
 
 TullyAnswerPhoneNiteText:
-	text "你好，我是"
+	text "もしもし、おれ"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "這一定是<PLAY_G>"
-	line "吧！"
+	para "きっと<PLAY_G>"
+	line "だよな！"
 	done
 
 TullyGreetText:
-	text "你好！"
-	line "我是@"
+	text "もしもし！"
+	line "おれだ、@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "早安！天氣真棒呢"
+	para "おはよう！いい朝だ"
 	line "！"
 	done
 
 TullyGreetDayText:
-	text "你好！"
-	line "我是@"
+	text "もしもし！"
+	line "おれだ、@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "今天真是超適合釣"
-	line "魚的好天氣！"
+	para "今日はまさに"
+	line "つりびよりだぜ！"
 	done
 
 TullyGreetNiteText:
-	text "你好！"
-	line "我是@"
+	text "もしもし！"
+	line "おれだ、@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "今晚真是超適合夜"
-	line "釣的夜晚！"
+	para "今夜はまさに"
+	line "よづりびよりだ！"
 	done
 
 TullyGenericText:
-	text "你的旅程進行得怎"
-	line "麼樣了？"
+	text "旅のほうは"
+	line "どうだい？"
 
-	para "我釣魚可是收穫滿"
-	line "滿喔！"
+	para "おれのつりは"
+	line "たいりょうだぜ！"
 	done

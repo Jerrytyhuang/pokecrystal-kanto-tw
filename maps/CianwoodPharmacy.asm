@@ -39,34 +39,34 @@ CianwoodPharmacyBookshelf:
 	jumpstd DifficultBookshelfScript
 
 PharmacistGiveSecretpotionText:
-	text "你的寶可夢看起來"
-	line "都很有精神呢。"
+	text "きみのポケモンは"
+	line "みんな元気そうじゃ。"
 
-	para "是不是有什麼事情"
-	line "讓你煩惱？"
+	para "何か困ったことでも"
+	line "あるのかね？"
 
 	para "……"
 
-	para "燈塔裡的寶可夢"
-	line "生病了嗎？"
+	para "灯台のポケモンが"
+	line "病気になったのか？"
 
-	para "我知道了！"
+	para "わかったぞ！"
 
-	para "這個應該能派上"
-	line "用場。"
+	para "これならきっと"
+	line "役に立つじゃろう。"
 	done
 
 ReceivedSecretpotionText:
-	text "<PLAYER>獲得了"
-	line "秘傳之藥！"
+	text "<PLAYER>は"
+	line "秘伝の薬をもらった！"
 	done
 
 PharmacistDescribeSecretpotionText:
-	text "我的秘傳之藥"
-	line "藥效有點太強了。"
+	text "わしの秘伝の薬は"
+	line "効き目が強すぎる。"
 
-	para "只有在緊急關頭"
-	line "才會拿出來給人。"
+	para "いざというときにしか"
+	line "渡さないのじゃ。"
 	done
 
 CianwoodPharmacy_MapEvents:

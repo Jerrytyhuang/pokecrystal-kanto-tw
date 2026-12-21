@@ -10,16 +10,16 @@ Route38EcruteakGateOfficerScript:
 	jumptextfaceplayer Route38EcruteakGateOfficerText
 
 Route38EcruteakGateOfficerText:
-	text "你說你是從哪裡"
-	line "來的？"
+	text "どこからきたって？"
+	line "ワカバタウンかい？"
 
-	para "若葉鎮嗎？"
+	para "ウツギ博士のいる"
 
-	para "空木博士就住在"
-	line "那裡對吧？"
+	para "まちだよな？"
+	line "ずいぶんとおくから"
 
-	para "你還真是走了好遠"
-	line "的路來到這裡呢。"
+	para "ここまで"
+	line "きたんだなあ。"
 	done
 
 Route38EcruteakGate_MapEvents:

@@ -1,10 +1,10 @@
-	db "彈殼@" ; species name
+	db "だんがん@" ; species name
 	dw 12, 1520 ; height (dm), weight (hg)
 
-	db   "即使現在還處於"
-	next "蛹的階段，也絲毫"
-	next "不肯安靜待著。"
+	db   "さなぎの間もじっと"
+	next "していることはない。"
+	next "硬い殻のすぐ下には"
 
-	page "在堅硬的外殼底下"
-	next "早就已經長出了"
-	next "強壯的手腳。@"
+	page "すでにたくましい"
+	next "手と足がしっかりと"
+	next "出来上がっている。@"

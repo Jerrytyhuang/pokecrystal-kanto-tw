@@ -41,63 +41,63 @@ SSAnneKitchenG1Cook6Script:
 	jumptextfaceplayer SSAnneKitchenG1Cook6ScriptText
 
 SSAnneKitchenG1Cook1ScriptText:
-	text "喂，小傢伙！"
-	line "我們正在忙！"
-	cont "別擋路！"
+	text "おい、坊主！"
+	line "今忙しいんだ！"
+	cont "邪魔するなよ！"
 	done
 
 SSAnneKitchenG1Cook2ScriptText:
-	text "我在垃圾桶裡"
-	line "看到一顆奇怪的球。"
+	text "ゴミ箱の中に変な"
+	line "ボールを見つけたぜ。"
 	done
 
 SSAnneKitchenG1Cook3ScriptText:
-	text "我忙到"
-	line "頭都暈了！"
+	text "忙しくて目が"
+	line "回りそうだ！"
 	done
 
 SSAnneKitchenG1Cook4ScriptText:
-	text "哼哼哼～哼哼～"
-	para "我每天都在削馬鈴薯"
+	text "フンフン〜フンフン〜"
+	para "毎日イモの皮むきさ"
 	line "！"
-	cont "哼哼……"
+	cont "フンフン……"
 	done
 
 SSAnneKitchenG1Cook5ScriptText:
-	text "你聽說過卡比獸嗎？"
-	para "牠成天就只會"
-	line "吃和睡！"
+	text "カビゴンを知ってるか？"
+	para "一日中食べては寝る"
+	line "だけなんだぜ！"
 	done
 
 SSAnneKitchenG1Cook6ScriptText:
-	text "嗚……嗚……"
-	para "我每天都只能"
-	line "切洋蔥……"
-	cont "嗚……"
+	text "グスン……グスン……"
+	para "毎日タマネギばかり"
+	line "切らされてるんだ……"
+	cont "グスン……"
 	done
 
 SSAnneKitchenG1ChefText:
-	text "咳咳！我正是"
-	line "這裡的主廚！"
-	para "今天的主菜是……"
+	text "コホン！私がここの"
+	line "シェフなのだ！"
+	para "今日のメインは……"
 	done
 
 SSAnneKitchenG1SalmonText:
-	text "鮭魚沙拉！"
-	para "客人們大概又要"
-	line "抱怨怎麼又是魚了！"
+	text "サーモンサラダ！"
+	para "また魚かと客が文句を"
+	line "言いそうだな！"
 	done
 
 SSAnneKitchenG1EelsText:
-	text "碳烤鰻魚！"
-	para "恐怕客人們"
-	line "要造反了。"
+	text "うなぎの蒲焼！"
+	para "客が暴動を起こすかも"
+	line "しれんぞ。"
 	done
 
 SSAnneKitchenG1BeefText:
-	text "頂級牛排！"
-	para "可是，牛肉"
-	line "還夠不夠呢？"
+	text "極上ステーキ！"
+	para "だが牛肉の在庫は"
+	line "足りるかのう？"
 	done
 SSAnneKitchenGen1_MapEvents:
 	db 0, 0 ; filler

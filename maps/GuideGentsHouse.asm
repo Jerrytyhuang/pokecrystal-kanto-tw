@@ -13,13 +13,13 @@ GuideGentsHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 GuideGentsHouseGuideGentText:
-	text "我年輕的時候，"
-	line "可是很厲害的"
-	cont "訓練家喔！"
-	para "給你一個建議："
-	line "多抓一些寶可夢！"
-	para "要好好善待"
-	line "牠們每一隻！"
+	text "わしが若いころは"
+	line "なかなか腕の立つ"
+	cont "トレーナーじゃった！"
+	para "ひとこと助言じゃ:"
+	line "たくさん捕まえること"
+	para "そしてどの子も"
+	line "可愛がることじゃ！"
 	done
 
 GuideGentsHouse_MapEvents:

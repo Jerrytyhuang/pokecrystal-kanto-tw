@@ -1,66 +1,66 @@
 JoeyAskNumber1Text:
-	text "聽我說，可以給我"
-	line "你的電話號碼嗎？"
+	text "なあ、でんわばんごう"
+	line "教えてくれよ！"
 
-	para "我會打給你約對戰"
-	line "喔。"
+	para "勝負したくなったら"
+	line "でんわするからさ。"
 
-	para "我也是新手，這樣"
-	line "應該能互相激勵！"
+	para "おれも新人だから"
+	line "おたがい励みになる"
 	done
 
 JoeyAskNumber2Text:
-	text "可以給我你的電話"
-	line "號碼嗎？"
+	text "でんわばんごう"
+	line "教えてくれるか？"
 
-	para "我不想一直輸給你"
-	line "！我們一定要再戰"
-	cont "一場，好嗎？"
+	para "負けっぱなしはイヤ"
+	line "だ！ぜったいまた"
+	cont "勝負しようぜ！"
 	done
 
 JoeyNumberAcceptedText:
-	text "只要手癢想對戰，"
-	line "我就會打電話給你"
+	text "うずうずしたら"
+	line "でんわかけるぜ！"
 	cont "！"
 	done
 
 JoeyNumberDeclinedText:
-	text "喔，好吧……"
+	text "まあ、いいか……"
 
-	para "不過下次我絕對不"
-	line "會再輸給你了！"
+	para "でも次はぜったいに"
+	line "負けないからな！"
 	done
 
 JoeyPhoneFullText:
-	text "咦，什麼？你的電"
-	line "話簿滿了。"
+	text "えっ、なんだって？"
+	line "でんわ帳いっぱいだ"
 	done
 
 JoeyRematchText:
-	text "我等你好久了！"
-	line "現在就開戰吧！"
+	text "待ってたぜ！"
+	line "今すぐ勝負だ！"
 	done
 
 JoeyPackFullText:
-	text "嘿，等等！你的包"
-	line "包塞滿了啦！"
+	text "おっと待てよ！"
+	line "バッグがいっぱいだ"
 
-	para "好吧，那留到下次"
-	line "再給你。"
+	para "しょうがないな、"
+	line "また今度やるぜ。"
 	done
 
 JoeyRematchGiftText:
-	text "竟然又輸了……"
+	text "また負けたか……"
 
-	para "毫無疑問——你真"
-	line "的很強。"
+	para "まちがいねえ、お前"
+	line "すごく強いぜ。"
 
-	para "被你打敗這麼多次"
-	line "，現在反而覺得很"
-	cont "痛快呢！"
+	para "何度も負けてたら"
+	line "だんだんすっきり"
+	cont "してきたよ！"
 
-	para "來，這個拿去吧。"
-	line "用它變得更強，這"
-	cont "樣我也會跟著變強"
+	para "ほら、これやるぜ。"
+	line "これで強くなれよ。"
+	cont "おれも強くなるさ。"
 	cont "！"
 	done

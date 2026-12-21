@@ -14,21 +14,21 @@ OlivineLighthouse1FPokefanFScript:
 	jumptextfaceplayer OlivineLighthouse1FPokefanFText
 
 OlivineLighthouse1FSailorText:
-	text "大家都會來這座"
-	line "燈塔裡鍛鍊。"
+	text "みんな この とうだいで"
+	line "きたえて いるのよ。"
 
-	para "因為訓練家很多，"
-	line "想爬上去可不容易。"
+	para "トレーナーが おおくて"
+	line "のぼるのが たいへん。"
 	done
 
 OlivineLighthouse1FPokefanFText:
-	text "以前每到夜晚，"
-	line "都是由寶可夢來"
-	cont "照亮淺蔥市的海面。"
+	text "むかしは よるになると"
+	line "ポケモンが アサギの"
+	cont "うみをてらしてたんだ。"
 
-	para "這座燈塔就是為了"
-	line "紀念那些寶可夢"
-	cont "而建造的。"
+	para "この とうだいは"
+	line "その ポケモンを きねん"
+	cont "して たてられたのよ。"
 	done
 
 OlivineLighthouse1F_MapEvents:

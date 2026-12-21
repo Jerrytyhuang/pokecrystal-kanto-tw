@@ -1,10 +1,10 @@
-	db "蘑菇@" ; species name
+	db "きのこ@" ; species name
 	dw 10, 295 ; height (dm), weight (hg)
 
-	db   "當蟲子的體內已經"
-	next "沒有任何養分可吸"
-	next "的時候，背上的"
+	db   "虫の体から吸う栄養が"
+	next "なくなってしまうと、"
+	next "背中の大きなキノコは"
 
-	page "大蘑菇就會在蟲卵"
-	next "上面撒下孢子"
-	next "繼續寄生下去。@"
+	page "虫の卵の上に胞子を"
+	next "ふりかけて寄生を"
+	next "続けるのである。@"

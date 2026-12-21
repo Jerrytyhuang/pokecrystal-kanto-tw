@@ -219,206 +219,206 @@ FastShipB1FSailorBlocksLeftMovement:
 	step_end
 
 FastShipB1FOnDutySailorText:
-	text "喂，小朋友，可以"
-	line "幫我找一下我的"
-	cont "夥伴嗎？"
+	text "おい、ぼうず"
+	line "あいぼうを"
+	cont "さがしてくれないか？"
 
-	para "那傢伙不知道又"
-	line "躲去哪裡偷懶了，"
-	cont "真是個懶鬼！"
+	para "どこかでサボってる"
+	line "はずなんだ"
+	cont "まったくナマケモノだ"
 
-	para "我想去找他，但我"
-	line "現在正在值班啊。"
+	para "さがしにいきたいが"
+	line "みはりちゅうなんだ。"
 	done
 
 FastShipB1FOnDutySailorRefusedText:
-	text "唉呀……"
+	text "やれやれ……"
 
-	para "船長一定會"
-	line "氣炸的……"
+	para "せんちょうに"
+	line "おこられるぞ……"
 	done
 
 FastShipB1FOnDutySailorThanksText:
-	text "謝啦，小朋友！"
-	line "我已經狠狠教訓他"
-	cont "一頓，叫他別再"
-	cont "摸魚了！"
+	text "ありがとう、ぼうず！"
+	line "しっかりしかって"
+	cont "おいたから"
+	cont "もうサボらんぞ！"
 	done
 
 FastShipB1FOnDutySailorSawLittleGirlText:
-	text "小女孩嗎？"
+	text "おんなのこかい？"
 
-	para "我剛才好像有看到"
-	line "她從這裡經過喔。"
+	para "さっきここを"
+	line "とおっていったぞ。"
 	done
 
 FastShipB1FOnDutySailorDirectionsText:
-	text "前方就是餐廳。"
+	text "このさきはしょくどう"
 
-	para "最裡面的樓梯可以"
-	line "通往船長室。"
+	para "おくのかいだんから"
+	line "せんちょうしつだぞ。"
 	done
 
 SailorJeffSeenText:
-	text "休息時間來場對戰"
-	line "最棒了！"
+	text "きゅうけいちゅうの"
+	line "しょうぶはさいこうだ"
 	done
 
 SailorJeffBeatenText:
-	text "不管輸贏，"
-	line "休息時間結束啦！"
+	text "かってもまけても"
+	line "きゅうけいはおわりだ"
 	done
 
 SailorJeffAfterBattleText:
-	text "看來不認真點"
-	line "是贏不了的呢。"
+	text "ほんきじゃないと"
+	line "かてないな。"
 	done
 
 PicnickerDebraSeenText:
-	text "我好無聊喔。"
-	line "要來對戰嗎？"
+	text "たいくつだな。"
+	line "しょうぶするか？"
 	done
 
 PicnickerDebraBeatenText:
-	text "哇！你太強了！"
+	text "わあ！つよいな！"
 	done
 
 PicnickerDebraAfterBattleText:
-	text "金黃市、玉虹市……"
-	line "聽說關都有很多"
-	cont "大城市呢。"
+	text "ヤマブキにタマムシ…"
+	line "カントーには"
+	cont "おおきなまちが多いな"
 	done
 
 JugglerFritzSeenText:
-	text "唔喔……"
-	line "我暈船了……"
+	text "うう……"
+	line "ふなよいだ……"
 	done
 
 JugglerFritzBeatenText:
-	text "我動不了了……"
+	text "うごけないよ……"
 	done
 
 JugglerFritzAfterBattleText:
-	text "我再也不搭船了。"
-	line "下次我要搭"
-	cont "磁浮列車！"
+	text "もうふねはこりごりだ"
+	line "つぎはリニアに"
+	cont "のるぞ！"
 	done
 
 SailorGarrettSeenText:
-	text "這裡可是我們水手"
-	line "的工作場所！"
+	text "ここはふなのりの"
+	line "しごとばだぞ！"
 	done
 
 SailorGarrettBeatenText:
-	text "竟然在自家主場"
-	line "輸了……"
+	text "ホームで"
+	line "まけるなんて……"
 	done
 
 SailorGarrettAfterBattleText:
-	text "從枯葉市開往淺蔥"
-	line "市時，船上的乘客"
-	cont "會不一樣喔。"
+	text "クチバからアサギへ"
+	line "いくときはきゃくも"
+	cont "かわるんだぜ。"
 	done
 
 FisherJonahSeenText:
-	text "明明都在海上了，"
-	line "卻不能釣魚！"
+	text "うみのうえなのに"
+	line "つりができない！"
 
-	para "真無聊！來對戰吧"
+	para "つまらん！しょうぶだ"
 	line "！"
 	done
 
 FisherJonahBeatenText:
-	text "我……我不無聊了……"
+	text "た、たいくつじゃない"
 	done
 
 FisherJonahAfterBattleText:
-	text "我打算到了枯葉市"
-	line "再去碼頭釣魚。"
+	text "クチバについたら"
+	line "ふねばでつるぞ。"
 	done
 
 BlackbeltWaiSeenText:
-	text "我正靠著抵抗船身"
-	line "的搖晃來鍛鍊下盤"
-	cont "呢！"
+	text "ふねのゆれにたえて"
+	line "あしこしを"
+	cont "きたえているぞ！"
 	done
 
 BlackbeltWaiBeatenText:
-	text "被晃得七葷八素！"
+	text "めがまわるー！"
 	done
 
 BlackbeltWaiAfterBattleText:
-	text "我在城都沒找到"
-	line "空手道大王。"
+	text "ジョウトにカラテおう"
+	line "がいなかったんだ。"
 
-	para "聽說他在某個洞窟"
-	line "裡閉關修行呢。"
+	para "どうくつでしゅぎょう"
+	line "してるらしいぞ。"
 	done
 
 SailorKennethSeenText:
-	text "我是一名水手！"
+	text "ふなのりだが"
 
-	para "但我也在培育"
-	line "寶可夢，目標是"
-	cont "成為冠軍！"
+	para "ポケモンもそだてて"
+	line "めざせチャンピオンだ"
+	cont "まだしゅぎょうが"
 	done
 
 SailorKennethBeatenText:
-	text "看來我修行還不夠"
-	line "啊……"
+	text "たりないなあ……"
+	line "バッジが８こ！"
 	done
 
 SailorKennethAfterBattleText:
-	text "八枚徽章！"
-	line "那是你打敗各地"
-	cont "道館館主的證明。"
+	text "ジムリーダーに"
+	line "かったあかしだな。"
+	cont "つよいわけだ！"
 
-	para "難怪你這麼強！"
+	para "せいとには"
 	done
 
 TeacherShirleySeenText:
-	text "別想動我的學生"
-	line "一根寒毛！"
+	text "てをださせないぞ！"
+	line "きゃあ！"
 	done
 
 TeacherShirleyBeatenText:
-	text "呀啊！"
+	text "キキョウのはずれの"
 	done
 
 TeacherShirleyAfterBattleText:
-	text "我們正要去桔梗市"
-	line "外的遺跡校外教學"
-	cont "呢。"
+	text "いせきへけんがくに"
+	line "いくのよ。"
+	cont "アルフのいせきを"
 	done
 
 SchoolboyNateSeenText:
-	text "你知道阿露福遺跡"
-	line "嗎？"
+	text "しってるかい？"
+	line "うわっ！"
 	done
 
 SchoolboyNateBeatenText:
-	text "嗚哇！"
+	text "いせきのなかで"
 	done
 
 SchoolboyNateAfterBattleText:
-	text "在遺跡裡面開收音"
-	line "機會收到奇怪的"
-	cont "電波喔。"
+	text "ラジオをきくとへんな"
+	line "でんぱがきこえるぞ。"
+	cont "アルフのいせきに"
 	done
 
 SchoolboyRickySeenText:
-	text "阿露福遺跡裡有"
-	line "奇怪的石板拼圖。"
+	text "へんなせきばんの"
+	line "パズルがあるの。"
 	done
 
 SchoolboyRickyBeatenText:
-	text "輸慘了！"
+	text "ボロまけだ！"
 	done
 
 SchoolboyRickyAfterBattleText:
-	text "我在書上看到，"
-	line "那種石板一共有"
-	cont "四塊喔。"
+	text "ほんによったら"
+	line "そのせきばんは"
+	cont "ぜんぶで４まいあるぞ"
 	done
 
 FastShipB1F_MapEvents:

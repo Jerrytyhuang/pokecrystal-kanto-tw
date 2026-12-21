@@ -1704,13 +1704,13 @@ DebugMobileTrade: ; unreferenced
 
 .DebugTradeData:
 	db VENUSAUR
-	dname "ゲーフり", NAME_LENGTH_JAPANESE ; "GEEFURI" (Game Freak)
+	dname "GF", NAME_LENGTH_JAPANESE ; "GEEFURI" (Game Freak)
 	dw $0123
-	dname "かびーん", NAME_LENGTH_JAPANESE ; "KABIIN"
+	dname "カビ", NAME_LENGTH_JAPANESE ; "KABIIN"
 	db CHARIZARD
-	dname "クりーチャ", NAME_LENGTH_JAPANESE ; "CREATURE"
+	dname "CR", NAME_LENGTH_JAPANESE ; "CREATURE"
 	dw $0456
-	dname "マツミヤ", NAME_LENGTH_JAPANESE ; "MATSUMIYA"
+	dname "マツ", NAME_LENGTH_JAPANESE ; "MATSUMIYA"
 
 LoadMobileAdapterPalette:
 	ld a, [wc74e]

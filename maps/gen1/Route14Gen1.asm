@@ -61,175 +61,175 @@ Route14G1Sign:
 	jumptext Route14G1SignText
 
 TrainerRoute14G1ASeenText:
-	text "要用招式學習器"
-	line "教寶可夢"
-	cont "好招式！"
+	text "技マシンを使って"
+	line "いい技を"
+	cont "覚えさせるんだ！"
 	done
 
 TrainerRoute14G1ABeatenText:
-	text "不夠"
-	line "好！"
+	text "まだ"
+	line "足りないか！"
 	done
 
 TrainerRoute14G1AAfterText:
-	text "你有秘傳學習器"
-	line "吧？寶可夢"
-	cont "永遠忘不了那些招式"
+	text "秘伝マシン持ってるか"
+	line "その技はポケモンが"
+	cont "ずっと忘れられないぞ"
 	cont "。"
 	done
 
 TrainerRoute14G1BSeenText:
-	text "我的鳥寶可夢"
-	line "應該準備好"
-	cont "戰鬥了。"
+	text "おれのとりポケモンは"
+	line "戦いの準備"
+	cont "万端だぜ。"
 	done
 
 TrainerRoute14G1BBeatenText:
-	text "還沒"
-	line "準備好！"
+	text "まだ準備"
+	line "不足だった！"
 	done
 
 TrainerRoute14G1BAfterText:
-	text "牠們得學會"
-	line "更好的招式。"
+	text "もっと強い技を"
+	line "覚えさせないとね。"
 	done
 
 TrainerRoute14G1CSeenText:
-	text "玉虹市有在賣"
-	line "招式學習器！"
-	cont "不過，有秘傳"
-	cont "學習器的人很少！"
+	text "タマムシで技マシンが"
+	line "売ってるぜ！"
+	cont "でも秘伝マシンは"
+	cont "めったに手に入らねえ"
 	done
 
 TrainerRoute14G1CBeatenText:
-	text "啊，"
-	line "真倒楣！"
+	text "あっ、"
+	line "ついてねえな！"
 	done
 
 TrainerRoute14G1CAfterText:
-	text "教寶可夢跟自己"
-	line "同屬性的招式，"
-	cont "威力會更強。"
+	text "同じタイプの技を"
+	line "覚えさせると"
+	cont "威力が上がるんだぜ。"
 	done
 
 TrainerRoute14G1DSeenText:
-	text "你有教你的"
-	line "鳥寶可夢"
-	cont "飛翔嗎？"
+	text "とりポケモンに"
+	line "そらをとぶを"
+	cont "覚えさせてるかい？"
 	done
 
 TrainerRoute14G1DBeatenText:
-	text "被"
-	line "打下來了！"
+	text "撃ち"
+	line "落とされた！"
 	done
 
 TrainerRoute14G1DAfterText:
-	text "鳥寶可夢是"
-	line "我的真愛！"
+	text "とりポケモンは"
+	line "おれの恋人さ！"
 	done
 
 TrainerRoute14G1ESeenText:
-	text "你聽說過"
-	line "傳說中的"
-	cont "寶可夢嗎？"
+	text "伝説のポケモンの"
+	line "噂を聞いたことが"
+	cont "あるかい？"
 	done
 
 TrainerRoute14G1EBeatenText:
-	text "為什麼？"
-	line "我為什麼會輸？"
+	text "なんで？"
+	line "なんで負けたんだ？"
 	done
 
 TrainerRoute14G1EAfterText:
-	text "三隻傳說中的"
-	line "寶可夢"
-	cont "都是猛禽。"
+	text "伝説の3匹は"
+	line "どれもすごい"
+	cont "とりポケモンなんだ。"
 	done
 
 TrainerRoute14G1FSeenText:
-	text "我是沒什麼"
-	line "興趣啦，不過"
-	cont "好吧！來吧！"
+	text "興味はないけどな、"
+	line "まあいいさ！"
+	cont "やってやろうぜ！"
 	done
 
 TrainerRoute14G1FBeatenText:
-	text "我就"
-	line "知道！"
+	text "やっぱり"
+	line "そうか！"
 	done
 
 TrainerRoute14G1FAfterText:
-	text "輸也好贏也好，"
-	line "長遠來看"
-	cont "都無所謂！"
+	text "勝ちも負けも"
+	line "長い目で見れば"
+	cont "どうでもいいのさ！"
 	done
 
 TrainerRoute14G1GSeenText:
-	text "快點，快點。"
-	line "上吧，上吧，"
-	cont "上吧！"
+	text "急げ急げ。"
+	line "いけいけ"
+	cont "どんどん！"
 	done
 
 TrainerRoute14G1GBeatenText:
-	text "啊！"
-	line "輸了！滾開！"
+	text "あっ！"
+	line "負けた！あっち行け！"
 	done
 
 TrainerRoute14G1GAfterText:
-	text "幹嘛，幹嘛？"
-	line "你想幹嘛？"
+	text "なんだなんだ？"
+	line "何の用だ？"
 	done
 
 TrainerRoute14G1HSeenText:
-	text "太好了！"
-	line "我正想"
-	cont "打發時間！"
+	text "いいぜ！"
+	line "ちょうど暇つぶしを"
+	cont "探してたんだ！"
 	done
 
 TrainerRoute14G1HBeatenText:
-	text "什麼？"
-	line "是你！？"
+	text "なんだと？"
+	line "お前か！？"
 	done
 
 TrainerRoute14G1HAfterText:
-	text "養寶可夢"
-	line "真麻煩啊，老兄。"
+	text "ポケモン育てるのも"
+	line "大変だよな、兄弟。"
 	done
 
 TrainerRoute14G1ISeenText:
-	text "我們來這裡騎車，"
-	line "因為這裡"
-	cont "比較寬！"
+	text "ここは道が広いから"
+	line "バイクを走らせるのに"
+	cont "最高なんだぜ！"
 	done
 
 TrainerRoute14G1IBeatenText:
-	text "翻車了！"
+	text "こけたぜ！"
 	done
 
 TrainerRoute14G1IAfterText:
-	text "你把寶可夢"
-	line "練得這麼強，"
-	cont "真酷！"
-	para "力量就是正義！"
-	line "你也懂的！"
+	text "ポケモンをこんなに"
+	line "強く育てるとは"
+	cont "クールだぜ！"
+	para "力こそ正義！"
+	line "お前も分かるだろ！"
 	done
 
 TrainerRoute14G1JSeenText:
-	text "寶可夢對戰？"
-	line "酷！來打吧！"
+	text "ポケモン勝負か？"
+	line "クール！やろうぜ！"
 	done
 
 TrainerRoute14G1JBeatenText:
-	text "被轟"
-	line "飛了！"
+	text "吹き飛"
+	line "ばされた！"
 	done
 
 TrainerRoute14G1JAfterText:
-	text "一對一的話，"
-	line "你知道誰會贏的！"
+	text "1対1なら"
+	line "どっちが勝つか分かる"
 	done
 
 Route14G1SignText:
-	text "１４號道路"
-	line "往西是淺紅市"
+	text "14番道路"
+	line "西はセキチクシティ"
 	done
 Route14Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -265,128 +265,128 @@ Route26MaxElixer:
 	itemball MAX_ELIXER
 
 CooltrainermJakeSeenText:
-	text "我正在為寶可夢聯盟"
-	line "做最後的準備。"
+	text "ポケモンリーグ前の"
+	line "最後の仕上げだぜ。"
 	done
 
 CooltrainermJakeBeatenText:
-	text "搞砸了！"
+	text "しくじった！"
 	done
 
 CooltrainermJakeAfterBattleText:
-	text "要在聯盟獲勝"
-	line "可不容易啊。"
-	para "我得再多加鍛鍊。"
-	para "聽說聯盟的四天王"
-	line "比道館館主"
-	cont "還要強。"
+	text "リーグで勝つのは"
+	line "そう簡単じゃない。"
+	para "もっと鍛えないとな。"
+	para "リーグの四天王は"
+	line "ジムリーダーよりも"
+	cont "強いらしいぞ。"
 	done
 
 CooltrainermGaven3SeenText:
-	text "經歷艱難的對戰，"
-	line "才能變得更強。"
+	text "厳しい勝負をして"
+	line "人は強くなるんだ。"
 	done
 
 CooltrainermGaven3BeatenText:
-	text "嘎啊！"
-	line "人生比對戰"
-	cont "還要艱難！"
+	text "ガアッ！"
+	line "人生は勝負より"
+	cont "もっと厳しいぜ！"
 	done
 
 CooltrainermGavenAfterText:
-	text "要前往寶可夢聯盟，"
-	line "就得穿過"
-	cont "冠軍之路。"
-	para "可是冠軍之路"
-	line "非常險峻。"
-	para "幾乎沒有人"
-	line "會去那裡！"
+	text "ポケモンリーグへ"
+	line "行くには"
+	cont "チャンピオンロードだ"
+	para "だがそこは"
+	line "とてもけわしい道。"
+	para "めったに人が"
+	line "通らないぞ！"
 	done
 
 CooltrainerfJoyceSeenText:
-	text "你能走到這裡，"
-	line "一定很厲害吧。"
-	para "我會在這場對戰中"
-	line "拿出全力！"
+	text "ここまで来たなら"
+	line "かなり強いんだろうな"
+	para "この勝負で"
+	line "全力を出すぜ！"
 	done
 
 CooltrainerfJoyceBeatenText:
-	text "不會吧！"
-	line "我不相信！"
+	text "まさか！"
+	line "信じられない！"
 	done
 
 CooltrainerfJoyceAfterBattleText:
-	text "我打敗了"
-	line "八位道館館主，"
-	cont "所以很有自信。"
-	para "下次我得"
-	line "更加努力了。"
+	text "8人のジムリーダーを"
+	line "倒して"
+	cont "自信があったんだが。"
+	para "次はもっと"
+	line "がんばらなきゃな。"
 	done
 
 CooltrainerfBeth1SeenText:
-	text "我輸給了一個"
-	line "叫阿銀的訓練家。"
-	para "他真的很強，"
-	line "可是……"
-	para "他好像不惜"
-	line "任何代價都要贏。"
-	para "我替他的寶可夢"
-	line "感到難過。"
+	text "シルバーっていう"
+	line "トレーナーに負けた。"
+	para "たしかに強い"
+	line "だけど……"
+	para "勝つためなら手段を"
+	line "選ばないみたいだった"
+	para "あの子のポケモンが"
+	line "かわいそうだわ。"
 	done
 
 CooltrainerfBeth1BeatenText:
-	text "寶可夢不是"
-	line "戰爭的工具。"
+	text "ポケモンは戦いの"
+	line "道具じゃない。"
 	done
 
 CooltrainerfBethAfterText:
-	text "寶可夢是"
-	line "無可取代的"
-	cont "一生的夥伴。"
+	text "ポケモンは"
+	line "かけがえのない"
+	cont "一生の相棒だ。"
 	done
 
 PsychicRichardSeenText:
-	text "哇，你有好多"
-	line "徽章啊！"
-	cont "真令人佩服。"
-	para "不過你應該不會"
-	line "只滿足於收集"
-	cont "徽章吧？"
+	text "わあ バッジを"
+	line "たくさん持ってるね！"
+	cont "感心したわ。"
+	para "でもバッジを集めた"
+	line "だけで満足"
+	cont "しないわよね？"
 	done
 
 PsychicRichardBeatenText:
-	text "真是場好對戰！"
+	text "いい勝負だったわ！"
 	done
 
 PsychicRichardAfterBattleText:
-	text "人和寶可夢"
-	line "都會從經驗中成長。"
-	para "可別變得懶散"
-	line "又自滿喔。"
+	text "人もポケモンも"
+	line "経験で成長するわ。"
+	para "なまけて天狗に"
+	line "ならないでね。"
 	done
 
 FisherScottSeenText:
-	text "我今天狀況"
-	line "超好的！"
-	para "感覺連聯盟冠軍"
-	line "都能打倒！"
+	text "きょうは調子が"
+	line "ばつぐんなんだ！"
+	para "チャンピオンにだって"
+	line "勝てそうだよ！"
 	done
 
 FisherScottBeatenText:
-	text "不！"
-	line "這場不算！"
+	text "だめだ！"
+	line "いまのはナシだ！"
 	done
 
 FisherScottAfterBattleText:
-	text "就跟釣魚一樣，"
-	line "寶可夢對戰也是"
-	cont "一放棄就結束了。"
+	text "釣りと同じで"
+	line "ポケモン勝負も"
+	cont "あきらめたら終わりだ"
 	done
 
 Route26SignText:
-	text "26號道路"
-	para "寶可夢聯盟"
-	line "接待處"
+	text "26番道路"
+	para "ポケモンリーグ"
+	line "うけつけゲート"
 	done
 
 Route26_MapEvents:

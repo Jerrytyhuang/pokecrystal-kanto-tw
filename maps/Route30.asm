@@ -267,124 +267,124 @@ Route30_MikeysRattataAttacksMovement:
 	step_end
 
 Text_UseTackle:
-	text "上吧，小拉達！"
-	para "撞擊！"
+	text "いけ！コラッタ！"
+	para "たいあたり！"
 	done
 
 Text_ThisIsABigBattle:
-	text "什麼？"
-	line "這可是一場"
-	cont "重要的對戰！"
-	cont "別來煩我！"
+	text "なんだよ？"
+	line "だいじなしょうぶ"
+	cont "なんだから"
+	cont "じゃまするなよ！"
 	done
 
 YoungsterJoey1SeenText:
-	text "我剛輸了，"
-	line "所以想再找"
-	cont "更多寶可夢。"
-	para "等等！你看起來"
-	line "很弱嘛！"
-	cont "來吧，對戰吧！"
+	text "さっきまけたから"
+	line "もっとポケモン"
+	cont "あつめたいんだ。"
+	para "おっ、よわそうだな！"
+	line "よし、"
+	cont "しょうぶだ！"
 	done
 
 YoungsterJoey1BeatenText:
-	text "啊！又輸了！"
-	line "可惡！"
+	text "ああっ！またまけた！"
+	line "くそっ！"
 	done
 
 YoungsterJoey1AfterText:
-	text "要有更多寶可夢"
-	line "才能打得更好嗎？"
-	para "不！不管怎樣，"
-	line "我都要跟這隻"
-	cont "一起努力！"
+	text "ポケモンがおおいほうが"
+	line "つよいのかな？"
+	para "いや！どうあっても"
+	line "このこといっしょに"
+	cont "がんばるぞ！"
 	done
 
 YoungsterMikeySeenText:
-	text "你是寶可夢"
-	line "訓練家吧？"
-	para "那就非對戰不可！"
+	text "きみも"
+	line "トレーナーだろ？"
+	para "ならしょうぶするぞ！"
 	done
 
 YoungsterMikeyBeatenText:
-	text "好奇怪。"
-	line "我之前都贏的。"
+	text "おかしいな。"
+	line "ずっとかってたのに。"
 	done
 
 YoungsterMikeyAfterText:
-	text "要成為厲害的"
-	line "訓練家真的很難。"
-	para "我要跟更多人"
-	line "對戰，變得更強。"
+	text "つよいトレーナーに"
+	line "なるのはむずかしいな。"
+	para "もっといろんなひとと"
+	line "たたかうぞ。"
 	done
 
 BugCatcherDonSeenText:
-	text "沒找到蟲寶可夢，"
-	line "倒是找到了"
-	cont "訓練家！"
+	text "むしはいないけど"
+	line "トレーナーを"
+	cont "みつけたぞ！"
 	done
 
 BugCatcherDonBeatenText:
-	text "啊啊！"
-	line "你太強了！"
+	text "あああ！"
+	line "つよすぎる！"
 	done
 
 BugCatcherDonAfterText:
-	text "我抓寶可夢的時候"
-	line "把精靈球"
-	cont "用完了。"
-	para "應該多買一些的……"
+	text "ポケモンつかまえてたら"
+	line "ボールが"
+	cont "なくなっちゃった。"
+	para "もっとかえばよかった…"
 	done
 
 Route30YoungsterText_DirectionsToMrPokemonsHouse:
-	text "寶可夢爺爺的家？"
-	line "還要再往前一點。"
+	text "ポケモンじいさんの家？"
+	line "もうすこしさきだよ。"
 	done
 
 Route30YoungsterText_EveryoneIsBattling:
-	text "大家都對戰得"
-	line "很開心！"
-	cont "你也來吧！"
+	text "みんなたのしそうに"
+	line "しょうぶしてる！"
+	cont "きみもどう？"
 	done
 
 Route30CooltrainerFText:
-	text "我不是訓練家。"
-	para "不過只要跟訓練家"
-	line "對上眼，"
-	cont "就要準備對戰喔。"
+	text "ぼくはちがうよ。"
+	para "でもトレーナーと"
+	line "めがあったら"
+	cont "しょうぶなんだって。"
 	done
 
 Route30SignText:
-	text "30號道路"
-	para "桔梗市－吉花市"
+	text "30ばんどうろ"
+	para "キキョウ－ヨシノ"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "寶可夢爺爺的家"
-	line "就在前面！"
+	text "ポケモンじいさんのいえ"
+	line "このさき！"
 	done
 
 MrPokemonsHouseSignText:
-	text "寶可夢爺爺的家"
+	text "ポケモンじいさんのいえ"
 	done
 
 Route30TrainerTipsText:
-	text "訓練家小建議"
-	para "不可以偷別人的"
-	line "寶可夢！"
-	para "精靈球只能丟向"
-	line "野生寶可夢！"
+	text "トレーナーのヒント"
+	para "ひとのポケモンは"
+	line "ぬすんではいけない！"
+	para "ボールはやせいの"
+	line "ポケモンになげよう！"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
-	text "又輸了……"
-	line "你真強！"
-	para "喔對了，我差點"
-	line "忘了要給你這個。"
-	para "用它讓寶可夢"
-	line "變得更強吧！"
-	para "我也會變得"
-	line "更強的。"
+	text "またまけた……"
+	line "つよいな！"
+	para "そうだ、これ"
+	line "わたすのわすれてた。"
+	para "これでポケモンを"
+	line "つよくしてね！"
+	para "ぼくももっと"
+	line "つよくなるよ。"
 	done
 
 Route30_MapEvents:

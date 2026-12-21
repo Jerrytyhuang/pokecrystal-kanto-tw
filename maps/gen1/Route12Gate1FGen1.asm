@@ -11,8 +11,8 @@ Route12Gate1FG1GuardScript:
 	jumptextfaceplayer Route12Gate1FG1GuardScriptText
 
 Route12Gate1FG1GuardScriptText:
-	text "樓上有"
-	line "觀景台喔。"
+	text "うえは"
+	line "てんぼうだいだよ。"
 	done
 Route12Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

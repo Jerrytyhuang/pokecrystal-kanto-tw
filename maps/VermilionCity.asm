@@ -124,127 +124,127 @@ VermilionCityHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_VERMILION_CITY_HIDDEN_FULL_HEAL
 
 VermilionCityTeacherText:
-	text "枯葉港是關都的"
-	line "海上門戶。"
+	text "クチバみなとは"
+	line "カントーのうみの入口。"
 
-	para "來自世界各地的"
-	line "豪華郵輪都會停靠"
-	cont "在這裡喔。"
+	para "せかいじゅうから"
+	line "ごうかなふねが"
+	cont "よってくるんだ。"
 	done
 
 VermilionMachopOwnerText:
-	text "我的寶可夢正在"
-	line "幫忙整地準備蓋房。"
+	text "ポケモンと"
+	line "とちをならしてるんだ。"
 
-	para "但我沒有錢可以"
-	line "開始動工……"
+	para "でもおかねがなくて"
+	line "まだたてられない……"
 	done
 
 VermilionMachopText1:
-	text "腕力：咕喔喔喔！"
+	text "ワンリキー：グオオー！"
 	done
 
 VermilionMachopText2:
-	text "腕力一邊吼叫，"
-	line "一邊用力把地面"
-	cont "踩平。"
+	text "ワンリキーがほえながら"
+	line "じめんをふみならして"
+	cont "いる。"
 	done
 
 VermilionCitySuperNerdText:
-	text "關都有八個道館。"
+	text "カントーのジムは8こ。"
 
-	para "那棟大建築就是"
-	line "枯葉寶可夢道館。"
+	para "あの大きいたてものが"
+	line "クチバジムだよ。"
 	done
 
 VermilionCitySnorlaxSleepingText:
-	text "卡比獸正在安詳地"
-	line "打呼……"
+	text "カビゴンが気持ちよさ"
+	line "にいびきをかいている…"
 	done
 
 VermilionCityRadioNearSnorlaxText:
-	text "把寶可夢齒輪靠近"
-	line "睡著的卡比獸……"
+	text "ポケギアをねている"
+	line "カビゴンにちかづけた…"
 
 	para "……"
 
-	para "卡比獸醒過來了！"
+	para "カビゴンが目を覚ました"
 	done
 
 VermilionCityBadgeGuyTrainerText:
-	text "關都聚集了許多"
-	line "厲害的訓練家。"
+	text "カントーにはつよい"
+	line "トレーナーがたくさん。"
 
-	para "道館館主們更是"
-	line "特別強大。"
+	para "リーダーたちは"
+	line "とくにつよいぞ。"
 
-	para "想打敗他們可不"
-	line "容易喔。"
+	para "かつのは"
+	line "かんたんじゃない。"
 	done
 
 VermilionCityBadgeGuySomeBadgesText:
-	text "你已經開始收集"
-	line "關都的道館徽章"
-	cont "了嗎？"
+	text "カントーのバッジは"
+	line "もうあつめはじめたか"
+	cont "い？"
 
-	para "這裡的訓練家都很"
-	line "強，對吧？"
+	para "ここのトレーナーは"
+	line "みんなつよいだろ？"
 	done
 
 VermilionCityBadgeGuyMostBadgesText:
-	text "看來你很快就能"
-	line "征服所有關都道館"
-	cont "了呢。"
+	text "すぐにぜんぶの"
+	line "カントーのジムを"
+	cont "せいはしそうだな。"
 
-	para "集齊八個徽章的話"
-	line "記得跟我說一聲喔。"
+	para "8こあつめたら"
+	line "またおしえてくれよ。"
 	done
 
 VermilionCityBadgeGuyAllBadgesText:
-	text "恭喜你！"
+	text "おめでとう！"
 
-	para "你集齊了所有關都"
-	line "的道館徽章！"
+	para "カントーのバッジを"
+	line "ぜんぶあつめたんだな！"
 
-	para "我要送你一個獎勵，"
-	line "肯定你的努力！"
+	para "どりょくをたたえて"
+	line "ごほうびをやろう！"
 	done
 
 VermilionCityBadgeGuyBattleEdgeText:
-	text "培育各種不同屬性"
-	line "的寶可夢，在對戰"
-	cont "中會很有優勢喔。"
+	text "いろんなタイプの"
+	line "ポケモンをそだてると"
+	cont "ゆうりになるぞ。"
 
-	para "關都的道館徽章"
-	line "一定也能幫上忙。"
+	para "カントーのバッジも"
+	line "きっとやくだつさ。"
 	done
 
 VermilionCitySignText:
-	text "枯葉市"
+	text "クチバシティ"
 
-	para "夕陽美景的港口"
+	para "ゆうやけのみえるみなと"
 	done
 
 VermilionGymSignText:
-	text "枯葉市 寶可夢道館"
-	line "館主：馬志士"
+	text "クチバシティジム"
+	line "リーダー：マチス"
 
-	para "閃電般的美利堅男子"
+	para "イナズマアメリカン！"
 	done
 
 PokemonFanClubSignText:
-	text "寶可夢俱樂部"
+	text "ポケモンだいすきクラブ"
 
-	para "歡迎所有熱愛"
-	line "寶可夢的朋友！"
+	para "ポケモンずきなら"
+	line "だれでもかんげい！"
 	done
 
 VermilionCityDiglettsCaveSignText:
-	text "地鼠洞穴"
+	text "ディグダのあな"
 	done
 
 VermilionCityPortSignText:
-	text "枯葉港入口"
+	text "クチバこういりぐち"
 	done
 
 VermilionCity_MapEvents:

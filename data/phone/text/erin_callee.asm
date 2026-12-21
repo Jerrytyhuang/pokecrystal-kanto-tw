@@ -1,68 +1,68 @@
 ErinAnswerPhoneText:
-	text "喂，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，嗨，<PLAY_G>！"
-	line "早安！"
+	para "あ、やあ<PLAY_G>！"
+	line "おはよう！"
 	done
 
 ErinAnswerPhoneDayText:
-	text "喂，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，嗨，<PLAY_G>！"
-	line "呀呼！"
+	para "あ、やあ<PLAY_G>！"
+	line "やっほー！"
 	done
 
 ErinAnswerPhoneNiteText:
-	text "喂，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，嗨，<PLAY_G>！"
+	para "あ、やあ<PLAY_G>！"
 	done
 
 ErinGreetText:
 	text "<PLAY_G>！"
 
-	para "我是@"
+	para "あたし、@"
 	text_ram wStringBuffer3
 	text "！"
-	line "早安！"
+	line "おはよう！"
 	done
 
 ErinGreetDayText:
 	text "<PLAY_G>！"
 
-	para "我是@"
+	para "あたし、@"
 	text_ram wStringBuffer3
 	text "！"
-	line "有在努力嗎？"
+	line "がんばってる？"
 	done
 
 ErinGreetNiteText:
 	text "<PLAY_G>！"
 
-	para "我是@"
+	para "あたし、@"
 	text_ram wStringBuffer3
 	text "！"
-	line "你還沒睡嗎？"
+	line "まだおきてる？"
 	done
 
 ErinGenericText:
-	text "你有好好培育寶可"
-	line "夢嗎？"
+	text "ポケモンしっかり"
+	line "そだててる？"
 
-	para "嘿，@"
+	para "ねえ、@"
 	text_ram wStringBuffer3
-	text "的"
+	text "の"
 	line "@"
 	text_ram wStringBuffer4
-	text "狀態"
-	cont "超棒的喔！"
+	text "ちょうしが"
+	cont "とってもいいのよ！"
 	done

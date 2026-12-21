@@ -306,193 +306,193 @@ AzaleaTownPlayerLeavesKurtsHouseMovement:
 	step_end
 
 AzaleaTownRivalBeforeText:
-	text "……我問你。"
-	para "火箭隊回來了，"
-	line "是真的嗎？"
-	para "什麼？你打敗了"
-	line "他們？哈！"
-	cont "少騙人了。"
-	para "不是開玩笑？"
-	line "那就讓我看看"
-	cont "你有多少本事。"
+	text "……おまえにきく。"
+	para "ロケットだんが"
+	line "ふっかつしたってのは"
+	para "ほんとうか？"
+	line "なんだと？たおした？"
+	cont "ハッ！ウソをつくな。"
+	para "ほんきでいってるのか？"
+	line "ならおまえの"
+	cont "うでをみてやろう。"
 	done
 
 AzaleaTownRivalWinText:
-	text "……哼！"
-	line "沒用的寶可夢！"
-	para "聽好了，你只是"
-	line "因為我的寶可夢"
-	cont "太弱才贏的。"
+	text "……フン！"
+	line "やくたたずのポケモンめ"
+	para "いいか、おまえは"
+	line "おれのポケモンが"
+	cont "よわかっただけだ。"
 	done
 
 AzaleaTownRivalAfterText:
-	text "我討厭弱者。"
-	para "寶可夢也好，"
-	line "訓練家也好，"
-	cont "不管是誰都一樣。"
-	para "我要變強，"
-	line "把弱者全部"
-	cont "消滅掉。"
-	para "火箭隊也一樣。"
-	para "他們成群結隊時"
-	line "就耀武揚威，"
-	para "可是一落單，"
-	line "就弱得要命。"
-	para "我討厭他們全部。"
-	para "你給我閃一邊去。"
-	line "你這種弱者"
-	cont "只會礙事。"
+	text "おれはよわいやつが"
+	para "だいきらいだ。"
+	line "ポケモンでも"
+	cont "トレーナーでもな。"
+	para "おれはつよくなって"
+	line "よわいやつをぜんぶ"
+	cont "けしさってやる。"
+	para "ロケットだんもそうだ。"
+	para "むれているときは"
+	line "えらそうにしているが"
+	para "ひとりになったとたん"
+	line "よわっちくなる。"
+	para "どいつもこいつも"
+	para "じゃまだ、どけ！"
+	line "おまえみたいな"
+	cont "よわいやつはじゃまだ。"
 	done
 
 AzaleaTownRivalLossText:
-	text "……哼！"
-	line "我就知道你在說謊。"
+	text "……フン！"
+	line "やっぱりウソか。"
 	done
 
 AzaleaTownEthanBeforeText:
-	text "響：<PLAYER>！"
-	line "這下可別想只靠"
-	cont "皮卡丘打贏了喔！"
-	para "我在32號道路收服了"
-	line "不怕電系的烏波，"
-	cont "還孵化了博士的蛋！"
-	para "趁你剛打完那傢伙，"
-	line "接招吧！"
+	text "ヒビキ：<PLAYER>！"
+	line "こんどはピカチュウだけ"
+	cont "じゃかたせないぞ！"
+	para "32ばんどうろで"
+	line "でんきがきかないウパー"
+	cont "をつかまえたんだ！"
+	para "たたかったばかりだが"
+	line "しょうぶだ！"
 	done
 
 AzaleaTownEthanWinText:
-	text "響：可惡……"
-	line "連烏波都擋不住嗎！"
+	text "ヒビキ：くそっ……"
+	line "ウパーでもダメか！"
 	done
 
 AzaleaTownEthanLossText:
-	text "響：太棒了！"
-	line "特訓真的有效！"
+	text "ヒビキ：やったあ！"
+	line "とっくんのせいかだ！"
 	done
 
 AzaleaTownEthanAfterText:
-	text "響：果然是冠軍，"
-	line "沒那麼容易追上。"
-	para "我會再跟夥伴們"
-	line "好好鍛鍊的！"
+	text "ヒビキ：さすがだな、"
+	line "チャンピオンには"
+	para "まだかなわないや。"
+	line "もっときたえてくるよ！"
 	done
 
 AzaleaTownRocket1Text:
-	text "裡面很危險，"
-	line "所以我在這裡站崗。"
-	para "我是不是"
-	line "很熱心助人啊？"
+	text "なかはあぶないから"
+	line "みはってるんだ。"
+	para "しんせつなやつ"
+	line "だろう？"
 	done
 
 AzaleaTownRocket2Text:
-	text "你知道美味尾巴嗎？"
-	line "聽說很好吃喔！"
-	para "我告訴你這個，"
-	line "你很高興吧？"
+	text "おいしいシッポって"
+	line "しってるか？うまいぞ！"
+	para "いいことをおしえて"
+	line "やっただろ？"
 	done
 
 AzaleaTownGrampsTextBefore:
-	text "鎮上的呆呆獸"
-	line "都不見了……"
-	para "聽說牠們的尾巴"
-	line "在某個地方"
-	cont "被拿去賣了。"
+	text "まちのヤドンたちが"
+	line "いなくなったんだ……"
+	para "シッポがどこかで"
+	line "うられているという"
+	cont "うわさがあるんだ。"
 	done
 
 AzaleaTownGrampsTextAfter:
-	text "呆呆獸回來了。"
-	para "說不定牠們只是"
-	line "跑去哪裡"
-	cont "偷懶而已。"
+	text "ヤドンがもどってきた。"
+	para "どこかでさぼって"
+	line "いただけなのかも"
+	cont "しれないね。"
 	done
 
 AzaleaTownTeacherText:
-	text "你是來請鋼鐵"
-	line "做球的嗎？"
-	para "很多人都是"
-	line "為了這個來的。"
+	text "ガンテツにボールを"
+	line "つくってもらいに"
+	para "きたのかい？"
+	line "そういうひとがおおいよ"
 	done
 
 AzaleaTownYoungsterText:
-	text "穿過檜皮鎮，"
-	line "就是櫟樹林。"
-	para "可是那些細細的"
-	line "樹擋住了路，"
-	cont "根本過不去。"
-	para "燒炭大叔的"
-	line "寶可夢會用居合斬"
-	cont "把樹砍倒喔。"
+	text "ヒワダをぬけると"
+	line "ウバメのもりだ。"
+	para "でもほそいきが"
+	line "じゃましていて"
+	cont "とおれないんだ。"
+	para "すみやのおじさんの"
+	line "ポケモンがいあいぎりで"
+	cont "きってくれるよ。"
 	done
 
 AzaleaTownSlowpokeText1:
-	text "呆呆獸：……"
+	text "ヤドン：……"
 	para "<……> <……> <……>"
 	done
 
 AzaleaTownSlowpokeText2:
-	text "<……> <……>呵欠？"
+	text "<……><……>あくび？"
 	done
 
 WoosterText:
-	text "烏波：咕喲……"
+	text "ウパー：グヨ……"
 	done
 
 AzaleaTownKurtText1:
-	text "櫟樹林"
-	line "騷動不安！"
-	para "到底發生了"
-	line "什麼事？"
+	text "ウバメのもりが"
+	line "さわがしいんだ！"
+	para "いったいなにが"
+	line "おこったんだろう？"
 	done
 
 AzaleaTownKurtText2:
 	text "<PLAYER>，"
-	line "ＧＳ球還給你！"
+	line "ＧＳボールをかえすよ！"
 	done
 
 AzaleaTownKurtText3:
-	text "你能去看看"
-	line "櫟樹林為什麼"
-	cont "這麼不安嗎？"
+	text "ウバメのもりが"
+	line "どうしてさわがしいのか"
+	cont "みてきてくれないか？"
 	done
 
 AzaleaTownSignText:
-	text "檜皮鎮"
-	para "人與寶可夢"
-	line "幸福和諧共處的"
-	cont "城鎮"
+	text "ヒワダタウン"
+	para "ひととポケモンが"
+	line "しあわせにくらす"
+	cont "まち"
 	done
 
 KurtsHouseSignText:
-	text "鋼鐵的家"
+	text "ガンテツのいえ"
 	done
 
 AzaleaGymSignText:
-	text "檜皮鎮"
-	line "寶可夢道館"
-	para "館主：阿筆"
-	para "行走的"
-	line "蟲寶可夢百科"
+	text "ヒワダタウン"
+	line "ポケモンジム"
+	para "リーダー：ツクシ"
+	para "あるくむしポケモン"
+	line "だいひゃっか"
 	done
 
 SlowpokeWellSignText:
-	text "呆呆獸之井"
-	para "又名呼雨之井。"
-	para "當地人相信"
-	line "呆呆獸打呵欠"
-	cont "就會下雨。"
-	para "根據紀錄，"
-	line "四百年前呆呆獸的"
-	cont "一個呵欠，"
-	cont "終結了一場旱災。"
+	text "ヤドンのいど"
+	para "またのなをあまごいいど"
+	para "ヤドンがあくびをすると"
+	line "あめがふるという"
+	cont "いいつたえがある。"
+	para "きろくでは"
+	line "400ねんまえに"
+	cont "ヤドンのあくびで"
+	cont "ひでりがおわった。"
 	done
 
 CharcoalKilnSignText:
-	text "燒炭小屋"
+	text "すみやきごや"
 	done
 
 AzaleaTownIlexForestSignText:
-	text "櫟樹林"
-	para "請從關口進入。"
+	text "ウバメのもり"
+	para "ゲートからどうぞ。"
 	done
 
 AzaleaTown_MapEvents:

@@ -64,174 +64,174 @@ Route15G1Sign:
 	jumptext Route15G1SignText
 
 TrainerRoute15G1ASeenText:
-	text "讓我試試"
-	line "剛交換來的"
-	cont "寶可夢！"
+	text "こうかんしたばかりの"
+	line "ポケモンを"
+	cont "ためさせてくれ！"
 	done
 
 TrainerRoute15G1ABeatenText:
-	text "不夠"
-	line "好！"
+	text "だめ"
+	line "だった！"
 	done
 
 TrainerRoute15G1AAfterText:
-	text "交換得來的"
-	line "寶可夢"
-	cont "不能改名字。"
-	para "只有原本的"
-	line "訓練家才能改。"
+	text "こうかんでえた"
+	line "ポケモンは"
+	cont "なまえをかえられない。"
+	para "もとのトレーナーしか"
+	line "かえられないんだ。"
 	done
 
 TrainerRoute15G1BSeenText:
-	text "你看起來很溫和，"
-	line "我應該"
-	cont "打得贏你！"
+	text "優しそうなひとね、"
+	line "わたしでも"
+	cont "かてそうだわ！"
 	done
 
 TrainerRoute15G1BBeatenText:
-	text "不，"
-	line "猜錯了！"
+	text "いいえ、"
+	line "まちがえたわ！"
 	done
 
 TrainerRoute15G1BAfterText:
-	text "我好怕"
-	line "暴走族，他們"
-	cont "看起來又醜又兇！"
+	text "ぼうそうぞくって"
+	line "こわいのよね、"
+	cont "みためもらんぼうだし！"
 	done
 
 TrainerRoute15G1CSeenText:
-	text "只要我吹口哨，"
-	line "就能叫來"
-	cont "鳥寶可夢！"
+	text "くちぶえをふけば"
+	line "とりポケモンを"
+	cont "よべるんだぜ！"
 	done
 
 TrainerRoute15G1CBeatenText:
-	text "嗚！"
-	line "真是悲劇！"
+	text "うっ！"
+	line "ひげきだ！"
 	done
 
 TrainerRoute15G1CAfterText:
-	text "也許我不適合"
-	line "對戰吧。"
+	text "しょうぶにはむいて"
+	line "ないのかもな。"
 	done
 
 TrainerRoute15G1DSeenText:
-	text "嗯？我的鳥"
-	line "在發抖！"
-	cont "你很強吧？"
+	text "ん？とりが"
+	line "ふるえているぞ！"
+	cont "つよいのか？"
 	done
 
 TrainerRoute15G1DBeatenText:
-	text "果然"
-	line "如我所料！"
+	text "やっぱり"
+	line "おもったとおりだ！"
 	done
 
 TrainerRoute15G1DAfterText:
-	text "你知道地震"
-	line "之類的招式"
-	cont "對鳥沒有效嗎？"
+	text "じしんなどのワザは"
+	line "とりにはきかないって"
+	cont "しってるかい？"
 	done
 
 TrainerRoute15G1ESeenText:
-	text "哎呀，"
-	line "好可愛的"
-	cont "小朋友！"
+	text "あら、"
+	line "かわいい"
+	cont "おこさんね！"
 	done
 
 TrainerRoute15G1EBeatenText:
-	text "你看起來"
-	line "也好可愛！"
+	text "あなたも"
+	line "かわいらしいわ！"
 	done
 
 TrainerRoute15G1EAfterText:
-	text "我原諒你！"
-	line "我承受得住！"
+	text "ゆるしてあげるわ！"
+	line "たえられるもの！"
 	done
 
 TrainerRoute15G1FSeenText:
-	text "我一個人住，"
-	line "所以養了"
-	cont "寶可夢！"
+	text "ひとりぐらしだから"
+	line "ポケモンを"
+	cont "かっているの！"
 	done
 
 TrainerRoute15G1FBeatenText:
-	text "我又沒"
-	line "要求這個！"
+	text "こんなこと"
+	line "たのんでないわ！"
 	done
 
 TrainerRoute15G1FAfterText:
-	text "我只喜歡回家"
-	line "跟我的寶可夢"
-	cont "在一起！"
+	text "かえってポケモンと"
+	line "いっしょにいるのが"
+	cont "いちばんすきなの！"
 	done
 
 TrainerRoute15G1GSeenText:
-	text "喂，小鬼！來啊！"
-	line "我剛拿到"
-	cont "這些傢伙！"
+	text "おいガキ！こいよ！"
+	line "こいつらを"
+	cont "てにいれたばかりさ！"
 	done
 
 TrainerRoute15G1GBeatenText:
-	text "為什麼"
-	line "不行？"
+	text "なんで"
+	line "だめなんだ？"
 	done
 
 TrainerRoute15G1GAfterText:
-	text "人生只有一次，"
-	line "所以我要當"
-	cont "亡命之徒！"
-	cont "火箭隊萬歲！"
+	text "じんせいいちどきり、"
+	line "わるものとして"
+	cont "いきるんだ！"
+	cont "ロケットだんばんざい！"
 	done
 
 TrainerRoute15G1HSeenText:
-	text "小鬼，輸給我的話"
-	line "就把錢"
-	cont "全部交出來！"
+	text "ガキ、まけたら"
+	line "もってるカネを"
+	cont "ぜんぶだせ！"
 	done
 
 TrainerRoute15G1HBeatenText:
-	text "這不"
-	line "可能！"
+	text "そんな"
+	line "ばかな！"
 	done
 
 TrainerRoute15G1HAfterText:
-	text "我只是在開"
-	line "錢的玩笑啦！"
+	text "おかねのはなしは"
+	line "じょうだんだよ！"
 	done
 
 TrainerRoute15G1ISeenText:
-	text "什麼最酷？"
-	line "交換寶可夢！"
+	text "かっこいいものって？"
+	line "ポケモンこうかんだ！"
 	done
 
 TrainerRoute15G1IBeatenText:
-	text "我說"
-	line "交換啦！"
+	text "こうかんって"
+	line "いっただろ！"
 	done
 
 TrainerRoute15G1IAfterText:
-	text "我都跟朋友"
-	line "交換寶可夢！"
+	text "いつもともだちと"
+	line "こうかんしてるんだ！"
 	done
 
 TrainerRoute15G1JSeenText:
-	text "想跟我的"
-	line "寶可夢玩嗎？"
+	text "ぼくのポケモンと"
+	line "あそんでみないか？"
 	done
 
 TrainerRoute15G1JBeatenText:
-	text "我太"
-	line "心急了！"
+	text "あせり"
+	line "すぎた！"
 	done
 
 TrainerRoute15G1JAfterText:
-	text "我去找比較弱的"
-	line "人修行好了。"
+	text "もっとよわいひとと"
+	line "しゅぎょうしよう。"
 	done
 
 Route15G1SignText:
-	text "１５號道路"
-	line "往西是淺紅市"
+	text "１５ばんどうろ"
+	line "にし セキチクシティ"
 	done
 Route15Gen1_MapEvents:
 	db 0, 0 ; filler

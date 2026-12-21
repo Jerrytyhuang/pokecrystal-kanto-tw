@@ -17,26 +17,26 @@ LugiaSpeechHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakLugiaSpeechHouseGrampsText:
-	text "那是我年輕時"
-	line "發生的事。"
+	text "わしがわかかったころの"
+	line "できごとじゃ。"
 
-	para "天空突然一片漆黑，"
-	line "一隻巨大的飛行"
-	cont "寶可夢遮蔽了太陽。"
+	para "そらがまっくらになり"
+	line "大きなとりポケモンが"
+	cont "太陽をかくしたのじゃ。"
 
-	para "那究竟是什麼"
-	line "寶可夢呢？"
+	para "あれはいったい"
+	line "なんだったのかのう？"
 
-	para "牠長得既像鳥，"
-	line "又像一條龍。"
+	para "とりのようでもあり"
+	line "りゅうのようだった。"
 	done
 
 EcruteakLugiaSpeechHouseYoungsterText:
-	text "真的有那麼巨大的"
-	line "寶可夢嗎？"
+	text "そんなおおきなポケモン"
+	line "ほんとうにいるのかな？"
 
-	para "如果真的存在，"
-	line "一定非常強大吧。"
+	para "もしいるとしたら"
+	line "すごくつよいだろうな。"
 	done
 
 EcruteakLugiaSpeechHouse_MapEvents:

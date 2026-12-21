@@ -1,10 +1,10 @@
-	db "蝙蝠@" ; species name
+	db "こうもり@" ; species name
 	dw 18, 750 ; height (dm), weight (hg)
 
-	db   "為了追求飛得更快"
-	next "且更安靜無聲，"
-	next "牠的後腳也長出了"
+	db   "よりはやくしずかに"
+	next "とぶために"
+	next "うしろあしにも"
 
-	page "一對全新的翅膀，"
-	next "總共有四片翅膀"
-	next "能在夜空疾飛。@"
+	page "あたらしいつばさが"
+	next "はえて4まいのつばさ"
+	next "でよぞらをかける。@"

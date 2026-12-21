@@ -112,100 +112,100 @@ FastShipCabinsNorthwestCabinTrashcan:
 	jumpstd TrashCanScript
 
 FirebreatherLyleSeenText:
-	text "我要去關都表演"
-	line "噴火秀！"
+	text "カントーでひふきの"
+	line "ショーをやるんだ！"
 	done
 
 FirebreatherLyleBeatenText:
-	text "嘶……火苗變小了……"
+	text "しゅ……ひがちいさい"
 	done
 
 FirebreatherLyleAfterBattleText:
-	text "在海上火屬性果然"
-	line "比較弱吧。"
+	text "うみの上だとほのおは"
+	line "よわいのかな。"
 
-	para "其實沒關係嗎？"
-	line "真的假的？"
+	para "かんけいない？"
+	line "ほんとか？"
 	done
 
 BugCatcherKenSeenText:
-	text "我去找奶奶玩，"
-	line "順便抓些蟲寶可夢"
+	text "おばあちゃんちで"
+	line "むしとりもするんだ。"
 	cont "！"
 	done
 
 BugCatcherKenBeatenText:
-	text "哇，你好厲害喔！"
+	text "わあ、つよいね！"
 	done
 
 BugCatcherKenAfterBattleText:
-	text "在城都的樹上可以"
-	line "找到很多寶可夢喔"
+	text "ジョウトのきには"
+	line "ポケモンがいっぱいだ"
 	cont "！"
 	done
 
 BeautyCassieSeenText:
-	text "我想忘掉煩惱。"
-	line "來場對戰吧！"
+	text "なやみをわすれたい。"
+	line "しょうぶしよう！"
 	done
 
 BeautyCassieBeatenText:
-	text "我的心在哭泣……"
+	text "こころが泣いてる……"
 	done
 
 BeautyCassieAfterBattleText:
-	text "搭船旅行最適合"
-	line "療癒失戀的傷痛。"
+	text "しつれんのたびには"
+	line "ふねがいちばんだわ。"
 
-	para "只是高速船太快了"
-	line "根本來不及悲傷呢"
+	para "でもこうそくせんは"
+	line "はやすぎてかなしむ"
 	cont "。"
 	done
 
 GuitaristClydeSeenText:
-	text "我要去滿金市的"
-	line "廣播電台試唱我的"
-	cont "創作歌曲！"
+	text "ヒマがないわ。"
+	line "コガネのラジオきょく"
+	cont "でじさくのうたを"
 	done
 
 GuitaristClydeBeatenText:
-	text "嗚哇！整個破音了"
+	text "うたうんだ！"
 	line "！"
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "我原本還想在對戰"
-	line "塔出道呢……"
+	text "うわ！うらがえった。"
+	line "バトルタワーで"
 
-	para "看來我得回枯葉市"
-	line "重新鍛鍊了……"
+	para "デビューしたかった…"
+	line "クチバにもどって"
 	done
 
 GuitaristClydeAfterBattleText:
-	text "說到廣播電台，"
+	text "きたえなおすか……"
 
-	para "這週的幸運號碼是"
-	line "幾號來著？"
+	para "ラジオといえば、"
+	line "こんしゅうのラッキー"
 	done
 
 FastShipBedText1:
-	text "好舒服的床！"
-	line "稍微睡一下吧……"
+	text "ナンバーなんだっけ？"
+	line "いいベッドだな！"
 	done
 
 FastShipBedText2:
-	text "啊，精神百倍、"
-	line "活力滿滿！"
+	text "ちょっとねよう……"
+	line "ああ、げんきいっぱい"
 	done
 
 FastShipArrivedOlivineText:
-	text "高速船水流號已經"
-	line "抵達淺蔥市了。"
+	text "になったぞ！"
+	line "こうそくせんアクアは"
 	done
 
 FastShipArrivedVermilionText:
-	text "高速船水流號已經"
-	line "抵達枯葉市了。"
+	text "アサギにつきました。"
+	line "こうそくせんアクアは"
 	done
 
 FastShipCabins_SW_SSW_NW_MapEvents:

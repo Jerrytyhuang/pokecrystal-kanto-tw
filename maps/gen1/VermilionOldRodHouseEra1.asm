@@ -42,38 +42,38 @@ VermilionOldRodG1GuruScript:
 
 
 VermilionOldRodG1AskText:
-	text "我是釣魚大師！"
-	para "我超～愛釣魚的！"
-	para "你喜歡釣魚嗎？"
+	text "わしはつりのおやじだ！"
+	para "つりがだいすきなのさ！"
+	para "きみはつりがすきかい？"
 	done
 
 VermilionOldRodG1TakeText:
-	text "太好了！我欣賞你！"
-	para "拿去釣魚吧，年輕人"
+	text "よし！　きにいったぞ！"
+	para "これで　つるがよい！"
 	line "！"
 	done
 
 VermilionOldRodG1WayOfLifeText:
-	text "釣魚就是一種生活態"
-	line "度！"
-	para "從大海到河川，出去"
-	line "釣條大魚吧，年輕人"
+	text "つりとは"
+	line "いきかただ！"
+	para "うみから　かわへ"
+	line "おおものをつってこい！"
 	cont "！"
 	done
 
 VermilionOldRodG1NoText:
-	text "喔……真令人失望……"
+	text "おお……ざんねんだ……"
 	done
 
 VermilionOldRodG1FullText:
-	text "哎呀！"
-	para "你的包包放不下我的"
-	line "禮物了！"
+	text "おっと！"
+	para "にもつが　いっぱいで"
+	line "もてないようだな！"
 	done
 
 VermilionOldRodG1HowText:
-	text "你好啊，<PLAYER>！"
-	para "魚兒上鉤得怎麼樣？"
+	text "やあ、<PLAYER>！"
+	para "釣りの調子はどうだ？"
 	done
 VermilionOldRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

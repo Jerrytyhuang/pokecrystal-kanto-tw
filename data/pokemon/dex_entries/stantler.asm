@@ -1,10 +1,10 @@
-	db "大角@" ; species name
+	db "おおつの@" ; species name
 	dw 14, 712 ; height (dm), weight (hg)
 
-	db   "從脫落的大角上"
-	next "找到的圓形球體，"
-	next "只要將其磨成細粉"
+	db   "抜け落ちたツノに"
+	next "ついている丸い玉を"
+	next "粉にして匂いを"
 
-	page "並聞上一口，"
-	next "就能發揮出極佳的"
-	next "助眠安神效果。@"
+	page "かぐと、ぐっすり"
+	next "眠ることができる"
+	next "不思議な効果がある。@"

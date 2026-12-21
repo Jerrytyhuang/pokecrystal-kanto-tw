@@ -31,49 +31,49 @@ PokemonTower4FG1HPUp:
 	itemball HP_UP
 
 TrainerPokemonTower4FG1ASeenText:
-	text "是幽靈！不要！"
-	line "咕哇啊！"
+	text "ゆうれいだ！いやあ！"
+	line "ぎゃあああ！"
 	done
 
 TrainerPokemonTower4FG1ABeatenText:
-	text "幽靈"
-	line "在哪裡？"
+	text "ゆうれいは"
+	line "どこにいるの？"
 	done
 
 TrainerPokemonTower4FG1AAfterText:
-	text "我一定是"
-	line "在做夢……"
+	text "きっと　ゆめを"
+	line "みてるのね……"
 	done
 
 TrainerPokemonTower4FG1BSeenText:
-	text "跟我一起"
-	line "受詛咒吧！"
-	cont "咕哇啊！"
+	text "いっしょに"
+	line "のろわれなさい！"
+	cont "ぎゃああ！"
 	done
 
 TrainerPokemonTower4FG1BBeatenText:
-	text "什麼！"
+	text "なんですって！"
 	done
 
 TrainerPokemonTower4FG1BAfterText:
-	text "我們看不穿"
-	line "那些幽靈的"
-	cont "真面目。"
+	text "ゆうれいの正体が"
+	line "ぜんぜん"
+	cont "わからないの。"
 	done
 
 TrainerPokemonTower4FG1CSeenText:
-	text "呼呼呼……"
-	line "不要打我！"
+	text "うふふ……"
+	line "ぶたないでえ！"
 	done
 
 TrainerPokemonTower4FG1CBeatenText:
-	text "咦？"
-	line "誰？什麼？"
+	text "えっ？"
+	line "だれ？　なに？"
 	done
 
 TrainerPokemonTower4FG1CAfterText:
-	text "願逝去的寶可夢"
-	line "安息……"
+	text "なくなった　ポケモンの"
+	line "やすらかなねむりを……"
 	done
 PokemonTower4FGen1_MapEvents:
 	db 0, 0 ; filler

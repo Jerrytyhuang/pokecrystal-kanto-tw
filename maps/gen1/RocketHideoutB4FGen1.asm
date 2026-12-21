@@ -145,81 +145,81 @@ RocketHideoutB4FIron:
 	itemball IRON
 
 HideoutB4FNotAnotherStepText:
-	text "小鬼，"
-	line "不准再往前"
-	cont "一步！"
+	text "こぞう、"
+	line "これいじょう"
+	cont "すすむんじゃない！"
 	done
 
 HideoutB4FPaybackText:
-	text "竟敢在月見山"
-	line "讓我們丟臉！"
-	para "小鬼，"
-	line "報仇的時候"
-	cont "到了！"
+	text "おつきみやまで"
+	line "はじをかかせたな！"
+	para "こぞう、"
+	line "しかえしの"
+	cont "じかんだ！"
 	done
 
 HideoutB4FDreadfulTwerpText:
-	text "真是個"
-	line "可怕的小鬼！"
+	text "なんて"
+	line "おそろしいガキだ！"
 	prompt
 
 HideoutB4FBlastOffText:
-	text "火箭隊又要"
-	line "飛到天邊去了～！"
+	text "ロケットだん、また"
+	line "とばされる〜！"
 	done
 
 HideoutB4FGiovanniImpressedText:
-	text "哼！我得說，"
-	line "你能來到這裡"
-	cont "真令我佩服！"
+	text "ふむ！ここまで"
+	line "くるとは"
+	cont "たいしたものだ！"
 	done
 
 HideoutB4FGiovanniCannotBeText:
-	text "什麼！"
-	line "這不可能！"
+	text "なんだと！"
+	line "ありえん！"
 	prompt
 
 HideoutB4FGiovanniMeetAgainText:
-	text "看得出來你很"
-	line "用心培育寶可夢。"
-	para "像你這樣的小孩，"
-	line "永遠不會明白"
-	cont "我想達成的目標。"
-	para "這次我就"
-	line "先退一步吧！"
-	para "希望我們"
-	line "還會再見面…"
+	text "ポケモンをたいせつに"
+	line "そだてているようだな。"
+	para "おまえのようなガキには"
+	line "わたしのねらいは"
+	cont "一生わからないだろう。"
+	para "こんかいは"
+	line "ひきさがってやろう！"
+	para "またあえることを"
+	line "たのしみにしている…"
 	done
 
 HideoutB4FRocketSeenText:
-	text "電梯不能動？"
-	line "升降機鑰匙"
-	cont "在誰那裡？"
+	text "エレベーターうごかん？"
+	line "カギは"
+	cont "だれがもってる？"
 	done
 
 HideoutB4FRocketBeatenText:
-	text "不！"
+	text "しまった！"
 	prompt
 
 HideoutB4FRocketAfterText:
-	text "糟了！我把"
-	line "升降機鑰匙"
-	cont "弄掉了！"
+	text "しまった！"
+	line "エレベーターのカギを"
+	cont "おとしてしまった！"
 	done
 
 HideoutB4FFoundScopeText:
-	text "<PLAYER>找到了"
-	line "西爾佛檢視鏡！"
+	text "<PLAYER>は"
+	line "スコープをみつけた！"
 	done
 
 HideoutB4FFoundLiftKeyText:
-	text "<PLAYER>找到了"
-	line "升降機鑰匙！"
+	text "<PLAYER>は"
+	line "エレベーターのカギだ！"
 	done
 
 HideoutB4FPutAwayKeyText:
-	text "<PLAYER>把它收進了"
-	line "重要物品裡。"
+	text "<PLAYER>は"
+	line "大切なものにしまった。"
 	done
 RocketHideoutB4FGen1_MapEvents:
 	db 0, 0 ; filler

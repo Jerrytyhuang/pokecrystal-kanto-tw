@@ -15,25 +15,25 @@ CeladonChiefHouseSailorScript:
 	jumptextfaceplayer CeladonChiefHouseSailorScriptText
 
 CeladonChiefHouseChiefScriptText:
-	text "嘿嘿嘿！"
-	line "拉霸機讓錢"
-	cont "滾滾而來啊！"
+	text "ひっひっひ！"
+	line "スロットで かねが"
+	cont "ザクザク もうかるぜ！"
 	done
 
 CeladonChiefHouseRocketScriptText:
-	text "老大！"
-	para "我們剛把"
-	line "２０００隻寶可夢"
-	cont "當成拉霸獎品"
-	cont "運出去了！"
+	text "ボス！"
+	para "けいひんの ポケモン"
+	line "2000ひき を"
+	cont "さっき おくった"
+	cont "ところで あります！"
 	done
 
 CeladonChiefHouseSailorScriptText:
-	text "別碰遊戲城的"
-	line "海報！"
-	para "海報後面"
-	line "才沒有什麼"
-	cont "祕密開關呢！"
+	text "ゲームコーナーの"
+	line "ポスターに さわるな！"
+	para "ポスターの うらに"
+	line "ひみつの スイッチなど"
+	cont "ないからな！"
 	done
 CeladonChiefHouseGen1_MapEvents:
 	db 0, 0 ; filler

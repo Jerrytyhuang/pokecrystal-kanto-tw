@@ -1,10 +1,10 @@
-	db "毛蟲@" ; species name
+	db "けむし@" ; species name
 	dw 3, 32 ; height (dm), weight (hg)
 
-	db   "頭頂上的尖刺會"
-	next "分泌出強烈的毒素。"
-	next "牠平時就是靠著"
+	db   "頭のてっぺんのツノが"
+	next "強い毒を作り出す。"
+	next "いつもその毒のツノで"
 
-	page "這根劇毒的尖刺"
-	next "來威嚇敵人並保護"
-	next "自己的安全。@"
+	page "敵を威嚇しながら"
+	next "自分の身の安全を"
+	next "守っているのである。@"

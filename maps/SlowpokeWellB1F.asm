@@ -143,135 +143,135 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "鋼鐵：嘿，<PLAYER>"
+	text "ガンテツ「お、<PLAYER>"
 	line "！"
-	para "上面站崗的傢伙"
-	line "被我一吼就跑了。"
-	para "可是我卻一個"
-	line "不小心摔進井裡。"
-	para "我的腰摔得很重，"
-	line "動不了了。"
-	para "可惡！要是我"
-	line "身體還行，"
-	cont "我的寶可夢早就"
-	cont "教訓他們了……"
-	para "唉，沒辦法。"
+	para "うえでみはりをしてた"
+	line "やつをどなりつけたんだ"
+	para "そしたらあやまって"
+	line "いどにおちてな。"
+	para "こしをうって"
+	line "うごけないんだよ。"
+	para "くそっ！からだが"
+	line "うごけばオレの"
+	cont "ポケモンでおしおき"
+	cont "してやるところだが……"
+	para "しかたない。"
 	para "<PLAYER>，"
-	line "你代替我讓他們"
-	cont "見識你的膽量吧！"
+	line "オレのかわりに"
+	cont "おまえのうでをみせろ！"
 	done
 
 KurtLeaveSlowpokeWellText:
-	text "鋼鐵：幹得好，"
+	text "ガンテツ「よくやった。"
 	line "<PLAYER>！"
-	para "火箭隊逃走了。"
-	para "我的腰也好多了。"
-	line "我們出去吧。"
+	para "ガンテツ「よくやった。"
+	para "ロケットだんはにげた。"
+	line "こしもおさまってきた。"
 	done
 
 GruntM29SeenText:
-	text "可惡！我在上面"
-	line "站崗的時候，"
-	para "有個老頭子"
-	line "對我大吼。"
-	para "害我嚇了一大跳，"
-	line "就摔到這裡來了。"
-	para "我要拿你"
-	line "來出這口氣！"
+	text "さあ、そとへでよう。"
+	line "くそっ！うえで"
+	para "みはりをしてたら、"
+	line "じじいにどなられて"
+	para "おどろいたんだ。"
+	line "そのひょうしに"
+	para "ここへおちちまった。"
+	line "おまえにあたって"
 	done
 
 GruntM29BeatenText:
-	text "啊啊！"
-	line "今天真是倒楣！"
+	text "きをはらしてやる！"
+	line "ああっ！"
 	done
 
 GruntM29AfterBattleText:
-	text "沒錯，我們就是"
-	line "切下呆呆獸的尾巴"
-	cont "拿去賣。"
-	para "我們做什麼都是"
-	line "為了賺錢。"
-	para "沒錯！我們是"
-	line "火箭隊，"
-	para "為了錢什麼都"
-	line "做得出來！"
+	text "きょうはついてないぜ！"
+	line "そうさ、オレたちが"
+	cont "ヤドンのしっぽを"
+	para "きってうってるんだ。"
+	line "ぜんぶかねのためさ。"
+	para "そうさ！オレたちは"
+	line "ロケットだん！"
+	para "かねのためなら"
+	line "なんでもやるぜ！"
 	done
 
 GruntM1SeenText:
-	text "你想幹嘛？"
-	para "敢妨礙我們工作，"
-	line "就別想我們"
-	cont "手下留情！"
+	text "なんだと？"
+	para "オレたちのしごとを"
+	line "じゃまするなら"
+	cont "ようしゃしないぞ！"
 	done
 
 GruntM1BeatenText:
-	text "今天算你厲害，"
-	line "下次走著瞧！"
+	text "きょうはゆるしてやる、"
+	line "おぼえてろよ！"
 	done
 
 TrainerGruntM1WhenTalkText:
-	text "對，火箭隊在三年前"
-	line "解散了。"
-	para "可是我們一直在"
-	line "暗中繼續活動。"
-	para "你就好好看著"
-	line "我們興風作浪吧！"
+	text "3ねんまえに"
+	line "かいさんしたさ。"
+	para "でもオレたちはかげで"
+	line "ずっとかつどうしてる。"
+	para "これからどうなるか"
+	line "みていろよ！"
 	done
 
 GruntM2SeenText:
-	text "叫我們別再拿"
-	line "美味尾巴？"
-	para "要是聽你的，"
-	line "火箭隊的名聲"
-	cont "就毀了！"
+	text "おいしいしっぽを"
+	line "とるなだって？"
+	para "おまえのいうことを"
+	line "きいたらロケットだんの"
+	cont "なまえにキズがつくぜ！"
 	done
 
 GruntM2BeatenText:
-	text "太……太強了……"
+	text "つ……つよすぎる……"
 	done
 
 GruntM2AfterBattleText:
-	text "我們是需要錢，"
-	line "可是賣美味尾巴……"
-	para "當火箭隊手下"
-	line "真辛苦啊！"
+	text "かねがいるから"
+	line "しっぽをうってるけど…"
+	para "したっぱは"
+	line "つらいよなあ！"
 	done
 
 GruntF1SeenText:
-	text "叫我們別拿尾巴？"
-	para "那就試著把我們"
-	line "全部打倒啊！"
+	text "しっぽをとるなだと？"
+	para "だったらオレたちを"
+	line "ぜんいんたおしてみろ！"
 	done
 
 GruntF1BeatenText:
-	text "你這個臭小鬼！"
+	text "このクソガキめ！"
 	done
 
 GruntF1AfterBattleText:
-	text "呆呆獸的尾巴"
-	line "很快就會長回來！"
-	para "拿去賣"
-	line "有什麼不對？"
+	text "ヤドンのしっぽは"
+	line "またすぐにはえてくる！"
+	para "うってなにが"
+	line "わるいんだ？"
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "尾巴被切掉的"
-	line "呆呆獸……"
-	para "咦？牠帶著郵件。"
-	line "要看嗎？"
+	text "しっぽをきられた"
+	line "ヤドンがいる……"
+	para "あれ？メールをもってる"
+	line "よんでみますか？"
 	done
 
 SlowpokeWellB1FSlowpokeMailText:
-	text "<PLAYER>讀了郵件。"
-	para "要乖乖的，"
-	line "和爺爺還有呆呆獸"
-	cont "一起看家喔。"
-	para "爸爸上"
+	text "<PLAYER>はよんだ。"
+	para "おりこうにして、"
+	line "おじいちゃんとヤドンと"
+	cont "るすばんしてるんだよ。"
+	para "パパより"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "尾巴被切掉的"
-	line "呆呆獸……"
+	text "しっぽをきられた"
+	line "ヤドンがいる……"
 	done
 
 SlowpokeWellB1F_MapEvents:

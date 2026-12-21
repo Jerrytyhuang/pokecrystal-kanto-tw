@@ -204,171 +204,171 @@ MovementDragonsDen_ClairWalksAway:
 	step_end
 
 ClairText_Wait:
-	text "等等！"
+	text "まって！"
 	done
 
 ClairText_GiveDragonbreathDragonDen:
-	text "小椿：剛剛真抱歉。"
+	text "イブキ：さっきごめん。"
 
-	para "這個拿去當作"
-	line "我的賠禮吧。"
+	para "おわびにこれを"
+	line "あげるわ。"
 	done
 
 Text_ReceivedTM24:
-	text "<PLAYER>獲得了"
-	line "招式學習器24！"
+	text "<PLAYER>は"
+	line "わざマシン24をもらった"
 	done
 
 ClairText_DescribeDragonbreathDragonDen:
-	text "裡面裝的是龍息。"
+	text "りゅうのいぶきよ。"
 
-	para "才不是說我有"
-	line "口臭什麼的啦！"
+	para "べつにあたしの息が"
+	line "くさいわけじゃないわ！"
 
-	para "不想要的話，"
-	line "可以不用拿喔。"
+	para "いらないなら"
+	line "もらわなくてもいいわ。"
 	done
 
 ClairText_NoRoom:
-	text "咦？你的背包"
-	line "好像裝不下了。"
+	text "あれ？バッグが"
+	line "いっぱいのようね。"
 
-	para "我先回道館了，"
-	line "整理好再來找我。"
+	para "ジムにもどってるから"
+	line "せいりしてきて。"
 	done
 
 ClairText_WhatsTheMatterDragonDen:
-	text "小椿：怎麼了？"
-	line "你不去挑戰"
-	cont "寶可夢聯盟嗎？"
+	text "イブキ：どうしたの？"
+	line "ポケモンリーグには"
+	cont "いかないの？"
 
-	para "你知道怎麼去嗎？"
+	para "いきかたしってる？"
 
-	para "從這裡先去若葉鎮。"
+	para "まずワカバタウンへ。"
 
-	para "然後往東衝浪，"
-	line "就能到寶可夢聯盟。"
+	para "ひがしへなみのりすれば"
+	line "ポケモンリーグよ。"
 
-	para "那條路非常艱險。"
+	para "けわしいみちのりよ。"
 
-	para "你在寶可夢聯盟"
-	line "可不准輸喔！"
+	para "ポケモンリーグでは"
+	line "まけちゃだめよ！"
 
-	para "要是你輸了，"
-	line "輸給你的我會覺得"
-	cont "更不甘心的！"
+	para "あなたがまけたら"
+	line "まけたあたしがもっと"
+	cont "くやしいじゃない！"
 
-	para "拿出全力上吧。"
+	para "全力でいきなさい。"
 	done
 
 DragonShrineSignpostText:
-	text "龍之聖祠"
+	text "りゅうのほこら"
 
-	para "祭祀著傳說中"
-	line "棲息於龍穴裡的"
-	cont "龍屬性寶可夢。"
+	para "このあなにすむという"
+	line "でんせつのドラゴンを"
+	cont "まつっている。"
 	done
 
 RivalText_Training1:
 	text "……"
-	line "什麼？<PLAYER>？"
+	line "なに？<PLAYER>？"
 
-	para "……不，我現在"
-	line "不跟你對戰……"
+	para "……いや、いまは"
+	line "しょうぶしない……"
 
-	para "我的寶可夢還沒"
-	line "準備好贏過你。"
+	para "まだおまえにかてる"
+	line "じゅんびができてない。"
 
-	para "現在不能把牠們"
-	line "逼得太緊。"
+	para "むりに戦わせるわけには"
+	line "いかないんだ。"
 
-	para "想成為最強的"
-	line "寶可夢訓練家，"
-	cont "必須學會自律……"
+	para "最強のトレーナーには"
+	line "じぶんをりっする"
+	cont "ことがひつようだ……"
 	done
 
 RivalText_Training2:
 	text "……"
 
-	para "呼……"
+	para "ふう……"
 
-	para "別擋我的路……"
+	para "じゃまするな……"
 	done
 
 CooltrainermDarinSeenText:
-	text "你！竟敢沒經允許"
-	line "就闖進這裡！"
+	text "かってにここに"
+	line "はいりこむとはな！"
 	done
 
 CooltrainermDarinBeatenText:
-	text "好……好強！"
+	text "つ、つよい！"
 	done
 
 CooltrainermDarinAfterBattleText:
-	text "前方的聖祠住著"
-	line "我們御龍一族的"
-	cont "長老。"
+	text "このさきのほこらに"
+	line "わがいちぞくの"
+	cont "ちょうろうがおられる。"
 
-	para "可不是誰都能"
-	line "隨便進去的！"
+	para "だれでもはいれる"
+	line "ところではないぞ！"
 	done
 
 CooltrainerfCaraSeenText:
-	text "你不該來這裡的！"
+	text "くるべきではないぞ！"
 	done
 
 CooltrainerfCaraBeatenText:
-	text "哇啊，我輸了！"
+	text "わあ、まけた！"
 	done
 
 CooltrainerfCaraAfterBattleText:
-	text "再過不久，我就會"
-	line "得到長老的許可，"
-	cont "使用龍屬性寶可夢。"
+	text "もうすぐちょうろうから"
+	line "ドラゴンポケモンの"
+	cont "きょかをもらうんだ。"
 
-	para "到那時候，我也要"
-	line "成為出色的訓練家，"
-	cont "得到長老的肯定。"
+	para "そしたらぼくも"
+	line "立派なトレーナーとして"
+	cont "みとめられるさ。"
 	done
 
 TwinsLeaandpia1SeenText:
-	text "是不認識的"
-	line "陌生人呢。"
+	text "しらないひとが"
+	line "きたわよ。"
 	done
 
 TwinsLeaandpia1BeatenText:
-	text "好痛喔。"
+	text "いたいわよ。"
 	done
 
 TwinsLeaandpia1AfterBattleText:
-	text "簡直像在跟"
-	line "阿渡對戰一樣。"
+	text "まるでワタルさまと"
+	line "たたかってるみたい。"
 	done
 
 TwinsLeaandpia2SeenText:
-	text "你是誰啊？"
+	text "あなただれ？"
 	done
 
 TwinsLeaandpia2BeatenText:
-	text "壞蛋。"
+	text "いじわる。"
 	done
 
 TwinsLeaandpia2AfterBattleText:
-	text "我們要去告狀。"
+	text "いいつけてやるわ。"
 
-	para "長老會生你的氣喔。"
+	para "ちょうろうに怒られるよ"
 	done
 
 Text_FoundDragonFang:
-	text "<PLAYER>發現了"
+	text "<PLAYER>はみつけた！"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 Text_NoRoomForDragonFang:
-	text "可是<PLAYER>的背包"
-	line "已經裝不下了。"
+	text "でも<PLAYER>のバッグは"
+	line "いっぱいだった。"
 	done
 
 DragonsDenB1F_MapEvents:

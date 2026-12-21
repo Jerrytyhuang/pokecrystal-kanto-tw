@@ -1,10 +1,10 @@
-	db "蝌蚪@" ; species name
+	db "おたま@" ; species name
 	dw 13, 540 ; height (dm), weight (hg)
 
-	db   "能夠憑藉著鍛鍊得"
-	next "十分發達的手腳，"
-	next "在水面上飛快地"
+	db   "鍛え上げられた手足を"
+	next "使って、水の上を"
+	next "沈まずに少しの間"
 
-	page "奔跑好一小段距離"
-	next "而不至於沉進水裡，"
-	next "體能非常驚人。@"
+	page "走り抜けることが"
+	next "できるほど優れた"
+	next "身体能力を持つ。@"

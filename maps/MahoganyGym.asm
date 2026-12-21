@@ -148,184 +148,184 @@ MahoganyGymStatue:
 	jumpstd GymStatue2Script
 
 PryceText_Intro:
-	text "寶可夢和我們一樣"
-	line "在人生中會經歷"
-	cont "許多事情。"
+	text "ポケモンは われわれと"
+	line "おなじように"
+	cont "いろいろけいけんする。"
 
-	para "我這一生也見識過"
-	line "承受過不少苦難。"
+	para "わしも これまでに"
+	line "おおくの くるしみを"
 
-	para "身為你的前輩，"
-	line "就讓我來告訴你"
-	cont "那是什麼意思。"
+	para "せんぱい と して"
+	line "その いみを"
+	cont "おしえて やろう。"
 
-	para "從你還沒出生前，"
-	line "我就一直與寶可夢"
-	cont "為伴了。"
+	para "きみがうまれるまえから"
+	line "わしは ポケモンと"
+	cont "ともに あった。"
 
-	para "我可不會輕易認輸"
+	para "かんたんには まけんぞ"
 
-	para "我，嚴冬的柳伯，"
-	line "就要展現我的力量"
+	para "ふゆの ヤナギ、"
+	line "ちからを みせよう！"
 	done
 
 PryceText_Impressed:
-	text "啊，你的實力真是"
-	line "令我佩服。"
+	text "ほう、その じつりょく"
+	line "みごと じゃ。"
 
-	para "憑著你堅強的意志"
-	line "我相信你一定能"
+	para "その つよい いしなら"
+	line "きみは きっと"
 
-	para "克服人生的所有"
-	line "障礙。"
+	para "じんせいのどんなかべも"
+	line "のりこえられるだろう。"
 
-	para "你配得上這枚徽章"
+	para "バッジを うけとれ！"
 	done
 
 Text_ReceivedGlacierBadge:
-	text "<PLAYER>獲得了"
-	line "冰凍徽章。"
+	text "<PLAYER>は"
+	line "アイスバッジをもらった"
 	done
 
 PryceText_GlacierBadgeSpeech:
-	text "這枚徽章能提升"
-	line "寶可夢的特攻與"
-	cont "特防。"
+	text "その バッジは"
+	line "とくこう と とくぼうを"
+	cont "たかめる ぞ。"
 
-	para "同時也能讓寶可夢"
-	line "使用潮旋橫渡激流"
+	para "さらに うずしお を"
+	line "つかえるようになるぞ。"
 
-	para "還有這個…這是我"
-	line "送你的禮物！"
+	para "これも うけとれ…"
+	line "おくりもの じゃ！"
 	done
 
 PryceText_IcyWindSpeech:
-	text "這招式學習器是"
-	line "冰凍之風。"
+	text "その わざマシンは"
+	line "こごえるかぜ じゃ。"
 
-	para "它能造成傷害並"
-	line "降低對手的速度。"
+	para "ダメージと ともに"
+	line "すばやさを さげるぞ。"
 
-	para "這正是展現寒冬"
-	line "嚴酷的招式。"
+	para "ふゆの きびしさを"
+	line "あらわす わざじゃ。"
 	done
 
 PryceText_CherishYourPokemon:
-	text "當冰雪融化時，"
-	line "春天就會到來。"
+	text "こおりが とければ"
+	line "はるが くる。"
 
-	para "你和寶可夢今後"
-	line "還有很長的歲月要"
-	cont "一起度過。"
+	para "きみと ポケモンの"
+	line "みらいは まだまだ"
+	cont "ながい。"
 
-	para "好好珍惜你們相處"
-	line "的時光吧！"
+	para "いっしょの じかんを"
+	line "だいじに せいよ！"
 	done
 
 BoarderRonaldSeenText:
-	text "我要把你的寶可夢"
-	line "凍住，讓你什麼都"
-	cont "做不了！"
+	text "こおりづけ に して"
+	line "なにも できないように"
+	cont "して やるぞ！"
 	done
 
 BoarderRonaldBeatenText:
-	text "可惡，什麼都做"
-	line "不到…"
+	text "くそっ、なにも"
+	line "できねえ…"
 	done
 
 BoarderRonaldAfterBattleText:
-	text "我想應該有寶可夢"
-	line "在冰凍狀態下也能"
-	cont "使用的招式吧。"
+	text "こおって いても"
+	line "だせる わざが"
+	cont "ある はずだ。"
 	done
 
 BoarderBradSeenText:
-	text "這間道館的地板"
-	line "很滑喔。"
+	text "この ジムの ゆかは"
+	line "よく すべる ぞ。"
 
-	para "很有趣對吧？"
+	para "たのしい だろ？"
 
-	para "不過我們可不是"
-	line "在這裡玩遊戲的！"
+	para "でも あそびで"
+	line "やってるわけじゃない！"
 	done
 
 BoarderBradBeatenText:
-	text "看出我們有多認真"
-	line "了吧？"
+	text "ほんきなのが"
+	line "わかった か？"
 	done
 
 BoarderBradAfterBattleText:
-	text "這間道館真棒。"
-	line "我超喜歡和寶可夢"
-	cont "一起滑雪！"
+	text "いい ジムだよな。"
+	line "ポケモンと すべるのが"
+	cont "すき なんだ！"
 	done
 
 BoarderDouglasSeenText:
-	text "我知道柳伯的秘密"
+	text "ヤナギのひみつしってる"
 	done
 
 BoarderDouglasBeatenText:
-	text "好吧，我就告訴你"
-	line "柳伯的秘密。"
+	text "よし、おしえてやるよ"
+	line "ヤナギの ひみつをな。"
 	done
 
 BoarderDouglasAfterBattleText:
-	text "柳伯強大的秘密…"
+	text "ヤナギのつよさのひみつ"
 
-	para "他每天都會在瀑布"
-	line "下靜坐，鍛鍊自己"
-	cont "的身心。"
+	para "まいにちたきにうたれて"
+	line "こころと からだを"
+	cont "きたえて いるのさ。"
 	done
 
 SkierRoxanneSeenText:
-	text "要見我們的館主"
-	line "柳伯，滑冰前得先"
-	cont "動動腦才行。"
+	text "ヤナギに あうには"
+	line "すべるまえに あたまを"
+	cont "つかわないと な。"
 	done
 
 SkierRoxanneBeatenText:
-	text "論滑雪我是不會"
-	line "輸給你的！"
+	text "すべる うでは"
+	line "まけない ぜ！"
 	done
 
 SkierRoxanneAfterBattleText:
-	text "如果滑得不夠精準"
-	line "在這間道館是走不"
-	cont "遠的。"
+	text "せいかくにすべらないと"
+	line "この ジムでは"
+	cont "すすめない ぞ。"
 	done
 
 SkierClarissaSeenText:
-	text "看我的平行轉彎！"
+	text "ぼくの ターンをみろ！"
 	done
 
 SkierClarissaBeatenText:
-	text "不要啊！害我摔了"
-	line "個大跤！"
+	text "うわっ！ すべって"
+	line "ころんだ ぜ！"
 	done
 
 SkierClarissaAfterBattleText:
-	text "我真不該吹噓自己"
-	line "的滑雪技術…"
+	text "じまん しなければ"
+	line "よかった な…"
 	done
 
 MahoganyGymGuideText:
-	text "柳伯是訓練寶可夢"
-	line "約五十年的老將。"
+	text "ヤナギは 50ねんの"
+	line "ベテラントレーナーだ。"
 
-	para "聽說他非常擅長"
-	line "用冰屬性招式把"
-	cont "對手凍僵。"
+	para "こおり タイプの わざで"
+	line "あいてをこおらせるのが"
+	cont "とくい らしい。"
 
-	para "這表示你應該用"
-	line "熾熱的鬥志融化他"
+	para "あつい とうしで"
+	line "とかして やれ！"
 	done
 
 MahoganyGymGuideWinText:
-	text "柳伯確實厲害，"
-	line "但你更了不起！"
+	text "ヤナギも すごいが"
+	line "きみは もっとすごい！"
 
-	para "真是場跨越世代的"
-	line "熱血對決！"
+	para "せだいを こえた"
+	line "あつい しょうぶだ！"
 	done
 
 MahoganyGym_MapEvents:

@@ -36,34 +36,34 @@ CopycatsHouse1FBlisseyScript:
 	end
 
 CopycatsHouse1FPokefanMText:
-	text "我女兒很喜歡"
-	line "模仿別人說話。"
+	text "娘は人のマネをする"
+	line "のが大好きなのよ。"
 
-	para "因為太像了，"
-	line "附近的人都叫她"
-	cont "「模仿少女」呢。"
+	para "あまりに上手だから"
+	line "ご近所さんからは"
+	cont "モノマネ娘とよばれる"
 	done
 
 CopycatsHouse1FPokefanFText:
-	text "我女兒真是太"
-	line "我行我素了……"
+	text "あの子ったら"
+	line "マイペースすぎて……"
 
-	para "她身邊幾乎"
-	line "沒有什麼朋友。"
+	para "友達がほとんど"
+	line "いないのよね。"
 	done
 
 CopycatsHouse1FPokefanFText_ReturnedMachinePart:
-	text "三年前有個男孩"
-	line "送給她的皮皮玩偶"
-	cont "最近弄丟了。"
+	text "3年前に男の子から"
+	line "もらったピッピ人形を"
+	cont "なくしちゃったの。"
 
-	para "從那之後，"
-	line "她模仿別人的技巧"
-	cont "變得更厲害了……"
+	para "それからは"
+	line "モノマネの腕が"
+	cont "ますます上がったわ…"
 	done
 
 CopycatsHouse1FBlisseyText:
-	text "幸福蛋：幸～福！"
+	text "ハピナス:ハピナー！"
 	done
 
 CopycatsHouse1F_MapEvents:

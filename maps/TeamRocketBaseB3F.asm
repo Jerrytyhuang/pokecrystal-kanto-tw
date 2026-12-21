@@ -317,206 +317,206 @@ RocketBaseRivalShovesPlayerMovement:
 	step_end
 
 LanceGetPasswordText:
-	text "渡：要進入老大的"
-	line "房間需要兩組密碼"
+	text "ワタル「ボスの へやに"
+	line "はいるには パスワード"
 
-	para "那些密碼只有少數"
-	line "火箭隊成員知道。"
+	para "が ふたつ いる。"
+	line "したっぱの ほんの"
 
-	para "那邊的火箭隊非常"
-	line "好心地告訴了我。"
+	para "いちぶしか しらない。"
+	line "そいつが おしえて"
 
-	para "<PLAY_G>，我們去"
-	line "把密碼弄到手吧。"
+	para "<PLAY_G>、いくぞ！"
+	line "いこう！"
 	done
 
 TeamRocketBaseB3FRocketText:
-	text "唔喔…那個披披風"
-	line "的傢伙強得離譜…"
+	text "くそっ… マントの"
+	line "やつは つよすぎた…"
 	done
 
 RocketBaseRivalText:
 	text "…"
 
-	para "我不是說過我要"
-	line "毀掉火箭隊嗎？"
+	para "ロケットだんを つぶす"
+	line "って いったよな？"
 
-	para "…告訴我，那個披"
-	line "著披風、使用龍系"
-	cont "寶可夢的人是誰？"
+	para "…おしえろ、あの"
+	line "ドラゴンを つかう"
+	cont "マントのやつ だれだ？"
 
-	para "我的寶可夢完全"
-	line "不是他的對手。"
+	para "おれの ポケモンじゃ"
+	line "ぜんぜん はがたたねえ"
 
-	para "輸掉倒無所謂，"
-	line "只要抓更強的寶可"
-	cont "夢就能贏他。"
+	para "まけるのは いい。"
+	line "もっと つよいやつを"
+	cont "つかまえれば いい。"
 
-	para "讓我在意的是他"
-	line "說的話…"
+	para "きになるのは あいつの"
+	line "ことば だ…"
 
-	para "他說我對寶可夢的"
-	line "愛與信任不夠。"
+	para "あいと しんらいが"
+	line "たりない だと。"
 
-	para "居然輸給那種滿嘴"
-	line "大道理的爛好人，"
-	cont "真是火大！"
+	para "あんな あまいこという"
+	line "やつに まけるなんて"
+	cont "はらが たつぜ！"
 
-	para "…哼！我沒時間"
-	line "理你這種傢伙！"
+	para "…ふん！ おまえなんか"
+	line "かまって られねえ！"
 	done
 
 ExecutiveM4BeforeText:
-	text "什麼？你是誰？"
-	line "這裡是我們老大"
-	cont "坂木的辦公室。"
+	text "なんだ？ だれだ？"
+	line "ここは ボス サカキの"
+	cont "オフィス だ。"
 
-	para "三年前解散火箭隊"
-	line "後，他一直在修行"
+	para "3ねんまえに かいさん"
+	line "して しゅぎょうちゅう"
 
-	para "但我們深信有一天"
-	line "他會回來重新指揮"
-	cont "大家。"
+	para "いつか もどって"
+	line "しきを とると"
+	cont "しんじて いる。"
 
-	para "所以我們才會守在"
-	line "這裡。"
+	para "だから ここを"
+	line "まもって いるのだ。"
 
-	para "我絕不允許任何人"
-	line "打擾這個地方！"
+	para "だれにも じゃまは"
+	line "させない ぞ！"
 	done
 
 ExecutiveM4BeatenText:
-	text "我…我什麼都辦"
-	line "不到…"
+	text "な… なにも"
+	line "できなかった…"
 
-	para "坂木老大，請原諒"
-	line "我…"
+	para "サカキさま、"
+	line "おゆるし ください…"
 	done
 
 ExecutiveM4AfterText:
-	text "不行，我不能被"
-	line "這件事影響。"
+	text "くそっ、まけてる"
+	line "ばあいじゃない。"
 
-	para "我得去通知其他人"
-	line "才行…"
+	para "ほかの なかまに"
+	line "しらせないと…"
 	done
 
 RocketBaseMurkrowText:
-	text "黑暗鴉：密碼是…"
+	text "ヤミカラス「パスワード"
 
-	para "坂木萬歲。"
+	para "サカキ ばんざい。"
 	done
 
 GruntF5SeenText:
-	text "問我知道密碼嗎？"
+	text "パスワード しってるか"
 
-	para "也許吧。"
+	para "さあな。"
 
-	para "不過弱者是別想"
-	line "問出來的！"
+	para "よわいやつには"
+	line "おしえない ぞ！"
 	done
 
 GruntF5BeatenText:
-	text "好啦，停手。"
-	line "我告訴你。"
+	text "わかった、わかった。"
+	line "おしえて やるよ。"
 	done
 
 GruntF5AfterBattleText:
-	text "老大房間的密碼是"
+	text "ボスの へやは…"
 
-	para "呆呆獸的尾巴。"
+	para "ヤドンのしっぽ だ。"
 
-	para "不過只有一組密碼"
-	line "是沒用的喔。"
+	para "ただし ひとつじゃ"
+	line "ひらかない ぞ。"
 	done
 
 GruntM28SeenText:
-	text "嘿嘿嘿！"
+	text "ヒヒヒ！"
 
-	para "你要向我挑戰嗎？"
+	para "おれに いどむのか？"
 
-	para "哈！你真是瘋了，"
-	line "但很有膽識！"
+	para "ハハッ！ ムチャだが"
+	line "どきょうは あるな！"
 
-	para "我喜歡！"
+	para "きにいった ぞ！"
 
-	para "如果你能打贏我，"
-	line "我就告訴你老大"
-	cont "房間的密碼！"
+	para "おれに かったら"
+	line "パスワードを"
+	cont "おしえて やるぜ！"
 	done
 
 GruntM28BeatenText:
-	text "嘿嘿嘿！"
-	line "你挺厲害的嘛！"
+	text "ヒヒヒ！"
+	line "やるじゃ ねえか！"
 	done
 
 GruntM28AfterBattleText:
-	text "嘿嘿嘿！"
+	text "ヒヒヒ！"
 
-	para "老大房間的密碼…"
+	para "パスワードは…"
 
-	para "呃…我想應該是"
-	line "拉達的尾巴吧。"
+	para "えーっと…"
+	line "ラッタのしっぽ だ。"
 	done
 
 ScientistRossSeenText:
-	text "我以前在西爾佛"
-	line "工作，現在則負責"
-	cont "火箭隊的研究。"
+	text "もとは シルフにいたが"
+	line "いまは ロケットだんの"
+	cont "けんきゅういん さ。"
 
-	para "像你這種愛管閒事"
-	line "的小孩得教訓一下"
+	para "せわやきの こどもは"
+	line "おしおき してやる。"
 	done
 
 ScientistRossBeatenText:
-	text "只是戰術失誤才"
-	line "輸給你的…"
+	text "さくせんの ミスで"
+	line "まけた だけだ…"
 	done
 
 ScientistRossAfterBattleText:
-	text "能讓寶可夢發狂的"
-	line "電波…"
+	text "ポケモンを あばれさす"
+	line "でんぱ…"
 
-	para "我的實驗徹底成功"
-	line "了。"
+	para "じっけんはだいせいこう"
+	line "だった ぞ。"
 
-	para "我升遷有望，這場"
-	line "敗北根本不算什麼"
+	para "しゅっせ まちがいなし"
+	line "まけたのは いいさ。"
 	done
 
 ScientistMitchSeenText:
-	text "實驗會不會傷害到"
-	line "寶可夢，我才不在"
-	cont "乎呢。"
+	text "ポケモンが どうなろう"
+	line "と しったことか"
+	cont "な。"
 	done
 
 ScientistMitchBeatenText:
-	text "我擅長的是思考，"
-	line "不是對戰。"
+	text "かんがえるのが とくい"
+	line "しょうぶは べつさ。"
 	done
 
 ScientistMitchAfterBattleText:
-	text "如果把這電波增強"
-	line "向全國廣播的話…"
+	text "この でんぱを ぜんこく"
+	line "に ながしたら…"
 
-	para "光是想像就讓人"
-	line "興奮不已！"
+	para "かんがえる だけで"
+	line "ワクワク するぞ！"
 	done
 
 TeamRocketBaseB3FLockedDoorNeedsPasswordText:
-	text "門關著…"
+	text "とびらが しまってる…"
 
-	para "需要兩組密碼才能"
-	line "打開。"
+	para "ふたつの パスワードが"
+	line "ひつよう だ。"
 	done
 
 TeamRocketBaseB3FLockedDoorOpenSesameText:
-	text "門關著…"
+	text "とびらが しまってる…"
 
-	para "<PLAYER>輸入了"
-	line "兩組密碼。"
+	para "<PLAYER>は パスワード"
+	line "を ふたつ いれた。"
 
-	para "門打開了！"
+	para "とびらが あいた！"
 	done
 
 TeamRocketBaseB3F_MapEvents:

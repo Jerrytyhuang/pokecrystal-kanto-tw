@@ -1,10 +1,10 @@
-	db "狐狸@" ; species name
+	db "きつね@" ; species name
 	dw 11, 199 ; height (dm), weight (hg)
 
-	db   "據說能活上一千年"
-	next "之久，而且牠的"
-	next "每一根尾巴之中，"
+	db   "千年生きるといわれ、"
+	next "その1本1本の尻尾に"
+	next "不思議で強力な"
 
-	page "都蘊藏著神祕而"
-	next "強大的超自然"
-	next "神奇力量。@"
+	page "神通力が宿っている"
+	next "と昔からの言い伝えで"
+	next "語られている。@"

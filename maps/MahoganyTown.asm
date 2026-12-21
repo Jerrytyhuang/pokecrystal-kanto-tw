@@ -140,93 +140,93 @@ MahoganyTownRageCandyBarMerchantReturnsMovement:
 	step_end
 
 RageCandyBarMerchantTryOneText:
-	text "嗨，小朋友！"
+	text "やあ、ぼうず！"
 
-	para "看你是第一次來到"
-	line "卡吉鎮吧。"
+	para "チョウジは"
+	line "はじめてかい？"
 
-	para "既然來了，一定要"
-	line "嚐嚐美味的名產"
-	cont "憤怒饅頭！"
+	para "それならめいぶつの"
+	line "いかりまんじゅうを"
+	cont "たべてみなよ！"
 
-	para "現在只要"
-	line "¥{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}！買一個嗎？"
+	para "いまならたったの"
+	line "¥{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}だ！かうかい？"
 	done
 
 RageCandyBarMerchantSavorItText:
-	text "好！慢慢品嚐吧！"
+	text "よし！じっくりあじわえ"
 	done
 
 RageCandyBarMerchantNotEnoughMoneyText:
-	text "你的錢不夠喔。"
+	text "おかねがたりないぞ。"
 	done
 
 RageCandyBarMerchantRefusedText:
-	text "喔，那算了……"
+	text "そうか、ざんねんだ。"
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "你的包包已經"
-	line "放不下了。"
+	text "どうぐがいっぱいで"
+	line "もてないぞ。"
 	done
 
 RageCandyBarMerchantSoldOutText:
-	text "憤怒饅頭"
-	line "已經賣完囉。"
+	text "いかりまんじゅうは"
+	line "うりきれだよ。"
 
-	para "我正在收攤，"
-	line "別打擾我，小鬼。"
+	para "かたづけちゅうだ、"
+	line "じゃまするなぼうず。"
 	done
 
 MahoganyTownGrampsText:
-	text "你也要去湖邊看"
-	line "大鬧特鬧的暴鯉龍"
-	cont "嗎？"
+	text "あばれてるギャラドス"
+	line "をみにいくのかい？"
+	cont "コイキングがいかりの"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "鯉魚王都回到"
-	line "憤怒之湖了。"
+	text "みずうみにもどったぞ"
+	line "つりびとには"
 
-	para "對那裡的釣客來說"
-	line "真是個好消息啊。"
+	para "いいニュースだな。"
+	line "せっかくきたんだから"
 	done
 
 MahoganyTownFisherText:
-	text "難得來到這裡，"
-	line "不妨好好觀光一下"
-	cont "吧。"
+	text "かんこうしていって"
+	line "くれよな。"
+	cont "いまならきたの"
 
-	para "你現在應該往北去"
-	line "看看憤怒之湖喔。"
+	para "いかりのみずうみへ。"
+	line "いかりのみずうみへ。"
 	done
 
 MahoganyTownLassText:
-	text "去逛逛老奶奶的"
-	line "店吧！那裡賣很多"
-	cont "別處買不到的東西"
-	cont "喔。"
+	text "おばあちゃんの店にも"
+	line "よってみな！ほかでは"
+	cont "かえないものが"
+	cont "うってるぞ。"
 	done
 
 MahoganyTownSignText:
-	text "卡吉鎮"
+	text "チョウジタウン"
 
-	para "歡迎來到"
-	line "忍者之鄉"
+	para "ようこそ"
+	line "にんじゃのさとへ"
 	done
 
 MahoganyTownRagecandybarSignText:
-	text "來到卡吉鎮，"
-	line "別忘了嚐嚐"
-	cont "憤怒饅頭！"
+	text "チョウジにきたら"
+	line "いかりまんじゅうを"
+	cont "わすれるなよ！"
 	done
 
 MahoganyGymSignText:
-	text "卡吉鎮寶可夢道館"
-	line "館主：柳伯"
+	text "チョウジタウンジム"
+	line "リーダー：ヤナギ"
 
-	para "教導嚴冬冷酷的"
-	line "導師"
+	para "ふゆのきびしさを"
+	line "おしえるひと"
 	done
 
 MahoganyTown_MapEvents:

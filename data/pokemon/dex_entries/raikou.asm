@@ -1,10 +1,10 @@
-	db "天雷@" ; species name
+	db "いかずち@" ; species name
 	dw 19, 1780 ; height (dm), weight (hg)
 
-	db   "這隻性格粗獷豪邁"
-	next "的寶可夢會在體內"
-	next "積蓄大量雷電能量，"
+	db   "体内に激しい雷の"
+	next "エネルギーをためた"
+	next "荒々しいポケモン。"
 
-	page "接著一邊釋放閃電"
-	next "一邊在廣闊的大地"
-	next "上疾馳奔跑。@"
+	page "稲妻を放ちながら"
+	next "広大な大地を"
+	next "駆け巡っている。@"

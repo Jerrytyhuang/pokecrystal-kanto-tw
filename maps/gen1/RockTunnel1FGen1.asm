@@ -47,114 +47,114 @@ RockTunnel1FG1Sign:
 	jumptext RockTunnel1FG1SignText
 
 TrainerRockTunnel1FG1HikerASeenText:
-	text "這條隧道很長喔，"
-	line "小子！"
+	text "このトンネルは"
+	line "長いぜ、坊主！"
 	done
 
 TrainerRockTunnel1FG1HikerABeatenText:
-	text "唉喲！"
-	line "你贏了！"
+	text "うおっ！"
+	line "お前の勝ちだ！"
 	done
 
 TrainerRockTunnel1FG1HikerAAfterText:
-	text "小心大岩蛇！"
-	line "牠會把你緊緊勒住！"
+	text "イワークに気をつけろ"
+	line "ぎゅっと締めつくぞ！"
 	done
 
 TrainerRockTunnel1FG1HikerBSeenText:
-	text "嗯，我好像"
-	line "在這裡迷路了……"
+	text "うーん、なんだか"
+	line "迷ったみたいだ……"
 	done
 
 TrainerRockTunnel1FG1HikerBBeatenText:
-	text "手下留情！"
-	line "我在幹嘛？"
-	cont "出口在哪裡？"
+	text "勘弁してくれ！"
+	line "何やってんだ俺は？"
+	cont "出口はどこだ？"
 	done
 
 TrainerRockTunnel1FG1HikerBAfterText:
-	text "12號道路上那隻"
-	line "睡著的寶可夢，"
-	cont "害我只能繞這條路。"
+	text "12番道路の眠った"
+	line "ポケモンのせいで"
+	cont "こっちに回るハメに！"
 	done
 
 TrainerRockTunnel1FG1HikerCSeenText:
-	text "你這種外地人"
-	line "要對我放尊重點！"
+	text "よそ者は俺様に"
+	line "敬意を払えよな！"
 	done
 
 TrainerRockTunnel1FG1HikerCBeatenText:
-	text "我認輸！"
+	text "降参だ！"
 	done
 
 TrainerRockTunnel1FG1HikerCAfterText:
-	text "你的本事"
-	line "夠格來登山了！"
+	text "お前の腕なら"
+	line "登山もいけるぜ！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacSeenText:
-	text "寶可夢對戰！"
-	line "預備，開始！"
+	text "ポケモン勝負！"
+	line "よーい、スタート！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacBeatenText:
-	text "遊戲"
-	line "結束！"
+	text "ゲーム"
+	line "オーバー！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacAfterText:
-	text "算了，我邊走邊"
-	line "抓隻超音蝠吧！"
+	text "まあいい、ズバット"
+	line "でも捕まえて帰ろ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerASeenText:
-	text "呀！別想趁暗"
-	line "對我亂來！"
+	text "きゃっ！暗いからって"
+	line "変なことしないでよ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerABeatenText:
-	text "太"
-	line "暗了啦！"
+	text "暗すぎ"
+	line "るんだもん！"
 	done
 
 TrainerRockTunnel1FG1PicnickerAAfterText:
-	text "我在這條隧道裡"
-	line "看到了腕力！"
+	text "このトンネルの中で"
+	line "ワンリキーを見たの！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBSeenText:
-	text "我是為了寶可夢"
-	line "才走這麼遠的！"
+	text "ポケモンのために"
+	line "こんな遠くまで来たの"
 	done
 
 TrainerRockTunnel1FG1PicnickerBBeatenText:
-	text "我的寶可夢"
-	line "都倒下了！"
+	text "私のポケモンが"
+	line "みんな倒れたわ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBAfterText:
-	text "你看起來明明"
-	line "可愛又無害的！"
+	text "優しくて無害そうに"
+	line "見えたのにね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCSeenText:
-	text "你有寶可夢！"
-	line "我們開始吧！"
+	text "ポケモン持ってるのね"
+	line "勝負しましょう！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCBeatenText:
-	text "你"
-	line "玩得真狠！"
+	text "あなた"
+	line "容赦ないわね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCAfterText:
-	text "呼！我全身"
-	line "都是汗了！"
+	text "ふう！全身"
+	line "汗だくになっちゃった"
 	done
 
 RockTunnel1FG1SignText:
-	text "岩山隧道"
-	line "華藍市－紫苑鎮"
+	text "イワヤマトンネル"
+	line "ハナダ－シオン"
 	done
 RockTunnel1FGen1_MapEvents:
 	db 0, 0 ; filler

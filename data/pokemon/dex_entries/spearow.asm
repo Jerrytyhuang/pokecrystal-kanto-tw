@@ -1,10 +1,10 @@
-	db "小鳥@" ; species name
+	db "ことり@" ; species name
 	dw 3, 20 ; height (dm), weight (hg)
 
-	db   "為了守護自己的"
-	next "地盤，會一刻也不"
-	next "停歇地在空中四處"
+	db   "自分の縄張りを守る"
+	next "ため、休むことなく"
+	next "空を飛び回りながら"
 
-	page "盤旋飛行，並發出"
-	next "尖銳刺耳的高亢"
-	next "鳴叫聲警戒。@"
+	page "甲高く鋭い声で"
+	next "辺りに鳴き響かせて"
+	next "警戒している。@"

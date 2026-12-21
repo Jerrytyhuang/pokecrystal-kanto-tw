@@ -1,10 +1,10 @@
-	db "象徵@" ; species name
+	db "シンボル@" ; species name
 	dw 5, 50 ; height (dm), weight (hg)
 
-	db   "因為存在著許多種"
-	next "不同字型的未知"
-	next "圖騰，所以有人"
+	db   "いろいろな形の文字が"
+	next "見つかっており、"
+	next "それぞれが違う"
 
-	page "推測牠們各自擁有"
-	next "截然不同的神祕"
-	next "特殊能力。@"
+	page "不思議な能力を"
+	next "持っているのではない"
+	next "かと考えられている。@"

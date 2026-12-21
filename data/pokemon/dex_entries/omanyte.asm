@@ -1,10 +1,10 @@
-	db "漩渦@" ; species name
+	db "うずまき@" ; species name
 	dw 4, 75 ; height (dm), weight (hg)
 
-	db   "在遠古時代曾經"
-	next "在海底四處游動，"
-	next "以浮游生物為食。"
+	db   "大昔の海の底を泳ぎ、"
+	next "プランクトンを食べて"
+	next "暮らしていた。"
 
-	page "直到現在偶爾還是"
-	next "能發現牠們遺留下"
-	next "來的古老化石。@"
+	page "今でもたまに残された"
+	next "古い化石が"
+	next "見つかることがある。@"

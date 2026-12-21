@@ -1,623 +1,623 @@
 _BTGreetingM1Text:
-	text "你好，很高興"
-	line "能認識你！"
+	text "こんにちは！よろしく"
+	line "お願いします！"
 
-	para "希望我們能有一場"
-	line "精彩的對戰。"
+	para "素晴らしい勝負が"
+	line "できるといいですね。"
 	done
 
 _BTLossM1Text:
-	text "謝謝你！真是場"
-	line "痛快的對戰！"
+	text "ありがとう！"
+	line "熱い勝負だったよ！"
 	done
 
 _BTWinM1Text:
-	text "謝謝你。"
-	line "你真是強敵。"
+	text "ありがとう。"
+	line "強い相手だったよ。"
 	done
 
 _BTGreetingM2Text:
-	text "工作、工作、工作…"
-	line "我總是忙得要命！"
+	text "仕事、仕事、仕事…"
+	line "いつも大忙しだよ！"
 	done
 
 _BTLossM2Text:
-	text "不過，對戰時我也是"
-	line "非常拼命的！"
+	text "でも勝負のときは"
+	line "本気でいくぞ！"
 	done
 
 _BTWinM2Text:
-	text "我太忙了，沒空"
-	line "在這裡對戰啊！"
+	text "忙しいんだ！戦う"
+	line "暇なんてないぞ！"
 	done
 
 _BTGreetingM3Text:
-	text "準備接招吧！"
-	line "我要全力進攻了！"
+	text "覚悟しろ！"
+	line "全力で攻めるぞ！"
 	done
 
 _BTLossM3Text:
-	text "真是輕而易舉！"
-	line "你也太弱了吧！"
+	text "楽勝だったな！"
+	line "お前弱すぎるぞ！"
 	done
 
 _BTWinM3Text:
-	text "下次我絕不會輸，"
-	line "給我記住了！"
+	text "次は絶対に負けぬ。"
+	line "覚えていろよ！"
 	done
 
 _BTGreetingM4Text:
-	text "嘿，你的寶可夢"
-	line "看起來挺酷的嘛。"
+	text "おい、お前のポケモン"
+	line "かっこいいな。"
 	done
 
 _BTLossM4Text:
-	text "嘿嘿，別傻了！"
-	line "你不可能贏的！"
+	text "へへっ、甘いな！"
+	line "勝てるわけないだろ！"
 	done
 
 _BTWinM4Text:
-	text "真的假的？"
-	line "你也太狠了吧！"
+	text "マジかよ？"
+	line "容赦ないな！"
 	done
 
 _BTGreetingM5Text:
-	text "每天都要寶可夢！"
-	line "我最愛對戰了！"
+	text "毎日ポケモン三昧！"
+	line "勝負が大好きなんだ！"
 	done
 
 _BTLossM5Text:
-	text "我狀態正巔峰，"
-	line "但你就差遠啦！"
+	text "俺は絶好調だけど"
+	line "お前はまだまだだな！"
 	done
 
 _BTWinM5Text:
-	text "輸了我也無所謂，"
-	line "真的喔！"
+	text "負けても気にしない"
+	line "本当だよ！"
 	done
 
 _BTGreetingM6Text:
-	text "嗨！我們來場"
-	line "堂堂正正的對戰！"
+	text "やあ！正々堂々と"
+	line "勝負しようぜ！"
 	done
 
 _BTLossM6Text:
-	text "哎呀，不好意思"
-	line "把你打得落花流水！"
+	text "おっとごめん！"
+	line "ボコボコにしちゃた！"
 	done
 
 _BTWinM6Text:
-	text "哎呀！拜託，"
-	line "讓我贏一次嘛！"
+	text "頼むよ！一度だけ"
+	line "勝たせてくれよ！"
 	done
 
 _BTGreetingM7Text:
-	text "你想見識一下"
-	line "我的對戰實力嗎？"
+	text "僕の勝負の強さを"
+	line "見てみるかい？"
 	done
 
 _BTLossM7Text:
-	text "嘿嘿嘿，我已經"
-	line "摸清你的底細了！"
+	text "ふふふ、お前の手の内"
+	line "すべてお見通しだ！"
 	done
 
 _BTWinM7Text:
-	text "嗚…我果然還是"
-	line "太弱了…"
+	text "うう…やっぱり"
+	line "僕は弱いな…"
 	done
 
 _BTGreetingM8Text:
-	text "喂，來對戰吧。"
-	line "我是你的對手。"
+	text "おい、勝負だ。"
+	line "俺が相手をしてやる。"
 	done
 
 _BTLossM8Text:
-	text "哇，你根本沒有"
-	line "拿出真本事嘛！"
+	text "なんだ、本気を"
+	line "出してないのかよ！"
 	done
 
 _BTWinM8Text:
-	text "…唔…完全沒半點"
-	line "值得高興的事…"
+	text "…うむ…何も"
+	line "嬉しくないな…"
 	done
 
 _BTGreetingM9Text:
-	text "我是你的"
-	line "對手。"
+	text "私がお前の"
+	line "相手だ。"
 
-	para "做好被痛宰一頓的"
-	line "心理準備吧。"
+	para "叩きのめされる"
+	line "覚悟をしろ。"
 	done
 
 _BTLossM9Text:
-	text "哈哈！簡直是"
-	line "不堪一擊啊！"
+	text "ははっ！まるで"
+	line "歯が立たないな！"
 	done
 
 _BTWinM9Text:
-	text "不可能！這一定"
-	line "哪裡搞錯了！"
+	text "ありえない！何かの"
+	line "間違いに違いない！"
 	done
 
 _BTGreetingM10Text:
-	text "哈！"
-	line "咱們開始吧！"
+	text "はっ！"
+	line "始めるぞ！"
 	done
 
 _BTLossM10Text:
-	text "哇哈哈哈！"
-	line "連汗都沒流一滴！"
+	text "わっはっは！"
+	line "汗もかかなかったぞ！"
 	done
 
 _BTWinM10Text:
-	text "好強！我完全"
-	line "不是你的對手！"
+	text "強い！全く"
+	line "歯が立たなかった！"
 	done
 
 _BTGreetingM11Text:
 	text "<……><……><……>"
-	line "<……><……>對戰？"
+	line "<……><……>しょうぶ？"
 	done
 
 _BTLossM11Text:
 	text "<……><……><……>"
-	line "<……><……>我贏了？"
+	line "<……><……>かった？"
 	done
 
 _BTWinM11Text:
 	text "<……><……><……>"
-	line "<……><……>我輸了？"
+	line "<……><……>まけた？"
 	done
 
 _BTGreetingM12Text:
-	text "你想成為一名"
-	line "領袖嗎？"
+	text "リーダーにでも"
+	line "なりたいのか？"
 
-	para "那就先讓我"
-	line "會會你吧！"
+	para "ならまずは俺が"
+	line "相手をしてやる！"
 	done
 
 _BTLossM12Text:
-	text "我看你還是再去"
-	line "修行個十年，"
+	text "あと10年は修行"
+	line "してきたらどうだ。"
 
-	para "把實力練好點"
-	line "再來吧。"
+	para "腕を磨いてから"
+	line "出直してこい。"
 	done
 
 _BTWinM12Text:
-	text "你的天賦真是"
-	line "深不可測。"
+	text "お前の才能は"
+	line "底知れないな。"
 
-	para "現在已經沒人"
-	line "攔得住你了！"
+	para "もう誰にも"
+	line "止められないぞ！"
 	done
 
 _BTGreetingM13Text:
-	text "今天，我一定要"
-	line "把你打得慘兮兮。"
+	text "今日こそお前を"
+	line "コテンパンにするぞ。"
 	done
 
 _BTLossM13Text:
-	text "我就知道會贏。"
-	line "我真是太厲害了！"
+	text "勝つと思ったよ。"
+	line "俺って天才だな！"
 	done
 
 _BTWinM13Text:
-	text "咦？我的計畫"
-	line "全都亂套了…"
+	text "あれ？計画が"
+	line "全部狂っちゃった…"
 	done
 
 _BTGreetingM14Text:
-	text "我敢打賭，你絕對"
-	line "贏不了我！"
+	text "賭けてもいい、お前は"
+	line "絶対に勝てないぞ！"
 	done
 
 _BTLossM14Text:
-	text "光憑那些寶可夢"
-	line "還不夠看呢！"
+	text "そんなポケモンじゃ"
+	line "まだまだ足りないな！"
 	done
 
 _BTWinM14Text:
-	text "我想要你的"
-	line "寶可夢。可以嗎？"
+	text "お前のポケモン"
+	line "欲しいな。くれない？"
 	done
 
 _BTGreetingM15Text:
-	text "讓我讓你見識"
-	line "真正的對戰吧！"
+	text "本当の勝負ってやつを"
+	line "見せてやるよ！"
 	done
 
 _BTLossM15Text:
-	text "這場對戰…"
-	line "真是無聊透頂！"
+	text "この勝負…"
+	line "退屈すぎるな！"
 	done
 
 _BTWinM15Text:
-	text "…我在對戰中絕不"
-	line "臨陣脫逃！"
+	text "…勝負からは絶対に"
+	line "逃げ出さないぞ！"
 	done
 
 _BTGreetingM16Text:
-	text "上吧！"
-	line "別手下留情！"
+	text "いくぞ！"
+	line "手加減するなよ！"
 	done
 
 _BTLossM16Text:
-	text "抱歉啦！因為我"
-	line "比你更想贏！"
+	text "悪いな！俺の方が"
+	line "勝ちたかったんだ！"
 	done
 
 _BTWinM16Text:
-	text "哇哈！恭喜你！"
-	line "我已經盡力了！"
+	text "わはは！おめでとう！"
+	line "全力は尽くしたよ！"
 	done
 
 _BTGreetingM17Text:
-	text "我的寶可夢技術"
-	line "可是出神入化喔！"
+	text "俺のポケモン技術は"
+	line "神業レベルだぞ！"
 	done
 
 _BTLossM17Text:
-	text "你還有很長一段"
-	line "路要走呢。"
+	text "お前はまだまだ"
+	line "道半ばだな。"
 
-	para "好啦，繼續加油！"
-	line "祝你好運！"
+	para "よし、頑張れよ！"
+	line "幸運を祈るぞ！"
 	done
 
 _BTWinM17Text:
-	text "唉…打贏了我之後"
-	line "可別輸給別人啊。"
+	text "はぁ…俺に勝って"
+	line "他に負けるなよ。"
 	done
 
 _BTGreetingM18Text:
-	text "你是誰？"
-	line "我不認識你…"
+	text "あんた誰だい？"
+	line "知らない顔だね…"
 	done
 
 _BTLossM18Text:
-	text "剛才一定是"
-	line "我的錯覺。"
+	text "今のはきっと"
+	line "気のせいだろう。"
 
-	para "這裡好像根本"
-	line "沒有半個人…"
+	para "ここには誰も"
+	line "いないようだな…"
 	done
 
 _BTWinM18Text:
-	text "我是誰？"
-	line "我也不知道…"
+	text "俺は誰だ？"
+	line "自分でも分からん…"
 	done
 
 _BTGreetingM19Text:
-	text "嗯…你就是那個…"
-	line "嗯…那位人物嗎？"
+	text "うむ…お前があの…"
+	line "えっと…あの人か？"
 	done
 
 _BTLossM19Text:
-	text "看來好像不是"
-	line "你呢…"
+	text "どうやら違う"
+	line "ようだな…"
 	done
 
 _BTWinM19Text:
-	text "這麼說，你果然"
-	line "就是傳說中的…"
+	text "するとお前がやはり"
+	line "噂に聞くあの…"
 	done
 
 _BTGreetingM20Text:
-	text "我聽說你最近"
-	line "非常火紅呢！"
+	text "最近とっても"
+	line "評判なんだってね！"
 	done
 
 _BTLossM20Text:
-	text "不錯嘛。我只是"
-	line "稍微強了點而已。"
+	text "悪くないね。私が"
+	line "少し強かっただけさ。"
 	done
 
 _BTWinM20Text:
-	text "欸，你也沒什麼"
-	line "特別的嘛。"
+	text "なんだ、大したこと"
+	line "ないじゃないか。"
 	done
 
 _BTGreetingM21Text:
-	text "我真擔心接下來"
-	line "會發生什麼事。"
+	text "この先どうなるか"
+	line "心配になってきたよ。"
 
-	para "我的寶可夢實在"
-	line "強得太過頭了。"
+	para "私のポケモンは"
+	line "強すぎるからね。"
 	done
 
 _BTLossM21Text:
-	text "你看吧？我的寶可夢"
-	line "果然太強了。"
+	text "ほらな？俺のポケモン"
+	line "やっぱり最強だろ。"
 	done
 
 _BTWinM21Text:
-	text "可惡！我的寶可夢"
-	line "全是膽小鬼！"
+	text "くそっ！俺のポケモン"
+	line "臆病者ばっかりだ！"
 	done
 
 _BTGreetingM22Text:
-	text "嘿，你好啊！"
-	line "由我來當你對手！"
+	text "やあ、こんにちは！"
+	line "私が相手をするよ！"
 	done
 
 _BTLossM22Text:
-	text "你就沒有更好一點"
-	line "的戰術嗎？"
+	text "もっとマシな戦術は"
+	line "ないのかい？"
 	done
 
 _BTWinM22Text:
-	text "你的風格"
-	line "還挺不賴的嘛！"
+	text "お前の戦法は"
+	line "なかなかいいね！"
 	done
 
 _BTGreetingM23Text:
-	text "不知道我能不能"
-	line "好好打完這場…"
+	text "ちゃんと戦い抜けるか"
+	line "少し不安だな…"
 	done
 
 _BTLossM23Text:
-	text "嗯…抱歉…"
-	line "我好像贏了。"
+	text "えっと…ごめんね…"
+	line "勝っちゃったみたい。"
 	done
 
 _BTWinM23Text:
-	text "看來我的實力"
-	line "還不夠成熟呢…"
+	text "まだまだ実力が"
+	line "未熟みたいだね…"
 	done
 
 _BTGreetingM24Text:
-	text "嗚喔喔喔！"
-	line "我絕不會輸！"
+	text "うおおおお！"
+	line "絶対に負けないぞ！"
 	done
 
 _BTLossM24Text:
-	text "嗚喔喔喔！我就知道"
-	line "我是個天才！"
+	text "うおおお！やっぱり"
+	line "俺は天才だったんだ！"
 	done
 
 _BTWinM24Text:
-	text "啊嗚！我最討厭"
-	line "輸掉的感覺了！"
+	text "あうっ！負けるのは"
+	line "大嫌いなんだよ！"
 	done
 
 _BTGreetingM25Text:
-	text "抱歉，這場勝利"
-	line "我就先收下了。"
+	text "悪いね、この勝利は"
+	line "私がもらっておくよ。"
 	done
 
 _BTLossM25Text:
-	text "耶！我的寶可夢"
-	line "是最棒的！"
+	text "やった！私のポケモン"
+	line "やっぱり最高！"
 	done
 
 _BTWinM25Text:
-	text "喔，好可惜！"
-	line "就差那麼一點點！"
+	text "ああ、惜しかった！"
+	line "あと少しだったのに！"
 	done
 
 _BTGreetingF1Text:
-	text "好，我可不是"
-	line "在開玩笑的喔！"
+	text "さあ、本気で"
+	line "相手をしてやるよ！"
 	done
 
 _BTLossF1Text:
-	text "耶！太簡單了！"
-	line "真的假的啊！"
+	text "やった！楽勝すぎ！"
+	line "信じられないよ！"
 	done
 
 _BTWinF1Text:
-	text "不要啦！"
-	line "怎麼可能嘛！"
+	text "やだーっ！"
+	line "そんなのあり！？"
 	done
 
 _BTGreetingF2Text:
-	text "你看！我的寶可夢"
-	line "是不是超可愛的！"
+	text "見て！私のポケモン"
+	line "超かわいいでしょ！"
 	done
 
 _BTLossF2Text:
-	text "牠們是不是真的"
-	line "超級迷人呢？"
+	text "本当に最高に"
+	line "魅力的でしょ？"
 	done
 
 _BTWinF2Text:
-	text "對不起，這全都是"
-	line "我害的！"
+	text "ごめんね、全部"
+	line "私のせいなの！"
 	done
 
 _BTGreetingF3Text:
-	text "來開始我們的"
-	line "對戰吧！"
+	text "さあ勝負を"
+	line "始めましょう！"
 	done
 
 _BTLossF3Text:
-	text "對你來說，我會不會"
-	line "太強了一點？"
+	text "あなたには私、少し"
+	line "強すぎたかしら？"
 	done
 
 _BTWinF3Text:
-	text "喔，你跟我們"
-	line "完全不是同個層級。"
+	text "ああ、あなたとは"
+	line "格が違うのよ。"
 	done
 
 _BTGreetingF4Text:
-	text "我們要對戰了嗎？"
-	line "來吧！"
+	text "勝負するの？"
+	line "いいわ、来なさい！"
 	done
 
 _BTLossF4Text:
-	text "喔，你也太弱了。"
-	line "真可惜呢。"
+	text "あら、弱すぎるわ。"
+	line "残念ね。"
 	done
 
 _BTWinF4Text:
-	text "哇！這樣你總算"
-	line "滿意了嗎？"
+	text "わあ！これで少しは"
+	line "満足してくれた？"
 	done
 
 _BTGreetingF5Text:
-	text "喔，你帶著很稀有的"
-	line "寶可夢呢。"
+	text "まあ、珍しい"
+	line "ポケモンを連れたのね。"
 	done
 
 _BTLossF5Text:
-	text "可以分我一隻"
-	line "你的寶可夢嗎？"
+	text "1匹分けて"
+	line "くれないかしら？"
 	done
 
 _BTWinF5Text:
-	text "…我好想要一隻"
-	line "你的寶可夢喔。"
+	text "…私もそのポケモン"
+	line "欲しいなあ。"
 	done
 
 _BTGreetingF6Text:
-	text "想聽我聊聊我家"
-	line "可愛的寶可夢嗎？"
+	text "かわいいポケモンの"
+	line "話を聞きたい？"
 	done
 
 _BTLossF6Text:
-	text "你覺得我家的"
-	line "小可愛們怎麼樣？"
+	text "うちのかわいい子達"
+	line "どう思ったかしら？"
 	done
 
 _BTWinF6Text:
-	text "天啊！你真是個"
-	line "討厭的訓練家！"
+	text "もうっ！いじわるな"
+	line "トレーナーね！"
 	done
 
 _BTGreetingF7Text:
-	text "對戰？當然好啊！"
-	line "馬上開始吧！"
+	text "勝負？もちろんよ！"
+	line "すぐ始めましょう！"
 	done
 
 _BTLossF7Text:
-	text "喔，我超愛這個！"
-	line "對戰真是太刺激了！"
+	text "わあ、大好き！"
+	line "勝負って最高ね！"
 	done
 
 _BTWinF7Text:
-	text "真沒禮貌！下次"
-	line "給我等著瞧！"
+	text "失礼ね！次は"
+	line "覚えてなさいよ！"
 	done
 
 _BTGreetingF8Text:
-	text "拜託讓我贏嘛！"
-	line "好不好？"
+	text "お願い勝たせて！"
+	line "いいでしょ？"
 	done
 
 _BTLossF8Text:
-	text "哇，謝謝你！"
-	line "你人真好！"
+	text "わあ、ありがとう！"
+	line "優しいのね！"
 	done
 
 _BTWinF8Text:
-	text "你好壞！"
-	line "我最討厭壞蛋了！"
+	text "ひどいわ！いじわるな"
+	line "人なんて大嫌い！"
 	done
 
 _BTGreetingF9Text:
-	text "那麼，我們可以"
-	line "開始了嗎？"
+	text "では、そろそろ"
+	line "始めましょうか？"
 	done
 
 _BTLossF9Text:
-	text "哎呀，真是"
-	line "不好意思呢…"
+	text "あらあら、これは"
+	line "失礼しました…"
 	done
 
 _BTWinF9Text:
-	text "嗚嗚…這一點都"
-	line "不公平！"
+	text "ううっ…こんなの"
+	line "不公平だわ！"
 	done
 
 _BTGreetingF10Text:
-	text "我很強喔！"
-	line "你贏不了的。"
+	text "私って強いのよ！"
+	line "勝てないわよ。"
 	done
 
 _BTLossF10Text:
-	text "要放棄了嗎？"
-	line "你也太弱了吧！"
+	text "もう諦めるの？"
+	line "弱すぎるわよ！"
 	done
 
 _BTWinF10Text:
-	text "我無法接受…"
-	line "絕不可能！"
+	text "信じられない…"
+	line "そんなはずないわ！"
 	done
 
 _BTGreetingF11Text:
-	text "你有認真在看待"
-	line "這場對戰嗎？"
+	text "真面目に勝負する気"
+	line "はあるのかしら？"
 	done
 
 _BTLossF11Text:
-	text "喔，不好意思！"
-	line "看來是我贏了！"
+	text "あら、ごめんなさい！"
+	line "私の勝ちね！"
 	done
 
 _BTWinF11Text:
-	text "喔，太過分了！"
-	line "你居然動真格！"
+	text "ひどいわ！本気を"
+	line "出すなんて！"
 	done
 
 _BTGreetingF12Text:
-	text "啊哈哈！我會對你"
-	line "手下留情的！"
+	text "あはは！手加減して"
+	line "あげるわよ！"
 	done
 
 _BTLossF12Text:
-	text "哎呀，抱歉！不過"
-	line "我也好開心喔！"
+	text "おっとごめん！でも"
+	line "楽しかったわ！"
 	done
 
 _BTWinF12Text:
-	text "啊呀，我輸了！"
-	line "謝謝指教，掰掰！"
+	text "あら、負けちゃった！"
+	line "ありがとう、バイバイ！"
 	done
 
 _BTGreetingF13Text:
-	text "對戰塔可是個"
-	line "臥虎藏龍的地方！"
+	text "バトルタワーはまさに"
+	line "猛者だらけの場所よ！"
 	done
 
 _BTLossF13Text:
-	text "你在這裡可能會"
-	line "吃不少苦頭喔。"
+	text "ここではかなり"
+	line "苦労するかもね。"
 	done
 
 _BTWinF13Text:
-	text "喔，你說不定能"
-	line "在這裡連勝呢！"
+	text "まあ、連勝も"
+	line "狙えるかもね！"
 	done
 
 _BTGreetingF14Text:
-	text "我想親眼見識"
-	line "你的對戰風格！"
+	text "あなたの戦法を"
+	line "見せてほしいわ！"
 	done
 
 _BTLossF14Text:
-	text "每一場對戰都是"
-	line "一齣好戲！"
+	text "どの勝負もまるで"
+	line "名勝負ね！"
 	done
 
 _BTWinF14Text:
-	text "喔…要不要來"
-	line "交換點什麼？"
+	text "ねえ、何か"
+	line "交換しない？"
 	done
 
 _BTGreetingF15Text:
-	text "好，我要上囉！"
-	line "我的氣勢正旺！"
+	text "よし、いくわよ！"
+	line "勢いに乗ってるの！"
 	done
 
 _BTLossF15Text:
-	text "你看吧，我一口氣"
-	line "把你壓過去了！"
+	text "ほらね、一気に"
+	line "押し切っちゃったわ！"
 	done
 
 _BTWinF15Text:
-	text "不！這一切一定"
-	line "不是真的！"
+	text "嘘！こんなの"
+	line "現実じゃないわ！"
 	done

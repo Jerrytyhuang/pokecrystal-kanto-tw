@@ -19,44 +19,44 @@ Route40BattleTowerGateTwinScript:
 	jumptextfaceplayer Route40BattleTowerGateTwinText
 
 Route40BattleTowerGateUnusedText1: ; unreferenced
-	text "你也是來看對戰塔"
-	line "的嗎？"
+	text "君もバトルタワーを"
+	line "見に来たのかい？"
 
-	para "不過現在好像還"
-	line "進不去呢。"
+	para "今はまだ"
+	line "入れないみたいだ。"
 	done
 
 Route40BattleTowerGateUnusedText2: ; unreferenced
-	text "對戰塔已經開放了"
+	text "バトルタワーが開いた！"
 	line "。"
 
-	para "我也很想去挑戰，"
-	line "可是還沒想好獲勝"
-	cont "時的帥氣台詞呢。"
+	para "挑んでみたいけど"
+	line "勝ったときのキメ台詞"
+	cont "まだ浮かばないんだ。"
 	done
 
 Route40BattleTowerGateRockerText:
-	text "你要去對戰塔嗎？"
+	text "バトルタワーへ？"
 
-	para "偷偷告訴你，如果"
-	line "連贏很多場，就能"
-	cont "獲得特別的獎品喔"
+	para "こっそり教えるけど"
+	line "連勝すると特別な"
+	cont "景品がもらえるらしい"
 	cont "。"
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced
-	text "我要好好鍛鍊我的"
-	line "寶可夢，為挑戰"
-	cont "對戰塔做好準備。"
+	text "タワーに挑むため"
+	line "ポケモンを"
+	cont "鍛えているんだ。"
 	done
 
 Route40BattleTowerGateTwinText:
-	text "我想派上場的"
-	line "寶可夢等級全都"
-	cont "不一樣。"
+	text "出したいポケモンの"
+	line "レベルがみんな"
+	cont "バラバラなんだ。"
 
-	para "我現在得去好好"
-	line "特訓牠們才行！"
+	para "これからしっかり"
+	line "特訓しないと！"
 	done
 
 Route40BattleTowerGate_MapEvents:

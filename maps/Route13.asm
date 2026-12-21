@@ -78,92 +78,92 @@ Route13HiddenCalcium:
 	hiddenitem CALCIUM, EVENT_ROUTE_13_HIDDEN_CALCIUM
 
 PokefanmAlexSeenText:
-	text "在我高貴的寶可夢"
-	line "面前臣服吧！"
+	text "けだかいポケモンの"
+	line "まえにひざまずけ！"
 	done
 
 PokefanmAlexBeatenText:
-	text "竟、竟敢嘲笑王室！"
+	text "おうけをわらうのか！"
 	done
 
 PokefanmAlexAfterBattleText:
-	text "誰不想有朝一日"
-	line "成為國王呢？"
+	text "いつかおうさまに"
+	line "なりたいとおもわない？"
 	done
 
 PokefanmJoshuaSeenText:
-	text "嘻嘻！要跟我可愛的"
-	line "皮卡丘軍團對戰嗎？"
+	text "うふふ！かわいい"
+	line "ピカチュウぐんだんと？"
 	done
 
 PokefanmJoshuaBeatenText:
-	text "皮、皮卡丘！"
+	text "ピ、ピカチュウ！"
 	done
 
 PokefanmJoshuaAfterBattleText:
-	text "你好像有好多寶可夢"
-	line "但皮卡丘還是最棒！"
+	text "いろいろもってるけど"
+	line "ピカチュウがいちばん！"
 	done
 
 BirdKeeperPerrySeenText:
-	text "敏捷是鳥寶可夢"
-	line "最重要的特色。"
+	text "すばやさはとりポケモン"
+	line "のいちばんのとくちょう"
 	done
 
 BirdKeeperPerryBeatenText:
-	text "你用速度贏了我…"
+	text "スピードでまけた……"
 	done
 
 BirdKeeperPerryAfterBattleText:
-	text "你的寶可夢訓練得"
-	line "非常出色呢。"
+	text "きみのポケモン"
+	line "よくそだってるね。"
 	done
 
 BirdKeeperBretSeenText:
-	text "快看我的寶可夢！"
-	line "瞧這色澤和羽毛。"
+	text "ぼくのポケモンみてよ！"
+	line "このつやとはねをさ。"
 	done
 
 BirdKeeperBretBeatenText:
-	text "可惡！還不夠強！"
+	text "くそっ！まだたりない！"
 	done
 
 BirdKeeperBretAfterBattleText:
-	text "替寶可夢整理儀容，"
-	line "牠們會很開心喔。"
+	text "ていれをしてあげると"
+	line "ポケモンはよろこぶよ。"
 	done
 
 HikerKennySeenText:
-	text "我該去岩山隧道"
-	line "抓一隻大岩蛇了。"
+	text "イワヤマトンネルで"
+	line "イワークをつかまえるぞ"
 	done
 
 HikerKennyBeatenText:
-	text "我輸了…"
+	text "まけちゃった……"
 	done
 
 HikerKennyAfterBattleText:
-	text "地形看似一成不變，"
-	line "但其實正一點一點地"
-	cont "悄悄改變。"
+	text "ちけいはかわらないよう"
+	line "にみえてすこしずつ"
+	cont "かわっていくのさ。"
 	done
 
 Route13TrainerTipsText:
-	text "訓練家秘訣"
+	text "おとくなじょうほう"
 
-	para "看！就在這柱子"
-	line "的左邊！"
+	para "ほら！このはしらの"
+	line "ひだりがわをみて！"
 	done
 
 Route13SignText:
-	text "１３號道路"
+	text "13ばんどうろ"
 
-	para "北通沉默之橋"
+	para "きた ちんもくのはし"
 	done
 
 Route13DirectionsSignText:
-	text "北往紫苑鎮"
-	line "西往淺紅市"
+	text "きた シオンタウン"
+	line "にし セキチクシティ"
 	done
 
 Route13_MapEvents:

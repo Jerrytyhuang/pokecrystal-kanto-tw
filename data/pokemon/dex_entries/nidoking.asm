@@ -1,10 +1,10 @@
-	db "鑽錐@" ; species name
+	db "ドリル@" ; species name
 	dw 14, 620 ; height (dm), weight (hg)
 
-	db   "會用粗壯的手臂、"
-	next "雙腳以及強韌的"
-	next "尾巴發動猛烈攻擊。"
+	db   "太い腕と足、そして"
+	next "たくましい尻尾で"
+	next "激しい攻撃を繰り出す"
 
-	page "近距離的肉搏戰是"
-	next "牠最為拿手的"
-	next "戰鬥方式。@"
+	page "至近距離での肉弾戦が"
+	next "もっとも得意な"
+	next "戦い方である。@"

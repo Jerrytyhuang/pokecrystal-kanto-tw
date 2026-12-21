@@ -83,149 +83,149 @@ Route12G1SnorlaxScript:
 
 
 TrainerRoute12G1ASeenText:
-	text "好耶！"
-	line "有魚上鉤了！"
+	text "やった！"
+	line "かかったぞ！"
 	done
 
 TrainerRoute12G1ABeatenText:
-	text "嘖！"
-	line "只是小魚！"
+	text "ちっ！"
+	line "こざかなか！"
 	done
 
 TrainerRoute12G1AAfterText:
-	text "等等！"
-	line "我的釣線"
-	cont "卡住了！"
+	text "まってくれ！"
+	line "つりいとが"
+	cont "ひっかかった！"
 	done
 
 TrainerRoute12G1BSeenText:
-	text "要有耐心！"
-	line "釣魚就是"
-	cont "等待的遊戲！"
+	text "がまんだぞ！"
+	line "つりは　まつことが"
+	cont "だいじなんだ！"
 	done
 
 TrainerRoute12G1BBeatenText:
-	text "那隻"
-	line "跑掉了！"
+	text "にがし"
+	line "ちまった！"
 	done
 
 TrainerRoute12G1BAfterText:
-	text "要是有更好的"
-	line "釣竿，我就能釣到"
-	cont "更好的寶可夢！"
+	text "いい　つりざおがあれば"
+	line "もっと　いいポケモンが"
+	cont "つれるのになあ！"
 	done
 
 TrainerRoute12G1CSeenText:
-	text "你有找到"
-	line "月之石嗎？"
+	text "つきのいしは"
+	line "みつけたかい？"
 	done
 
 TrainerRoute12G1CBeatenText:
-	text "嗚！"
+	text "ううっ！"
 	done
 
 TrainerRoute12G1CAfterText:
-	text "我本來可以用"
-	line "月之石讓寶可夢"
-	cont "進化的！"
+	text "つきのいしで"
+	line "ポケモンを　しんか"
+	cont "させられたのに！"
 	done
 
 TrainerRoute12G1DSeenText:
-	text "電是我的"
-	line "專長！"
+	text "でんきは　オレの"
+	line "とくいぶんやだ！"
 	done
 
 TrainerRoute12G1DBeatenText:
-	text "斷電了！"
+	text "ていでん　した！"
 	done
 
 TrainerRoute12G1DAfterText:
-	text "水會導電，"
-	line "所以要用電擊"
-	cont "對付海裡的寶可夢！"
+	text "水はでんきをとおす！"
+	line "うみの　ポケモンには"
+	cont "でんきわざを　つかえ！"
 	done
 
 TrainerRoute12G1ESeenText:
-	text "釣魚狂人"
-	line "對上寶可夢小子！"
+	text "つりびと"
+	line "対ポケモン少年！"
 	done
 
 TrainerRoute12G1EBeatenText:
-	text "太強"
-	line "了！"
+	text "つよ"
+	line "すぎる！"
 	done
 
 TrainerRoute12G1EAfterText:
-	text "寶可夢我輸給你，"
-	line "但我很會釣魚！"
+	text "ポケモンは　まけたけど"
+	line "つりなら　まけないぞ！"
 	done
 
 TrainerRoute12G1FSeenText:
-	text "我寧願"
-	line "去工作！"
+	text "はたらいてるほうが"
+	line "マシだぜ！"
 	done
 
 TrainerRoute12G1FBeatenText:
-	text "真"
-	line "不容易……"
+	text "なかなか"
+	line "たいへんだな……"
 	done
 
 TrainerRoute12G1FAfterText:
-	text "沒關係，"
-	line "我已經"
-	cont "不在乎輸贏了。"
+	text "いいさ、"
+	line "かちまけは　もう"
+	cont "きにして　ないんだ。"
 	done
 
 TrainerRoute12G1GSeenText:
-	text "你永遠不知道"
-	line "會釣到什麼！"
+	text "なにが　つれるかは"
+	line "わからないんだぞ！"
 	done
 
 TrainerRoute12G1GBeatenText:
-	text "跑掉"
-	line "了！"
+	text "にげら"
+	line "れた！"
 	done
 
 TrainerRoute12G1GAfterText:
-	text "我一直釣到"
-	line "鯉魚王，"
-	cont "可是牠們好弱！"
+	text "コイキングばかり"
+	line "つれるんだけど"
+	cont "よわいんだよな！"
 	done
 
 Route12G1SignText:
-	text "１２號道路"
-	line "往北是紫苑鎮"
+	text "12ばんどうろ"
+	line "きた　シオンタウン"
 	done
 
 Route12G1SportFishingSignText:
-	text "運動釣魚區"
+	text "スポーツフィッシング"
 	done
 
 Route12G1SnorlaxText:
-	text "有隻睡著的寶可夢"
-	line "擋住了去路！"
+	text "ねている　ポケモンが"
+	line "みちを　ふさいでいる！"
 	done
 
 Route12G1FluteAskText:
-	text "要吹寶可夢之笛嗎？"
+	text "ポケモンのふえをふく？"
 	done
 
 Route12G1FlutePlayText:
-	text "<PLAYER>吹起了"
-	line "寶可夢之笛！"
+	text "<PLAYER>は"
+	line "ポケモンの笛を吹いた！"
 	done
 
 Route12G1WokeUpText:
-	text "卡比獸醒了！"
-	para "牠氣沖沖地"
-	line "攻擊過來了！"
+	text "カビゴンが目を覚ました"
+	para "ねおきが　わるくて"
+	line "おそいかかって　きた！"
 	done
 
 Route12G1CalmedText:
-	text "卡比獸冷靜"
-	line "下來了！"
-	para "牠打了個大呵欠，"
-	line "回山上去了！"
+	text "カビゴンは　おとなしく"
+	line "なった！"
+	para "おおあくびを　して"
+	line "山へかえっていった！"
 	done
 Route12Gen1_MapEvents:
 	db 0, 0 ; filler

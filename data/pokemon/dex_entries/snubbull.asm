@@ -1,10 +1,10 @@
-	db "妖精@" ; species name
+	db "ようせい@" ; species name
 	dw 6, 78 ; height (dm), weight (hg)
 
-	db   "其實牠是隻非常"
-	next "膽小的寶可夢。"
-	next "之所以總是拚命地"
+	db   "本当はとても臆病な"
+	next "ポケモンである。"
+	next "低い声でうなって"
 
-	page "發出低吼聲威嚇，"
-	next "只是為了不讓對手"
-	next "看穿內心的恐懼。@"
+	page "威嚇するのは、"
+	next "自分の怖がる気持ちを"
+	next "隠すためなのだ。@"

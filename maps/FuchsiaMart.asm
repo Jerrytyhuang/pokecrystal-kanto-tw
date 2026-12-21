@@ -21,14 +21,14 @@ FuchsiaMartCooltrainerFScript:
 	jumptextfaceplayer FuchsiaMartCooltrainerFText
 
 FuchsiaMartFisherText:
-	text "本來想買些狩獵地帶"
-	line "的紀念品，可惜現在"
-	cont "已經休園了……"
+	text "サファリのおみやげ"
+	line "かいたかったのに"
+	cont "おやすみなんだって……"
 	done
 
 FuchsiaMartCooltrainerFText:
-	text "狩獵地帶園長的孫女"
-	line "就住在這個鎮上。"
+	text "えんちょうのまごが"
+	line "このまちにすんでるよ。"
 	done
 
 FuchsiaMart_MapEvents:

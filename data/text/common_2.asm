@@ -1,107 +1,107 @@
 _NoPhotoText::
-	text "喔，不拍照了嗎？"
-	line "歡迎下次再來喔！"
+	text "おや、とらないのかい？"
+	line "また きてね！"
 	done
 
 _EggPhotoText::
-	text "蛋？我的攝影技術"
-	line "可不只值這個……"
+	text "タマゴ？ わしのうでが"
+	line "なきますぞ…"
 	done
 
 _NameRaterHelloText::
-	text "你好你好！我是"
-	line "取名評鑑師。"
+	text "はいはい！ わしは"
+	line "せいめいはんだんしじゃ"
 
-	para "我專門評鑑"
-	line "寶可夢的名字。"
+	para "ポケモンの なまえを"
+	line "うらなって おる。"
 
-	para "要我幫你評鑑"
-	line "名字嗎？"
+	para "なまえを うらなって"
+	line "ほしいかの？"
 	done
 
 _NameRaterWhichMonText::
-	text "要我評鑑哪隻"
-	line "寶可夢的名字？"
+	text "どの ポケモンの"
+	line "なまえを みるかの？"
 	prompt
 
 _NameRaterBetterNameText::
-	text "嗯……@"
+	text "ふむ… @"
 	text_ram wStringBuffer1
 	text "……"
-	line "名字還算不錯。"
+	line "なかなか いいなまえ。"
 
-	para "不過，要不要換個"
-	line "更好一點的名字？"
+	para "じゃが、もっと いい"
+	line "なまえに するか？"
 
-	para "要我幫牠取個"
-	line "更好的名字嗎？"
+	para "もっと いい なまえを"
+	line "つけて あげようか？"
 	done
 
 _NameRaterWhatNameText::
-	text "好的。那要幫牠"
-	line "取什麼名字呢？"
+	text "よし！ どんな なまえに"
+	line "するかの？"
 	prompt
 
 _NameRaterFinishedText::
-	text "這名字比之前的"
-	line "好多了！"
+	text "まえより ずっと"
+	line "いい なまえじゃ！"
 
-	para "做得好！"
+	para "よく やったな！"
 	done
 
 _NameRaterComeAgainText::
-	text "好吧，那歡迎"
-	line "下次再來。"
+	text "そうか。また いつでも"
+	line "くるが よい。"
 	done
 
 _NameRaterPerfectNameText::
-	text "嗯……@"
+	text "ふむ… @"
 	text_ram wStringBuffer1
 	text "？"
-	line "好棒的名字！"
-	cont "真是完美。"
+	line "すばらしい なまえじゃ"
+	cont "カンペキ じゃぞ。"
 
-	para "要好好疼愛"
+	para "これからも だいじに"
 	line "@"
 	text_ram wStringBuffer1
-	text "喔。"
+	text "して やるんじゃよ。"
 	done
 
 _NameRaterEggText::
-	text "哇……這只是"
-	line "一顆蛋啊。"
+	text "おや… これは"
+	line "タマゴ じゃな。"
 	done
 
 _NameRaterSameNameText::
-	text "雖然看起來"
-	line "跟之前一樣，"
+	text "まえと おなじに"
+	line "みえるが、"
 
-	para "但這個新名字"
-	line "好多了！"
+	para "あたらしい なまえの"
+	line "ほうが いいな！"
 
-	para "做得好！"
+	para "よく やったな！"
 	done
 
 _NameRaterNamedText::
-	text "好的。這隻寶可夢"
-	line "現在叫做"
+	text "よし！ このポケモンは"
+	line "いまから"
 	cont "@"
 	text_ram wStringBuffer1
-	text "了。"
+	text "と よぶがよい。"
 	prompt
 
 Text_Gained::
 	text_ram wStringBuffer1
-	text "獲得了@"
+	text "は @"
 	text_end
 
 _BoostedExpPointsText::
 	; BUG: Five-digit experience gain is printed incorrectly (see docs/bugs_and_glitches.md)
 	text_start
-	line "加成後的@"
+	line "おおめに @"
 	text_decimal wStringBuffer2, 2, 4
 	text_start
-	cont "點經驗值！"
+	cont "けいけんちをもらった！"
 	prompt
 
 _ExpPointsText::
@@ -109,25 +109,25 @@ _ExpPointsText::
 	text_start
 	line "@"
 	text_decimal wStringBuffer2, 2, 4
-	text "點經驗值！"
+	text "けいけんちをもらった！"
 	prompt
 
 _GoMonText::
-	text "去吧！@"
+	text "ゆけっ！ @"
 	text_end
 
 _DoItMonText::
-	text "上吧！@"
+	text "がんばれ！ @"
 	text_end
 
 _GoForItMonText::
-	text "加油！"
+	text "いけっ！"
 	line "@"
 	text_end
 
 _YourFoesWeakGetmMonText::
-	text "對手很虛弱了！"
-	line "上吧！@"
+	text "あいてが よわってる！"
+	line "チャンスだ！ @"
 	text_end
 
 _BattleMonNicknameText::
@@ -142,101 +142,101 @@ _BattleMonNickCommaText::
 
 _ThatsEnoughComeBackText::
 	text_start
-	line "已經夠了！回來吧！@"
+	line "もう いい！ もどれ！@"
 	text_end
 
 _OKComeBackText::
 	text_start
-	line "好！回來吧！@"
+	line "よし！ もどれ！@"
 	text_end
 
 _GoodComeBackText::
 	text_start
-	line "做得好！回來吧！@"
+	line "よくやった！ もどれ！@"
 	text_end
 
 _ComeBackText::
 	text_start
-	line "回來吧！"
+	line "もどれ！"
 	done
 
 _BootedTMText::
-	text "啟動了招式學習器。"
+	text "わざマシンをきどうした"
 	prompt
 
 _BootedHMText::
-	text "啟動了秘傳學習器。"
+	text "ひでんマシンを きどう"
 	prompt
 
 _ContainedMoveText::
-	text "裡面記錄著"
+	text "なかには"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
-	para "要把@"
+	para "を @"
 	text_ram wStringBuffer2
 	text_start
-	line "教給寶可夢嗎？"
+	line "おぼえさせますか？"
 	done
 
 _TMHMNotCompatibleText::
 	text_ram wStringBuffer2
 	text_start
-	line "和@"
+	line "は @"
 	text_ram wStringBuffer1
 	text_start
-	cont "不相容。"
-	para "無法學會"
+	cont "と あいしょうが わるい"
+	para "おぼえられません！"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _NoRoomTMHMText::
-	text "已經放不下更多的"
+	text "もう これいじょう"
 	line "@"
 	text_ram wStringBuffer1
-	text "了。"
+	text "は もてません。"
 	prompt
 
 _ReceivedTMHMText::
-	text "得到了"
+	text "を 手に入れた！"
 	line "@"
 	text_ram wStringBuffer1
 	text "！"
 	prompt
 
 _MysteryGiftCanceledText::
-	text "連線已取消。"
+	text "つうしんをやめました。"
 	prompt
 
 _MysteryGiftCommErrorText::
-	text "通訊發生錯誤。"
+	text "つうしん エラーです。"
 	prompt
 
 _RetrieveMysteryGiftText::
-	text "請先到寶可夢中心"
-	line "領取禮物。"
+	text "ポケモンセンターで"
+	line "プレゼントをうけとって"
 	prompt
 
 _YourFriendIsNotReadyText::
-	text "朋友尚未準備好。"
+	text "ともだちの じゅんび中"
 	prompt
 
 _MysteryGiftFiveADayText::
-	text "抱歉，每天最多"
-	line "只能收五份禮物。"
+	text "ごめんね。1にちに"
+	line "5つまで なんだ。"
 	prompt
 
 _MysteryGiftOneADayText::
-	text "抱歉，每人每天"
-	line "只能交換一次禮物"
+	text "ごめんね。おなじひとと"
+	line "1にち 1かいまで。"
 	cont "。"
 	prompt
 
 _MysteryGiftSentText::
 	text_ram wMysteryGiftPartnerName
-	text "送來了"
+	text "が"
 	line "@"
 	text_ram wStringBuffer1
 	text "。"
@@ -244,378 +244,378 @@ _MysteryGiftSentText::
 
 _MysteryGiftSentHomeText::
 	text_ram wMysteryGiftPartnerName
-	text "把"
+	text "から"
 	line "@"
 	text_ram wStringBuffer1
 	text_start
-	cont "送到@"
+	cont "を @"
 	text_ram wMysteryGiftPlayerName
-	text "家了。"
+	text "へ おくった！"
 	prompt
 
 _NameCardReceivedCardText::
-	text "收到了@"
+	text "@"
 	text_ram wMysteryGiftCardHolderName
 	text_start
-	line "的卡片。"
+	line "の カードを もらった。"
 	prompt
 
 _NameCardListedCardText::
 	text_ram wMysteryGiftCardHolderName
-	text "的卡片"
-	line "已登錄為第@"
+	text "の カードは"
+	line "第 @"
 	text_decimal wTextDecimalByte, 1, 2
-	text "號。"
+	text "ごうに とうろく。"
 	prompt
 
 _NameCardNotRegisteredCardText::
-	text "卡片未能登錄。"
+	text "とうろく できません。"
 	prompt
 
 _NameCardLinkCancelledText::
-	text "連線已取消。"
+	text "つうしんをやめました。"
 	prompt
 
 _NameCardLinkCommErrorText::
-	text "通訊發生錯誤。"
+	text "つうしん エラーです。"
 	prompt
 
 _BadgeRequiredText::
-	text "抱歉！需要新的"
-	line "徽章才行。"
+	text "だめ！ あたらしい"
+	line "バッジが ひつようだ。"
 	prompt
 
 _CantUseItemText::
-	text "這裡不能使用。"
+	text "ここでは つかえない。"
 	prompt
 
 _UseCutText::
 	text_ram wStringBuffer2
 	text_start
-	line "使用了居合斬！"
+	line "いあいぎりをつかった！"
 	prompt
 
 _CutNothingText::
-	text "這裡沒有可以"
-	line "砍的東西。"
+	text "ここでは きるものが"
+	line "ありません。"
 	prompt
 
 _BlindingFlashText::
-	text "刺眼的閃光"
-	line "照亮了周圍！@"
+	text "まぶしい ひかりが"
+	line "あたりを てらす！@"
 	text_promptbutton
 	text_end
 	text_end ; unreferenced
 
 _UsedSurfText::
 	text_ram wStringBuffer2
-	text "使用了"
-	line "衝浪！"
+	text "は なみのりを"
+	line "つかった！"
 	done
 
 _CantSurfText::
-	text "這裡不能"
-	line "衝浪。"
+	text "ここでは なみのりは"
+	line "できません。"
 	prompt
 
 _AlreadySurfingText::
-	text "你已經在"
-	line "衝浪了。"
+	text "もう なみのり"
+	line "して います。"
 	prompt
 
 _AskSurfText::
-	text "水面很平靜。"
-	line "要衝浪嗎？"
+	text "おだやかな みなもだ。"
+	line "なみのりを つかう？"
 	done
 
 _UseWaterfallText::
 	text_ram wStringBuffer2
-	text "使用了"
-	line "攀瀑！"
+	text "は たきのぼりを"
+	line "つかった！"
 	done
 
 _HugeWaterfallText::
-	text "哇，"
-	line "好大的瀑布。"
+	text "うわぁ、"
+	line "おおきな たきだ。"
 	done
 
 _AskWaterfallText::
-	text "要使用攀瀑嗎？"
+	text "たきのぼりを つかう？"
 	done
 
 _UseDigText::
 	text_ram wStringBuffer2
-	text "使用了"
-	line "挖洞！"
+	text "は あなをほるを"
+	line "つかった！"
 	done
 
 _UseEscapeRopeText::
-	text "<PLAYER>使用了"
-	line "離洞繩。"
+	text "<PLAYER>は"
+	line "あなぬけのヒモをつかう"
 	done
 
 _CantUseDigText::
-	text "這裡不能"
-	line "使用。"
+	text "ここでは"
+	line "つかえません。"
 	done
 
 _TeleportReturnText::
-	text "回到上一個"
-	line "寶可夢中心。"
+	text "さいごの ポケモン"
+	line "センターへ もどる。"
 	done
 
 _CantUseTeleportText::
-	text "這裡不能"
-	line "使用。"
+	text "ここでは"
+	line "つかえません。"
 	para ""
 	done
 
 _AlreadyUsingStrengthText::
-	text "已經有寶可夢"
-	line "正在使用怪力。"
+	text "すでに かいりきを"
+	line "つかって います。"
 	prompt
 
 _UseStrengthText::
 	text_ram wStringBuffer2
-	text "使用了"
-	line "怪力！"
+	text "は かいりきを"
+	line "つかった！"
 	done
 
 _MoveBoulderText::
 	text_ram wStringBuffer1
-	text "可以"
-	line "推動大石頭。"
+	text "いわを おすことが"
+	line "できるように なった！"
 	prompt
 
 _AskStrengthText::
-	text "寶可夢也許"
-	line "能推動這個。"
-	para "要使用怪力嗎？"
+	text "ポケモンなら いわを"
+	line "おせる かも。"
+	para "かいりきを つかう？"
 	done
 
 _BouldersMoveText::
-	text "現在可以"
-	line "推動大石頭了！"
+	text "いまなら いわを"
+	line "おせるぞ！"
 	done
 
 _BouldersMayMoveText::
-	text "寶可夢也許"
-	line "能推動這個。"
+	text "ポケモンなら いわを"
+	line "おせる かも。"
 	done
 
 _UseWhirlpoolText::
 	text_ram wStringBuffer2
-	text "使用了"
-	line "漩渦！"
+	text "は うずしおを"
+	line "つかった！"
 	prompt
 
 _MayPassWhirlpoolText::
-	text "好兇猛的漩渦！"
-	para "寶可夢也許"
-	line "能通過。"
+	text "すごい うずしおだ！"
+	para "ポケモンなら"
+	line "こえられる かも。"
 	done
 
 _AskWhirlpoolText::
-	text "漩渦擋住了去路。"
-	para "要使用漩渦嗎？"
+	text "うずしおが じゃまだ。"
+	para "うずしおを つかう？"
 	done
 
 _UseHeadbuttText::
 	text_ram wStringBuffer2
-	text "使出了"
-	line "頭錘！"
+	text "は ずつきを"
+	line "つかった！"
 	prompt
 
 _HeadbuttNothingText::
-	text "什麼也沒有……"
+	text "なにも いない…"
 	done
 
 _AskHeadbuttText::
-	text "這棵樹上可能"
-	line "有寶可夢。"
-	para "要使用頭錘嗎？"
+	text "このきに ポケモンが"
+	line "いるかも しれない。"
+	para "ずつきを つかう？"
 	done
 
 _UseRockSmashText::
 	text_ram wStringBuffer2
-	text "使用了"
-	line "碎岩！"
+	text "は いわくだきを"
+	line "つかった！"
 	prompt
 
 _MaySmashText::
-	text "也許寶可夢"
-	line "可以打碎這個。"
+	text "ポケモンなら いわを"
+	line "くだく かも。"
 	done
 
 _AskRockSmashText::
-	text "這塊岩石看起來"
-	line "可以打碎。"
-	para "要使用碎岩嗎？"
+	text "この いわ、"
+	line "くだけ そうだ。"
+	para "いわくだきを つかう？"
 	done
 
 _RodBiteText::
-	text "哦！"
-	line "有魚上鉤了！"
+	text "おっ！"
+	line "ポケモンが つれた！"
 	prompt
 
 _RodNothingText::
-	text "一點動靜也沒有！"
+	text "つれないなぁ…"
 	prompt
 
 _UnusedNothingHereText::
-	text "這裡看起來什麼也"
-	line "沒有。"
+	text "ここには なにも"
+	line "ないみたいだ。"
 	prompt
 
 _CantGetOffBikeText::
-	text "這裡不能"
-	line "下車！"
+	text "ここでは"
+	line "おりられない！"
 	done
 
 _GotOnBikeText::
-	text "<PLAYER>騎上了"
+	text "<PLAYER>は のった。"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
 	done
 
 _GotOffBikeText::
-	text "<PLAYER>跳下了"
+	text "<PLAYER>は おりた。"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
 	done
 
 _AskCutText::
-	text "這棵樹可以"
-	line "用居合斬砍掉！"
-	para "要使用居合斬嗎？"
+	text "このきは いあいぎりで"
+	line "きることが できる！"
+	para "いあいぎりを つかう？"
 	done
 
 _CanCutText::
-	text "這棵樹可以"
-	line "用居合斬砍掉！"
+	text "このきは いあいぎりで"
+	line "きることが できる！"
 	done
 
 _FoundItemText::
-	text "<PLAYER>找到了"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 _CantCarryItemText::
-	text "但是<PLAYER>不能"
-	line "再拿更多東西了。"
+	text "しかし <PLAYER>は"
+	line "これ以上 もてない。"
 	done
 
 _WhitedOutText::
-	text "<PLAYER>已經沒有"
-	line "能戰鬥的寶可夢了！"
-	para "<PLAYER>眼前"
-	line "一片空白！"
+	text "<PLAYER>の てもちは"
+	line "ぜんめつ した！"
+	para "<PLAYER>は めのまえが"
+	line "まっくらに なった！"
 	done
 
 _ItemfinderItemNearbyText::
-	text "有反應！附近"
-	line "有道具！"
+	text "はんのう あり！"
+	line "ちかくに どうぐがある"
 	prompt
 
 _ItemfinderNopeText::
-	text "沒有反應。"
+	text "はんのう なし。"
 	prompt
 
 _PoisonFaintText::
 	text_ram wStringBuffer3
 	text_start
-	line "倒下了！"
+	line "は たおれた！"
 	prompt
 
 _PoisonWhiteoutText::
-	text "<PLAYER>已經沒有"
-	line "能戰鬥的寶可夢了！"
-	para "<PLAYER>眼前"
-	line "一片空白！"
+	text "<PLAYER>の てもちは"
+	line "ぜんめつ した！"
+	para "<PLAYER>は めのまえが"
+	line "まっくらに なった！"
 	prompt
 
 _UseSweetScentText::
 	text_ram wStringBuffer3
-	text "使用了"
-	line "甜甜香氣！"
+	text "は あまいかおりを"
+	line "つかった！"
 	done
 
 _SweetScentNothingText::
-	text "看起來這裡"
-	line "什麼都沒有……"
+	text "ここには なにも"
+	line "いない みたいだ…"
 	done
 
 _SquirtbottleNothingText::
-	text "<PLAYER>灑了些水"
+	text "<PLAYER>は水をかけた"
 	line "。"
 
-	para "但是什麼事也沒有"
-	line "發生……"
+	para "しかし なにも"
+	line "おこらなかった…"
 	done
 
 _UseSacredAshText::
-	text "<PLAYER>的寶可夢"
-	line "全都恢復健康了！"
+	text "<PLAYER>の ポケモンは"
+	line "みんな 元気になった！"
 	done
 
 _AnEggCantHoldAnItemText::
-	text "蛋不能攜帶"
-	line "道具。"
+	text "タマゴに どうぐは"
+	line "もたせられない。"
 	prompt
 
 _PackNoItemText::
-	text "沒有道具。"
+	text "どうぐが ありません。"
 	done
 
 _AskThrowAwayText::
-	text "要丟掉幾個？"
+	text "いくつ すてますか？"
 	done
 
 _AskQuantityThrowAwayText::
-	text "要丟掉@"
+	text "@"
 	text_decimal wItemQuantityChange, 1, 2
-	text "個"
+	text "こ"
 	line "@"
 	text_ram wStringBuffer2
-	text "嗎？"
+	text "すてますか？"
 	done
 
 _ThrewAwayText::
-	text "丟掉了"
+	text "を すてた。"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _OakThisIsntTheTimeText::
-	text "大木：<PLAYER>！"
-	line "現在不是使用"
-	cont "這個的時候！"
+	text "オーキド「<PLAYER>！"
+	line "いまは そのときでは"
+	cont "ないぞ！"
 	prompt
 
 _YouDontHaveAMonText::
-	text "你沒有寶可夢！"
+	text "ポケモンが いません！"
 	prompt
 
 _RegisteredItemText::
-	text "登錄了"
+	text "を とうろくした。"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _CantRegisterText::
-	text "這個道具"
-	line "不能登錄。"
+	text "この どうぐは"
+	line "とうろく できません。"
 	prompt
 
 _AskItemMoveText::
-	text "要移動到"
-	line "哪裡？"
+	text "どこへ うごかす？"
+	line "いどうする？"
 	done
 
 _PackEmptyText::
@@ -623,17 +623,17 @@ _PackEmptyText::
 	done
 
 _YouCantUseItInABattleText::
-	text "戰鬥中"
-	line "不能使用。"
+	text "しょうぶ ちゅうは"
+	line "つかえない。"
 	prompt
 
 _AreYouABoyOrAreYouAGirlText::
-	text "你是男生，"
-	line "還是女生？"
+	text "きみは おとこのこ？"
+	line "それとも おんなのこ？"
 	done
 
 Text_BattleEffectActivate::
-	text "<USER>的"
+	text "<USER>の"
 	line "@"
 	text_ram wStringBuffer2
 	text_end
@@ -642,15 +642,15 @@ Text_BattleEffectActivate::
 
 _BattleStatWentWayUpText::
 	text_pause
-	text "<SCROLL>大幅提升了！"
+	text "<SCROLL>ぐーんと あがった！"
 	prompt
 
 _BattleStatWentUpText::
-	text "提升了！"
+	text "あがった！"
 	prompt
 
 Text_BattleFoeEffectActivate::
-	text "<TARGET>的"
+	text "<TARGET>の"
 	line "@"
 	text_ram wStringBuffer2
 	text_end
@@ -659,11 +659,11 @@ Text_BattleFoeEffectActivate::
 
 _BattleStatSharplyFellText::
 	text_pause
-	text "<SCROLL>大幅降低了！"
+	text "<SCROLL>がくっと さがった！"
 	prompt
 
 _BattleStatFellText::
-	text "降低了！"
+	text "さがった！"
 	prompt
 
 Text_BattleUser::
@@ -672,32 +672,32 @@ Text_BattleUser::
 
 _BattleMadeWhirlwindText::
 	text_start
-	line "颳起了旋風！"
+	line "かぜを おこした！"
 	prompt
 
 _BattleTookSunlightText::
 	text_start
-	line "吸收了陽光！"
+	line "ひかりを あつめた！"
 	prompt
 
 _BattleLoweredHeadText::
 	text_start
-	line "把頭縮了起來！"
+	line "あたまを ひっこめた！"
 	prompt
 
 _BattleGlowingText::
 	text_start
-	line "發出了光芒！"
+	line "ひかりを はなった！"
 	prompt
 
 _BattleFlewText::
 	text_start
-	line "飛到了高空！"
+	line "たかく とびあがった！"
 	prompt
 
 _BattleDugText::
 	text_start
-	line "鑽進了地下！"
+	line "あなを ほった！"
 	prompt
 
 _ActorNameText::
@@ -706,16 +706,16 @@ _ActorNameText::
 
 _UsedMove1Text::
 	text_start
-	line "使出了@"
+	line "の @"
 	text_end
 
 _UsedMove2Text::
 	text_start
-	line "使出了@"
+	line "の @"
 	text_end
 
 _UsedInsteadText::
-	text "改為使用"
+	text "かわりに"
 	cont "@"
 	text_end
 
@@ -746,7 +746,7 @@ _EndUsedMove5Text::
 	done
 
 Text_BreedHuh::
-	text "咦？"
+	text "おや？"
 
 	para "@"
 	text_end
@@ -757,8 +757,8 @@ _BreedClearboxText::
 
 _BreedEggHatchText::
 	text_ram wStringBuffer1
-	text "從蛋裡"
-	line "孵出來了！@"
+	text "タマゴから"
+	line "かえった！ @"
 	sound_caught_mon
 	text_promptbutton
 	text_end
@@ -766,95 +766,95 @@ _BreedEggHatchText::
 	text_end ; unreferenced
 
 _BreedAskNicknameText::
-	text "要幫@"
+	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "取個暱稱嗎？"
+	line "にニックネームつける？"
 	done
 
 _LeftWithDayCareLadyText::
-	text "這是寄放在"
-	line "培育屋老奶奶那的"
+	text "そだてや ばあさんに"
+	line "あずけている"
 	cont "@"
 	text_ram wBreedMon2Nickname
 	text "。"
 	done
 
 _LeftWithDayCareManText::
-	text "這是寄放在"
-	line "培育屋老爺爺那的"
+	text "そだてや じいさんに"
+	line "あずけている"
 	cont "@"
 	text_ram wBreedMon1Nickname
 	text "。"
 	done
 
 _BreedBrimmingWithEnergyText::
-	text "牠精力充沛呢。"
+	text "げんきが あふれてる。"
 	prompt
 
 _BreedNoInterestText::
-	text "牠對@"
+	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "似乎毫無興趣。"
+	line "には きょうみがない。"
 	prompt
 
 _BreedAppearsToCareForText::
-	text "牠看起來很關心"
+	text "きにして いるみたい。"
 	line "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 _BreedFriendlyText::
-	text "牠和@"
+	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "相處得非常融洽。"
+	line "と とっても なかよし。"
 	prompt
 
 _BreedShowsInterestText::
-	text "牠對@"
+	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "似乎有點興趣。"
+	line "に きょうみがある。"
 	prompt
 
 _EmptyMailboxText::
-	text "這裡沒有"
-	line "郵件。"
+	text "メールは"
+	line "ありません。"
 	prompt
 
 _MailClearedPutAwayText::
-	text "已將清除內容的"
-	line "郵件收好了。"
+	text "なかみをけしたメールを"
+	line "しまった。"
 	prompt
 
 _MailPackFullText::
-	text "背包滿了。"
+	text "リュックがいっぱいだ。"
 	prompt
 
 _MailMessageLostText::
-	text "郵件的內容將會"
-	line "消失，可以嗎？"
+	text "メールの なかみが"
+	line "きえます。いいですか？"
 	done
 
 _MailAlreadyHoldingItemText::
-	text "牠已經攜帶著"
-	line "道具了。"
+	text "すでに どうぐを"
+	line "もって います。"
 	prompt
 
 _MailEggText::
-	text "蛋無法攜帶郵件。"
+	text "タマゴに メールは"
 	prompt
 
 _MailMovedFromBoxText::
-	text "已將郵件從信箱"
-	line "移出。"
+	text "メールをボックス"
+	line "から とりだした。"
 	prompt
 
 _YesPromptText:: ; unreferenced
-	text "是"
+	text "は"
 	prompt
 
 _NoPromptText:: ; unreferenced
@@ -866,80 +866,80 @@ _AnimationTypeText:: ; unreferenced
 	text " @"
 	text_ram wStringBuffer1
 	text_start
-	line "動畫類型@"
+	line "アニメタイプ @"
 	text_ram wStringBuffer2
 	text_end
 
 	text_end ; unreferenced
 
 _MonNumberText:: ; unreferenced
-	text "寶可夢編號？"
+	text "ポケモンばんごう？"
 	done
 
 _WasSentToBillsPCText::
 	text_ram wStringBuffer1
 	text_start
-	line "被送到了正輝的"
-	cont "電腦裡。"
+	line "は マサキの パソコンに"
+	cont "てんそう された。"
 	prompt
 
 _PCGottaHavePokemonText::
-	text "沒有寶可夢"
-	line "不能打電話喔！"
+	text "ポケモンが いないと"
+	line "でんわ できません！"
 	prompt
 
 _PCWhatText::
-	text "要做什麼？"
+	text "なにを しますか？"
 	done
 
 _PCMonHoldingMailText::
-	text "有寶可夢"
-	line "拿著郵件。"
-	para "請先取下"
-	line "郵件。"
+	text "メールを もっている"
+	line "ポケモンが います。"
+	para "さきに メールを"
+	line "はずして ください。"
 	prompt
 
 _PCNoSingleMonText::
-	text "你一隻寶可夢"
-	line "都沒有！"
+	text "ポケモンが 1ぴきも"
+	line "いません！"
 	prompt
 
 _PCCantDepositLastMonText::
-	text "不能寄放你"
-	line "最後一隻寶可夢！"
+	text "さいごの 1ぴきは"
+	line "あずけられません！"
 	prompt
 
 _PCCantTakeText::
-	text "不能再領取"
-	line "更多寶可夢了。"
+	text "これいじょうポケモンを"
+	line "ひきとれません。"
 	prompt
 
 _ContestCaughtMonText::
-	text "捉到了@"
+	text "@"
 	text_ram wStringBuffer1
 	text "！"
 	prompt
 
 _ContestAskSwitchText::
-	text "要替換寶可夢嗎？"
+	text "いれかえますか？"
 	done
 
 _ContestAlreadyCaughtText::
-	text "你已經捉到一隻"
+	text "すでに 1ぴき"
 	line "@"
 	text_ram wStringBuffer1
-	text "了。"
+	text "つかまえて います。"
 	prompt
 
 _ContestJudging_FirstPlaceText::
-	text "本次捕蟲大賽的"
-	line "冠軍是@"
+	text "むしとり たいかいの"
+	line "ゆうしょうは @"
 	text_pause
 	text "……"
 
-	para "捉到@"
+	para "@"
 	text_ram wStringBuffer1
-	text "的"
+	text "の"
 	line "@"
 	text_ram wBugContestWinnerName
 	text "！@"
@@ -948,19 +948,19 @@ _ContestJudging_FirstPlaceText::
 _ContestJudging_FirstPlaceScoreText::
 	text_start
 
-	para "奪冠分數是"
+	para "ゆうしょう スコアは"
 	line "@"
 	text_decimal wBugContestFirstPlaceScore, 2, 3
-	text "分！"
+	text "てん！"
 	prompt
 
 _ContestJudging_SecondPlaceText::
-	text "第二名是"
+	text "2いは"
 	line "@"
 	text_ram wBugContestWinnerName
 	text "，"
 
-	para "捉到了"
+	para "つかまえたのは"
 	line "@"
 	text_ram wStringBuffer1
 	text "！@"
@@ -969,19 +969,19 @@ _ContestJudging_SecondPlaceText::
 _ContestJudging_SecondPlaceScoreText::
 	text_start
 
-	para "分數是"
+	para "スコアは"
 	line "@"
 	text_decimal wBugContestSecondPlaceScore, 2, 3
-	text "分！"
+	text "てん！"
 	prompt
 
 _ContestJudging_ThirdPlaceText::
-	text "第三名是"
+	text "3いは"
 	line "@"
 	text_ram wBugContestWinnerName
 	text "，"
 
-	para "捉到了"
+	para "つかまえたのは"
 	line "@"
 	text_ram wStringBuffer1
 	text "！@"
@@ -990,28 +990,28 @@ _ContestJudging_ThirdPlaceText::
 _ContestJudging_ThirdPlaceScoreText::
 	text_start
 
-	para "分數是"
+	para "スコアは"
 	line "@"
 	text_decimal wBugContestThirdPlaceScore, 2, 3
-	text "分！"
+	text "てん！"
 	prompt
 
 _MagikarpGuruMeasureText::
-	text "讓我量量看那隻"
-	line "鯉魚王吧。"
+	text "その コイキングを"
+	line "はかってみよう。"
 
-	para "……嗯，量起來是"
+	para "…ふむ、おおきさは"
 	line "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 _KarpGuruRecordText::
-	text "目前紀錄"
+	text "げんざいの きろく"
 
 	para "@"
 	text_ram wStringBuffer1
-	text " 保持人："
+	text " ほじしゃ："
 	line "@"
 	text_ram wMagikarpRecordHoldersName
 	text_promptbutton
@@ -1020,387 +1020,387 @@ _KarpGuruRecordText::
 	text_end ; unreferenced
 
 _LuckyNumberMatchPartyText::
-	text "恭喜你！"
+	text "おめでとう！"
 
-	para "同行隊伍中"
+	para "てもちの"
 	line "@"
 	text_ram wStringBuffer1
-	text "的"
-	cont "ID號碼中獎了！"
+	text "の"
+	cont "IDが あたりました！"
 	prompt
 
 _LuckyNumberMatchPCText::
-	text "恭喜你！"
+	text "おめでとう！"
 
-	para "電腦盒子裡"
+	para "ボックスの"
 	line "@"
 	text_ram wStringBuffer1
-	text "的"
-	cont "ID號碼中獎了！"
+	text "の"
+	cont "IDが あたりました！"
 	prompt
 
 _CaughtAskNicknameText::
-	text "要給這隻"
+	text "この"
 	line "@"
 	text_ram wStringBuffer1
-	text "取名字嗎？"
+	text "になまえをつけますか？"
 	done
 
 _PokecenterPCCantUseText::
-	text "嗶——！必須有"
-	line "寶可夢才能"
-	cont "使用這個！"
+	text "ビーッ！ ポケモンが"
+	line "いないと つかえません"
+	cont "よ！"
 	prompt
 
 _PlayersPCTurnOnText::
-	text "<PLAYER>打開了"
-	line "電腦。"
+	text "<PLAYER>は パソコンの"
+	line "スイッチを いれた。"
 	prompt
 
 _PlayersPCAskWhatDoText::
-	text "你想做什麼？"
+	text "なにを しますか？"
 	done
 
 _PlayersPCHowManyWithdrawText::
-	text "要取出"
-	line "幾個？"
+	text "いくつ"
+	line "ひきだしますか？"
 	done
 
 _PlayersPCWithdrewItemsText::
-	text "取出了@"
+	text "@"
 	text_decimal wItemQuantityChange, 1, 2
 	text_start
-	line "個@"
+	line "こ @"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _PlayersPCNoRoomWithdrawText::
-	text "道具欄位"
-	line "已經滿了。"
+	text "どうぐらんが"
+	line "いっぱい です。"
 	prompt
 
 _PlayersPCNoItemsText::
-	text "這裡沒有道具！"
+	text "どうぐが ありません！"
 	prompt
 
 _PlayersPCHowManyDepositText::
-	text "要寄放"
-	line "幾個？"
+	text "いくつ"
+	line "あずけますか？"
 	done
 
 _PlayersPCDepositItemsText::
-	text "寄放了@"
+	text "@"
 	text_decimal wItemQuantityChange, 1, 2
 	text_start
-	line "個@"
+	line "こ @"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _PlayersPCNoRoomDepositText::
-	text "已經放不下"
-	line "更多道具了。"
+	text "これいじょう"
+	line "あずけられません。"
 	prompt
 
 _PokecenterPCTurnOnText::
-	text "<PLAYER>打開了"
-	line "電腦。"
+	text "<PLAYER>は パソコンの"
+	line "スイッチを いれた。"
 	prompt
 
 _PokecenterPCWhoseText::
-	text "要連線到誰的電腦？"
+	text "だれの パソコン？"
 	done
 
 _PokecenterBillsPCText::
-	text "已連線到"
-	line "正輝的電腦。"
-	para "寶可夢保管系統"
-	line "已啟動。"
+	text "マサキの パソコンと"
+	line "つうしん しました。"
+	para "ポケモン あずかり"
+	line "システム きどう！"
 	prompt
 
 _PokecenterPlayersPCText::
-	text "已連線到"
-	line "自己的電腦。"
-	para "道具保管系統"
-	line "已啟動。"
+	text "じぶんの パソコンと"
+	line "つうしん しました。"
+	para "どうぐ あずかり"
+	line "システム きどう！"
 	prompt
 
 _PokecenterOaksPCText::
-	text "已連線到"
-	line "大木博士的電腦。"
-	para "圖鑑評價系統"
-	line "已啟動。"
+	text "オーキドはかせの"
+	line "パソコンと つうしん。"
+	para "ずかん ひょうか"
+	line "システム きどう！"
 	prompt
 
 _PokecenterPCOaksClosedText::
 	text "……"
-	line "連線中斷……"
+	line "つうしんをきりました…"
 	done
 
 _OakPCText1::
-	text "要進行圖鑑"
-	line "評價嗎？"
+	text "ずかんを ひょうか"
+	line "して もらいますか？"
 	done
 
 _OakPCText2::
-	text "目前的寶可夢"
-	line "圖鑑紀錄："
+	text "いまの ポケモンずかん"
+	line "きろく："
 	prompt
 
 _OakPCText3::
-	text "見過的寶可夢："
+	text "みつけた ポケモン："
 	line "@"
 	text_ram wStringBuffer3
-	text "隻"
-	cont "收服的寶可夢："
+	text "ひき"
+	cont "つかまえた ポケモン："
 	line "@"
 	text_ram wStringBuffer4
-	text "隻"
+	text "ひき"
 
-	para "大木博士的評價："
+	para "オーキドの ひょうか："
 	done
 
 _OakRating01::
-	text "試著到草叢裡"
-	line "找找看寶可夢吧！"
+	text "くさむらで ポケモンを"
+	line "さがして みよう！"
 	done
 
 _OakRating02::
-	text "很好！看來你"
-	line "已經懂得怎麼用"
-	cont "精靈球了。"
+	text "よし！ ボールの"
+	line "つかいかたは もう"
+	cont "わかった ようだな。"
 	done
 
 _OakRating03::
-	text "漸漸上手了呢。"
-	line "不過距離完成"
-	cont "還有很長的路喔。"
+	text "だんだん なれてきた。"
+	line "でも かんせいまでは"
+	cont "まだまだ これからだ。"
 	done
 
 _OakRating04::
-	text "必須再多收集"
-	line "圖鑑才行。"
+	text "もっと ずかんを"
+	line "あつめないとな。"
 
-	para "去收服各種不同"
-	line "的寶可夢吧！"
+	para "いろんな ポケモンを"
+	line "つかまえて こい！"
 	done
 
 _OakRating05::
-	text "我看得出你很"
-	line "努力。"
+	text "がんばっているのが"
+	line "わかるぞ。"
 
-	para "你的圖鑑越來越"
-	line "有樣子了。"
+	para "ずかんが ずいぶん"
+	line "できあがって きたな。"
 	done
 
 _OakRating06::
-	text "寶可夢除了靠"
-	line "等級成長進化，"
+	text "レベルアップだけでなく"
+	line "しんかの いしを"
 
-	para "有些還得藉助"
-	line "進化石的力量。"
+	para "つかって しんかする"
+	line "ポケモンも いるぞ。"
 	done
 
 _OakRating07::
-	text "拿到釣竿了嗎？"
-	line "用釣魚也能遇到"
-	cont "不少寶可夢喔。"
+	text "つりざおは もったか？"
+	line "つりで みつかる"
+	cont "ポケモンも おおいぞ。"
 	done
 
 _OakRating08::
-	text "太棒了！你似乎"
-	line "很喜歡收集呢！"
+	text "すごいぞ！あつめるのが"
+	line "すき なんだな！"
 	done
 
 _OakRating09::
-	text "有些寶可夢只在"
-	line "特定的時段才會"
-	cont "出現喔。"
+	text "きまった じかんたいに"
+	line "しか でない ポケモンも"
+	cont "いるぞ。"
 	done
 
 _OakRating10::
-	text "圖鑑越來越豐富"
-	line "了，繼續加油！"
+	text "ずかんが じゅうじつ"
+	line "してきた。がんばれ！"
 	done
 
 _OakRating11::
-	text "真令人佩服。"
-	line "你不只收服，"
-	cont "還用心培育進化。"
+	text "かんしん したぞ。"
+	line "つかまえるだけでなく"
+	cont "しんかも させているな"
 	done
 
 _OakRating12::
-	text "見過鋼鐵先生"
-	line "了嗎？他特製的"
-	cont "球應該能幫上忙。"
+	text "ガンテツにはあったか？"
+	line "とくせい ボールが"
+	cont "やくだつ はずだ。"
 	done
 
 _OakRating13::
-	text "哇！你發現的"
-	line "寶可夢比上次的"
-	cont "研究還多呢。"
+	text "おお！ まえの"
+	line "けんきゅう より"
+	cont "おおく みつけたな！"
 	done
 
 _OakRating14::
-	text "有跟朋友交換"
-	line "寶可夢嗎？"
+	text "ともだちと こうかんは"
+	line "して いるか？"
 
-	para "只靠自己一個人"
-	line "是很難集齊的！"
+	para "ひとりでは ぜんぶ"
+	line "あつめにくい からな！"
 	done
 
 _OakRating15::
-	text "哇！突破200隻"
-	line "了！這份圖鑑"
-	cont "真是太精彩了！"
+	text "おお！ 200ひき とっぱ"
+	line "この ずかんは"
+	cont "すばらしい ぞ！"
 	done
 
 _OakRating16::
-	text "你找到了這麼多"
-	line "寶可夢！"
+	text "こんなに たくさん"
+	line "みつける とは！"
 
-	para "真是幫了我的"
-	line "研究大忙！"
+	para "けんきゅうの おおきな"
+	line "たすけに なるぞ！"
 	done
 
 _OakRating17::
-	text "太了不起了！"
-	line "你現在簡直能"
-	cont "當博士了！"
+	text "たいした ものだ！"
+	line "きみは もう はかせに"
+	cont "なれる レベルだ！"
 	done
 
 _OakRating18::
-	text "你的圖鑑太驚人"
-	line "了！已經夠格"
-	cont "當專家囉！"
+	text "すごい ずかんだ！"
+	line "もう プロの"
+	cont "けんきゅうしゃ だな！"
 	done
 
 _OakRating19::
-	text "喔喔！完美的"
-	line "寶可夢圖鑑！"
+	text "おおお！ かんぺきな"
+	line "ポケモン ずかんだ！"
 
-	para "這是我一直以來的"
-	line "夢想！恭喜你！"
+	para "わしの ゆめが かなった"
+	line "おめでとう！"
 	done
 
 _OakPCText4::
-	text "已中斷與大木"
-	line "博士電腦的連線。"
+	text "オーキドはかせの"
+	line "パソコンをきりました。"
 	done
 
 _TrainerRankingExplanationText:: ; unreferenced
-	text "三項主題的訓練家"
-	line "排行榜！"
+	text "3しゅるいの トレーナー"
+	line "ランキング！"
 
-	para "您剛傳送的紀錄"
-	line "或許能榜上有名喔"
+	para "いま おくった きろくが"
+	line "ランクイン するかも？"
 	cont "！"
 
 	para ""
 	done
 
 _TrainerRankingNoDataText:: ; unreferenced
-	text "目前沒有排行資料"
+	text "ランキング データが"
 	line "。"
 
-	para "請連線取得排行"
-	line "資料。"
+	para "つうしん して"
+	line "しゅとくしてください。"
 
 	para ""
 	done
 
 _MemoryGameYeahText::
-	text "，太棒了！"
+	text "、やったね！"
 	done
 
 _MemoryGameDarnText::
-	text "可惡……"
+	text "くそっ…"
 	done
 
 _StartMenuContestEndText::
-	text "要結束捕蟲大賽嗎"
+	text "むしとり たいかいを"
 	line "？"
 	done
 
 _ItemsTossOutHowManyText::
-	text "要丟棄幾個"
+	text "いくつ すてますか？"
 	line "@"
 	text_ram wStringBuffer2
 	text "？"
 	done
 
 _ItemsThrowAwayText::
-	text "要把@"
+	text "@"
 	text_decimal wItemQuantityChange, 1, 2
-	text "個"
+	text "こ"
 	line "@"
 	text_ram wStringBuffer2
-	text "丟掉嗎？"
+	text "すてますか？"
 	done
 
 _ItemsDiscardedText::
-	text "丟掉了"
+	text "を すてた。"
 	line "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 _ItemsTooImportantText::
-	text "這個很重要，"
-	line "不能丟掉！"
+	text "それはだいじなものだ。"
+	line "すてることはできない！"
 	prompt
 
 _ItemsOakWarningText::
-	text "大木：<PLAYER>！"
-	line "現在不是使用"
-	cont "那個的時候！"
+	text "オーキド「<PLAYER>！"
+	line "いまは そのときでは"
+	cont "ないぞ！"
 	done
 
 _PokemonSwapItemText::
-	text "從@"
+	text "@"
 	text_ram wMonOrItemNameBuffer
-	text "身上"
-	line "拿回了@"
+	text "から"
+	line "あずかった @"
 	text_ram wStringBuffer1
 	text "，"
 
-	para "改讓牠攜帶"
+	para "かわりに もたせた"
 	line "@"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _PokemonHoldItemText::
-	text "讓@"
+	text "@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "攜帶了@"
+	line "に もたせた @"
 	text_ram wStringBuffer2
 	text "。"
 	prompt
 
 _PokemonRemoveMailText::
-	text "請先把郵件"
-	line "拿下來。"
+	text "さきに メールを"
+	line "はずして ください。"
 	prompt
 
 _PokemonNotHoldingText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "沒有攜帶道具。"
+	line "は どうぐを"
 	prompt
 
 _ItemStorageFullText::
-	text "道具已經"
-	line "放不下了。"
+	text "これいじょう どうぐを"
+	line "もてません。"
 	prompt
 
 _PokemonTookItemText::
-	text "從@"
+	text "@"
 	text_ram wMonOrItemNameBuffer
-	text "身上"
-	line "拿回了@"
+	text "から"
+	line "あずかった @"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
@@ -1408,79 +1408,79 @@ _PokemonTookItemText::
 _PokemonAskSwapItemText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "已經攜帶著"
+	line "は すでに"
 
 	para "@"
 	text_ram wStringBuffer1
 	text "。"
-	line "要交換道具嗎？"
+	line "とりかえますか？"
 	done
 
 _ItemCantHeldText::
-	text "這個道具"
-	line "不能攜帶。"
+	text "この どうぐは"
+	line "もたせられません。"
 	prompt
 
 _MailLoseMessageText::
-	text "郵件的內容將會"
-	line "消失，可以嗎？"
+	text "メールの なかみが"
+	line "きえます。いいですか？"
 	done
 
 _MailDetachedText::
-	text "從@"
+	text "@"
 	text_ram wStringBuffer1
-	text "身上"
-	line "取下了郵件。"
+	text "から"
+	line "メールを はずした。"
 	prompt
 
 _MailNoSpaceText::
-	text "沒有空間可以收起"
-	line "取下的郵件。"
+	text "はずした メールを"
+	line "しまうスペースがない。"
 	prompt
 
 _MailAskSendToPCText::
-	text "要將取下的郵件"
-	line "傳送到電腦嗎？"
+	text "はずした メールを"
+	line "パソコンに おくる？"
 	done
 
 _MailboxFullText::
-	text "電腦的信箱已經"
-	line "滿了。"
+	text "パソコンの メール"
+	line "ボックスがいっぱいだ。"
 	prompt
 
 _MailSentToPCText::
-	text "已將郵件傳送到"
-	line "電腦了。"
+	text "メールを パソコンに"
+	line "おくりました。"
 	prompt
 
 _PokemonNotEnoughHPText::
-	text "HP不足！"
+	text "HPが たりない！"
 	prompt
 
 _MayRegisterItemText::
-	text "背包裡的道具"
-	line "可以登錄到"
+	text "リュックの どうぐは"
+	line "SELECTボタンに"
 
-	para "ＳＥＬＥＣＴ鍵上"
-	line "使用。"
+	para "とうろく して"
+	line "つかえるぞ！"
 	done
 
 _OakText1::
-	text "你好！讓你久等了！"
+	text "やあ！ またせたな！"
 
-	para "歡迎來到寶可夢的"
-	line "世界！"
+	para "ポケモンの せかいへ"
+	line "ようこそ！"
 
-	para "我叫大木。"
+	para "わしの なまえは"
 
-	para "大家都叫我寶可夢"
-	line "博士。"
+	para "オーキド。みんなからは"
+	line "ポケモンはかせ と"
 	prompt
 
 _OakText2::
-	text "這個世界住著"
-	line "被稱為寶可夢的"
-	para "生物。@"
+	text "この せかいには"
+	line "ポケモンと よばれる"
+	para "いきものが いる！@"
 	text_end
 
 _OakText3::
@@ -1490,22 +1490,22 @@ _OakText3::
 	text_end ; unreferenced
 
 _OakText4::
-	text "人和寶可夢會互相"
-	line "幫助，一起生活。"
+	text "ひとと ポケモンは"
+	line "たすけあって くらす。"
 
-	para "有人喜歡和寶可夢"
-	line "玩耍，也有人會"
-	para "一起對戰。"
+	para "あそぶ ものも いれば"
+	line "しょうぶを するものも"
+	para "いる。"
 	prompt
 
 _OakText5::
-	text "不過，關於寶可夢"
-	line "我們還有很多"
-	para "不了解的事。"
+	text "じゃが ポケモンに"
+	line "ついては まだまだ"
+	para "わからない ことが"
 
-	para "還有許多謎團等著"
-	line "被解開。"
+	para "たくさん あるのじゃ。"
+	line "なぞが いっぱいだ。"
 
-	para "所以我每天都在"
-	line "研究寶可夢。"
+	para "だから わしは まいにち"
+	line "けんきゅう しておる。"
 	prompt

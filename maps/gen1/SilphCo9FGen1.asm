@@ -142,79 +142,79 @@ SilphCo9FG1Door4Script:
 
 
 TrainerSilphCo9FG1ASeenText:
-	text "你的寶可夢"
-	line "好像很喜歡你"
-	cont "呢，小鬼！"
+	text "きみのポケモン"
+	line "なついているな"
+	cont "ボウズ！"
 	done
 
 TrainerSilphCo9FG1ABeatenText:
-	text "嘎啊！"
+	text "ガアッ！"
 	done
 
 TrainerSilphCo9FG1AAfterText:
-	text "要是我也從你"
-	line "這個年紀就開始"
-	cont "當訓練家……"
+	text "おれもきみくらいの"
+	line "ころからトレーナーに"
+	cont "なっていれば……"
 	done
 
 TrainerSilphCo9FG1BSeenText:
-	text "你的寶可夢"
-	line "有弱點！"
-	cont "我會狠狠"
-	cont "攻擊那裡！"
+	text "おまえのポケモン"
+	line "弱点があるぞ！"
+	cont "そこを徹底的に"
+	cont "ついてやる！"
 	done
 
 TrainerSilphCo9FG1BBeatenText:
-	text "你把我"
-	line "打垮了！"
+	text "やられ"
+	line "ちまった！"
 	done
 
 TrainerSilphCo9FG1BAfterText:
-	text "攻擊弱點"
-	line "真的有用！"
-	cont "想想屬性吧！"
+	text "弱点をつくのは"
+	line "大事だぞ！"
+	cont "タイプを考えろよ！"
 	done
 
 TrainerSilphCo9FG1CSeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "おれはロケット"
+	line "4兄弟のひとりだ！"
 	done
 
 TrainerSilphCo9FG1CBeatenText:
-	text "哇！"
-	line "兄弟們，我輸了！"
+	text "うわっ！"
+	line "兄弟よ 負けたぞ！"
 	done
 
 TrainerSilphCo9FG1CAfterText:
-	text "我的兄弟們"
-	line "會替我報仇！"
+	text "兄弟たちが"
+	line "仇をとってくれるぞ！"
 	done
 
 SilphCo9FG1NurseTiredText:
-	text "你看起來"
-	line "好累喔！"
-	cont "稍微小睡"
-	cont "一下吧！"
+	text "なんだか"
+	line "疲れてるみたいね！"
+	cont "すこしお昼寝"
+	cont "していくといいわ！"
 	done
 
 SilphCo9FG1NurseDontGiveUpText:
-	text "不要放棄喔！"
+	text "あきらめないでね！"
 	done
 
 SilphCo9FG1NurseThanksText:
-	text "真的"
-	line "太謝謝你了！"
+	text "本当に"
+	line "ありがとう！"
 	done
 
 SilphCo9FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "ドアが開いた！"
 	done
 
 SilphCo9FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "くそっ！"
+	line "カードキーが必要だ！"
 	done
 SilphCo9FGen1_MapEvents:
 	db 0, 0 ; filler

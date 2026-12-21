@@ -40,67 +40,67 @@ CinnabarIslandBlueTeleport:
 	step_end
 
 CinnabarIslandBlueText:
-	text "你是誰？"
+	text "なんだ おまえは？"
 
-	para "嗯，一看就知道"
-	line "你是個訓練家……"
+	para "ふん 見ればわかる"
+	line "トレーナーだな……"
 
-	para "我叫青綠。"
+	para "おれはグリーンだ。"
 
-	para "雖然時間很短，"
-	line "但我曾經是冠軍……"
+	para "ほんの少しだが"
+	line "チャンピオンだった…"
 
-	para "都是那個多管閒事的"
-	line "赤紅害的……"
+	para "おせっかいなレッドに"
+	line "邪魔されたがな……"
 
-	para "總之，你找我幹嘛？"
-	line "你想挑戰我嗎？"
+	para "それで なんの用だ？"
+	line "戦いたいのか？"
 
-	para "……真不想承認，"
-	line "但我現在沒興致打。"
+	para "……認めたくないが"
+	line "いまはそんな気分じゃ"
 
-	para "你好好看看四周吧…"
+	para "まわりを見てみろ……"
 
-	para "火山一噴發，"
-	line "整座城鎮就這樣"
-	cont "消失了。"
+	para "火山が噴火して"
+	line "街がひとつ丸ごと"
+	cont "消えてしまった。"
 
-	para "我們平常在寶可夢"
-	line "對戰中輸贏，"
+	para "ポケモン勝負で"
+	line "勝った負けたと言っても"
 
-	para "只要大自然一發怒，"
-	line "轉眼就會失去一切。"
+	para "自然が怒れば"
+	line "一瞬で全部消える。"
 
 	para "……"
 
-	para "就是這麼回事……"
+	para "そういうことだ……"
 
-	para "不過，我終究還是個"
-	line "訓練家。"
+	para "でも おれだって"
+	line "トレーナーの端くれ。"
 
-	para "看到強大的對手，"
-	line "還是會想對戰啊。"
+	para "強い相手を見れば"
+	line "戦いたくもなる。"
 
-	para "如果你想跟我對戰，"
-	line "就來常磐道館吧。"
+	para "勝負したいなら"
+	line "トキワのジムに来い。"
 
-	para "到時候我再奉陪。"
+	para "そのとき相手するぜ。"
 	done
 
 CinnabarIslandGymSignText:
-	text "這裡貼著一張公告…"
+	text "はり紙がある……"
 
-	para "紅蓮道館已經搬遷到"
-	line "雙子島去了。"
+	para "グレンジムは"
+	line "フタゴ島へ移転した。"
 
-	para "夏伯 留"
+	para "カツラより"
 	done
 
 CinnabarIslandSignText:
-	text "紅蓮島"
+	text "グレン島"
 
-	para "燃燒熱情的"
-	line "火焰之島"
+	para "燃え上がる情熱の"
+	line "炎の島"
 	done
 
 CinnabarIsland_MapEvents:

@@ -1,10 +1,10 @@
-	db "小熊@" ; species name
+	db "こぐま@" ; species name
 	dw 6, 88 ; height (dm), weight (hg)
 
-	db   "總是不停地舔著"
-	next "香甜的蜂蜜。"
-	next "因為手掌上早已經"
+	db   "いつも甘い蜜を"
+	next "なめ続けている。"
+	next "手のひらに蜜が"
 
-	page "浸透了大量的蜂蜜，"
-	next "就連舔自己的手掌"
-	next "也覺得甜滋滋的。@"
+	page "たっぷり染み込んで"
+	next "いるので、手をなめて"
+	next "も甘いのである。@"

@@ -56,84 +56,84 @@ ItemFinderHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakItemfinderAdventureText:
-	text "啊，你正和寶可夢"
-	line "一起冒險嗎？"
+	text "おお ポケモンと"
+	line "冒険中なのかい？"
 
-	para "說到冒險，怎麼能"
-	line "少了尋寶呢？"
+	para "冒険といったら"
+	line "宝探しは欠かせないよ"
 
-	para "你說對吧？"
+	para "そう思うだろ？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "很好！你很懂"
-	line "冒險的真諦呢。"
+	text "よし！冒険の"
+	line "醍醐味を知ってるな。"
 
-	para "我喜歡！這個"
-	line "就送給你吧。"
+	para "気に入った！これを"
+	line "きみにあげよう。"
 	done
 
 ItemfinderExplanationText:
-	text "這世界上有許多"
-	line "肉眼看不見的道具"
-	cont "掉在地上。"
+	text "世の中には目に見えん"
+	line "道具がたくさん"
+	cont "地面に落ちている。"
 
-	para "用探寶器就能檢查"
-	line "你附近的地面上"
-	cont "有沒有道具。"
+	para "ダウジングマシンなら"
+	line "近くの地面に道具が"
+	cont "あるか調べられるぞ。"
 
-	para "不過它不會標出"
-	line "確切的位置，"
-	cont "得靠你自己找喔。"
+	para "ただ正確な場所まで"
+	line "教えてはくれないから"
+	cont "自分で探してね。"
 
-	para "對了，聽說緣朱市"
-	line "的燒焦塔裡也藏著"
-	cont "不少道具呢。"
+	para "そうそう エンジュの"
+	line "焼けた塔にも道具が"
+	cont "あるらしいよ。"
 	done
 
 EcruteakItemfinderToEachHisOwnText:
-	text "喔……人各有志，"
-	line "那也沒辦法呢……"
+	text "ふむ……人それぞれ"
+	line "しかたないね……"
 	done
 
 EcruteakHistoryBookText:
-	text "「緣朱市的歷史」"
+	text "「エンジュの歴史」"
 
-	para "要讀讀看嗎？"
+	para "読んでみるかい？"
 	done
 
 EcruteakTwoTowersText:
-	text "從前，緣朱市裡"
-	line "有兩座高塔。"
+	text "昔 エンジュには"
+	line "2つの塔があった。"
 
-	para "兩座塔各自棲息著"
-	line "強大的飛行寶可夢。"
+	para "それぞれの塔に強い"
+	line "とりポケモンがいた。"
 
-	para "然而其中一座塔"
-	line "卻被大火燒毀了。"
+	para "だが片方の塔が"
+	line "火事で焼けてしまった"
 
-	para "從那之後，那兩隻"
-	line "寶可夢就再也沒有"
-	cont "出現過了……"
+	para "それ以来 2匹の"
+	line "ポケモンは姿を"
+	cont "見せなくなった……"
 
-	para "要繼續讀下去嗎？"
+	para "続きを読むかい？"
 	done
 
 EcruteakThreeMonText:
-	text "緣朱市還曾有三隻"
-	line "在鎮上奔馳的"
-	cont "寶可夢。"
+	text "エンジュには街を"
+	line "かけめぐる3匹の"
+	cont "ポケモンもいた。"
 
-	para "傳說牠們分別誕生"
-	line "自水、雷電與火焰。"
+	para "水と雷と炎から"
+	line "生まれたと伝わる。"
 
-	para "但牠們無法控制"
-	line "體內過於強大的"
-	cont "力量。"
+	para "だが強すぎる力を"
+	line "おさえきれず"
+	cont "苦しんでいた。"
 
-	para "於是三隻寶可夢"
-	line "便如疾風般奔向"
-	cont "遠方的草原了。"
+	para "そして3匹は"
+	line "風のように遠くの"
+	cont "草原へ走り去った。"
 	done
 
 EcruteakItemfinderHouse_MapEvents:

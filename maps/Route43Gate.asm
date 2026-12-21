@@ -193,51 +193,51 @@ Rocket2Script_LetsYouPassNorth:
 	step_end
 
 RocketText_TollFee:
-	text "給我站住，"
-	line "小鬼！"
+	text "止まれ、"
+	line "小僧！"
 
-	para "通過這裡的過路費"
-	line "是¥{d:ROUTE43GATE_TOLL}喔。"
+	para "ここを通るなら"
+	line "¥{d:ROUTE43GATE_TOLL}だぜ。"
 	done
 
 RocketText_ThankYou:
-	text "多謝惠顧啦！"
+	text "まいどあり！"
 	done
 
 RocketText_AllYouGot:
-	text "那就把你身上有的"
-	line "錢全交出來吧。"
+	text "なら持ってる金を"
+	line "全部よこしな。"
 	done
 
 RocketText_MakingABundle:
-	text "嘿嘿嘿，真是"
-	line "賺翻了啊。"
+	text "へへへ、"
+	line "大儲けだぜ。"
 
-	para "大家都想跑去"
-	line "憤怒之湖看看發生"
-	cont "了什麼事呢。"
+	para "みんな怒りの湖を"
+	line "見に行こうと"
+	cont "してるからな。"
 	done
 
 OfficerText_FoundTM:
-	text "我被那群穿黑衣的"
-	line "傢伙趕出了崗位。"
+	text "黒服の連中に"
+	line "追い出されたんだ。"
 
-	para "這是他們留下來的"
-	line "東西。"
+	para "これは連中が"
+	line "残していった物だ。"
 
-	para "我拿著總覺得毛毛"
-	line "的，你能幫我把它"
-	cont "帶走嗎？"
+	para "気味が悪いから"
+	line "持っていって"
+	cont "くれないかい？"
 	done
 
 Text_ReceivedTM30: ; unreferenced
-	text "<PLAYER>獲得了"
-	line "招式學習器３０！"
+	text "<PLAYER>は"
+	line "わざマシン30入手！"
 	done
 
 OfficerText_AvoidGrass:
-	text "走這個通道就可以"
-	line "避開草叢喔。"
+	text "この道なら草むらを"
+	line "避けられるぞ。"
 	done
 
 Route43Gate_MapEvents:

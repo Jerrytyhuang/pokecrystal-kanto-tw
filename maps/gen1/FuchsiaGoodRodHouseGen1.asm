@@ -37,29 +37,29 @@ FuchsiaGoodRodG1FishingGuruScript:
 
 
 FuchsiaGoodRodG1AskText:
-	text "我是釣魚大師的"
-	line "哥哥！"
-	para "我超～愛"
-	line "釣魚的！"
-	para "你喜歡釣魚嗎？"
+	text "わしは釣り名人の"
+	line "兄なんじゃ！"
+	para "釣りがもう大〜好き"
+	line "でのう！"
+	para "きみは釣り好きかい？"
 	done
 
 FuchsiaGoodRodG1YesText:
-	text "太棒了！我喜歡"
-	line "你的作風！"
-	para "拿去釣魚吧，"
-	line "年輕人！"
+	text "よしよし！気が合い"
+	line "そうじゃのう！"
+	para "これを持っていけ、"
+	line "若者よ！"
 	done
 
 FuchsiaGoodRodG1NoText:
-	text "唉……"
-	line "真是太令人"
-	cont "失望了……"
+	text "おお……"
+	line "それはちょっと"
+	cont "がっかりじゃのう……"
 	done
 
 FuchsiaGoodRodG1AfterText:
-	text "你好啊，<PLAYER>！"
-	para "魚兒上鉤了嗎？"
+	text "やあ、<PLAYER>！"
+	para "釣れとるかい？"
 	done
 FuchsiaGoodRodHouseGen1_MapEvents:
 	db 0, 0 ; filler

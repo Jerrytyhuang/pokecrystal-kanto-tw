@@ -1,10 +1,10 @@
-	db "鉤爪@" ; species name
+	db "かぎづめ@" ; species name
 	dw 9, 280 ; height (dm), weight (hg)
 
-	db   "這隻性格狡猾的"
-	next "寶可夢會藏身在"
-	next "黑暗的掩護之下，"
+	db   "闇に身を潜める"
+	next "ずる賢いポケモン。"
+	next "物陰でじっと待ち、"
 
-	page "靜靜地潛伏等待，"
-	next "伺機向經過的獵物"
-	next "發動突襲。@"
+	page "通りかかった獲物に"
+	next "突然襲いかかって"
+	next "仕留めるのである。@"

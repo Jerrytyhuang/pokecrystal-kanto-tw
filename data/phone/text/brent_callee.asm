@@ -1,74 +1,74 @@
 BrentAnswerPhoneText:
-	text "喂？我是@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAYER>。"
-	line "有什麼事嗎？"
+	para "ああ、<PLAYER>か。"
+	line "なにかようかい？"
 	done
 
 BrentAnswerPhoneDayText:
-	text "喂？我是@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAYER>。"
-	line "有什麼事嗎？"
+	para "ああ、<PLAYER>か。"
+	line "なにかようかい？"
 	done
 
 BrentAnswerPhoneNiteText:
-	text "喂？我是@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAYER>。"
-	line "有什麼事嗎？"
+	para "ああ、<PLAYER>か。"
+	line "なにかようかい？"
 	done
 
 BrentGreetText:
-	text "嗨，<PLAYER>，最"
-	line "近好嗎？"
+	text "やあ、<PLAYER>"
+	line "げんきかい？"
 
-	para "嘿！是我，"
+	para "おれだよ、"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦。"
+	text "だよ。"
 	done
 
 BrentGreetDayText:
-	text "嗨，<PLAYER>，最"
-	line "近好嗎？"
+	text "やあ、<PLAYER>"
+	line "げんきかい？"
 
-	para "嘿！是我，"
+	para "おれだよ、"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦。"
+	text "だよ。"
 	done
 
 BrentGreetNiteText:
-	text "嗨，<PLAYER>，最"
-	line "近好嗎？"
+	text "やあ、<PLAYER>"
+	line "げんきかい？"
 
-	para "嘿！是我，"
+	para "おれだよ、"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦。"
+	text "だよ。"
 	done
 
 BrentGenericText:
-	text "對了，前幾天我看"
-	line "到你從寶可夢中心"
-	cont "走出來。"
+	text "そういえばせんじつ"
+	line "ポケモンセンターから"
+	cont "でてきたのみたぞ。"
 
-	para "你很常幫寶可夢治"
-	line "療對吧？真令人佩"
-	cont "服。"
+	para "よくかいふくさせて"
+	line "いるんだな。かんしん"
+	cont "するよ。"
 
-	para "哼，我的@"
+	para "ふふん、おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "超耐打，根本不用"
+	line "タフだからほとんど"
 
-	para "常跑寶可夢中心呢"
-	line "。嘿嘿！"
+	para "センターにいかない"
+	line "んだぜ。へへっ！"
 	done

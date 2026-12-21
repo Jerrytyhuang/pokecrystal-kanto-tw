@@ -108,32 +108,32 @@ RuinsOfAlphAerodactylChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphAerodactylChamberWallPatternLeftText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "かべに不思議な模様が"
+	line "浮かび上がった……"
 	done
 
 RuinsOfAlphAerodactylChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "アンノーン文字だ！"
 	done
 
 RuinsOfAlphAerodactylChamberWallPatternRightText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "かべに不思議な模様が"
+	line "浮かび上がった……"
 	done
 
 RuinsOfAlphAerodactylChamberWallHoleText:
-	text "牆上有個大洞！"
+	text "かべに大きな穴がある"
 	done
 
 RuinsOfAlphAerodactylChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "古代のポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphAerodactylChamberDescriptionText:
-	text "這隻飛行寶可夢會"
-	line "用鋸齒般的利牙"
-	cont "襲擊獵物。"
+	text "ノコギリのような牙で"
+	line "えものを襲う"
+	cont "古代のとりポケモン。"
 	done
 
 RuinsOfAlphAerodactylChamber_MapEvents:

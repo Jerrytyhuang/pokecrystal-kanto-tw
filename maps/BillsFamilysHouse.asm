@@ -107,101 +107,101 @@ BillsHouseRadio:
 	jumpstd Radio2Script
 
 BillTakeThisEeveeText:
-	text "正輝：嗨，<PLAYER>"
-	line "！幫我個忙，收下這"
-	cont "隻伊布吧。"
-	para "這是我調整時空膠囊"
-	line "時跑過來的。"
-	para "總得有人好好照顧牠"
-	line "，但我不太喜歡出門"
+	text "マサキ:やあ <PLAYER>"
+	line "このイーブイを"
+	cont "もらってくれないか。"
+	para "タイムカプセルを"
+	line "調整してたら来たんだ"
+	para "誰かが面倒をみないと"
+	line "でも外に出るのは苦手"
 	cont "。"
-	para "可以拜託你陪牠一起"
-	line "冒險嗎，<PLAYER>？"
+	para "いっしょに冒険して"
+	line "くれないか <PLAYER>？"
 	done
 
 BillImCountingOnYouText:
-	text "正輝：我就知道你一"
-	line "定會答應！"
-	para "太棒了！果然沒看錯"
-	line "人！"
-	para "那就拜託你了，要好"
-	line "好照顧牠喔！"
+	text "マサキ:引き受けて"
+	line "くれると思ったよ！"
+	para "やったね！やっぱり"
+	line "きみでよかったよ！"
+	para "それじゃあよろしく！"
+	line "大切にしてやってな！"
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER>收下了伊布"
+	text "<PLAYER>はイーブイ"
 	line "！"
 	done
 
 BillEeveeMayEvolveText:
-	text "正輝：空木博士說，"
-	line "伊布好像還存在著未"
-	cont "知的新進化方式呢。"
+	text "マサキ:ウツギ博士が"
+	line "イーブイには新しい"
+	cont "進化があると言ってた"
 	done
 
 BillPartyFullText:
-	text "喔，等一下。你身上"
-	line "已經帶不下更多寶可"
-	cont "夢了。"
+	text "あっ 待ってくれ。"
+	line "手持ちのポケモンが"
+	cont "いっぱいみたいだぞ。"
 	done
 
 BillNoEeveeText:
-	text "唔……這下該怎麼辦呢"
+	text "うーん……困ったな"
 	line "……"
 	done
 
 BillPopWontWorkText:
-	text "正輝：我爸真是的，"
-	line "成天不工作只知道到"
-	cont "處混，真讓我頭大……"
+	text "マサキ:うちの親父"
+	line "働かないで遊んで"
+	cont "ばかりで困るよ……"
 	done
 
 BillsMomText_BeforeEcruteak:
-	text "喔，你在收集寶可夢"
-	line "嗎？我兒子正輝可是"
-	cont "這方面的專家喔。"
-	para "他剛剛被叫去圓朱市"
-	line "的寶可夢中心了。"
-	para "至於我老公，沒人叫"
-	line "他就自己跑去遊戲城"
-	cont "玩了……"
+	text "あら ポケモン集め？"
+	line "息子のマサキなら"
+	cont "その専門家なのよ。"
+	para "さっきエンジュシティ"
+	line "のセンターに呼ばれた"
+	para "主人はだれにも呼ばれ"
+	line "ないのにゲームコーナ"
+	cont "ーへ行ったわ……"
 	done
 
 BillsMomText_AfterEcruteak:
-	text "我老公以前曾被稱為"
-	line "「寶可夢狂熱者」。正"
-	cont "輝大概就是遺傳到他"
-	cont "爸爸吧。"
+	text "主人は昔ポケモン"
+	line "マニアと呼ばれてたの"
+	cont "マサキはお父さんに"
+	cont "似たのね。"
 	done
 
 BillsYoungerSisterUsefulNumberText:
-	text "你是訓練家嗎？"
-	para "我這裡有一個很好用"
-	line "的電話號碼要給你喔"
+	text "きみトレーナー？"
+	para "それなら便利な"
+	line "電話番号をあげるよ！"
 	cont "。"
 	done
 
 RecordedBillsNumberText:
-	text "<PLAYER>登錄了正輝"
-	line "的電話號碼！"
+	text "<PLAYER>はマサキ"
+	line "の番号をとうろく！"
 	done
 
 BillsYoungerSisterRefusedNumberText:
-	text "我哥哥可是開發出寶"
-	line "可夢電腦寄放系統的"
-	cont "人耶，我本來想把正"
-	cont "輝的號碼給你的……"
+	text "兄はポケモンの"
+	line "パソコンシステムを"
+	cont "作ったの。番号を"
+	cont "教えたかったのに……"
 	done
 
 BillsYoungerSisterPhoneFullText:
-	text "你的電話簿已經登錄"
-	line "滿了。"
+	text "でんわちょうが"
+	line "いっぱいだよ。"
 	done
 
 BillsYoungerSisterStorageSystemText:
-	text "我哥哥正輝開發了寶"
-	line "可夢的電腦寄放系統"
-	cont "喔！"
+	text "兄のマサキは"
+	line "パソコンのあずかり"
+	cont "システムを作ったよ！"
 	done
 
 BillsFamilysHouse_MapEvents:

@@ -27,19 +27,19 @@ Route30BerryHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 Route30BerrySpeechHouseMonEatBerriesText:
-	text "你知道嗎，"
-	line "寶可夢會吃樹果喔。"
-	para "我的寶可夢"
-	line "吃了樹果之後"
-	cont "變得更健康了。"
-	para "來，分你一個！"
+	text "しってるかい？"
+	line "ポケモンはきのみを"
+	para "たべるんだよ。"
+	line "ボクのポケモンも"
+	cont "きのみをたべて"
+	para "げんきになったんだ。"
 	done
 
 Route30BerrySpeechHouseCheckTreesText:
-	text "去樹上找找"
-	line "樹果吧。"
-	cont "它們會直接"
-	cont "掉下來喔。"
+	text "はい、きみにも1こ！"
+	line "きのみを木から"
+	cont "さがしてみるといいよ。"
+	cont "ぽろっとおちてくるよ。"
 	done
 
 Route30BerryHouse_MapEvents:

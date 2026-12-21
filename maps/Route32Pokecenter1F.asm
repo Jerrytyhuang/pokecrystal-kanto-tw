@@ -44,44 +44,44 @@ Route32Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route32Pokecenter1FCooltrainerFText
 
 Route32Pokecenter1FFishingGuruText_Question:
-	text "這裡是很棒的"
-	line "釣魚地點。"
-	para "你看到有人在"
-	line "釣魚了吧？你呢？"
-	para "要不要我送你"
-	line "一根釣竿？"
+	text "ここはいい"
+	line "つりスポットだぞ。"
+	para "つってるひとを"
+	line "みただろ？きみは？"
+	para "つりざおを"
+	line "やろうか？"
 	done
 
 Route32Pokecenter1FFishingGuruText_Yes:
-	text "嘿嘿，"
-	line "真高興聽你這麼說。"
-	para "現在你也是"
-	line "釣魚人了！"
+	text "へへっ、"
+	line "きいてうれしいぜ。"
+	para "これできみも"
+	line "つりびとだ！"
 	done
 
 Route32Pokecenter1FFishingGuruText_GiveOldRod:
-	text "釣魚真棒！"
-	para "只要有水，"
-	line "不管是海還是"
-	cont "小河，都試著"
-	cont "用釣竿釣釣看吧。"
+	text "つりは最高だ！"
+	para "みずさえあれば"
+	line "うみでも"
+	cont "かわでもさおを"
+	cont "だしてみよう。"
 	done
 
 Route32Pokecenter1FFishingGuruText_No:
-	text "喔。"
-	line "真讓人失望……"
+	text "おお。"
+	line "ざんねんだ……"
 	done
 
 Route32Pokecenter1FFishingGuruText_After:
-	text "喲，小鬼。"
-	line "魚上鉤了嗎？"
+	text "よお、こぞう。"
+	line "つれてるかい？"
 	done
 
 Route32Pokecenter1FCooltrainerFText:
-	text "我該讓寶可夢"
-	line "攜帶什麼好呢？"
-	para "也許是能提升"
-	line "攻擊力的道具……"
+	text "ポケモンになにを"
+	line "もたせようかな？"
+	para "こうげきりょくが"
+	line "あがるどうぐがいいな。"
 	done
 
 Route32Pokecenter1F_MapEvents:

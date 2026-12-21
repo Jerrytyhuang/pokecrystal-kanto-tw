@@ -45,33 +45,33 @@ MrPsychicText1:
 
 	para "……"
 
-	para "……我明白了！"
+	para "……わかったぞ！"
 
-	para "你想要的是這個吧！"
+	para "きみが欲しいのはこれだ"
 	done
 
 MrPsychicYellowText1:
-	text "……等等！"
-	line "什麼都別說！"
+	text "……待て！"
+	line "何も言うな！"
 
-	para "你想要的"
-	line "就是這個吧！"
+	para "きみが欲しいのは"
+	line "これだろう！"
 	done
 
 MrPsychicYellowText2:
-	text "招式學習器２９"
-	line "是精神強念！"
+	text "わざマシン29は"
+	line "サイコキネシス！"
 
-	para "它可以降低"
-	line "對手的特殊能力。"
+	para "相手の特殊能力を"
+	line "下げることもある。"
 	done
 
 MrPsychicText2:
-	text "招式學習器２９"
-	line "是精神強念！"
+	text "わざマシン29は"
+	line "サイコキネシス！"
 
-	para "它可以降低"
-	line "對手的特防喔。"
+	para "相手の特防を"
+	line "下げることもあるぞ。"
 	done
 
 MrPsychicsHouse_MapEvents:

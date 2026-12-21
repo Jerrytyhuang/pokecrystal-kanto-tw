@@ -89,147 +89,147 @@ EcruteakCityHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_ECRUTEAK_CITY_HIDDEN_HYPER_POTION
 
 UnusedMissingDaughterText: ; unreferenced
-	text "怎麼辦、怎麼辦……"
+	text "どうしよう、どうしよう"
 
-	para "我女兒不見了。"
+	para "むすめがいなくなった。"
 
-	para "不會吧……她應該"
-	line "沒有跑去燒焦塔吧？"
+	para "まさか… やけたとうへ"
+	line "いって ないよな？"
 
-	para "我明明告誡過她"
-	line "不要靠近那裡……"
+	para "あそこにはちかづくなと"
+	line "いって おいたのに…"
 
-	para "聽說有人在那裡"
-	line "失蹤了啊……"
+	para "ひとが きえたって"
+	line "うわさが あるんだ…"
 
-	para "這可怎麼辦才好？"
+	para "どうすれば いいんだ？"
 	done
 
 EcruteakCityGramps1Text:
-	text "緣朱市從前有"
-	line "兩座高塔："
+	text "エンジュには むかし"
+	line "ふたつのとうがあった："
 
-	para "東邊和西邊"
-	line "各有一座。"
+	para "ひがしと にしに"
+	line "1ぽんずつ たってた。"
 	done
 
 EcruteakCityGramps2Text:
-	text "啊，小朋友。"
-	line "你有學會像舞妓"
-	cont "那樣跳舞了嗎？"
+	text "おや、ぼうや。"
+	line "まいこさんの まねして"
+	cont "おどれる ように？"
 
-	para "聽說如果去她們的"
-	line "歌舞場，有個怪老頭"
+	para "おどりばへ いくと"
+	line "へんな おじいさんが"
 
-	para "會送你很不錯的"
-	line "東西喔。"
+	para "いいものを くれるって"
+	line "うわさ だよ。"
 	done
 
 EcruteakCityLass1Text:
-	text "我正要去歌舞場"
-	line "練習呢。要不要"
-	cont "一起來？"
+	text "これから おどりばで"
+	line "れんしゅう なの。"
+	cont "いっしょに くる？"
 	done
 
 EcruteakCityLass2Text:
-	text "以前在這裡的"
-	line "那座塔啊……"
+	text "むかし ここに あった"
+	line "とうの ことだけど…"
 
-	para "我奶奶說它以前"
-	line "比現在還要高很多。"
+	para "おばあちゃんのはなしで"
+	line "もっとたかかったそうよ"
 	done
 
 EcruteakCityLass2Text_ReleasedBeasts:
-	text "有三隻巨大的"
-	line "寶可夢分別朝不同"
-	cont "方向跑走了。"
+	text "3びきの おおきな"
+	line "ポケモンが べつべつの"
+	cont "ほうこうへはしったぞ。"
 
-	para "牠們到底是什麼呢？"
+	para "なにもの だったんだ？"
 	done
 
 EcruteakCityFisherText:
-	text "我聽說了關於"
-	line "淺黃燈塔的傳聞。"
+	text "アサギの とうだいの"
+	line "うわさを きいたよ。"
 
-	para "負責照明的那隻"
-	line "寶可夢好像生病了，"
-	cont "聽起來情況不妙呢。"
+	para "あかりを てらす"
+	line "ポケモンが びょうきで"
+	cont "たいへん らしいな。"
 	done
 
 EcruteakCityFisherText_JasmineReturned:
-	text "淺黃燈塔的寶可夢"
-	line "已經康復了。"
+	text "アサギの とうだいの"
+	line "ポケモンがなおったぞ。"
 
-	para "船隻又可以安心地"
-	line "在夜晚出海囉。"
+	para "また ふねが あんしんし"
+	line "て よるも すすめるな。"
 	done
 
 EcruteakCityYoungsterText:
-	text "聽說憤怒之湖有"
-	line "寶可夢在大鬧。"
+	text "いかりのみずうみで"
+	line "ポケモンがあばれてる。"
 
-	para "真想去親眼看看呢。"
+	para "みて みたいなあ。"
 	done
 
 EcruteakCityGramps3Text:
-	text "在遙遠的過去……"
+	text "とおい むかし…"
 
-	para "這座塔遭遇了一場"
-	line "大火，有三隻無名的"
+	para "この とうが かじで"
+	line "もえて、なもない 3びき"
 
-	para "寶可夢不幸喪生。"
+	para "のポケモンが 死んだ。"
 
-	para "後來，一隻彩虹色"
-	line "的寶可夢從天而降，"
+	para "そこへ にじいろの"
+	line "ポケモンが おりてきて"
 
-	para "讓牠們復活了……"
+	para "いきかえらせた…"
 
-	para "這是緣朱道館歷代"
-	line "館主流傳下來的"
-	cont "傳說。"
+	para "エンジュジムの"
+	line "リーダーに つたわる"
+	cont "でんせつ だ。"
 
-	para "我嗎？"
+	para "わしか？"
 
-	para "我以前也是個"
-	line "訓練家喔。呵呵呵！"
+	para "わしも むかしは"
+	line "トレーナーじゃ。ホホホ"
 	done
 
 EcruteakCitySignText:
-	text "緣朱市"
-	line "歷史悠久的古都"
+	text "エンジュシティ"
+	line "れきしの ある まち"
 
-	para "過去與現在交會"
-	line "之城"
+	para "かこと いまが"
+	line "であう まち"
 	done
 
 TinTowerSignText:
-	text "鈴鐺塔"
+	text "スズのとう"
 
-	para "據說有傳說中的"
-	line "寶可夢棲息於此。"
+	para "でんせつの ポケモンが"
+	line "すむと いわれる。"
 	done
 
 EcruteakGymSignText:
-	text "緣朱市"
-	line "寶可夢道館"
-	cont "館主：松葉"
+	text "エンジュシティ"
+	line "ポケモンジム"
+	cont "リーダー：マツバ"
 
-	para "能看見未來的"
-	line "千里眼修行者"
+	para "せんりがんを もつ"
+	line "しゅぎょうそう"
 	done
 
 EcruteakDanceTheaterSignText:
-	text "緣朱歌舞場"
+	text "エンジュ おどりば"
 	done
 
 BurnedTowerSignText:
-	text "燒焦塔"
+	text "やけたとう"
 
-	para "因為一場神秘的"
-	line "大火而燒毀。"
+	para "なぞの かじで"
+	line "やけて しまった。"
 
-	para "內部相當危險，"
-	line "請勿隨意靠近。"
+	para "あぶない ので"
+	line "なかへ はいらないで。"
 	done
 
 EcruteakCity_MapEvents:

@@ -68,44 +68,44 @@ CeruleanMelanieG1SandshrewScript:
 
 
 CeruleanMelanieG1Text1:
-	text "我在照顧受傷的寶可"
-	line "夢。"
-	para "我把這隻妙蛙種子照"
-	line "顧到恢復健康了。"
-	para "現在牠需要一位好的"
-	line "訓練家來照顧牠。"
+	text "けがをしたポケモンを"
+	line "保護しているの。"
+	para "このフシギダネも"
+	line "元気になったわ。"
+	para "あとは優しいトレーナー"
+	line "に育ててほしいの。"
 	done
 
 CeruleanMelanieG1Text2:
-	text "對了！你願意照顧這"
-	line "隻妙蛙種子嗎？"
+	text "そう！フシギダネを"
+	line "育ててくれない？"
 	done
 
 CeruleanMelanieG1Text3:
-	text "請好好照顧妙蛙種子"
+	text "フシギダネを大事にね"
 	line "！"
 	done
 
 CeruleanMelanieG1Text4:
-	text "妙蛙種子過得好嗎？"
+	text "フシギダネ元気かな？"
 	done
 
 CeruleanMelanieG1Text5:
-	text "喔……那真是太可惜了"
+	text "あら……それは残念ね"
 	line "……"
 	done
 
 CeruleanMelanieG1BulbasaurText:
-	text "妙蛙種子：種子！種"
-	line "子！"
+	text "フシギダネ「ダネ！"
+	line "ダネー！」"
 	done
 
 CeruleanMelanieG1OddishText:
-	text "走路草：走～路～"
+	text "ナゾノクサ「ゾノ〜」"
 	done
 
 CeruleanMelanieG1SandshrewText:
-	text "穿山鼠：嘰！"
+	text "サンド「キーッ！」"
 	done
 CeruleanMelaniesHouseEra1_MapEvents:
 	db 0, 0 ; filler

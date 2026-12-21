@@ -1,10 +1,10 @@
-	db "鍬形蟲@" ; species name
+	db "くわがた@" ; species name
 	dw 15, 550 ; height (dm), weight (hg)
 
-	db   "到了氣溫下降的"
-	next "夜晚時分，"
-	next "就會躲到樹梢或是"
+	db   "気温が下がる夜に"
+	next "なると、木のてっぺん"
+	next "や入り組んだ木の根の"
 
-	page "盤根錯節的樹根"
-	next "縫隙等隱密之處"
-	next "安穩地睡覺休息。@"
+	page "隙間などの"
+	next "安全な場所に隠れて"
+	next "ぐっすり眠る。@"

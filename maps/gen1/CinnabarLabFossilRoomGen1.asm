@@ -85,73 +85,73 @@ CinnabarLabFossilRoomG1Scientist2Script:
 
 
 CinnabarLabFossilRoomG1HiyaText:
-	text "嗨呀！"
-	para "我是很重要的"
-	line "博士！"
-	para "我在這裡研究"
-	line "稀有的寶可夢"
-	cont "化石！"
-	para "你！你有化石"
-	line "要給我嗎？"
+	text "やあやあ！"
+	para "わしはえらい"
+	line "博士じゃ！"
+	para "ここで珍しい"
+	line "ポケモンの化石を"
+	cont "研究しとる！"
+	para "きみ！化石を"
+	line "持っておらんか？"
 	done
 
 CinnabarLabFossilRoomG1NoFossilText:
-	text "沒有！"
-	line "真是太可惜！"
+	text "ないのか！"
+	line "そりゃ残念じゃ！"
 	done
 
 CinnabarLabFossilRoomG1HelixText:
-	text "喔！那是"
-	line "貝殼化石！"
-	para "是已經滅絕的"
-	line "寶可夢菊石獸"
-	cont "的化石！"
-	para "我的復活機器"
-	line "會讓那隻寶可夢"
-	cont "重新活過來！"
+	text "おお！それは"
+	line "カイの化石じゃ！"
+	para "絶滅した"
+	line "ポケモン オムナイト"
+	cont "の化石じゃぞ！"
+	para "わしの復活マシンで"
+	line "そのポケモンを"
+	cont "生き返らせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1DomeText:
-	text "喔！那是"
-	line "甲殼化石！"
-	para "是已經滅絕的"
-	line "寶可夢化石盔"
-	cont "的化石！"
-	para "我的復活機器"
-	line "會讓那隻寶可夢"
-	cont "重新活過來！"
+	text "おお！それは"
+	line "こうらの化石じゃ！"
+	para "絶滅した"
+	line "ポケモン カブトの"
+	cont "化石じゃぞ！"
+	para "わしの復活マシンで"
+	line "そのポケモンを"
+	cont "生き返らせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1AmberText:
-	text "喔！那是"
-	line "秘密琥珀！"
-	para "是已經滅絕的"
-	line "寶可夢化石翼龍"
-	cont "的化石！"
-	para "我的復活機器"
-	line "會讓那隻寶可夢"
-	cont "重新活過來！"
+	text "おお！それは"
+	line "ひみつのコハクじゃ！"
+	para "絶滅した"
+	line "ポケモン プテラの"
+	cont "化石じゃぞ！"
+	para "わしの復活マシンで"
+	line "そのポケモンを"
+	cont "生き返らせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1BackToLifeText:
-	text "你的化石"
-	line "復活了！"
+	text "きみの化石が"
+	line "復活したぞ！"
 	done
 
 CinnabarLabFossilRoomG1FullText:
-	text "你的同伴"
-	line "已經滿了！"
+	text "手持ちのポケモンが"
+	line "いっぱいじゃ！"
 	done
 
 CinnabarLabFossilRoomG1ComeAgainText:
-	text "哎呀！"
-	line "你再來喔！"
+	text "ほれ！"
+	line "またくるんじゃぞ！"
 	done
 
 CinnabarLabFossilRoomG1Scientist2Text:
-	text "我在研究"
-	line "讓寶可夢化石"
-	cont "復活的機器！"
+	text "ポケモンの化石を"
+	line "復活させるマシンを"
+	cont "研究しとるのじゃ！"
 	done
 CinnabarLabFossilRoomGen1_MapEvents:
 	db 0, 0 ; filler

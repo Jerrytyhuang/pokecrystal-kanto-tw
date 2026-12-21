@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
+	db "どくばり@" ; species name
 	dw 8, 200 ; height (dm), weight (hg)
 
-	db   "天生性格相當溫和。"
-	next "然而一旦感受到"
-	next "敵人的攻擊威脅，"
+	db   "生まれつき性格は"
+	next "とても穏やか。"
+	next "だが、敵の攻撃を"
 
-	page "就會豎起全身上下"
-	next "的尖刺進入"
-	next "戒備狀態。@"
+	page "感じて危険になると"
+	next "全身のトゲを逆立てて"
+	next "警戒態勢に入る。@"

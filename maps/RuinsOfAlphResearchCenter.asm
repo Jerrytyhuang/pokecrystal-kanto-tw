@@ -189,159 +189,159 @@ RuinsOfAlphResearchCenterLeavesPlayerMovement:
 	step_end
 
 RuinsOfAlphResearchCenterModifiedDexText:
-	text "完成了！"
+	text "完成したぞ！"
 
-	para "我已經幫你的"
-	line "寶可夢圖鑑改造好。"
+	para "きみのずかんを"
+	line "改造してやったぞ。"
 
-	para "我加裝了能記錄"
-	line "未知圖騰資料的"
-	cont "選配圖鑑。"
+	para "アンノーンのデータを"
+	line "記録するオプション"
+	cont "をつけたのだ。"
 
-	para "它會照你收服的"
-	line "順序記錄下來。"
+	para "捕まえた順番に"
+	line "記録されていくぞ。"
 	done
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>的圖鑑"
-	line "升級了！"
+	text "<PLAYER>のずかんが"
+	line "バージョンアップした"
 	done
 
 RuinsOfAlphResearchCenterScientist3Text:
-	text "你收服的未知圖騰"
-	line "都會被記錄下來。"
+	text "捕まえたアンノーンが"
+	line "記録されていく。"
 
-	para "去看看總共有"
-	line "幾種吧。"
+	para "全部で何種類いるか"
+	line "調べてみよう。"
 	done
 
 RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
-	text "你把所有未知圖騰"
-	line "都收服了嗎？"
+	text "アンノーンを全部"
+	line "捕まえたのか？"
 
-	para "真是了不起的成就！"
+	para "すごい偉業だぞ！"
 
-	para "我已經把這台"
-	line "印表機設定成能"
-	cont "列印未知圖騰了。"
+	para "このプリンターで"
+	line "アンノーンを印刷"
+	cont "できるようにした。"
 
-	para "隨時都可以用喔。"
+	para "いつでも使っていいぞ"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text:
-	text "這座遺跡大約有"
-	line "1500年的歷史了。"
+	text "この遺跡はおよそ"
+	line "1500年前のものだ。"
 
-	para "但至今沒人知道"
-	line "是誰建造的，"
-	cont "又是為了什麼。"
+	para "誰が何のために"
+	line "建てたのかは今も"
+	cont "謎のままだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotUnownDex:
-	text "遺跡裡究竟住著"
-	line "幾種寶可夢呢？"
+	text "遺跡に何種類の"
+	line "ポケモンがいるのかな"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
-	text "遺跡裡出現了"
-	line "寶可夢？"
+	text "遺跡にポケモンが"
+	line "現れたって？"
 
-	para "這真是驚人的消息！"
+	para "驚くべき発見だ！"
 
-	para "我們得好好調查"
-	line "一下才行。"
+	para "さっそく調査して"
+	line "みなくては。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "多虧有你的協助，"
-	line "我們的調查對遺跡"
-	cont "有了更深的認識。"
+	text "きみの協力のおかげで"
+	line "遺跡の調査が"
+	cont "ずいぶん進んだぞ。"
 
-	para "這座遺跡似乎是"
-	line "為了當作寶可夢的"
-	cont "棲息地而建造的。"
+	para "ここはポケモンの"
+	line "住処として作られた"
+	cont "らしいのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text:
-	text "遺跡的牆壁上"
-	line "畫著奇怪的圖案。"
+	text "遺跡の壁には"
+	line "奇妙な模様がある。"
 
-	para "那一定是解開"
-	line "遺跡之謎的關鍵。"
+	para "きっとこれが謎を解く"
+	line "鍵なのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
-	text "你在遺跡看到的"
-	line "奇怪寶可夢？"
+	text "遺跡で見た不思議な"
+	line "ポケモンか？"
 
-	para "牠們長得很像"
-	line "牆壁上的圖案。"
+	para "壁の模様にそっくりな"
+	line "姿をしてるのだ。"
 
-	para "唔……"
+	para "うーむ……"
 
-	para "那表示牠們應該"
-	line "有很多種吧……"
+	para "だとするとたくさん"
+	line "種類がいそうだな……"
 	done
 
 RuinsOfAlphResearchCenterUnusedText1: ; unreferenced
-	text "我們認為有什麼東西"
-	line "讓遺跡出現了"
-	cont "神秘的圖案。"
+	text "何かが遺跡に"
+	line "謎の模様を現せた"
+	cont "と考えているのだ。"
 
-	para "我們正專注在"
-	line "這個研究上。"
+	para "今それを重点的に"
+	line "研究している。"
 	done
 
 RuinsOfAlphResearchCenterUnusedText2: ; unreferenced
-	text "根據我的研究……"
+	text "私の研究によると……"
 
-	para "那些神秘圖案是在"
-	line "寶可夢通訊中心"
-	cont "蓋好時出現的。"
+	para "あの謎の模様は"
+	line "ポケモンセンターが"
+	cont "建った頃に現れた。"
 
-	para "這表示電波應該跟"
-	line "牠們有所關聯……"
+	para "つまり電波が関係"
+	line "しているはずだ……"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_GotAllUnown:
-	text "為什麼那些古代圖案"
-	line "會在現在出現呢？"
+	text "なぜ今になって"
+	line "古代の模様が？"
 
-	para "謎團越來越深了……"
+	para "謎は深まるばかりだ…"
 	done
 
 RuinsOfAlphResearchCenterComputerText:
-	text "阿魯夫遺跡"
+	text "アルフの遺跡"
 
-	para "調查第10年"
+	para "調査10年目"
 	done
 
 RuinsOfAlphResearchCenterComputerText_GotAllUnown:
-	text "神秘寶可夢"
-	line "名稱：未知圖騰"
+	text "謎のポケモン"
+	line "名：アンノーン"
 
-	para "共發現{d:NUM_UNOWN}種。"
+	para "全{d:NUM_UNOWN}種を確認。"
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "這台好像還"
-	line "不能使用。"
+	text "まだ使えないようだ。"
+	line "……"
 	done
 
 RuinsOfAlphResearchCenterUnownPrinterText:
-	text "可以列印未知圖騰。"
+	text "アンノーンを印刷可能"
 	done
 
 RuinsOfAlphResearchCenterProfSilktreePhotoText:
-	text "這是研究所創辦人"
-	line "絲樹博士的照片。"
+	text "研究所創設者"
+	line "ウツギの恩師の写真だ"
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:
-	text "有很多學術書籍。"
+	text "学術書がたくさんある"
 
-	para "古代遺跡……"
-	line "古人之謎……"
+	para "古代の遺跡……"
+	line "古代人の謎……"
 	done
 
 RuinsOfAlphResearchCenter_MapEvents:

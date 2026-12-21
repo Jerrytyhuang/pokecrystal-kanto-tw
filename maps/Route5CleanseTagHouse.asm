@@ -31,26 +31,26 @@ HouseForSaleBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Route5CleanseTagHouseGrannyText1:
-	text "咿呀呀！"
+	text "イヤアアア！"
 
-	para "我感覺到你身上"
-	line "籠罩著不祥的"
-	cont "黑影。"
+	para "よくない かげが"
+	line "きみに とりついて"
+	cont "おるぞ。"
 
-	para "拿這個去驅邪吧！"
+	para "これで おはらいしろ！"
 	done
 
 Route5CleanseTagHouseGrannyText2:
-	text "你剛才處在危險"
-	line "之中，但現在已經"
-	cont "受到保護了。"
+	text "あぶない ところだった"
+	line "でも もう"
+	cont "まもられて いるぞ。"
 	done
 
 Route5CleanseTagHouseTeacherText:
-	text "我奶奶熱衷於驅逐"
-	line "她認為的惡靈。"
+	text "おばあちゃんは"
+	line "あくりょう ばらいが"
 
-	para "抱歉她嚇到你了。"
+	para "びっくりさせてごめん。"
 	done
 
 Route5CleanseTagHouse_MapEvents:

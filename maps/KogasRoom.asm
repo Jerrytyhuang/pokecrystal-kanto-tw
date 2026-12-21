@@ -79,47 +79,47 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "哇哈哈哈！"
+	text "フォッフォッフォ！"
 
-	para "我是四天王阿桔。"
+	para "わしが四天王キョウ。"
 
-	para "我可是潛伏在"
-	line "黑暗中的忍者！"
+	para "闇に潜む"
+	line "忍びの者じゃ！"
 
-	para "我精妙的忍術"
-	line "會讓你陷入混亂"
-	cont "並徹底擊潰你！"
+	para "巧妙な忍術で"
+	line "混乱させ"
+	cont "打ち倒してくれよう！"
 
-	para "混亂、睡眠、"
-	line "劇毒……"
+	para "混乱、眠り、"
+	line "猛毒……"
 
-	para "準備好承受我"
-	line "陰險的絕招吧！"
+	para "わしの恐ろしい技を"
+	line "受けてみるがよい！"
 
-	para "哇哈哈哈！"
+	para "フォッフォッフォ！"
 
-	para "寶可夢對戰可不"
-	line "只是蠻力而已，"
-	cont "你很快就會明白！"
+	para "戦いは力任せ"
+	line "だけではない。"
+	cont "すぐ分かるぞ！"
 	done
 
 KogaScript_KogaBeatenText:
-	text "啊！"
-	line "你證明了自己的"
-	cont "價值！"
+	text "ぬうっ！"
+	line "実力を"
+	cont "証明しおったな！"
 	done
 
 KogaScript_KogaDefeatText:
-	text "我已經使出了"
-	line "渾身解數。"
+	text "持てる力は"
+	line "すべて出し切った。"
 
-	para "但我的努力還是"
-	line "失敗了。我必須"
-	cont "再磨練我的技藝。"
+	para "だが及ばなんだ。"
+	line "もっと修行を"
+	cont "積まねばならぬ。"
 
-	para "去下一個房間，"
-	line "繼續考驗你的"
-	cont "實力吧！"
+	para "次の部屋へ行き"
+	line "さらなる試練を"
+	cont "受けるがよい！"
 	done
 
 KogasRoom_MapEvents:

@@ -14,13 +14,13 @@ BillsOlderSistersHouseYoungsterScript:
 	jumptextfaceplayer BillsOlderSistersHouseYoungsterText
 
 BillsOlderSisterText:
-	text "我爺爺現在在華藍岬"
-	line "我哥哥正輝的家裡。"
+	text "おじいちゃんは今"
+	line "兄マサキの家にいるわ"
 	done
 
 BillsOlderSistersHouseYoungsterText:
-	text "我在自行車道看過"
-	line "行動很慢的寶可夢。"
+	text "サイクリングロードで"
+	line "のろまなポケモン見た"
 	done
 
 BillsOlderSistersHouse_MapEvents:

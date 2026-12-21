@@ -28,13 +28,13 @@ PrintDayOfWeek:
 	ret
 
 .Days:
-	db "星期日@"
-	db "星期一@"
-	db "星期二@"
-	db "星期三@"
-	db "星期四@"
-	db "星期五@"
-	db "星期六@"
+	db "日曜日@"
+	db "月曜日@"
+	db "火曜日@"
+	db "水曜日@"
+	db "木曜日@"
+	db "金曜日@"
+	db "土曜日@"
 
 .Day:
 	db "@"
@@ -275,7 +275,7 @@ InitializeMagikarpHouse:
 	ret
 
 .Ralph:
-	db "阿樂@"
+	db "ツヨシ@"
 
 InitializeNPCNames:
 	ld hl, .Rival
@@ -299,9 +299,9 @@ InitializeNPCNames:
 	ret
 
 .Rival:  db "？？？@"
-.Red:    db "赤紅@"
-.Green:  db "青綠@"
-.Mom:    db "媽媽@"
+.Red:    db "レッド@"
+.Green:  db "グリーン@"
+.Mom:    db "ママ@"
 
 InitializeWorld:
 	call ShrinkPlayer
@@ -543,10 +543,10 @@ Continue_LoadMenuHeader:
 .MenuData_Dex:
 	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
 	db 4 ; items
-	db "主角@"
-	db "徽章@"
-	db "圖鑑@"
-	db "時間@"
+	db "主人公@"
+	db "バッジ@"
+	db "図鑑@"
+	db "じかん@"
 
 .MenuHeader_NoDex:
 	db MENU_BACKUP_TILES ; flags
@@ -557,10 +557,10 @@ Continue_LoadMenuHeader:
 .MenuData_NoDex:
 	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
 	db 4 ; items
-	db "主角 <PLAYER>@"
-	db "徽章@"
+	db "主人公 <PLAYER>@"
+	db "バッジ@"
 	db " @"
-	db "時間@"
+	db "じかん@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
@@ -795,9 +795,9 @@ NamePlayer:
 	ret
 
 .Chris:
-	dname "赤紅", NAME_LENGTH
+	dname "レッド", NAME_LENGTH
 .Kris:
-	dname "葉子", NAME_LENGTH
+	dname "リーフ", NAME_LENGTH
 
 GSShowPlayerNamingChoices: ; unreferenced
 	call LoadMenuHeader

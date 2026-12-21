@@ -152,10 +152,10 @@ GoldenrodGameCornerTMVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "學習器25 {d:GOLDENRODGAMECORNER_TM25_COINS}@"
-	db "學習器14 {d:GOLDENRODGAMECORNER_TM14_COINS}@"
-	db "學習器38 {d:GOLDENRODGAMECORNER_TM38_COINS}@"
-	db "取消@"
+	db "わざマシン25 {d:GOLDENRODGAMECORNER_TM25_COINS}@"
+	db "わざマシン14 {d:GOLDENRODGAMECORNER_TM14_COINS}@"
+	db "わざマシン38 {d:GOLDENRODGAMECORNER_TM38_COINS}@"
+	db "やめる@"
 
 GoldenrodGameCornerPrizeMonVendorScript:
 	faceplayer
@@ -238,10 +238,10 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "凱西       {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
-	db "卡拉卡拉   {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
-	db "果然翁    {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
-	db "取消@"
+	db "ケーシィ     {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
+	db "カラカラ     {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
+	db "ソーナンス   {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
+	db "やめる@"
 
 GoldenrodGameCornerPharmacistScript:
 	faceplayer
@@ -320,137 +320,137 @@ GoldenrodGameCornerCardFlipMachineScript:
 	end
 
 GoldenrodGameCornerPrizeVendorIntroText:
-	text "歡迎光臨！"
-	para "這裡可以用遊戲代幣"
-	line "兌換豪華獎品喔！"
+	text "いらっしゃいませ！"
+	para "こちらでコインを"
+	line "景品と交換します"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
-	text "您想要兌換哪一項獎"
-	line "品呢？"
+	text "どのけいひんに"
+	line "しますか？"
 	done
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
-	text "要兌換@"
+	text "@"
 	text_ram wStringBuffer3
-	text "嗎？"
+	text "でいいですか？"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:
-	text "來，請拿好！"
+	text "はい、どうぞ！"
 	done
 
 GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
-	text "抱歉！您的代幣不夠"
-	line "喔。"
+	text "すみません！コインが"
+	line "たりないようです。"
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "抱歉，您已經拿不下"
-	line "更多東西了。"
+	text "これ以上もてないわ。"
+	line "もてないようです。"
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
-	text "好的，歡迎存夠代幣"
-	line "再來玩喔！"
+	text "では、またコインを"
+	line "ためてきてくださいね！"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
-	text "哎呀？您沒有代幣盒"
-	line "呢。"
+	text "おや？コインケースを"
+	line "おもちでないようです。"
 	done
 
 GoldenrodGameCornerPharmacistText:
 if DEF(_CRYSTAL_AU)
-	text "這台機台看起來"
-	line "跟其他的沒兩樣呢。"
+	text "このだいもほかと"
+	line "おなじにみえるね。"
 	done
 else
-	text "我一直都在玩這台"
-	line "吃角子老虎機。"
+	text "このスロットで"
+	line "ずっとあそんでるんだ。"
 
-	para "我覺得這台比其他"
-	line "機台更容易中獎。"
+	para "ほかのよりあたりやすい"
+	line "きがするんだよね。"
 	done
 endc
 
 GoldenrodGameCornerPokefanM1Text:
 if DEF(_CRYSTAL_AU)
-	text "這裡的機台看起來"
-	line "跟玉虹市的不一樣！"
+	text "タマムシのとは"
+	line "だいが一緒じゃないね"
 	done
 else
-	text "我超愛這台新款的"
-	line "吃角子老虎機。"
+	text "この新しいスロットが"
+	line "だいすきなの！"
 
-	para "比玉虹市那邊的"
-	line "更有挑戰性呢。"
+	para "タマムシのより"
+	line "やりがいがあるわ。"
 	done
 endc
 
 GoldenrodGameCornerCooltrainerMText:
 if DEF(_CRYSTAL_AU)
-	text "在這裡一切都很難"
-	line "說呢。"
+	text "ここではなにがおきるか"
+	line "わからないよ。"
 	done
 else
-	text "人生就是一場賭博。"
-	line "我要一直翻牌翻到"
-	cont "倒下為止！"
+	text "人生はギャンブルだ。"
+	line "たおれるまでカードを"
+	cont "めくりつづけるぜ！"
 	done
 endc
 
 GoldenrodGameCornerPokefanFText:
-	text "翻牌遊戲……"
+	text "カードめくり……"
 
 if DEF(_CRYSTAL_AU)
-	para "跟其他機台不太"
-	line "一樣呢。"
+	para "ほかのだいとは"
+	line "ちょっとちがうね。"
 	done
 else
-	para "比起老虎機，我更"
-	line "喜歡翻牌遊戲，"
-	cont "因為比較好算機率。"
+	para "スロットよりこっちの"
+	line "ほうがかくりつを"
+	cont "けいさんしやすいんだ。"
 
-	para "只是賠率低了點。"
+	para "配当は少ないけどな。"
 	done
 endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "在贏之前我絕對不會"
-	line "放棄！"
+	text "かつまではぜったいに"
+	line "あきらめないぞ！"
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "我讓寶可夢學會了"
-	line "暴風雪。"
-	para "雖然存代幣很辛苦，"
-	line "但一切都值得了。"
+	text "ポケモンにふぶきを"
+	line "おぼえさせたんだ。"
+	para "コインためるのは大変"
+	line "だが甲斐があったぜ！"
 	done
 
 GoldenrodGameCornerPokefanM2Text:
 if DEF(_CRYSTAL_AU)
-	text "代幣盒？我把它"
-	line "丟在地下通道了。"
+	text "コインケース？"
+	line "ちかつうろにすてたよ。"
 	done
 else
-	text "老虎機贏不了，"
-	line "連翻牌遊戲也輸個"
-	cont "精光……"
+	text "スロットでもまけて"
+	line "カードめくりでも"
+	cont "ぜんぶすってね……"
 
-	para "我氣得把代幣盒"
-	line "丟在地下通道裡了。"
+	para "くやしくてちかつうろに"
+	line "すてちまったんだ。"
 	done
 endc
 
 MoveTutorInsideText:
-	text "哇哈哈！代幣源源不"
-	line "絕地進帳啊！"
+	text "わっはっは！コインが"
+	line "ザクザクたまるぜ！"
 	done
 
 GoldenrodGameCornerLeftTheirDrinkText:
-	text "有人把飲料忘在這裡"
-	line "了，聞起來甜甜的。"
+	text "飲みかけのジュースだ。"
+	line "あまいにおいがする。"
 	done
 
 GoldenrodGameCorner_MapEvents:

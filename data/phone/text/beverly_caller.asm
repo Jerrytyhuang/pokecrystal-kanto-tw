@@ -1,73 +1,73 @@
 BeverlyMadeMonEvenCuterText:
-	text "我幫@"
+	text "@"
 	text_ram wStringBuffer4
 	text_start
-	line "精心打扮了一下，"
+	line "をおめかししたら"
 
-	para "變得比以前更可愛"
-	line "了呢！"
+	para "前よりもっと"
+	line "可愛くなったの！"
 	done
 
 BeverlyDefeatedMonText:
-	text "我最近剛好碰到一"
-	line "隻野生的布魯。"
+	text "このまえ野生の"
+	line "ブルーを見たの。"
 
-	para "我跟你保證，我的"
-	line "布魯比野生的可愛"
-	cont "多了！"
+	para "やっぱりうちの子の"
+	line "ほうがずっと"
+	cont "可愛いわね！"
 	done
 
 BeverlyLostAMonText:
-	text "前幾天我偶然看到"
-	line "一隻野生的瑪力露"
-	cont "……我原本這麼以"
-	cont "為。"
+	text "こないだ野生の"
+	line "マリルを見た…"
+	cont "とばかり"
+	cont "思ってたら。"
 
-	para "仔細一看竟然是"
+	para "よく見たら"
 	line "@"
 	text_ram wStringBuffer4
 	text "。"
-	cont "害我有點小生氣呢"
+	cont "ちょっぴり怒れたわ"
 	cont "。"
 	done
 
 BeverlyHangUpText:
-	text "可以期待我再打給"
-	line "你喔。"
+	text "また電話するわね。"
+	line "楽しみにしてて。"
 	done
 
 BeverlyFoundItemText:
-	text "我先生拿到了一些"
-	line "金珠。"
+	text "主人がきんのたまを"
+	line "もらったの。"
 
-	para "如果你願意的話，"
-	line "我想送你一顆，謝"
-	cont "謝你一直陪我聊天"
+	para "よかったら"
+	line "ひとつあげるわ。"
+	cont "お話のお礼よ。"
 	cont "。"
 
-	para "我會在@"
+	para "@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "有空的時候請過來"
-	line "找我喔。"
+	para "ひまなときに"
+	line "とりにきてね。"
 	done
 
 BeverlyLetsChatAboutMonAgainText:
-	text "你的寶可夢們狀態"
-	line "都很棒嗎？"
+	text "あなたのポケモン"
+	line "元気にしてる？"
 
-	para "下次再一起聊寶可"
-	line "夢吧。"
+	para "またポケモンの"
+	line "お話しましょうね。"
 	done
 
 BeverlyComePickUpText:
-	text "什麼？喔，你說金"
-	line "珠嗎？"
+	text "え？きんのたま？"
+	line "そうそう。"
 
-	para "不用著急，有空再"
-	line "來@"
+	para "急がなくていいの。"
+	line "@"
 	text_ram wStringBuffer5
 	text_start
-	cont "找我就好囉。"
+	cont "で待ってるわね。"
 	done

@@ -44,25 +44,25 @@ Route16Gate1FG1PushMovement:
 
 
 Route16Gate1FG1GamblerScriptText:
-	text "你是怎麼進來的？"
-	line "真努力啊！"
+	text "どうやって入ったの？"
+	line "頑張るわね！"
 	done
 
 Route16Gate1FG1WaitText:
-	text "不好意思！"
-	line "請等一下！"
+	text "すみません！"
+	line "ちょっと待ってください"
 	done
 
 Route16Gate1FG1NoPedText:
-	text "自行車道"
-	line "禁止行人"
-	cont "通行！"
+	text "サイクリングロードは"
+	line "歩行者の通行は"
+	cont "禁止です！"
 	done
 
 Route16Gate1FG1SeaText:
-	text "自行車道是沿著"
-	line "海邊的下坡路線。"
-	cont "騎起來很棒喔。"
+	text "サイクリングロードは"
+	line "海沿いの下り坂だよ。"
+	cont "気持ちよく走れるぜ。"
 	done
 Route16Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "水母@" ; species name
+	db "くらげ@" ; species name
 	dw 9, 455 ; height (dm), weight (hg)
 
-	db   "隨著海浪在海面上"
-	next "載浮載沉的同時，"
-	next "會用帶毒的觸手"
+	db   "波に揺られて海の上を"
+	next "漂いながら、"
+	next "毒のある触手で"
 
-	page "去刺傷任何不小心"
-	next "觸碰到牠的生物，"
-	next "讓對方中毒麻痺。@"
+	page "うっかり触れたものを"
+	next "突き刺してしまい、"
+	next "しびれさせる。@"

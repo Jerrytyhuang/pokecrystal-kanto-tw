@@ -1,92 +1,92 @@
 ArnieMonIsSoCuteText:
-	text "我一直都跟我的"
+	text "ぼくはいつも"
 	line "@"
 	text_ram wStringBuffer4
-	text "在一起！"
+	text "と一緒さ！"
 
-	para "牠超可愛的！我最"
-	line "喜歡牠了！"
+	para "すごく可愛いんだ。"
+	line "大好きだよ！"
 	done
 
 ArnieDefeatedMonText:
-	text "換個話題，我第一"
-	line "次看到@"
+	text "そういえば初めて"
+	line "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "其實打起來還蠻輕"
-	line "鬆的呢。"
+	para "意外とラクに"
+	line "勝てたんだよね。"
 	done
 
 ArnieLostAMonText:
-	text "我想問一下，你手"
-	line "上有@"
+	text "ちょっと聞くけど"
+	line "@"
 	text_ram wStringBuffer4
-	text "嗎？"
+	text "持ってる？"
 
-	para "我怎麼抓都抓不到"
-	line "。牠的弱點到底是"
-	cont "什麼呢？"
+	para "全然つかまらない。"
+	line "弱点はいったい"
+	cont "なんだろうね？"
 	done
 
 ArnieBattleRematchText:
-	text "嘿，來讓寶可夢對"
-	line "戰吧！"
+	text "ねえ、ポケモン"
+	line "勝負しようよ！"
 
-	para "不管是對戰還是捕"
-	line "蟲大賽，我都不會"
-	cont "輸給你的！"
+	para "勝負でもむしとり"
+	line "大会でもきみに"
+	cont "負けないからね！"
 
-	para "我會在@"
+	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你喔！"
+	line "で待ってるよ！"
 	done
 
 ArnieHangUpText:
-	text "下次再聊吧！"
+	text "また話そうね！"
 	done
 
 ArnieSwarmText:
-	text "太好了，聯絡到你"
-	line "了！"
+	text "よかった！"
+	line "やっとつながった。"
 
-	para "一大群@"
+	para "たくさんの@"
 	text_ram wStringBuffer4
 	text_start
-	line "出現在@"
+	line "@"
 	text_ram wStringBuffer5
 	text_start
-	cont "附近了！"
+	cont "の近くにいたよ！"
 
-	para "你一定要來看看！"
+	para "見においでよ！"
 	done
 
 ArnieHaventSeenRareMonText:
-	text "我最近沒什麼運氣"
-	line "看到稀有寶可夢…"
+	text "最近レアなの"
+	line "見かけないんだ…"
 
-	para "但我知道牠們一定"
-	line "就在某處！"
+	para "でもきっとどこかに"
+	line "いるはずだよ！"
 	done
 
 ArnieReminderText:
-	text "嘿，你現在在哪裡"
+	text "ねえ今どこにいる"
 	line "？"
 
-	para "來對戰吧！我會在"
+	para "勝負しよう！ぼくは"
 	line "@"
 	text_ram wStringBuffer5
-	text "等你！"
+	text "で待ってるよ！"
 	done
 
 ArnieHurryText:
-	text "喂？你到底要不要"
-	line "來呀？"
+	text "もしもし？"
+	line "こないのかい？"
 
-	para "再不來就要錯過蜻"
-	line "蜻蜓了喔！"
+	para "はやくないと"
+	line "ヤンヤンマ逃すよ。"
 
-	para "快點來35號道路吧"
+	para "35ばんどうろへ！"
 	line "！"
 	done

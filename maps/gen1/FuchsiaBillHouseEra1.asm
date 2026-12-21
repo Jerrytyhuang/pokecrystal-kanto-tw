@@ -15,27 +15,27 @@ FuchsiaBillHouseG1YoungsterScript:
 	jumptextfaceplayer FuchsiaBillHouseG1YoungsterScriptText
 
 FuchsiaBillHouseG1MiddleAgedWomanScriptText:
-	text "狩獵地帶的園長"
-	line "年紀很大了，"
-	cont "但還是很硬朗！"
-	para "不過他的牙齒"
-	line "全是假牙就是了。"
+	text "サファリの園長は"
+	line "お年寄りだけど"
+	cont "とっても元気だよ！"
+	para "もっとも歯は全部"
+	line "入れ歯なんだがね。"
 	done
 
 FuchsiaBillHouseG1BillsGrandpaScriptText:
-	text "嗯？你見過"
-	line "正輝了？"
-	para "他是我孫子！"
-	para "他從小就"
-	line "很喜歡蒐集"
-	cont "各種東西！"
+	text "え？マサキに"
+	line "会ったのかい？"
+	para "あいつはわしの孫さ！"
+	para "昔からいろんなものを"
+	line "集めるのが好きで"
+	cont "困ったもんじゃ！"
 	done
 
 FuchsiaBillHouseG1YoungsterScriptText:
-	text "正輝會把他自己的"
-	line "寶可夢資料"
-	cont "存在電腦裡！"
-	para "他有給你看嗎？"
+	text "マサキは自分の"
+	line "ポケモンデータを"
+	cont "パソコンにためとる！"
+	para "見せてくれたかい？"
 	done
 FuchsiaBillHouseEra1_MapEvents:
 	db 0, 0 ; filler

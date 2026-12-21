@@ -109,32 +109,32 @@ RuinsOfAlphHoOhChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphHoOhChamberWallPatternLeftText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "かべにふしぎな"
+	line "もようがうかんだ……"
 	done
 
 RuinsOfAlphHoOhChamberUnownText: ; unreferenced
-	text "這是未知圖騰文字！"
+	text "アンノーンのもじだ！"
 	done
 
 RuinsOfAlphHoOhChamberWallPatternRightText:
-	text "牆壁上浮現出了"
-	line "奇特的圖案……"
+	text "かべにふしぎな"
+	line "もようがうかんだ……"
 	done
 
 RuinsOfAlphHoOhChamberWallHoleText:
-	text "牆上有個大洞！"
+	text "かべに大きなあなが！"
 	done
 
 RuinsOfAlphHoOhChamberAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "こだいポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphHoOhChamberDescriptionText:
-	text "展動七彩羽翼在"
-	line "空中優雅翱翔的"
-	cont "寶可夢。"
+	text "にじいろのはねで"
+	line "そらをゆうがにとぶ"
+	cont "ポケモン。"
 	done
 
 RuinsOfAlphHoOhChamber_MapEvents:

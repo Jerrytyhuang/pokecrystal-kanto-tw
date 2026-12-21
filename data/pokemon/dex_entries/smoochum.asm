@@ -1,10 +1,10 @@
-	db "親吻@" ; species name
+	db "くちづけ@" ; species name
 	dw 4, 60 ; height (dm), weight (hg)
 
-	db   "嘴唇的敏銳觸覺"
-	next "發育得最為迅速。"
-	next "只要遇見沒見過的"
+	db   "唇の感覚が最も"
+	next "敏感に発達している。"
+	next "初めて見るものは"
 
-	page "陌生東西，就會先"
-	next "用嘴唇輕輕去碰觸"
-	next "藉此辨認那是什麼。@"
+	page "何でもまず唇で"
+	next "そっと触れてみて"
+	next "確かめるのだ。@"

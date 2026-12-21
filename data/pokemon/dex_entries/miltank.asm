@@ -1,10 +1,10 @@
-	db "奶牛@" ; species name
+	db "ちちうし@" ; species name
 	dw 12, 755 ; height (dm), weight (hg)
 
-	db   "想要幫大奶罐擠出"
-	next "新鮮的牛奶，"
-	next "就必須要掌握一套"
+	db   "おいしいミルクを"
+	next "しぼり出すには、"
+	next "リズムよく上下に"
 
-	page "有節奏地上下拉動"
-	next "乳房的熟練技巧"
-	next "才行。@"
+	page "乳を引っぱる"
+	next "熟練の技が"
+	next "必要になる。@"

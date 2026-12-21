@@ -34,21 +34,21 @@ CeladonDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore4FSuperNerdText:
-	text "我是來買衝浪郵"
-	line "件寄給女朋友的"
+	text "なみのりメールを"
+	line "彼女に買うんだ。"
 	cont "。"
 	done
 
 CeladonDeptStore4FYoungsterText:
-	text "只有這裡才買得"
-	line "到可愛郵件喔。"
+	text "ラブリーメールは"
+	line "ここでしか買えないよ"
 	done
 
 CeladonDeptStore4FDirectoryText:
-	text "用禮物來傳達心"
-	line "意吧！"
+	text "プレゼントで"
+	line "気持ちを伝えよう！"
 
-	para "4樓 賢者禮品"
+	para "4F ワイズギフト"
 	done
 
 CeladonDeptStore4F_MapEvents:

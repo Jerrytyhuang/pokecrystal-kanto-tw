@@ -11,16 +11,16 @@ Route2GateScientistScript:
 	jumptextfaceplayer Route2GateScientistText
 
 Route2GateScientistText:
-	text "你是<PLAYER>嗎？"
+	text "君は<PLAYER>か？"
 
-	para "我是大木博士的"
-	line "助手。"
+	para "オーキド博士の"
+	line "助手だよ。"
 
-	para "沒想到你會來這裡。"
+	para "ここに来るとはね。"
 
-	para "大木博士的研究所"
-	line "就在附近的"
-	cont "真新鎮喔。"
+	para "博士の研究所は"
+	line "すぐ近くの"
+	cont "マサラタウンだよ。"
 	done
 
 Route2Gate_MapEvents:

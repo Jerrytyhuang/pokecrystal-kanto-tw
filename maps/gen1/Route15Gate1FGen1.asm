@@ -11,10 +11,10 @@ Route15Gate1FG1GuardScript:
 	jumptextfaceplayer Route15Gate1FG1GuardScriptText
 
 Route15Gate1FG1GuardScriptText:
-	text "你在完成"
-	line "寶可夢圖鑑嗎？"
-	para "大木博士的助手"
-	line "來過這裡喔。"
+	text "ずかんを"
+	line "つくってるの？"
+	para "オーキド博士の 助手が"
+	line "ここに きたよ。"
 	done
 Route15Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

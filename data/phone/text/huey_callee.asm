@@ -1,59 +1,59 @@
 HueyAnswerPhoneText:
-	text "喂，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "嗯？<PLAYER>，有"
-	line "什麼事嗎？"
+	para "ん？<PLAYER>か。"
+	line "なんかようか？"
 	done
 
 HueyAnswerPhoneDayText:
-	text "喂，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "嗯？<PLAYER>，有"
-	line "什麼事嗎？"
+	para "ん？<PLAYER>か。"
+	line "なんかようか？"
 	done
 
 HueyAnswerPhoneNiteText:
-	text "喂，我是"
+	text "もしもし、"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "嗯？<PLAYER>，有"
-	line "什麼事嗎？"
+	para "ん？<PLAYER>か。"
+	line "なんかようか？"
 	done
 
 HueyGreetText:
-	text "喲，<PLAYER>！"
-	line "起床了沒？"
+	text "よお、<PLAYER>！"
+	line "おきてるか？"
 
-	para "是我，@"
+	para "オレだ、@"
 	text_ram wStringBuffer3
 	text "！"
-	line "最近過得怎樣？"
+	line "ちょうしはどうだ？"
 	done
 
 HueyGreetDayText:
-	text "喲，<PLAYER>！現"
-	line "在有空嗎？"
+	text "よお、<PLAYER>！"
+	line "いまひまか？"
 
-	para "是我，@"
+	para "オレだ、@"
 	text_ram wStringBuffer3
 	text "！"
-	line "最近過得怎樣？"
+	line "ちょうしはどうだ？"
 	done
 
 HueyGreetNiteText:
-	text "喲，<PLAYER>！"
-	line "你睡了嗎？"
+	text "よお、<PLAYER>！"
+	line "もうねたか？"
 
-	para "是我，@"
+	para "オレだ、@"
 	text_ram wStringBuffer3
 	text "！"
-	line "最近過得怎樣？"
+	line "ちょうしはどうだ？"
 	done

@@ -111,124 +111,124 @@ VioletGymStatue:
 	jumpstd GymStatue2Script
 
 FalknerIntroText:
-	text "我是桔梗市寶可夢"
-	line "道館的館主阿速！"
-	para "有人說只要用電擊，"
-	line "就能折斷飛行系"
-	cont "寶可夢的翅膀……"
-	para "我絕不容許有人"
-	line "這樣侮辱鳥寶可夢！"
-	para "我就讓你見識"
-	line "威武的鳥寶可夢"
-	cont "真正的力量！"
+	text "キキョウジムの"
+	line "リーダーのハヤトだ！"
+	para "でんげきでとりのはねを"
+	line "おれるなどと"
+	cont "いうやつがいるが……"
+	para "とりポケモンを"
+	line "バカにするな！"
+	para "とりポケモンの"
+	line "ほんとうのつよさを"
+	cont "みせてやる！"
 	done
 
 FalknerWinLossText:
-	text "……可惡！"
-	line "父親珍愛的"
-	cont "鳥寶可夢……"
-	para "好吧，"
-	line "收下這個。"
-	para "這是寶可夢聯盟"
-	line "正式認可的"
-	cont "疾風徽章。"
+	text "……くそっ！"
+	line "ちちのたいせつな"
+	cont "とりポケモンが……"
+	para "わかった、"
+	line "これをうけとれ。"
+	para "ポケモンリーグに"
+	line "みとめられた"
+	cont "ウイングバッジだ。"
 	done
 
 ReceivedZephyrBadgeText:
-	text "<PLAYER>得到了"
-	line "疾風徽章。"
+	text "<PLAYER>は"
+	line "ウイングバッジ獲得！"
 	done
 
 FalknerZephyrBadgeText:
-	text "疾風徽章能提升"
-	line "寶可夢的攻擊力。"
-	para "還能讓寶可夢"
-	line "隨時使用閃光，"
-	cont "如果牠會的話。"
-	para "來，這個也"
-	line "收下吧。"
+	text "ウイングバッジで"
+	line "こうげきがあがる。"
+	para "それにいつでも"
+	line "フラッシュが"
+	cont "つかえるようになるぞ。"
+	para "ほれ、これも"
+	line "もっていけ。"
 	done
 
 FalknerTMMudSlapText:
-	text "使用招式學習器，"
-	line "寶可夢就能立刻"
-	cont "學會新招式。"
-	para "招式學習器只能"
-	line "用一次，"
-	cont "使用前要想清楚。"
-	para "招式學習器31"
-	line "是擲泥。"
-	para "它在造成傷害的"
-	line "同時，還能降低"
-	cont "對手的命中率。"
-	para "換句話說，"
-	line "它攻守兼備。"
+	text "わざマシンなら"
+	line "すぐにわざを"
+	cont "おぼえられるぞ。"
+	para "ただし1かいしか"
+	line "つかえないから"
+	cont "よくかんがえろ。"
+	para "わざマシン31は"
+	line "どろかけだ。"
+	para "ダメージをあたえて"
+	line "あいてのめいちゅうを"
+	cont "さげるわざだ。"
+	para "つまり"
+	line "こうしゅけんびさ。"
 	done
 
 FalknerFightDoneText:
-	text "前方的城市和城鎮"
-	line "還有寶可夢道館。"
-	para "去那些道館"
-	line "試試你的實力吧。"
-	para "我也要更加努力"
-	line "修行，成為最強的"
-	cont "鳥使！"
+	text "このさきのまちにも"
+	line "ジムはある。"
+	para "そこでうでを"
+	line "ためしてみるがいい。"
+	para "おれももっと"
+	line "しゅぎょうして"
+	cont "最強のとりつかいだ！"
 	done
 
 BirdKeeperRodSeenText:
-	text "關鍵是毅力！"
-	para "這裡的人日夜"
-	line "修行，為的是成為"
-	cont "鳥寶可夢高手。"
-	para "來吧！"
+	text "大事なのはこんじょう！"
+	para "みんなまいにち"
+	line "とりマスターをめざして"
+	cont "しゅぎょうしている。"
+	para "いくぞ！"
 	done
 
 BirdKeeperRodBeatenText:
-	text "嘎啊啊！"
+	text "ぐあああ！"
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "阿速的實力"
-	line "可是真的！"
-	para "別因為贏了我"
-	line "就得意忘形！"
+	text "ハヤトのじつりょくは"
+	line "ほんものだぞ！"
+	para "おれにかったからと"
+	line "ゆだんするなよ！"
 	done
 
 BirdKeeperAbeSeenText:
-	text "讓我看看你"
-	line "夠不夠格"
-	cont "挑戰阿速！"
+	text "ハヤトにいどむ"
+	line "しかくがあるか"
+	cont "ためしてやる！"
 	done
 
 BirdKeeperAbeBeatenText:
-	text "怎麼可能！"
+	text "そんなばかな！"
 	done
 
 BirdKeeperAbeAfterBattleText:
-	text "竟然輸給"
-	line "新手訓練家，"
-	cont "真是太丟臉了……"
+	text "しんじんに"
+	line "まけるとは"
+	cont "なさけない……"
 	done
 
 VioletGymGuideText:
-	text "嘿！我不是訓練家，"
-	line "不過可以給你"
-	cont "一些建議！"
-	para "相信我！"
-	line "只要相信，冠軍"
-	cont "的夢想就會成真。"
-	para "你相信嗎？"
-	line "那就聽好了。"
-	para "草屬性怕"
-	line "飛行屬性。"
-	cont "要記住這一點喔。"
+	text "おっ！アドバイス"
+	line "してやるよ！"
+	cont "きいてくれ！"
+	para "おれをしんじろ！"
+	line "信じればチャンピオンの"
+	cont "ゆめもかなうぞ。"
+	para "しんじるかい？"
+	line "じゃあきけよ。"
+	para "くさタイプは"
+	line "ひこうによわい。"
+	cont "おぼえておけよ。"
 	done
 
 VioletGymGuideWinText:
-	text "打得好！"
-	line "繼續保持，"
-	cont "你很快就會成為"
-	cont "冠軍的！"
+	text "いいしょうぶだった！"
+	line "そのちょうしで"
+	cont "チャンピオンを"
+	cont "めざせ！"
 	done
 
 VioletGym_MapEvents:

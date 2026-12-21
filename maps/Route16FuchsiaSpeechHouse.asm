@@ -13,11 +13,11 @@ Route16FuchsiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 Route16FuchsiaSpeechHouseSuperNerdText:
-	text "沿著自行車道"
-	line "一路往下滑行，"
+	text "サイクリングロードを"
+	line "ずっとくだっていくと"
 
-	para "最後就會到達"
-	line "淺紅市喔。"
+	para "セキチクシティに"
+	line "つくんだよ。"
 	done
 
 Route16FuchsiaSpeechHouse_MapEvents:

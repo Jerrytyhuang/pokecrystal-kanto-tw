@@ -374,109 +374,109 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step_end
 
 NewBarkTownWelcomeText:
-	text "空木：喔！你就是"
-	line "從關都過來的"
-	cont "訓練家吧？"
-	para "恭喜你！"
-	line "你已經踏上城都"
-	cont "地區的第一步了！"
-	para "我是空木博士，"
-	line "大木博士已經"
-	cont "跟我聯絡過了，"
-	cont "我一直在等你呢。"
-	para "來，先跟我進"
-	line "研究所再說吧！"
+	text "ウツギ「おお！きみが"
+	line "カントーから来た"
+	cont "トレーナーだね？」"
+	para "おめでとう！"
+	line "ジョウト地方への"
+	cont "第一歩だね！"
+	para "僕がウツギ博士だよ。"
+	line "オーキド博士から"
+	cont "連絡をもらって"
+	cont "ずっと待っていたよ。"
+	para "さあ、まずは僕の"
+	line "研究所へ入ろう！"
 	done
 
 NewBarkTownJohtoCardText:
-	text "<PLAYER>的訓練家"
-	line "卡片換成了"
-	cont "城都的樣式！"
+	text "<PLAYER>のカードが"
+	line "ジョウト仕様に"
+	cont "切り替わった！"
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "門上了鎖。"
-	para "克莉絲好像"
-	line "出門旅行了。"
+	text "鍵が掛かっている。"
+	para "クリスは旅に"
+	line "出ているみたいだ。"
 	done
 
 Text_GearIsImpressive:
-	text "空木博士的研究所"
-	line "就在北邊喔。"
-	para "聽說他是研究"
-	line "寶可夢進化的"
-	cont "專家呢！"
+	text "ウツギ博士の研究所は"
+	line "すぐ北にあるよ。"
+	para "ポケモンの進化を"
+	line "研究しているすごい"
+	cont "博士なんだ！"
 	done
 
 Text_WaitPlayer:
-	text "等一下，<PLAY_G>！"
+	text "待って、<PLAY_G>！"
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "你想做什麼？"
+	text "何をする気だい？"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "沒有帶寶可夢"
-	line "就出門很危險！"
-	para "在前往下一個城鎮"
-	line "的路上，"
-	cont "野生寶可夢會從"
-	cont "草叢裡跳出來。"
+	text "ポケモンも持たずに"
+	line "外に出るのは危険よ！"
+	para "次の街へ行く道の"
+	line "草むらからは"
+	cont "野生のポケモンが"
+	cont "飛び出してくるのよ。"
 	done
 
 Text_YourMonIsAdorable:
-	text "哇！你的寶可夢"
-	line "好可愛！"
-	cont "真希望我也有一隻！"
+	text "わあ！かわいい"
+	line "ポケモンね！"
+	cont "私も欲しいな！"
 	done
 
 Text_TellMomIfLeaving:
-	text "嗨，<PLAY_G>！"
-	line "又要出發了嗎？"
-	para "路上小心喔！"
+	text "やあ、<PLAY_G>！"
+	line "また出発するのかい？"
+	para "気をつけてな！"
 	done
 
 Text_CallMomOnGear:
-	text "記得用寶可夢裝置"
-	line "打電話給空木博士，"
-	cont "告訴他你的近況喔。"
+	text "ポケギアでウツギ博士"
+	line "に電話して近況を"
+	cont "教えてあげてね。"
 	done
 
 Text_ElmDiscoveredNewMon:
-	text "喲，<PLAYER>！"
-	para "聽說空木博士"
-	line "發現了一些"
-	cont "新的寶可夢喔。"
+	text "よお、<PLAYER>！"
+	para "ウツギ博士が新しい"
+	line "ポケモンを発見した"
+	cont "らしいぞ。"
 	done
 
 NewBarkTownRivalText1:
 	text "<……>"
-	para "這裡就是有名的"
-	line "空木寶可夢研究所"
-	cont "啊……"
+	para "ここがあの有名な"
+	line "ウツギポケモン研究所"
+	cont "なのか……"
 	done
 
 NewBarkTownRivalText2:
-	text "……你在看什麼？"
+	text "……何を見てるのさ？"
 	done
 
 NewBarkTownSignText:
-	text "若葉鎮"
-	para "吹著新開始之風"
-	line "的城鎮"
+	text "ワカバタウン"
+	para "始まりの風が吹く"
+	line "静かな町"
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "克莉絲的家"
+	text "クリスの家"
 	done
 
 NewBarkTownElmsLabSignText:
-	text "空木寶可夢研究所"
+	text "ウツギポケモン研究所"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "空木博士的家"
+	text "ウツギ博士の家"
 	done
 
 NewBarkTown_MapEvents:

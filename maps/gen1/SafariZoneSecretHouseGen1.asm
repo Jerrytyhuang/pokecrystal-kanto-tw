@@ -31,33 +31,33 @@ SafariSecretG1FishingGuruScript:
 
 
 SafariSecretG1WonText:
-	text "啊！終於來了！"
-	para "你是第一個"
-	line "找到秘密小屋"
-	cont "的人！"
-	para "我還在擔心"
-	line "沒有人能贏得"
-	cont "我們的活動獎品。"
-	para "恭喜你！"
-	line "你贏了！"
+	text "ああっ！ついに来た！"
+	para "秘密ハウスを見つけた"
+	line "最初のトレーナーは"
+	cont "きみだ！"
+	para "キャンペーンの賞品が"
+	line "誰にも渡らないかと"
+	cont "心配していたんだ。"
+	para "おめでとう！"
+	line "きみの勝ちだ！"
 	done
 
 SafariSecretG1SurfText:
-	text "秘傳學習器03"
-	line "是衝浪！"
-	para "寶可夢能載著你"
-	line "渡過水面！"
-	para "而且秘傳學習器"
-	line "不會用完！"
-	cont "可以一直使用！"
-	para "能贏得這麼棒的"
-	line "獎品，你真幸運！"
+	text "秘伝マシン03は"
+	line "なみのりだ！"
+	para "ポケモンがきみを乗せ"
+	line "海を渡れるぞ！"
+	para "しかも秘伝マシンは"
+	line "なくならない！"
+	cont "何度でも使えるぞ！"
+	para "こんなすごい賞品が"
+	line "当たって幸運だね！"
 	done
 
 SafariSecretG1NoRoomText:
-	text "你沒有空間"
-	line "放這麼棒的"
-	cont "獎品啊！"
+	text "こんなにすごい賞品を"
+	line "入れるスペースが"
+	cont "ないみたいだね！"
 	done
 SafariZoneSecretHouseGen1_MapEvents:
 	db 0, 0 ; filler

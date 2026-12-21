@@ -248,7 +248,7 @@ if DEF(_DEBUG)
 	jp StatsScreen_JoypadAction
 
 .HatchSoonString:
-	db "▶快要孵化了！@"
+	db "▶もうすぐ生まれる！@"
 endc
 
 StatsScreen_LoadPage:
@@ -723,23 +723,23 @@ LoadPinkPage:
 	ret
 
 .Status_Type:
-	db   "狀態/"
-	next "屬性/@"
+	db   "状態/"
+	next "タイプ/@"
 
 .OK_str:
 	db "正常@"
 
 .ExpPointStr:
-	db "經驗值@"
+	db "経験値@"
 
 .LevelUpStr:
-	db "距離升級@"
+	db "あと@"
 
 .ToStr:
-	db "到@"
+	db "で@"
 
 .PkrsStr:
-	db "病毒@"
+	db "ポケルス@"
 
 LoadGreenPage:
 	ld de, .Item
@@ -791,7 +791,7 @@ LoadGreenPage:
 	db "---@"
 
 .Move:
-	db "招式@"
+	db "わざ@"
 
 LoadBluePage:
 	call .PlaceOTInfo
@@ -848,10 +848,10 @@ LoadBluePage:
 	dw wBufferMonOT
 
 IDNoString:
-	db "<ID><ID2>@"
+	db "<ID>№@"
 
 OTString:
-	db "訓練家/@"
+	db "おや/@"
 
 StatsScreen_PlaceFrontpic:
 	ld hl, wTempMonDVs
@@ -1047,7 +1047,7 @@ if DEF(_DEBUG)
 	jr .placed_push_start
 
 .PushStartString:
-	db "▶按開始鍵@"
+	db "▶スタート@"
 
 .placed_push_start
 endc
@@ -1082,26 +1082,26 @@ endc
 	ret
 
 EggString:
-	db "蛋@"
+	db "タマゴ@"
 
 FiveQMarkString:
 	db "?????@"
 
 EggSoonString:
-	db   "裡面傳出聲音了。"
-	next "快要孵化了！@"
+	db   "中から音がする。"
+	next "もうすぐ生まれる！@"
 
 EggCloseString:
-	db   "偶爾會在裡面動。"
-	next "應該快孵化了。@"
+	db   "ときどき動いている。"
+	next "もうすぐ生まれそう。@"
 
 EggMoreTimeString:
-	db   "裡面會是什麼呢？"
-	next "還需要一些時間。@"
+	db   "何が入ってるかな？"
+	next "もう少しじかんがかかる。@"
 
 EggALotMoreTimeString:
-	db   "這顆蛋還需要"
-	next "很久才會孵化。@"
+	db   "このタマゴが生まれる"
+	next "にはじかんがかかる。@"
 
 StatsScreen_AnimateEgg:
 	call StatsScreen_GetAnimationParam

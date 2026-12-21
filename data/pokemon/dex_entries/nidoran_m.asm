@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
+	db "どくばり@" ; species name
 	dw 5, 90 ; height (dm), weight (hg)
 
-	db   "為了能第一時間"
-	next "察覺周圍的危險，"
-	next "會不斷地朝著四面"
+	db   "周りの危険をいち早く"
+	next "察知するため、"
+	next "大きな耳をいつも"
 
-	page "八方轉動那對大大的"
-	next "耳朵來傾聽"
-	next "周遭的動靜。@"
+	page "あちこちに動かして"
+	next "辺りの物音を"
+	next "聞き分けている。@"

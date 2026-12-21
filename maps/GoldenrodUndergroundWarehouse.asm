@@ -96,83 +96,83 @@ GoldenrodUndergroundWarehouseUltraBall:
 	itemball ULTRA_BALL
 
 GruntM24SeenText:
-	text "你是怎麼闖到這裡來"
-	line "的？"
-	para "沒辦法了，只好把你"
-	line "解決掉。"
+	text "よくここへ"
+	line "こられたな？"
+	para "しかたない、"
+	line "かたづけるか。"
 	done
 
 GruntM24BeatenText:
-	text "反過來被解決了……"
+	text "やられちまった……"
 	done
 
 GruntM24AfterBattleText:
-	text "火箭隊會繼續堅持下"
-	line "去，等待坂木老大回"
-	cont "來。"
-	para "不管付出什麼代價我"
-	line "們都會做到。"
+	text "サカキさまのきかんを"
+	line "まちつづけるのが"
+	cont "ロケット団だ。"
+	para "なにがあっても"
+	line "あきらめないぞ。"
 	done
 
 GruntM14SeenText:
-	text "別想再往前一步！"
-	para "我對敵人可不會手下"
-	line "留情，就算是小鬼也"
-	cont "一樣！"
+	text "とおさないぞ！"
+	para "てきならこどもでも"
+	line "ようしゃしないぞ！"
+	cont "いくぞ！"
 	done
 
 GruntM14BeatenText:
-	text "可惡！"
+	text "くそっ！"
 	done
 
 GruntM14AfterBattleText:
-	text "我輸了……"
-	para "坂木老大，請原諒我"
+	text "まけた……"
+	para "サカキさま、ゆるして"
 	line "！"
 	done
 
 GruntM15SeenText:
-	text "嘿嘿嘿！我記得你！"
-	para "你在我們基地把我修"
-	line "理得很慘呢！"
+	text "ヘヘヘ！おぼえてるぜ！"
+	para "アジトでひどいめに"
+	line "あわせてくれたな！"
 	done
 
 GruntM15BeatenText:
-	text "嘿嘿嘿！原來如此，"
-	line "就這點本事啊？"
+	text "ヘヘヘ！なんだ"
+	line "そのていどか？"
 	done
 
 GruntM15AfterBattleText:
-	text "嘿嘿嘿！打得真痛快"
-	line "！我會記住你的！"
+	text "ヘヘヘ！いいしょうぶ"
+	line "だったな！わすれんぞ！"
 	done
 
 DirectorIntroText:
-	text "局長：誰？什麼？你"
-	line "是來救我的嗎？"
-	para "太感謝你了！"
-	para "對了，廣播塔！廣播"
-	line "塔現在怎麼樣了？"
-	para "被火箭隊佔領了嗎？"
-	para "來，拿著這張鑰匙卡"
+	text "きょくちょう：だれだ？"
+	line "助けにきてくれたのか？"
+	para "ありがとう！"
+	para "そうだ、ラジオとうは"
+	line "どうなっているんだ？"
+	para "せんきょされたのか？"
+	para "さあ、このカードキーを"
 	line "！"
 	done
 
 DirectorCardKeyText:
-	text "局長：用這張卡就能"
-	line "打開3樓的鐵門了。"
+	text "きょくちょう：これで"
+	line "3階の扉がひらく。"
 	done
 
 DirectorAfterText:
-	text "拜託你一定要幫忙。"
-	para "要是讓他們控制了發"
-	line "射台，真不知道會做"
-	cont "出什麼事！"
-	para "搞不好他們還能用特"
-	line "殊電波控制寶可夢！"
-	para "我只能拜託你了。"
-	para "請救救廣播塔……還有"
-	line "全國所有的寶可夢！"
+	text "どうかたのんだぞ。"
+	para "電波塔をうばわれたら"
+	line "なにがおこるか"
+	cont "わからない！"
+	para "とくしゅなでんぱで"
+	line "ポケモンをあやつるかも"
+	para "たのめるのは君だけだ。"
+	para "ラジオとうとぜんこくの"
+	line "ポケモンをすくって！"
 	done
 
 GoldenrodUndergroundWarehouse_MapEvents:

@@ -239,209 +239,209 @@ SSAquaGrandpaApproachesPlayerMovement:
 	step_end
 
 SSAquaCaptainExhaustingText:
-	text "呼！謝謝你特地"
-	line "過來一趟。"
+	text "ふう！きてくれて"
+	line "ありがとうよ。"
 
-	para "陪那位小女孩玩"
-	line "可真是累死我了。"
+	para "あのこに"
+	line "つかれたよ。"
 	done
 
 SSAquaCaptainHowDoYouLikeText:
-	text "水流號搭起來"
-	line "感覺怎麼樣？"
+	text "アクアごうの"
+	line "のりごこちはどうだい？"
 
-	para "簡直就像在浪花上"
-	line "滑行一樣吧！"
+	para "なみのうえをすべる"
+	line "ようだろう！"
 	done
 
 SSAquaCantFindGranddaughterText:
-	text "喔，你好……"
+	text "ああ、こんにちは……"
 
-	para "我還是找不到"
-	line "我的孫女。"
+	para "まだまごむすめが"
+	line "みつからないんだ。"
 
-	para "只要她還在船上"
-	line "就好……"
+	para "ふねの中にいれば"
+	line "いいんだが……"
 
-	para "她是個精力充沛的"
-	line "孩子，我很擔心她"
-	cont "會不會打擾到別人"
+	para "げんきなこだし"
+	line "だれかにめいわく"
+	cont "かけていないか心配で"
 	cont "……"
 	done
 
 SSAquaEntertainedGranddaughterText:
-	text "是<PLAY_G>吧？"
-	line "聽說你陪我孫女"
-	cont "玩了一會兒。"
+	text "<PLAY_G>だね？"
+	line "まごのあそびあいてを"
+	cont "してくれたそうだね。"
 
-	para "真是太感謝你了！"
+	para "ありがとう！"
 	done
 
 SSAquaGrandpaHaveThisText:
-	text "對了！請你收下"
-	line "這個當作謝禮！"
+	text "そうだ！おれいに"
+	line "これをうけとってくれ！"
 	done
 
 SSAquaGrandpaTravellingText:
-	text "我們正在環遊世界"
-	line "呢。"
+	text "せかいじゅうを"
+	line "たびしているんだ。"
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "船長，陪我玩嘛，"
-	line "好不好？"
+	text "せんちょう、あそんで！"
+	line "ねえ、いいでしょ？"
 
-	para "好無聊喔！人家還"
-	line "想再多玩一下！"
+	para "つまんないよ！"
+	line "もっとあそびたい！"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "嗨！你要陪我玩嗎"
+	text "やあ！あそんでくれる？"
 	line "？"
 
-	para "……咦！"
+	para "……えっ！"
 
-	para "爺爺正在擔心我？"
+	para "じいちゃんがしんぱい？"
 
-	para "我得趕快回去！"
+	para "はやくもどらなきゃ！"
 
-	para "我要趕快去找爺爺"
+	para "おじいちゃんのとこへ！"
 	line "！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
-	text "爺爺，我在這裡！"
-	line "剛才我跟船長還有"
-	cont "這位大哥哥一起玩"
-	cont "喔！"
+	text "おじいちゃん、ここよ！"
+	line "せんちょうとお兄ちゃん"
+	cont "とあそんでいた"
+	cont "の！"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
-	text "爺爺，我在這裡！"
-	line "剛才我跟船長還有"
-	cont "這位大姊姊一起玩"
-	cont "喔！"
+	text "おじいちゃん、ここよ！"
+	line "せんちょうとお姉ちゃん"
+	cont "とあそんでいた"
+	cont "の！"
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "剛剛玩得好開心喔"
+	text "たのしかったよ！"
 	line "！"
 	done
 
 PokefanmColinSeenText:
-	text "喂，小朋友！要跟"
-	line "我來場對戰嗎？"
+	text "おおい、こぞう！"
+	line "しょうぶするか？"
 	done
 
 PokefanmColinBeatenText:
-	text "你很強耶！"
+	text "つよいな！"
 	done
 
 PokefanmColinAfterBattleText:
-	text "你一個人在旅行嗎"
+	text "ひとりでたびかい？"
 	line "？"
 
-	para "你媽媽不會擔心嗎"
+	para "ママはしんぱいしない？"
 	line "？"
 	done
 
 TwinsMegandpeg1SeenText:
-	text "你把人家當小寶寶"
-	line "嗎？太過分了！"
+	text "あかちゃんあつかい"
+	line "するなよ！"
 	done
 
 TwinsMegandpeg1BeatenText:
-	text "啊！我們輸了！"
+	text "ああん、まけた！"
 	done
 
 TwinsMegandpeg1AfterBattleText:
-	text "叫女孩子小寶寶"
-	line "是很沒禮貌的喔！"
+	text "おんなのこにあかちゃん"
+	line "なんてしつれいだぞ！"
 	done
 
 TwinsMegandpeg2SeenText:
-	text "人家才不是小寶寶"
+	text "あかちゃんじゃないわ！"
 	line "！"
 
-	para "這樣對淑女說話"
-	line "太失禮了！"
+	para "レディにたいして"
+	line "しつれいよ！"
 	done
 
 TwinsMegandpeg2BeatenText:
-	text "啊！我們輸了！"
+	text "ああん、まけた！"
 	done
 
 TwinsMegandpeg2AfterBattleText:
-	text "有時候小孩子還比"
-	line "大人聰明呢！"
+	text "こどもでもおとなより"
+	line "かしこいこともね！"
 	done
 
 PsychicRodneySeenText:
-	text "噓！我的大腦正在"
-	line "接收廣播訊號！"
+	text "しっ！ラジオでんぱを"
+	line "あたまがうけとってる！"
 	done
 
 PsychicRodneyBeatenText:
-	text "……我聽見聲音了！"
+	text "……きこえてきたぞ！"
 	done
 
 PsychicRodneyAfterBattleText:
-	text "原來如此，在高速"
-	line "船上也能聽見城都"
-	cont "的廣播呢。"
+	text "なるほど、ふねでも"
+	line "ジョウトのラジオが"
+	cont "きけるんだな。"
 	done
 
 PokefanmJeremySeenText:
-	text "你覺得呢？我的"
-	line "寶可夢很漂亮吧？"
+	text "どう？わたしの"
+	line "ポケモンきれいよね？"
 	done
 
 PokefanmJeremyBeatenText:
-	text "喔不！我美麗的"
-	line "寶可夢！"
+	text "ああっ！うつくしい"
+	line "わたしのポケモンが！"
 	done
 
 PokefanmJeremyAfterBattleText:
-	text "我得去寶可夢美容"
-	line "院幫牠們好好整理"
-	cont "一下才行！"
+	text "けづやサロンで"
+	line "きれいにしてあげ"
+	cont "なくちゃ！"
 	done
 
 PokefanfGeorgiaSeenText:
-	text "我要去百貨公司"
-	line "逛街，然後再……"
+	text "デパートでかいもの"
+	line "してから……"
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "咦，我剛才說要"
-	line "做什麼來著？"
+	text "あれ、なんだったっけ？"
+	line "わすれちゃったわ。"
 	done
 
 PokefanfGeorgiaAfterBattleText:
-	text "喔對了！我得去"
-	line "培育屋接回我的"
-	cont "寶可夢！"
+	text "そうだ！そだてやに"
+	line "あずけたポケモンを"
+	cont "むかえにいかなきゃ！"
 	done
 
 SupernerdShawnSeenText:
-	text "你身上都帶了哪些"
-	line "精靈球呢？"
+	text "どんなボールを"
+	line "もってるのかな？"
 	done
 
 SupernerdShawnBeatenText:
-	text "等等！停手！別打"
-	line "了，拜託！"
+	text "まって！やめてくれ！"
+	line "たのむよ！"
 	done
 
 SupernerdShawnAfterBattleText:
-	text "應該要依照不同"
-	line "情況，使用合適的"
-	cont "精靈球喔。"
+	text "ばしょにあわせて"
+	line "てきとうなボールを"
+	cont "つかいわけるといいよ。"
 	done
 
 SSAquaHasArrivedVermilionText:
-	text "高速船水流號已經"
-	line "抵達枯葉市了。"
+	text "アクアごうは"
+	line "クチバシティについた！"
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

@@ -1,59 +1,59 @@
 BeverlyAskNumber1Text:
-	text "你的瑪力露真是可"
-	line "愛又討人喜歡！"
+	text "マリルって"
+	line "とっても可愛いわね"
 
-	para "你一定跟我一樣超"
-	line "喜歡寶可夢吧！"
+	para "あなたもポケモンが"
+	line "大好きなのね！"
 
-	para "要不要交換電話號"
-	line "碼呢？"
+	para "でんわばんごうを"
+	line "教えてくれる？"
 
-	para "一起聊天一定會很"
-	line "開心的！"
+	para "お話できたら"
+	line "きっと楽しいわ！"
 	done
 
 BeverlyAskNumber2Text:
-	text "你的瑪力露真是可"
-	line "愛又討人喜歡！"
+	text "マリルって"
+	line "とっても可愛いわね"
 
-	para "我們一起聊天一定"
-	line "會很開心。"
+	para "お話できたら"
+	line "きっと楽しいわ。"
 
-	para "可以給我你的電話"
-	line "號碼嗎？"
+	para "でんわばんごう"
+	line "教えてくれる？"
 	done
 
 BeverlyNumberAcceptedText:
-	text "老實說，我也好想"
-	line "要一隻瑪力露。"
+	text "正直わたしもマリル"
+	line "がほしいのよ。"
 
-	para "不過有可愛的布魯"
-	line "陪著我也滿足了。"
+	para "でも可愛いブルーが"
+	line "いるから満足ね。"
 	done
 
 BeverlyNumberDeclinedText:
-	text "喔……真令人失望"
+	text "まあ…ざんねん。"
 	line "……"
 
-	para "再見了，瑪力露…"
+	para "バイバイ、マリル…"
 	done
 
 BeverlyPhoneFullText:
-	text "咦？你的電話簿容"
-	line "量已經滿了呢。"
+	text "あら？でんわ帳が"
+	line "いっぱいみたいね。"
 	done
 
 BeverlyGiftText:
-	text "啊？是<PLAYER>嗎"
-	line "？我在這裡等你呢"
+	text "あら、<PLAYER>！"
+	line "待ってたのよ。"
 
-	para "。我帶了一點小禮"
-	line "物給你。"
+	para "ちょっとしたお礼を"
+	line "あげるわね。"
 	done
 
 BeverlyPackFullText:
-	text "咦？你的包包滿了"
-	line "呢。"
+	text "あら？バッグが"
+	line "いっぱいみたいね。"
 
-	para "晚點再過來拿吧。"
+	para "また後できてね。"
 	done

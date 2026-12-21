@@ -1,18 +1,18 @@
 BikeShopPhoneCallerText:
-	text "嗨，<PLAY_G>！"
-	line "我們店的自行車"
+	text "やあ <PLAY_G>！"
+	line "うちの じてんしゃが"
 
-	para "銷量整個大爆發了"
-	line "呢！"
+	para "バカ売れ なんだよ！"
+	line "すごいよ！"
 
-	para "這全都要歸功於你"
-	line "騎著我們的自行車"
+	para "きみが うちの"
+	line "じてんしゃで あちこち"
 
-	para "到處幫忙宣傳的功"
-	line "勞。"
+	para "せんでん してくれた"
+	line "おかげ だよ。"
 
-	para "為了表達感謝，那"
-	line "輛自行車就送給你"
+	para "おれいに その"
+	line "じてんしゃをあげるよ。"
 
-	para "吧。再次謝謝你！"
+	para "ありがとう な！"
 	done

@@ -22,38 +22,38 @@ SoulHouseGrannyScript:
 	jumptextfaceplayer SoulHouseGrannyText
 
 MrFujiText:
-	text "富士：歡迎你。"
+	text "フジ「よくきたな。"
 
-	para "嗯…看得出你對"
-	line "寶可夢十分溫柔。"
+	para "うむ……きみは"
+	line "ポケモンにやさしいな。"
 
-	para "喜愛寶可夢的人"
-	line "都會來這裡祭拜"
-	cont "逝去的寶可夢。"
+	para "ポケモンをあいするひと"
+	line "がここへきて"
+	cont "はかまいりをするんだ。"
 
-	para "請也為牠們的靈魂"
-	line "哀悼祈禱吧。"
+	para "たましいに"
+	line "いのりをささげてくれ。"
 	done
 
 SoulHouseTeacherText:
-	text "這裡應該還有其他"
-	line "寶可夢的墓地。"
+	text "ここにはほかにも"
+	line "ポケモンのぼちがある。"
 
-	para "有很多房間只有"
-	line "富士老人能進去。"
+	para "フジろうじんしか"
+	line "はいれないへやも"
 	done
 
 SoulHouseLassText:
-	text "我跟媽媽一起來"
-	line "替寶可夢掃墓…"
+	text "たくさんあるんだ。"
+	line "おかあさんと一緒に"
 	done
 
 SoulHouseGrannyText:
-	text "陪我一起生活的"
-	line "那些寶可夢…"
+	text "おはかまいりにきたの…"
+	line "いっしょにくらした"
 
-	para "我愛牠們就像愛"
-	line "自己的孫子一樣…"
+	para "ポケモンたち……"
+	line "まごのようにだいじに"
 	done
 
 SoulHouse_MapEvents:

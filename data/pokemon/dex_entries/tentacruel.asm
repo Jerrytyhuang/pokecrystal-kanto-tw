@@ -1,10 +1,10 @@
-	db "水母@" ; species name
+	db "くらげ@" ; species name
 	dw 16, 550 ; height (dm), weight (hg)
 
-	db   "當那八十根觸手"
-	next "吸飽了海水之後，"
-	next "就會伸展開來化作"
+	db   "80本の触手が水を"
+	next "たっぷり吸い込むと"
+	next "大きく伸びていき、"
 
-	page "一張巨大的羅網，"
-	next "將獵物緊緊地"
-	next "困住並捕獲。@"
+	page "巨大な網のように"
+	next "獲物をしっかりと"
+	next "捕まえてしまう。@"

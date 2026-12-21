@@ -1,10 +1,10 @@
-	db "發酵@" ; species name
+	db "はっこう@" ; species name
 	dw 6, 205 ; height (dm), weight (hg)
 
-	db   "腳趾分泌出的液體"
-	next "能夠在岩石上腐蝕"
-	next "挖洞來築巢，"
+	db   "足の先から出る液で"
+	next "岩を溶かし穴を掘って"
+	next "巣を作る。"
 
-	page "把這種液體與樹果"
-	next "混合在一起還能"
-	next "釀成美味的飲料。@"
+	page "その液ときのみを"
+	next "混ぜるとおいしい"
+	next "飲み物になる。@"

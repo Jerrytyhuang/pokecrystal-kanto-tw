@@ -1,10 +1,10 @@
-	db "氣球@" ; species name
+	db "ふうせん@" ; species name
 	dw 10, 120 ; height (dm), weight (hg)
 
-	db   "覆蓋在全身的豐厚"
-	next "蓬鬆體毛摸起來"
-	next "實在太舒服了，"
+	db   "全身を覆うふわふわで"
+	next "やわらかな毛皮は"
+	next "触り心地が最高で、"
 
-	page "無論是誰只要摸過"
-	next "一次，就會愛不釋手"
-	next "怎麼樣都停不下來。@"
+	page "一度なでてしまうと"
+	next "もう手が離せなく"
+	next "なってしまう。@"

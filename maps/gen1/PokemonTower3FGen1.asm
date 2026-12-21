@@ -27,49 +27,49 @@ PokemonTower3FG1EscapeRope:
 	itemball ESCAPE_ROPE
 
 TrainerPokemonTower3FG1ASeenText:
-	text "嗚嗚……啊哇……"
-	line "呼呼……咕啊……"
+	text "うう……あわ……"
+	line "ふふ……ぐあ……"
 	done
 
 TrainerPokemonTower3FG1ABeatenText:
-	text "哇！"
-	line "我得救了！"
+	text "わっ！"
+	line "助かったわ！"
 	done
 
 TrainerPokemonTower3FG1AAfterText:
-	text "用西爾佛探測鏡"
-	line "就能看穿"
-	cont "幽靈的真面目。"
+	text "シルバースコープなら"
+	line "幽霊の正体が"
+	cont "はっきりわかるよ。"
 	done
 
 TrainerPokemonTower3FG1BSeenText:
-	text "嘻嘻嘻……"
-	line "咕哇啊！"
+	text "ひひひっ……"
+	line "ぐわああ！"
 	done
 
 TrainerPokemonTower3FG1BBeatenText:
-	text "嗯？"
-	line "我在做什麼？"
+	text "ん？"
+	line "私なにしてたの？"
 	done
 
 TrainerPokemonTower3FG1BAfterText:
-	text "對不起！"
-	line "我剛才被附身了！"
+	text "ごめんなさい！"
+	line "とりつかれてたの！"
 	done
 
 TrainerPokemonTower3FG1CSeenText:
-	text "退散吧！"
-	line "惡靈！"
+	text "退散せよ！"
+	line "悪霊め！"
 	done
 
 TrainerPokemonTower3FG1CBeatenText:
-	text "呼！"
-	line "惡靈離開了！"
+	text "ふうっ！"
+	line "悪霊は去ったわ！"
 	done
 
 TrainerPokemonTower3FG1CAfterText:
-	text "我的朋友們"
-	line "也被附身了！"
+	text "友達もみんな"
+	line "とりつかれてるの！"
 	done
 PokemonTower3FGen1_MapEvents:
 	db 0, 0 ; filler

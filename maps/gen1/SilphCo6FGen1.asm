@@ -98,118 +98,118 @@ SilphCo6FG1Door1Script:
 
 
 TrainerSilphCo6FG1ASeenText:
-	text "我是火箭四兄弟"
-	line "之一！"
+	text "おれはロケット四兄弟"
+	line "のひとりだ！"
 	done
 
 TrainerSilphCo6FG1ABeatenText:
-	text "熄火"
-	line "了！"
+	text "エンスト"
+	line "したぜ！"
 	done
 
 TrainerSilphCo6FG1AAfterText:
-	text "沒關係！"
-	line "我的兄弟們"
-	cont "會替我報仇！"
+	text "かまわん！"
+	line "兄貴たちがきっと"
+	cont "仇を取ってくれる！"
 	done
 
 TrainerSilphCo6FG1BSeenText:
-	text "那個可惡的"
-	line "社長！"
-	para "竟然想把我"
-	line "調到季克西分公司！"
+	text "あの憎たらしい"
+	line "社長め！"
+	para "おれをチクシ支店へ"
+	line "飛ばそうとしたんだ！"
 	done
 
 TrainerSilphCo6FG1BBeatenText:
-	text "可惡！"
+	text "くそっ！"
 	done
 
 TrainerSilphCo6FG1BAfterText:
-	text "季克西分公司？"
-	line "那可是在俄羅斯的"
-	cont "無人之地啊！"
+	text "チクシ支店だって？"
+	line "ロシアの何もない"
+	cont "ど田舎だぜ！"
 	done
 
 TrainerSilphCo6FG1CSeenText:
-	text "你敢背叛"
-	line "火箭隊？"
+	text "ロケット団を"
+	line "裏切る気か？"
 	done
 
 TrainerSilphCo6FG1CBeatenText:
-	text "你這"
-	line "叛徒！"
+	text "この"
+	line "裏切り者！"
 	done
 
 TrainerSilphCo6FG1CAfterText:
-	text "如果你站在"
-	line "正義那邊，"
-	cont "就是背叛邪惡！"
+	text "正義の味方に立つなら"
+	line "悪にとっては"
+	cont "裏切り者なのさ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptText:
-	text "火箭隊衝進來"
-	line "佔領了"
-	cont "這棟大樓！"
+	text "ロケット団が押し入り"
+	line "このビルを"
+	cont "占領したんだ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptAfterText:
-	text "好啦，"
-	line "該回去工作了！"
+	text "よし、"
+	line "仕事に戻るぞ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptText:
-	text "天啊，天啊。"
-	line "救救我！"
+	text "ああっ、大変だ。"
+	line "助けてくれ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptAfterText:
-	text "我們訂婚了！"
-	line "嘿嘿！"
+	text "わたし達婚約したの！"
+	line "うふふっ！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptText:
-	text "你看他！"
-	line "真是個膽小鬼！"
+	text "彼を見てよ！"
+	line "ほんとに怖がりなの！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptAfterText:
-	text "他太可憐了，"
-	line "我只好"
-	cont "嫁給他了！"
+	text "かわいそうだから"
+	line "私がお嫁さんに"
+	cont "なってあげるの！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptText:
-	text "火箭隊想用"
-	line "寶可夢征服"
-	cont "全世界！"
+	text "ロケット団はポケモン"
+	line "で世界征服を"
+	cont "企んでるんだ！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptAfterText:
-	text "火箭隊因為你"
-	line "逃走了！"
+	text "きみのおかげで"
+	line "ロケット団が逃げたよ"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptText:
-	text "他們一定是"
-	line "看上了西爾佛的"
-	cont "寶可夢產品。"
+	text "奴らの狙いはきっと"
+	line "シルフ社の"
+	cont "ポケモン製品だな。"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptAfterText:
-	text "等你長大了，"
-	line "來西爾佛公司"
-	cont "上班吧！"
+	text "大人になったら"
+	line "シルフ社で"
+	cont "働かないかい？"
 	done
 
 SilphCo6FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "扉が開いた！"
 	done
 
 SilphCo6FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "くそっ！"
+	line "カードキーが必要だ！"
 	done
 SilphCo6FGen1_MapEvents:
 	db 0, 0 ; filler

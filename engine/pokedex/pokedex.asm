@@ -1138,9 +1138,9 @@ Pokedex_DrawMainScreenBG:
 	ret
 
 String_SEEN:
-	db "看過@"
+	db "見つけた@"
 String_OWN:
-	db "擁有@"
+	db "つかまえた@"
 String_SELECT_OPTION:
 	db $3b, $48, $49, $4a, $44, $45, $46, $47 ; SELECT > OPTION
 	; fallthrough
@@ -1193,11 +1193,11 @@ Pokedex_DrawDexEntryScreenBG:
 .Number: ; unreferenced
 	db $5c, $5d, -1 ; No.
 .Height:
-	db "身高@"
+	db "高さ@"
 .Weight:
-	db "體重@"
+	db "重さ@"
 .MenuItems:
-	db "翻頁 分布 叫聲 列印@"
+	db "頁 分布 声 印刷@"
 
 Pokedex_DrawOptionScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1228,16 +1228,16 @@ Pokedex_DrawOptionScreenBG:
 	db $3b, "        ", $3c, -1
 
 .TitleTW:
-	db "選項@"
+	db "モード@"
 
 .Modes:
-	db   "新圖鑑模式"
-	next "舊圖鑑模式"
-	next "字母模式"
+	db   "新型図鑑モード"
+	next "旧型図鑑モード"
+	next "あいうえお順"
 	db   "@"
 
 .UnownMode:
-	db "未知圖騰模式@"
+	db "アンノーンモード@"
 
 Pokedex_DrawSearchScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1268,19 +1268,19 @@ Pokedex_DrawSearchScreenBG:
 	db $3b, "        ", $3c, -1
 
 .TitleTW:
-	db "搜尋@"
+	db "検索@"
 
 .TypeLeftRightArrows:
 	db $3d, "        ", $3e, -1
 
 .Types:
-	db   "屬性一"
-	next "屬性二"
+	db   "タイプ１"
+	next "タイプ２"
 	db   "@"
 
 .Menu:
-	db   "開始搜尋!!"
-	next "取消"
+	db   "検索開始！"
+	next "やめる"
 	db   "@"
 
 Pokedex_DrawSearchResultsScreenBG:
@@ -1774,20 +1774,20 @@ Pokedex_DisplayModeDescription:
 	dw .UnownMode
 
 .NewMode:
-	db   "依照進化順序"
-	next "排列寶可夢。@"
+	db   "進化の順に"
+	next "並べる。@"
 
 .OldMode:
-	db   "依照官方編號"
-	next "排列寶可夢。@"
+	db   "図鑑番号順に"
+	next "並べる。@"
 
 .ABCMode:
-	db   "依照名字"
-	next "排列寶可夢。@"
+	db   "名前順に"
+	next "並べる。@"
 
 .UnownMode:
-	db   "依照捕捉順序"
-	next "排列未知圖騰。@"
+	db   "捕まえた順に"
+	next "アンノーンを並べる。@"
 
 Pokedex_DisplayChangingModesMessage:
 	xor a
@@ -1809,8 +1809,8 @@ Pokedex_DisplayChangingModesMessage:
 	ret
 
 String_ChangingModesPleaseWait:
-	db   "切換模式中，"
-	next "請稍候。@"
+	db   "切替中です。"
+	next "お待ちください。@"
 
 Pokedex_PlaceInvertedText:
 ; Kanto TW: PlaceString with 12x12 glyphs drawn white-on-black like the
@@ -2019,8 +2019,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	ret
 
 .TypeNotFound:
-	db   "找不到這種"
-	next "屬性的寶可夢。@"
+	db   "そのタイプの"
+	next "ポケモンはいません。@"
 
 Pokedex_UpdateCursorOAM:
 	ld a, [wCurDexMode]

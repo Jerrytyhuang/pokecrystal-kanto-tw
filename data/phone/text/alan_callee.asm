@@ -1,57 +1,57 @@
 AlanAnswerPhoneText:
-	text "對，我是@"
+	text "はい、@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "是<PLAY_G>嗎？"
-	line "早安！"
+	para "<PLAY_G>？"
+	line "おはよう！"
 	done
 
 AlanAnswerPhoneDayText:
-	text "對，我是@"
+	text "はい、@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "是<PLAY_G>嗎？"
+	para "<PLAY_G>？"
 	done
 
 AlanAnswerPhoneNiteText:
-	text "對，我是@"
+	text "はい、@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "是<PLAY_G>嗎？"
-	line "晚安！"
+	para "<PLAY_G>？"
+	line "こんばんは！"
 	done
 
 AlanGreetText:
-	text "你好！是我，"
+	text "もしもし、ぼく"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AlanGreetDayText:
-	text "你好！是我，"
+	text "もしもし、ぼく"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AlanGreetNiteText:
-	text "你好！是我，"
+	text "もしもし、ぼく"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AlanGenericText:
-	text "<PLAY_G>，你有好"
-	line "好培育寶可夢嗎？"
+	text "<PLAY_G>、"
+	line "ポケモン元気？"
 
-	para "我在書上讀過，收"
-	line "服的寶可夢都要用"
+	para "本に書いてたよ。"
+	line "ポケモンは"
 
-	para "愛與細心去培育才"
-	line "行喔。"
+	para "愛をこめて"
+	line "育ててあげよう。"
 	done

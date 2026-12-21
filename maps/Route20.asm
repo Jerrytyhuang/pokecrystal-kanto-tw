@@ -50,59 +50,59 @@ CinnabarGymSign:
 	jumptext CinnabarGymSignText
 
 SwimmerfNicoleSeenText:
-	text "在水裡感覺身體"
-	line "變輕好多呢。"
+	text "水の中だと体が"
+	line "軽く感じるわ。"
 	done
 
 SwimmerfNicoleBeatenText:
-	text "啊，糟了！"
+	text "あっ しまった！"
 	done
 
 SwimmerfNicoleAfterBattleText:
-	text "游泳可以鍛鍊到"
-	line "全身喔。"
+	text "水泳は全身の"
+	line "運動になるの。"
 
-	para "對身體真的很好。"
+	para "体にとてもいいわ。"
 	done
 
 SwimmerfLoriSeenText:
-	text "收集了這麼多道館"
-	line "徽章，真了不起！"
+	text "バッジをたくさん"
+	line "持ってるのね！"
 
-	para "我們來對戰吧！"
+	para "ひと勝負しましょ！"
 	done
 
 SwimmerfLoriBeatenText:
-	text "不會吧！"
+	text "うそでしょ！"
 	done
 
 SwimmerfLoriAfterBattleText:
-	text "衝浪已經不是水裡"
-	line "唯一能用的秘傳"
-	cont "招式了喔。"
+	text "水上でのひでん技は"
+	line "なみのりだけじゃ"
+	cont "ないんだって。"
 	done
 
 SwimmermCameronSeenText:
-	text "要一路游到城都"
-	line "果然還是不可能吧"
+	text "ジョウトまで泳ぐのは"
+	line "やっぱりムリかな。"
 	done
 
 SwimmermCameronBeatenText:
-	text "哎呀！"
+	text "あらら！"
 	done
 
 SwimmermCameronAfterBattleText:
-	text "除了大海之外，"
-	line "我也能在池塘和"
-	cont "河流裡游泳。"
+	text "海だけじゃなくて"
+	line "池や川でも"
+	cont "泳げるのよ。"
 	done
 
 CinnabarGymSignText:
-	text "這塊牌子上寫著"
-	line "什麼？"
+	text "この看板になんて"
+	line "書いてあるのかな？"
 
-	para "紅蓮道館"
-	line "館主：夏伯"
+	para "グレンジム"
+	line "リーダー:カツラ"
 	done
 
 Route20_MapEvents:

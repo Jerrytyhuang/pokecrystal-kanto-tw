@@ -92,103 +92,103 @@ PewterCityG1Sign:
 	jumptext PewterCityG1SignText
 
 PewterCityG1CooltrainerFText:
-	text "聽說皮皮是從"
-	line "月亮來的！"
-	para "月之石掉到"
-	line "月見山之後，"
-	cont "牠們就出現了。"
+	text "ピッピは月から来たと"
+	line "いう噂があるの！"
+	para "月の石がお月見山に"
+	line "落ちてから"
+	cont "現れたそうよ。"
 	done
 
 PewterCityG1CooltrainerMText:
-	text "這裡認真的"
-	line "訓練家不多！"
-	para "大家都像捕蟲"
-	line "少年那樣玩玩，"
-	para "不過尼比道館的"
-	line "小剛可是非常"
-	cont "投入的！"
+	text "ここには本気の"
+	line "トレーナーは少ないぜ"
+	para "みんな虫とり少年"
+	line "みたいな連中だが、"
+	para "ニビジムのタケシは"
+	line "かなり本気の男だぜ！"
+	cont "（ほんとだぞ！）"
 	done
 
 PewterCityG1DidYouCheckMuseumText:
-	text "你去過博物館"
-	line "了嗎？"
+	text "博物館には"
+	line "もう行ったかい？"
 	done
 
 PewterCityG1FossilsAmazingText:
-	text "月見山的化石"
-	line "很驚人吧？"
+	text "お月見山の化石は"
+	line "すごいだろう？"
 	done
 
 PewterCityG1YouHaveToGoText:
-	text "真的嗎？"
-	line "你一定要去看看！"
-	para "就在那邊！"
-	line "要買門票，"
-	cont "但很值得喔！"
+	text "本当かい？"
+	line "ぜひ行ってみるといい"
+	para "すぐそこにあるぜ！"
+	line "入館料はかかるけど"
+	cont "見る価値はあるさ！"
 	done
 
 PewterCityG1WhatAmIDoingText:
-	text "噓——！"
-	line "你知道我在"
-	cont "做什麼嗎？"
+	text "しーっ！"
+	line "何をしているか"
+	cont "分かるかい？"
 	done
 
 PewterCityG1ThatsRightText:
-	text "沒錯！"
-	line "這可是苦差事！"
+	text "そうさ！"
+	line "大変な作業なんだぜ！"
 	done
 
 PewterCityG1SprayingRepelText:
-	text "我在噴除蟲噴霧，"
-	line "不讓寶可夢跑進"
-	cont "我的花園！"
+	text "むしよけスプレーで"
+	line "庭にポケモンが"
+	cont "来ないようにしてるの"
 	done
 
 PewterCityG1YoungsterFollowMeText:
-	text "你是訓練家吧？"
-	para "小剛正在找"
-	line "新的挑戰者！"
-	para "先去道館"
-	line "挑戰他吧！"
+	text "きみトレーナーかい？"
+	para "タケシが新しい"
+	line "挑戦者を待ってるぞ！"
+	para "まずジムに"
+	line "挑戦してみなよ！"
 	done
 
 PewterCityG1YoungsterTakeOnText:
-	text "有實力的話，"
-	line "就去挑戰下一個"
-	cont "道館吧！"
+	text "腕に自信があれば"
+	line "次のジムへ"
+	cont "挑戦するといいさ！"
 	done
 
 PewterCityG1TrainerTipsText:
-	text "訓練家小提示"
-	para "只要上場參加"
-	line "對戰，就算時間"
-	cont "很短，寶可夢也"
-	cont "能得到經驗值！"
+	text "トレーナーへの助言"
+	para "ほんの少しだけでも"
+	line "勝負に出れば"
+	cont "そのポケモンも"
+	cont "経験値をもらえるぞ！"
 	done
 
 PewterCityG1PoliceNoticeText:
-	text "注意！"
-	para "月見山有小偷"
-	line "在偷寶可夢化石！"
-	para "有任何消息請"
-	line "通報尼比警局！"
+	text "ちゅうい！"
+	para "お月見山で化石を"
+	line "盗む泥棒が出た！"
+	para "情報があれば"
+	line "ニビ警察へ連絡を！"
 	done
 
 PewterCityG1MuseumSignText:
-	text "尼比科學博物館"
+	text "ニビ科学博物館"
 	done
 
 PewterCityG1GymSignText:
-	text "尼比市"
-	line "寶可夢道館"
-	cont "館主：小剛"
-	para "堅如磐石的"
-	line "寶可夢訓練家！"
+	text "ニビシティ"
+	line "ポケモンジム"
+	cont "リーダー タケシ"
+	para "硬い意思の"
+	line "ポケモントレーナー！"
 	done
 
 PewterCityG1SignText:
-	text "尼比市"
-	line "灰色岩石之城"
+	text "ニビシティ"
+	line "灰色い石の街"
 	done
 
 PewterCityGen1_MapEvents:

@@ -16,26 +16,26 @@ FishingDudesHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 FishingDudeText:
-	text "我是釣魚兄弟大哥。"
+	text "オレはつりきょうだいの"
 
-	para "你有見過憤怒之湖的"
-	line "釣魚名人嗎？"
+	para "いちばんうえのあにさ。"
+	line "いかりのみずうみの"
 
-	para "他的夢想是親眼看到"
-	line "世界最大的鯉魚王。"
+	para "つりめいじんにあったか"
+	line "せかいいちおおきな"
 
-	para "你有釣到鯉魚王時，"
-	line "可以拿給他看看喔。"
+	para "コイキングをみるのが"
+	line "かれのゆめなんだ。"
 
-	para "說不定你真的能釣到"
-	line "他夢寐以求的大魚！"
+	para "つりあげたら"
+	line "みせてあげるといいぞ。"
 	done
 
 FishingDudesHousePhotoText:
-	text "這是人們在釣魚的"
-	line "照片……"
+	text "つりをしているひとの"
+	line "しゃしんだ……"
 
-	para "大家玩得非常開心。"
+	para "たのしそうにみえる。"
 	done
 
 VermilionFishingSpeechHouse_MapEvents:

@@ -112,11 +112,11 @@ _BillsPC:
 	dw .strings
 
 .strings
-	db "領取寶可夢@"
-	db "存放寶可夢@"
-	db "更換盒子@"
-	db "移動寶可夢@"
-	db "再見！@"
+	db "つれていく@"
+	db "あずける@"
+	db "ボックスかえる@"
+	db "せいりする@"
+	db "じゃあな！@"
 
 .Jumptable:
 	dw BillsPC_WithdrawMenu

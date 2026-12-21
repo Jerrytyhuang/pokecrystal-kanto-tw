@@ -1,10 +1,10 @@
-	db "野豬@" ; species name
+	db "いのしし@" ; species name
 	dw 11, 558 ; height (dm), weight (hg)
 
-	db   "雖然四肢很短小，"
-	next "但那雙粗糙堅固的"
-	next "蹄子讓牠即使走在"
+	db   "手足は短いが、"
+	next "ザラザラした頑丈な"
+	next "ひづめのおかげで"
 
-	page "結冰滑溜的地面上"
-	next "也能穩穩站住，"
-	next "完全不會滑倒。@"
+	page "ツルツルに凍った"
+	next "氷の地面でも滑らず"
+	next "しっかり歩ける。@"

@@ -271,31 +271,31 @@ ENDM
 	cp FIRST_REGULAR_TEXT_CHAR
 	jr nc, .place
 ; dakuten or handakuten
-	cp 'パ'
+	cp $40
 	jr nc, .handakuten
 ; dakuten
 	cp FIRST_HIRAGANA_DAKUTEN_CHAR
 	jr nc, .hiragana_dakuten
 ; katakana dakuten
-	add 'カ' - 'ガ'
+	add $85 - $05
 	jr .place_dakuten
 
 .hiragana_dakuten
-	add 'か' - 'が'
+	add $b6 - $26
 .place_dakuten
 	ld b, 'ﾞ' ; dakuten
 	call Diacritic
 	jr .place
 
 .handakuten
-	cp 'ぱ'
+	cp $44
 	jr nc, .hiragana_handakuten
 ; katakana handakuten
-	add 'ハ' - 'パ'
+	add $99 - $40
 	jr .place_handakuten
 
 .hiragana_handakuten
-	add 'は' - 'ぱ'
+	add $ca - $44
 .place_handakuten
 	ld b, 'ﾟ' ; handakuten
 	call Diacritic
@@ -422,7 +422,7 @@ RocketCharText::  db "ROCKET@"
 PlacePOKeText::   db "POKé@"
 KougekiText::     db "こうげき@"
 SixDotsCharText:: db "……@"
-EnemyText::       db "對方的@"
+EnemyText::       db "相手の@"
 PlacePKMNText::   db "<PK><MN>@"
 PlacePOKEText::   db "<PO><KE>@"
 String_Space::    db " @"
@@ -1082,11 +1082,11 @@ TextCommand_DAY::
 	dw .Fri
 	dw .Satur
 
-.Sun:    db "週日@"
-.Mon:    db "週一@"
-.Tues:   db "週二@"
-.Wednes: db "週三@"
-.Thurs:  db "週四@"
-.Fri:    db "週五@"
-.Satur:  db "週六@"
-.Day:    db "@"
+.Sun:    db "日曜@"
+.Mon:    db "月曜@"
+.Tues:   db "火曜@"
+.Wednes: db "水曜@"
+.Thurs:  db "木曜@"
+.Fri:    db "金曜@"
+.Satur:  db "土曜@"
+.Day:    db "日@"

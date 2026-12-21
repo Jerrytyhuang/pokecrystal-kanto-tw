@@ -1,10 +1,10 @@
-	db "鳥@" ; species name
+	db "とり@" ; species name
 	dw 11, 300 ; height (dm), weight (hg)
 
-	db   "會在空中緩緩地"
-	next "盤旋繞圈飛行，"
-	next "同時總是保持著"
+	db   "空をゆっくりと旋回"
+	next "しながら飛び回り、"
+	next "いつも鋭い警戒心で"
 
-	page "敏銳的警戒心，"
-	next "仔細搜尋著地面"
-	next "上的獵物行蹤。@"
+	page "地面にいる獲物の"
+	next "動きを注意深く"
+	next "探し続けている。@"

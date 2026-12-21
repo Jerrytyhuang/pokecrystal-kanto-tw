@@ -70,59 +70,59 @@ HappinessRatersHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodHappinessRaterTeacherText:
-	text "只要你用心對待寶可"
-	line "夢，牠們一定也會用"
-	cont "愛回報你的。"
-	para "嗯？讓我看看你的"
+	text "ポケモンをたいせつに"
+	line "していればきっと"
+	cont "あいじょうをかえすわ。"
+	para "ん？ちょっとみせて。"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:
-	text "牠看起來好開心！一"
-	line "定非常喜歡你喔！"
+	text "すごくしあわせそう！"
+	line "だいすきみたいね！"
 	done
 
 GoldenrodHappinessRatingText_ReallyTrustsYou:
-	text "我感覺得到牠非常信"
-	line "任你呢。"
+	text "あなたをすごく"
+	line "しんらいしてるみたい。"
 	done
 
 GoldenrodHappinessRatingText_SortOfHappy:
-	text "牠對你很親近，看起"
-	line "來挺開心的。"
+	text "あなたになついてて"
+	line "たのしそうにしてるわ。"
 	done
 
 GoldenrodHappinessRatingText_QuiteCute:
-	text "真是隻可愛的寶可夢"
-	line "呢。"
+	text "かわいいポケモン"
+	line "よねえ。"
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "你要對牠更好一點喔"
-	line "，牠還不太習慣你呢"
+	text "もっとやさしくして。"
+	line "まだなれてないみたい。"
 	cont "。"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
-	text "牠好像不太喜歡你，"
-	line "看起來有點兇呢……"
+	text "あまりすきじゃない"
+	line "みたい。こわいかお……"
 	done
 
 GoldenrodHappinessRaterPokefanMText:
-	text "我一直輸掉對戰，害"
-	line "我的寶可夢老是瀕死"
+	text "しょうぶにまけてばかり"
+	line "でひんしにさせすぎた。"
 	cont "……"
-	para "也許這就是我的寶可"
-	line "夢不太喜歡我的原因"
-	cont "吧……"
+	para "だからポケモンが"
+	line "なついてくれないのか"
+	cont "しら……"
 	done
 
 GoldenrodHappinessRaterTwinText:
-	text "每次我給寶可夢用道"
-	line "具，牠看起來都超開"
-	cont "心的！"
+	text "どうぐをつかうと"
+	line "ポケモンがいつも"
+	cont "すごくよろこぶのよ！"
 	done
 
 GoldenrodHappinessRater_MapEvents:

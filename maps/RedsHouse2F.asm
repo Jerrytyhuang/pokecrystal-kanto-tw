@@ -28,16 +28,16 @@ RedsHouse2FPCScript:
 	jumptext RedsHouse2FPCText
 
 RedsHouse2FN64Text:
-	text "<PLAYER>玩了一下"
-	line "超級任天堂。"
+	text "<PLAYER>は"
+	line "スーファミであそんだ！"
 
-	para "還是先出門吧，"
-	line "沒時間再玩了！"
+	para "そろそろでかけよう。"
+	line "あそんでるひまはない！"
 	done
 
 RedsHouse2FPCText:
-	text "電腦還沒開始用，"
-	line "螢幕是黑的。"
+	text "パソコンはまだ"
+	line "でんげんがきれている。"
 	done
 
 RedsHouse2F_MapEvents:

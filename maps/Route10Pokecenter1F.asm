@@ -35,33 +35,33 @@ Route10Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
 Route10Pokecenter1FGentlemanText:
-	text "洞穴旁邊就有"
-	line "寶可夢中心？"
+	text "洞窟の横に"
+	line "ポケモンセンター？"
 
-	para "真是太方便了！"
+	para "すごく便利だね！"
 	done
 
 Route10Pokecenter1FGymGuideText:
-	text "發電廠的廠長正在找"
-	line "很強的訓練家幫忙。"
+	text "発電所の所長が"
+	line "強い人を捜してる。"
 
-	para "好像有東西被偷了，"
-	line "需要幫忙拿回來。"
+	para "何か盗まれたみたいで"
+	line "取り返したいらしい。"
 	done
 
 Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
-	text "聽說火箭隊在城都"
-	line "重新集結，但很快就"
-	cont "又解散了。"
+	text "ロケット団がジョウト"
+	line "で復活したがすぐ"
+	cont "解散したらしい。"
 
-	para "我都不知道這件事。"
+	para "知らなかったよ。"
 	done
 
 Route10Pokecenter1FCooltrainerFText:
-	text "走出去就能看到一棟"
-	line "大建築物的屋頂。"
+	text "外に出ると大きな"
+	line "建物の屋根が見える。"
 
-	para "那就是無人發電廠。"
+	para "そこが無人発電所だ。"
 	done
 
 Route10Pokecenter1F_MapEvents:

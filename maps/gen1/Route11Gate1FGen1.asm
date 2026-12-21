@@ -11,14 +11,14 @@ Route11Gate1FG1GuardScript:
 	jumptextfaceplayer Route11Gate1FG1GuardScriptText
 
 Route11Gate1FG1GuardScriptText:
-	text "抓了很多寶可夢以後"
+	text "たくさん捕まえると"
 	line "，"
-	cont "想名字很傷腦筋吧？"
-	para "紫苑鎮有個人"
-	line "會幫寶可夢的"
-	cont "暱稱打分數。"
-	para "他也能幫你"
-	line "改名字喔！"
+	cont "名前つけが大変だろ？"
+	para "シオンタウンに"
+	line "ニックネームを"
+	cont "評価する人がいるぞ。"
+	para "名前を変えて"
+	line "もらうこともできる！"
 	done
 Route11Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

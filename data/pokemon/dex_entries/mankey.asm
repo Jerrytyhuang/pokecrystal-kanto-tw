@@ -1,10 +1,10 @@
-	db "豬猴@" ; species name
+	db "ぶたざる@" ; species name
 	dw 5, 280 ; height (dm), weight (hg)
 
-	db   "習慣在樹梢上過著"
-	next "群居的生活。"
-	next "一旦和同伴走散而"
+	db   "きのうえのむれで"
+	next "くらしている。"
+	next "なかまからはぐれて"
 
-	page "落單，就會因為"
-	next "感到孤單寂寞而"
-	next "氣得暴跳如雷。@"
+	page "1ぴきになると"
+	next "さみしくなって"
+	next "おこりだしてしまう。@"

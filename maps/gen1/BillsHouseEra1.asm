@@ -73,68 +73,68 @@ BillsHouseG1BillScript:
 
 
 BillsHouseG1NotAPokemonText:
-	text "嗨！我是寶可夢……"
-	para "……才怪！"
-	para "叫我正輝！我是如假"
-	line "包換的寶可夢狂！喂"
+	text "やあ！ぼくは ポケモン…"
+	para "…なんて ウソさ！"
+	para "マサキだ！しんじつの"
+	line "ポケモンマニアさ！おい"
 	cont "！"
-	para "幹嘛用那種懷疑的眼"
-	line "神看我？"
-	para "我沒騙你，我的實驗"
-	line "失敗，跟寶可夢合體"
-	cont "了！"
-	para "怎麼樣？幫我一下吧"
+	para "なんだよ その うたがう"
+	line "めつきは？"
+	para "ウソじゃ ないって！"
+	line "じっけんで ポケモンと"
+	cont "がったい しちまった！"
+	para "たのむ！てつだってくれ"
 	line "！"
 	done
 
 BillsHouseG1GottaHelpText:
-	text "不要！？拜託啦，幫"
-	line "幫我這個大麻煩的人"
-	cont "嘛！"
-	para "你說呢，老兄？拜託"
-	line "？好嗎？好！"
+	text "いやだと！？たのむよ！"
+	line "こまってる ぼくを"
+	cont "たすけて くれよな！"
+	para "なあ あいぼう？たのむ"
+	line "よ！いいだろ？よし！"
 	done
 
 BillsHouseG1UseSeparatorText:
-	text "等我進到傳送裝置裡"
-	line "，你就去我的電腦，"
-	cont "執行細胞分離系統！"
+	text "ぼくが てんそうきに"
+	line "はいったら パソコンで"
+	cont "さいぼうぶんり して！"
 	done
 
 BillsHouseG1RunSeparatorText:
-	text "<PLAYER>執行了"
-	line "細胞分離系統！"
+	text "<PLAYER>は パソコンで"
+	line "さいぼうぶんり した！"
 	done
 
 BillsHouseG1PCText:
-	text "是正輝的電腦。"
+	text "マサキの パソコンだ。"
 	done
 
 BillsHouseG1ThankYouText:
-	text "正輝：太好了！"
-	para "謝啦，老兄！我欠你"
-	line "一次！"
-	para "你是來看我的寶可夢"
-	line "收藏的吧？"
-	para "不是嗎？真可惜。"
-	para "我得謝謝你……對了，"
-	line "這個給你吧。"
+	text "マサキ：やったー！"
+	para "ありがとう あいぼう！"
+	line "おれい するぜ！"
+	para "ぼくの ポケモン"
+	line "コレクションを みに？"
+	para "ちがうのか…ざんねん。"
+	para "おれい を しないと…"
+	line "そうだ これ やるよ。"
 	done
 
 BillsHouseG1NoRoomText:
-	text "你的東西太多了啦，"
-	line "老兄！"
+	text "持ち物がいっぱいだぜ"
+	line "あいぼう！"
 	done
 
 BillsHouseG1GoInsteadText:
-	text "那艘豪華客輪聖特安"
-	line "努號停在枯葉市。"
-	para "船上的乘客全都是訓"
-	line "練家！"
-	para "他們邀請我去參加派"
-	line "對，可是我受不了那"
-	cont "種正式場合。"
-	para "你何不替我去呢？"
+	text "ごうかきゃくせん の"
+	line "サントアンヌ号だよ。"
+	para "じょうきゃくは みんな"
+	line "トレーナー なんだ！"
+	para "パーティーに よばれた"
+	line "けど かしこまったのは"
+	cont "にがて なんだよね。"
+	para "代わりに行ってきてよ！"
 	done
 BillsHouseEra1_MapEvents:
 	db 0, 0 ; filler

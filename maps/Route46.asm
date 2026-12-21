@@ -175,73 +175,73 @@ Route46FruitTree2:
 	fruittree FRUITTREE_ROUTE_46_2
 
 HikerBaileySeenText:
-	text "好啦！"
-	line "讓你見識山上"
-	cont "寶可夢的力量！"
+	text "よし！"
+	line "山のポケモンの"
+	cont "ちからをみせてやる！"
 	done
 
 HikerBaileyBeatenText:
-	text "饒了我吧！"
-	line "我見識到"
-	cont "你的力量了！"
+	text "まいった！"
+	line "きみのちからを"
+	cont "みとめるぜ！"
 	done
 
 HikerBaileyAfterBattleText:
-	text "結束了。"
-	line "我不在意。"
-	cont "我們登山男"
-	cont "就是這樣。"
+	text "おしまいだ。"
+	line "きにしないぜ。"
+	cont "やまおとことは"
+	cont "そういうものさ。"
 	done
 
 CamperTedSeenText:
-	text "我也在培育"
-	line "寶可夢！"
-	para "要跟我對戰嗎？"
+	text "あたしもポケモンを"
+	line "そだてているの！"
+	para "しょうぶしてくれる？"
 	done
 
 CamperTedBeatenText:
-	text "什……？"
+	text "なっ……？"
 	done
 
 CamperTedAfterBattleText:
-	text "我盡力了，"
-	line "可是還差一點。"
-	para "不找藉口，"
-	line "我承認我輸了。"
+	text "がんばったけど"
+	line "あとすこしだった。"
+	para "いいわけはしないわ。"
+	line "あたしのまけよ。"
 	done
 
 PicnickerErin1SeenText:
-	text "我也在培育"
-	line "寶可夢！"
-	para "要跟我對戰嗎？"
+	text "あたしもポケモンを"
+	line "そだてているの！"
+	para "しょうぶしてくれる？"
 	done
 
 PicnickerErin1BeatenText:
-	text "哎呀，可惡！"
+	text "あーっ、くやしい！"
 	done
 
 PicnickerErinAfterBattleText:
-	text "我去過很多道館，"
-	line "不過我最喜歡"
-	cont "滿金市的道館。"
-	para "裡面開滿了"
-	line "漂亮的花！"
+	text "いろんなジムを"
+	line "まわったけど"
+	cont "コガネジムがいちばん。"
+	para "きれいなはなが"
+	line "いっぱいなの！"
 	done
 
 PicnickerErin2BeatenText:
-	text "嗚……"
-	line "我老是輸！"
-	para "只好更努力了！"
-	para "總之，謝謝你"
-	line "一次又一次"
-	cont "跟我對戰。"
-	cont "這是上次說好"
-	cont "的禮物。"
+	text "うう……"
+	line "いつもまけちゃう！"
+	para "もっとがんばるわ！"
+	para "とにかくなんども"
+	line "しょうぶしてくれて"
+	cont "ありがとう。"
+	cont "これ、やくそくの"
+	cont "プレゼントよ。"
 	done
 
 Route46SignText:
-	text "46號道路"
-	para "前方是山路"
+	text "46ばんどうろ"
+	para "このさき やまみち"
 	done
 
 Route46_MapEvents:

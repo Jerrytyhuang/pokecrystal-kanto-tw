@@ -15,23 +15,23 @@ CeladonHotelSuperNerdScript:
 	jumptextfaceplayer CeladonHotelSuperNerdScriptText
 
 CeladonHotelGrannyScriptText:
-	text "寶可夢？不，"
-	line "這裡是給人住的"
-	cont "旅館喔。"
-	para "已經客滿了。"
+	text "ポケモン？いや、"
+	line "ここは人が泊まる"
+	cont "ホテルだよ。"
+	para "もう満室だ。"
 	done
 
 CeladonHotelBeautyScriptText:
-	text "我跟我弟弟"
-	line "還有男朋友"
-	cont "一起來度假。"
-	para "玉虹市真是"
-	line "漂亮的城市！"
+	text "弟と"
+	line "かれしといっしょに"
+	cont "りょこうなの。"
+	para "タマムシシティは"
+	line "すてきなまちね！"
 	done
 
 CeladonHotelSuperNerdScriptText:
-	text "她為什麼要"
-	line "帶她弟弟來啊？"
+	text "どうして弟を"
+	line "つれてきたのかな？"
 	done
 CeladonHotelGen1_MapEvents:
 	db 0, 0 ; filler

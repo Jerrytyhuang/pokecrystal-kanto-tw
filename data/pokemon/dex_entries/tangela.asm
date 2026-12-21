@@ -1,10 +1,10 @@
-	db "藤蔓@" ; species name
+	db "ツルじょう@" ; species name
 	dw 10, 350 ; height (dm), weight (hg)
 
-	db   "在戰鬥的過程中，"
-	next "會不斷地扭動身上"
-	next "纏繞著的藍色藤蔓"
+	db   "戦っている間は、"
+	next "体に巻きついた青い"
+	next "ツルを絶えず動かし、"
 
-	page "來擾亂對手的視線，"
-	next "藉此讓敵人感到"
-	next "心煩意亂。@"
+	page "相手の視界を惑わして"
+	next "落ち着かせないよう"
+	next "かく乱するのだ。@"

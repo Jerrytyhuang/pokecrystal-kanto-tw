@@ -51,62 +51,62 @@ FuchsiaCityFruitTree:
 	fruittree FRUITTREE_FUCHSIA_CITY
 
 FuchsiaCityYoungsterText:
-	text "現在的四天王裡，"
-	line "有一位以前是"
-	cont "淺紅道館的館主喔。"
+	text "いまのしてんのうには"
+	line "むかしセキチクジムの"
+	cont "リーダーだったひとよ。"
 	done
 
 FuchsiaCityPokefanMText:
-	text "阿桔加入四天王後，"
-	line "由他的女兒繼承了"
-	cont "道館館主之位。"
+	text "キョウがいってから"
+	line "むすめがジムリーダーを"
+	cont "ひきついだんだって。"
 	done
 
 FuchsiaCityTeacherText:
-	text "狩獵地帶關閉了……"
-	line "它可是淺紅市有名的"
-	cont "景點，真可惜呢。"
+	text "サファリゾーンが"
+	line "しまっちゃった……"
+	cont "ゆうめいだったのにね。"
 	done
 
 FuchsiaCitySignText:
-	text "淺紅市"
+	text "セキチクシティ"
 
-	para "看哪！這就是熱情的"
-	line "淺紅色！"
+	para "みよ！これがじょうねつ"
+	line "のセキチクいろだ！"
 	done
 
 FuchsiaGymSignText:
-	text "淺紅市 寶可夢道館"
-	line "館主：阿杏"
+	text "セキチクシティジム"
+	line "リーダー：アンズ"
 
-	para "帶毒的忍者大師"
+	para "どくをしこむにんじゃ"
 	done
 
 SafariZoneOfficeSignText:
-	text "這裡貼著一張公告…"
+	text "おしらせがはってある…"
 
-	para "狩獵地帶管理事務所"
-	line "暫停營業，開放時間"
-	cont "另行通知。"
+	para "サファリゾーンは"
+	line "ただいまきゅうぎょう"
+	cont "ちゅうです。"
 	done
 
 WardensHomeSignText:
-	text "狩獵地帶"
-	line "園長的家"
+	text "サファリゾーン"
+	line "えんちょうのいえ"
 	done
 
 SafariZoneClosedSignText:
-	text "園長正在國外旅行。"
+	text "えんちょうは"
 
-	para "因此狩獵地帶目前"
-	line "暫停開放。"
+	para "がいこくりょこうちゅう"
+	line "のためやすみです。"
 	done
 
 NoLitteringSignText:
-	text "請勿亂丟垃圾。"
+	text "ゴミはすてないこと。"
 
-	para "請把您的垃圾"
-	line "隨手帶走。"
+	para "ゴミはじぶんで"
+	line "もちかえりましょう。"
 	done
 
 FuchsiaCity_MapEvents:

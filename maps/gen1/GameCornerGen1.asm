@@ -235,148 +235,148 @@ GameCornerG1PosterScript:
 
 
 GameCornerG1OutOfOrderScriptText:
-	text "故障中"
-	line "暫停營業"
+	text "こしょうちゅう"
+	line "ただいま　おやすみ"
 	done
 
 GameCornerG1OutToLunchScriptText:
-	text "午休中"
-	line "這台有人坐了"
+	text "ひるやすみちゅう"
+	line "とりおきちゅう"
 	done
 
 GameCornerG1SomeonesKeysScriptText:
-	text "有人把鑰匙"
-	line "忘在這裡了！"
+	text "だれか　カギを"
+	line "わすれてるぞ！"
 	done
 
 GameCornerG1Beauty1ScriptText:
-	text "歡迎光臨！"
-	para "代幣可以在隔壁"
-	line "換成很棒的獎品喔。"
+	text "ようこそ！"
+	para "コインは　となりで"
+	line "けいひんと交換できる。"
 	done
 
 GameCornerG1Man1ScriptText:
-	text "小聲點。"
-	para "聽說這裡是"
-	line "火箭隊在經營的。"
+	text "しーっ　しずかに。"
+	para "ここは　ロケット団が"
+	line "やっているらしいぜ。"
 	done
 
 GameCornerG1Beauty2ScriptText:
-	text "我覺得每台機器的"
-	line "中獎機率都不一樣。"
+	text "台ごとにあたりやすさが"
+	line "ちがうきがするんだよ。"
 	done
 
 GameCornerG1WomanScriptText:
-	text "我玩得好開心喔！"
+	text "たのしくてたまらない！"
 	done
 
 GameCornerG1GamblerScriptText:
-	text "賭博好可怕！"
-	line "一不小心就會上癮！"
+	text "ギャンブルはこわいぞ！"
+	line "すぐ　はまっちまう！"
 	done
 
 GameCornerG1GymGuideText:
-	text "喂！"
-	para "未來的冠軍，"
-	line "你還有更重要的事"
-	cont "要做吧！"
-	para "玉虹道館的館主"
-	line "是莉佳！"
-	cont "她使用草屬性寶可夢"
+	text "おい！"
+	para "チャンピオンめ！"
+	line "もっと　だいじなことが"
+	cont "あるだろう！"
+	para "タマムシのリーダーは"
+	line "エリカだ！"
+	cont "くさポケモンを　つかう"
 	cont "！"
-	para "她看起來很溫柔，"
-	line "可別被騙了！"
+	para "おっとり　みえても"
+	line "ゆだんするなよ！"
 	done
 
 GameCornerG1GymGuideWonText:
-	text "這裡可以用代幣"
-	line "換到稀有的寶可夢。"
-	para "可是我就是"
-	line "一直贏不了！"
+	text "コインで　レアな"
+	line "ポケモンがもらえるんだ"
+	para "でも　ぜんぜん"
+	line "かてないんだよな！"
 	done
 
 GameCornerG1Guru1AskText:
-	text "小朋友，"
-	line "你想玩嗎？"
+	text "ボウズ、"
+	line "あそんで　いくかい？"
 	done
 
 GameCornerG1Got10Text:
-	text "<PLAYER>得到了"
-	line "１０枚代幣！"
+	text "<PLAYER>は"
+	line "コイン10まいもらった！"
 	done
 
 GameCornerG1DontNeedText:
-	text "你不需要"
-	line "我的代幣嘛！"
+	text "オレの　コインは"
+	line "いらないのか！"
 	done
 
 GameCornerG1Guru1AfterText:
-	text "輸贏總是"
-	line "來來去去的。"
+	text "かちまけは"
+	line "ときの　うんだな。"
 	done
 
 GameCornerG1Man2AskText:
-	text "怎麼啦？"
-	line "想要一些代幣嗎？"
+	text "どうした？"
+	line "コインが　ほしいのか？"
 	done
 
 GameCornerG1Got20Text:
-	text "<PLAYER>得到了"
-	line "２０枚代幣！"
+	text "<PLAYER>は"
+	line "コイン20まいもらった！"
 	done
 
 GameCornerG1LotsOfCoinsText:
-	text "你已經有"
-	line "很多代幣了！"
+	text "コインなら　いっぱい"
+	line "もってるじゃないか！"
 	done
 
 GameCornerG1Man2AfterText:
-	text "可惡！我想要的"
-	line "寶可夢還差好多"
-	cont "代幣才能換！"
+	text "ちくしょう！　ほしい"
+	line "ポケモンまで　コインが"
+	cont "まだまだ　たりない！"
 	done
 
 GameCornerG1Guru2AskText:
-	text "喂，幹嘛？"
-	line "你害我分心了！"
-	cont "代幣給你，快走開！"
+	text "なんだよ？"
+	line "きが　ちるじゃないか！"
+	cont "これやるからあっちいけ"
 	done
 
 GameCornerG1OwnCoinsText:
-	text "你自己就有"
-	line "代幣了嘛！"
+	text "じぶんで　コインを"
+	line "もってるじゃないか！"
 	done
 
 GameCornerG1Guru2AfterText:
-	text "訣竅就是"
-	line "要仔細看轉輪！"
+	text "コツは　リールを"
+	line "よく　みることさ！"
 	done
 
 GameCornerG1NoCoinCaseText:
-	text "你沒有代幣盒嘛！"
+	text "コインケースがないぞ！"
 	done
 
 GameCornerG1RocketSeenText:
-	text "我在看守這張海報！"
-	line "快滾，不然有你好看"
+	text "ポスターを見張ってる。"
+	line "あっちへいけ！"
 	cont "！"
 	done
 
 GameCornerG1RocketBeatenText:
-	text "可惡！"
+	text "ちくしょう！"
 	prompt
 
 GameCornerG1RocketAfterText:
-	text "我們的基地可能會"
-	line "被發現！我得趕快"
-	cont "去報告老大！"
+	text "アジトがみつかるかも！"
+	line "いそいで　ボスに"
+	cont "ほうこく　しなくては！"
 	done
 
 GameCornerG1SwitchText:
-	text "咦！"
-	para "海報後面"
-	line "有個開關！？"
-	cont "按下去吧！"
+	text "おやっ！"
+	para "ポスターの　うしろに"
+	line "スイッチが　ある！？"
+	cont "おしてみよう！"
 	done
 GameCornerGen1_MapEvents:
 	db 0, 0 ; filler

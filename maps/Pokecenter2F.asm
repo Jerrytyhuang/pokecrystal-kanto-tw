@@ -797,207 +797,207 @@ Pokecenter2FMovementData_ReceptionistStepsRightLooksLeft_2:
 	step_end
 
 Text_BattleReceptionistMobile:
-	text "要使用對戰連接線"
-	line "還是行動電話進行"
-	cont "對戰呢？"
+	text "つうしんケーブルと"
+	line "モバイルのどちらで"
+	cont "たいせんしますか？"
 	done
 
 Text_TradeReceptionistMobile:
-	text "要使用對戰連接線"
-	line "還是行動電話進行"
-	cont "交換呢？"
+	text "つうしんケーブルと"
+	line "モバイルのどちらで"
+	cont "こうかんしますか？"
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
-	text "行動房間請往這邊。"
+	text "モバイルルームはこちら"
 	done
 
 Text_BattleReceptionistIntro:
-	text "歡迎來到連接線"
-	line "對戰競技場。"
+	text "つうしんコロシアムへ"
+	line "ようこそ。"
 
-	para "您可以在這裡與"
-	line "朋友進行對戰。"
+	para "こちらではおともだちと"
+	line "たいせんができます。"
 
-	para "要進行對戰嗎？"
+	para "たいせんしますか？"
 	done
 
 Text_TradeReceptionistIntro:
-	text "歡迎來到連接線"
-	line "交換中心。"
+	text "トレードセンターへ"
+	line "ようこそ。"
 
-	para "您可以在這裡與"
-	line "朋友交換寶可夢。"
+	para "こちらではおともだちと"
+	line "こうかんができます。"
 
-	para "要進行交換嗎？"
+	para "こうかんしますか？"
 	done
 
 Text_TimeCapsuleReceptionistIntro:
-	text "歡迎來到連接線"
-	line "時空膠囊。"
+	text "タイムカプセルへ"
+	line "ようこそ。"
 
-	para "您可以前往過去"
-	line "交換寶可夢。"
+	para "かこのせかいと"
+	line "こうかんができます。"
 
-	para "要進行跨時空"
-	line "交換嗎？"
+	para "じくうをこえた"
+	line "こうかんをしますか？"
 	done
 
 YourFriendIsNotReadyText:
-	text "您的朋友尚未"
-	line "準備就緒。"
+	text "おともだちのじゅんびが"
+	line "まだのようです。"
 	prompt
 
 Text_MustSaveGame:
-	text "開啟連線前，"
-	line "必須先寫入紀錄。"
+	text "つうしんのまえに"
+	line "レポートをかきます。"
 	done
 
 Text_PleaseWait:
-	text "請稍候。"
+	text "おまちください。"
 	done
 
 Text_LinkTimedOut:
-	text "因長時間無動作，"
-	line "連線已中斷。"
+	text "じかんがたちすぎたため"
+	line "せつぞくがきれました。"
 
-	para "請與朋友聯絡後"
-	line "再來利用。"
+	para "おともだちとれんらくを"
+	line "とってください。"
 	prompt
 
 Text_PleaseComeAgain:
-	text "歡迎再次光臨。"
+	text "またどうぞ。"
 	prompt
 
 Text_PleaseComeInDuplicate: ; unreferenced
-	text "請進。"
+	text "おはいりください。"
 	prompt
 
 Text_TemporaryStagingInLinkRoom: ; unreferenced
-	text "請先到連線房間"
-	line "稍作等候。"
+	text "さきにルームへ"
+	line "おはいりください。"
 	done
 
 Text_CantLinkToThePast:
-	text "這裡無法與"
-	line "過去進行連線。"
+	text "ここではかこに"
+	line "つながれません。"
 	prompt
 
 Text_IncompatibleRooms:
-	text "雙方選擇了"
-	line "不相容的房間。"
+	text "おたがいのルームが"
+	line "あっていません。"
 	prompt
 
 Text_PleaseComeIn:
-	text "請進。"
+	text "おはいりください。"
 	done
 
 Text_PleaseEnter: ; unreferenced
-	text "請進。"
+	text "おはいりください。"
 	prompt
 
 Text_RejectNewMon:
-	text "抱歉——"
-	line "無法帶入"
+	text "すみません——"
+	line "つれてはいれません。"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_RejectMonWithNewMove:
-	text "無法帶入學會了"
+	text "わすれてきてください"
 	line "@"
 	text_ram wStringBuffer2
-	text "的"
+	text "をおぼえた"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_RejectMonWithMail:
-	text "無法帶入攜帶著"
-	line "郵件的"
+	text "メールをもった"
+	line "ポケモンはダメです。"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_TimeCapsuleClosed:
-	text "抱歉——時空膠囊"
-	line "目前正在調整中。"
+	text "調整中のタイムカプセル"
+	line "ただいま調整中"
 	done
 
 Text_TradeRoomClosed:
-	text "抱歉——交換機器"
-	line "目前正在調整中。"
+	text "調整中の交換マシン"
+	line "ただいま調整中"
 	done
 
 Text_BattleRoomClosed:
-	text "抱歉——對戰機器"
-	line "目前正在調整中。"
+	text "調整中の対戦マシン"
+	line "ただいま調整中"
 	done
 
 Text_MysteryGiftDeliveryGuy_Intro:
-	text "你好！你就是"
-	line "<PLAYER>對吧？"
+	text "こんにちは！きみが"
+	line "<PLAYER>さんですね？"
 
-	para "這裡有東西"
-	line "要交給你喔。"
+	para "こちらをおわたしする"
+	line "ようにたのまれている。"
 	done
 
 Text_MysteryGiftDeliveryGuy_HereYouGo:
-	text "請收下吧！"
+	text "どうぞうけとって下さい"
 	done
 
 Text_MysteryGiftDeliveryGuy_Outro:
-	text "期待再次為您"
-	line "服務。"
+	text "またのごりようを"
+	line "おまちしております。"
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
-	text "啊，你的包包"
-	line "已經滿了呢。"
+	text "あ、もちものが"
+	line "いっぱいのようですね。"
 
-	para "請到各地的"
-	line "寶可夢中心領取。"
+	para "かくちのセンターで"
+	line "うけとってください。"
 	done
 
 Text_MysteryGiftDeliveryGuy_SaidNo:
-	text "不要嗎？"
-	line "真是奇怪……"
+	text "いらないのですか？"
+	line "へんですね……"
 	done
 
 Text_OhPleaseWait:
-	text "啊，請稍等一下。"
+	text "あ、しょうしょう"
 	done
 
 Text_ChangeTheLook:
-	text "我們需要調整一下"
-	line "這裡的外觀……"
+	text "おまちください。"
+	line "すこしみた目を"
 	done
 
 Text_LikeTheLook:
-	text "這樣的風格"
-	line "您還喜歡嗎？"
+	text "かえますね……"
+	line "こんなかんじで"
 	done
 
 Text_BrokeStadiumRules:
-	text "不好意思！"
+	text "いかがでしょうか？"
 
-	para "依競技場規則，"
-	line "請帶六隻不同的"
+	para "もうしわけありません！"
+	line "ポケモンをごようい"
 
-	para "寶可夢參賽，"
-	line "蛋除外。"
+	para "ください。"
+	line "タマゴはのぞきます。"
 
-	para "這六隻寶可夢"
-	line "種類不可重複，"
+	para "6ひきはすべて"
+	line "べつべつのしゅるいで"
 
-	para "而且也不可攜帶"
-	line "相同的道具。"
+	para "おなじどうぐは"
+	line "もたせられません。"
 
-	para "準備好之後"
-	line "請再過來吧。"
+	para "じゅんびができたら"
+	line "またおこしください。"
 	done
 
 Pokecenter2F_MapEvents:

@@ -1,10 +1,10 @@
-	db "岩石@" ; species name
+	db "がんせき@" ; species name
 	dw 10, 1050 ; height (dm), weight (hg)
 
-	db   "會在山路上沿著"
-	next "坡道滾動前行。"
-	next "如果滾動的速度"
+	db   "やまみちのさかを"
+	next "ころがりながらすすむ。"
+	next "スピードがつきすぎて"
 
-	page "變得太快了，"
-	next "就會直接撞向巨大的"
-	next "岩石來讓自己停下。@"
+	page "とまらないときは"
+	next "おおきないわに"
+	next "ぶつかってとまる。@"

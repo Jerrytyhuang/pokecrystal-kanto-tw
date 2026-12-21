@@ -162,7 +162,7 @@ Elevator_GetCurrentFloorText:
 	ret
 
 Elevator_CurrentFloorText:
-	db "目前樓層@" ; Kanto TW (CJK and ASCII both take 2 tiles)
+	db "現在階@" ; Kanto TW (CJK and ASCII both take 2 tiles)
 
 Elevator_GetCurrentFloorString:
 	push hl

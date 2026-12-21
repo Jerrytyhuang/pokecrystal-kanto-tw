@@ -19,16 +19,16 @@ FuchsiaMartG1CooltrainerFScript:
 	jumptextfaceplayer FuchsiaMartG1CooltrainerFScriptText
 
 FuchsiaMartG1MiddleAgedManScriptText:
-	text "你有狩獵地帶的"
-	line "旗子嗎？"
-	para "那卡片或是"
-	line "月曆呢？"
+	text "サファリゾーンの"
+	line "ハタはもってるか？"
+	para "カードや"
+	line "カレンダーは？"
 	done
 
 FuchsiaMartG1CooltrainerFScriptText:
-	text "你試過速度強化"
-	line "了嗎？它能在戰鬥中"
-	cont "提升寶可夢的速度！"
+	text "スピーダーは"
+	line "ためしたか？せんとうで"
+	cont "すばやさがあがるぞ！"
 	done
 FuchsiaMartEra1_MapEvents:
 	db 0, 0 ; filler

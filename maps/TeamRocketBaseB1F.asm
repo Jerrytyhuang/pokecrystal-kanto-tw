@@ -629,89 +629,89 @@ SecurityCameraMovement9:
 	step_end
 
 CameraGrunt1SeenText:
-	text "喂！"
-	line "有入侵者！"
+	text "おいっ！"
+	line "侵入者だ！"
 	done
 
 CameraGrunt1BeatenText:
-	text "可惡…我失敗了…"
+	text "くそっ…しくじった…"
 	done
 
 CameraGrunt2SeenText:
-	text "輪到我上場了！"
-	line "你無處可逃！"
+	text "俺の番だぜ！"
+	line "もう逃げられないぞ！"
 	done
 
 CameraGrunt2BeatenText:
-	text "寶可夢雕像裡裝著"
-	line "監視攝影機。"
+	text "像の中に監視カメラが"
+	line "仕掛けてあるのだ。"
 
-	para "只要你沒按下秘密"
-	line "開關，我們就會"
-	cont "一直出現。"
+	para "秘密スイッチを押さぬ"
+	line "限り何度でも"
+	cont "現れるぞ。"
 	done
 
 ScientistJedSeenText:
-	text "這裡以前是忍者的"
-	line "據點。"
+	text "ここは昔、忍者の"
+	line "隠れ家だったのだ。"
 
-	para "到處都有迷惑入侵"
-	line "者的機關喔。"
+	para "侵入者を惑わす罠が"
+	line "あちこちにあるぞ。"
 	done
 
 ScientistJedBeatenText:
-	text "我明白了…"
+	text "分かったぞ…"
 	done
 
 ScientistJedAfterBattleText:
-	text "好吧，我就告訴你"
-	line "據點的秘密吧。"
+	text "よし、アジトの秘密を"
+	line "教えてやろう。"
 
-	para "前面地板上的東西"
-	line "是傳送裝置。"
+	para "前の床にあるのは"
+	line "ワープパネルだ。"
 
-	para "只要踩上去，"
-	line "就會被傳送回入口"
-	cont "喔。"
+	para "踏むと入り口まで"
+	line "戻されてしまうぞ"
+	cont "気を付けろよ。"
 	done
 
 GruntM16SeenText:
-	text "嘿嘿，覺得自己"
-	line "運氣不錯嗎？"
+	text "ふふっ、自分は運が"
+	line "いいと思ってるか？"
 
-	para "有種就再往前"
-	line "走一步看看。"
+	para "度胸があるならあと"
+	line "一歩進んでみろ。"
 
-	para "地板上可是設滿了"
-	line "陷阱呢！"
+	para "床には罠がびっしり"
+	line "仕掛けてあるからな！"
 	done
 
 GruntM16BeatenText:
-	text "轟隆！"
+	text "ドガーン！"
 	done
 
 GruntM16AfterBattleText:
-	text "連我也不知道陷阱"
-	line "裝在哪裡。"
+	text "どこに罠があるかは"
+	line "俺にも分からんのだ。"
 
-	para "你只好鼓起勇氣"
-	line "自己走過去囉。"
+	para "勇気を出して自分で"
+	line "歩いてみるんだな。"
 	done
 
 TeamRocketBaseB1FSecurityCameraText:
-	text "這是貓老大雕像…"
+	text "ペルシアンの像だ…"
 
-	para "牠的眼睛異常地"
-	line "閃閃發光。"
+	para "目が怪しく"
+	line "光っている。"
 	done
 
 TeamRocketBaseB1FSecretSwitchText:
-	text "發現秘密開關！"
-	line "快按下去看看。"
+	text "秘密スイッチ発見！"
+	line "押してみよう。"
 	done
 
 TeamRocketBaseB1FSwitchOffText:
-	text "開關已經關掉了。"
+	text "スイッチは切ってある"
 	done
 
 TeamRocketBaseB1F_MapEvents:

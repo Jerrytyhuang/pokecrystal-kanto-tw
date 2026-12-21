@@ -1,10 +1,10 @@
-	db "綿毛@" ; species name
+	db "わたげ@" ; species name
 	dw 8, 133 ; height (dm), weight (hg)
 
-	db   "因為擁有如同橡膠"
-	next "般絕緣且不導電的"
-	next "皮膚，所以牠可以"
+	db   "ゴムのようにでんきを"
+	next "とおさないひふなので"
+	next "たいもうのなかに"
 
-	page "在身上的體毛裡"
-	next "儲存大量的高壓"
-	next "電能而不傷到自己。@"
+	page "たくさんの"
+	next "でんきをためても"
+	next "じぶんはへいきだ。@"

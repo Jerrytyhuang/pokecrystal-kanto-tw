@@ -10,7 +10,7 @@ Route10PokecenterSign:
 	jumpstd PokecenterSignScript
 
 PowerPlantSignText:
-	text "關都發電廠"
+	text "カントー発電所"
 	done
 
 Route10North_MapEvents:

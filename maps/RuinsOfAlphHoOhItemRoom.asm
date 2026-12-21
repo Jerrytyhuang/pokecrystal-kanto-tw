@@ -25,8 +25,8 @@ RuinsOfAlphHoOhItemRoomAncientReplica:
 	jumptext RuinsOfAlphHoOhItemRoomAncientReplicaText
 
 RuinsOfAlphHoOhItemRoomAncientReplicaText:
-	text "這是古代寶可夢的"
-	line "複製品。"
+	text "古代ポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphHoOhItemRoom_MapEvents:

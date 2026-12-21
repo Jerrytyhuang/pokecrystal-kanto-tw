@@ -15,21 +15,21 @@ Route18Gate2FG1RightBinoculars:
 	jumptext Route18Gate2FG1RightBinocularsText
 
 Route18Gate2FG1CookScriptText:
-	text "自行車道上"
-	line "有些人騎得"
-	cont "很危險呢。"
+	text "サイクリングロードで"
+	line "あぶない はしりかたを"
+	cont "するひとが いるわね。"
 	done
 
 Route18Gate2FG1LeftBinocularsText:
-	text "看了看望遠鏡。"
-	para "真新鎮"
-	line "在西邊！"
+	text "望遠鏡を のぞいた。"
+	para "マサラタウンは"
+	line "にしに ある！"
 	done
 
 Route18Gate2FG1RightBinocularsText:
-	text "看了看望遠鏡。"
-	para "有人在"
-	line "游泳！"
+	text "望遠鏡を のぞいた。"
+	para "だれかが"
+	line "およいでいる！"
 	done
 Route18Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -54,143 +54,143 @@ TrainerRoute21G1I:
 	jumptextfaceplayer TrainerRoute21G1IAfterText
 
 TrainerRoute21G1ASeenText:
-	text "你想知道"
-	line "魚有沒有"
-	cont "上鉤嗎？"
+	text "さかなが"
+	line "つれたか"
+	cont "しりたいのか？"
 	done
 
 TrainerRoute21G1ABeatenText:
-	text "可惡！"
+	text "くそっ！"
 	done
 
 TrainerRoute21G1AAfterText:
-	text "我什麼好東西"
-	line "都釣不到！"
+	text "いいものが"
+	line "さっぱり つれん！"
 	done
 
 TrainerRoute21G1BSeenText:
-	text "我大豐收喔！"
-	line "要來比比看嗎？"
+	text "たいりょう だぞ！"
+	line "しょうぶ するか？"
 	done
 
 TrainerRoute21G1BBeatenText:
-	text "可惡的"
-	line "鯉魚王！"
+	text "まったく"
+	line "コイキングめ！"
 	done
 
 TrainerRoute21G1BAfterText:
-	text "我好像只釣得到"
-	line "鯉魚王！"
+	text "コイキング しか"
+	line "つれないよ！"
 	done
 
 TrainerRoute21G1CSeenText:
-	text "大海能洗滌"
-	line "我的身體"
-	cont "和心靈！"
+	text "うみは こころも"
+	line "からだも あらって"
+	cont "くれるんだ！"
 	done
 
 TrainerRoute21G1CBeatenText:
-	text "哎呀！"
+	text "おっと！"
 	done
 
 TrainerRoute21G1CAfterText:
-	text "我也喜歡"
-	line "山喔！"
+	text "やまも"
+	line "すきなんだ！"
 	done
 
 TrainerRoute21G1DSeenText:
-	text "我游泳"
-	line "有什麼不對？"
+	text "およいでるだけで"
+	line "なにが わるい？"
 	done
 
 TrainerRoute21G1DBeatenText:
-	text "卑鄙"
-	line "的偷襲！"
+	text "ひきょうな"
+	line "ふいうちだ！"
 	done
 
 TrainerRoute21G1DAfterText:
-	text "我看起來像什麼？"
-	line "鑲釘的游泳圈？"
-	cont "滾開啦！"
+	text "トゲの うきわにでも"
+	line "みえるのか？"
+	cont "あっち いけ！"
 	done
 
 TrainerRoute21G1ESeenText:
-	text "我的寶可夢"
-	line "全都是在海上"
-	cont "抓到的！"
+	text "オレの ポケモンは"
+	line "みんな うみで"
+	cont "つかまえたんだ！"
 	done
 
 TrainerRoute21G1EBeatenText:
-	text "潛水！！"
-	line "下去！！"
+	text "もぐれっ！！"
+	line "しずめっ！！"
 	done
 
 TrainerRoute21G1EAfterText:
-	text "你的寶可夢"
-	line "是在哪抓的？"
+	text "その ポケモン"
+	line "どこで つかまえた？"
 	done
 
 TrainerRoute21G1FSeenText:
-	text "我現在正在"
-	line "參加鐵人三項！"
+	text "トライアスロンに"
+	line "さんかちゅう だぜ！"
 	done
 
 TrainerRoute21G1FBeatenText:
-	text "呼……"
-	line "呼……呼……"
+	text "ゼェ…"
+	line "ゼェ… ハァ…"
 	done
 
 TrainerRoute21G1FAfterText:
-	text "我累壞了！"
-	line "可是還剩"
-	cont "自行車和"
-	cont "馬拉松啊！"
+	text "もう つかれたよ！"
+	line "でも じてんしゃと"
+	cont "マラソンが"
+	cont "のこってるんだ！"
 	done
 
 TrainerRoute21G1GSeenText:
-	text "啊！感受"
-	line "陽光和海風吧！"
+	text "ああっ たいようと"
+	line "海風が 気持ちいい！"
 	done
 
 TrainerRoute21G1GBeatenText:
-	text "哇！"
-	line "我輸了！"
+	text "わっ！"
+	line "まけた！"
 	done
 
 TrainerRoute21G1GAfterText:
-	text "我曬到"
-	line "快焦了！"
+	text "ひやけで"
+	line "まっくろだ！"
 	done
 
 TrainerRoute21G1HSeenText:
-	text "喂，別把魚"
-	line "嚇跑啦！"
+	text "おい さかなが"
+	line "にげるだろう！"
 	done
 
 TrainerRoute21G1HBeatenText:
-	text "抱歉！"
-	line "我不是故意的！"
+	text "すまん！"
+	line "わざとじゃ ないんだ！"
 	done
 
 TrainerRoute21G1HAfterText:
-	text "我只是氣自己"
-	line "什麼都"
-	cont "釣不到。"
+	text "ぜんぜん つれなくて"
+	line "イライラ"
+	cont "してたんだ。"
 	done
 
 TrainerRoute21G1ISeenText:
-	text "陪我一下，"
-	line "等魚上鉤吧！"
+	text "つれるまで"
+	line "つきあってくれよ！"
 	done
 
 TrainerRoute21G1IBeatenText:
-	text "這樣"
-	line "打發了點時間。"
+	text "いい"
+	line "ひまつぶしに なった。"
 	done
 
 TrainerRoute21G1IAfterText:
-	text "喔，等等！"
-	line "上鉤了！耶！"
+	text "おおっ まて！"
+	line "きたぞ！ やったあ！"
 	done
 Route21Gen1_MapEvents:
 	db 0, 0 ; filler

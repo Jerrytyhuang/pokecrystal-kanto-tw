@@ -1,105 +1,105 @@
 JoseMonsStickHasADeliciousAromaText:
-	text "嘿，聽我說，我的"
+	text "なあ聞いてくれよ。"
 	line "@"
 	text_ram wStringBuffer4
-	text "拿的蔥"
+	text "の持つクキ"
 
-	para "散發出一股超香的"
-	line "味道喔。"
+	para "すごくいいにおいが"
+	line "するんだぜ。"
 
-	para "聞到那香味我就肚"
-	line "子餓了！"
+	para "かいでるだけで"
+	line "腹がへってくるよ！"
 	done
 
 JoseDefeatedMonText:
-	text "剛才我的大蔥鴨打"
-	line "倒了一隻@"
+	text "さっきカモネギが"
+	line "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "你真該看看大蔥鴨"
-	line "揮舞那根蔥的樣子"
-	cont "，帥呆了！"
+	para "クキをふりまわす"
+	line "すがたを見せて"
+	cont "やりたかったぜ！"
 	done
 
 JoseLostAMonText:
-	text "我碰到一隻野生的"
+	text "野生のを見つけた。"
 	line "@"
 	text_ram wStringBuffer4
 	text "……"
 
-	para "我原本想抓牠，但"
-	line "牠逃得比我想像中"
-	cont "還快，真有點失望"
+	para "つかまえるはずが"
+	line "思ったより速く逃げ"
+	cont "られちゃったよ。"
 	cont "。"
 	done
 
 JoseBattleRematchText:
-	text "想再對戰一次嗎？"
+	text "また勝負しないか？"
 
-	para "不知怎麼的，我的"
-	line "大蔥鴨現在鬥志滿"
-	cont "滿、躍躍欲試呢。"
+	para "なんだかカモネギが"
+	line "やる気まんまんで"
+	cont "うずうずしてる。"
 
-	para "我就在@"
+	para "@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "記得來找我喔！"
+	para "にいるからきてくれ"
 	done
 
 JoseHangUpText:
-	text "回頭見！"
+	text "じゃあまたな！"
 	done
 
 JoseFoundItemText:
-	text "我的大蔥鴨嘴裡叼"
-	line "了個漂亮的東西回"
-	cont "來。"
+	text "カモネギがきれいな"
+	line "ものをくわえて"
+	cont "きたんだよ。"
 
-	para "照我答應的，這個"
-	line "送給你。"
+	para "やくそくどおり"
+	line "きみにやるぜ。"
 
-	para "來@"
+	para "@"
 	text_ram wStringBuffer5
-	text "找我"
-	line "，我就交給你喔。"
+	text "まで"
+	line "とりにきてくれよ。"
 	done
 
 JoseHaventGottenItemYetText:
-	text "我還沒拿到答應要"
-	line "給你的東西呢。"
+	text "やくそくしたやつ"
+	line "まだないんだ。"
 
-	para "一拿到我會馬上打"
-	line "給你，可以再稍微"
-	cont "等一下嗎？"
+	para "手に入れたらすぐ"
+	line "でんわするから"
+	cont "ちょっと待ってな。"
 	done
 
 JoseReminderText:
-	text "<PLAY_G>，你能快"
-	line "點過來嗎？"
+	text "<PLAY_G>、はやく"
+	line "きてくれないか？"
 
-	para "大蔥鴨已經等得不"
-	line "耐煩了。"
+	para "カモネギが待ちくた"
+	line "びれてるんだ。"
 
-	para "再不來的話，牠可"
-	line "能會拿蔥打我啦！"
+	para "はやくこないとおれ"
+	line "クキでたたかれる！"
 
-	para "就在@"
+	para "@"
 	text_ram wStringBuffer5
 	text "！"
 
-	para "拜託你快點來吧！"
+	para "たのむ、はやく！"
 	done
 
 JoseComePickUpText:
-	text "怎麼了嗎？"
+	text "どうしたんだよ？"
 
-	para "你不要這份禮物了"
-	line "嗎？"
+	para "このプレゼント"
+	line "いらないのか？"
 
-	para "來@"
+	para "@"
 	text_ram wStringBuffer5
-	text "找我"
-	line "，我就交給你喔。"
+	text "まで"
+	line "とりにきてくれよ。"
 	done

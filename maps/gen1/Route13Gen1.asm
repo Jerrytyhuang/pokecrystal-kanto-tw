@@ -65,182 +65,182 @@ Route13G1Sign:
 	jumptext Route13G1SignText
 
 TrainerRoute13G1ASeenText:
-	text "我的鳥寶可夢"
-	line "想打一架！"
+	text "オレの　とりポケモンが"
+	line "たたかいたがってるぜ！"
 	done
 
 TrainerRoute13G1ABeatenText:
-	text "我的"
-	line "鳥組合輸了？"
+	text "オレの　とりチームが"
+	line "まけたのか？"
 	done
 
 TrainerRoute13G1AAfterText:
-	text "我的寶可夢"
-	line "雖然輸了，"
-	cont "看起來還是很開心。"
+	text "ポケモンたちはまけても"
+	line "なんだか"
+	cont "うれしそうだな。"
 	done
 
 TrainerRoute13G1BSeenText:
-	text "大家都說"
-	line "我以小孩來說"
-	cont "很厲害！"
+	text "こどもの　わりに"
+	line "つよいって"
+	cont "いわれるの！"
 	done
 
 TrainerRoute13G1BBeatenText:
-	text "噢！"
-	line "我輸了！"
+	text "ああっ！"
+	line "まけちゃった！"
 	done
 
 TrainerRoute13G1BAfterText:
-	text "我想成為"
-	line "好的訓練家。"
-	cont "我會努力修行。"
+	text "いい　トレーナーに"
+	line "なりたいの。"
+	cont "もっと練習するわ。"
 	done
 
 TrainerRoute13G1CSeenText:
-	text "哇！你的徽章"
-	line "好酷喔！"
+	text "わあ！　その　バッジ"
+	line "カッコいいわね！"
 	done
 
 TrainerRoute13G1CBeatenText:
-	text "還"
-	line "不夠！"
+	text "まだ"
+	line "たりない！"
 	done
 
 TrainerRoute13G1CAfterText:
-	text "那些徽章是"
-	line "從道館館主那裡"
-	cont "拿到的吧。我知道！"
+	text "その　バッジは"
+	line "ジムリーダーから"
+	cont "もらったね。しってる！"
 	done
 
 TrainerRoute13G1DSeenText:
-	text "我可愛的寶可夢"
-	line "想跟你"
-	cont "交個朋友。"
+	text "かわいい　ポケモンが"
+	line "あなたと"
+	cont "なかよくなりたそう。"
 	done
 
 TrainerRoute13G1DBeatenText:
-	text "哇！"
-	line "你完全贏了！"
+	text "わあ！"
+	line "あなたのかちね！"
 	done
 
 TrainerRoute13G1DAfterText:
-	text "要讓寶可夢"
-	line "戰鬥，牠們才會"
-	cont "變強！"
+	text "たたかうほどポケモンは"
+	line "つよく"
+	cont "なるのよ！"
 	done
 
 TrainerRoute13G1ESeenText:
-	text "我曾經在洞窟裡"
-	line "找到過敏捷劑。"
+	text "まえに　どうくつで"
+	line "インドメタシン拾った。"
 	done
 
 TrainerRoute13G1EBeatenText:
-	text "搞砸"
-	line "了！"
+	text "しっぱい"
+	line "しちゃった！"
 	done
 
 TrainerRoute13G1EAfterText:
-	text "敏捷劑提升了"
-	line "我的寶可夢的"
-	cont "速度。"
+	text "インドメタシンは"
+	line "ポケモンの　すばやさを"
+	cont "あげてくれるわ。"
 	done
 
 TrainerRoute13G1FSeenText:
-	text "風往我這邊"
-	line "吹了！"
+	text "かぜが　オレの　ほうに"
+	line "ふいてるぜ！"
 	done
 
 TrainerRoute13G1FBeatenText:
-	text "風向"
-	line "變了！"
+	text "かぜむきが"
+	line "かわった！"
 	done
 
 TrainerRoute13G1FAfterText:
-	text "我輸了。"
-	line "我還是用飛翔"
-	cont "回家吧。"
+	text "まけたぜ。"
+	line "そらをとぶで"
+	cont "いえに　かえろう。"
 	done
 
 TrainerRoute13G1GSeenText:
-	text "好啊，"
-	line "我陪你玩！"
+	text "いいわよ、"
+	line "あそんであげる！"
 	done
 
 TrainerRoute13G1GBeatenText:
-	text "噢！"
-	line "你這小野蠻人！"
+	text "まあ！"
+	line "らんぼうね！"
 	done
 
 TrainerRoute13G1GAfterText:
-	text "不知道公的還是"
-	line "母的寶可夢"
-	cont "比較強呢？"
+	text "オスと　メスでは"
+	line "どっちの　ポケモンが"
+	cont "つよいのかしら？"
 	done
 
 TrainerRoute13G1HSeenText:
-	text "你想跟我"
-	line "玩寶可夢嗎？"
+	text "わたしと　ポケモン"
+	line "しない？"
 	done
 
 TrainerRoute13G1HBeatenText:
-	text "已經"
-	line "結束了？"
+	text "もう"
+	line "おわりなの？"
 	done
 
 TrainerRoute13G1HAfterText:
-	text "我對寶可夢"
-	line "一竅不通。"
-	cont "我只喜歡帥的！"
+	text "ポケモンのことは"
+	line "よくしらないの。"
+	cont "かっこいいのが　すき！"
 	done
 
 TrainerRoute13G1ISeenText:
-	text "你在"
-	line "看什麼啦？"
+	text "なにを"
+	line "みてんだよ？"
 	done
 
 TrainerRoute13G1IBeatenText:
-	text "可惡！"
-	line "齒輪脫落了！"
+	text "ちくしょう！"
+	line "ギアが　はずれた！"
 	done
 
 TrainerRoute13G1IAfterText:
-	text "滾開啦！"
+	text "うせろ！"
 	done
 
 TrainerRoute13G1JSeenText:
-	text "我一直都用"
-	line "鳥寶可夢！"
+	text "いつも　とりポケモンを"
+	line "つかってるぜ！"
 	done
 
 TrainerRoute13G1JBeatenText:
-	text "沒"
-	line "力氣了！"
+	text "ちからが"
+	line "つきた！"
 	done
 
 TrainerRoute13G1JAfterText:
-	text "真希望我能像"
-	line "波波和比比鳥"
-	cont "一樣飛翔……"
+	text "ポッポや　ピジョン"
+	line "みたいに　そらを"
+	cont "とびたいなあ……"
 	done
 
 Route13G1TrainerTips1Text:
-	text "訓練家小提示"
-	para "看看那根柱子的"
-	line "左邊！"
+	text "おとくな　けいじばん！"
+	para "あの　はしらの"
+	line "ひだりを　みろ！"
 	done
 
 Route13G1TrainerTips2Text:
-	text "訓練家小提示"
-	para "在道具畫面中按"
-	line "選擇鍵，可以"
-	cont "調換道具的順序！"
+	text "おとくな　けいじばん！"
+	para "どうぐの　がめんで"
+	line "セレクトボタンをおすと"
+	cont "ならびかえができるぞ！"
 	done
 
 Route13G1SignText:
-	text "１３號道路"
-	line "往北是"
-	cont "寂靜之橋"
+	text "13ばんどうろ"
+	line "きた"
+	cont "サイレンスブリッジ"
 	done
 Route13Gen1_MapEvents:
 	db 0, 0 ; filler

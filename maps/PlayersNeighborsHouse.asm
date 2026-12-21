@@ -45,45 +45,45 @@ PlayersNeighborsHouseRadioScript:
 	end
 
 PlayersNeighborsDaughterText:
-	text "皮卡丘是"
-	line "進化型的寶可夢。"
-	para "空木博士的發現"
-	line "真讓我吃驚。"
-	para "他研究寶可夢進化"
-	line "非常有名喔。"
-	para "……唉……"
-	para "真希望我也能"
-	line "成為像他那樣的"
-	cont "研究者……"
+	text "ピカチュウって"
+	line "しんかするポケモンなの"
+	para "ウツギはかせのはっけん"
+	line "には おどろいたわ。"
+	para "しんかの けんきゅうで"
+	line "ゆうめい なのよ。"
+	para "…はぁ…"
+	para "わたしもはかせみたいな"
+	line "けんきゅうしゃに"
+	cont "なりたい なぁ…"
 	done
 
 PlayersNeighborText:
-	text "我女兒一心想"
-	line "當空木博士的助手。"
-	para "她真的很喜歡"
-	line "寶可夢！"
-	para "不過，"
-	line "我也很喜歡就是了！"
+	text "むすめがウツギはかせの"
+	line "じょしゅになりたいって"
+	para "ほんとうに ポケモンが"
+	line "すき なのよ！"
+	para "まあ、"
+	line "わたしも すきだけど！"
 	done
 
 PlayerNeighborRadioText1:
-	text "大木博士的寶可夢"
-	line "講座！"
-	cont "下次請繼續收聽！"
+	text "オーキドはかせの"
+	line "ポケモン こうざ！"
+	cont "また つぎも きいてね！"
 	done
 
 PlayerNeighborRadioText2:
-	text "寶可夢頻道！"
+	text "ポケモン チャンネル！"
 	done
 
 PlayerNeighborRadioText3:
-	text "我是共同主持人"
-	line "ＤＪ瑪莉！"
+	text "あいては　ＤＪクルミ"
+	line "でした！"
 	done
 
 PlayerNeighborRadioText4:
-	text "寶可夢！"
-	line "寶可夢頻道……"
+	text "ポケモン！"
+	line "ポケモン チャンネル…"
 	done
 
 PlayersNeighborsHouse_MapEvents:

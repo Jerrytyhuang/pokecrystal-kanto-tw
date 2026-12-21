@@ -196,154 +196,154 @@ CeruleanGymGruntBacksAwayMovement:
 	step_end
 
 CeruleanGymGruntIntroText:
-	text "哎呀！我非常抱歉！"
-	line "你沒有受傷吧？"
+	text "おっと！ごめんなさい"
+	line "ケガはない？"
 
-	para "我非常忙呢。"
-	line "沒時間跟你聊天。"
-	cont "要是被別人看到就"
-	cont "不太妙了……"
+	para "今とても忙しいんだ。"
+	line "話す暇はないよ。"
+	cont "誰かに見られると"
+	cont "まずいんだ…"
 	done
 
 CeruleanGymGruntBigMistakeText:
-	text "糟了！你已經看到"
-	line "我了！我犯下"
-	cont "大錯了！"
+	text "まずい！見られた！"
+	line "大変なミスを"
+	cont "しちまった！"
 	done
 
 CeruleanGymGruntByeText:
-	text "喂，你！快忘掉"
-	line "你看到我這件事！"
+	text "おい！俺を見たこと"
+	line "今すぐ忘れろ！"
 
-	para "你什麼都沒看到、"
-	line "沒聽到、不知道！"
+	para "何も見なかった、"
+	line "聞かなかった！"
 
-	para "知道了嗎？"
-	line "掰啦，小鬼！"
+	para "わかったな？"
+	line "じゃあな、小僧！"
 
-	para "速速閃人啦！"
+	para "とっとと消えろ！"
 	done
 
 CeruleanGymNote1Text:
-	text "抱歉，我暫時"
-	line "外出一陣子。"
-	cont "道館館主 小霞"
+	text "ごめん、少し"
+	line "出かけています。"
+	cont "リーダー　カスミ"
 	done
 
 CeruleanGymNote2Text:
-	text "因為小霞不在，"
-	line "我們也一起出門了。"
-	cont "道館訓練家 留"
+	text "カスミがいないので"
+	line "私たちも出かけます。"
+	cont "ジムトレーナー一同"
 	done
 
 MistyIntroText:
-	text "小霞：我一直在等你"
-	line "這個小麻煩鬼呢！"
+	text "カスミ：待ってたわよ"
+	line "おじゃま虫さん！"
 
-	para "也許你有很多城都的"
-	line "道館徽章，"
+	para "ジョウトのバッジは"
+	line "たくさんあっても"
 
-	para "但你最好別小看"
-	line "我喔！"
+	para "私を甘く見ない"
+	line "ほうがいいわよ！"
 
-	para "我的水屬性寶可夢"
-	line "可是很強的！"
+	para "私の水ポケモンは"
+	line "すっごく強いんだから"
 	done
 
 MistyWinLossText:
-	text "小霞：你真的"
-	line "很厲害呢……"
+	text "カスミ：本当に"
+	line "強いんだね…"
 
-	para "我承認你的實力…"
+	para "実力を認めるわ…"
 
-	para "給你吧，這是"
-	line "藍色徽章。"
+	para "あげる、これが"
+	line "ブルーバッジよ。"
 	done
 
 ReceivedCascadeBadgeText:
-	text "<PLAYER>獲得了"
-	line "藍色徽章！"
+	text "<PLAYER>は"
+	line "ブルーバッジ入手！"
 	done
 
 MistyFightDoneText:
-	text "小霞：城都有很多"
-	line "像你一樣強的"
-	cont "訓練家嗎？"
+	text "カスミ：ジョウトには"
+	line "君みたいに強い"
+	cont "トレーナー多いの？"
 
-	para "我總有一天也要"
-	line "出去旅行，"
+	para "私もいつか"
+	line "旅に出て"
 
-	para "跟更多強大的訓練家"
-	line "切磋對戰！"
+	para "もっと強い人と"
+	line "戦ってみたいわ！"
 	done
 
 SwimmerfDianaSeenText:
-	text "抱歉讓你久等了。"
-	line "我們開始吧！"
+	text "お待たせしたね。"
+	line "さあ始めよう！"
 	done
 
 SwimmerfDianaBeatenText:
-	text "我認輸！贏家是"
-	line "你啦！"
+	text "降参！君の"
+	line "勝ちだよ！"
 	done
 
 SwimmerfDianaAfterBattleText:
-	text "我還是乖乖地"
-	line "安靜游泳吧。"
+	text "大人しく泳いでる"
+	line "ことにするよ。"
 	done
 
 SwimmerfBrianaSeenText:
-	text "別被我優雅的泳姿"
-	line "給嚇到了喔。"
+	text "優雅な泳ぎに"
+	line "驚かないでね。"
 	done
 
 SwimmerfBrianaBeatenText:
-	text "哎呀，你冷靜地"
-	line "擊敗我了……"
+	text "あら、落ち着いて"
+	line "私を倒したわね…"
 	done
 
 SwimmerfBrianaAfterBattleText:
-	text "打贏我可別"
-	line "太得意喔！"
+	text "私に勝ったからって"
+	line "調子に乗らないで！"
 
-	para "要是掉以輕心，"
-	line "小霞可是會把你"
-	cont "擊潰的！"
+	para "油断してると"
+	line "カスミにコテンパン"
+	cont "にされるわよ！"
 	done
 
 SwimmermParkerSeenText:
-	text "咕嚕……"
+	text "ぶくぶく…"
 
-	para "我先上囉！"
-	line "放馬過來吧！"
+	para "私からいくよ！"
+	line "かかってきなさい！"
 	done
 
 SwimmermParkerBeatenText:
-	text "怎麼會這樣……"
+	text "そんなはずは…"
 	done
 
 SwimmermParkerAfterBattleText:
-	text "這幾年小霞的實力"
-	line "進步非常多呢。"
+	text "ここ数年でカスミは"
+	line "すごく強くなったわ。"
 
-	para "可別大意，不然"
-	line "會被她打敗的！"
+	para "油断すると"
+	line "負けちゃうわよ！"
 	done
 
 CeruleanGymGuideText:
-	text "呦！未來的冠軍！"
+	text "よう！未来の王者！"
 
-	para "因為小霞不在，"
-	line "我也出去玩了一下。"
-	cont "嘿嘿嘿。"
+	para "カスミがいなかった"
+	line "からオレもちょっと"
+	cont "遊んでたよ。へへ。"
 	done
 
 CeruleanGymGuideWinText:
-	text "呼，見識到你的"
-	line "厲害了。"
+	text "ふう、お前の強さ"
+	line "よくわかったぜ。"
 
-	para "還是一樣是一場"
-	line "精彩的對戰啊！"
+	para "相変わらず最高の"
+	line "バトルだったな！"
 	done
 
 CeruleanGym_MapEvents:

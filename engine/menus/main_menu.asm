@@ -65,14 +65,14 @@ MainMenu:
 
 .Strings:
 ; entries correspond to MAINMENUITEM_* constants
-	db "繼續@"
-	db "新遊戲@"
+	db "つづきから@"
+	db "さいしょから@"
 	db "設定@"
-	db "神秘禮物@"
-	db "行動裝置@"
-	db "行動競技場@"
+	db "ふしぎな贈物@"
+	db "モバイル@"
+	db "モバイルスタジアム@"
 if DEF(_DEBUG)
-	db "除錯房間@"
+	db "デバッグルーム@"
 endc
 
 .Jumptable:
@@ -334,7 +334,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .TimeNotSetString:
-	db "時間未設定@"
+	db "じかん未設定@"
 
 .MainMenuTimeUnknownText: ; unreferenced
 	text_far _MainMenuTimeUnknownText
@@ -356,13 +356,13 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .Days:
-	db "星期日@"
-	db "星期一@"
-	db "星期二@"
-	db "星期三@"
-	db "星期四@"
-	db "星期五@"
-	db "星期六@"
+	db "日曜日@"
+	db "月曜日@"
+	db "火曜日@"
+	db "水曜日@"
+	db "木曜日@"
+	db "金曜日@"
+	db "土曜日@"
 .Day:
 	db "@"
 

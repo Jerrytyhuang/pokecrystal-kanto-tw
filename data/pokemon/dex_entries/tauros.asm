@@ -1,10 +1,10 @@
-	db "暴牛@" ; species name
+	db "あばれうし@" ; species name
 	dw 14, 884 ; height (dm), weight (hg)
 
-	db   "這些性情暴躁的"
-	next "寶可夢會和自己"
-	next "牛群裡的同伴互相"
+	db   "気の荒いケンタロスは"
+	next "群れの仲間同士で"
+	next "激しくぶつかり合い、"
 
-	page "衝撞搏鬥，"
-	next "藉此向大家證明"
-	next "自己的實力與強大。@"
+	page "自分の強さと力を"
+	next "みんなに見せつけて"
+	next "いるのである。@"

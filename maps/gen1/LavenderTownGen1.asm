@@ -49,60 +49,60 @@ LavenderTownG1MartSign:
 	jumpstd MartSignScript
 
 LavenderTownG1GhostsText:
-	text "你相信"
-	line "有幽靈嗎？"
+	text "ゆうれいを"
+	line "しんじるかい？"
 	done
 
 LavenderTownG1BelieversText:
-	text "真的嗎？"
-	line "原來還是有人相信的"
+	text "ほんとかい？"
+	line "信じる人も いるんだな"
 	cont "……"
 	done
 
 LavenderTownG1GuessNotText:
-	text "哈哈哈，我想也是。"
-	para "你肩膀上那隻白色的"
-	line "手，"
-	cont "一定不是真的。"
+	text "ははは そうだよな。"
+	para "きみの かたの うえの"
+	line "しろい ては…"
+	cont "きっと 何かの見間違い"
 	done
 
 LavenderTownG1CooltrainerMScriptText:
-	text "這個小鎮被稱為"
-	line "寶可夢的墓地。"
-	para "寶可夢塔裡"
-	line "會舉行追悼儀式。"
+	text "ここは ポケモンの"
+	line "はかばと いわれてる。"
+	para "ポケモンタワーで"
+	line "くようを してるんだ。"
 	done
 
 LavenderTownG1SuperNerdScriptText:
-	text "寶可夢塔裡"
-	line "出現了幽靈。"
-	para "我想那是被火箭隊"
-	line "殺害的寶可夢的靈魂"
+	text "ポケモンタワーに"
+	line "ゆうれいが でたんだ。"
+	para "ロケットだんに"
+	line "やられた 魂かもな。"
 	cont "。"
 	done
 
 LavenderTownG1SignText:
-	text "紫苑鎮"
-	line "高貴的紫色小鎮"
+	text "シオンタウン"
+	line "気高い 紫の町"
 	done
 
 LavenderTownG1SilphScopeSignText:
-	text "新產品西爾佛檢視鏡"
+	text "新製品 シルフスコープ"
 	line "！"
-	para "讓看不見的東西"
-	line "現出原形！"
-	para "西爾佛公司"
+	para "みえない ものが"
+	line "みえるように なる！"
+	para "シルフカンパニー"
 	done
 
 LavenderTownG1VolunteerHouseSignText:
-	text "紫苑寶可夢"
-	line "志工之家"
+	text "シオン ポケモン"
+	line "ボランティア ハウス"
 	done
 
 LavenderTownG1TowerSignText:
-	text "願寶可夢的靈魂"
-	line "安息"
-	cont "寶可夢塔"
+	text "ポケモンの たましい"
+	line "やすらかに ねむれ"
+	cont "ポケモンタワー"
 	done
 LavenderTownGen1_MapEvents:
 	db 0, 0 ; filler

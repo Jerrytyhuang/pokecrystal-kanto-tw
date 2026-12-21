@@ -28,24 +28,24 @@ SilphCoOfficerScript:
 	end
 
 SilphCoReceptionistText:
-	text "歡迎光臨！這裡是"
-	line "西爾佛公司的總部。"
+	text "いらっしゃいませ！"
+	line "シルフカンパニー本社"
 	done
 
 SilphCoOfficerText:
-	text "樓上只開放給員工"
-	line "進入。"
+	text "上の階は関係者以外"
+	line "立ち入り禁止です。"
 
-	para "不過難得你來一趟，"
-	line "這紀念品送給你吧。"
+	para "でもせっかくですので"
+	line "記念にこれをどうぞ。"
 	done
 
 SilphCoOfficerText_GotUpGrade:
-	text "這是西爾佛公司的"
-	line "最新產品。"
+	text "シルフカンパニーの"
+	line "最新商品です。"
 
-	para "目前還沒有在市面上"
-	line "販售喔。"
+	para "まだお店には"
+	line "並んでいませんよ。"
 	done
 
 SilphCo1F_MapEvents:

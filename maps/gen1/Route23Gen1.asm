@@ -209,148 +209,148 @@ Route23G1SignScript:
 
 
 Route23G1NoEarthText:
-	text "只有持有綠色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "綠色徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "グリーンバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだグリーンバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassEarthText:
-	text "只有持有綠色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是綠色徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "グリーンバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "グリーンバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1NoVolcanoText:
-	text "只有持有深紅徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "深紅徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "クリムゾンバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだクリムゾンバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassVolcanoText:
-	text "只有持有深紅徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是深紅徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "クリムゾンバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "クリムゾンバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1NoMarshText:
-	text "只有持有金色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "金色徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "ゴールドバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだゴールドバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassMarshText:
-	text "只有持有金色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是金色徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "ゴールドバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "ゴールドバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1NoSoulText:
-	text "只有持有粉紅徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "粉紅徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "ピンクバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだピンクバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassSoulText:
-	text "只有持有粉紅徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是粉紅徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "ピンクバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "ピンクバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1NoRainbowText:
-	text "只有持有彩虹徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "彩虹徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "レインボーバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだレインボーバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassRainbowText:
-	text "只有持有彩虹徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是彩虹徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "レインボーバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "レインボーバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1NoThunderText:
-	text "只有持有橘色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "橘色徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "オレンジバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだオレンジバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassThunderText:
-	text "只有持有橘色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是橘色徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "オレンジバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "オレンジバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1NoCascadeText:
-	text "只有持有藍色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "你還沒有"
-	line "藍色徽章！"
-	para "要前往寶可夢聯盟，"
-	line "一定要有它！"
+	text "ブルーバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "まだブルーバッジを"
+	line "持っていないな！"
+	para "ポケモンリーグへは"
+	line "必ず必要なんだ！"
 	done
 
 Route23G1PassCascadeText:
-	text "只有持有藍色徽章的"
-	line "人"
-	cont "才能從這裡通過！"
-	para "喔！"
-	line "那是藍色徽章！"
-	para "好！"
-	line "請直接過去吧！"
+	text "ブルーバッジを"
+	line "持っている人しか"
+	cont "ここは通れないぞ！"
+	para "おおっ！"
+	line "ブルーバッジ！"
+	para "よし！"
+	line "そのまま通っていいぞ！"
 	done
 
 Route23G1SignText:
-	text "冠軍之路關口"
-	line "－寶可夢聯盟"
+	text "チャンピオンロード関所"
+	line "－ポケモンリーグ"
 	done
 Route23Gen1_MapEvents:
 	db 0, 0 ; filler

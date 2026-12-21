@@ -61,141 +61,141 @@ Route25G1TM19:
 	itemball TM_GIGA_DRAIN
 
 TrainerRoute25G1Youngster1SeenText:
-	text "附近的訓練家都會來"
-	line "這裡練習！"
+	text "ちかくの トレーナーが"
+	line "練習に来るんだ！"
 	done
 
 TrainerRoute25G1Youngster1BeatenText:
-	text "你還不錯嘛。"
+	text "なかなか やるな。"
 	done
 
 TrainerRoute25G1Youngster1AfterText:
-	text "每種寶可夢都有弱點"
-	line "。最好培育各種不同"
-	cont "的寶可夢。"
+	text "ポケモンには弱点が"
+	line "ある。色々なタイプを"
+	cont "そだてると いいぞ。"
 	done
 
 TrainerRoute25G1Youngster2SeenText:
-	text "爸爸帶我去參加了枯"
-	line "葉市聖特安努號上的"
-	cont "盛大派對！"
+	text "パパと クチバシティの"
+	line "サントアンヌごうの"
+	cont "パーティーに行ったの！"
 	done
 
 TrainerRoute25G1Youngster2BeatenText:
-	text "我才沒有生氣！"
+	text "おこって ないもん！"
 	done
 
 TrainerRoute25G1Youngster2AfterText:
-	text "我在聖特安努號上看"
-	line "到了來自世界各地的"
-	cont "訓練家。"
+	text "サントアンヌごう には"
+	line "せかいじゅう の"
+	cont "トレーナーが いたわ。"
 	done
 
 TrainerRoute25G1CooltrainerMSeenText:
-	text "我可是很酷的！我有"
-	line "女朋友喔！"
+	text "俺はクールなんだぜ！"
+	line "かのじょも いるんだ！"
 	done
 
 TrainerRoute25G1CooltrainerMBeatenText:
-	text "唉，可惡……"
+	text "ちくしょう…"
 	done
 
 TrainerRoute25G1CooltrainerMAfterText:
-	text "算了，我女朋友會安"
-	line "慰我的。"
+	text "まあいいさ かのじょが"
+	line "慰めてくれるしな。"
 	done
 
 TrainerRoute25G1Lass1SeenText:
-	text "嗨！我男朋友很酷喔"
+	text "あたしの カレシは"
 	line "！"
 	done
 
 TrainerRoute25G1Lass1BeatenText:
-	text "我陷入低潮了！"
+	text "スランプ だわ！"
 	done
 
 TrainerRoute25G1Lass1AfterText:
-	text "真希望我男朋友有你"
-	line "這麼強！"
+	text "彼氏もあなたみたいに"
+	line "強かったらいいのに！"
 	done
 
 TrainerRoute25G1Youngster3SeenText:
-	text "我就知道非跟你打一"
-	line "場不可！"
+	text "あなたと たたかうと"
+	line "おもって いたわ！"
 	done
 
 TrainerRoute25G1Youngster3BeatenText:
-	text "我也知道我會輸！"
+	text "負けるって分かってたわ"
 	done
 
 TrainerRoute25G1Youngster3AfterText:
-	text "寶可夢混亂或睡著的"
-	line "時候，就把牠換下來"
+	text "こんらんや ねむりなら"
+	line "ポケモンを入れ替えろ！"
 	cont "！"
 	done
 
 TrainerRoute25G1Lass2SeenText:
-	text "我朋友有一隻很可愛"
-	line "的寶可夢。好羨慕喔"
+	text "ともだちが かわいい"
+	line "ポケモンを持ってるの。"
 	cont "！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
-	text "我不那麼羨慕了！"
+	text "もう羨ましくないわ。"
 	done
 
 TrainerRoute25G1Lass2AfterText:
-	text "你是從月見山來的？"
-	line "可以給我一隻皮皮嗎"
+	text "おつきみやま から？"
+	line "ピッピ分けてくれない？"
 	cont "？"
 	done
 
 TrainerRoute25G1Hiker1SeenText:
-	text "我剛從月見山下來，"
-	line "不過我已經準備好了"
+	text "おつきみやま から"
+	line "降りたばかりでも平気！"
 	cont "！"
 	done
 
 TrainerRoute25G1Hiker1BeatenText:
-	text "你真努力！"
+	text "がんばる なあ！"
 	done
 
 TrainerRoute25G1Hiker1AfterText:
-	text "可惡！我在裡面被超"
-	line "音蝠咬了。"
+	text "くそっ！なかで"
+	line "ズバットに噛まれたぜ。"
 	done
 
 TrainerRoute25G1Hiker2SeenText:
-	text "我要去海角找一位寶"
-	line "可夢收藏家！"
+	text "みさきの コレクターに"
+	line "あいに いくんだ！"
 	done
 
 TrainerRoute25G1Hiker2BeatenText:
-	text "被你打敗了。"
+	text "やられちまった。"
 	done
 
 TrainerRoute25G1Hiker2AfterText:
-	text "那位收藏家有很多稀"
-	line "有的寶可夢。"
+	text "あの コレクターは"
+	line "レアなポケモンばかりさ"
 	done
 
 TrainerRoute25G1Hiker3SeenText:
-	text "你要去找正輝？先跟"
-	line "我打一場吧！"
+	text "マサキに いくなら"
+	line "まず オレと しょうぶだ"
 	done
 
 TrainerRoute25G1Hiker3BeatenText:
-	text "你真有一套。"
+	text "うまい ものだな。"
 	done
 
 TrainerRoute25G1Hiker3AfterText:
-	text "下面那條小路是通往"
-	line "華藍市的捷徑。"
+	text "したの こみちは"
+	line "ハナダへの近道だ。"
 	done
 
 Route25G1BillSignText:
-	text "海角小屋"
-	line "正輝住在這裡！"
+	text "みさきの こや"
+	line "マサキの いえ！"
 	done
 Route25Gen1_MapEvents:
 	db 0, 0 ; filler

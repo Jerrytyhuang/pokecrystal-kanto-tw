@@ -1,10 +1,10 @@
-	db "岩石膚@" ; species name
+	db "いわはだ@" ; species name
 	dw 6, 720 ; height (dm), weight (hg)
 
-	db   "誕生在地底深處。"
-	next "當牠吃下足夠堆成"
-	next "一座大山的泥土"
+	db   "ちちゅうふかくで"
+	next "うまれる。やまひとつ"
+	next "ぶんのつちを"
 
-	page "之後，"
-	next "身體就會成長並"
-	next "化身為蛹。@"
+	page "たべおわると"
+	next "からだをつくるため"
+	next "さなぎになるのだ。@"

@@ -20,8 +20,8 @@ MountMoonGiftShopLassScript:
 	jumptextfaceplayer MountMoonGiftShopLassText
 
 MountMoonGiftShopLassText:
-	text "太陽下山之後，"
-	line "皮皮就會出來玩喔"
+	text "お日様が沈んだら"
+	line "ピッピが遊びに来るの"
 	done
 
 MountMoonGiftShop_MapEvents:

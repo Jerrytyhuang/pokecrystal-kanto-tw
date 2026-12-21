@@ -451,7 +451,7 @@ ScrollingMenu_UpdateDisplay:
 	ret
 
 .CancelString
-	db "取消@"
+	db "やめる@"
 
 .call_function
 	ld d, h

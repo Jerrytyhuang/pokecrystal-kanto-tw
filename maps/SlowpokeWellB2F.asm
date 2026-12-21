@@ -31,23 +31,23 @@ SlowpokeWellB2FTMRainDance:
 	itemball TM_RAIN_DANCE
 
 SlowpokeWellB2FGymGuideText:
-	text "我在等著看"
-	line "呆呆獸進化的"
-	cont "那一刻。"
-	para "經過觀察，"
-	line "我有了新發現。"
-	para "帶著王者之證的"
-	line "呆呆獸，"
-	para "常常會被"
-	line "大舌貝咬住。"
-	para "來，這個王者之證"
-	line "分你一個。"
+	text "ヤドンが しんかする"
+	line "ところを"
+	cont "まって いるんだ。"
+	para "みて いたら"
+	line "きづいた ことがある。"
+	para "おうじゃのしるし を"
+	line "もった ヤドンは"
+	para "よく シェルダーに"
+	line "かまれる んだ。"
+	para "はい、おうじゃのしるし"
+	line "ひとつ あげるよ。"
 	done
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
-	text "我要學呆呆獸。"
-	para "我會耐心等待，"
-	line "直到看見牠進化。"
+	text "ヤドンの まねをする。"
+	para "しんかする まで"
+	line "じっと まつぞ。"
 	done
 
 SlowpokeWellB2F_MapEvents:

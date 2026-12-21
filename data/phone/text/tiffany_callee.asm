@@ -1,74 +1,74 @@
 TiffanyAnswerPhoneText:
-	text "喂？我是"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "早安。"
+	para "あ、<PLAY_G>。"
+	line "おはよう。"
 	done
 
 TiffanyAnswerPhoneDayText:
-	text "喂？我是"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>。"
-	line "你好。"
+	para "あ、<PLAY_G>。"
+	line "こんにちは。"
 	done
 
 TiffanyAnswerPhoneNiteText:
-	text "喂？我是"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，<PLAY_G>，晚"
-	line "安。"
+	para "あ、<PLAY_G>、"
+	line "こんばんは。"
 	done
 
 TiffanyGreetText:
-	text "是<PLAY_G>嗎？"
+	text "<PLAY_G>？"
 
-	para "早安，我是"
+	para "おはよう、わたし"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 TiffanyGreetDayText:
-	text "是<PLAY_G>嗎？"
+	text "<PLAY_G>？"
 
-	para "嗨，我是"
+	para "やあ、わたし"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 TiffanyGreetNiteText:
-	text "是<PLAY_G>嗎？"
+	text "<PLAY_G>？"
 
-	para "晚安，我是"
+	para "こんばんは、わたし"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 TiffanyGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "ポケモンたちは"
+	line "元気にしてる？"
 
-	para "希望你每天都有帶"
-	line "牠們去寶可夢中心"
-	cont "喔，別太勉強牠們"
-	cont "了。"
+	para "毎日ちゃんと"
+	line "センターへつれて"
+	cont "いってあげてね。"
+	cont "ムリさせないで。"
 
-	para "我的@"
+	para "わたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "之所以這麼可愛又"
-	cont "活潑，就是因為我"
-	cont "每天都帶牠去治療"
-	cont "呢。"
+	line "が可愛くて元気"
+	cont "なのは、毎日"
+	cont "センターへいってる"
+	cont "からなのよ。"
 	done

@@ -40,43 +40,43 @@ SandstormHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 SandstormHouseWomanText1:
-	text "你帶著寶可夢"
-	line "要去哪裡呢？"
-	para "寶可夢聯盟？"
-	para "你的寶可夢"
-	line "對你夠忠心，"
-	cont "足以讓你獲勝嗎？"
-	para "讓我看看……"
+	text "ポケモンをつれて"
+	line "どこへいくの？"
+	para "ポケモンリーグ？"
+	para "きみのポケモンは"
+	line "きみをしんじて"
+	cont "かてるかな？"
+	para "みせてごらん……"
 	done
 
 SandstormHouseWomanLoyalText:
-	text "啊！"
-	line "你的寶可夢"
-	cont "非常信任你。"
-	para "能看到好的"
-	line "訓練家真開心。"
-	para "來，這個送你，"
-	line "祝你旅途順利。"
+	text "おお！"
+	line "ポケモンがきみを"
+	cont "しんらいしてるね。"
+	para "いいトレーナーに"
+	line "あえてうれしいよ。"
+	para "ほれ、これをやろう。"
+	line "きをつけていくんだよ。"
 	done
 
 SandstormHouseSandstormDescription:
-	text "招式學習器37"
-	line "是沙暴。"
-	para "這是會讓對戰雙方"
-	line "都受到傷害的招式。"
-	para "只適合高手使用。"
-	para "有膽量就試試看吧。"
-	line "祝你好運！"
+	text "わざマシン37は"
+	line "すなあらしだ。"
+	para "りょうほうにダメージを"
+	line "あたえるわざさ。"
+	para "上級者むけだ。"
+	para "ためしてみるがいい。"
+	line "がんばってね！"
 	done
 
 SandstormHouseWomanDisloyalText:
-	text "如果牠不更加"
-	line "信任你的話，"
-	cont "接下來可能會"
-	cont "很辛苦喔。"
-	para "信任是連結"
-	line "寶可夢與訓練家"
-	cont "的羈絆。"
+	text "もっとしんらい"
+	line "してくれないと"
+	cont "このさき"
+	cont "たいへんだよ。"
+	para "しんらいこそ"
+	line "ポケモンとトレーナーの"
+	cont "きずなだからね。"
 	done
 
 Route27SandstormHouse_MapEvents:

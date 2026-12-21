@@ -59,27 +59,27 @@ FuchsiaPokecenter1FJanineImpersonatorSpinMovement:
 	step_end
 
 FuchsiaPokecenter1FCooltrainerMText:
-	text "嘿！你的寶可夢圖鑑"
-	line "是全新款式的耶。"
+	text "おっ、そのずかん"
+	line "あたらしいタイプだな。"
 
-	para "是大木博士"
-	line "給你的嗎？"
+	para "オーキドはかせに"
+	line "もらったのかい？"
 	done
 
 FuchsiaPokecenter1FCooltrainerFText:
-	text "去道館時嚇了一跳，"
-	line "裡面全都是長得"
-	cont "一模一樣的女孩。"
+	text "ジムにいったら"
+	line "同じ顔の女の子が"
+	cont "いっぱいいたわ。"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText1:
-	text "我是阿杏！變身術！"
-	line "呼嚕呼嚕……砰！"
+	text "あたしアンズ！変身！"
+	line "ぐるぐる……ドロン！"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText2:
-	text "你看！我現在看起來"
-	line "是不是跟她一樣？"
+	text "ほら！かのじょと"
+	line "そっくりでしょ？"
 	done
 
 FuchsiaPokecenter1F_MapEvents:

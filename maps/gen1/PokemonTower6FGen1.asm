@@ -75,74 +75,74 @@ PokemonTower6FG1XAccuracy:
 	itemball X_ACCURACY
 
 PokemonTower6FG1BeGoneText:
-	text "走開……"
-	line "入侵者……"
+	text "たちされ……"
+	line "しんにゅうしゃ……"
 	done
 
 PokemonTower6FG1ScopeText:
-	text "西爾佛探測鏡"
-	line "看穿了幽靈的"
-	cont "真面目！"
-	para "幽靈是卡拉卡拉的"
-	line "媽媽那不安的"
-	cont "靈魂！"
+	text "シルフスコープが"
+	line "ゆうれいの正体を"
+	cont "みぬいた！"
+	para "それは　カラカラの"
+	line "おかあさんの"
+	cont "たましいだった！"
 	done
 
 PokemonTower6FG1NoScopeText:
-	text "看不清幽靈的"
-	line "真面目……"
-	para "好可怕，"
-	line "沒辦法前進！"
+	text "ゆうれいの正体が"
+	line "みえない……"
+	para "こわくて"
+	line "すすめない！"
 	done
 
 PokemonTower6FG1CalmedText:
-	text "媽媽的靈魂"
-	line "平靜下來了。"
-	para "牠前往"
-	line "另一個世界了！"
+	text "おかあさんのたましいは"
+	line "しずまった。"
+	para "そして　あのよへ"
+	line "たびだった！"
 	done
 
 TrainerPokemonTower6FG1ASeenText:
-	text "給……我……"
-	line "血……"
+	text "ち……を……"
+	line "くれ……"
 	done
 
 TrainerPokemonTower6FG1ABeatenText:
-	text "呻吟！"
+	text "うめきごえ！"
 	done
 
 TrainerPokemonTower6FG1AAfterText:
-	text "我覺得好虛弱，"
-	line "頭好暈……"
+	text "からだが　だるくて"
+	line "めまいが　するわ……"
 	done
 
 TrainerPokemonTower6FG1BSeenText:
-	text "嗚呼……"
-	line "咕哇啊！"
+	text "ううう……"
+	line "ぎゃああ！"
 	done
 
 TrainerPokemonTower6FG1BBeatenText:
-	text "有東西"
-	line "掉出來了！"
+	text "なにかが"
+	line "おちてきた！"
 	done
 
 TrainerPokemonTower6FG1BAfterText:
-	text "掉出來的不是頭髮！"
-	line "是惡靈！"
+	text "かみのけじゃない！"
+	line "あくりょうだ！"
 	done
 
 TrainerPokemonTower6FG1CSeenText:
-	text "嘻……嘻……嘻……"
-	line "嘻……嘻……嘻！！"
+	text "キーッ！　キーッ！"
+	line "キヒヒヒヒ！！"
 	done
 
 TrainerPokemonTower6FG1CBeatenText:
-	text "嘰——！"
+	text "キーッ！"
 	done
 
 TrainerPokemonTower6FG1CAfterText:
-	text "這裡發生了"
-	line "什麼事？"
+	text "ここで　なにが"
+	line "おきたの？"
 	done
 PokemonTower6FGen1_MapEvents:
 	db 0, 0 ; filler

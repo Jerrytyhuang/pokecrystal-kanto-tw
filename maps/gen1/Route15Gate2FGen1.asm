@@ -39,40 +39,40 @@ Route15Gate2FG1OaksAideScript:
 
 
 Route15Gate2FG1BinocularsText:
-	text "看了看望遠鏡。"
-	para "看起來像是"
-	line "一座小島！"
+	text "望遠鏡を のぞいた。"
+	para "ちいさな しまが"
+	line "みえる！"
 	done
 
 Route15Gate2FG1AideAskText:
-	text "嗨！還記得我嗎？"
-	line "我是大木博士的助手"
+	text "やあ！ おぼえてる？"
+	line "オーキドはかせの"
 	cont "。"
-	para "如果你已經抓到"
-	line "50種寶可夢，"
-	para "我就把一樣道具"
-	line "交給你。"
+	para "ポケモンを 50しゅるい"
+	line "つかまえていたら"
+	para "いい どうぐを"
+	line "あげるよ。"
 	done
 
 Route15Gate2FG1AideGiveText:
-	text "太好了！"
-	line "你已經抓到"
-	cont "50種以上了！"
-	cont "這個給你！"
+	text "すごいな！"
+	line "50しゅるい いじょう"
+	cont "つかまえたんだね！"
+	cont "これを あげるよ！"
 	done
 
 Route15Gate2FG1AideNotEnoughText:
-	text "還不到50種啊……"
-	line "等你抓到了"
-	cont "再來找我吧！"
+	text "まだ 50しゅるい いか…"
+	line "つかまえたら"
+	cont "また きてくれよ！"
 	done
 
 Route15Gate2FG1AideExpText:
-	text "學習裝置能讓"
-	line "帶著它的寶可夢"
-	cont "也分到經驗值，"
-	para "就算牠沒有"
-	line "上場戰鬥。"
+	text "がくしゅうそうちは"
+	line "もたせた ポケモンにも"
+	cont "経験値が 入るぞ！"
+	para "たたかわなくても"
+	line "もらえるんだ。"
 	done
 Route15Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -33,16 +33,16 @@ TW_SafariMudAction::
 	ld [wEnemyFuryCutterCount], a
 	ld hl, .AngryText
 	call StdBattleTextbox
-	jr TW_SafariEnemyTurn
+	jp TW_SafariEnemyTurn
 
 .ThrewMudText:
-	text "<PLAYER>丟出了"
-	line "泥巴！"
+	text "<PLAYER>は"
+	line "石を投げた！"
 	prompt
 
 .AngryText:
-	text "野生的<ENEMY>"
-	line "生氣了！"
+	text "野生の<ENEMY>は"
+	line "おこっている！"
 	prompt
 
 TW_SafariBaitAction::
@@ -55,13 +55,13 @@ TW_SafariBaitAction::
 	jr TW_SafariEnemyTurn
 
 .ThrewBaitText:
-	text "<PLAYER>丟出了"
-	line "餌食！"
+	text "<PLAYER>は"
+	line "エサを投げた！"
 	prompt
 
 .EatingText:
-	text "野生的<ENEMY>"
-	line "正在吃東西！"
+	text "野生の<ENEMY>は"
+	line "エサを食べている！"
 	prompt
 
 TW_SafariBallsOutAction::
@@ -75,7 +75,7 @@ TW_SafariBallsOutAction::
 	ret
 
 .BallsOutText:
-	text "狩獵球用完了！"
+	text "サファリ球がなくなった！"
 	prompt
 
 ; Returns carry set if the wild mon fled (battle over), nc to continue.
@@ -125,21 +125,21 @@ TW_SafariEnemyTurn::
 	ret
 
 .WatchingText:
-	text "野生的<ENEMY>"
-	line "正在警戒！"
+	text "野生の<ENEMY>は"
+	line "ようすを見ている！"
 	prompt
 
 .EatingText:
-	text "野生的<ENEMY>"
-	line "正在吃東西！"
+	text "野生の<ENEMY>は"
+	line "エサを食べている！"
 	prompt
 
 .AngryText:
-	text "野生的<ENEMY>"
-	line "生氣了！"
+	text "野生の<ENEMY>は"
+	line "おこっている！"
 	prompt
 
 .FledText:
-	text "野生的<ENEMY>"
-	line "逃跑了！"
+	text "野生の<ENEMY>は"
+	line "にげだした！"
 	prompt

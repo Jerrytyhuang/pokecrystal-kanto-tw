@@ -31,29 +31,29 @@ Route12Gate2FG1BrunetteGirlScript:
 
 
 Route12Gate2FG1LeftBinocularsText:
-	text "看了看望遠鏡。"
-	para "有個男人在釣魚！"
+	text "望遠鏡をのぞいた。"
+	para "男が釣りをしている！"
 	done
 
 Route12Gate2FG1RightBinocularsText:
-	text "看了看望遠鏡。"
-	para "是寶可夢塔！"
+	text "望遠鏡をのぞいた。"
+	para "ポケモンタワーだ！"
 	done
 
 Route12Gate2FG1GirlText:
-	text "我的寶可夢的骨灰"
-	line "放在寶可夢塔裡。"
-	para "這個招式學習器"
-	line "給你吧。我已經"
-	cont "用不到了……"
+	text "わたしのポケモンの"
+	line "お墓がタワーにある。"
+	para "このわざマシンを"
+	line "あげよう。もう"
+	cont "使わないからね……"
 	done
 
 Route12Gate2FG1SwiftText:
-	text "招式學習器39是"
-	line "高速星星。"
-	para "它的命中率很高，"
-	line "在不能輸的對戰中"
-	cont "很好用喔。"
+	text "わざマシン39は"
+	line "スピードスターだよ。"
+	para "命中率が高くて"
+	line "負けられない勝負で"
+	cont "とても役立つよ。"
 	done
 Route12Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

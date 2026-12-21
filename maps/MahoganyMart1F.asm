@@ -155,60 +155,60 @@ MahoganyMart1FLanceGoDownStairsMovement:
 	step_end
 
 MahoganyMart1FRageCandyBarText: ; unreferenced
-	text "嗨，小鬼！"
+	text "やあ、ぼうず！"
 
-	para "要不要買點"
-	line "憤怒饅頭啊？"
+	para "いかりまんじゅうは"
+	line "いかがかな？"
 
-	para "那可是卡吉鎮的"
-	line "人氣名產喔！"
+	para "チョウジタウンの"
+	line "めいぶつだぞ！"
 	done
 
 MahoganyMart1FPharmacistText_LanceEntered:
-	text "嗚啊……"
-	line "竟然被你們發現"
-	cont "秘密樓梯了……"
+	text "うわあ……"
+	line "ひみつのかいだんが"
+	cont "みつかった……"
 	done
 
 MahoganyMart1FBlackBeltText:
-	text "嘿嘿！實驗進行得"
-	line "非常順利呢。"
+	text "ふふっ！じっけんは"
+	line "じゅんちょうだぞ。"
 
-	para "鯉魚王根本不值錢，"
-	line "但暴鯉龍可是能"
-	cont "大賺一筆啊。"
+	para "コイキングは安いが"
+	line "ギャラドスは"
+	cont "もうかるからな。"
 	done
 
 MahoganyMart1FBlackBeltText_LanceEntered:
-	text "嗚呃……"
+	text "ぐえっ……"
 
-	para "那傢伙的龍屬性"
-	line "寶可夢好強……"
+	para "あいつのドラゴン"
+	line "つよすぎる……"
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "渡：快龍，"
-	line "使出破壞光線。"
+	text "ワタル「カイリュー、"
+	line "はかいこうせん。"
 	done
 
 MahoganyMart1FLanceRadioText:
-	text "你來得有點晚呢，"
+	text "すこしおそかったな。"
 	line "<PLAY_G>。"
 
-	para "果然不出我所料，"
-	line "那道奇怪的電波"
-	cont "就是從這裡發出的。"
+	para "やっぱりあの"
+	line "あやしいでんぱは"
+	cont "ここからだったか。"
 	done
 
 MahoganyMart1FLanceStairsText:
-	text "樓梯就在這裡。"
+	text "かいだんはここだ。"
 	done
 
 MahoganyMart1FLanceSplitUpText:
-	text "渡：<PLAY_G>，我們"
-	line "分頭調查這裡吧。"
+	text "ワタル「<PLAY_G>、"
+	line "てわけしてしらべよう"
 
-	para "我先下去一步了。"
+	para "おれはさきにいくぞ。"
 	done
 
 MahoganyMart1F_MapEvents:

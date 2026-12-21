@@ -84,98 +84,98 @@ Route9HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_9_HIDDEN_ETHER
 
 CamperDeanSeenText:
-	text "我是來探索"
-	line "岩山隧道的。"
+	text "イワヤマトンネルを"
+	line "探検しにきたのさ。"
 	done
 
 CamperDeanBeatenText:
-	text "哇！真危險！"
+	text "わあ！あぶない！"
 	done
 
 CamperDeanAfterBattleText:
-	text "還沒進岩山隧道，"
-	line "寶可夢就受傷了。"
+	text "トンネルに入る前に"
+	line "ケガしちゃったよ。"
 
-	para "還是趕快帶牠們去"
-	line "寶可夢中心吧。"
+	para "いそいでセンターに"
+	line "連れていこう。"
 	done
 
 PicnickerHeidiSeenText:
-	text "你有去野餐過嗎？"
-	line "超好玩的喔！"
+	text "ピクニックしたことは"
+	line "ある？楽しいよ！"
 	done
 
 PicnickerHeidiBeatenText:
-	text "喔喔喔！"
+	text "おおおっ！"
 	done
 
 PicnickerHeidiAfterBattleText:
-	text "我們烤了好多點心"
-	line "分給大家，很好吃！"
+	text "お菓子をたくさん"
+	line "焼いてわけたの。"
 	done
 
 CamperSidSeenText:
-	text "喂！不准亂丟垃圾！"
+	text "おい！ポイ捨て禁止！"
 	done
 
 CamperSidBeatenText:
-	text "我只是提醒一下…"
+	text "注意しただけだぞ…"
 	done
 
 CamperSidAfterBattleText:
-	text "抱歉，你沒有亂丟，"
-	line "是我誤會了。"
+	text "ごめん 勘ちがいだ。"
+	line "捨ててなかったね。"
 	done
 
 PicnickerEdnaSeenText:
-	text "大家都不應該亂丟"
-	line "垃圾才對。"
+	text "みんなでゴミは"
+	line "持ち帰ろうな。"
 	done
 
 PicnickerEdnaBeatenText:
-	text "喔…我輸了…"
+	text "あっ…負けた…"
 	done
 
 PicnickerEdnaAfterBattleText:
-	text "節約能源很重要，"
-	line "但保護環境更重要。"
+	text "節電も大事だけど"
+	line "自然を守るのも大事。"
 	done
 
 HikerTimSeenText:
-	text "翻越白銀山的時候～"
+	text "シロガネ山こえて～"
 
-	para "白銀山是在城都地區"
-	line "沒錯吧？"
+	para "シロガネ山って"
+	line "ジョウトだっけ？"
 	done
 
 HikerTimBeatenText:
-	text "我光顧著唱歌了…"
+	text "歌に夢中で……"
 	done
 
 HikerTimAfterBattleText:
-	text "對戰最重要的是"
-	line "專注力呢。"
+	text "勝負で大事なのは"
+	line "集中力だね。"
 	done
 
 HikerSidneySeenText:
-	text "我告訴你一個秘密。"
-	line "但要先對戰一場！"
+	text "秘密を教えてあげる。"
+	line "でも先に勝負ね！"
 	done
 
 HikerSidneyBeatenText:
-	text "哎呀，真糟糕！"
-	line "我輸掉了…"
+	text "あらら しまった！"
+	line "負けちゃった……"
 	done
 
 HikerSidneyAfterBattleText:
-	text "發電廠就在那條"
-	line "小河的對面。"
+	text "発電所はあの小川の"
+	line "むこうにあるわよ。"
 	done
 
 Route9SignText:
-	text "９號道路"
+	text "9番道路"
 
-	para "華藍市－岩山隧道"
+	para "ハナダーイワヤマ"
 	done
 
 Route9_MapEvents:

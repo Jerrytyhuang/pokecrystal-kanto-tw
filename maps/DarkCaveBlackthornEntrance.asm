@@ -32,25 +32,25 @@ DarkCaveBlackthornEntranceTMSnore:
 	itemball TM_SNORE
 
 DarkCaveBlackthornEntrancePharmacistText1:
-	text "哇啊！你嚇了我"
-	line "一跳！"
+	text "うわっ！驚かせや"
+	line "がって！"
 
-	para "因為戴著黑色眼鏡，"
-	line "我完全沒注意到你。"
+	para "くろいメガネのせいで"
+	line "気づかなかったぜ。"
 
-	para "我在這裡做什麼？"
+	para "ここで何してるかって"
 
-	para "喂，別在意那種"
-	line "小事啦。"
+	para "細かいことは"
+	line "気にするなよ。"
 
-	para "這副黑色眼鏡送你，"
-	line "你就當作沒見過我"
-	cont "好嗎？"
+	para "このくろいメガネやる"
+	line "からオレを見なかった"
+	cont "ことにしろよ？"
 	done
 
 DarkCaveBlackthornEntrancePharmacistText2:
-	text "黑色眼鏡能提升"
-	line "惡屬性招式的威力。"
+	text "くろいメガネは悪技の"
+	line "威力を上げるぞ。"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

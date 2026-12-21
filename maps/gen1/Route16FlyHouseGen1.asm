@@ -33,29 +33,29 @@ Route16FlyHouseG1BrunetteGirlScript:
 
 
 Route16FlyHouseG1FearowScriptText:
-	text "大嘴雀：啾嗯！"
+	text "オニドリル「キューン！"
 	done
 
 Route16FlyHouseG1SecretText:
-	text "哎呀，你發現了"
-	line "我的秘密基地！"
-	para "請不要告訴別人"
-	line "我在這裡。"
-	cont "我送你這個"
-	cont "當作回報！"
+	text "あら、ひみつきちを"
+	line "みつけちゃったのね！"
+	para "私が ここにいること"
+	line "ないしょに してね。"
+	cont "おれいに これを"
+	cont "あげるわ！"
 	done
 
 Route16FlyHouseG1FlyText:
-	text "秘傳學習器02"
-	line "是飛翔。"
-	cont "可以帶你飛回"
-	cont "去過的城鎮。"
-	para "好好利用吧！"
+	text "ひでんマシン02は"
+	line "そらをとぶ よ。"
+	cont "行ったことの ある町へ"
+	cont "とべるのよ。"
+	para "大切に 使ってね！"
 	done
 
 Route16FlyHouseG1NoRoomText:
-	text "你沒有空間"
-	line "放這個了。"
+	text "にもつが いっぱいで"
+	line "もてないみたい。"
 	done
 Route16FlyHouseGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "太陽@" ; species name
+	db "たいよう@" ; species name
 	dw 8, 85 ; height (dm), weight (hg)
 
-	db   "隨著天氣逐漸轉熱"
-	next "的季節來臨，"
-	next "這種寶可夢臉部"
+	db   "気温がだんだん"
+	next "暖かくなってくる"
+	next "季節になると、"
 
-	page "周圍的花瓣就會"
-	next "變得更加鮮豔奪目"
-	next "且充滿生氣。@"
+	page "顔の周りの花びらが"
+	next "さらに鮮やかに"
+	next "色づいていく。@"

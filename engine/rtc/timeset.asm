@@ -306,7 +306,7 @@ OakTimeWhatTimeIsItText:
 	text_end
 
 String_oclock:
-	db "點@"
+	db "じ@"
 
 OakTimeWhatHoursText:
 	; What?@ @
@@ -529,13 +529,13 @@ SetDayOfWeek:
 	dw .Saturday
 	dw .Sunday
 
-.Sunday:    db " 星期日@"
-.Monday:    db " 星期一@"
-.Tuesday:   db " 星期二@"
-.Wednesday: db " 星期三@"
-.Thursday:  db " 星期四@"
-.Friday:    db " 星期五@"
-.Saturday:  db " 星期六@"
+.Sunday:    db " 日曜日@"
+.Monday:    db " 月曜日@"
+.Tuesday:   db " 火曜日@"
+.Wednesday: db " 水曜日@"
+.Thursday:  db " 木曜日@"
+.Friday:    db " 金曜日@"
+.Saturday:  db " 土曜日@"
 
 .OakTimeWhatDayIsItText:
 	text_far _OakTimeWhatDayIsItText
@@ -722,9 +722,9 @@ GetTimeOfDayString:
 	ld de, .day_string
 	ret
 
-.nite_string: db "晚上@"
-.morn_string: db "早上@"
-.day_string:  db "白天@"
+.nite_string: db "よる@"
+.morn_string: db "あさ@"
+.day_string:  db "ひる@"
 
 AdjustHourForAMorPM:
 ; Convert the hour stored in c (0-23) to a 1-12 value

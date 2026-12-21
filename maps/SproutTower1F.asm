@@ -41,54 +41,54 @@ SproutTower1FStatue:
 	jumptext SproutTower1FStatueText
 
 SageChowSeenText:
-	text "我們守護著"
-	line "這座塔。"
-	para "我們在這裡"
-	line "向所有寶可夢"
-	cont "表達感謝。"
+	text "わしらはこの塔を"
+	line "守っておる。"
+	para "すべてのポケモンに"
+	line "感謝をささげる"
+	cont "場所なのじゃ。"
 	done
 
 SageChowBeatenText:
-	text "謝、謝謝你！"
+	text "あ、ありがとう！"
 	done
 
 SageChowAfterBattleText:
-	text "所有生命都是"
-	line "互相合作"
-	cont "共同生存的。"
-	para "我們必須永遠"
-	line "心存感謝。"
+	text "すべての命は"
+	line "たがいに支えあって"
+	cont "生きておる。"
+	para "いつも感謝の心を"
+	line "忘れてはならぬ。"
 	done
 
 SproutTower1FSage1Text:
-	text "只有到達頂樓的人，"
-	line "才能得到"
-	cont "秘傳學習器。"
+	text "最上階までたどり"
+	line "ついた者だけが"
+	cont "ひでんマシンを得る。"
 	done
 
 SproutTower1FSage2Text:
-	text "喇叭芽之塔是很久"
-	line "以前為了修行寶可夢"
-	cont "而建造的。"
+	text "マダツボミの塔は"
+	line "むかし修行のために"
+	cont "建てられたのじゃ。"
 	done
 
 SproutTower1FGrannyText:
-	text "據說有一隻"
-	line "超過30公尺高的"
-	cont "喇叭芽……"
-	para "變成了這裡的"
-	line "中心柱子。"
+	text "30メートルを超える"
+	line "大きなマダツボミが"
+	cont "あったそうで……"
+	para "それがここの"
+	line "中心の柱になった。"
 	done
 
 SproutTower1FTeacherText:
-	text "看到柱子在搖嗎？"
-	para "樓上有人"
-	line "在修行。"
+	text "柱がゆれてるだろ？"
+	para "上の階でだれかが"
+	line "修行してるのさ。"
 	done
 
 SproutTower1FStatueText:
-	text "寶可夢的雕像……"
-	para "看起來非常莊嚴。"
+	text "ポケモンの石像……"
+	para "とても立派だなあ。"
 	done
 
 SproutTower1F_MapEvents:

@@ -506,210 +506,210 @@ Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
 	step_end
 
 YoungsterSamuelSeenText:
-	text "這裡就是我平時特訓"
-	line "的地方！"
+	text "ここはぼくの"
+	line "とっくんじょうだ！"
 	done
 
 YoungsterSamuelBeatenText:
-	text "居然被路過的人打敗"
-	line "了！"
+	text "とおりすがりに"
+	line "まけるなんて！"
 	done
 
 YoungsterSamuelMobileText: ; unreferenced
-	text "你去過滿金市了嗎？"
-	para "那裡的寶可夢中心變"
-	line "得超豪華，你沒嚇一"
-	cont "跳嗎？"
+	text "コガネシティへ"
+	para "いったかい？"
+	line "ポケモンセンターが"
+	cont "すごくごうかで"
 	done
 
 YoungsterSamuelAfterText:
-	text "我要更努力特訓才行"
+	text "おどろいたろ？"
 	line "。"
-	para "畢竟我的目標是成為"
-	line "道館館主。"
+	para "もっととっくんするぞ"
+	line "ジムリーダーに"
 	done
 
 YoungsterIanSeenText:
-	text "我是班上寶可夢對戰"
-	line "最強的！"
+	text "なりたいからね。"
+	line "クラスでいちばん"
 	done
 
 YoungsterIanBeatenText:
-	text "不會吧！居然還有更"
-	line "強的訓練家……"
+	text "ポケモンがつよいんだ"
+	line "まさか！もっとつよい"
 	done
 
 YoungsterIanAfterText:
-	text "我會繼續加油，成為"
-	line "班上最耀眼的明星！"
+	text "トレーナーがいるとは"
+	line "これからもがんばって"
 	done
 
 CamperTodd1SeenText:
-	text "我對自己培育寶可夢"
-	line "的實力很有自信，要"
-	cont "見識一下嗎？"
+	text "クラスの人気者に"
+	line "なるんだ！"
+	cont "そだてかたにはじしん"
 	done
 
 CamperTodd1BeatenText:
-	text "難道我的培育方式出"
-	line "錯了嗎？"
+	text "があるんだ。"
+	line "みていくかい？"
 	done
 
 CamperTodd1AfterText:
-	text "也許我該把寶可夢寄"
-	line "放在培育屋，或是用"
-	cont "些道具試試……"
+	text "そだてかたが"
+	line "まちがっていたのかな"
+	cont "そだてやにあずけたり"
 	done
 
 CamperToddSaleText:
-	text "在藍天下逛街！"
-	para "頂樓的氣氛真是太棒"
-	line "了。"
+	text "どうぐをつかったり"
+	para "してみようかな……"
+	line "あおぞらのしたで"
 	done
 
 PicnickerGina1SeenText:
-	text "你也是訓練家嗎？"
-	para "來一場練習賽吧！"
+	text "おかいもの！"
+	para "おくじょうのふんいき"
 	done
 
 PicnickerGina1BeatenText:
-	text "哎呀，果然還是贏不"
-	line "了……"
+	text "さいこうね。"
+	line "トレーナーさんね？"
 	done
 
 PicnickerGina1AfterText:
-	text "你太強了，當練習對"
-	line "手太勉強了啦。"
+	text "れんしゅうしようよ！"
+	line "やっぱり"
 	done
 
 OfficerKeithSeenText:
-	text "誰在那裡？你想做什"
-	line "麼？"
+	text "かてないわ……"
+	line "つよすぎてれんしゅう"
 	done
 
 OfficerKeithWinText:
-	text "你這小孩還真有兩下"
-	line "子。"
+	text "にならないわよ。"
+	line "だれだ？"
 	done
 
 OfficerKeithAfterText:
-	text "嗯，今天看起來一切"
-	line "正常。你要乖乖的，"
-	cont "別惹麻煩喔。"
+	text "なにしてるんだ？"
+	line "こどもにしては"
+	cont "なかなかやるな。"
 	done
 
 OfficerKeithDaytimeText:
-	text "我正在巡邏，留意有"
-	line "沒有可疑人物。"
+	text "きょうはいじょうなし"
+	line "いいこにして"
 	done
 
 PokefanmBrandonSeenText:
-	text "我剛把寶可夢從培育"
-	line "屋領回來！"
-	para "來看看牠變強了多少"
-	line "吧！"
+	text "わるさはするなよ。"
+	line "パトロールちゅうだ。"
+	para "ふしんしゃが"
+	line "いないかみてるぞ。"
 	done
 
 PokefanmBrandonBeatenText:
-	text "怎麼會變成這樣呢？"
+	text "そだてやから"
 	done
 
 PokefanmBrandonAfterText:
-	text "我的寶可夢學會了我"
-	line "不知道的招式，真是"
-	cont "讓我大吃一驚！"
+	text "ひきとったばかりだ！"
+	line "どれくらいつよく"
+	cont "なったかな！"
 	done
 
 CooltrainerfIreneSeenText:
-	text "艾琳：呀啊！被發現"
-	line "了！"
+	text "どうしてこうなる？"
+	line "しらないワザを"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "艾琳：嗚嗚……太強了"
-	line "啦！"
+	text "おぼえてて"
+	line "おどろいたよ！"
 	done
 
 CooltrainerfIreneAfterText1:
-	text "艾琳：我姐姐凱特會"
-	line "幫我報仇的！"
+	text "エリン「きゃあ！"
+	line "みつかっちゃった！"
 	done
 
 CooltrainerfIreneAfterText2:
-	text "艾琳：這片海灘是不"
-	line "是很棒？"
-	para "這裡是我們的秘密基"
-	line "地喔！"
+	text "エリン「うう…"
+	line "つよすぎるよー！"
+	para "エリン「おねえちゃん"
+	line "がかたきをとるわ！"
 	done
 
 CooltrainerfJennSeenText:
-	text "小珍：欺負完艾琳就"
-	line "想一走了之嗎！"
+	text "エリン「このはまべ"
+	line "すてきでしょ？"
 	done
 
 CooltrainerfJennBeatenText:
-	text "小珍：對不起，艾琳"
-	line "！姐姐對不起！"
+	text "わたしたちのひみつの"
+	line "ばしょなの！"
 	done
 
 CooltrainerfJennAfterText1:
-	text "小珍：別太得意了！"
-	line "我大姐凱特可是很強"
-	cont "的！"
+	text "ジェーン「エリンを"
+	line "いじめてにげる気！"
+	cont "ジェーン「ごめんね"
 	done
 
 CooltrainerfJennAfterText2:
-	text "小珍：多曬太陽身體"
-	line "才會強壯喔。"
+	text "エリン！まけたわ！"
+	line "ジェーン「ちょうしに"
 	done
 
 CooltrainerfKateSeenText:
-	text "凱特：你對我可愛的"
-	line "妹妹們做了什麼！"
+	text "のらないでね！"
+	line "おねえさまは強いわ！"
 	done
 
 CooltrainerfKateBeatenText:
-	text "凱特：不會吧！我居"
-	line "然輸了……"
+	text "ジェーン「おひさま"
+	line "あびるとげんきになる"
 	done
 
 CooltrainerfKateOfferSoftSandText:
-	text "凱特：你太強了，我"
-	line "完全不是對手。"
-	para "這個就送給你吧，你"
-	line "值得擁有它。"
+	text "ケイト「いもうとたち"
+	line "になにしたのよ！"
+	para "ケイト「まさか！"
+	line "まけるなんて……"
 	done
 
 CooltrainerfKateAfterText:
-	text "凱特：抱歉剛才突然"
-	line "找你對戰。"
-	para "我們沒想到會有人找"
-	line "到這裡，真是嚇了一"
-	cont "跳。"
+	text "ケイト「つよいわね。"
+	line "かなわないわ。"
+	para "これをあげる。"
+	line "うけとるしかくありよ"
+	cont "ケイト「いきなり"
 	done
 
 Route34IlexForestSignText:
-	text "前方閘門通往櫟樹林"
+	text "しょうぶしてごめんね"
 	done
 
 Route34SignText:
-	text "34號道路"
-	para "滿金市 － 檜皮鎮"
-	para "途經櫟樹林"
+	text "ここまでくるひとが"
+	para "いるとはおもわなくて"
+	para "おどろいたわ。"
 	done
 
 Route34TrainerTipsText:
-	text "訓練家小知識"
-	para "樹果樹每天都會結出"
-	line "新的樹果。"
-	para "記得記下哪棵樹會結"
-	line "什麼樹果喔。"
+	text "このさき ウバメのもり"
+	para "３４ばんどうろ"
+	line "コガネ－ヒワダ"
+	para "ウバメのもりけいゆ"
+	line "おとくなけいじばん"
 	done
 
 DayCareSignText:
-	text "寶可夢培育屋"
-	para "把寶可夢交給我們照"
-	line "顧吧！"
+	text "きのみのきはまいにち"
+	para "あたらしいみをつける"
+	line "どのきになにがなるか"
 	done
 
 Route34_MapEvents:

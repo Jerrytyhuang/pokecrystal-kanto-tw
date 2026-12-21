@@ -98,90 +98,90 @@ EcruteakPokecenter1FPlayerMovement1:
 	step_end
 
 EcruteakPokecenter1F_BillText1:
-	text "嗨，我叫正輝。"
-	line "請問你是？"
+	text "やあ、ぼくマサキ。"
+	line "きみはだれ？"
 
-	para "嗯，<PLAYER>嗎？"
-	line "你來得正好！"
+	para "うん、<PLAYER>か。"
+	line "ちょうどよかった！"
 	done
 
 EcruteakPokecenter1F_BillText2:
-	text "我剛完成了"
-	line "時空膠囊的調整。"
+	text "タイムカプセルの"
+	line "調整がおわったよ。"
 
-	para "你知道寶可夢"
-	line "可以交換吧？"
+	para "ポケモンこうかんは"
+	line "しってるよね？"
 
-	para "我開發的時空膠囊"
-	line "能讓你和過去的"
-	cont "世界交換寶可夢。"
+	para "タイムカプセルなら"
+	line "かこのせかいと"
+	cont "こうかんできるんだ。"
 
-	para "不過過去不存在的"
-	line "東西是不能傳過去"
-	cont "的喔。"
+	para "でもかこになかった"
+	line "ものは送れないんだ。"
+	cont "きをつけてね。"
 
-	para "要是硬傳過去，"
-	line "過去的電腦可是"
-	cont "會當機的。"
+	para "むりに送ってしまうと"
+	line "かこのパソコンが"
+	cont "こわれてしまうからね。"
 
-	para "所以必須先把過去"
-	line "沒有的東西取下。"
+	para "だからかこにないものは"
+	line "はずしておいてね。"
 
-	para "簡單來說，新發現"
-	line "的寶可夢或招式，"
-	cont "都不能放進"
-	cont "時空膠囊。"
+	para "つまり新しくみつけた"
+	line "ポケモンやわざは"
+	cont "タイムカプセルには"
+	cont "いれられないんだ。"
 
-	para "別擔心，調整已經"
-	line "全部完成了。"
+	para "しんぱいしないで。"
+	line "調整はおわったよ。"
 
-	para "從明天起，各地的"
-	line "寶可夢中心都會"
-	cont "啟用時空膠囊。"
+	para "あしたからかくちの"
+	line "ポケモンセンターで"
+	cont "つかえるようになるよ。"
 
-	para "我得趕快回滿金市"
-	line "看看家人了。"
+	para "コガネのかぞくのもとへ"
+	line "いそいでかえらなきゃ。"
 
-	para "那麼再見囉！"
+	para "じゃあまたね！"
 	done
 
 EcruteakPokecenter1FPokefanMText:
-	text "舞伎們的舞姿真是"
-	line "太美妙了。"
+	text "まいこはんのまいは"
+	line "とってもステキよ。"
 
-	para "跟她們指揮寶可夢"
-	line "的模樣一模一樣！"
+	para "ポケモンにしじをだす"
+	line "すがたとそっくり！"
 	done
 
 EcruteakPokecenter1FPokefanMTextMobile:
-	text "你一定很想和更多"
-	line "人對戰吧？"
+	text "もっといろんなひとと"
+	line "たたかいたいだろ？"
 
-	para "聽說有個訓練家"
-	line "聚集的地方喔。"
+	para "トレーナーがあつまる"
+	line "ばしょがあるらしいぞ。"
 
-	para "你問在哪裡？"
+	para "どこかって？"
 
-	para "就在淺蔥市再過去"
-	line "一點的地方。"
+	para "アサギからもうすこし"
+	line "さきへいったところだ。"
 	done
 
 EcruteakPokecenter1FCooltrainerFText:
-	text "道館館主松葉"
-	line "實在是太帥了！"
+	text "リーダーのマツバって"
+	line "すっごくクールよね！"
 
-	para "他的寶可夢也"
-	line "非常厲害呢。"
+	para "つれてるポケモンも"
+	line "とってもすごいわ。"
 	done
 
 EcruteakPokecenter1FGymGuideText:
-	text "憤怒之湖……"
+	text "いかりのみずうみ……"
 
-	para "突然出現大批的"
-	line "暴鯉龍……"
+	para "とつぜんあらわれた"
+	line "ギャラドスのむれ……"
 
-	para "我嗅到了陰謀的"
-	line "味道！絕對沒錯！"
+	para "これはいんぼうだ！"
+	line "まちがいないぞ！"
 	done
 
 EcruteakPokecenter1F_MapEvents:

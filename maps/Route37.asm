@@ -115,115 +115,115 @@ Route37HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_37_HIDDEN_ETHER
 
 TwinsAnnandanne1SeenText:
-	text "安：我和安妮可是"
-	line "同心協力的喔！"
+	text "アン「アンと わたしは"
+	line "いき ぴったり なの！"
 	done
 
 TwinsAnnandanne1BeatenText:
-	text "安與安妮：唔……"
-	line "你稍微太強了點。"
+	text "ふたり「うーん…"
+	line "ちょっと つよいわね。"
 	done
 
 TwinsAnnandanne1AfterBattleText:
-	text "安：我知道妹妹和"
-	line "我的寶可夢心裡"
-	cont "都在想什麼喔。"
+	text "アン「いもうとの"
+	line "こともポケモンのことも"
+	cont "ぜんぶ わかるの。"
 	done
 
 TwinsAnnandanne2SeenText:
-	text "安妮：我和安可是"
-	line "同心協力的喔！"
+	text "アニ「アンと わたしは"
+	line "いき ぴったり なの！"
 	done
 
 TwinsAnnandanne2BeatenText:
-	text "安與安妮：唔……"
-	line "你稍微太強了點。"
+	text "ふたり「うーん…"
+	line "ちょっと つよいわね。"
 	done
 
 TwinsAnnandanne2AfterBattleText:
-	text "安妮：我們和"
-	line "寶可夢的心情都是"
-	cont "相通的喔。"
+	text "アニ「わたしたちと"
+	line "ポケモンの きもちは"
+	cont "ひとつ なの。"
 	done
 
 PsychicGregSeenText:
-	text "寶可夢一旦睡著，"
-	line "就什麼都做不了。"
+	text "ポケモンは ねむると"
+	line "なにも できないぞ。"
 
-	para "就讓你見識一下"
-	line "那有多可怕吧！"
+	para "その こわさを"
+	line "みせて やる！"
 	done
 
 PsychicGregBeatenText:
-	text "我輸了。真令人"
-	line "難過……"
+	text "まけた。かなしい"
+	line "な…"
 	done
 
 PsychicGregAfterBattleText:
-	text "讓寶可夢睡眠或"
-	line "麻痺，都是很棒的"
-	cont "對戰技巧喔。"
+	text "ねむり や まひは"
+	line "しょうぶの いい"
+	cont "テクニック だぞ。"
 	done
 
 MeetSunnyText:
-	text "星琪日：嗨！"
+	text "ニチコ「やあ！"
 
-	para "我是星期日的"
-	line "星琪日，也就是說"
-	cont "今天是星期日喔！"
+	para "にちようびの"
+	line "ニチコ だよ。つまり"
+	cont "きょうは にちようび！"
 	done
 
 SunnyGivesGiftText1:
-	text "人家交代我，只要"
-	line "遇見你就要把這個"
-	cont "交給你！"
+	text "きみに あったら"
+	line "これを わたせって"
+	cont "いわれた んだ！"
 	done
 
 SunnyGivesGiftText2:
-	text "人家交代我，只要"
-	line "遇見你就要把這個"
-	cont "交給你！"
+	text "きみに あったら"
+	line "これを わたせって"
+	cont "いわれた んだ！"
 	done
 
 SunnyGaveGiftText:
-	text "星琪日：那個東西"
+	text "ニチコ「それはね…"
 	line "……"
 
-	para "嗯……"
+	para "えーっと…"
 
-	para "……是什麼來著……"
+	para "…なんだったっけ…"
 
 	para "……"
 
-	para "喔！我想起來了！"
+	para "あっ！ おもいだした！"
 
-	para "要讓會電屬性招式"
-	line "的寶可夢帶著它。"
+	para "でんき タイプの"
+	line "ポケモンに もたせて。"
 
-	para "星琪一姊姊說它能"
-	line "提升電屬性招式的"
-	cont "威力喔！"
+	para "ツキコねえちゃんが"
+	line "でんき わざが"
+	cont "つよくなる って！"
 	done
 
 SunnySundayText:
-	text "星琪日：我的哥哥"
-	line "姊姊是星琪一、"
-	cont "星琪二、水三、"
-	cont "星琪四、星琪五和"
-	cont "薩托斯。"
+	text "ニチコ「きょうだいは"
+	line "ツキコ、ヒコ、"
+	cont "ミズオ、モクオ、"
+	cont "カネオ、そして"
+	cont "ドヨウ だ。"
 
-	para "他們全部都比我"
-	line "大喔！"
+	para "みんな わたしより"
+	line "おっきい んだよ！"
 	done
 
 SunnyNotSundayText:
-	text "星琪日：今天不是"
-	line "星期日嗎？"
-	cont "嗯……我忘記了！"
+	text "ニチコ「きょうは"
+	line "にちようび じゃない？"
+	cont "あれ… わすれた！"
 	done
 
 Route37SignText:
-	text "37號道路"
+	text "37ばん どうろ"
 	done
 
 Route37_MapEvents:

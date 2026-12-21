@@ -41,32 +41,32 @@ ViridianPokecenter1FBugCatcherScript:
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
 ViridianPokecenter1FCooltrainerMText:
-	text "常磐市的道館館主"
-	line "到底跑到哪裡去了？"
+	text "トキワのジムリーダー"
+	line "一体どこへ行ったんだ"
 
-	para "我本來想挑戰他的。"
+	para "挑戦したかったのにな"
 	done
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
-	text "常磐道館裡沒有其他"
-	line "訓練家。"
+	text "トキワジムには他の"
+	line "トレーナーがいない。"
 
-	para "館主說，他的方針"
-	line "是不帶手下，"
-	cont "獨自取勝。"
+	para "部下は置かず独りで"
+	line "勝つのがリーダーの"
+	cont "方針だそうだ。"
 	done
 
 ViridianPokecenter1FCooltrainerFText:
-	text "聽說紅蓮鎮的道館"
-	line "已經沒了。"
+	text "グレンのジムは"
+	line "なくなっちまったそう"
 
-	para "不知道館主夏伯"
-	line "後來怎麼了。"
+	para "だ。カツラさんは"
+	line "どうなったんだろうな"
 	done
 
 ViridianPokecenter1FBugCatcherText:
-	text "我的夢想是成為"
-	line "道館館主。"
+	text "俺の夢はジムリーダー"
+	line "になることだぜ。"
 	done
 
 ViridianPokecenter1F_MapEvents:

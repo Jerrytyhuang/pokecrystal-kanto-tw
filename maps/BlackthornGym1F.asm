@@ -148,200 +148,200 @@ BlackthornGymStatue:
 	jumpstd GymStatue2Script
 
 ClairIntroText:
-	text "我是小椿。"
+	text "私がイブキよ。"
 
-	para "世界最強的"
-	line "龍屬性訓練家。"
+	para "世界最強の"
+	line "ドラゴン使いね。"
 
-	para "就連寶可夢聯盟的"
-	line "四天王，"
-	cont "我也能不分軒輊。"
+	para "ポケモンリーグの"
+	line "四天王とも"
+	cont "互角に戦えるわ。"
 
-	para "這樣你還想"
-	line "挑戰我嗎？"
+	para "それでも私に"
+	line "挑戦する気？"
 
-	para "……好吧。"
-	line "來吧！"
+	para "……いいでしょう。"
+	line "来なさい！"
 
-	para "身為道館館主，"
-	line "不管對手是誰，"
-	cont "我都會全力以赴！"
+	para "ジムリーダーとして"
+	line "相手が誰だろうと"
+	cont "全力でいくわ！"
 	done
 
 ClairWinText:
-	text "我輸了？"
+	text "私が負けたの？"
 
-	para "真不敢相信。"
-	line "一定是哪裡出錯了…"
+	para "信じられない。"
+	line "何かの間違いよ…"
 	done
 
 ClairText_GoToDragonsDen:
-	text "我才不承認呢。"
+	text "まだ認めないわよ。"
 
-	para "雖然我輸了，"
-	line "但你還沒有資格"
-	cont "挑戰寶可夢聯盟。"
+	para "負けたとはいえ、"
+	line "ポケモンリーグに"
+	cont "挑む資格はないわ。"
 
-	para "對了，你去接受"
-	line "龍使的試煉吧。"
+	para "そう、竜使いの"
+	line "試練を受けなさい。"
 
-	para "這間道館的後面"
-	line "有個叫龍穴的地方。"
+	para "このジムの裏にある"
+	line "竜の穴へ行くのよ。"
 
-	para "那裡的中央"
-	line "有一座小祠堂。"
-	cont "去那裡吧。"
+	para "そこの真ん中に"
+	line "小さな祠があるわ。"
+	cont "そこへ行きなさい。"
 
-	para "只要你能證明自己"
-	line "沒有鬆懈，"
-	cont "我就會承認你"
+	para "気を緩めてないって"
+	line "証明できたら、"
+	cont "あなたを認めて"
 
-	para "配得上擁有"
-	line "這枚道館徽章！"
+	para "このジムバッジに"
+	line "ふさわしいと認める！"
 	done
 
 ClairText_TooMuchToExpect:
-	text "怎麼了？"
+	text "どうしたの？"
 
-	para "對你來說"
-	line "太困難了嗎？"
+	para "あなたには少し"
+	line "難しかったかしら？"
 	done
 
 BlackthornGymClairText_YouKeptMeWaiting:
-	text "讓我等很久了！"
+	text "待たせたわね！"
 
-	para "喏！拿去吧！"
+	para "ほら！受け取りなさい"
 	done
 
 BlackthornGymText_ReceivedTM24:
-	text "<PLAYER>獲得了"
-	line "招式學習器２４！"
+	text "<PLAYER>は"
+	line "技マシン24を得た！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
-	text "裡面裝的是"
-	line "龍息。"
+	text "中身は"
+	line "りゅうのいぶきよ。"
 
-	para "不，這跟我的口氣"
-	line "沒有任何關係。"
+	para "べ、別に私の息とは"
+	line "関係ないんだから！"
 
-	para "不要的話，"
-	line "不拿也可以喔。"
+	para "いらないなら"
+	line "持たなくてもいいのよ"
 	done
 
 BlackthornGymClairText_BagFull:
-	text "什麼嘛，你的包包"
-	line "裝不下了嗎？"
+	text "なんだ、バッグが"
+	line "いっぱいなの？"
 	done
 
 BlackthornGymClairText_League:
-	text "怎麼了？"
+	text "どうしたの？"
 
-	para "你不是要去挑戰"
-	line "寶可夢聯盟嗎？"
+	para "ポケモンリーグに"
+	line "挑戦するんでしょ？"
 
-	para "難道你不知道"
-	line "在哪裡嗎？"
+	para "場所を知らない"
+	line "わけじゃないわよね？"
 
-	para "從這裡回到"
-	line "若葉鎮。"
+	para "ここからまず"
+	line "ワカバタウンへ戻って"
 
-	para "然後往東衝浪。"
-	line "那條路非常艱險。"
+	para "東へなみのりしなさい"
+	line "険しい道よ。"
 
-	para "你可不准在"
-	line "寶可夢聯盟輸掉喔！"
+	para "ポケモンリーグで"
+	line "負けないでよね！"
 
-	para "要是輸了，"
-	line "輸給你的我會"
-	cont "更不甘心的！"
+	para "負けるくらいなら"
+	line "負けた私がもっと"
+	cont "悔しいんだから！"
 
-	para "全力以赴吧。"
+	para "全力でいきなさい。"
 	done
 
 CooltrainermPaulSeenText:
-	text "第一次跟龍屬性"
-	line "對戰嗎？"
+	text "ドラゴンと戦うのは"
+	line "初めてかしら？"
 
-	para "讓我見識一下"
-	line "牠們有多強吧！"
+	para "どれほど強いか"
+	line "見せてあげるわ！"
 	done
 
 CooltrainermPaulBeatenText:
-	text "我的龍寶可夢"
-	line "輸了？"
+	text "私のドラゴンが"
+	line "負けたの？"
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "渡說他還想"
-	line "再見到你？"
-	cont "怎麼可能！"
+	text "ワタル様がまた"
+	line "あなたに会いたいって"
+	cont "ありえないわ！"
 	done
 
 CooltrainermMikeSeenText:
-	text "我輸掉的機率？"
-	line "連百分之一都沒有！"
+	text "私が負ける確率？"
+	line "1%もないわね！"
 	done
 
 CooltrainermMikeBeatenText:
-	text "真奇怪。"
+	text "おかしいわ。"
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "我現在明白自己的"
-	line "不足之處了。"
+	text "自分に足りないものが"
+	line "分かった気がするわ。"
 
-	para "謝謝你讓我知道！"
+	para "教えてくれて感謝ね！"
 	done
 
 CooltrainerfLolaSeenText:
-	text "龍是神聖的"
-	line "寶可夢。"
+	text "ドラゴンは神聖な"
+	line "ポケモンなのだ。"
 
-	para "牠們充滿了"
-	line "生命能量。"
+	para "生命のエネルギーに"
+	line "満ちあふれている。"
 
-	para "如果不認真點，"
-	line "你是打不贏牠們的。"
+	para "本気で挑まないと"
+	line "勝つことはできぬぞ。"
 	done
 
 CooltrainerfLolaBeatenText:
-	text "做得好！"
+	text "よくやった！"
 	done
 
 CooltrainerfLolaAfterBattleText:
-	text "龍屬性寶可夢"
-	line "很怕龍屬性的招式。"
+	text "ドラゴンポケモンは"
+	line "ドラゴン技が苦手だ。"
 	done
 
 BlackthornGymGuideText:
-	text "喲！未來的冠軍！"
+	text "よう！未来の王者！"
 
-	para "漫長的旅程，"
-	line "終於快要到終點了！"
-	cont "包在我身上！"
+	para "長い旅もようやく"
+	line "ゴールが見えたな！"
+	cont "任せとけ！"
 
-	para "小椿使用的是"
-	line "神秘又神聖的"
-	cont "龍屬性寶可夢。"
+	para "イブキが使うのは"
+	line "神秘的で神聖な"
+	cont "ドラゴンポケモンだ。"
 
-	para "要對牠們造成傷害"
-	line "可不簡單。"
+	para "ダメージを与えるのも"
+	line "一苦労だぞ。"
 
-	para "不過你知道嗎，"
-	line "據說牠們很怕"
-	cont "冰屬性的招式喔。"
+	para "でも知ってるか？"
+	line "こおりタイプの技が"
+	cont "弱点だそうだな。"
 	done
 
 BlackthornGymGuideWinText:
-	text "能打贏小椿，"
-	line "你真是太棒了！"
+	text "イブキに勝つとは"
+	line "さすがだな！"
 
-	para "接下來只剩下挑戰"
-	line "寶可夢聯盟了。"
+	para "あとはポケモンリーグ"
+	line "に挑むだけだ。"
 
-	para "你離成為寶可夢冠軍"
-	line "只差一步了！"
+	para "チャンピオンまで"
+	line "あと一歩だぞ！"
 	done
 
 BlackthornGym1F_MapEvents:

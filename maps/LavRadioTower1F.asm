@@ -48,7 +48,7 @@ LavRadioTower1FGentlemanScript:
 	end
 
 .expncardname
-	db "擴充卡@"
+	db "かくちょうカード@"
 
 LavRadioTower1FSuperNerd2Script:
 	faceplayer
@@ -76,101 +76,101 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 	jumptext LavRadioTower1FReferenceLibraryText
 
 LavRadioTower1FReceptionistText:
-	text "歡迎光臨！"
-	line "請自由參觀這一層。"
+	text "ようこそ！"
+	line "この階は自由に見学を"
 	done
 
 LavRadioTower1FOfficerText:
-	text "抱歉，目前只開放"
-	line "參觀一樓。"
+	text "すみません、今は"
+	line "1階のみ公開中です。"
 
-	para "自從城都的電台"
-	line "被壞蛋佔領後，"
-	cont "我們加強了警備。"
+	para "ジョウトのラジオ塔が"
+	line "悪者に占領されて"
+	cont "警備を強化中です。"
 	done
 
 LavRadioTower1FSuperNerd1Text:
-	text "這裡有很多人"
-	line "正在努力工作。"
+	text "ここで多くの人が"
+	line "働いています。"
 
-	para "一定都在為製作好"
-	line "節目而打拚吧。"
+	para "いい番組を作ろうと"
+	line "頑張ってますよ。"
 	done
 
 LavRadioTower1FGentlemanText:
-	text "喔不，這下糟了！"
+	text "ああ、大変なことに！"
 
-	para "發電廠停擺後，"
-	line "我們就無法廣播了。"
+	para "発電所が止まって"
+	line "放送できないんだ。"
 
-	para "要是不能廣播，我的"
-	line "心血就全都白費了！"
+	para "このままじゃ私の"
+	line "努力が水の泡だ！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
-	text "啊！你就是解決"
-	line "發電廠問題的"
-	cont "<PLAY_G>吧！"
+	text "あ！発電所を直した"
+	line "発電所を直した"
+	cont "<PLAY_G>だね！"
 
-	para "多虧了你，我保住了"
-	line "工作！真是大恩人！"
+	para "おかげでクビにならず"
+	line "に済んだ！大恩人だ！"
 
-	para "請收下這個"
-	line "當作謝禮。"
+	para "お礼にこれを"
+	line "受け取ってくれ。"
 	done
 
 LavRadioTower1FGentlemanText_GotExpnCard:
-	text "有了它，就能收聽"
-	line "關都的廣播節目了。"
+	text "これでカントーの"
+	line "番組も聴けるぞ。"
 
-	para "嘎哈哈哈哈！"
+	para "ガハハハハ！"
 	done
 
 LavRadioTower1FSuperNerd2Text:
-	text "嗨！我是超級"
-	line "音樂總監！"
+	text "やあ！ぼくは"
+	line "音楽ディレクターさ！"
 
-	para "咦？你的寶可裝置"
-	line "聽不到我的節目？"
+	para "おや？ポケギアで"
+	line "番組が聴けないのか？"
 
-	para "拿到擴充卡後就能"
-	line "收聽囉！"
+	para "拡張カードがあれば"
+	line "聴けるようになるよ！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
-	text "嗨！我是超級"
-	line "音樂總監！"
+	text "やあ！ぼくは"
+	line "音楽ディレクターさ！"
 
-	para "空中播放的美妙旋律"
-	line "都是我負責的！"
+	para "流れる素敵な音楽は"
+	line "ぼくの担当なのさ！"
 
-	para "快打開收音機"
-	line "享受音樂吧！"
+	para "ラジオをつけて"
+	line "楽しんでね！"
 	done
 
 LavRadioTower1FDirectoryText:
-	text "１樓：櫃台"
-	line "２樓：營業部"
+	text "1階：受付"
+	line "2階：営業部"
 
-	para "３樓：總務部"
-	line "４樓：製作部"
+	para "3階：総務部"
+	line "4階：制作部"
 
-	para "５樓：局長室"
+	para "5階：局長室"
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "２０頻道：寶可夢"
-	line "之笛的溫柔樂聲"
+	text "20ch：ポケモン"
+	line "の笛の優しい音色"
 
-	para "讓寶可夢精神百倍！"
+	para "ポケモンも元気に！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
-	text "哇！整架子的寶可夢"
-	line "ＣＤ和錄影帶。"
+	text "棚にたくさんの"
+	line "CDとビデオがある。"
 
-	para "這裡應該是"
-	line "資料室吧。"
+	para "ここは資料室"
+	line "みたいだ。"
 	done
 
 LavRadioTower1F_MapEvents:

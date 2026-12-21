@@ -1,55 +1,55 @@
 TiffanyAskNumber1Text:
-	text "嗨！你也喜歡皮皮"
-	line "嗎？"
+	text "やあ！ピッピって"
+	line "好き？"
 
-	para "牠們真的超級可愛"
-	line "對吧？"
+	para "とっても可愛い"
+	line "わよね？"
 
-	para "我覺得我們一定能"
-	line "成為好朋友！"
+	para "きっとなかよく"
+	line "なれると思うわ！"
 
-	para "我想知道你的電話"
-	line "號碼！我們一起聊"
-	cont "皮皮吧！"
+	para "でんわばんごうを"
+	line "教えて！ピッピの"
+	cont "お話ししましょう！"
 	done
 
 TiffanyAskNumber2Text:
-	text "我想知道你的電話"
-	line "號碼！我們一起聊"
-	cont "皮皮吧！"
+	text "でんわばんごうを"
+	line "教えて！ピッピの"
+	cont "お話ししましょう！"
 	done
 
 TiffanyNumberAcceptedText:
-	text "我的皮皮是不是超"
-	line "級無敵可愛呀？"
+	text "わたしのピッピ"
+	line "とっても可愛いでしょ"
 	done
 
 TiffanyNumberDeclinedText:
-	text "啊……好吧。如果"
-	line "你想聊皮皮的話再"
-	cont "來找我喔。"
+	text "あ…そう。話したく"
+	line "なったらまた"
+	cont "声をかけてね。"
 	done
 
 TiffanyPhoneFullText:
-	text "咦？你的電話簿已"
-	line "經滿了呢。"
+	text "あら？でんわ帳が"
+	line "いっぱいみたいね。"
 	done
 
 TiffanyRematchText:
-	text "你來啦！"
+	text "きてくれたのね！"
 
-	para "皮皮，要加油喔！"
+	para "ピッピ、がんばって"
 	done
 
 TiffanyGiftText:
-	text "你花了好多時間呢"
-	line "。看這個！"
+	text "じかんかかったね。"
+	line "これを見て！"
 
-	para "是不是很可愛？這"
-	line "是粉紅緞帶喔。"
+	para "可愛いでしょ？"
+	line "ピンクのリボンよ。"
 	done
 
 TiffanyPackFullText:
-	text "哎呀，你的包包塞"
-	line "得滿滿的呢。"
+	text "あらら、バッグが"
+	line "いっぱいみたいね。"
 	done

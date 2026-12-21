@@ -91,7 +91,7 @@ CherrygroveCityGuideGent:
 	end
 
 .mapcardname
-	db "地圖卡@"
+	db "マップカード@"
 
 .No:
 	writetext GuideGentNoText
@@ -382,207 +382,207 @@ CherrygroveCity_EthanExits:
 	step_end
 
 GuideGentIntroText:
-	text "你是新來的"
-	line "訓練家吧？"
-	cont "我一看就知道！"
-	para "沒關係！"
-	line "每個人都有"
-	cont "新手的時候！"
-	para "如果你願意，"
-	line "我可以教你"
-	cont "一些事情。"
+	text "きみ、しんじんの"
+	line "トレーナー だな？"
+	cont "みれば わかるぞ！"
+	para "だいじょうぶ！"
+	line "だれだって さいしょは"
+	cont "しんじん なのだ！"
+	para "よかったら、"
+	line "わしが いろいろ"
+	cont "おしえて やろう。"
 	done
 
 GuideGentTourText1:
-	text "好，那就"
-	line "跟我來吧！"
+	text "よし、それでは"
+	line "ついて おいで！"
 	done
 
 GuideGentPokecenterText:
-	text "這是寶可夢中心。"
-	line "能立刻治好"
-	cont "你的寶可夢。"
-	para "你會經常"
-	line "用到這裡，"
-	cont "最好先了解一下。"
+	text "ポケモンセンター だ。"
+	line "すぐに ポケモンを"
+	cont "なおして くれるぞ。"
+	para "よく つかうから"
+	line "おぼえて おくと"
+	cont "べんり じゃ。"
 	done
 
 GuideGentMartText:
-	text "這是"
-	line "寶可夢友好商店。"
-	para "這裡有賣捕捉"
-	line "野生寶可夢用的"
-	cont "精靈球和其他"
-	cont "有用的道具。"
+	text "ここは"
+	line "フレンドリィショップ。"
+	para "モンスターボールや"
+	line "べんりな どうぐを"
+	cont "うって いる"
+	cont "おみせ だよ。"
 	done
 
 GuideGentRoute30Text:
-	text "從這邊出去"
-	line "就是30號道路。"
-	para "訓練家們會在那裡"
-	line "用自豪的寶可夢"
-	cont "對戰。"
+	text "この さきは"
+	line "30ばん どうろだ。"
+	para "トレーナーたちが"
+	line "じまんの ポケモンで"
+	cont "しょうぶ してくるぞ。"
 	done
 
 GuideGentSeaText:
-	text "如你所見，"
-	line "這裡是大海。"
-	para "有些寶可夢"
-	line "只能在水裡找到。"
+	text "みれば わかるとおり"
+	line "ここは うみだ。"
+	para "みずの なかにしか"
+	line "いないポケモンもいる。"
 	done
 
 GuideGentGiftText:
-	text "這裡……"
-	para "是我的家！"
-	line "謝謝你陪我。"
-	para "送你一個小禮物吧。"
+	text "ここが…"
+	para "わしの いえだ！"
+	line "つきあってありがとう。"
+	para "おれいを あげよう。"
 	done
 
 GotMapCardText:
-	text "<PLAYER>的寶可夢"
-	line "裝置現在有"
-	cont "地圖了！"
+	text "<PLAYER>の ポケギアに"
+	line "マップカードが"
+	cont "はいった！"
 	done
 
 GuideGentPokegearText:
-	text "寶可夢裝置"
-	line "加上越多卡片"
-	cont "就越好用。"
-	para "祝你旅途順利！"
+	text "ポケギアは カードが"
+	line "ふえるほど"
+	cont "べんりに なるぞ。"
+	para "よい たびを！"
 	done
 
 GuideGentNoText:
-	text "喔……"
-	line "這可是我的興趣……"
-	para "好吧，想來的話"
-	line "隨時來找我。"
+	text "おお…"
+	line "しゅみ なんだがな…"
+	para "まあ きたくなったら"
+	line "いつでも きてくれ。"
 	done
 
 CherrygroveRivalText_Seen:
 	text "<……> <……> <……>"
-	para "你在研究所"
-	line "拿到寶可夢了吧。"
-	para "真浪費。"
-	line "給你這種弱者。"
+	para "けんきゅうじょで"
+	line "ポケモン もらったのか"
+	para "もったいない。"
+	line "おまえみたいなよわいや"
 	para "<……> <……> <……>"
-	para "聽不懂我在說什麼嗎"
+	para "わからん のか？"
 	line "？"
-	para "哼，我也有"
-	line "很強的寶可夢。"
-	para "就讓你見識一下！"
+	para "ふん、おれだって"
+	line "つよいポケモンもってる"
+	para "みせて やるよ！"
 	done
 
 RivalCherrygroveWinText:
-	text "哼。"
-	line "贏了很開心嗎？"
+	text "ふん。"
+	line "かって うれしいか？"
 	done
 
 CherrygroveRivalText_YouLost:
 	text "<……> <……> <……>"
-	para "我的名字是？？？。"
-	para "我要成為世界上"
-	line "最強的寶可夢"
-	cont "訓練家。"
+	para "おれのなは ？？？。"
+	para "せかいで いちばん"
+	line "つよい トレーナーに"
+	cont "なって やる。"
 	done
 
 RivalCherrygroveLossText:
-	text "哼。"
-	line "真是浪費時間。"
+	text "ふん。"
+	line "じかんの むだだ。"
 	done
 
 CherrygroveRivalText_YouWon:
 	text "<……> <……> <……>"
-	para "我的名字是？？？。"
-	para "我要成為世界上"
-	line "最強的寶可夢"
-	cont "訓練家。"
+	para "おれのなは ？？？。"
+	para "せかいで いちばん"
+	line "つよい トレーナーに"
+	cont "なって やる。"
 	done
 
 CherrygroveEthanBeforeText:
-	text "響：<PLAYER>！"
-	line "剛才那個人是誰啊？"
-	para "不過既然你在這裡，"
-	line "趁現在連我這關也"
-	cont "一起接下吧！"
+	text "ヒビキ「<PLAYER>！"
+	line "さっきの ひと だれ？"
+	para "でも ここに いるなら"
+	line "ついでに ぼくとも"
+	cont "しょうぶ しようよ！"
 	done
 
 CherrygroveEthanWinText:
-	text "響：哇！連戰兩場"
-	line "還這麼強……"
+	text "ヒビキ「2れんせんでも"
+	line "やっぱり つよいなぁ…"
 	done
 
 CherrygroveEthanLossText:
-	text "響：太好了！"
-	line "這次我抓到節奏了！"
+	text "ヒビキ「やった！"
+	line "リズムを つかんだよ！"
 	done
 
 CherrygroveEthanAfterWinText:
-	text "響：不愧是冠軍！"
-	line "連皮卡丘加上新夥伴"
-	cont "都這麼難對付……"
-	para "我也會繼續鍛鍊的，"
-	line "下次再見面時，我"
-	cont "一定會變得更強！"
+	text "ヒビキ「さすがだ！"
+	line "ピカチュウもあたらしい"
+	cont "なかまも てごわいな…"
+	para "ぼくも きたえるから"
+	line "つぎに あうときは"
+	cont "もっと つよくなるよ！"
 	done
 
 CherrygroveEthanAfterLossText:
-	text "響：嘿嘿，雖然是"
-	line "趁你剛打完那個人，"
-	cont "但贏了就是贏了！"
-	para "我們各自去變強，"
-	line "下次再好好較量！"
+	text "ヒビキ「へへ、さっきの"
+	line "あとで ずるいかも"
+	cont "しれないけどかちはかち"
+	para "おたがい つよくなって"
+	line "また しょうぶ しよう！"
 	done
 
 CherrygroveTeacherText_NoMapCard:
-	text "你跟寶可夢中心"
-	line "旁邊的老爺爺"
-	cont "說過話了嗎？"
-	para "他會把城都的地圖"
-	line "裝進你的"
-	cont "寶可夢裝置喔。"
+	text "ポケモンセンターの"
+	line "となりの おじいさんに"
+	cont "はなした かい？"
+	para "ポケギアに ジョウトの"
+	line "マップを いれて"
+	cont "くれる よ。"
 	done
 
 CherrygroveTeacherText_HaveMapCard:
-	text "跟寶可夢在一起，"
-	line "去哪裡都很開心。"
+	text "ポケモンといっしょなら"
+	line "どこでも たのしいよ。"
 	done
 
 CherrygroveYoungsterText_NoPokedex:
-	text "寶可夢爺爺的家"
-	line "還在更前面喔。"
+	text "ポケモンじいさんのいえ"
+	line "は もっと さきだよ。"
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "我跟路上的"
-	line "訓練家對戰了。"
-	para "我的寶可夢輸了，"
-	line "被打得好慘！"
-	para "得帶牠們去"
-	line "寶可夢中心才行。"
+	text "みちの トレーナーと"
+	line "しょうぶ したんだ。"
+	para "ぼくの ポケモン"
+	line "ボロボロに まけたよ！"
+	para "ポケモンセンターへ"
+	line "いかなきゃ なあ。"
 	done
 
 MysticWaterGuyTextBefore:
-	text "我抓到的寶可夢"
-	line "帶著一個道具。"
-	para "我想那是"
-	line "神秘水滴。"
-	para "我用不到，"
-	line "你要嗎？"
+	text "つかまえた ポケモンが"
+	line "どうぐをもってたんだ。"
+	para "たしか"
+	line "しんぴのしずく かな。"
+	para "ぼくは つかわないけど"
+	line "きみ いる？"
 	done
 
 MysticWaterGuyTextAfter:
-	text "那我就繼續"
-	line "釣魚囉。"
+	text "じゃ つりを"
+	line "つづける よ。"
 	done
 
 CherrygroveCitySignText:
-	text "吉花市"
-	para "可愛芬芳的"
-	line "花朵之城"
+	text "ヨシノシティ"
+	para "かわいく かおる"
+	line "はなの まち"
 	done
 
 GuideGentsHouseSignText:
-	text "嚮導老爺爺的家"
+	text "あんないじいさんのいえ"
 	done
 
 CherrygroveCity_MapEvents:

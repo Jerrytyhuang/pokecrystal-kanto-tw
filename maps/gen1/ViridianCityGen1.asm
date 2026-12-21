@@ -96,93 +96,93 @@ ViridianCityG1TrainerTips2:
 	jumptext ViridianCityG1TrainerTips2Text
 
 ViridianCityG1Youngster1Text:
-	text "你腰上掛著"
-	line "寶貝球！"
-	para "原來你也有"
-	line "寶可夢啊！"
-	para "能隨時隨地帶著"
-	line "寶可夢真棒！"
+	text "こしのベルトに"
+	line "モンスターボール！"
+	para "きみもポケモンを"
+	line "もってるんだな！"
+	para "いつでもどこでも"
+	line "いっしょにいられるのは"
 	done
 
 ViridianCityG1GymClosedText:
-	text "這間寶可夢道館"
-	line "一直都沒開。"
-	para "不知道館主"
-	line "是誰呢？"
+	text "いいことだな！"
+	line "このジムはずっと"
+	para "しまっているんだ。"
+	line "リーダーはだれ"
 	done
 
 ViridianCityG1LeaderReturnedText:
-	text "常磐道館的館主"
-	line "回來了！"
+	text "なんだろうね？"
+	line "トキワジムのリーダーが"
 	done
 
 ViridianCityG1CaterpillarQuestionText:
-	text "你想知道兩種"
-	line "毛蟲寶可夢的"
-	cont "差別嗎？"
+	text "もどってきたぞ！"
+	line "２しゅるいのむしの"
+	cont "ちがいをしりたいかい？"
 	done
 
 ViridianCityG1OkThenText:
-	text "喔，好吧！"
+	text "そうか、ならいいよ！"
 	done
 
 ViridianCityG1CaterpillarAnswerText:
-	text "綠毛蟲沒有毒，"
-	line "但獨角蟲有毒。"
-	para "小心牠的"
-	line "毒針喔！"
+	text "キャタピーはどくなし、"
+	line "ビードルはどくもちだ。"
+	para "どくばりに"
+	line "きをつけろよ！"
 	done
 
 ViridianCityG1GirlCoffeeText:
-	text "唉呀爺爺！"
-	line "別那麼兇嘛！"
-	para "他還沒喝到"
-	line "早上的咖啡。"
+	text "ちょっとおじいちゃん！"
+	line "そんなに怒らないでよ！"
+	para "あさのコーヒーをまだ"
+	line "のんでないのよ。"
 	done
 
 ViridianCityG1GirlForestText:
-	text "我要去尼比市"
-	line "買東西時，"
-	para "都得穿過常磐"
-	line "森林的小路。"
+	text "ニビシティにかいものに"
+	line "いくときはいつも"
+	para "トキワのもりを"
+	line "とおるのよ。"
 	done
 
 ViridianCityG1PrivatePropertyText:
-	text "這裡不准過去！"
-	para "這是私人土地！"
+	text "ここはとおれないぞ！"
+	para "しゆうちだ！"
 	done
 
 ViridianCityG1HadMyCoffeeText:
-	text "啊，喝過咖啡"
-	line "精神好多了！"
-	para "可以過去喔！"
-	line "剛才真抱歉。"
-	para "你帶著圖鑑嘛。"
-	line "要多捉寶可夢"
-	cont "把它填滿喔！"
+	text "ああ、コーヒーをのんで"
+	line "すっきりしたよ！"
+	para "とおっていいぞ！"
+	line "さっきはごめんな。"
+	para "ずかんをもってるのか。"
+	line "たくさんつかまえて"
+	cont "うめるんだぞ！"
 	done
 
 ViridianCityG1GymLockedText:
-	text "道館的門"
-	line "鎖住了……"
+	text "ジムのとびらは"
+	line "かぎがかかっている……"
 	done
 
 ViridianCityG1TrainerTips1Text:
-	text "訓練家小提示"
-	para "多捉一些寶可夢，"
-	line "充實你的收藏！"
-	para "寶可夢越多，"
-	line "對戰就越輕鬆！"
+	text "おとくなけいじばん"
+	para "たくさんつかまえて"
+	line "コレクションしよう！"
+	para "おおいほど"
+	line "たたかいがらくになる！"
 	done
 
 ViridianCityG1TrainerTips2Text:
-	text "訓練家小提示"
-	para "寶可夢的招式"
-	line "受招式點數ＰＰ"
-	cont "限制。"
-	para "要恢復ＰＰ，"
-	line "就讓寶可夢在"
-	cont "寶可夢中心休息！"
+	text "おとくなけいじばん"
+	para "ポケモンのワザは"
+	line "ＰＰできまっている。"
+	cont "制限があるんだ。"
+	para "ＰＰをかいふくする"
+	line "にはセンターで"
+	cont "やすませよう！"
 	done
 
 ViridianCityGen1_MapEvents:

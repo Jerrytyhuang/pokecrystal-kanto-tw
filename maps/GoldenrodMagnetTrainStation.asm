@@ -104,46 +104,46 @@ GoldenrodMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 GoldenrodMagnetTrainStationOfficerTheTrainHasntComeInText:
-	text "列車還沒進站呢……"
-	para "不如我乾脆把乘客揹"
-	line "在背上跑過去！"
-	para "……還是別開玩笑了。"
+	text "まだ電車がこない……"
+	para "おきゃくさんをせおって"
+	line "はしっていこうかな！"
+	para "…なんて冗談さ。"
 	done
 
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
-	text "往金黃市的列車馬上"
-	line "就要發車了，請問要"
-	cont "搭乘嗎？"
+	text "ヤマブキゆきのリニアが"
+	line "まもなく発車します。"
+	cont "のりますか？"
 	done
 
 GoldenrodMagnetTrainStationOfficerRightThisWayText:
-	text "請出示您的磁浮列車"
-	line "定期票。"
-	para "好的，請往這邊走。"
+	text "リニアパスを"
+	line "はいけんします。"
+	para "はい、どうぞこちらへ。"
 	done
 
 GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText:
-	text "抱歉，您沒有定期票"
-	line "喔。"
+	text "ざんねんですがパスを"
+	line "お持ちでないようです。"
 	done
 
 GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "歡迎您再度搭乘！"
+	text "またのごりようを！"
 	done
 
 GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
-	text "已經抵達滿金市了，"
-	line "期待您的再次搭乘！"
+	text "コガネシティです。"
+	line "またおこしください！"
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "我是這家公司的社長"
+	text "私はここの社長です。"
 	line "。"
-	para "我的夢想就是打造一"
-	line "輛比任何寶可夢都要"
-	cont "快的列車。"
-	para "這下城都和關都之間"
-	line "的距離真的拉近了呢"
+	para "どんなポケモンよりも"
+	line "はやいれっしゃをつくる"
+	cont "のがゆめでした。"
+	para "ジョウトとカントーが"
+	line "ほんとうにちかづいた！"
 	cont "。"
 	done
 

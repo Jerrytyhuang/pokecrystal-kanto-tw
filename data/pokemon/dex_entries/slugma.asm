@@ -1,10 +1,10 @@
-	db "熔岩@" ; species name
+	db "ようがん@" ; species name
 	dw 7, 350 ; height (dm), weight (hg)
 
-	db   "牠們會成群聚集在"
-	next "氣溫比平常還要"
-	next "炎熱許多的高溫區。"
+	db   "普段より気温の高い"
+	next "熱い場所に集まって"
+	next "暮らしている。"
 
-	page "如果身體冷卻下來，"
-	next "皮膚表面就會逐漸"
-	next "變硬凝固。@"
+	page "もし体が冷えてしまう"
+	next "と、皮膚がどんどん"
+	next "硬く固まってしまう。@"

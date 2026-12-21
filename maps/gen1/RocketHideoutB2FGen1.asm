@@ -552,20 +552,20 @@ HideoutB2FSpinMove36:
 	step_end
 
 TrainerHideoutB2FRocketSeenText:
-	text "老大說只要有"
-	line "西爾佛檢視鏡，"
-	cont "就能看見幽靈！"
+	text "ボスが言うには"
+	line "シルフスコープがあれば"
+	cont "幽霊が見えるそうだ！"
 	done
 
 TrainerHideoutB2FRocketBeatenText:
-	text "我投降！"
+	text "降参だ！"
 	done
 
 TrainerHideoutB2FRocketAfterText:
-	text "火箭隊基地"
-	line "有地下四層。"
-	cont "你到得了老大"
-	cont "那裡嗎？"
+	text "アジトは地下4階まで"
+	line "あるんだぜ。"
+	cont "ボスの所まで"
+	cont "たどり着けるかな？"
 	done
 RocketHideoutB2FGen1_MapEvents:
 	db 0, 0 ; filler

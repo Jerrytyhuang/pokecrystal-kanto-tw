@@ -32,32 +32,32 @@ WardensHomeBookshelf:
 	jumpstd PictureBookshelfScript
 
 WardensGranddaughterText1:
-	text "我爺爺是狩獵地帶的"
-	line "園長……至少以前是。"
+	text "おじいちゃんはサファリ"
+	line "の えんちょう だった。"
 
-	para "他突然說要去度假，"
-	line "自己一個人出國了。"
+	para "とつぜん りょこうする"
+	line "と かいがいへ いった。"
 
-	para "就這樣把狩獵地帶"
-	line "收起來不經營了。"
+	para "そのまま サファリを"
+	line "しめて しまったの。"
 	done
 
 WardensGranddaughterText2:
-	text "大家對狩獵地帶休園"
-	line "都很失望，但爺爺"
-	cont "就是這麼固執……"
+	text "みんな ざんねんだった"
+	line "けど おじいちゃんは"
+	cont "がんこ だからなあ…"
 	done
 
 WardenPhotoText:
-	text "照片裡有位笑瞇瞇的"
-	line "老爺爺，身邊圍滿了"
-	cont "寶可夢。"
+	text "えがおの おじいさんと"
+	line "まわりの ポケモンの"
+	cont "しゃしん だ。"
 	done
 
 SafariZonePhotoText:
-	text "照片裡是大片草原，"
-	line "還有許多稀有寶可夢"
-	cont "在裡面嬉戲。"
+	text "ひろい そうげんで"
+	line "めずらしい ポケモンが"
+	cont "あそぶ しゃしん だ。"
 	done
 
 SafariZoneWardensHome_MapEvents:

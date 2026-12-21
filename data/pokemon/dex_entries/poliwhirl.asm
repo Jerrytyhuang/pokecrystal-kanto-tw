@@ -1,10 +1,10 @@
-	db "蝌蚪@" ; species name
+	db "おたま@" ; species name
 	dw 10, 200 ; height (dm), weight (hg)
 
-	db   "雖然在陸地上走路"
-	next "的技術也相當熟練，"
-	next "但牠還是更喜歡"
+	db   "陸の上を歩くのも"
+	next "かなり上手だが、"
+	next "危険の少ない水の中で"
 
-	page "居住在危險較少的"
-	next "水中環境裡"
-	next "悠閒生活。@"
+	page "のんびりと暮らす方が"
+	next "ずっと好きみたいで"
+	next "よく潜っている。@"

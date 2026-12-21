@@ -58,110 +58,110 @@ SSAnneB1FG1MaxPotion:
 	itemball MAX_POTION
 
 TrainerSSAnneB1FG1SailorASeenText:
-	text "你知道大家都怎麼說"
-	line "水手和打架的嗎！"
+	text "ふなのりと けんかの"
+	line "はなしを しってるか！"
 	done
 
 TrainerSSAnneB1FG1SailorABeatenText:
-	text "沒錯！"
-	line "打得好，夥伴！"
+	text "そのとおりだ！"
+	line "いいしょうぶ だぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorAAfterText:
-	text "哈哈！想不想"
-	line "當水手啊，夥伴？"
+	text "はは！ ふなのりに"
+	line "なりたいか？"
 	done
 
 TrainerSSAnneB1FG1SailorBSeenText:
-	text "這關係到"
-	line "我身為水手的尊嚴！"
+	text "ふなのりの プライドに"
+	line "かけて まけんぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorBBeatenText:
-	text "你的鬥志"
-	line "把我擊沉了！"
+	text "きみの とうしに"
+	line "しずめられたよ！"
 	done
 
 TrainerSSAnneB1FG1SailorBAfterText:
-	text "你見過"
-	line "枯葉市的釣魚大師嗎"
+	text "クチバの つりおやじに"
+	line "あったか？"
 	cont "？"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
-	text "我們水手"
-	line "也有寶可夢！"
+	text "ふなのりだって"
+	line "ポケモンを もってるぞ"
 	done
 
 TrainerSSAnneB1FG1SailorCBeatenText:
-	text "好吧，"
-	line "你還不賴嘛。"
+	text "なるほど、"
+	line "なかなか やるな。"
 	done
 
 TrainerSSAnneB1FG1SailorCAfterText:
-	text "我們的寶可夢"
-	line "全都是在海上抓的！"
+	text "オレたちの ポケモンは"
+	line "みんな うみで つったぞ"
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
-	text "我就喜歡"
-	line "你這種有活力的小鬼"
+	text "げんきな こぞうは"
+	line "すきだぜ！"
 	cont "！"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:
-	text "啊！"
-	line "輸掉了！"
+	text "あっ！"
+	line "まけたあ！"
 	done
 
 TrainerSSAnneB1FG1SailorDAfterText:
-	text "海裡的寶可夢"
-	line "住在深水區。"
-	cont "你需要釣竿！"
+	text "うみの ポケモンは"
+	line "ふかいところに いる。"
+	cont "つりざおが いるぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorESeenText:
-	text "夥伴，要是輸了，"
-	line "就把你丟下船！"
+	text "まけたら ふねから"
+	line "ほうりだすぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorEBeatenText:
-	text "啊！"
-	line "竟然輸給小鬼！"
+	text "あっ！"
+	line "こぞうに まけた！"
 	done
 
 TrainerSSAnneB1FG1SailorEAfterText:
-	text "水母有時候"
-	line "會漂進船裡來。"
+	text "クラゲが ときどき"
+	line "ふねに ながれてくる。"
 	done
 
 TrainerSSAnneB1FG1FisherSeenText:
-	text "你好啊，陌生人！"
-	line "停下來聊聊吧！"
-	para "我的寶可夢"
-	line "全都來自大海！"
+	text "やあ たびのひと！"
+	line "はなしを しようよ！"
+	para "オレの ポケモンは"
+	line "みんな うみの こだ！"
 	done
 
 TrainerSSAnneB1FG1FisherBeatenText:
-	text "可惡！"
-	line "讓牠給跑了！"
+	text "くそっ！"
+	line "にがしちまった！"
 	done
 
 TrainerSSAnneB1FG1FisherAfterText:
-	text "我本來還想"
-	line "收你當我的助手呢！"
+	text "助手に してやろうと"
+	line "おもっていたのに！"
 	done
 
 SSAnneB1FG1SuperNerdScriptText:
-	text "我的好夥伴豪力"
-	line "力氣超大的！"
-	para "牠的怪力足以"
-	line "推動大岩石！"
+	text "あいぼうの ゴーリキー"
+	line "ちからが つよいんだ！"
+	para "かいりきで おおきな"
+	line "いわも おせるぞ！"
 	done
 
 SSAnneB1FG1MachokeText:
-	text "豪力：咕喔！"
-	line "咕咕喔！"
+	text "ゴーリキー「グオッ！"
+	line "ググオッ！"
 	done
 SSAnneB1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

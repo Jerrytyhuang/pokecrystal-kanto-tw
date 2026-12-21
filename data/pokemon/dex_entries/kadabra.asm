@@ -1,10 +1,10 @@
-	db "念力@" ; species name
+	db "ねんりき@" ; species name
 	dw 13, 565 ; height (dm), weight (hg)
 
-	db   "只要牠把眼睛閉上，"
-	next "從身體表面釋放出"
-	next "來的阿爾法粒子"
+	db   "めをとじていると"
+	next "からだのひょうめんから"
+	next "でるアルファ波が"
 
-	page "數量就會一口氣"
-	next "暴增為平常的"
-	next "整整兩倍之多。@"
+	page "いつものばいの"
+	next "かずになって"
+	next "しまうのだ。@"

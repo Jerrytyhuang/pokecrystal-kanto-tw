@@ -22,23 +22,23 @@ BlackthornPokecenter1FCooltrainerMScript:
 	jumpstd HappinessCheckScript
 
 BlackthornPokecenter1FGentlemanText:
-	text "在遙遠的石英高原"
-	line "深處，就是寶可夢"
-	cont "聯盟的所在地。"
+	text "セキエイこうげんの"
+	line "おくふかくに"
+	cont "ポケモンリーグがある"
 
-	para "聽說全國最頂尖的"
-	line "訓練家都會聚集"
-	cont "在那裡呢。"
+	para "ぜんこくのつわものが"
+	line "あつまっているって"
+	cont "うわさだぞ。"
 	done
 
 BlackthornPokecenter1FTwinText:
-	text "有個招式我無論"
-	line "如何都想讓我的"
-	cont "寶可夢學會。"
+	text "どうしても"
+	line "おぼえさせたいワザが"
+	cont "あってさ。"
 
-	para "所以我拜託忘記"
-	line "老爺爺，幫牠忘掉"
-	cont "一個秘傳招式了。"
+	para "わすれオヤジに"
+	line "ひでんワザを"
+	cont "わすれさせたんだ。"
 	done
 
 BlackthornPokecenter1F_MapEvents:

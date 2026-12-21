@@ -319,172 +319,172 @@ Route44HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_44_HIDDEN_ELIXER
 
 FisherWilton1SeenText:
-	text "啊！你害我的"
-	line "蚊香蝌蚪逃走了！"
+	text "あっ！ぼくのニョロモが"
+	line "にげちゃったじゃないか"
 
-	para "你打算怎麼賠我？"
+	para "どうしてくれるんだ？"
 	done
 
 FisherWilton1BeatenText:
-	text "算了，當我沒說。"
+	text "まあ、いいか。"
 	done
 
 FisherWiltonHugePoliwagText:
-	text "剛才逃走的那隻"
-	line "蚊香蝌蚪……"
-	cont "超級巨大的。"
+	text "いまにげたニョロモ……"
+	line "ものすごく"
+	cont "おおきかったんだ。"
 
-	para "我發誓牠肯定有"
-	line "5公尺那麼長！"
+	para "5メートルはあったって"
+	line "ぜったいいいれるぞ！"
 	done
 
 FisherEdgarSeenText:
-	text "我會釣魚釣到再也"
-	line "釣不動為止。"
+	text "つれなくなるまで"
+	line "つりつづけるぞ。"
 
-	para "對戰也是打到倒下"
-	line "為止。"
+	para "たおれるまで"
+	line "たたかいつづけるぞ。"
 
-	para "這就是我和寶可夢"
-	line "之間的羈絆。"
+	para "それがぼくらの"
+	line "きずななんだ。"
 	done
 
 FisherEdgarBeatenText:
-	text "唔嗯……"
-	line "這不對勁啊。"
+	text "うーん……"
+	line "おかしいなあ。"
 	done
 
 FisherEdgarAfterBattleText:
-	text "這樣就100勝"
-	line "101敗了。"
+	text "これで100しょう"
+	line "101ぱいだ。"
 
-	para "我暫時先不對戰了"
+	para "しばらくやすむよ。"
 	line "。"
 	done
 
 BirdKeeperVance1SeenText:
-	text "你知道傳說中的"
-	line "鳥寶可夢嗎？"
+	text "でんせつのとりポケモン"
+	line "をしってるか？"
 	done
 
 BirdKeeperVance1BeatenText:
-	text "呼！你真有兩下子"
+	text "ふう！やるな！"
 	line "。"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "急凍鳥、閃電鳥和"
-	line "火焰鳥就是三隻"
-	cont "傳說中的鳥寶可夢"
+	text "フリーザー、サンダー、"
+	line "ファイヤーが3びきの"
+	cont "でんせつのとりだ。"
 	cont "。"
 
-	para "不過聽說還有其他"
-	line "傳說中的鳥寶可夢"
-	cont "喔。"
+	para "でもほかにも"
+	line "でんせつのとりポケモン"
+	cont "がいるらしいぞ。"
 	done
 
 BirdKeeperVance2BeatenText:
-	text "為什麼我就是贏"
-	line "不了你呢？"
+	text "どうしてきみに"
+	line "かてないんだろう？"
 
-	para "對了，這個給你。"
-	line "這是上次沒能交給"
-	cont "你的禮物。"
+	para "そうだ、これをあげる。"
+	line "まえにわたせなかった"
+	cont "プレゼントだよ。"
 	done
 
 PsychicPhilSeenText:
-	text "我一定會贏的！"
+	text "ぜったいかつぞ！"
 	done
 
 PsychicPhilBeatenText:
-	text "啊……這場敗仗真"
-	line "令人震驚……"
+	text "あ……このまけかたは"
+	line "ショックだ……"
 	done
 
 PsychicPhilAfterBattleText:
-	text "心懷必勝的信念"
-	line "是很重要的。"
+	text "かつとしんじることが"
+	line "たいせつなのよ。"
 	done
 
 PokemaniacZachSeenText:
-	text "為了得到稀有的"
-	line "寶可夢，我什麼都"
-	cont "願意做！"
+	text "めずらしいポケモンの"
+	line "ためならなんでも"
+	cont "するわよ！"
 	done
 
 PokemaniacZachBeatenText:
-	text "喔喔，你的寶可夢"
-	line "真迷人啊。"
+	text "あら、あなたのポケモン"
+	line "ステキね。"
 	done
 
 PokemaniacZachAfterBattleText:
-	text "如果寶可夢的顏色"
-	line "和平常不同，那就"
-	cont "更有價值喔。"
+	text "ふだんとちがういろの"
+	line "ポケモンってとっても"
+	cont "かちがあるのよ。"
 
-	para "什麼？你說不是"
-	line "這樣嗎？"
+	para "え？ちがうって"
+	line "いうの？"
 	done
 
 CooltrainermAllenSeenText:
-	text "光看就知道你是個"
-	line "厲害的訓練家。"
+	text "みればわかる、きみは"
+	line "すごいトレーナーだ。"
 
-	para "我也很擅長寶可夢"
-	line "，一眼就能看出你"
-	cont "也是高手。"
+	para "ぼくもそこそこだから"
+	line "わかるのさ。きみも"
+	cont "たつじんだね。"
 	done
 
 CooltrainermAllenBeatenText:
-	text "嘖！是我徹底"
-	line "輸了。"
+	text "ちっ！かんぜんに"
+	line "まけたよ。"
 	done
 
 CooltrainermAllenAfterBattleText:
-	text "哇，你有好多徽章"
-	line "啊。難怪你這麼強"
+	text "わあ、バッジいっぱい。"
+	line "さすがにつよいな。"
 	cont "。"
 
-	para "不知道圓朱道館的"
-	line "松葉是不是還在"
-	cont "修行呢？"
+	para "エンジュジムのマツバは"
+	line "まだしゅぎょうしてる"
+	cont "のかなあ？"
 
-	para "我以前被他打得"
-	line "很慘呢。"
+	para "むかしコテンパンに"
+	line "やられたんだ。"
 	done
 
 CooltrainerfCybilSeenText:
-	text "你看起來很強。"
+	text "つよそうだな。"
 
-	para "優秀的訓練家總是"
-	line "會本能地尋找強勁"
-	cont "的對手。"
+	para "すぐれたトレーナーは"
+	line "ほんのうでつよいあいて"
+	cont "をさがすものだ。"
 	done
 
 CooltrainerfCybilBeatenText:
-	text "不行！這樣完全"
-	line "不夠看。"
+	text "ダメだ！ぜんぜん"
+	line "たりない。"
 	done
 
 CooltrainerfCybilAfterBattleText:
-	text "我們都是透過累積"
-	line "無數對戰才變強的"
+	text "なんどもたたかって"
+	line "つよくなるんだ。"
 	cont "。"
 
-	para "我也是身經百戰，"
-	line "才成為今日的菁英"
+	para "おれもいくせんをこえて"
+	line "エリートになったのさ。"
 	cont "。"
 	done
 
 Route44Sign1Text:
-	text "44號道路"
-	line "前方為冰雪通路"
+	text "44ばんどうろ"
+	line "こおりのぬけみち"
 	done
 
 Route44Sign2Text:
-	text "44號道路"
+	text "44ばんどうろ"
 
-	para "卡吉鎮 － 煙墨市"
+	para "チョウジ － フスベ"
 	done
 
 Route44_MapEvents:

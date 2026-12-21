@@ -148,59 +148,59 @@ RuinsOfAlphOutsidePlayerEnterLabMovement:
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "嗯？那是寶可夢"
-	line "圖鑑吧？"
-	cont "可以借我看一下嗎？"
+	text "ん？ それは"
+	line "ポケモンずかん か？"
+	cont "みせて くれないか？"
 
-	para "寶可夢的種類"
-	line "真是豐富啊。"
+	para "いろんな ポケモンが"
+	line "いるんだ なあ。"
 
-	para "嗯？這是什麼？"
+	para "ん？ これはなんだ？"
 
-	para "這隻寶可夢"
-	line "是什麼？"
+	para "この ポケモンは"
+	line "なんだ？"
 
-	para "長得好像遺跡牆上"
-	line "的奇怪文字啊。"
+	para "いせきの かべの"
+	line "もじに にてるぞ。"
 
-	para "如果那些圖案"
-	line "真的是寶可夢，"
-	cont "應該還有更多種。"
+	para "もし ほんとうに"
+	line "ポケモン なら"
+	cont "もっと いるはずだ。"
 
-	para "對了！我來幫你的"
-	line "寶可夢圖鑑升級，"
-	cont "跟我來吧。"
+	para "ずかんを バージョン"
+	line "アップ してやろう。"
+	cont "ついて こい。"
 	done
 
 SuperNerdStanSeenText:
-	text "幹嘛啊？"
-	line "我正在研究，"
-	cont "別來打擾我！"
+	text "なんだ？"
+	line "けんきゅう ちゅうだ"
+	cont "じゃま するな！"
 	done
 
 SuperNerdStanBeatenText:
-	text "抱歉……"
-	line "研究一直沒有進展"
-	cont "讓我有點焦躁……"
+	text "すまない…"
+	line "すすま なくて"
+	cont "イライラ してたんだ。"
 	done
 
 SuperNerdStanAfterBattleText:
-	text "這座遺跡大約是"
-	line "1500年前建的。"
+	text "この いせきは"
+	line "1500ねんまえ らしい。"
 
-	para "沒人知道是誰"
-	line "建造了這裡。"
+	para "だれが つくったか"
+	line "わからない。"
 
-	para "也不知道這些"
-	line "寶可夢石像有什麼"
-	cont "特別的意義。"
+	para "ポケモンの せきぞうの"
+	line "いみも まったく"
+	cont "わからない んだ。"
 
-	para "一切都還是個謎……"
+	para "すべてが なぞ だ…"
 	done
 
 PsychicNathanSeenText:
-	text "嗯……這裡真是個"
-	line "不可思議的地方。"
+	text "うーん… ふしぎな"
+	line "ばしょ だ。"
 	done
 
 PsychicNathanBeatenText:
@@ -208,59 +208,59 @@ PsychicNathanBeatenText:
 	done
 
 PsychicNathanAfterBattleText:
-	text "我喜歡在這裡"
-	line "思考事情。"
+	text "ここで かんがえるのが"
+	line "すき なんだ。"
 	done
 
 RuinsOfAlphOutsideMysteryChamberSignText:
-	text "神秘石板石室"
+	text "なぞの せきばんしつ"
 	done
 
 RuinsOfAlphSignText:
-	text "阿露福遺跡"
-	line "歡迎參觀"
+	text "アルフの いせき"
+	line "ようこそ"
 	done
 
 RuinsOfAlphResearchCenterSignText:
-	text "阿露福遺跡"
-	line "研究所"
+	text "アルフの いせき"
+	line "けんきゅうじょ"
 
-	para "阿露福遺跡研究的"
-	line "最高權威"
+	para "アルフの いせきの"
+	line "けんい が そろってる"
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "我們在探索遺跡時"
-	line "突然感覺到一股"
-	cont "詭異的氣息。"
+	text "いせきを しらべてたら"
+	line "なんだか へんな"
+	cont "けはいが したんだ。"
 
-	para "大家嚇得全都"
-	line "逃出來了。"
+	para "みんな こわくなって"
+	line "にげて きたよ。"
 
-	para "你也要多小心喔。"
+	para "きみも きをつけてね。"
 	done
 
 RuinsOfAlphOutsideFisherText2:
-	text "遺跡裡藏著天大的"
-	line "秘密！"
+	text "おおきな ひみつが"
+	line "かくれて いるぞ！"
 
-	para "……我是這麼想的……"
+	para "…たぶん な…"
 	done
 
 RuinsOfAlphOutsideYoungster1Text:
-	text "未知圖騰有好多種"
-	line "樣子，我們都用牠"
-	cont "來當作秘密暗號喔。"
+	text "アンノーンは たくさん"
+	line "しゅるいが あるから"
+	cont "あんごうに つかうぞ。"
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
 	text "Ａ……Ｈ……Ｅ……"
-	line "Ａ……Ｄ……嗯……"
+	line "A… D… うーん…"
 
-	para "幹嘛？"
+	para "なんだ？"
 
-	para "我正在解讀這段"
-	line "暗號呢！"
+	para "この あんごうを"
+	line "といて るんだ！"
 	done
 
 RuinsOfAlphOutside_MapEvents:

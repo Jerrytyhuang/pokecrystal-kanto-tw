@@ -31,33 +31,33 @@ HiddenPowerHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 HiddenPowerGuyText1:
-	text "……你走到這麼遠的"
-	line "地方來了啊……"
+	text "…よく こんな"
+	line "とおくまで きたな…"
 
-	para "我在此靜心冥想，"
-	line "體內覺醒了一股"
-	cont "全新的力量。"
+	para "ここで めいそうし"
+	line "あらたな ちからが"
+	cont "めざめた のじゃ。"
 
-	para "就讓我把這股力量"
-	line "分享給你的寶可夢。"
-	cont "收下吧，孩子。"
+	para "きみの ポケモンにも"
+	line "わけて やろう。"
+	cont "うけとれ、わかものよ。"
 	done
 
 HiddenPowerGuyText2:
-	text "看見了嗎？那就是"
-	line "覺醒力量！"
+	text "みたか？ それが"
+	line "めざめるパワー じゃ！"
 
-	para "它能引出寶可夢"
-	line "潛藏的力量進行"
-	cont "攻擊。"
+	para "ポケモンの ひめた"
+	line "ちからを ひきだして"
+	cont "こうげき するぞ。"
 
-	para "切記，它的屬性與"
-	line "威力會依使用的"
-	cont "寶可夢而改變。"
+	para "タイプや いりょくは"
+	line "ポケモンごとに"
+	cont "かわるのじゃ。"
 	done
 
 HiddenPowerGuyText3:
-	text "我正在冥想中……"
+	text "めいそう ちゅうじゃ…"
 	done
 
 LakeOfRageHiddenPowerHouse_MapEvents:

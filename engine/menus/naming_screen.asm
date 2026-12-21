@@ -147,8 +147,8 @@ NamingScreenJumptable:
 	ret
 
 .NicknameStrings:
-	db "的@"
-	db "綽號呢？@"
+	db "の@"
+	db "ニックネームは？@"
 
 .Player:
 	farcall GetPlayerIcon
@@ -160,7 +160,7 @@ NamingScreenJumptable:
 	ret
 
 .PlayerNameString:
-	db "你的名字呢？@"
+	db "おなまえは？@"
 
 .Rival:
 	ld de, RivalSpriteGFX
@@ -173,7 +173,7 @@ NamingScreenJumptable:
 	ret
 
 .RivalNameString:
-	db "對手的名字呢？@"
+	db "ライバルの名前は？@"
 
 .Mom:
 	ld de, MomSpriteGFX
@@ -186,7 +186,7 @@ NamingScreenJumptable:
 	ret
 
 .MomNameString:
-	db "媽媽的名字呢？@"
+	db "ママの名前は？@"
 
 .Box:
 	ld de, PokeBallSpriteGFX
@@ -210,7 +210,7 @@ NamingScreenJumptable:
 	ret
 
 .BoxNameString:
-	db "盒子的名字呢？@"
+	db "ボックスの名前は？@"
 
 .Friend:
 	hlcoord 3, 2

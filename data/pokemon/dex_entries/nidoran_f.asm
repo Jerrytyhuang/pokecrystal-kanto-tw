@@ -1,10 +1,10 @@
-	db "毒針@" ; species name
+	db "どくばり@" ; species name
 	dw 4, 70 ; height (dm), weight (hg)
 
-	db   "體型嬌小且性情"
-	next "非常溫馴。"
-	next "當遭到敵人襲擊時，"
+	db   "体が小さくて性格も"
+	next "とてもおとなしい。"
+	next "敵に襲われたときは"
 
-	page "會用頭上細小的"
-	next "毒角來保護自己"
-	next "免受傷害。@"
+	page "頭にある小さな"
+	next "毒のツノを使って"
+	next "身を守っている。@"

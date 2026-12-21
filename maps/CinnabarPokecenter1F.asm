@@ -18,14 +18,14 @@ CinnabarPokecenter1FFisherScript:
 	jumptextfaceplayer CinnabarPokecenter1FFisherText
 
 CinnabarPokecenter1FCooltrainerFText:
-	text "紅蓮道館的夏伯，"
-	line "聽說現在一個人住在"
-	cont "雙子島的洞穴裡……"
+	text "グレンジムのカツラは"
+	line "フタゴ島の洞窟に"
+	cont "ひとりで住んでるらしい"
 	done
 
 CinnabarPokecenter1FFisherText:
-	text "距離火山爆發"
-	line "已經過了一年呢。"
+	text "火山が噴火して"
+	line "もう1年たつんだね。"
 	done
 
 CinnabarPokecenter1F_MapEvents:

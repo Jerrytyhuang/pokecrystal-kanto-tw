@@ -1,10 +1,10 @@
-	db "愛骨@" ; species name
+	db "ほねずき@" ; species name
 	dw 10, 450 ; height (dm), weight (hg)
 
-	db   "據說在這個世界的"
-	next "某個角落，有著"
-	next "一座專屬於嘎啦嘎啦"
+	db   "この世界のどこかに"
+	next "ガラガラだけの墓場が"
+	next "あるという。手にした"
 
-	page "的墓地。牠手上的"
-	next "骨頭就是從那些"
-	next "墳墓裡撿來的。@"
+	page "骨は、その墓場から"
+	next "拾ってくるのだ"
+	next "といわれている。@"

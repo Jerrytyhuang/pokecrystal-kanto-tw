@@ -227,62 +227,62 @@ VermilionPortApproachFastShipRightMovement:
 	step_end
 
 VermilionPortDepartingText:
-	text "快要開船了。"
-	line "請趕快登船。"
+	text "まもなくしゅっこうです"
+	line "おいそぎください。"
 	done
 
 VermilionPortCantBoardText:
-	text "抱歉，現在無法"
-	line "登船。"
+	text "すみません、いまは"
+	line "のれませんよ。"
 	done
 
 VermilionPortAskBoardingText:
-	text "歡迎搭乘高速船"
-	line "水流號。"
+	text "こうそくせんアクアごう"
+	line "へようこそ。"
 
-	para "您今天要登船嗎？"
+	para "きょうはのりますか？"
 	done
 
 VermilionPortAskTicketText:
-	text "請出示船票。"
+	text "チケットをどうぞ。"
 	done
 
 VermilionPortComeAgainText:
-	text "期待您再次光臨！"
+	text "またおまちしてます！"
 	done
 
 VermilionPortSSTicketText:
-	text "<PLAYER>出示了"
-	line "船票。"
+	text "<PLAYER>は"
+	line "チケットをみせた。"
 
-	para "確認無誤，感謝您！"
+	para "かくにんOKです！"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER>想出示"
-	line "船票…"
+	text "<PLAYER>はチケットを"
+	line "だそうとした……"
 
-	para "…但身上沒有船票！"
+	para "しかもっていない！"
 
-	para "抱歉！要有船票"
-	line "才能登船。"
+	para "すみません！チケットが"
+	line "ないとのれません。"
 	done
 
 VermilionPortSailWednesdayText:
-	text "高速船將在星期三"
-	line "出航。"
+	text "つぎのしゅっこうは"
+	line "すいようびです。"
 	done
 
 VermilionPortSailSundayText:
-	text "高速船將在下星期日"
-	line "出航。"
+	text "つぎのしゅっこうは"
+	line "にちようびです。"
 	done
 
 VermilionPortSuperNerdText:
-	text "你是從城都來的？"
+	text "ジョウトからきたの？"
 
-	para "聽說那邊住著很多"
-	line "稀有的寶可夢呢。"
+	para "めずらしいポケモンが"
+	line "いっぱいいるらしいね。"
 	done
 
 VermilionPort_MapEvents:

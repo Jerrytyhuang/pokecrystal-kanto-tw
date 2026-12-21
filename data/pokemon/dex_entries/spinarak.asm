@@ -1,10 +1,10 @@
-	db "吐絲@" ; species name
+	db "いとはき@" ; species name
 	dw 5, 85 ; height (dm), weight (hg)
 
-	db   "一旦有獵物被困在"
-	next "牠編織而成的網裡，"
-	next "就會一動也不動地"
+	db   "獲物が巣に引っかかる"
+	next "と、じっと動かずに"
+	next "そのまま待ち続け、"
 
-	page "靜靜等待，直到"
-	next "夜幕降臨、四周"
-	next "變暗才採取行動。@"
+	page "夜になって辺りが"
+	next "暗くなってから"
+	next "ようやく動き出す。@"

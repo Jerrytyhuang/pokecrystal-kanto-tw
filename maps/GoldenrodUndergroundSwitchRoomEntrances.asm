@@ -587,228 +587,228 @@ UndergroundRivalRetreatMovement2:
 	step_end
 
 UndergroundEthanBeforeText:
-	text "響：<PLAYER>！"
-	line "我也追著火箭隊的"
-	cont "線索來到這裡了。"
-	para "為了追上你的背影，"
-	line "我跟銀都有在努力"
-	cont "特訓喔。"
-	para "現在就用我的全力"
-	line "六隻陣容來挑戰你！"
+	text "ヒビキ:<PLAYER>！"
+	line "ロケット団を追って"
+	cont "ここまで来たんだ。"
+	para "きみに追いつくため"
+	line "シルバーと特訓を"
+	cont "してきたんだよ。"
+	para "いまから全力の"
+	line "6匹で挑戦するよ！"
 	done
 
 UndergroundEthanWinText:
-	text "響：太強了……"
-	line "這就是關都冠軍的"
-	cont "真正實力嗎……"
+	text "ヒビキ:すごいな……"
+	line "これがチャンピオンの"
+	cont "本当の実力なのか……"
 	done
 
 UndergroundEthanLossText:
-	text "響：我辦到了！"
-	line "終於追上這座高牆！"
+	text "ヒビキ:やったぞ！"
+	line "ついに追いついたよ！"
 	done
 
 UndergroundEthanAfterText:
-	text "響：呼……不愧是你！"
-	line "火箭隊就交給你去"
-	cont "解決吧，加油！"
+	text "ヒビキ:さすがだな！"
+	line "ロケット団のことは"
+	cont "きみに任せるよ！"
 	done
 
 UndergroundRivalBeforeText:
-	text "站住！"
-	para "我看見你了，所以一"
-	line "路跟過來。"
-	para "我要收拾火箭隊的時"
-	line "候，不需要你在旁邊"
-	cont "礙手礙腳。"
-	para "……等一下，你之前贏"
-	line "過我對吧？"
-	para "那只不過是運氣好罷"
-	line "了。"
-	para "這筆帳我會連本帶利"
-	line "討回來的！"
+	text "待て！"
+	para "きみを見つけたから"
+	line "あとをつけてきた。"
+	para "ロケット団を倒すのに"
+	line "邪魔なやつは"
+	cont "いらないんだ。"
+	para "……前に一度おれに"
+	line "勝ったよな？"
+	para "あれはただの"
+	line "まぐれだ。"
+	para "あの借りは"
+	line "きっちり返してもらう"
 	done
 
 UndergroundRivalWinText:
-	text "……為什麼……為什麼我"
-	line "又輸了？"
-	para "我明明組成了最強的"
-	line "寶可夢隊伍，也絲毫"
-	cont "沒有放水。"
-	para "那為什麼還會輸？"
+	text "……なぜだ……なぜまた"
+	line "負けたんだ？"
+	para "最強のポケモンを"
+	line "そろえて手加減も"
+	cont "しなかったのに。"
+	para "なのにどうして？"
 	done
 
 UndergroundRivalAfterText:
-	text "……我搞不懂……"
-	para "那個叫阿渡的傢伙說"
-	line "的是真的嗎？"
-	para "說我沒有好好對待寶"
-	line "可夢……"
-	para "愛心……信賴……"
-	para "我缺少的難道真的是"
-	line "那些東西嗎？"
-	para "就是因為這樣我才贏"
-	line "不了嗎？"
-	para "我……我還是搞不懂。"
-	para "但事情不會就這樣結"
-	line "束！"
-	para "絕對不會在這裡畫下"
-	line "句點！"
-	para "我不會放棄成為世界"
-	line "最強寶可夢訓練家的"
-	cont "夢想！"
+	text "……わからない……"
+	para "ワタルの言ったことは"
+	line "本当なのか？"
+	para "ポケモンを大切に"
+	line "していないって……"
+	para "愛……信頼……"
+	para "おれに足りないのは"
+	line "そんなものなのか？"
+	para "だから勝てない"
+	line "っていうのか？"
+	para "まだわからない。"
+	para "だがこのままでは"
+	line "終わらないぞ！"
+	para "ここでは絶対に"
+	line "終わらせない！"
+	para "世界最強のトレーナー"
+	line "になる夢は"
+	cont "あきらめない！"
 	done
 
 UndergroundRivalLossText:
-	text "哼，這就是我真正的"
-	line "實力，弱雞。"
-	para "我要讓火箭隊名留青"
-	line "史，然後把那個阿渡"
-	cont "踩在腳底下！"
+	text "ふん これが本当の"
+	line "実力だ 弱虫め。"
+	para "ロケット団の名を"
+	line "広めてワタルを"
+	cont "ぶっ倒してやる！"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_SuperNerdText:
-	text "我在下面被抓去對戰"
-	line "了。"
-	para "底下很危險，你最好"
-	line "小心一點。"
+	text "下で勝負を"
+	line "挑まれちまった。"
+	para "下は危ないから"
+	line "気をつけてな。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_TeacherText:
-	text "下面是有幾間商店沒"
-	line "錯……"
-	para "但也有很多訓練家。"
-	para "我都不敢下去了。"
+	text "下に店がいくつか"
+	line "あるけどな……"
+	para "トレーナーも多い。"
+	para "もう降りたくないよ。"
 	done
 
 GruntM11SeenText:
-	text "打開一扇門，另一扇"
-	line "門就會關上。"
-	para "看你怎麼走到想去的"
-	line "地方！"
+	text "ひとつ開ければ"
+	line "べつの扉が閉まる。"
+	para "うまく進めるか"
+	line "やってみろ！"
 	done
 
 GruntM11BeatenText:
-	text "真可惡！都怪我太猶"
-	line "豫不決了！"
+	text "くそっ！迷っちまった"
+	line "のがいけなかった！"
 	done
 
 GruntM11AfterBattleText:
-	text "我自己也搞混了……應"
-	line "該是先按最裡面的開"
-	cont "關沒錯吧……"
+	text "おれもわからなくなった"
+	line "一番奥のスイッチから"
+	cont "押すんだよな……"
 	done
 
 GruntM25SeenText:
-	text "哇哈哈！被鐵門搞得"
-	line "暈頭轉向了嗎？"
-	para "只要能贏過我，我就"
-	line "告訴你一個秘密！"
+	text "ワハハ！シャッターで"
+	line "目が回ったか？"
+	para "おれに勝ったら"
+	line "秘密を教えてやる！"
 	done
 
 GruntM25BeatenText:
-	text "唔哇……被我搞砸了。"
+	text "うわあ……やっちった"
 	done
 
 GruntM25AfterBattleText:
-	text "好吧，給你個提示！"
-	para "改變按開關的順序，"
-	line "鐵門開關的方式就會"
-	cont "跟著改變喔。"
+	text "よし ヒントだ！"
+	para "押す順番を変えると"
+	line "シャッターの開き方も"
+	cont "変わるんだぜ。"
 	done
 
 BurglarDuncanSeenText:
-	text "把身上的好東西通通"
-	line "交出來！"
+	text "いいものを全部"
+	line "置いていけ！"
 	done
 
 BurglarDuncanBeatenText:
-	text "饒命啊！"
+	text "かんべんしてくれ！"
 	done
 
 BurglarDuncanAfterBattleText:
-	text "偷了再賣！這可是犯"
-	line "罪的基本常識啊，小"
-	cont "鬼！"
+	text "盗んで売る！それが"
+	line "悪党の基本だぜ"
+	cont "ボウズ！"
 	done
 
 BurglarEddieSeenText:
-	text "這項工程還沒蓋完就"
-	line "被他們棄置了。"
-	para "我正在找有沒有留下"
-	line "的戰利品。"
+	text "ここは工事が途中で"
+	line "ほったらかしなんだ。"
+	para "お宝が残ってないか"
+	line "探してるのさ。"
 	done
 
 BurglarEddieBeatenText:
-	text "太誇張了啦！"
+	text "ひどすぎるぜ！"
 	done
 
 BurglarEddieAfterBattleText:
-	text "地下倉庫？"
-	para "你去那種地方幹嘛？"
-	para "底下什麼都沒有啦。"
+	text "地下倉庫だと？"
+	para "何をしに行くんだ？"
+	para "下には何もないぜ。"
 	done
 
 GruntM13SeenText:
-	text "我不管你是不是迷路"
-	line "了。"
-	para "既然出現在這裡，就"
-	line "只能當我們的祭品了"
+	text "迷子かどうかは"
+	line "知らねえよ。"
+	para "ここに現れたなら"
+	line "ただじゃおかないぜ！"
 	cont "！"
 	done
 
 GruntM13BeatenText:
-	text "唔！你以為自己很酷"
-	line "嗎？"
+	text "くっ！カッコつけて"
+	line "んじゃねえ！"
 	done
 
 GruntM13AfterBattleText:
-	text "敢跟火箭隊作對，你"
-	line "的膽子還真是不小啊"
+	text "ロケット団に逆らう"
+	line "なんていい度胸だぜ！"
 	cont "。"
 	done
 
 SwitchRoomText_Switch1:
-	text "上面寫著「開關1」。"
+	text "「スイッチ1」とある。"
 	done
 
 GruntF3SeenText:
-	text "你迷路了嗎？不，看"
-	line "你一點都不害怕，應"
-	cont "該不是迷路吧。"
-	para "那就讓我給你一點害"
-	line "怕的理由吧！"
+	text "迷子か？いや 全然"
+	line "こわがってないから"
+	cont "ちがうみたいだな。"
+	para "それならこわがらせて"
+	line "やろうじゃねえか！"
 	done
 
 GruntF3BeatenText:
-	text "怎麼可能！"
+	text "そんなバカな！"
 	done
 
 GruntF3AfterBattleText:
-	text "愛去哪就去哪！滾吧"
-	line "！我才不管呢！"
+	text "好きに行け！あっち"
+	line "いけ！知らねえぞ！"
 	done
 
 SwitchRoomText_OffTurnOn:
-	text "目前是關閉狀態，要"
-	line "打開嗎？"
+	text "いまオフだ。"
+	line "オンにするかい？"
 	done
 
 SwitchRoomText_OnTurnOff:
-	text "目前是開啟狀態，要"
-	line "關閉嗎？"
+	text "いまオンだ。"
+	line "オフにするかい？"
 	done
 
 SwitchRoomText_Switch2:
-	text "上面寫著「開關2」。"
+	text "「スイッチ2」とある。"
 	done
 
 SwitchRoomText_Switch3:
-	text "上面寫著「開關3」。"
+	text "「スイッチ3」とある。"
 	done
 
 SwitchRoomText_Emergency:
-	text "上面寫著「緊急開關」"
+	text "「緊急スイッチ」だ。"
 	line "。"
 	done
 

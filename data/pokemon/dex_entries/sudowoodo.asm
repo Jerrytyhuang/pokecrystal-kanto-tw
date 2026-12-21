@@ -1,10 +1,10 @@
-	db "模仿@" ; species name
+	db "まね@" ; species name
 	dw 12, 380 ; height (dm), weight (hg)
 
-	db   "如果在完全沒有風"
-	next "的時候看見樹枝在"
-	next "搖晃，那其實不是"
+	db   "風もないのに木の枝が"
+	next "揺れていたら、それは"
+	next "木ではなくウソッキー"
 
-	page "樹，而是樹才怪。"
-	next "牠很討厭淋雨，"
-	next "下雨時就會躲起來。@"
+	page "である。雨に濡れる"
+	next "のが大嫌いで、降ると"
+	next "隠れてしまう。@"

@@ -321,136 +321,136 @@ Route38FruitTree:
 	fruittree FRUITTREE_ROUTE_38
 
 BirdKeeperTobySeenText:
-	text "高高飛向天空吧，"
-	line "我心愛的鳥寶可夢"
-	cont "們！"
+	text "たかくそらへとべ、"
+	line "ぼくのとりポケモン"
+	cont "たちよ！"
 	done
 
 BirdKeeperTobyBeatenText:
-	text "我現在真想直接"
-	line "飛走算了。"
+	text "そのままそらへ"
+	line "とんでいきたいよ。"
 	done
 
 BirdKeeperTobyAfterBattleText:
-	text "我打算去湛藍市"
-	line "修行，教會我的"
-	cont "寶可夢使用飛翔。"
+	text "タンバでしゅぎょう"
+	line "してそらをとぶを"
+	cont "おぼえさせるんだ。"
 	done
 
 SchoolboyChad1SeenText:
-	text "讓我試試看今天"
-	line "剛學到的東西吧。"
+	text "きょうまなんだことを"
+	line "ためさせてくれ。"
 	done
 
 SchoolboyChad1BeatenText:
-	text "看來我還讀得不夠"
-	line "用功呢。"
+	text "まだべんきょうぶそく"
+	line "だったようだ。"
 	done
 
 SchoolboyChadSoManyTestsText:
-	text "我的考試多得要命"
-	line "，沒什麼時間玩"
-	cont "寶可夢。"
+	text "テストがおおすぎて"
+	line "ポケモンをやるひまが"
+	cont "ないんだ。"
 
-	para "所以能玩的時候，"
-	line "我都會非常專心。"
+	para "だからあそぶときは"
+	line "しゅうちゅうするぞ。"
 	done
 
 LassDana1SeenText:
-	text "你看起來很擅長"
-	line "培育寶可夢呢。"
+	text "そだてかたが"
+	line "うまそうだな。"
 
-	para "如果真是這樣，能"
-	line "給我一點建議嗎？"
+	para "よければアドバイスを"
+	line "くれないか？"
 	done
 
 LassDana1BeatenText:
-	text "原來如此，還可以"
-	line "用這種方式對戰。"
+	text "なるほど、そういう"
+	line "たたかいかたもあるか"
 	done
 
 LassDanaMoomooMilkText:
-	text "告訴你一個好情報"
-	line "喔！"
+	text "いいじょうほうを"
+	line "おしえてあげるわ！"
 
-	para "哞哞牧場的鮮奶"
-	line "以香醇美味聞名。"
+	para "モーモーぼくじょうの"
+	line "ミルクはおいしいのよ"
 	done
 
 BeautyValerieSeenText:
-	text "嗨！真是位可愛的"
-	line "訓練家呢！"
+	text "あら、かわいい"
+	line "トレーナーさんね！"
 
-	para "可以讓我看看你的"
-	line "寶可夢嗎？"
+	para "ポケモンをみせて"
+	line "もらえるかしら？"
 	done
 
 BeautyValerieBeatenText:
-	text "真高興能見到你的"
-	line "寶可夢！"
+	text "あなたのポケモンに"
+	line "あえてうれしかったわ"
 	done
 
 BeautyValerieAfterBattleText:
-	text "每次看到寶可夢，"
-	line "我的心情就會平靜"
-	cont "下來呢。"
+	text "ポケモンをみると"
+	line "きもちがおちつくのよ"
+	cont "かいがいにもいったし"
 	done
 
 SailorHarrySeenText:
-	text "我去過海外，對"
-	line "各式各樣的寶可夢"
-	cont "都很了解！"
+	text "いろんなポケモンに"
+	line "くわしいんだぞ！"
+	cont "きみのつよさは"
 	done
 
 SailorHarryBeatenText:
-	text "你的實力簡直是"
-	line "世界級的！"
+	text "せかいクラスだな！"
+	line "せかいじゅうのひとが"
 	done
 
 SailorHarryAfterBattleText:
-	text "世界各地各式各樣"
-	line "的人，都和寶可夢"
-	cont "快樂地生活在一起"
-	cont "呢。"
+	text "ポケモンとたのしく"
+	line "くらしているんだ。"
+	cont "わたしたちきれいで"
+	cont "すてきでしょ？"
 	done
 
 BeautyOliviaSeenText:
-	text "你不覺得我和我的"
-	line "寶可夢都很美嗎？"
+	text "まいにちモーモー"
+	line "ミルクをのんでるの。"
 	done
 
 BeautyOliviaBeatenText:
-	text "我們每天都在喝"
-	line "哞哞鮮奶喔。"
+	text "びようにもけんこうに"
+	line "もいいんだけど"
 	done
 
 BeautyOliviaAfterBattleText:
-	text "哞哞鮮奶既美容又"
-	line "健康，可惜的是，"
+	text "１ぽんずつしか"
+	line "うってくれないのよね"
 
-	para "他們每次只肯賣"
-	line "一瓶，真不方便。"
+	para "３８ばんどうろ"
+	line "アサギ－エンジュ"
 	done
 
 Route38SignText:
-	text "38號道路"
+	text "おとくなけいじばん"
 
-	para "淺蔥市 － 圓朱市"
+	para "ポケモンがしんか"
 	done
 
 Route38TrainerTipsText:
-	text "訓練家小知識"
+	text "しそうになったら"
 
-	para "當寶可夢正準備"
-	line "進化時，你可以"
-	cont "阻止牠進化。"
+	para "とめられるぞ。"
+	line "しんかのとちゅうに"
+	cont "Ｂボタンをおすんだ。"
 
-	para "只要在進化過程中"
-	line "按下B鍵就可以了"
+	para "ポケモンがおどろいて"
+	line "しんかをやめるぞ。"
 	cont "。"
 
-	para "寶可夢會嚇一跳，"
-	line "進而停止進化。"
+	para "おぼえておこう。"
+	line "さあ、すすもう！"
 	done
 
 Route38_MapEvents:

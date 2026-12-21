@@ -1,64 +1,64 @@
 WiltonAnswerPhoneText:
-	text "你好，你打給了"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAY_G>。"
+	para "ああ、<PLAY_G>か。"
 	done
 
 WiltonAnswerPhoneDayText:
-	text "你好，你打給了"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAY_G>吧"
+	para "ああ、<PLAY_G>だな"
 	line "？"
 	done
 
 WiltonAnswerPhoneNiteText:
-	text "你好，你打給了"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，這不是"
-	line "<PLAY_G>嗎。"
+	para "ああ、これは"
+	line "<PLAY_G>ではないか。"
 	done
 
 WiltonGreetText:
-	text "啊，我是@"
+	text "ああ、@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "現在方便嗎？"
+	para "いまよろしいかな？"
 	done
 
 WiltonGreetDayText:
-	text "啊，我是@"
+	text "ああ、@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "現在方便說話嗎？"
+	para "いまはなせるかな？"
 	done
 
 WiltonGreetNiteText:
-	text "啊，我是@"
+	text "ああ、@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "抱歉這麼晚打擾你"
+	para "おそくにすまないな。"
 	line "。"
 	done
 
 WiltonGenericText:
-	text "你的寶可夢有長大"
-	line "一點嗎？"
+	text "きみのポケモンは"
+	line "すこしそだったかな？"
 
-	para "我的@"
+	para "わしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "倒是長大了不少呢"
+	line "はかなりおおきく"
 	cont "。"
 	done

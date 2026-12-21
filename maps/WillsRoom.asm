@@ -79,43 +79,43 @@ WillsRoom_EnterMovement:
 	step_end
 
 WillScript_WillBeforeText:
-	text "歡迎來到"
-	line "寶可夢聯盟，"
+	text "ポケモンリーグへ"
+	line "ようこそ！"
 	cont "<PLAYER>。"
 
-	para "容我自我介紹。"
-	line "我是四天王一樹。"
+	para "しょうかい しよう。"
+	line "してんのうのイツキだ。"
 
-	para "我在世界各地修行，"
-	line "讓我的超能力屬性"
-	cont "寶可夢變得強大。"
+	para "世界中で しゅぎょう"
+	line "して エスパータイプを"
+	cont "きたえあげた のだ。"
 
-	para "最後我終於獲得認可"
-	line "加入了四天王。"
+	para "みとめられて とうとう"
+	line "してんのうに なった。"
 
-	para "我只會變得更強！"
+	para "もっと つよくなるぞ！"
 
-	para "輸掉這種事，"
-	line "不在我的選項裡！"
+	para "まける ことなど"
+	line "かんがえて いない！"
 	done
 
 WillScript_WillBeatenText:
-	text "我……我簡直……"
-	line "不敢相信……"
+	text "し… しんじられない"
+	line "まける なんて…"
 	done
 
 WillScript_WillDefeatText:
-	text "雖然輸了，"
-	line "但我不會改變"
-	cont "我的道路。"
+	text "まけても じぶんの"
+	line "みちは かえない。"
+	cont "すすむ のみだ。"
 
-	para "我會不斷對戰，"
-	line "直到我站在所有"
-	cont "訓練家的頂點！"
+	para "たたかい つづけて"
+	line "すべての トレーナーの"
+	cont "ちょうてんに たつぞ！"
 
-	para "去吧，<PLAYER>，"
-	line "前進去親身體會"
-	cont "四天王的實力吧。"
+	para "ゆけ <PLAYER>、"
+	line "してんのうの ちからを"
+	cont "あじわう がよい。"
 	done
 
 WillsRoom_MapEvents:

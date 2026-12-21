@@ -1,452 +1,452 @@
 BuenaPhoneMorningAnswerText:
-	text "嗨，我是葵妍……"
+	text "はい、アオイ……"
 
-	para "啊！早安，"
+	para "あ！おはよう、"
 	line "<PLAY_G>！"
 
-	para "我早上有點迷迷糊"
-	line "糊的呢……"
+	para "あさってちょっと"
+	line "ぼーっとするの……"
 	done
 
 BuenaPhoneDayAnswerText:
-	text "嗨，我是葵妍……"
-	line "啊！嗨，<PLAY_G>！"
+	text "はい、アオイ……"
+	line "あ！やあ<PLAY_G>！"
 
-	para "你有收聽葵妍的節"
-	line "目嗎？"
+	para "アオイのばんぐみ"
+	line "きいてくれてる？"
 	done
 
 BuenaPhoneMidnightAnswerText:
-	text "我是葵妍。我現在"
-	line "沒辦法接電話。"
+	text "アオイです。いまは"
+	line "でんわにでられません。"
 
-	para "如果想聊天的話，"
-	line "請先收聽廣播的"
+	para "おはなししたいひとは"
+	line "ラジオの"
 
-	para "「葵妍的暗號秀」"
-	line "，午夜過後再打給"
-	cont "我吧！"
+	para "アオイのあいことば"
+	line "をきいてからよなかに"
+	cont "でんわしてくださいね！"
 	done
 
 BuenaPhoneNiteAnswerText:
-	text "嗨，我是葵妍……"
-	line "啊！嗨，<PLAY_G>！"
+	text "はい、アオイ……"
+	line "あ！やあ<PLAY_G>！"
 
-	para "我剛剛才下班呢。"
+	para "いまおわったところ。"
 
-	para "老實說，我累壞了"
+	para "もうクタクタだよ"
 	line "！"
 	done
 
 BuenaPhoneMorningText:
 	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	line "やあ、アオイよ！"
 
-	para "我今天起得很早，"
-	line "就決定打給你囉！"
+	para "きょうははやおきして"
+	line "でんわしたんだ！"
 	done
 
 BuenaPhoneDayText:
 	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	line "やあ、アオイよ！"
 
-	para "我想找個人聊聊天"
-	line "嘛！"
+	para "だれかとおしゃべり"
+	line "したくてね！"
 	done
 
 BuenaPhoneMidnightText:
 	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	line "やあ、アオイよ！"
 
-	para "我現在正好在休息"
-	line "時間喔。"
+	para "いまちょうど"
+	line "きゅうけいちゅうなの。"
 	done
 
 BuenaPhoneNiteText:
 	text "<PLAY_G>！"
-	line "嗨，我是葵妍！"
+	line "やあ、アオイよ！"
 
-	para "我睡不著，所以就"
-	line "打給你啦。"
+	para "ねむれないから"
+	line "でんわしちゃった。"
 	done
 
 BuenaPhoneRocketText:
-	text "喔，嗨，<PLAY_G>！"
+	text "あら、<PLAY_G>！"
 
-	para "你好嗎你？"
+	para "げんきしてるかい？"
 
-	para "呀啊！現在可不是"
-	line "講冷笑話打招呼的"
-	cont "時候！"
+	para "きゃあ！じょうだん"
+	line "をいってるばあいじゃ"
+	cont "ないのよ！"
 
-	para "廣播塔出大事了！"
+	para "ラジオとうがたいへん！"
 
-	para "<PLAY_G>，你也要"
-	line "多加小心喔！"
+	para "<PLAY_G>も"
+	line "きをつけてね！"
 	done
 
 BuenaPhoneWentOutWithBenText:
-	text "前幾天，我跟DJ"
-	line "阿Ben一起去吃飯"
-	cont "了！是不是很棒？"
+	text "せんじつDJセージと"
+	line "しょくじにいったの！"
+	cont "ステキでしょ？"
 
-	para "而且他還稱讚我節"
-	line "目的音樂很酷呢！"
+	para "ばんぐみのきょくが"
+	line "いいってほめられた！"
 
-	para "天啊！我該怎麼辦"
-	line "才好呢？"
+	para "ああん！どうしたら"
+	line "いいのかなあ？"
 
-	para "……哎呀，我得去"
-	line "準備錄節目了！"
-	cont "回頭見囉！"
+	para "……いけない！"
+	line "そろそろばんぐみだ！"
+	cont "またあとでね！"
 	done
 
 BuenaPhoneReceptionistText:
-	text "你知道廣播塔的櫃"
-	line "台小姐嗎？"
+	text "ラジオとうのうけつけ"
+	line "のひとしってる？"
 
-	para "她平常都只會說「"
-	line "歡迎光臨」。"
+	para "ふだんはいつも"
+	line "いらっしゃいませだけ。"
 
-	para "但其實她是整個廣"
-	line "播塔最愛聊天的人"
-	cont "呢。"
+	para "でもほんとうは"
+	line "ラジオとういちばんの"
+	cont "おしゃべりなのよ。"
 
-	para "所以她一定忍得很"
-	line "辛苦吧。"
+	para "だからずっとがまん"
+	line "してるのねきっと。"
 
-	para "知道這個小秘密是"
-	line "不是很促咪呀？"
+	para "ちょっとおもしろい"
+	line "ひみつでしょ？"
 
-	para "回頭見囉！"
+	para "じゃあまたね！"
 	done
 
 BuenaPhoneLuckyNumberShowText:
-	text "告訴我，<PLAY_G>。"
-	line "你有在幸運號碼秀"
-	cont "中過獎嗎？"
+	text "おしえて、<PLAY_G>。"
+	line "ラッキーチャンネルで"
+	cont "あたったことある？"
 
-	para "主持人一直在碎唸"
-	line "自己從沒中過獎，"
+	para "しかいのひとがじぶん"
+	line "だけあたらないって"
 
-	para "還發誓在中獎之前"
-	line "絕對不會停播呢。"
+	para "あたるまではぜったい"
+	line "やめないっていってた。"
 
-	para "下次再聊喔！"
+	para "またあとでね！"
 	done
 
 BuenaPhoneStressedFromWorkText:
-	text "你知道嗎，昨天晚"
-	line "上……"
+	text "あのね、きのうの"
+	line "よるね……"
 
-	para "我工作壓力太大，"
-	line "吃了一大堆零食！"
+	para "ストレスでおかしを"
+	line "いっぱいたべちゃった！"
 
-	para "我跟胡桃還約好要"
-	line "一起減肥的說……"
+	para "クルミとダイエット"
+	line "のやくそくしたのに…"
 
-	para "這下糟了……"
+	para "こまっちゃった……"
 
-	para "咦？問體重是多少"
-	line "嗎？"
+	para "え？たいじゅうは"
+	line "いくつかって？"
 
-	para "這可是絕對機密喔"
+	para "それはゼッタイ"
 	line "！"
 
-	para "胡桃的體重是……"
+	para "ひみつよ！"
 
-	para "呀啊！胡、胡桃！"
+	para "キャッ！ク、クルミ！"
 
-	para "呃、那個……抱歉"
-	line "，你打錯電話了！"
+	para "え、あの……ごめん"
+	line "まちがいでんわでした！"
 	done
 
 BuenaPhoneProfessorOakText:
-	text "昨天大木博士來錄"
-	line "音室錄他的節目。"
+	text "きのうオーキドはかせ"
+	line "がしゅうろくにきたの。"
 
-	para "我就主動過去自我"
-	line "介紹了。"
+	para "あたしからあいさつに"
+	line "いっちゃった。"
 
-	para "你猜怎麼著——他"
-	line "也有聽我的節目喔"
+	para "そしたらなんと！"
+	line "あたしのばんぐみを"
 	cont "！"
 
-	para "啊！大木博士又走"
-	line "過來了！"
+	para "きいてるんだって！"
+	line "あ！オーキドはかせが"
 
-	para "我要再去跟他聊一"
-	line "會兒！"
+	para "またきたわ！"
+	line "もうすこしはなして"
 
-	para "回頭見囉！"
+	para "くるね！またね！"
 	done
 
 BuenaPhoneGotAColdText:
-	text "……咳、咳！"
+	text "……ゴホン、ゴホン！"
 
-	para "抱歉我現在有點感"
-	line "冒鼻塞了。"
+	para "ごめんね、かぜで"
+	line "はながつまってるの。"
 
-	para "不過我是專業的，"
-	line "上節目時一定要掩"
+	para "でもプロだから"
+	line "ばんぐみではぜったい"
 
-	para "飾好，不能讓聽眾"
-	line "聽出來。"
+	para "わからないように"
+	line "ごまかさなくちゃ。"
 
-	para "我現在清一下嗓子"
+	para "のどをととのえよう。"
 	line "。"
 
-	para "空中再相會囉，以"
-	line "上是葵妍！"
+	para "それではまたラジオで"
+	line "あおいがおとどけ！"
 	done
 
 BuenaPhoneRadioCardQuestionsText:
-	text "嗨，<PLAY_G>。"
-	line "你在櫃台答對問答"
+	text "やあ、<PLAY_G>。"
+	line "うけつけのクイズに"
 
-	para "拿到了廣播卡，對"
-	line "吧？"
+	para "せいかいしてラジオ"
+	line "カードもらったでしょ？"
 
-	para "你猜怎麼著？那些"
-	line "題目都是我出的喔"
+	para "じつはそのもんだい"
+	line "あたしがだしたのよ！"
 	cont "！"
 
-	para "……對你來說是不"
-	line "是太簡單了？"
+	para "……もしかして"
+	line "かんたんだったかな？"
 
-	para "好啦，下次再聊！"
+	para "じゃあまたね！"
 	done
 
 BuenaPhonePikachuFanClubText:
-	text "越來越多人參加我"
-	line "的暗號秀，我真的"
-	cont "好開心喔。"
+	text "あいことばのさんかが"
+	line "ふえてきてとっても"
+	cont "うれしいのよ。"
 
-	para "不過上次暗號是「"
-	line "皮卡丘」的時候，"
+	para "でもこのまえの"
+	line "ピカチュウのときは"
 
-	para "嗯……呼……真是"
-	line "有點招架不住呢。"
+	para "もう……ふう……"
+	line "たいへんだったわ。"
 
-	para "同好會的人成群結"
-	line "隊衝進來，不停大"
+	para "クラブのひとたちが"
+	line "おしよせてきて"
 
-	para "喊「皮卡丘！」，"
-	line "聲音真的超大。"
+	para "ピカチュウ！って"
+	line "おおごえでさけぶの。"
 
-	para "當時有收聽廣播的"
-	line "人，一定都被那陣"
-	cont "吵鬧聲嚇壞了吧！"
+	para "ラジオをきいていた"
+	line "ひともびっくり"
+	cont "したでしょうね！"
 
-	para "總之，我該回去工"
-	line "作了！"
+	para "じゃあしごとに"
+	line "もどらなくちゃ！"
 
-	para "下次再聊喔！"
+	para "またあとでね！"
 	done
 
 BuenaPhoneRadioTowerDirectorText:
-	text "你猜怎麼著？廣播"
-	line "塔的台長其實是個"
-	cont "超級電視迷！"
+	text "きいてよ！ラジオとう"
+	line "のきょくちょうって"
+	cont "テレビだいすきなの！"
 
-	para "前陣子電視的時尚"
-	line "節目說現在流行黑"
-	cont "色西裝。"
+	para "このまえファッション"
+	line "ばんぐみでくろい"
+	cont "スーツがいいって。"
 
-	para "結果他現在每天都"
-	line "只穿黑色西裝呢。"
+	para "そしたらまいにち"
+	line "くろいスーツばかり"
 
-	para "不過台長喜歡看電"
-	line "視是個秘密，你見"
+	para "きてるのよ。でも"
+	line "テレビずきなのは"
 
-	para "到他千萬別說溜嘴"
-	line "喔！"
+	para "ひみつだから"
+	line "いわないでね！"
 
-	para "啊！台長馬上就要"
-	line "過來了！"
+	para "あ！きょくちょうが"
+	line "こっちにくるわ！"
 
-	para "先掛了！記得收聽"
-	line "我的節目喔！"
+	para "またね！ばんぐみ"
+	line "きいてね！"
 	done
 
 BuenaPhoneWhenDoYouRelaxText:
-	text "<PLAY_G>，告訴我"
-	line "吧。"
+	text "<PLAY_G>、"
+	line "おしえてほしいな。"
 
-	para "你什麼時候最覺得"
-	line "放鬆呢？"
+	para "いちばんリラックス"
+	line "するときっていつ？"
 
-	para "我的話，一定是在"
-	line "節目結束後，待在"
+	para "あたしはばんぐみが"
+	line "おわったあとに"
 
-	para "錄音室裡悠閒地喝"
-	line "一杯熱茶的時候。"
+	para "スタジオでのんびり"
+	line "おちゃをのむとき。"
 
-	para "那種感覺太舒服了"
-	line "，會讓人漸漸想睡"
-	cont "覺呢……"
+	para "とってもきもちよくて"
+	line "だんだんねむくなって"
+	cont "きちゃうんだよね……"
 
 	para "<……> <……> <……>"
 
-	para "<……> <……> <……>呼呼"
+	para "<……><……><……>すやすや"
 
-	para "哎呀，光是用想的"
-	line "就不小心打瞌睡了"
+	para "あっ！おもいだして"
+	line "たらねちゃった！"
 
-	para "！真是……好丟臉"
-	line "喔！"
+	para "もう……はずかしい"
+	line "ったら！"
 
-	para "請忘掉剛才的事！"
-	line "先掛了！"
+	para "いまのはわすれてね！"
+	line "じゃあね！"
 	done
 
 BuenaPhoneStarterPokemonText:
-	text "<PLAY_G>，你第一"
-	line "隻收服的寶可夢是"
-	cont "什麼呢？"
+	text "<PLAY_G>、"
+	line "さいしょにつかまえた"
+	cont "ポケモンってなに？"
 
-	para "……喔，真的嗎？"
+	para "……へえ、そうなの？"
 
-	para "我平常看過好多寶"
-	line "可夢，但自己還沒"
-	cont "收服過呢。"
+	para "あたしいろいろな"
+	line "ポケモンをみたけど"
+	cont "つかまえたことないの。"
 
-	para "改天我也該試試看"
+	para "こんどためそうかな。"
 	line "。"
 
-	para "你知道胡桃第一隻"
-	line "收服的寶可夢是催"
-	cont "眠貘嗎？"
+	para "クルミがさいしょに"
+	line "つかまえたのが"
+	cont "スリープだって。"
 
-	para "是不是跟她的形象"
-	line "很反差呀？"
+	para "なんだかイメージと"
+	line "ちがうでしょ？"
 
-	para "不過那隻催眠貘老"
-	line "是讓她在工作時睡"
+	para "でもしごとちゅうに"
+	line "ねむくなっちゃうから"
 
-	para "著，後來她就跟粉"
-	line "絲交換成喵喵了。"
+	para "ファンのニャースと"
+	line "こうかんしたんだって。"
 
-	para "下次再一起聊寶可"
-	line "夢吧！"
+	para "またポケモンの"
+	line "はなししようね！"
 
-	para "掰掰！"
+	para "バイバイ！"
 	done
 
 BuenaPhoneCompanyVacationText:
-	text "你猜怎麼著？廣播"
-	line "塔全員要一起去員"
+	text "きいて！ラジオとう"
+	line "みんなでりょこうに"
 
-	para "工旅遊，地點竟然"
-	line "是紫苑鎮的廣播塔"
+	para "いくんだけどばしょが"
+	line "シオンのラジオとう！"
 	cont "。"
 
-	para "好不容易放假，竟"
-	line "然要浪費在去另一"
-	cont "座廣播塔？"
+	para "せっかくのおやすみに"
+	line "またべつのラジオとう"
+	cont "にいくなんてねえ？"
 
-	para "我寧願去海邊玩啊"
+	para "うみにいきたかった！"
 	line "！"
 
-	para "<PLAY_G>，希望你"
-	line "在旅途中連我的份"
-	cont "一起玩個痛快喔！"
+	para "<PLAY_G>、あたしの"
+	line "ぶんまでおもいきり"
+	cont "たのしんでね！"
 
-	para "掰掰！"
+	para "バイバイ！"
 	done
 
 BuenaPhoneBenAndFernText:
-	text "你知道嗎……？"
+	text "しってる……？"
 
-	para "阿Ben和阿綠經常"
-	line "在電話裡聊好幾個"
+	para "セージとツゲって"
+	line "よくでんわでなんじ"
 
-	para "小時，討論星期幾"
-	line "該放什麼寶可夢音"
-	cont "樂。"
+	para "かんもなんようびに"
+	line "どんなきょくをながす"
+	cont "かそうだんしてるの。"
 
-	para "有一次，阿Ben還"
-	line "莫名其妙被阿綠的"
-	cont "饒舌風格傳染了。"
+	para "このまえセージが"
+	line "ツゲのラップに"
+	cont "うつっちゃってね。"
 
-	para "害我們忍受了好一"
-	line "陣子阿Ben在那邊"
+	para "しばらくへんてこな"
+	line "ダジャレっぽい"
 
-	para "唸著奇怪又冷場的"
-	line "押韻台詞呢。"
+	para "ラップばかりうたって"
+	line "てたいへんだったわ。"
 
-	para "下次再聊喔！"
+	para "またあとでね！"
 	done
 
 BuenaPhoneGoingShoppingText:
-	text "我近期打算跟胡桃"
-	line "還有莉莉一起去逛"
-	cont "街。"
+	text "こんどクルミとリリス"
+	line "といっしょに"
+	cont "かいものにいくんだ。"
 
-	para "如果那時候滿金百"
-	line "貨公司剛好在特賣"
-	cont "就好了……"
+	para "ちょうどコガネの"
+	line "バーゲンだったら"
+	cont "いいのになあ……"
 
-	para "<PLAY_G>，說不定"
-	line "我們也能約一起呢"
+	para "<PLAY_G>もこんど"
+	line "いっしょにいこうよ！"
 	cont "！"
 
-	para "回頭見囉！"
+	para "じゃあまたね！"
 	done
 
 BuenaPhoneFavoriteSlotMachineAnswerText:
-	text "我打算明天去遊戲"
-	line "城玩玩。好久沒去"
-	cont "了呢。"
+	text "あしたゲームコーナー"
+	line "にあそびにいくの。"
+	cont "ひさしぶりなのよね。"
 
 if DEF(_CRYSTAL_AU)
-	para "有些機台很容易出"
-	line "大獎喔。"
+	para "あたりやすいだいも"
+	line "あるんだって。"
 else
-	para "其實我有一台最喜"
-	line "歡的機台……"
+	para "じつはおきにいりの"
+	line "だいがあるんだ……"
 
-	para "那台真的超容易中"
-	line "大獎，不騙你！"
+	para "ほんとうにあたりが"
+	line "よくでるのよ！"
 endc
 
-	para "咦？不行不行，那"
-	line "是我的秘密！"
+	para "え？ダメダメ、"
+	line "ひみつなんだから！"
 
-	para "你自己去找找看吧"
+	para "じぶんでさがしてね！"
 	line "！"
 
-	para "回頭見囉！"
+	para "じゃあまたね！"
 	done
 
 BuenaPhonePokegearAnswerText:
-	text "嗨，<PLAY_G>。你"
-	line "都是用寶可夢裝置"
-	cont "聽廣播的吧？"
+	text "やあ<PLAY_G>。"
+	line "いつもポケギアで"
+	cont "ラジオきいてるよね？"
 
-	para "我聽說寶可夢裝置"
-	line "甚至還能顯示城鎮"
-	cont "地圖呢。"
+	para "ポケギアはちずも"
+	line "みられるんだって"
+	cont "きいたわ。"
 
-	para "我方向感很差，有"
-	line "個寶可夢裝置的話"
-	cont "一定很方便……"
+	para "あたしほうこうおんち"
+	line "だからポケギアが"
+	cont "あるとべんりだなあ…"
 
-	para "總之，謝謝你打電"
-	line "話來！掰掰！"
+	para "でんわありがとう！"
+	line "バイバイ！"
 	done
 
 BuenaPhoneCoopedUpInRadioTowerAnswerText:
-	text "今天外面天氣晴朗"
-	line "嗎？"
+	text "きょうのそとは"
+	line "はれてるのかな？"
 
-	para "像我這樣整天關在"
-	line "廣播塔裡，都快跟"
+	para "いつもラジオとうの"
+	line "なかにいるから"
 
-	para "外面的世界脫節了"
-	line "。有時候真無聊呢"
+	para "そとのことがよく"
+	line "わからないのよね。"
 	cont "。"
 
-	para "請記得再打給我喔"
+	para "またでんわしてね！"
 	line "！"
 	done

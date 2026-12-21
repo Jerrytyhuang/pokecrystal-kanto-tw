@@ -210,121 +210,121 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "嗯？你認識正輝？"
-	line "他是我孫子喔。"
+	text "ん？マサキを知ってる"
+	line "わたしの孫じゃよ。"
 
-	para "他現在在城都忙著"
-	line "電腦的事，所以我"
-	cont "正在幫他看家。"
+	para "いまジョウトで"
+	line "パソコンの仕事じゃ。"
+	cont "わしが留守番しとる。"
 	done
 
 BillsGrandpaAskToSeeMonText:
-	text "如果你有那隻"
-	line "寶可夢，能讓我"
-	cont "看看嗎？"
+	text "もしそのポケモンを"
+	line "持ってたらわしに"
+	cont "見せてくれんか？"
 	done
 
 BillsGrandpaExcitedToSeeText:
-	text "願意讓我看嗎？"
-	line "你人真是太好了！"
+	text "見せてくれるのか？"
+	line "親切な子じゃのう！"
 	done
 
 BillsGrandpaYouDontHaveItTextText:
-	text "你沒有帶在身上嗎？"
-	line "真可惜……"
+	text "持っておらんのか？"
+	line "そりゃ残念じゃ……"
 	done
 
 BillsGrandpaShownPokemonText:
-	text "啊，原來這就是"
+	text "おお これが"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "真可愛啊！"
-	line "謝謝你特地給我看。"
+	para "かわいいのう！"
+	line "見せてくれて感謝！"
 	done
 
 BillsGrandpaTokenOfAppreciationText:
-	text "謝謝！"
+	text "ありがとう！"
 
-	para "這個就當作是我的"
-	line "一點謝禮吧。"
+	para "お礼にこれを"
+	line "受け取ってくれ。"
 	done
 
 BillsGrandpaComeAgainText:
-	text "有空再來玩喔。"
+	text "また遊びにきてくれ。"
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "謝謝你讓我看了"
-	line "這麼多可愛的"
-	cont "寶可夢。"
+	text "たくさんの可愛い"
+	line "ポケモンを見せて"
+	cont "くれてありがとう。"
 
-	para "我今天真的很開心。"
-	line "能活這麼久真好。"
+	para "きょうは楽しかった。"
+	line "長生きはするものじゃ"
 	done
 
 BillsGrandpaWrongPokemonText:
-	text "嗯？"
+	text "ん？"
 
-	para "這好像不是聽說的"
-	line "那隻寶可夢喔。"
+	para "うわさに聞いたのと"
+	line "ちがうみたいじゃな。"
 	done
 
 BillsGrandpaLickitungText:
-	text "我孫子正輝告訴我"
-	line "有隻舌頭很長的"
-	cont "寶可夢。"
+	text "孫のマサキから"
+	line "ベロの長いポケモンが"
+	cont "いると聞いたぞ。"
 	done
 
 BillsGrandpaOddishText:
-	text "我孫子說過有隻"
-	line "圓滾滾、綠色的"
-	cont "寶可夢，"
+	text "まるくて緑色の"
+	line "ポケモンがいると"
+	cont "孫から聞いたぞ"
 
-	para "頭上還長著葉子。"
+	para "頭に葉っぱがある。"
 	done
 
 BillsGrandpaStaryuText:
-	text "你知道身體裡有顆"
-	line "紅色珠子的海邊"
-	cont "寶可夢嗎？"
+	text "体の中に赤い玉が"
+	line "ある海辺のポケモンを"
+	cont "知っておるか？"
 
-	para "就是長得像星星，"
-	line "聽說晚上會出現的"
-	cont "那隻。"
+	para "星みたいな形で"
+	line "夜に出るらしい"
+	cont "ポケモンじゃ。"
 
-	para "我真的很想看一眼。"
+	para "一度見てみたいのう。"
 	done
 
 BillsGrandpaGrowlitheText:
-	text "正輝跟我提過一隻"
-	line "對訓練家很忠心的"
-	cont "寶可夢。"
+	text "トレーナーに忠実な"
+	line "ポケモンがいると"
+	cont "マサキが言ってたぞ。"
 
-	para "聽說牠非常擅長"
-	line "吼叫呢。"
+	para "ほえるのが"
+	line "得意らしいのう。"
 	done
 
 BillsGrandpaVulpixText:
-	text "聽說有隻可愛的"
-	line "寶可夢長著六條"
-	cont "尾巴。"
+	text "しっぽが6本もある"
+	line "可愛いポケモンが"
+	cont "いるらしいぞ。"
 
-	para "真想抱抱看那樣"
-	line "可愛的寶可夢呢。"
+	para "そんな可愛い子を"
+	line "抱いてみたいのう。"
 	done
 
 BillsGrandpaPichuText:
-	text "你知道那隻超人氣"
-	line "的"
-	cont "寶可夢嗎？"
+	text "すごく人気の"
+	line "あの"
+	cont "ポケモン知ってるか？"
 
-	para "黃色身體、紅色"
-	line "臉頰的寶可夢。"
+	para "黄色い体で"
+	line "赤いほっぺの子じゃ。"
 
-	para "我好想看看牠進化"
-	line "前的樣子喔。"
+	para "進化する前の姿を"
+	line "見てみたいのう。"
 	done
 
 BillsHouse_MapEvents:

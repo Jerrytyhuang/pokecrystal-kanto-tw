@@ -79,33 +79,33 @@ ViridianMartPlayerWalksToClerkMovement:
 	step_end
 
 ViridianMartClerkHeyText:
-	text "店員：嘿！你是從"
-	line "真新鎮來的吧？"
+	text "てんいん「おい！ きみ"
+	line "マサラタウンからかい？"
 	done
 
 ViridianMartParcelQuestText:
-	text "大木博士向我們訂了"
-	line "一個包裹。"
+	text "オーキドはかせから"
+	line "おとどけものの注文"
 
-	para "你能幫我帶過去"
-	line "給他嗎？"
+	para "とどけて くれないか？"
+	line "たのむよ！"
 	done
 
 ViridianMartClerkPleaseDeliverText:
-	text "麻煩你把這個包裹"
-	line "交給大木博士！"
+	text "これをオーキドはかせに"
+	line "わたして くれよ！"
 	done
 
 ViridianMartLassText:
-	text "這裡的道館館主"
-	line "超厲害的。"
+	text "ここの ジムリーダーは"
+	line "すごく つよいぞ。"
 	done
 
 ViridianMartCooltrainerMText:
-	text "你去過紅蓮鎮嗎？"
+	text "グレンじまに"
 
-	para "就在南邊很遠的"
-	line "一座島上。"
+	para "みなみの とおい"
+	line "しまに あるんだ。"
 	done
 
 ViridianMart_MapEvents:

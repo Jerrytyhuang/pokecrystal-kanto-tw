@@ -1309,7 +1309,7 @@ endr
 	ret
 
 String_MysteryJP:
-	dname "なぞナゾ", NAME_LENGTH_JAPANESE ; "MYSTERY"
+	dname "なぞ", NAME_LENGTH_JAPANESE ; "MYSTERY"
 
 BattleTowerAction_0F:
 	ldh a, [rWBK]

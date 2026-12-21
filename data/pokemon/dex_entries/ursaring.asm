@@ -1,10 +1,10 @@
-	db "冬眠@" ; species name
+	db "とうみん@" ; species name
 	dw 18, 1258 ; height (dm), weight (hg)
 
-	db   "雖然有著龐大厚重"
-	next "的身軀，卻非常"
-	next "擅長攀爬樹木。"
+	db   "大きくどっしりした"
+	next "体をしているが、"
+	next "木登りがとても得意。"
 
-	page "平常總是在高大的"
-	next "樹梢上進食以及"
-	next "呼呼大睡。@"
+	page "いつも高い木の上で"
+	next "エサを食べたり"
+	next "眠ったりしている。@"

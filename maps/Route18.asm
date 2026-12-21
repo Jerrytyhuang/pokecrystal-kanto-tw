@@ -33,39 +33,39 @@ Route18Sign:
 	jumptext Route18SignText
 
 BirdKeeperBorisSeenText:
-	text "如果你想找寶可夢"
-	line "就得去草叢裡找喔"
+	text "ポケモンをさがすなら"
+	line "くさむらをあるこうね"
 	done
 
 BirdKeeperBorisBeatenText:
-	text "哎呀呀！"
+	text "あららっ！"
 	done
 
 BirdKeeperBorisAfterBattleText:
-	text "你這麼強，對戰"
-	line "一定很有趣吧。"
+	text "つよいからしょうぶが"
+	line "たのしいんだろうね。"
 	done
 
 BirdKeeperBobSeenText:
-	text "自行車道是前往"
-	line "玉蟲市的捷徑。"
+	text "サイクリングロードは"
+	line "タマムシへのちかみち。"
 	done
 
 BirdKeeperBobBeatenText:
-	text "…呼！"
+	text "……ふうっ！"
 	done
 
 BirdKeeperBobAfterBattleText:
-	text "如果沒有自行車，"
-	line "就不能走這條捷徑"
-	cont "喔。"
+	text "じてんしゃがないと"
+	line "このちかみちは"
+	cont "とおれないんだよ。"
 	done
 
 Route18SignText:
-	text "18號道路"
+	text "18ばんどうろ"
 
-	para "玉蟲市 －"
-	line "淺紅市"
+	para "タマムシシティ －"
+	line "セキチクシティ"
 	done
 
 Route18_MapEvents:

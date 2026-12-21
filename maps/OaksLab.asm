@@ -318,301 +318,301 @@ OaksLabRivalReturnsToTableMovement:
 	step_end
 
 OaksLabOakThisIsTheOneText:
-	text "大木：來，"
+	text "オーキド「さあ、"
 	line "<PLAYER>。"
-	para "這就是剛才那隻"
-	line "皮卡丘。"
+	para "これが さっきの"
+	line "ピカチュウ だ。"
 	done
 
 OaksLabOakTakePikachuText:
-	text "大木：去吧，"
-	line "這是你的了！"
+	text "オーキド「もっていけ、"
+	line "きみの ものだ！"
 	done
 
 OaksLabOakAfterGiveText:
-	text "大木：如果野生"
-	line "寶可夢出現，"
-	para "你的寶可夢就能"
-	line "戰鬥！"
+	text "オーキド「やせいの"
+	line "ポケモンが でたら、"
+	para "きみの ポケモンで"
+	line "たたかえる ぞ！"
 
-	para "然後，再往下一個"
-	line "城鎮前進吧。"
+	para "そして つぎの まちへ"
+	line "すすむ のだ。"
 	done
 
 OaksLabRivalWantsOneText:
-	text "？？？：爺爺！"
-	line "我等得不耐煩了！"
+	text "？？？「じいちゃん！"
+	line "まちくたびれた ぞ！"
 
-	para "我也要一隻"
-	line "寶可夢！"
+	para "おれにも ポケモンを"
+	line "くれよ！"
 	done
 
 OaksLabOakWhoIsHeText:
-	text "大木：哎呀，這是"
-	line "我的孫子。"
+	text "オーキド「おお、これは"
+	line "わしの まごじゃ。"
 
-	para "他叫什麼名字"
-	line "來著？"
+	para "なまえは なんといった"
+	line "かな？"
 	done
 
 OaksLabOakRivalNamedText:
-	text "大木：對了，"
-	line "是<RIVAL>！"
+	text "オーキド「そうだ、"
+	line "<RIVAL> だ！"
 
-	para "這隻伊布就交給"
-	line "你了，<RIVAL>。"
+	para "この イーブイは"
+	line "<RIVAL> に やろう。"
 	done
 
 OaksLabRivalTakesEeveeText:
-	text "<RIVAL>：好耶！"
-	line "這隻伊布我收下了！"
+	text "<RIVAL>「やったぜ！"
+	line "イーブイ もらうぞ！"
 
 	para "<PLAYER>，"
-	line "別擋我的路！"
+	line "じゃまするな よ！"
 	done
 
 OaksLabRivalChallengeText:
-	text "<RIVAL>：等一下，"
+	text "<RIVAL>「まてよ、"
 	line "<PLAYER>！"
 
-	para "我們來比比看"
-	line "誰的寶可夢"
-	cont "比較強吧！"
+	para "どっちの ポケモンが"
+	line "つよいか"
+	cont "くらべて みようぜ！"
 	done
 
 OaksLabRivalWinText:
-	text "什麼？！"
-	line "我的伊布輸了？"
+	text "なんだと！？"
+	line "イーブイが まけた？"
 	done
 
 OaksLabRivalLossText:
-	text "哈哈！"
-	line "我的伊布比較強！"
+	text "ハハッ！"
+	line "イーブイの ほうが強い"
 	done
 
 OaksLabRivalAfterWinText:
-	text "<RIVAL>：可惡！"
+	text "<RIVAL>「くそっ！"
 
-	para "我要讓我的寶可夢"
-	line "多多戰鬥，"
-	cont "變得更強！"
+	para "たくさん たたかって"
+	line "もっと つよく"
+	cont "してやる ぜ！"
 
-	para "<PLAYER>！爺爺！"
-	line "再見啦！"
+	para "<PLAYER> じいちゃん！"
+	line "またな！"
 	done
 
 OaksLabRivalAfterLossText:
-	text "<RIVAL>：怎麼樣！"
-	line "我的寶可夢"
-	cont "比較強吧！"
+	text "<RIVAL>「どうだ！"
+	line "おれの ポケモンの"
+	cont "ほうが つよいだろ！"
 
-	para "我要讓它多多戰鬥，"
-	line "變得更強！"
+	para "たくさん たたかって"
+	line "もっと つよくするぜ！"
 
-	para "<PLAYER>！爺爺！"
-	line "再見啦！"
+	para "<PLAYER> じいちゃん！"
+	line "またな！"
 	done
 
 OaksLabOakGoToViridianText:
-	text "大木：先到北邊的"
-	line "常磐市去看看吧。"
+	text "オーキド「きたのトキワ"
+	line "へ いって みるのだ。"
 	done
 
 OaksLabOakBeforeStarterText:
-	text "大木：外面的高草叢"
-	line "很危險。"
+	text "オーキド「くさむらは"
+	line "あぶない ぞ。"
 
-	para "我等一下有話要"
-	line "跟你說。"
+	para "あとで はなしが"
+	line "ある のだ。"
 	done
 
 OaksLabDeliverParcelText1:
-	text "大木：哦，"
+	text "オーキド「おお、"
 	line "<PLAYER>！"
 
-	para "我的老夥伴看起來"
-	line "很喜歡你呢。"
+	para "わしの あいぼうも"
+	line "きみが すき みたいだ。"
 
-	para "你很有成為寶可夢"
-	line "訓練家的天分！"
+	para "トレーナーのさいのうが"
+	line "ある ぞ！"
 
-	para "什麼？你有東西"
-	line "要給我？"
+	para "なに？ わしに"
+	line "わたすもの が ある？"
 
-	para "<PLAYER>把大木的"
-	line "包裹交給了大木！"
+	para "<PLAYER>はおとどけ"
+	line "を オーキドに わたした"
 	done
 
 OaksLabDeliverParcelText2:
-	text "啊！這就是我訂的"
-	line "特製寶貝球！"
-	para "謝謝你，<PLAYER>！"
+	text "おお！ たのんでおいた"
+	line "とくせい ボールだ！"
+	para "ありがとう <PLAYER>！"
 	done
 
 OaksLabGivePokedexText:
-	text "對了，我有件事"
-	line "想拜託你。"
+	text "そうだ、ひとつ"
+	line "たのみが ある。"
 
-	para "這是寶可夢圖鑑。"
-	line "它會自動記錄你"
-	para "見過和捉到的"
-	line "寶可夢。"
+	para "これがポケモンずかん。"
+	line "みつけた ポケモンや"
+	para "つかまえた ポケモンが"
+	line "きろく される。"
 
-	para "把這本未完成的"
-	line "圖鑑完成，好嗎？"
+	para "この みかんせいの"
+	line "ずかんをかんせいさせて"
 	done
 
 OaksLabGotPokedexText:
-	text "<PLAYER>得到了"
-	line "寶可夢圖鑑！"
+	text "<PLAYER>は"
+	line "ずかんを もらった！"
 	done
 
 OaksLabGiveBallsText:
-	text "大木：也給你一些"
-	line "寶貝球吧。"
+	text "オーキド「ボールも"
+	line "わけて やろう。"
 
-	para "遇到野生寶可夢時，"
-	line "就可以捕捉了。"
+	para "やせいの ポケモンに"
+	line "なげて つかまえろ。"
 	done
 
 OaksLabAfterBallsText:
-	text "大木：出發吧，"
+	text "オーキド「ゆけ、"
 	line "<PLAYER>！"
 
-	para "這將是一場偉大的"
-	line "寶可夢之旅！"
+	para "すごい ぼうけんに"
+	line "なる はずだ！"
 	done
 
 OaksLabOakCallsPlayerText:
-	text "大木：喔，"
+	text "オーキド「おお、"
 	line "<PLAYER>！"
-	cont "你來得正好！"
+	cont "ちょうど よかった！"
 	done
 
 OaksLabOakChampionText:
-	text "大木：<PLAYER>，"
-	line "恭喜你登上"
-	cont "名人堂！"
+	text "オーキド「<PLAYER>、"
+	line "でんどういり"
+	cont "おめでとう！"
 
-	para "你和皮卡丘"
-	line "真的很了不起！"
+	para "きみと ピカチュウは"
+	line "ほんとうに すごいぞ！"
 
-	para "我的學生"
-	line "空木博士在城都的"
-	cont "若葉鎮做研究。"
+	para "わしの でしの"
+	line "ウツギはかせがジョウト"
+	cont "の ワカバに いる。"
 
-	para "城都有很多"
-	line "關都沒有的"
-	cont "寶可夢喔！"
+	para "ジョウトにはカントーに"
+	line "いない ポケモンが"
+	cont "たくさん いるぞ！"
 
-	para "去城都看看吧！"
-	line "這個送給你！"
+	para "ジョウトへいってみろ！"
+	line "これを やろう！"
 	done
 
 OaksLabOakWaterfallText:
-	text "那是攀瀑。"
-	line "可以爬上瀑布。"
+	text "たきのぼり じゃ。"
+	line "たきを のぼれるぞ。"
 
-	para "從22號道路的"
-	line "寶可夢聯盟接待處"
-	cont "往南走，"
+	para "22ばんどうろの"
+	line "うけつけから みなみへ"
+	cont "むかうと、"
 
-	para "穿過都城瀑布，"
-	line "就是城都的"
-	cont "若葉鎮了！"
+	para "トージョウのたき を"
+	line "こえて ジョウトの"
+	cont "ワカバタウン じゃ！"
 
-	para "我會先跟空木"
-	line "說一聲的！"
+	para "ウツギにも はなして"
+	line "おいて やろう！"
 	done
 
 OaksLabOakGoToJohtoText:
-	text "大木：從22號道路"
-	line "的接待處往南走，"
-	cont "就能到城都了！"
+	text "オーキド「22ばんから"
+	line "みなみへ すすめば"
+	cont "ジョウト じゃ！"
 
-	para "空木博士在"
-	line "若葉鎮等你喔！"
+	para "ウツギはかせが"
+	line "ワカバで まってるぞ！"
 	done
 
 OaksLabOakCheckDexText:
-	text "大木：對了，"
-	line "你的圖鑑進展"
-	cont "怎麼樣了？"
+	text "オーキド「そうじゃ、"
+	line "ずかんの ぐあいは"
+	cont "どうじゃ？"
 
-	para "要讓我看看嗎？"
+	para "みせて くれるかな？"
 	done
 
 OaksLabOakAfterDexText:
-	text "大木：如果野生"
-	line "寶可夢出現，"
-	para "你的寶可夢就能"
-	line "戰鬥！"
+	text "オーキド「やせいの"
+	line "ポケモンが でたら、"
+	para "きみの ポケモンで"
+	line "たたかえる ぞ！"
 
-	para "圖鑑的事，就拜託"
-	line "你了。"
+	para "ずかんの こと、"
+	line "たのんだ ぞ。"
 	done
 
 OaksLabRivalWaitingText:
-	text "<RIVAL>：喂，"
+	text "<RIVAL>「おい、"
 	line "<PLAYER>！"
-	para "爺爺還沒回來呢！"
+	para "じいちゃん まだかよ！"
 	done
 
 OaksLabRivalAfterText:
 	text "<RIVAL>："
-	line "我的寶可夢"
-	cont "看起來更強！"
+	line "おれの ポケモンの"
+	cont "ほうが つよそうだぜ！"
 	done
 
 OaksAssistant1Text:
-	text "博士的廣播節目"
-	line "在這裡收聽不到。"
+	text "はかせの ラジオは"
+	line "ここでは きけません。"
 
-	para "真可惜，我還想聽"
-	line "呢。"
+	para "ききたかった のになあ"
+	line "ざんねん。"
 	done
 
 OaksAssistant2Text:
-	text "多虧你幫忙收集"
-	line "圖鑑資料，"
-	para "博士的研究"
-	line "順利多了。"
+	text "ずかんの しりょうが"
+	line "あつまって、"
+	para "はかせの けんきゅうが"
+	line "はかどって います。"
 	done
 
 OaksAssistant3Text:
-	text "別告訴別人，"
-	line "大木博士的寶可夢"
-	para "講座其實不是"
-	line "現場播出的。"
+	text "ないしょ だけど、"
+	line "オーキドはかせの"
+	para "ラジオは じつは"
+	line "なまほうそうじゃない。"
 	done
 
 OaksLabPoster1Text:
-	text "按下ＳＴＡＲＴ鍵"
-	line "可以打開選單。"
+	text "スタートボタンで"
+	line "メニューが ひらくぞ。"
 	done
 
 OaksLabPoster2Text:
-	text "選單裡有「記錄」。"
+	text "なかにレポートがある。"
 
-	para "記得適時保存"
-	line "進度。"
+	para "こまめに かいて"
+	line "おこう な。"
 	done
 
 OaksLabTrashcanText:
-	text "裡面什麼都沒有……"
+	text "なにも ない…"
 	done
 
 OaksLabPCText:
-	text "電腦上有一封"
-	line "電子郵件。"
+	text "パソコンに メールが"
+	line "とどいて いる。"
 
 	para "……"
 
-	para "大木博士，研究"
-	line "還順利嗎？"
+	para "オーキドはかせ、"
+	line "けんきゅうは順調か？"
 
-	para "我這邊也還在努力。"
-	line "若英"
+	para "こちらもがんばってる。"
+	line "ナナミ"
 	done
 
 OaksLab_MapEvents:

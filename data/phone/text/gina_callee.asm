@@ -1,68 +1,68 @@
 GinaAnswerPhoneText:
-	text "喂？我是"
+	text "もしもし？ わたし"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，<PLAY_G>！"
-	line "早安！"
+	para "あっ <PLAY_G>！"
+	line "おはよう！"
 	done
 
 GinaAnswerPhoneDayText:
-	text "喂？我是"
+	text "もしもし？ わたし"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，<PLAY_G>！"
-	line "嗨，最近好嗎？"
+	para "あっ <PLAY_G>！"
+	line "げんき してる？"
 	done
 
 GinaAnswerPhoneNiteText:
-	text "喂？我是"
+	text "もしもし？ わたし"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，<PLAY_G>！"
-	line "晚安！"
+	para "あっ <PLAY_G>！"
+	line "こんばんは！"
 	done
 
 GinaGreetText:
-	text "<PLAY_G>嗎？"
+	text "<PLAY_G>かな？"
 
-	para "我是@"
+	para "わたし @"
 	text_ram wStringBuffer3
 	text "。"
-	line "早安！"
+	line "おはよう！"
 	done
 
 GinaGreetDayText:
-	text "<PLAY_G>嗎？"
+	text "<PLAY_G>かな？"
 
-	para "我是@"
+	para "わたし @"
 	text_ram wStringBuffer3
 	text "。"
-	line "現在方便講電話嗎"
+	line "いま いいかな？"
 	cont "？"
 	done
 
 GinaGreetNiteText:
-	text "<PLAY_G>嗎？"
+	text "<PLAY_G>かな？"
 
-	para "我是@"
+	para "わたし @"
 	text_ram wStringBuffer3
 	text "。"
-	line "有空聊聊天嗎？"
+	line "おしゃべり できる？"
 	done
 
 GinaGenericText:
-	text "你的寶可夢們還是"
-	line "那麼強嗎？"
+	text "きみの ポケモン"
+	line "まだ つよいの？"
 
-	para "我每天都跟"
+	para "わたしは まいにち"
 	line "@"
 	text_ram wStringBuffer4
-	text "一起"
-	cont "訓練喔。"
+	text "と"
+	cont "とっくん ちゅうよ。"
 	done

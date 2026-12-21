@@ -1,3 +1,3 @@
 UnusedPhoneText:
-	text "早安。"
+	text "おはよう。"
 	done

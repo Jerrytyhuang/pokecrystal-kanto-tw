@@ -44,30 +44,30 @@ MrFujisHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrFujisHouseSuperNerdText:
-	text "富士老人確實住這，"
-	line "但現在不在家。"
+	text "フジ老人はここですが"
+	line "いまはるすにしている。"
 
-	para "他應該在靈魂之家。"
+	para "たましいのいえにいるよ"
 	done
 
 MrFujisHouseLassText:
-	text "有些冷血的人會遺棄"
-	line "自己的寶可夢。"
+	text "ポケモンをすててしまう"
+	line "つめたいひともいます。"
 
-	para "爺爺會收留這些可憐"
-	line "的寶可夢並照顧牠。"
+	para "おじいさんはそんな"
+	line "ポケモンをせわしている"
 	done
 
 MrFujisPsyduckText:
-	text "可達鴨：咕、咕哇？"
+	text "コダック「グ、グァ？"
 	done
 
 MrFujisNidorinoText:
-	text "尼多力諾：咕嗯！"
+	text "ニドリーノ「グオッ！"
 	done
 
 MrFujisPidgeyText:
-	text "波波：嗶吉！"
+	text "ポッポ「ピピッ！"
 	done
 
 MrFujisHouse_MapEvents:

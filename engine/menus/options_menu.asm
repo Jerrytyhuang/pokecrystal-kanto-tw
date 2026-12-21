@@ -78,14 +78,14 @@ _Option:
 StringOptions:
 ; Kanto TW: 12x12 glyphs are two rows tall, so each label and its value
 ; share one line (label at col 2, value at col 11), two rows apart
-	db "文字速度：<LF><LF>"
-	db "戰鬥動畫：<LF><LF>"
-	db "對戰方式：<LF><LF>"
-	db "聲音    ：<LF><LF>"
-	db "列印    ：<LF><LF>"
-	db "選單說明：<LF><LF>"
-	db "視窗    ：種類<LF><LF>"
-	db "取消@"
+	db "文字の速さ：<LF><LF>"
+	db "戦闘アニメ：<LF><LF>"
+	db "試合ルール：<LF><LF>"
+	db "サウンド：<LF><LF>"
+	db "プリント：<LF><LF>"
+	db "メニュー説明：<LF><LF>"
+	db "ウインドウ：タイプ<LF><LF>"
+	db "やめる@"
 
 GetOptionPointer:
 	jumptable .Pointers, wJumptableIndex
@@ -159,9 +159,9 @@ Options_TextSpeed:
 	dw .Mid
 	dw .Slow
 
-.Fast: db "快  @"
-.Mid:  db "中  @"
-.Slow: db "慢  @"
+.Fast: db "速い@"
+.Mid:  db "普通@"
+.Slow: db "遅い@"
 
 GetTextSpeed:
 ; converts TEXT_DELAY_* value in a to OPT_TEXT_SPEED_* value in c,
@@ -223,8 +223,8 @@ Options_BattleScene:
 	and a
 	ret
 
-.On:  db "開 @"
-.Off: db "關 @"
+.On:  db "見る@"
+.Off: db "見ない@"
 
 Options_BattleStyle:
 	ld hl, wOptions
@@ -261,8 +261,8 @@ Options_BattleStyle:
 	and a
 	ret
 
-.Shift: db "替換  @"
-.Set:   db "固定  @"
+.Shift: db "いれかえ@"
+.Set:   db "かちぬき@"
 
 Options_Sound:
 	ld hl, wOptions
@@ -306,8 +306,8 @@ Options_Sound:
 	and a
 	ret
 
-.Mono:   db "單聲道@"
-.Stereo: db "立體聲@"
+.Mono:   db "モノラル@"
+.Stereo: db "ステレオ@"
 
 	const_def
 	const OPT_PRINT_LIGHTEST ; 0
@@ -368,11 +368,11 @@ Options_Print:
 	dw .Darker
 	dw .Darkest
 
-.Lightest: db "最淺    @"
-.Lighter:  db "較淺    @"
-.Normal:   db "普通    @"
-.Darker:   db "較深    @"
-.Darkest:  db "最深    @"
+.Lightest: db "いちばんうすい@"
+.Lighter:  db "うすい@"
+.Normal:   db "ふつう@"
+.Darker:   db "こい@"
+.Darkest:  db "いちばんこい@"
 
 GetPrinterSetting:
 ; converts GBPRINTER_* value in a to OPT_PRINT_* value in c,
@@ -446,8 +446,8 @@ Options_MenuAccount:
 	and a
 	ret
 
-.Off: db "關 @"
-.On:  db "開 @"
+.Off: db "なし@"
+.On:  db "あり@"
 
 Options_Frame:
 	ld hl, wTextboxFrame

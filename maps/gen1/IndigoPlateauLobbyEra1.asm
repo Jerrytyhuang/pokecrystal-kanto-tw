@@ -83,40 +83,40 @@ IndigoLobbyG1StepDownMovement:
 	step_end
 
 IndigoLobbyG1JohtoE4PromptText:
-	text "你已經集齊了"
-	line "16枚徽章！"
-	para "現在鎮守聯盟的是"
-	line "城都四天王！"
-	para "要挑戰城都"
-	line "四天王嗎？"
+	text "バッジを 16こ"
+	line "あつめたんだな！"
+	para "いまの リーグは"
+	line "ジョウトの 四天王だ！"
+	para "ジョウトの 四天王に"
+	line "ちょうせん するかい？"
 	done
 
 IndigoLobbyG1JohtoE4DeclineText:
-	text "等你準備好"
-	line "再來挑戰吧！"
+	text "じゅんびが できたら"
+	line "また きてくれよな！"
 	done
 
 IndigoLobbyG1GymGuideScriptText:
-	text "喲！未來的冠軍！"
-	para "在寶可夢聯盟，"
-	line "你得連續挑戰"
-	cont "四天王。"
-	para "要是輸了，"
-	line "就得從頭"
-	cont "再來一次！"
-	para "就是這裡了！"
-	line "加油吧！"
+	text "よお！ みらいの王者！"
+	para "ポケモンリーグでは"
+	line "四天王と れんぞくで"
+	cont "たたかうことに なる。"
+	para "まけたら"
+	line "さいしょから"
+	cont "やりなおしだ！"
+	para "ここが ぶたいだ！"
+	line "がんばれよ！"
 	done
 
 IndigoLobbyG1CooltrainerFScriptText:
-	text "從這裡開始，"
-	line "你要一個一個"
-	cont "挑戰四天王！"
-	para "只要贏了，"
-	line "通往下一位"
-	cont "訓練家的門"
-	cont "就會打開！"
-	para "祝你好運！"
+	text "ここから さきは"
+	line "ひとりずつ 四天王に"
+	cont "ちょうせんするんだ！"
+	para "かてば つぎの"
+	line "トレーナーへの"
+	cont "とびらが ひらく！"
+	cont "きを ひきしめろ！"
+	para "こううんを いのる！"
 	done
 IndigoPlateauLobbyEra1_MapEvents:
 	db 0, 0 ; filler

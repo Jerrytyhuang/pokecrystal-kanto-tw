@@ -126,128 +126,128 @@ PewterGymG1GuideScript:
 	end
 
 PewterGymG1BrockIntroText:
-	text "我是小剛！"
-	line "尼比道館的館主！"
-	para "我相信堅硬的"
-	line "防禦和毅力！"
-	para "所以我的寶可夢"
-	line "全都是岩石屬性！"
-	para "你還是要挑戰我？"
-	line "好吧！讓我看看"
-	cont "你的實力！"
+	text "オレは タケシ！"
+	line "ニビジムの リーダー！"
+	para "かたい まもりと"
+	line "根性を 信じてる！"
+	para "だから オレの ポケモン"
+	line "みんな いわタイプだ！"
+	para "それでも 挑むのか？"
+	line "いいぜ！ きみの"
+	cont "実力を 見せてみろ！"
 	done
 
 PewterGymG1BrockWinText:
-	text "我太小看你了。"
+	text "みくびっていたよ。"
 	done
 
 PewterGymG1ReceivedBadgeText:
-	text "這是你勝利的"
-	line "證明，灰色徽章！"
-	para "<PLAYER>得到了"
-	line "灰色徽章！"
+	text "しょうりの あかし"
+	line "グレーバッジだ！"
+	para "<PLAYER>は"
+	line "グレーバッジを 入手！"
 	done
 
 PewterGymG1BadgeInfoText:
-	text "那是寶可夢聯盟"
-	line "的正式徽章！"
-	para "擁有它的訓練家，"
-	line "寶可夢會變得"
-	cont "更強！"
+	text "それは ポケモンリーグ"
+	line "こうしきの バッジだ！"
+	para "持つ トレーナーの"
+	line "ポケモンは"
+	cont "つよく なるんだ！"
 	done
 
 PewterGymG1TakeThisText:
-	text "等等！"
-	line "這個也拿去吧！"
+	text "まってくれ！"
+	line "これも もっていけ！"
 	done
 
 PewterGymG1TMExplanationText:
-	text "招式學習器裡"
-	line "記錄著招式，"
-	cont "可以教給寶可夢！"
-	para "學習器３４是"
-	line "虛張聲勢！"
-	para "能讓對手混亂，"
-	line "但也會提升對手"
-	cont "的攻擊喔！"
+	text "わざマシンの なかに"
+	line "わざが はいっていて"
+	cont "ポケモンに 覚えさせる"
+	para "わざマシン34は"
+	line "いばる だ！"
+	para "相手を 混乱させる"
+	line "かわりに こうげきが"
+	cont "あがってしまうぞ！"
 	done
 
 PewterGymG1NoRoomText:
-	text "你的包包"
-	line "放不下了！"
+	text "にもつが いっぱいで"
+	line "もてないぞ！"
 	done
 
 PewterGymG1BrockAdviceText:
-	text "世上有各式各樣"
-	line "的訓練家！"
-	para "有人為了對戰，"
-	line "有人當寵物養。"
-	para "我的目標是成為"
-	line "寶可夢培育家。"
-	para "認真修行的話，"
-	line "就去華藍市的"
-	cont "道館試試身手！"
+	text "せかいには いろんな"
+	line "トレーナーが いる！"
+	para "しょうぶが すきなひと"
+	line "ペットに するひと。"
+	para "オレは ポケモン"
+	line "ブリーダーを 目指す。"
+	para "ほん気で きたえるなら"
+	line "ハナダシティの ジムで"
+	cont "うでだめしを しろよ！"
 	done
 
 PewterGymG1RematchAskText:
-	text "喔，是你啊！"
-	para "我的寶可夢也"
-	line "變強了。"
-	para "要再比一場嗎？"
+	text "おお きみか！"
+	para "オレの ポケモンも"
+	line "つよく なったぜ。"
+	para "もういちど やるか？"
 	done
 
 PewterGymG1RematchAcceptText:
-	text "好！這次可"
-	line "不會輸了！"
+	text "よし！ こんどは"
+	line "まけないぜ！"
 	done
 
 PewterGymG1RematchWinText:
-	text "你還是那麼強！"
+	text "やっぱり つよいな！"
 	done
 
 PewterGymG1RematchAfterText:
-	text "好對戰！"
-	line "隨時再來挑戰！"
+	text "いい しょうぶだった！"
+	line "いつでも また こいよ！"
 	done
 
 PewterGymG1CamperSeenText:
-	text "站住，小鬼！"
-	para "你要挑戰小剛"
-	line "還早了好幾光年！"
+	text "まてよ こぞう！"
+	para "タケシに 挑むには"
+	line "何光年も 早いぜ！"
 	done
 
 PewterGymG1CamperBeatenText:
-	text "可惡！"
-	para "光年不是時間，"
-	line "是距離啦！"
+	text "ちくしょう！"
+	para "こうねんは じかんじゃ"
+	line "なくって きょりだぞ！"
 	done
 
 PewterGymG1CamperAfterText:
-	text "你很強，但還是"
-	line "比不上小剛！"
+	text "つよいけど タケシには"
+	line "かなわないぜ！"
 	done
 
 PewterGymG1GuideText:
-	text "嗨！我看得出你"
-	line "有成為冠軍的"
-	cont "潛力！"
-	para "我不是訓練家，"
-	line "但我能教你"
-	cont "怎麼贏！"
-	para "對戰時第一隻"
-	line "上場的，是隊伍"
-	cont "最上面的寶可夢！"
-	para "調整寶可夢的"
-	line "順序，對戰會"
-	cont "輕鬆很多！"
-	para "電屬性招式對"
-	line "小剛的地面屬性"
-	cont "寶可夢沒用喔！"
+	text "おっ！ チャンピオンに"
+	line "なれる そしつが"
+	cont "あると みたぞ！"
+	para "オレは トレーナーじゃ"
+	line "ないけど かちかたを"
+	cont "おしえて やろう！"
+	para "さいしょに でるのは"
+	line "てもちの いちばん"
+	cont "うえの ポケモンだ！"
+	para "じゅんばんを かえれば"
+	line "しょうぶが ぐっと"
+	cont "らくに なるぞ！"
+	para "でんきわざは タケシの"
+	line "じめんタイプには"
+	cont "きかないぞ！"
 	done
 
 PewterGymG1GuideWonText:
-	text "果然沒錯！"
-	line "你是冠軍的料！"
+	text "やっぱり そうだ！"
+	line "君は チャンピオンだ！"
 	done
 
 PewterGymGen1_MapEvents:

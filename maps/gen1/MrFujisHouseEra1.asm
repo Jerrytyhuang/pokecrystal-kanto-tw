@@ -71,64 +71,64 @@ MrFujisHouseG1Pokedex:
 	jumptext MrFujisHouseG1PokedexText
 
 MrFujisHouseG1FujiQuestText:
-	text "富士老人："
+	text "フジ老人:"
 	line "<PLAYER>。"
-	para "如果對寶可夢"
-	line "沒有愛，"
-	cont "你的圖鑑之旅"
-	cont "可能會失敗。"
-	para "我想這個"
-	line "能幫上你的忙。"
+	para "ポケモンへの愛が"
+	line "なければ"
+	cont "図鑑を完成させるのも"
+	cont "難しいじゃろう。"
+	para "これがきっと"
+	line "役に立つはずじゃ。"
 	done
 
 MrFujisHouseG1FluteText:
-	text "聽到寶可夢之笛，"
-	line "睡著的寶可夢"
-	cont "就會醒過來。"
-	para "對所有睡著的"
-	line "寶可夢都有效。"
+	text "ポケモンのふえを"
+	line "聞けば眠った"
+	cont "ポケモンが目を覚ます"
+	para "眠っているポケモン"
+	line "すべてに効くぞ。"
 	done
 
 MrFujisHouseG1NoRoomText:
-	text "你得先"
-	line "空出位置來！"
+	text "持ち物が"
+	line "いっぱいじゃな！"
 	done
 
 MrFujisHouseG1HelpedText:
-	text "富士老人："
-	line "我的笛子"
-	cont "幫上你的忙了嗎？"
+	text "フジ老人:"
+	line "わしのふえは"
+	cont "役に立っとるかな？"
 	done
 
 MrFujisHouseG1PsyduckText:
-	text "可達鴨：嘎帕！"
+	text "コダック:グァパ！"
 	done
 
 MrFujisHouseG1NidorinoText:
-	text "尼多力諾：嘎喔！"
+	text "ニドリーノ:ガオー！"
 	done
 
 MrFujisHouseG1SuperNerdScriptText:
-	text "好奇怪，"
-	line "富士老人不在家。"
-	cont "他去哪裡了呢？"
+	text "おかしいわね"
+	line "フジさん留守みたい。"
+	cont "どこへ行ったのかしら"
 	done
 
 MrFujisHouseG1LittleGirlScriptText:
-	text "這裡真的是"
-	line "富士老人的家。"
-	para "他人真的很好！"
-	para "他會照顧被拋棄的"
-	line "和失去父母的寶可夢"
+	text "ここは本当に"
+	line "フジ老人の家よ。"
+	para "とても優しい方なの！"
+	para "捨てられたり親のない"
+	line "ポケモンのお世話よ。"
 	cont "！"
 	done
 
 MrFujisHouseG1PokedexText:
-	text "寶可夢月刊"
-	line "大獎抽獎！"
-	para "報名表在……"
-	para "不見了！"
-	line "被人剪掉了！"
+	text "月刊ポケモン"
+	line "大プレゼント抽選！"
+	para "応募用紙は……"
+	para "ない！"
+	line "切り取られている！"
 	done
 MrFujisHouseEra1_MapEvents:
 	db 0, 0 ; filler

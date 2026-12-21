@@ -1,10 +1,10 @@
-	db "雙殼貝@" ; species name
+	db "にまいがい@" ; species name
 	dw 3, 40 ; height (dm), weight (hg)
 
-	db   "用外殼夾住對手的"
-	next "同時也會讓自己"
-	next "暴露出脆弱的部位，"
+	db   "殻で相手を挟むと"
+	next "自分の弱点もさらす"
+	next "ことになるので、"
 
-	page "因此這招只會在"
-	next "走投無路的最後關頭"
-	next "才會不得已使用。@"
+	page "もう逃げ道のない"
+	next "最後の手段として"
+	next "しか使わない。@"

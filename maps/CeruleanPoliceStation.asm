@@ -23,20 +23,20 @@ CeruleanDiglett:
 	end
 
 CeruleanPoliceStationFishingGuruText:
-	text "聽說附近有可疑人物"
-	line "在鬼鬼祟祟地晃。"
+	text "最近この辺りで"
+	line "怪しい奴がウロウロ。"
 
-	para "如果他是小偷，"
-	line "我絕對不會放過他！"
+	para "もし泥棒なら"
+	line "絶対に許さないぞ！"
 	done
 
 CeruleanPoliceStationPokefanFText:
-	text "我們以前也曾經"
-	line "被強盜搶劫過。"
+	text "昔ここも強盗に"
+	line "入られたことがあって"
 	done
 
 CeruleanDiglettText:
-	text "地鼠：地鼠地鼠。"
+	text "ディグダ：グダグダ。"
 	done
 
 CeruleanPoliceStation_MapEvents:

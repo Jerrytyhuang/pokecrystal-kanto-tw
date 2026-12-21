@@ -88,40 +88,40 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "哎呀，"
-	line "你在做圖鑑嗎？"
-	para "寶可夢不出現"
-	line "的話一定很辛苦。"
-	cont "試試這個招式"
-	cont "學習器吧。"
+	text "あら、図鑑を"
+	line "作っているの？"
+	para "ポケモンが出ないと"
+	line "大変よね。"
+	cont "このわざマシンを"
+	cont "使ってみて。"
 	done
 
 Route34IlexForestGateTeacher_GotSweetScent:
-	text "那是甜甜香氣。"
-	para "在會出現寶可夢的"
-	line "地方使用，"
-	para "寶可夢就會"
-	line "被吸引過來。"
+	text "あまいかおりよ。"
+	para "ポケモンが出る"
+	line "場所で使うと"
+	para "ポケモンが"
+	line "寄ってくるわ。"
 	done
 
 Route34IlexForestGateTeacher_ForestIsRestless:
-	text "櫟樹林裡好像"
-	line "怪怪的……"
-	para "你現在最好"
-	line "別靠近那裡。"
+	text "ウバメの森が"
+	line "なんだか変なの…"
+	para "今は近づかない"
+	line "ほうがいいわよ。"
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "巴大蝶：咻呼！"
+	text "バタフリー：フゥッ！"
 	done
 
 Route34IlexForestGateLassText:
-	text "你看過供奉"
-	line "守護神的祠堂了嗎？"
-	para "祂穿越時空，"
-	line "守護著這座森林。"
-	para "我想祂一定是"
-	line "草屬性的寶可夢。"
+	text "守り神を祀る祠は"
+	line "もう見たかしら？"
+	para "じくうを超えて"
+	line "森を守ってるの。"
+	para "きっと草タイプの"
+	line "ポケモンよ。"
 	done
 
 

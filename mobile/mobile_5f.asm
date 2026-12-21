@@ -186,7 +186,7 @@ CheckStringForErrors:
 	jr z, .NextChar
 	cp '@'
 	jr z, .Done
-	cp 'ガ'
+	cp $05
 	jr c, .Fail
 	cp '<PLAY_G>'
 	jr c, .NextChar
@@ -233,7 +233,7 @@ CheckStringForErrors_IgnoreTerminator:
 	cp '@'
 	jr z, .next
 
-	cp 'ガ'
+	cp $05
 	jr c, .end
 	cp '<PLAY_G>'
 	jr c, .next
@@ -330,7 +330,7 @@ Mobile_CopyDefaultOTName:
 	ret
 
 Mobile5F_PlayersName:
-	dname "クりス", NAME_LENGTH_JAPANESE - 1
+	dname "クリ", NAME_LENGTH_JAPANESE - 1
 
 Mobile_CopyDefaultNickname:
 	ld hl, .DefaultNickname
@@ -4834,283 +4834,120 @@ MobileErrorCodes_33: db 19
 	dw -1, MobileErrorCode_ServerErrorText
 
 MobileErrorCode_10_000_Text:
-; The Mobile Adapter is not properly plugged in.
-; Ensure you have taken a good look at and properly followed the instructions.
-	db   "モバイルアダプタが　ただしく"
-	next "さしこまれていません"
-	next "とりあつかいせつめいしょを"
-	next "ごらんのうえ　しっかりと"
-	next "さしこんで　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_11_000_Text:
+	db "通信エラー@"
 MobileErrorCode_13_000_Text:
-; Could not connect because either the phone cannot make the call, or the telephone line is busy.
-; Please wait for a while and call again.
-	db   "でんわが　うまく　かけられないか"
-	next "でんわかいせんが　こんでいるので"
-	next "つうしん　できません"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_12_000_Text:
-; As the telephone line is busy, the phone was not able to gather enough information (?)
-; Please wait for a while and call again.
-	db   "でんわかいせんが　こんでいるため"
-	next "でんわが　かけられません"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_15_000_Text:
+	db "通信エラー@"
 MobileErrorCode_15_001_Text:
+	db "通信エラー@"
 MobileErrorCode_15_002_Text:
+	db "通信エラー@"
 MobileErrorCode_15_003_Text:
-; There is an error with the Mobile Adapter.
-; Please wait for a little while before calling again.
-; If the problem persists, please contact the Mobile Support Center.
-	db   "モバイルアダプタの　エラーです"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	next "なおらない　ときは"
-	next "モバイルサポートセンターへ"
-	next "おといあわせください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_CommuncationErrorText:
-; Communication error.
-; Please wait a moment, and then try again.
-; If the issue persists, please contact the Mobile Support Center.
-	db   "つうしんエラーです"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	next "なおらない　ときは"
-	next "モバイルサポートセンターへ"
-	next "おといあわせください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_22_000_Text:
-; There is a mistake either with the login password, or the login ID.
-; Please confirm the password, wait for a while, and try again.
-	db   "ログインパスワードか"
-	next "ログイン　アイディーに"
-	next "まちがいがあります"
-	next "パスワードを　かくにんして"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_23_000_Text:
-; The call was ended.
-; Please see the instruction manual, wait a moment, and try again.
-	db   "でんわが　きれました"
-	next "とりあつかいせつめいしょを"
-	next "ごらんのうえ"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_ServerErrorText:
-; There was a communication error with the mobile center.
-; Please wait a moment and then try again.
-	db   "モバイルセンターの"
-	next "つうしんエラーです"
-	next "しばらくまって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_14_000_Text:
+	db "通信エラー@"
 MobileErrorCode_25_000_Text:
-; The Mobile Adapter's details have expired and the information is not correct.
-; Please use the Mobile Trainer to repeat the initial registration (process).
-	db   "モバイルアダプタに"
-	next "とうろくされた　じょうほうが"
-	next "ただしく　ありません"
-	next "モバイルトレーナーで"
-	next "しょきとうろくを　してください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_32_503_Text:
-; Could not connect because the Mobile Center is busy.
-; Please wait a moment and try again.
-; For details, please see the instruction manual.
-	db   "モバイルセンターが"
-	next "こんでいて　つながりません"
-	next "しばらくまって"
-	next "かけなおして　ください"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_30_450_Text:
+	db "通信エラー@"
 MobileErrorCode_30_550_Text:
+	db "通信エラー@"
 MobileErrorCode_30_551_Text:
+	db "通信エラー@"
 MobileErrorCode_30_553_Text:
-; There is a mistake with the email address of the addressee.
-; Please replace with a / the correct email address.
-	db   "あてさき　メールアドレスに"
-	next "まちがいがあります"
-	next "ただしい　メールアドレスを"
-	next "いれなおしてください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_31_002_Text:
-; There is a mistake with the email address.
-; Please see the instruction manual, and use the Mobile Trainer to repeat the initial registration (process).
-	db   "メールアドレスに"
-	next "まちがいが　あります"
-	next "とりあつかいせつめいしょを"
-	next "ごらんのうえ"
-	next "モバイルトレーナーで"
-	next "しょきとうろくを　してください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_31_003_Text:
+	db "通信エラー@"
 MobileErrorCode_33_201_Text:
-; There is either an error with the login password, or an error with the Mobile Center.
-; Please confirm the password, wait a moment, and then try again.
-	db   "ログインパスワードに"
-	next "まちがいが　あるか"
-	next "モバイルセンターの　エラーです"
-	next "パスワードを　かくにんして"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_32_403_Text:
+	db "通信エラー@"
 MobileErrorCode_32_404_Text:
-; Cannot read data.
-; Please wait a moment, and then try again.
-; If the issue persists, please contact the Mobile Support Center.
-	db   "データの　よみこみが　できません"
-	next "しばらくまって"
-	next "かけなおして　ください"
-	next "なおらない　ときは"
-	next "モバイルサポートセンターへ"
-	next "おといあわせください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_26_000_Text:
+	db "通信エラー@"
 MobileErrorCode_32_408_Text:
-; Out of time.
-; The call was ended.
-; Please try again.
-; For details, please see the instruction manual.
-	db   "じかんぎれです"
-	next "でんわが　きれました"
-	next "でんわを　かけなおしてください"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_33_101_Text:
-; The service cannot be used if payments for usage fees are late.
-; For details, please see the instruction manual.
-	db   "ごりよう　りょうきんの　"
-	next "おしはらいが　おくれたばあいには"
-	next "ごりようが　できなくなります"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_33_102_Text:
+	db "通信エラー@"
 MobileErrorCode_33_299_Text:
-; Your access to this service has been restricted. Service cannot be used.
-; For details, please see the instruction manual.
-	db   "おきゃくさまの　ごつごうにより"
-	next "ごりようできません"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_ServerConnectionFailedText:
-; The telephone line is busy. Due to this error, the Mobile Center cannot communicate.
-; Please wait for a little while and call again.
-	db   "でんわかいせんが　こんでいるか"
-	next "モバイルセンターの　エラーで"
-	next "つうしんが　できません"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_33_103_Text:
-; Service cannot be used this month because usage fees have exceeded conditions.
-; For details, please see the instruction manual.
-	db   "ごりよう　りょうきんが"
-	next "じょうげんを　こえているため"
-	next "こんげつは　ごりようできません"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_33_106_Text:
-; Cannot communicate because the Mobile Center is currently undergoing maintenance.
-; Please wait a moment, then try again.
-	db   "げんざい　モバイルセンターの"
-	next "てんけんを　しているので"
-	next "つうしんが　できません"
-	next "しばらく　まって"
-	next "かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_33_104_Text:
+	db "通信エラー@"
 MobileErrorCode_33_105_Text:
+	db "通信エラー@"
 MobileErrorCode_33_203_Text:
+	db "通信エラー@"
 MobileErrorCode_33_206_Text:
+	db "通信エラー@"
 MobileErrorCode_101_004_Text:
-; Cannot read data.
-; For details, please see the instruction manual.
-	db   "データの　よみこみが　できません"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_101_006_Text:
-; Call ended because more than 3 minutes elapsed with no input.
-	db   "３ぷん　いじょう　なにも"
-	next "にゅうりょく　しなかったので"
-	next "でんわが　きれました"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_101_001_Text:
+	db "通信エラー@"
 MobileErrorCode_101_002_Text:
-; Could not connect properly.
-; Please try again from the beginning (of the process).
-	db   "つうしんが　うまく"
-	next "できませんでした"
-	next "もういちど　はじめから"
-	next "やりなおしてください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_101_003_Text:
+	db "通信エラー@"
 MobileErrorCode_101_008_Text:
+	db "通信エラー@"
 MobileErrorCode_101_009_Text:
-; Cannot read data.
-; Please wait a moment, then try again.
-; If the issue persists, please contact the Mobile Support Center.
-	db   "データの　よみこみが　できません"
-	next "しばらくまって"
-	next "かけなおして　ください"
-	next "なおらない　ときは"
-	next "モバイルサポートセンターへ"
-	next "おといあわせください"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_101_007_Text:
-; Call ended due to long waiting time.
-	db   "まちじかんが　ながいので"
-	next "でんわが　きれました"
-	db   "@"
+	db "通信エラー@"
 
 MobileErrorCode_101_005_Text:
-; (Your adapter's) type differs from the other user’s Mobile Adapter.
-; For details, please see the instruction manual.
-	db   "あいての　モバイルアダプタと"
-	next "タイプが　ちがいます"
-	next "くわしくは　とりあつかい"
-	next "せつめいしょを　ごらんください"
-	db   "@"
+	db "通信エラー@"
 
 String_17fe9a: ; unreferenced
 ; Cannot send your save data because Pokémon News is being updated.
@@ -5123,14 +4960,7 @@ String_17fe9a: ; unreferenced
 	db   "@"
 
 MobileErrorCode_101_000_Text:
-; Either bad communication status, or the other user called was the incorrect user.
-; Please confirm and try again.
-	db   "つうしんの　じょうきょうが"
-	next "よくないか　かけるあいてが"
-	next "まちがっています"
-	next "もういちど　かくにんをして"
-	next "でんわを　かけなおして　ください"
-	db   "@"
+	db "通信エラー@"
 
 Function17ff23:
 	ldh a, [hJoyPressed]

@@ -16,16 +16,16 @@ VermilionPokecenterG1SailorScript:
 	jumptextfaceplayer VermilionPokecenterG1SailorScriptText
 
 VermilionPokecenterG1FishingGuruScriptText:
-	text "就算等級相同，寶可"
-	line "夢的能力也可能差很"
-	cont "多。"
-	para "由訓練家培育的寶可"
-	line "夢，比野生的更強。"
+	text "おなじレベルでも"
+	line "ポケモンののうりょくは"
+	cont "ちがってくるぞ。"
+	para "トレーナーがそだてた"
+	line "ポケモンは野生より強い"
 	done
 
 VermilionPokecenterG1SailorScriptText:
-	text "我的寶可夢中毒了！"
-	para "走著走著就倒下了！"
+	text "どくになっちゃった！"
+	para "あるいてたらたおれた！"
 	done
 VermilionPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

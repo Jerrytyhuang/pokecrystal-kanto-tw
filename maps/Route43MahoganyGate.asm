@@ -23,14 +23,14 @@ Route43MahoganyGateOfficer:
 	end
 
 Route43MahoganyGateOfficerText:
-	text "最近經過這裡的人"
-	line "全都是要前往"
-	cont "憤怒之湖的。"
+	text "最近ここを通る人は"
+	line "みんな怒りの湖へ"
+	cont "向かう人ばかりだよ。"
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:
-	text "最近已經沒什麼人"
-	line "去憤怒之湖了。"
+	text "最近怒りの湖へ行く人"
+	line "も減ってきたなあ。"
 	done
 
 Route43MahoganyGate_MapEvents:

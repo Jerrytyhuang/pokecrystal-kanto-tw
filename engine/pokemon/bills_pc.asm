@@ -234,10 +234,10 @@ BillsPCDepositMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "存放@"
-	db "能力@"
-	db "放生@"
-	db "取消@"
+	db "あずける@"
+	db "強さ@"
+	db "にがす@"
+	db "やめる@"
 
 BillsPCClearThreeBoxes: ; unreferenced
 	hlcoord 0, 0
@@ -487,10 +487,10 @@ BillsPC_Withdraw:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "領取@"
-	db "能力@"
-	db "放生@"
-	db "取消@"
+	db "ひきだす@"
+	db "強さ@"
+	db "にがす@"
+	db "やめる@"
 
 _MovePKMNWithoutMail:
 	ld hl, wOptions
@@ -697,9 +697,9 @@ _MovePKMNWithoutMail:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "移動@"
-	db "能力@"
-	db "取消@"
+	db "いどう@"
+	db "強さ@"
+	db "やめる@"
 
 .PrepInsertCursor:
 	xor a
@@ -1013,7 +1013,7 @@ BillsPC_BoxName:
 	ret
 
 .PartyPKMN:
-	db "同行寶可夢@"
+	db "手持ちポケモン@"
 
 PCMonInfo:
 ; Display a monster's pic and
@@ -1260,7 +1260,7 @@ endr
 	ret
 
 .CancelString:
-	db "取消@"
+	db "やめる@"
 
 .PlaceNickname:
 	ld a, [de]
@@ -1976,7 +1976,7 @@ MovePKMNWithoutMail_InsertMon:
 	ret
 
 .Saving_LeaveOn:
-	db "紀錄中…請勿關機！@"
+	db "レポート中…電源を切るな！@"
 
 .Jumptable:
 	dw .BoxToBox
@@ -2210,22 +2210,22 @@ BillsPC_InitGFX:
 PCSelectLZ: INCBIN "gfx/pc/pc.2bpp.lz"
 PCMailGFX:  INCBIN "gfx/pc/pc_mail.2bpp"
 
-PCString_ChooseaPKMN: db "請選擇寶可夢。@"
-PCString_WhatsUp: db "要做什麼？@"
-PCString_ReleasePKMN: db "要放生嗎？@"
-PCString_MoveToWhere: db "要移到哪裡？@"
-PCString_ItsYourLastPKMN: db "這是最後一隻了！@"
-PCString_TheresNoRoom: db "沒有空位了！@"
-PCString_NoMoreUsablePKMN: db "沒有能戰鬥的了！@"
-PCString_RemoveMail: db "請先拿下郵件。@"
-PCString_ReleasedPKMN: db "放生了寶可夢。@"
-PCString_Bye: db "再見了，@"
-PCString_Stored: db "存放了@"
-PCString_Got: db "領取了@"
-PCString_Non: db "沒有。@" ; unreferenced
-PCString_BoxFull: db "盒子滿了。@"
-PCString_PartyFull: db "隊伍滿了！@"
-PCString_NoReleasingEGGS: db "不能放生蛋！@"
+PCString_ChooseaPKMN: db "ポケモンを選んで。@"
+PCString_WhatsUp: db "どうする？@"
+PCString_ReleasePKMN: db "にがしますか？@"
+PCString_MoveToWhere: db "どこに移す？@"
+PCString_ItsYourLastPKMN: db "最後の１匹だよ！@"
+PCString_TheresNoRoom: db "空きがないよ！@"
+PCString_NoMoreUsablePKMN: db "戦えるのがいない！@"
+PCString_RemoveMail: db "メールをはずしてね。@"
+PCString_ReleasedPKMN: db "ポケモンをにがした。@"
+PCString_Bye: db "バイバイ、@"
+PCString_Stored: db "あずけた@"
+PCString_Got: db "ひきだした@"
+PCString_Non: db "なし。@" ; unreferenced
+PCString_BoxFull: db "ボックス満タン。@"
+PCString_PartyFull: db "手持ち満タン！@"
+PCString_NoReleasingEGGS: db "タマゴはにがせない！@"
 
 _ChangeBox:
 	call LoadStandardMenuHeader
@@ -2322,7 +2322,7 @@ BillsPC_PrintBoxCountAndCapacity:
 	ret
 
 .Pokemon:
-	db "寶可夢@"
+	db "ポケモン@"
 
 .OutOf20:
 	db "/{d:MONS_PER_BOX}@" ; "/20@"
@@ -2391,7 +2391,7 @@ BillsPC_PrintBoxName:
 	ret
 
 .Current:
-	db "目前@"
+	db "現在@"
 
 BillsPC_ChangeBoxSubmenu:
 	ld hl, .MenuHeader
@@ -2471,24 +2471,24 @@ BillsPC_ChangeBoxSubmenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "更換@"
-	db "命名@"
-	db "列印@"
-	db "退出@"
+	db "きりかえ@"
+	db "なまえ@"
+	db "プリント@"
+	db "やめる@"
 
 BillsPC_PlaceChooseABoxString:
 	ld de, .ChooseABox
 	jr BillsPC_PlaceChangeBoxString
 
 .ChooseABox:
-	db "請選擇盒子。@"
+	db "ボックスを選んで。@"
 
 BillsPC_PlaceWhatsUpString:
 	ld de, .WhatsUp
 	jr BillsPC_PlaceChangeBoxString
 
 .WhatsUp:
-	db "要做什麼？@"
+	db "どうする？@"
 
 BillsPC_PlaceEmptyBoxString_SFX:
 	ld de, .NoMonString
@@ -2501,7 +2501,7 @@ BillsPC_PlaceEmptyBoxString_SFX:
 	ret
 
 .NoMonString:
-	db "沒有寶可夢。@"
+	db "ポケモンがいない。@"
 
 BillsPC_PlaceChangeBoxString:
 	push de

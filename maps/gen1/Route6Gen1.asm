@@ -43,98 +43,98 @@ Route6G1UndergroundSign:
 	jumptext Route6G1UndergroundSignText
 
 TrainerRoute6G1CamperASeenText:
-	text "我是為了愛才這麼做"
-	line "的！"
-	cont "別管我！"
+	text "あいの ために"
+	line "やってる んだ！"
+	cont "ほっといて くれ！"
 	done
 
 TrainerRoute6G1CamperABeatenText:
-	text "不，"
-	line "怎麼會這樣……"
+	text "そんな"
+	line "ばかな…"
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "我的愛人會嫌棄我的"
+	text "こいびとに きらわれる…"
 	line "。"
 	done
 
 TrainerRoute6G1PicnickerASeenText:
-	text "我在為了愛人特訓！"
-	line "別來打擾我！"
+	text "愛の特訓中だ！"
+	line "じゃま するなよ！"
 	done
 
 TrainerRoute6G1PicnickerABeatenText:
-	text "我的"
-	line "課本上可沒寫這個……"
+	text "こんなこと"
+	line "きょうかしょに ないぞ…"
 	done
 
 TrainerRoute6G1PicnickerAAfterText:
-	text "我懂了，寶可夢可不"
-	line "是"
-	cont "靠計算數字就行的。"
+	text "わかった ポケモンは"
+	line "けいさんだけ じゃ"
+	cont "だめ なんだな。"
 	done
 
 TrainerRoute6G1BugCatcherASeenText:
-	text "這裡的蟲子不多呢。"
+	text "ここは虫が少ないな。"
 	done
 
 TrainerRoute6G1BugCatcherABeatenText:
-	text "不！"
-	line "你在開玩笑吧！"
+	text "うそだ！"
+	line "じょうだん だろ！"
 	done
 
 TrainerRoute6G1BugCatcherAAfterText:
-	text "我喜歡蟲子，所以要"
-	line "回常青森林去了。"
+	text "むしが すきだから"
+	line "トキワの森へ帰ろう。"
 	done
 
 TrainerRoute6G1CamperBSeenText:
-	text "咦？你想跟我說話？"
+	text "え？はなしかけたの？"
 	done
 
 TrainerRoute6G1CamperBBeatenText:
-	text "又不是"
-	line "我先動手的！"
+	text "オレから"
+	line "しかけて ないぜ！"
 	done
 
 TrainerRoute6G1CamperBAfterText:
-	text "為了安全，我應該多"
-	line "帶幾隻寶可夢。"
+	text "あんぜんのため もっと"
+	line "ポケモンを持っておこう"
 	done
 
 TrainerRoute6G1PicnickerBSeenText:
-	text "我？好吧，"
-	line "那就來玩玩！"
+	text "オレか？よし"
+	line "あそんで やるよ！"
 	done
 
 TrainerRoute6G1PicnickerBBeatenText:
-	text "就是"
-	line "行不通啊！"
+	text "やっぱり"
+	line "うまく いかないや！"
 	done
 
 TrainerRoute6G1PicnickerBAfterText:
-	text "我也想變強！"
-	line "你的秘訣是什麼？"
+	text "俺も強くなりたい！"
+	line "ヒケツは なんだ？"
 	done
 
 TrainerRoute6G1BugCatcherBSeenText:
-	text "沒見過你耶！"
-	line "你很厲害嗎？"
+	text "みかけない かおだな！"
+	line "つよいのか？"
 	done
 
 TrainerRoute6G1BugCatcherBBeatenText:
-	text "你"
-	line "真的太強了！"
+	text "おまえ"
+	line "ほんとに つよいな！"
 	done
 
 TrainerRoute6G1BugCatcherBAfterText:
-	text "是我的寶可夢太弱？"
-	line "還是我太差勁？"
+	text "俺のポケモンが弱い？"
+	line "それとも俺がヘタか？"
 	done
 
 Route6G1UndergroundSignText:
-	text "地下通道"
-	line "華藍市－枯葉市"
+	text "ちかつうろ"
+	line "ハナダ - クチバ"
 	done
 Route6Gen1_MapEvents:
 	db 0, 0 ; filler

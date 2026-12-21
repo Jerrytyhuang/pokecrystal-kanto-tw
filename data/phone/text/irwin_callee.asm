@@ -1,56 +1,56 @@
 IrwinAnswerPhoneText:
-	text "喂？我是"
+	text "もしもし？ ぼく"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "嘿，<PLAY_G>！"
+	para "やあ <PLAY_G>！"
 	done
 
 IrwinAnswerPhoneDayText:
-	text "喂？我是"
+	text "もしもし？ ぼく"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "哇，<PLAY_G>！"
+	para "うわっ <PLAY_G>！"
 	done
 
 IrwinAnswerPhoneNiteText:
-	text "喂？我是"
+	text "もしもし？ ぼく"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "耶，<PLAY_G>！"
+	para "やった <PLAY_G>！"
 	done
 
 IrwinGreetText:
-	text "呃，你好。"
-	line "是<PLAY_G>嗎？"
+	text "あっ もしもし。"
+	line "<PLAY_G> かい？"
 
-	para "是你的好朋友"
+	para "なかよしの"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦！"
+	text "だよ！"
 	done
 
 IrwinGreetDayText:
-	text "呃，你好。"
-	line "是<PLAY_G>嗎？"
+	text "あっ もしもし。"
+	line "<PLAY_G> かい？"
 
-	para "是你的好哥們"
+	para "あいぼうの"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦！"
+	text "だよ！"
 	done
 
 IrwinGreetNiteText:
-	text "呃，你好。"
-	line "是<PLAY_G>嗎？"
+	text "あっ もしもし。"
+	line "<PLAY_G> かい？"
 
-	para "是你的好搭檔"
+	para "しんゆうの"
 	line "@"
 	text_ram wStringBuffer3
-	text "啦！"
+	text "だよ！"
 	done

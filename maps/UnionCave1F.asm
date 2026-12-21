@@ -85,95 +85,95 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "你要去檜皮鎮嗎？"
-	para "讓我的寶可夢"
-	line "看看你夠不夠格"
-	cont "和我們對戰！"
+	text "ヒワダへ行くのかい？"
+	para "勝負する資格が"
+	line "あるか俺のポケモンで"
+	cont "試してやるぜ！"
 	done
 
 HikerRussellBeatenText:
-	text "哦、哦、哦！"
+	text "お、お、おおっ！"
 	done
 
 HikerRussellAfterBattleText:
-	text "好吧！我決定了。"
-	para "在我的寶可夢"
-	line "變強之前，"
-	cont "我絕不離開這裡！"
+	text "よし！決めたぞ。"
+	para "ポケモンが強くなる"
+	line "まで俺は絶対に"
+	cont "ここを出ないぞ！"
 	done
 
 PokemaniacLarrySeenText:
-	text "我為了尋找寶可夢"
-	line "走遍了各地。"
-	para "你也在找寶可夢嗎？"
-	para "那你就是我的"
-	line "收集對手了！"
+	text "ポケモンを探して"
+	line "あちこち歩いてるの。"
+	para "きみも探してるの？"
+	para "なら収集のライバル"
+	line "ってわけだね！"
 	done
 
 PokemaniacLarryBeatenText:
-	text "唔……"
-	line "我可憐的寶可夢……"
+	text "ううっ……"
+	line "かわいいポケモンが…"
 	done
 
 PokemaniacLarryAfterBattleText:
-	text "每到星期五，"
-	line "就能聽到洞窟深處"
-	cont "傳來寶可夢的吼聲。"
+	text "毎週金曜日になると"
+	line "洞窟の奥から鳴き声が"
+	cont "聞こえるんだって。"
 	done
 
 HikerDanielSeenText:
-	text "哇！嚇我一跳！"
-	para "沒想到這裡"
-	line "會有人！"
+	text "うわっ！驚いた！"
+	para "こんな所に人が"
+	line "いるとはな！"
 	done
 
 HikerDanielBeatenText:
-	text "哇！我輸慘了！"
+	text "うわっ！惨敗だぜ！"
 	done
 
 HikerDanielAfterBattleText:
-	text "我被騙買了"
-	line "美味尾巴。"
-	para "那隻寶可夢"
-	line "真是太可憐了。"
+	text "おいしいシッポを"
+	line "騙されて買ったんだ。"
+	para "あのポケモンが"
+	line "かわいそうだよ。"
 	done
 
 FirebreatherBillSeenText:
-	text "超音蝠的超音波"
-	line "害我的寶可夢"
-	cont "一直混亂。"
-	para "我真的很火大！"
+	text "ズバットのちょうおん"
+	line "ぱで俺のポケモンが"
+	cont "混乱しっぱなしだ。"
+	para "ムカつくぜ！"
 	done
 
 FirebreatherBillBeatenText:
-	text "我的火熄了！"
+	text "俺の炎が消えた！"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "到了週末，"
-	line "就能聽到洞窟深處"
-	cont "傳來奇怪的吼聲。"
+	text "週末になると洞窟の"
+	line "奥から変な鳴き声が"
+	cont "聞こえてくるんだ。"
 	done
 
 FirebreatherRaySeenText:
-	text "有光的話，"
-	line "洞窟就不可怕。"
-	para "只要夠強，"
-	line "寶可夢就不可怕。"
+	text "明かりがあれば"
+	line "洞窟も怖くない。"
+	para "強ければポケモンも"
+	line "怖くないんだ。"
 	done
 
 FirebreatherRayBeatenText:
-	text "閃光！"
+	text "フラッシュ！"
 	done
 
 FirebreatherRayAfterBattleText:
-	text "照亮這個洞窟的，"
-	line "就是我的寶可夢"
-	cont "噴出的火焰。"
+	text "この洞窟を照らすのは"
+	line "俺のポケモンが吐く"
+	cont "炎なんだぜ。"
 	done
 
 UnionCave1FUnusedSignText:
-	text "互連洞"
+	text "つながりの洞窟"
 	done
 
 UnionCave1F_MapEvents:

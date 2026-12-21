@@ -1,10 +1,10 @@
-	db "捕蠅@" ; species name
+	db "ハエとり@" ; species name
 	dw 10, 64 ; height (dm), weight (hg)
 
-	db   "肚子餓的時候，"
-	next "會揮舞起宛如剃刀"
-	next "般鋒利的葉片，"
+	db   "お腹が空いてくると"
+	next "カミソリのように鋭い"
+	next "葉っぱを振り回し、"
 
-	page "將附近任何倒楣"
-	next "經過的東西通通"
-	next "切碎當成食物。@"
+	page "近くを通りかかった"
+	next "ものを何でも切り刻み"
+	next "食べてしまうのだ。@"

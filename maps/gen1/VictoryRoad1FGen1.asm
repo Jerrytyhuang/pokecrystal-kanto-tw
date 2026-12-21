@@ -68,35 +68,35 @@ VR1FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerVR1FG1ASeenText:
-	text "不知道你"
-	line "夠不夠格"
-	cont "當我的對手！"
+	text "おれの　あいてに"
+	line "ふさわしいか"
+	cont "ためしてやる！"
 	done
 
 TrainerVR1FG1ABeatenText:
-	text "我輸"
-	line "了！"
+	text "まけ"
+	line "たぞ！"
 	done
 
 TrainerVR1FG1AAfterText:
-	text "我從來不想"
-	line "輸給任何人！"
+	text "だれにも　まけたく"
+	line "ないんだよ！"
 	done
 
 TrainerVR1FG1BSeenText:
-	text "看得出你很強！"
-	line "讓我看看"
-	cont "你到底有多強！"
+	text "つよそうだな！"
+	line "どれほどの　ものか"
+	cont "みせてくれ！"
 	done
 
 TrainerVR1FG1BBeatenText:
-	text "我明明"
-	line "有機會的……"
+	text "あと　すこし"
+	line "だったのに……"
 	done
 
 TrainerVR1FG1BAfterText:
-	text "我認輸，"
-	line "你比我強！"
+	text "まいったよ、"
+	line "きみは　つよいな！"
 	done
 VictoryRoad1FGen1_MapEvents:
 	db 0, 0 ; filler

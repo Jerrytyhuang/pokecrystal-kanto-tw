@@ -43,56 +43,56 @@ Route11Gate2FG1OaksAideScript:
 
 
 Route11Gate2FG1YoungsterScriptText:
-	text "我在找人跟我"
-	line "交換寶可夢……"
-	para "不過今天好像"
-	line "沒人要換呢。"
+	text "ポケモン こうかんの"
+	line "あいてを さがしてるの"
+	para "でも きょうは だれも"
+	line "いなさそうね。"
 	done
 
 Route11Gate2FG1LeftBinocularsText:
-	text "看了看望遠鏡。"
-	para "有隻巨大的寶可夢"
-	line "睡在路上！"
+	text "望遠鏡を のぞいた。"
+	para "おおきな ポケモンが"
+	line "みちで ねている！"
 	done
 
 Route11Gate2FG1RightBinocularsText:
-	text "看了看望遠鏡。"
-	para "從華藍市到紫苑鎮"
-	line "只能經過"
-	cont "岩山隧道。"
+	text "望遠鏡を のぞいた。"
+	para "ハナダから シオンへは"
+	line "イワヤマトンネルを"
+	cont "とおるしかない。"
 	done
 
 Route11Gate2FG1AideAskText:
-	text "嗨！還記得我嗎？"
-	line "我是大木博士的助手"
+	text "やあ！ おぼえてる？"
+	line "オーキドはかせの"
 	cont "。"
-	para "如果你已經抓到"
-	line "30種寶可夢，"
-	para "我就把一樣道具"
-	line "交給你。"
+	para "ポケモンを 30しゅるい"
+	line "つかまえていたら"
+	para "いい どうぐを"
+	line "あげるよ。"
 	done
 
 Route11Gate2FG1AideGiveText:
-	text "太好了！"
-	line "你已經抓到"
-	cont "30種以上了！"
-	cont "這個給你！"
+	text "すごいな！"
+	line "30しゅるい いじょう"
+	cont "つかまえたんだね！"
+	cont "これを あげるよ！"
 	done
 
 Route11Gate2FG1AideNotEnoughText:
-	text "還不到30種啊……"
-	line "等你抓到了"
-	cont "再來找我吧！"
+	text "まだ 30しゅるい いか…"
+	line "つかまえたら"
+	cont "また きてくれよ！"
 	done
 
 Route11Gate2FG1AideItemfinderText:
-	text "地上有些道具"
-	line "是看不見的。"
-	para "探寶器能探測到"
-	line "你附近的道具。"
-	para "它不能指出確切"
-	line "位置，所以要"
-	cont "自己找找看喔！"
+	text "みえない どうぐが"
+	line "落ちてることも ある。"
+	para "ダウジングマシンは"
+	line "近くに 反応するよ。"
+	para "場所までは わからない"
+	line "じぶんで さがして"
+	cont "みてくれよな！"
 	done
 Route11Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

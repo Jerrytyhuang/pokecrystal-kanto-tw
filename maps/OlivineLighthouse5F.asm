@@ -45,42 +45,42 @@ OlivineLighthouse5FHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_OLIVINE_LIGHTHOUSE_5F_HIDDEN_HYPER_POTION
 
 SailorErnestSeenText:
-	text "我本來想找阿蜜"
-	line "對戰，但她現在"
+	text "ミカンとしょうぶ"
+	line "したかったんだけど"
 
-	para "沒辦法應戰。"
-	line "那就換你來吧？"
+	para "いまはムリみたいだ。"
+	line "きみがあいてする？"
 	done
 
 SailorErnestBeatenText:
-	text "哇、哇啊！你強得"
-	line "太壓倒性了！"
+	text "う、うわあ！"
+	line "つよすぎるよ！"
 	done
 
 SailorErnestAfterBattleText:
-	text "道館館主可不只是"
-	line "實力強大而已。"
+	text "ジムリーダーは"
+	line "つよいだけじゃない。"
 
-	para "館主也必須具備"
-	line "一顆溫柔體貼的心。"
+	para "やさしいこころも"
+	line "もっているんだな。"
 	done
 
 BirdKeeperDenisSeenText:
-	text "這裡已經很高了。"
-	line "我的鳥寶可夢們"
-	cont "狀態正處於顛峰！"
+	text "ここはけっこうたかい。"
+	line "ぼくのとりポケモンの"
+	cont "ちょうしもさいこうだ！"
 	done
 
 BirdKeeperDenisBeatenText:
-	text "哎呀……墜機了……"
+	text "あちゃ……ついらく……"
 	done
 
 BirdKeeperDenisAfterBattleText:
-	text "我的寶可夢在湛藍市"
-	line "學會了飛翔。"
+	text "タンバシティで"
+	line "そらをとぶをおぼえた。"
 
-	para "既然輸了，那我就"
-	line "飛越大海回去吧……"
+	para "まけたしうみをこえて"
+	line "かえろうかな……"
 	done
 
 OlivineLighthouse5F_MapEvents:

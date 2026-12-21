@@ -16,15 +16,15 @@ LavenderPokecenterG1LittleGirlScript:
 	jumptextfaceplayer LavenderPokecenterG1LittleGirlScriptText
 
 LavenderPokecenterG1GentlemanScriptText:
-	text "火箭隊為了錢"
-	line "什麼事都做得出來！"
+	text "ロケット団は金のため"
+	line "なら何でもするんだ！"
 	done
 
 LavenderPokecenterG1LittleGirlScriptText:
-	text "我看到卡拉卡拉的媽"
-	line "媽"
-	cont "為了逃離火箭隊"
-	cont "而死掉了！"
+	text "カラカラのお母さんが"
+	line "よ、"
+	cont "ロケット団から逃げて"
+	cont "死んだのを見たんだ！"
 	done
 LavenderPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

@@ -10,11 +10,11 @@ Route42EcruteakGateOfficerScript:
 	jumptextfaceplayer Route42EcruteakGateOfficerText
 
 Route42EcruteakGateOfficerText:
-	text "擂缽山裡面就像"
-	line "一座迷宮一樣。"
+	text "スリバチ山の中は"
+	line "迷路みたいだぞ。"
 
-	para "小心點，可別在"
-	line "裡頭迷路了。"
+	para "迷子にならないよう"
+	line "気をつけてな。"
 	done
 
 Route42EcruteakGate_MapEvents:

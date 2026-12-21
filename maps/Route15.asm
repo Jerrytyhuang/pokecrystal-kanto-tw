@@ -85,95 +85,95 @@ Route15PPUp:
 	itemball PP_UP
 
 TeacherColetteSeenText:
-	text "你有忘了什麼嗎？"
+	text "忘れ物はない？"
 	done
 
 TeacherColetteBeatenText:
-	text "呀啊！"
+	text "きゃっ！"
 	done
 
 TeacherColetteAfterBattleText:
-	text "在當老師之前，"
-	line "我常常忘東忘西的。"
+	text "先生になる前は"
+	line "よく忘れ物をしたわ。"
 	done
 
 TeacherHillarySeenText:
-	text "天氣好的時候，"
-	line "孩子們一定比較想在"
-	cont "操場玩而不是上課。"
+	text "いい天気の日は"
+	line "子供たちも外で"
+	cont "遊びたいわよね。"
 	done
 
 TeacherHillaryBeatenText:
-	text "我本來不想輸的…"
+	text "負けるつもりないのに…"
 	done
 
 TeacherHillaryAfterBattleText:
-	text "讀書固然重要，"
-	line "運動也一樣重要。"
+	text "勉強も大事だけど"
+	line "運動も同じくらい大事"
 	done
 
 SchoolboyKippSeenText:
-	text "等一下，我得先"
-	line "打電話給我媽媽。"
+	text "待って、先にママに"
+	line "電話しないと。"
 	done
 
 SchoolboyKippBeatenText:
-	text "對不起，媽媽！"
-	line "我被打敗了！"
+	text "ごめんね、ママ！"
+	line "負けちゃった！"
 	done
 
 SchoolboyKippAfterBattleText:
-	text "我媽媽非常擔心我，"
-	line "所以我得常打給她。"
+	text "ママが心配するから"
+	line "よく電話するの。"
 	done
 
 SchoolboyTommySeenText:
-	text "來對戰吧！"
-	line "我不會輸的！"
+	text "勝負しよう！"
+	line "負けないぞ！"
 	done
 
 SchoolboyTommyBeatenText:
-	text "我忘記寫功課了！"
+	text "宿題忘れた！"
 	done
 
 SchoolboyTommyAfterBattleText:
-	text "莎喲娜拉！我剛在"
-	line "外語課學到這句話。"
+	text "サヨナラ！外国語の"
+	line "授業で習ったんだ。"
 	done
 
 SchoolboyJohnnySeenText:
-	text "我們要去紫苑鎮的"
-	line "廣播電台校外教學。"
+	text "シオンのラジオ局へ"
+	line "遠足に行くんだ。"
 	done
 
 SchoolboyJohnnyBeatenText:
-	text "你強得太誇張了！"
+	text "強すぎるよ！"
 	done
 
 SchoolboyJohnnyAfterBattleText:
-	text "走得累死了，"
-	line "我想休息一下。"
+	text "歩き疲れたよ、"
+	line "ちょっと休みたい。"
 	done
 
 SchoolboyBillySeenText:
-	text "我最喜歡的課是"
-	line "體育課！"
+	text "一番好きな授業は"
+	line "体育なんだ！"
 	done
 
 SchoolboyBillyBeatenText:
-	text "喔不！"
-	line "我怎麼會輸？"
+	text "うそだろ！"
+	line "どうして負けた？"
 	done
 
 SchoolboyBillyAfterBattleText:
-	text "如果學校教寶可夢，"
-	line "我一定是第一名！"
+	text "学校でポケモンを"
+	line "教えるなら一番だな！"
 	done
 
 Route15SignText:
-	text "１５號道路"
+	text "15ばんどうろ"
 
-	para "淺紅市－紫苑鎮"
+	para "セキチク—シオン"
 	done
 
 Route15_MapEvents:

@@ -70,46 +70,46 @@ PokemonTower7FG1FujiScript:
 
 
 PokemonTower7FG1StopText:
-	text "站住！"
+	text "そこを　どけ！"
 	done
 
 PokemonTower7FG1GrampaText:
-	text "這個老爺爺"
-	line "想跟我們抱怨，"
-	cont "所以我們正在"
-	cont "好好教訓他。"
-	para "識相的話就"
-	line "快點消失，"
-	cont "不然就準備戰鬥吧！"
+	text "この　じいさんが"
+	line "もんくを　いうから"
+	cont "おしおきして"
+	cont "やってるのさ。"
+	para "おりこうさんなら"
+	line "さっさと　きえろ！"
+	cont "さもないと勝負だ！"
 	done
 
 PokemonTower7FG1RegretText:
-	text "你會"
-	line "後悔的！"
+	text "こうかい"
+	line "するぜ！"
 	prompt
 
 PokemonTower7FG1BlastOffText:
-	text "火箭隊又要"
-	line "飛到天邊去了～！"
+	text "ロケット団は　また"
+	line "空にとんでったー！"
 	done
 
 PokemonTower7FG1FujiText:
-	text "富士老人：咦？"
-	line "你是來救我的嗎？"
-	para "謝謝你。不過，"
-	line "我是自己"
-	cont "來這裡的。"
-	para "我是來安撫"
-	line "卡拉卡拉媽媽的"
-	cont "靈魂的。"
-	para "我想嘎啦嘎啦的"
-	line "靈魂已經前往"
-	cont "另一個世界了。"
-	para "謝謝你的"
-	line "關心！"
-	para "跟我一起"
-	line "到我家吧，就在"
-	cont "這座塔的山腳下。"
+	text "フジろうじん：おや？"
+	line "助けにきてくれたのか？"
+	para "ありがとう。だが"
+	line "わしは　じぶんで"
+	cont "ここへ　きたのだ。"
+	para "カラカラのおかあさんの"
+	line "たましいを　しずめに"
+	cont "きたのだよ。"
+	para "ガラガラの　たましいは"
+	line "もう　あのよへ"
+	cont "いったじゃろう。"
+	para "しんぱい　かけて"
+	line "すまなかったのう！"
+	para "この塔のふもとにある"
+	line "わしの　いえに"
+	cont "きておくれ。"
 	done
 PokemonTower7FGen1_MapEvents:
 	db 0, 0 ; filler

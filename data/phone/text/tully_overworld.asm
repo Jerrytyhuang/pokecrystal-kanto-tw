@@ -1,63 +1,63 @@
 TullyAskNumber1Text:
-	text "嘿，你也在朝最強"
-	line "訓練家邁進嗎？那"
-	cont "我們就是同道中人"
-	cont "了！"
+	text "やあ、きみも"
+	line "さいきょう めざすか？"
+	cont "おれと おなじだな！"
+	cont "なかま だぜ！"
 
-	para "如果我在水邊又撿"
-	line "到道具，就分你一"
-	cont "些吧。"
+	para "みずべで どうぐを"
+	line "ひろったら わけて"
+	cont "やるぜ。"
 
-	para "把你的電話號碼給"
-	line "我吧。"
+	para "でんわばんごう"
+	line "おしえて くれよ。"
 	done
 
 TullyAskNumber2Text:
-	text "如果我在水邊又撿"
-	line "到道具，就分你一"
-	cont "些吧。"
+	text "みずべで どうぐを"
+	line "ひろったら わけて"
+	cont "やるぜ。"
 
-	para "把你的電話號碼給"
-	line "我吧。"
+	para "でんわばんごう"
+	line "おしえて くれよ。"
 	done
 
 TullyNumberAcceptedText:
-	text "撿到好東西我就會"
-	line "打給你喔。"
+	text "いいもの ひろったら"
+	line "でんわ するよ。"
 	done
 
 TullyNumberDeclinedText:
-	text "這樣啊？那我只好"
-	line "自己留著用囉。"
+	text "そうかい？ じゃあ"
+	line "じぶんで つかうぜ。"
 	done
 
 TullyPhoneFullText:
-	text "你的電話簿滿了呢"
+	text "でんわちょうが"
 	line "。"
 
-	para "清出空位後再回來"
-	line "找我吧。"
+	para "いっぱい だね。"
+	line "あけて きてくれよ。"
 	done
 
 TullyRematchText:
-	text "從上次見面以後，"
-	line "我可不只是在釣魚"
-	cont "而已喔。"
+	text "まえに あったとき"
+	line "から つり ばかり"
+	cont "じゃない んだぜ。"
 
-	para "準備好大吃一驚吧"
+	para "おどろく なよ！"
 	line "！"
 	done
 
 TullyGiftText:
-	text "嘿，你來啦！"
+	text "おっ きたな！"
 
-	para "照約定，這份禮物"
-	line "送給你！"
+	para "やくそくどおり"
+	line "これ やるぜ！"
 	done
 
 TullyPackFullText:
-	text "你的包包滿了嗎？"
+	text "リュック いっぱいか？"
 
-	para "晚點再來拿就好啦"
+	para "あとで とりにきてな。"
 	line "。"
 	done

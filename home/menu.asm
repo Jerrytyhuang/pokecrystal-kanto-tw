@@ -416,7 +416,7 @@ CopyNameFromMenu::
 	ret
 
 YesNoBox::
-	lb bc, SCREEN_WIDTH - 5, 7 ; Kanto TW: 5 wide (see _YesNoBox)
+	lb bc, SCREEN_WIDTH - 9, 7 ; Kanto JP: 9 wide (fits はい / いいえ)
 
 PlaceYesNoBox::
 	jr _YesNoBox
@@ -431,18 +431,16 @@ _YesNoBox::
 	ld hl, YesNoMenuHeader
 	call CopyMenuHeader
 	pop bc
-; This seems to be an overflow prevention,
-; but it was coded wrong.
 	ld a, b
-	cp SCREEN_WIDTH - 1 - 5
-	jr nz, .okay ; should this be "jr nc"?
-	ld a, SCREEN_WIDTH - 1 - 5
+	cp SCREEN_WIDTH - 9
+	jr c, .okay
+	ld a, SCREEN_WIDTH - 9
 	ld b, a
 
 .okay
 	ld a, b
 	ld [wMenuBorderLeftCoord], a
-	add 4 ; Kanto TW: border, cursor, one 12x12 glyph (是/否), border
+	add 8 ; Kanto JP: border, cursor, three 12x12 glyphs (いいえ), border
 	ld [wMenuBorderRightCoord], a
 	ld a, c
 	ld [wMenuBorderTopCoord], a
@@ -479,8 +477,8 @@ YesNoMenuHeader::
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_NO_TOP_SPACING ; flags
 	db 2
-	db "是@"
-	db "否@"
+	db "はい@"
+	db "いいえ@"
 
 OffsetMenuHeader::
 	call _OffsetMenuHeader

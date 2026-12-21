@@ -70,35 +70,35 @@ Route6GateG1TryDrinkScript:
 
 
 Route6GateG1ParchedText:
-	text "哇，小朋友！"
-	line "我渴死了！"
+	text "やあボウズ！"
+	line "のどがカラカラだよ！"
 	para "……"
-	line "咦？這瓶飲料"
-	cont "要給我嗎？"
-	cont "哇，謝啦！"
+	line "えっ？その飲み物"
+	cont "くれるのか？"
+	cont "うわあ ありがとう！"
 	done
 
 Route6GateG1GoThroughText:
-	text "……咕嚕，咕嚕……"
-	para "……咕嘟……"
-	para "你想去"
-	line "金黃市的話……"
-	para "……可以通過了。"
-	line "我會分給其他"
-	cont "警衛喝的！"
+	text "……ゴクッ、ゴクッ…"
+	para "……ゴクン……"
+	para "ヤマブキシティへ"
+	line "いきたいなら……"
+	para "……通っていいぞ。"
+	line "ほかの警備員にも"
+	cont "わけてやるよ！"
 	done
 
 Route6GateG1ThanksText:
-	text "嗨，謝謝你的"
-	line "冰涼飲料！"
+	text "やあ 冷たい飲み物"
+	line "ありがとうな！"
 	done
 
 Route6GateG1ThirstyText:
-	text "我正在站崗。"
-	para "不過好渴啊！"
-	para "喂，等一下，"
-	line "這條路"
-	cont "封鎖了。"
+	text "警備中なんだ。"
+	para "でものどがかわくぜ！"
+	para "おい ちょっと待て"
+	line "この先は"
+	cont "通行止めだ。"
 	done
 Route6SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

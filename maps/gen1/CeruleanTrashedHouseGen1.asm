@@ -27,30 +27,30 @@ CeruleanTrashedHouseG1HoleSign:
 	jumptext CeruleanTrashedHouseG1HoleSignText
 
 CeruleanTrashedHouseG1GirlScriptText:
-	text "火箭隊一定是想挖洞"
-	line "去做什麼壞事！"
+	text "ロケット団は穴を掘って"
+	line "悪いことをする気だ！"
 	done
 
 CeruleanTrashedHouseG1HoleSignText:
-	text "火箭隊留下了一條逃"
-	line "跑的路！"
+	text "ロケット団が逃げ道を"
+	line "のこして いったぞ！"
 	done
 
 CeruleanTrashedHouseG1StoleText:
-	text "那些可惡的火箭隊！"
-	para "看看他們把這裡弄成"
-	line "什麼樣子！"
-	para "他們偷走了可以教寶"
-	line "可夢挖洞的招式學習"
-	cont "器！"
-	para "那可是花了我一大筆"
-	line "錢啊！"
+	text "憎らしいロケット団！"
+	para "ここを こんなふうに"
+	line "しちゃって！"
+	para "あなをほるわざマシンを"
+	line "ぬすんで いったんだ！"
+	cont "ポケモンに覚えさせる"
+	para "のに大金がかかった"
+	line "のに まったく！"
 	done
 
 CeruleanTrashedHouseG1LostText:
-	text "失去的東西就算了！"
-	para "我決定不用招式學習"
-	line "器，自己教地鼠挖洞"
+	text "失くした物は仕方ない"
+	para "わざマシン なしで"
+	line "ディグダに覚えさせるよ"
 	cont "！"
 	done
 CeruleanTrashedHouseGen1_MapEvents:

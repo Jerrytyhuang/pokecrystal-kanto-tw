@@ -39,40 +39,40 @@ Route12SuperRodG1FishingGuruScript:
 
 
 Route12SuperRodG1AskText:
-	text "我是釣魚大師的"
-	line "弟弟！"
-	para "我超～愛"
-	line "釣魚的！"
-	para "你喜歡釣魚嗎？"
+	text "オレは つりめいじんの"
+	line "おとうと だ！"
+	para "つりが だいすき"
+	line "なんだぜ！"
+	para "きみも つりは すきか？"
 	done
 
 Route12SuperRodG1YesText:
-	text "太棒了！我喜歡"
-	line "你的作風！"
-	para "拿去釣魚吧，"
-	line "年輕人！"
+	text "いいぞ！きみの"
+	line "そのかんじ すきだぜ！"
+	para "これで つってこいよ"
+	line "わかもの！"
 	done
 
 Route12SuperRodG1WayOfLifeText:
-	text "釣魚是一種"
-	line "生活方式！"
-	para "從大海到河川，"
-	line "出發去釣大魚吧！"
+	text "つりとは"
+	line "いきかた なんだ！"
+	para "うみから かわまで"
+	line "大物を釣り上げろ！"
 	done
 
 Route12SuperRodG1NoText:
-	text "唉……"
-	line "真是太令人"
-	cont "失望了……"
+	text "はあ…"
+	line "ほんとうに"
+	cont "ざんねん だ…"
 	done
 
 Route12SuperRodG1AfterText:
-	text "你好啊，<PLAYER>！"
-	para "在任何水域都能"
-	line "用厲害釣竿！"
-	para "可以釣到"
-	line "各種不同的"
-	cont "寶可夢。"
+	text "やあ <PLAYER>！"
+	para "どこでも みずべなら"
+	line "すごいつりざおが使える"
+	para "いろんな ポケモンが"
+	line "つれるんだぜ！"
+	cont "やってみろよ！"
 	done
 Route12SuperRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

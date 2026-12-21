@@ -1,29 +1,29 @@
 UnknownGenericText:
-	text "你的寶可夢們還好"
-	line "嗎？"
+	text "きみのポケモンたちは"
+	line "げんきかい？"
 
-	para "我的寶可夢們有點"
-	line "太有活力了呢。"
+	para "ボクのポケモンは"
+	line "ちょっとげんきすぎるよ"
 
-	para "特別是"
+	para "とくに"
 	line "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "每次一看到訓練家"
-	line "就非要對戰不可。"
+	para "はトレーナーを"
+	line "みるたびしょうぶしたが"
 
-	para "對我來說還真有點"
-	line "吃不消呢！"
+	para "ってこまるんだ。"
+	line "つかれちゃうよ！"
 	done
 
 UnknownTougherThanEverText:
-	text "我的@"
+	text "ボクの@"
 	text_ram wStringBuffer4
 	text_start
-	line "看起來比以前更強"
-	cont "壯了。"
+	line "まえよりたくましく"
+	cont "なってきたよ。"
 
-	para "感覺比我還要壯呢"
+	para "ボクよりつよいかもな。"
 	line "！"
 	done

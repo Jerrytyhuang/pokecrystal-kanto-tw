@@ -76,60 +76,60 @@ CharcoalKilnRadio:
 	jumpstd Radio2Script
 
 CharcoalKilnBossText1:
-	text "鎮上的呆呆獸"
-	line "全都不見了。"
-	para "森林的守護神"
-	line "說不定在生"
-	cont "我們的氣……"
-	para "這可能是凶兆。"
-	line "我們還是待在"
-	cont "家裡吧。"
+	text "まちの ヤドンが"
+	line "みんな いなくなった。"
+	para "もりの かみさまが"
+	line "おこって いるのかも"
+	cont "しれない なあ…"
+	para "わるい よかんだ。"
+	line "いえの なかに"
+	cont "いたほうが いいぞ。"
 	done
 
 CharcoalKilnBossText2:
-	text "呆呆獸回來了……"
-	para "可是我的徒弟"
-	line "還沒從櫟樹林"
-	cont "回來。"
-	para "那個懶惰的傢伙"
-	line "到底跑去哪了？"
+	text "ヤドンがもどってきた…"
+	para "でも でしが まだ"
+	line "ウバメのもり から"
+	cont "かえって こないんだ。"
+	para "あの なまけものめ"
+	line "どこへ いったんだ？"
 	done
 
 CharcoalKilnBossText3:
-	text "你趕走了火箭隊，"
-	line "還一個人跑去"
-	cont "櫟樹林？"
-	para "真有膽量！"
-	line "我欣賞你。"
-	cont "跟我們一起"
-	cont "修行吧。"
+	text "ロケットだんをおいはら"
+	line "った うえに、ひとりで"
+	cont "ウバメのもり へ？"
+	para "どきょうが あるな！"
+	line "きにいった ぞ。"
+	cont "わしらと いっしょに"
+	cont "しゅぎょう するか。"
 	done
 
 CharcoalKilnApprenticeText1:
-	text "呆呆獸都跑到"
-	line "哪裡去了？"
-	para "是跑去哪裡"
-	line "玩了嗎？"
+	text "ヤドンは どこへ"
+	line "いった んだろう？"
+	para "どこかで あそんで"
+	line "いるの かな？"
 	done
 
 CharcoalKilnApprenticeText2:
-	text "對不起，"
-	line "我忘了跟你道謝。"
-	para "這是我燒的木炭。"
-	para "讓火屬性寶可夢"
-	line "攜帶，牠會"
-	cont "很高興的。"
+	text "すまない、"
+	line "おれいを わすれてた。"
+	para "わしのやいたもくたん。"
+	para "ほのおポケモンに"
+	line "もたせると"
+	cont "よろこぶ ぞ。"
 	done
 
 CharcoalKilnApprenticeText3:
-	text "呆呆獸回來了，"
-	line "你還找到了"
-	cont "大蔥鴨。"
-	para "你真是太酷了！"
+	text "ヤドンが もどり、"
+	line "カモネギも"
+	cont "みつかった な。"
+	para "きみは すごいよ！"
 	done
 
 FarfetchdText:
-	text "大蔥鴨：嘎啊！"
+	text "カモネギ「ガーッ！"
 	done
 
 CharcoalKiln_MapEvents:

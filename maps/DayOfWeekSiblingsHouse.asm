@@ -21,39 +21,39 @@ DayOfWeekSiblingsHousePokedexScript:
 	end
 
 DayOfWeekSiblingsHousePokedexText1:
-	text "這裡寫著"
-	line "一些字。"
-	para "要讀嗎？"
+	text "何か文字が"
+	line "書いてある。"
+	para "読んでみる？"
 	done
 
 DayOfWeekSiblingsHousePokedexText2:
-	text "給弟弟妹妹們："
-	para "我們以服務"
-	line "寶可夢訓練家"
-	cont "為榮。"
-	para "訓練家跟你們"
-	line "說話時，"
-	cont "要送他們有用的"
-	cont "東西喔。"
-	para "愛你們的星琪一"
-	para "要繼續讀嗎？"
+	text "弟・妹たちへ"
+	para "わたしたちは"
+	line "トレーナーの役に立つ"
+	cont "のが誇りです。"
+	para "話しかけられたら"
+	line "便利な道具を"
+	cont "あげてね。"
+	cont "みんなの姉より"
+	para "ゲツヨより"
+	para "続きを読む？"
 	done
 
 DayOfWeekSiblingsHousePokedexText3:
-	text "星期一 星琪一"
-	line "40號道路"
-	para "星期二 星琪二"
-	line "29號道路"
-	para "星期三 星琪三"
-	line "憤怒之湖"
-	para "星期四 星琪四"
-	line "36號道路"
-	para "星期五 星琪五"
-	line "32號道路"
-	para "星期六 星琪六"
-	line "煙墨市"
-	para "星期日 星琪日"
-	line "37號道路"
+	text "月曜 ゲツヨ"
+	line "40番道路"
+	para "火曜 ヒコ"
+	line "29番道路"
+	para "水曜 ミズオ"
+	line "怒りの湖"
+	para "木曜 モクコ"
+	line "36番道路"
+	para "金曜 カネオ"
+	line "32番道路"
+	para "土曜 ツチオ"
+	line "フスベシティ"
+	para "日曜 ニチオ"
+	line "37番道路"
 	done
 
 DayOfWeekSiblingsHouse_MapEvents:

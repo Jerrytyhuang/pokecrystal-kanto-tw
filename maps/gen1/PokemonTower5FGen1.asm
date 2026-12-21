@@ -55,74 +55,74 @@ PokemonTower5FG1Nugget:
 	itemball NUGGET
 
 PokemonTower5FG1PurifiedText:
-	text "進入了被淨化的"
-	line "受保護區域！"
-	para "<PLAYER>的寶可夢"
-	line "完全恢復了！"
+	text "きよめられた まもりの"
+	line "くうきに つつまれた！"
+	para "<PLAYER>の ポケモンは"
+	line "すっかり元気になった！"
 	done
 
 PokemonTower5FG1ChannelerScriptText:
-	text "孩子，過來！"
-	line "我用白魔法"
-	cont "封印了這塊地方！"
-	para "你可以在這裡"
-	line "休息！"
+	text "こどもよ こっちへ！"
+	line "しろいまほうで ここを"
+	cont "ふういん したのじゃ！"
+	para "ここで やすんで"
+	line "いきなさい！"
 	done
 
 TrainerPokemonTower5FG1ASeenText:
-	text "把……你的……"
-	line "靈魂……給我……"
+	text "おまえの…たましい…"
+	line "よこせ…"
 	done
 
 TrainerPokemonTower5FG1ABeatenText:
-	text "呃！"
+	text "ぐっ！"
 	done
 
 TrainerPokemonTower5FG1AAfterText:
-	text "我剛才"
-	line "被附身了！"
+	text "いま とりつかれて"
+	line "おったようじゃ！"
 	done
 
 TrainerPokemonTower5FG1BSeenText:
-	text "你……將會……"
-	line "加入……我們……"
+	text "おまえも…わしらの…"
+	line "なかまに…なれ…"
 	done
 
 TrainerPokemonTower5FG1BBeatenText:
-	text "真是"
-	line "一場惡夢！"
+	text "なんという"
+	line "あくむ じゃ！"
 	done
 
 TrainerPokemonTower5FG1BAfterText:
-	text "我被附身了！"
+	text "とりつかれた！"
 	done
 
 TrainerPokemonTower5FG1CSeenText:
-	text "殭屍！"
+	text "ゾンビ！"
 	done
 
 TrainerPokemonTower5FG1CBeatenText:
-	text "哈？"
+	text "えっ？"
 	done
 
 TrainerPokemonTower5FG1CAfterText:
-	text "我恢復"
-	line "神智了！"
+	text "しょうきに"
+	line "もどった！"
 	done
 
 TrainerPokemonTower5FG1DSeenText:
-	text "嗚咕……"
-	line "嗚呼……"
+	text "うぐ…"
+	line "うふ…"
 	done
 
 TrainerPokemonTower5FG1DBeatenText:
-	text "呼！"
+	text "ふう！"
 	done
 
 TrainerPokemonTower5FG1DAfterText:
-	text "我修行了這麼久，"
-	line "還是被惡靈"
-	cont "附身了！"
+	text "長く修行しても"
+	line "あくりょうに"
+	cont "とりつかれた！"
 	done
 PokemonTower5FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -91,74 +91,74 @@ SilphCo4FG1Door2Script:
 
 
 TrainerSilphCo4FG1ASeenText:
-	text "火箭隊已經"
-	line "掌控了"
-	cont "西爾佛公司！"
+	text "ロケットだんが"
+	line "シルフカンパニーを"
+	cont "のっとったぞ！"
 	done
 
 TrainerSilphCo4FG1ABeatenText:
-	text "啊啊！"
+	text "あああっ！"
 	done
 
 TrainerSilphCo4FG1AAfterText:
-	text "呼哈哈哈！"
-	line "老大一直想"
-	cont "得到這個地方！"
+	text "ふははは！"
+	line "ボスはずっとここを"
+	cont "ねらっていたんだ！"
 	done
 
 TrainerSilphCo4FG1BSeenText:
-	text "我的寶可夢是"
-	line "我忠實的士兵！"
+	text "ぼくのポケモンは"
+	line "ちゅうじつなへいたいだ"
 	done
 
 TrainerSilphCo4FG1BBeatenText:
-	text "可惡！"
-	line "你們這些"
-	cont "沒用的寶可夢！"
+	text "くそっ！"
+	line "やくにたたない"
+	cont "ポケモンめ！"
 	done
 
 TrainerSilphCo4FG1BAfterText:
-	text "門都上了"
-	line "電子鎖！"
-	cont "要用萬用鑰匙"
-	cont "才能打開！"
+	text "ドアはでんしロックだ！"
+	line "カードキーがないと"
+	cont "あけられないぞ！"
+	cont "しんにゅうしゃだ！"
 	done
 
 TrainerSilphCo4FG1CSeenText:
-	text "發現入侵者！"
+	text "しんにゅうしゃだ！"
 	done
 
 TrainerSilphCo4FG1CBeatenText:
-	text "你"
-	line "是誰？"
+	text "おまえ"
+	line "だれだ？"
 	done
 
 TrainerSilphCo4FG1CAfterText:
-	text "我最好去"
-	line "１１樓報告"
-	cont "老大！"
+	text "１１かいの"
+	line "ボスに"
+	cont "ほうこくしないと！"
 	done
 
 SilphCo4FG1SilphWorkerMScriptText:
-	text "噓！"
-	line "你沒看到我"
-	cont "正在躲嗎？"
+	text "しーっ！"
+	line "かくれているのが"
+	cont "わからないのか？"
 	done
 
 SilphCo4FG1SilphWorkerMScriptAfterText:
-	text "咦？火箭隊"
-	line "走了嗎？"
+	text "あれ？ロケットだんは"
+	line "いなくなったのか？"
 	done
 
 SilphCo4FG1CardKeyText:
-	text "賓果！"
-	para "萬用鑰匙"
-	line "打開了門！"
+	text "ピンポーン！"
+	para "カードキーで"
+	line "ドアがあいた！"
 	done
 
 SilphCo4FG1NeedCardKeyText:
-	text "可惡！"
-	line "需要萬用鑰匙！"
+	text "くそっ！"
+	line "カードキーがいる！"
 	done
 SilphCo4FGen1_MapEvents:
 	db 0, 0 ; filler

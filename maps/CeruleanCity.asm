@@ -148,41 +148,41 @@ CeruleanCityHiddenBerserkGene:
 	hiddenitem BERSERK_GENE, EVENT_FOUND_BERSERK_GENE_IN_CERULEAN_CITY
 
 CeruleanCityCooltrainerMText1:
-	text "關都的發電廠嗎？"
+	text "カントーの発電所かい"
 
-	para "它就在從這裡往東走"
-	line "的９號道路盡頭。"
+	para "ここから東へ進んだ"
+	line "9番道路の先だよ。"
 
-	para "我聽說那裡好像"
-	line "發生了什麼事故。"
+	para "なにやら事故が"
+	line "起きたらしいよ。"
 	done
 
 CeruleanCityCooltrainerMText2:
-	text "你在收集所有種類的"
-	line "寶可夢嗎？"
+	text "ポケモン全部集めて"
+	line "いるのかい？"
 
-	para "那一定很有挑戰性，"
-	line "不過聽起來很有趣。"
+	para "大変だろうけど"
+	line "楽しそうだね。"
 	done
 
 CeruleanCitySuperNerdText:
-	text "北邊的海岬可是個"
-	line "約會的好地方。"
-	cont "女孩子都很喜歡喔！"
+	text "北の岬は"
+	line "デートの名所さ。"
+	cont "女の子に人気だよ！"
 	done
 
 CeruleanCitySlowbroText:
-	text "呆殼獸：呀啦？"
+	text "ヤドラン:ヤドーン？"
 	done
 
 CeruleanCityCooltrainerFText1:
-	text "我和呆殼獸的組合"
-	line "可是超強的喔！"
+	text "ぼくとヤドランの"
+	line "コンビは最強さ！"
 	done
 
 CeruleanCityCooltrainerFText2:
-	text "呆殼獸，施展你的"
-	line "念力給我看吧！"
+	text "ヤドラン！"
+	line "ねんりきを見せてやれ"
 	done
 
 CeruleanCityCooltrainerFText3:
@@ -190,65 +190,65 @@ CeruleanCityCooltrainerFText3:
 	done
 
 CeruleanCityFisherText:
-	text "我是華藍道館小霞的"
-	line "超級粉絲喔！"
+	text "ハナダジムのカスミの"
+	line "大ファンなのよ！"
 	done
 
 CeruleanCityFisherRocketTipText:
-	text "我看到一個可疑的人"
-	line "往華藍岬的方向"
-	cont "走過去了。"
+	text "あやしい人が"
+	line "ハナダ岬の方へ"
+	cont "歩いていったよ。"
 	done
 
 CeruleanCityYoungsterText1:
-	text "以前這裡有個洞窟，"
-	line "裡面棲息著非常"
-	cont "強大的寶可夢。"
+	text "昔ここに洞窟があって"
+	line "ものすごく強い"
+	cont "ポケモンがいたんだ。"
 	done
 
 CeruleanCityYoungsterText2:
-	text "咦？"
+	text "あれ？"
 
-	para "我的探寶器"
-	line "有反應了……"
+	para "ダウジングマシンが"
+	line "反応している……"
 	done
 
 CeruleanCitySignText:
-	text "華藍市"
+	text "ハナダシティ"
 
-	para "被神秘藍色光輝"
-	line "圍繞的城市"
+	para "神秘の青い光に"
+	line "包まれた街"
 	done
 
 CeruleanGymSignText:
-	text "華藍市 寶可夢道館"
-	line "館主：小霞"
+	text "ハナダ ポケモンジム"
+	line "リーダー:カスミ"
 
-	para "男孩子氣的人魚公主"
+	para "おてんば人魚"
 	done
 
 CeruleanBikeShopSignText:
-	text "這裡貼著一張公告…"
+	text "はり紙がある……"
 
-	para "腳踏車店已經搬遷到"
-	line "城都的滿金市了……"
+	para "サイクルショップは"
+	line "コガネへ移転した……"
 	done
 
 CeruleanPoliceSignText:
-	text "這裡貼著一張公告…"
+	text "はり紙がある……"
 
-	para "杜絕竊盜，讓城市"
-	line "更友善也更快樂！"
+	para "泥棒をなくして"
+	line "明るく楽しい街へ！"
 
-	para "華藍警察局 留"
+	para "ハナダけいさつ"
 	done
 
 CeruleanCapeSignText:
-	text "前方為 華藍岬"
+	text "この先 ハナダ岬"
 	done
 
 CeruleanLockedDoorText:
-	text "門鎖上了……"
+	text "かぎがかかってる……"
 	done
 
 CeruleanCity_MapEvents:

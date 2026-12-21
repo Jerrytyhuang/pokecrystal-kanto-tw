@@ -56,107 +56,107 @@ SSAnne2FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerSSAnne2FG1GentlemanASeenText:
-	text "和年輕人比賽，"
-	line "能讓我保持年輕。"
+	text "若者と戦うと"
+	line "若返る気がするのさ。"
 	done
 
 TrainerSSAnne2FG1GentlemanABeatenText:
-	text "打得好！"
-	line "啊，我覺得自己"
-	cont "又年輕起來了！"
+	text "いい勝負だった！"
+	line "ああ なんだか"
+	cont "若返った気分じゃ！"
 	done
 
 TrainerSSAnne2FG1GentlemanAAfterText:
-	text "要是15年前，"
-	line "我一定會贏！"
+	text "15年前なら"
+	line "わしの勝ちじゃな！"
 	done
 
 TrainerSSAnne2FG1FisherSeenText:
-	text "來看看我釣到"
-	line "什麼吧！"
+	text "わしの釣ったものを"
+	line "見せてやろう！"
 	done
 
 TrainerSSAnne2FG1FisherBeatenText:
-	text "我"
-	line "全部用光了！"
+	text "出し尽くし"
+	line "ちまった！"
 	done
 
 TrainerSSAnne2FG1FisherAfterText:
-	text "派對？"
-	para "郵輪上的派對"
-	line "應該已經結束了吧。"
+	text "パーティー？"
+	para "船のパーティーは"
+	line "もう終わったぞ。"
 	done
 
 TrainerSSAnne2FG1GentlemanBSeenText:
-	text "你喜歡強大的"
-	line "還是稀有的寶可夢？"
+	text "強いポケモンと"
+	line "珍しいポケモン"
 	done
 
 TrainerSSAnne2FG1GentlemanBBeatenText:
-	text "我必須"
-	line "向你致敬！"
+	text "きみに敬意を"
+	line "表さねばならんな！"
 	done
 
 TrainerSSAnne2FG1GentlemanBAfterText:
-	text "我喜歡又強大"
-	line "又稀有的寶可夢。"
+	text "私は強くて珍しい"
+	line "ポケモンが好みなのだ"
 	done
 
 TrainerSSAnne2FG1LassSeenText:
-	text "我在派對上"
-	line "從沒見過你。"
+	text "パーティーで"
+	line "見かけなかったね。"
 	done
 
 TrainerSSAnne2FG1LassBeatenText:
-	text "放輕鬆"
-	line "一點嘛！"
+	text "もっと気楽に"
+	line "いこうよ！"
 	done
 
 TrainerSSAnne2FG1LassAfterText:
-	text "喔，我好喜歡你那些"
-	line "強壯的寶可夢！"
+	text "あら 強いポケモン"
+	line "ばかりで素敵ね！"
 	done
 
 SSAnne2FG1GentlemanFerryScriptText:
-	text "啊，我看過有些寶可"
-	line "夢"
-	cont "會載人渡過水面呢！"
+	text "人を乗せて水の上を"
+	line "わたるポケモンを"
+	cont "見たことがあるよ！"
 	done
 
 SSAnne2FG1GrampsScriptText:
-	text "寶可夢可以用居合斬"
-	line "砍掉小樹喔。"
+	text "ポケモンはいあいぎり"
+	line "で木を切れるんだ。"
 	done
 
 SSAnne2FG1SafariGuyScriptText:
-	text "你去過淺紅市的"
-	line "狩獵地帶嗎？"
-	para "那裡有很多"
-	line "稀有的寶可夢！！"
+	text "セキチクシティの"
+	line "サファリゾーンは？"
+	para "珍しいポケモンが"
+	line "いっぱいいるよ！！"
 	done
 
 SSAnne2FG1LittleBoyScriptText:
-	text "我和爸爸都覺得"
-	line "狩獵地帶超棒的！"
+	text "パパも私もサファリ"
+	line "ゾーン大好きよ！"
 	done
 
 SSAnne2FG1BrunetteScriptText:
-	text "船長看起來"
-	line "臉色很差，"
-	cont "好像很不舒服！"
+	text "船長さん"
+	line "顔色が悪くて"
+	cont "苦しそうだよ！"
 	done
 
 SSAnne2FG1BeautyScriptText:
-	text "聽說很多人"
-	line "都會暈船！"
+	text "船酔いする人も"
+	line "多いんだってさ！"
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "我旅行了這麼多地方"
+	text "いろんな場所を旅して"
 	line "，"
-	cont "從沒見過睡成這樣的"
-	cont "寶可夢！"
-	para "大概就像這樣！"
+	cont "こんなに眠るポケモン"
+	cont "見たことないよ！"
+	para "こんな感じかな！"
 	done
 SSAnne2FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

@@ -83,57 +83,57 @@ FlowerShopRadio: ; unreferenced
 	jumpstd Radio2Script
 
 GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
-	text "你看過36號道路上那"
-	line "棵會扭來扭去的怪樹"
-	cont "嗎？"
-	para "我妹妹一聽到就興奮"
-	line "地跑去看……"
-	para "我好擔心……那不會很"
-	line "危險嗎？"
+	text "36番道路の"
+	line "うごく不思議な木を"
+	cont "見たことある？"
+	para "妹ったら聞いてすぐ"
+	line "見に行っちゃって……"
+	para "心配だわ……危なく"
+	line "ないのかしら？"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "你也想借灑水壺嗎？"
-	line "我可不希望你拿去做"
-	cont "什麼危險的事喔。"
+	text "じょうろ借りたいの？"
+	line "危ないことには"
+	cont "使ってほしくないな。"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "喔，你比小茜還厲害"
-	line "啊……"
-	para "那應該沒問題。這個"
-	line "傑尼龜灑水壺就借你"
-	cont "吧！"
+	text "あら アカネちゃんに"
+	line "勝ったのね……"
+	para "それなら安心だわ。"
+	line "ゼニガメじょうろを"
+	cont "貸してあげるね！"
 	done
 
 GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
-	text "千萬別做太危險的事"
-	line "喔！"
+	text "危ないことは"
+	line "しないでね！"
 	done
 
 GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText:
-	text "啦啦啦，啦啦啦啦。"
-	line "多喝點水吧，小可愛"
-	cont "們！"
+	text "ラララ ララララ。"
+	line "お水たくさん飲んでね"
+	cont "かわいいお花たち！"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "我跟姐姐說那棵會晃"
-	line "動的樹時，她說那很"
-	cont "危險。"
-	para "如果我能打贏小茜，"
-	line "不知道她會不會把灑"
-	cont "水壺借給我呢……"
+	text "お姉ちゃんに木のこと"
+	line "話したら危ないって"
+	cont "言われたの。"
+	para "アカネちゃんに勝てば"
+	line "じょうろを貸して"
+	cont "くれるかな……"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "哇，你打贏小茜了？"
-	line "好厲害！"
+	text "えっ アカネちゃんに"
+	line "勝ったの？すごい！"
 	done
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
-	text "原來那真的是一隻寶"
-	line "可夢啊！"
+	text "あれ本当に"
+	line "ポケモンだったんだ！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

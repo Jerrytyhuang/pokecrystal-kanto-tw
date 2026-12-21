@@ -323,163 +323,163 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "我最喜歡寶可夢了"
+	text "ポケモンが大好きさ！"
 	line "！"
 
-	para "這就是我開始收集"
-	line "、也會一直收集"
-	cont "寶可夢的原因！"
+	para "だから集め始めたし"
+	line "これからもずっと"
+	cont "集め続けるんだ！"
 	done
 
 PokemaniacBenBeatenText:
-	text "你怎麼能這樣對我"
+	text "なんてことするの！"
 	line "？"
 	done
 
 PokemaniacBenAfterBattleText:
-	text "除了寶可夢之外，"
-	line "我還喜歡什麼呢？"
+	text "ポケモンのほかに"
+	line "好きなものがあるか？"
 
-	para "廣播裡的胡桃呀。"
-	line "她一定很可愛！"
+	para "ラジオのクルミさ。"
+	line "きっと可愛いぞ！"
 	done
 
 PokemaniacBrentSeenText:
-	text "嘿！你有沒有什麼"
-	line "稀有的寶可夢啊？"
+	text "おっ 珍しいポケモン"
+	line "持ってないかい？"
 	done
 
 PokemaniacBrentBeatenText:
-	text "喔，我可憐的寶貝"
-	line "寶可夢們！"
+	text "ああ かわいそうな"
+	line "ポケモンたち！"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "只要能擁有一隻"
-	line "稀有的寶可夢，我"
-	cont "就心滿意足了。"
+	text "珍しいポケモンを"
+	line "1匹持っていれば"
+	cont "満足なんだ。"
 	done
 
 PokemaniacRonSeenText:
-	text "你聽聽看嘛！"
+	text "ねえ聞いてよ！"
 
-	para "有個叫<RIVAL>的"
-	line "傢伙竟然嘲笑我的"
-	cont "寶可夢！"
+	para "<RIVAL>ってやつが"
+	line "ぼくのポケモンを"
+	cont "バカにしたんだ！"
 
-	para "可惡！我的寶可夢"
-	line "明明很棒啊！"
+	para "くそっ！"
+	line "じまんのポケモンなのに"
 	done
 
 PokemaniacRonBeatenText:
-	text "我的尼多王表現得"
-	line "挺不錯的嘛！"
+	text "おれのニドキング"
+	line "いい動きだろ！"
 	done
 
 PokemaniacRonAfterBattleText:
-	text "每個人喜歡不同"
-	line "類型的寶可夢，這"
-	cont "並沒有錯。"
+	text "人それぞれ好きな"
+	line "ポケモンがちがうのは"
+	cont "当たり前さ。"
 
-	para "寶可夢並不是只要"
-	line "擁有最強的那隻"
-	cont "就好了。"
+	para "一番強い子だけを"
+	line "持っていればいいわけ"
+	cont "じゃないんだよ。"
 	done
 
 FisherMarvinSeenText:
-	text "我最近陷入低潮了"
+	text "最近スランプでさ。"
 	line "。"
 
-	para "也許是釣具的問題"
-	line "吧。"
+	para "釣り具が悪いの"
+	line "かなあ。"
 
-	para "來場對戰轉換一下"
-	line "心情吧！"
+	para "ひと勝負して"
+	line "気分転換しようぜ！"
 	done
 
 FisherMarvinBeatenText:
-	text "雖然輸了，但心情"
-	line "還是變好多了。"
+	text "負けたけど"
+	line "気分が晴れたよ。"
 	done
 
 FisherMarvinAfterBattleText:
-	text "鋼鐵做的誘餌球"
-	line "最適合拿來收服"
-	cont "釣上來的寶可夢。"
+	text "はがねのルアーボール"
+	line "は釣ったポケモンを"
+	cont "捕まえるのに最適だ。"
 
-	para "效果比高級球還要"
-	line "好得多喔。"
+	para "ハイパーボールより"
+	line "ずっと効くぞ。"
 	done
 
 CamperSpencerSeenText:
-	text "跟寶可夢一起可以"
-	line "做這麼多事，真是"
-	cont "超級好玩的！"
+	text "ポケモンとできること"
+	line "ってたくさんあって"
+	cont "すっごく楽しいよね！"
 	done
 
 CamperSpencerBeatenText:
-	text "輸掉一點都不好玩"
+	text "負けは楽しくないよ。"
 	line "……"
 	done
 
 CamperSpencerAfterBattleText:
-	text "憤怒之湖到底發生"
-	line "什麼事了？"
+	text "いかりの湖で"
+	line "何が起きたんだろう？"
 
-	para "我們原本打算去"
-	line "那裡露營的呢。"
+	para "キャンプに行く"
+	line "予定だったのに。"
 	done
 
 PicnickerTiffanySeenText:
-	text "你也要去憤怒之湖"
-	line "嗎？"
+	text "きみもいかりの湖へ"
+	line "行くのかい？"
 
-	para "先一起玩一下吧！"
+	para "その前に遊ぼうぜ！"
 	done
 
 PicnickerTiffanyBeatenText:
-	text "哎呀，玩過頭了！"
+	text "あっ 遊びすぎた！"
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "我正在跟寶可夢"
-	line "一起野餐喔。"
+	text "ポケモンと"
+	line "ピクニック中なの。"
 
-	para "要加入我們嗎？"
+	para "いっしょにする？"
 	done
 
 PicnickerTiffanyClefairyText:
-	text "我的皮皮是不是"
-	line "全世界最可愛的"
-	cont "寶可夢呢？"
+	text "わたしのピッピって"
+	line "世界で一番"
+	cont "可愛いでしょ？"
 	done
 
 Route43Sign1Text:
-	text "43號道路"
+	text "43番道路"
 
-	para "憤怒之湖 － 卡吉鎮"
+	para "いかりの湖ーチョウジ"
 	done
 
 Route43Sign2Text:
-	text "43號道路"
+	text "43番道路"
 
-	para "憤怒之湖 － 卡吉鎮"
+	para "いかりの湖ーチョウジ"
 	done
 
 Route43TrainerTipsText:
-	text "訓練家小知識"
+	text "おとくな掲示板"
 
-	para "所有寶可夢依據"
-	line "屬性不同，各有"
-	cont "優缺點。"
+	para "すべてのポケモンには"
+	line "タイプによる"
+	cont "有利不利がある。"
 
-	para "如果屬性不同，"
-	line "等級較高的寶可夢"
-	cont "也可能會輸掉。"
+	para "相性が悪いと"
+	line "レベルが高くても"
+	cont "負けることがあるぞ。"
 
-	para "記住哪些屬性對"
-	line "自己寶可夢有利或"
-	cont "不利吧。"
+	para "どのタイプが有利か"
+	line "不利かしっかり"
+	cont "覚えておこう。"
 	done
 
 Route43_MapEvents:

@@ -43,49 +43,49 @@ TohjoFallsCaveRadioScript:
 	end
 
 TohjoFallsCaveGiovanniIntroText:
-	text "沒想到會有人找到"
-	line "瀑布上方的小洞。"
+	text "たきのうえのほらあなを"
+	line "みつけるとはな。"
 
-	para "……聽到了嗎？"
-	line "收音機裡的呼喚。"
+	para "……きこえるか？"
+	line "ラジオからのよびかけが"
 
-	para "火箭隊雖已解散，"
-	line "但我的力量仍在。"
+	para "ロケットだんはきえても"
+	line "オレのちからはそのまま"
 
-	para "要再次接受"
-	line "坂木的挑戰嗎？"
+	para "もういちどサカキに"
+	line "いどむかくごはあるか？"
 	done
 
 TohjoFallsCaveGiovanniAcceptText:
-	text "很好！"
-	line "讓我見識你的實力！"
+	text "いいだろう！"
+	line "じつりょくをみせろ！"
 	done
 
 TohjoFallsCaveGiovanniWinText:
-	text "……真是精彩！"
-	line "不愧是能來到這的"
-	cont "訓練家。"
+	text "……みごとだ！"
+	line "ここまでたどりついた"
+	cont "ここまでの腕前だな。"
 	done
 
 TohjoFallsCaveGiovanniAfterText:
-	text "只要這台收音機"
-	line "還在響著，"
+	text "このラジオがなりつづけ"
+	line "ているかぎり、"
 
-	para "我就會留在這裡，"
-	line "隨時等著你挑戰。"
+	para "オレはここでいつでも"
+	line "おまえをまちつづける。"
 	done
 
 TohjoFallsCaveGiovanniDeclineText:
-	text "準備好了，"
-	line "就再來找我吧。"
+	text "じゅんびができたら"
+	line "またやってこい。"
 	done
 
 TohjoFallsCaveRadioText:
-	text "滋滋……滋滋……"
-	line "這裡是火箭隊廣播"
+	text "ザザッ……ザザッ……"
+	line "ロケットだんほうそうだ"
 
-	para "坂木老大……"
-	line "請快回來……"
+	para "サカキさま……"
+	line "どうかおかえりください"
 	done
 
 TohjoFallsCave_MapEvents:

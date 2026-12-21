@@ -137,75 +137,75 @@ MountMoonRivalMovementAfter:
 	step_end
 
 MountMoonEthanTextBefore:
-	text "響：<PLAYER>！"
-	line "好久不見了！"
-	para "既然來到月見山，"
-	line "就讓我也用鍛鍊好的"
-	cont "隊伍跟你再戰一場！"
+	text "ヒビキ「<PLAYER>！"
+	line "ひさしぶりだね！"
+	para "おつきみやまに"
+	line "きたんだしきたえた"
+	cont "チームでしょうぶだ！"
 	done
 
 MountMoonEthanTextWin:
-	text "響：呼……"
-	line "果然還是差一點！"
+	text "ヒビキ「ふう……"
+	line "あとすこしだったのに"
 	done
 
 MountMoonEthanTextLoss:
-	text "響：太好了！"
-	line "我也成長不少吧！"
+	text "ヒビキ「やったー！"
+	line "ぼくもせいちょうした"
 	done
 
 MountMoonEthanTextAfter:
-	text "響：跟夥伴一起"
-	line "變強的感覺真好。"
-	para "下次在石英高原"
-	line "再一決勝負吧！"
+	text "ヒビキ「ポケモンと"
+	line "つよくなるのはいい。"
+	para "つぎはセキエイこうげ"
+	line "んでしょうぶしよう！"
 	done
 
 MountMoonRivalTextBefore:
 	text "<……> <……> <……>"
 
-	para "好久不見了，"
+	para "ひさしぶりだな、"
 	line "<PLAYER>。"
 
-	para "…輸給你之後，"
-	line "我一直思考自己"
-	cont "缺少了什麼…"
+	para "…まけてからずっと"
+	line "自分にたりないものを"
+	cont "かんがえていた…"
 
-	para "現在我找到了答案。"
-	line "讓你見識看看吧！"
+	para "やっとこたえが出た。"
+	line "みせてやろう！"
 	done
 
 MountMoonRivalTextWin:
 	text "<……> <……> <……>"
 
-	para "我以為已經把寶可夢"
-	line "培育到最好了…"
+	para "さいこうにそだてた"
+	line "つもりだったのに…"
 
-	para "…結果還是不夠…"
+	para "…まだたりないのか…"
 	done
 
 MountMoonRivalTextAfter:
 	text "<……> <……> <……>"
 
-	para "…你贏得堂堂正正。"
-	line "我認輸了。"
+	para "…どうどうとした"
+	line "しょうりだ。まけた。"
 
-	para "但這還沒結束！"
-	line "有這群夥伴支持我，"
-	cont "我會變得更強。"
+	para "だがおわりじゃない！"
+	line "このなかまがいれば"
+	cont "もっとつよくなれる。"
 
-	para "總有一天，"
-	line "我一定會贏過你！"
+	para "いつかぜったいに"
+	line "おまえにかってやる！"
 	done
 
 MountMoonRivalTextLoss:
 	text "<……> <……> <……>"
 
-	para "我還清對你的債了。"
+	para "かりはかえしたぞ。"
 
-	para "我要和夥伴一起"
-	line "打倒冠軍，成為"
-	cont "世界最強的訓練家！"
+	para "なかまといっしょに"
+	line "チャンピオンをたおし"
+	cont "せかいさいきょうだ！"
 	done
 
 MountMoon_MapEvents:

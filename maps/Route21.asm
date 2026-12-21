@@ -42,45 +42,45 @@ TrainerFisherArnold:
 	end
 
 SwimmermSethSeenText:
-	text "看到陸地了！繼續"
-	line "加油！"
+	text "陸が見えたぞ！"
+	line "あと少しだ！"
 	done
 
 SwimmermSethBeatenText:
-	text "咕嚕…"
+	text "ぶくぶく…"
 	done
 
 SwimmermSethAfterBattleText:
-	text "紅蓮島的火山上有"
-	line "個很囂張的傢伙。"
+	text "グレンの火山に"
+	line "生意気な奴がいた。"
 	done
 
 SwimmerfNikkiSeenText:
-	text "如果我贏了，你要"
-	line "幫我擦防曬油喔！"
+	text "私が勝ったら"
+	line "日焼け止め塗ってね！"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "好擔心會曬傷…"
+	text "日焼けが心配よ…"
 	done
 
 SwimmerfNikkiAfterBattleText:
-	text "我得小心別被太陽"
-	line "曬出斑來才行。"
+	text "日に焼けてシミに"
+	line "ならないようにしなきゃ"
 	done
 
 FisherArnoldSeenText:
-	text "釣魚釣得有點無聊"
-	line "來對戰吧！"
+	text "釣りに飽きたから"
+	line "勝負しようぜ！"
 	done
 
 FisherArnoldBeatenText:
-	text "徹底失敗…"
+	text "完敗だ…"
 	done
 
 FisherArnoldAfterBattleText:
-	text "我還是乖乖回去"
-	line "釣魚吧…"
+	text "大人しく釣りに"
+	line "戻るよ…"
 	done
 
 Route21_MapEvents:

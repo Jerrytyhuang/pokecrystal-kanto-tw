@@ -30,17 +30,17 @@ Route26HealHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 Route26HealHouseRestAWhileText:
-	text "你的寶可夢"
-	line "看起來有點累了。"
-	para "讓牠們休息一下"
-	line "比較好。"
+	text "きみのポケモン"
+	line "疲れてるみたいね。"
+	para "少し休ませて"
+	line "あげるといいよ。"
 	done
 
 Route26HealHouseKeepAtItText:
-	text "好了！"
-	para "你的寶可夢"
-	line "看起來很有精神！"
-	para "繼續加油吧！"
+	text "よし！"
+	para "きみのポケモン"
+	line "すっかり元気よ！"
+	para "がんばってね！"
 	done
 
 Route26HealHouse_MapEvents:

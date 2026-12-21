@@ -1,148 +1,148 @@
 BrentRareTradeText:
-	text "對了，我前陣子透"
-	line "過交換拿到一隻超"
-	cont "稀有的寶可夢。"
+	text "そういえばこのまえ"
+	line "こうかんでめずらしい"
+	cont "ポケモンもらったんだ。"
 
-	para "想知道是什麼嗎？"
+	para "なにかしりたいか？"
 
-	para "嘿嘿，這是秘密！"
+	para "へへ、ひみつだよ！"
 	done
 
 BrentDefeatedMonText:
-	text "對了，我剛才打倒"
-	line "一隻野生的"
+	text "そういえばさっき"
+	line "やせいの"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "不夠稀有，所以我"
-	line "連抓都懶得抓。"
+	para "レアじゃないから"
+	line "つかまえなかったぜ。"
 	done
 
 BrentLostAMonText:
-	text "對了，大約一小時"
-	line "前我看到一隻稀有"
-	cont "寶可夢。"
+	text "そういえば1じかん"
+	line "まえにレアなポケモンを"
+	cont "みかけたんだ。"
 
-	para "那是我第一次親眼"
-	line "見到，但我身上沒"
-	cont "帶精靈球……"
+	para "はじめてみたのに"
+	line "ボールをもって"
+	cont "なかったんだよ……"
 
-	para "正輝會不會笑我犯"
-	line "這種錯呢？"
+	para "マサキにわらわれ"
+	line "ちゃうかなあ。"
 	done
 
 BrentBattleRematchText:
-	text "你跟平常一樣很閒"
-	line "吧？"
+	text "どうせいつもみたいに"
+	line "ひまなんだろう？"
 
-	para "想不想來對戰一場"
+	para "しょうぶしないか？"
 	line "？"
 
-	para "這是見識我稀有寶"
-	line "可夢的大好機會，"
-	cont "保證值回票價！"
+	para "オレのレアポケモンを"
+	line "おがめるチャンスだぞ！"
+	cont "おトクだぜ！"
 
-	para "地點你知道的——"
-	line "就在@"
+	para "ばしょはいつもの"
+	line "そこ、@"
 	text_ram wStringBuffer5
 	text "。"
 	done
 
 BrentHangUpText:
-	text "那就先這樣囉。"
+	text "それじゃあな。"
 	done
 
 BrentFatherGossipText:
-	text "你知道嗎……？"
-	line "聽說正輝的爸爸也"
+	text "しってたか……？"
+	line "マサキのとうちゃんも"
 
-	para "是位很厲害的怪獸"
-	line "狂喔。"
+	para "すごいポケモンマニア"
+	line "らしいぜ。"
 	done
 
 BrentGrandpaGossipText:
-	text "你知道嗎……？"
-	line "聽說正輝的爺爺並"
+	text "しってたか……？"
+	line "マサキのじいちゃんは"
 
-	para "不是怪獸狂喔。"
+	para "マニアじゃないらしいぜ"
 	done
 
 BrentGoldenrodGossipText:
-	text "你知道嗎……？"
-	line "正輝原本是滿金市"
-	cont "出身的喔。"
+	text "しってたか……？"
+	line "マサキはもともと"
+	cont "コガネしゅっしんだぜ。"
 	done
 
 BrentRoute25GossipText:
-	text "你知道嗎……？"
-	line "正輝現在好像住在"
+	text "しってたか……？"
+	line "マサキはいまカントーの"
 
-	para "關都的25號道路喔"
+	para "25ばんどうろにいるぜ"
 	line "。"
 	done
 
 BrentAbraGossipText:
-	text "你知道嗎……？"
-	line "聽說正輝第一隻收"
+	text "しってたか……？"
+	line "マサキがさいしょに"
 
-	para "服的寶可夢是凱西"
-	line "喔。"
+	para "つかまえたのはケーシィ"
+	line "らしいぜ。"
 	done
 
 BrentSisterGossipText:
-	text "你知道嗎……？"
-	line "正輝的妹妹好像不"
+	text "しってたか……？"
+	line "マサキのいもうとは"
 
-	para "太會眨單眼喔。"
+	para "ウインクがにがてらしい"
 	done
 
 BrentMilkGossipText:
-	text "你知道嗎……？"
-	line "聽說正輝討厭牛奶"
+	text "しってたか……？"
+	line "マサキはぎゅうにゅうが"
 
-	para "，完全不敢喝喔。"
+	para "だいっきらいらしいぜ。"
 	done
 
 BrentBattlingGossipText:
-	text "你知道嗎……？"
-	line "正輝好像不太擅長"
+	text "しってたか……？"
+	line "マサキはしょうぶが"
 
-	para "寶可夢對戰喔。"
+	para "にがてらしいぜ。"
 	done
 
 BrentFlowerShopGossipText:
-	text "你知道嗎……？"
-	line "正輝似乎很喜歡花"
+	text "しってたか……？"
+	line "マサキははなやの"
 
-	para "店的那位大姊姊喔"
+	para "おねえさんがすきらしい"
 	line "。"
 	done
 
 BrentKimonoGirlGossipText:
-	text "你知道嗎……？"
-	line "聽說正輝的媽媽以"
+	text "しってたか……？"
+	line "マサキのかあちゃんは"
 
-	para "前曾是舞伎喔。"
+	para "むかしまいこはんだって"
 	done
 
 BrentSorryImTooBusyText:
-	text "你想聽關於正輝的"
-	line "八卦嗎？"
+	text "マサキのウワサを"
+	line "ききたいのか？"
 
-	para "抱歉，我現在太忙"
-	line "了沒空理你。"
+	para "わりい、いまは"
+	line "いそがしいんだ。"
 
-	para "等我有空再打給你"
-	line "吧。"
+	para "またひまなときに"
+	line "でんわするよ。"
 	done
 
 BrentReminderText:
-	text "你想看我的稀有寶"
-	line "可夢對吧。"
+	text "オレのレアポケモンを"
+	line "みたいんだろう？"
 
-	para "快點趕來"
+	para "はやく"
 	line "@"
 	text_ram wStringBuffer5
-	text "吧。"
+	text "こいよ。"
 	done

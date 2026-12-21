@@ -1,10 +1,10 @@
-	db "污泥@" ; species name
+	db "ヘドロ@" ; species name
 	dw 12, 300 ; height (dm), weight (hg)
 
-	db   "隨著牠移動的腳步，"
-	next "體內會不斷滲出"
-	next "極為強烈的劇毒，"
+	db   "移動するたびに体から"
+	next "強烈な猛毒が"
+	next "染み出してくる。"
 
-	page "導致牠所經過的"
-	next "土地長達三年都"
-	next "變得寸草不生。@"
+	page "通りすぎた土地には"
+	next "3年間も草木が"
+	next "生えなくなる。@"

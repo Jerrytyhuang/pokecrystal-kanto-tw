@@ -49,123 +49,123 @@ TrainerRockTunnelB1FG1PokemaniacC:
 	jumptextfaceplayer TrainerRockTunnelB1FG1PokemaniacCAfterText
 
 TrainerRockTunnelB1FG1PicnickerASeenText:
-	text "登山客會留下樹枝"
-	line "當作路標。"
+	text "やまおとこは　えだを"
+	line "めじるしにのこすんだ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerABeatenText:
-	text "噢！"
-	line "我盡力了！"
+	text "おおっ！"
+	line "ぜんりょくをだしたぞ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerAAfterText:
-	text "我想回家！"
+	text "いえに　かえりたい！"
 	done
 
 TrainerRockTunnelB1FG1HikerASeenText:
-	text "哈哈哈！你能"
-	line "勝過我的力量嗎？"
+	text "ハハハ！オレの力に"
+	line "かてるかな？"
 	done
 
 TrainerRockTunnelB1FG1HikerABeatenText:
-	text "唉呀！"
-	line "力氣輸了！"
+	text "うわあ！"
+	line "ちからまけした！"
 	done
 
 TrainerRockTunnelB1FG1HikerAAfterText:
-	text "我喜歡靠蠻力，"
-	line "因為我討厭動腦！"
+	text "力わざがすきなんだ"
+	line "考えるのはにがてだ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacASeenText:
-	text "你有寶可夢圖鑑？"
-	line "我也想要一本！"
+	text "ポケモン図鑑もってる？"
+	line "ぼくも　ほしいなあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacABeatenText:
-	text "可惡！"
-	line "我好羨慕！"
+	text "くっそー！"
+	line "うらやましい！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacAAfterText:
-	text "等你完成圖鑑，"
-	line "可以送給我嗎？"
+	text "ずかんがかんせいしたら"
+	line "ぼくにも　くれる？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBSeenText:
-	text "你知道"
-	line "角色扮演玩家嗎？"
+	text "コスプレイヤーって"
+	line "しってるかい？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBBeatenText:
-	text "好吧，"
-	line "就這樣了。"
+	text "まあ"
+	line "そんなもんさ。"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBAfterText:
-	text "角色扮演玩家會"
-	line "打扮成寶可夢來玩。"
+	text "コスプレの人はポケモン"
+	line "のかっこうであそぶんだ"
 	done
 
 TrainerRockTunnelB1FG1HikerBSeenText:
-	text "我的寶可夢招式"
-	line "會讓你哭出來！"
+	text "ぼくのポケモンのわざで"
+	line "なかせて　やるぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerBBeatenText:
-	text "我認輸！"
-	line "你的技術比我好！"
+	text "まいった！"
+	line "きみのうでまえが上だ"
 	done
 
 TrainerRockTunnelB1FG1HikerBAfterText:
-	text "在山裡常常能找到"
-	line "岩石屬性的寶可夢。"
+	text "やまには　いわタイプの"
+	line "ポケモンがよくいるぞ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBSeenText:
-	text "我不常來這裡，"
-	line "不過我會跟你打！"
+	text "あまりここはこないが"
+	line "しょうぶ　してやるよ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBBeatenText:
-	text "噢！"
-	line "我輸了！"
+	text "おおっ！"
+	line "まけたぞ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBAfterText:
-	text "我喜歡小隻的寶可夢"
+	text "小さいポケモンがすき！"
 	line "，"
-	cont "大隻的太可怕了！"
+	cont "大きいのはこわいもん！"
 	done
 
 TrainerRockTunnelB1FG1HikerCSeenText:
-	text "用你最強的招式"
-	line "打過來吧！"
+	text "とっておきの　わざで"
+	line "かかってこいよ！"
 	done
 
 TrainerRockTunnelB1FG1HikerCBeatenText:
-	text "全力"
-	line "出擊了！"
+	text "ぜんりょく"
+	line "だしたぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerCAfterText:
-	text "我會把寶可夢練到"
-	line "能打敗你的，小子！"
+	text "おまえに　かてるように"
+	line "きたえ直すぜ、ボウズ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCSeenText:
-	text "我在家都會"
-	line "畫寶可夢。"
+	text "いえでは　いつも"
+	line "ポケモンを描いてるんだ"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCBeatenText:
-	text "呼！"
-	line "我累壞了！"
+	text "ふう！"
+	line "つかれたあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCAfterText:
-	text "我是畫家，"
-	line "不是戰士。"
+	text "ぼくは　えかきだ。"
+	line "せんしじゃないよ。"
 	done
 RockTunnelB1FGen1_MapEvents:
 	db 0, 0 ; filler

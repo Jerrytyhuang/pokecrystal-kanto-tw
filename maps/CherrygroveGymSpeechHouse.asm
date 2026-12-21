@@ -17,21 +17,21 @@ CherrygroveGymSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CherrygroveGymSpeechHousePokefanMText:
-	text "你想知道自己"
-	line "身為寶可夢訓練家"
-	cont "有多少實力嗎？"
-	para "那就去城都各地的"
-	line "寶可夢道館"
-	cont "收集徽章吧。"
+	text "トレーナーとしての"
+	line "じつりょくを"
+	cont "しりたいのかい？"
+	para "それならジョウトの"
+	line "ポケモンジムをまわって"
+	cont "バッジをあつめな。"
 	done
 
 CherrygroveGymSpeechHouseBugCatcherText:
-	text "等我長大，"
-	line "我要當道館館主！"
-	para "我讓我的寶可夢"
-	line "跟朋友的寶可夢"
-	cont "對戰，好讓牠們"
-	cont "變得更強！"
+	text "大きくなったら"
+	line "ジムリーダーになるぞ！"
+	para "ともだちのポケモンと"
+	line "しょうぶして"
+	cont "つよくしているん"
+	cont "だよ！"
 	done
 
 CherrygroveGymSpeechHouse_MapEvents:

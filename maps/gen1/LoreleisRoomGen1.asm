@@ -74,41 +74,41 @@ E4G1StepUpMovement:
 
 
 LoreleiG1IntroText:
-	text "歡迎來到"
-	line "寶可夢聯盟！"
-	para "我是四天王的"
-	line "科拿！"
-	para "說到冰屬性的"
-	line "寶可夢，"
-	cont "沒有人能贏過我！"
-	para "冰凍類招式"
-	line "可是很強的！"
-	para "你的寶可夢"
-	line "一旦被凍住，"
-	cont "就只能任我"
-	cont "宰割了！"
-	para "哈哈哈！"
-	line "準備好了嗎？"
+	text "ようこそ"
+	line "ポケモンリーグへ！"
+	para "わたしは四天王の"
+	line "カンナよ！"
+	para "こおりタイプの"
+	line "ポケモンなら"
+	cont "わたしは負けないわ！"
+	para "こおりの技は"
+	line "強力なのよ！"
+	para "あなたのポケモンも"
+	line "凍ってしまえば"
+	cont "あとはわたしの"
+	cont "思いのままよ！"
+	para "ふふふっ！"
+	line "準備はいいかしら？"
 	done
 
 LoreleiG1WinText:
-	text "你怎麼"
-	line "敢！"
+	text "よくも"
+	line "やってくれたわね！"
 	prompt
 
 LoreleiG1AfterText:
-	text "你比我想像的"
-	line "還要強！"
-	cont "繼續前進吧！"
-	para "你只是嘗到了"
-	line "寶可夢聯盟"
-	cont "實力的一點"
-	cont "滋味而已！"
+	text "思ったより"
+	line "手ごわいようね！"
+	cont "さあ進みなさい！"
+	para "でもポケモンリーグの"
+	line "本当の恐ろしさは"
+	cont "これから味わうことに"
+	cont "なるわよ！"
 	done
 
 E4G1DontRunAwayText:
-	text "某人的聲音："
-	line "不要逃跑！"
+	text "誰かの声:"
+	line "逃げるな！"
 	done
 LoreleisRoomGen1_MapEvents:
 	db 0, 0 ; filler

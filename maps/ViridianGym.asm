@@ -62,95 +62,95 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "青綠：呦！你終於"
-	line "來到這裡了啊？"
+	text "グリーン：よう！"
+	line "ついにここまで来たか"
 
-	para "在紅蓮島的時候"
-	line "我沒什麼興致，"
+	para "グレン島では"
+	line "気乗りがしなかったが"
 
-	para "但現在我已經準備"
-	line "好跟你對戰了！"
+	para "今は戦う準備が"
+	line "バッチリできてるぜ！"
 
 	para "……"
 
-	para "你說你已經征服了"
-	line "城都所有的道館？"
+	para "ジョウトのジムを"
+	line "全部制覇したって？"
 
-	para "哼！看來城都的"
-	line "道館也沒什麼"
-	cont "了不起嘛。"
+	para "ふん！ジョウトの"
+	line "ジムもたいした"
+	cont "ことないな。"
 
-	para "別介意啊，"
+	para "悪く思うなよ、"
 
-	para "現在就用對戰來"
-	line "看看你有沒有"
-	cont "真本事！"
+	para "実力があるか"
+	line "勝負で確かめて"
+	cont "やるぜ！"
 
-	para "準備好了嗎，"
-	line "城都冠軍？"
+	para "覚悟はいいか、"
+	line "ジョウトの王者よ？"
 	done
 
 LeaderBlueWinText:
-	text "青綠：什麼？"
+	text "グリーン：なんだと？"
 
-	para "我怎麼可能會"
-	line "輸給你……"
+	para "この俺が"
+	line "負けるなんて…"
 
 	para "……"
 
-	para "嘖，好吧……"
-	line "拿去吧——"
-	cont "這是綠色徽章。"
+	para "ちっ、仕方ない…"
+	line "持ってけ——"
+	cont "グリーンバッジだ。"
 	done
 
 Text_ReceivedEarthBadge:
-	text "<PLAYER>獲得了"
-	line "綠色徽章！"
+	text "<PLAYER>は"
+	line "グリーンバッジ入手！"
 	done
 
 LeaderBlueAfterText:
-	text "青綠：……"
+	text "グリーン：……"
 
-	para "好吧，是我看走眼。"
-	line "你確實有真本事，"
-	cont "是個好訓練家。"
+	para "俺の見込み違いだ。"
+	line "確かに腕のある"
+	cont "トレーナーだな。"
 
-	para "但總有一天我一定"
-	line "會打敗你的！"
+	para "だがいつか必ず"
+	line "お前を倒してやる！"
 
-	para "可別忘了喔！"
+	para "忘れるなよ！"
 	done
 
 LeaderBlueEpilogueText:
-	text "青綠：聽好了。"
+	text "グリーン：いいか。"
 
-	para "在我打敗你之前，"
-	line "你可不准先輸給"
-	cont "別人喔！知道嗎？"
+	para "俺が倒すまで"
+	line "他の奴に負けんじゃ"
+	cont "ねえぞ！わかったな？"
 	done
 
 ViridianGymGuideText:
-	text "呦！未來的冠軍！"
+	text "よう未来の王者！"
 
-	para "最近怎麼樣？"
-	line "看來你勢如破竹呢。"
+	para "調子はどうだ？"
+	line "絶好調みたいだな。"
 
-	para "這裡的道館館主，"
-	line "三年前可是跟冠軍"
-	cont "激烈對戰過的人。"
+	para "ここのリーダーは"
+	line "3年前王者と"
+	cont "激戦を繰り広げた男だ"
 
-	para "他可不是省油的燈。"
+	para "手強い相手だぞ。"
 
-	para "拿出你全部的實力"
-	line "去挑戰吧！"
+	para "全力で"
+	line "挑んでこい！"
 	done
 
 ViridianGymGuideWinText:
-	text "哇，你真的太強了…"
+	text "すごいな、お前…"
 
-	para "這是一場令人熱血"
-	line "澎湃的對戰，"
-	cont "我都快流淚了。"
+	para "涙が出そうなほど"
+	line "熱い勝負だったぜ。"
+	cont "感動したぞ。"
 	done
 
 ViridianGym_MapEvents:

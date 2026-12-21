@@ -69,9 +69,9 @@ SafariGateG1MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "正常 ¥500@"
+	db "ふつう ¥500@"
 	db "VIP ¥5000@"
-	db "不參加@"
+	db "やめる@"
 
 SafariGateG1BlockScript:
 	checkevent EVENT_SAFARI_PAID_G1
@@ -97,53 +97,53 @@ SafariGateG1SafariZoneWorker2Script:
 	jumptextfaceplayer SafariGateG1SafariZoneWorker2ScriptText
 
 SafariGateG1SafariZoneWorker2ScriptText:
-	text "狩獵地帶裡有"
-	line "４個區域。"
-	para "每個區域的"
-	line "寶可夢都不一樣。"
-	para "一般入場¥500"
-	line "限500步；VIP"
-	cont "¥5000無限步數！"
+	text "サファリゾーン には"
+	line "4つの エリアが ある。"
+	para "それぞれの エリアに"
+	line "違うポケモンがいる。"
+	para "ふつうは ¥500 で"
+	line "500ぽ まで。VIPは"
+	cont "¥5000 で むせいげん！"
 	done
 
 SafariGateG1WelcomeText:
-	text "歡迎來到"
-	line "狩獵地帶！"
+	text "ようこそ"
+	line "サファリゾーン へ！"
 	done
 
 SafariGateG1JoinText:
-	text "正常¥500限500步"
-	line "送30顆狩獵球！"
-	para "VIP¥5000無限步數"
-	line "且可用自己精靈球！"
-	para "要選哪一種？"
+	text "ふつう¥500 500ぽ まで"
+	line "サファリ球30こ付！"
+	para "VIP¥5000歩数無制限！"
+	line "じぶんの ボールも OK！"
+	para "どちらに しますか？"
 	done
 
 SafariGateG1NormalOkText:
-	text "祝你好運！"
-	line "給你30顆狩獵球，"
-	cont "限時500步喔！"
+	text "頑張ってくださいね！"
+	line "サファリボール30こ"
+	cont "500ぽ までですよ！"
 	done
 
 SafariGateG1VipOkText:
-	text "感謝購買VIP！"
-	line "無限步數，請盡情"
-	cont "抓寶可夢吧！"
+	text "VIPお買い上げ感謝！"
+	line "ほすうむせいげん で"
+	cont "たっぷり捕まえてね！"
 	done
 
 SafariGateG1NoMoneyText:
-	text "哎呀！"
-	line "錢不夠喔！"
+	text "あら！"
+	line "お金が足りませんよ！"
 	done
 
 SafariGateG1ComeAgainText:
-	text "好的！"
-	line "歡迎再來！"
+	text "わかりました！"
+	line "またのおこしを！"
 	done
 
 SafariGateG1StopText:
-	text "請先到櫃台"
-	line "付入場費喔！"
+	text "まず うけつけで"
+	line "おかねを はらってね！"
 	done
 SafariZoneGateGen1_MapEvents:
 	db 0, 0 ; filler

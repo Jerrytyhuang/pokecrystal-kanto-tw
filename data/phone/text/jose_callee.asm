@@ -1,70 +1,70 @@
 JoseAnswerPhoneText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAY_G>嗎？"
-	line "早安！"
+	para "あ、<PLAY_G>かい？"
+	line "おはよう！"
 	done
 
 JoseAnswerPhoneDayText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAY_G>嗎？"
-	line "嗨！"
+	para "あ、<PLAY_G>かい？"
+	line "やあ！"
 	done
 
 JoseAnswerPhoneNiteText:
-	text "你好，我是"
+	text "はい、こちら"
 	line "@"
 	text_ram wStringBuffer3
 	text "……"
 
-	para "啊，是<PLAY_G>嗎？"
-	line "晚安！"
+	para "あ、<PLAY_G>かい？"
+	line "こんばんは！"
 	done
 
 JoseGreetText:
-	text "啊，是<PLAY_G>嗎？"
+	text "あ、<PLAY_G>かい？"
 
-	para "嗶嗶！對，是我，"
+	para "ピピッ！そう、オレ、"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 JoseGreetDayText:
-	text "啊，是<PLAY_G>嗎？"
+	text "あ、<PLAY_G>かい？"
 
-	para "嗶嗶！對，是我，"
+	para "ピピッ！そう、オレ、"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 JoseGreetNiteText:
-	text "啊，是<PLAY_G>嗎？"
+	text "あ、<PLAY_G>かい？"
 
-	para "嗶嗶！對，是我，"
+	para "ピピッ！そう、オレ、"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 JoseGenericText:
-	text "你的寶可夢們狀態"
-	line "都還火熱嗎？"
+	text "きみのポケモンたちは"
+	line "ちょうしはどうだい？"
 
-	para "我的@"
+	para "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "精力太充沛了。"
+	line "げんきすぎてこまるよ。"
 
-	para "牠一旦飛出去，好"
-	line "一陣子都不會回來"
-	cont "呢。"
+	para "いちどとびだすと"
+	line "なかなかかえって"
+	cont "こないんだからな。"
 	done

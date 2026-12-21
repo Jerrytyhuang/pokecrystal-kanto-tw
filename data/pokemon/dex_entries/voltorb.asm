@@ -1,10 +1,10 @@
-	db "球@" ; species name
+	db "ボール@" ; species name
 	dw 5, 104 ; height (dm), weight (hg)
 
-	db   "在研究這種寶可夢"
-	next "的過程中，學者們"
-	next "驚訝地發現構成"
+	db   "このポケモンを研究"
+	next "した学者たちは、"
+	next "体を作っている成分が"
 
-	page "牠身體的成分在"
-	next "大自然裡根本"
-	next "找不到。@"
+	page "自然界にはまったく"
+	next "見つからないことに"
+	next "驚いたという。@"

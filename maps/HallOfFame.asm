@@ -65,37 +65,37 @@ HallOfFame_SlowlyApproachMachine:
 	step_end
 
 HallOfFame_LanceText:
-	text "阿渡：我已經"
-	line "好久沒有來到"
-	cont "這裡了。"
+	text "ワタル「ここへくるのは"
+	line "ひさしぶりだな。"
+	cont "そうここは。"
 
-	para "這裡是將歷代"
-	line "聯盟冠軍永遠銘記"
-	cont "下來的殿堂。"
+	para "歴代チャンピオンを"
+	line "えいえんにのこし続ける"
+	cont "ばしょだ。"
 
-	para "牠們勇敢的寶可夢"
-	line "也會一同被記錄"
-	cont "在這裡。"
+	para "その勇敢なポケモンも"
+	line "いっしょにきろくされる"
+	cont "のだ。"
 
-	para "今天，我們在這裡"
-	line "見證了一位新聯盟"
-	cont "冠軍的誕生……"
+	para "きょう、ここに"
+	line "新しいチャンピオンが"
+	cont "たんじょうした……"
 
-	para "一位對所有寶可夢"
-	line "都懷抱著關愛與"
-	cont "信任的訓練家。"
+	para "すべてのポケモンに"
+	line "あいじょうとしんらいを"
+	cont "いだくトレーナー。"
 
-	para "一位靠著毅力與"
-	line "決心獲得成功的"
-	cont "訓練家。"
+	para "どりょくとけついで"
+	line "しょうりをつかみとった"
+	cont "トレーナー。"
 
-	para "具備成為偉大冠軍"
-	line "一切條件的新任"
-	cont "聯盟冠軍！"
+	para "すぐれたチャンピオンの"
+	line "しかくをもつあたらしい"
+	cont "新チャンピオンだ！"
 
-	para "<PLAY_G>，請讓我"
-	line "將你和你的夥伴們"
-	cont "登錄進殿堂吧！"
+	para "<PLAY_G>、きみと"
+	line "仲間たちを殿堂入り"
+	cont "としてきろくしよう！"
 	done
 
 HallOfFame_MapEvents:

@@ -23,19 +23,19 @@ Route7SaffronGuardScript:
 	end
 
 Route7SaffronGuardPowerPlantText:
-	text "你聽說發電廠發生的"
-	line "意外了嗎？"
+	text "はつでんしょのじけん"
+	line "きいたか？"
 
-	para "它就在東邊，靠近"
-	line "紫苑鎮的地方。"
+	para "ひがしにあるシオンの"
+	line "ちかくさ。"
 	done
 
 Route7SaffronGuardSeriousText:
-	text "我很認真看待警衛"
-	line "這份工作喔。"
+	text "けいびのしごとは"
+	line "まじめにやってるぞ。"
 
-	para "嘿！你有圖鑑呢。"
-	line "好吧，你可以過去。"
+	para "おっ！ずかんがあるな。"
+	line "よし、とおっていいぞ。"
 	done
 
 Route7SaffronGate_MapEvents:

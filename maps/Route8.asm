@@ -76,85 +76,85 @@ Route8FruitTree:
 	fruittree FRUITTREE_ROUTE_8
 
 BikerDwayneSeenText:
-	text "我們是關都寶可夢"
-	line "聯盟的暴走族！"
+	text "カントーポケモン"
+	line "れんごうだ！"
 
-	para "要把你碾在輪子下！"
+	para "ひきつぶしてやるぜ！"
 	done
 
 BikerDwayneBeatenText:
-	text "對、對不起！"
+	text "ご、ごめんなさい！"
 	done
 
 BikerDwayneAfterBattleText:
-	text "關都寶可夢聯盟"
-	line "永遠不會倒下！"
+	text "カントーれんごうは"
+	line "ふめつだぞ！"
 	done
 
 BikerHarrisSeenText:
-	text "警察把地下通道"
-	line "封起來了！真火大！"
+	text "けいさつがちかつうろ"
+	line "ふうさしやがった！"
 	done
 
 BikerHarrisBeatenText:
-	text "請、請原諒我！"
+	text "ゆるしてくれ！"
 	done
 
 BikerHarrisAfterBattleText:
-	text "竟然輸給城都來的"
-	line "小鬼…"
+	text "ジョウトのがきに"
+	line "まけるとは…"
 	done
 
 BikerZekeSeenText:
-	text "我們是關都寶可夢"
-	line "聯盟！帥呆了！"
+	text "カントーポケモン"
+	line "れんごう！最高だぜ！"
 	done
 
 BikerZekeBeatenText:
-	text "哇啊！抱歉！"
+	text "うわっ！すみません！"
 	done
 
 BikerZekeAfterBattleText:
-	text "今後我們會盡量"
-	line "不打擾別人的…"
+	text "これからはめいわくを"
+	line "かけないようにする…"
 	done
 
 SupernerdSamSeenText:
-	text "磁浮列車到底是"
-	line "怎麼跑起來的？"
+	text "リニアはどうやって"
+	line "はしっているんだ？"
 	done
 
 SupernerdSamBeatenText:
-	text "我只是想看一看"
-	line "磁浮列車嘛…"
+	text "リニアをちょっと"
+	line "みたかっただけだよ…"
 	done
 
 SupernerdSamAfterBattleText:
-	text "磁鐵的力量真驚人！"
+	text "じしゃくのちからは"
 	done
 
 SupernerdTomSeenText:
-	text "嗯…你收集了不少"
-	line "道館徽章呢。"
+	text "すごいな！"
+	line "ふん…バッジを"
 	done
 
 SupernerdTomBeatenText:
-	text "果然如我所料…"
-	line "你很強！"
+	text "ずいぶんあつめたな。"
+	line "やっぱりつよいか…"
 	done
 
 SupernerdTomAfterBattleText:
-	text "道館徽章在對戰中"
-	line "能帶來許多優勢。"
+	text "ジムバッジがあると"
+	line "しょうぶでゆうりだな"
 	done
 
 Route8LockedDoorText:
-	text "門鎖上了…"
+	text "かぎがかかってる…"
 	done
 
 Route8UndergroundPathSignText:
-	text "傳單已經破掉了。"
-	line "看不清楚上面的字…"
+	text "チラシはやぶれて"
+	line "よめない…"
 	done
 
 Route8_MapEvents:

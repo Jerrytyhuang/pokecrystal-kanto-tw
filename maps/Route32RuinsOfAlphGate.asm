@@ -18,22 +18,22 @@ Route32RuinsOfAlphGateYoungsterScript:
 	jumptextfaceplayer Route32RuinsOfAlphGateYoungsterText
 
 Route32RuinsOfAlphGateOfficerText:
-	text "阿露福遺跡"
-	para "可以參觀、觸摸的"
-	line "觀光景點。"
-	para "請務必進來看看！"
+	text "アルフの いせき"
+	para "みて さわれる"
+	line "かんこう スポット。"
+	para "よって いってね！"
 	done
 
 Route32RuinsOfAlphGatePokefanMText:
-	text "你在研究遺跡嗎？"
-	para "看來是未來的"
-	line "科學家呢。"
+	text "いせき けんきゅう？"
+	para "みらいの かがくしゃ"
+	line "みたい だね。"
 	done
 
 Route32RuinsOfAlphGateYoungsterText:
-	text "石板上有圖畫。"
-	para "我試著移動它們。"
-	line "不知道那是什麼。"
+	text "せきばんに えがある。"
+	para "うごかして みたけど"
+	line "なんだろう な。"
 	done
 
 Route32RuinsOfAlphGate_MapEvents:

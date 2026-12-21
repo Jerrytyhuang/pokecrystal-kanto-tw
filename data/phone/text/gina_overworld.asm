@@ -1,63 +1,63 @@
 GinaAskNumber1Text:
-	text "只要看到強大的訓"
-	line "練家，我就想當他"
-	cont "們的啦啦隊。"
+	text "つよい トレーナーを"
+	line "みると おうえん"
+	cont "したく なるの。"
 
-	para "我散步的時候偶爾"
-	line "會撿到道具。"
+	para "さんぽの ときに"
+	line "どうぐを ひろうの。"
 
-	para "如果撿到什麼，就"
-	line "送給你吧！"
+	para "なにか ひろったら"
+	line "きみに あげるよ！"
 
-	para "願意把電話號碼給"
-	line "我嗎？"
+	para "でんわばんごうを"
+	line "おしえて くれる？"
 
-	para "一撿到東西我就馬"
-	line "上打給你。"
+	para "ひろったら すぐに"
+	line "でんわ するから。"
 	done
 
 GinaAskNumber2Text:
-	text "只要撿到道具就送"
-	line "給你喔！"
+	text "どうぐを ひろったら"
+	line "きみに あげるよ！"
 
-	para "願意把電話號碼給"
-	line "我嗎？"
+	para "でんわばんごうを"
+	line "おしえて くれる？"
 	done
 
 GinaNumberAcceptedText:
-	text "一撿到東西我就馬"
-	line "上打給你！"
+	text "ひろったら すぐに"
+	line "でんわ するから！"
 	done
 
 GinaNumberDeclinedText:
-	text "這樣啊？沒關係，"
-	line "我還是會替你加油"
-	cont "的！"
+	text "そう？ いいよ、"
+	line "ずっと おうえん"
+	cont "してる からね！"
 	done
 
 GinaPhoneFullText:
-	text "可是你的電話簿已"
-	line "經滿了耶！"
+	text "でも でんわちょうが"
+	line "いっぱい だよ！"
 	done
 
 GinaRematchText:
-	text "我等你好久了！"
+	text "まってた よ！"
 
-	para "我現在進步了不少"
-	line "喔！"
+	para "前より うまく"
+	line "なったんだ から！"
 	done
 
 GinaGiftText:
-	text "你終於來啦！"
+	text "やっと きたね！"
 
-	para "我想這個一定會讓"
-	line "你很開心的。"
+	para "きっと よろこぶと"
+	line "おもう よ。"
 	done
 
 GinaPackFullText:
-	text "你的包包看起來完"
-	line "全滿了呢。"
+	text "リュックが いっぱい"
+	line "みたい だね。"
 
-	para "那我先幫你保管吧"
+	para "あずかって おくね。"
 	line "。"
 	done

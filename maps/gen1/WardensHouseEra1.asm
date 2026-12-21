@@ -44,37 +44,37 @@ WardensHouseG1WardenScript:
 
 
 WardensHouseG1DisplayText:
-	text "寶可夢的照片"
-	line "和化石。"
+	text "ポケモンの　しゃしんと"
+	line "かせきが　ある。"
 	done
 
 WardensHouseG1MumbleText:
-	text "園長：嘻呼呼"
-	line "嘿嘻呼！"
-	para "哈囉哈嘻伊"
-	line "哈哈嘻呼。"
-	cont "嘿嘻呼伊！"
+	text "えんちょう：ヒッホッ"
+	line "ヘヒホッ！"
+	para "ハッハヒイ"
+	line "ハハヒホ。"
+	cont "ヘヒホッイ！"
 	done
 
 WardensHouseG1GaveTeethText:
-	text "<PLAYER>把金假牙"
-	line "交給了園長！"
-	para "園長戴上了"
-	line "假牙！"
+	text "<PLAYER>は金の入れ歯を"
+	line "えんちょうにわたした！"
+	para "えんちょうは　いればを"
+	line "はめた！"
 	done
 
 WardensHouseG1ThanksText:
-	text "園長：謝謝你，"
-	line "孩子！都沒有人"
-	cont "聽得懂我在說什麼！"
-	para "這是我的謝禮！"
+	text "えんちょう：ありがとう"
+	line "ボウズ！　だれにも"
+	cont "言葉が通じなくてな！"
+	para "これをおれいにやろう！"
 	done
 
 WardensHouseG1StrengthText:
-	text "園長：秘傳學習器04"
-	line "是怪力！"
-	para "它能讓寶可夢"
-	line "推動巨大的岩石！"
+	text "えんちょう：ひでん04"
+	line "は　かいりきだ！"
+	para "おおきな　いわも"
+	line "うごかせるぞ！"
 	done
 WardensHouseEra1_MapEvents:
 	db 0, 0 ; filler

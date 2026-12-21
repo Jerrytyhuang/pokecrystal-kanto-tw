@@ -221,97 +221,97 @@ VictoryRoadRivalBattleExitMovement2:
 	step_end
 
 VictoryRoadEthanBeforeText:
-	text "響：<PLAYER>！"
-	line "在挑戰聯盟之前，"
-	cont "最後還有一關喔！"
-	para "我和銀一樣，"
-	line "為了超越你這座高牆"
-	cont "努力變強了。"
-	para "就讓我用全力六隻"
-	line "考驗你的實力吧！"
+	text "ヒビキ「<PLAYER>！"
+	line "リーグのまえに"
+	cont "もうひとつかんもんだ！"
+	para "シルバーとおなじで"
+	line "きみをこえるために"
+	cont "きたえてきたんだ。"
+	para "ぜんりょくの6ひきで"
+	line "あいてをしてやるぜ！"
 	done
 
 VictoryRoadEthanDefeatText:
-	text "響：果然……"
-	line "還是贏不了你啊！"
+	text "ヒビキ「やっぱり……"
+	line "かてないか！"
 	done
 
 VictoryRoadEthanVictoryText:
-	text "響：太棒了！"
-	line "我終於贏過你了！"
+	text "ヒビキ「やったぜ！"
+	line "ついにかったぞ！"
 	done
 
 VictoryRoadEthanAfterText:
-	text "響：連打十二隻"
-	line "精銳都能站到最後，"
-	cont "真不愧是<PLAYER>！"
-	para "石英高原的舞台"
-	line "就在前面，加油！"
+	text "ヒビキ「12ひきもの"
+	line "せいえいをたおすとは"
+	cont "さすが<PLAYER>だな！"
+	para "セキエイこうげんは"
+	line "もうすぐだ、がんばれ！"
 	done
 
 VictoryRoadRivalBeforeText:
-	text "給我站住。"
+	text "まちやがれ。"
 
-	para "……你打算去挑戰"
-	line "寶可夢聯盟嗎？"
+	para "……ポケモンリーグに"
+	line "ちょうせんするきか？"
 
-	para "……別笑死人了。"
+	para "……わらわせるな。"
 
-	para "你比我弱多了。"
+	para "おまえはオレよりよわい"
 
-	para "我跟以前已經"
-	line "不一樣了。"
+	para "まえのオレとは"
+	line "ちがうんだ。"
 
-	para "我現在帶著最棒、"
-	line "最強的寶可夢，"
-	cont "我是無敵的！"
+	para "いまはさいきょうの"
+	line "ポケモンをつれている。"
+	cont "オレはむてきだ！"
 
 	para "<PLAYER>！"
-	line "我要向你挑戰！"
+	line "しょうぶしろ！"
 	done
 
 VictoryRoadRivalDefeatText:
-	text "……我居然輸了……"
+	text "……まけるなんて……"
 
-	para "我已經使出"
-	line "全部的實力了……"
+	para "ぜんりょくを"
+	line "だしたのに……"
 
-	para "你所擁有的，"
-	line "以及我缺少的……"
+	para "おまえにあって"
+	line "オレにないもの……"
 
-	para "我好像開始明白"
-	line "那個龍使者"
-	cont "對我說的話了……"
+	para "あのドラゴンつかいが"
+	line "いっていたことが"
+	cont "すこしわかってきた……"
 	done
 
 VictoryRoadRivalAfterText:
-	text "……我不會放棄"
-	line "成為最強訓練家"
-	cont "的目標……"
+	text "……さいきょうになる"
+	line "というもくひょうは"
+	cont "あきらめない……"
 
-	para "我要找出自己"
-	line "為什麼贏不了，"
-	cont "然後變得更強……"
+	para "なぜまけたのかを"
+	line "みつけだして"
+	cont "もっとつよくなる……"
 
-	para "到時候，"
-	line "我會再向你挑戰。"
+	para "そしたらまた"
+	line "しょうぶをいどむ。"
 
-	para "我會用全部的力量"
-	line "打倒你。"
+	para "ぜんりょくでおまえを"
+	line "たおしてみせる。"
 
-	para "……哼！在那之前"
-	line "你就繼續加油吧。"
+	para "……ふん！それまで"
+	line "しっかりきたえておけよ"
 	done
 
 VictoryRoadRivalVictoryText:
-	text "……哼！"
+	text "……ふん！"
 
-	para "說到底，"
-	line "沒有什麼能贏過"
-	cont "真正的力量。"
+	para "けっきょくほんとうの"
+	line "つよさにかてるものは"
+	cont "ないんだ。"
 
-	para "我不需要"
-	line "其他東西。"
+	para "ほかにはなにも"
+	line "いらない。"
 	done
 
 VictoryRoad_MapEvents:

@@ -145,191 +145,191 @@ DanceTheaterFancyPanel:
 	jumptext DanceTheaterFancyPanelText
 
 KimonoGirlNaokoSeenText:
-	text "你的寶可夢真可愛。"
-	line "能讓我在對戰中"
-	cont "看看牠們的模樣嗎？"
+	text "可愛いポケモンどすな"
+	line "勝負でその姿を"
+	cont "見せておくれやす？"
 	done
 
 KimonoGirlNaokoBeatenText:
-	text "哇，你好強喔。"
+	text "まあ お強いのね。"
 	done
 
 KimonoGirlNaokoAfterBattleText:
-	text "這場對戰很開心。"
-	line "希望下次還能再"
-	cont "見到你。"
+	text "楽しい勝負どした。"
+	line "またお会いできたら"
+	cont "うれしいわ。"
 	done
 
 KimonoGirlSayoSeenText:
-	text "我總是和寶可夢"
-	line "一起跳舞。"
+	text "いつもポケモンと"
+	line "いっしょに踊るの。"
 
-	para "當然，我也會好好"
-	line "鍛鍊牠們的。"
+	para "もちろんしっかり"
+	line "鍛えてるんよ。"
 	done
 
 KimonoGirlSayoBeatenText:
-	text "啊，好可惜！"
-	line "差一點就贏了。"
+	text "あら おしい！"
+	line "あと少しやったのに。"
 	done
 
 KimonoGirlSayoAfterBattleText:
-	text "無論是跳舞還是"
-	line "寶可夢對戰，"
+	text "踊りも"
+	line "ポケモン勝負も"
 
-	para "節奏感都是非常"
-	line "重要的喔。"
+	para "リズム感がとっても"
+	line "大切どすえ。"
 	done
 
 KimonoGirlZukiSeenText:
-	text "我的髮夾是不是"
-	line "很漂亮呀？"
+	text "わたしのかんざし"
+	line "きれいやろ？"
 
-	para "哎呀，你要跟我"
-	line "進行寶可夢對戰嗎？"
+	para "あら わたしと"
+	line "勝負してくださるの？"
 	done
 
 KimonoGirlZukiBeatenText:
-	text "我已經沒有能"
-	line "戰鬥的寶可夢了…"
+	text "戦えるポケモンが"
+	line "もうおりまへん……"
 	done
 
 KimonoGirlZukiAfterBattleText:
-	text "我每個月都會在"
-	line "髮夾上換不同的花。"
+	text "毎月かんざしの花を"
+	line "かえているんよ。"
 	done
 
 KimonoGirlKuniSeenText:
-	text "哇，真是位可愛的"
-	line "訓練家。要不要"
-	cont "跟我對戰一場？"
+	text "あら 可愛いお方。"
+	line "わたしとひと勝負"
+	cont "してみまへんか？"
 	done
 
 KimonoGirlKuniBeatenText:
-	text "你比看起來"
-	line "還要強得多呢。"
+	text "見た目よりずっと"
+	line "お強いのね。"
 	done
 
 KimonoGirlKuniAfterBattleText:
-	text "我明明很努力練習，"
-	line "還以為自己很強，"
+	text "毎日練習して"
+	line "強いと思ってたけど"
 
-	para "看來還不夠呢。"
+	para "まだまだどすな。"
 	done
 
 KimonoGirlMikiSeenText:
-	text "你喜歡我的舞嗎？"
-	line "我對寶可夢對戰"
-	cont "也很拿手喔。"
+	text "踊りは気に入った？"
+	line "ポケモン勝負も"
+	cont "得意どすえ。"
 	done
 
 KimonoGirlMikiBeatenText:
-	text "哇，你連寶可夢"
-	line "對戰都這麼厲害！"
+	text "まあ 勝負でも"
+	line "お強いのどすな！"
 	done
 
 KimonoGirlMikiAfterBattleText:
-	text "因為有喜歡看我"
-	line "跳舞的觀眾，"
-	cont "我才能一直跳下去。"
+	text "踊りを見てくれる"
+	line "お客さんがいるから"
+	cont "続けていけるんよ。"
 
-	para "寶可夢也一直"
-	line "在身邊鼓勵我呢。"
+	para "ポケモンもいつも"
+	line "はげましてくれるの。"
 	done
 
 SurfGuyNeverLeftAScratchText:
-	text "舞妓們不只舞藝"
-	line "精湛，連寶可夢"
+	text "舞妓さんは踊りだけ"
+	line "やなくポケモン勝負"
 
-	para "對戰也都非常厲害。"
+	para "もすごいんよ。"
 
-	para "我每次都來挑戰，"
-	line "卻連牠們一根寒毛"
-	cont "都碰不到……"
+	para "毎回挑んでるのに"
+	line "まったく歯が"
+	cont "たたへんのや……"
 	done
 
 SurfGuyLadGiftText:
-	text "小弟！要是你能"
-	line "打敗所有的舞妓，"
+	text "ボウズ！舞妓さんを"
+	line "全員やっつけたら"
 
-	para "我就送你一份"
-	line "禮物喔。"
+	para "わしから"
+	line "プレゼントやるぞ。"
 	done
 
 SurfGuyLassieGiftText:
-	text "小妹！要是你能"
-	line "打敗所有的舞妓，"
+	text "お嬢ちゃん！舞妓を"
+	line "全員やっつけたら"
 
-	para "我就送你一份"
-	line "禮物喔。"
+	para "わしから"
+	line "プレゼントやるぞ。"
 	done
 
 SurfGuyLikeADanceText:
-	text "你剛才的對戰方式"
-	line "簡直就像在跳舞！"
+	text "さっきの戦い方は"
+	line "まるで踊りのようだ！"
 
-	para "真是太難得見到的"
-	line "精彩場面了！"
+	para "めったに見られん"
+	line "すばらしい舞台じゃ！"
 
-	para "我想把這個送給你。"
-	line "別客氣，收下吧！"
+	para "これをきみにやるよ。"
+	line "遠慮せず受け取れ！"
 	done
 
 SurfGuySurfExplanationText:
-	text "這是「衝浪」。"
+	text "それは「なみのり」。"
 
-	para "能讓寶可夢游過"
-	line "水面的招式喔。"
+	para "ポケモンが水上を"
+	line "泳いで進める技じゃ。"
 	done
 
 SurfGuyElegantKimonoGirlsText:
-	text "真希望我的寶可夢"
-	line "也能像舞妓一樣"
-	cont "優雅呢……"
+	text "わたしのポケモンも"
+	line "舞妓さんみたいに"
+	cont "優雅だといいな……"
 	done
 
 RhydonText:
-	text "鑽角犀獸：吼嚕"
-	line "吼嚕嚕嚕！"
+	text "サイドン:ゴォーン"
+	line "ゴォオオオン！"
 	done
 
 DanceTheaterCooltrainerMText:
-	text "那位先生總是帶著"
-	line "他的鑽角犀獸。"
+	text "あの旦那さんいつも"
+	line "サイドンを連れてるの"
 
-	para "他說想要一隻會"
-	line "衝浪又會跳舞的"
-	cont "寶可夢。"
+	para "なみのりも踊りも"
+	line "できるポケモンが"
+	cont "ほしいんだって。"
 
-	para "難道他想培養"
-	line "水上芭蕾寶可夢嗎？"
+	para "シンクロナイズドでも"
+	line "させるつもりかしら？"
 	done
 
 DanceTheaterGrannyText:
-	text "舞妓們真的"
-	line "好漂亮啊……"
+	text "舞妓さんって本当に"
+	line "きれいよね……"
 
-	para "不過，她們可是"
-	line "經歷過非常嚴格的"
-	cont "訓練呢。"
+	para "でもすごく厳しい"
+	line "けいこをしてる"
+	cont "らしいわ。"
 
-	para "還要學會各種禮儀，"
-	line "才能登台表演。"
+	para "いろんな礼儀作法も"
+	line "身につけて舞台に立つの"
 
-	para "只要真心熱愛，"
-	line "沒有什麼是辦不到"
-	cont "的喔。"
+	para "心から好きなら"
+	line "なんでもできるもの"
+	cont "なのよね。"
 	done
 
 DanceTheaterFancyPanelText:
-	text "這是一面用花朵"
-	line "裝飾得非常華麗的"
-	cont "屏風。"
+	text "花の絵がきれいに"
+	line "描かれた華やかな"
+	cont "びょうぶだ。"
 	done
 
 DanceTheaterAlreadyHaveHMText:
-	text "啊，你已經有啦？"
-	line "那我就給有緣人啦。"
+	text "おお もう持っとるか"
+	line "なら他の人にやるわ。"
 	done
 
 DanceTheater_MapEvents:

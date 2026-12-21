@@ -1,100 +1,100 @@
 TullyMonHasGrownText:
-	text "我的@"
+	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "又長大了一點。"
+	line "また大きくなった。"
 
-	para "剛抓到時大概才這"
-	line "麼點大，現在變得"
-	cont "超大隻的呢。"
+	para "最初はこんなに"
+	line "小さかったのに、今"
+	cont "ではでかいんだぜ。"
 	done
 
 TullyDefeatedMonText:
-	text "對了，我打倒了一"
-	line "隻野生的"
+	text "そういや野生のを"
+	line "倒したぞ。"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "那隻超大，差不多"
-	line "有這麼大喔。"
+	para "そいつがでかくて、"
+	line "これくらいあった。"
 
-	para "嘿，在電話裡比劃"
-	line "你也看不到就是了"
+	para "まあでんわじゃ"
+	line "みえないけどな。"
 	cont "……"
 	done
 
 TullyLostAMonText:
-	text "對了，我讓一隻野"
-	line "生的@"
+	text "そういや野生の"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	cont "給溜走了。"
+	cont "を逃したぞ。"
 
-	para "那隻超大，差不多"
-	line "有這麼大喔。"
+	para "そいつがでかくて、"
+	line "これくらいあった。"
 
-	para "嘿，在電話裡比劃"
-	line "你也看不到就是了"
+	para "まあでんわじゃ"
+	line "みえないけどな。"
 	cont "……"
 	done
 
 TullyBattleRematchText:
-	text "我們來對戰一場吧"
+	text "ひと勝負しようぜ。"
 	line "！"
 
-	para "我會在@"
+	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "釣魚。"
+	line "でつりしてる。"
 
-	para "有空的話就順道過"
-	line "來吧。"
+	para "ひまなら"
+	line "寄っていけよ。"
 	done
 
 TullyHangUpText:
-	text "好，那回頭見囉。"
+	text "よし、またな。"
 	done
 
 TullyFoundItemText:
-	text "我在水邊撿到了好"
-	line "東西喔。"
+	text "水辺でいいものを"
+	line "みつけたぜ。"
 
-	para "照我答應的，這個"
-	line "送給你。"
+	para "やくそくどおり"
+	line "きみにやるよ。"
 
-	para "我會在@"
+	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "等你。"
+	line "で待ってるぜ。"
 	done
 
 TullyNoItemText:
-	text "問我有沒有撿到好"
-	line "東西嗎？"
+	text "いいものみつけた"
+	line "かだって？"
 
-	para "還沒呢。這跟釣魚"
-	line "一樣，需要耐心。"
+	para "まだだ。つりと同じ"
+	line "で気長に待てよ。"
 	done
 
 TullyForwardText:
-	text "對，我是塔利……"
+	text "はい、タリーだよ。"
 
-	para "<PLAY_G>？什麼？"
-	line "你迷路了嗎？"
+	para "<PLAY_G>？なんだ"
+	line "まよったのか？"
 
-	para "我們對戰的地點在"
+	para "勝負の場所は"
 	line "@"
 	text_ram wStringBuffer5
-	text "喔。"
+	text "だぞ。"
 	done
 
 TullyHurryText:
-	text "我這裡有好東西要"
-	line "給你。"
+	text "いいものを"
+	line "用意してるぜ。"
 
-	para "快點趕來"
+	para "はやくおいで"
 	line "@"
 	text_ram wStringBuffer5
-	text "吧。"
+	text "へな。"
 	done

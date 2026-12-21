@@ -148,170 +148,170 @@ AzaleaGymStatue:
 	jumpstd GymStatue2Script
 
 BugsyText_INeverLose:
-	text "我是阿筆！"
-	line "說到蟲寶可夢，"
-	cont "我是不會輸的。"
-	para "我的研究會讓我"
-	line "成為蟲寶可夢的"
-	cont "權威！"
-	para "讓我展示一下"
-	line "我研究的成果吧。"
+	text "ぼくはツクシ！"
+	line "むしポケモンなら"
+	cont "まけないよ。"
+	para "けんきゅうして"
+	line "むしポケモンの"
+	cont "けん威になるんだ！"
+	para "けんきゅうの"
+	line "成果を見せるよ。"
 	done
 
 BugsyText_ResearchIncomplete:
-	text "哇，太厲害了！"
-	line "你是寶可夢專家耶！"
-	para "我的研究"
-	line "還沒完成呢。"
-	para "好吧，你贏了。"
-	line "這個徽章給你。"
+	text "わあ、すごい！"
+	line "ポケモン博士だね！"
+	para "ぼくの研究も"
+	line "まだ途中だった。"
+	para "わかった、負けだ。"
+	line "これを受け取って。"
 	done
 
 Text_ReceivedHiveBadge:
-	text "<PLAYER>得到了"
-	line "昆蟲徽章。"
+	text "<PLAYER>は"
+	line "インセクトバッジ入手"
 	done
 
 BugsyText_HiveBadgeSpeech:
-	text "你知道昆蟲徽章"
-	line "有什麼用嗎？"
-	para "有了它，等級30"
-	line "以下的寶可夢，"
-	para "就算是交換來的"
-	line "也會聽你的話。"
-	para "會居合斬的寶可夢"
-	line "在戰鬥以外"
-	cont "也能使用居合斬。"
-	para "來，這個也"
-	line "送給你。"
+	text "インセクトバッジの"
+	line "効果を知ってる？"
+	para "レベル３０以下の"
+	line "ポケモンが"
+	para "交換したものも"
+	line "言うことを聞くよ。"
+	para "いあいぎりを"
+	line "戦闘の外でも"
+	cont "使えるようになるよ。"
+	para "ほら、これも"
+	line "あげるよ。"
 	done
 
 BugsyText_FuryCutterSpeech:
-	text "招式學習器49"
-	line "是連斬。"
-	para "只要沒落空，"
-	line "威力每回合"
-	cont "都會增強。"
-	para "戰鬥打得越久，"
-	line "它就越強。"
-	para "很厲害吧？"
-	line "這可是我發現的！"
+	text "わざマシン49は"
+	line "れんぞくぎりだよ。"
+	para "はずさなければ"
+	line "毎ターン威力が"
+	cont "上がっていくんだ。"
+	para "戦いが長引くほど"
+	line "強くなるよ。"
+	para "すごいでしょ？"
+	line "ぼくが見つけたんだ！"
 	done
 
 BugsyText_BugMonsAreDeep:
-	text "蟲寶可夢很深奧，"
-	line "還有很多謎團"
-	cont "等著探索。"
-	para "好好研究你"
-	line "喜歡的寶可夢吧。"
+	text "むしポケモンは"
+	line "奥深くて、まだ"
+	cont "謎がいっぱいさ。"
+	para "好きなポケモンを"
+	line "よく研究してね。"
 	done
 
 BugCatcherBennySeenText:
-	text "蟲寶可夢很早"
-	line "就會進化，"
-	para "所以會變強得"
-	line "特別快。"
+	text "むしポケモンは"
+	line "早く進化するから"
+	para "強くなるのも"
+	line "すごく早いよ。"
 	done
 
 BugCatcherBennyBeatenText:
-	text "光是進化"
-	line "還不夠啊！"
+	text "進化だけじゃ"
+	line "足りないのか！"
 	done
 
 BugCatcherBennyAfterBattleText:
-	text "寶可夢進化後"
-	line "就會變強。"
-	cont "真的喔！"
+	text "進化すれば"
+	line "ポケモンは強くなる。"
+	cont "本当だよ！"
 	done
 
 BugCatcherAlSeenText:
-	text "蟲寶可夢"
-	line "又帥又強悍！"
-	para "我證明給你看！"
+	text "むしポケモンは"
+	line "カッコよくて強い！"
+	para "証明してみせる！"
 	done
 
 BugCatcherAlBeatenText:
-	text "你證明了"
-	line "你有多強……"
+	text "君の強さが"
+	line "証明されたね…"
 	done
 
 BugCatcherAlAfterBattleText:
-	text "蟲寶可夢那麼帥，"
-	line "可是大部分女生"
-	cont "都不喜歡。"
-	para "我真不懂為什麼……"
+	text "むしポケモンは"
+	line "カッコいいのに"
+	cont "女の子には不人気さ。"
+	para "なんでかなあ…"
 	done
 
 BugCatcherJoshSeenText:
-	text "呆呆獸都是你"
-	line "救的？哇，"
-	cont "你真厲害！"
-	para "不過我長大的"
-	line "寶可夢也很強喔！"
+	text "ヤドンを助けたのは"
+	line "君？わあ、"
+	cont "すごいんだね！"
+	para "でもぼくの"
+	line "ポケモンも強いよ！"
 	done
 
 BugCatcherJoshBeatenText:
-	text "嗚嗚嗚！"
+	text "うううっ！"
 	done
 
 BugCatcherJoshAfterBattleText:
-	text "看來我得教牠們"
-	line "更好的招式……"
+	text "もっといい技を"
+	line "覚えさせないと…"
 	done
 
 TwinsAmyandmay1SeenText:
-	text "小紅：嗨！你要"
-	line "挑戰館主嗎？"
-	cont "不行喔！"
+	text "アヤ：やあ！"
+	line "リーダーに挑むの？"
+	cont "だめだよ！"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "小紅和小綠："
-	line "哎呀，兩個都輸了！"
+	text "アヤとミチ："
+	line "二人とも負けちゃった"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "小紅：你真的"
-	line "好強喔！"
+	text "アヤ：ほんとに"
+	line "強いんだね！"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "小綠：你想見館主？"
-	line "要先過我們這關！"
+	text "ミチ：リーダーに？"
+	line "先に私たちを倒して！"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "小紅和小綠："
-	line "哎呀，兩個都輸了！"
+	text "アヤとミチ："
+	line "二人とも負けちゃった"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "小綠：我們的"
-	line "蟲寶可夢輸了！"
-	cont "真可惜。"
+	text "ミチ：私たちの"
+	line "むしポケモンが！"
+	cont "残念だわ。"
 	done
 
 AzaleaGymGuideText:
-	text "喲，挑戰者！"
-	para "阿筆雖然年輕，"
-	line "他對蟲寶可夢的"
-	cont "知識可是真材實料。"
-	para "沒有我的建議，"
-	line "你會打得很辛苦。"
-	para "我想想……"
-	line "蟲寶可夢怕火。"
-	para "飛行屬性的招式"
-	line "效果也很好。"
+	text "よう、挑戦者！"
+	para "ツクシは若いが"
+	line "むしポケモンの"
+	cont "知識は本物だぜ。"
+	para "オレの助言なしじゃ"
+	line "苦戦するかもな。"
+	para "そうだな…"
+	line "むしは炎に弱いぞ。"
+	para "ひこうタイプの技も"
+	line "効果ばつぐんだぜ。"
 	done
 
 AzaleaGymGuideWinText:
-	text "打得好！"
-	line "真是一場年輕"
-	cont "訓練家之間的"
-	cont "精彩對決。"
-	para "有你們這樣的人，"
-	line "寶可夢的未來"
-	cont "一片光明！"
+	text "いい戦いだった！"
+	line "若いトレーナー"
+	cont "同士の素晴らしい"
+	cont "勝負だったぜ。"
+	para "君たちみたいな"
+	line "人がいるなら"
+	cont "未来は明るいぜ！"
 	done
 
 AzaleaGym_MapEvents:

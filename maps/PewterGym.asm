@@ -74,111 +74,111 @@ PewterGymStatue:
 	jumpstd GymStatue2Script
 
 BrockIntroText:
-	text "小剛：喔，很少有"
-	line "從城都來的"
-	cont "挑戰者呢。"
+	text "タケシ「おお、ジョウト"
+	line "からの ちょうせんしゃ"
+	cont "とは めずらしいな。"
 
-	para "我是深灰道館館主"
-	line "小剛。"
+	para "おれはニビジムリーダー"
+	line "タケシ だ。"
 
-	para "我是岩石屬性"
-	line "寶可夢的專家。"
+	para "いわ タイプの"
+	line "エキスパート だ。"
 
-	para "我的寶可夢防禦"
-	line "非常堅固，"
+	para "おれの ポケモンの"
+	line "まもりは かたいぞ。"
 
-	para "想對牠們造成傷害"
-	line "可沒那麼容易！"
+	para "かんたんにはダメージを"
+	line "あたえ られないぜ！"
 
-	para "放馬過來吧！"
+	para "かかって こい！"
 	done
 
 BrockWinLossText:
-	text "小剛：你的寶可夢"
-	line "竟然突破了我如"
-	cont "岩石般的防禦……"
+	text "タケシ「いわのような"
+	line "まもりを とっぱ"
+	cont "されるとは…"
 
-	para "你比我想像中"
-	line "還要強呢……"
+	para "おもった いじょうの"
+	line "つよさ だぜ…"
 
-	para "來，收下這個"
-	line "徽章吧。"
+	para "この バッジを"
+	line "うけとれ！"
 	done
 
 ReceivedBoulderBadgeText:
-	text "<PLAYER>獲得了"
-	line "灰色徽章！"
+	text "<PLAYER>は"
+	line "グレーバッジをもらった"
 	done
 
 BrockBoulderBadgeText:
-	text "小剛：<PLAY_G>，"
-	line "謝謝你。"
+	text "タケシ「<PLAY_G>、"
+	line "ありがとう。"
 
-	para "雖然有點不甘心，"
-	line "但跟你對戰很開心。"
+	para "くやしい けど"
+	line "たのしいしょうぶだった"
 
-	para "那個灰色徽章會讓"
-	line "你的寶可夢變得"
-	cont "更加強大喔。"
+	para "その グレーバッジで"
+	line "きみの ポケモンが"
+	cont "もっと つよくなるぞ。"
 	done
 
 BrockFightDoneText:
-	text "小剛：世界真大，"
-	line "還有很多像你一樣"
-	cont "強大的訓練家呢。"
+	text "タケシ「せかいはひろく"
+	line "きみみたいな つよい"
+	cont "トレーナーがいるんだな"
 
-	para "你等著瞧吧！"
-	line "我也會變得"
-	cont "更加強大的！"
+	para "みてろよ！"
+	line "おれも もっと"
+	cont "つよく なるぞ！"
 	done
 
 CamperJerrySeenText:
-	text "這個道館的訓練家"
-	line "都使用岩石屬性"
-	cont "寶可夢。"
+	text "この ジムの トレーナー"
+	line "は いわタイプを"
+	cont "つかって くる。"
 
-	para "岩石屬性的防禦"
-	line "非常高。"
+	para "いわタイプは まもりが"
+	line "とても たかい。"
 
-	para "戰鬥可能會打得很"
-	line "持久，你準備好"
-	cont "了嗎？"
+	para "ながびく かも"
+	line "しれないが、じゅんびは"
+	cont "いいか？"
 	done
 
 CamperJerryBeatenText:
-	text "我一定要贏下"
-	line "這些對戰……"
+	text "ぜったい このしょうぶ"
+	line "かって みせる…"
 	done
 
 CamperJerryAfterBattleText:
-	text "喂！城都來的"
-	line "訓練家！"
+	text "おい！ ジョウトの"
+	line "トレーナー！"
 
-	para "小剛非常強喔。"
-	line "你要是不認真對待，"
-	cont "會被他好好教訓的！"
+	para "タケシは つよいぞ。"
+	line "なめて かかると"
+	cont "痛いめを みるぜ！"
 	done
 
 PewterGymGuideText:
-	text "呦！未來的冠軍！"
-	line "你的表現真棒！"
+	text "未来のチャンピオン！"
+	line "いい ちょうしだぜ！"
 
-	para "你正在挑戰關都的"
-	line "道館館主嗎？"
+	para "カントーのジムリーダー"
+	line "に いどんでる のか？"
 
-	para "他們跟城都的館主"
-	line "一樣，都很強大"
-	cont "又敬業喔。"
+	para "ジョウトと おなじで"
+	line "みんな つよくて"
+	cont "ねっしん だぜ。"
 	done
 
 PewterGymGuideWinText:
-	text "呦！未來的冠軍！"
-	line "這個道館完全"
-	cont "難不倒你呢。"
+	text "未来のチャンピオン！"
+	line "ここは らくらく"
+	cont "とっぱ だな。"
 
-	para "你掌控全場的樣子"
-	line "真是令人佩服，"
-	cont "我說真的！"
+	para "みごとな たたかいぶり"
+	line "ほんとうに"
+	cont "すごい ぞ！"
 	done
 
 PewterGym_MapEvents:

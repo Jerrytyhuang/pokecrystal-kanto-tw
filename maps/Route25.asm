@@ -236,165 +236,165 @@ Route25MistyLeavesMovement:
 	step_end
 
 Route25MistyDateText:
-	text "小霞：啊！幹嘛在"
-	line "這時跑來打擾我們？"
+	text "カスミ:あっ！なんで"
+	line "邪魔しにくるのよ！"
 
-	para "你知道這種人"
-	line "叫什麼嗎？"
+	para "こういう人のこと"
+	line "何ていうか知ってる？"
 
-	para "討厭鬼！沒錯，"
-	line "你就是討厭鬼！"
+	para "じゃまもの！そう"
+	line "あんたよ！"
 
 	para "…"
 
-	para "…咦？你的徽章…"
-	line "是城都道館的徽章？"
+	para "…えっ？そのバッジ…"
+	line "ジョウトのバッジ？"
 
-	para "收集了八個，"
-	line "實力應該很不錯吧。"
+	para "8つも集めたなら"
+	line "かなり強そうね。"
 
-	para "好，來華藍道館吧。"
-	line "我是館主小霞！"
+	para "よし ハナダジムに"
+	line "来なさい。待ってるわ"
 	done
 
 SchoolboyDudleySeenText:
-	text "打敗我們六名訓練家"
-	line "就能獲得豪華獎品！"
+	text "6人のトレーナーに"
+	line "勝ったら豪華賞品！"
 
-	para "有膽量挑戰嗎？"
+	para "挑戦するかい？"
 	done
 
 SchoolboyDudleyBeatenText:
-	text "哇！真不錯！"
+	text "わっ！やるじゃん！"
 	done
 
 SchoolboyDudleyAfterBattleText:
-	text "我已經盡力了，"
-	line "沒有任何遺憾。"
+	text "全力を尽くした。"
+	line "悔いはないよ。"
 	done
 
 LassEllenSeenText:
-	text "我是第二位。"
-	line "要動真格囉！"
+	text "ぼくが2人目だ。"
+	line "本気でいくぞ！"
 	done
 
 LassEllenBeatenText:
-	text "我怎麼會輸？"
+	text "なんで負けたんだ？"
 	done
 
 LassEllenAfterBattleText:
-	text "我已經盡力了，"
-	line "沒有任何遺憾。"
+	text "全力を尽くした。"
+	line "悔いはないよ。"
 	done
 
 SchoolboyJoeSeenText:
-	text "我是第三位！"
-	line "我可沒那麼好對付。"
+	text "おれが3人目だ！"
+	line "あまくないぜ。"
 	done
 
 SchoolboyJoeBeatenText:
-	text "痛！輸慘了！"
+	text "痛っ！やられた！"
 	done
 
 SchoolboyJoeAfterBattleText:
-	text "我已經盡力了，"
-	line "沒有任何遺憾。"
+	text "全力を尽くした。"
+	line "悔いはないよ。"
 	done
 
 LassLauraSeenText:
-	text "我是第四位！"
-	line "累了嗎？"
+	text "わたしが4人目よ！"
+	line "疲れたかしら？"
 	done
 
 LassLauraBeatenText:
-	text "我也輸了…"
+	text "わたしも負け……"
 	done
 
 LassLauraAfterBattleText:
-	text "我已經盡力了，"
-	line "沒有任何遺憾。"
+	text "全力を尽くした。"
+	line "悔いはないよ。"
 	done
 
 CamperLloydSeenText:
-	text "好！我是第五位！"
-	line "我要打敗你！"
+	text "よし！5人目だ！"
+	line "おれが勝ってやる！"
 	done
 
 CamperLloydBeatenText:
-	text "哇！太強了！"
+	text "うわ！強え！"
 	done
 
 CamperLloydAfterBattleText:
-	text "我已經盡力了，"
-	line "沒有任何遺憾。"
+	text "全力を尽くした。"
+	line "悔いはないよ。"
 	done
 
 LassShannonSeenText:
-	text "我是最後一位，"
-	line "但我可是很強的！"
+	text "おれが最後だが"
+	line "手ごわいぜ！"
 	done
 
 LassShannonBeatenText:
-	text "騙人的吧。"
+	text "うそだろ。"
 	done
 
 LassShannonAfterBattleText:
-	text "我已經盡力了，"
-	line "沒有任何遺憾。"
+	text "全力を尽くした。"
+	line "悔いはないよ。"
 	done
 
 SupernerdPatSeenText:
-	text "唔呼呼呼…"
+	text "フフフフ……"
 
-	para "我跟那六個人無關。"
+	para "あの6人とは無関係。"
 
-	para "我是等著你對戰完"
-	line "疲憊不堪時偷襲的！"
+	para "疲れてるところを"
+	line "狙ってやったのさ！"
 	done
 
 SupernerdPatBeatenText:
-	text "你難道一點都不累？"
+	text "ぜんぜん疲れてない？"
 	done
 
 SupernerdPatAfterBattleText:
-	text "對不起…我再也不"
-	line "偷襲作弊了…"
+	text "ごめんなさい……もう"
+	line "だまし討ちしないわ…"
 	done
 
 CooltrainermKevinNuggetText:
-	text "雖然比預想的多打了"
-	line "一場，你還是贏了。"
+	text "1人多く戦ったのに"
+	line "それでも勝つとはね。"
 
-	para "照約定，這是獎品！"
+	para "約束の賞品だよ！"
 	done
 
 CooltrainermKevinSeenText:
-	text "看過你的實力後，"
-	line "我也想試試自己能"
-	cont "撐到什麼程度。"
+	text "きみの実力を見て"
+	line "自分もどこまで"
+	cont "やれるか試したい。"
 
-	para "來跟我對戰一場吧！"
+	para "ひと勝負たのむ！"
 	done
 
 CooltrainermKevinBeatenText:
-	text "我從未打過這麼"
-	line "精采的對戰！"
+	text "こんなすごい勝負は"
+	line "はじめてだった！"
 	done
 
 CooltrainermKevinAfterBattleText:
-	text "真是場好對戰！"
+	text "いい勝負だったよ！"
 
-	para "你和寶可夢真的"
-	line "非常優秀！"
+	para "きみとポケモンは"
+	line "本当にすばらしいな！"
 	done
 
 BillsHouseSignText:
-	text "海邊小屋"
-	line "正輝的家"
+	text "海辺の小屋"
+	line "マサキの家"
 	done
 
 UnusedBillsHouseSignText: ; unreferenced
-	text "正輝的家"
+	text "マサキの家"
 	done
 
 Route25_MapEvents:

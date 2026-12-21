@@ -22,22 +22,22 @@ OlivinePokecenter1FTeacherScript:
 	jumptextfaceplayer OlivinePokecenter1FTeacherText
 
 OlivinePokecenter1FFisherText:
-	text "隔壁淺蔥咖啡廳裡"
-	line "的水手真大方。"
+	text "となりのアサギカフェ"
+	line "のふなのりはいいやつ"
 
-	para "他教會了我的"
-	line "寶可夢怪力。"
+	para "ぼくのポケモンに"
+	line "かいりきをおしえたぞ"
 
-	para "現在牠連大岩石"
-	line "都能推得動了！"
+	para "いまはおおきないわも"
+	line "おせるんだ！"
 	done
 
 OlivinePokecenter1FTeacherText:
-	text "大海對面的湛藍市"
-	line "有個人，"
+	text "うみのむこうの"
+	line "タンバシティに"
 
-	para "聽說他一直在炫耀"
-	line "自己稀有的寶可夢。"
+	para "めずらしいポケモンを"
+	line "じまんするやつがいる"
 	done
 
 OlivinePokecenter1F_MapEvents:

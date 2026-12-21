@@ -25,14 +25,14 @@ RepelWoreOffScript::
 	text_end
 
 .UseAnotherRepelText:
-	text "要再使用"
+	text "もういちど"
 	line "@"
 	text_ram wStringBuffer1
-	text "嗎？"
+	text "を使いますか？"
 	done
 
 .UsedAnotherRepelText:
-	text "<PLAYER>使用了"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer1
 	text "！"
@@ -130,8 +130,8 @@ SafariBallsOutScript::
 	end
 
 .BallsOutText:
-	text "狩獵球用完了！"
-	line "請回到櫃台！"
+	text "サファリ球がなくなった！"
+	line "受付に戻ってください！"
 	done
 
 SafariTimeUpScript::
@@ -146,7 +146,7 @@ SafariTimeUpScript::
 	end
 
 .TimeUpText:
-	text "時間到了！"
-	line "狩獵時間結束，"
-	cont "請回到櫃台！"
+	text "じかんぎれだ！"
+	line "サファリタイム終了、"
+	cont "受付に戻ってください！"
 	done
