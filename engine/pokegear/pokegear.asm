@@ -113,6 +113,7 @@ PokeGear:
 
 Pokegear_LoadGFX:
 	call ClearVBank1
+	call TWEnableAltRing ; Kanto TW: full-screen UI, VRAM bank 1 $9000 is free for glyphs
 	ld hl, TownMapGFX
 	ld de, vTiles2
 	ld a, BANK(TownMapGFX)

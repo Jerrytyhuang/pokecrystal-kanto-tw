@@ -12,6 +12,11 @@ SilphCo11FGen1_MapScripts:
 
 	def_callbacks
 	callback MAPCALLBACK_TILES, SilphCo11FG1DoorsCallback
+	callback MAPCALLBACK_OBJECTS, SilphCo11FG1ObjectsCallback
+
+SilphCo11FG1ObjectsCallback:
+	setevent EVENT_SILPH_JJ_HIDDEN_G1
+	endcallback
 
 NPC SilphCo11FG1BeautyScript: 秘書：謝謝你/救了我們/大家！|我們都很佩服/你的勇氣。
 TRAINER TrainerSilphCo11FG1B GRUNTM GRUNTM_SILPH11_G1B EVENT_BEAT_SILPH11_TRAINER_1_G1: 站住！你跟/老大有約嗎？ || 嘎啊！/被打垮了！ || 小心點，/老大喜歡/強悍的寶可夢！

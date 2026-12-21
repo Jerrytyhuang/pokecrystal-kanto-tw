@@ -74,9 +74,9 @@ GoldenrodHappinessRaterTeacherText:
 	line "夢，牠們一定也會用"
 	cont "愛回報你的。"
 	para "嗯？讓我看看你的"
-	para "@@"
+	line "@"
 	text_ram wStringBuffer3
-	para "……"
+	text "……"
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:

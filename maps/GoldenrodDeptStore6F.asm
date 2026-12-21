@@ -103,9 +103,8 @@ GoldenrodVendingText:
 
 GoldenrodClangText:
 	text "哐當！掉出了一罐"
-	para "@@"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
 	text "！"
 	done
 

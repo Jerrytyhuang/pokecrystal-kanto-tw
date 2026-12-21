@@ -331,9 +331,9 @@ GoldenrodGameCornerPrizeVendorWhichPrizeText:
 	done
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
-	text "要兌換"
+	text "要兌換@"
 	text_ram wStringBuffer3
-	para "嗎？"
+	text "嗎？"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:

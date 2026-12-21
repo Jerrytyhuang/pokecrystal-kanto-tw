@@ -924,8 +924,10 @@ AlreadyParalyzedText:
 	prompt
 
 ProtectedByText:
-	text "<TARGET>"
-	line "受到了保護！"
+	text "<TARGET>受到"
+	line "@"
+	text_ram wStringBuffer1
+	text "的保護！"
 	prompt
 
 MirrorMoveFailedText:

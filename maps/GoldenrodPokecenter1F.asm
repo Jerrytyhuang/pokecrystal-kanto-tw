@@ -170,12 +170,12 @@ GoldenrodPokecomCenterWhatMonDoYouWantText: ; unreferenced
 
 GoldenrodPokecomCenterWeWillTradeYourMonForMonText: ; unreferenced
 	text "好的，我們會試著用"
-	line "您的"
-	para "@@"
+	line "您的@"
 	text_ram wStringBuffer3
-	para "交換對方的@@"
+	text_start
+	cont "交換對方的@"
 	text_ram wStringBuffer4
-	para "。"
+	text "。"
 	para "交換期間需要寄放您"
 	line "的寶可夢，請稍候我"
 	cont "們準備交換室。"
@@ -183,11 +183,11 @@ GoldenrodPokecomCenterWeWillTradeYourMonForMonText: ; unreferenced
 
 GoldenrodPokecomCenterWeWillTradeYourMonForNewText: ; unreferenced
 	text "好的，我們會試著用"
-	line "您的"
-	para "@@"
+	line "您的@"
 	text_ram wStringBuffer3
-	para "交換您從未見過的寶"
-	line "可夢。"
+	text_start
+	para "交換您從未見過的"
+	line "寶可夢。"
 	para "交換期間需要寄放您"
 	line "的寶可夢，請稍候我"
 	cont "們準備交換室。"

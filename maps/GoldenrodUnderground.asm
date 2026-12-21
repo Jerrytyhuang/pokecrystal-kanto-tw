@@ -584,18 +584,21 @@ GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:
 
 HaircutBrosText_SlightlyHappier:
 	text_ram wStringBuffer3
-	para "看起來稍微開心了一"
-	line "點。"
+	text_start
+	line "看起來稍微開心了"
+	cont "一點。"
 	done
 
 HaircutBrosText_Happier:
 	text_ram wStringBuffer3
-	para "看起來很開心。"
+	text_start
+	line "看起來很開心。"
 	done
 
 HaircutBrosText_MuchHappier:
 	text_ram wStringBuffer3
-	para "看起來高興極了！"
+	text_start
+	line "看起來高興極了！"
 	done
 
 GoldenrodUndergroundWeAreNotOpenTodayText:

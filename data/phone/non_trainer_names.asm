@@ -14,4 +14,4 @@ NonTrainerCallerNames:
 .bill:     db "正輝：@"
 .elm:      db "空木博士：@"
 .bikeshop: db "自行車店：@"
-.buena:    db "葵妍：<LF>   ＤＪ@"
+.buena:    db "葵妍：ＤＪ@"

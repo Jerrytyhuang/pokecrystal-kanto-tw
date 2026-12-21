@@ -13,6 +13,11 @@ SilphCo11FGen1_MapScripts:
 
 	def_callbacks
 	callback MAPCALLBACK_TILES, SilphCo11FG1DoorsCallback
+	callback MAPCALLBACK_OBJECTS, SilphCo11FG1ObjectsCallback
+
+SilphCo11FG1ObjectsCallback:
+	setevent EVENT_SILPH_JJ_HIDDEN_G1
+	endcallback
 
 SilphCo11FG1BeautyScript:
 	jumptextfaceplayer SilphCo11FG1BeautyScriptText

@@ -230,9 +230,9 @@ RadioTower1FLuckyNumberManAskToPlayText:
 
 RadioTower1FLuckyNumberManThisWeeksIdIsText:
 	text "本週的幸運號碼是"
-	para "@@"
+	line "@"
 	text_ram wStringBuffer3
-	para "。"
+	text "。"
 	done
 
 RadioTower1FLuckyNumberManCheckIfMatchText:

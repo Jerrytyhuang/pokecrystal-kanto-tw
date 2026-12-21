@@ -1760,6 +1760,7 @@ _BackAlreadyText::
 	line "牠啦？你的"
 	cont "@"
 	text_ram wStringBuffer1
+	text_start
 
 	para "還需要多待在我們"
 	line "這裡一段時間呢。"

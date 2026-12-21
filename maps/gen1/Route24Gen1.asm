@@ -27,6 +27,7 @@ Route24G1RocketTalk:
 	writetext Route24G1ContestText
 	promptbutton
 	verbosegiveitem NUGGET
+	iffalse .bag_full
 	writetext Route24G1JoinRocketText
 	waitbutton
 	closetext
@@ -35,6 +36,9 @@ Route24G1RocketTalk:
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_BEAT_NUGGET_ROCKET_G1
+	end
+.bag_full
+	closetext
 	end
 Route24G1RocketAfter:
 	jumptext Route24G1RocketAfterText

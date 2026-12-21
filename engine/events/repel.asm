@@ -9,6 +9,7 @@ RepelWoreOffScript::
 	iffalse .done
 	callasm DoReuseRepel
 	playsound SFX_FULL_HEAL
+	waitsfx
 	writetext .UsedAnotherRepelText
 	waitbutton
 	closetext
