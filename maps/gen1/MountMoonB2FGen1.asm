@@ -110,7 +110,7 @@ MtMoonB2FJessieJamesScript:
 	iftrue .done
 	appear MTMOONB2F_JESSIE
 	appear MTMOONB2F_JAMES
-	playmusic MUSIC_ROCKET_ENCOUNTER
+	playmusic MUSIC_MEET_JESSIE_JAMES_GEN1
 	opentext
 	writetext MtMoonB2FStopRightThereText
 	waitbutton

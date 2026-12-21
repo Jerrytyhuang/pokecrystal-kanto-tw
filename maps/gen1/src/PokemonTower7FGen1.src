@@ -18,7 +18,7 @@ PokemonTower7FG1Objects:
 PokemonTower7FG1JessieJamesScript:
 	checkevent EVENT_BEAT_TOWER_JESSIE_JAMES_G1
 	iftrue .done
-	playmusic MUSIC_ROCKET_ENCOUNTER
+	playmusic MUSIC_MEET_JESSIE_JAMES_GEN1
 	opentext
 	writetext PokemonTower7FG1StopText
 	waitbutton

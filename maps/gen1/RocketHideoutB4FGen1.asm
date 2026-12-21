@@ -40,7 +40,7 @@ HideoutB4FObjectsCallback:
 HideoutB4FJessieJamesScript:
 	checkevent EVENT_BEAT_HIDEOUT_JESSIE_JAMES_G1
 	iftrue .done
-	playmusic MUSIC_ROCKET_ENCOUNTER
+	playmusic MUSIC_MEET_JESSIE_JAMES_GEN1
 	opentext
 	writetext HideoutB4FNotAnotherStepText
 	waitbutton

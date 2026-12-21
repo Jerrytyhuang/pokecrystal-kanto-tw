@@ -109,6 +109,11 @@
 	const MUSIC_POKEMON_TOWER_GEN1           ; 67
 	const MUSIC_CINNABAR_GEN1                ; 68
 	const MUSIC_CINNABAR_MANSION_GEN1        ; 69
+	const MUSIC_CITIES2_GEN1                 ; 6a
+	const MUSIC_ROUTES2_GEN1                 ; 6b
+	const MUSIC_SILPH_CO_GEN1                ; 6c
+	const MUSIC_SAFARI_ZONE_GEN1             ; 6d
+	const MUSIC_MEET_JESSIE_JAMES_GEN1       ; 6e
 DEF NUM_MUSIC_SONGS EQU const_value
 
 ; GetMapMusic picks music for this value (see home/map.asm)

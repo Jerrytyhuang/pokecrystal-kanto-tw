@@ -2323,7 +2323,47 @@ _PlayMusic::
 	ld [hl], e ; song number
 	inc hl
 	ld [hl], d ; (always 0)
+	; Kanto TW: Round 1 (before Oak gives HM07 Waterfall to start Round 2) plays
+	; authentic Pokemon Yellow (Gen 1) music; Round 2+ plays original Crystal music.
+	ldh a, [rSVBK]
+	ld b, a
+	ld a, BANK(wEventFlags)
+	ldh [rSVBK], a
+	ld a, [wEventFlags + (EVENT_GOT_HM07_FROM_OAK_TW / 8)]
+	ld c, a
+	ld a, b
+	ldh [rSVBK], a
+	bit EVENT_GOT_HM07_FROM_OAK_TW % 8, c
+	jr nz, .round2_music
+	ld hl, Gen1MusicRemap
+.gen1_remap_loop
+	ld a, [hli]
+	cp -1
+	jr z, .use_default_music
+	cp e
+	jr z, .found_gen1_music
+	inc hl
+	jr .gen1_remap_loop
+.found_gen1_music
+	ld e, [hl]
+	ld d, 0
+	ld hl, Gen1Music
+	jr .index_music_table
+.round2_music
+	ld hl, Gen2MusicRemap
+.gen2_remap_loop
+	ld a, [hli]
+	cp -1
+	jr z, .use_default_music
+	cp e
+	jr z, .found_gen2_music
+	inc hl
+	jr .gen2_remap_loop
+.found_gen2_music
+	ld e, [hl]
+.use_default_music
 	ld hl, Music
+.index_music_table
 	add hl, de ; three
 	add hl, de ; byte
 	add hl, de ; pointer

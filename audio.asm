@@ -24,7 +24,6 @@ INCLUDE "audio/music/vermilioncity.asm"
 INCLUDE "audio/music/titlescreen.asm"
 INCLUDE "audio/music/ruinsofalphinterior.asm"
 INCLUDE "audio/music/lookpokemaniac.asm"
-INCLUDE "audio/music/trainervictory.asm"
 
 
 SECTION "Songs 2", ROMX
@@ -150,11 +149,176 @@ SECTION "Extra Songs 2", ROMX
 INCLUDE "audio/music/postcredits.asm"
 
 
+SECTION "Song TrainerVictory", ROMX
+
+INCLUDE "audio/music/trainervictory.asm"
+
+
 SECTION "Kanto TW Songs", ROMX
 
 INCLUDE "audio/music/pokemontowergen1.asm"
 INCLUDE "audio/music/cinnabargen1.asm"
 INCLUDE "audio/music/cinnabarmansiongen1.asm"
+
+SECTION "Kanto TW Yellow PalletTown", ROMX
+
+INCLUDE "audio/music/gen1/pallettowngen1.asm"
+
+SECTION "Kanto TW Yellow Cities1", ROMX
+
+INCLUDE "audio/music/gen1/cities1gen1.asm"
+
+SECTION "Kanto TW Yellow Cities2", ROMX
+
+INCLUDE "audio/music/gen1/cities2gen1.asm"
+
+SECTION "Kanto TW Yellow Celadon", ROMX
+
+INCLUDE "audio/music/gen1/celadongen1.asm"
+
+SECTION "Kanto TW Yellow Vermilion", ROMX
+
+INCLUDE "audio/music/gen1/vermiliongen1.asm"
+
+SECTION "Kanto TW Yellow Lavender", ROMX
+
+INCLUDE "audio/music/gen1/lavendergen1.asm"
+
+SECTION "Kanto TW Yellow IndigoPlateau", ROMX
+
+INCLUDE "audio/music/gen1/indigoplateaugen1.asm"
+
+SECTION "Kanto TW Yellow Routes1", ROMX
+
+INCLUDE "audio/music/gen1/routes1gen1.asm"
+
+SECTION "Kanto TW Yellow Routes2", ROMX
+
+INCLUDE "audio/music/gen1/routes2gen1.asm"
+
+SECTION "Kanto TW Yellow Routes3", ROMX
+
+INCLUDE "audio/music/gen1/routes3gen1.asm"
+
+SECTION "Kanto TW Yellow Routes4", ROMX
+
+INCLUDE "audio/music/gen1/routes4gen1.asm"
+
+SECTION "Kanto TW Yellow OaksLab", ROMX
+
+INCLUDE "audio/music/gen1/oakslabgen1.asm"
+
+SECTION "Kanto TW Yellow Pokecenter", ROMX
+
+INCLUDE "audio/music/gen1/pokecentergen1.asm"
+
+SECTION "Kanto TW Yellow PkmnHealed", ROMX
+
+INCLUDE "audio/music/gen1/pkmnhealedgen1.asm"
+
+SECTION "Kanto TW Yellow Gym", ROMX
+
+INCLUDE "audio/music/gen1/gymgen1.asm"
+
+SECTION "Kanto TW Yellow GameCorner", ROMX
+
+INCLUDE "audio/music/gen1/gamecornergen1.asm"
+
+SECTION "Kanto TW Yellow SSAnne", ROMX
+
+INCLUDE "audio/music/gen1/ssannegen1.asm"
+
+SECTION "Kanto TW Yellow Dungeon1", ROMX
+
+INCLUDE "audio/music/gen1/dungeon1gen1.asm"
+
+SECTION "Kanto TW Yellow Dungeon2", ROMX
+
+INCLUDE "audio/music/gen1/dungeon2gen1.asm"
+
+SECTION "Kanto TW Yellow Dungeon3", ROMX
+
+INCLUDE "audio/music/gen1/dungeon3gen1.asm"
+
+SECTION "Kanto TW Yellow SilphCo", ROMX
+
+INCLUDE "audio/music/gen1/silphcogen1.asm"
+
+SECTION "Kanto TW Yellow SafariZone", ROMX
+
+INCLUDE "audio/music/gen1/safarizonegen1.asm"
+
+SECTION "Kanto TW Yellow BikeRiding", ROMX
+
+INCLUDE "audio/music/gen1/bikeridinggen1.asm"
+
+SECTION "Kanto TW Yellow Surfing", ROMX
+
+INCLUDE "audio/music/gen1/surfinggen1.asm"
+
+SECTION "Kanto TW Yellow MeetProfOak", ROMX
+
+INCLUDE "audio/music/gen1/meetprofoakgen1.asm"
+
+SECTION "Kanto TW Yellow MeetRival", ROMX
+
+INCLUDE "audio/music/gen1/meetrivalgen1.asm"
+
+SECTION "Kanto TW Yellow MuseumGuy", ROMX
+
+INCLUDE "audio/music/gen1/museumguygen1.asm"
+
+SECTION "Kanto TW Yellow MeetMaleTrainer", ROMX
+
+INCLUDE "audio/music/gen1/meetmaletrainergen1.asm"
+
+SECTION "Kanto TW Yellow MeetFemaleTrainer", ROMX
+
+INCLUDE "audio/music/gen1/meetfemaletrainergen1.asm"
+
+SECTION "Kanto TW Yellow MeetEvilTrainer", ROMX
+
+INCLUDE "audio/music/gen1/meeteviltrainergen1.asm"
+
+SECTION "Kanto TW Yellow MeetJessieJames", ROMX
+
+INCLUDE "audio/music/gen1/meetjessiejamesgen1.asm"
+
+SECTION "Kanto TW Yellow WildBattle", ROMX
+
+INCLUDE "audio/music/gen1/wildbattlegen1.asm"
+
+SECTION "Kanto TW Yellow TrainerBattle", ROMX
+
+INCLUDE "audio/music/gen1/trainerbattlegen1.asm"
+
+SECTION "Kanto TW Yellow GymLeaderBattle", ROMX
+
+INCLUDE "audio/music/gen1/gymleaderbattlegen1.asm"
+
+SECTION "Kanto TW Yellow FinalBattle", ROMX
+
+INCLUDE "audio/music/gen1/finalbattlegen1.asm"
+
+SECTION "Kanto TW Yellow DefeatedWildMon", ROMX
+
+INCLUDE "audio/music/gen1/defeatedwildmongen1.asm"
+
+SECTION "Kanto TW Yellow DefeatedTrainer", ROMX
+
+INCLUDE "audio/music/gen1/defeatedtrainergen1.asm"
+
+SECTION "Kanto TW Yellow DefeatedGymLeader", ROMX
+
+INCLUDE "audio/music/gen1/defeatedgymleadergen1.asm"
+
+SECTION "Kanto TW Yellow HallOfFame", ROMX
+
+INCLUDE "audio/music/gen1/halloffamegen1.asm"
+
+SECTION "Kanto TW Yellow Credits", ROMX
+
+INCLUDE "audio/music/gen1/creditsgen1.asm"
 
 
 SECTION "Sound Effects", ROMX

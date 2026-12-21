@@ -47,7 +47,7 @@ SilphCo11FG1SilphPresidentScript:
 SilphCo11FG1BossTrigger:
 	checkevent EVENT_BEAT_SILPH_JESSIE_JAMES_G1
 	iftrue .giovanni
-	playmusic MUSIC_ROCKET_ENCOUNTER
+	playmusic MUSIC_MEET_JESSIE_JAMES_GEN1
 	appear SILPHCO11FG1_JESSIE
 	appear SILPHCO11FG1_JAMES
 	opentext
