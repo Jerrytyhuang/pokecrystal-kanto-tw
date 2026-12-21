@@ -57,11 +57,11 @@ InitClock:
 	ld b, 2
 	ld c, 15
 	call Textbox
-	hlcoord 11, 7
+	hlcoord 9, 7 ; Kanto JP: over the hour digit cell
 	ld [hl], $1
-	hlcoord 11, 10
+	hlcoord 9, 10
 	ld [hl], $2
-	hlcoord 4, 9
+	hlcoord 4, 8 ; Kanto JP: top row of the 12 px glyph line
 	call DisplayHourOClock
 	ld c, 10
 	call DelayFrames
@@ -87,11 +87,11 @@ InitClock:
 	hlcoord 11, 7
 	lb bc, 2, 7
 	call Textbox
-	hlcoord 15, 7
+	hlcoord 13, 7 ; Kanto JP: over the minute digit cell
 	ld [hl], $1
-	hlcoord 15, 10
+	hlcoord 13, 10
 	ld [hl], $2
-	hlcoord 12, 9
+	hlcoord 12, 8
 	call DisplayMinutesWithMinString
 	ld c, 10
 	call DelayFrames
@@ -169,11 +169,15 @@ SetHour:
 	ld [hl], a
 
 .okay
-	hlcoord 4, 9
+	hlcoord 4, 8 ; Kanto JP: glyph row too
 	ld a, ' '
 	ld bc, 15
 	call ByteFill
 	hlcoord 4, 9
+	ld a, ' '
+	ld bc, 15
+	call ByteFill
+	hlcoord 4, 8
 	call DisplayHourOClock
 	call WaitBGMap
 	and a
@@ -190,8 +194,7 @@ DisplayHourOClock:
 	ld e, l
 	ld d, h
 	call PrintHour
-	inc hl
-	ld de, String_oclock
+	ld de, String_oclock ; Kanto JP: 12x12 "じ" right after the digit cell
 	call PlaceString
 	pop hl
 	ret
@@ -258,11 +261,15 @@ SetMinutes:
 	inc a
 	ld [hl], a
 .finish_dpad
-	hlcoord 12, 9
+	hlcoord 12, 8 ; Kanto JP: glyph row too
 	ld a, ' '
 	ld bc, 7
 	call ByteFill
 	hlcoord 12, 9
+	ld a, ' '
+	ld bc, 7
+	call ByteFill
+	hlcoord 12, 8
 	call DisplayMinutesWithMinString
 	call WaitBGMap
 	and a
@@ -273,8 +280,8 @@ SetMinutes:
 
 DisplayMinutesWithMinString:
 	ld de, wInitMinuteBuffer
-	call PrintTwoDigitNumberLeftAlign
-	inc hl
+	lb bc, PRINTNUM_LEFTALIGN | 1, 2
+	call PrintNumBig
 	ld de, String_min
 	call PlaceString
 	ret
@@ -304,7 +311,7 @@ OakTimeWhatHoursText:
 	; What?@ @
 	text_far _OakTimeWhatHoursText
 	text_asm
-	hlcoord 1, 16
+	hlcoord 1, 15
 	call DisplayHourOClock
 	ld hl, .OakTimeHoursQuestionMarkText
 	ret
@@ -320,11 +327,14 @@ OakTimeHowManyMinutesText:
 String_min:
 	db "ふん@"
 
+String_colon:
+	db "：@"
+
 OakTimeWhoaMinutesText:
 	; Whoa!@ @
 	text_far _OakTimeWhoaMinutesText
 	text_asm
-	hlcoord 7, 14
+	hlcoord 5, 13
 	call DisplayMinutesWithMinString
 	ld hl, .OakTimeMinutesQuestionMarkText
 	ret
@@ -335,15 +345,17 @@ OakTimeWhoaMinutesText:
 
 OakText_ResponseToSetTime:
 	text_asm
-	decoord 1, 14
+	decoord 1, 13
 	ld a, [wInitHourBuffer]
 	ld c, a
 	call PrintHour
-	ld [hl], ':'
-	inc hl
+	ld de, String_colon
+	call PlaceString
+	ld h, b
+	ld l, c
 	ld de, wInitMinuteBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNum
+	call PrintNumBig
 	ld b, h
 	ld c, l
 	ld a, [wInitHourBuffer]
@@ -673,19 +685,19 @@ MrChrono: ; unreferenced
 	ret
 
 PrintHour:
-	ld l, e
 	ld h, d
+	ld l, e
 	push bc
 	call GetTimeOfDayString
 	call PlaceString
-	ld l, c
 	ld h, b
-	inc hl
+	ld l, c
 	pop bc
 	call AdjustHourForAMorPM
 	ld [wTextDecimalByte], a
 	ld de, wTextDecimalByte
-	call PrintTwoDigitNumberLeftAlign
+	lb bc, PRINTNUM_LEFTALIGN | 1, 2
+	call PrintNumBig
 	ret
 
 GetTimeOfDayString:

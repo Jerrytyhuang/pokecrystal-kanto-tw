@@ -305,16 +305,22 @@ MainMenu_PrintCurrentTimeAndDay:
 	ld b, a
 	decoord 1, 15
 	call .PrintDayOfWeek
-	decoord 4, 16
-	ldh a, [hHours]
-	ld c, a
-	farcall PrintHour
-	ld [hl], ':'
-	inc hl
+	; Kanto JP: 24-hour digits aligned to the 12x12 glyph row (matches kanto-tw).
+	hlcoord 8, 15
+	ld de, hHours
+	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
+	call PrintNumBig
+	ld de, .colon
+	call PlaceString
+	ld h, b
+	ld l, c
 	ld de, hMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNum
+	call PrintNumBig
 	ret
+
+.colon
+	db "：@"
 
 .minString: ; unreferenced
 	db "ふん@"
