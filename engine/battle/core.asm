@@ -2098,7 +2098,7 @@ DoubleSwitch:
 	jr z, .player_1
 	call ClearSprites
 	hlcoord 1, 0
-	lb bc, 4, 10
+	lb bc, 4, 11
 	call ClearBox
 	call PlayerPartyMonEntrance
 	ld a, $1
@@ -2290,7 +2290,7 @@ FaintEnemyPokemon:
 	ld de, SFX_FAINT
 	call PlaySFX
 	hlcoord 1, 0
-	lb bc, 4, 10
+	lb bc, 4, 11
 	call ClearBox
 	ld hl, BattleText_EnemyMonFainted
 	jp StdBattleTextbox
@@ -3565,7 +3565,7 @@ ClearEnemyMonBox:
 	call ExitMenu
 	call ClearSprites
 	hlcoord 1, 0
-	lb bc, 4, 10
+	lb bc, 4, 11
 	call ClearBox
 	call WaitBGMap
 	jp FinishBattleAnim
@@ -4685,7 +4685,14 @@ CheckDanger:
 
 PrintPlayerHUD:
 	ld de, wBattleMonNickname
+	callfar TW_CountName
+	ld a, e
 	hlcoord 10, 7
+	cp 5
+	jr c, .place_name
+	hlcoord 9, 7
+.place_name
+	ld de, wBattleMonNickname
 	call HUDPlaceName
 
 	push bc
@@ -4746,8 +4753,8 @@ PrintPlayerHUD:
 	hlcoord 16, 8
 	jr .got_level_pos
 .long_name
-	ld b, ' ' ; no gender mark
-	hlcoord 18, 8
+	ld b, '♂' ; non-space so .copy_level keeps hl (not drawn)
+	hlcoord 17, 8
 .got_level_pos
 	push bc ; back up gender
 	push hl
@@ -4776,24 +4783,7 @@ PrintPlayerHUD:
 .copy_level
 	ld a, [wBattleMonLevel]
 	ld [wTempMonLevel], a
-	ld de, wBattleMonNickname
-	push hl
-	push af
-	callfar TW_CountName
-	pop af
-	pop hl
-	ld a, e
-	cp 5
-	jp c, PrintLevel
-	; 5+ glyphs: digits only, right-aligned at the box edge
-	ld a, [wTempMonLevel]
-	inc hl ; undo the genderless step back
-	ld c, 2
-	cp 100
-	jp c, Print8BitNumLeftAlign
-	dec hl
-	inc c
-	jp Print8BitNumLeftAlign
+	jp PrintLevel
 
 HUDPlaceName:
 ; hl = tile, de = name: squeezed if 4+ glyphs
@@ -8240,7 +8230,7 @@ BattleIntro:
 	lb bc, 5, 11
 	call ClearBox
 	hlcoord 1, 0
-	lb bc, 4, 10
+	lb bc, 4, 11
 	call ClearBox
 	call ClearSprites
 	ld a, [wBattleMode]

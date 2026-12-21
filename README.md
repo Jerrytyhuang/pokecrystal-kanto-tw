@@ -20,10 +20,10 @@
 
 | パッチファイル | 対応ベース ROM | SHA-1 |
 | :--- | :--- | :--- |
-| `patches/pokecrystal-kanto-jp.bps` | US v1.0 (`f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`) | `8578d3346efd7925cc9fdeb3397c355faa14467b` |
-| `patches/pokecrystal-kanto-jp.ips` | US v1.0 / US v1.1 (`f2f52230b536214ef7c9924f483392993e226cfb`) | `f6667fad536bf275b7166cfa1eeb2800be9204d6` |
+| `patches/pokecrystal-kanto-jp.bps` | US v1.0 (`f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`) | `7d2fc6398dc9b429018511c4f40e33da301166f2` |
+| `patches/pokecrystal-kanto-jp.ips` | US v1.0 / US v1.1 (`f2f52230b536214ef7c9924f483392993e226cfb`) | `c3187b12af7a746edf2ed5b2f6e7f0868617fe8d` |
 
-- **出力 ROM (`pokecrystal.gbc`, 2 MB, MBC3+TIMER+RAM+BATTERY)** SHA-1：`fd8b689d38149598026f01d9f66f6aaf197153fb`
+- **出力 ROM (`pokecrystal.gbc`, 2 MB, MBC3+TIMER+RAM+BATTERY)** SHA-1：`669c387c95aec025d595f734b19fd1f8b2c07a5f`
 
 ```bash
 python3 tools-tw/apply_patch.py pokecrystal-us-v10.gbc patches/pokecrystal-kanto-jp.bps pokecrystal-kanto-jp.gbc

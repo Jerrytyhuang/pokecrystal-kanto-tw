@@ -374,15 +374,20 @@ PlaceEnemysName::
 	cp RIVAL2
 	jr z, .rival
 
+	push hl
+	callfar Battle_GetTrainerName
+	callfar TW_ShouldOmitOTClass
+	pop hl
+	jr c, .name_only
 	ld de, wOTClassName
 	call PlaceString
 	ld h, b
 	ld l, c
 	ld de, String_Space
 	call PlaceString
-	push bc
-	callfar Battle_GetTrainerName
-	pop hl
+	ld h, b
+	ld l, c
+.name_only
 	ld de, wStringBuffer1
 	jr PlaceCommandCharacter
 

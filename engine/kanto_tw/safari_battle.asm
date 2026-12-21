@@ -41,7 +41,7 @@ TW_SafariMudAction::
 	prompt
 
 .AngryText:
-	text "野生の <ENEMY>は"
+	text "野生の<ENEMY>は"
 	line "おこっている！"
 	prompt
 
@@ -60,8 +60,8 @@ TW_SafariBaitAction::
 	prompt
 
 .EatingText:
-	text "野生の <ENEMY>は"
-	line "エサを 食べている！"
+	text "野生の<ENEMY>は"
+	line "エサを食べている！"
 	prompt
 
 TW_SafariBallsOutAction::
@@ -126,21 +126,21 @@ TW_SafariEnemyTurn::
 	ret
 
 .WatchingText:
-	text "野生の <ENEMY>は"
-	line "ようすを みている！"
+	text "野生の<ENEMY>は"
+	line "ようすをみている！"
 	prompt
 
 .EatingText:
-	text "野生の <ENEMY>は"
-	line "エサを 食べている！"
+	text "野生の<ENEMY>は"
+	line "エサを食べている！"
 	prompt
 
 .AngryText:
-	text "野生の <ENEMY>は"
+	text "野生の<ENEMY>は"
 	line "おこっている！"
 	prompt
 
 .FledText:
-	text "野生の <ENEMY>は"
+	text "野生の<ENEMY>は"
 	line "にげだした！"
 	prompt

@@ -3368,6 +3368,39 @@ TW_CountName::
 	ld e, b
 	ret
 
+; Returns carry CLEAR if wOTClassName + " " + wStringBuffer1 fits in <= 16 tiles,
+; or carry SET if > 16 tiles (caller should print wStringBuffer1 alone).
+TW_ShouldOmitOTClass::
+	ld de, wOTClassName
+	call .measure
+	ld c, b
+	inc c ; space
+	ld de, wStringBuffer1
+	call .measure
+	ld a, c
+	add b
+	cp 17
+	ccf
+	ret
+
+.measure
+	ld b, 0
+.mloop
+	ld a, [de]
+	cp '@'
+	ret z
+	cp $60
+	jr c, .two_byte
+	inc de
+	inc b
+	jr .mloop
+.two_byte
+	inc de
+	inc de
+	inc b
+	inc b
+	jr .mloop
+
 ; hl = digit values (0-9, 10 = blank), e = count: draw them as big cells at
 ; wTWDestHL (an odd count is padded on the left, or on the right when d != 0;
 ; a lone digit is centred).

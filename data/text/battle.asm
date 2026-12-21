@@ -626,8 +626,9 @@ UnaffectedText:
 	prompt
 
 DoesntAffectText:
-	text "<TARGET>には"
-	line "効果が ないようだ…"
+	text "<TARGET>"
+	line "には 効果が"
+	cont "ないようだ…"
 	prompt
 
 CriticalHitText:
@@ -736,8 +737,8 @@ AlreadyPoisonedText:
 	prompt
 
 SuckedHealthText:
-	text "体力を"
-	line "<TARGET>から"
+	text "<TARGET>"
+	line "から 体力を"
 	cont "吸い取った！"
 	prompt
 
@@ -942,13 +943,15 @@ ItFailedText:
 	prompt
 
 DidntAffect1Text:
-	text "<TARGET>には"
-	line "効果が ないようだ…"
+	text "<TARGET>"
+	line "には 効果が"
+	cont "ないようだ…"
 	prompt
 
 DidntAffect2Text:
-	text "<TARGET>には"
-	line "効果が ないようだ…"
+	text "<TARGET>"
+	line "には 効果が"
+	cont "ないようだ…"
 	prompt
 
 HPIsFullText:
@@ -984,8 +987,7 @@ ProtectedByText:
 	text "<TARGET>は"
 	line "@"
 	text_ram wStringBuffer1
-	text "で 守ら"
-	cont "れた！"
+	cont "で 守られた！"
 	prompt
 
 MirrorMoveFailedText:

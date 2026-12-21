@@ -1174,10 +1174,11 @@ _EnemyUsedOnText::
 	text "<ENEMY>は"
 	line "@"
 	text_ram wEnemyMonNickname
-	text "に つ"
-	cont "かった！@"
+	text "に"
+	cont "@"
 	text_ram wMonOrItemNameBuffer
-	text "！"
+	text "を"
+	cont "つかった！"
 	prompt
 
 _ThatCantBeUsedRightNowText:: ; unreferenced
