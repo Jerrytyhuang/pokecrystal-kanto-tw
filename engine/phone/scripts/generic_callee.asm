@@ -1255,9 +1255,9 @@ PhoneScript_MonFlavorText:
 	promptbutton
 	farsjump PhoneScript_HangUpText_Male
 
-GrandmaString: db "Grandma@"
-GrandpaString: db "Grandpa@"
-MomString: db "Mom@"
-DadString: db "Dad@"
-SisterString: db "Sister@"
-BrotherString: db "Brother@"
+GrandmaString: db "おばあちゃん@"
+GrandpaString: db "おじいちゃん@"
+MomString: db "おかあさん@"
+DadString: db "おとうさん@"
+SisterString: db "おねえちゃん@"
+BrotherString: db "おにいちゃん@"

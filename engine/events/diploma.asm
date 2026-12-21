@@ -75,8 +75,8 @@ PrintDiplomaPage2:
 	call PrintNum
 	ret
 
-.PlayTime: db "PLAY TIME@"
-.GameFreak: db "GAME FREAK@"
+.PlayTime: db "プレイじかん@"
+.GameFreak: db "ゲームフリーク@"
 
 DiplomaGFX:
 INCBIN "gfx/diploma/diploma.2bpp.lz"

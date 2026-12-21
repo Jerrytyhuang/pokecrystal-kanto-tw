@@ -61,11 +61,11 @@ PokemonCenterPC:
 	dw HallOfFamePC, .String_HallOfFame
 	dw TurnOffPC,    .String_TurnOff
 
-.String_PlayersPC:  db "<PLAYER>'s PC@"
-.String_BillsPC:    db "BILL's PC@"
-.String_OaksPC:     db "PROF.OAK's PC@"
-.String_HallOfFame: db "HALL OF FAME@"
-.String_TurnOff:    db "TURN OFF@"
+.String_PlayersPC:  db "<PLAYER>の パソコン@"
+.String_BillsPC:    db "マサキの パソコン@"
+.String_OaksPC:     db "オーキドの パソコン@"
+.String_HallOfFame: db "でんどういり@"
+.String_TurnOff:    db "スイッチを きる@"
 
 .WhichPC:
 ; entries correspond to PCPC_* constants
@@ -281,13 +281,13 @@ PlayersPCMenuData:
 	dw PlayerLogOffMenu,       .LogOff
 	dw PlayerLogOffMenu,       .TurnOff
 
-.WithdrawItem: db "WITHDRAW ITEM@"
-.DepositItem:  db "DEPOSIT ITEM@"
-.TossItem:     db "TOSS ITEM@"
-.MailBox:      db "MAIL BOX@"
-.Decoration:   db "DECORATION@"
-.TurnOff:      db "TURN OFF@"
-.LogOff:       db "LOG OFF@"
+.WithdrawItem: db "どうぐを ひきだす@"
+.DepositItem:  db "どうぐを あずける@"
+.TossItem:     db "どうぐを すてる@"
+.MailBox:      db "メールボックス@"
+.Decoration:   db "もようがえ@"
+.TurnOff:      db "スイッチを きる@"
+.LogOff:       db "パソコンを けす@"
 
 .WhichPC:
 ; entries correspond to PLAYERSPC_* constants

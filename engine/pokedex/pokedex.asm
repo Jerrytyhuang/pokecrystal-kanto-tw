@@ -1171,9 +1171,9 @@ Pokedex_DrawDexEntryScreenBG:
 .Number: ; unreferenced
 	db $5c, $5d, -1 ; No.
 .Height:
-	db "たかさ ？", $5e, "？？", $5f, -1
+	db "たかさ　？．？", -1
 .Weight:
-	db "おもさ　？？？", -1
+	db "おもさ　？？．？", -1
 .MenuItems:
 	db $3b, " せつめい ありか なきこえ きろく ", -1
 

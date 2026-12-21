@@ -320,15 +320,15 @@ MaxPotionDesc:
 
 HyperPotionDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく200。@"
+	next "200 かいふくする。@"
 
 SuperPotionDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく50。@"
+	next "50 かいふくする。@"
 
 PotionDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく20。@"
+	next "20 かいふくする。@"
 
 EscapeRopeDesc:
 	db   "どうくつなどから"
@@ -443,15 +443,15 @@ TeruSama3Desc:
 
 FreshWaterDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく50。@"
+	next "50 かいふくする。@"
 
 SodaPopDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく60。@"
+	next "60 かいふくする。@"
 
 LemonadeDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく80。@"
+	next "80 かいふくする。@"
 
 XAttackDesc:
 	db   "こうげきをあげる。"
@@ -545,7 +545,7 @@ SilverWingDesc:
 
 MoomooMilkDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく100。@"
+	next "100 かいふくする。@"
 
 QuickClawDesc:
 	db   "たまにせんせいする。"
@@ -711,7 +711,7 @@ SpellTagDesc:
 
 RageCandyBarDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく20。@"
+	next "20 かいふくする。@"
 
 GSBallDesc:
 	db   "なぞめいた"
@@ -807,7 +807,7 @@ CharcoalDesc:
 
 BerryJuiceDesc:
 	db   "ポケモンのたいりょくを"
-	next "たいりょく20。@"
+	next "20 かいふくする。@"
 
 ScopeLensDesc:
 	db   "きゅうしょにあたりやすい。"

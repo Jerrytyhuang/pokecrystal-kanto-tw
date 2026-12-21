@@ -1611,7 +1611,7 @@ LoadStation_BuenasPassword:
 	ld de, BuenasPasswordName
 	ret
 
-BuenasPasswordName:    db "BUENA'S PASSWORD@"
+BuenasPasswordName:    db "アオイの あいことば@"
 NotBuenasPasswordName: db "@"
 
 LoadStation_UnownRadio:
@@ -1744,15 +1744,15 @@ NoRadioName:
 	call Textbox
 	ret
 
-OaksPKMNTalkName:     db "OAK's <PK><MN> Talk@"
-PokedexShowName:      db "#DEX Show@"
-PokemonMusicName:     db "#MON Music@"
-LuckyChannelName:     db "Lucky Channel@"
-UnownStationName:     db "?????@"
+OaksPKMNTalkName:     db "オーキドはかせの こうざ@"
+PokedexShowName:      db "ポケモン ずかん@"
+PokemonMusicName:     db "ポケモン おんがく@"
+LuckyChannelName:     db "ラッキー チャンネル@"
+UnownStationName:     db "？？？？？@"
 
-PlacesAndPeopleName:  db "Places & People@"
-LetsAllSingName:      db "Let's All Sing!@"
-PokeFluteStationName: db "# FLUTE@"
+PlacesAndPeopleName:  db "まちと ひとびと@"
+LetsAllSingName:      db "みんなで うたおう！@"
+PokeFluteStationName: db "ポケモンの ふえ@"
 
 _TownMap:
 	ld hl, wOptions

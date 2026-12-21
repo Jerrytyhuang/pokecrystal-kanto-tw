@@ -387,14 +387,9 @@ FntString:
 	db "ひんし@"
 
 CopyStatusString:
-	ld a, [de]
-	inc de
-	ld [hli], a
-	ld a, [de]
-	inc de
-	ld [hli], a
-	ld a, [de]
-	ld [hl], a
+	push bc
+	call PlaceString
+	pop bc
 	ret
 
 PlaceNonFaintStatus:
@@ -425,11 +420,11 @@ PlaceNonFaintStatus:
 	pop de
 	ret
 
-SlpString: db "SLP@"
-PsnString: db "PSN@"
-BrnString: db "BRN@"
-FrzString: db "FRZ@"
-ParString: db "PAR@"
+SlpString: db "ねむり@"
+PsnString: db "どく@"
+BrnString: db "やけど@"
+FrzString: db "こおり@"
+ParString: db "まひ@"
 
 ListMoves:
 ; List moves at hl, spaced every [wListMovesLineSpacing] tiles.
