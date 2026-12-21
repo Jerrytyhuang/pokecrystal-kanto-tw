@@ -115,124 +115,115 @@ Route37HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_37_HIDDEN_ETHER
 
 TwinsAnnandanne1SeenText:
-	text "ANN: ANNE and I"
-	line "are in this to-"
-	cont "gether!"
+	text "アン「アンと わたしは"
+	line "いき ぴったり なの！"
 	done
 
 TwinsAnnandanne1BeatenText:
-	text "ANN & ANNE: Nnn… A"
-	line "little too strong."
+	text "ふたり「うーん…"
+	line "ちょっと つよいわね。"
 	done
 
 TwinsAnnandanne1AfterBattleText:
-	text "ANN: I can tell"
-	line "what my sister and"
-
-	para "my #MON are"
-	line "thinking."
+	text "アン「いもうとの"
+	line "こともポケモンのことも"
+	cont "ぜんぶ わかるの。"
 	done
 
 TwinsAnnandanne2SeenText:
-	text "ANNE: ANN and I"
-	line "are in this to-"
-	cont "gether!"
+	text "アニ「アンと わたしは"
+	line "いき ぴったり なの！"
 	done
 
 TwinsAnnandanne2BeatenText:
-	text "ANN & ANNE: Nnn… A"
-	line "little too strong."
+	text "ふたり「うーん…"
+	line "ちょっと つよいわね。"
 	done
 
 TwinsAnnandanne2AfterBattleText:
-	text "ANNE: We share the"
-	line "same feelings as"
-	cont "our #MON."
+	text "アニ「わたしたちと"
+	line "ポケモンの きもちは"
+	cont "ひとつ なの。"
 	done
 
 PsychicGregSeenText:
-	text "#MON can't do a"
-	line "thing if they are"
-	cont "asleep."
+	text "ポケモンは ねむると"
+	line "なにも できないぞ。"
 
-	para "I'll show you how"
-	line "scary that is!"
+	para "その こわさを"
+	line "みせて やる！"
 	done
 
 PsychicGregBeatenText:
-	text "I lost. That's"
-	line "pretty sad…"
+	text "まけた。かなしい"
+	line "な…"
 	done
 
 PsychicGregAfterBattleText:
-	text "Putting #MON to"
-	line "sleep or paralyz-"
-	cont "ing them are good"
-	cont "battle techniques."
+	text "ねむり や まひは"
+	line "しょうぶの いい"
+	cont "テクニック だぞ。"
 	done
 
 MeetSunnyText:
-	text "SUNNY: Hi!"
+	text "ニチコ「やあ！"
 
-	para "I'm SUNNY of Sun-"
-	line "day, meaning it's"
-	cont "Sunday today!"
+	para "にちようびの"
+	line "ニチコ だよ。つまり"
+	cont "きょうは にちようび！"
 	done
 
 SunnyGivesGiftText1:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "きみに あったら"
+	line "これを わたせって"
+	cont "いわれた んだ！"
 	done
 
 SunnyGivesGiftText2:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "きみに あったら"
+	line "これを わたせって"
+	cont "いわれた んだ！"
 	done
 
 SunnyGaveGiftText:
-	text "SUNNY: That thing…"
+	text "ニチコ「それはね…"
+	line "……"
 
-	para "Um…"
+	para "えーっと…"
 
-	para "… What was it now…"
+	para "…なんだったっけ…"
 
-	para "…"
+	para "……"
 
-	para "Oh! I remember"
-	line "now!"
+	para "あっ！ おもいだした！"
 
-	para "A #MON that"
-	line "knows electric"
+	para "でんき タイプの"
+	line "ポケモンに もたせて。"
 
-	para "moves should hold"
-	line "it."
-
-	para "My sis MONICA said"
-	line "it powers up"
-	cont "electric moves!"
+	para "ツキコねえちゃんが"
+	line "でんき わざが"
+	cont "つよくなる って！"
 	done
 
 SunnySundayText:
-	text "SUNNY: My sisters"
-	line "and brothers are"
-	cont "MONICA, TUSCANY,"
-	cont "WESLEY, ARTHUR,"
-	cont "FRIEDA and SANTOS."
+	text "ニチコ「きょうだいは"
+	line "ツキコ ヒコ "
+	cont "ミズオ モクオ "
+	cont "カネオ そして"
+	cont "ドヨウ だ。"
 
-	para "They're all older"
-	line "than me!"
+	para "みんな わたしより"
+	line "おっきい んだよ！"
 	done
 
 SunnyNotSundayText:
-	text "SUNNY: Isn't today"
-	line "Sunday?"
-	cont "Um… I forgot!"
+	text "ニチコ「きょうは"
+	line "にちようび じゃない？"
+	cont "あれ… わすれた！"
 	done
 
 Route37SignText:
-	text "ROUTE 37"
+	text "37ばん どうろ"
 	done
 
 Route37_MapEvents:

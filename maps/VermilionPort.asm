@@ -227,73 +227,62 @@ VermilionPortApproachFastShipRightMovement:
 	step_end
 
 VermilionPortDepartingText:
-	text "We're departing"
-	line "soon. Please get"
-	cont "on board."
+	text "まもなくしゅっこうです"
+	line "おいそぎください。"
 	done
 
 VermilionPortCantBoardText:
-	text "Sorry. You can't"
-	line "board now."
+	text "すみません いまは"
+	line "のれませんよ。"
 	done
 
 VermilionPortAskBoardingText:
-	text "Welcome to FAST"
-	line "SHIP S.S.AQUA."
+	text "こうそくせんアクアごう"
+	line "へようこそ。"
 
-	para "Will you be board-"
-	line "ing today?"
+	para "きょうはのりますか？"
 	done
 
 VermilionPortAskTicketText:
-	text "May I see your"
-	line "S.S.TICKET?"
+	text "チケットをどうぞ。"
 	done
 
 VermilionPortComeAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "またおまちしてます！"
 	done
 
 VermilionPortSSTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET."
+	text "<PLAYER>は"
+	line "チケットをみせた。"
 
-	para "That's it."
-	line "Thank you!"
+	para "かくにんオーケーです！"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER> tried to"
-	line "show the S.S."
-	cont "TICKET…"
+	text "<PLAYER>はチケットを"
+	line "だそうとした……"
 
-	para "…But no TICKET!"
+	para "しかもっていない！"
 
-	para "Sorry!"
-	line "You may board only"
-
-	para "if you have an"
-	line "S.S.TICKET."
+	para "すみません！チケットが"
+	line "ないとのれません。"
 	done
 
 VermilionPortSailWednesdayText:
-	text "The FAST SHIP will"
-	line "sail on Wednesday."
+	text "つぎのしゅっこうは"
+	line "すいようびです。"
 	done
 
 VermilionPortSailSundayText:
-	text "The FAST SHIP will"
-	line "sail next Sunday."
+	text "つぎのしゅっこうは"
+	line "にちようびです。"
 	done
 
 VermilionPortSuperNerdText:
-	text "You came from"
-	line "JOHTO?"
+	text "ジョウトからきたの？"
 
-	para "I hear many rare"
-	line "#MON live over"
-	cont "there."
+	para "めずらしいポケモンが"
+	line "いっぱいいるらしいね。"
 	done
 
 VermilionPort_MapEvents:

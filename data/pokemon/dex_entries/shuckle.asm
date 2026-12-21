@@ -1,10 +1,10 @@
-	db "MOLD@" ; species name
-	dw 200, 450 ; height, weight
+	db "はっこう@" ; species name
+	dw 6, 205 ; height (dm), weight (hg)
 
-	db   "The fluid secreted"
-	next "by its toes carves"
-	next "holes in rocks for"
+	db   "あしのさきからでるえきで"
+	next "いわをとかしあなをほって"
+	next "すをつくる。"
 
-	page "nesting and can be"
-	next "mixed with BERRIES"
-	next "to make a drink.@"
+	page "そのえきときのみを"
+	next "まぜるとおいしい"
+	next "のみものになる。@"

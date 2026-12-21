@@ -34,26 +34,28 @@ RedsHouse1FBookshelf:
 	jumpstd PictureBookshelfScript
 
 RedsMomBeforeText:
-	text "MOM: Right. All"
-	line "boys leave home"
-	cont "some day. It said"
-	cont "so on TV."
-	para "PROF.OAK, next"
-	line "door, is looking"
-	cont "for you."
+	text "ママ：そうそう。"
+	line "テレビでもいってたけど"
+	para "おとこのこはいつか"
+	line "たびにでるのよ。"
+
+	para "となりのオーキドはかせが"
+	line "さがしていたわよ。"
 	done
 
 RedsMomAfterText:
-	text "MOM: Do your best,"
-	line "<PLAYER>!"
-	para "Your PIKACHU looks"
-	line "full of energy!"
+	text "ママ：<PLAYER> "
+	line "がんばるのよ。"
+
+	para "ピカチュウも"
+	line "げんきいっぱいね！"
 	done
 
 RedsHouse1FTVText:
-	text "They have programs"
-	line "that aren't shown"
-	cont "in JOHTO…"
+	text "ジョウトではみれない"
+	line "ばんぐみがあるけど…"
+
+	para "でかけるほうがさきね！"
 	done
 
 RedsHouse1F_MapEvents:

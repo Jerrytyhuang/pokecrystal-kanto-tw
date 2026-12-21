@@ -21,28 +21,20 @@ LavenderMartRockerScript:
 	jumptextfaceplayer LavenderMartRockerText
 
 LavenderMartPokefanMText:
-	text "REPEL is a neces-"
-	line "sity if you are"
+	text "どうくつをたんけんするなら"
+	line "むしよけスプレーひっす"
 
-	para "going to explore a"
-	line "cave."
-
-	para "Even though I like"
-	line "exploring, I still"
-
-	para "haven't made it to"
-	line "all the caves."
+	para "たんけんはすきだけど"
+	line "まだぜんぶのどうくつは"
+	cont "まわってないんだ。"
 	done
 
 LavenderMartRockerText:
-	text "I heard about a"
-	line "craftsman who"
+	text "ジョウトのヒワダに"
+	line "ボールをてつくりする"
+	cont "しょくにんがいるらしいよ。"
 
-	para "makes custom BALLS"
-	line "in the JOHTO town"
-
-	para "of AZALEA. I wish"
-	line "I had some."
+	para "いくつかほしいなあ！"
 	done
 
 LavenderMart_MapEvents:

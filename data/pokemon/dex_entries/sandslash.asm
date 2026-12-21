@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 303, 650 ; height, weight
+	db "ねずみ@" ; species name
+	dw 10, 295 ; height (dm), weight (hg)
 
-	db   "Adept at climbing"
-	next "trees, it rolls"
-	next "into a spiny ball,"
+	db   "きのぼりがとてもとくい。"
+	next "トゲだらけのボール"
+	next "のようにからだをまるめ "
 
-	page "then attacks its"
-	next "enemies from"
-	next "above.@"
+	page "こういきのうえから"
+	next "てきをめがけて"
+	next "とびかかりこうげきする。@"

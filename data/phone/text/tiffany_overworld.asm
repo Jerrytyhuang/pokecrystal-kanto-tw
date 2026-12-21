@@ -1,62 +1,55 @@
 TiffanyAskNumber1Text:
-	text "Hi! You like"
-	line "CLEFAIRY too?"
+	text "やあ！ピッピって"
+	line "すき？"
 
-	para "They're so very"
-	line "cute, aren't they?"
+	para "とってもかわいい"
+	line "わよね？"
 
-	para "I think we can be"
-	line "good friends!"
+	para "きっとなかよく"
+	line "なれるとおもうわ！"
 
-	para "I want to know"
-	line "your phone number!"
-
-	para "Let's talk about"
-	line "CLEFAIRY!"
+	para "でんわばんごうを"
+	line "おしえて！ピッピの"
+	cont "おはなししましょう！"
 	done
 
 TiffanyAskNumber2Text:
-	text "I want to know"
-	line "your phone number!"
-
-	para "Let's talk about"
-	line "CLEFAIRY!"
+	text "でんわばんごうを"
+	line "おしえて！ピッピの"
+	cont "おはなししましょう！"
 	done
 
 TiffanyNumberAcceptedText:
-	text "Isn't my CLEFAIRY"
-	line "super-adorable?"
+	text "わたしのピッピ"
+	line "とってもかわいいでしょ"
 	done
 
 TiffanyNumberDeclinedText:
-	text "Aww… Oh well."
-	line "Look for me if you"
-
-	para "want to talk about"
-	line "CLEFAIRY."
+	text "あ…そう。はなしたく"
+	line "なったらまた"
+	cont "こえをかけてね。"
 	done
 
 TiffanyPhoneFullText:
-	text "Oh? Your phone"
-	line "registry is full."
+	text "あら？でんわちょうが"
+	line "いっぱいみたいね。"
 	done
 
 TiffanyRematchText:
-	text "There you are!"
+	text "きてくれたのね！"
 
-	para "CLEFAIRY, I want"
-	line "you to try hard!"
+	para "ピッピ がんばって"
 	done
 
 TiffanyGiftText:
-	text "You took a long"
-	line "time. See this?"
+	text "じかんかかったね。"
+	line "これをみて！"
 
-	para "Isn't it cute?"
-	line "It's a PINK BOW."
+	para "かわいいでしょ？"
+	line "ピンクのリボンよ。"
 	done
 
 TiffanyPackFullText:
-	text "Uh-oh. Your PACK"
-	line "is crammed full."
+	text "あらら バッグが"
+	line "いっぱいみたいね。"
 	done

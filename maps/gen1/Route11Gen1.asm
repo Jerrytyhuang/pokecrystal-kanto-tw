@@ -61,165 +61,164 @@ Route11G1DiglettsCaveSign:
 	jumptext Route11G1DiglettsCaveSignText
 
 TrainerRoute11G1ASeenText:
-	text "Win, lose or draw!"
+	text "かちでも まけでも"
+	line "ひきわけでも！"
 	done
 
 TrainerRoute11G1ABeatenText:
-	text "Atcha!"
-	line "Didn't go my way!"
+	text "おっと！"
+	line "うんが なかったな！"
 	done
 
 TrainerRoute11G1AAfterText:
-	text "#MON is life!"
-	line "And to live is to"
-	cont "gamble!"
+	text "ポケモンはじんせいだ！"
+	line "せいはギャンブルさ！"
 	done
 
 TrainerRoute11G1BSeenText:
-	text "Competition! I"
-	line "can't get enough!"
+	text "しょうぶ！"
+	line "いつでも"
+	cont "たのしいぜ！"
 	done
 
 TrainerRoute11G1BBeatenText:
-	text "I had"
-	line "a chance!"
+	text "チャンスは"
+	line "あったのになあ！"
 	done
 
 TrainerRoute11G1BAfterText:
-	text "You can't be a"
-	line "coward in the"
-	cont "world of #MON!"
+	text "ポケモンの せかいで"
+	line "びびっちゃ だめだぞ！"
 	done
 
 TrainerRoute11G1CSeenText:
-	text "Let's go, but"
-	line "don't cheat!"
+	text "さあ "
+	line "ズルは なしだぞ！"
 	done
 
 TrainerRoute11G1CBeatenText:
-	text "Huh?"
-	line "That's not right!"
+	text "あれ？"
+	line "おかしいな！"
 	done
 
 TrainerRoute11G1CAfterText:
-	text "I did my best! I"
-	line "have no regrets!"
+	text "ぜんりょくはつくした！"
+	line "くいは ないぜ！"
 	done
 
 TrainerRoute11G1DSeenText:
-	text "Careful!"
-	line "I'm laying down"
-	cont "some cables!"
+	text "きをつけろ！"
+	line "いま でんせんを"
+	cont "しいてるんだ！"
 	done
 
 TrainerRoute11G1DBeatenText:
-	text "That"
-	line "was electric!"
+	text "しびれた"
+	line "ぞーっ！"
 	done
 
 TrainerRoute11G1DAfterText:
-	text "Spread the word"
-	line "to save energy!"
+	text "せつでんを"
+	line "よびかけて くれよ！"
 	done
 
 TrainerRoute11G1ESeenText:
-	text "I just became a"
-	line "trainer! But, I"
-	cont "think I can win!"
+	text "トレーナーなりたてだ"
+	line "だけど オレなら"
+	cont "かてると おもうんだ！"
 	done
 
 TrainerRoute11G1EBeatenText:
-	text "My"
-	line "#MON couldn't!"
+	text "オレの ポケモンが"
+	line "やられた！"
 	done
 
 TrainerRoute11G1EAfterText:
-	text "What do you want?"
-	line "Leave me alone!"
+	text "なんだよ？"
+	line "ほっといて くれよ！"
 	done
 
 TrainerRoute11G1FSeenText:
-	text "Fwahaha! I have"
-	line "never lost!"
+	text "ワハハハ！"
+	line "まけたことないんだぜ！"
 	done
 
 TrainerRoute11G1FBeatenText:
-	text "My"
-	line "first loss!"
+	text "はじめて"
+	line "まけちまった！"
 	done
 
 TrainerRoute11G1FAfterText:
-	text "Luck of the draw!"
-	line "Just luck!"
+	text "まぐれだ！"
+	line "たまたま まぐれだ！"
 	done
 
 TrainerRoute11G1GSeenText:
-	text "I have never won"
-	line "before..."
+	text "いちども"
+	line "かてない……"
 	done
 
 TrainerRoute11G1GBeatenText:
-	text "I saw"
-	line "this coming..."
+	text "こうなると"
+	line "おもってたよ……"
 	done
 
 TrainerRoute11G1GAfterText:
-	text "It's just luck."
-	line "Luck of the draw."
+	text "ただの うんさ。"
+	line "うんが よかっただけ。"
 	done
 
 TrainerRoute11G1HSeenText:
-	text "I'm the best in"
-	line "my class!"
+	text "クラスで"
+	line "いちばん つよいんだ！"
 	done
 
 TrainerRoute11G1HBeatenText:
-	text "Darn!"
-	line "I need to make my"
-	cont "#MON stronger!"
+	text "くそー！"
+	line "ポケモンを もっと"
+	cont "つよく しなきゃ！"
 	done
 
 TrainerRoute11G1HAfterText:
-	text "There's a fat"
-	line "#MON that"
-	cont "comes down from"
-	cont "the mountains."
-	para "It's strong if"
-	line "you can get it."
+	text "ふとった ポケモンが"
+	line "やまから"
+	cont "おりてくるんだ。"
+	para "つかまえたら"
+	line "すごく つよいぞ。"
 	done
 
 TrainerRoute11G1ISeenText:
-	text "Watch out for"
-	line "live wires!"
+	text "こうあつでんりゅうに"
+	line "ちゅうい！"
 	done
 
 TrainerRoute11G1IBeatenText:
-	text "Whoa!"
-	line "You spark plug!"
+	text "わあ！"
+	line "ビリビリ きたな！"
 	done
 
 TrainerRoute11G1IAfterText:
-	text "Well, better get"
-	line "back to work."
+	text "さて "
+	line "しごとに もどるか。"
 	done
 
 TrainerRoute11G1JSeenText:
-	text "My #MON should"
-	line "be ready by now!"
+	text "ポケモンたちの"
+	line "じゅんびはオッケーだ！"
 	done
 
 TrainerRoute11G1JBeatenText:
-	text "Too"
-	line "much, too young!"
+	text "つよすぎる！"
+	line "まだまだ あまかった！"
 	done
 
 TrainerRoute11G1JAfterText:
-	text "I better go find"
-	line "stronger ones!"
+	text "もっと つよい"
+	line "ポケモンを さがそう！"
 	done
 
 Route11G1DiglettsCaveSignText:
-	text "DIGLETT's CAVE"
+	text "ディグダのあな"
 	done
 Route11Gen1_MapEvents:
 	db 0, 0 ; filler

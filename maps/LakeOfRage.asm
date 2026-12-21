@@ -243,252 +243,211 @@ LakeOfRageLanceTeleportIntoSkyMovement:
 	step_end
 
 LakeOfRageLanceForcedToEvolveText:
-	text "This lake is full"
-	line "of GYARADOS but"
-	cont "nothing else…"
+	text "このみずうみはギャラドス"
+	line "ばかりだ……"
 
-	para "So the MAGIKARP"
-	line "are being forced"
-	cont "to evolve…"
+	para "コイキングがむりやり"
+	line "しんかさせられたのか……"
 	done
 
 LakeOfRageLanceIntroText:
-	text "Did you come here"
-	line "because of the"
-	cont "rumors?"
+	text "きみもうわさをきいて"
+	line "ここにきたのかい？"
 
-	para "You're <PLAYER>?"
-	line "I'm LANCE, a"
-	cont "trainer like you."
+	para "きみは<PLAYER>か？"
+	line "オレはワタル。きみと"
+	cont "おなじトレーナーだ。"
 
-	para "I heard some ru-"
-	line "mors, so I came to"
-	cont "investigate…"
+	para "へんなうわさをきいて"
+	line "しらべにきたんだ……"
 
-	para "I saw the way you"
-	line "battled earlier,"
-	cont "<PLAY_G>."
+	para "さっきのたたかい "
+	line "みさせてもらったよ<PLAY_G>"
 
-	para "I can tell that"
-	line "you're a trainer"
+	para "きみはかなりのうでの"
+	line "トレーナーだと"
+	cont "みうけた。"
 
-	para "with considerable"
-	line "skill."
-
-	para "If you don't mind,"
-	line "could you help me"
-	cont "investigate?"
+	para "よかったらちょうさを"
+	line "てつだってくれないか？"
 	done
 
 LakeOfRageLanceRadioSignalText:
-	text "LANCE: Excellent!"
+	text "ワタル「よし かんしゃ"
 
-	para "It seems that the"
-	line "LAKE's MAGIKARP"
+	para "どうやらコイキングが"
+	line "むりやりしんかしている。"
 
-	para "are being forced"
-	line "to evolve."
+	para "チョウジタウンからの"
+	line "あやしいでんぱがげんいんだ。"
 
-	para "A mysterious radio"
-	line "broadcast coming"
-
-	para "from MAHOGANY is"
-	line "the cause."
-
-	para "I'll be waiting"
-	line "for you, <PLAY_G>."
+	para "チョウジでまつぞ。"
+	line "<PLAY_G>。"
 	done
 
 LakeOfRageLanceRefusedText:
-	text "Oh… Well, if you"
-	line "change your mind,"
-	cont "please help me."
+	text "そうか…きがかわったら"
+	line "またてつだってくれ。"
+	cont "……"
 	done
 
 LakeOfRageLanceAskHelpText:
-	text "LANCE: Hm? Are you"
-	line "going to help me?"
+	text "よお。"
+	line "ワタル「ん？てつだって"
 	done
 
 LakeOfRageGyaradosCryText:
-	text "GYARADOS: Gyashaa!"
+	text "くれるきになったかい？"
 	done
 
 LakeOfRageGotRedScaleText:
-	text "<PLAYER> obtained a"
-	line "RED SCALE."
+	text "<PLAYER>は"
+	line "あかいウロコをてにいれた"
 	done
 
 LakeOfRageGrampsText:
-	text "The GYARADOS are"
-	line "angry!"
+	text "ギャラドスがおこってる！"
 
-	para "It's a bad omen!"
+	para "ふきつなまえぶれだ！"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
-	text "Hahah! The MAGI-"
-	line "KARP are biting!"
+	text "ふきつなまえぶれだ！"
+	line "ははっ！コイキングが"
 	done
 
 LakeOfRageSuperNerdText:
-	text "I heard this lake"
-	line "was made by ram-"
-	cont "paging GYARADOS."
+	text "つれはじめたぞ！"
+	line "あばれたギャラドスが"
+	cont "つくったみずうみだと"
 
-	para "I wonder if there"
-	line "is any connection"
-
-	para "to their mass out-"
-	line "break now?"
+	para "きいたことがある。"
+	line "こんかいのことと"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "Did my eyes de-"
-	line "ceive me? I saw a"
+	text "かんけいあるのかな？"
+	line "みまちがいか？"
+	cont "みずうみにあかい"
 
-	para "red GYARADOS in"
-	line "the LAKE…"
-
-	para "But I thought"
-	line "GYARADOS were"
-	cont "usually blue?"
+	para "ギャラドスがいたぞ……"
+	line "ふつうギャラドスは"
 	done
 
 FisherAndreSeenText:
-	text "Let me battle with"
-	line "the #MON I just"
-	cont "caught!"
+	text "あおいんじゃないのか？"
+	line "つりたてのポケモンで"
 	done
 
 FisherAndreBeatenText:
-	text "I might be an ex-"
-	line "pert angler, but"
-
-	para "I stink as a #-"
-	line "MON trainer…"
+	text "しょうぶだ！"
+	line "つりはじょうずだが"
+	cont "ポケモンしょうぶは"
 	done
 
 FisherAndreAfterBattleText:
-	text "I won't lose as an"
-	line "angler! I catch"
-	cont "#MON all day."
+	text "にがてなんだよなあ……"
+	line "つりならまけないぜ。"
+	cont "1かちゅうポケモンを"
 	done
 
 FisherRaymondSeenText:
-	text "No matter what I"
-	line "do, all I catch"
-
-	para "are the same #-"
-	line "MON…"
+	text "つってるからな。"
+	line "なんどつっても"
+	cont "おなじポケモンばかり"
 	done
 
 FisherRaymondBeatenText:
-	text "My line's all"
-	line "tangled up…"
+	text "つれるんだ……"
 	done
 
 FisherRaymondAfterBattleText:
-	text "Why can't I catch"
-	line "any good #MON?"
+	text "いとがからまっちまった！"
+	line "なんでいいポケモンが"
 	done
 
 CooltrainermAaronSeenText:
-	text "If a trainer spots"
-	line "another trainer,"
+	text "つれないんだ？"
+	line "トレーナーとめがあえば"
+	cont "しょうぶしなくては"
 
-	para "he has to make a"
-	line "challenge."
-
-	para "That is our"
-	line "destiny."
+	para "ならない。"
 	done
 
 CooltrainermAaronBeatenText:
-	text "Whew…"
-	line "Good battle."
+	text "それがうんめいなのだ！"
+	line "ふう……"
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "#MON and their"
-	line "trainer become"
-
-	para "powerful through"
-	line "constant battling."
+	text "いいしょうぶだった。"
+	line "ポケモンもトレーナーも"
+	cont "たたかいをとおして"
 	done
 
 CooltrainerfLoisSeenText:
-	text "What happened to"
-	line "the red GYARADOS?"
+	text "つよくなるのだ。"
+	line "あかいギャラドスが"
 
-	para "It's gone?"
+	para "いなくなってる？"
 
-	para "Oh, darn. I came"
-	line "here for nothing?"
+	para "にげたのか？"
+	line "むだあしだったのか？"
 
-	para "I know--let's"
-	line "battle!"
+	para "そういえば しょうぶ"
+	line "しようぜ！"
 	done
 
 CooltrainerfLoisBeatenText:
-	text "Good going!"
+	text "みごとだ！"
 	done
 
 CooltrainerfLoisAfterBattleText:
-	text "Come to think of"
-	line "it, I've seen a"
-	cont "pink BUTTERFREE."
+	text "そういえばむかし"
+	line "ピンクのバタフリーを"
+	cont "みたことがあるぞ。"
 	done
 
 MeetWesleyText:
-	text "WESLEY: Well, how"
-	line "do you do?"
+	text "ミズオ「やあ！"
 
-	para "Seeing as how it's"
-	line "Wednesday today,"
-
-	para "I'm WESLEY of"
-	line "Wednesday."
+	para "きょうはすいようび。"
+	line "すいようのミズオだよ！"
 	done
 
 WesleyGivesGiftText:
-	text "Pleased to meet"
-	line "you. Please take a"
-	cont "souvenir."
+	text "よろしくね。"
+	line "きねんにこれをどうぞ！"
 	done
 
 WesleyGaveGiftText:
-	text "WESLEY: BLACKBELT"
-	line "beefs up the power"
-	cont "of fighting moves."
+	text "ミズオ「くろおびは"
+	line "かくとうタイプのわざの"
+	cont "いりょくをあげるよ。"
 	done
 
 WesleyWednesdayText:
-	text "WESLEY: Since you"
-	line "found me, you must"
+	text "ミズオ「ボクをみつけた"
+	line "なんて もしかして"
 
-	para "have met my broth-"
-	line "ers and sisters."
+	para "ほかのきょうだいにも"
+	line "あったのかな。"
 
-	para "Or did you just"
-	line "get lucky?"
+	para "それともぐうぜんかな？"
 	done
 
 WesleyNotWednesdayText:
-	text "WESLEY: Today's"
-	line "not Wednesday."
-	cont "That's too bad."
+	text "ミズオ「きょうはすいよう"
+	line "じゃないからざんねんだ。"
 	done
 
 LakeOfRageSignText:
-	text "LAKE OF RAGE,"
-	line "also known as"
-	cont "GYARADOS LAKE."
+	text "いかりのみずうみ"
+	line "べつめいギャラドスこ。"
 	done
 
 FishingGurusHouseSignText:
-	text "FISHING GURU'S"
-	line "HOUSE"
+	text "つりめいじんのいえ"
 	done
 
 LakeOfRage_MapEvents:

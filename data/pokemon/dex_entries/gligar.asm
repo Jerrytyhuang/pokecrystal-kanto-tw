@@ -1,10 +1,10 @@
-	db "FLYSCORPIO@" ; species name
-	dw 307, 1430 ; height, weight
+	db "とびさそり@" ; species name
+	dw 11, 648 ; height (dm), weight (hg)
 
-	db   "It builds its nest"
-	next "on a steep cliff."
-	next "When it is done"
+	db   "けわしいがけのうえに"
+	next "すをつくっている。"
+	next "そらをかっくう"
 
-	page "gliding, it hops"
-	next "along the ground"
-	next "back to its nest.@"
+	page "したあとは"
+	next "じめんをぴょんぴょん"
+	next "はねてすへもどる。@"

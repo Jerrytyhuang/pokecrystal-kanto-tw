@@ -70,68 +70,59 @@ HappinessRatersHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodHappinessRaterTeacherText:
-	text "If you treat your"
-	line "#MON nicely,"
-
-	para "they will love you"
-	line "in return."
-
-	para "Oh? Let me see"
-	line "your @"
+	text "ポケモンをたいせつに"
+	line "していればきっと"
+	cont "あいじょうをかえすわ。"
+	para "ん？ちょっとみせて。"
+	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:
-	text "It looks really"
-	line "happy! It must"
-	cont "love you a lot."
+	text "すごくしあわせそう！"
+	line "だいすきみたいね！"
 	done
 
 GoldenrodHappinessRatingText_ReallyTrustsYou:
-	text "I get the feeling"
-	line "that it really"
-	cont "trusts you."
+	text "あなたをすごく"
+	line "しんらいしてるみたい。"
 	done
 
 GoldenrodHappinessRatingText_SortOfHappy:
-	text "It's friendly to-"
-	line "ward you. It looks"
-	cont "sort of happy."
+	text "あなたになついてて"
+	line "たのしそうにしてるわ。"
 	done
 
 GoldenrodHappinessRatingText_QuiteCute:
-	text "It's quite cute."
+	text "かわいいポケモン"
+	line "よねえ。"
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "You should treat"
-	line "it better. It's"
-	cont "not used to you."
+	text "もっとやさしくして。"
+	line "まだなれてないみたい。"
+	cont "。"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
-	text "It doesn't seem to"
-	line "like you at all."
-	cont "It looks mean."
+	text "あまりすきじゃない"
+	line "みたい。こわいかお……"
 	done
 
 GoldenrodHappinessRaterPokefanMText:
-	text "I keep losing in"
-	line "battles, and my"
-
-	para "#MON end up"
-	line "fainting…"
-
-	para "Maybe that's why"
-	line "my #MON don't"
-	cont "like me much…"
+	text "しょうぶにまけてばかり"
+	line "でひんしにさせすぎた。"
+	cont "……"
+	para "だからポケモンが"
+	line "なついてくれないのか"
+	cont "しら……"
 	done
 
 GoldenrodHappinessRaterTwinText:
-	text "When I use an item"
-	line "on my #MON, it"
-	cont "acts really glad!"
+	text "どうぐをつかうと"
+	line "ポケモンがいつも"
+	cont "すごくよろこぶのよ！"
 	done
 
 GoldenrodHappinessRater_MapEvents:

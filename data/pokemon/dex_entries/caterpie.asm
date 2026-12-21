@@ -1,10 +1,10 @@
-	db "WORM@" ; species name
-	dw 100, 60 ; height, weight
+	db "いもむし@" ; species name
+	dw 3, 29 ; height (dm), weight (hg)
 
-	db   "It crawls into"
-	next "foliage where it"
-	next "camouflages itself"
+	db   "しげったくさむらや"
+	next "きのはのなかへもぐり"
+	next "じぶんとおなじ"
 
-	page "among leaves that"
-	next "are the same color"
-	next "as its body.@"
+	page "いろのはっぱにかくれ"
+	next "てきからみをまもり"
+	next "くらしている。@"

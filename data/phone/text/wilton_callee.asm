@@ -1,64 +1,64 @@
 WiltonAnswerPhoneText:
-	text "Hello, you have"
-	line "reached @"
+	text "はい こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Ah, <PLAY_G>."
+	para "ああ <PLAY_G>か。"
 	done
 
 WiltonAnswerPhoneDayText:
-	text "Hello, you have"
-	line "reached @"
+	text "はい こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Ah, <PLAY_G>, is"
-	line "it?"
+	para "ああ <PLAY_G>だな"
+	line "？"
 	done
 
 WiltonAnswerPhoneNiteText:
-	text "Hello, you have"
-	line "reached @"
+	text "はい こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Ah, if it isn't"
-	line "<PLAY_G>."
+	para "ああ これは"
+	line "<PLAY_G>ではないか。"
 	done
 
 WiltonGreetText:
-	text "Ah, it's @"
+	text "ああ @"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Have you got a"
-	line "moment?"
+	para "いまよろしいかな？"
 	done
 
 WiltonGreetDayText:
-	text "Ah, it's @"
+	text "ああ @"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Can you talk now?"
+	para "いまはなせるかな？"
 	done
 
 WiltonGreetNiteText:
-	text "Ah, it's @"
+	text "ああ @"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Sorry for calling"
-	line "so late."
+	para "おそくにすまないな。"
+	line "。"
 	done
 
 WiltonGenericText:
-	text "Have your #MON"
-	line "grown any?"
+	text "きみのポケモンは"
+	line "すこしそだったかな？"
 
-	para "My @"
+	para "わしの@"
 	text_ram wStringBuffer4
-	text " has"
-	line "grown quite a bit."
+	text_start
+	line "はかなりおおきく"
+	cont "。"
 	done

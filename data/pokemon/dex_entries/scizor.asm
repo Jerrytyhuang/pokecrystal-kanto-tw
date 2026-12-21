@@ -1,10 +1,10 @@
-	db "SCISSORS@" ; species name
-	dw 511, 2600 ; height, weight
+	db "はさみ@" ; species name
+	dw 18, 1180 ; height (dm), weight (hg)
 
-	db   "This #MON's"
-	next "pincers, which"
-	next "contain steel, can"
+	db   "てつのせいぶんをふくんだ"
+	next "がんじょうなおおきなハサミを"
+	next "もっている。"
 
-	page "crush any hard"
-	next "object it gets a"
-	next "hold of into bits.@"
+	page "どれほどかたいものでも"
+	next "いちどはさみこめば"
+	next "こなごなにくだいてしまう。@"

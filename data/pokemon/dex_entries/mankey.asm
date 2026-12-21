@@ -1,10 +1,10 @@
-	db "PIG MONKEY@" ; species name
-	dw 108, 620 ; height, weight
+	db "ぶたざる@" ; species name
+	dw 5, 280 ; height (dm), weight (hg)
 
-	db   "It lives in groups"
-	next "in the treetops."
-	next "If it loses sight"
+	db   "きのうえのむれで"
+	next "くらしている。"
+	next "なかまからはぐれて"
 
-	page "of its group, it"
-	next "becomes infuriated"
-	next "by its loneliness.@"
+	page "1ぴきになると"
+	next "さみしくなって"
+	next "おこりだしてしまう。@"

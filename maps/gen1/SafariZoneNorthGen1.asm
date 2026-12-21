@@ -25,33 +25,31 @@ SafariNorthG1TrainerTips3:
 	jumptext SafariNorthG1TrainerTips3Text
 
 SafariNorthG1RestHouseSignText:
-	text "REST HOUSE"
+	text "きゅうけいハウス"
 	done
 
 SafariNorthG1TrainerTips1Text:
-	text "TRAINER TIPS"
-	para "The SECRET HOUSE"
-	line "is still ahead!"
+	text "おたずねもの"
+	para "えんちょうがおとした"
+	line "きんのいればをさがして！"
+	para "えんちょうより"
 	done
 
 SafariNorthG1SignText:
-	text "AREA 2"
+	text "エリア2"
 	done
 
 SafariNorthG1TrainerTips2Text:
-	text "TRAINER TIPS"
-	para "#MON hide in"
-	line "tall grass!"
-	para "Zigzag through"
-	line "grassy areas to"
-	cont "flush them out."
+	text "トレーナーへのじょげん"
+	para "ポケモンはくさむらに"
+	line "かくれているぞ！"
 	done
 
 SafariNorthG1TrainerTips3Text:
-	text "TRAINER TIPS"
-	para "Win a free HM for"
-	line "finding the"
-	cont "SECRET HOUSE!"
+	text "トレーナーへのじょげん"
+	para "ひみつハウスをみつけて"
+	line "むりょうでひでんマシンを"
+	cont "もらおう！"
 	done
 SafariZoneNorthGen1_MapEvents:
 	db 0, 0 ; filler

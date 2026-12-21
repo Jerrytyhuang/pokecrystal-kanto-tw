@@ -41,63 +41,54 @@ SproutTower1FStatue:
 	jumptext SproutTower1FStatueText
 
 SageChowSeenText:
-	text "We stand guard in"
-	line "this tower."
-
-	para "Here, we express"
-	line "our gratitude to"
-	cont "honor all #MON."
+	text "わしらはこのとうを"
+	line "まもっておる。"
+	para "すべてのポケモンに"
+	line "かんしゃをささげる"
+	cont "ばしょなのじゃ。"
 	done
 
 SageChowBeatenText:
-	text "Th-Thank you!"
+	text "あ ありがとう！"
 	done
 
 SageChowAfterBattleText:
-	text "All living beings"
-	line "coexist through"
-	cont "cooperation."
-
-	para "We must always be"
-	line "thankful for this."
+	text "すべてのいのちは"
+	line "たがいにささえあって"
+	cont "いきておる。"
+	para "いつもかんしゃのこころを"
+	line "わすれてはならぬ。"
 	done
 
 SproutTower1FSage1Text:
-	text "Only if you reach"
-	line "the top will you"
-	cont "obtain an HM."
+	text "さいじょうかいまでたどり"
+	line "ついたものだけが"
+	cont "ひでんマシンをうる。"
 	done
 
 SproutTower1FSage2Text:
-	text "SPROUT TOWER was"
-	line "built long ago"
-
-	para "as a place for"
-	line "#MON training."
+	text "マダツボミのとうは"
+	line "むかししゅぎょうのために"
+	cont "たてられたのじゃ。"
 	done
 
 SproutTower1FGrannyText:
-	text "A BELLSPROUT over"
-	line "100 feet tall…"
-
-	para "People say that it"
-	line "became the center"
-	cont "pillar here."
+	text "30メートルをこえる"
+	line "おおきなマダツボミが"
+	cont "あったそうで……"
+	para "それがここの"
+	line "ちゅうこころのはしらになった。"
 	done
 
 SproutTower1FTeacherText:
-	text "See the pillar"
-	line "shaking?"
-
-	para "People are train-"
-	line "ing upstairs."
+	text "はしらがゆれてるだろ？"
+	para "うえのきざはしでだれかが"
+	line "しゅぎょうしてるのさ。"
 	done
 
 SproutTower1FStatueText:
-	text "A #MON statue…"
-
-	para "It looks very"
-	line "distinguished."
+	text "ポケモンのせきぞう……"
+	para "とてもりっぱだなあ。"
 	done
 
 SproutTower1F_MapEvents:

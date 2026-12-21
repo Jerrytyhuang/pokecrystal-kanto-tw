@@ -1,10 +1,10 @@
-	db "SEA LION@" ; species name
-	dw 307, 1980 ; height, weight
+	db "あしか@" ; species name
+	dw 11, 900 ; height (dm), weight (hg)
 
-	db   "The light blue fur"
-	next "that covers it"
-	next "keeps it protected"
+	db   "からだをおおううすいあおいろの"
+	next "けがつめたいさむさから"
+	next "みをまもっている。"
 
-	page "against the cold."
-	next "It loves iceberg-"
-	next "filled oceans.@"
+	page "こおりやまがうかぶうみを"
+	next "きままにおよぐのが"
+	next "とてもすきだ。@"

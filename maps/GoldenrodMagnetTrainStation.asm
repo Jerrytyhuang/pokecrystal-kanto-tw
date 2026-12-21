@@ -104,62 +104,47 @@ GoldenrodMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 GoldenrodMagnetTrainStationOfficerTheTrainHasntComeInText:
-	text "The train hasn't"
-	line "come in…"
-
-	para "I know! I'll carry"
-	line "the passengers on"
-	cont "my back!"
-
-	para "That won't work."
+	text "まだでんしゃがこない……"
+	para "おきゃくさんをせおって"
+	line "はしっていこうかな！"
+	para "…なんてじょうだんさ。"
 	done
 
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
-	text "We'll soon depart"
-	line "for SAFFRON."
-
-	para "Are you coming"
-	line "aboard?"
+	text "ヤマブキゆきのリニアが"
+	line "まもなくはっしゃします。"
+	cont "のりますか？"
 	done
 
 GoldenrodMagnetTrainStationOfficerRightThisWayText:
-	text "May I see your"
-	line "rail PASS, please?"
-
-	para "OK. Right this"
-	line "way, please."
+	text "リニアパスを"
+	line "はいけんします。"
+	para "はい どうぞこちらへ。"
 	done
 
 GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText:
-	text "Sorry. You don't"
-	line "have a rail PASS."
+	text "ざんねんですがパスを"
+	line "おもちでないようです。"
 	done
 
 GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "またのごりようを！"
 	done
 
 GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
-	text "We have arrived in"
-	line "GOLDENROD."
-
-	para "We hope to see you"
-	line "again."
+	text "コガネシティです。"
+	line "またおこしください！"
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "I'm the PRESIDENT."
-
-	para "My dream was to"
-	line "build a train that"
-
-	para "is faster than any"
-	line "#MON."
-
-	para "It really brings"
-	line "JOHTO much closer"
-	cont "to KANTO."
+	text "わたくしはここのしゃちょうです。"
+	line "。"
+	para "どんなポケモンよりも"
+	line "はやいれっしゃをつくる"
+	cont "のがゆめでした。"
+	para "ジョウトとカントーが"
+	line "ほんとうにちかづいた！"
+	cont "。"
 	done
 
 GoldenrodMagnetTrainStation_MapEvents:

@@ -74,37 +74,27 @@ GoldenrodDeptStoreB1FUltraBall:
 	itemball ULTRA_BALL
 
 GoldenrodDeptStoreB1FBlackBelt1Text:
-	text "Hey, kid! You're"
-	line "holding us up!"
-
-	para "Our policy is to"
-	line "work behind the"
-
-	para "scenes where no"
-	line "one can see us!"
+	text "おいガキ！"
+	line "じゃまだぞ！"
+	para "おれたちはうらではたらく"
+	line "のがポリシーなんだ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt2Text:
-	text "I lose my passion"
-	line "for work if some-"
-	cont "one's watching."
-
-	para "Come on, kid,"
-	line "scoot!"
+	text "みられてると"
+	line "やるきがなくなるぜ。"
+	para "さっさとかえれ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt3Text:
-	text "Oohah! Oohah!"
-
-	para "The stuff on the"
-	line "ground's junk."
-
-	para "Take it if you"
-	line "want it!"
+	text "おっはー！おっはー！"
+	para "おちてるものはゴミだ。"
+	line "ほしけりゃもって"
+	cont "いけよ！"
 	done
 
 GoldenrodDeptStoreB1FMachokeText:
-	text "MACHOKE: Maaacho!"
+	text "ゴーリキー「ゴーリ！」"
 	done
 
 GoldenrodDeptStoreB1F_MapEvents:

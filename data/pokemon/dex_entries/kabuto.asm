@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 108, 250 ; height, weight
+	db "こうら@" ; species name
+	dw 5, 115 ; height (dm), weight (hg)
 
-	db   "Three hundred"
-	next "million years ago,"
-	next "it hid on the sea"
+	db   "3おくねんまえの"
+	next "うみのそこにかくれて"
+	next "くらしていた。"
 
-	page "floor. It also has"
-	next "eyes on its back"
-	next "that glow.@"
+	page "せなかにも"
+	next "ひかるめがついて"
+	next "いるのだ。@"

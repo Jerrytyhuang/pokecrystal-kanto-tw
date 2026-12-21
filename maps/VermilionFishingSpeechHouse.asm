@@ -16,35 +16,26 @@ FishingDudesHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 FishingDudeText:
-	text "I am the FISHING"
-	line "DUDE, the elder of"
-	cont "the FISHING BROS."
+	text "オレはつりきょうだいの"
 
-	para "Have you met the"
-	line "FISHING GURU at"
-	cont "LAKE OF RAGE?"
+	para "いちばんうえのあにさ。"
+	line "いかりのみずうみの"
 
-	para "He dreams about"
-	line "seeing the world's"
-	cont "greatest MAGIKARP."
+	para "つりめいじんにあったか"
+	line "せかいいちおおきな"
 
-	para "If you don't mind,"
-	line "could you show him"
+	para "コイキングをみるのが"
+	line "かれのゆめなんだ。"
 
-	para "any MAGIKARP you"
-	line "catch?"
-
-	para "Who knows, you may"
-	line "catch the MAGIKARP"
-	cont "of his dreams."
+	para "つりあげたら"
+	line "みせてあげるといいぞ。"
 	done
 
 FishingDudesHousePhotoText:
-	text "It's a photo of"
-	line "people fishing…"
+	text "つりをしているひとの"
+	line "しゃしんだ……"
 
-	para "They're having a"
-	line "great time…"
+	para "たのしそうにみえる。"
 	done
 
 VermilionFishingSpeechHouse_MapEvents:

@@ -68,35 +68,35 @@ VR1FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerVR1FG1ASeenText:
-	text "I wonder if you"
-	line "are good enough"
-	cont "for me!"
+	text "おれの あいてに"
+	line "ふさわしいか"
+	cont "ためしてやる！"
 	done
 
 TrainerVR1FG1ABeatenText:
-	text "I"
-	line "lost out!"
+	text "まけ"
+	line "たぞ！"
 	done
 
 TrainerVR1FG1AAfterText:
-	text "I never wanted to"
-	line "lose to anybody!"
+	text "だれにも まけたく"
+	line "ないんだよ！"
 	done
 
 TrainerVR1FG1BSeenText:
-	text "I can see you're"
-	line "good! Let me see"
-	cont "exactly how good!"
+	text "つよそうだな！"
+	line "どれほどの ものか"
+	cont "みせてくれ！"
 	done
 
 TrainerVR1FG1BBeatenText:
-	text "I"
-	line "had a chance..."
+	text "あと すこし"
+	line "だったのに……"
 	done
 
 TrainerVR1FG1BAfterText:
-	text "I concede, you're"
-	line "better than me!"
+	text "まいったよ "
+	line "きみは つよいな！"
 	done
 VictoryRoad1FGen1_MapEvents:
 	db 0, 0 ; filler

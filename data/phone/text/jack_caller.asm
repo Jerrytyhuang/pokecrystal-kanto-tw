@@ -1,193 +1,164 @@
 JackIntelligenceKeepsRisingText:
-	text "My @"
+	text "ぼくの @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "intelligence keeps"
-
-	para "rising. It might"
-	line "be smarter than"
-	cont "yours!"
+	text_start
+	line "かしこく なって "
+	cont "きみの ポケモンより"
+	cont "あたま いいかも！"
 	done
 
 JackDefeatedMonText:
-	text "The other day, I"
-	line "easily defeated a"
-	cont "@"
+	text "こないだ かるく"
+	line "たおしたよ @"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "I think swapping"
-	line "tips with you is"
-	cont "starting to help."
+	para "じょうほう こうかんの"
+	line "せいか が でたね。"
+	cont "。"
 	done
 
 JackLostAMonText:
-	text "Oh, and listen."
-	line "I missed catching"
-
-	para "a @"
+	text "きいてくれ。あともう"
+	line "すこしで つかまえ"
+	cont "@"
 	text_ram wStringBuffer4
-	text " by"
-	line "just a tiny bit."
+	text "られた んだ。"
 
-	para "If I'd been a bit"
-	line "more informed, I'm"
-
-	para "sure I would've"
-	line "caught it…"
+	para "もっと しらべてたら"
+	line "ぜったい つかまえ"
+	cont "られた のに…"
 	done
 
 JackBattleRematchText:
-	text "Do you want to"
-	line "battle? I'll show"
+	text "しょうぶ しようよ。"
+	line "あたまを つかった"
+	cont "しょうぶ を みせるよ"
 
-	para "you how to battle"
-	line "logically."
-
-	para "I'll be in"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "Give me a shout if"
-	line "you're nearby."
+	para "ちかくに きたら"
+	line "こえを かけてね。"
 	done
 
 JackHangUpText:
-	text "See you later!"
+	text "またね！"
 	done
 
 JackThunderTriviaText:
-	text "Did you know?"
+	text "しって いるかい？"
 
-	para "When it's raining,"
-	line "THUNDER is sure to"
-	cont "strike."
+	para "あめの ときは "
+	line "「かみなり」が"
+	cont "かならず あたるんだ。"
 	done
 
 JackRolloutTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If you use DEFENSE"
-	line "CURL, ROLLOUT's"
-
-	para "power goes way up"
-	line "past normal."
+	para "「まるくなる」のあと"
+	line "「ころがる」をすると"
+	cont "いりょくが あがるよ。"
 	done
 
 JackSolarbeamTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If the sunlight is"
-	line "harsh, SOLARBEAM"
-
-	para "doesn't need to be"
-	line "charged up."
+	para "ひざしが つよいと"
+	line "「ソーラービーム」が"
+	cont "ためずに だせるんだ"
+	cont "よ。"
 	done
 
 JackStompTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If the opponent"
-	line "uses MINIMIZE,"
-
-	para "your STOMP becomes"
-	line "more powerful."
+	para "あいてが「ちいさくなる」"
+	line "したら「ふみつけ」の"
+	cont "いりょくが あがるよ。"
+	cont "。"
 	done
 
 JackGustTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If your opponent"
-	line "is FLYing, your"
-
-	para "GUST becomes much"
-	line "more powerful."
+	para "あいてが「そらをとぶ」"
+	line "のとき「かぜおこし」の"
+	cont "いりょくが あがるよ。"
 	done
 
 JackTwisterTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If your opponent"
-	line "is FLYing, your"
-
-	para "TWISTER becomes"
-	line "more powerful."
+	para "あいてが「そらをとぶ」"
+	line "のとき「たつまき」の"
+	cont "いりょくが あがるよ。"
 	done
 
 JackEarthquakeTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If your opponent"
-	line "uses DIG, your"
-
-	para "EARTHQUAKE becomes"
-	line "more powerful."
+	para "あいてが「あなをほる」"
+	line "のとき「じしん」の"
+	cont "いりょくが あがるよ。"
 	done
 
 JackMagnitudeTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If your opponent"
-	line "uses DIG, your"
-
-	para "MAGNITUDE becomes"
-	line "more powerful."
+	para "あいてが「あなをほる」"
+	line "とき「マグニチュード」の"
+	cont "の いりょく あがるよ"
 	done
 
 JackSandstormTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "The rock, ground"
-	line "and steel types"
-
-	para "can't be hurt by"
-	line "SANDSTORM."
+	para "いわ・じめん・はがね"
+	line "タイプは「すなあらし」"
+	cont "のダメージ うけないよ"
+	cont "。"
 	done
 
 JackSunnyDayTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "If the sunlight is"
-	line "harsh, water-type"
-
-	para "moves become much"
-	line "weaker."
+	para "ひざしが つよいと"
+	line "みず タイプの わざが"
+	cont "よわく なるんだよ。"
 	done
 
 JackRainDanceTriviaText:
-	text "Did you know…?"
+	text "しって いるかい…？"
 
-	para "When it's raining,"
-	line "fire-type moves"
-
-	para "become much weaker"
-	line "than usual."
+	para "あめの ときは"
+	line "ほのお タイプの わざが"
+	cont "よわく なるんだよ。"
 	done
 
 JackHeardSomeGreatTipsText:
-	text "My friend heard"
-	line "some great tips."
+	text "ともだちから すごい"
+	line "ワザを きいたんだ。"
 
-	para "He's going to let"
-	line "me in on some."
+	para "あとで おしえてくれる"
 
-	para "When he tells me,"
-	line "I'll call right"
-	cont "away and tell you."
+	para "わかったら すぐに"
+	line "でんわで おしえるよ。"
+	cont "まってて ね。"
 	done
 
 JackReminderText:
-	text "Hey, <PLAY_G>!"
+	text "やあ <PLAY_G>！"
 
-	para "Do you remember"
-	line "your promise?"
+	para "やくそくを おぼえて"
+	line "いるかい？"
 
-	para "We have to battle"
-	line "soon!"
+	para "はやく しょうぶ"
+	line "しようよ！"
 
-	para "I'll be at"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 	done

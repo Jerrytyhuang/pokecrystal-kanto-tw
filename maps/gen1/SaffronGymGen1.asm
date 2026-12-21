@@ -163,245 +163,238 @@ SaffronGymG1GymGuideScript:
 
 
 TrainerSaffronGymG1BSeenText:
-	text "SABRINA is younger"
-	line "than I, but I"
-	cont "respect her!"
+	text "ナツメは オレより"
+	line "としした だが"
+	cont "そんけい している！"
 	done
 
 TrainerSaffronGymG1BBeatenText:
-	text "Not"
-	line "good enough!"
+	text "まだ"
+	line "たりないか！"
 	done
 
 TrainerSaffronGymG1BAfterText:
-	text "In a battle of"
-	line "equals, the one"
-	cont "with the stronger"
-	cont "will wins!"
-	para "If you wish"
-	line "to beat SABRINA,"
-	cont "focus on winning!"
+	text "ちからが おなじなら"
+	line "いしの つよいほうが"
+	cont "かつ んだ！"
+	para "ナツメに かちたいなら"
+	line "しょうりに"
+	cont "しゅうちゅう しろ！"
 	done
 
 TrainerSaffronGymG1CSeenText:
-	text "Does our unseen"
-	line "power scare you?"
+	text "みえない ちからが"
+	line "こわいか？"
 	done
 
 TrainerSaffronGymG1CBeatenText:
-	text "I never"
-	line "foresaw this!"
+	text "まったく"
+	line "よそうがい だ！"
 	done
 
 TrainerSaffronGymG1CAfterText:
-	text "Psychic #MON"
-	line "fear only bugs!"
+	text "エスパー ポケモンは"
+	line "むし だけ がにがて！"
 	done
 
 TrainerSaffronGymG1DSeenText:
-	text "#MON take on"
-	line "the appearance of"
-	cont "their trainers."
-	para "Your #MON must"
-	line "be tough, then!"
+	text "ポケモンはトレーナーに"
+	line "にてくる ものだ。"
+	para "おまえの ポケモンも"
+	line "きっとつよいんだろう！"
 	done
 
 TrainerSaffronGymG1DBeatenText:
-	text "I knew"
-	line "it!"
+	text "やっぱり"
+	line "な！"
 	done
 
 TrainerSaffronGymG1DAfterText:
-	text "I must teach"
-	line "better techniques"
-	cont "to my #MON!"
+	text "ポケモンに もっと"
+	line "いいわざを"
+	cont "おぼえさせ なくちゃ！"
 	done
 
 TrainerSaffronGymG1ESeenText:
-	text "You know that"
-	line "power alone isn't"
-	cont "enough!"
+	text "ちからだけ では"
+	line "だめだってわかるだろ！"
 	done
 
 TrainerSaffronGymG1EBeatenText:
-	text "I don't"
-	line "believe this!"
+	text "しんじ"
+	line "られない！"
 	done
 
 TrainerSaffronGymG1EAfterText:
-	text "SABRINA just wiped"
-	line "out the KARATE"
-	cont "MASTER next door!"
+	text "ナツメは となりの"
+	line "カラテだいおう を"
+	cont "あっさりたおしたんだ！"
 	done
 
 TrainerSaffronGymG1FSeenText:
-	text "You and I, our"
-	line "#MON shall"
-	cont "fight!"
+	text "おまえと オレの"
+	line "ポケモンで"
+	cont "しょうぶ しようぜ！"
 	done
 
 TrainerSaffronGymG1FBeatenText:
-	text "I lost"
-	line "after all!"
+	text "やっぱり"
+	line "まけたか！"
 	done
 
 TrainerSaffronGymG1FAfterText:
-	text "I knew that this"
-	line "was going to take"
-	cont "place."
+	text "こうなる と"
+	line "おもって いたよ。"
 	done
 
 TrainerSaffronGymG1GSeenText:
-	text "SABRINA is young,"
-	line "but she's also"
-	cont "our LEADER!"
-	para "You won't reach"
-	line "her easily!"
+	text "ナツメは わかいけど"
+	line "わしらの ジムの"
+	cont "リーダー なんじゃ！"
+	para "そう かんたんには"
+	line "あわせ られんぞ！"
 	done
 
 TrainerSaffronGymG1GBeatenText:
-	text "I lost"
-	line "my concentration!"
+	text "しゅうちゅうりょく が"
+	line "きれて しまった！"
 	done
 
 TrainerSaffronGymG1GAfterText:
-	text "There used to be"
-	line "2 #MON GYMs in"
-	cont "SAFFRON."
-	para "The FIGHTING DOJO"
-	line "next door lost"
-	cont "its GYM status"
-	cont "when we beat them!"
+	text "ヤマブキシティ には"
+	line "ジムが 2つ あった。"
+	para "となりの どうじょうは"
+	line "わしらに まけて"
+	cont "ジムの しかくを"
+	cont "うしなった のさ！"
 	done
 
 TrainerSaffronGymG1HSeenText:
-	text "SAFFRON #MON"
-	line "GYM is famous for"
-	cont "its psychics!"
-	para "You want to see"
-	line "SABRINA!"
-	cont "I can tell!"
+	text "ヤマブキジムは"
+	line "ちょうのうりょく で"
+	cont "ゆうめい だ！"
+	para "ナツメにあいたいんだろ"
+	line "わかって いるぞ！"
 	done
 
 TrainerSaffronGymG1HBeatenText:
-	text "Arrrgh!"
+	text "ああっ！"
 	done
 
 TrainerSaffronGymG1HAfterText:
-	text "That's right! I"
-	line "used telepathy to"
-	cont "read your mind!"
+	text "そうよ！テレパシーで"
+	line "あなたの こころを"
+	cont "よんだ の！"
 	done
 
 SaffronGymG1SabrinaIntroText:
-	text "I had a vision of"
-	line "your arrival!"
-	para "I have had psychic"
-	line "powers since I"
-	cont "was a child."
-	para "I first learned"
-	line "to bend spoons"
-	cont "with my mind."
-	para "I dislike fight-"
-	line "ing, but if you"
-	cont "wish, I will show"
-	cont "you my powers!"
+	text "あなたが くることは"
+	line "まえからわかってたわ！"
+	para "わたくしはちいさいころから"
+	line "ちょうのうちからがあったの。"
+	para "はじめに おぼえたのは"
+	line "ねんりきで スプーンを"
+	cont "まげる ことだったわ。"
+	para "たたかうのはすきじゃない。"
+	line "でも のぞむなら"
+	cont "あたしの ちからを"
+	cont "みせて あげる！"
 	done
 
 SaffronGymG1SabrinaWinText:
-	text "I'm shocked!"
-	line "But, a loss is a"
-	cont "loss."
-	para "I admit I didn't"
-	line "work hard enough!"
-	para "You earned the"
-	line "MARSHBADGE!"
+	text "おどろいたわ！"
+	line "でも まけは まけね。"
+	para "つとむちからがあしりなかった"
+	line "と みとめるわ！"
+	para "ゴールドバッジ を"
+	line "てにいれた わよ！"
 	prompt
 
 SaffronGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "MARSHBADGE!"
+	text "<PLAYER>は"
+	line "ゴールドバッジいるて！"
 	done
 
 SaffronGymG1BadgeInfoText:
-	text "The MARSHBADGE"
-	line "makes #MON up"
-	cont "to L70 obey you!"
-	para "Stronger #MON"
-	line "will become wild,"
-	cont "ignoring your"
-	cont "orders in battle!"
-	para "Just don't raise"
-	line "your #MON too"
-	cont "much!"
+	text "ゴールドバッジがあれば"
+	line "レベル70 いかの"
+	cont "ポケモンが いうことを"
+	cont "きくように なるわ！"
+	para "それより つよいと"
+	line "てにおえなく なって"
+	cont "たたかいで"
+	cont "いうことをきかないわ！"
+	para "あまり つよく"
+	line "しすぎない ようにね！"
 	done
 
 SaffronGymG1TakeThisText:
-	text "Wait, please take"
-	line "this TM with you!"
+	text "ちょっと まって"
+	line "この わざマシンも"
+	cont "もっていって！"
 	done
 
 SaffronGymG1TMExplanationText:
-	text "TM46 is THIEF!"
-	para "It attacks and may"
-	line "steal the foe's"
-	cont "held item!"
+	text "わざマシン46 は"
+	line "どろぼう よ！"
+	para "こうげき しながら"
+	line "あいての もちものを"
+	cont "うばうことが あるわ！"
 	done
 
 SaffronGymG1NoRoomText:
-	text "Your pack is full"
-	line "of other items!"
+	text "もちものが"
+	line "ほかの どうぐで"
+	cont "いっぱい みたいね！"
 	done
 
 SaffronGymG1AfterText:
-	text "Everyone has"
-	line "psychic power!"
-	para "People just don't"
-	line "realize it!"
+	text "だれに でも"
+	line "ちょうのうちからはあるわ。"
+	para "ただ みんな"
+	line "きづいて いない"
+	cont "だけ なのよ！"
 	done
 
 SaffronGymG1RematchAskText:
-	text "SABRINA: I foresaw"
-	line "this moment."
-	para "Shall we battle"
-	line "once more?"
+	text "ナツメ：この ときを"
+	line "よち していたわ。"
+	para "もういちど あたしと"
+	line "しょうぶ する？"
 	done
 
 SaffronGymG1RematchAcceptText:
-	text "Then let me see"
-	line "your future."
+	text "それじゃあ あなたの"
+	line "みらいを みせてね。"
 	done
 
 SaffronGymG1RematchWinText:
-	text "Your power goes"
-	line "beyond my sight..."
+	text "あなたの ちからは"
+	line "よちを こえていたわ…"
 	prompt
 
 SaffronGymG1RematchAfterText:
-	text "Your future"
-	line "shines brightly."
+	text "あなたの みらいは"
+	line "かがやいて いるわね。"
 	done
 
 SaffronGymG1GuideText:
-	text "Yo! Champ in"
-	line "making!"
-	para "SABRINA's #MON"
-	line "use psychic power"
-	cont "instead of force!"
-	para "Fighting #MON"
-	line "are weak against"
-	cont "psychic #MON!"
-	para "They get creamed"
-	line "before they can"
-	cont "even aim a punch!"
+	text "ようみらいのチャンピオン"
+	para "ナツメの ポケモンは"
+	line "ちからじゃ なく"
+	cont "ちょうのうちからだぜ！"
+	para "かくとう ポケモンは"
+	line "エスパーが にがてだ！"
+	para "パンチを だすまえに"
+	line "やられちまう ぞ！"
+	cont "きをつけろよ！"
 	done
 
 SaffronGymG1GuideWonText:
-	text "Psychic power,"
-	line "huh?"
-	para "If I had that,"
-	line "I'd make a bundle"
-	cont "at the slots!"
+	text "ちょうのうりょく か…"
+	para "オレにも あれば"
+	line "スロットで"
+	cont "おおもうけ だな！"
 	done
 SaffronGymGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "GOLDFISH@" ; species name
-	dw 403, 860 ; height, weight
+	db "きんぎょ@" ; species name
+	dw 13, 390 ; height (dm), weight (hg)
 
-	db   "When autumn comes,"
-	next "the males patrol"
-	next "the area around"
+	db   "あきになるとオスの"
+	next "アズマオウはすの"
+	next "まわりをじゅんかいし "
 
-	page "their nests in"
-	next "order to protect"
-	next "their offspring.@"
+	page "うまれたばかりの"
+	next "こどもたちをてきから"
+	next "しっかりまもっている。@"

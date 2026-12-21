@@ -1,10 +1,10 @@
-	db "LONG LEG@" ; species name
-	dw 307, 740 ; height, weight
+	db "あしなが@" ; species name
+	dw 11, 335 ; height (dm), weight (hg)
 
-	db   "Rather than mak-"
-	next "ing a nest in one"
-	next "specific spot, it"
+	db   "きまったばしょに"
+	next "すをつくることはなく"
+	next "よるになると"
 
-	page "wanders in search"
-	next "of food after"
-	next "darkness falls.@"
+	page "あたりをうろつき"
+	next "えものをさがして"
+	next "たべるのだ。@"

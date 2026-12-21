@@ -132,136 +132,125 @@ FastShipLazySailorLeavesMovement2:
 	step_end
 
 CooltrainermSeanSeenText:
-	text "I'm going to KANTO"
-	line "to test my skills."
+	text "カントーで"
+	line "じつりょくをためす。"
 	done
 
 CooltrainermSeanBeatenText:
-	text "I wanted to win!"
+	text "くやしいなあ！"
 	done
 
 CooltrainermSeanAfterBattleText:
-	text "Trainers from"
-	line "JOHTO can battle"
-
-	para "with KANTO GYM"
-	line "LEADERS."
+	text "ジョウトのトレーナー"
+	line "もカントーのジムに"
+	cont "ちょうせんできるぞ。"
 	done
 
 CooltrainerfCarolSeenText:
-	text "I'm training to"
-	line "become the CHAMP!"
+	text "チャンピオンめざして"
+	line "しゅぎょうちゅうだ！"
 	done
 
 CooltrainerfCarolBeatenText:
-	text "What's so differ-"
-	line "ent between us?"
+	text "いったいなにが"
+	line "ちがうんだろう？"
 	done
 
 CooltrainerfCarolAfterBattleText:
-	text "I'm going to beat"
-	line "you someday!"
+	text "いつかぜったいに"
+	line "かってみせるぞ！"
 	done
 
 PokemaniacEthanSeenText:
-	text "Do you know LILY?"
-	line "She's a hot DJ in"
-	cont "KANTO."
+	text "アオイちゃんって"
+	line "しってる？カントーの"
+	cont "にんきディージェイなのよ。"
 	done
 
 PokemaniacEthanBeatenText:
-	text "Gyaaaah!"
+	text "きゃあああ！"
 	done
 
 PokemaniacEthanAfterBattleText:
-	text "LILY's nice, but"
-	line "MARY's the best!"
+	text "アオイもいいけど"
+	line "やっぱりクルミよね！"
 
-	para "I want to check"
-	line "out JOHTO's radio"
-	cont "programs!"
+	para "ジョウトのラジオも"
+	line "きいてみたいなあ！"
 	done
 
 HikerNolandSeenText:
-	text "Are you alone?"
-	line "Then let's battle!"
+	text "ひとりかい？"
+	line "しょうぶしようぜ！"
 	done
 
 HikerNolandBeatenText:
-	text "That's too much to"
-	line "handle!"
+	text "てごわすぎるぞ！"
 	done
 
 HikerNolandAfterBattleText:
-	text "I wonder if there"
-	line "are any mountains"
-
-	para "worth climbing in"
-	line "KANTO?"
+	text "カントーにのぼりがい"
+	line "のあるやまはあるかな"
+	cont "？"
 	done
 
 SailorStanlySeenText:
-	text "Yeah, I'm a sail-"
-	line "or, all right."
+	text "ああ ふなのりだ"
+	line "とも。"
 
-	para "I wasn't goofing"
-	line "off!"
+	para "サボってなんかない！"
 
-	para "This cabin was"
-	line "vacant, so I just"
-	cont "took a quick nap!"
+	para "このへやが"
+	line "あいてたから"
+	cont "ちょっとひるねだ！"
 
-	para "Ah, forget it!"
-	line "Let's battle!"
+	para "ごたくはいい！"
+	line "しょうぶしろ！"
 	done
 
 SailorStanlyBeatenText:
-	text "Sorry! It's all my"
-	line "fault!"
+	text "ごめんなさい！"
+	line "ぼくがわるかった！"
 	done
 
 SailorStanlyAfterBattleText:
-	text "Being a sailor, I"
-	line "have to do phys-"
-	cont "ical labor. It's"
-	cont "exhausting!"
+	text "ふなのりはまいにち"
+	line "たいりょくしょうぶで"
+	cont "つかれるんだ！"
 	done
 
 GentlemanEdwardSeenText:
-	text "Oh, no. I've lost"
-	line "something that's"
-	cont "very important."
+	text "しまった たいせつな"
+	line "ものをなくした。"
+	cont "。"
 	done
 
 GentlemanEdwardBeatenText:
-	text "I… I can't find"
-	line "it…"
+	text "……みつからない……"
 	done
 
 GentlemanEdwardAfterBattleText:
-	text "I give up."
-	line "You don't have to"
-
-	para "look. Just forget"
-	line "about it!"
+	text "もうあきらめた。"
+	line "さがさなくていい "
+	cont "わすれてくれ！"
 	done
 
 BurglarCoreySeenText:
-	text "Yeehaw!"
-	line "Lucky!"
+	text "ヤッホー！"
+	line "もうけたぜ！"
 	done
 
 BurglarCoreyBeatenText:
-	text "How unlucky!"
-	line "I lost!"
+	text "ついてない！まけた。"
+	line "！"
 	done
 
 BurglarCoreyAfterBattleText:
-	text "I found a pretty"
-	line "coin here."
+	text "ここでキレイな"
+	line "コインをひろったんだ"
 
-	para "Someone must have"
-	line "lost it…"
+	para "だれかおとしたのかな"
+	line "……"
 	done
 
 FastShipCabins_NNW_NNE_NE_MapEvents:

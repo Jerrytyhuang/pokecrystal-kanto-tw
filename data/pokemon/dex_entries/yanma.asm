@@ -1,10 +1,10 @@
-	db "CLEAR WING@" ; species name
-	dw 311, 840 ; height, weight
+	db "うすばね@" ; species name
+	dw 12, 380 ; height (dm), weight (hg)
 
-	db   "It can see in all"
-	next "directions without"
-	next "moving its big"
+	db   "おおきなめをうごかさず"
+	next "ともまわりあきらからだが"
+	next "はっきりみえている。"
 
-	page "eyes, helping it"
-	next "spot attackers and"
-	next "food right away.@"
+	page "ちかづくてきやエサを"
+	next "いちはやくみつける"
+	next "ことができるのだ。@"

@@ -1,53 +1,46 @@
 IrwinAskNumber1Text:
-	text "You're the best"
-	line "I've ever battled!"
+	text "きみはいままでで"
+	line "さいきょうのトレーナー"
 
-	para "Huh? You're the"
-	line "one who saved all"
-	cont "the SLOWPOKE?"
+	para "えっ？ヤドンをみんな"
+	line "すくったってきみかい？"
+	cont "そうだったのか！"
 
-	para "Well, no wonder I"
-	line "couldn't beat you!"
+	para "どおりでかてないわけだ"
 
-	para "Would it be OK to"
-	line "get your number?"
+	para "ねえ！でんわばんごう"
+	line "おしえてくれよ！"
 
-	para "I don't want to"
-	line "miss anything you"
-	cont "do from now on!"
+	para "これからのきみの"
+	line "かつやくをしりたいんだ"
 	done
 
 IrwinAskNumber2Text:
-	text "You will tell me"
-	line "your phone number?"
+	text "でんわばんごうを"
+	line "おしえてくれるかい？"
 	done
 
 IrwinNumberAcceptedText:
-	text "Wow! Gee, thanks!"
-	line "Now I can call you"
+	text "わあ！ありがとう！"
+	line "これでようじが"
 
-	para "anytime, whether"
-	line "anything's up or"
-
-	para "not. You know,"
-	line "just to chat!"
+	para "あってもなくても"
+	line "いつでもはなせるね！"
 	done
 
 IrwinNumberDeclinedText:
-	text "Oh, but…"
-	line "I'm not dangerous!"
+	text "あ でも……ぼくは"
+	line "へんなひとじゃないよ！"
 
-	para "I just want to"
-	line "call and chat"
-
-	para "about everything"
-	line "and nothing!"
+	para "きみといろいろ"
+	line "おしゃべりがしたい"
+	cont "だけなんだよ！"
 	done
 
 IrwinPhoneFullText:
-	text "Your phone list is"
-	line "already full…"
+	text "でんわちょうがもう"
+	line "いっぱいみたいだ……"
 
-	para "You must be really"
-	line "popular…"
+	para "にんきものなんだね！"
+	line "……"
 	done

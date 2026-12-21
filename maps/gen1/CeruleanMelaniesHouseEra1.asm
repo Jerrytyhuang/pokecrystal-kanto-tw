@@ -68,48 +68,44 @@ CeruleanMelanieG1SandshrewScript:
 
 
 CeruleanMelanieG1Text1:
-	text "I take care of"
-	line "injured #MON."
-	para "I nursed this"
-	line "BULBASAUR back to"
-	cont "health."
-	para "It needs a good"
-	line "trainer to take"
-	cont "care of it now."
+	text "けがをしたポケモンを"
+	line "ほごしているの。"
+	para "このフシギダネも"
+	line "げんきになったわ。"
+	para "あとはやさしいトレーナー"
+	line "にそだててほしいの。"
 	done
 
 CeruleanMelanieG1Text2:
-	text "I know! Would you"
-	line "take care of this"
-	cont "BULBASAUR?"
+	text "そう！フシギダネを"
+	line "そだててくれない？"
 	done
 
 CeruleanMelanieG1Text3:
-	text "Please take care"
-	line "of BULBASAUR!"
+	text "フシギダネをだいじにね"
+	line "！"
 	done
 
 CeruleanMelanieG1Text4:
-	text "Is BULBASAUR doing"
-	line "well?"
+	text "フシギダネげんきかな？"
 	done
 
 CeruleanMelanieG1Text5:
-	text "Oh... That's too"
-	line "bad..."
+	text "あら……それはざんねんね"
+	line "……"
 	done
 
 CeruleanMelanieG1BulbasaurText:
-	text "BULBASAUR: Bubba!"
-	line "Zoar!"
+	text "フシギダネ「ダネ！"
+	line "ダネー！」"
 	done
 
 CeruleanMelanieG1OddishText:
-	text "ODDISH: Orddissh!"
+	text "ナゾノクサ「ゾノー」"
 	done
 
 CeruleanMelanieG1SandshrewText:
-	text "SANDSHREW: Pikii!"
+	text "サンド「キーッ！」"
 	done
 CeruleanMelaniesHouseEra1_MapEvents:
 	db 0, 0 ; filler

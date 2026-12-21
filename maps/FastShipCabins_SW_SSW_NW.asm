@@ -112,112 +112,100 @@ FastShipCabinsNorthwestCabinTrashcan:
 	jumpstd TrashCanScript
 
 FirebreatherLyleSeenText:
-	text "I'm going to KANTO"
-	line "to put on fire-"
-	cont "breathing shows!"
+	text "カントーでひふきの"
+	line "ショーをやるんだ！"
 	done
 
 FirebreatherLyleBeatenText:
-	text "Fizzle… The"
-	line "flame's tiny…"
+	text "しゅ……ひがちいさい"
 	done
 
 FirebreatherLyleAfterBattleText:
-	text "I guess fire is"
-	line "weak on the sea."
+	text "うみのうえだとほのおは"
+	line "よわいのかな。"
 
-	para "It doesn't matter?"
-	line "Really?"
+	para "かんけいない？"
+	line "ほんとか？"
 	done
 
 BugCatcherKenSeenText:
-	text "I'm visiting my"
-	line "grandma to catch"
-	cont "me some bugs!"
+	text "おばあちゃんちで"
+	line "むしとりもするんだ。"
+	cont "！"
 	done
 
 BugCatcherKenBeatenText:
-	text "Ooh, wow."
-	line "You're tough!"
+	text "わあ つよいね！"
 	done
 
 BugCatcherKenAfterBattleText:
-	text "You can find lots"
-	line "of #MON in the"
-	cont "trees of JOHTO!"
+	text "ジョウトのきには"
+	line "ポケモンがいっぱいだ"
+	cont "！"
 	done
 
 BeautyCassieSeenText:
-	text "I'm trying to"
-	line "forget my woes."
-	cont "Let's battle!"
+	text "なやみをわすれたい。"
+	line "しょうぶしよう！"
 	done
 
 BeautyCassieBeatenText:
-	text "My heart weeps…"
+	text "こころがないてる……"
 	done
 
 BeautyCassieAfterBattleText:
-	text "A voyage is best"
-	line "for getting over"
-	cont "a broken heart."
+	text "しつれんのたびには"
+	line "ふねがいちばんだわ。"
 
-	para "But a FAST SHIP"
-	line "trip is too short"
-	cont "for grieving."
+	para "でもこうそくせんは"
+	line "はやすぎてかなしむ"
+	cont "。"
 	done
 
 GuitaristClydeSeenText:
-	text "I'm going to audi-"
-	line "tion my songs at"
-
-	para "GOLDENROD's RADIO"
-	line "STATION."
+	text "ヒマがないわ。"
+	line "コガネのラジオきょく"
+	cont "でじさくのうたを"
 	done
 
 GuitaristClydeBeatenText:
-	text "Yowza!"
-	line "Total distortion!"
+	text "うたうんだ！"
+	line "！"
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "I was going to"
-	line "make my debut at"
-	cont "the BATTLE TOWER…"
+	text "うわ！うらがえった。"
+	line "バトルタワーで"
 
-	para "I should go back"
-	line "to VERMILION and"
-	cont "redo my training…"
+	para "デビューしたかった…"
+	line "クチバにもどって"
 	done
 
 GuitaristClydeAfterBattleText:
-	text "Speaking of the"
-	line "RADIO STATION,"
+	text "きたえなおすか……"
 
-	para "what's this week's"
-	line "lucky number?"
+	para "ラジオといえば "
+	line "こんしゅうのラッキー"
 	done
 
 FastShipBedText1:
-	text "A comfy bed!"
-	line "Time to sleep…"
+	text "ナンバーなんだっけ？"
+	line "いいベッドだな！"
 	done
 
 FastShipBedText2:
-	text "Ah, refreshed and"
-	line "restored!"
+	text "ちょっとねよう……"
+	line "ああ げんきいっぱい"
 	done
 
 FastShipArrivedOlivineText:
-	text "FAST SHIP S.S.AQUA"
-	line "has arrived in"
-	cont "OLIVINE CITY."
+	text "になったぞ！"
+	line "こうそくせんアクアは"
 	done
 
 FastShipArrivedVermilionText:
-	text "FAST SHIP S.S.AQUA"
-	line "has arrived in"
-	cont "VERMILION CITY."
+	text "アサギにつきました。"
+	line "こうそくせんアクアは"
 	done
 
 FastShipCabins_SW_SSW_NW_MapEvents:

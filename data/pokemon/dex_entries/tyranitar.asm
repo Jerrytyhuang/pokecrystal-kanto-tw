@@ -1,10 +1,10 @@
-	db "ARMOR@" ; species name
-	dw 607, 4450 ; height, weight
+	db "よろい@" ; species name
+	dw 20, 2020 ; height (dm), weight (hg)
 
-	db   "In just one of its"
-	next "mighty hands, it"
-	next "has the power to"
+	db   "ありあまるかいりきの"
+	next "かたうでをふるうだけで"
+	next "だいちをおおきくゆらし "
 
-	page "make the ground"
-	next "shake and moun-"
-	next "tains crumble.@"
+	page "たかいやまさえも"
+	next "くずしてしまうほどの"
+	next "はかいちからをもつ。@"

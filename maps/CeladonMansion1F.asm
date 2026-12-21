@@ -43,33 +43,31 @@ CeladonMansion1FBookshelf:
 	jumpstd PictureBookshelfScript
 
 CeladonMansionManagerText:
-	text "My dear #MON"
-	line "keep me company,"
+	text "いとしいポケモンが"
+	line "いつもいっしょだから"
 
-	para "so I don't ever"
-	line "feel lonely."
+	para "ちっとも"
+	line "さみしくないのよ。"
 
-	para "MEOWTH even brings"
-	line "money home."
+	para "ニャースなんて"
+	line "おきんをひろってくるわ。"
 	done
 
 CeladonMansion1FMeowthText:
-	text "MEOWTH: Meow!"
+	text "ニャース:ニャー！"
 	done
 
 CeladonMansion1FClefairyText:
-	text "CLEFAIRY: Clef"
-	line "cleff!"
+	text "ピッピ:ピッピー！"
 	done
 
 CeladonMansion1FNidoranFText:
-	text "NIDORAN: Kya"
-	line "kyaoo!"
+	text "ニドラン:ギャオ！"
 	done
 
 CeladonMansionManagersSuiteSignText:
-	text "CELADON MANSION"
-	line "MANAGER'S SUITE"
+	text "タマムシマンション"
+	line "かんりにんしつ"
 	done
 
 CeladonMansion1F_MapEvents:

@@ -40,55 +40,43 @@ SandstormHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 SandstormHouseWomanText1:
-	text "Where are you off"
-	line "to with #MON?"
-
-	para "#MON LEAGUE?"
-
-	para "Are your #MON"
-	line "loyal enough for"
-	cont "you to win?"
-
-	para "Let me see…"
+	text "ポケモンをつれて"
+	line "どこへいくの？"
+	para "ポケモンリーグ？"
+	para "きみのポケモンは"
+	line "きみをしんじて"
+	cont "かてるかな？"
+	para "みせてごらん……"
 	done
 
 SandstormHouseWomanLoyalText:
-	text "Ah! Your #MON"
-	line "trusts you very"
-	cont "much."
-
-	para "It's nice to see a"
-	line "good trainer."
-
-	para "Here. A gift for"
-	line "your journey."
+	text "おお！"
+	line "ポケモンがきみを"
+	cont "しんらいしてるね。"
+	para "いいトレーナーに"
+	line "あえてうれしいよ。"
+	para "ほれ これをやろう。"
+	line "きをつけていくんだよ。"
 	done
 
 SandstormHouseSandstormDescription:
-	text "TM37 happens to be"
-	line "SANDSTORM."
-
-	para "It's a move that"
-	line "inflicts damage on"
-	cont "both battlers."
-
-	para "It's for advanced"
-	line "trainers only."
-
-	para "Use it if you"
-	line "dare. Good luck!"
+	text "わざマシン37は"
+	line "すなあらしだ。"
+	para "りょうほうにダメージを"
+	line "あたえるわざさ。"
+	para "じょうきゅうしゃむけだ。"
+	para "ためしてみるがいい。"
+	line "がんばってね！"
 	done
 
 SandstormHouseWomanDisloyalText:
-	text "If it doesn't come"
-	line "to trust you some"
-
-	para "more, it could be"
-	line "tough going."
-
-	para "Trust is the tie"
-	line "that binds #MON"
-	cont "and trainers."
+	text "もっとしんらい"
+	line "してくれないと"
+	cont "このさき"
+	cont "たいへんだよ。"
+	para "しんらいこそ"
+	line "ポケモンとトレーナーの"
+	cont "きずなだからね。"
 	done
 
 Route27SandstormHouse_MapEvents:

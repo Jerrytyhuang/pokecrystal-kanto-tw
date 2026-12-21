@@ -449,229 +449,182 @@ KurtsHouseKurtGoAroundPlayerThenExitHouseMovement:
 	step_end
 
 KurtsHouseKurtMakingBallsMustWaitText:
-	text "Hm? Who are you?"
-
-	para "<PLAYER>, eh? You"
-	line "want me to make"
-	cont "some BALLS?"
-
-	para "Sorry, but that'll"
-	line "have to wait."
-
-	para "Do you know TEAM"
-	line "ROCKET? Ah, don't"
-
-	para "worry. I'll tell"
-	line "you anyhow."
-
-	para "TEAM ROCKET's an"
-	line "evil gang that"
-
-	para "uses #MON for"
-	line "their dirty work."
-
-	para "They're supposed"
-	line "to have disbanded"
-	cont "three years ago."
-
-	para "Anyway, they're at"
-	line "the WELL, cutting"
-
-	para "off SLOWPOKETAILS"
-	line "for sale!"
-
-	para "So I'm going to"
-	line "go give them a"
-	cont "lesson in pain!"
-
-	para "Hang on, SLOWPOKE!"
-	line "Old KURT is on his"
-	cont "way!"
+	text "ん？だれじゃ？"
+	para "<PLAYER>か？"
+	line "ボールをつくって"
+	cont "ほしいのか？"
+	para "すまんがちょっと"
+	line "まってくれ。"
+	para "ロケットだんしってるか？"
+	line "まあいい "
+	cont "おしえてやろう。"
+	para "ポケモンをわるいことに"
+	line "つかうわるもの"
+	cont "のあつまりじゃ。"
+	para "3ねんまえに"
+	line "かいさんしたはずなのに。"
+	para "やつらはいどのなかで"
+	line "ヤドンのしっぽをきって"
+	cont "うりさばいて"
+	cont "おるんだ！"
+	para "だからわしが"
+	line "おしおきしてやる！"
+	para "がんばれよ ヤドン！"
+	line "ガンテツじいさんが"
+	cont "いまたすけにいくぞ！"
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
-	text "KURT: Hi, <PLAYER>!"
-
-	para "You handled your-"
-	line "self like a real"
-	cont "hero at the WELL."
-
-	para "I like your style!"
-
-	para "I would be honored"
-	line "to make BALLS for"
-
-	para "a trainer like"
-	line "you."
-
-	para "This is all I have"
-	line "now, but take it."
+	text "ガンテツ：やあ<PLAYER>"
+	line "！"
+	para "いどでのかつやくは"
+	line "みごとだったぞ。"
+	para "きにいった！"
+	para "きみのようなひとに"
+	line "ボールをつくるのは"
+	cont "めいよじゃ。"
+	para "いまはこれだけじゃが"
+	line "うけとっておくれ。"
 	done
 
 KurtsHouseKurtBallsFromApricornsText:
-	text "KURT: I make BALLS"
-	line "from APRICORNS."
-
-	para "Collect them from"
-	line "trees and bring"
-	cont "'em to me."
-
-	para "I'll make BALLS"
-	line "out of them."
+	text "ガンテツ：ぼんぐりから"
+	line "ボールをつくるんじゃ。"
+	para "きからぼんぐりをとって"
+	line "もってきたら"
+	para "ボールに"
+	line "してやろう。"
 	done
 
 KurtsHouseKurtAskYouHaveAnApricornText:
-	text "KURT: You have an"
-	line "APRICORN for me?"
-
-	para "Fine! I'll turn it"
-	line "into a BALL."
+	text "ガンテツ：ぼんぐりを"
+	line "もってきたか？"
+	para "よし！これで"
+	line "つくってやろう。"
 	done
 
 KurtsHouseKurtItWillTakeADayText:
-	text "KURT: It'll take a"
-	line "day to make you a"
-
-	para "BALL. Come back"
-	line "for it later."
+	text "ガンテツ：1こつくるのに"
+	line "1にちかかる。"
+	cont "またあとできなさい。"
 	done
 
 KurtsHouseKurtThatsALetdownText:
-	text "KURT: Oh…"
-	line "That's a letdown."
+	text "ガンテツ：おお……"
+	line "ざんねんじゃ。"
 	done
 
 KurtsHouseKurtDontBotherMeText:
-	text "KURT: I'm working!"
-	line "Don't bother me!"
+	text "ガンテツ：しごとちゅうじゃ！"
+	line "じゃまするな！"
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "KURT: Ah, <PLAYER>!"
-	line "I just finished"
-	cont "your BALL. Here!"
+	text "ガンテツ：お <PLAYER>"
+	line "！"
+	cont "ちょうどできたぞ。"
+	cont "もっていきなさい！"
 	done
 
 KurtsHouseKurtTurnedOutGreatText:
-	text "KURT: That turned"
-	line "out great."
-
-	para "Try catching"
-	line "#MON with it."
+	text "ガンテツ：いいできだ。"
+	para "これでポケモンを"
+	line "つかまえてみなさい。"
 	done
 
 KurtsHouseKurtGranddaughterHelpingWorkFasterText:
-	text "KURT: Now that my"
-	line "granddaughter is"
-
-	para "helping me, I can"
-	line "work much faster."
+	text "ガンテツ：まごが"
+	line "てつだってくれて"
+	cont "はやくなったぞ。"
 	done
 
 KurtsHouseKurtWhatIsThatText:
-	text "Wh-what is that?"
-
-	para "I've never seen"
-	line "one before."
-
-	para "It looks a lot"
-	line "like a # BALL,"
-
-	para "but it appears to"
-	line "be something else."
-
-	para "Let me check it"
-	line "for you."
+	text "こ これはなんだ？"
+	para "みたこともないな。"
+	para "モンスターボールに"
+	line "にておるが"
+	para "なんだかちがう"
+	line "もののようじゃ。"
+	para "しらべて"
+	line "みることにしよう。"
 	done
 
 KurtsHouseKurtImCheckingItNowText:
-	text "I'm checking it"
-	line "now."
+	text "しらべておるところじゃ。"
 	done
 
 KurtsHouseKurtAhHaISeeText:
-	text "Ah-ha! I see!"
-	line "So…"
+	text "おお！なるほど！"
+	line "そういうことか……"
 	done
 
 KurtsHouseKurtThisBallStartedToShakeText:
-	text "<PLAYER>!"
-
-	para "This BALL started"
-	line "to shake while I"
-	cont "was checking it."
-
-	para "There must be"
-	line "something to this!"
+	text "<PLAYER>！"
+	para "しらべておったら"
+	line "このボールが"
+	cont "うごきだしたんじゃ。"
+	para "なかになにか"
+	line "はいっておる！"
 	done
 
 KurtsGranddaughterSlowpokeGoneText:
-	text "The SLOWPOKE are"
-	line "gone… Were they"
-
-	para "taken away by bad"
-	line "people?"
+	text "ヤドンがきえた……"
+	line "わるいひとに"
+	cont "つれていかれたの？"
 	done
 
 KurtsGranddaughterLonelyText:
-	text "Grandpa's gone…"
-	line "I'm so lonely…"
+	text "じいちゃんがいない……"
+	line "さびしいよ……"
 	done
 
 KurtsGranddaughterSlowpokeBackText:
-	text "The SLOWPOKE my"
-	line "dad gave me came"
-
-	para "back! Its TAIL is"
-	line "growing back too!"
+	text "パパのくれたヤドンが"
+	line "もどってきたの！"
+	cont "しっぽもまた"
+	cont "はえてきたんだよ！"
 	done
 
 KurtsGranddaughterDadText:
-	text "Dad works at SILPH"
-	line "where he studies"
-	cont "# BALLS."
-
-	para "I have to stay"
-	line "home with Grandpa"
-	cont "and SLOWPOKE."
+	text "パパはシルフで"
+	line "ボールをけんきゅうちゅう。"
+	para "おじいちゃんと"
+	line "ヤドンといっしょに"
+	cont "おるすばんしてるの。"
 	done
 
 KurtsGranddaughterHelpText:
-	text "I get to help"
-	line "Grandpa now!"
-
-	para "We'll make good"
-	line "BALLS for you, so"
-	cont "please wait!"
+	text "おじいちゃんの"
+	line "おてつだいできるの！"
+	para "いいボールを"
+	line "つくってあげるから"
+	cont "まっててね！"
 	done
 
 KurtsGranddaughterFunText:
-	text "It's fun to make"
-	line "BALLS!"
+	text "ボールづくりたのしい！"
 	done
 
 KurtsGranddaughterGSBallText:
-	text "Grandpa's checking"
-	line "a BALL right now."
-
-	para "So I'm waiting"
-	line "till he's done."
+	text "おじいちゃんは"
+	line "ボールをしらべてるの。"
+	para "おわるまで"
+	line "まってるんだ。"
 	done
 
 KurtsHouseSlowpokeText:
-	text "SLOWPOKE: …"
-	line "Yawn?"
+	text "ヤドン：……"
+	line "あくび？"
 	done
 
 KurtsHouseOakPhotoText:
-	text "…A young PROF."
-	line "OAK?"
+	text "……わかいころの"
+	line "オーキドはかせ？"
 	done
 
 KurtsHouseCelebiStatueText:
-	text "It's a statue of"
-	line "the forest's pro-"
-	cont "tector."
+	text "もりのまもりがみの"
+	line "せきぞうだ。"
 	done
 
 KurtsHouse_MapEvents:

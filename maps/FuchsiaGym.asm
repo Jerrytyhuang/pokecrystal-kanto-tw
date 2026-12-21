@@ -234,148 +234,135 @@ Movement_NinjaSpin:
 	step_end
 
 JanineText_DisappointYou:
-	text "Fufufufu…"
+	text "フフフフ……"
 
-	para "I'm sorry to dis-"
-	line "appoint you…"
+	para "ざんねんだったわね……"
 
-	para "I'm only joking!"
+	para "うそよーだ！"
 
-	para "I'm the real deal!"
+	para "わたしがほんものよ！"
 
-	para "JANINE of FUCHSIA"
-	line "GYM, that's me!"
+	para "セキチクジムの"
+	line "アンズよ！"
 	done
 
 JanineText_ToughOne:
-	text "JANINE: You're a"
-	line "tough one. You"
-	cont "definitely won…"
+	text "アンズ:おみごとね"
+	line "あなたのかちよ……"
 
-	para "Here's SOULBADGE."
-	line "Take it."
+	para "ピンクバッジを"
+	line "うけとりなさい！"
 	done
 
 Text_ReceivedSoulBadge:
-	text "<PLAYER> received"
-	line "SOULBADGE."
+	text "<PLAYER>は"
+	line "ピンクバッジをえた！"
 	done
 
 JanineText_ToxicSpeech:
-	text "JANINE: You're so"
-	line "tough! I have a"
-	cont "special gift!"
+	text "アンズ:つよいわね！"
+	line "とくべつなプレゼントを"
+	cont "あげるわ！"
 
-	para "It's TOXIC, a pow-"
-	line "erful poison that"
-
-	para "steadily saps the"
-	line "victim's HP."
+	para "どくどくはあいてを"
+	line "どんどんおもくなる"
+	cont "もうどくじょうたいにするわざよ。"
 	done
 
 JanineText_ApplyMyself:
-	text "JANINE: I'm going"
-	line "to really apply"
+	text "アンズ:わたしも"
+	line "もっとしゅぎょうしなきゃ！"
 
-	para "myself and improve"
-	line "my skills."
-
-	para "I want to become"
-	line "better than both"
-	cont "Father and you!"
+	para "おちちさまやあなたより"
+	line "つよくなってみせるわ！"
 	done
 
 LassAliceBeforeText:
-	text "Fufufu!"
+	text "フフフッ！"
 
-	para "I'm JANINE, the"
-	line "GYM LEADER!"
+	para "わたしがジムリーダー"
+	line "のアンズよ！"
 
-	para "No, I'm not!"
-	line "Gotcha, sucker!"
+	para "なーんてね！"
+	line "ひっかかったわね！"
 	done
 
 LassAliceBeatenText:
-	text "I had you fooled…"
+	text "だまされたわね……"
 	done
 
 LassAliceAfterText:
-	text "How will you dis-"
-	line "tinguish our real"
-	cont "LEADER?"
+	text "どうやってほんものを"
+	line "みわけるのかしら？"
 	done
 
 LassLindaBeforeText:
-	text "Fooled you!"
-	line "Hahaha!"
+	text "だまされたわね！"
+	line "ハハハッ！"
 	done
 
 LassLindaBeatenText:
-	text "Ooh… I lost…"
-	line "You're not weak…"
+	text "うっ……まけた……"
+	line "やるわね……"
 	done
 
 LassLindaAfterText:
-	text "Well? Wasn't my"
-	line "disguise perfect?"
+	text "どう？わたしのへんそう"
+	line "かんぺきでしょ？"
 	done
 
 PicnickerCindyBeforeText:
-	text "I'm JANINE!"
+	text "わたしがアンズよ！"
 
-	para "How did you know I"
-	line "was real?"
+	para "どうしてほんものだって"
+	line "わかったのかしら？"
 
-	para "Let's battle!"
+	para "しょうぶしましょう！"
 	done
 
 PicnickerCindyBeatenText:
-	text "Darn it!"
-	line "I wanted to win!"
+	text "くやしいっ！"
+	line "かちたかったのに！"
 	done
 
 PicnickerCindyAfterText:
-	text "You must be"
-	line "getting tired."
+	text "もうそろそろ"
+	line "つかれたころかしら。"
 	done
 
 CamperBarryBeforeText:
-	text "Wahahaha!"
+	text "ワハハハハ！"
 
-	para "You betcha!"
-	line "I'm JANINE!"
+	para "そうよ！"
+	line "わたしがアンズよ！"
 	done
 
 CamperBarryBeatenText:
-	text "My disguise was"
-	line "right on! Dang!"
+	text "そっくりにへんそうした"
+	line "のに！くやしいわ！"
 	done
 
 CamperBarryAfterText:
-	text "Hey, you. Was my"
-	line "disguise cute or"
-	cont "what, huh?"
+	text "ねえ わたしのへんそう"
+	line "かわいいでしょ？"
 	done
 
 FuchsiaGymGuideText:
-	text "Yo, CHAMP in"
-	line "making!"
+	text "おーす！みらいのおうじゃ！"
 
-	para "Whoops! Take a"
-	line "good look around"
+	para "おいおい まわりを"
+	line "よくみてみろよ！"
 
-	para "you. The trainers"
-	line "all look like the"
-	cont "LEADER, JANINE."
+	para "ここのトレーナーぜんいん"
+	line "アンズにへんそうしてる。"
 
-	para "Which of them is"
-	line "the real JANINE?"
+	para "いったいどれが"
+	line "ほんもののアンズかな？"
 	done
 
 FuchsiaGymGuideWinText:
-	text "That was a great"
-	line "battle, trainer"
-	cont "from JOHTO!"
+	text "いいしょうぶだったぜ"
+	line "ジョウトのトレーナー"
 	done
 
 FuchsiaGym_MapEvents:

@@ -21,42 +21,35 @@ CianwoodLugiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CianwoodLugiaSpeechHouseTeacherText:
-	text "You came from"
-	line "OLIVINE?"
+	text "アサギシティから"
+	line "きたのかい？"
 
-	para "Do you remember"
-	line "the four islands"
-	cont "along the way?"
+	para "とちゅうにあった"
+	line "4つのしまをおぼえてる"
 
-	para "I heard that a "
-	line "mythical sea crea-"
-	cont "ture is hiding in"
-	cont "them."
+	para "あのしまにはでんせつの"
+	line "うみのいきものが"
+	cont "ひそんでるらしいぜ。"
 	done
 
 CianwoodLugiaSpeechHouseLassText:
-	text "I heard that you"
-	line "can only see it if"
+	text "ぎんいろのはねが"
+	line "ないとあうことが"
+	cont "できないらしい。"
 
-	para "you have a SILVER"
-	line "WING."
-
-	para "It must have the"
-	line "same scent as the"
-	cont "creature."
+	para "はねにはそのいきもの"
+	line "とおなじにおいが"
+	cont "ついているんだろうな。"
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
-	text "I've heard that"
-	line "the whirlpools"
+	text "しまのまわりのうずは"
+	line "そのいきものが"
+	cont "おこしてるらしい。"
 
-	para "around the islands"
-	line "are caused by the"
-	cont "sea creature."
-
-	para "You might need a"
-	line "special move to"
-	cont "get past them."
+	para "うずをこえるには"
+	line "とくべつなわざが"
+	cont "ひつようかもな。"
 	done
 
 CianwoodLugiaSpeechHouse_MapEvents:

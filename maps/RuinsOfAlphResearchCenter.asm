@@ -189,202 +189,160 @@ RuinsOfAlphResearchCenterLeavesPlayerMovement:
 	step_end
 
 RuinsOfAlphResearchCenterModifiedDexText:
-	text "Done!"
+	text "かんせいしたぞ！"
 
-	para "I modified your"
-	line "#DEX."
+	para "きみのずかんを"
+	line "かいぞうしてやったぞ。"
 
-	para "I added an"
-	line "optional #DEX"
+	para "アンノーンのデータを"
+	line "きろくするオプション"
+	cont "をつけたのだ。"
 
-	para "to store UNOWN"
-	line "data."
-
-	para "It records them in"
-	line "the sequence that"
-	cont "they were caught."
+	para "つかまえたじゅんばんに"
+	line "きろくされていくぞ。"
 	done
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>'s #DEX"
-	line "was upgraded."
+	text "<PLAYER>のずかんが"
+	line "バージョンアップした"
 	done
 
 RuinsOfAlphResearchCenterScientist3Text:
-	text "The UNOWN you"
-	line "catch will all be"
-	cont "recorded."
+	text "つかまえたアンノーンが"
+	line "きろくされていく。"
 
-	para "Check to see how"
-	line "many kinds exist."
+	para "ぜんぶでなんしゅるいいるか"
+	line "しらべてみよう。"
 	done
 
 RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
-	text "You caught all the"
-	line "UNOWN variations?"
+	text "アンノーンをぜんぶ"
+	line "つかまえたのか？"
 
-	para "That's a great"
-	line "achievement!"
+	para "すごいいぎょうだぞ！"
 
-	para "I've set up the"
-	line "printer here for"
-	cont "handling UNOWN."
+	para "このプリンターで"
+	line "アンノーンをいんさつ"
+	cont "できるようにした。"
 
-	para "Feel free to use"
-	line "it anytime."
+	para "いつでもつかっていいぞ"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text:
-	text "The RUINS are"
-	line "about 1500 years"
-	cont "old."
+	text "このいせきはおよそ"
+	line "1500ねんまえのものだ。"
 
-	para "But it's not known"
-	line "why they were"
-	cont "built--or by whom."
+	para "だれがなんのために"
+	line "たてたのかはいまも"
+	cont "なぞのままだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotUnownDex:
-	text "I wonder how many"
-	line "kinds of #MON"
-	cont "are in the RUINS?"
+	text "いせきになんしゅるいの"
+	line "ポケモンがいるのかな"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
-	text "#MON appeared"
-	line "in the RUINS?"
+	text "いせきにポケモンが"
+	line "あらわれたって？"
 
-	para "That's incredible"
-	line "news!"
+	para "おどろくべきはっけんだ！"
 
-	para "We'll need to"
-	line "investigate this."
+	para "さっそくちょうさして"
+	line "みなくては。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "Our investigation,"
-	line "with your help, is"
+	text "きみのきょうちからのおかげで"
+	line "いせきのちょうさが"
+	cont "ずいぶんすすんだぞ。"
 
-	para "giving us insight"
-	line "into the RUINS."
-
-	para "The RUINS appear"
-	line "to have been built"
-
-	para "as a habitat for"
-	line "#MON."
+	para "ここはポケモンの"
+	line "すみかとしてつくられた"
+	cont "らしいのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text:
-	text "There are odd pat-"
-	line "terns drawn on the"
+	text "いせきのかべには"
+	line "きみょうなもようがある。"
 
-	para "walls of the"
-	line "RUINS."
-
-	para "They must be the"
-	line "keys for unravel-"
-	cont "ing the mystery"
-	cont "of the RUINS."
+	para "きっとこれがなぞをとく"
+	line "かぎなのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
-	text "The strange #-"
-	line "MON you saw in the"
-	cont "RUINS?"
+	text "いせきでみたふしぎな"
+	line "ポケモンか？"
 
-	para "They appear to be"
-	line "very much like the"
+	para "かべのもようにそっくりな"
+	line "すがたをしてるのだ。"
 
-	para "drawings on the"
-	line "walls there."
+	para "うーむ……"
 
-	para "Hmm…"
-
-	para "That must mean"
-	line "there are many"
-	cont "kinds of them…"
+	para "だとするとたくさん"
+	line "しゅるいがいそうだな……"
 	done
 
 RuinsOfAlphResearchCenterUnusedText1: ; unreferenced
-	text "We think something"
-	line "caused the cryptic"
+	text "なんかがいせきに"
+	line "なぞのもようをあらわせた"
+	cont "とかんがえているのだ。"
 
-	para "patterns to appear"
-	line "in the RUINS."
-
-	para "We've focused our"
-	line "studies on that."
+	para "いまそれをじゅうてんてきに"
+	line "けんきゅうしている。"
 	done
 
 RuinsOfAlphResearchCenterUnusedText2: ; unreferenced
-	text "According to my"
-	line "research…"
+	text "わたくしのけんきゅうによると……"
 
-	para "Those mysterious"
-	line "patterns appeared"
+	para "あのなぞのもようは"
+	line "ポケモンセンターが"
+	cont "たったころにあらわれた。"
 
-	para "when the #COM"
-	line "CENTER was built."
-
-	para "It must mean that"
-	line "radio waves have"
-
-	para "some sort of a"
-	line "link…"
+	para "つまりでんぱがかんけい"
+	line "しているはずだ……"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_GotAllUnown:
-	text "Why did those"
-	line "ancient patterns"
+	text "なぜいまになって"
+	line "こだいのもようが？"
 
-	para "appear on the wall"
-	line "now?"
-
-	para "The mystery"
-	line "deepens…"
+	para "なぞはふかまるばかりだ…"
 	done
 
 RuinsOfAlphResearchCenterComputerText:
-	text "RUINS OF ALPH"
+	text "アルフのいせき"
 
-	para "Exploration"
-	line "Year 10"
+	para "ちょうさ10ねんめ"
 	done
 
 RuinsOfAlphResearchCenterComputerText_GotAllUnown:
-	text "Mystery #MON"
-	line "Name: UNOWN"
+	text "なぞのポケモン"
+	line "めい：アンノーン"
 
-	para "A total of {d:NUM_UNOWN}"
-	line "kinds found."
+	para "ぜんディー:エヌユーエムユーエヌオー"
+	line "ダブリューエヌしゅをかくにん。"
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "This doesn't seem"
-	line "to work yet."
+	text "まだつかえないようだ。"
+	line "……"
 	done
 
 RuinsOfAlphResearchCenterUnownPrinterText:
-	text "UNOWN may be"
-	line "printed out."
+	text "アンノーンをいんさつかのう"
 	done
 
 RuinsOfAlphResearchCenterProfSilktreePhotoText:
-	text "It's a photo of"
-	line "the RESEARCH"
-
-	para "CENTER'S founder,"
-	line "PROF.SILKTREE."
+	text "けんきゅうじょそうせつしゃ"
+	line "ウツギのおんしのしゃしんだ"
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:
-	text "There are many"
-	line "academic books."
+	text "がくじゅつしょがたくさんある"
 
-	para "Ancient Ruins…"
-	line "Mysteries of the"
-	cont "Ancients…"
+	para "こだいのいせき……"
+	line "こだいにんのなぞ……"
 	done
 
 RuinsOfAlphResearchCenter_MapEvents:

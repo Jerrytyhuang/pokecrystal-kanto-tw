@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 403, 890 ; height, weight
+	db "こうら@" ; species name
+	dw 13, 405 ; height (dm), weight (hg)
 
-	db   "It was able to"
-	next "swim quickly thro-"
-	next "ugh the water by"
+	db   "すいちゅうをはやく"
+	next "およぐために"
+	next "カミソリのように"
 
-	page "compactly folding"
-	next "up its razor-sharp"
-	next "sickles.@"
+	page "するどいカマを"
+	next "ぴったりおりたたんで"
+	next "すすむのだ。@"

@@ -1,10 +1,10 @@
-	db "HUMANSHAPE@" ; species name
-	dw 407, 900 ; height, weight
+	db "ひとがた@" ; species name
+	dw 14, 406 ; height (dm), weight (hg)
 
-	db   "It has several"
-	next "different cry pat-"
-	next "terns, each of"
+	db   "いくつかの"
+	next "なきごえパターンを"
+	next "もっている。"
 
-	page "which seems to"
-	next "have its own"
-	next "meaning.@"
+	page "それぞれのなきごえに"
+	next "いみがこめられて"
+	next "いるらしいのだ。@"

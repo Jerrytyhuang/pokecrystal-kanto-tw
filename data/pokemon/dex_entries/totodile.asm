@@ -1,10 +1,10 @@
-	db "BIG JAW@" ; species name
-	dw 200, 210 ; height, weight
+	db "おおあご@" ; species name
+	dw 6, 95 ; height (dm), weight (hg)
 
-	db   "This rough critter"
-	next "chomps at any"
-	next "moving object it"
+	db   "うごくものをみると"
+	next "すぐにかみつく"
+	next "あらっぽいせいかく。"
 
-	page "sees. Turning your"
-	next "back on it is not"
-	next "recommended.@"
+	page "うっかりせなかを"
+	next "みせないように"
+	next "きをつけよう。@"

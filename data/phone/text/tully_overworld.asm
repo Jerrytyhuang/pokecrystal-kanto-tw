@@ -1,73 +1,63 @@
 TullyAskNumber1Text:
-	text "Hey, you're trying"
-	line "to be the ultimate"
+	text "やあ きみも"
+	line "さいきょう めざすか？"
+	cont "おれと おなじだな！"
+	cont "なかま だぜ！"
 
-	para "trainer too? Then"
-	line "we're comrades!"
+	para "みずべで どうぐを"
+	line "ひろったら わけて"
+	cont "やるぜ。"
 
-	para "If I find any more"
-	line "items by the"
-
-	para "water, I'll give"
-	line "you some."
-
-	para "Just give me your"
-	line "phone number."
+	para "でんわばんごう"
+	line "おしえて くれよ。"
 	done
 
 TullyAskNumber2Text:
-	text "If I find any more"
-	line "items by the"
+	text "みずべで どうぐを"
+	line "ひろったら わけて"
+	cont "やるぜ。"
 
-	para "water, I'll give"
-	line "you some."
-
-	para "Just give me your"
-	line "phone number."
+	para "でんわばんごう"
+	line "おしえて くれよ。"
 	done
 
 TullyNumberAcceptedText:
-	text "You'll be hearing"
-	line "from me if I find"
-	cont "something good."
+	text "いいもの ひろったら"
+	line "でんわ するよ。"
 	done
 
 TullyNumberDeclinedText:
-	text "Is that so? Then"
-	line "I'll just have to"
-	cont "use them myself."
+	text "そうかい？ じゃあ"
+	line "じぶんで つかうぜ。"
 	done
 
 TullyPhoneFullText:
-	text "Your phone list is"
-	line "all filled up."
+	text "でんわちょうが"
+	line "。"
 
-	para "Come back if you"
-	line "make room for me."
+	para "いっぱい だね。"
+	line "あけて きてくれよ。"
 	done
 
 TullyRematchText:
-	text "I've been doing"
-	line "more than just"
+	text "まえに あったとき"
+	line "から つり ばかり"
+	cont "じゃない んだぜ。"
 
-	para "fishing since we"
-	line "last met."
-
-	para "You're in for a"
-	line "big surprise!"
+	para "おどろく なよ！"
+	line "！"
 	done
 
 TullyGiftText:
-	text "Hey, there you"
-	line "are!"
+	text "おっ きたな！"
 
-	para "Here's a gift, as"
-	line "promised!"
+	para "やくそくどおり"
+	line "これ やるぜ！"
 	done
 
 TullyPackFullText:
-	text "Your PACK's full?"
+	text "リュック いっぱいか？"
 
-	para "Come back later--"
-	line "that'll do it."
+	para "あとで とりにきてな。"
+	line "。"
 	done

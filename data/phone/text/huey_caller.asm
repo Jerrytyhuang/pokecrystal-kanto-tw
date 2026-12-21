@@ -1,43 +1,38 @@
 HueyBattleRematchText:
-	text "Hey, I challenge"
-	line "you to a battle!"
+	text "おい しょうぶを"
+	line "もうしこむぜ！"
 
-	para "It won't be like"
-	line "last time!"
+	para "こんどはまえみたいには"
+	line "いかないからな！"
 
-	para "@"
+	para "オレ @"
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'm waiting"
-
-	para "for you. Hustle"
-	line "over here pronto!"
+	text_start
+	line "でまってるぞ！"
+	cont "すっとんでこいよ！"
 	done
 
 HueyHangUpText:
-	text "See ya!"
+	text "じゃあな！"
 	done
 
 HueyWeHaveToBattleAgainSometimeText:
-	text "We have to battle"
-	line "again sometime."
+	text "またこんどしょうぶ"
+	line "しようぜ。"
 
-	para "You can bet I'm"
-	line "going to keep"
-
-	para "challenging you"
-	line "till I win."
+	para "きみにかつまで"
+	line "なんどでもいどんで"
+	cont "やるからな！"
 	done
 
 HueyReminderText:
-	text "Hey, you'd better"
-	line "not have forgotten"
-	cont "about our battle!"
+	text "おい しょうぶの"
+	line "やくそくわすれてないな"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "！"
 
-	para "Hustle over quick!"
-	line "I'm waiting!"
+	para "はやくこいよ！"
+	line "まってるぜ！"
 	done

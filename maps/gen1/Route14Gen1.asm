@@ -61,179 +61,175 @@ Route14G1Sign:
 	jumptext Route14G1SignText
 
 TrainerRoute14G1ASeenText:
-	text "You need to use"
-	line "TMs to teach good"
-	cont "moves to #MON!"
+	text "わざマシンをつかって"
+	line "いいわざを"
+	cont "おぼえさせるんだ！"
 	done
 
 TrainerRoute14G1ABeatenText:
-	text "Not good"
-	line "enough!"
+	text "まだ"
+	line "あしりないか！"
 	done
 
 TrainerRoute14G1AAfterText:
-	text "You have some HMs"
-	line "right? #MON"
-	cont "can't ever forget"
-	cont "those moves."
+	text "ひでんマシンもってるか"
+	line "そのわざはポケモンが"
+	cont "ずっとわすれられないぞ"
+	cont "。"
 	done
 
 TrainerRoute14G1BSeenText:
-	text "My bird #MON"
-	line "should be ready"
-	cont "for battle."
+	text "おれのとりポケモンは"
+	line "たたかいのじゅんび"
+	cont "ばんたんだぜ。"
 	done
 
 TrainerRoute14G1BBeatenText:
-	text "Not ready"
-	line "yet!"
+	text "まだじゅんび"
+	line "ふあしだった！"
 	done
 
 TrainerRoute14G1BAfterText:
-	text "They need to"
-	line "learn better"
-	cont "moves."
+	text "もっとつよいわざを"
+	line "おぼえさせないとね。"
 	done
 
 TrainerRoute14G1CSeenText:
-	text "TMs are on sale"
-	line "in CELADON!"
-	cont "But, only a few"
-	cont "people have HMs!"
+	text "タマムシでわざマシンが"
+	line "うってるぜ！"
+	cont "でもひでんマシンは"
+	cont "めったにてにはいらねえ"
 	done
 
 TrainerRoute14G1CBeatenText:
-	text "Aww,"
-	line "bummer!"
+	text "あっ "
+	line "ついてねえな！"
 	done
 
 TrainerRoute14G1CAfterText:
-	text "Teach #MON"
-	line "moves of the same"
-	cont "element type for"
-	cont "more power."
+	text "おなじタイプのわざを"
+	line "おぼえさせると"
+	cont "いちからがあがるんだぜ。"
 	done
 
 TrainerRoute14G1DSeenText:
-	text "Have you taught"
-	line "your bird #MON"
-	cont "how to FLY?"
+	text "とりポケモンに"
+	line "そらをとぶを"
+	cont "おぼえさせてるかい？"
 	done
 
 TrainerRoute14G1DBeatenText:
-	text "Shot down"
-	line "in flames!"
+	text "うち"
+	line "おとされた！"
 	done
 
 TrainerRoute14G1DAfterText:
-	text "Bird #MON are"
-	line "my true love!"
+	text "とりポケモンは"
+	line "おれのこいびとさ！"
 	done
 
 TrainerRoute14G1ESeenText:
-	text "Have you heard of"
-	line "the legendary"
-	cont "#MON?"
+	text "でんせつのポケモンの"
+	line "うわさをきいたことが"
+	cont "あるかい？"
 	done
 
 TrainerRoute14G1EBeatenText:
-	text "Why?"
-	line "Why'd I lose?"
+	text "なんで？"
+	line "なんでまけたんだ？"
 	done
 
 TrainerRoute14G1EAfterText:
-	text "The 3 legendary"
-	line "#MON are all"
-	cont "birds of prey."
+	text "でんせつの3ひきは"
+	line "どれもすごい"
+	cont "とりポケモンなんだ。"
 	done
 
 TrainerRoute14G1FSeenText:
-	text "I'm not into it,"
-	line "but okay!"
-	cont "Let's go!"
+	text "きょうみはないけどな "
+	line "まあいいさ！"
+	cont "やってやろうぜ！"
 	done
 
 TrainerRoute14G1FBeatenText:
-	text "I knew"
-	line "it!"
+	text "やっぱり"
+	line "そうか！"
 	done
 
 TrainerRoute14G1FAfterText:
-	text "Winning, losing,"
-	line "it doesn't matter"
-	cont "in the long run!"
+	text "かちもまけも"
+	line "ながいめでみれば"
+	cont "どうでもいいのさ！"
 	done
 
 TrainerRoute14G1GSeenText:
-	text "C'mon, c'mon."
-	line "Let's go, let's"
-	cont "go, let's go!"
+	text "いそげいそげ。"
+	line "いけいけ"
+	cont "どんどん！"
 	done
 
 TrainerRoute14G1GBeatenText:
-	text "Arrg!"
-	line "Lost! Get lost!"
+	text "あっ！"
+	line "まけた！あっちいけ！"
 	done
 
 TrainerRoute14G1GAfterText:
-	text "What, what, what?"
-	line "What do you want?"
+	text "なんだなんだ？"
+	line "なんのようだ？"
 	done
 
 TrainerRoute14G1HSeenText:
-	text "Perfect! I need"
-	line "to burn some"
-	cont "time!"
+	text "いいぜ！"
+	line "ちょうどひまつぶしを"
+	cont "さがしてたんだ！"
 	done
 
 TrainerRoute14G1HBeatenText:
-	text "What?"
-	line "You!?"
+	text "なんだと？"
+	line "おまえか！？"
 	done
 
 TrainerRoute14G1HAfterText:
-	text "Raising #MON"
-	line "is a drag, man."
+	text "ポケモンそだてるのも"
+	line "たいへんだよな きょうだい。"
 	done
 
 TrainerRoute14G1ISeenText:
-	text "We ride out here"
-	line "because there's"
-	cont "more room!"
+	text "ここはみちがひろいから"
+	line "バイクをはしらせるのに"
+	cont "さいこうなんだぜ！"
 	done
 
 TrainerRoute14G1IBeatenText:
-	text "Wipe out!"
+	text "こけたぜ！"
 	done
 
 TrainerRoute14G1IAfterText:
-	text "It's cool you"
-	line "made your #MON"
-	cont "so strong!"
-	para "Might is right!"
-	line "And you know it!"
+	text "ポケモンをこんなに"
+	line "つよくそだてるとは"
+	cont "クールだぜ！"
+	para "ちからこそまさよし！"
+	line "おまえもわかるだろ！"
 	done
 
 TrainerRoute14G1JSeenText:
-	text "#MON fight?"
-	line "Cool! Rumble!"
+	text "ポケモンしょうぶか？"
+	line "クール！やろうぜ！"
 	done
 
 TrainerRoute14G1JBeatenText:
-	text "Blown"
-	line "away!"
+	text "ふきひ"
+	line "ばされた！"
 	done
 
 TrainerRoute14G1JAfterText:
-	text "You know who'd"
-	line "win, you and me"
-	cont "one on one!"
+	text "1たい1なら"
+	line "どっちがかつかわかる"
 	done
 
 Route14G1SignText:
-	text "ROUTE 14"
-	line "West to FUCHSIA"
-	cont "CITY"
+	text "14ばんどうろ"
+	line "にしはセキチクシティ"
 	done
 Route14Gen1_MapEvents:
 	db 0, 0 ; filler

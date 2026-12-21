@@ -1,10 +1,10 @@
-	db "RIVER CRAB@" ; species name
-	dw 104, 140 ; height, weight
+	db "さわがに@" ; species name
+	dw 4, 65 ; height (dm), weight (hg)
 
-	db   "If it is unable"
-	next "to find food, it"
-	next "will absorb"
+	db   "エサがどうしても"
+	next "みつからないときには"
+	next "すなをたくさん"
 
-	page "nutrients by"
-	next "swallowing a"
-	next "mouthful of sand.@"
+	page "のみこんで"
+	next "そのなかから"
+	next "えいようをとるのだ。@"

@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 403, 1190 ; height, weight
+	db "おたま@" ; species name
+	dw 13, 540 ; height (dm), weight (hg)
 
-	db   "It can use its"
-	next "well-developed"
-	next "arms and legs to"
+	db   "きたえあげられたてあしを"
+	next "つかって みずのうえを"
+	next "しずまずにすこしのあいだ"
 
-	page "run on the surface"
-	next "of the water for a"
-	next "split second.@"
+	page "はしりぬけることが"
+	next "できるほどすぐれた"
+	next "みからだのうちからをもつ。@"

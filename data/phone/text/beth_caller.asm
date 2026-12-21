@@ -1,98 +1,85 @@
 BethExhilaratingRideText:
-	text "Do you remember my"
-	line "sweet @"
+	text "あたしのかわいい"
+	line "@"
 	text_ram wStringBuffer4
-	text "?"
+	text "おぼえてる？"
 
 	para "@"
 	text_ram wStringBuffer4
-	text " runs"
-	line "very fast."
+	text "はしるのが"
+	line "とってもはやいの。"
 
-	para "It's exhilarating"
-	line "to ride on its"
-
-	para "back when it"
-	line "really gets going."
+	para "せなかにのって"
+	line "ぜんそくりょくで"
+	cont "はしるとさいこうよ！"
 	done
 
 BethDefeatedMonText:
-	text "Oh, have you ever"
-	line "seen a @"
+	text "そういえばみたこと"
+	line "@"
 	text_ram wStringBuffer4
-	text_start
-	cont "before?"
+	text "ある？"
 
-	para "I just battled"
-	line "one…"
+	para "さっき1ぴきと"
+	line "しょうぶしたんだけど…"
 
-	para "It was much faster"
-	line "than I expected."
+	para "おもったよりはやくって"
+	line "びっくりしちゃったわ。"
+	cont "ほんとにおどろいたの。"
 
-	para "I was a little"
-	line "shocked."
-
-	para "I still won, of"
-	line "course."
+	para "もちろんかったのは"
+	line "あたしだけどね。"
 	done
 
 BethLostAMonText:
-	text "Oh, I just saw a"
-	line "wild @"
+	text "あ さっきやせいの"
+	line "みたの！@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "I was trying to"
-	line "catch it when I"
+	para "つかまえようとしたら"
+	line "ボールがぜんぶ"
+	cont "なくなってたのよ。"
 
-	para "noticed that I was"
-	line "all out of #"
-	cont "BALLS."
+	para "どうぐのチェックは"
+	line "いつもしておかないと"
+	cont "こまっちゃうわね。"
 
-	para "If you don't check"
-	line "your items, you"
-
-	para "may run out at the"
-	line "worst time."
-
-	para "I hope you learn"
-	line "from my mistake."
+	para "あたしのしっぱいを"
+	line "いかしてね。"
 	done
 
 BethBattleRematchText:
-	text "Do you want to"
-	line "battle? I'm going"
-	cont "to win this time!"
+	text "しょうぶしない？"
+	line "こんどはかつわよ！"
 
-	para "I'll be waiting"
-	line "for you around"
-
-	para "@"
+	para "あたし @"
 	text_ram wStringBuffer5
-	text "."
-	line "Look for me, OK?"
+	text_start
+	line "あたりでまってるから"
+	cont "きてよね！"
 	done
 
 BethHangUpText:
-	text "OK, bye-bye!"
+	text "じゃあ またね！"
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "Let's battle again"
-	line "sometime!"
+	text "またこんどしょうぶよ！"
+	line "！"
 	done
 
 BethReminderText:
-	text "Um… <PLAY_G>?"
-	line "What's wrong?"
+	text "あの…<PLAY_G>？"
+	line "どうしたの？"
 
-	para "Did you forget our"
-	line "deal?"
+	para "やくそくわすれちゃった"
+	line "のかしら？"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "That's where I'm"
-	line "waiting."
+	para "そこでまってるわよ！"
+	line "。"
 	done

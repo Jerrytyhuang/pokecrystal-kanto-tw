@@ -21,27 +21,22 @@ BlackthornMartBlackBeltScript:
 	jumptextfaceplayer BlackthornMartBlackBeltText
 
 BlackthornMartCooltrainerMText:
-	text "You can't buy MAX"
-	line "REVIVE, but it"
+	text "げんきのかたまりは"
+	line "ショップにはないけど"
+	cont "ひんしのポケモンを"
+	cont "ぜんかいふくするぞ。"
 
-	para "fully restores a"
-	line "fainted #MON."
-
-	para "Beware--it won't"
-	line "restore PP, the"
-
-	para "POWER POINTS"
-	line "needed for moves."
+	para "ただしワザの"
+	line "ピーピーはかいふく"
+	cont "できないからな。"
 	done
 
 BlackthornMartBlackBeltText:
-	text "MAX REPEL keeps"
-	line "weak #MON away"
-	cont "from you."
+	text "ゴールドスプレーは"
+	line "よわいポケモンが"
 
-	para "It's the longest"
-	line "lasting of the"
-	cont "REPEL sprays."
+	para "よってくるのをふせぐ"
+	line "いちばんながくきくぞ"
 	done
 
 BlackthornMart_MapEvents:

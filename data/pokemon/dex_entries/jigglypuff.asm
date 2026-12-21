@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 108, 120 ; height, weight
+	db "ふうせん@" ; species name
+	dw 5, 55 ; height (dm), weight (hg)
 
-	db   "It rolls its cute"
-	next "eyes as it sings a"
-	next "soothing lullaby."
+	db   "つぶらなひとみを"
+	next "くるくるまわしながら"
+	next "こもりうたをうたう。"
 
-	page "Its gentle song"
-	next "puts anyone who"
-	next "hears it to sleep.@"
+	page "やさしいうたごえを"
+	next "きいたものはみんな"
+	next "ねむってしまう。@"

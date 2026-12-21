@@ -1,10 +1,10 @@
-	db "STARSHAPE@" ; species name
-	dw 100, 70 ; height, weight
+	db "ほしがた@" ; species name
+	dw 3, 30 ; height (dm), weight (hg)
 
-	db   "If the impact site"
-	next "of a meteorite is"
-	next "found, this"
+	db   "いんせきがおちた"
+	next "ばしょがみつかれば"
+	next "そのちかくには"
 
-	page "#MON is certain"
-	next "to be within the"
-	next "immediate area.@"
+	page "かならずピィが"
+	next "くらしているという"
+	next "うわさがある。@"

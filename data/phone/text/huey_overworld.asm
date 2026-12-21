@@ -1,80 +1,69 @@
 HueyAskNumber1Text:
-	text "Cool! That's the"
-	line "first time I've"
-	cont "lost in a while!"
+	text "すげえ！ まけるのは"
+	line "ひさしぶり だぜ！"
 
-	para "Hey, give me your"
-	line "phone number."
+	para "なあ でんわばんごう"
+	line "おしえて くれよ。"
 
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	para "たのしい しょうぶだ "
+	line "つよく なったら"
+	cont "でんわ するぜ！"
 	done
 
 HueyAskNumber2Text:
-	text "Hey, give me your"
-	line "phone number."
+	text "なあ でんわばんごう"
+	line "おしえて くれよ。"
 
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	para "たのしい しょうぶだ "
+	line "つよく なったら"
+	cont "でんわ するぜ！"
 	done
 
 HueyNumberAcceptedText:
-	text "Hey, let's battle"
-	line "again!"
+	text "またしょうぶしような。"
+	line "！"
 	done
 
 HueyNumberDeclinedText:
-	text "Looks like you're"
-	line "a wimp…"
+	text "ビビって いるのか"
+	line "なあ…"
 	done
 
 HueyPhoneFullText:
-	text "Hey! Your phone's"
-	line "already full!"
+	text "おい！ でんわちょうが"
+	line "いっぱい だぞ！"
 	done
 
 HueyRematchText:
-	text "Hey! I'm tired of"
-	line "waiting for you!"
+	text "おい！ まってるあいだに"
+	line "ねむく なったぜ！"
 	done
 
 HueyPackFullText:
-	text "Oh… Your PACK's"
-	line "full. I'll give it"
-	cont "to you later."
+	text "おっと… リュックが"
+	line "いっぱいだ。あとでな！"
+	cont "。"
 	done
 
 HueyRematchGiftText:
-	text "Man! You're as"
-	line "tough as ever!"
+	text "うわ！ やっぱり"
+	line "つよい なあ！"
 
-	para "I've battled you"
-	line "over and over, but"
+	para "<PLAYER>とは なんども"
+	line "たたかった けど"
+	cont "1かいも かてねえや。"
+	cont "。"
 
-	para "<PLAYER>, I haven't"
-	line "won once."
+	para "どうぐを たくさん"
+	line "かって みたけど"
+	cont "だめ だったな…"
 
-	para "I bought tons of"
-	line "items to toughen"
+	para "どうぐに たよっても"
+	line "だめ なんだな。"
 
-	para "up my #MON, but"
-	line "to no avail…"
+	para "そうに ちがいねえ…"
 
-	para "Items alone aren't"
-	line "the answer."
-
-	para "That must be what"
-	line "it is…"
-
-	para "Here, take this,"
-	line "<PLAYER>."
-
-	para "I won't be needing"
-	line "it anymore…"
+	para "やるよ <PLAYER>。"
+	line "おれには もう"
+	cont "いらない からな…"
 	done

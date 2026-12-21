@@ -1,10 +1,10 @@
-	db "LEGENDARY@" ; species name
-	dw 603, 3420 ; height, weight
+	db "でんせつ@" ; species name
+	dw 19, 1550 ; height (dm), weight (hg)
 
-	db   "An ancient picture"
-	next "scroll shows that"
-	next "people were"
+	db   "ふるいえまきには"
+	next "おおそうげんを"
+	next "かけまわるすがたに"
 
-	page "attracted to its"
-	next "movement as it ran"
-	next "through prairies.@"
+	page "ひとびとがみとれたと"
+	next "しるされており"
+	next "むかしからあいされた。@"

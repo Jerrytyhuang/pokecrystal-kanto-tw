@@ -93,23 +93,23 @@ PlayersHousePCScript:
 	end
 
 PlayersRadioText1:
-	text "PROF.OAK'S #MON"
-	line "TALK! Please tune"
-	cont "in next time!"
+	text "オーキドはかせの"
+	line "ポケモンこうざ！"
+	cont "じかいもおたのしみに！"
 	done
 
 PlayersRadioText2:
-	text "#MON CHANNEL!"
+	text "ポケモンチャンネル！"
 	done
 
 PlayersRadioText3:
-	text "This is DJ MARY,"
-	line "your co-host!"
+	text "おあいては"
+	line "ディージェイクルミでした！"
 	done
 
 PlayersRadioText4:
-	text "#MON!"
-	line "#MON CHANNEL…"
+	text "ポケモン！"
+	line "ポケモンチャンネル……"
 	done
 
 PlayersHouse2F_MapEvents:

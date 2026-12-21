@@ -1,10 +1,10 @@
-	db "PSI@" ; species name
-	dw 403, 1250 ; height, weight
+	db "ねんりき@" ; species name
+	dw 13, 565 ; height (dm), weight (hg)
 
-	db   "When it closes its"
-	next "eyes, twice as"
-	next "many alpha parti-"
+	db   "めをとじていると"
+	next "からだのひょうめんから"
+	next "でるアルファはが"
 
-	page "cles come out of"
-	next "the surface of its"
-	next "body.@"
+	page "いつものばいの"
+	next "かずになって"
+	next "しまうのだ。@"

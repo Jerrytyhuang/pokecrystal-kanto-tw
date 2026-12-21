@@ -38,53 +38,52 @@ SSAnneCaptainG1Book:
 	jumptext SSAnneCaptainG1BookText
 
 SSAnneCaptainG1TrashText:
-	text "Yuck! Shouldn't"
-	line "have looked!"
+	text "うわ！"
+	line "みなければよかった！"
 	done
 
 SSAnneCaptainG1BookText:
-	text "How to Conquer"
-	line "Seasickness... The"
-	cont "CAPTAIN's reading"
-	cont "this!"
+	text "「ふなよいなおし」……"
+	line "せんちょうがよんでる！"
 	done
 
 SSAnneCaptainG1SickText:
-	text "CAPTAIN: Ooargh..."
-	line "I feel hideous..."
-	cont "Urrp! Seasick..."
-	para "<PLAYER> rubbed the"
-	line "CAPTAIN's back!"
-	para "Rub-rub..."
-	line "Rub-rub..."
+	text "せんちょう「うう……"
+	line "くるしい……"
+	cont "ぐえ……ふなよいだ……"
+	para "<PLAYER>はせんちょうの"
+	line "せなかをさすった！"
+	para "さすり……"
+	line "さすり……"
 	done
 
 SSAnneCaptainG1BetterText:
-	text "CAPTAIN: Whew!"
-	line "Thank you! I feel"
-	cont "much better!"
-	para "You want to see my"
-	line "CUT technique?"
-	para "I could show you"
-	line "if I wasn't ill..."
-	para "I know! You can"
-	line "have this!"
-	para "Teach it to your"
-	line "#MON and you"
-	cont "can see it CUT"
-	cont "anytime!"
+	text "せんちょう「ふう！"
+	line "ありがとう！"
+	cont "だいぶらくになったよ！"
+	para "ぼくのいあいぎりを"
+	line "みてみたいかい？"
+	para "げんきだったら"
+	line " "
+	cont "みせてあげたんだが……"
+	para "そうだ！"
+	line "これをあげよう！"
+	para "ポケモンにおぼえさせば"
+	line "いつでもいあいぎりが"
+	cont "みられるよ！"
 	done
 
 SSAnneCaptainG1NotSickText:
-	text "CAPTAIN: Whew!"
-	para "Now that I'm not"
-	line "sick anymore, I"
-	cont "guess it's time."
+	text "せんちょう「ふう！"
+	para "ふなよいもなおったし"
+	line " "
+	cont "しゅっこうのじかんだ。"
 	done
 
 SSAnneCaptainG1NoRoomText:
-	text "Oh no! You have no"
-	line "room for this!"
+	text "おっと！"
+	line "どうぐがいっぱいで"
+	cont "もてないみたいだぞ！"
 	done
 SSAnneCaptainsRoomGen1_MapEvents:
 	db 0, 0 ; filler

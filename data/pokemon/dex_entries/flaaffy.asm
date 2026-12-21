@@ -1,10 +1,10 @@
-	db "WOOL@" ; species name
-	dw 207, 290 ; height, weight
+	db "わたげ@" ; species name
+	dw 8, 133 ; height (dm), weight (hg)
 
-	db   "Because of its"
-	next "rubbery, electric-"
-	next "ity-resistant"
+	db   "ゴムのようにでんきを"
+	next "とおさないひふなので"
+	next "たいもうのなかに"
 
-	page "skin, it can store"
-	next "lots of electric-"
-	next "ity in its fur.@"
+	page "たくさんの"
+	next "でんきをためても"
+	next "じぶんはへいきだ。@"

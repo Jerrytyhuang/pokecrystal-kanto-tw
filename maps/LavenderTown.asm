@@ -45,62 +45,54 @@ LavenderMartSignText:
 	jumpstd MartSignScript
 
 LavenderTownPokefanMText:
-	text "That's quite some"
-	line "building, eh?"
+	text "りっぱなたてものだろう？"
 
-	para "It's KANTO's RADIO"
-	line "TOWER."
+	para "カントーの"
+	line "ラジオとうなんだよ。"
 	done
 
 LavenderTownTeacherText:
-	text "KANTO has many"
-	line "good radio shows."
+	text "カントーにはすてきな"
+	line "ラジオばんぐみがおおいのよ"
 	done
 
 LavenderTownGrampsText:
-	text "People come from"
-	line "all over to pay"
-
-	para "their respects to"
-	line "the departed souls"
-	cont "of #MON."
+	text "なくなったポケモンの"
+	line "たましいをしのんで"
+	cont "みんなここにくるの。"
 	done
 
 LavenderTownYoungsterText:
-	text "You need a #"
-	line "FLUTE to wake"
-	cont "sleeping #MON."
+	text "ねむったポケモンを"
+	line "おこすには"
 
-	para "Every trainer has"
-	line "to know that!"
+	para "ポケモンのふえだ。"
+	line "トレーナーならじょうしきさ"
 	done
 
 LavenderTownSignText:
-	text "LAVENDER TOWN"
+	text "シオンタウン"
 
-	para "The Noble Purple"
-	line "Town"
+	para "きたかきむらさきのまち"
 	done
 
 KantoRadioStationSignText:
-	text "KANTO RADIO"
-	line "STATION"
+	text "カントーラジオきょく"
 
-	para "Your Favorite"
-	line "Programs On-Air"
-	cont "Around the Clock!"
+	para "おきにはいりのばんぐみを"
+	line "24じかんほうそうちゅう！"
 	done
 
 VolunteerPokemonHouseSignText:
-	text "LAVENDER VOLUNTEER"
-	line "#MON HOUSE"
+	text "シオン ポケモン"
+	line "ボランティアハウス"
 	done
 
 SoulHouseSignText:
-	text "SOUL HOUSE"
+	text "たましいのいえ"
 
-	para "May the Souls of"
-	line "#MON Rest Easy"
+	para "ポケモンのたましいよ"
+	line "やすらかにねむれ"
 	done
 
 LavenderTown_MapEvents:

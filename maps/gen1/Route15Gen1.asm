@@ -64,168 +64,174 @@ Route15G1Sign:
 	jumptext Route15G1SignText
 
 TrainerRoute15G1ASeenText:
-	text "Let me try out the"
-	line "#MON I just got"
-	cont "in a trade!"
+	text "こうかんしたばかりの"
+	line "ポケモンを"
+	cont "ためさせてくれ！"
 	done
 
 TrainerRoute15G1ABeatenText:
-	text "Not good enough!"
+	text "だめ"
+	line "だった！"
 	done
 
 TrainerRoute15G1AAfterText:
-	text "You can't change"
-	line "the nickname of"
-	cont "any #MON you"
-	cont "get in a trade."
-	para "Only the Original"
-	line "Trainer can."
+	text "こうかんでえた"
+	line "ポケモンは"
+	cont "なまえをかえられない。"
+	para "もとのトレーナーしか"
+	line "かえられないんだ。"
 	done
 
 TrainerRoute15G1BSeenText:
-	text "You look gentle,"
-	line "so I think I can"
-	cont "beat you!"
+	text "やさしそうなひとね "
+	line "わたしでも"
+	cont "かてそうだわ！"
 	done
 
 TrainerRoute15G1BBeatenText:
-	text "No, wrong!"
+	text "いいえ "
+	line "まちがえたわ！"
 	done
 
 TrainerRoute15G1BAfterText:
-	text "I'm afraid of"
-	line "BIKERs, they look"
-	cont "so ugly and mean!"
+	text "ぼうそうぞくって"
+	line "こわいのよね "
+	cont "みためもらんぼうだし！"
 	done
 
 TrainerRoute15G1CSeenText:
-	text "When I whistle, I"
-	line "can summon bird"
-	cont "#MON!"
+	text "くちぶえをふけば"
+	line "とりポケモンを"
+	cont "よべるんだぜ！"
 	done
 
 TrainerRoute15G1CBeatenText:
-	text "Ow! That's tragic!"
+	text "うっ！"
+	line "ひげきだ！"
 	done
 
 TrainerRoute15G1CAfterText:
-	text "Maybe I'm not cut"
-	line "out for battles."
+	text "しょうぶにはむいて"
+	line "ないのかもな。"
 	done
 
 TrainerRoute15G1DSeenText:
-	text "Hmm? My birds are"
-	line "shivering! You're"
-	cont "good, aren't you?"
+	text "ん？とりが"
+	line "ふるえているぞ！"
+	cont "つよいのか？"
 	done
 
 TrainerRoute15G1DBeatenText:
-	text "Just as I thought!"
+	text "やっぱり"
+	line "おもったとおりだ！"
 	done
 
 TrainerRoute15G1DAfterText:
-	text "Did you know moves"
-	line "like EARTHQUAKE"
-	cont "don't affect"
-	cont "birds?"
+	text "じしんなどのワザは"
+	line "とりにはきかないって"
+	cont "しってるかい？"
 	done
 
 TrainerRoute15G1ESeenText:
-	text "Oh, you're a"
-	line "little cutie!"
+	text "あら "
+	line "かわいい"
+	cont "おこさんね！"
 	done
 
 TrainerRoute15G1EBeatenText:
-	text "You looked so cute"
-	line "too!"
+	text "あなたも"
+	line "かわいらしいわ！"
 	done
 
 TrainerRoute15G1EAfterText:
-	text "I forgive you! I"
-	line "can take it!"
+	text "ゆるしてあげるわ！"
+	line "たえられるもの！"
 	done
 
 TrainerRoute15G1FSeenText:
-	text "I raise #MON"
-	line "because I live"
-	cont "alone!"
+	text "ひとりぐらしだから"
+	line "ポケモンを"
+	cont "かっているの！"
 	done
 
 TrainerRoute15G1FBeatenText:
-	text "I didn't ask for"
-	line "this!"
+	text "こんなこと"
+	line "たのんでないわ！"
 	done
 
 TrainerRoute15G1FAfterText:
-	text "I just like going"
-	line "home to be with my"
-	cont "#MON!"
+	text "かえってポケモンと"
+	line "いっしょにいるのが"
+	cont "いちばんすきなの！"
 	done
 
 TrainerRoute15G1GSeenText:
-	text "Hey kid! C'mon! I"
-	line "just got these!"
+	text "おいガキ！こいよ！"
+	line "こいつらを"
+	cont "てにいれたばかりさ！"
 	done
 
 TrainerRoute15G1GBeatenText:
-	text "Why not?"
+	text "なんで"
+	line "だめなんだ？"
 	done
 
 TrainerRoute15G1GAfterText:
-	text "You only live"
-	line "once, so I live as"
-	cont "an outlaw! TEAM"
-	cont "ROCKET RULES!"
+	text "じんせいいちどきり "
+	line "わるものとして"
+	cont "いきるんだ！"
+	cont "ロケットだんばんざい！"
 	done
 
 TrainerRoute15G1HSeenText:
-	text "Fork over all your"
-	line "cash when you lose"
-	cont "to me, kid!"
+	text "ガキ まけたら"
+	line "もってるカネを"
+	cont "ぜんぶだせ！"
 	done
 
 TrainerRoute15G1HBeatenText:
-	text "That can't be"
-	line "true!"
+	text "そんな"
+	line "ばかな！"
 	done
 
 TrainerRoute15G1HAfterText:
-	text "I was just joking"
-	line "about the money!"
+	text "おかねのはなしは"
+	line "じょうだんだよ！"
 	done
 
 TrainerRoute15G1ISeenText:
-	text "What's cool?"
-	line "Trading #MON!"
+	text "かっこいいものって？"
+	line "ポケモンこうかんだ！"
 	done
 
 TrainerRoute15G1IBeatenText:
-	text "I said trade!"
+	text "こうかんって"
+	line "いっただろ！"
 	done
 
 TrainerRoute15G1IAfterText:
-	text "I trade #MON"
-	line "with my friends!"
+	text "いつもともだちと"
+	line "こうかんしてるんだ！"
 	done
 
 TrainerRoute15G1JSeenText:
-	text "Want to play with"
-	line "my #MON?"
+	text "ぼくのポケモンと"
+	line "あそんでみないか？"
 	done
 
 TrainerRoute15G1JBeatenText:
-	text "I was too"
-	line "impatient!"
+	text "あせり"
+	line "すぎた！"
 	done
 
 TrainerRoute15G1JAfterText:
-	text "I'll go train with"
-	line "weaker people."
+	text "もっとよわいひとと"
+	line "しゅぎょうしよう。"
 	done
 
 Route15G1SignText:
-	text "ROUTE 15"
-	line "West to FUCHSIA"
+	text "１５ばんどうろ"
+	line "にし セキチクシティ"
 	done
 Route15Gen1_MapEvents:
 	db 0, 0 ; filler

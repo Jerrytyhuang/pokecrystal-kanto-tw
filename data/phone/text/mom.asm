@@ -1,165 +1,161 @@
 MomPhoneGreetingText:
-	text "Hello?"
+	text "もしもし？"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Working hard?"
+	para "あら <PLAYER>！"
+	line "たびはじゅんちょう？"
 	done
 
 MomPhoneLandmarkText:
-	text "Oh, so you're in"
+	text "あら いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "にいるのね……"
 
-	para "Isn't that where"
+	para "そこって"
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "is? Did you go"
-	line "take a look?"
+	para "があるところよね？"
+	line "みにいってきた？"
 	done
 
 MomPhoneGenericAreaText:
-	text "Really, you're in"
+	text "ほんとうに"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "？"
 
-	para "I've never gone"
-	line "there. That's kind"
-	cont "of neat, <PLAYER>."
+	para "おかあさんいったこと"
+	line "ないわ。たのしそうね！"
+	cont " <PLAYER>。"
 	done
 
 MomPhoneNewBarkText:
-	text "What? You're in"
+	text "えっ いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "？"
 
-	para "Come see your MOM"
-	line "sometime!"
+	para "ひまなときはかおを"
+	line "みせにかえってきてね！"
 	done
 
 MomPhoneCherrygroveText:
-	text "You're visiting"
+	text "いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "なの？"
 
-	para "How about coming"
-	line "home for a bit?"
+	para "よっていったら"
+	line "どうかしら？"
 	done
 
 MomOtherAreaText:
-	text "Wow, you're in"
+	text "わあ いま"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "なの？"
 
-	para "Good luck on your"
-	line "#MON quest!"
+	para "ポケモンしょうぶ"
+	line "がんばってね！"
 	done
 
 MomDeterminedText:
-	text "That sounds really"
-	line "tough."
+	text "たいへんそうね。"
 
-	para "But, <PLAYER>, I"
-	line "know you're really"
+	para "でも <PLAYER>は"
+	line "しっかりしてるから"
 
-	para "determined. You'll"
-	line "be OK, right?"
+	para "きっとだいじょうぶ"
+	line "よね？"
 	done
 
 MomCheckBalanceText:
-	text "By the way, you've"
-	line "saved up ¥@"
+	text "そういえばいま"
+	line "円@"
 	text_ram wStringBuffer3
-	text "."
+	text "たまってるわよ。"
 
-	para "Do you want to"
-	line "keep on saving?"
+	para "これからもためとく？"
+	line "？"
 	done
 
 MomImportantToSaveText:
-	text "It's important to"
-	line "save your money."
+	text "ちゃんとちょきん"
+	line "しておくのはたいせつよ"
 	done
 
 MomYoureNotSavingText:
-	text "Oh, <PLAYER>,"
-	line "you're not saving"
+	text "あら <PLAYER> "
+	line "いまちょきんしてないの"
 
-	para "any money. Would"
-	line "you like to save?"
+	para "。ちょきんはじめる？"
 	done
 
 MomYouveSavedText:
-	text "By the way, you've"
-	line "saved up ¥@"
+	text "そういえばすでに"
+	line "円@"
 	text_ram wStringBuffer3
-	text "."
+	text "たまってるわよ。"
 
-	para "Want to start"
-	line "saving again?"
+	para "またちょきんはじめる？"
+	line "？"
 	done
 
 MomOKIllSaveText:
-	text "OK. I'll save your"
-	line "money."
+	text "はい ちょきん"
+	line "しておくわね。"
 	done
 
 MomPhoneWontSaveMoneyText:
-	text "OK. I won't save"
-	line "your money."
+	text "はい じゃあとめて"
+	line "おくわね。"
 	done
 
 MomPhoneHangUpText:
-	text "<PLAYER>, keep it"
-	line "up! I'm rooting"
-	cont "for you, baby!"
+	text "<PLAYER> がんばって"
+	line "おかあさんはいつでも"
+	cont "おうえんしてるわよ！"
 	done
 
 MomPhoneNoPokemonText:
-	text "Hello?"
+	text "もしもし？"
 
-	para "Oh, hi, <PLAYER>!"
-	line "Wasn't PROF.ELM"
-	cont "waiting for you?"
+	para "あら <PLAYER>！"
+	line "ウツギはかせが"
+	cont "まってるんじゃないの？"
 	done
 
 MomPhoneNoPokedexText:
-	text "Hello?"
+	text "もしもし？"
 
-	para "Oh, hi, <PLAYER>!"
-	line "You're on a big"
+	para "あら <PLAYER>！"
+	line "ウツギはかせのようじ"
 
-	para "mission for PROF."
-	line "ELM? Be good!"
+	para "だいじなこと？"
+	line "ちゃんとやってね！"
 	done
 
 MomPhoneNoGymQuestText:
-	text "Hello?"
+	text "もしもし？"
 
-	para "Hi, <PLAYER>! If"
-	line "you're done with"
-
-	para "your errand come"
-	line "on home, dear."
+	para "やあ <PLAYER>！"
+	line "おわったらかえって"
+	cont "きてね。"
 	done
 
 MomPhoneLectureText:
-	text "Hello?"
+	text "もしもし？"
 
-	para "…… <PLAYER>?"
-	line "I heard from PROF."
+	para "……<PLAYER>なの？"
+	line "ウツギはかせから"
 
-	para "ELM that you went"
-	line "on a long trip."
+	para "ながいたびにでるって"
+	line "きいたわよ。"
 
-	para "I wish you would"
-	line "have told me…"
+	para "いくまえにひとこと"
+	line "いってほしかったわ…"
 
-	para "What about money?"
-	line "Should I save it?"
+	para "おかねはどうする？"
+	line "ちょきんしておこうか？"
 	done

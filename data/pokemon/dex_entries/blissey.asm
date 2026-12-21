@@ -1,10 +1,10 @@
-	db "HAPPINESS@" ; species name
-	dw 411, 1030 ; height, weight
+	db "しあわせ@" ; species name
+	dw 15, 468 ; height (dm), weight (hg)
 
-	db   "Biting into one"
-	next "of the delicious"
-	next "eggs that BLISSEY"
+	db   "ハピナスがうんだ"
+	next "おいしいたまごを"
+	next "ひとくちたべると"
 
-	page "provides will make"
-	next "everyone around"
-	next "smile with joy.@"
+	page "まわりのみんなが"
+	next "えがおになって"
+	next "しあわせになれる。@"

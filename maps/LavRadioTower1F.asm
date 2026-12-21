@@ -48,7 +48,7 @@ LavRadioTower1FGentlemanScript:
 	end
 
 .expncardname
-	db "EXPN CARD@"
+	db "かくちょうカード@"
 
 LavRadioTower1FSuperNerd2Script:
 	faceplayer
@@ -76,147 +76,101 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 	jumptext LavRadioTower1FReferenceLibraryText
 
 LavRadioTower1FReceptionistText:
-	text "Welcome!"
-	line "Feel free to look"
-
-	para "around anywhere on"
-	line "this floor."
+	text "ようこそ！"
+	line "このきざはしはじゆうにけんがくを"
 	done
 
 LavRadioTower1FOfficerText:
-	text "Sorry, but you can"
-	line "only tour the"
-	cont "ground floor."
+	text "すみません いまは"
+	line "1かいのみこうかいちゅうです。"
 
-	para "Ever since JOHTO's"
-	line "RADIO TOWER was"
-
-	para "taken over by a"
-	line "criminal gang, we"
-
-	para "have had to step"
-	line "up our security."
+	para "ジョウトのラジオとうが"
+	line "あくものにせんりょうされて"
+	cont "けいびをきょうかちゅうです。"
 	done
 
 LavRadioTower1FSuperNerd1Text:
-	text "Many people are"
-	line "hard at work here"
+	text "ここでおおくのひとが"
+	line "はたらいています。"
 
-	para "in the RADIO"
-	line "TOWER."
-
-	para "They must be doing"
-	line "their best to put"
-	cont "on good shows."
+	para "いいばんぐみをつくろうと"
+	line "がんばってますよ。"
 	done
 
 LavRadioTower1FGentlemanText:
-	text "Oh, no, no, no!"
+	text "ああ たいへんなことに！"
 
-	para "We've been off the"
-	line "air ever since the"
+	para "はつでんしょがとまって"
+	line "ほうそうできないんだ。"
 
-	para "POWER PLANT shut"
-	line "down."
-
-	para "All my efforts to"
-	line "start this station"
-
-	para "would be wasted if"
-	line "I can't broadcast."
-
-	para "I'll be ruined!"
+	para "このままじゃわたくしの"
+	line "つとむちからがみずのあわだ！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
-	text "Ah! So you're the"
-	line "<PLAY_G> who solved"
+	text "あ！はつでんしょをなおした"
+	line "はつでんしょをなおした"
+	cont "<PLAY_G>だね！"
 
-	para "the POWER PLANT's"
-	line "problem?"
+	para "おかげでクビにならず"
+	line "にすんだ！だいおんにんだ！"
 
-	para "Thanks to you, I"
-	line "never lost my job."
-
-	para "I tell you, you're"
-	line "a real lifesaver!"
-
-	para "Please take this"
-	line "as my thanks."
+	para "おれいにこれを"
+	line "うけとってくれ。"
 	done
 
 LavRadioTower1FGentlemanText_GotExpnCard:
-	text "With that thing,"
-	line "you can tune into"
+	text "これでカントーの"
+	line "ばんぐみもきけるぞ。"
 
-	para "the radio programs"
-	line "here in KANTO."
-
-	para "Gahahahaha!"
+	para "ガハハハハ！"
 	done
 
 LavRadioTower1FSuperNerd2Text:
-	text "Hey there!"
+	text "やあ！ぼくは"
+	line "おんがくディレクターさ！"
 
-	para "I am the super"
-	line "MUSIC DIRECTOR!"
+	para "おや？ポケギアで"
+	line "ばんぐみがきけないのか？"
 
-	para "Huh? Your #GEAR"
-	line "can't tune into my"
-
-	para "music programs."
-	line "How unfortunate!"
-
-	para "If you get an EXPN"
-	line "CARD upgrade, you"
-
-	para "can tune in. You'd"
-	line "better get one!"
+	para "かくちょうカードがあれば"
+	line "きけるようになるよ！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
-	text "Hey there!"
+	text "やあ！ぼくは"
+	line "おんがくディレクターさ！"
 
-	para "I am the super"
-	line "MUSIC DIRECTOR!"
+	para "ながれるすてきなおんがくは"
+	line "ぼくのたんとうなのさ！"
 
-	para "I'm responsible"
-	line "for the gorgeous"
-
-	para "melodies that go"
-	line "out over the air."
-
-	para "Don't be square."
-	line "Grab your music"
-	cont "off the air!"
+	para "ラジオをつけて"
+	line "たのしんでね！"
 	done
 
 LavRadioTower1FDirectoryText:
-	text "1F RECEPTION"
-	line "2F SALES"
+	text "1かい：うけつけ"
+	line "2かい：えいぎょうぶ"
 
-	para "3F PERSONNEL"
-	line "4F PRODUCTION"
+	para "3かい：そうむぶ"
+	line "4かい：せいさくぶ"
 
-	para "5F DIRECTOR'S"
-	line "   OFFICE"
+	para "5かい：きょくちょうしつ"
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "Perk Up #MON"
-	line "with Mellow Sounds"
+	text "20シーエイチ：ポケモン"
+	line "のふえのやさしいおといろ"
 
-	para "of the # FLUTE"
-	line "on CHANNEL 20"
+	para "ポケモンもげんきに！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
-	text "Wow! A full rack"
-	line "of #MON CDs and"
-	cont "videos."
+	text "たなにたくさんの"
+	line "シーディーとビデオがある。"
 
-	para "This must be the"
-	line "reference library."
+	para "ここはしりょうしつ"
+	line "みたいだ。"
 	done
 
 LavRadioTower1F_MapEvents:

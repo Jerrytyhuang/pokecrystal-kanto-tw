@@ -1,10 +1,10 @@
-	db "FROG@" ; species name
-	dw 307, 750 ; height, weight
+	db "かえる@" ; species name
+	dw 11, 339 ; height (dm), weight (hg)
 
-	db   "When it expands"
-	next "its throat to"
-	next "croak out a tune,"
+	db   "のどをおおきくふくらませて"
+	next "おおきなこえでうたいだすと"
+	next "ちかくにいたニョロモや"
 
-	page "nearby POLIWAG and"
-	next "POLIWHIRL gather"
-	next "immediately.@"
+	page "ニョロゾたちが"
+	next "つぎつぎとまわりに"
+	next "あつまってくる。@"

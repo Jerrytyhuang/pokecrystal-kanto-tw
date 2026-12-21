@@ -55,73 +55,74 @@ PokemonTower5FG1Nugget:
 	itemball NUGGET
 
 PokemonTower5FG1PurifiedText:
-	text "Entered purified,"
-	line "protected zone!"
-	para "<PLAYER>'s #MON"
-	line "are fully healed!"
+	text "きよめられた まもりの"
+	line "くうきに つつまれた！"
+	para "<PLAYER>の ポケモンは"
+	line "すっかりげんきになった！"
 	done
 
 PokemonTower5FG1ChannelerScriptText:
-	text "Come, child! I"
-	line "sealed this space"
-	cont "with white magic!"
-	para "You can rest here!"
+	text "こどもよ こっちへ！"
+	line "しろいまほうで ここを"
+	cont "ふういん したのじゃ！"
+	para "ここで やすんで"
+	line "いきなさい！"
 	done
 
 TrainerPokemonTower5FG1ASeenText:
-	text "Give...me..."
-	line "your...soul..."
+	text "おまえの…たましい…"
+	line "よこせ…"
 	done
 
 TrainerPokemonTower5FG1ABeatenText:
-	text "Gasp!"
+	text "ぐっ！"
 	done
 
 TrainerPokemonTower5FG1AAfterText:
-	text "I was under"
-	line "possession!"
+	text "いま とりつかれて"
+	line "おったようじゃ！"
 	done
 
 TrainerPokemonTower5FG1BSeenText:
-	text "You...shall..."
-	line "join...us..."
+	text "おまえも…わしらの…"
+	line "なかまに…なれ…"
 	done
 
 TrainerPokemonTower5FG1BBeatenText:
-	text "What"
-	line "a nightmare!"
+	text "なんという"
+	line "あくむ じゃ！"
 	done
 
 TrainerPokemonTower5FG1BAfterText:
-	text "I was possessed!"
+	text "とりつかれた！"
 	done
 
 TrainerPokemonTower5FG1CSeenText:
-	text "Zombies!"
+	text "ゾンビ！"
 	done
 
 TrainerPokemonTower5FG1CBeatenText:
-	text "Ha?"
+	text "えっ？"
 	done
 
 TrainerPokemonTower5FG1CAfterText:
-	text "I regained my"
-	line "senses!"
+	text "しょうきに"
+	line "もどった！"
 	done
 
 TrainerPokemonTower5FG1DSeenText:
-	text "Urgah..."
-	line "Urff...."
+	text "うぐ…"
+	line "うふ…"
 	done
 
 TrainerPokemonTower5FG1DBeatenText:
-	text "Whoo!"
+	text "ふう！"
 	done
 
 TrainerPokemonTower5FG1DAfterText:
-	text "I fell to evil"
-	line "spirits despite"
-	cont "my training!"
+	text "ながくしゅぎょうしても"
+	line "あくりょうに"
+	cont "とりつかれた！"
 	done
 PokemonTower5FGen1_MapEvents:
 	db 0, 0 ; filler

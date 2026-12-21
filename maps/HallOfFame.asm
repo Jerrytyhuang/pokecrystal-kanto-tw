@@ -65,49 +65,37 @@ HallOfFame_SlowlyApproachMachine:
 	step_end
 
 HallOfFame_LanceText:
-	text "LANCE: It's been a"
-	line "long time since I"
-	cont "last came here."
+	text "ワタル「ここへくるのは"
+	line "ひさしぶりだな。"
+	cont "そうここは。"
 
-	para "This is where we"
-	line "honor the LEAGUE"
+	para "れきだいチャンピオンを"
+	line "えいえんにのこしつづける"
+	cont "ばしょだ。"
 
-	para "CHAMPIONS for all"
-	line "eternity."
+	para "そのゆうかんなポケモンも"
+	line "いっしょにきろくされる"
+	cont "のだ。"
 
-	para "Their courageous"
-	line "#MON are also"
-	cont "inducted."
+	para "きょう ここに"
+	line "あたらしいチャンピオンが"
+	cont "たんじょうした……"
 
-	para "Here today, we"
-	line "witnessed the rise"
+	para "すべてのポケモンに"
+	line "あいじょうとしんらいを"
+	cont "いだくトレーナー。"
 
-	para "of a new LEAGUE"
-	line "CHAMPION--a"
+	para "どりょくとけついで"
+	line "しょうりをつかみとった"
+	cont "トレーナー。"
 
-	para "trainer who feels"
-	line "compassion for,"
+	para "すぐれたチャンピオンの"
+	line "しかくをもつあたらしい"
+	cont "しんチャンピオンだ！"
 
-	para "and trust toward,"
-	line "all #MON."
-
-	para "A trainer who"
-	line "succeeded through"
-
-	para "perseverance and"
-	line "determination."
-
-	para "The new LEAGUE"
-	line "CHAMPION who has"
-
-	para "all the makings"
-	line "of greatness!"
-
-	para "<PLAY_G>, allow me"
-	line "to register you"
-
-	para "and your partners"
-	line "as CHAMPIONS!"
+	para "<PLAY_G> きみと"
+	line "なかまたちをでんどういり"
+	cont "としてきろくしよう！"
 	done
 
 HallOfFame_MapEvents:

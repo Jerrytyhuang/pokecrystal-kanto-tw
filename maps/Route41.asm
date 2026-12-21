@@ -132,210 +132,197 @@ Route41HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 SwimmermCharlieSeenText:
-	text "The water's warm"
-	line "here. I'm loose"
-	cont "and limber."
+	text "ここは あたたかくて"
+	line "いい きぶん だわ。"
+	cont "。"
 
-	para "Sure, I'll take"
-	line "you on!"
+	para "いいよ あいてに"
+	line "なって あげる！"
 	done
 
 SwimmermCharlieBeatenText:
-	text "Yikes! I've got"
-	line "prune skin!"
+	text "うわ！ ゆびが"
+	line "ふやけ ちゃった！"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "Isn't it relaxing"
-	line "just floating like"
-	cont "this?"
+	text "うみに うかんでると"
+	line "リラックスするでしょ？"
 	done
 
 SwimmermGeorgeSeenText:
-	text "I'm a bit tired."
-	line "If I win, lend me"
-	cont "your #MON."
+	text "つかれ ちゃった。"
+	line "かったら ポケモンに"
+	cont "のせて もらおうかな。"
 	done
 
 SwimmermGeorgeBeatenText:
-	text "Pant, pant…"
+	text "ふう ふう…"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "It's so far to"
-	line "CIANWOOD."
+	text "タンバは まだとおいな"
+	line "。"
 
-	para "But it's no easy"
-	line "return trip to"
-	cont "OLIVINE either."
+	para "アサギへ もどるのも"
+	line "たいへん だ。"
 
-	para "What should I do?"
+	para "どうしよう かな？"
 	done
 
 SwimmermBerkeSeenText:
-	text "See those islands"
-	line "that are blocked"
-	cont "by whirlpools?"
+	text "うずまきに かこまれた"
+	line "しまが みえるか？"
 
-	para "There just has to"
-	line "be a secret!"
+	para "きっと なにか"
+	line "ひみつが あるぞ！"
 	done
 
 SwimmermBerkeBeatenText:
-	text "What's the secret"
-	line "to your strength?"
+	text "つよさの ひみつは"
+	line "いったい なんだ？"
 	done
 
 SwimmermBerkeAfterBattleText:
-	text "It was a dark and"
-	line "stormy night…"
+	text "あらしの よる…"
+	line "のこと だ…"
 
-	para "I saw this giant"
-	line "#MON flying"
-	cont "from the islands."
+	para "おおきな ポケモンが"
+	line "しまから とびだした。"
+	cont "。"
 
-	para "It was scattering"
-	line "feathers from its"
-	cont "silver wings."
+	para "ぎんいろの つばさから"
+	line "はねが おちていたぞ。"
 	done
 
 SwimmermKirkSeenText:
-	text "The waves are wild"
-	line "here."
+	text "ここは なみが たかい。"
 
-	para "They tire you out"
-	line "while you swim."
+	para "およぐと すぐ"
+	line "つかれる ぞ。"
 	done
 
 SwimmermKirkBeatenText:
-	text "I'm beat!"
+	text "つかれ はてた！"
 	done
 
 SwimmermKirkAfterBattleText:
-	text "The currents keep"
-	line "me from reaching"
-	cont "that island."
+	text "ながれが つよくて"
+	line "あの しまには"
+	cont "およげ ないぞ。"
 	done
 
 SwimmermMathewSeenText:
-	text "Are you seeking"
-	line "the secrets of"
-	cont "WHIRL ISLANDS?"
+	text "うずまきじまの"
+	line "ひみつを さがしに？"
+	cont "？"
 	done
 
 SwimmermMathewBeatenText:
-	text "Ooh, you've got"
-	line "great endurance!"
+	text "おお スタミナが"
+	line "すごい な！"
 	done
 
 SwimmermMathewAfterBattleText:
-	text "A secret about"
-	line "WHIRL ISLANDS…"
+	text "うずまきじまの"
+	line "ひみつ だけど…"
 
-	para "It's pitch-black"
-	line "inside!"
+	para "なかは まっくら ぞ！"
 	done
 
 SwimmerfKayleeSeenText:
-	text "I'm on my way to"
-	line "WHIRL ISLANDS."
+	text "うずまきじまへ"
+	line "むかって いるんだ。"
 
-	para "I'm going explor-"
-	line "ing with friends."
+	para "ともだちと たんけん"
+	line "するんだよ。"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "Is that how you do"
-	line "it?"
+	text "そうやって たたかう"
+	line "のか？"
 	done
 
 SwimmerfKayleeAfterBattleText:
-	text "There's supposed"
-	line "to be a big #-"
-	cont "MON deep beneath"
-	cont "WHIRL ISLANDS."
+	text "うずまきじまの おくに"
+	line "おおきな ポケモンが"
+	cont "いる らしいよ。"
 
-	para "I wonder what it"
-	line "could be?"
+	para "どんな ポケモンか"
+	line "きに なるなあ。"
 	done
 
 SwimmerfSusieSeenText:
-	text "You look so ele-"
-	line "gant, riding your"
-	cont "#MON."
+	text "ポケモンに のるすがた"
+	line "とっても エレガント"
+	cont "ね。"
 	done
 
 SwimmerfSusieBeatenText:
-	text "I'm crushed…"
+	text "ぼろまけ だわ。"
+	line "……"
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "Wasn't there a hit"
-	line "song about a boy"
-	cont "riding a LAPRAS?"
+	text "むかし ラプラスに"
+	line "のった おとこのこの"
+	cont "うたが あったよね。"
 	done
 
 SwimmerfDeniseSeenText:
-	text "The weather is so"
-	line "beautiful, I'm in"
-	cont "a daze!"
+	text "いい てんきで"
+	line "ぼーっと するぜ！"
 	done
 
 SwimmerfDeniseBeatenText:
-	text "Ohhh!"
+	text "おおおお！"
 	done
 
 SwimmerfDeniseAfterBattleText:
-	text "A sunburn is the"
-	line "worst for skin."
+	text "ひやけは はだに"
+	line "わるい からな。"
 
-	para "But I don't use a"
-	line "sunblock."
+	para "でも ぬらないぞ。"
+	line "。"
 
-	para "I won't pollute"
-	line "the water."
+	para "うみを よごさないぞ。"
 	done
 
 SwimmerfKaraSeenText:
-	text "If you need to"
-	line "rest, just tread"
-	cont "water."
+	text "つかれたら うみに"
+	line "うかんで やすめ。"
 
-	para "You'll get your"
-	line "wind back, so you"
-
-	para "can keep on going"
-	line "strong."
+	para "いきを ととのえて"
+	line "たいりょくを かいふく"
+	cont "できる ぞ。"
 	done
 
 SwimmerfKaraBeatenText:
-	text "Oh! You have more"
-	line "energy than I do."
+	text "おっ！ たいりょくが"
+	line "おれより あるな。"
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "I heard roars from"
-	line "deep inside the"
-	cont "ISLANDS."
+	text "しまの おくから"
+	line "なきごえが きこえたぞ"
 	done
 
 SwimmerfWendySeenText:
-	text "At night, STARYU"
-	line "gather near the"
-	cont "water's surface."
+	text "よるになるとヒトデマン"
+	line "が かいめんちかくに"
+	cont "あつまる んだ。"
 	done
 
 SwimmerfWendyBeatenText:
-	text "Oh, dear…"
+	text "あらまぁ…"
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "The clusters of"
-	line "STARYU light up"
-	cont "at the same time."
+	text "ヒトデマンの むれが"
+	line "ひかる ようすは "
 
-	para "It's so beautiful,"
-	line "it's scary."
+	para "こわい くらい"
+	line "きれい なのよ。"
 	done
 
 Route41_MapEvents:

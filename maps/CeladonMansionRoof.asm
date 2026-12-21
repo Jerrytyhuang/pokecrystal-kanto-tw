@@ -13,22 +13,19 @@ CeladonMansionRoofGraffiti:
 	jumptext CeladonMansionRoofGraffitiText
 
 CeladonMansionRoofFisherText:
-	text "High places--I do"
-	line "love them so!"
+	text "たかいところが"
+	line "だいすきさ！"
 
-	para "I'd say the only"
-	line "thing that loves"
-
-	para "heights as much as"
-	line "me is smoke!"
+	para "おれよりたかいところ"
+	line "がすきなのは"
+	cont "けむりくらいだぜ！"
 	done
 
 CeladonMansionRoofGraffitiText:
-	text "There's graffiti"
-	line "on the wall…"
+	text "カベにラクガキだ……"
 
-	para "<PLAYER> added a"
-	line "moustache!"
+	para "<PLAYER>は"
+	line "ヒゲをかきくわえた！"
 	done
 
 CeladonMansionRoof_MapEvents:

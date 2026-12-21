@@ -1,59 +1,59 @@
 HueyAnswerPhoneText:
-	text "Yeah, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Huh? What's up,"
-	line "<PLAYER>?"
+	para "ん？<PLAYER>か。"
+	line "なんかようか？"
 	done
 
 HueyAnswerPhoneDayText:
-	text "Yeah, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Huh? What's up"
-	line "<PLAYER>?"
+	para "ん？<PLAYER>か。"
+	line "なんかようか？"
 	done
 
 HueyAnswerPhoneNiteText:
-	text "Yeah, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Huh? What's up"
-	line "<PLAYER>?"
+	para "ん？<PLAYER>か。"
+	line "なんかようか？"
 	done
 
 HueyGreetText:
-	text "Yo, <PLAYER>!"
-	line "You awake?"
+	text "よお <PLAYER>！"
+	line "おきてるか？"
 
-	para "It's me, @"
+	para "オレだ @"
 	text_ram wStringBuffer3
-	text "!"
-	line "How's it going?"
+	text "！"
+	line "ちょうしはどうだ？"
 	done
 
 HueyGreetDayText:
-	text "Yo, <PLAYER>! You"
-	line "free right now?"
+	text "よお <PLAYER>！"
+	line "いまひまか？"
 
-	para "It's me, @"
+	para "オレだ @"
 	text_ram wStringBuffer3
-	text "!"
-	line "How's it going?"
+	text "！"
+	line "ちょうしはどうだ？"
 	done
 
 HueyGreetNiteText:
-	text "Yo, <PLAYER>!"
-	line "Were you asleep?"
+	text "よお <PLAYER>！"
+	line "もうねたか？"
 
-	para "It's me, @"
+	para "オレだ @"
 	text_ram wStringBuffer3
-	text "!"
-	line "How's it going?"
+	text "！"
+	line "ちょうしはどうだ？"
 	done

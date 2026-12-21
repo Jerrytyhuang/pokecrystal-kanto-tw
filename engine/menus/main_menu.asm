@@ -65,14 +65,14 @@ MainMenu:
 
 .Strings:
 ; entries correspond to MAINMENUITEM_* constants
-	db "CONTINUE@"
-	db "NEW GAME@"
-	db "OPTION@"
-	db "MYSTERY GIFT@"
-	db "MOBILE@"
-	db "MOBILE STUDIUM@"
+	db "つづきから　はじめる@"
+	db "さいしょから　はじめる@"
+	db "せってい@"
+	db "ふしぎな　おくりもの@"
+	db "モバイル@"
+	db "モバイルスタジアム@"
 if DEF(_DEBUG)
-	db "DEBUG ROOM@"
+	db "デバッグ@"
 endc
 
 .Jumptable:
@@ -317,7 +317,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .minString: ; unreferenced
-	db "min.@"
+	db "ふん@"
 
 .PrintTimeNotSet:
 	hlcoord 1, 14
@@ -326,7 +326,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .TimeNotSetString:
-	db "TIME NOT SET@"
+	db "じかん　みせってい@"
 
 .MainMenuTimeUnknownText: ; unreferenced
 	text_far _MainMenuTimeUnknownText
@@ -348,15 +348,15 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .Days:
-	db "SUN@"
-	db "MON@"
-	db "TUES@"
-	db "WEDNES@"
-	db "THURS@"
-	db "FRI@"
-	db "SATUR@"
+	db "にち@"
+	db "げつ@"
+	db "か@"
+	db "すい@"
+	db "もく@"
+	db "きん@"
+	db "ど@"
 .Day:
-	db "DAY@"
+	db "ようび@"
 
 ClearTilemapEtc:
 	xor a

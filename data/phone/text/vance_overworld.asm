@@ -1,73 +1,67 @@
 VanceAskNumber1Text:
-	text "You know, you are"
-	line "really strong."
+	text "きみ ほんとうに"
+	line "つよい んだな。"
 
-	para "But I don't want"
-	line "to just slink off…"
+	para "でも このまま"
+	line "おわらせ たくない…"
 
-	para "I know! Could I"
-	line "get your number?"
+	para "そうだ！ ばんごう"
+	line "おしえて くれないか？"
 
-	para "Let's meet up for"
-	line "more battles!"
+	para "こんど また"
+	line "しょうぶ しようぜ！"
 	done
 
 VanceAskNumber2Text:
-	text "I want to battle"
-	line "tough trainers as"
-	cont "often as I can!"
+	text "つよい トレーナーと"
+	line "たくさん たたかいたい"
 
-	para "Could I get your"
-	line "number?"
+	para "でんわばんごう"
+	line "おしえて くれないか？"
 
-	para "Let's meet up for"
-	line "more battles!"
+	para "こんど また"
+	line "しょうぶ しようぜ！"
 	done
 
 VanceNumberAcceptedText:
-	text "Don't forget to"
-	line "come see me when I"
-	cont "challenge you!"
+	text "ちょうせん するときは"
+	line "ちゃんと きてくれよ。"
+	cont "！"
 	done
 
 VanceNumberDeclinedText:
-	text "A bird-user friend"
-	line "isn't a bad thing"
-	cont "to have, I think…"
+	text "とり ポケモン つかい"
+	line "の ともだち あくくない"
+	cont "……"
 
-	para "Won't you"
-	line "reconsider?"
+	para "もういちど かんがえよ"
 	done
 
 VancePhoneFullText:
-	text "Your phone's out"
-	line "of memory. Delete"
-	cont "a number for me!"
+	text "でんわちょうが"
+	line "いっぱいだ。ひとつ"
+	cont "けして くれよ！"
 	done
 
 VanceRematchText:
-	text "Am I happy to see"
-	line "you! I won't lose!"
+	text "よく きたな！"
+	line "こんどは まけないぞ！"
 	done
 
 VancePackFullText:
-	text "Oh, too bad. You"
-	line "don't have room."
-
-	para "I'll give it to"
-	line "you next time!"
+	text "ざんねん リュックが"
+	line "いっぱいだ。また"
+	cont "こんど わたすよ！"
 	done
 
 VanceRematchGiftText:
-	text "You are really,"
-	line "really strong!"
+	text "ほんとうに"
+	line "つよい んだな！"
 
-	para "Thanks for taking"
-	line "me on so often--I"
+	para "なんども あいて"
+	line "してくれて ありがとう"
+	cont "べんきょうに なった。"
 
-	para "learned a whole"
-	line "lot from you."
-
-	para "I know! This will"
-	line "do as my thanks!"
+	para "そうだ！ これは"
+	line "おれい だ！"
 	done

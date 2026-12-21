@@ -16,22 +16,26 @@ FuchsiaPokecenterG1CooltrainerFScript:
 	jumptextfaceplayer FuchsiaPokecenterG1CooltrainerFScriptText
 
 FuchsiaPokecenterG1RockerScriptText:
-	text "You can't win"
-	line "with just one"
-	cont "strong #MON."
-	para "It's tough, but"
-	line "you have to raise"
-	cont "them evenly."
+	text "ポケモンは"
+	line "1ひきだけそだてても"
+	cont "つよいトレーナーには"
+	para "なれないよ。"
+	para "なんひきかのポケモンを"
+	line "どうじにそだてて"
+	para "バランスよく"
+	line "つよくするのは"
+	cont "たいへんだけどね。"
 	done
 
 FuchsiaPokecenterG1CooltrainerFScriptText:
-	text "There's a narrow"
-	line "trail west of"
-	cont "VIRIDIAN CITY."
-	para "It goes to #MON"
-	line "LEAGUE HQ."
-	cont "The HQ governs"
-	cont "all trainers."
+	text "トキワシティのにしに"
+	line "ほそいみちがあるでしょ"
+	cont "？"
+	para "そのみちのおくにあるのが"
+	line "すべてのトレーナーを"
+	cont "たばねるそしき"
+	cont "ーー"
+	cont "ポケモンリーグだよ！"
 	done
 FuchsiaPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

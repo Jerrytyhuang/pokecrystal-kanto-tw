@@ -78,148 +78,143 @@ Route3Era1Sign:
 	jumptext Route3Era1SignText
 
 Route3Era1SuperNerdText:
-	text "Whew... I better"
-	line "take a rest..."
-	cont "Groan..."
-	para "That tunnel from"
-	line "CERULEAN takes a"
-	cont "lot out of you!"
+	text "ふう… ちょっと"
+	line "やすませてくれ…"
+	cont "はぁ…"
+
+	para "ハナダからの"
+	line "トンネルは"
+	cont "ほんとに つかれたよ！"
 	done
 
 Route3Era1SignText:
-	text "ROUTE 3"
-	line "MT.MOON AHEAD"
+	text "3ばんどうろ"
+	line "このさき おつきみやま"
 	done
 
 R3BugCatcher1SeenText:
-	text "Hey! I met you in"
-	line "VIRIDIAN FOREST!"
+	text "やあ！ トキワのもりで"
+	line "あったよな！"
 	done
 
 R3BugCatcher1BeatenText:
-	text "You"
-	line "beat me again!"
+	text "また まけて"
+	line "しまった！"
 	done
 
 R3BugCatcher1AfterText:
-	text "There are other"
-	line "kinds of #MON"
-	cont "than those found"
-	cont "in the forest!"
+	text "もりには いない"
+	line "ポケモンも"
+	cont "たくさん いるんだぜ！"
 	done
 
 R3Youngster1SeenText:
-	text "Hi! I like shorts!"
-	line "They're comfy and"
-	cont "easy to wear!"
+	text "やあ！ たんパンが"
+	line "うごきやすくて すきさ"
 	done
 
 R3Youngster1BeatenText:
-	text "I don't"
-	line "believe it!"
+	text "しんじられない！"
 	done
 
 R3Youngster1AfterText:
-	text "Are you storing"
-	line "your #MON on"
-	cont "PC? Each BOX can"
-	cont "hold 20 #MON!"
+	text "パソコンに ポケモンを"
+	line "あずけてるかい？"
+	cont "1つの ボックスに"
+	cont "20ぴき はいるんだぜ"
 	done
 
 R3Lass1SeenText:
-	text "You looked at me,"
-	line "didn't you?"
+	text "いま あたしを"
+	line "みたでしょ？"
 	done
 
 R3Lass1BeatenText:
-	text "You're"
-	line "mean!"
+	text "ひどいわ！"
 	done
 
 R3Lass1AfterText:
-	text "Quit staring if"
-	line "you don't want to"
-	cont "fight!"
+	text "しょうぶが いやなら"
+	line "じっと みつめちゃ"
+	cont "ダメよ！"
 	done
 
 R3BugCatcher2SeenText:
-	text "Are you a trainer?"
-	line "Let's fight!"
+	text "トレーナーかい？"
+	line "しょうぶ しようぜ！"
 	done
 
 R3BugCatcher2BeatenText:
-	text "If I"
-	line "had new #MON,"
-	cont "I would've won!"
+	text "あたらしい ポケモンが"
+	line "いれば かてたのにな！"
 	done
 
 R3BugCatcher2AfterText:
-	text "If a #MON BOX"
-	line "on the PC gets"
-	cont "full, just switch"
-	cont "to another BOX!"
+	text "パソコンの ボックスが"
+	line "いっぱいに なったら"
+	cont "かえれば いいのさ！"
 	done
 
 R3Lass2SeenText:
-	text "That look you"
-	line "gave me, it's so"
-	cont "intriguing!"
+	text "いまの めせん "
+	line "きに なったわ！"
 	done
 
 R3Lass2BeatenText:
-	text "Be nice!"
+	text "もうすこし"
+	line "やさしくしてよ！"
 	done
 
 R3Lass2AfterText:
-	text "Avoid fights by"
-	line "not letting"
-	cont "people see you!"
+	text "たたかいたくないなら"
+	line "みつからないように"
+	cont "するのね！"
 	done
 
 R3Youngster2SeenText:
-	text "Hey! You're not"
-	line "wearing shorts!"
+	text "あれっ！ きみは"
+	line "たんパンじゃないのか！"
 	done
 
 R3Youngster2BeatenText:
-	text "Lost!"
-	line "Lost! Lost!"
+	text "まけた！"
+	line "まけた！ まけた！"
 	done
 
 R3Youngster2AfterText:
-	text "I always wear"
-	line "shorts, even in"
-	cont "winter!"
+	text "オレは いちねんじゅう"
+	line "ふゆでも たんパン"
+	cont "なんだぜ！"
 	done
 
 R3BugCatcher3SeenText:
-	text "You can fight my"
-	line "new #MON!"
+	text "あたらしい ポケモンと"
+	line "しょうぶ しようぜ！"
 	done
 
 R3BugCatcher3BeatenText:
-	text "Done"
-	line "like dinner!"
+	text "ぼろぼろに"
+	line "やられちまった！"
 	done
 
 R3BugCatcher3AfterText:
-	text "Trained #MON"
-	line "are stronger than"
-	cont "the wild ones!"
+	text "そだてた ポケモンは"
+	line "やせいより"
+	cont "つよく なるんだぜ！"
 	done
 
 R3Lass3SeenText:
-	text "Eek! Did you"
-	line "touch me?"
+	text "きゃっ！ いま"
+	line "あたったでしょ？"
 	done
 
 R3Lass3BeatenText:
-	text "That's it?"
+	text "これだけなの？"
 	done
 
 R3Lass3AfterText:
-	text "ROUTE 4 is at the"
-	line "foot of MT.MOON."
+	text "4ばんどうろは"
+	line "おつきみやまの ふもと"
 	done
 
 Route3Era1_MapEvents:

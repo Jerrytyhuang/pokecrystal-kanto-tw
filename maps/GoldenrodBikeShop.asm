@@ -46,56 +46,46 @@ GoldenrodBikeShopBicycle:
 	jumptext GoldenrodBikeShopBicycleText
 
 GoldenrodBikeShopClerkIntroText:
-	text "…sigh… I moved"
-	line "here, but I can't"
-
-	para "sell my BICYCLES."
-	line "Why is that?"
-
-	para "Could you ride a"
-	line "BICYCLE and adver-"
-	cont "tise for me?"
+	text "……はあ……みせを"
+	line "ひらいたのにじてんしゃ"
+	cont "がぜんぜんうれない。"
+	cont "なんでかなあ？"
+	para "ぼくのかわりにのって"
+	line "せんでんしてくれない？"
 	done
 
 GoldenrodBikeShopClerkAgreedText:
-	text "Really? Great!"
-
-	para "Give me your name"
-	line "and phone number,"
-
-	para "and I'll loan you"
-	line "a BICYCLE."
+	text "ほんとうかい？やった！"
+	para "なまえとばんごうを"
+	line "おしえてくれたら"
+	cont "じてんしゃをかしてやる"
 	done
 
 BorrowedABicycleText:
-	text "<PLAYER> borrowed a"
-	line "BICYCLE."
+	text "<PLAYER>は"
+	line "じてんしゃをかりた！"
 	done
 
 GoldenrodBikeShopClerkFirstRateBikesText:
-	text "My BICYCLES are"
-	line "first-rate! You"
-
-	para "can ride them"
-	line "anywhere."
+	text "ぼくのじてんしゃは"
+	line "さいこうだぞ！どこでも"
+	cont "のっていけるからね。"
 	done
 
 GoldenrodBikeShopClerkRefusedText:
-	text "…sigh… Oh, for"
-	line "the kindness of"
-	cont "people…"
+	text "……はあ……やさしい"
+	line "ひとはいないのか……"
 	done
 
 GoldenrodBikeShopJustReleasedCompactBikeText:
-	text "Just released!"
-
-	para "First-rate compact"
-	line "BICYCLES!"
+	text "しんはつばい！"
+	para "おりたたみじてんしゃ"
+	line "！"
 	done
 
 GoldenrodBikeShopBicycleText:
-	text "It's a shiny new"
-	line "BICYCLE!"
+	text "ピッカピカのあたらしい"
+	line "じてんしゃだ！"
 	done
 
 GoldenrodBikeShop_MapEvents:

@@ -1,10 +1,10 @@
-	db "RAINBOW@" ; species name
-	dw 1206, 4390 ; height, weight
+	db "にじいろ@" ; species name
+	dw 38, 1990 ; height (dm), weight (hg)
 
-	db   "It will reveal"
-	next "itself before a"
-	next "pure-hearted"
+	db   "なないろにかがやく"
+	next "つばさをひからせ"
+	next "ただしいこころの"
 
-	page "trainer by shining"
-	next "its bright rain-"
-	next "bow-colored wings.@"
+	page "トレーナーのまえに"
+	next "すがたをあらわすと"
+	next "いわれている。@"

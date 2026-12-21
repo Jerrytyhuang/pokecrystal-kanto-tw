@@ -1,10 +1,10 @@
-	db "FIRE HORSE@" ; species name
-	dw 507, 2090 ; height, weight
+	db "ひのうま@" ; species name
+	dw 17, 950 ; height (dm), weight (hg)
 
-	db   "It just loves to"
-	next "gallop. The faster"
-	next "it goes, the long-"
+	db   "とにかくぜんちからではしる"
+	next "ことがだいすき。"
+	next "はしるスピードが"
 
-	page "er the swaying"
-	next "flames of its mane"
-	next "will become.@"
+	page "はやくなるほど "
+	next "ほのおのたてがみは"
+	next "ながくもえあがる。@"

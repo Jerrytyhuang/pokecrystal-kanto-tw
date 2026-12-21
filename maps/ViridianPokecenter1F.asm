@@ -41,38 +41,32 @@ ViridianPokecenter1FBugCatcherScript:
 	jumptextfaceplayer ViridianPokecenter1FBugCatcherText
 
 ViridianPokecenter1FCooltrainerMText:
-	text "Where in the world"
-	line "is VIRIDIAN's GYM"
+	text "トキワのジムリーダー"
+	line "いちからだどこへいったんだ"
 
-	para "LEADER? I wanted"
-	line "to challenge him."
+	para "ちょうせんしたかったのにな"
 	done
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
-	text "There are no GYM"
-	line "TRAINERS at the"
-	cont "VIRIDIAN GYM."
+	text "トキワジムにはたの"
+	line "トレーナーがいない。"
 
-	para "The LEADER claims"
-	line "his policy is to"
-
-	para "win without having"
-	line "any underlings."
+	para "ぶかはおかずひとりで"
+	line "かつのがリーダーの"
+	cont "ほうしんだそうだ。"
 	done
 
 ViridianPokecenter1FCooltrainerFText:
-	text "I heard that the"
-	line "GYM in CINNABAR is"
-	cont "gone."
+	text "グレンのジムは"
+	line "なくなっちまったそう"
 
-	para "I wonder what be-"
-	line "came of BLAINE,"
-	cont "the GYM LEADER."
+	para "だ。カツラさんは"
+	line "どうなったんだろうな"
 	done
 
 ViridianPokecenter1FBugCatcherText:
-	text "My dream is to be-"
-	line "come a GYM LEADER."
+	text "おれのゆめはジムリーダー"
+	line "になることだぜ。"
 	done
 
 ViridianPokecenter1F_MapEvents:

@@ -103,159 +103,131 @@ VermilionGymStatue:
 	jumpstd GymStatue2Script
 
 LtSurgeIntroText:
-	text "SURGE: Hey, you"
-	line "little tyke!"
+	text "マチス「ヘイ！"
+	line "ベイビー！"
 
-	para "I have to hand it"
-	line "to you. It may not"
+	para "おれに いどむとは"
+	line "いい どきょうじゃ"
+	cont "ねえか！"
 
-	para "be very smart to"
-	line "challenge me, but"
-	cont "it takes guts!"
+	para "でんき ポケモンなら"
+	line "おれが ナンバー1 だ！"
 
-	para "When it comes to"
-	line "electric #MON,"
-	cont "I'm number one!"
+	para "せんじょうでも"
+	line "まけたこと ねえぜ！"
 
-	para "I've never lost on"
-	line "the battlefield."
-
-	para "I'll zap you just"
-	line "like I did my"
-	cont "enemies in war!"
+	para "てきと おなじに"
+	line "シビれさせて やる！"
 	done
 
 LtSurgeWinLossText:
-	text "SURGE: Arrrgh!"
-	line "You are strong!"
+	text "マチス「うおーー！"
+	line "つよいじゃ ねえか！"
 
-	para "OK, kid. You get"
-	line "THUNDERBADGE!"
+	para "よし！ オレンジバッジ"
+	line "おまえの ものだ！"
 	done
 
 ReceivedThunderBadgeText:
-	text "<PLAYER> received"
-	line "THUNDERBADGE."
+	text "<PLAYER>は"
+	line "オレンジバッジジーイーティー！"
 	done
 
 LtSurgeThunderBadgeText:
-	text "SURGE: THUNDER-"
-	line "BADGE increases"
-	cont "#MON's speed. "
+	text "マチス「オレンジバッジ"
+	line "は ポケモンの"
+	cont "すばやさが あがるぞ。"
 
-	para "Consider it proof"
-	line "that you defeated"
-
-	para "me. You wear it"
-	line "proudly, hear?"
+	para "おれに かったあかしだ"
+	line "ほこりを もって"
+	cont "もってろよ！"
 	done
 
 LtSurgeFightDoneText:
-	text "SURGE: Hey, kid!"
-	line "Still slugging and"
-	cont "chugging away?"
+	text "マチス「ヘイ ぼうず！"
+	line "がんばってる か？"
 
-	para "My #MON and I"
-	line "are still at it!"
+	para "おれたちも まだまだ"
+	line "たたかい つづけるぜ！"
 	done
 
 GentlemanGregorySeenText:
-	text "You're here to"
-	line "defeat LT.SURGE?"
+	text "マチスに かちたい"
+	line "のか？"
 
-	para "Not if I can help"
-	line "it!"
+	para "そうは させねえぜ！"
 	done
 
 GentlemanGregoryBeatenText:
-	text "Sorry I failed"
-	line "you, LT.SURGE,"
-	cont "sir!"
+	text "たいちょう "
+	line "すみません！"
 	done
 
 GentlemanGregoryAfterBattleText:
-	text "When I was still"
-	line "in the army, LT."
-
-	para "SURGE saved my"
-	line "life."
+	text "ぐんたいに いたころ"
+	line "マチスに たすけられた"
 	done
 
 GuitaristVincentSeenText:
-	text "LT.SURGE recog-"
-	line "nized my potential"
+	text "マチスは おれの"
+	line "でんき ポケモンの"
+	cont "ちからを みとめたんだ"
 
-	para "with electric"
-	line "#MON."
-
-	para "Think you can beat"
-	line "me?"
+	para "おれに かてると"
+	line "おもってる のか？"
 	done
 
 GuitaristVincentBeatenText:
-	text "Ooh, how shocking!"
+	text "うおお しびれる"
+	line "しょうぶ だったぜ！"
 	done
 
 GuitaristVincentAfterBattleText:
-	text "If the GYM's traps"
-	line "were working, you"
-
-	para "would have been"
-	line "toast…"
+	text "ジムの しかけが"
+	line "うごいてたら もう"
+	cont "まるやき だったぜ…"
 	done
 
 JugglerHortonSeenText:
-	text "I'm going to take"
-	line "you down! Prepare"
-	cont "to be shocked!"
+	text "たおして やる！"
+	line "しびれさせて やるぜ！"
 	done
 
 JugglerHortonBeatenText:
-	text "Gwaaah!"
-	line "I was overpowered…"
+	text "うわぁぁ！"
+	line "ぼろまけ だ…"
 	done
 
 JugglerHortonAfterBattleText:
-	text "Don't get too com-"
-	line "fortable about"
-
-	para "beating me…"
-	line "LT.SURGE is tough."
+	text "ゆだん するなよ…"
+	line "マチスは つよいぜ。"
 	done
 
 VermilionGymGuideText:
-	text "Yo! CHAMP in"
-	line "making!"
+	text "みらいのチャンピオン！"
 
-	para "You lucked out"
-	line "this time."
+	para "こんかいはラッキーだな"
 
-	para "LT.SURGE is very"
-	line "cautious. He has"
+	para "マチスはようじんぶかく"
+	line "わなを しかけてる。"
 
-	para "traps set all over"
-	line "the GYM."
+	para "でも へへっ いまは"
+	line "うごいて ないぞ。"
 
-	para "But--he-heh--the"
-	line "traps aren't"
-	cont "active right now."
-
-	para "You'll have no"
-	line "problem getting to"
-	cont "LT.SURGE."
+	para "そのまま マチスに"
+	line "いどめる ぞ！"
 	done
 
 VermilionGymGuideWinText:
-	text "Whew! That was an"
-	line "electrifying bout!"
+	text "ふう！ あつい"
+	line "しょうぶ だったな！"
 
-	para "It sure made me"
-	line "nervous."
+	para "ドキドキ したぜ。"
 	done
 
 VermilionGymTrashCanText:
-	text "Nope! Nothing here"
-	line "but trash."
+	text "ちがう！ ただの"
+	line "ゴミ だけだ。"
 	done
 
 VermilionGym_MapEvents:

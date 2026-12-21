@@ -1,10 +1,10 @@
-	db "HYPNOSIS@" ; species name
-	dw 303, 710 ; height, weight
+	db "さいみん@" ; species name
+	dw 10, 324 ; height (dm), weight (hg)
 
-	db   "When it twitches"
-	next "its nose, it can"
-	next "tell where someone"
+	db   "はなをピクピクさせ"
+	next "だれがどこでねているか"
+	next "すぐにわかってしまう。"
 
-	page "is sleeping and"
-	next "what that person"
-	next "is dreaming about.@"
+	page "どんなゆめを"
+	next "みているのかも"
+	next "すべてわかるのだ。@"

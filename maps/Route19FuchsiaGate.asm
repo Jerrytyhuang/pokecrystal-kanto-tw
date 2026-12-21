@@ -23,24 +23,22 @@ Route19FuchsiaGateOfficerScript:
 	end
 
 Route19FuchsiaGateOfficerText:
-	text "CINNABAR's volcano"
-	line "erupted."
+	text "グレンしまのひやまが"
+	line "ふんかしたんだ。"
 
-	para "It hurled boulders"
-	line "that cut off ROUTE"
-	cont "19 indefinitely."
+	para "ふんしゅつしたいわで19ばん"
+	line "すいどうがつうこうとめに"
+	cont "なっているよ。"
 
-	para "I wonder if the"
-	line "people of CINNABAR"
-	cont "are safe…"
+	para "グレンのひとたちは"
+	line "ぶじかなあ……"
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "No CINNABAR citi-"
-	line "zens were injured"
+	text "いまかいのふんかでけがにんは"
+	line "いなかったそうだよ。"
 
-	para "by the eruption."
-	line "That's great!"
+	para "ほんとうによかったな！"
 	done
 
 Route19FuchsiaGate_MapEvents:

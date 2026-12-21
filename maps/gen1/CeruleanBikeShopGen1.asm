@@ -61,71 +61,65 @@ CeruleanBikeShopG1Bicycle:
 
 
 CeruleanBikeShopG1WomanScriptText:
-	text "A plain city BIKE"
-	line "is good enough"
-	cont "for me!"
-	para "You can't put a"
-	line "shopping basket"
-	cont "on an MTB!"
+	text "ふつうの じてんしゃで"
+	line "じゅうぶんだわ！"
+	para "マウンテンバイクには"
+	line "カゴが つかないのよ！"
 	done
 
 CeruleanBikeShopG1YoungsterScriptText:
-	text "These BIKEs are"
-	line "cool, but they're"
-	cont "way expensive!"
+	text "かっこいいけど"
+	line "たかすぎるよな！"
 	done
 
 CeruleanBikeShopG1BicycleText:
-	text "Wow. Your BIKE is"
-	line "really cool!"
+	text "ピカピカの あたらしい"
+	line "じてんしゃだ！"
 	done
 
 CeruleanBikeShopG1WelcomeText:
-	text "Hi! Welcome to"
-	line "our BIKE SHOP."
-	para "Have we got just"
-	line "the BIKE for you!"
+	text "いらっしゃい！"
+	line "ミラクルサイクルへ。"
+	para "きみに ぴったりの"
+	line "じてんしゃが あるよ！"
 	done
 
 CeruleanBikeShopG1DoYouLikeItText:
-	text "It's a cool BIKE!"
-	line "Do you want it?"
-	cont "Price: ¥1000000"
+	text "いいじてんしゃだ！"
+	line "かってみるかい？"
+	cont "1000000円だ"
 	done
 
 CeruleanBikeShopG1CantAffordText:
-	text "Sorry! You can't"
-	line "afford it!"
+	text "すまん！おきんがたりない"
 	done
 
 CeruleanBikeShopG1ComeAgainText:
-	text "Come back again"
-	line "sometime!"
+	text "また きてね！"
 	done
 
 CeruleanBikeShopG1VoucherText:
-	text "Oh, that's..."
-	para "A BIKE VOUCHER!"
-	para "OK! Here you go!"
+	text "おお それは……"
+	para "ひきかえけん！"
+	para "よし！これを どうぞ！"
 	done
 
 CeruleanBikeShopG1ExchangedText:
-	text "<PLAYER> exchanged"
-	line "the BIKE VOUCHER"
-	cont "for a BICYCLE."
+	text "<PLAYER>は"
+	line "ひきかえけんを"
+	cont "じてんしゃに かえた。"
 	done
 
 CeruleanBikeShopG1HowDoYouLikeText:
-	text "How do you like"
-	line "your new BICYCLE?"
-	para "You can take it"
-	line "on CYCLING ROAD"
-	cont "and in caves!"
+	text "あたらしいじてんしゃの"
+	line "のりごこちは どう？"
+	para "サイクリングロードや"
+	line "どうくつでものれるよ！"
 	done
 
 CeruleanBikeShopG1BagFullText:
-	text "You better make"
-	line "room for this!"
+	text "にもつを せいり"
+	line "したほうが いいよ！"
 	done
 CeruleanBikeShopGen1_MapEvents:
 	db 0, 0 ; filler

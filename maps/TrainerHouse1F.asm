@@ -35,104 +35,79 @@ TrainerHouseIllegibleBook:
 	jumptext TrainerHouseIllegibleText
 
 TrainerHouse1FReceptionistText:
-	text "Welcome to TRAINER"
-	line "HOUSE, the newest"
+	text "トレーナーハウスへ"
+	line "ようこそ！トキワで"
+	cont "いちばんにんきのしせつです。"
 
-	para "and most happening"
-	line "place in VIRIDIAN."
+	para "トレーナーのほうのみ"
+	line "にゅうじょうできます。"
 
-	para "We're open to"
-	line "trainers only."
-
-	para "You can battle"
-	line "against the best"
-
-	para "of the best right"
-	line "downstairs."
+	para "ちかでうでききのあいてと"
+	line "れんしゅうしあいができますよ"
+	cont "。"
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "VIRIDIAN is the"
-	line "town closest to"
-	cont "INDIGO PLATEAU."
+	text "トキワはセキエイたかはら"
+	line "にいちばんちかいまちです。"
 
-	para "They built this"
-	line "place because so"
-
-	para "many trainers pass"
-	line "through on their"
-
-	para "way up to INDIGO"
-	line "PLATEAU."
+	para "おおくのトレーナーが"
+	line "こうげんへいくまえにここを"
+	cont "とおるため このしせつが"
+	cont "たてられました。"
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "They hold practice"
-	line "battles downstairs"
-	cont "here."
+	text "ちかでれんしゅうしあいが"
+	line "おこなわれているのよ。"
 
-	para "I would love to"
-	line "see how well a"
-
-	para "trainer from JOHTO"
-	line "battles."
+	para "ジョウトのトレーナー"
+	line "がどれほどつよいか"
+	cont "みてみたいわね。"
 	done
 
 TrainerHouse1FYoungsterText:
-	text "I guess you can't"
-	line "become the CHAMP"
+	text "いろんなばしょをたびして"
+	line "たたかわないとおうじゃには"
+	cont "なれないのかも"
+	cont "しれないな。"
 
-	para "unless you go all"
-	line "over the place and"
-
-	para "battle all kinds"
-	line "of people."
-
-	para "The CHAMPION from"
-	line "PALLET traveled to"
-
-	para "all the cities and"
-	line "towns in KANTO."
+	para "マサラしゅっしんのおうじゃは"
+	line "カントーちゅうのまちを"
+	cont "まわったそうだよ。"
 	done
 
 TrainerHouse1FGentlemanText:
-	text "Whew… I'm taking a"
-	line "rest from #MON"
-	cont "battles."
+	text "ふう……バトルの"
+	line "あいまにちょっと"
+	cont "きゅうけいちゅうなんだ。"
 	done
 
 TrainerHouseSign1Text:
-	text "Practice battles"
-	line "are held in the"
+	text "ちかのバトルじょうで"
+	line "れんしゅうしあいができるぞ。"
 
-	para "TRAINING HALL"
-	line "downstairs."
-
-	para "Skilled trainers"
-	line "are invited to"
-	cont "participate."
+	para "うでにじしんのあるものは"
+	line "ぜひさんかしてくれ。"
 	done
 
 TrainerHouseSign2Text:
-	text "There are no rules"
-	line "or regulations for"
+	text "れんしゅうしあいにルールは"
+	line "いっさいなし。"
 
-	para "practice matches."
-	line "Just like in field"
-
-	para "battles, anything"
-	line "goes!"
+	para "やせいのたたかいのごとく"
+	line "なんでもありだぜ！"
 	done
 
 TrainerHouseIllegibleText:
-	text "…What's this?"
-	line "A strategy memo?"
+	text "……なんだこれ？"
+	line "せんじゅつメモかな？"
 
-	para "This writing looks"
-	line "like ONIX tracks…"
+	para "イワークがはった"
+	line "みたいなじだな……"
 
-	para "It's completely"
-	line "illegible…"
+	para "さっぱりよめや"
+	line "しないな……"
 	done
 
 TrainerHouse1F_MapEvents:

@@ -88,54 +88,53 @@ PokemonTower2FG1ChannelerScript:
 	jumptextfaceplayer PokemonTower2FG1ChannelerScriptText
 
 PokemonTower2FG1RivalText:
-	text "<RIVAL>: Hey,"
-	line "<PLAYER>! What"
-	cont "brings you here?"
-	para "Your #MON"
-	line "don't look dead!"
-	para "I can at least"
-	line "make them faint!"
-	cont "Let's go, pal!"
+	text "<RIVAL>「おい "
+	line "<PLAYER>！"
+	cont "ここでなんしてるんだ？"
+	para "おまえのポケモン"
+	line "まだしんでないだろ！"
+	para "ま きぜつさせるくらい"
+	line "はしてやれるけどな！"
+	cont "いくぞ あいぼう！」"
 	done
 
 PokemonTower2FG1RivalWinText:
-	text "What?"
-	line "You stinker!"
-	para "I took it easy on"
-	line "you too!"
+	text "なんだと？"
+	line "このやろう！"
+	para "おれはてかげんして"
+	line "やっただけだぞ！"
 	prompt
 
 PokemonTower2FG1RivalLossText:
-	text "<RIVAL>: Well,"
-	line "look at all your"
-	cont "wimpy #MON!"
-	para "Toughen them up a"
-	line "bit more!"
+	text "<RIVAL>「おまえの"
+	line "よわっちいポケモン"
+	cont "みせてみろよ！"
+	para "もっときたえてから"
+	line "でなおしてこいよな！」"
 	prompt
 
 PokemonTower2FG1RivalDexText:
-	text "How's your #DEX"
-	line "coming, pal?"
-	para "I just caught a"
-	line "CUBONE!"
-	para "I can't find the"
-	line "grown-up MAROWAK"
-	cont "yet!"
-	para "I doubt there are"
-	line "any left! Well, I"
-	cont "better get going!"
-	para "I've got a lot to"
-	line "accomplish, pal!"
-	para "Smell ya later!"
+	text "ずかんのちょうしは"
+	line "どうだ あいぼう？"
+	para "おれはさっき"
+	line "カラカラをつかまえたぜ"
+	para "でもおとなのガラガラは"
+	line "みつからなくてさ！"
+	para "もういちひきもいないん"
+	line "じゃないか？じゃあな"
+	cont "おれはいくぜ！"
+	para "まだまだやることが"
+	line "たくさんあるんだ！"
+	para "あばよ！"
 	done
 
 PokemonTower2FG1ChannelerScriptText:
-	text "Even we could not"
-	line "identify the"
-	cont "wayward GHOSTs!"
-	para "A SILPH SCOPE"
-	line "might be able to"
-	cont "unmask them."
+	text "わしらにもあの"
+	line "ばけてるゆうれいのせいからだが"
+	cont "わからんのだ！"
+	para "シルフスコープが"
+	line "あればせいからだが"
+	cont "みえるかもしれん。"
 	done
 PokemonTower2FGen1_MapEvents:
 	db 0, 0 ; filler

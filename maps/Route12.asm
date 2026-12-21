@@ -71,97 +71,75 @@ Route12HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_12_HIDDEN_ELIXER
 
 FisherMartinSeenText:
-	text "Patience is the"
-	line "key to both fish-"
-	cont "ing and #MON."
+	text "つりも ポケモンも"
+	line "にんたいが だいじだ。"
 	done
 
 FisherMartinBeatenText:
-	text "Gwaaah!"
+	text "うわぁぁ！"
 	done
 
 FisherMartinAfterBattleText:
-	text "I'm too impatient"
-	line "for fishing…"
+	text "きが みじかくて"
+	line "つりに むかないな…"
 	done
 
 FisherStephenSeenText:
-	text "I feel so content,"
-	line "fishing while lis-"
-	cont "tening to some"
-	cont "tunes on my radio."
+	text "ラジオを ききながら"
+	line "つるのは さいこうだ。"
 	done
 
 FisherStephenBeatenText:
-	text "My stupid radio"
-	line "distracted me!"
+	text "ラジオの せいで"
+	line "きが ちったよ！"
 	done
 
 FisherStephenAfterBattleText:
-	text "Have you checked"
-	line "out KANTO's radio"
-
-	para "programs? We get a"
-	line "good variety here."
+	text "カントーの ラジオは"
+	line "ばんぐみがゆたかだろ。"
 	done
 
 FisherBarneySeenText:
-	text "What's most impor-"
-	line "tant in our every-"
-	cont "day lives?"
+	text "せいかつで いちばん"
+	line "だいじな ものは？"
 	done
 
 FisherBarneyBeatenText:
-	text "The answer is"
-	line "coming up next!"
+	text "こたえは すぐだ！"
 	done
 
 FisherBarneyAfterBattleText:
-	text "I think electric-"
-	line "ity is the most"
+	text "やっぱり でんきが"
+	line "いちばん だいじだな。"
 
-	para "important thing in"
-	line "our daily lives."
-
-	para "If it weren't,"
-	line "people wouldn't"
-
-	para "have made such a"
-	line "fuss when the"
-
-	para "POWER PLANT went"
-	line "out of commission."
+	para "はつでんしょがとまると"
+	line "みんな おおさわぎだ。"
 	done
 
 FisherKyleSeenText:
-	text "Do you remember?"
+	text "おぼえて いるか？"
 	done
 
 FisherKyleBeatenText:
-	text "You do remember?"
+	text "ほんとうにおぼえてる？"
 	done
 
 FisherKyleAfterBattleText:
-	text "The tug you feel"
-	line "on the ROD when"
+	text "さおに ひきが くる"
+	line "あの しゅんかん…"
 
-	para "you hook a #-"
-	line "MON…"
-
-	para "That's the best"
-	line "feeling ever for"
-	cont "an angler like me."
+	para "つりびと に は"
+	line "たまらない ぜ！"
 	done
 
 Route12SignText:
-	text "ROUTE 12"
+	text "12ばん どうろ"
 
-	para "NORTH TO LAVENDER"
-	line "TOWN"
+	para "きた シオンタウン"
 	done
 
 FishingSpotSignText:
-	text "FISHING SPOT"
+	text "つり スポット"
 	done
 
 Route12_MapEvents:

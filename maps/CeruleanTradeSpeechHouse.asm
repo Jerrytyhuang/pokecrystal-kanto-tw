@@ -32,23 +32,21 @@ CeruleanTradeSpeechHouseZubatScript:
 	end
 
 CeruleanTradeSpeechHouseGrannyText:
-	text "My husband lives"
-	line "happily with #-"
-	cont "MON he got through"
-	cont "trades."
+	text "しゅじんはこうかんした"
+	line "ポケモンとまいにち"
+	cont "たのしくくらしてるわ。"
 	done
 
 CeruleanTradeSpeechHouseGrampsText:
-	text "Ah… I'm so happy…"
+	text "ああ……しあわせだ……"
 	done
 
 CeruleanTradeSpeechHouseRhydonText:
-	text "KANGASKHAN: Garu"
-	line "garuu."
+	text "ガルーラ：ガルル……"
 	done
 
 CeruleanTradeSpeechHouseZubatText:
-	text "ZUBAT: Zuba zubaa."
+	text "ズバット：ズバズバ！"
 	done
 
 CeruleanTradeSpeechHouse_MapEvents:

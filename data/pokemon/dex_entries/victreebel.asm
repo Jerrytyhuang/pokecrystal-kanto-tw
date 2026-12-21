@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 507, 340 ; height, weight
+	db "ハエとり@" ; species name
+	dw 17, 155 ; height (dm), weight (hg)
 
-	db   "Once ingested into"
-	next "this #MON's"
-	next "body, even the"
+	db   "いちどからだのなかにのみこま"
+	next "れてしまうと "
+	next "どんなにかたいものでも"
 
-	page "hardest object"
-	next "will melt into"
-	next "nothing.@"
+	page "たちまちしょうかえきで"
+	next "あとかたもなくとけて"
+	next "なくなってしまう。@"

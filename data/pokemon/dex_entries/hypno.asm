@@ -1,10 +1,10 @@
-	db "HYPNOSIS@" ; species name
-	dw 503, 1670 ; height, weight
+	db "さいみん@" ; species name
+	dw 16, 756 ; height (dm), weight (hg)
 
-	db   "The longer it"
-	next "swings its"
-	next "pendulum, the"
+	db   "てもちのふりこを"
+	next "ながくゆらせば"
+	next "ゆらすほど"
 
-	page "longer the effects"
-	next "of its hypnosis"
-	next "last.@"
+	page "かけたさいみんの"
+	next "ききめもながく"
+	next "つづくようになる。@"

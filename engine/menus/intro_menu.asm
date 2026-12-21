@@ -28,16 +28,16 @@ PrintDayOfWeek:
 	ret
 
 .Days:
-	db "SUN@"
-	db "MON@"
-	db "TUES@"
-	db "WEDNES@"
-	db "THURS@"
-	db "FRI@"
-	db "SATUR@"
+	db "にち@"
+	db "げつ@"
+	db "か@"
+	db "すい@"
+	db "もく@"
+	db "きん@"
+	db "ど@"
 
 .Day:
-	db "DAY@"
+	db "ようび@"
 
 NewGame_ClearTilemapEtc:
 	xor a
@@ -262,7 +262,7 @@ SetDefaultBoxNames:
 	ret
 
 .Box:
-	db "BOX@"
+	db "ボックス@"
 
 InitializeMagikarpHouse:
 	ld hl, wBestMagikarpLengthFeet
@@ -275,7 +275,7 @@ InitializeMagikarpHouse:
 	ret
 
 .Ralph:
-	db "RALPH@"
+	db "サトシ@"
 
 InitializeNPCNames:
 	ld hl, .Rival
@@ -299,9 +299,9 @@ InitializeNPCNames:
 	ret
 
 .Rival:  db "???@"
-.Red:    db "RED@"
-.Green:  db "GREEN@"
-.Mom:    db "MOM@"
+.Red:    db "レッド@"
+.Green:  db "グリーン@"
+.Mom:    db "おかあさん@"
 
 InitializeWorld:
 	call ShrinkPlayer
@@ -541,10 +541,10 @@ Continue_LoadMenuHeader:
 .MenuData_Dex:
 	db 0 ; flags
 	db 4 ; items
-	db "PLAYER@"
-	db "BADGES@"
-	db "#DEX@"
-	db "TIME@"
+	db "しゅじんこう@"
+	db "バッジ@"
+	db "ずかん@"
+	db "じかん@"
 
 .MenuHeader_NoDex:
 	db MENU_BACKUP_TILES ; flags
@@ -555,10 +555,10 @@ Continue_LoadMenuHeader:
 .MenuData_NoDex:
 	db 0 ; flags
 	db 4 ; items
-	db "PLAYER <PLAYER>@"
-	db "BADGES@"
+	db "しゅじんこう　<PLAYER>@"
+	db "バッジ@"
 	db " @"
-	db "TIME@"
+	db "じかん@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile

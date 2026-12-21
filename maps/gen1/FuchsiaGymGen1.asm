@@ -157,228 +157,211 @@ FuchsiaGymG1GymGuideScript:
 
 
 TrainerFuchsiaGymG1BSeenText:
-	text "Strength isn't the"
-	line "key for #MON!"
-	para "It's strategy!"
-	para "I'll show you how"
-	line "strategy can beat"
-	cont "brute strength!"
+	text "ポケモンしょうぶは"
+	line "ちからだけじゃない！"
+	para "せんりゃくだ！"
+	para "ちからまかせを"
+	line "うわまわるせんぽうだ！"
 	done
 
 TrainerFuchsiaGymG1BBeatenText:
-	text "What?"
-	line "Extraordinary!"
+	text "なに？"
+	line "すごいな！"
 	done
 
 TrainerFuchsiaGymG1BAfterText:
-	text "So, you mix brawn"
-	line "with brains? Good"
-	cont "strategy!"
+	text "ちからもちで"
+	line "あたまもよいのか？"
+	cont "いいせんりゃくだ！"
 	done
 
 TrainerFuchsiaGymG1CSeenText:
-	text "I wanted to become"
-	line "a ninja, so I"
-	cont "joined this GYM!"
+	text "にんじゃになりたくて"
+	line "このジムに"
+	cont "はいったんだ！"
 	done
 
 TrainerFuchsiaGymG1CBeatenText:
-	text "I'm done"
-	line "for!"
+	text "やられた"
+	line "ー！"
 	done
 
 TrainerFuchsiaGymG1CAfterText:
-	text "I will keep on"
-	line "training under"
-	cont "KOGA, my ninja"
-	cont "master!"
+	text "これからもキョウ"
+	line "せんせいのもとで"
+	cont "しゅぎょうするぞ！"
 	done
 
 TrainerFuchsiaGymG1DSeenText:
-	text "Let's see you beat"
-	line "my special"
-	cont "techniques!"
+	text "ぼくのとくしゅな"
+	line "ワザを"
+	cont "やぶれるかな！"
 	done
 
 TrainerFuchsiaGymG1DBeatenText:
-	text "You"
-	line "had me fooled!"
+	text "だまされた"
+	line "ー！"
 	done
 
 TrainerFuchsiaGymG1DAfterText:
-	text "I like poison and"
-	line "sleep techniques,"
-	cont "as they linger"
-	cont "after battle!"
+	text "どくやねむりの"
+	line "ワザがすきさ。"
+	cont "たたかいがおわっても"
+	cont "こうかがのこるからな"
 	done
 
 TrainerFuchsiaGymG1ESeenText:
-	text "Stop right there!"
-	para "Our invisible"
-	line "walls have you"
-	cont "frustrated?"
+	text "とまれ！"
+	para "みえないカベに"
+	line "こまっただろう？"
 	done
 
 TrainerFuchsiaGymG1EBeatenText:
-	text "Whoa!"
-	line "He's got it!"
+	text "わあ！"
+	line "やぶられたか！"
 	done
 
 TrainerFuchsiaGymG1EAfterText:
-	text "You impressed me!"
-	line "Here's a hint!"
-	para "Look very closely"
-	line "for gaps in the"
-	cont "invisible walls!"
+	text "みごとなものだ！"
+	line "ヒントをやろう！"
+	para "みえないカベの"
+	line "すきまをよくさがせ！"
 	done
 
 TrainerFuchsiaGymG1FSeenText:
-	text "I also study the"
-	line "way of the ninja"
-	cont "with master KOGA!"
-	para "Ninja have a long"
-	line "history of using"
-	cont "animals!"
+	text "おれもキョウせんせい"
+	line "からにんじゅつを"
+	cont "まなんでいる！"
+	para "むかしからにんじゃは"
+	line "どうぶつをつかった！"
 	done
 
 TrainerFuchsiaGymG1FBeatenText:
-	text "Awoo!"
+	text "ワオーン！"
 	done
 
 TrainerFuchsiaGymG1FAfterText:
-	text "I still have much"
-	line "to learn!"
+	text "まだまだ"
+	line "べんきょうぶそくだ！"
 	done
 
 TrainerFuchsiaGymG1GSeenText:
-	text "Master KOGA comes"
-	line "from a long line"
-	cont "of ninjas!"
-	para "What did you"
-	line "descend from?"
+	text "キョウせんせいは"
+	line "にんじゃのかけい！"
+	para "きみのせんぞは"
+	line "どんなひとだい？"
 	done
 
 TrainerFuchsiaGymG1GBeatenText:
-	text "Dropped"
-	line "my balls!"
+	text "ボールを"
+	line "おとしたぞ！"
 	done
 
 TrainerFuchsiaGymG1GAfterText:
-	text "Where there is"
-	line "light, there is"
-	cont "shadow!"
-	para "Light and shadow!"
-	line "Which do you"
-	cont "choose?"
+	text "ひかりあるところに"
+	line "かげがある！"
+	para "ひかりとかげ！"
+	line "どっちをえらぶ？"
 	done
 
 FuchsiaGymG1KogaIntroText:
-	text "KOGA: Fwahahaha!"
-	para "A mere child like"
-	line "you dares to"
-	cont "challenge me?"
-	para "Very well, I shall"
-	line "show you true"
-	cont "terror as a ninja"
-	cont "master!"
-	para "You shall feel the"
-	line "despair of poison"
-	cont "and sleep"
-	cont "techniques!"
+	text "キョウ「わっはっは！"
+	para "おまえのようなガキが"
+	line "このおれに"
+	cont "いどむとはな！"
+	para "よかろう にんじゃの"
+	line "ほんとうのきょうふを"
+	cont "みせてやろう！"
+	para "どくやねむりのワザの"
+	line "おそろしさを"
+	cont "あじわうがいい！"
 	done
 
 FuchsiaGymG1KogaWinText:
-	text "Humph! You have"
-	line "proven your worth!"
-	para "Here! Take the"
-	line "SOULBADGE!"
+	text "ふむ！"
+	line "じつりょくを"
+	cont "みとめよう！"
+	para "もってゆけ！"
+	line "ピンクバッジだ！"
 	prompt
 
 FuchsiaGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "the SOULBADGE!"
+	text "<PLAYER>は"
+	line "ピンクバッジをえた！"
 	done
 
 FuchsiaGymG1BadgeInfoText:
-	text "Now that you have"
-	line "the SOULBADGE, the"
-	cont "DEFENSE of your"
-	cont "#MON increases!"
-	para "It also lets you"
-	line "SURF outside of"
-	cont "battle!"
+	text "ピンクバッジがあれば"
+	line "ポケモンのぼうぎょが"
+	cont "アップするぞ！"
+	para "さらにそとでも"
+	line "なみのりがつかえる！"
 	done
 
 FuchsiaGymG1TakeThisText:
-	text "Ah!"
-	line "Take this too!"
+	text "ああ！"
+	line "これももってゆけ！"
 	done
 
 FuchsiaGymG1TMExplanationText:
-	text "TM06 contains"
-	line "TOXIC!"
-	para "It is a secret"
-	line "technique over 400"
-	cont "years old!"
+	text "わざマシン０６は"
+	line "どくどくだ！"
+	para "４００ねんいじょう"
+	line "つたわる"
+	cont "ひでんのワザだ！"
 	done
 
 FuchsiaGymG1NoRoomText:
-	text "Make space for"
-	line "this, child!"
+	text "こぞう "
+	line "もちものを"
+	cont "せいりしてこい！"
 	done
 
 FuchsiaGymG1AfterText:
-	text "When afflicted by"
-	line "TOXIC, #MON"
-	cont "suffer more and"
-	cont "more as battle"
-	cont "progresses!"
-	para "It will surely"
-	line "terrorize foes!"
+	text "どくどくをうけると"
+	line "たたかうたびに"
+	cont "くるしくなるぞ！"
+	para "てきもおそれる"
+	line "にちがいない！"
 	done
 
 FuchsiaGymG1RematchAskText:
-	text "KOGA: Fwahahaha!"
-	para "Want another taste"
-	line "of my ninja arts?"
+	text "キョウ「わっはっは！"
+	para "またにんじゅつを"
+	line "あじわいたいか？"
 	done
 
 FuchsiaGymG1RematchAcceptText:
-	text "Very well!"
-	line "Bring it on!"
+	text "よかろう！"
+	line "かかってこい！"
 	done
 
 FuchsiaGymG1RematchWinText:
-	text "Humph! You grew"
-	line "stronger again!"
+	text "ふむ！"
+	line "またつよくなったな！"
 	prompt
 
 FuchsiaGymG1RematchAfterText:
-	text "Where there is"
-	line "light, there is"
-	cont "shadow... You"
-	cont "truly are the"
-	cont "light."
+	text "ひかりあるところに"
+	line "かげがある……"
+	cont "きみはひかりなのだな"
 	done
 
 FuchsiaGymG1GuideText:
-	text "Yo! Champ in"
-	line "making!"
-	para "FUCHSIA GYM is"
-	line "riddled with"
-	cont "invisible walls!"
-	para "KOGA might appear"
-	line "close, but he's"
-	cont "blocked off!"
-	para "You have to find"
-	line "gaps in the walls"
-	cont "to reach him!"
+	text "よう！みらいのおうじゃ！"
+	para "セキチクジムは"
+	line "みえないカベだらけ"
+	para "キョウはちかくに"
+	line "みえるがじゃまされる"
+	para "カベのすきまを"
+	line "さがして"
+	cont "すすめ！"
 	done
 
 FuchsiaGymG1GuideWonText:
-	text "It's amazing how"
-	line "ninja can terrify"
-	cont "even now!"
+	text "いまもにんじゃが"
+	line "こんなにこわいとは"
+	cont "おどろきだな！"
 	done
 FuchsiaGymGen1_MapEvents:
 	db 0, 0 ; filler

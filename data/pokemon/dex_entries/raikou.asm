@@ -1,10 +1,10 @@
-	db "THUNDER@" ; species name
-	dw 603, 3920 ; height, weight
+	db "いかずち@" ; species name
+	dw 19, 1780 ; height (dm), weight (hg)
 
-	db   "This rough #MON"
-	next "stores energy"
-	next "inside its body,"
+	db   "からだないにはげしいかみなりの"
+	next "エネルギーをためた"
+	next "あらあらしいポケモン。"
 
-	page "then sweeps across"
-	next "the land, shooting"
-	next "off electricity.@"
+	page "いなずまをはなちながら"
+	next "こうだいなだいちを"
+	next "かけめぐっている。@"

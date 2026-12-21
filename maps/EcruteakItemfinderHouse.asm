@@ -56,108 +56,84 @@ ItemFinderHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakItemfinderAdventureText:
-	text "Ah. You're on an"
-	line "adventure with"
-	cont "your #MON?"
+	text "おお ポケモンと"
+	line "ぼうけんちゅうなのかい？"
 
-	para "Well, what's an"
-	line "adventure without"
-	cont "treasure hunting?"
+	para "ぼうけんといったら"
+	line "たからさがしはかかせないよ"
 
-	para "Am I right, or am"
-	line "I right?"
+	para "そうおもうだろ？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "Good! You under-"
-	line "stand the true"
+	text "よし！ぼうけんの"
+	line "だいごみをしってるな。"
 
-	para "spirit of adven-"
-	line "ture."
-
-	para "I like that! Take"
-	line "this with you."
+	para "きにはいった！これを"
+	line "きみにあげよう。"
 	done
 
 ItemfinderExplanationText:
-	text "There are many"
-	line "items lying about"
+	text "よのなかにはめにみえん"
+	line "どうぐがたくさん"
+	cont "じめんにおちている。"
 
-	para "that aren't ob-"
-	line "vious."
+	para "ダウジングマシンなら"
+	line "ちかくのじめんにどうぐが"
+	cont "あるかしらべられるぞ。"
 
-	para "Use ITEMFINDER to"
-	line "check if there is"
+	para "ただせいかくなばしょまで"
+	line "おしえてはくれないから"
+	cont "じぶんでさがしてね。"
 
-	para "an item on the"
-	line "ground near you."
-
-	para "It doesn't show"
-	line "the exact spot,"
-
-	para "so you'll have to"
-	line "look yourself."
-
-	para "Oh yeah--I heard"
-	line "there are items"
-
-	para "in ECRUTEAK's"
-	line "BURNED TOWER."
+	para "そうそう エンジュの"
+	line "やけたとうにもどうぐが"
+	cont "あるらしいよ。"
 	done
 
 EcruteakItemfinderToEachHisOwnText:
-	text "Oh… To each his"
-	line "own, I suppose…"
+	text "ふむ……ひとそれぞれ"
+	line "しかたないね……"
 	done
 
 EcruteakHistoryBookText:
-	text "HISTORY OF"
-	line "ECRUTEAK"
+	text "「エンジュのれきし」"
 
-	para "Want to read it?"
+	para "よんでみるかい？"
 	done
 
 EcruteakTwoTowersText:
-	text "In ECRUTEAK, there"
-	line "were two towers."
+	text "むかし エンジュには"
+	line "2つのとうがあった。"
 
-	para "Each tower was the"
-	line "roost of powerful"
-	cont "flying #MON."
+	para "それぞれのとうにつよい"
+	line "とりポケモンがいた。"
 
-	para "But one of the"
-	line "towers burned to"
-	cont "the ground."
+	para "だがかたほうのとうが"
+	line "かじでやけてしまった"
 
-	para "The two #MON"
-	line "haven't been seen"
-	cont "since…"
+	para "それいらい 2ひきの"
+	line "ポケモンはすがたを"
+	cont "みせなくなった……"
 
-	para "Keep reading?"
+	para "つづきをよむかい？"
 	done
 
 EcruteakThreeMonText:
-	text "ECRUTEAK was also"
-	line "home to three"
+	text "エンジュにはまちを"
+	line "かけめぐる3ひきの"
+	cont "ポケモンもいた。"
 
-	para "#MON that raced"
-	line "around the town."
+	para "みずとかみなりとほのおから"
+	line "うまれたとつたわる。"
 
-	para "They were said to"
-	line "have been born of"
+	para "だがつよすぎるちからを"
+	line "おさえきれず"
+	cont "くるしんでいた。"
 
-	para "water, lightning"
-	line "and fire."
-
-	para "But they could not"
-	line "contain their"
-	cont "excessive power."
-
-	para "So they say the"
-	line "three ran like the"
-
-	para "wind off into the"
-	line "grassland."
+	para "そして3ひきは"
+	line "かぜのようにとおくの"
+	cont "くさはらへはしりさった。"
 	done
 
 EcruteakItemfinderHouse_MapEvents:

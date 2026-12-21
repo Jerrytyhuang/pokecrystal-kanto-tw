@@ -463,7 +463,7 @@ PlaceMoveNameAfterTMHMName: ; unreferenced
 	ret
 
 TMHM_CancelString:
-	db "CANCEL@"
+	db "やめる@"
 
 TMHM_ReadAtC:
 ; Input: c = 1-based TM/HM number, hl = &wTMsHMs[c-1] when c < NUM_TMS+NUM_HMS

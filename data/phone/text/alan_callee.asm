@@ -1,59 +1,57 @@
 AlanAnswerPhoneText:
-	text "Yup, it's @"
+	text "はい @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 
-	para "Is this <PLAY_G>?"
-	line "Good morning!"
+	para "<PLAY_G>？"
+	line "おはよう！"
 	done
 
 AlanAnswerPhoneDayText:
-	text "Yup, it's @"
+	text "はい @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 
-	para "Is that <PLAY_G>?"
+	para "<PLAY_G>？"
 	done
 
 AlanAnswerPhoneNiteText:
-	text "Yup, it's @"
+	text "はい @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 
-	para "Is that <PLAY_G>?"
-	line "Good evening!"
+	para "<PLAY_G>？"
+	line "こんばんは！"
 	done
 
 AlanGreetText:
-	text "Hello! It's me,"
+	text "もしもし ぼく"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 AlanGreetDayText:
-	text "Hello! It's me,"
+	text "もしもし ぼく"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 AlanGreetNiteText:
-	text "Hello! It's me,"
+	text "もしもし ぼく"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 AlanGenericText:
-	text "<PLAY_G>, are you"
-	line "raising your"
-	cont "#MON properly?"
+	text "<PLAY_G> "
+	line "ポケモンげんき？"
 
-	para "I read in a book"
-	line "that you should"
+	para "ほんにかいてたよ。"
+	line "ポケモンは"
 
-	para "raise any #MON"
-	line "you catch with"
-	cont "love and care."
+	para "あいをこめて"
+	line "そだててあげよう。"
 	done

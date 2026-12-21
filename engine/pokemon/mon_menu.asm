@@ -389,8 +389,8 @@ GiveTakeItemMenuData:
 .Items:
 	db STATICMENU_CURSOR ; flags
 	db 2 ; # items
-	db "GIVE@"
-	db "TAKE@"
+	db "もたせる@"
+	db "あずかる@"
 
 PokemonSwapItemText:
 	text_far _PokemonSwapItemText
@@ -558,9 +558,9 @@ MonMailAction:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "READ@"
-	db "TAKE@"
-	db "QUIT@"
+	db "よむ@"
+	db "あずかる@"
+	db "やめる@"
 
 .MailLoseMessageText:
 	text_far _MailLoseMessageText
@@ -1093,7 +1093,7 @@ MoveScreen2DMenuData:
 	db PAD_CTRL_PAD | PAD_A | PAD_B ; accepted buttons
 
 String_MoveWhere:
-	db "Where?@"
+	db "どこへいく？@"
 
 SetUpMoveScreenBG:
 	call ClearBGPalettes
@@ -1228,11 +1228,11 @@ PlaceMoveData:
 	ret
 
 String_MoveType_Top:
-	db "┌─────┐@"
+	db "@"
 String_MoveType_Bottom:
-	db "│TYPE/└@"
+	db "タイプ/@"
 String_MoveAtk:
-	db "ATK/@"
+	db "いちから/@"
 String_MoveNoPower:
 	db "---@"
 

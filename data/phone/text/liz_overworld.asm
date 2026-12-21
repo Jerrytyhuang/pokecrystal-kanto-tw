@@ -1,44 +1,42 @@
 LizAskNumber1Text:
-	text "Oh? You're on a"
-	line "big journey to see"
-	cont "the sights? Neat!"
+	text "おや？ かんこうの"
+	line "たび なの？"
+	cont "すてき ですね！"
 
-	para "Let's be friends!"
-	line "Can I have your"
-	cont "phone number?"
+	para "ともだちに なりましょ"
+	line "でんわばんごうを"
+	cont "おしえて くれる？"
 
-	para "I want to hear"
-	line "about everything"
-	cont "you've seen!"
+	para "たびの おはなしを"
+	line "きかせて ほしいの！"
 	done
 
 LizAskNumber2Text:
-	text "Let's be friends!"
-	line "Can I have your"
-	cont "phone number?"
+	text "ともだちに なりましょ"
+	line "でんわばんごうを"
+	cont "おしえて くれる？"
 
-	para "I want to hear"
-	line "about everything"
-	cont "you've seen!"
+	para "たびの おはなしを"
+	line "きかせて ほしいの！"
 	done
 
 LizNumberAcceptedText:
-	text "I'll telephone you"
-	line "if I hear anything"
-	cont "interesting."
+	text "おもしろい はなしを"
+	line "きいたら でんわ"
+	cont "するからね。"
 	done
 
 LizNumberDeclinedText:
-	text "Aww… You won't be"
-	line "my friend?"
+	text "あら… ともだちに"
+	line "なって くれないの？"
 	done
 
 LizPhoneFullText:
-	text "Wait! Your phone"
-	line "list is filled up!"
+	text "まって！ でんわちょう"
+	line "が いっぱい だよ！"
 	done
 
 LizRematchText:
-	text "You're late! Let's"
-	line "get started now!"
+	text "おそい わよ！"
+	line "さあ はじめましょ！"
 	done

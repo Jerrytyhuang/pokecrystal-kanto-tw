@@ -15,27 +15,27 @@ FuchsiaBillHouseG1YoungsterScript:
 	jumptextfaceplayer FuchsiaBillHouseG1YoungsterScriptText
 
 FuchsiaBillHouseG1MiddleAgedWomanScriptText:
-	text "The SAFARI ZONE's"
-	line "WARDEN is old, but"
-	cont "he's still active!"
-	para "All his teeth are"
-	line "false, though."
+	text "サファリのえんちょうは"
+	line "おとしよりだけど"
+	cont "とってもげんきだよ！"
+	para "もっともははぜんぶ"
+	line "いればなんだがね。"
 	done
 
 FuchsiaBillHouseG1BillsGrandpaScriptText:
-	text "Hmm? You've met"
-	line "BILL?"
-	para "He's my grandson!"
-	para "He always liked"
-	line "collecting things"
-	cont "even as a child!"
+	text "え？マサキに"
+	line "あったのかい？"
+	para "あいつはわしのまごさ！"
+	para "むかしからいろんなものを"
+	line "あつめるのがすきで"
+	cont "こまったもんじゃ！"
 	done
 
 FuchsiaBillHouseG1YoungsterScriptText:
-	text "BILL files his own"
-	line "#MON data on"
-	cont "his PC!"
-	para "Did he show you?"
+	text "マサキはじぶんの"
+	line "ポケモンデータを"
+	cont "パソコンにためとる！"
+	para "みせてくれたかい？"
 	done
 FuchsiaBillHouseEra1_MapEvents:
 	db 0, 0 ; filler

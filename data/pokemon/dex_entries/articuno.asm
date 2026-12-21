@@ -1,10 +1,10 @@
-	db "FREEZE@" ; species name
-	dw 507, 1220 ; height, weight
+	db "れいとう@" ; species name
+	dw 17, 554 ; height (dm), weight (hg)
 
-	db   "Legendary bird"
-	next "#MON. As it"
-	next "flies through the"
+	db   "でんせつのとりポケモン"
+	next "そらをとぶとき"
+	next "まわりのくうきをひやし"
 
-	page "sky, it cools the"
-	next "air, causing snow"
-	next "to fall.@"
+	page "ゆきをふらせるという"
+	next "とおりすぎたあとは"
+	next "ゆきがふるのだ。@"

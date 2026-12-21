@@ -107,129 +107,101 @@ CarefulSwimmingSign:
 	jumptext CarefulSwimmingSignText
 
 SwimmermHaroldSeenText:
-	text "Have you ever gone"
-	line "swimming in the"
-	cont "sea at night?"
+	text "よるのうみでおよいだこと"
+	line "あるかい？"
 	done
 
 SwimmermHaroldBeatenText:
-	text "Glub…"
+	text "ぶくぶく…"
 	done
 
 SwimmermHaroldAfterBattleText:
-	text "At night, the sea"
-	line "turns black. It"
-
-	para "feels like it will"
-	line "swallow you up."
+	text "よるのうみはまっくらで"
+	line "すいこまれそうで"
+	cont "こわいんだ。"
 	done
 
 SwimmermTuckerSeenText:
-	text "Pant, pant…"
-	line "Just… a little…"
-
-	para "farther… to…"
-	line "FUCHSIA…"
+	text "はあ はあ…"
+	line "もう…すこしで…"
+	cont "セキチクなのに…"
 	done
 
 SwimmermTuckerBeatenText:
-	text "I'm drowning!"
+	text "おぼれちゃうよ！"
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "I… asked my girl-"
-	line "friend to swim to"
-	cont "FUCHSIA… Gasp…"
+	text "かのじょとセキチクまで"
+	line "およぐことに…はあ…"
 	done
 
 SwimmerfDawnSeenText:
-	text "I'm disgusted by"
-	line "wimpy people!"
+	text "こんじょうのないよわむしは"
+	line "だいきらいよ！"
 	done
 
 SwimmerfDawnBeatenText:
-	text "I could beat you"
-	line "at swimming…"
+	text "およぎならきみに"
+	line "まけないぞ…"
 	done
 
 SwimmerfDawnAfterBattleText:
-	text "It's a quick swim"
-	line "between FUCHSIA"
+	text "セキチクからふたごしま"
+	line "すぐそこなのに…"
 
-	para "and SEAFOAM IS-"
-	line "LANDS…"
-
-	para "Sheesh, some big"
-	line "man my boyfriend"
-
-	para "is! What a wimp!"
+	para "まったく かれしって"
+	line "なさけないわね！"
 	done
 
 SwimmermJeromeSeenText:
-	text "Swimming?"
-	line "I'm lousy at it."
-
-	para "I'm just splashing"
-	line "around in these"
-	cont "shallow waters."
+	text "およぐのはにがてなの。"
+	line "あさいところであそんでるわ。"
 	done
 
 SwimmermJeromeBeatenText:
-	text "I thought I could"
-	line "win."
+	text "かてるとおもったのに。"
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "I might be bad at"
-	line "swimming, but I"
-	cont "love the sea."
+	text "およぐのはにがてだけど"
+	line "うみはだいすきなの。"
 	done
 
 Route19Fisher1Text:
-	text "Sorry. This road"
-	line "is closed for"
-	cont "construction."
+	text "すみません こうじちゅうで"
+	line "つうこうとめです。"
 
-	para "If you want to get"
-	line "to CINNABAR, you'd"
-
-	para "better go south"
-	line "from PALLET TOWN."
+	para "グレンしまへは"
+	line "マサラからなんかして。"
 	done
 
 Route19Fisher1Text_RocksCleared:
-	text "I'm all sweaty."
-	line "Time for a swim!"
+	text "あせだくだ。"
+	line "およぎにいこう！"
 	done
 
 Route19Fisher2Text:
-	text "Who knows how long"
-	line "it would take to"
-	cont "move this boulder…"
+	text "いわをぜんぶどかすのに"
+	line "まだかかるなあ…"
 	done
 
 Route19Fisher2Text_RocksCleared:
-	text "The roadwork is"
-	line "finally finished."
-
-	para "Now I can go"
-	line "fishing again."
+	text "こうじがおわったぞ。"
+	line "またつりができるな。"
 	done
 
 Route19SignText:
-	text "ROUTE 19"
+	text "19ばんすいどう"
 
-	para "FUCHSIA CITY -"
-	line "SEAFOAM ISLANDS"
+	para "セキチクーふたごじま"
 	done
 
 CarefulSwimmingSignText:
-	text "Please be careful"
-	line "if you are swim-"
-	cont "ming to SEAFOAM"
-	cont "ISLANDS."
+	text "ふたごしまへおよぐさいは"
+	line "ごちゅういください。"
 
-	para "FUCHSIA POLICE"
+	para "セキチクけいさつ"
 	done
 
 Route19_MapEvents:

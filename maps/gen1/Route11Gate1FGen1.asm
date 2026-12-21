@@ -11,16 +11,14 @@ Route11Gate1FG1GuardScript:
 	jumptextfaceplayer Route11Gate1FG1GuardScriptText
 
 Route11Gate1FG1GuardScriptText:
-	text "When you catch"
-	line "lots of #MON,"
-	cont "isn't it hard to"
-	cont "think up names?"
-	para "In LAVENDER TOWN,"
-	line "there's a man who"
-	cont "rates #MON"
-	cont "nicknames."
-	para "He'll help you"
-	line "rename them too!"
+	text "たくさんつかまえると"
+	line " "
+	cont "なまえつけがたいへんだろ？"
+	para "シオンタウンに"
+	line "ニックネームを"
+	cont "ひょうかするひとがいるぞ。"
+	para "なまえをかえて"
+	line "もらうこともできる！"
 	done
 Route11Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

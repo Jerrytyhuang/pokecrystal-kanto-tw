@@ -85,79 +85,73 @@ CinnabarLabFossilRoomG1Scientist2Script:
 
 
 CinnabarLabFossilRoomG1HiyaText:
-	text "Hiya!"
-	para "I am important"
-	line "doctor!"
-	para "I study here rare"
-	line "#MON fossils!"
-	para "You! Have you a"
-	line "fossil for me?"
+	text "やあやあ！"
+	para "わしはえらい"
+	line "はかせじゃ！"
+	para "ここでめずらしい"
+	line "ポケモンのかせきを"
+	cont "けんきゅうしとる！"
+	para "きみ！かせきを"
+	line "もっておらんか？"
 	done
 
 CinnabarLabFossilRoomG1NoFossilText:
-	text "No! Is too bad!"
+	text "ないのか！"
+	line "そりゃざんねんじゃ！"
 	done
 
 CinnabarLabFossilRoomG1HelixText:
-	text "Oh! That is a"
-	line "HELIX FOSSIL! It"
-	cont "is a fossil of"
-	cont "OMANYTE, a #MON"
-	cont "that is already"
-	cont "extinct! My"
-	cont "Resurrection"
-	cont "Machine will make"
-	cont "that #MON live"
-	cont "again!"
+	text "おお！それは"
+	line "カイのかせきじゃ！"
+	para "ぜつめつした"
+	line "ポケモン オムナイト"
+	cont "のかせきじゃぞ！"
+	para "わしのふっかつマシンで"
+	line "そのポケモンを"
+	cont "いきかえらせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1DomeText:
-	text "Oh! That is a DOME"
-	line "FOSSIL! It is a"
-	cont "fossil of KABUTO,"
-	cont "a #MON that is"
-	cont "already extinct!"
-	cont "My Resurrection"
-	cont "Machine will make"
-	cont "that #MON live"
-	cont "again!"
+	text "おお！それは"
+	line "こうらのかせきじゃ！"
+	para "ぜつめつした"
+	line "ポケモン カブトの"
+	cont "かせきじゃぞ！"
+	para "わしのふっかつマシンで"
+	line "そのポケモンを"
+	cont "いきかえらせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1AmberText:
-	text "Oh! That is OLD"
-	line "AMBER! It is a"
-	cont "fossil of"
-	cont "AERODACTYL, a"
-	cont "#MON that is"
-	cont "already extinct!"
-	cont "My Resurrection"
-	cont "Machine will make"
-	cont "that #MON live"
-	cont "again!"
+	text "おお！それは"
+	line "ひみつのコハクじゃ！"
+	para "ぜつめつした"
+	line "ポケモン プテラの"
+	cont "かせきじゃぞ！"
+	para "わしのふっかつマシンで"
+	line "そのポケモンを"
+	cont "いきかえらせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1BackToLifeText:
-	text "Where were you?"
-	para "Your fossil is"
-	line "back to life!"
-	para "It was "
-	line "like I think!"
+	text "きみのかせきが"
+	line "ふっかつしたぞ！"
 	done
 
 CinnabarLabFossilRoomG1FullText:
-	text "Your party is"
-	line "already full!"
+	text "てもちのポケモンが"
+	line "いっぱいじゃ！"
 	done
 
 CinnabarLabFossilRoomG1ComeAgainText:
-	text "Aiyah! You come"
-	line "again!"
+	text "ほれ！"
+	line "またくるんじゃぞ！"
 	done
 
 CinnabarLabFossilRoomG1Scientist2Text:
-	text "I'm studying a"
-	line "machine to revive"
-	cont "#MON fossils!"
+	text "ポケモンのかせきを"
+	line "ふっかつさせるマシンを"
+	cont "けんきゅうしとるのじゃ！"
 	done
 CinnabarLabFossilRoomGen1_MapEvents:
 	db 0, 0 ; filler

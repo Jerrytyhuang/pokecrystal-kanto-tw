@@ -540,401 +540,337 @@ Movement_Route32CooltrainerMReset2:
 	step_end
 
 Route32CooltrainerMText_WhatsTheHurry:
-	text "Wait up!"
-	line "What's the hurry?"
+	text "ちょっとまて！"
+	line "いそいでいるのか？"
 	done
 
 Route32CooltrainerMText_AideIsWaiting:
-	text "<PLAYER>, right?"
-	line "Some guy wearing"
-
-	para "glasses was look-"
-	line "ing for you."
-
-	para "See for yourself."
-	line "He's waiting for"
-
-	para "you at the #MON"
-	line "CENTER."
+	text "<PLAYER>だな？"
+	para "メガネをかけたひとが"
+	line "さがしていたぞ。"
+	para "じぶんでみにいけ。"
+	line "ポケモンセンターで"
+	cont "まっているぞ。"
 	done
 
 Route32CooltrainerMText_UnusedSproutTower:
-	text "Have you gone to"
-	line "SPROUT TOWER?"
-
-	para "If you ever visit"
-	line "VIOLET CITY, "
-
-	para "they'll expect you"
-	line "to train there."
-
-	para "That's basic for"
-	line "trainers. Go to"
-	cont "SPROUT TOWER!"
+	text "マダツボミのとうには"
+	line "いったのか？"
+	para "キキョウシティにきたら"
+	line "みんなそこで"
+	cont "しゅぎょうするんだ。"
+	para "トレーナーのきほんだ。"
+	line "マダツボミのとうへ"
+	cont "いくといいぞ！"
 	done
 
 Route32CooltrainerMText_VioletGym:
-	text "Have you gone to"
-	line "the #MON GYM?"
-
-	para "You can test your"
-	line "#MON and your-"
-	cont "self there."
-
-	para "It's a rite of"
-	line "passage for all"
-	cont "trainers!"
+	text "ポケモンジムには"
+	line "いったのか？"
+	para "おまえとポケモンの"
+	line "ちからをためすところだ"
+	para "トレーナーの"
+	line "とうりゅうもんさ！"
 	done
 
 Route32CooltrainerMText_HaveThisSeed:
-	text "You have some good"
-	line "#MON there."
-
-	para "It must be from"
-	line "the training you"
-
-	para "gave them around"
-	line "VIOLET CITY."
-
-	para "The training at"
-	line "the GYM must have"
-
-	para "been especially"
-	line "helpful."
-
-	para "As a souvenir of"
-	line "VIOLET CITY, take"
-	cont "this."
-
-	para "It increases the"
-	line "power of grass-"
-	cont "type moves."
+	text "いいポケモンだな。"
+	line "キキョウのあたりで"
+	para "しっかりきたえた"
+	line "みたいだな。"
+	para "ジムのしゅぎょうが"
+	line "やくだったんだろう。"
+	para "これをやろう "
+	line "キキョウのきねんだ。"
+	para "くさタイプのわざが"
+	line "つよくなるぞ。"
 	done
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:
-	text "Your experiences"
-	line "in VIOLET CITY"
-
-	para "should be useful"
-	line "for your journey."
+	text "キキョウでのけいけんは"
+	line "これからのたびの"
+	cont "やくにたつだろう。"
 	done
 
 Text_MillionDollarSlowpokeTail:
-	text "How would you like"
-	line "to have this"
-
-	para "tasty, nutritious"
-	line "SLOWPOKETAIL?"
-
-	para "For you right now,"
-	line "just ¥1,000,000!"
-
-	para "You'll want this!"
+	text "おいしくてえいような"
+	line "ヤドンのシッポは"
+	cont "いかがかな？"
+	para "いまだけなんと"
+	line "1000000えんだ！"
+	para "ほしいだろう？"
 	done
 
 Text_ThoughtKidsWereLoaded:
-	text "Tch! I thought"
-	line "kids these days"
-	cont "were loaded…"
+	text "ちっ！いまのガキは"
+	line "かねもちだとおもったが"
 	done
 
 Text_RefusedToBuySlowpokeTail:
-	text "You don't want it?"
-	line "Then scram. Shoo!"
+	text "いらないって？"
+	line "ならあっちへいけ。"
+	cont "しっ しっ！"
 	done
 
 FisherJustinSeenText:
-	text "Whoa!"
-
-	para "You made me lose"
-	line "that fish!"
+	text "うわあっ！"
+	para "さかながにげたぞ！"
 	done
 
 FisherJustinBeatenText:
-	text "Sploosh!"
+	text "ドボンッ！"
 	done
 
 FisherJustinAfterText:
-	text "Calm, collected…"
-	line "The essence of"
-
-	para "fishing and #-"
-	line "MON is the same."
+	text "れいせい ちんちゃく…"
+	line "つりとポケモンの"
+	cont "しんずいはおなじだ。"
 	done
 
 FisherRalph1SeenText:
-	text "I'm really good at"
-	line "both fishing and"
-	cont "#MON."
-
-	para "I'm not about to"
-	line "lose to any kid!"
+	text "つりもポケモンも"
+	line "どっちもとくいなんだ。"
+	para "こどもには"
+	line "まけないぞ！"
 	done
 
 FisherRalph1BeatenText:
-	text "Tch! I tried to"
-	line "rush things…"
+	text "ちっ！"
+	line "あせりすぎたか……"
 	done
 
 FisherRalphAfterText:
-	text "Fishing is a life-"
-	line "long passion."
-
-	para "#MON are life-"
-	line "long friends!"
+	text "つりはいっしょうの"
+	line "じょうねつだ。"
+	para "ポケモンはいっしょうの"
+	line "ともだちだ！"
 	done
 
 FisherRalphSwarmText:
-	text "One, two, three…"
-	line "Muahahaha, what a"
-
-	para "great haul!"
-	line "I'm done! Go ahead"
-
-	para "and catch as many"
-	line "as you can, kid!"
+	text "いち に さん……"
+	line "わはははは！"
+	cont "だいりょうだ！"
+	cont "もうまんぞくだ！"
+	para "ぼうず "
+	line "すきなだけつって"
+	cont "いいぞ！"
 	done
 
 Route32UnusedFisher1SeenText: ; unreferenced
-	text "I keep catching"
-	line "the same #MON…"
-
-	para "Maybe a battle"
-	line "will turn things"
-	cont "around for me."
+	text "おなじポケモンばっかり"
+	line "つれるんだよな……"
+	para "しょうぶをしたら"
+	line "うんがかわるかも。"
 	done
 
 Route32UnusedFisher1BeatenText: ; unreferenced
-	text "Nothing ever goes"
-	line "right for me now…"
+	text "さいきんぜんぜん"
+	line "ダメだなあ……"
 	done
 
 Route32UnusedFisher1AfterText: ; unreferenced
-	text "How come the guy"
-	line "next to me catches"
-	cont "good #MON?"
+	text "なんでとなりのひとは"
+	line "いつもいいポケモンを"
+	cont "つれるんだろう？"
 	done
 
 Route32UnusedFisher2SeenText: ; unreferenced
-	text "Heh, I'm on a roll"
-	line "today. How about a"
-	cont "battle, kid?"
+	text "おう きょうは"
+	line "ツイてるぞ。"
+	cont "ぼうず しょうぶだ！"
 	done
 
 Route32UnusedFisher2BeatenText: ; unreferenced
-	text "Oof. I wasn't"
-	line "lucky that time."
+	text "うむ。"
+	line "こんかいはふうんか。"
 	done
 
 Route32UnusedFisher2AfterText: ; unreferenced
-	text "You have to have a"
-	line "good ROD if you"
-
-	para "want to catch good"
-	line "#MON."
+	text "いいポケモンをつるには"
+	line "いいつりざおが"
+	cont "ひつようなんだ。"
 	done
 
 FisherHenrySeenText:
-	text "My #MON?"
-	line "Freshly caught!"
+	text "ぼくのポケモン？"
+	line "いまつったばかりさ！"
 	done
 
 FisherHenryBeatenText:
-	text "SPLASH?"
+	text "はねる？"
 	done
 
 FisherHenryAfterText:
-	text "Freshly caught"
-	line "#MON are no"
-
-	para "match for properly"
-	line "raised ones."
+	text "つったばかりの"
+	line "ポケモンは"
+	cont "ちゃんとそだてたやつに"
+	cont "かなわないんだね。"
 	done
 
 YoungsterAlbertSeenText:
-	text "I haven't seen you"
-	line "around before."
-
-	para "So you think you"
-	line "are pretty tough?"
+	text "みないかおだね。"
+	para "じぶんのことつよいと"
+	line "おもってるのか？"
 	done
 
 YoungsterAlbertBeatenText:
-	text "You're strong!"
+	text "つよいなあ！"
 	done
 
 YoungsterAlbertAfterText:
-	text "I'm going to try"
-	line "to be the best"
-	cont "with my favorites."
-
-	para "I'm not using the"
-	line "same tough #MON"
-	cont "as everyone else."
+	text "すきなポケモンで"
+	line "さいきょうになるんだ。"
+	para "みんながつかってる"
+	line "つよいだけのやつは"
+	cont "つかわないぞ。"
 	done
 
 YoungsterGordonSeenText:
-	text "I found some good"
-	line "#MON in the"
-	cont "grass!"
-
-	para "I think they'll do"
-	line "it for me!"
+	text "くさむらですごい"
+	line "ポケモンをみつけた"
+	cont "んだ！"
+	para "ぜったいかてると"
+	line "おもうんだ！"
 	done
 
 YoungsterGordonBeatenText:
-	text "Darn. I thought I"
-	line "could win."
+	text "くそっ。"
+	line "かてるとおもったのに。"
 	done
 
 YoungsterGordonAfterText:
-	text "The grass is full"
-	line "of clingy things."
+	text "くさむらはくっつくもの"
+	line "がいっぱい"
+	cont "なんだよね。"
 	done
 
 CamperRolandSeenText:
-	text "That glance…"
-	line "It's intriguing."
+	text "そのめつき……"
+	line "おもしろいな。"
 	done
 
 CamperRolandBeatenText:
-	text "Hmmm. This is"
-	line "disappointing."
+	text "うーん……"
+	line "がっかりだ。"
 	done
 
 CamperRolandAfterText:
-	text "If you don't want"
-	line "to battle, just"
-	cont "avoid eye contact."
+	text "しょうぶしたくないなら"
+	line "めをあわせない"
+	cont "ことだね。"
 	done
 
 PicnickerLiz1SeenText:
-	text "Uh-huh. Yeah, and"
-	line "you know…"
-
-	para "Pardon? Battle?"
-	line "I'm on the phone."
-
-	para "Oh, all right. But"
-	line "make it fast."
+	text "うんうん。そうそう "
+	line "それできいた？……"
+	para "え？しょうぶ？"
+	line "でんわちゅうなのよ。"
+	para "まあいいわ。"
+	line "てみじかにしてよね。"
 	done
 
 PicnickerLiz1BeatenText:
-	text "Oh! I've got to"
-	line "relieve my anger!"
+	text "もうっ！"
+	line "うっぷんばらしを"
+	cont "しなきゃ！"
 	done
 
 PicnickerLiz1AfterText:
-	text "I was having a"
-	line "nice chat too."
+	text "たのしくおしゃべり"
+	line "してたのに。"
 	done
 
 BirdKeeperPeterSeenText:
-	text "That BADGE! It's"
-	line "from VIOLET CITY!"
-
-	para "You beat FALKNER?"
+	text "そのバッジ！"
+	line "キキョウのものだな！"
+	para "ハヤトにかてたのか？"
 	done
 
 BirdKeeperPeterBeatenText:
-	text "I know what my"
-	line "weaknesses are."
+	text "じぶんのじゃくてんが"
+	line "わかったぞ。"
 	done
 
 BirdKeeperPeterAfterText:
-	text "I should train"
-	line "again at the GYM"
-	cont "in VIOLET CITY."
+	text "キキョウジムでもっと"
+	line "きたえなおすよ。"
 	done
 
 Route32UnusedText: ; unreferenced
-	text "The fishermen"
-	line "yelled at me for"
-	cont "bugging them…"
+	text "つりびとのじゃまをして"
+	line "おこられちゃった"
+	cont "んだよ……"
 	done
 
 Text_RoarIntro:
-	text "WROOOOAR!"
-	line "PEOPLE RUN WHEN I"
-
-	para "ROAR! BUT YOU"
-	line "CAME LOOKING!"
-
-	para "THAT PLEASES ME!"
-	line "NOW TAKE THIS!"
+	text "ガオーッ！"
+	line "おれがほえるとみんな"
+	cont "にげていくんだ！"
+	para "でもおまえは"
+	line "よってきた！"
+	para "うれしいぞ！"
+	line "これをやるよ！"
 	done
 
 Text_RoarOutro:
-	text "WROOOAR!"
-	line "IT'S ROAR!"
-
-	para "EVEN #MON RUN"
-	line "FROM A GOOD ROAR!"
+	text "ガオーッ！"
+	line "これがほえるだ！"
+	para "いいほえかたなら"
+	line "ポケモンだって"
+	cont "にげていくぞ！"
 	done
 
 MeetFriedaText:
-	text "FRIEDA: Yahoo!"
-	line "It's Friday!"
-
-	para "I'm FRIEDA of"
-	line "Friday!"
-
-	para "Nice to meet you!"
+	text "カネコ：イェーイ！"
+	line "きょうはきんようび！"
+	para "あたしはきんようびの"
+	line "カネコよ！"
+	para "よろしくね！"
 	done
 
 FriedaGivesGiftText:
-	text "Here's a POISON"
-	line "BARB for you!"
+	text "どくバリをあげるね！"
 	done
 
 FriedaGaveGiftText:
-	text "FRIEDA: Give it to"
-	line "a #MON that has"
-	cont "poison-type moves."
-
-	para "Oh!"
-
-	para "It's wicked!"
-
-	para "You'll be shocked"
-	line "how good it makes"
-	cont "poison moves!"
+	text "カネコ：どくタイプの"
+	line "わざをつかうポケモンに"
+	cont "もたせてね。"
+	para "おおっ！"
+	para "すごいわよ！"
+	para "どくタイプのわざが"
+	line "びっくりするくらい"
+	cont "つよくなるの！"
 	done
 
 FriedaFridayText:
-	text "FRIEDA: Hiya! What"
-	line "day do you like?"
-
-	para "I love Friday. No"
-	line "doubt about it!"
-
-	para "Don't you think"
-	line "it's great too?"
+	text "カネコ：やっほー！"
+	line "なんようびがすき？"
+	para "あたしはきんようび！"
+	line "ぜったいに！"
+	para "ステキだと"
+	line "おもわない？"
 	done
 
 FriedaNotFridayText:
-	text "FRIEDA: Isn't it"
-	line "Friday today?"
-
-	para "It's so boring"
-	line "when it's not!"
+	text "カネコ：きょうって"
+	line "きんようびじゃないの？"
+	para "きんようびじゃないと"
+	line "たいくつだわ！"
 	done
 
 Route32SignText:
-	text "ROUTE 32"
-
-	para "VIOLET CITY -"
-	line "AZALEA TOWN"
+	text "32ばんどうろ"
+	para "キキョウーヒワダ"
 	done
 
 Route32RuinsSignText:
-	text "RUINS OF ALPH"
-	line "EAST ENTRANCE"
+	text "アルフのいせき"
+	line "ひがしぐち"
 	done
 
 Route32UnionCaveSignText:
-	text "UNION CAVE"
-	line "AHEAD"
+	text "このさきつながりのどう"
 	done
 
 Route32_MapEvents:

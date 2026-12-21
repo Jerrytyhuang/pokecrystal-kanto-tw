@@ -199,163 +199,148 @@ CopycatSpinAroundMovementData:
 	step_end
 
 CopycatText_Male_1:
-	text "<PLAYER>: Hi! Do"
-	line "you like #MON?"
+	text "<PLAYER>：やあ！"
+	line "ポケモンすきかい？"
 
-	para "<PLAYER>: Uh, no, I"
-	line "just asked you."
+	para "<PLAYER>：いや "
+	line "ぼくがきいたんだよ。"
 
-	para "<PLAYER>: Huh?"
-	line "You're strange!"
+	para "<PLAYER>：えっ？"
+	line "へんなひとだなあ！"
 	done
 
 CopycatText_QuickMimicking:
-	text "COPYCAT: Hmm?"
-	line "Quit mimicking?"
+	text "モノマネむすめ：ん？"
+	line "まねをやめろって？"
 
-	para "But that's my"
-	line "favorite hobby!"
+	para "でもこれがいちばんの"
+	line "しゅみなんだもん！"
 	done
 
 CopycatText_Male_2:
-	text "<PLAYER>: Hi!"
-	line "I heard that you"
+	text "<PLAYER>：やあ！"
+	line "ピッピにんぎょうを"
+	cont "なくしたんだって？"
 
-	para "lost your favorite"
-	line "# DOLL."
+	para "<PLAYER>：みつけたら"
+	line "リニアパスを"
+	cont "くれるの？"
 
-	para "<PLAYER>: If I find"
-	line "it, you'll give me"
-	cont "a rail PASS?"
+	para "<PLAYER>：さがして"
+	line "きてあげるよ。"
 
-	para "<PLAYER>: I'll go"
-	line "find it for you."
-
-	para "You think you lost"
-	line "it when you went"
-	cont "to VERMILION CITY?"
+	para "クチバへいったときに"
+	line "なくしたと"
+	cont "おもうのかい？"
 	done
 
 CopycatText_Worried:
-	text "COPYCAT: Pardon?"
+	text "モノマネむすめ：えっ？"
 
-	para "I shouldn't decide"
-	line "what you should"
-	cont "do?"
+	para "ひとのやることかてに"
+	line "きめちゃダメって？"
 
-	para "But I'm really"
-	line "worried… What if"
-	cont "someone finds it?"
+	para "でもこころはいなの…"
+	line "もしだれかにひろわれたら"
+	cont "どうしよう？"
 	done
 
 CopycatText_GiveDoll:
-	text "COPYCAT: Yay!"
-	line "That's my CLEFAIRY"
-	cont "# DOLL!"
+	text "モノマネむすめ：やった！"
+	line "これこそわたくしの"
+	cont "ピッピにんぎょうよ！"
 
-	para "See the tear where"
-	line "the right leg is"
-
-	para "sewn on? That's"
-	line "proof!"
+	para "みぎあしのぬいめが"
+	line "そのたしかな"
+	cont "しょうこなの！"
 	done
 
 CopycatText_GivePass:
-	text "OK. Here's the"
-	line "MAGNET TRAIN PASS"
-	cont "like I promised!"
+	text "やくそくとおりこの"
+	line "リニアパスを"
+	cont "あなたにあげるわ！"
 	done
 
 CopycatText_ExplainPass:
-	text "COPYCAT: That's"
-	line "the PASS for the"
-	cont "MAGNET TRAIN."
+	text "モノマネむすめ：それが"
+	line "リニアパスよ。"
 
-	para "The rail company"
-	line "man gave me that"
-
-	para "when they tore"
-	line "down our old house"
-	cont "for the STATION."
+	para "むかし えきをつくるのに"
+	line "まえのいえをこわしたとき"
+	cont "もらったんだ。"
 	done
 
 CopycatText_Male_3:
-	text "<PLAYER>: Hi!"
-	line "Thanks a lot for"
-	cont "the rail PASS!"
+	text "<PLAYER>：やあ！"
+	line "パスありがとう！"
 
-	para "<PLAYER>: Pardon?"
+	para "<PLAYER>：なに？"
 
-	para "<PLAYER>: Is it"
-	line "that fun to mimic"
-	cont "my every move?"
+	para "<PLAYER>：まねまで"
+	line "するなんて"
+	cont "そんなにたのしいかい？"
 	done
 
 CopycatText_ItsAScream:
-	text "COPYCAT: You bet!"
-	line "It's a scream!"
+	text "モノマネむすめ：とうぜんよ！"
+	line "すごくたのしいわ！"
 	done
 
 CopycatText_Female_1:
-	text "<PLAYER>: Hi. You"
-	line "must like #MON."
+	text "<PLAYER>：やあ！"
+	line "ポケモンすきでしょ。"
 
-	para "<PLAYER>: No, not"
-	line "me. I asked you."
+	para "<PLAYER>：いや "
+	line "ぼくがきいたんだよ。"
 
-	para "<PLAYER>: Pardon?"
-	line "You're weird!"
+	para "<PLAYER>：えっ？"
+	line "へんなひとだなあ！"
 	done
 
 CopycatText_Female_2:
-	text "<PLAYER>: Hi. Did"
-	line "you really lose"
-	cont "your # DOLL?"
+	text "<PLAYER>：やあ！"
+	line "ピッピにんぎょうをほんとうに"
+	cont "なくしたのかい？"
 
-	para "<PLAYER>: You'll"
-	line "really give me a"
+	para "<PLAYER>：みつけたら"
+	line "ほんとうにパスを"
+	cont "くれるのかい？"
 
-	para "rail PASS if I"
-	line "find it for you?"
+	para "<PLAYER>：よし "
+	line "さがしてあげるよ！"
 
-	para "<PLAYER>: Sure,"
-	line "I'll look for it!"
-
-	para "You think you lost"
-	line "it when you were"
-	cont "in VERMILION?"
+	para "クチバへいったときに"
+	line "なくしたと"
+	cont "おもうのかい？"
 	done
 
 CopycatText_Female_3:
-	text "<PLAYER>: Thank you"
-	line "for the rail PASS!"
+	text "<PLAYER>：パスを"
+	line "ありがとう！"
 
-	para "<PLAYER>: …Pardon?"
+	para "<PLAYER>：…なに？"
 
-	para "<PLAYER>: Is it"
-	line "really that fun to"
-
-	para "copy what I say"
-	line "and do?"
+	para "<PLAYER>：ことばや"
+	line "うごきをまねするの"
+	cont "そんなにめんしろいかい？"
 	done
 
 CopycatsDodrioText1:
-	text "DODRIO: Gii giii!"
+	text "ドードリオ：ドード！"
 	done
 
 CopycatsDodrioText2:
-	text "MIRROR, MIRROR ON"
-	line "THE WALL, WHO'S"
+	text "かがみよきょう "
+	line "このよでいちばん"
 
-	para "THE FAIREST ONE OF"
-	line "ALL?"
+	para "うつくしいのはだれ？"
 	done
 
 CopycatsHouse2FDollText:
-	text "This is a rare"
-	line "#MON! Huh?"
+	text "めずらしいポケモン！"
+	line "……あれ？"
 
-	para "It's only a doll…"
+	para "ただのにんぎょうか…"
 	done
 
 CopycatsHouse2F_MapEvents:

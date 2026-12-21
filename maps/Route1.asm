@@ -81,31 +81,33 @@ Route1OakWalksToPlayerMovement:
 	step_end
 
 Route1OakWaitText:
-	text "OAK: Hey! Wait!"
-	line "Don't go out!"
+	text "オーキド：まて！"
+	line "そとへでるな！"
 	done
 
 Route1OakCloseText:
-	text "OAK: It's unsafe!"
-	para "Wild #MON live"
-	line "in tall grass!"
+	text "オーキド：あぶない！"
+
+	para "くさむらにはやせいの"
+	line "ポケモンがいる！"
 	done
 
 Route1OakCaughtText:
-	text "OAK: Whew..."
-	line "That was PIKACHU."
-	para "I caught it in a"
-	line "# BALL first."
+	text "オーキド：ふう……"
+	line "いまのはピカチュウだ。"
+
+	para "ボールでつかまえて"
+	line "おいたぞ。"
 	done
 
 Route1OakComeWithMeText:
-	text "OAK: Wild #MON"
-	line "can jump out anytime."
-	para "You need your own"
-	line "#MON for your"
-	cont "protection."
-	para "I know! Here, come"
-	line "with me!"
+	text "くさむらではいつでも"
+	line "ポケモンがとびだす。"
+
+	para "じぶんのポケモンで"
+	line "みをまもるんだ。"
+
+	para "そうだ！ついてこい！"
 	done
 
 DEF EVENT_ROUTE1_GOT_POTION EQU EVENT_BEAT_SCHOOLBOY_DANNY ; reused flag, trainer removed
@@ -137,38 +139,36 @@ Route1FruitTree:
 	fruittree FRUITTREE_ROUTE_1
 
 Route1ClerkText:
-	text "Hi! I work at a"
-	line "#MON MART."
-	para "It's a convenient"
-	line "shop, so please"
-	cont "visit us in"
-	cont "VIRIDIAN CITY."
-	para "I know, I'll give"
-	line "you a sample!"
-	cont "Here you go!"
+	text "やあ！フレンドリィ"
+	line "ショップのてんいんだよ"
+
+	para "トキワシティにも"
+	line "おみせがあるんだ。"
+
+	para "これみほんだけど"
+	line "もらってくれ！"
 	done
 
 Route1ClerkAfterText:
-	text "Please visit us in"
-	line "VIRIDIAN CITY!"
+	text "トキワのおみせにも"
+	line "あそびにきてね！"
 	done
 
 Route1YoungsterText:
-	text "See those ledges"
-	line "along the road?"
-	para "It's a bit scary,"
-	line "but you can jump"
-	cont "from them."
-	para "You can get back"
-	line "to PALLET TOWN"
-	cont "quicker that way."
+	text "みちのわきの"
+	line "だんさがみえるか？"
+
+	para "そこからとびおりれば"
+	line "ちかみちで"
+
+	para "マサラへもどれるぞ！"
 	done
 
 Route1SignText:
-	text "ROUTE 1"
+	text "1ばんどうろ"
 
-	para "PALLET TOWN -"
-	line "VIRIDIAN CITY"
+	para "マサラタウン ーー"
+	line "トキワシティ"
 	done
 
 Route1_MapEvents:

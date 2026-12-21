@@ -104,7 +104,7 @@ MeetMomTalkedScript:
 	sjump MeetMomScript
 
 PokegearName:
-	db "#GEAR@"
+	db "#ジーイーエーアール@"
 
 PlayersHouse1FReceiveItemStd:
 	jumpstd ReceiveItemScript
@@ -211,176 +211,154 @@ MomWalksBackMovement:
 	step_end
 
 ElmsLookingForYouText:
-	text "Oh, <PLAYER>…! Our"
-	line "neighbor, PROF."
+	text "あら <PLAYER>！"
+	line "おとなりのウツギはかせ"
 
-	para "ELM, was looking"
-	line "for you."
+	para "がよんでいたわよ。"
 
-	para "He said he wanted"
-	line "you to do some-"
-	cont "thing for him."
+	para "なにかたのみたい"
+	line "ことがあるみたい。"
 
-	para "Oh! I almost for-"
-	line "got! Your #MON"
+	para "そう！わすれるとこ！"
+	line "あなたのポケギア"
 
-	para "GEAR is back from"
-	line "the repair shop."
+	para "しゅうりから"
+	line "もどってきたわよ。"
 
-	para "Here you go!"
+	para "はい どうぞ！"
 	done
 
 MomGivesPokegearText:
-	text "#MON GEAR, or"
-	line "just #GEAR."
+	text "ポケモンギア "
+	line "りゃくしてポケギア。"
 
-	para "It's essential if"
-	line "you want to be a"
-	cont "good trainer."
+	para "りっぱなトレーナーに"
+	line "なるにはひっすの"
+	cont "どうぐよね。"
 
-	para "Oh, the day of the"
-	line "week isn't set."
+	para "あら ようびがまだ"
+	line "せっていされてないわ"
 
-	para "You mustn't forget"
-	line "that!"
+	para "わすれずにいれてね！"
 	done
 
 IsItDSTText:
-	text "Is it Daylight"
-	line "Saving Time now?"
+	text "いまサマータイム？"
 	done
 
 ComeHomeForDSTText:
-	text "Come home to"
-	line "adjust your clock"
+	text "サマータイムのとけい"
+	line "をかえたかったら"
 
-	para "for Daylight"
-	line "Saving Time."
+	para "いつでもおかあさんに"
+	line "いってね。"
 
-	para "By the way, do you"
-	line "know how to use"
-	cont "the PHONE?"
+	para "そうそう でんわの"
+	line "つかいかたはわかる？"
 	done
 
 KnowTheInstructionsText:
-	text "Don't you just"
-	line "turn the #GEAR"
-
-	para "on and select the"
-	line "PHONE icon?"
+	text "ポケギアをひらいて"
+	line "でんわのアイコンを"
+	cont "えらぶのよね？"
 	done
 
 DontKnowTheInstructionsText:
-	text "I'll read the"
-	line "instructions."
+	text "せつめいしょをみるわ"
 
-	para "Turn the #GEAR"
-	line "on and select the"
-	cont "PHONE icon."
+	para "ポケギアをひらいて"
+	line "でんわのアイコンね。"
 	done
 
 InstructionsNextText:
-	text "Phone numbers are"
-	line "stored in memory."
+	text "ばんごうはメモリに"
+	line "ほぞんされるわ。"
 
-	para "Just choose a name"
-	line "you want to call."
+	para "かけたいひとを"
+	line "えらぶだけでいいの。"
 
-	para "Gee, isn't that"
-	line "convenient?"
+	para "べんりねえ！"
 	done
 
 HurryUpElmIsWaitingText:
-	text "PROF.ELM is wait-"
-	line "ing for you."
+	text "ウツギはかせがまってる"
 
-	para "Hurry up, baby!"
+	para "いってらっしゃい！"
 	done
 
 SoWhatWasProfElmsErrandText:
-	text "So, what was PROF."
-	line "ELM's errand?"
+	text "そう ウツギはかせの"
+	line "たのみってそのこと？"
 
-	para "…"
+	para "……"
 
-	para "That does sound"
-	line "challenging."
+	para "たいへんそうねえ。"
 
-	para "But, you should be"
-	line "proud that people"
-	cont "rely on you."
+	para "でもたよられるなんて"
+	line "ほこらしいことよ。"
+	cont "<PLAYER> がんばれ"
 	done
 
 ImBehindYouText:
-	text "<PLAYER>, do it!"
+	text "おかあさんはいつでも"
 
-	para "I'm behind you all"
-	line "the way!"
+	para "おうえんしてるわ！"
+	line "おはよう<PLAY_G>！"
 	done
 
 NeighborMornIntroText:
-	text "Good morning,"
-	line "<PLAY_G>!"
+	text "あそびにきたわよ！"
 
-	para "I'm visiting!"
+	para "こんにちは<PLAY_G>！"
 	done
 
 NeighborDayIntroText:
-	text "Hello, <PLAY_G>!"
-	line "I'm visiting!"
+	text "あそびにきたわよ！"
+	line "こんばんは<PLAY_G>！"
 	done
 
 NeighborNiteIntroText:
-	text "Good evening,"
-	line "<PLAY_G>!"
+	text "あそびにきたわよ！"
 
-	para "I'm visiting!"
+	para "<PLAY_G> きいた？"
 	done
 
 NeighborText:
-	text "<PLAY_G>, have you"
-	line "heard?"
+	text "うちのむすめが"
+	line "ウツギはかせのじょしゅ"
 
-	para "My daughter is"
-	line "adamant about"
+	para "になりたいんだって。"
+	line "ポケモンがほんとうに"
 
-	para "becoming PROF."
-	line "ELM's assistant."
-
-	para "She really loves"
-	line "#MON!"
+	para "すきなのねえ！"
+	line "おかあさんのとくい"
 	done
 
 PlayersHouse1FStoveText:
-	text "Mom's specialty!"
+	text "りょうり！"
 
-	para "CINNABAR VOLCANO"
-	line "BURGER!"
+	para "グレンバーガーよ！"
 	done
 
 PlayersHouse1FSinkText:
-	text "The sink is spot-"
-	line "less. Mom likes it"
-	cont "clean."
+	text "ながしはピカピカ。"
+	line "きれいにしているわ。"
 	done
 
 PlayersHouse1FFridgeText:
-	text "Let's see what's"
-	line "in the fridge…"
+	text "れいぞうこをのぞいた"
 
-	para "FRESH WATER and"
-	line "tasty LEMONADE!"
+	para "おいしいみずと"
+	line "フルーツオレだ！"
 	done
 
 PlayersHouse1FTVText:
-	text "There's a movie on"
-	line "TV: Stars dot the"
+	text "テレビでえいが："
+	line "ほしぞらのした"
 
-	para "sky as two boys"
-	line "ride on a train…"
+	para "２にんのしょうねんが"
 
-	para "I'd better get"
-	line "rolling too!"
+	para "ぼうけんへ……"
 	done
 
 PlayersHouse1F_MapEvents:

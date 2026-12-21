@@ -1,10 +1,10 @@
-	db "PSI@" ; species name
-	dw 411, 1060 ; height, weight
+	db "ねんりき@" ; species name
+	dw 15, 480 ; height (dm), weight (hg)
 
-	db   "It has an IQ of"
-	next "5000. It calcu-"
-	next "lates many things"
+	db   "ちのうしすう5000。"
+	next "たたかいでゆうりに"
+	next "たつために"
 
-	page "in order to gain"
-	next "the edge in every"
-	next "battle.@"
+	page "つねにあたまのなかで"
+	next "けいさんをしている。"
+	next "きおくもばつぐんだ。@"

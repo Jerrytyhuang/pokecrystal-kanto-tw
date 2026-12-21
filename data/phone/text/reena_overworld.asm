@@ -1,45 +1,42 @@
 ReenaAskNumber1Text:
-	text "Not bad…"
-	line "It's something to"
+	text "まあまあね。まぐれ"
+	line "でもわたしにかつ"
+	cont "なんてやるじゃない"
+	cont "……"
 
-	para "beat me, even by"
-	line "an unlikely fluke…"
+	para "きにはいった！ばんごう"
+	line "よこしなさい！"
 
-	para "I like you! Give"
-	line "me your number!"
-
-	para "You can be my"
-	line "practice partner!"
+	para "とくべつにれんしゅう"
+	line "あいてにしてあげる"
 	done
 
 ReenaAskNumber2Text:
-	text "Give me your phone"
-	line "number!"
+	text "でんわばんごうを"
+	line "よこしなさい！"
 
-	para "You are going to"
-	line "be my practice"
-	cont "partner!"
+	para "わたしのれんしゅう"
+	line "あいてなのよ！"
 	done
 
 ReenaNumberAcceptedText:
-	text "Don't be too proud"
-	line "about beating me!"
+	text "かったからって"
+	line "ちょうしにのらないで！"
 
-	para "It was a fluke!"
+	para "あれはまぐれよ！"
 	done
 
 ReenaNumberDeclinedText:
-	text "I don't believe"
-	line "it! You're going"
-	cont "to regret this!"
+	text "しんじられない！"
+	line "あとでこうかいするわよ"
 	done
 
 ReenaPhoneFullText:
-	text "What? Your phone"
-	line "list has no room!"
+	text "えっ？でんわちょうに"
+	line "そらきがないの！？"
 	done
 
 ReenaRematchText:
-	text "What took you?"
-	line "Start right away!"
+	text "おそいじゃない！"
+	line "すぐはじめるわよ！"
 	done

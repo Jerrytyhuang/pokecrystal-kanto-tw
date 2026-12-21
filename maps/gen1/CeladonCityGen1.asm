@@ -81,136 +81,119 @@ CeladonCityG1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 CeladonCityG1LittleGirlScriptText:
-	text "I got my KOFFING"
-	line "from my friend!"
-	para "We get along now"
-	line "because I was"
-	cont "very nice to it!"
+	text "あたしの ドガースは"
+	line "ともだちにもらったの！"
+	para "やさしく してたから"
+	line "いまは とっても"
+	cont "なかよし なんだ！"
 	done
 
 CeladonCityG1Gramps1ScriptText:
-	text "Heheh! This GYM"
-	line "is great! It's"
-	cont "full of women!"
+	text "へへ！この ジムは"
+	line "さいこう だぜ！"
+	cont "なかはおんなのこだらけだ！"
 	done
 
 CeladonCityG1GirlScriptText:
-	text "The GAME CORNER"
-	line "is bad for our"
-	cont "city's image!"
+	text "ゲームコーナーは"
+	line "まちの いめーじを"
 	done
 
 CeladonCityG1Gramps2ScriptText:
-	text "Moan! I blew it"
-	line "all at the slots!"
-	para "I knew I should"
-	line "have cashed in my"
-	cont "coins for prizes!"
+	text "ああ！スロットで"
+	line "おかねを ぜんぶ"
+	para "コインを けいひんに"
+	line "かえれば よかった！"
 	done
 
 CeladonCityG1FisherScriptText:
-	text "This is my trusted"
-	line "pal, POLIWRATH!"
-	para "It evolved from"
-	line "POLIWHIRL when I"
-	cont "used WATER STONE!"
+	text "こいつは たよりになる"
+	line "ニョロボン だぜ！"
+	para "みずのいし で"
+	line "ニョロゾをしんかした！"
 	done
 
 CeladonCityG1Rocket1ScriptText:
-	text "What are you"
-	line "staring at?"
+	text "なに みてんだよ？"
 	done
 
 CeladonCityG1Rocket2ScriptText:
-	text "Keep out of TEAM"
-	line "ROCKET's way!"
+	text "ロケットだんのじゃまだ！"
 	done
 
 CeladonCityG1PoliwrathText:
-	text "POLIWRATH: Ribi"
-	line "twit!"
+	text "ニョロボン："
+	line "グォォォッ！"
 	done
 
 CeladonCityG1GiftText:
-	text "Oh, hi!"
-	para "I've seen you,"
-	line "but I never had a"
-	cont "chance to talk!"
-	para "Here's a gift for"
-	line "dropping by!"
+	text "やあ こんにちは！"
+	para "よく みかける けど"
+	line "なかなか はなす"
+	cont "きかいが なかったね！"
+	para "これは プレゼントさ。"
+	line "きてくれてありがとう！"
 	done
 
 CeladonCityG1TM41Text:
-	text "TM41 teaches"
-	line "THUNDERPUNCH!"
-	para "Please teach it"
-	line "to your #MON!"
+	text "わざマシン41 は"
+	line "かみなりパンチ だ！"
+	para "あなたの ポケモンに"
+	line "おぼえさせてね！"
 	done
 
 CeladonCityG1NoRoomText:
-	text "Oh, your pack is"
-	line "full of items!"
+	text "あら もちものが"
+	line "いっぱい みたいね！"
 	done
 
 CeladonCityG1SignText:
-	text "CELADON CITY"
-	line "The City of"
-	cont "Rainbow Dreams"
+	text "タマムシシティ"
+	line "にじいろ ゆめの まち"
 	done
 
 CeladonCityG1GymSignText:
-	text "CELADON CITY"
-	line "#MON GYM"
-	cont "LEADER: ERIKA"
-	para "The Nature Loving"
-	line "Princess!"
+	text "タマムシ ポケモンジム"
+	line "リーダー：エリカ"
+	para "しぜんをあいするおひめさま！"
 	done
 
 CeladonCityG1MansionSignText:
-	text "CELADON MANSION"
+	text "タマムシマンション"
 	done
 
 CeladonCityG1DeptStoreSignText:
-	text "Find what you"
-	line "need at CELADON"
-	cont "DEPT. STORE!"
+	text "ほしいものが なんでも"
+	line "タマムシデパート！"
 	done
 
 CeladonCityG1TrainerTips2Text:
-	text "TRAINER TIPS"
-	para "GUARD SPEC."
-	line "protects #MON"
-	cont "against SPECIAL"
-	cont "attacks like fire"
-	cont "and water!"
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	text "トレーナーの ヒント"
+	para "エフェクトガードは"
+	line "ほのおや みずなどの"
+	cont "こうげきからまもるぞ！"
+	para "タマムシデパートで"
+	line "どうぐを かおう！"
 	done
 
 CeladonCityG1PrizeSignText:
-	text "Coins exchanged"
-	line "for prizes!"
-	cont "PRIZE EXCHANGE"
+	text "コインとけいひんこうかん！"
+	line "けいひんこうかんじょ"
 	done
 
 CeladonCityG1GameCornerSignText:
-	text "ROCKET GAME CORNER"
-	line "The playground"
-	cont "for grown-ups!"
+	text "ロケットゲームコーナー"
+	line "おとなの あそびば！"
 	done
 
 CeladonCityG1TrainerTips1Text:
-	text "TRAINER TIPS"
-	para "X ACCURACY boosts"
-	line "the accuracy of"
-	cont "techniques!"
-	para "DIRE HIT jacks up"
-	line "the likelihood of"
-	cont "critical hits!"
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	text "トレーナーの ヒント"
+	para "ヨクアタールは わざの"
+	line "めいちゅうりつをあげる！"
+	para "クリティカットは"
+	line "きゅうしょりつをあげる！"
+	para "タマムシデパートで"
+	line "どうぐを かおう！"
 	done
 CeladonCityGen1_MapEvents:
 	db 0, 0 ; filler

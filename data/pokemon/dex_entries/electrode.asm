@@ -1,10 +1,10 @@
-	db "BALL@" ; species name
-	dw 311, 1470 ; height, weight
+	db "ボール@" ; species name
+	dw 12, 666 ; height (dm), weight (hg)
 
-	db   "The more energy it"
-	next "charges up, the"
-	next "faster it gets."
+	db   "でんきエネルギーを"
+	next "ためるほどに"
+	next "スピードはますのに"
 
-	page "But this also"
-	next "makes it more"
-	next "likely to explode.@"
+	page "そのぶん"
+	next "だいばくはつしやすく"
+	next "なってしまう。@"

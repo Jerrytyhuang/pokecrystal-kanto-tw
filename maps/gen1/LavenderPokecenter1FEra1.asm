@@ -16,16 +16,15 @@ LavenderPokecenterG1LittleGirlScript:
 	jumptextfaceplayer LavenderPokecenterG1LittleGirlScriptText
 
 LavenderPokecenterG1GentlemanScriptText:
-	text "TEAM ROCKET will"
-	line "do anything for"
-	cont "the sake of gold!"
+	text "ロケットだんはきんのため"
+	line "ならなんでもするんだ！"
 	done
 
 LavenderPokecenterG1LittleGirlScriptText:
-	text "I saw CUBONE's"
-	line "mother die trying"
-	cont "to escape from"
-	cont "TEAM ROCKET!"
+	text "カラカラのおははさんが"
+	line "よ "
+	cont "ロケットだんからにげて"
+	cont "しんだのをみたんだ！"
 	done
 LavenderPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

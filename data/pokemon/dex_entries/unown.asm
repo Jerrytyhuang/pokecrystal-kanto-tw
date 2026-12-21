@@ -1,10 +1,10 @@
-	db "SYMBOL@" ; species name
-	dw 108, 110 ; height, weight
+	db "シンボル@" ; species name
+	dw 5, 50 ; height (dm), weight (hg)
 
-	db   "Because different"
-	next "types of UNOWN"
-	next "exist, it is said"
+	db   "いろいろなかたちのもじが"
+	next "みつかっており "
+	next "それぞれがちがう"
 
-	page "that they must"
-	next "have a variety of"
-	next "abilities.@"
+	page "ふしぎなのうちからを"
+	next "もっているのではない"
+	next "かとかんがえられている。@"

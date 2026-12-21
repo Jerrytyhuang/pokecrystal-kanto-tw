@@ -247,169 +247,127 @@ DudeMovementData2b:
 	step_end
 
 CatchingTutorialBoxFullText:
-	text "#MON hide in"
-	line "the grass. Who"
-
-	para "knows when they'll"
-	line "pop out…"
+	text "ポケモンは くさむらに"
+	line "かくれて いるぞ。"
+	para "いつ とびだすか"
+	line "わからない からな…"
 	done
 
 CatchingTutorialIntroText:
-	text "I've seen you a"
-	line "couple times. How"
-
-	para "many #MON have"
-	line "you caught?"
-
-	para "Would you like me"
-	line "to show you how to"
-	cont "catch #MON?"
+	text "なんどか みたぞ。"
+	para "なんびき つかまえた？"
+	line "まだ なら"
+	para "つかまえかたを"
+	line "みせて やろうか？"
+	cont "どうだい？"
 	done
 
 CatchingTutorialDebriefText:
-	text "That's how you do"
-	line "it."
-
-	para "If you weaken them"
-	line "first, #MON are"
-	cont "easier to catch."
+	text "こうして つかまえる。"
+	para "さきに たいりょくを へらすと"
+	line "つかまえ やすく"
+	cont "なる ぞ。"
 	done
 
 CatchingTutorialDeclinedText:
-	text "Oh. Fine, then."
-
-	para "Anyway, if you"
-	line "want to catch"
-
-	para "#MON, you have"
-	line "to walk a lot."
+	text "そうか わかった。"
+	para "たくさん あるいて"
+	line "さがして みろよ。"
 	done
 
 CatchingTutorialRepeatText:
-	text "Huh? You want me"
-	line "to show you how to"
-	cont "catch #MON?"
+	text "え？ つかまえかたを"
+	line "みせて ほしいのか？"
 	done
 
 Route29YoungsterText:
-	text "Yo. How are your"
-	line "#MON?"
-
-	para "If they're weak"
-	line "and not ready for"
-
-	para "battle, keep out"
-	line "of the grass."
+	text "よっ。"
+	line "ポケモンは げんきか？"
+	para "よわって いるなら"
+	line "むりをして"
+	cont "くさむらへはいるなよ。"
 	done
 
 Route29TeacherText:
-	text "See those ledges?"
-	line "It's scary to jump"
-	cont "off them."
-
-	para "But you can go to"
-	line "NEW BARK without"
-
-	para "walking through"
-	line "the grass."
+	text "あのがけ みえるか？"
+	line "とびおりるのは"
+	cont "こわい よな。"
+	para "でも くさむらを"
+	line "とおらずに ワカバへ"
+	cont "いける ぞ。"
 	done
 
 Route29FisherText:
-	text "I wanted to take a"
-	line "break, so I saved"
-
-	para "to record my"
-	line "progress."
+	text "ちょっと きゅうけい"
+	line "するから レポート"
+	cont "かいて おいたぞ。"
 	done
 
 Route29CooltrainerMText_WaitingForDay: ; unreferenced
-	text "I'm waiting for"
-	line "#MON that"
-
-	para "appear only in the"
-	line "daytime."
+	text "ひるまに しか"
+	line "でない ポケモンを"
+	cont "まって いるんだ。"
 	done
 
 Route29CooltrainerMText_WaitingForNight:
-	text "I'm waiting for"
-	line "#MON that"
-
-	para "appear only at"
-	line "night."
+	text "よるに しか"
+	line "でない ポケモンを"
+	cont "まって いるんだ。"
 	done
 
 Route29CooltrainerMText_WaitingForMorning:
-	text "I'm waiting for"
-	line "#MON that"
-
-	para "appear only in the"
-	line "morning."
+	text "あさに しか"
+	line "でない ポケモンを"
+	cont "まって いるんだ。"
 	done
 
 MeetTuscanyText:
-	text "TUSCANY: I do be-"
-	line "lieve that this is"
-
-	para "the first time"
-	line "we've met?"
-
-	para "Please allow me to"
-	line "introduce myself."
-
-	para "I am TUSCANY of"
-	line "Tuesday."
+	text "ヒコ「はじめまして"
+	line "かな？"
+	cont "ぼくです。"
+	para "しょうかい します。"
+	line "ぼくは"
+	para "かようびの"
+	line "ヒコ です。"
 	done
 
 TuscanyGivesGiftText:
-	text "By way of intro-"
-	line "duction, please"
-
-	para "accept this gift,"
-	line "a PINK BOW."
+	text "あった きねんに"
+	line "ピンクのリボン"
+	cont "どうぞ。"
 	done
 
 TuscanyGaveGiftText:
-	text "TUSCANY: Wouldn't"
-	line "you agree that it"
-	cont "is most adorable?"
-
-	para "It strengthens"
-	line "normal-type moves."
-
-	para "I am certain it"
-	line "will be of use."
+	text "ヒコ「かわいい"
+	line "だろう？"
+	para "ノーマル タイプの"
+	line "わざが つよくなる。"
+	para "きっと やくだつと"
+	line "おもう よ。"
 	done
 
 TuscanyTuesdayText:
-	text "TUSCANY: Have you"
-	line "met MONICA, my"
-	cont "older sister?"
-
-	para "Or my younger"
-	line "brother, WESLEY?"
-
-	para "I am the second of"
-	line "seven children."
+	text "ヒコ「おねえちゃんの"
+	line "ツキコに あった？"
+	para "おとうとの ミズオは？"
+	para "ぼくは 7にんきょうだい"
+	line "の 2ばんめ さ。"
 	done
 
 TuscanyNotTuesdayText:
-	text "TUSCANY: Today is"
-	line "not Tuesday. That"
-	cont "is unfortunate…"
+	text "ヒコ「きょうは"
+	line "かようび じゃないね。"
+	cont "ざんねん…"
 	done
 
 Route29Sign1Text:
-	text "ROUTE 29"
-
-	para "CHERRYGROVE CITY -"
-	line "NEW BARK TOWN"
+	text "29ばん どうろ"
+	para "ヨシノ ー ワカバ"
 	done
 
 Route29Sign2Text:
-	text "ROUTE 29"
-
-	para "CHERRYGROVE CITY -"
-	line "NEW BARK TOWN"
+	text "29ばん どうろ"
+	para "ヨシノ ー ワカバ"
 	done
 
 Route29_MapEvents:

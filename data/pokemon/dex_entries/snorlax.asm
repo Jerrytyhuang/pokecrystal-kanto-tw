@@ -1,10 +1,10 @@
-	db "SLEEPING@" ; species name
-	dw 611, 10140 ; height, weight
+	db "いねむり@" ; species name
+	dw 21, 4600 ; height (dm), weight (hg)
 
-	db   "This #MON's"
-	next "stomach is so"
-	next "strong, even"
+	db   "とてもじょうぶないぶくろを"
+	next "もっているので "
+	next "カビがはえたり"
 
-	page "eating moldy or"
-	next "rotten food will"
-	next "not affect it.@"
+	page "くさったものを"
+	next "まちがってたべても"
+	next "はらをこわさない。@"

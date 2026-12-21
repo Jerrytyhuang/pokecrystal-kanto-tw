@@ -57,77 +57,77 @@ Route3MtMoonSquareSign:
 	jumptext Route3MtMoonSquareSignText
 
 FirebreatherOtisSeenText:
-	text "Ah! The weather's"
-	line "as fine as ever."
+	text "ああ！あいかわらず"
+	line "いいてんきだね。"
 	done
 
 FirebreatherOtisBeatenText:
-	text "It's sunny, but"
-	line "I'm all wet…"
+	text "はれなのに"
+	line "びしょぬれだよ…"
 	done
 
 FirebreatherOtisAfterBattleText:
-	text "When it rains,"
-	line "it's hard to get"
-	cont "ignition…"
+	text "あめのひは"
+	line "ひがつき"
+	cont "にくいんだ…"
 	done
 
 YoungsterWarrenSeenText:
-	text "Hmmm… I don't know"
-	line "what to do…"
+	text "うーん…どうしよう"
+	line "わからないよ…"
 	done
 
 YoungsterWarrenBeatenText:
-	text "I knew I'd lose…"
+	text "まけるとおもったよ…"
 	done
 
 YoungsterWarrenAfterBattleText:
-	text "You looked strong."
+	text "つよそうだな。"
 
-	para "I was afraid to"
-	line "take you on…"
+	para "たたかうのは"
+	line "やめておくよ…"
 	done
 
 YoungsterJimmySeenText:
-	text "I can run like the"
-	line "wind!"
+	text "かぜのように"
+	line "はやくはしるぜ！"
 	done
 
 YoungsterJimmyBeatenText:
-	text "Blown away!"
+	text "ふきとばされた！"
 	done
 
 YoungsterJimmyAfterBattleText:
-	text "I wear shorts the"
-	line "whole year round."
+	text "いちねんちゅう"
+	line "たんぱんさ。"
 
-	para "That's my fashion"
-	line "policy."
+	para "これがオレの"
+	line "ポリシーだ。"
 	done
 
 FirebreatherBurtSeenText:
-	text "Step right up and"
-	line "take a look!"
+	text "よってらっしゃい"
+	line "みてらっしゃい！"
 	done
 
 FirebreatherBurtBeatenText:
-	text "Yow! That's hot!"
+	text "あつっ！"
 	done
 
 FirebreatherBurtAfterBattleText:
-	text "The greatest fire-"
-	line "breather in KANTO,"
-	cont "that's me."
+	text "カントーいちの"
+	line "ひふきおとこ"
+	cont "それがオレだ。"
 
-	para "But not the best"
-	line "trainer…"
+	para "トレーナーでは"
+	line "いちばんじゃないけど…"
 	done
 
 Route3MtMoonSquareSignText:
-	text "MT.MOON SQUARE"
+	text "おつきみやまひろば"
 
-	para "Just go up the"
-	line "stairs."
+	para "かいだんをのぼるだけ"
+	line "だぞ。"
 	done
 
 Route3_MapEvents:

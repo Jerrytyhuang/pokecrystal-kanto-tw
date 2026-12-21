@@ -44,43 +44,37 @@ WardensHouseG1WardenScript:
 
 
 WardensHouseG1DisplayText:
-	text "#MON photos"
-	line "and fossils."
+	text "ポケモンの しゃしんと"
+	line "かせきが ある。"
 	done
 
 WardensHouseG1MumbleText:
-	text "WARDEN: Hif fuff"
-	line "hefifoo!"
-	para "Ha lof ha feef ee"
-	line "hafahi ho. Heff"
-	cont "hee fwee!"
+	text "えんちょう：ヒッホッ"
+	line "ヘヒホッ！"
+	para "ハッハヒイ"
+	line "ハハヒホ。"
+	cont "ヘヒホッイ！"
 	done
 
 WardensHouseG1GaveTeethText:
-	text "<PLAYER> gave the"
-	line "GOLD TEETH to the"
-	cont "WARDEN!"
-	para "The WARDEN popped"
-	line "in his teeth!"
+	text "<PLAYER>はきんのいればを"
+	line "えんちょうにわたした！"
+	para "えんちょうは いればを"
+	line "はめた！"
 	done
 
 WardensHouseG1ThanksText:
-	text "WARDEN: Thanks,"
-	line "kid! No one could"
-	cont "understand a word"
-	cont "that I said."
-	para "Let me give you"
-	line "something for"
-	cont "your trouble."
+	text "えんちょう：ありがとう"
+	line "ボウズ！ だれにも"
+	cont "ことばがつうじなくてな！"
+	para "これをおれいにやろう！"
 	done
 
 WardensHouseG1StrengthText:
-	text "WARDEN: HM04"
-	line "teaches STRENGTH!"
-	para "It lets #MON"
-	line "move boulders"
-	cont "when you're"
-	cont "outside of battle."
+	text "えんちょう：ひでん04"
+	line "は かいりきだ！"
+	para "おおきな いわも"
+	line "うごかせるぞ！"
 	done
 WardensHouseEra1_MapEvents:
 	db 0, 0 ; filler

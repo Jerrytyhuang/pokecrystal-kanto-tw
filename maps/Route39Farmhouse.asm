@@ -94,102 +94,92 @@ FarmhouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 FarmerMText_SickCow:
-	text "My MILTANK ain't"
-	line "givin' me milk"
-	cont "n'more."
+	text "うちのミルタンクが"
+	line "ミルクをださないんだ。"
 
-	para "This here FARM's"
-	line "got famous milk."
+	para "ここのミルクは"
+	line "すごくゆうめいで"
+	cont "みんなほしがるのにな。"
 
-	para "Most everyone"
-	line "wants a drink."
-
-	para "It'll give me lots"
-	line "o' milk if'n I"
-
-	para "feed it lots o'"
-	line "BERRIES, I reckon."
+	para "きのみをたくさん"
+	line "あげればまたいっぱいの"
+	cont "ミルクをだすはずさ。"
 	done
 
 FarmerMText_BuyMilk:
-	text "How'd you like my"
-	line "MOOMOO MILK?"
+	text "モーモーミルクを"
+	line "いっぽんどうだい？"
 
-	para "It's my pride and"
-	line "joy, there."
+	para "わしじまんの"
+	line "かんばんミルクだよ。"
 
-	para "Give it to #MON"
-	line "to restore HP!"
+	para "ポケモンにのませれば"
+	line "たいりょくがかいふくする！"
 
-	para "I'll give it to ya"
-	line "fer just ¥{d:ROUTE39FARMHOUSE_MILK_PRICE}."
+	para "いっぽんたったの円ディー:アールオー"
+	line "ユーティーイー39エフエーアールエ"
+	cont "ムエイチオーユーエスイーエムアイエ"
+	cont "ルケーピーアールアイシーイーだよ。"
 	done
 
 FarmerMText_GotMilk:
-	text "Here ya go!"
-	line "Drink up'n enjoy!"
+	text "はいよ！"
+	line "おいしくのんでね！"
 	done
 
 FarmerMText_NoMoney:
-	text "Sorry, there."
-	line "No cash, no sale!"
+	text "わるいが"
+	line "おかねがたりないぞ！"
 	done
 
 FarmerMText_NoRoom:
-	text "I reckon yer"
-	line "PACK's full."
+	text "もちものが"
+	line "いっぱいみたいだね。"
 	done
 
 FarmerMText_NoSale:
-	text "You don't want it?"
-	line "Come again, hear?"
+	text "かわないのかい？"
+	line "またおいでよ！"
 	done
 
 FarmerMText_Milking:
-	text "I best go do my"
-	line "milkin'."
+	text "ミルクしぼりに"
+	line "いこうかな。"
 	done
 
 FarmerFText_InTrouble:
-	text "Our milk even goes"
-	line "out to KANTO."
+	text "ここのミルクは"
+	line "カントーにもだしてる。"
 
-	para "So if our own"
-	line "MILTANK won't give"
-
-	para "us any milk, we're"
-	line "in trouble."
+	para "ミルタンクがださないと"
+	line "こまってしまう"
+	cont "んだよなあ。"
 	done
 
 FarmerFText_HealedMiltank:
-	text "You fixed our"
-	line "MILTANK, hon. Now"
+	text "ミルタンクをなおして"
+	line "くれたな！またミルクが"
+	cont "とれるようになったよ。"
 
-	para "it gives MOOMOO"
-	line "MILK again."
-
-	para "Here's somethin'"
-	line "fer your trouble."
+	para "おれいにこれを"
+	line "うけとっておくれ。"
 	done
 
 Text_ReceivedTM13: ; unreferenced
-	text "<PLAYER> received"
-	line "TM13."
+	text "<PLAYER>は"
+	line "わざマシン13をえた！"
 	done
 
 FarmerFText_SnoreSpeech:
-	text "That there's"
-	line "SNORE."
+	text "なかみは"
+	line "いびきだよ。"
 
-	para "It's a rare move"
-	line "that only works"
+	para "ねむっているときに"
+	line "つかえるめずらしい"
+	cont "わざなんだ。"
 
-	para "while the #MON"
-	line "is asleep."
-
-	para "You best think how"
-	line "you ought to use"
-	cont "it, hon."
+	para "うまくいかして"
+	line "つかってみなよ。"
 	done
 
 Route39Farmhouse_MapEvents:

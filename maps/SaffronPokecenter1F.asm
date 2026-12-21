@@ -40,73 +40,48 @@ SaffronPokecenter1FYoungsterScript:
 	jumptextfaceplayer SaffronPokecenter1FYoungsterText
 
 SaffronPokecenter1FTeacherText:
-	text "What are JOHTO's"
-	line "#MON CENTERS"
-	cont "like?"
+	text "ジョウトのセンターは"
+	line "どんなかんじなのかしら"
 
-	para "…Oh, I see. So"
-	line "they're not much"
+	para "……なるほど ここ"
+	line "とあまりかわらないの"
 
-	para "different from the"
-	line "ones in KANTO."
-
-	para "I can go to JOHTO"
-	line "without worrying,"
-	cont "then!"
+	para "それならやすこころして"
+	line "ジョウトへたびだてるわ"
 	done
 
 SaffronPokecenter1FTeacherMobileText:
-	text "What are JOHTO's"
-	line "#MON CENTERS"
-	cont "like?"
+	text "ジョウトのセンターは"
+	line "どんなかんじなのかしら"
 
-	para "…Oh, I see."
-	line "So they let you"
+	para "……へえ とおくのひとと"
+	line "つうしんできるんだ！"
 
-	para "link with people"
-	line "far away?"
-
-	para "Then I'll get my"
-	line "friend in JOHTO to"
-
-	para "catch a MARILL and"
-	line "trade it to me!"
+	para "ジョウトのともだちに"
+	line "マリルをたのもうかな！"
 	done
 
 SaffronPokecenter1FFisherText:
-	text "I just happened to"
-	line "come through ROCK"
-
-	para "TUNNEL. There was"
-	line "some commotion at"
-	cont "the POWER PLANT."
+	text "さっきイワヤマをとおっ"
+	line "たらはつでんしょのほうで"
+	cont "なんかさわぎがあったよ。"
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "Caves collapse"
-	line "easily."
+	text "どうくつはくずれやすいのさ"
 
-	para "Several caves have"
-	line "disappeared in the"
+	para "ここすうねんでハナダの"
+	line "どうくつみたいにきえた"
+	cont "ばしょもあるからな。"
 
-	para "past few years,"
-	line "like the one out-"
-	cont "side CERULEAN."
-
-	para "As a pro HIKER,"
-	line "that's common"
-	cont "knowledge."
+	para "プロのとうやまかには"
+	line "じょうしきだぜ。"
 	done
 
 SaffronPokecenter1FYoungsterText:
-	text "SILPH CO.'s HEAD"
-	line "OFFICE and the"
-
-	para "MAGNET TRAIN STA-"
-	line "TION--they're the"
-
-	para "places to see in"
-	line "SAFFRON."
+	text "シルフほんしゃとリニアえき"
+	line "はヤマブキの"
+	cont "みどころだぞ。"
 	done
 
 SaffronPokecenter1F_MapEvents:

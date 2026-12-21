@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 200, 20 ; height, weight
+	db "わたくさ@" ; species name
+	dw 6, 10 ; height (dm), weight (hg)
 
-	db   "As soon as it"
-	next "rains, it closes"
-	next "its flower and"
+	db   "あめがふりだすと"
+	next "すぐにあたまのはなを"
+	next "ぴたりととじて "
 
-	page "hides in the shade"
-	next "of a tree to avoid"
-	next "getting wet.@"
+	page "からだがぬれないように"
+	next "おおきなきのしたで"
+	next "あめやどりをする。@"

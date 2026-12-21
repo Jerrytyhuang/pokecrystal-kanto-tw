@@ -1,10 +1,10 @@
-	db "STRINGSPIT@" ; species name
-	dw 108, 190 ; height, weight
+	db "いとはき@" ; species name
+	dw 5, 85 ; height (dm), weight (hg)
 
-	db   "If prey becomes"
-	next "ensnared in its"
-	next "nest of spun"
+	db   "えものがすにひっかかる"
+	next "と じっとうごかずに"
+	next "そのまままちつづけ "
 
-	page "string, it waits"
-	next "motionlessly until"
-	next "it becomes dark.@"
+	page "よるになってあたりが"
+	next "くらくなってから"
+	next "ようやくうごきだす。@"

@@ -73,63 +73,59 @@ MountMortarB1FHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_MOUNT_MORTAR_B1F_HIDDEN_MAX_REVIVE
 
 MountMortarB1FKiyoIntroText:
-	text "Hey!"
+	text "おおっ！"
 
-	para "I am the KARATE"
-	line "KING!"
+	para "わしはカラテだいおう！"
 
-	para "I train alone here"
-	line "in the dark!"
+	para "このくらやみのなかで"
+	line "しゅぎょうしている！"
 
-	para "You!"
-	line "Battle with me!"
+	para "そこのおまえ！"
+	line "わしとしょうぶせよ！"
 
-	para "Hwaaarggh!"
+	para "せいあああーっ！"
 	done
 
 MountMortarB1FKiyoWinText:
-	text "Waaaarggh!"
-	line "I'm beaten!"
+	text "ぬわあああっ！"
+	line "まけたーっ！"
 	done
 
 MountMortarB1FTyrogueRewardText:
-	text "I… I'm crushed…"
+	text "ま まけてしまった……"
 
-	para "My training is"
-	line "still not enough…"
+	para "まだまだしゅぎょうが"
+	line "たりぬということか……"
 
-	para "But a loss is a"
-	line "loss. I admit it."
+	para "だがまけはまけだ "
+	line "いさぎよくみとめよう。"
 
-	para "As proof that you"
-	line "defeated me, I'll"
-
-	para "give you a rare"
-	line "fighting #MON."
+	para "かったあかしに"
+	line "めずらしいかくとう"
+	cont "ポケモンをやろう。"
 	done
 
 MountMortarB1FReceiveMonText:
-	text "<PLAYER> received"
-	line "TYROGUE."
+	text "<PLAYER>は"
+	line "バルキーをもらった！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "TYROGUE is a"
-	line "fighting-type."
+	text "バルキーはかくとう"
+	line "タイプのポケモンだ。"
 
-	para "It evolves into a"
-	line "tougher #MON."
+	para "もっとつよいポケモンに"
+	line "しんかするぞ。"
 
-	para "Keep up the hard"
-	line "work. I'll keep"
-	cont "training too."
+	para "これからもがんばって。"
+	line "わしもきたえなおすぞ。"
 
-	para "Farewell!"
+	para "さらばじゃ！"
 	done
 
 MountMortarB1FKiyoFullPartyText:
-	text "You have no room"
-	line "in your party!"
+	text "てもちのポケモンが"
+	line "いっぱいじゃ！"
 	done
 
 MountMortarB1F_MapEvents:

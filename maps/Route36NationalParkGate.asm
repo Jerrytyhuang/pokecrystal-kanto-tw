@@ -474,378 +474,307 @@ Route36NationalParkGatePlayerWaitWithContestantsMovement:
 	step_end
 
 Route36NationalParkGateOfficer1AskToParticipateText:
-	text "Today's @"
+	text "きょうは@"
 	text_ram wStringBuffer3
-	text "."
-	line "That means the"
+	text "。"
+	line "つまりむしとりたいかいの"
+	cont "かいさいひです。"
 
-	para "Bug-Catching Con-"
-	line "test is on today."
+	para "ルールはかんたん。"
+	line "ポケモンを1ひきつれて"
 
-	para "The rules are sim-"
-	line "ple."
+	para "むしポケモンをつかまえ"
+	line "てんすうをきそいます。"
 
-	para "Using one of your"
-	line "#MON, catch a"
-
-	para "bug #MON to be"
-	line "judged."
-
-	para "Would you like to"
-	line "give it a try?"
+	para "さんかしますか？"
 	done
 
 Route36NationalParkGateOfficer1GiveParkBallsText:
-	text "Here are the PARK"
-	line "BALLS for the"
-	cont "Contest."
+	text "たいかいせんようの"
+	line "パークボールをどうぞ"
 	done
 
 Route36NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER> received"
-	line "{d:BUG_CONTEST_BALLS} PARK BALLS."
+	text "<PLAYER>はディー:ビーユージーシー"
+	line "オーエヌティーイーエスティービーエー"
+	cont "エルエルエスこもらった！"
 	done
 
 Route36NationalParkGateOfficer1ExplainsRulesText:
-	text "The person who"
-	line "gets the strong-"
-	cont "est bug #MON"
-	cont "is the winner."
+	text "いちばんつよいむしポケモン"
+	line "をつかまえたらゆうしょうです"
 
-	para "You have {d:BUG_CONTEST_MINUTES}"
-	line "minutes."
+	para "せいげんじかんはディー:ビーユージー"
+	line "シーオーエヌティーイーエスティーエ"
+	cont "ムアイエヌユーティーイーエスぷんで"
+	cont "す。"
 
-	para "If you run out of"
-	line "PARK BALLS, you're"
-	cont "done."
+	para "ボールがなくなっても"
+	line "しゅうりょうとなります。"
 
-	para "You can keep the"
-	line "last #MON you"
-	cont "catch as your own."
+	para "さいごにつかまえた"
+	line "ポケモンはもらえます"
 
-	para "Go out and catch"
-	line "the strongest bug"
-
-	para "#MON you can"
-	line "find!"
+	para "さいきょうのむしポケモンを"
+	line "つかまえてくださいね！"
 	done
 
 Route36NationalParkGateOfficer1AskToUseFirstMonText:
-	text "Uh-oh…"
+	text "おっと……"
+	line "2ひきいじょうのポケモンを"
+	cont "おもちですね。"
 
-	para "You have more than"
-	line "one #MON."
-
-	para "You'll have to use"
+	para "さきあたまの"
 	line "@"
 	text_ram wStringBuffer3
-	text ", the"
+	text "だけでさんかとなります"
 
-	para "first #MON in"
-	line "your party."
-
-	para "Is that OK with"
-	line "you?"
+	para "よろしいですか？"
 	done
 
 Route36NationalParkGateOfficer1WellHoldYourMonText:
-	text "Fine, we'll hold"
-	line "your other #MON"
-	cont "while you compete."
+	text "ではたいかいのあいだ"
+	line "ほかのポケモンを"
+	cont "おあずかりします。"
 	done
 
 Route36NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>'s #MON"
-	line "were left with the"
-	cont "CONTEST HELPER."
+	text "<PLAYER>はポケモン"
+	line "をかかりいんに"
+	cont "あずけた。"
 	done
 
 Route36NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "Please choose the"
-	line "#MON to be used"
-
-	para "in the Contest,"
-	line "then come see me."
+	text "さんかするポケモンを"
+	line "えらんでから"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1TakePartInFutureText:
-	text "OK. We hope you'll"
-	line "take part in the"
-	cont "future."
+	text "わかりました。"
+	line "またさんかしてね。"
 	done
 
 Route36NationalParkGateOfficer1FirstMonCantBattleText:
-	text "Uh-oh…"
-	line "The first #MON"
+	text "おっと……"
+	line "さきあたまのポケモンが"
+	cont "たたかえません。"
 
-	para "in your party"
-	line "can't battle."
-
-	para "Please switch it"
-	line "with the #MON"
-
-	para "you want to use,"
-	line "then come see me."
+	para "べつのポケモンを"
+	line "えらんでから"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
-	text "Uh-oh…"
-	line "Both your party"
+	text "おっと……"
+	line "てもちもボックスも"
+	cont "いっぱいですね。"
 
-	para "and your PC BOX"
-	line "are full."
+	para "むしポケモンをとって"
+	line "もあずかれません。"
 
-	para "You have no room"
-	line "to put the bug"
-	cont "#MON you catch."
-
-	para "Please make room"
-	line "in your party or"
-
-	para "your PC BOX, then"
-	line "come see me."
+	para "そらきをつくってから"
+	line "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
-	text "Uh-oh…"
-	line "You have an EGG as"
+	text "おっと……"
+	line "さきあたまがタマゴです。"
 
-	para "the first #MON"
-	line "in your party."
-
-	para "Please switch it"
-	line "with the #MON"
-
-	para "you want to use,"
-	line "then come see me."
+	para "べつのポケモンを"
+	line "えらんでから"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1WantToFinishText:
-	text "You still have @"
+	text "あとのこり@"
 	text_ram wStringBuffer3
-	text_start
-	line "minute(s) left."
-
-	para "Do you want to"
-	line "finish now?"
+	text "ぷんです。"
+	line "ここでしゅうりょうしますか？"
 	done
 
 Route36NationalParkGateOfficer1WaitHereForAnnouncementText:
-	text "OK. Please wait"
-	line "here for the"
-
-	para "announcement of"
-	line "the winners."
+	text "ではけっかはっぴょうまで"
+	line "おまちください。"
 	done
 
 Route36NationalParkGateOfficer1OkGoFinishText:
-	text "OK. Please go back"
-	line "outside and finish"
-	cont "up."
+	text "ではこうえんにもどって"
+	line "つづけてください。"
 	done
 
 Route36NationalParkGateOfficer1ContestIsOverText:
-	text "Today's Contest is"
-	line "over. We hope you"
-
-	para "will participate"
-	line "in the future."
+	text "きょうのむしとりたいかいは"
+	line "しゅうりょうしました。"
+	cont "またさんかしてね。"
 	done
 
 Route36NationalParkGateOfficer1SomeMonOnlySeenInParkText:
-	text "Some #MON can"
-	line "only be seen in"
-	cont "the PARK."
+	text "しぜんこうえんにしか"
+	line "いないポケモンも"
+	cont "いるんですよ。"
 	done
 
 BugCatchingContestant1BText:
-	text "DON: Wow, you beat"
-	line "me. You're pretty"
-	cont "good."
+	text "アズマ:おっ まけた"
+	line "なかなかやるな。"
 	done
 
 BugCatchingContestant1BStillCompetingText:
-	text "DON: Luck plays a"
-	line "big part in this."
+	text "アズマ:うんも"
+	line "だいじだよな。"
 
-	para "You never know"
-	line "what #MON will"
-	cont "appear."
+	para "どんなポケモンに"
+	line "であえるかわからない"
 	done
 
 BugCatchingContestant2BText:
-	text "ED: I envy you."
-	line "I just couldn't"
-	cont "do it this time."
+	text "エド:うらやましいよ"
+	line "いまかいはおまえに"
+	cont "かてなかったな。"
 	done
 
 BugCatchingContestant2BStillCompetingText:
-	text "ED: Maybe you win"
-	line "with big #MON?"
+	text "エド:おおきいほうが"
+	line "やっぱりかちやすい"
+	cont "のかなあ？"
 	done
 
 BugCatchingContestant3BText:
-	text "NICK: Well done!"
-	line "I'm going to raise"
-	cont "my #MON better."
+	text "ニック:やるね！"
+	line "ぼくもポケモンを"
+	cont "もっとそだてるよ。"
 	done
 
 BugCatchingContestant3BStillCompetingText:
-	text "NICK: Maybe you"
-	line "get a higher score"
-
-	para "for a #MON of"
-	line "an unusual color."
+	text "ニック:めずらしいいろだと"
+	line "てんすうがたかくなるのか"
+	cont "なあ？"
 	done
 
 BugCatchingContestant4BText:
-	text "WILLIAM: You're"
-	line "the winner? What"
-	cont "did you catch?"
+	text "ウィリアム:ゆうしょうかい"
+	line "なんをつかまえたんだい？"
 	done
 
 BugCatchingContestant4BStillCompetingText:
-	text "WILLIAM: Well, I'm"
-	line "satisfied because"
-
-	para "I caught a #MON"
-	line "that I wanted."
+	text "ウィリアム:ほしいの"
+	line "をつかまえられたから"
+	cont "まんあしさ。"
 	done
 
 BugCatchingContestant5BText:
-	text "BENNY: Congrats!"
-	line "You have earned my"
-	cont "respect!"
+	text "ベニー:おめでとう！"
+	line "こころからかんこころしたよ！"
 	done
 
 BugCatchingContestant5BStillCompetingText:
-	text "BENNY: I caught a"
-	line "SCYTHER before,"
-	cont "but I didn't win."
+	text "ベニー:むかしストライク"
+	line "をつかまえたけど"
+	cont "ゆうしょうできなかったよ。"
 	done
 
 BugCatchingContestant6BText:
-	text "BARRY: That #-"
-	line "MON you caught…"
-	cont "it's awesome!"
+	text "バリー:きみがとった"
+	line "そのポケモン……"
+	cont "すごすぎるよ！"
 	done
 
 BugCatchingContestant6BStillCompetingText:
-	text "BARRY: It's easier"
-	line "to win if you get"
+	text "バリー:レベルがたかい"
+	line "むしポケモンのほうが"
+	cont "かちやすいみたいだ。"
 
-	para "a high-level bug"
-	line "#MON."
-
-	para "But I think they"
-	line "also consider some"
-	cont "other points."
+	para "でもしんさはほかにも"
+	line "みるところがあるね。"
 	done
 
 BugCatchingContestant7BText:
-	text "CINDY: You won?"
-	line "That's great!"
+	text "シンディ:ゆうしょうしたの"
+	line "すごいわね！"
 
-	para "Do you feel like"
-	line "looking for bug"
-	cont "#MON with me?"
+	para "いっしょにむし"
+	line "ポケモンをさがさない？"
 	done
 
 BugCatchingContestant7BStillCompetingText:
-	text "CINDY: I really"
-	line "love bug #MON!"
+	text "シンディ:わたし"
+	line "むしポケモンだいすき！"
 	done
 
 BugCatchingContestant8BText:
-	text "JOSH: I… I can't"
-	line "believe I lost at"
-	cont "bug-catching…"
+	text "ジョシュ:まさか"
+	line "むしとりでまけるとは…"
 	done
 
 BugCatchingContestant8BStillCompetingText:
-	text "JOSH: I heard that"
-	line "somebody won with"
-	cont "a CATERPIE!"
+	text "ジョシュ:キャタピー"
+	line "でゆうしょうしたひともいたぞ"
 	done
 
 BugCatchingContestant9BText:
-	text "SAMUEL: Next time,"
-	line "I'm going to win."
+	text "サミュエル:つぎは"
+	line "ぼくがゆうしょうするよ。"
 	done
 
 BugCatchingContestant9BStillCompetingText:
-	text "SAMUEL: Darn."
-	line "I thought I would"
-	cont "score higher…"
+	text "サミュエル:ちくしょ"
+	line "もっとたかいてんすうだと"
+	cont "おもったのに……"
 	done
 
 BugCatchingContestant10BText:
-	text "KIPP: Could you"
-	line "give me some tips?"
+	text "キップ:コツをすこし"
+	line "おしえてくれないか？"
 
-	para "I want to study"
-	line "your style."
+	para "きみのやりかたを"
+	line "けんきゅうしたいんだ。"
 	done
 
 BugCatchingContestant10BStillCompetingText:
-	text "KIPP: I study a"
-	line "lot, but that's"
-
-	para "not good enough to"
-	line "win."
+	text "キップ:けんきゅうしたけど"
+	line "それだけでは"
+	cont "かてないみたいだね。"
 	done
 
 UnusedSilphScope2Text: ; unreferenced
 ; This text is referring to Sudowoodo.
 ; The SILPHSCOPE2 was later reworked into the SQUIRTBOTTLE.
-	text "I hear there's a"
-	line "#MON that looks"
-	cont "just like a tree."
+	text "きにそっくりな"
+	line "ポケモンがいるらしい"
 
-	para "You can reveal its"
-	line "identity using a"
-	cont "SILPHSCOPE 2."
+	para "シルバースコープ2で"
+	line "せいからだがわかるって"
+	cont "きいたよ。"
 	done
 
 UnusedBugCatchingContestExplanationText:
 ; duplicate of BugCatchingContestExplanationText in Route35NationalParkGate.asm
-	text "The Bug-Catching"
-	line "Contest is held on"
+	text "むしとりたいかいは"
+	line "かようともくようと"
+	cont "どようにかいさいします。"
 
-	para "Tuesday, Thursday"
-	line "and Saturday."
-
-	para "Not only do you"
-	line "earn a prize just"
-
-	para "for participating,"
-	line "you also get to"
-
-	para "keep the bug"
-	line "#MON you may"
-
-	para "have at the end of"
-	line "the contest."
+	para "さんかすればしょうひんも"
+	line "ありさいごの1ひきも"
+	cont "おもちかえりできます。"
 	done
 
 Route36NationalParkGateOfficer1WellHoldPrizeText:
-	text "Uh-oh… Your PACK"
-	line "is full."
+	text "おっと……バッグが"
+	line "いっぱいですね。"
 
-	para "We'll hold on to"
-	line "your prize, but"
-	cont "only for today."
+	para "しょうひんはきょうじゅうに"
+	line "おうけとりください。"
 
-	para "Please make room,"
-	line "then come see me."
+	para "そらきをつくってから"
+	line "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:
-	text "<PLAYER>?"
+	text "<PLAYER>さんですね"
 
-	para "Here's the prize"
-	line "we were holding"
-	cont "for you."
+	para "おあずかりしていた"
+	line "しょうひんです。どうぞ。"
 	done
 
 Route36NationalParkGate_MapEvents:

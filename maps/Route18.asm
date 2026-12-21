@@ -33,46 +33,39 @@ Route18Sign:
 	jumptext Route18SignText
 
 BirdKeeperBorisSeenText:
-	text "If you're looking"
-	line "for #MON, you"
-
-	para "have to look in"
-	line "the tall grass."
+	text "ポケモンをさがすなら"
+	line "くさむらをあるこうね"
 	done
 
 BirdKeeperBorisBeatenText:
-	text "Ayieee!"
+	text "あららっ！"
 	done
 
 BirdKeeperBorisAfterBattleText:
-	text "Since you're so"
-	line "strong, it must be"
-	cont "fun to battle."
+	text "つよいからしょうぶが"
+	line "たのしいんだろうね。"
 	done
 
 BirdKeeperBobSeenText:
-	text "CYCLING ROAD is a"
-	line "quick shortcut to"
-	cont "CELADON."
+	text "サイクリングロードは"
+	line "タマムシへのちかみち。"
 	done
 
 BirdKeeperBobBeatenText:
-	text "…Whew!"
+	text "……ふうっ！"
 	done
 
 BirdKeeperBobAfterBattleText:
-	text "If you don't have"
-	line "a BICYCLE, you're"
-
-	para "not allowed to use"
-	line "the shortcut."
+	text "じてんしゃがないと"
+	line "このちかみちは"
+	cont "とおれないんだよ。"
 	done
 
 Route18SignText:
-	text "ROUTE 18"
+	text "18ばんどうろ"
 
-	para "CELADON CITY -"
-	line "FUCHSIA CITY"
+	para "タマムシシティ ー"
+	line "セキチクシティ"
 	done
 
 Route18_MapEvents:

@@ -1,10 +1,10 @@
-	db "LONG NECK@" ; species name
-	dw 411, 910 ; height, weight
+	db "くびなが@" ; species name
+	dw 15, 415 ; height (dm), weight (hg)
 
-	db   "When it is in"
-	next "danger, its tail"
-	next "uses some sort of"
+	db   "きけんがせまると"
+	next "しっぽのちいさな"
+	next "あたまがふしぎな"
 
-	page "mysterious powers"
-	next "to drive away the"
-	next "enemy.@"
+	page "ちからをはっきして"
+	next "ちかづくあいてを"
+	next "おいはらうのだ。@"

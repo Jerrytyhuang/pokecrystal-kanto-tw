@@ -24,51 +24,45 @@ CeladonDeptStore1FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore1FReceptionistText:
-	text "Hello! Welcome to"
-	line "CELADON DEPT."
-	cont "STORE!"
+	text "いらっしゃいませ！"
+	line "タマムシデパートです"
 
-	para "The directory is"
-	line "on the wall."
+	para "フロアガイドは"
+	line "カベにはってあります"
 	done
 
 CeladonDeptStore1FGentlemanText:
-	text "This DEPT.STORE is"
-	line "part of the same"
+	text "このデパートは"
+	line "コガネシティのみせと"
+	cont "おなじチェーンよ。"
 
-	para "chain as the one"
-	line "in GOLDENROD CITY."
-
-	para "They were both"
-	line "renovated at the"
-	cont "same time."
+	para "おなじじきに"
+	line "りニューアルしたの。"
 	done
 
 CeladonDeptStore1FTeacherText:
-	text "This is my first"
-	line "time here."
+	text "はじめてきたんだ。"
+	line "ここへね。"
 
-	para "It's so big…"
+	para "ひろいなあ……"
 
-	para "I'm afraid I'll"
-	line "get lost."
+	para "まよいそうで"
+	line "こわいな。"
 	done
 
 CeladonDeptStore1FDirectoryText:
-	text "1F: SERVICE"
-	line "    COUNTER"
+	text "１エフ サービス"
 
-	para "2F: TRAINER'S"
-	line "    MARKET"
+	para "２エフ トレーナー"
 
-	para "3F: TM SHOP"
+	para "３エフ わざマシン"
+	line " コーナー"
 
-	para "4F: WISEMAN GIFTS"
+	para "４エフ ワイズギフト"
 
-	para "5F: DRUG STORE"
+	para "５エフ ドラッグ"
 
-	para "6F: ROOFTOP"
-	line "    SQUARE"
+	para "６エフ やねうえひろば"
 	done
 
 CeladonDeptStore1F_MapEvents:

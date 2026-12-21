@@ -152,10 +152,10 @@ GoldenrodGameCornerTMVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "TM25         {d:GOLDENRODGAMECORNER_TM25_COINS}@"
-	db "TM14         {d:GOLDENRODGAMECORNER_TM14_COINS}@"
-	db "TM38         {d:GOLDENRODGAMECORNER_TM38_COINS}@"
-	db "CANCEL@"
+	db "わざマシン25 ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールわざマシン25シーオーアイエヌエス@"
+	db "わざマシン14 ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールわざマシン14シーオーアイエヌエス@"
+	db "わざマシン38 ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールわざマシン38シーオーアイエヌエス@"
+	db "やめる@"
 
 GoldenrodGameCornerPrizeMonVendorScript:
 	faceplayer
@@ -238,10 +238,10 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "ABRA         {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
-	db "CUBONE       {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
-	db "WOBBUFFET    {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
-	db "CANCEL@"
+	db "ケーシィ ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールエービーアールエーシーオーアイエヌエス@"
+	db "カラカラ ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールシーユービーオーエヌイーシーオーアイエヌエス@"
+	db "ソーナンス ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールダブリューオービービーユーエフエフイーティーシーオーアイエヌエス@"
+	db "やめる@"
 
 GoldenrodGameCornerPharmacistScript:
 	faceplayer
@@ -320,141 +320,137 @@ GoldenrodGameCornerCardFlipMachineScript:
 	end
 
 GoldenrodGameCornerPrizeVendorIntroText:
-	text "Welcome!"
-
-	para "We exchange your"
-	line "game coins for"
-	cont "fabulous prizes!"
+	text "いらっしゃいませ！"
+	para "こちらでコインを"
+	line "けいひんとこうかんします"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "どのけいひんに"
+	line "しますか？"
 	done
 
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
+	text "@"
 	text_ram wStringBuffer3
-	text "."
-	line "Is that right?"
+	text "でいいですか？"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:
-	text "Here you go!"
+	text "はい どうぞ！"
 	done
 
 GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
-	text "Sorry! You need"
-	line "more coins."
+	text "すみません！コインが"
+	line "たりないようです。"
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "Sorry. You can't"
-	line "carry any more."
+	text "これいじょうもてないわ。"
+	line "もてないようです。"
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
-	text "OK. Please save"
-	line "your coins and"
-	cont "come again!"
+	text "では またコインを"
+	line "ためてきてくださいね！"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
-	text "Oh? You don't have"
-	line "a COIN CASE."
+	text "おや？コインケースを"
+	line "おもちでないようです。"
 	done
 
 GoldenrodGameCornerPharmacistText:
 if DEF(_CRYSTAL_AU)
-	text "This machine looks"
-	line "like the others."
+	text "このだいもほかと"
+	line "おなじにみえるね。"
 	done
 else
-	text "I always play this"
-	line "slot machine."
-	para "It pays out more"
-	line "than others, I'd"
-	cont "say."
+	text "このスロットで"
+	line "ずっとあそんでるんだ。"
+
+	para "ほかのよりあたりやすい"
+	line "きがするんだよね。"
 	done
 endc
 
 GoldenrodGameCornerPokefanM1Text:
 if DEF(_CRYSTAL_AU)
-	text "These machines"
-	line "differ from CELADON!"
+	text "タマムシのとは"
+	line "だいがいっしょじゃないね"
 	done
 else
-	text "I love this new"
-	line "slot machine."
-	para "It's more of a"
-	line "challenge than the"
-	cont "ones in CELADON."
+	text "このあたらしいスロットが"
+	line "だいすきなの！"
+
+	para "タマムシのより"
+	line "やりがいがあるわ。"
 	done
 endc
 
 GoldenrodGameCornerCooltrainerMText:
 if DEF(_CRYSTAL_AU)
-	text "Nothing is certain"
-	line "in this area."
+	text "ここではなにがおきるか"
+	line "わからないよ。"
 	done
 else
-	text "Life is a gamble."
-	line "I'm going to flip"
-	cont "till I drop!"
+	text "じんせいはギャンブルだ。"
+	line "たおれるまでカードを"
+	cont "めくりつづけるぜ！"
 	done
 endc
 
 GoldenrodGameCornerPokefanFText:
-	text "Card flip..."
-	para "I prefer it over"
-	line "the slots because"
-	cont "it's easier to"
-	cont "figure the odds."
-	para "But the payout is"
-	line "much lower."
+	text "カードめくり……"
+
+if DEF(_CRYSTAL_AU)
+	para "ほかのだいとは"
+	line "ちょっとちがうね。"
 	done
+else
+	para "スロットよりこっちの"
+	line "ほうがかくりつを"
+	cont "けいさんしやすいんだ。"
+
+	para "はいとうはすくないけどな。"
+	done
+endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "I won't quit until"
-	line "I win!"
+	text "かつまではぜったいに"
+	line "あきらめないぞ！"
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "I taught BLIZZARD"
-	line "to my #MON."
-
-	para "It was hard to get"
-	line "enough coins for"
-
-	para "it, but it was"
-	line "worth it."
+	text "ポケモンにふぶきを"
+	line "おぼえさせたんだ。"
+	para "コインためるのはたいへん"
+	line "だがかいがあったぜ！"
 	done
 
 GoldenrodGameCornerPokefanM2Text:
 if DEF(_CRYSTAL_AU)
-	text "COIN CASE? I threw"
-	line "it away underground."
+	text "コインケース？"
+	line "ちかつうろにすてたよ。"
 	done
 else
-	text "I couldn't win at"
-	line "the slots, and I"
-	cont "blew it on card"
-	cont "flipping..."
-	para "I got so furious,"
-	line "I tossed my COIN"
-	cont "CASE underground."
+	text "スロットでもまけて"
+	line "カードめくりでも"
+	cont "ぜんぶすってね……"
+
+	para "くやしくてちかつうろに"
+	line "すてちまったんだ。"
 	done
 endc
 
 MoveTutorInsideText:
-	text "Wahahah! The coins"
-	line "keep rolling in!"
+	text "わっはっは！コインが"
+	line "ザクザクたまるぜ！"
 	done
 
 GoldenrodGameCornerLeftTheirDrinkText:
-	text "Someone left their"
-	line "drink."
-
-	para "It smells sweet."
+	text "のみかけのジュースだ。"
+	line "あまいにおいがする。"
 	done
 
 GoldenrodGameCorner_MapEvents:

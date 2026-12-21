@@ -797,226 +797,207 @@ Pokecenter2FMovementData_ReceptionistStepsRightLooksLeft_2:
 	step_end
 
 Text_BattleReceptionistMobile:
-	text "Would you like to"
-	line "battle over a GAME"
-
-	para "LINK cable or by"
-	line "mobile phone?"
+	text "つうしんケーブルと"
+	line "モバイルのどちらで"
+	cont "たいせんしますか？"
 	done
 
 Text_TradeReceptionistMobile:
-	text "Would you like to"
-	line "trade over a GAME"
-
-	para "LINK cable or by"
-	line "mobile phone?"
+	text "つうしんケーブルと"
+	line "モバイルのどちらで"
+	cont "こうかんしますか？"
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
-	text "This way to the"
-	line "MOBILE ROOM."
+	text "モバイルルームはこちら"
 	done
 
 Text_BattleReceptionistIntro:
-	text "Welcome to CABLE"
-	line "CLUB COLOSSEUM."
+	text "つうしんコロシアムへ"
+	line "ようこそ。"
 
-	para "You may battle a"
-	line "friend here."
+	para "こちらではおともだちと"
+	line "たいせんができます。"
 
-	para "Would you like to"
-	line "battle?"
+	para "たいせんしますか？"
 	done
 
 Text_TradeReceptionistIntro:
-	text "Welcome to CABLE"
-	line "TRADE CENTER."
+	text "トレードセンターへ"
+	line "ようこそ。"
 
-	para "You may trade your"
-	line "#MON here with"
-	cont "a friend."
+	para "こちらではおともだちと"
+	line "こうかんができます。"
 
-	para "Would you like to"
-	line "trade?"
+	para "こうかんしますか？"
 	done
 
 Text_TimeCapsuleReceptionistIntro:
-	text "Welcome to CABLE"
-	line "CLUB TIME CAPSULE."
+	text "タイムカプセルへ"
+	line "ようこそ。"
 
-	para "You can travel to"
-	line "the past and trade"
-	cont "your #MON."
+	para "かこのせかいと"
+	line "こうかんができます。"
 
-	para "Would you like to"
-	line "trade across time?"
+	para "じくうをこえた"
+	line "こうかんをしますか？"
 	done
 
 YourFriendIsNotReadyText:
-	text "Your friend is not"
-	line "ready."
+	text "おともだちのじゅんびが"
+	line "まだのようです。"
 	prompt
 
 Text_MustSaveGame:
-	text "Before opening the"
-	line "link, you must"
-	cont "save your game."
+	text "つうしんのまえに"
+	line "レポートをかきます。"
 	done
 
 Text_PleaseWait:
-	text "Please wait."
+	text "おまちください。"
 	done
 
 Text_LinkTimedOut:
-	text "The link has been"
-	line "closed because of"
-	cont "inactivity."
+	text "じかんがたちすぎたため"
+	line "せつぞくがきれました。"
 
-	para "Please contact"
-	line "your friend and"
-	cont "come again."
+	para "おともだちとれんらくを"
+	line "とってください。"
 	prompt
 
 Text_PleaseComeAgain:
-	text "Please come again."
+	text "またどうぞ。"
 	prompt
 
 Text_PleaseComeInDuplicate: ; unreferenced
-	text "Please come in."
+	text "おはいりください。"
 	prompt
 
 Text_TemporaryStagingInLinkRoom: ; unreferenced
-	text "We'll put you in"
-	line "the link room for"
-	cont "the time being."
+	text "さきにルームへ"
+	line "おはいりください。"
 	done
 
 Text_CantLinkToThePast:
-	text "You can't link to"
-	line "the past here."
+	text "ここではかこに"
+	line "つながれません。"
 	prompt
 
 Text_IncompatibleRooms:
-	text "Incompatible rooms"
-	line "were chosen."
+	text "おたがいのルームが"
+	line "あっていません。"
 	prompt
 
 Text_PleaseComeIn:
-	text "Please come in."
+	text "おはいりください。"
 	done
 
 Text_PleaseEnter: ; unreferenced
-	text "Please enter."
+	text "おはいりください。"
 	prompt
 
 Text_RejectNewMon:
-	text "Sorry--@"
+	text "すみませんーー"
+	line "つれてはいれません。"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	line "can't be taken."
+	text "。"
 	prompt
 
 Text_RejectMonWithNewMove:
-	text "You can't take the"
+	text "わすれてきてください"
 	line "@"
-	text_ram wStringBuffer1
-	text " with a"
-	cont "@"
 	text_ram wStringBuffer2
-	text "."
+	text "をおぼえた"
+	cont "@"
+	text_ram wStringBuffer1
+	text "。"
 	prompt
 
 Text_RejectMonWithMail:
-	text "You can't take the"
-	line "@"
+	text "メールをもった"
+	line "ポケモンはダメです。"
+	cont "@"
 	text_ram wStringBuffer1
-	text " that"
-	cont "has MAIL with you."
+	text "。"
 	prompt
 
 Text_TimeCapsuleClosed:
-	text "I'm sorry--the"
-	line "TIME CAPSULE is"
-	cont "being adjusted."
+	text "ちょうせいちゅうのタイムカプセル"
+	line "ただいまちょうせいちゅう"
 	done
 
 Text_TradeRoomClosed:
-	text "I'm sorry--the"
-	line "TRADE MACHINE is"
-	cont "being adjusted."
+	text "ちょうせいちゅうのこうかんマシン"
+	line "ただいまちょうせいちゅう"
 	done
 
 Text_BattleRoomClosed:
-	text "I'm sorry--the"
-	line "BATTLE MACHINE is"
-	cont "being adjusted."
+	text "ちょうせいちゅうのたいせんマシン"
+	line "ただいまちょうせいちゅう"
 	done
 
 Text_MysteryGiftDeliveryGuy_Intro:
-	text "Hello! You're"
-	line "<PLAYER>, right?"
+	text "こんにちは！きみが"
+	line "<PLAYER>さんですね？"
 
-	para "I have some-"
-	line "thing for you."
+	para "こちらをおわたしする"
+	line "ようにたのまれている。"
 	done
 
 Text_MysteryGiftDeliveryGuy_HereYouGo:
-	text "Here you go!"
+	text "どうぞうけとってください"
 	done
 
 Text_MysteryGiftDeliveryGuy_Outro:
-	text "We hope to serve"
-	line "you again."
+	text "またのごりようを"
+	line "おまちしております。"
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
-	text "Oh, you have no"
-	line "space for this."
+	text "あ もちものが"
+	line "いっぱいのようですね。"
 
-	para "Stop in at any"
-	line "#MON CENTER"
-
-	para "across the country"
-	line "to pick it up."
+	para "かくちのセンターで"
+	line "うけとってください。"
 	done
 
 Text_MysteryGiftDeliveryGuy_SaidNo:
-	text "No? That's very"
-	line "strange…"
+	text "いらないのですか？"
+	line "へんですね……"
 	done
 
 Text_OhPleaseWait:
-	text "Oh, please wait."
+	text "あ しょうしょう"
 	done
 
 Text_ChangeTheLook:
-	text "We need to change"
-	line "the look here…"
+	text "おまちください。"
+	line "すこしみためを"
 	done
 
 Text_LikeTheLook:
-	text "How does this"
-	line "style look to you?"
+	text "かえますね……"
+	line "こんなかんじで"
 	done
 
 Text_BrokeStadiumRules:
-	text "Excuse me!"
+	text "いかがでしょうか？"
 
-	para "For STADIUM rules,"
-	line "please bring six"
+	para "もうしわけありません！"
+	line "ポケモンをごようい"
 
-	para "different #MON,"
-	line "excluding EGGS."
+	para "ください。"
+	line "タマゴはのぞきます。"
 
-	para "The six #MON"
-	line "must be different."
+	para "6ひきはすべて"
+	line "べつべつのしゅるいで"
 
-	para "Also, they must"
-	line "not be holding"
-	cont "identical items."
+	para "おなじどうぐは"
+	line "もたせられません。"
 
-	para "Please come back"
-	line "when you're ready."
+	para "じゅんびができたら"
+	line "またおこしください。"
 	done
 
 Pokecenter2F_MapEvents:

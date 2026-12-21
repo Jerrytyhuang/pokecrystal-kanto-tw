@@ -76,98 +76,85 @@ Route8FruitTree:
 	fruittree FRUITTREE_ROUTE_8
 
 BikerDwayneSeenText:
-	text "We're the KANTO"
-	line "#MON FEDERATION"
-	cont "trainer group."
+	text "カントーポケモン"
+	line "れんごうだ！"
 
-	para "We'll drive you"
-	line "under our wheels!"
+	para "ひきつぶしてやるぜ！"
 	done
 
 BikerDwayneBeatenText:
-	text "S-sorry!"
+	text "ご ごめんなさい！"
 	done
 
 BikerDwayneAfterBattleText:
-	text "The KANTO #MON"
-	line "FEDERATION will"
-	cont "never fall!"
+	text "カントーれんごうは"
+	line "ふめつだぞ！"
 	done
 
 BikerHarrisSeenText:
-	text "The cops shut down"
-	line "our UNDERGROUND"
-
-	para "PATH! That really"
-	line "fries me!"
+	text "けいさつがちかつうろ"
+	line "ふうさしやがった！"
 	done
 
 BikerHarrisBeatenText:
-	text "F-forgive me!"
+	text "ゆるしてくれ！"
 	done
 
 BikerHarrisAfterBattleText:
-	text "Wiped out by some"
-	line "punk from JOHTO…"
+	text "ジョウトのがきに"
+	line "まけるとは…"
 	done
 
 BikerZekeSeenText:
-	text "We're the KANTO"
-	line "#MON FEDERA-"
-	cont "TION!"
-	cont "Right on!"
+	text "カントーポケモン"
+	line "れんごう！さいこうだぜ！"
 	done
 
 BikerZekeBeatenText:
-	text "Yikes! Sorry!"
+	text "うわっ！すみません！"
 	done
 
 BikerZekeAfterBattleText:
-	text "We'll try not to"
-	line "disturb anyone"
-	cont "from now on…"
+	text "これからはめいわくを"
+	line "かけないようにする…"
 	done
 
 SupernerdSamSeenText:
-	text "How does the MAG-"
-	line "NET TRAIN work?"
+	text "リニアはどうやって"
+	line "はしっているんだ？"
 	done
 
 SupernerdSamBeatenText:
-	text "I just want to see"
-	line "the MAGNET TRAIN…"
+	text "リニアをちょっと"
+	line "みたかっただけだよ…"
 	done
 
 SupernerdSamAfterBattleText:
-	text "The power of mag-"
-	line "nets is awesome!"
+	text "じしゃくのちからは"
 	done
 
 SupernerdTomSeenText:
-	text "Hm… You've got"
-	line "many GYM BADGES."
+	text "すごいな！"
+	line "ふん…バッジを"
 	done
 
 SupernerdTomBeatenText:
-	text "Just as I thought…"
-	line "You're tough!"
+	text "ずいぶんあつめたな。"
+	line "やっぱりつよいか…"
 	done
 
 SupernerdTomAfterBattleText:
-	text "GYM BADGES give"
-	line "you advantages in"
-	cont "battles."
+	text "ジムバッジがあると"
+	line "しょうぶでゆうりだな"
 	done
 
 Route8LockedDoorText:
-	text "It's locked…"
+	text "かぎがかかってる…"
 	done
 
 Route8UndergroundPathSignText:
-	text "The flyer's torn."
-
-	para "It's impossible to"
-	line "read…"
+	text "チラシはやぶれて"
+	line "よめない…"
 	done
 
 Route8_MapEvents:

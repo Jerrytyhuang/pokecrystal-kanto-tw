@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 307, 420 ; height, weight
+	db "かえん@" ; species name
+	dw 11, 190 ; height (dm), weight (hg)
 
-	db   "If it becomes"
-	next "agitated during"
-	next "battle, it spouts"
+	db   "たたかいで"
+	next "きぶんがたかぶると"
+	next "くちからはげしい"
 
-	page "intense flames,"
-	next "incinerating its"
-	next "surroundings.@"
+	page "しゃくねつのほのおを"
+	next "はきだしてあたりを"
+	next "やきつくしてしまう。@"

@@ -75,21 +75,16 @@ _Option:
 	ret
 
 StringOptions:
-	db "TEXT SPEED<LF>"
-	db "        :<LF>"
-	db "BATTLE SCENE<LF>"
-	db "        :<LF>"
-	db "BATTLE STYLE<LF>"
-	db "        :<LF>"
-	db "SOUND<LF>"
-	db "        :<LF>"
-	db "PRINT<LF>"
-	db "        :<LF>"
-	db "MENU ACCOUNT<LF>"
-	db "        :<LF>"
-	db "FRAME<LF>"
-	db "        :TYPE<LF>"
-	db "CANCEL@"
+; Kanto TW: 12x12 glyphs are two rows tall, so each label and its value
+; share one line (label at col 2, value at col 11), two rows apart
+	db "もじのはやさ：<LF><LF>"
+	db "せんとうアニメ：<LF><LF>"
+	db "しあいルール：<LF><LF>"
+	db "サウンド：<LF><LF>"
+	db "プリント：<LF><LF>"
+	db "メニューせつめい：<LF><LF>"
+	db "ウインドウ：タイプ<LF><LF>"
+	db "やめる@"
 
 GetOptionPointer:
 	jumptable .Pointers, wJumptableIndex
@@ -163,9 +158,9 @@ Options_TextSpeed:
 	dw .Mid
 	dw .Slow
 
-.Fast: db "FAST@"
-.Mid:  db "MID @"
-.Slow: db "SLOW@"
+.Fast: db "はやい@"
+.Mid:  db "ふつう@"
+.Slow: db "おそい@"
 
 GetTextSpeed:
 ; converts TEXT_DELAY_* value in a to OPT_TEXT_SPEED_* value in c,
@@ -227,8 +222,8 @@ Options_BattleScene:
 	and a
 	ret
 
-.On:  db "ON @"
-.Off: db "OFF@"
+.On:  db "みる@"
+.Off: db "みない@"
 
 Options_BattleStyle:
 	ld hl, wOptions
@@ -265,8 +260,8 @@ Options_BattleStyle:
 	and a
 	ret
 
-.Shift: db "SHIFT@"
-.Set:   db "SET  @"
+.Shift: db "いれかえ@"
+.Set:   db "かちぬき@"
 
 Options_Sound:
 	ld hl, wOptions
@@ -310,8 +305,8 @@ Options_Sound:
 	and a
 	ret
 
-.Mono:   db "MONO  @"
-.Stereo: db "STEREO@"
+.Mono:   db "モノラル@"
+.Stereo: db "ステレオ@"
 
 	const_def
 	const OPT_PRINT_LIGHTEST ; 0
@@ -372,11 +367,11 @@ Options_Print:
 	dw .Darker
 	dw .Darkest
 
-.Lightest: db "LIGHTEST@"
-.Lighter:  db "LIGHTER @"
-.Normal:   db "NORMAL  @"
-.Darker:   db "DARKER  @"
-.Darkest:  db "DARKEST @"
+.Lightest: db "うすい２@"
+.Lighter:  db "うすい１@"
+.Normal:   db "ふつう　@"
+.Darker:   db "こい１　@"
+.Darkest:  db "こい２　@"
 
 GetPrinterSetting:
 ; converts GBPRINTER_* value in a to OPT_PRINT_* value in c,
@@ -450,8 +445,8 @@ Options_MenuAccount:
 	and a
 	ret
 
-.Off: db "OFF@"
-.On:  db "ON @"
+.Off: db "みない@"
+.On:  db "みる@"
 
 Options_Frame:
 	ld hl, wTextboxFrame

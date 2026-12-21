@@ -25,9 +25,8 @@ RuinsOfAlphHoOhItemRoomAncientReplica:
 	jumptext RuinsOfAlphHoOhItemRoomAncientReplicaText
 
 RuinsOfAlphHoOhItemRoomAncientReplicaText:
-	text "It's a replica of"
-	line "an ancient #-"
-	cont "MON."
+	text "こだいポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphHoOhItemRoom_MapEvents:

@@ -1,10 +1,10 @@
-	db "COCOON@" ; species name
-	dw 204, 220 ; height, weight
+	db "さなぎ@" ; species name
+	dw 7, 99 ; height (dm), weight (hg)
 
-	db   "This is its pre-"
-	next "evolved form. At"
-	next "this stage, it can"
+	db   "しんかするまえのすがた。"
+	next "このときはかたくなる"
+	next "くらいしかできない。"
 
-	page "only harden, so it"
-	next "remains motionless"
-	next "to avoid attack.@"
+	page "こうげきされないように"
+	next "じっとうごかずに"
+	next "たえている。@"

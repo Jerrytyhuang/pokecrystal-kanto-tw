@@ -1,10 +1,10 @@
-	db "ROCK@" ; species name
-	dw 303, 2320 ; height, weight
+	db "がんせき@" ; species name
+	dw 10, 1050 ; height (dm), weight (hg)
 
-	db   "It travels by rol-"
-	next "ling on mountain"
-	next "paths. If it gains"
+	db   "やまみちのさかを"
+	next "ころがりながらすすむ。"
+	next "スピードがつきすぎて"
 
-	page "too much speed, it"
-	next "stops by running"
-	next "into huge rocks.@"
+	page "とまらないときは"
+	next "おおきないわに"
+	next "ぶつかってとまる。@"

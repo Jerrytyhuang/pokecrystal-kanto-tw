@@ -323,179 +323,163 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "I love #MON!"
+	text "ポケモンがだいすきさ！"
+	line "！"
 
-	para "That's why I"
-	line "started--and why"
-
-	para "I'll keep on col-"
-	line "lecting #MON!"
+	para "だからあつめはじめたし"
+	line "これからもずっと"
+	cont "あつめつづけるんだ！"
 	done
 
 PokemaniacBenBeatenText:
-	text "How could you do"
-	line "this to me?"
+	text "なんてことするの！"
+	line "？"
 	done
 
 PokemaniacBenAfterBattleText:
-	text "What else do I"
-	line "like besides"
-	cont "#MON?"
+	text "ポケモンのほかに"
+	line "すきなものがあるか？"
 
-	para "MARY on the radio."
-	line "I bet she's cute!"
+	para "ラジオのクルミさ。"
+	line "きっとかわいいぞ！"
 	done
 
 PokemaniacBrentSeenText:
-	text "Hey! Do you have"
-	line "any rare #MON?"
+	text "おっ めずらしいポケモン"
+	line "もってないかい？"
 	done
 
 PokemaniacBrentBeatenText:
-	text "Oh, my poor #-"
-	line "MON! Darlings!"
+	text "ああ かわいそうな"
+	line "ポケモンたち！"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "I'd be happy just"
-	line "to own a single"
-	cont "rare #MON."
+	text "めずらしいポケモンを"
+	line "1ひきもっていれば"
+	cont "まんあしなんだ。"
 	done
 
 PokemaniacRonSeenText:
-	text "Would you get"
-	line "this?"
+	text "ねえきいてよ！"
 
-	para "Some <RIVAL> guy"
-	line "made fun of my"
-	cont "#MON!"
+	para "<RIVAL>ってやつが"
+	line "ぼくのポケモンを"
+	cont "バカにしたんだ！"
 
-	para "Darn it! My #-"
-	line "MON's great!"
+	para "くそっ！"
+	line "じまんのポケモンなのに"
 	done
 
 PokemaniacRonBeatenText:
-	text "My NIDOKING did"
-	line "pretty right on!"
+	text "おれのニドキング"
+	line "いいうごきだろ！"
 	done
 
 PokemaniacRonAfterBattleText:
-	text "It's okay for"
-	line "people to like"
+	text "ひとそれぞれすきな"
+	line "ポケモンがちがうのは"
+	cont "あたりまえさ。"
 
-	para "different types"
-	line "of #MON."
-
-	para "#MON isn't just"
-	line "about having the"
-	cont "most powerful one."
+	para "いちばんつよいこだけを"
+	line "もっていればいいわけ"
+	cont "じゃないんだよ。"
 	done
 
 FisherMarvinSeenText:
-	text "I'm in a slump."
+	text "さいきんスランプでさ。"
+	line "。"
 
-	para "Maybe it's the"
-	line "gear I'm using."
+	para "つりぐがあくいの"
+	line "かなあ。"
 
-	para "Let's battle for a"
-	line "change of pace!"
+	para "ひとしょうぶして"
+	line "きぶんてんかんしようぜ！"
 	done
 
 FisherMarvinBeatenText:
-	text "I lost, but I feel"
-	line "better anyway."
+	text "まけたけど"
+	line "きぶんがはれたよ。"
 	done
 
 FisherMarvinAfterBattleText:
-	text "KURT's LURE BALL"
-	line "is the best for"
+	text "はがねのルアーボール"
+	line "はつったポケモンを"
+	cont "つかまえるのにさいてきだ。"
 
-	para "catching hooked"
-	line "#MON."
-
-	para "It's much more"
-	line "effective than a"
-	cont "ULTRA BALL."
+	para "ハイパーボールより"
+	line "ずっときくぞ。"
 	done
 
 CamperSpencerSeenText:
-	text "I can do so much"
-	line "with my #MON--"
-	cont "it's super-fun!"
+	text "ポケモンとできること"
+	line "ってたくさんあって"
+	cont "すっごくたのしいよね！"
 	done
 
 CamperSpencerBeatenText:
-	text "Losing isn't fun"
-	line "at all…"
+	text "まけはたのしくないよ。"
+	line "……"
 	done
 
 CamperSpencerAfterBattleText:
-	text "What is going on"
-	line "at LAKE OF RAGE?"
+	text "いかりのみずうみで"
+	line "なんがおきたんだろう？"
 
-	para "We were planning"
-	line "to camp there."
+	para "キャンプにいく"
+	line "よていだったのに。"
 	done
 
 PicnickerTiffanySeenText:
-	text "Are you going to"
-	line "LAKE OF RAGE too?"
+	text "きみもいかりのみずうみへ"
+	line "いくのかい？"
 
-	para "Let's play for a "
-	line "little while!"
+	para "そのまえにあそぼうぜ！"
 	done
 
 PicnickerTiffanyBeatenText:
-	text "I played too much!"
+	text "あっ あそびすぎた！"
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "I'm having a pic-"
-	line "nic with #MON."
+	text "ポケモンと"
+	line "ピクニックちゅうなの。"
 
-	para "Won't you join us?"
+	para "いっしょにする？"
 	done
 
 PicnickerTiffanyClefairyText:
-	text "Isn't my CLEFAIRY"
-	line "just the most"
-	cont "adorable thing?"
+	text "わたしのピッピって"
+	line "せかいでいちばん"
+	cont "かわいいでしょ？"
 	done
 
 Route43Sign1Text:
-	text "ROUTE 43"
+	text "43ばんどうろ"
 
-	para "LAKE OF RAGE -"
-	line "MAHOGANY TOWN"
+	para "いかりのみずうみーチョウジ"
 	done
 
 Route43Sign2Text:
-	text "ROUTE 43"
+	text "43ばんどうろ"
 
-	para "LAKE OF RAGE -"
-	line "MAHOGANY TOWN"
+	para "いかりのみずうみーチョウジ"
 	done
 
 Route43TrainerTipsText:
-	text "TRAINER TIPS"
+	text "おとくなけいじばん"
 
-	para "All #MON have"
-	line "pros and cons"
+	para "すべてのポケモンには"
+	line "タイプによる"
+	cont "ゆうりふりがある。"
 
-	para "depending on their"
-	line "types."
+	para "あいしょうがあくいと"
+	line "レベルがたかくても"
+	cont "まけることがあるぞ。"
 
-	para "If their types"
-	line "differ, a higher-"
-
-	para "level #MON may"
-	line "lose in battle."
-
-	para "Learn which types"
-	line "are strong and"
-
-	para "weak against your"
-	line "#MON's type."
+	para "どのタイプがゆうりか"
+	line "ふりかしっかり"
+	cont "おぼえておこう。"
 	done
 
 Route43_MapEvents:

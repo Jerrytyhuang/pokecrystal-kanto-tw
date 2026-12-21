@@ -1,289 +1,245 @@
 IrwinHangUpText:
-	text "I hate having to"
-	line "hang up on you!"
+	text "でんわをきるのが"
+	line "おしいなあ！"
 
-	para "Call you later!"
+	para "またあとでかけるよ！"
 	done
 
 IrwinRocketTakeoverRumorText:
-	text "<PLAY_G>, have you"
-	line "heard?"
+	text "<PLAY_G> きいたかい？"
+	line "ほんとうかい？"
 
-	para "GOLDENROD's RADIO"
-	line "TOWER has been"
+	para "コガネのラジオとうを"
+	line "ロケットだんがのっとり"
 
-	para "taken over by TEAM"
-	line "ROCKET!"
-
-	para "…Um… What's TEAM"
-	line "ROCKET?"
+	para "…えっ…ロケットだん"
+	line "ってなんだっけ？"
 	done
 
 IrwinPlainBadgeGossipText:
-	text "<PLAY_G>, I heard!"
+	text "<PLAY_G> きいたよ！"
+	line "ほんとうかい？"
 
-	para "You defeated that"
-	line "WHITNEY?"
+	para "あのアカネに"
+	line "かったんだって？"
 
-	para "It makes me proud"
-	line "to be your friend!"
+	para "きみのともだちで"
+	line "ほんとうにほこりだよ！"
 	done
 
 IrwinJasmineReturnedGossipText:
-	text "Hey, I heard about"
-	line "you!"
+	text "おい きみのうわさ"
+	line "きいたよ！"
 
-	para "You saved that"
-	line "#MON at the"
+	para "とうだいのポケモンを"
+	line "たすけたんだって？"
 
-	para "LIGHTHOUSE, didn't"
-	line "you?"
-
-	para "<PLAY_G>, I wish"
-	line "you'd come see me"
-
-	para "when I'm sick in"
-	line "bed with a cold!"
+	para "<PLAY_G> ボクが"
+	line "カゼでねたら"
+	cont "おみまいにきてね！"
+	cont "！"
 	done
 
 IrwinRocketHideoutGossipText:
-	text "I heard, I heard,"
-	line "I heard!"
+	text "きいたよ きいたよ "
+	line "きいちゃったよ！"
 
-	para "You smashed TEAM"
-	line "ROCKET's hideout!"
+	para "ロケットだんの"
+	line "アジトをつぶしたって！"
 
-	para "You're like a"
-	line "movie hero, even!"
+	para "まるでえいがの"
+	line "ヒーローみたいだな！"
 
-	para "But um… What was"
-	line "TEAM ROCKET?"
+	para "ところで…ロケットだん"
+	line "ってなんなんだっけ？"
 	done
 
 IrwinRadioTowerGossipText:
-	text "I heard, I heard,"
-	line "I heard!"
+	text "きいたよ きいたよ "
+	line "きいちゃったよ！"
 
-	para "About your heroic"
-	line "liberation of the"
-
-	para "RADIO TOWER! You"
-	line "rock so hard!"
+	para "ラジオとうをすくった"
+	line "んだって！ほんとうに"
+	cont "かっこいいなあ！"
 	done
 
 IrwinRisingBadgeGossipText:
-	text "I saw, I saw!"
+	text "みたよ みたよ！"
 
-	para "I saw you go into"
-	line "the DRAGON'S DEN!"
+	para "きみがりゅうのあなに"
+	line "はいっていくのをみたよ！"
 
-	para "I'm certain you"
-	line "passed! Aww, no"
-
-	para "need to be modest!"
-	line "You can't fail!"
+	para "しけんにもごうかくした"
+	line "んだろう？けんそん"
+	cont "するなよ！きみが"
+	cont "しっぱいするわけない！"
 	done
 
 IrwinEliteFourGossipText:
-	text "Yesterday, I went"
-	line "out to NEW BARK"
+	text "きのうワカバタウンへ"
+	line "いったんだ。"
+	cont "<PLAY_G>にそっくりな"
+	cont "いたんだよ。"
 
-	para "TOWN.  There was a"
-	line "lady who looked a"
+	para "えっ おかあさん"
+	line "だったのか？"
 
-	para "lot like you,"
-	line "<PLAY_G>."
+	para "あいさつすれば"
+	line "よかったなあ！"
 
-	para "What? That lady"
-	line "was your mom?"
+	para "おかあさんもきみの"
+	line "かつやくをじまんに"
+	cont "おもってるだろうな。"
 
-	para "Aww, I should've"
-	line "introduced myself!"
-
-	para "I bet your mom's"
-	line "really proud of"
-
-	para "all that you've"
-	line "accomplished."
-
-	para "Heh, put it this"
-	line "way. I'd be proud"
-
-	para "if I were your"
-	line "mom, believe me!"
+	para "ボクがきみのおかあさん"
+	line "だったらすごく"
+	cont "じまんしちゃうよ！"
+	cont "！"
 	done
 
 IrwinVermilionCityGossipText:
-	text "I saw, I saw,"
-	line "I saw!"
+	text "みたよ みたよ "
+	line "みちゃったよ！"
 
-	para "You striding onto"
-	line "a ship, <PLAY_G>!"
+	para "<PLAY_G>がふねに"
+	line "のりこむすがた！"
 
-	para "I can't get over"
-	line "how good you look"
-
-	para "with the sea as"
-	line "your backdrop!"
+	para "うみをバックにしたきみ"
+	line "はさいこうにかっこいい"
 	done
 
 IrwinTrainPassGossipText:
-	text "I heard, I heard!"
+	text "きいたよ きいたよ！"
 
-	para "You got a MAGNET"
-	line "TRAIN PASS!"
+	para "リニアパスを"
+	line "もらったんだって！"
 
-	para "When I saw you"
-	line "departing on the"
+	para "ふねででかけるのを"
+	line "みてしばらくあえない"
+	cont "とおもってさびしかった"
+	cont "んだ。"
 
-	para "ship, I felt sad"
-	line "that I wouldn't be"
+	para "でもパスがあれば"
+	line "いつでもすぐもどって"
+	cont "これるね！あんしんだよ"
+	cont "！"
 
-	para "able to see you"
-	line "for a while."
+	para "えっ？そらをとぶで"
+	line "いつでももどれるって？"
 
-	para "But since you have"
-	line "that PASS, you can"
-
-	para "zip back anytime!"
-	line "That's reassuring!"
-
-	para "What? You can FLY"
-	line "back anytime?"
-
-	para "What do you mean"
-	line "by FLY?"
+	para "そらをとぶって"
+	line "なんのことだい？"
 	done
 
 IrwinSnorlaxGossipText:
-	text "I saw, I saw!"
+	text "みたよ みたよ！"
 
-	para "You waking up"
-	line "SNORLAX!"
+	para "カビゴンをおこすのを"
+	line "みたんだ！"
 
-	para "I was watching you"
-	line "from afar, so I"
+	para "とおくにいたから"
+	line "なにしたのかよく"
+	cont "わからなかったけど。"
 
-	para "couldn't tell what"
-	line "you did exactly."
+	para "ふえをふいておこした"
+	line "のかい？"
 
-	para "Did you play a"
-	line "flute to wake it?"
-
-	para "Wow! That's like"
-	line "magic!"
+	para "わあ！まるできせき"
+	line "みたいだね！"
 	done
 
 IrwinMtSilverGossipText:
-	text "I hear rumors"
-	line "about you all over"
-	cont "the place."
+	text "あちこちできみの"
+	line "うわさをきくよ。"
 
-	para "It just makes me"
-	line "sigh, <PLAY_G>."
+	para "かんしんしちゃうなあ"
+	line "<PLAY_G>。"
 
-	para "How did you get so"
-	line "strong?"
+	para "どうしてそんなにも"
+	line "つよくなれたんだい？"
 
-	para "Go for the world"
-	line "championship now!"
-
-	para "I'll always be"
-	line "cheering you on!"
+	para "せかいチャンピオンを"
+	line "めざしてがんばれ！"
+	cont "ずっとおうえんしてるよ"
 	done
 
 IrwinCalledRightAwayText:
-	text "Hehe, I called"
-	line "right away!"
+	text "へへ さっそく"
+	line "でんわしちゃった！"
 
-	para "I think we can be"
-	line "good friends!"
+	para "ボクら いいともだちに"
+	line "なれそうなきがするよ！"
 	done
 
 IrwinFogBadgeGossipText:
-	text "I saw, I heard!"
+	text "みたよ きいたよ！"
 
-	para "You beat MORTY of"
-	line "ECRUTEAK GYM!"
+	para "エンジュジムのマツバに"
+	line "かったんだって！"
 
-	para "Th-that's just"
-	line "incredible!"
+	para "しんじられないよ！"
+	line "ほんとすごいな！"
 
-	para "I actually went to"
-	line "the GYM's entrance"
+	para "じつはじむのまえまで"
+	line "おうえんにいったんだ"
+	cont "しってたかい？"
 
-	para "to cheer you on."
-	line "Did you know that?"
+	para "でもみんなちゅうに"
+	line "ういててゴースト"
 
-	para "But everyone was"
-	line "floating, and"
-
-	para "there were ghosts"
-	line "all over! So I"
-
-	para "chickened out and"
-	line "took off for home…"
+	para "だらけでさ！こわくて"
+	line "にげかえっちゃったよ！"
+	cont "……"
 	done
 
 IrwinMarshBadgeGossipText:
-	text "<PLAY_G>, I heard!"
+	text "<PLAY_G> きいたよ！"
+	line "ほんとうかい？"
 
-	para "You're kicking up"
-	line "a mighty ruckus"
+	para "カントーでおおあばれ"
+	line "してるんだって！"
+	cont "さぞすごいんだろうな！"
 
-	para "over in KANTO!"
-	line "What a glorious"
-
-	para "rampage it must"
-	line "be!"
-
-	para "You so rock!"
+	para "きみはほんとすごいよ！"
 	done
 
 IrwinYourEscapadesRockText:
-	text "Hearing about your"
-	line "escapades rocks my"
-
-	para "soul!"
-	line "It sure does!"
+	text "きみのぼうけんばなしを"
+	line "きくとワクワクして"
+	cont "たまらなくなるよ！"
 	done
 
 IrwinGoodMatchText:
-	text "I'm so glad you"
-	line "called!"
+	text "でんわをもらえて"
+	line "とってもうれしいよ！"
 
-	para "I was just about"
-	line "to call you too!"
+	para "ボクもちょうど"
+	line "！"
 
-	para "I guess we must be"
-	line "a good match!"
+	para "かけようとしてたんだ"
+	line "きがあうみたいだね！"
 	done
 
 IrwinSoMuchToChatAboutText:
-	text "How are you?"
+	text "げんきかい？"
 
-	para "What are you"
-	line "doing?"
+	para "なにしてるの？"
 
-	para "Where are you?"
+	para "いまどこにいるんだい？"
 
-	para "How many BADGES do"
-	line "you have now?"
+	para "バッジいくつあつめた？"
+	line "？"
 
-	para "How much money"
-	line "have you saved?"
+	para "おかねいくらためた？"
 
-	para "How's your mom?"
+	para "おかあさんはげんき？"
 
-	para "Have you got lots"
-	line "of #MON?"
+	para "ポケモンたくさん"
+	line "つかまえたかい？"
 
-	para "Is it going to be"
-	line "sunny tomorrow?"
+	para "あしたははれるかな？"
 
-	para "Arrgh, there's so"
-	line "much I want to"
-
-	para "chat about! This"
-	line "is going nowhere!"
+	para "あー はなしたいことが"
+	line "おおすぎてはなしきれ"
+	cont "ないよお！"
 	done

@@ -1,10 +1,10 @@
-	db "PIG MONKEY@" ; species name
-	dw 303, 710 ; height, weight
+	db "ぶたざる@" ; species name
+	dw 10, 320 ; height (dm), weight (hg)
 
-	db   "It will beat up"
-	next "anyone who makes"
-	next "it mad, even if it"
+	db   "だれであろうとおこらせ"
+	next "たらさいご ちのはて"
+	next "までおいかけてくる。"
 
-	page "has to chase them"
-	next "until the end of"
-	next "the world.@"
+	page "あいてをさんざん"
+	next "なぐりつけるまで"
+	next "けっしてゆるさない。@"

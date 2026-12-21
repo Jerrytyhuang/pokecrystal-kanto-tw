@@ -1,72 +1,66 @@
 DanaAskNumber1Text:
-	text "You're really good"
-	line "at #MON!"
+	text "あなたのポケモンって"
+	line "つよいのね！"
 
-	para "Boys give me items"
-	line "after battles, but"
+	para "しょうぶのあとに"
+	line "おとこのこがどうぐを"
+	cont "くれるからあまるのよ。"
 
-	para "sometimes they"
-	line "give me too much."
-
-	para "Next time, I can"
-	line "share some if you"
-
-	para "want. Let me get"
-	line "your phone number."
+	para "こんどわけてあげるわ。"
+	line "でんわばんごうを"
+	cont "おしえてくれる？"
 	done
 
 DanaAskNumber2Text:
-	text "I'll share my"
-	line "gifts with you."
+	text "もらったプレゼントを"
+	line "わけてあげるから。"
 
-	para "Let me get your"
-	line "phone number."
+	para "でんわばんごう"
+	line "おしえてよ。"
 	done
 
 DanaNumberAcceptedText:
-	text "Next time a boy"
-	line "gives me something"
+	text "こんどおとこのこに"
+	line "なにかもらったら"
+	cont "わけてあげるわ！"
 
-	para "after a battle,"
-	line "I'll share some!"
-
-	para "Does that make me"
-	line "bad?"
+	para "あたしってちょっと"
+	line "わるいこかしら？"
 	done
 
 DanaNumberDeclinedText:
-	text "Aww, you don't"
-	line "want anything?"
+	text "あれ なにも"
+	line "いらないの？"
 
-	para "But it's all for"
-	line "free…"
+	para "ただなのに。"
+	line "……"
 	done
 
 DanaPhoneFullText:
-	text "But your phone's"
-	line "out of memory!"
+	text "でんわちょうが"
+	line "いっぱいじゃない！"
 	done
 
 DanaRematchText:
-	text "You're really"
-	line "late!"
+	text "おそいじゃない！"
+	line "！"
 
-	para "I'm eager to get"
-	line "going!"
+	para "はやくしょうぶしたくて"
+	line "うずうずしてたのよ！"
 	done
 
 DanaGiftText:
-	text "Hi! Are you here"
-	line "for your gift?"
+	text "やあ！プレゼントを"
+	line "もらいにきたの？"
 
-	para "This should really"
-	line "make your day!"
+	para "きっとよろこぶと"
+	line "おもうわ！"
 	done
 
 DanaPackFullText:
-	text "Where are you"
-	line "going to put this?"
+	text "もちものがいっぱいよ。"
+	line "どこにいれるの？"
 
-	para "I'll keep it, so"
-	line "come get it later!"
+	para "あずかっておくから"
+	line "あとでとりにきてね！"
 	done

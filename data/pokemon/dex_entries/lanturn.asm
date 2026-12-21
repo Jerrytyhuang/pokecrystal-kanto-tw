@@ -1,10 +1,10 @@
-	db "LIGHT@" ; species name
-	dw 311, 500 ; height, weight
+	db "ライト@" ; species name
+	dw 12, 225 ; height (dm), weight (hg)
 
-	db   "This #MON uses"
-	next "the bright part of"
-	next "its body, which"
+	db   "せびれがへんかした"
+	next "はっこうきからでる"
+	next "あかるいひかりで"
 
-	page "changed from a"
-	next "dorsal fin, to"
-	next "lure prey.@"
+	page "くらいしんかいの"
+	next "えものを"
+	next "おびきよせるのだ。@"

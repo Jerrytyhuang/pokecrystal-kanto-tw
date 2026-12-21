@@ -92,115 +92,103 @@ PewterCityG1Sign:
 	jumptext PewterCityG1SignText
 
 PewterCityG1CooltrainerFText:
-	text "It's rumored that"
-	line "CLEFAIRYs came"
-	cont "from the moon!"
-	para "They appeared"
-	line "after MOON STONE"
-	cont "fell on MT.MOON."
+	text "ピッピはつきからきたと"
+	line "いううわさがあるの！"
+	para "つきのいしがおつきみやまに"
+	line "おちてから"
+	cont "あらわれたそうよ。"
 	done
 
 PewterCityG1CooltrainerMText:
-	text "There aren't many"
-	line "serious #MON"
-	cont "trainers here!"
-	para "They're all like"
-	line "BUG CATCHERs,"
-	para "but PEWTER GYM's"
-	line "BROCK is totally"
-	cont "into it!"
+	text "ここにはほんきの"
+	line "トレーナーはすくないぜ"
+	para "みんなむしとりしょうねん"
+	line "みたいなれんちゅうだが "
+	para "ニビジムのタケシは"
+	line "かなりほんきのおとこだぜ！"
+	cont "「ほんとだぞ！」"
 	done
 
 PewterCityG1DidYouCheckMuseumText:
-	text "Did you check out"
-	line "the MUSEUM?"
+	text "はくぶつかんには"
+	line "もういったかい？"
 	done
 
 PewterCityG1FossilsAmazingText:
-	text "Weren't those"
-	line "fossils from MT."
-	cont "MOON amazing?"
+	text "おつきみやまのかせきは"
+	line "すごいだろう？"
 	done
 
 PewterCityG1YouHaveToGoText:
-	text "Really?"
-	line "You absolutely"
-	cont "have to go!"
-	para "It's right here!"
-	line "You have to pay"
-	cont "to get in, but"
-	cont "it's worth it!"
+	text "ほんとうかい？"
+	line "ぜひいってみるといい"
+	para "すぐそこにあるぜ！"
+	line "にゅうかんりょうはかかるけど"
+	cont "みるかちはあるさ！"
 	done
 
 PewterCityG1WhatAmIDoingText:
-	text "Psssst!"
-	line "Do you know what"
-	cont "I'm doing?"
+	text "しーっ！"
+	line "なんをしているか"
+	cont "わかるかい？"
 	done
 
 PewterCityG1ThatsRightText:
-	text "That's right!"
-	line "It's hard work!"
+	text "そうさ！"
+	line "たいへんなさぎょうなんだぜ！"
 	done
 
 PewterCityG1SprayingRepelText:
-	text "I'm spraying REPEL"
-	line "to keep #MON"
-	cont "out of my garden!"
+	text "むしよけスプレーで"
+	line "にわにポケモンが"
+	cont "こないようにしてるの"
 	done
 
 PewterCityG1YoungsterFollowMeText:
-	text "You're a trainer,"
-	line "right?"
-	para "BROCK's looking"
-	line "for challengers!"
-	para "Go challenge him"
-	line "at the GYM first!"
+	text "きみトレーナーかい？"
+	para "タケシがあたらしい"
+	line "ちょうせんしゃをまってるぞ！"
+	para "まずジムに"
+	line "ちょうせんしてみなよ！"
 	done
 
 PewterCityG1YoungsterTakeOnText:
-	text "If you have the"
-	line "right stuff, go"
-	cont "take on the next"
-	cont "GYM!"
+	text "うでにじしんがあれば"
+	line "つぎのジムへ"
+	cont "ちょうせんするといいさ！"
 	done
 
 PewterCityG1TrainerTipsText:
-	text "TRAINER TIPS"
-	para "Any #MON that"
-	line "takes part in"
-	cont "battle, however"
-	cont "short, earns EXP!"
+	text "トレーナーへのじょげん"
+	para "ほんのすこしだけでも"
+	line "しょうぶにでれば"
+	cont "そのポケモンも"
+	cont "けいけんちをもらえるぞ！"
 	done
 
 PewterCityG1PoliceNoticeText:
-	text "NOTICE!"
-	para "Thieves have been"
-	line "stealing #MON"
-	cont "fossils at MT."
-	cont "MOON!"
-	para "Please call"
-	line "PEWTER POLICE"
-	cont "with any info!"
+	text "ちゅうい！"
+	para "おつきみやまでかせきを"
+	line "ぬすむどろぼうがでた！"
+	para "じょうほうがあれば"
+	line "ニビけいさつへれんらくを！"
 	done
 
 PewterCityG1MuseumSignText:
-	text "PEWTER MUSEUM"
-	line "OF SCIENCE"
+	text "ニビかがくはくぶつかん"
 	done
 
 PewterCityG1GymSignText:
-	text "PEWTER CITY"
-	line "#MON GYM"
-	cont "LEADER: BROCK"
-	para "The Rock Solid"
-	line "#MON Trainer!"
+	text "ニビシティ"
+	line "ポケモンジム"
+	cont "リーダー タケシ"
+	para "かたいいしの"
+	line "ポケモントレーナー！"
 	done
 
 PewterCityG1SignText:
-	text "PEWTER CITY"
-	line "A Stone Gray"
-	cont "City"
+	text "ニビシティ"
+	line "はいいろいいしのまち"
 	done
 
 PewterCityGen1_MapEvents:

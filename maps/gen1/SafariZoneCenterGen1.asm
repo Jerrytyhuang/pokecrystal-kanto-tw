@@ -16,14 +16,13 @@ SafariCenterG1TrainerTipsSign:
 	jumptext SafariCenterG1TrainerTipsSignText
 
 SafariCenterG1RestHouseSignText:
-	text "REST HOUSE"
+	text "きゅうけいじょ"
 	done
 
 SafariCenterG1TrainerTipsSignText:
-	text "TRAINER TIPS"
-	para "Take a breather"
-	line "in the REST"
-	cont "HOUSE!"
+	text "おとくな けいじばん！"
+	para "きゅうけいじょで"
+	line "ひといき つこう！"
 	done
 SafariZoneCenterGen1_MapEvents:
 	db 0, 0 ; filler

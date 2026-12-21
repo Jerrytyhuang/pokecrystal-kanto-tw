@@ -150,129 +150,113 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 	step_end
 
 EcruteakTinTowerEntranceSageText:
-	text "TIN TOWER is off"
-	line "limits to anyone"
+	text "エンジュバッジを"
+	line "もたないものは"
+	cont "スズのとうにいれぬ。"
 
-	para "without ECRUTEAK"
-	line "GYM's BADGE."
-
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "すまないが"
+	line "ひきとってくれ。"
 	done
 
 EcruteakTinTowerEntranceSageText_GotFogBadge:
-	text "TIN TOWER is off"
-	line "limits to anyone"
+	text "エンジュバッジを"
+	line "もたないものは"
+	cont "スズのとうにいれぬ。"
 
-	para "without ECRUTEAK"
-	line "GYM's BADGE."
+	para "あっ！"
 
-	para "Ah!"
-
-	para "ECRUTEAK's GYM"
-	line "BADGE! Please, go"
-	cont "right through."
+	para "それはエンジュの"
+	line "バッジ！おとおりを。"
 	done
 
 EcruteakTinTowerEntranceSageText_NoClearBell:
-	text "A momentous event"
-	line "has occurred."
+	text "じゅうだいないへんが"
+	line "おきたのだ。"
 
-	para "I beg your pardon,"
-	line "but I must ask you"
-	cont "to leave."
+	para "もうしわけないがいまは"
+	line "とおすことができない。"
+	cont "もどってくれ。"
 
-	para "…What soothes the"
-	line "soul…"
+	para "……こころをしずめるもの…"
+	line "…"
 
-	para "The WISE TRIO say"
-	line "things that are so"
-
-	para "very difficult to"
-	line "understand…"
+	para "さんけんじゃさまのことばは"
+	line "いつもおくぶかい……"
 	done
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
-	text "A momentous event"
-	line "has occurred."
+	text "じゅうだいないへんが"
+	line "おきたのだ。"
 
-	para "I beg your pardon,"
-	line "but I must ask you"
-	cont "to leave."
+	para "もうしわけないがいまは"
+	line "とおすことができない。"
+	cont "もどってくれ。"
 
-	para "<……><……><……>"
+	para "…………"
 
-	para "Ah!"
+	para "あっ！"
 
-	para "The sound of that"
-	line "CLEAR BELL!"
+	para "このとうめいなすずの"
+	line "おといろは……！"
 
-	para "It… It's sublime!"
+	para "なんとうつくしい！"
 
-	para "I've never heard"
-	line "so beautiful a"
-	cont "sound before!"
+	para "これほどすんだ"
+	line "おといろははじめてだ！"
 
-	para "That bell's chime"
-	line "is indicative of"
-	cont "the bearer's soul."
+	para "このすずはもつものの"
+	line "こころをうつしだす。"
 
-	para "You…"
+	para "きみなら……"
 
-	para "You may be able to"
-	line "make it through"
-	cont "TIN TOWER."
+	para "スズのとうにはいる"
+	line "しかくがあるかもしれぬ"
 
-	para "Please, do go on."
+	para "おとおりください。"
 	done
 
 EcruteakTinTowerEntranceSageText_PleaseDoGoOn:
-	text "Please, do go on."
+	text "どうぞおとおりを。"
 	done
 
 EcruteakTinTowerEntranceSageText_HeardClearBell:
-	text "That bell's chime"
-	line "is indicative of"
-	cont "the bearer's soul."
+	text "このすずはもつものの"
+	line "こころをうつしだす。"
 
-	para "You…"
+	para "きみなら……"
 
-	para "You may be able to"
-	line "make it through"
-	cont "TIN TOWER."
+	para "スズのとうにはいる"
+	line "しかくがあるかもしれぬ"
 
-	para "Please, do go on."
+	para "おとおりください。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "The TIN TOWER"
-	line "ahead is a nine-"
+	text "このさきのスズのとうは"
+	line "しんせいでうつくしい"
+	cont "くじゅうのとうだ。"
 
-	para "tier tower of"
-	line "divine beauty."
-
-	para "It soothes the"
-	line "soul of all who"
-	cont "see it."
+	para "みあげるだけで"
+	line "こころがやすらぐと"
+	cont "いわれている。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "The TIN TOWER"
-	line "shook! A #MON"
+	text "スズのとうがゆれた！"
 
-	para "must have returned"
-	line "to the top!"
+	para "あのポケモンが"
+	line "もどってきたのだ！"
 	done
 
 EcruteakTinTowerEntranceGrampsText:
-	text "Two towers…"
-	line "Two #MON…"
+	text "ふたつのとう……"
+	line "にひきのポケモン……"
 
-	para "But when one"
-	line "burned down, both"
+	para "だがひとつのとうがやけ"
+	line "にひきはともにとびさり"
+	cont "にどと"
 
-	para "#MON flew away,"
-	line "never to return."
+	para "もどらなかったのだ。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:

@@ -1,10 +1,10 @@
-	db "WILD BULL@" ; species name
-	dw 407, 1950 ; height, weight
+	db "あばれうし@" ; species name
+	dw 14, 884 ; height (dm), weight (hg)
 
-	db   "These violent"
-	next "#MON fight"
-	next "with other mem-"
+	db   "きのあらいケンタロスは"
+	next "むれのなかまどうしで"
+	next "はげしくぶつかりあい "
 
-	page "bers of their herd"
-	next "in order to prove"
-	next "their strength.@"
+	page "じぶんのつよさとちからを"
+	next "みんなにみせつけて"
+	next "いるのである。@"

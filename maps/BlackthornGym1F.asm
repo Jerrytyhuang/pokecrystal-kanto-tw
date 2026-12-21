@@ -148,240 +148,200 @@ BlackthornGymStatue:
 	jumpstd GymStatue2Script
 
 ClairIntroText:
-	text "I am CLAIR."
+	text "わたくしがイブキよ。"
 
-	para "The world's best"
-	line "dragon master."
+	para "せかいさいきょうの"
+	line "ドラゴンつかいね。"
 
-	para "I can hold my own"
-	line "against even the"
+	para "ポケモンリーグの"
+	line "してんのうとも"
+	cont "ごかくにたたかえるわ。"
 
-	para "#MON LEAGUE's"
-	line "ELITE FOUR."
+	para "それでもわたくしに"
+	line "ちょうせんするき？"
 
-	para "Do you still want"
-	line "to take me on?"
+	para "……いいでしょう。"
+	line "きなさい！"
 
-	para "…Fine."
-	line "Let's do it!"
-
-	para "As a GYM LEADER,"
-	line "I will use my full"
-
-	para "power against any"
-	line "opponent!"
+	para "ジムリーダーとして"
+	line "あいてがだれだろうと"
+	cont "ぜんちからでいくわ！"
 	done
 
 ClairWinText:
-	text "I lost?"
+	text "わたくしがまけたの？"
 
-	para "I don't believe"
-	line "it. There must be"
-	cont "some mistake…"
+	para "しんじられない。"
+	line "なんかのまちがいよ…"
 	done
 
 ClairText_GoToDragonsDen:
-	text "I won't admit"
-	line "this."
+	text "まだみとめないわよ。"
 
-	para "I may have lost,"
-	line "but you're still"
+	para "まけたとはいえ "
+	line "ポケモンリーグに"
+	cont "いどむしかくはないわ。"
 
-	para "not ready for the"
-	line "#MON LEAGUE."
+	para "そう りゅうつかいの"
+	line "しれんをうけなさい。"
 
-	para "I know. You should"
-	line "take the dragon"
-	cont "user challenge."
+	para "このジムのうらにある"
+	line "りゅうのあなへいくのよ。"
 
-	para "Behind this GYM is"
-	line "a place called"
-	cont "DRAGON'S DEN."
+	para "そこのまんなかに"
+	line "ちいさなほこらがあるわ。"
+	cont "そこへいきなさい。"
 
-	para "There is a small"
-	line "shrine at its"
+	para "きをゆるめてないって"
+	line "しょうめいできたら "
+	cont "あなたをみとめて"
 
-	para "center."
-	line "Go there."
-
-	para "If you can prove"
-	line "that you've lost"
-
-	para "your lazy ideals,"
-	line "I will recognize"
-
-	para "you as a trainer"
-	line "worthy of a GYM"
-	cont "BADGE!"
+	para "このジムバッジに"
+	line "ふさわしいとみとめる！"
 	done
 
 ClairText_TooMuchToExpect:
-	text "What's the matter?"
+	text "どうしたの？"
 
-	para "Is it too much to"
-	line "expect of you?"
+	para "あなたにはすこし"
+	line "むずかしかったかしら？"
 	done
 
 BlackthornGymClairText_YouKeptMeWaiting:
-	text "You've kept me"
-	line "waiting!"
+	text "またせたわね！"
 
-	para "Here! Take this!"
+	para "ほら！うけとりなさい"
 	done
 
 BlackthornGymText_ReceivedTM24:
-	text "<PLAYER> received"
-	line "TM24."
+	text "<PLAYER>は"
+	line "わざマシン24をえた！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
-	text "That contains"
-	line "DRAGONBREATH."
+	text "なかみは"
+	line "りゅうのいぶきよ。"
 
-	para "No, it doesn't"
-	line "have anything to"
-	cont "do with my breath."
+	para "べ べつにわたくしのいきとは"
+	line "かんけいないんだから！"
 
-	para "If you don't want"
-	line "it, you don't have"
-	cont "to take it."
+	para "いらないなら"
+	line "もたなくてもいいのよ"
 	done
 
 BlackthornGymClairText_BagFull:
-	text "What is this? You"
-	line "don't have room?"
+	text "なんだ バッグが"
+	line "いっぱいなの？"
 	done
 
 BlackthornGymClairText_League:
-	text "What's the matter?"
+	text "どうしたの？"
 
-	para "Aren't you headed"
-	line "to the #MON"
-	cont "LEAGUE?"
+	para "ポケモンリーグに"
+	line "ちょうせんするんでしょ？"
 
-	para "Don't you know"
-	line "where it is?"
+	para "ばしょをしらない"
+	line "わけじゃないわよね？"
 
-	para "From here, go to"
-	line "NEW BARK TOWN."
+	para "ここからまず"
+	line "ワカバタウンへもどって"
 
-	para "Then SURF east."
-	line "The route there is"
-	cont "very tough."
+	para "ひがしへなみのりしなさい"
+	line "けわしいみちよ。"
 
-	para "Don't you dare"
-	line "lose at the #-"
-	cont "MON LEAGUE!"
+	para "ポケモンリーグで"
+	line "まけないでよね！"
 
-	para "If you do, I'll"
-	line "feel even worse"
+	para "まけるくらいなら"
+	line "まけたわたくしがもっと"
+	cont "くやしいんだから！"
 
-	para "about having lost"
-	line "to you!"
-
-	para "Give it every-"
-	line "thing you've got."
+	para "ぜんちからでいきなさい。"
 	done
 
 CooltrainermPaulSeenText:
-	text "Your first battle"
-	line "against dragons?"
+	text "ドラゴンとたたかうのは"
+	line "はじめてかしら？"
 
-	para "I'll show you how"
-	line "tough they are!"
+	para "どれほどつよいか"
+	line "みせてあげるわ！"
 	done
 
 CooltrainermPaulBeatenText:
-	text "My dragon #MON"
-	line "lost?"
+	text "わたくしのドラゴンが"
+	line "まけたの？"
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "LANCE told you"
-	line "that he'd like to"
-
-	para "see you again?"
-	line "Not a chance!"
+	text "ワタルさまがまた"
+	line "あなたにあいたいって"
+	cont "ありえないわ！"
 	done
 
 CooltrainermMikeSeenText:
-	text "My chance of"
-	line "losing? Not even"
-	cont "one percent!"
+	text "わたくしがまけるかくりつ？"
+	line "1もないわね！"
 	done
 
 CooltrainermMikeBeatenText:
-	text "That's odd."
+	text "おかしいわ。"
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "I know my short-"
-	line "comings now."
+	text "じぶんにあしりないものが"
+	line "わかったきがするわ。"
 
-	para "Thanks for showing"
-	line "me!"
+	para "おしえてくれてかんしゃね！"
 	done
 
 CooltrainerfLolaSeenText:
-	text "Dragons are sacred"
-	line "#MON."
+	text "ドラゴンはしんせいな"
+	line "ポケモンなのだ。"
 
-	para "They are full of"
-	line "life energy."
+	para "せいめいのエネルギーに"
+	line "みちあふれている。"
 
-	para "If you're not"
-	line "serious, you won't"
-
-	para "be able to beat"
-	line "them."
+	para "ほんきでいどまないと"
+	line "かつことはできぬぞ。"
 	done
 
 CooltrainerfLolaBeatenText:
-	text "Way to go!"
+	text "よくやった！"
 	done
 
 CooltrainerfLolaAfterBattleText:
-	text "Dragons are weak"
-	line "against dragon-"
-	cont "type moves."
+	text "ドラゴンポケモンは"
+	line "ドラゴンわざがにがてだ。"
 	done
 
 BlackthornGymGuideText:
-	text "Yo! CHAMP in"
-	line "making!"
+	text "よう！みらいのおうじゃ！"
 
-	para "It's been a long"
-	line "journey, but we"
+	para "ながいたびもようやく"
+	line "ゴールがみえたな！"
+	cont "まかせとけ！"
 
-	para "are almost done!"
-	line "Count on me!"
+	para "イブキがつかうのは"
+	line "しんぴてきでしんせいな"
+	cont "ドラゴンポケモンだ。"
 
-	para "CLAIR uses the"
-	line "mythical and sac-"
-	cont "red dragon-type"
-	cont "#MON."
+	para "ダメージをあたえるのも"
+	line "いちくろうだぞ。"
 
-	para "You can't damage"
-	line "them very easily."
-
-	para "But you know,"
-	line "they're supposed"
-
-	para "to be weak against"
-	line "ice-type moves."
+	para "でもしってるか？"
+	line "こおりタイプのわざが"
+	cont "じゃくてんだそうだな。"
 	done
 
 BlackthornGymGuideWinText:
-	text "You were great to"
-	line "beat CLAIR!"
+	text "イブキにかつとは"
+	line "さすがだな！"
 
-	para "All that's left is"
-	line "the #MON LEAGUE"
-	cont "challenge."
+	para "あとはポケモンリーグ"
+	line "にいどむだけだ。"
 
-	para "You're on the way"
-	line "to becoming the"
-	cont "#MON CHAMPION!"
+	para "チャンピオンまで"
+	line "あといちほだぞ！"
 	done
 
 BlackthornGym1F_MapEvents:

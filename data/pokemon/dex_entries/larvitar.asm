@@ -1,10 +1,10 @@
-	db "ROCK SKIN@" ; species name
-	dw 200, 1590 ; height, weight
+	db "いわはだ@" ; species name
+	dw 6, 720 ; height (dm), weight (hg)
 
-	db   "Born deep under-"
-	next "ground, this"
-	next "#MON becomes a"
+	db   "ちちゅうふかくで"
+	next "うまれる。やまひとつ"
+	next "ぶんのつちを"
 
-	page "pupa after eating"
-	next "enough dirt to"
-	next "make a mountain.@"
+	page "たべおわると"
+	next "からだをつくるため"
+	next "さなぎになるのだ。@"

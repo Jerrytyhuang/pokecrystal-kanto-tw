@@ -235,160 +235,148 @@ GameCornerG1PosterScript:
 
 
 GameCornerG1OutOfOrderScriptText:
-	text "Out of order."
-	line "This is broken."
+	text "こしょうちゅう"
+	line "ただいま おやすみ"
 	done
 
 GameCornerG1OutToLunchScriptText:
-	text "Out to lunch."
-	line "This is reserved."
+	text "ひるやすみちゅう"
+	line "とりおきちゅう"
 	done
 
 GameCornerG1SomeonesKeysScriptText:
-	text "Someone's keys!"
-	line "They'll be back."
+	text "だれか カギを"
+	line "わすれてるぞ！"
 	done
 
 GameCornerG1Beauty1ScriptText:
-	text "Welcome!"
-	para "You can exchange"
-	line "your coins for"
-	cont "fabulous prizes"
-	cont "next door."
+	text "ようこそ！"
+	para "コインは となりで"
+	line "けいひんとこうかんできる。"
 	done
 
 GameCornerG1Man1ScriptText:
-	text "Keep this quiet."
-	para "It's rumored that"
-	line "this place is run"
-	cont "by TEAM ROCKET."
+	text "しーっ しずかに。"
+	para "ここは ロケットだんが"
+	line "やっているらしいぜ。"
 	done
 
 GameCornerG1Beauty2ScriptText:
-	text "I think these"
-	line "machines have"
-	cont "different odds."
+	text "だいごとにあたりやすさが"
+	line "ちがうきがするんだよ。"
 	done
 
 GameCornerG1WomanScriptText:
-	text "I'm having a"
-	line "blast!"
+	text "たのしくてたまらない！"
 	done
 
 GameCornerG1GamblerScriptText:
-	text "Gamble safely!"
-	line "It's easy to get"
-	cont "hooked!"
+	text "ギャンブルはこわいぞ！"
+	line "すぐ はまっちまう！"
 	done
 
 GameCornerG1GymGuideText:
-	text "Hey!"
-	para "You have better"
-	line "things to do,"
-	cont "champ in making!"
-	para "CELADON GYM's"
-	line "LEADER is ERIKA!"
-	cont "She uses grass-"
-	cont "type #MON!"
-	para "She might appear"
-	line "docile, but don't"
-	cont "be fooled!"
+	text "おい！"
+	para "チャンピオンめ！"
+	line "もっと だいじなことが"
+	cont "あるだろう！"
+	para "タマムシのリーダーは"
+	line "エリカだ！"
+	cont "くさポケモンを つかう"
+	cont "！"
+	para "おっとり みえても"
+	line "ゆだんするなよ！"
 	done
 
 GameCornerG1GymGuideWonText:
-	text "They offer rare"
-	line "#MON that can"
-	cont "be exchanged for"
-	cont "your coins."
-	para "But, I just can't"
-	line "seem to win!"
+	text "コインで レアな"
+	line "ポケモンがもらえるんだ"
+	para "でも ぜんぜん"
+	line "かてないんだよな！"
 	done
 
 GameCornerG1Guru1AskText:
-	text "Kid, do you want"
-	line "to play?"
+	text "ボウズ "
+	line "あそんで いくかい？"
 	done
 
 GameCornerG1Got10Text:
-	text "<PLAYER> received"
-	line "10 coins!"
+	text "<PLAYER>は"
+	line "コイン10まいもらった！"
 	done
 
 GameCornerG1DontNeedText:
-	text "You don't need my"
-	line "coins!"
+	text "オレの コインは"
+	line "いらないのか！"
 	done
 
 GameCornerG1Guru1AfterText:
-	text "Wins seem to come"
-	line "and go."
+	text "かちまけは"
+	line "ときの うんだな。"
 	done
 
 GameCornerG1Man2AskText:
-	text "What's up?"
-	line "Want some coins?"
+	text "どうした？"
+	line "コインが ほしいのか？"
 	done
 
 GameCornerG1Got20Text:
-	text "<PLAYER> received"
-	line "20 coins!"
+	text "<PLAYER>は"
+	line "コイン20まいもらった！"
 	done
 
 GameCornerG1LotsOfCoinsText:
-	text "You have lots of"
-	line "coins!"
+	text "コインなら いっぱい"
+	line "もってるじゃないか！"
 	done
 
 GameCornerG1Man2AfterText:
-	text "Darn! I need more"
-	line "coins for the"
-	cont "#MON I want!"
+	text "ちくしょう！ ほしい"
+	line "ポケモンまで コインが"
+	cont "まだまだ たりない！"
 	done
 
 GameCornerG1Guru2AskText:
-	text "Hey, what? You're"
-	line "throwing me off!"
-	cont "Here are some"
-	cont "coins, shoo!"
+	text "なんだよ？"
+	line "きが ちるじゃないか！"
+	cont "これやるからあっちいけ"
 	done
 
 GameCornerG1OwnCoinsText:
-	text "You've got your"
-	line "own coins!"
+	text "じぶんで コインを"
+	line "もってるじゃないか！"
 	done
 
 GameCornerG1Guru2AfterText:
-	text "The trick is to"
-	line "watch the reels"
-	cont "closely!"
+	text "コツは リールを"
+	line "よく みることさ！"
 	done
 
 GameCornerG1NoCoinCaseText:
-	text "You forgot the"
-	line "COIN CASE!"
+	text "コインケースがないぞ！"
 	done
 
 GameCornerG1RocketSeenText:
-	text "I'm guarding this"
-	line "poster!"
-	cont "Go away, or else!"
+	text "ポスターをみはってる。"
+	line "あっちへいけ！"
+	cont "！"
 	done
 
 GameCornerG1RocketBeatenText:
-	text "Dang!"
+	text "ちくしょう！"
 	prompt
 
 GameCornerG1RocketAfterText:
-	text "Our hideout might"
-	line "be discovered! I"
-	cont "better tell BOSS!"
+	text "アジトがみつかるかも！"
+	line "いそいで ボスに"
+	cont "ほうこく しなくては！"
 	done
 
 GameCornerG1SwitchText:
-	text "Hey!"
-	para "A switch behind"
-	line "the poster!?"
-	cont "Let's push it!"
+	text "おやっ！"
+	para "ポスターの うしろに"
+	line "スイッチが ある！？"
+	cont "おしてみよう！"
 	done
 GameCornerGen1_MapEvents:
 	db 0, 0 ; filler

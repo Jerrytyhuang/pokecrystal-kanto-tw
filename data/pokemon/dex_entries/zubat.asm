@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 207, 170 ; height, weight
+	db "こうもり@" ; species name
+	dw 8, 75 ; height (dm), weight (hg)
 
-	db   "During the day, it"
-	next "gathers with"
-	next "others and hangs"
+	db   "ひるまはたくさんの"
+	next "なかまとあつまって "
+	next "ふるいたてもののかげや"
 
-	page "from the ceilings"
-	next "of old buildings"
-	next "and caves.@"
+	page "くらいどうくつのてんじょうに"
+	next "さかさまにぶらさがり"
+	next "ねむっている。@"

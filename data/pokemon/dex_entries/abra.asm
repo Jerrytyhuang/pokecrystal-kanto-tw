@@ -1,10 +1,9 @@
-	db "PSI@" ; species name
-	dw 211, 430 ; height, weight
+	db "ねんりき@" ; species name
+	dw 9, 195 ; height (dm), weight (hg)
 
-	db   "It hypnotizes"
-	next "itself so that it"
-	next "can teleport away"
+	db   "じぶんにさいみんをかけ"
+	next "ねているあいだでも"
+	next "きけんをさっちすると"
 
-	page "when it senses"
-	next "danger, even"
-	next "if it is asleep.@"
+	page "すぐにテレポートで"
+	next "にげだしてしまう。@"

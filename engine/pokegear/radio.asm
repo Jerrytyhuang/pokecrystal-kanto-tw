@@ -1711,7 +1711,7 @@ BuenasPasswordCheckTime:
 	ret
 
 BuenasPasswordChannelName:
-	db "BUENA'S PASSWORD@"
+	db "アオイのあいことば@"
 
 BuenaRadioText1:
 	text_far _BuenaRadioText1

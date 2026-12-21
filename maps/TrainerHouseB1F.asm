@@ -110,61 +110,55 @@ Movement_TrainerHouseTurnBack:
 	step_end
 
 TrainerHouseB1FIntroText:
-	text "Hi. Welcome to our"
-	line "TRAINING HALL."
+	text "ようこそ"
+	line "トレーニングじょうへ。"
 
-	para "You may battle a"
-	line "trainer once per"
-	cont "day."
+	para "1かに1かいトレーナーと"
+	line "しょうぶできます。"
 	done
 
 TrainerHouseB1FYourOpponentIsText:
+	text "きょうのあいては"
+	line "@"
 	text_ram wStringBuffer3
-	text " is your"
-	line "opponent today."
+	text "。"
 	done
 
 TrainerHouseB1FAskWantToBattleText:
-	text "Would you like to"
-	line "battle?"
+	text "しょうぶなさいますか？"
+	line "どうぞ。"
 	done
 
 TrainerHouseB1FGoRightInText:
-	text "Please go right"
-	line "through."
+	text "どうぞおくへ"
 
-	para "You may begin"
-	line "right away."
+	para "おすすみください。"
+	line "すぐはじめられます。"
 	done
 
 TrainerHouseB1FPleaseComeAgainText:
-	text "Sorry. Only those"
-	line "trainers who will"
-
-	para "be battling are"
-	line "allowed to go in."
+	text "もうしわけありません。"
+	line "しょうぶするほうのみ"
+	cont "ごあんないできます。"
 	done
 
 TrainerHouseB1FSecondChallengeDeniedText:
-	text "I'm sorry."
-	line "This would be your"
+	text "もうしわけありません。"
+	line "きょうのちょうせんは"
+	cont "もうしゅうりょうしています。"
 
-	para "second time today."
-	line "You're permitted"
-
-	para "to enter just once"
-	line "a day."
+	para "ごりようは1か1かいまで"
+	line "となっております。"
 	done
 
 TrainerHouseB1FCalBeatenText:
-	text "I lost…"
-	line "Darn…"
+	text "まけた……"
+	line "くそっ……"
 	done
 
 TrainerHouseB1FCalBeforeText:
-	text "I traveled out"
-	line "here just so I"
-	cont "could battle you."
+	text "はるばるとおくから"
+	line "たたかいにきたんだぞ。"
 	done
 
 TrainerHouseB1F_MapEvents:

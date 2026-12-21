@@ -54,137 +54,143 @@ TrainerRoute21G1I:
 	jumptextfaceplayer TrainerRoute21G1IAfterText
 
 TrainerRoute21G1ASeenText:
-	text "You want to know"
-	line "if the fish are"
-	cont "biting?"
+	text "さかなが"
+	line "つれたか"
+	cont "しりたいのか？"
 	done
 
 TrainerRoute21G1ABeatenText:
-	text "Dang!"
+	text "くそっ！"
 	done
 
 TrainerRoute21G1AAfterText:
-	text "I can't catch"
-	line "anything good!"
+	text "いいものが"
+	line "さっぱり つれん！"
 	done
 
 TrainerRoute21G1BSeenText:
-	text "I got a big haul!"
-	line "Wanna go for it?"
+	text "たいりょう だぞ！"
+	line "しょうぶ するか？"
 	done
 
 TrainerRoute21G1BBeatenText:
-	text "Darn MAGIKARP!"
+	text "まったく"
+	line "コイキングめ！"
 	done
 
 TrainerRoute21G1BAfterText:
-	text "I seem to only"
-	line "catch MAGIKARP!"
+	text "コイキング しか"
+	line "つれないよ！"
 	done
 
 TrainerRoute21G1CSeenText:
-	text "The sea cleanses"
-	line "my body and soul!"
+	text "うみは こころも"
+	line "からだも あらって"
+	cont "くれるんだ！"
 	done
 
 TrainerRoute21G1CBeatenText:
-	text "Ayah!"
+	text "おっと！"
 	done
 
 TrainerRoute21G1CAfterText:
-	text "I like the"
-	line "mountains too!"
+	text "やまも"
+	line "すきなんだ！"
 	done
 
 TrainerRoute21G1DSeenText:
-	text "What's wrong with"
-	line "me swimming?"
+	text "およいでるだけで"
+	line "なにが わるい？"
 	done
 
 TrainerRoute21G1DBeatenText:
-	text "Cheap shot!"
+	text "ひきょうな"
+	line "ふいうちだ！"
 	done
 
 TrainerRoute21G1DAfterText:
-	text "I look like what?"
-	line "A studded inner"
-	cont "tube? Get lost!"
+	text "トゲの うきわにでも"
+	line "みえるのか？"
+	cont "あっち いけ！"
 	done
 
 TrainerRoute21G1ESeenText:
-	text "I caught all my"
-	line "#MON at sea!"
+	text "オレの ポケモンは"
+	line "みんな うみで"
+	cont "つかまえたんだ！"
 	done
 
 TrainerRoute21G1EBeatenText:
-	text "Diver!! Down!!"
+	text "もぐれっ！！"
+	line "しずめっ！！"
 	done
 
 TrainerRoute21G1EAfterText:
-	text "Where'd you catch"
-	line "your #MON?"
+	text "その ポケモン"
+	line "どこで つかまえた？"
 	done
 
 TrainerRoute21G1FSeenText:
-	text "Right now, I'm in"
-	line "a triathlon meet!"
+	text "トライアスロンに"
+	line "さんかちゅう だぜ！"
 	done
 
 TrainerRoute21G1FBeatenText:
-	text "Pant..."
-	line "pant...pant..."
+	text "ゼェ…"
+	line "ゼェ… ハァ…"
 	done
 
 TrainerRoute21G1FAfterText:
-	text "I'm beat! But, I"
-	line "still have the"
-	cont "bike race and"
-	cont "marathon left!"
+	text "もう つかれたよ！"
+	line "でも じてんしゃと"
+	cont "マラソンが"
+	cont "のこってるんだ！"
 	done
 
 TrainerRoute21G1GSeenText:
-	text "Ahh! Feel the sun"
-	line "and the wind!"
+	text "ああっ たいようと"
+	line "うみかぜが きもちいい！"
 	done
 
 TrainerRoute21G1GBeatenText:
-	text "Yow! I lost!"
+	text "わっ！"
+	line "まけた！"
 	done
 
 TrainerRoute21G1GAfterText:
-	text "I'm sunburnt to a"
-	line "crisp!"
+	text "ひやけで"
+	line "まっくろだ！"
 	done
 
 TrainerRoute21G1HSeenText:
-	text "Hey, don't scare"
-	line "away the fish!"
+	text "おい さかなが"
+	line "にげるだろう！"
 	done
 
 TrainerRoute21G1HBeatenText:
-	text "Sorry! I didn't"
-	line "mean it!"
+	text "すまん！"
+	line "わざとじゃ ないんだ！"
 	done
 
 TrainerRoute21G1HAfterText:
-	text "I was just angry"
-	line "that I couldn't"
-	cont "catch anything."
+	text "ぜんぜん つれなくて"
+	line "イライラ"
+	cont "してたんだ。"
 	done
 
 TrainerRoute21G1ISeenText:
-	text "Keep me company"
-	line "'til I get a hit!"
+	text "つれるまで"
+	line "つきあってくれよ！"
 	done
 
 TrainerRoute21G1IBeatenText:
-	text "That burned some"
-	line "time."
+	text "いい"
+	line "ひまつぶしに なった。"
 	done
 
 TrainerRoute21G1IAfterText:
-	text "Oh wait! I got a"
-	line "bite! Yeah!"
+	text "おおっ まて！"
+	line "きたぞ！ やったあ！"
 	done
 Route21Gen1_MapEvents:
 	db 0, 0 ; filler

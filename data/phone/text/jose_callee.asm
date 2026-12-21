@@ -1,69 +1,70 @@
 JoseAnswerPhoneText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>?"
-	line "Good morning!"
+	para "あ <PLAY_G>かい？"
+	line "おはよう！"
 	done
 
 JoseAnswerPhoneDayText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>? Hi!"
+	para "あ <PLAY_G>かい？"
+	line "やあ！"
 	done
 
 JoseAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, <PLAY_G>?"
-	line "Good evening!"
+	para "あ <PLAY_G>かい？"
+	line "こんばんは！"
 	done
 
 JoseGreetText:
-	text "Oh, <PLAY_G>?"
+	text "あ <PLAY_G>かい？"
 
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	para "ピピッ！そう オレ "
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 JoseGreetDayText:
-	text "Oh, <PLAY_G>?"
+	text "あ <PLAY_G>かい？"
 
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	para "ピピッ！そう オレ "
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 JoseGreetNiteText:
-	text "Oh, <PLAY_G>?"
+	text "あ <PLAY_G>かい？"
 
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	para "ピピッ！そう オレ "
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 JoseGenericText:
-	text "Are your #MON"
-	line "still cooking?"
+	text "きみのポケモンたちは"
+	line "ちょうしはどうだい？"
 
-	para "My @"
+	para "オレの@"
 	text_ram wStringBuffer4
-	text " has"
-	line "too much energy."
+	text_start
+	line "げんきすぎてこまるよ。"
 
-	para "Once it takes off,"
-	line "it won't come back"
-	cont "for a while."
+	para "いちどとびだすと"
+	line "なかなかかえって"
+	cont "こないんだからな。"
 	done

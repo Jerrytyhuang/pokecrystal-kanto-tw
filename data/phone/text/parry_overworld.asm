@@ -1,73 +1,65 @@
 ParryAskNumber1Text:
-	text "Sheesh, the way"
-	line "you attacked! That"
+	text "うわ すごいこうげき"
+	line "だったな！ぜひまた"
+	cont "あいたいものだ！"
 
-	para "was something! We"
-	line "should meet again!"
-
-	para "How about giving"
-	line "me your number?"
+	para "ばんごうをおしえて"
+	line "くれないか？"
 	done
 
 ParryAskNumber2Text:
-	text "So you want to"
-	line "register my phone"
-
-	para "number for a re-"
-	line "match, huh?"
+	text "おれのばんごうを"
+	line "とうろくしてこんど"
+	cont "またしょうぶするか？"
 	done
 
 ParryNumberAcceptedText:
-	text "I'll call you"
-	line "whenever I feel"
-	cont "like battling!"
+	text "たたかいたくなったら"
+	line "でんわするぜ！"
 	done
 
 ParryNumberDeclinedText:
-	text "No? That's fine."
+	text "ダメか？かまわんよ。"
 
-	para "A definite no is"
-	line "easy to take!"
+	para "ハッキリことわられ"
+	line "るとせいせいするな！"
 
-	para "I'll be right here"
-	line "when you're ready"
-	cont "for a rematch."
+	para "たたかいたくなったら"
+	line "いつでもここにいるぞ。"
 	done
 
 ParryPhoneFullText:
-	text "Oh? There's no"
-	line "room to register"
-	cont "my phone number."
+	text "おや？でんわちょうに"
+	line "あきがないみたいだな。"
+	cont "はいりきらないぞ。"
 	done
 
 ParryRematchText:
-	text "Hey, here comes"
-	line "the kid! Let's go!"
+	text "おっ ぼうずがきた！"
+	line "いくぜ！"
 
-	para "Ready for my usual"
-	line "no-brainer, all-"
-	cont "out offense?"
+	para "おれのかんがえない"
+	line "ぜんりょくアタックを"
+	cont "うけるかくごはあるか？"
 	done
 
 ParryPackFullText:
-	text "Your PACK looks"
-	line "stuffed full!"
+	text "もちものがいっぱいに"
+	line "みえるぞ！"
 
-	para "You can't have"
-	line "this now."
+	para "いまはもてないな。"
+	line "。"
 	done
 
 ParryRematchGiftText:
-	text "Well, you're"
-	line "special all right."
+	text "うむ やはりおまえは"
+	line "ひとあじちがうな。"
 
-	para "If only I'd begun"
-	line "#MON when I was"
-	cont "a tad younger…"
+	para "もっとわかいうちから"
+	line "ポケモンをはじめて"
+	cont "いればなあ……"
 
-	para "I want you to work"
-	line "and succeed for"
-
-	para "the both of us."
-	line "So take this, OK?"
+	para "おれのぶんまで"
+	line "がんばってくれよ。"
+	cont "これをうけとれ！"
 	done

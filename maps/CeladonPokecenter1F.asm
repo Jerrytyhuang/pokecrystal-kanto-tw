@@ -71,76 +71,60 @@ CeladonEusine:
 	step_end
 
 CeladonPokecenter1FCooltrainerFText:
-	text "ERIKA is a master"
-	line "of grass #MON."
+	text "エリカはくさタイプの"
+	line "マスターだよ。"
 
-	para "She'll make you"
-	line "pay if you don't"
-	cont "watch yourself."
+	para "ゆだんしていると"
+	line "ひどいめにあうぞ。"
 	done
 
 CeladonPokecenter1FPharmacistText:
-	text "TEAM ROCKET's"
-	line "hideout is in the"
+	text "ロケットだんのアジトは"
+	line "コーナーのちかだ。"
 
-	para "basement of the"
-	line "GAME CORNER."
-
-	para "Oh, wait. That was"
-	line "three years ago."
+	para "おっと それは"
+	line "3ねんまえのはなしだった。"
 	done
 
 CeladonEusineText1:
-	text "EUSINE: Hi!"
+	text "ミナキ：やあ！"
 
-	para "I'm back visiting"
-	line "my hometown."
-
-	para "It's been quite a"
-	line "while."
+	para "ひさしぶりにこきょうへ"
+	line "もどってきたのさ。"
 	done
 
 EusineLeavesCeladonText:
-	text "<PLAYER>, have you"
-	line "heard?"
+	text "<PLAYER> "
+	line "きいたかい？"
 
-	para "There have been"
-	line "fresh rumors of a"
+	para "スズのとうに"
+	line "にじいろのポケモンが"
+	cont "あらわれたらしい。"
 
-	para "rainbow-colored"
-	line "#MON appearing"
-	cont "at TIN TOWER."
+	para "からだちからもかいふくした"
+	line "エンジュへいくよ。"
 
-	para "I've just had my"
-	line "party healed, so"
-
-	para "now I'm headed to"
-	line "ECRUTEAK."
-
-	para "I'll be seeing"
-	line "you, <PLAYER>!"
+	para "またあとであおう "
+	line "<PLAYER>！"
 	done
 
 NoBeastsText:
-	text "Oh, by the way,"
+	text "ああ そうそう "
 	line "<PLAYER>."
 
-	para "Have you caught"
-	line "the legendary"
-
-	para "#MON RAIKOU and"
-	line "ENTEI?"
+	para "でんせつのライコウと"
+	line "エンテイはもう"
+	cont "つかまえたかい？"
 
 	para "<……><……><……>"
 
-	para "Okay…"
+	para "そうか……"
 
-	para "If you catch even"
-	line "one, I hope that"
-	cont "you'll inform me."
+	para "どちらか1ぴきでも"
+	line "つかまえたらおしえて"
 
-	para "I'm counting on"
-	line "you, <PLAYER>!"
+	para "たのむよ "
+	line "<PLAYER>！"
 	done
 
 CeladonPokecenter1F_MapEvents:

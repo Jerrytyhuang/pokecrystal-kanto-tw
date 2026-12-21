@@ -1,10 +1,10 @@
-	db "TIMETRAVEL@" ; species name
-	dw 200, 110 ; height, weight
+	db "ときわたり@" ; species name
+	dw 6, 50 ; height (dm), weight (hg)
 
-	db   "Revered as a"
-	next "guardian of the"
-	next "forest, CELEBI"
+	db   "もりのかみさまと"
+	next "あがめられるポケモン。"
+	next "うつくしいもりが"
 
-	page "appears wherever"
-	next "beautiful forests"
-	next "exist.@"
+	page "あるところに"
+	next "セレビィはあらわれ"
+	next "だいちをまもる。@"

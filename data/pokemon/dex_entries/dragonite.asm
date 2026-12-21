@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 703, 4630 ; height, weight
+	db "ドラゴン@" ; species name
+	dw 22, 2100 ; height (dm), weight (hg)
 
-	db   "It is said that"
-	next "somewhere in the"
-	next "ocean lies an"
+	db   "ひろいうみのどこかに"
+	next "カイリューたちだけが"
+	next "あつまってくらす"
 
-	page "island where these"
-	next "gather. Only they"
-	next "live there.@"
+	page "ふしぎなしまが"
+	next "あるというでんせつが"
+	next "のこっている。@"

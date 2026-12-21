@@ -39,35 +39,34 @@ CianwoodPharmacyBookshelf:
 	jumpstd DifficultBookshelfScript
 
 PharmacistGiveSecretpotionText:
-	text "Your #MON ap-"
-	line "pear to be fine."
+	text "きみのポケモンは"
+	line "みんなげんきそうじゃ。"
 
-	para "Is something wor- "
-	line "rying you?"
+	para "なんかこまったことでも"
+	line "あるのかね？"
 
-	para "…"
+	para "……"
 
-	para "The LIGHTHOUSE"
-	line "#MON is in"
-	cont "trouble?"
+	para "とうだいのポケモンが"
+	line "びょうきになったのか？"
 
-	para "I got it!"
+	para "わかったぞ！"
 
-	para "This ought to do"
-	line "the trick."
+	para "これならきっと"
+	line "やくにたつじゃろう。"
 	done
 
 ReceivedSecretpotionText:
-	text "<PLAYER> received"
-	line "SECRETPOTION."
+	text "<PLAYER>は"
+	line "ひでんのくすりをもらった！"
 	done
 
 PharmacistDescribeSecretpotionText:
-	text "My SECRETPOTION is"
-	line "a tad too strong."
+	text "わしのひでんのくすりは"
+	line "ききめがつよすぎる。"
 
-	para "I only offer it in"
-	line "an emergency."
+	para "いざというときにしか"
+	line "わたさないのじゃ。"
 	done
 
 CianwoodPharmacy_MapEvents:

@@ -151,655 +151,452 @@ GoldenrodPokeCenter1FLinkReceptionistWalkToStairsFromRightDoorwayTileMovement:
 	step_end
 
 GoldenrodPokecomCenterWelcomeToTradeCornerText: ; unreferenced
-	text "Hello! Welcome to"
-	line "#COM CENTER"
-	cont "TRADE CORNER."
-
-	para "You can trade"
-	line "#MON with other"
-	cont "people far away."
+	text "いらっしゃいませ！"
+	line "トレードコーナーです"
+	para "とおくのひととポケモン"
+	line "をこうかんできますよ。"
 	done
 
 GoldenrodPokecomCenterWeMustHoldYourMonText: ; unreferenced
-	text "To make a trade,"
-	line "we must hold your"
-	cont "#MON."
-
-	para "Would you like to"
-	line "trade?"
+	text "こうかんのためいちど"
+	line "おあずかりしますが"
+	cont "よろしいですか？"
 	done
 
 GoldenrodPokecomCenterWhatMonDoYouWantText: ; unreferenced
-	text "What kind of"
-	line "#MON do you"
-	cont "want in return?"
+	text "どのポケモンを"
+	line "こうかんしますか？"
 	done
 
 GoldenrodPokecomCenterWeWillTradeYourMonForMonText: ; unreferenced
-	text "Fine. We will try"
-	line "to trade your"
-
-	para "@"
-	text_ram wStringBuffer3
-	text " for"
+	text "ではあなたの"
 	line "@"
+	text_ram wStringBuffer3
+	text_start
+	cont "をあいての@"
 	text_ram wStringBuffer4
-	text "."
-
-	para "We'll have to hold"
-	line "your #MON"
-	cont "during the trade."
-
-	para "Please wait while"
-	line "we prepare the"
-	cont "room for it."
+	text "。"
+	para "こうかんのあいだおあずかり"
+	line "します。へやのじゅんびが"
+	cont "できるまでしょうしょうおまち"
 	done
 
 GoldenrodPokecomCenterWeWillTradeYourMonForNewText: ; unreferenced
-	text "Fine. We will try"
-	line "to trade your"
-
-	para "@"
+	text "ではあなたの"
+	line "@"
 	text_ram wStringBuffer3
-	text " for a"
-	line "#MON that you"
-	cont "have never seen."
-
-	para "We'll have to hold"
-	line "your #MON"
-	cont "during the trade."
-
-	para "Please wait while"
-	line "we prepare the"
-	cont "room for it."
+	text_start
+	para "をまだみぬポケモンと"
+	line "こうかんします。"
+	para "こうかんのあいだおあずかり"
+	line "します。へやのじゅんびが"
+	cont "できるまでしょうしょうおまち"
 	done
 
 GoldenrodPokecomCenterYourMonHasBeenReceivedText: ; unreferenced
-	text "Your trade #MON"
-	line "has been received."
-
-	para "It will take time"
-	line "to find a trade"
-
-	para "partner. Please"
-	line "come back later."
+	text "こうかんするポケモンを"
+	line "おあずかりしました。"
+	para "あいてがみつかるまで"
+	line "すこしじかんがかかります"
+	cont "またおこしください。"
 	done
 
 GoldenrodPokecomCenterYouHaveOnlyOneMonText: ; unreferenced
-	text "Oh? You have only"
-	line "one #MON in"
-	cont "your party. "
-
-	para "Please come back"
-	line "once you've in-"
-	cont "creased the size"
-	cont "of your party."
+	text "おや？てもちが"
+	line "1ひきだけですよ。"
+	para "もうすこしつれて"
+	line "またきてくださいね。"
 	done
 
 GoldenrodPokecomCenterWeHopeToSeeYouAgainText: ; unreferenced
-	text "We hope to see you"
-	line "again."
+	text "またどうぞ！"
 	done
 
 GoldenrodPokecomCenterCommunicationErrorText: ; unreferenced
-	text "Communication"
-	line "error…"
+	text "つうしんエラーです……"
 	done
 
 GoldenrodPokecomCenterCantAcceptLastMonText: ; unreferenced
-	text "If we accept that"
-	line "#MON, what will"
-	cont "you battle with?"
+	text "このこをわたすと"
+	line "たたかえるポケモンが"
+	cont "いなくなりますよ？"
 	done
 
 GoldenrodPokecomCenterCantAcceptEggText: ; unreferenced
-	text "Sorry. We can't"
-	line "accept an EGG."
+	text "すみません タマゴは"
+	line "おあずかりできません。"
 	done
 
 GoldenrodPokecomCenterCantAcceptAbnormalMonText: ; unreferenced
-	text "Sorry, but your"
-	line "#MON appears to"
-
-	para "be abnormal. We"
-	line "can't accept it."
+	text "おや？このポケモンは"
+	line "すこしいじょうがあるため"
+	cont "おあずかりできません。"
 	done
 
 GoldenrodPokecomCenterAlreadyHoldingMonText: ; unreferenced
-	text "Oh? Aren't we"
-	line "already holding a"
-	cont "#MON of yours?"
+	text "おや？すでにおあずかり"
+	line "しているポケモンが"
+	cont "いますよ？"
 	done
 
 GoldenrodPokecomCenterCheckingTheRoomsText: ; unreferenced
-	text "We'll check the"
-	line "rooms."
-
-	para "Please wait."
+	text "こうかんへやをかくにんちゅうです"
+	line "しょうしょうおまちください。"
 	done
 
 GoldenrodPokecomCenterTradePartnerHasBeenFoundText: ; unreferenced
-	text "Thank you for your"
-	line "patience."
-
-	para "A trade partner"
-	line "has been found."
+	text "おまたせしました！"
+	line "あいてがみつかりました"
 	done
 
 GoldenrodPokecomCenterItsYourNewPartnerText: ; unreferenced
-	text "It's your new"
-	line "partner."
-
-	para "Please take care"
-	line "of it with love."
-
-	para "We hope to see you"
-	line "again."
+	text "あたらしいなかまです。"
+	para "かわいがってあげてね！"
+	para "またどうぞ！"
 	done
 
 GoldenrodPokecomCenterYourPartyIsFullText: ; unreferenced
-	text "Uh-oh. Your party"
-	line "is already full."
-
-	para "Please come back"
-	line "when you have room"
-	cont "in your party."
+	text "あら てもちが"
+	line "いっぱいですよ。"
+	para "そらけてからまた"
+	line "きてくださいね。"
 	done
 
 GoldenrodPokecomCenterNoTradePartnerFoundText: ; unreferenced
-	text "It's unfortunate,"
-	line "but no one has"
-
-	para "come forward as a"
-	line "trade partner."
-
-	para "Would you like"
-	line "your #MON back?"
+	text "ざんねんながらまだあいてが"
+	line "みつかっていません。"
+	para "ポケモンをひきとり"
+	line "ますか？"
 	done
 
 GoldenrodPokecomCenterReturnedYourMonText: ; unreferenced
-	text "We have returned"
-	line "your #MON."
+	text "おあずかりしたこを"
+	line "おかえしします。"
 	done
 
 GoldenrodPokecomCenterYourMonIsLonelyText: ; unreferenced
-	text "It's unfortunate,"
-	line "but no one has"
-
-	para "come forward as a"
-	line "trade partner."
-
-	para "We've held your"
-	line "#MON for a long"
-
-	para "time. As a result,"
-	line "it is very lonely."
-
-	para "Sorry, but we must"
-	line "return it to you."
+	text "ざんねんながらこうかんあいてが"
+	line "あらわれませんでした。"
+	para "ながくあずかっていて"
+	line "さびしそうでしたよ。"
+	para "いったんおかえし"
+	line "しますね。"
 	done
 
 GoldenrodPokecenter1FWeHopeToSeeYouAgainText_2: ; unreferenced
-	text "We hope to see you"
-	line "again."
+	text "またどうぞ！"
 	done
 
 GoldenrodPokecomCenterContinueToHoldYourMonText: ; unreferenced
-	text "Fine. We will"
-	line "continue to hold"
-	cont "your #MON."
+	text "はい ひきつづき"
+	line "おあずかりします。"
 	done
 
 GoldenrodPokecomCenterRecentlyLeftYourMonText: ; unreferenced
-	text "Oh? You left your"
-	line "#MON with us"
-	cont "only recently."
-
-	para "Please come back"
-	line "later."
+	text "おや？まだあずけて"
+	line "まもないようです。"
+	cont "しばらくしてからどうぞ"
+	cont "。"
 	done
 
 GoldenrodPokecomCenterSaveBeforeTradeCornerText: ; unreferenced
-	text "We'll SAVE before"
-	line "connecting to the"
-	cont "CENTER."
+	text "つうしんセンターせつぞくまえに"
+	line "レポートをかきます。"
+	cont "よろしいですか？"
 	done
 
 GoldenrodPokecomCenterWhichMonToTradeText: ; unreferenced
-	text "Which #MON do"
-	line "you want to trade?"
+	text "どのポケモンを"
+	line "こうかんしますか？"
 	done
 
 GoldenrodPokecomCenterTradeCanceledText: ; unreferenced
-	text "Sorry, but we must"
-	line "cancel the trade."
+	text "ざんねんですがこうかんを"
+	line "ちゅうしします。"
 	done
 
 GoldenrodPokecomCenterEggTicketText: ; unreferenced
-	text "Oh!"
-
-	para "I see you have an"
-	line "EGG TICKET!"
-
-	para "It's a coupon that"
-	line "special people can"
-
-	para "redeem for a"
-	line "special #MON!"
+	text "あっ！"
+	para "タマゴけんをおもち！"
+	para "とくべつなポケモンと"
+	line "こうかんできるとくべつな"
+	cont "チケットですよ！"
 	done
 
 GoldenrodPokecomCenterOddEggBriefingText: ; unreferenced
-	text "Let me give you a"
-	line "quick briefing."
-
-	para "Trades held at the"
-	line "TRADE CORNER are"
-
-	para "between two"
-	line "trainers who don't"
-
-	para "know each other's"
-	line "identity."
-
-	para "As a result, it"
-	line "may take time."
-
-	para "However, an ODD"
-	line "EGG is available"
-	cont "just for you."
-
-	para "It will be sent to"
-	line "you right away."
-
-	para "Please choose one"
-	line "of the rooms in"
-
-	para "the CENTER."
-	line "An ODD EGG will be"
-
-	para "sent from the"
-	line "chosen room."
+	text "すこしせつめいしますね。"
+	para "こうかんはしらないあいてと"
+	line "おこなうので "
+	cont "じかんがかかります。"
+	para "でもいまかいはとくべつに"
+	line "すぐおわたしできる"
+	para "ふしぎなタマゴを"
+	line "ごよういしてあります！"
+	cont "いますぐわたせますよ！"
+	para "おくのへやからえらんで"
+	line "ください。タマゴが"
+	cont "とどきますよ。"
 	done
 
 GoldenrodPokecomCenterPleaseWaitAMomentText: ; unreferenced
-	text "Please wait a"
-	line "moment."
+	text "しょうしょうおまちください。"
 	done
 
 GoldenrodPokecomCenterHereIsYourOddEggText: ; unreferenced
-	text "Thank you for"
-	line "waiting."
-
-	para "We received your"
-	line "ODD EGG."
-
-	para "Here it is!"
-
-	para "Please raise it"
-	line "with loving care."
+	text "おまたせしました！"
+	line "ふしぎなタマゴです！"
+	para "どうぞおうけとりを！"
+	para "あいじょうたっぷりに"
+	line "そだててくださいね。"
 	done
 
 GoldenrodPokecomCenterNoEggTicketServiceText: ; unreferenced
-	text "I'm awfully sorry."
-
-	para "The EGG TICKET"
-	line "exchange service"
-	cont "isn't running now."
+	text "もうしわけありません。"
+	line "ただいまじゅんびちゅうです。"
 	done
 
 GoldenrodPokecomCenterNewsMachineText: ; unreferenced
-	text "It's a #MON"
-	line "NEWS MACHINE."
+	text "ポケモンニュース"
+	line "マシンだ。"
 	done
 
 GoldenrodPokecomCenterWhatToDoText: ; unreferenced
-	text "What would you"
-	line "like to do?"
+	text "どうしますか？"
 	done
 
 GoldenrodPokecomCenterNewsMachineExplanationText: ; unreferenced
-	text "#MON NEWS is"
-	line "news compiled from"
-
-	para "the SAVE files of"
-	line "#MON trainers."
-
-	para "When reading the"
-	line "NEWS, your SAVE"
-
-	para "file may be sent"
-	line "out."
-
-	para "The SAVE file data"
-	line "will contain your"
-
-	para "adventure log and"
-	line "mobile profile."
-
-	para "Your phone number"
-	line "will not be sent."
-
-	para "The contents of"
-	line "the NEWS will vary"
-
-	para "depending on the"
-	line "SAVE files sent by"
-
-	para "you and the other"
-	line "#MON trainers."
-
-	para "You might even be"
-	line "in the NEWS!"
+	text "ポケモンニュースは"
+	line "トレーナーのレポート"
+	cont "からあつめたニュース。"
+	para "よみこむとあなたの"
+	line "データもそうしんされる"
+	cont "ことがあります。"
+	para "ぼうけんのきろくや"
+	line "プロフィールはおくられ"
+	cont "ますがでんわばんごうは"
+	cont "おくられません。"
+	para "みんなのきろくしだいで"
+	line "ニュースがかわるので"
+	cont "あなたものるかも"
+	cont "しれませんよ！"
 	done
 
 GoldenrodPokecomCenterWouldYouLikeTheNewsText: ; unreferenced
-	text "Would you like to"
-	line "get the NEWS?"
+	text "さいしんのニュースを"
+	line "よみこみますか？"
 	done
 
 GoldenrodPokecomCenterReadingTheLatestNewsText: ; unreferenced
-	text "Reading the latest"
-	line "NEWS… Please wait."
+	text "よみこみちゅうです……"
+	line "しょうしょうおまちください。"
 	done
 
 GoldenrodPokecomCenterNoOldNewsText: ; unreferenced
-	text "There is no old"
-	line "NEWS…"
+	text "ふるいニュースはない…"
 	done
 
 GoldenrodPokecomCenterCorruptedNewsDataText: ; unreferenced
-	text "The NEWS data is"
-	line "corrupted."
-
-	para "Please download"
-	line "the NEWS again."
+	text "データがこわれています"
+	line "さいしゅとくしてください。"
 	done
 
 GoldenrodPokecomCenterMakingPreparationsText: ; unreferenced
-	text "We're making"
-	line "preparations."
-
-	para "Please come back"
-	line "later."
+	text "ただいまじゅんびちゅうです。"
+	line "またおこしください。"
 	done
 
 GoldenrodPokecomCenterSaveBeforeNewsMachineText: ; unreferenced
-	text "We will SAVE your"
-	line "progress before"
-
-	para "starting the NEWS"
-	line "MACHINE."
+	text "きどうまえにレポートを"
+	line "かきます。"
+	cont "。"
 	done
 
 GoldenrodPokecomCenterPerson1Text: ; unreferenced
-	text "Whoa, this #MON"
-	line "CENTER is huge."
-
-	para "They just built"
-	line "this place. They"
-
-	para "installed lots of"
-	line "new machines too."
+	text "わあ このセンター"
+	line "すごくおおきいね！"
+	para "あたらしくできてきかいも"
+	line "たくさんあるんだ！"
 	done
 
 GoldenrodPokecomCenterPerson2Text: ; unreferenced
-	text "I thought up a fun"
-	line "new thing for the"
-	cont "TRADE CORNER!"
-
-	para "I make a PIDGEY"
-	line "hold MAIL, then"
-
-	para "put it up for"
-	line "trade for another"
-	cont "one!"
-
-	para "If everyone did"
-	line "that, MAIL could"
-
-	para "be traded with all"
-	line "sorts of people!"
-
-	para "I call it PIDGEY"
-	line "MAIL!"
-
-	para "If it becomes"
-	line "popular, I might"
-
-	para "make lots of new"
-	line "friends!"
+	text "トレードコーナーで"
+	line "めんしろいおもいつき！"
+	para "ポッポにメールをもた"
+	line "せてこうかんにだすの！"
+	cont "！"
+	para "みんながやれば"
+	line "いろんなひととメール"
+	cont "こうかんできるわ！"
+	para "なづけてポッポメール"
+	line "！"
+	para "はやったらともだちが"
+	line "たくさんできそう！"
+	cont "！"
 	done
 
 GoldenrodPokecomCenterPerson3Text: ; unreferenced
-	text "They said you can"
-	line "trade #MON with"
-
-	para "total strangers up"
-	line "here."
-
-	para "But they're still"
-	line "adjusting things."
+	text "しらないひととこうかんが"
+	line "できるって"
+	cont "きいたんだけどな。"
+	para "まだちょうせいちゅうみたい"
+	line "なんだよね。"
 	done
 
 GoldenrodPokecomCenterPerson4Text: ; unreferenced
-	text "Some girl I don't"
-	line "know sent me her"
-
-	para "HOPPIP."
-	line "You should trade"
-
-	para "for a #MON that"
-	line "you want."
+	text "しらないおんなのこから"
+	line "ハネッコをもらったよ"
+	cont "きみもほしいこを"
+	cont "こうかんしてみなよ。"
 	done
 
 GoldenrodPokecomCenterPerson5Text: ; unreferenced
-	text "I received a"
-	line "female HOPPIP, but"
-	cont "its named STANLEY!"
-
-	para "That's my dad's"
-	line "name!"
+	text "メスのハネッコを"
+	line "もらったんだけど "
+	cont "なまえがスタンリーなの"
+	para "パパとおなじなまえだわ！"
+	line "！"
 	done
 
 GoldenrodPokecomCenterPerson6Text: ; unreferenced
-	text "What is the NEWS"
-	line "MACHINE?"
-
-	para "Does it get news"
-	line "from a wider area"
-	cont "than the radio?"
+	text "ニュースマシンってなん"
+	para "ラジオよりもひろい"
+	line "ニュースがとどくの？"
 	done
 
 GoldenrodPokecomCenterPerson7Text: ; unreferenced
-	text "The #COM CENTER"
-	line "will link with all"
-
-	para "#MON CENTERS in"
-	line "a wireless net."
-
-	para "That must mean"
-	line "I'll be able to"
-
-	para "link with all"
-	line "sorts of people."
+	text "むせんネットワークで"
+	line "せかいちゅうのセンターが"
+	cont "つながっているの。"
+	para "つまりいろんなひとと"
+	line "つうしんできるってこと"
+	cont "なのよね。"
 	done
 
 GoldenrodPokecomCenterPerson8Text: ; unreferenced
-	text "The machines here"
-	line "can't be used yet."
-
-	para "Still, it's nice"
-	line "coming to a trendy"
-
-	para "place before other"
-	line "people."
+	text "まだつかえないみたい。"
+	line "。"
+	para "でもさいせんたんのばしょに"
+	line "いちはやくこられて"
+	cont "いいきぶんだわ。"
 	done
 
 GoldenrodPokecomCenterPerson9Text: ; unreferenced
-	text "My friend was in"
-	line "the NEWS a while"
-
-	para "back. I was really"
-	line "surprised!"
+	text "ともだちがこのぜんニュース"
+	line "にのったの！"
+	cont "すごくびっくりした！"
 	done
 
 GoldenrodPokecomCenterPerson10Text: ; unreferenced
-	text "I get anxious if I"
-	line "don't check out"
-	cont "the latest NEWS!"
+	text "さいしんニュースをみない"
+	line "となんだかおちつか"
+	cont "ないんだよね！"
 	done
 
 GoldenrodPokecomCenterPerson11Text: ; unreferenced
-	text "If I get in the"
-	line "NEWS and become"
-
-	para "famous, I bet I'll"
-	line "be adored."
-
-	para "I wonder how I"
-	line "could get in the"
-	cont "NEWS?"
+	text "ニュースにのってゆうめい"
+	line "になったらみんなに"
+	cont "あこがれられるかなあ。"
+	para "どうやったらのれる？"
+	line "？"
 	done
 
 GoldenrodPokecenter1FGameboyKidText:
-	text "The COLOSSEUM"
-	line "upstairs is for"
-	cont "link battles."
-
-	para "Battle records are"
-	line "posted on the"
-
-	para "wall, so I can't"
-	line "afford to lose."
+	text "2かいのコロシアムで"
+	line "つうしんたいせんできるぞ。"
+	para "せんせきがかべにでるから"
+	line "ぜったいまけられないぞ。"
 	done
 
 GoldenrodPokecomCenterPerson12Text: ; unreferenced
-	text "I came over here"
-	line "when I got word"
-
-	para "that GOLDENROD's"
-	line "#MON CENTER has"
-
-	para "new machines that"
-	line "no one's ever seen"
-	cont "before."
-
-	para "But it looks like"
-	line "they're still busy"
-
-	para "with all their"
-	line "preparations…"
+	text "コガネのセンターに"
+	line "すごいしんきかいが"
+	cont "はいったときいて"
+	cont "わざわざきたんだが"
+	para "まだじゅんびちゅうみたいだ"
+	line "なあ……"
 	done
 
 GoldenrodPokecomCenterPerson13Text: ; unreferenced
-	text "Just seeing all"
-	line "these new things"
-
-	para "here makes me feel"
-	line "younger!"
+	text "こんなにあたらしいもの"
+	line "ばかりみてると"
+	cont "わかがえったきぶんじゃ！"
 	done
 
 GoldenrodPokecenter1FLassText:
-	text "A higher level"
-	line "#MON doesn't"
-	cont "always win."
-
-	para "After all, it may"
-	line "have a type dis-"
-	cont "advantage."
-
-	para "I don't think"
-	line "there is a single"
-
-	para "#MON that is"
-	line "the toughest."
+	text "レベルがたかくても"
+	line "かならずかてるわけじゃ"
+	para "ないんだよね。"
+	line "タイプのあいしょうがある"
+	para "から ぜったいむてきの"
+	line "ポケモンはいないのさ"
+	cont "。"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseAcceptGSBallText:
-	text "<PLAYER>, isn't it?"
-
-	para "Congratulations!"
-
-	para "As a special deal,"
-	line "a GS BALL has been"
-	cont "sent just for you!"
-
-	para "Please accept it!"
+	text "<PLAYER>さんですね"
+	para "おめでとうございます"
+	para "とくべつなプレゼント "
+	line "ジーエスボールがとどいてます"
+	cont "！"
+	para "どうぞおうけとりを！"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseDoComeAgainText:
-	text "Please do come"
-	line "again!"
+	text "またおこしください！"
 	done
 
 GoldenrodPokecomCenterSignText: ; unreferenced
-	text "#COM CENTER"
-	line "1F INFORMATION"
-
-	para "Left:"
-	line "ADMINISTRATION"
-
-	para "Center:"
-	line "TRADE CORNER"
-
-	para "Right:"
-	line "#MON NEWS"
+	text "１かい フロアガイド"
+	para "ひだり：うけつけカウンター"
+	para "ちゅう：トレードコーナー"
+	para "みぎ：ポケモンニュース"
 	done
 
 GoldenrodPokecomCenterNewsMachineNotYetText: ; unreferenced
-	text "It's a #MON"
-	line "NEWS MACHINE!"
-
-	para "It's not in"
-	line "operation yet…"
+	text "ニュースマシンだ！"
+	para "まだかどうしていない"
+	line "ようだ……"
 	done
 
 GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
-	text "Oh my, your pack"
-	line "looks so heavy!"
-
-	para "Oh! Do you happen"
-	line "to have something"
-	cont "named EON MAIL?"
-
-	para "My daughter is"
-	line "after one."
-
-	para "You can part with"
-	line "one, can't you?"
+	text "あら バッグが"
+	line "パンパンみたいね！"
+	para "イーブイメールを"
+	line "おもちかしら？"
+	para "むすめがずっとほしがって"
+	line "るの。わけてくれない"
+	cont "？"
 	done
 
 GoldenrodPokecenter1FAskGiveAwayAnEonMailText:
-	text "Give away an EON"
-	line "MAIL?"
+	text "イーブイメールを"
 	done
 
 GoldenrodPokecenter1FPokefanFThisIsForYouText:
-	text "Oh, that's great!"
-	line "Thank you, honey!"
-
-	para "Here, this is for"
-	line "you in return!"
+	text "あら ありがとう！"
+	line "いいこね！"
+	para "これ おれいよ！"
+	line "うけとってちょうだい"
 	done
 
 GoldenrodPokecenter1FPokefanFDaughterWillBeDelightedText:
-	text "My daughter will"
-	line "be delighted!"
+	text "むすめがおおよろこびするわ！"
+	line "ほんとうにありがとう！"
 	done
 
 GoldenrodPokecenter1FPokefanFTooBadText:
-	text "Oh? You don't have"
-	line "one? Too bad."
+	text "あら もってないの？"
+	line "ざんねんだわ。"
 	done
 
 GoldenrodPokecenter1FPokefanFAnotherTimeThenText:
-	text "Oh… Well, another"
-	line "time, then."
+	text "そう……またいまたびね。"
+	line "バイバイ！"
 	done
 
 GoldenrodPokecenter1FPlayerGaveAwayTheEonMailText:
-	text "<PLAYER> gave away"
-	line "the EON MAIL."
+	text "<PLAYER>はイーブイ"
+	line "メールをわたした。"
 	done
 
 GoldenrodPokecenter1F_MapEvents:

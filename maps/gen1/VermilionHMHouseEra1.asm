@@ -11,14 +11,13 @@ VermilionHMHouseG1GentlemanScript:
 	jumptextfaceplayer VermilionHMHouseG1GentlemanScriptText
 
 VermilionHMHouseG1GentlemanScriptText:
-	text "Once a #MON"
-	line "learns an HM move,"
-	cont "it can't forget"
-	cont "that move."
-	para "Think carefully"
-	line "before teaching"
-	cont "an HM move to"
-	cont "your #MON."
+	text "ポケモンが ひでんわざを"
+	line "おぼえると"
+	cont "わすれさせる ことが"
+	cont "できないんじゃ。"
+	para "おぼえさせる まえに"
+	line "よく"
+	cont "かんがえるんだぞ。"
 	done
 VermilionHMHouseEra1_MapEvents:
 	db 0, 0 ; filler

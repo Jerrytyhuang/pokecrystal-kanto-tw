@@ -15,29 +15,25 @@ SafariNorthRestG1GentlemanScript:
 	jumptextfaceplayer SafariNorthRestG1GentlemanScriptText
 
 SafariNorthRestG1ScientistScriptText:
-	text "You can keep any"
-	line "item you find on"
-	cont "the ground here."
-	para "But, you'll run"
-	line "out of time if you"
-	cont "try for all of"
-	cont "them!"
+	text "おちてるどうぐは"
+	line "みんなもって"
+	cont "かえっていいよ。"
+	para "ぜんぶひろおうとすると"
+	line "じかんがあしりないけどね"
 	done
 
 SafariNorthRestG1SafariZoneWorkerScriptText:
-	text "Go to the deepest"
-	line "part of the SAFARI"
-	cont "ZONE. You will win"
-	cont "a prize!"
+	text "サファリゾーンの"
+	line "いちばんおくへいきな。"
+	cont "しょうひんがもらえるぜ！"
 	done
 
 SafariNorthRestG1GentlemanScriptText:
-	text "My EEVEE evolved"
-	line "into FLAREON!"
-	para "But, a friend's"
-	line "EEVEE turned into"
-	cont "a VAPOREON! I"
-	cont "wonder why?"
+	text "ぼくのイーブイは"
+	line "ブースターになったよ"
+	para "でもともだちのイーブイは"
+	line "シャワーズだった！"
+	cont "なんでかな？"
 	done
 SafariZoneNorthRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

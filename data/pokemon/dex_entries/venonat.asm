@@ -1,10 +1,10 @@
-	db "INSECT@" ; species name
-	dw 303, 660 ; height, weight
+	db "こんちゅう@" ; species name
+	dw 10, 300 ; height (dm), weight (hg)
 
-	db   "The small bugs it"
-	next "eats appear only"
-	next "at night, so it"
+	db   "だいすきなちいさなむしが"
+	next "よるにしかあらわれない"
+	next "ので ひるまはきの"
 
-	page "sleeps in a hole"
-	next "in a tree until"
-	next "night falls.@"
+	page "うろでねむっており "
+	next "くらくなってから"
+	next "エサをさがしにでる。@"

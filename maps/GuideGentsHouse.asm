@@ -13,16 +13,13 @@ GuideGentsHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 GuideGentsHouseGuideGentText:
-	text "When I was a wee"
-	line "lad, I was a hot-"
-	cont "shot trainer!"
-
-	para "Here's a word of"
-	line "advice: Catch lots"
-	cont "of #MON!"
-
-	para "Treat them all"
-	line "with kindness!"
+	text "わしがわかいころは"
+	line "なかなかうでのたつ"
+	cont "トレーナーじゃった！"
+	para "ひとことじょげんじゃ:"
+	line "たくさんつかまえること"
+	para "そしてどのこも"
+	line "かわいがることじゃ！"
 	done
 
 GuideGentsHouse_MapEvents:

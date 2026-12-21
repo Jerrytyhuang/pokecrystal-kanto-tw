@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
-	dw 204, 730 ; height, weight
+	db "もぐら@" ; species name
+	dw 7, 333 ; height (dm), weight (hg)
 
-	db   "These DIGLETT"
-	next "triplets dig over"
-	next "60 miles below sea"
+	db   "みつごのディグダは"
+	next "ちか100キロの"
+	next "ふかさまでのびる"
 
-	page "level. No one"
-	next "knows what it's"
-	next "like underground.@"
+	page "あなをほれる。"
+	next "ちていのようすは"
+	next "だれもしらない。@"

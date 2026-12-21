@@ -1,388 +1,335 @@
 NurseMornText:
-	text "Good morning!"
-	line "Welcome to our"
-	cont "#MON CENTER."
+	text "おはよう ございます！"
+	line "ポケモンセンターへ"
+	cont "ようこそ！"
 	done
 
 NurseDayText:
-	text "Hello!"
-	line "Welcome to our"
-	cont "#MON CENTER."
+	text "こんにちは！"
+	line "ポケモンセンターへ"
+	cont "ようこそ！"
 	done
 
 NurseNiteText:
-	text "Good evening!"
-	line "You're out late."
-
-	para "Welcome to our"
-	line "#MON CENTER."
+	text "こんばんは！"
+	line "こんなにおそくに。"
+	para "ポケモンセンターへ"
+	line "ようこそ！"
 	done
 
 PokeComNurseMornText:
-	text "Good morning!"
-
-	para "This is the #-"
-	line "MON COMMUNICATION"
-
-	para "CENTER--or the"
-	line "#COM CENTER."
+	text "おはよう ございます！"
+	para "ここは ポケモン"
+	line "コミュニケーション"
+	para "センター "
+	line "りゃくして ポケコムです！"
 	done
 
 PokeComNurseDayText:
-	text "Hello!"
-
-	para "This is the #-"
-	line "MON COMMUNICATION"
-
-	para "CENTER--or the"
-	line "#COM CENTER."
+	text "こんにちは！"
+	para "ここは ポケモン"
+	line "コミュニケーション"
+	para "センター "
+	line "りゃくして ポケコムです！"
 	done
 
 PokeComNurseNiteText:
-	text "Good to see you"
-	line "working so late."
-
-	para "This is the #-"
-	line "MON COMMUNICATION"
-
-	para "CENTER--or the"
-	line "#COM CENTER."
+	text "こんなにおそくに"
+	line "おつかれさまです。"
+	para "ここは ポケモン"
+	line "コミュニケーション"
+	para "センター "
+	line "りゃくして ポケコムです！"
 	done
 
 NurseAskHealText:
-	text "We can heal your"
-	line "#MON to perfect"
-	cont "health."
-
-	para "Shall we heal your"
-	line "#MON?"
+	text "ここでは ポケモンの"
+	line "からだちからを かいふくします。"
+	para "あなたの ポケモンを"
+	line "やすませますか？"
 	done
 
 NurseTakePokemonText:
-	text "OK, may I see your"
-	line "#MON?"
+	text "それでは"
+	line "おあずかり しますね。"
 	done
 
 NurseReturnPokemonText:
-	text "Thank you for"
-	line "waiting."
-
-	para "Your #MON are"
-	line "fully healed."
+	text "おまたせ しました！"
+	para "おあずかり した"
+	line "ポケモンは げんきです。"
 	done
 
 NurseGoodbyeText:
-	text "We hope to see you"
-	line "again."
+	text "また おこしください！"
 	done
 
-; not used
-	text "We hope to see you"
-	line "again."
+	; not used
+	text "また おこしください！"
 	done
 
 NursePokerusText:
-	text "Your #MON"
-	line "appear to be"
-
-	para "infected by tiny"
-	line "life forms."
-
-	para "Your #MON are"
-	line "healthy and seem"
-	cont "to be fine."
-
-	para "But we can't tell"
-	line "you anything more"
-
-	para "at a #MON"
-	line "CENTER."
+	text "あなたの ポケモンに"
+	line "ちいさな いきものが"
+	para "くっついて います。"
+	para "ポケモンは げんきなので"
+	line "だいじょうぶ ですが "
+	para "ここでは くわしいことが"
+	line "わかりません…"
+	cont "ごめんなさい。"
 	done
 
 PokeComNursePokerusText:
-	text "Your #MON"
-	line "appear to be"
-
-	para "infected by tiny"
-	line "life forms."
-
-	para "Your #MON are"
-	line "healthy and seem"
-	cont "to be fine."
-
-	para "But we can't tell"
-	line "you anything more."
+	text "あなたの ポケモンに"
+	line "ちいさな いきものが"
+	para "くっついて います。"
+	para "ポケモンは げんきなので"
+	line "だいじょうぶ ですが "
+	para "くわしいことは"
+	line "わかりません。"
 	done
 
 DifficultBookshelfText:
-	text "It's full of"
-	line "difficult books."
+	text "むずかしそうな ほんが"
+	line "ぎっしり ならんでる。"
 	done
 
 PictureBookshelfText:
-	text "A whole collection"
-	line "of #MON picture"
-	cont "books!"
+	text "ポケモンの えほんが"
+	line "いっぱい ある！"
 	done
 
 MagazineBookshelfText:
-	text "#MON magazines…"
-	line "#MON PAL,"
-
-	para "#MON HANDBOOK,"
-	line "#MON GRAPH…"
+	text "ポケモン ざっし…"
+	line "ポケモン・ファン "
+	para "ポケモン ハンドブック"
+	line "ポケモン グラフ…"
 	done
 
 TeamRocketOathText:
-	text "TEAM ROCKET OATH"
-
-	para "Steal #MON for"
-	line "profit!"
-
-	para "Exploit #MON"
-	line "for profit!"
-
-	para "All #MON exist"
-	line "for the glory of"
-	cont "TEAM ROCKET!"
+	text "ロケットだん の おきて"
+	para "ポケモンを うばって"
+	line "かねもうけ！"
+	para "ポケモンを つかって"
+	line "かねもうけ！"
+	para "すべての ポケモンは"
+	line "ロケットだん の"
+	cont "ために ある！"
 	done
 
 IncenseBurnerText:
-	text "What is this?"
-
-	para "Oh, it's an"
-	line "incense burner!"
+	text "なんだろう？"
+	para "おこう だ！"
 	done
 
 MerchandiseShelfText:
-	text "Lots of #MON"
-	line "merchandise!"
+	text "ポケモン グッズが"
+	line "いっぱい！"
 	done
 
 LookTownMapText:
-	text "It's the TOWN MAP."
+	text "タウンマップ だ。"
 	done
 
 WindowText:
-	text "My reflection!"
-	line "Lookin' good!"
+	text "じぶんが うつってる！"
+	line "なかなか いいかんじ！"
 	done
 
 TVText:
-	text "It's a TV."
+	text "テレビだ。"
 	done
 
 HomepageText:
-	text "#MON JOURNAL"
-	line "HOME PAGE…"
-
-	para "It hasn't been"
-	line "updated…"
+	text "ポケモントップ…"
+	line "ずっと こうしんされて"
+	para "いない みたいだ…"
+	line "…"
 	done
 
-; not used
-	text "#MON RADIO!"
-
-	para "Call in with your"
-	line "requests now!"
+	; not used
+	text "ポケモン ラジオ！"
+	para "いますぐ でんわして"
+	line "リクエスト しよう！"
 	done
 
 TrashCanText:
-	text "There's nothing in"
-	line "here…"
+	text "なかは からっぽ…"
+	line "なかった…"
 	done
 
-; not used
-	text "A #MON may be"
-	line "able to move this."
+	; not used
+	text "ポケモンなら"
+	line "おせる かも。"
 	done
 
-; not used
-	text "Maybe a #MON"
-	line "can break this."
+	; not used
+	text "ポケモンなら"
+	line "くだく かも。"
 	done
 
 PokecenterSignText:
-	text "Heal Your #MON!"
-	line "#MON CENTER"
+	text "ポケモンの からだちからかいふく！"
+	line "ポケモンセンター"
 	done
 
 MartSignText:
-	text "For All Your"
-	line "#MON Needs"
-
-	para "#MON MART"
+	text "ポケモンの どうぐなら"
+	line "なんでも そろう！"
+	para "フレンドリィショップ"
 	done
 
 ContestResults_ReadyToJudgeText:
-	text "We will now judge"
-	line "the #MON you've"
-	cont "caught."
-
+	text "それでは みんなの"
+	line "つかまえた ポケモンを"
+	cont "しんさ します。"
 	para "<……>"
 	line "<……>"
-
-	para "We have chosen the"
-	line "winners!"
-
-	para "Are you ready for"
-	line "this?"
+	para "じゅしょうしゃが"
+	line "きまりました！"
+	para "じゅんびは いいか？"
 	done
 
 ContestResults_PlayerWonAPrizeText:
-	text "<PLAYER>, the No.@"
+	text "だい@"
 	text_ram wStringBuffer3
-	text_start
-	line "finisher, wins"
-	cont "@"
+	text "くらいの"
+	line "<PLAYER> "
+	cont "しょうひん @"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 	done
 
 ReceivedItemText:
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 	done
 
 ContestResults_JoinUsNextTimeText:
-	text "Please join us for"
-	line "the next Contest!"
+	text "つぎの たいかいにも"
+	line "さんか してくれよ！"
 	done
 
 ContestResults_ConsolationPrizeText:
-	text "Everyone else gets"
-	line "a BERRY as a con-"
-	cont "solation prize!"
+	text "そのほかの みんなには"
+	line "きのみを さんかしょうに"
+	cont "プレゼント！"
 	done
 
 ContestResults_DidNotWinText:
-	text "We hope you do"
-	line "better next time."
+	text "つぎは がんばれよ！"
+	line "がんばって！"
 	done
 
 ContestResults_ReturnPartyText:
-	text "We'll return the"
-	line "#MON we kept"
-
-	para "for you."
-	line "Here you go!"
+	text "あずかった ポケモンを"
+	line "かえすよ。"
+	para "うけとって くれ！"
 	done
 
 ContestResults_PartyFullText:
-	text "Your party's full,"
-	line "so the #MON was"
-
-	para "sent to your BOX"
-	line "in BILL's PC."
+	text "てもちがいっぱいなので"
+	line "ポケモンは"
+	para "マサキの パソコンに"
+	line "てんそう したよ。"
 	done
 
 GymStatue_CityGymText:
 	text_ram wStringBuffer3
 	text_start
-	line "#MON GYM"
+	line "ポケモン ジム"
 	done
 
 GymStatue_WinningTrainersText:
-	text "LEADER: @"
+	text "リーダー：@"
 	text_ram wStringBuffer4
 	text_start
-	para "WINNING TRAINERS:"
+	para "かちぬいたトレーナー："
 	line "<PLAYER>"
 	done
 
 CoinVendor_WelcomeText:
-	text "Welcome to the"
-	line "GAME CORNER."
+	text "ゲームコーナーへ"
+	line "ようこそ！"
 	done
 
 CoinVendor_NoCoinCaseText:
-	text "Do you need game"
-	line "coins?"
-
-	para "Oh, you don't have"
-	line "a COIN CASE for"
-	cont "your coins."
+	text "コインを かいますか？"
+	para "おや コインケースを"
+	line "もって いませんね。"
 	done
 
 CoinVendor_IntroText:
-	text "Do you need some"
-	line "game coins?"
-
-	para "It costs ¥1000 for"
-	line "50 coins. Do you"
-	cont "want some?"
+	text "コインを かいますか？"
+	para "1000えんで"
+	line "50まい です。"
+	cont "かいますか？"
 	done
 
 CoinVendor_Buy50CoinsText:
-	text "Thank you!"
-	line "Here are 50 coins."
+	text "ありがとう！"
+	line "50まい どうぞ！"
 	done
 
 CoinVendor_Buy500CoinsText:
-	text "Thank you! Here"
-	line "are 500 coins."
+	text "ありがとう！"
+	line "500まい どうぞ！"
 	done
 
 CoinVendor_NotEnoughMoneyText:
-	text "You don't have"
-	line "enough money."
+	text "おかねが たりません。"
 	done
 
 CoinVendor_CoinCaseFullText:
-	text "Whoops! Your COIN"
-	line "CASE is full."
+	text "おや！ コインケースが"
+	line "いっぱい ですよ。"
 	done
 
 CoinVendor_CancelText:
-	text "No coins for you?"
-	line "Come again!"
+	text "かわないのですか？"
+	line "また おこしください！"
 	done
 
 BugContestPrizeNoRoomText:
-	text "Oh? Your PACK is"
-	line "full."
-
-	para "We'll keep this"
-	line "for you today, so"
-
-	para "come back when you"
-	line "make room for it."
+	text "おや？ リュックが"
+	line "いっぱい だね。"
+	para "きょうは あずかって"
+	line "おくから あとで"
+	cont "とりに きてね。"
 	done
 
 HappinessText3:
-	text "Wow! You and your"
-	line "#MON are really"
-	cont "close!"
+	text "わあ！ ポケモンと"
+	line "とっても なかよし"
+	cont "なんだね！"
 	done
 
 HappinessText2:
-	text "#MON get more"
-	line "friendly if you"
-
-	para "spend time with"
-	line "them."
+	text "いっしょに いれば"
+	line "もっと なかよく"
+	cont "なれるよ。"
 	done
 
 HappinessText1:
-	text "You haven't tamed"
-	line "your #MON."
-
-	para "If you aren't"
-	line "nice, it'll pout."
+	text "まだ なついて"
+	line "いないみたい。"
+	para "やさしく しないと"
+	line "すねちゃうよ。"
 	done
 
 RegisteredNumber1Text:
-	text "<PLAYER> registered"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "'s number."
+	text "を とうろくした。"
 	done
 
 RegisteredNumber2Text:
-	text "<PLAYER> registered"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "'s number."
+	text "を とうろくした。"
 	done
+

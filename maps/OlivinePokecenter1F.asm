@@ -22,27 +22,22 @@ OlivinePokecenter1FTeacherScript:
 	jumptextfaceplayer OlivinePokecenter1FTeacherText
 
 OlivinePokecenter1FFisherText:
-	text "The SAILOR in the"
-	line "OLIVINE CAFE next"
+	text "となりのアサギカフェ"
+	line "のふなのりはいいやつ"
 
-	para "door is really"
-	line "generous."
+	para "ぼくのポケモンに"
+	line "かいりきをおしえたぞ"
 
-	para "He taught my"
-	line "#MON STRENGTH."
-
-	para "Now it can move"
-	line "big boulders."
+	para "いまはおおきないわも"
+	line "おせるんだ！"
 	done
 
 OlivinePokecenter1FTeacherText:
-	text "There's a person"
-	line "in CIANWOOD CITY"
-	cont "across the sea."
+	text "うみのむこうの"
+	line "タンバシティに"
 
-	para "I heard him brag-"
-	line "ging about his"
-	cont "rare #MON."
+	para "めずらしいポケモンを"
+	line "じまんするやつがいる"
 	done
 
 OlivinePokecenter1F_MapEvents:

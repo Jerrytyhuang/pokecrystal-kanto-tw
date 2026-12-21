@@ -31,38 +31,33 @@ HiddenPowerHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 HiddenPowerGuyText1:
-	text "…You have strayed"
-	line "far…"
+	text "…よく こんな"
+	line "とおくまで きたな…"
 
-	para "Here I have medi-"
-	line "tated. Inside me,"
+	para "ここで めいそうし"
+	line "あらたな ちからが"
+	cont "めざめた のじゃ。"
 
-	para "a new power has"
-	line "been awakened."
-
-	para "Let me share my"
-	line "power with your"
-
-	para "#MON."
-	line "Take this, child."
+	para "きみの ポケモンにも"
+	line "わけて やろう。"
+	cont "うけとれ わかものよ。"
 	done
 
 HiddenPowerGuyText2:
-	text "Do you see it? It"
-	line "is HIDDEN POWER!"
+	text "みたか？ それが"
+	line "めざめるパワー じゃ！"
 
-	para "It draws out the"
-	line "power of #MON"
-	cont "for attacking."
+	para "ポケモンの ひめた"
+	line "ちからを ひきだして"
+	cont "こうげき するぞ。"
 
-	para "Remember this: its"
-	line "type and power de-"
-	cont "pend on the #-"
-	cont "MON using it."
+	para "タイプや いりょくは"
+	line "ポケモンごとに"
+	cont "かわるのじゃ。"
 	done
 
 HiddenPowerGuyText3:
-	text "I am meditating…"
+	text "めいそう ちゅうじゃ…"
 	done
 
 LakeOfRageHiddenPowerHouse_MapEvents:

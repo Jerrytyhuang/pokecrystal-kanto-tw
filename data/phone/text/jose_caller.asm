@@ -1,130 +1,105 @@
 JoseMonsStickHasADeliciousAromaText:
-	text "Hey listen, my"
+	text "なあきいてくれよ。"
 	line "@"
 	text_ram wStringBuffer4
-	text "'s stick"
+	text "のもつクキ"
 
-	para "has this really"
-	line "delicious aroma."
+	para "すごくいいにおいが"
+	line "するんだぜ。"
 
-	para "That aroma gets my"
-	line "appetite going!"
+	para "かいでるだけで"
+	line "はらがへってくるよ！"
 	done
 
 JoseDefeatedMonText:
-	text "A while ago, my"
-	line "FARFETCH'D KO'd"
-	cont "this @"
+	text "さっきカモネギが"
+	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "You should have"
-	line "seen FARFETCH'D"
-
-	para "wield that stick."
-	line "Amazing stuff!"
+	para "クキをふりまわす"
+	line "すがたをみせて"
+	cont "やりたかったぜ！"
 	done
 
 JoseLostAMonText:
-	text "I ran into a wild"
+	text "やせいのをみつけた。"
 	line "@"
 	text_ram wStringBuffer4
-	text "…"
+	text "……"
 
-	para "I was trying to"
-	line "catch it, but it"
-
-	para "took off faster"
-	line "than I thought it"
-
-	para "would. It was a"
-	line "bit disappointing."
+	para "つかまえるはずが"
+	line "おもったよりはやくにげ"
+	cont "られちゃったよ。"
+	cont "。"
 	done
 
 JoseBattleRematchText:
-	text "Want to battle"
-	line "again?"
+	text "またしょうぶしないか？"
 
-	para "For some reason,"
-	line "my FARFETCH'D is"
-
-	para "all worked up and"
-	line "raring to go."
+	para "なんだかカモネギが"
+	line "やるきまんまんで"
+	cont "うずうずしてる。"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'm at."
+	text "。"
 
-	para "Keep an eye out"
-	line "for me, OK?"
+	para "にいるからきてくれ"
 	done
 
 JoseHangUpText:
-	text "Be seeing you!"
+	text "じゃあまたな！"
 	done
 
 JoseFoundItemText:
-	text "My FARFETCH'D had"
-	line "something pretty"
-	cont "in its beak."
+	text "カモネギがきれいな"
+	line "ものをくわえて"
+	cont "きたんだよ。"
 
-	para "Like I promised,"
-	line "you can have it."
-
-	para "Catch up to me on"
-	line "@"
-	text_ram wStringBuffer5
-	text ","
-
-	para "and I'll let you"
-	line "have it."
-	done
-
-JoseHaventGottenItemYetText:
-	text "I haven't gotten"
-	line "what I promised"
-	cont "you yet."
-
-	para "I'll call you as"
-	line "soon as I get it,"
-
-	para "so could you wait"
-	line "a little longer?"
-	done
-
-JoseReminderText:
-	text "<PLAY_G>, could you"
-	line "hurry over?"
-
-	para "FARFETCH'D is"
-	line "agitated."
-
-	para "If you don't come"
-	line "soon, it might"
-
-	para "smack me with its"
-	line "stick!"
+	para "やくそくどおり"
+	line "きみにやるぜ。"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "まで"
+	line "とりにきてくれよ。"
+	done
 
-	para "Please come as"
-	line "soon as you can!"
+JoseHaventGottenItemYetText:
+	text "やくそくしたやつ"
+	line "まだないんだ。"
+
+	para "てにいれたらすぐ"
+	line "でんわするから"
+	cont "ちょっとまってな。"
+	done
+
+JoseReminderText:
+	text "<PLAY_G> はやく"
+	line "きてくれないか？"
+
+	para "カモネギがまちくた"
+	line "びれてるんだ。"
+
+	para "はやくこないとおれ"
+	line "クキでたたかれる！"
+
+	para "@"
+	text_ram wStringBuffer5
+	text "！"
+
+	para "たのむ はやく！"
 	done
 
 JoseComePickUpText:
-	text "What's wrong?"
+	text "どうしたんだよ？"
 
-	para "Don't you want"
-	line "this gift?"
+	para "このプレゼント"
+	line "いらないのか？"
 
-	para "Catch up to me on"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text ","
-
-	para "and I'll let you"
-	line "have it."
+	text "まで"
+	line "とりにきてくれよ。"
 	done

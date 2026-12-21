@@ -40,60 +40,43 @@ GoldenrodDeptStore2FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore2FUnusedText1: ; unreferenced
-	text "We intend to sell"
-	line "items for #MON"
-	cont "to hold."
-
-	para "This is a free"
-	line "gift. Have a #-"
-	cont "MON hold it."
+	text "ポケモンにもたせる"
+	line "どうぐをうるんだ。"
+	para "おまけだから"
+	line "もたせてみてね。"
 	done
 
 GoldenrodDeptStore2FUnusedText2: ; unreferenced
-	text "By giving #MON"
-	line "items to hold, I"
-
-	para "bet trainers will"
-	line "develop new battle"
-	cont "techniques."
+	text "どうぐをもたせると"
+	line "あたらしいせんじゅつ"
+	cont "がうまれそうだね。"
+	cont "ポケギアのでんわ"
 	done
 
 GoldenrodDeptStore2FYoungsterText:
-	text "#GEAR can store"
-	line "up to ten phone"
-	cont "numbers."
-
-	para "It's hard to de-"
-	line "cide which numbers"
-	cont "to keep."
+	text "ちょうは１０けん"
+	line "しかはいらないんだ。"
+	para "だれのばんごうを"
+	line "のこすかまようなあ。"
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:
-	text "I got my ABRA at"
-	line "the GAME CORNER."
-
-	para "Now it's my best"
-	line "partner."
+	text "ゲームコーナーで"
+	line "ケーシィをもらって"
+	cont "いいあいぼうなんだ！"
 	done
 
 GoldenrodDeptStore2FGentlemanText:
-	text "This DEPT.STORE"
-	line "makes me realize"
-
-	para "that GOLDENROD is"
-	line "a big city."
-
-	para "The selection here"
-	line "is unmatched any-"
-	cont "where else."
+	text "このデパートをみると"
+	line "コガネはおおまちだと"
+	cont "おもうよ。"
+	para "ほかのまちとは"
+	line "しなぞろえがちがう。"
 	done
 
 GoldenrodDeptStore2FDirectoryText:
-	text "Your Travel"
-	line "Companion"
-
-	para "2F TRAINER'S"
-	line "   MARKET"
+	text "たびのとも"
+	para "２エフ トレーナーズ"
 	done
 
 GoldenrodDeptStore2F_MapEvents:

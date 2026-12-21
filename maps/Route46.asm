@@ -175,83 +175,73 @@ Route46FruitTree2:
 	fruittree FRUITTREE_ROUTE_46_2
 
 HikerBaileySeenText:
-	text "Awright! I'll show"
-	line "you the power of"
-	cont "mountain #MON!"
+	text "よし！"
+	line "やまのポケモンの"
+	cont "ちからをみせてやる！"
 	done
 
 HikerBaileyBeatenText:
-	text "Mercy! You showed"
-	line "me your power!"
+	text "まいった！"
+	line "きみのちからを"
+	cont "みとめるぜ！"
 	done
 
 HikerBaileyAfterBattleText:
-	text "It's over. I don't"
-	line "mind. We HIKERS"
-	cont "are like that."
+	text "おしまいだ。"
+	line "きにしないぜ。"
+	cont "やまおとことは"
+	cont "そういうものさ。"
 	done
 
 CamperTedSeenText:
-	text "I'm raising #-"
-	line "MON too!"
-
-	para "Will you battle"
-	line "with me?"
+	text "あたしもポケモンを"
+	line "そだてているの！"
+	para "しょうぶしてくれる？"
 	done
 
 CamperTedBeatenText:
-	text "Wha…?"
+	text "なっ……？"
 	done
 
 CamperTedAfterBattleText:
-	text "I did my best but"
-	line "came up short."
-
-	para "No excuses--I"
-	line "admit I lost."
+	text "がんばったけど"
+	line "あとすこしだった。"
+	para "いいわけはしないわ。"
+	line "あたしのまけよ。"
 	done
 
 PicnickerErin1SeenText:
-	text "I raise #MON"
-	line "too!"
-
-	para "Will you battle"
-	line "with me?"
+	text "あたしもポケモンを"
+	line "そだてているの！"
+	para "しょうぶしてくれる？"
 	done
 
 PicnickerErin1BeatenText:
-	text "Oh, rats!"
+	text "あーっ くやしい！"
 	done
 
 PicnickerErinAfterBattleText:
-	text "I've been to many"
-	line "GYMS, but the GYM"
-
-	para "in GOLDENROD is my"
-	line "favorite."
-
-	para "It's filled with"
-	line "pretty flowers!"
+	text "いろんなジムを"
+	line "まわったけど"
+	cont "コガネジムがいちばん。"
+	para "きれいなはなが"
+	line "いっぱいなの！"
 	done
 
 PicnickerErin2BeatenText:
-	text "Aww… I keep losing"
-	line "all the time!"
-
-	para "I'll just have to"
-	line "try harder!"
-
-	para "Anyway, thanks for"
-	line "battling me again"
-
-	para "and again. Here's"
-	line "that present from"
-	cont "the other time."
+	text "うう……"
+	line "いつもまけちゃう！"
+	para "もっとがんばるわ！"
+	para "とにかくなんども"
+	line "しょうぶしてくれて"
+	cont "ありがとう。"
+	cont "これ やくそくの"
+	cont "プレゼントよ。"
 	done
 
 Route46SignText:
-	text "ROUTE 46"
-	line "MOUNTAIN RD. AHEAD"
+	text "46ばんどうろ"
+	para "このさき やまみち"
 	done
 
 Route46_MapEvents:

@@ -118,7 +118,7 @@ NamingScreenJumptable:
 
 .NicknameStrings:
 	db "'S@"
-	db "NICKNAME?@"
+	db "ニックネームは？@"
 
 .Player:
 	farcall GetPlayerIcon
@@ -130,7 +130,7 @@ NamingScreenJumptable:
 	ret
 
 .PlayerNameString:
-	db "YOUR NAME?@"
+	db "おなまえは？@"
 
 .Rival:
 	ld de, RivalSpriteGFX
@@ -143,7 +143,7 @@ NamingScreenJumptable:
 	ret
 
 .RivalNameString:
-	db "RIVAL'S NAME?@"
+	db "ライバルの　なまえは？@"
 
 .Mom:
 	ld de, MomSpriteGFX
@@ -156,7 +156,7 @@ NamingScreenJumptable:
 	ret
 
 .MomNameString:
-	db "MOTHER'S NAME?@"
+	db "おかあさんの　なまえは？@"
 
 .Box:
 	ld de, PokeBallSpriteGFX
@@ -180,7 +180,7 @@ NamingScreenJumptable:
 	ret
 
 .BoxNameString:
-	db "BOX NAME?@"
+	db "ボックスの　なまえは？@"
 
 .Friend:
 	hlcoord 3, 2
@@ -345,13 +345,13 @@ NamingScreenJoypadLoop:
 .UpdateStringEntry:
 	xor a
 	ldh [hBGMapMode], a
-	hlcoord 1, 5
+	hlcoord 1, 4
 	call NamingScreen_IsTargetBox
 	jr nz, .got_coords
-	hlcoord 1, 3
+	hlcoord 1, 2
 
 .got_coords
-	lb bc, 1, 18
+	lb bc, 2, 18
 	call ClearBox
 	ld hl, wNamingScreenDestinationPointer
 	ld e, [hl]
@@ -452,17 +452,25 @@ NamingScreenJoypadLoop:
 .select
 	ld hl, wNamingScreenLetterCase
 	ld a, [hl]
-	xor 1
+	inc a
+	and 3
 	ld [hl], a
-	jr z, .upper
-	ld de, NameInputLower
+	ld e, a
+	ld d, 0
+	ld hl, .InputPageTable
+	add hl, de
+	add hl, de
+	ld e, [hl]
+	inc hl
+	ld d, [hl]
 	call NamingScreen_ApplyTextInputMode
 	ret
 
-.upper
-	ld de, NameInputUpper
-	call NamingScreen_ApplyTextInputMode
-	ret
+.InputPageTable:
+	dw NameInputPage0
+	dw NameInputPage1
+	dw NameInputPage2
+	dw NameInputPage3
 
 .GetCursorPosition:
 	ld hl, wNamingScreenCursorObjectPointer
@@ -664,7 +672,19 @@ NamingScreen_AnimateCursor:
 	ret
 
 NamingScreen_TryAddCharacter:
-	ld a, [wNamingScreenLastCharacter] ; lost
+	ld a, [wNamingScreenLastCharacter]
+	cp 'ﾞ'
+	jr z, .apply_dakuten
+	cp 'ﾟ'
+	jr z, .apply_handakuten
+	jr MailComposition_TryAddCharacter
+.apply_dakuten
+	ld hl, Dakutens
+	jp AddDakutenToCharacter
+.apply_handakuten
+	ld hl, Handakutens
+	jp AddDakutenToCharacter
+
 MailComposition_TryAddCharacter:
 	ld a, [wNamingScreenMaxNameLength]
 	ld c, a

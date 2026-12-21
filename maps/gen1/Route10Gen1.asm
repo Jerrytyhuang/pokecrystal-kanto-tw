@@ -48,110 +48,109 @@ Route10G1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 TrainerRoute10G1PokemaniacASeenText:
-	text "Wow, are you a"
-	line "#MANIAC too?"
-	cont "Want to see my"
-	cont "collection?"
+	text "わあ きみも"
+	line "ポケモンマニア かい？"
+	cont "ずかんをみるかい？"
 	done
 
 TrainerRoute10G1PokemaniacABeatenText:
-	text "Humph. I'm not"
-	line "angry!"
+	text "ふん。"
+	line "おこってなんかいないさ！"
 	done
 
 TrainerRoute10G1PokemaniacAAfterText:
-	text "I have more rare"
-	line "#MON at home!"
+	text "うちには もっと"
+	line "めずらしいポケモンが！"
 	done
 
 TrainerRoute10G1HikerASeenText:
-	text "Ha-hahah-ah-ha!"
+	text "ハッハッハアーハ！"
 	done
 
 TrainerRoute10G1HikerABeatenText:
-	text "Ha-haha! Not"
-	line "laughing! Ha-hay"
-	cont "fever!"
-	cont "Haha-ha-choo!"
+	text "ハッハッハ！"
+	line "わらってるんじゃない！"
+	cont "かふんしょう なんだ！"
+	cont "ハッ ハクション！"
 	done
 
 TrainerRoute10G1HikerAAfterText:
-	text "Haha-ha-choo!"
-	line "Ha-choo! Snort!"
-	cont "Snivel!"
+	text "ハッ ハクション！"
+	line "ハクション！"
+	cont "ずずっ！"
 	done
 
 TrainerRoute10G1PokemaniacBSeenText:
-	text "Hi kid, want to"
-	line "see my #MON?"
+	text "やあ ぼうや"
+	line "ぼくのポケモンみるかい？"
 	done
 
 TrainerRoute10G1PokemaniacBBeatenText:
-	text "Oh no! My #MON!"
+	text "うそだ！"
+	line "ぼくの ポケモンが！"
 	done
 
 TrainerRoute10G1PokemaniacBAfterText:
-	text "I dislike you for"
-	line "beating me!"
+	text "ぼくに かったから"
+	line "きみなんか きらいだ！"
 	done
 
 TrainerRoute10G1PicnickerASeenText:
-	text "I've been to a"
-	line "#MON GYM a few"
-	cont "times. But, I lost"
-	cont "each time."
+	text "ジムに なんども"
+	line "ちょうせん したけど"
+	cont "いつもまけちゃうんだ。"
 	done
 
 TrainerRoute10G1PicnickerABeatenText:
-	text "Ohh! Blew it"
-	line "again!"
+	text "あちゃあ！"
+	line "また しくじった！"
 	done
 
 TrainerRoute10G1PicnickerAAfterText:
-	text "I noticed some"
-	line "#MANIACs"
-	cont "prowling around."
+	text "ポケモンマニア たちが"
+	line "このへんをうろついてる"
 	done
 
 TrainerRoute10G1HikerBSeenText:
-	text "Ah! This mountain"
-	line "air is delicious!"
+	text "ああ！やまの くうきは"
+	line "うまいなあ！"
 	done
 
 TrainerRoute10G1HikerBBeatenText:
-	text "That cleared my"
-	line "head!"
+	text "あたまが"
+	line "スッキリ したよ！"
 	done
 
 TrainerRoute10G1HikerBAfterText:
-	text "I feel bloated on"
-	line "mountain air!"
+	text "やまの くうきを"
+	line "すいすぎた みたいで"
+	cont "おなかが いっぱいだ！"
 	done
 
 TrainerRoute10G1PicnickerBSeenText:
-	text "I'm feeling a bit"
-	line "faint from this"
-	cont "tough hike."
+	text "とざんは きついぜ"
+	line "ちょっとめまいがする。"
 	done
 
 TrainerRoute10G1PicnickerBBeatenText:
-	text "I'm not up to it!"
+	text "もう"
+	line "むりだあ！"
 	done
 
 TrainerRoute10G1PicnickerBAfterText:
-	text "The #MON here"
-	line "are so chunky!"
-	cont "There should be a"
-	cont "pink one with a"
-	cont "floral pattern!"
+	text "ここの ポケモンは"
+	line "みんな まるっこいな！"
+	cont "ピンクで はながらの"
+	cont " "
+	cont "ポケモンもいるはずだ！"
 	done
 
 Route10G1RockTunnelSignText:
-	text "ROCK TUNNEL"
+	text "イワヤマトンネル"
 	done
 
 Route10G1PowerPlantSignText:
-	text "POWER PLANT"
+	text "むじんはつでんしょ"
 	done
 Route10Gen1_MapEvents:
 	db 0, 0 ; filler

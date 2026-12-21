@@ -181,164 +181,149 @@ Route39HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
 Route39MiltankText:
-	text "MILTANK: Mooo!"
+	text "ミルタンク「モーモー」"
 	done
 
 SailorEugeneSeenText:
-	text "I just got back to"
-	line "OLIVINE."
+	text "アサギにもどったばかり"
 
-	para "So how about a"
-	line "#MON battle?"
+	para "ポケモンしょうぶは"
+	line "いかがかな？"
 	done
 
 SailorEugeneBeatenText:
-	text "Awaaargh!"
+	text "うわあああっ！"
 	done
 
 SailorEugeneAfterBattleText:
-	text "My #MON were"
-	line "caught and raised"
-	cont "overseas."
+	text "おれのポケモンはうみがいで"
+	line "つかまえてそだてたんだ。"
+	cont "。"
 
-	para "They're my compan-"
-	line "ions on those long"
-	cont "voyages."
+	para "ながいふねたびの"
+	line "いいあいぼうさ。"
 	done
 
 PokefanmDerekSeenText:
-	text "This is a good"
-	line "time to brag about"
-	cont "my PIKACHU!"
+	text "じまんのピカチュウを"
+	line "みせびらかすチャンス"
 	done
 
 PokefanmDerekBeatenText:
-	text "I had no time to"
-	line "show off PIKACHU…"
+	text "まだピカチュウを"
+	line "みせてもないのに……"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "I'm not listening"
-	line "to your bragging!"
+	text "じまんはなしはきかないわ！"
 
-	para "We # FANS have"
-	line "a policy of not"
-
-	para "listening to other"
-	line "people brag!"
+	para "たにんのじまんをきかない"
+	line "のがファンどうしの"
+	cont "ルールなのよ！"
 	done
 
 PokefanfRuthSeenText:
-	text "Such darling"
-	line "#MON."
+	text "なんてかわいい"
+	line "ポケモンなの。"
 
-	para "Let's show our"
-	line "#MON together"
-	cont "at the same time."
+	para "おたがいにポケモンを"
+	line "みせあいましょうよ。"
 	done
 
 PokefanfRuthBeatenText:
-	text "I don't mind"
-	line "losing."
+	text "まけてもいいの。"
 	done
 
 PokefanfRuthAfterBattleText:
-	text "Do you know about"
-	line "baby #MON?"
+	text "ベイビィポケモンって"
+	line "しってる？"
 
-	para "I bet they're just"
-	line "adorable!"
+	para "きっとちょうかわいい"
+	line "わよね！"
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "PIKACHU is it!"
-	line "Don't you agree?"
+	text "ピカチュウはさいこうよ！"
+	line "そうおもわない？"
 	done
 
 PsychicNormanSeenText:
-	text "Let me see what"
-	line "your #MON are"
-	cont "capable of."
+	text "きみのポケモンの"
+	line "じつちからを"
+	cont "みせてもらおうか。"
 	done
 
 PsychicNormanBeatenText:
-	text "Ooh, your #MON"
-	line "have potential."
+	text "ほう いいそしつを"
+	line "もっているな。"
 	done
 
 PsychicNormanAfterBattleText:
-	text "You know how #-"
-	line "MON have different"
-	cont "abilities?"
+	text "ポケモンにはそれぞれ"
+	line "ちがうさいのうがあるだろう"
 
-	para "People are like"
-	line "that too. Every-"
-	cont "one has different"
-	cont "potential."
+	para "にんげんもおなじだ。"
+	line "だれにだってじぶんの"
+	cont "かのうせいがあるのさ。"
 	done
 
 PokefanfJaimeHopeItGetsDarkText:
-	text "Ufufufu… I hope it"
-	line "gets dark soon."
+	text "ふふふ……はやくよるに"
+	line "ならないかしら。"
 	done
 
 PokefanfJaimeSeenText:
-	text "You came at just"
-	line "the right time."
+	text "ちょうどいいわ。"
 
-	para "Let's battle."
+	para "しょうぶしましょう。"
 	done
 
 PokefanfJaimeBeatenText:
-	text "Oh, how disap-"
-	line "pointing…"
+	text "あら ざんねんだわ。"
+	line "……"
 	done
 
 PokefanfJaimeAfterBattleText:
-	text "I met my MEOWTH at"
-	line "night, right here"
-	cont "on ROUTE 39."
+	text "あるよるこの39ばんどうろで"
+	line "ニャースとであったの"
+	cont "よ。"
 
-	para "I'm not sure why,"
-	line "but it seems to"
+	para "りゆうはわからないけど"
+	line "ここでとっくんするのが"
+	cont "すきみたいでね。"
 
-	para "like it when I"
-	line "train here."
-
-	para "It seems to become"
-	line "friendlier by"
-
-	para "training here than"
-	line "anywhere else."
+	para "ここできたえると"
+	line "よそよりもわたくしに"
+	cont "なつきやすいみたい"
+	cont "なのよね。"
 	done
 
 Route39SignText:
-	text "ROUTE 39"
+	text "39ばんどうろ"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "アサギ ー エンジュ"
 	done
 
 MoomooFarmSignText:
-	text "MOOMOO FARM"
+	text "モーモーぼくじょう"
 
-	para "Enjoy Our Fresh"
-	line "and Tasty Milk"
+	para "しんせんでおいしい"
+	line "ミルクをどうぞ"
 	done
 
 Route39TrainerTipsText:
-	text "TRAINER TIPS"
+	text "トレーナーへのじょげん"
 
-	para "Use HEADBUTT on"
-	line "trees to shake"
-	cont "#MON out."
+	para "きにずつきすると"
+	line "ポケモンがおちて"
+	cont "くるぞ。"
 
-	para "Different kinds of"
-	line "#MON drop out"
-	cont "of trees."
+	para "きによってちがうしゅるいの"
+	line "ポケモンがでるから"
+	cont "。"
 
-	para "Use HEADBUTT on"
-	line "any tree you see!"
+	para "きになるきはどんどん"
+	line "ずつきしよう！"
 	done
 
 Route39_MapEvents:

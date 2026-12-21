@@ -306,240 +306,193 @@ AzaleaTownPlayerLeavesKurtsHouseMovement:
 	step_end
 
 AzaleaTownRivalBeforeText:
-	text "…Tell me some-"
-	line "thing."
-
-	para "Is it true that"
-	line "TEAM ROCKET has"
-	cont "returned?"
-
-	para "What? You beat"
-	line "them? Hah! Quit"
-	cont "lying."
-
-	para "You're not joking?"
-	line "Then let's see how"
-	cont "good you are."
+	text "……おまえにきく。"
+	para "ロケットだんが"
+	line "ふっかつしたってのは"
+	para "ほんとうか？"
+	line "なんだと？たおした？"
+	cont "ハッ！ウソをつくな。"
+	para "ほんきでいってるのか？"
+	line "ならおまえの"
+	cont "うでをみてやろう。"
 	done
 
 AzaleaTownRivalWinText:
-	text "… Humph! Useless"
-	line "#MON!"
-
-	para "Listen, you. You"
-	line "only won because"
-
-	para "my #MON were"
-	line "weak."
+	text "……フン！"
+	line "やくたたずのポケモンめ"
+	para "いいか おまえは"
+	line "おれのポケモンが"
+	cont "よわかっただけだ。"
 	done
 
 AzaleaTownRivalAfterText:
-	text "I hate the weak."
-
-	para "#MON, trainers."
-	line "It doesn't matter"
-	cont "who or what."
-
-	para "I'm going to be"
-	line "strong and wipe"
-	cont "out the weak."
-
-	para "That goes for TEAM"
-	line "ROCKET too."
-
-	para "They act big and"
-	line "tough in a group."
-
-	para "But get them"
-	line "alone, and they're"
-	cont "weak."
-
-	para "I hate them all."
-
-	para "You stay out of my"
-	line "way. A weakling"
-
-	para "like you is only a"
-	line "distraction."
+	text "おれはよわいやつが"
+	para "だいきらいだ。"
+	line "ポケモンでも"
+	cont "トレーナーでもな。"
+	para "おれはつよくなって"
+	line "よわいやつをぜんぶ"
+	cont "けしさってやる。"
+	para "ロケットだんもそうだ。"
+	para "むれているときは"
+	line "えらそうにしているが"
+	para "ひとりになったとたん"
+	line "よわっちくなる。"
+	para "どいつもこいつも"
+	para "じゃまだ どけ！"
+	line "おまえみたいな"
+	cont "よわいやつはじゃまだ。"
 	done
 
 AzaleaTownRivalLossText:
-	text "…Humph! I knew"
-	line "you were lying."
+	text "……フン！"
+	line "やっぱりウソか。"
 	done
 
 AzaleaTownEthanBeforeText:
-	text "ETHAN: <PLAYER>!"
-	line "Don't think PIKACHU"
-	cont "can carry you now!"
-	para "I caught a WOOPER"
-	line "on ROUTE 32 and"
-	cont "hatched the EGG!"
-	para "Right after that"
-	line "fight--here I come!"
+	text "ヒビキ：<PLAYER>！"
+	line "こんどはピカチュウだけ"
+	cont "じゃかたせないぞ！"
+	para "32ばんどうろで"
+	line "でんきがきかないウパー"
+	cont "をつかまえたんだ！"
+	para "たたかったばかりだが"
+	line "しょうぶだ！"
 	done
 
 AzaleaTownEthanWinText:
-	text "ETHAN: Darn..."
-	line "Even WOOPER fell!"
+	text "ヒビキ：くそっ……"
+	line "ウパーでもダメか！"
 	done
 
 AzaleaTownEthanLossText:
-	text "ETHAN: Awesome!"
-	line "My training worked!"
+	text "ヒビキ：やったあ！"
+	line "とっくんのせいかだ！"
 	done
 
 AzaleaTownEthanAfterText:
-	text "ETHAN: You really"
-	line "are the CHAMPION."
-	para "I'll keep training"
-	line "with my team!"
+	text "ヒビキ：さすがだな "
+	line "チャンピオンには"
+	para "まだかなわないや。"
+	line "もっときたえてくるよ！"
 	done
 
 AzaleaTownRocket1Text:
-	text "It's unsafe to go"
-	line "in there, so I'm"
-	cont "standing guard."
-
-	para "Aren't I a good"
-	line "Samaritan?"
+	text "なかはあぶないから"
+	line "みはってるんだ。"
+	para "しんせつなやつ"
+	line "だろう？"
 	done
 
 AzaleaTownRocket2Text:
-	text "Do you know about"
-	line "SLOWPOKETAIL? I"
-	cont "heard it's tasty!"
-
-	para "Aren't you glad I"
-	line "told you that?"
+	text "おいしいシッポって"
+	line "しってるか？うまいぞ！"
+	para "いいことをおしえて"
+	line "やっただろ？"
 	done
 
 AzaleaTownGrampsTextBefore:
-	text "The SLOWPOKE have"
-	line "disappeared from"
-	cont "town…"
-
-	para "I heard their"
-	line "TAILS are being"
-	cont "sold somewhere."
+	text "まちのヤドンたちが"
+	line "いなくなったんだ……"
+	para "シッポがどこかで"
+	line "うられているという"
+	cont "うわさがあるんだ。"
 	done
 
 AzaleaTownGrampsTextAfter:
-	text "The SLOWPOKE have"
-	line "returned."
-
-	para "Knowing them, they"
-	line "could've just been"
-
-	para "goofing off some-"
-	line "where."
+	text "ヤドンがもどってきた。"
+	para "どこかでさぼって"
+	line "いただけなのかも"
+	cont "しれないね。"
 	done
 
 AzaleaTownTeacherText:
-	text "Did you come to"
-	line "get KURT to make"
-	cont "some BALLS?"
-
-	para "A lot of people do"
-	line "just that."
+	text "ガンテツにボールを"
+	line "つくってもらいに"
+	para "きたのかい？"
+	line "そういうひとがおおいよ"
 	done
 
 AzaleaTownYoungsterText:
-	text "Cut through AZALEA"
-	line "and you'll be in"
-	cont "ILEX FOREST."
-
-	para "But these skinny"
-	line "trees make it"
-
-	para "impossible to get"
-	line "through."
-
-	para "The CHARCOAL MAN's"
-	line "#MON can CUT"
-	cont "down trees."
+	text "ヒワダをぬけると"
+	line "ウバメのもりだ。"
+	para "でもほそいきが"
+	line "じゃましていて"
+	cont "とおれないんだ。"
+	para "すみやのおじさんの"
+	line "ポケモンがいあいぎりで"
+	cont "きってくれるよ。"
 	done
 
 AzaleaTownSlowpokeText1:
-	text "SLOWPOKE: …"
-
+	text "ヤドン：……"
 	para "<……> <……> <……>"
 	done
 
 AzaleaTownSlowpokeText2:
-	text "<……> <……>Yawn?"
+	text "<……><……>あくび？"
 	done
 
 WoosterText:
-	text "WOOSTER: Gugyoo…"
+	text "ウパー：グヨ……"
 	done
 
 AzaleaTownKurtText1:
-	text "ILEX FOREST is"
-	line "restless!"
-
-	para "What is going on?"
+	text "ウバメのもりが"
+	line "さわがしいんだ！"
+	para "いったいなにが"
+	line "おこったんだろう？"
 	done
 
 AzaleaTownKurtText2:
-	text "<PLAYER>, here's"
-	line "your GS BALL back!"
+	text "<PLAYER> "
+	line "ジーエスボールをかえすよ！"
 	done
 
 AzaleaTownKurtText3:
-	text "Could you go see"
-	line "why ILEX FOREST is"
-	cont "so restless?"
+	text "ウバメのもりが"
+	line "どうしてさわがしいのか"
+	cont "みてきてくれないか？"
 	done
 
 AzaleaTownSignText:
-	text "AZALEA TOWN"
-	line "Where People and"
-
-	para "#MON Live in"
-	line "Happy Harmony"
+	text "ヒワダタウン"
+	para "ひととポケモンが"
+	line "しあわせにくらす"
+	cont "まち"
 	done
 
 KurtsHouseSignText:
-	text "KURT'S HOUSE"
+	text "ガンテツのいえ"
 	done
 
 AzaleaGymSignText:
-	text "AZALEA TOWN"
-	line "#MON GYM"
-	cont "LEADER: BUGSY"
-
-	para "The Walking"
-	line "Bug #MON"
-	cont "Encyclopedia"
+	text "ヒワダタウン"
+	line "ポケモンジム"
+	para "リーダー：ツクシ"
+	para "あるくむしポケモン"
+	line "だいひゃっか"
 	done
 
 SlowpokeWellSignText:
-	text "SLOWPOKE WELL"
-
-	para "Also known as the"
-	line "RAINMAKER WELL."
-
-	para "Locals believe"
-	line "that a SLOWPOKE's"
-	cont "yawn summons rain."
-
-	para "Records show that"
-	line "a SLOWPOKE's yawn"
-
-	para "ended a drought"
-	line "400 years ago."
+	text "ヤドンのいど"
+	para "またのなをあまごいいど"
+	para "ヤドンがあくびをすると"
+	line "あめがふるという"
+	cont "いいつたえがある。"
+	para "きろくでは"
+	line "400ねんまえに"
+	cont "ヤドンのあくびで"
+	cont "ひでりがおわった。"
 	done
 
 CharcoalKilnSignText:
-	text "CHARCOAL KILN"
+	text "すみやきごや"
 	done
 
 AzaleaTownIlexForestSignText:
-	text "ILEX FOREST"
-
-	para "Enter through the"
-	line "gate."
+	text "ウバメのもり"
+	para "ゲートからどうぞ。"
 	done
 
 AzaleaTown_MapEvents:

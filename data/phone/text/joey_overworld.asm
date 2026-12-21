@@ -1,71 +1,66 @@
 JoeyAskNumber1Text:
-	text "Listen, can I get"
-	line "your phone number?"
+	text "なあ でんわばんごう"
+	line "おしえてくれよ！"
 
-	para "I'll ring you for"
-	line "some battles."
+	para "しょうぶしたくなったら"
+	line "でんわするからさ。"
 
-	para "I'm a rookie too, "
-	line "so I think it'd be"
-	cont "a good motivator."
+	para "おれもしんじんだから"
+	line "おたがいはげみになる"
 	done
 
 JoeyAskNumber2Text:
-	text "Can I get your"
-	line "phone number?"
+	text "でんわばんごう"
+	line "おしえてくれるか？"
 
-	para "I don't want to"
-	line "lose against you!"
-
-	para "We have to battle"
-	line "again, OK?"
+	para "まけっぱなしはイヤ"
+	line "だ！ぜったいまた"
+	cont "しょうぶしようぜ！"
 	done
 
 JoeyNumberAcceptedText:
-	text "I'll ring you"
-	line "whenever I get the"
-	cont "urge to battle!"
+	text "うずうずしたら"
+	line "でんわかけるぜ！"
+	cont "！"
 	done
 
 JoeyNumberDeclinedText:
-	text "Oh, all right…"
+	text "まあ いいか……"
 
-	para "But I won't lose"
-	line "to you again!"
+	para "でもつぎはぜったいに"
+	line "まけないからな！"
 	done
 
 JoeyPhoneFullText:
-	text "Huh, what? Your"
-	line "phone's full."
+	text "えっ なんだって？"
+	line "でんわちょういっぱいだ"
 	done
 
 JoeyRematchText:
-	text "I've been waiting!"
-	line "Let's battle now!"
+	text "まってたぜ！"
+	line "いますぐしょうぶだ！"
 	done
 
 JoeyPackFullText:
-	text "Hey, wait! Your"
-	line "PACK is stuffed!"
+	text "おっとまてよ！"
+	line "バッグがいっぱいだ"
 
-	para "Well, we'll leave"
-	line "it till next time."
+	para "しょうがないな "
+	line "またいまたびやるぜ。"
 	done
 
 JoeyRematchGiftText:
-	text "And yet another"
-	line "loss…"
+	text "またまけたか……"
 
-	para "No doubt about"
-	line "it--you're tough."
+	para "まちがいねえ おまえ"
+	line "すごくつよいぜ。"
 
-	para "Being beaten this"
-	line "often actually"
-	cont "feels good now!"
+	para "なんどもまけてたら"
+	line "だんだんすっきり"
+	cont "してきたよ！"
 
-	para "Here, take this. "
-	line "Use it to get even"
-
-	para "tougher. That will"
-	line "toughen me up too!"
+	para "ほら これやるぜ。"
+	line "これでつよくなれよ。"
+	cont "おれもつよくなるさ。"
+	cont "！"
 	done

@@ -1,10 +1,10 @@
-	db "DARK@" ; species name
-	dw 200, 240 ; height, weight
+	db "ダーク@" ; species name
+	dw 6, 108 ; height (dm), weight (hg)
 
-	db   "Around dawn, its"
-	next "ominous howl"
-	next "echoes through the"
+	db   "よあけまえになると"
+	next "ぶきみなとおぼえが"
+	next "あたりにひびきわたり"
 
-	page "area to announce"
-	next "that this is its"
-	next "territory.@"
+	page "じぶんたちの"
+	next "なわばりであることを"
+	next "しらせているのだ。@"

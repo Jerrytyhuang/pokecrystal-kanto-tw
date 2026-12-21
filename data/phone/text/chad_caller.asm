@@ -1,245 +1,197 @@
 ChadObservingWildText:
-	text "I recently began"
-	line "observing wild"
-	cont "@"
+	text "さいきん やせいの"
+	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "をかんさつちゅう。"
 
-	para "I've been learning"
-	line "all sorts of new"
+	para "かんさつしてると"
+	line "いろんなことが"
+	cont "わかるんだよ。"
 
-	para "things through my"
-	line "observations."
-
-	para "I wish I could"
-	line "become a #MON"
-
-	para "researcher like"
-	line "PROF.OAK soon."
+	para "オーキドはかせみたい"
+	line "なけんきゅうしゃにはやく"
+	cont "なりたいな。"
 	done
 
 ChadDefeatedMonText:
-	text "Oh yes, I managed"
-	line "to knock out a"
-
-	para "wild @"
+	text "そうそう こないだ"
+	line "やせいのをたおしたよ。"
+	cont "@"
 	text_ram wStringBuffer4
-	text " a"
-	line "while back."
+	text "。"
 
-	para "Well, considering"
-	line "all the studying I"
-
-	para "do every day, it"
-	line "was inevitable."
+	para "まいにちちゃんとべんきょう"
+	line "してるからとうぜんの"
+	cont "けっかだね！"
+	cont "。"
 	done
 
 ChadLostAMonText:
-	text "Oh yes, I came"
-	line "close to catching"
-
-	para "a wild @"
+	text "あとちょっとで"
+	line "つかまえられたのに"
+	cont "@"
 	text_ram wStringBuffer4
-	text ","
-	line "but it got away."
+	text " "
+	cont "にげられちゃった。"
 
-	para "For the longest"
-	line "time, I've been"
-
-	para "wanting to observe"
+	para "よくかんさつしたい"
 	line "@"
 	text_ram wStringBuffer4
-	text ". Rats…"
+	text "だったのに"
+	cont "くやしいなあ……"
 	done
 
 ChadBattleRematchText:
-	text "Want to battle?"
-	line "I have to battle"
+	text "しょうぶしない？"
+	line "たまにたたかわないと"
+	cont "うでがなまるからね。"
 
-	para "every so often to"
-	line "avoid rusting out."
-
-	para "I'll be on"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるよ！"
 	done
 
 ChadHangUpText:
-	text "See you later!"
+	text "じゃあまたね！"
 	done
 
 ChadBlueGossipText:
-	text "Do you know BLUE?"
+	text "グリーンしってる？"
 
-	para "He's PROF.OAK's"
-	line "grandson and a"
+	para "オーキドはかせのまごで"
+	line "ポケモンリーグの"
+	cont "もとチャンピオンさ！"
 
-	para "former #MON"
-	line "LEAGUE CHAMPION!"
-
-	para "He's one super"
-	line "#MON trainer!"
+	para "すごくつよい"
+	line "トレーナーなんだ！"
 	done
 
 ChadDaisyGossipText:
-	text "PROF.OAK has a"
-	line "granddaughter"
-	cont "named DAISY."
+	text "オーキドはかせには"
+	line "ナナミってまごがいる"
 
-	para "When she's around,"
-	line "even the most"
-
-	para "ferocious #MON"
-	line "calm right down."
+	para "かのじょがそばにいると"
+	line "どんなポケモンも"
+	cont "おとなしくなるって"
+	cont "。"
 	done
 
 ChadProfElmGossipText:
-	text "Everyone's talking"
-	line "about PROF.ELM."
+	text "みんなウツギはかせの"
+	line "はなしをしてるよ。"
 
-	para "He used to be an"
-	line "assistant to the"
-	cont "great PROF.OAK!"
+	para "むかしオーキドはかせの"
+	line "すけてだったんだって"
+	cont "！"
 
-	para "That is so cool!"
-	line "I envy him!"
+	para "すごいよね！ぼくも"
+	line "うらやましいな！"
 	done
 
 ChadProfOaksDreamGossipText:
-	text "PROF.OAK's dream"
-	line "is to compile a"
+	text "オーキドはかせのゆめは"
+	line "かんぺきなずかんを"
+	cont "つくることなんだ。"
 
-	para "comprehensive"
-	line "#DEX."
-
-	para "I envy you for"
-	line "taking part in"
-	cont "that project…"
+	para "てつたえるきみが"
+	line "うらやましいよ……"
 	done
 
 ChadKurtGossipText:
-	text "Do you know KURT,"
-	line "the BALL creator?"
+	text "ボールしょくにんの"
+	line "ガンテツしってる？"
 
-	para "He and PROF.OAK go"
-	line "back a long way."
+	para "オーキドはかせとは"
+	line "むかしからのしんゆうさ。"
 
-	para "I guess great"
-	line "people attract one"
-	cont "another!"
+	para "すごいひとどうしは"
+	line "ひかれあうのかな！"
 	done
 
 ChadLeagueGossipText:
-	text "#MON LEAGUE is"
-	line "the great gather-"
-	cont "ing place for all"
+	text "ポケモンリーグは"
+	line "チャンピオンめさす"
+	cont "ひとがあつまるばしょさ。"
 
-	para "trainers who wish"
-	line "to become CHAMP."
+	para "オーキドはかせも"
+	line "リーグほんぶの"
+	cont "そうだんやくなんだって。"
 
-	para "PROF.OAK acts as"
-	line "an advisor to the"
-
-	para "#MON LEAGUE's"
-	line "headquarters."
-
-	para "He really is a"
-	line "great man."
+	para "ほんとうにえらいひと"
+	line "だよね。"
 	done
 
 ChadPokemonTalkGossipText:
-	text "PROF.OAK'S #MON"
-	line "TALK is a popular"
-	cont "radio show, right?"
+	text "オーキドはかせの"
+	line "ポケモンこうざって"
+	cont "ラジオにんきだよね。"
 
-	para "Did you know that"
-	line "he was going to"
+	para "さいしょはことわる"
+	line "つもりだったらしい"
+	cont "んだけどね。"
 
-	para "turn down the show"
-	line "at first?"
+	para "クルミのねばりで"
+	line "じつげんしたんだって。"
 
-	para "But MARY's energy"
-	line "and persistence"
-	cont "wore him down."
-
-	para "So we have MARY to"
-	line "thank for it!"
+	para "クルミにはほんとうに"
+	line "かんしゃしないとね！"
 	done
 
 ChadProfOakTrainerGossipText:
-	text "PROF.OAK used to"
-	line "be a trainer a"
-	cont "long time ago."
+	text "オーキドはかせもむかしは"
+	line "トレーナーだった。"
 
-	para "But rather than"
-	line "battling, he found"
+	para "でもしょうぶより"
+	line "ポケモンそのものに"
+	cont "きょうみをもった。"
 
-	para "#MON themselves"
-	line "to be interesting."
-
-	para "So he abandoned"
-	line "his training to"
-
-	para "focus on becoming"
-	line "a researcher."
+	para "それでトレーナーを"
+	line "やめてけんきゅうしゃに"
+	cont "なったんだって。"
 	done
 
 ChadDaisyTeaGossipText:
-	text "PROF.OAK has a"
-	line "granddaughter"
-	cont "named DAISY."
+	text "オーキドはかせには"
+	line "ナナミってまごがいる"
 
-	para "She has tea every"
-	line "day for an hour"
+	para "まいにちごごさんじに"
+	line "おちゃをのむらしい。"
+	cont "いちじかんほどね。"
 
-	para "from three in the"
-	line "afternoon."
-
-	para "I wish I could"
-	line "join her for tea"
-
-	para "and chat about"
-	line "PROF.OAK."
+	para "ぼくもいっしょにおちゃして"
+	line "はかせのはなしを"
+	cont "ききたいなあ。"
 	done
 
 ChadProfOakTravelingGossipText:
-	text "Did you know?"
-	line "PROF.OAK traveled"
+	text "オーキドはかせはむかし"
+	line "せかいちゅうをたびして"
+	cont "まわったんだって。"
 
-	para "all over the world"
-	line "when he was young."
+	para "たびのあいだに"
+	line "たくさんのちしきを"
+	cont "みにつけたんだね。"
 
-	para "While traveling,"
-	line "he must've learned"
-
-	para "about #MON"
-	line "naturally."
-
-	para "I envy him…"
-	line "I'd like to travel"
-
-	para "and learn about"
-	line "things too…"
+	para "いいな……ぼくも"
+	line "たびしてけんぶんを"
+	cont "ひろめたいなあ……"
 	done
 
 ChadGoingToStudyHardText:
-	text "I'm going to study"
-	line "hard so PROF.OAK"
-
-	para "will make me his"
-	line "assistant!"
+	text "もっとべんきょうして"
+	line "オーキドはかせの"
+	cont "じょてになるんだ！"
 	done
 
 ChadReminderText:
-	text "Do you remember"
-	line "about our battle?"
+	text "しょうぶのやくそく"
+	line "おぼえてるかい？"
 
-	para "The place is"
-	line "@"
+	para "ばしょは@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "Hurry over--I'm"
-	line "waiting."
+	para "はやくおいでよ。"
+	line "まってるからね。"
 	done

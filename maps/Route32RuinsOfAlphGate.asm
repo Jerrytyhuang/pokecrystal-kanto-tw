@@ -18,30 +18,22 @@ Route32RuinsOfAlphGateYoungsterScript:
 	jumptextfaceplayer Route32RuinsOfAlphGateYoungsterText
 
 Route32RuinsOfAlphGateOfficerText:
-	text "RUINS OF ALPH"
-
-	para "A Look-and-Touch"
-	line "Tourist Site"
-
-	para "Try the sliding"
-	line "stone panels!"
+	text "アルフの いせき"
+	para "みて さわれる"
+	line "かんこう スポット。"
+	para "よって いってね！"
 	done
 
 Route32RuinsOfAlphGatePokefanMText:
-	text "You're studying"
-	line "the RUINS?"
-
-	para "I see a scientist"
-	line "in the making."
+	text "いせき けんきゅう？"
+	para "みらいの かがくしゃ"
+	line "みたい だね。"
 	done
 
 Route32RuinsOfAlphGateYoungsterText:
-	text "There are drawings"
-	line "on stone panels."
-
-	para "I tried moving"
-	line "them. I wonder"
-	cont "what they are."
+	text "せきばんに えがある。"
+	para "うごかして みたけど"
+	line "なんだろう な。"
 	done
 
 Route32RuinsOfAlphGate_MapEvents:

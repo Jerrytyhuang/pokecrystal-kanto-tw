@@ -1674,9 +1674,9 @@ HandleScreens:
 	jp CopyName2
 
 .Your:
-	db "Your@"
+	db "じぶんの@"
 .Enemy:
-	db "Enemy@"
+	db "てきの@"
 
 .LightScreenTick:
 	ld a, [de]
@@ -5786,9 +5786,9 @@ MoveInfoBox:
 	ret
 
 .Disabled:
-	db "Disabled!@"
+	db "かなしばり！@"
 .Type:
-	db "TYPE/@"
+	db "タイプ／@"
 
 .PrintPP:
 	hlcoord 5, 11
@@ -8517,11 +8517,11 @@ DisplayLinkBattleResult:
 	ret
 
 .YouWin:
-	db "YOU WIN@"
+	db "かち@"
 .YouLose:
-	db "YOU LOSE@"
+	db "まけ@"
 .Draw:
-	db "  DRAW@"
+	db "ひきわけ@"
 
 .Mobile_InvalidBattle:
 	hlcoord 6, 8
@@ -8533,7 +8533,7 @@ DisplayLinkBattleResult:
 	ret
 
 .InvalidBattle:
-	db "INVALID BATTLE@"
+	db "むこうじあい@"
 
 IsMobileBattle2:
 	ld a, [wLinkMode]
@@ -8685,11 +8685,11 @@ ReadAndPrintLinkBattleRecord:
 	db "  ---  <LF>"
 	db "         -    -    -@"
 .Record:
-	db "<PLAYER>'s RECORD@"
+	db "<PLAYER>の　せいせき@"
 .Result:
-	db "RESULT WIN LOSE DRAW@"
+	db "けっか　かち　まけ　わけ@"
 .Total:
-	db "TOTAL  WIN LOSE DRAW@"
+	db "ごうけい　かち　まけ　わけ@"
 
 BattleEnd_HandleRoamMons:
 	ld a, [wBattleType]

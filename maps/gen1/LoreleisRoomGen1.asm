@@ -74,40 +74,41 @@ E4G1StepUpMovement:
 
 
 LoreleiG1IntroText:
-	text "Welcome to"
-	line "#MON LEAGUE!"
-	para "I am LORELEI of"
-	line "the ELITE FOUR!"
-	para "No one can best"
-	line "me when it comes"
-	cont "to icy #MON!"
-	para "Freezing moves"
-	line "are powerful!"
-	para "Your #MON will"
-	line "be at my mercy"
-	cont "when they are"
-	cont "frozen solid!"
-	para "Hahaha!"
-	line "Are you ready?"
+	text "ようこそ"
+	line "ポケモンリーグへ！"
+	para "わたしはしてんのうの"
+	line "カンナよ！"
+	para "こおりタイプの"
+	line "ポケモンなら"
+	cont "わたしはまけないわ！"
+	para "こおりのわざは"
+	line "あながちからなのよ！"
+	para "あなたのポケモンも"
+	line "こおってしまえば"
+	cont "あとはわたしの"
+	cont "おもいのままよ！"
+	para "ふふふっ！"
+	line "じゅんびはいいかしら？"
 	done
 
 LoreleiG1WinText:
-	text "How"
-	line "dare you!"
+	text "よくも"
+	line "やってくれたわね！"
 	prompt
 
 LoreleiG1AfterText:
-	text "You're better"
-	line "than I thought!"
-	cont "Go on ahead!"
-	para "You only got a"
-	line "taste of #MON"
-	cont "LEAGUE power!"
+	text "おもったより"
+	line "てごわいようね！"
+	cont "さあすすみなさい！"
+	para "でもポケモンリーグの"
+	line "ほんとうのおそろしさは"
+	cont "これからあじわうことに"
+	cont "なるわよ！"
 	done
 
 E4G1DontRunAwayText:
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "だれかのこえ:"
+	line "にげるな！"
 	done
 LoreleisRoomGen1_MapEvents:
 	db 0, 0 ; filler

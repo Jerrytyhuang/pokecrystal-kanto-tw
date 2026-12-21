@@ -75,74 +75,74 @@ PokemonTower6FG1XAccuracy:
 	itemball X_ACCURACY
 
 PokemonTower6FG1BeGoneText:
-	text "Be gone..."
-	line "Intruders..."
+	text "たちされ……"
+	line "しんにゅうしゃ……"
 	done
 
 PokemonTower6FG1ScopeText:
-	text "SILPH SCOPE"
-	line "revealed the"
-	cont "GHOST's identity!"
-	para "The GHOST was the"
-	line "restless soul of"
-	cont "CUBONE's mother!"
+	text "シルフスコープが"
+	line "ゆうれいのせいからだを"
+	cont "みぬいた！"
+	para "それは カラカラの"
+	line "おかあさんの"
+	cont "たましいだった！"
 	done
 
 PokemonTower6FG1NoScopeText:
-	text "Can't identify the"
-	line "GHOST..."
-	para "It's too scary to"
-	line "move forward!"
+	text "ゆうれいのせいからだが"
+	line "みえない……"
+	para "こわくて"
+	line "すすめない！"
 	done
 
 PokemonTower6FG1CalmedText:
-	text "The mother's soul"
-	line "was calmed."
-	para "It departed to the"
-	line "afterlife!"
+	text "おかあさんのたましいは"
+	line "しずまった。"
+	para "そして あのよへ"
+	line "たびだった！"
 	done
 
 TrainerPokemonTower6FG1ASeenText:
-	text "Give...me..."
-	line "blood..."
+	text "ち……を……"
+	line "くれ……"
 	done
 
 TrainerPokemonTower6FG1ABeatenText:
-	text "Groan!"
+	text "うめきごえ！"
 	done
 
 TrainerPokemonTower6FG1AAfterText:
-	text "I feel anemic and"
-	line "weak..."
+	text "からだが だるくて"
+	line "めまいが するわ……"
 	done
 
 TrainerPokemonTower6FG1BSeenText:
-	text "Urff... Kwaah!"
+	text "ううう……"
+	line "ぎゃああ！"
 	done
 
 TrainerPokemonTower6FG1BBeatenText:
-	text "Something fell"
-	line "out!"
+	text "なにかが"
+	line "おちてきた！"
 	done
 
 TrainerPokemonTower6FG1BAfterText:
-	text "Hair didn't fall"
-	line "out! It was an"
-	cont "evil spirit!"
+	text "かみのけじゃない！"
+	line "あくりょうだ！"
 	done
 
 TrainerPokemonTower6FG1CSeenText:
-	text "Ke...ke...ke..."
-	line "ke...ke...ke!!"
+	text "キーッ！ キーッ！"
+	line "キヒヒヒヒ！！"
 	done
 
 TrainerPokemonTower6FG1CBeatenText:
-	text "Keee!"
+	text "キーッ！"
 	done
 
 TrainerPokemonTower6FG1CAfterText:
-	text "What's going on"
-	line "here?"
+	text "ここで なにが"
+	line "おきたの？"
 	done
 PokemonTower6FGen1_MapEvents:
 	db 0, 0 ; filler

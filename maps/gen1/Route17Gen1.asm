@@ -77,188 +77,190 @@ Route17G1AlwaysOnBikeCallback:
 	endcallback
 
 TrainerRoute17G1ASeenText:
-	text "There's no money"
-	line "in fighting kids!"
+	text "こどもとたたかっても"
+	line "きんにならねえぜ！"
 	done
 
 TrainerRoute17G1ABeatenText:
-	text "Burned out!"
+	text "もえ"
+	line "つきたぜ！"
 	done
 
 TrainerRoute17G1AAfterText:
-	text "Good stuff is"
-	line "lying around on"
-	cont "CYCLING ROAD!"
+	text "サイクリングロードに"
+	line "いいもんが"
+	cont "たくさんおちてるぜ！"
 	done
 
 TrainerRoute17G1BSeenText:
-	text "What do you want,"
-	line "kiddo?"
+	text "なんのようだ"
+	line "ボウズ？"
 	done
 
 TrainerRoute17G1BBeatenText:
-	text "Whoo!"
+	text "うひゃあ！"
 	done
 
 TrainerRoute17G1BAfterText:
-	text "I could belly-bump"
-	line "you outta here!"
+	text "おれのはらで"
+	line "ふっとばしてやるぜ！"
 	done
 
 TrainerRoute17G1CSeenText:
-	text "You heading to"
-	line "FUCHSIA?"
+	text "セキチクシティへ"
+	line "いくのかよ？"
 	done
 
 TrainerRoute17G1CBeatenText:
-	text "Crash and burn!"
+	text "クラッシュ"
+	line "だいばくはつ！"
 	done
 
 TrainerRoute17G1CAfterText:
-	text "I love racing"
-	line "downhill!"
+	text "さかみちを"
+	line "ぶっとばすぜ！"
 	done
 
 TrainerRoute17G1DSeenText:
-	text "We're BIKERs!"
-	line "Highway stars!"
+	text "おれたちぼうそうぞく！"
+	line "こうどうのほしだ！"
 	done
 
 TrainerRoute17G1DBeatenText:
-	text "Smoked!"
+	text "けむりがでてるぜ！"
 	done
 
 TrainerRoute17G1DAfterText:
-	text "Are you looking"
-	line "for adventure?"
+	text "スリルを"
+	line "さがしてるのか？"
 	done
 
 TrainerRoute17G1ESeenText:
-	text "Let VOLTORB"
-	line "electrify you!"
+	text "ビリリダマで"
+	line "しびれさせてやる！"
 	done
 
 TrainerRoute17G1EBeatenText:
-	text "Grounded out!"
+	text "アースされ"
+	line "ちまった！"
 	done
 
 TrainerRoute17G1EAfterText:
-	text "I got my VOLTORB"
-	line "at the abandoned"
-	cont "POWER PLANT."
+	text "おれのビリリダマ"
+	line "はいきょのはつでんしょで"
+	cont "つかまえたんだぜ。"
 	done
 
 TrainerRoute17G1FSeenText:
-	text "My #MON won't"
-	line "evolve! Why?"
+	text "おれのポケモン"
+	line "しんかしねえんだ！"
+	cont "なんでだ？"
 	done
 
 TrainerRoute17G1FBeatenText:
-	text "Why, you!"
+	text "くそっ"
+	line "おまえな！"
 	done
 
 TrainerRoute17G1FAfterText:
-	text "Maybe some #MON"
-	line "need element"
-	cont "STONES to evolve."
+	text "しんかのいしを"
+	line "つかわないとしんかしない"
+	cont "ポケモンもいるかも。"
 	done
 
 TrainerRoute17G1GSeenText:
-	text "I need a little"
-	line "exercise!"
+	text "ちょっと"
+	line "うんどうしなきゃな！"
 	done
 
 TrainerRoute17G1GBeatenText:
-	text "Whew! Good"
-	line "workout!"
+	text "ふうっ！"
+	line "いいあせかいたぜ！"
 	done
 
 TrainerRoute17G1GAfterText:
-	text "I'm sure I lost"
-	line "weight there!"
+	text "だいぶ"
+	line "やせたはずだぜ！"
 	done
 
 TrainerRoute17G1HSeenText:
-	text "Be a rebel!"
+	text "はんぎゃくしゃになれ！"
 	done
 
 TrainerRoute17G1HBeatenText:
-	text "Aaaargh!"
+	text "ああああっ！"
 	done
 
 TrainerRoute17G1HAfterText:
-	text "Be ready to fight"
-	line "for your beliefs!"
+	text "しんねんのために"
+	line "いつでもたたかえるように"
 	done
 
 TrainerRoute17G1ISeenText:
-	text "Nice BIKE! How's"
-	line "it handle?"
+	text "いいじてんしゃだな！"
+	line "のりこころちはどうだ？"
 	done
 
 TrainerRoute17G1IBeatenText:
-	text "Shoot!"
+	text "ちくしょう！"
 	done
 
 TrainerRoute17G1IAfterText:
-	text "The slope makes it"
-	line "hard to steer!"
+	text "さかみちだとハンドルが"
+	line "むずかしいぜ！"
 	done
 
 TrainerRoute17G1JSeenText:
-	text "Get lost kid! I'm"
-	line "bushed!"
+	text "どけよボウズ！"
+	line "つかれてんだよ！"
 	done
 
 TrainerRoute17G1JBeatenText:
-	text "Are you satisfied?"
+	text "まんあしした"
+	line "かよ？"
 	done
 
 TrainerRoute17G1JAfterText:
-	text "I need to catch a"
-	line "few Zs..."
+	text "ひとねむり"
+	line "するか……"
 	done
 
 Route17G1NoticeSign1Text:
-	text "It's a notice!"
-	para "Watch out for"
-	line "discarded items!"
+	text "おしらせ！"
+	para "みちにおちている"
+	line "どうぐにちゅうい！"
 	done
 
 Route17G1TrainerTips1Text:
-	text "TRAINER TIPS"
-	para "All #MON are"
-	line "unique."
-	para "Even #MON of"
-	line "the same type and"
-	cont "level grow at"
-	cont "different rates."
+	text "おとくなけいじばん"
+	para "ポケモンは1ひきずつ"
+	line "こせいがちがう。"
+	para "タイプとレベルが"
+	line "おなじでもつよさの"
+	cont "のびかたはちがうぞ。"
 	done
 
 Route17G1TrainerTips2Text:
-	text "TRAINER TIPS"
-	para "Press the A or B"
-	line "Button to stay in"
-	cont "place while on a"
-	cont "slope."
+	text "おとくなけいじばん"
+	para "さかみちでエーボタンか"
+	line "ビーボタンをおすと"
+	cont "とまることができる。"
 	done
 
 Route17G1SignText:
-	text "ROUTE 17 CELADON"
-	line "CITY - FUCHSIA"
-	cont "CITY"
+	text "17ばんどうろ"
+	line "タマムシーセキチク"
 	done
 
 Route17G1NoticeSign2Text:
-	text "It's a notice!"
-	para "Don't throw the"
-	line "game, throw #"
-	cont "BALLs instead!"
+	text "おしらせ！"
+	para "しょうぶをなげるな"
+	line "ボールをなげろ！"
 	done
 
 Route17G1CyclingRoadEndsSignText:
-	text "CYCLING ROAD Slope"
-	line "ends here!"
+	text "サイクリングロード"
+	line "くだりざかここまで！"
 	done
 Route17Gen1_MapEvents:
 	db 0, 0 ; filler

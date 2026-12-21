@@ -155,67 +155,60 @@ MahoganyMart1FLanceGoDownStairsMovement:
 	step_end
 
 MahoganyMart1FRageCandyBarText: ; unreferenced
-	text "Hello, kiddo!"
+	text "やあ ぼうず！"
 
-	para "How would you like"
-	line "some RAGECANDYBAR?"
+	para "いかりまんじゅうは"
+	line "いかがかな？"
 
-	para "It's the thing to"
-	line "eat in MAHOGANY!"
+	para "チョウジタウンの"
+	line "めいぶつだぞ！"
 	done
 
 MahoganyMart1FPharmacistText_LanceEntered:
-	text "Arrgh… You found"
-	line "the secret stair-"
-	cont "way…"
+	text "うわあ……"
+	line "ひみつのかいだんが"
+	cont "みつかった……"
 	done
 
 MahoganyMart1FBlackBeltText:
-	text "Heheh! The experi-"
-	line "ment worked like a"
-	cont "charm."
+	text "ふふっ！じっけんは"
+	line "じゅんちょうだぞ。"
 
-	para "MAGIKARP are just"
-	line "worthless, but"
-
-	para "GYARADOS are big"
-	line "moneymakers."
+	para "コイキングはやすいが"
+	line "ギャラドスは"
+	cont "もうかるからな。"
 	done
 
 MahoganyMart1FBlackBeltText_LanceEntered:
-	text "Urrgh…"
+	text "ぐえっ……"
 
-	para "That guy's dragon"
-	line "#MON are tough…"
+	para "あいつのドラゴン"
+	line "つよすぎる……"
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "LANCE: DRAGONITE,"
-	line "HYPER BEAM."
+	text "ワタル「カイリュー "
+	line "はかいこうせん。"
 	done
 
 MahoganyMart1FLanceRadioText:
-	text "What took you,"
-	line "<PLAY_G>?"
+	text "すこしおそかったな。"
+	line "<PLAY_G>。"
 
-	para "Just as I thought,"
-	line "that strange radio"
-
-	para "signal is coming"
-	line "from here."
+	para "やっぱりあの"
+	line "あやしいでんぱは"
+	cont "ここからだったか。"
 	done
 
 MahoganyMart1FLanceStairsText:
-	text "The stairs are"
-	line "right here."
+	text "かいだんはここだ。"
 	done
 
 MahoganyMart1FLanceSplitUpText:
-	text "LANCE: <PLAY_G>, we"
-	line "should split up to"
+	text "ワタル「<PLAY_G> "
+	line "てわけしてしらべよう"
 
-	para "check this place."
-	line "I'll go first."
+	para "おれはさきにいくぞ。"
 	done
 
 MahoganyMart1F_MapEvents:

@@ -236,195 +236,165 @@ Route25MistyLeavesMovement:
 	step_end
 
 Route25MistyDateText:
-	text "MISTY: Aww! Why"
-	line "did you have to"
+	text "カスミ:あっ！なんで"
+	line "じゃましにくるのよ！"
 
-	para "show up and bug us"
-	line "now?"
+	para "こういうひとのこと"
+	line "なんていうかしってる？"
 
-	para "Do you know what"
-	line "they call people"
-	cont "like you?"
-
-	para "Pests! You heard"
-	line "me right, pest!"
+	para "じゃまもの！そう"
+	line "あんたよ！"
 
 	para "…"
 
-	para "…Oh? Those BADGES"
-	line "you have… Are they"
-	cont "JOHTO GYM BADGES?"
+	para "…えっ？そのバッジ…"
+	line "ジョウトのバッジ？"
 
-	para "If you have eight,"
-	line "you must be good."
+	para "8つもあつめたなら"
+	line "かなりつよそうね。"
 
-	para "OK, then. Come to"
-	line "CERULEAN GYM."
-
-	para "I'll be happy to"
-	line "take you on."
-
-	para "I'm MISTY, the"
-	line "GYM LEADER in"
-	cont "CERULEAN."
+	para "よし ハナダジムに"
+	line "きなさい。まってるわ"
 	done
 
 SchoolboyDudleySeenText:
-	text "Beat the six of us"
-	line "trainers to win a"
-	cont "fabulous prize!"
+	text "6にんのトレーナーに"
+	line "かったらごうかしょうひん！"
 
-	para "Think you've got"
-	line "what it takes?"
+	para "ちょうせんするかい？"
 	done
 
 SchoolboyDudleyBeatenText:
-	text "Whoo! Good stuff."
+	text "わっ！やるじゃん！"
 	done
 
 SchoolboyDudleyAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "ぜんちからをつくした。"
+	line "くいはないよ。"
 	done
 
 LassEllenSeenText:
-	text "I'm second."
-	line "Now it's serious!"
+	text "ぼくが2にんめだ。"
+	line "ほんきでいくぞ！"
 	done
 
 LassEllenBeatenText:
-	text "How could I lose?"
+	text "なんでまけたんだ？"
 	done
 
 LassEllenAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "ぜんちからをつくした。"
+	line "くいはないよ。"
 	done
 
 SchoolboyJoeSeenText:
-	text "Here's No. 3!"
-	line "I won't be easy."
+	text "おれが3にんめだ！"
+	line "あまくないぜ。"
 	done
 
 SchoolboyJoeBeatenText:
-	text "Ow! Stomped flat!"
+	text "つうっ！やられた！"
 	done
 
 SchoolboyJoeAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "ぜんちからをつくした。"
+	line "くいはないよ。"
 	done
 
 LassLauraSeenText:
-	text "I'm No. 4!"
-	line "Getting tired?"
+	text "わたしが4にんめよ！"
+	line "つかれたかしら？"
 	done
 
 LassLauraBeatenText:
-	text "I lost too…"
+	text "わたしもまけ……"
 	done
 
 LassLauraAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "ぜんちからをつくした。"
+	line "くいはないよ。"
 	done
 
 CamperLloydSeenText:
-	text "OK! I'm No. 5."
-	line "I'll stomp you!"
+	text "よし！5にんめだ！"
+	line "おれがかってやる！"
 	done
 
 CamperLloydBeatenText:
-	text "Whoa! Too much."
+	text "うわ！つええ！"
 	done
 
 CamperLloydAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "ぜんちからをつくした。"
+	line "くいはないよ。"
 	done
 
 LassShannonSeenText:
-	text "I'm the last in"
-	line "line, but I tell"
-	cont "you, I'm tough!"
+	text "おれがさいごだが"
+	line "てごわいぜ！"
 	done
 
 LassShannonBeatenText:
-	text "You're kidding."
+	text "うそだろ。"
 	done
 
 LassShannonAfterBattleText:
-	text "I did my best."
-	line "I have no regrets."
+	text "ぜんちからをつくした。"
+	line "くいはないよ。"
 	done
 
 SupernerdPatSeenText:
-	text "Mufufufu…"
+	text "フフフフ……"
 
-	para "I have nothing to"
-	line "do with the six-"
-	cont "pack trainers."
+	para "あの6にんとはむかんけい。"
 
-	para "I waited here to"
-	line "beat you when you"
-
-	para "were tired out by"
-	line "all the battles."
+	para "つかれてるところを"
+	line "ねらってやったのさ！"
 	done
 
 SupernerdPatBeatenText:
-	text "Aren't you tired"
-	line "at all?"
+	text "ぜんぜんつかれてない？"
 	done
 
 SupernerdPatAfterBattleText:
-	text "I'm sorry… I won't"
-	line "cheat anymore…"
+	text "ごめんなさい……もう"
+	line "だましうちしないわ…"
 	done
 
 CooltrainermKevinNuggetText:
-	text "You took on one"
-	line "more battle than"
+	text "1にんおおくたたかったのに"
+	line "それでもかつとはね。"
 
-	para "you expected, but"
-	line "you won anyway."
-
-	para "As promised, you"
-	line "win a prize."
+	para "やくそくのしょうひんだよ！"
 	done
 
 CooltrainermKevinSeenText:
-	text "But after seeing"
-	line "how you battle, I"
+	text "きみのじつちからをみて"
+	line "じぶんもどこまで"
+	cont "やれるかためしたい。"
 
-	para "want to see how"
-	line "I'll fare."
-
-	para "How about it? Let"
-	line "me take you on."
+	para "ひとしょうぶたのむ！"
 	done
 
 CooltrainermKevinBeatenText:
-	text "I've never had a"
-	line "battle this good!"
+	text "こんなすごいしょうぶは"
+	line "はじめてだった！"
 	done
 
 CooltrainermKevinAfterBattleText:
-	text "That was a great"
-	line "battle!"
+	text "いいしょうぶだったよ！"
 
-	para "You and your #-"
-	line "MON are truly out-"
-	cont "standing!"
+	para "きみとポケモンは"
+	line "ほんとうにすばらしいな！"
 	done
 
 BillsHouseSignText:
-	text "SEA COTTAGE"
-	line "BILL'S HOUSE"
+	text "うみへんのこや"
+	line "マサキのいえ"
 	done
 
 UnusedBillsHouseSignText: ; unreferenced
-	text "BILL'S HOUSE"
+	text "マサキのいえ"
 	done
 
 Route25_MapEvents:

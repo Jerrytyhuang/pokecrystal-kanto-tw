@@ -61,161 +61,161 @@ Route20G1SeafoamIslandsSign:
 	jumptext Route20G1SeafoamIslandsSignText
 
 TrainerRoute20G1ASeenText:
-	text "The water is"
-	line "shallow here."
+	text "ここの みずは"
+	line "あさいんだよ。"
 	done
 
 TrainerRoute20G1ABeatenText:
-	text "Splash!"
+	text "バシャッ！"
 	done
 
 TrainerRoute20G1AAfterText:
-	text "I wish I could"
-	line "ride my #MON."
+	text "あたしも ポケモンに"
+	line "のって みたいな。"
 	done
 
 TrainerRoute20G1BSeenText:
-	text "SEAFOAM is a"
-	line "quiet getaway!"
+	text "ふたごじまは"
+	line "しずかな"
+	cont "バカンスに さいこう！"
 	done
 
 TrainerRoute20G1BBeatenText:
-	text "Quit it!"
+	text "やめてよお！"
 	done
 
 TrainerRoute20G1BAfterText:
-	text "There's a huge"
-	line "cavern underneath"
-	cont "this island."
+	text "この しまの したには"
+	line "おおきな どうくつが"
+	cont "あるんだよ。"
 	done
 
 TrainerRoute20G1CSeenText:
-	text "I love floating"
-	line "with the fishes!"
+	text "さかなと いっしょに"
+	line "ぷかぷか うかぶのすき"
 	done
 
 TrainerRoute20G1CBeatenText:
-	text "Yowch!"
+	text "いたっ！"
 	done
 
 TrainerRoute20G1CAfterText:
-	text "Want to float"
-	line "with me?"
+	text "いっしょに"
+	line "うかばないかい？"
 	done
 
 TrainerRoute20G1DSeenText:
-	text "Are you on"
-	line "vacation too?"
+	text "きみも"
+	line "バカンスかい？"
 	done
 
 TrainerRoute20G1DBeatenText:
-	text "No mercy"
-	line "at all!"
+	text "ようしゃ"
+	line "ないんだな！"
 	done
 
 TrainerRoute20G1DAfterText:
-	text "SEAFOAM used to"
-	line "be a single"
-	cont "island!"
+	text "ふたごじまは むかし"
+	line "ひとつの しまだった！"
 	done
 
 TrainerRoute20G1ESeenText:
-	text "Check out my buff"
-	line "physique!"
+	text "オレの きたえた"
+	line "からだを みろ！"
 	done
 
 TrainerRoute20G1EBeatenText:
-	text "Wimpy!"
+	text "よわっちい！"
 	done
 
 TrainerRoute20G1EAfterText:
-	text "I should've been"
-	line "buffing up my"
-	cont "#MON, not me!"
+	text "じぶん じゃなく"
+	line "ポケモンを きたえる"
+	cont "べきだったぜ！"
 	done
 
 TrainerRoute20G1FSeenText:
-	text "Why are you"
-	line "riding a #MON?"
-	cont "Can't you swim?"
+	text "なんで ポケモンに"
+	line "のってるんだ？"
+	cont "およげないのか？"
 	done
 
 TrainerRoute20G1FBeatenText:
-	text "Ouch!"
-	line "Torpedoed!"
+	text "うわっ！"
+	line "ぎょらいに あたった！"
 	done
 
 TrainerRoute20G1FAfterText:
-	text "Riding a #MON"
-	line "sure looks fun!"
+	text "ポケモンに のるの"
+	line "たのしそうだな！"
 	done
 
 TrainerRoute20G1GSeenText:
-	text "I rode my bird"
-	line "#MON here!"
+	text "とりポケモンに のって"
+	line "ここまで"
+	cont "きたのよ！"
 	done
 
 TrainerRoute20G1GBeatenText:
-	text "Oh"
-	line "no!"
+	text "ああっ"
+	line "だめっ！"
 	done
 
 TrainerRoute20G1GAfterText:
-	text "My birds can't"
-	line "FLY me back!"
+	text "この こじゃ"
+	line "そらをとぶで"
+	cont "かえれないよ！"
 	done
 
 TrainerRoute20G1HSeenText:
-	text "My boy friend"
-	line "gave me big"
-	cont "pearls!"
+	text "かれしに おおきな"
+	line "しんじゅを もらったの！"
 	done
 
 TrainerRoute20G1HBeatenText:
-	text "Don't touch"
-	line "my pearls!"
+	text "しんじゅに"
+	line "さわらないで！"
 	done
 
 TrainerRoute20G1HAfterText:
-	text "Will my pearls"
-	line "grow bigger"
-	cont "inside CLOYSTER?"
+	text "しんじゅを パルシェンに"
+	line "いれたら おおきく"
+	cont "なるのかな？"
 	done
 
 TrainerRoute20G1ISeenText:
-	text "I swam here from"
-	line "CINNABAR ISLAND!"
+	text "グレンタウンから"
+	line "およいできたんだ！"
 	done
 
 TrainerRoute20G1IBeatenText:
-	text "I'm so"
-	line "disappointed!"
+	text "ああっ"
+	line "がっかりだ！"
 	done
 
 TrainerRoute20G1IAfterText:
-	text "#MON have taken"
-	line "over an abandoned"
-	cont "mansion on"
-	cont "CINNABAR!"
+	text "グレンに ある やしき"
+	line "いまは ポケモンが"
+	cont "すみついてるらしい！"
 	done
 
 TrainerRoute20G1JSeenText:
-	text "CINNABAR, in the"
-	line "west, has a LAB"
-	cont "for #MON."
+	text "にしの グレンタウンに"
+	line "ポケモンけんきゅうじょ"
+	cont "が あるよ。"
 	done
 
 TrainerRoute20G1JBeatenText:
-	text "Wait a minute!"
+	text "ちょっと まて！"
 	done
 
 TrainerRoute20G1JAfterText:
-	text "CINNABAR is a"
-	line "volcanic island!"
+	text "グレンは かざんが"
+	line "ある しまなんだ！"
 	done
 
 Route20G1SeafoamIslandsSignText:
-	text "SEAFOAM ISLANDS"
+	text "ふたごじま"
 	done
 Route20Gen1_MapEvents:
 	db 0, 0 ; filler

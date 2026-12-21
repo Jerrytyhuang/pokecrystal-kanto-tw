@@ -19,15 +19,11 @@ Kyle:
 	end
 
 VioletKylesHousePokefanMText:
-	text "A #MON you get"
-	line "in a trade grows"
-	cont "quickly."
-
-	para "But if you don't"
-	line "have the right GYM"
-
-	para "BADGE, they may"
-	line "disobey you."
+	text "こうかんでもらった"
+	line "ポケモンはよくそだつ。"
+	para "でもあうバッジが"
+	line "ないと"
+	cont "いうこときかないかも。"
 	done
 
 VioletKylesHouse_MapEvents:

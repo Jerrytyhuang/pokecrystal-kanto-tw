@@ -26,52 +26,39 @@ AzaleaPokecenter1FPokefanFScript:
 	jumptextfaceplayer AzaleaPokecenter1FPokefanFText
 
 AzaleaPokecenter1FGentlemanText:
-	text "Do your #MON"
-	line "know HM moves?"
-
-	para "Those moves can"
-	line "be used even if"
-
-	para "your #MON has"
-	line "fainted."
+	text "ポケモンに"
+	line "ひでんワザを"
+	para "おぼえさせてる？"
+	line "ひんしの"
+	cont "ポケモンでも"
 	done
 
 AzaleaPokecenter1FUnusedText: ; unreferenced
-	text "This BILL guy"
-	line "created the system"
-
-	para "for storing"
-	line "#MON in a PC."
-
-	para "BILL's PC can"
-	line "store up to 20"
-	cont "#MON per BOX."
+	text "つかえるんだぞ。"
+	line "ポケモンをパソコンに"
+	cont "あずけるしくみを"
+	cont "つくったのは"
+	para "マサキさんってひと。"
+	line "マサキのパソコンは"
+	cont "１つのボックスに"
 	done
 
 AzaleaPokecenter1FFishingGuruText:
-	text "BILL's PC can"
-	line "store up to 20"
-	cont "#MON per BOX."
+	text "２０ぴきあずけられる"
+	line "マサキのパソコンは"
+	cont "１つのボックスに"
 	done
 
 AzaleaPokecenter1FPokefanFText:
-	text "Do you know about"
-	line "APRICORNS?"
-
-	para "Crack one open,"
-	line "hollow it out and"
-
-	para "fit it with a"
-	line "special device."
-
-	para "Then you can catch"
-	line "#MON with it."
-
-	para "Before # BALLS"
-	line "were invented,"
-
-	para "everyone used"
-	line "APRICORNS."
+	text "２０ぴきあずけられる"
+	para "ぼんぐりは"
+	line "しっているかい？"
+	cont "わってなかをくりぬき"
+	para "とくべつなしかけを"
+	line "つけると"
+	para "ポケモンがつかまる"
+	line "ボールになるんだ。"
+	cont "ボールができるまえは"
 	done
 
 AzaleaPokecenter1F_MapEvents:

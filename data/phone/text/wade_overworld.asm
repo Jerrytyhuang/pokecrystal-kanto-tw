@@ -1,70 +1,60 @@
 WadeAskNumber1Text:
-	text "You're awesome!"
-	line "I like you!"
+	text "きみすごいな！"
+	line "きにいったよ！"
 
-	para "I look for #MON"
-	line "here every day."
+	para "まいにちここでポケモン"
+	line "をさがしてるんだ。"
 
-	para "When I'm in the"
-	line "grass, I find all"
-	cont "kinds of BERRIES."
+	para "くさむらをあるいてると"
+	line "よくきのみが"
+	cont "。"
 
-	para "If you'd like,"
-	line "I'll share some."
-
-	para "Could I get your"
-	line "phone number?"
+	para "よかったらわけて"
+	line "あげる。ばんごうを"
+	cont "おしえてくれる？"
 	done
 
 WadeAskNumber2Text:
-	text "When I'm in the"
-	line "grass, I find all"
-	cont "kinds of BERRIES."
+	text "くさむらをあるいてると"
+	line "よくきのみが"
+	cont "。"
 
-	para "If you'd like,"
-	line "I'll share some."
-
-	para "Could I get your"
-	line "phone number?"
+	para "よかったらわけて"
+	line "あげる。ばんごうを"
+	cont "おしえてくれる？"
 	done
 
 WadeNumberAcceptedText:
-	text "You'll hear from"
-	line "me as soon as I"
-
-	para "find anything that"
-	line "you might like."
+	text "いいものをみつけ"
+	line "たらすぐにでんわ"
+	cont "するからね。"
 	done
 
 WadeNumberDeclinedText:
-	text "Oh well. Don't be"
-	line "shy if you want to"
-	cont "get my number."
+	text "そうか。またほしく"
+	line "なったらえんりょ"
+	cont "なくいってね。"
 	done
 
 WadePhoneFullText:
-	text "Your phone list"
-	line "has no room for my"
-	cont "number."
+	text "でんわちょうにこれいじ"
+	line "ょうはいらない"
+	cont "みたいだね。"
 	done
 
 WadeRematchText:
-	text "I was waiting for"
-	line "you. Let's battle!"
+	text "まってたよ！"
+	line "しょうぶしようぜ！"
 	done
 
 WadeGiftText:
-	text "Good to see you!"
-	line "See? This is what"
-
-	para "I found."
-	line "It's for you!"
+	text "あえてよかった！"
+	line "これがみつけたやつ"
+	cont "きみにあげるよ！"
 	done
 
 WadePackFullText:
-	text "Oops, your PACK's"
-	line "full. Too bad."
-
-	para "You should come"
-	line "back for it later."
+	text "あら バッグが"
+	line "いっぱいだね。"
+	cont "またあとできてね。"
 	done

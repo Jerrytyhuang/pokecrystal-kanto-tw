@@ -19,25 +19,20 @@ VermilionMartG1CooltrainerFScript:
 	jumptextfaceplayer VermilionMartG1CooltrainerFScriptText
 
 VermilionMartG1CooltrainerMScriptText:
-	text "There are evil"
-	line "people who will"
-	cont "use #MON for"
-	cont "criminal acts."
-	para "TEAM ROCKET"
-	line "traffics in rare"
-	cont "#MON."
-	para "They also abandon"
-	line "#MON that they"
-	cont "consider not to"
-	cont "be popular or"
-	cont "useful."
+	text "ポケモンを あくことに"
+	line "つかう やつが いるの。"
+	para "ロケットだんは レアな"
+	line "ポケモンを ばいばいする"
+	para "にんきのない つかえない"
+	line "ポケモンは"
+	cont "すてちゃうん だって。"
 	done
 
 VermilionMartG1CooltrainerFScriptText:
-	text "I think #MON"
-	line "can be good or"
-	cont "evil. It depends"
-	cont "on the trainer."
+	text "ポケモンに よいあくい"
+	line "も ないとおもうの。"
+	cont "トレーナーの あつかい"
+	cont "しだい よね。"
 	done
 VermilionMartEra1_MapEvents:
 	db 0, 0 ; filler

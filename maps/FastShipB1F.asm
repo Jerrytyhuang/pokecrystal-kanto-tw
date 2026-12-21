@@ -219,231 +219,206 @@ FastShipB1FSailorBlocksLeftMovement:
 	step_end
 
 FastShipB1FOnDutySailorText:
-	text "Hey, kid. Could I"
-	line "get you to look"
-	cont "for my buddy?"
+	text "おい ぼうず"
+	line "あいぼうを"
+	cont "さがしてくれないか？"
 
-	para "He's goofing off"
-	line "somewhere, that"
-	cont "lazy bum!"
+	para "どこかでサボってる"
+	line "はずなんだ"
+	cont "まったくナマケモノだ"
 
-	para "I want to go find"
-	line "him, but I'm on"
-	cont "duty right now."
+	para "さがしにいきたいが"
+	line "みはりちゅうなんだ。"
 	done
 
 FastShipB1FOnDutySailorRefusedText:
-	text "Oh, gee…"
+	text "やれやれ……"
 
-	para "The CAPTAIN will"
-	line "be furious…"
+	para "せんちょうに"
+	line "おこられるぞ……"
 	done
 
 FastShipB1FOnDutySailorThanksText:
-	text "Thanks, kid!"
-	line "I chewed him out"
-
-	para "good so he'll quit"
-	line "slacking off!"
+	text "ありがとう ぼうず！"
+	line "しっかりしかって"
+	cont "おいたから"
+	cont "もうサボらんぞ！"
 	done
 
 FastShipB1FOnDutySailorSawLittleGirlText:
-	text "A little girl?"
+	text "おんなのこかい？"
 
-	para "I may have seen"
-	line "her go by here."
+	para "さっきここを"
+	line "とおっていったぞ。"
 	done
 
 FastShipB1FOnDutySailorDirectionsText:
-	text "The dining room is"
-	line "up ahead."
+	text "このさきはしょくどう"
 
-	para "The stairs at the"
-	line "end lead to the"
-	cont "CAPTAIN's cabin."
+	para "おくのかいだんから"
+	line "せんちょうしつだぞ。"
 	done
 
 SailorJeffSeenText:
-	text "Nothing beats a"
-	line "battle when I'm"
-	cont "on my break."
+	text "きゅうけいちゅうの"
+	line "しょうぶはさいこうだ"
 	done
 
 SailorJeffBeatenText:
-	text "Win or lose, my"
-	line "break's over!"
+	text "かってもまけても"
+	line "きゅうけいはおわりだ"
 	done
 
 SailorJeffAfterBattleText:
-	text "I guess I can't"
-	line "win if I don't get"
-	cont "serious."
+	text "ほんきじゃないと"
+	line "かてないな。"
 	done
 
 PicnickerDebraSeenText:
-	text "I'm so bored."
-	line "Want to battle?"
+	text "たいくつだな。"
+	line "しょうぶするか？"
 	done
 
 PicnickerDebraBeatenText:
-	text "Yow! You're too"
-	line "strong!"
+	text "わあ！つよいな！"
 	done
 
 PicnickerDebraAfterBattleText:
-	text "SAFFRON, CELADON…"
-	line "I hear there are"
-
-	para "many big cities"
-	line "in KANTO."
+	text "ヤマブキにタマムシ…"
+	line "カントーには"
+	cont "おおきなまちがおおいな"
 	done
 
 JugglerFritzSeenText:
-	text "Urrf…"
-	line "I'm seasick!"
+	text "うう……"
+	line "ふなよいだ……"
 	done
 
 JugglerFritzBeatenText:
-	text "I can't move any-"
-	line "more…"
+	text "うごけないよ……"
 	done
 
 JugglerFritzAfterBattleText:
-	text "No more ships for"
-	line "me. Next time,"
-
-	para "I'm taking the"
-	line "MAGNET TRAIN."
+	text "もうふねはこりごりだ"
+	line "つぎはリニアに"
+	cont "のるぞ！"
 	done
 
 SailorGarrettSeenText:
-	text "This is where we"
-	line "sailors work!"
+	text "ここはふなのりの"
+	line "しごとばだぞ！"
 	done
 
 SailorGarrettBeatenText:
-	text "I lost on my home"
-	line "field…"
+	text "ホームで"
+	line "まけるなんて……"
 	done
 
 SailorGarrettAfterBattleText:
-	text "We get different"
-	line "passengers from"
-
-	para "VERMILION CITY to"
-	line "OLIVINE CITY."
+	text "クチバからアサギへ"
+	line "いくときはきゃくも"
+	cont "かわるんだぜ。"
 	done
 
 FisherJonahSeenText:
-	text "Even though we're"
-	line "out on the sea, I"
-	cont "can't fish!"
+	text "うみのうえなのに"
+	line "つりができない！"
 
-	para "This is boring!"
-	line "Let's battle!"
+	para "つまらん！しょうぶだ"
+	line "！"
 	done
 
 FisherJonahBeatenText:
-	text "I… I'm not bored"
-	line "anymore…"
+	text "た たいくつじゃない"
 	done
 
 FisherJonahAfterBattleText:
-	text "I plan to fish off"
-	line "VERMILION's pier."
+	text "クチバについたら"
+	line "ふねばでつるぞ。"
 	done
 
 BlackbeltWaiSeenText:
-	text "I'm building up my"
-	line "legs by bracing"
-
-	para "against the ship's"
-	line "rocking!"
+	text "ふねのゆれにたえて"
+	line "あしこしを"
+	cont "きたえているぞ！"
 	done
 
 BlackbeltWaiBeatenText:
-	text "Rocked and rolled"
-	line "over!"
+	text "めがまわるー！"
 	done
 
 BlackbeltWaiAfterBattleText:
-	text "I couldn't find"
-	line "the KARATE KING in"
-	cont "JOHTO."
+	text "ジョウトにカラテおう"
+	line "がいなかったんだ。"
 
-	para "He's supposed to"
-	line "be training in a"
-	cont "cave somewhere."
+	para "どうくつでしゅぎょう"
+	line "してるらしいぞ。"
 	done
 
 SailorKennethSeenText:
-	text "I'm a sailor man!"
+	text "ふなのりだが"
 
-	para "But I'm training"
-	line "#MON, so I can"
-	cont "become the CHAMP!"
+	para "ポケモンもそだてて"
+	line "めざせチャンピオンだ"
+	cont "まだしゅぎょうが"
 	done
 
 SailorKennethBeatenText:
-	text "My lack of train-"
-	line "ing is obvious…"
+	text "たりないなあ……"
+	line "バッジが８こ！"
 	done
 
 SailorKennethAfterBattleText:
-	text "Eight BADGES!"
-	line "They must prove"
+	text "ジムリーダーに"
+	line "かったあかしだな。"
+	cont "つよいわけだ！"
 
-	para "that you've beaten"
-	line "GYM LEADERS."
-
-	para "No wonder you're"
-	line "so good!"
+	para "せいとには"
 	done
 
 TeacherShirleySeenText:
-	text "Don't lay a finger"
-	line "on my students!"
+	text "てをださせないぞ！"
+	line "きゃあ！"
 	done
 
 TeacherShirleyBeatenText:
-	text "Aaack!"
+	text "キキョウのはずれの"
 	done
 
 TeacherShirleyAfterBattleText:
-	text "We're on a field"
-	line "trip to the RUINS"
-	cont "outside VIOLET."
+	text "いせきへけんがくに"
+	line "いくのよ。"
+	cont "アルフのいせきを"
 	done
 
 SchoolboyNateSeenText:
-	text "Do you know the"
-	line "RUINS OF ALPH?"
+	text "しってるかい？"
+	line "うわっ！"
 	done
 
 SchoolboyNateBeatenText:
-	text "Yaargh!"
+	text "いせきのなかで"
 	done
 
 SchoolboyNateAfterBattleText:
-	text "Radios pick up"
-	line "strange signals"
-	cont "inside the RUINS."
+	text "ラジオをきくとへんな"
+	line "でんぱがきこえるぞ。"
+	cont "アルフのいせきに"
 	done
 
 SchoolboyRickySeenText:
-	text "There are some odd"
-	line "stone panels in"
-	cont "the RUINS OF ALPH."
+	text "へんなせきばんの"
+	line "パズルがあるの。"
 	done
 
 SchoolboyRickyBeatenText:
-	text "I was done in!"
+	text "ボロまけだ！"
 	done
 
 SchoolboyRickyAfterBattleText:
-	text "I read that there"
-	line "are four of those"
-	cont "stone panels."
+	text "ほんによったら"
+	line "そのせきばんは"
+	cont "ぜんぶで４まいあるぞ"
 	done
 
 FastShipB1F_MapEvents:

@@ -58,114 +58,110 @@ SSAnneB1FG1MaxPotion:
 	itemball MAX_POTION
 
 TrainerSSAnneB1FG1SailorASeenText:
-	text "You know what they"
-	line "say about sailors"
-	cont "and fighting!"
+	text "ふなのりと けんかの"
+	line "はなしを しってるか！"
 	done
 
 TrainerSSAnneB1FG1SailorABeatenText:
-	text "Right! Good fight,"
-	line "mate!"
+	text "そのとおりだ！"
+	line "いいしょうぶ だぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorAAfterText:
-	text "Haha! Want to be a"
-	line "sailor, mate?"
+	text "はは！ ふなのりに"
+	line "なりたいか？"
 	done
 
 TrainerSSAnneB1FG1SailorBSeenText:
-	text "My sailor's pride"
-	line "is at stake!"
+	text "ふなのりの プライドに"
+	line "かけて まけんぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorBBeatenText:
-	text "Your spirit sank"
-	line "me!"
+	text "きみの とうしに"
+	line "しずめられたよ！"
 	done
 
 TrainerSSAnneB1FG1SailorBAfterText:
-	text "Did you see the"
-	line "FISHING GURU in"
-	cont "VERMILION CITY?"
+	text "クチバの つりおやじに"
+	line "あったか？"
+	cont "？"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
-	text "Us sailors have"
-	line "#MON too!"
+	text "ふなのりだって"
+	line "ポケモンを もってるぞ"
 	done
 
 TrainerSSAnneB1FG1SailorCBeatenText:
-	text "OK, you're not"
-	line "bad."
+	text "なるほど "
+	line "なかなか やるな。"
 	done
 
 TrainerSSAnneB1FG1SailorCAfterText:
-	text "We caught all our"
-	line "#MON while out"
-	cont "at sea!"
+	text "オレたちの ポケモンは"
+	line "みんな うみで つったぞ"
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
-	text "I like feisty kids"
-	line "like you!"
+	text "げんきな こぞうは"
+	line "すきだぜ！"
+	cont "！"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:
-	text "Argh! Lost it!"
+	text "あっ！"
+	line "まけたあ！"
 	done
 
 TrainerSSAnneB1FG1SailorDAfterText:
-	text "Sea #MON live"
-	line "in deep water."
-	cont "You'll need a ROD!"
+	text "うみの ポケモンは"
+	line "ふかいところに いる。"
+	cont "つりざおが いるぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorESeenText:
-	text "Matey, you're"
-	line "walking the plank"
-	cont "if you lose!"
+	text "まけたら ふねから"
+	line "ほうりだすぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorEBeatenText:
-	text "Argh! Beaten by a"
-	line "kid!"
+	text "あっ！"
+	line "こぞうに まけた！"
 	done
 
 TrainerSSAnneB1FG1SailorEAfterText:
-	text "Jellyfish"
-	line "sometimes drift"
-	cont "into the ship."
+	text "クラゲが ときどき"
+	line "ふねに ながれてくる。"
 	done
 
 TrainerSSAnneB1FG1FisherSeenText:
-	text "Hello stranger!"
-	line "Stop and chat!"
-	para "All my #MON are"
-	line "from the sea!"
+	text "やあ たびのひと！"
+	line "はなしを しようよ！"
+	para "オレの ポケモンは"
+	line "みんな うみの こだ！"
 	done
 
 TrainerSSAnneB1FG1FisherBeatenText:
-	text "Darn! I let that"
-	line "one get away!"
+	text "くそっ！"
+	line "にがしちまった！"
 	done
 
 TrainerSSAnneB1FG1FisherAfterText:
-	text "I was going to"
-	line "make you my"
-	cont "assistant too!"
+	text "じょてに してやろうと"
+	line "おもっていたのに！"
 	done
 
 SSAnneB1FG1SuperNerdScriptText:
-	text "My buddy, MACHOKE,"
-	line "is super strong!"
-	para "He has enough"
-	line "STRENGTH to move"
-	cont "big rocks!"
+	text "あいぼうの ゴーリキー"
+	line "ちからが つよいんだ！"
+	para "かいりきで おおきな"
+	line "いわも おせるぞ！"
 	done
 
 SSAnneB1FG1MachokeText:
-	text "MACHOKE: Gwoh!"
-	line "Goggoh!"
+	text "ゴーリキー「グオッ！"
+	line "ググオッ！"
 	done
 SSAnneB1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

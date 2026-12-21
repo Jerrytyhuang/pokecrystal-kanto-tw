@@ -317,250 +317,206 @@ RocketBaseRivalShovesPlayerMovement:
 	step_end
 
 LanceGetPasswordText:
-	text "LANCE: It takes"
-	line "two passwords to"
+	text "ワタル「ボスの へやに"
+	line "はいるには パスワード"
 
-	para "get into the"
-	line "boss's quarters."
+	para "が ふたつ いる。"
+	line "したっぱの ほんの"
 
-	para "Those passwords"
-	line "are known only to"
-	cont "a few ROCKETS."
+	para "いちぶしか しらない。"
+	line "そいつが おしえて"
 
-	para "That ROCKET there"
-	line "very graciously"
-	cont "told me so."
-
-	para "<PLAY_G>, let's go"
-	line "get the passwords."
+	para "<PLAY_G> いくぞ！"
+	line "いこう！"
 	done
 
 TeamRocketBaseB3FRocketText:
-	text "Urrggh… The guy"
-	line "in the cape is"
-	cont "incredibly tough…"
+	text "くそっ… マントの"
+	line "やつは つよすぎた…"
 	done
 
 RocketBaseRivalText:
 	text "…"
 
-	para "Didn't I tell you"
-	line "that I was going"
+	para "ロケットだんを つぶす"
+	line "って いったよな？"
 
-	para "to destroy TEAM"
-	line "ROCKET?"
+	para "…おしえろ あの"
+	line "ドラゴンを つかう"
+	cont "マントのやつ だれだ？"
 
-	para "…Tell me, who was"
-	line "the guy in the"
+	para "おれの ポケモンじゃ"
+	line "ぜんぜん はがたたねえ"
 
-	para "cape who used"
-	line "dragon #MON?"
+	para "まけるのは いい。"
+	line "もっと つよいやつを"
+	cont "つかまえれば いい。"
 
-	para "My #MON were no"
-	line "match at all."
+	para "きになるのは あいつの"
+	line "ことば だ…"
 
-	para "I don't care that"
-	line "I lost. I can beat"
+	para "あいと しんらいが"
+	line "たりない だと。"
 
-	para "him by getting"
-	line "stronger #MON."
+	para "あんな あまいこという"
+	line "やつに まけるなんて"
+	cont "はらが たつぜ！"
 
-	para "It's what he said"
-	line "that bothers me…"
-
-	para "He told me that"
-	line "I don't love and"
-
-	para "trust my #MON"
-	line "enough."
-
-	para "I'm furious that I"
-	line "lost to a bleeding"
-	cont "heart like him."
-
-	para "…Humph! I don't"
-	line "have the time for"
-	cont "the likes of you!"
+	para "…ふん！ おまえなんか"
+	line "かまって られねえ！"
 	done
 
 ExecutiveM4BeforeText:
-	text "What? Who are you?"
-	line "This is the office"
+	text "なんだ？ だれだ？"
+	line "ここは ボス サカキの"
+	cont "オフィス だ。"
 
-	para "of our leader,"
-	line "GIOVANNI."
+	para "3ねんまえに かいさん"
+	line "して しゅぎょうちゅう"
 
-	para "Since disbanding"
-	line "TEAM ROCKET three"
+	para "いつか もどって"
+	line "しきを とると"
+	cont "しんじて いる。"
 
-	para "years ago, he has"
-	line "been in training."
+	para "だから ここを"
+	line "まもって いるのだ。"
 
-	para "But we're certain"
-	line "he will be back"
-
-	para "some day to assume"
-	line "command again."
-
-	para "That's why we're"
-	line "standing guard."
-
-	para "I won't let any-"
-	line "one disturb this"
-	cont "place!"
+	para "だれにも じゃまは"
+	line "させない ぞ！"
 	done
 
 ExecutiveM4BeatenText:
-	text "I… I couldn't do a"
-	line "thing…"
+	text "な… なにも"
+	line "できなかった…"
 
-	para "GIOVANNI, please"
-	line "forgive me…"
+	para "サカキさま "
+	line "おゆるし ください…"
 	done
 
 ExecutiveM4AfterText:
-	text "No, I can't let"
-	line "this affect me."
+	text "くそっ まけてる"
+	line "ばあいじゃない。"
 
-	para "I have to inform"
-	line "the others…"
+	para "ほかの なかまに"
+	line "しらせないと…"
 	done
 
 RocketBaseMurkrowText:
-	text "MURKROW: The"
-	line "password is…"
+	text "ヤミカラス「パスワード"
 
-	para "HAIL GIOVANNI."
+	para "サカキ ばんざい。"
 	done
 
 GruntF5SeenText:
-	text "Do I know the"
-	line "password?"
+	text "パスワード しってるか"
 
-	para "Maybe."
+	para "さあな。"
 
-	para "But no weakling's"
-	line "going to get it!"
+	para "よわいやつには"
+	line "おしえない ぞ！"
 	done
 
 GruntF5BeatenText:
-	text "All right. Stop."
-	line "I'll tell you."
+	text "わかった わかった。"
+	line "おしえて やるよ。"
 	done
 
 GruntF5AfterBattleText:
-	text "The password to"
-	line "the boss's room is"
+	text "ボスの へやは…"
 
-	para "SLOWPOKETAIL."
+	para "ヤドンのしっぽ だ。"
 
-	para "But it's useless"
-	line "unless you have"
-	cont "two passwords."
+	para "ただし ひとつじゃ"
+	line "ひらかない ぞ。"
 	done
 
 GruntM28SeenText:
-	text "Hyuck-hyuck-hyuck!"
+	text "ヒヒヒ！"
 
-	para "You're challenging"
-	line "me to a battle?"
+	para "おれに いどむのか？"
 
-	para "Hah! You're nuts,"
-	line "but you have guts!"
+	para "ハハッ！ ムチャだが"
+	line "どきょうは あるな！"
 
-	para "I like that!"
+	para "きにいった ぞ！"
 
-	para "If you can beat"
-	line "me, I'll tell you"
-
-	para "a password to the"
-	line "boss's room!"
+	para "おれに かったら"
+	line "パスワードを"
+	cont "おしえて やるぜ！"
 	done
 
 GruntM28BeatenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "You're good!"
+	text "ヒヒヒ！"
+	line "やるじゃ ねえか！"
 	done
 
 GruntM28AfterBattleText:
-	text "Hyuck-hyuck-hyuck!"
+	text "ヒヒヒ！"
 
-	para "The password to"
-	line "the boss's room…"
+	para "パスワードは…"
 
-	para "Uh…, I think it is"
-	line "RATICATE TAIL."
+	para "えーっと…"
+	line "ラッタのしっぽ だ。"
 	done
 
 ScientistRossSeenText:
-	text "I used to work for"
-	line "SILPH, but now I"
+	text "もとは シルフにいたが"
+	line "いまは ロケットだんの"
+	cont "けんきゅういん さ。"
 
-	para "run research for"
-	line "TEAM ROCKET."
-
-	para "A meddlesome child"
-	line "like you needs to"
-	cont "be punished."
+	para "せわやきの こどもは"
+	line "おしおき してやる。"
 	done
 
 ScientistRossBeatenText:
-	text "A mere tactical"
-	line "error cost me…"
+	text "さくせんの ミスで"
+	line "まけた だけだ…"
 	done
 
 ScientistRossAfterBattleText:
-	text "A radio signal"
-	line "that drives #-"
-	cont "MON mad…"
+	text "ポケモンを あばれさす"
+	line "でんぱ…"
 
-	para "My experiment is a"
-	line "complete success."
+	para "じっけんはだいせいこう"
+	line "だった ぞ。"
 
-	para "My promotion is"
-	line "assured. This loss"
-
-	para "means absolutely"
-	line "nothing."
+	para "しゅっせ まちがいなし"
+	line "まけたのは いいさ。"
 	done
 
 ScientistMitchSeenText:
-	text "I don't care that"
-	line "#MON are hurt"
-	cont "by our experiment."
+	text "ポケモンが どうなろう"
+	line "と しったことか"
+	cont "な。"
 	done
 
 ScientistMitchBeatenText:
-	text "Thinking is my"
-	line "strong suit, not"
-	cont "battling."
+	text "かんがえるのが とくい"
+	line "しょうぶは べつさ。"
 	done
 
 ScientistMitchAfterBattleText:
-	text "If we turn up the"
-	line "power of our radio"
+	text "この でんぱを ぜんこく"
+	line "に ながしたら…"
 
-	para "signal for broad-"
-	line "cast nationwide…"
-
-	para "The very thought"
-	line "excites me!"
+	para "かんがえる だけで"
+	line "ワクワク するぞ！"
 	done
 
 TeamRocketBaseB3FLockedDoorNeedsPasswordText:
-	text "The door's closed…"
+	text "とびらが しまってる…"
 
-	para "It needs two"
-	line "passwords to open."
+	para "ふたつの パスワードが"
+	line "ひつよう だ。"
 	done
 
 TeamRocketBaseB3FLockedDoorOpenSesameText:
-	text "The door's closed…"
+	text "とびらが しまってる…"
 
-	para "<PLAYER> entered"
-	line "the two passwords."
+	para "<PLAYER>は パスワード"
+	line "を ふたつ いれた。"
 
-	para "The door opened!"
+	para "とびらが あいた！"
 	done
 
 TeamRocketBaseB3F_MapEvents:

@@ -32,31 +32,25 @@ DarkCaveBlackthornEntranceTMSnore:
 	itemball TM_SNORE
 
 DarkCaveBlackthornEntrancePharmacistText1:
-	text "Whoa! You startled"
-	line "me there!"
+	text "うわっ！おどろかせや"
+	line "がって！"
 
-	para "I had my BLACK-"
-	line "GLASSES on, so I"
+	para "くろいメガネのせいで"
+	line "きづかなかったぜ。"
 
-	para "didn't notice you"
-	line "at all."
+	para "ここでなんしてるかって"
 
-	para "What am I doing"
-	line "here?"
+	para "こまかいことは"
+	line "きにするなよ。"
 
-	para "Hey, don't you"
-	line "worry about it."
-
-	para "I'll give you a"
-	line "pair of BLACK-"
-	cont "GLASSES, so forget"
-	cont "you saw me, OK?"
+	para "このくろいメガネやる"
+	line "からオレをみなかった"
+	cont "ことにしろよ？"
 	done
 
 DarkCaveBlackthornEntrancePharmacistText2:
-	text "BLACKGLASSES ups"
-	line "the power of dark-"
-	cont "type moves."
+	text "くろいメガネはあくわざの"
+	line "いちからをあげるぞ。"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

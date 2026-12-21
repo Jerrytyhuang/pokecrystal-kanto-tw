@@ -1,10 +1,10 @@
-	db "SUPERPOWER@" ; species name
-	dw 411, 1550 ; height, weight
+	db "かいりき@" ; species name
+	dw 15, 705 ; height (dm), weight (hg)
 
-	db   "This tough #MON"
-	next "always stays in"
-	next "the zone. Its"
+	db   "このたくましい"
+	next "ポケモンはいつも"
+	next "ベストコンディション。"
 
-	page "muscles become"
-	next "thicker after"
-	next "every battle.@"
+	page "たたかうたびに"
+	next "きんにくがさらに"
+	next "かたくなっていく。@"

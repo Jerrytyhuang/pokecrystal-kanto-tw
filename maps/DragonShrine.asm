@@ -272,9 +272,9 @@ DragonShrineQuestion1_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "Pal@"
-	db "Underling@"
-	db "Friend@"
+	db "あいぼう@"
+	db "ぶか@"
+	db "ともだち@"
 
 DragonShrineQuestion2_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -285,9 +285,9 @@ DragonShrineQuestion2_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "Strategy@"
-	db "Raising@"
-	db "Cheating@"
+	db "さくせん@"
+	db "そだてかた@"
+	db "ずる@"
 
 DragonShrineQuestion3_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -298,9 +298,9 @@ DragonShrineQuestion3_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "Weak person@"
-	db "Tough person@"
-	db "Anybody@"
+	db "よわいひと@"
+	db "つよいひと@"
+	db "だれでも@"
 
 DragonShrineQuestion4_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -311,9 +311,9 @@ DragonShrineQuestion4_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "Love@"
-	db "Violence@"
-	db "Knowledge@"
+	db "あいじょう@"
+	db "ぼうりょく@"
+	db "ちしき@"
 
 DragonShrineQuestion5_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -324,9 +324,9 @@ DragonShrineQuestion5_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "Tough@"
-	db "Both@"
-	db "Weak@"
+	db "つよいほう@"
+	db "どちらも@"
+	db "よわいほう@"
 
 DragonShrinePlayerWalkInMovement:
 	slow_step UP
@@ -392,263 +392,227 @@ DragonShrineClairWalkOutMovement:
 	step_end
 
 DragonShrineElderGreetingText:
-	text "Hm… Good to see"
-	line "you here."
+	text "うむ…よくここへ"
+	line "まいったな。"
 
-	para "No need to explain"
-	line "why you came."
+	para "りゆうはいわずとも"
+	line "わかっておる。"
 
-	para "CLAIR sent you"
-	line "here, didn't she?"
+	para "イブキにたのまれて"
+	line "きたのであろう？"
 
-	para "That girl is a"
-	line "handful…"
+	para "あのこもこまった"
+	line "むすめじゃ…"
 
-	para "I am sorry, but I"
-	line "must test you."
+	para "すまぬがテストを"
+	line "させてもらうぞ。"
 
-	para "Not to worry, you"
-	line "are to answer only"
-	cont "a few questions."
+	para "いくつかしつもんに"
+	line "こたえるだけでよい。"
 
-	para "Ready?"
+	para "よいかな？"
 	done
 
 DragonShrineQuestion1Text:
-	text "What are #MON"
-	line "to you?"
+	text "おまえにとって"
+	line "ポケモンとはなんだ？"
 	done
 
 DragonShrineQuestion2Text:
-	text "What helps you to"
-	line "win battles?"
+	text "しょうぶにかつのに"
+	line "たすけになるものは？"
 	done
 
 DragonShrineQuestion3Text:
-	text "What kind of"
-	line "trainer do you"
-	cont "wish to battle?"
+	text "どんなトレーナーと"
+	line "たたかいたいか？"
 	done
 
 DragonShrineQuestion4Text:
-	text "What is most"
-	line "important for"
-	cont "raising #MON?"
+	text "ポケモンそだてで"
+	line "いちばんたいせつなことは？"
 	done
 
 DragonShrineQuestion5Text:
-	text "Strong #MON."
-	line "Weak #MON."
+	text "つよいポケモン"
+	line "よわいポケモン。"
 
-	para "Which is more"
-	line "important?"
+	para "どちらがだいじじゃ？"
 	done
 
 DragonShrinePassedTestText:
-	text "Hm… I see…"
+	text "うむ…わかったぞ…"
 
-	para "You care deeply"
-	line "for #MON."
+	para "おまえはポケモンを"
+	line "たいせつにしておる。"
 
-	para "Very commendable."
+	para "みごとじゃ。"
 
-	para "That conviction is"
-	line "what is important!"
+	para "そのしんねんこそ"
+	line "いちばんだいじなのだ！"
 
-	para "<PLAYER>, don't"
-	line "lose that belief."
+	para "<PLAYER>よ "
+	line "それをわすれるな。"
 
-	para "It will see you"
-	line "through at the"
-	cont "#MON LEAGUE."
+	para "ポケモンリーグでも"
+	line "かならずちからになる。"
 	done
 
 DragonShrineMustIInformLanceText:
-	text "CLAIR!"
+	text "イブキ！"
 
-	para "This child is"
-	line "impeccable, in"
-	cont "skill and spirit!"
+	para "このこはうでもこころも"
+	line "りっぱなものじゃ！"
 
-	para "Admit defeat and"
-	line "confer the RISING-"
-	cont "BADGE!"
+	para "まけをみとめて"
+	line "ライジングバッジわたせ！"
 
-	para "…Or must I inform"
-	line "LANCE of this?"
+	para "…それともワタルに"
+	line "いっておこうかの？"
 	done
 
 DragonShrineElderScoldsClairText:
-	text "CLAIR…"
+	text "イブキ…"
 
-	para "Reflect upon what"
-	line "it is that you"
-
-	para "lack and this"
-	line "child has."
+	para "じぶんにたりなくて"
+	line "このこにあるものを"
+	cont "よくかんがえよ。"
 	done
 
 DragonShrineComeAgainText:
-	text "Come again, if you"
-	line "so desire."
+	text "またきたければ"
+	line "いつでもくるがよい。"
 	done
 
 DragonShrineTakeThisDratiniText:
-	text "Hm… Good to see"
-	line "you here."
+	text "うむ…よくここへ"
+	line "まいったな。"
 
-	para "Your arrival is"
-	line "most fortunate."
+	para "ちょうどよかった。"
 
-	para "I have something"
-	line "for you."
+	para "おまえにあたえたい"
+	line "ものがあるのだ。"
 
-	para "Take this DRATINI"
-	line "as proof that I"
-
-	para "have recognized"
-	line "your worth."
+	para "このミニリュウを"
+	line "みとめたあかしとして"
+	cont "うけとるがよい。"
 	done
 
 DragonShrinePlayerReceivedDratiniText:
-	text "<PLAYER> received"
-	line "DRATINI!"
+	text "<PLAYER>は"
+	line "ミニリュウをもらった！"
 	done
 
 DragonShrinePartyFullText:
-	text "Hm? Your #MON"
-	line "party is full."
+	text "む？てもちが"
+	line "いっぱいのようじゃな。"
 	done
 
 DragonShrineSymbolicDragonText:
-	text "Dragon #MON are"
-	line "symbolic of our"
-	cont "clan."
+	text "ドラゴンポケモンは"
+	line "わがいちぞくのほこり。"
 
-	para "You have shown"
-	line "that you can be"
-
-	para "entrusted with"
-	line "one."
+	para "おまえならまかせられる"
+	line "とわかったぞ。"
 	done
 
 DragonShrineClairsGrandfatherText:
-	text "CLAIR appears to"
-	line "have learned an"
+	text "イブキもおまえから"
+	line "いいことをまなんだよう。"
 
-	para "invaluable lesson"
-	line "from you."
-
-	para "I thank you as her"
-	line "grandfather."
+	para "そふとして"
+	line "れいをいうぞ。"
 	done
 
 DragonShrineRivalIsInTrainingText:
-	text "A boy close to"
-	line "your age is in"
-	cont "training here."
+	text "おまえとおなじとしごろの"
+	line "しょうねんもきている。"
 
-	para "He is much like"
-	line "CLAIR when she was"
-
-	para "younger. It is a"
-	line "little worrisome…"
+	para "むかしのイブキに"
+	line "そっくりで"
+	cont "すこししんぱいじゃ…"
 	done
 
 DragonShrineWrongAnswerText1:
-	text "Hah? I didn't"
-	line "quite catch that…"
+	text "ん？よくきこえん"
+	line "かったな…"
 	done
 
 DragonShrineWrongAnswerText2:
-	text "What was it you"
-	line "said?"
+	text "いまなんといった？"
 	done
 
 DragonShrineRightAnswerText:
-	text "Oh, I understand…"
+	text "おお なるほど…"
 	done
 
 DragonShrineElder2Text:
-	text "It's been quite"
-	line "some time since a"
+	text "ちょうろうさまに"
+	line "ここまでみとめられたのは"
+	cont "ひさしぶりじゃ。"
 
-	para "trainer has gained"
-	line "our MASTER's rare"
-	cont "approval."
-
-	para "In fact, not since"
-	line "Master LANCE."
+	para "ワタルさまいらい"
+	line "だろうな。"
 	done
 
 DragonShrineElder3Text:
-	text "You know young"
-	line "Master LANCE?"
+	text "わかいワタルさまを"
+	line "しっておるか？"
 
-	para "He looks so much"
-	line "like our MASTER"
-	cont "did in his youth."
+	para "ちょうろうのわかいころに"
+	line "そっくりなのだ。"
 
-	para "It's in their"
-	line "blood."
+	para "ちはあらそえぬな。"
 	done
 
 DragonShrineClairYouPassedText:
-	text "So how did it go?"
+	text "どうだった？"
 
-	para "I guess there's no"
-	line "point in asking."
+	para "きくまでも"
+	line "なかったわね。"
 
-	para "You did fail?"
+	para "だめだったんでしょ？"
 
 	para "<……><……><……><……><……><……>"
 
-	para "…What? You passed?"
+	para "…えっ？ごうかく？"
 	done
 
 DragonShrineClairThatCantBeText:
-	text "That can't be!"
+	text "うそよ！"
 	done
 
 DragonShrineClairYoureLyingText:
-	text "You're lying!"
+	text "うそをつかないで！"
 
-	para "Even I haven't"
-	line "been approved!"
+	para "あたしだってまだ"
+	line "みとめられてないのに！"
 	done
 
 DragonShrineIUnderstandText:
-	text "I-I understand…"
+	text "わ わかったわよ…"
 	done
 
 DragonShrineHereRisingBadgeText:
-	text "Here, this is the"
-	line "RISINGBADGE…"
+	text "ほら これが"
+	line "ライジングバッジ…"
 
-	para "Hurry up! Take it!"
+	para "はやくうけとりなさい！"
 	done
 
 DragonShrinePlayerReceivedRisingBadgeText:
-	text "<PLAYER> received"
-	line "RISINGBADGE."
+	text "<PLAYER>は"
+	line "ライジングバッジかくとく！"
 	done
 
 DragonShrineRisingBadgeExplanationText:
-	text "RISINGBADGE will"
-	line "enable your"
+	text "ライジングバッジあれば"
+	line "ポケモンがたきのぼりを"
+	cont "つかえるようになるわ。"
 
-	para "#MON to use the"
-	line "move for climbing"
-	cont "waterfalls."
-
-	para "Also, all #MON"
-	line "will recognize you"
-
-	para "as a trainer and"
-	line "obey your every"
-
-	para "command without"
-	line "question."
+	para "それにすべての"
+	line "ポケモンがあなたの"
+	cont "いうことをきくわ。"
 	done
 
 DragonShrineSpeechlessText:

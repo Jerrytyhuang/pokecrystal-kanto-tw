@@ -97,7 +97,7 @@ KantoTW_RivalNameDE:
 	ret
 
 KantoTW_SilverName:
-	db "SILVER@"
+	db "シルバー@"
 
 KantoTW_GymLeaderName:
-	db "LEADER@"
+	db "ジムリーダー@"

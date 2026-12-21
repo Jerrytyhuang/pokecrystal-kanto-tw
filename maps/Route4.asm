@@ -52,54 +52,47 @@ Route4HiddenUltraBall:
 	hiddenitem ULTRA_BALL, EVENT_ROUTE_4_HIDDEN_ULTRA_BALL
 
 BirdKeeperHankSeenText:
-	text "I'm raising my"
-	line "#MON. Want to"
-	cont "battle with me?"
+	text "そだてちゅうなんだ。"
+	line "しょうぶしないか？"
 	done
 
 BirdKeeperHankBeatenText:
-	text "Ack! I lost that"
-	line "one…"
+	text "ぐっ！まけた…"
 	done
 
 BirdKeeperHankAfterBattleText:
-	text "If you have a"
-	line "specific #MON"
+	text "そだてたいポケモンが"
+	line "いるなら"
 
-	para "that you want to"
-	line "raise, put it out"
+	para "せんとうにだして"
+	line "すぐひっこめるんだ。"
 
-	para "first, then switch"
-	line "it right away."
-
-	para "That's how to do"
-	line "it."
+	para "それがコツだぞ。"
 	done
 
 PicnickerHopeSeenText:
-	text "I have a feeling"
-	line "that I can win."
+	text "かてるよかんが"
+	line "するわ。"
 
-	para "Let's see if I'm"
-	line "right!"
+	para "あたるかどうか"
+	line "みててね！"
 	done
 
 PicnickerHopeBeatenText:
-	text "Aww, you are too"
-	line "strong."
+	text "ああ つよすぎだわ。"
 	done
 
 PicnickerHopeAfterBattleText:
-	text "I heard CLEFAIRY"
-	line "appear at MT.MOON."
+	text "おつきみやまに"
+	line "ピッピがいるって。"
 
-	para "But where could"
-	line "they be?"
+	para "でもいったいどこに"
+	line "いるのかな？"
 	done
 
 PicnickerSharonSeenText:
-	text "Um…"
-	line "I…"
+	text "うーん…"
+	line "ぼくは…"
 	done
 
 PicnickerSharonBeatenText:
@@ -107,15 +100,15 @@ PicnickerSharonBeatenText:
 	done
 
 PicnickerSharonAfterBattleText:
-	text "……I'll go train"
-	line "some more…"
+	text "…もっとしゅぎょう"
+	line "してくるよ…"
 	done
 
 MtMoonSquareSignText:
-	text "MT.MOON SQUARE"
+	text "おつきみやまひろば"
 
-	para "Just go up the"
-	line "stairs."
+	para "かいだんをのぼった"
+	line "さきにある。"
 	done
 
 Route4_MapEvents:

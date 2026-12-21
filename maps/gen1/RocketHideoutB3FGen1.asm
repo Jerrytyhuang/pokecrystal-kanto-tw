@@ -189,39 +189,36 @@ HideoutB3FSpinMove12:
 	step_end
 
 TrainerHideoutB3FRocket1SeenText:
-	text "Stop meddling in"
-	line "TEAM ROCKET's"
-	cont "affairs!"
+	text "ロケットだんの"
+	line "じゃまをするな！"
 	done
 
 TrainerHideoutB3FRocket1BeatenText:
-	text "Oof!"
-	line "Taken down!"
+	text "ぐっ！"
+	line "やられた！"
 	done
 
 TrainerHideoutB3FRocket1AfterText:
-	text "SILPH SCOPE?"
-	line "The machine the"
-	cont "BOSS stole. It's"
-	cont "here somewhere."
+	text "シルフスコープ？"
+	line "ボスがぬすんだ"
+	cont "きかいだ。このへんの"
+	cont "どこかにあるはず。"
 	done
 
 TrainerHideoutB3FRocket2SeenText:
-	text "We got word from"
-	line "upstairs that you"
-	cont "were coming!"
+	text "うえのきざはしからきみが"
+	line "くるってれんらくだ！"
 	done
 
 TrainerHideoutB3FRocket2BeatenText:
-	text "What?"
-	line "I lost? No!"
+	text "なんだと？まけた？"
+	line "そんなばかな！"
 	done
 
 TrainerHideoutB3FRocket2AfterText:
-	text "Go ahead and go!"
-	line "But, you need the"
-	cont "LIFT KEY to run"
-	cont "the elevator!"
+	text "すきにすすめばいい！"
+	line "だがエレベーターには"
+	cont "カギがひつようだぞ！"
 	done
 RocketHideoutB3FGen1_MapEvents:
 	db 0, 0 ; filler

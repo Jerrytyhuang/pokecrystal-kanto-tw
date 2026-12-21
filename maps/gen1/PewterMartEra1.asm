@@ -19,20 +19,17 @@ PewterMartG1SuperNerdScript:
 	jumptextfaceplayer PewterMartG1SuperNerdScriptText
 
 PewterMartG1YoungsterScriptText:
-	text "A shady old man"
-	line "got me to buy this"
-	cont "really weird fish"
-	cont "#MON!"
-	para "It's totally weak"
-	line "and it cost ¥500!"
+	text "あやしいおじさんに"
+	line "へんなさかなポケモンを"
+	cont "かわされたんだ！"
+	para "ものすごくよわくて"
+	line "５００円もしたのに！"
 	done
 
 PewterMartG1SuperNerdScriptText:
-	text "Good things can"
-	line "happen if you"
-	cont "raise #MON"
-	cont "diligently, even"
-	cont "the weak ones!"
+	text "いっしょうけんめい"
+	line "そだてれば よわくても"
+	cont "いいことがあるさ！"
 	done
 PewterMartEra1_MapEvents:
 	db 0, 0 ; filler

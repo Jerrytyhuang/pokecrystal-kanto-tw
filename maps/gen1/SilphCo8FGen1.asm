@@ -60,71 +60,72 @@ SilphCo8FG1Door1Script:
 
 
 TrainerSilphCo8FG1ASeenText:
-	text "That's as far as"
-	line "you'll go!"
+	text "おまえもここ"
+	line "までだな！"
 	done
 
 TrainerSilphCo8FG1ABeatenText:
-	text "Not"
-	line "enough grit!"
+	text "こんじょうが"
+	line "あしりねえ！"
 	done
 
 TrainerSilphCo8FG1AAfterText:
-	text "If you don't turn"
-	line "back, I'll call"
-	cont "for backup!"
+	text "ひきかえさねえなら"
+	line "おうえんを"
+	cont "よぶぞ！"
 	done
 
 TrainerSilphCo8FG1BSeenText:
-	text "You're causing us"
-	line "problems!"
+	text "おれたちのじゃま"
+	line "しやがって！"
 	done
 
 TrainerSilphCo8FG1BBeatenText:
-	text "Huh?"
-	line "I lost?"
+	text "えっ？"
+	line "まけたのか？"
 	done
 
 TrainerSilphCo8FG1BAfterText:
-	text "So, what do you"
-	line "think of SILPH"
-	cont "BUILDING's maze?"
+	text "シルフビルの"
+	line "めいろはどうだ？"
+	cont "おもしろいだろ？"
 	done
 
 TrainerSilphCo8FG1CSeenText:
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "おれはロケット"
+	line "4きょうだいのひとりだ！"
 	done
 
 TrainerSilphCo8FG1CBeatenText:
-	text "Whoo!"
-	line "Oh brothers!"
+	text "ううっ！"
+	line "きょうだいたちよ！"
 	done
 
 TrainerSilphCo8FG1CAfterText:
-	text "I'll leave you up"
-	line "to my brothers!"
+	text "あとはほかの"
+	line "きょうだいにまかせたぜ！"
 	done
 
 SilphCo8FG1SilphWorkerMScriptText:
-	text "I wonder if SILPH"
-	line "is finished..."
+	text "シルフカンパニーは"
+	line "もうおしまい"
+	cont "なのかしら……"
 	done
 
 SilphCo8FG1SilphWorkerMScriptAfterText:
-	text "Thanks for saving"
-	line "us!"
+	text "たすけてくれて"
+	line "ありがとう！"
 	done
 
 SilphCo8FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "ドアがひらいた！"
 	done
 
 SilphCo8FG1NeedCardKeyText:
-	text "Darn!"
-	line "Need a CARD KEY!"
+	text "くそっ！"
+	line "カードキーがひつようだ！"
 	done
 SilphCo8FGen1_MapEvents:
 	db 0, 0 ; filler

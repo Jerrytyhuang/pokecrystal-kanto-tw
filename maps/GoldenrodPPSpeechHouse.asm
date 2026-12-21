@@ -23,30 +23,21 @@ GoldenrodPPSpeechHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodPPSpeechHouseFisherText:
-	text "Once while I was"
-	line "battling, my"
-
-	para "#MON couldn't"
-	line "make any moves."
-
-	para "The POWER POINTS,"
-	line "or PP, of its"
-
-	para "moves were all"
-	line "gone."
+	text "しょうぶのときに"
+	line "ポケモンがわざを"
+	cont "だせなくなったんだ。"
+	para "どうやらわざのピーピーが"
+	line "ぜんぶなくなった"
+	cont "らしいんだ！"
 	done
 
 GoldenrodPPSpeechHouseLassText:
-	text "Sometimes, a"
-	line "healthy #MON"
-
-	para "may be unable to"
-	line "use its moves."
-
-	para "If that happens,"
-	line "heal it at a #-"
-	cont "MON CENTER or use"
-	cont "an item."
+	text "たいりょくがあっても"
+	line "わざがだせないことも"
+	cont "あるんだね。"
+	para "そんなときはセンターか"
+	line "どうぐでかいふく"
+	cont "すればいいんだよ。"
 	done
 
 GoldenrodPPSpeechHouse_MapEvents:

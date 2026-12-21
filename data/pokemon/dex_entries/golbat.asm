@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 503, 1210 ; height, weight
+	db "こうもり@" ; species name
+	dw 16, 550 ; height (dm), weight (hg)
 
-	db   "When it plunges"
-	next "its fangs into its"
-	next "prey, it instantly"
+	db   "するどいキバを"
+	next "えものにさしこむと"
+	next "たちまち"
 
-	page "draws and gulps"
-	next "down more than ten"
-	next "ounces of blood.@"
+	page "300シーシーもの"
+	next "ちをいっきに"
+	next "すいとってしまう。@"

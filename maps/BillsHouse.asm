@@ -210,145 +210,121 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "Hm? You know BILL?"
-	line "He's my grandson."
+	text "ん？マサキをしってる"
+	line "わたしのまごじゃよ。"
 
-	para "He's in JOHTO. He"
-	line "does something"
-
-	para "with PCs, so I'm"
-	line "house-sitting."
+	para "いまジョウトで"
+	line "パソコンのしごとじゃ。"
+	cont "わしがるすばんしとる。"
 	done
 
 BillsGrandpaAskToSeeMonText:
-	text "If you have that"
-	line "#MON, may I see"
-	cont "it, please?"
+	text "もしそのポケモンを"
+	line "もってたらわしに"
+	cont "みせてくれんか？"
 	done
 
 BillsGrandpaExcitedToSeeText:
-	text "You will show me?"
-	line "How good of you!"
+	text "みせてくれるのか？"
+	line "しんせつなこじゃのう！"
 	done
 
 BillsGrandpaYouDontHaveItTextText:
-	text "You don't have it?"
-	line "That's too bad…"
+	text "もっておらんのか？"
+	line "そりゃざんねんじゃ……"
 	done
 
 BillsGrandpaShownPokemonText:
-	text "Ah, so that is"
+	text "おお これが"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "Isn't it cute!"
-	line "That's so kind of"
-	cont "you."
+	para "かわいいのう！"
+	line "みせてくれてかんしゃ！"
 	done
 
 BillsGrandpaTokenOfAppreciationText:
-	text "Thanks!"
+	text "ありがとう！"
 
-	para "This is a token of"
-	line "my appreciation."
+	para "おれいにこれを"
+	line "うけとってくれ。"
 	done
 
 BillsGrandpaComeAgainText:
-	text "Come visit again"
-	line "sometime."
+	text "またあそびにきてくれ。"
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "Thanks for showing"
-	line "me so many cute"
-	cont "#MON."
+	text "たくさんのかわいい"
+	line "ポケモンをみせて"
+	cont "くれてありがとう。"
 
-	para "I really enjoyed"
-	line "myself. I'm glad"
-
-	para "I've lived such a"
-	line "long life."
+	para "きょうはたのしかった。"
+	line "ながいきはするものじゃ"
 	done
 
 BillsGrandpaWrongPokemonText:
-	text "Hm?"
+	text "ん？"
 
-	para "That's not the"
-	line "#MON that I was"
-	cont "told about."
+	para "うわさにきいたのと"
+	line "ちがうみたいじゃな。"
 	done
 
 BillsGrandpaLickitungText:
-	text "My grandson BILL"
-	line "told me about a"
-
-	para "#MON that has a"
-	line "long tongue."
+	text "まごのマサキから"
+	line "ベロのながいポケモンが"
+	cont "いるときいたぞ。"
 	done
 
 BillsGrandpaOddishText:
-	text "Ah, my grandson"
-	line "mentioned a round,"
+	text "まるくてみどりいろの"
+	line "ポケモンがいると"
+	cont "まごからきいたぞ"
 
-	para "green #MON that"
-	line "has leaves growing"
-	cont "on its head."
+	para "あたまにはっぱがある。"
 	done
 
 BillsGrandpaStaryuText:
-	text "Do you know of a"
-	line "sea #MON that"
+	text "からだのなかにあかいたまが"
+	line "あるうみへんのポケモンを"
+	cont "しっておるか？"
 
-	para "has a red sphere"
-	line "in its body?"
+	para "ほしみたいなかたちで"
+	line "よるにでるらしい"
+	cont "ポケモンじゃ。"
 
-	para "You know, the one"
-	line "that's shaped like"
-	cont "a star?"
-
-	para "I heard that it"
-	line "appears at night."
-
-	para "I would surely"
-	line "like to see it."
+	para "いちどみてみたいのう。"
 	done
 
 BillsGrandpaGrowlitheText:
-	text "BILL told me about"
-	line "a #MON that is"
+	text "トレーナーにちゅうじつな"
+	line "ポケモンがいると"
+	cont "マサキがいってたぞ。"
 
-	para "very loyal to its"
-	line "trainer."
-
-	para "It's supposed to"
-	line "ROAR well."
+	para "ほえるのが"
+	line "とくいらしいのう。"
 	done
 
 BillsGrandpaVulpixText:
-	text "I heard about a"
-	line "cute #MON that"
-	cont "has six tails."
+	text "しっぽが6ぽんもある"
+	line "かわいいポケモンが"
+	cont "いるらしいぞ。"
 
-	para "I would love to"
-	line "hug a cute #MON"
-	cont "like that."
+	para "そんなかわいいこを"
+	line "いだいてみたいのう。"
 	done
 
 BillsGrandpaPichuText:
-	text "Do you know that"
-	line "hugely popular"
-	cont "#MON?"
+	text "すごくにんきの"
+	line "あの"
+	cont "ポケモンしってるか？"
 
-	para "The #MON that"
-	line "has a yellow body"
-	cont "and red cheeks."
+	para "きいろいからだで"
+	line "あかいほっぺのこじゃ。"
 
-	para "I would love to"
-	line "see what it looks"
-
-	para "like before it"
-	line "evolves."
+	para "しんかするまえのすがたを"
+	line "みてみたいのう。"
 	done
 
 BillsHouse_MapEvents:

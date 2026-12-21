@@ -98,121 +98,118 @@ SilphCo6FG1Door1Script:
 
 
 TrainerSilphCo6FG1ASeenText:
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "おれはロケットよんきょうだい"
+	line "のひとりだ！"
 	done
 
 TrainerSilphCo6FG1ABeatenText:
-	text "Flame"
-	line "out!"
+	text "エンスト"
+	line "したぜ！"
 	done
 
 TrainerSilphCo6FG1AAfterText:
-	text "No matter!"
-	line "My brothers will"
-	cont "avenge me!"
+	text "かまわん！"
+	line "あにきたちがきっと"
+	cont "あだをとってくれる！"
 	done
 
 TrainerSilphCo6FG1BSeenText:
-	text "That rotten"
-	line "PRESIDENT!"
-	para "He shouldn't have"
-	line "sent me to the"
-	cont "TIKSI BRANCH!"
+	text "あのにくたらしい"
+	line "しゃちょうめ！"
+	para "おれをチクシしてんへ"
+	line "とばそうとしたんだ！"
 	done
 
 TrainerSilphCo6FG1BBeatenText:
-	text "Shoot!"
+	text "くそっ！"
 	done
 
 TrainerSilphCo6FG1BAfterText:
-	text "TIKSI BRANCH?"
-	line "It's in Russian"
-	cont "no man's land!"
+	text "チクシしてんだって？"
+	line "ロシアのなんもない"
+	cont "どいなかだぜ！"
 	done
 
 TrainerSilphCo6FG1CSeenText:
-	text "You dare betray"
-	line "TEAM ROCKET?"
+	text "ロケットだんを"
+	line "うらぎるきか？"
 	done
 
 TrainerSilphCo6FG1CBeatenText:
-	text "You"
-	line "traitor!"
+	text "この"
+	line "うらぎりもの！"
 	done
 
 TrainerSilphCo6FG1CAfterText:
-	text "If you stand for"
-	line "justice, you"
-	cont "betray evil!"
+	text "せいぎのみかたにたつなら"
+	line "あくにとっては"
+	cont "うらぎりものなのさ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptText:
-	text "The ROCKETs came"
-	line "and took over the"
-	cont "building!"
+	text "ロケットだんがおしいり"
+	line "このビルを"
+	cont "せんりょうしたんだ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptAfterText:
-	text "Well, better get"
-	line "back to work!"
+	text "よし "
+	line "しごとにもどるぞ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptText:
-	text "Oh dear, oh dear."
-	line "Help me please!"
+	text "ああっ たいへんだ。"
+	line "たすけてくれ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptAfterText:
-	text "We got engaged!"
-	line "Heheh!"
+	text "わたしたちこんやくしたの！"
+	line "うふふっ！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptText:
-	text "Look at him! He's"
-	line "such a coward!"
+	text "かれをみてよ！"
+	line "ほんとにこわがりなの！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptAfterText:
-	text "I feel so sorry"
-	line "for him, I have"
-	cont "to marry him!"
+	text "かわいそうだから"
+	line "わたくしがおよめさんに"
+	cont "なってあげるの！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptText:
-	text "TEAM ROCKET is"
-	line "trying to conquer"
-	cont "the world using"
-	cont "#MON!"
+	text "ロケットだんはポケモン"
+	line "でせかいせいふくを"
+	cont "たくらんでるんだ！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptAfterText:
-	text "TEAM ROCKET ran"
-	line "because of you!"
+	text "きみのおかげで"
+	line "ロケットだんがにげたよ"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptText:
-	text "They must have"
-	line "targeted SILPH"
-	cont "for our #MON"
-	cont "products."
+	text "やつらのねらいはきっと"
+	line "シルフしゃの"
+	cont "ポケモンせいひんだな。"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptAfterText:
-	text "Come work for"
-	line "SILPH when you"
-	cont "get older!"
+	text "おとなになったら"
+	line "シルフしゃで"
+	cont "はたらかないかい？"
 	done
 
 SilphCo6FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "とびらがひらいた！"
 	done
 
 SilphCo6FG1NeedCardKeyText:
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "くそっ！"
+	line "カードキーがひつようだ！"
 	done
 SilphCo6FGen1_MapEvents:
 	db 0, 0 ; filler

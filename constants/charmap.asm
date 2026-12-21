@@ -127,7 +127,7 @@
 
 	charmap "(",         $9a
 	charmap ")",         $9b
-	charmap ":",         $9c
+	charmap ":",         $6d ; use FontExtra colon in JP 8x8
 	charmap ";",         $9d
 	charmap "[",         $9e
 	charmap "]",         $9f
@@ -402,6 +402,26 @@
 	charmap "ェ", $eb
 
 	charmap "円", $f0
+
+; Additional Japanese kana & punctuation aliases for 8x8 kana build
+	charmap "ヘ", $cd
+	charmap "リ", $d8
+	charmap "ベ", $3d
+	charmap "ペ", $47
+	charmap "ぃ", $b2
+	charmap "ぅ", $b3
+	charmap "ヴ", $1b
+	charmap "、", $7f
+	charmap "〜", $e3
+	charmap "～", $e3
+	charmap "『", $72
+	charmap "（", $70
+	charmap "）", $71
+	charmap "：", $6d
+	charmap "／", $f3
+	charmap "×", $f1
+	charmap "．", $f2
+
 
 	charmap "．", $f2
 	charmap "／", $f3

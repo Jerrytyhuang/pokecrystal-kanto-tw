@@ -1,10 +1,10 @@
-	db "SWINE@" ; species name
-	dw 307, 1230 ; height, weight
+	db "いのしし@" ; species name
+	dw 11, 558 ; height (dm), weight (hg)
 
-	db   "Although its legs"
-	next "are short, its"
-	next "rugged hooves"
+	db   "てあしはみじかいが "
+	next "ザラザラしたがんじょうな"
+	next "ひづめのおかげで"
 
-	page "prevent it from"
-	next "slipping, even on"
-	next "icy ground.@"
+	page "ツルツルにこおった"
+	next "こおりのじめんでもすべらず"
+	next "しっかりあるける。@"

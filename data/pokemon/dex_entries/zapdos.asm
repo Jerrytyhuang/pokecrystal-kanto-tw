@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
-	dw 503, 1160 ; height, weight
+	db "でんげき@" ; species name
+	dw 16, 526 ; height (dm), weight (hg)
 
-	db   "Legendary bird"
-	next "#MON. They say"
-	next "lightning caused"
+	db   "でんせつのとりポケモン。"
+	next "はばたいたときに"
+	next "うまれるはげしいかみなりが"
 
-	page "by the flapping of"
-	next "its wings causes"
-	next "summer storms.@"
+	page "なつのはげしいあらしを"
+	next "ひきおこすげんいんだと"
+	next "いわれている。@"

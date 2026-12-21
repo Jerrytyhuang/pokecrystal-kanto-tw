@@ -1,10 +1,10 @@
-	db "ROCK SNAKE@" ; species name
-	dw 2810, 4630 ; height, weight
+	db "いわへび@" ; species name
+	dw 88, 2100 ; height (dm), weight (hg)
 
-	db   "As it digs through"
-	next "the ground, it"
-	next "absorbs many hard"
+	db   "ちちゅうをほりすすむときに"
+	next "かたいいわをどんどん"
+	next "からだないにとりこむ。"
 
-	page "objects. This is"
-	next "what makes its"
-	next "body so solid.@"
+	page "それがイワークのからだを"
+	next "とてもがんじょうにする"
+	next "ひみつなのである。@"

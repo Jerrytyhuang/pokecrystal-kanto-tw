@@ -1,10 +1,10 @@
-	db "SEED@" ; species name
-	dw 303, 290 ; height, weight
+	db "たね@" ; species name
+	dw 10, 130 ; height (dm), weight (hg)
 
-	db   "The bulb on its"
-	next "back grows as it"
-	next "absorbs nutrients."
+	db   "せなかのつぼみは"
+	next "えいようをすって"
+	next "おおきくなる。"
 
-	page "The bulb gives off"
-	next "a pleasant aroma"
-	next "when it blooms.@"
+	page "もうすぐさきそうな"
+	next "ときにはいいにおい"
+	next "がただよってくる。@"

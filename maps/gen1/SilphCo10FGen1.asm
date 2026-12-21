@@ -64,57 +64,58 @@ SilphCo10FG1Door1Script:
 
 
 TrainerSilphCo10FG1ASeenText:
-	text "Welcome to the"
-	line "10F! So good of"
-	cont "you to join me!"
+	text "10かいへようこそ！"
+	line "ここまでくるとは"
+	cont "あそんでくれて"
+	cont "うれしいぜ！"
 	done
 
 TrainerSilphCo10FG1ABeatenText:
-	text "I'm"
-	line "stunned!"
+	text "おどろ"
+	line "いたぜ！"
 	done
 
 TrainerSilphCo10FG1AAfterText:
-	text "Nice try, but the"
-	line "boardroom is up"
-	cont "one more floor!"
+	text "ざんねんだったな "
+	line "かいぎしつはもうひとつ"
+	cont "うえのきざはしだぜ！"
 	done
 
 TrainerSilphCo10FG1BSeenText:
-	text "Enough of your"
-	line "silly games!"
+	text "こんなくだらない"
+	line "ゲームはやめろ！"
 	done
 
 TrainerSilphCo10FG1BBeatenText:
-	text "No"
-	line "continues left!"
+	text "コンティニューは"
+	line "なしだぜ！"
 	done
 
 TrainerSilphCo10FG1BAfterText:
-	text "Are you satisfied"
-	line "with beating me?"
-	cont "Then go on home!"
+	text "おれをたおしてまんあしか？"
+	line "さっさといえに"
+	cont "かえりやがれ！"
 	done
 
 SilphCo10FG1SilphWorkerFScriptText:
-	text "Waaaaa!"
-	line "I'm scared!"
+	text "わあああっ！"
+	line "こわいよう！"
 	done
 
 SilphCo10FG1SilphWorkerFScriptAfterText:
-	text "Please keep quiet"
-	line "about my crying!"
+	text "ないてたことは"
+	line "ないしょにしてくれよ！"
 	done
 
 SilphCo10FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "とびらがひらいた！"
 	done
 
 SilphCo10FG1NeedCardKeyText:
-	text "Darn!"
-	line "Need a CARD KEY!"
+	text "くそっ！"
+	line "カードキーがひつようだ！"
 	done
 SilphCo10FGen1_MapEvents:
 	db 0, 0 ; filler

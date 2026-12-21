@@ -125,92 +125,68 @@ SaffronMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 SaffronMagnetTrainStationOfficerTrainIsntOperatingText:
-	text "I'm sorry, but the"
-	line "MAGNET TRAIN isn't"
-	cont "operating now."
+	text "もうしわけありません "
+	line "げんざいうんきゅうちゅうです。"
 	done
 
 SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
-	text "We'll soon depart"
-	line "for GOLDENROD."
+	text "コガネシティいきが"
+	line "まもなくはっしゃします。"
 
-	para "Are you coming on"
-	line "board?"
+	para "ごじょうしゃですか？"
 	done
 
 SaffronMagnetTrainStationOfficerRightThisWayText:
-	text "May I see your"
-	line "rail PASS, please?"
+	text "リニアパスを"
+	line "はいけんいたします。"
 
-	para "OK. Right this"
-	line "way, please."
+	para "どうぞおすすみください。"
 	done
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
-	text "Sorry, but you"
-	line "don't have a PASS."
+	text "リニアパスをおもち"
+	line "ではないようです。"
 	done
 
 SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "We hope to see you"
-	line "again."
+	text "またごりようください。"
 	done
 
 SaffronMagnetTrainStationOfficerArrivedInSaffronText:
-	text "We have arrived in"
-	line "SAFFRON."
+	text "ヤマブキとうちゃくです。"
 
-	para "We hope to see you"
-	line "again."
+	para "またごりようください。"
 	done
 
 SaffronMagnetTrainStationGymGuideText:
-	text "The MAGNET TRAIN"
-	line "is a super-modern"
+	text "でんきとじちからではしる"
+	line "ちょうこうそくれっしゃが"
+	cont "リニアなんだ。"
 
-	para "rail liner that"
-	line "uses electricity"
-
-	para "and magnets to"
-	line "attain incredible"
-	cont "speed."
-
-	para "However, if there"
-	line "isn't any elec-"
-	cont "tricity…"
+	para "でんきがないとね…"
 	done
 
 SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart:
-	text "Whew…"
+	text "ふう…"
 
-	para "How many times"
-	line "have I gone back"
-
-	para "and forth between"
-	line "KANTO and JOHTO?"
+	para "カントーとジョウトを"
+	line "なんおうふくしたかな？"
 	done
 
 SaffronMagnetTrainStationTeacherText:
-	text "Before the MAGNET"
-	line "TRAIN STATION was"
+	text "えきができるまえ "
+	line "あそこにいえがあった。"
 
-	para "built, there was a"
-	line "house there."
-
-	para "A little girl"
-	line "named COPYCAT used"
-	cont "to live there."
+	para "モノマネむすめという"
+	line "おんなのこがすんでいた。"
 	done
 
 SaffronMagnetTrainStationLassText:
-	text "Hi. Do you have a"
-	line "rail PASS? I have"
+	text "パスもってる？"
+	line "わたくしはもってるよ！"
 
-	para "one. All the peo-"
-	line "ple in SAFFRON who"
-
-	para "ride the MAGNET"
-	line "TRAIN have PASSES."
+	para "ヤマブキのひとは"
+	line "みんなもってるんだ。"
 	done
 
 SaffronMagnetTrainStation_MapEvents:

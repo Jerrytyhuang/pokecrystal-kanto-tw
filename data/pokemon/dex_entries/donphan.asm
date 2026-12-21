@@ -1,10 +1,10 @@
-	db "ARMOR@" ; species name
-	dw 307, 2650 ; height, weight
+	db "よろい@" ; species name
+	dw 11, 1200 ; height (dm), weight (hg)
 
-	db   "Because this"
-	next "#MON's skin is"
-	next "so tough, a normal"
+	db   "ひふがものすごく"
+	next "かたくぶあついので"
+	next "ふつうのこうげきでは"
 
-	page "attack won't even"
-	next "leave a scratch on"
-	next "it.@"
+	page "からだに"
+	next "かすりキズひとつ"
+	next "つけられないのだ。@"

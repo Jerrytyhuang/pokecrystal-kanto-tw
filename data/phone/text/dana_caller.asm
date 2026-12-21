@@ -1,110 +1,99 @@
 DanaTakingPhotosText:
-	text "My @"
+	text "あたしの@"
 	text_ram wStringBuffer4
-	text " is"
-	line "getting prettier!"
+	text_start
+	line "ますますきれい！"
 
-	para "I've been taking"
-	line "photos galore!"
+	para "しゃしんをいっぱい"
+	line "とっちゃった！"
 	done
 
 DanaDefeatedMonText:
-	text "It took only an"
-	line "instant to KO a"
-	cont "wild @"
+	text "いっしゅんでたおした"
+	line "やせいの@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "It must be because"
-	line "you gave me some"
-
-	para "battling tips last"
-	line "time."
+	para "まえにおしえてくれた"
+	line "アドバイスのおかげ"
+	cont "だとおもうの。"
 	done
 
 DanaLostAMonText:
-	text "You know what?"
-	line "A wild @"
+	text "ねえきいて！やせいの"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "got away from me"
-	line "again."
+	para "にまたにげられたの！"
+	line "。"
 
-	para "It was so close!"
-	line "Really, just a"
-
-	para "little bit more,"
-	line "and I would've…"
+	para "あとすこしだったのに"
+	line "ほんのちょっとで"
+	cont "つかまえられたのに…"
 	done
 
 DanaBattleRematchText:
-	text "Right now, I'm on"
+	text "いまね "
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "If you're close"
-	line "by, let's battle!"
+	para "ちかくにいたら"
+	line "しょうぶしようよ！"
 
-	para "I'll be waiting"
-	line "for you!"
+	para "まってるからね！"
 	done
 
 DanaHangUpText:
-	text "See you!"
+	text "じゃあね！"
 	done
 
 DanaFoundItemText:
-	text "You know what?"
-	line "I got a good gift!"
+	text "ねえねえ！すてきな"
+	line "プレゼントもらった！"
 
-	para "As I promised,"
-	line "it's yours!"
+	para "やくそくどおり"
+	line "これをあげるね！"
 
-	para "I'm sure you'd"
-	line "like it. Come get"
-
-	para "it! I'm waiting on"
-	line "@"
+	para "きっときにいるはず。"
+	line "はやくとりにきて！"
+	cont "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "でまってる！"
 	done
 
 DanaCanYouWaitABitLongerText:
-	text "Oh! You wanted a"
-	line "gift, right?"
+	text "あ！プレゼント"
+	line "ほしいんでしょ？"
 
-	para "I got one, but I"
-	line "want to keep this."
+	para "ひとつもらったけど"
+	line "これはじぶんのぶん"
+	cont "にしておくの。"
 
-	para "Can you wait a bit"
-	line "longer?"
+	para "もうちょっとまってね"
+	line "？"
 	done
 
 DanaReminderText:
-	text "Hi! You haven't"
-	line "forgotten about"
+	text "もしもし！しょうぶの"
+	line "やくそくわすれてない？"
+	cont "？"
 
-	para "your promise to"
-	line "battle me?"
-
-	para "I'm waiting on"
-	line "@"
+	para "あたしは@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるからね！"
 	done
 
 DanaComePickUpText:
-	text "Hello?"
+	text "もしもし？"
 
-	para "If you don't come"
-	line "get your present"
+	para "はやくとりにこないと"
+	line "ほかのひとにあげ"
+	cont "ちゃうからね。"
 
-	para "soon, I'll give it"
-	line "to someone else."
-
-	para "I'm waiting on"
-	line "@"
+	para "あたしは@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるからね！"
 	done

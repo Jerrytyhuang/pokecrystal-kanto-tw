@@ -10,10 +10,8 @@ VermilionPortPassageTeacherScript:
 	jumptextfaceplayer VermilionPortPassageTeacherText
 
 VermilionPortPassageTeacherText:
-	text "The FAST SHIP"
-	line "sails on Wednes-"
-	cont "days and Sundays"
-	cont "every week."
+	text "こうそくふねはすいようと"
+	line "にちようにでみなとするぞ。"
 	done
 
 VermilionPortPassage_MapEvents:

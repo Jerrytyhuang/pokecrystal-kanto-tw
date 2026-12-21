@@ -116,106 +116,90 @@ NationalParkBugContestHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 BugCatchingContestant1AText:
-	text "DON: I'm going to"
-	line "win! Don't bother"
-	cont "me."
+	text "タケオ「ゆうしょうは"
+	line "ぼくのもの！じゃますな"
 	done
 
 BugCatchingContestant2AText:
-	text "ED: My PARASECT"
-	line "puts #MON to"
-	cont "sleep with SPORE."
+	text "エド「パラセクトの"
+	line "キノコのほうしで"
+	cont "ねむらせる ぞ。"
 	done
 
 BugCatchingContestant3AText:
-	text "NICK: I'm raising"
-	line "fast #MON for"
-	cont "battles."
+	text "ニック「すばやい"
+	line "しょうぶようのポケモン"
+	cont "そだてて るんだ。"
 	done
 
 BugCatchingContestant4AText:
-	text "WILLIAM: I'm not"
-	line "concerned about"
-	cont "winning."
+	text "ウィル「かちまけは"
+	line "きに しないんだ。"
 
-	para "I'm just looking"
-	line "for rare #MON."
+	para "めずらしい ポケモンを"
+	line "さがしてる だけさ。"
 	done
 
 BugCatchingContestant5AText:
-	text "BENNY: Ssh! You'll"
-	line "scare off SCYTHER."
+	text "ベニー「シーッ！"
+	line "ストライクがにげるぞ。"
 
-	para "I'll talk to you"
-	line "later."
+	para "あとで はなそう。"
 	done
 
 BugCatchingContestant6AText:
-	text "BARRY: You should"
-	line "weaken bug #MON"
-
-	para "first, then throw"
-	line "a BALL."
+	text "バリー「たいりょくけずってから"
+	line "ボールを なげるのが"
+	cont "コツ だぞ。"
 	done
 
 BugCatchingContestant7AText:
-	text "CINDY: I love bug"
-	line "#MON."
+	text "シンディ「むしポケモン"
+	line "だいすき なの。"
 
-	para "I guess you must"
-	line "like them too."
+	para "きみも すきだよね。"
 	done
 
 BugCatchingContestant8AText:
-	text "JOSH: I've been"
-	line "collecting bug"
+	text "ジョシュ「あかちゃんの"
+	line "ころから むしポケモン"
+	cont "あつめて るんだ。"
 
-	para "#MON since I"
-	line "was just a baby."
-
-	para "There's no way I'm"
-	line "going to lose!"
+	para "ぜったい まけないぞ！"
 	done
 
 BugCatchingContestant9AText:
-	text "SAMUEL: If you've"
-	line "got the time to"
-
-	para "chat, go find some"
-	line "bug #MON."
+	text "サム「しゃべってるなら"
+	line "はやく むしポケモンを"
+	cont "さがそう よ。"
 	done
 
 BugCatchingContestant10AText:
-	text "KIPP: I've studied"
-	line "about bug #MON"
-	cont "a lot."
+	text "チップ「むしポケモンの"
+	line "けんきゅう したんだ。"
 
-	para "I'm going to win"
-	line "for sure."
+	para "ぜったい かつぞ。"
 	done
 
 NationalParkBugContestRelaxationSquareText:
-	text "RELAXATION SQUARE"
-	line "NATIONAL PARK"
+	text "しぜんこうえん"
+	line "きゅうけい ひろば"
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "What is this"
-	line "notice?"
+	text "なにが かいてある？"
 
-	para "Please battle only"
-	line "in the grass."
+	para "しょうぶは くさむらで"
+	line "おこなって ください。"
 
-	para "NATIONAL PARK"
-	line "WARDEN'S OFFICE"
+	para "しぜんこうえん じむしょ"
 	done
 
 NationalParkBugContestTrainerTipsText:
-	text "TRAINER TIPS"
+	text "トレーナー まめちしき！"
 
-	para "Print out MAIL by"
-	line "opening it then"
-	cont "pressing START."
+	para "メールを ひらいて"
+	line "スタートで いんさつ！"
 	done
 
 NationalParkBugContest_MapEvents:

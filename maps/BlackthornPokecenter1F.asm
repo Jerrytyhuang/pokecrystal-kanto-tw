@@ -22,29 +22,23 @@ BlackthornPokecenter1FCooltrainerMScript:
 	jumpstd HappinessCheckScript
 
 BlackthornPokecenter1FGentlemanText:
-	text "Deep inside far-"
-	line "off INDIGO PLATEAU"
+	text "セキエイこうげんの"
+	line "おくふかくに"
+	cont "ポケモンリーグがある"
 
-	para "is the #MON"
-	line "LEAGUE."
-
-	para "I hear the best"
-	line "trainers gather"
-
-	para "there from around"
-	line "the country."
+	para "ぜんこくのつわものが"
+	line "あつまっているって"
+	cont "うわさだぞ。"
 	done
 
 BlackthornPokecenter1FTwinText:
-	text "There was this"
-	line "move I just had"
+	text "どうしても"
+	line "おぼえさせたいワザが"
+	cont "あってさ。"
 
-	para "to teach my #-"
-	line "MON."
-
-	para "So I got the MOVE"
-	line "DELETER to make it"
-	cont "forget an HM move."
+	para "わすれオヤジに"
+	line "ひでんワザを"
+	cont "わすれさせたんだ。"
 	done
 
 BlackthornPokecenter1F_MapEvents:

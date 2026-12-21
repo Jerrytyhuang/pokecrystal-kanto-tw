@@ -294,9 +294,9 @@ TrainerCard_PrintTopHalfOfCard:
 	ret
 
 .Name_Money:
-	db   "NAME/"
+	db   "なまえ／"
 	next ""
-	next "MONEY@"
+	next "おこづかい@"
 
 .ID_No:
 	db $27, $28, -1 ; ID NO
@@ -318,7 +318,7 @@ TrainerCard_Page1_PrintChampionStar:
 	jp PlaceString
 
 .KantoChampion:
-	db "CHAMPION@"
+	db "チャンピオン@"
 
 TrainerCard_Page1_PrintDexCaught_GameTime:
 	hlcoord 2, 10
@@ -348,14 +348,14 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	ret
 
 .Dex_PlayTime:
-	db   "#DEX"
-	next "PLAY TIME@"
+	db   "ずかん"
+	next "プレイじかん@"
 
 .Unused: ; unreferenced
 	db "@"
 
 .Badges:
-	db "  BADGES▶@"
+	db "　バッジ▶@"
 
 .StatusTilemap:
 	db $29, $2a, $2b, $2c, $2d, -1

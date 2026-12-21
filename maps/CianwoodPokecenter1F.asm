@@ -36,97 +36,75 @@ CianwoodPokecenter1FSuperNerdScript:
 	jumptextfaceplayer CianwoodPokecenter1FSuperNerdText
 
 CianwoodPokecenter1FLassText:
-	text "Did you meet the"
-	line "#MANIAC?"
+	text "ポケモンじまんの"
+	line "マニアにはあったかい？"
 
-	para "He's always brag-"
-	line "ging about his"
-	cont "rare #MON."
+	para "めずらしいポケモンを"
+	line "いつもみんなに"
+	cont "みせびらかしてるぜ。"
 	done
 
 CianwoodGymGuideText:
-	text "The #MON GYM"
-	line "trainers here are"
-	cont "macho bullies."
+	text "ここのジムトレーナーは"
+	line "みんなムキムキだぜ。"
 
-	para "If I stick around,"
-	line "they might come"
-	cont "after me."
+	para "ぼくがはいったら"
+	line "ねらわれちゃうかも"
+	cont "しれないなあ。"
 
-	para "Here's some ad-"
-	line "vice: the GYM"
+	para "アドバイスをしてやる。"
+	line "ここのジムリーダーは"
+	cont "かくとうタイプつかい。"
 
-	para "LEADER uses the"
-	line "fighting-type."
+	para "エスパータイプで"
+	line "ほんろうするのが"
 
-	para "So you should"
-	line "confound him with"
-	cont "psychic #MON."
+	para "いちばんこうかてきだ。"
+	line "ちからまかせにくるまえ"
 
-	para "Wipe out his #-"
-	line "MON before they"
+	para "にかたづけよう。"
+	line "ジムのおおきないわは"
 
-	para "can use their"
-	line "physical strength."
+	para "じゅんばんに"
+	line "おさないとリーダーの"
+	cont "まえにすすめないぞ。"
 
-	para "And those boulders"
-	line "in the middle of"
-	cont "the GYM?"
-
-	para "If you don't move"
-	line "them correctly,"
-
-	para "you won't reach"
-	line "the GYM LEADER."
-
-	para "If you get stuck,"
-	line "go outside."
+	para "つまったらいったん"
+	line "そとにでてやりなおせ。"
 	done
 
 CianwoodGymGuideWinText:
-	text "<PLAYER>! You won!"
-	line "I could tell by"
-	cont "looking at you!"
+	text "<PLAYER>！かったね！"
+	line "かおをみればすぐに"
+	cont "わかるよ！"
 	done
 
 CianwoodPokecenter1FUnusedText1: ; unreferenced
-	text "Don't you get the"
-	line "urge to show off"
+	text "ともだちにじまんの"
+	line "ポケモンをみせたく"
+	cont "ならない？"
 
-	para "your #MON to"
-	line "friends?"
-
-	para "I wish I could"
-	line "show the #MON I"
-
-	para "raised to my pal"
-	line "in VIOLET."
+	para "そだてたポケモンを"
+	line "キキョウのともだちに"
+	cont "みせてあげたいんだ。"
 	done
 
 CianwoodPokecenter1FUnusedText2: ; unreferenced
-	text "I've been battling"
-	line "my pal in VIOLET"
+	text "キキョウのともだちと"
+	line "つうしんたいせんしてる"
 
-	para "using a MOBILE"
-	line "ADAPTER link."
-
-	para "I'm down 5-7"
-	line "against him. I've"
-	cont "gotta crank it up!"
+	para "いまは5しょう7はい。"
+	line "もっとがんばらなきゃ！"
 	done
 
 CianwoodPokecenter1FSuperNerdText:
-	text "I love showing off"
-	line "the #MON that"
+	text "そだてたポケモンを"
+	line "みせるのがだいすき！"
+	cont "きみもそうだろ？"
 
-	para "I've raised."
-	line "Don't you?"
-
-	para "I'm going to get"
-	line "into a bunch of"
-
-	para "battles, and show"
-	line "off my #MON!"
+	para "もっとしょうぶして"
+	line "ぼくのポケモンを"
+	cont "みせびらかすぞ！"
 	done
 
 CianwoodPokecenter1F_MapEvents:

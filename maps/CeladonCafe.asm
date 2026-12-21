@@ -117,92 +117,88 @@ CeladonCafeTrashcan:
 	jumpstd TrashCanScript
 
 ChefText_Eatathon:
-	text "Hi!"
+	text "いらっしゃいませ！"
 
-	para "We're holding an"
-	line "eatathon contest."
+	para "いまおおぐいたいかいを"
+	line "ひらいて おります。"
 
-	para "We can't serve you"
-	line "right now. Sorry."
+	para "すみませんがちゅうもん"
+	line "は うけつけて いません"
 	done
 
 Fisher1Text_Snarfle:
-	text "…Snarfle, chew…"
+	text "…ズズッ モグモグ…"
 	done
 
 Fisher1Text_Concentration:
-	text "Don't talk to me!"
+	text "はなしかけないで！"
 
-	para "You'll break my"
-	line "concentration!"
+	para "しゅうちゅうが"
+	line "きれる だろ！"
 	done
 
 Fisher2Text_GulpChew:
-	text "…Gulp… Chew…"
+	text "…ゴクン…モグモグ…"
 	done
 
 Fisher2Text_Quantity:
-	text "I take quantity"
-	line "over quality!"
+	text "しつ より"
+	line "りょう だよな！"
 
-	para "I'm happy when I'm"
-	line "full!"
+	para "まんぷくが いちばん！"
 	done
 
 Fisher3Text_MunchMunch:
-	text "Munch, munch…"
+	text "ポリポリ ポリポリ…"
 	done
 
 Fisher3Text_GoldenrodIsBest:
-	text "The food is good"
-	line "here, but GOLDEN-"
-	cont "ROD has the best"
-	cont "food anywhere."
+	text "ここも おいしいけど"
+	line "コガネの りょうりが"
+	cont "せかいいち だね。"
 	done
 
 TeacherText_CrunchCrunch:
-	text "Crunch… Crunch…"
+	text "ポリポリ…ポリポリ…"
 	done
 
 TeacherText_NoCoinCase:
-	text "Nobody here will"
-	line "give you a COIN"
+	text "ここではコインケースは"
+	line "もらえない ぞ。"
 
-	para "CASE. You should"
-	line "look in JOHTO."
+	para "ジョウトを さがして"
+	line "みるんだ な。"
 	done
 
 TeacherText_KeepEating:
-	text "Crunch… Crunch…"
+	text "ポリポリ…ポリポリ…"
 
-	para "I can keep eating!"
+	para "まだまだたべられるぞ！"
 	done
 
 TeacherText_MoreChef:
-	text "More, CHEF!"
+	text "マスター おかわり！"
 	done
 
 EatathonContestPosterText:
-	text "Eatathon Contest!"
-	line "No time limit!"
+	text "おおぐい たいかい！"
+	line "じかん むせいげん！"
 
-	para "A battle without"
-	line "end! The biggest"
-
-	para "muncher gets it"
-	line "all for free!"
+	para "おわりのないたたかい！"
+	line "いちばん たべたひとは"
+	cont "ぜんぶ ただ！"
 	done
 
 FoundLeftoversText:
-	text "<PLAYER> found"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 NoRoomForLeftoversText:
-	text "But <PLAYER> can't"
-	line "hold another item…"
+	text "しかし <PLAYER>は"
+	line "これいじょうもてない…"
 	done
 
 CeladonCafe_MapEvents:

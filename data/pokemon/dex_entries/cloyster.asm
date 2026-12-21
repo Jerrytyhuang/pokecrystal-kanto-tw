@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
-	dw 411, 2920 ; height, weight
+	db "にまいがい@" ; species name
+	dw 15, 1325 ; height (dm), weight (hg)
 
-	db   "Even a missile"
-	next "can't break the"
-	next "spikes it uses to"
+	db   "あいてをつきさす"
+	next "トゲはミサイルでも"
+	next "こわせないほど"
 
-	page "stab opponents."
-	next "They're even hard-"
-	next "er than its shell.@"
+	page "かたくてじょうぶだ。"
+	next "じぶんのカラよりも"
+	next "かたいらしい。@"

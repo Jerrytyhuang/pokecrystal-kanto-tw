@@ -21,29 +21,21 @@ VioletMartCooltrainerMScript:
 	jumptextfaceplayer VioletMartCooltrainerMText
 
 VioletMartGrannyText:
-	text "When you first"
-	line "catch a #MON,"
-	cont "it may be weak."
-
-	para "But it will even-"
-	line "tually grow to be"
-	cont "strong."
-
-	para "It's important to"
-	line "treat #MON with"
-	cont "love."
+	text "つかまえた ばかりの"
+	line "ポケモンはよわいかも。"
+	para "でも いつかは"
+	line "つよく なるよ。"
+	para "あいを もって"
+	line "そだてて あげようね。"
 	done
 
 VioletMartCooltrainerMText:
-	text "#MON can hold"
-	line "items like POTION"
-	cont "and ANTIDOTE."
-
-	para "But they don't"
-	line "appear to know how"
-
-	para "to use manmade"
-	line "items."
+	text "ポケモンは キズぐすり"
+	line "や どくけしを"
+	cont "もてる んだ。"
+	para "でも にんげんの"
+	line "どうぐは つかいかたが"
+	cont "わからない みたい。"
 	done
 
 VioletMart_MapEvents:

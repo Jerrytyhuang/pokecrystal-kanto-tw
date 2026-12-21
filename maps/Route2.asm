@@ -86,68 +86,62 @@ Route2HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_2_HIDDEN_REVIVE
 
 BugCatcherRobSeenText:
-	text "My bug #MON are"
-	line "tough. Prepare to"
-	cont "lose!"
+	text "むしポケモン つよいぞ"
+	line "まける かくご しろ！"
 	done
 
 BugCatcherRobBeatenText:
-	text "I was whipped…"
+	text "まけた ぜ…"
 	done
 
 BugCatcherRobAfterBattleText:
-	text "I'm going to look"
-	line "for stronger bug"
-	cont "#MON."
+	text "もっと つよい"
+	line "むしを さがすぞ！"
 	done
 
 BugCatcherEdSeenText:
-	text "If you walk in"
-	line "tall grass wearing"
-
-	para "shorts, do you get"
-	line "nicks and cuts?"
+	text "たんパンで くさむらに"
+	line "はいると キズだらけ"
+	cont "に なるかな？"
 	done
 
 BugCatcherEdBeatenText:
-	text "Ouch, ouch, ouch!"
+	text "いたた いたた！"
 	done
 
 BugCatcherEdAfterBattleText:
-	text "They'll really"
-	line "sting when you"
-	cont "take a bath."
+	text "おふろの ときに"
+	line "しみる んだよな。"
 	done
 
 BugCatcherDougSeenText:
-	text "Why don't girls"
-	line "like bug #MON?"
+	text "なんで おんなのこは"
+	line "むしが きらいなんだ？"
 	done
 
 BugCatcherDougBeatenText:
-	text "No good!"
+	text "ダメ だぁ！"
 	done
 
 BugCatcherDougAfterBattleText:
-	text "Bug #MON squish"
-	line "like plush toys"
+	text "むしのおなか おすと"
+	line "ぷにぷに して"
 
-	para "when you squeeze"
-	line "their bellies."
+	para "ぬいぐるみ みたいだ。"
 
-	para "I love how they"
-	line "feel!"
+	para "あの さわりごこち"
+	line "だいすき なんだ！"
 	done
 
 Route2SignText:
-	text "ROUTE 2"
+	text "2ばん どうろ"
 
-	para "VIRIDIAN CITY -"
-	line "PEWTER CITY"
+	para "トキワシティ ー"
+	line "ニビシティ"
 	done
 
 Route2DiglettsCaveSignText:
-	text "DIGLETT'S CAVE"
+	text "ディグダのあな"
 	done
 
 Route2_MapEvents:

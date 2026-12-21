@@ -39,42 +39,40 @@ Route12SuperRodG1FishingGuruScript:
 
 
 Route12SuperRodG1AskText:
-	text "I'm the FISHING"
-	line "GURU's brother!"
-	para "I simply Looove"
-	line "fishing!"
-	para "Do you like to"
-	line "fish?"
+	text "オレは つりめいじんの"
+	line "おとうと だ！"
+	para "つりが だいすき"
+	line "なんだぜ！"
+	para "きみも つりは すきか？"
 	done
 
 Route12SuperRodG1YesText:
-	text "Grand! I like your"
-	line "style!"
-	para "Take this and"
-	line "fish, young one!"
+	text "いいぞ！きみの"
+	line "そのかんじ すきだぜ！"
+	para "これで つってこいよ"
+	line "わかもの！"
 	done
 
 Route12SuperRodG1WayOfLifeText:
-	text "Fishing is a way"
-	line "of life!"
-	para "From the seas to"
-	line "rivers, go out and"
-	cont "land the big one!"
+	text "つりとは"
+	line "いきかた なんだ！"
+	para "うみから かわまで"
+	line "おおものをつりあげろ！"
 	done
 
 Route12SuperRodG1NoText:
-	text "Oh... That's so"
-	line "disappointing..."
+	text "はあ…"
+	line "ほんとうに"
+	cont "ざんねん だ…"
 	done
 
 Route12SuperRodG1AfterText:
-	text "Hello there,"
-	line "<PLAYER>!"
-	para "Use the SUPER ROD"
-	line "in any water!"
-	para "You can catch"
-	line "different kinds of"
-	cont "#MON."
+	text "やあ <PLAYER>！"
+	para "どこでも みずべなら"
+	line "すごいつりざおがつかえる"
+	para "いろんな ポケモンが"
+	line "つれるんだぜ！"
+	cont "やってみろよ！"
 	done
 Route12SuperRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "MEGATON@" ; species name
-	dw 407, 6620 ; height, weight
+	db "メガトン@" ; species name
+	dw 14, 3000 ; height (dm), weight (hg)
 
-	db   "Its rock-like body"
-	next "is so durable,"
-	next "even high-powered"
+	db   "いわのようなからだは"
+	next "ものすごくじょうぶ。"
+	next "ダイナマイトで"
 
-	page "dynamite blasts"
-	next "fail to scratch"
-	next "its rugged hide.@"
+	page "ばくはさせても"
+	next "あらいひふには"
+	next "キズひとつつかない。@"

@@ -1,10 +1,10 @@
-	db "MYSTERIOUS@" ; species name
-	dw 307, 1760 ; height, weight
+	db "なぞの@" ; species name
+	dw 11, 800 ; height (dm), weight (hg)
 
-	db   "It is said that it"
-	next "uses the seven-"
-	next "colored core of"
+	db   "からだのちゅうおうでなないろに"
+	next "かがやくコアから "
+	next "はるかうちゅうへむけて"
 
-	page "its body to send"
-	next "electric waves"
-	next "into outer space.@"
+	page "ふしぎなでんぱを"
+	next "たえずはっしんしている"
+	next "といわれている。@"

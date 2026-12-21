@@ -1,10 +1,10 @@
-	db "ARMOR BIRD@" ; species name
-	dw 507, 1110 ; height, weight
+	db "よろいどり@" ; species name
+	dw 17, 505 ; height (dm), weight (hg)
 
-	db   "The feathers that"
-	next "it sheds are very"
-	next "sharp. It is said"
+	db   "ぬけおちたはねは"
+	next "とてもするどい。"
+	next "おおむかしのひとびとは"
 
-	page "that people once"
-	next "used the feathers"
-	next "as swords.@"
+	page "おちていたこのはねを"
+	next "ひろって きれあじするどい"
+	next "けんとしてつかっていた。@"

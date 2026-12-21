@@ -1,19 +1,18 @@
 BikeShopPhoneCallerText:
-	text "Hi, <PLAY_G>!"
-	line "Our BICYCLE sales"
+	text "やあ <PLAY_G>！"
+	line "うちの じてんしゃが"
 
-	para "have gone through"
-	line "the roof!"
+	para "バカうれ なんだよ！"
+	line "すごいよ！"
 
-	para "We owe it all to"
-	line "your advertising"
+	para "きみが うちの"
+	line "じてんしゃで あちこち"
 
-	para "by riding around"
-	line "on our BICYCLE."
+	para "せんでん してくれた"
+	line "おかげ だよ。"
 
-	para "As our way of say-"
-	line "ing thanks, please"
+	para "おれいに その"
+	line "じてんしゃをあげるよ。"
 
-	para "keep that BICYCLE."
-	line "Thanks again!"
+	para "ありがとう な！"
 	done

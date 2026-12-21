@@ -1,10 +1,10 @@
-	db "COCONUT@" ; species name
-	dw 607, 2650 ; height, weight
+	db "やしのみ@" ; species name
+	dw 20, 1200 ; height (dm), weight (hg)
 
-	db   "Living in a good"
-	next "environment makes"
-	next "it grow lots of"
+	db   "よいかんきょうだと"
+	next "たくさんのあたまが"
+	next "はえてくる。"
 
-	page "heads. A head that"
-	next "drops off becomes"
-	next "an EXEGGCUTE.@"
+	page "おちたあたまは"
+	next "タマタマになって"
+	next "くらしていくのだ。@"

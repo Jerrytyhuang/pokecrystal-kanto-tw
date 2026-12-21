@@ -65,100 +65,92 @@ VermilionFanClubG1ReceptionistScript:
 
 
 VermilionFanClubG1ClefairyFanScriptText:
-	text "Won't you admire"
-	line "my CLEFAIRY's"
-	cont "adorable tail?"
+	text "ピッピの しっぽって"
+	line "かわいくない？"
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "I just love my"
-	line "SEEL!"
-	para "It squeals when I"
-	line "hug it!"
+	text "パウワウが だいすき！"
+	line "！"
+	para "だっこすると キュンと"
+	line "なくのよ！"
 	done
 
 VermilionFanClubG1ReceptionistScriptText:
-	text "Our CHAIRMAN is"
-	line "very vocal about"
-	cont "#MON."
+	text "かいちょうは ポケモンの"
+	line "はなしが だいすきなの"
 	done
 
 VermilionFanClubG1IntroText:
-	text "I chair the"
-	line "#MON Fan Club!"
-	para "I have more than"
-	line "100 #MON. I"
-	cont "love them all!"
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#MON!"
-	para "So..."
-	para "Did you come to"
-	line "hear me brag about"
-	cont "my #MON?"
+	text "わしが ポケモンすき"
+	line "クラブの かいちょうじゃ！"
+	para "100ぴき いじょう"
+	line "みんな だいすきじゃ！"
+	cont "！"
+	para "ポケモンには とにかく"
+	line "うるさいんじゃよ！"
+	para "それで…"
+	para "わしの じまんの はなし"
+	line "ききたいのか？"
 	done
 
 VermilionFanClubG1StoryText:
-	text "Good! Then listen"
-	line "up!"
-	para "My favorite"
-	line "RAPIDASH..."
-	para "It...cute..."
-	line "lovely...smart..."
-	cont "plus...amazing..."
-	para "you think so?..."
-	line "oh yes...it..."
-	cont "stunning..."
-	para "kindly... love it!"
-	para "Hug it...when..."
-	line "sleeping...warm"
-	cont "and cuddly..."
-	para "...Oops! Look at"
-	line "the time! I kept"
-	cont "you too long!"
-	para "Thanks for hearing"
-	line "me out! I want you"
-	cont "to have this!"
+	text "よし！ よくきけよ"
+	line "！"
+	para "わしの ギャロップは…"
+	para "かわいい… きれい…"
+	line "かしこい…"
+	cont "しかも… すごいんだ…"
+	para "そうおもうだろ？…"
+	line "いやあ… ほんと…"
+	cont "みりょくてき…"
+	para "やさしくて…"
+	line "だいすきじゃ！"
+	para "ねるとき だきしめると"
+	line "……"
+	cont "あったかいんじゃ…"
+	para "…おっと！ もうこんな"
+	line "じかんか！"
+	cont "ながばなし だったな！"
+	para "きいてくれて かんしゃ！"
+	line "これを あげよう！"
 	done
 
 VermilionFanClubG1VoucherText:
-	text "<PLAYER> received a"
-	line "BIKE VOUCHER!"
+	text "<PLAYER>は"
+	line "ひきかえけん いるて！"
 	done
 
 VermilionFanClubG1ExplainText:
-	text "Exchange that for"
-	line "a BICYCLE!"
-	para "Don't worry, my"
-	line "FEAROW will FLY me"
-	cont "anywhere!"
-	para "So, I don't need a"
-	line "BICYCLE!"
-	para "I hope you like"
-	line "cycling!"
+	text "じてんしゃと こうかん"
+	line "しておいで！"
+	para "わしは オニドリルが"
+	line "そらをとんで くれる"
+	cont "！"
+	para "じてんしゃは いらんよ"
+	line "！"
+	para "たのしんで くれよ！"
 	done
 
 VermilionFanClubG1NoStoryText:
-	text "Oh."
-	para "Come back when you"
-	line "want to hear my"
-	cont "story!"
+	text "そうか。"
+	para "ききたくなったら"
+	line "また くるが よい！"
 	done
 
 VermilionFanClubG1FinalText:
-	text "Hello, <PLAYER>!"
-	para "Did you come see"
-	line "me about my"
-	cont "#MON again?"
-	para "No? Too bad!"
+	text "やあ <PLAYER>！"
+	para "また はなしをききにきた？"
+	line "？"
+	para "ちがうのか！ ざんねん"
 	done
 
 VermilionFanClubG1ClefairyText:
-	text "CLEFAIRY: Pippii!"
+	text "ピッピ「ピッピ！"
 	done
 
 VermilionFanClubG1SeelText:
-	text "SEEL: Kyuoo!"
+	text "パウワウ「キュウー！"
 	done
 VermilionFanClubEra1_MapEvents:
 	db 0, 0 ; filler

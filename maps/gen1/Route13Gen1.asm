@@ -65,181 +65,182 @@ Route13G1Sign:
 	jumptext Route13G1SignText
 
 TrainerRoute13G1ASeenText:
-	text "My bird #MON"
-	line "want to scrap!"
+	text "オレの とりポケモンが"
+	line "たたかいたがってるぜ！"
 	done
 
 TrainerRoute13G1ABeatenText:
-	text "My"
-	line "bird combo lost?"
+	text "オレの とりチームが"
+	line "まけたのか？"
 	done
 
 TrainerRoute13G1AAfterText:
-	text "My #MON look"
-	line "happy even though"
-	cont "they lost."
+	text "ポケモンたちはまけても"
+	line "なんだか"
+	cont "うれしそうだな。"
 	done
 
 TrainerRoute13G1BSeenText:
-	text "I'm told I'm good"
-	line "for a kid!"
+	text "こどもの わりに"
+	line "つよいって"
+	cont "いわれるの！"
 	done
 
 TrainerRoute13G1BBeatenText:
-	text "Ohh!"
-	line "I lost!"
+	text "ああっ！"
+	line "まけちゃった！"
 	done
 
 TrainerRoute13G1BAfterText:
-	text "I want to become"
-	line "a good trainer."
-	cont "I'll train hard."
+	text "いい トレーナーに"
+	line "なりたいの。"
+	cont "もっとれんしゅうするわ。"
 	done
 
 TrainerRoute13G1CSeenText:
-	text "Wow! Your BADGEs"
-	line "are too cool!"
+	text "わあ！ その バッジ"
+	line "カッコいいわね！"
 	done
 
 TrainerRoute13G1CBeatenText:
-	text "Not"
-	line "enough!"
+	text "まだ"
+	line "たりない！"
 	done
 
 TrainerRoute13G1CAfterText:
-	text "You got those"
-	line "BADGEs from GYM"
-	cont "LEADERs. I know!"
+	text "その バッジは"
+	line "ジムリーダーから"
+	cont "もらったね。しってる！"
 	done
 
 TrainerRoute13G1DSeenText:
-	text "My cute #MON"
-	line "wish to make your"
-	cont "acquaintance."
+	text "かわいい ポケモンが"
+	line "あなたと"
+	cont "なかよくなりたそう。"
 	done
 
 TrainerRoute13G1DBeatenText:
-	text "Wow!"
-	line "You totally won!"
+	text "わあ！"
+	line "あなたのかちね！"
 	done
 
 TrainerRoute13G1DAfterText:
-	text "You have to make"
-	line "#MON fight to"
-	cont "toughen them up!"
+	text "たたかうほどポケモンは"
+	line "つよく"
+	cont "なるのよ！"
 	done
 
 TrainerRoute13G1ESeenText:
-	text "I found CARBOS in"
-	line "a cave once."
+	text "まえに どうくつで"
+	line "インドメタシンひろった。"
 	done
 
 TrainerRoute13G1EBeatenText:
-	text "Just"
-	line "messed up!"
+	text "しっぱい"
+	line "しちゃった！"
 	done
 
 TrainerRoute13G1EAfterText:
-	text "CARBOS boosted"
-	line "the SPEED of my"
-	cont "#MON."
+	text "インドメタシンは"
+	line "ポケモンの すばやさを"
+	cont "あげてくれるわ。"
 	done
 
 TrainerRoute13G1FSeenText:
-	text "The wind's blowing"
-	line "my way!"
+	text "かぜが オレの ほうに"
+	line "ふいてるぜ！"
 	done
 
 TrainerRoute13G1FBeatenText:
-	text "The"
-	line "wind turned!"
+	text "かぜむきが"
+	line "かわった！"
 	done
 
 TrainerRoute13G1FAfterText:
-	text "I'm beat. I guess"
-	line "I'll FLY home."
+	text "まけたぜ。"
+	line "そらをとぶで"
+	cont "いえに かえろう。"
 	done
 
 TrainerRoute13G1GSeenText:
-	text "Sure, I'll play"
-	line "with you!"
+	text "いいわよ "
+	line "あそんであげる！"
 	done
 
 TrainerRoute13G1GBeatenText:
-	text "Oh!"
-	line "You little brute!"
+	text "まあ！"
+	line "らんぼうね！"
 	done
 
 TrainerRoute13G1GAfterText:
-	text "I wonder which is"
-	line "stronger, male or"
-	cont "female #MON?"
+	text "オスと メスでは"
+	line "どっちの ポケモンが"
+	cont "つよいのかしら？"
 	done
 
 TrainerRoute13G1HSeenText:
-	text "Do you want to"
-	line "#MON with me?"
+	text "わたしと ポケモン"
+	line "しない？"
 	done
 
 TrainerRoute13G1HBeatenText:
-	text "It's over"
-	line "already?"
+	text "もう"
+	line "おわりなの？"
 	done
 
 TrainerRoute13G1HAfterText:
-	text "I don't know"
-	line "anything about"
-	cont "#MON. I just"
-	cont "like cool ones!"
+	text "ポケモンのことは"
+	line "よくしらないの。"
+	cont "かっこいいのが すき！"
 	done
 
 TrainerRoute13G1ISeenText:
-	text "What're you"
-	line "lookin' at?"
+	text "なにを"
+	line "みてんだよ？"
 	done
 
 TrainerRoute13G1IBeatenText:
-	text "Dang!"
-	line "Stripped gears!"
+	text "ちくしょう！"
+	line "ギアが はずれた！"
 	done
 
 TrainerRoute13G1IAfterText:
-	text "Get lost!"
+	text "うせろ！"
 	done
 
 TrainerRoute13G1JSeenText:
-	text "I always go with"
-	line "bird #MON!"
+	text "いつも とりポケモンを"
+	line "つかってるぜ！"
 	done
 
 TrainerRoute13G1JBeatenText:
-	text "Out"
-	line "of power!"
+	text "ちからが"
+	line "つきた！"
 	done
 
 TrainerRoute13G1JAfterText:
-	text "I wish I could"
-	line "fly like PIDGEY"
-	cont "and PIDGEOTTO..."
+	text "ポッポや ピジョン"
+	line "みたいに そらを"
+	cont "とびたいなあ……"
 	done
 
 Route13G1TrainerTips1Text:
-	text "TRAINER TIPS"
-	para "Look to the left"
-	line "of that post!"
+	text "おとくな けいじばん！"
+	para "あの はしらの"
+	line "ひだりを みろ！"
 	done
 
 Route13G1TrainerTips2Text:
-	text "TRAINER TIPS"
-	para "Use SELECT to"
-	line "switch items in"
-	cont "the ITEM window!"
+	text "おとくな けいじばん！"
+	para "どうぐの がめんで"
+	line "セレクトボタンをおすと"
+	cont "ならびかえができるぞ！"
 	done
 
 Route13G1SignText:
-	text "ROUTE 13"
-	line "North to SILENCE"
-	cont "BRIDGE"
+	text "13ばんどうろ"
+	line "きた"
+	cont "サイレンスブリッジ"
 	done
 Route13Gen1_MapEvents:
 	db 0, 0 ; filler

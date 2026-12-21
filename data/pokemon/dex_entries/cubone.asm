@@ -1,10 +1,10 @@
-	db "LONELY@" ; species name
-	dw 104, 140 ; height, weight
+	db "こどく@" ; species name
+	dw 4, 65 ; height (dm), weight (hg)
 
-	db   "It lost its mother"
-	next "after its birth."
-	next "It wears its"
+	db   "うまれてすぐに"
+	next "ははおやをなくした。"
+	next "いつもははのホネを"
 
-	page "mother's skull,"
-	next "never revealing"
-	next "its true face.@"
+	page "かぶっているので"
+	next "すがおをだれにも"
+	next "みせたことがない。@"

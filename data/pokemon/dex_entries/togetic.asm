@@ -1,10 +1,10 @@
-	db "HAPPINESS@" ; species name
-	dw 200, 70 ; height, weight
+	db "しあわせ@" ; species name
+	dw 6, 32 ; height (dm), weight (hg)
 
-	db   "Although it does"
-	next "not flap its wings"
-	next "very much, it can"
+	db   "せなかのちいさなはねを"
+	next "めったにうごかさずに"
+	next "そらにうかんでいる。"
 
-	page "stay up in the air"
-	next "as it tags along"
-	next "after its trainer.@"
+	page "だいすきなトレーナーの"
+	next "そばにぴったり"
+	next "ついてとんでいる。@"

@@ -44,52 +44,44 @@ Route32Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route32Pokecenter1FCooltrainerFText
 
 Route32Pokecenter1FFishingGuruText_Question:
-	text "This is a great"
-	line "fishing spot."
-
-	para "You saw people"
-	line "fishing? How"
-	cont "about you?"
-
-	para "Would you like one"
-	line "of my RODS?"
+	text "ここはいい"
+	line "つりスポットだぞ。"
+	para "つってるひとを"
+	line "みただろ？きみは？"
+	para "つりざおを"
+	line "やろうか？"
 	done
 
 Route32Pokecenter1FFishingGuruText_Yes:
-	text "Heh, that's good"
-	line "to hear."
-
-	para "Now you're an"
-	line "angler too!"
+	text "へへっ "
+	line "きいてうれしいぜ。"
+	para "これできみも"
+	line "つりびとだ！"
 	done
 
 Route32Pokecenter1FFishingGuruText_GiveOldRod:
-	text "Fishing is great!"
-
-	para "If there's water,"
-	line "be it the sea or a"
-
-	para "stream, try out"
-	line "your ROD."
+	text "つりはさいこうだ！"
+	para "みずさえあれば"
+	line "うみでも"
+	cont "かわでもさおを"
+	cont "だしてみよう。"
 	done
 
 Route32Pokecenter1FFishingGuruText_No:
-	text "Oh. That's rather"
-	line "disappointing…"
+	text "おお。"
+	line "ざんねんだ……"
 	done
 
 Route32Pokecenter1FFishingGuruText_After:
-	text "Yo, kid. How are"
-	line "they biting?"
+	text "よお こぞう。"
+	line "つれてるかい？"
 	done
 
 Route32Pokecenter1FCooltrainerFText:
-	text "What should I make"
-	line "my #MON hold?"
-
-	para "Maybe an item that"
-	line "increases ATTACK"
-	cont "power…"
+	text "ポケモンになにを"
+	line "もたせようかな？"
+	para "こうげきりょくが"
+	line "あがるどうぐがいいな。"
 	done
 
 Route32Pokecenter1F_MapEvents:

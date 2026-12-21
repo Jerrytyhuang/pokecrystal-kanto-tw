@@ -1,10 +1,10 @@
-	db "BIG JAW@" ; species name
-	dw 707, 1960 ; height, weight
+	db "おおあご@" ; species name
+	dw 23, 888 ; height (dm), weight (hg)
 
-	db   "Although it has a"
-	next "massive body, its"
-	next "powerful hind legs"
+	db   "おおきなからだでも"
+	next "ちからづよい"
+	next "うしろあしのおかげで"
 
-	page "enable it to move"
-	next "quickly, even on"
-	next "the ground.@"
+	page "りくじょうでも"
+	next "すばやく"
+	next "うごけるのだ。@"

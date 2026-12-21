@@ -79,47 +79,45 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "I am BRUNO of the"
-	line "ELITE FOUR."
+	text "わしがしてんのうシバだ。"
 
-	para "I always train to"
-	line "the extreme be-"
-	cont "cause I believe in"
-	cont "our potential."
+	para "じぶんとポケモンの"
+	line "かのうせいをしんじて"
+	cont "げんかいまできたえ"
+	cont "ぬいている。"
 
-	para "That is how we"
-	line "became strong."
+	para "そうやってわしらは"
+	line "つよくなったのだ。"
 
-	para "Can you withstand"
-	line "our power?"
+	para "わしらのちからに"
+	line "たえられるかな？"
 
-	para "Hm? I see no fear"
-	line "in you. You look"
+	para "む？そのめにまよいは"
+	line "ないようだな。"
+	cont "いいかくごだ。"
+	cont "たたかうにふさわしい！"
 
-	para "determined. Per-"
-	line "fect for battle!"
+	para "じゅんびはいいか "
+	line "<PLAYER>？"
 
-	para "Ready, <PLAYER>?"
-	line "You will bow down"
+	para "あっとうてきなちからのまえに"
+	line "ひれふすがよい！"
 
-	para "to our overwhelm-"
-	line "ing power!"
-
-	para "Hoo hah!"
+	para "ウオオオーッ！"
 	done
 
 BrunoScript_BrunoBeatenText:
-	text "Why? How could we"
-	line "lose?"
+	text "なぜだ？"
+	line "わしらがまけるとは？"
 	done
 
 BrunoScript_BrunoDefeatText:
-	text "Having lost, I"
-	line "have no right to"
-	cont "say anything…"
+	text "まけたいじょう"
+	line "もうなんもいうしかくは"
+	cont "ない……"
 
-	para "Go face your next"
-	line "challenge!"
+	para "つぎのちょうせんへ"
+	line "すすむがよい！"
 	done
 
 BrunosRoom_MapEvents:

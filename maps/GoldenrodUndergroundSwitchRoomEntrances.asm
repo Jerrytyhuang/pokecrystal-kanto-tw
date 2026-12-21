@@ -587,295 +587,229 @@ UndergroundRivalRetreatMovement2:
 	step_end
 
 UndergroundEthanBeforeText:
-	text "ETHAN: <PLAYER>!"
-	line "I followed TEAM"
-	cont "ROCKET's trail here."
-	para "SILVER and I have"
-	line "both trained hard"
-	cont "to catch up to you."
-	para "Take on my full"
-	line "team of six!"
+	text "ヒビキ:<PLAYER>！"
+	line "ロケットだんをおって"
+	cont "ここまできたんだ。"
+	para "きみにおいつくため"
+	line "シルバーととっくんを"
+	cont "してきたんだよ。"
+	para "いまからぜんちからの"
+	line "6ひきでちょうせんするよ！"
 	done
 
 UndergroundEthanWinText:
-	text "ETHAN: So strong..."
-	line "Is this the KANTO"
-	cont "CHAMPION's power?"
+	text "ヒビキ:すごいな……"
+	line "これがチャンピオンの"
+	cont "ほんとうのじつちからなのか……"
 	done
 
 UndergroundEthanLossText:
-	text "ETHAN: I did it!"
-	line "I finally caught up!"
+	text "ヒビキ:やったぞ！"
+	line "ついにおいついたよ！"
 	done
 
 UndergroundEthanAfterText:
-	text "ETHAN: Whew... You"
-	line "never disappoint!"
-	cont "Go stop ROCKET!"
+	text "ヒビキ:さすがだな！"
+	line "ロケットだんのことは"
+	cont "きみにまかせるよ！"
 	done
 
 UndergroundRivalBeforeText:
-	text "Hold it!"
-
-	para "I saw you, so I"
-	line "tailed you."
-
-	para "I don't need you"
-	line "underfoot while I"
-
-	para "take care of TEAM"
-	line "ROCKET."
-
-	para "…Wait a second."
-	line "You beat me be-"
-	cont "fore, didn't you?"
-
-	para "That was just a"
-	line "fluke."
-
-	para "But I repay my"
-	line "debts!"
+	text "まて！"
+	para "きみをみつけたから"
+	line "あとをつけてきた。"
+	para "ロケットだんをたおすのに"
+	line "じゃまなやつは"
+	cont "いらないんだ。"
+	para "……まえにいちどおれに"
+	line "かったよな？"
+	para "あれはただの"
+	line "まぐれだ。"
+	para "あのかりは"
+	line "きっちりかえしてもらう"
 	done
 
 UndergroundRivalWinText:
-	text "…Why…"
-	line "Why do I lose?"
-
-	para "I've assembled the"
-	line "toughest #MON."
-
-	para "I didn't ease up"
-	line "on the gas."
-
-	para "So why do I lose?"
+	text "……なぜだ……なぜまた"
+	line "まけたんだ？"
+	para "さいきょうのポケモンを"
+	line "そろえててかげんも"
+	cont "しなかったのに。"
+	para "なのにどうして？"
 	done
 
 UndergroundRivalAfterText:
-	text "…I don't under-"
-	line "stand…"
-
-	para "Is what that LANCE"
-	line "guy said true?"
-
-	para "That I don't treat"
-	line "#MON properly?"
-
-	para "Love…"
-
-	para "Trust…"
-
-	para "Are they really"
-	line "what I lack?"
-
-	para "Are they keeping"
-	line "me from winning?"
-
-	para "I… I just don't"
-	line "understand."
-
-	para "But it's not going"
-	line "to end here."
-
-	para "Not now. Not"
-	line "because of this."
-
-	para "I won't give up my"
-	line "dream of becoming"
-
-	para "the world's best"
-	line "#MON trainer!"
+	text "……わからない……"
+	para "ワタルのいったことは"
+	line "ほんとうなのか？"
+	para "ポケモンをたいせつに"
+	line "していないって……"
+	para "あい……しんらい……"
+	para "おれにあしりないのは"
+	line "そんなものなのか？"
+	para "だからかてない"
+	line "っていうのか？"
+	para "まだわからない。"
+	para "だがこのままでは"
+	line "おわらないぞ！"
+	para "ここではぜったいに"
+	line "おわらせない！"
+	para "せかいさいきょうのトレーナー"
+	line "になるゆめは"
+	cont "あきらめない！"
 	done
 
 UndergroundRivalLossText:
-	text "Humph. This is my"
-	line "real power, wimp."
-
-	para "I'll make TEAM"
-	line "ROCKET history."
-
-	para "And I'm going to"
-	line "grind that LANCE"
-	cont "under my heels."
+	text "ふん これがほんとうの"
+	line "じつちからだ じゃくむしめ。"
+	para "ロケットだんのなを"
+	line "ひろめてワタルを"
+	cont "ぶったおしてやる！"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_SuperNerdText:
-	text "I was challenged"
-	line "to a battle down-"
-	cont "stairs."
-
-	para "It's rough down"
-	line "there. You'd"
-	cont "better be careful."
+	text "したでしょうぶを"
+	line "いどまれちまった。"
+	para "したはあぶないから"
+	line "きをつけてな。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_TeacherText:
-	text "There are some"
-	line "shops downstairs…"
-
-	para "But there are"
-	line "also trainers."
-
-	para "I'm scared to go"
-	line "down there."
+	text "したにみせがいくつか"
+	line "あるけどな……"
+	para "トレーナーもおおい。"
+	para "もうおりたくないよ。"
 	done
 
 GruntM11SeenText:
-	text "Open one shutter,"
-	line "another closes."
-
-	para "Bet you can't get"
-	line "where you want!"
+	text "ひとつあければ"
+	line "べつのとびらがしまる。"
+	para "うまくすすめるか"
+	line "やってみろ！"
 	done
 
 GruntM11BeatenText:
-	text "Drat! I was sunk"
-	line "by indecision!"
+	text "くそっ！まよっちまった"
+	line "のがいけなかった！"
 	done
 
 GruntM11AfterBattleText:
-	text "I'm confused too…"
-	line "The switch on the"
-
-	para "end is the one to"
-	line "press first, but…"
+	text "おれもわからなくなった"
+	line "いちばんおくのスイッチから"
+	cont "おすんだよな……"
 	done
 
 GruntM25SeenText:
-	text "Kwahaha!"
-
-	para "Confounded by the"
-	line "shutters, are we?"
-
-	para "I'll let you in on"
-	line "a secret if you"
-	cont "can beat me!"
+	text "ワハハ！シャッターで"
+	line "めがまわったか？"
+	para "おれにかったら"
+	line "ひみつをおしえてやる！"
 	done
 
 GruntM25BeatenText:
-	text "Uwww…"
-	line "I blew it."
+	text "うわあ……やっちった"
 	done
 
 GruntM25AfterBattleText:
-	text "All right. A hint!"
-
-	para "Change the order"
-	line "of switching."
-
-	para "That'll change the"
-	line "ways the shutters"
-	cont "open and close."
+	text "よし ヒントだ！"
+	para "おすじゅんばんをかえると"
+	line "シャッターのひらきかたも"
+	cont "かわるんだぜ。"
 	done
 
 BurglarDuncanSeenText:
-	text "Fork over your"
-	line "goodies!"
+	text "いいものをぜんぶ"
+	line "おいていけ！"
 	done
 
 BurglarDuncanBeatenText:
-	text "Mercy!"
+	text "かんべんしてくれ！"
 	done
 
 BurglarDuncanAfterBattleText:
-	text "Steal and sell!"
-	line "That's basic in"
-	cont "crime, kid!"
+	text "ぬすんでうる！それが"
+	line "あくとうのきほんだぜ"
+	cont "ボウズ！"
 	done
 
 BurglarEddieSeenText:
-	text "They ditched this"
-	line "project before"
-	cont "they finished."
-
-	para "I'm searching for"
-	line "leftover loot."
+	text "ここはこうじがとちゅうで"
+	line "ほったらかしなんだ。"
+	para "おたからがのこってないか"
+	line "さがしてるのさ。"
 	done
 
 BurglarEddieBeatenText:
-	text "Over the top!"
+	text "ひどすぎるぜ！"
 	done
 
 BurglarEddieAfterBattleText:
-	text "UNDERGROUND WARE-"
-	line "HOUSE?"
-
-	para "What do you want"
-	line "to go there for?"
-
-	para "There's nothing"
-	line "down there."
+	text "ちかそうこだと？"
+	para "なんをしにいくんだ？"
+	para "したにはなんもないぜ。"
 	done
 
 GruntM13SeenText:
-	text "I don't care if"
-	line "you're lost."
-
-	para "You show up here,"
-	line "you're nothing but"
-	cont "a victim!"
+	text "まいごかどうかは"
+	line "しらねえよ。"
+	para "ここにあらわれたなら"
+	line "ただじゃおかないぜ！"
+	cont "！"
 	done
 
 GruntM13BeatenText:
-	text "Urk! Yeah, think"
-	line "you're cool, huh?"
+	text "くっ！カッコつけて"
+	line "んじゃねえ！"
 	done
 
 GruntM13AfterBattleText:
-	text "You must have ice"
-	line "in your veins to"
-	cont "dis TEAM ROCKET."
+	text "ロケットだんにさからう"
+	line "なんていいどきょうだぜ！"
+	cont "。"
 	done
 
 SwitchRoomText_Switch1:
-	text "It's labeled"
-	line "SWITCH 1."
+	text "「スイッチ1」とある。"
 	done
 
 GruntF3SeenText:
-	text "Are you lost? No,"
-	line "you can't be."
-
-	para "You don't have"
-	line "that scared look."
-
-	para "I'll give you"
-	line "something to be"
-	cont "scared about!"
+	text "まいごか？いや ぜんぜん"
+	line "こわがってないから"
+	cont "ちがうみたいだな。"
+	para "それならこわがらせて"
+	line "やろうじゃねえか！"
 	done
 
 GruntF3BeatenText:
-	text "How could you?"
+	text "そんなバカな！"
 	done
 
 GruntF3AfterBattleText:
-	text "Go wherever you'd"
-	line "like! Get lost!"
-	cont "See if I care!"
+	text "すきにいけ！あっち"
+	line "いけ！しらねえぞ！"
 	done
 
 SwitchRoomText_OffTurnOn:
-	text "It's OFF."
-	line "Turn it ON?"
+	text "いまオフだ。"
+	line "オンにするかい？"
 	done
 
 SwitchRoomText_OnTurnOff:
-	text "It's ON."
-	line "Turn it OFF?"
+	text "いまオンだ。"
+	line "オフにするかい？"
 	done
 
 SwitchRoomText_Switch2:
-	text "It's labeled"
-	line "SWITCH 2."
+	text "「スイッチ2」とある。"
 	done
 
 SwitchRoomText_Switch3:
-	text "It's labeled"
-	line "SWITCH 3."
+	text "「スイッチ3」とある。"
 	done
 
 SwitchRoomText_Emergency:
-	text "It's labeled"
-	line "EMERGENCY."
+	text "「きんきゅうスイッチ」だ。"
+	line "。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

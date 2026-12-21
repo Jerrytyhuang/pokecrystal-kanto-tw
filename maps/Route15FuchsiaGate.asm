@@ -10,11 +10,11 @@ Route15FuchsiaGateOfficerScript:
 	jumptextfaceplayer Route15FuchsiaGateOfficerText
 
 Route15FuchsiaGateOfficerText:
-	text "You're working on"
-	line "a #DEX? That's"
+	text "ポケモンずかんを"
+	line "つくっているのかい？"
 
-	para "really something."
-	line "Don't give up!"
+	para "すごいなあ。"
+	line "あきらめずがんばれよ！"
 	done
 
 Route15FuchsiaGate_MapEvents:

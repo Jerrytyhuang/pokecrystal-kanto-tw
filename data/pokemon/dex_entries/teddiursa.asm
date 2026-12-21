@@ -1,10 +1,10 @@
-	db "LITTLE BEAR@" ; species name
-	dw 200, 190 ; height, weight
+	db "こぐま@" ; species name
+	dw 6, 88 ; height (dm), weight (hg)
 
-	db   "It always licks"
-	next "honey. Its palm"
-	next "tastes sweet"
+	db   "いつもあまいみつを"
+	next "なめつづけている。"
+	next "てのひらにみつが"
 
-	page "because of all the"
-	next "honey it has"
-	next "absorbed.@"
+	page "たっぷりしみこんで"
+	next "いるので てをなめて"
+	next "もあまいのである。@"

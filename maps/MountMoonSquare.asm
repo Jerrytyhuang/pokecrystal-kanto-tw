@@ -126,8 +126,8 @@ ClefairyFleeMovement:
 	step_end
 
 DontLitterSignText:
-	text "MT.MOON SQUARE"
-	line "DON'T LITTER"
+	text "おつきみやま ひろば"
+	line "ゴミを すてないでね"
 	done
 
 MountMoonSquare_MapEvents:

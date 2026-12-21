@@ -148,129 +148,107 @@ CeruleanCityHiddenBerserkGene:
 	hiddenitem BERSERK_GENE, EVENT_FOUND_BERSERK_GENE_IN_CERULEAN_CITY
 
 CeruleanCityCooltrainerMText1:
-	text "KANTO's POWER"
-	line "PLANT?"
+	text "カントーのはつでんしょかい"
 
-	para "It's near the end"
-	line "of ROUTE 9, the"
+	para "ここからひがしへすすんだ"
+	line "9ばんどうろのさきだよ。"
 
-	para "road that heads"
-	line "east from here."
-
-	para "I think there was"
-	line "an accident of"
-	cont "some sort there."
+	para "なにやらじこが"
+	line "おきたらしいよ。"
 	done
 
 CeruleanCityCooltrainerMText2:
-	text "You're collecting"
-	line "every single kind"
-	cont "of #MON?"
+	text "ポケモンぜんぶあつめて"
+	line "いるのかい？"
 
-	para "That must be quite"
-	line "a challenge, but"
-	cont "it sounds fun too."
+	para "たいへんだろうけど"
+	line "たのしそうだね。"
 	done
 
 CeruleanCitySuperNerdText:
-	text "The CAPE in the"
-	line "north is a good"
-
-	para "place for dates."
-	line "Girls like it!"
+	text "きたのみさきは"
+	line "デートのめいしょさ。"
+	cont "おんなのこににんきだよ！"
 	done
 
 CeruleanCitySlowbroText:
-	text "SLOWBRO: Yarah?"
+	text "ヤドラン:ヤドーン？"
 	done
 
 CeruleanCityCooltrainerFText1:
-	text "My SLOWBRO and I"
-	line "make an awesome"
-	cont "combination!"
+	text "ぼくとヤドランの"
+	line "コンビはさいきょうさ！"
 	done
 
 CeruleanCityCooltrainerFText2:
-	text "SLOWBRO, show me"
-	line "your CONFUSION!"
+	text "ヤドラン！"
+	line "ねんりきをみせてやれ"
 	done
 
 CeruleanCityCooltrainerFText3:
-	text "…"
+	text "……"
 	done
 
 CeruleanCityFisherText:
-	text "I'm a huge fan of"
-	line "CERULEAN GYM's"
-	cont "MISTY."
+	text "ハナダジムのカスミの"
+	line "だいファンなのよ！"
 	done
 
 CeruleanCityFisherRocketTipText:
-	text "I saw this shady"
-	line "guy go off toward"
-	cont "CERULEAN's CAPE."
+	text "あやしいひとが"
+	line "ハナダみさきのほうへ"
+	cont "あるいていったよ。"
 	done
 
 CeruleanCityYoungsterText1:
-	text "There used to be a"
-	line "cave here that had"
-
-	para "horribly powerful"
-	line "#MON in it."
+	text "むかしここにどうくつがあって"
+	line "ものすごくつよい"
+	cont "ポケモンがいたんだ。"
 	done
 
 CeruleanCityYoungsterText2:
-	text "Ayuh?"
+	text "あれ？"
 
-	para "My ITEMFINDER is"
-	line "responding…"
+	para "ダウジングマシンが"
+	line "はんのうしている……"
 	done
 
 CeruleanCitySignText:
-	text "CERULEAN CITY"
+	text "ハナダシティ"
 
-	para "A Mysterious Blue"
-	line "Aura Surrounds It"
+	para "しんぴのあおいひかりに"
+	line "つつまれたまち"
 	done
 
 CeruleanGymSignText:
-	text "CERULEAN CITY"
-	line "#MON GYM"
-	cont "LEADER: MISTY"
+	text "ハナダ ポケモンジム"
+	line "リーダー:カスミ"
 
-	para "The Tomboyish"
-	line "Mermaid"
+	para "おてんばにんぎょ"
 	done
 
 CeruleanBikeShopSignText:
-	text "There's a notice"
-	line "here…"
+	text "はりがみがある……"
 
-	para "The BIKE SHOP has"
-	line "moved to GOLDENROD"
-	cont "CITY in JOHTO…"
+	para "サイクルショップは"
+	line "コガネへいてんした……"
 	done
 
 CeruleanPoliceSignText:
-	text "There's a notice"
-	line "here…"
+	text "はりがみがある……"
 
-	para "Stamp out thievery"
-	line "and make the city"
+	para "どろぼうをなくして"
+	line "あかるくたのしいまちへ！"
 
-	para "a friendlier, more"
-	line "cheerful place!"
-
-	para "CERULEAN POLICE"
+	para "ハナダけいさつ"
 	done
 
 CeruleanCapeSignText:
-	text "CERULEAN CAPE"
-	line "AHEAD"
+	text "このさき ハナダみさき"
 	done
 
 CeruleanLockedDoorText:
-	text "It's locked…"
+	text "かぎがかかってる……"
 	done
 
 CeruleanCity_MapEvents:

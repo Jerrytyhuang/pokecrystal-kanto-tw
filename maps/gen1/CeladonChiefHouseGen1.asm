@@ -15,24 +15,25 @@ CeladonChiefHouseSailorScript:
 	jumptextfaceplayer CeladonChiefHouseSailorScriptText
 
 CeladonChiefHouseChiefScriptText:
-	text "Hehehe! The slots"
-	line "just reel in the"
-	cont "dough, big time!"
+	text "ひっひっひ！"
+	line "スロットで かねが"
+	cont "ザクザク もうかるぜ！"
 	done
 
 CeladonChiefHouseRocketScriptText:
-	text "CHIEF!"
-	para "We just shipped"
-	line "2000 #MON as"
-	cont "slot prizes!"
+	text "ボス！"
+	para "けいひんの ポケモン"
+	line "2000ひき を"
+	cont "さっき おくった"
+	cont "ところで あります！"
 	done
 
 CeladonChiefHouseSailorScriptText:
-	text "Don't touch the"
-	line "poster at the GAME"
-	cont "CORNER!"
-	para "There's no secret"
-	line "switch behind it!"
+	text "ゲームコーナーの"
+	line "ポスターに さわるな！"
+	para "ポスターの うらに"
+	line "ひみつの スイッチなど"
+	cont "ないからな！"
 	done
 CeladonChiefHouseGen1_MapEvents:
 	db 0, 0 ; filler

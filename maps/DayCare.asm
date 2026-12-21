@@ -74,83 +74,55 @@ DayCareBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Text_GrampsLookingForYou:
-	text "Gramps was looking"
-	line "for you."
+	text "おじいさんが"
+	line "。"
 	done
 
 Text_DayCareManTalksAboutEggTicket: ; unreferenced
-	text "I'm the DAY-CARE"
-	line "MAN."
-
-	para "There's something"
-	line "new in GOLDENROD"
-
-	para "called the TRADE"
-	line "CORNER."
-
-	para "I was given an EGG"
-	line "TICKET that can be"
-
-	para "traded in for a"
-	line "ODD EGG."
-
-	para "But since we run a"
-	line "DAY-CARE, we don't"
-
-	para "need it. You may"
-	line "as well have it."
+	text "きみをさがしてたよ。"
+	para "そだてやのじいさんじゃ。"
+	line "コガネシティに「こうかん」"
+	para "のばしょができたんじゃ。"
+	line "「ふしぎなたまご」が"
+	para "もらえるけんがあるんじゃ"
+	line "わしらはそだてやじゃから"
+	cont "おまえさんにやるよ！"
 	done
 
 DayCareManText_GiveOddEgg:
-	text "I'm the DAY-CARE"
-	line "MAN."
-
-	para "Do you know about"
-	line "EGGS?"
-
-	para "I was raising"
-	line "#MON with my"
-	cont "wife, you see."
-
-	para "We were shocked to"
-	line "find an EGG!"
-
-	para "How incredible is"
-	line "that?"
-
-	para "Well, wouldn't you"
-	line "like this EGG?"
-
-	para "Then fine, this is"
-	line "yours to keep!"
+	text "そだてやのじいさんじゃ。"
+	para "「タマゴ」しってるか？"
+	para "ばあさんとポケモンの"
+	line "せわをしていたら"
+	cont "タマゴをみつけたんだ！"
+	para "ふしぎじゃろう？"
+	para "どうじゃ このタマゴを"
+	line "うけとってみるか？"
+	para "よし きまりじゃ！"
+	line "このタマゴをやるよ！"
 	done
 
 DayCareText_ComeAgain: ; unreferenced
-	text "Come again."
+	text "またきてくれよ。"
 	done
 
 DayCareText_GotOddEgg:
-	text "<PLAYER> received"
-	line "ODD EGG!"
+	text "<PLAYER>はふしぎな"
+	line "タマゴをもらった！"
 	done
 
 DayCareText_DescribeOddEgg:
-	text "I found that when"
-	line "I was caring for"
-
-	para "someone's #MON"
-	line "before."
-
-	para "But the trainer"
-	line "didn't want the"
-
-	para "EGG, so I'd kept"
-	line "it around."
+	text "まえにほかのトレーナーの"
+	line "ポケモンをあずかったとき"
+	cont "にみつけたんじゃ。"
+	para "でもそのトレーナーは"
+	line "いらないといったんで"
+	cont "もっていたんじゃよ。"
 	done
 
 DayCareText_PartyFull:
-	text "You've no room for"
-	line "this."
+	text "これいじょうポケモンを"
+	line "もてないようじゃな。"
 	done
 
 DayCare_MapEvents:

@@ -20,21 +20,18 @@ OlivinePunishmentSpeechHouseBookshelf1:
 	jumpstd MagazineBookshelfScript
 
 OlivinePunishmentSpeechHouseDadText:
-	text "Along the way to"
-	line "CIANWOOD, there"
+	text "タンバにむかううみに"
+	line "4つのむじんとうが"
+	cont "あるんだよ。"
 
-	para "are four deserted"
-	line "islands."
-
-	para "Bad kids are taken"
-	line "to the islands as"
-	cont "punishment!"
+	para "わるいこはしまに"
+	line "つれていかれて"
+	cont "おしおきされるんだぞ！"
 	done
 
 OlivinePunishmentSpeechHouseDaughterText:
-	text "Whenever I get in"
-	line "trouble, Daddy"
-	cont "always scares me."
+	text "いたずらするといつも"
+	line "パパにそういわれるの。"
 	done
 
 OlivinePunishmentSpeechHouse_MapEvents:

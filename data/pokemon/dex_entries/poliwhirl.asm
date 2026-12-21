@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 303, 440 ; height, weight
+	db "おたま@" ; species name
+	dw 10, 200 ; height (dm), weight (hg)
 
-	db   "Though it is"
-	next "skilled at walk-"
-	next "ing, it prefers to"
+	db   "りくのうえをあるくのも"
+	next "かなりじょうずだが "
+	next "きけんのすくないみずのなかで"
 
-	page "live underwater"
-	next "where there is"
-	next "less danger.@"
+	page "のんびりとくらすほうが"
+	next "ずっとすきみたいで"
+	next "よくもぐっている。@"

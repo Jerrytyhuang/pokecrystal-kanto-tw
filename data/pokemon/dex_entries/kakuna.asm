@@ -1,10 +1,10 @@
-	db "COCOON@" ; species name
-	dw 200, 220 ; height, weight
+	db "さなぎ@" ; species name
+	dw 6, 100 ; height (dm), weight (hg)
 
-	db   "Nearly incapable"
-	next "of movement, it"
-	next "leans against"
+	db   "じぶんではほとんど"
+	next "うごくことができない。"
+	next "おおきなきの"
 
-	page "stout trees while"
-	next "waiting for its"
-	next "evolution.@"
+	page "みきによりかかって"
+	next "しんかのときを"
+	next "じっとまっている。@"

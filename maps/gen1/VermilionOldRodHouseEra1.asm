@@ -42,46 +42,38 @@ VermilionOldRodG1GuruScript:
 
 
 VermilionOldRodG1AskText:
-	text "I am the FISHING"
-	line "GURU!"
-	para "I simply looove"
-	line "to fish!"
-	para "Do you like to"
-	line "fish?"
+	text "わしはつりのおやじだ！"
+	para "つりがだいすきなのさ！"
+	para "きみはつりがすきかい？"
 	done
 
 VermilionOldRodG1TakeText:
-	text "Grand! I like"
-	line "your style!"
-	para "Take this and"
-	line "fish, young one!"
+	text "よし！ きにいったぞ！"
+	para "これで つるがよい！"
+	line "！"
 	done
 
 VermilionOldRodG1WayOfLifeText:
-	text "Fishing is a way"
-	line "of life!"
-	para "From the seas to"
-	line "rivers, go out"
-	cont "and land the big"
-	cont "one, young one!"
+	text "つりとは"
+	line "いきかただ！"
+	para "うみから かわへ"
+	line "おおものをつってこい！"
+	cont "！"
 	done
 
 VermilionOldRodG1NoText:
-	text "Oh... That's so"
-	line "disappointing..."
+	text "おお……ざんねんだ……"
 	done
 
 VermilionOldRodG1FullText:
-	text "Oh no!"
-	para "You have no room"
-	line "for my gift!"
+	text "おっと！"
+	para "にもつが いっぱいで"
+	line "もてないようだな！"
 	done
 
 VermilionOldRodG1HowText:
-	text "Hello there,"
-	line "<PLAYER>!"
-	para "How are the fish"
-	line "biting?"
+	text "やあ <PLAYER>！"
+	para "つりのちょうしはどうだ？"
 	done
 VermilionOldRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

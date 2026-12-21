@@ -50,64 +50,59 @@ CinnabarGymSign:
 	jumptext CinnabarGymSignText
 
 SwimmerfNicoleSeenText:
-	text "I feel so much"
-	line "lighter in water."
+	text "みずのなかだとからだが"
+	line "かるくかんじるわ。"
 	done
 
 SwimmerfNicoleBeatenText:
-	text "Oh, no!"
+	text "あっ しまった！"
 	done
 
 SwimmerfNicoleAfterBattleText:
-	text "Swimming exercises"
-	line "your full body."
+	text "みずえいはぜんしんの"
+	line "うんどうになるの。"
 
-	para "It's really good"
-	line "for you."
+	para "からだにとてもいいわ。"
 	done
 
 SwimmerfLoriSeenText:
-	text "What an impressive"
-	line "collection of GYM"
+	text "バッジをたくさん"
+	line "もってるのね！"
 
-	para "BADGES. We should"
-	line "battle!"
+	para "ひとしょうぶしましょ！"
 	done
 
 SwimmerfLoriBeatenText:
-	text "No!"
+	text "うそでしょ！"
 	done
 
 SwimmerfLoriAfterBattleText:
-	text "SURF is no longer"
-	line "the only HM move"
-	cont "you use in water."
+	text "みずじょうでのひでんわざは"
+	line "なみのりだけじゃ"
+	cont "ないんだって。"
 	done
 
 SwimmermCameronSeenText:
-	text "I guess it's im-"
-	line "possible to swim"
-
-	para "all the way to"
-	line "JOHTO."
+	text "ジョウトまでおよぐのは"
+	line "やっぱりムリかな。"
 	done
 
 SwimmermCameronBeatenText:
-	text "Aiyah!"
+	text "あらら！"
 	done
 
 SwimmermCameronAfterBattleText:
-	text "Besides the sea, I"
-	line "can also swim in"
-	cont "ponds and rivers."
+	text "うみだけじゃなくて"
+	line "いけやかわでも"
+	cont "およげるのよ。"
 	done
 
 CinnabarGymSignText:
-	text "What does this"
-	line "sign say?"
+	text "このかんばんになんて"
+	line "かいてあるのかな？"
 
-	para "CINNABAR GYM"
-	line "LEADER: BLAINE"
+	para "グレンジム"
+	line "リーダー:カツラ"
 	done
 
 Route20_MapEvents:

@@ -308,216 +308,163 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "EUSINE: Awesome!"
-	line "Too awesome, even!"
+	text "ミナキ：すばらしい！"
+	line "さいこうだ！"
 
-	para "I've never seen a"
-	line "battle that great."
+	para "こんなすごいしょうぶは"
+	line "はじめてみた。"
 
-	para "That was truly"
-	line "inspiring to see."
+	para "むねがアツくなる"
+	line "たたかいだったよ。"
 
-	para "SUICUNE was tough,"
-	line "but you were even"
+	para "スイクンもすごいけど"
+	line "<PLAYER> きみは"
+	cont "もっとすごい！"
 
-	para "more incredible,"
-	line "<PLAYER>."
+	para "スイクンのふしぎな"
+	line "ちからがにじいろの"
+	cont "ポケモンをよぶという。"
 
-	para "I heard SUICUNE's"
-	line "mystic power"
+	para "もしかしたら"
+	line "きょうのことで"
+	cont "あらわれるかもな。"
 
-	para "summons a rainbow-"
-	line "colored #MON."
+	para "もっとふかくでんせつを"
+	line "しらべてみるよ。"
 
-	para "Maybe, just maybe,"
-	line "what went on today"
+	para "いいしょうぶを"
+	line "みせてくれてありがとう"
 
-	para "will cause that"
-	line "#MON to appear."
-
-	para "I'm going to study"
-	line "the legends more."
-
-	para "Thanks for showing"
-	line "me that fantastic"
-	cont "battle."
-
-	para "Later, <PLAYER>!"
+	para "またな <PLAYER>！"
 	done
 
 TinTower1FSage1Text:
-	text "According to"
-	line "legend…"
+	text "でんせつによると……"
 
-	para "When the souls of"
-	line "#MON and humans"
+	para "ひととポケモンの"
+	line "こころがかよいあうとき"
 
-	para "commune, from the"
-	line "heavens descends a"
+	para "にじいろのポケモンが"
+	line "まいおりるという……"
 
-	para "#MON of rainbow"
-	line "colors…"
-
-	para "Could it mean the"
-	line "legendary #MON"
-
-	para "are testing us"
-	line "humans?"
+	para "でんせつのポケモンが"
+	line "ぼくらひとをためして"
+	cont "いるのかな？"
 	done
 
 TinTower1FSage2Text:
-	text "When the BRASS"
-	line "TOWER burned down,"
+	text "かねのとうがもえたとき"
+	line "なもない3びきの"
+	cont "ポケモンがしんだ。"
 
-	para "three nameless"
-	line "#MON were said"
+	para "かなしいことじゃ。"
 
-	para "to have perished."
-	line "It was tragic."
+	para "しかし……"
 
-	para "However…"
+	para "にじいろのポケモン……"
 
-	para "A rainbow-colored"
-	line "#MON…"
+	para "つまり……"
 
-	para "In other words…"
+	para "ホウオウがまいおりて"
+	line "3びきのポケモンに"
+	cont "いのちをさずけた。"
 
-	para "HO-OH descended"
-	line "from the sky and"
+	para "それが……"
 
-	para "gave new life to"
-	line "the three #MON."
+	para "スイクン エンテイ "
 
-	para "They are…"
-
-	para "SUICUNE, ENTEI and"
-	line "RAIKOU."
-
-	para "That is what they"
-	line "say."
+	para "ライコウなのじゃ。"
 	done
 
 TinTower1FSage3Text:
-	text "The two TOWERS are"
-	line "said to have been"
+	text "2つのとうはひとと"
+	line "ポケモンのゆうじょうと"
+	cont "きぼうをはぐくむため"
+	cont "たてられたという。"
 
-	para "built to foster"
-	line "friendship and"
-
-	para "hope between #-"
-	line "MON and people."
-
-	para "That was 700 years"
-	line "ago, but the ideal"
-
-	para "still remains"
-	line "important today."
+	para "700ねんまえのはなし"
+	line "だがそのおもいはいまも"
+	cont "かわっておらん。"
 	done
 
 TinTower1FSage4Text1:
-	text "HO-OH appears to"
-	line "have descended"
-
-	para "upon this, the TIN"
-	line "TOWER!"
+	text "ホウオウがこのスズの"
+	line "とうにおりたったぞ！"
 	done
 
 TinTower1FSage5Text1:
-	text "This will protect"
-	line "you. Take it."
+	text "これがおまえをまもる。"
+	line "うけとれ。"
 	done
 
 TinTower1FSage5Text2:
-	text "Now, go."
+	text "さあ いけ。"
 	done
 
 TinTower1FSage6Text1:
-	text "I believe you are"
-	line "being tested."
+	text "おまえはためされて"
+	line "いるのだ。"
 
-	para "Free your mind"
-	line "from uncertainty,"
-	cont "and advance."
+	para "まよいをすてて"
+	line "まえにすすめ。"
 	done
 
 TinTower1FEusineHoOhText:
-	text "I knew it."
+	text "やっぱりな。"
 
-	para "I knew you'd get"
-	line "to see the #MON"
+	para "<PLAYER>ならきっと"
+	line "にじいろのポケモンに"
+	cont "あえるとおもってたよ。"
 
-	para "of rainbow colors,"
-	line "<PLAYER>."
+	para "すべてぼくの"
+	line "おもったとおりだ。"
 
-	para "It happened just"
-	line "as I envisioned."
+	para "けんきゅうのせいかも"
+	line "なかなかだろ。"
 
-	para "My research isn't"
-	line "bad, I might say."
-
-	para "I'm going to keep"
-	line "studying #MON"
-
-	para "to become a famous"
-	line "#MANIAC!"
+	para "これからもポケモンを"
+	line "おいかけるぞ！"
 	done
 
 TinTower1FSage4Text2:
-	text "The legendary"
-	line "#MON are said"
+	text "でんせつのポケモンは"
+	line "3つのちからをあらわす"
 
-	para "to embody three"
-	line "powers…"
+	para "とうをうったいかずち。"
 
-	para "The lightning that"
-	line "struck the TOWER."
+	para "とうをやいたほのお。"
 
-	para "The fire that"
-	line "burned the TOWER."
-
-	para "And the rain that"
-	line "put out the fire…"
+	para "ひをけしたあめ……"
 	done
 
 TinTower1FSage5Text3:
-	text "When the legendary"
-	line "#MON appeared…"
+	text "でんせつのポケモンが"
+	line "あらわれたとき……"
 
-	para "They struck terror"
-	line "in those who saw"
-	cont "their rise."
+	para "みたひとはみんな"
+	line "おそれおののいた。"
 
-	para "And…"
+	para "さらに……"
 
-	para "Some even took to"
-	line "futile attacks."
+	para "むだとはしらずに"
+	line "こうげきしたものもいた"
 
-	para "The legendary"
-	line "#MON, knowing"
-
-	para "their own power,"
-	line "fled, ignoring the"
-	cont "frightened people."
+	para "でんせつのポケモンは"
+	line "それをしってひとびとを"
+	cont "はなれていった。"
 	done
 
 TinTower1FSage6Text2:
-	text "Of the legendary"
-	line "#MON, SUICUNE"
+	text "スイクンとホウオウは"
+	line "とくにしたしいと"
+	cont "いわれている。"
 
-	para "is said to be the"
-	line "closest to HO-OH."
+	para "アンノーンとも"
+	line "かんけいがあるらしい。"
 
-	para "I hear there may"
-	line "also be a link to"
-
-	para "#MON known as"
-	line "UNOWN."
-
-	para "The #MON UNOWN"
-	line "must be sharing a"
-
-	para "cooperative bond"
-	line "with SUICUNE."
+	para "アンノーンとスイクンは"
+	line "きっとふしぎな"
+	cont "きずなでむすばれてる。"
 	done
 
 TinTower1F_MapEvents:

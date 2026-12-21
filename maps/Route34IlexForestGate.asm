@@ -88,50 +88,40 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "Oh, honey. You're"
-	line "making a #DEX?"
-
-	para "It must be hard if"
-	line "#MON won't"
-
-	para "appear. Try using"
-	line "this TM."
+	text "あら ずかんを"
+	line "つくっているの？"
+	para "ポケモンがでないと"
+	line "たいへんよね。"
+	cont "このわざマシンを"
+	cont "つかってみて。"
 	done
 
 Route34IlexForestGateTeacher_GotSweetScent:
-	text "It's SWEET SCENT."
-
-	para "Use it wherever"
-	line "#MON appear."
-
-	para "#MON will be"
-	line "enticed by it."
+	text "あまいかおりよ。"
+	para "ポケモンがでる"
+	line "ばしょでつかうと"
+	para "ポケモンが"
+	line "よってくるわ。"
 	done
 
 Route34IlexForestGateTeacher_ForestIsRestless:
-	text "Something's wrong"
-	line "in ILEX FOREST…"
-
-	para "You should stay"
-	line "away right now."
+	text "ウバメのもりが"
+	line "なんだかへんなの…"
+	para "いまはちかづかない"
+	line "ほうがいいわよ。"
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "BUTTERFREE: Freeh!"
+	text "バタフリー：フゥッ！"
 	done
 
 Route34IlexForestGateLassText:
-	text "Did you see the"
-	line "shrine honoring"
-	cont "the protector?"
-
-	para "It watches over"
-	line "the FOREST from"
-	cont "across time."
-
-	para "I think that it"
-	line "must be a grass-"
-	cont "type #MON."
+	text "まもりがみをまつるほこらは"
+	line "もうみたかしら？"
+	para "じくうをこえて"
+	line "もりをまもってるの。"
+	para "きっとくさタイプの"
+	line "ポケモンよ。"
 	done
 
 

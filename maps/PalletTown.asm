@@ -93,68 +93,66 @@ PalletTownOakWalksToPlayerMovement:
 	step_end
 
 PalletTownOakWaitText:
-	text "OAK: Hey! Wait!"
-	line "Don't go out!"
+	text "オーキド「まて！"
+	line "でてはいかん！"
 	done
 
 PalletTownOakCloseText:
-	text "OAK: It's unsafe!"
-	para "Wild #MON live"
-	line "in tall grass!"
+	text "オーキド「あぶなかった！"
+
+	para "くさむらにはやせいの"
+	line "ポケモンがいるぞ！"
 	done
 
 PalletTownOakCaughtText:
-	text "OAK: Whew..."
-	line "That was PIKACHU."
-	para "I caught it in a"
-	line "# BALL first."
+	text "オーキド「ふう……"
+	line "いまのはピカチュウじゃ。"
+
+	para "モンスターボールで"
+	line "つかまえておいたぞ。"
 	done
 
 PalletTownOakComeWithMeText:
-	text "OAK: Wild #MON"
-	line "can jump out anytime."
-	para "You need your own"
-	line "#MON for your"
-	cont "protection."
-	para "I know! Here, come"
-	line "with me!"
+	text "オーキド「くさむらでは"
+	line "とびだしてくるぞ。"
+
+	para "みをまもるためにも"
+	line "じぶんのポケモンがいる。"
+
+	para "そうだ！ついてこい！"
 	done
 
 PalletTownTeacherText:
-	text "I'm raising #-"
-	line "MON too."
+	text "わたしもそだててるわ。"
 
-	para "They serve as my"
-	line "private guards."
+	para "つよくなれば"
+	line "まもってくれるわ。"
 	done
 
 PalletTownFisherText:
-	text "Technology is"
-	line "incredible!"
+	text "かがくのちからってすげー！"
 
-	para "You can now trade"
-	line "#MON across"
-	cont "time like e-mail."
+	para "パソコンにどうぐや"
+	line "ポケモンをあずけられる。"
+	para "んだぜ。"
 	done
 
 PalletTownSignText:
-	text "PALLET TOWN"
-
-	para "A Tranquil Setting"
-	line "of Peace & Purity"
+	text "マサラタウン"
+	line "マサラはまっしろ"
+	para "はじまりのいろ！"
 	done
 
 RedsHouseSignText:
-	text "RED'S HOUSE"
+	text "<PLAYER>のいえ"
 	done
 
 OaksLabSignText:
-	text "OAK #MON"
-	line "RESEARCH LAB"
+	text "オーキドポケモンけんきゅう"
 	done
 
 BluesHouseSignText:
-	text "BLUE'S HOUSE"
+	text "<RIVAL>のいえ"
 	done
 
 PalletTown_MapEvents:

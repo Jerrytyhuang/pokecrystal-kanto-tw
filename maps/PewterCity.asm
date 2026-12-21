@@ -67,87 +67,74 @@ PewterCityFruitTree2:
 	fruittree FRUITTREE_PEWTER_CITY_2
 
 PewterCityCooltrainerFText:
-	text "Have you visited"
-	line "PEWTER GYM?"
+	text "ニビジムにはもう"
+	line "いったのかい？"
 
-	para "The LEADER uses"
-	line "rock-type #MON."
+	para "リーダーはいわタイプの"
+	line "つかいてだよ。"
 	done
 
 PewterCityBugCatcherText:
-	text "At night, CLEFAIRY"
-	line "come out to play"
-	cont "at MT.MOON."
+	text "よるになるとピッピが"
+	line "おつきみやまであそぶんだ"
 
-	para "But not every"
-	line "night."
+	para "でもまいばん"
+	line "でるわけじゃないよ。"
 	done
 
 PewterCityGrampsText:
-	text "Ah, you came all"
-	line "the way out here"
-	cont "from JOHTO?"
+	text "おお ジョウトから"
+	line "とおくきたのかい？"
 
-	para "That brings back"
-	line "memories. When I"
+	para "なつかしいなあ。"
+	line "わしもわかいころ"
+	cont "ジョウトへいったよ。"
 
-	para "was young, I went"
-	line "to JOHTO to train."
+	para "わかいころのわしを"
+	line "おもいだすよ。"
 
-	para "You remind me so"
-	line "much of what I was"
-
-	para "like as a young"
-	line "man."
-
-	para "Here. I want you"
-	line "to have this item"
-	cont "I found in JOHTO."
+	para "ほれ むかしジョウトで"
+	line "みつけたものじゃ。"
+	cont "もっていきなさい。"
 	done
 
 PewterCityGrampsText_GotSilverWing:
-	text "Going to new, un-"
-	line "known places and"
-	cont "seeing new people…"
+	text "しらないまちへいって"
+	line "あたらしいともだちに"
 
-	para "Those are the joys"
-	line "of travel."
+	para "であうのがたびだね。"
 	done
 
 PewterCitySignText:
-	text "PEWTER CITY"
-	line "A Stone Gray City"
+	text "ニビシティ"
+	line "いしのようにはいいろのまち"
 	done
 
 PewterGymSignText:
-	text "PEWTER CITY"
-	line "#MON GYM"
-	cont "LEADER: BROCK"
+	text "ニビシティポケモンジム"
+	line "リーダー：タケシ"
 
-	para "The Rock Solid"
-	line "#MON Trainer"
+	para "いしのようにかたい"
+	line "トレーナー"
 	done
 
 PewterMuseumSignText:
-	text "There's a notice"
-	line "here…"
+	text "おしらせがはってある…"
 
-	para "PEWTER MUSEUM OF"
-	line "SCIENCE is closed"
-	cont "for renovations…"
+	para "ニビかがくはくぶつかん"
+	line "ただいまこうじちゅうのため"
+	cont "おやすみです……"
 	done
 
 PewterCityMtMoonGiftShopSignText:
-	text "There's a notice"
-	line "here…"
+	text "おしらせがはってある…"
 
-	para "MT.MOON GIFT SHOP"
-	line "NOW OPEN!"
+	para "おつきみやまみやげてん"
+	line "オープンしました！"
 	done
 
 PewterCityWelcomeSignText:
-	text "WELCOME TO"
-	line "PEWTER CITY!"
+	text "ようこそニビシティへ！"
 	done
 
 PewterCity_MapEvents:

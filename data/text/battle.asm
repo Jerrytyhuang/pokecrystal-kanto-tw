@@ -1,1108 +1,1095 @@
 BattleText:: ; used only for BANK(BattleText)
 
 BattleText_PlayerPickedUpPayDayMoney:
-	text "<PLAYER> picked up"
-	line "¥@"
+	text "<PLAYER>は"
+	line "@"
 	text_decimal wPayDayMoney, 3, 6
-	text "!"
+	text "えん てにいれた！"
 	prompt
 
 WildPokemonAppearedText:
-	text "Wild @"
+	text "やせいの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "appeared!"
+	line "あらわれた！"
 	prompt
 
 HookedPokemonAttackedText:
-	text "The hooked"
-	line "@"
+	text "つれた @"
 	text_ram wEnemyMonNickname
 	text_start
-	cont "attacked!"
+	line "おそいかかった！"
 	prompt
 
 PokemonFellFromTreeText:
 	text_ram wEnemyMonNickname
-	text " fell"
-	line "out of the tree!"
+	text_start
+	line "きから おちた！"
 	prompt
 
 WildCelebiAppearedText:
-	text "Wild @"
+	text "やせいの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "appeared!"
+	line "あらわれた！"
 	prompt
 
 WantsToBattleText::
 	text "<ENEMY>"
-	line "wants to battle!"
+	line "しょうぶを いどむ！"
 	prompt
 
 BattleText_WildFled:
-	text "Wild @"
+	text "やせいの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "fled!"
+	line "にげだした！"
 	prompt
 
 BattleText_EnemyFled:
-	text "Enemy @"
+	text "てきの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "fled!"
+	line "にげだした！"
 	prompt
 
 HurtByPoisonText:
 	text "<USER>"
-	line "is hurt by poison!"
+	line "どくの ダメージ！"
 	prompt
 
 HurtByBurnText:
-	text "<USER>'s"
-	line "hurt by its burn!"
+	text "<USER>"
+	line "やけどの ダメージ！"
 	prompt
 
 LeechSeedSapsText:
-	text "LEECH SEED saps"
-	line "<USER>!"
+	text "やどりぎが"
+	line "<USER>の"
+	cont "からだちからを すう！"
 	prompt
 
 HasANightmareText:
 	text "<USER>"
-	line "has a NIGHTMARE!"
+	line "あくむを みている！"
 	prompt
 
 HurtByCurseText:
-	text "<USER>'s"
-	line "hurt by the CURSE!"
+	text "<USER>"
+	line "のろわれている！"
 	prompt
 
 SandstormHitsText:
-	text "The SANDSTORM hits"
-	line "<USER>!"
+	text "すなあらしが"
+	line "<USER>！"
 	prompt
 
 PerishCountText:
-	text "<USER>'s"
-	line "PERISH count is @"
+	text "<USER>の"
+	line "ほろびの カウント@"
 	text_decimal wTextDecimalByte, 1, 1
-	text "!"
+	text "！"
 	prompt
 
 BattleText_TargetRecoveredWithItem:
 	text "<TARGET>"
-	line "recovered with"
-	cont "@"
+	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text_start
+	cont "で かいふくした！"
 	prompt
 
 BattleText_UserRecoveredPPUsing:
 	text "<USER>"
-	line "recovered PP using"
-	cont "@"
+	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text_start
+	cont "で ピーピーかいふく！"
 	prompt
 
 BattleText_TargetWasHitByFutureSight:
 	text "<TARGET>"
-	line "was hit by FUTURE"
-	cont "SIGHT!"
+	line "みらいよちの"
+	cont "こうげきを うけた！"
 	prompt
 
 BattleText_SafeguardFaded:
-	text "<USER>'s"
-	line "SAFEGUARD faded!"
+	text "<USER>の"
+	line "しんぴが きえた！"
 	prompt
 
 BattleText_MonsLightScreenFell:
 	text_ram wStringBuffer1
-	text " #MON's"
-	line "LIGHT SCREEN fell!"
+	text "ポケモンの"
+	line "ひかりのかべが きえた"
 	prompt
 
 BattleText_MonsReflectFaded:
 	text_ram wStringBuffer1
-	text " #MON's"
-	line "REFLECT faded!"
+	text "ポケモンの"
+	line "リフレクターが きえた"
 	prompt
 
 BattleText_RainContinuesToFall:
-	text "Rain continues to"
-	line "fall."
+	text "あめは ふりつづく"
 	prompt
 
 BattleText_TheSunlightIsStrong:
-	text "The sunlight is"
-	line "strong."
+	text "ひざしが つよい"
 	prompt
 
 BattleText_TheSandstormRages:
-	text "The SANDSTORM"
-	line "rages."
+	text "すなあらしが ふく"
 	prompt
 
 BattleText_TheRainStopped:
-	text "The rain stopped."
+	text "あめは やんだ"
 	prompt
 
 BattleText_TheSunlightFaded:
-	text "The sunlight"
-	line "faded."
+	text "ひざしが よわまった"
 	prompt
 
 BattleText_TheSandstormSubsided:
-	text "The SANDSTORM"
-	line "subsided."
+	text "すなあらしは やんだ"
 	prompt
 
 BattleText_EnemyMonFainted:
-	text "Enemy @"
+	text "てきの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "fainted!"
+	line "たおれた！"
 	prompt
 
 GotMoneyForWinningText:
-	text "<PLAYER> got ¥@"
+	text "<PLAYER>は"
+	line "@"
 	text_decimal wBattleReward, 3, 6
-	text_start
-	line "for winning!"
+	text "えん てにいれた！"
 	prompt
 
 BattleText_EnemyWasDefeated:
-	text "<ENEMY>"
-	line "was defeated!"
+	text "を たおした！"
+	line "<ENEMY>！"
 	prompt
 
 TiedAgainstText:
-	text "Tied against"
-	line "<ENEMY>!"
+	text "<ENEMY>"
+	line "ひきわけた！"
 	prompt
 
 SentSomeToMomText:
-	text "<PLAYER> got ¥@"
+	text "<PLAYER>は"
+	line "@"
 	text_decimal wBattleReward, 3, 6
-	text_start
-	line "for winning!"
-	cont "Sent some to MOM!"
+	text "えん てにいれた！"
+	cont "すこし ははにおくった！"
 	prompt
 
 SentHalfToMomText:
-	text "Sent half to MOM!"
+	text "はんぶん ははにおくった！"
 	prompt
 
 SentAllToMomText:
-	text "Sent all to MOM!"
+	text "ぜんぶ ははにおくった！"
 	prompt
 
 UnusedRivalLossText: ; unreferenced
-	text "<RIVAL>: Huh? I"
-	line "should've chosen"
-	cont "your #MON!"
+	text "<RIVAL>「えっ？"
+	line "そっちに すれば"
+	cont "よかったな！"
 	prompt
 
 BattleText_MonFainted:
 	text_ram wBattleMonNickname
 	text_start
-	line "fainted!"
+	line "たおれた！"
 	prompt
 
 BattleText_UseNextMon:
-	text "Use next #MON?"
+	text "つぎの ポケモンを"
+	line "だしますか？"
 	done
 
 UnusedRivalWinText: ; unreferenced
-	text "<RIVAL>: Yes!"
-	line "I guess I chose a"
-	cont "good #MON!"
+	text "<RIVAL>「よし！"
+	line "やっぱり おれの"
+	cont "えらんだほうだぜ！"
 	prompt
 
 LostAgainstText:
-	text "Lost against"
-	line "<ENEMY>!"
+	text "に まけた！"
+	line "<ENEMY>！"
 	prompt
 
 BattleText_EnemyIsAboutToUseWillPlayerChangeMon:
 	text "<ENEMY>"
-	line "is about to use"
+	line "つぎに だすのは"
 	cont "@"
 	text_ram wEnemyMonNickname
-	text "."
-
-	para "Will <PLAYER>"
-	line "change #MON?"
+	text "。"
+	para "<PLAYER>も"
+	line "かえますか？"
 	done
 
 BattleText_EnemySentOut:
-	text "<ENEMY>"
-	line "sent out"
-	cont "@"
+	text "<ENEMY>は"
+	line "@"
 	text_ram wEnemyMonNickname
-	text "!"
+	text "を くりだした！"
 	done
 
 BattleText_TheresNoWillToBattle:
-	text "There's no will to"
-	line "battle!"
+	text "たたかう げんきが"
+	line "のこっていない！"
 	prompt
 
 BattleText_AnEGGCantBattle:
-	text "An EGG can't"
-	line "battle!"
+	text "タマゴは たたかえない！"
 	prompt
 
 BattleText_CantEscape2:
-	text "Can't escape!"
+	text "にげられない！"
 	prompt
 
 BattleText_TheresNoEscapeFromTrainerBattle:
-	text "No! There's no"
-	line "running from a"
-	cont "trainer battle!"
+	text "だめだ！ しょうぶちゅうに"
+	line "せなかは みせられない"
+	cont "ぞ！"
 	prompt
 
 BattleText_GotAwaySafely:
-	text "Got away safely!"
+	text "うまく にげきれた！"
 	prompt
 
 BattleText_UserFledUsingAStringBuffer1:
 	text "<USER>"
-	line "fled using a"
-	cont "@"
+	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text_start
+	cont "で にげだした！"
 	prompt
 
 BattleText_CantEscape:
-	text "Can't escape!"
+	text "にげられない！"
 	prompt
 
 BattleText_UserHurtBySpikes:
-	text "<USER>'s"
-	line "hurt by SPIKES!"
+	text "<USER>"
+	line "まきびしの ダメージ"
 	prompt
 
 RecoveredUsingText:
 	text "<TARGET>"
-	line "recovered using a"
-	cont "@"
-	text_ram wStringBuffer1
-	text "!"
-	prompt
-
-BattleText_UsersStringBuffer1Activated:
-	text "<USER>'s"
 	line "@"
 	text_ram wStringBuffer1
 	text_start
-	cont "activated!"
+	cont "で かいふくした！"
+	prompt
+
+BattleText_UsersStringBuffer1Activated:
+	text "<USER>の"
+	line "@"
+	text_ram wStringBuffer1
+	text_start
+	cont "が きいた！"
 	prompt
 
 BattleText_ItemsCantBeUsedHere:
-	text "Items can't be"
-	line "used here."
+	text "ここでは"
+	line "つかえないよ"
 	prompt
 
 BattleText_MonIsAlreadyOut:
 	text_ram wBattleMonNickname
 	text_start
-	line "is already out."
+	line "すでに でているよ"
 	prompt
 
 BattleText_MonCantBeRecalled:
 	text_ram wBattleMonNickname
 	text_start
-	line "can't be recalled!"
+	line "もどせない！"
 	prompt
 
 BattleText_TheresNoPPLeftForThisMove:
-	text "There's no PP left"
-	line "for this move!"
+	text "その わざの"
+	line "ピーピーが ない！"
 	prompt
 
 BattleText_TheMoveIsDisabled:
-	text "The move is"
-	line "DISABLED!"
+	text "その わざは"
+	line "だせない！"
 	prompt
 
 BattleText_MonHasNoMovesLeft:
 	text_ram wBattleMonNickname
 	text_start
-	line "has no moves left!"
+	line "だす わざが ない！"
 	done
 
 BattleText_TargetsEncoreEnded:
-	text "<TARGET>'s"
-	line "ENCORE ended!"
+	text "<TARGET>の"
+	line "アンコールが とけた"
 	prompt
 
 BattleText_StringBuffer1GrewToLevel:
 	text_ram wStringBuffer1
-	text " grew to"
-	line "level @"
+	text_start
+	line "レベルが @"
 	text_decimal wCurPartyLevel, 1, 3
-	text "!@"
+	text "！@"
 	sound_dex_fanfare_50_79
 	text_end
 
 	text_end ; unreferenced
 
 BattleText_WildMonIsEating:
-	text "Wild @"
+	text "やせいの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "is eating!"
+	line "エサを たべている！"
 	prompt
 
 BattleText_WildMonIsAngry:
-	text "Wild @"
+	text "やせいの @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "is angry!"
+	line "おこっている！"
 	prompt
 
 FastAsleepText:
 	text "<USER>"
-	line "is fast asleep!"
+	line "ぐうぐう ねむっている"
 	prompt
 
 WokeUpText:
 	text "<USER>"
-	line "woke up!"
+	line "めを さました！"
 	prompt
 
 FrozenSolidText:
 	text "<USER>"
-	line "is frozen solid!"
+	line "こおって うごけない！"
 	prompt
 
 FlinchedText:
 	text "<USER>"
-	line "flinched!"
+	line "ひるんだ！"
 	prompt
 
 MustRechargeText:
 	text "<USER>"
-	line "must recharge!"
+	line "やすまないと だめだ！"
 	prompt
 
 DisabledNoMoreText:
-	text "<USER>'s"
-	line "disabled no more!"
+	text "<USER>の"
+	line "かなしばりが とけた"
 	prompt
 
 IsConfusedText:
 	text "<USER>"
-	line "is confused!"
+	line "こんらん している！"
 	prompt
 
 HurtItselfText:
-	text "It hurt itself in"
-	line "its confusion!"
+	text "わけも わからず"
+	line "じぶんを こうげきした！"
 	prompt
 
 ConfusedNoMoreText:
-	text "<USER>'s"
-	line "confused no more!"
+	text "<USER>"
+	line "こんらんが とけた！"
 	prompt
 
 BecameConfusedText:
 	text "<TARGET>"
-	line "became confused!"
+	line "こんらん した！"
 	prompt
 
 BattleText_ItemHealedConfusion:
-	text "A @"
+	text "<TARGET>"
+	line "@"
 	text_ram wStringBuffer1
-	text " rid"
-	line "<TARGET>"
-	cont "of its confusion."
+	text_start
+	cont "で こんらんかいふく！"
 	prompt
 
 AlreadyConfusedText:
-	text "<TARGET>'s"
-	line "already confused!"
+	text "<TARGET>"
+	line "すでに こんらんちゅう！"
 	prompt
 
 BattleText_UsersHurtByStringBuffer1:
-	text "<USER>'s"
-	line "hurt by"
-	cont "@"
+	text "<USER>"
+	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text_start
+	cont "の ダメージ！"
 	prompt
 
 BattleText_UserWasReleasedFromStringBuffer1:
 	text "<USER>"
-	line "was released from"
-	cont "@"
+	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text_start
+	cont "から ぬけだした！"
 	prompt
 
 UsedBindText:
 	text "<USER>"
-	line "used BIND on"
-	cont "<TARGET>!"
+	line "しめつけた！"
+	cont "<TARGET>！"
 	prompt
 
 WhirlpoolTrapText:
 	text "<TARGET>"
-	line "was trapped!"
+	line "とらわれた！"
 	prompt
 
 FireSpinTrapText:
 	text "<TARGET>"
-	line "was trapped!"
+	line "とらわれた！"
 	prompt
 
 WrappedByText:
 	text "<TARGET>"
-	line "was WRAPPED by"
-	cont "<USER>!"
+	line "<USER>に"
+	cont "まきつかれた！"
 	prompt
 
 ClampedByText:
 	text "<TARGET>"
-	line "was CLAMPED by"
-	cont "<USER>!"
+	line "<USER>に"
+	cont "はさまれた！"
 	prompt
 
 StoringEnergyText:
 	text "<USER>"
-	line "is storing energy!"
+	line "がまん している！"
 	prompt
 
 UnleashedEnergyText:
 	text "<USER>"
-	line "unleashed energy!"
+	line "がまんを といた！"
 	prompt
 
 HungOnText:
 	text "<TARGET>"
-	line "hung on with"
-	cont "@"
+	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text_start
+	cont "で こらえた！"
 	prompt
 
 EnduredText:
 	text "<TARGET>"
-	line "ENDURED the hit!"
+	line "こらえた！"
 	prompt
 
 InLoveWithText:
 	text "<USER>"
-	line "is in love with"
-	cont "<TARGET>!"
+	line "メロメロに なった！"
+	cont "<TARGET>！"
 	prompt
 
 InfatuationText:
-	text "<USER>'s"
-	line "infatuation kept"
-	cont "it from attacking!"
+	text "<USER>"
+	line "メロメロで"
+	cont "わざが だせない！"
 	prompt
 
 DisabledMoveText:
-	text "<USER>'s"
+	text "<USER>の"
 	line "@"
 	text_ram wStringBuffer1
-	text " is"
-	cont "DISABLED!"
+	text_start
+	cont "が ふうじられた！"
 	prompt
 
 LoafingAroundText:
 	text_ram wBattleMonNickname
-	text " is"
-	line "loafing around."
+	text_start
+	line "なまけている"
 	prompt
 
 BeganToNapText:
 	text_ram wBattleMonNickname
-	text " began"
-	line "to nap!"
+	text_start
+	line "ひるねを はじめた！"
 	prompt
 
 WontObeyText:
 	text_ram wBattleMonNickname
-	text " won't"
-	line "obey!"
+	text_start
+	line "いうことを きかない"
 	prompt
 
 TurnedAwayText:
 	text_ram wBattleMonNickname
-	text " turned"
-	line "away!"
+	text_start
+	line "そっぽを むいた！"
 	prompt
 
 IgnoredOrdersText:
 	text_ram wBattleMonNickname
-	text " ignored"
-	line "orders!"
+	text_start
+	line "むししている！"
 	prompt
 
 IgnoredSleepingText:
 	text_ram wBattleMonNickname
-	text " ignored"
-	line "orders…sleeping!"
+	text_start
+	line "ねむって むしした！"
 	prompt
 
 NoPPLeftText:
-	text "But no PP is left"
-	line "for the move!"
+	text "しかし そのわざは"
+	line "ピーピーが ない！"
 	prompt
 
 HasNoPPLeftText:
-	text "<USER>"
-	line "has no PP left for"
-	cont "@"
+	text "<USER>の"
+	line "@"
 	text_ram wStringBuffer2
-	text "!"
+	text_start
+	cont "の ピーピーが ない！"
 	prompt
 
 WentToSleepText:
 	text "<USER>"
-	line "went to sleep!"
+	line "ねむって しまった！"
 	done
 
 RestedText:
 	text "<USER>"
-	line "fell asleep and"
-	cont "became healthy!"
+	line "ねむって げんきに"
+	cont "なった！"
 	done
 
 RegainedHealthText:
 	text "<USER>"
-	line "regained health!"
+	line "からだちからが かいふくした！"
 	prompt
 
 AttackMissedText:
-	text "<USER>'s"
-	line "attack missed!"
+	text "<USER>の"
+	line "こうげきは はずれた！"
 	prompt
 
 AttackMissed2Text:
-	text "<USER>'s"
-	line "attack missed!"
+	text "<USER>の"
+	line "こうげきは はずれた！"
 	prompt
 
 CrashedText:
 	text "<USER>"
-	line "kept going and"
-	cont "crashed!"
+	line "いきおい あまって"
+	cont "ぶつかった！"
 	prompt
 
 UnaffectedText:
-	text "<TARGET>'s"
-	line "unaffected!"
+	text "<TARGET>"
+	line "きいていない！"
 	prompt
 
 DoesntAffectText:
-	text "It doesn't affect"
-	line "<TARGET>!"
+	text "<TARGET>には"
+	line "こうかが ないようだ…"
 	prompt
 
 CriticalHitText:
-	text "A critical hit!"
+	text "きゅうしょに あたった"
 	prompt
 
 OneHitKOText:
-	text "It's a one-hit KO!"
+	text "いちげき ひっさつ！"
 	prompt
 
 SuperEffectiveText:
-	text "It's super-"
-	line "effective!"
+	text "こうかは ばつぐんだ！"
 	prompt
 
 NotVeryEffectiveText:
-	text "It's not very"
-	line "effective…"
+	text "こうかは いまひとつだ"
 	prompt
 
 TookDownWithItText:
 	text "<TARGET>"
-	line "took down with it,"
-	cont "<USER>!"
+	line "<USER>も"
+	cont "みちづれに した！"
 	prompt
 
 RageBuildingText:
-	text "<USER>'s"
-	line "RAGE is building!"
+	text "<USER>の"
+	line "いかりが あがった！"
 	prompt
 
 GotAnEncoreText:
 	text "<TARGET>"
-	line "got an ENCORE!"
+	line "アンコールを うけた！"
 	prompt
 
 SharedPainText:
-	text "The battlers"
-	line "shared pain!"
+	text "おたがいの たいりょくを"
+	line "わけあった！"
 	prompt
 
 TookAimText:
 	text "<USER>"
-	line "took aim!"
+	line "ねらいを さだめた！"
 	prompt
 
 SketchedText:
 	text "<USER>"
-	line "SKETCHED"
+	line "を スケッチした！"
 	cont "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	prompt
 
 DestinyBondEffectText:
-	text "<USER>'s"
-	line "trying to take its"
-	cont "opponent with it!"
+	text "<USER>"
+	line "あいてを みちづれに"
+	cont "しようと している！"
 	prompt
 
 SpiteEffectText:
-	text "<TARGET>'s"
+	text "<TARGET>の"
 	line "@"
 	text_ram wStringBuffer1
-	text " was"
-	cont "reduced by @"
+	text_start
+	cont "が @"
 	text_decimal wTextDecimalByte, 1, 1
-	text "!"
+	text "へった！"
 	prompt
 
 BellChimedText:
-	text "A bell chimed!"
+	text "すずのねが ひびいた！"
 	line ""
 	prompt
 
 FellAsleepText:
 	text "<TARGET>"
-	line "fell asleep!"
+	line "ねむって しまった！"
 	prompt
 
 AlreadyAsleepText:
-	text "<TARGET>'s"
-	line "already asleep!"
+	text "<TARGET>"
+	line "もう ねむっている！"
 	prompt
 
 WasPoisonedText:
 	text "<TARGET>"
-	line "was poisoned!"
+	line "どくを あびた！"
 	prompt
 
 BadlyPoisonedText:
-	text "<TARGET>'s"
-	line "badly poisoned!"
+	text "<TARGET>"
+	line "もうどくを あびた！"
 	prompt
 
 AlreadyPoisonedText:
-	text "<TARGET>'s"
-	line "already poisoned!"
+	text "<TARGET>"
+	line "もう どくだ！"
 	prompt
 
 SuckedHealthText:
-	text "Sucked health from"
-	line "<TARGET>!"
+	text "からだちからを"
+	line "<TARGET>から"
+	cont "すいとった！"
 	prompt
 
 DreamEatenText:
-	text "<TARGET>'s"
-	line "dream was eaten!"
+	text "<TARGET>の"
+	line "ゆめを たべた！"
 	prompt
 
 WasBurnedText:
 	text "<TARGET>"
-	line "was burned!"
+	line "やけどを おった！"
 	prompt
 
 DefrostedOpponentText:
 	text "<TARGET>"
-	line "was defrosted!"
+	line "こおりが とけた！"
 	prompt
 
 WasFrozenText:
 	text "<TARGET>"
-	line "was frozen solid!"
+	line "こおりついた！"
 	prompt
 
 WontRiseAnymoreText:
-	text "<USER>'s"
+	text "<USER>の"
 	line "@"
 	text_ram wStringBuffer2
-	text " won't"
-	cont "rise anymore!"
+	text_start
+	cont "もう あがらない！"
 	prompt
 
 WontDropAnymoreText:
-	text "<TARGET>'s"
+	text "<TARGET>の"
 	line "@"
 	text_ram wStringBuffer2
-	text " won't"
-	cont "drop anymore!"
+	text_start
+	cont "もう さがらない！"
 	prompt
 
 FledFromBattleText::
 	text "<USER>"
-	line "fled from battle!"
+	line "たたかいを やめた！"
 	prompt
 
 FledInFearText:
 	text "<TARGET>"
-	line "fled in fear!"
+	line "おびえて にげた！"
 	prompt
 
 BlownAwayText:
 	text "<TARGET>"
-	line "was blown away!"
+	line "ふきとばされた！"
 	prompt
 
 PlayerHitTimesText:
-	text "Hit @"
+	text "@"
 	text_decimal wPlayerDamageTaken, 1, 1
-	text " times!"
+	text "かい あたった！"
 	prompt
 
 EnemyHitTimesText:
-	text "Hit @"
+	text "@"
 	text_decimal wEnemyDamageTaken, 1, 1
-	text " times!"
+	text "かい あたった！"
 	prompt
 
 MistText:
-	text "<USER>'s"
-	line "shrouded in MIST!"
+	text "<USER>"
+	line "しろいきりに つつまれた！"
 	prompt
 
 ProtectedByMistText:
-	text "<TARGET>'s"
-	line "protected by MIST."
+	text "<TARGET>"
+	line "しろいきりで まもられる"
 	prompt
 
 GettingPumpedText:
 	text_pause
-	text "<USER>'s"
-	line "getting pumped!"
+	text "<USER>"
+	line "はりきっている！"
 	prompt
 
 RecoilText:
-	text "<USER>'s"
-	line "hit with recoil!"
+	text "<USER>"
+	line "はねかえりを うけた！"
 	prompt
 
 MadeSubstituteText:
 	text "<USER>"
-	line "made a SUBSTITUTE!"
+	line "みがわりが でた！"
 	prompt
 
 HasSubstituteText:
 	text "<USER>"
-	line "has a SUBSTITUTE!"
+	line "もう みがわりがいる"
 	prompt
 
 TooWeakSubText:
-	text "Too weak to make"
-	line "a SUBSTITUTE!"
+	text "からだちからが あしりず"
+	line "みがわりが だせない！"
 	prompt
 
 SubTookDamageText:
-	text "The SUBSTITUTE"
-	line "took damage for"
-	cont "<TARGET>!"
+	text "みがわりが"
+	line "<TARGET>"
+	cont "こうげきを うけた！"
 	prompt
 
 SubFadedText:
-	text "<TARGET>'s"
-	line "SUBSTITUTE faded!"
+	text "<TARGET>の"
+	line "みがわりが きえた！"
 	prompt
 
 MimicLearnedMoveText:
 	text "<USER>"
-	line "learned"
+	line "を おぼえた！"
 	cont "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	prompt
 
 WasSeededText:
 	text "<TARGET>"
-	line "was seeded!"
+	line "タネを うえつけた！"
 	prompt
 
 EvadedText:
 	text "<TARGET>"
-	line "evaded the attack!"
+	line "こうげきを かわした！"
 	prompt
 
 WasDisabledText:
-	text "<TARGET>'s"
+	text "<TARGET>の"
 	line "@"
 	text_ram wStringBuffer1
-	text " was"
-	cont "DISABLED!"
+	text_start
+	cont "が ふうじられた！"
 	prompt
 
 CoinsScatteredText:
-	text "Coins scattered"
-	line "everywhere!"
+	text "あたりに こばんが"
+	line "ちらばった！"
 	prompt
 
 TransformedTypeText:
 	text "<USER>"
-	line "transformed into"
-	cont "the @"
+	line "に"
+	cont "@"
 	text_ram wStringBuffer1
-	text "-type!"
+	text "タイプに なった！"
 	prompt
 
 EliminatedStatsText:
-	text "All stat changes"
-	line "were eliminated!"
+	text "すべての のうちからへんかが"
+	line "もとにもどった！"
 	prompt
 
 TransformedText:
 	text "<USER>"
-	line "TRANSFORMED into"
+	line "に"
 	cont "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "！"
 	prompt
 
 LightScreenEffectText:
-	text "<USER>'s"
-	line "SPCL.DEF rose!"
+	text "<USER>の"
+	line "とくぼうが あがった！"
 	prompt
 
 ReflectEffectText:
-	text "<USER>'s"
-	line "DEFENSE rose!"
+	text "<USER>の"
+	line "ぼうぎょが あがった！"
 	prompt
 
 NothingHappenedText:
-	text "But nothing"
-	line "happened."
+	text "しかし なんも"
+	line "おこらなかった"
 	prompt
 
 ButItFailedText:
-	text "But it failed!"
+	text "しかし うまくきまらぬ"
 	prompt
 
 ItFailedText:
-	text "It failed!"
+	text "うまく きまらなかった"
 	prompt
 
 DidntAffect1Text:
-	text "It didn't affect"
-	line "<TARGET>!"
+	text "<TARGET>には"
+	line "こうかが ないようだ…"
 	prompt
 
 DidntAffect2Text:
-	text "It didn't affect"
-	line "<TARGET>!"
+	text "<TARGET>には"
+	line "こうかが ないようだ…"
 	prompt
 
 HPIsFullText:
-	text "<USER>'s"
-	line "HP is full!"
+	text "<USER>の"
+	line "たいりょくは まんたんだ！"
 	prompt
 
 DraggedOutText:
 	text "<USER>"
-	line "was dragged out!"
+	line "ひきずり だされた！"
 	prompt
 
 ParalyzedText:
-	text "<TARGET>'s"
-	line "paralyzed! Maybe"
-	cont "it can't attack!"
+	text "<TARGET>"
+	line "まひ して"
+	cont "でにくい ようだ！"
 	prompt
 
 FullyParalyzedText:
-	text "<USER>'s"
-	line "fully paralyzed!"
+	text "<USER>"
+	line "からだが しびれてうごけない"
 	prompt
 
 AlreadyParalyzedText:
-	text "<TARGET>'s"
-	line "already paralyzed!"
+	text "<TARGET>"
+	line "もう まひしている！"
 	prompt
 
 ProtectedByText:
-	text "<TARGET>'s"
-	line "protected by"
-	cont "@"
+	text "<TARGET>は"
+	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "で まもられた！"
 	prompt
 
 MirrorMoveFailedText:
-	text "The MIRROR MOVE"
-	next "failed!"
+	text "オウムがえし"
+	next "しっぱいした！"
 	prompt
 
 StoleText:
 	text "<USER>"
-	line "stole @"
+	line "から うばった！"
+	cont "@"
 	text_ram wStringBuffer1
-	text_start
-	cont "from its foe!"
+	text "！"
 	prompt
 
 CantEscapeNowText:
 	text "<TARGET>"
-	line "can't escape now!"
+	line "にげられない！"
 	prompt
 
 StartedNightmareText:
 	text "<TARGET>"
-	line "started to have a"
-	cont "NIGHTMARE!"
+	line "あくむを みはじめた！"
 	prompt
 
 WasDefrostedText:
 	text "<USER>"
-	line "was defrosted!"
+	line "こおりが とけた！"
 	prompt
 
 PutACurseText:
 	text "<USER>"
-	line "cut its own HP and"
-
-	para "put a CURSE on"
-	line "<TARGET>!"
+	line "じぶんの たいりょくを けずり"
+	para "のろった"
+	line "<TARGET>！"
 	prompt
 
 ProtectedItselfText:
 	text "<USER>"
-	line "PROTECTED itself!"
+	line "みをまもった！"
 	prompt
 
 ProtectingItselfText:
-	text "<TARGET>'s"
-	line "PROTECTING itself!"
+	text "<TARGET>"
+	line "みをまもっている！"
 	done
 
 SpikesText:
-	text "SPIKES scattered"
-	line "all around"
-	cont "<TARGET>!"
+	text "<TARGET>"
+	line "の あしもとに"
+	cont "まきびしが ちらばる"
 	prompt
 
 IdentifiedText:
 	text "<USER>"
-	line "identified"
-	cont "<TARGET>!"
+	line "をみぬいた！"
+	cont "<TARGET>！"
 	prompt
 
 StartPerishText:
-	text "Both #MON will"
-	line "faint in 3 turns!"
+	text "おたがいの ポケモンは"
+	line "3ターンごに"
+	cont "たおれて しまう！"
 	prompt
 
 SandstormBrewedText:
-	text "A SANDSTORM"
-	line "brewed!"
+	text "すなあらしが おきた！"
 	prompt
 
 BracedItselfText:
 	text "<USER>"
-	line "braced itself!"
+	line "みを かまえた！"
 	prompt
 
 FellInLoveText:
 	text "<TARGET>"
-	line "fell in love!"
+	line "こいに おちた！"
 	prompt
 
 CoveredByVeilText:
-	text "<USER>'s"
-	line "covered by a veil!"
+	text "<USER>"
+	line "しんぴの ベールに"
+	cont "つつまれた！"
 	prompt
 
 SafeguardProtectText:
 	text "<TARGET>"
-	line "is protected by"
-	cont "SAFEGUARD!"
+	line "しんぴのまもりに"
+	cont "まもられた！"
 	prompt
 
 MagnitudeText:
-	text "Magnitude @"
+	text "マグニチュード@"
 	text_decimal wTextDecimalByte, 1, 1
-	text "!"
+	text "！"
 	prompt
 
 ReleasedByText:
 	text "<USER>"
-	line "was released by"
-	cont "<TARGET>!"
+	line "<TARGET>は"
+	cont "かいほうされた！"
 	prompt
 
 ShedLeechSeedText:
 	text "<USER>"
-	line "shed LEECH SEED!"
+	line "やどりぎが きえた！"
 	prompt
 
 BlewSpikesText:
 	text "<USER>"
-	line "blew away SPIKES!"
+	line "まきびしを ふきとばす"
 	prompt
 
 DownpourText:
-	text "A downpour"
-	line "started!"
+	text "あめが ふりはじめた！"
 	prompt
 
 SunGotBrightText:
-	text "The sunlight got"
-	line "bright!"
+	text "ひざしが つよくなった！"
 	prompt
 
 BellyDrumText:
 	text "<USER>"
-	line "cut its HP and"
-	cont "maximized ATTACK!"
+	line "たいりょくを けずって"
+	cont "こうげきが さいだいに！"
 	prompt
 
 CopiedStatsText:
 	text "<USER>"
-	line "copied the stat"
-
-	para "changes of"
-	line "<TARGET>!"
+	line "の"
+	para "<TARGET>の"
+	line "へんかを コピー！"
 	prompt
 
 ForesawAttackText:
 	text "<USER>"
-	line "foresaw an attack!"
+	line "こうげきを よちした！"
 	prompt
 
 BeatUpAttackText:
 	text_ram wStringBuffer1
-	text "'s"
-	line "attack!"
+	text "の"
+	line "こうげき！"
 	done
 
 PresentFailedText:
 	text "<TARGET>"
-	line "refused the gift!"
+	line "うけとらなかった！"
 	prompt
 
 IgnoredOrders2Text:
 	text "<USER>"
-	line "ignored orders!"
+	line "むししている！"
 	prompt
 
 BattleText_LinkErrorBattleCanceled:
-	text "Link error…"
-
-	para "The battle has"
-	line "been canceled…"
+	text "つうしん エラー…"
+	para "しょうぶは"
+	line "キャンセル されました"
 	prompt
 
 BattleText_NoTimeLeftToday: ; unreferenced
-	text "There is no time"
-	line "left today!"
+	text "きょうの じかんは"
+	line "もう ありません！"
 	done
+

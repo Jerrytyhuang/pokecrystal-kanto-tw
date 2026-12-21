@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 403, 1320 ; height, weight
+	db "ドリル@" ; species name
+	dw 13, 600 ; height (dm), weight (hg)
 
-	db   "The hard scales"
-	next "that cover its"
-	next "strong body serve"
+	db   "たくましいからだをおおう"
+	next "かたいウロコは"
+	next "よろいのようなはたらきをして"
 
-	page "as excellent"
-	next "protection from"
-	next "any attack.@"
+	page "てきからくりだされる"
+	next "あらゆるはげしいこうげきを"
+	next "はねかえしてしまう。@"

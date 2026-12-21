@@ -28,26 +28,22 @@ Route2NuggetHouseBookshelf: ; unreferenced
 	jumpstd DifficultBookshelfScript
 
 Route2NuggetHouseFisherText:
-	text "Hi! Wow, I'm glad"
-	line "to see you."
+	text "やあ！よくきたね！"
 
-	para "You're the first"
-	line "visitor I've had"
-	cont "in a long time."
+	para "ひさしぶりにあった"
+	line "おきゃくさんだよ。"
 
-	para "I'm super-happy!"
-	line "Let me give you a"
-	cont "little present."
+	para "うれしいなあ！"
+	line "おくりものを"
+	cont "させてくれよ。"
 	done
 
 Route2NuggetHouseFisherText_GotNugget:
-	text "That's a NUGGET."
+	text "それはきんのたまだ。"
 
-	para "I can't give you"
-	line "any nuggets of"
-
-	para "wisdom, so that'll"
-	line "have to do!"
+	para "りっぱなことばは"
+	line "あげられないけど"
+	cont "それをうけとってくれ！"
 	done
 
 Route2NuggetHouse_MapEvents:

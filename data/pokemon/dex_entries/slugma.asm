@@ -1,10 +1,10 @@
-	db "LAVA@" ; species name
-	dw 204, 770 ; height, weight
+	db "ようがん@" ; species name
+	dw 7, 350 ; height (dm), weight (hg)
 
-	db   "These group to-"
-	next "gether in areas"
-	next "that are hotter"
+	db   "ふだんよりきおんのたかい"
+	next "あついばしょにあつまって"
+	next "くらしている。"
 
-	page "than normal. If it"
-	next "cools off, its"
-	next "skin hardens.@"
+	page "もしからだがひえてしまう"
+	next "と ひふがどんどん"
+	next "かたくかたまってしまう。@"

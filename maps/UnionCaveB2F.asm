@@ -75,68 +75,58 @@ UnionCaveB2FHyperPotion:
 	itemball HYPER_POTION
 
 CooltrainermNickSeenText:
-	text "There are two"
-	line "kinds of people."
-
-	para "Those who have"
-	line "style, and those"
-	cont "who don't."
-
-	para "What kind of"
-	line "person are you?"
+	text "よのなかには"
+	para "センスのあるひとと"
+	line "ないひとがいる。"
+	para "きみはどっちだ？"
 	done
 
 CooltrainermNickBeatenText:
-	text "You've got"
-	line "dazzling style!"
+	text "きみのセンスは"
+	line "かがやいているぞ！"
 	done
 
 CooltrainermNickAfterBattleText:
-	text "Your #MON style"
-	line "is stunning and"
-	cont "colorful, I admit."
-
-	para "You'll just keep"
-	line "getting better!"
+	text "みとめよう きみの"
+	line "スタイルはあざやかで"
+	cont "カラフルだ。"
+	para "もっとつよくなるぞ！"
 	done
 
 CooltrainerfGwenSeenText:
-	text "I'm in training."
-	line "Care for a round?"
+	text "しゅぎょうちゅうだ。"
+	line "しょうぶするか？"
 	done
 
 CooltrainerfGwenBeatenText:
-	text "Aww, no! You're"
-	line "too good for me."
+	text "ああ まさか！"
+	line "つよすぎるよ。"
 	done
 
 CooltrainerfGwenAfterBattleText:
-	text "I'm going to train"
-	line "by myself until I"
-	cont "improve."
+	text "つよくなるまで"
+	line "ひとりできたえるぞ。"
 	done
 
 CooltrainerfEmmaSeenText:
-	text "If the #MON I"
-	line "liked were there,"
-	cont "I'd go anywhere."
-
-	para "That's what a real"
-	line "trainer does."
+	text "すきなポケモンと"
+	line "いられるなら"
+	cont "どこへでもいくぞ。"
+	para "それがほんとうの"
+	line "トレーナーだ。"
 	done
 
 CooltrainerfEmmaBeatenText:
-	text "I'd rather pet my"
-	line "babies than this!"
+	text "それよりかわいいこを"
+	line "なでていたいのにな！"
 	done
 
 CooltrainerfEmmaAfterBattleText:
-	text "Just once a week,"
-	line "a #MON comes to"
-	cont "the water's edge."
-
-	para "I wanted to see"
-	line "that #MON…"
+	text "いっしゅうかんに"
+	line "いちどだけみずべに"
+	cont "ポケモンがくるらしい"
+	para "みてみたいなあ"
+	line "そのポケモン……"
 	done
 
 UnionCaveB2F_MapEvents:

@@ -27,21 +27,19 @@ Route30BerryHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 Route30BerrySpeechHouseMonEatBerriesText:
-	text "You know, #MON"
-	line "eat BERRIES."
-
-	para "Well, my #MON"
-	line "got healthier by"
-	cont "eating a BERRY."
-
-	para "Here. I'll share"
-	line "one with you!"
+	text "しってるかい？"
+	line "ポケモンはきのみを"
+	para "たべるんだよ。"
+	line "ボクのポケモンも"
+	cont "きのみをたべて"
+	para "げんきになったんだ。"
 	done
 
 Route30BerrySpeechHouseCheckTreesText:
-	text "Check trees for"
-	line "BERRIES. They just"
-	cont "drop right off."
+	text "はい きみにも1こ！"
+	line "きのみをきから"
+	cont "さがしてみるといいよ。"
+	cont "ぽろっとおちてくるよ。"
 	done
 
 Route30BerryHouse_MapEvents:

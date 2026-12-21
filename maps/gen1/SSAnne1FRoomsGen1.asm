@@ -52,103 +52,101 @@ SSAnne1FG1TM08:
 	itemball TM_CONFUSION
 
 TrainerSSAnne1FG1GentlemanASeenText:
-	text "I travel alone on"
-	line "my journeys!"
-	para "My #MON are my"
-	line "only friends!"
+	text "わしはいつもひとりたび！"
+	para "ポケモンだけが わしの"
+	line "ともだちじゃ！"
 	done
 
 TrainerSSAnne1FG1GentlemanABeatenText:
-	text "My, my friends..."
+	text "おおっ "
+	line "わしの ともだちが……"
 	done
 
 TrainerSSAnne1FG1GentlemanAAfterText:
-	text "You should be nice"
-	line "to friends!"
+	text "ともだちはだいじにせよ！"
 	done
 
 TrainerSSAnne1FG1GentlemanBSeenText:
-	text "You pup! How dare"
-	line "you barge in!"
+	text "こぞう！"
+	line "かってに はいるな！"
 	done
 
 TrainerSSAnne1FG1GentlemanBBeatenText:
-	text "Humph! You rude"
-	line "child!"
+	text "ふんっ！"
+	line "しつけがなってないこだ"
 	done
 
 TrainerSSAnne1FG1GentlemanBAfterText:
-	text "I wish to be left"
-	line "alone! Get out!"
+	text "ひとりに してほしい！"
+	line "でていけ！"
 	done
 
 TrainerSSAnne1FG1YoungsterSeenText:
-	text "I love #MON! Do"
-	line "you?"
+	text "ポケモンが だいすき！"
+	line "あなたは？"
 	done
 
 TrainerSSAnne1FG1YoungsterBeatenText:
-	text "Wow! You're great!"
+	text "わあ！"
+	line "すっごいのね！"
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "Let me be your"
-	line "friend, OK?"
-	para "Then we can trade"
-	line "#MON!"
+	text "ともだちに ならない？"
+	line "？"
+	para "それでポケモンこうかん"
+	line "できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
-	text "I collected these"
-	line "#MON from all"
-	cont "around the world!"
+	text "せかいじゅうから"
+	line "あつめたポケモンだぞ！"
+	cont "！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
-	text "Oh no! I went"
-	line "around the world"
-	cont "for these!"
+	text "うそだろ！"
+	line "せかいを まわって"
+	cont "あつめたんだぞ！"
 	done
 
 TrainerSSAnne1FG1LassAfterText:
-	text "You hurt my poor"
-	line "worldly #MON!"
-	para "I demand that you"
-	line "heal them at a"
-	cont "#MON CENTER!"
+	text "せかいをしるポケモンを"
+	line "きずつけたな！"
+	para "ポケモンセンターで"
+	line "なおしてやって くれ！"
 	done
 
 SSAnne1FG1Girl1ScriptText:
-	text "Waiter, I would"
-	line "like a cherry pie"
-	cont "please!"
+	text "ウェイターさん "
+	line "チェリーパイをひとつ！"
 	done
 
 SSAnne1FG1ManScriptText:
-	text "A cruise is so"
-	line "elegant yet cozy!"
+	text "ふねの たびは"
+	line "ゆうがでいいですわね！"
 	done
 
 SSAnne1FG1LittleGirlScriptText:
-	text "I always travel"
-	line "with WIGGLYTUFF!"
+	text "どこへ いくにも"
+	line "プクリンといっしょよ！"
 	done
 
 SSAnne1FG1Girl2ScriptText:
-	text "We are cruising"
-	line "around the world."
+	text "ふねで せかいを"
+	line "たびして いるのよ。"
 	done
 
 SSAnne1FG1AgentScriptText:
-	text "Ssh! I'm a GLOBAL"
-	line "POLICE agent!"
-	para "I'm on the trail"
-	line "of TEAM ROCKET!"
+	text "しっ！ わたくしは"
+	line "こくさいけいさつ だ！"
+	para "ロケットだんを"
+	line "おうて いるのだ！"
 	done
 
 SSAnne1FG1WigglytuffText:
-	text "WIGGLYTUFF: Puup"
-	line "pupuu!"
+	text "プクリン：プップ"
+	line "プルーッ！"
 	done
 SSAnne1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

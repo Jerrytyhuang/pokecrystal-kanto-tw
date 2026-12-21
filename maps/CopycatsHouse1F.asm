@@ -36,38 +36,34 @@ CopycatsHouse1FBlisseyScript:
 	end
 
 CopycatsHouse1FPokefanMText:
-	text "My daughter likes"
-	line "to mimic people."
+	text "むすめはひとのマネをする"
+	line "のがだいすきなのよ。"
 
-	para "Her mimicry has"
-	line "earned her the"
-
-	para "nickname COPYCAT"
-	line "around here."
+	para "あまりにじょうずだから"
+	line "ごきんじょさんからは"
+	cont "モノマネむすめとよばれる"
 	done
 
 CopycatsHouse1FPokefanFText:
-	text "My daughter is so"
-	line "self-centered…"
+	text "あのこったら"
+	line "マイペースすぎて……"
 
-	para "She only has a few"
-	line "friends."
+	para "ともだちがほとんど"
+	line "いないのよね。"
 	done
 
 CopycatsHouse1FPokefanFText_ReturnedMachinePart:
-	text "She recently lost"
-	line "the # DOLL that"
+	text "3ねんまえにおとこのこから"
+	line "もらったピッピにんぎょうを"
+	cont "なくしちゃったの。"
 
-	para "a boy gave her"
-	line "three years ago."
-
-	para "Ever since then,"
-	line "she's gotten even"
-	cont "better at mimicry…"
+	para "それからは"
+	line "モノマネのうでが"
+	cont "ますますあがったわ…"
 	done
 
 CopycatsHouse1FBlisseyText:
-	text "BLISSEY: Bliisii!"
+	text "ハピナス:ハピナー！"
 	done
 
 CopycatsHouse1F_MapEvents:

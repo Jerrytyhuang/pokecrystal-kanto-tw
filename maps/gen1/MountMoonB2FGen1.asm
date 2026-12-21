@@ -177,125 +177,112 @@ MtMoonB2FTM01:
 
 
 TrainerMtMoonB2FRocket1SeenText:
-	text "We, TEAM ROCKET,"
-	line "are #MON"
-	cont "gangsters!"
+	text "おれたちロケットだんは"
+	line "ポケモンマフィアだ！"
 	done
 
 TrainerMtMoonB2FRocket1BeatenText:
-	text "I blew it!"
+	text "しくじった！"
 	done
 
 TrainerMtMoonB2FRocket1AfterText:
-	text "Darn it all! My"
-	line "associates won't"
-	cont "stand for this!"
+	text "くそっ！なかまが"
+	line "だまってねえぞ！"
 	done
 
 TrainerMtMoonB2FRocket2SeenText:
-	text "We're pulling a"
-	line "big job here! Get"
-	cont "lost, kid!"
+	text "おれたちはデカいしごと"
+	line "なかだ！ガキはきえろ！"
 	done
 
 TrainerMtMoonB2FRocket2BeatenText:
-	text "So, you are good."
+	text "やるじゃねえか。"
 	done
 
 TrainerMtMoonB2FRocket2AfterText:
-	text "If you find a"
-	line "fossil, give it to"
-	cont "me and scram!"
+	text "かせきをみつけたら"
+	line "よこしてとっとときえ"
 	done
 
 TrainerMtMoonB2FRocket3SeenText:
-	text "Little kids"
-	line "shouldn't be"
-	cont "messing around"
-	cont "with grown-ups!"
+	text "ガキはおとなのしごとに"
+	line "くびをつっこむな！"
 	done
 
 TrainerMtMoonB2FRocket3BeatenText:
-	text "I'm steamed!"
+	text "むかつくぜ！"
 	done
 
 TrainerMtMoonB2FRocket3AfterText:
-	text "#MON lived here"
-	line "long before people"
-	cont "came."
+	text "にんげんがうまれるまえから"
+	line "ポケモンはここにいた"
 	done
 
 MtMoonB2FBothMineText:
-	text "Hey, stop!"
-	para "I found these"
-	line "fossils! They're"
-	cont "both mine!"
+	text "おい まてよ！"
+	para "このかせきはおれがさきに"
+	line "みつけた！どっちもおれ"
 	done
 
 MtMoonB2FShareText:
-	text "OK! I'll share!"
+	text "わかった！わけてやる"
+	line "！"
 	done
 
 MtMoonB2FEachTakeOneText:
-	text "We'll each take"
-	line "one! No being"
-	cont "greedy!"
+	text "ひとつずつな！よくばるな"
+	line "よ！"
 	done
 
 MtMoonB2FLabText:
-	text "Far away, on"
-	line "CINNABAR ISLAND,"
-	cont "there's a #MON"
-	cont "LAB."
-	para "They do research"
-	line "on regenerating"
-	cont "fossils."
+	text "とおくのグレンタウンに"
+	line "ポケモンけんきゅうじょがある"
+	cont "。"
+	para "そこでかせきをふくげんする"
+	line "けんきゅうをしてるんだ。"
 	done
 
 MtMoonB2FThisIsMineText:
-	text "All right. Then"
-	line "this is mine!"
+	text "よし。じゃあこれは"
+	line "おれがもらうぜ！"
 	done
 
 MtMoonB2FWantDomeText:
-	text "Do you want the"
-	line "DOME FOSSIL?"
+	text "こうらのかせきにする？"
 	done
 
 MtMoonB2FWantHelixText:
-	text "Do you want the"
-	line "HELIX FOSSIL?"
+	text "かいのかせきにする？"
 	done
 
 MtMoonB2FGotDomeText:
-	text "<PLAYER> got the"
-	line "DOME FOSSIL!"
+	text "<PLAYER>は"
+	line "こうらのかせきをてにいり"
 	done
 
 MtMoonB2FGotHelixText:
-	text "<PLAYER> got the"
-	line "HELIX FOSSIL!"
+	text "<PLAYER>は"
+	line "かいのかせきをてにいり"
 	done
 
 MtMoonB2FStopRightThereText:
-	text "Stop right there!"
+	text "まちやがれ！"
 	done
 
 MtMoonB2FFossilIsRocketsText:
-	text "That fossil is"
-	line "TEAM ROCKET's!"
-	para "Surrender now, or"
-	line "prepare to fight!"
+	text "そのかせきはロケットだん"
+	line "のものだ！"
+	para "おとなしくわたすか "
+	line "しょうぶするかえらべ！"
 	done
 
 MtMoonB2FBratBeatUsText:
-	text "A brat beat us?"
+	text "ガキにまけるなんて？"
 	done
 
 MtMoonB2FBlastOffText:
-	text "TEAM ROCKET, blast"
-	line "off at the speed"
-	cont "of light!"
+	text "またやなかんじーっ！！"
+	line "「ブッとんだ！」"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

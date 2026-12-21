@@ -42,49 +42,45 @@ TrainerFisherArnold:
 	end
 
 SwimmermSethSeenText:
-	text "Land ho! Gotta"
-	line "keep going!"
+	text "りくがみえたぞ！"
+	line "あとすこしだ！"
 	done
 
 SwimmermSethBeatenText:
-	text "Glug…"
+	text "ぶくぶく…"
 	done
 
 SwimmermSethAfterBattleText:
-	text "This arrogant guy"
-	line "was at CINNABAR's"
-	cont "volcano."
+	text "グレンのひやまに"
+	line "なまいきなやつがいた。"
 	done
 
 SwimmerfNikkiSeenText:
-	text "If I win, you have"
-	line "to help me with my"
-	cont "suntan lotion!"
+	text "わたくしがかったら"
+	line "ひやけとめぬってね！"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "I'm worried about"
-	line "sunburn…"
+	text "ひやけがこころはいよ…"
 	done
 
 SwimmerfNikkiAfterBattleText:
-	text "I have to watch"
-	line "out for blemishes"
-	cont "caused by the sun."
+	text "ひにやけてシミに"
+	line "ならないようにしなきゃ"
 	done
 
 FisherArnoldSeenText:
-	text "I'm bored by fish-"
-	line "ing. Let's battle!"
+	text "つりにあきたから"
+	line "しょうぶしようぜ！"
 	done
 
 FisherArnoldBeatenText:
-	text "Utter failure…"
+	text "かんぱいだ…"
 	done
 
 FisherArnoldAfterBattleText:
-	text "I'll just go back"
-	line "to fishing…"
+	text "おとなしくつりに"
+	line "もどるよ…"
 	done
 
 Route21_MapEvents:

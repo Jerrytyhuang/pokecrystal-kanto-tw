@@ -284,102 +284,90 @@ OlivinePortApproachFastShipAfterHOFRightMovement:
 	step_end
 
 OlivinePortSailorGetOnBoardText:
-	text "We're departing"
-	line "soon. Please get"
-	cont "on board."
+	text "まもなくしゅっこうです"
+	line "おいそぎください。"
 	done
 
 OlivinePortCantBoardText:
-	text "Sorry. You can't"
-	line "board now."
+	text "すみません いまは"
+	line "のれませんよ。"
 	done
 
 OlivinePortAskBoardText:
-	text "Welcome to FAST"
-	line "SHIP S.S.AQUA."
+	text "こうそくせんアクアごう"
+	line "へようこそ。"
 
-	para "Will you be board-"
-	line "ing today?"
+	para "きょうはのりますか？"
 	done
 
 OlivinePortAskTicketText:
-	text "May I see your"
-	line "S.S.TICKET?"
+	text "ふねのチケットをどうぞ"
 	done
 
 OlivinePortComeAgainText:
-	text "We hope to see you"
-	line "again!"
+	text "またのごりようを"
+	line "おまちしています！"
 	done
 
 OlivinePortFlashTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET."
+	text "<PLAYER>は"
+	line "チケットをみせた。"
 
-	para "That's it."
-	line "Thank you!"
+	para "かくにんできました。"
+	line "ありがとうございます！"
 	done
 
 OlivinePortNoTicketText:
-	text "<PLAYER> tried to"
-	line "show the S.S."
-	cont "TICKET…"
+	text "<PLAYER>はチケットを"
+	line "みせようとした……"
 
-	para "…But no TICKET!"
+	para "しかしもっていない！"
 
-	para "Sorry!"
-	line "You may board only"
-
-	para "if you have an"
-	line "S.S.TICKET."
+	para "すみません！チケットが"
+	line "ないとのれません。"
 	done
 
 OlivinePortMondayShipText:
-	text "The FAST SHIP will"
-	line "sail next Monday."
+	text "つぎのしゅっこうは"
+	line "げつようびです。"
 	done
 
 OlivinePortFridayShipText:
-	text "The FAST SHIP will"
-	line "sail next Friday."
+	text "つぎのしゅっこうは"
+	line "きんようびです。"
 	done
 
 OlivinePortFishingGuru1Text:
-	text "SHELLDER are easy"
-	line "to catch here."
+	text "ここではシェルダーが"
+	line "よくつれるんだよ。"
 
-	para "They're kind of"
-	line "rare elsewhere."
+	para "ほかのばしょだと"
+	line "めずらしいんだって。"
 	done
 
 OlivinePortFishingGuru2Text:
-	text "How many RODS do"
-	line "you have?"
+	text "つりざおはなんぼん"
 
-	para "Different RODS"
-	line "catch different"
-	cont "#MON."
+	para "もってる？さおによって"
+	line "つれるものがちがうぞ"
 	done
 
 OlivinePortYoungsterText:
-	text "S.S.AQUA uses jets"
-	line "to skim over the"
-	cont "waves!"
+	text "アクアごうはジェットで"
+	line "うみのうえをとぶんだ！"
 	done
 
 OlivinePortCooltrainerFText:
-	text "There are lots of"
-	line "#MON in KANTO."
+	text "カントーにはいろんな"
+	line "ポケモンがいるんだな。"
 
-	para "I wish I could go…"
+	para "いってみたいなあ……"
 	done
 
 OlivinePortSailorBeforeHOFText:
-	text "We don't want you"
-	line "to fall into the"
-
-	para "sea, so you're not"
-	line "allowed in."
+	text "うみにおちるから"
+	line "いまははいっちゃ"
+	cont "ダメだよ。"
 	done
 
 OlivinePort_MapEvents:

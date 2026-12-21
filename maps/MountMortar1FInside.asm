@@ -65,53 +65,43 @@ MountMortar1FInsideHiddenMaxRepel:
 	hiddenitem MAX_REPEL, EVENT_MOUNT_MORTAR_1F_INSIDE_HIDDEN_MAX_REPEL
 
 PokemaniacMillerSeenText:
-	text "I'm not losing"
-	line "this time!"
+	text "こんどこそ ぜったい"
+	line "まけない ぞ！"
 	done
 
 PokemaniacMillerBeatenText:
-	text "I lost to some"
-	line "kid…?"
+	text "こんな こどもに"
+	line "まける なんて…"
 	done
 
 PokemaniacMillerAfterBattleText:
-	text "A while back, this"
-	line "karate dude wanted"
+	text "こないだ カラテおうに"
+	line "しょうぶ いどまれたが"
+	cont "むちゃくちゃつよかった"
 
-	para "to battle. He was"
-	line "ridiculously good."
+	para "ぼこぼこに"
+	line "やられた ぜ。"
 
-	para "He just thrashed"
-	line "us silly."
-
-	para "He went in deeper"
-	line "saying it was for"
-
-	para "his training. I"
-	line "wonder how he is?"
+	para "しゅぎょう するって"
+	line "おくへ いったけど"
+	cont "どうしてる かな？"
 	done
 
 SupernerdMarkusSeenText:
-	text "Hey! HUGH!"
+	text "おーい！ カズ！"
 	done
 
 SupernerdMarkusBeatenText:
-	text "I mistook you for"
-	line "someone else…"
+	text "ひとちがい だった…"
 	done
 
 SupernerdMarkusAfterBattleText:
-	text "I came to explore"
-	line "MT.MORTAR, but I"
+	text "スリバチやま にきたら"
+	line "あいぼうと はぐれた…"
 
-	para "got separated from"
-	line "my partner…"
-
-	para "Did you run into a"
-	line "trainer who uses a"
-
-	para "SEADRA that knows"
-	line "WATERFALL?"
+	para "たきのぼりの シードラ"
+	line "つれた トレーナーを"
+	cont "みなかった か？"
 	done
 
 MountMortar1FInside_MapEvents:

@@ -61,98 +61,65 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "BLAINE: Waaah!"
+	text "カツラ「ウオーッ！」"
 
-	para "My GYM in CINNABAR"
-	line "burned down."
+	para "グレンのジムは"
+	line "ふんかでしょうしつしたわい。"
 
-	para "My fire-breathing"
-	line "#MON and I are"
+	para "だがいまはこのどうくつで"
+	line "ジムをさいかいしとる。"
 
-	para "homeless because"
-	line "of the volcano."
+	para "わしにかてたなら"
+	line "バッジをやろう！"
 
-	para "Waaah!"
-
-	para "But I'm back in"
-	line "business as a GYM"
-
-	para "LEADER here in"
-	line "this cave."
-
-	para "If you can beat"
-	line "me, I'll give you"
-	cont "a BADGE."
-
-	para "Ha! You'd better"
-	line "have BURN HEAL!"
+	para "はっ！やけどなおしを"
+	line "よういしておくんだな！"
 	done
 
 BlaineWinLossText:
-	text "BLAINE: Awesome."
-	line "I've burned out…"
+	text "カツラ「おみごとじゃ。"
+	line "もえつきたわい……」"
 
-	para "You've earned"
-	line "VOLCANOBADGE!"
+	para "クリムゾンバッジだ！"
 	done
 
 ReceivedVolcanoBadgeText:
-	text "<PLAYER> received"
-	line "VOLCANOBADGE."
+	text "<PLAYER>はクリムゾン"
+	line "バッジをてにいれた！"
 	done
 
 BlaineAfterBattleText:
-	text "BLAINE: I did lose"
-	line "this time, but I'm"
+	text "カツラ「いまかいはまけた"
+	line "がつぎはまけぬぞ。」"
 
-	para "going to win the"
-	line "next time."
-
-	para "When I rebuild my"
-	line "CINNABAR GYM,"
-
-	para "we'll have to have"
-	line "a rematch."
+	para "グレンジムがさいけんでき"
+	line "たらまたしょうぶしよう！"
 	done
 
 BlaineFightDoneText:
-	text "BLAINE: My fire"
-	line "#MON will be"
-
-	para "even stronger."
-	line "Just you watch!"
+	text "カツラ「わしのほのおは"
+	line "もっとつよくなるぞ。"
+	cont "おぼえておれよ！」"
 	done
 
 SeafoamGymGuideWinText:
-	text "Yo!"
+	text "よっ！"
 
-	para "… Huh? It's over"
-	line "already?"
+	para "…えっ？もうおわった"
 
-	para "Sorry, sorry!"
+	para "あくいあくい！ジムがなく"
+	line "なっててさがすのに"
+	cont "くろうしたぜ。"
 
-	para "CINNABAR GYM was"
-	line "gone, so I didn't"
-
-	para "know where to find"
-	line "you."
-
-	para "But, hey, you're"
-	line "plenty strong even"
-
-	para "without my advice."
-	line "I knew you'd win!"
+	para "ま おれのじょげんなしでも"
+	line "おまえはじゅうぶんつよいな！"
 	done
 
 SeafoamGymGuideWinText2:
-	text "A #MON GYM can"
-	line "be anywhere as"
+	text "リーダーがいれば"
+	line "どこでもジムなのさ。"
 
-	para "long as the GYM"
-	line "LEADER is there."
-
-	para "There's no need"
-	line "for a building."
+	para "たてものなどいらぬわい。"
 	done
 
 SeafoamGym_MapEvents:

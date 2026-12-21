@@ -1,10 +1,10 @@
-	db "DARK@" ; species name
-	dw 407, 770 ; height, weight
+	db "ダーク@" ; species name
+	dw 14, 350 ; height (dm), weight (hg)
 
-	db   "The pungent-"
-	next "smelling flame"
-	next "that shoots from"
+	db   "くちからはきだす"
+	next "はなをつくにおいの"
+	next "はげしいほのおは"
 
-	page "its mouth results"
-	next "from toxins burn-"
-	next "ing in its body.@"
+	page "たいないのどくそが"
+	next "もえあがって"
+	next "できたものなのだ。@"

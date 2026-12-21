@@ -23,41 +23,30 @@ CeruleanPokecenter1FGymGuideScript:
 	jumptextfaceplayer CeruleanPokecenter1FGymGuideText
 
 CeruleanPokecenter1FSuperNerdText:
-	text "For battles, I'd"
-	line "much rather use"
+	text "たたかうならやっぱり"
+	line "ずっとそだてた"
+	cont "ポケモンがいいな。"
 
-	para "#MON I've been"
-	line "raising, even if"
-
-	para "they're weaker"
-	line "than some newly"
-	cont "caught #MON."
+	para "つかまえたてより"
+	line "すこしよわくてもね。"
 	done
 
 CeruleanPokecenter1FSuperNerdText_Mobile:
-	text "Do you battle by"
-	line "mobile phone?"
+	text "モバイルつうしんで"
+	line "たいせんしたか？"
 
-	para "If time runs out"
-	line "during a battle,"
-
-	para "waiting to see who"
-	line "won is really"
-	cont "nerve wracking."
+	para "じかんぎれになると"
+	line "はんていをまつのが"
+	cont "ドキドキするよな。"
 	done
 
 CeruleanPokecenter1FGymGuideText:
-	text "The MAGNET TRAIN"
-	line "travels at over"
+	text "リニアは５００キロも"
+	line "スピードがでるから"
+	cont "あっというまに"
 
-	para "340 mph. It goes"
-	line "between KANTO and"
-
-	para "JOHTO in almost no"
-	line "time at all."
-
-	para "It really makes"
-	line "JOHTO accessible."
+	para "ジョウトにいけるぞ！"
+	line "べんりになったよな！"
 	done
 
 CeruleanPokecenter1F_MapEvents:

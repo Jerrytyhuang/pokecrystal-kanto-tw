@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
-	dw 411, 870 ; height, weight
+	db "とり@" ; species name
+	dw 15, 395 ; height (dm), weight (hg)
 
-	db   "Its outstanding"
-	next "vision allows it"
-	next "to spot splashing"
+	db   "とてもすぐれたしちからを"
+	next "もち せんメートルの"
+	next "かみそらをとびながらも"
 
-	page "MAGIKARP, even"
-	next "while flying at"
-	next "3300 feet.@"
+	page "みずめんをはねる"
+	next "コイキングのすがたを"
+	next "みつけられる。@"

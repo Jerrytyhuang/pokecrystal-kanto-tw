@@ -33,44 +33,43 @@ Route10Sign:
 	jumptext Route10SignText
 
 HikerJimSeenText:
-	text "Hahahah!"
+	text "ハッハッハ！"
 	done
 
 HikerJimBeatenText:
-	text "Hahaha-hachoo!"
+	text "ハッ…ハクション！"
 	done
 
 HikerJimAfterBattleText:
-	text "Hay fever is"
-	line "making me sneeze!"
-	cont "Ahahah-CHOO!"
+	text "はなふんしょうでくしゃみが"
+	line "とまらないんだ！"
+	cont "ハッ…ハクション！"
 	done
 
 PokefanmRobertSeenText:
-	text "You like #MON,"
-	line "don't you?"
+	text "きみもポケモン"
+	line "すきだろ？"
 
-	para "Me too!"
+	para "ぼくもさ！"
 	done
 
 PokefanmRobertBeatenText:
-	text "I'd have to say"
-	line "that's my loss."
+	text "ぼくのまけみたいだ。"
 	done
 
 PokefanmRobertAfterBattleText:
-	text "Look what you did"
-	line "to my #MON…"
+	text "ぼくのポケモンに"
+	line "なんてことするんだ…"
 
-	para "I won't forget"
-	line "this…"
+	para "ぜったいにわすれない"
+	line "からな…"
 	done
 
 Route10SignText:
-	text "ROUTE 10"
+	text "10ばんどうろ"
 
-	para "CERULEAN CITY -"
-	line "LAVENDER TOWN"
+	para "ハナダシティ ー"
+	line "シオンタウン"
 	done
 
 Route10South_MapEvents:

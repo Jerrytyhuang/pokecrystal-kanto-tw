@@ -14,17 +14,14 @@ SilverCavePokecenter1FGrannyScript:
 	jumptextfaceplayer SilverCavePokecenter1FGrannyText
 
 SilverCavePokecenter1FGrannyText:
-	text "Trainers who seek"
-	line "power climb MT."
+	text "つよさをもとめるものは"
+	line "きけんとしりつつも"
+	cont "シロガネやまへいどむ……"
 
-	para "SILVER despite its"
-	line "many dangers…"
-
-	para "With their trusted"
-	line "#MON, they must"
-
-	para "feel they can go"
-	line "anywhere…"
+	para "しんらいするポケモンと"
+	line "いっしょならどこへでも"
+	cont "いけるきがする"
+	cont "のだろうな……"
 	done
 
 SilverCavePokecenter1F_MapEvents:

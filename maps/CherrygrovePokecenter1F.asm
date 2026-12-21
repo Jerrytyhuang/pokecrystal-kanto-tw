@@ -35,35 +35,30 @@ CherrygrovePokecenter1FTeacherScript:
 	end
 
 CherrygrovePokecenter1FFisherText:
-	text "It's great. I can"
-	line "store any number"
-
-	para "of #MON, and"
-	line "it's all free."
+	text "すごいよな。"
+	line "ポケモンをいくらでも"
+	cont "あずけられるのに"
+	cont "タダなんだぜ。"
 	done
 
 CherrygrovePokecenter1FGentlemanText:
-	text "That PC is free"
-	line "for any trainer"
-	cont "to use."
+	text "あのパソコンは"
+	line "どのトレーナーでも"
+	cont "ただでつかえるのよ。"
 	done
 
 CherrygrovePokecenter1FTeacherText:
-	text "The COMMUNICATION"
-	line "CENTER upstairs"
-	cont "was just built."
-
-	para "But they're still"
-	line "finishing it up."
+	text "２かいのつうしん"
+	line "センターができたの。"
+	para "でもまだ"
+	line "じゅんびちゅうよ。"
 	done
 
 CherrygrovePokecenter1FTeacherText_CommCenterOpen:
-	text "The COMMUNICATION"
-	line "CENTER upstairs"
-	cont "was just built."
-
-	para "I traded #MON"
-	line "there already!"
+	text "２かいのつうしん"
+	line "センターができたの。"
+	para "さっそくこうかん"
+	line "してきたわ！"
 	done
 
 CherrygrovePokecenter1F_MapEvents:

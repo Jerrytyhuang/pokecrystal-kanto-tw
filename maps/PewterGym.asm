@@ -74,136 +74,111 @@ PewterGymStatue:
 	jumpstd GymStatue2Script
 
 BrockIntroText:
-	text "BROCK: Wow, it's"
-	line "not often that we"
+	text "タケシ「おお ジョウト"
+	line "からの ちょうせんしゃ"
+	cont "とは めずらしいな。"
 
-	para "get a challenger"
-	line "from JOHTO."
+	para "おれはニビジムリーダー"
+	line "タケシ だ。"
 
-	para "I'm BROCK, the"
-	line "PEWTER GYM LEADER."
+	para "いわ タイプの"
+	line "エキスパート だ。"
 
-	para "I'm an expert on"
-	line "rock-type #MON."
+	para "おれの ポケモンの"
+	line "まもりは かたいぞ。"
 
-	para "My #MON are im-"
-	line "pervious to most"
+	para "かんたんにはダメージを"
+	line "あたえ られないぜ！"
 
-	para "physical attacks."
-	line "You'll have a hard"
-
-	para "time inflicting"
-	line "any damage."
-
-	para "Come on!"
+	para "かかって こい！"
 	done
 
 BrockWinLossText:
-	text "BROCK: Your #-"
-	line "MON's powerful at-"
-	cont "tacks overcame my"
-	cont "rock-hard defense…"
+	text "タケシ「いわのような"
+	line "まもりを とっぱ"
+	cont "されるとは…"
 
-	para "You're stronger"
-	line "than I expected…"
+	para "おもった いじょうの"
+	line "つよさ だぜ…"
 
-	para "Go ahead--take"
-	line "this BADGE."
+	para "この バッジを"
+	line "うけとれ！"
 	done
 
 ReceivedBoulderBadgeText:
-	text "<PLAYER> received"
-	line "BOULDERBADGE."
+	text "<PLAYER>は"
+	line "グレーバッジをもらった"
 	done
 
 BrockBoulderBadgeText:
-	text "BROCK: <PLAY_G>,"
-	line "thanks. I enjoyed"
+	text "タケシ「<PLAY_G> "
+	line "ありがとう。"
 
-	para "battling you, even"
-	line "though I am a bit"
-	cont "upset."
+	para "くやしい けど"
+	line "たのしいしょうぶだった"
 
-	para "That BOULDERBADGE"
-	line "will make your"
-
-	para "#MON even more"
-	line "powerful."
+	para "その グレーバッジで"
+	line "きみの ポケモンが"
+	cont "もっと つよくなるぞ。"
 	done
 
 BrockFightDoneText:
-	text "BROCK: The world"
-	line "is huge. There are"
+	text "タケシ「せかいはひろく"
+	line "きみみたいな つよい"
+	cont "トレーナーがいるんだな"
 
-	para "still many strong"
-	line "trainers like you."
-
-	para "Just wait and see."
-	line "I'm going to be-"
-	cont "come a lot strong-"
-	cont "er too."
+	para "みてろよ！"
+	line "おれも もっと"
+	cont "つよく なるぞ！"
 	done
 
 CamperJerrySeenText:
-	text "The trainers of"
-	line "this GYM use rock-"
-	cont "type #MON."
+	text "この ジムの トレーナー"
+	line "は いわタイプを"
+	cont "つかって くる。"
 
-	para "The rock-type has"
-	line "high DEFENSE."
+	para "いわタイプは まもりが"
+	line "とても たかい。"
 
-	para "Battles could end"
-	line "up going a long"
-
-	para "time. Are you"
-	line "ready for this?"
+	para "ながびく かも"
+	line "しれないが じゅんびは"
+	cont "いいか？"
 	done
 
 CamperJerryBeatenText:
-	text "I have to win"
-	line "these battles…"
+	text "ぜったい このしょうぶ"
+	line "かって みせる…"
 	done
 
 CamperJerryAfterBattleText:
-	text "Hey, you! Trainer"
-	line "from JOHTO! BROCK"
+	text "おい！ ジョウトの"
+	line "トレーナー！"
 
-	para "is tough. He'll"
-	line "punish you if you"
-
-	para "don't take him"
-	line "seriously."
+	para "タケシは つよいぞ。"
+	line "なめて かかると"
+	cont "いたいめを みるぜ！"
 	done
 
 PewterGymGuideText:
-	text "Yo! CHAMP in"
-	line "making! You're"
+	text "みらいのチャンピオン！"
+	line "いい ちょうしだぜ！"
 
-	para "really rocking."
-	line "Are you battling"
+	para "カントーのジムリーダー"
+	line "に いどんでる のか？"
 
-	para "the GYM LEADERS of"
-	line "KANTO?"
-
-	para "They're strong and"
-	line "dedicated people,"
-
-	para "just like JOHTO's"
-	line "GYM LEADERS."
+	para "ジョウトと おなじで"
+	line "みんな つよくて"
+	cont "ねっしん だぜ。"
 	done
 
 PewterGymGuideWinText:
-	text "Yo! CHAMP in"
-	line "making! That GYM"
+	text "みらいのチャンピオン！"
+	line "ここは らくらく"
+	cont "とっぱ だな。"
 
-	para "didn't give you"
-	line "much trouble."
-
-	para "The way you took"
-	line "charge was really"
-
-	para "inspiring. I mean"
-	line "that seriously."
+	para "みごとな たたかいぶり"
+	line "ほんとうに"
+	cont "すごい ぞ！"
 	done
 
 PewterGym_MapEvents:

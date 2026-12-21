@@ -77,133 +77,130 @@ Route16G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute16G1ASeenText:
-	text "What do you want?"
+	text "なんのようだよ？"
 	done
 
 TrainerRoute16G1ABeatenText:
-	text "Don't you"
-	line "dare laugh!"
+	text "わらう"
+	line "んじゃねえ！"
 	done
 
 TrainerRoute16G1AAfterText:
-	text "We like just"
-	line "hanging here,"
-	cont "what's it to you?"
+	text "おれたちはここで"
+	line "たむろしてるだけだ"
+	cont "ほっといてくれ！"
 	done
 
 TrainerRoute16G1BSeenText:
-	text "Nice BIKE!"
-	line "Hand it over!"
+	text "いいじてんしゃだな！"
+	line "よこせや！"
 	done
 
 TrainerRoute16G1BBeatenText:
-	text "Knock-"
-	line "out!"
+	text "やられた"
+	line "ぜ！"
 	done
 
 TrainerRoute16G1BAfterText:
-	text "Forget it, who"
-	line "needs your BIKE!"
+	text "ちぇっ おまえの"
+	line "じてんしゃなんかいらね！"
 	done
 
 TrainerRoute16G1CSeenText:
-	text "Come out and play,"
-	line "little mouse!"
+	text "でてこいよ"
+	line "ちびネズミ！"
 	done
 
 TrainerRoute16G1CBeatenText:
-	text "You"
-	line "little rat!"
+	text "この"
+	line "ちびネズミめ！"
 	done
 
 TrainerRoute16G1CAfterText:
-	text "I hate losing!"
-	line "Get away from me!"
+	text "まけるのきらいだ！"
+	line "あっちいけよ！"
 	done
 
 TrainerRoute16G1DSeenText:
-	text "Hey, you just"
-	line "bumped me!"
+	text "おい いま"
+	line "ぶつかったぞ！"
 	done
 
 TrainerRoute16G1DBeatenText:
-	text "Kaboom!"
+	text "ドカーン！"
 	done
 
 TrainerRoute16G1DAfterText:
-	text "You can also get"
-	line "to FUCHSIA from"
-	cont "VERMILION using a"
-	cont "coastal road."
+	text "クチバシティから"
+	line "うみがんのみちをいけば"
+	cont "セキチクにつくぜ。"
 	done
 
 TrainerRoute16G1ESeenText:
-	text "I'm feeling hungry"
-	line "and mean!"
+	text "はらがへって"
+	line "きげんがあくいんだ！"
 	done
 
 TrainerRoute16G1EBeatenText:
-	text "Bad,"
-	line "bad, bad!"
+	text "さいあくだ"
+	line "さいあくだ！"
 	done
 
 TrainerRoute16G1EAfterText:
-	text "I like my #MON"
-	line "ferocious! They"
-	cont "tear up enemies!"
+	text "おれはきょうぼうな"
+	line "ポケモンがすきだ！"
+	cont "あいてをきりさくぜ！"
 	done
 
 TrainerRoute16G1FSeenText:
-	text "Sure, I'll go!"
+	text "いいぜ あいてになる！"
 	done
 
 TrainerRoute16G1FBeatenText:
-	text "Don't make"
-	line "me mad!"
+	text "おれを"
+	line "いからすなよ！"
 	done
 
 TrainerRoute16G1FAfterText:
-	text "I like harassing"
-	line "people with my"
-	cont "vicious #MON!"
+	text "おれのきょうあくな"
+	line "ポケモンでみんなを"
+	cont "おどろかすのがすきだ！"
 	done
 
 Route16G1CyclingRoadSignText:
-	text "Enjoy the slope!"
-	line "CYCLING ROAD"
+	text "くだりざかをたのしめ！"
+	line "サイクリングロード"
 	done
 
 Route16G1SignText:
-	text "ROUTE 16"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "16ばんどうろ"
+	line "タマムシーセキチク"
 	done
 
 Route16G1SnorlaxText:
-	text "A sleeping #MON"
-	line "blocks the way!"
+	text "ねむっているポケモンが"
+	line "みちをふさいでいる！"
 	done
 
 Route16G1FluteAskText:
-	text "Play the #"
-	line "FLUTE?"
+	text "ポケモンのふえふく？"
 	done
 
 Route16G1FlutePlayText:
-	text "<PLAYER> played the"
-	line "# FLUTE!"
+	text "<PLAYER>は"
+	line "ふえをふいた！"
 	done
 
 Route16G1WokeUpText:
-	text "SNORLAX woke up!"
-	para "It attacked in a"
-	line "grumpy rage!"
+	text "カビゴンがおきた！"
+	para "おこって"
+	line "おそいかかってきた！"
 	done
 
 Route16G1CalmedText:
-	text "With a big yawn,"
-	line "SNORLAX returned"
-	cont "to the mountains!"
+	text "カビゴンはおおきな"
+	line "あくびをして"
+	cont "やまへかえっていった！"
 	done
 Route16Gen1_MapEvents:
 	db 0, 0 ; filler

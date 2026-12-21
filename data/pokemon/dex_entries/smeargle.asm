@@ -1,10 +1,10 @@
-	db "PAINTER@" ; species name
-	dw 311, 1280 ; height, weight
+	db "えかき@" ; species name
+	dw 12, 580 ; height (dm), weight (hg)
 
-	db   "The color of the"
-	next "mysterious fluid"
-	next "secreted from its"
+	db   "しっぽのさきからでる"
+	next "ふしぎなえきからだのいろは"
+	next "1ひきごとにちがう。"
 
-	page "tail is predeter-"
-	next "mined for each"
-	next "SMEARGLE.@"
+	page "それはうまれたとき"
+	next "からきまっている"
+	next "といわれている。@"

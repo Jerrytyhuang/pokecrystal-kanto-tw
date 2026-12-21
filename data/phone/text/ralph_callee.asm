@@ -1,59 +1,51 @@
 RalphAnswerPhoneText:
-	text "Yes? Ah, <PLAY_G>."
+	text "もしもし <PLAY_G>か"
 
-	para "You're courteous"
-	line "enough to state"
-
-	para "your name when you"
-	line "call on the phone."
+	para "でんわで なまえを"
+	line "いうのは えらいな。"
+	cont "いいこ だぞ。"
 	done
 
 RalphAnswerPhoneDayText:
-	text "Yes? Ah, <PLAY_G>."
+	text "もしもし <PLAY_G>か"
 
-	para "You're courteous"
-	line "enough to state"
-
-	para "your name when you"
-	line "call on the phone."
+	para "でんわで なまえを"
+	line "いうのは えらいな。"
+	cont "いいこ だぞ。"
 	done
 
 RalphAnswerPhoneNiteText:
-	text "Yes? Ah, <PLAY_G>."
+	text "もしもし <PLAY_G>か"
 
-	para "You're courteous"
-	line "enough to state"
-
-	para "your name when you"
-	line "call on the phone."
+	para "でんわで なまえを"
+	line "いうのは えらいな。"
+	cont "いいこ だぞ。"
 	done
 
 RalphGreetText:
-	text "Hiya, it's Uncle"
-	line "@"
+	text "やあ @"
 	text_ram wStringBuffer3
-	text "."
+	text_start
+	line "おじさん だよ。"
 	done
 
 RalphGreetDayText:
-	text "Hiya, it's Uncle"
-	line "@"
+	text "やあ @"
 	text_ram wStringBuffer3
-	text "."
+	text_start
+	line "おじさん だよ。"
 	done
 
 RalphGreetNiteText:
-	text "Hiya, it's Uncle"
-	line "@"
+	text "やあ @"
 	text_ram wStringBuffer3
-	text "."
+	text_start
+	line "おじさん だよ。"
 	done
 
 RalphGenericText:
-	text "Are you taking"
-	line "good care of your"
-
-	para "#MON? You have"
-	line "to be good to your"
-	cont "partners!"
+	text "ポケモンは げんきか？"
+	line "ちゃんと かわいがって"
+	cont "やるんだ ぞ。"
+	cont "！"
 	done

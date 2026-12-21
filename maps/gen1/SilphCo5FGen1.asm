@@ -124,115 +124,118 @@ SilphCo5FG1Door3Script:
 
 
 TrainerSilphCo5FG1ASeenText:
-	text "I heard a kid was"
-	line "wandering around."
+	text "こどもがここを"
+	line "うろついていると"
+	cont "きいたぞ。"
 	done
 
 TrainerSilphCo5FG1ABeatenText:
-	text "Boom!"
+	text "ドカーン！"
 	done
 
 TrainerSilphCo5FG1AAfterText:
-	text "It's not smart to"
-	line "pick a fight with"
-	cont "TEAM ROCKET!"
+	text "ロケットだんにさからう"
+	line "なんてかしこくないな！"
+	cont "このフロアでは"
 	done
 
 TrainerSilphCo5FG1BSeenText:
-	text "We study # BALL"
-	line "technology on this"
-	cont "floor!"
+	text "モンスターボールを"
+	line "けんきゅうしているぞ！"
+	cont "くそっ！"
 	done
 
 TrainerSilphCo5FG1BBeatenText:
-	text "Dang! Blast it!"
+	text "むかつくな！"
+	line "どんなポケモンも"
 	done
 
 TrainerSilphCo5FG1BAfterText:
-	text "We worked on the"
-	line "ultimate # BALL"
-	cont "which would catch"
-	cont "anything!"
+	text "つかまるさいきょうの"
+	line "ボールをかいはつちゅうだ！"
+	cont "なに？ここに"
 	done
 
 TrainerSilphCo5FG1CSeenText:
-	text "Whaaat? There"
-	line "shouldn't be any"
-	cont "children here!"
+	text "こどもがいるはず"
+	line "ないんだぞ！"
+	cont "なんて"
 	done
 
 TrainerSilphCo5FG1CBeatenText:
-	text "Oh goodness!"
+	text "ことだ！"
+	line "まだ５かいだぞ。"
 	done
 
 TrainerSilphCo5FG1CAfterText:
-	text "You're only on 5F."
-	line "It's a long way to"
-	cont "my BOSS!"
+	text "ボスのところまでは"
+	line "まだまだとおいぞ！"
+	cont "ロケットだんに"
 	done
 
 TrainerSilphCo5FG1DSeenText:
-	text "Show TEAM ROCKET a"
-	line "little respect!"
+	text "けいいをはらえ！"
+	line "ゴホッ……"
 	done
 
 TrainerSilphCo5FG1DBeatenText:
-	text "Cough... Cough..."
+	text "ゴホッ……"
+	line "そういえば。"
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "Which reminds me."
-	para "KOFFING evolves"
-	line "into WEEZING!"
+	text "ドガースはしんかすると"
+	para "マタドガスになるぞ！"
+	line "ポケモンレポートだ！"
 	done
 
 SilphCo5FG1PokemonReport1ScriptText:
-	text "It's a #MON"
-	line "REPORT!"
-	para "#MON LAB"
-	line "created PORYGON,"
-	cont "the first virtual"
-	cont "reality #MON."
+	text "ポケモン"
+	line "レポートだ！"
+	para "ポケモンけんきゅうじょ"
+	line "がつくりだしたさいしょの"
+	cont "バーチャルポケモン"
+	cont "それがポリゴンだ。"
 	done
 
 SilphCo5FG1PokemonReport2ScriptText:
-	text "It's a #MON"
-	line "REPORT!"
-	para "Over 160 #MON"
-	line "techniques have"
-	cont "been confirmed."
+	text "ポケモン"
+	line "レポートだ！"
+	para "１６０しゅいじょう"
+	line "のワザがこれまでに"
+	cont "かくにんされている。"
 	done
 
 SilphCo5FG1PokemonReport3ScriptText:
-	text "It's a #MON"
-	line "REPORT!"
-	para "4 #MON evolve"
-	line "only when traded"
-	cont "by link-cable."
+	text "ポケモン"
+	line "レポートだ！"
+	para "４しゅのポケモンは"
+	line "つうしんこうかんでしか"
+	cont "しんかしない。"
 	done
 
 SilphCo5FG1SilphWorkerMScriptText:
-	text "TEAM ROCKET is in"
-	line "an uproar over"
-	cont "some intruder."
-	cont "That's you right?"
+	text "しんにゅうしゃのせいで"
+	line "ロケットだんが"
+	cont "おおさわぎだ。"
+	cont "きみのことかい？"
 	done
 
 SilphCo5FG1SilphWorkerMScriptAfterText:
-	text "TEAM ROCKET took"
-	line "off! You're our"
-	cont "hero! Thank you!"
+	text "ロケットだんがにげた！"
+	line "きみはぼくらの"
+	cont "ヒーローだ！ありがとう"
 	done
 
 SilphCo5FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ピンポーン！"
+	para "カードキーで"
+	line "ドアがあいた！"
 	done
 
 SilphCo5FG1NeedCardKeyText:
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "くそっ！"
+	line "カードキーがいる！"
 	done
 SilphCo5FGen1_MapEvents:
 	db 0, 0 ; filler

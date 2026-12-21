@@ -35,43 +35,33 @@ VermilionPokecenter1FBugCatcherScript:
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 
 VermilionPokecenter1FFishingGuruText:
-	text "A sleeping #MON"
-	line "is lying in front"
-	cont "of DIGLETT'S CAVE."
+	text "ディグダのあなのまえで"
+	line "ポケモンがねてるよ。"
 
-	para "It's a fantastic"
-	line "opportunity to get"
-
-	para "it, but how do you"
-	line "wake it up?"
+	para "つかまえるチャンスだが"
+	line "どうやっておこそう？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
-	text "There used to be a"
-	line "sleeping #MON"
+	text "まえディグダのあなのまえに"
+	line "ねてるポケモンがいた"
 
-	para "lying in front of"
-	line "DIGLETT'S CAVE."
-
-	para "But it seems to"
-	line "have disappeared."
+	para "もういなくなった"
+	line "みたいだね。"
 	done
 
 VermilionPokecenter1FSailorText:
-	text "The FAST SHIP is a"
-	line "great place to"
-
-	para "meet and battle"
-	line "trainers."
+	text "こうそくふねはいろんな"
+	line "トレーナーとたたかえる"
+	cont "いいばしょだよ。"
 	done
 
 VermilionPokecenter1FBugCatcherText:
-	text "Oh? You have some"
-	line "BADGES I've never"
-	cont "seen before."
+	text "おっ みたことない"
+	line "バッジをもってるね。"
 
-	para "Oh, I get it. You"
-	line "got them in JOHTO."
+	para "ああ なるほど！"
+	line "ジョウトのバッジだね"
 	done
 
 VermilionPokecenter1F_MapEvents:

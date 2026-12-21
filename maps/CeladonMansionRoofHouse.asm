@@ -34,84 +34,73 @@ CeladonMansionRoofHousePharmacistScript:
 	end
 
 CeladonMansionRoofHousePharmacistIntroText:
-	text "Let me recount a"
-	line "terrifying tale…"
+	text "こわいはなしを"
+	line "してあげようか……"
 	done
 
 CeladonMansionRoofHousePharmacistNotNightText:
-	text "Then again, it's"
-	line "not as scary while"
+	text "でもそとがあかるいと"
+	line "あんまりこわくないな。"
+	cont "ひがしずんだあとに"
 
-	para "it's still light"
-	line "outside."
-
-	para "Come back after"
-	line "sunset, OK?"
+	para "またきてくれよな！"
+	line "むかしむかし "
 	done
 
 CeladonMansionRoofHousePharmacistStoryText:
-	text "Once upon a time,"
-	line "there was a little"
+	text "あるおとこのこが"
+	line "あたらしいじてんしゃを"
 
-	para "boy who was given"
-	line "a new BICYCLE…"
+	para "もらったんだ……"
+	line "おとこのこはおおよろこびで"
 
-	para "He wanted to try"
-	line "it right away…"
+	para "すぐにそとへ"
+	line "のりだした……"
 
-	para "He was having so"
-	line "much fun that he"
+	para "むなかでこいでいるうち"
+	line "ひがしずんだことにも"
+	cont "きづかなかった……"
 
-	para "didn't notice the"
-	line "sun had set…"
+	para "まっくらなよるみちを"
+	line "かえっていると"
+	cont "きゅうにおもくなった！"
 
-	para "While riding home"
-	line "in the pitch-black"
+	para "ペダルがすごく"
+	line "おもくてこげない！"
 
-	para "night, the bike"
-	line "suddenly slowed!"
+	para "あしをとめたとたん "
+	line "じてんしゃがうしろに"
+	cont "さがりはじめた！"
 
-	para "The pedals became"
-	line "heavy!"
+	para "まるでじてんしゃに"
+	line "のろいがかかって"
+	cont "ひきずりこまれそう！"
 
-	para "When he stopped"
-	line "pedaling, the bike"
+	para "……"
 
-	para "began slipping"
-	line "backwards!"
+	para "……"
 
-	para "It was as if the"
-	line "bike were cursed"
+	para "ぎゃああああっ！"
 
-	para "and trying to drag"
-	line "him into oblivion!"
+	para "じつはサイクリングどう"
+	line "のさかみちをのぼって"
+	cont "いただけだったんだ！"
 
-	para "…"
+	para "……"
+	line "ドンドコ ドンドコ！"
 
-	para "…"
-
-	para "SHRIEEEEK!"
-
-	para "The boy had been"
-	line "riding uphill on"
-	cont "CYCLING ROAD!"
-
-	para "…"
-	line "Ba-dum ba-dum!"
-
-	para "For listening so"
-	line "patiently, you may"
-	cont "take this--TM03!"
+	para "きいてくれてかんしゃ！"
+	line "おれいにわざマシン03"
+	cont "あげよう！"
 	done
 
 CeladonMansionRoofHousePharmacistCurseText:
-	text "TM03 is CURSE."
+	text "わざマシン03は"
+	line "「のろい」だ。"
 
-	para "It's a terrifying"
-	line "move that slowly"
-
-	para "whittles down the"
-	line "victim's HP."
+	para "あいてのたいりょくをすこしずつ"
+	line "けずっていく"
+	cont "おそろしいわざだぞ。"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

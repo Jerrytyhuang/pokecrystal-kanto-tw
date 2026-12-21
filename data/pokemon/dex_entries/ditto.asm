@@ -1,10 +1,10 @@
-	db "TRANSFORM@" ; species name
-	dw 100, 90 ; height, weight
+	db "へんしん@" ; species name
+	dw 3, 40 ; height (dm), weight (hg)
 
-	db   "When it encount-"
-	next "ers another DITTO,"
-	next "it will move"
+	db   "べつのメタモンに"
+	next "であってしまうと"
+	next "そっくりそのまま"
 
-	page "faster than normal"
-	next "to duplicate that"
-	next "opponent exactly.@"
+	page "へんしんしようと"
+	next "いつもよりすばやく"
+	next "うごくのだ。@"

@@ -126,64 +126,65 @@ MoomooScript:
 	end
 
 Route39BarnTwinMoomooIsSickText:
-	text "MOOMOO is sick…"
+	text "モーモーがびょうきなの…"
 
-	para "She needs lots of"
-	line "BERRIES."
+	para "きのみをたくさん"
+	line "たべさせないと……"
 	done
 
 Route39BarnTwinWereFeedingMoomooText:
-	text "We're feeding"
-	line "MOOMOO!"
+	text "モーモーにエサを"
+	line "あげているの！"
 	done
 
 MoomooWeakMooText:
-	text "MILTANK: …Moo…"
+	text "ミルタンク:……モオ…"
 	done
 
 Route39BarnItsCryIsWeakText:
-	text "Its cry is weak…"
+	text "よわよわしいなきこえだ"
 	done
 
 MoomooHappyMooText:
-	text "MILTANK: Mooo!"
+	text "ミルタンク:モー！！"
 	done
 
 Route39BarnAskGiveBerryText:
-	text "Give a BERRY to"
-	line "MILTANK?"
+	text "ミルタンクにきのみを"
+	line "あげますか？"
 	done
 
 Route39BarnGaveBerryText:
-	text "<PLAYER> gave a"
-	line "BERRY to MILTANK."
+	text "<PLAYER>はきのみ"
+	line "をあげた。"
 	done
 
 Route39BarnLittleHealthierText:
-	text "MILTANK became a"
-	line "little healthier!"
+	text "ミルタンクはすこし"
+	line "げんきになった！"
 	done
 
 Route39BarnQuiteHealthyText:
-	text "MILTANK became"
-	line "quite healthy!"
+	text "ミルタンクはかなり"
+	line "げんきになった！"
 	done
 
 Route39BarnTotallyHealthyText:
-	text "MILTANK became"
-	line "totally healthy!"
+	text "ミルタンクはすっかり"
+	line "げんきになった！"
 	done
 
 Route39BarnNoBerriesText:
-	text "<PLAYER> has no"
-	line "BERRIES…"
+	text "<PLAYER>はきのみ"
+	line "をもっていない……"
 	done
 
 Route39BarnRefusedBerryText:
-	text "<PLAYER> wouldn't"
-	line "give a BERRY."
+	text "<PLAYER>はきのみ"
+	line "をあげなかった。"
 
-	para "MILTANK looks sad."
+	para "ミルタンクは"
+	line "かなしそうだ。"
 	done
 
 Route39Barn_MapEvents:

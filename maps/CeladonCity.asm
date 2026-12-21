@@ -76,172 +76,140 @@ CeladonCityHiddenPpUp:
 	hiddenitem PP_UP, EVENT_CELADON_CITY_HIDDEN_PP_UP
 
 CeladonCityFisherText:
-	text "This POLIWRATH is"
-	line "my partner."
+	text "このニョロボンは"
+	line "あたしのあいぼうよ。"
 
-	para "I wonder if it'll"
-	line "ever evolve into a"
-	cont "frog #MON."
+	para "カエルのポケモンに"
+	line "しんかするのかな？"
 	done
 
 CeladonCityPoliwrathText:
-	text "POLIWRATH: Croak!"
+	text "ニョロボン：グワッ！"
 	done
 
 CeladonCityTeacher1Text:
 if DEF(_CRYSTAL_AU)
-	text "I lost at the"
-	line "machines."
+	text "スロットで"
+	line "まけちゃったわ。"
 	done
 else
-	text "I lost at the slot"
-	line "machines again…"
+	text "またまけちゃった……"
 
-	para "We girls also play"
-	line "the slots now."
+	para "いまどきはあたしたち"
+	line "おんなのこもスロットを"
 
-	para "You should check"
-	line "them out too."
+	para "たのしむのよ。"
 	done
 endc
 
 CeladonCityGramps1Text:
-	text "GRIMER have been"
-	line "appearing lately."
+	text "さいきんベトベターが"
+	line "でてくるのよね。"
 
-	para "See that pond out"
-	line "in front of the"
+	para "いえのまえのいけも"
+	line "いまはベトベターが"
+	cont "いっぱいすんでるの。"
 
-	para "house? GRIMER live"
-	line "there now."
-
-	para "Where did they"
-	line "come from? This is"
-	cont "a serious problem…"
+	para "どこからきたのかしら？"
+	line "もんだいだわ……"
 	done
 
 CeladonCityGramps2Text:
-	text "Nihihi! This GYM"
-	line "is great! Only"
-
-	para "girls are allowed"
-	line "here!"
+	text "フフフ！このジムは"
+	line "ステキよ！おんなのこ"
+	cont "しかはいれないの！"
 	done
 
 CeladonCityYoungster1Text:
-	text "Want to know a"
-	line "secret?"
+	text "ひみつをおしえようか？"
 
-	para "CELADON MANSION"
-	line "has a hidden back"
-	cont "door."
+	para "タマムシマンションには"
+	line "うらぐちがあるのよ。"
 	done
 
 CeladonCityYoungster2Text:
-	text "They're holding an"
-	line "eating contest at"
-	cont "the restaurant."
+	text "レストランで"
+	line "おおぐいたいかいを"
 
-	para "Just watching them"
-	line "go at it makes me"
-	cont "feel bloated…"
+	para "やってるの。みている"
+	line "だけでおなかが"
+	cont "いっぱいになるわ……"
 	done
 
 CeladonCityTeacher2Text:
-	text "CELADON DEPT.STORE"
-	line "has the biggest"
+	text "タマムシデパートは"
+	line "いちばんおおきくて"
+	cont "しなぞろえもさいこう。"
 
-	para "and best selection"
-	line "of merchandise."
+	para "ここにないものは"
+	line "どこにもないわよ。"
 
-	para "If you can't get"
-	line "it there, you"
-
-	para "can't get it any-"
-	line "where."
-
-	para "Gee… I sound like"
-	line "a sales clerk."
+	para "あら……まるで"
+	line "てんいんみたいね。"
 	done
 
 CeladonCityLassText_Mobile: ; unreferenced
-	text "I love being"
-	line "surrounded by tall"
-	cont "buildings!"
+	text "たかいビルにかこまれる"
+	line "かんじがすきなんだ！"
 
-	para "Isn't it true that"
-	line "GOLDENROD #MON"
+	para "コガネのセンターが"
+	line "すごくおおきくなった"
+	cont "ってほんとう？"
 
-	para "CENTER was made"
-	line "much, much bigger?"
-
-	para "That is so neat!"
-	line "I wish we had a"
-
-	para "place like that in"
-	line "KANTO…"
+	para "すごいなあ！"
+	line "カントーにもそんな"
+	cont "のができるといいな……"
 	done
 
 CeladonCityLassText:
-	text "Looking at the"
-	line "ground while I was"
-
-	para "walking made me"
-	line "dizzy."
+	text "じめんをみてあるくと"
+	line "めがまわっちゃうよ。"
 	done
 
 CeladonCitySignText:
-	text "CELADON CITY"
+	text "タマムシシティ"
 
-	para "The City of"
-	line "Rainbow Dreams"
+	para "にじいろのゆめを"
+	line "えがくまち"
 	done
 
 CeladonGymSignText:
-	text "CELADON CITY"
-	line "#MON GYM"
-	cont "LEADER: ERIKA"
+	text "タマムシシティジム"
+	line "リーダー：エリカ"
 
-	para "The Nature-Loving"
-	line "Princess"
+	para "しぜんをあいするひめ"
 	done
 
 CeladonCityDeptStoreSignText:
-	text "Find What You"
-	line "Need at CELADON"
-	cont "DEPT.STORE!"
+	text "なにかさがしものなら"
+	line "タマムシデパートへ"
+	cont "どうぞ！"
 	done
 
 CeladonCityMansionSignText:
-	text "CELADON MANSION"
+	text "タマムシマンション"
 	done
 
 CeladonCityGameCornerSignText:
 if DEF(_CRYSTAL_AU)
-	text "The Game Area for"
-	line "Grown-ups--CELADON"
-	cont "GAME CORNER"
+	text "おとなのあそびば"
+	line "ゲームコーナー"
 	done
 else
-	text "The Playground for"
-	line "Everybody--CELADON"
-	cont "GAME CORNER"
+	text "みんなのひろば"
+	line "ゲームコーナー"
 	done
 endc
 
 CeladonCityTrainerTipsText:
-	text "TRAINER TIPS"
+	text "トレーナーのチエ！"
 
-	para "GUARD SPEC."
-	line "protects #MON"
+	para "エフェクトガードで"
+	line "のうりょくがさがらない"
 
-	para "against SPECIAL"
-	line "attacks such as"
-	cont "fire and water."
-
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	para "どうぐのかいものは"
+	line "タマムシデパートへ"
+	cont "おこしください！"
 	done
 
 CeladonCity_MapEvents:

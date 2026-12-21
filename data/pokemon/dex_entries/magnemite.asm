@@ -1,10 +1,10 @@
-	db "MAGNET@" ; species name
-	dw 100, 130 ; height, weight
+	db "じしゃく@" ; species name
+	dw 3, 60 ; height (dm), weight (hg)
 
-	db   "The electricity"
-	next "emitted by the"
-	next "units on each side"
+	db   "からだのさゆうの"
+	next "ユニットからだす"
+	next "でんきによって"
 
-	page "of its body cause"
-	next "it to become a"
-	next "strong magnet.@"
+	page "ぜんしんが"
+	next "きょうりょくな"
+	next "じしゃくになるのだ。@"

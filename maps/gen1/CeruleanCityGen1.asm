@@ -163,195 +163,165 @@ CeruleanCityG1GymSign:
 
 
 CeruleanCityG1CooltrainerMScriptText:
-	text "You're a trainer"
-	line "too? Collecting,"
-	cont "fighting, it's a"
-	cont "tough life."
+	text "きみも トレーナー？"
+	line "あつめて たたかうって"
+	cont "たいへんだよね。"
 	done
 
 CeruleanCityG1SuperNerd1ScriptText:
-	text "That bush in front"
-	line "of the shop is in"
-	cont "the way."
-	para "There might be a"
-	line "way around."
+	text "みせの まえの きが"
+	line "じゃまだね。"
+	para "べつの みちから"
+	line "まわれるかも。"
 	done
 
 CeruleanCityG1SuperNerd2ScriptText:
-	text "You're making an"
-	line "encyclopedia on"
-	cont "#MON? That"
-	cont "sounds amusing."
+	text "ポケモンの ずかんを"
+	line "つくってるの？ いいね"
 	done
 
 CeruleanCityG1OfficerScriptText:
-	text "These poor people"
-	line "here were robbed."
-	para "We're positive"
-	line "that TEAM ROCKET"
-	cont "is behind this."
-	para "Even our POLICE"
-	line "FORCE has trouble"
-	cont "with the ROCKETs!"
+	text "ここの ひとが"
+	line "。"
+	para "ロケットだんの"
+	line "しわざだ！"
+	para "けいさつでも"
+	line "てが だせないんだ！"
 	done
 
 CeruleanCityG1CooltrainerF2ScriptText:
-	text "I want a bright"
-	line "red BICYCLE!"
-	para "I'll keep it at"
-	line "home, so it won't"
-	cont "get dirty!"
+	text "まっかな じてんしゃが"
+	line "ほしいな！"
+	para "よごれないように"
+	line "いえに おいとくよ！"
 	done
 
 CeruleanCityG1SuperNerd3ScriptText:
-	text "This is CERULEAN"
-	line "CAVE! Horribly"
-	cont "strong #MON"
-	cont "live in there!"
-	para "The #MON LEAGUE"
-	line "champion is the"
-	cont "only person who is"
-	cont "allowed in!"
+	text "ここは ハナダどうくつ"
+	line "つよい ポケモンが"
+	cont "すんでいるんだ！"
+	para "リーグの チャンピオン"
+	line "しか はいれないよ！"
 	done
 
 CeruleanCityG1SignText:
-	text "CERULEAN CITY"
-	line "A Mysterious,"
-	cont "Blue Aura"
-	cont "Surrounds It"
+	text "ハナダシティ"
+	line "しんぴの あおい"
+	cont "ひかりに つつまれたまち"
 	done
 
 CeruleanCityG1TrainerTipsText:
-	text "TRAINER TIPS"
-	para "Pressing B Button"
-	line "during evolution"
-	cont "cancels the whole"
-	cont "process."
+	text "トレーナーの ヒント"
+	para "しんかの とちゅうで"
+	line "ビーボタンで キャンセル！"
+	cont "。"
 	done
 
 CeruleanCityG1BikeShopSignText:
-	text "Grass and caves"
-	line "handled easily!"
-	cont "BIKE SHOP"
+	text "くさも どうくつも"
+	line "らくらく とおれる！"
+	cont "サイクルショップ"
 	done
 
 CeruleanCityG1GymSignText:
-	text "CERULEAN CITY"
-	line "#MON GYM"
-	cont "LEADER: MISTY"
-	para "The Tomboyish"
-	line "Mermaid!"
+	text "ハナダシティ ジム"
+	line "リーダー カスミ"
+	para "おてんば マーメイド！"
 	done
 
 CeruleanCityG1RivalBeforeText:
-	text "<RIVAL>: Yo!"
-	line "<PLAYER>!"
-	para "You're still"
-	line "struggling along"
-	cont "back here?"
-	para "I'm doing great! I"
-	line "caught a bunch of"
-	cont "strong and smart"
-	cont "#MON!"
-	para "Here, let me see"
-	line "what you caught,"
-	cont "<PLAYER>!"
+	text "<RIVAL>「よお！"
+	line "<PLAYER>！"
+	para "まだ こんなところで"
+	line "うろうろ してんのか？"
+	para "オレは じゅんちょうだ！"
+	line "つよくて かしこい"
+	cont "ポケモンが たくさん！"
+	para "どんな ポケモンか"
+	line "みせてみろよ <PLAYER>"
+	cont "！"
 	done
 
 CeruleanCityG1RivalWinText:
-	text "Hey! Take it easy!"
-	line "You won already!"
+	text "おっと！ まけたか！"
+	line "しょうぶあり だな！"
 	prompt
 
 CeruleanCityG1RivalLossText:
-	text "Heh! You're no"
-	line "match for my"
-	cont "genius!"
+	text "ふん！ てんさいの"
+	line "オレには かなわん！"
 	prompt
 
 CeruleanCityG1RivalBillText:
-	text "<RIVAL>: Hey,"
-	line "guess what?"
-	para "I went to BILL's"
-	line "and got him to"
-	cont "show me his rare"
-	cont "#MON!"
-	para "That added a lot"
-	line "of pages to my"
-	cont "#DEX!"
-	para "After all, BILL's"
-	line "world famous as a"
-	cont "#MANIAC!"
-	para "He invented the"
-	line "#MON Storage"
-	cont "System on PC!"
-	para "Since you're using"
-	line "his system, go"
-	cont "thank him!"
-	para "Well, I better get"
-	line "rolling! Smell ya"
-	cont "later!"
+	text "<RIVAL>「そういや"
+	line "しってるか？"
+	para "マサキの とこにいって"
+	line "めずらしい ポケモンを"
+	cont "みせてもらったぜ！"
+	para "おかげで ずかんの"
+	line "ページが ふえたよ！"
+	para "マサキは せかいてきな"
+	line "ポケモンマニア さ！"
+	para "パソコンの あずかり"
+	line "システムを つくったぞ！"
+	para "つかってるなら"
+	line "おれいを いいにいけよ！"
+	para "じゃ オレは いくぜ！"
+	line "バイバイ！"
 	done
 
 CeruleanCityG1RocketText:
-	text "Hey! Stay out!"
-	line "It's not your"
-	cont "yard! Huh? Me?"
-	para "I'm an innocent"
-	line "bystander! Don't"
-	cont "you believe me?"
+	text "こら！ はいるな！"
+	line "よその にわじゃ ないぞ"
+	cont "え？ オレの ことか？"
+	para "ただの とおりすがりだ！"
+	line "しんじられないのか？"
 	done
 
 CeruleanCityG1RocketGiveUpText:
-	text "Stop! I give up!"
-	line "I'll leave"
-	cont "quietly!"
+	text "まいった！ こうさんだ！"
+	line "おとなしく でていく！"
 	prompt
 
 CeruleanCityG1RocketReturnTMText:
-	text "OK! I'll return"
-	line "the TM I stole!"
+	text "ぬすんだ わざマシン"
+	line "かえしてやるよ！"
 	done
 
 CeruleanCityG1RocketByeText:
-	text "I better get"
-	line "moving! Bye!"
+	text "はやく にげなきゃ！"
+	line "あばよ！"
 	done
 
 CeruleanCityG1RocketNoRoomText:
-	text "Make room for"
-	line "this!"
-	para "I can't run until"
-	line "I give it to you!"
+	text "にもつが いっぱいだぞ！"
+	para "わたさないと"
+	line "にげられないだろ！"
 	done
 
 CeruleanCityG1ElectrodeText1:
-	text "OK! ELECTRODE!"
-	line "Use SONICBOOM!"
-	para "Please ELECTRODE,"
-	line "pay attention!"
+	text "いけ！ マルマイン！"
+	line "ソニックブームだ！"
+	para "おい マルマイン"
+	line "しゅうちゅう しろよ！"
 	done
 
 CeruleanCityG1ElectrodeText2:
-	text "ELECTRODE, TACKLE!"
-	para "No! You blew it"
-	line "again!"
+	text "マルマイン たいあたり"
+	para "ちがう！ また しっぱい"
 	done
 
 CeruleanCityG1ElectrodeText3:
-	text "ELECTRODE, SWIFT!"
-	para "No! That's wrong!"
-	para "Training #MON"
-	line "is difficult!"
-	para "Your #MON's"
-	line "obedience depends"
-	cont "on your abilities"
-	cont "as a trainer!"
+	text "マルマイン スピード！"
+	line "！"
+	para "ちがう！ そうじゃない"
+	para "そだてるのは むずかしい"
+	para "いうことを きくかは"
+	line "トレーナーの うでしだい"
 	done
 
 CeruleanCityG1ElectrodeLoafText:
-	text "ELECTRODE is"
-	line "loafing around..."
+	text "マルマインは なまけてる"
 	done
 CeruleanCityGen1_MapEvents:
 	db 0, 0 ; filler

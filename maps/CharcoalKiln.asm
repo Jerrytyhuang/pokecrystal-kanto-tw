@@ -76,74 +76,60 @@ CharcoalKilnRadio:
 	jumpstd Radio2Script
 
 CharcoalKilnBossText1:
-	text "All the SLOWPOKE"
-	line "have disappeared"
-	cont "from the town."
-
-	para "The forest's pro-"
-	line "tector may be"
-	cont "angry with us…"
-
-	para "It may be a bad"
-	line "omen. We should"
-	cont "stay in."
+	text "まちの ヤドンが"
+	line "みんな いなくなった。"
+	para "もりの かみさまが"
+	line "おこって いるのかも"
+	cont "しれない なあ…"
+	para "わるい よかんだ。"
+	line "いえの なかに"
+	cont "いたほうが いいぞ。"
 	done
 
 CharcoalKilnBossText2:
-	text "The SLOWPOKE have"
-	line "returned…"
-
-	para "But my APPRENTICE"
-	line "hasn't come back"
-	cont "from ILEX FOREST."
-
-	para "Where in the world"
-	line "is that lazy guy?"
+	text "ヤドンがもどってきた…"
+	para "でも でしが まだ"
+	line "ウバメのもり から"
+	cont "かえって こないんだ。"
+	para "あの なまけものめ"
+	line "どこへ いったんだ？"
 	done
 
 CharcoalKilnBossText3:
-	text "You chased off"
-	line "TEAM ROCKET and"
-
-	para "went to ILEX"
-	line "FOREST alone?"
-
-	para "That takes guts!"
-	line "I like that. Come"
-	cont "train with us."
+	text "ロケットだんをおいはら"
+	line "った うえに ひとりで"
+	cont "ウバメのもり へ？"
+	para "どきょうが あるな！"
+	line "きにいった ぞ。"
+	cont "わしらと いっしょに"
+	cont "しゅぎょう するか。"
 	done
 
 CharcoalKilnApprenticeText1:
-	text "Where have all the"
-	line "SLOWPOKE gone?"
-
-	para "Are they out play-"
-	line "ing somewhere?"
+	text "ヤドンは どこへ"
+	line "いった んだろう？"
+	para "どこかで あそんで"
+	line "いるの かな？"
 	done
 
 CharcoalKilnApprenticeText2:
-	text "I'm sorry--I for-"
-	line "got to thank you."
-
-	para "This is CHARCOAL"
-	line "that I made."
-
-	para "Fire-type #MON"
-	line "would be happy to"
-	cont "hold that."
+	text "すまない "
+	line "おれいを わすれてた。"
+	para "わしのやいたもくたん。"
+	para "ほのおポケモンに"
+	line "もたせると"
+	cont "よろこぶ ぞ。"
 	done
 
 CharcoalKilnApprenticeText3:
-	text "The SLOWPOKE came"
-	line "back, and you even"
-	cont "found FARFETCH'D."
-
-	para "You're the cool-"
-	line "est, man!"
+	text "ヤドンが もどり "
+	line "カモネギも"
+	cont "みつかった な。"
+	para "きみは すごいよ！"
 	done
 
 FarfetchdText:
-	text "FARFETCH'D: Kwaa!"
+	text "カモネギ「ガーッ！"
 	done
 
 CharcoalKiln_MapEvents:

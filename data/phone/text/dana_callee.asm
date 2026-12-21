@@ -1,68 +1,63 @@
 DanaAnswerPhoneText:
-	text "Hi, @"
+	text "はーい @"
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
+	text "。"
 
-	para "Hey! It's <PLAY_G>!"
+	para "あ <PLAY_G>だ！"
 	done
 
 DanaAnswerPhoneDayText:
-	text "Hi, @"
+	text "はーい @"
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
+	text "。"
 
-	para "I know!"
-	line "It's <PLAY_G>!"
+	para "わかった！きっと"
+	line "<PLAY_G>！"
 	done
 
 DanaAnswerPhoneNiteText:
-	text "Hi, @"
+	text "はーい @"
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
+	text "。"
 
-	para "<PLAY_G>?"
-	line "What's up?"
+	para "<PLAY_G>かな？"
+	line "げんきしてる？"
 	done
 
 DanaGreetText:
-	text "Uh, <PLAY_G>?"
+	text "えっ <PLAY_G>？"
 
-	para "It's me!"
-	line "It's me, @"
+	para "あたし！あたしよ "
+	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 DanaGreetDayText:
-	text "Uh, <PLAY_G>?"
+	text "えっ <PLAY_G>？"
 
-	para "It's me!"
-	line "It's me, @"
+	para "あたし！あたしよ "
+	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 DanaGreetNiteText:
-	text "Uh, <PLAY_G>?"
+	text "えっ <PLAY_G>？"
 
-	para "It's me!"
-	line "It's me, @"
+	para "あたし！あたしよ "
+	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 DanaGenericText:
-	text "My @"
+	text "あたしの@"
 	text_ram wStringBuffer4
-	text " is"
-	line "so full of energy,"
+	text_start
+	line "げんきすぎてこわい"
+	cont "くらいなのよ。"
 
-	para "it's a little"
-	line "scary."
-
-	para "How are your"
-	line "#MON doing?"
+	para "きみのポケモンは"
+	line "げんきにしてる？"
 	done

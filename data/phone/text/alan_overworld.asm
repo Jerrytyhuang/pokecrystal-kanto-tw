@@ -1,71 +1,63 @@
 AlanAskNumber1Text:
-	text "Reading textbooks"
-	line "is worthwhile"
-	cont "every so often."
+	text "たまにきょうかしょをよむのも"
+	line "ためになる もんだね。"
 
-	para "When I'm reading"
-	line "and walking, I"
-	cont "have to look down."
+	para "あるきながらよんでると"
+	line "したばかり みるから "
 
-	para "So I notice items"
-	line "on the ground."
+	para "おちている どうぐに"
+	line "きづき やすいんだ。"
 
-	para "Next time I find"
-	line "something, I'll"
-	cont "give it to you."
+	para "こんどなんかひろったら"
+	line "きみに あげるよ。"
 
-	para "May I have your"
-	line "phone number?"
+	para "でんわばんごう"
+	line "おしえて くれない？"
 	done
 
 AlanAskNumber2Text:
-	text "If I find some-"
-	line "thing, it's yours."
+	text "なにか ひろったら"
+	line "きみに あげるよ。"
 
-	para "So may I have your"
-	line "phone number?"
+	para "だから でんわばんごう"
+	line "おしえて くれない？"
 	done
 
 AlanNumberAcceptedText:
-	text "I'll call you as"
-	line "soon as I find"
-
-	para "something. You can"
-	line "count on it!"
+	text "ひろったら すぐ"
+	line "でんわ するから "
+	cont "まかせて おいてよ！"
 	done
 
 AlanNumberDeclinedText:
-	text "Oh… I thought it"
-	line "would be a good"
-
-	para "break to call you"
-	line "when I'm studying…"
+	text "あっそ… べんきょうの"
+	line "いきぬきにでんわしようと"
+	cont "おもったのに…"
 	done
 
 AlanPhoneFullText:
-	text "There's no room"
-	line "for my number."
+	text "でんわがいっぱいだよ"
+	line "とうろく できないよ。"
 	done
 
 AlanRematchText:
-	text "I waited around"
-	line "for you!"
+	text "まってた んだよ！"
 
-	para "I'm thoroughly"
-	line "prepared today!"
+	para "きょうは じゅんび"
+	line "ばっちり なんだ！"
 	done
 
 AlanGiftText:
-	text "This, this! This"
-	line "is yours! Ta-da!"
+	text "これ これ！"
+	line "あげるよ！ ジャーン！"
 	done
 
 AlanPackFullText:
-	text "Whoops!"
+	text "おっと！"
 
-	para "You can't carry"
-	line "any more items!"
+	para "どうぐが いっぱい"
+	line "みたい だね！"
 
-	para "I'll hold it until"
-	line "next time."
+	para "あずかって おくから"
+	line "また きてね。"
 	done

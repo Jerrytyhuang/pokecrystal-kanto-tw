@@ -28,17 +28,16 @@ RedsHouse2FPCScript:
 	jumptext RedsHouse2FPCText
 
 RedsHouse2FN64Text:
-	text "<PLAYER> played the"
-	line "N64."
+	text "<PLAYER>は"
+	line "スーファミであそんだ！"
 
-	para "Better get going--"
-	line "no time to lose!"
+	para "そろそろでかけよう。"
+	line "あそんでるひまはない！"
 	done
 
 RedsHouse2FPCText:
-	text "It looks like it"
-	line "hasn't been used"
-	cont "in a long time…"
+	text "パソコンはまだ"
+	line "でんげんがきれている。"
 	done
 
 RedsHouse2F_MapEvents:

@@ -1,10 +1,10 @@
-	db "WILD DUCK@" ; species name
-	dw 207, 330 ; height, weight
+	db "かるがも@" ; species name
+	dw 8, 150 ; height (dm), weight (hg)
 
-	db   "In order to pre-"
-	next "vent their"
-	next "extinction, more"
+	db   "ぜつめつさせないため"
+	next "さいきんでは"
+	next "カモネギをそだてる"
 
-	page "people have made"
-	next "an effort to breed"
-	next "these #MON.@"
+	page "ひとたちが"
+	next "ふえてきている"
+	next "らしい。@"

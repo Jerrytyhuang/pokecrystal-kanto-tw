@@ -98,110 +98,90 @@ EcruteakPokecenter1FPlayerMovement1:
 	step_end
 
 EcruteakPokecenter1F_BillText1:
-	text "Hi, I'm BILL. And"
-	line "who are you?"
+	text "やあ ぼくマサキ。"
+	line "きみはだれ？"
 
-	para "Hmm, <PLAYER>, huh?"
-	line "You've come at the"
-	cont "right time."
+	para "うん <PLAYER>か。"
+	line "ちょうどよかった！"
 	done
 
 EcruteakPokecenter1F_BillText2:
-	text "I just finished"
-	line "adjustments on my"
-	cont "TIME CAPSULE."
+	text "タイムカプセルの"
+	line "ちょうせいがおわったよ。"
 
-	para "You know that"
-	line "#MON can be"
-	cont "traded, right?"
+	para "ポケモンこうかんは"
+	line "しってるよね？"
 
-	para "My TIME CAPSULE"
-	line "was developed to"
+	para "タイムカプセルなら"
+	line "かこのせかいと"
+	cont "こうかんできるんだ。"
 
-	para "enable trades with"
-	line "the past."
+	para "でもかこになかった"
+	line "ものはおくれないんだ。"
+	cont "きをつけてね。"
 
-	para "But you can't send"
-	line "anything that"
+	para "むりにおくってしまうと"
+	line "かこのパソコンが"
+	cont "こわれてしまうからね。"
 
-	para "didn't exist in"
-	line "the past."
+	para "だからかこにないものは"
+	line "はずしておいてね。"
 
-	para "If you did, the PC"
-	line "in the past would"
-	cont "have a breakdown."
+	para "つまりあたらしくみつけた"
+	line "ポケモンやわざは"
+	cont "タイムカプセルには"
+	cont "いれられないんだ。"
 
-	para "So you have to"
-	line "remove anything"
+	para "しんぱいしないで。"
+	line "ちょうせいはおわったよ。"
 
-	para "that wasn't around"
-	line "in the past."
+	para "あしたからかくちの"
+	line "ポケモンセンターで"
+	cont "つかえるようになるよ。"
 
-	para "Put simply, no"
-	line "sending new moves"
+	para "コガネのかぞくのもとへ"
+	line "いそいでかえらなきゃ。"
 
-	para "or new #MON in"
-	line "the TIME CAPSULE."
-
-	para "Don't you worry."
-	line "I'm done with the"
-	cont "adjustments."
-
-	para "Tomorrow, TIME"
-	line "CAPSULES will be"
-
-	para "running at all"
-	line "#MON CENTERS."
-
-	para "I have to hurry on"
-	line "back to GOLDENROD"
-	cont "and see my folks."
-
-	para "Buh-bye!"
+	para "じゃあまたね！"
 	done
 
 EcruteakPokecenter1FPokefanMText:
-	text "The way the KIMONO"
-	line "GIRLS dance is"
+	text "まいこはんのまいは"
+	line "とってもステキよ。"
 
-	para "marvelous. Just"
-	line "like the way they"
-	cont "use their #MON."
+	para "ポケモンにしじをだす"
+	line "すがたとそっくり！"
 	done
 
 EcruteakPokecenter1FPokefanMTextMobile:
-	text "You must be hoping"
-	line "to battle more"
+	text "もっといろんなひとと"
+	line "たたかいたいだろ？"
 
-	para "people, right?"
-	line "There's apparently"
+	para "トレーナーがあつまる"
+	line "ばしょがあるらしいぞ。"
 
-	para "some place where"
-	line "trainers gather."
+	para "どこかって？"
 
-	para "Where, you ask?"
-
-	para "It's a little past"
-	line "OLIVINE CITY."
+	para "アサギからもうすこし"
+	line "さきへいったところだ。"
 	done
 
 EcruteakPokecenter1FCooltrainerFText:
-	text "MORTY, the GYM"
-	line "LEADER, is soooo"
-	cont "cool."
+	text "リーダーのマツバって"
+	line "すっごくクールよね！"
 
-	para "His #MON are"
-	line "really tough too."
+	para "つれてるポケモンも"
+	line "とってもすごいわ。"
 	done
 
 EcruteakPokecenter1FGymGuideText:
-	text "LAKE OF RAGE…"
+	text "いかりのみずうみ……"
 
-	para "The appearance of"
-	line "a GYARADOS swarm…"
+	para "とつぜんあらわれた"
+	line "ギャラドスのむれ……"
 
-	para "I smell a conspir-"
-	line "acy. I know it!"
+	para "これはいんぼうだ！"
+	line "まちがいないぞ！"
 	done
 
 EcruteakPokecenter1F_MapEvents:

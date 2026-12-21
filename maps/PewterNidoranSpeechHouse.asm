@@ -20,11 +20,11 @@ PewterNidoran:
 	end
 
 PewterNidoranSpeechHouseSuperNerdText:
-	text "NIDORAN, shake!"
+	text "ニドラン おて！"
 	done
 
 PewterNidoranText:
-	text "NIDORAN: Gau gau!"
+	text "ニドラン:ガウガウ！"
 	done
 
 PewterNidoranSpeechHouse_MapEvents:

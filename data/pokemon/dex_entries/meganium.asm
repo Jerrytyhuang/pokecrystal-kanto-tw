@@ -1,10 +1,10 @@
-	db "HERB@" ; species name
-	dw 511, 2220 ; height, weight
+	db "ハーブ@" ; species name
+	dw 18, 1005 ; height (dm), weight (hg)
 
-	db   "Anyone who stands"
-	next "beside it becomes"
-	next "refreshed, just as"
+	db   "メガニウムのそばに"
+	next "いると きぶんが"
+	next "すっきりする。"
 
-	page "if they were"
-	next "relaxing in a"
-	next "sunny forest.@"
+	page "まるでひざしあふれる"
+	next "もりのなかにいるような"
+	next "こころちよさになる。@"

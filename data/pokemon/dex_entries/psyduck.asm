@@ -1,10 +1,10 @@
-	db "DUCK@" ; species name
-	dw 207, 430 ; height, weight
+	db "あひる@" ; species name
+	dw 8, 196 ; height (dm), weight (hg)
 
-	db   "The only time it"
-	next "can use its psy-"
-	next "chic power is when"
+	db   "いつもねむっている"
+	next "のうのさいぼうが"
+	next "たまたまめざめたとき"
 
-	page "its sleeping brain"
-	next "cells happen to"
-	next "wake.@"
+	page "にだけ きょうだいな"
+	next "ふしぎなねんちからを"
+	next "つかうことができる。@"

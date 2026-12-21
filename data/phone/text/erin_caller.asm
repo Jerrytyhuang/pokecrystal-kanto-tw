@@ -1,67 +1,65 @@
 ErinMonIsMuchStrongerText:
 	text_ram wStringBuffer3
-	text "'s @"
+	text "の @"
 	text_ram wStringBuffer4
 	text_start
-	line "is much stronger"
-	cont "than before!"
+	line "つよく なったよ！"
+	cont "！"
 	done
 
 ErinDefeatedMonText:
-	text "And, and…"
-	line "I just battled and"
-	cont "beat @"
+	text "それにね それにね…"
+	line "さっき たおしたの"
+	cont "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "I've raised my"
-	line "#MON properly!"
+	para "ちゃんと そだてて"
+	line "いるんだ から！"
 	done
 
 ErinLostAMonText:
-	text "But, but…"
+	text "でもね でもね…"
 
-	para "A wild @"
+	para "やせいの @"
 	text_ram wStringBuffer4
 	text_start
-	line "got away from me"
+	line "に また にげられたの。"
 
-	para "again. It's just"
-	line "not fair!"
+	para "ずるい よね！"
 	done
 
 ErinBattleRematchText:
-	text "I'm ERIN. Want to"
-	line "battle me again?"
+	text "エリンよ。もういちど"
+	line "しょうぶ しない？"
 
-	para "I won't lose this"
-	line "time!"
+	para "こんどは まけないよ！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "まってる ね！"
 	done
 
 ErinHangUpText:
-	text "See you. Bye-bye!"
+	text "バイバイ！"
 	done
 
 ErinWorkingHardText:
-	text "I'm working hard"
-	line "to raise my"
-	cont "#MON!"
+	text "いっしょうけんめい"
+	line "そだてて いるの！"
 
-	para "Come back for"
-	line "another battle!"
+	para "また しょうぶ"
+	line "してね！"
 	done
 
 ErinComeBattleText:
-	text "Oh, <PLAY_G>!"
-	line "Come battle ERIN!"
+	text "あっ <PLAY_G>！"
+	line "エリンと しょうぶよ！"
+	cont "！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "まってる ね！"
 	done

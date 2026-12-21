@@ -44,20 +44,19 @@ Route22GateG1PushBackMovement:
 
 
 Route22GateG1NoBadgeText:
-	text "Only truly skilled"
-	line "trainers are"
-	cont "allowed through."
-	para "You don't have the"
-	line "BOULDERBADGE yet!"
-	para "The rules are"
-	line "rules. I can't let"
-	cont "you pass."
+	text "ほんとうのじつちからをもつ"
+	line "トレーナーだけが"
+	cont "ここをとおれるのだ。"
+	para "まだグレーバッジを"
+	line "もっておらぬな！"
+	para "きまりはきまりだ"
+	line "とおすわけにはいかぬ。"
 	done
 
 Route22GateG1GoAheadText:
-	text "Oh! That is the"
-	line "BOULDERBADGE! Go"
-	cont "right ahead!"
+	text "おおっ！"
+	line "グレーバッジだな！"
+	cont "さあかよってよし！"
 	done
 Route22GateGen1_MapEvents:
 	db 0, 0 ; filler

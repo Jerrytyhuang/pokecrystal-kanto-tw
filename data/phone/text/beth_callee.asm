@@ -1,79 +1,70 @@
 BethAnswerPhoneText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good morning."
+	para "あら <PLAY_G>。"
+	line "おはよう。"
 
 	para ""
 	done
 
 BethAnswerPhoneDayText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh. Hi, <PLAY_G>."
+	para "あら やあ<PLAY_G>。"
 	done
 
 BethAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good evening."
+	para "あら <PLAY_G>。"
+	line "こんばんは。"
 	done
 
 BethGreetText:
-	text "Good morning,"
-	line "<PLAY_G>!"
+	text "おはよう <PLAY_G>！"
 
-	para "This is @"
+	para "あたし @"
 	text_ram wStringBuffer3
-	text "."
-	line "Were you sleeping?"
+	text "。"
+	line "まだねむいの？"
 	done
 
 BethGreetDayText:
-	text "<PLAY_G>, hi!"
-	line "This is @"
+	text "<PLAY_G> やあ！"
+	line "あたし @"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Do you have some"
-	line "time?"
+	para "いまひま？"
 	done
 
 BethGreetNiteText:
-	text "Hi, <PLAY_G>."
-	line "Good evening."
+	text "やあ <PLAY_G>。"
+	line "こんばんは。"
 
-	para "This is @"
+	para "あたし @"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "I hope you were"
-	line "awake."
+	para "まだおきてるかしら。"
 	done
 
 BethGenericText:
-	text "Are you the kind"
-	line "of person who goes"
+	text "あなたポケモンセンター"
+	line "よくいくほう？"
 
-	para "to #MON CENTERS"
-	line "often?"
+	para "あたしはまいにちよ。"
+	line "ポケモンのけんこうを"
 
-	para "I go every day."
-	line "Watching out for"
-
-	para "the health of your"
-	line "#MON is a basic"
-
-	para "part of being a"
-	line "#MON trainer."
+	para "きづかうのが"
+	line "トレーナーのきほんよ。"
 	done

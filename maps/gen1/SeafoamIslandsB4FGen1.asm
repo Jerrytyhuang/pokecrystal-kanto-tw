@@ -51,23 +51,23 @@ SeafoamB4FG1DangerSign:
 	jumptext SeafoamB4FG1DangerSignText
 
 SeafoamB4FG1StaticBoulderText:
-	text "A boulder blocks"
-	line "the current."
+	text "いわが ながれを"
+	line "せきとめた。"
 	done
 
 SeafoamB4FG1ArticunoText:
-	text "Gyaoo!"
+	text "ギャアーッ！"
 	done
 
 SeafoamB4FG1BouldersSignText:
-	text "Boulders might"
-	line "change the flow of"
-	cont "water!"
+	text "いわでみずのながれを"
+	line "かえられるかも"
+	cont "しれないぞ！"
 	done
 
 SeafoamB4FG1DangerSignText:
-	text "DANGER"
-	line "Fast current!"
+	text "きけん！"
+	line "ながれが はやいぞ！"
 	done
 SeafoamIslandsB4FGen1_MapEvents:
 	db 0, 0 ; filler

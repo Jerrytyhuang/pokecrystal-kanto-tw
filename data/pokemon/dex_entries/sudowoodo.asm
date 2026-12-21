@@ -1,10 +1,10 @@
-	db "IMITATION@" ; species name
-	dw 311, 840 ; height, weight
+	db "まね@" ; species name
+	dw 12, 380 ; height (dm), weight (hg)
 
-	db   "If a tree branch"
-	next "shakes when there"
-	next "is no wind, it's a"
+	db   "かぜもないのにきのえだが"
+	next "ゆれていたら それは"
+	next "きではなくウソッキー"
 
-	page "SUDOWOODO, not a"
-	next "tree. It hides"
-	next "from the rain.@"
+	page "である。あめにぬれる"
+	next "のがだいきらいで ふると"
+	next "かくれてしまう。@"

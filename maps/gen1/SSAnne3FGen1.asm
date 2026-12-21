@@ -11,10 +11,10 @@ SSAnne3FG1SailorScript:
 	jumptextfaceplayer SSAnne3FG1SailorScriptText
 
 SSAnne3FG1SailorScriptText:
-	text "Our CAPTAIN is a"
-	line "sword master!"
-	para "He even teaches"
-	line "CUT to #MON!"
+	text "うちらのふねちょうは"
+	line "けんのたつじんなんだ！"
+	para "ポケモンにいあいぎり"
+	line "もおしえられるぜ！"
 	done
 SSAnne3FGen1_MapEvents:
 	db 0, 0 ; filler

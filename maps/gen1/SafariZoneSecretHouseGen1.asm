@@ -31,36 +31,33 @@ SafariSecretG1FishingGuruScript:
 
 
 SafariSecretG1WonText:
-	text "Ah! Finally!"
-	para "You're the first"
-	line "person to reach"
-	cont "the SECRET HOUSE!"
-	para "I was getting"
-	line "worried that no"
-	cont "one would win our"
-	cont "campaign prize."
-	para "Congratulations!"
-	line "You have won!"
+	text "ああっ！ついにきた！"
+	para "ひみつハウスをみつけた"
+	line "さいしょのトレーナーは"
+	cont "きみだ！"
+	para "キャンペーンのしょうひんが"
+	line "だれにもわたらないかと"
+	cont "こころはいしていたんだ。"
+	para "おめでとう！"
+	line "きみのかちだ！"
 	done
 
 SafariSecretG1SurfText:
-	text "HM03 is SURF!"
-	para "#MON will be"
-	line "able to ferry you"
-	cont "across water!"
-	para "And, this HM isn't"
-	line "disposable! You"
-	cont "can use it over"
-	cont "and over!"
-	para "You're super lucky"
-	line "for winning this"
-	cont "fabulous prize!"
+	text "ひでんマシン03は"
+	line "なみのりだ！"
+	para "ポケモンがきみをのせ"
+	line "うみをわたれるぞ！"
+	para "しかもひでんマシンは"
+	line "なくならない！"
+	cont "なんどでもつかえるぞ！"
+	para "こんなすごいしょうひんが"
+	line "あたってこううんだね！"
 	done
 
 SafariSecretG1NoRoomText:
-	text "You don't have"
-	line "room for this"
-	cont "fabulous prize!"
+	text "こんなにすごいしょうひんを"
+	line "いれるスペースが"
+	cont "ないみたいだね！"
 	done
 SafariZoneSecretHouseGen1_MapEvents:
 	db 0, 0 ; filler

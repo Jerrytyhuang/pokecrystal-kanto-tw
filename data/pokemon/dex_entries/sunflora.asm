@@ -1,10 +1,10 @@
-	db "SUN@" ; species name
-	dw 207, 190 ; height, weight
+	db "たいよう@" ; species name
+	dw 8, 85 ; height (dm), weight (hg)
 
-	db   "As the hot season"
-	next "approaches, the"
-	next "petals on this"
+	db   "きおんがだんだん"
+	next "あたたかくなってくる"
+	next "きせつになると "
 
-	page "#MON's face"
-	next "become more vivid"
-	next "and lively.@"
+	page "かおのまわりのはなびらが"
+	next "さらにあざやかに"
+	next "いろづいていく。@"

@@ -33,29 +33,24 @@ MahoganyRedGyaradosSpeechHouseUnusedBookshelf2: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 MahoganyRedGyaradosSpeechHouseBlackBeltText:
-	text "I heard that a red"
-	line "GYARADOS appeared"
-	cont "at the LAKE."
+	text "みずうみにあかいギャラドスが"
+	line "あらわれたらしいよ。"
 
-	para "That's odd, since"
-	line "even ordinary"
-
-	para "GYARADOS are rare"
-	line "in that lake…"
+	para "へんだな ふだんは"
+	line "ふつうのギャラドスさえ"
+	cont "めったにいないのに…"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText:
-	text "My favorite radio"
-	line "program? I'd say"
-	cont "#MON MUSIC."
+	text "すきなラジオばんぐみ？"
+	line "やっぱりポケモン"
+	cont "ミュージックかな。"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
-	text "I've been hearing"
-	line "laughter on the"
-
-	para "radio…"
-	line "It's creepy."
+	text "ラジオからへんな"
+	line "わらいこえがきこえて…"
+	cont "なんだかふきみだわ。"
 	done
 
 MahoganyRedGyaradosSpeechHouse_MapEvents:

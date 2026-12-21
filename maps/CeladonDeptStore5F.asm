@@ -40,33 +40,30 @@ CeladonDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore5FGentlemanText:
-	text "I want to buy some"
-	line "items that raise"
-
-	para "#MON stats, but"
-	line "I don't have"
-	cont "enough money…"
+	text "のうりょくをあげる"
+	line "どうぐがほしいけど"
+	cont "おかねがたりない……"
 	done
 
 CeladonDeptStore5FSailorText:
-	text "I want PP UP, so I"
-	line "can raise the PP"
-
-	para "of moves. But you"
-	line "can't buy it…"
+	text "ピーピーをふやす"
+	line "ポイントアップが"
+	cont "ほしいけど"
+	cont "うってない……"
 	done
 
 CeladonDeptStore5FTeacherText:
-	text "Using items on"
-	line "them makes #-"
-	cont "MON happy."
+	text "ポケモンにどうぐを"
+	line "つかうとよろこぶぞ。"
+	cont "ただしきらうどうぐも"
 
-	para "They hate certain"
-	line "items, though…"
+	para "あるからな。"
+	line "あるからな。"
+	cont "……"
 	done
 
 CeladonDeptStore5FDirectoryText:
-	text "5F: DRUG STORE"
+	text "５エフ ドラッグストア"
 	done
 
 CeladonDeptStore5F_MapEvents:

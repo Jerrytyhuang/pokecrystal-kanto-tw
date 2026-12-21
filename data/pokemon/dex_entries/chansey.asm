@@ -1,10 +1,10 @@
-	db "EGG@" ; species name
-	dw 307, 760 ; height, weight
+	db "たまご@" ; species name
+	dw 11, 346 ; height (dm), weight (hg)
 
-	db   "People try to"
-	next "catch it for its"
-	next "extremely"
+	db   "えいようまんてんの"
+	next "たまごをほしがって"
+	next "ひとびとがさがすが"
 
-	page "nutritious eggs,"
-	next "but it rarely can"
-	next "be found.@"
+	page "とてもめずらしいので"
+	next "めったにみつからない"
+	next "ポケモンなのだ。@"

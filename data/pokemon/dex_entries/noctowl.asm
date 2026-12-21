@@ -1,10 +1,10 @@
-	db "OWL@" ; species name
-	dw 503, 900 ; height, weight
+	db "ふくろう@" ; species name
+	dw 16, 408 ; height (dm), weight (hg)
 
-	db   "Its extremely soft"
-	next "feathers make no"
-	next "sound in flight."
+	db   "とてもやわらかいはねは"
+	next "とんでもまったく"
+	next "おとをたてない。"
 
-	page "It silently sneaks"
-	next "up on prey without"
-	next "being detected.@"
+	page "きづかれることなく"
+	next "しずかにえもののすぐ"
+	next "そばまでちかづける。@"

@@ -34,24 +34,21 @@ CeladonDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore4FSuperNerdText:
-	text "I'm here to buy"
-	line "SURF MAIL to send"
-	cont "to my girlfriend."
+	text "なみのりメールを"
+	line "かのじょにかうんだ。"
+	cont "。"
 	done
 
 CeladonDeptStore4FYoungsterText:
-	text "This is the only"
-	line "place where you"
-
-	para "can buy LOVELY"
-	line "MAIL."
+	text "ラブリーメールは"
+	line "ここでしかかえないよ"
 	done
 
 CeladonDeptStore4FDirectoryText:
-	text "Express Yourself"
-	line "With Gifts!"
+	text "プレゼントで"
+	line "きもちをつたえよう！"
 
-	para "4F: WISEMAN GIFTS"
+	para "４かい ワイズギフト"
 	done
 
 CeladonDeptStore4F_MapEvents:

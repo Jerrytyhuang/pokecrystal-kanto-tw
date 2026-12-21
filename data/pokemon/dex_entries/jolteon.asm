@@ -1,10 +1,10 @@
-	db "LIGHTNING@" ; species name
-	dw 207, 540 ; height, weight
+	db "かみなり@" ; species name
+	dw 8, 245 ; height (dm), weight (hg)
 
-	db   "The negatively"
-	next "charged ions"
-	next "generated in its"
+	db   "さかだったたいもうが"
+	next "うみだすたくさんの"
+	next "マイナスイオンは"
 
-	page "fur create a"
-	next "constant sparking"
-	next "noise.@"
+	page "あたりにパチパチと"
+	next "でんきのおとを"
+	next "ひびかせている。@"

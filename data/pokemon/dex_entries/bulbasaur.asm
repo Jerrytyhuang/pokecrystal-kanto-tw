@@ -1,10 +1,10 @@
-	db "SEED@" ; species name
-	dw 204, 150 ; height, weight
+	db "たね@" ; species name
+	dw 7, 69 ; height (dm), weight (hg)
 
-	db   "While it is young,"
-	next "it uses the"
-	next "nutrients that are"
+	db   "まだおさないうちは"
+	next "せなかのタネに"
+	next "たくわえられた"
 
-	page "stored in the"
-	next "seeds on its back"
-	next "in order to grow.@"
+	page "えいようをもらって"
+	next "すくすくと"
+	next "そだっていくのだ。@"

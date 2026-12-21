@@ -1,10 +1,10 @@
-	db "SNAKE@" ; species name
-	dw 607, 150 ; height, weight
+	db "へび@" ; species name
+	dw 20, 69 ; height (dm), weight (hg)
 
-	db   "It flutters the"
-	next "tip of its tongue"
-	next "to seek out the"
+	db   "ほそながいしたを"
+	next "チロチロだして"
+	next "においをさぐりだす。"
 
-	page "scent of prey,"
-	next "then swallows the"
-	next "prey whole.@"
+	page "みつけだしたら"
+	next "くちをおおきくあけ"
+	next "まるのみにしてしまう。@"

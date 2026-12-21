@@ -96,93 +96,96 @@ SilphCo2FG1Door2Script:
 
 
 TrainerSilphCo2FG1ASeenText:
-	text "Help! I'm a SILPH"
-	line "employee."
+	text "たすけてくれ！"
+	line "ぼくはシルフの"
+	cont "しゃいんなんだ。"
 	done
 
 TrainerSilphCo2FG1ABeatenText:
-	text "How did you know"
-	line "I was a ROCKET?"
+	text "どうしてぼくが"
+	line "ロケットだんって"
+	cont "わかったんだ？"
 	done
 
 TrainerSilphCo2FG1AAfterText:
-	text "I work for both"
-	line "SILPH and TEAM"
-	cont "ROCKET!"
+	text "シルフとロケットだん"
+	line "りょうほうではたらいて"
+	cont "いるんだぜ！"
 	done
 
 TrainerSilphCo2FG1BSeenText:
-	text "It's off limits"
-	line "here! Go home!"
+	text "たちいりきんしだ！"
+	line "うちにかえりな！"
 	done
 
 TrainerSilphCo2FG1BBeatenText:
-	text "You're"
-	line "good."
+	text "なかなか"
+	line "やるな。"
 	done
 
 TrainerSilphCo2FG1BAfterText:
-	text "Can you solve the"
-	line "maze in here?"
+	text "ここのめいろが"
+	line "とけるかな？"
 	done
 
 TrainerSilphCo2FG1CSeenText:
-	text "No kids are"
-	line "allowed in here!"
+	text "こどもは"
+	line "はいっちゃだめだ！"
 	done
 
 TrainerSilphCo2FG1CBeatenText:
-	text "Tough!"
+	text "つよいな！"
 	done
 
 TrainerSilphCo2FG1CAfterText:
-	text "Diamond shaped"
-	line "tiles are tele-"
-	cont "port blocks!"
-	para "They're hi-tech"
-	line "transporters!"
+	text "ひしがたのゆかは"
+	line "ワープパネルだ！"
+	para "ハイテクの"
+	line "いどうそうち"
+	cont "なんだぜ！"
 	done
 
 TrainerSilphCo2FG1DSeenText:
-	text "Hey kid! What are"
-	line "you doing here?"
+	text "おいガキ！"
+	line "ここでなにを"
+	cont "してるんだ？"
 	done
 
 TrainerSilphCo2FG1DBeatenText:
-	text "I goofed!"
+	text "やっちまった！"
 	done
 
 TrainerSilphCo2FG1DAfterText:
-	text "SILPH CO. will be"
-	line "merged with TEAM"
-	cont "ROCKET!"
+	text "シルフカンパニーは"
+	line "ロケットだんに"
+	cont "のっとられるのだ！"
 	done
 
 SilphCo2FG1WorkerFGiveText:
-	text "Eeek! No! Stop!"
-	line "Help!"
-	para "Oh, you're not"
-	line "with TEAM ROCKET."
-	cont "Here, take this!"
+	text "ひいっ！"
+	line "ぶたないで！"
+	para "こ これを"
+	line "あげるからさ！"
 	done
 
 SilphCo2FG1WorkerFTMText:
-	text "TM36 is"
-	line "SLUDGE BOMB!"
-	para "It hurls toxic"
-	line "sludge that may"
-	cont "poison the foe!"
+	text "わざマシン３６は"
+	line "ヘドロばくだんだ！"
+	para "どくのヘドロで"
+	line "あいてをこうげきし"
+	cont "ときどきどくに"
+	cont "するぞ！"
 	done
 
 SilphCo2FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ピンポーン！"
+	para "カードキーで"
+	line "ドアがあいた！"
 	done
 
 SilphCo2FG1NeedCardKeyText:
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "くそっ！"
+	line "カードキーがいる！"
 	done
 SilphCo2FGen1_MapEvents:
 	db 0, 0 ; filler

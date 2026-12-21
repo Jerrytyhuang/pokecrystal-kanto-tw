@@ -17,29 +17,26 @@ LugiaSpeechHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakLugiaSpeechHouseGrampsText:
-	text "This happened when"
-	line "I was young."
+	text "わしがわかかったころの"
+	line "できごとじゃ。"
 
-	para "The sky suddenly"
-	line "turned black. A"
+	para "そらがまっくらになり"
+	line "おおきなとりポケモンが"
+	cont "たいようをかくしたのじゃ。"
 
-	para "giant flying #-"
-	line "MON was blocking"
-	cont "out the sun."
+	para "あれはいったい"
+	line "なんだったのかのう？"
 
-	para "I wonder what that"
-	line "#MON was? "
-
-	para "It was like a bird"
-	line "and a dragon."
+	para "とりのようでもあり"
+	line "りゅうのようだった。"
 	done
 
 EcruteakLugiaSpeechHouseYoungsterText:
-	text "Is there really a"
-	line "#MON that big?"
+	text "そんなおおきなポケモン"
+	line "ほんとうにいるのかな？"
 
-	para "If it exists, it"
-	line "must be powerful."
+	para "もしいるとしたら"
+	line "すごくつよいだろうな。"
 	done
 
 EcruteakLugiaSpeechHouse_MapEvents:

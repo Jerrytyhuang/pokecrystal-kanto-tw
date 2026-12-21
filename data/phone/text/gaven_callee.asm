@@ -1,72 +1,69 @@
 GavenAnswerPhoneText:
-	text "Hello, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "やあ <PLAY_G>！"
+	line "おはよう！"
 	done
 
 GavenAnswerPhoneDayText:
-	text "Hello, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
+	para "やあ <PLAY_G>！"
 	done
 
 GavenAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
-	line "Good evening!"
+	para "やあ <PLAY_G>！"
+	line "こんばんは！"
 	done
 
 GavenGreetText:
-	text "<PLAY_G>, good"
-	line "morning!"
+	text "<PLAY_G> おはよう"
 
-	para "It's me, @"
+	para "ぼくだよ @"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text "。"
+	line "げんきにしてるかい？"
 	done
 
 GavenGreetDayText:
-	text "Hi, <PLAY_G>!"
+	text "やあ <PLAY_G>！"
 
-	para "It's me, @"
+	para "ぼくだよ @"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text "。"
+	line "げんきにしてるかい？"
 	done
 
 GavenGreetNiteText:
-	text "<PLAY_G>, good"
-	line "evening!"
+	text "<PLAY_G> こんばんは"
 
-	para "It's me, @"
+	para "ぼくだよ @"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you doing?"
+	text "。"
+	line "げんきにしてるかい？"
 	done
 
 GavenGenericText:
-	text "How are your"
-	line "#MON doing?"
+	text "ポケモンたちは"
+	line "げんきにしてるかい？"
 
-	para "My @"
+	para "ぼくの@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "doing as great as"
-	cont "ever."
+	text_start
+	line "はいつもどおり"
+	cont "ぜっこうちょうさ。"
 
-	para "Let's keep at it"
-	line "and become #MON"
-	cont "CHAMPS!"
+	para "おたがいチャンピオン"
+	line "めさしてがんばろう"
 	done

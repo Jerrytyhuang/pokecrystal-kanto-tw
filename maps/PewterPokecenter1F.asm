@@ -36,33 +36,29 @@ Chris:
 	end
 
 PewterPokecenter1FTeacherText:
-	text "…Yeah, and the"
-	line "GYM in CINNABAR's"
+	text "……そうなんだ "
+	line "グレンとうのジムも"
+	cont "なくなったんだって。"
 
-	para "gone. I was really"
-	line "amazed."
+	para "ほんとうにおどろいた。"
 
-	para "…Yes? I'm on the"
-	line "phone. Go away!"
+	para "……ん？でんわちゅうだ "
+	line "あっちへいけよ！"
 	done
 
 PewterJigglypuffText:
-	text "JIGGLYPUFF: Puu"
-	line "pupuu."
+	text "プリン：プー"
+	line "ププー！"
 	done
 
 PewterPokecenter1FBugCatcherText:
-	text "Most #MON get"
-	line "drowsy if they"
+	text "プリンのうたをきくと"
+	line "ほとんどのポケモンが"
+	cont "ねむくなるんだ。"
 
-	para "hear a JIGGLYPUFF"
-	line "singing."
-
-	para "There are several"
-	line "moves that can be"
-
-	para "used only while a"
-	line "#MON is asleep."
+	para "ねているあいだだけ"
+	line "つかえるわざも"
+	cont "あるらしいよ。"
 	done
 
 PewterPokecenter1F_MapEvents:

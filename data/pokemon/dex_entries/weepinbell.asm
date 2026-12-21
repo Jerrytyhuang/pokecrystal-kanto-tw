@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 303, 140 ; height, weight
+	db "ハエとり@" ; species name
+	dw 10, 64 ; height (dm), weight (hg)
 
-	db   "When it's hungry,"
-	next "it swings its"
-	next "razor-sharp"
+	db   "おなかがそらいてくると"
+	next "カミソリのようにするどい"
+	next "はっぱをふりまわし "
 
-	page "leaves, slicing up"
-	next "any unlucky object"
-	next "nearby for food.@"
+	page "ちかくをとおりかかった"
+	next "ものをなんでもきりきざみ"
+	next "たべてしまうのだ。@"

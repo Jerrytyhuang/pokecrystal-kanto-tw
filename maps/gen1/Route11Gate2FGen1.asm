@@ -43,65 +43,56 @@ Route11Gate2FG1OaksAideScript:
 
 
 Route11Gate2FG1YoungsterScriptText:
-	text "I'm looking for"
-	line "someone to trade"
-	cont "#MON with..."
-	para "No one seems to"
-	line "be trading today."
+	text "ポケモン こうかんの"
+	line "あいてを さがしてるの"
+	para "でも きょうは だれも"
+	line "いなさそうね。"
 	done
 
 Route11Gate2FG1LeftBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "A big #MON is"
-	line "sleeping on the"
-	cont "road!"
+	text "ぼうえんきょうを のぞいた。"
+	para "おおきな ポケモンが"
+	line "みちで ねている！"
 	done
 
 Route11Gate2FG1RightBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "The only way to"
-	line "get from CERULEAN"
-	cont "to LAVENDER is by"
-	cont "way of the ROCK"
-	cont "TUNNEL."
+	text "ぼうえんきょうを のぞいた。"
+	para "ハナダから シオンへは"
+	line "イワヤマトンネルを"
+	cont "とおるしかない。"
 	done
 
 Route11Gate2FG1AideAskText:
-	text "Hi! Remember me?"
-	line "I'm PROF.OAK's"
-	cont "AIDE!"
-	para "If you caught 30"
-	line "kinds of #MON,"
-	para "I'm supposed to"
-	line "give you an item!"
+	text "やあ！ おぼえてる？"
+	line "オーキドはかせの"
+	cont "。"
+	para "ポケモンを 30しゅるい"
+	line "つかまえていたら"
+	para "いい どうぐを"
+	line "あげるよ。"
 	done
 
 Route11Gate2FG1AideGiveText:
-	text "Let's see!"
-	line "You caught over"
-	cont "30 kinds! Here"
-	cont "you go!"
+	text "すごいな！"
+	line "30しゅるい いじょう"
+	cont "つかまえたんだね！"
+	cont "これを あげるよ！"
 	done
 
 Route11Gate2FG1AideNotEnoughText:
-	text "Not 30 yet..."
-	line "Come see me when"
-	cont "you get them!"
+	text "まだ 30しゅるい いか…"
+	line "つかまえたら"
+	cont "また きてくれよ！"
 	done
 
 Route11Gate2FG1AideItemfinderText:
-	text "There are items"
-	line "on the ground"
-	cont "that can't be"
-	cont "seen."
-	para "ITEMFINDER will"
-	line "detect an item"
-	cont "close to you."
-	para "It can't pinpoint"
-	line "it, so you have"
-	cont "to look yourself!"
+	text "みえない どうぐが"
+	line "おちてることも ある。"
+	para "ダウジングマシンは"
+	line "ちかくに はんのうするよ。"
+	para "ばしょまでは わからない"
+	line "じぶんで さがして"
+	cont "みてくれよな！"
 	done
 Route11Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

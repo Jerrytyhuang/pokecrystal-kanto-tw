@@ -146,93 +146,86 @@ VictoryRoadEntranceSignEra1:
 
 
 Route22Era1LeagueSignText:
-	text "#MON LEAGUE"
-	line "Front Gate"
+	text "ポケモンリーグ"
+	line "ゲート"
 	done
 
 Route22Era1RivalBeforeText:
-	text "<RIVAL>: Hey!"
-	line "<PLAYER>!"
-	para "You're going to"
-	line "#MON LEAGUE?"
-	para "Forget it! You"
-	line "probably don't"
-	cont "have any BADGEs!"
-	para "The guard won't"
-	line "let you through!"
-	para "By the way, did"
-	line "your #MON"
-	cont "get any stronger?"
+	text "<RIVAL>:おう！"
+	line "<PLAYER>！"
+	para "ポケモンリーグか？"
+	para "やめとけ！バッジも"
+	line "もってないんだろ！"
+	para "けいびいんが"
+	line "とおしてくれないぜ！"
+	para "ところでポケモン"
+	line "すこしはつよくなったか？"
 	done
 
 Route22Era1RivalWinText:
-	text "Awww!"
-	line "You just lucked"
-	cont "out!"
+	text "ちっ！うんが"
+	line "よかっただけだぜ！"
 	prompt
 
 Route22Era1RivalLossText:
-	text "<RIVAL>: What?"
-	line "Why do I have 2"
-	cont "#MON?"
-	para "You should catch"
-	line "some more too!"
+	text "<RIVAL>:なんだよ？"
+	para "なんで2ひきも"
+	line "もってるのかって？"
+	para "おまえもつかまえろよ！"
 	prompt
 
 Route22Era1RivalAfterText:
-	text "I heard #MON"
-	line "LEAGUE has many"
-	cont "tough trainers!"
-	para "I have to figure"
-	line "out how to get"
-	cont "past them!"
-	para "You should quit"
-	line "dawdling and get"
-	cont "a move on!"
+	text "ポケモンリーグは"
+	line "きょうてきばかりらしいぜ！"
+	para "かちかたをちゃんと"
+	line "かんがえないとな！"
+	para "おまえもダラダラ"
+	line "してないではやくいけ！"
 	done
 
 Route22Era1Rival2BeforeText:
-	text "<RIVAL>: What?"
-	line "<PLAYER>! What a"
-	cont "surprise to see"
-	cont "you here!"
-	para "So you're going to"
-	line "#MON LEAGUE?"
-	para "You collected all"
-	line "the BADGEs too?"
-	cont "That's cool!"
-	para "Then I'll whip"
-	line "you, <PLAYER>, as"
-	cont "a warmup for"
-	cont "#MON LEAGUE!"
-	para "Come on!"
+	text "<RIVAL>:なにっ？"
+	line "<PLAYER>！"
+	cont "こんなところで"
+	cont "あうとはおもわなかった"
+	para "ポケモンリーグに"
+	line "ちょうせんするつもりか？"
+	para "バッジをぜんぶ"
+	line "あつめたのかよ？"
+	cont "やるじゃねえか！"
+	para "よし！じゃあ"
+	line "<PLAYER>を"
+	cont "ポケモンリーグまえの"
+	cont "うでだめしにしてやる！"
+	para "いくぜ！"
 	done
 
 Route22Era1Rival2WinText:
-	text "What!?"
-	para "I was just"
-	line "careless!"
+	text "なにっ！？"
+	para "いまのは"
+	line "うっかりだぜ！"
 	prompt
 
 Route22Era1Rival2LossText:
-	text "<RIVAL>: Hahaha!"
-	line "<PLAYER>! That's"
-	cont "your best? You're"
-	cont "nowhere near as"
-	cont "good as me, pal!"
-	para "Go train some"
-	line "more! You loser!"
+	text "<RIVAL>:ハハハッ！"
+	line "<PLAYER>！"
+	cont "それがぜんちからかよ？"
+	cont "まだまだだな！"
+	para "もっときたえてこいよ！"
+	line "まけいぬめ！"
 	prompt
 
 Route22Era1Rival2AfterText:
-	text "That loosened me"
-	line "up! I'm ready for"
-	cont "#MON LEAGUE!"
-	para "<PLAYER>, you need"
-	line "more practice!"
-	para "But hey, you know"
-	line "that! I'm out of"
-	cont "here. Smell ya!"
+	text "いいじゅんびうんどうだったぜ"
+	line "ポケモンリーグへ"
+	cont "いくじゅんびはばっちりだ"
+	para "<PLAYER> "
+	line "おまえはまだ"
+	cont "しゅぎょうがあしりないぜ！"
+	para "まあじぶんで"
+	line "わかってるよな！"
+	cont "おれはさきにいくぜ！"
+	cont "じゃあな！"
 	done
 Route22Era1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "SPIKES@" ; species name
-	dw 303, 2540 ; height, weight
+	db "とげとげ@" ; species name
+	dw 10, 1150 ; height (dm), weight (hg)
 
-	db   "It can remember"
-	next "only one thing at"
-	next "a time. Once it"
+	db   "いちどにひとつのこと"
+	next "しかおぼえられない。"
+	next "とっしんをはじめると "
 
-	page "starts rushing, it"
-	next "forgets why it"
-	next "started.@"
+	page "なんのためにはしっていた"
+	next "のかをすぐに"
+	next "わすれてしまう。@"

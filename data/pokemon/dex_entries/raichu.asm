@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 207, 660 ; height, weight
+	db "ねずみ@" ; species name
+	dw 8, 300 ; height (dm), weight (hg)
 
-	db   "If its electric"
-	next "pouches run empty,"
-	next "it raises its tail"
+	db   "ほおのでんきふくろがそらっぽに"
+	next "なると ながいしっぽを"
+	next "まっすぐたてて"
 
-	page "to gather electri-"
-	next "city from the"
-	next "atmosphere.@"
+	page "そらきちゅうからあたらしい"
+	next "でんきをあつめて"
+	next "じゅうでんするのだ。@"

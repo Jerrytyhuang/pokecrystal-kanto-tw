@@ -60,160 +60,153 @@ Route9G1TM30:
 	itemball TM_THUNDER
 
 TrainerRoute9G1PicnickerASeenText:
-	text "You have #MON"
-	line "with you!"
-	cont "You're mine!"
+	text "ポケモンつれてるわね！"
+	line "にがさないわよ！"
 	done
 
 TrainerRoute9G1PicnickerABeatenText:
-	text "You"
-	line "deceived me!"
+	text "だまされた"
+	line "わ！"
 	done
 
 TrainerRoute9G1PicnickerAAfterText:
-	text "You need light to"
-	line "get through that"
-	cont "dark tunnel ahead."
+	text "このさきの くらい"
+	line "トンネルを とおるには"
+	cont "ひかりが ひつようよ。"
 	done
 
 TrainerRoute9G1YoungsterAJSeenText:
-	text "I aim to be the"
-	line "ultimate trainer!"
+	text "さいきょうのトレーナーを"
+	line "めざしてるんだ！"
 	done
 
 TrainerRoute9G1YoungsterAJBeatenText:
-	text "My"
-	line "SANDSHREW lost?"
+	text "ぼくの"
+	line "サンドが まけた？"
 	done
 
 TrainerRoute9G1YoungsterAJAfterText:
-	text "I'll restart my"
-	line "100-win streak"
-	cont "with SANDSHREW."
+	text "サンドと また"
+	line "100れんしょうにいどむぞ。"
 	done
 
 TrainerRoute9G1CamperSeenText:
-	text "I'm taking ROCK"
-	line "TUNNEL to go to"
-	cont "LAVENDER..."
+	text "イワヤマトンネルぬけて"
+	line "シオンへいくんだ……"
 	done
 
 TrainerRoute9G1CamperBeatenText:
-	text "Can't"
-	line "measure up!"
+	text "あなたには"
+	line "かなわないわ！"
 	done
 
 TrainerRoute9G1CamperAfterText:
-	text "Are you off to"
-	line "ROCK TUNNEL too?"
+	text "イワヤマトンネルいく？"
+	line "？"
 	done
 
 TrainerRoute9G1PicnickerBSeenText:
-	text "Don't you dare"
-	line "condescend me!"
+	text "なめてると"
+	line "いたいめ みるぞ！"
 	done
 
 TrainerRoute9G1PicnickerBBeatenText:
-	text "No!"
-	line "You're too much!"
+	text "うそだろ！"
+	line "つよすぎる！"
 	done
 
 TrainerRoute9G1PicnickerBAfterText:
-	text "You're obviously"
-	line "talented! Good"
-	cont "luck to you!"
+	text "さいのうがあるんだな！"
+	line "がんばってくれよ！"
 	done
 
 TrainerRoute9G1HikerASeenText:
-	text "Bwahaha!"
-	line "Great! I was"
-	cont "bored, eh!"
+	text "ワハハハ！"
+	line "ちょうどヒマだったんだ"
+	cont "！"
 	done
 
 TrainerRoute9G1HikerABeatenText:
-	text "Keep it"
-	line "coming, eh!"
-	para "Oh wait. I'm out"
-	line "of #MON!"
+	text "かかってこいよ！"
+	para "あ ちょっとまって"
+	line "ポケモンが"
+	cont "みんな たおれてた！"
 	done
 
 TrainerRoute9G1HikerAAfterText:
-	text "You sure had guts"
-	line "standing up to me"
-	cont "there, eh?"
+	text "オレとしょうぶするとは"
+	line "いい どきょうだな！"
 	done
 
 TrainerRoute9G1HikerBSeenText:
-	text "Hahaha!"
-	line "Aren't you a"
-	cont "little toughie!"
+	text "ハハハ！"
+	line "タフな ボウズだな！"
+	cont "！"
 	done
 
 TrainerRoute9G1HikerBBeatenText:
-	text "What's"
-	line "that?"
+	text "いったい"
+	line "どうしたんだ？"
 	done
 
 TrainerRoute9G1HikerBAfterText:
-	text "Hahaha! Kids"
-	line "should be tough!"
+	text "ハハハ！"
+	line "こどもはタフがなにより！"
 	done
 
 TrainerRoute9G1BugCatcherASeenText:
-	text "I got up early"
-	line "every day to"
-	cont "raise my #MON"
-	cont "from cocoons!"
+	text "まいにち はやおきして"
+	line "サナギからそだてたんだ！"
+	cont "！"
 	done
 
 TrainerRoute9G1BugCatcherABeatenText:
-	text "WHAT?"
-	para "What a total"
-	line "waste of time!"
+	text "なんだって？"
+	para "まったく"
+	line "むだだったのか！"
 	done
 
 TrainerRoute9G1BugCatcherAAfterText:
-	text "I have to collect"
-	line "more than bugs to"
-	cont "get stronger..."
+	text "つよくなるにはむしだけ"
+	line "あつめてちゃだめだな！"
+	cont "……"
 	done
 
 TrainerRoute9G1HikerCSeenText:
-	text "Hahahaha!"
-	line "Come on, dude!"
+	text "ハハハハ！"
+	line "こいよ ボウズ！"
 	done
 
 TrainerRoute9G1HikerCBeatenText:
-	text "Hahahaha!"
-	line "You beat me fair!"
+	text "ハハハハ！"
+	line "せいせいどうどうまけた！"
 	done
 
 TrainerRoute9G1HikerCAfterText:
-	text "Hahahaha!"
-	line "Us hearty guys"
-	cont "always laugh!"
+	text "ハハハハ！"
+	line "ごうかいな おとこは"
+	cont "いつも わらうのさ！"
 	done
 
 TrainerRoute9G1BugCatcherBSeenText:
-	text "Go, my super bug"
-	line "#MON!"
+	text "ゆけ！ ぼくの"
+	line "スーパーむしポケモン！"
 	done
 
 TrainerRoute9G1BugCatcherBBeatenText:
-	text "My"
-	line "bugs..."
+	text "ぼくの"
+	line "むしたちが……"
 	done
 
 TrainerRoute9G1BugCatcherBAfterText:
-	text "If you don't like"
-	line "bug #MON, you"
-	cont "bug me!"
+	text "むしポケモン きらい？"
+	line "それはだいもんだいだ！"
+	cont "！"
 	done
 
 Route9G1SignText:
-	text "ROUTE 9"
-	line "CERULEAN CITY-"
-	cont "ROCK TUNNEL"
+	text "9ばんどうろ"
+	line "ハナダシティーイワヤマ"
 	done
 Route9Gen1_MapEvents:
 	db 0, 0 ; filler

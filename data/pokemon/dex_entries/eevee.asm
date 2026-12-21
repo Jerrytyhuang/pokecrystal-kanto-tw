@@ -1,10 +1,10 @@
-	db "EVOLUTION@" ; species name
-	dw 100, 140 ; height, weight
+	db "しんか@" ; species name
+	dw 3, 65 ; height (dm), weight (hg)
 
-	db   "Its ability to"
-	next "evolve into many"
-	next "forms allows it to"
+	db   "さまざまなすがたに"
+	next "しんかするちからで"
+	next "どんなかんきょうにも"
 
-	page "adapt smoothly"
-	next "and perfectly to"
-	next "any environment.@"
+	page "てきおうできる。"
+	next "いでんしがふあんてい"
+	next "なかせなのだ。@"

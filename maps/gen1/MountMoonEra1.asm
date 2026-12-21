@@ -67,123 +67,106 @@ MtMoon1FTM12:
 	itemball TM_SWEET_SCENT
 
 TrainerMtMoon1FHikerSeenText:
-	text "WHOA! You shocked"
-	line "me! Oh, you're"
-	cont "just a kid!"
+	text "うわっ！おどかすなよ"
+	line "なんだ こどもか"
+	cont "！"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
-	text "Wow!"
-	line "Shocked again!"
+	text "うわっ！またおどろいた"
 	done
 
 TrainerMtMoon1FHikerAfterText:
-	text "Kids like you"
-	line "shouldn't be"
-	cont "here!"
+	text "こどもはここは"
+	line "だめだぞ！"
 	done
 
 TrainerMtMoon1FYoungsterSeenText:
-	text "Did you come to"
-	line "explore too?"
+	text "きみもたんけんかい？"
 	done
 
 TrainerMtMoon1FYoungsterBeatenText:
-	text "Losing"
-	line "stinks!"
+	text "まけてくやしい！"
 	done
 
 TrainerMtMoon1FYoungsterAfterText:
-	text "I came down here"
-	line "to show off to"
-	cont "girls."
+	text "おんなのこにいいとこ"
+	line "みせたいんだ。"
 	done
 
 TrainerMtMoon1FLass1SeenText:
-	text "Wow! It's way"
-	line "bigger in here"
-	cont "than I thought!"
+	text "うわ！おもったより"
+	line "ひろいんだな！"
 	done
 
 TrainerMtMoon1FLass1BeatenText:
-	text "Oh!"
-	line "I lost it!"
+	text "ああ！まけちゃった！"
 	done
 
 TrainerMtMoon1FLass1AfterText:
-	text "How do you get"
-	line "out of here?"
+	text "どうやってでるんだ？"
 	done
 
 TrainerMtMoon1FSuperNerdSeenText:
-	text "What! Don't sneak"
-	line "up on me!"
+	text "なんだ！こっそり"
+	line "ちかづくじゃないか！"
 	done
 
 TrainerMtMoon1FSuperNerdBeatenText:
-	text "My"
-	line "#MON won't do!"
+	text "ぼくのポケモンじゃ"
 	done
 
 TrainerMtMoon1FSuperNerdAfterText:
-	text "I have to find"
-	line "stronger #MON."
+	text "もっとつよいのを"
+	line "さがさないと。"
 	done
 
 TrainerMtMoon1FLass2SeenText:
-	text "What? I'm waiting"
-	line "for my friends to"
-	cont "find me here."
+	text "なに？ともだちを"
+	line "まってるだけだよ。"
 	done
 
 TrainerMtMoon1FLass2BeatenText:
-	text "I lost?"
+	text "まけちゃったの？"
 	done
 
 TrainerMtMoon1FLass2AfterText:
-	text "I heard there are"
-	line "some very rare"
-	cont "fossils here."
+	text "ここにめずらしい"
+	line "カセキがあるらしい。"
 	done
 
 TrainerMtMoon1FBugCatcher1SeenText:
-	text "Suspicious men"
-	line "are in the cave."
-	cont "What about you?"
+	text "どうくつにあやしい"
+	line "おとこがいる。きみは？"
 	done
 
 TrainerMtMoon1FBugCatcher1BeatenText:
-	text "You"
-	line "got me!"
+	text "やられたー！"
 	done
 
 TrainerMtMoon1FBugCatcher1AfterText:
-	text "I saw them! I'm"
-	line "sure they're from"
-	cont "TEAM ROCKET!"
+	text "みたぞ！きっとあいつら"
+	line "ロケットだんだ！"
 	done
 
 TrainerMtMoon1FBugCatcher2SeenText:
-	text "Go through this"
-	line "cave to get to"
-	cont "CERULEAN CITY!"
+	text "このどうくつをぬけると"
+	line "ハナダシティだ！"
 	done
 
 TrainerMtMoon1FBugCatcher2BeatenText:
-	text "I"
-	line "lost."
+	text "まけたよ。"
 	done
 
 TrainerMtMoon1FBugCatcher2AfterText:
-	text "ZUBAT is tough!"
-	line "But, it can be"
-	cont "useful if you"
-	cont "catch one."
+	text "ズバットはやっかいだ！"
+	line "でも１ぴきつかまえると"
+	cont "やくにたつぞ。"
 	done
 
 MtMoon1FZubatSignText:
-	text "Beware! ZUBAT is"
-	line "a bloodsucker!"
+	text "きゅうけつにちゅうい！"
+	line "！"
 	done
 MountMoonEra1_MapEvents:
 	db 0, 0 ; filler

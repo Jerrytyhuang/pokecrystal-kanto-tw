@@ -89,171 +89,147 @@ EcruteakCityHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_ECRUTEAK_CITY_HIDDEN_HYPER_POTION
 
 UnusedMissingDaughterText: ; unreferenced
-	text "Oh, no. Oh, no…"
+	text "どうしよう どうしよう"
 
-	para "My daughter is"
-	line "missing."
+	para "むすめがいなくなった。"
 
-	para "No… She couldn't"
-	line "have gone to the"
-	cont "BURNED TOWER."
+	para "まさか… やけたとうへ"
+	line "いって ないよな？"
 
-	para "I told her not to"
-	line "go near it…"
+	para "あそこにはちかづくなと"
+	line "いって おいたのに…"
 
-	para "People seem to"
-	line "disappear there…"
+	para "ひとが きえたって"
+	line "うわさが あるんだ…"
 
-	para "Oh, what should I"
-	line "do…?"
+	para "どうすれば いいんだ？"
 	done
 
 EcruteakCityGramps1Text:
-	text "ECRUTEAK used to"
-	line "have two towers:"
+	text "エンジュには むかし"
+	line "ふたつのとうがあった："
 
-	para "one each in the"
-	line "east and west."
+	para "ひがしと にしに"
+	line "1ぽんずつ たってた。"
 	done
 
 EcruteakCityGramps2Text:
-	text "Ah, child."
-	line "Have you learned"
+	text "おや ぼうや。"
+	line "まいこさんの まねして"
+	cont "おどれる ように？"
 
-	para "to dance like the"
-	line "KIMONO GIRLS?"
+	para "おどりばへ いくと"
+	line "へんな おじいさんが"
 
-	para "If you go to their"
-	line "DANCE THEATER, an"
-
-	para "odd old man will"
-	line "give you something"
-	cont "nice, I hear."
+	para "いいものを くれるって"
+	line "うわさ だよ。"
 	done
 
 EcruteakCityLass1Text:
-	text "I'm going to prac-"
-	line "tice at the DANCE"
-
-	para "THEATER. Care to"
-	line "join me?"
+	text "これから おどりばで"
+	line "れんしゅう なの。"
+	cont "いっしょに くる？"
 	done
 
 EcruteakCityLass2Text:
-	text "The tower that"
-	line "used to be here…"
+	text "むかし ここに あった"
+	line "とうの ことだけど…"
 
-	para "My grandma told me"
-	line "it used to be much"
-	cont "taller."
+	para "おばあちゃんのはなしで"
+	line "もっとたかかったそうよ"
 	done
 
 EcruteakCityLass2Text_ReleasedBeasts:
-	text "Three big #MON"
-	line "ran off in differ-"
-	cont "ent directions."
-	cont "What were they?"
+	text "3びきの おおきな"
+	line "ポケモンが べつべつの"
+	cont "ほうこうへはしったぞ。"
+
+	para "なにもの だったんだ？"
 	done
 
 EcruteakCityFisherText:
-	text "I heard a rumor"
-	line "about OLIVINE"
-	cont "LIGHTHOUSE."
+	text "アサギの とうだいの"
+	line "うわさを きいたよ。"
 
-	para "The #MON that"
-	line "serves as the"
-
-	para "beacon fell ill."
-	line "Sounds like they"
-	cont "are in trouble."
+	para "あかりを てらす"
+	line "ポケモンが びょうきで"
+	cont "たいへん らしいな。"
 	done
 
 EcruteakCityFisherText_JasmineReturned:
-	text "The #MON at"
-	line "OLIVINE LIGHTHOUSE"
-	cont "has been cured."
+	text "アサギの とうだいの"
+	line "ポケモンがなおったぞ。"
 
-	para "Boats can safely"
-	line "sail out to sea at"
-	cont "night again."
+	para "また ふねが あんしんし"
+	line "て よるも すすめるな。"
 	done
 
 EcruteakCityYoungsterText:
-	text "I hear #MON are"
-	line "rampaging at the"
+	text "いかりのみずうみで"
+	line "ポケモンがあばれてる。"
 
-	para "LAKE OF RAGE. I'd"
-	line "like to see that."
+	para "みて みたいなあ。"
 	done
 
 EcruteakCityGramps3Text:
-	text "In the distant"
-	line "past…"
+	text "とおい むかし…"
 
-	para "This tower burned"
-	line "in a fire. Three"
+	para "この とうが かじで"
+	line "もえて なもない 3びき"
 
-	para "nameless #MON"
-	line "perished in it."
+	para "のポケモンが しんだ。"
 
-	para "A rainbow-colored"
-	line "#MON descended"
+	para "そこへ にじいろの"
+	line "ポケモンが おりてきて"
 
-	para "from the sky and"
-	line "resurrected them…"
+	para "いきかえらせた…"
 
-	para "It's a legend that"
-	line "has been passed"
+	para "エンジュジムの"
+	line "リーダーに つたわる"
+	cont "でんせつ だ。"
 
-	para "down by ECRUTEAK"
-	line "GYM LEADERS."
+	para "わしか？"
 
-	para "Me?"
-
-	para "I was a trainer"
-	line "way back when."
-	cont "Hohoho!"
+	para "わしも むかしは"
+	line "トレーナーじゃ。ホホホ"
 	done
 
 EcruteakCitySignText:
-	text "ECRUTEAK CITY"
-	line "A Historical City"
+	text "エンジュシティ"
+	line "れきしの ある まち"
 
-	para "Where the Past"
-	line "Meets the Present"
+	para "かこと いまが"
+	line "であう まち"
 	done
 
 TinTowerSignText:
-	text "TIN TOWER"
+	text "スズのとう"
 
-	para "A legendary #-"
-	line "MON is said to"
-	cont "roost here."
+	para "でんせつの ポケモンが"
+	line "すむと いわれる。"
 	done
 
 EcruteakGymSignText:
-	text "ECRUTEAK CITY"
-	line "#MON GYM"
-	cont "LEADER: MORTY"
+	text "エンジュシティ"
+	line "ポケモンジム"
+	cont "リーダー：マツバ"
 
-	para "The Mystic Seer of"
-	line "the Future"
+	para "せんりがんを もつ"
+	line "しゅぎょうそう"
 	done
 
 EcruteakDanceTheaterSignText:
-	text "ECRUTEAK DANCE"
-	line "THEATER"
+	text "エンジュ おどりば"
 	done
 
 BurnedTowerSignText:
-	text "BURNED TOWER"
+	text "やけたとう"
 
-	para "It was destroyed"
-	line "by a mysterious"
-	cont "fire."
+	para "なぞの かじで"
+	line "やけて しまった。"
 
-	para "Please stay away,"
-	line "as it is unsafe."
+	para "あぶない ので"
+	line "なかへ はいらないで。"
 	done
 
 EcruteakCity_MapEvents:

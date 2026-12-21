@@ -384,7 +384,7 @@ PlaceStatusString:
 	ret
 
 FntString:
-	db "FNT@"
+	db "ひんし@"
 
 CopyStatusString:
 	ld a, [de]

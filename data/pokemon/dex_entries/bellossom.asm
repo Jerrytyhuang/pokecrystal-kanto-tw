@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 104, 130 ; height, weight
+	db "フラワー@" ; species name
+	dw 4, 58 ; height (dm), weight (hg)
 
-	db   "When these dance"
-	next "together, their"
-	next "petals rub against"
+	db   "キレイハナがあつまり"
+	next "おどりはじめると"
+	next "はなびらどうしが"
 
-	page "each other,"
-	next "making pretty,"
-	next "relaxing sounds.@"
+	page "ふれあって"
+	next "ここちよいきれいな"
+	next "おとがひびくのだ。@"

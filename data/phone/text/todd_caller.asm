@@ -1,117 +1,99 @@
 ToddLooksCuteLikeMeText:
-	text "My @"
+	text "ボクの@"
 	text_ram wStringBuffer4
-	text " is"
-	line "looking more and"
-
-	para "more like me. It's"
-	line "getting cuter!"
+	text_start
+	line "どんどんボクににて"
+	cont "かわいくなってきたよ！"
+	cont "！"
 	done
 
 ToddDefeatedMonText:
-	text "And, you know?"
+	text "それとね しってる？"
 
-	para "Now we can KO"
-	line "@"
+	para "いまではもう"
+	line "よゆうで@"
 	text_ram wStringBuffer4
-	text " easily."
+	text "にかてるよ。"
 
-	para "I should challenge"
-	line "the GOLDENROD GYM."
+	para "そろそろコガネジムに"
+	line "ちょうせんしようかな。"
 	done
 
 ToddLostAMonText:
-	text "And, you know?"
-	line "We just failed to"
-
-	para "beat @"
+	text "それとね しってる？"
+	line "さっきあともうすこし"
+	cont "でかてそうだった"
+	cont "@"
 	text_ram wStringBuffer4
-	text " by"
-	line "a tiny margin."
+	text "のに。"
 
-	para "I'm guessing my"
-	line "#MON's levels"
-
-	para "aren't high enough"
-	line "yet…"
+	para "まだまだレベルが"
+	line "たりないみたい……"
 	done
 
 ToddBattleRematchText:
-	text "You must be a lot"
-	line "better now, huh?"
+	text "きみはいまきっと"
+	line "ずっとつよくなってるね"
 
-	para "How about showing"
-	line "me your technique"
+	para "しょうぶでそのちからを"
+	line "みせてくれないかい？"
+	cont "たのしみにしてるよ！"
 
-	para "in a real battle"
-	line "with me?"
-
-	para "I'll be waiting on"
-	line "@"
+	para "ボク @"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "でまってるよ。"
 	done
 
 ToddHangUpText:
-	text "See you later!"
+	text "じゃあまたね！"
 	done
 
 ToddDepartmentStoreBargainSaleText:
-	text "This is it--the"
-	line "one we've all been"
-	cont "waiting for!"
+	text "ついにやってきた！"
+	line "みんなのイベントだ！"
 
-	para "GOLDENROD DEPT."
-	line "STORE's bargain"
-	cont "sale is on now!"
+	para "コガネデパートの"
+	line "バーゲンがはじまるよ！"
 
-	para "Want it cheap?"
-	line "Want it lots?"
+	para "やすい！おとく！"
+	line "コガネシティの"
+	cont "おおチャンスだ！"
 
-	para "Don't miss this"
-	line "GOLDENROD chance!"
+	para "あれ？おみせのひと"
+	line "みたいだったかい？"
 
-	para "Huh? I sound like"
-	line "a huckster?"
+	para "まあ まねしてみたん"
+	line "だけどね……"
 
-	para "Well, yeah. I was"
-	line "mimicking them…"
-
-	para "Anyway, you've got"
-	line "to get there as"
-	cont "soon as you can!"
+	para "とにかくぜったいに"
+	line "いってみたほうがいいよ"
 	done
 
 ToddSavingUpForBargainSaleText:
-	text "I'm saving up for"
-	line "the next bargain"
-
-	para "sale. When's the"
-	line "next one?"
+	text "つぎのバーゲンにむけて"
+	line "ちょきんしてるんだ。"
+	cont "つぎはいつかなあ？"
 	done
 
 ToddLookingForwardToBattleText:
-	text "Where are you?"
+	text "どこにいるんだい？"
 
-	para "Let's have our"
-	line "battle soon!"
+	para "はやくしょうぶしようよ"
+	line "！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "ボク @"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "でまってるよ。"
 	done
 
 ToddHaveYouGoneToDepartmentStoreText:
-	text "Haven't you gone"
-	line "to GOLDENROD DEPT."
+	text "まだコガネデパートへ"
+	line "いってないのかい？"
+	cont "ボクはもうみてきたよ！"
 
-	para "STORE? I've scoped"
-	line "it out already!"
-
-	para "They had some real"
-	line "bargains."
-
-	para "You should get"
-	line "there quickly."
+	para "おトクなものいっぱい"
+	line "だからはやくいこうよ！"
+	cont "！"
 	done

@@ -116,10 +116,10 @@ CeladonPrizeRoom_TMMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "TM32         {d:CELADONGAMECORNERPRIZEROOM_TM32_COINS}@"
-	db "TM29         {d:CELADONGAMECORNERPRIZEROOM_TM29_COINS}@"
-	db "TM15         {d:CELADONGAMECORNERPRIZEROOM_TM15_COINS}@"
-	db "CANCEL@"
+	db "わざマシン32 ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムわざマシン32シーオーアイエヌエス@"
+	db "わざマシン29 ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムわざマシン29シーオーアイエヌエス@"
+	db "わざマシン15 ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムわざマシン15シーオーアイエヌエス@"
+	db "やめる@"
 
 CeladonGameCornerPrizeRoomPokemonVendor:
 	faceplayer
@@ -202,74 +202,73 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "PIKACHU      {d:CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS}@"
-	db "PORYGON      {d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
-	db "LARVITAR     {d:CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS}@"
-	db "CANCEL@"
+	db "ピカチュウ ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムピーアイケーエーシーエイチユーシーオーアイエヌエス@"
+	db "ポリゴン ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムピーオーアールワイジーオーエヌシーオーアイエヌエス@"
+	db "ヨーギラス ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムエルエーアールブイアイティーエーアールシーオーアイエヌエス@"
+	db "やめる@"
 
 CeladonGameCornerPrizeRoomGentlemanText:
-	text "I wanted PORYGON,"
-	line "but I was short by"
-	cont "100 coins…"
+	text "ポリゴンがほしいのに"
+	line "コインがあと100まい"
+	cont "あしりないんだ……"
 	done
 
 CeladonGameCornerPrizeRoomPharmacistText:
 if DEF(_CRYSTAL_AU)
-	text "I don't want to"
-	line "lose my coins."
+	text "コインをなくしたく"
+	line "ないんだ。"
 	done
 else
-	text "Whew..."
-	para "I've got to stay"
-	line "calm and cool..."
-	para "Losing my cool"
-	line "will cost me all"
-	cont "my money..."
+	text "ふう……"
+
+	para "れいせいにならないと…"
+
+	para "あつくなったら"
+	line "おきんをぜんぶ"
+	cont "スッちまう……"
 	done
 endc
 
 CeladonPrizeRoom_PrizeVendorIntroText:
-	text "Welcome!"
+	text "いらっしゃいませ！"
 
-	para "We exchange your"
-	line "coins for fabulous"
-	cont "prizes!"
+	para "コインをすてきなけいひんと"
+	line "こうかんできますよ！"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "どれにしますか？"
 	done
 
 CeladonPrizeRoom_ConfirmPurchaseText:
-	text "OK, so you wanted"
-	line "a @"
+	text "おえらびなのは"
+	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "ですか？"
 	done
 
 CeladonPrizeRoom_HereYouGoText:
-	text "Here you go!"
+	text "どうぞおうけとりを！"
 	done
 
 CeladonPrizeRoom_NotEnoughCoinsText:
-	text "You don't have"
-	line "enough coins."
+	text "コインが"
+	line "あしりませんよ。"
 	done
 
 CeladonPrizeRoom_NotEnoughRoomText:
-	text "You have no room"
-	line "for it."
+	text "もうもちきれない"
+	line "みたいですよ。"
 	done
 
 CeladonPrizeRoom_ComeAgainText:
-	text "Oh. Please come"
-	line "back with coins!"
+	text "コインをあつめて"
+	line "またきてくださいね！"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:
-	text "Oh? You don't have"
-	line "a COIN CASE."
+	text "あら？コインケースが"
+	line "ないようですよ。"
 	done
 
 CeladonGameCornerPrizeRoom_MapEvents:

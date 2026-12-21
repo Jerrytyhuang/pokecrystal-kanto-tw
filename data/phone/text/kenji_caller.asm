@@ -1,63 +1,55 @@
 KenjiHangUpText:
-	text "Anyway, we'll chat"
-	line "again!"
+	text "とにかくまたはなそう"
+	line "な！"
 	done
 
 KenjiRemainDedicatedText:
-	text "Are you still on"
-	line "your journey?"
+	text "まだたびしてるのか？"
 
-	para "I remain dedicated"
-	line "to my training."
+	para "おれはいまもしゅぎょうに"
+	line "うちこんでるぜ。"
 
-	para "Oooooaaarrrgh!"
+	para "おおおおおっー！"
 	done
 
 KenjiCallMeBackAnotherTimeText:
-	text "I'm in training"
-	line "now. I apologize,"
+	text "いましゅぎょうちゅうなんだ。"
+	line "すまないがべつのひに"
+	cont "かけなおしてくれ。"
 
-	para "but call me back"
-	line "another time."
-
-	para "Oooooaaarrrgh!"
+	para "おおおおおっー！"
 	done
 
 KenjiIllHaveTimeToChatTomorrowText:
-	text "I apologize, but I"
-	line "don't have time to"
+	text "しゅぎょうちゅうははなせない！"
+	line "わるいな！"
 
-	para "chat while I am in"
-	line "training!"
+	para "あしたならはなせるぜ"
+	line "！"
 
-	para "I'll have time to"
-	line "chat tomorrow!"
-
-	para "Yiiihah!"
+	para "イヤッホー！"
 	done
 
 KenjiHangUpMorningText:
-	text "I plan to take a"
-	line "lunch break, so"
-
-	para "come see me then!"
-	line "Ayiiiyah!"
+	text "ひるにやすむつもりだ。"
+	line "そのときかおをみせて"
+	cont "くれ！ウリャー！"
 	done
 
 KenjiTakingABreakText:
-	text "I'm taking a break"
-	line "on ROUTE 45!"
+	text "いま45ばんどうろ"
+	line "でひとやすみちゅうだぞ！"
 
-	para "Why not drop by if"
-	line "you are free?"
+	para "よかったらついでに"
+	line "よっていかないか？"
 	done
 
 KenjiHangUpNightText:
-	text "I rested up over"
-	line "my lunch break."
+	text "ひるやすみでしっかり"
+	line "やすめたぞ。"
 
-	para "Now it's time to"
-	line "resume training!"
+	para "またしゅぎょうにもどるか"
+	line "！"
 
-	para "Oooryaah!"
+	para "オラァー！"
 	done

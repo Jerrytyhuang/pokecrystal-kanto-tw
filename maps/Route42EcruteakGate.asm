@@ -10,11 +10,11 @@ Route42EcruteakGateOfficerScript:
 	jumptextfaceplayer Route42EcruteakGateOfficerText
 
 Route42EcruteakGateOfficerText:
-	text "MT.MORTAR is like"
-	line "a maze inside."
+	text "スリバチやまのなかは"
+	line "めいろみたいだぞ。"
 
-	para "Be careful. Don't"
-	line "get lost in there."
+	para "まいごにならないよう"
+	line "きをつけてな。"
 	done
 
 Route42EcruteakGate_MapEvents:

@@ -262,128 +262,117 @@ PlateauRivalLeavesMovement:
 	step_end
 
 IndigoPlateauPokecenter1FCooltrainerMText:
-	text "At the #MON"
-	line "LEAGUE, you'll get"
+	text "ポケモンリーグでは"
+	line "してんのうが"
+	cont "まちうけている。"
 
-	para "tested by the"
-	line "ELITE FOUR."
+	para "ぜんいんに"
+	line "かたなくてはならない。"
 
-	para "You have to beat"
-	line "them all. If you"
-
-	para "lose, you have to"
-	line "start all over!"
+	para "まけたら"
+	line "さいしょからやりなおしだ！"
 	done
 
 PlateauEthanText1:
-	text "ETHAN: <PLAYER>!"
-	line "We meet again at"
-	cont "INDIGO PLATEAU!"
-	para "Before you face"
-	line "the ELITE FOUR,"
-	cont "battle me once more!"
+	text "ヒビキ「<PLAYER>！"
+	line "セキエイこうげんで"
+	cont "またあったな！"
+	para "してんのうにいどむまえに"
+	line "オレとひとしょうぶ"
+	cont "しようぜ！"
 	done
 
 PlateauEthanWinText:
-	text "ETHAN: Ugh..."
-	line "Still can't win!"
+	text "ヒビキ「うーん……"
+	line "やっぱりかてないか！"
 	done
 
 PlateauEthanLoseText:
-	text "ETHAN: Awesome!"
-	line "My team's the best!"
+	text "ヒビキ「やったぜ！"
+	line "オレのポケモンさいこう！"
 	done
 
 PlateauEthanText2:
-	text "ETHAN: Whew, what"
-	line "a great battle!"
-	para "Go show the ELITE"
-	line "FOUR what you got!"
+	text "ヒビキ「ふう たのしい"
+	line "しょうぶだったぜ！"
+	para "してんのうあいてに"
+	line "おおあばれしてこいよ！"
 	done
 
 PlateauRivalText1:
-	text "Hold it."
+	text "まてよ。"
 
-	para "You're going to"
-	line "take the #MON"
+	para "いまからポケモンリーグに"
+	line "ちょうせんするのか？"
 
-	para "LEAGUE challenge"
-	line "now?"
+	para "そうはさせないぜ。"
+	line "とめてやるぜ。"
 
-	para "That's not going"
-	line "to happen."
+	para "きたえあげた"
+	line "オレのポケモンで"
+	cont "こてんぱんにするぜ。"
 
-	para "My super-well-"
-	line "trained #MON"
-
-	para "are going to pound"
-	line "you."
-
-	para "<PLAYER>!"
-	line "I challenge you!"
+	para "<PLAYER>！"
+	line "しょうぶだ！"
 	done
 
 PlateauRivalWinText:
-	text "…"
+	text "……"
 
-	para "OK--I lost…"
+	para "…くそっ…まけたか…"
 	done
 
 PlateauRivalText2:
-	text "…Darn… I still"
-	line "can't win…"
+	text "……ちくしょう……"
+	line "まだかてないのか……"
 
-	para "I… I have to think"
-	line "more about my"
-	cont "#MON…"
+	para "オレ……もっと"
+	line "ポケモンのことを"
+	cont "かんがえないと……"
 
-	para "Humph! Try not to"
-	line "lose!"
+	para "ふん！まけるなよ！"
 	done
 
 PlateauRivalLoseText:
-	text "…"
+	text "……"
 
-	para "Whew…"
-	line "With my partners,"
+	para "ふう……"
+	line "なかまといっしょなら"
 
-	para "I'm going to be"
-	line "the CHAMPION!"
+	para "きっと"
+	line "チャンピオンになれるぜ"
 	done
 
 TeleportGuyText1:
-	text "Ah! You're chal-"
-	line "lenging the ELITE"
+	text "おっ！してんのうに"
+	line "ちょうせんするのか？"
+	cont "じゅんびはいいのか？"
 
-	para "FOUR? Are you sure"
-	line "you're ready?"
+	para "もっときたえたいなら"
+	line "いいことがあるぜ。"
 
-	para "If you need to"
-	line "train some more,"
+	para "オレのケーシィが"
+	line "てつだうぞ。"
 
-	para "my ABRA can help"
-	line "you."
+	para "テレポートで"
+	line "いえまでおくってやる。"
 
-	para "It can TELEPORT"
-	line "you home."
-
-	para "Would you like to"
-	line "go home now?"
+	para "いまからかえるかい？"
 	done
 
 TeleportGuyYesText:
-	text "OK, OK. Picture"
-	line "your house in your"
-	cont "mind…"
+	text "よしよし。"
+	line "いえのことを"
+	cont "おもいうかべろよ……"
 	done
 
 TeleportGuyNoText:
-	text "OK, OK. The best"
-	line "of luck to you!"
+	text "よしよし。"
+	line "がんばってこいよ！"
 	done
 
 AbraText:
-	text "ABRA: Aabra…"
+	text "ケーシィ「ケ…シィ…"
 	done
 
 IndigoPlateauPokecenter1F_MapEvents:

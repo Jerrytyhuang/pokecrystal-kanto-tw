@@ -1,10 +1,10 @@
-	db "DUCK@" ; species name
-	dw 507, 1690 ; height, weight
+	db "あひる@" ; species name
+	dw 17, 766 ; height (dm), weight (hg)
 
-	db   "It swims grace-"
-	next "fully along on the"
-	next "quiet, slow-moving"
+	db   "すきなしずかなかわや"
+	next "ながれのおそい"
+	next "みずうみのなかを"
 
-	page "rivers and lakes"
-	next "of which it is so"
-	next "fond.@"
+	page "ゆうがに"
+	next "およいでいるすがたが"
+	next "よくみられる。@"

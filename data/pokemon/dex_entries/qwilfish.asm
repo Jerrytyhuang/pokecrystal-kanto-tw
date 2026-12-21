@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 108, 90 ; height, weight
+	db "ふうせん@" ; species name
+	dw 5, 39 ; height (dm), weight (hg)
 
-	db   "When faced with a"
-	next "larger opponent,"
-	next "it swallows as"
+	db   "じぶんよりおおきなあいてと"
+	next "むかいあうと "
+	next "ひっしにみずをのみこんで"
 
-	page "much water as it"
-	next "can to match the"
-	next "opponent's size.@"
+	page "あいてとおなじおおきさに"
+	next "なるまでからだを"
+	next "ふくらませる。@"

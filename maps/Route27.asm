@@ -327,154 +327,133 @@ Route27FisherStepLeftOnceMovement:
 	step_end
 
 Route27FisherHeyText:
-	text "Hey!"
+	text "おーい！"
 	done
 
 Route27FisherText:
-	text "Do you know what"
-	line "you just did?"
-
-	para "You've taken your"
-	line "first step into"
-	cont "KANTO."
-
-	para "Check your #-"
-	line "GEAR MAP and see."
+	text "カントーのほうから"
+	line "きたんだろう？"
+	para "にしへずっと"
+	line "なみのりしていけば"
+	cont "ワカバタウンだぜ。"
+	para "そこがジョウトの"
+	line "いりぐちだよ。"
 	done
 
 CooltrainermBlakeSeenText:
-	text "You look pretty"
-	line "strong."
-	cont "Let me battle you!"
+	text "つよそうだな。"
+	line "しょうぶしようぜ！"
 	done
 
 CooltrainermBlakeBeatenText:
-	text "Yow!"
+	text "うわあっ！"
 	done
 
 CooltrainermBlakeAfterBattleText:
-	text "If you prevail on"
-	line "this harsh trek,"
-
-	para "the truth will be"
-	line "revealed!"
-
-	para "Heh, sorry, I just"
-	line "wanted to say"
-	cont "something cool."
+	text "このきびしいたびを"
+	line "のりこえたとき"
+	cont "しんじつがみえる！"
+	para "へへ ごめん。"
+	line "かっこいいことを"
+	cont "いいたかっただけさ。"
 	done
 
 CooltrainermBrianSeenText:
-	text "Hm? You're good,"
-	line "aren't you?"
+	text "おや？"
+	line "きみつよいだろう？"
 	done
 
 CooltrainermBrianBeatenText:
-	text "Just as I thought!"
+	text "やっぱりな！"
 	done
 
 CooltrainermBrianAfterBattleText:
-	text "A good trainer can"
-	line "recognize other"
-	cont "good trainers."
+	text "いいトレーナーは"
+	line "いいトレーナーが"
+	cont "わかるものさ。"
 	done
 
 CooltrainerfReenaSeenText:
-	text "You shouldn't"
-	line "underestimate the"
-
-	para "wild #MON in"
-	line "these parts."
+	text "このあたりの"
+	line "やせいポケモンを"
+	cont "あまくみるなよ。"
 	done
 
 CooltrainerfReenaBeatenText:
-	text "Oh! You're much"
-	line "too strong!"
+	text "おっと！"
+	line "つよすぎるわ！"
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "You're just a kid,"
-	line "but you're not to"
-
-	para "be underestimated"
-	line "either."
+	text "まだこどもだけど"
+	line "ゆだんできない"
+	cont "あいてね。"
 	done
 
 CooltrainerfMeganSeenText:
-	text "It's rare to see"
-	line "anyone come here."
-
-	para "Are you training"
-	line "on your own?"
+	text "ここへくるひとは"
+	line "すくないんだ。"
+	para "ひとりでしゅぎょう"
+	line "してるのかい？"
 	done
 
 CooltrainerfMeganBeatenText:
-	text "Oh! You're really"
-	line "strong!"
+	text "おやまあ！"
+	line "ほんとうにつよいな！"
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "I'm checking out"
-	line "pre- and post-"
-	cont "evolution #MON."
-
-	para "Evolution really"
-	line "does make #MON"
-	cont "stronger."
-
-	para "But evolved forms"
-	line "also learn moves"
-	cont "later on."
+	text "ポケモンのしんかまえと"
+	line "しんかごのちがいを"
+	cont "しらべてるんだ。"
+	para "しんかすればたしかに"
+	line "つよくなる。"
+	para "だけどわざをおぼえる"
+	line "のがおそくなる"
+	cont "こともあるんだよ。"
 	done
 
 PsychicGilbertSeenText:
-	text "Don't say a thing!"
-
-	para "Let me guess what"
-	line "you're thinking."
-
-	para "Mmmmmmm…"
-
-	para "I got it! You're"
-	line "on the #MON"
-	cont "LEAGUE challenge!"
+	text "なにもいうな！"
+	para "きみのかんがえを"
+	line "あててみせよう。"
+	para "うーん……"
+	para "わかったぞ！"
+	line "ポケモンリーグに"
+	cont "ちょうせんするんだろ！"
 	done
 
 PsychicGilbertBeatenText:
-	text "You're too much!"
+	text "すごいな！"
 	done
 
 PsychicGilbertAfterBattleText:
-	text "With your skills,"
-	line "you'll do well at"
-	cont "the LEAGUE."
-
-	para "That's what my"
-	line "premonition says."
+	text "きみのじつりょくなら"
+	line "リーグでもきっと"
+	cont "かつやくできるぜ。"
+	para "オレのかんが"
+	line "そういっているよ。"
 	done
 
 BirdKeeperJose2SeenText:
-	text "Tweet! Tweet!"
-	line "Tetweet!"
+	text "ピヨ！ピヨ！"
+	line "ピヨピヨピヨ！"
 	done
 
 BirdKeeperJose2BeatenText:
-	text "Tweet!"
+	text "ピヨ！"
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "BIRD KEEPERS like"
-	line "me mimic bird"
-
-	para "whistles to com-"
-	line "mand #MON."
+	text "オレたちとりつかいは"
+	line "なきまねでポケモンに"
+	cont "しじをだすんだ。"
 	done
 
 TohjoFallsSignText:
-	text "TOHJO FALLS"
-
-	para "THE LINK BETWEEN"
-	line "KANTO AND JOHTO"
+	text "トージョウのたき"
+	para "カントーとジョウトを"
+	line "つなぐばしょ"
 	done
 
 Route27_MapEvents:

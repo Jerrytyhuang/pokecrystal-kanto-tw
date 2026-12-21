@@ -1,63 +1,62 @@
 ErinAskNumber1Text:
-	text "It really made me"
-	line "angry to lose."
+	text "まけちゃうなんて"
+	line "くやしいなあ。"
 
-	para "I'll have to train"
-	line "much harder…"
+	para "もっともっと"
+	line "きたえないとね……"
 
-	para "Here's my number."
-	line "I'm ERIN--don't"
+	para "ばんごうおしえるね。"
+	line "エリンよ わすれずに"
 
-	para "forget! Want to"
-	line "battle me again?"
+	para "ねえ またわたしと"
+	line "しょうぶしてくれる？"
 	done
 
 ErinAskNumber2Text:
-	text "I want to battle"
-	line "with you again."
+	text "またあなたと"
+	line "しょうぶしたいの。"
 
-	para "Do you want to"
-	line "exchange numbers?"
+	para "でんわばんごう"
+	line "こうかんしない？"
 	done
 
 ErinNumberAcceptedText:
-	text "I'll remember to"
-	line "call when I want"
-	cont "to battle again!"
+	text "しょうぶしたくなったら"
+	line "わすれずにでんわ"
+	cont "するからね！"
 	done
 
 ErinNumberDeclinedText:
-	text "Oh… I'm sad…"
-	line "If you do want to"
+	text "ああん…ざんねん。"
+	line "しょうぶしたくなったら"
 
-	para "battle, come see"
-	line "ERIN--that's me!"
+	para "いつでもエリンに"
+	line "あいにきてね！"
 	done
 
 ErinPhoneFullText:
-	text "Oh no. Your phone"
-	line "is all filled up."
+	text "あーあ でんわちょうが"
+	line "いっぱいみたいね。"
 	done
 
 ErinRematchText:
-	text "Yay! I waited!"
-	line "Let's start now!"
+	text "やった！まってたよ"
+	line "さあはじめよう！"
 	done
 
 ErinPackFullText:
-	text "That's too bad!"
-	line "You have no room…"
+	text "ざんねん！バッグが"
+	line "いっぱいみたい……"
 
-	para "I'll give it to"
-	line "you another time."
+	para "またいまたびあげるね。"
 	done
 
 ErinRematchGiftText:
-	text "Aww… I lost again!"
+	text "あー…またまけた！"
 
-	para "I wonder how many"
-	line "times that is…"
+	para "これでなんどめかしら"
+	line "もう……"
 
-	para "Thanks for coming!"
-	line "Here's a present!"
+	para "わざわざありがとう"
+	line "これ あげるわね！"
 	done

@@ -84,123 +84,98 @@ Route9HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_9_HIDDEN_ETHER
 
 CamperDeanSeenText:
-	text "I came to explore"
-	line "ROCK TUNNEL."
+	text "イワヤマトンネルを"
+	line "たんけんしにきたのさ。"
 	done
 
 CamperDeanBeatenText:
-	text "Whoa! Danger, man."
+	text "わあ！あぶない！"
 	done
 
 CamperDeanAfterBattleText:
-	text "My #MON were"
-	line "hurt before even"
+	text "トンネルにはいるまえに"
+	line "ケガしちゃったよ。"
 
-	para "entering ROCK"
-	line "TUNNEL."
-
-	para "I'd better take"
-	line "them to a #MON"
-	cont "CENTER right away."
+	para "いそいでセンターに"
+	line "つれていこう。"
 	done
 
 PicnickerHeidiSeenText:
-	text "Have you ever been"
-	line "to a picnic?"
-
-	para "They're so much"
-	line "fun!"
+	text "ピクニックしたことは"
+	line "ある？たのしいよ！"
 	done
 
 PicnickerHeidiBeatenText:
-	text "Ohhhh!"
+	text "おおおっ！"
 	done
 
 PicnickerHeidiAfterBattleText:
-	text "We bake lots of"
-	line "goodies and share"
-
-	para "them all around."
-	line "They're delicious!"
+	text "おかしをたくさん"
+	line "やいてわけたの。"
 	done
 
 CamperSidSeenText:
-	text "Hey, you!"
-	line "Don't litter!"
+	text "おい！ぽいすてきんし！"
 	done
 
 CamperSidBeatenText:
-	text "I was just point-"
-	line "ing out…"
+	text "ちゅういしただけだぞ…"
 	done
 
 CamperSidAfterBattleText:
-	text "Sorry. You weren't"
-	line "littering. It was"
-	cont "my mistake."
+	text "ごめん かんちがいだ。"
+	line "すててなかったね。"
 	done
 
 PicnickerEdnaSeenText:
-	text "People shouldn't"
-	line "leave any litter"
-	cont "behind."
+	text "みんなでゴミは"
+	line "もちかえろうな。"
 	done
 
 PicnickerEdnaBeatenText:
-	text "Ohh… I lost…"
+	text "あっ…まけた…"
 	done
 
 PicnickerEdnaAfterBattleText:
-	text "Conserving energy"
-	line "is important, but"
-
-	para "the environment is"
-	line "even more vital."
+	text "せつでんもだいじだけど"
+	line "しぜんをまもるのもだいじ。"
 	done
 
 HikerTimSeenText:
-	text "She'll be coming"
-	line "'round MT.SILVER"
-	cont "when she comes…"
+	text "シロガネやまこえてー"
 
-	para "MT.SILVER is in"
-	line "JOHTO, right?"
+	para "シロガネやまって"
+	line "ジョウトだっけ？"
 	done
 
 HikerTimBeatenText:
-	text "I was too busy"
-	line "singing…"
+	text "うたにむちゅうで……"
 	done
 
 HikerTimAfterBattleText:
-	text "Battles are about"
-	line "concentration."
+	text "しょうぶでだいじなのは"
+	line "しゅうちゅうちからだね。"
 	done
 
 HikerSidneySeenText:
-	text "I'll tell you a"
-	line "secret."
-
-	para "But first, we"
-	line "battle!"
+	text "ひみつをおしえてあげる。"
+	line "でもさきにしょうぶね！"
 	done
 
 HikerSidneyBeatenText:
-	text "Oh, dang!"
-	line "I lost that…"
+	text "あらら しまった！"
+	line "まけちゃった……"
 	done
 
 HikerSidneyAfterBattleText:
-	text "The POWER PLANT is"
-	line "across a small"
-	cont "river."
+	text "はつでんしょはあのおがわの"
+	line "むこうにあるわよ。"
 	done
 
 Route9SignText:
-	text "ROUTE 9"
+	text "9ばんどうろ"
 
-	para "CERULEAN CITY -"
-	line "ROCK TUNNEL"
+	para "ハナダーイワヤマ"
 	done
 
 Route9_MapEvents:

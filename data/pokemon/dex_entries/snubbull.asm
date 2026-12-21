@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 200, 170 ; height, weight
+	db "ようせい@" ; species name
+	dw 6, 78 ; height (dm), weight (hg)
 
-	db   "In truth, it is a"
-	next "cowardly #MON."
-	next "It growls eagerly"
+	db   "ほんとうはとてもおくびょうな"
+	next "ポケモンである。"
+	next "ひくいこえでうなって"
 
-	page "in order to hide"
-	next "its fear from its"
-	next "opponent.@"
+	page "いかくするのは "
+	next "じぶんのこわがるきもちを"
+	next "かくすためなのだ。@"

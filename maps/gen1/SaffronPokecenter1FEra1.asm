@@ -16,18 +16,17 @@ SaffronPokecenterG1GentlemanScript:
 	jumptextfaceplayer SaffronPokecenterG1GentlemanScriptText
 
 SaffronPokecenterG1BeautyScriptText:
-	text "#MON growth"
-	line "rates differ from"
-	cont "species to"
-	cont "species."
+	text "ポケモンのしゅるいで"
+	line "せいちょうのスピードも"
+	cont "ちがうみたいだね。"
 	done
 
 SaffronPokecenterG1GentlemanScriptText:
-	text "SILPH CO. is very"
-	line "famous..."
-	para "That's why it"
-	line "attracted unwanted"
-	cont "attention."
+	text "シルフカンパニーは"
+	line "とてもゆうめいだけど……"
+	para "めたつかいしゃだから"
+	line "ねらわれるきけんも"
+	cont "おおきいんだろうね。"
 	done
 SaffronPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

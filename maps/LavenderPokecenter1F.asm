@@ -35,47 +35,34 @@ LavenderPokecenter1FYoungsterScript:
 	end
 
 LavenderPokecenter1FGentlemanText:
-	text "To the north of"
-	line "LAVENDER is ROCK"
-
-	para "TUNNEL. Go through"
-	line "it to get to the"
-	cont "POWER PLANT."
+	text "シオンのきたには"
+	line "イワヤマトンネルがあり"
+	cont "はつでんしょへつづくぞ。"
 	done
 
 LavenderPokecenter1FTeacherText:
-	text "There's a radio"
-	line "program that plays"
-	cont "# FLUTE music."
+	text "ポケモンのふえの"
+	line "ばんぐみがあるんだ。"
 
-	para "Oh? Ah, your radio"
-	line "needs an EXPN CARD"
-	cont "to tune into it."
+	para "きくにはラジオの"
+	line "かくちょうカードがね。"
 	done
 
 LavenderPokecenter1FYoungsterText:
-	text "If the POWER PLANT"
-	line "isn't running, the"
+	text "はつでんしょがとまると"
+	line "リニアもうごかない……"
 
-	para "MAGNET TRAIN won't"
-	line "run either…"
-
-	para "It also means the"
-	line "RADIO STATION"
-	cont "can't broadcast…"
+	para "ラジオきょくも"
+	line "ほうそうできない……"
 	done
 
 LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
-	text "The DIRECTOR of"
-	line "the RADIO STATION"
-	cont "sure was happy."
+	text "ラジオきょくちょうが"
+	line "うれしそうだったわ。"
 
-	para "He said they're"
-	line "back on the air"
-
-	para "because the POWER"
-	line "PLANT is running"
-	cont "smoothly again."
+	para "はつでんしょがうごいて"
+	line "ばんぐみがさいかい"
+	cont "できたんだって！"
 	done
 
 LavenderPokecenter1F_MapEvents:

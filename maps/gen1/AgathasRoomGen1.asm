@@ -61,43 +61,47 @@ AgathaG1Script:
 
 
 AgathaG1IntroText:
-	text "I am AGATHA of the"
-	line "ELITE FOUR!"
-	para "OAK's taken a lot"
-	line "of interest in"
-	cont "you, child!"
-	para "That old duff was"
-	line "once tough and"
-	cont "handsome! That was"
-	cont "decades ago!"
-	para "Now he just wants"
-	line "to fiddle with his"
-	cont "#DEX! He's"
-	cont "wrong! #MON are"
-	cont "for fighting!"
-	para "<PLAYER>! I'll show"
-	line "you how a real"
-	cont "trainer fights!"
+	text "わしは してんのうの"
+	line "キクコ じゃ！"
+	para "オーキドが おまえに"
+	line "きょうみを もって"
+	cont "おるようじゃな！"
+	para "あの おいぼれも"
+	line "むかしは つよくて"
+	cont "いいおとこ じゃった！"
+	cont "だが それも なんじゅう"
+	cont "ねんも まえのはなし！"
+	para "いまでは ずかんなぞ"
+	line "いじって ばかりじゃ！"
+	cont "ポケモンずかん など"
+	cont "まちがっておる！"
+	para "ポケモンは"
+	line "たたかうもの じゃ！"
+	para "<PLAYER>！"
+	line "ほんとうのトレーナーの"
+	cont "たたかいという ものを"
+	cont "みせて やろう！"
 	done
 
 AgathaG1WinText:
-	text "Woo-hoo! You're"
-	line "something special,"
-	cont "child!"
+	text "ほっほっ！"
+	line "おまえは とくべつな"
+	cont "こども じゃな！"
 	prompt
 
 AgathaG1AfterText:
-	text "You win! I see"
-	line "what the old duff"
-	cont "sees in you now!"
-	para "I have nothing"
-	line "else to say! Run"
-	cont "along now, child!"
+	text "おまえの かちじゃ！"
+	line "あの おいぼれが"
+	cont "おまえを みこんだ"
+	cont "わけが わかったぞ！"
+	para "もう わしからは"
+	line "いうことは ない！"
+	cont "さあ いけ こどもよ！"
 	done
 
 AgathaG1DontRunAwayText:
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "だれの こえか："
+	line "にげるな！"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
 AgathaG1WalkInMovement:

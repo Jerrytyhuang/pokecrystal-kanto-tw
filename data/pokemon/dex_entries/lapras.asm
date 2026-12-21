@@ -1,10 +1,10 @@
-	db "TRANSPORT@" ; species name
-	dw 802, 4850 ; height, weight
+	db "のりもの@" ; species name
+	dw 25, 2200 ; height (dm), weight (hg)
 
-	db   "This gentle"
-	next "#MON loves to"
-	next "give people rides"
+	db   "やさしいせいかくの"
+	next "ポケモン。ひとを"
+	next "せなかにのせるのが"
 
-	page "and provides a ve-"
-	next "ry comfortable way"
-	next "to get around.@"
+	page "だいすきで"
+	next "かいてきなうみのたびを"
+	next "たのしませてくれる。@"

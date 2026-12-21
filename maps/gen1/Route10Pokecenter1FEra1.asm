@@ -16,17 +16,15 @@ Route10PokecenterG1FisherScript:
 	jumptextfaceplayer Route10PokecenterG1FisherScriptText
 
 Route10PokecenterG1GentlemanScriptText:
-	text "The element types"
-	line "of #MON make"
-	cont "them stronger"
-	cont "than some types"
-	cont "and weaker than"
-	cont "others!"
+	text "ポケモンのタイプで"
+	line "つよいタイプと"
+	cont "よわいタイプが"
+	cont "きまるんだよ！"
 	done
 
 Route10PokecenterG1FisherScriptText:
-	text "I sold a useless"
-	line "NUGGET for ¥5000!"
+	text "いらないきんのたま"
+	line "5000円でうったよ！"
 	done
 Route10Pokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

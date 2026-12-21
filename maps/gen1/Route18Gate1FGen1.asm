@@ -42,18 +42,19 @@ Route18Gate1FG1PushMovement:
 
 
 Route18Gate1FG1ExcuseText:
-	text "You need a BICYCLE"
-	line "for CYCLING ROAD!"
+	text "すみません！"
 	done
 
 Route18Gate1FG1NeedBikeText:
-	text "CYCLING ROAD is"
-	line "all uphill from"
-	cont "here."
+	text "サイクリングロードは"
+	line "じてんしゃが"
+	cont "ひつようですよ！"
 	done
 
 Route18Gate1FG1UphillText:
-	text "Excuse me!"
+	text "ここから さきの"
+	line "サイクリングロードは"
+	cont "のぼりざか ですよ。"
 	done
 Route18Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

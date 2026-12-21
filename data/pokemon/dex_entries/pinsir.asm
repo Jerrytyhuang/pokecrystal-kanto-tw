@@ -1,10 +1,10 @@
-	db "STAGBEETLE@" ; species name
-	dw 411, 1210 ; height, weight
+	db "くわがた@" ; species name
+	dw 15, 550 ; height (dm), weight (hg)
 
-	db   "When the tempera-"
-	next "ture drops at"
-	next "night, it sleeps"
+	db   "きおんがさがるよるに"
+	next "なると きのてっぺん"
+	next "やいりくんだきのねの"
 
-	page "on treetops or"
-	next "among roots where"
-	next "it is well hidden.@"
+	page "すきまなどの"
+	next "あんぜんなばしょにかくれて"
+	next "ぐっすりねむる。@"

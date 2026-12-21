@@ -145,8 +145,8 @@ PrintText::
 
 BuenaPrintText::
 	push hl
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 	call ClearBox
 	pop hl
 	; fallthrough
@@ -397,23 +397,22 @@ PlaceCommandCharacter::
 	pop de
 	jp NextChar
 
-TMCharText::      db "TM@"
-TrainerCharText:: db "TRAINER@"
-PCCharText::      db "PC@"
-RocketCharText::  db "ROCKET@"
-PlacePOKeText::   db "POKé@"
+TMCharText::      db "わざマシン@"
+TrainerCharText:: db "トレーナー@"
+PCCharText::      db "パソコン@"
+RocketCharText::  db "ロケットだん@"
+PlacePOKeText::   db "ポケ@"
 KougekiText::     db "こうげき@"
 SixDotsCharText:: db "……@"
-EnemyText::       db "Enemy @"
-PlacePKMNText::   db "<PK><MN>@"
-PlacePOKEText::   db "<PO><KE>@"
+EnemyText::       db "てきの　@"
+PlacePKMNText::   db "ポケモン@"
+PlacePOKEText::   db "ポケ@"
 String_Space::    db " @"
-; These strings have been dummied out.
 PlaceJPRouteText::
 PlaceWatashiText::
-PlaceKokoWaText:: db "@"
-KunSuffixText::   db "@"
-ChanSuffixText::  db "@"
+PlaceKokoWaText::  db "@"
+KunSuffixText::    db "くん@"
+ChanSuffixText::   db "ちゃん@"
 
 NextLineChar::
 	pop hl
@@ -489,8 +488,8 @@ Paragraph::
 .linkbattle
 	call Text_WaitBGMap
 	call PromptButton
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	lb bc, TEXTBOX_INNERH - 1, TEXTBOX_INNERW
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 	call ClearBox
 	call UnloadBlinkingCursor
 	ld c, 20
@@ -625,6 +624,16 @@ Text_WaitBGMap::
 	ret
 
 Diacritic::
+	push af
+	push hl
+	push bc
+	ld a, b
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
+	ld [hl], a
+	pop bc
+	pop hl
+	pop af
 	ret
 
 LoadBlinkingCursor::

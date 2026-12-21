@@ -21,51 +21,39 @@ DayOfWeekSiblingsHousePokedexScript:
 	end
 
 DayOfWeekSiblingsHousePokedexText1:
-	text "There's something"
-	line "written here."
-
-	para "Read it?"
+	text "なんかもじが"
+	line "かいてある。"
+	para "よんでみる？"
 	done
 
 DayOfWeekSiblingsHousePokedexText2:
-	text "To my brothers and"
-	line "sisters:"
-
-	para "We take pride in"
-	line "serving #MON"
-	cont "trainers."
-
-	para "When trainers talk"
-	line "to you, give them"
-	cont "something useful."
-
-	para "Love,"
-	line "MONICA"
-
-	para "Keep reading?"
+	text "おとうと・いもうとたちへ"
+	para "わたしたちは"
+	line "トレーナーのやくにたつ"
+	cont "のがほこりです。"
+	para "はなしかけられたら"
+	line "べんりなどうぐを"
+	cont "あげてね。"
+	cont "みんなのあねより"
+	para "ゲツヨより"
+	para "つづきをよむ？"
 	done
 
 DayOfWeekSiblingsHousePokedexText3:
-	text "Monday, MONICA"
-	line "ROUTE 40"
-
-	para "Tuesday, TUSCANY"
-	line "ROUTE 29"
-
-	para "Wednesday, WESLEY"
-	line "LAKE OF RAGE"
-
-	para "Thursday, ARTHUR"
-	line "ROUTE 36"
-
-	para "Friday, FRIEDA"
-	line "ROUTE 32"
-
-	para "Saturday, SANTOS"
-	line "BLACKTHORN CITY"
-
-	para "Sunday, SUNNY"
-	line "ROUTE 37"
+	text "げつよう ゲツヨ"
+	line "40ばんどうろ"
+	para "かよう ヒコ"
+	line "29ばんどうろ"
+	para "すいよう ミズオ"
+	line "いかりのみずうみ"
+	para "もくよう モクコ"
+	line "36ばんどうろ"
+	para "きんよう カネオ"
+	line "32ばんどうろ"
+	para "どよう ツチオ"
+	line "フスベシティ"
+	para "にちよう ニチオ"
+	line "37ばんどうろ"
 	done
 
 DayOfWeekSiblingsHouse_MapEvents:

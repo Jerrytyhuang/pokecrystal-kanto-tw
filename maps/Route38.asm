@@ -321,153 +321,136 @@ Route38FruitTree:
 	fruittree FRUITTREE_ROUTE_38
 
 BirdKeeperTobySeenText:
-	text "Fly high into the"
-	line "sky, my beloved"
-	cont "bird #MON!"
+	text "たかくそらへとべ "
+	line "ぼくのとりポケモン"
+	cont "たちよ！"
 	done
 
 BirdKeeperTobyBeatenText:
-	text "I feel like just"
-	line "flying away now."
+	text "そのままそらへ"
+	line "とんでいきたいよ。"
 	done
 
 BirdKeeperTobyAfterBattleText:
-	text "I plan to train in"
-	line "CIANWOOD CITY to"
-
-	para "teach my #MON"
-	line "how to FLY."
+	text "タンバでしゅぎょう"
+	line "してそらをとぶを"
+	cont "おぼえさせるんだ。"
 	done
 
 SchoolboyChad1SeenText:
-	text "Let me try some-"
-	line "thing I learned"
-	cont "today."
+	text "きょうまなんだことを"
+	line "ためさせてくれ。"
 	done
 
 SchoolboyChad1BeatenText:
-	text "I didn't study"
-	line "enough, I guess."
+	text "まだべんきょうぶそく"
+	line "だったようだ。"
 	done
 
 SchoolboyChadSoManyTestsText:
-	text "I have to take so"
-	line "many tests, I"
+	text "テストがおおすぎて"
+	line "ポケモンをやるひまが"
+	cont "ないんだ。"
 
-	para "don't have much"
-	line "time for #MON."
-
-	para "So when I do get"
-	line "to play, I really"
-	cont "concentrate."
+	para "だからあそぶときは"
+	line "しゅうちゅうするぞ。"
 	done
 
 LassDana1SeenText:
-	text "You seem to be"
-	line "good at #MON."
+	text "そだてかたが"
+	line "うまそうだな。"
 
-	para "If you are, how"
-	line "about giving me"
-	cont "some advice?"
+	para "よければアドバイスを"
+	line "くれないか？"
 	done
 
 LassDana1BeatenText:
-	text "I see. So you can"
-	line "battle that way."
+	text "なるほど そういう"
+	line "たたかいかたもあるか"
 	done
 
 LassDanaMoomooMilkText:
-	text "I know something"
-	line "good!"
+	text "いいじょうほうを"
+	line "おしえてあげるわ！"
 
-	para "MOOMOO FARM's milk"
-	line "is famous for its"
-	cont "flavor."
+	para "モーモーぼくじょうの"
+	line "ミルクはおいしいのよ"
 	done
 
 BeautyValerieSeenText:
-	text "Hi! Aren't you a"
-	line "cute trainer!"
+	text "あら かわいい"
+	line "トレーナーさんね！"
 
-	para "May I see your"
-	line "#MON?"
+	para "ポケモンをみせて"
+	line "もらえるかしら？"
 	done
 
 BeautyValerieBeatenText:
-	text "I'm glad I got to"
-	line "see your #MON!"
+	text "あなたのポケモンに"
+	line "あえてうれしかったわ"
 	done
 
 BeautyValerieAfterBattleText:
-	text "When I see #-"
-	line "MON, it seems to"
-	cont "soothe my nerves."
+	text "ポケモンをみると"
+	line "きもちがおちつくのよ"
+	cont "かいがいにもいったし"
 	done
 
 SailorHarrySeenText:
-	text "I've been over-"
-	line "seas, so I know"
-
-	para "about all sorts of"
-	line "#MON!"
+	text "いろんなポケモンに"
+	line "くわしいんだぞ！"
+	cont "きみのつよさは"
 	done
 
 SailorHarryBeatenText:
-	text "Your skill is"
-	line "world class!"
+	text "せかいクラスだな！"
+	line "せかいじゅうのひとが"
 	done
 
 SailorHarryAfterBattleText:
-	text "All kinds of peo-"
-	line "ple around the"
-
-	para "world live happily"
-	line "with #MON."
+	text "ポケモンとたのしく"
+	line "くらしているんだ。"
+	cont "わたしたちきれいで"
+	cont "すてきでしょ？"
 	done
 
 BeautyOliviaSeenText:
-	text "Don't you think my"
-	line "#MON and I are"
-	cont "beautiful?"
+	text "まいにちモーモー"
+	line "ミルクをのんでるの。"
 	done
 
 BeautyOliviaBeatenText:
-	text "We drink MOOMOO"
-	line "MILK every day."
+	text "びようにもけんこうに"
+	line "もいいんだけど"
 	done
 
 BeautyOliviaAfterBattleText:
-	text "MOOMOO MILK is"
-	line "good for beauty"
+	text "１ぽんずつしか"
+	line "うってくれないのよね"
 
-	para "and health, but"
-	line "inconveniently,"
-
-	para "they only sell a"
-	line "bottle at a time."
+	para "３８ばんどうろ"
+	line "アサギーエンジュ"
 	done
 
 Route38SignText:
-	text "ROUTE 38"
+	text "おとくなけいじばん"
 
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
+	para "ポケモンがしんか"
 	done
 
 Route38TrainerTipsText:
-	text "TRAINER TIPS"
+	text "しそうになったら"
 
-	para "If a #MON is"
-	line "trying to evolve,"
-	cont "you can stop it."
+	para "とめられるぞ。"
+	line "しんかのとちゅうに"
+	cont "ビーボタンをおすんだ。"
 
-	para "Press the B But-"
-	line "ton during evolu-"
-	cont "tion."
+	para "ポケモンがおどろいて"
+	line "しんかをやめるぞ。"
+	cont "。"
 
-	para "That startles the"
-	line "#MON and stops"
-	cont "its evolution."
+	para "おぼえておこう。"
+	line "さあ すすもう！"
 	done
 
 Route38_MapEvents:

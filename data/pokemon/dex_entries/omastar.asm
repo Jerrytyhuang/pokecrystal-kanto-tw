@@ -1,10 +1,10 @@
-	db "SPIRAL@" ; species name
-	dw 303, 770 ; height, weight
+	db "うずまき@" ; species name
+	dw 10, 350 ; height (dm), weight (hg)
 
-	db   "Its heavy shell"
-	next "allowed it to"
-	next "reach only nearby"
+	db   "からがおもすぎたため "
+	next "すぐちかくのえものしか"
+	next "つかまえられなかった。"
 
-	page "food. This could"
-	next "be the reason it"
-	next "is extinct.@"
+	page "それがぜつめつしてしまった"
+	next "ほんとうのりゆうなのだと"
+	next "かんがえられている。@"

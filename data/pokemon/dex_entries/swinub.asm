@@ -1,10 +1,10 @@
-	db "PIG@" ; species name
-	dw 104, 140 ; height, weight
+	db "いのぶた@" ; species name
+	dw 4, 65 ; height (dm), weight (hg)
 
-	db   "It uses the tip of"
-	next "its nose to dig"
-	next "for food. Its nose"
+	db   "はなさきをつかってじめんの"
+	next "なかのエサをほりだす。"
+	next "とてもかたいはななので"
 
-	page "is so tough that"
-	next "even frozen ground"
-	next "poses no problem.@"
+	page "カチカチにこおった"
+	next "じめんであっても"
+	next "へいきでほりすすむ。@"

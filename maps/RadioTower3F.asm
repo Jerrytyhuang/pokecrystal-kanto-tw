@@ -155,175 +155,133 @@ RadioTower3FPokemonMusicSign:
 	jumptext RadioTower3FPokemonMusicSignText
 
 RadioTower3FSuperNerdText:
-	text "We have recordings"
-	line "of the cries of"
-
-	para "all #MON that"
-	line "have been found."
-
-	para "We must have about"
-	line "200 kinds."
+	text "みつかってるポケモンの"
+	line "なきごえをぜんぶ"
+	cont "200しゅるいろくおん"
 	done
 
 RadioTower3FGymGuideText_Rockets:
-	text "To trainers, #-"
-	line "MON are their"
-	cont "beloved partners."
-
-	para "It's terrible how"
-	line "TEAM ROCKET is"
-
-	para "trying to control"
-	line "#MON."
+	text "トレーナーにとって"
+	line "ポケモンはあいぼうだ。"
+	para "あやつろうとするなんて"
+	line "ロケットだんはひどい！"
+	cont "。"
 	done
 
 RadioTower3FGymGuideText:
-	text "We run 24 hours a"
-	line "day to broadcast"
-
-	para "entertaining pro-"
-	line "grams."
-
-	para "I'll do my best to"
-	line "run around the"
-	cont "clock too!"
+	text "24じかんねむらずに"
+	line "ほうそうしているんだ。"
+	para "ぼくもそれくらい"
+	line "がんばらないとな！"
 	done
 
 RadioTower3FCooltrainerFPleaseSaveDirectorText:
-	text "The TEAM ROCKET"
-	line "boss has locked"
-	cont "himself in."
-
-	para "But the DIRECTOR"
-	line "can open it."
-
-	para "He's up on the"
-	line "fifth floor."
-
-	para "Please save him!"
+	text "ロケットだんのボスが"
+	line "なかにとじこもってる。"
+	para "きょくちょうがあけかた"
+	line "をしってる。５かいだ。"
+	para "たすけてあげてくれ！"
 	done
 
 RadioTower3FCooltrainerFIsDirectorSafeText:
-	text "Is the DIRECTOR"
-	line "safe?"
+	text "きょくちょうはぶじか？"
 	done
 
 RadioTower3FCooltrainerFYoureMyHeroText:
-	text "Thank you!"
-	line "You're my hero!"
-
-	para "This is a token of"
-	line "my appreciation."
+	text "ありがとう！きみは"
+	line "えいゆうだよ！"
+	para "これがおれいだ。"
 	done
 
 RadioTower3FCooltrainerFItsSunnyDayText:
-	text "It's SUNNY DAY."
-	line "It powers up fire-"
-	cont "type moves for a"
-	cont "while."
+	text "にほんばれだ。しばらく"
+	line "ほのおタイプのわざの"
+	cont "いりょくがあがるんだ。"
 	done
 
 RadioTower3FCooltrainerFYouWereMarvelousText:
-	text "You were simply"
-	line "marvelous!"
+	text "さっきはかっこよかった"
 	done
 
 GruntM7SeenText:
-	text "I've been given"
-	line "strict orders."
-
-	para "I'm to crush any-"
-	line "one who challenges"
-	cont "TEAM ROCKET!"
+	text "ロケットだんにさからう"
+	line "やつはぜんぶつぶせって"
+	cont "めいれいされてんだ！"
 	done
 
 GruntM7BeatenText:
-	text "What?!"
+	text "なんだってーっ？！"
 	done
 
 GruntM7AfterBattleText:
-	text "I failed in my"
-	line "duties…"
-
-	para "I'll be docked pay"
-	line "for this…"
+	text "しっぱいした……きゅう"
+	line "りょうをへらされる……"
 	done
 
 GruntM8SeenText:
-	text "It feels great"
-	line "ordering #MON"
-	cont "to commit crimes."
+	text "ポケモンでわるさを"
+	line "するのはさいこうだな。"
 	done
 
 GruntM8BeatenText:
-	text "You're kidding!"
+	text "じょうだんじゃないぞ！"
 	done
 
 GruntM8AfterBattleText:
-	text "I feel lousy over"
-	line "losing!"
-
-	para "Darn it! I hate"
-	line "useless #MON!"
+	text "まけるのはいやだ！"
+	line "くそっ！つかえない"
+	cont "ポケモンだいきらいだ！"
 	done
 
 GruntM9SeenText:
-	text "Why did the shut-"
-	line "ter open? Did you"
-
-	para "have something to"
-	line "do with this?"
+	text "シャッターがあいてる？"
+	line "まさかおまえのしわざ"
+	cont "なのか？"
 	done
 
 GruntM9BeatenText:
-	text "I'm done for!"
+	text "おわりだ……"
 	done
 
 GruntM9AfterBattleText:
-	text "What?! You made it"
-	line "past our men in"
-	cont "the UNDERGROUND?"
-
-	para "How could you?"
+	text "なにい？ちかのなかま"
+	line "までたおしたってのか？"
+	cont "うそだろ？"
 	done
 
 ScientistMarcSeenText:
-	text "An unknown child"
-	line "wandering here?"
-
-	para "Who are you?"
+	text "しらないこどもが"
+	line "うろうろするな。だれだ"
+	cont "？"
 	done
 
 ScientistMarcBeatenText:
-	text "Tch! I took you"
-	line "too lightly!"
+	text "ちっ！あまくみたぜ！"
 	done
 
 ScientistMarcAfterBattleText:
-	text "Bwahahaha…"
-
-	para "I can transmit as"
-	line "strong a signal as"
-	cont "I need from here."
+	text "プハハッ……"
+	para "ここからならいくらでも"
+	line "つよいでんぱを"
+	cont "だせるんだぜ！"
 	done
 
 RadioTower3FCardKeySlotText:
-	text "It's the CARD KEY"
-	line "slot."
+	text "カードキーのさしぐちだ"
 	done
 
 InsertedTheCardKeyText:
-	text "<PLAYER> inserted"
-	line "the CARD KEY."
+	text "<PLAYER>はカードキーを"
+	line "さしこんだ！"
 	done
 
 RadioTower3FPersonnelSignText:
-	text "3F PERSONNEL"
+	text "３かい じんじぶ"
 	done
 
 RadioTower3FPokemonMusicSignText:
-	text "#MON MUSIC with"
-	line "Host DJ BEN"
+	text "ポケモンミュージック"
+	para "パーソナリティ セージ"
 	done
 
 RadioTower3F_MapEvents:

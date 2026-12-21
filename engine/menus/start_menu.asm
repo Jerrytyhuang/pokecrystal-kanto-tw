@@ -186,47 +186,47 @@ StartMenu::
 	dw StartMenu_Pokegear, .PokegearString, .PokegearDesc
 	dw StartMenu_Quit,     .QuitString,     .QuitDesc
 
-.PokedexString:  db "#DEX@"
-.PartyString:    db "#MON@"
-.PackString:     db "PACK@"
+.PokedexString:  db "ポケモンずかん@"
+.PartyString:    db "ポケモン@"
+.PackString:     db "バッグ@"
 .StatusString:   db "<PLAYER>@"
-.SaveString:     db "SAVE@"
-.OptionString:   db "OPTION@"
-.ExitString:     db "EXIT@"
-.PokegearString: db "<POKE>GEAR@"
-.QuitString:     db "QUIT@"
+.SaveString:     db "レポート@"
+.OptionString:   db "せってい@"
+.ExitString:     db "とじる@"
+.PokegearString: db "ポケギア@"
+.QuitString:     db "やめる@"
 
 .PokedexDesc:
-	db   "#MON"
-	next "database@"
+	db   "ポケモンの"
+	next "データべース@"
 
 .PartyDesc:
-	db   "Party <PKMN>"
-	next "status@"
+	db   "てもちの　ポケモンの"
+	next "じょうたい@"
 
 .PackDesc:
-	db   "Contains"
-	next "items@"
+	db   "どうぐを"
+	next "つかう　みる@"
 
 .PokegearDesc:
-	db   "Trainer's"
-	next "key device@"
+	db   "トレーナーの"
+	next "べんりグッズ@"
 
 .StatusDesc:
-	db   "Your own"
-	next "status@"
+	db   "じぶんの"
+	next "じょうたい@"
 
 .SaveDesc:
-	db   "Save your"
-	next "progress@"
+	db   "これまでの　きろくを"
+	next "のこす@"
 
 .OptionDesc:
-	db   "Change"
-	next "settings@"
+	db   "ゲームの　せっていを"
+	next "かえる@"
 
 .ExitDesc:
-	db   "Close this"
-	next "menu@"
+	db   "この　メニューを"
+	next "とじる@"
 
 .QuitDesc:
 	db   "Quit and"

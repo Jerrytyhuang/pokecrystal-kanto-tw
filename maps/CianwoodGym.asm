@@ -148,159 +148,142 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "WAHAHAH!"
+	text "わっはっは！"
 
-	para "So you've come"
-	line "this far!"
+	para "よくここまで"
+	line "たどりついたな！"
 
-	para "Let me tell you,"
-	line "I'm tough!"
+	para "さきにいっておくが"
+	line "おれはつよいぞ！"
 
-	para "My #MON will"
-	line "crush stones and"
-	cont "shatter bones!"
+	para "おれのポケモンは"
+	line "いわをもくだくぜ！"
 
-	para "Watch this!"
+	para "みていろよ！"
 	done
 
 ChuckIntroText2:
-	text "CHUCK: Urggh!"
-	line "…"
+	text "シジマ「せやあっ！」"
+	line "……"
 
-	para "Oooarrgh!"
+	para "おおおっ！"
 	done
 
 ChuckIntroText3:
-	text "There! Scared now,"
-	line "are you?"
+	text "どうだ！おどろいたか！"
 
-	para "What?"
-	line "It has nothing to"
+	para "なに？"
+	line "ポケモンにかんけいない？"
+	cont "それもそうだな！"
 
-	para "do with #MON?"
-	line "That's true!"
-
-	para "Come on. We shall"
-	line "do battle!"
+	para "よし しょうぶだ！"
 	done
 
 ChuckLossText:
-	text "Wha? Huh?"
-	line "I lost?"
+	text "え？なんだって？"
+	line "おれがまけた？"
 
-	para "How about that!"
-	line "You're worthy of"
-	cont "STORMBADGE!"
+	para "やるじゃないか！"
+	line "おまえはショックバッジ"
+	cont "にふさわしいぞ！"
 	done
 
 GetStormBadgeText:
-	text "<PLAYER> received"
-	line "STORMBADGE."
+	text "<PLAYER>は"
+	line "ショックバッジをえた"
 	done
 
 ChuckExplainBadgeText:
-	text "STORMBADGE makes"
-	line "all #MON up to"
+	text "ショックバッジで"
+	line "こうかんしたポケモンも"
+	cont "レベル70まで"
+	cont "いうことをきくぞ。"
 
-	para "L70 obey, even"
-	line "traded ones."
+	para "さらにそとでも"
+	line "そらをとぶがつかえる！"
 
-	para "It also lets your"
-	line "#MON use FLY"
-
-	para "when you're not in"
-	line "a battle."
-
-	para "Here, take this"
-	line "too!"
+	para "これももってけ！"
 	done
 
 ChuckExplainTMText:
-	text "That is DYNAMIC-"
-	line "PUNCH."
+	text "なかみは"
+	line "ばくれつパンチだ。"
 
-	para "It doesn't always"
-	line "hit, but when it"
-
-	para "does, it causes"
-	line "confusion!"
+	para "あたりにくいが"
+	line "あたればあいてを"
+	cont "こんらんさせられるぞ！"
 	done
 
 ChuckAfterText:
-	text "WAHAHAH! I enjoyed"
-	line "battling you!"
+	text "わっはっは！"
+	line "あついしょうぶだったぜ！"
 
-	para "But a loss is a"
-	line "loss!"
+	para "まけはまけだ。"
+	line "！"
 
-	para "From now on, I'm"
-	line "going to train 24"
-	cont "hours a day!"
+	para "きょうからおれは"
+	line "1か24じかんしゅぎょうするぞ"
 	done
 
 BlackbeltYoshiSeenText:
-	text "My #MON and I"
-	line "are bound togeth-"
-	cont "er by friendship."
+	text "おれとポケモンには"
+	line "かたいきずながある。"
 
-	para "Our bond will"
-	line "never be broken!"
+	para "このきずなはぜったいに"
+	line "くだけやしない！"
 	done
 
 BlackbeltYoshiBeatenText:
-	text "This isn't real!"
+	text "しんじられん！"
 	done
 
 BlackbeltYoshiAfterText:
-	text "You seem to have a"
-	line "strong bond with"
-	cont "your #MON too!"
+	text "おまえとポケモンにも"
+	line "つよいきずながあるよう"
+	cont "だな！"
 	done
 
 BlackbeltLaoSeenText:
-	text "We martial artists"
-	line "fear nothing!"
+	text "おれたちかくとうかに"
+	line "おそれるものなし！"
 	done
 
 BlackbeltLaoBeatenText:
-	text "That's shocking!"
+	text "なんたるしょうげき！"
 	done
 
 BlackbeltLaoAfterText:
-	text "Fighting #MON"
-	line "are afraid of psy-"
-	cont "chics…"
+	text "かくとうタイプは"
+	line "エスパーがにがてだ……"
 	done
 
 BlackbeltNobSeenText:
-	text "Words are useless."
-	line "Let your fists do"
-	cont "the talking!"
+	text "もんどうむよう。"
+	line "こぶしでかたりあおうぜ！"
 	done
 
 BlackbeltNobBeatenText:
-	text "…"
+	text "……"
 	done
 
 BlackbeltNobAfterText:
-	text "I lost! "
-	line "I'm speechless!"
+	text "まけた！"
+	line "もんくなしだ！"
 	done
 
 BlackbeltLungSeenText:
-	text "My raging fists"
-	line "will shatter your"
-	cont "#MON!"
+	text "おれのてっけんが"
+	line "おまえをふんさいするぜ！"
 	done
 
 BlackbeltLungBeatenText:
-	text "I got shattered!"
+	text "ぎゃくにくだかれた！"
 	done
 
 BlackbeltLungAfterText:
-	text "My #MON lost…"
-	line "My… my pride is"
-	cont "shattered…"
+	text "ポケモンもまけた…"
+	line "おれのプライドも"
+	cont "こなごなだ……"
 	done
 
 CianwoodGym_MapEvents:

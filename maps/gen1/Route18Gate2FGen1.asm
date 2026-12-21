@@ -15,23 +15,21 @@ Route18Gate2FG1RightBinoculars:
 	jumptext Route18Gate2FG1RightBinocularsText
 
 Route18Gate2FG1CookScriptText:
-	text "Some people ride"
-	line "dangerously on"
-	cont "Cycling Road."
+	text "サイクリングロードで"
+	line "あぶない はしりかたを"
+	cont "するひとが いるわね。"
 	done
 
 Route18Gate2FG1LeftBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "PALLET TOWN is in"
-	line "the west!"
+	text "ぼうえんきょうを のぞいた。"
+	para "マサラタウンは"
+	line "にしに ある！"
 	done
 
 Route18Gate2FG1RightBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "There are people"
-	line "swimming!"
+	text "ぼうえんきょうを のぞいた。"
+	para "だれかが"
+	line "およいでいる！"
 	done
 Route18Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

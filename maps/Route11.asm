@@ -64,43 +64,39 @@ Route11HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 YoungsterOwenSeenText:
-	text "There's no cheat-"
-	line "ing in #MON."
+	text "しょうぶで ずるは"
+	line "ダメ だぞ！"
 
-	para "Let's keep it fair"
-	line "and square!"
+	para "どうどうと"
+	line "しょうぶ しようぜ！"
 	done
 
 YoungsterOwenBeatenText:
-	text "Huh? How did this"
-	line "happen?"
+	text "あれ？ どうして"
+	line "こうなった んだ？"
 	done
 
 YoungsterOwenAfterBattleText:
-	text "I fought fair and"
-	line "square with honor."
+	text "どうどうと"
+	line "たたかった さ。"
 
-	para "I don't regret"
-	line "this at all."
+	para "くいは ないぜ！"
 	done
 
 YoungsterJasonSeenText:
-	text "It itches and"
-	line "tickles a bit when"
-
-	para "I wear shorts in"
-	line "the grass."
+	text "たんパンで くさむらに"
+	line "はいると チクチク"
+	cont "するな。"
 	done
 
 YoungsterJasonBeatenText:
-	text "Aiyaaah!"
-	line "I got stomped!"
+	text "うわああ！"
+	line "やられた ぜ！"
 	done
 
 YoungsterJasonAfterBattleText:
-	text "I'm going to catch"
-	line "more #MON in"
-	cont "the grass."
+	text "くさむらで もっと"
+	line "つかまえて くるぞ！"
 	done
 
 PsychicHermanSeenText:
@@ -114,33 +110,32 @@ PsychicHermanBeatenText:
 PsychicHermanAfterBattleText:
 	text "…"
 
-	para "I lost while I had"
-	line "my eyes closed…"
+	para "めを とじたまま"
+	line "まけちまった…"
 	done
 
 PsychicFidelSeenText:
-	text "I can see it…"
+	text "みえた ぞ…"
 
-	para "Everything to see"
-	line "about you…"
+	para "きみの ことが"
+	line "すべて みえた…"
 	done
 
 PsychicFidelBeatenText:
-	text "I couldn't foresee"
-	line "your power…"
+	text "ここまで つよいとは"
+	line "おもわなかった…"
 	done
 
 PsychicFidelAfterBattleText:
-	text "Strength in con-"
-	line "viction…"
+	text "しんじる ちから…"
 
-	para "You're strong be-"
-	line "cause you believe"
-	cont "in your #MON."
+	para "ポケモンをしんじるから"
+	line "こんなに つよい"
+	cont "んだな。"
 	done
 
 Route11SignText:
-	text "ROUTE 11"
+	text "11ばん どうろ"
 	done
 
 Route11_MapEvents:

@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 204, 90 ; height, weight
+	db "フラワー@" ; species name
+	dw 7, 40 ; height (dm), weight (hg)
 
-	db   "If it notices"
-	next "anything that"
-	next "moves, it"
+	db   "まわりでうごくものに"
+	next "きづくとすぐに"
+	next "ツルをのばして"
 
-	page "immediately flings"
-	next "its vine at the"
-	next "object.@"
+	page "そのあいてに"
+	next "いきおいよくうちつけ"
+	next "こうげきをする。@"

@@ -166,124 +166,103 @@ OlivineCityPlayerStepsAsideBottomMovement:
 	step_end
 
 OlivineCityRivalText:
-	text "…"
+	text "……"
 
-	para "You again?"
+	para "またおまえか？"
 
-	para "There's no need to"
-	line "panic. I don't"
+	para "ビビるな おまえなど"
+	line "あいてにするきもない。"
 
-	para "bother with wimps"
-	line "like you."
+	para "よわいといえばここの"
+	line "ジムリーダーはいま"
+	cont "ここにはいないぞ。"
 
-	para "Speaking of weak-"
-	line "lings, the city's"
+	para "とうだいでびょうきの"
+	line "ポケモンをかいほう"
+	cont "しているらしい。"
 
-	para "GYM LEADER isn't"
-	line "here."
+	para "フン！くだらない！"
+	line "びょうきのポケモンは"
+	cont "にがしてしまえばいい！"
 
-	para "Supposedly taking"
-	line "care of a sick"
+	para "たたかえないポケモンに"
+	line "かちなんてないんだ！"
 
-	para "#MON at the"
-	line "LIGHTHOUSE."
+	para "おまえもとうだいで"
+	line "きたえてきたらどうだ？"
 
-	para "Humph! Boo-hoo!"
-	line "Just let sick"
-	cont "#MON go!"
-
-	para "A #MON that"
-	line "can't battle is"
-	cont "worthless!"
-
-	para "Why don't you go"
-	line "train at the"
-	cont "LIGHTHOUSE?"
-
-	para "Who knows. It may"
-	line "make you a bit"
-	cont "less weak!"
+	para "すこしはまともに"
+	line "なるかもしれないぞ！"
 	done
 
 OlivineCitySailor1Text:
-	text "Dark roads are"
-	line "dangerous at"
-	cont "night."
+	text "よるのくらいみちも"
+	line "あぶないけれど"
 
-	para "But in the pitch-"
-	line "black of night,"
+	para "まっくらなよるのうみは"
+	line "もっときけんなのよ！"
 
-	para "the sea is even"
-	line "more treacherous!"
-
-	para "Without the beacon"
-	line "of the LIGHTHOUSE"
-
-	para "to guide it, no"
-	line "ship can sail."
+	para "とうだいのひかりが"
+	line "みちをしめさないと"
+	cont "ふねはぜんぜん"
+	cont "すすめないのよ。"
 	done
 
 OlivineCityStandingYoungsterPokegearText:
-	text "That thing you"
-	line "have--it's a #-"
-	cont "GEAR, right? Wow,"
-	cont "that's cool."
+	text "それって……"
+	line "ポケギアじゃない？"
+	cont "わあ かっこいいな！"
 	done
 
 OlivineCityStandingYoungsterPokedexText:
-	text "Wow, you have a"
-	line "#DEX!"
+	text "うわあ ずかんを"
+	line "もってるんだね！"
 
-	para "That is just so"
-	line "awesome."
+	para "すごいなあ！"
 	done
 
 OlivineCitySailor2Text:
-	text "The sea is sweet!"
+	text "うみはいいなあ！"
 
-	para "Sunsets on the sea"
-	line "are marvelous!"
+	para "うみにしずむゆうひは"
+	line "みとれちゃうよな！"
 
-	para "Sing with me! "
-	line "Yo-ho! Blow the"
-	cont "man down!…"
+	para "いっしょにうたおう！"
+	line "ヨーホー！なみをこえ…"
 	done
 
 OlivineCitySignText:
-	text "OLIVINE CITY"
+	text "アサギシティ"
 
-	para "The Port Closest"
-	line "to Foreign Lands"
+	para "がいこくにいちばん"
+	line "ちかいみなとまち"
 	done
 
 OlivineCityPortSignText:
-	text "OLIVINE PORT"
-	line "FAST SHIP PIER"
+	text "アサギこう"
+	line "こうそくせんのりば"
 	done
 
 OlivineGymSignText:
-	text "OLIVINE CITY"
-	line "#MON GYM"
-	cont "LEADER: JASMINE"
+	text "アサギシティジム"
+	line "リーダー：ミカン"
 
-	para "The Steel-Clad"
-	line "Defense Girl"
+	para "てっぺきのガードガール"
 	done
 
 OlivineLighthouseSignText:
-	text "OLIVINE LIGHTHOUSE"
-	line "Also known as the"
-	cont "GLITTER LIGHTHOUSE"
+	text "アサギのとうだい"
+	line "かがやくとうだい"
 	done
 
 OlivineCityBattleTowerSignText:
-	text "BATTLE TOWER AHEAD"
-	line "Opening Now!"
+	text "このさきバトルタワー"
+	line "オープンちゅう！"
 	done
 
 OlivineCityBattleTowerSignText_NotYetOpen: ; unreferenced
 ; originally shown when the Battle Tower was closed
-	text "BATTLE TOWER AHEAD"
+	text "このさきバトルタワー"
 	done
 
 OlivineCity_MapEvents:

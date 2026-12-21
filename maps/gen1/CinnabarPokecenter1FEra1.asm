@@ -16,24 +16,24 @@ CinnabarPokecenterG1GentlemanScript:
 	jumptextfaceplayer CinnabarPokecenterG1GentlemanScriptText
 
 CinnabarPokecenterG1CooltrainerFScriptText:
-	text "You can cancel"
-	line "evolution."
-	para "When a #MON is"
-	line "evolving, you can"
-	cont "stop it and leave"
-	cont "it the way it is."
-	para "That's a training"
-	line "technique, too."
+	text "しんかキャンセルって"
+	para "しってる？"
+	line " "
+	cont "ポケモンの すがたが"
+	cont "かわらないんだ。"
+	para "そだてる テクニックさ"
+	line "。"
 	done
 
 CinnabarPokecenterG1GentlemanScriptText:
-	text "Do you have any"
-	line "friends?"
-	para "#MON you get"
-	line "in trades grow"
-	cont "very quickly."
-	para "I think it's"
-	line "worth a try!"
+	text "きみは"
+	line "ともだちが いるかい？"
+	para "こうかんした ポケモンは"
+	line "はやく そだつって"
+	cont "うわさだよ。"
+	para "ためしてみる かちが"
+	line "ありそうだな。"
+	cont "。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

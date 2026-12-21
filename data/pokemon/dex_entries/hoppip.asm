@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 104, 10 ; height, weight
+	db "わたくさ@" ; species name
+	dw 4, 5 ; height (dm), weight (hg)
 
-	db   "It can be carried"
-	next "away on even the"
-	next "gentlest breeze."
+	db   "ほんのわずかな"
+	next "かぜがふくだけで"
+	next "ながされてしまう。"
 
-	page "It may even float"
-	next "all the way to the"
-	next "next town.@"
+	page "ときにはとなりの"
+	next "まちまで"
+	next "とばされるのだ。@"

@@ -1,10 +1,10 @@
-	db "HIBERNANT@" ; species name
-	dw 511, 2770 ; height, weight
+	db "とうみん@" ; species name
+	dw 18, 1258 ; height (dm), weight (hg)
 
-	db   "Although it has a"
-	next "large body, it is"
-	next "quite skilled at"
+	db   "おおきくどっしりした"
+	next "からだをしているが "
+	next "きのぼりがとてもとくい。"
 
-	page "climbing trees. It"
-	next "eats and sleeps in"
-	next "the treetops.@"
+	page "いつもこういきのうえで"
+	next "エサをたべたり"
+	next "ねむったりしている。@"

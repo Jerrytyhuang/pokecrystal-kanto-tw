@@ -11,10 +11,10 @@ Route15Gate1FG1GuardScript:
 	jumptextfaceplayer Route15Gate1FG1GuardScriptText
 
 Route15Gate1FG1GuardScriptText:
-	text "Are you working on"
-	line "a #DEX?"
-	para "PROF.OAK's AIDE"
-	line "came by here."
+	text "ずかんを"
+	line "つくってるの？"
+	para "オーキドはかせの じょてが"
+	line "ここに きたよ。"
 	done
 Route15Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

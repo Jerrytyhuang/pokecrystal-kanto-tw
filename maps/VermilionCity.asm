@@ -124,145 +124,127 @@ VermilionCityHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_VERMILION_CITY_HIDDEN_FULL_HEAL
 
 VermilionCityTeacherText:
-	text "VERMILION PORT is"
-	line "KANTO's seaside"
-	cont "gateway."
+	text "クチバみなとは"
+	line "カントーのうみのいりぐち。"
 
-	para "Luxury liners from"
-	line "around the world"
-	cont "dock here."
+	para "せかいじゅうから"
+	line "ごうかなふねが"
+	cont "よってくるんだ。"
 	done
 
 VermilionMachopOwnerText:
-	text "My #MON is"
-	line "preparing the land"
-	cont "for construction."
+	text "ポケモンと"
+	line "とちをならしてるんだ。"
 
-	para "But I have no"
-	line "money to start the"
-	cont "project…"
+	para "でもおかねがなくて"
+	line "まだたてられない……"
 	done
 
 VermilionMachopText1:
-	text "MACHOP: Guooh"
-	line "gogogoh!"
+	text "ワンリキー：グオオー！"
 	done
 
 VermilionMachopText2:
-	text "A MACHOP is growl-"
-	line "ing while stomping"
-	cont "the ground flat."
+	text "ワンリキーがほえながら"
+	line "じめんをふみならして"
+	cont "いる。"
 	done
 
 VermilionCitySuperNerdText:
-	text "There are eight"
-	line "GYMS in KANTO."
+	text "カントーのジムは8こ。"
 
-	para "That big building"
-	line "is VERMILION's"
-	cont "#MON GYM."
+	para "あのおおきいたてものが"
+	line "クチバジムだよ。"
 	done
 
 VermilionCitySnorlaxSleepingText:
-	text "SNORLAX is snoring"
-	line "peacefully…"
+	text "カビゴンがきもちよさ"
+	line "にいびきをかいている…"
 	done
 
 VermilionCityRadioNearSnorlaxText:
-	text "The #GEAR was"
-	line "placed near the"
-	cont "sleeping SNORLAX…"
+	text "ポケギアをねている"
+	line "カビゴンにちかづけた…"
 
-	para "…"
+	para "……"
 
-	para "SNORLAX woke up!"
+	para "カビゴンがめをさました"
 	done
 
 VermilionCityBadgeGuyTrainerText:
-	text "Skilled trainers"
-	line "gather in KANTO."
+	text "カントーにはつよい"
+	line "トレーナーがたくさん。"
 
-	para "GYM LEADERS are"
-	line "especially strong."
+	para "リーダーたちは"
+	line "とくにつよいぞ。"
 
-	para "They won't be easy"
-	line "to defeat."
+	para "かつのは"
+	line "かんたんじゃない。"
 	done
 
 VermilionCityBadgeGuySomeBadgesText:
-	text "You've started to"
-	line "collect KANTO GYM"
-	cont "BADGES?"
+	text "カントーのバッジは"
+	line "もうあつめはじめたか"
+	cont "い？"
 
-	para "Don't you agree"
-	line "that the trainers"
-	cont "here are tough?"
+	para "ここのトレーナーは"
+	line "みんなつよいだろ？"
 	done
 
 VermilionCityBadgeGuyMostBadgesText:
-	text "I guess you'll be"
-	line "finished with your"
+	text "すぐにぜんぶの"
+	line "カントーのジムを"
+	cont "せいはしそうだな。"
 
-	para "conquest of KANTO"
-	line "GYMS soon."
-
-	para "Let me know if"
-	line "you get all eight"
-	cont "BADGES."
+	para "8こあつめたら"
+	line "またおしえてくれよ。"
 	done
 
 VermilionCityBadgeGuyAllBadgesText:
-	text "Congratulations!"
+	text "おめでとう！"
 
-	para "You got all the"
-	line "KANTO GYM BADGES."
+	para "カントーのバッジを"
+	line "ぜんぶあつめたんだな！"
 
-	para "I've got a reward"
-	line "for your efforts."
+	para "どりょくをたたえて"
+	line "ごほうびをやろう！"
 	done
 
 VermilionCityBadgeGuyBattleEdgeText:
-	text "Having a variety"
-	line "of #MON types"
+	text "いろんなタイプの"
+	line "ポケモンをそだてると"
+	cont "ゆうりになるぞ。"
 
-	para "should give you an"
-	line "edge in battle."
-
-	para "I'm sure the KANTO"
-	line "GYM BADGES will"
-	cont "help you."
+	para "カントーのバッジも"
+	line "きっとやくだつさ。"
 	done
 
 VermilionCitySignText:
-	text "VERMILION CITY"
+	text "クチバシティ"
 
-	para "The Port of"
-	line "Exquisite Sunsets"
+	para "ゆうやけのみえるみなと"
 	done
 
 VermilionGymSignText:
-	text "VERMILION CITY"
-	line "#MON GYM"
-	cont "LEADER: LT.SURGE"
+	text "クチバシティジム"
+	line "リーダー：マチス"
 
-	para "The Lightning"
-	line "American"
+	para "イナズマアメリカン！"
 	done
 
 PokemonFanClubSignText:
-	text "#MON FAN CLUB"
+	text "ポケモンだいすきクラブ"
 
-	para "All #MON Fans"
-	line "Welcome!"
+	para "ポケモンずきなら"
+	line "だれでもかんげい！"
 	done
 
 VermilionCityDiglettsCaveSignText:
-	text "DIGLETT'S CAVE"
+	text "ディグダのあな"
 	done
 
 VermilionCityPortSignText:
-	text "VERMILION PORT"
-	line "ENTRANCE"
+	text "クチバこういりぐち"
 	done
 
 VermilionCity_MapEvents:

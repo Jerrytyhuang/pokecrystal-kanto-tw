@@ -1,10 +1,10 @@
-	db "BUTTERFLY@" ; species name
-	dw 307, 710 ; height, weight
+	db "ちょうちょ@" ; species name
+	dw 11, 320 ; height (dm), weight (hg)
 
-	db   "It flits from"
-	next "flower to flower,"
-	next "collecting honey."
+	db   "はなばたけを"
+	next "ひらひらとびまわり"
+	next "みつをあつめる。"
 
-	page "It can even"
-	next "identify distant"
-	next "flowers in bloom.@"
+	page "とおくにさいている"
+	next "はなでも"
+	next "みつけだせるのだ。@"

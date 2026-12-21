@@ -1,10 +1,10 @@
-	db "JELLYFISH@" ; species name
-	dw 211, 1000 ; height, weight
+	db "くらげ@" ; species name
+	dw 9, 455 ; height (dm), weight (hg)
 
-	db   "As it floats along"
-	next "on the waves, it"
-	next "uses its toxic"
+	db   "なみにゆられてうみのうえを"
+	next "ただよいながら "
+	next "どくのあるふれてで"
 
-	page "feelers to stab"
-	next "anything it"
-	next "touches.@"
+	page "うっかりふれたものを"
+	next "つきさしてしまい "
+	next "しびれさせる。@"

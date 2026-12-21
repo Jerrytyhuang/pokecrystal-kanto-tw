@@ -11,9 +11,8 @@ UndergroundPathRoute8G1GirlScript:
 	jumptextfaceplayer UndergroundPathRoute8G1GirlScriptText
 
 UndergroundPathRoute8G1GirlScriptText:
-	text "The dept. store in"
-	line "CELADON has a"
-	cont "great selection!"
+	text "タマムシのデパートは"
+	line "しなぞろえがすごいよ！"
 	done
 UndergroundPathRoute8Gen1_MapEvents:
 	db 0, 0 ; filler

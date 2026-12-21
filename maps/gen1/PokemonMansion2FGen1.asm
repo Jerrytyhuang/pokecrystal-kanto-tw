@@ -75,49 +75,48 @@ PokemonMansion2FG1Redraw:
 
 
 TrainerPokemonMansion2FG1ASeenText:
-	text "I can't get out!"
-	line "This old place is"
-	cont "one big puzzle!"
+	text "でられない！"
+	line "この ふるい やしきは"
+	cont "まるで めいろだ！"
 	done
 
 TrainerPokemonMansion2FG1ABeatenText:
-	text "Oh no!"
-	line "My bag of loot!"
+	text "そんなあ！"
+	line "オレの おたからが！"
 	done
 
 TrainerPokemonMansion2FG1AAfterText:
-	text "Switches open and"
-	line "close alternating"
-	cont "sets of doors!"
+	text "スイッチで ドアが"
+	line "あいたり とじたり"
+	cont "するんだぜ！"
 	done
 
 PokemonMansion2FG1Diary1ScriptText:
-	text "Diary: July 5"
-	line "Guyana,"
-	cont "South America"
-	para "A new #MON was"
-	line "discovered deep in"
-	cont "the jungle."
+	text "にっき：7がつ 5か"
+	line "みなみアメリカ ギアナ"
+	para "ジャングルの おくちで"
+	line "あたらしい ポケモンを"
+	cont "はっけん した。"
 	done
 
 PokemonMansion2FG1Diary2ScriptText:
-	text "Diary: July 10"
-	line "We christened the"
-	cont "newly discovered"
-	cont "#MON, MEW."
+	text "にっき：7がつ 10か"
+	line "あたらしく みつけた"
+	cont "ポケモンに ミュウと"
+	cont "なづけた。"
 	done
 
 PokemonMansion2FG1SwitchText:
-	text "A secret switch!"
-	para "Press it?"
+	text "ひみつの スイッチ！"
+	para "おして みますか？"
 	done
 
 PokemonMansion2FG1SwitchPressedText:
-	text "Who wouldn't?"
+	text "おさずに いられるか！"
 	done
 
 PokemonMansion2FG1SwitchNotPressedText:
-	text "Not quite yet!"
+	text "やめとこう！"
 	done
 PokemonMansion2FGen1_MapEvents:
 	db 0, 0 ; filler

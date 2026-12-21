@@ -1,10 +1,10 @@
-	db "SCUFFLE@" ; species name
-	dw 204, 460 ; height, weight
+	db "けんか@" ; species name
+	dw 7, 210 ; height (dm), weight (hg)
 
-	db   "To brush up on its"
-	next "fighting skills,"
-	next "it will challenge"
+	db   "じぶんのかくとうわざを"
+	next "もっときたえるため "
+	next "あいてがだれであろうと"
 
-	page "anyone. It has a"
-	next "very strong com-"
-	next "petitive spirit.@"
+	page "すすんでたたかいをいどむ。"
+	next "まけずきらいでとうしが"
+	next "とてもつよい。@"

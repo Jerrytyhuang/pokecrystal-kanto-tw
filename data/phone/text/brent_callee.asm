@@ -1,79 +1,74 @@
 BrentAnswerPhoneText:
-	text "Yes? @"
+	text "もしもし？@"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	para "ああ <PLAYER>か。"
+	line "なにかようかい？"
 	done
 
 BrentAnswerPhoneDayText:
-	text "Yes? @"
+	text "もしもし？@"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	para "ああ <PLAYER>か。"
+	line "なにかようかい？"
 	done
 
 BrentAnswerPhoneNiteText:
-	text "Yes? @"
+	text "もしもし？@"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	para "ああ <PLAYER>か。"
+	line "なにかようかい？"
 	done
 
 BrentGreetText:
-	text "Hiya, <PLAYER>. How"
-	line "are you doing?"
+	text "やあ <PLAYER>"
+	line "げんきかい？"
 
-	para "Hey! It's me,"
+	para "おれだよ "
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "だよ。"
 	done
 
 BrentGreetDayText:
-	text "Hiya, <PLAYER>, how"
-	line "are you doing?"
+	text "やあ <PLAYER>"
+	line "げんきかい？"
 
-	para "Hey, it's me,"
+	para "おれだよ "
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "だよ。"
 	done
 
 BrentGreetNiteText:
-	text "Hiya, <PLAYER>, how"
-	line "are you doing?"
+	text "やあ <PLAYER>"
+	line "げんきかい？"
 
-	para "Hey, it's me,"
+	para "おれだよ "
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "だよ。"
 	done
 
 BrentGenericText:
-	text "Oh yeah, I saw you"
-	line "coming out of a"
+	text "そういえばせんじつ"
+	line "ポケモンセンターから"
+	cont "でてきたのみたぞ。"
 
-	para "#MON CENTER the"
-	line "other day."
+	para "よくかいふくさせて"
+	line "いるんだな。かんしん"
+	cont "するよ。"
 
-	para "You heal your"
-	line "#MON regularly,"
-
-	para "don't you?"
-	line "I'm impressed."
-
-	para "Heh, my @"
+	para "ふふん おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "is so tough, it"
+	line "タフだからほとんど"
 
-	para "doesn't need to go"
-	line "to #MON CENTERS"
-	cont "often. Heheh!"
+	para "センターにいかない"
+	line "んだぜ。へへっ！"
 	done

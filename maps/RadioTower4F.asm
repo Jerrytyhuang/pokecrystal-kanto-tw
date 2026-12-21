@@ -104,143 +104,115 @@ RadioTower4FStudio2Sign:
 	jumptext RadioTower4FStudio2SignText
 
 RadioTower4FFisherText:
-	text "I listened to the"
-	line "radio while I was"
-	cont "at the RUINS."
-
-	para "I heard a strange"
-	line "broadcast there."
+	text "いせきでラジオきいたら"
+	line "へんなでんぱが"
+	cont "ながれてきたんだ。"
 	done
 
 RadioTower4FDJMaryText:
-	text "MARY: Why? Why do"
-	line "I have to suffer"
-	cont "through this?"
-
-	para "MEOWTH, help me!"
+	text "クルミ：どうして？"
+	line "こんなめにあうの？"
+	cont "？"
+	para "ニャース たすけて！"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
-	text "MARY: Oh! You're"
-	line "my little savior!"
-
-	para "Will you take this"
-	line "as my thanks?"
+	text "クルミ：おお！"
+	line "ちいさなすくいぬし！"
+	para "おれいにこれを"
+	line "うけとってくれる？"
 	done
 
 RadioTower4FDJMaryText_GivePinkBow:
-	text "MARY: It's just"
-	line "right for #MON"
-
-	para "that know normal-"
-	line "type moves."
+	text "クルミ：ノーマルわざを"
+	line "つかうポケモンに"
+	cont "ぴったりよ。"
 	done
 
 RadioTower4FDJMaryText_After:
-	text "MARY: Please tune"
-	line "into me on PROF."
-
-	para "OAK'S #MON TALK"
-	line "show."
+	text "クルミ：オーキドの"
+	line "ポケモンこうざも"
+	cont "きいてね！"
 	done
 
 RadioTowerMeowthText:
-	text "MEOWTH: Meowth…"
+	text "ニャース：ニャア……"
 	done
 
 GruntM10SeenText:
-	text "You plan to rescue"
-	line "the DIRECTOR?"
-
-	para "That won't be pos-"
-	line "sible because I'm"
-	cont "going to beat you!"
+	text "きょくちょうをたすける？"
+	para "むりだね オレが"
+	line "たおしてやる！"
 	done
 
 GruntM10BeatenText:
-	text "No! Unbelievable!"
+	text "うそだ！しんじられない"
 	done
 
 GruntM10AfterBattleText:
-	text "I don't believe"
-	line "it! I was beaten!"
+	text "しんじられない！"
+	line "オレがまけるなんて！"
 	done
 
 Executivem2SeenText:
-	text "Stop! I'm known as"
-	line "the TEAM ROCKET"
-	cont "fortress!"
-
-	para "You're not taking"
-	line "another step!"
+	text "とまれ！オレさまこそ"
+	line "ロケットだんのとりでだ！"
+	para "いっぽもとおさん！"
 	done
 
 Executivem2BeatenText:
-	text "The fortress came"
-	line "down!"
+	text "とりでがおちた！"
 	done
 
 Executivem2AfterBattleText:
-	text "You've earned my"
-	line "respect, so here's"
-	cont "some advice."
-
-	para "It's not too late."
-	line "You can still turn"
-	cont "back."
+	text "みとめてやるから"
+	line "ひとつちゅうこくだ。"
+	cont "。"
+	para "いまのうちに"
+	line "ひきかえせ。"
 	done
 
 GruntF4SeenText:
-	text "Don't I think"
-	line "#MON are cute?"
-
-	para "I'll think my"
-	line "#MON are cute--"
-
-	para "after they beat"
-	line "yours!"
+	text "ポケモンがかわいいか"
+	line "だって？"
+	para "きみにかったら"
+	line "かわいいとおもって"
+	cont "あげるわ！"
 	done
 
 GruntF4BeatenText:
-	text "Oh, no! They're so"
-	line "useless!"
+	text "あーあ やくたたず！"
+	line "！"
 	done
 
 GruntF4AfterBattleText:
-	text "I love my"
-	line "beautiful self!"
-
-	para "Who cares about"
-	line "#MON?"
+	text "いちばんすきなのはじぶん！"
+	line "ポケモンなんてしらん！"
 	done
 
 ScientistRichSeenText:
-	text "Most excellent."
-
-	para "This RADIO TOWER"
-	line "will fulfill our"
-	cont "grand design."
+	text "かんぺきだ このとうで"
+	line "わたしたちのけいかくが"
+	cont "じつげんする。"
 	done
 
 ScientistRichBeatenText:
-	text "Hmmm…"
-
-	para "All grand plans"
-	line "come with snags."
+	text "うむ……"
+	para "どんなけいかくにも"
+	line "じゃまはあるものね。"
 	done
 
 ScientistRichAfterBattleText:
-	text "Do you honestly"
-	line "believe you can"
-	cont "stop TEAM ROCKET?"
+	text "ロケットだんをとめられる"
+	line "とでもおもってるの？"
 	done
 
 RadioTower4FProductionSignText:
-	text "4F PRODUCTION"
+	text "4かい せいさくぶ"
 	done
 
 RadioTower4FStudio2SignText:
-	text "4F STUDIO 2"
+	text "4かい だい2スタジオ"
 	done
 
 RadioTower4F_MapEvents:

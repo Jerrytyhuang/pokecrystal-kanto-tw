@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 607, 1320 ; height, weight
+	db "かえん@" ; species name
+	dw 20, 600 ; height (dm), weight (hg)
 
-	db   "Legendary bird"
-	next "#MON. It is"
-	next "said to migrate"
+	db   "でんせつのとりポケモン。"
+	next "はるがくるきせつになると"
+	next "あたたかいはるかぜと"
 
-	page "from the south"
-	next "along with the"
-	next "spring.@"
+	page "いっしょにみなみから"
+	next "わたってくるという"
+	next "いいつたえがある。@"

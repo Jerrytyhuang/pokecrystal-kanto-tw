@@ -1,60 +1,59 @@
 BeverlyAskNumber1Text:
-	text "Your MARILL is so"
-	line "cute and adorable!"
+	text "マリルって"
+	line "とってもかわいいわね"
 
-	para "You love #MON"
-	line "just like I do!"
+	para "あなたもポケモンが"
+	line "だいすきなのね！"
 
-	para "Want to trade"
-	line "phone numbers?"
+	para "でんわばんごうを"
+	line "おしえてくれる？"
 
-	para "Let's chat! It'll"
-	line "be so much fun!"
+	para "おはなしできたら"
+	line "きっとたのしいわ！"
 	done
 
 BeverlyAskNumber2Text:
-	text "Your MARILL is so"
-	line "cute and adorable!"
+	text "マリルって"
+	line "とってもかわいいわね"
 
-	para "We should chat, it"
-	line "will be fun."
+	para "おはなしできたら"
+	line "きっとたのしいわ。"
 
-	para "Can I have your"
-	line "phone number?"
+	para "でんわばんごう"
+	line "おしえてくれる？"
 	done
 
 BeverlyNumberAcceptedText:
-	text "To be honest, I"
-	line "want a MARILL."
+	text "しょうじきわたしもマリル"
+	line "がほしいのよ。"
 
-	para "But I make do with"
-	line "my cute SNUBBULL."
+	para "でもかわいいブルーが"
+	line "いるからまんあしね。"
 	done
 
 BeverlyNumberDeclinedText:
-	text "Oh… That's"
-	line "disappointing…"
+	text "まあ…ざんねん。"
+	line "……"
 
-	para "Goodbye, MARILL…"
+	para "バイバイ マリル…"
 	done
 
 BeverlyPhoneFullText:
-	text "Oh? Your phone's"
-	line "memory is full."
+	text "あら？でんわちょうが"
+	line "いっぱいみたいね。"
 	done
 
 BeverlyGiftText:
-	text "Oh? <PLAYER>? "
-	line "I waited here for"
+	text "あら <PLAYER>！"
+	line "まってたのよ。"
 
-	para "you. I brought you"
-	line "a little gift."
+	para "ちょっとしたおれいを"
+	line "あげるわね。"
 	done
 
 BeverlyPackFullText:
-	text "Oh?"
-	line "You have no room."
+	text "あら？バッグが"
+	line "いっぱいみたいね。"
 
-	para "Please come back"
-	line "for it later."
+	para "またあとできてね。"
 	done

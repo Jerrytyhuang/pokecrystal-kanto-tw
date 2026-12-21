@@ -1,56 +1,53 @@
 BethAskNumber1Text:
-	text "It's been a while"
-	line "since I lost…"
+	text "まけるのひさしぶり…"
 
-	para "You're very good"
-	line "at battling."
+	para "あなたとっても"
+	line "つよいのね。"
 
-	para "We should battle"
-	line "again sometime."
+	para "こんどぜったいに"
+	line "またしょうぶしましょ。"
 
-	para "By challenging a"
-	line "tough trainer like"
+	para "あなたみたいに"
+	line "つよいトレーナーと"
+	cont "たたかうとつよくなれる"
+	cont "。"
 
-	para "you, I think I can"
-	line "get better too."
+	para "ねえ どうかしら？"
 
-	para "So how about it?"
-
-	para "Would you give me"
-	line "your phone number?"
+	para "でんわばんごうを"
+	line "おしえてくれない？"
 	done
 
 BethAskNumber2Text:
-	text "By challenging a"
-	line "tough trainer like"
+	text "あなたみたいに"
+	line "つよいトレーナーと"
+	cont "たたかうとつよくなれる"
+	cont "。"
 
-	para "you, I think I can"
-	line "get better too."
+	para "ねえ どうかしら？"
 
-	para "So how about it?"
-
-	para "Would you give me"
-	line "your phone number?"
+	para "でんわばんごうを"
+	line "おしえてくれない？"
 	done
 
 BethNumberAcceptedText:
-	text "Let's battle again"
-	line "sometime!"
+	text "またこんどしょうぶよ！"
+	line "！"
 	done
 
 BethNumberDeclinedText:
-	text "That's too bad…"
+	text "ざんねんだわ……"
 
-	para "Let me know if you"
-	line "change your mind."
+	para "きがかわったら"
+	line "またおしえてね。"
 	done
 
 BethPhoneFullText:
-	text "Oh no. Your phone"
-	line "is out of memory."
+	text "あら でんわちょうが"
+	line "いっぱいのようね。"
 	done
 
 BethRematchText:
-	text "You sure kept me"
-	line "waiting! Let's go!"
+	text "まちくたびれたわよ！"
+	line "はじめましょ！"
 	done

@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 503, 1890 ; height, weight
+	db "こうら@" ; species name
+	dw 16, 855 ; height (dm), weight (hg)
 
-	db   "It firmly plants"
-	next "its feet on the"
-	next "ground before"
+	db   "せなかのロケットから"
+	next "みずをふきだすまえに"
+	next "りょうあしをしっかり"
 
-	page "shooting water"
-	next "from the jets on"
-	next "its back.@"
+	page "じめんにふんばって"
+	next "きょうれつなはんどうを"
+	next "うけとめるのだ。@"

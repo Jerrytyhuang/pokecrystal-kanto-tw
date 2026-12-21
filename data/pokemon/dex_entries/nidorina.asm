@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 207, 440 ; height, weight
+	db "どくばり@" ; species name
+	dw 8, 200 ; height (dm), weight (hg)
 
-	db   "It has a docile"
-	next "nature. If it is"
-	next "threatened with"
+	db   "うまれつきせいかくは"
+	next "とてもおだやか。"
+	next "だが てきのこうげきを"
 
-	page "attack, it raises"
-	next "the barbs that are"
-	next "all over its body.@"
+	page "かんじてきけんになると"
+	next "ぜんしんのトゲをさかたてて"
+	next "けいかいたいせいにはいる。@"

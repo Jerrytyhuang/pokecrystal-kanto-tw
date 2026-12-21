@@ -40,89 +40,67 @@ CinnabarIslandBlueTeleport:
 	step_end
 
 CinnabarIslandBlueText:
-	text "Who are you?"
+	text "なんだ おまえは？"
 
-	para "Well, it's plain"
-	line "to see that you're"
-	cont "a trainer…"
+	para "ふん みればわかる"
+	line "トレーナーだな……"
 
-	para "My name's BLUE."
+	para "おれはグリーンだ。"
 
-	para "I was once the"
-	line "CHAMPION, although"
+	para "ほんのすこしだが"
+	line "チャンピオンだった…"
 
-	para "it was for only a"
-	line "short time…"
+	para "おせっかいなレッドに"
+	line "じゃまされたがな……"
 
-	para "That meddling RED"
-	line "did me in…"
+	para "それで なんのようだ？"
+	line "たたかいたいのか？"
 
-	para "Anyway, what do"
-	line "you want? You want"
+	para "……みとめたくないが"
+	line "いまはそんなきぶんじゃ"
 
-	para "to challenge me or"
-	line "something?"
+	para "まわりをみてみろ……"
 
-	para "…I hate to say"
-	line "it, but I'm not in"
+	para "ひやまがふんかして"
+	line "まちがひとつまるごと"
+	cont "きえてしまった。"
 
-	para "the mood for a"
-	line "battle now."
+	para "ポケモンしょうぶで"
+	line "かったまけたといっても"
 
-	para "Take a good look"
-	line "around you…"
+	para "しぜんがおこれば"
+	line "いっしゅんでぜんぶきえる。"
 
-	para "A volcano erupts,"
-	line "and just like"
+	para "……"
 
-	para "that, a whole town"
-	line "disappears."
+	para "そういうことだ……"
 
-	para "We can go on win-"
-	line "ning and losing in"
+	para "でも おれだって"
+	line "トレーナーのはしくれ。"
 
-	para "#MON. But if"
-	line "nature so much as"
+	para "つよいあいてをみれば"
+	line "たたかいたくもなる。"
 
-	para "twitches, we can"
-	line "lose in a second."
+	para "しょうぶしたいなら"
+	line "トキワのジムにこい。"
 
-	para "…"
-
-	para "That's the way it"
-	line "is…"
-
-	para "But, anyway, I'm"
-	line "still a trainer."
-
-	para "If I see a strong"
-	line "opponent, it makes"
-	cont "me want to battle."
-
-	para "If you want to"
-	line "battle me, come to"
-	cont "the VIRIDIAN GYM."
-
-	para "I'll take you on"
-	line "then."
+	para "そのときあいてするぜ。"
 	done
 
 CinnabarIslandGymSignText:
-	text "There's a notice"
-	line "here…"
+	text "はりがみがある……"
 
-	para "CINNABAR GYM has"
-	line "relocated to SEA-"
-	cont "FOAM ISLANDS."
+	para "グレンジムは"
+	line "フタゴしまへいてんした。"
 
-	para "BLAINE"
+	para "カツラより"
 	done
 
 CinnabarIslandSignText:
-	text "CINNABAR ISLAND"
+	text "グレンしま"
 
-	para "The Fiery Town of"
-	line "Burning Desire"
+	para "もえあがるじょうねつの"
+	line "ほのおのしま"
 	done
 
 CinnabarIsland_MapEvents:

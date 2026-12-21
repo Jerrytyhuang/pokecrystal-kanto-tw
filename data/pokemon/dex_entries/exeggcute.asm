@@ -1,10 +1,10 @@
-	db "EGG@" ; species name
-	dw 104, 60 ; height, weight
+	db "たまご@" ; species name
+	dw 4, 25 ; height (dm), weight (hg)
 
-	db   "If even one is"
-	next "separated from the"
-	next "group, the energy"
+	db   "1こだけはぐれても"
+	next "6このあいだの"
+	next "つよいエネルギーで"
 
-	page "bond between the"
-	next "six will make them"
-	next "rejoin instantly.@"
+	page "たちまちのうちに"
+	next "またあつまって"
+	next "くるのだ。@"

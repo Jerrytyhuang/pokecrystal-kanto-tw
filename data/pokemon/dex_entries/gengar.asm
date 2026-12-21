@@ -1,10 +1,10 @@
-	db "SHADOW@" ; species name
-	dw 411, 890 ; height, weight
+	db "シャドー@" ; species name
+	dw 15, 405 ; height (dm), weight (hg)
 
-	db   "Hiding in people's"
-	next "shadows at night,"
-	next "it absorbs their"
+	db   "よるになるとひとの"
+	next "かげにかくれて"
+	next "たいおんをうばう。"
 
-	page "heat. The chill it"
-	next "causes makes the"
-	next "victims shake.@"
+	page "ねつをうばわれた"
+	next "ひとはさむけがして"
+	next "ふるえがとまらない。@"

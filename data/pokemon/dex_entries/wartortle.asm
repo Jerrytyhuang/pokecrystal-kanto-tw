@@ -1,10 +1,10 @@
-	db "TURTLE@" ; species name
-	dw 303, 500 ; height, weight
+	db "かめ@" ; species name
+	dw 10, 225 ; height (dm), weight (hg)
 
-	db   "Its long, furry"
-	next "tail is a symbol"
-	next "of longevity,"
+	db   "ふさふさしたながい"
+	next "しっぽはながいきの"
+	next "おめでたいあかしとして "
 
-	page "making it quite"
-	next "popular among"
-	next "older people.@"
+	page "おとしよりたちのあいだで"
+	next "とてもにんきがあり"
+	next "だいじにされている。@"

@@ -98,102 +98,91 @@ PewterMuseum1FAmber:
 	jumptext PewterMuseum1FAmberTakenText
 
 PewterMuseum1FTicketText:
-	text "It's ¥50 for a"
-	line "child's ticket."
-	para "Would you like to"
-	line "come in?"
+	text "こどもは50円です。"
+	para "けんがくしますか？"
 	done
 
 PewterMuseum1FThankYouText:
-	text "Right, ¥50!"
-	line "Thank you!"
+	text "はい50円ですね！"
+	line "ありがとうございます！"
 	done
 
 PewterMuseum1FNoMoneyText:
-	text "You don't have"
-	line "enough money."
+	text "おきんがあしりませんよ。"
 	done
 
 PewterMuseum1FComeAgainText:
-	text "Come again!"
+	text "またどうぞ！"
 	done
 
 PewterMuseum1FBackWayText:
-	text "You can't sneak"
-	line "in the back way!"
-	para "Oh, whatever!"
-	line "Do you know what"
-	cont "AMBER is?"
-	para "AMBER is fossil-"
-	line "ized tree sap."
-	para "There is a LAB"
-	line "somewhere trying"
-	cont "to resurrect"
-	cont "ancient #MON"
-	cont "from AMBER."
+	text "うらぐちからこっそり"
+	line "はいっちゃダメだよ！"
+	para "まあいいか！"
+	line "コハクって"
+	cont "しってるかな？"
+	para "きのじゅえきが"
+	line "かせきになったものさ。"
+	para "どこかのけんきゅうじょで"
+	line "コハクからこだいの"
+	cont "ポケモンをふっかつする"
 	done
 
 PewterMuseum1FTakeYourTimeText:
-	text "Take plenty of"
-	line "time to look!"
+	text "ゆっくりみていって！"
 	done
 
 PewterMuseum1FGentlemanText:
-	text "That is one"
-	line "magnificent"
-	cont "fossil!"
+	text "りっぱな"
+	line "かせきだなあ！"
 	done
 
 PewterMuseum1FAmberScientistText:
-	text "Ssh! I think that"
-	line "this chunk of"
-	cont "AMBER contains"
-	cont "#MON DNA!"
-	para "But my colleagues"
-	line "just ignore me..."
-	para "So I have a favor"
-	line "to ask! Take this!"
-	para "Get it examined"
-	line "at a #MON LAB!"
+	text "シーッ！このコハク"
+	line "ポケモンのディーエヌエーが"
+	cont "はいってるとおもうんだ！"
+	para "でもどうりょうはだれも"
+	line "あいてにしないんだ……"
+	para "よし！"
+	line "これをもっていきな！"
+	para "ポケモンけんきゅうじょへ"
+	line "もってしらべてくれ！"
 	done
 
 PewterMuseum1FGotOldAmberText:
-	text "<PLAYER> received"
-	line "OLD AMBER!"
+	text "<PLAYER>は"
+	line "ひみつのコハクをえた"
 	done
 
 PewterMuseum1FAmberScientistAfterText:
-	text "Ssh! Get the OLD"
-	line "AMBER checked!"
+	text "シーッ！コハクのこと"
+	line "ないしょだぞ！"
 	done
 
 PewterMuseum1FScientist3Text:
-	text "We are proud of 2"
-	line "fossils of very"
-	cont "rare, prehistoric"
-	cont "#MON!"
+	text "とうかんじまんの"
+	line "きちょうなこだいポケモン"
+	cont "かせきが2つあります！"
 	done
 
 PewterMuseum1FFossil1Text:
-	text "AERODACTYL Fossil"
-	para "An ancient"
-	line "#MON."
+	text "プテラのかせき"
+	para "こだいのポケモン"
 	done
 
 PewterMuseum1FFossil2Text:
-	text "KABUTOPS Fossil"
-	para "An ancient"
-	line "#MON."
+	text "カブトのかせき"
+	para "こだいのポケモン"
 	done
 
 PewterMuseum1FAmberText:
-	text "The AMBER is"
-	line "clear and gold!"
+	text "コハクはすきとおって"
+	line "きんいろにかがやいている！"
 	done
 
 PewterMuseum1FAmberTakenText:
-	text "The OLD AMBER is"
-	line "already taken."
+	text "ひみつのコハクは"
+	line "もうてにいれた。"
 	done
 
 PewterMuseum1F_MapEvents:
@@ -256,44 +245,44 @@ PewterMuseum2FMoonStoneSign:
 	jumptext PewterMuseum2FMoonStoneText
 
 PewterMuseum2FYoungsterText:
-	text "MOON STONE?"
-	para "What's so special"
-	line "about it?"
+	text "つきのいし？"
+	para "それがどうした"
+	line "っていうんだ？"
 	done
 
 PewterMuseum2FGrampsText:
-	text "The day humans"
-	line "first landed on"
-	cont "the moon,"
-	para "I bought a color"
-	line "TV to watch it!"
+	text "じんるいがはじめてつきに"
+	line "おりたったひ"
+	para "わたしはわざわざ"
+	line "カラーテレビをかった"
 	done
 
 PewterMuseum2FScientistText:
-	text "We have a space"
-	line "exhibit now."
+	text "ただいまうちゅうてんを"
+	line "かいさいちゅうだよ。"
 	done
 
 PewterMuseum2FTeacherText:
-	text "I want a PIKACHU!"
-	line "It's so cute!"
-	para "I asked my Daddy"
-	line "to catch me one!"
+	text "ピカチュウほしい！"
+	line "かわいいもん！"
+	para "パパにおねがいして"
+	line "つかまえてもらうの！"
 	done
 
 PewterMuseum2FPokefanMText:
-	text "Yeah, a PIKACHU"
-	line "soon, I promise!"
+	text "わかった そのうち"
+	line "ピカチュウを"
+	cont "つかまえてやるよ！"
 	done
 
 PewterMuseum2FShuttleText:
-	text "SPACE SHUTTLE"
+	text "スペースシャトル"
 	done
 
 PewterMuseum2FMoonStoneText:
-	text "Meteorite that"
-	line "fell on MT.MOON."
-	para "(MOON STONE?)"
+	text "おつきみやまにおちた"
+	line "いんせき。"
+	para "「つきのいし？」"
 	done
 
 PewterMuseum2F_MapEvents:

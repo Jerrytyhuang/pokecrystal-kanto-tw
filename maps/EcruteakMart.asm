@@ -21,26 +21,21 @@ EcruteakMartGrannyScript:
 	jumptextfaceplayer EcruteakMartGrannyText
 
 EcruteakMartSuperNerdText:
-	text "My EEVEE evolved"
-	line "into an ESPEON."
+	text "おれのイーブイは"
+	line "エーフィにしんかした。"
 
-	para "But my friend's"
-	line "EEVEE turned into"
-	cont "an UMBREON."
+	para "でもともだちのは"
+	line "ブラッキーになった。"
 
-	para "I wonder why? We"
-	line "both were raising"
-
-	para "our EEVEE in the"
-	line "same way…"
+	para "おなじようにそだてた"
+	line "はずなのになあ……"
+	cont "ふしぎだなあ……"
 	done
 
 EcruteakMartGrannyText:
-	text "If you use REVIVE,"
-	line "a #MON that's"
-
-	para "fainted will wake"
-	line "right up."
+	text "げんきのかけらがあれば"
+	line "ひんしのポケモンも"
+	cont "すぐげんきだぞ。"
 	done
 
 EcruteakMart_MapEvents:

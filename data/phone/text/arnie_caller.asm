@@ -1,106 +1,92 @@
 ArnieMonIsSoCuteText:
-	text "I'm always with my"
+	text "ぼくはいつも"
 	line "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "といっしょさ！"
 
-	para "It's so cute!"
-	line "I just love it!"
+	para "すごくかわいいんだ。"
+	line "だいすきだよ！"
 	done
 
 ArnieDefeatedMonText:
-	text "Changing the topic"
-	line "here, I saw this"
-
-	para "@"
+	text "そういえばはじめて"
+	line "@"
 	text_ram wStringBuffer4
-	text " for the"
-	line "first time."
+	text "。"
 
-	para "It was easy to"
-	line "beat, actually."
+	para "いがいとラクに"
+	line "かてたんだよね。"
 	done
 
 ArnieLostAMonText:
-	text "I was wondering,"
-	line "do you happen to"
-	cont "have @"
+	text "ちょっときくけど"
+	line "@"
 	text_ram wStringBuffer4
-	text "?"
+	text "もってる？"
 
-	para "I can't seem to"
-	line "catch one. What is"
-
-	para "its weakness, I"
-	line "wonder."
+	para "ぜんぜんつかまらない。"
+	line "じゃくてんはいったい"
+	cont "なんだろうね？"
 	done
 
 ArnieBattleRematchText:
-	text "Hey, let's battle"
-	line "our #MON!"
+	text "ねえ ポケモン"
+	line "しょうぶしようよ！"
 
-	para "I won't lose to"
-	line "you battling or in"
+	para "しょうぶでもむしとり"
+	line "たいかいでもきみに"
+	cont "まけないからね！"
 
-	para "the Bug-Catching"
-	line "Contest!"
-
-	para "I'll be here on"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるよ！"
 	done
 
 ArnieHangUpText:
-	text "Let's talk again,"
-	line "huh?"
+	text "またはなそうね！"
 	done
 
 ArnieSwarmText:
-	text "Boy, am I glad I"
-	line "caught you!"
+	text "よかった！"
+	line "やっとつながった。"
 
-	para "A whole bunch of"
-	line "@"
+	para "たくさんの@"
 	text_ram wStringBuffer4
-	text " have"
-
-	para "appeared around"
+	text_start
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	cont "のちかくにいたよ！"
 
-	para "You have to see"
-	line "this!"
+	para "みにおいでよ！"
 	done
 
 ArnieHaventSeenRareMonText:
-	text "I haven't had any"
-	line "luck seeing rare"
-	cont "#MON lately…"
+	text "さいきんレアなの"
+	line "みかけないんだ…"
 
-	para "But I know they're"
-	line "out there!"
+	para "でもきっとどこかに"
+	line "いるはずだよ！"
 	done
 
 ArnieReminderText:
-	text "Hey, where are you"
-	line "now?"
+	text "ねえいまどこにいる"
+	line "？"
 
-	para "Let's battle. I'll"
-	line "be waiting for you"
-	cont "on @"
+	para "しょうぶしよう！ぼくは"
+	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "でまってるよ！"
 	done
 
 ArnieHurryText:
-	text "Hello? Are you"
-	line "coming or what?"
+	text "もしもし？"
+	line "こないのかい？"
 
-	para "You're missing out"
-	line "on seeing YANMA!"
+	para "はやくないと"
+	line "ヤンヤンマのがすよ。"
 
-	para "Get down to ROUTE"
-	line "35 right now!"
+	para "35ばんどうろへ！"
+	line "！"
 	done

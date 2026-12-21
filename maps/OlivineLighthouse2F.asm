@@ -152,53 +152,48 @@ TrainerSailorHuey:
 	end
 
 SailorHueySeenText:
-	text "Men of the sea are"
-	line "always spoiling"
-	cont "for a good fight!"
+	text "うみの おとこは いつも"
+	line "あつい しょうぶを"
+	cont "もとめて いるぜ！"
 	done
 
 SailorHueyBeatenText:
-	text "Urf!"
-	line "I lose!"
+	text "うわぁ！"
+	line "まけた ぜ！"
 	done
 
 SailorHueyUnusedText: ; unreferenced
-	text "What power!"
-	line "How would you like"
+	text "すごい ちからだ！"
+	line "おれと いっしょに"
 
-	para "to sail the seas"
-	line "with me?"
+	para "こうかい しないか？"
 	done
 
 GentlemanAlfredSeenText:
-	text "Hm? This is no"
-	line "place for playing."
+	text "ん？ ここは あそびば"
+	line "じゃない ぞ。"
 	done
 
 GentlemanAlfredBeatenText:
-	text "Ah! I can see that"
-	line "you're serious."
+	text "あっ！ ほんき"
+	line "みたい だね。"
 	done
 
 GentlemanAlfredAfterBattleText:
-	text "Up top is a #-"
-	line "MON that keeps the"
-	cont "LIGHTHOUSE lit."
+	text "うえに とうだいを"
+	line "てらすポケモンがいる。"
 
-	para "But I hear that"
-	line "it's sick now and"
-
-	para "can't be cured by"
-	line "ordinary medicine."
+	para "びょうき らしくて "
+	line "ふつうの くすりじゃ"
+	cont "なおらない らしい。"
 	done
 
 SailorHueyGiveProteinText:
-	text "Man! You're as"
-	line "tough as ever!"
+	text "おや！ やっぱり"
+	line "すごい ね！"
 
-	para "Anyway, here's"
-	line "that medicine from"
-	cont "before."
+	para "そうだ まえにいってた"
+	line "くすり だぞ。"
 	done
 
 OlivineLighthouse2F_MapEvents:

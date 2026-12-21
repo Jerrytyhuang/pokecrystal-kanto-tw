@@ -313,220 +313,203 @@ Route45HiddenPpUp:
 	hiddenitem PP_UP, EVENT_ROUTE_45_HIDDEN_PP_UP
 
 HikerErikSeenText:
-	text "Be prepared for"
-	line "anything!"
+	text "いつでもばんぜんの"
+	line "じゅんびをしておけよ！"
 
-	para "Let me see if your"
-	line "#MON have been"
-	cont "raised properly!"
+	para "ちゃんとポケモンを"
+	line "きたえているか"
+	cont "みてやろう！"
 	done
 
 HikerErikBeatenText:
-	text "Oh, I lost that!"
+	text "おっ おれのまけだ！"
 	done
 
 HikerErikAfterBattleText:
-	text "I'll head back to"
-	line "BLACKTHORN's ICE"
-
-	para "PATH and train"
-	line "some more."
+	text "フスベのこおりのぬけみちで"
+	line "もういちかいしゅぎょうしなおし"
+	cont "てくるぜ。"
 	done
 
 HikerMichaelSeenText:
-	text "Yo! You're spunky!"
-	line "But you know what?"
+	text "よう！きあいはいってるな"
+	line "でもしってるか？"
 
-	para "When it comes to"
-	line "sheer spunkiness,"
-	cont "I'm the man!"
+	para "きあいならおれが"
+	line "いちばんだぜ！"
 	done
 
 HikerMichaelBeatenText:
-	text "My #MON weren't"
-	line "spunky enough!"
+	text "おれのポケモンまだ"
+	line "きあいがあしりないな！"
 	done
 
 HikerMichaelAfterBattleText:
-	text "Boy, do I love"
-	line "HP UP! Mmmm, yum!"
+	text "マックスアップって"
+	line "うまいよなあ！"
 
-	para "I keep drinking my"
-	line "#MON's!"
+	para "ついポケモンのぶんまで"
+	line "のんじまうんだ！"
 
-	para "I can't help it!"
+	para "たまらんぜ！"
 	done
 
 HikerParry3SeenText:
-	text "My #MON are"
-	line "power packed!"
+	text "おれのポケモンは"
+	line "パワーまんたんだぜ！"
 	done
 
 HikerParry3BeatenText:
-	text "Wahahah! I'm the"
-	line "big loser!"
+	text "わはは！かんぱいだぜ！"
+	line "！"
 	done
 
 HikerParryAfterBattleText:
-	text "I'm not much good"
-	line "at thinking, see?"
+	text "あたまをつかうのは"
+	line "にがてなんだよな。"
 
-	para "So, I just plow"
-	line "ahead with power!"
+	para "だからちからで"
+	line "おしとおるのさ！"
 	done
 
 HikerTimothySeenText:
-	text "Why do I climb"
-	line "mountains?"
+	text "なぜやまにのぼるのか？"
 
-	para "Because they're"
-	line "there."
+	para "そこにやまがあるからだ"
 
-	para "Why do I train"
-	line "#MON?"
+	para "なぜポケモンを"
+	line "そだてるのか？"
 
-	para "Because they're"
-	line "there!"
+	para "そこにいるからだ！"
+	line "！"
 	done
 
 HikerTimothyBeatenText:
-	text "Losses…"
-	line "They're there too!"
+	text "はいぼくも……"
+	line "そこにあるのか！"
 	done
 
 HikerTimothyAfterBattleText:
-	text "The best thing to"
-	line "ever happen to me"
-
-	para "was discovering"
-	line "#MON."
+	text "じんせいさいこうのできごとは"
+	line "ポケモンにであえた"
+	cont "ことだな。"
 	done
 
 HikerParryGivesIronText:
-	text "I just can't find"
-	line "a way to win!"
+	text "どうやってもきみに"
+	line "かてないなあ！"
 
-	para "Keep it up!"
+	para "そのちょうしだぞ！"
 
-	para "Oh, and take this"
-	line "--it's the gift"
-
-	para "you couldn't take"
-	line "when we last met."
+	para "そうだ これをもって"
+	line "いきな。まえにわたせな"
+	cont "かったおれいだ。"
 	done
 
 BlackbeltKenji3SeenText:
-	text "I was training"
-	line "here alone."
+	text "ここでずっとひとりで"
+	line "しゅぎょうしてきたんだ。"
 
-	para "Behold the fruits"
-	line "of my labor!"
+	para "そのせいかを"
+	line "みせてやろう！"
 	done
 
 BlackbeltKenji3BeatenText:
-	text "Waaaargh!"
+	text "うわあああっ！"
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "This calls for"
-	line "extreme measures."
+	text "どうやらひじょうてだんが"
+	line "ひつようなようだな。"
 
-	para "I must take to the"
-	line "hills and train in"
-	cont "solitude."
+	para "もっとやまおくにこもって"
+	line "しゅぎょうしてくるぞ。"
 	done
 
 BlackbeltKenjiMorningText:
-	text "I'm going to train"
-	line "a bit more before"
-	cont "I break for lunch."
+	text "ちゅうはんのまえに"
+	line "もうひとがんばりだ！"
+	cont "。"
 	done
 
 BlackbeltKenjiNightText:
-	text "We had plenty of"
-	line "rest at lunch, so"
+	text "ひるやすみにたっぷり"
+	line "やすんだから"
+	cont "ぜっこうちょうだぞ！"
 
-	para "now we're all"
-	line "ready to go again!"
-
-	para "We're going to"
-	line "train again!"
+	para "しゅぎょうさいかいだ！"
+	line "！"
 	done
 
 CooltrainermRyanSeenText:
-	text "What are your"
-	line "thoughts on rais-"
-	cont "ing #MON?"
+	text "ポケモンいくせいについて"
+	line "どうかんがえている？"
 	done
 
 CooltrainermRyanBeatenText:
-	text "You've won my"
-	line "respect."
+	text "きみはりっぱだよ！"
+	line "。"
 	done
 
 CooltrainermRyanAfterBattleText:
-	text "I see you're rais-"
-	line "ing your #MON"
-	cont "with care."
+	text "たいせつにそだてているのが"
+	line "よくわかるよ。"
 
-	para "The bond you build"
-	line "will save you in"
-	cont "tough situations."
+	para "そのきずながいざという"
+	line "ときにきみをすくって"
+	cont "くれるだろう。"
 	done
 
 CooltrainerfKellySeenText:
-	text "What is your"
-	line "battle strategy?"
+	text "きみのせんじゅつは"
+	line "どんなものかな？"
 
-	para "It is foolish to"
-	line "use strong moves"
-	cont "indiscriminately."
+	para "ただつよいわざをうつのは"
+	line "おろかなことだぜ。"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "Fine. I lost."
+	text "よし おれのまけだ。"
 	done
 
 CooltrainerfKellyAfterBattleText:
-	text "I'm not in favor"
-	line "of overly power-"
-	cont "ful moves."
+	text "つよすぎるわざは"
+	line "すきじゃないんだ。"
 
-	para "I want to win, but"
-	line "I also don't want"
-	cont "to harm #MON."
+	para "かちたいけど"
+	line "きずつけたくないのさ。"
 	done
 
 Route45DummyText:
-	text "I'm really, really"
-	line "tough!"
+	text "わたくしすっごくつよいんだ"
+	line "から！"
 
-	para "Is there anywhere"
-	line "I can prove how"
-	cont "tough I really am?"
+	para "どれくらいつよいか"
+	line "しょうめいできるばしょは"
+	cont "ないかしら？"
 	done
 
 CamperQuentinSeenText:
-	text "I'm really, really"
-	line "tough!"
+	text "わたくしすっごくつよいんだ"
+	line "から！"
 	done
 
 CamperQuentinBeatenText:
-	text "I was tough at the"
-	line "BATTLE TOWER…"
+	text "バトルタワーじゃ"
+	line "つよかったのになあ……"
 	done
 
 CamperQuentinAfterBattleText:
-	text "Have you been to"
-	line "the BATTLE TOWER?"
+	text "バトルタワーいった？"
+	line "？"
 
-	para "I never, ever lose"
-	line "there, but…"
+	para "あそこじゃまけたこと"
+	line "ないのに……"
 	done
 
 Route45SignText:
-	text "ROUTE 45"
-	line "MOUNTAIN RD. AHEAD"
+	text "45ばんどうろ"
+	line "このさきやまどう"
 	done
 
 Route45_MapEvents:

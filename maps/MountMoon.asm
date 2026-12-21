@@ -137,101 +137,75 @@ MountMoonRivalMovementAfter:
 	step_end
 
 MountMoonEthanTextBefore:
-	text "ETHAN: <PLAYER>!"
-	line "Long time no see!"
-	para "Since we're at MT."
-	line "MOON, let's battle"
-	cont "with our best!"
+	text "ヒビキ「<PLAYER>！"
+	line "ひさしぶりだね！"
+	para "おつきみやまに"
+	line "きたんだしきたえた"
+	cont "チームでしょうぶだ！"
 	done
 
 MountMoonEthanTextWin:
-	text "ETHAN: Whew..."
-	line "Still just short!"
+	text "ヒビキ「ふう……"
+	line "あとすこしだったのに"
 	done
 
 MountMoonEthanTextLoss:
-	text "ETHAN: Yes! I've"
-	line "grown a lot too!"
+	text "ヒビキ「やったー！"
+	line "ぼくもせいちょうした"
 	done
 
 MountMoonEthanTextAfter:
-	text "ETHAN: Growing with"
-	line "my team feels great."
-	para "Let's settle it at"
-	line "INDIGO PLATEAU!"
+	text "ヒビキ「ポケモンと"
+	line "つよくなるのはいい。"
+	para "つぎはセキエイこうげ"
+	line "んでしょうぶしよう！"
 	done
 
 MountMoonRivalTextBefore:
 	text "<……> <……> <……>"
 
-	para "It's been a while,"
-	line "<PLAYER>."
+	para "ひさしぶりだな "
+	line "<PLAYER>。"
 
-	para "…Since I lost to"
-	line "you, I thought"
+	para "…まけてからずっと"
+	line "じぶんにたりないものを"
+	cont "かんがえていた…"
 
-	para "about what I was"
-	line "lacking with my"
-	cont "#MON…"
-
-	para "And we came up"
-	line "with an answer."
-
-	para "<PLAYER>, now we'll"
-	line "show you!"
+	para "やっとこたえがでた。"
+	line "みせてやろう！"
 	done
 
 MountMoonRivalTextWin:
 	text "<……> <……> <……>"
 
-	para "I thought I raised"
-	line "my #MON to be"
+	para "さいこうにそだてた"
+	line "つもりだったのに…"
 
-	para "the best they"
-	line "could be…"
-
-	para "…But it still "
-	line "wasn't enough…"
+	para "…まだたりないのか…"
 	done
 
 MountMoonRivalTextAfter:
 	text "<……> <……> <……>"
 
-	para "…You won, fair"
-	line "and square."
+	para "…どうどうとした"
+	line "しょうりだ。まけた。"
 
-	para "I admit it. But"
-	line "this isn't the"
-	cont "end."
+	para "だがおわりじゃない！"
+	line "このなかまがいれば"
+	cont "もっとつよくなれる。"
 
-	para "I'm going to be"
-	line "the greatest #-"
-	cont "MON trainer ever."
-
-	para "Because these guys"
-	line "are behind me."
-
-	para "…Listen, <PLAYER>."
-
-	para "One of these days"
-	line "I'm going to prove"
-
-	para "how good I am by"
-	line "beating you."
+	para "いつかぜったいに"
+	line "おまえにかってやる！"
 	done
 
 MountMoonRivalTextLoss:
 	text "<……> <……> <……>"
 
-	para "I've repaid my"
-	line "debt to you."
+	para "かりはかえしたぞ。"
 
-	para "With my #MON,"
-	line "I'm going to beat"
-
-	para "the CHAMPION and"
-	line "become the world's"
-	cont "greatest trainer."
+	para "なかまといっしょに"
+	line "チャンピオンをたおし"
+	cont "せかいさいきょうだ！"
 	done
 
 MountMoon_MapEvents:

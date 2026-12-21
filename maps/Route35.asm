@@ -275,189 +275,173 @@ Route35FruitTree:
 	fruittree FRUITTREE_ROUTE_35
 
 CamperIvanSeenText:
-	text "I've been getting"
-	line "#MON data off"
+	text "ラジオのポケモンこうざ"
+	line "をきいてるんだ。"
 
-	para "my radio. I think"
-	line "I'm good."
+	para "つよくなったきぶんだぜ。"
 	done
 
 CamperIvanBeatenText:
-	text "I give!"
+	text "まいりました！"
 	done
 
 CamperIvanAfterBattleText:
-	text "Music on the radio"
-	line "changes the moods"
-	cont "of wild #MON."
+	text "ラジオのおんがくでやせいの"
+	line "ポケモンのきぶんが"
+	cont "かわるんだってさ。"
 	done
 
 CamperElliotSeenText:
-	text "I'm gonna show my"
-	line "girlfriend I'm hot"
-	cont "stuff!"
+	text "かのじょのまえでカッコいい"
+	line "ところをみせるぞ！"
 	done
 
 CamperElliotBeatenText:
-	text "I wish you would"
-	line "have lost for me…"
+	text "いちかいくらいかたせて"
+	line "くれてもいいのに……"
 	done
 
 CamperElliotAfterBattleText:
-	text "I was humiliated"
-	line "in front of my"
-	cont "girlfriend…"
+	text "かのじょのまえではじを"
+	line "かいてしまった……"
 	done
 
 PicnickerBrookeSeenText:
-	text "My boyfriend's"
-	line "weak, so I can't"
-	cont "rely on him."
+	text "かれしよわすぎて"
+	line "たよりにならないの。"
 	done
 
 PicnickerBrookeBeatenText:
-	text "Oh, my! You're so"
-	line "strong!"
+	text "わあ！あなたつよいね！"
 	done
 
 PicnickerBrookeAfterBattleText:
-	text "I can count on my"
-	line "#MON more than"
-	cont "my boyfriend."
+	text "かれしよりポケモンの"
+	line "ほうがたよりになるわ。"
 	done
 
 PicnickerKimSeenText:
-	text "Are you going to"
-	line "the GYM? Me too!"
+	text "あなたもジムにいくの"
+	line "わたくしもよ！"
 	done
 
 PicnickerKimBeatenText:
-	text "Oh. I couldn't"
-	line "win…"
+	text "ああ かてないわ……"
 	done
 
 PicnickerKimAfterBattleText:
-	text "The GYM BADGES are"
-	line "pretty. I collect"
-	cont "them."
+	text "ジムバッジってきれい。"
+	line "あつめてるのよ。"
 	done
 
 BirdKeeperBryanSeenText:
-	text "What kinds of"
-	line "BALLS do you use?"
+	text "きみはどのボールを"
+	line "つかってるんだい？"
 	done
 
 BirdKeeperBryanBeatenText:
-	text "Yikes! Not fast"
-	line "enough!"
+	text "おっと！はやさが"
+	line "あしりなかったな！"
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "Some #MON flee"
-	line "right away."
+	text "すぐににげだす"
+	line "ポケモンもいるんだ。"
 
-	para "Try catching them"
-	line "with KURT's FAST"
-	cont "BALL."
+	para "ガンテツさんの"
+	line "スピードボールをつかう"
 
-	para "Whenever I find a"
-	line "WHT APRICORN, I"
-	cont "take it to KURT."
+	para "といいぞ。しろぼんぐ"
+	line "りをわたすといつでも"
 
-	para "He turns it into a"
-	line "custom BALL."
+	para "とくせいボールを"
+	line "つくってくれるんだ。"
 	done
 
 JugglerIrwin1SeenText:
-	text "Behold my graceful"
-	line "BALL dexterity!"
+	text "おれのかれいなボールなげ"
+	line "をみせてやるよ！"
 	done
 
 JugglerIrwin1BeatenText:
-	text "Whew! That was a"
-	line "jolt!"
+	text "ふう！おどろきのみちから"
+	line "だな！"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "I was going to"
-	line "dazzle you with my"
-	cont "prize #MON."
+	text "じまんのポケモンで"
+	line "おどろかせようとおもったのに"
 
-	para "But your prowess"
-	line "electrified me!"
+	para "ぎゃくにきみのつよさに"
+	line "おどろかされたよ！"
 	done
 
 BugCatcherArnieSeenText:
-	text "I'll go anywhere"
-	line "if bug #MON"
-	cont "appear there."
+	text "むしポケモンがいれば"
+	line "どこへだっていくぜ！"
+	cont "おっす！"
 	done
 
 BugCatcherArnieBeatenText:
-	text "Huh? I shouldn't"
-	line "have lost that…"
+	text "あれ？なんでまけた？"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "My VENONAT won me"
-	line "the Bug-Catching"
-
-	para "Contest at the"
-	line "NATIONAL PARK."
+	text "おれのコンパンで"
+	line "むしとりたいかいに"
+	cont "ゆうしょうしたんだぞ！"
 	done
 
 BugCatcherArnieYanmaText:
-	text "Wow… Look at all"
-	line "those YANMA!"
+	text "わあ……あそこに"
+	line "ヤンヤンマがいっぱい"
 
-	para "I'm so blown away,"
-	line "I can't move."
+	para "びっくりしてうごけなく"
+	line "なっちゃったよ。"
 	done
 
 FirebreatherWaltSeenText:
-	text "I'm practicing my"
-	line "fire breathing."
+	text "ひふきのげいを"
+	line "れんしゅうしてるんだ！"
 	done
 
 FirebreatherWaltBeatenText:
-	text "Ow! I scorched the"
-	line "tip of my nose!"
+	text "あちち！はなさきが"
+	line "こげそうだったぜ！"
 	done
 
 FirebreatherWaltAfterBattleText:
-	text "The #MON March"
-	line "on the radio lures"
-	cont "wild #MON."
+	text "ラジオのマーチは"
+	line "やせいポケモンを"
+	cont "ひきよせるんだって。"
 	done
 
 OfficerDirkSeenText:
-	text "Danger lurks in"
-	line "the night!"
+	text "よるはきけんがいっぱいだ"
 	done
 
 OfficerDirkBeatenText:
-	text "Whoops!"
+	text "おやまあ！"
 	done
 
 OfficerDirkAfterBattleText:
-	text "You know, night-"
-	line "time is fun in its"
-	cont "own ways."
+	text "よるにはよるの"
+	line "たのしさがあるさ。"
 
-	para "But don't overdo"
-	line "it, OK?"
+	para "でもむりするんじゃ"
+	line "ないぞ？"
 	done
 
 OfficerDirkPrettyToughText:
-	text "Your #MON look"
-	line "pretty tough."
+	text "たのもしいポケモン"
+	line "たちだなあ。"
 
-	para "You could go any-"
-	line "where safely."
+	para "それならどこへいっても"
+	line "やすこころだね。"
 	done
 
 Route35SignText:
-	text "ROUTE 35"
+	text "35ばんどうろ"
 	done
 
 Route35_MapEvents:

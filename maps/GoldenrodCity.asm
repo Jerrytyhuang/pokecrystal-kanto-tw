@@ -101,10 +101,10 @@ MoveTutorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FLAMETHROWER@"
-	db "THUNDERBOLT@"
-	db "ICE BEAM@"
-	db "CANCEL@"
+	db "エフエルエーエムイーティーエイチアールオーダブリューイーアール@"
+	db "ティーエイチユーエヌディーイーアールビーオーエルティー@"
+	db "アイシーイー ビーイーエーエム@"
+	db "シーエーエヌシーイーエル@"
 
 .Refused:
 	writetext GoldenrodCityMoveTutorAwwButTheyreAmazingText
@@ -282,266 +282,211 @@ GoldenrodCityMoveTutorWalkAroundPlayerThenEnterGameCornerMovement:
 	step_end
 
 GoldenrodCityPokefanMText:
-	text "They built the new"
-	line "RADIO TOWER to"
-
-	para "replace the old,"
-	line "creaky one."
+	text "ふるいラジオとうを"
+	line "とりこわしてあたらしい"
+	cont "のをたてたんだよ。"
 	done
 
 GoldenrodCityYoungster1Text:
-	text "I know there's a"
-	line "new BIKE SHOP, but"
-
-	para "I can't find it"
-	line "anywhere."
+	text "あたらしいじてんしゃやが"
+	line "できたってきいたけど"
+	cont "どこにあるのかな？"
 	done
 
 GoldenrodCityCooltrainerF1Text:
-	text "Is that man in"
-	line "black dressed up"
-
-	para "like a TEAM ROCKET"
-	line "member? How silly!"
+	text "あのくろいふくのひと "
+	line "ロケットだんのコスプレ"
+	cont "かな？おもしろいね！"
 	done
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
-	text "Was that man in"
-	line "black really part"
-
-	para "of TEAM ROCKET? I"
-	line "can't believe it!"
+	text "あのくろいふくのひと "
+	line "ほんとうにロケットだん"
+	cont "なんてしんじられない！"
 	done
 
 GoldenrodCityCooltrainerF2Text:
-	text "The RADIO TOWER in"
-	line "GOLDENROD CITY is"
-	cont "a landmark."
-
-	para "They're running a"
-	line "promotional cam- "
-	cont "paign right now."
-
-	para "They'll modify"
-	line "your #GEAR,"
-
-	para "so it can also"
-	line "serve as a radio."
+	text "コガネのラジオとうは"
+	line "このまちのめいぶつさ。"
+	para "いまキャンペーンを"
+	line "やってるんだよ。"
+	para "ポケギアをもっていくと"
+	line "ラジオカードがもらえる"
+	cont "んだぜ！"
 	done
 
 GoldenrodCityCooltrainerF2Text_GotRadioCard:
-	text "Oh, your #GEAR"
-	line "works as a radio!"
+	text "おっ！もうポケギアに"
+	line "ラジオがついてるね！"
 	done
 
 GoldenrodCityYoungster2Text:
-	text "E-he-he-he…"
-
-	para "I got in trouble"
-	line "for playing in the"
-
-	para "basement of the"
-	line "DEPT.STORE."
+	text "へへへ……"
+	para "デパートのちかで"
+	line "あそんでいたら"
+	cont "おこられちゃった。"
 	done
 
 GoldenrodCityLassText:
-	text "The man at that"
-	line "house rates your"
-	cont "#MON names."
-
-	para "He can even rename"
-	line "your #MON."
+	text "あのいえのおじさんは"
+	line "ポケモンのなまえを"
+	cont "うらなったり かえて"
+	cont "くれたりするんだよ。"
 	done
 
 GoldenrodCityGrampsText:
-	text "Whew! This is one"
-	line "big town. I don't"
-
-	para "know where any-"
-	line "thing is."
+	text "ふう……おおきなまちだな"
+	line "どこになにがあるのか"
+	cont "よくわからないよ。"
 	done
 
 GoldenrodCityRocketScoutText1:
-	text "So this is the"
-	line "RADIO TOWER…"
+	text "ここがラジオとうか……"
 	done
 
 GoldenrodCityRocketScoutText2:
-	text "What do you want,"
-	line "you pest? Scram!"
+	text "ガキ なにみてんだ？"
+	line "あっちいけ！"
 	done
 
 GoldenrodCityRocket1Text:
-	text "Stay out of the"
-	line "way! Beat it!"
+	text "じゃますんな！どけ！"
 	done
 
 GoldenrodCityRocket2Text:
-	text "Take over the"
-	line "RADIO TOWER…"
-
-	para "What? It's none of"
-	line "your business!"
+	text "ラジオとうのっとりは…"
+	para "なに？おまえには"
+	line "！"
 	done
 
 GoldenrodCityRocket3Text:
-	text "#MON? They're"
-	line "nothing more than"
-
-	para "tools for making"
-	line "money!"
+	text "かんけいないだろ！"
+	line "ポケモン？かねもうけの"
 	done
 
 GoldenrodCityRocket4Text:
-	text "Our dream will"
-	line "soon come true…"
-
-	para "It was such a long"
-	line "struggle…"
+	text "どうぐにすぎないさ！"
+	line "もうすぐオレたちの"
+	para "ゆめがかなう……"
+	line "ながいたたかいだったぜ……"
 	done
 
 GoldenrodCityRocket5Text:
-	text "Hey, brat! You"
-	line "don't belong here!"
-	cont "Get lost!"
+	text "おいガキ！ここは"
+	line "おまえのくるばしょじゃ"
+	cont "！"
 	done
 
 GoldenrodCityRocket6Text:
-	text "Come taste the"
-	line "true terror of"
-	cont "TEAM ROCKET!"
+	text "ない！かえりな！"
+	line "ロケットだんのこわさ"
 	done
 
 GoldenrodCityStationSignText:
-	text "GOLDENROD CITY"
-	line "STATION"
+	text "をおもいしらせてやる！"
 	done
 
 GoldenrodCityRadioTowerSignText:
-	text "GOLDENROD CITY"
-	line "RADIO TOWER"
+	text "コガネシティ えき"
 	done
 
 GoldenrodDeptStoreSignText:
-	text "Full Selection of"
-	line "#MON Goods!"
-
-	para "GOLDENROD CITY"
-	line "DEPT.STORE"
+	text "コガネのラジオとう"
+	line "！"
+	para "ポケモングッズなら"
 	done
 
 GoldenrodGymSignText:
-	text "GOLDENROD CITY"
-	line "#MON GYM"
-	cont "LEADER: WHITNEY"
-
-	para "The Incredibly"
-	line "Pretty Girl!"
+	text "コガネデパート"
+	para "コガネ ポケモンジム"
+	para "リーダー アカネ"
 	done
 
 GoldenrodCitySignText:
-	text "GOLDENROD CITY"
-
-	para "The Festive City"
-	line "of Opulent Charm"
+	text "プリティーガール！"
+	para "コガネシティ"
 	done
 
 GoldenrodCityBikeShopSignText:
-	text "The World is a"
-	line "Cycle Path!"
-	cont "BIKE SHOP"
+	text "にぎやかなはなのみやこ"
+	para "せかいはじてんしゃみち！"
 	done
 
 GoldenrodCityGameCornerSignText:
-	text "Your Playground!"
-
-	para "GOLDENROD CITY"
-	line "GAME CORNER"
+	text "ミラクルサイクル"
+	para "みんなのあそびば！"
 	done
 
 GoldenrodCityNameRaterSignText:
-	text "NAME RATER"
-
-	para "Get Your #MON"
-	line "Nicknames Rated"
+	text "コガネゲームコーナー"
+	para "せいめいはんだんし"
+	line "ニックネームをうらなう"
 	done
 
 GoldenrodCityUndergroundSignNorthText:
-	text "UNDERGROUND"
-	line "ENTRANCE"
+	text "ちかつうろ いりぐち"
 	done
 
 GoldenrodCityUndergroundSignSouthText:
-	text "UNDERGROUND"
-	line "ENTRANCE"
+	text "ちかつうろ いりぐち"
 	done
 
 GoldenrodCityPokeComCenterSignText: ; unreferenced
-	text "For Mobile Tips!"
-	line "#COM CENTER"
+	text "つうしんのべんきょうなら"
+	para "ポケモンつうしんセンター"
 	done
 
 GoldenrodCityFlowerShopSignText:
-	text "Blooming Beautiful"
-	line "FLOWER SHOP"
+	text "はなさくフラワーショップ"
 	done
 
 GoldenrodCityMoveTutorAskTeachAMoveText:
-	text "I can teach your"
-	line "#MON amazing"
-
-	para "moves if you'd"
-	line "like."
-
-	para "Should I teach a"
-	line "new move?"
+	text "きみさえよければ"
+	line "ポケモンにすごいわざを"
+	cont "おしえてあげようか？"
+	para "わざをおしえてほしいか？"
 	done
 
 GoldenrodCityMoveTutorAsk4000CoinsOkayText:
-	text "It will cost you"
-	line "4000 coins. Okay?"
+	text "コイン4000まいいるが"
+	line "いいかな？"
 	done
 
 GoldenrodCityMoveTutorAwwButTheyreAmazingText:
-	text "Aww… But they're"
-	line "amazing…"
+	text "おや……すごいわざ"
+	line "だったのになあ……"
 	done
 
 GoldenrodCityMoveTutorWhichMoveShouldITeachText:
-	text "Wahahah! You won't"
-	line "regret it!"
-
-	para "Which move should"
-	line "I teach?"
+	text "わっはっは！"
+	line "こうかいはさせないよ！"
+	para "どのわざにする？"
 	done
 
 GoldenrodCityMoveTutorHmTooBadText:
-	text "Hm, too bad. I'll"
-	line "have to get some"
-	cont "cash from home…"
+	text "うむ ざんねん。"
+	line "じっかからおこづかいを"
+	cont "もらってこようかな……"
 	done
 
 GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
-	text "If you understand"
-	line "what's so amazing"
-
-	para "about this move,"
-	line "you've made it as"
-	cont "a trainer."
+	text "このわざのすごさが"
+	line "わかればきみも"
+	cont "いちにんまえだぜ！"
+	cont "。"
 	done
 
 GoldenrodCityMoveTutorFarewellKidText:
-	text "Wahahah!"
-	line "Farewell, kid!"
+	text "わっはっは！"
+	line "またあおうな！"
 	done
 
 GoldenrodCityMoveTutorBButText:
-	text "B-but…"
+	text "で でも……"
 	done
 
 GoldenrodCityMoveTutorYouDontHaveEnoughCoinsText:
-	text "…You don't have"
-	line "enough coins here…"
+	text "…コインがあしりないよ…"
 	done
 
 GoldenrodCityMoveTutorMoveText:

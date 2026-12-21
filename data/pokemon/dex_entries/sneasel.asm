@@ -1,10 +1,10 @@
-	db "SHARP CLAW@" ; species name
-	dw 211, 620 ; height, weight
+	db "かぎづめ@" ; species name
+	dw 9, 280 ; height (dm), weight (hg)
 
-	db   "This cunning"
-	next "#MON hides"
-	next "under the cover"
+	db   "やみにみをひそめる"
+	next "ずるがしこいポケモン。"
+	next "ものかげでじっとまち "
 
-	page "of darkness,"
-	next "waiting to attack"
-	next "its prey.@"
+	page "とおりかかったえものに"
+	next "とつぜんおそいかかって"
+	next "しとめるのである。@"

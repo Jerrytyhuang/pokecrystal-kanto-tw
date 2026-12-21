@@ -1,61 +1,57 @@
 DerekAskNumber1Text:
-	text "Oh, wow! PIKACHU!"
-	line "It's so soft and"
-	cont "furry! How cute!"
+	text "わあ！ピカチュウだ！"
+	line "ふわふわでやわらかくて"
+	cont "かわいいなあ！"
 
-	para "Let's be friends!"
-	line "PIKACHU-lovers are"
-	cont "never bad people!"
+	para "ともだちになろうよ！"
+	line "ピカチュウすきに"
+	cont "わるいやつはいない！"
 
-	para "Let's chat about"
-	line "PIKACHU!"
+	para "ピカチュウのはなし"
+	line "しようよ！"
 
-	para "Can I get your"
-	line "phone number?"
+	para "でんわばんごう"
+	line "おしえてくれない？"
 	done
 
 DerekAskNumber2Text:
-	text "Let's chat about"
-	line "PIKACHU!"
+	text "ピカチュウのはなし"
+	line "しようよ！"
 
-	para "Can I get your"
-	line "phone number?"
+	para "でんわばんごう"
+	line "おしえてくれない？"
 	done
 
 DerekNumberAcceptedText:
-	text "PIKACHU is the"
-	line "one! If anything"
-
-	para "comes up, I'll"
-	line "give you a jingle."
+	text "ピカチュウさいこう！"
+	line "なにかあったら"
+	cont "でんわするからね。"
 	done
 
 DerekNumberDeclinedText:
-	text "You…"
+	text "きみ……"
 
-	para "I bet you don't"
-	line "even like PIKACHU…"
+	para "まさかピカチュウが"
+	line "きらいなのか……"
 	done
 
 DerekPhoneFullText:
-	text "Wait a sec! Your"
-	line "phone list's full!"
+	text "ちょっと！でんわちょう"
+	line "がいっぱいだぞ！"
 	done
 
 DerekGiftText:
-	text "I've been looking"
-	line "for you! Here, see"
-	cont "this? This is it!"
+	text "さがしてたんだ！"
+	line "ほら これをみてくれ！"
+	cont "これなんだ！"
 
-	para "I'm certain your"
-	line "PIKACHU will love"
-	cont "my gift too!"
+	para "きみのピカチュウも"
+	line "きっとよろこぶと"
+	cont "おもうよ！"
 	done
 
 DerekPackFullText:
-	text "Uh-oh, too bad."
-	line "You don't have any"
-
-	para "room. Be sure to"
-	line "get it later."
+	text "おっといっぱいだね。"
+	line "あとでかならず"
+	cont "とりにきてくれよな。"
 	done

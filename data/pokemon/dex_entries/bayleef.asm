@@ -1,10 +1,10 @@
-	db "LEAF@" ; species name
-	dw 311, 350 ; height, weight
+	db "はっぱ@" ; species name
+	dw 12, 158 ; height (dm), weight (hg)
 
-	db   "The scent that"
-	next "wafts from the"
-	next "leaves on its neck"
+	db   "くびのまわりの"
+	next "はっぱからただよう"
+	next "どくとくのかおりは"
 
-	page "causes anyone who"
-	next "smells it to"
-	next "become energetic.@"
+	page "かいだものを"
+	next "たちまちげんきに"
+	next "させてくれる。@"

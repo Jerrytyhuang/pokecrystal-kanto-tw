@@ -1,67 +1,56 @@
 ToddAskNumber1Text:
-	text "From here, I can"
-	line "see GOLDENROD's"
+	text "ここから コガネ"
+	line "ひゃっかてん みえるよ"
 
-	para "DEPT.STORE. They"
-	line "have bargain sales"
+	para "たまにおくじょうで"
+	line "とくばい するんだよ。"
 
-	para "up on the rooftop"
-	line "every so often."
+	para "でんわばんごうを"
+	line "おしえて くれる？"
 
-	para "Could I get your"
-	line "phone number?"
-
-	para "I'll call you when"
-	line "they have a sale."
+	para "とくばいが あったら"
+	line "でんわ するからさ。"
 	done
 
 ToddAskNumber2Text:
-	text "If you give me"
-	line "your number, I'll"
-
-	para "call you when they"
-	line "have a sale."
+	text "ばんごうを きいたら"
+	line "とくばいの ときに"
+	cont "でんわ するよ。"
 	done
 
 ToddNumberAcceptedText:
-	text "I check GOLDENROD"
-	line "DEPT.STORE every"
-
-	para "day, so I know"
-	line "when there's a"
-	cont "sale."
+	text "まいにち コガネ"
+	line "ひゃっかてん みてる"
+	cont "から まかせて"
+	cont "おいて よ！"
 	done
 
 ToddNumberDeclinedText:
-	text "Anyway…"
+	text "まあ… さいふが"
+	line "さみしく なったら"
+	cont "メモ しといてね。"
 
-	para "If you're short on"
-	line "money, take down"
-	cont "my number."
-
-	para "I'll call you when"
-	line "there's a sale."
+	para "とくばいの ときに"
+	line "でんわ するからね。"
 	done
 
 ToddPhoneFullText:
-	text "Your phone doesn't"
-	line "have enough memory"
-	cont "for more numbers."
+	text "でんわちょうが"
+	line "いっぱい みたいだね。"
+	cont "。"
 	done
 
 ToddRematchText:
-	text "I waited for you!"
-	line "I even cut back my"
-
-	para "shopping to raise"
-	line "my #MON better!"
+	text "まってた よ！"
+	line "そだてる ために"
+	cont "かいもの も へらして"
+	cont "いたんだ から！"
 	done
 
 ToddSaleText: ; unreferenced
 ; This is a duplicate of CamperToddSaleText in maps/Route34.asm.
-	text "Shopping under the"
-	line "sky!"
+	text "あおぞらの したで"
 
-	para "It feels so nice"
-	line "up on a rooftop."
+	para "おくじょうの かいもの"
+	line "さいこう だよね。"
 	done

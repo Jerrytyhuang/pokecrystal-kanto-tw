@@ -44,26 +44,25 @@ Route16Gate1FG1PushMovement:
 
 
 Route16Gate1FG1GamblerScriptText:
-	text "How'd you get in?"
-	line "Good effort!"
+	text "どうやってはいったの？"
+	line "がんばるわね！"
 	done
 
 Route16Gate1FG1WaitText:
-	text "Excuse me! Wait up"
-	line "please!"
+	text "すみません！"
+	line "ちょっとまってください"
 	done
 
 Route16Gate1FG1NoPedText:
-	text "No pedestrians are"
-	line "allowed on CYCLING"
-	cont "ROAD!"
+	text "サイクリングロードは"
+	line "ほこうしゃのつうこうは"
+	cont "きんしです！"
 	done
 
 Route16Gate1FG1SeaText:
-	text "CYCLING ROAD is a"
-	line "downhill course by"
-	cont "the sea. It's a"
-	cont "great ride."
+	text "サイクリングロードは"
+	line "うみそいのくだりざかだよ。"
+	cont "きもちよくはしれるぜ。"
 	done
 Route16Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

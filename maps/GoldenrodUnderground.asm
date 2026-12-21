@@ -419,232 +419,194 @@ GoldenrodUndergroundHiddenAntidote:
 	hiddenitem ANTIDOTE, EVENT_GOLDENROD_UNDERGROUND_HIDDEN_ANTIDOTE
 
 SupernerdEricSeenText:
-	text "I got booted out"
-	line "of the GAME COR-"
-	cont "NER."
-
-	para "I was trying to"
-	line "cheat using my"
-	cont "#MON…"
+	text "ゲームコーナーから"
+	line "……"
+	para "おいだされちまった。"
+	line "ポケモンでイカサマ…"
 	done
 
 SupernerdEricBeatenText:
-	text "…Grumble…"
+	text "……うっ……"
 	done
 
 SupernerdEricAfterBattleText:
-	text "I guess I have to"
-	line "do things fair and"
-	cont "square…"
+	text "やっぱりまじめに"
+	line "あそばなきゃだめだな…"
 	done
 
 SupernerdTeruSeenText:
-	text "Do you consider"
-	line "type alignments in"
-	cont "battle?"
-
-	para "If you know your"
-	line "type advantages,"
-
-	para "you'll do better"
-	line "in battle."
+	text "しょうぶでタイプあいしょうを"
+	line "かんがえてるかい？"
+	para "あいしょうがわかれば"
+	line "たたかいやすくなるよ！"
+	cont "。"
 	done
 
 SupernerdTeruBeatenText:
-	text "Ow, ow, ow!"
+	text "あちゃちゃちゃ！"
 	done
 
 SupernerdTeruAfterBattleText:
-	text "I know my #MON"
-	line "type alignments."
-
-	para "But I only use one"
-	line "type of #MON."
+	text "あいしょうはわかってるけど"
+	line "ひとつのタイプしか"
+	cont "つかわないんだよね。"
 	done
 
 PokemaniacIssacSeenText:
-	text "My #MON just"
-	line "got a haircut!"
-
-	para "I'll show you how"
-	line "strong it is!"
+	text "さんぱつしたばかりの"
+	line "！"
+	para "ポケモンがどれだけ"
+	line "つよいかみせてやる！"
 	done
 
 PokemaniacIssacBeatenText:
-	text "Aiyeeee!"
+	text "あちゃちゃ！"
 	done
 
 PokemaniacIssacAfterBattleText:
-	text "Your #MON will"
-	line "like you more if"
-
-	para "you give them"
-	line "haircuts."
+	text "ポケモンをさんぱつして"
+	line "あげるとすごく"
+	cont "。"
 	done
 
 PokemaniacDonaldSeenText:
-	text "I think you have"
-	line "some rare #MON"
-	cont "with you."
-
-	para "Let me see them!"
+	text "めずらしいポケモンを"
+	line "もってるみたいだな"
+	cont "みせてくれよ！"
 	done
 
 PokemaniacDonaldBeatenText:
-	text "Gaah! I lost!"
-	line "That makes me mad!"
+	text "ガアッ！まけた！"
+	line "くやしいぜ！"
 	done
 
 PokemaniacDonaldAfterBattleText:
-	text "Are you making a"
-	line "#DEX? Here's a"
-	cont "hot tip."
-
-	para "The HIKER on ROUTE"
-	line "33, ANTHONY, is a"
-	cont "good guy."
-
-	para "He'll phone you if"
-	line "he sees any rare"
-	cont "#MON."
+	text "ずかんをあつめてるのか？"
+	line "いいじょうほうをやろう。"
+	para "33ばんどうろのとうやまおとこ"
+	line "アンソニーはいいやつ"
+	cont "めずらしいポケモンをみたら"
+	cont "でんわでおしえてくれる。"
 	done
 
 GoldenrodUndergroundTheDoorsLockedText:
-	text "The door's locked…"
+	text "かぎがかかってる……"
 	done
 
 GoldenrodUndergroundTheDoorIsOpenText:
-	text "The door is open."
+	text "とびらがひらいた。"
 	done
 
 GoldenrodUndergroundBasementKeyOpenedDoorText:
-	text "The BASEMENT KEY"
-	line "opened the door."
+	text "ちかのかぎで"
+	line "とびらをあけた。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
-	text "Welcome!"
-
-	para "I run the #MON"
-	line "SALON!"
-
-	para "I'm the older and"
-	line "better of the two"
-	cont "HAIRCUT BROTHERS."
-
-	para "I can make your"
-	line "#MON beautiful"
-	cont "for just ¥{d:GOLDENRODUNDERGROUND_OLDER_HAIRCUT_PRICE}."
-
-	para "Would you like me"
-	line "to do that?"
+	text "いらっしゃいませ！"
+	para "ここはポケモンサロン"
+	para "さんぱつきょうだいのうち"
+	line "うでのいいあにのほうだよ。"
+	para "500円でポケモンを"
+	line "きれいにととのえるよ"
+	cont "やってみるかい？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAskWhichMonText:
-	text "Which #MON"
-	line "should I work on?"
+	text "どのポケモンを"
+	line "ととのえようか？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherWatchItBecomeBeautifulText:
-	text "OK! Watch it"
-	line "become beautiful!"
+	text "よし！きれいに"
+	line "しあげてやるぞ！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAllDoneText:
-	text "There! All done!"
+	text "よし かんせいだ！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherThatsAShameText:
-	text "Is that right?"
-	line "That's a shame!"
+	text "そうかい？"
+	line "そりゃざんねんだな！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherYoullNeedMoreMoneyText:
-	text "You'll need more"
-	line "money than that."
+	text "おきんがあしりないよ。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
-	text "I do only one"
-	line "haircut a day. I'm"
-	cont "done for today."
+	text "1かに1ひきだけなんだ。"
+	line "きょうはもう"
+	cont "みせじまいだよ。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "Welcome to the"
-	line "#MON SALON!"
-
-	para "I'm the younger"
-	line "and less expen-"
-	cont "sive of the two"
-	cont "HAIRCUT BROTHERS."
-
-	para "I'll spiff up your"
-	line "#MON for just"
-	cont "¥{d:GOLDENRODUNDERGROUND_YOUNGER_HAIRCUT_PRICE}."
-
-	para "So? How about it?"
+	text "ポケモンサロンへ"
+	line "！"
+	para "さんぱつきょうだいのうち"
+	line "りょうきんがやすいほうの"
+	cont "おとうとのほうだよ。"
+	para "300円でポケモンを"
+	line "カッコよくするよ！"
+	cont "どうだい？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
-	text "OK, which #MON"
-	line "should I do?"
+	text "どのポケモンを"
+	line "カッコよくしようか？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
-	text "OK! I'll make it"
-	line "look cool!"
+	text "よし！ビシッと"
+	line "きめてやるぞ！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAllDoneText:
-	text "There we go!"
-	line "All done!"
+	text "ほら かんせいだ！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherHowDisappointingText:
-	text "No? "
-	line "How disappointing!"
+	text "いいのかい？"
+	line "そりゃざんねんだな！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
-	text "You're a little"
-	line "short on funds."
+	text "おきんがすこし"
+	line "あしりないみたいだね。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:
-	text "I can do only one"
-	line "haircut a day."
-
-	para "Sorry, but I'm all"
-	line "done for today."
+	text "1かに1ひきだけなんだ。"
+	line "ごめんよ きょうは"
+	cont "もうおわりだ。"
 	done
 
 HaircutBrosText_SlightlyHappier:
 	text_ram wStringBuffer3
-	text " looks a"
-	line "little happier."
+	text_start
+	line "ちょっとうれしそうに"
+	cont "している。"
 	done
 
 HaircutBrosText_Happier:
 	text_ram wStringBuffer3
-	text " looks"
-	line "happy."
+	text_start
+	line "うれしそうにしている"
 	done
 
 HaircutBrosText_MuchHappier:
 	text_ram wStringBuffer3
-	text " looks"
-	line "delighted!"
+	text_start
+	line "すごくよろこんでいる！"
 	done
 
 GoldenrodUndergroundWeAreNotOpenTodayText:
-	text "We're not open"
-	line "today."
+	text "きょうはおやすみだよ。"
 	done
 
 GoldenrodUndergroundNoEntryText:
-	text "NO ENTRY BEYOND"
-	line "THIS POINT"
+	text "このさき たちいりきんし"
 	done
 
 GoldenrodUnderground_MapEvents:

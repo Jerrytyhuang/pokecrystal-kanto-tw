@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 507, 2000 ; height, weight
+	db "かえん@" ; species name
+	dw 17, 905 ; height (dm), weight (hg)
 
-	db   "It uses its wings"
-	next "to fly high. The"
-	next "temperature of its"
+	db   "つばさでたかくそらへ。"
+	next "たたかいをかさねるほど"
+	next "くちからはきだす"
 
-	page "fire increases as"
-	next "it gains exper-"
-	next "ience in battle.@"
+	page "ほのおのおんどは"
+	next "どんどんたかくなり"
+	next "いりょくもます。@"

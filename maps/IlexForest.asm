@@ -751,202 +751,148 @@ IlexForestPlayerStepsDownMovement:
 	step_end
 
 IlexForestApprenticeIntroText:
-	text "Oh, man… My boss"
-	line "is going to be"
-	cont "steaming…"
-
-	para "The FARFETCH'D"
-	line "that CUTS trees"
-
-	para "for charcoal took"
-	line "off on me."
-
-	para "I can't go looking"
-	line "for it here in the"
-	cont "ILEX FOREST."
-
-	para "It's too big, dark"
-	line "and scary for me…"
+	text "ああ まずいな…"
+	line "おやかたにおこられ"
+	cont "ちゃうよ…"
+	para "すみやきようのきをきる"
+	line "カモネギが"
+	cont "にげたんだ。"
+	para "ウバメのもりじゃ"
+	line "さがせないよ。"
+	para "ひろくてくらくて"
+	line "こわいし…"
 	done
 
 IlexForestApprenticeAfterText:
-	text "Wow! Thanks a"
-	line "whole bunch!"
-
-	para "My boss's #MON"
-	line "won't obey me be-"
-	cont "cause I don't have"
-	cont "a BADGE."
+	text "わあ！"
+	line "ほんとうにありがとう！"
+	para "ぼくバッジがないから"
+	line "おやかたのポケモンは"
+	cont "いうこときかないんだ"
 	done
 
 Text_ItsTheMissingPokemon:
-	text "It's the missing"
-	line "#MON!"
+	text "いなくなった"
+	line "ポケモンだ！"
 	done
 
 Text_Kwaaaa:
-	text "FARFETCH'D: Kwaa!"
+	text "カモネギ：ガアッ！"
 	done
 
 Text_CharcoalMasterIntro:
-	text "Ah! My FARFETCH'D!"
-
-	para "You found it for"
-	line "us, kid?"
-
-	para "Without it, we"
-	line "wouldn't be able"
-
-	para "to CUT trees for"
-	line "charcoal."
-
-	para "Thanks, kid!"
-
-	para "Now, how can I"
-	line "thank you…"
-
-	para "I know! Here, take"
-	line "this."
+	text "あ！うちのカモネギ！"
+	para "きみがみつけて"
+	line "くれたのかい？"
+	cont "たすかったよ！"
+	para "こいつがいないと"
+	line "すみやきのきが"
+	cont "きれないんだ。"
+	para "ありがとうよ！"
+	para "なんかおれいを…"
+	para "そうだ！"
+	line "これをやるよ。"
 	done
 
 Text_CharcoalMasterOutro:
-	text "That's the CUT HM."
-	line "Teach that to a"
-
-	para "#MON to clear"
-	line "small trees."
-
-	para "Of course, you"
-	line "have to have the"
-
-	para "GYM BADGE from"
-	line "AZALEA to use it."
+	text "いあいぎりの"
+	line "ひでんマシンだ。"
+	cont "おぼえさせれば"
+	cont "ほそいきをきれるぞ。"
+	para "もちろんヒワダの"
+	line "バッジがひつようだ"
+	cont "けどな。"
 	done
 
 Text_CharcoalMasterTalkAfter:
-	text "Do you want to"
-	line "apprentice as a"
-
-	para "charcoal maker"
-	line "with me?"
-
-	para "You'll be first-"
-	line "rate in ten years!"
+	text "ぼくのすみやきの"
+	line "でしになるかい？"
+	para "10ねんでひとりまえに"
+	line "なれるぞ！"
 	done
 
 Text_HeadbuttIntro:
-	text "What am I doing?"
-
-	para "I'm shaking trees"
-	line "using HEADBUTT."
-
-	para "It's fun. Here,"
-	line "you try it too!"
+	text "なんしてるかって？"
+	para "ずつきできを"
+	line "ゆらしてるんだ。"
+	para "めんしろいぞ。"
+	line "きみもやってみろよ！"
 	done
 
 Text_HeadbuttOutro:
-	text "Rattle trees with"
-	line "HEADBUTT. Some-"
-	cont "times, sleeping"
-	cont "#MON fall out."
+	text "ずつきでゆらすと"
+	para "たまにねている"
+	line "ポケモンがおちるんだ"
 	done
 
 Text_IlexForestLass:
-	text "Did something"
-	line "happen to the"
-	cont "forest's guardian?"
+	text "もりのまもりがみに"
+	line "なんかあったのかな？"
 	done
 
 IlexForestSignpostText:
-	text "ILEX FOREST is"
-	line "so overgrown with"
-
-	para "trees that you"
-	line "can't see the sky."
-
-	para "Please watch out"
-	line "for items that may"
-	cont "have been dropped."
+	text "ウバメのもりのきは"
+	line "しげりすぎて"
+	cont "そらがみえない。"
+	para "おとしものには"
+	line "きをつけて。"
 	done
 
 Text_IlexForestShrine:
-	text "ILEX FOREST"
-	line "SHRINE…"
-
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector…"
+	text "ウバメのもりのほこら…"
+	para "もりのまもりがみを"
+	line "まつっているんだ…"
 	done
 
 Text_ShrineCelebiEvent:
-	text "ILEX FOREST"
-	line "SHRINE…"
-
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector…"
-
-	para "Oh? What is this?"
-
-	para "It's a hole."
-	line "It looks like the"
-
-	para "GS BALL would fit"
-	line "inside it."
-
-	para "Want to put the GS"
-	line "BALL here?"
+	text "ウバメのもりのほこら…"
+	para "もりのまもりがみを"
+	line "まつっているんだ…"
+	para "おや？なんだろう？"
+	para "あながひらいてる。"
+	line "ジーエスボールが"
+	cont "はいりそうだ。"
+	para "ジーエスボールを"
+	line "いれますか？"
 	done
 
 Text_InsertGSBall:
-	text "<PLAYER> put in the"
-	line "GS BALL."
+	text "<PLAYER>は"
+	line "ジーエスボールをいれた。"
 	done
 
 Text_KurtCaughtCelebi:
-	text "Whew, wasn't that"
-	line "something!"
-
-	para "<PLAYER>, that was"
-	line "fantastic. Thanks!"
-
-	para "The legends about"
-	line "that SHRINE were"
-	cont "real after all."
-
-	para "I feel inspired by"
-	line "what I just saw."
-
-	para "It motivates me to"
-	line "make better BALLS!"
-
-	para "I'm going!"
+	text "ふう すごかったな！"
+	para "<PLAYER> "
+	line "ありがとうよ！"
+	para "ほこらのでんせつは"
+	line "ほんとうだったんだな。"
+	para "さっきのひかりけいで"
+	line "ひらめいたぞ。"
+	para "もっとすごいボールを"
+	line "つくれそうだ！"
+	para "じゃあな！"
 	done
 
 BugCatcherWayneSeenText:
-	text "Don't sneak up on"
-	line "me like that!"
-
-	para "You frightened a"
-	line "#MON away!"
+	text "そっとちかづくなよ！"
+	line "おどろくじゃないか！"
+	para "ポケモンが"
+	line "にげちまったぞ！"
 	done
 
 BugCatcherWayneBeatenText:
-	text "I hadn't seen that"
-	line "#MON before…"
+	text "あんなポケモン"
+	line "みたことないぜ…"
 	done
 
 BugCatcherWayneAfterBattleText:
-	text "A #MON I've"
-	line "never seen before"
-
-	para "fell out of the"
-	line "tree when I used"
-	cont "HEADBUTT."
-
-	para "I ought to use"
-	line "HEADBUTT in other"
-	cont "places too."
+	text "ずつきをしたら"
+	line "みたこともない"
+	cont "ポケモンがきから"
+	cont "おちてきたんだ。"
+	para "べつのばしょでも"
+	line "ためしてみよう。"
 	done
 
 IlexForest_MapEvents:
@@ -981,6 +927,6 @@ IlexForest_MapEvents:
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
 
 IlexForestAlreadyHaveHMText:
-	text "Oh, you already"
-	line "have that one!"
+	text "もうもってるのか？"
+	line "じゃあべつのひとにやるよ"
 	done

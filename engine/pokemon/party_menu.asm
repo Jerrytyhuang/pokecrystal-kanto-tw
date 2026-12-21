@@ -110,7 +110,7 @@ PlacePartyNicknames:
 	ret
 
 .CancelString:
-	db "CANCEL@"
+	db "やめる@"
 
 PlacePartyHPBar:
 	xor a
@@ -341,10 +341,10 @@ PlacePartyMonTMHMCompatibility:
 	ret
 
 .string_able
-	db "ABLE@"
+	db "おぼえられる@"
 
 .string_not_able
-	db "NOT ABLE@"
+	db "おぼえられない@"
 
 PlacePartyMonEvoStoneCompatibility:
 	ld a, [wPartyCount]
@@ -423,9 +423,9 @@ PlacePartyMonEvoStoneCompatibility:
 	ret
 
 .string_able
-	db "ABLE@"
+	db "おぼえられる@"
 .string_not_able
-	db "NOT ABLE@"
+	db "おぼえられない@"
 
 PlacePartyMonGender:
 	ld a, [wPartyCount]
@@ -467,13 +467,13 @@ PlacePartyMonGender:
 	ret
 
 .male
-	db "♂…MALE@"
+	db "♂…オス@"
 
 .female
-	db "♀…FEMALE@"
+	db "♀…メス@"
 
 .unknown
-	db "…UNKNOWN@"
+	db "…ふめい@"
 
 PlacePartyMonMobileBattleSelection:
 	ld a, [wPartyCount]
@@ -747,31 +747,31 @@ PartyMenuStrings:
 	dw ToWhichPKMNString
 
 ChooseAMonString:
-	db "Choose a #MON.@"
+	db "ポケモンをえらんで。@"
 
 UseOnWhichPKMNString:
-	db "Use on which <PK><MN>?@"
+	db "どれにつかう？@"
 
 WhichPKMNString:
-	db "Which <PK><MN>?@"
+	db "どれにする？@"
 
 TeachWhichPKMNString:
-	db "Teach which <PK><MN>?@"
+	db "どれにおしえる？@"
 
 MoveToWhereString:
-	db "Move to where?@"
+	db "どこにうつす？@"
 
 ChooseAFemalePKMNString: ; unreferenced
-	db "Choose a ♀<PK><MN>.@"
+	db "♀のポケモンえらんで。@"
 
 ChooseAMalePKMNString: ; unreferenced
-	db "Choose a ♂<PK><MN>.@"
+	db "♂のポケモンえらんで。@"
 
 ToWhichPKMNString:
-	db "To which <PK><MN>?@"
+	db "どれにもたせる？@"
 
 YouHaveNoPKMNString:
-	db "You have no <PK><MN>!@"
+	db "ポケモンがいない！@"
 
 PrintPartyMenuActionText:
 	ld a, [wCurPartyMon]

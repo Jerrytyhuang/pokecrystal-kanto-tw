@@ -148,68 +148,59 @@ RuinsOfAlphOutsidePlayerEnterLabMovement:
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "Hm? That's a #-"
-	line "DEX, isn't it?"
-	cont "May I see it?"
+	text "ん？ それは"
+	line "ポケモンずかん か？"
+	cont "みせて くれないか？"
 
-	para "There are so many"
-	line "kinds of #MON."
+	para "いろんな ポケモンが"
+	line "いるんだ なあ。"
 
-	para "Hm? What's this?"
+	para "ん？ これはなんだ？"
 
-	para "What is this"
-	line "#MON?"
+	para "この ポケモンは"
+	line "なんだ？"
 
-	para "It looks like the"
-	line "strange writing on"
+	para "いせきの かべの"
+	line "もじに にてるぞ。"
 
-	para "the walls of the"
-	line "RUINS."
+	para "もし ほんとうに"
+	line "ポケモン なら"
+	cont "もっと いるはずだ。"
 
-	para "If those drawings"
-	line "are really #-"
-	cont "MON, there should"
-	cont "be many more."
-
-	para "I know! Let me up-"
-	line "grade your #-"
-	cont "DEX. Follow me."
+	para "ずかんを バージョン"
+	line "アップ してやろう。"
+	cont "ついて こい。"
 	done
 
 SuperNerdStanSeenText:
-	text "What do you want?"
-	line "I'm studying--"
-	cont "don't disturb me!"
+	text "なんだ？"
+	line "けんきゅう ちゅうだ"
+	cont "じゃま するな！"
 	done
 
 SuperNerdStanBeatenText:
-	text "Sorry…"
-	line "I'm frustrated by"
-
-	para "our lack of real"
-	line "understanding…"
+	text "すまない…"
+	line "すすま なくて"
+	cont "イライラ してたんだ。"
 	done
 
 SuperNerdStanAfterBattleText:
-	text "The RUINS are from"
-	line "about 1500 years"
-	cont "ago."
+	text "この いせきは"
+	line "1500ねんまえ らしい。"
 
-	para "Nobody knows who"
-	line "built them."
+	para "だれが つくったか"
+	line "わからない。"
 
-	para "It's also not"
-	line "known if the #-"
-	cont "MON statues have"
-	cont "any meaning."
+	para "ポケモンの せきぞうの"
+	line "いみも まったく"
+	cont "わからない んだ。"
 
-	para "It's all one big"
-	line "mystery…"
+	para "すべてが なぞ だ…"
 	done
 
 PsychicNathanSeenText:
-	text "Hmmm… This is a"
-	line "strange place."
+	text "うーん… ふしぎな"
+	line "ばしょ だ。"
 	done
 
 PsychicNathanBeatenText:
@@ -217,65 +208,59 @@ PsychicNathanBeatenText:
 	done
 
 PsychicNathanAfterBattleText:
-	text "I like thinking"
-	line "here."
+	text "ここで かんがえるのが"
+	line "すき なんだ。"
 	done
 
 RuinsOfAlphOutsideMysteryChamberSignText:
-	text "MYSTERY STONE"
-	line "PANEL CHAMBER"
+	text "なぞの せきばんしつ"
 	done
 
 RuinsOfAlphSignText:
-	text "RUINS OF ALPH"
-	line "VISITORS WELCOME"
+	text "アルフの いせき"
+	line "ようこそ"
 	done
 
 RuinsOfAlphResearchCenterSignText:
-	text "RUINS OF ALPH"
-	line "RESEARCH CENTER"
+	text "アルフの いせき"
+	line "けんきゅうじょ"
 
-	para "THE AUTHORITY ON"
-	line "THE RUINS OF ALPH"
+	para "アルフの いせきの"
+	line "けんい が そろってる"
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "While exploring"
-	line "the RUINS, we"
+	text "いせきを しらべてたら"
+	line "なんだか へんな"
+	cont "けはいが したんだ。"
 
-	para "suddenly noticed"
-	line "an odd presence."
+	para "みんな こわくなって"
+	line "にげて きたよ。"
 
-	para "We all got scared"
-	line "and ran away."
-
-	para "You should be"
-	line "careful too."
+	para "きみも きをつけてね。"
 	done
 
 RuinsOfAlphOutsideFisherText2:
-	text "The RUINS hide a"
-	line "huge secret!"
+	text "おおきな ひみつが"
+	line "かくれて いるぞ！"
 
-	para "…I think…"
+	para "…たぶん な…"
 	done
 
 RuinsOfAlphOutsideYoungster1Text:
-	text "There are many"
-	line "kinds of UNOWN, so"
-
-	para "we use them for"
-	line "our secret codes."
+	text "アンノーンは たくさん"
+	line "しゅるいが あるから"
+	cont "あんごうに つかうぞ。"
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "A… H… E… A… D…"
-	line "Hmm…"
+	text "エー……エイチ……イー……"
+	line "エー… ディー… うーん…"
 
-	para "What?"
+	para "なんだ？"
 
-	para "I'm decoding this"
-	line "message!"
+	para "この あんごうを"
+	line "といて るんだ！"
 	done
 
 RuinsOfAlphOutside_MapEvents:

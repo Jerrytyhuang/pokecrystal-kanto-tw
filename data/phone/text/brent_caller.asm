@@ -1,163 +1,148 @@
 BrentRareTradeText:
-	text "Oh yeah, I got an"
-	line "extremely rare"
+	text "そういえばこのまえ"
+	line "こうかんでめずらしい"
+	cont "ポケモンもらったんだ。"
 
-	para "#MON in a trade"
-	line "a while back."
+	para "なにかしりたいか？"
 
-	para "Do you want to"
-	line "know what it is?"
-
-	para "Hehe, I'm keeping"
-	line "it a secret!"
+	para "へへ ひみつだよ！"
 	done
 
 BrentDefeatedMonText:
-	text "Oh yeah, I took"
-	line "down this wild"
-
-	para "@"
+	text "そういえばさっき"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
-	line "It wasn't rare"
+	text "。"
 
-	para "enough to bother"
-	line "catching."
+	para "レアじゃないから"
+	line "つかまえなかったぜ。"
 	done
 
 BrentLostAMonText:
-	text "Oh yeah, I saw a"
-	line "rare #MON about"
-	cont "an hour ago."
+	text "そういえば1じかん"
+	line "まえにレアなポケモンを"
+	cont "みかけたんだ。"
 
-	para "It was my first"
-	line "sighting. But I"
+	para "はじめてみたのに"
+	line "ボールをもって"
+	cont "なかったんだよ……"
 
-	para "didn't have any"
-	line "# BALLS…"
-
-	para "Would BILL laugh"
-	line "at my mistakes?"
+	para "マサキにわらわれ"
+	line "ちゃうかなあ。"
 	done
 
 BrentBattleRematchText:
-	text "You've got time"
-	line "like usual, right?"
+	text "どうせいつもみたいに"
+	line "ひまなんだろう？"
 
-	para "Feel like having a"
-	line "battle?"
+	para "しょうぶしないか？"
+	line "？"
 
-	para "It'll be a chance"
-	line "to see my rare"
+	para "オレのレアポケモンを"
+	line "おがめるチャンスだぞ！"
+	cont "おトクだぜ！"
 
-	para "#MON. It'll be"
-	line "worth your time!"
-
-	para "You know where--"
-	line "@"
+	para "ばしょはいつもの"
+	line "そこ @"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 	done
 
 BrentHangUpText:
-	text "So that's it then."
+	text "それじゃあな。"
 	done
 
 BrentFatherGossipText:
-	text "Did you know…?"
-	line "BILL's father is"
+	text "しってたか……？"
+	line "マサキのとうちゃんも"
 
-	para "supposed to be a"
-	line "great #MANIAC."
+	para "すごいポケモンマニア"
+	line "らしいぜ。"
 	done
 
 BrentGrandpaGossipText:
-	text "Did you know…?"
-	line "Apparently BILL's"
+	text "しってたか……？"
+	line "マサキのじいちゃんは"
 
-	para "grandpa isn't a"
-	line "#MANIAC."
+	para "マニアじゃないらしいぜ"
 	done
 
 BrentGoldenrodGossipText:
-	text "Did you know…?"
-	line "BILL's originally"
-	cont "from GOLDENROD."
+	text "しってたか……？"
+	line "マサキはもともと"
+	cont "コガネしゅっしんだぜ。"
 	done
 
 BrentRoute25GossipText:
-	text "Did you know…?"
-	line "BILL evidently"
+	text "しってたか……？"
+	line "マサキはいまカントーの"
 
-	para "lives on ROUTE 25"
-	line "in KANTO."
+	para "25ばんどうろにいるぜ"
+	line "。"
 	done
 
 BrentAbraGossipText:
-	text "Did you know…?"
-	line "ABRA was the first"
+	text "しってたか……？"
+	line "マサキがさいしょに"
 
-	para "#MON that BILL"
-	line "ostensibly caught."
+	para "つかまえたのはケーシィ"
+	line "らしいぜ。"
 	done
 
 BrentSisterGossipText:
-	text "Did you know…?"
-	line "BILL's younger"
+	text "しってたか……？"
+	line "マサキのいもうとは"
 
-	para "sister apparently"
-	line "can't wink."
+	para "ウインクがにがてらしい"
 	done
 
 BrentMilkGossipText:
-	text "Did you know…?"
-	line "BILL supposedly"
+	text "しってたか……？"
+	line "マサキはぎゅうにゅうが"
 
-	para "hates milk and"
-	line "can't drink it."
+	para "だいっきらいらしいぜ。"
 	done
 
 BrentBattlingGossipText:
-	text "Did you know…?"
-	line "Evidently, BILL"
+	text "しってたか……？"
+	line "マサキはしょうぶが"
 
-	para "isn't very good at"
-	line "battling."
+	para "にがてらしいぜ。"
 	done
 
 BrentFlowerShopGossipText:
-	text "Did you know…?"
-	line "BILL appears to"
+	text "しってたか……？"
+	line "マサキははなやの"
 
-	para "like the lady at"
-	line "the FLOWER SHOP."
+	para "おねえさんがすきらしい"
+	line "。"
 	done
 
 BrentKimonoGirlGossipText:
-	text "Did you know…?"
-	line "BILL's mother is"
+	text "しってたか……？"
+	line "マサキのかあちゃんは"
 
-	para "said to have been"
-	line "a KIMONO GIRL."
+	para "むかしまいこはんだって"
 	done
 
 BrentSorryImTooBusyText:
-	text "You wanted to hear"
-	line "about BILL?"
+	text "マサキのウワサを"
+	line "ききたいのか？"
 
-	para "Sorry, but I'm too"
-	line "busy for you."
+	para "わりい いまは"
+	line "いそがしいんだ。"
 
-	para "I'll call when I"
-	line "have time."
+	para "またひまなときに"
+	line "でんわするよ。"
 	done
 
 BrentReminderText:
-	text "You want to see my"
-	line "rare #MON."
+	text "オレのレアポケモンを"
+	line "みたいんだろう？"
 
-	para "Hurry over to"
+	para "はやく"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "こいよ。"
 	done

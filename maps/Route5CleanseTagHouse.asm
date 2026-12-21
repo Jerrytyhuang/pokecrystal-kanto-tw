@@ -31,31 +31,26 @@ HouseForSaleBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Route5CleanseTagHouseGrannyText1:
-	text "Eeyaaaah!"
+	text "イヤアアア！"
 
-	para "I sense a sinister"
-	line "shadow hovering"
-	cont "over you."
+	para "よくない かげが"
+	line "きみに とりついて"
+	cont "おるぞ。"
 
-	para "Take this to ward"
-	line "it off!"
+	para "これで おはらいしろ！"
 	done
 
 Route5CleanseTagHouseGrannyText2:
-	text "You were in mortal"
-	line "danger, but you"
-	cont "are protected now."
+	text "あぶない ところだった"
+	line "でも もう"
+	cont "まもられて いるぞ。"
 	done
 
 Route5CleanseTagHouseTeacherText:
-	text "My grandma is into"
-	line "warding off what"
+	text "おばあちゃんは"
+	line "あくりょう ばらいが"
 
-	para "she believes to be"
-	line "evil spirits."
-
-	para "I'm sorry that she"
-	line "startled you."
+	para "びっくりさせてごめん。"
 	done
 
 Route5CleanseTagHouse_MapEvents:

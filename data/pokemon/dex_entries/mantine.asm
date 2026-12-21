@@ -1,10 +1,10 @@
-	db "KITE@" ; species name
-	dw 611, 4850 ; height, weight
+	db "カイト@" ; species name
+	dw 21, 2200 ; height (dm), weight (hg)
 
-	db   "It swims along"
-	next "freely, eating"
-	next "things that swim"
+	db   "うみをゆうゆうと"
+	next "およぎながら"
+	next "くちのなかにながれ"
 
-	page "into its mouth."
-	next "Its whole body is"
-	next "very coarse.@"
+	page "こんだものをたべる。"
+	next "はだざわりは"
+	next "かなりざらざらだ。@"

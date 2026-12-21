@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
-	dw 307, 660 ; height, weight
+	db "でんげき@" ; species name
+	dw 11, 300 ; height (dm), weight (hg)
 
-	db   "When two"
-	next "ELECTABUZZ touch,"
-	next "they control the"
+	db   "2ひきがふれあうと"
+	next "からだの"
+	next "でんりゅうのつよさで"
 
-	page "electric currents"
-	next "to communicate"
-	next "their feelings.@"
+	page "じぶんのきもちを"
+	next "なかまに"
+	next "つたえあうのだ。@"

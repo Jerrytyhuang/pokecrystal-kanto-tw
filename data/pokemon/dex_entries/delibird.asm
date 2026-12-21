@@ -1,10 +1,10 @@
-	db "DELIVERY@" ; species name
-	dw 211, 350 ; height, weight
+	db "はこびや@" ; species name
+	dw 9, 160 ; height (dm), weight (hg)
 
-	db   "It always carries"
-	next "its food with it,"
-	next "wherever it goes."
+	db   "どこへいくにも"
+	next "いつもエサを"
+	next "もちあるいている。"
 
-	page "If attacked, it"
-	next "throws its food at"
-	next "the opponent.@"
+	page "てきにおそわれると"
+	next "エサをぶきにして"
+	next "なげつけてしまう。@"

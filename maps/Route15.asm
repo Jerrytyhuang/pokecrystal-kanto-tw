@@ -85,118 +85,95 @@ Route15PPUp:
 	itemball PP_UP
 
 TeacherColetteSeenText:
-	text "Have you forgotten"
-	line "anything?"
+	text "わすれものはない？"
 	done
 
 TeacherColetteBeatenText:
-	text "Kyaaah!"
+	text "きゃっ！"
 	done
 
 TeacherColetteAfterBattleText:
-	text "Before I became a"
-	line "teacher, I used to"
-
-	para "forget a lot of"
-	line "things."
+	text "せんせいになるまえは"
+	line "よくわすれものをしたわ。"
 	done
 
 TeacherHillarySeenText:
-	text "On sunny days, I"
-	line "think that the"
-
-	para "kids would rather"
-	line "be playing in the"
-
-	para "schoolyard than"
-	line "studying in class."
+	text "いいてんきのひは"
+	line "こどもたちもそとで"
+	cont "あそびたいわよね。"
 	done
 
 TeacherHillaryBeatenText:
-	text "I didn't want to"
-	line "lose…"
+	text "まけるつもりないのに…"
 	done
 
 TeacherHillaryAfterBattleText:
-	text "Studying is impor-"
-	line "tant, but exercise"
-	cont "is just as vital."
+	text "べんきょうもだいじだけど"
+	line "うんどうもおなじくらいだいじ"
 	done
 
 SchoolboyKippSeenText:
-	text "Hang on. I have to"
-	line "phone my mom."
+	text "まって さきにママに"
+	line "でんわしないと。"
 	done
 
 SchoolboyKippBeatenText:
-	text "Sorry, Mom!"
-	line "I was beaten!"
+	text "ごめんね ママ！"
+	line "まけちゃった！"
 	done
 
 SchoolboyKippAfterBattleText:
-	text "My mom worries so"
-	line "much about me, I"
-
-	para "have to phone her"
-	line "all the time."
+	text "ママがこころはいするから"
+	line "よくでんわするの。"
 	done
 
 SchoolboyTommySeenText:
-	text "Let's battle."
-	line "I won't lose!"
+	text "しょうぶしよう！"
+	line "まけないぞ！"
 	done
 
 SchoolboyTommyBeatenText:
-	text "I forgot to do my"
-	line "homework!"
+	text "しゅくだいわすれた！"
 	done
 
 SchoolboyTommyAfterBattleText:
-	text "Sayonara! I just"
-	line "learned that in my"
-	cont "Japanese class."
+	text "サヨナラ！がいこくごの"
+	line "じゅぎょうでならったんだ。"
 	done
 
 SchoolboyJohnnySeenText:
-	text "We're on a field"
-	line "trip to LAVENDER"
-
-	para "RADIO TOWER for"
-	line "social studies."
+	text "シオンのラジオきょくへ"
+	line "とおあしにいくんだ。"
 	done
 
 SchoolboyJohnnyBeatenText:
-	text "You're wickedly"
-	line "tough!"
+	text "つよすぎるよ！"
 	done
 
 SchoolboyJohnnyAfterBattleText:
-	text "I'm tired of walk-"
-	line "ing. I need to"
-	cont "take a break."
+	text "あるきつかれたよ "
+	line "ちょっとやすみたい。"
 	done
 
 SchoolboyBillySeenText:
-	text "My favorite class"
-	line "is gym!"
+	text "いちばんすきなじゅぎょうは"
+	line "からだいくなんだ！"
 	done
 
 SchoolboyBillyBeatenText:
-	text "Oh, no!"
-	line "How could I lose?"
+	text "うそだろ！"
+	line "どうしてまけた？"
 	done
 
 SchoolboyBillyAfterBattleText:
-	text "If #MON were a"
-	line "subject at school,"
-	cont "I'd be the best!"
+	text "がっこうでポケモンを"
+	line "おしえるならいちばんだな！"
 	done
 
 Route15SignText:
-	text "ROUTE 15"
+	text "15ばんどうろ"
 
-	para "FUCHSIA CITY -"
-	line "LAVENDER TOWN"
+	para "セキチクーシオン"
 	done
 
 Route15_MapEvents:

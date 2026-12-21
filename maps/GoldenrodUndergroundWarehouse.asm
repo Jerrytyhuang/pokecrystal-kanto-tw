@@ -96,116 +96,83 @@ GoldenrodUndergroundWarehouseUltraBall:
 	itemball ULTRA_BALL
 
 GruntM24SeenText:
-	text "How did you get"
-	line "this far?"
-
-	para "I guess it can't"
-	line "be helped. I'll"
-	cont "dispose of you."
+	text "よくここへ"
+	line "こられたな？"
+	para "しかたない "
+	line "かたづけるか。"
 	done
 
 GruntM24BeatenText:
-	text "I got disposed of…"
+	text "やられちまった……"
 	done
 
 GruntM24AfterBattleText:
-	text "TEAM ROCKET will"
-	line "keep going, wait-"
-	cont "ing for the return"
-	cont "of GIOVANNI."
-
-	para "We'll do whatever"
-	line "it takes."
+	text "サカキさまのきかんを"
+	line "まちつづけるのが"
+	cont "ロケットだんだ。"
+	para "なにがあっても"
+	line "あきらめないぞ。"
 	done
 
 GruntM14SeenText:
-	text "You're not going"
-	line "any farther!"
-
-	para "I don't show mercy"
-	line "to my enemies, not"
-	cont "even brats!"
+	text "とおさないぞ！"
+	para "てきならこどもでも"
+	line "ようしゃしないぞ！"
+	cont "いくぞ！"
 	done
 
 GruntM14BeatenText:
-	text "Blast it!"
+	text "くそっ！"
 	done
 
 GruntM14AfterBattleText:
-	text "I lost…"
-
-	para "Please forgive me,"
-	line "GIOVANNI!"
+	text "まけた……"
+	para "サカキさま ゆるして"
+	line "！"
 	done
 
 GruntM15SeenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "I remember you!"
-
-	para "You got me good"
-	line "at our hideout!"
+	text "ヘヘヘ！おぼえてるぜ！"
+	para "アジトでひどいめに"
+	line "あわせてくれたな！"
 	done
 
 GruntM15BeatenText:
-	text "Hyuck-hyuck-hyuck!"
-	line "So, that's how?"
+	text "ヘヘヘ！なんだ"
+	line "そのていどか？"
 	done
 
 GruntM15AfterBattleText:
-	text "Hyuck-hyuck-hyuck!"
-	line "That was a blast!"
-	cont "I'll remember you!"
+	text "ヘヘヘ！いいしょうぶ"
+	line "だったな！わすれんぞ！"
 	done
 
 DirectorIntroText:
-	text "DIRECTOR: Who?"
-	line "What? You came to"
-	cont "rescue me?"
-
-	para "Thank you!"
-
-	para "The RADIO TOWER!"
-
-	para "What's happening"
-	line "there?"
-
-	para "Taken over by TEAM"
-	line "ROCKET?"
-
-	para "Here. Take this"
-	line "CARD KEY."
+	text "きょくちょう：だれだ？"
+	line "たすけにきてくれたのか？"
+	para "ありがとう！"
+	para "そうだ ラジオとうは"
+	line "どうなっているんだ？"
+	para "せんきょされたのか？"
+	para "さあ このカードキーを"
+	line "！"
 	done
 
 DirectorCardKeyText:
-	text "DIRECTOR: Use that"
-	line "to open the shut-"
-	cont "ters on 3F."
+	text "きょくちょう：これで"
+	line "3かいのとびらがひらく。"
 	done
 
 DirectorAfterText:
-	text "I'm begging you to"
-	line "help."
-
-	para "There's no telling"
-	line "what they'll do if"
-
-	para "they control the"
-	line "transmitter."
-
-	para "They may even be"
-	line "able to control"
-
-	para "#MON using a"
-	line "special signal!"
-
-	para "You're the only"
-	line "one I can call on."
-
-	para "Please save the"
-	line "RADIO TOWER…"
-
-	para "And all the #-"
-	line "MON nationwide!"
+	text "どうかたのんだぞ。"
+	para "でんぱとうをうばわれたら"
+	line "なにがおこるか"
+	cont "わからない！"
+	para "とくしゅなでんぱで"
+	line "ポケモンをあやつるかも"
+	para "たのめるのはきみだけだ。"
+	para "ラジオとうとぜんこくの"
+	line "ポケモンをすくって！"
 	done
 
 GoldenrodUndergroundWarehouse_MapEvents:

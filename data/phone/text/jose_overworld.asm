@@ -1,73 +1,64 @@
 JoseAskNumber1Text:
-	text "If my @"
+	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "sees anything"
+	line "きれいなものみると"
+	cont "ひろってくるんだ。"
 
-	para "pretty, it goes"
-	line "and gets it."
+	para "きみもすきか？"
+	line "またひろってきたら"
+	cont "わけてやるよ。"
 
-	para "Do you like pretty"
-	line "things?"
+	para "ばんごうおしえて"
+	line "でんわするから。"
 
-	para "I could share if"
-	line "it gets some more."
-
-	para "What's your phone"
-	line "number? I'll call."
-
-	para "Don't expect a"
-	line "whole lot, OK?"
+	para "まあきたいしすぎるな"
+	line "よな！"
 	done
 
 JoseAskNumber2Text:
-	text "Do you like pretty"
-	line "things?"
+	text "きみもすきか？"
+	line "カモネギがまた"
+	cont "ひろったらやるよ。"
+	cont "。"
 
-	para "I could share if"
-	line "FARFETCH'D goes"
-	cont "and gets more."
-
-	para "What's your phone"
-	line "number? I'll call."
+	para "ばんごうおしえて"
+	line "でんわするから。"
 	done
 
 JoseNumberAcceptedText:
-	text "I'll call you as"
-	line "soon as I get"
-	cont "something pretty."
+	text "いいものてにはいれば"
+	line "すぐでんわするぜ。"
 	done
 
 JoseNumberDeclinedText:
-	text "You sure? Well,"
-	line "tell me if you"
-	cont "change your mind."
+	text "ほんとか？きがへんわ"
+	line "ったらまたこえかけて"
+	cont "くれよな。"
 	done
 
 JosePhoneFullText:
-	text "Huh? Your phone"
-	line "list is full."
+	text "あれ？でんわちょうが"
+	line "いっぱいだぜ。"
 	done
 
 JoseRematchText:
-	text "Tweet! Tweeeet!"
+	text "グワッ！グワワッ！"
 
-	para "Kept me waiting!"
-	line "Go, FARFETCH'D!"
+	para "またせてくれたな！"
+	line "いけ カモネギ！"
 	done
 
 JoseGiftText:
-	text "Kept me waiting!"
-	line "Look, this is it!"
+	text "またせてくれたな！"
+	line "ほら これだぜ！"
 
-	para "See? Isn't it some"
-	line "kind of pretty?"
+	para "どうだい？けっこう"
+	line "きれいだろう？"
 	done
 
 JosePackFullText:
-	text "Huh? You don't"
-	line "have anywhere to"
-
-	para "put this. Better"
-	line "come back for it."
+	text "あれ？もちものが"
+	line "いっぱいみたいだな"
+	cont "あとできなよ。"
 	done

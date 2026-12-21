@@ -17,29 +17,21 @@ CherrygroveGymSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CherrygroveGymSpeechHousePokefanMText:
-	text "You're trying to"
-	line "see how good you"
-
-	para "are as a #MON"
-	line "trainer?"
-
-	para "You better visit"
-	line "the #MON GYMS"
-
-	para "all over JOHTO and"
-	line "collect BADGES."
+	text "トレーナーとしての"
+	line "じつりょくを"
+	cont "しりたいのかい？"
+	para "それならジョウトの"
+	line "ポケモンジムをまわって"
+	cont "バッジをあつめな。"
 	done
 
 CherrygroveGymSpeechHouseBugCatcherText:
-	text "When I get older,"
-	line "I'm going to be a"
-	cont "GYM LEADER!"
-
-	para "I make my #MON"
-	line "battle with my"
-
-	para "friend's to make"
-	line "them tougher!"
+	text "おおきくなったら"
+	line "ジムリーダーになるぞ！"
+	para "ともだちのポケモンと"
+	line "しょうぶして"
+	cont "つよくしているん"
+	cont "だよ！"
 	done
 
 CherrygroveGymSpeechHouse_MapEvents:

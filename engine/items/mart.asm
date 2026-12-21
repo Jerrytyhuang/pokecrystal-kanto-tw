@@ -824,9 +824,9 @@ MenuHeader_BuySell:
 .MenuData
 	db STATICMENU_CURSOR ; strings
 	db 3 ; items
-	db "BUY@"
-	db "SELL@"
-	db "QUIT@"
+	db "かいにきた@"
+	db "うりにきた@"
+	db "なんでもない@"
 
 MartThanksText:
 	text_far _MartThanksText

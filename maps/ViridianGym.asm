@@ -62,109 +62,95 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "BLUE: Yo! Finally"
-	line "got here, huh?"
+	text "グリーン：よう！"
+	line "ついにここまできたか"
 
-	para "I wasn't in the"
-	line "mood at CINNABAR,"
+	para "グレンしまでは"
+	line "きのりがしなかったが"
 
-	para "but now I'm ready"
-	line "to battle you."
+	para "いまはたたかうじゅんびが"
+	line "バッチリできてるぜ！"
 
-	para "…"
+	para "……"
 
-	para "You're telling me"
-	line "you conquered all"
-	cont "the GYMS in JOHTO?"
+	para "ジョウトのジムを"
+	line "ぜんぶせいはしたって？"
 
-	para "Heh! JOHTO's GYMS"
-	line "must be pretty"
-	cont "pathetic then."
+	para "ふん！ジョウトの"
+	line "ジムもたいした"
+	cont "ことないな。"
 
-	para "Hey, don't worry"
-	line "about it."
+	para "あくくおもうなよ "
 
-	para "I'll know if you"
-	line "are good or not by"
+	para "じつちからがあるか"
+	line "しょうぶでたしかめて"
+	cont "やるぜ！"
 
-	para "battling you right"
-	line "now."
-
-	para "Ready, JOHTO"
-	line "CHAMP?"
+	para "かくごはいいか "
+	line "ジョウトのおうじゃよ？"
 	done
 
 LeaderBlueWinText:
-	text "BLUE: What?"
+	text "グリーン：なんだと？"
 
-	para "How the heck did I"
-	line "lose to you?"
+	para "このおれが"
+	line "まけるなんて…"
 
-	para "…"
+	para "……"
 
-	para "Tch, all right…"
-	line "Here, take this--"
-	cont "it's EARTHBADGE."
+	para "ちっ しかたない…"
+	line "もってけーー"
+	cont "グリーンバッジだ。"
 	done
 
 Text_ReceivedEarthBadge:
-	text "<PLAYER> received"
-	line "EARTHBADGE."
+	text "<PLAYER>は"
+	line "グリーンバッジいるて！"
 	done
 
 LeaderBlueAfterText:
-	text "BLUE: …"
+	text "グリーン：……"
 
-	para "All right, I was"
-	line "wrong. You're the"
+	para "おれのみこみちがいだ。"
+	line "たしかにうでのある"
+	cont "トレーナーだな。"
 
-	para "real deal. You are"
-	line "a good trainer."
+	para "だがいつかかならず"
+	line "おまえをたおしてやる！"
 
-	para "But I'm going to"
-	line "beat you someday."
-
-	para "Don't you forget"
-	line "it!"
+	para "わすれるなよ！"
 	done
 
 LeaderBlueEpilogueText:
-	text "BLUE: Listen, you."
+	text "グリーン：いいか。"
 
-	para "You'd better not"
-	line "lose until I beat"
-	cont "you. Got it?"
+	para "おれがたおすまで"
+	line "ほかのやつにまけんじゃ"
+	cont "ねえぞ！わかったな？"
 	done
 
 ViridianGymGuideText:
-	text "Yo, CHAMP in"
-	line "making!"
+	text "ようみらいのおうじゃ！"
 
-	para "How's it going?"
-	line "Looks like you're"
-	cont "on a roll."
+	para "ちょうしはどうだ？"
+	line "ぜっこうちょうみたいだな。"
 
-	para "The GYM LEADER is"
-	line "a guy who battled"
+	para "ここのリーダーは"
+	line "3ねんまえおうじゃと"
+	cont "げきせんをくりひろげたおとこだ"
 
-	para "the CHAMPION three"
-	line "years ago."
+	para "てつよいあいてだぞ。"
 
-	para "He's no pushover."
-
-	para "Give it everything"
-	line "you've got!"
+	para "ぜんちからで"
+	line "いどんでこい！"
 	done
 
 ViridianGymGuideWinText:
-	text "Man, you are truly"
-	line "tough…"
+	text "すごいな おまえ…"
 
-	para "That was a heck of"
-	line "an inspirational"
-
-	para "battle. It brought"
-	line "tears to my eyes."
+	para "なみだがでそうなほど"
+	line "あついしょうぶだったぜ。"
+	cont "かんどうしたぞ。"
 	done
 
 ViridianGym_MapEvents:

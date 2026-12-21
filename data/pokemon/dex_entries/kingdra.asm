@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 511, 3350 ; height, weight
+	db "ドラゴン@" ; species name
+	dw 18, 1520 ; height (dm), weight (hg)
 
-	db   "It stores energy"
-	next "by sleeping at"
-	next "underwater depths"
+	db   "ほかのいきものが"
+	next "すめないしんかいの"
+	next "そこでしずかに"
 
-	page "at which no other"
-	next "life forms can"
-	next "survive.@"
+	page "ねむりながら"
+	next "おおきなエネルギーを"
+	next "たくわえている。@"

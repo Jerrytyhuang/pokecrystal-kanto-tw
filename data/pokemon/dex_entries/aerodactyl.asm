@@ -1,10 +1,10 @@
-	db "FOSSIL@" ; species name
-	dw 511, 1300 ; height, weight
+	db "かせき@" ; species name
+	dw 18, 590 ; height (dm), weight (hg)
 
-	db   "In prehistoric"
-	next "times, this"
-	next "#MON flew"
+	db   "おおむかしのそらを"
+	next "このポケモンは"
+	next "おそれることなく"
 
-	page "freely and"
-	next "fearlessly through"
-	next "the skies.@"
+	page "じゆうにとびまわった"
+	next "そらのおうじゃとも"
+	next "よばれるポケモン。@"

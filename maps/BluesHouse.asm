@@ -72,89 +72,83 @@ DaisyScript:
 	end
 
 DaisyHelloEra1Text:
-	text "DAISY: #MON are"
-	line "living things!"
-	para "If they get tired,"
-	line "give them a rest!"
+	text "ナナミ「ポケモンも"
+	line "いきているのよ！"
+
+	para "つかれたときは"
+	line "ちゃんとやすませて"
+	cont "あげてね。"
 	done
 
 DaisyHelloText:
-	text "DAISY: Hi! My kid"
-	line "brother is the GYM"
+	text "ナナミ「やあ！"
+	line "おとうとはトキワの"
 
-	para "LEADER in VIRIDIAN"
-	line "CITY."
+	para "ジムリーダーなの。"
 
-	para "But he goes out"
-	line "of town so often,"
-
-	para "it causes problems"
-	line "for the trainers."
+	para "でもよくでかけるから"
+	line "トレーナーのみんなが"
+	para "こまってるみたい。"
 	done
 
 DaisyOfferGroomingText:
-	text "DAISY: Hi! Good"
-	line "timing. I'm about"
-	cont "to have some tea."
+	text "ナナミ「ちょうど"
+	line "いいところにきたわ！"
+	para "いまおちゃをいれるの。"
 
-	para "Would you like to"
-	line "join me?"
+	para "いっしょにどう？"
 
-	para "Oh, your #MON"
-	line "are a bit dirty."
+	para "あら ポケモンが"
+	line "すこしよごれてるわ。"
 
-	para "Would you like me"
-	line "to groom one?"
+	para "１ぴきブラッシング"
+	line "してあげようか？"
 	done
 
 DaisyWhichMonText:
-	text "DAISY: Which one"
-	line "should I groom?"
+	text "ナナミ「どのこを"
+	line "ブラッシングする？"
 	done
 
 DaisyAlrightText:
-	text "DAISY: OK, I'll"
-	line "get it looking"
-	cont "nice in no time."
+	text "ナナミ「よし "
+	line "すぐにきれいにするわ"
 	done
 
 GroomedMonLooksContentText:
 	text_ram wStringBuffer3
-	text " looks"
-	line "content."
+	text "とっても"
+	line "きもちよさそう。"
 	done
 
 DaisyAllDoneText:
-	text "DAISY: There you"
-	line "go! All done."
+	text "ナナミ「はい "
+	line "できあがり！"
 
-	para "See? Doesn't it"
-	line "look nice?"
+	para "みてみて "
+	line "きれいになったでしょ"
 
-	para "It's such a cute"
-	line "#MON."
+	para "とってもかわいい"
+	line "ポケモンね。"
 	done
 
 DaisyAlreadyGroomedText:
-	text "DAISY: I always"
-	line "have tea around"
+	text "ナナミ「まいにち"
+	line "このじかんにおちゃなの"
 
-	para "this time. Come"
-	line "join me."
+	para "いっしょにどうぞ。"
 	done
 
 DaisyRefusedText:
-	text "DAISY: You don't"
-	line "want to have one"
+	text "ナナミ「しないの？"
+	line "じゃあおちゃに"
 
-	para "groomed? OK, we'll"
-	line "just have tea."
+	para "しましょう。"
 	done
 
 DaisyCantGroomEggText:
-	text "DAISY: Oh, sorry."
-	line "I honestly can't"
-	cont "groom an EGG."
+	text "ナナミ「ごめんね "
+	line "タマゴはできないの。"
 	done
 
 BluesHouse_MapEvents:

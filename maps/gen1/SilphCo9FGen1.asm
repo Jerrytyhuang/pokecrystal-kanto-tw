@@ -142,75 +142,79 @@ SilphCo9FG1Door4Script:
 
 
 TrainerSilphCo9FG1ASeenText:
-	text "Your #MON seem"
-	line "to adore you, kid!"
+	text "きみのポケモン"
+	line "なついているな"
+	cont "ボウズ！"
 	done
 
 TrainerSilphCo9FG1ABeatenText:
-	text "Ghaaah!"
+	text "ガアッ！"
 	done
 
 TrainerSilphCo9FG1AAfterText:
-	text "If I had started"
-	line "as a trainer at"
-	cont "your age..."
+	text "おれもきみくらいの"
+	line "ころからトレーナーに"
+	cont "なっていれば……"
 	done
 
 TrainerSilphCo9FG1BSeenText:
-	text "Your #MON have"
-	line "weak points! I can"
-	cont "nail them!"
+	text "おまえのポケモン"
+	line "じゃくてんがあるぞ！"
+	cont "そこをてっていてきに"
+	cont "ついてやる！"
 	done
 
 TrainerSilphCo9FG1BBeatenText:
-	text "You hammered me!"
+	text "やられ"
+	line "ちまった！"
 	done
 
 TrainerSilphCo9FG1BAfterText:
-	text "Exploiting weak"
-	line "spots does work!"
-	cont "Think about"
-	cont "element types!"
+	text "じゃくてんをつくのは"
+	line "だいじだぞ！"
+	cont "タイプをかんがえろよ！"
 	done
 
 TrainerSilphCo9FG1CSeenText:
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "おれはロケット"
+	line "4きょうだいのひとりだ！"
 	done
 
 TrainerSilphCo9FG1CBeatenText:
-	text "Warg! Brothers, I"
-	line "lost!"
+	text "うわっ！"
+	line "きょうだいよ まけたぞ！"
 	done
 
 TrainerSilphCo9FG1CAfterText:
-	text "My brothers will"
-	line "avenge me!"
+	text "きょうだいたちが"
+	line "あだをとってくれるぞ！"
 	done
 
 SilphCo9FG1NurseTiredText:
-	text "You look tired!"
-	line "You should take a"
-	cont "quick nap!"
+	text "なんだか"
+	line "つかれてるみたいね！"
+	cont "すこしおひるね"
+	cont "していくといいわ！"
 	done
 
 SilphCo9FG1NurseDontGiveUpText:
-	text "Don't give up!"
+	text "あきらめないでね！"
 	done
 
 SilphCo9FG1NurseThanksText:
-	text "Thank you so much!"
+	text "ほんとうに"
+	line "ありがとう！"
 	done
 
 SilphCo9FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "ドアがひらいた！"
 	done
 
 SilphCo9FG1NeedCardKeyText:
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "くそっ！"
+	line "カードキーがひつようだ！"
 	done
 SilphCo9FGen1_MapEvents:
 	db 0, 0 ; filler

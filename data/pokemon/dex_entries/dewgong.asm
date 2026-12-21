@@ -1,10 +1,10 @@
-	db "SEA LION@" ; species name
-	dw 507, 2650 ; height, weight
+	db "あしか@" ; species name
+	dw 17, 1200 ; height (dm), weight (hg)
 
-	db   "It sleeps under"
-	next "shallow ocean"
-	next "waters during the"
+	db   "ひるまはあさいうみの"
+	next "そこでねむり"
+	next "さむいよるになると"
 
-	page "day, then looks"
-	next "for food at night"
-	next "when it's cold.@"
+	page "めをさまして"
+	next "うみをおよぎながら"
+	next "エサをさがすのだ。@"

@@ -1,63 +1,53 @@
 GavenAskNumber1Text:
-	text "Wow, you're tough."
-	line "I haven't battled"
+	text "うわ つよいな。"
+	line "こんなにほんきで"
+	cont "たたかったのひさしぶり"
 
-	para "that seriously in"
-	line "a long time."
+	para "ばんごうをおしえて"
+	line "くれないか？"
 
-	para "Could I get your"
-	line "phone number?"
-
-	para "I'd like to battle"
-	line "again when I heal"
-
-	para "@"
+	para "おれの@"
 	text_ram wStringBuffer4
-	text " and the"
-	line "rest of my team."
+	text_start
+	line "となかまをかいふく"
+	cont "させたらもういちど"
+	cont "たたかいたいんだ。"
 	done
 
 GavenAskNumber2Text:
-	text "Could I get your"
-	line "phone number?"
+	text "ばんごうをおしえて"
+	line "くれないか？"
 
-	para "I'd like to battle"
-	line "again when I heal"
-
-	para "@"
+	para "おれの@"
 	text_ram wStringBuffer4
-	text " and the"
-	line "rest of my team."
+	text_start
+	line "となかまをかいふく"
+	cont "させたらもういちど"
+	cont "たたかいたいんだ。"
 	done
 
 GavenNumberAcceptedText:
-	text "How should I beat"
-	line "you? I'm tormented"
-
-	para "by those thoughts"
-	line "all the time…"
+	text "どうしたらきみに"
+	line "かてるのかなあ？"
+	cont "ずっとそればかり…"
 	done
 
 GavenNumberDeclinedText:
-	text "OK… I understand…"
-	line "But if you change"
-
-	para "your mind, give me"
-	line "a shout anytime."
+	text "そうか……わかった。"
+	line "でもきがかわったら"
+	cont "いつでもこえかけろよ"
 	done
 
 GavenPhoneFullText:
-	text "Your phone's"
-	line "memory is full."
-
-	para "You can't register"
-	line "my number."
+	text "とうろくするあきが"
+	line "いっぱいみたいだぞ。"
+	cont "はいりきらないよ。"
 	done
 
 GavenRematchText:
-	text "Hi! I've been"
-	line "waiting for you!"
+	text "やあ！まってたぜ！"
+	line "！"
 
-	para "This time, I'm"
-	line "going to win!"
+	para "こんどこそかつぞ！"
+	line "！"
 	done

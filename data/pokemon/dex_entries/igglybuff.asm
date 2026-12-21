@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 100, 20 ; height, weight
+	db "ふうせん@" ; species name
+	dw 3, 10 ; height (dm), weight (hg)
 
-	db   "Instead of walking"
-	next "with its short"
-	next "legs, it moves"
+	db   "みじかいあしで"
+	next "あるくよりも"
+	next "ボールのように"
 
-	page "around by bouncing"
-	next "on its soft,"
-	next "tender body.@"
+	page "やわらかいからだで"
+	next "はずんでいどうする"
+	next "ほうがはやいのだ。@"

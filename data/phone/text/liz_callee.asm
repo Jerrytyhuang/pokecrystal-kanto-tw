@@ -1,81 +1,77 @@
 LizAnswerPhoneText:
-	text "Hello, @"
+	text "はい こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "speaking."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good morning."
+	para "あ <PLAY_G>。"
+	line "おはよう。"
 	done
 
 LizAnswerPhoneDayText:
-	text "Hello, @"
+	text "はい こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "speaking."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "How are you?"
+	para "あ <PLAY_G>。"
+	line "げんきにしてる？"
 	done
 
 LizAnswerPhoneNiteText:
-	text "Hello, @"
+	text "はい こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "speaking."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good evening."
+	para "あ <PLAY_G>。"
+	line "こんばんは。"
 	done
 
 LizGreetText:
-	text "Good morning,"
-	line "<PLAY_G>."
+	text "おはよう <PLAY_G>"
 
-	para "This is @"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "."
-	line "Were you sleeping?"
+	text "。"
+	line "まだねていたの？"
 	done
 
 LizGreetDayText:
-	text "Hi, <PLAY_G>."
-	line "This is @"
+	text "やあ <PLAY_G>。"
+	line "あたし@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "How are things"
-	line "going for you?"
+	para "さいきんどうしてる"
+	line "かな？"
 	done
 
 LizGreetNiteText:
-	text "Good evening,"
-	line "<PLAY_G>."
+	text "こんばんは<PLAY_G>"
 
-	para "This is @"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "."
-	line "Are you awake?"
+	text "。"
+	line "まだおきてる？"
 	done
 
 LizGenericText:
-	text "I had some time,"
-	line "so I called you."
+	text "ちょっとひまだった"
+	line "からでんわしたの。"
 
-	para "So anyway, how are"
-	line "your #MON?"
+	para "そういえばきみの"
+	line "ポケモンはげんき？"
 
-	para "Me, I take my"
+	para "まいにち"
 	line "@"
 	text_ram wStringBuffer4
-	text " to the"
+	text "をキキョウ"
+	cont "のセンターにつれてく"
 
-	para "#MON CENTER in"
-	line "VIOLET every day,"
+	para "からいつでも"
+	line "バッチリげんきよ！"
 
-	para "so it's doing just"
-	line "fantastic!"
-
-	para "I'm friends with"
-	line "the receptionist!"
+	para "うけつけのおねえさん"
+	line "ともなかよしなのよ！"
 	done

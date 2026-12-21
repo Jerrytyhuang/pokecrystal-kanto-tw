@@ -56,8 +56,8 @@ CableClubFriendScript:
 	end
 
 .FriendReadyText:
-	text "Your friend is"
-	line "ready."
+	text "おともだちのじゅんびが"
+	line "できました。"
 	done
 
 Colosseum_MapEvents:

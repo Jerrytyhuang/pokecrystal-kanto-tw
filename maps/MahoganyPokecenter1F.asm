@@ -22,33 +22,29 @@ MahoganyPokecenter1FCooltrainerFScript:
 	jumptextfaceplayer MahoganyPokecenter1FCooltrainerFText
 
 MahoganyPokecenter1FPokefanMText:
-	text "What's this? TEAM"
-	line "ROCKET has come"
-	cont "back?"
+	text "どうしたんだ？"
+	line "ロケットだんがまたか？"
 
-	para "I saw some men in"
-	line "black at LAKE OF"
-	cont "RAGE…"
+	para "いかりのみずうみで"
+	line "くろいふくのおとこを"
+	cont "なんにんもみたぞ……"
 	done
 
 MahoganyPokecenter1FYoungsterText:
-	text "I stop my #MON"
-	line "from evolving too"
-	cont "early."
+	text "ぼくはポケモンを"
+	line "はやめにしんか"
 
-	para "I make them learn"
-	line "certain moves be-"
-	cont "fore I let them"
-	cont "evolve."
+	para "させないようにしてる"
+	line "おぼえたいワザを"
+	cont "おぼえてからさ。"
 	done
 
 MahoganyPokecenter1FCooltrainerFText:
-	text "#MON do become"
-	line "stronger when they"
+	text "しんかすれば"
+	line "たしかにつよいけど"
 
-	para "evolve, but they"
-	line "also learn moves"
-	cont "more slowly."
+	para "ワザをおぼえるのが"
+	line "おそくなるからな。"
 	done
 
 MahoganyPokecenter1F_MapEvents:

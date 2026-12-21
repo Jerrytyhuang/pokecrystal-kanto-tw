@@ -1,10 +1,10 @@
-	db "HARD SHELL@" ; species name
-	dw 311, 3350 ; height, weight
+	db "だんがん@" ; species name
+	dw 12, 1520 ; height (dm), weight (hg)
 
-	db   "It will not stay"
-	next "still, even while"
-	next "it's a pupa. It"
+	db   "さなぎのあいだもじっと"
+	next "していることはない。"
+	next "かたいからのすぐしたには"
 
-	page "already has arms"
-	next "and legs under its"
-	next "solid shell.@"
+	page "すでにたくましい"
+	next "てとあしがしっかりと"
+	next "できあがっている。@"

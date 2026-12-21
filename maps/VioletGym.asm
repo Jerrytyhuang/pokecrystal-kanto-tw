@@ -111,172 +111,124 @@ VioletGymStatue:
 	jumpstd GymStatue2Script
 
 FalknerIntroText:
-	text "I'm FALKNER, the"
-	line "VIOLET #MON GYM"
-	cont "leader!"
-
-	para "People say you can"
-	line "clip flying-type"
-
-	para "#MON's wings"
-	line "with a jolt of"
-	cont "electricity…"
-
-	para "I won't allow such"
-	line "insults to bird"
-	cont "#MON!"
-
-	para "I'll show you the"
-	line "real power of the"
-
-	para "magnificent bird"
-	line "#MON!"
+	text "キキョウジムの"
+	line "リーダーのハヤトだ！"
+	para "でんげきでとりのはねを"
+	line "おれるなどと"
+	cont "いうやつがいるが……"
+	para "とりポケモンを"
+	line "バカにするな！"
+	para "とりポケモンの"
+	line "ほんとうのつよさを"
+	cont "みせてやる！"
 	done
 
 FalknerWinLossText:
-	text "…Darn! My dad's"
-	line "cherished bird"
-	cont "#MON…"
-
-	para "All right."
-	line "Take this."
-
-	para "It's the official"
-	line "#MON LEAGUE"
-	cont "ZEPHYRBADGE."
+	text "……くそっ！"
+	line "ちちのたいせつな"
+	cont "とりポケモンが……"
+	para "わかった "
+	line "これをうけとれ。"
+	para "ポケモンリーグに"
+	line "みとめられた"
+	cont "ウイングバッジだ。"
 	done
 
 ReceivedZephyrBadgeText:
-	text "<PLAYER> received"
-	line "ZEPHYRBADGE."
+	text "<PLAYER>は"
+	line "ウイングバッジかくとく！"
 	done
 
 FalknerZephyrBadgeText:
-	text "ZEPHYRBADGE"
-	line "raises the attack"
-	cont "power of #MON."
-
-	para "It also enables"
-	line "#MON to use"
-
-	para "FLASH, if they"
-	line "have it, anytime."
-
-	para "Here--take this"
-	line "too."
+	text "ウイングバッジで"
+	line "こうげきがあがる。"
+	para "それにいつでも"
+	line "フラッシュが"
+	cont "つかえるようになるぞ。"
+	para "ほれ これも"
+	line "もっていけ。"
 	done
 
 FalknerTMMudSlapText:
-	text "By using a TM, a"
-	line "#MON will"
-
-	para "instantly learn a"
-	line "new move."
-
-	para "Think before you"
-	line "act--a TM can be"
-	cont "used only once."
-
-	para "TM31 contains"
-	line "MUD-SLAP."
-
-	para "It reduces the"
-	line "enemy's accuracy"
-
-	para "while it causes"
-	line "damage."
-
-	para "In other words, it"
-	line "is both defensive"
-	cont "and offensive."
+	text "わざマシンなら"
+	line "すぐにわざを"
+	cont "おぼえられるぞ。"
+	para "ただし1かいしか"
+	line "つかえないから"
+	cont "よくかんがえろ。"
+	para "わざマシン31は"
+	line "どろかけだ。"
+	para "ダメージをあたえて"
+	line "あいてのめいちゅうを"
+	cont "さげるわざだ。"
+	para "つまり"
+	line "こうしゅけんびさ。"
 	done
 
 FalknerFightDoneText:
-	text "There are #MON"
-	line "GYMS in cities and"
-	cont "towns ahead."
-
-	para "You should test"
-	line "your skills at"
-	cont "these GYMS."
-
-	para "I'm going to train"
-	line "harder to become"
-
-	para "the greatest bird"
-	line "master!"
+	text "このさきのまちにも"
+	line "ジムはある。"
+	para "そこでうでを"
+	line "ためしてみるがいい。"
+	para "おれももっと"
+	line "しゅぎょうして"
+	cont "さいきょうのとりつかいだ！"
 	done
 
 BirdKeeperRodSeenText:
-	text "The keyword is"
-	line "guts!"
-
-	para "Those here are"
-	line "training night and"
-
-	para "day to become bird"
-	line "#MON masters."
-
-	para "Come on!"
+	text "だいじなのはこんじょう！"
+	para "みんなまいにち"
+	line "とりマスターをめざして"
+	cont "しゅぎょうしている。"
+	para "いくぞ！"
 	done
 
 BirdKeeperRodBeatenText:
-	text "Gaaah!"
+	text "ぐあああ！"
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "FALKNER's skills"
-	line "are for real!"
-
-	para "Don't get cocky"
-	line "just because you"
-	cont "beat me!"
+	text "ハヤトのじつりょくは"
+	line "ほんものだぞ！"
+	para "おれにかったからと"
+	line "ゆだんするなよ！"
 	done
 
 BirdKeeperAbeSeenText:
-	text "Let me see if you"
-	line "are good enough to"
-	cont "face FALKNER!"
+	text "ハヤトにいどむ"
+	line "しかくがあるか"
+	cont "ためしてやる！"
 	done
 
 BirdKeeperAbeBeatenText:
-	text "This can't be"
-	line "true!"
+	text "そんなばかな！"
 	done
 
 BirdKeeperAbeAfterBattleText:
-	text "This is pathetic,"
-	line "losing to some"
-	cont "rookie trainer…"
+	text "しんじんに"
+	line "まけるとは"
+	cont "なさけない……"
 	done
 
 VioletGymGuideText:
-	text "Hey! I'm no train-"
-	line "er but I can give"
-	cont "some advice!"
-
-	para "Believe me!"
-	line "If you believe, a"
-
-	para "championship dream"
-	line "can come true."
-
-	para "You believe?"
-	line "Then listen."
-
-	para "The grass-type is"
-	line "weak against the"
-
-	para "flying-type. Keep"
-	line "this in mind."
+	text "おっ！アドバイス"
+	line "してやるよ！"
+	cont "きいてくれ！"
+	para "おれをしんじろ！"
+	line "しんじればチャンピオンの"
+	cont "ゆめもかなうぞ。"
+	para "しんじるかい？"
+	line "じゃあきけよ。"
+	para "くさタイプは"
+	line "ひこうによわい。"
+	cont "おぼえておけよ。"
 	done
 
 VioletGymGuideWinText:
-	text "Nice battle! Keep"
-	line "it up, and you'll"
-
-	para "be the CHAMP in no"
-	line "time at all!"
+	text "いいしょうぶだった！"
+	line "そのちょうしで"
+	cont "チャンピオンを"
+	cont "めざせ！"
 	done
 
 VioletGym_MapEvents:

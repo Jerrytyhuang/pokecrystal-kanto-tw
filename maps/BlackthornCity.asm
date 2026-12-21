@@ -143,171 +143,151 @@ BlackthornCityMartSign:
 	jumpstd MartSignScript
 
 Text_ClairIsOut:
-	text "I am sorry."
+	text "もうしわけありません。"
 
-	para "CLAIR, our GYM"
-	line "LEADER, entered"
+	para "リーダーのイブキなら"
+	line "ジムのうらのりゅうの"
+	cont "あなにいきました。"
 
-	para "the DRAGON'S DEN"
-	line "behind the GYM."
-
-	para "I have no idea"
-	line "when our LEADER"
-	cont "will return."
+	para "いつもどってくるかは"
+	line "わかりません。"
 	done
 
 Text_ClairIsIn:
-	text "CLAIR, our GYM"
-	line "LEADER, is waiting"
-	cont "for you."
+	text "リーダーのイブキが"
+	line "まっていますよ。"
 
-	para "However, it would"
-	line "be impossible for"
-
-	para "a run-of-the-mill"
-	line "trainer to win."
+	para "まあ ふつうのやつじゃ"
+	line "かてないだろうけどな。"
 	done
 
 Text_ClairIsBeaten:
-	text "You defeated"
-	line "CLAIR?"
+	text "イブキにかつたのか？"
 
-	para "That's amazing!"
+	para "そりゃすごい！"
 
-	para "I've never heard"
-	line "of her losing to"
-
-	para "anyone other than"
-	line "LANCE."
+	para "ワタルいがいには"
+	line "だれにもまけたことが"
+	cont "ないってきいたぞ。"
 	done
 
 BlackthornGrampsRefusesEntryText:
-	text "No. Only chosen"
-	line "trainers may train"
-
-	para "here."
-	line "Please leave."
+	text "だめだ。えらばれた"
+	line "ものしかここでは"
+	cont "しゅぎょうできない。"
 	done
 
 BlackthornGrampsGrantsEntryText:
-	text "If CLAIR allows"
-	line "it, her grand-"
-	cont "father--our MASTER"
-	cont "--will also."
+	text "イブキがいいなら"
+	line "そふのちょうろうも"
+	cont "きっとなっとく"
+	cont "してくれるはずだ。"
 
-	para "You may enter."
+	para "とおっていいぞ。"
 	done
 
 BlackBeltText_WeirdRadio:
-	text "My radio's busted?"
-	line "Lately, I only get"
-	cont "this weird signal."
+	text "ラジオこわれたか？"
+	line "さいきんへんのでんぱしか"
+	cont "きこえないんだ。"
 	done
 
 BlackBeltText_VoicesInMyHead:
-	text "Arooo! Voices in"
-	line "my head!"
+	text "うわっ！あたまのなかに"
+	line "へんのこえがきこえる！"
 
-	para "Huh? I'm listening"
-	line "to my radio!"
+	para "あれ？ラジオを"
+	line "きいてただけか！"
 	done
 
 BlackthornCooltrainerF1Text:
-	text "Are you going to"
-	line "make your #MON"
-	cont "forget some moves?"
+	text "わざわすれさせに"
+	line "きたのか？"
 	done
 
 BlackthornYoungsterText:
-	text "Dragon masters all"
-	line "come from the city"
-	cont "of BLACKTHORN."
+	text "ドラゴンつかいはみんな"
+	line "フスベしゅっしんだ。"
 	done
 
 MeetSantosText:
-	text "SANTOS: …"
+	text "サトシ：……"
 
-	para "It's Saturday…"
+	para "きょうはどようび……"
 
-	para "I'm SANTOS of"
-	line "Saturday…"
+	para "ぼくはどようびの"
+	line "サトシ……"
 	done
 
 SantosGivesGiftText:
-	text "You can have this…"
+	text "これあげる……"
 	done
 
 SantosGaveGiftText:
-	text "SANTOS: …"
+	text "サトシ：……"
 
-	para "SPELL TAG…"
+	para "のろいのおふだ……"
 
-	para "Ghost-type moves"
-	line "get stronger…"
+	para "ゴーストタイプのわざが"
+	line "つよくなるよ……"
 
-	para "It will frighten"
-	line "you…"
+	para "なんだか"
+	line "ぶきみだよね……"
 	done
 
 SantosSaturdayText:
-	text "SANTOS: …"
+	text "サトシ：……"
 
-	para "See you again on"
-	line "another Saturday…"
+	para "つぎのどようびに"
+	line "またあおう……"
 
-	para "I won't have any"
-	line "more gifts…"
+	para "もうべつのものは"
+	line "あげないよ……"
 	done
 
 SantosNotSaturdayText:
-	text "SANTOS: Today's"
-	line "not Saturday…"
+	text "サトシ：きょうは"
+	line "どようびじゃない……"
 	done
 
 BlackthornCooltrainerF2Text:
-	text "Wow, you came"
-	line "through the ICE"
-	cont "PATH?"
+	text "わあ こおりのぬけみち"
+	line "からきたの？"
 
-	para "You must be a real"
-	line "hotshot trainer!"
+	para "すごくつよい"
+	line "トレーナーなんだね！"
 	done
 
 BlackthornCitySignText:
-	text "BLACKTHORN CITY"
+	text "フスベシティ"
 
-	para "A Quiet Mountain"
-	line "Retreat"
+	para "しずかなやまあいのまち"
 	done
 
 BlackthornGymSignText:
-	text "BLACKTHORN CITY"
-	line "#MON GYM"
-	cont "LEADER: CLAIR"
+	text "フスベシティジム"
+	line "リーダー：イブキ"
 
-	para "The Blessed User"
-	line "of Dragon #MON"
+	para "せいなるドラゴン"
+	line "ポケモンのつかいて"
 	done
 
 MoveDeletersHouseSignText:
-	text "MOVE DELETER'S"
-	line "HOUSE"
+	text "わすれおやじのいえ"
 	done
 
 DragonDensSignText:
-	text "DRAGON'S DEN"
-	line "AHEAD"
+	text "このさきりゅうのあな"
 	done
 
 BlackthornCityTrainerTipsText:
-	text "TRAINER TIPS"
+	text "おとくなけいじばん！"
 
-	para "A #MON holding"
-	line "a MIRACLEBERRY"
+	para "ポケモンにきせきのみを"
+	line "もたせておくと"
 
-	para "will cure itself"
-	line "of any status"
-	cont "problem."
+	para "すべてのいじょうを"
+	line "なおしてくれるぞ。"
 	done
 
 BlackthornCity_MapEvents:

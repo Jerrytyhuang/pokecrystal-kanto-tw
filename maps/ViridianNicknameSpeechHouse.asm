@@ -33,31 +33,26 @@ Rattey:
 	end
 
 ViridianNicknameSpeechHousePokefanMText:
-	text "Do you put a lot"
-	line "of thought into"
+	text "ポケモンになまえを"
+	line "つけるのすきかい？"
 
-	para "naming your"
-	line "#MON?"
-
-	para "Giving them good"
-	line "nicknames adds to"
-
-	para "the fun of trading"
-	line "with others."
+	para "いいニックネームなら"
+	line "こうかんするときも"
+	cont "たのしいぞ。"
 	done
 
 ViridianNicknameSpeechHouseLassText:
-	text "They're SPEARY--"
-	line "a SPEAROW--and"
-	cont "RATTEY--a RATTATA."
+	text "オニドリルのオニと"
+	line "コラッタのラッタが"
+	cont "ここにいるよ。"
 	done
 
 SpearyText:
-	text "SPEARY: Ch-chun!"
+	text "オニ：チュチュチュ！"
 	done
 
 RatteyText:
-	text "RATTEY: Kikiii!"
+	text "ラッタ：チチチ！"
 	done
 
 ViridianNicknameSpeechHouse_MapEvents:

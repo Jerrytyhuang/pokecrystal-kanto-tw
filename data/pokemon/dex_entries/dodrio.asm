@@ -1,10 +1,10 @@
-	db "TRIPLEBIRD@" ; species name
-	dw 511, 1880 ; height, weight
+	db "みつごどり@" ; species name
+	dw 18, 852 ; height (dm), weight (hg)
 
-	db   "An enemy that"
-	next "takes its eyes off"
-	next "any of the three"
+	db   "3つのあたまのうち"
+	next "ひとつでもゆだんし"
+	next "めをはなしてしまうと"
 
-	page "heads--even for a"
-	next "second--will get"
-	next "pecked severely.@"
+	page "いっしゅんのうちに"
+	next "はげしくつつかれて"
+	next "しまうぞ。@"

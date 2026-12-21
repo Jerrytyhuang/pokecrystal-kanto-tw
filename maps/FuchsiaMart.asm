@@ -21,18 +21,14 @@ FuchsiaMartCooltrainerFScript:
 	jumptextfaceplayer FuchsiaMartCooltrainerFText
 
 FuchsiaMartFisherText:
-	text "I was hoping to"
-	line "buy some SAFARI"
-
-	para "ZONE souvenirs,"
-	line "but it's closed…"
+	text "サファリのおみやげ"
+	line "かいたかったのに"
+	cont "おやすみなんだって……"
 	done
 
 FuchsiaMartCooltrainerFText:
-	text "The SAFARI ZONE"
-	line "WARDEN's grand-"
-	cont "daughter lives in"
-	cont "town."
+	text "えんちょうのまごが"
+	line "このまちにすんでるよ。"
 	done
 
 FuchsiaMart_MapEvents:

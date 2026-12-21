@@ -1,10 +1,10 @@
-	db "VIRTUAL@" ; species name
-	dw 200, 720 ; height, weight
+	db "バーチャル@" ; species name
+	dw 6, 325 ; height (dm), weight (hg)
 
-	db   "This manmade"
-	next "#MON evolved"
-	next "from the latest"
+	db   "さいしんのかがくわざじゅつで"
+	next "しんかさせたじんこうの"
+	next "ポケモン。"
 
-	page "technology. It"
-	next "may have unprog-"
-	next "rammed reactions.@"
+	page "プログラムにはない"
+	next "ふしぎなはんのうを"
+	next "ときどきみせるのだ。@"

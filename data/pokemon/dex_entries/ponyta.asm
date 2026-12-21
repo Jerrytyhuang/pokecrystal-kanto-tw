@@ -1,10 +1,10 @@
-	db "FIRE HORSE@" ; species name
-	dw 303, 660 ; height, weight
+	db "ひのうま@" ; species name
+	dw 10, 300 ; height (dm), weight (hg)
 
-	db   "Training by"
-	next "jumping over grass"
-	next "that grows longer"
+	db   "まいにちぐんぐんのびる"
+	next "くさむらをとびこえて"
+	next "くんれんすることで "
 
-	page "every day has made"
-	next "it a world-class"
-	next "jumper.@"
+	page "せかいトップクラスの"
+	next "ジャンプちからをもつ"
+	next "なてとなった。@"

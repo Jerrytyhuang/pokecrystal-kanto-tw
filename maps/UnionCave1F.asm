@@ -85,116 +85,95 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "You're headed to"
-	line "AZALEA, are you?"
-
-	para "Let my #MON see"
-	line "if you are good"
-	cont "enough to battle."
+	text "ヒワダへいくのかい？"
+	para "しょうぶするしかくが"
+	line "あるかおれのポケモンで"
+	cont "ためしてやるぜ！"
 	done
 
 HikerRussellBeatenText:
-	text "Oh, oh, oh!"
+	text "お お おおっ！"
 	done
 
 HikerRussellAfterBattleText:
-	text "All right, then!"
-	line "I've decided."
-
-	para "I'm not leaving"
-	line "until my #MON"
-	cont "get tougher!"
+	text "よし！きめたぞ。"
+	para "ポケモンがつよくなる"
+	line "までおれはぜったいに"
+	cont "ここをでないぞ！"
 	done
 
 PokemaniacLarrySeenText:
-	text "I roam far and"
-	line "wide in search of"
-	cont "#MON."
-
-	para "Are you looking"
-	line "for #MON too?"
-
-	para "Then you're my"
-	line "collecting rival!"
+	text "ポケモンをさがして"
+	line "あちこちあるいてるの。"
+	para "きみもさがしてるの？"
+	para "ならしゅうしゅうのライバル"
+	line "ってわけだね！"
 	done
 
 PokemaniacLarryBeatenText:
-	text "Ugh. My poor #-"
-	line "MON…"
+	text "ううっ……"
+	line "かわいいポケモンが…"
 	done
 
 PokemaniacLarryAfterBattleText:
-	text "Every Friday, you"
-	line "can hear #MON"
-
-	para "roars from deep"
-	line "inside the cave."
+	text "まいしゅうきんようびになると"
+	line "どうくつのおくからなきこえが"
+	cont "きこえるんだって。"
 	done
 
 HikerDanielSeenText:
-	text "Whoa! What a"
-	line "surprise!"
-
-	para "I didn't expect to"
-	line "see anyone here!"
+	text "うわっ！おどろいた！"
+	para "こんなところにひとが"
+	line "いるとはな！"
 	done
 
 HikerDanielBeatenText:
-	text "Whoa! I'm beaten"
-	line "big time!"
+	text "うわっ！ざんぱいだぜ！"
 	done
 
 HikerDanielAfterBattleText:
-	text "I was conned into"
-	line "buying a SLOWPOKE-"
-	cont "TAIL."
-
-	para "I feel sorry for"
-	line "the poor #MON."
+	text "おいしいシッポを"
+	line "だまされてかったんだ。"
+	para "あのポケモンが"
+	line "かわいそうだよ。"
 	done
 
 FirebreatherBillSeenText:
-	text "ZUBAT's SUPERSONIC"
-	line "keeps confusing"
-	cont "my #MON."
-
-	para "I'm seriously"
-	line "upset about that!"
+	text "ズバットのちょうおん"
+	line "ぱでおれのポケモンが"
+	cont "こんらんしっぱなしだ。"
+	para "ムカつくぜ！"
 	done
 
 FirebreatherBillBeatenText:
-	text "I flamed out!"
+	text "おれのほのおがきえた！"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "On weekends, you"
-	line "can hear strange"
-
-	para "roars from deep in"
-	line "the cave."
+	text "しゅうまつになるとどうくつの"
+	line "おくからへんななきこえが"
+	cont "きこえてくるんだ。"
 	done
 
 FirebreatherRaySeenText:
-	text "If it's light, a"
-	line "cave isn't scary."
-
-	para "If you're strong,"
-	line "#MON aren't"
-	cont "scary."
+	text "あかりがあれば"
+	line "どうくつもこわくない。"
+	para "つよければポケモンも"
+	line "こわくないんだ。"
 	done
 
 FirebreatherRayBeatenText:
-	text "FLASH!"
+	text "フラッシュ！"
 	done
 
 FirebreatherRayAfterBattleText:
-	text "It's my #MON's"
-	line "fire that lights"
-	cont "up this cave."
+	text "このどうくつをてらすのは"
+	line "おれのポケモンがはく"
+	cont "ほのおなんだぜ。"
 	done
 
 UnionCave1FUnusedSignText:
-	text "UNION CAVE"
+	text "つながりのどうくつ"
 	done
 
 UnionCave1F_MapEvents:

@@ -114,12 +114,12 @@ AcademyBlackboard:
 	dbw BANK(@), NULL
 
 .Text:
-	db "PSN@"
-	db "PAR@"
-	db "SLP@"
-	db "BRN@"
-	db "FRZ@"
-	db "QUIT@"
+	db "どく@"
+	db "まひ@"
+	db "ねむり@"
+	db "やけど@"
+	db "こおり@"
+	db "やめる@"
 
 AcademyNotebook:
 	opentext
@@ -161,250 +161,196 @@ AcademyEarlSpinMovement:
 	step_end
 
 AcademyEarlIntroText:
-	text "EARL, I am!"
-
-	para "Wonderful are"
-	line "#MON, yes!"
-
-	para "Teach you I will"
-	line "to be a better"
-	cont "trainer!"
-
-	para "What you want to"
-	line "know? Want to be"
-	cont "a winner is you?"
+	text "はじめ ワタシ！"
+	para "ポケモンすてき "
+	line "ハイ！"
+	para "アナタをもっとよい"
+	line "トレーナーに"
+	cont "おしえる ワタシ！"
+	para "なにしりたいアナタ？"
+	line "かちたいと"
+	cont "おもってる？"
 	done
 
 AcademyEarlTeachHowToWinText:
-	text "Good! Teach you,"
-	line "I will!"
-
-	para "In battle, #MON"
-	line "top on list jump"
-	cont "out first!"
-
-	para "Change order in"
-	line "list, make battle"
-	cont "easy, maybe!"
-
-	para "More from me you"
-	line "want to hear?"
+	text "ヨシ！"
+	line "おしえる ワタシ！"
+	para "たたかうとき "
+	line "リストのいちばんうえの"
+	cont "ポケモンがさきにでる！"
+	para "じゅんばんをかえると"
+	line "らくにかてる "
+	cont "かも！"
+	para "もっとききたい"
+	line "かアナタ？"
 	done
 
 AcademyEarlTeachMoreText:
-	text "So, want to know"
-	line "how to raise"
-	cont "#MON well?"
+	text "では じょうずな"
+	line "ポケモンのそだてかた"
+	cont "しりたいか？"
 	done
 
 AcademyEarlTeachHowToRaiseWellText:
-	text "Fine! Teach you,"
-	line "I will!"
-
-	para "If #MON come"
-	line "out in battle even"
-
-	para "briefly, some EXP."
-	line "Points it gets."
-
-	para "At top of list put"
-	line "weak #MON."
-
-	para "Switch in battle"
-	line "quick!"
-
-	para "This way, weak"
-	line "#MON strong"
-	cont "become!"
+	text "ヨシ！"
+	line "おしえる ワタシ！"
+	para "ポケモンは"
+	line "すこしでもたたかえば"
+	cont "けいけんちを"
+	cont "もらえる！"
+	para "リストのうえには"
+	line "よわいポケモンおく。"
+	para "すぐこうたいする！"
+	para "そうすればよわい"
+	line "ポケモンも"
+	cont "つよくなる！"
 	done
 
 AcademyEarlNoMoreToTeachText:
-	text "Oh! Smart student"
-	line "you are! Nothing"
-	cont "more do I teach!"
-
-	para "Good to #MON"
-	line "you must be!"
+	text "おお！かしこい"
+	line "せいと アナタ！"
+	cont "もうおしえること"
+	cont "ない ワタシ！"
+	para "ポケモンをたいせつに"
+	line "する ゼッタイ！"
 	done
 
 EarlsPokemonAcademyYoungster1Text:
-	text "I'm taking notes"
-	line "of the teacher's"
-	cont "lecture."
-
-	para "I'd better copy"
-	line "the stuff on the"
-	cont "blackboard too."
+	text "せんせいのノートの"
+	line "メモをとってるんだ。"
+	para "くろいたのことも"
+	line "うつさないとな。"
 	done
 
 EarlsPokemonAcademyGameboyKid1Text:
-	text "I traded my best"
-	line "#MON to the"
-	cont "guy beside me."
+	text "いちばんつよいポケモンを"
+	line "となりのひとに"
+	cont "こうかんしたんだ。"
 	done
 
 EarlsPokemonAcademyGameboyKid2Text:
-	text "Huh? The #MON I"
-	line "just got is hold-"
-	cont "ing something!"
+	text "あれ？"
+	line "もらったポケモンが"
+	cont "どうぐをもってる！"
 	done
 
 EarlsPokemonAcademyYoungster2Text:
-	text "A #MON holding"
-	line "a BERRY will heal"
-	cont "itself in battle."
-
-	para "Many other items"
-	line "can be held by"
-	cont "#MON…"
-
-	para "It sure is tough"
-	line "taking notes…"
+	text "きのじつをもたせると"
+	line "たたかいのさいちゅうに"
+	cont "じぶんでかいふくするよ。"
+	para "ほかにもいろ"
+	line "もたせられるけど…"
+	para "ノートをとるのは"
+	line "たいへんだよ…"
 	done
 
 AcademyBlackboardText:
-	text "The blackboard"
-	line "describes #MON"
-
-	para "status changes in"
-	line "battle."
+	text "くろいたにポケモンの"
+	line "じょうたいいじょうについて"
+	cont "かいてある。"
 	done
 
 AcademyBlackboardText2: ; unreferenced
-	text "Read which topic?"
+	text "どれをよむ？"
 	done
 
 AcademyPoisonText:
-	text "If poisoned, a"
-	line "#MON steadily"
-	cont "loses HP."
-
-	para "Poison lingers"
-	line "after the battle,"
-
-	para "and HP is lost as"
-	line "you walk."
-
-	para "To cure it, use an"
-	line "ANTIDOTE."
+	text "どくじょうたいだと"
+	line "どんどんたいりょくが"
+	cont "へっていく。"
+	para "たたかいのあとも"
+	line "きえないし"
+	cont "あるくたびに"
+	cont "たいりょくがへる。"
+	para "なおすには"
+	line "どくけしをつかおう。"
 	done
 
 AcademyParalysisText:
-	text "Paralysis reduces"
-	line "speed and may"
-	cont "prevent movement."
-
-	para "It remains after"
-	line "battle, so use"
-	cont "a PARLYZ HEAL."
+	text "まひはすばやさがさがり"
+	line "うごけないこともある。"
+	para "たたかいのあともきえない。"
+	line "なおすには"
+	cont "まひなおしをつかおう。"
 	done
 
 AcademySleepText:
-	text "If asleep, your"
-	line "#MON can't make"
-	cont "a move."
-
-	para "A sleeping #MON"
-	line "doesn't wake up"
-	cont "after battle."
-
-	para "Wake it up with"
-	line "an AWAKENING."
+	text "ねむっていると"
+	line "ポケモンは"
+	cont "うごけない。"
+	para "たたかいのあとも"
+	line "おきたりしない。"
+	cont "ねむけざましで"
+	para "おこそう。"
+	line "すぐにおきるぞ。"
 	done
 
 AcademyBurnText:
-	text "A burn steadily"
-	line "consumes HP."
-
-	para "It also reduces"
-	line "attack power."
-
-	para "A burn lingers"
-	line "after battle."
-
-	para "Use a BURN HEAL as"
-	line "the cure."
+	text "やけどはどんどん"
+	line "たいりょくがへる。"
+	para "こうげきちからもさがるぞ。"
+	para "たたかいのあとも"
+	line "きえない。"
+	para "なおすには"
+	line "やけどなおしだ。"
 	done
 
 AcademyFreezeText:
-	text "If your #MON is"
-	line "frozen, it can't"
-	cont "do a thing."
-
-	para "It remains frozen"
-	line "after battle."
-
-	para "Thaw it out with"
-	line "an ICE HEAL."
+	text "こおりじょうたいになると"
+	line "なんもできない。"
+	para "たたかいのあとも"
+	line "こおったままだ。"
+	para "こおりなおしで"
+	line "とかそう。"
 	done
 
 AcademyNotebookText:
-	text "It's this kid's"
-	line "notebook…"
-
-	para "Catch #MON"
-	line "using # BALLS."
-
-	para "Up to six can be"
-	line "in your party."
-
-	para "Keep reading?"
+	text "このこのノートだ…"
+	line "のぞいてみよう。"
+	para "モンスターボールで"
+	line "ポケモンをつかまえる。"
+	para "てもちは6ひきまで"
+	line "もてる。"
+	para "つづきをよむ？"
 	done
 
 AcademyNotebookText1:
-	text "Before throwing a"
-	line "# BALL, weaken"
-	cont "the target first."
-
-	para "A poisoned or"
-	line "burned #MON is"
-	cont "easier to catch."
-
-	para "Keep reading?"
+	text "ボールをなげるまえに"
+	line "あいてをよわらせる。"
+	para "どくややけどなら"
+	line "もっとつかまえ"
+	cont "やすい。"
+	para "つづきをよむ？"
 	done
 
 AcademyNotebookText2:
-	text "Some moves may"
-	line "cause confusion."
-
-	para "Confusion may make"
-	line "a #MON attack"
-	cont "itself."
-
-	para "Leaving battle"
-	line "clears up any"
-	cont "confusion."
-
-	para "Keep reading?"
+	text "あいてをこんらん"
+	line "させるわざもある。"
+	para "こんらんすると"
+	line "じぶんをこうげきする"
+	para "こともある。"
+	line "たたかいからでるとなおる。"
+	para "つづきをよむ？"
 	done
 
 AcademyNotebookText3:
-	text "People who catch"
-	line "and use #MON"
-
-	para "in battle are"
-	line "#MON trainers."
-
-	para "They are expected"
-	line "to visit #MON"
-
-	para "GYMS and defeat"
-	line "other trainers."
-
-	para "The next page"
-	line "is… Blank!"
-
-	para "Boy: E-he-he…"
-
-	para "I haven't written"
-	line "anymore…"
+	text "ポケモンをつかまえ"
+	line "たたかわせるひとが"
+	cont "ポケモントレーナー。"
+	para "ジムにいって"
+	line "ほかのトレーナーを"
+	cont "たおすべき。"
+	para "つぎのページは…"
+	line "まっしろだ！"
+	para "おとこのこ：えへへ…"
+	para "まだそこまで"
+	line "かいてないんだ…"
 	done
 
 AcademyStickerMachineText:
-	text "This super machine"
-	line "prints data out as"
-
-	para "stickers!"
+	text "データをシールに"
+	line "できるすごい"
+	cont "マシンだ！"
 	done
 
 EarlsPokemonAcademy_MapEvents:

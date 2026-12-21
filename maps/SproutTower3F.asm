@@ -162,184 +162,143 @@ SproutTower3FRivalLeavesElderMovement:
 	step_end
 
 SproutTowerElderLecturesRivalText:
-	text "ELDER: You are in-"
-	line "deed skilled as a"
-	cont "trainer."
-
-	para "As promised, here"
-	line "is your HM."
-
-	para "But let me say"
-	line "this: You should"
-
-	para "treat your"
-	line "#MON better."
-
-	para "The way you battle"
-	line "is far too harsh."
-
-	para "#MON are not"
-	line "tools of war…"
+	text "ちょうろう「トレーナー"
+	line "としての うでは"
+	cont "たしか だな。"
+	para "やくそく どおり"
+	line "ひでんマシンを"
+	cont "やろう。"
+	para "しかし ひとこという："
+	line "ポケモンを もっと"
+	cont "たいせつに せい。"
+	para "たたかいかたが"
+	line "きびし すぎる。"
+	para "ポケモンは どうぐでは"
+	line "ない のだ…"
 	done
 
 SproutTowerRivalOnlyCareAboutStrongText:
-	text "…"
-	line "…Humph!"
-
-	para "He claims to be"
-	line "the ELDER but"
-	cont "he's weak."
-
-	para "It stands to"
-	line "reason."
-
-	para "I'd never lose to"
-	line "fools who babble"
-
-	para "about being nice"
-	line "to #MON."
-
-	para "I only care about"
-	line "strong #MON"
-	cont "that can win."
-
-	para "I really couldn't"
-	line "care less about"
-	cont "weak #MON."
+	text "……"
+	line "…ふん！"
+	para "ちょうろうと なのって"
+	line "このていど かよ。"
+	para "あたりまえ だ。"
+	para "ポケモンを やさしく"
+	line "しろなんて バカな"
+	cont "ヤツには まけないぞ。"
+	para "かてる つよいポケモン"
+	line "だけ あればいい。"
+	para "よわい ポケモンなんか"
+	line "しらない ね。"
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
-	text "<RIVAL> used an"
-	line "ESCAPE ROPE!"
+	text "シルバーは"
+	line "あなぬけのヒモをつかう"
 	done
 
 SageLiSeenText:
-	text "So good of you to"
-	line "come here!"
-
-	para "SPROUT TOWER is a"
-	line "place of training."
-
-	para "People and #MON"
-	line "test their bonds"
-
-	para "to build a bright"
-	line "future together."
-
-	para "I am the final"
-	line "test."
-
-	para "Allow me to check"
-	line "the ties between"
-
-	para "your #MON and"
-	line "you!"
+	text "よく ここまで きた！"
+	para "マダツボミのとう は"
+	line "しゅぎょうの ばしょ。"
+	para "ひとと ポケモンが"
+	line "きずなを ためし "
+	cont "あかるい みらいを"
+	cont "つくる のじゃ。"
+	para "わしが さいごだ。"
+	para "きみと ポケモンの"
+	line "きずなを"
+	cont "みせて みよ！"
 	done
 
 SageLiBeatenText:
-	text "Ah, excellent!"
+	text "おお みごと じゃ！"
 	done
 
 SageLiTakeThisFlashText:
-	text "You and your #-"
-	line "MON should have"
-
-	para "no problem using"
-	line "this move."
-
-	para "Take this FLASH"
-	line "HM."
+	text "きみたち なら"
+	line "この わざを むりなく"
+	cont "つかえる だろう。"
+	para "フラッシュの"
+	line "ひでんマシンじゃ。"
 	done
 
 SageLiFlashExplanationText:
-	text "FLASH illuminates"
-	line "even the darkest"
-	cont "of all places."
-
-	para "But to use it out"
-	line "of battle, you"
-
-	para "need the BADGE"
-	line "from VIOLET's GYM."
+	text "フラッシュはくらやみを"
+	line "あかるく てらす。"
+	para "ただし いどうちゅうに"
+	line "つかう なら"
+	cont "キキョウジムの"
+	cont "バッジが いるぞ。"
 	done
 
 SageLiAfterBattleText:
-	text "I hope you learn"
-	line "and grow from your"
-	cont "journey."
+	text "たびを つづけて"
+	line "せいちょう するのじゃ"
 	done
 
 SageJinSeenText:
-	text "I train to find"
-	line "enlightenment in"
-	cont "#MON!"
+	text "ポケモンと いっしょに"
+	line "さとりを ひらくぞ！"
 	done
 
 SageJinBeatenText:
-	text "My training is"
-	line "incomplete…"
+	text "まだまだ しゅぎょうが"
+	line "たりない…"
 	done
 
 SageJinAfterBattleText:
-	text "As #MON grow"
-	line "stronger, so does"
-	cont "the trainer."
-
-	para "No, wait. As the"
-	line "trainer grows"
-
-	para "stronger, so do"
-	line "the #MON."
+	text "ポケモンがつよくなると"
+	line "トレーナーもつよくなる"
+	para "いや まて。"
+	line "トレーナーがつよいと"
+	cont "ポケモンも つよくなる"
 	done
 
 SageTroySeenText:
-	text "Let me see how"
-	line "much you trust"
-	cont "your #MON."
+	text "ポケモンを しんじる"
+	line "こころを みせてみよ。"
 	done
 
 SageTroyBeatenText:
-	text "Yes, your trust is"
-	line "real!"
+	text "うむ しんらいは"
+	line "ほんもの じゃ！"
 	done
 
 SageTroyAfterBattleText:
-	text "It is not far to"
-	line "the ELDER."
+	text "ちょうろうは"
+	line "すぐ そこだ。"
 	done
 
 SageNealSeenText:
-	text "The ELDER's HM"
-	line "lights even pitch-"
-	cont "black darkness."
+	text "ちょうろうの マシンは"
+	line "まっくらな やみも"
+	cont "てらせる ぞ。"
 	done
 
 SageNealBeatenText:
-	text "It is my head that"
-	line "is bright!"
+	text "ひかって いるのは"
+	line "わしの あたまじゃ！"
 	done
 
 SageNealAfterBattleText:
-	text "Let there be light"
-	line "on your journey."
+	text "たびじに ひかりが"
+	line "あります ように。"
 	done
 
 SproutTower3FPaintingText:
-	text "It's a powerful"
-	line "painting of a"
-	cont "BELLSPROUT."
+	text "いさましい"
+	line "マダツボミの えだ。"
 	done
 
 SproutTower3FStatueText:
-	text "A #MON statue…"
-
-	para "It looks very"
-	line "distinguished."
+	text "ポケモンの ぞう…"
+	para "おごそかな かんじだ。"
 	done
 
 SproutTowerAlreadyHaveHMText:
-	text "Oh, you already"
-	line "have that one!"
+	text "もう もってるのか？"
+	line "べつの ひとへ やろう。"
 	done
 
 SproutTower3F_MapEvents:

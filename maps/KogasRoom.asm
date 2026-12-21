@@ -79,52 +79,47 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "Fwahahahaha!"
+	text "フォッフォッフォ！"
 
-	para "I am KOGA of the"
-	line "ELITE FOUR."
+	para "わしがしてんのうキョウ。"
 
-	para "I live in shadows,"
-	line "a ninja!"
+	para "やみにひそむ"
+	line "しのびのものじゃ！"
 
-	para "My intricate style"
-	line "will confound and"
-	cont "destroy you!"
+	para "こうみょうなにんじゅつで"
+	line "こんらんさせ"
+	cont "うちたおしてくれよう！"
 
-	para "Confusion, sleep,"
-	line "poison…"
+	para "こんらん ねむり "
+	line "もうどく……"
 
-	para "Prepare to be the"
-	line "victim of my sin-"
-	cont "ister technique!"
+	para "わしのおそろしいわざを"
+	line "うけてみるがよい！"
 
-	para "Fwahahahaha!"
+	para "フォッフォッフォ！"
 
-	para "#MON is not"
-	line "merely about brute"
-
-	para "force--you shall"
-	line "see soon enough!"
+	para "たたかいはちからまかせ"
+	line "だけではない。"
+	cont "すぐわかるぞ！"
 	done
 
 KogaScript_KogaBeatenText:
-	text "Ah!"
-	line "You have proven"
-	cont "your worth!"
+	text "ぬうっ！"
+	line "じつちからを"
+	cont "しょうめいしおったな！"
 	done
 
 KogaScript_KogaDefeatText:
-	text "I subjected you to"
-	line "everything I could"
-	cont "muster."
+	text "もてるちからは"
+	line "すべてだしきった。"
 
-	para "But my efforts"
-	line "failed. I must"
-	cont "hone my skills."
+	para "だがおよばなんだ。"
+	line "もっとしゅぎょうを"
+	cont "つまねばならぬ。"
 
-	para "Go on to the next"
-	line "room, and put your"
-	cont "abilities to test!"
+	para "つぎのへやへいき"
+	line "さらなるしれんを"
+	cont "うけるがよい！"
 	done
 
 KogasRoom_MapEvents:

@@ -1,10 +1,10 @@
-	db "LEAF@" ; species name
-	dw 211, 140 ; height, weight
+	db "はっぱ@" ; species name
+	dw 9, 64 ; height (dm), weight (hg)
 
-	db   "It loves to bask"
-	next "in the sunlight."
-	next "It uses the leaf"
+	db   "ひなたぼっこがすき。"
+	next "あたまのはっぱで"
+	next "まわりのおんどを"
 
-	page "on its head to"
-	next "seek out warm"
-	next "places.@"
+	page "さぐりだして"
+	next "あたたかいばしょへと"
+	next "いどうするのだ。@"

@@ -1,72 +1,70 @@
 ReenaAnswerPhoneText:
-	text "Hello, this is"
+	text "もしもし"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh. Hi, <PLAYER>."
-	line "What's up?"
+	para "ああ <PLAYER>。"
+	line "なにか よう？"
 	done
 
 ReenaAnswerPhoneDayText:
-	text "Hello, this is"
+	text "もしもし"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, hi, <PLAYER>,"
-	line "what's up?"
+	para "ああ <PLAYER>。"
+	line "なにか よう？"
 	done
 
 ReenaAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "もしもし"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, hi, <PLAYER>,"
-	line "what's up?"
+	para "ああ <PLAYER>。"
+	line "なにか よう？"
 	done
 
 ReenaGreetText:
-	text "You're slow! Hurry"
-	line "up and answer!"
+	text "おそい わよ！"
+	line "はやく でてよね！"
 
-	para "It's me, @"
+	para "わたし @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 ReenaGreetDayText:
-	text "You're slow! Hurry"
-	line "up and answer!"
+	text "おそい わよ！"
+	line "はやく でてよね！"
 
-	para "It's me, @"
+	para "わたし @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 ReenaGreetNiteText:
-	text "You're slow! Hurry"
-	line "up and answer!"
+	text "おそい わよ！"
+	line "はやく でてよね！"
 
-	para "It's me, @"
+	para "わたし @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 ReenaGenericText:
-	text "Hey, how are your"
-	line "#MON doing?"
+	text "ねえ きみのポケモン"
+	line "げんき してる？"
 
-	para "What? Great?"
-	line "I see…"
+	para "え？ ぜっこうちょう？"
+	line "ふーん…"
 
-	para "What? My #MON?"
+	para "なに？ わたしの"
+	line "ポケモンの こと？"
 
-	para "Of course they're"
-	line "doing great! What"
-
-	para "kind of a question"
-	line "is that?"
+	para "あたりまえ でしょ！"
+	line "かんぺきよ！"
 	done

@@ -1,10 +1,10 @@
-	db "MILK COW@" ; species name
-	dw 311, 1660 ; height, weight
+	db "ちちうし@" ; species name
+	dw 12, 755 ; height (dm), weight (hg)
 
-	db   "In order to milk a"
-	next "MILTANK, one must"
-	next "have a knack for"
+	db   "おいしいミルクを"
+	next "しぼりだすには "
+	next "リズムよくじょうげに"
 
-	page "rhythmically pull-"
-	next "ing up and down"
-	next "on its udders.@"
+	page "ちちをひっぱる"
+	next "じゅくれんのわざが"
+	next "ひつようになる。@"

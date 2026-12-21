@@ -79,51 +79,43 @@ WillsRoom_EnterMovement:
 	step_end
 
 WillScript_WillBeforeText:
-	text "Welcome to #MON"
-	line "LEAGUE, <PLAYER>."
+	text "ポケモンリーグへ"
+	line "ようこそ！"
+	cont "<PLAYER>。"
 
-	para "Allow me to intro-"
-	line "duce myself. I am"
-	cont "WILL."
+	para "しょうかい しよう。"
+	line "してんのうのイツキだ。"
 
-	para "I have trained all"
-	line "around the world,"
+	para "せかいちゅうで しゅぎょう"
+	line "して エスパータイプを"
+	cont "きたえあげた のだ。"
 
-	para "making my psychic"
-	line "#MON powerful."
+	para "みとめられて とうとう"
+	line "してんのうに なった。"
 
-	para "And, at last, I've"
-	line "been accepted into"
-	cont "the ELITE FOUR."
+	para "もっと つよくなるぞ！"
 
-	para "I can only keep"
-	line "getting better!"
-
-	para "Losing is not an"
-	line "option!"
+	para "まける ことなど"
+	line "かんがえて いない！"
 	done
 
 WillScript_WillBeatenText:
-	text "I… I can't…"
-	line "believe it…"
+	text "し… しんじられない"
+	line "まける なんて…"
 	done
 
 WillScript_WillDefeatText:
-	text "Even though I was"
-	line "defeated, I won't"
-	cont "change my course."
+	text "まけても じぶんの"
+	line "みちは かえない。"
+	cont "すすむ のみだ。"
 
-	para "I will continue"
-	line "battling until I"
+	para "たたかい つづけて"
+	line "すべての トレーナーの"
+	cont "ちょうてんに たつぞ！"
 
-	para "stand above all"
-	line "trainers!"
-
-	para "Now, <PLAYER>, move"
-	line "on and experience"
-
-	para "the true ferocity"
-	line "of the ELITE FOUR."
+	para "ゆけ <PLAYER> "
+	line "してんのうの ちからを"
+	cont "あじわう がよい。"
 	done
 
 WillsRoom_MapEvents:

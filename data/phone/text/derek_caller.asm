@@ -1,105 +1,97 @@
 DerekCheekPinchingText:
-	text "Listen to this."
-	line "My @"
+	text "きいてくれ。ぼくの"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "grins happily when"
-	line "I pinch its cheek."
+	para "のほっぺをつねると"
+	line "うれしそうにわらうんだ"
 
-	para "But it never grins"
-	line "for anyone else."
+	para "でもほかのひとには"
+	line "ぜったいわらわない。"
 
-	para "I must be special."
+	para "ぼくはとくべつなんだ。"
 	done
 
 DerekDefeatedMonText:
-	text "Oh, and recently,"
-	line "my PIKACHU beat a"
-	cont "wild @"
+	text "そういえばこのまえ"
+	line "ピカチュウがやせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "A wild @"
+	para "をたおしたんだ！"
+	line "@"
 	text_ram wStringBuffer4
-	text ","
-	line "I tell you!"
+	text "だぞ！"
 
-	para "Don't you think"
-	line "that's astounding?"
+	para "すごいとおもわないか？"
+	line "ねえ？"
 
-	para "My PIKACHU is"
-	line "awesome!"
-
-	para "My PIKACHU is the"
-	line "greatest!"
+	para "ぼくのピカチュウは"
+	line "さいこうだ！せかいいち"
+	cont "なんだ！"
 	done
 
 DerekLostAMonText:
-	text "Oh, and I saw a"
-	line "wild @"
+	text "さっきやせいの"
+	line "ポケモンをみかけた。"
+	cont "@"
 	text_ram wStringBuffer4
-	text " a"
-	cont "little while ago."
+	text "。"
 
-	para "But it wasn't very"
-	line "cute, so I left"
+	para "でもかわいくなかった"
+	line "からほっといたよ。"
+	cont "……"
 
-	para "it…"
-	line "#MON have to be"
-
-	para "cute. They're no"
-	line "good otherwise."
+	para "ポケモンはかわいく"
+	line "なきゃダメだ！"
+	cont "ごうかくできないね。"
 	done
 
 DerekHangUpText:
-	text "Well, let's talk"
-	line "again!"
+	text "じゃあまたあとでね！"
+	line "！"
 	done
 
 DerekBugCatchingContestText:
-	text "Did you remember?"
-	line "The Bug-Catching"
-	cont "Contest is today."
+	text "おぼえてる？きょうは"
+	line "むしとりたいかいだよ。"
 
-	para "You're going to"
-	line "go, aren't you?"
+	para "きみもでるんだろう？"
 
-	para "I think I'll"
-	line "participate with"
-
-	para "PIKACHU to show"
-	line "off its cuteness."
+	para "ぼくもピカチュウを"
+	line "つれていってかわいさ"
+	cont "をじまんするんだ。"
 	done
 
 DerekFoundItemText:
-	text "I'd like you to"
-	line "have a NUGGET."
+	text "きんのたまをきみに"
+	line "。"
 
-	para "My PIKACHU just"
-	line "loves it."
+	para "あげたいんだ。"
+	line "ピカチュウのだいこうぶ"
 
-	para "I'm certain your"
-	line "PIKACHU will love"
-	cont "it too!"
+	para "つなんだよ。"
+	line "きみのピカチュウにも"
 	done
 
 DerekLetsGetTogetherText:
-	text "How is your"
-	line "PIKACHU doing?"
+	text "きっときにいるよ！"
+	line "げんきかい？"
 
-	para "Let's get together"
-	line "and brag about our"
-	cont "PIKACHU!"
+	para "こんどあつまって"
+	line "おたがいのピカチュウ"
+	cont "をじまんしあおうよ！"
 	done
 
 DerekComePickUpText:
-	text "What's wrong?"
+	text "どうしたんだい？"
 
-	para "I'm waiting on"
-	line "@"
+	para "ぼくは@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "でまってるよ。"
 
-	para "Come pick this up"
-	line "anytime."
+	para "いつでもとりにきて"
+	line "いいからね。"
 	done

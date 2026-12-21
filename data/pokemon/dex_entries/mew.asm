@@ -1,10 +1,10 @@
-	db "NEW SPECIE@" ; species name
-	dw 104, 90 ; height, weight
+	db "しんしゅ@" ; species name
+	dw 4, 40 ; height (dm), weight (hg)
 
-	db   "Because it can"
-	next "learn any move,"
-	next "some people began"
+	db   "あらゆるわざをおぼえる"
+	next "ことができるため "
+	next "すべてのポケモンの"
 
-	page "research to see if"
-	next "it is the ancestor"
-	next "of all #MON.@"
+	page "そせんではないかと"
+	next "けんきゅうをはじめるがくしゃも"
+	next "おおいのだ。@"

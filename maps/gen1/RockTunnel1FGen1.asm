@@ -47,119 +47,114 @@ RockTunnel1FG1Sign:
 	jumptext RockTunnel1FG1SignText
 
 TrainerRockTunnel1FG1HikerASeenText:
-	text "This tunnel goes"
-	line "a long way, kid!"
+	text "このトンネルは"
+	line "ながいぜ ぼうず！"
 	done
 
 TrainerRockTunnel1FG1HikerABeatenText:
-	text "Doh!"
-	line "You win!"
+	text "うおっ！"
+	line "おまえのかちだ！"
 	done
 
 TrainerRockTunnel1FG1HikerAAfterText:
-	text "Watch for ONIX!"
-	line "It can put the"
-	cont "squeeze on you!"
+	text "イワークにきをつけろ"
+	line "ぎゅっとしめつくぞ！"
 	done
 
 TrainerRockTunnel1FG1HikerBSeenText:
-	text "Hmm. Maybe I'm"
-	line "lost in here..."
+	text "うーん なんだか"
+	line "まよったみたいだ……"
 	done
 
 TrainerRockTunnel1FG1HikerBBeatenText:
-	text "Ease up!"
-	line "What am I doing?"
-	cont "Which way is out?"
+	text "かんべんしてくれ！"
+	line "なんやってんだおれは？"
+	cont "でぐちはどこだ？"
 	done
 
 TrainerRockTunnel1FG1HikerBAfterText:
-	text "That sleeping"
-	line "#MON on ROUTE"
-	cont "12 forced me to"
-	cont "take this detour."
+	text "12ばんどうろのねむった"
+	line "ポケモンのせいで"
+	cont "こっちにまわるハメに！"
 	done
 
 TrainerRockTunnel1FG1HikerCSeenText:
-	text "Outsiders like"
-	line "you need to show"
-	cont "me some respect!"
+	text "よそものはおれさまに"
+	line "けいいをはらえよな！"
 	done
 
 TrainerRockTunnel1FG1HikerCBeatenText:
-	text "I give!"
+	text "こうさんだ！"
 	done
 
 TrainerRockTunnel1FG1HikerCAfterText:
-	text "You're talented"
-	line "enough to hike!"
+	text "おまえのうでなら"
+	line "とうやまもいけるぜ！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacSeenText:
-	text "#MON fight!"
-	line "Ready, go!"
+	text "ポケモンしょうぶ！"
+	line "よーい スタート！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacBeatenText:
-	text "Game"
-	line "over!"
+	text "ゲーム"
+	line "オーバー！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacAfterText:
-	text "Oh well, I'll get"
-	line "a ZUBAT as I go!"
+	text "まあいい ズバット"
+	line "でもつかまえてかえろ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerASeenText:
-	text "Eek! Don't try"
-	line "anything funny in"
-	cont "the dark!"
+	text "きゃっ！くらいからって"
+	line "へんなことしないでよ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerABeatenText:
-	text "It"
-	line "was too dark!"
+	text "くらすぎ"
+	line "るんだもん！"
 	done
 
 TrainerRockTunnel1FG1PicnickerAAfterText:
-	text "I saw a MACHOP"
-	line "in this tunnel!"
+	text "このトンネルのなかで"
+	line "ワンリキーをみたの！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBSeenText:
-	text "I came this far"
-	line "for #MON!"
+	text "ポケモンのために"
+	line "こんなとおくまできたの"
 	done
 
 TrainerRockTunnel1FG1PicnickerBBeatenText:
-	text "I'm"
-	line "out of #MON!"
+	text "わたくしのポケモンが"
+	line "みんなたおれたわ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBAfterText:
-	text "You looked cute"
-	line "and harmless!"
+	text "やさしくてむがいそうに"
+	line "みえたのにね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCSeenText:
-	text "You have #MON!"
-	line "Let's start!"
+	text "ポケモンもってるのね"
+	line "しょうぶしましょう！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCBeatenText:
-	text "You"
-	line "play hard!"
+	text "あなた"
+	line "ようしゃないわね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCAfterText:
-	text "Whew! I'm all"
-	line "sweaty now!"
+	text "ふう！ぜんしん"
+	line "あせだくになっちゃった"
 	done
 
 RockTunnel1FG1SignText:
-	text "ROCK TUNNEL"
-	line "CERULEAN CITY -"
-	cont "LAVENDER TOWN"
+	text "イワヤマトンネル"
+	line "ハナダーシオン"
 	done
 RockTunnel1FGen1_MapEvents:
 	db 0, 0 ; filler

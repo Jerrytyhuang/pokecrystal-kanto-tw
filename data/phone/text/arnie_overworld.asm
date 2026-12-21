@@ -1,59 +1,49 @@
 ArnieAskNumber1Text:
-	text "Do you get the"
-	line "feeling that there"
+	text "このあたりめずらしい"
+	line "ポケモンふえたよな"
+	cont "？"
 
-	para "are more rare"
-	line "#MON around?"
+	para "ぜったいそうだとおもい"
+	line "ずっとさがしてるんだ。"
 
-	para "I'm positive there"
-	line "are, so I look all"
-	cont "the time."
+	para "みつけたらみんなに"
+	line "おしえてあげたくて"
+	cont "たまらないんだ。"
 
-	para "If I find one, I"
-	line "want to share the"
-
-	para "good news with"
-	line "everyone I know."
-
-	para "I know! Give me"
-	line "your phone number."
+	para "そうだ！きみの"
+	line "ばんごうをおしえてよ。"
 	done
 
 ArnieAskNumber2Text:
-	text "I want to let"
-	line "people know if I"
-	cont "see rare #MON."
+	text "めずらしいポケモンを"
+	line "みつけたらしらせたい。"
 
-	para "Please give me"
-	line "your phone number!"
+	para "ばんごうをおしえて"
+	line "くれないか！"
 	done
 
 ArnieNumberAcceptedText:
-	text "If I spot any"
-	line "awesome #MON,"
-
-	para "I'll be sure to"
-	line "give you a call!"
+	text "すごいポケモンを"
+	line "みつけたらかならず"
+	cont "でんわするからね！"
 	done
 
 ArnieNumberDeclinedText:
-	text "Aww! I want to"
-	line "tell someone about"
-	cont "my discoveries!"
+	text "ああ！だれかに"
+	line "じまんしたいのになあ！"
 	done
 
 ArniePhoneFullText:
-	text "There's no space"
-	line "for my number."
+	text "ばんごうをとうろくする"
+	line "あきがないみたいだ。"
 
-	para "If you make room,"
-	line "register me!"
+	para "あきができたら"
+	line "とうろくしてくれよな！"
 	done
 
 ArnieRematchText:
-	text "It's my turn to"
-	line "win now!"
+	text "こんどはぼくのかちだ！"
 
-	para "I've turned over a"
-	line "new leaf!"
+	para "すっかりうまれかわった"
+	line "からね！"
 	done

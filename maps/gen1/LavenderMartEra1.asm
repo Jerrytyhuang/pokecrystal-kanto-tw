@@ -19,22 +19,22 @@ LavenderMartG1CooltrainerMScript:
 	jumptextfaceplayer LavenderMartG1CooltrainerMScriptText
 
 LavenderMartG1BaldingGuyScriptText:
-	text "I'm searching for"
-	line "items that raise"
-	cont "the abilities of"
-	cont "#MON in battle."
-	para "X ATTACK, X"
-	line "DEFEND, X SPEED"
-	cont "and X SPECIAL are"
-	cont "what I'm after."
-	para "Do you know where"
-	line "I can get them?"
+	text "たたかいのなかで"
+	line "ポケモンののうちからを"
+	cont "あげるどうぐさがしてる。"
+	para "プラスパワーや"
+	line " "
+	cont "ディフェンダとスピーダ"
+	cont " "
+	cont "スペシャルアップだ。"
+	para "どこで かえるか"
+	line "しってるかい？"
 	done
 
 LavenderMartG1CooltrainerMScriptText:
-	text "You know REVIVE?"
-	line "It revives any"
-	cont "fainted #MON!"
+	text "げんきのかけらは"
+	line "ひんしの ポケモンを"
+	cont "ふっかつ させるんだ！"
 	done
 LavenderMartEra1_MapEvents:
 	db 0, 0 ; filler

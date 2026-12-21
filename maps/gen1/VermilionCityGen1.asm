@@ -146,149 +146,131 @@ VermilionCityG1HarborSign:
 
 
 VermilionCityG1BeautyScriptText:
-	text "We're careful"
-	line "about pollution!"
-	para "We've heard GRIMER"
-	line "multiplies in"
-	cont "toxic sludge!"
+	text "ここはかんきょうおせんに"
+	line "きをつけてるの！"
+	para "ベトベターはどくの"
+	line "おでいでふえるそうよ！"
 	done
 
 VermilionCityG1Gambler2ScriptText:
-	text "I'm putting up a"
-	line "building on this"
-	cont "plot of land."
-	para "My #MON is"
-	line "tamping the land."
+	text "このとちにいえをたてる"
+	line "よていなんだ。"
+	para "ポケモンがじめんを"
+	line "ふみかためてるよ。"
 	done
 
 VermilionCityG1Sailor2ScriptText:
-	text "S.S.ANNE is a"
-	line "famous luxury"
-	cont "cruise ship."
-	para "We visit VERMILION"
-	line "once a year."
+	text "サントアンヌごうは"
+	line "ゆうめいなごうかきゃくふねさ。"
+	para "まいとしいちかいクチバみなとに"
+	line "よりみなとするんだ。"
 	done
 
 VermilionCityG1SignText:
-	text "VERMILION CITY"
-	line "The Port of"
-	cont "Exquisite Sunsets"
+	text "クチバシティ"
+	line "ゆうやけのみなとまち"
 	done
 
 VermilionCityG1NoticeSignText:
-	text "NOTICE!"
-	para "ROUTE 12 may be"
-	line "blocked off by a"
-	cont "sleeping #MON."
-	para "Detour through"
-	line "ROCK TUNNEL to"
-	cont "LAVENDER TOWN."
-	para "VERMILION POLICE"
+	text "ちゅうい！"
+	para "12ばんどうろはねむった"
+	line "ポケモンにみちを"
+	cont "ふさがれています。"
+	para "イワヤマトンネルから"
+	line "シオンへうかいを。"
+	para "クチバけいさつしょ"
 	done
 
 VermilionCityG1FanClubSignText:
-	text "#MON FAN CLUB"
-	line "All #MON fans"
-	cont "welcome!"
+	text "ポケモンだいすきクラブ"
+	line "ファンみんなだいかんげい！"
 	done
 
 VermilionCityG1GymSignText:
-	text "VERMILION CITY"
-	line "#MON GYM"
-	cont "LEADER: LT.SURGE"
-	para "The Lightning"
-	line "American!"
+	text "クチバポケモンジム"
+	line "リーダー マチス"
+	para "いなずまアメリカン！"
 	done
 
 VermilionCityG1HarborSignText:
-	text "VERMILION HARBOR"
+	text "クチバみなと"
 	done
 
 VermilionCityG1WelcomeText:
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "サントアンヌごうへ"
+	line "！"
 	done
 
 VermilionCityG1FlashedTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET!"
-	para "Great! Welcome to"
-	line "S.S.ANNE!"
+	text "<PLAYER>は"
+	line "チケットをみせた！"
+	para "よろしい！どうぞ"
+	line "ごじょうふねください！"
 	done
 
 VermilionCityG1NoTicketText:
-	text "<PLAYER> doesn't"
-	line "have the needed"
-	cont "S.S.TICKET."
-	para "Sorry!"
-	para "You need a ticket"
-	line "to get aboard."
+	text "<PLAYER>はチケットを"
+	line "もっていない。"
+	para "もうしわけございません！"
+	para "チケットがないかたは"
+	line "ごじょうふねできません。"
 	done
 
 VermilionCityG1ShipSailedText:
-	text "The ship set sail."
+	text "ふねはでみなとしました。"
 	done
 
 VermilionCityG1Gambler1Text:
-	text "Did you see S.S."
-	line "ANNE moored in the"
-	cont "harbor?"
+	text "みなとにとまっていた"
+	line "サントアンヌごうみた？"
 	done
 
 VermilionCityG1Gambler1LeftText:
-	text "So, S.S.ANNE has"
-	line "departed!"
-	para "She'll be back in"
-	line "about a year."
+	text "サントアンヌごうはもう"
+	line "でみなとしちゃったよ！"
+	para "もどってくるのはらいねん"
+	line "だろうね。"
 	done
 
 VermilionCityG1MachopText:
-	text "MACHOP: Guoh!"
-	line "Gogogoh!"
+	text "ワンリキー「グオッ！"
+	line "ググオーッ！」"
 	done
 
 VermilionCityG1MachopStompText:
-	text "A MACHOP is"
-	line "stomping the land"
-	cont "flat."
+	text "じめんをふみかためてる。"
+	line "。"
 	done
 
 VermilionCityG1JennyText:
-	text "I just caught a"
-	line "SQUIRTLE that was"
-	cont "always getting"
-	cont "into mischief."
-	para "I think it needs a"
-	line "good trainer to"
-	cont "set it straight."
+	text "いたずらずきの"
+	line "ゼニガメをほごしたの"
+	para "いいトレーナーに"
+	line "しつけてほしいの。"
 	done
 
 VermilionCityG1JennyOfferText:
-	text "You have the"
-	line "THUNDERBADGE!?"
-	para "You must be a good"
-	line "trainer!"
-	para "I just caught a"
-	line "SQUIRTLE that was"
-	cont "always getting"
-	cont "into mischief."
-	para "Would you take"
-	line "good care of it?"
+	text "オレンジバッジを！？"
+	para "きみはすごい"
+	line "トレーナーなんだね！"
+	para "いたずらずきの"
+	line "ゼニガメをほごしたの"
+	para "めんどうをみてくれるかい"
+	line "？"
 	done
 
 VermilionCityG1JennyTakeText:
-	text "OK! Please treat"
-	line "SQUIRTLE right!"
+	text "よし！ゼニガメを"
+	line "よろしくたのむよ！"
 	done
 
 VermilionCityG1JennyNoText:
-	text "Oh... What am I to"
-	line "do now?"
+	text "うーん こまったな……"
+	line "どうしようか？"
 	done
 
 VermilionCityG1JennyHowText:
-	text "How is SQUIRTLE"
-	line "doing?"
+	text "ゼニガメげんきかい？"
 	done
 VermilionCityGen1_MapEvents:
 	db 0, 0 ; filler

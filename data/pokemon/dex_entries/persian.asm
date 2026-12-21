@@ -1,10 +1,10 @@
-	db "CLASSY CAT@" ; species name
-	dw 303, 710 ; height, weight
+	db "シャムネコ@" ; species name
+	dw 10, 320 ; height (dm), weight (hg)
 
-	db   "Behind its lithe,"
-	next "elegant appearance"
-	next "lies a barbaric"
+	db   "しなやかでゆうがなすがたの"
+	next "うらにはざんにんなせいかくが"
+	next "かくされている。"
 
-	page "side. It will tear"
-	next "apart its prey on"
-	next "a mere whim.@"
+	page "すこしでもきげんがあくいと"
+	next "ようしゃなくえものを"
+	next "ひきさいてしまう。@"

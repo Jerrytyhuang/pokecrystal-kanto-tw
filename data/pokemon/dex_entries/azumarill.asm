@@ -1,10 +1,10 @@
-	db "AQUARABBIT@" ; species name
-	dw 207, 630 ; height, weight
+	db "みずうさぎ@" ; species name
+	dw 8, 285 ; height (dm), weight (hg)
 
-	db   "The bubble-like"
-	next "pattern on its"
-	next "stomach helps it"
+	db   "おなかのあわのような"
+	next "まるいもようは"
+	next "みずのなかでの"
 
-	page "camouflage itself"
-	next "when it's in the"
-	next "water.@"
+	page "かつどうするとき"
+	next "すがたをかくすのに"
+	next "やくだっている。@"

@@ -27,19 +27,18 @@ SafariEastG1Sign:
 	jumptext SafariEastG1SignText
 
 SafariEastG1RestHouseSignText:
-	text "REST HOUSE"
+	text "きゅうけいじょ"
 	done
 
 SafariEastG1TrainerTipsText:
-	text "TRAINER TIPS"
-	para "The remaining time"
-	line "declines only"
-	cont "while you walk!"
+	text "トレーナーの ヒント"
+	para "えんないの どうぐは"
+	line "ひろった もんがちだ！"
 	done
 
 SafariEastG1SignText:
-	text "CENTER AREA"
-	line "NORTH: AREA 2"
+	text "ちゅうおう エリア"
+	line "きた：だい2エリア"
 	done
 SafariZoneEastGen1_MapEvents:
 	db 0, 0 ; filler

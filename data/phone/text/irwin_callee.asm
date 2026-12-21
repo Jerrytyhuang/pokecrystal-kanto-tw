@@ -1,56 +1,56 @@
 IrwinAnswerPhoneText:
-	text "Hello? @"
+	text "もしもし？ ぼく"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "here…"
+	text "……"
 
-	para "Hey, <PLAY_G>!"
+	para "やあ <PLAY_G>！"
 	done
 
 IrwinAnswerPhoneDayText:
-	text "Hello? @"
+	text "もしもし？ ぼく"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "here…"
+	text "……"
 
-	para "Wow, <PLAY_G>!"
+	para "うわっ <PLAY_G>！"
 	done
 
 IrwinAnswerPhoneNiteText:
-	text "Hello? @"
+	text "もしもし？ ぼく"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "here…"
+	text "……"
 
-	para "Yippee, <PLAY_G>!"
+	para "やった <PLAY_G>！"
 	done
 
 IrwinGreetText:
-	text "Uh, hello."
-	line "<PLAY_G>?"
+	text "あっ もしもし。"
+	line "<PLAY_G> かい？"
 
-	para "It's your pal,"
+	para "なかよしの"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "だよ！"
 	done
 
 IrwinGreetDayText:
-	text "Uh, hello,"
-	line "<PLAY_G>?"
+	text "あっ もしもし。"
+	line "<PLAY_G> かい？"
 
-	para "It's your buddy"
+	para "あいぼうの"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "だよ！"
 	done
 
 IrwinGreetNiteText:
-	text "Uh, hello,"
-	line "<PLAY_G>?"
+	text "あっ もしもし。"
+	line "<PLAY_G> かい？"
 
-	para "It's your sidekick"
+	para "しんゆうの"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "だよ！"
 	done

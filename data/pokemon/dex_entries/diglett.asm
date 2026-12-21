@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
-	dw 8, 20 ; height, weight
+	db "もぐら@" ; species name
+	dw 2, 8 ; height (dm), weight (hg)
 
-	db   "It digs under-"
-	next "ground and chews"
-	next "on tree roots,"
+	db   "ちちゅうをほりすすみ"
+	next "きのねをかじる。"
+	next "ひざしのよわいとき"
 
-	page "sticking its head"
-	next "out only when the"
-	next "sun isn't bright.@"
+	page "だけに"
+	next "たまにじめんから"
+	next "かおをだすのだ。@"

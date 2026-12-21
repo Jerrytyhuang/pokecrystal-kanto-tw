@@ -206,81 +206,68 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToVermilion:
-	text "FAST SHIP S.S.AQUA"
-	line "is en route to"
-	cont "VERMILION CITY."
+	text "こうそくふねアクアごうは"
+	line "クチバシティにむかいる"
 
-	para "We will make an"
-	line "announcement when"
-	cont "we arrive."
+	para "とうちゃくしましたら"
+	line "おしらせいたします。"
 	done
 
 FastShip1FSailor1Text_ToOlivine:
-	text "FAST SHIP S.S.AQUA"
-	line "is en route to"
-	cont "OLIVINE CITY."
+	text "こうそくふねアクアごうは"
+	line "アサギシティにむかいる"
 
-	para "We will make an"
-	line "announcement when"
-	cont "we arrive."
+	para "とうちゃくしましたら"
+	line "おしらせいたします。"
 	done
 
 FastShip1FSailor2Text_FirstTime:
-	text "Here's your cabin."
+	text "こちらがキャビンです。"
 
-	para "If your #MON"
-	line "are hurt, take a"
-	cont "nap in the bed."
-
-	para "That will heal"
-	line "them."
+	para "ポケモンがつかれたら"
+	line "ベッドでねむれば"
+	cont "げんきになりますよ。"
 	done
 
 FastShip1FSailor2Text:
-	text "Here's your cabin."
+	text "こちらがキャビンです。"
 
-	para "You can heal your"
-	line "#MON by taking"
-	cont "a nap in the bed."
+	para "ベッドでひとやすみすれば"
+	line "ポケモンはぜんかいふく"
+	cont "しますよ。"
 
-	para "The ship will"
-	line "arrive while"
-	cont "you're sleeping."
+	para "めがさめるころには"
+	line "ふねがついていますよ。"
 	done
 
 FastShip1FSailor3Text:
-	text "The passengers are"
-	line "all trainers."
+	text "じょうきゃくはみんな"
+	line "トレーナーばかりです。"
 
-	para "They're all itch-"
-	line "ing to battle in"
-	cont "their cabins."
+	para "へやのなかでみんな"
+	line "うずうずしてまっている"
+	cont "よ！"
 	done
 
 FastShip1FGrandpaText:
-	text "Whoa! Excuse me."
-	line "I was in a hurry!"
+	text "おっと ごめんよ！"
+	line "あせってたんだ！"
 
-	para "My granddaughter"
-	line "is missing!"
+	para "まごがいないんだよ！"
 
-	para "She's just a wee"
-	line "girl. If you see"
-
-	para "her, please let me"
-	line "know!"
+	para "ちいさなおんなのこさ。"
+	line "もしみかけたら"
+	cont "おしえてくれないか！"
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "FAST SHIP S.S.AQUA"
-	line "has arrived in"
-	cont "OLIVINE CITY."
+	text "こうそくふねアクアごうは"
+	line "アサギシティにとうちゃく！"
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "FAST SHIP S.S.AQUA"
-	line "has arrived in"
-	cont "VERMILION CITY."
+	text "こうそくふねアクアごうは"
+	line "クチバシティにとうちゃく！"
 	done
 
 FastShip1F_MapEvents:

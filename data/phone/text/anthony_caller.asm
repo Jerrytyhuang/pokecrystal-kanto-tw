@@ -1,139 +1,116 @@
 AnthonyMonAteSomeBerriesText:
-	text "The other day, I"
-	line "was watching my"
-
-	para "@"
+	text "こないだ"
+	line "@"
 	text_ram wStringBuffer4
-	text " eat"
-	line "some BERRIES."
+	text "が きのみを"
+	cont "たべて いたんだ。"
 
-	para "It looked like it"
-	line "was enjoying its"
+	para "おいしそうにたべるから"
+	line "おれも ひとくち"
+	cont "かじって みたんだ。"
 
-	para "meal, so I decided"
-	line "to try some."
-
-	para "I'm not sure if"
-	line "people should eat"
-
-	para "that stuff, but it"
-	line "was delicious!"
+	para "にんげんが たべて いいのか"
+	line "わからんがうまかったぜ"
+	cont "！"
 	done
 
 AnthonyDefeatedMonText:
-	text "Lately, I've been"
-	line "running across"
-
-	para "wild @"
+	text "さいきん よく"
+	line "やせいの @"
 	text_ram wStringBuffer4
-	text_start
-	line "quite often."
+	text "。"
 
-	para "They're easily"
-	line "taken care of."
+	para "にあうが らくしょうだぜ。"
+	line "へっちゃらさ。"
 	done
 
 AnthonyLostAMonText:
-	text "Oh yeah, I was"
-	line "battling this"
-
-	para "@"
+	text "こないだ"
+	line "やせいの @"
 	text_ram wStringBuffer4
-	text " the"
-	line "other day…"
+	text_start
+	cont "しょうぶ してたら…"
 
-	para "It took off when I"
-	line "got distracted by"
-	cont "a passing BEAUTY."
+	para "とおりのおねえさんに"
+	line "みとれて いたら"
+	cont "にげられ ちまったよ。"
 
-	para "Learn from my"
-	line "mistake--always"
-
-	para "stay focused on"
-	line "the job at hand!"
+	para "おれみたいになるなよ。"
+	line "しゅうちゅう しないと"
+	cont "だめだぜ！"
 	done
 
 AnthonyBattleRematchText:
-	text "Come on--let's"
-	line "battle right now!"
+	text "よし いまから"
+	line "しょうぶ しようぜ！"
 
-	para "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 
-	para "Come on down if"
-	line "you feel up to it!"
+	para "ひまなら すぐ"
+	line "きてくれよな！"
 	done
 
 AnthonyHangUpText:
-	text "All right then!"
-	line "Be good!"
+	text "じゃあな！"
+	line "げんきで やれよ！"
 	done
 
 AnthonySwarmText:
-	text "<PLAYER>! It's"
-	line "mind-blowing!"
+	text "<PLAYER>！"
+	line "すごいぞ！"
 
-	para "I took a hike in"
+	para "きのう"
 	line "@"
 	text_ram wStringBuffer5
-	text_start
-	cont "yesterday, see?"
+	text "に"
+	cont "のぼって いたら "
 
-	para "Well, there were"
-	line "tons of @"
+	para "おおぜいの"
+	line "@"
+	text_ram wStringBuffer4
+	text "！"
+	cont "を みつけたんだ！"
+
+	para "どうやら @"
 	text_ram wStringBuffer4
 	text_start
-	para "around! You have"
-	line "to see it!"
+	line "は おくびょうで "
 
-	para "I get this feeling"
-	line "that @"
-	text_ram wStringBuffer4
-	text_start
-	para "may be timid."
-	line "I didn't see any"
-
-	para "where there are"
-	line "strong #MON."
+	para "つよい ポケモンの"
+	line "いる ばしょには"
+	cont "いない らしいぜ。"
 	done
 
 AnthonyWasntPayingAttentionText:
-	text "Rare #MON?"
+	text "めずらしいポケモンか？"
 
-	para "Hey, sorry! I was"
-	line "too focused on my"
-
-	para "hike, so I wasn't"
-	line "paying attention."
+	para "わるいな！ のぼるのに"
+	line "むちゅうでみてなかった"
+	cont "よ。"
 	done
 
 AnthonyReminderText:
-	text "Hello! You haven't"
-	line "forgotten about"
+	text "おい！ しょうぶの"
+	line "やくそくわすれてないか"
+	cont "？"
 
-	para "our battle, have"
-	line "you?"
-
-	para "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "!"
-	line "I'm waiting!"
+	text "！"
+	line "まってるからな！"
 	done
 
 AnthonyHurryText:
-	text "Hello? What? Where"
-	line "is DUNSPARCE?"
+	text "えっ？ ノコッチの"
+	line "いる ばしょか？"
 
-	para "DARK CAVE! Hurry!"
+	para "くらやみのほらあなだ！"
 
-	para "I know I've said"
-	line "it before, but"
+	para "まえにも いったが "
+	line "つよい ポケモンが"
 
-	para "DUNSPARCE don't"
-	line "appear when there"
-
-	para "are strong #MON"
-	line "around."
+	para "いる ところには"
+	line "ノコッチは でないぞ。"
 	done

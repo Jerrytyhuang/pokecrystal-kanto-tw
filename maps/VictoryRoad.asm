@@ -221,107 +221,97 @@ VictoryRoadRivalBattleExitMovement2:
 	step_end
 
 VictoryRoadEthanBeforeText:
-	text "ETHAN: <PLAYER>!"
-	line "One last test"
-	cont "before the LEAGUE!"
-	para "SILVER and I both"
-	line "trained hard to"
-	cont "surpass you."
-	para "Let my full team"
-	line "test your strength!"
+	text "ヒビキ「<PLAYER>！"
+	line "リーグのまえに"
+	cont "もうひとつかんもんだ！"
+	para "シルバーとおなじで"
+	line "きみをこえるために"
+	cont "きたえてきたんだ。"
+	para "ぜんりょくの6ひきで"
+	line "あいてをしてやるぜ！"
 	done
 
 VictoryRoadEthanDefeatText:
-	text "ETHAN: Still..."
-	line "I can't beat you!"
+	text "ヒビキ「やっぱり……"
+	line "かてないか！"
 	done
 
 VictoryRoadEthanVictoryText:
-	text "ETHAN: Awesome!"
-	line "I finally beat you!"
+	text "ヒビキ「やったぜ！"
+	line "ついにかったぞ！"
 	done
 
 VictoryRoadEthanAfterText:
-	text "ETHAN: Twelve top"
-	line "#MON in a row"
-	cont "and you still stand!"
-	para "INDIGO PLATEAU is"
-	line "just ahead. Go!"
+	text "ヒビキ「12ひきもの"
+	line "せいえいをたおすとは"
+	cont "さすが<PLAYER>だな！"
+	para "セキエイこうげんは"
+	line "もうすぐだ がんばれ！"
 	done
 
 VictoryRoadRivalBeforeText:
-	text "Hold it."
+	text "まちやがれ。"
 
-	para "…Are you going to"
-	line "take the #MON"
-	cont "LEAGUE challenge?"
+	para "……ポケモンリーグに"
+	line "ちょうせんするきか？"
 
-	para "…Don't make me"
-	line "laugh."
+	para "……わらわせるな。"
 
-	para "You're so much"
-	line "weaker than I am."
+	para "おまえはオレよりよわい"
 
-	para "I'm not like I was"
-	line "before."
+	para "まえのオレとは"
+	line "ちがうんだ。"
 
-	para "I now have the"
-	line "best and strongest"
+	para "いまはさいきょうの"
+	line "ポケモンをつれている。"
+	cont "オレはむてきだ！"
 
-	para "#MON with me."
-	line "I'm invincible!"
-
-	para "<PLAYER>!"
-	line "I challenge you!"
+	para "<PLAYER>！"
+	line "しょうぶしろ！"
 	done
 
 VictoryRoadRivalDefeatText:
-	text "…I couldn't win…"
+	text "……まけるなんて……"
 
-	para "I gave it every-"
-	line "thing I had…"
+	para "ぜんりょくを"
+	line "だしたのに……"
 
-	para "What you possess,"
-	line "and what I lack…"
+	para "おまえにあって"
+	line "オレにないもの……"
 
-	para "I'm beginning to"
-	line "understand what"
-
-	para "that dragon master"
-	line "said to me…"
+	para "あのドラゴンつかいが"
+	line "いっていたことが"
+	cont "すこしわかってきた……"
 	done
 
 VictoryRoadRivalAfterText:
-	text "…I haven't given up"
-	line "on becoming the"
-	cont "greatest trainer…"
+	text "……さいきょうになる"
+	line "というもくひょうは"
+	cont "あきらめない……"
 
-	para "I'm going to find"
-	line "out why I can't"
+	para "なぜまけたのかを"
+	line "みつけだして"
+	cont "もっとつよくなる……"
 
-	para "win and become"
-	line "stronger…"
+	para "そしたらまた"
+	line "しょうぶをいどむ。"
 
-	para "When I do, I will"
-	line "challenge you."
+	para "ぜんりょくでおまえを"
+	line "たおしてみせる。"
 
-	para "And I'll beat you"
-	line "down with all my"
-	cont "power."
-
-	para "…Humph! You keep"
-	line "at it until then."
+	para "……ふん！それまで"
+	line "しっかりきたえておけよ"
 	done
 
 VictoryRoadRivalVictoryText:
-	text "…Humph!"
+	text "……ふん！"
 
-	para "When it comes down"
-	line "to it, nothing can"
-	cont "beat power."
+	para "けっきょくほんとうの"
+	line "つよさにかてるものは"
+	cont "ないんだ。"
 
-	para "I don't need any-"
-	line "thing else."
+	para "ほかにはなにも"
+	line "いらない。"
 	done
 
 VictoryRoad_MapEvents:

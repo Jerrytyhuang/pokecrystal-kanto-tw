@@ -1,10 +1,10 @@
-	db "GAS@" ; species name
-	dw 503, 2 ; height, weight
+	db "ガスじょう@" ; species name
+	dw 16, 1 ; height (dm), weight (hg)
 
-	db   "It hides in the"
-	next "dark, planning to"
-	next "take the life of"
+	db   "くらいすみかにひそみ"
+	next "うっかり"
+	next "ちかづいたものの"
 
-	page "the next living"
-	next "thing that wanders"
-	next "close by.@"
+	page "いのちをねらう"
+	next "おそろしい"
+	next "ポケモンなのだ。@"

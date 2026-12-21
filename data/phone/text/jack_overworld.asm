@@ -1,55 +1,51 @@
 JackAskNumber1Text:
-	text "Your knowledge is"
-	line "impressive!"
+	text "きみの ちしきは"
+	line "すごいな！ すきだよ！"
 
-	para "I like that!"
+	para "しょうぶの コツを"
+	line "こうかん しないかい？"
 
-	para "Want to trade"
-	line "battle tips?"
+	para "いい じょうほうを"
+	line "きいたら でんわするよ"
 
-	para "I'll phone if I"
-	line "get good info."
-
-	para "Would you tell me"
-	line "your number?"
+	para "でんわばんごうを"
+	line "おしえて くれるかい？"
 	done
 
 JackAskNumber2Text:
-	text "Want to trade"
-	line "battle tips?"
+	text "しょうぶの コツを"
+	line "こうかん しないかい？"
 
-	para "I'll phone if I"
-	line "get good info."
+	para "いい じょうほうを"
+	line "きいたら でんわするよ"
 
-	para "Would you tell me"
-	line "your number?"
+	para "でんわばんごうを"
+	line "おしえて くれるかい？"
 	done
 
 JackNumberAcceptedText:
-	text "I'll call you if I"
-	line "hear anything!"
+	text "いいこと きいたら"
+	line "すぐ でんわ するよ！"
 	done
 
 JackNumberDeclinedText:
-	text "Oh, OK. Too bad…"
+	text "そうか ざんねんだ。"
+	line "……"
 
-	para "Well, if you ever"
-	line "want my number,"
-	cont "come see me, OK?"
+	para "また ほしく なったら"
+	line "こえを かけてくれよ。"
+	cont "いつでも いいぜ！"
 	done
 
 JackPhoneFullText:
-	text "Oh?"
-	line "Your phone's full."
-
-	para "It can't register"
-	line "my number."
+	text "あれ？ でんわちょうが"
+	line "いっぱいで とうろく"
+	cont "できないよ。"
 	done
 
 JackRematchText:
-	text "Hi, I was waiting"
-	line "for you to show!"
+	text "やあ まってた んだよ"
+	line "！"
 
-	para "Let's get started"
-	line "right away!"
+	para "さっそく はじめよう！"
 	done

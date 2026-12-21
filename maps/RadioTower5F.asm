@@ -191,231 +191,152 @@ RadioTower5FPlayerTwoStepsLeftMovement:
 	step_end
 
 FakeDirectorTextBefore1:
-	text "Y-you! You came to"
-	line "rescue me?"
+	text "き きみ！たすけに"
+	line "きてくれたのか？"
 	done
 
 FakeDirectorTextBefore2:
-	text "Is that what you"
-	line "were expecting?"
-
-	para "Wrong!"
-	line "I'm an imposter!"
-
-	para "I pretended to be"
-	line "the real thing to"
-
-	para "prepare for our"
-	line "takeover."
-
-	para "Do you want to"
-	line "know where we hid"
-	cont "the real DIRECTOR?"
-
-	para "Sure, I'll tell"
-	line "you. But only if"
-	cont "you can beat me!"
+	text "とでもおもったか？"
+	para "ざんねん！にせものさ！"
+	para "のっとりのじゅんびのため"
+	line "きょくちょうにばけていた"
+	cont "のさ。"
+	para "ほんもののきょくちょうがどこに"
+	line "いるかしりたいか？"
+	para "おしえてやってもいいが"
+	line "おれにかってからだな！"
 	done
 
 FakeDirectorWinText:
-	text "OK, OK. I'll tell"
-	line "you where he is."
+	text "わ わかった。"
+	line "おしえてやるよ。"
 	done
 
 FakeDirectorTextAfter:
-	text "We stashed the"
-	line "real DIRECTOR in"
-
-	para "the UNDERGROUND"
-	line "WAREHOUSE."
-
-	para "It's at the far"
-	line "end of the UNDER-"
-	cont "GROUND."
-
-	para "But I doubt you'll"
-	line "get that far."
+	text "ほんもののきょくちょうは"
+	line "ちかそうこにとじこめた"
+	para "ちかつうろのいちばんおく"
+	line "にあるぜ。"
+	para "そこまでいけるかな？"
+	line "ま むりだろうがな。"
 	done
 
 Executivef1SeenText:
-	text "Remember me from"
-	line "the HIDEOUT in"
-	cont "MAHOGANY TOWN?"
-
-	para "I lost then, but I"
-	line "won't this time."
+	text "チョウジのアジトで"
+	line "たたかったのおぼえてるか？"
+	para "あのときはまけたが"
+	line "いまたびはぜったいにまけぬ！"
 	done
 
 Executivef1BeatenText:
-	text "This can't be"
-	line "happening!"
-
-	para "I fought hard, but"
-	line "I still lost…"
+	text "そんなばかな！"
+	para "あれほどぜんちからで"
+	line "たたかったのに……"
 	done
 
 Executivef1AfterBattleText:
-	text "<PLAYER>, isn't it?"
-
-	para "A brat like you"
-	line "won't appreciate"
-
-	para "the magnificence"
-	line "of TEAM ROCKET."
-
-	para "That's too bad."
-	line "I really admire"
-	cont "your power."
+	text "<PLAYER>だったな？"
+	para "おまえみたいなガキには"
+	line "ロケットだんのすばらし"
+	cont "さはわかるまい。"
+	para "おまえのじつちからは"
+	line "おしいものだな。"
 	done
 
 RadioTower5FRocketBossBeforeText:
-	text "Oh? You managed to"
-	line "get this far?"
-
-	para "You must be quite"
-	line "the trainer."
-
-	para "We intend to take"
-	line "over this RADIO"
-
-	para "STATION and an-"
-	line "nounce our come-"
-	cont "back."
-
-	para "That should bring"
-	line "our boss GIOVANNI"
-
-	para "back from his solo"
-	line "training."
-
-	para "We are going to"
-	line "regain our former"
-	cont "glory."
-
-	para "I won't allow you"
-	line "to interfere with"
-	cont "our plans."
+	text "ほう ここまで"
+	line "たどりついたか？"
+	para "たいしたトレーナーだ"
+	line "な。"
+	para "このラジオきょくをうばい "
+	line "ぜんこくにむけてわれわれの"
+	cont "ふっかつをせんげんする。"
+	para "そうすればしゅぎょうちゅうの"
+	line "サカキさまもきっと"
+	cont "おもどりになる。"
+	para "かつてのさかえひかりをふたたび！"
+	line "。"
+	para "だれにもわれわれのけいかくを"
+	line "じゃまさせはしない！"
 	done
 
 RadioTower5FRocketBossWinText:
-	text "No! Forgive me,"
-	line "GIOVANNI!"
+	text "ああ…サカキさま "
+	line "おゆるしください！"
 	done
 
 RadioTower5FRocketBossAfterText:
-	text "How could this be?"
-
-	para "Our dreams have"
-	line "come to naught."
-
-	para "I wasn't up to the"
-	line "task after all."
-
-	para "Like GIOVANNI did"
-	line "before me, I will"
-
-	para "disband TEAM"
-	line "ROCKET here today."
-
-	para "Farewell."
+	text "こんなことに……"
+	para "われわれのゆめも"
+	line "あわときえたか。"
+	para "しょせんわしには"
+	line "にがおもすぎたな。"
+	para "かつてサカキさまが"
+	line "されたようにきょうここ"
+	cont "でかいさんをせんげんしよう。"
+	para "さらばだ。"
 	done
 
 RadioTower5FDirectorThankYouText:
-	text "DIRECTOR: <PLAY_G>,"
-	line "thank you!"
-
-	para "Your courageous"
-	line "actions have saved"
-
-	para "#MON nation-"
-	line "wide."
-
-	para "I know it's not"
-	line "much, but please"
-	cont "take this."
+	text "きょくちょう「<PLAY_G> "
+	line "ありがとう！」"
+	para "きみのゆうきがぜんこくの"
+	line "ポケモンをすくった！"
+	para "つまらないものだが"
+	line "これをうけとってくれ"
+	cont "。"
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
-	text "There used to be a"
-	line "tower right here"
-	cont "in GOLDENROD CITY."
-
-	para "But it was old and"
-	line "creaky."
-
-	para "So we replaced it"
-	line "with our RADIO"
-	cont "TOWER."
-
-	para "We dug up that"
-	line "bell during"
-	cont "construction."
-
-	para "I heard that all"
-	line "sorts of #MON"
-
-	para "lived in GOLDENROD"
-	line "in the past."
-
-	para "Perhaps…"
-
-	para "That bell has some"
-	line "connection to the"
-
-	para "TIN TOWER in"
-	line "ECRUTEAK CITY…"
-
-	para "Ah!"
-
-	para "That reminds me…"
-
-	para "I overheard TEAM"
-	line "ROCKET whispering."
-
-	para "Apparently, some-"
-	line "thing is going on"
-	cont "at the TIN TOWER."
-
-	para "I have no idea"
-	line "what is happening,"
-
-	para "but you might look"
-	line "into it."
-
-	para "OK, I better go to"
-	line "my OFFICE."
+	text "むかしこのコガネにも"
+	line "ふるいとうがあったのだ。"
+	para "だがろうきゅうかして"
+	line "とりこわし ラジオとうを"
+	cont "たてたのさ。"
+	para "こうじのときにちかから"
+	line "あのすずがしゅつどした。"
+	para "むかしのコガネには"
+	line "いろんなポケモンが"
+	cont "。"
+	para "いたそうだ……"
+	para "あのすずもエンジュの"
+	line "スズのとうとかんけいが……"
+	para "あっ！"
+	para "そういえば……"
+	para "ロケットだんのはなしを"
+	line "ぬすみぎきしたのだが。"
+	para "スズのとうでなんか"
+	line "いへんがおきてるらしい"
+	para "くわしくはわからぬが"
+	line "ようすをみにいって"
+	cont "みるといい。"
+	para "ではきょくちょうしつへ"
+	line "もどるとしよう。"
 	done
 
 RadioTower5FDirectorText:
-	text "DIRECTOR: Hello,"
-	line "<PLAY_G>!"
-
-	para "You know, I love"
-	line "#MON."
-
-	para "I built this RADIO"
-	line "TOWER so I could"
-
-	para "express my love"
-	line "of #MON."
-
-	para "It would be nice"
-	line "if people enjoyed"
-	cont "our programs."
+	text "きょくちょう「やあ "
+	line "<PLAY_G>！"
+	para "わたくしはポケモンが"
+	line "だいすきなんだよ。」"
+	para "このあいをつたえたくて"
+	line "ラジオとうをたてた"
+	cont "のさ。"
+	para "みんなにばんぐみをすきに"
+	line "なってもらいたいね。"
 	done
 
 BenText:
-	text "BEN: Do you listen"
-	line "to our music?"
+	text "ベン「ぼくのおんがく "
+	line "きいてくれてるかい？」"
 	done
 
 RadioTower5FDirectorsOfficeSignText:
-	text "5F DIRECTOR'S"
-	line "   OFFICE"
+	text "５かい きょくちょうしつ"
 	done
 
 RadioTower5FStudio1SignText:
-	text "5F STUDIO 1"
+	text "５かい だい1スタジオ"
 	done
 
 RadioTower5F_MapEvents:

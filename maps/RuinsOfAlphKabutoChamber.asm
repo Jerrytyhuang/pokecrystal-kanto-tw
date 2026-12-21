@@ -146,109 +146,91 @@ RuinsOfAlphKabutoChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphKabutoChamberReceptionistText:
-	text "Welcome to this"
-	line "chamber."
+	text "このせきしつへようこそ"
 
-	para "There are sliding"
-	line "panels that depict"
+	para "こだいのひとがかいた"
+	line "ポケモンのえの"
+	cont "スライドパネルがある。"
 
-	para "a #MON drawn by"
-	line "the ancients."
+	para "パネルをうごかして"
+	line "えをかんせいさせろ。"
 
-	para "Slide the panels"
-	line "around to form the"
-	cont "picture."
+	para "みぎがわにポケモンの"
+	line "せつめいがかいてある。"
 
-	para "To the right is a"
-	line "description of the"
-	cont "#MON."
-
-	para "Scientists in the"
-	line "back are examining"
-
-	para "some newly found"
-	line "patterns."
+	para "おくのけんきゅういんが"
+	line "あたらしくみつかった"
+	cont "もようをしらべてるよ。"
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
-	text "Recently, strange,"
-	line "cryptic patterns"
-	cont "have appeared."
+	text "さいきんかべにへんな"
+	line "もようがうかんだんだ。"
 
-	para "It's odd. They"
-	line "weren't here a"
-	cont "little while ago…"
+	para "すこしまえまでは"
+	line "なにもなかったのに……"
 
-	para "You should take a"
-	line "look at the walls."
+	para "きみもかべをみてごらん"
 	done
 
 RuinsOfAlphKabutoChamberScientistHoleText:
-	text "Ah! Here's another"
-	line "huge hole!"
+	text "あっ！またおおきな"
+	line "あながあいている！"
 
-	para "It's big enough to"
-	line "go through!"
+	para "ひとがとおれるくらい"
+	line "おおきなあなだぞ！"
 	done
 
 RuinsOfAlphKabutoChamberScientistTremorText:
-	text "That tremor was"
-	line "pretty scary!"
+	text "さっきのじしんは"
+	line "びっくりしたな！"
 
-	para "But I'm more"
-	line "concerned about"
-	cont "this wall here…"
+	para "でももっときになるのは"
+	line "このかべだ……"
 	done
 
 RuinsOfAlphKabutoChamberUnusedText: ; unreferenced
-	text "The patterns on"
-	line "the wall appear to"
-	cont "be words!"
+	text "かべのもようが"
+	line "もじにみえるんだ！"
 
-	para "And those sliding"
-	line "stone panels seem"
+	para "あのスライドパネルも"
+	line "なにかのあいずらしい。"
 
-	para "to be signals of"
-	line "some kind."
-
-	para "I think they make"
-	line "#MON appear,"
-
-	para "but it's not clear"
-	line "yet…"
+	para "なにかのポケモンが"
+	line "あらわれるとおもうが"
+	cont "まだよくわからない……"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternLeftText:
-	text "Patterns appeared"
-	line "on the walls…"
+	text "かべにふしぎな"
+	line "もようがうかんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
-	text "It's UNOWN text!"
+	text "アンノーンのもじだ！"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:
-	text "Patterns appeared"
-	line "on the walls…"
+	text "かべにふしぎな"
+	line "もようがうかんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberWallHoleText:
-	text "There's a big hole"
-	line "in the wall!"
+	text "かべにおおきな"
+	line "あながあいている！"
 	done
 
 RuinsOfAlphKabutoChamberAncientReplicaText:
-	text "It's a replica of"
-	line "an ancient #-"
-	cont "MON."
+	text "こだいポケモンの"
+	line "もけいだ。"
 	done
 
 RuinsOfAlphKabutoChamberDescriptionText:
-	text "A #MON that hid"
-	line "on the sea floor."
+	text "うみのそこにひそむ"
+	line "ポケモン。"
 
-	para "Eyes on its back"
-	line "scanned the area."
+	para "せなかのめでいつも"
+	line "まわりをみている。"
 	done
 
 RuinsOfAlphKabutoChamber_MapEvents:

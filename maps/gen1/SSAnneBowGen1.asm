@@ -25,54 +25,51 @@ SSAnneBowG1CooltrainerMScript:
 	jumptextfaceplayer SSAnneBowG1CooltrainerMScriptText
 
 TrainerSSAnneBowG1SailorASeenText:
-	text "Hey matey!"
-	para "Let's do a little"
-	line "jig!"
+	text "やあ あいぼう！"
+	para "ふなのりダンスを"
+	line "おどろうぜ！"
 	done
 
 TrainerSSAnneBowG1SailorABeatenText:
-	text "You're"
-	line "impressive!"
+	text "すごいな"
+	line "おまえ！"
 	done
 
 TrainerSSAnneBowG1SailorAAfterText:
-	text "How many kinds of"
-	line "#MON do you"
-	cont "think there are?"
+	text "ポケモンはぜんぶで"
+	line "なんしゅるいかな？"
 	done
 
 TrainerSSAnneBowG1SailorBSeenText:
-	text "Ahoy there!"
-	line "Are you seasick?"
+	text "おい！"
+	line "ふなよいか？"
 	done
 
 TrainerSSAnneBowG1SailorBBeatenText:
-	text "I was"
-	line "just careless!"
+	text "ちょっとゆだん"
+	line "しただけだ！"
 	done
 
 TrainerSSAnneBowG1SailorBAfterText:
-	text "My Pa said there"
-	line "are 100 kinds of"
-	cont "#MON. I think"
-	cont "there are more."
+	text "とうさんはポケモンは"
+	line "１００しゅるいだと。"
+	cont "もっといそうだけどな。"
 	done
 
 SSAnneBowG1SuperNerdScriptText:
-	text "The party's over."
-	line "The ship will be"
-	cont "departing soon."
+	text "パーティはおわりだ。"
+	line "このふねももうすぐ"
+	cont "しゅっこうするよ。"
 	done
 
 SSAnneBowG1Sailor1ScriptText:
-	text "Scrubbing decks"
-	line "is hard work!"
+	text "かんぱんそうじは"
+	line "たいへんなんだ！"
 	done
 
 SSAnneBowG1CooltrainerMScriptText:
-	text "Urf. I feel ill."
-	para "I stepped out to"
-	line "get some air."
+	text "うう……きもちわるい。"
+	para "そとでかぜにあたってる"
 	done
 SSAnneBowGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "TINYTURTLE@" ; species name
-	dw 108, 200 ; height, weight
+	db "かめのこ@" ; species name
+	dw 5, 90 ; height (dm), weight (hg)
 
-	db   "When it feels"
-	next "threatened, it"
-	next "draws its legs"
+	db   "きけんをかんじると"
+	next "てあしをこうらのなかに"
+	next "ひっこめながら "
 
-	page "inside its shell"
-	next "and sprays water"
-	next "from its mouth.@"
+	page "くちからいきおいよく"
+	next "つよいみずりゅうをふいて"
+	next "はんげきするのだ。@"

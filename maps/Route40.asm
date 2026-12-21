@@ -161,178 +161,161 @@ Route40_StepUp4Movement: ; unreferenced
 	step_end
 
 SwimmermSimonSeenText:
-	text "You have to warm"
-	line "up before going"
-	cont "into the water."
+	text "うみにはいるまえに"
+	line "かならずじゅんびたいそう"
 
-	para "That's basic."
+	para "をしないとね。"
 	done
 
 SwimmermSimonBeatenText:
-	text "OK! Uncle! I give!"
+	text "わかった！まいったよ！"
+	line "タンバシティは"
 	done
 
 SwimmermSimonAfterBattleText:
-	text "CIANWOOD CITY is"
-	line "a good distance"
-	cont "away from here."
+	text "まだまださきだぜ。"
+	line "おい わかいのに"
 	done
 
 SwimmermRandallSeenText:
-	text "Hey, you're young"
-	line "and fit!"
+	text "げんきいっぱいだな！"
+	line "ポケモンにのらないで"
 
-	para "Don't ride your"
-	line "#MON! Swim!"
+	para "じぶんでおよげよ！"
+	line "しまった まけた……"
 	done
 
 SwimmermRandallBeatenText:
-	text "Uh-oh. I lost…"
+	text "すいえいはぜんしんを"
 	done
 
 SwimmermRandallAfterBattleText:
-	text "Swimming exercises"
-	line "your entire body."
-	cont "It's healthy."
+	text "きたえるから"
+	line "けんこうにいいぞ。"
 	done
 
 SwimmerfElaineSeenText:
-	text "Are you going to"
-	line "CIANWOOD?"
+	text "タンバシティへ"
 
-	para "How about a quick"
-	line "battle first?"
+	para "いくのかい？"
+	line "そのまえにひとしょうぶ"
 	done
 
 SwimmerfElaineBeatenText:
-	text "I lost that one!"
+	text "どうだい？"
 	done
 
 SwimmerfElaineAfterBattleText:
-	text "I'd say I'm a bet-"
-	line "ter swimmer than"
-	cont "you. Yeah!"
+	text "このしょうぶはまけた！"
+	line "およぎならきみより"
+	cont "！"
 	done
 
 SwimmerfPaulaSeenText:
-	text "No inner tube for"
-	line "me."
+	text "ずっとじょうずさ。"
+	line "うきわなんて"
 
-	para "I'm hanging on to"
-	line "a sea #MON!"
+	para "いらないわ。"
+	line "うみのポケモンに"
 	done
 
 SwimmerfPaulaBeatenText:
-	text "Ooh, I'm feeling"
-	line "dizzy!"
+	text "つかまっておよぐの！"
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "While I float like"
-	line "this, the waves"
-	cont "carry me along."
+	text "おっと めがまわる！"
+	line "こうしてうみにうかべば"
+	cont "なみがわたしを"
 	done
 
 Route40Lass1Text:
-	text "Although you can't"
-	line "see it from here,"
-
-	para "CIANWOOD is across"
-	line "the sea."
+	text "はこんでくれるの。"
+	line "ここからはみえないけど"
+	cont "うみのむこうが"
 	done
 
 Route40PokefanMText:
-	text "Hm! There's a big"
-	line "building up ahead!"
+	text "タンバシティよ。"
+	line "おっ！まえにでっかい"
 
-	para "What is it?"
+	para "たてものがあるぞ！"
 	done
 
 Route40PokefanMText_Mobile:
-	text "Hm! Look at all"
-	line "those serious-"
-	cont "looking trainers"
-	cont "streaming in."
+	text "なんだろうあそこ？"
+	line "みろよ！しんけんな"
+	cont "トレーナーがぞくぞく"
+	cont "。"
 
-	para "What? What?"
+	para "はいっていくぜ。"
+	line "どうしたんだ？"
 	done
 
 Route40Lass2Text:
-	text "I came to OLIVINE"
-	line "by ship to see the"
+	text "なにかあったのか？"
+	line "ふねでアサギシティへ"
+	cont "かんこうにきたんだ。"
 
-	para "sights and soak up"
-	line "the atmosphere."
-
-	para "Being a port, it"
-	line "feels so different"
-	cont "from a big city."
+	para "みなとまちのふんいきは"
+	line "とかいとはぜんぜん"
+	cont "ちがうな。"
 	done
 
 Route40StandingYoungsterText:
-	text "Have you gone to"
-	line "the BATTLE TOWER?"
+	text "バトルタワーには"
+	line "？"
 
-	para "I think a lot of"
-	line "tough trainers"
+	para "もういったのかい？"
+	line "きっとすごいトレーナー"
+	cont "がたくさんあつまって"
 
-	para "have gathered"
-	line "there already."
-
-	para "But since you have"
-	line "so many BADGES,"
-
-	para "you shouldn't do"
-	line "badly at all."
+	para "いるんだろうな。"
+	line "でもバッジをそんなに"
+	cont "もってるきみなら"
 	done
 
 MeetMonicaText:
-	text "MONICA: Glad to"
-	line "meet you. I'm"
+	text "きっとやれるはずさ。"
+	line "ツキコ「はじめまして。"
 
-	para "MONICA of Monday."
+	para "わたしは"
 	done
 
 MonicaGivesGiftText:
-	text "As a token of our"
-	line "friendship, I have"
-	cont "a gift for you!"
+	text "げつようびのツキコ。"
+	line "おともだちのしるしに"
+	cont "このプレゼントを"
 	done
 
 MonicaGaveGiftText:
-	text "MONICA: It's an"
-	line "item that raises"
+	text "あげるわ！"
+	line "ツキコ「このどうぐは"
+	cont "ひこうタイプのわざの"
 
-	para "the power of fly-"
-	line "ing-type moves."
-
-	para "You should equip a"
-	line "bird #MON with"
-	cont "that item."
+	para "いりょくをあげるわ。"
+	line "とりポケモンに"
 	done
 
 MonicaMondayText:
-	text "MONICA: My broth-"
-	line "ers and sisters"
+	text "もたせてあげてね。"
+	line "ツキコ「わたしの"
+	cont "きょうだいはジョウトの"
 
-	para "are all over the"
-	line "place."
-
-	para "See if you could"
-	line "find them all!"
+	para "かくちにいるわ。"
+	line "みんなでさがしてみて"
 	done
 
 MonicaNotMondayText:
-	text "MONICA: I don't"
-	line "think today is"
-	cont "Monday. How sad…"
+	text "ちょうだいね！"
+	line "ツキコ「きょうは"
+	cont "かなしいわ……"
 	done
 
 Route40SignText:
-	text "ROUTE 40"
+	text "40ばんどうろ"
 
-	para "CIANWOOD CITY -"
-	line "OLIVINE CITY"
+	para "タンバ - アサギ"
 	done
 
 Route40_MapEvents:

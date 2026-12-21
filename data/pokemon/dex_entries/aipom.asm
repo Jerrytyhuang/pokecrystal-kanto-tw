@@ -1,10 +1,10 @@
-	db "LONG TAIL@" ; species name
-	dw 207, 250 ; height, weight
+	db "おなが@" ; species name
+	dw 8, 115 ; height (dm), weight (hg)
 
-	db   "It uses its tail"
-	next "to hang on to tree"
-	next "branches. It uses"
+	db   "きようなしっぽで"
+	next "えだにぶらさがり"
+	next "はずみをつけて"
 
-	page "its momentum to"
-	next "swing from one"
-	next "branch to another.@"
+	page "きからきへと"
+	next "かるやかにとびうつる"
+	next "すばやいポケモン。@"

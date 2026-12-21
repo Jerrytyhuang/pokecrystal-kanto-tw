@@ -183,198 +183,159 @@ BridgetWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "Hi! I'm WHITNEY!"
-
-	para "Everyone was into"
-	line "#MON, so I got"
-	cont "into it too!"
-
-	para "#MON are"
-	line "super-cute!"
-
-	para "You want to bat-"
-	line "tle? I'm warning"
-	cont "you--I'm good!"
+	text "やあ！わたくしはアカネ！"
+	para "みんなポケモンやってる"
+	line "からわたくしもはじめたの！"
+	para "ちょうカワイイよね！"
+	line "！"
+	para "わたくしとたたかうの？"
+	line "つよいんだからね！"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "Sob…"
-
-	para "…Waaaaaaah!"
-	line "You're mean!"
-
-	para "You shouldn't be"
-	line "so serious! You…"
-	cont "you child, you!"
+	text "うっ…"
+	para "…うわーん！"
+	line "ひどーい！"
+	para "ほんきだすなんて"
+	line "いじわるっ！"
 	done
 
 WhitneyYouMeanieText:
-	text "Waaaaah!"
-
-	para "Waaaaah!"
-
-	para "…Snivel, hic…"
-	line "…You meanie!"
+	text "うわーん！"
+	para "うわーん！"
+	para "…ぐすん…"
+	line "ひどいよぉ！"
 	done
 
 WhitneyWhatDoYouWantText:
-	text "…Sniff…"
-
-	para "What? What do you"
-	line "want? A BADGE?"
-
-	para "Oh, right."
-	line "I forgot. Here's"
-	cont "PLAINBADGE."
+	text "…ぐすん…"
+	para "え？なに？"
+	line "バッジのこと？"
+	para "あ わすれてた。"
+	line "レギュラーバッジよ。"
 	done
 
 PlayerReceivedPlainBadgeText:
-	text "<PLAYER> received"
-	line "PLAINBADGE."
+	text "<PLAYER>は"
+	line "バッジをうけとった！"
 	done
 
 WhitneyPlainBadgeText:
-	text "PLAINBADGE lets"
-	line "your #MON use"
-
-	para "STRENGTH outside"
-	line "of battle."
-
-	para "It also boosts"
-	line "your #MON's"
-	cont "SPEED."
-
-	para "Oh, you can have"
-	line "this too!"
+	text "バッジがあれば"
+	line "せんとうのそとでも"
+	cont "かいりきがつかえるよ。"
+	para "それにすばやさも"
+	line "アップするよ！"
+	para "そうだ これも"
+	line "あげるね！"
 	done
 
 WhitneyAttractText:
-	text "It's ATTRACT!"
-	line "It makes full use"
-
-	para "of a #MON's"
-	line "charm."
-
-	para "Isn't it just per-"
-	line "fect for a cutie"
-	cont "like me?"
+	text "それはメロメロ！"
+	line "ポケモンのみちからを"
+	cont "ひきだすわざよ。"
+	para "わたくしみたいなびしょうじょに"
+	line "ピッタリでしょ？"
 	done
 
 WhitneyGoodCryText:
-	text "Ah, that was a"
-	line "good cry!"
-
-	para "Come for a visit"
-	line "again! Bye-bye!"
+	text "ああーないたら"
+	line "スッキリした！"
+	para "またあそびにきてね！"
+	line "バイバイ！"
 	done
 
 LassCarrieSeenText:
-	text "Don't let my"
-	line "#MON's cute"
-
-	para "looks fool you."
-	line "They can whip you!"
+	text "かわいいからって"
+	line "ゆだんしないで！"
+	cont "つよいんだから！"
 	done
 
 LassCarrieBeatenText:
-	text "Darn… I thought"
-	line "you were weak…"
+	text "くやしい…よわいって"
+	line "おもってたのに…"
 	done
 
 LassCarrieAfterBattleText:
-	text "Do my #MON"
-	line "think I'm cute?"
+	text "わたくしのポケモンもわたくしを"
+	line "かわいいっておもうかな"
 	done
 
 LassBridgetSeenText:
-	text "I like cute #-"
-	line "MON better than"
-	cont "strong #MON."
-
-	para "But I have strong"
-	line "and cute #MON!"
+	text "つよいポケモンより"
+	line "かわいいポケモンが"
+	cont "すき！"
+	para "でもうちのこは"
+	line "かわいくてつよいよ！"
 	done
 
 LassBridgetBeatenText:
-	text "Oh, no, no, no!"
+	text "いや いやいや！"
 	done
 
 LassBridgetAfterBattleText:
-	text "I'm trying to beat"
-	line "WHITNEY, but…"
-	cont "It's depressing."
-
-	para "I'm okay! If I"
-	line "lose, I'll just"
-
-	para "try harder next"
-	line "time!"
+	text "アカネにかちたいのに"
+	line "…くやしいわ。"
+	para "だいじょうぶ！まけたら"
+	line "またがんばればいいの！"
+	cont "！"
 	done
 
 BridgetWhitneyCriesText:
-	text "Oh, no. You made"
-	line "WHITNEY cry."
-
-	para "It's OK. She'll"
-	line "stop soon. She"
-
-	para "always cries when"
-	line "she loses."
+	text "アカネをなかせちゃ"
+	line "ったわね。"
+	para "だいじょうぶ すぐなき"
+	line "やむわ。まけると"
+	cont "いつもなくの。"
 	done
 
 BeautyVictoriaSeenText:
-	text "Oh, you are a cute"
-	line "little trainer! "
-
-	para "I like you, but I"
-	line "won't hold back!"
+	text "あらかわいい"
+	line "トレーナーね！"
+	para "きにはいったけど"
+	line "てかげんしないわよ！"
 	done
 
 BeautyVictoriaBeatenText:
-	text "Let's see… Oops,"
-	line "it's over?"
+	text "あれ もう"
+	line "おわっちゃった？"
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "Wow, you must be"
-	line "good to beat me!"
-	cont "Keep it up!"
+	text "わたくしにかつなんて"
+	line "ほんとうにつよいわね！"
+	cont "がんばってね！"
 	done
 
 BeautySamanthaSeenText:
-	text "Give it your best"
-	line "shot, or I'll take"
-	cont "you down!"
+	text "ほんきをださないと"
+	line "こてんぱんにするわ！"
 	done
 
 BeautySamanthaBeatenText:
-	text "No! Oh, MEOWTH,"
-	line "I'm so sorry!"
+	text "うそ！あ ニャース"
+	line "ごめんね！"
 	done
 
 BeautySamanthaAfterBattleText:
-	text "I taught MEOWTH"
-	line "moves for taking"
-	cont "on any type…"
+	text "いろなタイプように"
+	line "わざをおぼえさせたの。"
+	cont "……"
 	done
 
 GoldenrodGymGuideText:
-	text "Yo! CHAMP in"
-	line "making!"
-
-	para "This GYM is home"
-	line "to normal-type"
-	cont "#MON trainers."
-
-	para "I recommend you"
-	line "use fighting-type"
-	cont "#MON."
+	text "ようみらいのおうじゃ！"
+	para "このジムはぜんいん"
+	line "ノーマルタイプの"
+	cont "つかいてだぜ。"
+	para "かくとうタイプが"
+	line "オススメだぜ。"
 	done
 
 GoldenrodGymGuideWinText:
-	text "You won? Great! I"
-	line "was busy admiring"
-	cont "the ladies here."
+	text "かったのか！すごい！"
+	line "オレはおあねさんたちを"
+	cont "ながめてたぜ。"
 	done
 
 GoldenrodGym_MapEvents:

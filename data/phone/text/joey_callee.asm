@@ -1,73 +1,71 @@
 JoeyAnswerPhoneText:
-	text "Hi, @"
+	text "やあ @"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	para "あ <PLAYER>か？"
+	line "げんきにしてるか？"
 	done
 
 JoeyAnswerPhoneDayText:
-	text "Hi, @"
+	text "やあ @"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	para "あ <PLAYER>か？"
+	line "げんきにしてるか？"
 	done
 
 JoeyAnswerPhoneNiteText:
-	text "Hi, @"
+	text "やあ @"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	para "あ <PLAYER>か？"
+	line "げんきにしてるか？"
 	done
 
 JoeyGreetText:
-	text "Yo, <PLAYER>!"
-	line "How're you doing?"
+	text "よお <PLAYER>！"
+	line "げんきか？"
 
-	para "This is @"
+	para "おれだよ @"
 	text_ram wStringBuffer3
-	text ","
-	line "got a minute?"
+	text " "
+	line "いまひまか？"
 	done
 
 JoeyGreetDayText:
-	text "Yo, <PLAYER>! How's"
-	line "it going?"
+	text "よお <PLAYER>！"
+	line "どうしてる？"
 
-	para "This is @"
+	para "おれだよ @"
 	text_ram wStringBuffer3
-	text "."
-	line "Got a minute?"
+	text "。"
+	line "いまひまか？"
 	done
 
 JoeyGreetNiteText:
-	text "Yo, <PLAYER>!"
-	line "How're you doing?"
+	text "よお <PLAYER>！"
+	line "げんきか？"
 
-	para "This is @"
+	para "おれだよ @"
 	text_ram wStringBuffer3
-	text ","
-	line "got a minute?"
+	text " "
+	line "いまひまか？"
 	done
 
 JoeyGenericText:
-	text "How are your"
-	line "#MON doing?"
+	text "おまえのポケモンは"
+	line "げんきにしてるか？"
 
-	para "My @"
+	para "おれの@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "raring to go, just"
-	cont "like always."
+	text_start
+	line "いつもどおりやるき"
+	cont "まんまんだぜ。"
 
-	para "It's the only one"
-	line "I have. I'm going"
-
-	para "to become a great"
-	line "trainer with it!"
+	para "ただひとりのあいぼう"
+	line "だからいっしょに"
+	cont "つよくなるんだ！"
 	done

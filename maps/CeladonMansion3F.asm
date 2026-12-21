@@ -82,22 +82,20 @@ CeladonMansion3FReferenceMaterial:
 	jumptext CeladonMansion3FReferenceMaterialText
 
 GameFreakGameDesignerText:
-	text "Is that right?"
+	text "そうか！"
 
-	para "I'm the GAME"
-	line "DESIGNER!"
+	para "ぼくはゲームデザイナー"
 
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't give up!"
+	para "ずかんをかんせい"
+	line "させるのはたいへんだが"
+	cont "あきらめないでね！"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "Wow! Excellent!"
-	line "You completed your"
-	cont "#DEX!"
+	text "うわあ！すごい！"
+	line "ずかんかんせいだな！"
 
-	para "Congratulations!"
+	para "おめでとう！"
 	done
 
 GameFreakGameDesignerPauseForDiplomaText:
@@ -105,86 +103,76 @@ GameFreakGameDesignerPauseForDiplomaText:
 	done
 
 GameFreakGameDesignerAfterDiplomaText:
-	text "The GRAPHIC ARTIST"
-	line "will print out a"
-	cont "DIPLOMA for you."
+	text "グラフィッカーが"
+	line "ひょうしょうじょうを"
 
-	para "You should go show"
-	line "it off."
+	para "いんさつしてくれるよ。"
+	line "みんなにじまんしよう！"
 	done
 
 GameFreakGraphicArtistText:
-	text "I'm the GRAPHIC"
-	line "ARTIST."
+	text "ぼくはグラフィッカー。"
 
-	para "I drew you!"
+	para "きみをかいたのさ！"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "I'm the GRAPHIC"
-	line "ARTIST."
+	text "ぼくはグラフィッカー。"
 
-	para "Oh, you completed"
-	line "your #DEX?"
+	para "おお ずかんを"
+	line "かんせいさせたのかい？"
 
-	para "Want me to print"
-	line "out your DIPLOMA?"
+	para "ひょうしょうじょうを"
+	line "いんさつしようか？"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "Give me a shout if"
-	line "you want your"
-	cont "DIPLOMA printed."
+	text "いんさつしたいときは"
+	line "いつでもいってね。"
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "Something's wrong."
-	line "I'll have to can-"
-	cont "cel printing."
+	text "ちょっとぐあいがわるく"
+	line "ちゅうしになっちゃった"
 	done
 
 GameFreakProgrammerText:
-	text "Who, me? I'm the"
-	line "PROGRAMMER."
+	text "ぼくかい？ぼくは"
+	line "プログラマーさ。"
 
-	para "Play the slot"
-	line "machines!"
+	para "スロットマシンで"
+	line "あそんでみてよ！"
 	done
 
 GameFreakCharacterDesignerText:
-	text "Aren't the TWINS"
-	line "adorable?"
+	text "ふたごちゃんって"
+	line "かわいいよね？"
 
-	para "JASMINE's pretty"
-	line "too."
+	para "ミカンもかわいいな。"
 
-	para "Oh, I love them!"
+	para "ああ だいすきだ！"
 	done
 
 CeladonMansion3FDevRoomSignText:
-	text "GAME FREAK"
-	line "DEVELOPMENT ROOM"
+	text "ゲーム エフアールイーエーケー"
+	line "かいはつしつ"
 	done
 
 CeladonMansion3FDrawingText:
-	text "It's a detailed"
-	line "drawing of a"
-	cont "pretty girl."
+	text "きれいにえがかれた"
+	line "おんなのこのえだ。"
 	done
 
 CeladonMansion3FGameProgramText:
-	text "It's the game"
-	line "program. Messing"
-
-	para "with it could put"
-	line "a bug in the game!"
+	text "ゲームのプログラムだ。"
+	line "いじるとバグが"
+	cont "でちゃうかも！"
 	done
 
 CeladonMansion3FReferenceMaterialText:
-	text "It's crammed with"
-	line "reference materi-"
-	cont "als. There's even"
-	cont "a # DOLL."
+	text "いろんなしりょうが"
+	line "ぎっしりつまって"
+	cont "ピッピのにんぎょうも。"
 	done
 
 CeladonMansion3F_MapEvents:

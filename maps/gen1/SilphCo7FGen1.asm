@@ -229,206 +229,215 @@ SilphCo7FG1Door3Script:
 
 
 TrainerSilphCo7FG1ASeenText:
-	text "Aha! I smell a"
-	line "little rat!"
+	text "ははは！"
+	line "ちびネズミの においが"
+	cont "したぜ！"
 	done
 
 TrainerSilphCo7FG1ABeatenText:
-	text "Lights"
-	line "out!"
+	text "ねんねの"
+	line "じかんだ！"
 	done
 
 TrainerSilphCo7FG1AAfterText:
-	text "You won't find my"
-	line "BOSS by just"
-	cont "scurrying around!"
+	text "うろうろ してても"
+	line "ボスには"
+	cont "あえないぜ！"
 	done
 
 TrainerSilphCo7FG1BSeenText:
-	text "Heheh!"
-	para "You mistook me for"
-	line "a SILPH worker?"
+	text "へへっ！"
+	para "シルフの しゃいんだと"
+	line "おもったのかい？"
 	done
 
 TrainerSilphCo7FG1BBeatenText:
-	text "I'm"
-	line "done!"
+	text "やられ"
+	line "ちまった！"
 	done
 
 TrainerSilphCo7FG1BAfterText:
-	text "Despite your age,"
-	line "you are a skilled"
-	cont "trainer!"
+	text "ちいさいのに"
+	line "すごい"
+	cont "トレーナーだな！"
 	done
 
 TrainerSilphCo7FG1CSeenText:
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "ロケットよんきょうだい"
+	line "の ひとりだぜ！"
 	done
 
 TrainerSilphCo7FG1CBeatenText:
-	text "Aack!"
-	line "Brothers, I lost!"
+	text "うわっ！"
+	line "きょうだい まけたぞ！"
 	done
 
 TrainerSilphCo7FG1CAfterText:
-	text "Doesn't matter."
-	line "My brothers will"
-	cont "repay the favor!"
+	text "かまわないさ。"
+	line "きょうだいが オレの"
+	cont "かたきを うつぜ！"
 	done
 
 TrainerSilphCo7FG1DSeenText:
-	text "A child intruder?"
-	line "That must be you!"
+	text "こどもの しんにゅうしゃとは"
+	line "おまえの ことか！"
 	done
 
 TrainerSilphCo7FG1DBeatenText:
-	text "Fine!"
-	line "I lost!"
+	text "わかったよ！"
+	line "まけたよ！"
 	done
 
 TrainerSilphCo7FG1DAfterText:
-	text "Go on home"
-	line "before my BOSS"
-	cont "gets ticked off!"
+	text "ボスが おこる"
+	line "まえに"
+	cont "いえに かえりな！"
 	done
 
 SilphCo7FG1LaprasOfferText:
-	text "Oh! Hi! You're"
-	line "not a ROCKET! You"
-	cont "came to save us?"
-	cont "Why, thank you!"
-	para "I want you to"
-	line "have this #MON"
-	cont "for saving us."
+	text "おおっ！ ロケットだん"
+	line "じゃないんだな！"
+	cont "たすけに きたのかい？"
+	cont "ありがとう！"
+	para "おれいに この"
+	line "ポケモンを"
+	cont "あげよう。"
 	done
 
 SilphCo7FG1GotLaprasText:
-	text "<PLAYER> got a"
-	line "LAPRAS!"
+	text "<PLAYER>は"
+	line "ラプラスを もらった！"
 	done
 
 SilphCo7FG1LaprasInfoText:
-	text "It's LAPRAS. It's"
-	line "very intelligent."
-	para "We kept it in our"
-	line "lab, but it will"
-	cont "be much better"
-	cont "off with you!"
-	para "I think you will"
-	line "be a good trainer"
-	cont "for LAPRAS!"
-	para "It's a good"
-	line "swimmer. It'll"
-	cont "give you a lift!"
+	text "ラプラスだよ。"
+	line "とても かしこいんだ。"
+	para "けんきゅうしつで"
+	line "そだてて いたけど"
+	cont "きみの ところに"
+	cont "いったほうが いい！"
+	para "きみなら いい"
+	line "トレーナーに"
+	cont "なれると おもうよ！"
+	para "およぎが とくいで"
+	line "みずの うえを"
+	cont "はこんで くれるぞ！"
 	done
 
 SilphCo7FG1PartyFullText:
-	text "Your party looks"
-	line "full already."
+	text "てもちが いっぱい"
+	line "みたいだね。"
 	done
 
 SilphCo7FG1BossWentUpText:
-	text "TEAM ROCKET's"
-	line "BOSS went to the"
-	cont "boardroom! Is our"
-	cont "PRESIDENT OK?"
+	text "ロケットだんの ボスが"
+	line "かいぎしつへ いった！"
+	cont "しゃちょうは"
+	cont "ぶじ だろうか？"
 	done
 
 SilphCo7FG1SavedText:
-	text "Saved at last!"
-	line "Thank you!"
+	text "たすかったよ！"
+	line "ありがとう！"
 	done
 
 SilphCo7FG1RivalText:
-	text "<RIVAL>: What"
-	line "kept you <PLAYER>?"
+	text "<RIVAL>「ははは！"
+	line "ここで まってたら"
+	cont "きみが くると"
+	cont "おもったぜ！"
+	para "ロケットだんに"
+	line "てこずったか？"
+	cont "おそかったな！"
+	cont "まあ いいけどさ！"
+	para "ヤマブキで みかけて"
+	line "つよく なったか"
+	cont "ためして やるよ！"
 	done
 
 SilphCo7FG1RivalWinText:
-	text "Oh-oh!"
-	line "So, you are ready"
-	cont "for BOSS ROCKET!"
+	text "なるほどな！"
+	para "ロケットだんの ボスに"
+	line "いどむ じゅんびは"
+	cont "できてるって わけか！"
 	prompt
 
 SilphCo7FG1RivalLossText:
-	text "<RIVAL>: How can"
-	line "I put this?"
-	para "You're not good"
-	line "enough to play"
-	cont "with us big boys!"
+	text "<RIVAL>「なんて"
+	line "いったら いいかな？"
+	para "オレたちの レベルじゃ"
+	line "まだ はやいって"
+	cont "ことさ！"
 	prompt
 
 SilphCo7FG1RivalAfterText:
-	text "Well, <PLAYER>!"
-	para "I'm moving on up"
-	line "and ahead!"
-	para "By checking my"
-	line "#DEX, I'm"
-	cont "starting to see"
-	cont "what's strong and"
-	cont "how they evolve!"
-	para "I'm going to the"
-	line "#MON LEAGUE"
-	cont "to boot out the"
-	cont "ELITE FOUR!"
-	para "I'll become the"
-	line "world's most"
-	cont "powerful trainer!"
-	para "<PLAYER>, well"
-	line "good luck to you!"
-	cont "Don't sweat it!"
-	cont "Smell ya!"
+	text "じゃあな <PLAYER>！"
+	para "オレは うえへ"
+	line "すすむぜ！"
+	para "ずかんを みてると"
+	line "つよい ポケモンや"
+	cont "しんかの しかたが"
+	cont "わかって くるよ！"
+	para "ポケモンリーグで"
+	line "してんのうを"
+	cont "けちらして"
+	cont "やるぜ！"
+	para "せかいで いちばん"
+	line "つよい トレーナーに"
+	cont "なるんだ！"
+	para "<PLAYER> "
+	line "がんばれよ！"
+	cont "あせるなよ！"
+	cont "じゃーな！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptText:
-	text "TEAM ROCKET was"
-	line "after the MASTER"
-	cont "BALL which will"
-	cont "catch any #MON!"
+	text "ロケットだんは"
+	line "どんな ポケモンも"
+	cont "つかまえる ボールを"
+	cont "ねらってるんだ！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptAfterText:
-	text "We canceled the"
-	line "MASTER BALL"
-	cont "project because"
-	cont "of TEAM ROCKET."
+	text "ロケットだんの せいで"
+	line "マスターボールの"
+	cont "けいかくは ちゅうしよ"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptText:
-	text "It would be bad"
-	line "if TEAM ROCKET"
-	cont "took over SILPH"
-	cont "or our #MON!"
+	text "シルフや ポケモンが"
+	line "ロケットだんに"
+	cont "のっとられたら"
+	cont "たいへんだ！"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptAfterText:
-	text "Wow! You chased"
-	line "off TEAM ROCKET"
-	cont "all by yourself?"
+	text "1にんで ロケットだんを"
+	line "おいだしたって"
+	cont "ほんとかい？"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptText:
-	text "You! It's really"
-	line "dangerous here!"
-	cont "You came to save"
-	cont "me? You can't!"
+	text "あっ！ ここは"
+	line "あぶないぞ！"
+	cont "たすけに きたの？"
+	cont "むりしちゃ ダメだ！"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptAfterText:
-	text "Safe at last!"
-	line "Oh thank you!"
+	text "もう あんぜんだ！"
+	line "ありがとう！"
 	done
 
 SilphCo7FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "とびらが あいた！"
 	done
 
 SilphCo7FG1NeedCardKeyText:
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "ちくしょう！"
+	line "カードキーが いるぞ！"
 	done
 SilphCo7FGen1_MapEvents:
 	db 0, 0 ; filler

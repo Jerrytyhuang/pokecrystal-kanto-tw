@@ -1,67 +1,67 @@
 TullyAnswerPhoneText:
-	text "Hello, this is"
+	text "もしもし おれ"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, Good morning,"
-	line "<PLAY_G>."
+	para "ああ おはよう "
+	line "<PLAY_G>。"
 	done
 
 TullyAnswerPhoneDayText:
-	text "Hello, this is"
+	text "もしもし おれ"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "That voice…"
-	line "<PLAY_G>, right?"
+	para "このこえは……"
+	line "<PLAY_G>だよな？"
 	done
 
 TullyAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "もしもし おれ"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "This must be"
-	line "<PLAY_G>!"
+	para "きっと<PLAY_G>"
+	line "だよな！"
 	done
 
 TullyGreetText:
-	text "Hello!"
-	line "@"
+	text "もしもし！"
+	line "おれだ @"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "Good morning! The"
-	line "weather's great!"
+	para "おはよう！いいあさだ"
+	line "！"
 	done
 
 TullyGreetDayText:
-	text "Hello!"
-	line "@"
+	text "もしもし！"
+	line "おれだ @"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "What a perfect day"
-	line "for fishing!"
+	para "きょうはまさに"
+	line "つりびよりだぜ！"
 	done
 
 TullyGreetNiteText:
-	text "Hello!"
-	line "@"
+	text "もしもし！"
+	line "おれだ @"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "It's a great night"
-	line "for fishing!"
+	para "いまよるはまさに"
+	line "よづりびよりだ！"
 	done
 
 TullyGenericText:
-	text "How's your trip"
-	line "coming along?"
+	text "たびのほうは"
+	line "どうだい？"
 
-	para "I can't complain"
-	line "about my fishing!"
+	para "おれのつりは"
+	line "たいりょうだぜ！"
 	done

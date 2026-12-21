@@ -36,44 +36,34 @@ SuperRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferSuperRodText:
-	text "I'm the FISHING"
-	line "GURU's younger"
-	cont "brother."
+	text "わしはつりめいじんてい。"
 
-	para "I can see that you"
-	line "like fishing."
+	para "きみもつりが"
+	line "すきそうだな！"
 
-	para "There's no doubt"
-	line "in my mind at all!"
-
-	para "So? I know I'm"
-	line "right."
+	para "どうだい？"
+	line "あたりだろう？"
 	done
 
 GiveSuperRodText:
-	text "Yes, yes. Just as"
-	line "I thought!"
+	text "そうだろそうだろ！"
+	line "おもったとおりだ！"
 
-	para "Here, fishing fan!"
-	line "Take this--it's a"
-	cont "SUPER ROD."
+	para "ほれ つりなかまよ！"
+	line "すごいつりざおだ！"
 	done
 
 GaveSuperRodText:
-	text "Try your hand at"
-	line "fishing wherever"
-	cont "there is water."
+	text "みずがあればどこでも"
+	line "つりをしてごらん。"
 
-	para "Remember--you can"
-	line "catch different"
-
-	para "#MON using"
-	line "different RODS."
+	para "さおがちがうと"
+	line "つれるポケモンもちがう"
 	done
 
 DontWantSuperRodText:
-	text "Huh? My own eyes"
-	line "deceived me?"
+	text "あれ？わしのめの"
+	line "まちがいだったか？"
 	done
 
 Route12SuperRodHouse_MapEvents:

@@ -145,82 +145,81 @@ RocketHideoutB4FIron:
 	itemball IRON
 
 HideoutB4FNotAnotherStepText:
-	text "Not another step,"
-	line "brat!"
+	text "こぞう "
+	line "これいじょう"
+	cont "すすむんじゃない！"
 	done
 
 HideoutB4FPaybackText:
-	text "How dare you"
-	line "humiliate us at"
-	cont "MT.MOON!"
-	para "It's payback time,"
-	line "you brat!"
+	text "おつきみやまで"
+	line "はじをかかせたな！"
+	para "こぞう "
+	line "しかえしの"
+	cont "じかんだ！"
 	done
 
 HideoutB4FDreadfulTwerpText:
-	text "Such a dreadful"
-	line "twerp!"
+	text "なんて"
+	line "おそろしいガキだ！"
 	prompt
 
 HideoutB4FBlastOffText:
-	text "Looks like TEAM"
-	line "ROCKET's blasting"
-	cont "off again!"
+	text "ロケットだん また"
+	line "とばされるー！"
 	done
 
 HideoutB4FGiovanniImpressedText:
-	text "So! I must say, I"
-	line "am impressed you"
-	cont "got here!"
+	text "ふむ！ここまで"
+	line "くるとは"
+	cont "たいしたものだ！"
 	done
 
 HideoutB4FGiovanniCannotBeText:
-	text "WHAT! This cannot"
-	line "be!"
+	text "なんだと！"
+	line "ありえん！"
 	prompt
 
 HideoutB4FGiovanniMeetAgainText:
-	text "I see that you"
-	line "raise #MON with"
-	cont "utmost care."
-	para "A child like you"
-	line "would never"
-	cont "understand what I"
-	cont "hope to achieve."
-	para "I shall step aside"
-	line "this time!"
-	para "I hope we meet"
-	line "again..."
+	text "ポケモンをたいせつに"
+	line "そだてているようだな。"
+	para "おまえのようなガキには"
+	line "わたしのねらいは"
+	cont "いっしょうわからないだろう。"
+	para "こんかいは"
+	line "ひきさがってやろう！"
+	para "またあえることを"
+	line "たのしみにしている…"
 	done
 
 HideoutB4FRocketSeenText:
-	text "The elevator"
-	line "doesn't work? Who"
-	cont "has the LIFT KEY?"
+	text "エレベーターうごかん？"
+	line "カギは"
+	cont "だれがもってる？"
 	done
 
 HideoutB4FRocketBeatenText:
-	text "No!"
+	text "しまった！"
 	prompt
 
 HideoutB4FRocketAfterText:
-	text "Oh no! I dropped"
-	line "the LIFT KEY!"
+	text "しまった！"
+	line "エレベーターのカギを"
+	cont "おとしてしまった！"
 	done
 
 HideoutB4FFoundScopeText:
-	text "<PLAYER> found"
-	line "SILPH SCOPE!"
+	text "<PLAYER>は"
+	line "スコープをみつけた！"
 	done
 
 HideoutB4FFoundLiftKeyText:
-	text "<PLAYER> found LIFT"
-	line "KEY!"
+	text "<PLAYER>は"
+	line "エレベーターのカギだ！"
 	done
 
 HideoutB4FPutAwayKeyText:
-	text "<PLAYER> put it in"
-	line "the KEY POCKET."
+	text "<PLAYER>は"
+	line "たいせつなものにしまった。"
 	done
 RocketHideoutB4FGen1_MapEvents:
 	db 0, 0 ; filler

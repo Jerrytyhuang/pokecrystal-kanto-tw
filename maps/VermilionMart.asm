@@ -21,17 +21,16 @@ VermilionMartBeautyScript:
 	jumptextfaceplayer VermilionMartBeautyText
 
 VermilionMartSuperNerdText:
-	text "TEAM ROCKET is no"
-	line "longer in KANTO."
+	text "ロケットだんは もう"
+	line "カントーに いないの。"
 
-	para "That alone makes"
-	line "me happy."
+	para "それだけで うれしい"
+	line "きぶん だわ！"
 	done
 
 VermilionMartBeautyText:
-	text "I'm thinking about"
-	line "going shopping in"
-	cont "SAFFRON."
+	text "ヤマブキで かいもの"
+	line "しようかな と おもって"
 	done
 
 VermilionMart_MapEvents:

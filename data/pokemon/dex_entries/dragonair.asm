@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 1301, 360 ; height, weight
+	db "ドラゴン@" ; species name
+	dw 40, 165 ; height (dm), weight (hg)
 
-	db   "It is called the"
-	next "divine #MON."
-	next "When its entire"
+	db   "しんせいなポケモンと"
+	next "よばれている。"
+	next "ぜんしんがほのかに"
 
-	page "body brightens"
-	next "slightly, the"
-	next "weather changes.@"
+	page "ひかりはじめると"
+	next "まわりのてんきが"
+	next "かわっていくのだ。@"

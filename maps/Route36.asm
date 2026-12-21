@@ -415,252 +415,195 @@ Route36SuicuneMovement:
 	step_end
 
 UseSquirtbottleText:
-	text "It's a weird tree."
-	line "Use SQUIRTBOTTLE?"
+	text "へんなきがある。"
+	line "ゼニガメじょうろを"
+	cont "つかってみますか？"
 	done
 
 UsedSquirtbottleText:
-	text "<PLAYER> used the"
-	line "SQUIRTBOTTLE."
+	text "<PLAYER>は"
+	line "ゼニガメじょうろを"
 	done
 
 SudowoodoAttackedText:
-	text "The weird tree"
-	line "doesn't like the"
-	cont "SQUIRTBOTTLE!"
-
-	para "The weird tree"
-	line "attacked!"
+	text "つかった。"
+	line "へんなきは"
+	para "じょうろをいやがった！"
+	line "へんなきが"
 	done
 
 FloriaText1:
-	text "I'm the FLOWER"
-	line "SHOP's FLORIA!"
-
-	para "Listen, listen!"
-
-	para "When I sprinkled"
-	line "water on that"
-
-	para "wiggly tree, it"
-	line "jumped right up!"
-
-	para "It just has to be"
-	line "a #MON."
-
-	para "I bet it would be"
-	line "shocked out of its"
-
-	para "disguise if you"
-	line "soaked it!"
-
-	para "I know! I'll tell"
-	line "my sis and borrow"
-	cont "her water bottle!"
+	text "おそいかかってきた！"
+	para "はなやのミキよ！"
+	para "きいて きいて！"
+	line "うごくきにみずを"
+	cont "かけたら とびはねたの"
+	para "きっとポケモンだわ。"
+	line "みずをかけたら"
+	para "おどろいてしょうたいを"
+	line "あらわすわよ！"
+	cont "そうだ！おねえちゃんに"
+	para "じょうろをかりてくるわ"
+	line "あのきのこと"
 	done
 
 FloriaText2:
-	text "When I told my sis"
-	line "about the jiggly"
-
-	para "tree, she said"
-	line "it's dangerous."
-
-	para "If I beat WHITNEY,"
-	line "I wonder if she'll"
-
-	para "lend me her water"
-	line "bottle…"
+	text "おねえちゃんにはなした"
+	line "らあぶないっていうの。"
+	cont "アカネにかてば"
+	para "じょうろをかしてくれる"
+	line "かしら……"
+	cont "うひょー！"
 	done
 
 RockSmashGuyText1:
-	text "Wa-hey!"
-
-	para "I was going to"
-	line "snap that tree"
-
-	para "with my straight-"
-	line "arm punch."
-
-	para "But I couldn't!"
-	line "I'm a failure!"
+	text "オレのせいけんづきで"
+	para "あのきをへしおって"
+	line "やろうとおもったんだ。"
+	cont "でもダメだった！"
+	para "オレってよわいなあ！"
+	line "あのじゃまなきを"
 	done
 
 RockSmashGuyText2:
-	text "Did you clear that"
-	line "wretched tree?"
-
-	para "I'm impressed!"
-	line "I want you to"
-	cont "have this."
+	text "かたづけたのか？"
+	line "すごいな！"
+	para "これ きみにやるよ。"
+	line "これ やるよ。"
 	done
 
 Text_ReceivedTM08: ; unreferenced
-	text "<PLAYER> received"
-	line "TM08."
+	text "<PLAYER>は"
+	line "もらった。"
 	done
 
 RockSmashGuyText3:
-	text "That happens to be"
-	line "ROCK SMASH."
-
-	para "You can shatter"
-	line "rocks with just a"
-
-	para "single well-aimed"
-	line "smack."
-
-	para "If any rocks are"
-	line "in your way, just"
-	cont "smash 'em up!"
+	text "それはいわくだきだ。"
+	para "よくねらえば"
+	line "いちげきでいわを"
+	cont "くだくことができる。"
+	para "いわがじゃましていたら"
+	line "どんどんくだいて"
+	cont "すすむといいぞ！"
 	done
 
 UnusedOddTreeText: ; unreferenced
-	text "An odd tree is"
-	line "blocking the way"
-	cont "to GOLDENROD CITY."
-
-	para "I wanted to go see"
-	line "the huge #MON"
-
-	para "CENTER they just"
-	line "opened…"
+	text "へんなくさがじゃまして"
+	line "コガネシティに"
+	cont "いけないのよね。"
+	para "あたらしくできた"
+	line "おおきなセンターを"
+	cont "みにいきたかったのに…"
 	done
 
 Route36LassText:
-	text "An odd tree is"
-	line "blocking the way"
-	cont "to GOLDENROD CITY."
-
-	para "It's preventing"
-	line "me from shopping."
-
-	para "Something should"
-	line "be done about it."
+	text "へんなくさがじゃまして"
+	line "コガネシティに"
+	cont "いけないんだよね。"
+	para "かいものに"
+	line "いけないじゃないか。"
+	para "なんとかならないかな。"
 	done
 
 Route36LassText_ClearedSudowoodo:
-	text "That odd tree dis-"
-	line "appeared without a"
-	cont "trace."
-
-	para "Oh! That tree was"
-	line "really a #MON?"
+	text "あのへんなきが"
+	line "きえちゃったよ。"
+	para "えっ！あのきは"
+	line "ポケモンだったのかい？"
 	done
 
 PsychicMarkSeenText:
-	text "I'm going to read"
-	line "your thoughts!"
+	text "きみのこころをよむぞ！"
 	done
 
 PsychicMarkBeatenText:
-	text "I misread you!"
+	text "よみまちがえた！"
 	done
 
 PsychicMarkAfterBattleText:
-	text "I'd be strong if"
-	line "only I could tell"
-
-	para "what my opponent"
-	line "was thinking."
+	text "あいてのかんがえが"
+	line "わかればもっと"
+	cont "つよくなれるのに。"
 	done
 
 SchoolboyAlan1SeenText:
-	text "Thanks to my stud-"
-	line "ies, I'm ready for"
-	cont "any #MON!"
+	text "べんきょうのおかげで"
+	line "どんなポケモンにも"
+	cont "たいおうできるぞ！"
 	done
 
 SchoolboyAlan1BeatenText:
-	text "Oops! Computation"
-	line "error?"
+	text "おっと！"
+	line "けいさんちがいか？"
 	done
 
 SchoolboyAlanBooksText:
-	text "Darn. I study five"
-	line "hours a day too."
-
-	para "There's more to"
-	line "learning than just"
-	cont "reading books."
+	text "くそっ。"
+	line "まいにち5じかんも"
+	cont "べんきょうしてるのに。"
+	para "べんきょうはほんを"
+	line "よむだけじゃないんだな"
 	done
 
 MeetArthurText:
-	text "ARTHUR: Who are"
-	line "you?"
-
-	para "I'm ARTHUR of"
-	line "Thursday."
+	text "モクオ「きみはだれ？"
+	para "ボクはもくようびの"
+	line "モクオだよ。"
 	done
 
 ArthurGivesGiftText:
-	text "Here. You can have"
-	line "this."
+	text "はい これあげるよ。"
 	done
 
 ArthurGaveGiftText:
-	text "ARTHUR: A #MON"
-	line "that uses rock-"
-
-	para "type moves should"
-	line "hold on to that."
-
-	para "It pumps up rock-"
-	line "type attacks."
+	text "モクオ「いわタイプの"
+	line "わざをつかうポケモンに"
+	cont "もたせてごらん。"
+	para "いわタイプのこうげきが"
+	line "つよくなるよ。"
 	done
 
 ArthurThursdayText:
-	text "ARTHUR: I'm ARTHUR"
-	line "of Thursday. I'm"
-
-	para "the second son out"
-	line "of seven children."
+	text "モクオ「ボクは"
+	line "もくようびのモクオ。"
+	para "7にんきょうだいの"
+	line "じなんなんだよ。"
 	done
 
 ArthurNotThursdayText:
-	text "ARTHUR: Today's"
-	line "not Thursday. How"
-	cont "disappointing."
+	text "モクオ「きょうは"
+	line "もくようびじゃない。"
+	cont "ざんねんだなあ。"
 	done
 
 Route36SignText:
-	text "ROUTE 36"
+	text "36ばんどうろ"
 	done
 
 RuinsOfAlphNorthSignText:
-	text "RUINS OF ALPH"
-	line "NORTH ENTRANCE"
+	text "アルフのいせき"
+	line "きたがわ いりぐち"
 	done
 
 Route36TrainerTips1Text:
-	text "TRAINER TIPS"
-
-	para "#MON stats"
-	line "vary--even within"
-	cont "the same species."
-
-	para "Their stats may be"
-	line "similar at first."
-
-	para "However, differ-"
-	line "ences will become"
-
-	para "pronounced as the"
-	line "#MON grow."
+	text "おとくなけいじばん"
+	para "おなじしゅるいの"
+	line "ポケモンでも "
+	cont "のうりょくはちがう。"
+	para "さいしょはにている"
+	line "かもしれない。"
+	para "でもそだつにつれて"
+	line "だんだんとさが"
+	cont "ついてくるのだ。"
 	done
 
 Route36TrainerTips2Text:
-	text "TRAINER TIPS"
-
-	para "Use DIG to return"
-	line "to the entrance of"
-	cont "any place."
-
-	para "It is convenient"
-	line "for exploring"
-
-	para "caves and other"
-	line "landmarks."
+	text "おとくなけいじばん"
+	para "あなをほるをつかえば"
+	line "いつでもいりぐちに"
+	cont "もどれる。"
+	para "どうくつなどの"
+	line "たんけんにべんりだ。"
 	done
 
 Route36_MapEvents:

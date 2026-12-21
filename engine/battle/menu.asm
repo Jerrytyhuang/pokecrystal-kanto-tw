@@ -42,10 +42,10 @@ BattleMenuHeader:
 	dbw BANK(@), NULL
 
 .Text:
-	db "FIGHT@"
+	db "たたかう@"
 	db "<PKMN>@"
-	db "PACK@"
-	db "RUN@"
+	db "バッグ@"
+	db "にげる@"
 
 SafariBattleMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -87,10 +87,10 @@ ContestBattleMenuHeader:
 	dba .PrintParkBallsRemaining
 
 .Text:
-	db "FIGHT@"
+	db "たたかう@"
 	db "<PKMN>@"
-	db "PARKBALL×  @"
-	db "RUN@"
+	db "パークボール×　　@"
+	db "にげる@"
 
 .PrintParkBallsRemaining:
 	hlcoord 13, 16

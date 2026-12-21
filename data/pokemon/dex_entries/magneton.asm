@@ -1,10 +1,10 @@
-	db "MAGNET@" ; species name
-	dw 303, 1320 ; height, weight
+	db "じしゃく@" ; species name
+	dw 10, 600 ; height (dm), weight (hg)
 
-	db   "When many"
-	next "MAGNETON gather"
-	next "together, the"
+	db   "たくさんのレアコイルが"
+	next "あつまると"
+	next "そのときにうまれる"
 
-	page "resulting magnetic"
-	next "storm disrupts"
-	next "radio waves.@"
+	page "つよいじばが"
+	next "でんぱをみだして"
+	next "しまうのだ。@"

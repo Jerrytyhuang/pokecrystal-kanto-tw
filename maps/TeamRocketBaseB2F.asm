@@ -558,352 +558,281 @@ RocketBasePlayerLeavesElectrodesMovement3:
 	step_end
 
 RocketBaseExecutiveFHoldItText:
-	text "Hold it right"
-	line "there!"
+	text "とまれ！"
 	done
 
 RocketBaseBossFThrashText:
-	text "We can't have a"
-	line "brat like you on"
-	cont "the loose."
+	text "こんなこどもに"
+	line "うろつかれては"
 
-	para "It's harmful to"
-	line "TEAM ROCKET's"
-	cont "pride, you see."
+	para "ロケットだんの"
+	line "プライドにかかわる。"
 
-	para "However strong you"
-	line "may be, you can't"
+	para "どんなにつよくても"
+	line "ふたりあいてでは"
+	cont "かてっこないぞ。"
 
-	para "take both of us at"
-	line "the same time."
-
-	para "Sorry, baby. Now"
-	line "get ready to be"
-	cont "thrashed."
+	para "わるいな ぼうず。"
+	line "かくごしな！"
 	done
 
 RocketBaseLanceShareFunText:
-	text "Hey! Don't be so"
-	line "selfish. Spread"
-	cont "the fun around."
+	text "おい！ひとりじめするな"
+	line "おれにもたのしませろ！"
 	done
 
 RocketBaseBossDontMeddleText:
-	text "What? You had an"
-	line "accomplice?"
+	text "なに？なかまが"
+	line "いたのか？"
 
-	para "Where is your"
-	line "sense of honor?"
+	para "ほこりはないのか"
+	line "おまえたち？"
 
-	para "As the interim"
-	line "boss in place of"
+	para "サカキさまのかわりに"
+	line "ひきいるものとして"
 
-	para "GIOVANNI, I'll"
-	line "show you how wrong"
-
-	para "it is to meddle"
-	line "with TEAM ROCKET!"
+	para "ロケットだんにてむかう"
+	line "こわさをみせてやる！"
 	done
 
 RocketBaseBossWinText:
-	text "Tch, you really"
-	line "are strong."
+	text "ちっ つよいな。"
 
-	para "It's too bad."
+	para "おしいことだ。"
 
-	para "If you were to"
-	line "join TEAM ROCKET,"
+	para "ロケットだんにはいれば"
+	line "すぐに"
 
-	para "you could become"
-	line "an EXECUTIVE."
+	para "かんぶになれたのにな。"
 	done
 
 RocketBaseBossRetreatText:
-	text "…This hideout is"
-	line "done for…"
+	text "…このアジトは"
+	line "おしまいだ…"
 
-	para "But that's fine."
-	line "The broadcast ex-"
-	cont "periment was a"
-	cont "total success."
+	para "だがかまわん。"
+	line "でんぱのじっけんは"
+	cont "だいせいこうだ。"
 
-	para "It doesn't matter"
-	line "what happens to"
-	cont "this hideout now."
+	para "ここがどうなろうと"
+	line "しったことか。"
 
-	para "We have much big-"
-	line "ger plans."
+	para "もっとおおきな"
+	line "けいかくがある。"
 
-	para "You'll come to"
-	line "appreciate TEAM"
+	para "すぐにおもいしるさ"
+	line "ロケットだんのほんきを！"
 
-	para "ROCKET's true"
-	line "power soon enough."
+	para "いまのうちに"
+	line "たのしんでおけ…"
 
-	para "Enjoy yourself"
-	line "while you can…"
-
-	para "Fufufufu…"
+	para "ふふふふ…"
 	done
 
 RocketBaseLancePostBattleText:
-	text "LANCE: That did"
-	line "it. We defeated"
+	text "ワタル：かたづいたな。"
+	line "ここのロケットだんは"
+	cont "ぜんぶたおしたぞ。"
 
-	para "all the ROCKETS"
-	line "here."
-
-	para "But I'm concerned"
-	line "about the young"
-
-	para "guy I battled in"
-	line "the process…"
+	para "だがさっきの"
+	line "しょうねんが"
+	cont "すこしきがかりだ…"
 	done
 
 RocketBaseLancePowerOffText:
-	text "Sorry, <PLAY_G>."
-	line "I saw how well you"
+	text "すまない <PLAY_G>。"
+	line "きみがつよかったから"
 
-	para "were doing, so I"
-	line "just hung back."
+	para "うしろでみていた"
+	line "だけなんだ。"
 
-	para "Now all there is"
-	line "left to do is to"
-
-	para "turn off that odd"
-	line "radio signal."
+	para "あとはへんなでんぱを"
+	line "とめるだけだな。"
 	done
 
 RockerBaseLanceElectrodeFaintText:
-	text "It's this machine"
-	line "that's causing all"
-	cont "the problems."
+	text "げんいんは"
+	line "このきかいだ。"
 
-	para "I don't see a"
-	line "switch on it…"
+	para "しかしスイッチが"
+	line "みつからないな…"
 
-	para "We have no choice."
-	line "We have to make"
+	para "しかたない。"
+	line "マルマインたちを"
+	cont "ぜんぶたおすしかない。"
 
-	para "all the ELECTRODE"
-	line "faint."
+	para "そうすればでんぱも"
+	line "とまる"
+	cont "はずだ。"
 
-	para "That should stop"
-	line "this machine from"
+	para "ポケモンのせいじゃ"
+	line "ないから"
+	cont "つらいがな。"
 
-	para "transmitting that"
-	line "strange signal."
-
-	para "It's no fault of"
-	line "the #MON, so it"
-
-	para "makes me feel"
-	line "guilty."
-
-	para "<PLAY_G>, let's"
-	line "split the job."
+	para "<PLAY_G> てわけ"
+	line "してやろう。"
 	done
 
 RocketBaseLancesSideText:
-	text "LANCE: Leave this"
-	line "side to me."
+	text "ワタル：ここはまかせろ"
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "LANCE: That odd"
-	line "signal has finally"
-	cont "stopped."
+	text "ワタル：やっとでんぱが"
+	line "とまったな。"
 
-	para "The LAKE should be"
-	line "back to normal."
+	para "いかりのみずうみも"
+	line "もとにもどるはずだ。"
 
-	para "You're the hero!"
-	line "Let me thank you"
+	para "きみはえいゆうだ！"
+	line "すべてのポケモンから"
+	cont "れいをいわせてくれ。"
 
-	para "on behalf of all"
-	line "the #MON."
+	para "そうだ これを"
+	line "もっていってくれ。"
 
-	para "Oh, yes. You"
-	line "should take this."
-
-	para "I found it here,"
-	line "but I don't have"
-	cont "any need for it."
+	para "ここでひろったが"
+	line "わしにはいらない。"
 	done
 
 RocketBaseReceivedHM06Text: ; unreferenced
-	text "<PLAYER> received"
-	line "HM06."
+	text "<PLAYER>は"
+	line "ひでん06をうけた。"
 	done
 
 RocketBaseLanceWhirlpoolText:
-	text "That's WHIRLPOOL."
-	line "Teach it to a"
+	text "うずしおだ。"
+	line "おぼえさせれば"
+	cont "うずもわたれるぞ。"
 
-	para "#MON to get"
-	line "across wild water."
+	para "ただしおぼえておけ。"
 
-	para "But keep this in"
-	line "mind."
-
-	para "You can use that"
-	line "out of battle only"
-
-	para "with the BADGE"
-	line "from MAHOGANY GYM."
+	para "チョウジジムのバッジが"
+	line "ないとそとでは"
+	cont "つかえないぞ。"
 	done
 
 RocketBaseLanceMonMasterText:
 	text "<PLAY_G>…"
 
-	para "The journey to be-"
-	line "coming the #MON"
+	para "マスターへのみちは"
+	line "ながくてけわしい。"
 
-	para "MASTER is long and"
-	line "difficult."
-
-	para "Knowing that, will"
-	line "you keep going?"
+	para "それでもきみは"
+	line "すすみつづけるのか？"
 
 	para "…"
 
-	para "I see. No, you're"
-	line "right."
+	para "わかった。そうだな。"
 
-	para "If you would give"
-	line "up that easily,"
+	para "かんたんにあきらめる"
+	line "ならはじめから"
 
-	para "you would have"
-	line "never chased that"
+	para "ゆめをおわないな。"
 
-	para "dream in the first"
-	line "place."
-
-	para "I look forward to"
-	line "seeing you again!"
+	para "またあうひをまつぞ。"
 	done
 
 LanceHealsText1:
-	text "LANCE: Are you all"
-	line "right?"
+	text "ワタル：だいじょうぶか？"
 
-	para "Your #MON are"
-	line "hurt and tired."
+	para "ポケモンがきずついて"
+	line "つかれているな。"
 
-	para "Here, give them"
-	line "some of my medi-"
-	cont "cine."
+	para "ほれ わしのくすりを"
+	line "つかってくれ。"
 	done
 
 LanceHealsText2:
-	text "LANCE: <PLAY_G>,"
-	line "let's give it our"
-	cont "best for #MON."
+	text "ワタル：<PLAY_G> "
+	line "ポケモンのために"
+	cont "いっしょにがんばろう。"
 	done
 
 GruntM17SeenText:
-	text "The door won't"
-	line "open?"
+	text "とびらがあかないか？"
 
-	para "Well, duh."
-	line "It has to have a"
-
-	para "password that only"
-	line "TEAM ROCKET knows."
+	para "とうぜんだ。"
+	line "ロケットだんしかしらない"
+	cont "パスワードがひつようだ。"
 	done
 
 GruntM17BeatenText:
-	text "What? I lost?"
+	text "なに？まけた？"
 	done
 
 GruntM17AfterBattleText:
-	text "Heh, I'm just a"
-	line "GRUNT."
+	text "ふん したっぱだし"
 
-	para "I don't know the"
-	line "password. Too bad"
-	cont "for you."
+	para "パスワードはしらん。"
+	line "ざんねんだったな。"
 	done
 
 GruntM18SeenText:
-	text "Oh, a kid? I don't"
-	line "really like this,"
+	text "なんだ ガキか？"
+	line "すきじゃないが"
 
-	para "but eliminate you"
-	line "I must."
+	para "かたづけるしかないな。"
 	done
 
 GruntM18BeatenText:
-	text "I knew I'd lose…"
+	text "まけるとおもったよ…"
 	done
 
 GruntM18AfterBattleText:
-	text "I got wiped out on"
-	line "the last mission"
-	cont "by a kid too."
+	text "まえのにんむでも"
+	line "ガキにやられたんだ。"
 
-	para "When we were ab-"
-	line "ducting #MON,"
+	para "ポケモンをつかまえて"
+	line "いたときに"
 
-	para "this kid with long"
-	line "red hair and mean-"
-
-	para "looking eyes just"
-	line "creamed me…"
+	para "あかいかみでめのこわい"
+	line "ガキにおもいきり"
+	cont "やられたんだ…"
 	done
 
 GruntM19SeenText:
-	text "You rotten little"
-	line "pest!"
+	text "このじゃまな"
+	line "むしけらめ！"
 	done
 
 GruntM19BeatenText:
-	text "Grrrr…"
+	text "ぐぐぐ…"
 	done
 
 GruntM19AfterBattleText:
-	text "Heh, only the boss"
-	line "knows the password"
-	cont "for that door."
+	text "パスワードはボスしか"
+	line "しらないぞ。"
 
-	para "Where's the boss?"
-	line "Who knows? Go look"
-	cont "for yourself."
+	para "ボスのばしょ？しらん。"
+	line "じぶんでさがしな。"
 	done
 
 RocketBaseDoorNoPasswordText:
-	text "The door's closed…"
+	text "とびらはしまっている…"
 
-	para "It needs a pass-"
-	line "word to open."
+	para "パスワードがひつようだ。"
 	done
 
 RocketBaseDoorKnowPasswordText:
-	text "The door's closed…"
+	text "とびらはしまっている…"
 
-	para "<PLAYER> entered"
-	line "the password."
+	para "<PLAYER>はパスワードを"
+	line "いれた。"
 
-	para "The door opened!"
+	para "とびらがひらいた！"
 	done
 
 RocketBaseB2FTransmitterText:
-	text "It's the radio"
-	line "transmitter that's"
+	text "これがへんなでんぱを"
+	line "だしているきかいだ。"
 
-	para "sending the"
-	line "sinister signal."
-
-	para "It's working at"
-	line "full capacity."
+	para "ぜんちからでうごいてる！"
 	done
 
 RocketBaseB2FDeactivateTransmitterText:
-	text "The radio trans-"
-	line "mitter has finally"
-
-	para "stopped its evil"
-	line "broadcast."
+	text "やっとへんなでんぱが"
+	line "とまったぞ。"
 	done
 
 TeamRocketBaseB2F_MapEvents:

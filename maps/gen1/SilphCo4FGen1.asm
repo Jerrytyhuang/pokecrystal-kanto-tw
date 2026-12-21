@@ -91,71 +91,74 @@ SilphCo4FG1Door2Script:
 
 
 TrainerSilphCo4FG1ASeenText:
-	text "TEAM ROCKET has"
-	line "taken command of"
-	cont "SILPH CO.!"
+	text "ロケットだんが"
+	line "シルフカンパニーを"
+	cont "のっとったぞ！"
 	done
 
 TrainerSilphCo4FG1ABeatenText:
-	text "Arrgh!"
+	text "あああっ！"
 	done
 
 TrainerSilphCo4FG1AAfterText:
-	text "Fwahahaha! My BOSS"
-	line "has been after"
-	cont "this place!"
+	text "ふははは！"
+	line "ボスはずっとここを"
+	cont "ねらっていたんだ！"
 	done
 
 TrainerSilphCo4FG1BSeenText:
-	text "My #MON are my"
-	line "loyal soldiers!"
+	text "ぼくのポケモンは"
+	line "ちゅうじつなへいたいだ"
 	done
 
 TrainerSilphCo4FG1BBeatenText:
-	text "Darn!"
-	line "You weak #MON!"
+	text "くそっ！"
+	line "やくにたたない"
+	cont "ポケモンめ！"
 	done
 
 TrainerSilphCo4FG1BAfterText:
-	text "The doors are"
-	line "electronically"
-	cont "locked! A CARD KEY"
-	cont "opens them!"
+	text "ドアはでんしロックだ！"
+	line "カードキーがないと"
+	cont "あけられないぞ！"
+	cont "しんにゅうしゃだ！"
 	done
 
 TrainerSilphCo4FG1CSeenText:
-	text "Intruder spotted!"
+	text "しんにゅうしゃだ！"
 	done
 
 TrainerSilphCo4FG1CBeatenText:
-	text "Who"
-	line "are you?"
+	text "おまえ"
+	line "だれだ？"
 	done
 
 TrainerSilphCo4FG1CAfterText:
-	text "I better tell the"
-	line "BOSS on 11F!"
+	text "１１かいの"
+	line "ボスに"
+	cont "ほうこくしないと！"
 	done
 
 SilphCo4FG1SilphWorkerMScriptText:
-	text "Sssh! Can't you"
-	line "see I'm hiding?"
+	text "しーっ！"
+	line "かくれているのが"
+	cont "わからないのか？"
 	done
 
 SilphCo4FG1SilphWorkerMScriptAfterText:
-	text "Huh? TEAM ROCKET"
-	line "is gone?"
+	text "あれ？ロケットだんは"
+	line "いなくなったのか？"
 	done
 
 SilphCo4FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ピンポーン！"
+	para "カードキーで"
+	line "ドアがあいた！"
 	done
 
 SilphCo4FG1NeedCardKeyText:
-	text "Darn!"
-	line "Need a CARD KEY!"
+	text "くそっ！"
+	line "カードキーがいる！"
 	done
 SilphCo4FGen1_MapEvents:
 	db 0, 0 ; filler

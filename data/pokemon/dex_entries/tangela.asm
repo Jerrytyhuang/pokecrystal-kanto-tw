@@ -1,10 +1,10 @@
-	db "VINE@" ; species name
-	dw 303, 770 ; height, weight
+	db "ツルじょう@" ; species name
+	dw 10, 350 ; height (dm), weight (hg)
 
-	db   "During battle, it"
-	next "constantly moves"
-	next "the vines that"
+	db   "たたかっているあいだは "
+	next "からだにまきついたあおい"
+	next "ツルをたえずうごかし "
 
-	page "cover its body in"
-	next "order to annoy its"
-	next "opponent.@"
+	page "あいてのしかいをまどわして"
+	next "おちつかせないよう"
+	next "かくらんするのだ。@"

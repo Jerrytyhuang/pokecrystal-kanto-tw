@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 303, 260 ; height, weight
+	db "ふうせん@" ; species name
+	dw 10, 120 ; height (dm), weight (hg)
 
-	db   "The rich, fluffy"
-	next "fur that covers"
-	next "its body feels so"
+	db   "ぜんしんをおおうふわふわで"
+	next "やわらかなけがわは"
+	next "さわりこころちがさいこうで "
 
-	page "good that anyone"
-	next "who feels it can't"
-	next "stop touching it.@"
+	page "いちどなでてしまうと"
+	next "もうてがはなせなく"
+	next "なってしまう。@"

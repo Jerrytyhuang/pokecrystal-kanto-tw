@@ -1,10 +1,10 @@
-	db "PUPPY@" ; species name
-	dw 204, 420 ; height, weight
+	db "こいぬ@" ; species name
+	dw 7, 190 ; height (dm), weight (hg)
 
-	db   "It controls a big"
-	next "territory. If it"
-	next "detects an unknown"
+	db   "かなりひろいなわばり"
+	next "をもっている。"
+	next "しらないにおいが"
 
-	page "smell, it roars"
-	next "loudly to force"
-	next "out the intruder.@"
+	page "するとおおごえで"
+	next "ほえたてて"
+	next "おいはらうのだ。@"

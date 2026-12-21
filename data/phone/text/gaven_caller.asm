@@ -1,85 +1,76 @@
 GavenMonGreaterThanImaginedText:
-	text "My @"
+	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "might be greater"
-	cont "than I imagined."
+	line "おもっていたよりも"
+	cont "ずっとすごいんだ。"
 
-	para "I doubt I'll see a"
-	line "@"
+	para "あれいじょうの"
+	line "すばらしいポケモンは"
+	cont "@"
 	text_ram wStringBuffer4
-	text " that's"
-	cont "better than mine."
+	text "いないかもな。"
 	done
 
 GavenDefeatedMonText:
-	text "Oh, and I managed"
-	line "to barely defeat"
-
-	para "@"
+	text "そういえばせんじつ"
+	line "やっとのことで"
+	cont "@"
 	text_ram wStringBuffer4
-	text " the"
-	line "other day."
+	text "。"
 
-	para "I've never seen a"
-	line "@"
+	para "をたおしたんだ。あんな"
+	line "つよい@"
 	text_ram wStringBuffer4
-	text " get"
-	cont "that strong…"
+	text "……"
 
-	para "You shouldn't let"
-	line "your guard down,"
-
-	para "even against a"
-	line "#MON you're"
-	cont "used to seeing."
+	para "はじめてみたよ。"
+	line "みのがせないやつだ。"
+	cont "ゆだんできないな。"
 	done
 
 GavenLostAMonText:
-	text "And a while back,"
-	line "I tried to catch a"
-	cont "wild @"
+	text "それにこのまえ"
+	line "やせいのやつを"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "But it managed to"
-	line "elude me."
+	para "にがしちゃったんだ。"
+	line "。"
 
-	para "One wrong decision"
-	line "could mean total"
-
-	para "failure… You ought"
-	line "to be careful too."
+	para "いっぽまちがえると"
+	line "ぜんぶパーだ……"
+	cont "きみもきをつけろよ。"
 	done
 
 GavenBattleRematchText:
-	text "Let's battle!"
+	text "しょうぶしようぜ！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "おれは@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "でまってるよ。"
 
-	para "Give me a shout"
-	line "when you're close."
+	para "ちかくにきたら"
+	line "こえをかけてくれ。"
 	done
 
 GavenHangUpText:
-	text "OK, I'll talk to"
-	line "you soon!"
+	text "よし またあとでな！"
 	done
 
 GavenHangUpNotThursdayText:
-	text "I obsess over how"
-	line "to beat you."
+	text "どうやってきみに"
+	line "かつかかんがえてるよ。"
 	done
 
 GavenReminderText:
-	text "<PLAY_G>, why"
-	line "aren't you here?"
+	text "<PLAY_G> どうした？"
+	line "まだこないのか？"
 
-	para "I'll take you down"
-	line "with @"
+	para "おれは@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "できみをたおすぞ！"
 	done

@@ -1,10 +1,10 @@
-	db "LONG NOSE@" ; species name
-	dw 108, 740 ; height, weight
+	db "ながはな@" ; species name
+	dw 5, 335 ; height (dm), weight (hg)
 
-	db   "During the desert-"
-	next "ed morning hours,"
-	next "it comes ashore"
+	db   "ひとかげのないしずかなあさ "
+	next "みずへんにやってくると"
+	next "ながいはなをきようにつかって"
 
-	page "where it deftly"
-	next "uses its trunk to"
-	next "take a shower.@"
+	page "みずをすいあげ からだに"
+	next "かけてきもちよさそう"
+	next "にみずあびをする。@"

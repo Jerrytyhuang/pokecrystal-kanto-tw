@@ -1,10 +1,10 @@
-	db "FISH@" ; species name
-	dw 211, 220 ; height, weight
+	db "さかな@" ; species name
+	dw 9, 100 ; height (dm), weight (hg)
 
-	db   "This weak and"
-	next "pathetic #MON"
-	next "gets easily pushed"
+	db   "よわくてなさけない"
+	next "ポケモン。"
+	next "かわのながれが"
 
-	page "along rivers when"
-	next "there are strong"
-	next "currents.@"
+	page "すこしはやくなると"
+	next "すぐに"
+	next "ながされてしまう。@"

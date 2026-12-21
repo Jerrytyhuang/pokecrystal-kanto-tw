@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 200, 270 ; height, weight
+	db "おたま@" ; species name
+	dw 6, 124 ; height (dm), weight (hg)
 
-	db   "The swirl on its"
-	next "belly is its"
-	next "insides showing"
+	db   "おなかのうずまきもようは"
+	next "ひふをとおしてすけた"
+	next "ないぞうなのだ。"
 
-	page "through the skin."
-	next "It looks clearer"
-	next "after it eats.@"
+	page "ごはんをたべたあとは"
+	next "いつもよりもようが"
+	next "くっきりみえる。@"

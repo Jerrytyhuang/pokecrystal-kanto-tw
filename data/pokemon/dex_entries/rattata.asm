@@ -1,10 +1,10 @@
-	db "RAT@" ; species name
-	dw 100, 80 ; height, weight
+	db "ねずみ@" ; species name
+	dw 3, 35 ; height (dm), weight (hg)
 
-	db   "This #MON's"
-	next "impressive vital-"
-	next "ity allows it to"
+	db   "せいめいちからがつよくどこでも"
+	next "いきられる。ふえる"
+	next "スピードもはやい。"
 
-	page "live anywhere. It"
-	next "also multiplies"
-	next "very quickly.@"
+	page "のびつづけるまえばは"
+	next "かじってけずる。"
+	next "あちこちでみかける。@"

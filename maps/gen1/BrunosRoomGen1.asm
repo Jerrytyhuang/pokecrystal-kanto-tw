@@ -61,36 +61,37 @@ BrunoG1Script:
 
 
 BrunoG1IntroText:
-	text "I am BRUNO of"
-	line "the ELITE FOUR!"
-	para "Through rigorous"
-	line "training, people"
-	cont "and #MON can"
-	cont "become stronger!"
-	para "I've weight"
-	line "trained with"
-	cont "my #MON!"
-	para "<PLAYER>!"
-	para "We will grind you"
-	line "down with our"
-	cont "superior power!"
-	para "Hoo hah!"
+	text "オレは してんのうの"
+	line "シバだ！"
+	para "きびしい しゅぎょうで"
+	line "ひとも ポケモンも"
+	cont "つよく"
+	cont "なれるのだ！"
+	para "オレは ポケモンと"
+	line "いっしょに まいにち"
+	cont "きたえている！"
+	para "<PLAYER>！"
+	para "あっとうてきなちからで"
+	line "おまえを"
+	cont "たたきつぶす！"
+	para "ウーッ！"
 	done
 
 BrunoG1WinText:
-	text "Why?"
-	line "How could I lose?"
+	text "なぜだ！"
+	line "オレが まけるとは！"
 	prompt
 
 BrunoG1AfterText:
-	text "My job is done!"
-	line "Go face your next"
-	cont "challenge!"
+	text "オレの やくめは"
+	line "おわった！"
+	para "つぎの ちょうせんへ"
+	line "すすむが いい！"
 	done
 
 BrunoG1DontRunAwayText:
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "だれかの こえ："
+	line "にげるな！"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)
 BrunoG1WalkInMovement:

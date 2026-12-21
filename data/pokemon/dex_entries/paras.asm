@@ -1,10 +1,10 @@
-	db "MUSHROOM@" ; species name
-	dw 100, 120 ; height, weight
+	db "きのこ@" ; species name
+	dw 3, 54 ; height (dm), weight (hg)
 
-	db   "The tochukaso"
-	next "growing on this"
-	next "#MON's back"
+	db   "せなかにはえている"
+	next "ふゆむしなつくさがからだをあやつり "
+	next "おおきなきのみきから"
 
-	page "orders it to"
-	next "extract juice from"
-	next "tree trunks.@"
+	page "じゅえきをすわせて"
+	next "じぶんのえいようとして"
+	next "きゅうしゅうしている。@"

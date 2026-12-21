@@ -233,7 +233,7 @@ if DEF(_DEBUG)
 	jp StatsScreen_JoypadAction
 
 .HatchSoonString:
-	db "▶HATCH SOON!@"
+	db "▶もうすぐ　うまれる！@"
 endc
 
 StatsScreen_LoadPage:
@@ -706,23 +706,23 @@ LoadPinkPage:
 	ret
 
 .Status_Type:
-	db   "STATUS/"
-	next "TYPE/@"
+	db   "じょうたい／"
+	next "タイプ／@"
 
 .OK_str:
-	db "OK @"
+	db "ふつう@"
 
 .ExpPointStr:
-	db "EXP POINTS@"
+	db "けいけんち@"
 
 .LevelUpStr:
-	db "LEVEL UP@"
+	db "つぎのレベル@"
 
 .ToStr:
-	db "TO@"
+	db "あと@"
 
 .PkrsStr:
-	db "#RUS@"
+	db "ポケルス@"
 
 LoadGreenPage:
 	ld de, .Item
@@ -761,13 +761,13 @@ LoadGreenPage:
 	ret
 
 .Item:
-	db "ITEM@"
+	db "もちもの@"
 
 .ThreeDashes:
 	db "---@"
 
 .Move:
-	db "MOVE@"
+	db "わざ@"
 
 LoadBluePage:
 	call .PlaceOTInfo
@@ -824,10 +824,10 @@ LoadBluePage:
 	dw wBufferMonOT
 
 IDNoString:
-	db "<ID>№.@"
+	db "<ID>@"
 
 OTString:
-	db "OT/@"
+	db "おや/@"
 
 StatsScreen_PlaceFrontpic:
 	ld hl, wTempMonDVs
@@ -1023,7 +1023,7 @@ if DEF(_DEBUG)
 	jr .placed_push_start
 
 .PushStartString:
-	db "▶PUSH START.@"
+	db "▶スタートをおしてね@"
 
 .placed_push_start
 endc
@@ -1058,31 +1058,26 @@ endc
 	ret
 
 EggString:
-	db "EGG@"
+	db "タマゴ@"
 
 FiveQMarkString:
 	db "?????@"
 
 EggSoonString:
-	db   "It's making sounds"
-	next "inside. It's going"
-	next "to hatch soon!@"
+	db   "なかからおとがする。"
+	next "もうすぐうまれる！@"
 
 EggCloseString:
-	db   "It moves around"
-	next "inside sometimes."
-	next "It must be close"
-	next "to hatching.@"
+	db   "ときどきうごいている。"
+	next "もうすぐうまれそう。@"
 
 EggMoreTimeString:
-	db   "Wonder what's"
-	next "inside? It needs"
-	next "more time, though.@"
+	db   "なんがはいってるかな？"
+	next "もうすこしじかんがかかる。@"
 
 EggALotMoreTimeString:
-	db   "This EGG needs a"
-	next "lot more time to"
-	next "hatch.@"
+	db   "このタマゴがうまれる"
+	next "にはじかんがかかる。@"
 
 StatsScreen_AnimateEgg:
 	call StatsScreen_GetAnimationParam

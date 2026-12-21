@@ -1,10 +1,10 @@
-	db "MANTIS@" ; species name
-	dw 411, 1230 ; height, weight
+	db "かまきり@" ; species name
+	dw 15, 560 ; height (dm), weight (hg)
 
-	db   "It's very proud of"
-	next "its speed. It"
-	next "moves so fast that"
+	db   "じまんのすばやさに"
+	next "つよいほこりをもつ。"
+	next "なんがおきたのかさえ"
 
-	page "its opponent does"
-	next "not even know what"
-	next "knocked it down.@"
+	page "あいてがりかいする"
+	next "まえに すでに"
+	next "たおしてしまっている。@"

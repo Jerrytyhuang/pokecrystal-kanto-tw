@@ -1,10 +1,10 @@
-	db "JET@" ; species name
-	dw 211, 630 ; height, weight
+	db "ふんしゃ@" ; species name
+	dw 9, 285 ; height (dm), weight (hg)
 
-	db   "Its instinct is to"
-	next "bury itself in"
-	next "holes. It often"
+	db   "あなのなかにはいりこむのが"
+	next "だいすきなせいかく。"
+	next "ほかのポケモンのすあな"
 
-	page "steals the nesting"
-	next "holes of others to"
-	next "sleep in them.@"
+	page "をうばいとって "
+	next "そのままちゅうでぐっすり"
+	next "ねむってしまう。@"

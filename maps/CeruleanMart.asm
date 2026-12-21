@@ -21,26 +21,17 @@ CeruleanMart_CooltrainerF:
 	jumptextfaceplayer CeruleanMart_CooltrainerFText
 
 CeruleanMart_CooltrainerMText:
-	text "You'll run into"
-	line "many trainers on"
+	text "ハナダみさきには"
+	line "トレーナーがいっぱい。"
 
-	para "the way to CERU-"
-	line "LEAN's CAPE."
-
-	para "They want to see"
-	line "how they stack"
-
-	para "up against other"
-	line "trainers."
+	para "みんなうでだめしを"
+	line "したいんだろうね。"
 	done
 
 CeruleanMart_CooltrainerFText:
-	text "MISTY is about the"
-	line "only person in"
-
-	para "town who can beat"
-	line "the trainers at"
-	cont "CERULEAN's CAPE."
+	text "このまちでやつらに"
+	line "かてるのはカスミくらい"
+	cont "だろうね。"
 	done
 
 CeruleanMart_MapEvents:

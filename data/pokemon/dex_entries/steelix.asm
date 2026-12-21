@@ -1,10 +1,10 @@
-	db "IRON SNAKE@" ; species name
-	dw 3002, 8820 ; height, weight
+	db "てつへび@" ; species name
+	dw 92, 4000 ; height (dm), weight (hg)
 
-	db   "The many small"
-	next "metal particles"
-	next "that cover this"
+	db   "ぜんしんをおおっている"
+	next "むすうのちいさなきんぞくの"
+	next "つぶが あたったひかりを"
 
-	page "#MON's body"
-	next "reflect bright"
-	next "light well.@"
+	page "あかるくまぶしく"
+	next "はんしゃさせることが"
+	next "できるのである。@"

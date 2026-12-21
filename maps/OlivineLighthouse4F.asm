@@ -30,53 +30,45 @@ TrainerSailorKent:
 	end
 
 SailorKentSeenText:
-	text "JASMINE must be"
-	line "worried sick about"
-	cont "the #MON here."
+	text "ミカンさんここの"
+	line "ポケモンこころはいしてる。"
 
-	para "She won't even"
-	line "smile these days."
+	para "さいきんはわらうことも"
+	line "なくなっちゃった。"
 	done
 
 SailorKentBeatenText:
-	text "I can't manage a"
-	line "smile either…"
+	text "わたくしもわらえないよ…"
 	done
 
 SailorKentAfterBattleText:
-	text "Speaking of sick,"
-	line "I've heard there's"
-
-	para "a good PHARMACY in"
-	line "CIANWOOD."
+	text "びょうきといえば "
+	line "タンバシティに"
+	cont "いいやっきょくがあるらしい"
 	done
 
 LassConnie1SeenText:
-	text "JASMINE is this"
-	line "city's GYM LEADER."
+	text "ミカンはこのまちの"
+	line "ジムリーダーだ。"
 
-	para "I mean to bring"
-	line "her back with me."
+	para "ジムへつれもどしに"
+	line "きたんだよ。"
 
-	para "Nobody had better"
-	line "get in my way!"
+	para "じゃまはさせないぜ！"
 	done
 
 LassConnie1BeatenText:
-	text "Aaack! My #MON!"
+	text "うわっ！ポケモンが！"
 	done
 
 LassConnie1AfterBattleText:
-	text "Right. Anybody"
-	line "would be worried"
-	cont "if his or her own"
-	cont "#MON were hurt."
+	text "たしかにじぶんのこが"
+	line "びょうきになったら"
+	cont "だれでもこころはいするな。"
 
-	para "I'll pray for the"
-	line "#MON here, so"
-
-	para "JASMINE can come"
-	line "back to the GYM."
+	para "ミカンがジムに"
+	line "もどれるよう"
+	cont "いのっておくよ。"
 	done
 
 OlivineLighthouse4F_MapEvents:

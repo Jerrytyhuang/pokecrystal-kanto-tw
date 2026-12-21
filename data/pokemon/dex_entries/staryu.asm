@@ -1,10 +1,10 @@
-	db "STARSHAPE@" ; species name
-	dw 207, 760 ; height, weight
+	db "ほしがた@" ; species name
+	dw 8, 345 ; height (dm), weight (hg)
 
-	db   "When the stars"
-	next "twinkle at night,"
-	next "it floats up from"
+	db   "よるそらにほしがきらめく"
+	next "じかんになると "
+	next "うみのそこからうかび"
 
-	page "the sea floor, and"
-	next "its body's center"
-	next "core flickers.@"
+	page "からだのちゅうおうのコアを"
+	next "あかくてんめつさせながら"
+	next "ひかりりかがやくのだ。@"

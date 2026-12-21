@@ -1,10 +1,10 @@
-	db "POISON BEE@" ; species name
-	dw 303, 650 ; height, weight
+	db "どくばち@" ; species name
+	dw 10, 295 ; height (dm), weight (hg)
 
-	db   "It uses sharp,"
-	next "poisonous stings"
-	next "to defeat prey,"
+	db   "するどいどくばりで"
+	next "えものをさしてたおし"
+	next "そのまま"
 
-	page "then takes the"
-	next "victim back to its"
-	next "nest for food.@"
+	page "じぶんのすにはこび"
+	next "えさにしてしまう"
+	next "きしょうのあらいやつ。@"

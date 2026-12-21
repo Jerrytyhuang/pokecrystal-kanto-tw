@@ -74,7 +74,7 @@ CeladonGameCornerFisherScript:
 	end
 
 .coinname
-	db "COIN@"
+	db "コイン@"
 
 .NoCoinCase:
 	writetext CeladonGameCornerFisherNoCoinCaseText
@@ -147,177 +147,148 @@ CeladonGameCornerUnusedMovementData: ; unreferenced
 	step_end
 
 CeladonGameCornerReceptionistText:
-	text "Welcome!"
+	text "いらっしゃいませ！"
 
-	para "You may exchange"
-	line "your coins for"
-
-	para "fabulous prizes"
-	line "next door."
+	para "となりのかうんたーで"
+	line "けいひんとこうかん。"
 	done
 
 CeladonGameCornerPokefanMText:
-	text "The slot machines"
-	line "are all state of"
-	cont "the art."
+	text "ここのスロットは"
+	line "すべてさいしんがた。"
 	done
 
 CeladonGameCornerTeacherText:
 if DEF(_CRYSTAL_AU)
-	text "The weather"
-	line "outside is very"
-	cont "nice."
+	text "そとのてんきは"
+	line "とてもいいわね。"
 	done
 else
-	text "It's this machine"
-	line "I want."
+	text "このだいにきめたぞ。"
 
-	para "It cleaned me out"
-	line "yesterday, so it"
-
-	para "should pay out"
-	line "today."
+	para "きのうはぜんぶすった"
+	line "きょうはでるはずだ。"
 	done
 endc
 
 CeladonGameCornerFishingGuruText:
 if DEF(_CRYSTAL_AU)
-	text "This machine looks"
-	line "the same as the"
-	cont "others."
+	text "ほかのだいとちがいは"
+	line "わからないけど……"
 	done
 else
-	text "I think this slot"
-	line "machine will pay"
-	cont "out…"
+	text "このスロットは"
+	line "おおあたりしそう……"
 
-	para "The odds vary"
-	line "among machines."
+	para "だいによってでやすさが"
+	line "ちがうらしいわよ。"
 	done
 endc
 
 CeladonGameCornerFisherText1:
 if DEF(_CRYSTAL_AU)
-	text "Whoa!"
+	text "おおっ！"
 
-	para "What? You want to"
-	line "play this machine?"
+	para "なんだ？このだいが"
+	line "やりたいのか？"
 
-	para "Here, take my"
-	line "coins."
+	para "ほら コインを"
+	line "わけてやるよ。"
 	done
 else
-	text "Gahahaha!"
+	text "ガハハハッ！"
 
-	para "The coins just"
-	line "keep popping out!"
+	para "コインがとまらないぜ！"
 
-	para "Hm? What, kid? You"
-	line "want to play?"
+	para "ん？ぼうずも"
+	line "やりたいのか？"
 
-	para "I'll share my luck"
-	line "with you!"
+	para "ラッキーをわけてやる！"
 	done
 endc
 
 CeladonGameCornerFisherText2:
-	text "Gahahaha!"
+	text "ガハハハッ！"
 
-	para "It makes me feel"
-	line "good to do nice"
-
-	para "things for other"
-	line "people!"
+	para "ひとにしんせつにすると"
+	line "きもちがいいなあ！"
 	done
 
 CeladonGameCornerFisherNoCoinCaseText:
-	text "Hey, you don't"
-	line "have a COIN CASE."
+	text "コインケースがないぞ。"
 
-	para "How am I supposed"
-	line "to give you any"
-	cont "coins, kid?"
+	para "それじゃあコインを"
+	line "あげられないな。"
 	done
 
 CeladonGameCornerFisherFullCoinCaseText:
 if DEF(_CRYSTAL_AU)
-	text "Your COIN CASE is"
-	line "full."
+	text "コインケースが"
+	line "いっぱいだぜ。"
 	done
 else
-	text "Hey, your COIN"
-	line "CASE is full, kid."
+	text "おっと コインケースが"
+	line "いっぱいだぞぼうず。"
 
-	para "You must be riding"
-	line "a winning streak"
-	cont "too."
+	para "そっちもツイてる"
+	line "みたいだな！"
 	done
 endc
 
 CeladonGymGuideText:
-	text "Hey! CHAMP in"
-	line "making!"
+	text "やあ！チャンピオン！"
 
-	para "Are you playing"
+	para "きみも"
 if DEF(_CRYSTAL_AU)
-	line "too?"
+	line "あそんでるの？"
 else
-	line "the slots too?"
+	line "スロットをね。"
 endc
 
-	para "I'm trying to get"
-	line "enough coins for a"
-	cont "prize #MON."
+	para "けいひんのポケモンを"
+	line "もらいたいんだけど"
 
-	para "But I don't have"
-	line "enough coins yet…"
+	para "まだコインが"
+	line "たりないんだ……"
 	done
 
 CeladonGameCornerGrampsText:
 if DEF(_CRYSTAL_AU)
-	text "Is there any"
-	line "difference between"
-	cont "these lines?"
+	text "どのラインも"
+	line "かわらないのかな？"
 	done
 else
-	text "Hmmm… The odds are"
-	line "surely better for"
-
-	para "PIKACHU's line,"
-	line "but… What to do?"
+	text "うーん……ピカチュウが"
+	line "でやすそうだけど"
+	cont "どうしようかな？"
 	done
 endc
 
 CeladonGameCornerPoster1Text:
-	text "Hey!"
+	text "おっ！"
 
-	para "Underneath this"
-	line "poster…"
+	para "ポスターのしたは……"
 
-	para "There's nothing!"
+	para "なにもない！"
 	done
 
 CeladonGameCornerPoster2Text:
-	text "Hey!"
+	text "おっ！"
 
-	para "Underneath this"
-	line "poster…"
+	para "ポスターのしたは……"
 
-	para "There's nothing!"
+	para "なにもない！"
 	done
 
 CeladonGameCornerLighterText:
-	text "There's a lighter"
-	line "here."
+	text "ライターがおちている。"
 	done
 
 CeladonGameCornerSodaCanText:
-	text "A can of soda…"
+	text "ジュースのかんだ……"
 
-	para "Someone must be"
-	line "coming back…"
-
-	para "Huh? It's empty!"
+	para "だれかのもかな……"
+	line "なんだ からっぽだ！"
 	done
 
 CeladonGameCorner_MapEvents:

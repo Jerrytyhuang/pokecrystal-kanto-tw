@@ -107,158 +107,147 @@ Route24G1TM45:
 
 
 TrainerRoute24G1Bridge1SeenText:
-	text "This is NUGGET"
-	line "BRIDGE! Beat us 5"
-	cont "trainers and win a"
-	cont "fabulous prize!"
-	para "Do you think you"
-	line "got what it takes?"
+	text "ここはおおきなはしだ！"
+	line "ぼくたち５にんにかてば"
+	cont "すごいしょうひんを"
+	cont "あげるぜ！"
+	para "じしんはあるか？"
+	line "おお！すごいな！"
 	done
 
 TrainerRoute24G1Bridge1BeatenText:
-	text "Whoo! Good stuff!"
+	text "ぜんちからをだしたから"
 	done
 
 TrainerRoute24G1Bridge1AfterText:
-	text "I did my best, I"
-	line "have no regrets!"
+	text "くいはないよ！"
+	line "ぼくが２ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge2SeenText:
-	text "I'm second! Now"
-	line "it's serious!"
+	text "ほんきでいくぞ！"
+	line "まけるなんて？"
 	done
 
 TrainerRoute24G1Bridge2BeatenText:
-	text "How could I lose?"
+	text "ぜんちからをだしたから"
 	done
 
 TrainerRoute24G1Bridge2AfterText:
-	text "I did my best, I"
-	line "have no regrets!"
+	text "くいはないよ！"
+	line "３ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge3SeenText:
-	text "I'm No. 3! I won't"
-	line "be easy!"
+	text "かんたんにはまけんぞ！"
+	line "いてて！やられた！"
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
-	text "Ow! Stomped flat!"
+	text "ぜんちからをだしたから"
 	done
 
 TrainerRoute24G1Bridge3AfterText:
-	text "I did my best, I"
-	line "have no regrets!"
+	text "くいはないよ！"
+	line "４ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge4SeenText:
-	text "I'm fourth!"
-	line "Getting tired?"
+	text "つかれたか？"
+	line "？"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:
-	text "I lost too!"
+	text "ぼくもまけた！"
 	done
 
 TrainerRoute24G1Bridge4AfterText:
-	text "I did my best, so"
-	line "I've no regrets!"
+	text "ぜんちからをだしたから"
+	line "くいはないよ！"
 	done
 
 TrainerRoute24G1Bridge5SeenText:
-	text "OK! I'm No. 5!"
-	line "I'll stomp you!"
+	text "よし！５ばんめだ！"
+	line "たたきのめしてやる！"
 	done
 
 TrainerRoute24G1Bridge5BeatenText:
-	text "Whoa! Too much!"
+	text "うわ！つよすぎる！"
 	done
 
 TrainerRoute24G1Bridge5AfterText:
-	text "I did my best, I"
-	line "have no regrets!"
+	text "ぜんちからをだしたから"
+	line "くいはないよ！"
 	done
 
 TrainerRoute24G1GrassSeenText:
-	text "I saw your feat"
-	line "from the grass!"
+	text "くさむらから"
+	line "みてたぞ！"
 	done
 
 TrainerRoute24G1GrassBeatenText:
-	text "I thought not!"
+	text "やっぱりだめだ！"
 	done
 
 TrainerRoute24G1GrassAfterText:
-	text "I hid because the"
-	line "people on the"
-	cont "bridge scared me!"
+	text "はしのひとたちが"
+	line "こわくてかくれてたんだ"
 	done
 
 Route24G1ContestText:
-	text "Congratulations!"
-	line "You beat our 5"
-	cont "contest trainers!"
-	para "You just earned a"
-	line "fabulous prize!"
+	text "おめでとう！５にんの"
+	line "トレーナーにかちぬいた"
+	para "すごいしょうひんをやる"
+	line "！"
 	done
 
 Route24G1JoinRocketText:
-	text "By the way, would"
-	line "you like to join"
-	cont "TEAM ROCKET?"
-	para "We're a group"
-	line "dedicated to evil"
-	cont "using #MON!"
-	para "Want to join?"
-	para "Are you sure?"
-	para "Come on, join us!"
-	para "I'm telling you to"
-	line "join!"
-	para "OK, you need"
-	line "convincing!"
-	para "I'll make you an"
-	line "offer you can't"
-	cont "refuse!"
+	text "ところでロケットだんに"
+	line "はいらないか？"
+	para "ポケモンでわるいことを"
+	line "するしゅうだんだ！"
+	para "はいらないか？"
+	para "ほんとうにいいのか？"
+	para "さあ はいれよ！"
+	para "はいれっていってるだろ"
+	para "そうか ならちょっと"
+	line "せっとくするしかないな"
+	para "ことわれないじょうけん"
+	line "だぞ！"
 	done
 
 Route24G1RocketBeatenText:
-	text "Arrgh! You are"
-	line "good!"
+	text "ああっ！つよいな！"
 	prompt
 
 Route24G1RocketAfterText:
-	text "With your ability,"
-	line "you could become a"
-	cont "top leader in TEAM"
-	cont "ROCKET!"
+	text "きみのじつりょくなら"
+	line "かんぶになれるぞ！"
+	cont "！"
 	done
 
 Route24G1DamianOfferText:
-	text "I'm not good at"
-	line "raising #MON."
-	para "I ought to release"
-	line "my CHARMANDER"
-	cont "because I haven't"
-	cont "raised it well..."
-	para "If you promise me"
-	line "you'll care for"
-	cont "it, it's yours."
+	text "そだてるのがへたなんだ"
+	para "ちゃんとせわができず"
+	line "ヒトカゲをにがそうと"
+	cont "おもってるんだ……"
+	para "だいじにそだてて"
+	line "くれるならあげるよ。"
+	cont "。"
 	done
 
 Route24G1DamianTakeCareText:
-	text "Please take care"
-	line "of my CHARMANDER!"
+	text "ヒトカゲをよろしく"
+	line "たのむよ！"
 	done
 
 Route24G1DamianReleaseText:
-	text "Oh... I'd better"
-	line "release it then."
+	text "そうか…にがすしか"
+	line "ないな。"
 	done
 
 Route24G1DamianHowsItText:
-	text "How's CHARMANDER"
-	line "doing?"
+	text "ヒトカゲはげんきかい？"
 	done
 Route24Gen1_MapEvents:
 	db 0, 0 ; filler

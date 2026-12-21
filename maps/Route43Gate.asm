@@ -193,56 +193,52 @@ Rocket2Script_LetsYouPassNorth:
 	step_end
 
 RocketText_TollFee:
-	text "Hold it there,"
-	line "kiddo!"
+	text "とまれ "
+	line "こぞう！"
 
-	para "The toll is ¥{d:ROUTE43GATE_TOLL}"
-	line "to go through."
+	para "ここをとおるなら円ディー:アールオー"
+	line "ユーティーイー43ジーエーティーイー"
+	cont "ティーオーエルエルだぜ。"
 	done
 
 RocketText_ThankYou:
-	text "Thank you very"
-	line "much!"
+	text "まいどあり！"
 	done
 
 RocketText_AllYouGot:
-	text "Then pay what you"
-	line "have, please."
+	text "ならもってるきんを"
+	line "ぜんぶよこしな。"
 	done
 
 RocketText_MakingABundle:
-	text "He-he-he. We're"
-	line "making a bundle."
+	text "へへへ "
+	line "おおもうけだぜ。"
 
-	para "Everyone wants to"
-	line "see what's going"
-
-	para "on up at LAKE OF"
-	line "RAGE."
+	para "みんないかりのみずうみを"
+	line "みにいこうと"
+	cont "してるからな。"
 	done
 
 OfficerText_FoundTM:
-	text "I got chased from"
-	line "my post by these"
-	cont "thugs in black."
+	text "くろふくのれんちゅうに"
+	line "おいだされたんだ。"
 
-	para "They left this"
-	line "behind."
+	para "これはれんちゅうが"
+	line "のこしていったものだ。"
 
-	para "It makes me uncom-"
-	line "fortable. Could"
-	cont "you take it away?"
+	para "きみがあくいから"
+	line "もっていって"
+	cont "くれないかい？"
 	done
 
 Text_ReceivedTM30: ; unreferenced
-	text "<PLAYER> received"
-	line "TM30."
+	text "<PLAYER>は"
+	line "わざマシン30いりて！"
 	done
 
 OfficerText_AvoidGrass:
-	text "Use this gate to"
-	line "avoid walking in"
-	cont "the grass."
+	text "このみちならくさむらを"
+	line "さけられるぞ。"
 	done
 
 Route43Gate_MapEvents:

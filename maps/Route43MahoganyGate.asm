@@ -23,17 +23,14 @@ Route43MahoganyGateOfficer:
 	end
 
 Route43MahoganyGateOfficerText:
-	text "Only people headed"
-	line "up to LAKE OF RAGE"
-
-	para "have been through"
-	line "here lately."
+	text "さいきんここをとおるひとは"
+	line "みんないかりのみずうみへ"
+	cont "むかうひとばかりだよ。"
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:
-	text "Nobody goes up to"
-	line "LAKE OF RAGE these"
-	cont "days."
+	text "さいきんいかりのみずうみへいくひと"
+	line "もへってきたなあ。"
 	done
 
 Route43MahoganyGate_MapEvents:

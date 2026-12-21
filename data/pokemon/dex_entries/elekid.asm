@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
-	dw 200, 520 ; height, weight
+	db "でんき@" ; species name
+	dw 6, 235 ; height (dm), weight (hg)
 
-	db   "It loves violent"
-	next "thunder. The space"
-	next "between its horns"
+	db   "はげしいかみなりが"
+	next "だいすきだ。"
+	next "でんきをためるとき"
 
-	page "flickers bluish-"
-	next "white when it is"
-	next "charging energy.@"
+	page "2ほんのツノのあいだ"
+	next "があおじろく"
+	next "ひかりつづける。@"

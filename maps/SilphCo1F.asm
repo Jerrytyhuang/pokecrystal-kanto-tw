@@ -28,29 +28,24 @@ SilphCoOfficerScript:
 	end
 
 SilphCoReceptionistText:
-	text "Welcome. This is"
-	line "SILPH CO.'s HEAD"
-	cont "OFFICE BUILDING."
+	text "いらっしゃいませ！"
+	line "シルフカンパニーほんしゃ"
 	done
 
 SilphCoOfficerText:
-	text "Only employees are"
-	line "permitted to go"
-	cont "upstairs."
+	text "うえのきざはしはかんけいしゃいがい"
+	line "たちいりきんしです。"
 
-	para "But since you came"
-	line "such a long way,"
-
-	para "have this neat"
-	line "little souvenir."
+	para "でもせっかくですので"
+	line "きねんにこれをどうぞ。"
 	done
 
 SilphCoOfficerText_GotUpGrade:
-	text "It's SILPH CO.'s"
-	line "latest product."
+	text "シルフカンパニーの"
+	line "さいしんしょうひんです。"
 
-	para "It's not for sale"
-	line "anywhere yet."
+	para "まだおみせには"
+	line "ならんでいませんよ。"
 	done
 
 SilphCo1F_MapEvents:

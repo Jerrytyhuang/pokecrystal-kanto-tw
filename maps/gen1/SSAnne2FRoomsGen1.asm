@@ -56,116 +56,107 @@ SSAnne2FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerSSAnne2FG1GentlemanASeenText:
-	text "Competing against"
-	line "the young keeps"
-	cont "me youthful."
+	text "わかものとたたかうと"
+	line "わかがえるきがするのさ。"
 	done
 
 TrainerSSAnne2FG1GentlemanABeatenText:
-	text "Good fight!"
-	line "Ah, I feel young"
-	cont "again!"
+	text "いいしょうぶだった！"
+	line "ああ なんだか"
+	cont "わかがえったきぶんじゃ！"
 	done
 
 TrainerSSAnne2FG1GentlemanAAfterText:
-	text "15 years ago, I"
-	line "would have won!"
+	text "15ねんまえなら"
+	line "わしのかちじゃな！"
 	done
 
 TrainerSSAnne2FG1FisherSeenText:
-	text "Check out what I"
-	line "fished up!"
+	text "わしのつったものを"
+	line "みせてやろう！"
 	done
 
 TrainerSSAnne2FG1FisherBeatenText:
-	text "I'm"
-	line "all out!"
+	text "だしづくし"
+	line "ちまった！"
 	done
 
 TrainerSSAnne2FG1FisherAfterText:
-	text "Party?"
-	para "The cruise ship's"
-	line "party should be"
-	cont "over by now."
+	text "パーティー？"
+	para "ふねのパーティーは"
+	line "もうおわったぞ。"
 	done
 
 TrainerSSAnne2FG1GentlemanBSeenText:
-	text "Which do you like,"
-	line "a strong or a"
-	cont "rare #MON?"
+	text "つよいポケモンと"
+	line "めずらしいポケモン"
 	done
 
 TrainerSSAnne2FG1GentlemanBBeatenText:
-	text "I must"
-	line "salute you!"
+	text "きみにけいいを"
+	line "あらわさねばならんな！"
 	done
 
 TrainerSSAnne2FG1GentlemanBAfterText:
-	text "I prefer strong"
-	line "and rare #MON."
+	text "わたくしはつよくてめずらしい"
+	line "ポケモンがこのみなのだ"
 	done
 
 TrainerSSAnne2FG1LassSeenText:
-	text "I never saw you"
-	line "at the party."
+	text "パーティーで"
+	line "みかけなかったね。"
 	done
 
 TrainerSSAnne2FG1LassBeatenText:
-	text "Take it"
-	line "easy!"
+	text "もっときらくに"
+	line "いこうよ！"
 	done
 
 TrainerSSAnne2FG1LassAfterText:
-	text "Oh, I adore your"
-	line "strong #MON!"
+	text "あら つよいポケモン"
+	line "ばかりですてきね！"
 	done
 
 SSAnne2FG1GentlemanFerryScriptText:
-	text "Ah, I've seen"
-	line "#MON ferry"
-	cont "people across the"
-	cont "water!"
+	text "ひとをのせてみずのうえを"
+	line "わたるポケモンを"
+	cont "みたことがあるよ！"
 	done
 
 SSAnne2FG1GrampsScriptText:
-	text "#MON can CUT"
-	line "down small"
-	cont "bushes."
+	text "ポケモンはいあいぎり"
+	line "できをきれるんだ。"
 	done
 
 SSAnne2FG1SafariGuyScriptText:
-	text "Have you gone to"
-	line "the SAFARI ZONE"
-	cont "in FUCHSIA CITY?"
-	para "It had many rare"
-	line "kinds of #MON!!"
+	text "セキチクシティの"
+	line "サファリゾーンは？"
+	para "めずらしいポケモンが"
+	line "いっぱいいるよ！！"
 	done
 
 SSAnne2FG1LittleBoyScriptText:
-	text "Me and my Daddy"
-	line "think the SAFARI"
-	cont "ZONE is awesome!"
+	text "パパもわたくしもサファリ"
+	line "ゾーンだいすきよ！"
 	done
 
 SSAnne2FG1BrunetteScriptText:
-	text "The CAPTAIN"
-	line "looked really"
-	cont "sick and pale!"
+	text "ふねちょうさん"
+	line "かおいろがあくくて"
+	cont "くるしそうだよ！"
 	done
 
 SSAnne2FG1BeautyScriptText:
-	text "I hear many"
-	line "people get"
-	cont "seasick!"
+	text "ふねよいするひとも"
+	line "おおいんだってさ！"
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "In all my travels"
-	line "I've never seen"
-	cont "any #MON sleep"
-	cont "like this one!"
-	para "It was something"
-	line "like this!"
+	text "いろんなばしょをたびして"
+	line " "
+	cont "こんなにねむるポケモン"
+	cont "みたことないよ！"
+	para "こんなかんじかな！"
 	done
 SSAnne2FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

@@ -13,15 +13,15 @@ SafariCenterRestG1ScientistScript:
 	jumptextfaceplayer SafariCenterRestG1ScientistScriptText
 
 SafariCenterRestG1GirlScriptText:
-	text "SARA: Where did"
-	line "my boy friend,"
-	cont "ERIK, go?"
+	text "サラ：かれしのマコトは"
+	line "どこへ"
+	cont "いったのかしら？"
 	done
 
 SafariCenterRestG1ScientistScriptText:
-	text "I'm catching"
-	line "#MON to take"
-	cont "home as gifts!"
+	text "おみやげに ポケモンを"
+	line "つかまえて"
+	cont "かえるんだ！"
 	done
 SafariZoneCenterRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

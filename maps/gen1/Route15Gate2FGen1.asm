@@ -39,41 +39,40 @@ Route15Gate2FG1OaksAideScript:
 
 
 Route15Gate2FG1BinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "It looks like a"
-	line "small island!"
+	text "ぼうえんきょうを のぞいた。"
+	para "ちいさな しまが"
+	line "みえる！"
 	done
 
 Route15Gate2FG1AideAskText:
-	text "Hi! Remember me?"
-	line "I'm PROF.OAK's"
-	cont "AIDE!"
-	para "If you caught 50"
-	line "kinds of #MON,"
-	para "I'm supposed to"
-	line "give you an item."
+	text "やあ！ おぼえてる？"
+	line "オーキドはかせの"
+	cont "。"
+	para "ポケモンを 50しゅるい"
+	line "つかまえていたら"
+	para "いい どうぐを"
+	line "あげるよ。"
 	done
 
 Route15Gate2FG1AideGiveText:
-	text "Great! You've"
-	line "caught 50 or more!"
-	cont "Here you go!"
+	text "すごいな！"
+	line "50しゅるい いじょう"
+	cont "つかまえたんだね！"
+	cont "これを あげるよ！"
 	done
 
 Route15Gate2FG1AideNotEnoughText:
-	text "Not 50 yet... Come"
-	line "back when you"
-	cont "catch more!"
+	text "まだ 50しゅるい いか…"
+	line "つかまえたら"
+	cont "また きてくれよ！"
 	done
 
 Route15Gate2FG1AideExpText:
-	text "EXP.SHARE gives"
-	line "EXP points to the"
-	cont "#MON holding"
-	cont "it,"
-	para "even if it didn't"
-	line "battle."
+	text "がくしゅうそうちは"
+	line "もたせた ポケモンにも"
+	cont "けいけんちが はいるぞ！"
+	para "たたかわなくても"
+	line "もらえるんだ。"
 	done
 Route15Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

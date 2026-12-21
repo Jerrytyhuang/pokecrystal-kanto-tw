@@ -267,147 +267,124 @@ Route30_MikeysRattataAttacksMovement:
 	step_end
 
 Text_UseTackle:
-	text "Go, RATTATA!"
-
-	para "TACKLE!"
+	text "いけ！コラッタ！"
+	para "たいあたり！"
 	done
 
 Text_ThisIsABigBattle:
-	text "What? This is a"
-	line "big battle!"
-	cont "Leave me alone!"
+	text "なんだよ？"
+	line "だいじなしょうぶ"
+	cont "なんだから"
+	cont "じゃまするなよ！"
 	done
 
 YoungsterJoey1SeenText:
-	text "I just lost, so"
-	line "I'm trying to find"
-	cont "more #MON."
-
-	para "Wait! You look"
-	line "weak! Come on,"
-	cont "let's battle!"
+	text "さっきまけたから"
+	line "もっとポケモン"
+	cont "あつめたいんだ。"
+	para "おっ よわそうだな！"
+	line "よし "
+	cont "しょうぶだ！"
 	done
 
 YoungsterJoey1BeatenText:
-	text "Ack! I lost again!"
-	line "Doggone it!"
+	text "ああっ！またまけた！"
+	line "くそっ！"
 	done
 
 YoungsterJoey1AfterText:
-	text "Do I have to have"
-	line "more #MON in"
-
-	para "order to battle"
-	line "better?"
-
-	para "No! I'm sticking"
-	line "with this one no"
-	cont "matter what!"
+	text "ポケモンがおおいほうが"
+	line "つよいのかな？"
+	para "いや！どうあっても"
+	line "このこといっしょに"
+	cont "がんばるぞ！"
 	done
 
 YoungsterMikeySeenText:
-	text "You're a #MON"
-	line "trainer, right?"
-
-	para "Then you have to"
-	line "battle!"
+	text "きみも"
+	line "トレーナーだろ？"
+	para "ならしょうぶするぞ！"
 	done
 
 YoungsterMikeyBeatenText:
-	text "That's strange."
-	line "I won before."
+	text "おかしいな。"
+	line "ずっとかってたのに。"
 	done
 
 YoungsterMikeyAfterText:
-	text "Becoming a good"
-	line "trainer is really"
-	cont "tough."
-
-	para "I'm going to bat-"
-	line "tle other people"
-	cont "to get better."
+	text "つよいトレーナーに"
+	line "なるのはむずかしいな。"
+	para "もっといろんなひとと"
+	line "たたかうぞ。"
 	done
 
 BugCatcherDonSeenText:
-	text "Instead of a bug"
-	line "#MON, I found"
-	cont "a trainer!"
+	text "むしはいないけど"
+	line "トレーナーを"
+	cont "みつけたぞ！"
 	done
 
 BugCatcherDonBeatenText:
-	text "Argh! You're too"
-	line "strong!"
+	text "あああ！"
+	line "つよすぎる！"
 	done
 
 BugCatcherDonAfterText:
-	text "I ran out of #"
-	line "BALLS while I was"
-	cont "catching #MON."
-
-	para "I should've bought"
-	line "some more…"
+	text "ポケモンつかまえてたら"
+	line "ボールが"
+	cont "なくなっちゃった。"
+	para "もっとかえばよかった…"
 	done
 
 Route30YoungsterText_DirectionsToMrPokemonsHouse:
-	text "MR.#MON's"
-	line "house? It's a bit"
-	cont "farther ahead."
+	text "ポケモンじいさんのいえ？"
+	line "もうすこしさきだよ。"
 	done
 
 Route30YoungsterText_EveryoneIsBattling:
-	text "Everyone's having"
-	line "fun battling!"
-	cont "You should too!"
+	text "みんなたのしそうに"
+	line "しょうぶしてる！"
+	cont "きみもどう？"
 	done
 
 Route30CooltrainerFText:
-	text "I'm not a trainer."
-
-	para "But if you look"
-	line "one in the eyes,"
-	cont "prepare to battle."
+	text "ぼくはちがうよ。"
+	para "でもトレーナーと"
+	line "めがあったら"
+	cont "しょうぶなんだって。"
 	done
 
 Route30SignText:
-	text "ROUTE 30"
-
-	para "VIOLET CITY -"
-	line "CHERRYGROVE CITY"
+	text "30ばんどうろ"
+	para "キキョウーヨシノ"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "MR.#MON'S HOUSE"
-	line "STRAIGHT AHEAD!"
+	text "ポケモンじいさんのいえ"
+	line "このさき！"
 	done
 
 MrPokemonsHouseSignText:
-	text "MR.#MON'S HOUSE"
+	text "ポケモンじいさんのいえ"
 	done
 
 Route30TrainerTipsText:
-	text "TRAINER TIPS"
-
-	para "No stealing other"
-	line "people's #MON!"
-
-	para "# BALLS are to"
-	line "be thrown only at"
-	cont "wild #MON!"
+	text "トレーナーのヒント"
+	para "ひとのポケモンは"
+	line "ぬすんではいけない！"
+	para "ボールはやせいの"
+	line "ポケモンになげよう！"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
-	text "I lost again…"
-	line "Gee, you're tough!"
-
-	para "Oh yeah, I almost"
-	line "forgot that I had"
-	cont "to give you this."
-
-	para "Use it to get even"
-	line "tougher, OK?"
-
-	para "I'm going to get"
-	line "tougher too."
+	text "またまけた……"
+	line "つよいな！"
+	para "そうだ これ"
+	line "わたすのわすれてた。"
+	para "これでポケモンを"
+	line "つよくしてね！"
+	para "ぼくももっと"
+	line "つよくなるよ。"
 	done
 
 Route30_MapEvents:

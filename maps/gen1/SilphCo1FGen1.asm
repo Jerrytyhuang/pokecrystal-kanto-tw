@@ -11,10 +11,9 @@ SilphCo1FG1LinkReceptionistScript:
 	jumptextfaceplayer SilphCo1FG1LinkReceptionistScriptText
 
 SilphCo1FG1LinkReceptionistScriptText:
-	text "Welcome!"
-	para "The PRESIDENT is"
-	line "in the boardroom"
-	cont "on 11F!"
+	text "いらっしゃいませ！"
+	para "しゃちょうは11かいの"
+	line "かいぎしつにいます！"
 	done
 SilphCo1FGen1_MapEvents:
 	db 0, 0 ; filler

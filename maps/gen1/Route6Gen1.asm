@@ -43,108 +43,98 @@ Route6G1UndergroundSign:
 	jumptext Route6G1UndergroundSignText
 
 TrainerRoute6G1CamperASeenText:
-	text "I'm doing this"
-	line "out of love."
-	cont "Leave me alone!"
+	text "あいの ために"
+	line "やってる んだ！"
+	cont "ほっといて くれ！"
 	done
 
 TrainerRoute6G1CamperABeatenText:
-	text "No,"
-	line "this can't be..."
+	text "そんな"
+	line "ばかな…"
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "My love will leave"
-	line "me in disgust."
+	text "こいびとに きらわれる…"
+	line "。"
 	done
 
 TrainerRoute6G1PicnickerASeenText:
-	text "I'm training for"
-	line "my love. Don't"
-	cont "bother me!"
+	text "あいのとっくんちゅうだ！"
+	line "じゃま するなよ！"
 	done
 
 TrainerRoute6G1PicnickerABeatenText:
-	text "My"
-	line "textbook never..."
+	text "こんなこと"
+	line "きょうかしょに ないぞ…"
 	done
 
 TrainerRoute6G1PicnickerAAfterText:
-	text "Now I understand,"
-	line "#MON isn't"
-	cont "about calculated"
-	cont "numbers."
+	text "わかった ポケモンは"
+	line "けいさんだけ じゃ"
+	cont "だめ なんだな。"
 	done
 
 TrainerRoute6G1BugCatcherASeenText:
-	text "There aren't many"
-	line "bugs out here."
+	text "ここはむしがすくないな。"
 	done
 
 TrainerRoute6G1BugCatcherABeatenText:
-	text "No!"
-	line "You're kidding!"
+	text "うそだ！"
+	line "じょうだん だろ！"
 	done
 
 TrainerRoute6G1BugCatcherAAfterText:
-	text "I like bugs, so"
-	line "I'm going back to"
-	cont "VIRIDIAN FOREST."
+	text "むしが すきだから"
+	line "トキワのもりへかえろう。"
 	done
 
 TrainerRoute6G1CamperBSeenText:
-	text "Huh? You want"
-	line "to talk to me?"
+	text "え？はなしかけたの？"
 	done
 
 TrainerRoute6G1CamperBBeatenText:
-	text "I"
-	line "didn't start it!"
+	text "オレから"
+	line "しかけて ないぜ！"
 	done
 
 TrainerRoute6G1CamperBAfterText:
-	text "I should carry"
-	line "more #MON with"
-	cont "me for safety."
+	text "あんぜんのため もっと"
+	line "ポケモンをもっておこう"
 	done
 
 TrainerRoute6G1PicnickerBSeenText:
-	text "Me? Well, OK."
-	line "I'll play!"
+	text "オレか？よし"
+	line "あそんで やるよ！"
 	done
 
 TrainerRoute6G1PicnickerBBeatenText:
-	text "Just"
-	line "didn't work!"
+	text "やっぱり"
+	line "うまく いかないや！"
 	done
 
 TrainerRoute6G1PicnickerBAfterText:
-	text "I want to get"
-	line "stronger! What's"
-	cont "your secret?"
+	text "おれもつよくなりたい！"
+	line "ヒケツは なんだ？"
 	done
 
 TrainerRoute6G1BugCatcherBSeenText:
-	text "I've never seen"
-	line "you around!"
-	cont "Are you good?"
+	text "みかけない かおだな！"
+	line "つよいのか？"
 	done
 
 TrainerRoute6G1BugCatcherBBeatenText:
-	text "You"
-	line "are too good!"
+	text "おまえ"
+	line "ほんとに つよいな！"
 	done
 
 TrainerRoute6G1BugCatcherBAfterText:
-	text "Are my #MON"
-	line "weak? Or, am I"
-	cont "just bad?"
+	text "おれのポケモンがよわい？"
+	line "それともおれがヘタか？"
 	done
 
 Route6G1UndergroundSignText:
-	text "UNDERGROUND PATH"
-	line "CERULEAN CITY -"
-	cont "VERMILION CITY"
+	text "ちかつうろ"
+	line "ハナダ - クチバ"
 	done
 Route6Gen1_MapEvents:
 	db 0, 0 ; filler

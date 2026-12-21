@@ -1,62 +1,60 @@
 BrentAskNumber1Text:
-	text "By the way, you're"
-	line "a #MANIAC…"
+	text "ところで きみも"
+	line "マニア なんだろ…"
 
-	para "I can tell."
-	line "Yes, you are."
+	para "わかるよ そう"
+	line "きみは マニアだ。"
 
-	para "But your knowledge"
-	line "is shallow still!"
+	para "だが まだ ちしきが"
+	line "あさいな！"
 
-	para "Do you know BILL?"
-	line "He's an incredible"
+	para "マサキを しってるか？"
+	line "すごい マニアで"
+	cont "あこがれ なんだ。"
 
-	para "#MANIAC."
-	line "I revere him."
+	para "マサキの ことを"
+	line "おしえて やるから "
 
-	para "I'll teach you all"
-	line "I know about BILL,"
-
-	para "so leave me your"
-	line "phone number."
+	para "でんわばんごうを"
+	line "おしえて くれよ。"
 	done
 
 BrentAskNumber2Text:
-	text "I'll teach you all"
-	line "I know about BILL,"
+	text "マサキの ことを"
+	line "おしえて やるから "
 
-	para "so leave me your"
-	line "phone number."
+	para "でんわばんごうを"
+	line "おしえて くれよ。"
 	done
 
 BrentNumberAcceptedText:
-	text "BILL--he's more"
-	line "than amazing!"
+	text "マサキ… まさに"
+	line "かみさま だな！"
 
-	para "To be a #MANIAC"
-	line "like him someday…"
+	para "いつか あんな"
+	line "マニアに なるのが…"
 
-	para "That's my dream."
+	para "ぼくの ゆめさ。"
 	done
 
 BrentNumberDeclinedText:
-	text "You're going to"
-	line "regret it…"
+	text "こうかい するぞ…"
 
-	para "And I won't care…"
+	para "しらない からな。"
+	line "……"
 	done
 
 BrentPhoneFullText:
-	text "Huh? Your phone"
-	line "list's full."
+	text "おや？ でんわちょうが"
+	line "いっぱいだ。"
 
-	para "A #MANIAC has"
-	line "to be more tidy!"
+	para "マニアなら ちゃんと"
+	line "せいり しろよ！"
 	done
 
 BrentRematchText:
-	text "I've been waiting."
+	text "まって いたぞ。"
 
-	para "Look, check out my"
-	line "#MON!"
+	para "みせて やるよ "
+	line "ぼくの ポケモンをな！"
 	done

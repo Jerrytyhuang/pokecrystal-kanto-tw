@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 511, 1650 ; height, weight
+	db "こうもり@" ; species name
+	dw 18, 750 ; height (dm), weight (hg)
 
-	db   "As a result of its"
-	next "pursuit of faster,"
-	next "yet more silent"
+	db   "よりはやくしずかに"
+	next "とぶために"
+	next "うしろあしにも"
 
-	page "flight, a new set"
-	next "of wings grew on"
-	next "its hind legs.@"
+	page "あたらしいつばさが"
+	next "はえて4まいのつばさ"
+	next "でよぞらをかける。@"

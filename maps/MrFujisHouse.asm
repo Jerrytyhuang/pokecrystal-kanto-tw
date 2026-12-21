@@ -44,37 +44,30 @@ MrFujisHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrFujisHouseSuperNerdText:
-	text "MR.FUJI does live"
-	line "here, but he's not"
+	text "フジろうじんはここですが"
+	line "いまはるすにしている。"
 
-	para "home now."
-
-	para "He should be at"
-	line "the SOUL HOUSE."
+	para "たましいのいえにいるよ"
 	done
 
 MrFujisHouseLassText:
-	text "Some cold-hearted"
-	line "people stop caring"
-	cont "for their #MON."
+	text "ポケモンをすててしまう"
+	line "つめたいひともいます。"
 
-	para "Grandpa takes in"
-	line "the poor homeless"
-
-	para "#MON and takes"
-	line "care of them."
+	para "おじいさんはそんな"
+	line "ポケモンをせわしている"
 	done
 
 MrFujisPsyduckText:
-	text "PSYDUCK: Gu-guwa?"
+	text "コダック「グ グァ？"
 	done
 
 MrFujisNidorinoText:
-	text "NIDORINO: Gyun!"
+	text "ニドリーノ「グオッ！"
 	done
 
 MrFujisPidgeyText:
-	text "PIDGEY: Pijji!"
+	text "ポッポ「ピピッ！"
 	done
 
 MrFujisHouse_MapEvents:

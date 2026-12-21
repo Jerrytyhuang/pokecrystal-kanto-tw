@@ -31,100 +31,85 @@ BattleTowerOutsideSign:
 	jumptext BattleTowerOutsideSignText
 
 BattleTowerOutsideYoungsterText_NotYetOpen: ; unreferenced
-	text "Wow, the BATTLE"
-	line "TOWER is huge! My"
-
-	para "neck is tired from"
-	line "looking up at it."
+	text "わあ バトルタワー"
+	line "すごいたかいねえ！"
+	cont "くびがいたくなるよ。"
 	done
 
 BattleTowerOutsideYoungsterText_Mobile: ; unreferenced
-	text "Wow, the BATTLE"
-	line "TOWER is huge!"
+	text "わあ バトルタワー"
+	line "おおきいなあ！"
 
-	para "Since there are a"
-	line "whole bunch of"
-
-	para "trainers inside,"
-	line "there must also be"
-
-	para "a wide variety of"
-	line "#MON."
+	para "あそこにたくさん"
+	line "トレーナーがあつまって"
+	cont "いろんなポケモンも"
+	cont "いるんだろうね。"
 	done
 
 BattleTowerOutsideYoungsterText:
-	text "Wow, the BATTLE"
-	line "TOWER is huge!"
+	text "わあ バトルタワー"
+	line "おおきいなあ！"
 
-	para "There must be many"
-	line "kinds of #MON"
-	cont "in there!"
+	para "きっとたくさんの"
+	line "ポケモンがいるよね！"
 	done
 
 BattleTowerOutsideBeautyText_NotYetOpen: ; unreferenced
-	text "What on earth do"
-	line "they do here?"
+	text "ここっていったい"
+	line "なんをするばしょなの？"
 
-	para "If the name says"
-	line "anything, I guess"
-
-	para "it must be for"
-	line "#MON battles."
+	para "なまえからすると"
+	line "ポケモンしょうぶをする"
+	cont "ばしょっぽいよね。"
 	done
 
 BattleTowerOutsideBeautyText:
-	text "You can use only"
-	line "three #MON."
+	text "でられるポケモンは"
+	line "3ひきだけなんだ。"
 
-	para "It's so hard to"
-	line "decide which three"
-
-	para "should go into"
-	line "battle…"
+	para "どの3ひきを"
+	line "しょうぶにだすか"
+	cont "なやんじゃうな……"
 	done
 
 BattleTowerOutsideSailorText_Mobile: ; unreferenced
-	text "Ehehehe…"
-	line "I sneaked out of"
-	cont "work to come here."
+	text "ふふふ……"
+	line "しごとをさぼって"
+	cont "きちゃったよ。"
 
-	para "I'm never giving"
-	line "up until I become"
-	cont "a LEADER!"
+	para "リーダーになるまで"
+	line "あきらめないぞ！"
 	done
 
 BattleTowerOutsideSailorText:
-	text "Hehehe, I snuck"
-	line "out from work."
+	text "ふふふ しごとを"
+	line "ぬけだしてきたよ。"
 
-	para "I can't bail out"
-	line "until I've won!"
+	para "かつまではぜったいに"
+	line "やめられないぞ！"
 
-	para "I have to win it"
-	line "all. That I must!"
+	para "ぜんしょうしてゆうしょうするぞ！"
+	line "ぜったいにかつんだ！"
 	done
 
 BattleTowerOutsideSignText_NotYetOpen: ; unreferenced
-; originally shown when the Battle Tower was closed
-	text "BATTLE TOWER"
+	text "バトルタワー"
 	done
 
 BattleTowerOutsideSignText:
-	text "BATTLE TOWER"
+	text "バトルタワー"
 
-	para "Take the Ultimate"
-	line "Trainer Challenge!"
+	para "さいきょうのトレーナー"
+	line "ちょうせんをまつ！"
 	done
 
 BattleTowerOutsideText_DoorsClosed: ; unreferenced
-; originally shown when the Battle Tower was closed
-	text "The BATTLE TOWER's"
-	line "doors are closed…"
+	text "バトルタワーのとびらは"
+	line "かたくとざされてる…"
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced
-; originally shown after the Battle Tower opened
-	text "It's open!"
+	text "とびらがひらいている！"
 	done
 
 BattleTowerOutside_MapEvents:

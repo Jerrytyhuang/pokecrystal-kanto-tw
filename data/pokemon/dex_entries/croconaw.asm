@@ -1,10 +1,10 @@
-	db "BIG JAW@" ; species name
-	dw 307, 550 ; height, weight
+	db "おおあご@" ; species name
+	dw 11, 250 ; height (dm), weight (hg)
 
-	db   "The tips of its"
-	next "fangs are slanted"
-	next "backward. Once"
+	db   "キバのさきがうしろに"
+	next "むかってはえている。"
+	next "いちどかみつかれたら"
 
-	page "those fangs clamp"
-	next "down, the prey has"
-	next "no hope of escape.@"
+	page "えものはもう"
+	next "にげだすことは"
+	next "できないのだ。@"

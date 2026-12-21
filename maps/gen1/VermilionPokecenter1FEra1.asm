@@ -16,22 +16,16 @@ VermilionPokecenterG1SailorScript:
 	jumptextfaceplayer VermilionPokecenterG1SailorScriptText
 
 VermilionPokecenterG1FishingGuruScriptText:
-	text "Even if they are"
-	line "the same level,"
-	cont "#MON can have"
-	cont "very different"
-	cont "abilities."
-	para "A #MON raised"
-	line "by a trainer is"
-	cont "stronger than one"
-	cont "in the wild."
+	text "おなじレベルでも"
+	line "ポケモンののうりょくは"
+	cont "ちがってくるぞ。"
+	para "トレーナーがそだてた"
+	line "ポケモンはやせいよりつよい"
 	done
 
 VermilionPokecenterG1SailorScriptText:
-	text "My #MON was"
-	line "poisoned!"
-	para "It fainted while"
-	line "we were walking!"
+	text "どくになっちゃった！"
+	para "あるいてたらたおれた！"
 	done
 VermilionPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

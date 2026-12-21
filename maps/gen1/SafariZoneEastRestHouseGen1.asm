@@ -15,21 +15,19 @@ SafariEastRestG1SilphWorkerMScript:
 	jumptextfaceplayer SafariEastRestG1SilphWorkerMScriptText
 
 SafariEastRestG1ScientistScriptText:
-	text "How many did you"
-	line "catch? I'm bushed"
-	cont "from the work!"
+	text "なんびき つかまえた？"
+	line "もう ヘトヘト だよ！"
 	done
 
 SafariEastRestG1RockerScriptText:
-	text "I caught a"
-	line "CHANSEY!"
-	para "That makes this"
-	line "all worthwhile!"
+	text "ラッキーをつかまえた！"
+	para "がんばった かいが"
+	line "あったよ！"
 	done
 
 SafariEastRestG1SilphWorkerMScriptText:
-	text "Whew! I'm tired"
-	line "from all the fun!"
+	text "ふう！"
+	line "あそびつかれた よ！"
 	done
 SafariZoneEastRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

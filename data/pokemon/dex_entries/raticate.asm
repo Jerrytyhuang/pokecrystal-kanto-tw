@@ -1,10 +1,10 @@
-	db "RAT@" ; species name
-	dw 204, 410 ; height, weight
+	db "ねずみ@" ; species name
+	dw 7, 185 ; height (dm), weight (hg)
 
-	db   "The webs on its"
-	next "hind legs enable"
-	next "it to cross"
+	db   "うしろあしのみずかきで"
+	next "ひろいかわもらくらくと"
+	next "およぎわたれる。"
 
-	page "rivers. It search-"
-	next "es wide areas for"
-	next "food.@"
+	page "エサをさがして"
+	next "とてもひろいはんいを"
+	next "うごきまわっている。@"

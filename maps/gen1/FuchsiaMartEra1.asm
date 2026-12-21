@@ -19,17 +19,16 @@ FuchsiaMartG1CooltrainerFScript:
 	jumptextfaceplayer FuchsiaMartG1CooltrainerFScriptText
 
 FuchsiaMartG1MiddleAgedManScriptText:
-	text "Do you have a"
-	line "SAFARI ZONE flag?"
-	para "What about cards"
-	line "or calendars?"
+	text "サファリゾーンの"
+	line "ハタはもってるか？"
+	para "カードや"
+	line "カレンダーは？"
 	done
 
 FuchsiaMartG1CooltrainerFScriptText:
-	text "Did you try X"
-	line "SPEED? It speeds"
-	cont "up a #MON in"
-	cont "battle!"
+	text "スピーダーは"
+	line "ためしたか？せんとうで"
+	cont "すばやさがあがるぞ！"
 	done
 FuchsiaMartEra1_MapEvents:
 	db 0, 0 ; filler

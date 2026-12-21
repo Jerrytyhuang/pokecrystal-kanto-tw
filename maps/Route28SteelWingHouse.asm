@@ -42,30 +42,29 @@ CelebrityHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 CelebrityText1:
-	text "Oh, dear."
-	line "You've found me."
+	text "あらあら "
+	line "みつかっちゃったわ。"
 
-	para "Please don't tell"
-	line "anyone about me."
+	para "あたしのことはだれにも"
+	line "いわないでね。"
 
-	para "I'll give you this"
-	line "for keeping my"
-	cont "secret. Please?"
+	para "ないしょにしてくれる"
+	line "おれいにこれあげるから"
+	cont "いいかしら？"
 	done
 
 CelebrityText2:
-	text "It's tough being a"
-	line "top celebrity."
+	text "スターもたいへんなの。"
 
-	para "Everywhere I go,"
-	line "people chase me."
+	para "どこにいっても"
+	line "みんなおいかけてくる。"
 
-	para "I just want to be"
-	line "left alone…"
+	para "ちょっとしずかに"
+	line "ひとりでいたいの……"
 	done
 
 CelebritysFearowText:
-	text "FEAROW: Feero!"
+	text "オニドリル：フィーロ！"
 	done
 
 Route28SteelWingHouse_MapEvents:

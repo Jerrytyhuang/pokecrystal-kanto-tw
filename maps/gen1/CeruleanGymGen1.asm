@@ -132,150 +132,127 @@ CeruleanGymG1GuideScript:
 
 
 TrainerPicnickerCeruleanGymG1SeenText:
-	text "I'm more than good"
-	line "enough for you!"
-	para "MISTY can wait!"
+	text "おまえなんか オレ"
+	line "ひとりでじゅうぶんだ！"
+	para "カスミはあとまわしだ！"
 	done
 
 TrainerPicnickerCeruleanGymG1BeatenText:
-	text "You"
-	line "overwhelmed me!"
+	text "やられちまったぜ！"
 	done
 
 TrainerPicnickerCeruleanGymG1AfterText:
-	text "You have to face"
-	line "other trainers to"
-	cont "find out how good"
-	cont "you really are."
+	text "ほかの トレーナーとも"
+	line "たたかって じぶんの"
+	cont "じつちからをしるんだな。"
 	done
 
 TrainerSwimmerMCeruleanGymG1SeenText:
-	text "Splash!"
-	para "I'm first up!"
-	line "Let's do it!"
+	text "ざぱーん！"
+	para "いちばんて！いくわよ！"
 	done
 
 TrainerSwimmerMCeruleanGymG1BeatenText:
-	text "That"
-	line "can't be!"
+	text "そんな ばかな！"
 	done
 
 TrainerSwimmerMCeruleanGymG1AfterText:
-	text "MISTY is going to"
-	line "keep improving!"
-	para "She won't lose to"
-	line "someone like you!"
+	text "カスミは もっとつよく"
+	para "なるのよ！おまえなんかに"
+	line "まけるはず ないわ！"
 	done
 
 CeruleanGymG1MistyIntroText:
-	text "Hi, you're a new"
-	line "face!"
-	para "What's your policy"
-	line "on #MON? What"
-	cont "is your approach?"
-	para "My policy is an"
-	line "all-out offensive"
-	cont "with water-type"
-	cont "#MON!"
-	para "MISTY, the world-"
-	line "famous beauty, is"
-	cont "your host!"
-	para "Are you ready,"
-	line "sweetie?"
+	text "やあはじめてのかおね！"
+	para "あなたの ポケモンに"
+	line "たいする ポリシーは？"
+	cont "？"
+	para "あたしの ポリシーは"
+	line "みずタイプでせめること！"
+	para "せかいの びしょうじょ"
+	line "カスミが あいてよ！"
+	para "じゅんびは いい？"
+	line "？"
 	done
 
 CeruleanGymG1MistyWinText:
-	text "I can't"
-	line "believe I lost!"
-	para "All right!"
-	para "You can have the"
-	line "CASCADEBADGE to"
-	cont "show you beat me!"
+	text "まけちゃった なんて！"
+	para "わかったわ！"
+	para "ブルーバッジをあげる。"
+	line "かたせた しょうこよ！"
 	prompt
 
 CeruleanGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "CASCADEBADGE!"
+	text "<PLAYER>は"
+	line "ブルーバッジいるて！"
 	done
 
 CeruleanGymG1BadgeInfoText:
-	text "The CASCADEBADGE"
-	line "makes all #MON"
-	cont "up to L30 obey!"
-	para "That includes"
-	line "even outsiders!"
-	para "There's more, you"
-	line "can now use CUT"
-	cont "anytime!"
-	para "You can CUT down"
-	line "small bushes to"
-	cont "open new paths!"
-	para "You can also have"
-	line "my favorite TM!"
+	text "ブルーバッジで レベル30"
+	line "までの ポケモンが"
+	cont "いうことを きくわ！"
+	para "こうかんしたポケモンも"
+	line "おなじ なのよ！"
+	para "それに いあいぎりも"
+	line "いつでも つかえるわ！"
+	para "いあいぎりでほそいきを"
+	line "きって すすめるの！"
+	para "あたしの おきにいりの"
+	line "わざマシンもあげるわ！"
 	done
 
 CeruleanGymG1TMExplanationText:
-	text "TM11 is SUNNY DAY!"
-	para "It intensifies the"
-	line "sunlight to boost"
-	cont "fire-type moves!"
+	text "わざマシン11にほんばれ"
+	para "ひざしを つよくして"
+	line "ほのおのおどしちからアップ！"
 	done
 
 CeruleanGymG1NoRoomText:
-	text "You better make"
-	line "room for this!"
+	text "にもつをせいりしてから"
+	line "きたほうが いいわよ！"
 	done
 
 CeruleanGymG1RematchAskText:
-	text "Oh, it's you"
-	line "again!"
-	para "My #MON have"
-	line "gotten stronger."
-	para "Want to have"
-	line "another battle?"
+	text "また あなたね！"
+	para "あたしの ポケモンも"
+	line "。"
+	para "もういちどしょうぶする？"
 	done
 
 CeruleanGymG1RematchAcceptText:
-	text "All right! I won't"
-	line "hold back now!"
+	text "よし！こんどは"
+	line "てかげん しないわよ！"
 	done
 
 CeruleanGymG1RematchWinText:
-	text "You really are"
-	line "strong!"
+	text "やっぱり つよいわね！"
 	prompt
 
 CeruleanGymG1RematchAfterText:
-	text "That was a great"
-	line "battle! Come back"
-	cont "anytime!"
+	text "いいしょうぶだったわ！"
+	line "またちょうせんしてね！"
 	done
 
 CeruleanGymG1RematchDeclineText:
-	text "Come challenge me"
-	line "again next time!"
+	text "また こんどね！"
 	done
 
 CeruleanGymG1GuideText:
-	text "Yo! Champ in"
-	line "making!"
-	para "Here's my advice!"
-	para "The LEADER, MISTY,"
-	line "is a pro who uses"
-	cont "water #MON!"
-	para "You can drain all"
-	line "their water with"
-	cont "plant #MON!"
-	para "Or, zap them with"
-	line "electricity!"
+	text "ようみらいのチャンピオン"
+	para "じょげんしてやるぜ！"
+	para "リーダーの カスミは"
+	line "みずタイプのプロだぜ！"
+	para "くさタイプで みずを"
+	line "すいとっても いいし"
+	para "でんきでしびれさせろ！"
+	line "！"
 	done
 
 CeruleanGymG1GuideWonText:
-	text "You beat MISTY!"
-	line "What'd I tell ya?"
-	para "You and me, kid,"
-	line "we make a pretty"
-	cont "darn good team!"
+	text "カスミにかったんだな！"
+	line "いったとおりだろ！"
+	para "オレと おまえは"
+	line "さいこうのコンビだぜ！"
 	done
 CeruleanGymGen1_MapEvents:
 	db 0, 0 ; filler

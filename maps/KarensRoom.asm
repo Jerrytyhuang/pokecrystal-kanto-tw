@@ -79,55 +79,51 @@ KarensRoom_EnterMovement:
 	step_end
 
 KarenScript_KarenBeforeText:
-	text "I am KAREN of the"
-	line "ELITE FOUR."
+	text "あたしはしてんのうの"
 
-	para "You're <PLAYER>?"
-	line "How amusing."
+	para "カリン。<PLAYER>ね？"
+	line "おもしろいこね。"
 
-	para "I love dark-type"
-	line "#MON."
+	para "あたしはあくタイプの"
+	line "ポケモンがすきなの。"
 
-	para "I find their wild,"
-	line "tough image to be"
+	para "やせいてきでタフな"
+	line "ところがステキだし"
+	cont "なによりつよいのよ。"
+	cont "……うふふ。"
 
-	para "so appealing. And"
-	line "they're so strong."
+	para "そのこたちに"
+	line "かてるかしら？"
+	cont "たのしませてよね。"
 
-	para "Think you can take"
-	line "them? Just try to"
-	cont "entertain me."
-
-	para "Let's go."
+	para "はじめるわよ。"
 	done
 
 KarenScript_KarenBeatenText:
-	text "Well, aren't you"
-	line "good. I like that"
-	cont "in a trainer."
+	text "あら すごいじゃない。"
+	line "そういうトレーナー"
+	cont "すきよ。"
 	done
 
 KarenScript_KarenDefeatText:
-	text "Strong #MON."
+	text "つよいポケモン。"
 
-	para "Weak #MON."
+	para "よわいポケモン。"
 
-	para "That is only the"
-	line "selfish perception"
-	cont "of people."
+	para "そんなのひとの"
+	line "かって。"
 
-	para "Truly skilled"
-	line "trainers should"
+	para "ほんとうにつよい"
+	line "トレーナーなら"
+	cont "すきなポケモンで"
+	cont "かてるようにがんばる。"
 
-	para "try to win with"
-	line "their favorites."
+	para "あたし あなたの"
+	line "やりかたがすきよ。"
+	cont "だいじなことがわかる。"
 
-	para "I like your style."
-	line "You understand"
-	cont "what's important."
-
-	para "Go on--the CHAM-"
-	line "PION is waiting."
+	para "さあ チャンピオンが"
+	line "まっているわ。"
 	done
 
 KarensRoom_MapEvents:

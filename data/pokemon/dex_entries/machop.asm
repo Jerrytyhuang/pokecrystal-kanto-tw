@@ -1,10 +1,10 @@
-	db "SUPERPOWER@" ; species name
-	dw 207, 430 ; height, weight
+	db "かいりき@" ; species name
+	dw 8, 195 ; height (dm), weight (hg)
 
-	db   "It trains by"
-	next "lifting rocks in"
-	next "the mountains. It"
+	db   "やまのなかで"
+	next "おおきないわをあげて"
+	next "からだをきたえている。"
 
-	page "can even pick up a"
-	next "GRAVELER with"
-	next "ease.@"
+	page "おもいゴローンも"
+	next "かるがると"
+	next "もちあげられるのだ。@"

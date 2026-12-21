@@ -21,26 +21,23 @@ OlivineMartLassScript:
 	jumptextfaceplayer OlivineMartLassText
 
 OlivineMartCooltrainerFText:
-	text "Do your #MON"
-	line "already know the"
-
-	para "move for carrying"
-	line "people on water?"
+	text "うみをわたるわざをおぼえた"
+	line "ポケモンはもう"
+	cont "もっているかい？"
 	done
 
 OlivineMartLassText:
-	text "My BUTTERFREE came"
-	line "from my boyfriend"
-	cont "overseas."
+	text "このバタフリーは"
+	line "うみがいのかれしからもらっ"
 
-	para "It carried some"
-	line "MAIL from him."
+	para "たの。"
+	line "てかみももってたのよ。"
 
-	para "Want to know what"
-	line "it says?"
+	para "なんてかいてあったか"
+	line "しりたい？"
 
-	para "Let's see… Nope!"
-	line "It's a secret!"
+	para "うーん……ダメ！"
+	line "ヒミツよ！"
 	done
 
 OlivineMart_MapEvents:

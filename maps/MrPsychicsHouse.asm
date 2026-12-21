@@ -39,34 +39,39 @@ MrPsychicsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrPsychicText1:
-	text "…"
+	text "……"
 
-	para "…"
+	para "……"
 
-	para "…"
+	para "……"
 
-	para "…I got it!"
+	para "……わかったぞ！"
 
-	para "You wanted this!"
+	para "きみがほしいのはこれだ"
 	done
 
 MrPsychicYellowText1:
-	text "...Wait a sec!"
-	line "Don't say a word!"
-	para "You wanted this!"
+	text "……まて！"
+	line "なんもゆうな！"
+
+	para "きみがほしいのは"
+	line "これだろう！"
 	done
 
 MrPsychicYellowText2:
-	text "TM29 is PSYCHIC."
-	para "It may lower the"
-	line "target's SPCL.DEF."
+	text "わざマシン29は"
+	line "サイコキネシス！"
+
+	para "あいてのとくしゅのうちからを"
+	line "さげることもある。"
 	done
 
 MrPsychicText2:
-	text "TM29 is PSYCHIC."
+	text "わざマシン29は"
+	line "サイコキネシス！"
 
-	para "It may lower the"
-	line "target's SPCL.DEF."
+	para "あいてのとくぼうを"
+	line "さげることもあるぞ。"
 	done
 
 MrPsychicsHouse_MapEvents:

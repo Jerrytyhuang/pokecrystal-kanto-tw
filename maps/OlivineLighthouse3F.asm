@@ -46,68 +46,60 @@ OlivineLighthouse3FEther:
 	itemball ETHER
 
 BirdKeeperTheoSeenText:
-	text "Why are you here?"
-	line "Are you just going"
-
-	para "to gawk? I suggest"
-	line "that you leave!"
+	text "なにをしにきたんだ？"
+	line "ひやかしなら"
+	cont "さっさとかえれ！"
 	done
 
 BirdKeeperTheoBeatenText:
-	text "You really are"
-	line "concerned…"
+	text "ほんとうに"
+	line "こころはいしてるんだな……"
 	done
 
 BirdKeeperTheoAfterBattleText:
-	text "How the heck do"
-	line "you go up?"
+	text "どうやってうえに"
+	line "いくんだろう？"
 
-	para "I want to visit"
-	line "the sick #MON,"
-
-	para "but I can't get up"
-	line "there…"
+	para "びょうきのポケモンを"
+	line "みまいしたいのに"
+	cont "のぼれないんだよ……"
 	done
 
 SailorTerrellSeenText:
-	text "Sailors are both"
-	line "kind and strong."
-	cont "How about you?"
+	text "ふなのりはやさしくて"
+	line "つよいんだ。"
+	cont "きみはどうだい？"
 	done
 
 SailorTerrellBeatenText:
-	text "You are both kind"
-	line "and strong…"
+	text "きみもやさしくて"
+	line "つよいんだな……"
 	done
 
 SailorTerrellAfterBattleText:
-	text "Every time I come"
-	line "back to OLIVINE, I"
-	cont "visit the GYM."
+	text "アサギにもどるたびに"
+	line "ジムをのぞくんだが "
 
-	para "The GYM LEADER's"
-	line "#MON type has"
-
-	para "changed without me"
-	line "noticing."
+	para "いつのまにか"
+	line "リーダーのつかう"
+	cont "タイプがかわってたぜ。"
 	done
 
 GentlemanPrestonSeenText:
-	text "I travel the world"
-	line "to train my #-"
-	cont "MON. I wish to"
-	cont "battle with you."
+	text "せかいじゅうをたびして"
+	line "きたえている。"
+	cont "ひとしょうぶたのむ。"
 	done
 
 GentlemanPrestonBeatenText:
-	text "…sigh… I must"
-	line "train some more…"
+	text "……ふう……まだ"
+	line "しゅぎょうがたりない……"
 	done
 
 GentlemanPrestonAfterBattleText:
-	text "JASMINE used to"
-	line "use rock #MON"
-	cont "like ONIX."
+	text "ミカンはむかし"
+	line "イワークみたいないわ"
+	cont "タイプをつかってたんだ。"
 	done
 
 OlivineLighthouse3F_MapEvents:

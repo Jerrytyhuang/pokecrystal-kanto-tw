@@ -398,70 +398,70 @@ ElmsLab_EthanLeavesMovement:
 	step_end
 
 EthanLabIntroText:
-	text "ETHAN: PROF.ELM,"
-	line "I'm here!"
-	para "Oh! Are you"
-	line "<PLAY_G>, the"
-	cont "trainer from KANTO?"
-	para "I'm ETHAN! I came"
-	line "for my first"
-	cont "#MON too!"
+	text "ヒビキ「ウツギはかせ "
+	line "きたよ！"
+	para "おっ！きみが"
+	line "カントーからきた"
+	cont "<PLAY_G>かな？"
+	para "ぼくはヒビキ。"
+	line "さいしょのポケモンを"
+	cont "もらいにきたんだ！"
 	done
 
 ElmWelcomeEthanText:
-	text "ELM: Ah, ETHAN!"
-	line "Right on time!"
-	para "There are two left"
-	line "on the table. Go"
-	cont "ahead and pick!"
+	text "ウツギ「おお！ヒビキ"
+	line "いいところにきたな！"
+	para "テーブルにあと２ひき"
+	line "いるから"
+	cont "すきなのをえらべ！"
 	done
 
 EthanPicksCyndaquilText:
-	text "ETHAN: Then I'll"
-	line "choose the fire"
-	cont "#MON CYNDAQUIL!"
+	text "ヒビキ「じゃあぼくは"
+	line "ほのおタイプの"
+	cont "ヒノアラシにするよ！"
 	done
 
 EthanPicksTotodileText:
-	text "ETHAN: Then I'll"
-	line "choose the water"
-	cont "#MON TOTODILE!"
+	text "ヒビキ「じゃあぼくは"
+	line "みずタイプの"
+	cont "ワニノコにするよ！"
 	done
 
 EthanPicksChikoritaText:
-	text "ETHAN: Then I'll"
-	line "choose the grass"
-	cont "#MON CHIKORITA!"
+	text "ヒビキ「じゃあぼくは"
+	line "くさタイプの"
+	cont "チコリータにするよ！"
 	done
 
 EthanChallengeText:
-	text "ETHAN: <PLAY_G>,"
-	line "now that we have"
-	cont "partners, battle!"
-	para "Show me a KANTO"
-	line "CHAMPION's power!"
+	text "ヒビキ「<PLAY_G> "
+	line "さっそくポケモンを"
+	cont "しょうぶしようよ！"
+	para "カントーチャンピオン"
+	line "のちから みたいんだ！"
 	done
 
 EthanLabWinText:
-	text "ETHAN: Whoa! The"
-	line "KANTO CHAMPION is"
-	cont "no joke!"
+	text "ヒビキ「わあ！さすが"
+	line "カントーチャンピオン"
+	cont "やっぱりつよいなあ！"
 	done
 
 EthanLabLossText:
-	text "ETHAN: Awesome!"
-	line "We won our very"
-	cont "first battle!"
+	text "ヒビキ「やったー！"
+	line "はじめてのしょうぶ"
+	cont "かったぞ！"
 	done
 
 EthanAfterBattleText:
-	text "ETHAN: What a"
-	line "thrilling battle!"
-	para "I'm off to take on"
-	line "the JOHTO GYMS"
-	cont "with my partner!"
-	para "See you somewhere"
-	line "in JOHTO!"
+	text "ヒビキ「きみとの"
+	line "しょうぶはあついね！"
+	para "ぼくもこのこを"
+	line "つれてジョウトのジム"
+	cont "にちょうせんするよ！"
+	para "またジョウトの"
+	line "どこであおうね！"
 	done
 
 ElmDirectionsScript:
@@ -506,7 +506,7 @@ ElmDirectionsScript:
 	end
 
 ElmsLabPokegearName:
-	db "#GEAR@"
+	db "ポケギア@"
 
 ElmsLabReceiveItemStd:
 	jumpstd ReceiveItemScript
@@ -959,664 +959,523 @@ AfterChikoritaMovement:
 	step_end
 
 ElmText_Intro:
-	text "ELM: <PLAY_G>!"
-	line "There you are!"
-
-	para "I needed to ask"
-	line "you a favor."
-
-	para "I'm conducting new"
-	line "#MON research"
-
-	para "right now. I was"
-	line "wondering if you"
-
-	para "could help me with"
-	line "it, <PLAY_G>."
-
-	para "You see…"
-
-	para "I'm writing a"
-	line "paper that I want"
-
-	para "to present at a"
-	line "conference."
-
-	para "But there are some"
-	line "things I don't"
-
-	para "quite understand"
-	line "yet."
-
-	para "So!"
-
-	para "I'd like you to"
-	line "raise a #MON"
-
-	para "that I recently"
-	line "caught."
+	text "ウツギ「<PLAY_G>！"
+	line "まってたよ！"
+	para "オーキドはかせから"
+	line "きみのことは"
+	cont "きいてるよ。"
+	cont "カントーチャンピオン"
+	para "とはすごいな！"
+	line "じつはきみに"
+	para "たのみがあるんだ。"
+	line "あたらしいポケモンの"
+	cont "けんきゅうをしてて"
+	cont "てつだって"
+	para "もらえないかな？"
+	para "じつは……"
+	line "がっかいではっぴょうする"
+	cont "ろんぶんを"
+	para "かいているんだ。"
+	line "でもまだ"
+	cont "わからないことが"
+	para "たくさんあってね。"
+	para "そこで！"
+	line "さいきんぼくがつかまえた"
+	cont "ポケモンを"
 	done
 
 ElmText_PokegearFromOak:
-	text "Oh, PROF.OAK also"
-	line "asked me to give"
-	cont "this to you."
-	para "You'll need it for"
-	line "traveling JOHTO!"
+	text "そだててほしいんだ。"
+	line "そうだ オーキドはかせ"
+	cont "からこれをわたすよう"
+	para "たのまれていたよ。"
+	line "ジョウトのたびで"
 	done
 
 ElmText_PokegearPhone:
-	text "The #GEAR works"
-	line "as a phone too."
-	para "Just open #GEAR"
-	line "and select the"
-	cont "PHONE icon."
+	text "きっとやくだつよ！"
+	line "ポケギアは"
+	para "でんわにもなるんだ。"
+	line "ポケギアをひらいて"
+	cont "でんわのアイコンを"
 	done
 
 ElmText_Accepted:
-	text "Thanks, <PLAY_G>!"
-
-	para "You're a great"
-	line "help!"
+	text "えらべばいいよ。"
+	para "ありがとう<PLAY_G>！"
+	line "ほんとうに"
 	done
 
 ElmText_Refused:
-	text "But… Please, I"
-	line "need your help!"
+	text "たすかるよ！"
+	line "でも……"
+	cont "おねがいだ "
 	done
 
 ElmText_ResearchAmbitions:
-	text "When I announce my"
-	line "findings, I'm sure"
-
-	para "we'll delve a bit"
-	line "deeper into the"
-
-	para "many mysteries of"
-	line "#MON."
-
-	para "You can count on"
-	line "it!"
+	text "きみのちからがひつようなんだ"
+	line "はっぴょうできれば"
+	cont "きっとポケモンの"
+	cont "なぞがもっと"
+	para "わかるようになる。"
 	done
 
 ElmText_GotAnEmail:
-	text "Oh, hey! I got an"
-	line "e-mail!"
-
+	text "たのしみにしててね！"
+	line "おっ！"
 	para "<……><……><……>"
-	line "Hm… Uh-huh…"
-
-	para "Okay…"
+	line "メールがきたぞ！"
+	para "ふむ……ふむふむ……"
 	done
 
 ElmText_MissionFromMrPokemon:
-	text "Hey, listen."
-
-	para "I have an acquain-"
-	line "tance called MR."
-	cont "#MON."
-
-	para "He keeps finding"
-	line "weird things and"
-
-	para "raving about his"
-	line "discoveries."
-
-	para "Anyway, I just got"
-	line "an e-mail from him"
-
-	para "saying that this"
-	line "time it's real."
-
-	para "It is intriguing,"
-	line "but we're busy"
-
-	para "with our #MON"
-	line "research…"
-
-	para "Wait!"
-
-	para "I know!"
-
-	para "<PLAY_G>, can you"
-	line "go in our place?"
+	text "よし……"
+	para "ねえ きいてくれ。"
+	line "しりあいにポケモン"
+	para "じいさんがいるんだ。"
+	line "よくへんものを"
+	cont "みつけては"
+	para "おおさわぎするんだが"
+	line "さっきメールがきて"
+	cont "こんどはほんもの"
+	para "だっていうんだ。"
+	line "きになるんだけど"
+	cont "いまけんきゅうで"
+	para "いそがしくて……"
+	para "そうだ！"
+	para "<PLAY_G> "
+	line "いいことおもいついた"
+	cont "かわりにいってきて"
 	done
 
 ElmText_ChooseAPokemon:
-	text "I want you to"
-	line "raise one of the"
-
-	para "#MON contained"
-	line "in these BALLS."
-
-	para "You'll be that"
-	line "#MON's first"
-	cont "partner, <PLAY_G>!"
-
-	para "Go on. Pick one!"
+	text "くれないかな？"
+	line "そこのボールから"
+	cont "１ぴきえらんで"
+	para "そだててほしいんだ。"
+	line "<PLAY_G>がそのこの"
+	cont "さいしょのパートナー"
+	para "になるんだぞ！"
 	done
 
 ElmText_LetYourMonBattleIt:
-	text "If a wild #MON"
-	line "appears, let your"
-	cont "#MON battle it!"
+	text "さあ えらんで！"
+	line "やせいのポケモンが"
+	cont "でたらそのポケモンで"
+	cont "たたかえばいいよ！"
 	done
 
 LabWhereGoingText:
-	text "ELM: Wait! Where"
-	line "are you going?"
+	text "ウツギ「ちょっと！"
+	line "どこにいくんだい？"
 	done
 
 TakeCyndaquilText:
-	text "ELM: You'll take"
-	line "CYNDAQUIL, the"
-	cont "fire #MON?"
+	text "ウツギ「ほのおタイプ"
+	line "のヒノアラシに"
+	cont "するんだね？"
 	done
 
 TakeTotodileText:
-	text "ELM: Do you want"
-	line "TOTODILE, the"
-	cont "water #MON?"
+	text "ウツギ「みずタイプの"
+	line "ワニノコに"
+	cont "するんだね？"
 	done
 
 TakeChikoritaText:
-	text "ELM: So, you like"
-	line "CHIKORITA, the"
-	cont "grass #MON?"
+	text "ウツギ「くさタイプの"
+	line "チコリータに"
+	cont "するんだね？"
 	done
 
 DidntChooseStarterText:
-	text "ELM: Think it over"
-	line "carefully."
-
-	para "Your partner is"
-	line "important."
+	text "ウツギ「よくかんがえ"
+	line "てきめるんだよ。"
+	para "パートナーはだいじだ。"
 	done
 
 ChoseStarterText:
-	text "ELM: I think"
-	line "that's a great"
-	cont "#MON too!"
+	text "ウツギ「ぼくもとても"
+	line "いいポケモンだと"
 	done
 
 ReceivedStarterText:
-	text "<PLAYER> received"
+	text "おもうよ！"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 ElmDirectionsText1:
-	text "MR.#MON lives a"
-	line "little bit beyond"
-
-	para "CHERRYGROVE, the"
-	line "next city over."
-
-	para "It's almost a"
-	line "direct route"
-
-	para "there, so you"
-	line "can't miss it."
-
-	para "But just in case,"
-	line "here's my phone"
-
-	para "number. Call me if"
-	line "anything comes up!"
+	text "<PLAYER>はもらった！"
+	line "ポケモンじいさんは"
+	cont "となりのヨシノの"
+	cont "すこしさきに"
+	para "すんでいるよ。"
+	line "ほぼまっすぐだから"
+	cont "すぐわかるよ。"
+	para "ねんのため"
+	line "でんわばんごうを"
+	cont "おしえておくよ。"
+	cont "なにかあったら"
+	cont "でんわしてね！"
 	done
 
 ElmDirectionsText2:
-	text "If your #MON is"
-	line "hurt, you should"
-
-	para "heal it with this"
-	line "machine."
-
-	para "Feel free to use"
-	line "it anytime."
+	text "ポケモンがつかれたら"
+	line "このマシンで"
+	cont "かいふくしてね。"
+	para "いつでも"
+	line "つかっていいよ。"
 	done
 
 ElmDirectionsText3:
-	text "<PLAY_G>, I'm"
-	line "counting on you!"
+	text "<PLAY_G> "
+	line "たのんだよ！"
 	done
 
 GotElmsNumberText:
-	text "<PLAYER> got ELM's"
-	line "phone number."
+	text "<PLAYER>は"
+	line "ウツギはかせのでんわ"
+	cont "ばんごうをとうろく。"
 	done
 
 ElmDescribesMrPokemonText:
-	text "MR.#MON goes"
-	line "everywhere and"
-	cont "finds rarities."
-
-	para "Too bad they're"
-	line "just rare and"
-	cont "not very useful…"
+	text "ポケモンじいさんは"
+	line "へんなものばかり"
+	cont "。"
+	para "みつけてくるが"
+	line "めずらしいだけで"
+	cont "あまりやくには"
 	done
 
 ElmPokeBallText:
-	text "It contains a"
-	line "#MON caught by"
-	cont "PROF.ELM."
+	text "たたないんだ……"
+	line "ウツギはかせがつかまえ"
 	done
 
 ElmsLabHealingMachineText1:
-	text "I wonder what this"
-	line "does?"
+	text "たポケモンだ。"
 	done
 
 ElmsLabHealingMachineText2:
-	text "Would you like to"
-	line "heal your #MON?"
+	text "なんにつかうのかな？"
+	line "ポケモンを"
 	done
 
 ElmAfterTheftText1:
-	text "ELM: <PLAY_G>, this"
-	line "is terrible…"
-
-	para "Oh, yes, what was"
-	line "MR.#MON's big"
-	cont "discovery?"
+	text "かいふくするかい？"
+	line "ウツギ「<PLAY_G> "
+	para "たいへんなんだ……"
+	line "あっ そうだ！"
+	cont "じいさんのはっけんは"
 	done
 
 ElmAfterTheftText2:
-	text "<PLAYER> handed"
-	line "the MYSTERY EGG to"
-	cont "PROF.ELM."
+	text "なんだったんだい？"
+	line "<PLAYER>はタマゴを"
 	done
 
 ElmAfterTheftText3:
-	text "ELM: This?"
+	text "ウツギはかせにわたした"
 	done
 
 ElmAfterTheftText4:
-	text "But… Is it a"
-	line "#MON EGG?"
-
-	para "If it is, it is a"
-	line "great discovery!"
+	text "ウツギ「これは？"
+	line "でも……"
+	para "ポケモンのタマゴか？"
+	line "そうだとすれば"
+	cont "これはすごい"
 	done
 
 ElmAfterTheftText5:
-	text "ELM: What?!?"
-
-	para "PROF.OAK gave you"
-	line "a #DEX?"
-
-	para "<PLAY_G>, is that"
-	line "true? Th-that's"
-	cont "incredible!"
-
-	para "He is superb at"
-	line "seeing the poten-"
-	cont "tial of people as"
-	cont "trainers."
-
-	para "Wow, <PLAY_G>. You"
-	line "may have what it"
-
-	para "takes to become"
-	line "the CHAMPION."
-
-	para "You seem to be"
-	line "getting on great"
-	cont "with #MON too."
-
-	para "You should take"
-	line "the #MON GYM"
-	cont "challenge."
-
-	para "The closest GYM"
-	line "would be the one"
-	cont "in VIOLET CITY."
+	text "だいはっけんだぞ！"
+	para "ウツギ「なにっ？！"
+	line "オーキドはかせが"
+	cont "ずかんを"
+	para "<PLAY_G> "
+	line "パワーアップしたって"
+	cont "ほんとうかい？"
+	para "す すごいなあ！"
+	line "さすがひとをみるめ"
+	para "があるね。"
+	para "さすがチャンピオンだ"
+	line "ポケモンとも"
+	para "なかよさそうだね。"
+	line "ジョウトのジムにも"
+	para "ちょうせんしないかい"
+	line "ちかくのジムは"
 	done
 
 ElmAfterTheftText6:
-	text "…<PLAY_G>. The"
-	line "road to the"
-
-	para "championship will"
-	line "be a long one."
-
-	para "Before you leave,"
-	line "make sure that you"
-	cont "talk to your mom."
+	text "……<PLAY_G>。"
+	para "キキョウシティだよ。"
+	line "ジョウトのみちのりも"
+	cont "ながくなるだろう。"
+	para "しっかりじゅんびして"
+	line "いくんだよ。"
 	done
 
 ElmStudyingEggText:
-	text "ELM: Don't give"
-	line "up! I'll call if"
-
-	para "I learn anything"
-	line "about that EGG!"
+	text "ウツギ「あきらめるな"
+	line "タマゴのことが"
+	cont "わかったらでんわする"
 	done
 
 ElmAideHasEggText:
-	text "ELM: <PLAY_G>?"
-	line "Didn't you meet my"
-	cont "assistant?"
-
-	para "He should have met"
-	line "you with the EGG"
-
-	para "at VIOLET CITY's"
-	line "#MON CENTER."
-
-	para "You must have just"
-	line "missed him. Try to"
-	cont "catch him there."
+	text "ウツギ「<PLAY_G>？"
+	line "じょしゅには"
+	cont "あえたかい？"
+	para "タマゴをもって"
+	line "キキョウの"
+	cont "ポケモンセンターに"
+	cont "いるはずなんだが。"
+	para "すれちがったのかな。"
+	line "いってみてくれ。"
+	cont "ウツギ「やあ タマゴ"
 	done
 
 ElmWaitingEggHatchText:
-	text "ELM: Hey, has that"
-	line "EGG changed any?"
+	text "になにかへんかは？"
+	line "タマゴがもう"
 	done
 
 ElmThoughtEggHatchedText:
-	text "<PLAY_G>? I thought"
-	line "the EGG hatched."
-
-	para "Where is the"
-	line "#MON?"
+	text "<PLAY_G>？"
+	line "かえったと"
+	cont "おもってたよ。"
+	para "ポケモンはどこだい？"
 	done
 
 ShowElmTogepiText1:
-	text "ELM: <PLAY_G>, you"
-	line "look great!"
+	text "ウツギ「<PLAY_G> "
+	line "げんきそうだね！"
 	done
 
 ShowElmTogepiText2:
-	text "What?"
-	line "That #MON!?!"
+	text "なに？"
+	line "そのポケモン？！"
 	done
 
 ShowElmTogepiText3:
-	text "The EGG hatched!"
-	line "So, #MON are"
-	cont "born from EGGS…"
-
-	para "No, perhaps not"
-	line "all #MON are."
-
-	para "Wow, there's still"
-	line "a lot of research"
-	cont "to be done."
+	text "タマゴがかえったのか"
+	line "ポケモンはタマゴから"
+	cont "うまれるんだ……"
+	para "いや ぜんぶじゃ"
+	line "ないかもしれない。"
+	para "まだまだけんきゅう"
+	line "することがあるなあ。"
 	done
 
 ElmGiveEverstoneText1:
-	text "Thanks, <PLAY_G>!"
-	line "You're helping"
-
-	para "unravel #MON"
-	line "mysteries for us!"
-
-	para "I want you to have"
-	line "this as a token of"
-	cont "our appreciation."
+	text "ありがとう<PLAY_G>！"
+	line "きみのおかげで"
+	cont "ポケモンのなぞが"
+	cont "すこしとけたよ！"
+	para "これをおれいに"
+	line "うけとってくれ。"
 	done
 
 ElmGiveEverstoneText2:
-	text "That's an"
-	line "EVERSTONE."
-
-	para "Some species of"
-	line "#MON evolve"
-
-	para "when they grow to"
-	line "certain levels."
-
-	para "A #MON holding"
-	line "the EVERSTONE"
-	cont "won't evolve."
-
-	para "Give it to a #-"
-	line "MON you don't want"
-	cont "to evolve."
+	text "かわらずのいしだ。"
+	para "ポケモンはレベルが"
+	line "あがるとしんかする"
+	cont "ものもいる。"
+	para "かわらずのいしを"
+	line "もたせると"
+	para "しんかしないんだ。"
+	line "しんかさせたくない"
+	cont "ポケモンにもたせて"
 	done
 
 ElmText_CallYou:
-	text "ELM: <PLAY_G>, I'll"
-	line "call you if any-"
-	cont "thing comes up."
+	text "あげるといいよ。"
+	line "ウツギ「<PLAY_G> "
+	cont "なにかあったら"
 	done
 
 AideText_AfterTheft:
-	text "…sigh… That"
-	line "stolen #MON."
-
-	para "I wonder how it's"
-	line "doing."
-
-	para "They say a #MON"
-	line "raised by a bad"
-
-	para "person turns bad"
-	line "itself."
+	text "でんわするからね。"
+	line "……はあ……"
+	cont "ぬすまれた"
+	para "ポケモン……"
+	line "いまどうしている"
+	para "んだろう。"
+	line "わるいひとにそだて"
 	done
 
 ElmGiveMasterBallText1:
-	text "ELM: Hi, <PLAY_G>!"
-	line "Thanks to you, my"
-
-	para "research is going"
-	line "great!"
-
-	para "Take this as a"
-	line "token of my"
-	cont "appreciation."
+	text "られるとわるくなる。"
+	line "！"
+	cont "ウツギ「<PLAY_G> "
+	cont "おかげでけんきゅうが"
+	para "どんどんすすむよ！"
+	line "これをおれいに"
 	done
 
 ElmGiveMasterBallText2:
-	text "The MASTER BALL is"
-	line "the best!"
-
-	para "It's the ultimate"
-	line "BALL! It'll catch"
-
-	para "any #MON with-"
-	line "out fail."
-
-	para "It's given only to"
-	line "recognized #MON"
-	cont "researchers."
-
-	para "I think you can"
-	line "make much better"
-
-	para "use of it than I"
-	line "can, <PLAY_G>!"
+	text "うけとってくれ。"
+	line "マスターボールは"
+	para "さいこうのボールだ！"
+	line "きゅうきょくのボール"
+	cont "どんなポケモンも"
+	para "かならずつかまるぞ。"
+	line "みとめられた"
+	cont "けんきゅうしゃしか"
+	para "もてないんだ。"
+	line "ぼくよりきみのほうが"
+	cont "<PLAY_G>！"
 	done
 
 ElmGiveTicketText1:
-	text "ELM: <PLAY_G>!"
-	line "There you are!"
-
-	para "I called because I"
-	line "have something for"
-	cont "you."
-
-	para "See? It's an"
-	line "S.S.TICKET."
-
-	para "Now you can catch"
-	line "#MON in KANTO."
+	text "うまくつかえるだろう"
+	line "ウツギ「<PLAY_G>！"
+	para "きてくれたか！"
+	line "でんわしたのは"
+	cont "わたしたいものが"
+	para "あったからなんだ。"
+	line "ほら！"
+	para "ふねのチケットだ。"
+	line "これでカントーへ"
 	done
 
 ElmGiveTicketText2:
-	text "The ship departs"
-	line "from OLIVINE CITY."
-
-	para "But you knew that"
-	line "already, <PLAY_G>."
-
-	para "After all, you've"
-	line "traveled all over"
-	cont "with your #MON."
-
-	para "Give my regards to"
-	line "PROF.OAK in KANTO!"
+	text "かえれるよ。"
+	para "ふねはアサギからだ。"
+	line "まあきみなら"
+	cont "<PLAY_G>。"
+	para "もうしってる"
+	line "だろうけど "
+	cont "ポケモンといろいろ"
+	para "たびしてきた"
+	line "からな。"
 	done
 
 ElmsLabMonEggText: ; unreferenced
-	text "It's the #MON"
-	line "EGG being studied"
-	cont "by PROF.ELM."
+	text "カントーのオーキド"
+	line "はかせによろしくな！"
+	cont "ウツギはかせが"
 	done
 
 AideText_GiveYouPotion:
-	text "<PLAY_G>, I want"
-	line "you to have this"
-	cont "for your errand."
+	text "<PLAY_G> "
+	line "けんきゅうしている"
+	cont "タマゴだ。"
 	done
 
 AideText_AlwaysBusy:
-	text "There are only two"
-	line "of us, so we're"
-	cont "always busy."
+	text "これをもって"
+	line "いってくれ。"
 	done
 
 AideText_TheftTestimony:
-	text "There was a loud"
-	line "noise outside…"
-
-	para "When we went to"
-	line "look, someone"
-	cont "stole a #MON."
-
-	para "It's unbelievable"
-	line "that anyone would"
-	cont "do that!"
-
-	para "…sigh… That"
-	line "stolen #MON."
-
-	para "I wonder how it's"
-	line "doing."
-
-	para "They say a #MON"
-	line "raised by a bad"
-
-	para "person turns bad"
-	line "itself."
+	text "ふたりきりだから"
+	line "いつもいそがしいよ。"
+	para "そとでおおきなおとが"
+	line "したんだ……"
+	cont "みにいったら"
+	para "だれかがポケモンを"
+	line "ぬすんでいたんだ。"
+	para "そんなひどいことを"
+	line "するひとがいるなんて"
+	cont "……はあ……"
+	para "ぬすまれた"
+	line "ポケモン……"
+	para "いまどうしている"
+	line "んだろう。"
 	done
 
 AideText_GiveYouBalls:
-	text "<PLAY_G>!"
-
-	para "Use these on your"
-	line "#DEX quest!"
+	text "<PLAY_G>！"
+	para "わるいひとにそだて"
+	line "られるとわるくなる。"
 	done
 
 AideText_ExplainBalls:
-	text "To add to your"
-	line "#DEX, you have"
-	cont "to catch #MON."
-
-	para "Throw # BALLS"
-	line "at wild #MON"
-	cont "to get them."
+	text "ジョウトのずかんを"
+	line "あつめるときつかえ！"
+	para "ずかんをうめるには"
+	line "ポケモンをつかまえろ"
+	cont "やせいのポケモンに"
 	done
 
 ElmsLabOfficerText1:
-	text "I heard a #MON"
-	line "was stolen here…"
-
-	para "I was just getting"
-	line "some information"
-	cont "from PROF.ELM."
-
-	para "Apparently, it was"
-	line "a young male with"
-	cont "long, red hair…"
-
-	para "What?"
-
-	para "You battled a"
-	line "trainer like that?"
-
-	para "Did you happen to"
-	line "get his name?"
+	text "ボールをなげれば"
+	line "つかまるぞ。"
+	para "ポケモンがぬすまれた"
+	line "ときいたんだ……"
+	para "いまウツギはかせから"
+	line "じじょうをきいたよ。"
+	cont "はんにんはあかい"
+	para "ながいかみの"
+	para "しょうねんだって……"
+	line "なに？"
+	para "そんなトレーナーと"
+	line "たたかったのか？"
 	done
 
 ElmsLabOfficerText2:
-	text "OK! So <RIVAL>"
-	line "was his name."
-
-	para "Thanks for helping"
-	line "my investigation!"
+	text "なまえを"
+	para "しってるかい？"
+	line "……シルバーか？"
+	para "よし おぼえた！"
 	done
 
 ElmsLabWindowText1:
-	text "The window's open."
-
-	para "A pleasant breeze"
-	line "is blowing in."
+	text "シルバーだな。"
+	para "きょうりょくかんしゃだ！"
+	line "まどがあいている。"
 	done
 
 ElmsLabWindowText2:
-	text "He broke in"
-	line "through here!"
+	text "きもちのいいかぜが"
+	line "はいってくる。"
 	done
 
 ElmsLabTravelTip1Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 1:"
-
-	para "Press START to"
-	line "open the MENU."
+	text "ここから"
+	line "しのびこんだのか！"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ１："
 	done
 
 ElmsLabTravelTip2Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 2:"
-
-	para "Record your trip"
-	line "with SAVE!"
+	text "スタートボタンで"
+	line "メニューがひらく。"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ２："
 	done
 
 ElmsLabTravelTip3Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 3:"
-
-	para "Open your PACK and"
-	line "press SELECT to"
-	cont "move items."
+	text "レポートで"
+	line "きろくのこそう！"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ３："
+	cont "バッグでセレクト"
 	done
 
 ElmsLabTravelTip4Text:
-	text "<PLAYER> opened a"
-	line "book."
-
-	para "Travel Tip 4:"
-
-	para "Check your #MON"
-	line "moves. Press the"
-
-	para "A Button to switch"
-	line "moves."
+	text "おすとどうぐを"
+	line "いれかえられる。"
+	para "<PLAYER>はほんを"
+	para "ひらいた。"
+	line "たびのコツ４："
+	cont "ワザをみるとき"
 	done
 
 ElmsLabTrashcanText:
-	text "The wrapper from"
-	line "the snack PROF.ELM"
-	cont "ate is in there…"
+	text "エーボタンで"
+	line "ならびかえられる。"
 	done
 
 ElmsLabPCText:
-	text "OBSERVATIONS ON"
-	line "#MON EVOLUTION"
-
-	para "…It says on the"
-	line "screen…"
+	text "ウツギはかせの"
+	line "おかしのごみだ……"
+	para "……とがめんに"
+	line "かいてある……"
 	done
 
 ElmsLab_MapEvents:

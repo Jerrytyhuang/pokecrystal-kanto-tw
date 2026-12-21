@@ -15,27 +15,28 @@ SafariOfficeG1SafariZoneWorker3Script:
 	jumptextfaceplayer SafariOfficeG1SafariZoneWorker3ScriptText
 
 SafariOfficeG1SafariZoneWorker1ScriptText:
-	text "We nicknamed the"
-	line "WARDEN SLOWPOKE."
-	para "He and SLOWPOKE"
-	line "both look vacant!"
+	text "えんちょうのあだなは"
+	line "ヤドンなんだ。"
+	para "ヤドンみたいに"
+	line "ぼんやりした"
+	cont "かおをしてるからさ！"
 	done
 
 SafariOfficeG1SafariZoneWorker2ScriptText:
-	text "SLOWPOKE is very"
-	line "knowledgeable"
-	cont "about #MON!"
-	para "He even has some"
-	line "fossils of rare,"
-	cont "extinct #MON!"
+	text "ヤドンえんちょうは"
+	line "ポケモンにくわしいんだ"
+	cont "ぜつめつした"
+	para "めずらしいカセキまで"
+	line "もってるらしいぞ！"
+	cont "えんちょうはきたけど"
 	done
 
 SafariOfficeG1SafariZoneWorker3ScriptText:
-	text "SLOWPOKE came in,"
-	line "but I couldn't"
-	cont "understand him."
-	para "I think he's got a"
-	line "speech problem!"
+	text "なにをいってるか"
+	line "わからなかったよ。"
+	cont "はなしかたが"
+	para "ちょっとへんなんだな！"
+	line "ほんとうに。"
 	done
 SafariOfficeEra1_MapEvents:
 	db 0, 0 ; filler

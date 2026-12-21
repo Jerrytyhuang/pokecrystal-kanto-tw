@@ -1,10 +1,10 @@
-	db "ANGLER@" ; species name
-	dw 108, 260 ; height, weight
+	db "あんこう@" ; species name
+	dw 5, 120 ; height (dm), weight (hg)
 
-	db   "Its antennae, whi-"
-	next "ch evolved from a"
-	next "fin, have both po-"
+	db   "ヒレがへんかした"
+	next "2ほんのしょくしゅに"
+	next "プラスとマイナスの"
 
-	page "sitive and neg-"
-	next "ative charges flo-"
-	next "wing through them.@"
+	page "でんきがながれており"
+	next "くらいしんかいを"
+	next "てらしだすのだ。@"

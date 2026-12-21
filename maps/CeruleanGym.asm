@@ -196,168 +196,154 @@ CeruleanGymGruntBacksAwayMovement:
 	step_end
 
 CeruleanGymGruntIntroText:
-	text "Oops! I so sorry!"
-	line "You not hurt,"
-	cont "okay?"
+	text "おっと！ごめんなさい"
+	line "ケガはない？"
 
-	para "I very busy."
-	line "No time for talk-"
-	cont "ing with you. Not"
-	cont "good for me if"
-	cont "seen by somebody."
+	para "いまとてもいそがしいんだ。"
+	line "はなすひまはないよ。"
+	cont "だれかにみられると"
+	cont "まずいんだ…"
 	done
 
 CeruleanGymGruntBigMistakeText:
-	text "Oh no! You seen"
-	line "me already! I make"
-	cont "big mistake!"
+	text "まずい！みられた！"
+	line "たいへんなミスを"
+	cont "しちまった！"
 	done
 
 CeruleanGymGruntByeText:
-	text "Hey, you! Forget"
-	line "you see me, okay?"
+	text "おい！おれをみたこと"
+	line "いますぐわすれろ！"
 
-	para "You see, hear,"
-	line "know nothing,"
+	para "なんもみなかった "
+	line "きかなかった！"
 
-	para "okay?"
-	line "Bye, kid! Nothing!"
+	para "わかったな？"
+	line "じゃあな こぞう！"
 
-	para "Bye-bye a go-go!"
+	para "とっとときえろ！"
 	done
 
 CeruleanGymNote1Text:
-	text "Sorry, I'll be out"
-	line "for a while."
-	cont "MISTY, GYM LEADER"
+	text "ごめん すこし"
+	line "でかけています。"
+	cont "リーダー カスミ"
 	done
 
 CeruleanGymNote2Text:
-	text "Since MISTY's out,"
-	line "we'll be away too."
-	cont "GYM TRAINERS"
+	text "カスミがいないので"
+	line "わたくしたちもでかけます。"
+	cont "ジムトレーナーいちどう"
 	done
 
 MistyIntroText:
-	text "MISTY: I was ex-"
-	line "pecting you, you"
-	cont "pest!"
+	text "カスミ：まってたわよ"
+	line "おじゃまむしさん！"
 
-	para "You may have a"
-	line "lot of JOHTO GYM"
+	para "ジョウトのバッジは"
+	line "たくさんあっても"
 
-	para "BADGES, but you'd"
-	line "better not take me"
-	cont "too lightly."
+	para "わたくしをあまくみない"
+	line "ほうがいいわよ！"
 
-	para "My water-type"
-	line "#MON are tough!"
+	para "わたくしのみずポケモンは"
+	line "すっごくつよいんだから"
 	done
 
 MistyWinLossText:
-	text "MISTY: You really"
-	line "are good…"
+	text "カスミ：ほんとうに"
+	line "つよいんだね…"
 
-	para "I'll admit that"
-	line "you are skilled…"
+	para "じつちからをみとめるわ…"
 
-	para "Here you go. It's"
-	line "CASCADEBADGE."
+	para "あげる これが"
+	line "ブルーバッジよ。"
 	done
 
 ReceivedCascadeBadgeText:
-	text "<PLAYER> received"
-	line "CASCADEBADGE."
+	text "<PLAYER>は"
+	line "ブルーバッジいるて！"
 	done
 
 MistyFightDoneText:
-	text "MISTY: Are there"
-	line "many strong train-"
-	cont "ers in JOHTO? Like"
-	cont "you, I mean."
+	text "カスミ：ジョウトには"
+	line "きみみたいにつよい"
+	cont "トレーナーおおいの？"
 
-	para "I'm going to"
-	line "travel one day, so"
+	para "わたくしもいつか"
+	line "たびにでて"
 
-	para "I can battle some"
-	line "skilled trainers."
+	para "もっとつよいひとと"
+	line "たたかってみたいわ！"
 	done
 
 SwimmerfDianaSeenText:
-	text "Sorry about being"
-	line "away. Let's get on"
-	cont "with it!"
+	text "おまたせしたね。"
+	line "さあはじめよう！"
 	done
 
 SwimmerfDianaBeatenText:
-	text "I give up! You're"
-	line "the winner!"
+	text "こうさん！きみの"
+	line "かちだよ！"
 	done
 
 SwimmerfDianaAfterBattleText:
-	text "I'll be swimming"
-	line "quietly."
+	text "おとなしくおよいでる"
+	line "ことにするよ。"
 	done
 
 SwimmerfBrianaSeenText:
-	text "Don't let my ele-"
-	line "gant swimming un-"
-	cont "nerve you."
+	text "ゆうがなおよぎに"
+	line "おどろかないでね。"
 	done
 
 SwimmerfBrianaBeatenText:
-	text "Ooh, you calmly"
-	line "disposed of me…"
+	text "あら おちついて"
+	line "わたくしをたおしたわね…"
 	done
 
 SwimmerfBrianaAfterBattleText:
-	text "Don't be too smug"
-	line "about beating me."
+	text "わたくしにかったからって"
+	line "ちょうしにのらないで！"
 
-	para "MISTY will destroy"
-	line "you if you get"
-	cont "complacent."
+	para "ゆだんしてると"
+	line "カスミにコテンパン"
+	cont "にされるわよ！"
 	done
 
 SwimmermParkerSeenText:
-	text "Glub…"
+	text "ぶくぶく…"
 
-	para "I'm first! Come"
-	line "and get me!"
+	para "わたくしからいくよ！"
+	line "かかってきなさい！"
 	done
 
 SwimmermParkerBeatenText:
-	text "This can't be…"
+	text "そんなはずは…"
 	done
 
 SwimmermParkerAfterBattleText:
-	text "MISTY has gotten"
-	line "much better in the"
-	cont "past few years."
+	text "ここすうねんでカスミは"
+	line "すごくつよくなったわ。"
 
-	para "Don't let your"
-	line "guard down, or"
-	cont "you'll be crushed!"
+	para "ゆだんすると"
+	line "まけちゃうわよ！"
 	done
 
 CeruleanGymGuideText:
-	text "Yo! CHAMP in"
-	line "making!"
+	text "よう！みらいのおうじゃ！"
 
-	para "Since MISTY was"
-	line "away, I went out"
-
-	para "for some fun too."
-	line "He-he-he."
+	para "カスミがいなかった"
+	line "からオレもちょっと"
+	cont "あそんでたよ。へへ。"
 	done
 
 CeruleanGymGuideWinText:
-	text "Hoo, you showed me"
-	line "how tough you are."
+	text "ふう おまえのつよさ"
+	line "よくわかったぜ。"
 
-	para "As always, that"
-	line "was one heck of a"
-	cont "great battle!"
+	para "あいかわらずさいこうの"
+	line "バトルだったな！"
 	done
 
 CeruleanGym_MapEvents:

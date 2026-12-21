@@ -344,370 +344,274 @@ RadioTower2FPlayerWalksToMicrophoneMovement:
 	step_end
 
 RadioTower2FSuperNerdText:
-	text "You can listen to"
-	line "the radio any-"
-	cont "where. Tune in!"
+	text "どこでもラジオは"
+	line "きけるわよ。しゅうはすうを"
+	cont "あわせてみてね！"
 	done
 
 RadioTower2FTeacherText:
-	text "Lullabies on the"
-	line "radio may make"
-	cont "#MON sleep."
+	text "ラジオのこもりうたなら"
+	line "ポケモンもねむるかも"
+	cont "しれないね。"
 	done
 
 RadioTower2FTeacherText_Rockets:
-	text "Why would they"
-	line "want to take over"
-	cont "the RADIO TOWER?"
+	text "どうしてラジオとうを"
+	line "せんりょうするんだろう？"
 	done
 
 RadioTowerJigglypuffText:
-	text "JIGGLYPUFF:"
-	line "Jiggly…"
+	text "プリン：プリーン…"
 	done
 
 RadioTower2FBlackBelt1Text:
-	text "Sorry. Authorized"
-	line "personnel only"
-	cont "beyond this point."
-
-	para "It wasn't that way"
-	line "before."
-
-	para "There's something"
-	line "wrong with the"
-	cont "DIRECTOR…"
+	text "すみません かんけいしゃ"
+	line "いがいはたちいりきんしです。"
+	para "まえはちがったのに…"
+	line "きょくちょうのようすが"
+	cont "おかしいんです…"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "Feel free to look"
-	line "around anywhere."
-
-	para "The DIRECTOR is"
-	line "nice again, just"
-	cont "as he was before."
+	text "ごじゆうにけんがくどうぞ！"
+	para "きょくちょうももとのように"
+	line "やさしくなりました。"
 	done
 
 GruntM4SeenText:
-	text "Three years ago,"
-	line "TEAM ROCKET was"
-	cont "forced to disband."
-
-	para "But we're making a"
-	line "comeback here!"
+	text "3ねんまえにかいさんさせられ"
+	line "たが ここでふたたび"
+	cont "ふっかつするのだ！"
 	done
 
 GruntM4BeatenText:
-	text "Gwah! Don't get"
-	line "cute!"
+	text "うわ！ちょうしにのるな！"
 	done
 
 GruntM4AfterBattleText:
-	text "We won't let you"
-	line "ruin our plans"
-	cont "for our comeback!"
+	text "ふっかつけいかくのじゃまは"
+	line "ぜったいにさせないぞ！"
 	done
 
 GruntM5SeenText:
-	text "We're TEAM ROCKET,"
-	line "the exploiters of"
-	cont "#MON!"
-
-	para "We love being"
-	line "evil! Scared?"
+	text "ポケモンをうばいとる"
+	line "ロケットだんだ！"
+	para "あくことはたのしいぜ！"
+	line "こわいか？"
 	done
 
 GruntM5BeatenText:
-	text "You think you're a"
-	line "hero?"
+	text "せいぎのみかたの"
+	line "つもりか？"
 	done
 
 GruntM5AfterBattleText:
-	text "We're not always"
-	line "evil. We just do"
-	cont "whatever we like."
+	text "まいにちあくことしてるわけじゃ"
+	line "ない。すきなことを"
+	cont "やってるだけさ。"
 	done
 
 GruntM6SeenText:
-	text "Hey, hey! Keep out"
-	line "of our way!"
+	text "おいおいじゃまだぜ！"
 	done
 
 GruntM6BeatenText:
-	text "Arggh. I give up."
+	text "うわあ こうさんだ。"
 	done
 
 GruntM6AfterBattleText:
-	text "Our EXECUTIVES are"
-	line "trying to take"
-	cont "this place over."
-
-	para "They have some big"
-	line "plan. I wonder"
-	cont "what that is?"
+	text "かんぶがここをせんりょう"
+	line "している。"
+	para "おおきなけいかくがある"
+	line "みたいだけどなんかな？"
 	done
 
 GruntF2SeenText:
-	text "Hahaha!"
-
-	para "How boring."
-	line "It was far too"
-
-	para "easy to take over"
-	line "this place!"
-
-	para "Come on, keep me"
-	line "amused!"
+	text "ハハハ！"
+	para "つまらんな せんりょうも"
+	line "かんたんすぎるぜ！"
+	para "たいくつしのぎになれ！"
 	done
 
 GruntF2BeatenText:
-	text "Wh-who are you?"
+	text "な なにものだ！？"
 	done
 
 GruntF2AfterBattleText:
-	text "You beat me, and"
-	line "I won't forget it!"
+	text "オレにかつとは…"
+	line "このかりはわすれないぞ"
 	done
 
 RadioTower2FBuenaShowIntroductionText:
-	text "BUENA: Hi! I'm"
-	line "BUENA!"
-
-	para "Do you know about"
-	line "a radio program"
-	cont "called PASSWORD?"
-
-	para "If you can tell me"
-	line "the password from"
-
-	para "the program, you"
-	line "will earn points."
-
-	para "Save up those"
-	line "points and trade"
-
-	para "them to that sweet"
-	line "young lady over"
-
-	para "there for some"
-	line "choice prizes!"
-
-	para "Here you go!"
-
-	para "It's your very own"
-	line "point card!"
+	text "アオイ：やあアオイよ"
+	para "「あいことば」という"
+	line "ラジオばんぐみしってる？"
+	para "ばんぐみでいったことばを"
+	line "おしえてくれたら"
+	cont "ポイントをあげるの。"
+	para "ポイントをあつめたら"
+	line "あそこのおあねさんと"
+	cont "けいひんにこうかんできるよ！"
+	para "ほら これがせんようの"
+	line "ポイントカードよ！"
 	done
 
 RadioTower2FBuenaTuneInToMyShowText:
-	text "BUENA: Tune in to"
-	line "my PASSWORD SHOW!"
+	text "アオイ：わたくしのばんぐみを"
+	line "きいてね！"
 	done
 
 RadioTower2FBuenaDoYouKnowPasswordText:
-	text "BUENA: Hi!"
-	line "Did you tune in to"
-	cont "my radio show?"
-
-	para "Do you remember"
-	line "today's password?"
+	text "アオイ：やあ！ばんぐみ"
+	line "きいてくれた？"
+	para "きょうのあいことばは？"
 	done
 
 RadioTower2FBuenaJoinTheShowText:
-	text "BUENA: Oh, wow!"
-	line "Thank you!"
-
-	para "What was your name"
-	line "again?"
-
-	para "…<PLAY_G>, OK!"
-
-	para "Come on, <PLAY_G>."
-	line "Join the show."
+	text "アオイ：わあかんしゃ！"
+	para "おなまえは？"
+	para "……<PLAY_G> オーケー！"
+	para "さあ<PLAY_G> いっしょに"
+	line "さんかしよう！"
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
-	text "BUENA: Everyone"
-	line "ready?"
-
-	para "I want to hear you"
-	line "shout out today's"
-
-	para "password for"
-	line "<PLAY_G>!"
+	text "アオイ：みんな"
+	line "じゅんびはいい？"
+	para "みんないっしょに"
+	line "<PLAY_G>のためさけぼう"
+	cont "さけぼう！"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
-	text "BUENA: Come back"
-	line "after you listen"
-
-	para "to my show, OK?"
-	line "Catch ya later!"
+	text "アオイ：きいてから"
+	line "またきてね！オーケー？"
+	cont "！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
-	text "BUENA: Sorry…"
-
-	para "You get just one"
-	line "chance each day."
-
-	para "Come back tomorrow"
-	line "for another try!"
+	text "アオイ：ごめんね…"
+	para "1か1かいだけなの。"
+	line "。"
+	para "またあしたちょうせんしてね！"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
-	text "BUENA: YIPPEE!"
-	line "That's right!"
-
-	para "You did tune in!"
-	line "I'm so happy!"
-
-	para "You earned one"
-	line "point! Congrats!"
+	text "アオイ：せいかい！"
+	para "ほんとうにきいてるのね！"
+	line "うれしいわ！"
+	para "1てんゲット！おめでとう"
 	done
 
 RadioTower2FBuenaDidYouForgetText:
-	text "BUENA: Aww…"
-	line "That's not it…"
-
-	para "Did you forget the"
-	line "password?"
+	text "アオイ：あら…"
+	line "ちがうみたいよ…"
+	para "わすれちゃったかな？"
 	done
 
 RadioTower2FBuenaThanksForComingText:
-	text "BUENA: Yup! Our"
-	line "contestant was"
-
-	para "<PLAY_G>."
-	line "Thanks for coming!"
-
-	para "I hope all you"
-	line "listeners will"
-
-	para "come too!"
-	line "I'll be waiting!"
+	text "アオイ：だいせいかい！"
+	line "ゲストは<PLAY_G>！"
+	cont "ありがとう！"
+	para "リスナーのみんなも"
+	line "あそびにきてね！"
+	cont "まってるよ！"
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "BUENA: Huh?"
-	line "Today's password?"
-
-	para "HELP, of course!"
+	text "アオイ：え？きょうは…"
+	line "？"
+	para "「たすけて」だよ！"
 	done
 
 RadioTower2FBuenaCardIsFullText:
-	text "BUENA: Your BLUE"
-	line "CARD's full."
-
-	para "Trade it in for a"
-	line "fabulous prize!"
+	text "アオイ：ポイントが"
+	line "まんたんになったよ！"
+	para "すてきなけいひんと"
+	line "こうかんしてね！"
 	done
 
 RadioTower2FBuenaTuneInAfterSixText:
-	text "BUENA: Tune in to"
-	line "PASSWORD every"
-
-	para "night from six to"
-	line "midnight!"
-
-	para "Tune in, then drop"
-	line "in for a visit!"
+	text "アオイ：まいばん6じー"
+	line "0じにきいてね！"
+	cont "！"
+	para "おわったらぜひ"
+	line "あそびにきてね！"
 	done
 
 RadioTower2FBuenaNoBlueCardText:
-	text "BUENA: Oh? You"
-	line "forgot to bring"
-	cont "your BLUE CARD?"
-
-	para "I can't give you"
-	line "points if you"
-	cont "don't have it."
+	text "アオイ：ブルーカード"
+	line "わすれちゃった？"
+	para "カードがないと"
+	line "あげられないの。"
 	done
 
 RadioTower2FBuenaOfferPhoneNumberText:
-	text "BUENA: Oh! Your"
-	line "BLUE CARD reached"
-
-	para "{d:BLUE_CARD_POINT_CAP} points today!"
-	line "That's so wild!"
-
-	para "Hmm… There isn't a"
-	line "prize for hitting"
-	cont "{d:BLUE_CARD_POINT_CAP} points, but…"
-
-	para "You came by so"
-	line "often, <PLAY_G>."
-
-	para "I'll make you a"
-	line "special deal!"
-
-	para "How would you like"
-	line "my phone number?"
+	text "アオイ：30てんも"
+	line "たまったんだね！"
+	cont "すごいよ！"
+	para "とくべつなけいひんはない"
+	line "んだけど…"
+	para "<PLAY_G>はよく"
+	line "きてくれるから"
+	cont "とくべつサービスするよ！"
+	para "でんわばんごうを"
+	line "こうかんしない？"
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
-	text "BUENA: <PLAY_G>,"
-	line "do you want to"
-
-	para "register my phone"
-	line "number?"
+	text "アオイ：<PLAY_G> "
+	line "ばんごうとうろくする？"
+	cont "？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
-	text "<PLAYER> registered"
-	line "BUENA's number."
+	text "<PLAYER>はアオイの"
+	line "ばんごうをとうろくした！"
 	done
 
 RadioTower2FBuenaCallMeText:
-	text "BUENA: I look"
-	line "forward to hearing"
-	cont "from you!"
+	text "アオイ：でんわ"
+	line "まってるからね！"
 	done
 
 RadioTower2FBuenaSadRejectedText:
-	text "BUENA: Aww… It's a"
-	line "special prize…"
+	text "アオイ：あら…"
+	line "とくべつなのに…"
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "BUENA: <PLAY_G>,"
-	line "your phone list"
-
-	para "has no room left"
-	line "for me…"
+	text "アオイ：<PLAY_G>の"
+	line "でんわちょういっぱい"
+	cont "みたいね…"
 	done
 
 RadioTower2FBuenaReceptionistPointsForPrizesText:
-	text "You can cash in"
-	line "your saved points"
-
-	para "for a lovely prize"
-	line "of your choice!"
+	text "ためたポイントで"
+	line "すきなけいひんと"
+	cont "こうかんできるわよ！"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
-	text "You can't trade in"
-	line "points without"
-	cont "your BLUE CARD."
-
-	para "Don't forget your"
-	line "BLUE CARD!"
+	text "ブルーカードがないと"
+	line "こうかんできないよ。"
+	cont "わすれないでね！"
 	done
 
 RadioTower2FSalesSignText:
-	text "2F SALES"
+	text "2かい はんばいぶ"
 	done
 
 RadioTower2FOaksPKMNTalkSignText:
-	text "PROF.OAK'S #MON"
-	line "TALK"
-
-	para "The Hottest Show"
-	line "on the Air!"
+	text "オーキドはかせの"
+	line "ポケモンこうざ"
+	para "おとなきラジオばんぐみ"
+	line "！"
 	done
 
 RadioTower2FPokemonRadioSignText:
-	text "Anywhere, Anytime"
-	line "#MON Radio"
+	text "いつでもどこでも"
+	line "ポケモンラジオ"
 	done
 
 RadioTower2F_MapEvents:

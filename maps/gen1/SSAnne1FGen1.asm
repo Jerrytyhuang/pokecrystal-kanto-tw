@@ -13,22 +13,21 @@ SSAnne1FG1SailorScript:
 	jumptextfaceplayer SSAnne1FG1SailorScriptText
 
 SSAnne1FG1WaiterScriptText:
-	text "Bonjour!"
-	para "I am le waiter on"
-	line "this ship!"
-	para "I will be happy"
-	line "to serve you any-"
-	cont "thing you please!"
-	para "Ah! Le strong"
-	line "silent type!"
+	text "こんにちは！"
+	para "わたくしは このふねの"
+	line "ウェイターです！"
+	para "ごようめいは なんでも"
+	line "おもうしつけください。"
+	cont "！"
+	para "おおっ！ くちかずの"
+	line "すくないタフガイですな！"
 	done
 
 SSAnne1FG1SailorScriptText:
-	text "The passengers"
-	line "are restless!"
-	para "You might be"
-	line "challenged by the"
-	cont "more bored ones!"
+	text "おきゃくさまはたいくつ！"
+	para "ひまな おきゃくさまに"
+	line "しょうぶを"
+	cont "いどまれるかもです"
 	done
 SSAnne1FGen1_MapEvents:
 	db 0, 0 ; filler

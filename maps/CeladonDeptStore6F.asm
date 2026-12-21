@@ -90,10 +90,10 @@ CeladonDeptStore6FVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FRESH WATER  ¥200@"
-	db "SODA POP     ¥300@"
-	db "LEMONADE     ¥350@"
-	db "CANCEL@"
+	db "おいしいみず 円200@"
+	db "サイコソーダ 円300@"
+	db "ミックスオレ 円350@"
+	db "やめる@"
 
 CeladonDeptStore6FDirectory:
 	jumptext CeladonDeptStore6FDirectoryText
@@ -102,48 +102,47 @@ CeladonDeptStore6FElevatorButton: ; unreferenced
 	jumpstd ElevatorButtonScript
 
 CeladonVendingText:
-	text "A vending machine!"
-	line "Here's the menu."
+	text "じどうはんばいきだ！"
+	line "なんをかおうかな。"
 	done
 
 CeladonClangText:
-	text "Clang!"
+	text "ガタン！"
 
 	para "@"
 	text_ram wStringBuffer3
 	text_start
-	line "popped out."
+	line "がでてきた。"
 	done
 
 CeladonVendingNoMoneyText:
-	text "Oops, not enough"
-	line "money…"
+	text "おっと "
+	line "おきんがあしりない……"
 	done
 
 CeladonVendingNoSpaceText:
-	text "There's no more"
-	line "room for stuff…"
+	text "これいじょう"
+	line "もてないぞ……"
 	done
 
 CeladonDeptStore6FSuperNerdText:
-	text "A vending machine"
-	line "with a prize rou-"
-	cont "lette…"
+	text "ルーレットつきの"
+	line "じどうはんばいきか……"
 
-	para "You never see"
-	line "those anymore."
+	para "さいきんはめったに"
+	line "みないわね。"
 	done
 
 CeladonDeptStore6FYoungsterText:
-	text "Aww! There's no"
-	line "games here!"
+	text "えー！ここはゲーム"
+	line "できないんだ！"
 
-	para "I wanted to play…"
+	para "あそびたかったのに…"
 	done
 
 CeladonDeptStore6FDirectoryText:
-	text "6F: ROOFTOP SQUARE"
-	line "VENDING MACHINES"
+	text "６かい おくじょうひろば"
+	line "じどうはんばいき"
 	done
 
 CeladonDeptStore6F_MapEvents:

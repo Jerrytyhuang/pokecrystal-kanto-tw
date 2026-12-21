@@ -1,10 +1,10 @@
-	db "BIG HORN@" ; species name
-	dw 407, 1570 ; height, weight
+	db "おおつの@" ; species name
+	dw 14, 712 ; height (dm), weight (hg)
 
-	db   "The round balls"
-	next "found on the"
-	next "fallen antlers can"
+	db   "ぬけおちたツノに"
+	next "ついているまるいたまを"
+	next "こなにしてにおいを"
 
-	page "be ground into a"
-	next "powder that aids"
-	next "in sleeping.@"
+	page "かぐと ぐっすり"
+	next "ねむることができる"
+	next "ふしぎなこうかがある。@"

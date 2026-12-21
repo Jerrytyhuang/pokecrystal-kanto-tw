@@ -71,67 +71,64 @@ MrFujisHouseG1Pokedex:
 	jumptext MrFujisHouseG1PokedexText
 
 MrFujisHouseG1FujiQuestText:
-	text "MR.FUJI:"
-	line "<PLAYER>."
-	para "Your #DEX quest"
-	line "may fail without"
-	cont "love for your"
-	cont "#MON."
-	para "I think this may"
-	line "help your quest."
+	text "フジろうじん:"
+	line "<PLAYER>。"
+	para "ポケモンへのあいが"
+	line "なければ"
+	cont "ずかんをかんせいさせるのも"
+	cont "むずかしいじゃろう。"
+	para "これがきっと"
+	line "やくにたつはずじゃ。"
 	done
 
 MrFujisHouseG1FluteText:
-	text "Upon hearing #-"
-	line "FLUTE, sleeping"
-	cont "#MON will"
-	cont "spring"
-	cont "awake."
-	para "It works on all"
-	line "sleeping #MON."
+	text "ポケモンのふえを"
+	line "きけばねむった"
+	cont "ポケモンがめをさます"
+	para "ねむっているポケモン"
+	line "すべてにきくぞ。"
 	done
 
 MrFujisHouseG1NoRoomText:
-	text "You must make"
-	line "room for this!"
+	text "もちものが"
+	line "いっぱいじゃな！"
 	done
 
 MrFujisHouseG1HelpedText:
-	text "MR.FUJI: Has my"
-	line "FLUTE helped you?"
+	text "フジろうじん:"
+	line "わしのふえは"
+	cont "やくにたっとるかな？"
 	done
 
 MrFujisHouseG1PsyduckText:
-	text "PSYDUCK: Gwappa!"
+	text "コダック:グァパ！"
 	done
 
 MrFujisHouseG1NidorinoText:
-	text "NIDORINO: Gaoo!"
+	text "ニドリーノ:ガオー！"
 	done
 
 MrFujisHouseG1SuperNerdScriptText:
-	text "That's odd, MR."
-	line "FUJI isn't here."
-	cont "Where'd he go?"
+	text "おかしいわね"
+	line "フジさんるすみたい。"
+	cont "どこへいったのかしら"
 	done
 
 MrFujisHouseG1LittleGirlScriptText:
-	text "This is really"
-	line "MR.FUJI's house."
-	para "He's really kind!"
-	para "He looks after"
-	line "abandoned and"
-	cont "orphaned #MON!"
+	text "ここはほんとうに"
+	line "フジろうじんのいえよ。"
+	para "とてもやさしいほうなの！"
+	para "すてられたりおやのない"
+	line "ポケモンのおせわよ。"
+	cont "！"
 	done
 
 MrFujisHouseG1PokedexText:
-	text "#MON Monthly"
-	line "Grand Prize"
-	cont "Drawing!"
-	para "The application"
-	line "form is..."
-	para "Gone! It's been"
-	line "cut out!"
+	text "つきかんポケモン"
+	line "だいプレゼントちゅうせん！"
+	para "おうぼようしは……"
+	para "ない！"
+	line "きりとられている！"
 	done
 MrFujisHouseEra1_MapEvents:
 	db 0, 0 ; filler

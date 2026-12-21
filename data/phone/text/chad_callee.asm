@@ -1,78 +1,76 @@
 ChadAnswerPhoneText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "やあ <PLAY_G>！"
+	line "おはよう！"
 	done
 
 ChadAnswerPhoneDayText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Hi, <PLAY_G>, good"
-	line "day!"
+	para "やあ <PLAY_G>！"
+	line "こんにちは！"
 	done
 
 ChadAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Hi, <PLAY_G>, good"
-	line "evening!"
+	para "やあ <PLAY_G>！"
+	line "こんばんは！"
 	done
 
 ChadGreetText:
-	text "Hi, <PLAY_G>, good"
-	line "morning!"
+	text "やあ <PLAY_G>！"
+	line "おはよう！"
 
-	para "It's @"
+	para "ボク @"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you?"
+	text "。"
+	line "げんきだった？"
 	done
 
 ChadGreetDayText:
-	text "Hi, <PLAY_G>, good"
-	line "day!"
+	text "やあ <PLAY_G>！"
+	line "こんにちは！"
 
-	para "It's @"
+	para "ボク @"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you?"
+	text "。"
+	line "げんきだった？"
 	done
 
 ChadGreetNiteText:
-	text "Hi, <PLAY_G>, good"
-	line "evening!"
+	text "やあ <PLAY_G>！"
+	line "こんばんは！"
 
-	para "It's @"
+	para "ボク @"
 	text_ram wStringBuffer3
-	text "."
-	line "How are you?"
+	text "。"
+	line "げんきだった？"
 	done
 
 ChadGenericText:
-	text "How are your"
-	line "#MON doing?"
+	text "きみのポケモンたちは"
+	line "げんきかい？"
 
-	para "You know PROF.OAK,"
-	line "so of course your"
-	cont "#MON are fine!"
+	para "オーキドはかせの"
+	line "しりあいだもん "
+	cont "げんきにきまってるね！"
 
-	para "My #MON are"
-	line "doing well too."
+	para "ボクのポケモンも"
+	line "とってもげんきだよ。"
 
-	para "But then, I am"
-	line "trying to become a"
-
-	para "#MON professor,"
-	line "so that shouldn't"
-	cont "be a big surprise."
+	para "なんせボクのゆめは"
+	line "ポケモンはかせだから"
+	cont "とうぜんといえば"
+	cont "とうぜんだけどね。"
 	done

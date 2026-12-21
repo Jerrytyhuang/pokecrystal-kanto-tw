@@ -1,68 +1,68 @@
 ErinAnswerPhoneText:
-	text "Yes, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh. Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "あ やあ<PLAY_G>！"
+	line "おはよう！"
 	done
 
 ErinAnswerPhoneDayText:
-	text "Yes, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, hi, <PLAY_G>!"
-	line "Yahoo!"
+	para "あ やあ<PLAY_G>！"
+	line "やっほー！"
 	done
 
 ErinAnswerPhoneNiteText:
-	text "Yes, this is"
+	text "もしもし "
 	line "@"
 	text_ram wStringBuffer3
-	text "…"
+	text "……"
 
-	para "Oh, hi, <PLAY_G>!"
+	para "あ やあ<PLAY_G>！"
 	done
 
 ErinGreetText:
-	text "<PLAY_G>!"
+	text "<PLAY_G>！"
 
-	para "It's @"
+	para "あたし @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Good morning!"
+	text "！"
+	line "おはよう！"
 	done
 
 ErinGreetDayText:
-	text "<PLAY_G>!"
+	text "<PLAY_G>！"
 
-	para "It's @"
+	para "あたし @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Working hard?"
+	text "！"
+	line "がんばってる？"
 	done
 
 ErinGreetNiteText:
-	text "<PLAY_G>!"
+	text "<PLAY_G>！"
 
-	para "It's @"
+	para "あたし @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Were you up?"
+	text "！"
+	line "まだおきてる？"
 	done
 
 ErinGenericText:
-	text "Are you raising"
-	line "your #MON?"
+	text "ポケモンしっかり"
+	line "そだててる？"
 
-	para "Hey, @"
+	para "ねえ @"
 	text_ram wStringBuffer3
-	text "'s"
+	text "の"
 	line "@"
 	text_ram wStringBuffer4
-	text " is"
-	cont "looking good!"
+	text "ちょうしが"
+	cont "とってもいいのよ！"
 	done

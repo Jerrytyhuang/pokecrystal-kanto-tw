@@ -1,91 +1,78 @@
 JoeyMonLookingSharperText:
-	text "My @"
+	text "オレの@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "looking sharper"
-	cont "than before!"
+	text_start
+	line "まえよりずっと"
+	cont "かっこいいんだぜ！"
 
-	para "I doubt there's a"
-	line "#MON as cool as"
-
-	para "this guy in your"
-	line "party!"
+	para "きみのてもちにも"
+	line "こいつよりクールな"
+	cont "ポケモンはいないだろ！"
 	done
 
 JoeyDefeatedMonText:
-	text "Oh yeah, I took"
-	line "down a @"
+	text "そういえばこのまえ"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text_start
-	para "in the wild the"
-	line "other day."
+	text "。"
 
-	para "It was a cakewalk."
-	line "Well, I guess it"
-
-	para "can't be helped,"
-	line "us being so tough."
+	para "よゆうだったよ。"
+	line "ま オレたちこんなに"
+	cont "つよいしな！"
 	done
 
 JoeyLostAMonText:
-	text "Oh yeah, I saw a"
-	line "wild @"
+	text "そういえばやせいの"
+	line "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "をみたぞ！"
 
-	para "I thought about"
-	line "going for it, but"
+	para "つかまえようかと"
+	line "おもったけどやっぱり"
 
-	para "I decided to work"
-	line "with my one-and-"
-
-	para "only right to the"
-	line "extreme end."
+	para "こいつをきわめる"
+	line "ことにしたんだ！"
 	done
 
 JoeyBattleRematchText:
-	text "Let's get together"
-	line "and battle!"
+	text "こんどしょうぶしよう！"
+	line "！"
 
-	para "I promise things"
-	line "will be different!"
+	para "こんどはちがうって"
+	line "やくそくするぜ！"
 
-	para "@"
+	para "オレ @"
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'll be."
+	text_start
+	line "でまってるからな。"
 
-	para "Give me a shout"
-	line "when you come."
+	para "ついたらこえかけてくれ"
 	done
 
 JoeyHangUpText:
-	text "All right. Later!"
+	text "よし じゃあな！"
 	done
 
 JoeyDevisingStrategiesText:
-	text "I'm checking out"
+	text "いま"
 	line "@"
 	text_ram wStringBuffer4
-	text "'s moves"
+	text "のわざを"
+	cont "けんきゅうしてるんだ。"
 
-	para "and devising some"
-	line "strategies."
-
-	para "When I come up"
-	line "with a good one,"
-	cont "let's battle!"
+	para "いいのがおもいついたら"
+	line "またしょうぶしようぜ！"
 	done
 
 JoeyReminderText:
-	text "What's keeping"
-	line "you, <PLAYER>!"
+	text "<PLAYER> おそいぞ！"
+	line "なにしてるんだ！"
 
-	para "Let's get down and"
-	line "battle already!"
+	para "はやくしょうぶしにこい"
 
-	para "I'm waiting on"
-	line "@"
+	para "オレ @"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるからな！"
 	done

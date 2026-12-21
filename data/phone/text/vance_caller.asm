@@ -1,64 +1,64 @@
 VanceMonHasBecomeTougherText:
-	text "My @"
+	text "オレの@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "become tougher."
+	text_start
+	line "もっとつよくなったぞ。"
 
-	para "We've achieved"
-	line "liftoff!"
+	para "うまくそらをとびはじ"
+	line "めたってわけだ！"
 	done
 
 VanceDefeatedMonText:
-	text "We can easily beat"
-	line "@"
+	text "いまならラクショーで"
+	line "たおせるぜ@"
 	text_ram wStringBuffer4
-	text "!"
+	text "……えっ きみもか？"
 
-	para "…Huh? You too?"
-	line "Isn't that great?"
+	para "それはすごいな！"
+	line "でもきいてくれよ "
 	done
 
 VanceLostAMonText:
-	text "But get this, a"
-	line "wild @"
+	text "さっきやせいの"
+	line "をあとすこしのところで"
+	cont "@"
 	text_ram wStringBuffer4
-	text_start
-	para "just barely eluded"
-	line "us."
+	text "にがしちゃったんだ。"
+	cont "そらをとぶで"
+	cont "。"
 
-	para "I wanted to FLY"
-	line "after it…"
+	para "おっかけたかったぜ…"
+	line "オレはいま"
 	done
 
 VanceBattleRematchText:
-	text "Right now, I'm on"
+	text "はじめてあったばしょ "
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "You know, where I"
-	line "first met you?"
+	para "おぼえてるか？"
+	line "しょうぶしないか？"
 
-	para "Want to battle?"
-	line "I'll wait here."
+	para "ここでまってるぞ。"
+	line "じゃあ またな！"
 	done
 
 VanceHangUpText:
-	text "OK, bye for now!"
+	text "つぎのしょうぶを"
 	done
 
 VanceLookingForwardText:
-	text "I'll be looking"
-	line "forward to our"
-	cont "next battle!"
+	text "つぎのしょうぶを"
+	line "たのしみにしてるぜ！"
 	done
 
 VanceHurryHurryText:
-	text "Oh, <PLAY_G>!"
-	line "Hurry, hurry!"
+	text "あ <PLAY_G>！"
+	line "はやく はやく！"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "!"
-	line "FLY over now!"
+	text "！"
+	line "そらをとぶできてくれ！"
 	done

@@ -83,42 +83,40 @@ IndigoLobbyG1StepDownMovement:
 	step_end
 
 IndigoLobbyG1JohtoE4PromptText:
-	text "You've collected"
-	line "all 16 BADGEs!"
-	para "The JOHTO ELITE"
-	line "FOUR now guard"
-	cont "the LEAGUE!"
-	para "Challenge the"
-	line "JOHTO ELITE FOUR?"
+	text "バッジを 16こ"
+	line "あつめたんだな！"
+	para "いまの リーグは"
+	line "ジョウトの してんのうだ！"
+	para "ジョウトの してんのうに"
+	line "ちょうせん するかい？"
 	done
 
 IndigoLobbyG1JohtoE4DeclineText:
-	text "Come back when"
-	line "you're ready!"
+	text "じゅんびが できたら"
+	line "また きてくれよな！"
 	done
 
 IndigoLobbyG1GymGuideScriptText:
-	text "Yo! Champ in"
-	line "making!"
-	para "At #MON LEAGUE,"
-	line "you have to face"
-	cont "the ELITE FOUR in"
-	cont "succession."
-	para "If you lose, you"
-	line "have to start all"
-	cont "over again!"
-	para "This is it!"
-	line "Go for it!"
+	text "よお！ みらいのおうじゃ！"
+	para "ポケモンリーグでは"
+	line "してんのうと れんぞくで"
+	cont "たたかうことに なる。"
+	para "まけたら"
+	line "さいしょから"
+	cont "やりなおしだ！"
+	para "ここが ぶたいだ！"
+	line "がんばれよ！"
 	done
 
 IndigoLobbyG1CooltrainerFScriptText:
-	text "From here on, you"
-	line "face the ELITE"
-	cont "FOUR one by one!"
-	para "If you win, a"
-	line "door opens to the"
-	cont "next trainer!"
-	para "Good luck!"
+	text "ここから さきは"
+	line "ひとりずつ してんのうに"
+	cont "ちょうせんするんだ！"
+	para "かてば つぎの"
+	line "トレーナーへの"
+	cont "とびらが ひらく！"
+	cont "きを ひきしめろ！"
+	para "こううんを いのる！"
 	done
 IndigoPlateauLobbyEra1_MapEvents:
 	db 0, 0 ; filler

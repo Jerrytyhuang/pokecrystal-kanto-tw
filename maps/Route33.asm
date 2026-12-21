@@ -149,53 +149,43 @@ Route33FruitTree:
 	fruittree FRUITTREE_ROUTE_33
 
 HikerAnthony2SeenText:
-	text "I came through the"
-	line "tunnel, but I"
-
-	para "still have plenty"
-	line "of energy left."
+	text "トンネルぬけたけど"
+	line "まだまだげんき"
+	cont "いっぱいだぞ。"
 	done
 
 HikerAnthony2BeatenText:
-	text "Whoa! You've got"
-	line "more zip than me!"
+	text "わあ！"
+	line "もっとげんきだな！"
 	done
 
 HikerAnthony2AfterText:
-	text "We HIKERS are at"
-	line "our best in the"
-	cont "mountains."
+	text "やまおとこは"
+	line "やまがいちばんげんきだ。"
 	done
 
 HikerAnthonyDunsparceText:
-	text "Hey, did you get a"
-	line "DUNSPARCE?"
-
-	para "I caught one too."
-
-	para "Take a look at it"
-	line "in the light. It's"
-	cont "got a funny face!"
+	text "おっ ノコッチ"
+	line "つかまえたかい？"
+	para "ぼくもつかまえたよ。"
+	para "あかるいところで"
+	line "よくみると"
+	cont "へんなかおだぞ！"
 	done
 
 Route33LassText:
-	text "Pant, pant…"
-
-	para "I finally got"
-	line "through that cave."
-
-	para "It was much bigger"
-	line "than I'd expected."
-
-	para "I got too tired to"
-	line "explore the whole"
-
-	para "thing, so I came"
-	line "outside."
+	text "ふう ふう……"
+	para "ようやくどうくつを"
+	line "ぬけられたよ。"
+	para "おもってたより"
+	line "おおきかったな。"
+	para "つかれてぜんぶ"
+	line "しらべられずに"
+	cont "でちゃったよ。"
 	done
 
 Route33SignText:
-	text "ROUTE 33"
+	text "33ばんどうろ"
 	done
 
 Route33_MapEvents:

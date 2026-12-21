@@ -45,55 +45,45 @@ PlayersNeighborsHouseRadioScript:
 	end
 
 PlayersNeighborsDaughterText:
-	text "PIKACHU is an"
-	line "evolved #MON."
-
-	para "I was amazed by"
-	line "PROF.ELM's find-"
-	cont "ings."
-
-	para "He's so famous for"
-	line "his research on"
-	cont "#MON evolution."
-
-	para "…sigh…"
-
-	para "I wish I could be"
-	line "a researcher like"
-	cont "him…"
+	text "ピカチュウって"
+	line "しんかするポケモンなの"
+	para "ウツギはかせのはっけん"
+	line "には おどろいたわ。"
+	para "しんかの けんきゅうで"
+	line "ゆうめい なのよ。"
+	para "…はぁ…"
+	para "わたしもはかせみたいな"
+	line "けんきゅうしゃに"
+	cont "なりたい なぁ…"
 	done
 
 PlayersNeighborText:
-	text "My daughter is"
-	line "adamant about"
-
-	para "becoming PROF."
-	line "ELM's assistant."
-
-	para "She really loves"
-	line "#MON!"
-
-	para "But then, so do I!"
+	text "むすめがウツギはかせの"
+	line "じょしゅになりたいって"
+	para "ほんとうに ポケモンが"
+	line "すき なのよ！"
+	para "まあ "
+	line "わたしも すきだけど！"
 	done
 
 PlayerNeighborRadioText1:
-	text "PROF.OAK'S #MON"
-	line "TALK! Please tune"
-	cont "in next time!"
+	text "オーキドはかせの"
+	line "ポケモン こうざ！"
+	cont "また つぎも きいてね！"
 	done
 
 PlayerNeighborRadioText2:
-	text "#MON CHANNEL!"
+	text "ポケモン チャンネル！"
 	done
 
 PlayerNeighborRadioText3:
-	text "This is DJ MARY,"
-	line "your co-host!"
+	text "あいては ディージェイクルミ"
+	line "でした！"
 	done
 
 PlayerNeighborRadioText4:
-	text "#MON!"
-	line "#MON CHANNEL…"
+	text "ポケモン！"
+	line "ポケモン チャンネル…"
 	done
 
 PlayersNeighborsHouse_MapEvents:

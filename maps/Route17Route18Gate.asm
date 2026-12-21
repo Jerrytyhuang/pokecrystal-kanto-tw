@@ -34,19 +34,19 @@ Route17Route18GateCannotPassMovement:
 	step_end
 
 Route17Route18GateOfficerText:
-	text "CYCLING ROAD"
-	line "Uphill Starts Here"
+	text "サイクリングロード"
+	line "さかのぼり ぐち"
 	done
 
 Route17Route18GateCannotPassText:
-	text "Hang on! Don't you"
-	line "have a BICYCLE?"
+	text "まって！ じてんしゃ"
+	line "もって ないのか？"
 
-	para "The CYCLING ROAD"
-	line "is beyond here."
+	para "さきは サイクリング"
+	line "ロード だぞ。"
 
-	para "You have to have a"
-	line "BICYCLE to go on."
+	para "じてんしゃが ないと"
+	line "とおれない ぞ。"
 	done
 
 Route17Route18Gate_MapEvents:

@@ -119,179 +119,133 @@ PokemonFanClubBraggingSign:
 	jumptext PokemonFanClubBraggingSignText
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "I'm the CHAIRMAN"
-	line "of the #MON FAN"
-	cont "CLUB."
+	text "わしはファンクラブの"
+	line "かいちょうじゃ！"
 
-	para "I've raised over"
-	line "150 #MON."
+	para "150ひきいじょう"
+	line "そだてたことがあるぞ。"
 
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#MON."
+	para "ポケモンには"
+	line "うるさいぞ！"
+	cont "ポケモンがだいすきだ。"
 
-	para "Did you visit just"
-	line "to hear about my"
-	cont "#MON?"
+	para "わしのポケモンじまんを"
+	line "ききにきたのか？"
+	cont "そうなのか？"
 	done
 
 PokemonFanClubChairmanRapidashText:
-	text "Good!"
-	line "Then listen up!"
+	text "よし！よくきけ！"
 
-	para "So… my favorite"
-	line "RAPIDASH…"
+	para "いちばんすきなギャロップ"
+	line "かわいくてかしこくて…"
+	cont "さいこうにカッコいい！"
 
-	para "It… cute… lovely…"
-	line "smart… unbearably…"
-	cont "plus… amazing… oh…"
-	cont "you think so?…"
-	cont "Too much… wild…"
-	cont "beautiful… kindly…"
-	cont "love it!"
+	para "ねるときいだくとあたたかく"
+	line "きもちよくて…"
+	cont "もうかんぺきじゃ！"
 
-	para "Hug it… when…"
-	line "sleeping… warm and"
-	cont "cuddly… Oh, and…"
-	cont "spectacular…"
-	cont "ravishing… simply"
-	cont "divine…"
-	cont "Oops! Look at the"
-	cont "time! I've kept"
-	cont "you too long!"
+	para "おお こんなじかん！"
+	line "はなしすぎたな！"
 	done
 
 PokemonFanClubChairmanIWantYouToHaveThisText:
-	text "Thanks for hearing"
-	line "me out. I want you"
-	cont "to have this!"
+	text "きいてくれたおれいに"
+	line "これをやるぞ！"
 	done
 
 PokemonFanClubChairmanItsARareCandyText:
-	text "It's a RARE CANDY"
-	line "that makes #MON"
-	cont "stronger."
+	text "ポケモンがつよくなる"
+	line "ふしぎなアメじゃ。"
 
-	para "I prefer making my"
-	line "#MON stronger"
-
-	para "by battling, so"
-	line "you can have it."
+	para "わしはたたかってそだてるは"
+	line "だからやるぞ。"
 	done
 
 PokemonFanClubChairmanMoreTalesToTellText:
-	text "Hello, <PLAY_G>!"
+	text "やあ <PLAY_G>！"
 
-	para "Did you come see"
-	line "me about my #-"
-	cont "MON again?"
+	para "またわしのはなしを"
+	line "ききにきたのか？"
 
-	para "No? Oh… I had more"
-	line "tales to tell…"
+	para "ちがうのか？まだまだ"
+	line "はなしはあるのになあ…"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
-	text "How disappointing…"
+	text "ざんねんじゃ…"
 
-	para "Come back if you"
-	line "want to listen."
+	para "ききたくなったらこい"
 	done
 
 PokemonFanClubReceptionistText:
-	text "Our CHAIRMAN is"
-	line "very vocal when it"
-	cont "comes to #MON…"
+	text "かいちょうのポケモンはなしは"
+	line "とまらないのよ…"
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "I love the way"
-	line "CLEFAIRY waggles"
-
-	para "its finger when"
-	line "it's trying to use"
-
-	para "METRONOME."
-	line "It's so adorable!"
+	text "ピッピがゆびをふるで"
+	line "ゆびをゆらすしくさが"
+	cont "ちょうかわいいの！"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "I love CLEFAIRY,"
-	line "but I could never"
-
-	para "catch one. So I'm"
-	line "making do with a"
-
-	para "# DOLL that I"
-	line "found."
+	text "ピッピがすきだけど"
+	line "つかまえられないから"
+	cont "ひろったにんぎょうをいだいてる"
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
-	text "Oh, I see now. The"
-	line "girl who lost this"
+	text "あら なくしたこが"
+	line "かなしんでるのね…"
 
-	para "# DOLL is sad…"
+	para "わかったわ これを"
+	line "かえしてあげてね。"
 
-	para "OK. Could you take"
-	line "this # DOLL"
-
-	para "back to that poor"
-	line "little girl?"
-
-	para "I'll befriend a"
-	line "real CLEFAIRY on"
-
-	para "my own one day."
-	line "No worries!"
+	para "いつかほんもののピッピと"
+	line "ともだちになるから"
+	cont "こころはいしないで！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:
-	text "<PLAYER> received"
-	line "# DOLL."
+	text "<PLAYER>は"
+	line "ピッピにんぎょうをうけとる"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "You watch. I'm"
-	line "going to get a"
-
-	para "real CLEFAIRY as"
-	line "my friend."
+	text "みててね かならずほんものの"
+	line "ピッピとともだちになる！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "Your PACK is"
-	line "jammed full."
+	text "にもつがいっぱいだよ。"
 	done
 
 PokemonFanClubTeacherText:
-	text "Look at my darling"
-	line "BAYLEEF!"
+	text "みて かわいい"
+	line "ベイリーフよ！"
 
-	para "The leaf on its"
-	line "head is so cute!"
+	para "あたまのはっぱかわいい！"
 	done
 
 PokemonFanClubClefairyDollText:
-	text "It's a CLEFAIRY!"
-	line "Huh?"
+	text "ピッピだ！…あれ？"
 
-	para "Oh, right. It's a"
-	line "CLEFAIRY #"
-	cont "DOLL."
+	para "そうか にんぎょうだね。"
 	done
 
 PokemonFanClubBayleefText:
-	text "BAYLEEF: Li liif!"
+	text "ベイリーフ：リリーフ！"
 	done
 
 PokemonFanClubListenSignText:
-	text "Let's all listen"
-	line "politely to other"
-	cont "trainers."
+	text "ひとのはなしはれいぎただしく"
+	line "ききましょうね。"
 	done
 
 PokemonFanClubBraggingSignText:
-	text "If someone brags,"
-	line "brag right back!"
+	text "だれかがじまんしたら"
+	line "じまんしかえせばいいの！"
 	done
 
 PokemonFanClub_MapEvents:

@@ -129,217 +129,156 @@ WiseTriosRoomSageAllowsPassageMovement:
 	step_end
 
 WiseTriosRoomSage1Text:
-	text "Astounding…"
+	text "おどろきじゃ！"
 
-	para "SUICUNE, ENTEI and"
-	line "RAIKOU have arisen"
-	cont "from their sleep…"
+	para "スイクン エンテイ "
+	line "ライコウがめざめたか…"
 
-	para "Is the legend"
-	line "coming true?"
+	para "でんせつはほんとうか？"
 	done
 
 WiseTriosRoomSage2Text:
-	text "We train at the"
-	line "BURNED TOWER, but"
+	text "やけたとうでしゅぎょう"
+	line "しておるがあんなあなは"
+	cont "きいたことがない。"
 
-	para "we've never heard"
-	line "of a hole opening"
-
-	para "up there before."
-	line "It must have been"
-
-	para "deliberately made"
-	line "by someone."
+	para "だれかがわざと"
+	line "あけたにちがいない。"
 	done
 
 WiseTriosRoomSage3BlocksExitText:
-	text "TIN TOWER may be"
-	line "entered by those"
+	text "エンジュジムのバッジを"
+	line "もつものはスズのとうに"
+	cont "はいれる。"
 
-	para "bearing ECRUTEAK's"
-	line "GYM BADGE."
-
-	para "However, now that"
-	line "SUICUNE, RAIKOU"
-
-	para "and ENTEI have"
-	line "arisen, I ask you"
-
-	para "to refrain from"
-	line "entering!"
+	para "だがスイクンたちが"
+	line "めざめたからには"
+	cont "はいるな！"
 	done
 
 WiseTriosRoomSage3Text:
-	text "We, the WISE TRIO,"
-	line "are the protectors"
-
-	para "of the legendary"
-	line "#MON."
+	text "われら3にんのぼんずは"
+	line "でんせつのポケモンの"
+	cont "まもりてじゃ。"
 	done
 
 SageGakuSeenText:
-	text "Legend has it that"
-	line "upon the emergence"
+	text "ポケモンのこころに"
+	line "ふれるトレーナーが"
+	cont "あらわれるとき"
 
-	para "of a trainer who"
-	line "has the ability to"
+	para "スズのとうでポケモンが"
+	line "ためすという。"
 
-	para "touch the souls of"
-	line "#MON, a #MON"
+	para "でんせつがほんとうに！"
 
-	para "will come forth to"
-	line "put that trainer"
+	para "でんせつのスイクンが"
+	line "あらわれたのじゃ！"
 
-	para "to test at the TIN"
-	line "TOWER."
-
-	para "The legend has"
-	line "come true!"
-
-	para "The legendary"
-	line "#MON SUICUNE"
-	cont "has arrived!"
-
-	para "We, the WISE TRIO,"
-	line "shall test your"
-
-	para "worthiness to go"
-	line "inside!"
+	para "おまえにしかくがあるか"
+	line "われらがためす！"
 	done
 
 SageGakuBeatenText:
-	text "Stronger than we"
-	line "thought? Perhaps…"
+	text "おもったよりつよいか？"
+	line "そうかもしれぬ……"
 	done
 
 SageGakuAfterBattleText:
-	text "Ah, so it is you"
-	line "who claim to have"
+	text "ねむっている3びきを"
+	line "みたというのは"
+	cont "おまえのことか？"
 
-	para "seen SUICUNE,"
-	line "ENTEI and RAIKOU"
-	cont "while they slept?"
+	para "しんじられぬ！"
 
-	para "Unbelievable!"
-
-	para "Legend has it that"
-	line "they can't be seen"
-	cont "while they sleep…"
+	para "ねむっているすがたは"
+	line "みえないはずなのじゃ…"
 	done
 
 SageMasaSeenText:
-	text "Can you be trusted"
-	line "with the truth?"
+	text "しんじつをたくしても"
+	line "よいものか？"
 
-	para "I must ascertain"
-	line "your worthiness."
+	para "おまえのしかくを"
+	line "たしかめねばならぬ。"
 	done
 
 SageMasaBeatenText:
-	text "…I will tell you"
-	line "the truth…"
+	text "……しんじつを"
+	line "かたろう……"
 	done
 
 SageMasaAfterBattleText:
-	text "In the past, there"
-	line "were two nine-tier"
-	cont "towers here."
+	text "むかしここには9かいの"
+	line "とうが2つあった。"
 
-	para "The BRASS TOWER,"
-	line "which was said to"
+	para "ポケモンをめざめさせる"
+	line "かねのとうと"
 
-	para "awaken #MON,"
-	line "and the TIN TOWER,"
+	para "ポケモンをやすませる"
+	line "スズのとうじゃ。"
 
-	para "where #MON were"
-	line "said to rest."
+	para "うえからのながめは"
+	line "それはみごとだったろう"
 
-	para "The view from the"
-	line "tops of the TOWERS"
+	para "かねのとうのてっぺん"
+	line "にはぎんいろの"
+	cont "おおきなポケモンがいた"
 
-	para "must have been"
-	line "magnificent."
+	para "しかし……"
 
-	para "At the time, an"
-	line "immense, silver-"
+	para "150ねんほどまえ"
+	line "ひとつのとうに"
+	cont "かみなりがおちた。"
 
-	para "colored #MON"
-	line "was said to make"
+	para "ほのおは3にちのあいだ"
+	line "もえつづけた。"
 
-	para "its roost atop the"
-	line "BRASS TOWER."
+	para "とつぜんのおおあめで"
+	line "ようやくひがきえた。"
 
-	para "However…"
-
-	para "About 150 years"
-	line "ago, a lightning"
-
-	para "bolt struck one of"
-	line "the TOWERS."
-
-	para "It was engulfed in"
-	line "flames that raged"
-	cont "for three days."
-
-	para "A sudden downpour"
-	line "finally put out"
-	cont "the blaze."
-
-	para "And that is how"
-	line "the BURNED TOWER"
-	cont "came to be."
+	para "それがやけたとうの"
+	line "はじまりじゃ。"
 	done
 
 SageKojiSeenText:
-	text "Let me see your"
-	line "power!"
+	text "おまえのちからを"
+	line "みせてみよ！"
 	done
 
 SageKojiBeatenText:
-	text "Too strong!"
-	line "Why?"
+	text "つよい！"
+	line "なぜじゃ？"
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "You… Are you the"
-	line "trainer who is"
-
-	para "awaited by the"
-	line "legendary #MON?"
+	text "おまえが……でんせつの"
+	line "まつトレーナーなのか？"
 	done
 
 SageKojiAfterBattleSpeechText:
-	text "I see…"
+	text "わかった……"
 
-	para "We, the WISE TRIO,"
-	line "have been given "
+	para "われらにはでんせつの"
+	line "ポケモンをまもる"
+	cont "せきにんがある。"
 
-	para "the responsibility"
-	line "of protecting the"
+	para "ほんとうのちからと"
+	line "こころをもつものだけ"
+	cont "とおすのじゃ。"
 
-	para "legendary #MON."
-	line "We are to allow"
+	para "すすむがよい。"
+	line "スズのとうへはいれ。"
 
-	para "passage only to"
-	line "those people who"
-
-	para "possess the power"
-	line "and soul of truth."
-
-	para "Please, do go on"
-	line "and enter the TIN"
-	cont "TOWER ahead."
-
-	para "SUICUNE will put"
-	line "you to the test."
+	para "スイクンがそこで"
+	line "おまえをためすだろう。"
 	done
 
 SageKojiAfterBattleFinalText:
-	text "Please, do go on."
+	text "すすむがよい。"
 
-	para "SUICUNE will put"
-	line "you to the test."
+	para "スイクンがそこで"
+	line "おまえをためすだろう。"
 	done
 
 WiseTriosRoom_MapEvents:

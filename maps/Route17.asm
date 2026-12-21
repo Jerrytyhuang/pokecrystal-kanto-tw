@@ -66,68 +66,66 @@ Route17HiddenMaxElixer:
 	hiddenitem MAX_ELIXER, EVENT_ROUTE_17_HIDDEN_MAX_ELIXER
 
 BikerRileySeenText:
-	text "Hey, you! You're"
-	line "from JOHTO, huh?"
+	text "おい！ジョウトから"
+	line "きたんだろ？"
 	done
 
 BikerRileyBeatenText:
-	text "Whoa, you kick!"
+	text "うわ つよいな！"
 	done
 
 BikerRileyAfterBattleText:
-	text "Don't get cocky,"
-	line "you JOHTO punk!"
+	text "ちょうしにのるなよ "
+	line "ジョウトのこぞう！"
 	done
 
 BikerJoelSeenText:
-	text "Wow. That's a cool"
-	line "BICYCLE!"
+	text "いいじてんしゃに"
+	line "のってるな！"
 	done
 
 BikerJoelBeatenText:
-	text "But you don't just"
-	line "look cool…"
+	text "みためだけじゃ"
+	line "なかったか…"
 	done
 
 BikerJoelAfterBattleText:
-	text "I look cool, but"
-	line "I'm weak, so I'm"
-	cont "not really cool."
+	text "かっこいいけど"
+	line "よわいと"
+	cont "かっこわるいな。"
 
-	para "I have to train"
-	line "harder…"
+	para "もっときたえなきゃ…"
 	done
 
 BikerGlennSeenText:
-	text "Hey! Want to have"
-	line "a speed battle?"
+	text "おい！スピードしょうぶ"
+	line "してみるか？"
 	done
 
 BikerGlennBeatenText:
-	text "Yikes! You've got"
-	line "awesome torque!"
+	text "なんだその"
+	line "かそくりょくは！"
 	done
 
 BikerGlennAfterBattleText:
-	text "Hands-free riding"
-	line "is considered cool"
-	cont "on CYCLING ROAD."
+	text "ロードでりょうてを"
+	line "はなしてのるのが"
+	cont "クールなのさ！"
 	done
 
 BikerCharlesSeenText:
-	text "We're fearless"
-	line "highway stars!"
+	text "おれたちはおそれしらず"
+	line "ロードのほしさ！"
 	done
 
 BikerCharlesBeatenText:
-	text "Arrrgh! Crash and"
-	line "burn!"
+	text "あわわ！しょうとつして"
+	line "もえてきた！"
 	done
 
 BikerCharlesAfterBattleText:
-	text "Reckless driving"
-	line "causes accidents!"
-	cont "Take it easy!"
+	text "むちゃなうんてんは"
+	line "あぶないぞ！"
 	done
 
 Route17_MapEvents:

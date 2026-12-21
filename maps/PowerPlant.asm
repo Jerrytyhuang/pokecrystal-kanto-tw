@@ -213,177 +213,131 @@ PowerPlantOfficer1ReturnToPostMovement:
 	step_end
 
 PowerPlantOfficer1AThiefBrokeInText:
-	text "A thief broke into"
-	line "the POWER PLANT…"
+	text "はつでんしょにどろぼう"
 
-	para "What is the world"
-	line "coming to?"
+	para "……よのなかもわるく"
+	line "なったものだ。"
 	done
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
-	text "I just got word"
-	line "from CERULEAN."
+	text "ハナダシティから"
+	line "れんらくがはいった。"
 
-	para "It appears that a"
-	line "shady character"
-
-	para "has been loitering"
-	line "around."
+	para "あやしいやつがこのへん"
+	line "をうろついてるらしい。"
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "Could I ask for"
-	line "your cooperation?"
+	text "ちょうさにきょうりょく"
+	line "してくれないか？"
 	done
 
 PowerPlantOfficer1HaveToBeefUpSecurityText:
-	text "We'll have to beef"
-	line "up our security"
-	cont "presence."
+	text "ここのけいびを"
+	line "もっとかためなきゃな。"
 	done
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
-	text "Someone made off"
-	line "with a part that's"
+	text "はつでんきのだいじな"
+	line "ぶひんがぬすまれた。"
 
-	para "essential for the"
-	line "generator."
-
-	para "Without it, the"
-	line "new generator's"
-	cont "useless!"
+	para "あれがないとあたらしい"
+	line "はつでんきがうごかない"
 	done
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
-	text "The generator's up"
-	line "and running. It's"
-
-	para "making electricity"
-	line "to spare."
+	text "はつでんきはちょうし"
+	line "バッチリ！じゅうぶんだ"
 	done
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
-	text "This POWER PLANT"
-	line "had been abandoned"
-	cont "in the past."
+	text "ここはむかし"
+	line "すてられていたんだ。"
 
-	para "We got it back up"
-	line "and running to"
-
-	para "provide power to"
-	line "the MAGNET TRAIN."
+	para "リニアをうごかすため"
+	line "もういちどつかえるよう"
+	cont "にしたのさ。"
 	done
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "The generator's"
-	line "running again!"
+	text "またうごきだしたぞ！"
 	done
 
 PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
-	text "The POWER PLANT's"
-	line "MANAGER is up"
-	cont "ahead."
+	text "しょちょうはこのおくに"
+	line "いるよ。"
 
-	para "But since someone"
-	line "wrecked the gener-"
-	cont "ator, he's been"
-	cont "both sad and"
-	cont "furious…"
+	para "はつでんきをこわされて"
+	line "しょちょうはかなしいし"
+	cont "おこっているんだ……"
 	done
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
-	text "Since the gener-"
-	line "ator's been fixed,"
-
-	para "the MANAGER has"
-	line "been cheerful."
+	text "はつでんきがなおって"
+	line "しょちょうもごきげんさ"
 	done
 
 PowerPlantGymGuide4MagnetTrainConsumesElectricityText:
-	text "The MAGNET TRAIN"
-	line "consumes a lot of"
-	cont "electricity."
+	text "リニアにはものすごい"
+	line "でんきがいるんだ。"
 
-	para "It can't move if"
-	line "the new generator"
-	cont "isn't operating."
+	para "はつでんきがとまって"
+	line "いるとうごけないんだ"
 	done
 
 PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
-	text "All right! We can"
-	line "finally get the"
-
-	para "MAGNET TRAIN"
-	line "running again."
+	text "やった！リニアが"
+	line "またうごくようになった"
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "MANAGER: I, I, I'm"
-	line "ready to blast"
-	cont "someone!"
+	text "しょちょう：ぷんすか！"
 
-	para "Who would dare"
-	line "ruin my generator?"
+	para "だいじなはつでんきを"
+	line "こわしたのはどいつだ！"
 
-	para "I spent so much"
-	line "time on it!"
-
-	para "If I catch him,"
-	line "he's going to get"
-
-	para "a taste of my ZAP"
-	line "CANNON!"
+	para "つかまえたらおれの"
+	line "でんじほうをくらわせて"
+	cont "やるからな！"
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "MANAGER: I won't"
-	line "forgive him!"
+	text "しょちょう：ゆるさん！"
 
-	para "The culprit can"
-	line "cry and apologize,"
+	para "なきながらあやまっても"
+	line "なぐってやるぞ！"
 
-	para "but I'll still"
-	line "hammer him!"
-
-	para "Gahahahah!"
+	para "ガハハハハッ！"
 	done
 
 PowerPlantManagerThatsThePartText:
-	text "MANAGER: Ah! Yeah!"
+	text "しょちょう：おっ！そう"
 
-	para "That's the missing"
-	line "PART from my be-"
-	cont "loved generator!"
-	cont "You found it?"
+	para "それがぬすまれた"
+	line "はつでんきのぶひんだ！"
+	cont "みつけてくれたのか！"
 	done
 
 PowerPlantManagerTakeThisTMText:
-	text "Wahah! Thanks!"
+	text "わはは！ありがとう！"
 
-	para "Here! Take this TM"
-	line "as a reward!"
+	para "おれいにこの"
+	line "わざマシンをやろう！"
 	done
 
 PowerPlantManagerTM07IsZapCannonText:
-	text "MANAGER: TM07 is"
-	line "my ZAP CANNON."
+	text "しょちょう：わざマシン"
+	line "07はでんじほうだ。"
 
-	para "It's a powerful"
-	line "technique!"
-
-	para "It's not what any-"
-	line "one would consider"
-
-	para "accurate, but it"
-	line "packs a wallop!"
+	para "あたりにくいけど"
+	line "いりょくはバツグンだ！"
 	done
 
 PowerPlantManagerMyBelovedGeneratorText:
-	text "MANAGER: My be-"
-	line "loved generator!"
+	text "しょちょう：わしの"
+	line "はつでんきよ！"
 
-	para "Keep pumping the"
-	line "electricity out!"
+	para "これからもがんばれよ！"
 	done
 
 PowerPlant_MapEvents:

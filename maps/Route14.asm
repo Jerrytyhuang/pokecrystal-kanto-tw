@@ -51,66 +51,64 @@ TrainerPokefanmTrevor:
 	end
 
 PokefanmCarterSeenText:
-	text "Let me tell you,"
-	line "I had a hard time"
+	text "ここだけのはなしだが"
+	line "ずいぶんくろうして"
 
-	para "catching my prized"
-	line "#MON."
+	para "かわいいポケモンを"
+	line "あつめたんだぞ。"
 	done
 
 PokefanmCarterBeatenText:
-	text "Awaaah!"
+	text "あわわわ！"
 	done
 
 PokefanmCarterAfterBattleText:
-	text "SQUIRTLE, CHARMAN-"
-	line "DER and BULBASAUR…"
+	text "ゼニガメ ヒトカゲ"
+	line "それにフシギダネ……"
 
-	para "I think that's a"
-	line "well-balanced mix."
+	para "バランスのいい"
+	line "くみあわせだとおもうよ"
 	done
 
 BirdKeeperRoySeenText:
-	text "My dream is to fly"
-	line "with my beloved"
-	cont "bird #MON."
+	text "いとしいとりポケモンと"
+	line "いっしょにそらをとぶ"
+	cont "のがゆめなんだ。"
 	done
 
 BirdKeeperRoyBeatenText:
-	text "I can dream, but I"
-	line "can't ever fly…"
+	text "ゆめはみられるけど"
+	line "とべやしないよ……"
 	done
 
 BirdKeeperRoyAfterBattleText:
-	text "You have #MON"
-	line "that know the HM"
+	text "そらをとぶをおぼえた"
+	line "ポケモンがいるのか？"
 
-	para "move FLY, don't"
-	line "you? I envy you."
+	para "うらやましいな。"
 	done
 
 PokefanmTrevorSeenText:
-	text "Hi. Did you know…?"
+	text "ねえ しってる……？"
 
-	para "#MON get more"
-	line "friendly if you"
+	para "おもいでのばしょで"
+	line "ポケモンをそだてると"
 
-	para "train them in a"
-	line "place that they"
-	cont "remember."
+	para "もっとなかよしに"
+	line "なるらしいよ。"
 	done
 
 PokefanmTrevorBeatenText:
-	text "Where did I meet"
-	line "this PSYDUCK?"
+	text "このコダックは"
+	line "どこであったかな？"
 	done
 
 PokefanmTrevorAfterBattleText:
-	text "If only there were"
-	line "an easy way to"
+	text "どこでつかまえたか"
+	line "すぐわかるほうほうが"
 
-	para "identify where I"
-	line "got my #MON…"
+	para "あればいいのに"
+	line "なあ……"
 	done
 
 Route14_MapEvents:

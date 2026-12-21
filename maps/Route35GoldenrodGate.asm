@@ -64,14 +64,14 @@ RandyScript:
 
 GiftSpearowMail:
 	db FLOWER_MAIL
-	db   "DARK CAVE leads"
-	next "to another road@"
+	db   "くらやみのほらあな は"
+	next "べつのみちへ つうじる@"
 
 GiftSpearowName:
-	db "KENYA@"
+	db "ケーイーエヌワイエー@"
 
 GiftSpearowOTName:
-	db "RANDY@"
+	db "アールエーエヌディーワイ@"
 
 	db 0 ; unused
 
@@ -95,104 +95,80 @@ Route35GoldenrodGateFisherScript:
 	jumptextfaceplayer Route35GoldenrodGateFisherText
 
 Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText:
-	text "Excuse me, kid!"
-	line "Can you do a guy"
-	cont "a favor?"
-
-	para "Can you take this"
-	line "#MON with MAIL"
-	cont "to my friend?"
-
-	para "He's on ROUTE 31."
+	text "おっと ぼうず！"
+	line "たのまれてくれないか？"
+	para "メールを もった"
+	line "ポケモンを ともだちに"
+	cont "とどけて ほしいんだ。"
+	para "31ばんどうろ にいる。"
 	done
 
 Route35GoldenrodGateRandyThanksText:
-	text "You will? Perfect!"
-	line "Thanks, kid!"
-
-	para "My pal's a chubby"
-	line "guy who snoozes"
-	cont "all the time."
-
-	para "You'll recognize"
-	line "him right away!"
+	text "やってくれるか！"
+	line "たすかる よ！"
+	para "ふとって て"
+	line "いつも ねむそうな"
+	cont "おじさん だから"
+	cont "すぐ わかるぞ！"
 	done
 
 Route35GoldenrodGatePlayerReceivedAMonWithMailText:
-	text "<PLAYER> received a"
-	line "#MON with MAIL."
+	text "<PLAYER>は メールつき"
+	line "ポケモンをうけとった。"
 	done
 
 Route35GoldenrodGateRandyWeirdTreeBlockingRoadText:
-	text "You can read it,"
-	line "but don't lose it!"
-	cont "ROUTE 31!"
-
-	para "Oh, yeah. There"
-	line "was a weird tree"
-	cont "blocking the road."
-
-	para "I wonder if it's"
-	line "been cleared?"
+	text "よんでも いいけど"
+	line "なくすなよ！ ばしょは"
+	cont "31ばん どうろ だ！"
+	para "さきに へんなきが"
+	line "あったけど"
+	cont "どいた かな？"
 	done
 
 Route35GoldenrodGateRandyCantCarryAnotherMonText:
-	text "You can't carry"
-	line "another #MON…"
+	text "これいじょう"
+	line "もてない みたいだな…"
 	done
 
 Route35GoldenrodGateRandyOhNeverMindThenText:
-	text "Oh… Never mind,"
-	line "then…"
+	text "そうか…しかたないな…"
 	done
 
 Route35GoldenrodGateRandySomethingForYourTroubleText:
-	text "Thanks, kid! You"
-	line "made the delivery"
-	cont "for me!"
-
-	para "Here's something"
-	line "for your trouble!"
+	text "ありがとう！"
+	line "とどけて くれたな！"
+	para "おれいに これを"
+	line "やる よ！"
 	done
 
 Route35GoldenrodGateRandyMyPalWasSnoozingRightText:
-	text "My pal was snooz-"
-	line "ing, right? Heh,"
-	cont "what'd I say?"
+	text "やっぱり ねむそうに"
+	line "してただろ？ ヘヘッ"
+	cont "あたり だったな！"
 	done
 
 Route35GoldenrodGatePokefanFText:
-	text "A strange tree is"
-	line "blocking the road."
-
-	para "It wriggles around"
-	line "if you talk to it."
-
-	para "I heard it became"
-	line "wild when someone"
-
-	para "watered it with a"
-	line "SQUIRTBOTTLE."
+	text "さきに へんな きが"
+	line "じゃま してるんだ。"
+	para "はなしかけると"
+	line "くねくね うごくぞ。"
+	para "ゼニガメじょうろ で"
+	line "みずを かけたら"
+	cont "いきなり あばれ"
+	cont "だした らしい。"
 	done
 
 Route35GoldenrodGatePokefanFText_FoughtSudowoodo:
-	text "I like the #MON"
-	line "Lullaby they play"
-	cont "on the radio."
+	text "ラジオの こもりうたが"
+	line "すき なんだ。"
 	done
 
 Route35GoldenrodGateFisherText:
-	text "I wonder how many"
-	line "kinds of #MON"
-
-	para "there are in the"
-	line "world."
-
-	para "Three years ago,"
-	line "PROF.OAK said that"
-
-	para "there were 150"
-	line "different kinds."
+	text "せかいに なんしゅるい"
+	line "ポケモンがいるのかな。"
+	para "3ねんまえは"
+	line "150しゅるい だった。"
 	done
 
 Route35GoldenrodGate_MapEvents:

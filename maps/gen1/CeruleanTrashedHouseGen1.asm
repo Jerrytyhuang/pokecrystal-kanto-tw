@@ -27,36 +27,31 @@ CeruleanTrashedHouseG1HoleSign:
 	jumptext CeruleanTrashedHouseG1HoleSignText
 
 CeruleanTrashedHouseG1GirlScriptText:
-	text "Those miserable"
-	line "ROCKETs!"
-	para "Look what they"
-	line "did here!"
-	para "They stole a TM"
-	line "for teaching"
-	cont "#MON how to"
-	cont "DIG holes!"
-	para "That cost me a"
-	line "bundle, it did!"
+	text "ロケットだんはあなをほって"
+	line "あくいことをするきだ！"
 	done
 
 CeruleanTrashedHouseG1HoleSignText:
-	text "I figure what's"
-	line "lost is lost!"
-	para "I decided to teach"
-	line "DIGLETT how to"
-	cont "DIG without a TM!"
+	text "ロケットだんがにげみちを"
+	line "のこして いったぞ！"
 	done
 
 CeruleanTrashedHouseG1StoleText:
-	text "TEAM ROCKET must"
-	line "be trying to DIG"
-	cont "their way into no"
-	cont "good!"
+	text "にくらしいロケットだん！"
+	para "ここを こんなふうに"
+	line "しちゃって！"
+	para "あなをほるわざマシンを"
+	line "ぬすんで いったんだ！"
+	cont "ポケモンにおぼえさせる"
+	para "のにだいきんがかかった"
+	line "のに まったく！"
 	done
 
 CeruleanTrashedHouseG1LostText:
-	text "TEAM ROCKET left"
-	line "a way out!"
+	text "なくしたものはしかたない"
+	para "わざマシン なしで"
+	line "ディグダにおぼえさせるよ"
+	cont "！"
 	done
 CeruleanTrashedHouseGen1_MapEvents:
 	db 0, 0 ; filler

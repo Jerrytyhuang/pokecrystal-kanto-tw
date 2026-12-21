@@ -374,123 +374,109 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step_end
 
 NewBarkTownWelcomeText:
-	text "ELM: Oh! You must"
-	line "be the trainer"
-	cont "from KANTO!"
-	para "Congratulations!"
-	line "You've taken your"
-	cont "first step in JOHTO!"
-	para "I'm PROF.ELM. OAK"
-	line "told me all about"
-	cont "you. I've been"
-	cont "waiting for you."
-	para "Come on, let's"
-	line "head to my lab!"
+	text "ウツギ「おお！きみが"
+	line "カントーからきた"
+	cont "トレーナーだね？」"
+	para "おめでとう！"
+	line "ジョウトちほうへの"
+	cont "だいいちほだね！"
+	para "ぼくがウツギはかせだよ。"
+	line "オーキドはかせから"
+	cont "れんらくをもらって"
+	cont "ずっとまっていたよ。"
+	para "さあ まずはぼくの"
+	line "けんきゅうじょへはいろう！"
 	done
 
 NewBarkTownJohtoCardText:
-	text "<PLAYER>'s TRAINER"
-	line "CARD switched to"
-	cont "JOHTO style!"
+	text "<PLAYER>のカードが"
+	line "ジョウトしように"
+	cont "きりかわった！"
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "The door is locked."
-	para "KRIS seems to be"
-	line "away on a journey."
+	text "かぎがかかっている。"
+	para "クリスはたびに"
+	line "でているみたいだ。"
 	done
 
 Text_GearIsImpressive:
-	text "Wow, your #GEAR"
-	line "is impressive!"
-
-	para "Did your mom get"
-	line "it for you?"
+	text "ウツギはかせのけんきゅうじょは"
+	line "すぐきたにあるよ。"
+	para "ポケモンのしんかを"
+	line "けんきゅうしているすごい"
+	cont "はかせなんだ！"
 	done
 
 Text_WaitPlayer:
-	text "Wait, <PLAY_G>!"
+	text "まって <PLAY_G>！"
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "What do you think"
-	line "you're doing?"
+	text "なんをするきだい？"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "It's dangerous to"
-	line "go out without a"
-	cont "#MON!"
-
-	para "Wild #MON"
-	line "jump out of the"
-
-	para "grass on the way"
-	line "to the next town."
+	text "ポケモンももたずに"
+	line "そとにでるのはきけんよ！"
+	para "つぎのまちへいくみちの"
+	line "くさむらからは"
+	cont "やせいのポケモンが"
+	cont "とびだしてくるのよ。"
 	done
 
 Text_YourMonIsAdorable:
-	text "Oh! Your #MON"
-	line "is adorable!"
-	cont "I wish I had one!"
+	text "わあ！かわいい"
+	line "ポケモンね！"
+	cont "わたくしもほしいな！"
 	done
 
 Text_TellMomIfLeaving:
-	text "Hi, <PLAY_G>!"
-	line "Leaving again?"
-
-	para "You should tell"
-	line "your mom if you"
-	cont "are leaving."
+	text "やあ <PLAY_G>！"
+	line "またしゅっぱつするのかい？"
+	para "きをつけてな！"
 	done
 
 Text_CallMomOnGear:
-	text "Call your mom on"
-	line "your #GEAR to"
-
-	para "let her know how"
-	line "you're doing."
+	text "ポケギアでウツギはかせ"
+	line "にでんわしてきんきょうを"
+	cont "おしえてあげてね。"
 	done
 
 Text_ElmDiscoveredNewMon:
-	text "Yo, <PLAYER>!"
-
-	para "I hear PROF.ELM"
-	line "discovered some"
-	cont "new #MON."
+	text "よお <PLAYER>！"
+	para "ウツギはかせがあたらしい"
+	line "ポケモンをはっけんした"
+	cont "らしいぞ。"
 	done
 
 NewBarkTownRivalText1:
 	text "<……>"
-
-	para "So this is the"
-	line "famous ELM #MON"
-	cont "LAB…"
+	para "ここがあのゆうめいな"
+	line "ウツギポケモンけんきゅうじょ"
+	cont "なのか……"
 	done
 
 NewBarkTownRivalText2:
-	text "…What are you"
-	line "staring at?"
+	text "……なんをみてるのさ？"
 	done
 
 NewBarkTownSignText:
-	text "NEW BARK TOWN"
-
-	para "The Town Where the"
-	line "Winds of a New"
-	cont "Beginning Blow"
+	text "ワカバタウン"
+	para "はじまりのかぜがふく"
+	line "しずかなまち"
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "<PLAYER>'s House"
+	text "クリスのいえ"
 	done
 
 NewBarkTownElmsLabSignText:
-	text "ELM #MON LAB"
+	text "ウツギポケモンけんきゅうじょ"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "ELM'S HOUSE"
+	text "ウツギはかせのいえ"
 	done
 
 NewBarkTown_MapEvents:

@@ -1,10 +1,10 @@
-	db "COBRA@" ; species name
-	dw 1106, 1430 ; height, weight
+	db "コブラ@" ; species name
+	dw 35, 650 ; height (dm), weight (hg)
 
-	db   "To intimidate"
-	next "foes, it spreads"
-	next "its chest wide and"
+	db   "あいてをおどかすため"
+	next "むねをおおきくひろげ"
+	next "くちからたくさんの"
 
-	page "makes eerie sounds"
-	next "by expelling air"
-	next "from its mouth.@"
+	page "くうきをはきだし"
+	next "きみのわるい"
+	next "おとをだす。@"

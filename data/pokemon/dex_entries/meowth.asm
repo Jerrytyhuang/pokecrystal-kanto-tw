@@ -1,10 +1,10 @@
-	db "SCRATCHCAT@" ; species name
-	dw 104, 90 ; height, weight
+	db "ばけねこ@" ; species name
+	dw 4, 42 ; height (dm), weight (hg)
 
-	db   "It loves things"
-	next "that sparkle. When"
-	next "it sees a shiny"
+	db   "キラキラひかりるものが"
+	next "だいすき。"
+	next "ひかりるものをみつけると"
 
-	page "object, the gold"
-	next "coin on its head"
-	next "shines too.@"
+	page "がくのこばんも"
+	next "いっしょになって"
+	next "まぶしくかがやく。@"

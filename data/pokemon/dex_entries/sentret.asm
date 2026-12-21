@@ -1,10 +1,10 @@
-	db "SCOUT@" ; species name
-	dw 207, 130 ; height, weight
+	db "みはり@" ; species name
+	dw 8, 60 ; height (dm), weight (hg)
 
-	db   "When acting as a"
-	next "lookout, it warns"
-	next "others of danger"
+	db   "みはりのやくめを"
+	next "しているときに"
+	next "きけんをみつけると "
 
-	page "by screeching and"
-	next "hitting the ground"
-	next "with its tail.@"
+	page "するどいなきこえをだして"
+	next "しっぽでじめんをたたき"
+	next "なかまにしらせる。@"

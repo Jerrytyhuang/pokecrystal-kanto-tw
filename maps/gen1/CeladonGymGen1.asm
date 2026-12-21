@@ -147,223 +147,202 @@ TrainerCeladonGymG1CooltrainerF:
 
 
 TrainerCeladonGymG1LassASeenText:
-	text "Hey!"
-	para "You are not"
-	line "allowed in here!"
+	text "おい！"
+	para "ここはたちいりきんしよ！"
 	done
 
 TrainerCeladonGymG1LassABeatenText:
-	text "You're too rough!"
+	text "なんて"
+	line "しつれいなの！"
 	done
 
 TrainerCeladonGymG1LassAAfterText:
-	text "Bleaah! I hope"
-	line "ERIKA wipes you"
-	cont "out!"
+	text "ふんっ！"
+	line "エリカさまがきっと"
+	cont "こらしめてくれるわ！"
 	done
 
 TrainerCeladonGymG1BeautyASeenText:
-	text "I was getting"
-	line "bored."
+	text "たいくつしてたのよ。"
 	done
 
 TrainerCeladonGymG1BeautyABeatenText:
-	text "My makeup!"
+	text "あっ わたくしの"
+	line "メイクがっ！"
 	done
 
 TrainerCeladonGymG1BeautyAAfterText:
-	text "Grass-type #MON"
-	line "are tough against"
-	cont "the water-type!"
-	para "They also have an"
-	line "edge on rock and"
-	cont "ground #MON!"
+	text "くさポケモンは"
+	line "みずにつよいのよ！"
+	para "いわやじめんの"
+	line "あいてにもゆうりだわ！"
 	done
 
 TrainerCeladonGymG1PicnickerSeenText:
-	text "Aren't you the"
-	line "peeping Tom?"
+	text "あんた もしかして"
+	line "れいののぞきま？"
 	done
 
 TrainerCeladonGymG1PicnickerBeatenText:
-	text "I'm in shock!"
+	text "びっくり"
+	line "したわ！"
 	done
 
 TrainerCeladonGymG1PicnickerAfterText:
-	text "Oh, you weren't"
-	line "peeping? We get a"
-	cont "lot of gawkers!"
+	text "あら のぞきじゃ"
+	line "？"
+	cont "よくのぞきがくるの！"
 	done
 
 TrainerCeladonGymG1BeautyBSeenText:
-	text "Look at my grass"
-	line "#MON!"
-	para "They're so easy to"
-	line "raise!"
+	text "わたくしのくさポケモンを"
+	line "みてよ！"
+	para "そだてやすいのよ！"
 	done
 
 TrainerCeladonGymG1BeautyBBeatenText:
-	text "No!"
+	text "いやーっ！"
 	done
 
 TrainerCeladonGymG1BeautyBAfterText:
-	text "We only use"
-	line "grass-type #MON"
-	cont "at our GYM!"
-	para "We also use them"
-	line "for making flower"
-	cont "arrangements!"
+	text "このジムは"
+	line "くさポケモンせんもんよ！"
+	para "いけはなにも"
+	line "つかってるのよ！"
 	done
 
 TrainerCeladonGymG1LassBSeenText:
-	text "Don't bring any"
-	line "bugs or fire"
-	cont "#MON in here!"
+	text "むしやほのおの"
+	line "ポケモンはここに"
+	cont "もちこみきんしよ！"
 	done
 
 TrainerCeladonGymG1LassBBeatenText:
-	text "Oh! You!"
+	text "あっ！"
+	line "あなた！"
 	done
 
 TrainerCeladonGymG1LassBAfterText:
-	text "Our LEADER, ERIKA,"
-	line "might be quiet,"
-	cont "but she's also"
-	cont "very skilled!"
+	text "リーダーのエリカさまは"
+	line "しずかだけど"
+	cont "とってもつよいわよ！"
 	done
 
 TrainerCeladonGymG1BeautyCSeenText:
-	text "Pleased to meet"
-	line "you. My hobby is"
-	cont "#MON training."
+	text "はじめまして。"
+	line "わたくしのしゅみは"
+	cont "ポケモンいくせいなの。"
 	done
 
 TrainerCeladonGymG1BeautyCBeatenText:
-	text "Oh! Splendid!"
+	text "まあ！"
+	line "おみごとね！"
 	done
 
 TrainerCeladonGymG1BeautyCAfterText:
-	text "I have a blind"
-	line "date coming up. I"
-	cont "have to learn to"
-	cont "be polite."
+	text "もうすぐおみあいなの"
+	line "おぎょうぎよくしないと"
+	cont "いけないわね。"
 	done
 
 TrainerCeladonGymG1CooltrainerFSeenText:
-	text "Welcome to CELADON"
-	line "GYM!"
-	para "You better not"
-	line "underestimate girl"
-	cont "power!"
+	text "タマムシジムへ"
+	line "ようこそ！"
+	para "おんなのこのパワーを"
+	line "あまくみないでよ！"
 	done
 
 TrainerCeladonGymG1CooltrainerFBeatenText:
-	text "Oh! Beaten!"
+	text "きゃっ！"
+	line "まけたわ！"
 	done
 
 TrainerCeladonGymG1CooltrainerFAfterText:
-	text "I didn't bring my"
-	line "best #MON!"
-	para "Wait 'til next"
-	line "time!"
+	text "きょうはいちばんつよいこを"
+	line "つれてこなかったの！"
+	para "つぎはおぼえてなさい！"
 	done
 
 CeladonGymG1ErikaIntroText:
-	text "Hello. Lovely"
-	line "weather isn't it?"
-	cont "It's so pleasant."
-	para "...Oh dear... I"
-	line "must have dozed"
-	cont "off. Welcome."
-	para "My name is ERIKA."
-	line "I am the LEADER of"
-	cont "CELADON GYM."
-	para "I teach the art of"
-	line "flower arranging."
-	cont "My #MON are of"
-	cont "the grass-type."
-	para "Oh, I'm sorry, I"
-	line "had no idea that"
-	cont "you wished to"
-	cont "challenge me."
-	para "Very well, but I"
-	line "shall not lose."
+	text "こんにちは。"
+	line "いいおてんきで"
+	cont "きもちいいですわね。"
+	para "……あら……"
+	line "うとうとしてました。"
+	cont "いらっしゃいませ。"
+	para "わたくしエリカ "
+	line "タマムシジムのぬしです"
+	para "いけはなをおしえていて"
+	line "。"
+	cont "ポケモンもくさタイプ"
+	cont "ばかりですの。"
+	para "あら ごめんなさい"
+	line "ちょうせんしにきたとは"
+	cont "しりませんでした。"
+	para "よろしいですわ "
+	line "でもまけませんことよ"
 	done
 
 CeladonGymG1ErikaWinText:
-	text "Oh! I concede"
-	line "defeat."
-	para "You are remarkably"
-	line "strong."
-	para "I must confer you"
-	line "the RAINBOWBADGE."
+	text "まあ！"
+	line "まいりましたわ。"
+	para "ほんとうにおつよいですね。"
+	para "レインボーバッジを"
+	line "さしあげますわ。"
 	prompt
 
 CeladonGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "the RAINBOWBADGE!"
+	text "<PLAYER>は"
+	line "レインボーバッジえた"
 	done
 
 CeladonGymG1BadgeInfoText:
-	text "The RAINBOWBADGE"
-	line "will make #MON"
-	cont "up to L50 obey."
-	para "It also allows"
-	line "#MON to use"
-	cont "STRENGTH outside"
-	cont "of battle."
-	para "Please also take"
-	line "this with you."
+	text "レインボーバッジで"
+	line "レベル50までのこが"
+	cont "いうことをききます。"
+	para "かいりきもがいで"
+	line "つかえるようになります"
+	para "こちらもどうぞ。"
 	done
 
 CeladonGymG1TMExplanationText:
-	text "TM21 contains"
-	line "FRUSTRATION."
-	para "The less your"
-	line "#MON likes you,"
-	cont "the stronger it"
-	cont "gets!"
+	text "わざマシン21はやつあた"
+	para "なついていないほど"
+	line "いちからがあがりますわ。"
 	done
 
 CeladonGymG1NoRoomText:
-	text "You should make"
-	line "room for this."
+	text "もちものをすこし"
+	line "せいりしてくださいまし"
 	done
 
 CeladonGymG1AdviceText:
-	text "You are cataloging"
-	line "#MON? I must"
-	cont "say I'm impressed."
-	para "I would never"
-	line "collect #MON if"
-	cont "they were"
-	cont "unattractive."
+	text "ずかんをあつめてるの？"
+	line "かんこころしますわ。"
+	para "わたくしはきれいでない"
+	line "ポケモンはあつめません"
 	done
 
 CeladonGymG1RematchAskText:
-	text "Hello, we meet"
-	line "again."
-	para "My #MON have"
-	line "grown stronger"
-	cont "too."
-	para "Shall we battle"
-	line "again?"
+	text "あら またおあいしま"
+	para "わたくしのポケモンも"
+	line "つよくなりましたわ。"
+	para "もういちどしょうぶします？"
 	done
 
 CeladonGymG1RematchAcceptText:
-	text "Very well, let us"
-	line "begin."
+	text "それでは "
+	line "おねがいしますわ。"
 	done
 
 CeladonGymG1RematchWinText:
-	text "You are truly"
-	line "strong."
+	text "やはりおつよいですね。"
 	prompt
 
 CeladonGymG1RematchAfterText:
-	text "That was a lovely"
-	line "battle. Please"
-	cont "come by anytime."
+	text "あなたとのしょうぶは"
+	line "たのしかったですわ。"
+	cont "またいらしてください"
 	done
 CeladonGymGen1_MapEvents:
 	db 0, 0 ; filler

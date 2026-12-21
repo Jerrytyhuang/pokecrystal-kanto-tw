@@ -1,64 +1,63 @@
 DerekAnswerPhoneText:
-	text "Hi, <PLAY_G>?"
+	text "やあ <PLAY_G>かな？"
 
-	para "Good morning pika."
-	line "What's up pika?"
+	para "おはようピカ。"
+	line "げんきピカ？"
 	done
 
 DerekAnswerPhoneDayText:
-	text "Hi, <PLAY_G>?"
+	text "やあ <PLAY_G>かな？"
 
-	para "Good day pika,"
-	line "what's up pika?"
+	para "こんにちはピカ。"
+	line "げんきピカ？"
 	done
 
 DerekAnswerPhoneNiteText:
-	text "Hi, <PLAY_G>?"
+	text "やあ <PLAY_G>かな？"
 
-	para "Good evening pika,"
-	line "what's up pika?"
+	para "こんばんはピカ。"
+	line "げんきピカ？"
 	done
 
 DerekGreetText:
-	text "<PLAY_G> pika, good"
-	line "morning!"
+	text "<PLAY_G>ピカ "
+	line "おはよう！"
 
-	para "It's @"
+	para "ぼく @"
 	text_ram wStringBuffer3
-	text ", how"
-	line "pika are you?"
+	text " "
+	line "げんきピカ？"
 	done
 
 DerekGreetDayText:
-	text "<PLAY_G> pika, good"
-	line "pika day!"
+	text "<PLAY_G>ピカ "
+	line "こんにちはピカ！"
 
-	para "It's @"
+	para "ぼく @"
 	text_ram wStringBuffer3
-	text ", how"
-	line "pika are you?"
+	text " "
+	line "げんきピカ？"
 	done
 
 DerekGreetNiteText:
-	text "<PLAY_G> pika, good"
-	line "evening!"
+	text "<PLAY_G>ピカ "
+	line "こんばんは！"
 
-	para "It's @"
+	para "ぼく @"
 	text_ram wStringBuffer3
-	text ". Were"
-	line "you pika awake?"
+	text "。"
+	line "まだおきてるピカ？"
 	done
 
 DerekGenericText:
-	text "You have to hear"
-	line "this! My lovable"
-
-	para "@"
+	text "きいてくれよ！"
+	line "かわいい"
+	cont "@"
 	text_ram wStringBuffer4
-	text " looked"
-	line "at me and grinned!"
+	text_start
+	para "が わらったんだ！"
+	line "！"
 
-	para "It must be because"
-	line "our hearts beat"
-	cont "together as one!"
+	para "きもちが つうじてる"
+	line "からに ちがいない！"
 	done

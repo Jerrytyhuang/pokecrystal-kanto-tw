@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
-	dw 307, 660 ; height, weight
+	db "とり@" ; species name
+	dw 11, 300 ; height (dm), weight (hg)
 
-	db   "It slowly flies in"
-	next "a circular pat-"
-	next "tern, all the"
+	db   "そらをゆっくりとせんかい"
+	next "しながらとびまわり "
+	next "いつもするどいけいかいこころで"
 
-	page "while keeping a"
-	next "sharp lookout for"
-	next "prey.@"
+	page "じめんにいるえものの"
+	next "うごきをちゅういふかく"
+	next "さがしつづけている。@"

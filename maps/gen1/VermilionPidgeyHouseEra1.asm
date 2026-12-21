@@ -22,24 +22,22 @@ VermilionPidgeyG1Letter:
 	jumptext VermilionPidgeyG1LetterText
 
 VermilionPidgeyG1YoungsterScriptText:
-	text "I'm getting my"
-	line "PIDGEY to fly a"
-	cont "letter to SAFFRON"
-	cont "in the north!"
+	text "ポッポに てがみを"
+	line "きたのヤマブキシティへ"
+	cont "とどけさせるんだ！"
 	done
 
 VermilionPidgeyG1LetterText:
-	text "Dear PIPPI, I hope"
-	line "to see you soon."
-	para "I heard SAFFRON"
-	line "has problems with"
-	cont "TEAM ROCKET."
-	para "VERMILION appears"
-	line "to be safe."
+	text "ピッピへ。すぐに"
+	line "あえると いいな。"
+	para "ヤマブキシティは"
+	line "ロケットだんでたいへん"
+	para "クチバシティは"
+	line "まだあんぜんみたいだよ。"
 	done
 
 VermilionPidgeyG1BirdText:
-	text "PIDGEY: Kurukkoo!"
+	text "ポッポ：クルックー！"
 	done
 VermilionPidgeyHouseEra1_MapEvents:
 	db 0, 0 ; filler

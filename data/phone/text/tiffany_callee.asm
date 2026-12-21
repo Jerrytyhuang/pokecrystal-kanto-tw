@@ -1,78 +1,74 @@
 TiffanyAnswerPhoneText:
-	text "Yes? This is"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Good morning."
+	para "あ <PLAY_G>。"
+	line "おはよう。"
 	done
 
 TiffanyAnswerPhoneDayText:
-	text "Yes? This is"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>."
-	line "Hello."
+	para "あ <PLAY_G>。"
+	line "こんにちは。"
 	done
 
 TiffanyAnswerPhoneNiteText:
-	text "Yes? This is"
+	text "もしもし？"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh, <PLAY_G>, good"
-	line "evening."
+	para "あ <PLAY_G> "
+	line "こんばんは。"
 	done
 
 TiffanyGreetText:
-	text "Is this <PLAY_G>?"
+	text "<PLAY_G>？"
 
-	para "Good morning. This"
-	line "is @"
+	para "おはよう わたし"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 TiffanyGreetDayText:
-	text "Is this <PLAY_G>?"
+	text "<PLAY_G>？"
 
-	para "Hi, it's @"
+	para "やあ わたし"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 TiffanyGreetNiteText:
-	text "Is this <PLAY_G>?"
+	text "<PLAY_G>？"
 
-	para "Good evening. This"
-	line "is @"
+	para "こんばんは わたし"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 	done
 
 TiffanyGenericText:
-	text "Are your #MON"
-	line "doing well?"
+	text "ポケモンたちは"
+	line "げんきにしてる？"
 
-	para "I hope you take"
-	line "them to a #MON"
-	cont "CENTER every day."
+	para "まいにちちゃんと"
+	line "センターへつれて"
+	cont "いってあげてね。"
+	cont "ムリさせないで。"
 
-	para "Don't push them"
-	line "too hard."
-
-	para "My @"
+	para "わたしの@"
 	text_ram wStringBuffer4
-	text " is"
-	line "cute and lively"
-
-	para "precisely because"
-	line "I take it to a"
-
-	para "#MON CENTER"
-	line "every day."
+	text_start
+	line "がかわいくてげんき"
+	cont "なのは まいにち"
+	cont "センターへいってる"
+	cont "からなのよ。"
 	done

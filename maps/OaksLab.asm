@@ -318,303 +318,301 @@ OaksLabRivalReturnsToTableMovement:
 	step_end
 
 OaksLabOakThisIsTheOneText:
-	text "OAK: Here,"
-	line "<PLAYER>."
-	para "This is the"
-	line "PIKACHU I caught."
+	text "オーキド「さあ "
+	line "<PLAYER>。"
+	para "これが さっきの"
+	line "ピカチュウ だ。"
 	done
 
 OaksLabOakTakePikachuText:
-	text "OAK: Go ahead,"
-	line "it's yours!"
+	text "オーキド「もっていけ "
+	line "きみの ものだ！"
 	done
 
 OaksLabOakAfterGiveText:
-	text "OAK: If a wild"
-	line "#MON appears,"
-	para "your #MON can"
-	line "fight against it!"
-	para "Afterward, go on"
-	line "to the next town."
+	text "オーキド「やせいの"
+	line "ポケモンが でたら "
+	para "きみの ポケモンで"
+	line "たたかえる ぞ！"
+
+	para "そして つぎの まちへ"
+	line "すすむ のだ。"
 	done
 
 OaksLabRivalWantsOneText:
-	text "???: Gramps!"
-	line "I'm fed up with"
-	cont "waiting!"
-	para "I want a #MON,"
-	line "too!"
+	text "？？？「じいちゃん！"
+	line "まちくたびれた ぞ！"
+
+	para "おれにも ポケモンを"
+	line "くれよ！"
 	done
 
 OaksLabOakWhoIsHeText:
-	text "OAK: Oh, this is"
-	line "my grandson."
-	para "...Erm, what was"
-	line "his name again?"
+	text "オーキド「おお これは"
+	line "わしの まごじゃ。"
+
+	para "なまえは なんといった"
+	line "かな？"
 	done
 
 OaksLabOakRivalNamedText:
-	text "OAK: That's right!"
-	line "It's <RIVAL>!"
-	para "Here, <RIVAL>,"
-	line "you can have this"
-	cont "EEVEE."
+	text "オーキド「そうだ "
+	line "<RIVAL> だ！"
+
+	para "この イーブイは"
+	line "<RIVAL> に やろう。"
 	done
 
 OaksLabRivalTakesEeveeText:
-	text "<RIVAL>: Alright!"
-	line "I'll take EEVEE!"
+	text "<RIVAL>「やったぜ！"
+	line "イーブイ もらうぞ！"
 
-	para "<PLAYER>,"
-	line "Out of my way!"
+	para "<PLAYER> "
+	line "じゃまするな よ！"
 	done
 
 OaksLabRivalChallengeText:
-	text "<RIVAL>: Wait,"
-	line "<PLAYER>!"
+	text "<RIVAL>「まてよ "
+	line "<PLAYER>！"
 
-	para "Let's check out"
-	line "our #MON! Come"
-	cont "on, I'll take you!"
+	para "どっちの ポケモンが"
+	line "つよいか"
+	cont "くらべて みようぜ！"
 	done
 
 OaksLabRivalWinText:
-	text "WHAT? Unbelievable!"
-	line "My EEVEE lost?"
+	text "なんだと！？"
+	line "イーブイが まけた？"
 	done
 
 OaksLabRivalLossText:
-	text "Yeah! Am I great"
-	line "or what?"
+	text "ハハッ！"
+	line "イーブイの ほうがつよい"
 	done
 
 OaksLabRivalAfterWinText:
-	text "<RIVAL>: Okay!"
-	line "I'll make my"
-	cont "#MON fight to"
-	cont "toughen it up!"
-	para "<PLAYER>! Gramps!"
-	line "Smell ya later!"
+	text "<RIVAL>「くそっ！"
+
+	para "たくさん たたかって"
+	line "もっと つよく"
+	cont "してやる ぜ！"
+
+	para "<PLAYER> じいちゃん！"
+	line "またな！"
 	done
 
 OaksLabRivalAfterLossText:
-	text "<RIVAL>: See? My"
-	line "#MON is tougher!"
-	para "I'll make it fight"
-	line "to toughen it up!"
-	para "<PLAYER>! Gramps!"
-	line "Smell ya later!"
+	text "<RIVAL>「どうだ！"
+	line "おれの ポケモンの"
+	cont "ほうが つよいだろ！"
+
+	para "たくさん たたかって"
+	line "もっと つよくするぜ！"
+
+	para "<PLAYER> じいちゃん！"
+	line "またな！"
 	done
 
 OaksLabOakGoToViridianText:
-	text "OAK: Head north to"
-	line "VIRIDIAN CITY."
+	text "オーキド「きたのトキワ"
+	line "へ いって みるのだ。"
 	done
 
 OaksLabOakBeforeStarterText:
-	text "OAK: Tall grass is"
-	line "dangerous."
-	para "I'll talk to you"
-	line "in a moment."
+	text "オーキド「くさむらは"
+	line "あぶない ぞ。"
+
+	para "あとで はなしが"
+	line "ある のだ。"
 	done
 
 OaksLabDeliverParcelText1:
-	text "OAK: Oh,"
-	line "<PLAYER>!"
+	text "オーキド「おお "
+	line "<PLAYER>！"
 
-	para "How is my old"
-	line "#MON? It seems"
-	cont "to like you a lot."
-	para "You must be gifted"
-	line "as a #MON"
-	cont "trainer!"
-	para "What? You have"
-	line "something for me?"
-	para "<PLAYER> delivered"
-	line "OAK'S PARCEL!"
+	para "わしの あいぼうも"
+	line "きみが すき みたいだ。"
+
+	para "トレーナーのさいのうが"
+	line "ある ぞ！"
+
+	para "なに？ わしに"
+	line "わたすもの が ある？"
+
+	para "<PLAYER>はおとどけ"
+	line "を オーキドに わたした"
 	done
 
 OaksLabDeliverParcelText2:
-	text "Ah! This is the"
-	line "custom # BALL"
-	cont "I ordered!"
-	para "Thanks, <PLAYER>!"
+	text "おお！ たのんでおいた"
+	line "とくせい ボールだ！"
+	para "ありがとう <PLAYER>！"
 	done
 
 OaksLabGivePokedexText:
-	text "I have a request"
-	line "of you."
-	para "This is a #DEX!"
-	line "It automatically"
-	cont "records data on"
-	cont "#MON you've"
-	cont "seen or caught!"
-	para "Please complete"
-	line "this #DEX!"
+	text "そうだ ひとつ"
+	line "たのみが ある。"
+
+	para "これがポケモンずかん。"
+	line "みつけた ポケモンや"
+	para "つかまえた ポケモンが"
+	line "きろく される。"
+
+	para "この みかんせいの"
+	line "ずかんをかんせいさせて"
 	done
 
 OaksLabGotPokedexText:
-	text "<PLAYER> received"
-	line "the #DEX!"
+	text "<PLAYER>は"
+	line "ずかんを もらった！"
 	done
 
 OaksLabGiveBallsText:
-	text "OAK: Here are some"
-	line "# BALLS too."
-	para "Throw them at wild"
-	line "#MON to catch"
-	cont "them!"
+	text "オーキド「ボールも"
+	line "わけて やろう。"
+
+	para "やせいの ポケモンに"
+	line "なげて つかまえろ。"
 	done
 
 OaksLabAfterBallsText:
-	text "OAK: Go forth,"
-	line "<PLAYER>!"
+	text "オーキド「ゆけ "
+	line "<PLAYER>！"
 
-	para "A great #MON"
-	line "adventure awaits!"
+	para "すごい ぼうけんに"
+	line "なる はずだ！"
 	done
 
 OaksLabOakCallsPlayerText:
-	text "OAK: Oh,"
-	line "<PLAYER>!"
-	cont "right on time!"
+	text "オーキド「おお "
+	line "<PLAYER>！"
+	cont "ちょうど よかった！"
 	done
 
 OaksLabOakChampionText:
-	text "OAK: <PLAYER>,"
-	line "congrats on the"
-	cont "HALL OF FAME!"
-	para "You and PIKACHU"
-	line "are amazing!"
-	para "My student ELM"
-	line "researches in NEW"
-	cont "BARK TOWN, JOHTO."
-	para "Many #MON live"
-	line "there that aren't"
-	cont "in KANTO!"
-	para "Go explore JOHTO!"
-	line "Take this gift!"
+	text "オーキド「<PLAYER> "
+	line "でんどういり"
+	cont "おめでとう！"
+
+	para "きみと ピカチュウは"
+	line "ほんとうに すごいぞ！"
+
+	para "わしの でしの"
+	line "ウツギはかせがジョウト"
+	cont "の ワカバに いる。"
+
+	para "ジョウトにはカントーに"
+	line "いない ポケモンが"
+	cont "たくさん いるぞ！"
+
+	para "ジョウトへいってみろ！"
+	line "これを やろう！"
 	done
 
 OaksLabOakWaterfallText:
-	text "That's WATERFALL."
-	line "It climbs falls."
-	para "Head south from"
-	line "ROUTE 22's LEAGUE"
-	cont "RECEPTION GATE,"
-	para "pass TOHJO FALLS,"
-	line "and you'll reach"
-	cont "NEW BARK TOWN!"
-	para "I'll let PROF.ELM"
-	line "know you're coming!"
+	text "たきのぼり じゃ。"
+	line "たきを のぼれるぞ。"
+
+	para "22ばんどうろの"
+	line "うけつけから みなみへ"
+	cont "むかうと "
+
+	para "トージョウのたき を"
+	line "こえて ジョウトの"
+	cont "ワカバタウン じゃ！"
+
+	para "ウツギにも はなして"
+	line "おいて やろう！"
 	done
 
 OaksLabOakGoToJohtoText:
-	text "OAK: Go south from"
-	line "ROUTE 22 GATE to"
-	cont "reach JOHTO!"
-	para "PROF.ELM is waiting"
-	line "in NEW BARK TOWN!"
+	text "オーキド「22ばんから"
+	line "みなみへ すすめば"
+	cont "ジョウト じゃ！"
+
+	para "ウツギはかせが"
+	line "ワカバで まってるぞ！"
 	done
 
 OaksLabOakCheckDexText:
-	text "OAK: By the way,"
-	line "how is your #DEX"
-	cont "coming along?"
-	para "Let me take a look!"
+	text "オーキド「そうじゃ "
+	line "ずかんの ぐあいは"
+	cont "どうじゃ？"
+
+	para "みせて くれるかな？"
 	done
 
 OaksLabOakAfterDexText:
-	text "OAK: If a wild"
-	line "#MON appears,"
-	para "your #MON can"
-	line "fight it!"
-	para "I'm counting on"
-	line "you for the #DEX."
+	text "オーキド「やせいの"
+	line "ポケモンが でたら "
+	para "きみの ポケモンで"
+	line "たたかえる ぞ！"
+
+	para "ずかんの こと "
+	line "たのんだ ぞ。"
 	done
 
 OaksLabRivalWaitingText:
-	text "<RIVAL>: Yo,"
-	line "<PLAYER>!"
-	para "Gramps isn't around!"
+	text "<RIVAL>「おい "
+	line "<PLAYER>！"
+	para "じいちゃん まだかよ！"
 	done
 
 OaksLabRivalAfterText:
-	text "<RIVAL>:"
-	line "My #MON looks"
-	cont "a lot stronger!"
+	text "<RIVAL>："
+	line "おれの ポケモンの"
+	cont "ほうが つよそうだぜ！"
 	done
 
 OaksAssistant1Text:
-	text "The PROF's #MON"
-	line "TALK radio program"
+	text "はかせの ラジオは"
+	line "ここでは きけません。"
 
-	para "isn't aired here"
-	line "in KANTO."
-
-	para "It's a shame--I'd"
-	line "like to hear it."
+	para "ききたかった のになあ"
+	line "ざんねん。"
 	done
 
 OaksAssistant2Text:
-	text "Thanks to your"
-	line "work on the #-"
-	cont "DEX, the PROF's"
-
-	para "research is coming"
-	line "along great."
+	text "ずかんの しりょうが"
+	line "あつまって "
+	para "はかせの けんきゅうが"
+	line "はかどって います。"
 	done
 
 OaksAssistant3Text:
-	text "Don't tell anyone,"
-	line "but PROF.OAK'S"
-
-	para "#MON TALK isn't"
-	line "a live broadcast."
+	text "ないしょ だけど "
+	line "オーキドはかせの"
+	para "ラジオは じつは"
+	line "なまほうそうじゃない。"
 	done
 
 OaksLabPoster1Text:
-	text "Press START to"
-	line "open the MENU."
+	text "スタートボタンで"
+	line "メニューが ひらくぞ。"
 	done
 
 OaksLabPoster2Text:
-	text "The SAVE option is"
-	line "on the MENU."
+	text "なかにレポートがある。"
 
-	para "Use it in a timely"
-	line "manner."
+	para "こまめに かいて"
+	line "おこう な。"
 	done
 
 OaksLabTrashcanText:
-	text "There's nothing in"
-	line "here…"
+	text "なにも ない…"
 	done
 
 OaksLabPCText:
-	text "There's an e-mail"
-	line "message on the PC."
+	text "パソコンに メールが"
+	line "とどいて いる。"
 
-	para "…"
+	para "……"
 
-	para "PROF.OAK, how is"
-	line "your research"
-	cont "coming along?"
+	para "オーキドはかせ "
+	line "けんきゅうはじゅんちょうか？"
 
-	para "I'm still plugging"
-	line "away."
-
-	para "I heard rumors"
-	line "that <PLAY_G> is"
-
-	para "getting quite a"
-	line "reputation."
-
-	para "I'm delighted to"
-	line "hear that."
-
-	para "ELM in NEW BARK"
-	line "TOWN 8-)"
+	para "こちらもがんばってる。"
+	line "ナナミ"
 	done
 
 OaksLab_MapEvents:

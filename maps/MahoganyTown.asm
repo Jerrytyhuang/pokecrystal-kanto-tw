@@ -140,107 +140,96 @@ MahoganyTownRageCandyBarMerchantReturnsMovement:
 	step_end
 
 RageCandyBarMerchantTryOneText:
-	text "Hiya, kid!"
+	text "やあ ぼうず！"
 
-	para "I see you're new"
-	line "in MAHOGANY TOWN."
+	para "チョウジは"
+	line "はじめてかい？"
 
-	para "Since you're new,"
-	line "you should try a"
+	para "それならめいぶつの"
+	line "いかりまんじゅうを"
+	cont "たべてみなよ！"
 
-	para "yummy RAGECANDY-"
-	line "BAR!"
-
-	para "Right now, it can"
-	line "be yours for just"
-	cont "¥{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}! Want one?"
+	para "いまならたったの円ディー:エムエー"
+	line "エイチオージーエーエヌワイティーオー"
+	cont "ダブリューエヌアールエージーイーシー"
+	cont "エーエヌディーワイビーエーアールピー"
+	cont "アールアイシーイーだ！かうかい？"
 	done
 
 RageCandyBarMerchantSavorItText:
-	text "Good! Savor it!"
+	text "よし！じっくりあじわえ"
 	done
 
 RageCandyBarMerchantNotEnoughMoneyText:
-	text "You don't have"
-	line "enough money."
+	text "おかねがたりないぞ。"
 	done
 
 RageCandyBarMerchantRefusedText:
-	text "Oh, fine then…"
+	text "そうか ざんねんだ。"
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "You don't have"
-	line "room for this."
+	text "どうぐがいっぱいで"
+	line "もてないぞ。"
 	done
 
 RageCandyBarMerchantSoldOutText:
-	text "RAGECANDYBAR's"
-	line "sold out."
+	text "いかりまんじゅうは"
+	line "うりきれだよ。"
 
-	para "I'm packing up."
-	line "Don't bother me,"
-	cont "kiddo."
+	para "かたづけちゅうだ "
+	line "じゃまするなぼうず。"
 	done
 
 MahoganyTownGrampsText:
-	text "Are you off to see"
-	line "the GYARADOS ram-"
-	cont "page at the LAKE?"
+	text "あばれてるギャラドス"
+	line "をみにいくのかい？"
+	cont "コイキングがいかりの"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "MAGIKARP have"
-	line "returned to LAKE"
-	cont "OF RAGE."
+	text "みずうみにもどったぞ"
+	line "つりびとには"
 
-	para "That should be"
-	line "good news for the"
-	cont "anglers there."
+	para "いいニュースだな。"
+	line "せっかくきたんだから"
 	done
 
 MahoganyTownFisherText:
-	text "Since you came"
-	line "this far, take the"
+	text "かんこうしていって"
+	line "くれよな。"
+	cont "いまならきたの"
 
-	para "time to do some"
-	line "sightseeing."
-
-	para "You should head"
-	line "north and check"
-
-	para "out LAKE OF RAGE"
-	line "right now."
+	para "いかりのみずうみへ。"
+	line "いかりのみずうみへ。"
 	done
 
 MahoganyTownLassText:
-	text "Visit Grandma's"
-	line "shop. She sells"
-
-	para "stuff that nobody"
-	line "else has."
+	text "おばあちゃんのみせにも"
+	line "よってみな！ほかでは"
+	cont "かえないものが"
+	cont "うってるぞ。"
 	done
 
 MahoganyTownSignText:
-	text "MAHOGANY TOWN"
+	text "チョウジタウン"
 
-	para "Welcome to the"
-	line "Home of the Ninja"
+	para "ようこそ"
+	line "にんじゃのさとへ"
 	done
 
 MahoganyTownRagecandybarSignText:
-	text "While visiting"
-	line "MAHOGANY TOWN, try"
-	cont "a RAGECANDYBAR!"
+	text "チョウジにきたら"
+	line "いかりまんじゅうを"
+	cont "わすれるなよ！"
 	done
 
 MahoganyGymSignText:
-	text "MAHOGANY TOWN"
-	line "#MON GYM"
-	cont "LEADER: PRYCE"
+	text "チョウジタウンジム"
+	line "リーダー：ヤナギ"
 
-	para "The Teacher of"
-	line "Winter's Harshness"
+	para "ふゆのきびしさを"
+	line "おしえるひと"
 	done
 
 MahoganyTown_MapEvents:

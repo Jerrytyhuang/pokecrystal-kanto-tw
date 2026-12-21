@@ -1,69 +1,65 @@
 ParryNothingCanMatchText:
-	text "Nothing can match"
-	line "my @"
+	text "いまやなににもまけない"
+	line "オレの@"
 	text_ram wStringBuffer4
-	text " now."
+	text "いないぜ。"
 	done
 
 ParryDefeatedMonText:
-	text "Yeah, we KO'd a"
-	line "wild @"
+	text "そうそう やせいの"
+	line "たおしたんだぜ。"
+	cont "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "That was OK, but I"
-	line "wanted to get it…"
+	para "まあいいんだけど "
+	line "つかまえたかったなあ。"
+	cont "……"
 	done
 
 ParryLostAMonText:
-	text "And yesterday, we"
-	line "spotted a wild"
-
-	para "@"
+	text "それにきのうもさ "
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
-	line "We were debating"
+	text "。"
 
-	para "whether to catch"
-	line "it or beat it."
+	para "つかまえるかたおすか"
+	line "まよってたらさ "
 
-	para "When along came"
-	line "another guy who"
-
-	para "caught it!"
-	line "How about that!"
+	para "よこからべつのやつが"
+	line "つかまえちまった！"
+	cont "ったくもう！"
 	done
 
 ParryBattleRematchText:
-	text "You're thinking"
-	line "you'd like to"
+	text "いまオレとしょうぶ"
+	line "したいとおもってるだろ"
+	cont "あたったか？"
 
-	para "battle me. Am I"
-	line "right or what?"
-
-	para "Yep! We'll meet on"
+	para "よし！それじゃあ"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "であおうぜ！"
 	done
 
 ParryHangUpText:
-	text "OK, give me a call"
-	line "again!"
+	text "じゃあ ひまなときに"
+	line "またでんわしてくれよ！"
 	done
 
 ParryBattleWithMeText:
-	text "You'll battle with"
-	line "me again, right?"
+	text "またこんどしょうぶ"
+	line "しようぜ いいだろ？"
 	done
 
 ParryHaventYouGottenToText:
-	text "Haven't you gotten"
-	line "to @"
+	text "まだ"
+	line "@"
 	text_ram wStringBuffer5
-	text "?"
+	text "につかないのか？"
 
-	para "Waiting here isn't"
-	line "bad, but I'd sure"
-	cont "like to battle!"
+	para "ここでまつのは"
+	line "わるくないけど "
+	cont "はやくしょうぶしたいぜ"
 	done

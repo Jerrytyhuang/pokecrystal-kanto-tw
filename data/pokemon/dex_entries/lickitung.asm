@@ -1,10 +1,10 @@
-	db "LICKING@" ; species name
-	dw 311, 1440 ; height, weight
+	db "なめまわし@" ; species name
+	dw 12, 655 ; height (dm), weight (hg)
 
-	db   "It has a tongue"
-	next "that is over 6'6''"
-	next "long. It uses this"
+	db   "2メートルいじょうの"
+	next "ながいしたをもつ。"
+	next "このしたをつかって"
 
-	page "long tongue to"
-	next "lick its body"
-	next "clean.@"
+	page "あたまからあしまで"
+	next "きれいに"
+	next "なめまわしている。@"

@@ -39,55 +39,44 @@ OlivineCafeSailorScript:
 	jumptextfaceplayer OlivineCafeSailorText
 
 OlivineCafeStrengthSailorText:
-	text "Hah! Your #MON"
-	line "sure look like"
-	cont "lightweights!"
+	text "ハッ！おまえのポケモン"
+	line "ちょっとひょろいな！"
 
-	para "They don't have"
-	line "the power to move"
-	cont "boulders aside."
+	para "それじゃあおおきないわ"
+	line "はおせないぞ。"
 
-	para "Here, use this"
-	line "and teach them"
-	cont "STRENGTH!"
+	para "ほれ これをつかって"
+	line "かいりきをおぼえさせろ"
 	done
 
 OlivineCafeStrengthSailorText_GotStrength:
-	text "On the sea, the"
-	line "only thing you can"
+	text "うみのうえでは"
+	line "たよれるのはじぶんの"
+	cont "からだだけだ！"
 
-	para "count on is your"
-	line "own good self!"
-
-	para "I'm so proud of my"
-	line "buff bod!"
+	para "じまんはこの"
+	line "きたえたきんにくだぜ！"
 	done
 
 OlivineCafeFishingGuruText:
-	text "OLIVINE CAFE's"
-	line "menu is chock full"
-
-	para "of hearty fare for"
-	line "beefy SAILORS!"
+	text "ここのメニューは"
+	line "たくましいふなのりの"
+	cont "ボリュームりょうりだ！"
 	done
 
 OlivineCafeSailorText:
-	text "Whenever I roll"
-	line "into this town, I"
+	text "このまちにもどると"
+	line "かならずアサギカフェに"
+	cont "たちよるんだ。"
 
-	para "always visit the"
-	line "OLIVINE CAFE."
-
-	para "Everything on the"
-	line "menu makes me feel"
-
-	para "stronger. I can't"
-	line "stop eating!"
+	para "ここのりょうりをくうと"
+	line "ちからがわいて"
+	cont "とまらないぜ！"
 	done
 
 OlivineCafeAlreadyHaveHMText:
-	text "Oh, you already"
-	line "have that one!"
+	text "もうもっているのか？"
+	line "じゃあべつのやつに。"
 	done
 
 OlivineCafe_MapEvents:

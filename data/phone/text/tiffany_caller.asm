@@ -1,137 +1,120 @@
 TiffanyMonIsAdorableText:
-	text "My @"
+	text "あたしの@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "adorable, don't"
+	text_start
+	line "とってもかわいいって"
+	cont "おもわない？"
 
-	para "you think so?"
-	line "I always sleep"
-
-	para "with it--it's so"
-	line "fluffy and warm!"
+	para "いっしょにねてるの。"
+	line "ふわふわあったかいの！"
 	done
 
 TiffanyDefeatedMonText:
-	text "Oh, and we had to"
-	line "battle a wild"
-
-	para "@"
+	text "ねえねえ さっき"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text " a while"
-	line "ago…"
+	text "……"
 
-	para "My CLEFAIRY came"
-	line "close to fainting!"
+	para "にピッピがやられそうに"
+	line "なったのよ！"
 
-	para "Isn't that awful?"
+	para "ひどくない？"
 
-	para "I hate those nasty"
+	para "あのいやな"
 	line "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "だいきらい！"
 	done
 
 TiffanyLostAMonText:
-	text "Oh, and we had to"
-	line "battle a wild"
-
-	para "@"
+	text "ねえねえ さっき"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text " a while"
-	line "ago…"
+	text "……"
 
-	para "My CLEFAIRY got"
-	line "frightened, so we"
+	para "にあってピッピが"
+	line "おびえたからいそいで"
+	cont "にげだしたのよ！"
 
-	para "ran away as fast"
-	line "as we could!"
-
-	para "I just can't help"
-	line "feeling protective"
-	cont "of my CLEFAIRY."
+	para "ピッピはちゃんと"
+	line "まもってあげたいの。"
+	cont "。"
 	done
 
 TiffanyBattleRematchText:
-	text "I know this might"
-	line "surprise you, but"
+	text "びっくりするかもだけど"
+	line "しょうぶしてみない？"
+	cont "どうかな？"
 
-	para "would you like to"
-	line "battle?"
-
-	para "I'll be waiting"
-	line "with CLEFAIRY on"
-	cont "@"
+	para "ピッピといっしょに"
+	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "でまってる。"
 	done
 
 TiffanyItsAwfulText:
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "It's awful."
-	line "My CLEFAIRY…"
+	para "たいへん！ピッピが"
+	line "もう……"
 
-	para "Huh? <PLAY_G>?"
+	para "えっ？<PLAY_G>なの？"
 
-	para "Oh, sorry! I was"
-	line "in a hurry, and I…"
-
-	para "I have to go!"
-	line "Bye-bye!"
+	para "あ ごめんね！"
+	line "あわてちゃって……"
+	cont "またね！バイバイ！"
 	done
 
 TiffanyHangUpText:
-	text "Bye-bye!"
+	text "バイバイ！"
 	done
 
 TiffanyFoundItemText:
-	text "I bought some PINK"
-	line "BOWS at GOLDENROD"
+	text "コガネひゃっかてんで"
+	line "ピンクのリボンを"
+	cont "かったんだ。"
 
-	para "DEPT.STORE for my"
-	line "CLEFAIRY."
+	para "かいすぎちゃったから"
+	line "ひとつあげるね！"
 
-	para "I got too many, so"
-	line "I'll give you one!"
-
-	para "Come collect it on"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "までとりにきてね。"
 	done
 
 TiffanyNoItemText:
-	text "I love dressing up"
-	line "my CLEFAIRY!"
+	text "ピッピをおめかし"
+	line "するのがだいすき！"
 	done
 
 TiffanyAsleepText:
-	text "What's wrong?"
-	line "Can't you visit?"
+	text "どうしたの？こられ"
+	line "ないのかな？"
 
-	para "CLEFAIRY got tired"
-	line "and fell asleep."
+	para "ピッピねちゃって"
+	line "おこせるかどうか"
+	cont "わからないの……"
 
-	para "I'm not sure if I"
-	line "can wake it up…"
-
-	para "Please hurry to"
+	para "はやくきてね"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "でね！"
 	done
 
 TiffanyHurryText:
-	text "What's wrong?"
-	line "Can't you visit?"
+	text "どうしたの？こられ"
+	line "ないのかな？"
 
-	para "I'm sure this will"
-	line "look good on your"
-	cont "CLEFAIRY."
+	para "あなたのピッピにも"
+	line "きっとにあうとおもう"
+	cont "。"
 
-	para "Please hurry to"
+	para "はやくきてね"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "でね！"
 	done

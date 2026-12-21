@@ -1,88 +1,80 @@
 ReenaMonsIsAPerfectMatchText:
-	text "Listen, dear…"
+	text "きいてちょうだい…"
 
-	para "Do you recall my"
+	para "あたしの"
 	line "@"
 	text_ram wStringBuffer4
-	text "?"
+	text "おぼえてる？"
 
-	para "Yes, exactly. That"
-	line "lovely @"
+	para "そう あの"
+	line "ステキな"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "Wouldn't you agree"
-	line "it's a perfect"
-	cont "match for me?"
+	para "あたしとおにあいだわ！"
+	line "いいとおもわない？"
 	done
 
 ReenaDefeatedMonText:
-	text "Have I ever faced"
-	line "a wild @"
+	text "やせいの"
+	line "@"
 	text_ram wStringBuffer4
-	text "?"
+	text "あったことある？"
 
-	para "You need to ask?"
+	para "きくまでもないわ！"
 
 	para "@"
 	text_ram wStringBuffer4
-	text " I've"
-	line "beaten on numerous"
-	cont "occasions!"
+	text "なんど"
+	line "たおしたことか"
+	cont "わからないわよ！"
 	done
 
 ReenaLostAMonText:
-	text "Have I ever failed"
-	line "to catch a wild"
-	cont "#MON?"
+	text "やせいのポケモンを"
+	line "にがしたことある？"
 
-	para "You need to ask?"
+	para "きくまでもないわ！"
 
-	para "I would never fail"
-	line "to catch a wild"
-
-	para "@"
+	para "つかまえられない"
+	line "なんてありえない…"
+	cont "@"
 	text_ram wStringBuffer4
-	text "…"
-	line "Oh! Never mind!"
+	text "……"
+	cont "あ いまのはなしよ！"
 	done
 
 ReenaBattleRematchText:
-	text "We are going to"
-	line "battle!"
+	text "しょうぶしてあげるわ！"
 
-	para "The place shall be"
+	para "ばしょは"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "！"
 
-	para "Don't make me"
-	line "wait! Got it?"
+	para "またせないでよ！"
+	line "？"
 	done
 
 ReenaHangUpText:
-	text "Fine, you may go."
+	text "もうさがって"
+	line "いいわよ。"
 	done
 
 ReenaForwardText:
-	text "Don't be too proud"
-	line "just because you"
+	text "たまたま1かいかった"
+	line "くらいでうかれるな…"
 
-	para "happened to beat"
-	line "me… "
-
-	para "It was a fluke!"
+	para "ただのまぐれよ！"
 	done
 
 ReenaHurryText:
-	text "What are you"
-	line "doing?"
+	text "なにグズグズしてるの？"
 
-	para "I told you that"
-	line "the place was"
-
-	para "@"
+	para "ばしょは"
+	line "@"
 	text_ram wStringBuffer5
-	text "!"
-	line "Don't try to run!"
+	text "よ！"
+	cont "にげるきじゃないでしょ"
 	done

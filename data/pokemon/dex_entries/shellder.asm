@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
-	dw 100, 90 ; height, weight
+	db "にまいがい@" ; species name
+	dw 3, 40 ; height (dm), weight (hg)
 
-	db   "Clamping on to an"
-	next "opponent reveals"
-	next "its vulnerable"
+	db   "からであいてをはさむと"
+	next "じぶんのじゃくてんもさらす"
+	next "ことになるので "
 
-	page "parts, so it uses"
-	next "this move only as"
-	next "a last resort.@"
+	page "もうにげみちのない"
+	next "さいごのてだんとして"
+	next "しかつかわない。@"

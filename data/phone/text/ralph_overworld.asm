@@ -1,58 +1,52 @@
 RalphAskNumber1Text:
-	text "Don't young people"
-	line "fish anymore?"
+	text "いまどきのわかものは"
+	line "つりをしないのか？"
 
-	para "I've seen rare"
-	line "#MON while I've"
-	cont "been fishing…"
+	para "つりをしているとたまに"
+	line "めずらしいポケモンが…"
 
-	para "You young people"
-	line "like that, right?"
+	para "わかものはこういうの"
+	line "がすきなんだろ？"
 
-	para "Want to trade"
-	line "phone numbers?"
-
-	para "I'll let you know"
-	line "if I see anything."
+	para "ばんごうをこうかん"
+	line "しないか？みつけたら"
+	cont "おしえてやるぞ。"
 	done
 
 RalphAskNumber2Text:
-	text "Hm? So you do want"
-	line "me to phone if I"
-	cont "see rare #MON?"
+	text "ん？めずらしいのが"
+	line "でたらでんわして"
+	cont "ほしいんだろ？"
 	done
 
 RalphNumberAcceptedText:
-	text "Yep, phone if I"
-	line "see rare #MON."
+	text "よし めずらしいのを"
+	line "みつけたられんらく"
 
-	para "Don't worry, I"
-	line "won't forget!"
+	para "してやるからな。"
+	line "わすれないぞ！"
 	done
 
 RalphNumberDeclinedText:
-	text "Oh…"
-	line "My own kids won't"
+	text "おお……じぶんの"
+	line "こどもにもばんごう"
+	cont "おしえてもらえんのに…"
 
-	para "even give me their"
-	line "phone numbers…"
-
-	para "Is that how young"
-	line "people are today?"
+	para "いまどきのわかものは"
+	line "みんなこうなのか？"
 	done
 
 RalphPhoneFullText:
-	text "Your phone's"
-	line "memory is full."
+	text "いっぱいみたいだな。"
 
-	para "It seems that"
-	line "young people all"
-	cont "have #GEAR."
+	para "いまどきはみんな"
+	line "ポケギアをもっている"
+	cont "んだな。"
 	done
 
 RalphRematchText:
-	text "Hey, kid!"
+	text "よお ぼうず！"
 
-	para "No losing for me"
-	line "this day!"
+	para "きょうはまけないぞ！"
+	line "いくぞ！"
 	done

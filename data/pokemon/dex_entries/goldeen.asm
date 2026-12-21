@@ -1,10 +1,10 @@
-	db "GOLDFISH@" ; species name
-	dw 200, 330 ; height, weight
+	db "きんぎょ@" ; species name
+	dw 6, 150 ; height (dm), weight (hg)
 
-	db   "During spawning"
-	next "season, they swim"
-	next "gracefully in the"
+	db   "さんらんのきせつには"
+	next "みずのなかを"
+	next "ゆうがにおよいで"
 
-	page "water, searching"
-	next "for their perfect"
-	next "mate.@"
+	page "じぶんにあった"
+	next "パートナーを"
+	next "さがしまわるのだ。@"

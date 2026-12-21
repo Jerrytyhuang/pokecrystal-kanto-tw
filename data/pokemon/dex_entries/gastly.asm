@@ -1,10 +1,10 @@
-	db "GAS@" ; species name
-	dw 403, 2 ; height, weight
+	db "ガスじょう@" ; species name
+	dw 13, 1 ; height (dm), weight (hg)
 
-	db   "It wraps its op-"
-	next "ponent in its gas-"
-	next "like body, slowly"
+	db   "ガスじょうのからだで"
+	next "あいてをつつみこみ"
+	next "ひふからどくを"
 
-	page "weakening its prey"
-	next "by poisoning it"
-	next "through the skin.@"
+	page "じわじわしみこませ"
+	next "えもののたいりょくを"
+	next "うばっていくのだ。@"

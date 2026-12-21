@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 207, 70 ; height, weight
+	db "わたくさ@" ; species name
+	dw 8, 30 ; height (dm), weight (hg)
 
-	db   "Even in the fierc-"
-	next "est wind, it can"
-	next "control its fluff"
+	db   "どんなにはげしい"
+	next "かぜのなかでも"
+	next "わたげをじゆうに"
 
-	page "to make its way to"
-	next "any place in the"
-	next "world it wants.@"
+	page "あやつって"
+	next "せかいじゅうの"
+	next "すきなところへいく。@"

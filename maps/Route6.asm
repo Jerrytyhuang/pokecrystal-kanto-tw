@@ -37,56 +37,50 @@ Route6UndergroundPathSign:
 	jumptext Route6UndergroundPathSignText
 
 Route6PokefanMText:
-	text "The road is closed"
-	line "until the problem"
-
-	para "at the POWER PLANT"
-	line "is solved."
+	text "はつでんしょのもんだ"
+	line "いがかたづくまで"
+	cont "つうこうどめだぞ。"
 	done
 
 Route6UndergroundPathSignText:
-	text "UNDERGROUND PATH"
+	text "ちかつうろ"
 
-	para "CERULEAN CITY -"
-	line "VERMILION CITY"
+	para "ハナダー"
+	line "クチバ"
 	done
 
 PokefanmRexSeenText:
-	text "My PHANPY is the"
-	line "cutest in the"
-	cont "world."
+	text "ぼくのゴマゾウは"
+	line "せかいいちかわいい！"
 	done
 
 PokefanmRexBeatenText:
-	text "My PHANPY!"
+	text "ぼくのゴマゾウ！"
 	done
 
 PokefanmRexAfterBattleText:
-	text "Look how adorable"
-	line "my PHANPY acts!"
+	text "みてみてゴマゾウの"
+	line "かわいさ！"
 
-	para "Isn't it cute"
-	line "enough to make"
-	cont "your heart melt?"
+	para "とろけそうでしょ？"
+	line "ほんとうに！"
 	done
 
 PokefanmAllanSeenText:
-	text "My TEDDIURSA is"
-	line "the cutest in the"
-	cont "world."
+	text "ぼくのヒメグマは"
+	line "せかいいちかわいい！"
 	done
 
 PokefanmAllanBeatenText:
-	text "My TEDDIURSA!"
+	text "ぼくのヒメグマ！"
 	done
 
 PokefanmAllanAfterBattleText:
-	text "Look how adorable"
-	line "my TEDDIURSA acts!"
+	text "みてみてヒメグマの"
+	line "かわいさ！"
 
-	para "Isn't it cute"
-	line "enough to make"
-	cont "your heart melt?"
+	para "とろけそうでしょ？"
+	line "ほんとうに！"
 	done
 
 Route6_MapEvents:

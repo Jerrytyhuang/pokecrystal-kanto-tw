@@ -23,38 +23,33 @@ CeruleanBadgeHouseG1ManScript:
 
 
 CeruleanBadgeHouseG1IntroText:
-	text "#MON BADGEs are"
-	line "owned only by"
-	cont "skilled trainers."
-	para "I see you have at"
-	line "least one."
-	para "Those BADGEs have"
-	line "amazing secrets!"
+	text "つよいトレーナーだけが"
+	line "ポケモンバッジを"
+	cont "もてるのさ。"
+	para "ひとつは もってるな。"
+	para "バッジにはおどろくべき"
+	line "ひみつが あるのさ！"
 	done
 
 CeruleanBadgeHouseG1BoulderText:
-	text "BOULDERBADGE: The"
-	line "ATTACK of all"
-	cont "#MON increases"
-	cont "a little bit."
-	para "It also lets you"
-	line "use FLASH any time"
-	cont "you desire."
+	text "グレーバッジ：みんなの"
+	line "こうげきが すこし"
+	cont "。"
+	para "フラッシュも いつでも"
+	line "つかえるようになるぞ。"
 	done
 
 CeruleanBadgeHouseG1CascadeText:
-	text "CASCADEBADGE:"
-	line "#MON up to L30"
-	cont "will obey you."
-	para "It also lets you"
-	line "use CUT outside of"
-	cont "battle."
+	text "ブルーバッジ：レベル30まで"
+	line "の ポケモンが いうこと"
+	cont "を きくように なるぞ。"
+	para "いあいぎりも そとで"
+	line "つかえるようになるぞ。"
 	done
 
 CeruleanBadgeHouseG1VisitText:
-	text "Come visit me any"
-	line "time you wish to"
-	cont "hear about BADGEs."
+	text "ほかの バッジのことも"
+	line "また ききにおいで。"
 	done
 CeruleanBadgeHouseEra1_MapEvents:
 	db 0, 0 ; filler

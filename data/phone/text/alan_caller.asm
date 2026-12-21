@@ -1,98 +1,91 @@
 AlanGettingStrongerText:
-	text "My @"
+	text "ぼくの@"
 	text_ram wStringBuffer4
-	text "'s"
-	line "getting stronger,"
+	text_start
+	line "つよくなったんだ"
 
-	para "exactly as I"
-	line "calculated!"
+	para "すべてぼくのけいさん"
+	line "どおりさ！"
 	done
 
 AlanDefeatedMonText:
-	text "By the way, we"
-	line "knocked out a wild"
+	text "そういえばせんじつ"
+	line "やせいの"
 
 	para "@"
 	text_ram wStringBuffer4
-	text " just"
-	line "the other day."
+	text "。"
 
-	para "Studying up in"
-	line "advance worked!"
+	para "よしゅうしておいて"
+	line "よかったよ！"
 	done
 
 AlanLostAMonText:
-	text "By the way, a wild"
-	line "@"
+	text "そういえばきのう"
+	line "やせいの@"
 	text_ram wStringBuffer4
-	text " escaped"
-	cont "on me yesterday."
+	text_start
+	cont "ににげられちゃった"
 
-	para "A computational"
-	line "error on my part…"
+	para "これはけいさんちがい"
+	line "だったよ……"
 	done
 
 AlanBattleRematchText:
-	text "I've studied quite"
-	line "a bit since then,"
+	text "あれからたくさん"
+	line "ほんをよんでじつりょく"
+	cont "もあがったんだ！"
 
-	para "and I've gotten a"
-	line "lot better!"
-
-	para "I'm hanging out on"
+	para "いまぼくは"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "Can you come down"
-	line "for a battle?"
+	para "ぼくといっしょに"
+	line "しょうぶしないかい？"
 	done
 
 AlanHangUpText:
-	text "See you later!"
+	text "じゃあまたね！"
 	done
 
 AlanFoundItemText:
-	text "Hehehe, I picked"
-	line "up something nice!"
+	text "へへへ すてきな"
+	line "ものをひろったんだ！"
 
-	para "You can have it!"
-	line "Why don't you come"
-
-	para "to @"
+	para "きみにあげるよ！"
+	line "よかったら@"
 	text_ram wStringBuffer5
 	text_start
-	line "and pick it up?"
+	cont "までとりにこない？"
 	done
 
 AlanHaventPickedUpAnythingText:
-	text "I haven't picked"
-	line "up anything yet."
+	text "まだなにもひろえて"
+	line "ないんだよね。"
 
-	para "I'll call you if I"
-	line "find something."
+	para "みつけたらまた"
+	line "でんわするよ。"
 	done
 
 AlanReminderText:
-	text "If we don't battle"
-	line "soon, I'll forget"
-	cont "my strategy!"
+	text "はやくしょうぶ"
+	line "しないとせんじゅつを"
+	cont "！"
 
-	para "I'm waiting on"
-	line "@"
+	para "わすれちゃうよ！@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるからね！"
 	done
 
 AlanComePickUpGiftText:
-	text "I have to do my"
-	line "homework, so can"
+	text "しゅくだいもあるし"
+	line "すぐにとりにきて"
+	cont "？"
 
-	para "you come get your"
-	line "gift right away?"
-
-	para "I'm waiting on"
-	line "@"
+	para "もらえる？@"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "でまってるからね！"
 	done

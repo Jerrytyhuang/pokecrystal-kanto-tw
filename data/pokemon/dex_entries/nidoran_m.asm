@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 108, 200 ; height, weight
+	db "どくばり@" ; species name
+	dw 5, 90 ; height (dm), weight (hg)
 
-	db   "It constantly"
-	next "moves its large"
-	next "ears in many"
+	db   "まわりのきけんをいちはやく"
+	next "さっちするため "
+	next "おおきなみみをいつも"
 
-	page "directions in"
-	next "order to detect"
-	next "danger right away.@"
+	page "あちこちにうごかして"
+	next "あたりのものおとを"
+	next "ききわけている。@"

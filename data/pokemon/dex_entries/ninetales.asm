@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 307, 440 ; height, weight
+	db "きつね@" ; species name
+	dw 11, 199 ; height (dm), weight (hg)
 
-	db   "It is said to live"
-	next "a thousand years,"
-	next "and each of its"
+	db   "せんねんいきるといわれ "
+	next "その1ぽん1ぽんのしっぽに"
+	next "ふしぎであながちからな"
 
-	page "tails is loaded"
-	next "with supernatural"
-	next "powers.@"
+	page "じんずうちからがやどっている"
+	next "とむかしからのいいつたえで"
+	next "かたられている。@"

@@ -8,14 +8,14 @@ ChrisNameMenuHeader:
 .MaleNames:
 	db STATICMENU_CURSOR | STATICMENU_PLACE_TITLE | STATICMENU_DISABLE_B ; flags
 	db 5 ; items
-	db "NEW NAME@"
+	db "じぶんで@"
 MalePlayerNameArray:
-	db "RED@"
-	db "ASH@"
-	db "JACK@"
-	db "CHRIS@"
+	db "レッド@"
+	db "サトシ@"
+	db "ヒビキ@"
+	db "タケル@"
 	db 2 ; title indent
-	db " NAME @" ; title
+	db " なまえ @" ; title
 
 KrisNameMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -27,14 +27,14 @@ KrisNameMenuHeader:
 .FemaleNames:
 	db STATICMENU_CURSOR | STATICMENU_PLACE_TITLE | STATICMENU_DISABLE_B ; flags
 	db 5 ; items
-	db "NEW NAME@"
+	db "じぶんで@"
 FemalePlayerNameArray:
-	db "LEAF@"
-	db "GREEN@"
-	db "AMANDA@"
-	db "KRIS@"
+	db "リーフ@"
+	db "クリス@"
+	db "コトネ@"
+	db "ハルカ@"
 	db 2 ; title indent
-	db " NAME @" ; title
+	db " なまえ @" ; title
 
 RivalNameMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -46,11 +46,11 @@ RivalNameMenuHeader:
 .Names:
 	db STATICMENU_CURSOR | STATICMENU_PLACE_TITLE | STATICMENU_DISABLE_B ; flags
 	db 5 ; items
-	db "NEW NAME@"
+	db "じぶんで@"
 RivalNameArray:
-	db "BLUE@"
-	db "GARY@"
-	db "JOHN@"
-	db "KAZ@"
+	db "シゲル@"
+	db "ブルー@"
+	db "シルバ@"
+	db "カズ@"
 	db 2 ; title indent
-	db " NAME @" ; title
+	db " なまえ @" ; title

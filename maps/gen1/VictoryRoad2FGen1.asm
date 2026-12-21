@@ -140,90 +140,88 @@ VR2FG1GuardSpec:
 	itemball GUARD_SPEC
 
 VR2FG1MoltresText:
-	text "Gyaoo!"
+	text "ガオー！"
 	done
 
 TrainerVR2FG1ASeenText:
-	text "VICTORY ROAD is"
-	line "the final test"
-	cont "for trainers!"
+	text "チャンピオンロードは"
+	line "トレーナーの"
+	cont "さいごの しれんだ！"
 	done
 
 TrainerVR2FG1ABeatenText:
-	text "Aiyah!"
+	text "あっ！"
 	done
 
 TrainerVR2FG1AAfterText:
-	text "If you get stuck,"
-	line "try moving some"
-	cont "boulders around!"
+	text "ゆきづまったら"
+	line "ちかくの おおきないわを"
+	cont "おして みろよ！"
 	done
 
 TrainerVR2FG1BSeenText:
-	text "Ah, so you wish"
-	line "to challenge the"
-	cont "ELITE FOUR?"
+	text "ふむ してんのうに"
+	line "いどむ きか？"
 	done
 
 TrainerVR2FG1BBeatenText:
-	text "You"
-	line "got me!"
+	text "やられた"
+	line "よ！"
 	done
 
 TrainerVR2FG1BAfterText:
-	text "<RIVAL> also came"
-	line "through here!"
+	text "<RIVAL>も"
+	line "ここを とおったぞ！"
 	done
 
 TrainerVR2FG1CSeenText:
-	text "Come on! I'll"
-	line "whip you!"
+	text "さあ こい！"
+	line "ビシッと"
+	cont "きたえて やる！"
 	done
 
 TrainerVR2FG1CBeatenText:
-	text "I got"
-	line "whipped!"
+	text "やられ"
+	line "ちまった！"
 	done
 
 TrainerVR2FG1CAfterText:
-	text "You earned the"
-	line "right to be on"
-	cont "VICTORY ROAD!"
+	text "チャンピオンロードを"
+	line "あるく しかくが"
+	cont "あるな！"
 	done
 
 TrainerVR2FG1DSeenText:
-	text "If you can get"
-	line "through here, you"
-	cont "can go meet the"
-	cont "ELITE FOUR!"
+	text "ここを ぬけられれば"
+	line "してんのうに"
+	cont "あえるぞ！"
 	done
 
 TrainerVR2FG1DBeatenText:
-	text "No!"
-	line "Unbelievable!"
+	text "いやあっ！"
+	line "しんじられない！"
 	done
 
 TrainerVR2FG1DAfterText:
-	text "I can beat you"
-	line "when it comes to"
-	cont "knowledge about"
-	cont "#MON!"
+	text "ポケモンの ちしきなら"
+	line "きみにも"
+	cont "まけないぞ！"
 	done
 
 TrainerVR2FG1ESeenText:
-	text "Is VICTORY ROAD"
-	line "too tough?"
+	text "チャンピオンロードは"
+	line "きびしかったかい？"
 	done
 
 TrainerVR2FG1EBeatenText:
-	text "Well"
-	line "done!"
+	text "よく"
+	line "やったな！"
 	done
 
 TrainerVR2FG1EAfterText:
-	text "Many trainers"
-	line "give up the"
-	cont "challenge here."
+	text "おおくの トレーナーが"
+	line "ここで あきらめて"
+	cont "いったよ。"
 	done
 VictoryRoad2FGen1_MapEvents:
 	db 0, 0 ; filler

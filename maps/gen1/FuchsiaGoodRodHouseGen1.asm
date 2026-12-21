@@ -37,35 +37,29 @@ FuchsiaGoodRodG1FishingGuruScript:
 
 
 FuchsiaGoodRodG1AskText:
-	text "I'm the FISHING"
-	line "GURU's older"
-	cont "brother!"
-	para "I simply Looove"
-	line "fishing!"
-	para "Do you like to"
-	line "fish?"
+	text "わしはつりめいじんの"
+	line "あになんじゃ！"
+	para "つりがもうだいーすき"
+	line "でのう！"
+	para "きみはつりずきかい？"
 	done
 
 FuchsiaGoodRodG1YesText:
-	text "Grand! I like"
-	line "your style!"
-	para "Take this and"
-	line "fish, young one!"
-	para "<PLAYER> received"
-	line "a "
-	cont "!"
+	text "よしよし！きがあい"
+	line "そうじゃのう！"
+	para "これをもっていけ "
+	line "わかものよ！"
 	done
 
 FuchsiaGoodRodG1NoText:
-	text "Oh... That's so"
-	line "disappointing..."
+	text "おお……"
+	line "それはちょっと"
+	cont "がっかりじゃのう……"
 	done
 
 FuchsiaGoodRodG1AfterText:
-	text "Hello there,"
-	line "<PLAYER>!"
-	para "How are the fish"
-	line "biting?"
+	text "やあ <PLAYER>！"
+	para "つれとるかい？"
 	done
 FuchsiaGoodRodHouseGen1_MapEvents:
 	db 0, 0 ; filler

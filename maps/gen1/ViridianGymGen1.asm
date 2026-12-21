@@ -351,264 +351,260 @@ ViridianGymG1Revive:
 
 
 TrainerViridianGymG1ASeenText:
-	text "Heh! You must be"
-	line "running out of"
-	cont "steam by now!"
+	text "へい！"
+	line "そろそろいきぎれ"
+	cont "してきたろ！"
 	done
 
 TrainerViridianGymG1ABeatenText:
-	text "I ran out"
-	line "of gas!"
+	text "こっちが"
+	line "いきぎれだ！"
 	done
 
 TrainerViridianGymG1AAfterText:
-	text "You need power to"
-	line "keep up with our"
-	cont "GYM LEADER!"
+	text "ここのリーダーに"
+	line "ついていくには"
+	cont "じつちからがいるぜ！"
 	done
 
 TrainerViridianGymG1BSeenText:
-	text "Rrrroar! I'm"
-	line "working myself"
-	cont "into a rage!"
+	text "うおおおお！"
+	line "いかりにひを"
+	cont "つけてやる！"
 	done
 
 TrainerViridianGymG1BBeatenText:
-	text "Wargh!"
+	text "うわあ！"
 	done
 
 TrainerViridianGymG1BAfterText:
-	text "I'm still not"
-	line "worthy!"
+	text "まだまだ"
+	line "みじゅくだな！"
 	done
 
 TrainerViridianGymG1CSeenText:
-	text "#MON and I, we"
-	line "make wonderful"
-	cont "music together!"
+	text "ポケモンといっしょに"
+	line "すばらしいおんがくを"
+	cont "かなでてるのさ！"
 	done
 
 TrainerViridianGymG1CBeatenText:
-	text "You are in"
-	line "perfect harmony!"
+	text "きみたちさいこうの"
+	line "ハーモニーだな！"
 	done
 
 TrainerViridianGymG1CAfterText:
-	text "Do you know the"
-	line "identity of our"
-	cont "GYM LEADER?"
+	text "ここのリーダーの"
+	line "せいからだを"
+	cont "しってるかい？"
 	done
 
 TrainerViridianGymG1DSeenText:
-	text "Karate is the"
-	line "ultimate form of"
-	cont "martial arts!"
+	text "そらては"
+	line "ぶじゅつの"
+	cont "きわみだ！"
 	done
 
 TrainerViridianGymG1DBeatenText:
-	text "Atcho!"
+	text "アチャー！"
 	done
 
 TrainerViridianGymG1DAfterText:
-	text "If my #MON"
-	line "were as good at"
-	cont "Karate as I..."
+	text "わたしのポケモンも"
+	line "わたしぐらいそらてが"
+	cont "できればな……"
 	done
 
 TrainerViridianGymG1ESeenText:
-	text "The truly"
-	line "talented win with"
-	cont "style!"
+	text "ほんとうのてんさいは"
+	line "かれいに"
+	cont "しょうりするのだ！"
 	done
 
 TrainerViridianGymG1EBeatenText:
-	text "I lost"
-	line "my grip!"
+	text "しくじった"
+	line "か！"
 	done
 
 TrainerViridianGymG1EAfterText:
-	text "The LEADER will"
-	line "scold me!"
+	text "ボスにおこられる！"
 	done
 
 TrainerViridianGymG1FSeenText:
-	text "I'm the KARATE"
-	line "KING! Your fate"
-	cont "rests with me!"
+	text "おれはそらておうだ！"
+	line "おまえのうんめいは"
+	cont "おれのてのなかだ！"
 	done
 
 TrainerViridianGymG1FBeatenText:
-	text "Ayah!"
+	text "あちょー！"
 	done
 
 TrainerViridianGymG1FAfterText:
-	text "#MON LEAGUE?"
-	line "You? Don't get"
-	cont "cocky!"
+	text "ポケモンリーグだと？"
+	line "おまえごときが？"
+	cont "ちょうしにのるな！"
 	done
 
 TrainerViridianGymG1GSeenText:
-	text "Your #MON will"
-	line "cower at the"
-	cont "crack of my whip!"
+	text "ムチがなれば"
+	line "おまえのポケモンも"
+	cont "ふるえあがるぞ！"
 	done
 
 TrainerViridianGymG1GBeatenText:
-	text "Yowch!"
-	line "Whiplash!"
+	text "イタッ！"
+	line "はねかえってきた！"
 	done
 
 TrainerViridianGymG1GAfterText:
-	text "Wait! I was just"
-	line "careless!"
+	text "まて！"
+	line "ちょっとゆだん"
+	cont "しただけだ！"
 	done
 
 TrainerViridianGymG1HSeenText:
-	text "VIRIDIAN GYM was"
-	line "closed for a long"
-	cont "time, but now our"
-	cont "LEADER is back!"
+	text "トキワジムはながく"
+	line "しまっていたが"
+	cont "ついにリーダーが"
+	cont "もどってきたぞ！"
 	done
 
 TrainerViridianGymG1HBeatenText:
-	text "I was beaten?"
+	text "まけたのか？"
 	done
 
 TrainerViridianGymG1HAfterText:
-	text "You can go onto"
-	line "#MON LEAGUE"
-	cont "only by defeating"
-	cont "our GYM LEADER!"
+	text "ここのリーダーを"
+	line "たおしたものだけが"
+	cont "ポケモンリーグへ"
+	cont "すすめるんだ！"
 	done
 
 ViridianGymG1GiovanniIntroText:
-	text "GIOVANNI: Fwaha-"
-	line "haha! This is my"
-	cont "hideout!"
-	para "I planned to"
-	line "resurrect TEAM"
-	cont "ROCKET here!"
-	para "But, you have"
-	line "caught me again!"
-	cont "So be it!"
-	para "This time, I'm"
-	line "not holding back!"
-	para "Once more, you"
-	line "shall face"
-	cont "GIOVANNI, the"
-	cont "greatest trainer!"
+	text "サカキ:ファハハハ！"
+	line "ここが"
+	cont "わたくしのアジトだ！"
+	para "ここでロケットだんを"
+	line "ふたたびふっかつさせる"
+	cont "つもりだった！"
+	para "またしても"
+	line "みつけられたか！"
+	cont "まあいい！"
+	para "こんどはてかげん"
+	line "しないぞ！"
+	para "もういちど"
+	line "さいきょうのトレーナー"
+	cont "サカキがあいてだ！"
 	done
 
 ViridianGymG1GiovanniWinText:
-	text "Ha! That was a"
-	line "truly intense"
-	cont "fight!"
-	para "You have won!"
-	line "As proof, here is"
-	cont "the EARTHBADGE!"
+	text "ハッ！"
+	line "すさまじい"
+	cont "たたかいだったな！"
+	para "きみのかちだ！"
+	line "そのあかしに"
+	cont "グリーンバッジだ！"
 	prompt
 
 ViridianGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "the EARTHBADGE!"
+	text "<PLAYER>は"
+	line "グリーンバッジをえた"
 	done
 
 ViridianGymG1BadgeInfoText:
-	text "The EARTHBADGE"
-	line "makes #MON of"
-	cont "any level obey!"
-	para "It is evidence of"
-	line "your mastery as a"
-	cont "#MON trainer!"
-	para "With it, you can"
-	line "enter the #MON"
-	cont "LEAGUE!"
+	text "グリーンバッジで"
+	line "どんなレベルの"
+	cont "ポケモンも"
+	cont "いうことをきくぞ！"
+	para "それはきみが"
+	line "トレーナーとして"
+	cont "つよくなったあかしだ！"
+	para "これでポケモンリーグ"
+	line "へちょうせんできる！"
 	done
 
 ViridianGymG1TakeThisText:
-	text "It is my gift for"
-	line "your #MON"
-	cont "LEAGUE challenge!"
+	text "ポケモンリーグへの"
+	line "ちょうせんのきねんに"
+	cont "これをおくろう！"
 	done
 
 ViridianGymG1TMExplanationText:
-	text "TM27 is RETURN!"
-	para "The more your"
-	line "#MON likes you,"
-	cont "the stronger it"
-	cont "gets!"
-	para "I kept it from"
-	line "when I ran this"
-	cont "GYM long ago..."
+	text "わざマシン27は"
+	line "おんがえしだ！"
+	para "ポケモンがなつくほど"
+	line "いちからがあがるぞ！"
+	para "ずっとむかしこのジムを"
+	line "しきっていたころから"
+	cont "もっていたものだ…"
 	done
 
 ViridianGymG1NoRoomText:
-	text "You do not have"
-	line "space for this!"
+	text "これいじょう"
+	line "もてないようだな！"
 	done
 
 ViridianGymG1FarewellText:
-	text "Having lost, I"
-	line "cannot face my"
-	cont "underlings!"
-	para "TEAM ROCKET is"
-	line "finished forever!"
-	para "I will dedicate"
-	line "my life to the"
-	cont "study of #MON!"
-	para "Let us meet again"
-	line "some day!"
-	cont "Farewell!"
+	text "まけたわたくしに"
+	line "ぶかへあわせるかおは"
+	cont "もうない！"
+	para "ロケットだんは"
+	line "えいえんにかいさんだ！"
+	para "のこりのじんせいは"
+	line "ポケモンのけんきゅうに"
+	cont "ささげるとしよう！"
+	para "またあうひまで！"
+	line "さらばだ！"
 	done
 
 ViridianGymG1RematchAskText:
-	text "GIOVANNI: ..."
-	line "So it's you."
-	para "Do you wish to"
-	line "battle me again?"
+	text "サカキ:……きみか。"
+	para "またわたくしと"
+	line "てあわせしたいのか？"
 	done
 
 ViridianGymG1RematchAcceptText:
-	text "Very well! I'll"
-	line "take you on one"
-	cont "more time!"
+	text "いいだろう！"
+	line "もういちど"
+	cont "あいてになってやろう！"
 	done
 
 ViridianGymG1RematchWinText:
-	text "Heh... You truly"
-	line "are a formidable"
-	cont "trainer."
+	text "フッ……"
+	line "やはりきみは"
+	cont "ほんもののきょうしゃだな。"
 	prompt
 
 ViridianGymG1RematchAfterText:
-	text "Even I must"
-	line "acknowledge your"
-	cont "strength."
+	text "きみのじつちからは"
+	line "わたくしもみとめざるを"
+	cont "えないようだ。"
 	done
 
 ViridianGymG1RematchNoText:
-	text "I see. Then go."
+	text "そうか。"
+	line "ならいくがいい。"
 	done
 
 ViridianGymG1GuideText:
-	text "Yo! Champ in"
-	line "making!"
-	para "Even I don't know"
-	line "VIRIDIAN LEADER's"
-	cont "identity!"
-	para "This will be the"
-	line "toughest of all"
-	cont "the GYM LEADERs!"
-	para "I heard that the"
-	line "trainers here"
-	cont "like ground-type"
-	cont "#MON!"
+	text "おーす！みらいのおうじゃ！"
+	para "トキワのリーダーの"
+	line "せいからだは"
+	cont "おれもしらないんだ！"
+	para "ぜんリーダーのなかで"
+	line "いちばんてごわい"
+	cont "あいてにちがいないぜ！"
+	para "ここのトレーナーは"
+	line "みんなじめんタイプ"
+	cont "のポケモンが"
+	cont "すきらしいぜ！"
 	done
 
 ViridianGymG1GuideWonText:
-	text "Blow me away!"
-	line "GIOVANNI was the"
-	cont "GYM LEADER here?"
+	text "たまげたなあ！"
+	line "サカキがここの"
+	cont "リーダーだったのか？"
 	done
 ViridianGymGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 311, 550 ; height, weight
+	db "ドラゴン@" ; species name
+	dw 12, 250 ; height (dm), weight (hg)
 
-	db   "The male raises"
-	next "the young. If it"
-	next "is approached, it"
+	db   "うまれたばかりの"
+	next "こどもをオスがそだてる。"
+	next "だれかがうっかり"
 
-	page "uses its toxic"
-	next "spikes to fend off"
-	next "the intruder.@"
+	page "ちかづこうとすると "
+	next "からだのどくトゲで"
+	next "おいはらってしまう。@"

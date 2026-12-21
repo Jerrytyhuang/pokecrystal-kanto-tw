@@ -53,7 +53,7 @@ VioletPokecenter1F_ElmsAideScript:
 	end
 
 .eggname
-	db "EGG@"
+	db "タマゴ@"
 
 .AideGivesEgg:
 	jumpstd ReceiveTogepiEggScript
@@ -104,113 +104,93 @@ MovementData_AideFinishesLeavingPokecenter:
 	step_end
 
 VioletPokecenterElmsAideFavorText:
-	text "<PLAY_G>, long"
-	line "time, no see."
-
-	para "PROF.ELM asked me"
-	line "to find you."
-
-	para "He has another"
-	line "favor to ask."
-
-	para "Would you take the"
-	line "#MON EGG?"
+	text "<PLAY_G> "
+	line "ひさしぶりです。"
+	para "ウツギはかせにたのまれ"
+	line "てきました。"
+	para "もうひとつおねがい"
+	line "があるそうです。"
+	para "このタマゴをもって"
+	line "いってくれませんか？"
 	done
 
 VioletPokecenterElmsAideGiveEggText:
-	text "We discovered that"
-	line "a #MON will not"
-
-	para "hatch until it"
-	line "grows in the EGG."
-
-	para "It also has to be"
-	line "with other active"
-	cont "#MON to hatch."
-
-	para "<PLAY_G>, you're"
-	line "the only person"
-	cont "we can rely on."
-
-	para "Please call PROF."
-	line "ELM when that EGG"
-	cont "hatches!"
+	text "ポケモンはタマゴで"
+	line "そだってから"
+	cont "かえるらしいです。"
+	para "げんきなポケモンと"
+	line "いっしょにいることが"
+	cont "だいじだそうで。"
+	para "<PLAY_G> "
+	line "たよれるのは"
+	cont "きみだけです。"
+	para "かえったらウツギはかせ"
+	line "にでんわしてね！"
+	cont "おっと "
 	done
 
 VioletCityElmsAideFullPartyText:
-	text "Oh, no. You can't"
-	line "carry any more"
-	cont "#MON with you."
-
-	para "I'll wait here"
-	line "while you make"
-	cont "room for the EGG."
+	text "もうこれいじょう"
+	line "もてないみたいですね"
+	cont "ここであけてくれるの"
+	para "をまっていますから。"
+	line "で でも……"
+	cont "ウツギはかせがたのむ"
 	done
 
 VioletPokecenterElmsAideRefuseText:
-	text "B-but… PROF.ELM"
-	line "asked for you…"
+	text "のはきみだけで……"
+	line "このタマゴを"
+	cont "もっていきますか？"
 	done
 
 VioletPokecenterElmsAideAskEggText:
-	text "<PLAY_G>, will you"
-	line "take the EGG?"
+	text "<PLAY_G> "
+	line "とおくのともだちと"
+	cont "つうしんたいせん"
 	done
 
 VioletPokecenterFarawayLinkText: ; unreferenced
-	text "I've been thinking"
-	line "it'd be great to"
-
-	para "be able to link up"
-	line "and battle with my"
-
-	para "friends who live"
-	line "far away."
+	text "できたらいいのにと"
+	line "おもっていたんだ。"
+	cont "いまタンバのともだち"
+	cont "とたいせんしたよ。"
 	done
 
 VioletPokecenterMobileAdapterText: ; unreferenced
-	text "I just battled a"
-	line "friend in CIANWOOD"
-	cont "over a link."
-
-	para "If you connect a"
-	line "MOBILE ADAPTER,"
-
-	para "you can link with"
-	line "a friend far away."
+	text "モバイルアダプタが"
+	line "あればとおくの"
+	para "ともだちとも"
+	line "つながるんだね。"
+	cont "パソコンのあずかり"
+	cont "システムは"
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "A guy named BILL"
-	line "made the #MON"
-	cont "PC storage system."
+	text "マサキってひとが"
+	line "つくったんだって。"
+	cont "ちょっとまえに"
+	cont "ロケットだんがカントー"
 	done
 
 VioletPokecenter1FGentlemanText:
-	text "It was around"
-	line "three years ago."
-
-	para "TEAM ROCKET was up"
-	line "to no good with"
-	cont "#MON."
-
-	para "But justice pre-"
-	line "vailed--a young"
-	cont "kid broke 'em up."
+	text "でわるいことを"
+	line "していたらしい。"
+	cont "でもせいぎがかった。"
+	cont "ひとりのしょうねんが"
+	para "たおしたんだって。"
+	line "ポケモンはかしこい。"
+	cont "そんけいできない"
 	done
 
 VioletPokecenter1FYoungsterText:
-	text "#MON are smart."
-	line "They won't obey a"
-
-	para "trainer they don't"
-	line "respect."
-
-	para "Without the right"
-	line "GYM BADGES, they"
-
-	para "will just do as"
-	line "they please."
+	text "トレーナーには"
+	line "したがわないんだ。"
+	cont "ジムバッジがないと"
+	cont "いうことを"
+	para "きかないぞ。"
+	line "ちゃんとあつめよう。"
+	cont "がんばれよ！"
 	done
 
 VioletPokecenter1F_MapEvents:

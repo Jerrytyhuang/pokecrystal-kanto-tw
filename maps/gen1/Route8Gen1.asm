@@ -58,157 +58,148 @@ Route8G1UndergroundSign:
 	jumptext Route8G1UndergroundSignText
 
 TrainerRoute8G1SuperNerdASeenText:
-	text "You look good at"
-	line "#MON, but how's"
-	cont "your chem?"
+	text "きみのポケモン"
+	line "つよそうだけど"
+	cont "かがくはどうかな？"
 	done
 
 TrainerRoute8G1SuperNerdABeatenText:
-	text "Ow!"
-	line "Meltdown!"
+	text "うわっ！"
+	line "メルトダウンだ！"
 	done
 
 TrainerRoute8G1SuperNerdAAfterText:
-	text "I am better at"
-	line "school than this!"
+	text "バトルより"
+	line "べんきょうのほうがとくいさ！"
 	done
 
 TrainerRoute8G1GamblerASeenText:
-	text "All right! Let's"
-	line "roll the dice!"
+	text "よし！"
+	line "サイコロしょうぶだ！"
 	done
 
 TrainerRoute8G1GamblerABeatenText:
-	text "Drat!"
-	line "Came up short!"
+	text "くそっ！"
+	line "めがあしりない！"
 	done
 
 TrainerRoute8G1GamblerAAfterText:
-	text "Lady Luck's not"
-	line "with me today!"
+	text "きょうはうんのめがみが"
+	line "ほほえんでくれない！"
 	done
 
 TrainerRoute8G1SuperNerdBSeenText:
-	text "You need strategy"
-	line "to win at this!"
+	text "かつためには"
+	line "さくせんがひつようなの！"
 	done
 
 TrainerRoute8G1SuperNerdBBeatenText:
-	text "It's"
-	line "not logical!"
+	text "ろんりてき"
+	line "じゃないわ！"
 	done
 
 TrainerRoute8G1SuperNerdBAfterText:
-	text "Go with GRIMER"
-	line "first...and..."
-	cont "...and...then..."
+	text "まずベトベターで……"
+	line "それから……つぎは…"
 	done
 
 TrainerRoute8G1LassASeenText:
-	text "I like NIDORAN, so"
-	line "I collect them!"
+	text "ニドランがだいすきで"
+	line "あつめてるんだ！"
 	done
 
 TrainerRoute8G1LassABeatenText:
-	text "Why? Why??"
+	text "なんで？"
+	line "なんでだよー？"
 	done
 
 TrainerRoute8G1LassAAfterText:
-	text "When #MON grow"
-	line "up they get ugly!"
-	para "They shouldn't"
-	line "evolve!"
+	text "ポケモンっておおきく"
+	line "なるとかわいくない！"
+	para "しんかしないでほしい！"
 	done
 
 TrainerRoute8G1SuperNerdCSeenText:
-	text "School is fun, but"
-	line "so are #MON."
+	text "がっこうもたのしいけど"
+	line "ポケモンもたのしいよ。"
 	done
 
 TrainerRoute8G1SuperNerdCBeatenText:
-	text "I'll"
-	line "stay with school."
+	text "やっぱりべんきょうに"
+	line "しゅうちゅうしようかな。"
 	done
 
 TrainerRoute8G1SuperNerdCAfterText:
-	text "We're stuck here"
-	line "because of the"
-	cont "gates at SAFFRON."
+	text "ヤマブキのゲートで"
+	line "あしとめされてるのよ。"
+	cont "。"
 	done
 
 TrainerRoute8G1LassBSeenText:
-	text "MEOWTH is so cute,"
-	line "meow, meow, meow!"
+	text "ニャースかわいいよ"
+	line "ニャー ニャー！"
 	done
 
 TrainerRoute8G1LassBBeatenText:
-	text "Meow!"
+	text "ニャー！"
 	done
 
 TrainerRoute8G1LassBAfterText:
-	text "I think PIDGEY and"
-	line "RATTATA are cute"
-	cont "too!"
+	text "ポッポやコラッタも"
+	line "かわいいとおもうわ！"
 	done
 
 TrainerRoute8G1LassCSeenText:
-	text "We must look silly"
-	line "standing here like"
-	cont "this!"
+	text "こうしてたってると"
+	line "ちょっとマヌケよね！"
 	done
 
 TrainerRoute8G1LassCBeatenText:
-	text "Look what"
-	line "you did!"
+	text "もう なんてこと"
+	line "してくれたの！"
 	done
 
 TrainerRoute8G1LassCAfterText:
-	text "SAFFRON's gate-"
-	line "keeper won't let"
-	cont "us through."
-	para "He's so mean!"
+	text "ヤマブキのけいびいん"
+	line "とおしてくれないの。"
+	para "いじわるね！"
 	done
 
 TrainerRoute8G1GamblerBSeenText:
-	text "I'm a rambling,"
-	line "gambling dude!"
+	text "おれはさすらいの"
+	line "ギャンブラーさ！"
 	done
 
 TrainerRoute8G1GamblerBBeatenText:
-	text "Missed"
-	line "the big score!"
+	text "おおあたりを"
+	line "のがしたぜ！"
 	done
 
 TrainerRoute8G1GamblerBAfterText:
-	text "Gambling and"
-	line "#MON are like"
-	cont "eating peanuts!"
-	para "Just can't stop!"
+	text "ばくちとポケモンは"
+	line "ピーナッツみたいに"
+	para "やめられないぜ！"
 	done
 
 TrainerRoute8G1LassDSeenText:
-	text "What's a cute,"
-	line "round and fluffy"
-	cont "#MON?"
+	text "まるくてフワフワの"
+	line "ポケモンなあに？"
 	done
 
 TrainerRoute8G1LassDBeatenText:
-	text "Stop!"
-	para "Don't be so mean"
-	line "to my CLEFAIRY!"
+	text "やめて！"
+	para "わたしのピッピに"
+	line "らんぼうしないで！"
 	done
 
 TrainerRoute8G1LassDAfterText:
-	text "I heard that"
-	line "CLEFAIRY evolves"
-	cont "when it's exposed"
-	cont "to a MOON STONE."
+	text "ピッピはつきのいしで"
+	line "しんかするらしいわ。"
 	done
 
 Route8G1UndergroundSignText:
-	text "UNDERGROUND PATH"
-	line "CELADON CITY -"
-	cont "LAVENDER TOWN"
+	text "ちかつうろ"
+	line "タマムシーシオン"
 	done
 Route8Gen1_MapEvents:
 	db 0, 0 ; filler

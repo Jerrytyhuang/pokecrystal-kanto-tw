@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 511, 70 ; height, weight
+	db "ドラゴン@" ; species name
+	dw 18, 33 ; height (dm), weight (hg)
 
-	db   "It sheds many lay-"
-	next "ers of skin as it"
-	next "grows larger. Dur-"
+	db   "おおきくなるたびに"
+	next "なんどもだっぴをする。"
+	next "だっぴのときには"
 
-	page "ing this process,"
-	next "it is protected by"
-	next "a rapid waterfall.@"
+	page "はげしいたきのうらに"
+	next "かくれてよわいからだ"
+	next "をまもっている。@"

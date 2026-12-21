@@ -1,10 +1,10 @@
-	db "OWL@" ; species name
-	dw 204, 470 ; height, weight
+	db "ふくろう@" ; species name
+	dw 7, 212 ; height (dm), weight (hg)
 
-	db   "It begins to hoot"
-	next "at the same time"
-	next "every day. Some"
+	db   "まいにちおなじ"
+	next "きまったじかんに"
+	next "なきはじめる。"
 
-	page "trainers use them"
-	next "in place of"
-	next "clocks.@"
+	page "とけいのかわりに"
+	next "もちあるいている"
+	next "トレーナーもいる。@"

@@ -52,103 +52,97 @@ FuchsiaCityG1PokeCenterSign:
 	jumpstd PokecenterSignScript
 
 FuchsiaCityG1Youngster1ScriptText:
-	text "Did you try the"
-	line "SAFARI GAME? Some"
-	cont "#MON can only"
-	cont "be caught there."
+	text "サファリゲームやった？"
+	line "そこでしかでない"
+	cont "ポケモンも いるよ。"
 	done
 
 FuchsiaCityG1GamblerScriptText:
-	text "SAFARI ZONE has a"
-	line "zoo in front of"
-	cont "the entrance."
-	para "Out back is the"
-	line "SAFARI GAME for"
-	cont "catching #MON."
+	text "サファリゾーンのまえに"
+	line "どうぶつえんがあるんだ。"
+	para "そのうらでポケモンを"
+	line "つかまえる ゲームさ。"
 	done
 
 FuchsiaCityG1ErikScriptText:
-	text "ERIK: Where's"
-	line "SARA? I said I'd"
-	cont "meet her here."
+	text "マコト：サラはどこだ？"
+	line "ここで まつって"
+	cont "やくそく したのにな。"
 	done
 
 FuchsiaCityG1Youngster2ScriptText:
-	text "That item ball in"
-	line "there is really a"
-	cont "#MON."
+	text "あの なかの"
+	line "モンスターボールは"
+	cont "じつはポケモンなんだよ。"
 	done
 
 FuchsiaCityG1PokemonScriptText:
-	text "!"
+	text "！"
 	done
 
 FuchsiaCityG1SignText:
-	text "FUCHSIA CITY"
-	line "Behold! It's"
-	cont "Passion Pink!"
+	text "セキチクシティ"
+	line "みよ！"
+	cont "これが ピンクいろ！"
 	done
 
 FuchsiaCityG1SafariGameSignText:
-	text "SAFARI GAME"
-	line "#MON-U-CATCH!"
+	text "サファリゲーム"
+	line "ポケモンとりほうだい！"
 	done
 
 FuchsiaCityG1WardensHomeSignText:
-	text "SAFARI ZONE"
-	line "WARDEN's HOME"
+	text "サファリゾーン"
+	line "えんちょうの いえ"
 	done
 
 FuchsiaCityG1SafariZoneSignText:
-	text "#MON PARADISE"
-	line "SAFARI ZONE"
+	text "ポケモンの らくえん"
+	line "サファリゾーン"
 	done
 
 FuchsiaCityG1GymSignText:
-	text "FUCHSIA CITY"
-	line "#MON GYM"
-	cont "LEADER: KOGA"
-	para "The Poisonous"
-	line "Ninja Master!"
+	text "セキチクシティ ジム"
+	line "リーダー：キョウ"
+	para "どくのにんじゃマスター！"
 	done
 
 FuchsiaCityG1ChanseySignText:
-	text "Name: CHANSEY"
-	para "Catching one is"
-	line "all up to chance."
+	text "なまえ：ラッキー"
+	para "つかまえられるかは"
+	line "うんしだいだ。"
 	done
 
 FuchsiaCityG1VoltorbSignText:
-	text "Name: VOLTORB"
-	para "The very image of"
-	line "a # BALL."
+	text "なまえ：ビリリダマ"
+	para "まるでモンスターボール"
+	line "そっくりだ。"
 	done
 
 FuchsiaCityG1KangaskhanSignText:
-	text "Name: KANGASKHAN"
-	para "A maternal #MON"
-	line "that raises its"
-	cont "young in a pouch"
-	cont "on its belly."
+	text "なまえ：ガルーラ"
+	para "おなかの ふくろで"
+	line "こどもを そだてる"
+	cont "おかあさん"
+	cont "ポケモン。"
 	done
 
 FuchsiaCityG1SlowpokeSignText:
-	text "Name: SLOWPOKE"
-	para "Friendly and very"
-	line "slow moving."
+	text "なまえ：ヤドン"
+	para "のんびり やさん"
+	line "やさしいぞ。"
 	done
 
 FuchsiaCityG1LaprasSignText:
-	text "Name: LAPRAS"
-	para "A.K.A. the king"
-	line "of the seas."
+	text "なまえ：ラプラス"
+	para "うみの おうじゃとも"
+	line "よばれている。"
 	done
 
 FuchsiaCityG1FossilSignText:
-	text "Name: OMANYTE"
-	para "A #MON that"
-	line "was resurrected"
-	cont "from a fossil."
+	text "なまえ：オムナイト"
+	para "かせきからふっかつした"
+	line "ポケモン。"
 	done
 FuchsiaCityGen1_MapEvents:
 	db 0, 0 ; filler

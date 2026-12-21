@@ -21,26 +21,22 @@ PewterMartSuperNerdScript:
 	jumptextfaceplayer PewterMartSuperNerdText
 
 PewterMartYoungsterText:
-	text "Hi! Check out my"
-	line "GYARADOS!"
+	text "やあ！ぼくのギャラドス"
+	line "をみてくれよ！"
 
-	para "I raised it from a"
-	line "MAGIKARP. I can't"
-
-	para "believe how strong"
-	line "it has become."
+	para "コイキングからそだてた"
+	line "んだ。こんなにつよく"
+	cont "なるなんておどろきだよ"
 	done
 
 PewterMartSuperNerdText:
-	text "There once was a"
-	line "weird old man who"
-	cont "sold MAGIKARP."
+	text "むかしへんなおじさんが"
+	line "コイキングをうっていた"
+	cont "んだよ。"
 
-	para "He was saying the"
-	line "MAGIKARP from the"
-
-	para "LAKE OF RAGE were"
-	line "excellent."
+	para "いかりのみずうみの"
+	line "コイキングは"
+	cont "とくべつなんだって。"
 	done
 
 PewterMart_MapEvents:

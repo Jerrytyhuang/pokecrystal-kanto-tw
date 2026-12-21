@@ -25,18 +25,15 @@ CherrygroveEvolutionSpeechHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 CherrygroveEvolutionSpeechHouseYoungsterText:
-	text "#MON gain expe-"
-	line "rience in battle"
-
-	para "and change their"
-	line "form."
+	text "ポケモンはたたかって"
+	line "けいけんをつむと"
+	cont "すがたをかえるんだ。"
 	done
 
 CherrygroveEvolutionSpeechHouseLassText:
-	text "#MON change?"
-
-	para "I would be shocked"
-	line "if one did that!"
+	text "ポケモンがかえるの？"
+	para "もしほんとうなら"
+	line "びっくりしちゃうわ！"
 	done
 
 CherrygroveEvolutionSpeechHouse_MapEvents:

@@ -1,68 +1,68 @@
 BeverlyAnswerPhoneText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh! Good morning,"
-	line "<PLAYER>."
+	para "ああ！おはよう "
+	line "<PLAYER>。"
 	done
 
 BeverlyAnswerPhoneDayText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh! Good day,"
-	line "<PLAYER>."
+	para "ああ！こんにちは "
+	line "<PLAYER>。"
 	done
 
 BeverlyAnswerPhoneNiteText:
-	text "Hello, this is"
+	text "はい こちら"
 	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Oh! Good evening,"
-	line "<PLAYER>."
+	para "ああ！こんばんは "
+	line "<PLAYER>。"
 	done
 
 BeverlyGreetText:
-	text "Hello, <PLAYER>."
-	line "Good morning."
+	text "こんにちは<PLAYER>。"
+	line "おはよう。"
 
-	para "This is @"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "."
-	line "Were you asleep?"
+	text "。"
+	line "まだねてるの？"
 	done
 
 BeverlyGreetDayText:
-	text "Hi, <PLAYER>."
-	line "This is @"
+	text "やあ <PLAYER>。"
+	line "あたし@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "How are you doing?"
+	para "げんきにしてる？"
 	done
 
 BeverlyGreetNiteText:
-	text "Hi, <PLAYER>."
-	line "This is @"
+	text "やあ <PLAYER>。"
+	line "あたし@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "Were you awake?"
+	para "まだおきてるの？"
 	done
 
 BeverlyGenericText:
-	text "Keeping your"
-	line "#MON happy?"
+	text "あなたのポケモンは"
+	line "げんきにしてる？"
 
-	para "My @"
+	para "あたしの@"
 	text_ram wStringBuffer4
-	text " is"
-	line "healthy. It eats a"
-	cont "lot every day."
+	text_start
+	line "とってもげんきで"
+	cont "たくさんたべてるわ。"
 	done

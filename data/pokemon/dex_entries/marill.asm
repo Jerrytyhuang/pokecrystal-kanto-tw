@@ -1,10 +1,10 @@
-	db "AQUAMOUSE@" ; species name
-	dw 104, 190 ; height, weight
+	db "みずねずみ@" ; species name
+	dw 4, 85 ; height (dm), weight (hg)
 
-	db   "The fur on its"
-	next "body naturally"
-	next "repels water. It"
+	db   "みずをはじく"
+	next "たいもうをしている。"
+	next "みずのなかで"
 
-	page "can stay dry, even"
-	next "when it plays in"
-	next "the water.@"
+	page "おもいきりあそんでも"
+	next "からだはいつも"
+	next "さらさらなのだ。@"

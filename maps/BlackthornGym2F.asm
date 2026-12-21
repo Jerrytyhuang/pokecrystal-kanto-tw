@@ -79,48 +79,45 @@ TrainerCooltrainerfFran:
 	end
 
 CooltrainermCodySeenText:
-	text "It's not as if we"
-	line "all use dragon-"
-	cont "type #MON."
+	text "みんながみんな"
+	line "ドラゴンポケモンを"
+	cont "つかってるわけじゃない"
 	done
 
 CooltrainermCodyBeatenText:
-	text "Rats! If only I"
-	line "had a dragon!"
+	text "くそっ！おれにも"
+	line "ドラゴンがあれば！"
 	done
 
 CooltrainermCodyAfterBattleText:
-	text "Members of our"
-	line "dragon-user clan"
+	text "りゅうつかいいちぞくのものは"
+	line "ちょうろうにみとめられて"
 
-	para "can use dragon"
-	line "#MON only after"
-
-	para "our MASTER allows"
-	line "it."
+	para "はじめてドラゴンを"
+	line "あつかうことが"
+	cont "ゆるされるのだ。"
 	done
 
 CooltrainerfFranSeenText:
-	text "I can't allow a"
-	line "nameless trainer"
-	cont "past me!"
+	text "むめいのトレーナーを"
+	line "ここへとおすわけには"
+	cont "いかないわ！"
 
-	para "CLAIR would be"
-	line "livid if I did!"
+	para "イブキさまがきっと"
+	line "げきどされるもの！"
 	done
 
 CooltrainerfFranBeatenText:
-	text "Awww… I lost…"
+	text "あうっ……まけたわ…"
 	done
 
 CooltrainerfFranAfterBattleText:
-	text "Uh-oh… CLAIR is"
-	line "going to be mad…"
+	text "まずい……イブキさまに"
+	line "おこられちゃうわ……"
 	done
 
 BlackthornGym2FBoulderFellText:
-	text "The boulder fell"
-	line "through!"
+	text "いわがしたにおちた！"
 	done
 
 BlackthornGym2F_MapEvents:

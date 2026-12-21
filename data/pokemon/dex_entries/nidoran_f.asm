@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 104, 150 ; height, weight
+	db "どくばり@" ; species name
+	dw 4, 70 ; height (dm), weight (hg)
 
-	db   "Small and very"
-	next "docile, it pro-"
-	next "tects itself with"
+	db   "からだがちいさくてせいかくも"
+	next "とてもおとなしい。"
+	next "てきにおそわれたときは"
 
-	page "its small, poison-"
-	next "ous horn when"
-	next "attacked.@"
+	page "あたまにあるちいさな"
+	next "どくのツノをつかって"
+	next "みをまもっている。@"

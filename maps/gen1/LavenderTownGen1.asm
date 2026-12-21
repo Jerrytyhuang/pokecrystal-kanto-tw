@@ -49,62 +49,60 @@ LavenderTownG1MartSign:
 	jumpstd MartSignScript
 
 LavenderTownG1GhostsText:
-	text "Do you believe in"
-	line "GHOSTs?"
+	text "ゆうれいを"
+	line "しんじるかい？"
 	done
 
 LavenderTownG1BelieversText:
-	text "Really? So there"
-	line "are believers..."
+	text "ほんとかい？"
+	line "しんじるひとも いるんだな"
+	cont "……"
 	done
 
 LavenderTownG1GuessNotText:
-	text "Hahaha, I guess"
-	line "not."
-	para "That white hand on"
-	line "your shoulder,"
-	cont "it's not real."
+	text "ははは そうだよな。"
+	para "きみの かたの うえの"
+	line "しろい ては…"
+	cont "きっと なんかのみまちがい"
 	done
 
 LavenderTownG1CooltrainerMScriptText:
-	text "This town is known"
-	line "as the grave site"
-	cont "of #MON."
-	para "Memorial services"
-	line "are held in"
-	cont "#MON TOWER."
+	text "ここは ポケモンの"
+	line "はかばと いわれてる。"
+	para "ポケモンタワーで"
+	line "くようを してるんだ。"
 	done
 
 LavenderTownG1SuperNerdScriptText:
-	text "GHOSTs appeared in"
-	line "#MON TOWER."
-	para "I think they're"
-	line "the spirits of"
-	cont "#MON that the"
-	cont "ROCKETs killed."
+	text "ポケモンタワーに"
+	line "ゆうれいが でたんだ。"
+	para "ロケットだんに"
+	line "やられた たましいかもな。"
+	cont "。"
 	done
 
 LavenderTownG1SignText:
-	text "LAVENDER TOWN The"
-	line "Noble Purple Town"
+	text "シオンタウン"
+	line "けだかい むらさきのまち"
 	done
 
 LavenderTownG1SilphScopeSignText:
-	text "New SILPH SCOPE!"
-	para "Make the Invisible"
-	line "Plain to See!"
-	para "SILPH CO."
+	text "しんせいひん シルフスコープ"
+	line "！"
+	para "みえない ものが"
+	line "みえるように なる！"
+	para "シルフカンパニー"
 	done
 
 LavenderTownG1VolunteerHouseSignText:
-	text "LAVENDER VOLUNTEER"
-	line "#MON HOUSE"
+	text "シオン ポケモン"
+	line "ボランティア ハウス"
 	done
 
 LavenderTownG1TowerSignText:
-	text "May the Souls of"
-	line "#MON Rest Easy"
-	cont "#MON TOWER"
+	text "ポケモンの たましい"
+	line "やすらかに ねむれ"
+	cont "ポケモンタワー"
 	done
 LavenderTownGen1_MapEvents:
 	db 0, 0 ; filler

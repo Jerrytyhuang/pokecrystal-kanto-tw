@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 200, 220 ; height, weight
+	db "きつね@" ; species name
+	dw 6, 99 ; height (dm), weight (hg)
 
-	db   "As its body grows"
-	next "larger, its six"
-	next "warm tails become"
+	db   "からだがそだっていくにつれ"
+	next "6ぽんのあたたかいしっぽも"
+	next "どんどんうつくしくなり "
 
-	page "more beautiful,"
-	next "with a more luxur-"
-	next "ious coat of fur.@"
+	page "とてもてさわりのよい"
+	next "りっぱなけなみが"
+	next "はえそろってくる。@"

@@ -178,102 +178,83 @@ VioletCitySpinningEarl_MovementData:
 	step_end
 
 Text_EarlAsksIfYouBeatFalkner:
-	text "Hello!"
-	line "You are trainer?"
-
-	para "Battle GYM LEADER,"
-	line "win you did?"
+	text "ハロー！"
+	line "トレーナーですか？"
+	para "ジムリーダーにかって"
+	line "きましたか？"
 	done
 
 Text_VeryNiceIndeed:
-	text "Ooh, la la!"
-	line "Very indeed nice!"
+	text "オーララ！"
+	line "とってもナイスですね！"
 	done
 
 Text_FollowEarl:
-	text "Is that so? Then"
-	line "study shall you!"
-	cont "Follow me!"
+	text "そうですか？"
+	line "ならべんきょうですね！"
+	cont "ついてきなさい！"
 	done
 
 Text_HereTeacherIAm:
-	text "Here, teacher I"
-	line "am. Good it is"
-	cont "you study here!"
+	text "ここ せんせいは"
+	line "わたしです。"
+	cont "ここでべんきょうする"
+	cont "とてもいいですよ！"
 	done
 
 VioletCityLassText:
-	text "Ghosts are rumored"
-	line "to appear in"
-	cont "SPROUT TOWER."
-
-	para "They said normal-"
-	line "type #MON moves"
-
-	para "had no effect on"
-	line "ghosts."
+	text "マダツボミのとうには"
+	line "ゴーストがでるって。"
+	para "ノーマルタイプのわざは"
+	line "ゴーストには"
+	cont "きかないらしいよ。"
 	done
 
 VioletCitySuperNerdText:
-	text "Hey, you're a"
-	line "#MON trainer?"
-
-	para "If you beat the"
-	line "GYM LEADER here,"
-
-	para "you'll be ready"
-	line "for prime time!"
+	text "やあ ポケモンの"
+	line "トレーナーかい？"
+	para "ここのジムリーダーに"
+	line "かてれば"
+	cont "いちにんまえだよ！"
 	done
 
 VioletCityGrampsText:
-	text "FALKNER, from the"
-	line "VIOLET #MON"
-
-	para "GYM, is a fine"
-	line "trainer!"
-
-	para "He inherited his"
-	line "father's gym and"
-
-	para "has done a great"
-	line "job with it."
+	text "キキョウジムの"
+	line "ハヤトは"
+	cont "すごいトレーナーさ！"
+	para "おとうさんのジムを"
+	line "ひきついで"
+	cont "がんばってるんだ。"
 	done
 
 VioletCityYoungsterText:
-	text "I saw a wiggly"
-	line "tree up ahead!"
-
-	para "If you touch it,"
-	line "it squirms and"
-	cont "dances! Cool!"
+	text "むこうでうごくきを"
+	line "みたんだよ！"
+	para "さわったら"
+	line "くねくねおどりだした！"
+	cont "かっこいいな！"
 	done
 
 VioletCitySignText:
-	text "VIOLET CITY"
-
-	para "The City of"
-	line "Nostalgic Scents"
+	text "キキョウシティ"
+	para "なつかしい"
+	line "かおりのまち"
 	done
 
 VioletGymSignText:
-	text "VIOLET CITY"
-	line "#MON GYM"
-	cont "LEADER: FALKNER"
-
-	para "The Elegant Master"
-	line "of Flying #MON"
+	text "キキョウ ポケモンジム"
+	line "リーダー ハヤト"
+	para "かれいなひこうポケモン"
+	line "のつかいて！"
 	done
 
 SproutTowerSignText:
-	text "SPROUT TOWER"
-
-	para "Experience the"
-	line "Way of #MON"
+	text "マダツボミのとう"
+	para "ポケモンのみちをしる"
 	done
 
 EarlsPokemonAcademySignText:
-	text "EARL'S #MON"
-	line "ACADEMY"
+	text "ポケモンがっこう"
 	done
 
 VioletCity_MapEvents:

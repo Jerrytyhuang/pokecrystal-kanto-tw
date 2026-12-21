@@ -1,73 +1,70 @@
 AnthonyAnswerPhoneText:
-	text "Yeah, @"
+	text "おお やまおとこの"
+	line "@"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
+	text "。"
 
-	para "Ah, <PLAYER>!"
+	para "ああ <PLAYER>か！"
 	done
 
 AnthonyAnswerPhoneDayText:
-	text "Yeah, @"
+	text "おお やまおとこの"
+	line "@"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
+	text "。"
 
-	para "Ah, <PLAYER>,"
-	line "right?"
+	para "ああ <PLAYER>だな"
+	line "？"
 	done
 
 AnthonyAnswerPhoneNiteText:
-	text "Yeah, @"
+	text "おお やまおとこの"
+	line "@"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
+	text "。"
 
-	para "Ah, <PLAYER>, isn't"
-	line "it?"
+	para "ああ <PLAYER>"
+	line "だろう？"
 	done
 
 AnthonyGreetText:
-	text "Yo, <PLAYER>?"
+	text "よお <PLAYER>か？"
 
-	para "This is @"
+	para "やまおとこの"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "the HIKER!"
+	text "！"
 	done
 
 AnthonyGreetDayText:
-	text "Hey, is this"
-	line "<PLAYER>?"
+	text "やあ <PLAYER>か"
+	line "？"
 
-	para "This is @"
+	para "やまおとこの"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "the HIKER!"
+	text "！"
 	done
 
 AnthonyGreetNiteText:
-	text "<PLAYER>, you still"
-	line "awake?"
+	text "<PLAYER> まだ"
+	line "ねてないのか？"
 
-	para "This is @"
+	para "やまおとこの"
+	line "@"
 	text_ram wStringBuffer3
-	text_start
-	line "the HIKER!"
+	text "！"
 	done
 
 AnthonyGenericText:
-	text "Are your #MON"
-	line "as feisty as ever?"
+	text "ポケモンたちは"
+	line "げんきにしてるか？"
 
-	para "My @"
+	para "わしと@"
 	text_ram wStringBuffer4
-	text " and"
-	line "me--we have energy"
+	text_start
+	line "げんきがあまって"
 
-	para "to burn. We hike"
-	line "up mountains every"
-
-	para "day to work out"
-	line "all our energy."
+	para "まいにちやまにのぼって"
+	line "いるぞ！"
 	done

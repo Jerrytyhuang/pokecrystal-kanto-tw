@@ -21,21 +21,19 @@ VFSouthGateTwinScript:
 	jumptextfaceplayer VFSouthGateTwinText
 
 VFSouthGateGirlText:
-	text "Many #MON live"
-	line "only in forests "
-	cont "and caves."
-	para "You need to look"
-	line "everywhere to get"
-	cont "different kinds!"
+	text "トキワのもりへいくのか"
+	line "きをつけろよ "
+	para "あそこはしぜんの"
+	line "めいろなんだからな！"
 	done
 
 VFSouthGateTwinText:
-	text "Have you noticed"
-	line "the bushes on the"
-	cont "roadside?"
-	para "They can be cut"
-	line "down by a special"
-	cont "#MON move."
+	text "あたらしいポケモンを"
+	line "つかまえるなら "
+	cont "あちこちあるくことだ。"
+	para "トキワのもりのそとにも"
+	line "べつのポケモンが"
+	cont "いるんだぞ！"
 	done
 
 ViridianForestSouthGate_MapEvents:
@@ -74,19 +72,18 @@ VFNorthGateGrampsScript:
 	jumptextfaceplayer VFNorthGateGrampsText
 
 VFNorthGateSuperNerdText:
-	text "Are you going to"
-	line "VIRIDIAN FOREST?"
-	cont "Be careful, it's"
-	cont "a natural maze!"
+	text "もりやどうくつにしか"
+	line "いないポケモンもおおい"
+	para "いろいろさがせば"
+	line "いろんなしゅるいにあえる"
 	done
 
 VFNorthGateGrampsText:
-	text "You have to roam"
-	line "far to get new"
-	cont "kinds of #MON."
-	para "Look for other"
-	line "types outside of"
-	cont "VIRIDIAN FOREST."
+	text "みちばたのちいさなきに"
+	line "きづいたかい？"
+	para "とくべつなわざをつかえば"
+	line "きりたおすことが"
+	cont "できるんだぜ。"
 	done
 
 ViridianForestNorthGate_MapEvents:

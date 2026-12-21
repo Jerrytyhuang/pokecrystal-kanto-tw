@@ -126,154 +126,128 @@ PewterGymG1GuideScript:
 	end
 
 PewterGymG1BrockIntroText:
-	text "I'm BROCK! I'm"
-	line "PEWTER's GYM"
-	cont "LEADER!"
-	para "I believe in rock"
-	line "hard defense and"
-	cont "determination!"
-	para "That's why my"
-	line "#MON are all"
-	cont "the rock-type!"
-	para "Do you still want"
-	line "to challenge me?"
-	cont "Fine then! Show me"
-	cont "your best!"
+	text "オレは タケシ！"
+	line "ニビジムの リーダー！"
+	para "かたい まもりと"
+	line "こんじょうを しんじてる！"
+	para "だから オレの ポケモン"
+	line "みんな いわタイプだ！"
+	para "それでも いどむのか？"
+	line "いいぜ！ きみの"
+	cont "じつちからを みせてみろ！"
 	done
 
 PewterGymG1BrockWinText:
-	text "I took you for"
-	line "granted."
+	text "みくびっていたよ。"
 	done
 
 PewterGymG1ReceivedBadgeText:
-	text "As proof of your"
-	line "victory, here's"
-	cont "the BOULDERBADGE!"
-	para "<PLAYER> received"
-	line "the BOULDERBADGE!"
+	text "しょうりの あかし"
+	line "グレーバッジだ！"
+	para "<PLAYER>は"
+	line "グレーバッジを いるて！"
 	done
 
 PewterGymG1BadgeInfoText:
-	text "That's an official"
-	line "#MON LEAGUE"
-	cont "BADGE!"
-	para "Its bearer's"
-	line "#MON become"
-	cont "more powerful!"
+	text "それは ポケモンリーグ"
+	line "こうしきの バッジだ！"
+	para "もつ トレーナーの"
+	line "ポケモンは"
+	cont "つよく なるんだ！"
 	done
 
 PewterGymG1TakeThisText:
-	text "Wait! Take this"
-	line "with you!"
+	text "まってくれ！"
+	line "これも もっていけ！"
 	done
 
 PewterGymG1TMExplanationText:
-	text "A TM contains a"
-	line "move that can be"
-	cont "taught to #MON!"
-	para "TM34 contains"
-	line "SWAGGER!"
-	para "It confuses the"
-	line "foe, but it also"
-	cont "raises their"
-	cont "ATTACK!"
+	text "わざマシンの なかに"
+	line "わざが はいっていて"
+	cont "ポケモンに おぼえさせる"
+	para "わざマシン34は"
+	line "いばる だ！"
+	para "あいてを こんらんさせる"
+	line "かわりに こうげきが"
+	cont "あがってしまうぞ！"
 	done
 
 PewterGymG1NoRoomText:
-	text "You don't have"
-	line "room for this!"
+	text "にもつが いっぱいで"
+	line "もてないぞ！"
 	done
 
 PewterGymG1BrockAdviceText:
-	text "There are all"
-	line "kinds of trainers"
-	cont "in the world!"
-	para "Some raise #MON"
-	line "for fights. Some"
-	cont "see them as pets."
-	para "I'm in training to"
-	line "become a #MON"
-	cont "breeder."
-	para "If you take your"
-	line "training"
-	cont "seriously, visit"
-	cont "the GYM in"
-	cont "CERULEAN!"
+	text "せかいには いろんな"
+	line "トレーナーが いる！"
+	para "しょうぶが すきなひと"
+	line "ペットに するひと。"
+	para "オレは ポケモン"
+	line "ブリーダーを めさす。"
+	para "ほんげで きたえるなら"
+	line "ハナダシティの ジムで"
+	cont "うでだめしを しろよ！"
 	done
 
 PewterGymG1RematchAskText:
-	text "Oh, it's you!"
-	para "My #MON have"
-	line "gotten stronger"
-	cont "too."
-	para "Want to battle"
-	line "again?"
+	text "おお きみか！"
+	para "オレの ポケモンも"
+	line "つよく なったぜ。"
+	para "もういちど やるか？"
 	done
 
 PewterGymG1RematchAcceptText:
-	text "All right! I won't"
-	line "lose this time!"
+	text "よし！ こんどは"
+	line "まけないぜ！"
 	done
 
 PewterGymG1RematchWinText:
-	text "You're still so"
-	line "strong!"
+	text "やっぱり つよいな！"
 	done
 
 PewterGymG1RematchAfterText:
-	text "Great battle! Come"
-	line "back anytime!"
+	text "いい しょうぶだった！"
+	line "いつでも また こいよ！"
 	done
 
 PewterGymG1CamperSeenText:
-	text "Stop right there,"
-	line "kid!"
-	para "You're still light"
-	line "years from facing"
-	cont "BROCK!"
+	text "まてよ こぞう！"
+	para "タケシに いどむには"
+	line "なんひかりねんも はやいぜ！"
 	done
 
 PewterGymG1CamperBeatenText:
-	text "Darn!"
-	para "Light years isn't"
-	line "time! It measures"
-	cont "distance!"
+	text "ちくしょう！"
+	para "こうねんは じかんじゃ"
+	line "なくって きょりだぞ！"
 	done
 
 PewterGymG1CamperAfterText:
-	text "You're pretty hot,"
-	line "but not as hot as"
-	cont "BROCK!"
+	text "つよいけど タケシには"
+	line "かなわないぜ！"
 	done
 
 PewterGymG1GuideText:
-	text "Hiya! I can tell"
-	line "you have what it"
-	cont "takes to become a"
-	cont "champ!"
-	para "I'm no trainer,"
-	line "but I can tell you"
-	cont "how to win!"
-	para "The 1st #MON"
-	line "out in a match is"
-	cont "at the top of the"
-	cont "party!"
-	para "By changing the"
-	line "order of #MON,"
-	cont "matches could be"
-	cont "made easier!"
-	para "Electric attacks"
-	line "are harmless to"
-	cont "BROCK's"
-	cont "ground-type"
-	cont "#MON."
+	text "おっ！ チャンピオンに"
+	line "なれる そしつが"
+	cont "あると みたぞ！"
+	para "オレは トレーナーじゃ"
+	line "ないけど かちかたを"
+	cont "おしえて やろう！"
+	para "さいしょに でるのは"
+	line "てもちの いちばん"
+	cont "うえの ポケモンだ！"
+	para "じゅんばんを かえれば"
+	line "しょうぶが ぐっと"
+	cont "らくに なるぞ！"
+	para "でんきわざは タケシの"
+	line "じめんタイプには"
+	cont "きかないぞ！"
 	done
 
 PewterGymG1GuideWonText:
-	text "Just as I thought!"
-	line "You're #MON"
-	cont "champ material!"
+	text "やっぱり そうだ！"
+	line "きみは チャンピオンだ！"
 	done
 
 PewterGymGen1_MapEvents:

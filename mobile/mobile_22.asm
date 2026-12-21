@@ -2,15 +2,15 @@ String_89116:
 	db "-----@"
 
 String_8911c:
-	db   "でんわばんごうが　ただしく" ; Phone number is not
-	next "はいって　いません！@"   ; entered correctly!
+	db   "でんわばんごうが ただしく" ; Phone number is not
+	next "はいって いません!@"   ; entered correctly!
 
 String_89135:
-	db   "データが　かわって　いますが"  ; The data has changed.
-	next "かきかえないで　やめますか？@" ; Quit anyway?
+	db   "データが かわって いますが"  ; The data has changed.
+	next "かきかえないで やめますか?@" ; Quit anyway?
 
 String_89153:
-	db   "メッセージは　ありません@"    ; No message
+	db   "メッセージは ありません@"    ; No message
 
 OpenSRAMBank4:
 	push af
@@ -1467,7 +1467,7 @@ Function8999c:
 	ret
 
 String_899ac:
-	db "の　めいし@"
+	db "の めいし@"
 
 Function899b2:
 	ld bc, wPlayerName
@@ -2745,7 +2745,7 @@ Function8a1b0:
 	ret
 
 Strings_8a1cc:
-	db   "めいし<NO>せいりと　へんしゅうを"
+	db   "めいし<NO>せいりと へんしゅうを"
 	next "おこないます"
 	db   "@"
 
@@ -3073,8 +3073,8 @@ Strings_8a483:
 	db   "でんわばんごう<WO>いれると"
 	next "めいしこうかん<GA>できます@"
 
-	db   "ともだちと　じぶん<NO>めいしを"
-	next "せきがいせんで　こうかん　します@"
+	db   "ともだちと じぶん<NO>めいしを"
+	next "せきがいせんで こうかん します@"
 
 Function8a4d3:
 	ld a, [wMenuSelection]
@@ -3592,7 +3592,7 @@ Function8a818:
 
 String_8a88b:
 	db   "おともだち<NO>なまえが"
-	next "かかれて　いません！@"
+	next "かかれて いません!@"
 
 Function8a8a1:
 	call OpenSRAMBank4
@@ -3647,7 +3647,7 @@ Function8a8c3:
 	ret
 
 String_8a919:
-	db "このデータ<WO>けしますか？@"
+	db "このデータ<WO>けしますか?@"
 
 String_8a926:
 	db "データ<WO>けしまし<TA!>@"
@@ -3886,7 +3886,7 @@ Function8aab6:
 	ret
 
 String_8aaf0:
-	db "あたらしい　めいし<GA>できまし<TA!>@"
+	db "あたらしい めいし<GA>できまし<TA!>@"
 
 Function8ab00:
 	ld de, String_8911c
@@ -4040,7 +4040,7 @@ Function8aba9:
 
 String_8ac3b:
 	db   "こ<NO>ともだち<NI>でんわを"
-	next "かけますか？@"
+	next "かけますか?@"
 
 Function8ac4e:
 	xor a
@@ -4212,11 +4212,11 @@ Function8ad0b:
 
 String_8ad89:
 	db   "こ<NO>めいし<WO>けして"
-	next "いれかえますか？@"
+	next "いれかえますか?@"
 
 String_8ad9c:
 	db   "おともだち<NO>なまえを"
-	next "のこして　おきますか？@"
+	next "のこして おきますか?@"
 
 Function8adb3:
 	call Function891de

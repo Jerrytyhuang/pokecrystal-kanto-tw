@@ -506,256 +506,210 @@ Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
 	step_end
 
 YoungsterSamuelSeenText:
-	text "This is where I do"
-	line "my training!"
+	text "ここはぼくの"
+	line "とっくんじょうだ！"
 	done
 
 YoungsterSamuelBeatenText:
-	text "Beaten by a"
-	line "passing stranger!"
+	text "とおりすがりに"
+	line "まけるなんて！"
 	done
 
 YoungsterSamuelMobileText: ; unreferenced
-	text "Have you been to"
-	line "GOLDENROD CITY?"
-
-	para "Weren't you amazed"
-	line "by how they've"
-
-	para "changed the"
-	line "#MON CENTER?"
+	text "コガネシティへ"
+	para "いったかい？"
+	line "ポケモンセンターが"
+	cont "すごくごうかで"
 	done
 
 YoungsterSamuelAfterText:
-	text "I'm going to train"
-	line "even harder."
-
-	para "After all, I'm"
-	line "trying to become"
-	cont "a GYM LEADER."
+	text "おどろいたろ？"
+	line "。"
+	para "もっととっくんするぞ"
+	line "ジムリーダーに"
 	done
 
 YoungsterIanSeenText:
-	text "I'm the best in my"
-	line "class at #MON."
+	text "なりたいからね。"
+	line "クラスでいちばん"
 	done
 
 YoungsterIanBeatenText:
-	text "No! There are bet-"
-	line "ter trainers…"
+	text "ポケモンがつよいんだ"
+	line "まさか！もっとつよい"
 	done
 
 YoungsterIanAfterText:
-	text "I'm trying hard so"
-	line "I can be the star"
-	cont "in my class."
+	text "トレーナーがいるとは"
+	line "これからもがんばって"
 	done
 
 CamperTodd1SeenText:
-	text "I'm confident in"
-	line "my ability to"
-	cont "raise #MON."
-
-	para "Want to see?"
+	text "クラスのにんきしゃに"
+	line "なるんだ！"
+	cont "そだてかたにはじしん"
 	done
 
 CamperTodd1BeatenText:
-	text "Did I screw up my"
-	line "training?"
+	text "があるんだ。"
+	line "みていくかい？"
 	done
 
 CamperTodd1AfterText:
-	text "Maybe I should"
-	line "take one to a DAY-"
-
-	para "CARE. Or maybe use"
-	line "some items…"
+	text "そだてかたが"
+	line "まちがっていたのかな"
+	cont "そだてやにあずけたり"
 	done
 
 CamperToddSaleText:
-	text "Shopping under the"
-	line "sky!"
-
-	para "It feels so nice"
-	line "up on a rooftop."
+	text "どうぐをつかったり"
+	para "してみようかな……"
+	line "あおぞらのしたで"
 	done
 
 PicnickerGina1SeenText:
-	text "Are you a trainer?"
-
-	para "Let's have a"
-	line "practice battle."
+	text "おかいもの！"
+	para "おくじょうのふんいき"
 	done
 
 PicnickerGina1BeatenText:
-	text "Oh, no! I just"
-	line "can't win…"
+	text "さいこうね。"
+	line "トレーナーさんね？"
 	done
 
 PicnickerGina1AfterText:
-	text "You're too strong"
-	line "to be a practice"
-	cont "partner."
+	text "れんしゅうしようよ！"
+	line "やっぱり"
 	done
 
 OfficerKeithSeenText:
-	text "Who goes there?"
-	line "What are you up"
-	cont "to?"
+	text "かてないわ……"
+	line "つよすぎてれんしゅう"
 	done
 
 OfficerKeithWinText:
-	text "You're a tough"
-	line "little kid."
+	text "にならないわよ。"
+	line "だれだ？"
 	done
 
 OfficerKeithAfterText:
-	text "Yep, I see nothing"
-	line "wrong today. You"
-
-	para "be good and stay"
-	line "out of trouble."
+	text "なにしてるんだ？"
+	line "こどもにしては"
+	cont "なかなかやるな。"
 	done
 
 OfficerKeithDaytimeText:
-	text "I'm on patrol for"
-	line "suspicious indi-"
-	cont "viduals."
+	text "きょうはいじょうなし"
+	line "いいこにして"
 	done
 
 PokefanmBrandonSeenText:
-	text "I just got my"
-	line "#MON back from"
-	cont "DAY-CARE."
-
-	para "Let's see how much"
-	line "stronger it got!"
+	text "わるさはするなよ。"
+	line "パトロールちゅうだ。"
+	para "ふしんしゃが"
+	line "いないかみてるぞ。"
 	done
 
 PokefanmBrandonBeatenText:
-	text "Why does it end"
-	line "this way?"
+	text "そだてやから"
 	done
 
 PokefanmBrandonAfterText:
-	text "My #MON knew"
-	line "moves I didn't"
-	cont "know it had."
-
-	para "That confounded me"
-	line "to no end!"
+	text "ひきとったばかりだ！"
+	line "どれくらいつよく"
+	cont "なったかな！"
 	done
 
 CooltrainerfIreneSeenText:
-	text "IRENE: Kyaaah!"
-	line "Someone found us!"
+	text "どうしてこうなる？"
+	line "しらないワザを"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "IRENE: Ohhh!"
-	line "Too strong!"
+	text "おぼえてて"
+	line "おどろいたよ！"
 	done
 
 CooltrainerfIreneAfterText1:
-	text "IRENE: My sister"
-	line "KATE will get you"
-	cont "for this!"
+	text "エリン「きゃあ！"
+	line "みつかっちゃった！"
 	done
 
 CooltrainerfIreneAfterText2:
-	text "IRENE: Isn't this"
-	line "beach great?"
-
-	para "It's our secret"
-	line "little getaway!"
+	text "エリン「うう…"
+	line "つよすぎるよー！"
+	para "エリン「おねえちゃん"
+	line "がかたきをとるわ！"
 	done
 
 CooltrainerfJennSeenText:
-	text "JENN: You can't"
-	line "beat IRENE and go"
-	cont "unpunished!"
+	text "エリン「このはまべ"
+	line "すてきでしょ？"
 	done
 
 CooltrainerfJennBeatenText:
-	text "JENN: So sorry,"
-	line "IRENE! Sis!"
+	text "わたしたちのひみつの"
+	line "ばしょなの！"
 	done
 
 CooltrainerfJennAfterText1:
-	text "JENN: Don't get"
-	line "cocky! My sister"
-	cont "KATE is tough!"
+	text "ジェーン「エリンを"
+	line "いじめてにげるき！"
+	cont "ジェーン「ごめんね"
 	done
 
 CooltrainerfJennAfterText2:
-	text "JENN: Sunlight"
-	line "makes your body"
-	cont "stronger."
+	text "エリン！まけたわ！"
+	line "ジェーン「ちょうしに"
 	done
 
 CooltrainerfKateSeenText:
-	text "KATE: You sure"
-	line "were mean to my"
-	cont "little sisters!"
+	text "のらないでね！"
+	line "おねえさまはつよいわ！"
 	done
 
 CooltrainerfKateBeatenText:
-	text "KATE: No! I can't"
-	line "believe I lost."
+	text "ジェーン「おひさま"
+	line "あびるとげんきになる"
 	done
 
 CooltrainerfKateOfferSoftSandText:
-	text "KATE: You're too"
-	line "strong. I didn't"
-	cont "stand a chance."
-
-	para "Here. You deserve"
-	line "this."
+	text "ケイト「いもうとたち"
+	line "になにしたのよ！"
+	para "ケイト「まさか！"
+	line "まけるなんて……"
 	done
 
 CooltrainerfKateAfterText:
-	text "KATE: I'm sorry we"
-	line "jumped you."
-
-	para "We never expected"
-	line "anyone to find us"
-
-	para "here. You sure"
-	line "startled us."
+	text "ケイト「つよいわね。"
+	line "かなわないわ。"
+	para "これをあげる。"
+	line "うけとるしかくありよ"
+	cont "ケイト「いきなり"
 	done
 
 Route34IlexForestSignText:
-	text "ILEX FOREST"
-	line "THROUGH THE GATE"
+	text "しょうぶしてごめんね"
 	done
 
 Route34SignText:
-	text "ROUTE 34"
-
-	para "GOLDENROD CITY -"
-	line "AZALEA TOWN"
-
-	para "ILEX FOREST"
-	line "SOMEWHERE BETWEEN"
+	text "ここまでくるひとが"
+	para "いるとはおもわなくて"
+	para "おどろいたわ。"
 	done
 
 Route34TrainerTipsText:
-	text "TRAINER TIPS"
-
-	para "BERRY trees grow"
-	line "new BERRIES"
-	cont "every day."
-
-	para "Make a note of"
-	line "which trees bear"
-	cont "which BERRIES."
+	text "このさき ウバメのもり"
+	para "３４ばんどうろ"
+	line "コガネーヒワダ"
+	para "ウバメのもりけいゆ"
+	line "おとくなけいじばん"
 	done
 
 DayCareSignText:
-	text "DAY-CARE"
-
-	para "LET US RAISE YOUR"
-	line "#MON FOR YOU!"
+	text "きのみのきはまいにち"
+	para "あたらしいみをつける"
+	line "どのきになにがなるか"
 	done
 
 Route34_MapEvents:

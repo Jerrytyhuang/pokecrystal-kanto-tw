@@ -83,153 +83,149 @@ Route12G1SnorlaxScript:
 
 
 TrainerRoute12G1ASeenText:
-	text "Yeah! I got a"
-	line "bite, here!"
+	text "やった！"
+	line "かかったぞ！"
 	done
 
 TrainerRoute12G1ABeatenText:
-	text "Tch!"
-	line "Just a small fry!"
+	text "ちっ！"
+	line "こざかなか！"
 	done
 
 TrainerRoute12G1AAfterText:
-	text "Hang on! My line's"
-	line "snagged!"
+	text "まってくれ！"
+	line "つりいとが"
+	cont "ひっかかった！"
 	done
 
 TrainerRoute12G1BSeenText:
-	text "Be patient!"
-	line "Fishing is a"
-	cont "waiting game!"
+	text "がまんだぞ！"
+	line "つりは まつことが"
+	cont "だいじなんだ！"
 	done
 
 TrainerRoute12G1BBeatenText:
-	text "That"
-	line "one got away!"
+	text "にがし"
+	line "ちまった！"
 	done
 
 TrainerRoute12G1BAfterText:
-	text "With a better ROD,"
-	line "I could catch"
-	cont "better #MON!"
+	text "いい つりざおがあれば"
+	line "もっと いいポケモンが"
+	cont "つれるのになあ！"
 	done
 
 TrainerRoute12G1CSeenText:
-	text "Have you found a"
-	line "MOON STONE?"
+	text "つきのいしは"
+	line "みつけたかい？"
 	done
 
 TrainerRoute12G1CBeatenText:
-	text "Oww!"
+	text "ううっ！"
 	done
 
 TrainerRoute12G1CAfterText:
-	text "I could have made"
-	line "my #MON evolve"
-	cont "with MOON STONE!"
+	text "つきのいしで"
+	line "ポケモンを しんか"
+	cont "させられたのに！"
 	done
 
 TrainerRoute12G1DSeenText:
-	text "Electricity is my"
-	line "specialty!"
+	text "でんきは オレの"
+	line "とくいぶんやだ！"
 	done
 
 TrainerRoute12G1DBeatenText:
-	text "Unplugged!"
+	text "ていでん した！"
 	done
 
 TrainerRoute12G1DAfterText:
-	text "Water conducts"
-	line "electricity, so"
-	cont "you should zap sea"
-	cont "#MON!"
+	text "みずはでんきをとおす！"
+	line "うみの ポケモンには"
+	cont "でんきわざを つかえ！"
 	done
 
 TrainerRoute12G1ESeenText:
-	text "The FISHING FOOL"
-	line "vs. #MON KID!"
+	text "つりびと"
+	line "たいポケモンしょうねん！"
 	done
 
 TrainerRoute12G1EBeatenText:
-	text "Too"
-	line "much!"
+	text "つよ"
+	line "すぎる！"
 	done
 
 TrainerRoute12G1EAfterText:
-	text "You beat me at"
-	line "#MON, but I'm"
-	cont "good at fishing!"
+	text "ポケモンは まけたけど"
+	line "つりなら まけないぞ！"
 	done
 
 TrainerRoute12G1FSeenText:
-	text "I'd rather be"
-	line "working!"
+	text "はたらいてるほうが"
+	line "マシだぜ！"
 	done
 
 TrainerRoute12G1FBeatenText:
-	text "It's"
-	line "not easy..."
+	text "なかなか"
+	line "たいへんだな……"
 	done
 
 TrainerRoute12G1FAfterText:
-	text "It's all right."
-	line "Losing doesn't bug"
-	cont "me anymore."
+	text "いいさ "
+	line "かちまけは もう"
+	cont "きにして ないんだ。"
 	done
 
 TrainerRoute12G1GSeenText:
-	text "You never know"
-	line "what you could"
-	cont "catch!"
+	text "なにが つれるかは"
+	line "わからないんだぞ！"
 	done
 
 TrainerRoute12G1GBeatenText:
-	text "Lost"
-	line "it!"
+	text "にげら"
+	line "れた！"
 	done
 
 TrainerRoute12G1GAfterText:
-	text "I catch MAGIKARP"
-	line "all the time, but"
-	cont "they're so weak!"
+	text "コイキングばかり"
+	line "つれるんだけど"
+	cont "よわいんだよな！"
 	done
 
 Route12G1SignText:
-	text "ROUTE 12"
-	line "North to LAVENDER"
+	text "12ばんどうろ"
+	line "きた シオンタウン"
 	done
 
 Route12G1SportFishingSignText:
-	text "SPORT FISHING AREA"
+	text "スポーツフィッシング"
 	done
 
 Route12G1SnorlaxText:
-	text "A sleeping #MON"
-	line "blocks the way!"
+	text "ねている ポケモンが"
+	line "みちを ふさいでいる！"
 	done
 
 Route12G1FluteAskText:
-	text "Play the #"
-	line "FLUTE?"
+	text "ポケモンのふえをふく？"
 	done
 
 Route12G1FlutePlayText:
-	text "<PLAYER> played the"
-	line "# FLUTE!"
+	text "<PLAYER>は"
+	line "ポケモンのふえをふいた！"
 	done
 
 Route12G1WokeUpText:
-	text "SNORLAX woke up!"
-	para "It attacked in a"
-	line "grumpy rage!"
+	text "カビゴンがめをさました"
+	para "ねおきが わるくて"
+	line "おそいかかって きた！"
 	done
 
 Route12G1CalmedText:
-	text "SNORLAX calmed"
-	line "down!"
-	para "With a big yawn,"
-	line "it returned to the"
-	cont "mountains!"
+	text "カビゴンは おとなしく"
+	line "なった！"
+	para "おおあくびを して"
+	line "やまへかえっていった！"
 	done
 Route12Gen1_MapEvents:
 	db 0, 0 ; filler

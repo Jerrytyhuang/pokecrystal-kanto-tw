@@ -126,126 +126,124 @@ FightingDojoG1HitmonchanPokeBallScript:
 
 
 TrainerFightingDojoG1BSeenText:
-	text "Hoargh! Take your"
-	line "shoes off!"
+	text "うおお！"
+	line "くつを ぬいで あがれ！"
 	done
 
 TrainerFightingDojoG1BBeatenText:
-	text "I give up!"
+	text "まいった"
+	line "ぞ！"
 	done
 
 TrainerFightingDojoG1BAfterText:
-	text "You wait 'til you"
-	line "see our Master!"
-	para "I'm a small fry"
-	line "compared to him!"
+	text "しはんに あえば"
+	line "わかるぞ！"
+	para "オレなんか しはんに"
+	line "くらべたら こどもだ！"
 	done
 
 TrainerFightingDojoG1CSeenText:
-	text "I hear you're"
-	line "good! Show me!"
+	text "つよいといううわさだ！"
+	line "みせて もらおうか！"
 	done
 
 TrainerFightingDojoG1CBeatenText:
-	text "Judge! 1 point!"
+	text "しんぱん！"
+	line "いっぽん！"
 	done
 
 TrainerFightingDojoG1CAfterText:
-	text "Our Master is a"
-	line "pro fighter!"
+	text "オレたちの しはんは"
+	line "プロのかくとうか だ！"
 	done
 
 TrainerFightingDojoG1DSeenText:
-	text "Nothing tough"
-	line "frightens me!"
-	para "I break boulders"
-	line "for training!"
+	text "こわいもの など"
+	line "なにも ない！"
+	para "しゅぎょうで いわも"
+	line "くだいてる んだ！"
 	done
 
 TrainerFightingDojoG1DBeatenText:
-	text "Yow! Stubbed"
-	line "fingers!"
+	text "あいたっ！"
+	line "ゆびを ぶつけた！"
 	done
 
 TrainerFightingDojoG1DAfterText:
-	text "The only thing"
-	line "that frightens us"
-	cont "is psychic power!"
+	text "こわいものがあるとすれば"
+	line "エスパーだけ だな！"
 	done
 
 TrainerFightingDojoG1ESeenText:
-	text "Hoohah!"
-	para "You're trespassing"
-	line "in our FIGHTING"
-	cont "DOJO!"
+	text "ふはっ！"
+	para "おれたちのどうじょうに"
+	line "のりこんで きたな！"
 	done
 
 TrainerFightingDojoG1EBeatenText:
-	text "Oof! I give up!"
+	text "ぐはっ！"
+	line "まいった！"
 	done
 
 TrainerFightingDojoG1EAfterText:
-	text "The prime fighters"
-	line "across the land"
-	cont "train here."
+	text "ぜんこく トップの"
+	line "かくとうか たちが"
+	cont "しゅぎょうしているぞ。"
 	done
 
 FightingDojoG1MasterText:
-	text "Grunt!"
-	para "I am the KARATE"
-	line "MASTER! I am the"
-	cont "LEADER here!"
-	para "You wish to"
-	line "challenge us?"
-	cont "Expect no mercy!"
-	para "Fwaaa!"
+	text "むむ！"
+	para "わしがカラテだいおう！"
+	line "ここの あるじ じゃ！"
+	para "わしらに いどむとは"
+	line "いいどきょう だ！"
+	cont "ようしゃ せんぞ！"
+	para "うおおおっ！"
 	done
 
 FightingDojoG1MasterBeatenText:
-	text "Hwa! Arrgh!"
-	line "Beaten!"
+	text "はあっ！"
+	line "ああっ！まけた！"
 	prompt
 
 FightingDojoG1GiveMonText:
-	text "Indeed, I have"
-	line "lost!"
-	para "But, I beseech"
-	line "you, do not take"
-	cont "our emblem as your"
-	cont "trophy!"
-	para "In return, I will"
-	line "give you a prized"
-	cont "fighting #MON!"
-	para "Choose whichever"
-	line "one you like!"
+	text "たしかに"
+	line "まけた！"
+	para "だが たのむ！"
+	line "わしらのかんばんだけは"
+	cont "もって いかんでくれ！"
+	para "かわりに わしの"
+	line "だいじな かくとう"
+	cont "ポケモンを やろう！"
+	para "すきな ほうを"
+	line "えらぶが いい！"
 	done
 
 FightingDojoG1StayText:
-	text "Ho!"
-	para "Stay and train at"
-	line "Karate with us!"
+	text "うおお！"
+	para "ここに のこって"
+	line "いっしょに カラテを"
+	cont "やらないか！"
 	done
 
 FightingDojoG1GreedyText:
-	text "Better not get"
-	line "greedy..."
+	text "あまり よくばらない"
+	line "ほうが いいぞ…"
 	done
 
 FightingDojoG1HitmonleeText:
-	text "You want the"
-	line "hard-kicking"
-	cont "HITMONLEE?"
+	text "キックの サワムラーに"
+	line "するのか？"
 	done
 
 FightingDojoG1HitmonchanText:
-	text "You want the"
-	line "piston-punching"
-	cont "HITMONCHAN?"
+	text "パンチの エビワラーに"
+	line "するのか？"
 	done
 
 FightingDojoG1GotMonText:
-	text "<PLAYER> received a"
-	line "#MON!"
+	text "<PLAYER>は ポケモンを"
+	line "てにいれた！"
 	done
 FightingDojoGen1_MapEvents:
 	db 0, 0 ; filler

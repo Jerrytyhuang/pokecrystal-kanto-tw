@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 211, 430 ; height, weight
+	db "どくばり@" ; species name
+	dw 9, 195 ; height (dm), weight (hg)
 
-	db   "It is easily"
-	next "agitated and uses"
-	next "its horn for"
+	db   "きがあらくおこりっぽい。"
+	next "てきをみつけると"
+	next "すぐにあたまにある"
 
-	page "offense as soon as"
-	next "it notices an"
-	next "attacker.@"
+	page "かたいどくのツノを"
+	next "ふりかざして"
+	next "もうこうをしかける。@"

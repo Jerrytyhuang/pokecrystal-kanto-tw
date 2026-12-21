@@ -1,10 +1,10 @@
-	db "WATER FISH@" ; species name
-	dw 104, 190 ; height, weight
+	db "みずうお@" ; species name
+	dw 4, 85 ; height (dm), weight (hg)
 
-	db   "A mucous"
-	next "membrane covers"
-	next "its body. Touching"
+	db   "ぜんしんをとうめいなねんまくが"
+	next "おおってまもっている。"
+	next "もしもとてでうっかり"
 
-	page "it barehanded will"
-	next "cause a shooting"
-	next "pain.@"
+	page "さわってしまうと "
+	next "はげしいしびれと"
+	next "いたみをかんじてしまう。@"

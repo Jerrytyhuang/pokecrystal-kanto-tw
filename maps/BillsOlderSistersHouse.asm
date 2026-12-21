@@ -14,15 +14,13 @@ BillsOlderSistersHouseYoungsterScript:
 	jumptextfaceplayer BillsOlderSistersHouseYoungsterText
 
 BillsOlderSisterText:
-	text "My grandpa is at "
-	line "my brother BILL's"
-	cont "on CERULEAN CAPE."
+	text "おじいちゃんはいま"
+	line "あにマサキのいえにいるわ"
 	done
 
 BillsOlderSistersHouseYoungsterText:
-	text "I saw these weird,"
-	line "slow #MON on"
-	cont "CYCLING ROAD."
+	text "サイクリングロードで"
+	line "のろまなポケモンみた"
 	done
 
 BillsOlderSistersHouse_MapEvents:

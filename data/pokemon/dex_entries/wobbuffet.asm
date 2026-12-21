@@ -1,10 +1,10 @@
-	db "PATIENT@" ; species name
-	dw 403, 630 ; height, weight
+	db "がまん@" ; species name
+	dw 13, 285 ; height (dm), weight (hg)
 
-	db   "In order to con-"
-	next "ceal its black"
-	next "tail, it lives in"
+	db   "まっくろなしっぽを"
+	next "かくしておくために "
+	next "うすぐらいどうくつのおくに"
 
-	page "a dark cave and"
-	next "only moves about"
-	next "at night.@"
+	page "すみついており "
+	next "よるになるのをまって"
+	next "うごきだすのである。@"

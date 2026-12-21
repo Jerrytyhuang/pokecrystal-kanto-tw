@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
-	dw 100, 40 ; height, weight
+	db "ことり@" ; species name
+	dw 3, 18 ; height (dm), weight (hg)
 
-	db   "It rapidly flaps"
-	next "its wings in the"
-	next "grass, stirring up"
+	db   "くさむらではばたいて"
+	next "すなぼこりをおこし "
+	next "むしのえものをおいだす。"
 
-	page "a dust cloud that"
-	next "drives insect prey"
-	next "out into the open.@"
+	page "おだやかでたたかいをこのまぬ"
+	next "が なわばりだけは"
+	next "ぜったいにまもろうとする。@"

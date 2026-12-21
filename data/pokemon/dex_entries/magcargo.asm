@@ -1,10 +1,10 @@
-	db "LAVA@" ; species name
-	dw 207, 1210 ; height, weight
+	db "ようがん@" ; species name
+	dw 8, 550 ; height (dm), weight (hg)
 
-	db   "Its body is as hot"
-	next "as lava and is"
-	next "always billowing."
+	db   "ようがんのように"
+	next "あついからだからは"
+	next "いつもゆげがでている。"
 
-	page "Flames will"
-	next "occasionally burst"
-	next "from its shell.@"
+	page "たまにせなかの"
+	next "カラのあいだから"
+	next "ほのおがふきだす。@"

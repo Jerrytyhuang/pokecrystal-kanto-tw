@@ -1,10 +1,10 @@
-	db "POISONMOTH@" ; species name
-	dw 411, 280 ; height, weight
+	db "どくが@" ; species name
+	dw 15, 125 ; height (dm), weight (hg)
 
-	db   "The scales it"
-	next "scatters will"
-	next "paralyze anyone"
+	db   "はねからちらばった"
+	next "りんぷんがからだに"
+	next "すこしつくだけでも "
 
-	page "who touches them,"
-	next "making that person"
-	next "unable to stand.@"
+	page "ぜんしんがしびれて"
+	next "たっていられなく"
+	next "なってしまう。@"

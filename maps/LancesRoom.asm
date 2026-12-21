@@ -205,134 +205,112 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "LANCE: I've been"
-	line "waiting for you."
+	text "ワタル「まって"
+	line "まってたぞ。"
 
-	para "<PLAY_G>!"
+	para "<PLAY_G>！"
 
-	para "I knew that you,"
-	line "with your skills,"
+	para "いたぞ。"
+	line "きみのじつりょくなら"
 
-	para "would eventually"
-	line "reach me here."
+	para "かならずここへくると"
+	line "しんじていた。"
 
-	para "There's no need"
-	line "for words now."
+	para "いまさら"
+	line "ことばはいらぬ。"
+	cont "どちらがつよいか"
 
-	para "We will battle to"
-	line "determine who is"
+	para "しょうぶで"
+	line "きめようではないか。"
+	cont "さいきょうトレーナー"
 
-	para "the stronger of"
-	line "the two of us."
-
-	para "As the most power-"
-	line "ful trainer and as"
-
-	para "the #MON LEAGUE"
-	line "CHAMPION…"
-
-	para "I, LANCE the drag-"
-	line "on master, accept"
-	cont "your challenge!"
+	para "そしてポケモンリーグ"
+	line "チャンピオンとして…"
 	done
 
 LanceBattleWinText:
-	text "…It's over."
+	text "ドラゴンつかいのワタル"
 
-	para "But it's an odd"
-	line "feeling."
+	para "いどみをうけよう！"
+	line "……おわったな。"
 
-	para "I'm not angry that"
-	line "I lost. In fact, I"
-	cont "feel happy."
+	para "だがふしぎな"
+	line "きもちだ。"
+	cont "まけてくやしいとは"
 
-	para "Happy that I"
-	line "witnessed the rise"
-
-	para "of a great new"
-	line "CHAMPION!"
+	para "おもわない。"
+	line "むしろ うれしいぞ。"
+	cont "あたらしいおうじゃの"
 	done
 
 LanceBattleAfterText:
-	text "…Whew."
+	text "たんじょうにたちあえ"
 
-	para "You have become"
-	line "truly powerful,"
-	cont "<PLAY_G>."
+	para "てよかった！"
+	line "……ふう。"
 
-	para "Your #MON have"
-	line "responded to your"
+	para "ほんとうにつよく"
+	line "なったな<PLAY_G>。"
+	cont "きみのつよくまっすぐ"
 
-	para "strong and up-"
-	line "standing nature."
-
-	para "As a trainer, you"
-	line "will continue to"
-
-	para "grow strong with"
-	line "your #MON."
+	para "なこころにポケモンが"
+	line "こたえたんだ。"
+	cont "これからもポケモンと"
 	done
 
 LancesRoomMaryOhNoOakText:
-	text "MARY: Oh, no!"
-	line "It's all over!"
+	text "いっしょに"
+	line "つよくなっていけ。"
 
-	para "PROF.OAK, if you"
-	line "weren't so slow…"
+	para "クルミ「ああっ！"
+	line "おわっちゃった！"
 	done
 
 LancesRoomOakCongratulationsText:
-	text "PROF.OAK: Ah,"
-	line "<PLAY_G>!"
+	text "オーキドはかせがあるく"
+	line "<PLAY_G>！"
 
-	para "It's been a long"
-	line "while."
+	para "のがおそいからよ……"
 
-	para "You certainly look"
-	line "more impressive."
+	para "オーキド「おお "
+	line "ひさしぶりじゃな。"
 
-	para "Your conquest of"
-	line "the LEAGUE is just"
-	cont "fantastic!"
+	para "ますますりっぱに"
+	line "なったのう。"
 
-	para "Your dedication,"
-	line "trust and love for"
+	para "リーグせいは"
+	line "みごとじゃぞ！"
+	cont "ポケモンへのどりょく"
+	cont "しんらいとあいじょう"
 
-	para "your #MON made"
-	line "this happen."
+	para "があればこそじゃ。"
+	line "ポケモンたちも"
 
-	para "Your #MON were"
-	line "outstanding too."
+	para "よくがんばった。"
+	line "きみをしんじたから"
+	cont "こそじゃぞ。"
 
-	para "Because they be-"
-	line "lieved in you as a"
-
-	para "trainer, they per-"
-	line "severed."
-
-	para "Congratulations,"
-	line "<PLAY_G>!"
+	para "おめでとう<PLAY_G>！"
 	done
 
 LancesRoomMaryInterviewText:
-	text "MARY: Let's inter-"
-	line "view the brand new"
-	cont "CHAMPION!"
+	text "クルミ「さあ "
+	line "しんチャンピオンに"
+	cont "インタビューよ！"
 	done
 
 LancesRoomNoisyText:
-	text "LANCE: This is"
-	line "getting to be a"
-	cont "bit too noisy…"
+	text "ワタル「すこし"
+	line "にぎやかだな……"
 
-	para "<PLAY_G>, could you"
-	line "come with me?"
+	para "<PLAY_G> すこし"
+	line "きてくれるか？"
 	done
 
 LancesRoomMaryNoInterviewText:
-	text "MARY: Oh, wait!"
-	line "We haven't done"
-	cont "the interview!"
+	text "クルミ「ちょっと！"
+	line "まだインタビューが"
+	cont "おわってないわよ！"
 	done
 
 LancesRoom_MapEvents:

@@ -66,88 +66,74 @@ UnionCaveB1FBoulder:
 	jumpstd StrengthBoulderScript
 
 HikerPhillipSeenText:
-	text "It's been a while"
-	line "since I last saw"
-	cont "another person."
-
-	para "Don't be shy."
-	line "Let's battle!"
+	text "ひさしぶりに"
+	line "ひとをみたぞ。"
+	para "はずかしがらず"
+	line "しょうぶしよう！"
 	done
 
 HikerPhillipBeatenText:
-	text "Uurggh…"
+	text "ううっ……"
 	done
 
 HikerPhillipAfterBattleText:
-	text "I've been lost for"
-	line "a long time…"
-
-	para "I don't mind it"
-	line "here, but I am"
-	cont "soooo hungry!"
+	text "もうずっとまえから"
+	line "まよってるんだ……"
+	para "ここはいいけど"
+	line "おなかがすいたよ！"
 	done
 
 HikerLeonardSeenText:
-	text "What do you know!"
-	line "A visitor!"
+	text "おや！"
+	line "おきゃくさんだ！"
 	done
 
 HikerLeonardBeatenText:
-	text "Wahahah! You're a"
-	line "feisty one!"
+	text "ワハハ！"
+	line "げんきがいいな！"
 	done
 
 HikerLeonardAfterBattleText:
-	text "I live down here."
-
-	para "You can, too, if"
-	line "you'd like."
-
-	para "There's plenty of"
-	line "room, you see."
+	text "このしたにすんでるんだ。"
+	para "よかったら"
+	line "すんでいいぞ。"
+	para "ばしょは"
+	line "たっぷりあるからな。"
 	done
 
 PokemaniacAndrewSeenText:
-	text "Who's there?"
-
-	para "Leave me and my"
-	line "#MON alone!"
+	text "だれだ？"
+	para "ぼくとポケモンの"
+	line "じゃまをするな！"
 	done
 
 PokemaniacAndrewBeatenText:
-	text "Go…"
-	line "Go away!"
+	text "あ あっちいけ！"
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "Just me and my"
-	line "#MON. I'm de-"
-	cont "lirious with joy."
+	text "ぼくとポケモンだけ。"
+	line "それだけで"
+	cont "しあわせすぎるんだ。"
 	done
 
 PokemaniacCalvinSeenText:
-	text "I came all the way"
-	line "here to conduct my"
-	cont "#MON research."
-
-	para "Let me demonstrate"
-	line "my findings in a"
-	cont "real battle!"
+	text "ポケモンのけんきゅうに"
+	line "ここへきたんだ。"
+	para "じっせんで"
+	line "せいかをみせるぞ！"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "You demonstrated"
-	line "on me!"
+	text "ぎゃくにみせつけ"
+	line "られたな！"
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "I should compile"
-	line "and announce my"
-	cont "study findings."
-
-	para "I might even be-"
-	line "come famous like"
-	cont "PROF.ELM."
+	text "けんきゅうのせいかを"
+	line "はっぴょうしなきゃ。"
+	para "ウツギはかせみたいに"
+	line "ゆうめいになれるかも。"
 	done
 
 UnionCaveB1F_MapEvents:

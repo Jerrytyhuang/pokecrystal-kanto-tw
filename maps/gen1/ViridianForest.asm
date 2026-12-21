@@ -86,148 +86,140 @@ ViridianForestLeavingSign:
 	jumptext VFLeavingSignText
 
 VFYoungster1Text:
-	text "I came here with"
-	line "some friends!"
-	para "They're out for"
-	line "#MON fights!"
+	text "ともだちとみんなで"
+	line "きたんだ！"
+	para "みんなここで"
+	line "しょうぶしてるんだぜ！"
 	done
 
 VFBugCatcher1SeenText:
-	text "Hey! You have"
-	line "#MON! Come on!"
-	cont "Let's battle 'em!"
+	text "おい！ポケモンだ！"
+	line "よし！"
+	cont "しょうぶしようぜ！"
 	done
 
 VFBugCatcher1BeatenText:
-	text "No! CATERPIE can't"
-	line "cut it!"
+	text "うそだろ！"
+	line "キャタピーじゃむりだ"
 	done
 
 VFBugCatcher1AfterText:
-	text "Ssh! You'll scare"
-	line "the bugs away!"
+	text "しーっ！むしがにげて"
+	line "しまうだろ！"
 	done
 
 VFBugCatcher2SeenText:
-	text "Yo! You can't jam"
-	line "out if you're a"
-	cont "#MON trainer!"
+	text "よーし！トレーナーは"
+	line "サボってちゃ"
+	cont "ダメなんだぜ！"
 	done
 
 VFBugCatcher2BeatenText:
-	text "Huh? I ran out of"
-	line "#MON!"
+	text "あれ？ポケモンが"
+	line "みんなたおれたぞ！"
 	done
 
 VFBugCatcher2AfterText:
-	text "Darn! I'm going to"
-	line "catch some"
-	cont "stronger ones!"
+	text "くそっ！もっとつよい"
+	line "ポケモンつかまえよ！"
 	done
 
 VFBugCatcher3SeenText:
-	text "Hey, wait up!"
-	line "What's the hurry?"
+	text "おい ちょっとまて！"
+	line "なんをいそいでるんだ？"
 	done
 
 VFBugCatcher3BeatenText:
-	text "I give! You're"
-	line "good at this!"
+	text "まいったぜ！"
+	line "おまえつよいんだな！"
 	done
 
 VFBugCatcher3AfterText:
-	text "Sometimes, you can"
-	line "find stuff on the"
-	cont "ground!"
-	para "I'm looking for"
-	line "the stuff I"
-	cont "dropped!"
+	text "じめんにどうぐがおちて"
+	line "いることもあるぜ！"
+	para "おれもおとしたものを"
+	line "さがしてるんだ！"
 	done
 
 VFLassSeenText:
-	text "Hi, do you have a"
-	line "PIKACHU?"
+	text "やあ きみ"
+	line "ピカチュウもってる？"
 	done
 
 VFLassBeatenText:
-	text "Oh no,"
-	line "really?"
+	text "うそだろ "
+	line "ほんとうにいるのか？"
 	done
 
 VFLassAfterText:
-	text "I looked forever,"
-	line "but I never found"
-	cont "a PIKACHU here!"
+	text "ずっとさがしてるけど"
+	line "ここではピカチュウが"
+	cont "みつからないんだ！"
 	done
 
 VFBugCatcher4SeenText:
-	text "I'm gonna be the"
-	line "best. You just"
-	cont "can't beat me!"
+	text "さいきょうをめさすんだ！"
+	line "ぜったいにまけないぜ！"
 	done
 
 VFBugCatcher4BeatenText:
-	text "After all I did..."
+	text "あんなにがんばったのに"
 	done
 
 VFBugCatcher4AfterText:
-	text "A METAPOD is cool"
-	line "because its attack"
-	cont "is its defense!"
+	text "トランセルはかっこいい"
+	line "こうげきそのものが"
+	cont "ぼうぎょなんだからな！"
 	done
 
 VFYoungster2Text:
-	text "I ran out of #"
-	line "BALLs to catch"
-	cont "#MON with!"
-	para "You should carry"
-	line "extras!"
+	text "ボールがなくなって"
+	line "ポケモンがつかまえられ"
+	cont "ないんだ！"
+	para "おおめにもってくるかたが"
+	line "いいぞ！"
 	done
 
 VFTrainerTips1Text:
-	text "TRAINER TIPS"
-	para "If you want to"
-	line "avoid battles,"
-	cont "stay away from"
-	cont "grassy areas!"
+	text "トレーナーへのじょげん"
+	para "しょうぶしたくないなら"
+	line "くさむらをさけろ！"
 	done
 
 VFAntidoteSignText:
-	text "For poison, use"
-	line "ANTIDOTE!"
-	para "Get it at #MON"
-	line "MARTs!"
+	text "どくになったら"
+	line "どくけしをつかおう！"
+	para "フレンドリィショップ"
+	line "でうっているぞ！"
 	done
 
 VFTrainerTips2Text:
-	text "TRAINER TIPS"
-	para "Contact PROF.OAK"
-	line "via PC to get your"
-	cont "#DEX evaluated!"
+	text "トレーナーへのじょげん"
+	para "パソコンからオーキド"
+	line "はかせにれんらくすると"
+	cont "ずかんをひょうかして"
+	cont "もらえるぞ！"
 	done
 
 VFTrainerTips3Text:
-	text "TRAINER TIPS"
-	para "No stealing of"
-	line "#MON from other"
-	cont "trainers!"
-	para "Catch only wild"
-	line "#MON!"
+	text "トレーナーへのじょげん"
+	para "ひとのポケモンを"
+	line "うばってはいけない！"
+	para "やせいのポケモンだけを"
+	line "つかまえよう！"
 	done
 
 VFTrainerTips4Text:
-	text "TRAINER TIPS"
-	para "Weaken #MON"
-	line "before attempting"
-	cont "capture!"
-	para "When healthy, they"
-	line "may escape!"
+	text "トレーナーへのじょげん"
+	para "つかまえるまえにまず"
+	line "よわらせよう！"
+	para "げんきなままだと"
+	line "にげることもあるぞ！"
 	done
 
 VFLeavingSignText:
-	text "LEAVING"
-	line "VIRIDIAN FOREST"
-	para "PEWTER CITY AHEAD"
+	text "トキワのもりでぐち"
+	para "このさきニビシティ"
 	done
 
 ViridianForest_MapEvents:

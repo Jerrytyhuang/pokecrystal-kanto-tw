@@ -79,35 +79,33 @@ ViridianMartPlayerWalksToClerkMovement:
 	step_end
 
 ViridianMartClerkHeyText:
-	text "CLERK: Hey! You"
-	line "came from PALLET?"
+	text "てんいん「おい！ きみ"
+	line "マサラタウンからかい？"
 	done
 
 ViridianMartParcelQuestText:
-	text "You know PROF.OAK,"
-	line "right? His order"
-	cont "came in."
-	para "Will you take it"
-	line "to him?"
+	text "オーキドはかせから"
+	line "おとどけもののちゅうもん"
+
+	para "とどけて くれないか？"
+	line "たのむよ！"
 	done
 
 ViridianMartClerkPleaseDeliverText:
-	text "Okay! Say hi to"
-	line "PROF.OAK for me!"
+	text "これをオーキドはかせに"
+	line "わたして くれよ！"
 	done
 
 ViridianMartLassText:
-	text "The GYM LEADER"
-	line "here is totally"
-	cont "cool."
+	text "ここの ジムリーダーは"
+	line "すごく つよいぞ。"
 	done
 
 ViridianMartCooltrainerMText:
-	text "Have you been to"
-	line "CINNABAR?"
+	text "グレンじまに"
 
-	para "It's an island way"
-	line "south of here."
+	para "みなみの とおい"
+	line "しまに あるんだ。"
 	done
 
 ViridianMart_MapEvents:

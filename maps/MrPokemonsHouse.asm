@@ -171,203 +171,155 @@ MrPokemonsHouse_OakExits:
 	step_end
 
 MrPokemonIntroText1:
-	text "Hello, hello! You"
-	line "must be <PLAY_G>."
-
-	para "PROF.ELM said that"
-	line "you would visit."
+	text "やあやあ！"
+	line "きみがきっと"
+	cont "<PLAY_G>だね。"
+	para "ウツギはかせから"
+	line "きいているよ。"
 	done
 
 MrPokemonIntroText2:
-	text "This is what I"
-	line "want PROF.ELM to"
-	cont "examine."
+	text "これがウツギはかせに"
+	line "しらべてほしい"
+	cont "ものなんだ。"
 	done
 
 MrPokemonsHouse_GotEggText:
-	text "<PLAYER> received"
-	line "MYSTERY EGG."
+	text "<PLAYER>は"
+	line "タマゴをもらった！"
 	done
 
 MrPokemonIntroText3:
-	text "I know a couple"
-	line "who run a #MON"
-	cont "DAY-CARE service."
-
-	para "They gave me that"
-	line "EGG."
-
-	para "I was intrigued,"
-	line "so I sent mail to"
-	cont "PROF.ELM."
-
-	para "For #MON evolu-"
-	line "tion, PROF.ELM is"
-	cont "the authority."
+	text "そだてやをしている"
+	line "しりあいのふうふが"
+	cont "いるんだよ。"
+	para "そのタマゴは"
+	line "そのふうふにもらった。"
+	para "きになってね "
+	line "ウツギはかせに"
+	cont "てがみをかいたのさ。"
+	para "ポケモンのしんかなら"
+	line "ウツギはかせが"
+	cont "いちばんくわしいからね"
 	done
 
 MrPokemonIntroText4:
-	text "Even PROF.OAK here"
-	line "recognizes that."
+	text "あのオーキドはかせも"
+	line "そうみとめて"
+	cont "いるんだよ。"
 	done
 
 MrPokemonIntroText5:
-	text "If my assumption"
-	line "is correct, PROF."
-	cont "ELM will know it."
+	text "わたしのよそうが"
+	line "あたっていれば"
+	cont "ウツギはかせなら"
+	cont "きっとわかるはずさ。"
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
-	text "You are returning"
-	line "to PROF.ELM?"
-
-	para "Here. Your #MON"
-	line "should have some"
-	cont "rest."
+	text "ウツギはかせのところへ"
+	line "もどるのかい？"
+	para "ポケモンをすこし"
+	line "やすませていってね。"
 	done
 
 MrPokemonText_ImDependingOnYou:
-	text "I'm depending on"
-	line "you!"
+	text "たのんだよ！"
 	done
 
 MrPokemonText_AlwaysNewDiscoveries:
-	text "Life is delight-"
-	line "ful! Always, new"
-
-	para "discoveries to be"
-	line "made!"
+	text "じんせいはすばらしい！"
+	line "まいにちがはっけんだ！"
 	done
 
 MrPokemonsHouse_OakText1:
-	text "OAK: Aha! So"
-	line "you're <PLAY_G>!"
-
-	para "I'm OAK! A #MON"
-	line "researcher."
-
-	para "I was just visit-"
-	line "ing my old friend"
-	cont "MR.#MON."
-
-	para "I heard you were"
-	line "running an errand"
-
-	para "for PROF.ELM, so I"
-	line "waited here."
-
-	para "Oh! What's this?"
-	line "A rare #MON!"
-
-	para "Let's see…"
-
-	para "Hm, I see!"
-
-	para "I understand why"
-	line "PROF.ELM gave you"
-
-	para "a #MON for this"
-	line "errand."
-
-	para "To researchers"
-	line "like PROF.ELM and"
-
-	para "I, #MON are our"
-	line "friends."
-
-	para "He saw that you"
-	line "would treat your"
-
-	para "#MON with love"
-	line "and care."
-
-	para "…Ah!"
-
-	para "You seem to be"
-	line "dependable."
-
-	para "How would you like"
-	line "to help me out?"
-
-	para "See? This is the"
-	line "latest version of"
-	cont "#DEX."
-
-	para "It automatically"
-	line "records data on"
-
-	para "#MON you've"
-	line "seen or caught."
-
-	para "It's a hi-tech"
-	line "encyclopedia!"
+	text "オーキド：ほう！"
+	line "<PLAY_G>！"
+	cont "ジョウトにきたのか！"
+	para "ふるくからのともだちの"
+	line "ポケモンじいさんに"
+	para "あいにきてな。"
+	line "ウツギのおつかいと"
+	cont "きいてまっていたよ。"
+	para "おっ！これはなんだ？"
+	line "めずらしいポケモンだ！"
+	para "みせておくれ……"
+	para "ふむ なるほど！"
+	para "ウツギがきみに"
+	line "ポケモンをたくした"
+	cont "わけがわかったぞ。"
+	para "わしらけんきゅうしゃに"
+	line "とってポケモンは"
+	cont "ともだちだからな。"
+	para "きみならあいじょうを"
+	line "もってそだてて"
+	cont "くれるとみたんだろう。"
+	para "……そうだ！"
+	para "<PLAY_G> "
+	line "ずかんをすこし"
+	cont "かしてくれないか。"
+	para "さいしんのかたちにして"
+	line "ジョウトのポケモンも"
+	cont "きろくできるように"
+	cont "してやろう。"
+	para "これでジョウトで"
+	line "みつけたりつかまえた"
+	cont "ポケモンがじどうで"
+	cont "きろくされるぞ！"
 	done
 
 MrPokemonsHouse_GetDexText:
-	text "<PLAYER> received"
-	line "#DEX!"
+	text "<PLAYER>のずかんが"
+	line "バージョンアップした！"
 	done
 
 MrPokemonsHouse_OakText2:
-	text "Go meet many kinds"
-	line "of #MON and"
-
-	para "complete that"
-	line "#DEX!"
-
-	para "But I've stayed"
-	line "too long."
-
-	para "I have to get to"
-	line "GOLDENROD for my"
-	cont "usual radio show."
-
-	para "<PLAY_G>, I'm"
-	line "counting on you!"
+	text "たくさんのポケモンに"
+	line "あってずかんを"
+	cont "かんせいさせてくれ！"
+	para "おっと ながいしたな。"
+	para "これからコガネで"
+	line "ラジオのしゅうろくが"
+	cont "あるんだった。"
+	para "<PLAY_G> "
+	line "たのんだよ！"
 	done
 
 MrPokemonText_GimmeTheScale:
-	text "Hm? That SCALE!"
-	line "What's that?"
-	cont "A red GYARADOS?"
-
-	para "That's rare! "
-	line "I, I want it…"
-
-	para "<PLAY_G>, would you"
-	line "care to trade it?"
-
-	para "I can offer this"
-	line "EXP.SHARE I got"
-	cont "from PROF.OAK."
+	text "おっ？そのウロコは！"
+	line "それはなんだい？"
+	cont "あかいギャラドス？"
+	para "めずらしい！"
+	line "ほ ほしいなあ……"
+	para "<PLAY_G> "
+	line "わたしとこうかん"
+	cont "してくれないかい？"
+	para "オーキドはかせに"
+	line "もらったがくしゅう"
+	cont "そうちとこうかんだ。"
 	done
 
 MrPokemonText_Disappointed:
-	text "That's disappoint-"
-	line "ing. That happens"
-	cont "to be very rare."
+	text "ざんねんだ。"
+	line "とってもめずらしい"
+	cont "ものなんだけどね。"
 	done
 
 MrPokemonsHouse_ForeignMagazinesText:
-	text "It's packed with"
-	line "foreign magazines."
-
-	para "Can't even read"
-	line "their titles…"
+	text "がいこくのざっしが"
+	para "ぎっしり。タイトルも"
+	line "よめないや……"
 	done
 
 MrPokemonsHouse_BrokenComputerText:
-	text "It's a big com-"
-	line "puter. Hmm. It's"
-	cont "broken."
+	text "おおきなパソコンだ。"
+	line "ん……こわれている。"
 	done
 
 MrPokemonsHouse_StrangeCoinsText:
-	text "A whole pile of"
-	line "strange coins!"
-
-	para "Maybe they're from"
-	line "another country…"
+	text "ふしぎなコインだらけ！"
+	para "がいこくのものかも"
+	line "しれない……"
 	done
 
 MrPokemonsHouse_MapEvents:

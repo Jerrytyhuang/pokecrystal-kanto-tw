@@ -1,82 +1,73 @@
 BeverlyMadeMonEvenCuterText:
-	text "I fancied up my"
-	line "@"
+	text "@"
 	text_ram wStringBuffer4
-	text " and"
+	text_start
+	line "をおめかししたら"
 
-	para "made it even cuter"
-	line "than before!"
+	para "まえよりもっと"
+	line "かわいくなったの！"
 	done
 
 BeverlyDefeatedMonText:
-	text "I happened to come"
-	line "across a wild"
-	cont "SNUBBULL recently."
+	text "このまえやせいの"
+	line "ブルーをみたの。"
 
-	para "My SNUBBULL, I"
-	line "assure you, was"
-
-	para "far cuter than the"
-	line "wild one."
+	para "やっぱりうちのこの"
+	line "ほうがずっと"
+	cont "かわいいわね！"
 	done
 
 BeverlyLostAMonText:
-	text "I happened to see"
-	line "a wild MARILL the"
+	text "こないだやせいの"
+	line "マリルをみた…"
+	cont "とばかり"
+	cont "おもってたら。"
 
-	para "other day."
-	line "Or so I thought."
-
-	para "A closer look"
-	line "showed it was"
-
-	para "@"
+	para "よくみたら"
+	line "@"
 	text_ram wStringBuffer4
-	text ". I was"
-	line "quite miffed."
+	text "。"
+	cont "ちょっぴりおこれたわ"
+	cont "。"
 	done
 
 BeverlyHangUpText:
-	text "You can expect a"
-	line "call from me."
+	text "またでんわするわね。"
+	line "たのしみにしてて。"
 	done
 
 BeverlyFoundItemText:
-	text "My husband got"
-	line "some NUGGETS."
+	text "しゅじんがきんのたまを"
+	line "もらったの。"
 
-	para "If you'd like, you"
-	line "could have one as"
+	para "よかったら"
+	line "ひとつあげるわ。"
+	cont "おはなしのおれいよ。"
+	cont "。"
 
-	para "thanks for helping"
-	line "me out."
-
-	para "I'll be at"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text "."
+	text "。"
 
-	para "Please come see me"
-	line "when you can."
+	para "ひまなときに"
+	line "とりにきてね。"
 	done
 
 BeverlyLetsChatAboutMonAgainText:
-	text "Are your #MON"
-	line "in prime form?"
+	text "あなたのポケモン"
+	line "げんきにしてる？"
 
-	para "Let's chat about"
-	line "#MON again."
+	para "またポケモンの"
+	line "おはなしましょうね。"
 	done
 
 BeverlyComePickUpText:
-	text "Pardon?"
-	line "Oh, the NUGGET?"
+	text "え？きんのたま？"
+	line "そうそう。"
 
-	para "There's no need to"
-	line "hurry. Come see me"
-
-	para "in @"
+	para "いそがなくていいの。"
+	line "@"
 	text_ram wStringBuffer5
 	text_start
-	line "when you can."
+	cont "でまってるわね。"
 	done

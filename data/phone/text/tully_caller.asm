@@ -1,104 +1,100 @@
 TullyMonHasGrownText:
-	text "My @"
+	text "おれの@"
 	text_ram wStringBuffer4
-	text " has"
-	line "grown again."
+	text_start
+	line "またおおきくなった。"
 
-	para "It was only about"
-	line "so big when I"
-
-	para "caught it, but now"
-	line "it's way bigger."
+	para "さいしょはこんなに"
+	line "ちいさかったのに いま"
+	cont "ではでかいんだぜ。"
 	done
 
 TullyDefeatedMonText:
-	text "Oh yeah, I KO'd a"
-	line "wild @"
+	text "そういややせいのを"
+	line "たおしたぞ。"
+	cont "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "It was huge, like"
-	line "this big even."
+	para "そいつがでかくて "
+	line "これくらいあった。"
 
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	para "まあでんわじゃ"
+	line "みえないけどな。"
+	cont "……"
 	done
 
 TullyLostAMonText:
-	text "Oh yeah, I lost a"
-	line "wild @"
+	text "そういややせいの"
+	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text_start
+	cont "をのがしたぞ。"
 
-	para "It was huge, like"
-	line "this big even."
+	para "そいつがでかくて "
+	line "これくらいあった。"
 
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	para "まあでんわじゃ"
+	line "みえないけどな。"
+	cont "……"
 	done
 
 TullyBattleRematchText:
-	text "We should get a"
-	line "battle going!"
+	text "ひとしょうぶしようぜ。"
+	line "！"
 
-	para "I'll be fishing on"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "でつりしてる。"
 
-	para "Swing by if you"
-	line "have the time."
+	para "ひまなら"
+	line "よっていけよ。"
 	done
 
 TullyHangUpText:
-	text "Well, I'll be"
-	line "seeing you."
+	text "よし またな。"
 	done
 
 TullyFoundItemText:
-	text "I picked up a good"
-	line "little thing at"
-	cont "the water's edge."
+	text "みずへんでいいものを"
+	line "みつけたぜ。"
 
-	para "Like I promised,"
-	line "it's yours."
+	para "やくそくどおり"
+	line "きみにやるよ。"
 
-	para "I'll be waiting on"
-	line "@"
+	para "@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "でまってるぜ。"
 	done
 
 TullyNoItemText:
-	text "Have I found"
-	line "anything good?"
+	text "いいものみつけた"
+	line "かだって？"
 
-	para "Nope, not yet."
-
-	para "It's like fishing,"
-	line "you need patience."
+	para "まだだ。つりとおなじ"
+	line "できながにまてよ。"
 	done
 
 TullyForwardText:
-	text "Yup, TULLY here…"
+	text "はい タリーだよ。"
 
-	para "<PLAY_G>? What?"
-	line "You're lost?"
+	para "<PLAY_G>？なんだ"
+	line "まよったのか？"
 
-	para "Our battle will be"
-	line "on @"
+	para "しょうぶのばしょは"
+	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "だぞ。"
 	done
 
 TullyHurryText:
-	text "I've got something"
-	line "good for you."
+	text "いいものを"
+	line "よういしてるぜ。"
 
-	para "Hustle over to"
+	para "はやくおいで"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text "へな。"
 	done

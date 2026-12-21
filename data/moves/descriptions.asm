@@ -268,1005 +268,1005 @@ Move00Description:
 	db "?@"
 
 PoundDescription:
-	db   "Pounds with fore-"
-	next "legs or tail.@"
+	db   "まえあしやしっぽで"
+	next "あいてをたたく。@"
 
 KarateChopDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "きゅうしょに"
+	next "あたりやすい。@"
 
 DoubleslapDescription:
-	db   "Repeatedly slaps"
-	next "2-5 times.@"
+	db   "れんぞくで"
+	next "２ー５かいたたく。@"
 
 CometPunchDescription:
-	db   "Repeatedly punches"
-	next "2-5 times.@"
+	db   "れんぞくで"
+	next "２ー５かいなぐる。@"
 
 MegaPunchDescription:
-	db   "A powerful punch"
-	next "thrown very hard.@"
+	db   "ちからをこめて"
+	next "あいてをなぐる。@"
 
 PayDayDescription:
-	db   "Throws coins. Gets"
-	next "them back later.@"
+	db   "こばんをなげる。"
+	next "あとでひろえる。@"
 
 FirePunchDescription:
-	db   "A fiery punch. May"
-	next "cause a burn.@"
+	db   "ほのおのパンチ。"
+	next "ときどきやけどにする。@"
 
 IcePunchDescription:
-	db   "An icy punch. May"
-	next "cause freezing.@"
+	db   "れいとうのパンチ。"
+	next "ときどきこおりにする。@"
 
 ThunderpunchDescription:
-	db   "An electric punch."
-	next "It may paralyze.@"
+	db   "でんきのパンチ。"
+	next "ときどきまひにする。@"
 
 ScratchDescription:
-	db   "Scratches with"
-	next "sharp claws.@"
+	db   "するどいツメで"
+	next "あいてをひっかく。@"
 
 VicegripDescription:
-	db   "Grips with power-"
-	next "ful pincers.@"
+	db   "つよいハサミで"
+	next "あいてをはさむ。@"
 
 GuillotineDescription:
-	db   "A one-hit KO,"
-	next "pincer attack.@"
+	db   "ハサミでたつ。"
+	next "いちげきひっさつ。@"
 
 RazorWindDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "１ターンめでため"
+	next "２ターンめでこうげき。@"
 
 SwordsDanceDescription:
-	db   "A dance that in-"
-	next "creases ATTACK.@"
+	db   "たたかいのまいをおどり"
+	next "こうげきをぐーんとじょうしょう。@"
 
 CutDescription:
-	db   "Cuts using claws,"
-	next "scythes, etc.@"
+	db   "ツメやカマで"
+	next "あいてをきりさく。@"
 
 GustDescription:
-	db   "Whips up a strong"
-	next "gust of wind.@"
+	db   "つよいかぜをおこして"
+	next "あいてをこうげきする。@"
 
 WingAttackDescription:
-	db   "Strikes the target"
-	next "with wings.@"
+	db   "つばさをひろげて"
+	next "あいてをうつ。@"
 
 WhirlwindDescription:
-	db   "Blows away the foe"
-	next "& ends battle.@"
+	db   "あいてをふきとばし"
+	next "せんとうをおわらせる。@"
 
 FlyDescription:
-	db   "1st turn: Fly"
-	next "2nd turn: Attack@"
+	db   "１ターンめでとび"
+	next "２ターンめでこうげき。@"
 
 BindDescription:
-	db   "Binds the target"
-	next "for 2-5 turns.@"
+	db   "あいてを"
+	next "２ー５かいしばる。@"
 
 SlamDescription:
-	db   "Slams the foe with"
-	next "a tail, vine, etc.@"
+	db   "しっぽやツルで"
+	next "たたきつける。@"
 
 VineWhipDescription:
-	db   "Whips the foe with"
-	next "slender vines.@"
+	db   "ほそながいツルで"
+	next "あいてをむちうつ。@"
 
 StompDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "ふみつけこうげき。"
+	next "ときどきひるませる。@"
 
 DoubleKickDescription:
-	db   "A double kicking"
-	next "attack.@"
+	db   "りょうあしで２かい"
+	next "れんぞくでける。@"
 
 MegaKickDescription:
-	db   "A powerful kicking"
-	next "attack.@"
+	db   "ちからをこめて"
+	next "あいてをけりつける。@"
 
 JumpKickDescription:
-	db   "May miss, damaging"
-	next "the user.@"
+	db   "はずれるとじぶんが"
+	next "ダメージをうける。@"
 
 RollingKickDescription:
-	db   "A fast, spinning"
-	next "kick.@"
+	db   "こうそくでかいてんして"
+	next "あいてをけりあげる。@"
 
 SandAttackDescription:
-	db   "Reduces accuracy"
-	next "by throwing sand.@"
+	db   "かおにすなをかけて"
+	next "めいちゅうをさげる。@"
 
 HeadbuttDescription:
-	db   "An attack that may"
-	next "make foe flinch.@"
+	db   "ずつきでこうげき。"
+	next "ときどきひるませる。@"
 
 HornAttackDescription:
-	db   "An attack using a"
-	next "horn to jab.@"
+	db   "するどいツノで"
+	next "あいてをつきさす。@"
 
 FuryAttackDescription:
-	db   "Jabs the target"
-	next "2-5 times.@"
+	db   "ツノやくちばしでれんぞく"
+	next "２ー５かいつく。@"
 
 HornDrillDescription:
-	db   "A one-hit KO,"
-	next "drill attack.@"
+	db   "ツノでえぐる。"
+	next "いちげきひっさつ。@"
 
 TackleDescription:
-	db   "A full-body charge"
-	next "attack.@"
+	db   "からだぜんからだで"
+	next "ぶつかっていく。@"
 
 BodySlamDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "からだでのしかかる。"
+	next "ときどきまひにする。@"
 
 WrapDescription:
-	db   "Squeezes the foe"
-	next "for 2-5 turns.@"
+	db   "あいてにまきつき"
+	next "２ー５かいこうげきする。@"
 
 TakeDownDescription:
-	db   "A tackle that also"
-	next "hurts the user.@"
+	db   "はげしくぶつかり"
+	next "じぶんもきずつく。@"
 
 ThrashDescription:
-	db   "Works 2-3 turns"
-	next "and confuses user.@"
+	db   "２ー３かいあばれ"
+	next "あとでこんらんする。@"
 
 DoubleEdgeDescription:
-	db   "A tackle that also"
-	next "hurts the user.@"
+	db   "すてみのとつげき。"
+	next "じぶんもきずつく。@"
 
 TailWhipDescription:
-	db   "Lowers the foe's"
-	next "DEFENSE.@"
+	db   "しっぽをふって"
+	next "ぼうぎょをさげる。@"
 
 PoisonStingDescription:
-	db   "An attack that may"
-	next "poison the target.@"
+	db   "どくばりでさす。"
+	next "ときどきどくにする。@"
 
 TwineedleDescription:
-	db   "Jabs the foe twice"
-	next "using stingers.@"
+	db   "２ぽんのどくばりで"
+	next "２かいれんぞくでさす。@"
 
 PinMissileDescription:
-	db   "Fires pins that"
-	next "strike 2-5 times.@"
+	db   "するどいはりをれんぞく"
+	next "２ー５かいとばす。@"
 
 LeerDescription:
-	db   "Reduces the foe's"
-	next "DEFENSE.@"
+	db   "するどいめつきで"
+	next "ぼうぎょをさげる。@"
 
 BiteDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "はでかみつく。"
+	next "ときどきひるませる。@"
 
 GrowlDescription:
-	db   "Reduces the foe's"
-	next "ATTACK.@"
+	db   "かわいくないて"
+	next "こうげきをさげる。@"
 
 RoarDescription:
-	db   "Scares wild foes"
-	next "to end battle.@"
+	db   "ほえてやせいの"
+	next "ポケモンをおいはらう@"
 
 SingDescription:
-	db   "May cause the foe"
-	next "to fall asleep.@"
+	db   "うたをきかせて"
+	next "あいてをねむらせる。@"
 
 SupersonicDescription:
-	db   "Sound waves that"
-	next "cause confusion.@"
+	db   "ちょうおとなみをだして"
+	next "あいてをこんらんさせる。@"
 
 SonicboomDescription:
-	db   "Always inflicts"
-	next "20HP damage.@"
+	db   "かならず２０の"
+	next "ダメージをあたえる。@"
 
 DisableDescription:
-	db   "Disables the foe's"
-	next "most recent move.@"
+	db   "あいてのちょくぜんの"
+	next "わざをふうじる。@"
 
 AcidDescription:
-	db   "An attack that may"
-	next "lower DEFENSE.@"
+	db   "ようかいえき。"
+	next "ときどきぼうぎょをさげる。@"
 
 EmberDescription:
-	db   "An attack that may"
-	next "inflict a burn.@"
+	db   "ちいさなほのおをはく。"
+	next "ときどきやけどにする。@"
 
 FlamethrowerDescription:
-	db   "An attack that may"
-	next "inflict a burn.@"
+	db   "はげしいほのおをはく。"
+	next "ときどきやけどにする。@"
 
 MistDescription:
-	db   "Prevents stat"
-	next "reduction.@"
+	db   "しろいきりでのうちからを"
+	next "さげられなくする。@"
 
 WaterGunDescription:
-	db   "Squirts water to"
-	next "attack.@"
+	db   "みずのたまをうって"
+	next "あいてをこうげきする。@"
 
 HydroPumpDescription:
-	db   "A powerful water-"
-	next "type attack.@"
+	db   "つよいみずのながれで"
+	next "あいてをこうげきする。@"
 
 SurfDescription:
-	db   "A strong water-"
-	next "type attack.@"
+	db   "おおきななみをおこし"
+	next "あいてをこうげきする。@"
 
 IceBeamDescription:
-	db   "An attack that may"
-	next "freeze the foe.@"
+	db   "れいとうビーム。"
+	next "ときどきこおりにする。@"
 
 BlizzardDescription:
-	db   "An attack that may"
-	next "freeze the foe.@"
+	db   "はげしいふきゆき。"
+	next "ときどきこおりにする。@"
 
 PsybeamDescription:
-	db   "An attack that may"
-	next "confuse the foe.@"
+	db   "きみょうなひかりせん。"
+	next "ときどきこんらんさせる。@"
 
 BubblebeamDescription:
-	db   "An attack that may"
-	next "lower SPEED.@"
+	db   "あわをふきだす。"
+	next "ときどきすばやささげ。@"
 
 AuroraBeamDescription:
-	db   "An attack that may"
-	next "lower ATTACK.@"
+	db   "にじいろのひかりせん。"
+	next "ときどきこうげきをさげる。@"
 
 HyperBeamDescription:
-	db   "1st turn: Attack"
-	next "2nd turn: Rest@"
+	db   "あながちからなこうげきだが"
+	next "つぎのターンやすむ。@"
 
 PeckDescription:
-	db   "Jabs the foe with"
-	next "a beak, etc.@"
+	db   "くちばしで"
+	next "あいてをつつく。@"
 
 DrillPeckDescription:
-	db   "A strong, spin-"
-	next "ning-peck attack.@"
+	db   "からだをかいてんして"
+	next "くちばしでつきさす。@"
 
 SubmissionDescription:
-	db   "An attack that al-"
-	next "so hurts the user.@"
+	db   "すてみのなげわざ。"
+	next "じぶんもきずつく。@"
 
 LowKickDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "あしもとをける。"
+	next "ときどきひるませる。@"
 
 CounterDescription:
-	db   "Returns a physical"
-	next "blow double.@"
+	db   "ぶつりこうげきを"
+	next "ばいにしてかえす。@"
 
 SeismicTossDescription:
-	db   "The user's level"
-	next "equals damage HP.@"
+	db   "じぶんのレベルと"
+	next "おなじダメージ。@"
 
 StrengthDescription:
-	db   "A powerful physi-"
-	next "cal attack.@"
+	db   "ちからをこめて"
+	next "あいてをなぐりつける。@"
 
 AbsorbDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "たいりょくをすいとる。"
+	next "はんぶんかいふくする。@"
 
 MegaDrainDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "たいりょくをすいとる。"
+	next "はんぶんかいふくする。@"
 
 LeechSeedDescription:
-	db   "Steals HP from the"
-	next "foe on every turn.@"
+	db   "タネをうえつけ"
+	next "まいターンたいりょくきゅうしゅう。@"
 
 GrowthDescription:
-	db   "Raises the SPCL."
-	next "ATK rating.@"
+	db   "からだをせいちょうさせて"
+	next "とっこうをあげる。@"
 
 RazorLeafDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "はをとばす。"
+	next "きゅうしょにあたりやすい。@"
 
 SolarbeamDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "１ターンでひかりきゅうしゅう"
+	next "２ターンめでこうげき。@"
 
 PoisonpowderDescription:
-	db   "A move that may"
-	next "poison the foe.@"
+	db   "どくのこなをまいて"
+	next "どくにする。@"
 
 StunSporeDescription:
-	db   "A move that may"
-	next "paralyze the foe.@"
+	db   "しびれこなをまき"
+	next "まひにする。@"
 
 SleepPowderDescription:
-	db   "May cause the foe"
-	next "to fall asleep.@"
+	db   "ねむりこなをまき"
+	next "ねむらせる。@"
 
 PetalDanceDescription:
-	db   "Works 2-3 turns"
-	next "and confuses user.@"
+	db   "２ー３かいまい"
+	next "あとでこんらんする。@"
 
 StringShotDescription:
-	db   "A move that lowers"
-	next "the foe's SPEED.@"
+	db   "いとをまきつけ"
+	next "すばやさをさげる。@"
 
 DragonRageDescription:
-	db   "Always inflicts"
-	next "40HP damage.@"
+	db   "かならず４０の"
+	next "ダメージをあたえる。@"
 
 FireSpinDescription:
-	db   "Traps foe in fire"
-	next "for 2-5 turns.@"
+	db   "ほのおのうずのなかに"
+	next "２ー５かいとじこめる@"
 
 ThundershockDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "でんきショック。"
+	next "ときどきまひにする。@"
 
 ThunderboltDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "あながちからなでんげき。"
+	next "ときどきまひにする。@"
 
 ThunderWaveDescription:
-	db   "A move that may"
-	next "cause paralysis.@"
+	db   "よわいでんげきで"
+	next "あいてをまひにする。@"
 
 ThunderDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "かみなりをおとす。"
+	next "ときどきまひにする。@"
 
 RockThrowDescription:
-	db   "Drops rocks on the"
-	next "enemy.@"
+	db   "いわをおとして"
+	next "あいてをこうげきする。@"
 
 EarthquakeDescription:
-	db   "Tough but useless"
-	next "vs. flying foes.@"
+	db   "じしんをおこす。"
+	next "ひこうにはあたらぬ。@"
 
 FissureDescription:
-	db   "A ground-type,"
-	next "one-hit KO attack.@"
+	db   "われめにおとし"
+	next "いちげきひっさつ。@"
 
 DigDescription:
-	db   "1st turn: Burrow"
-	next "2nd turn: Attack@"
+	db   "１ターンであなほり"
+	next "２ターンめでこうげき。@"
 
 ToxicDescription:
-	db   "A poison move with"
-	next "increasing damage.@"
+	db   "もうどくにして"
+	next "ダメージがふえる。@"
 
 ConfusionDescription:
-	db   "An attack that may"
-	next "cause confusion.@"
+	db   "ねんちからこうげき。"
+	next "ときどきこんらんさせる。@"
 
 PsychicMDescription:
-	db   "An attack that may"
-	next "lower SPCL.DEF.@"
+	db   "あながちからなねんちから。"
+	next "ときどきとくぼうをさげる。@"
 
 HypnosisDescription:
-	db   "May put the foe to"
-	next "sleep.@"
+	db   "さいみんじゅつで"
+	next "あいてをねむらせる。@"
 
 MeditateDescription:
-	db   "Raises the user's"
-	next "ATTACK.@"
+	db   "ちからをひきだし"
+	next "こうげきをあげる。@"
 
 AgilityDescription:
-	db   "Sharply increases"
-	next "the user's SPEED.@"
+	db   "からだをかるくして"
+	next "すばやさぐーんとじょうしょう@"
 
 QuickAttackDescription:
-	db   "Lets the user get"
-	next "in the first hit.@"
+	db   "すごいはやさで"
+	next "かならずせんせいこうげき。@"
 
 RageDescription:
-	db   "Raises ATTACK if"
-	next "the user is hit.@"
+	db   "こうげきをうけると"
+	next "こうげきがあがる。@"
 
 TeleportDescription:
-	db   "A move for fleeing"
-	next "from battle.@"
+	db   "やせいポケモンから"
+	next "にげられる。@"
 
 NightShadeDescription:
-	db   "The user's level"
-	next "equals damage HP.@"
+	db   "じぶんのレベルと"
+	next "おなじダメージ。@"
 
 MimicDescription:
-	db   "Copies a move used"
-	next "by the foe.@"
+	db   "あいてがつかった"
+	next "わざをまねる。@"
 
 ScreechDescription:
-	db   "Sharply reduces"
-	next "the foe's DEFENSE.@"
+	db   "いやなおとで"
+	next "ぼうぎょぐーんとかこう。@"
 
 DoubleTeamDescription:
-	db   "Heightens evasive-"
-	next "ness.@"
+	db   "ぶんしんをつくり"
+	next "かいひりつをあげる。@"
 
 RecoverDescription:
-	db   "Restores HP by 1/2"
-	next "the max HP.@"
+	db   "さいだいたいりょくの"
+	next "はんぶんをかいふくする。@"
 
 HardenDescription:
-	db   "Raises the user's"
-	next "DEFENSE.@"
+	db   "からだをかたくして"
+	next "ぼうぎょをあげる。@"
 
 MinimizeDescription:
-	db   "Heightens evasive-"
-	next "ness.@"
+	db   "からだをちいさくして"
+	next "かいひりつをあげる。@"
 
 SmokescreenDescription:
-	db   "Lowers the foe's"
-	next "accuracy.@"
+	db   "けむりをだして"
+	next "めいちゅうりつをさげる。@"
 
 ConfuseRayDescription:
-	db   "A move that causes"
-	next "confusion.@"
+	db   "あやしいひかりで"
+	next "あいてをこんらんさせる。@"
 
 WithdrawDescription:
-	db   "Heightens the"
-	next "user's DEFENSE.@"
+	db   "カラにこもり"
+	next "ぼうぎょをあげる。@"
 
 DefenseCurlDescription:
-	db   "Heightens the"
-	next "user's DEFENSE.@"
+	db   "からだをまるくして"
+	next "ぼうぎょをあげる。@"
 
 BarrierDescription:
-	db   "Sharply increases"
-	next "user's DEFENSE.@"
+	db   "バリアーをはって"
+	next "ぼうぎょぐーんとじょうしょう。@"
 
 LightScreenDescription:
-	db   "Ups SPCL.DEF with"
-	next "a wall of light.@"
+	db   "ひかりのカベをはり"
+	next "とくぼうをあげる。@"
 
 HazeDescription:
-	db   "Eliminates all"
-	next "stat changes.@"
+	db   "すべてののうちからの"
+	next "へんかをもどす。@"
 
 ReflectDescription:
-	db   "Raises DEFENSE"
-	next "with a barrier.@"
+	db   "リフレクターで"
+	next "ぼうぎょをあげる。@"
 
 FocusEnergyDescription:
-	db   "Raises the criti-"
-	next "cal hit ratio.@"
+	db   "きあいをためて"
+	next "きゅうしょにあたりやすい@"
 
 BideDescription:
-	db   "Waits 2-3 turns &"
-	next "hits back double.@"
+	db   "２ー３かいたえて"
+	next "ばいにしてかえす。@"
 
 MetronomeDescription:
-	db   "Randomly uses any"
-	next "#MON move.@"
+	db   "どんなわざがでるか"
+	next "わからない。@"
 
 MirrorMoveDescription:
-	db   "Counters with the"
-	next "same move.@"
+	db   "あいてのつかったわざを"
+	next "まねしてだす。@"
 
 SelfdestructDescription:
-	db   "Powerful but makes"
-	next "the user faint.@"
+	db   "あながちからなこうげきだが"
+	next "じぶんがたおれる。@"
 
 EggBombDescription:
-	db   "Eggs are hurled at"
-	next "the foe.@"
+	db   "タマゴをなげて"
+	next "あいてをこうげきする。@"
 
 LickDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "したでなめる。"
+	next "ときどきまひにする。@"
 
 SmogDescription:
-	db   "An attack that may"
-	next "poison the foe.@"
+	db   "どくガスをはく。"
+	next "ときどきどくにする。@"
 
 SludgeDescription:
-	db   "An attack that may"
-	next "poison the foe.@"
+	db   "ヘドロをなげる。"
+	next "ときどきどくにする。@"
 
 BoneClubDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "ホネでなぐる。"
+	next "ときどきひるませる。@"
 
 FireBlastDescription:
-	db   "An attack that"
-	next "may cause a burn.@"
+	db   "おおあざのほのお。"
+	next "ときどきやけどにする。@"
 
 WaterfallDescription:
-	db   "An aquatic charge"
-	next "attack.@"
+	db   "すごいいきおいで"
+	next "あいてにぶつかる。@"
 
 ClampDescription:
-	db   "Traps the foe for"
-	next "2-5 turns.@"
+	db   "カラであいてを"
+	next "２ー５かいはさむ。@"
 
 SwiftDescription:
-	db   "An attack that"
-	next "never misses.@"
+	db   "ほしをとばす。"
+	next "こうげきはかならずあたる。@"
 
 SkullBashDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "１ターンあたまをさげ"
+	next "２ターンめでこうげき。@"
 
 SpikeCannonDescription:
-	db   "Fires spikes to"
-	next "hit 2-5 times.@"
+	db   "トゲをれんぞく"
+	next "２ー５かいとばす。@"
 
 ConstrictDescription:
-	db   "An attack that may"
-	next "lower SPEED.@"
+	db   "からみつく。"
+	next "ときどきすばやさダウン。@"
 
 AmnesiaDescription:
-	db   "Sharply raises the"
-	next "user's SPCL.DEF.@"
+	db   "あたまをそらにして"
+	next "とくぼうぐーんとじょうしょう。@"
 
 KinesisDescription:
-	db   "Reduces the foe's"
-	next "accuracy.@"
+	db   "スプーンをまげて"
+	next "めいちゅうをさげる。@"
 
 SoftboiledDescription:
-	db   "Restores HP by 1/2"
-	next "the user's max HP.@"
+	db   "さいだいたいりょくの"
+	next "はんぶんをかいふくする。@"
 
 HiJumpKickDescription:
-	db   "May miss and hurt"
-	next "the user.@"
+	db   "はずれるとじぶんが"
+	next "ダメージをうける。@"
 
 GlareDescription:
-	db   "A move that may"
-	next "cause paralysis.@"
+	db   "へびにらみで"
+	next "あいてをまひにする。@"
 
 DreamEaterDescription:
-	db   "Steals HP from a"
-	next "sleeping victim.@"
+	db   "ねむっている"
+	next "あいてのゆめをたべる。@"
 
 PoisonGasDescription:
-	db   "A move that may"
-	next "poison the foe.@"
+	db   "どくガスをかけて"
+	next "どくにする。@"
 
 BarrageDescription:
-	db   "Throws orbs to hit"
-	next "2-5 times.@"
+	db   "まるいたまをれんぞく"
+	next "２ー５かいなげる。@"
 
 LeechLifeDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "ちをすって"
+	next "はんぶんたいりょくをかいふく。@"
 
 LovelyKissDescription:
-	db   "May cause the foe"
-	next "to fall asleep.@"
+	db   "こわいかおでキス。"
+	next "あいてをねむらせる。@"
 
 SkyAttackDescription:
-	db   "1st turn: Prepare"
-	next "2nd turn: Attack@"
+	db   "１ターンめでため"
+	next "２ターンめでこうげき。@"
 
 TransformDescription:
-	db   "The user assumes"
-	next "the foe's guise.@"
+	db   "あいてのポケモンに"
+	next "へんしんする。@"
 
 BubbleDescription:
-	db   "An attack that may"
-	next "reduce SPEED.@"
+	db   "あわをかける。"
+	next "ときどきすばやさダウン。@"
 
 DizzyPunchDescription:
-	db   "An attack that may"
-	next "cause confusion.@"
+	db   "リズミカルにうつ"
+	next "ときどきこんらんさせる。@"
 
 SporeDescription:
-	db   "A move that"
-	next "induces sleep.@"
+	db   "ほうしをまいて"
+	next "あいてをねむらせる。@"
 
 FlashDescription:
-	db   "Blinds the foe to"
-	next "reduce accuracy.@"
+	db   "つよいひかりで"
+	next "めいちゅうりつをさげる。@"
 
 PsywaveDescription:
-	db   "An attack with"
-	next "variable power.@"
+	db   "ねんちからのなみでこうげき。"
+	next "いちからはまいかいかわる。@"
 
 SplashDescription:
-	db   "Has no effect"
-	next "whatsoever.@"
+	db   "はねるだけで"
+	next "なんもおこらない。@"
 
 AcidArmorDescription:
-	db   "Sharply raises the"
-	next "user's DEFENSE.@"
+	db   "からだをとかして"
+	next "ぼうぎょぐーんとじょうしょう。@"
 
 CrabhammerDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "ハサミでうつ。"
+	next "きゅうしょにあたりやすい@"
 
 ExplosionDescription:
-	db   "Very powerful but"
-	next "makes user faint.@"
+	db   "すごいおどしちからだが"
+	next "じぶんがたおれる。@"
 
 FurySwipesDescription:
-	db   "Quickly scratches"
-	next "2-5 times.@"
+	db   "ツメでれんぞく"
+	next "２ー５かいひっかく。@"
 
 BonemerangDescription:
-	db   "An attack that"
-	next "strikes twice.@"
+	db   "ホネをなげて"
+	next "２かいダメージ。@"
 
 RestDescription:
-	db   "Sleep for 2 turns"
-	next "to fully recover.@"
+	db   "２ターンねむって"
+	next "たいりょくすべてかいふく。@"
 
 RockSlideDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "いわをおとす。"
+	next "ときどきひるませる。@"
 
 HyperFangDescription:
-	db   "An attack that may"
-	next "cause flinching.@"
+	db   "まえばでかむ。"
+	next "ときどきひるませる。@"
 
 SharpenDescription:
-	db   "A move that raises"
-	next "the user's ATTACK.@"
+	db   "からだをかくばらせて"
+	next "こうげきをあげる。@"
 
 ConversionDescription:
-	db   "Change user's type"
-	next "to a move's type.@"
+	db   "じぶんのタイプを"
+	next "わざとおなじにする。@"
 
 TriAttackDescription:
-	db   "Fires three kinds"
-	next "of beams at once.@"
+	db   "３しゅのひかりせんを"
+	next "どうじにはっしゃする。@"
 
 SuperFangDescription:
-	db   "Cuts the foe's HP"
-	next "by 1/2.@"
+	db   "あいてのたいりょくを"
+	next "はんぶんにへらす。@"
 
 SlashDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "ツメできりさく。"
+	next "きゅうしょにあたりやすい@"
 
 SubstituteDescription:
-	db   "Makes a decoy with"
-	next "1/4 user's max HP.@"
+	db   "たいりょく１／４で"
+	next "みがわりをつくる。@"
 
 StruggleDescription:
-	db   "Used only if all"
-	next "PP are exhausted.@"
+	db   "ピーピーがなくなると"
+	next "くりだすわざ。@"
 
 SketchDescription:
-	db   "Copies the foe's"
-	next "move permanently.@"
+	db   "あいてのわざを"
+	next "ずっとおぼえられる。@"
 
 TripleKickDescription:
-	db   "Hits three times"
-	next "with rising power.@"
+	db   "３かいれんぞくでけり"
+	next "いちからがあがる。@"
 
 ThiefDescription:
-	db   "An attack that may"
-	next "steal a held item.@"
+	db   "こうげきついでに"
+	next "どうぐをぬすむ。@"
 
 SpiderWebDescription:
-	db   "Prevents fleeing"
-	next "or switching.@"
+	db   "いとをからませて"
+	next "にげられなくする。@"
 
 MindReaderDescription:
-	db   "Ensures the next"
-	next "attack will hit.@"
+	db   "うごきをよみ"
+	next "つぎはかならずあたる。@"
 
 NightmareDescription:
-	db   "A sleeper loses"
-	next "1/4 HP every turn.@"
+	db   "ねむるあいてに"
+	next "まいターンダメージ。@"
 
 FlameWheelDescription:
-	db   "An attack that may"
-	next "cause a burn.@"
+	db   "ほのおをまといとつげき。"
+	next "ときどきやけどにする。@"
 
 SnoreDescription:
-	db   "An attack useable"
-	next "only while asleep.@"
+	db   "ねているときだけ"
+	next "だせるわざ。@"
 
 CurseDescription:
-	db   "Works differently"
-	next "for ghost-types.@"
+	db   "ゴーストタイプは"
+	next "こうかがかわる。@"
 
 FlailDescription:
-	db   "Stronger if the"
-	next "user's HP is low.@"
+	db   "たいりょくがすくないほど"
+	next "いちからがあがる。@"
 
 Conversion2Description:
-	db   "The user's type is"
-	next "made resistant.@"
+	db   "たいせいのあるタイプ"
+	next "にへんかする。@"
 
 AeroblastDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "きりゅうをとばす。"
+	next "きゅうしょにあたりやすい@"
 
 CottonSporeDescription:
-	db   "Sharply reduces"
-	next "the foe's SPEED.@"
+	db   "わたほうしで"
+	next "すばやさぐーんとかこう@"
 
 ReversalDescription:
-	db   "Stronger if the"
-	next "user's HP is low.@"
+	db   "たいりょくがすくないほど"
+	next "いちからがあがる。@"
 
 SpiteDescription:
-	db   "Cuts the PP of the"
-	next "foe's last move.@"
+	db   "ちょくぜんのあいてのわざの"
+	next "ピーピーをへらす。@"
 
 PowderSnowDescription:
-	db   "An attack that may"
-	next "cause freezing.@"
+	db   "こなゆきをふく。"
+	next "ときどきこおりにする。@"
 
 ProtectDescription:
-	db   "Foils attack that"
-	next "turn. It may fail.@"
+	db   "こうげきをうけない。"
+	next "しっぱいもある。@"
 
 MachPunchDescription:
-	db   "A fast punch that"
-	next "lands first.@"
+	db   "こうそくパンチ。"
+	next "かならずせんせいこうげき。@"
 
 ScaryFaceDescription:
-	db   "Sharply reduces"
-	next "the foe's SPEED.@"
+	db   "こわいかおで"
+	next "すばやさぐーんとかこう@"
 
 FaintAttackDescription:
-	db   "An attack that"
-	next "never misses.@"
+	db   "そっとちかづき"
+	next "こうげきはかならずあたる。@"
 
 SweetKissDescription:
-	db   "A move that causes"
-	next "confusion.@"
+	db   "かわいいキスで"
+	next "あいてをこんらんさせる。@"
 
 BellyDrumDescription:
-	db   "Reduces own HP to"
-	next "maximize ATTACK.@"
+	db   "たいりょくをけずって"
+	next "こうげきをさいだいにする。@"
 
 SludgeBombDescription:
-	db   "An attack that may"
-	next "poison the foe.@"
+	db   "ヘドロをなげる。"
+	next "ときどきどくにする。@"
 
 MudSlapDescription:
-	db   "Reduces the foe's"
-	next "accuracy.@"
+	db   "かおにどろをかけ"
+	next "めいちゅうをさげる。@"
 
 OctazookaDescription:
-	db   "An attack that may"
-	next "reduce accuracy.@"
+	db   "スミをとばす。"
+	next "ときどきめいちゅうをさげる。@"
 
 SpikesDescription:
-	db   "Hurts foes when"
-	next "they switch out.@"
+	db   "まきびしをまき"
+	next "こうたいじにダメージ。@"
 
 ZapCannonDescription:
-	db   "An attack that"
-	next "always paralyzes.@"
+	db   "でんじほうをうつ。"
+	next "かならずまひにする。@"
 
 ForesightDescription:
-	db   "Negates accuracy"
-	next "reduction moves.@"
+	db   "あいてのかいひりつの"
+	next "じょうしょうをむこうにする。@"
 
 DestinyBondDescription:
-	db   "The foe faints if"
-	next "the user does.@"
+	db   "じぶんがたおれると"
+	next "あいてもたおれる。@"
 
 PerishSongDescription:
-	db   "Both user and foe"
-	next "faint in 3 turns.@"
+	db   "うたをきくとおたがい"
+	next "３ターンごにひんし@"
 
 IcyWindDescription:
-	db   "An icy attack that"
-	next "lowers SPEED.@"
+	db   "こごえるかぜで"
+	next "すばやさをさげる。@"
 
 DetectDescription:
-	db   "Evades attack that"
-	next "turn. It may fail.@"
+	db   "こうげきをうけない。"
+	next "しっぱいもある。@"
 
 BoneRushDescription:
-	db   "An attack that"
-	next "hits 2-5 times.@"
+	db   "ホネでれんぞく"
+	next "２ー５かいなぐる。@"
 
 LockOnDescription:
-	db   "Ensures the next"
-	next "attack will hit.@"
+	db   "ねらいをさだめ"
+	next "つぎはかならずあたる。@"
 
 OutrageDescription:
-	db   "Works 2-3 turns"
-	next "and confuses user.@"
+	db   "２ー３かいあばれ"
+	next "あとでこんらんする。@"
 
 SandstormDescription:
-	db   "Inflicts damage"
-	next "every turn.@"
+	db   "すなあらしをおこし"
+	next "まいターンダメージ。@"
 
 GigaDrainDescription:
-	db   "Steals 1/2 of the"
-	next "damage inflicted.@"
+	db   "たいりょくをすいとる。"
+	next "はんぶんかいふくする。@"
 
 EndureDescription:
-	db   "Always leaves at"
-	next "least 1HP.@"
+	db   "どんなこうげきでも"
+	next "たいりょく１はのこる。@"
 
 CharmDescription:
-	db   "Sharply lowers the"
-	next "foe's ATTACK.@"
+	db   "あまえてあいての"
+	next "こうげきぐーんとかこう。@"
 
 RolloutDescription:
-	db   "Attacks 5 turns"
-	next "with rising power.@"
+	db   "５かいころがり"
+	next "いちからがあがる。@"
 
 FalseSwipeDescription:
-	db   "Leaves the foe"
-	next "with at least 1HP.@"
+	db   "てかげんして"
+	next "たいりょくを１だけのこす。@"
 
 SwaggerDescription:
-	db   "Causes confusion"
-	next "and raises ATTACK.@"
+	db   "あいてをこんらんさせ"
+	next "こうげきぐーんとじょうしょう。@"
 
 MilkDrinkDescription:
-	db   "Restores HP by 1/2"
-	next "the max HP.@"
+	db   "さいだいたいりょくの"
+	next "はんぶんをかいふくする。@"
 
 SparkDescription:
-	db   "An attack that may"
-	next "cause paralysis.@"
+	db   "でんきのからだあたり。"
+	next "ときどきまひにする。@"
 
 FuryCutterDescription:
-	db   "Successive hits"
-	next "raise power.@"
+	db   "れんぞくであてると"
+	next "いちからがあがる。@"
 
 SteelWingDescription:
-	db   "Stiff wings strike"
-	next "the foe.@"
+	db   "かたいつばさで"
+	next "あいてをこうげきする。@"
 
 MeanLookDescription:
-	db   "Prevents fleeing"
-	next "or switching.@"
+	db   "くろいまなざしで"
+	next "にげられなくする。@"
 
 AttractDescription:
-	db   "Makes the opposite"
-	next "gender infatuated.@"
+	db   "いせいのあいてを"
+	next "メロメロにする。@"
 
 SleepTalkDescription:
-	db   "Randomly attacks"
-	next "while asleep.@"
+	db   "ねているあいだに"
+	next "わざをランダムでだす@"
 
 HealBellDescription:
-	db   "Eliminates all"
-	next "status problems.@"
+	db   "みかたぜんいんの"
+	next "じょうたいいじょうをなおす。@"
 
 ReturnDescription:
-	db   "An attack that is"
-	next "based on loyalty.@"
+	db   "なついているほど"
+	next "いちからがあがる。@"
 
 PresentDescription:
-	db   "A bomb that may"
-	next "restore HP.@"
+	db   "ばくだんをわたす。"
+	next "ときどきかいふくさせる。@"
 
 FrustrationDescription:
-	db   "An attack based on"
-	next "lack of loyalty.@"
+	db   "なついていない"
+	next "ほどおどしちからがあがる。@"
 
 SafeguardDescription:
-	db   "Prevents all"
-	next "status problems.@"
+	db   "みかたをじょうたいいじょう"
+	next "からまもりぬく。@"
 
 PainSplitDescription:
-	db   "Adds user & foe's"
-	next "HPs. Shares total.@"
+	db   "おたがいのたいりょくを"
+	next "たしてはんぶんにする。@"
 
 SacredFireDescription:
-	db   "An attack that may"
-	next "inflict a burn.@"
+	db   "せいなるほのおでこうげき。"
+	next "ときどきやけどにする。@"
 
 MagnitudeDescription:
-	db   "A ground attack"
-	next "with random power.@"
+	db   "じしんをおこす。"
+	next "いちからはランダム。@"
 
 DynamicpunchDescription:
-	db   "An attack that"
-	next "always confuses.@"
+	db   "ぜんちからのパンチ。"
+	next "かならずこんらんさせる。@"
 
 MegahornDescription:
-	db   "A powerful charge"
-	next "attack.@"
+	db   "かたいツノで"
+	next "はげしくつっこむ。@"
 
 DragonbreathDescription:
-	db   "A strong breath"
-	next "attack.@"
+	db   "あながちからないきをはき"
+	next "あいてをこうげきする。@"
 
 BatonPassDescription:
-	db   "Switches while"
-	next "keeping effects.@"
+	db   "のうちからへんかをのこし"
+	next "みかたとこうたいする。@"
 
 EncoreDescription:
-	db   "Makes the foe re-"
-	next "peat 2-6 times.@"
+	db   "おなじわざをあいてが"
+	next "２ー６かいくりかえす。@"
 
 PursuitDescription:
-	db   "Heavily strikes"
-	next "switching #MON.@"
+	db   "あいてがこうたいすると"
+	next "いちからがばいになる。@"
 
 RapidSpinDescription:
-	db   "A high-speed"
-	next "spinning attack.@"
+	db   "こうそくでかいてんして"
+	next "あいてをこうげきする。@"
 
 SweetScentDescription:
-	db   "Reduces the foe's"
-	next "evasiveness.@"
+	db   "あまいかおりで"
+	next "かいひりつをさげる。@"
 
 IronTailDescription:
-	db   "An attack that may"
-	next "reduce DEFENSE.@"
+	db   "はがねのおでうつ。"
+	next "ときどきぼうぎょをさげる。@"
 
 MetalClawDescription:
-	db   "An attack that may"
-	next "up user's ATTACK.@"
+	db   "はがねのツメでかく。"
+	next "ときどきこうげきをあげる。@"
 
 VitalThrowDescription:
-	db   "A 2nd-strike move"
-	next "that never misses.@"
+	db   "こうこうになるが"
+	next "こうげきはかならずあたる。@"
 
 MorningSunDescription:
-	db   "Restores HP"
-	next "(varies by time).@"
+	db   "たいりょくをかいふくする。"
+	next "じかんたいでりょうへんか。@"
 
 SynthesisDescription:
-	db   "Restores HP"
-	next "(varies by time).@"
+	db   "たいりょくをかいふくする。"
+	next "じかんたいでりょうへんか。@"
 
 MoonlightDescription:
-	db   "Restores HP"
-	next "(varies by time).@"
+	db   "たいりょくをかいふくする。"
+	next "じかんたいでりょうへんか。@"
 
 HiddenPowerDescription:
-	db   "The power varies"
-	next "with the #MON.@"
+	db   "ポケモンによって"
+	next "いちからがかわる。@"
 
 CrossChopDescription:
-	db   "Has a high criti-"
-	next "cal hit ratio.@"
+	db   "じゅうじにチョップ。"
+	next "きゅうしょにあたりやすい@"
 
 TwisterDescription:
-	db   "Whips up a tornado"
-	next "to attack.@"
+	db   "たつまきをおこし"
+	next "あいてをこうげきする。@"
 
 RainDanceDescription:
-	db   "Boosts water-type"
-	next "moves for 5 turns.@"
+	db   "５ターンのあいだ"
+	next "みずのおどしちからがあがる。@"
 
 SunnyDayDescription:
-	db   "Boosts fire-type"
-	next "moves for 5 turns.@"
+	db   "５ターンのあいだ"
+	next "ほのおのおどしちからがあがる。@"
 
 CrunchDescription:
-	db   "An attack that may"
-	next "lower SPCL.DEF.@"
+	db   "するどいはでかむ。"
+	next "ときどきとくぼうをさげる。@"
 
 MirrorCoatDescription:
-	db   "Counters a SPCL."
-	next "ATK move double.@"
+	db   "とくしゅこうげきを"
+	next "ばいにしてかえす。@"
 
 PsychUpDescription:
-	db   "Copies the foe's"
-	next "stat changes.@"
+	db   "あいてののうちからへんかを"
+	next "じぶんにコピーする。@"
 
 ExtremespeedDescription:
-	db   "A powerful first-"
-	next "strike move.@"
+	db   "しんそくでとつげき。"
+	next "かならずせんせいこうげき。@"
 
 AncientpowerDescription:
-	db   "An attack that may"
-	next "raise all stats.@"
+	db   "げんしのちから。"
+	next "ときどきぜんのうちからアップ。@"
 
 ShadowBallDescription:
-	db   "An attack that may"
-	next "lower SPCL.DEF.@"
+	db   "くろいかげをなげる。"
+	next "ときどきとくぼうをさげる。@"
 
 FutureSightDescription:
-	db   "An attack that"
-	next "hits on 3rd turn.@"
+	db   "２ターンごに"
+	next "ダメージをあたえる。@"
 
 RockSmashDescription:
-	db   "An attack that may"
-	next "lower DEFENSE.@"
+	db   "いわをくだくこぶし。"
+	next "ときどきぼうぎょをさげる。@"
 
 WhirlpoolDescription:
-	db   "Traps the foe for"
-	next "2-5 turns.@"
+	db   "うずのなかにあいてを"
+	next "２ー５かいとじこめる@"
 
 BeatUpDescription:
-	db   "Party #MON join"
-	next "in the attack.@"
+	db   "なかまのポケモン"
+	next "ぜんいんでこうげきする。@"

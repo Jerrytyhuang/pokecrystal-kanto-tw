@@ -1,10 +1,10 @@
-	db "TINY MOUSE@" ; species name
-	dw 100, 40 ; height, weight
+	db "こねずみ@" ; species name
+	dw 3, 20 ; height (dm), weight (hg)
 
-	db   "It is unskilled at"
-	next "storing electric"
-	next "power. Any kind of"
+	db   "まだでんきをためておく"
+	next "のがうまくない。"
+	next "ちょっとしたおどろきや"
 
-	page "shock causes it to"
-	next "discharge energy"
-	next "spontaneously.@"
+	page "しょうげきをうけるだけで "
+	next "すぐにでんきを"
+	next "ほうってしまうのだ。@"

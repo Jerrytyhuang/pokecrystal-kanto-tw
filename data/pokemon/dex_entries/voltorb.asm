@@ -1,10 +1,10 @@
-	db "BALL@" ; species name
-	dw 108, 230 ; height, weight
+	db "ボール@" ; species name
+	dw 5, 104 ; height (dm), weight (hg)
 
-	db   "During the study"
-	next "of this #MON,"
-	next "it was discovered"
+	db   "このポケモンをけんきゅう"
+	next "したがくしゃたちは "
+	next "からだをつくっているせいぶんが"
 
-	page "that its compo-"
-	next "nents are not"
-	next "found in nature.@"
+	page "しぜんかいにはまったく"
+	next "みつからないことに"
+	next "おどろいたという。@"

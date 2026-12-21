@@ -178,210 +178,171 @@ EcruteakGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "Good of you to"
-	line "have come."
+	text "よくここへきたな。"
 
-	para "Here in ECRUTEAK,"
-	line "#MON have been"
-	cont "revered."
+	para "エンジュではむかしから"
+	line "ポケモンをうやまってきた"
 
-	para "It's said that a"
-	line "rainbow-colored"
+	para "にじいろのポケモンが"
+	line "しんにつよいトレーナーの"
+	cont "まえにまいおりるという"
+	cont "でんせつがある。"
 
-	para "#MON will come"
-	line "down to appear"
+	para "ぼくはそのでんせつをしんじ "
+	line "ここでずっと"
+	cont "しゅぎょうしてきた。"
 
-	para "before a truly"
-	line "powerful trainer."
+	para "おかげでほかのひとには"
+	line "みえないものがみえる"
 
-	para "I believed that"
-	line "tale, so I have"
+	para "あとすこし…"
 
-	para "secretly trained"
-	line "here all my life."
+	para "あとすこしつよくなれば"
+	line "にじいろのポケモンとであい"
+	cont "うみらいがみえるはずだ"
 
-	para "As a result, I can"
-	line "now see what"
-	cont "others cannot."
-
-	para "Just a bit more…"
-
-	para "With a little"
-	line "more, I could see"
-
-	para "a future in which"
-	line "I meet the #MON"
-	cont "of rainbow colors."
-
-	para "You're going to"
-	line "help me reach that"
-	cont "level!"
+	para "きみはぼくをそこへ"
+	line "みちびくそんざいだ！"
 	done
 
 MortyWinLossText:
-	text "I'm not good"
-	line "enough yet…"
+	text "まだあしりないのか…"
 
-	para "All right. This"
-	line "BADGE is yours."
+	para "わかった このバッジ"
+	line "をきみにわたそう。"
 	done
 
 Text_ReceivedFogBadge:
-	text "<PLAYER> received"
-	line "FOGBADGE."
+	text "<PLAYER>は"
+	line "ファントムバッジえた"
 	done
 
 MortyText_FogBadgeSpeech:
-	text "By having FOG-"
-	line "BADGE, #MON up"
+	text "ファントムバッジで"
+	line "レベル50までのこが"
+	cont "いうことをきく。"
 
-	para "to L50 will obey"
-	line "you."
+	para "なみのりをおぼえたこは"
+	line "そとでもじゆうに"
+	cont "つかえるようになるぞ。"
 
-	para "Also, #MON that"
-	line "know SURF will be"
-
-	para "able to use that"
-	line "move anytime."
-
-	para "I want you to have"
-	line "this too."
+	para "これもあげよう。"
 	done
 
 MortyText_ShadowBallSpeech:
-	text "It's SHADOW BALL."
-	line "It causes damage"
+	text "シャドーボールだ。"
+	line "ダメージをあたえつつ"
+	cont "とくぼうをさげられる。"
 
-	para "and may reduce"
-	line "SPCL.DEF."
-
-	para "Use it if it"
-	line "appeals to you."
+	para "きにはいったらつかってね"
 	done
 
 MortyFightDoneText:
-	text "I see…"
+	text "なるほどね…"
 
-	para "Your journey has"
-	line "taken you to far-"
-	cont "away places."
+	para "きみのたびはもう"
+	line "とおいばしょまでいってる"
 
-	para "And you have wit-"
-	line "nessed much more"
-	cont "than I."
+	para "ぼくよりもずっと"
+	line "おおくをみてきたんだ。"
 
-	para "I envy you for"
-	line "that…"
+	para "しょうじきうらやましいよ…"
 	done
 
 SageJeffreySeenText:
-	text "I spent the spring"
-	line "with my #MON."
+	text "ポケモンといっしょに"
+	line "はるをすごした。"
 
-	para "Then summer, fall"
-	line "and winter…"
+	para "なつも あきも "
+	line "ふゆも……"
 
-	para "Then spring came"
-	line "again. We have"
-
-	para "lived together"
-	line "for a long time."
+	para "またはるがきた。"
+	line "ずっとずっと"
+	cont "いっしょにいるのさ。"
 	done
 
 SageJeffreyBeatenText:
-	text "Wins and losses, I"
-	line "experienced both."
+	text "かちもまけもしった。"
 	done
 
 SageJeffreyAfterBattleText:
-	text "Where did #MON"
-	line "come from?"
+	text "ポケモンはどこから"
+	line "やってくるんだろう？"
 	done
 
 SagePingSeenText:
-	text "Can you inflict"
-	line "any damage on our"
-	cont "#MON?"
+	text "ぼくたちのポケモンに"
+	line "きずをつけられるかな？"
 	done
 
 SagePingBeatenText:
-	text "Ah! Well done!"
+	text "ああっ！おみごとだ！"
 	done
 
 SagePingAfterBattleText:
-	text "We use only ghost-"
-	line "type #MON."
+	text "ここはゴーストタイプ"
+	line "せんもんのジムだ。"
 
-	para "No normal-type"
-	line "attack can harm"
-	cont "them!"
+	para "ノーマルのこうげきは"
+	line "あたらないぞ！"
 	done
 
 MediumMarthaSeenText:
-	text "I shall win!"
+	text "かつのはわたくしよ！"
 	done
 
 MediumMarthaBeatenText:
-	text "I, I, I lost!"
+	text "ま ま まけたわ！"
 	done
 
 MediumMarthaAfterBattleText:
-	text "The one who wants"
-	line "to win most--will!"
+	text "いちばんかちたいとねがうもの"
+	line "がしょうりをつかむのよ！"
 	done
 
 MediumGraceSeenText:
-	text "Stumped by our in-"
-	line "visible floor?"
+	text "みえないゆかに"
+	line "こまってるのかしら？"
 
-	para "Defeat me if you"
-	line "want a hint!"
+	para "ヒントがほしいなら"
+	line "わたくしにかってごらん！"
 	done
 
 MediumGraceBeatenText:
-	text "Wha-what?"
+	text "な なんだって？"
 	done
 
 MediumGraceAfterBattleText:
-	text "Fine. I shall tell"
-	line "you the secret of"
+	text "いいわ みえないゆかの"
+	line "ひみつをおしえてあげる。"
 
-	para "the invisible"
-	line "floor."
-
-	para "The path is right"
-	line "before our eyes!"
+	para "みちはめのまえよ！"
 	done
 
 EcruteakGymGuideText:
-	text "The trainers here"
-	line "have secret mo-"
-	cont "tives."
+	text "ここのトレーナーは"
+	line "ひみつをもっているわ。"
 
-	para "If you win, they"
-	line "may tell you some"
-
-	para "deep secrets about"
-	line "ECRUTEAK."
+	para "かてばエンジュの"
+	line "ひみつをおしえてくれる"
+	cont "かもしれないわよ。"
 	done
 
 EcruteakGymGuideWinText:
-	text "Whew, <PLAYER>."
-	line "You did great!"
+	text "ふう <PLAYER>。"
+	line "すごかったぞ！"
 
-	para "I was cowering in"
-	line "the corner out of"
-	cont "pure terror!"
+	para "おれはこわくてすみっこで"
+	line "ふるえてたぜ！"
 	done
 
 EcruteakGymClosedText:
-	text "MORTY, the GYM"
-	line "LEADER, is absent."
+	text "リーダーのマツバは"
+	line "いまるすにしてます。"
 
-	para "Sorry, but you'll"
-	line "have to leave."
+	para "すみませんがかえって。"
 
-	para "Hohohoho."
+	para "ふふふふっ。"
 	done
 
 EcruteakGym_MapEvents:

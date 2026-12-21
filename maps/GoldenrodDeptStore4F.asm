@@ -38,41 +38,31 @@ GoldenrodDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore4FCooltrainerMText:
-	text "Hey. I love strong"
-	line "#MON."
-
-	para "I feed them PRO-"
-	line "TEIN to crank up"
-	cont "their ATTACK."
+	text "オレはつよいポケモンが"
+	line "だいすきなんだ。"
+	para "タウリンをのませて"
+	line "こうげきをきたえるぜ！"
+	cont "。"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
-	text "IRON adds to your"
-	line "#MON's DEFENSE."
+	text "ブロムヘキシンは"
+	line "ぼうぎょをたかめるぞ。"
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
-	text "Some #MON"
-	line "evolve only by"
-
-	para "being traded via a"
-	line "Game Link cable."
-
-	para "I know of four:"
-	line "MACHOKE, KADABRA,"
-
-	para "HAUNTER and, um,"
-	line "GRAVELER."
-
-	para "I heard there are"
-	line "others too."
+	text "つうしんこうかんで"
+	line "しんかするポケモンもいる"
+	para "ゴーリキー ユンゲラー"
+	line "ゴースト ゴローン。"
+	cont "それくらいはしってるぜ"
+	cont "。"
+	para "ほかにもいるらしいぞ。"
 	done
 
 GoldenrodDeptStore4FDirectoryText:
-	text "Let Us Pump Up"
-	line "Your #MON!"
-
-	para "4F MEDICINE BOX"
+	text "ポケモンをつよくする！"
+	para "4かい くすりうりば"
 	done
 
 GoldenrodDeptStore4F_MapEvents:

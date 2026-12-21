@@ -81,19 +81,19 @@ TWGhostName:
 	dname "GHOST", MON_NAME_LENGTH
 
 TWGhostCantBeIDdText:
-	text "No! The GHOST"
-	line "can't be ID'd!"
+	text "だめだ！ただしからだを"
+	line "みやぶれない！"
 	prompt
 
 TWGhostScaredText:
 	text_ram wBattleMonNickname
-	text "is too scared"
-	line "to move!"
+	text "おびえてしまった！"
+	line "わざがだせない！"
 	prompt
 
 TWGhostGetOutText:
-	text "Get out..."
-	line "Get out..."
+	text "ゆうれい「たちされ……"
+	line "たちされ……」"
 	prompt
 
 TWGhostPicGFX:

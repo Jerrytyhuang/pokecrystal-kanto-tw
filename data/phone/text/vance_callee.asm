@@ -1,81 +1,74 @@
 VanceAnswerPhoneText:
-	text "Yes, hello?"
-	line "@"
+	text "もしもし？"
+	line "オレだ @"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Morning, <PLAY_G>!"
+	para "おはよう <PLAY_G>！"
 
-	para "Are you using bird"
-	line "#MON?"
+	para "とりポケモンは"
+	line "そだてているか？"
 	done
 
 VanceAnswerPhoneDayText:
-	text "Yes, hello?"
-	line "@"
+	text "もしもし？"
+	line "オレだ @"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Hi, <PLAY_G>!"
+	para "やあ <PLAY_G>！"
 
-	para "Are your bird"
-	line "#MON flying?"
+	para "きみのとりポケモンは"
+	line "おおぞらをとんでるか？"
 	done
 
 VanceAnswerPhoneNiteText:
-	text "Yes, hello?"
-	line "@"
+	text "もしもし？"
+	line "オレだ @"
 	text_ram wStringBuffer3
-	text " here!"
+	text "！"
 
-	para "Evening, <PLAY_G>!"
-	line "Are you letting"
-
-	para "your bird #MON"
-	line "see some action?"
+	para "こんばんは <PLAY_G>！"
+	line "とりポケモンを"
+	cont "かつやくさせてるか？"
 	done
 
 VanceGreetText:
-	text "Good morning,"
-	line "<PLAY_G>!"
+	text "おはよう <PLAY_G>！"
 
-	para "It's @"
+	para "オレだ @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Good morning!"
+	text "！"
+	line "おはよう！"
 	done
 
 VanceGreetDayText:
-	text "Hi, <PLAY_G>!"
+	text "やあ <PLAY_G>！"
 
-	para "It's @"
+	para "オレだ @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Remember me?"
+	text "！"
+	line "おぼえてるか？"
 	done
 
 VanceGreetNiteText:
-	text "Good evening,"
-	line "<PLAY_G>!"
+	text "こんばんは <PLAY_G>！"
 
-	para "It's @"
+	para "オレだ @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Are you free now?"
+	text "！"
+	line "いまひまか？"
 	done
 
 VanceGenericText:
-	text "Are you and your"
-	line "#MON fine?"
+	text "きみもポケモンも"
+	line "げんきか？"
 
-	para "My @"
+	para "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "looks like it will"
+	line "でんせつのとりポケモン"
 
-	para "get tough enough"
-	line "to face and beat"
-
-	para "the legendary bird"
-	line "#MON!"
+	para "ともわたりあえるほど"
+	line "つよくなったきがするぜ"
 	done

@@ -1,10 +1,10 @@
-	db "LIGHT@" ; species name
-	dw 407, 1360 ; height, weight
+	db "ライト@" ; species name
+	dw 14, 615 ; height (dm), weight (hg)
 
-	db   "When it gets dark,"
-	next "the light from its"
-	next "bright, shiny tail"
+	db   "よるになると"
+	next "あかるくかがやく"
+	next "しっぽのひかりは"
 
-	page "can be seen from"
-	next "far away on the"
-	next "ocean's surface.@"
+	page "とおくはなれた"
+	next "うみのうえからでも"
+	next "はっきりみえる。@"

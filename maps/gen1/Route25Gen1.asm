@@ -61,153 +61,141 @@ Route25G1TM19:
 	itemball TM_GIGA_DRAIN
 
 TrainerRoute25G1Youngster1SeenText:
-	text "Local trainers"
-	line "come here to"
-	cont "practice!"
+	text "ちかくの トレーナーが"
+	line "れんしゅうにくるんだ！"
 	done
 
 TrainerRoute25G1Youngster1BeatenText:
-	text "You're decent."
+	text "なかなか やるな。"
 	done
 
 TrainerRoute25G1Youngster1AfterText:
-	text "All #MON have"
-	line "weaknesses. It's"
-	cont "best to raise"
-	cont "different kinds."
+	text "ポケモンにはじゃくてんが"
+	line "ある。いろなタイプを"
+	cont "そだてると いいぞ。"
 	done
 
 TrainerRoute25G1Youngster2SeenText:
-	text "Dad took me to a"
-	line "great party on"
-	cont "S.S.ANNE at"
-	cont "VERMILION CITY!"
+	text "パパと クチバシティの"
+	line "サントアンヌごうの"
+	cont "パーティーにいったの！"
 	done
 
 TrainerRoute25G1Youngster2BeatenText:
-	text "I'm not mad!"
+	text "おこって ないもん！"
 	done
 
 TrainerRoute25G1Youngster2AfterText:
-	text "On S.S.ANNE, I"
-	line "saw trainers from"
-	cont "around the world."
+	text "サントアンヌごう には"
+	line "せかいじゅう の"
+	cont "トレーナーが いたわ。"
 	done
 
 TrainerRoute25G1CooltrainerMSeenText:
-	text "I'm a cool guy."
-	line "I've got a girl"
-	cont "friend!"
+	text "おれはクールなんだぜ！"
+	line "かのじょも いるんだ！"
 	done
 
 TrainerRoute25G1CooltrainerMBeatenText:
-	text "Aww, darn..."
+	text "ちくしょう…"
 	done
 
 TrainerRoute25G1CooltrainerMAfterText:
-	text "Oh well. My girl"
-	line "will cheer me up."
+	text "まあいいさ かのじょが"
+	line "なぐさめてくれるしな。"
 	done
 
 TrainerRoute25G1Lass1SeenText:
-	text "Hi! My boy friend"
-	line "is cool!"
+	text "あたしの カレシは"
+	line "！"
 	done
 
 TrainerRoute25G1Lass1BeatenText:
-	text "I was in bad"
-	line "condition!"
+	text "スランプ だわ！"
 	done
 
 TrainerRoute25G1Lass1AfterText:
-	text "I wish my guy was"
-	line "as good as you!"
+	text "かれしもあなたみたいに"
+	line "つよかったらいいのに！"
 	done
 
 TrainerRoute25G1Youngster3SeenText:
-	text "I knew I had to"
-	line "fight you!"
+	text "あなたと たたかうと"
+	line "おもって いたわ！"
 	done
 
 TrainerRoute25G1Youngster3BeatenText:
-	text "I knew I'd lose"
-	line "too!"
+	text "まけるってわかってたわ"
 	done
 
 TrainerRoute25G1Youngster3AfterText:
-	text "If your #MON"
-	line "gets confused or"
-	cont "falls asleep,"
-	cont "switch it!"
+	text "こんらんや ねむりなら"
+	line "ポケモンをいれかえろ！"
+	cont "！"
 	done
 
 TrainerRoute25G1Lass2SeenText:
-	text "My friend has a"
-	line "cute #MON."
-	cont "I'm so jealous!"
+	text "ともだちが かわいい"
+	line "ポケモンをもってるの。"
+	cont "！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
-	text "I'm not so"
-	line "jealous!"
+	text "もううらやましくないわ。"
 	done
 
 TrainerRoute25G1Lass2AfterText:
-	text "You came from MT."
-	line "MOON? May I have"
-	cont "a CLEFAIRY?"
+	text "おつきみやま から？"
+	line "ピッピわけてくれない？"
+	cont "？"
 	done
 
 TrainerRoute25G1Hiker1SeenText:
-	text "I just got down"
-	line "from MT.MOON,"
-	cont "but I'm ready!"
+	text "おつきみやま から"
+	line "おりたばかりでもへいき！"
+	cont "！"
 	done
 
 TrainerRoute25G1Hiker1BeatenText:
-	text "You worked hard!"
+	text "がんばる なあ！"
 	done
 
 TrainerRoute25G1Hiker1AfterText:
-	text "Drat! A ZUBAT bit"
-	line "me back in there."
+	text "くそっ！なかで"
+	line "ズバットにかまれたぜ。"
 	done
 
 TrainerRoute25G1Hiker2SeenText:
-	text "I'm off to see a"
-	line "#MON collector"
-	cont "at the cape!"
+	text "みさきの コレクターに"
+	line "あいに いくんだ！"
 	done
 
 TrainerRoute25G1Hiker2BeatenText:
-	text "You got me."
+	text "やられちまった。"
 	done
 
 TrainerRoute25G1Hiker2AfterText:
-	text "The collector has"
-	line "many rare kinds"
-	cont "of #MON."
+	text "あの コレクターは"
+	line "レアなポケモンばかりさ"
 	done
 
 TrainerRoute25G1Hiker3SeenText:
-	text "You're going to"
-	line "see BILL? First,"
-	cont "let's fight!"
+	text "マサキに いくなら"
+	line "まず オレと しょうぶだ"
 	done
 
 TrainerRoute25G1Hiker3BeatenText:
-	text "You're something."
+	text "うまい ものだな。"
 	done
 
 TrainerRoute25G1Hiker3AfterText:
-	text "The trail below"
-	line "is a shortcut to"
-	cont "CERULEAN CITY."
+	text "したの こみちは"
+	line "ハナダへのちかみちだ。"
 	done
 
 Route25G1BillSignText:
-	text "SEA COTTAGE"
-	line "BILL lives here!"
+	text "みさきの こや"
+	line "マサキの いえ！"
 	done
 Route25Gen1_MapEvents:
 	db 0, 0 ; filler

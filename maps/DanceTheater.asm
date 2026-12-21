@@ -145,208 +145,191 @@ DanceTheaterFancyPanel:
 	jumptext DanceTheaterFancyPanelText
 
 KimonoGirlNaokoSeenText:
-	text "You have lovely"
-	line "#MON. May I see"
-	cont "them in battle?"
+	text "かわいいポケモンどすな"
+	line "しょうぶでそのすがたを"
+	cont "みせておくれやす？"
 	done
 
 KimonoGirlNaokoBeatenText:
-	text "Oh, you are very"
-	line "strong."
+	text "まあ おつよいのね。"
 	done
 
 KimonoGirlNaokoAfterBattleText:
-	text "I enjoyed that"
-	line "bout. I would like"
-	cont "to see you again."
+	text "たのしいしょうぶどした。"
+	line "またおあいできたら"
+	cont "うれしいわ。"
 	done
 
 KimonoGirlSayoSeenText:
-	text "I always dance"
-	line "with my #MON."
+	text "いつもポケモンと"
+	line "いっしょにおどるの。"
 
-	para "Of course, I also"
-	line "train them."
+	para "もちろんしっかり"
+	line "きたえてるんよ。"
 	done
 
 KimonoGirlSayoBeatenText:
-	text "Oh, so close!"
-	line "I almost had you."
+	text "あら おしい！"
+	line "あとすこしやったのに。"
 	done
 
 KimonoGirlSayoAfterBattleText:
-	text "Rhythm is impor-"
-	line "tant for both"
+	text "おどりも"
+	line "ポケモンしょうぶも"
 
-	para "dancing and #-"
-	line "MON."
+	para "リズムかんがとっても"
+	line "たいせつどすえ。"
 	done
 
 KimonoGirlZukiSeenText:
-	text "Isn't my barrette"
-	line "pretty?"
+	text "わたしのかんざし"
+	line "きれいやろ？"
 
-	para "Oh. A #MON"
-	line "battle?"
+	para "あら わたしと"
+	line "しょうぶしてくださるの？"
 	done
 
 KimonoGirlZukiBeatenText:
-	text "I don't have any"
-	line "#MON left…"
+	text "たたかえるポケモンが"
+	line "もうおりまへん……"
 	done
 
 KimonoGirlZukiAfterBattleText:
-	text "I put a different"
-	line "flower in my bar-"
-	cont "rette every month."
+	text "まいつきかんざしのはなを"
+	line "かえているんよ。"
 	done
 
 KimonoGirlKuniSeenText:
-	text "Oh, you're a cute"
-	line "trainer. Would you"
-	cont "like to battle?"
+	text "あら かわいいおかた。"
+	line "わたしとひとしょうぶ"
+	cont "してみまへんか？"
 	done
 
 KimonoGirlKuniBeatenText:
-	text "You're stronger"
-	line "than you look."
+	text "みためよりずっと"
+	line "おつよいのね。"
 	done
 
 KimonoGirlKuniAfterBattleText:
-	text "I trained a lot,"
-	line "so I thought I was"
+	text "まいにちれんしゅうして"
+	line "つよいとおもってたけど"
 
-	para "a capable trainer."
-	line "I guess I'm not."
+	para "まだまだどすな。"
 	done
 
 KimonoGirlMikiSeenText:
-	text "Do you like my"
-	line "dancing? I'm good"
-	cont "at #MON too."
+	text "おどりはきにはいった？"
+	line "ポケモンしょうぶも"
+	cont "とくいどすえ。"
 	done
 
 KimonoGirlMikiBeatenText:
-	text "Ooh, you're good"
-	line "at #MON too."
+	text "まあ しょうぶでも"
+	line "おつよいのどすな！"
 	done
 
 KimonoGirlMikiAfterBattleText:
-	text "I can keep dancing"
-	line "because there are"
+	text "おどりをみてくれる"
+	line "おきゃくさんがいるから"
+	cont "つづけていけるんよ。"
 
-	para "people who enjoy"
-	line "what I do."
-
-	para "My #MON keep my"
-	line "spirits up too."
+	para "ポケモンもいつも"
+	line "はげましてくれるの。"
 	done
 
 SurfGuyNeverLeftAScratchText:
-	text "Not only are the"
-	line "KIMONO GIRLS great"
+	text "まいこさんはおどりだけ"
+	line "やなくポケモンしょうぶ"
 
-	para "dancers, they're"
-	line "also skilled at"
-	cont "#MON."
+	para "もすごいんよ。"
 
-	para "I always challenge"
-	line "them, but I've"
-
-	para "never even left a"
-	line "scratch…"
+	para "まいかいいどんでるのに"
+	line "まったくはが"
+	cont "たたへんのや……"
 	done
 
 SurfGuyLadGiftText:
-	text "Lad! If you can"
-	line "defeat all the"
+	text "ボウズ！まいこさんを"
+	line "ぜんいんやっつけたら"
 
-	para "KIMONO GIRLS, I'll"
-	line "give you a gift."
+	para "わしから"
+	line "プレゼントやるぞ。"
 	done
 
 SurfGuyLassieGiftText:
-	text "Lassie, if you can"
-	line "defeat all the"
+	text "おじょうちゃん！まいこを"
+	line "ぜんいんやっつけたら"
 
-	para "KIMONO GIRLS, I'll"
-	line "give you a gift."
+	para "わしから"
+	line "プレゼントやるぞ。"
 	done
 
 SurfGuyLikeADanceText:
-	text "The way you bat-"
-	line "tled, it was like"
-	cont "watching a dance."
+	text "さっきのたたかいかたは"
+	line "まるでおどりのようだ！"
 
-	para "It was a rare"
-	line "treat to see!"
+	para "めったにみられん"
+	line "すばらしいぶたいじゃ！"
 
-	para "I want you to have"
-	line "this. Don't worry"
-	cont "--take it!"
+	para "これをきみにやるよ。"
+	line "えんりょせずうけとれ！"
 	done
 
 SurfGuySurfExplanationText:
-	text "That's SURF."
+	text "それは「なみのり」。"
 
-	para "It's a move that"
-	line "lets #MON swim"
-	cont "across water."
+	para "ポケモンがみずじょうを"
+	line "およいですすめるわざじゃ。"
 	done
 
 SurfGuyElegantKimonoGirlsText:
-	text "I wish my #MON"
-	line "were as elegant as"
-	cont "the KIMONO GIRLS…"
+	text "わたしのポケモンも"
+	line "まいこさんみたいに"
+	cont "ゆうがだといいな……"
 	done
 
 RhydonText:
-	text "RHYDON: Gugooh"
-	line "gugogooh!"
+	text "サイドン:ゴォーン"
+	line "ゴォオオオン！"
 	done
 
 DanceTheaterCooltrainerMText:
-	text "That man's always"
-	line "with his RHYDON."
+	text "あのだんなさんいつも"
+	line "サイドンをつれてるの"
 
-	para "Says he wants a"
-	line "#MON that can"
-	cont "SURF and dance."
+	para "なみのりもおどりも"
+	line "できるポケモンが"
+	cont "ほしいんだって。"
 
-	para "Is he trying to"
-	line "make a synchro-"
-	cont "nized swimming"
-	cont "#MON?"
+	para "シンクロナイズドでも"
+	line "させるつもりかしら？"
 	done
 
 DanceTheaterGrannyText:
-	text "The KIMONO GIRLS"
-	line "are so beautiful…"
+	text "まいこさんってほんとうに"
+	line "きれいよね……"
 
-	para "But they have to"
-	line "go through rigor-"
-	cont "ous training."
+	para "でもすごくきびしい"
+	line "けいこをしてる"
+	cont "らしいわ。"
 
-	para "And they have to"
-	line "learn to follow"
+	para "いろんなれいぎさほうも"
+	line "みにつけてぶたいにたつの"
 
-	para "customs before ap-"
-	line "pearing in public."
-
-	para "But if you love"
-	line "something, any-"
-	cont "thing is possible."
+	para "こころからすきなら"
+	line "なんでもできるもの"
+	cont "なのよね。"
 	done
 
 DanceTheaterFancyPanelText:
-	text "It's a fancy panel"
-	line "that's decorated"
-	cont "with flowers."
+	text "はなのえがきれいに"
+	line "えがかれたはなやかな"
+	cont "びょうぶだ。"
 	done
 
 DanceTheaterAlreadyHaveHMText:
-	text "Oh, you already"
-	line "have that one!"
+	text "おお もうもっとるか"
+	line "ならほかのひとにやるわ。"
 	done
 
 DanceTheater_MapEvents:

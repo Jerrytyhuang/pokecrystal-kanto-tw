@@ -1,10 +1,10 @@
-	db "POISON GAS@" ; species name
-	dw 311, 210 ; height, weight
+	db "どくガス@" ; species name
+	dw 12, 95 ; height (dm), weight (hg)
 
-	db   "When it inhales"
-	next "poisonous gases"
-	next "from garbage, its"
+	db   "ゴミのやまからたくさんの"
+	next "どくガスをすいこむと "
+	next "からだがおおきくふくらみ "
 
-	page "body expands, and"
-	next "its insides smell"
-	next "much worse.@"
+	page "からだからでるにおいも"
+	next "さらにたえがたく"
+	next "くさくなっていく。@"

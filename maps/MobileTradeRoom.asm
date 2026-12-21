@@ -28,8 +28,8 @@ MobileTradeRoomConsoleScript:
 	end
 
 MobileTradeRoom_EstablishingCommsText:
-	text "Establishing"
-	line "communications…"
+	text "つうしんせつぞく"
+	line "しています……"
 	done
 
 MobileTradeRoom_MapEvents:

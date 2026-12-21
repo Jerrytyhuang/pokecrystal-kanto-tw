@@ -1,10 +1,10 @@
-	db "MUSHROOM@" ; species name
-	dw 303, 650 ; height, weight
+	db "きのこ@" ; species name
+	dw 10, 295 ; height (dm), weight (hg)
 
-	db   "When nothing's"
-	next "left to extract"
-	next "from the bug, the"
+	db   "むしのからだからすうえいようが"
+	next "なくなってしまうと "
+	next "せなかのおおきなキノコは"
 
-	page "mushrooms on its"
-	next "back leave spores"
-	next "on the bug's egg.@"
+	page "むしのたまごのうえにほうしを"
+	next "ふりかけてきせいを"
+	next "つづけるのである。@"

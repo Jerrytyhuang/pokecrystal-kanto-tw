@@ -1,61 +1,51 @@
 WiltonAskNumber1Text:
-	text "Eh, our battle was"
-	line "fun, I'd say…"
+	text "うむ なかなか"
+	line "たのしいしょうぶだった"
 
-	para "When I'm fishing,"
-	line "I sometimes snag"
+	para "つりをしてるとたまに"
+	line "どうぐをつるんだよ。"
 
-	para "items that people"
-	line "have dropped."
-
-	para "Do you want them?"
-	line "What's the number?"
+	para "いるかい？でんわ"
+	line "ばんごうおしえて。"
 	done
 
 WiltonAskNumber2Text:
-	text "If I snag an item"
-	line "while I'm fishing,"
-
-	para "it's yours. What's"
-	line "your number?"
+	text "つれたらあげるよ。"
+	line "でんわばんごうを"
+	cont "おしえてくれ。"
 	done
 
 WiltonNumberAcceptedText:
-	text "If I snag anything"
-	line "good, I'll be sure"
-	cont "to let you know."
+	text "いいのがつれたら"
+	line "しらせるからな。"
+	cont "。"
 	done
 
 WiltonNumberDeclinedText:
-	text "All right… Come"
-	line "back if you have a"
-	cont "change of heart."
+	text "そうか。きがかわっ"
+	line "たらまたおいで。"
 	done
 
 WiltonPhoneFullText:
-	text "You can't register"
-	line "another number."
+	text "これいじょうは"
+	line "とうろくできないぞ"
 	done
 
 WiltonRematchText:
-	text "Argh! You startled"
-	line "POLIWAG into"
-	cont "fleeing again!"
+	text "しまった！ニョロモ"
+	line "にげられちまった！"
 	done
 
 WiltonGiftText:
-	text "So here you are."
+	text "お きたな。"
 
-	para "See this?"
-	line "I snagged it just"
-
-	para "a little while"
-	line "ago. It's yours."
+	para "ほら さっきつれた"
+	line "やつ やるよ。"
 	done
 
 WiltonPackFullText:
-	text "Your PACK's full?"
+	text "バッグいっぱいか？"
 
-	para "I'll give it to"
-	line "you later."
+	para "またあとであげるよ"
+	line "。"
 	done

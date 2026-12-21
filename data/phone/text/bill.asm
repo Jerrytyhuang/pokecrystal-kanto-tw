@@ -1,101 +1,89 @@
 BillPhoneMornGreetingText:
-	text "Good morning!"
+	text "おはようございます！"
 
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
-
-	para "ADMINISTRATION"
-	line "SERVICE."
+	para "こちらはポケモン"
+	line "あずかりシステムです！"
+	cont "。"
 	done
 
 BillPhoneDayGreetingText:
-	text "Good day!"
+	text "こんにちは！"
 
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
-
-	para "ADMINISTRATION"
-	line "SERVICE."
+	para "こちらはポケモン"
+	line "あずかりシステムです！"
+	cont "。"
 	done
 
 BillPhoneNiteGreetingText:
-	text "Good evening!"
+	text "こんばんは！"
 
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
-
-	para "ADMINISTRATION"
-	line "SERVICE."
+	para "こちらはポケモン"
+	line "あずかりシステムです！"
+	cont "。"
 	done
 
 BillPhoneGenericText:
-	text "Who's calling?"
+	text "どちらさまで"
+	line "しょうか？"
 
-	para "<PLAY_G>, is it?"
-	line "Hang on a sec…"
+	para "<PLAY_G>ですか？"
+	line "しょうしょうおまちを…"
 
 	para "<……>"
 	line "<……>"
 	done
 
 BillPhoneNotFullText:
-	text "Thanks for"
-	line "waiting!"
+	text "おまたせしました！"
 
-	para "<PLAY_G>, your BOX"
-	line "has room for @"
+	para "<PLAY_G>のボックスは"
+	line "あと@"
 	text_ram wStringBuffer3
-	text_start
-	cont "more #MON."
+	text "ひきの"
+	cont "ポケモンがはいりますよ。"
 
-	para "Get out there and"
-	line "fill it up!"
+	para "じゃんじゃんつかまえて"
+	line "くださいね！"
 	done
 
 BillPhoneNearlyFullText:
-	text "Thanks for"
-	line "waiting!"
+	text "おまたせしました！"
 
-	para "<PLAY_G>, your BOX"
-	line "has room for only"
-	cont "@"
+	para "<PLAY_G>のボックスは"
+	line "あと@"
 	text_ram wStringBuffer3
-	text " more #MON."
+	text "ひきしか"
+	cont "はいりませんよ。"
 
-	para "Maybe you should"
-	line "switch your BOX."
+	para "そろそろボックスを"
+	line "かえたほうがいいよ。"
 	done
 
 BillPhoneFullText:
-	text "Thanks for"
-	line "waiting!"
+	text "おまたせしました！"
 
-	para "<PLAY_G>, your BOX"
-	line "is full!"
+	para "<PLAY_G>のボックスは"
+	line "いっぱいです！"
 
-	para "You'll have to"
-	line "switch BOXES if"
-
-	para "you want to catch"
-	line "more #MON."
+	para "もっとつかまえるなら"
+	line "ボックスをかえて"
+	cont "くださいね。"
 	done
 
 BillPhoneNewlyFullText:
-	text "Hi, <PLAY_G>?"
-	line "It's me, BILL!"
+	text "やあ <PLAY_G>か？"
+	line "オレだ マサキだよ！"
 
-	para "Thanks for using"
-	line "my STORAGE SYSTEM."
+	para "いつもシステムを"
+	line "いつもサンキュ！"
 
-	para "That last #MON"
-	line "you sent filled"
-	cont "your BOX up."
+	para "さっきおくったやつで"
+	line "ボックスがいっぱいに"
+	cont "なっちまったぞ。"
 
-	para "You'll have to"
-	line "switch BOXES if"
+	para "もっとつかまえるなら"
+	line "ボックスをかえてからに"
+	cont "してくれよな。"
 
-	para "you want to catch"
-	line "more #MON."
-
-	para "Bye now!"
+	para "じゃあ またな！"
 	done

@@ -28,52 +28,38 @@ GoldenrodDeptStore1FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore1FReceptionistText:
-	text "Welcome to GOLDEN-"
-	line "ROD DEPT.STORE."
+	text "コガネデパートへ"
+	line "ようこそ！"
 	done
 
 GoldenrodDeptStore1FGentlemanText:
-	text "The DEPT.STORE"
-	line "has a decent se-"
-	cont "lection."
-
-	para "But some items"
-	line "are only available"
-
-	para "as GAME CORNER"
-	line "prizes."
+	text "このデパートは"
+	line "しなぞろえがすごいわ。"
+	para "ゲームコーナーでしか"
+	line "もらえないものもあるの。"
+	cont "。"
 	done
 
 GoldenrodDeptStore1FPokefanFText:
-	text "I'm raring to shop"
-	line "again today!"
+	text "きょうもはりきって"
+	line "おかいものするわよ！"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "Mom's good at"
-	line "bargain hunting."
-
-	para "She always buys"
-	line "stuff at lower"
-	cont "prices."
+	text "おかあさん バーゲンが"
+	line "じょうずでいつもやすく"
+	cont "かっているんだよ。"
 	done
 
 GoldenrodDeptStore1FDirectoryText:
-	text "1F SERVICE COUNTER"
-
-	para "2F TRAINER'S"
-	line "   MARKET"
-
-	para "3F BATTLE"
-	line "   COLLECTION"
-
-	para "4F MEDICINE BOX"
-
-	para "5F TM CORNER"
-
-	para "6F TRANQUIL SQUARE"
-
-	para "ROOFTOP LOOKOUT"
+	text "1かい サービスあんない"
+	para "2かい トレーナーズ"
+	para "3かい バトルグッズ"
+	para "4かい くすりうりば"
+	para "5かい わざマシン"
+	line "うりば"
+	para "6かい いこいのひろば"
+	para "おくじょう てんぼうだい"
 	done
 
 GoldenrodDeptStore1F_MapEvents:

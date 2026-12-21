@@ -1,308 +1,261 @@
 LizMonAlwaysWantsToNuzzleText:
-	text "Oh, you have to"
-	line "hear this."
+	text "ああ きいてよ。"
+	line "ほんと なんだから。"
 
-	para "My @"
+	para "わたしの @"
 	text_ram wStringBuffer4
-	text " is"
-	line "so adorable!"
+	text_start
+	line "すごく かわいいの！"
 
-	para "It always wants to"
-	line "nuzzle me!"
+	para "いつも ほっぺを"
+	line "すりすり してくるの！"
 	done
 
 LizDefeatedMonText:
-	text "And, and! Um…"
+	text "それにね えーっと…"
 
-	para "We beat a wild"
-	line "@"
+	para "さっき いちげきで"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text " with"
+	text "たおした んだから。"
 
-	para "just one hit a"
-	line "little while ago."
-
-	para "We felt sorry for"
-	line "it, though."
+	para "ちょっと かわいそう"
+	line "だった けどね。"
 	done
 
 LizLostAMonText:
-	text "And, and! Uh…"
+	text "それにね えーっと…"
 
-	para "We just saw a"
-	line "really gorgeous"
+	para "さっき きれいな"
+	line "ポケモンを"
 	cont "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "But I was on the"
-	line "phone, so it got"
-
-	para "away. It made us"
-	line "really angry!"
+	para "みたのに でんわちゅうで"
+	line "にげられ ちゃった。"
+	cont "もう くやしいっ！"
 	done
 
 LizBattleRematchText:
-	text "Hi! Do you have"
-	line "some free time?"
+	text "やあ！ いま ひま？"
+	line "？"
 
-	para "I've got all sorts"
-	line "of time. If you're"
+	para "わたし ひまなの。"
+	line "よかったら しょうぶ"
+	cont "しない？"
 
-	para "free, would you"
-	line "like to battle?"
-
-	para "I'll be waiting on"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "まってるね。"
 
-	para "Let me know when"
-	line "you get here!"
+	para "ついたら よんでね！"
 	done
 
 LizWrongNumberText:
-	text "Hi, TANIA. How are"
-	line "you? This is LIZ."
+	text "もしもし タニア？"
+	line "ユウコ だけど。"
 
-	para "I'm fine, but I'm"
-	line "bored silly!"
+	para "げんき？ わたしは"
+	line "ひま すぎて たいへん！"
 
-	para "Huh… Wrong number?"
-	line "Oops! Sorry!"
+	para "あれ… まちがえた？"
+	line "あっ ごめんなさい！"
 	done
 
 LizHangUpText:
-	text "OK, I'll call you"
-	line "later!"
+	text "また あとで"
+	line "かけるね！"
 	done
 
 LizRuinsOfAlphGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "I was listening to"
-	line "the radio in the"
+	para "アルフの いせきで"
+	line "ラジオを きいてたら "
 
-	para "RUINS OF ALPH when"
-	line "an odd broadcast"
+	para "へん な でんぱが"
+	line "はいってきた のよ！"
+	cont "。"
 
-	para "suddenly cut it on"
-	line "the regular show."
-
-	para "I wonder what it"
-	line "was. So strange!"
+	para "あれ なんだったの？"
+	line "こわかった わぁ！"
 	done
 
 LizFalknerGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "Don't you think"
-	line "FALKNER of VIOLET"
+	para "キキョウジムの ハヤト"
+	line "かっこいい よね？"
+	cont "？"
 
-	para "GYM is cool and"
-	line "handsome?"
+	para "でも しゅぎょうちゅうの"
+	line "おとうさんは もっと"
+	cont "かっこいい んだって。"
 
-	para "But they say his"
-	line "dad, who's out"
-
-	para "training on the"
-	line "road, is even more"
-
-	para "cool and handsome"
-	line "than FALKNER."
-
-	para "I wish I could"
-	line "meet him!"
+	para "あって みたいなあ。"
+	line "！"
 	done
 
 LizEarlGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "Do you know EARL,"
-	line "the teacher who"
+	para "キキョウの じゅくの"
+	line "ハジメ せんせいを"
+	cont "しってる？"
 
-	para "runs the #MON"
-	line "ACADEMY in VIOLET?"
-
-	para "I saw him doing"
-	line "pirouettes while"
-
-	para "he was running. It"
-	line "was wildly funny!"
+	para "はしりながら くるくる"
+	line "まわって いたの。"
+	cont "おかしかった わ！"
 	done
 
 LizSurfPikachuGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "I collect #MON"
-	line "plush dolls."
+	para "ポケモンの ぬいぐるみ"
+	line "あつめて いるの。"
 
-	para "But I can't seem"
-	line "to get a hold of a"
+	para "でも なみのり"
+	line "ピカチュウが ないの。"
 
-	para "SURF PIKACHU DOLL."
-	line "None of my friends"
+	para "ともだちも もってない"
+	line "めずらしい みたい。"
+	cont "！"
 
-	para "have it. It must"
-	line "be totally rare!"
-
-	para "You could really"
-	line "brag about it if"
-	cont "you had one."
+	para "てに いれたら"
+	line "みんなに じまんするの"
 	done
 
 LizMooMooMilkGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "Do you know about"
-	line "MOOMOO MILK?"
+	para "モーモーミルクって"
+	line "？"
 
-	para "You can buy it at"
-	line "MOOMOO FARM."
+	para "モーモーぼくじょうで"
+	line "かえる んだって。"
 
-	para "It's supposed to"
-	line "be good for health"
-
-	para "and beauty."
-	line "I really want to"
-
-	para "try some. I bet"
-	line "it's delicious!"
+	para "けんこうに いいし"
+	line "びようにも いいのよ。"
+	cont "のんで みたいなあ。"
+	cont "おいしい だろうな！"
 	done
 
 LizSalonGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "There's a #MON"
-	line "SALON in GOLDENROD"
+	para "コガネに きょうだいの"
+	line "びようしつが あるの。"
+	cont "。"
 
-	para "that's run by two"
-	line "brothers."
+	para "おにいちゃんは うまい"
+	line "けど おとうとは…"
 
-	para "The older brother"
-	line "is good, but the"
+	para "でも たまに おとうと"
+	line "のほうが うまいのよ。"
 
-	para "younger one really"
-	line "isn't."
-
-	para "But sometimes the"
-	line "younger one does a"
-
-	para "better job than"
-	line "his brother."
-
-	para "Every time I go, I"
-	line "have a hard time"
-
-	para "trying to decide"
-	line "whom I should use…"
+	para "いつも どちらにするか"
+	line "まよっちゃう のよね。"
+	cont "……"
 	done
 
 LizWhitneyGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "GOLDENROD GYM's"
-	line "WHITNEY began"
+	para "コガネジムの アカネ "
+	line "はじめた ばかり"
+	cont "なんだって！"
 
-	para "battling only a"
-	line "little while ago!"
+	para "なのに もう"
+	line "ジムリーダー なんて！"
 
-	para "But the #MON"
-	line "LEAGUE chose her"
-	cont "as a GYM LEADER!"
-
-	para "I bet she must be"
-	line "totally talented."
+	para "きっと さいのう"
+	line "あるんだ ろうね。"
 	done
 
 LizBugCatchingContestGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "Have you ever"
-	line "taken part in a"
+	para "しぜんこうえんの"
+	line "むしとりたいかいは？"
 
-	para "Bug-Catching"
-	line "Contest at the"
-	cont "NATIONAL PARK?"
+	para "いちど でたけど"
+	line "キャタピーだけだった"
+	cont "。"
 
-	para "I did once, but"
-	line "all I could catch"
-	cont "was a CATERPIE."
+	para "でもね きいてよ！"
 
-	para "But guess what!"
-
-	para "I won with that"
-	line "CATERPIE. Isn't"
-	cont "that great?"
+	para "その キャタピーで"
+	line "ゆうしょう したのよ！"
+	cont "すごく ない？"
 	done
 
 LizBeautifulTrainerGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "I saw a beautiful"
+	para "とっても きれいな"
 	line "@"
 	text_ram wStringBuffer4
-	text "!"
+	text "！"
 
-	para "I wish I could"
-	line "become a beautiful"
+	para "みたの。わたしも"
+	line "あんなふうに きれいな"
 	cont "@"
 	text_ram wStringBuffer4
-	text " too."
+	text "に なりたいな。"
 	done
 
 LizForgotGossipText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "Uh… Um… Whoops!"
+	para "えーっと… あれ？"
+	line "！"
 
-	para "I forgot what I"
-	line "was going to say!"
+	para "わすれ ちゃったわ。"
+	line "！"
 	done
 
 LizFawningOverMonText:
-	text "Listen, listen!"
+	text "きいて きいて！"
 
-	para "My @"
+	para "わたしの @"
 	text_ram wStringBuffer4
-	text "…"
-	line "it… so pretty…"
+	text "……"
+	line "…とっても きれい…"
 
-	para "and… giggle… so"
-	line "awesome… yes… but…"
+	para "それで… うふふ…"
+	line "すごく すてきなの…"
 
-	para "very much… eeek!"
-	line "And… lovely…"
+	para "ほんとに… キャア！"
+	line "また… かわいい…"
 
-	para "Just ravishing…"
-	line "Oh, too much!"
+	para "もう キュンキュン…"
+	line "たまらない わぁ！"
 
-	para "…Hug it… sleeping…"
-	line "That's right…"
+	para "…だっこして ねる…"
+	line "そう… きれい…"
 
-	para "pretty… sigh… So"
-	line "nice… Cute…"
+	para "はぁ… すてき…"
+	line "かわいい…"
 
-	para "…Oops! Look at the"
-	line "time! I chatted"
-	cont "too long!"
+	para "…あら！ もうこんな"
+	line "じかん！ ながばなしね"
 
-	para "I'm sorry I took"
-	line "so much of your"
-
-	para "time!"
-	line "I love chatting!"
+	para "おしゃべり に つきあわ"
+	line "せて ごめんね！"
+	cont "おはなし だいすき！"
 	done
 
 LizReminderText:
-	text "I've got too much"
-	line "time on my hands!"
+	text "いま ひまなのよ。"
+	line "！"
 
-	para "Let's battle right"
-	line "away!"
+	para "すぐ しょうぶしよう！"
 
-	para "I'll be waiting on"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "!"
+	text_start
+	line "まってる ね！"
 	done

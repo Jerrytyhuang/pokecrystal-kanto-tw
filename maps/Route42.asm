@@ -224,96 +224,86 @@ Route42SuicuneMovement:
 	step_end
 
 FisherTullySeenText:
-	text "Let me demonstrate"
-	line "the power of the"
-	cont "#MON I caught!"
+	text "つりあげた"
+	line "ポケモンのつよさを"
+	cont "みせてやろう！"
 	done
 
 FisherTullyBeatenText:
-	text "What? That's not"
-	line "right."
+	text "なんだって？"
+	line "おかしいなあ。"
 	done
 
 FisherTullyAfterBattleText:
-	text "I want to become"
-	line "the trainer CHAMP"
+	text "じぶんでつった"
+	line "ポケモンでおうじゃになる"
 
-	para "using the #MON"
-	line "I caught."
-
-	para "That's the best"
-	line "part of fishing!"
+	para "それがつりの"
+	line "だいごみだぜ！"
 	done
 
 HikerBenjaminSeenText:
-	text "Ah, it's good to"
-	line "be outside!"
-	cont "I feel so free!"
+	text "そとはきもちいいな！"
+	line "じゆうってかんじだ！"
+	cont "！"
 	done
 
 HikerBenjaminBeatenText:
-	text "Gahahah!"
+	text "ガハハハハ！"
 	done
 
 HikerBenjaminAfterBattleText:
-	text "Losing feels in-"
-	line "significant if you"
-
-	para "look up at the big"
-	line "sky!"
+	text "ひろいそらをみあげれば"
+	line "しょうぶにまけても"
+	cont "ちっぽけなことさ！"
 	done
 
 PokemaniacShaneSeenText:
-	text "HEY!"
+	text "おい！"
 
-	para "This is my secret"
-	line "place! Get lost,"
-	cont "you outsider!"
+	para "ここはオレのひみつ"
+	line "きちだ！でていけ！"
 	done
 
 PokemaniacShaneBeatenText:
-	text "I should have used"
-	line "my MOON STONE…"
+	text "つきのいしをさきに"
+	line "つかっておけば…"
 	done
 
 PokemaniacShaneAfterBattleText:
-	text "You're working on"
-	line "a #DEX?"
+	text "ポケモンずかんを"
+	line "あつめているのかい？"
 
-	para "Wow, you must know"
-	line "some pretty rare"
-	cont "#MON!"
+	para "すごいな めずらしい"
+	line "ポケモンにも"
+	cont "あったんだろうな！"
 
-	para "May I please see"
-	line "it. Please?"
+	para "みせてくれよ。"
+	line "たのむよ？"
 	done
 
 Route42Sign1Text:
-	text "ROUTE 42"
+	text "42ばんどうろ"
 
-	para "ECRUTEAK CITY -"
-	line "MAHOGANY TOWN"
+	para "エンジューチョウジ"
 	done
 
 MtMortarSign1Text:
-	text "MT.MORTAR"
+	text "スリバチやま"
 
-	para "WATERFALL CAVE"
-	line "INSIDE"
+	para "なかにたきのどうくつあり"
 	done
 
 MtMortarSign2Text:
-	text "MT.MORTAR"
+	text "スリバチやま"
 
-	para "WATERFALL CAVE"
-	line "INSIDE"
+	para "なかにたきのどうくつあり"
 	done
 
 Route42Sign2Text:
-	text "ROUTE 42"
+	text "42ばんどうろ"
 
-	para "ECRUTEAK CITY -"
-	line "MAHOGANY TOWN"
+	para "エンジューチョウジ"
 	done
 
 Route42_MapEvents:

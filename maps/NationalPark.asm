@@ -306,209 +306,185 @@ NationalParkHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 NationalParkLassText:
-	text "Look! Check out my"
-	line "bag!"
+	text "ほら！わたしの"
+	line "カバンをみてよ！"
 
-	para "I printed out my"
-	line "favorites from my"
-
-	para "#DEX and stuck"
-	line "them on my bag."
+	para "ずかんのおきにいりを"
+	line "プリントして"
+	cont "はってるの。"
 	done
 
 NationalParkPokefanFText:
-	text "This is MAIL I got"
-	line "from my daughter."
-	cont "It cheers me up."
+	text "むすめからもらった"
+	line "メールだよ。よむと"
+	cont "げんきがでるんだ。"
 	done
 
 NationalParkTeacher1Text:
-	text "Pay attention,"
-	line "please!"
+	text "みんなよくきいて！"
 
-	para "…Oops, I have to"
-	line "quit thinking like"
+	para "……おっと つい"
+	line "せんせいのくせが"
+	cont "でてしまうわね。"
 
-	para "a teacher all the"
-	line "time."
+	para "あなたもポケモン"
+	line "トレーナーよね。"
 
-	para "You must be a"
-	line "#MON trainer."
-
-	para "Since you're work-"
-	line "ing so hard, I"
-
-	para "want you to have"
-	line "this."
+	para "がんばっているから"
+	line "これをあげるわ。"
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "Let a #MON hold"
-	line "that QUICK CLAW."
+	text "ポケモンにその"
+	line "せんせいのツメを"
 
-	para "Sometimes it will"
-	line "strike first"
-	cont "during battle."
+	para "もたせてみて。"
+	line "せんせいできるかも。"
 	done
 
 NationalParkYoungster1Text:
-	text "I'm playing with"
-	line "stickers I printed"
-	cont "from my #DEX."
+	text "ずかんからプリントした"
+	line "シールであそんでるの。"
 	done
 
 NationalParkYoungster2Text:
-	text "I get the other"
-	line "guy's #DEX"
-	cont "sticker if I win."
+	text "かったらあいての"
+	line "シールがもらえるよ。"
 	done
 
 NationalParkTeacher2Text:
-	text "I take walks in"
-	line "the PARK, but I"
+	text "こうえんのおさんぽはすき"
+	line "だけどくさむらには"
+	cont "はいらないようにしてる"
 
-	para "never go into the"
-	line "grass."
-
-	para "Trainers always"
-	line "want to battle…"
+	para "トレーナーにすぐ"
+	line "みつかるからね……"
 	done
 
 NationalParkPersianText:
-	text "PERSIAN: Fufushaa!"
+	text "ペルシアン:シャア！"
 	done
 
 NationalParkGameboyKidText:
-	text "I'm printing out"
-	line "my #DEX."
+	text "ポケモンずかんを"
+	line "プリントしてるとこ。"
 
-	para "You can also print"
-	line "out stuff like"
-
-	para "MAIL and your PC"
-	line "BOXES."
+	para "メールやボックスも"
+	line "プリントできるよ。"
 	done
 
 SchoolboyJack1SeenText:
-	text "The world of"
-	line "#MON is deep."
+	text "ポケモンのせかいは"
+	line "とってもおくぶかい。"
 
-	para "There are still"
-	line "lots of things we"
-	cont "don't know."
+	para "まだわからないことも"
+	line "たくさんある。"
 
-	para "But I know more"
-	line "than you do!"
+	para "でもきみよりは"
+	line "くわしいはずさ！"
 	done
 
 SchoolboyJack1BeatenText:
-	text "Wha-wha-what?"
+	text "な な なんだと？"
 	done
 
 SchoolboyJackTradeMonText:
-	text "There is a lot"
-	line "to learn."
+	text "まだまだまなぶことが"
+	line "たくさんあるね。"
 
-	para "For example…"
+	para "たとえば……"
 
-	para "There are {d:NUM_TMS} kinds"
-	line "of TMs."
+	para "わざマシンはぜんぶでディー:エヌユー"
+	line "エムティーエムエスしゅある。"
 
-	para "Traded #MON"
-	line "level up faster."
+	para "こうかんしたポケモンは"
+	line "そだちがはやいんだよ。"
 	done
 
 PokefanfBeverly1SeenText:
-	text "My #MON are"
-	line "simply darling."
+	text "わたしのポケモン"
+	line "すごくかわいいでしょ。"
 
-	para "Let me tell you"
-	line "how proud my"
-	cont "darlings make me."
+	para "どれだけじまんのこか"
+	line "おしえてあげるわ。"
+	cont "うつくしいこたちなの"
 	done
 
 PokefanfBeverly1BeatenText:
-	text "I can beat you in"
-	line "pride, but…"
+	text "じまんしょうぶなら"
+	line "まけないけど……"
 	done
 
 PokefanBeverlyCuteMonText:
-	text "I must say, your"
-	line "#MON are quite"
-	cont "cute, too."
+	text "きみのポケモンも"
+	line "なかなかかわいいわね。"
 	done
 
 PokefanmWilliamSeenText:
-	text "We adore our #-"
-	line "MON, even if they"
-	cont "dislike us."
+	text "たとえすかれなくても"
+	line "わたしたちは"
+	cont "あいしつづけるの。"
 
-	para "That's what being"
-	line "a FAN is about."
+	para "それがポケモンファン"
+	line "ってものさ。"
 	done
 
 PokefanmWilliamBeatenText:
-	text "M-my #MON!"
+	text "わ わたしのポケモン"
 	done
 
 PokefanmWilliamAfterBattleText:
-	text "I lost the battle,"
-	line "but my #MON win"
-
-	para "the prize for"
-	line "being most lovely."
+	text "しょうぶはまけたけど"
+	line "かわいさなら"
+	cont "わたしのかちよ！"
 	done
 
 PokefanFBeverlyMarillFriendText:
-	text "My friend keeps a"
-	line "MARILL!"
+	text "ともだちがマリルを"
+	line "かってるの！"
 
-	para "I find them very"
-	line "endearing."
+	para "すごくかわいいのよ。"
 
-	para "Oh, I wish for a"
-	line "MARILL of my own…"
+	para "ああ わたしも"
+	line "マリルほしいな……"
 	done
 
 LassKriseSeenText:
-	text "Hello? Why are you"
-	line "staring at me?"
+	text "なあに？どうして"
+	line "じっとみてるの？"
 
-	para "Oh, a battle?"
+	para "あ しょうぶしたいの？"
 	done
 
 LassKriseBeatenText:
-	text "…Hmmm…"
+	text "……むむっ……"
 	done
 
 LassKriseAfterBattleText:
-	text "I thought you were"
-	line "staring at me"
-	cont "because I'm cute!"
+	text "かわいいからみてるのか"
+	line "とおもっちゃった！"
 	done
 
 NationalParkRelaxationSquareText:
-	text "RELAXATION SQUARE"
-	line "NATIONAL PARK"
+	text "いこいのひろば"
+	line "しぜんこうえん"
 	done
 
 NationalParkBattleNoticeText:
-	text "What is this"
-	line "notice?"
+	text "なんてかいて"
+	line "あるのかな？"
 
-	para "Please battle only"
-	line "in the grass."
+	para "ポケモンしょうぶは"
+	line "くさむらのなかで。"
 
-	para "NATIONAL PARK"
-	line "WARDEN'S OFFICE"
+	para "しぜんこうえんかんりしつ"
 	done
 
 NationalParkTrainerTipsText:
-	text "TRAINER TIPS"
+	text "おとくなけいじばん"
 
-	para "Print out MAIL by"
-	line "opening it then"
-	cont "pressing START."
+	para "メールをひらいて"
+	line "スタートでプリント。"
 	done
 
 NationalPark_MapEvents:

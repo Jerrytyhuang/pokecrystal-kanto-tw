@@ -32,46 +32,32 @@ WardensHomeBookshelf:
 	jumpstd PictureBookshelfScript
 
 WardensGranddaughterText1:
-	text "My grandpa is the"
-	line "SAFARI ZONE WAR-"
-	cont "DEN."
+	text "おじいちゃんはサファリ"
+	line "の えんちょう だった。"
 
-	para "At least he was…"
+	para "とつぜん りょこうする"
+	line "と かいがいへ いった。"
 
-	para "He decided to go"
-	line "on a vacation and"
-
-	para "took off overseas"
-	line "all by himself."
-
-	para "He quit running"
-	line "SAFARI ZONE just"
-	cont "like that."
+	para "そのまま サファリを"
+	line "しめて しまったの。"
 	done
 
 WardensGranddaughterText2:
-	text "Many people were"
-	line "disappointed that"
-
-	para "SAFARI ZONE closed"
-	line "down, but Grandpa"
-	cont "is so stubborn…"
+	text "みんな ざんねんだった"
+	line "けど おじいちゃんは"
+	cont "がんこ だからなあ…"
 	done
 
 WardenPhotoText:
-	text "It's a photo of a"
-	line "grinning old man"
-
-	para "who's surrounded"
-	line "by #MON."
+	text "えがおの おじいさんと"
+	line "まわりの ポケモンの"
+	cont "しゃしん だ。"
 	done
 
 SafariZonePhotoText:
-	text "It's a photo of a"
-	line "huge grassy plain"
-
-	para "with rare #MON"
-	line "frolicking in it."
+	text "ひろい そうげんで"
+	line "めずらしい ポケモンが"
+	cont "あそぶ しゃしん だ。"
 	done
 
 SafariZoneWardensHome_MapEvents:

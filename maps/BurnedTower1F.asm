@@ -210,147 +210,125 @@ BurnedTower1FEusineMovement:
 	step_end
 
 BurnedTowerRival_BeforeText:
-	text "<……> <……> <……>"
+	text "…………"
 
-	para "…Oh, it's you."
+	para "…ふん おまえか。"
 
-	para "I came looking for"
-	line "some legendary"
+	para "でんせつのポケモンが"
+	line "いるときいて"
+	cont "きてみたんだ。"
 
-	para "#MON that they"
-	line "say roosts here."
+	para "なのになんもない！"
 
-	para "But there's"
-	line "nothing here!"
+	para "こんなボロいところに"
+	line "わざわざきたのに"
+	cont "むだあしだったぜ！"
 
-	para "Nothing after all"
-	line "the trouble of"
-
-	para "coming to this"
-	line "dump? No way!"
-
-	para "It's all your"
-	line "fault!"
+	para "ぜんぶおまえのせいだ！"
 	done
 
 BurnedTowerRival_WinText:
-	text "…Humph!"
+	text "…ふん！"
 
-	para "This is why I hate"
-	line "battling wimps."
+	para "よわいやつとのたたかいは"
+	line "きらいなんだ。"
 
-	para "There's no"
-	line "challenge in it."
+	para "やりがいが"
+	line "まるでないしな。"
 	done
 
 BurnedTowerRival_AfterText1:
-	text "…Aw, whatever."
+	text "…まあいい。"
 
-	para "You would never be"
-	line "able to catch a"
-
-	para "legendary #MON"
-	line "anyway."
+	para "どうせであっても"
+	line "おまえにはでんせつを"
+	cont "つかまえられない。"
 	done
 
 BurnedTowerRival_LossText:
-	text "…Humph!"
+	text "…ふん！"
 
-	para "This is why I hate"
-	line "battling wimps."
+	para "よわいやつとのたたかいは"
+	line "きらいなんだ。"
 
-	para "It's just a waste"
-	line "of my time."
+	para "じかんのむだだな。"
 	done
 
 BurnedTowerRival_AfterText2:
-	text "Humph!"
+	text "ふん！"
 
-	para "What are you doing"
-	line "falling into a"
+	para "あなにおちるなんて"
+	line "バカなやつだな！"
 
-	para "hole? Some genius"
-	line "you are!"
-
-	para "Serves you right!"
+	para "いいきみだぜ！"
 	done
 
 BurnedTowerEthan_BeforeText:
-	text "ETHAN: <PLAYER>!"
-	line "I came to check"
-	cont "BURNED TOWER too."
-	para "Since we're here,"
-	line "let's test your"
-	cont "strength again!"
+	text "ヒビキ：<PLAYER>！"
+	line "ぼくもしらべて"
+	cont "やけたとうにきたんだ。"
+	para "あったついでだ "
+	line "ぼくにみちからを"
+	cont "ためさせてよ！"
 	done
 
 BurnedTowerEthan_WinText:
-	text "ETHAN: Whoa..."
-	line "Not even evolved!"
+	text "ヒビキ：うわあ…"
+	line "しんかしてもかてない！"
 	done
 
 BurnedTowerEthan_LossText:
-	text "ETHAN: I did it!"
-	line "I got stronger!"
+	text "ヒビキ：やったあ！"
+	line "ぼくもつよくなったね！"
 	done
 
 BurnedTowerEthan_AfterText:
-	text "ETHAN: Battling"
-	line "you fires me up!"
-	para "Hey, wait a sec--"
-	line "is the floor..."
+	text "ヒビキ：きみとたたかうと"
+	line "いつももえるよ！"
+	para "あっ まってーー"
+	line "あしもとがゆれてない？"
 	done
 
 BurnedTower1FEusineIntroText:
-	text "EUSINE: My name's"
-	line "EUSINE."
+	text "ミナキ：ぼくは"
+	line "ミナキというものだ。"
 
-	para "I'm on the trail"
-	line "of a #MON named"
-	cont "SUICUNE."
+	para "スイクンという"
+	line "ポケモンをおっている"
 
-	para "And you are…?"
+	para "きみは……？"
 
-	para "<PLAYER>? Glad to"
-	line "meet you!"
+	para "<PLAYER>か！"
+	line "よろしくな！"
 
-	para "I heard rumors"
-	line "that SUICUNE is in"
+	para "スイクンがこの"
+	line "やけたとうにいると"
+	cont "きいてきたんだ。"
 
-	para "this BURNED TOWER,"
-	line "so I came to look."
-
-	para "But where exactly"
-	line "could it be?"
+	para "だがいちからだどこに"
+	line "かくれているんだろう？"
 	done
 
 BurnedTower1FEusineText:
-	text "EUSINE: I heard"
-	line "that SUICUNE is in"
+	text "ミナキ：スイクンが"
+	line "このやけたとうに"
+	cont "いるときいたんだ。"
 
-	para "this BURNED TOWER,"
-	line "so I came to look."
-
-	para "But where exactly"
-	line "could it be?"
+	para "だがいちからだどこに"
+	line "かくれているんだろう？"
 	done
 
 BurnedTower1FMortyText:
-	text "MORTY: ECRUTEAK's"
-	line "GYM LEADER has to"
+	text "マツバ：エンジュの"
+	line "リーダーとして"
+	cont "でんせつをけんきゅうしてる。"
 
-	para "study what are"
-	line "said to be the"
+	para "スイクン エンテイ"
+	line "ライコウのでんせつだ。"
 
-	para "legendary #MON"
-	line "--SUICUNE, ENTEI"
-	cont "and RAIKOU."
-
-	para "EUSINE is here, so"
-	line "I've decided to"
-
-	para "investigate the"
-	line "TOWER with him."
+	para "ミナキがきたので"
+	line "いっしょにこのとうを"
+	cont "しらべてるんだよ。"
 	done
 
 BurnedTower1F_MapEvents:

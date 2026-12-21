@@ -20,9 +20,8 @@ MountMoonGiftShopLassScript:
 	jumptextfaceplayer MountMoonGiftShopLassText
 
 MountMoonGiftShopLassText:
-	text "When the sun goes"
-	line "down, CLEFAIRY"
-	cont "come out to play."
+	text "おひさまがしずんだら"
+	line "ピッピがあそびにくるの"
 	done
 
 MountMoonGiftShop_MapEvents:

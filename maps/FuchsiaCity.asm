@@ -51,75 +51,62 @@ FuchsiaCityFruitTree:
 	fruittree FRUITTREE_FUCHSIA_CITY
 
 FuchsiaCityYoungsterText:
-	text "One of the ELITE"
-	line "FOUR used to be"
-
-	para "the LEADER of"
-	line "FUCHSIA's GYM."
+	text "いまのしてんのうには"
+	line "むかしセキチクジムの"
+	cont "リーダーだったひとよ。"
 	done
 
 FuchsiaCityPokefanMText:
-	text "KOGA's daughter"
-	line "succeeded him as"
-
-	para "the GYM LEADER"
-	line "after he joined"
-	cont "the ELITE FOUR."
+	text "キョウがいってから"
+	line "むすめがジムリーダーを"
+	cont "ひきついだんだって。"
 	done
 
 FuchsiaCityTeacherText:
-	text "The SAFARI ZONE is"
-	line "closed… It's sad,"
-
-	para "considering it's"
-	line "FUCHSIA's main"
-	cont "attraction."
+	text "サファリゾーンが"
+	line "しまっちゃった……"
+	cont "ゆうめいだったのにね。"
 	done
 
 FuchsiaCitySignText:
-	text "FUCHSIA CITY"
+	text "セキチクシティ"
 
-	para "Behold! It's"
-	line "Passion Pink!"
+	para "みよ！これがじょうねつ"
+	line "のセキチクいろだ！"
 	done
 
 FuchsiaGymSignText:
-	text "FUCHSIA CITY"
-	line "#MON GYM"
-	cont "LEADER: JANINE"
+	text "セキチクシティジム"
+	line "リーダー：アンズ"
 
-	para "The Poisonous"
-	line "Ninja Master"
+	para "どくをしこむにんじゃ"
 	done
 
 SafariZoneOfficeSignText:
-	text "There's a notice"
-	line "here…"
+	text "おしらせがはってある…"
 
-	para "SAFARI ZONE OFFICE"
-	line "is closed until"
-	cont "further notice."
+	para "サファリゾーンは"
+	line "ただいまきゅうぎょう"
+	cont "ちゅうです。"
 	done
 
 WardensHomeSignText:
-	text "SAFARI ZONE"
-	line "WARDEN'S HOME"
+	text "サファリゾーン"
+	line "えんちょうのいえ"
 	done
 
 SafariZoneClosedSignText:
-	text "The WARDEN is"
-	line "traveling abroad."
+	text "えんちょうは"
 
-	para "Therefore, the"
-	line "SAFARI ZONE is"
-	cont "closed."
+	para "がいこくりょこうちゅう"
+	line "のためやすみです。"
 	done
 
 NoLitteringSignText:
-	text "No littering."
+	text "ゴミはすてないこと。"
 
-	para "Please take your"
-	line "waste with you."
+	para "ゴミはじぶんで"
+	line "もちかえりましょう。"
 	done
 
 FuchsiaCity_MapEvents:

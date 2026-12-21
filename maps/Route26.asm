@@ -265,161 +265,128 @@ Route26MaxElixer:
 	itemball MAX_ELIXER
 
 CooltrainermJakeSeenText:
-	text "I'm making my"
-	line "final preparations"
-
-	para "for the #MON"
-	line "LEAGUE."
+	text "ポケモンリーグまえの"
+	line "さいごのしあげだぜ。"
 	done
 
 CooltrainermJakeBeatenText:
-	text "I blew it!"
+	text "しくじった！"
 	done
 
 CooltrainermJakeAfterBattleText:
-	text "It's going to be"
-	line "tough to win at"
-	cont "the LEAGUE."
-
-	para "I need to do some"
-	line "more training."
-
-	para "I hear that the"
-	line "LEAGUE's ELITE"
-
-	para "FOUR are tougher"
-	line "than GYM LEADERS."
+	text "リーグでかつのは"
+	line "そうかんたんじゃない。"
+	para "もっときたえないとな。"
+	para "リーグのしてんのうは"
+	line "ジムリーダーよりも"
+	cont "つよいらしいぞ。"
 	done
 
 CooltrainermGaven3SeenText:
-	text "By experiencing"
-	line "tough battles, you"
-	cont "gain power."
+	text "きびしいしょうぶをして"
+	line "ひとはつよくなるんだ。"
 	done
 
 CooltrainermGaven3BeatenText:
-	text "Gaah! Life is even"
-	line "tougher!"
+	text "ガアッ！"
+	line "じんせいはしょうぶより"
+	cont "もっときびしいぜ！"
 	done
 
 CooltrainermGavenAfterText:
-	text "To get to #MON"
-	line "LEAGUE, you have"
-
-	para "to get through"
-	line "VICTORY ROAD."
-
-	para "But VICTORY ROAD"
-	line "is tough."
-
-	para "Practically nobody"
-	line "goes there!"
+	text "ポケモンリーグへ"
+	line "いくには"
+	cont "チャンピオンロードだ"
+	para "だがそこは"
+	line "とてもけわしいみち。"
+	para "めったにひとが"
+	line "とおらないぞ！"
 	done
 
 CooltrainerfJoyceSeenText:
-	text "Since you've come"
-	line "this far, you must"
-	cont "be good."
-
-	para "I'm going to give"
-	line "this battle every-"
-	cont "thing I've got!"
+	text "ここまできたなら"
+	line "かなりつよいんだろうな"
+	para "このしょうぶで"
+	line "ぜんちからをだすぜ！"
 	done
 
 CooltrainerfJoyceBeatenText:
-	text "No! I don't"
-	line "believe this!"
+	text "まさか！"
+	line "しんじられない！"
 	done
 
 CooltrainerfJoyceAfterBattleText:
-	text "I've defeated"
-	line "eight GYM LEADERS,"
-
-	para "so I was feeling"
-	line "confident."
-
-	para "I'll have to try"
-	line "harder next time."
+	text "8にんのジムリーダーを"
+	line "たおして"
+	cont "じしんがあったんだが。"
+	para "つぎはもっと"
+	line "がんばらなきゃな。"
 	done
 
 CooltrainerfBeth1SeenText:
-	text "I lost to a train-"
-	line "er named <RIVAL>."
-
-	para "He was really"
-	line "strong, but…"
-
-	para "It was as if he"
-	line "absolutely had to"
-	cont "win at any cost."
-
-	para "I felt sorry for"
-	line "his #MON."
+	text "シルバーっていう"
+	line "トレーナーにまけた。"
+	para "たしかにつよい"
+	line "だけど……"
+	para "かつためならてだんを"
+	line "えらばないみたいだった"
+	para "あのこのポケモンが"
+	line "かわいそうだわ。"
 	done
 
 CooltrainerfBeth1BeatenText:
-	text "#MON aren't"
-	line "tools of war."
+	text "ポケモンはたたかいの"
+	line "どうぐじゃない。"
 	done
 
 CooltrainerfBethAfterText:
-	text "#MON are in-"
-	line "valuable, lifelong"
-	cont "partners."
+	text "ポケモンは"
+	line "かけがえのない"
+	cont "いっしょうのあいぼうだ。"
 	done
 
 PsychicRichardSeenText:
-	text "Wow, look at all"
-	line "those BADGES!"
-	cont "I'm impressed."
-
-	para "But you're not"
-	line "satisfied by just"
-
-	para "collecting them,"
-	line "right?"
+	text "わあ バッジを"
+	line "たくさんもってるね！"
+	cont "かんこころしたわ。"
+	para "でもバッジをあつめた"
+	line "だけでまんあし"
+	cont "しないわよね？"
 	done
 
 PsychicRichardBeatenText:
-	text "Good battle!"
+	text "いいしょうぶだったわ！"
 	done
 
 PsychicRichardAfterBattleText:
-	text "People and #MON"
-	line "grow from their"
-	cont "experiences."
-
-	para "Don't get lazy and"
-	line "complacent."
+	text "ひともポケモンも"
+	line "けいけんでせいちょうするわ。"
+	para "なまけててんぐに"
+	line "ならないでね。"
 	done
 
 FisherScottSeenText:
-	text "I'm feeling great"
-	line "today!"
-
-	para "I feel like I"
-	line "could boot even"
-	cont "the LEAGUE CHAMP!"
+	text "きょうはちょうしが"
+	line "ばつぐんなんだ！"
+	para "チャンピオンにだって"
+	line "かてそうだよ！"
 	done
 
 FisherScottBeatenText:
-	text "No! Not in this"
-	line "battle!"
+	text "だめだ！"
+	line "いまのはナシだ！"
 	done
 
 FisherScottAfterBattleText:
-	text "Just like in fish-"
-	line "ing, it's all over"
-
-	para "in #MON if you"
-	line "give up."
+	text "つりとおなじで"
+	line "ポケモンしょうぶも"
+	cont "あきらめたらおわりだ"
 	done
 
 Route26SignText:
-	text "ROUTE 26"
-
-	para "#MON LEAGUE"
-	line "RECEPTION GATE"
+	text "26ばんどうろ"
+	para "ポケモンリーグ"
+	line "うけつけゲート"
 	done
 
 Route26_MapEvents:

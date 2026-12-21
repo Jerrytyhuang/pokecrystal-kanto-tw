@@ -43,46 +43,49 @@ TohjoFallsCaveRadioScript:
 	end
 
 TohjoFallsCaveGiovanniIntroText:
-	text "I never expected"
-	line "anyone to find"
-	cont "this hidden cave."
-	para "...Do you hear it?"
-	line "That radio call."
-	para "TEAM ROCKET may be"
-	line "gone, but my power"
-	cont "remains."
-	para "Will you face"
-	line "GIOVANNI again?"
+	text "たきのうえのほらあなを"
+	line "みつけるとはな。"
+
+	para "……きこえるか？"
+	line "ラジオからのよびかけが"
+
+	para "ロケットだんはきえても"
+	line "オレのちからはそのまま"
+
+	para "もういちどサカキに"
+	line "いどむかくごはあるか？"
 	done
 
 TohjoFallsCaveGiovanniAcceptText:
-	text "Very well!"
-	line "Show me your power!"
+	text "いいだろう！"
+	line "じつりょくをみせろ！"
 	done
 
 TohjoFallsCaveGiovanniWinText:
-	text "...Magnificent!"
-	line "Worthy of reaching"
-	cont "this place."
+	text "……みごとだ！"
+	line "ここまでたどりついた"
+	cont "ここまでのうでまえだな。"
 	done
 
 TohjoFallsCaveGiovanniAfterText:
-	text "As long as this"
-	line "radio keeps calling,"
-	para "I will wait here"
-	line "for your challenge."
+	text "このラジオがなりつづけ"
+	line "ているかぎり "
+
+	para "オレはここでいつでも"
+	line "おまえをまちつづける。"
 	done
 
 TohjoFallsCaveGiovanniDeclineText:
-	text "Come back when"
-	line "you are ready."
+	text "じゅんびができたら"
+	line "またやってこい。"
 	done
 
 TohjoFallsCaveRadioText:
-	text "Bzzzt... Bzzzt..."
-	line "TEAM ROCKET RADIO."
-	para "BOSS GIOVANNI..."
-	line "Please return..."
+	text "ザザッ……ザザッ……"
+	line "ロケットだんほうそうだ"
+
+	para "サカキさま……"
+	line "どうかおかえりください"
 	done
 
 TohjoFallsCave_MapEvents:

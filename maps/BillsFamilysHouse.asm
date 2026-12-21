@@ -107,137 +107,101 @@ BillsHouseRadio:
 	jumpstd Radio2Script
 
 BillTakeThisEeveeText:
-	text "BILL: Hi, <PLAYER>!"
-	line "Do us a favor and"
-	cont "take this EEVEE."
-
-	para "It came over when"
-	line "I was adjusting"
-	cont "the TIME CAPSULE."
-
-	para "Someone has to"
-	line "take care of it,"
-
-	para "but I don't like"
-	line "being outside."
-
-	para "Can I count on you"
-	line "to play with it,"
-	cont "<PLAYER>?"
+	text "マサキ:やあ <PLAYER>"
+	line "このイーブイを"
+	cont "もらってくれないか。"
+	para "タイムカプセルを"
+	line "ちょうせいしてたらきたんだ"
+	para "だれかがめんどうをみないと"
+	line "でもそとにでるのはにがて"
+	cont "。"
+	para "いっしょにぼうけんして"
+	line "くれないか <PLAYER>？"
 	done
 
 BillImCountingOnYouText:
-	text "BILL: I knew you'd"
-	line "come through!"
-
-	para "Way to go! You're"
-	line "the real deal!"
-
-	para "OK, I'm counting"
-	line "on you."
-
-	para "Take good care of"
-	line "it!"
+	text "マサキ:ひきうけて"
+	line "くれるとおもったよ！"
+	para "やったね！やっぱり"
+	line "きみでよかったよ！"
+	para "それじゃあよろしく！"
+	line "たいせつにしてやってな！"
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER> received"
-	line "EEVEE!"
+	text "<PLAYER>はイーブイ"
+	line "！"
 	done
 
 BillEeveeMayEvolveText:
-	text "BILL: PROF.ELM"
-	line "claims EEVEE may"
-
-	para "evolve in new and"
-	line "unknown ways."
+	text "マサキ:ウツギはかせが"
+	line "イーブイにはあたらしい"
+	cont "しんかがあるといってた"
 	done
 
 BillPartyFullText:
-	text "Whoa, wait. You"
-	line "can't carry any"
-	cont "more #MON."
+	text "あっ まってくれ。"
+	line "てもちのポケモンが"
+	cont "いっぱいみたいだぞ。"
 	done
 
 BillNoEeveeText:
-	text "Oh… Now what to"
-	line "do?"
+	text "うーん……こまったな"
+	line "……"
 	done
 
 BillPopWontWorkText:
-	text "BILL: My pop, he"
-	line "won't work. All he"
-
-	para "does is goof off"
-	line "all day long."
-
-	para "He's getting to be"
-	line "a real headache…"
+	text "マサキ:うちのおやじ"
+	line "はたらかないであそんで"
+	cont "ばかりでこまるよ……"
 	done
 
 BillsMomText_BeforeEcruteak:
-	text "Oh, you collect"
-	line "#MON? My son"
-	cont "BILL is an expert."
-
-	para "He just got called"
-	line "to the #MON"
-
-	para "CENTER in ECRUTEAK"
-	line "CITY."
-
-	para "My husband went"
-	line "off to the GAME"
-
-	para "CORNER without"
-	line "being called…"
+	text "あら ポケモンあつめ？"
+	line "むすこのマサキなら"
+	cont "そのせんもんかなのよ。"
+	para "さっきエンジュシティ"
+	line "のセンターによばれた"
+	para "しゅじんはだれにもよばれ"
+	line "ないのにゲームコーナ"
+	cont "ーへいったわ……"
 	done
 
 BillsMomText_AfterEcruteak:
-	text "My husband was"
-	line "once known as a"
-
-	para "#MANIAC."
-	line "BILL must have"
-
-	para "taken after his"
-	line "father."
+	text "しゅじんはむかしポケモン"
+	line "マニアとよばれてたの"
+	cont "マサキはおちちさんに"
+	cont "にたのね。"
 	done
 
 BillsYoungerSisterUsefulNumberText:
-	text "Are you a trainer?"
-
-	para "I've got a useful"
-	line "phone number for"
-	cont "you."
+	text "きみトレーナー？"
+	para "それならべんりな"
+	line "でんわばんごうをあげるよ！"
+	cont "。"
 	done
 
 RecordedBillsNumberText:
-	text "<PLAYER> recorded"
-	line "BILL's number."
+	text "<PLAYER>はマサキ"
+	line "のばんごうをとうろく！"
 	done
 
 BillsYoungerSisterRefusedNumberText:
-	text "My brother made"
-	line "the PC #MON"
-	cont "storage system."
-
-	para "I was going to"
-	line "give you BILL's"
-	cont "number…"
+	text "あにはポケモンの"
+	line "パソコンシステムを"
+	cont "つくったの。ばんごうを"
+	cont "おしえたかったのに……"
 	done
 
 BillsYoungerSisterPhoneFullText:
-	text "You can't record"
-	line "any more numbers."
+	text "でんわちょうが"
+	line "いっぱいだよ。"
 	done
 
 BillsYoungerSisterStorageSystemText:
-	text "My big brother"
-	line "BILL made the PC"
-
-	para "#MON storage"
-	line "system."
+	text "あにのマサキは"
+	line "パソコンのあずかり"
+	cont "システムをつくったよ！"
 	done
 
 BillsFamilysHouse_MapEvents:

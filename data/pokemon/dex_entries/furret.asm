@@ -1,10 +1,10 @@
-	db "LONG BODY@" ; species name
-	dw 511, 720 ; height, weight
+	db "どうなが@" ; species name
+	dw 18, 325 ; height (dm), weight (hg)
 
-	db   "It lives in narrow"
-	next "burrows that fit"
-	next "its slim body. The"
+	db   "ほそながいからだに"
+	next "ぴったりサイズの"
+	next "せまいすあなにすむ。"
 
-	page "deeper the nests"
-	next "go, the more maze-"
-	next "like they become.@"
+	page "おくへほるほど"
+	next "めいろのように"
+	next "なっていくのだ。@"

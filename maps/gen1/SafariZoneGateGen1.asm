@@ -69,9 +69,9 @@ SafariGateG1MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "Normal ¥500@"
-	db "VIP ¥5000@"
-	db "No Thanks@"
+	db "ふつう 円500@"
+	db "ブイアイピー 円5000@"
+	db "やめる@"
 
 SafariGateG1BlockScript:
 	checkevent EVENT_SAFARI_PAID_G1
@@ -97,62 +97,53 @@ SafariGateG1SafariZoneWorker2Script:
 	jumptextfaceplayer SafariGateG1SafariZoneWorker2ScriptText
 
 SafariGateG1SafariZoneWorker2ScriptText:
-	text "There are 4 zones"
-	line "in the SAFARI"
-	cont "ZONE."
-	para "Each zone has"
-	line "different #MON."
-	para "Normal is ¥500"
-	line "for 500 steps."
-	cont "VIP is ¥5000 with"
-	cont "unlimited steps!"
+	text "サファリゾーン には"
+	line "4つの エリアが ある。"
+	para "それぞれの エリアに"
+	line "ちがうポケモンがいる。"
+	para "ふつうは 円500 で"
+	line "500ぽ まで。ブイアイピーは"
+	cont "円5000 で むせいげん！"
 	done
 
 SafariGateG1WelcomeText:
-	text "Welcome to the"
-	line "SAFARI ZONE!"
+	text "ようこそ"
+	line "サファリゾーン へ！"
 	done
 
 SafariGateG1JoinText:
-	text "Normal ¥500 gives"
-	line "500 steps and 30"
-	cont "SAFARI BALLs!"
-	para "VIP ¥5000 has no"
-	line "step limit and"
-	cont "uses your BALLs!"
-	para "Which plan would"
-	line "you like?"
+	text "ふつう円500 500ぽ まで"
+	line "サファリきゅう30こつけ！"
+	para "ブイアイピー円5000ほすうむせい"
+	line "げん！じぶんの ボールも オーケー！"
+	para "どちらに しますか？"
 	done
 
 SafariGateG1NormalOkText:
-	text "Good luck! Here"
-	line "are 30 SAFARI"
-	cont "BALLs for your"
-	cont "500 steps!"
+	text "がんばってくださいね！"
+	line "サファリボール30こ"
+	cont "500ぽ までですよ！"
 	done
 
 SafariGateG1VipOkText:
-	text "Thanks for VIP!"
-	line "Unlimited steps!"
-	cont "Catch as many"
-	cont "#MON as you"
-	cont "like!"
+	text "ブイアイピーおかいあげかんしゃ！"
+	line "ほすうむせいげん で"
+	cont "たっぷりつかまえてね！"
 	done
 
 SafariGateG1NoMoneyText:
-	text "Oops! Not enough"
-	line "money!"
+	text "あら！"
+	line "おきんがあしりませんよ！"
 	done
 
 SafariGateG1ComeAgainText:
-	text "OK! Please come"
-	line "again!"
+	text "わかりました！"
+	line "またのおこしを！"
 	done
 
 SafariGateG1StopText:
-	text "Please pay the"
-	line "admission fee at"
-	cont "the counter first!"
+	text "まず うけつけで"
+	line "おかねを はらってね！"
 	done
 SafariZoneGateGen1_MapEvents:
 	db 0, 0 ; filler

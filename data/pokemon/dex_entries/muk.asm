@@ -1,10 +1,10 @@
-	db "SLUDGE@" ; species name
-	dw 311, 660 ; height, weight
+	db "ヘドロ@" ; species name
+	dw 12, 300 ; height (dm), weight (hg)
 
-	db   "As it moves, a"
-	next "very strong poison"
-	next "leaks from it,"
+	db   "いどうするたびにからだから"
+	next "きょうれつなもうどくが"
+	next "しみだしてくる。"
 
-	page "making the ground"
-	next "there barren for"
-	next "three years.@"
+	page "とおりすぎたとちには"
+	next "3ねんかんもくさきが"
+	next "はえなくなる。@"

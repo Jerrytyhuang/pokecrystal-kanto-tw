@@ -46,40 +46,37 @@ CinnabarIslandG1StepDownMovement:
 
 
 CinnabarIslandG1GirlScriptText:
-	text "The door is"
-	line "locked..."
+	text "グレンジムの カツラは"
+	line "かわりもので"
+	cont "ここに なんじゅうねんも"
+	cont "すんでいるんだよ。"
 	done
 
 CinnabarIslandG1GamblerScriptText:
-	text "CINNABAR GYM's"
-	line "BLAINE is an odd"
-	cont "man who has lived"
-	cont "here for decades."
+	text "かがくしゃが もえた"
+	line "たてもので"
+	cont "じっけんを しているよ。"
 	done
 
 CinnabarIslandG1SignText:
-	text "Scientists conduct"
-	line "experiments in"
-	cont "the burned-out"
-	cont "building."
+	text "グレンタウン"
+	line "あつい じょうねつの"
+	cont "ほのおの まち"
 	done
 
 CinnabarIslandG1PokemonLabSignText:
-	text "CINNABAR ISLAND"
-	line "The Fiery Town of"
-	cont "Burning Desire"
+	text "ポケモンけんきゅうじょ"
 	done
 
 CinnabarIslandG1GymSignText:
-	text "#MON LAB"
+	text "グレンタウン ジム"
+	line "リーダー カツラ"
+	para "あつい おとこの"
+	line "クイズマスター！"
 	done
 
 CinnabarIslandG1DoorLockedText:
-	text "CINNABAR ISLAND"
-	line "#MON GYM"
-	cont "LEADER: BLAINE"
-	para "The Hot-Headed"
-	line "Quiz Master!"
+	text "カギが かかっている…"
 	done
 CinnabarIslandGen1_MapEvents:
 	db 0, 0 ; filler

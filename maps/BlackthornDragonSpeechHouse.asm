@@ -25,22 +25,17 @@ BlackthornDragonSpeechHouseMagazineBookshelf: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 BlackthornDragonSpeechHouseGrannyText:
-	text "A clan of trainers"
-	line "who can freely"
+	text "ドラゴンを あやつる"
+	line "トレーナーのいちぞくが"
+	cont "フスベにすんでいます。"
 
-	para "command dragons"
-	line "live right here in"
-	cont "BLACKTHORN."
-
-	para "As a result, there"
-	line "are many legends"
-
-	para "about dragons in"
-	line "this town."
+	para "そのため このまちには"
+	line "ドラゴンに まつわる"
+	cont "でんせつがおおいのです"
 	done
 
 BlackthornDragonSpeechHouseDratiniText:
-	text "DRATINI: Draa!"
+	text "ミニリュウ「ミュー！"
 	done
 
 BlackthornDragonSpeechHouse_MapEvents:

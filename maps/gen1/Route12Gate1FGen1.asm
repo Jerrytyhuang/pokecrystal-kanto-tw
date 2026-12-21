@@ -11,8 +11,8 @@ Route12Gate1FG1GuardScript:
 	jumptextfaceplayer Route12Gate1FG1GuardScriptText
 
 Route12Gate1FG1GuardScriptText:
-	text "There's a lookout"
-	line "spot upstairs."
+	text "うえは"
+	line "てんぼうだいだよ。"
 	done
 Route12Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

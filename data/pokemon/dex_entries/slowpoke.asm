@@ -1,10 +1,10 @@
-	db "DOPEY@" ; species name
-	dw 311, 790 ; height, weight
+	db "まぬけ@" ; species name
+	dw 12, 360 ; height (dm), weight (hg)
 
-	db   "It is always so"
-	next "absent-minded that"
-	next "it won't react,"
+	db   "いつもぼんやりして"
+	next "なんもかんがえていない。"
+	next "とてもおいしい"
 
-	page "even if its"
-	next "flavorful tail is"
-	next "bitten.@"
+	page "しっぽをだれかに"
+	next "かまれても "
+	next "まったくきづかない。@"

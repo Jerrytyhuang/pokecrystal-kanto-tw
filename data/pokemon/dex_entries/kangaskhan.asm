@@ -1,10 +1,10 @@
-	db "PARENT@" ; species name
-	dw 703, 1760 ; height, weight
+	db "おやこ@" ; species name
+	dw 22, 800 ; height (dm), weight (hg)
 
-	db   "To avoid"
-	next "crushing the"
-	next "baby it carries in"
+	db   "おなかのふくろにいる"
+	next "こどもをねている"
+	next "あいだにつぶさない"
 
-	page "its pouch, it"
-	next "always sleeps"
-	next "standing up.@"
+	page "ようにするため"
+	next "いつもたったまま"
+	next "ねむっているのだ。@"

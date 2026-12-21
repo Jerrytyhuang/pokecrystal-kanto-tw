@@ -1,10 +1,10 @@
-	db "CORAL@" ; species name
-	dw 200, 110 ; height, weight
+	db "さんご@" ; species name
+	dw 6, 50 ; height (dm), weight (hg)
 
-	db   "The points on its"
-	next "head absorb"
-	next "nutrients from"
+	db   "あたまのえだから"
+	next "きれいなうみの"
+	next "えいようをすいとる。"
 
-	page "clean water. They"
-	next "cannot survive in"
-	next "polluted water.@"
+	page "よごれたうみでは"
+	next "いきていくことが"
+	next "できないのだ。@"

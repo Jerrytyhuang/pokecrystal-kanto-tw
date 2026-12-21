@@ -189,206 +189,185 @@ CianwoodCityEusineDepartMovement:
 	step_end
 
 ChucksWifeEasierToFlyText:
-	text "You crossed the"
-	line "sea to get here?"
+	text "うみをわたって"
+	line "ここへきたのかい？"
 
-	para "That must have"
-	line "been hard."
+	para "たいへんだったね。"
 
-	para "It would be much"
-	line "easier if your"
+	para "ポケモンがそらをとぶ"
+	line "をおぼえていれば"
 
-	para "#MON knew how"
-	line "to FLY…"
+	para "いどうもぐっと"
+	line "らくになるんだけどね。"
 	done
 
 ChucksWifeBeatChuckText:
-	text "But you can't use"
-	line "FLY without this"
-	cont "city's GYM BADGE."
+	text "でもこのまちの"
+	line "ジムバッジがないと"
+	cont "つかいこなせないの。"
 
-	para "If you beat the"
-	line "GYM LEADER here,"
-	cont "come see me."
+	para "ここのリーダーに"
+	line "かったらまた"
+	cont "はなしかけてね。"
 
-	para "I'll have a nice"
-	line "gift for you."
+	para "いいものを"
+	line "あげるわよ。"
 	done
 
 ChucksWifeGiveHMText:
-	text "That's CIANWOOD's"
-	line "GYM BADGE!"
+	text "それはタンバジムの"
+	line "バッジね！"
 
-	para "Then you should"
-	line "take this HM."
+	para "じゃあひでんマシンを"
+	line "あげるわね。"
 	done
 
 ChucksWifeFlySpeechText:
-	text "Teach FLY to your"
-	line "#MON."
+	text "ポケモンに"
+	line "「そらをとぶ」をおぼえ"
 
-	para "You will be able"
-	line "to FLY instantly"
-
-	para "to anywhere you "
-	line "have visited."
+	para "いちどいったまちなら"
+	line "いっしゅんでとんで"
+	cont "いけるわよ。"
 	done
 
 ChucksWifeChubbyText:
-	text "My husband lost to"
-	line "you, so he needs"
-	cont "to train harder."
+	text "だんながまけたなら"
+	line "もっとしゅぎょうだね。"
 
-	para "That's good, since"
-	line "he was getting a"
-	cont "little chubby."
+	para "ちょうどさいきん"
+	line "ふとりぎみだったし。"
 	done
 
 CianwoodCityYoungsterText:
-	text "If you use FLY,"
-	line "you can get back"
-
-	para "to OLIVINE in-"
-	line "stantly."
+	text "「そらをとぶ」なら"
+	line "アサギシティへも"
+	cont "すぐもどれるわよ。"
 	done
 
 CianwoodCityPokefanMText:
-	text "Boulders to the"
-	line "north of town can"
-	cont "be crushed."
+	text "まちのきたのいわは"
+	line "くだけるらしいぞ。"
 
-	para "They may be hiding"
-	line "something."
+	para "なかになにか"
+	line "かくれているかもな。"
 
-	para "Your #MON could"
-	line "use ROCK SMASH to"
-	cont "break them."
+	para "ポケモンに"
+	line "「いわくだき」で"
+	cont "わらせるといい。"
 	done
 
 CianwoodCityLassText:
-	text "CHUCK, the GYM"
-	line "LEADER, spars with"
-
-	para "his fighting #-"
-	line "MON."
+	text "リーダーのシジマは"
+	line "かくとうポケモンと"
+	cont "いつもきたえているんだ。"
 	done
 
 CianwoodCityUnusedText:
-	text "There are several"
-	line "islands between"
-	cont "here and OLIVINE."
+	text "ここアサギのあいだには"
+	line "いくつかしまがある。"
 
-	para "A mythical sea"
-	line "creature supposed-"
-	cont "ly lives there."
+	para "そこにはでんせつの"
+	line "うみのかみさまがいるとさ"
 	done
 
 EusineSuicuneText:
-	text "EUSINE: Yo,"
-	line "<PLAYER>."
+	text "ミナキ：よお "
+	line "<PLAYER>。"
 
-	para "Wasn't that"
-	line "SUICUNE just now?"
+	para "いまのスイクンだろ？"
 
-	para "I only caught a"
-	line "quick glimpse, but"
+	para "いっしゅんだったけど"
+	line "なみのうえをはしる"
 
-	para "I thought I saw"
-	line "SUICUNE running on"
-	cont "the waves."
+	para "スイクンのすがたが"
+	line "みえたんだ。"
 
-	para "SUICUNE is beau-"
-	line "tiful and grand."
+	para "うつくしくけだかい。"
 
-	para "And it races"
-	line "through towns and"
+	para "まちやどうろを"
+	line "かけぬけるはやさは"
 
-	para "roads at simply"
-	line "awesome speeds."
+	para "ほんとうにすごい……"
 
-	para "It's wonderful…"
+	para "すばらしい……"
 
-	para "I want to see"
-	line "SUICUNE up close…"
+	para "もっとちかくで"
+	line "みてみたいものだ……"
 
-	para "I've decided."
+	para "きめたぞ。"
 
-	para "I'll battle you as"
-	line "a trainer to earn"
-	cont "SUICUNE's respect!"
+	para "きみとしょうぶして"
+	line "スイクンに"
+	cont "みとめさせてみせる！"
 
-	para "Come on, <PLAYER>."
-	line "Let's battle now!"
+	para "さあ <PLAYER>。"
+	line "いまここでしょうぶだ！"
 	done
 
 EusineBeatenText:
-	text "I hate to admit"
-	line "it, but you win."
+	text "くやしいけど"
+	line "きみのかちだ。"
 	done
 
 EusineAfterText:
-	text "You're amazing,"
-	line "<PLAYER>!"
+	text "きみはすごいな "
+	line "<PLAYER>！"
 
-	para "No wonder #MON"
-	line "gravitate to you."
+	para "ポケモンたちが"
+	line "きみにひかれるわけだ。"
 
-	para "I get it now."
+	para "いまわかったよ。"
 
-	para "I'm going to keep"
-	line "searching for"
-	cont "SUICUNE."
+	para "ぼくはこれからも"
+	line "スイクンをさがすよ。"
 
-	para "I'm sure we'll see"
-	line "each other again."
+	para "きっとまた"
+	line "あえるだろう。"
 
-	para "See you around!"
+	para "またな！"
 	done
 
 CianwoodCitySignText:
-	text "CIANWOOD CITY"
+	text "タンバシティ"
 
-	para "A Port Surrounded"
-	line "by Rough Seas"
+	para "あらいなみにかこまれた"
+	line "みなとまち"
 	done
 
 CianwoodGymSignText:
-	text "CIANWOOD CITY"
-	line "#MON GYM"
+	text "タンバシティ"
+	line "ポケモンジム"
 
-	para "LEADER: CHUCK"
+	para "リーダー：シジマ"
 
-	para "His Roaring Fists"
-	line "Do the Talking"
+	para "ほえるこぶしで"
+	line "かたるおとこ"
 	done
 
 CianwoodPharmacySignText:
-	text "500 Years of"
-	line "Tradition"
+	text "500ねんのれきし"
 
-	para "CIANWOOD CITY"
-	line "PHARMACY"
+	para "タンバのくすりや"
 
-	para "We Await Your"
-	line "Medicinal Queries"
+	para "どんなおくすりも"
+	line "そうだんにのります"
 	done
 
 CianwoodPhotoStudioSignText:
-	text "CIANWOOD CITY"
-	line "PHOTO STUDIO"
+	text "タンバしゃしんかん"
 
-	para "Take a Snapshot as"
-	line "a Keepsake!"
+	para "きねんしゃしんをどうぞ！"
 	done
 
 CianwoodPokeSeerSignText:
-	text "THE # SEER"
-	line "AHEAD"
+	text "このさき"
+	line "ポケモンうらないや"
 	done
 
 CianwoodAlreadyHaveHMText:
-	text "Oh, you already"
-	line "have that one!"
+	text "お もうもってるか。"
+	line "ならほかのひとにやるよ。"
 	done
 
 CianwoodCity_MapEvents:

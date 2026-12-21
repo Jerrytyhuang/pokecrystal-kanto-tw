@@ -106,161 +106,130 @@ SaffronCityMartSign:
 	jumpstd MartSignScript
 
 SaffronCityLass1Text:
-	text "A little girl who"
-	line "is an expert at"
+	text "ここにものまねが"
+	line "とくいなおんなのこが"
+	cont "すんでいるのよ。"
 
-	para "mimicking people"
-	line "lives here."
-
-	para "She even mimics"
-	line "the people she's"
-
-	para "conversing with."
-	line "It's confusing."
+	para "はなしかけたひとの"
+	line "まねをするから"
+	cont "ちょっとこんらんするわ"
 	done
 
 SaffronCityLass1Text_ReturnedMachinePart:
-	text "The COPYCAT girl"
-	line "looked unhappy."
+	text "ものまねむすめ "
+	line "かなしそうなの。"
 
-	para "She said she lost"
-	line "her favorite #"
-	cont "DOLL--CLEFAIRY."
+	para "おきにはいりのピッピ"
+	line "にんぎょうをなくしたの"
 	done
 
 SaffronCityPokefanMText:
-	text "You came out from"
-	line "JOHTO?"
+	text "ジョウトからきたの？"
 
-	para "You can zip back"
-	line "home if the MAGNET"
-	cont "TRAIN's running."
+	para "リニアがうごけば"
+	line "すぐにかえれるのにね。"
 	done
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "You came out from"
-	line "JOHTO?"
+	text "ジョウトからきたの？"
 
-	para "You can zip back"
-	line "home by hopping on"
-	cont "the MAGNET TRAIN."
+	para "リニアにのれば"
+	line "すぐにかえれるね。"
 	done
 
 SaffronCityCooltrainerMText:
-	text "I went to the GYM,"
-	line "raring for battles"
-	cont "against trainers…"
+	text "しょうぶしたくて"
+	line "ジムにいったのに……"
 
-	para "It turns out, I"
-	line "stumbled into the"
+	para "となりのつかわれて"
+	line "いないふるいジムに"
+	cont "まちがえてはいったの。"
 
-	para "unused GYM next"
-	line "door."
-
-	para "Boy, I was pretty"
-	line "embarrassed."
+	para "はずかしかったわ。"
 	done
 
 SaffronCityCooltrainerFText:
-	text "This is SILPH CO.,"
-	line "famous for #MON"
-	cont "merchandise."
+	text "ここがポケモングッズで"
+	line "ゆうめいな"
+	cont "シルフカンパニーだ。"
 
-	para "In the past, TEAM"
-	line "ROCKET wanted the"
-
-	para "company because of"
-	line "that."
+	para "むかしロケットだんが"
+	line "のっとろうとした"
+	cont "かいしゃだよ。"
 	done
 
 SaffronCityFisherText:
-	text "Chew… Chew…"
+	text "もぐ…もぐ…"
 
-	para "I hear there's big"
-	line "trouble brewing at"
-	cont "the POWER PLANT."
+	para "はつでんしょでなにか"
+	line "たいへんなことがあった"
 
-	para "Chew… Chew…"
+	para "もぐ…もぐ…"
 	done
 
 SaffronCityFisherText_ReturnedMachinePart:
-	text "Chew… Chew…"
+	text "らしいよ。もぐ…もぐ…"
 
-	para "I hear there was"
-	line "big trouble at the"
-	cont "POWER PLANT."
+	para "もぐ…もぐ…"
+	line "はつでんしょでまえに"
 
-	para "Chew… Chew…"
-	line "Haaah, I'm full!"
+	para "だいじけんがあったんだ"
+	line "もぐ…もぐ…"
 	done
 
 SaffronCityYoungster1Text:
-	text "Going into an"
-	line "alley for the"
-
-	para "first time makes"
-	line "me sorta anxious."
+	text "ふあ ごちそうさま！"
+	line "はじめてのろじうらは"
 	done
 
 SaffronCityYoungster2Text:
-	text "There's a place"
-	line "called TRAINER"
+	text "なんだかどきどきするわ"
+	line "トキワシティに"
 
-	para "HOUSE in VIRIDIAN"
-	line "where trainers"
-
-	para "gather from all"
-	line "over the place."
+	para "トレーナーハウスがある"
+	line "かくちからトレーナーが"
 	done
 
 SaffronCityLass2Text:
-	text "Our city was"
-	line "featured on a"
-	cont "radio program."
+	text "あつまっているんだ。"
+	line "わたしたちのまちが"
 
-	para "It's nice to hear"
-	line "praise for your"
-
-	para "city, but it's a"
-	line "bit embarrassing"
-	cont "too."
+	para "ラジオにでたんだ。"
+	line "ほめられるとうれしい"
+	cont "けどちょっとてれるね。"
 	done
 
 SaffronCitySignText:
-	text "SAFFRON CITY"
+	text "ヤマブキシティ"
 
-	para "Shining, Golden"
-	line "Land of Commerce"
+	para "こんじきにかがやく"
+	line "しょうぎょうのまち"
 	done
 
 SaffronGymSignText:
-	text "SAFFRON CITY"
-	line "#MON GYM"
-	cont "LEADER: SABRINA"
+	text "ヤマブキ ポケモンジム"
+	line "リーダー ナツメ"
 
-	para "The Master of"
-	line "Psychic #MON!"
+	para "エスパーマスター！"
 	done
 
 FightingDojoSignText:
-	text "Everyone Welcome!"
-	line "FIGHTING DOJO"
+	text "ようこそ！"
+	line "かくとうどうじょう"
 	done
 
 SilphCoSignText:
-	text "SILPH CO."
-	line "OFFICE BUILDING"
+	text "シルフカンパニー"
+	line "ほんしゃビル"
 	done
 
 MrPsychicsHouseSignText:
-	text "MR.PSYCHIC'S"
-	line "HOUSE"
+	text "エスパーおやじのいえ"
 	done
 
 SaffronCityMagnetTrainStationSignText:
-	text "SAFFRON CITY"
-	line "MAGNET TRAIN"
-	cont "STATION"
+	text "ヤマブキシティ"
+	line "リニアえき"
 	done
 
 SaffronCity_MapEvents:

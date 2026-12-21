@@ -48,48 +48,47 @@ CeladonDeptStore3FDirectory:
 	jumptext CeladonDeptStore3FDirectoryText
 
 CeladonDeptStore3FYoungsterText:
-	text "I can't decide"
-	line "which #MON I"
-
-	para "should use this TM"
-	line "on…"
+	text "このわざマシンを"
+	line "どのポケモンにつかうか"
+	cont "まよっちゃうな……"
+	cont "…"
 	done
 
 CeladonDeptStore3FGameboyKid1Text:
-	text "Uh-oh! I traded my"
-	line "#MON without"
-
-	para "removing the UP-"
-	line "GRADE from it."
+	text "しまった！アップグレ"
+	line "をはずさないまま"
+	cont "こうかんにだして"
+	cont "しまったよ！"
 	done
 
 CeladonDeptStore3FGameboyKid2Text:
-	text "Yeah! I'm finally"
-	line "getting a PORYGON!"
+	text "やった！ついに"
+	line "ポリゴンをてにいれた！"
 
-	para "I'm no good at the"
-	line "slots, so I could"
+	para "スロットがへたで"
+	line "なかなかコインが"
+	cont "たまらなかったんだ。"
+	cont "……"
 
-	para "never get enough"
-	line "coins…"
+	para "……あれっ？"
 
-	para "…Huh?"
-
-	para "The traded PORYGON"
-	line "turned into a dif-"
-	cont "ferent #MON!"
+	para "もらったポリゴンが"
+	line "べつのポケモンに"
+	cont "なっちゃった！"
 	done
 
 CeladonDeptStore3FSuperNerdText:
-	text "The TM SHOP sells"
-	line "some rare moves."
+	text "わざマシンうりばには"
+	line "めずらしいわざも"
+	cont "うってるよ。"
 	done
 
 CeladonDeptStore3FDirectoryText:
-	text "3F: TM SHOP"
+	text "3かい わざマシン"
+	line " コーナー"
 
-	para "Make Your #MON"
-	line "Stronger!"
+	para "ポケモンをもっと"
+	line "つよくしよう！"
 	done
 
 CeladonDeptStore3F_MapEvents:

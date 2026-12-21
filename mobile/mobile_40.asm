@@ -334,10 +334,10 @@ Function100232:
 	ret
 
 String10024d:
-	db   "つうしんを　キャンセル　しました@"
+	db   "つうしんを キャンセル しました@"
 
 String10025e:
-	db   "おともだちと　えらんだ　へやが"
+	db   "おともだちと えらんだ へやが"
 	next "ちがうようです@"
 
 Function100276:
@@ -1047,7 +1047,7 @@ Function100697:
 	ret
 
 String1006c2:
-	db "ふん　@"
+	db "ふん @"
 String1006c6:
 	db "びょう@"
 String1006ca:
@@ -1328,11 +1328,11 @@ Function100846:
 	ret
 
 String_10088e:
-	db   "モバイルたいせん　できる"
+	db   "モバイルたいせん できる"
 	next "じかん@"
 
 String_10089f:
-	db "　むせいげん@"
+	db " むせいげん@"
 
 MobileBattleGetRemainingTime:
 ; Calculates the difference between 10 minutes and sMobileBattleTimer
@@ -4527,55 +4527,55 @@ String_101f13:
 	db "@"
 
 String_101f14:
-	db   "モバイルアダプタを　つかって"
-	next "おともだちと　つうしんします@"
+	db   "モバイルアダプタを つかって"
+	next "おともだちと つうしんします@"
 
 String_101f32:
-	db   "でんわを　かけるひとには"
-	next "つうわりょうきんが　かかります@"
+	db   "でんわを かけるひとには"
+	next "つうわりょうきんが かかります@"
 
 String_101f4f:
-	db   "モバイルアダプタの　じゅんびは"
-	next "できて　いますか？@"
+	db   "モバイルアダプタの じゅんびは"
+	next "できて いますか?@"
 
 String_101f69:
-	db   "あなたが　おともだちに"
-	next "でんわを　かけますか？@"
+	db   "あなたが おともだちに"
+	next "でんわを かけますか?@"
 
 String_101f81:
 	db   "めいしフォルダーを"
-	next "つかいますか？@"
+	next "つかいますか?@"
 
 String_101f93:
-	db   "でんわばんごうを　にゅうりょく"
+	db   "でんわばんごうを にゅうりょく"
 	next "してください@"
 
 String_101faa:
-	db   "それでは　おともだちからの"
-	next "でんわを　おまちします⋯@"
+	db   "それでは おともだちからの"
+	next "でんわを おまちします…@"
 
 String_101fc5:
-	next "に　でんわを　かけます@"
+	next "に でんわを かけます@"
 
 String_101fd2:
-	next "に　でんわを　かけています@"
+	next "に でんわを かけています@"
 
 String_101fe1:
-	db   "でんわが　つながりました！@"
+	db   "でんわが つながりました!@"
 
 String_101fef:
 	db   "つうわを"
-	next "しゅうりょう　します⋯@"
+	next "しゅうりょう します…@"
 
 String_102000:
-	db   "つうしん　しゅうりょう@"
+	db   "つうしん しゅうりょう@"
 
 String_10200c:
-	db   "つうわ　じかん@"
+	db   "つうわ じかん@"
 
 String_102014:
-	db   "それでは　つうしんの"
-	next "せっていを　してください@"
+	db   "それでは つうしんの"
+	next "せっていを してください@"
 
 Function10202c:
 	farcall Function115d99
@@ -6003,8 +6003,8 @@ Function1029fe:
 	ret
 
 String_102a26:
-	db   "TRADE"
-	next "CANCEL"
+	db   "ティーアールエーディーイー"
+	next "シーエーエヌシーイーエル"
 	db   "@"
 
 MenuData3_102a33:
@@ -6608,8 +6608,8 @@ Function102ee7:
 	ret
 
 String_102ef4:
-	db   "Too bad! The trade"
-	next "was canceled!"
+	db   "ティーオーオー ビーエーディー! ティーエイチイー ティーアールエーディーイー"
+	next "ダブリューエーエス シーエーエヌシーイーエルイーディー!"
 	db   "@"
 
 Function102f15:
@@ -6673,8 +6673,8 @@ Function102f85:
 	ret
 
 String_102fb2:
-	db   "あいてがわ<GA>えらんだ　"
-	next "いじょう<GA>あるようです！！"
+	db   "あいてがわ<GA>えらんだ "
+	next "いじょう<GA>あるようです!!"
 	db   "@"
 
 String_102fcc:
@@ -6689,7 +6689,7 @@ Function102fce:
 
 String_102fdb:
 	db   "あいてがわ<NO>せんたくに"
-	next "いじょう<GA>あるようです！！"
+	next "いじょう<GA>あるようです!!"
 	done
 
 Function102ff5:
@@ -6700,8 +6700,8 @@ Function102ff5:
 	ret
 
 String_103002:
-	db   "その<POKEMON>を　こうかんすると"
-	next "せんとう　できなく　なっちゃうよ！"
+	db   "その<POKEMON>を こうかんすると"
+	next "せんとう できなく なっちゃうよ!"
 	db   "@"
 
 Function103021:
@@ -6712,8 +6712,8 @@ Function103021:
 	ret
 
 String_10302e:
-	db   "あいてが　ちゅうしを　えらんだので"
-	next "こうかんを　ちゅうし　します"
+	db   "あいてが ちゅうしを えらんだので"
+	next "こうかんを ちゅうし します"
 	db   "@"
 
 Function10304f:

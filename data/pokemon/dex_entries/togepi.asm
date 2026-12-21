@@ -1,10 +1,10 @@
-	db "SPIKE BALL@" ; species name
-	dw 100, 30 ; height, weight
+	db "はりたま@" ; species name
+	dw 3, 15 ; height (dm), weight (hg)
 
-	db   "It is considered"
-	next "to be a symbol of"
-	next "good luck. Its"
+	db   "こううんをはこぶシンボル"
+	next "とされている。"
+	next "かわいらしいからのなかに"
 
-	page "shell is said to"
-	next "be filled with"
-	next "happiness.@"
+	page "たくさんのしあわせと"
+	next "よろこびがつまっている"
+	next "といわれている。@"

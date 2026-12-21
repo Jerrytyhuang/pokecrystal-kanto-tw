@@ -231,204 +231,182 @@ VermilionGymG1GuideScript:
 
 
 TrainerGentlemanVermilionGymG1SeenText:
-	text "When I was in the"
-	line "Army, LT.SURGE was"
-	cont "my strict CO!"
+	text "ぐんたいにいたころ"
+	line " "
+	cont "マチスはきびしい"
+	cont "じょうしだった！"
 	done
 
 TrainerGentlemanVermilionGymG1BeatenText:
-	text "Stop! You're very"
-	line "good!"
+	text "とまれ！"
+	line "つよいじゃないか！"
 	done
 
 TrainerGentlemanVermilionGymG1AfterText:
-	text "The door won't"
-	line "open?"
-	para "LT.SURGE always"
-	line "was cautious!"
+	text "ドアがあかないって？"
+	para "マチスはようこころぶかいから"
+	line "！"
 	done
 
 TrainerGuitaristVermilionGymG1SeenText:
-	text "I'm a lightweight,"
-	line "but I'm good with"
-	cont "electricity!"
+	text "おれはかるいけど"
+	line "でんきはとくいさ！"
 	done
 
 TrainerGuitaristVermilionGymG1BeatenText:
-	text "Fried!"
+	text "しびれたー！"
 	done
 
 TrainerGuitaristVermilionGymG1AfterText:
-	text "OK, I'll talk!"
-	para "LT.SURGE said he"
-	line "hid door switches"
-	cont "inside something!"
+	text "わかった はなすよ！"
+	para "マチスはドアのスイッチ"
+	line "をなにかのなかに"
+	cont "かくしたらしいぞ！"
 	done
 
 TrainerSailorVermilionGymG1SeenText:
-	text "This is no place"
-	line "for kids!"
+	text "ここはこどもの"
+	line "くるところじゃないぞ！"
 	done
 
 TrainerSailorVermilionGymG1BeatenText:
-	text "Whoa! Surprised"
-	line "me!"
+	text "うわっ！"
+	line "おどろいたぞ！"
 	done
 
 TrainerSailorVermilionGymG1AfterText:
-	text "LT.SURGE set up"
-	line "double locks!"
-	cont "Here's a hint!"
-	para "When you open the"
-	line "1st lock, the 2nd"
-	cont "lock is right next"
-	cont "to it!"
+	text "マチスは２じゅうロック"
+	line "をかけた！ヒントだぞ！"
+	para "１つめのスイッチの"
+	line "すぐとなりに"
+	cont "２つめがあるぞ！"
 	done
 
 VermilionGymG1TrashText:
-	text "Nope! There's only"
-	line "trash here."
+	text "ちがう！ゴミだけだ。"
+	line "！"
 	done
 
 VermilionGymG1Lock1Text:
-	text "Hey! There's a"
-	line "switch under the"
-	cont "trash!"
-	para "Turn it on!"
-	para "The 1st electric"
-	line "lock opened!"
+	text "あっ！ゴミバコのしたに"
+	line "スイッチがある！"
+	para "おしてみよう！"
+	para "１つめのロックがあいた"
+	line "！"
 	done
 
 VermilionGymG1Lock2Text:
-	text "There's another"
-	line "switch under the"
-	cont "trash!"
-	para "Turn it on!"
-	para "The 2nd electric"
-	line "lock opened!"
-	para "The motorized door"
-	line "opened!"
+	text "ゴミバコのしたに"
+	line "もう１つスイッチがある"
+	para "おしてみよう！"
+	para "２つめのロックがあいた"
+	line "！"
+	para "とびらがひらいた！"
 	done
 
 VermilionGymG1FailText:
-	text "Nope! There's only"
-	line "trash here."
-	para "Hey! The electric"
-	line "locks were reset!"
+	text "ちがう！ゴミだけだ。"
+	line "！"
+	para "あれ？でんしロックが"
+	line "またかかってしまった！"
 	done
 
 VermilionGymG1SurgeIntroText:
-	text "Ten-hut! Welcome"
-	line "to VERMILION GYM!"
-	para "Will you look at"
-	line "that, a pint-size"
-	cont "challenger!"
-	para "Hahaha! You've got"
-	line "big and brassy"
-	cont "nerves to take me"
-	cont "on with your puny"
-	cont "power!"
-	para "A #MON battle"
-	line "is war! I'll show"
-	cont "you, civilian!"
-	para "I'll shock you"
-	line "into surrender!"
+	text "きをつけ！クチバジムへ"
+	line "ようこそ！"
+	para "なんだこいつは "
+	line "ちびっこチャレンジャー"
+	para "はっはっは！その"
+	line "ちっぽけなちからで"
+	cont "よくいどんできたな！"
+	para "ポケモンしょうぶは"
+	line "！"
+	cont "せんそうだ！みせてやる"
+	cont "！"
+	para "しびれてこうさんしろ！"
 	done
 
 VermilionGymG1SurgeWinText:
-	text "Whoa!"
-	para "You're the real"
-	line "deal, kid!"
-	para "Fine then, take"
-	line "the THUNDERBADGE!"
+	text "おおっ！"
+	para "きみはほんものだ "
+	line "ぼうず！"
+	para "よし "
+	line "オレンジバッジをやろう"
 	prompt
 
 VermilionGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "the THUNDERBADGE!"
+	text "<PLAYER>は"
+	line "オレンジバッジをえた！"
 	done
 
 VermilionGymG1BadgeInfoText:
-	text "The THUNDERBADGE"
-	line "cranks up your"
-	cont "#MON's SPEED!"
-	para "It also lets your"
-	line "#MON FLY"
-	cont "anytime, kid!"
-	para "You're special,"
-	line "kid! Take this!"
+	text "オレンジバッジがあると"
+	line "すばやさがあがるぞ！"
+	cont "！"
+	para "さらにいつでも"
+	line "そらをとぶが"
+	cont "つかえるようになるぞ！"
+	para "とくべつなぼうずだ！"
+	line "これをもっていけ！"
 	done
 
 VermilionGymG1TMExplanationText:
-	text "TM24 contains"
-	line "DRAGONBREATH!"
-	para "A little word of"
-	line "advice, kid!"
-	para "Electricity is"
-	line "sure powerful, but"
-	cont "it's useless"
-	cont "against"
-	cont "ground-type"
-	cont "#MON!"
+	text "マシン２４はりゅうのいき"
+	para "アドバイスをやろう！"
+	para "でんきはつよいが"
+	line "じめんタイプには"
+	cont "まったくきかないぞ！"
 	done
 
 VermilionGymG1NoRoomText:
-	text "Yo kid, make room"
-	line "in your pack!"
+	text "おいぼうず "
+	line "どうぐをせいりしてこい"
+	cont "！"
 	done
 
 VermilionGymG1RematchAskText:
-	text "Yo, kid!"
-	para "My squad's gotten"
-	line "even stronger."
-	para "Want another"
-	line "round?"
+	text "よう ぼうず！"
+	para "ぼくのぶたいも"
+	line "つよくなったぞ。"
+	para "またしょうぶするか？"
 	done
 
 VermilionGymG1RematchAcceptText:
-	text "Good! Get ready to"
-	line "be shocked!"
+	text "よし！しびれろよ！"
 	done
 
 VermilionGymG1RematchWinText:
-	text "You really are the"
-	line "real deal!"
+	text "やっぱりほんものだな！"
 	prompt
 
 VermilionGymG1RematchAfterText:
-	text "Good fight, kid!"
-	line "Come back anytime!"
+	text "いいしょうぶだった！"
+	line "いつでもまたこいよ！"
 	done
 
 VermilionGymG1RematchDeclineText:
-	text "Come back when"
-	line "you're ready, kid!"
+	text "じゅんびできたらこいよ"
+	line "ぼうず！"
 	done
 
 VermilionGymG1GuideText:
-	text "Yo! Champ in"
-	line "making!"
-	para "LT.SURGE has a"
-	line "nickname. People"
-	cont "refer to him as"
-	cont "the Lightning"
-	cont "American!"
-	para "He's an expert on"
-	line "electric #MON!"
-	para "Birds and water"
-	line "#MON are at"
-	cont "risk! Beware of"
-	cont "paralysis too!"
-	para "LT.SURGE is very"
-	line "cautious!"
-	para "You'll have to"
-	line "break a code to"
-	cont "get to him!"
+	text "よう！みらいのおうじゃ！"
+	para "マチスのあだなは"
+	line "いなずまの"
+	cont "アメリカンだぞ！"
+	para "でんきポケモンの"
+	line "エキスパートだ！"
+	para "とりやみずタイプは"
+	line "あぶないぞ！"
+	cont "まひにもきをつけろ！"
+	para "マチスはようこころぶかい！"
+	para "しかけをといて"
+	line "あいにいけよ！"
 	done
 
 VermilionGymG1GuideWonText:
-	text "Whew! That match"
-	line "was electric!"
+	text "ふう！さっきのしょうぶ"
+	line "ビリビリきたぜ！"
 	done
 VermilionGymGen1_MapEvents:
 	db 0, 0 ; filler

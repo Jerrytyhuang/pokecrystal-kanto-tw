@@ -1,136 +1,113 @@
 WadeAreYourMonGrowingText:
-	text "Are your #MON"
-	line "growing?"
+	text "きみの ポケモン"
+	line "そだって いるかい？"
 
-	para "My #MON are"
-	line "growing a bit too"
+	para "ぼくの ポケモンは"
+	line "ぐんぐん そだって"
+	cont "たいへん だよ！"
 
-	para "quickly for me."
-	line "It's overwhelming!"
-
-	para "@"
+	para "とくに @"
 	text_ram wStringBuffer4
-	text "'s grow-"
-	line "ing especially"
-
-	para "quickly. I think"
-	line "it'll get tough."
+	text_start
+	line "は のびるのが はやく"
+	cont "つよく なりそうだよ。"
 	done
 
 WadeDefeatedMonText:
-	text "Oh yeah, we KO'd a"
-	line "wild @"
+	text "さっき いちげきで"
+	line "やせいの"
+	cont "@"
 	text_ram wStringBuffer4
-	text_start
-	para "with one hit a"
-	line "while back."
+	text "。"
 
-	para "It went down so"
-	line "easily, I felt a"
-
-	para "little sorry for"
-	line "the poor thing."
+	para "たおした けど"
+	line "ちょっと かわいそう"
+	cont "だった なあ。"
 	done
 
 WadeLostAMonText:
-	text "Oh yeah, a wild"
+	text "さっき やせいの"
 	line "@"
 	text_ram wStringBuffer4
-	text " got"
+	text_start
+	cont "に にげられた んだ。"
+	cont "。"
 
-	para "away from me at"
-	line "the last second."
-
-	para "I know it's a"
-	line "common #MON…"
-
-	para "But it does annoy"
-	line "me that it got"
-
-	para "away when I almost"
-	line "had it."
+	para "よくいる ポケモン…"
+	line "でも あとすこしで"
+	cont "つかまえ られたのに"
+	cont "くやしい なあ。"
 	done
 
 WadeBattleRematchText:
-	text "Do you feel like a"
-	line "#MON battle?"
+	text "ポケモン しょうぶ"
+	line "しない かい？"
 
-	para "It won't be like"
-	line "last time!"
+	para "こんどは まえと"
+	line "ちがう からね！"
 
-	para "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "'s"
-	line "where I'll be."
-
-	para "Let me know when"
-	line "you get there."
+	text_start
+	line "まってる から"
+	cont "こえを かけてね。"
 	done
 
 WadeHangUpText:
-	text "See you later!"
+	text "またね！"
 	done
 
 WadeBugCatchingContestText:
-	text "The Bug-Catching"
-	line "Contest is at the"
+	text "きょう しぜんこうえん"
+	line "むしとりたいかい だよ"
 
-	para "NATIONAL PARK"
-	line "today."
+	para "<PLAY_G> は"
+	line "でる のかい？"
 
-	para "Are you going,"
-	line "<PLAY_G>?"
-
-	para "I'm trying to make"
-	line "up my mind."
+	para "ぼくも でようか"
+	line "まよって いるんだ。"
 	done
 
 WadeFoundItemText:
-	text "I found all kinds"
-	line "of BERRIES. If you"
+	text "きのみを ひろったよ。"
+	line "よかったら わけて"
+	cont "あげる よ。"
 
-	para "want, I'll share"
-	line "some with you."
-
-	para "I'll be waiting on"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "まってる ね。"
 	done
 
 WadeNoBerriesText:
-	text "Huh? BERRIES?"
+	text "あれ？ きのみかい？"
 
-	para "Sorry, I haven't"
-	line "found any yet."
+	para "ごめんね まだ"
+	line "ひろって ないんだ。"
 
-	para "I'll call you if I"
-	line "find any. Will you"
-	cont "please wait?"
+	para "ひろったら でんわ"
+	line "するから もうすこし"
+	cont "まってて ね。"
 	done
 
 WadeQuickBattleText:
-	text "Let's battle"
-	line "already!"
+	text "はやく しょうぶしよ！"
 
-	para "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 
-	para "Please get here as"
-	line "soon as you can!"
+	para "はやく きてくれよ！"
+	line "！"
 	done
 
 WadeComeQuickText:
-	text "How come you're"
-	line "not here yet?"
+	text "まだ つかないの？"
 
-	para "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 
-	para "Please get here as"
-	line "soon as you can!"
+	para "はやく きてくれよ！"
+	line "！"
 	done

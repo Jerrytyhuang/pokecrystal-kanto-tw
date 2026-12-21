@@ -1,62 +1,64 @@
 ArnieAnswerPhoneText:
-	text "Yeah, hello."
-	line "This is @"
+	text "もしもし こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "…Huh, <PLAY_G>? Yo!"
+	para "……あれ <PLAY_G>？"
+	line "よお！"
 	done
 
 ArnieAnswerPhoneDayText:
-	text "Yeah, hello, you"
-	line "got @"
+	text "もしもし こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "…Huh, <PLAY_G>? Yo!"
+	para "……あれ <PLAY_G>？"
+	line "よお！"
 	done
 
 ArnieAnswerPhoneNiteText:
-	text "Yeah, hello, you"
-	line "got @"
+	text "もしもし こちら"
+	line "@"
 	text_ram wStringBuffer3
-	text "."
+	text "。"
 
-	para "…Huh, <PLAY_G>? Yo!"
+	para "……あれ <PLAY_G>？"
+	line "よお！"
 	done
 
 ArnieGreetText:
-	text "Yeah, hello?"
-	line "@"
+	text "もしもし？"
+	line "オレだ @"
 	text_ram wStringBuffer3
-	text " calling."
+	text "。"
 
-	para "What are you up"
-	line "to, <PLAY_G>?"
+	para "<PLAY_G> なにして"
+	line "るんだ？"
 	done
 
 ArnieGreetDayText:
-	text "Yeah, hello?"
-	line "@"
+	text "もしもし？"
+	line "オレだ @"
 	text_ram wStringBuffer3
-	text " calling."
+	text "。"
 
-	para "Where are you now,"
-	line "<PLAY_G>?"
+	para "<PLAY_G> いま"
+	line "どこにいるんだ？"
 	done
 
 ArnieGreetNiteText:
-	text "Yeah, hello?"
-	line "@"
+	text "もしもし？"
+	line "オレだ @"
 	text_ram wStringBuffer3
-	text " calling."
+	text "。"
 
-	para "Are you awake now,"
-	line "<PLAY_G>?"
+	para "<PLAY_G> まだ"
+	line "おきてるか？"
 	done
 
 ArnieGenericText:
-	text "I bet your #MON"
-	line "are a lot stronger"
-	cont "than before."
+	text "きみのポケモンきっと"
+	line "つよくなっただろうな。"
 	done

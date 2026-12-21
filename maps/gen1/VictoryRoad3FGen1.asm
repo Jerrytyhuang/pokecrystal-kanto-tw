@@ -113,72 +113,76 @@ VR3FG1TMExplosion:
 	itemball TM_STEEL_WING ; Gen 1 TM47 (Explosion) -> Crystal TM47 by number
 
 VR3FG1BoulderFellText:
-	text "The boulder fell"
-	line "into the hole!"
+	text "いわが あなに"
+	line "おちた！"
 	done
 
 TrainerVR3FG1ASeenText:
-	text "I heard rumors of"
-	line "a child prodigy!"
+	text "てんさい しょうねんの"
+	line "うわさを"
+	cont "きいたぞ！"
 	done
 
 TrainerVR3FG1ABeatenText:
-	text "The"
-	line "rumors were true!"
+	text "うわさは"
+	line "ほんとう だったな！"
 	done
 
 TrainerVR3FG1AAfterText:
-	text "You beat GIOVANNI"
-	line "of TEAM ROCKET?"
+	text "ロケットだんの サカキを"
+	line "たおしたって？"
 	done
 
 TrainerVR3FG1BSeenText:
-	text "I'll show you just"
-	line "how good you are!"
+	text "きみの じつりょくを"
+	line "ぼくが"
+	cont "ためしてやる！"
 	done
 
 TrainerVR3FG1BBeatenText:
-	text "I'm"
-	line "furious!"
+	text "くや"
+	line "しい！"
 	done
 
 TrainerVR3FG1BAfterText:
-	text "You showed me just"
-	line "how good I was!"
+	text "ぼくの じつりょくを"
+	line "おもいしら"
+	cont "されたよ！"
 	done
 
 TrainerVR3FG1CSeenText:
-	text "Only the chosen"
-	line "can pass here!"
+	text "えらばれた ものだけが"
+	line "ここを"
+	cont "とおれるのさ！"
 	done
 
 TrainerVR3FG1CBeatenText:
-	text "I"
-	line "don't believe it!"
+	text "しんじ"
+	line "られない！"
 	done
 
 TrainerVR3FG1CAfterText:
-	text "All trainers here"
-	line "are headed to the"
-	cont "#MON LEAGUE!"
-	cont "Be careful!"
+	text "ここの トレーナーは"
+	line "みんな"
+	cont "ポケモンリーグへいく！"
+	cont "きをつけろ！"
 	done
 
 TrainerVR3FG1DSeenText:
-	text "Trainers live to"
-	line "seek stronger"
-	cont "opponents!"
+	text "トレーナーは つよい"
+	line "あいてを もとめて"
+	cont "いきるのさ！"
 	done
 
 TrainerVR3FG1DBeatenText:
-	text "Oh!"
-	line "So strong!"
+	text "おおっ！"
+	line "つよいな！"
 	done
 
 TrainerVR3FG1DAfterText:
-	text "By fighting tough"
-	line "battles, you get"
-	cont "stronger!"
+	text "きびしい たたかいを"
+	line "のりこえて"
+	cont "つよくなるのさ！"
 	done
 VictoryRoad3FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -78,115 +78,92 @@ Route13HiddenCalcium:
 	hiddenitem CALCIUM, EVENT_ROUTE_13_HIDDEN_CALCIUM
 
 PokefanmAlexSeenText:
-	text "Bow down before my"
-	line "regal #MON!"
+	text "けだかいポケモンの"
+	line "まえにひざまずけ！"
 	done
 
 PokefanmAlexBeatenText:
-	text "How… How dare you"
-	line "mock royalty!"
+	text "おうけをわらうのか！"
 	done
 
 PokefanmAlexAfterBattleText:
-	text "Doesn't everyone"
-	line "wish to someday be"
-	cont "a king?"
+	text "いつかおうさまに"
+	line "なりたいとおもわない？"
 	done
 
 PokefanmJoshuaSeenText:
-	text "Nihihi! Would you"
-	line "like to battle my"
-	cont "PIKACHU gang?"
+	text "うふふ！かわいい"
+	line "ピカチュウぐんだんと？"
 	done
 
 PokefanmJoshuaBeatenText:
-	text "PI-PIKACHU!"
+	text "ピ ピカチュウ！"
 	done
 
 PokefanmJoshuaAfterBattleText:
-	text "You look like you"
-	line "have many #MON,"
-
-	para "but PIKACHU is"
-	line "still the best."
+	text "いろいろもってるけど"
+	line "ピカチュウがいちばん！"
 	done
 
 BirdKeeperPerrySeenText:
-	text "Agility is the key"
-	line "attribute of bird"
-	cont "#MON."
+	text "すばやさはとりポケモン"
+	line "のいちばんのとくちょう"
 	done
 
 BirdKeeperPerryBeatenText:
-	text "You beat me with"
-	line "your speed…"
+	text "スピードでまけた……"
 	done
 
 BirdKeeperPerryAfterBattleText:
-	text "Your #MON are"
-	line "remarkably well-"
-	cont "trained."
+	text "きみのポケモン"
+	line "よくそだってるね。"
 	done
 
 BirdKeeperBretSeenText:
-	text "Check out my #-"
-	line "MON. Just look at"
-
-	para "their coloring and"
-	line "their plumage."
+	text "ぼくのポケモンみてよ！"
+	line "このつやとはねをさ。"
 	done
 
 BirdKeeperBretBeatenText:
-	text "Shoot!"
-	line "Not good enough!"
+	text "くそっ！まだたりない！"
 	done
 
 BirdKeeperBretAfterBattleText:
-	text "If you groom them,"
-	line "#MON get happy."
+	text "ていれをしてあげると"
+	line "ポケモンはよろこぶよ。"
 	done
 
 HikerKennySeenText:
-	text "I should go to"
-	line "ROCK TUNNEL to get"
-	cont "myself an ONIX."
+	text "イワヤマトンネルで"
+	line "イワークをつかまえるぞ"
 	done
 
 HikerKennyBeatenText:
-	text "I lost…"
+	text "まけちゃった……"
 	done
 
 HikerKennyAfterBattleText:
-	text "Geological fea-"
-	line "tures don't appear"
-	cont "to change."
-
-	para "But they actually"
-	line "change, little by"
-	cont "little."
+	text "ちけいはかわらないよう"
+	line "にみえてすこしずつ"
+	cont "かわっていくのさ。"
 	done
 
 Route13TrainerTipsText:
-	text "TRAINER TIPS"
+	text "おとくなじょうほう"
 
-	para "Look! Right there,"
-	line "at the left side"
-	cont "of the post."
+	para "ほら！このはしらの"
+	line "ひだりがわをみて！"
 	done
 
 Route13SignText:
-	text "ROUTE 13"
+	text "13ばんどうろ"
 
-	para "NORTH TO SILENCE"
-	line "BRIDGE"
+	para "きた ちんもくのはし"
 	done
 
 Route13DirectionsSignText:
-	text "NORTH TO LAVENDER"
-	line "TOWN"
-
-	para "WEST TO FUCHSIA"
-	line "CITY"
+	text "きた シオンタウン"
+	line "にし セキチクシティ"
 	done
 
 Route13_MapEvents:

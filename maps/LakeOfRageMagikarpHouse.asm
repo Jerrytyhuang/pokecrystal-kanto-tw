@@ -90,118 +90,98 @@ MagikarpHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MagikarpLengthRaterText_LakeOfRageHistory:
-	text "LAKE OF RAGE is"
-	line "actually a crater"
+	text "いかりのみずうみはあばれた"
+	line "ギャラドスがつくった"
+	cont "クレーターだったんだ"
 
-	para "made by rampaging"
-	line "GYARADOS."
+	para "そこにあめみずがたまり"
+	line "このみずうみになったという"
+	cont "はなしだよ。"
 
-	para "The crater filled"
-	line "up with rainwater"
+	para "おじいさんのさらに"
+	line "おじいさんから"
+	cont "つたわっているはなしさ。"
 
-	para "and the LAKE was"
-	line "formed."
+	para "むかしはげんきなコイキング"
+	line "がよくつれたのに"
+	cont "なあ……"
 
-	para "That's the story"
-	line "passed on from my"
-
-	para "Grandpa's great-"
-	line "great-grandpa."
-
-	para "It used to be that"
-	line "you could catch"
-
-	para "lively MAGIKARP"
-	line "there, but…"
-
-	para "I don't understand"
-	line "what's happening."
+	para "いまどうなってるのか"
+	line "さっぱりわからないよ"
 	done
 
 MagikarpLengthRaterText_MenInBlack:
-	text "The LAKE hasn't"
-	line "been normal since"
-
-	para "those men wearing"
-	line "black arrived."
+	text "くろいふくのれんちゅうが"
+	line "きてからみずうみのようすが"
+	cont "おかしいんだ。"
 	done
 
 MagikarpLengthRaterText_WorldsLargestMagikarp:
-	text "LAKE OF RAGE is"
-	line "back to normal."
+	text "いかりのみずうみがやっと"
+	line "しずかになったよ。"
 
-	para "The MAGIKARP have"
-	line "returned."
+	para "コイキングたちも"
+	line "もどってきたしね。"
 
-	para "I may yet realize"
-	line "my dream of see-"
-	cont "ing the world's"
-	cont "largest MAGIKARP."
+	para "せかいいちのコイキングを"
+	line "みるゆめがかなうかも"
+	cont "しれないな！"
 
-	para "Do you have a ROD?"
-	line "Please help me if"
-	cont "you do."
+	para "つりざおをもってる？"
+	line "ぜひてつたってくれよ。"
 	done
 
 MagikarpLengthRaterText_YouHaveAMagikarp:
-	text "Ah, you have a"
-	line "MAGIKARP! Let's"
-
-	para "see how big that"
-	line "baby is."
+	text "おっ コイキングを"
+	line "もってるね！"
+	cont "はからせてくれよ。"
 	done
 
 MagikarpLengthRaterText_Memento:
-	text "Wow! This one is"
-	line "outstanding!"
+	text "うわっ！すごい"
+	line "コイキングだ！"
 
-	para "I tip my hat to"
-	line "you!"
+	para "まいったよ！"
 
-	para "Take this as a"
-	line "memento!"
+	para "きねんにこれを"
+	line "あげよう！"
 	done
 
 MagikarpLengthRaterText_Bonus:
-	text "The record is the"
-	line "important thing."
+	text "きろくがなんよりたいせつさ。"
 
-	para "Think of that as"
-	line "a bonus!"
+	para "これはおまけの"
+	line "ごほうびだよ！"
 	done
 
 MagikarpLengthRaterText_TooShort:
-	text "Wow! This one is"
-	line "outstanding!"
+	text "うわっ！すごい"
+	line "コイキングだ！"
 
-	para "…I wish I could"
-	line "say that, but I've"
-
-	para "seen a bigger one"
-	line "before."
+	para "……といいたいところ"
+	line "だが もっとおおきい"
+	cont "のをみたことがあるよ"
 	done
 
 MagikarpLengthRaterText_NotMagikarp:
-	text "What? That's not a"
-	line "MAGIKARP!"
+	text "なんだ？そいつは"
+	line "コイキングじゃないぞ"
 	done
 
 MagikarpLengthRaterText_Refused:
-	text "Oh… So you didn't"
-	line "get one good"
-
-	para "enough to show me?"
-	line "Maybe next time."
+	text "そうか……まだ"
+	line "みせられるサイズは"
+	cont "つれてないんだね。"
 	done
 
 LakeOfRageMagikarpHouseUnusedRecordText:
-	text "CURRENT RECORD"
+	text "げんざいのきろく"
 
 	para "@"
-	text_ram wStringBuffer3
-	text " caught by"
-	line "@"
 	text_ram wStringBuffer4
+	text "つった"
+	line "@"
+	text_ram wStringBuffer3
 	text_end
 
 LakeOfRageMagikarpHouseUnusedDummyText: ; unreferenced

@@ -1,10 +1,10 @@
-	db "MYSTIC@" ; species name
-	dw 411, 330 ; height, weight
+	db "せいれい@" ; species name
+	dw 15, 150 ; height (dm), weight (hg)
 
-	db   "Once it begins to"
-	next "meditate at sun-"
-	next "rise, the entire"
+	db   "あさひがのぼるころに"
+	next "しずかにめいそうをはじめ "
+	next "まるいちにちがすぎるまで"
 
-	page "day will pass"
-	next "before it will"
-	next "move again.@"
+	page "ピクリともうごかずに"
+	next "じっとしたままで"
+	next "すごしつづけるのだ。@"

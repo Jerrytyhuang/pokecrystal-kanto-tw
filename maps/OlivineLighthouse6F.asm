@@ -160,99 +160,91 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "JASMINE: … This"
-	line "#MON always"
+	text "ミカン：……このこは"
+	line "よるのうみを"
+	cont "てらしてきました。"
 
-	para "kept the sea lit"
-	line "at night."
+	para "……でもとつぜん"
+	line "びょうきに……"
+	cont "くるしそうなんです……"
 
-	para "…But it suddenly"
-	line "got sick… It's"
-	cont "gasping for air…"
+	para "……タンバには"
+	line "いいくすりやがあると"
+	cont "……"
 
-	para "…I understand"
-	line "that there is a"
+	para "でもうみのむこう……"
+	line "……"
 
-	para "wonderful PHARMACY"
-	line "in CIANWOOD…"
-
-	para "But that's across"
-	line "the sea…"
-
-	para "And I can't leave"
-	line "AMPHY unattended…"
+	para "アカリちゃんをおいて"
+	line "いけません……"
 	done
 
 JasmineGetSomeMedicineText:
-	text "…May I ask you to"
-	line "get some medicine"
-	cont "for me? Please?"
+	text "……くすりをとってきて"
+	line "くれませんか？"
+	cont "おねがいします……"
 	done
 
 JasmineCureAmphyText:
-	text "JASMINE: …Will"
-	line "that medicine cure"
-	cont "AMPHY?"
+	text "ミカン：……そのくすり"
+	line "ききますか？"
 	done
 
 PlayerHandedSecretpotionText:
-	text "<PLAYER> handed the"
-	line "SECRETPOTION to"
-	cont "JASMINE."
+	text "<PLAYER>は"
+	line "ひでんのくすりわたした。"
 	done
 
 JasmineDontBeOffendedText:
-	text "JASMINE: …Um,"
-	line "please don't be"
-	cont "offended…"
+	text "ミカン：……あの "
+	line "きにしないで……"
 
-	para "…AMPHY will not"
-	line "take anything from"
-	cont "anyone but me…"
+	para "……わたしからでないと"
+	line "くすりをのんで"
+	cont "くれないんです……"
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "JASMINE: …"
+	text "ミカン：……"
 
-	para "AMPHY, how are you"
-	line "feeling?"
+	para "アカリちゃん "
+	line "どうですか？"
 	done
 
 JasmineThankYouText:
-	text "JASMINE: …Oh, I'm"
-	line "so relieved…"
+	text "ミカン：……よかった "
+	line "あんしんしました……"
 
-	para "This is just so"
-	line "wonderful…"
+	para "ほんとうに……"
 
-	para "Thank you so very,"
-	line "very much."
+	para "ありがとう"
+	line "ございました。"
 
-	para "…I will return to"
-	line "the GYM…"
+	para "……ジムにもどります。"
+	line "……"
 	done
 
 JasmineISeeText:
-	text "JASMINE: …I see…"
+	text "ミカン：……そうですか"
 	done
 
 JasmineAmphyHangOnText:
-	text "…AMPHY, hang on!"
+	text "……がんばって！"
 	done
 
 AmphyPalPalooText:
-	text "AMPHY: …"
-	line "…Pa… paloo…"
+	text "アカリ：……"
+	line "……デン……デンリュ…"
 	done
 
 AmphyBreathingLaboredText:
-	text "Its breathing is"
-	line "terribly labored…"
+	text "いきをするのも"
+	line "くるしそうだ……"
 	done
 
 AmphyPaluPaluluText:
-	text "AMPHY: Palu!"
-	line "Palulu!"
+	text "アカリ：デンリュ！"
+	line "デンリュリュー！"
 	done
 
 OlivineLighthouse6F_MapEvents:

@@ -15,23 +15,23 @@ SafariWestRestG1SilphWorkerFScript:
 	jumptextfaceplayer SafariWestRestG1SilphWorkerFScriptText
 
 SafariWestRestG1ScientistScriptText:
-	text "Tossing ROCKs at"
-	line "#MON might make"
-	cont "them run,"
-	para "but they'll be"
-	line "easier to catch."
+	text "サファリゲーム で"
+	line "いしを なげると"
+	cont "にげるかも しれないが"
+	para "つかまえ やすく"
+	line "なるんだぜ。"
 	done
 
 SafariWestRestG1CooltrainerMScriptText:
-	text "Using BAIT will"
-	line "make #MON"
-	cont "easier to catch."
+	text "エサを まけば"
+	line "ポケモンが"
+	cont "つかまえ やすくなる。"
 	done
 
 SafariWestRestG1SilphWorkerFScriptText:
-	text "I hiked a lot, but"
-	line "I didn't see any"
-	cont "#MON I wanted."
+	text "たくさん あるいたけど"
+	line "ほしかった ポケモンに"
+	cont "あえなかった よ。"
 	done
 SafariZoneWestRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

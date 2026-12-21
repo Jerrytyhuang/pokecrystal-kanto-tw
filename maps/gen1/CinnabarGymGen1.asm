@@ -656,271 +656,270 @@ CinnabarGymG1Quiz6Script:
 
 
 TrainerCinnabarGymG1BSeenText:
-	text "Do you know how"
-	line "hot #MON fire"
-	cont "breath can get?"
+	text "ポケモンの ほのおが"
+	line "どれくらい あついか"
+	cont "しってるかい？"
 	done
 
 TrainerCinnabarGymG1BBeatenText:
-	text "Yow! Hot, hot,"
-	line "hot!"
+	text "わあ！"
+	line "あつっ あつっ！"
 	prompt
 
 TrainerCinnabarGymG1BAfterText:
-	text "Fire, or to be"
-	line "more precise,"
-	cont "combustion..."
-	para "Blah, blah, blah,"
-	line "blah..."
+	text "ほのお つまり"
+	line "ねんしょうとは……"
+	para "ペラペラ "
+	line "ペラペラ……"
 	done
 
 TrainerCinnabarGymG1CSeenText:
-	text "I was a thief, but"
-	line "I became legit as"
-	cont "a trainer!"
+	text "むかしはドロボウだったが"
+	line "トレーナーになって"
+	cont "まっとうに なったぞ！"
 	done
 
 TrainerCinnabarGymG1CBeatenText:
-	text "I surrender!"
+	text "まいった！"
+	line "こうさんだ！"
 	prompt
 
 TrainerCinnabarGymG1CAfterText:
-	text "I can't help"
-	line "stealing other"
-	cont "people's #MON!"
+	text "でもひとのポケモンを"
+	line "ぬすみたくなる"
+	cont "くせは ぬけないな！"
 	done
 
 TrainerCinnabarGymG1DSeenText:
-	text "You can't win! I"
-	line "have studied"
-	cont "#MON totally!"
+	text "かてるわけないよ！"
+	line "ポケモンを てっていに"
+	cont "けんきゅうしてるんだ！"
 	done
 
 TrainerCinnabarGymG1DBeatenText:
-	text "Waah! My studies!"
+	text "わああ！"
+	line "オレの けんきゅうが！"
 	prompt
 
 TrainerCinnabarGymG1DAfterText:
-	text "My theories are"
-	line "too complicated"
-	cont "for you!"
+	text "オレの りろんは"
+	line "きみには"
+	cont "むずかしすぎたな！"
 	done
 
 TrainerCinnabarGymG1ESeenText:
-	text "I just like using"
-	line "fire #MON!"
+	text "ほのおのポケモンが"
+	line "だいすきなんだ！"
 	done
 
 TrainerCinnabarGymG1EBeatenText:
-	text "Too hot to handle!"
+	text "あつすぎて"
+	line "たまらない！"
 	prompt
 
 TrainerCinnabarGymG1EAfterText:
-	text "I wish there was a"
-	line "thief #MON! I'd"
-	cont "use that!"
+	text "ドロボウポケモンって"
+	line "いないのかな！"
+	cont "いたら つかうのに！"
 	done
 
 TrainerCinnabarGymG1FSeenText:
-	text "I know why BLAINE"
-	line "became a trainer!"
+	text "カツラが トレーナーに"
+	line "なった りゆうを"
+	cont "しってるぜ！"
 	done
 
 TrainerCinnabarGymG1FBeatenText:
-	text "Ow!"
+	text "いてて！"
 	prompt
 
 TrainerCinnabarGymG1FAfterText:
-	text "When BLAINE was"
-	line "lost in the"
-	cont "mountains, a fiery"
-	cont "bird #MON"
-	cont "appeared."
-	para "Its light enabled"
-	line "BLAINE to find his"
-	cont "way down!"
+	text "カツラがやまでまよって"
+	line "いたとき ファイヤーが"
+	cont "あらわれた"
+	cont "らしいんだ。"
+	para "そのひかりでカツラは"
+	line "おりる みちを"
+	cont "みつけたんだって！"
 	done
 
 TrainerCinnabarGymG1GSeenText:
-	text "I've been to many"
-	line "GYMs, but this is"
-	cont "my favorite!"
+	text "いろんな ジムに"
+	line "いったけど"
+	cont "ここが いちばんだ！"
 	done
 
 TrainerCinnabarGymG1GBeatenText:
-	text "Yowza! Too hot!"
+	text "わあ！"
+	line "あつすぎる！"
 	prompt
 
 TrainerCinnabarGymG1GAfterText:
-	text "Us fire #MON"
-	line "fans like PONYTA"
-	cont "and NINETALES!"
+	text "ほのおファンは"
+	line "ポニータやキュウコンが"
+	cont "すきなんだ！"
 	done
 
 TrainerCinnabarGymG1HSeenText:
-	text "Fire is weak"
-	line "against H2O!"
+	text "ひは みずに よわい！"
 	done
 
 TrainerCinnabarGymG1HBeatenText:
-	text "Oh! Snuffed out!"
+	text "おおっ！"
+	line "けされちまった！"
 	prompt
 
 TrainerCinnabarGymG1HAfterText:
-	text "Water beats fire!"
-	line "But, fire melts"
-	cont "ice #MON!"
+	text "みずはほのおにつよい！"
+	line "でもほのおはこおりの"
+	cont "ポケモンをとかせるぞ！"
 	done
 
 CinnabarGymG1Question1Text:
-	text "CATERPIE evolves"
-	line "into BUTTERFREE?"
+	text "キャタピーはしんかして"
+	line "バタフリーになる？"
 	done
 
 CinnabarGymG1Question2Text:
-	text "There are 9"
-	line "certified #MON"
-	cont "LEAGUE BADGEs?"
+	text "ポケモンリーグの"
+	line "バッジは 9こ ある？"
 	done
 
 CinnabarGymG1Question3Text:
-	text "POLIWAG evolves 3"
-	line "times?"
+	text "ニョロモは"
+	line "3かい しんかする？"
 	done
 
 CinnabarGymG1Question4Text:
-	text "Are thunder moves"
-	line "effective against"
-	cont "ground element-"
-	cont "type #MON?"
+	text "でんきわざは"
+	line "じめんポケモンに"
+	cont "こうかが ある？"
 	done
 
 CinnabarGymG1Question5Text:
-	text "#MON of the"
-	line "same kind and"
-	cont "level are not"
-	cont "identical?"
+	text "おなじしゅるいとレベル"
+	line "でも ポケモンは"
+	cont "おなじじゃない？"
 	done
 
 CinnabarGymG1Question6Text:
-	text "TM28 contains"
-	line "TOMBSTONY?"
+	text "わざマシン28は"
+	line "ぼひアタック？"
 	done
 
 CinnabarGymG1BlaineIntroText:
-	text "Hah!"
-	para "I am BLAINE! I am"
-	line "the LEADER of"
-	cont "CINNABAR GYM!"
-	para "My fiery #MON"
-	line "will incinerate"
-	cont "all challengers!"
-	para "Hah! You better"
-	line "have BURN HEAL!"
+	text "ハァーッ！"
+	para "ワシは カツラ！"
+	line "グレンジムの"
+	cont "リーダーだ！"
+	para "ワシのあついポケモンで"
+	line "ちょうせんしゃを"
+	cont "やきつくしてやるわい！"
+	para "ハッ！やけどなおしを"
+	line "もっておけよ！"
 	done
 
 CinnabarGymG1BlaineWinText:
-	text "I have burnt out!"
-	para "You have earned"
-	line "the VOLCANOBADGE!"
+	text "もえつきたぞ！"
+	para "おまえの かちだ！"
+	line "クリムゾンバッジだ！"
 	prompt
 
 CinnabarGymG1ReceivedBadgeText:
-	text "<PLAYER> received"
-	line "the VOLCANOBADGE!"
+	text "<PLAYER>は"
+	line "クリムゾンバッジかくとく！"
 	done
 
 CinnabarGymG1BadgeInfoText:
-	text "Hah!"
-	para "The VOLCANOBADGE"
-	line "heightens the"
-	cont "SPECIAL abilities"
-	cont "of your #MON!"
+	text "ハッ！"
+	para "クリムゾンバッジは"
+	line "ポケモンの"
+	cont "とくしゅを たかめる！"
 	done
 
 CinnabarGymG1TakeThisText:
-	text "Here, you can have"
-	line "this too!"
+	text "これも"
+	line "もってけ！"
 	done
 
 CinnabarGymG1TMExplanationText:
-	text "TM38 contains FIRE"
-	line "BLAST!"
-	para "Teach it to fire-"
-	line "type #MON!"
-	para "CHARMELEON or"
-	line "PONYTA would be"
-	cont "good bets!"
+	text "わざマシン38は"
+	line "だいもんじだ！"
+	para "ほのおタイプの"
+	line "ポケモンにおぼえさせろ！"
+	para "リザードやポニータなら"
+	line "ぴったりだぞ！"
 	done
 
 CinnabarGymG1NoRoomText:
-	text "Make space for my"
-	line "gift!"
+	text "ワシの おくりものを"
+	line "いれるばしょをあけろ！"
 	done
 
 CinnabarGymG1AfterText:
-	text "FIRE BLAST is the"
-	line "ultimate fire"
-	cont "technique!"
-	para "Don't waste it on"
-	line "water #MON!"
+	text "だいもんじは"
+	line "さいきょうの"
+	cont "ほのおわざだ！"
+	para "みずポケモンには"
+	line "つかうなよ！"
+	cont "もったいないぞ！"
 	done
 
 CinnabarGymG1RematchAskText:
-	text "BLAINE: Hah!"
-	para "Back to test my"
-	line "flames again?"
+	text "カツラ：ハッ！"
+	para "また ワシの ほのおに"
+	line "いどみに きたか？"
 	done
 
 CinnabarGymG1RematchAcceptText:
-	text "Great! Let's turn"
-	line "up the heat!"
+	text "よし！"
+	line "もえるぞ！"
 	done
 
 CinnabarGymG1RematchWinText:
-	text "I have burnt out"
-	line "again!"
+	text "またもや"
+	line "もえつきたぞ！"
 	prompt
 
 CinnabarGymG1RematchAfterText:
-	text "Hah! Your fighting"
-	line "spirit burns"
-	cont "hotter than my"
-	cont "flames!"
+	text "ハッ！"
+	line "おまえの とうしは"
+	cont "ワシの ほのおより"
+	cont "あついぞ！"
 	done
 
 CinnabarGymG1GuideText:
-	text "Yo! Champ in"
-	line "making!"
-	para "The hot-headed"
-	line "BLAINE is a fire"
-	cont "#MON pro!"
-	para "Douse his spirits"
-	line "with water!"
-	para "You better take"
-	line "some BURN HEALs!"
+	text "おう！チャンピオンめ！"
+	para "ねっけつおやじカツラは"
+	line "ほのおポケモンの"
+	cont "プロだ！"
+	para "みずで きあいごと"
+	line "ひやしてやれ！"
+	para "やけどなおしを おおめに"
+	line "もっていくといいぞ！"
 	done
 
 CinnabarGymG1GuideWonText:
-	text "<PLAYER>! You beat"
-	line "that fire brand!"
+	text "<PLAYER>！"
+	line "あの ねっけつおやじに"
+	cont "かったんだな！"
 	done
 
 CinnabarGymG1QuizIntroText:
-	text "#MON Quiz!"
-	para "Get it right and"
-	line "the door opens to"
-	cont "the next room!"
+	text "ポケモンクイズ！"
+	para "せいかいすれば"
+	line "つぎの へやの ドアが"
+	cont "ひらくぞ！"
 	done
 
 CinnabarGymG1CorrectText:
-	text "You're absolutely"
-	line "correct!"
-	para "Go on through!"
+	text "だいせいかい！"
+	para "さあ すすんでくれ！"
 	done
 
 CinnabarGymG1WrongText:
-	text "Sorry! Bad call!"
+	text "ざんねん！"
+	line "はずれだ！"
 	done
 CinnabarGymGen1_MapEvents:
 	db 0, 0 ; filler

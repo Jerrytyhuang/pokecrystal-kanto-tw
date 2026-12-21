@@ -27,47 +27,49 @@ PokemonTower3FG1EscapeRope:
 	itemball ESCAPE_ROPE
 
 TrainerPokemonTower3FG1ASeenText:
-	text "Urrg...Awaa..."
-	line "Huhu...graa..."
+	text "うう……あわ……"
+	line "ふふ……ぐあ……"
 	done
 
 TrainerPokemonTower3FG1ABeatenText:
-	text "Hwa! I'm saved!"
+	text "わっ！"
+	line "たすかったわ！"
 	done
 
 TrainerPokemonTower3FG1AAfterText:
-	text "The GHOSTs can be"
-	line "identified by the"
-	cont "SILPH SCOPE."
+	text "シルバースコープなら"
+	line "ゆうれいのせいからだが"
+	cont "はっきりわかるよ。"
 	done
 
 TrainerPokemonTower3FG1BSeenText:
-	text "Kekeke... Kwaaah!"
+	text "ひひひっ……"
+	line "ぐわああ！"
 	done
 
 TrainerPokemonTower3FG1BBeatenText:
-	text "Hmm? What am I"
-	line "doing?"
+	text "ん？"
+	line "わたくしなにしてたの？"
 	done
 
 TrainerPokemonTower3FG1BAfterText:
-	text "Sorry! I was"
-	line "possessed!"
+	text "ごめんなさい！"
+	line "とりつかれてたの！"
 	done
 
 TrainerPokemonTower3FG1CSeenText:
-	text "Be gone! Evil"
-	line "spirit!"
+	text "たいさんせよ！"
+	line "あくれいめ！"
 	done
 
 TrainerPokemonTower3FG1CBeatenText:
-	text "Whew! The spirit"
-	line "left!"
+	text "ふうっ！"
+	line "あくれいはさったわ！"
 	done
 
 TrainerPokemonTower3FG1CAfterText:
-	text "My friends were"
-	line "possessed too!"
+	text "ともだちもみんな"
+	line "とりつかれてるの！"
 	done
 PokemonTower3FGen1_MapEvents:
 	db 0, 0 ; filler

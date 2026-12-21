@@ -10,26 +10,25 @@ Route7LockedDoor:
 	jumptext Route7LockedDoorText
 
 Route7UndergroundPathSignText:
-	text "What's this flyer?"
+	text "チラシになにかいてある"
 
-	para "… Uncouth trainers"
-	line "have been holding"
+	para "…マナーのわるい"
+	line "トレーナーが"
 
-	para "battles in the"
-	line "UNDERGROUND PATH."
+	para "ちかつうろで"
+	line "しょうぶをして"
 
-	para "Because of rising"
-	line "complaints by lo-"
-	cont "cal residents, the"
-	cont "UNDERGROUND PATH"
-	cont "has been sealed"
-	cont "indefinitely."
+	para "めいわくのため"
+	line "ちかつうろを"
 
-	para "CELADON POLICE"
+	para "むきげんで"
+	line "ふうさする。"
+
+	para "タマムシけいさつ"
 	done
 
 Route7LockedDoorText:
-	text "It's locked…"
+	text "かぎがかかってる…"
 	done
 
 Route7_MapEvents:

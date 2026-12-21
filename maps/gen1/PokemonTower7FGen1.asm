@@ -70,50 +70,46 @@ PokemonTower7FG1FujiScript:
 
 
 PokemonTower7FG1StopText:
-	text "Stop!"
+	text "そこを どけ！"
 	done
 
 PokemonTower7FG1GrampaText:
-	text "This old man came"
-	line "to complain, so"
-	cont "we're setting him"
-	cont "straight."
-	para "If you know what's"
-	line "good, make"
-	cont "yourself scarce,"
-	cont "or fight!"
+	text "この じいさんが"
+	line "もんくを いうから"
+	cont "おしおきして"
+	cont "やってるのさ。"
+	para "おりこうさんなら"
+	line "さっさと きえろ！"
+	cont "さもないとしょうぶだ！"
 	done
 
 PokemonTower7FG1RegretText:
-	text "You'll regret"
-	line "this!"
+	text "こうかい"
+	line "するぜ！"
 	prompt
 
 PokemonTower7FG1BlastOffText:
-	text "TEAM ROCKET is"
-	line "blasting off"
-	cont "again!"
+	text "ロケットだんは また"
+	line "そらにとんでったー！"
 	done
 
 PokemonTower7FG1FujiText:
-	text "MR.FUJI: Heh? You"
-	line "came to save me?"
-	para "Thank you. But, I"
-	line "came here of my"
-	cont "own free will."
-	para "I came to calm the"
-	line "soul of CUBONE's"
-	cont "mother."
-	para "I think MAROWAK's"
-	line "spirit has gone to"
-	cont "the afterlife."
-	para "I must thank you"
-	line "for your kind"
-	cont "concern!"
-	para "Follow me to my"
-	line "home, #MON"
-	cont "HOUSE at the foot"
-	cont "of this tower."
+	text "フジろうじん：おや？"
+	line "たすけにきてくれたのか？"
+	para "ありがとう。だが"
+	line "わしは じぶんで"
+	cont "ここへ きたのだ。"
+	para "カラカラのおかあさんの"
+	line "たましいを しずめに"
+	cont "きたのだよ。"
+	para "ガラガラの たましいは"
+	line "もう あのよへ"
+	cont "いったじゃろう。"
+	para "しんぱい かけて"
+	line "すまなかったのう！"
+	para "このとうのふもとにある"
+	line "わしの いえに"
+	cont "きておくれ。"
 	done
 PokemonTower7FGen1_MapEvents:
 	db 0, 0 ; filler

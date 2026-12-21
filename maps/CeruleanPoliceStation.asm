@@ -23,22 +23,20 @@ CeruleanDiglett:
 	end
 
 CeruleanPoliceStationFishingGuruText:
-	text "I heard that some"
-	line "shady character is"
-	cont "skulking about."
+	text "さいきんこのあたりで"
+	line "あやしいやつがウロウロ。"
 
-	para "I won't stand for"
-	line "it if he turns out"
-	cont "to be a thief."
+	para "もしどろぼうなら"
+	line "ぜったいにゆるさないぞ！"
 	done
 
 CeruleanPoliceStationPokefanFText:
-	text "We were held up by"
-	line "robbers before."
+	text "むかしここもごうとうに"
+	line "はいられたことがあって"
 	done
 
 CeruleanDiglettText:
-	text "DIGLETT: Dug dug."
+	text "ディグダ：グダグダ。"
 	done
 
 CeruleanPoliceStation_MapEvents:

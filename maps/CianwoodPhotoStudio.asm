@@ -26,24 +26,21 @@ CianwoodPhotoStudioFishingGuruScript:
 	end
 
 CianwoodPhotoStudioFishingGuruText_Question:
-	text "You have magnifi-"
-	line "cent #MON with"
-	cont "you."
+	text "いいポケモンを"
+	line "つれてるねえ。"
 
-	para "How about a photo"
-	line "for a souvenir?"
+	para "きねんにしゃしんを"
+	line "とってみないかい？"
 	done
 
 CianwoodPhotoStudioFishingGuruText_Yes:
-	text "OK! Big smile now!"
+	text "よし！わらってチーズ！"
 	done
 
 CianwoodPhotoStudioFishingGuruText_No:
-	text "Oh, that's too"
-	line "bad. I thought it"
-
-	para "would be a great"
-	line "memento…"
+	text "あら ざんねんだわ。"
+	line "いいおもいでになると"
+	cont "おもったんだけど……"
 	done
 
 CianwoodPhotoStudio_MapEvents:

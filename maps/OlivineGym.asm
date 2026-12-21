@@ -93,106 +93,94 @@ OlivineGymStatue:
 	jumpstd GymStatue2Script
 
 Jasmine_SteelTypeIntro:
-	text "…Thank you for"
-	line "your help at the"
-	cont "LIGHTHOUSE…"
+	text "……とうだいでは"
+	line "ありがとう……"
 
-	para "But this is dif-"
-	line "ferent. Please"
+	para "でもここはジムだから"
+	line "あらためてじこしょう"
+	cont "かいしますね。"
 
-	para "allow me to intro-"
-	line "duce myself."
+	para "ジムリーダーのミカン"
+	line "はがねタイプです。"
 
-	para "I am JASMINE, a"
-	line "GYM LEADER. I use"
-	cont "the steel-type."
+	para "……はがねタイプって"
+	line "しってますか？"
 
-	para "…Do you know about"
-	line "the steel-type?"
+	para "さいきんみつかった"
+	line "あたらしいタイプです"
 
-	para "It's a type that"
-	line "was only recently"
-	cont "discovered."
-
-	para "…Um… May I begin?"
+	para "……あの……"
+	line "はじめていいですか？"
 	done
 
 Jasmine_BetterTrainer:
-	text "…You are a better"
-	line "trainer than me,"
+	text "……つよさも"
+	line "やさしさも"
+	cont "あなたのほうがうえ。"
 
-	para "in both skill and"
-	line "kindness."
-
-	para "In accordance with"
-	line "LEAGUE rules, I"
-
-	para "confer upon you"
-	line "this BADGE."
+	para "リーグのきまりなので"
+	line "このバッジを"
+	cont "おわたしします。"
 	done
 
 Text_ReceivedMineralBadge:
-	text "<PLAYER> received"
-	line "MINERALBADGE."
+	text "<PLAYER>は"
+	line "スチールバッジをえた"
 	done
 
 Jasmine_BadgeSpeech:
-	text "MINERALBADGE"
-	line "raises #MON's"
-	cont "DEFENSE."
+	text "スチールバッジで"
+	line "ポケモンのぼうぎょが"
 
-	para "…Um… Please take"
-	line "this too…"
+	para "あがります。"
+	line "……あの……"
 	done
 
 Text_ReceivedTM09: ; unreferenced
-	text "<PLAYER> received"
-	line "TM09."
+	text "これもうけとって……"
+	line "<PLAYER>は"
 	done
 
 Jasmine_IronTailSpeech:
-	text "…You could use"
-	line "that TM to teach"
-	cont "IRON TAIL."
+	text "わざマシン０９をえた"
+	line "……そのマシンで"
+	cont "アイアンテールを"
 	done
 
 Jasmine_GoodLuck:
-	text "Um… I don't know"
-	line "how to say this,"
-	cont "but good luck…"
+	text "おぼえられます。"
+	line "あの……うまくいえず"
+	cont "ごめんなさい……"
 	done
 
 OlivineGymGuideText:
-	text "JASMINE uses the"
-	line "newly discovered"
-	cont "steel-type."
+	text "がんばってね……"
+	line "ミカンはあたらしく"
 
-	para "I don't know very"
-	line "much about it."
+	para "みつかったはがねを"
+	line "つかいこなす。"
 	done
 
 OlivineGymGuideWinText:
-	text "That was awesome."
+	text "じつはぼくもまだ"
 
-	para "The steel-type,"
-	line "huh?"
+	para "よくしらないんだ。"
 
-	para "That was a close"
-	line "encounter of an"
-	cont "unknown kind!"
+	para "すばらしい！"
+	line "はがねタイプ……"
+	cont "みちのタイプとの"
 	done
 
 OlivineGymGuidePreText:
-	text "JASMINE, the GYM"
-	line "LEADER, is at the"
-	cont "LIGHTHOUSE."
+	text "せっきんしょうぶ"
+	line "だったな！"
 
-	para "She's been tending"
-	line "to a sick #MON."
+	para "リーダーのミカンは"
+	line "いまとうだいだよ。"
 
-	para "A strong trainer"
-	line "has to be compas-"
-	cont "sionate."
+	para "びょうきのポケモンを"
+	line "かんびょうしてるんだ"
+	cont "つよくてやさしい"
 	done
 
 OlivineGym_MapEvents:

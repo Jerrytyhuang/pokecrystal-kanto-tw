@@ -17,28 +17,26 @@ Route16Gate2FG1RightBinoculars:
 	jumptext Route16Gate2FG1RightBinocularsText
 
 Route16Gate2FG1LittleBoyScriptText:
-	text "I'm going for a"
-	line "ride with my girl"
-	cont "friend!"
+	text "かのじょと"
+	line "サイクリングに"
+	cont "いくんだ！"
 	done
 
 Route16Gate2FG1LittleGirlScriptText:
-	text "We're going"
-	line "riding together!"
+	text "いっしょに"
+	line "じてんしゃのるの！"
 	done
 
 Route16Gate2FG1LeftBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "It's CELADON DEPT."
-	line "STORE!"
+	text "ぼうえんきょうをみた。"
+	para "タマムシデパート"
+	line "がみえる！"
 	done
 
 Route16Gate2FG1RightBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "There's a long"
-	line "path over water!"
+	text "ぼうえんきょうをみた。"
+	para "ながいうみの"
+	line "みちがある！"
 	done
 Route16Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

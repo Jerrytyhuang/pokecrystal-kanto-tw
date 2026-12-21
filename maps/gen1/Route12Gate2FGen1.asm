@@ -31,34 +31,29 @@ Route12Gate2FG1BrunetteGirlScript:
 
 
 Route12Gate2FG1LeftBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "A man fishing!"
+	text "ぼうえんきょうをのぞいた。"
+	para "おとこがつりをしている！"
 	done
 
 Route12Gate2FG1RightBinocularsText:
-	text "Looked into the"
-	line "binoculars."
-	para "It's #MON"
-	line "TOWER!"
+	text "ぼうえんきょうをのぞいた。"
+	para "ポケモンタワーだ！"
 	done
 
 Route12Gate2FG1GirlText:
-	text "My #MON's"
-	line "ashes are stored"
-	cont "in #MON TOWER."
-	para "You can have this"
-	line "TM. I don't need"
-	cont "it anymore..."
+	text "わたしのポケモンの"
+	line "おはかがタワーにある。"
+	para "このわざマシンを"
+	line "あげよう。もう"
+	cont "つかわないからね……"
 	done
 
 Route12Gate2FG1SwiftText:
-	text "TM39 is a move"
-	line "called SWIFT."
-	para "It's very accurate"
-	line "so use it in any"
-	cont "battle you can't"
-	cont "afford to lose."
+	text "わざマシン39は"
+	line "スピードスターだよ。"
+	para "めいちゅうりつがたかくて"
+	line "まけられないしょうぶで"
+	cont "とてもやくだつよ。"
 	done
 Route12Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -114,138 +114,118 @@ ViridianCityMartSign:
 	jumpstd MartSignScript
 
 ViridianCityCoffeeGrampsQuestionText:
-	text "Hey, kid! I just"
-	line "had a double shot"
+	text "やあわかいの！"
+	line "コーヒーを2ばいのんで"
 
-	para "of espresso, and"
-	line "I am wired!"
+	para "めがさえてるぞ！"
 
-	para "I need to talk to"
-	line "someone, so you'll"
-	cont "have to do!"
+	para "はなしあいてがほしい"
+	line "おまえでがまんしよう！"
 
-	para "I might not look"
-	line "like much now, but"
+	para "こうみえてわしは"
+	line "むかしポケモンつかまえの"
+	cont "めいじんだったのだ。"
 
-	para "I was an expert at"
-	line "catching #MON."
-
-	para "Do you believe me?"
+	para "しんじるかね？"
 	done
 
 ViridianCityCoffeeGrampsBelievedText:
-	text "Good, good. Yes, I"
-	line "was something out"
-
-	para "of the ordinary,"
-	line "let me tell you!"
+	text "よしよし。そうさ "
+	line "わしはむかし"
+	para "ただものではないぞ！"
 	done
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "What? You little"
-	line "whelp!"
+	text "なんだとこぞう！"
 
-	para "If I were just a"
-	line "bit younger, I'd"
-
-	para "show you a thing"
-	line "or two. Humph!"
+	para "もうすこしわかけりゃ"
+	line "いたいめをみせて"
+	cont "やるのに。ふん！"
 	done
 
 ViridianCityGrampsNearGymText:
-	text "This GYM didn't"
-	line "have a LEADER"
-	cont "until recently."
+	text "このジムはさいきん"
+	line "リーダーがきまった。"
 
-	para "A young man from"
-	line "PALLET became the"
+	para "マサラのわかものが"
+	line "リーダーになったが"
 
-	para "LEADER, but he's"
-	line "often away."
+	para "よくるすにしてるよ。"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "Are you going to"
-	line "battle the LEADER?"
+	text "いどむつもりかね？"
 
-	para "Good luck to you."
-	line "You'll need it."
+	para "こううんをいのるよ。"
+	line "ひつようだろうからな。"
 	done
 
 ViridianCityDreamEaterFisherText:
-	text "Yawn!"
+	text "ふわあ…"
 
-	para "I must have dozed"
-	line "off in the sun."
+	para "ひのあたるところで"
+	line "ねてたみたいだ。"
 
-	para "…I had this dream"
-	line "about a DROWZEE"
+	para "…スリープにゆめを"
+	line "くわれるゆめをみた。"
+	cont "みょうだなあ。"
 
-	para "eating my dream."
-	line "Weird, huh?"
+	para "おや？"
+	line "これはなんだ？"
 
-	para "Huh?"
-	line "What's this?"
+	para "このわざマシンは"
+	line "どこからでたんだ？"
 
-	para "Where did this TM"
-	line "come from?"
-
-	para "This is spooky!"
-	line "Here, you can have"
-	cont "this TM."
+	para "うすきみあくいから"
+	line "おまえにやるよ。"
 	done
 
 ViridianCityDreamEaterFisherGotDreamEaterText:
-	text "TM42 contains"
-	line "DREAM EATER…"
+	text "わざマシン42は"
+	line "ゆめくい……"
 
-	para "…Zzzzz…"
+	para "……ぐう……"
 	done
 
 ViridianCityYoungsterText:
-	text "I heard that there"
-	line "are many items on"
-
-	para "the ground in"
-	line "VIRIDIAN FOREST."
+	text "トキワのもりには"
+	line "いろおちてるらしい。"
 	done
 
 ViridianCitySignText:
-	text "VIRIDIAN CITY"
+	text "トキワシティ"
 
-	para "The Eternally"
-	line "Green Paradise"
+	para "みどりがえいえんにつづくらくえん"
 	done
 
 ViridianGymSignText:
-	text "VIRIDIAN CITY"
-	line "#MON GYM"
-	cont "LEADER: …"
+	text "トキワポケモンジム"
+	line "リーダー：……"
 
-	para "The rest of the"
-	line "text is illegible…"
+	para "このさきのもじが"
+	line "よめない……"
 	done
 
 ViridianCityWelcomeSignText:
-	text "WELCOME TO"
-	line "VIRIDIAN CITY,"
+	text "ようこそトキワへ"
 
-	para "THE GATEWAY TO"
-	line "INDIGO PLATEAU"
+	para "セキエイこうげんへ"
+	line "つづくげんかんくち"
 	done
 
 TrainerHouseSignText:
-	text "TRAINER HOUSE"
+	text "トレーナーハウス"
 
-	para "The Club for Top"
-	line "Trainer Battles"
+	para "いちりゅうトレーナーの"
+	line "たいせんクラブ"
 	done
 
 ViridianCityNorthBlockedText:
-	text "The old man is"
-	line "still lying there."
-	para "You can't head"
-	line "north right now."
+	text "おじいさんがわざを"
+	line "つかっている…まだ"
+
+	para "きたからは"
+	line "でられない。"
 	done
 
 ViridianCity_MapEvents:

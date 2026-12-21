@@ -10,11 +10,10 @@ Route8SaffronGateOfficerScript:
 	jumptextfaceplayer Route8SaffronGateOfficerText
 
 Route8SaffronGateOfficerText:
-	text "Have you been to"
-	line "LAVENDER TOWN?"
+	text "シオンタウンにいった"
 
-	para "There's a tall"
-	line "RADIO TOWER there."
+	para "ことはあるかい？"
+	line "たかいラジオとうがあるよ。"
 	done
 
 Route8SaffronGate_MapEvents:

@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 403, 880 ; height, weight
+	db "ようせい@" ; species name
+	dw 13, 400 ; height (dm), weight (hg)
 
-	db   "Said to live in"
-	next "quiet, remote"
-	next "mountains, this"
+	db   "しずかなふかいやまの"
+	next "おくにすむという。"
+	next "このようせいポケモンは"
 
-	page "type of fairy has"
-	next "a strong aversion"
-	next "to being seen.@"
+	page "とてもはずかしがりで"
+	next "ひとまえにすがたを"
+	next "みせたがらない。@"

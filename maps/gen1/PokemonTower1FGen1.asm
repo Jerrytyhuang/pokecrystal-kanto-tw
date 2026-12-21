@@ -19,34 +19,33 @@ PokemonTower1FG1ChannelerScript:
 	jumptextfaceplayer PokemonTower1FG1ChannelerScriptText
 
 PokemonTower1FG1ReceptionistScriptText:
-	text "#MON TOWER was"
-	line "erected in the"
-	cont "memory of #MON"
-	cont "that had died."
+	text "ポケモンタワーは"
+	line "なくなった ポケモンを"
+	cont "まつる とうだよ。"
 	done
 
 PokemonTower1FG1WomanScriptText:
-	text "Did you come to"
-	line "pay respects?"
-	cont "Bless you!"
+	text "きみも おまいりに"
+	line "きたのかい？"
+	cont "ごあんねい しますよ！"
 	done
 
 PokemonTower1FG1BaldingGuyScriptText:
-	text "I came to pray for"
-	line "my CLEFAIRY."
-	para "Sniff! I can't"
-	line "stop crying..."
+	text "ピッピの ために"
+	line "いのりに きたの。"
+	para "うっ… なみだが"
+	line "とまらないの…"
 	done
 
 PokemonTower1FG1GirlScriptText:
-	text "My GROWLITHE..."
-	line "Why did you die?"
+	text "わたしの ガーディ…"
+	line "どうして しんだの？"
 	done
 
 PokemonTower1FG1ChannelerScriptText:
-	text "I am a CHANNELER!"
-	line "There are spirits"
-	cont "up to mischief!"
+	text "わたしは きとうしだ！"
+	line "うえで ゆうれいが"
+	cont "あばれておるぞ！"
 	done
 PokemonTower1FGen1_MapEvents:
 	db 0, 0 ; filler

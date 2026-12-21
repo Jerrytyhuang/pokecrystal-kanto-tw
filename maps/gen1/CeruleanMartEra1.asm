@@ -19,21 +19,18 @@ CeruleanMartG1CooltrainerFScript:
 	jumptextfaceplayer CeruleanMartG1CooltrainerFScriptText
 
 CeruleanMartG1CooltrainerMScriptText:
-	text "Use REPEL to keep"
-	line "bugs and weak"
-	cont "#MON away."
-	para "Put your strongest"
-	line "#MON at the top"
-	cont "of the list for"
-	cont "best results!"
+	text "むしよけスプレーを"
+	line "つかえば むしや よわい"
+	cont "ポケモンをおいはらえる。"
+	para "いちばんつよいポケモンを"
+	line "せんとうに すると"
+	cont "こうかバツグン だぜ！"
 	done
 
 CeruleanMartG1CooltrainerFScriptText:
-	text "Have you seen any"
-	line "RARE CANDY?"
-	para "It's supposed to"
-	line "make #MON go up"
-	cont "one level!"
+	text "ふしぎなアメしってる？"
+	para "ポケモンが レベル1つ"
+	line "あがる らしいわよ！"
 	done
 CeruleanMartEra1_MapEvents:
 	db 0, 0 ; filler

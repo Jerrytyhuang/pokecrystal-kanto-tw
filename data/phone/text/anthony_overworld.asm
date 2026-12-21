@@ -1,52 +1,47 @@
 AnthonyAskNumber1Text:
-	text "By the way, I'm a"
-	line "HIKER, so I often"
+	text "ところでオレやまおとこ。"
+	line "やまやどうくつによく"
+	cont "いくんだ。"
 
-	para "go to mountains"
-	line "and caves."
+	para "たまにめずらしい"
+	line "ポケモンをみかけるよ。"
 
-	para "I occasionally see"
-	line "rare #MON."
+	para "こんどみつけたら"
+	line "でんわでおしえて"
+	cont "あげよう。"
 
-	para "I could call you"
-	line "the next time I"
-	cont "see one."
-
-	para "Feel like swapping"
-	line "phone numbers?"
+	para "でんわばんごう"
+	line "こうかんしないか？"
 	done
 
 AnthonyAskNumber2Text:
-	text "I could call you"
-	line "when I see some"
-	cont "rare #MON."
+	text "めずらしいポケモン"
+	line "みつけたらでんわするよ"
 
-	para "Feel like swapping"
-	line "phone numbers?"
+	para "でんわばんごう"
+	line "こうかんしないか？"
 	done
 
 AnthonyNumberAcceptedText:
-	text "Be patient. I'll"
-	line "find some rare"
-	cont "#MON for you!"
+	text "まっててくれよ。"
+	line "めずらしいポケモンを"
+	cont "みつけてやるからな！"
 	done
 
 AnthonyNumberDeclinedText:
-	text "You're cold. I may"
-	line "as well head to"
-	cont "the mountains…"
+	text "つれないなあ。まあ"
+	line "やまにのぼるとするか……"
 	done
 
 AnthonyPhoneFullText:
-	text "Your phone's full."
-
-	para "It can't register"
-	line "my phone number."
+	text "でんわちょうが"
+	line "いっぱいでとうろく"
+	cont "できないみたいだぞ。"
 	done
 
 AnthonyRematchText:
-	text "All righty, then!"
+	text "よし きまりだ！"
 
-	para "My #MON and I"
-	line "are raring to go!"
+	para "オレもポケモンも"
+	line "たのしみにしてるぜ！"
 	done

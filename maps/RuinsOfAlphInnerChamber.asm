@@ -40,38 +40,34 @@ RuinsOfAlphInnerChamberStatue:
 	jumptext RuinsOfAlphInnerChamberStatueText
 
 RuinsOfAlphStrangePresenceText:
-	text "There is a strange"
-	line "presence here…"
+	text "なんだかふしぎな"
+	line "けはいがする……"
 	done
 
 RuinsOfAlphInnerChamberFisherText:
-	text "This is a big"
-	line "room, but there's"
-	cont "nothing here."
+	text "ひろいへやだけど "
+	line "なんにもないなあ。"
 	done
 
 RuinsOfAlphInnerChamberTeacherText:
-	text "This place has a"
-	line "mystical quality"
-	cont "to it."
+	text "しんぴてきなくうかん"
+	line "だよな。"
 
-	para "It feels sort of"
-	line "ethereal even."
+	para "よのなかとはちがう"
+	line "かんじがするぜ。"
 	done
 
 RuinsOfAlphInnerChamberGrampsText:
-	text "Ancient buildings"
-	line "are often tombs of"
-	cont "kings."
+	text "こだいのたてものは"
+	line "おうさまのおはかだった"
 
-	para "Like the pyramids,"
-	line "for instance."
+	para "ことがおおいんだよ。"
+	line "ピラミッドみたいにね。"
 	done
 
 RuinsOfAlphInnerChamberStatueText:
-	text "It's a replica of"
-	line "an ancient #-"
-	cont "MON."
+	text "こだいポケモンの"
+	line "レプリカだ。"
 	done
 
 RuinsOfAlphInnerChamber_MapEvents:

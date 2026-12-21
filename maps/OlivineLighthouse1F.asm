@@ -14,24 +14,21 @@ OlivineLighthouse1FPokefanFScript:
 	jumptextfaceplayer OlivineLighthouse1FPokefanFText
 
 OlivineLighthouse1FSailorText:
-	text "People train at"
-	line "this LIGHTHOUSE."
+	text "みんな この とうだいで"
+	line "きたえて いるのよ。"
 
-	para "It's not easy to"
-	line "climb because of"
-	cont "all the trainers."
+	para "トレーナーが おおくて"
+	line "のぼるのが たいへん。"
 	done
 
 OlivineLighthouse1FPokefanFText:
-	text "In the past, #-"
-	line "MON used to light"
+	text "むかしは よるになると"
+	line "ポケモンが アサギの"
+	cont "うみをてらしてたんだ。"
 
-	para "the sea around"
-	line "OLIVINE at night."
-
-	para "The LIGHTHOUSE was"
-	line "made in honor of"
-	cont "those #MON."
+	para "この とうだいは"
+	line "その ポケモンを きねん"
+	cont "して たてられたのよ。"
 	done
 
 OlivineLighthouse1F_MapEvents:

@@ -49,131 +49,123 @@ TrainerRockTunnelB1FG1PokemaniacC:
 	jumptextfaceplayer TrainerRockTunnelB1FG1PokemaniacCAfterText
 
 TrainerRockTunnelB1FG1PicnickerASeenText:
-	text "Hikers leave twigs"
-	line "as trail markers."
+	text "やまおとこは えだを"
+	line "めじるしにのこすんだ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerABeatenText:
-	text "Ohhh!"
-	line "I did my best!"
+	text "おおっ！"
+	line "ぜんりょくをだしたぞ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerAAfterText:
-	text "I want to go home!"
+	text "いえに かえりたい！"
 	done
 
 TrainerRockTunnelB1FG1HikerASeenText:
-	text "Hahaha! Can you"
-	line "beat my power?"
+	text "ハハハ！オレのちからに"
+	line "かてるかな？"
 	done
 
 TrainerRockTunnelB1FG1HikerABeatenText:
-	text "Oops!"
-	line "Out-muscled!"
+	text "うわあ！"
+	line "ちからまけした！"
 	done
 
 TrainerRockTunnelB1FG1HikerAAfterText:
-	text "I go for power"
-	line "because I hate"
-	cont "thinking!"
+	text "ちからわざがすきなんだ"
+	line "かんがえるのはにがてだ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacASeenText:
-	text "You have a"
-	line "#DEX? I want"
-	cont "one too!"
+	text "ポケモンずかんもってる？"
+	line "ぼくも ほしいなあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacABeatenText:
-	text "Shoot!"
-	line "I'm so jealous!"
+	text "くっそー！"
+	line "うらやましい！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacAAfterText:
-	text "When you finish"
-	line "your #DEX, can"
-	cont "I have it?"
+	text "ずかんがかんせいしたら"
+	line "ぼくにも くれる？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBSeenText:
-	text "Do you know about"
-	line "costume players?"
+	text "コスプレイヤーって"
+	line "しってるかい？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBBeatenText:
-	text "Well,"
-	line "that's that."
+	text "まあ"
+	line "そんなもんさ。"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBAfterText:
-	text "Costume players"
-	line "dress up as"
-	cont "#MON for fun."
+	text "コスプレのひとはポケモン"
+	line "のかっこうであそぶんだ"
 	done
 
 TrainerRockTunnelB1FG1HikerBSeenText:
-	text "My #MON"
-	line "techniques will"
-	cont "leave you crying!"
+	text "ぼくのポケモンのわざで"
+	line "なかせて やるぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerBBeatenText:
-	text "I give! You're a"
-	line "better technician!"
+	text "まいった！"
+	line "きみのうでまえがうえだ"
 	done
 
 TrainerRockTunnelB1FG1HikerBAfterText:
-	text "In mountains,"
-	line "you'll often find"
-	cont "rock-type #MON."
+	text "やまには いわタイプの"
+	line "ポケモンがよくいるぞ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBSeenText:
-	text "I don't often come"
-	line "here, but I will"
-	cont "fight you."
+	text "あまりここはこないが"
+	line "しょうぶ してやるよ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBBeatenText:
-	text "Oh!"
-	line "I lost!"
+	text "おおっ！"
+	line "まけたぞ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBAfterText:
-	text "I like tiny"
-	line "#MON, big ones"
-	cont "are too scary!"
+	text "ちいさいポケモンがすき！"
+	line " "
+	cont "おおきいのはこわいもん！"
 	done
 
 TrainerRockTunnelB1FG1HikerCSeenText:
-	text "Hit me with your"
-	line "best shot!"
+	text "とっておきの わざで"
+	line "かかってこいよ！"
 	done
 
 TrainerRockTunnelB1FG1HikerCBeatenText:
-	text "Fired"
-	line "away!"
+	text "ぜんりょく"
+	line "だしたぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerCAfterText:
-	text "I'll raise my"
-	line "#MON to beat"
-	cont "yours, kid!"
+	text "おまえに かてるように"
+	line "きたえなおすぜ ボウズ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCSeenText:
-	text "I draw #MON"
-	line "when I'm home."
+	text "いえでは いつも"
+	line "ポケモンをえがいてるんだ"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCBeatenText:
-	text "Whew!"
-	line "I'm exhausted!"
+	text "ふう！"
+	line "つかれたあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCAfterText:
-	text "I'm an artist,"
-	line "not a fighter."
+	text "ぼくは えかきだ。"
+	line "せんしじゃないよ。"
 	done
 RockTunnelB1FGen1_MapEvents:
 	db 0, 0 ; filler

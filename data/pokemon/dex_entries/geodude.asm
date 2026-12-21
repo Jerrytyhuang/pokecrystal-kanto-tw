@@ -1,10 +1,10 @@
-	db "ROCK@" ; species name
-	dw 104, 440 ; height, weight
+	db "がんせき@" ; species name
+	dw 4, 200 ; height (dm), weight (hg)
 
-	db   "Proud of their"
-	next "sturdy bodies,"
-	next "they bash against"
+	db   "がんじょうなからだが"
+	next "じまんなのだ。"
+	next "なかまどうしで"
 
-	page "each other in a"
-	next "contest to prove"
-	next "whose is harder.@"
+	page "からだをぶつけあい"
+	next "どちらがかたいかを"
+	next "きそいあっている。@"

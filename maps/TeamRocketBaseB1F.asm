@@ -629,99 +629,89 @@ SecurityCameraMovement9:
 	step_end
 
 CameraGrunt1SeenText:
-	text "Hey!"
-	line "Intruder alert!"
+	text "おいっ！"
+	line "しんにゅうしゃだ！"
 	done
 
 CameraGrunt1BeatenText:
-	text "Dang… I failed…"
+	text "くそっ…しくじった…"
 	done
 
 CameraGrunt2SeenText:
-	text "It's my turn!"
-	line "There's no escape!"
+	text "おれのばんだぜ！"
+	line "もうにげられないぞ！"
 	done
 
 CameraGrunt2BeatenText:
-	text "Surveillance cams"
-	line "are in the #MON"
-	cont "statues."
+	text "ぞうのなかにかんしカメラが"
+	line "しかけてあるのだ。"
 
-	para "We'll keep appear-"
-	line "ing until you trip"
-	cont "a secret switch."
+	para "ひみつスイッチをおさぬ"
+	line "かぎりなんどでも"
+	cont "あらわれるぞ。"
 	done
 
 ScientistJedSeenText:
-	text "This was once a"
-	line "ninja hideout."
+	text "ここはむかし にんじゃの"
+	line "かくれがだったのだ。"
 
-	para "There are traps to"
-	line "confound intruders"
-	cont "like you."
+	para "しんにゅうしゃをまどわすわなが"
+	line "あちこちにあるぞ。"
 	done
 
 ScientistJedBeatenText:
-	text "I get it…"
+	text "わかったぞ…"
 	done
 
 ScientistJedAfterBattleText:
-	text "All right. I'll"
-	line "divulge a secret"
-	cont "about our hideout."
+	text "よし アジトのひみつを"
+	line "おしえてやろう。"
 
-	para "That thing on the"
-	line "floor up ahead is"
-	cont "a warp panel."
+	para "まえのゆかにあるのは"
+	line "ワープパネルだ。"
 
-	para "If you step on it,"
-	line "you'll be warped"
-
-	para "back to the en-"
-	line "trance."
+	para "ふむといりぐちまで"
+	line "もどされてしまうぞ"
+	cont "きをつけろよ。"
 	done
 
 GruntM16SeenText:
-	text "Heheh. Feeling"
-	line "lucky, punk?"
+	text "ふふっ じぶんはうんが"
+	line "いいとおもってるか？"
 
-	para "Go ahead, take"
-	line "another step."
+	para "どきょうがあるならあと"
+	line "いちほすすんでみろ。"
 
-	para "We've got traps"
-	line "set in the floor!"
+	para "ゆかにはわながびっしり"
+	line "しかけてあるからな！"
 	done
 
 GruntM16BeatenText:
-	text "Kaboom!"
+	text "ドガーン！"
 	done
 
 GruntM16AfterBattleText:
-	text "I don't even know"
-	line "where the traps"
-	cont "are planted."
+	text "どこにわながあるかは"
+	line "おれにもわからんのだ。"
 
-	para "You'll just have"
-	line "to collect your"
-	cont "courage and walk."
+	para "ゆうきをだしてじぶんで"
+	line "あるいてみるんだな。"
 	done
 
 TeamRocketBaseB1FSecurityCameraText:
-	text "It's a PERSIAN"
-	line "statue…"
+	text "ペルシアンのぞうだ…"
 
-	para "Its eyes are oddly"
-	line "shiny."
+	para "めがあやしく"
+	line "ひかりっている。"
 	done
 
 TeamRocketBaseB1FSecretSwitchText:
-	text "A secret switch!"
-	line "Better press it."
+	text "ひみつスイッチはっけん！"
+	line "おしてみよう。"
 	done
 
 TeamRocketBaseB1FSwitchOffText:
-	text "The switch is"
-	line "turned off."
+	text "スイッチはきってある"
 	done
 
 TeamRocketBaseB1F_MapEvents:

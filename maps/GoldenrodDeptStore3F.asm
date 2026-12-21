@@ -28,30 +28,23 @@ GoldenrodDeptStore3FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore3FSuperNerdText:
-	text "I, I, I'm really"
-	line "impatient!"
-
-	para "I use X SPEED in"
-	line "battle to speed up"
-	cont "my #MON."
+	text "お おれはとにかく"
+	line "せっかちなんだ！"
+	para "しょうぶではいつも"
+	line "スピーダーをつかうぜ。"
+	cont "！"
 	done
 
 GoldenrodDeptStore3FRockerText:
-	text "Hey! When you bat-"
-	line "tle, do you use X"
-	cont "SPECIAL?"
-
-	para "It's awesome. It"
-	line "really jacks up"
-	cont "SPECIAL ATTACK!"
+	text "なあ！スペシャルアップ"
+	line "ってつかってるかい？"
+	para "あれはいいぞ！とくこう"
+	line "がグーンとあがるんだ！"
 	done
 
 GoldenrodDeptStore3FDirectoryText:
-	text "For Victory"
-	line "Seekers"
-
-	para "3F BATTLE"
-	line "   COLLECTION"
+	text "しょうりをめざすきみに"
+	para "３かい バトルフロア"
 	done
 
 GoldenrodDeptStore3F_MapEvents:

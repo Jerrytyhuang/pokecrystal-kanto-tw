@@ -1,133 +1,115 @@
 RalphNeglectingKidsText:
-	text "I've been spending"
-	line "more time with my"
-
-	para "@"
+	text "さいきん@"
 	text_ram wStringBuffer4
-	text " than I"
-	line "have with my kids."
+	text_start
+	line "といるほうがじぶんの"
+	cont "むすこよりながいな。"
 
-	para "That's a bit sad,"
-	line "actually."
+	para "なんだかちょっぴり"
+	line "さびしいもんじゃ。"
 	done
 
 RalphDefeatedMonText:
-	text "I just beat a wild"
+	text "さっきやせいのを"
 	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "I told my kid, but"
-	line "he scoffed that he"
+	para "むすこにはなしたら"
+	line "じぶんでもできると"
+	cont "わらわれたよ。"
 
-	para "could do the same"
-	line "thing easily."
-
-	para "Boy, has he gotten"
-	line "cocky…"
+	para "だんだんナマイキに"
+	line "なってきたなあ……"
 	done
 
 RalphLostAMonText:
-	text "Yesterday a wild"
-	line "@"
+	text "きのうむすこのまえで"
+	line "やせいのを"
+	cont "@"
 	text_ram wStringBuffer4
-	text " slipped"
+	text "のがした"
+	cont "んじゃ。"
 
-	para "away from me, in"
-	line "front of my kid."
+	para "おちこんでいたら"
+	line "ボールをいくつか"
+	cont "わけてくれてな。"
 
-	para "I was feeling down"
-	line "about it until he"
-
-	para "shared his #"
-	line "BALLS with me."
-
-	para "Hahah, that sure"
-	line "made my day!"
+	para "ハハ いちにちじゅう"
+	line "うれしかったよ！"
 	done
 
 RalphBattleRematchText:
-	text "What do you say to"
-	line "a battle with me?"
+	text "ひとしょうぶしてみるか"
+	line "な？"
 
-	para "Good, you're going"
-	line "to do it!"
+	para "よし きまりじゃ！"
+	line "！"
 
-	para "For a kid, you're"
-	line "quite agreeable."
+	para "わかいのにはなしがわかる"
+	line "ねえ。"
 
-	para "@"
+	para "ばしょは@"
 	text_ram wStringBuffer5
-	text " is"
-	line "the spot!"
+	text "！"
 	done
 
 RalphHangUpText:
-	text "You call your mom"
-	line "sometimes too!"
+	text "たまにはママにも"
+	line "でんわしてやれよ！"
 	done
 
 RalphItemText:
-	text "Listen, I… Yowch!"
+	text "きいてくれ イタタ"
+	line "！"
 
-	para "Uh, sorry! See,"
-	line "@"
-	text_ram wStringBuffer4
-	text " are"
-
-	para "biting like there"
-	line "is no tomorrow"
-
-	para "over here on"
+	para "すまん！いま"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "ここ"
 
-	para "Aiyee! Ouch!"
-	line "One jabbed me!"
+	para "の@"
+	text_ram wStringBuffer4
+	text "が"
+	line "よくつれておる！"
 
-	para "Heh, they're some"
-	line "kind of feisty!"
+	para "つうッ！さされた！"
+	line "もうたいへんじゃ！"
 
-	para "<PLAY_G>, you have"
-	line "to see this rare"
+	para "いやあ げんきいい"
+	line "もんじゃのう！"
 
-	para "sight! Get ready"
-	line "to fish!"
+	para "<PLAY_G> これは"
+	line "めったにないぞ。"
+	cont "さおをもっておいで"
 	done
 
 RalphNoItemText:
-	text "Yeah, I know."
+	text "そうじゃな。めずら"
+	line "しいのをさがしちゅうか"
+	cont "。"
 
-	para "You're looking for"
-	line "rare #MON."
-
-	para "Recently, all I've"
-	line "been catching are"
-	cont "MAGIKARP, though…"
+	para "でもさいきんつれるのは"
+	line "コイキングばかり…"
 	done
 
 RalphReminderText:
-	text "So where are you?"
-	line "I'm waiting for"
-
-	para "you to show up on"
+	text "いまどこにおる？"
 	line "@"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	cont "でまっておるぞ。"
 
-	para "You shouldn't make"
-	line "your elders wait!"
+	para "としよりをあまり"
+	line "またせるでないぞ！"
 	done
 
 RalphHurryText:
-	text "Hey, what's the"
-	line "matter with you?"
+	text "おーい どうした？"
 
-	para "Aren't you coming"
-	line "over to fish for"
-	cont "QWILFISH?"
+	para "ハリーセンつりに"
+	line "？"
 
-	para "I'm on ROUTE 32,"
-	line "so hurry up!"
+	para "32ばんどうろだ。"
+	line "はやくおいで！"
 	done

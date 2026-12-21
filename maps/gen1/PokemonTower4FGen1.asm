@@ -31,49 +31,49 @@ PokemonTower4FG1HPUp:
 	itemball HP_UP
 
 TrainerPokemonTower4FG1ASeenText:
-	text "GHOST! No!"
-	line "Kwaaah!"
+	text "ゆうれいだ！いやあ！"
+	line "ぎゃあああ！"
 	done
 
 TrainerPokemonTower4FG1ABeatenText:
-	text "Where"
-	line "is the GHOST?"
+	text "ゆうれいは"
+	line "どこにいるの？"
 	done
 
 TrainerPokemonTower4FG1AAfterText:
-	text "I must have been"
-	line "dreaming..."
+	text "きっと ゆめを"
+	line "みてるのね……"
 	done
 
 TrainerPokemonTower4FG1BSeenText:
-	text "Be cursed with me!"
-	line "Kwaaah!"
+	text "いっしょに"
+	line "のろわれなさい！"
+	cont "ぎゃああ！"
 	done
 
 TrainerPokemonTower4FG1BBeatenText:
-	text "What!"
+	text "なんですって！"
 	done
 
 TrainerPokemonTower4FG1BAfterText:
-	text "We can't crack the"
-	line "identity of the"
-	cont "GHOSTs."
+	text "ゆうれいのせいからだが"
+	line "ぜんぜん"
+	cont "わからないの。"
 	done
 
 TrainerPokemonTower4FG1CSeenText:
-	text "Huhuhu..."
-	line "Beat me not!"
+	text "うふふ……"
+	line "ぶたないでえ！"
 	done
 
 TrainerPokemonTower4FG1CBeatenText:
-	text "Huh?"
-	line "Who? What?"
+	text "えっ？"
+	line "だれ？ なに？"
 	done
 
 TrainerPokemonTower4FG1CAfterText:
-	text "May the departed"
-	line "souls of #MON"
-	cont "rest in peace..."
+	text "なくなった ポケモンの"
+	line "やすらかなねむりを……"
 	done
 PokemonTower4FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "LIVE COAL@" ; species name
-	dw 204, 470 ; height, weight
+	db "ひだね@" ; species name
+	dw 7, 214 ; height (dm), weight (hg)
 
-	db   "It naturally spits"
-	next "an 1100-degree"
-	next "flame. It is said"
+	db   "うまれつきくちから"
+	next "600どのほのおを"
+	next "はきだしている。"
 
-	page "when many appear,"
-	next "it heralds a"
-	next "volcanic eruption.@"
+	page "たくさんあらわれると"
+	next "かざんがふんかする"
+	next "まえぶれだという。@"

@@ -61,161 +61,164 @@ Route19G1Sign:
 	jumptext Route19G1SignText
 
 TrainerRoute19G1ASeenText:
-	text "Have to warm up"
-	line "before my swim!"
+	text "およぐまえに"
+	line "じゅんびうんどうだ！"
 	done
 
 TrainerRoute19G1ABeatenText:
-	text "All"
-	line "warmed up!"
+	text "じゅんびうんどう"
+	line "よし！"
 	done
 
 TrainerRoute19G1AAfterText:
-	text "Thanks, kid! I'm"
-	line "ready for a swim!"
+	text "ありがとうよ！"
+	line "これでいつでも"
+	cont "およげるぜ！"
 	done
 
 TrainerRoute19G1BSeenText:
-	text "Wait! You'll have"
-	line "a heart attack!"
+	text "まてよ！"
+	line "こころぞうまひ"
+	cont "おこしちまうぞ！"
 	done
 
 TrainerRoute19G1BBeatenText:
-	text "Ooh!"
-	line "That's chilly!"
+	text "ひゃあ！"
+	line "つめたい！"
 	done
 
 TrainerRoute19G1BAfterText:
-	text "Watch out for"
-	line "TENTACOOL!"
+	text "メノクラゲに"
+	line "きをつけな！"
 	done
 
 TrainerRoute19G1CSeenText:
-	text "I love swimming!"
-	line "What about you?"
+	text "およぐのだいすきさ！"
+	line "きみは？"
 	done
 
 TrainerRoute19G1CBeatenText:
-	text "Belly"
-	line "flop!"
+	text "はらうち"
+	line "しちまった！"
 	done
 
 TrainerRoute19G1CAfterText:
-	text "I can beat #MON"
-	line "at swimming!"
+	text "およぎなら"
+	line "ポケモンにも"
+	cont "まけないぜ！"
 	done
 
 TrainerRoute19G1DSeenText:
-	text "What's beyond the"
-	line "horizon?"
+	text "みずたいらせんのむこうには"
+	line "なんがあるのかな？"
 	done
 
 TrainerRoute19G1DBeatenText:
-	text "Glub!"
+	text "ごぼっ！"
 	done
 
 TrainerRoute19G1DAfterText:
-	text "I see a couple of"
-	line "islands!"
+	text "ちいさなしまが"
+	line "いくつかみえたよ！"
 	done
 
 TrainerRoute19G1ESeenText:
-	text "I tried diving"
-	line "for #MON, but"
-	cont "it was a no go!"
+	text "もぐってポケモンを"
+	line "つかまえようとしたけど"
+	cont "ダメだったよ！"
 	done
 
 TrainerRoute19G1EBeatenText:
-	text "Help!"
+	text "たすけて！"
 	done
 
 TrainerRoute19G1EAfterText:
-	text "You have to fish"
-	line "for sea #MON!"
+	text "うみのポケモンは"
+	line "つりでねらうんだな！"
 	done
 
 TrainerRoute19G1FSeenText:
-	text "I look at the"
-	line "sea to forget!"
+	text "うみをながめて"
+	line "ぜんぶわすれたいんだ！"
 	done
 
 TrainerRoute19G1FBeatenText:
-	text "Ooh!"
-	line "Traumatic!"
+	text "うっ！"
+	line "トラウマだ！"
 	done
 
 TrainerRoute19G1FAfterText:
-	text "I'm looking at the"
-	line "sea to forget!"
+	text "うみをながめて"
+	line "ぜんぶわすれたいんだよ！"
 	done
 
 TrainerRoute19G1GSeenText:
-	text "Oh, I just love"
-	line "your ride! Can I"
-	cont "have it if I win?"
+	text "のってるポケモン"
+	line "かわいいね！"
+	cont "かったらちょうだい？"
 	done
 
 TrainerRoute19G1GBeatenText:
-	text "Oh!"
-	line "I lost!"
+	text "あっ！"
+	line "まけちゃった！"
 	done
 
 TrainerRoute19G1GAfterText:
-	text "It's still a long"
-	line "way to go to"
-	cont "SEAFOAM ISLANDS."
+	text "フタゴしままでは"
+	line "まだまだ"
+	cont "とおいよ。"
 	done
 
 TrainerRoute19G1HSeenText:
-	text "Swimming's great!"
-	line "Sunburns aren't!"
+	text "みずえいはさいこう！"
+	line "ひやけはさいあく！"
 	done
 
 TrainerRoute19G1HBeatenText:
-	text "Shocker!"
+	text "びっくり！"
 	done
 
 TrainerRoute19G1HAfterText:
-	text "My boyfriend"
-	line "wanted to swim to"
-	cont "SEAFOAM ISLANDS."
+	text "わたしのカレったら"
+	line "フタゴしままで"
+	cont "およいでいくんだって。"
 	done
 
 TrainerRoute19G1ISeenText:
-	text "These waters are"
-	line "treacherous!"
+	text "このあたりは"
+	line "あぶないぞ！"
 	done
 
 TrainerRoute19G1IBeatenText:
-	text "Ooh!"
-	line "Dangerous!"
+	text "おおっ！"
+	line "あぶねえ！"
 	done
 
 TrainerRoute19G1IAfterText:
-	text "I got a cramp!"
-	line "Glub, glub..."
+	text "あしがつった！"
+	line "ごぼっ ごぼっ……"
 	done
 
 TrainerRoute19G1JSeenText:
-	text "I swam here, but"
-	line "I'm tired."
+	text "ここまでおよいだけど"
+	line "もうつかれたよ。"
 	done
 
 TrainerRoute19G1JBeatenText:
-	text "I'm"
-	line "exhausted..."
+	text "もう"
+	line "くたくただよ……"
 	done
 
 TrainerRoute19G1JAfterText:
-	text "LAPRAS is so big,"
-	line "it must keep you"
-	cont "dry on water."
+	text "ラプラスはおおきいから"
+	line "せなかにのっても"
+	cont "ぬれないんだろうね。"
 	done
 
 Route19G1SignText:
-	text "SEA ROUTE 19"
-	line "FUCHSIA CITY -"
-	cont "SEAFOAM ISLANDS"
+	text "19ばんすいどう"
+	line "セキチクシティ"
+	cont "フタゴしま"
 	done
 Route19Gen1_MapEvents:
 	db 0, 0 ; filler

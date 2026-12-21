@@ -1,623 +1,623 @@
 _BTGreetingM1Text:
-	text "Hello, glad to"
-	line "meet you!"
+	text "こんにちは！よろしく"
+	line "おねがいします！"
 
-	para "I do hope we have"
-	line "a good battle."
+	para "すばらしいしょうぶが"
+	line "できるといいですね。"
 	done
 
 _BTLossM1Text:
-	text "Thank you! A most"
-	line "enjoyable battle!"
+	text "ありがとう！"
+	line "あついしょうぶだったよ！"
 	done
 
 _BTWinM1Text:
-	text "Thank you. You are"
-	line "formidable."
+	text "ありがとう。"
+	line "つよいあいてだったよ。"
 	done
 
 _BTGreetingM2Text:
-	text "Work, work, work…"
-	line "I'm always busy!"
+	text "しごと しごと しごと…"
+	line "いつもおおいそがしだよ！"
 	done
 
 _BTLossM2Text:
-	text "But, I work hard"
-	line "in battle too!"
+	text "でもしょうぶのときは"
+	line "ほんきでいくぞ！"
 	done
 
 _BTWinM2Text:
-	text "I'm too busy to be"
-	line "battling!"
+	text "いそがしいんだ！たたかう"
+	line "ひまなんてないぞ！"
 	done
 
 _BTGreetingM3Text:
-	text "Brace yourself for"
-	line "my all-out attack!"
+	text "かくごしろ！"
+	line "ぜんちからでせめるぞ！"
 	done
 
 _BTLossM3Text:
-	text "What a cakewalk!"
-	line "You're too easy!"
+	text "らくしょうだったな！"
+	line "おまえよわすぎるぞ！"
 	done
 
 _BTWinM3Text:
-	text "I won't lose next"
-	line "time, all right?"
+	text "つぎはぜったいにまけぬ。"
+	line "おぼえていろよ！"
 	done
 
 _BTGreetingM4Text:
-	text "Heh, your #MON"
-	line "look pretty cool."
+	text "おい おまえのポケモン"
+	line "かっこいいな。"
 	done
 
 _BTLossM4Text:
-	text "Hey, hey, no way!"
-	line "You won't win!"
+	text "へへっ あまいな！"
+	line "かてるわけないだろ！"
 	done
 
 _BTWinM4Text:
-	text "You serious?"
-	line "This is brutal!"
+	text "マジかよ？"
+	line "ようしゃないな！"
 	done
 
 _BTGreetingM5Text:
-	text "#MON every day!"
-	line "I love battling!"
+	text "まいにちポケモンさんまい！"
+	line "しょうぶがだいすきなんだ！"
 	done
 
 _BTLossM5Text:
-	text "I'm on top of my"
-	line "game, but not you!"
+	text "おれはぜっこうちょうだけど"
+	line "おまえはまだまだだな！"
 	done
 
 _BTWinM5Text:
-	text "I don't care that"
-	line "I lost, really!"
+	text "まけてもきにしない"
+	line "ほんとうだよ！"
 	done
 
 _BTGreetingM6Text:
-	text "Hi, there! Let's"
-	line "keep this clean!"
+	text "やあ！せいせいどうどうと"
+	line "しょうぶしようぜ！"
 	done
 
 _BTLossM6Text:
-	text "Whoops, sorry for"
-	line "that wipeout!"
+	text "おっとごめん！"
+	line "ボコボコにしちゃた！"
 	done
 
 _BTWinM6Text:
-	text "Whoops! Come on,"
-	line "let me win one!"
+	text "たのむよ！いちどだけ"
+	line "かたせてくれよ！"
 	done
 
 _BTGreetingM7Text:
-	text "Do you want to see"
-	line "my battle level?"
+	text "ぼくのしょうぶのつよさを"
+	line "みてみるかい？"
 	done
 
 _BTLossM7Text:
-	text "Hehehe, I know"
-	line "your level now!"
+	text "ふふふ おまえのてのうち"
+	line "すべておみとおしだ！"
 	done
 
 _BTWinM7Text:
-	text "Ouch… I'm just too"
-	line "weak…"
+	text "うう…やっぱり"
+	line "ぼくはよわいな…"
 	done
 
 _BTGreetingM8Text:
-	text "Hey, let's battle."
-	line "I'm your opponent."
+	text "おい しょうぶだ。"
+	line "おれがあいてをしてやる。"
 	done
 
 _BTLossM8Text:
-	text "Wow, you're not"
-	line "serious about it!"
+	text "なんだ ほんきを"
+	line "だしてないのかよ！"
 	done
 
 _BTWinM8Text:
-	text "…Urgh… Nothing"
-	line "positive here…"
+	text "…うむ…なんも"
+	line "うれしくないな…"
 	done
 
 _BTGreetingM9Text:
-	text "I'm your"
-	line "opponent."
+	text "わたくしがおまえの"
+	line "あいてだ。"
 
-	para "Get ready to be"
-	line "hammered."
+	para "たたきのめされる"
+	line "かくごをしろ。"
 	done
 
 _BTLossM9Text:
-	text "Hahah! That was a"
-	line "pushover!"
+	text "ははっ！まるで"
+	line "はがたたないな！"
 	done
 
 _BTWinM9Text:
-	text "No way! There has"
-	line "to be a mistake!"
+	text "ありえない！なんかの"
+	line "まちがいにちがいない！"
 	done
 
 _BTGreetingM10Text:
-	text "Hah!"
-	line "Let's get rolling!"
+	text "はっ！"
+	line "はじめるぞ！"
 	done
 
 _BTLossM10Text:
-	text "Wahahaha! Didn't"
-	line "break a sweat!"
+	text "わっはっは！"
+	line "あせもかかなかったぞ！"
 	done
 
 _BTWinM10Text:
-	text "Tough! I'm no"
-	line "match for you!"
+	text "つよい！まったく"
+	line "はがたたなかった！"
 	done
 
 _BTGreetingM11Text:
 	text "<……><……><……>"
-	line "<……><……>Battle?"
+	line "<……><……>しょうぶ？"
 	done
 
 _BTLossM11Text:
 	text "<……><……><……>"
-	line "<……><……>I won?"
+	line "<……><……>かった？"
 	done
 
 _BTWinM11Text:
 	text "<……><……><……>"
-	line "<……><……>I lost?"
+	line "<……><……>まけた？"
 	done
 
 _BTGreetingM12Text:
-	text "You want to be a"
-	line "leader?"
+	text "リーダーにでも"
+	line "なりたいのか？"
 
-	para "Let me battle you,"
-	line "then!"
+	para "ならまずはおれが"
+	line "あいてをしてやる！"
 	done
 
 _BTLossM12Text:
-	text "You need another"
-	line "ten years of"
+	text "あと10ねんはしゅぎょう"
+	line "してきたらどうだ。"
 
-	para "training to get"
-	line "better, I'd say."
+	para "うでをみがいてから"
+	line "でなおしてこい。"
 	done
 
 _BTWinM12Text:
-	text "You're incredibly"
-	line "talented."
+	text "おまえのさいのうは"
+	line "そこしれないな。"
 
-	para "No one can touch"
-	line "you now!"
+	para "もうだれにも"
+	line "とめられないぞ！"
 	done
 
 _BTGreetingM13Text:
-	text "Today, I'm going"
-	line "to whomp you."
+	text "きょうこそおまえを"
+	line "コテンパンにするぞ。"
 	done
 
 _BTLossM13Text:
-	text "I knew I'd win."
-	line "I'm so great!"
+	text "かつとおもったよ。"
+	line "おれっててんさいだな！"
 	done
 
 _BTWinM13Text:
-	text "Uh? My plans are"
-	line "out of whack…"
+	text "あれ？けいかくが"
+	line "ぜんぶくるっちゃった…"
 	done
 
 _BTGreetingM14Text:
-	text "I bet you can't"
-	line "beat me!"
+	text "かけてもいい おまえは"
+	line "ぜったいにかてないぞ！"
 	done
 
 _BTLossM14Text:
-	text "Those #MON"
-	line "aren't enough!"
+	text "そんなポケモンじゃ"
+	line "まだまだあしりないな！"
 	done
 
 _BTWinM14Text:
-	text "I want your"
-	line "#MON. Please?"
+	text "おまえのポケモン"
+	line "ほしいな。くれない？"
 	done
 
 _BTGreetingM15Text:
-	text "I'll show you a"
-	line "real battle!"
+	text "ほんとうのしょうぶってやつを"
+	line "みせてやるよ！"
 	done
 
 _BTLossM15Text:
-	text "This battle…"
-	line "I'm bored!"
+	text "このしょうぶ…"
+	line "たいくつすぎるな！"
 	done
 
 _BTWinM15Text:
-	text "…I won't turn tail"
-	line "in battle!"
+	text "…しょうぶからはぜったいに"
+	line "にげださないぞ！"
 	done
 
 _BTGreetingM16Text:
-	text "Let's go!"
-	line "No holds barred!"
+	text "いくぞ！"
+	line "てかげんするなよ！"
 	done
 
 _BTLossM16Text:
-	text "Sorry! I wanted"
-	line "the win more!"
+	text "あくいな！おれのほうが"
+	line "かちたかったんだ！"
 	done
 
 _BTWinM16Text:
-	text "Wahah! Congrats!"
-	line "I can't do better!"
+	text "わはは！おめでとう！"
+	line "ぜんちからはつくしたよ！"
 	done
 
 _BTGreetingM17Text:
-	text "My #MON skills"
-	line "are phenomenal!"
+	text "おれのポケモンわざじゅつは"
+	line "かみわざレベルだぞ！"
 	done
 
 _BTLossM17Text:
-	text "You've got a long"
-	line "way to go."
+	text "おまえはまだまだ"
+	line "みちなかばだな。"
 
-	para "Well, keep trying!"
-	line "Best of luck!"
+	para "よし がんばれよ！"
+	line "こううんをいのるぞ！"
 	done
 
 _BTWinM17Text:
-	text "Aww… Don't lose"
-	line "after beating me."
+	text "はぁ…おれにかって"
+	line "ほかにまけるなよ。"
 	done
 
 _BTGreetingM18Text:
-	text "Who are you?"
-	line "I don't know you…"
+	text "あんただれだい？"
+	line "しらないかおだね…"
 	done
 
 _BTLossM18Text:
-	text "I must've imagined"
-	line "that."
+	text "いまのはきっと"
+	line "きのせいだろう。"
 
-	para "There seems to be"
-	line "no one here…"
+	para "ここにはだれも"
+	line "いないようだな…"
 	done
 
 _BTWinM18Text:
-	text "Who am I?"
-	line "I don't know…"
+	text "おれはだれだ？"
+	line "じぶんでもわからん…"
 	done
 
 _BTGreetingM19Text:
-	text "Um… Are you that…"
-	line "um…person?"
+	text "うむ…おまえがあの…"
+	line "えっと…あのひとか？"
 	done
 
 _BTLossM19Text:
-	text "It doesn't appear"
-	line "to be you…"
+	text "どうやらちがう"
+	line "ようだな…"
 	done
 
 _BTWinM19Text:
-	text "Then you really"
-	line "are the legendary…"
+	text "するとおまえがやはり"
+	line "うわさにきくあの…"
 	done
 
 _BTGreetingM20Text:
-	text "I heard that"
-	line "you're hot!"
+	text "さいきんとっても"
+	line "ひょうばんなんだってね！"
 	done
 
 _BTLossM20Text:
-	text "Not bad. I was"
-	line "just a bit better."
+	text "あくくないね。わたくしが"
+	line "すこしつよかっただけさ。"
 	done
 
 _BTWinM20Text:
-	text "Eh, you're not"
-	line "that special."
+	text "なんだ たいしたこと"
+	line "ないじゃないか。"
 	done
 
 _BTGreetingM21Text:
-	text "I'm scared about"
-	line "what might happen."
+	text "このさきどうなるか"
+	line "こころはいになってきたよ。"
 
-	para "My #MON are way"
-	line "too strong."
+	para "わたくしのポケモンは"
+	line "つよすぎるからね。"
 	done
 
 _BTLossM21Text:
-	text "See? My #MON"
-	line "were too strong."
+	text "ほらな？おれのポケモン"
+	line "やっぱりさいきょうだろ。"
 	done
 
 _BTWinM21Text:
-	text "Graa! My #MON"
-	line "were total wimps!"
+	text "くそっ！おれのポケモン"
+	line "ああびょうしゃばっかりだ！"
 	done
 
 _BTGreetingM22Text:
-	text "Hey, there!"
-	line "I'll take you on!"
+	text "やあ こんにちは！"
+	line "わたくしがあいてをするよ！"
 	done
 
 _BTLossM22Text:
-	text "Don't you have a"
-	line "better strategy?"
+	text "もっとマシなせんじゅつは"
+	line "ないのかい？"
 	done
 
 _BTWinM22Text:
-	text "You've got decent"
-	line "style!"
+	text "おまえのせんぽうは"
+	line "なかなかいいね！"
 	done
 
 _BTGreetingM23Text:
-	text "I wonder if I can"
-	line "battle properly…"
+	text "ちゃんとたたかいぬけるか"
+	line "すこしふあんだな…"
 	done
 
 _BTLossM23Text:
-	text "Um… Sorry…"
-	line "I think I won."
+	text "えっと…ごめんね…"
+	line "かっちゃったみたい。"
 	done
 
 _BTWinM23Text:
-	text "I guess I'm not"
-	line "good enough yet…"
+	text "まだまだみちからが"
+	line "みじゅくみたいだね…"
 	done
 
 _BTGreetingM24Text:
-	text "Wrrooar!"
-	line "I won't lose!"
+	text "うおおおお！"
+	line "ぜったいにまけないぞ！"
 	done
 
 _BTLossM24Text:
-	text "Wrrooar! I knew"
-	line "I was a genius!"
+	text "うおおお！やっぱり"
+	line "おれはてんさいだったんだ！"
 	done
 
 _BTWinM24Text:
-	text "Arrooh! I hate it"
-	line "when I lose!"
+	text "あうっ！まけるのは"
+	line "だいきらいなんだよ！"
 	done
 
 _BTGreetingM25Text:
-	text "Sorry, but I'm"
-	line "going to win."
+	text "あくいね このしょうりは"
+	line "わたくしがもらっておくよ。"
 	done
 
 _BTLossM25Text:
-	text "Yeah! My #MON"
-	line "rule!"
+	text "やった！わたくしのポケモン"
+	line "やっぱりさいこう！"
 	done
 
 _BTWinM25Text:
-	text "Oh, close! I lost"
-	line "by just a bit!"
+	text "ああ おしかった！"
+	line "あとすこしだったのに！"
 	done
 
 _BTGreetingF1Text:
-	text "OK, I'm not"
-	line "fooling around!"
+	text "さあ ほんきで"
+	line "あいてをしてやるよ！"
 	done
 
 _BTLossF1Text:
-	text "Yay! Too easy!"
-	line "Like, no way!"
+	text "やった！らくしょうすぎ！"
+	line "しんじられないよ！"
 	done
 
 _BTWinF1Text:
-	text "No!"
-	line "Like, no way!"
+	text "やだーっ！"
+	line "そんなのあり！？"
 	done
 
 _BTGreetingF2Text:
-	text "Look! My #MON"
-	line "are really cute!"
+	text "みて！わたくしのポケモン"
+	line "ちょうかわいいでしょ！"
 	done
 
 _BTLossF2Text:
-	text "Aren't they really"
-	line "adorable?"
+	text "ほんとうにさいこうに"
+	line "みちからまとでしょ？"
 	done
 
 _BTWinF2Text:
-	text "I'm sorry, it's"
-	line "all my fault!"
+	text "ごめんね ぜんぶ"
+	line "わたくしのせいなの！"
 	done
 
 _BTGreetingF3Text:
-	text "Let's get our"
-	line "battle started!"
+	text "さあしょうぶを"
+	line "はじめましょう！"
 	done
 
 _BTLossF3Text:
-	text "Was I too strong"
-	line "for you?"
+	text "あなたにはわたくし すこし"
+	line "つよすぎたかしら？"
 	done
 
 _BTWinF3Text:
-	text "Ooh, you're in a"
-	line "different class."
+	text "ああ あなたとは"
+	line "かくがちがうのよ。"
 	done
 
 _BTGreetingF4Text:
-	text "Are we going to"
-	line "battle? Let's!"
+	text "しょうぶするの？"
+	line "いいわ きなさい！"
 	done
 
 _BTLossF4Text:
-	text "Oh, you're too"
-	line "weak. Shame."
+	text "あら よわすぎるわ。"
+	line "ざんねんね。"
 	done
 
 _BTWinF4Text:
-	text "Wow! Are you quite"
-	line "satisfied?"
+	text "わあ！これですこしは"
+	line "まんあししてくれた？"
 	done
 
 _BTGreetingF5Text:
-	text "Oh, you have some"
-	line "rare #MON."
+	text "まあ めずらしい"
+	line "ポケモンをつれたのね。"
 	done
 
 _BTLossF5Text:
-	text "May I have one of"
-	line "your #MON?"
+	text "1ひきわけて"
+	line "くれないかしら？"
 	done
 
 _BTWinF5Text:
-	text "…I want one of"
-	line "your #MON."
+	text "…わたくしもそのポケモン"
+	line "ほしいなあ。"
 	done
 
 _BTGreetingF6Text:
-	text "Want to hear about"
-	line "my cute #MON?"
+	text "かわいいポケモンの"
+	line "はなしをききたい？"
 	done
 
 _BTLossF6Text:
-	text "What do you think"
-	line "about my cuties?"
+	text "うちのかわいいこたち"
+	line "どうおもったかしら？"
 	done
 
 _BTWinF6Text:
-	text "Oh! My! You're a"
-	line "dreadful trainer!"
+	text "もうっ！いじわるな"
+	line "トレーナーね！"
 	done
 
 _BTGreetingF7Text:
-	text "Battle? Sure!"
-	line "Right now!"
+	text "しょうぶ？もちろんよ！"
+	line "すぐはじめましょう！"
 	done
 
 _BTLossF7Text:
-	text "Oh, I love it!"
-	line "Battling is wild!"
+	text "わあ だいすき！"
+	line "しょうぶってさいこうね！"
 	done
 
 _BTWinF7Text:
-	text "Oh, how rude! Wait"
-	line "till next time!"
+	text "しつれいね！つぎは"
+	line "おぼえてなさいよ！"
 	done
 
 _BTGreetingF8Text:
-	text "Please let me win!"
-	line "Please?"
+	text "おねがいかたせて！"
+	line "いいでしょ？"
 	done
 
 _BTLossF8Text:
-	text "Wow, thank you!"
-	line "You're so nice!"
+	text "わあ ありがとう！"
+	line "やさしいのね！"
 	done
 
 _BTWinF8Text:
-	text "You're mean!"
-	line "I hate meanies!"
+	text "ひどいわ！いじわるな"
+	line "ひとなんてだいきらい！"
 	done
 
 _BTGreetingF9Text:
-	text "Well, can we"
-	line "begin?"
+	text "では そろそろ"
+	line "はじめましょうか？"
 	done
 
 _BTLossF9Text:
-	text "Well, I beg your"
-	line "pardon…"
+	text "あらあら これは"
+	line "しつれいしました…"
 	done
 
 _BTWinF9Text:
-	text "Sob… That's not"
-	line "fair!"
+	text "ううっ…こんなの"
+	line "ふこうへいだわ！"
 	done
 
 _BTGreetingF10Text:
-	text "I'm good!"
-	line "You can't win."
+	text "わたくしってつよいのよ！"
+	line "かてないわよ。"
 	done
 
 _BTLossF10Text:
-	text "Giving up? You're"
-	line "pretty weak!"
+	text "もうあきらめるの？"
+	line "よわすぎるわよ！"
 	done
 
 _BTWinF10Text:
-	text "I won't accept"
-	line "this… No way!"
+	text "しんじられない…"
+	line "そんなはずないわ！"
 	done
 
 _BTGreetingF11Text:
-	text "Are you treating"
-	line "this seriously?"
+	text "しんめんめにしょうぶするき"
+	line "はあるのかしら？"
 	done
 
 _BTLossF11Text:
-	text "Oh, sorry! Looks"
-	line "like I won!"
+	text "あら ごめんなさい！"
+	line "わたくしのかちね！"
 	done
 
 _BTWinF11Text:
-	text "Oh, how nasty!"
-	line "You were serious!"
+	text "ひどいわ！ほんきを"
+	line "だすなんて！"
 	done
 
 _BTGreetingF12Text:
-	text "Ahahah! I'll take"
-	line "it easy on you!"
+	text "あはは！てかげんして"
+	line "あげるわよ！"
 	done
 
 _BTLossF12Text:
-	text "Oops, sorry! But"
-	line "I'm happy too!"
+	text "おっとごめん！でも"
+	line "たのしかったわ！"
 	done
 
 _BTWinF12Text:
-	text "Oh, oh, I lost!"
-	line "Thanks. Bye!"
+	text "あら まけちゃった！"
+	line "ありがとう バイバイ！"
 	done
 
 _BTGreetingF13Text:
-	text "BATTLE TOWER is a"
-	line "tough place!"
+	text "バトルタワーはまさに"
+	line "もさだらけのばしょよ！"
 	done
 
 _BTLossF13Text:
-	text "You might have a"
-	line "hard time."
+	text "ここではかなり"
+	line "くろうするかもね。"
 	done
 
 _BTWinF13Text:
-	text "Ooh, you might"
-	line "make a run here!"
+	text "まあ れんしょうも"
+	line "ねらえるかもね！"
 	done
 
 _BTGreetingF14Text:
-	text "I want to see your"
-	line "style in action!"
+	text "あなたのせんぽうを"
+	line "みせてほしいわ！"
 	done
 
 _BTLossF14Text:
-	text "Every battle is a"
-	line "drama!"
+	text "どのしょうぶもまるで"
+	line "めいしょうぶね！"
 	done
 
 _BTWinF14Text:
-	text "Oh… Want to trade"
-	line "something?"
+	text "ねえ なんか"
+	line "こうかんしない？"
 	done
 
 _BTGreetingF15Text:
-	text "OK, here goes!"
-	line "I have momentum!"
+	text "よし いくわよ！"
+	line "いきおいにのってるの！"
 	done
 
 _BTLossF15Text:
-	text "See, I rolled"
-	line "right over you!"
+	text "ほらね いっきに"
+	line "おしきっちゃったわ！"
 	done
 
 _BTWinF15Text:
-	text "No! This did not"
-	line "happen!"
+	text "うそ！こんなの"
+	line "げんじつじゃないわ！"
 	done

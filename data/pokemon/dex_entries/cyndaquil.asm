@@ -1,10 +1,10 @@
-	db "FIRE MOUSE@" ; species name
-	dw 108, 170 ; height, weight
+	db "ひねずみ@" ; species name
+	dw 5, 79 ; height (dm), weight (hg)
 
-	db   "The fire that"
-	next "spouts from its"
-	next "back burns hottest"
+	db   "おこったときには"
+	next "せなかからふきだす"
+	next "ほのおがもっとも"
 
-	page "when it is angry."
-	next "The flaring flames"
-	next "intimidate foes.@"
+	page "はげしくもえあがる。"
+	next "そのほのおで"
+	next "てきをいかくする。@"

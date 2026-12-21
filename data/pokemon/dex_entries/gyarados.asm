@@ -1,10 +1,10 @@
-	db "ATROCIOUS@" ; species name
-	dw 2104, 5180 ; height, weight
+	db "きょうあく@" ; species name
+	dw 65, 2350 ; height (dm), weight (hg)
 
-	db   "It appears when-"
-	next "ever there is"
-	next "world conflict,"
+	db   "あらそいがおこるたび"
+	next "どこからかあらわれて"
+	next "あたりいちめんを"
 
-	page "burning down any"
-	next "place it travels"
-	next "through.@"
+	page "もやしつくす"
+	next "というおそろしい"
+	next "でんせつがある。@"

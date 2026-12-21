@@ -16,24 +16,20 @@ CeruleanPokecenterG1GentlemanScript:
 	jumptextfaceplayer CeruleanPokecenterG1GentlemanScriptText
 
 CeruleanPokecenterG1SuperNerdScriptText:
-	text "That BILL!"
-	para "I heard that"
-	line "he'll do whatever"
-	cont "it takes to get"
-	cont "rare #MON!"
+	text "マサキってやつな！"
+	para "めずらしいポケモンの"
+	line "ためなら"
+	cont "なんでもするらしい！"
 	done
 
 CeruleanPokecenterG1GentlemanScriptText:
-	text "Have you heard"
-	line "about BILL?"
-	para "Everyone calls"
-	line "him a #MANIAC!"
-	para "I think people"
-	line "are just jealous"
-	cont "of BILL, though."
-	para "Who wouldn't want"
-	line "to boast about"
-	cont "their #MON?"
+	text "マサキをしってる？"
+	para "ポケモンマニアさ。"
+	line "！"
+	para "みんなマサキを"
+	line "ねたんでるのよね。"
+	para "ポケモンを"
+	line "じまんしたいでしょ？"
 	done
 CeruleanPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

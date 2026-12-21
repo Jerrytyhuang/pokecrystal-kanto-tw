@@ -139,80 +139,66 @@ GoldenrodDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
-	text "Hello. Oh, your"
-	line "#MON…"
+	text "こんにちは。あら その"
+	line "ポケモン…"
 	done
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
-	text "It's very attached"
-	line "to you."
-
-	para "This move should"
-	line "be perfect for a"
-	cont "pair like you."
+	text "よく なついて ますね。"
+	para "なかよしな ふたりに"
+	line "ぴったりなわざマシンよ"
+	cont "！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
-	text "It's adorable!"
-
-	para "You should teach"
-	line "it good TM moves."
+	text "かわいい わね！"
+	para "いい わざマシンを"
+	line "おぼえさせてあげてね。"
 	done
 
 GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
-	text "It looks evil. How"
-	line "about this TM for"
-	cont "it?"
+	text "ちょっと こわいかな…"
+	line "この わざマシンなんて"
+	cont "どう？"
 	done
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
-	text "There are sure to"
-	line "be TMs that are"
-
-	para "just perfect for"
-	line "your #MON."
+	text "きっと ぴったりな"
+	line "わざマシンがあるわよ。"
+	cont "。"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
-	text "MYSTERY GIFT."
-
-	para "With just a"
-	line "little beep, you"
-	cont "get a gift."
+	text "ふしぎな おくりもの！"
+	para "ピッとする だけで"
+	line "プレゼントがもらえるよ"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
-	text "The MYSTERY GIFT"
-	line "option requires a"
-	cont "Game Boy Color."
+	text "ふしぎなおくりもの は"
+	line "ゲームボーイカラーで"
+	cont "つかえます。"
 	done
 
 GoldenrodDeptStore5FLassText:
-	text "On Sundays, a lady"
-	line "comes to check out"
-	cont "#MON."
-
-	para "She even gives"
-	line "away TMs!"
+	text "にちようび に"
+	line "おねえさんがポケモンを"
+	cont "みに くるのよ。"
+	para "わざマシンもくれること"
+	line "が あるのよ！"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "You can't rename a"
-	line "#MON you get in"
-	cont "a trade."
-
-	para "The name is a re-"
-	line "flection of the"
-
-	para "original trainer's"
-	line "feelings for it."
+	text "こうかんしたポケモンの"
+	line "なまえはかえられない。"
+	para "まえの トレーナーの"
+	line "おもいがこもってるの。"
 	done
 
 GoldenrodDeptStore5FDirectoryText:
-	text "Customize Your"
-	line "#MON"
-
-	para "5F TM CORNER"
+	text "きみの ポケモンを"
+	para "5かい わざマシン"
+	line "コーナー"
 	done
 
 GoldenrodDeptStore5F_MapEvents:

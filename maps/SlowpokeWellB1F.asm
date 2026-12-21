@@ -143,179 +143,135 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "KURT: Hey there,"
-	line "<PLAYER>!"
-
-	para "The guard up top"
-	line "took off when I"
-	cont "shouted at him."
-
-	para "But then I took a"
-	line "tumble down the"
-	cont "WELL."
-
-	para "I slammed down"
-	line "hard on my back,"
-	cont "so I can't move."
-
-	para "Rats! If I were"
-	line "fit, my #MON"
-
-	para "would've punished"
-	line "them…"
-
-	para "Ah, it can't be"
-	line "helped."
-
-	para "<PLAYER>, show them"
-	line "how gutsy you are"
-	cont "in my place!"
+	text "ガンテツ「お <PLAYER>"
+	line "！"
+	para "うえでみはりをしてた"
+	line "やつをどなりつけたんだ"
+	para "そしたらあやまって"
+	line "いどにおちてな。"
+	para "こしをうって"
+	line "うごけないんだよ。"
+	para "くそっ！からだが"
+	line "うごけばオレの"
+	cont "ポケモンでおしおき"
+	cont "してやるところだが……"
+	para "しかたない。"
+	para "<PLAYER> "
+	line "オレのかわりに"
+	cont "おまえのうでをみせろ！"
 	done
 
 KurtLeaveSlowpokeWellText:
-	text "KURT: Way to go,"
-	line "<PLAYER>!"
-
-	para "TEAM ROCKET has"
-	line "taken off."
-
-	para "My back's better"
-	line "too. Let's get out"
-	cont "of here."
+	text "ガンテツ「よくやった。"
+	line "<PLAYER>！"
+	para "ガンテツ「よくやった。"
+	para "ロケットだんはにげた。"
+	line "こしもおさまってきた。"
 	done
 
 GruntM29SeenText:
-	text "Darn! I was stand-"
-	line "ing guard up top"
-
-	para "when some old coot"
-	line "yelled at me."
-
-	para "He startled me so"
-	line "much that I fell"
-	cont "down here."
-
-	para "I think I'll vent"
-	line "my anger by taking"
-	cont "it out on you!"
+	text "さあ そとへでよう。"
+	line "くそっ！うえで"
+	para "みはりをしてたら "
+	line "じじいにどなられて"
+	para "おどろいたんだ。"
+	line "そのひょうしに"
+	para "ここへおちちまった。"
+	line "おまえにあたって"
 	done
 
 GruntM29BeatenText:
-	text "Arrgh! This is NOT"
-	line "my day!"
+	text "きをはらしてやる！"
+	line "ああっ！"
 	done
 
 GruntM29AfterBattleText:
-	text "Sure, we've been"
-	line "hacking the tails"
-
-	para "off SLOWPOKE and"
-	line "selling them."
-
-	para "Everything we do"
-	line "is for profit."
-
-	para "That's right!"
-	line "We're TEAM ROCKET,"
-
-	para "and we'll do any-"
-	line "thing for money!"
+	text "きょうはついてないぜ！"
+	line "そうさ オレたちが"
+	cont "ヤドンのしっぽを"
+	para "きってうってるんだ。"
+	line "ぜんぶかねのためさ。"
+	para "そうさ！オレたちは"
+	line "ロケットだん！"
+	para "かねのためなら"
+	line "なんでもやるぜ！"
 	done
 
 GruntM1SeenText:
-	text "What do you want?"
-
-	para "If you interrupt"
-	line "our work, don't"
-	cont "expect any mercy!"
+	text "なんだと？"
+	para "オレたちのしごとを"
+	line "じゃまするなら"
+	cont "ようしゃしないぞ！"
 	done
 
 GruntM1BeatenText:
-	text "You did OK today,"
-	line "but wait till next"
-	cont "time!"
+	text "きょうはゆるしてやる "
+	line "おぼえてろよ！"
 	done
 
 TrainerGruntM1WhenTalkText:
-	text "Yeah, TEAM ROCKET"
-	line "was broken up"
-	cont "three years ago."
-
-	para "But we continued"
-	line "our activities"
-	cont "underground."
-
-	para "Now you can have"
-	line "fun watching us"
-	cont "stir up trouble!"
+	text "3ねんまえに"
+	line "かいさんしたさ。"
+	para "でもオレたちはかげで"
+	line "ずっとかつどうしてる。"
+	para "これからどうなるか"
+	line "みていろよ！"
 	done
 
 GruntM2SeenText:
-	text "Quit taking SLOW-"
-	line "POKETAILS?"
-
-	para "If we obeyed you,"
-	line "TEAM ROCKET's rep"
-	cont "would be ruined!"
+	text "おいしいしっぽを"
+	line "とるなだって？"
+	para "おまえのいうことを"
+	line "きいたらロケットだんの"
+	cont "なまえにキズがつくぜ！"
 	done
 
 GruntM2BeatenText:
-	text "Just…"
-	line "Too strong…"
+	text "つ……つよすぎる……"
 	done
 
 GruntM2AfterBattleText:
-	text "We need the money,"
-	line "but selling SLOW-"
-	cont "POKETAILS?"
-
-	para "It's tough being a"
-	line "ROCKET GRUNT!"
+	text "かねがいるから"
+	line "しっぽをうってるけど…"
+	para "したっぱは"
+	line "つらいよなあ！"
 	done
 
 GruntF1SeenText:
-	text "Stop taking TAILS?"
-
-	para "Yeah, just try to"
-	line "defeat all of us!"
+	text "しっぽをとるなだと？"
+	para "だったらオレたちを"
+	line "ぜんいんたおしてみろ！"
 	done
 
 GruntF1BeatenText:
-	text "You rotten brat!"
+	text "このクソガキめ！"
 	done
 
 GruntF1AfterBattleText:
-	text "SLOWPOKETAILS"
-	line "grow back fast!"
-
-	para "What's wrong with"
-	line "selling them?"
+	text "ヤドンのしっぽは"
+	line "またすぐにはえてくる！"
+	para "うってなにが"
+	line "わるいんだ？"
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "A SLOWPOKE with"
-	line "its TAIL cut off…"
-
-	para "Huh? It has MAIL."
-	line "Read it?"
+	text "しっぽをきられた"
+	line "ヤドンがいる……"
+	para "あれ？メールをもってる"
+	line "よんでみますか？"
 	done
 
 SlowpokeWellB1FSlowpokeMailText:
-	text "<PLAYER> read the"
-	line "MAIL."
-
-	para "Be good and look"
-	line "after the house"
-
-	para "with Grandpa and"
-	line "SLOWPOKE."
-
-	para "Love, Dad"
+	text "<PLAYER>はよんだ。"
+	para "おりこうにして "
+	line "おじいちゃんとヤドンと"
+	cont "るすばんしてるんだよ。"
+	para "パパより"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "A SLOWPOKE with"
-	line "its TAIL cut off…"
+	text "しっぽをきられた"
+	line "ヤドンがいる……"
 	done
 
 SlowpokeWellB1F_MapEvents:

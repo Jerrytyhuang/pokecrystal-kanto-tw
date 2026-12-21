@@ -93,120 +93,86 @@ PokeDollVendingMachine:
 	jumptext PokeDollVendingMachineText
 
 GoldenrodDeptStoreRoofPokefanFText:
-	text "Whew, I'm tired."
-
-	para "I sometimes come"
-	line "up to the rooftop"
-
-	para "to take a break"
-	line "from shopping."
+	text "ふう つかれた。"
+	para "ときどき おくじょうで"
+	line "やすんで いるの。"
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "Pardon? Who says"
-	line "an adult can't get"
-	cont "into this?"
-
-	para "I'm going to be"
-	line "back every day to"
-
-	para "collect all the"
-	line "dolls!"
+	text "え？ おとなだって"
+	line "すきでも いいでしょ？"
+	para "ぬいぐるみ ぜんぶ"
+	line "あつめるんだ から！"
 	done
 
 GoldenrodDeptStoreRoofTwinText:
-	text "They have bargain"
-	line "sales here every"
-	cont "so often."
+	text "ときどき ここで"
+	line "とくばいをするんだよ。"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
-	text "Oh, wow!"
+	text "うわぁ すごい！"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
-	text "Will you quit"
-	line "bothering me?"
+	text "じゃま しないで"
+	line "くれるかな？"
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "There's something"
-	line "I really want, but"
-
-	para "I don't have the"
-	line "necessary cash…"
-
-	para "Maybe I'll sell"
-	line "off the BERRIES"
-	cont "I've collected…"
+	text "ほしいものが あるけど"
+	line "おかねが たりない…"
+	para "きのみを うって"
+	line "おかねに しようかな…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
-	text "Oh, everything is"
-	line "so cheap!"
-
-	para "I bought so much,"
-	line "my PACK's crammed!"
+	text "もう どれも"
+	line "やすくて びっくり！"
+	para "かいすぎて リュックが"
+	line "いっぱい だよ！"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "My #MON always"
-	line "get paralyzed or"
-
-	para "poisoned when the"
-	line "chips are down…"
-
-	para "So I came to buy"
-	line "some FULL HEAL."
-
-	para "I wonder if"
-	line "there's any left?"
+	text "いつも だいじなときに"
+	line "まひや どくになる…"
+	para "なんでもなおし を"
+	line "かいきたが まだあるか"
+	cont "？"
 	done
 
 Binoculars1Text:
-	text "These binoculars"
-	line "let me see far"
-
-	para "away. Maybe I can"
-	line "see my own house."
-
-	para "Is it the one with"
-	line "the green roof?"
+	text "ぼうえんきょう で"
+	line "とおくまで みえるぞ。"
+	para "いえが みえるかも…"
+	line "あの みどりの やねの"
+	cont "いえ かな？"
 	done
 
 Binoculars2Text:
-	text "Hey! Some trainers"
-	line "are battling on"
-	cont "the road!"
-
-	para "A #MON fired a"
-	line "flurry of leaves!"
-
-	para "That makes me feel"
-	line "like battling"
-	cont "right now!"
+	text "おい！ トレーナーが"
+	line "しょうぶ してるぞ！"
+	para "はっぱカッターを"
+	line "だした ぞ！"
+	para "みてたら しょうぶ"
+	line "したく なったよ！"
 	done
 
 Binoculars3Text:
-	text "A FISHER caught a"
-	line "lot of MAGIKARP…"
-
-	para "They're SPLASHing"
-	line "at the same time!"
-
-	para "Look at the water"
-	line "going everywhere!"
+	text "つりびとがコイキングを"
+	line "いっぱい つったぞ…"
+	para "はねて いるぞ！"
+	para "しぶきが すごいな。"
+	line "！"
 	done
 
 PokeDollVendingMachineText:
-	text "A vending machine"
-	line "for #MON dolls?"
-
-	para "Insert money, then"
-	line "turn the crank…"
-
-	para "But it's almost"
-	line "empty…"
+	text "ぬいぐるみの"
+	line "じはんき かな？"
+	para "おかねを いれて まわす"
+	line "……"
+	para "でも もう からっぽ。"
+	line "……"
 	done
 
 GoldenrodDeptStoreRoof_MapEvents:

@@ -30,20 +30,17 @@ Route26HealHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 Route26HealHouseRestAWhileText:
-	text "Your #MON look"
-	line "a little tired."
-
-	para "You should rest"
-	line "them a while."
+	text "きみのポケモン"
+	line "つかれてるみたいね。"
+	para "すこしやすませて"
+	line "あげるといいよ。"
 	done
 
 Route26HealHouseKeepAtItText:
-	text "There!"
-
-	para "Your #MON are"
-	line "looking good!"
-
-	para "Keep at it!"
+	text "よし！"
+	para "きみのポケモン"
+	line "すっかりげんきよ！"
+	para "がんばってね！"
 	done
 
 Route26HealHouse_MapEvents:

@@ -20,63 +20,46 @@ ElmsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 ElmsWifeText:
-	text "Hi, <PLAY_G>! My"
-	line "husband's always"
-
-	para "so busy--I hope"
-	line "he's OK."
-
-	para "When he's caught"
-	line "up in his #MON"
-
-	para "research, he even"
-	line "forgets to eat."
+	text "あら <PLAY_G>！"
+	line "しゅじんはいつも"
+	cont "いそがしそうで"
+	cont "こころはいなのよ。"
+	para "けんきゅうにむちゅうになると"
+	line "しょくじもわすれちゃう"
+	cont "んだから。"
 	done
 
 ElmsSonText:
-	text "When I grow up,"
-	line "I'm going to help"
-	cont "my dad!"
-
-	para "I'm going to be a"
-	line "great #MON"
-	cont "professor!"
+	text "おおきくなったら"
+	line "パパのおてつたいする！"
+	para "すごいポケモンはかせに"
+	line "なるんだ！"
 	done
 
 ElmsHouseLabFoodText: ; unreferenced
-	text "There's some food"
-	line "here. It must be"
-	cont "for the LAB."
+	text "たべものがおいてある。"
+	line "けんきゅうじょのびひん"
+	cont "みたいだ。"
 	done
 
 ElmsHousePokemonFoodText: ; unreferenced
-	text "There's some food"
-	line "here. This must be"
-	cont "for #MON."
+	text "たべものがおいてある。"
+	line "ポケモンのエサ"
+	cont "みたいだ。"
 	done
 
 ElmsHousePCText:
-	text "#MON. Where do"
-	line "they come from? "
-
-	para "Where are they"
-	line "going?"
-
-	para "Why has no one"
-	line "ever witnessed a"
-	cont "#MON's birth?"
-
-	para "I want to know! I"
-	line "will dedicate my"
-
-	para "life to the study"
-	line "of #MON!"
-
-	para "…"
-
-	para "It's a part of"
-	line "PROF.ELM's re-"
-	cont "search papers."
+	text "ポケモン。"
+	line "どこからきたのか？"
+	para "どこへいくのか？"
+	para "なぜうまれたしゅんかんを"
+	line "だれもみたことがない？"
+	para "しりたい！"
+	line "じんせいをかけて"
+	cont "けんきゅうするのだ！"
+	para "……"
+	para "ウツギはかせのろんぶんの"
+	line "いちぶみたいだ。"
 	done
 
 ElmsHouse_MapEvents:

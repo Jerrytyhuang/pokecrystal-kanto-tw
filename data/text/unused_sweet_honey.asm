@@ -9,60 +9,55 @@
 ; The last text is associated with a second NPC, probably a Butterfree.
 
 UnusedSweetHoneyText: ; unreferenced
-	text "My #MON is an"
-	line "expert at collect-"
-	cont "ing SWEET HONEY."
+	text "うちの ポケモンは"
+	line "あまいミツあつめが とくい"
 
-	para "I'll share some"
-	line "with you."
+	para "すこし わけてあげるよ"
 	done
 
 UnusedSweetHoneyBagFullText: ; unreferenced
-	text "I want to give you"
-	line "some SWEET HONEY,"
-
-	para "but you have no"
-	line "room for it."
+	text "あまいミツを あげたい"
+	line "けど リュックが"
+	cont "いっぱい みたいだね"
 	done
 
 UnusedSweetHoneyGiveText: ; unreferenced
-	text "Here you go! Have"
-	line "some SWEET HONEY!"
+	text "ほら どうぞ！"
+	line "この あまいミツを"
+	cont "つかって みてね！"
 	done
 
 UnusedGotSweetHoneyText: ; unreferenced
-	text "<PLAYER> received"
-	line "SWEET HONEY."
+	text "<PLAYER>は"
+	line "あまいミツを もらった"
 	done
 
 UnusedSweetHoneyAfterText1: ; unreferenced
-	text "My little brother"
-	line "takes SWEET HONEY"
+	text "おとうとは いつも"
+	line "あまいミツを もって"
+	cont "どこかへ いくの"
 
-	para "and goes somewhere"
-	line "with it."
-
-	para "I wonder what he's"
-	line "up to?"
+	para "いったい なにを"
+	line "しているのかしら？"
 	done
 
 UnusedSweetHoneyAfterText2: ; unreferenced
-	text "Did you put SWEET"
-	line "HONEY on a tree?"
+	text "あまいミツを きに"
+	line "ぬって みたかい？"
 
-	para "What happened to"
-	line "it?"
+	para "なにか おもしろいこと"
+	line "あったかい？"
 	done
 
 UnusedSweetHoneyAfterText3: ; unreferenced
-	text "Did you put SWEET"
-	line "HONEY on a tree?"
+	text "あまいミツを きに"
+	line "ぬって みたかい？"
 
-	para "It takes about a"
-	line "day for #MON to"
-	cont "be drawn to it."
+	para "1かくらい まつと"
+	line "ポケモンが よってくる"
+	cont "みたいだよ"
 	done
 
 UnusedSweetHoneyButterfreeText: ; unreferenced
-	text "BUTTERFREE: Freeh!"
+	text "バタフリー「バタ！"
 	done

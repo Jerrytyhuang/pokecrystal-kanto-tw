@@ -22,52 +22,38 @@ SoulHouseGrannyScript:
 	jumptextfaceplayer SoulHouseGrannyText
 
 MrFujiText:
-	text "MR.FUJI: Welcome."
+	text "フジ「よくきたな。"
 
-	para "Hmm… You appear to"
-	line "be raising your"
+	para "うむ……きみは"
+	line "ポケモンにやさしいな。"
 
-	para "#MON in a kind"
-	line "and loving manner."
+	para "ポケモンをあいするひと"
+	line "がここへきて"
+	cont "はかまいりをするんだ。"
 
-	para "#MON lovers"
-	line "come here to pay"
-
-	para "their respects to"
-	line "departed #MON."
-
-	para "Please offer con-"
-	line "dolences for the"
-
-	para "souls of the de-"
-	line "parted #MON."
-
-	para "I'm sure that will"
-	line "make them happy."
+	para "たましいに"
+	line "いのりをささげてくれ。"
 	done
 
 SoulHouseTeacherText:
-	text "There are other"
-	line "graves of #MON"
-	cont "here, I think."
+	text "ここにはほかにも"
+	line "ポケモンのぼちがある。"
 
-	para "There are many"
-	line "chambers that only"
-	cont "MR.FUJI may enter."
+	para "フジろうじんしか"
+	line "はいれないへやも"
 	done
 
 SoulHouseLassText:
-	text "I came with my mom"
-	line "to visit #MON"
-	cont "graves…"
+	text "たくさんあるんだ。"
+	line "おかあさんといっしょに"
 	done
 
 SoulHouseGrannyText:
-	text "The #MON that"
-	line "lived with me…"
+	text "おはかまいりにきたの…"
+	line "いっしょにくらした"
 
-	para "I loved them like"
-	line "my grandchildren…"
+	para "ポケモンたち……"
+	line "まごのようにだいじに"
 	done
 
 SoulHouse_MapEvents:

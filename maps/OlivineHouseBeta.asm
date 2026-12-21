@@ -25,16 +25,13 @@ OlivineHouseBetaBookshelf2:
 	jumpstd MagazineBookshelfScript
 
 OlivineHouseBetaTeacherText:
-	text "When my #MON"
-	line "got sick, the"
-
-	para "PHARMACIST in"
-	line "ECRUTEAK made some"
-	cont "medicine for me."
+	text "ポケモンがびょうきのとき"
+	line "エンジュのくすりやさんが"
+	cont "くすりをつくってくれたの。"
 	done
 
 OlivineHouseBetaRhydonText:
-	text "RHYDON: Gugooh!"
+	text "サイドン「グオオッ！」"
 	done
 
 OlivineHouseBeta_MapEvents:

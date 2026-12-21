@@ -1,44 +1,47 @@
 KenjiAnswerPhoneText:
+	text "おれだ @"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "<PLAYER>! Beautiful"
-	line "morning, hey?"
+	para "<PLAYER>！いいあさ"
+	line "だな そうだろう？"
 	done
 
 KenjiAnswerPhoneDayText:
+	text "おれだ @"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "<PLAYER>! Beautiful"
-	line "weather, hey?"
+	para "<PLAYER>！いいてんき"
+	line "だな そうだろう？"
 	done
 
 KenjiAnswerPhoneNiteText:
+	text "おれだ @"
 	text_ram wStringBuffer3
-	text " here…"
+	text "……"
 
-	para "<PLAYER>! Beautiful"
-	line "moonlight, hey?"
+	para "<PLAYER>！いいつきや"
+	line "だな そうだろう？"
 	done
 
 KenjiGreetText:
-	text "Hey, <PLAYER>!"
-	line "This is @"
+	text "よお <PLAYER>！"
+	line "おれだ @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 KenjiGreetDayText:
-	text "Hey, <PLAYER>!"
-	line "This is @"
+	text "よお <PLAYER>！"
+	line "おれだ @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 KenjiGreetNiteText:
-	text "Hey, <PLAYER>!"
-	line "This is @"
+	text "よお <PLAYER>！"
+	line "おれだ @"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done

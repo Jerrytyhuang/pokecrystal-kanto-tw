@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 211, 550 ; height, weight
+	db "ほのお@" ; species name
+	dw 9, 250 ; height (dm), weight (hg)
 
-	db   "Once it has stored"
-	next "up enough heat,"
-	next "this #MON's"
+	db   "たいないにじゅうぶんな"
+	next "ねつがたまると"
+	next "たいおんは"
 
-	page "body temperature"
-	next "can reach up to"
-	next "1700 degrees.@"
+	page "900どちかくまで"
+	next "あがってしまう"
+	next "こともあるのだ。@"

@@ -47,8 +47,8 @@ TradeCenterFriendScript: ; unreferenced
 	end
 
 TradeCenterFriendReadyText:
-	text "Your friend is"
-	line "ready."
+	text "ともだちの じゅんびが"
+	line "できました。"
 	done
 
 TradeCenter_MapEvents:

@@ -1,10 +1,10 @@
-	db "VOLCANO@" ; species name
-	dw 211, 420 ; height, weight
+	db "かざん@" ; species name
+	dw 9, 190 ; height (dm), weight (hg)
 
-	db   "Before battle, it"
-	next "turns its back on"
-	next "its opponent to"
+	db   "たたかいがはじまるまえに"
+	next "あいてにせなかをむけて"
+	next "みせ じぶんのせなかの"
 
-	page "demonstrate how"
-	next "ferociously its"
-	next "fire blazes.@"
+	page "ほのおがどれほどはげしく"
+	next "もえあがっているか"
+	next "こじするのだ。@"

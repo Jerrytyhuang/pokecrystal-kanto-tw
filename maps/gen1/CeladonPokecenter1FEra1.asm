@@ -16,20 +16,19 @@ CeladonPokecenterG1BeautyScript:
 	jumptextfaceplayer CeladonPokecenterG1BeautyScriptText
 
 CeladonPokecenterG1GentlemanScriptText:
-	text "The # FLUTE"
-	line "wakes sleeping"
-	cont "#MON"
-	para "because it emits a"
-	line "special sound"
-	cont "humans can't hear."
+	text "ポケモンのふえが"
+	line "ねむっているポケモンを"
+	cont "おこせるのは "
+	para "にんげんにはきこえない"
+	line "とくべつなおといろを"
+	cont "だしているからさ。"
 	done
 
 CeladonPokecenterG1BeautyScriptText:
-	text "I came from"
-	line "FUCHSIA CITY."
-	para "Riding uphill on"
-	line "CYCLING ROAD was"
-	cont "exhausting!"
+	text "セキチクシティから"
+	line "きたんだが "
+	para "サイクリングロードの"
+	line "のぼりざかはつかれたぜ！"
 	done
 CeladonPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

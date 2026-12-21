@@ -1,10 +1,10 @@
-	db "JET@" ; species name
-	dw 200, 260 ; height, weight
+	db "ふんしゃ@" ; species name
+	dw 6, 120 ; height (dm), weight (hg)
 
-	db   "To escape from an"
-	next "attacker, it may"
-	next "shoot water out of"
+	db   "てきのついせきからにげる"
+	next "ため くちからつよく"
+	next "みずをふきだし "
 
-	page "its mouth, then"
-	next "use that force to"
-	next "swim backward.@"
+	page "そのはげしいはんどうを"
+	next "りようしてうしろへ"
+	next "すばやくおよぎさる。@"

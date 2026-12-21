@@ -1,10 +1,10 @@
-	db "SPITFIRE@" ; species name
-	dw 403, 980 ; height, weight
+	db "ひふき@" ; species name
+	dw 13, 445 ; height (dm), weight (hg)
 
-	db   "It moves more"
-	next "frequently in hot"
-	next "areas. It can heal"
+	db   "あついばしょのほうが"
+	next "かっぱつになる。"
+	next "きずをおっても"
 
-	page "itself by dipping"
-	next "its wound into"
-	next "lava.@"
+	page "あついマグマのなかに"
+	next "つかっているだけで"
+	next "すぐになおってしまう。@"

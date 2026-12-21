@@ -34,28 +34,23 @@ Route16GateCannotPassMovement:
 	step_end
 
 Route16GateOfficerText:
-	text "CYCLING ROAD"
-	line "starts here."
+	text "ここからさきは"
+	line "サイクリングロードだ。"
 
-	para "It's all downhill,"
-	line "so it's totally"
-	cont "exhilarating."
+	para "ずっとくだりざかで"
+	line "きもちいいぞ。"
 
-	para "It's a great sort"
-	line "of feeling that"
-
-	para "you can't get from"
-	line "a ship or train."
+	para "ふねやでんしゃでは"
+	line "あじわえない"
+	cont "そうかいかんだぞ。"
 	done
 
 Route16GateCannotPassText:
-	text "Hey! Whoa! Stop!"
+	text "おい！まて！"
 
-	para "You can't go out"
-	line "on the CYCLING"
-
-	para "ROAD without a"
-	line "BICYCLE."
+	para "じてんしゃがないと"
+	line "サイクリングロードには"
+	cont "はいれないぞ。"
 	done
 
 Route16Gate_MapEvents:

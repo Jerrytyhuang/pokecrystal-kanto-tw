@@ -348,448 +348,357 @@ MovementData_BattleTowerBattleRoomPlayerTurnsToFaceNextOpponent:
 	step_end
 
 Text_BattleTowerWelcomesYou:
-	text "BATTLE TOWER"
-	line "welcomes you!"
+	text "バトルタワーようこそ！"
 
-	para "I could show you"
-	line "to a BATTLE ROOM."
+	para "バトルルームへ"
+	line "ごあんないします。"
 	done
 
 Text_WantToGoIntoABattleRoom:
-	text "Want to go into a"
-	line "BATTLE ROOM?"
+	text "バトルルームに"
+	line "ちょうせんしますか？"
 	done
 
 Text_RightThisWayToYourBattleRoom:
-	text "Right this way to"
-	line "your BATTLE ROOM."
+	text "こちらがあなたの"
+	line "バトルルームです。"
 	done
 
 Text_BattleTowerIntroduction_1: ; unreferenced
-	text "BATTLE TOWER is a"
-	line "facility made for"
-	cont "#MON battles."
+	text "バトルタワーは"
+	line "ポケモンしょうぶのための"
+	cont "しせつです。"
 
-	para "Countless #MON"
-	line "trainers gather"
+	para "かくちからたくさんの"
+	line "トレーナーがあつまり"
+	cont "とくべつなバトルルームで"
+	cont "うでをきそっています。"
+	cont "。"
 
-	para "from all over to"
-	line "hold battles in"
+	para "タワーのなかには"
+	line "おおくのルームがある"
 
-	para "specially designed"
-	line "BATTLE ROOMS."
+	para "それぞれのルームには"
+	line "7にんのトレーナーがいる"
 
-	para "There are many"
-	line "BATTLE ROOMS in"
-	cont "the BATTLE TOWER."
+	para "7にんぜんいんにかち"
+	line "すぐれたせいせきを"
+	cont "のこすとそのルームの"
+	cont "リーダーになれます。"
 
-	para "Each ROOM holds"
-	line "seven trainers."
+	para "れきだいのリーダーは"
+	line "でんどういりします。"
 
-	para "If you defeat the"
-	line "seven in a ROOM,"
+	para "1か5つのルームまで"
+	line "ちょうせんできます。"
 
-	para "and you have a"
-	line "good record, you"
+	para "ただしいちどはいった"
+	line "ルームは1か1かいです"
+	cont "。"
 
-	para "could become the"
-	line "ROOM's LEADER."
+	para "とちゅうでやめるなら"
+	line "かならずレポートをかいて"
 
-	para "All LEADERS will"
-	line "be recorded in the"
-
-	para "HONOR ROLL for"
-	line "posterity."
-
-	para "You may challenge"
-	line "in up to five"
-
-	para "BATTLE ROOMS each"
-	line "day."
-
-	para "However, you may"
-	line "battle only once a"
-
-	para "day in any given"
-	line "ROOM."
-
-	para "To interrupt a"
-	line "session, you must"
-
-	para "SAVE. If not, you"
-	line "won't be able to"
-
-	para "resume your ROOM"
-	line "challenge."
+	para "かかないとそのルームの"
+	line "ちょうせんはむこうです。"
 
 	para ""
 	done
 
 Text_BattleTowerIntroduction_2:
-	text "BATTLE TOWER is a"
-	line "facility made for"
-	cont "#MON battles."
+	text "バトルタワーは"
+	line "ポケモンしょうぶのための"
+	cont "しせつです。"
 
-	para "Countless #MON"
-	line "trainers gather"
+	para "かくちからたくさんの"
+	line "トレーナーがあつまり"
+	cont "とくべつなバトルルームで"
+	cont "うでをきそっています。"
+	cont "。"
 
-	para "from all over to"
-	line "hold battles in"
+	para "タワーのなかには"
+	line "おおくのルームがある"
 
-	para "specially designed"
-	line "BATTLE ROOMS."
+	para "それぞれのルームには"
+	line "7にんのトレーナーがいる"
 
-	para "There are many"
-	line "BATTLE ROOMS in"
-	cont "the BATTLE TOWER."
+	para "ぜんいんにかてば"
+	line "けいひんがもらえます。"
 
-	para "Each ROOM holds"
-	line "seven trainers."
+	para "とちゅうでやめるなら"
+	line "かならずレポートをかいて"
 
-	para "Beat them all, and"
-	line "win a prize."
-
-	para "To interrupt a"
-	line "session, you must"
-
-	para "SAVE. If not, you"
-	line "won't be able to"
-
-	para "resume your ROOM"
-	line "challenge."
+	para "かかないとそのルームの"
+	line "ちょうせんはむこうです。"
 
 	para ""
 	done
 
 Text_ReceivedAListOfLeadersOnTheHonorRoll:
-	text "Received a list of"
-	line "LEADERS on the"
-	cont "HONOR ROLL."
+	text "れきだいリーダーの"
+	line "リストをうけとった。"
 
 	para ""
 	done
 
 Text_PleaseConfirmOnThisMonitor:
-	text "Please confirm on"
-	line "this monitor."
+	text "こちらのモニターで"
+	line "かくにんしてください。"
 	done
 
 Text_ThankYou: ; unreferenced
-	text "Thank you!"
+	text "ありがとう！"
 
 	para ""
 	done
 
 Text_ThanksForVisiting:
-	text "Thanks for"
-	line "visiting!"
+	text "ごりようありがとう！"
 	done
 
 Text_BeatenAllTheTrainers_Mobile: ; unreferenced
-	text "Congratulations!"
+	text "おめでとうございます！"
 
-	para "You've beaten all"
-	line "the trainers!"
+	para "ぜんいんに"
+	line "しょうりしました！"
 
-	para "Your feat may be"
-	line "worth registering,"
+	para "<PLAYER>のせいせきは"
+	line "とうろくにふさわしいです"
 
-	para "<PLAYER>. With your"
-	line "results, you may"
-
-	para "be chosen as a"
-	line "ROOM LEADER."
+	para "つぎのリーダーに"
+	line "えらばれるかもしれません"
 
 	para ""
 	done
 
 Text_CongratulationsYouveBeatenAllTheTrainers:
-	text "Congratulations!"
+	text "おめでとうございます！"
 
-	para "You've beaten all"
-	line "the trainers!"
+	para "ぜんいんに"
+	line "しょうりしました！"
 
-	para "For that, you get"
-	line "this great prize!"
+	para "ごうかけいひんを"
+	line "おわたしします！"
 
 	para ""
 	done
 
 Text_AskRegisterRecord_Mobile: ; unreferenced
-	text "Would you like to"
-	line "register your"
-
-	para "record with the"
-	line "CENTER?"
+	text "このきろくをセンターに"
+	line "とうろくしますか？"
 	done
 
 Text_PlayerGotFive:
-	text "<PLAYER> got five"
+	text "<PLAYER>は5こも"
 	line "@"
 	text_ram wStringBuffer4
-	text "!@"
+	text "！@"
 	sound_item
 	text_promptbutton
 	text_end
 
 Text_YourPackIsStuffedFull:
-	text "Oops, your PACK is"
-	line "stuffed full."
+	text "おや もちものが"
+	line "いっぱいのようですね。"
 
-	para "Please make room"
-	line "and come back."
+	para "もちものをせいりしてから"
+	line "またきてください。"
 	done
 
 Text_YourRegistrationIsComplete: ; unreferenced
-	text "Your registration"
-	line "is complete."
+	text "とうろくがおわりました。"
 
-	para "Please come again!"
+	para "またきてください！"
 	done
 
 Text_WeHopeToServeYouAgain:
-	text "We hope to serve"
-	line "you again."
+	text "またおまちしてます。"
 	done
 
 Text_PleaseStepThisWay:
-	text "Please step this"
-	line "way."
+	text "どうぞこちらへ。"
 	done
 
 Text_WouldYouLikeToHearAboutTheBattleTower:
-	text "Would you like to"
-	line "hear about the"
-	cont "BATTLE TOWER?"
+	text "バトルタワーのせつめいを"
+	line "ききますか？"
 	done
 
 Text_CantBeRegistered:
-	text "Your record from"
-	line "the previous"
-
-	para "BATTLE ROOM can't"
-	line "be registered. OK?"
+	text "まえのルームのきろくは"
+	line "とうろくできませんが"
+	cont "よろしいですか？"
 	done
 
 Text_CantBeRegistered_PreviousRecordDeleted:
-	text "Your record from"
-	line "the previous"
+	text "まえのルームのきろくは"
+	line "とうろくできません。"
 
-	para "BATTLE ROOM can't"
-	line "be registered."
-
-	para "Also, the existing"
-	line "record will be"
-	cont "deleted. OK?"
+	para "いまのきろくもきえますが"
+	line "よろしいですか？"
+	cont "リーダーのリストを"
 	done
 
 Text_CheckTheLeaderHonorRoll: ; unreferenced
-	text "Check the LEADER"
-	line "HONOR ROLL?"
+	text "みますか？"
+	line "バトルタワーのルールが"
 	done
 
 Text_ReadBattleTowerRules:
-	text "BATTLE TOWER rules"
-	line "are written here."
+	text "かかれている。"
+	line "ルールをみますか？"
 
-	para "Read the rules?"
+	para "3ひきのポケモンを"
 	done
 
 Text_BattleTowerRules:
-	text "Three #MON may"
-	line "enter battles."
+	text "えらんでたたかいます。"
+	line "3ひきはべつべつの"
 
-	para "All three must be"
-	line "different."
+	para "しゅるいはべつべつにしてください"
+	line "もたせるどうぐも"
 
-	para "The items they"
-	line "hold must also be"
-	cont "different."
+	para "べつべつにします。"
+	line "レベルせいげんのある"
 
-	para "Certain #MON"
-	line "may also have"
-
-	para "level restrictions"
-	line "placed on them."
+	para "ルームもあります。"
+	line "もうしわけありません！"
 	done
 
 Text_BattleTower_LeftWithoutSaving:
-	text "Excuse me!"
-	line "You didn't SAVE"
+	text "ルームをでるまえに"
+	line "きろくがかかれてません"
+	cont "ざんねんですがこんかいの"
 
-	para "before exiting"
-	line "the BATTLE ROOM."
-
-	para "I'm awfully sorry,"
-	line "but your challenge"
-
-	para "will be declared"
-	line "invalid."
+	para "もうしわけありません。"
+	line "ちょうせんはむこうと"
+	cont "なります。"
 	done
 
 Text_YourMonWillBeHealedToFullHealth:
-	text "Your #MON will"
-	line "be healed to full"
-	cont "health."
+	text "ポケモンをぜんかいふく"
+	line "いたします。"
 	done
 
 Text_NextUpOpponentNo:
-	text "Next up, opponent"
-	line "no.@"
+	text "つぎは@"
 	text_ram wStringBuffer3
-	text ". Ready?"
+	text "にんめ"
+	line "です。じゅんびはいいですか"
 	done
 
 Text_SaveBeforeConnecting_Mobile: ; unreferenced
-	text "Your session will"
-	line "be SAVED before"
-
-	para "connecting with"
-	line "the CENTER."
+	text "センターにつなぐまえに"
+	line "レポートをかきます。"
 	done
 
 Text_SaveBeforeEnteringBattleRoom:
-	text "Before entering"
-	line "the BATTLE ROOM,"
-
-	para "your progress will"
-	line "be saved."
+	text "ルームにはいるまえに"
+	line "レポートをかいて"
+	cont "おきます。"
 	done
 
 Text_SaveAndEndTheSession:
-	text "SAVE and end the"
-	line "session?"
+	text "レポートをかいて"
+	line "しゅうりょうしますか？"
 	done
 
 Text_SaveBeforeReentry:
-	text "Your record will"
-	line "be SAVED before"
-
-	para "you go back into"
-	line "the previous ROOM."
+	text "まえのルームに"
+	line "もどるまえに"
+	cont "レポートをかきます。"
 	done
 
 Text_CancelYourBattleRoomChallenge:
-	text "Cancel your BATTLE"
-	line "ROOM challenge?"
+	text "こんかいのルームへの"
+	line "ちょうせんをやめますか？"
 	done
 
 Text_RegisterRecordOnFile_Mobile: ; unreferenced
-	text "We have your"
-	line "previous record on"
-
-	para "file. Would you"
-	line "like to register"
-	cont "it at the CENTER?"
+	text "まえのきろくが"
+	line "のこっていますが"
+	cont "とうろくしますか？"
 	done
 
 Text_WeveBeenWaitingForYou:
-	text "We've been waiting"
-	line "for you. This way"
-
-	para "to a BATTLE ROOM,"
-	line "please."
+	text "おまちしておりました。"
+	line "こちらがバトルルーム"
+	cont "でございます。"
 	done
 
 Text_FiveDayBattleLimit_Mobile:
-	text "You may enter only"
-	line "five BATTLE ROOMS"
-	cont "each day."
+	text "1にちにいれるルームは"
+	line "5つまでです。"
 
-	para "Please come back"
-	line "tomorrow."
+	para "またあしたきてください。"
 	done
 
 Text_TooMuchTimeElapsedNoRegister:
-	text "Sorry, but it's"
-	line "not possible to"
+	text "もうしわけありません。"
+	line "ちょうせんからじかんが"
+	cont "たちすぎたため "
 
-	para "register your"
-	line "current record at"
-
-	para "the CENTER because"
-	line "too much time has"
-
-	para "elapsed since the"
-	line "start of your"
-	cont "challenge."
+	para "こんかいのきろくは"
+	line "とうろくできません。"
 	done
 
 Text_RegisterRecordTimedOut_Mobile: ; unreferenced
-; duplicate of Text_TooMuchTimeElapsedNoRegister
-	text "Sorry, but it's"
-	line "not possible to"
+	text "もうしわけありません。"
+	line "ちょうせんからじかんが"
+	cont "たちすぎたため "
 
-	para "register your most"
-	line "recent record at"
-
-	para "the CENTER because"
-	line "too much time has"
-
-	para "elapsed since the"
-	line "start of your"
-	cont "challenge."
+	para "さいきんのきろくは"
+	line "とうろくできません。"
 	done
 
 Text_AMonLevelExceeds:
-	text "One or more of"
-	line "your #MON's"
-	cont "levels exceeds @"
+	text "とうろくできません。"
+	line "てもちにレベル@"
 	text_decimal wScriptVar, 1, 3
-	text "."
+	text "よりうえのポケモンが"
 	done
 
 Text_MayNotEnterABattleRoomUnderL70:
 	text_ram wcd49
-	text " may not"
-	line "enter a BATTLE"
-	cont "ROOM under L70."
+	text "います。"
+	line "レベル70いかの"
+	cont "ルームには"
 
-	para "This BATTLE ROOM"
-	line "is for L@"
+	para "いれません。"
+	line "このルームは@"
 	text_decimal wScriptVar, 1, 3
-	text "."
+	text "レベル"
 	done
 
 Text_BattleTowerYoungster:
-	text "Destroyed by the"
-	line "first opponent in"
-
-	para "no time at all…"
-	line "I'm no good…"
+	text "せんようです。"
+	line "ひとりめにあっさり"
+	cont "まけてしまった……"
 	done
 
 Text_BattleTowerCooltrainerF:
-	text "There are lots of"
-	line "BATTLE ROOMS, but"
-
-	para "I'm going to win"
-	line "them all!"
+	text "ダメだなあ……"
+	line "ルームはおおくあるけど"
+	cont "ぜんぶせいはしてやるぜ！"
 	done
 
 Text_BattleTowerGranny:
-	text "It's a grueling"
-	line "task, not being"
+	text "どうぐをつかえないのは"
+	line "きびしいルールだな。"
+	cont "ポケモンにどうぐを"
 
-	para "able to use items"
-	line "in battle."
-
-	para "Making your"
-	line "#MON hold items"
-
-	para "is the key to"
-	line "winning battles."
+	para "もたせるのが"
+	line "しょうぶのカギだぞ。"
+	cont "むしポケモンだけで"
 	done
 
 Text_BattleTowerBugCatcher:
-	text "I'm trying to see"
-	line "how far I can go"
+	text "どこまでいけるか"
+	line "ためしてみるぜ！"
+	cont "。"
 
-	para "using just bug"
-	line "#MON."
-
-	para "Don't let there be"
-	line "any fire #MON…"
+	para "ほのおタイプにだけは"
+	line "あたりたくないなあ……"
 	done
 
 BattleTower1F_MapEvents:

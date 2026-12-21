@@ -1,56 +1,51 @@
 ChadAskNumber1Text:
-	text "Huh? Is that thing"
-	line "a #DEX? Have"
-	cont "you met PROF.OAK?"
+	text "え？それってずかん？"
+	line "オーキドはかせに"
+	cont "あったのかい？"
 
-	para "Huh? You have? "
-	line "That's way cool!"
+	para "えっ！あったの？"
+	line "すごいなあ！"
 
-	para "I have a dream of"
-	line "becoming a #MON"
+	para "ぼくのゆめははかせの"
+	line "ようなポケモン"
+	cont "けんきゅうしゃになること。"
 
-	para "researcher like"
-	line "PROF.OAK."
+	para "でんわばんごうを"
+	line "おしえてくれる？"
 
-	para "May I please have"
-	line "your phone number?"
-
-	para "We should chat"
-	line "about PROF.OAK."
-
-	para "I'm sure it will"
-	line "be loads of fun!"
+	para "オーキドはかせのはなし"
+	line "たくさんできたら"
+	cont "うれしいな！"
 	done
 
 ChadAskNumber2Text:
-	text "May I please have"
-	line "your phone number?"
+	text "でんわばんごうを"
+	line "おしえてくれる？"
 
-	para "We should chat"
-	line "about PROF.OAK."
-
-	para "I'm sure it will"
-	line "be loads of fun!"
+	para "オーキドはかせのはなし"
+	line "たくさんできたら"
+	cont "うれしいな！"
 	done
 
 ChadNumberAcceptedText:
-	text "You must listen to"
-	line "PROF.OAK'S #MON"
-	cont "TALK, right?"
+	text "ラジオのこうざは"
+	line "いつもきいてるん"
+	cont "だよね？"
 	done
 
 ChadNumberDeclinedText:
-	text "Oh… I wish I had a"
-	line "chance to meet"
-	cont "PROF.OAK…"
+	text "ああ…ぼくもいちど"
+	line "オーキドはかせに"
+	cont "あいたいなあ……"
 	done
 
 ChadPhoneFullText:
-	text "Your phone list is"
-	line "completely full!"
+	text "でんわちょうがもう"
+	line "いっぱいだよ！"
 	done
 
 ChadRematchText:
-	text "I've been waiting!"
-	line "Let's battle now!"
+	text "まってたよ！"
+	line "さあしょうぶしよう！"
+	cont "！"
 	done

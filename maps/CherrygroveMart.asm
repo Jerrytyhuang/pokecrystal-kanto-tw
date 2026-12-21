@@ -41,32 +41,27 @@ CherrygroveMartYoungsterScript:
 	jumptextfaceplayer CherrygroveMartYoungsterText
 
 CherrygroveMartCooltrainerMText:
-	text "They're fresh out"
-	line "of # BALLS!"
-
-	para "When will they get"
-	line "more of them?"
+	text "ボールがうりきれだ！"
+	para "いつになったら"
+	line "にゅうかするんだろう？"
 	done
 
 CherrygroveMartCooltrainerMText_PokeBallsInStock:
-	text "# BALLS are in"
-	line "stock! Now I can"
-	cont "catch #MON!"
+	text "ボールがはいったぞ！"
+	line "これでポケモンが"
+	cont "つかまえられるな！"
 	done
 
 CherrygroveMartYoungsterText:
-	text "When I was walking"
-	line "in the grass, a"
-
-	para "bug #MON poi-"
-	line "soned my #MON!"
-
-	para "I just kept going,"
-	line "but then my"
-	cont "#MON fainted."
-
-	para "You should keep an"
-	line "ANTIDOTE with you."
+	text "くさむらをあるいたら"
+	line " "
+	cont "むしポケモンにどくを"
+	cont "うけちゃったんだ！"
+	para "そのままあるいてたら"
+	line "ぼくのポケモンが"
+	cont "たおれちゃったよ。"
+	para "どくけしはいつも"
+	line "もっておくべきだね。"
 	done
 
 CherrygroveMart_MapEvents:

@@ -319,189 +319,172 @@ Route44HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_44_HIDDEN_ELIXER
 
 FisherWilton1SeenText:
-	text "Aack! You made me"
-	line "lose a POLIWAG!"
+	text "あっ！ぼくのニョロモが"
+	line "にげちゃったじゃないか"
 
-	para "What are you going"
-	line "to do about it?"
+	para "どうしてくれるんだ？"
 	done
 
 FisherWilton1BeatenText:
-	text "Just forget about"
-	line "it."
+	text "まあ いいか。"
 	done
 
 FisherWiltonHugePoliwagText:
-	text "That POLIWAG that"
-	line "got away…"
-	cont "It was huge."
+	text "いまにげたニョロモ……"
+	line "ものすごく"
+	cont "おおきかったんだ。"
 
-	para "I swear it must've"
-	line "been 16 feet long!"
+	para "5メートルはあったって"
+	line "ぜったいいいれるぞ！"
 	done
 
 FisherEdgarSeenText:
-	text "I fish until I"
-	line "can't anymore."
+	text "つれなくなるまで"
+	line "つりつづけるぞ。"
 
-	para "I also battle"
-	line "until I drop."
+	para "たおれるまで"
+	line "たたかいつづけるぞ。"
 
-	para "That's my"
-	line "relationship"
-	cont "with my #MON."
+	para "それがぼくらの"
+	line "きずななんだ。"
 	done
 
 FisherEdgarBeatenText:
-	text "Hmmmm… "
-	line "This isn't right."
+	text "うーん……"
+	line "おかしいなあ。"
 	done
 
 FisherEdgarAfterBattleText:
-	text "That's 100 wins"
-	line "to 101 losses."
+	text "これで100しょう"
+	line "101ぱいだ。"
 
-	para "I won't battle"
-	line "again for a while."
+	para "しばらくやすむよ。"
+	line "。"
 	done
 
 BirdKeeperVance1SeenText:
-	text "Do you know about"
-	line "the legendary bird"
-	cont "#MON?"
+	text "でんせつのとりポケモン"
+	line "をしってるか？"
 	done
 
 BirdKeeperVance1BeatenText:
-	text "Whew! You're hot"
-	line "stuff."
+	text "ふう！やるな！"
+	line "。"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "ARTICUNO, ZAPDOS"
-	line "and MOLTRES are"
+	text "フリーザー サンダー "
+	line "ファイヤーが3びきの"
+	cont "でんせつのとりだ。"
+	cont "。"
 
-	para "the three legend-"
-	line "ary bird #MON."
-
-	para "I heard there are"
-	line "other legendary"
-	cont "birds, though."
+	para "でもほかにも"
+	line "でんせつのとりポケモン"
+	cont "がいるらしいぞ。"
 	done
 
 BirdKeeperVance2BeatenText:
-	text "Why can't I ever"
-	line "beat you?"
+	text "どうしてきみに"
+	line "かてないんだろう？"
 
-	para "Oh yeah, here you"
-	line "go. It's that gift"
-
-	para "I couldn't give"
-	line "you last time."
+	para "そうだ これをあげる。"
+	line "まえにわたせなかった"
+	cont "プレゼントだよ。"
 	done
 
 PsychicPhilSeenText:
-	text "I'm gonna win,"
-	line "for sure!"
+	text "ぜったいかつぞ！"
 	done
 
 PsychicPhilBeatenText:
-	text "Arrgh… That's a"
-	line "shocking loss…"
+	text "あ……このまけかたは"
+	line "ショックだ……"
 	done
 
 PsychicPhilAfterBattleText:
-	text "It's important to"
-	line "have conviction"
-	cont "on your side."
+	text "かつとしんじることが"
+	line "たいせつなのよ。"
 	done
 
 PokemaniacZachSeenText:
-	text "I'll do anything"
-	line "to get my hands on"
-	cont "rare #MON!"
+	text "めずらしいポケモンの"
+	line "ためならなんでも"
+	cont "するわよ！"
 	done
 
 PokemaniacZachBeatenText:
-	text "Oooh, your #MON"
-	line "are so appealing."
+	text "あら あなたのポケモン"
+	line "ステキね。"
 	done
 
 PokemaniacZachAfterBattleText:
-	text "If a #MON has"
-	line "different colors"
+	text "ふだんとちがういろの"
+	line "ポケモンってとっても"
+	cont "かちがあるのよ。"
 
-	para "from usual, it's"
-	line "more valuable."
-
-	para "What? You mean"
-	line "that's not true?"
+	para "え？ちがうって"
+	line "いうの？"
 	done
 
 CooltrainermAllenSeenText:
-	text "I can tell you're"
-	line "a good trainer by"
-	cont "looking at you."
+	text "みればわかる きみは"
+	line "すごいトレーナーだ。"
 
-	para "I'm good at #-"
-	line "MON, and I can see"
-	cont "that you are too."
+	para "ぼくもそこそこだから"
+	line "わかるのさ。きみも"
+	cont "たつじんだね。"
 	done
 
 CooltrainermAllenBeatenText:
-	text "Tch! It's a total"
-	line "loss on my part."
+	text "ちっ！かんぜんに"
+	line "まけたよ。"
 	done
 
 CooltrainermAllenAfterBattleText:
-	text "Wow. You have a"
-	line "lot of BADGES."
+	text "わあ バッジいっぱい。"
+	line "さすがにつよいな。"
+	cont "。"
 
-	para "No wonder you're"
-	line "so tough."
+	para "エンジュジムのマツバは"
+	line "まだしゅぎょうしてる"
+	cont "のかなあ？"
 
-	para "I wonder if"
-	line "ECRUTEAK GYM's"
-
-	para "MORTY is still in"
-	line "training?"
-
-	para "He really hammered"
-	line "me."
+	para "むかしコテンパンに"
+	line "やられたんだ。"
 	done
 
 CooltrainerfCybilSeenText:
-	text "You look strong."
+	text "つよそうだな。"
 
-	para "Good trainers seek"
-	line "tough opponents"
-	cont "instinctively."
+	para "すぐれたトレーナーは"
+	line "ほんのうでつよいあいて"
+	cont "をさがすものだ。"
 	done
 
 CooltrainerfCybilBeatenText:
-	text "Nope! This won't"
-	line "do at all."
+	text "ダメだ！ぜんぜん"
+	line "たりない。"
 	done
 
 CooltrainerfCybilAfterBattleText:
-	text "We all get better"
-	line "by experiencing"
-	cont "many battles."
+	text "なんどもたたかって"
+	line "つよくなるんだ。"
+	cont "。"
 
-	para "I battled a lot to"
-	line "become what I am"
-	cont "today--an elite."
+	para "おれもいくせんをこえて"
+	line "エリートになったのさ。"
+	cont "。"
 	done
 
 Route44Sign1Text:
-	text "ROUTE 44"
-	line "ICE PATH AHEAD"
+	text "44ばんどうろ"
+	line "こおりのぬけみち"
 	done
 
 Route44Sign2Text:
-	text "ROUTE 44"
+	text "44ばんどうろ"
 
-	para "MAHOGANY TOWN -"
-	line "BLACKTHORN CITY"
+	para "チョウジ ー フスベ"
 	done
 
 Route44_MapEvents:

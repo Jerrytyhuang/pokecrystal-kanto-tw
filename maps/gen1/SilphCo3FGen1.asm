@@ -80,58 +80,61 @@ SilphCo3FG1Door2Script:
 
 
 TrainerSilphCo3FG1ASeenText:
-	text "Quit messing with"
-	line "us, kid!"
+	text "じゃまをするな "
+	line "ガキめ！"
 	done
 
 TrainerSilphCo3FG1ABeatenText:
-	text "I give up!"
+	text "まいった"
+	line "ぜ！"
 	done
 
 TrainerSilphCo3FG1AAfterText:
-	text "A hint? You can"
-	line "open doors with a"
-	cont "CARD KEY!"
+	text "ヒントをやろうか？"
+	line "カードキーがあれば"
+	cont "とびらがひらくんだ！"
 	done
 
 TrainerSilphCo3FG1BSeenText:
-	text "I support TEAM"
-	line "ROCKET more than I"
-	cont "support SILPH!"
+	text "シルフしゃよりも"
+	line "ロケットだんのほうが"
+	cont "すきなんだ！"
 	done
 
 TrainerSilphCo3FG1BBeatenText:
-	text "You really got me!"
+	text "ほんとうにおれを"
+	line "たおしちまった！"
 	done
 
 TrainerSilphCo3FG1BAfterText:
-	text "Humph..."
-	para "TEAM ROCKET said"
-	line "that if I helped"
-	cont "them, they'd let"
-	cont "me study #MON!"
+	text "ふん……"
+	para "ロケットだんにきょうちからすれば"
+	line "ポケモンのけんきゅうを"
+	cont "させてくれるって"
+	cont "いわれたのさ！"
 	done
 
 SilphCo3FG1SilphWorkerMScriptText:
-	text "I work for SILPH."
-	line "What should I do?"
+	text "わたしはシルフしゃの"
+	line "しゃいんです。"
+	cont "どうすればいいんだ？"
 	done
 
 SilphCo3FG1SilphWorkerMScriptAfterText:
-	text "<PLAYER>! You and"
-	line "your #MON saved"
-	cont "us!"
+	text "<PLAYER>！"
+	line "きみとポケモンに"
+	cont "たすけられたよ！"
 	done
 
 SilphCo3FG1CardKeyText:
-	text "Bingo!"
-	para "The CARD KEY"
-	line "opened the door!"
+	text "ビンゴ！"
+	para "カードキーで"
+	line "とびらがひらいた！"
 	done
 
 SilphCo3FG1NeedCardKeyText:
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "くそっ！"
+	line "カードキーがひつようだ！"
 	done
 SilphCo3FGen1_MapEvents:
 	db 0, 0 ; filler

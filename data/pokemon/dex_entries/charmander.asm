@@ -1,10 +1,10 @@
-	db "LIZARD@" ; species name
-	dw 200, 190 ; height, weight
+	db "とかげ@" ; species name
+	dw 6, 85 ; height (dm), weight (hg)
 
-	db   "If it's healthy,"
-	next "the flame on the"
-	next "tip of its tail"
+	db   "げんきであれば"
+	next "すこしぬれても"
+	next "しっぽのさきにもえる"
 
-	page "will burn vigor-"
-	next "ously, even if it"
-	next "gets a bit wet.@"
+	page "ほのおは"
+	next "いきおいよくもえて"
+	next "きえることはない。@"

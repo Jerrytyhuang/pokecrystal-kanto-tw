@@ -52,47 +52,44 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "Only trainers who"
-	line "have proven them-"
-	cont "selves may pass."
+	text "じつちからをみとめられた"
+	line "トレーナーしか"
+	cont "とおれないぞ。"
 	done
 
 VictoryRoadGateNotEnoughBadgesText:
-	text "You don't have all"
-	line "the GYM BADGES of"
-	cont "JOHTO."
+	text "バッジがまだ8こ"
+	line "そろっていないな。"
 
-	para "I'm sorry, but I"
-	line "can't let you go"
-	cont "through."
+	para "すまないが"
+	line "とおせないよ。"
 	done
 
 VictoryRoadGateEightBadgesText:
-	text "Oh! The eight"
-	line "BADGES of JOHTO!"
+	text "おお！"
+	line "バッジが8こ！"
 
-	para "Please, go right"
-	line "on through!"
+	para "どうぞ"
+	line "とおってくれ！"
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "This way leads to"
-	line "MT.SILVER."
+	text "このみちはシロガネやま"
+	line "へつづいている。"
 
-	para "You'll see scary-"
-	line "strong #MON out"
-	cont "there."
+	para "すごくつよい"
+	line "ポケモンがいるぞ。"
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "Off to the #MON"
-	line "LEAGUE, are you?"
+	text "ポケモンリーグへ"
+	line "いくのか？"
 
-	para "The ELITE FOUR are"
-	line "so strong it's"
+	para "してんのうは"
+	line "おそろしくつよいぞ。"
 
-	para "scary, and they're"
-	line "ready for you!"
+	para "まちかまえて"
+	line "いるからな！"
 	done
 
 VictoryRoadGate_MapEvents:

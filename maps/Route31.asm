@@ -250,8 +250,8 @@ Route31MailRecipientScript:
 	end
 
 ReceivedSpearowMailText:
-	db   "DARK CAVE leads"
-	next "to another road@"
+	db   "くらやみのほらあなは"
+	next "べつのみちへつづく@"
 
 Route31YoungsterScript:
 	jumptextfaceplayer Route31YoungsterText
@@ -275,153 +275,125 @@ Route31PokeBall:
 	itemball POKE_BALL
 
 Route31CooltrainerMText:
-	text "DARK CAVE…"
-
-	para "If #MON could"
-	line "light it up, I'd"
-	cont "explore it."
+	text "くらやみのほらあな…"
+	para "なかをてらせる"
+	line "ポケモンがいれば"
+	cont "たんけんしたいな。"
 	done
 
 BugCatcherWade1SeenText:
-	text "I caught a bunch"
-	line "of #MON. Let me"
-	cont "battle with you!"
+	text "たくさんポケモンを"
+	line "つかまえたぞ。"
+	cont "しょうぶしよう！"
 	done
 
 BugCatcherWade1BeatenText:
-	text "Awwwww…"
+	text "うわああああ……"
 	done
 
 BugCatcherWade1AfterText:
-	text "You can catch"
-	line "#MON even if"
-
-	para "you have six with"
-	line "you."
-
-	para "If you catch one,"
-	line "it'll go to your"
-	cont "BOX automatically."
+	text "６ぴきもっていても"
+	line "まだつかまえられるぞ"
+	cont "つかまえたら"
+	para "じどうでボックスへ"
+	line "おくらられるんだ。"
+	cont "……ぐうぐう……"
 	done
 
 Text_Route31SleepyMan:
-	text "… Hnuurg… Huh?"
-
-	para "I walked too far"
-	line "today looking for"
-	cont "#MON."
-
-	para "My feet hurt and"
-	line "I'm sleepy…"
-
-	para "If I were a wild"
-	line "#MON, I'd be"
-	cont "easy to catch…"
-
-	para "…Zzzz…"
+	text "ん？"
+	line "ポケモンをさがして"
+	para "あるきすぎたんだ。"
+	line "あしがいたいし"
+	para "ねむいし……"
+	line "やせいのポケモンなら"
+	para "かんたんにつかまり"
+	line "そう……"
+	cont "……ぐう……"
+	para "……ぐう……"
 	done
 
 Text_Route31SleepyManGotMail:
-	text "…Zzzz… Huh?"
-
-	para "What's that? You"
-	line "have MAIL for me?"
+	text "ん？"
+	line "なんだ？"
+	para "ぼくへのメールかい？"
+	line "<PLAYER>はメールを"
 	done
 
 Text_Route31HandOverMailMon:
-	text "<PLAYER> handed"
-	line "over the #MON"
-	cont "holding the MAIL."
+	text "もったポケモンを"
+	line "わたした。"
+	cont "どれどれ……"
 	done
 
 Text_Route31ReadingMail:
-	text "Let's see…"
-
-	para "…DARK CAVE leads"
-	line "to another road…"
-
-	para "That's good to"
-	line "know."
-
-	para "Thanks for bring-"
-	line "ing this to me."
-
-	para "My friend's a good"
-	line "guy, and you're"
-	cont "swell too!"
-
-	para "I'd like to do"
-	line "something good in"
-	cont "return too!"
-
-	para "I know! I want you"
-	line "to have this!"
+	text "…くらやみのほらあな"
+	para "べつのみちへつづく…"
+	line "いいことを"
+	para "しったよ。"
+	line "とどけてくれて"
+	para "ありがとう。"
+	line "ともだちもいいやつで"
+	para "きみもすてきだな！"
+	line "なにかおれいを"
+	para "したいな！"
+	line "そうだ！"
+	para "これをあげよう！"
+	line "わざマシン５０は"
 	done
 
 Text_Route31DescribeNightmare:
-	text "TM50 is NIGHTMARE."
-
-	para "It's a wicked move"
-	line "that steadily cuts"
-
-	para "the HP of a sleep-"
-	line "ing enemy."
-
-	para "Ooooh…"
-	line "That's scary…"
-
-	para "I don't want to"
-	line "have bad dreams."
+	text "あくむだよ。"
+	line "ねているあいての"
+	para "たいりょくをけずる"
+	line "こわいワザさ。"
+	cont "うう……"
+	para "こわいな……"
+	line "あくむなんて"
+	para "みたくないよ。"
+	line "このメールは"
 	done
 
 Text_Route31WrongMail:
-	text "This MAIL isn't"
-	line "for me."
+	text "ぼくあてじゃないよ。"
+	line "このポケモンになにか"
 	done
 
 Text_Route31MissingMail:
-	text "Why is this #-"
-	line "MON so special?"
-
-	para "It doesn't have"
-	line "any MAIL."
+	text "とくべつなことが？"
+	line "メールをもって"
+	para "ないみたいだよ。"
+	line "なに？"
 	done
 
 Text_Route31DeclinedToHandOverMail:
-	text "What? You don't"
-	line "want anything?"
+	text "なにもいらないの？"
+	line "このポケモンを"
 	done
 
 Text_Route31CantTakeLastMon:
-	text "If I take that"
-	line "#MON from you,"
-
-	para "what are you going"
-	line "to use in battle?"
+	text "もらっちゃったら"
+	line "なにでたたかうんだ？"
+	cont "くらやみのほらあなで"
 	done
 
 Route31YoungsterText:
-	text "I found a good"
-	line "#MON in DARK"
-	cont "CAVE."
-
-	para "I'm going to raise"
-	line "it to take on"
-	cont "FALKNER."
-
-	para "He's the leader of"
-	line "VIOLET CITY's GYM."
+	text "いいポケモンを"
+	line "みつけたんだ。"
+	cont "よくそだてて"
+	para "ハヤトにいどむぞ。"
+	line "キキョウシティの"
+	para "ジムリーダーなんだ。"
+	line "３１ばんどうろ"
 	done
 
 Route31SignText:
-	text "ROUTE 31"
-
-	para "VIOLET CITY -"
-	line "CHERRYGROVE CITY"
+	text "キキョウーヨシノ"
+	para "くらやみのほらあな"
 	done
 
 DarkCaveSignText:
-	text "DARK CAVE"
+	text "くらやみのほらあな"
 	done
 
 Route31_MapEvents:

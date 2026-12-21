@@ -35,47 +35,33 @@ Route10Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
 Route10Pokecenter1FGentlemanText:
-	text "A #MON CENTER"
-	line "near a cave?"
+	text "どうくつのよこに"
+	line "ポケモンセンター？"
 
-	para "That's mighty"
-	line "convenient."
+	para "すごくべんりだね！"
 	done
 
 Route10Pokecenter1FGymGuideText:
-	text "The POWER PLANT's"
-	line "MANAGER is looking"
+	text "はつでんしょのしょちょうが"
+	line "つよいひとをさがしてる。"
 
-	para "for a strong #-"
-	line "MON trainer."
-
-	para "He needs help"
-	line "getting back"
-
-	para "something that"
-	line "was stolen."
+	para "なんかぬすまれたみたいで"
+	line "とりかえしたいらしい。"
 	done
 
 Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
-	text "I hear TEAM ROCKET"
-	line "got back together"
+	text "ロケットだんがジョウト"
+	line "でふっかつしたがすぐ"
+	cont "かいさんしたらしい。"
 
-	para "in JOHTO but fell"
-	line "apart right away."
-
-	para "I didn't know any-"
-	line "thing about that."
+	para "しらなかったよ。"
 	done
 
 Route10Pokecenter1FCooltrainerFText:
-	text "When you go out-"
-	line "side, you can see"
+	text "そとにでるとおおきな"
+	line "たてもののやねがみえる。"
 
-	para "the roof of a big"
-	line "building."
-
-	para "That's the POWER"
-	line "PLANT."
+	para "そこがむじんはつでんしょだ。"
 	done
 
 Route10Pokecenter1F_MapEvents:

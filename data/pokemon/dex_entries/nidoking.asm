@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 407, 1370 ; height, weight
+	db "ドリル@" ; species name
+	dw 14, 620 ; height (dm), weight (hg)
 
-	db   "It uses its thick"
-	next "arms, legs and"
-	next "tail to attack"
+	db   "ふというでとあし そして"
+	next "たくましいしっぽで"
+	next "はげしいこうげきをくりだす"
 
-	page "forcefully. Melee"
-	next "combat is its"
-	next "specialty.@"
+	page "しきんきょりでのにくだんせんが"
+	next "もっともとくいな"
+	next "たたかいかたである。@"

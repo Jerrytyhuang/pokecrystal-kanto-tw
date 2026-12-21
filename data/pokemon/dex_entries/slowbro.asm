@@ -1,10 +1,10 @@
-	db "HERMITCRAB@" ; species name
-	dw 503, 1730 ; height, weight
+	db "やどかり@" ; species name
+	dw 16, 785 ; height (dm), weight (hg)
 
-	db   "An attached"
-	next "SHELLDER won't let"
-	next "go because of the"
+	db   "しっぽにかみついた"
+	next "シェルダーは "
+	next "しっぽからしみだす"
 
-	page "tasty flavor that"
-	next "oozes out of its"
-	next "tail.@"
+	page "おいしいあじにむちゅう"
+	next "どうしてもはなれよう"
+	next "としないのだ。@"

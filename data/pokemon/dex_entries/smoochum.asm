@@ -1,10 +1,10 @@
-	db "KISS@" ; species name
-	dw 104, 130 ; height, weight
+	db "くちづけ@" ; species name
+	dw 4, 60 ; height (dm), weight (hg)
 
-	db   "The sensitivity of"
-	next "its lips develops"
-	next "most quickly."
+	db   "くちびるのかんかくがもっとも"
+	next "びんかんにはったつしている。"
+	next "はじめてみるものは"
 
-	page "It uses them to"
-	next "try to identify"
-	next "unknown objects.@"
+	page "なんでもまずくちびるで"
+	next "そっとふれてみて"
+	next "たしかめるのだ。@"

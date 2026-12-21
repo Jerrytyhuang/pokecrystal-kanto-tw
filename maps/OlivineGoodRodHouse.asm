@@ -39,44 +39,41 @@ GoodRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferGoodRodText:
-	text "OLIVINE is on the"
-	line "sea!"
+	text "アサギはうみにめんしてる"
 
-	para "And if it's on the"
-	line "sea, there are"
-	cont "bound to be fish!"
+	para "うみがあるなら"
+	line "さかながいるはずじゃ！"
 
-	para "I've fished here"
-	line "for 30 years."
+	para "わしはここで"
+	line "30ねんもつっとる。"
 
-	para "Would you like to"
-	line "face the sea and"
-	cont "fish?"
+	para "きみもうみにむかって"
+	line "つりをしないかね？"
 	done
 
 GiveGoodRodText:
-	text "Ah, hahah!"
-	line "We have ourselves"
-	cont "a new angler!"
+	text "ガハハハ！"
+	line "またあたらしい"
+	cont "つりなかまができたぞ！"
 	done
 
 GaveGoodRodText:
-	text "Fish aren't found"
-	line "in the sea alone."
+	text "さかなはうみだけじゃ"
+	line "ないんじゃぞ。"
 
-	para "They go wherever"
-	line "there is water."
+	para "みずのあるところなら"
+	line "どこにでもおる。"
 	done
 
 DontWantGoodRodText:
-	text "Whaaat? You don't"
-	line "like to fish!?"
-	cont "Incomprehensible!"
+	text "な なんだと？"
+	line "つりがきらいだと！？"
+	cont "しんじられんわい！"
 	done
 
 HaveGoodRodText:
-	text "How are things?"
-	line "Land the big one?"
+	text "ちょうしはどうじゃ？"
+	line "おおものはつれたかね？"
 	done
 
 OlivineGoodRodHouse_MapEvents:

@@ -29,31 +29,29 @@ SaffronMartCooltrainerFScript:
 	jumptextfaceplayer SaffronMartCooltrainerFText
 
 SaffronMartYellowSuperNerdText:
-	text "MAX REPEL lasts"
-	line "longer than SUPER"
-	cont "REPEL for keeping"
-	cont "weak #MON away!"
+	text "ゴールドスプレーは"
+	line "シルバースプレーより"
+	cont "ながもちしてよわい"
+	cont "ポケモンをよせつけない"
 	done
 
 SaffronMartYellowCooltrainerFText:
-	text "REVIVE is costly,"
-	line "but it revives"
-	cont "fainted #MON!"
+	text "げんきのかたまりは"
+	line "たかいけどひんしの"
+	cont "ポケモンをふっかつ！"
 	done
 
 SaffronMartCooltrainerMText:
-	text "There's a big"
-	line "RADIO TOWER in"
-	cont "LAVENDER."
+	text "シオンタウンに"
+	line "おおきなラジオとうだ！"
 	done
 
 SaffronMartCooltrainerFText:
-	text "I want to become"
-	line "stronger, but I'm"
-	cont "not good yet…"
+	text "もっとつよくなりたいが"
+	line "まだまだだな……"
 
-	para "Could you show me"
-	line "how sometime?"
+	para "こんどコツを"
+	line "おしえてくれないか？"
 	done
 
 SaffronMart_MapEvents:

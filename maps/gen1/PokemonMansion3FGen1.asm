@@ -87,53 +87,55 @@ PokemonMansion3FG1HoleTo2FScript:
 
 
 TrainerPokemonMansion3FG1ASeenText:
-	text "This place is"
-	line "like, huge!"
+	text "ここは めちゃくちゃ"
+	line "ひろいなあ！"
 	done
 
 TrainerPokemonMansion3FG1ABeatenText:
-	text "Ayah!"
+	text "おっと！"
 	done
 
 TrainerPokemonMansion3FG1AAfterText:
-	text "I wonder where my"
-	line "partner went."
+	text "あいぼうは どこへ"
+	line "いったんだろうな。"
 	done
 
 TrainerPokemonMansion3FG1BSeenText:
-	text "My mentor once"
-	line "lived here."
+	text "せんせいは むかし"
+	line "ここに すんでたのさ。"
 	done
 
 TrainerPokemonMansion3FG1BBeatenText:
-	text "Whew!"
-	line "Overwhelming!"
+	text "ふう！"
+	line "つよいなあ！"
 	done
 
 TrainerPokemonMansion3FG1BAfterText:
-	text "So, you're stuck?"
-	line "Try jumping off"
-	cont "over there!"
+	text "でられなくなったのか？"
+	line "あそこから"
+	cont "とびおりて みなよ！"
 	done
 
 PokemonMansion3FG1DiaryScriptText:
-	text "Diary: Feb. 6 MEW"
-	line "gave birth."
-	para "We named the"
-	line "newborn MEWTWO."
+	text "にっき：2がつ6か"
+	line "ミュウが こどもを"
+	cont "うんだ。"
+	para "そのあたらしいいのちを"
+	line "ミュウツーと"
+	cont "なづけた。"
 	done
 
 PokemonMansion3FG1SwitchText:
-	text "A secret switch!"
-	para "Press it?"
+	text "ひみつの スイッチ！"
+	para "おしてみますか？"
 	done
 
 PokemonMansion3FG1SwitchPressedText:
-	text "Who wouldn't?"
+	text "おさずに いられるか！"
 	done
 
 PokemonMansion3FG1SwitchNotPressedText:
-	text "Not quite yet!"
+	text "やっぱり やめよう！"
 	done
 PokemonMansion3FGen1_MapEvents:
 	db 0, 0 ; filler

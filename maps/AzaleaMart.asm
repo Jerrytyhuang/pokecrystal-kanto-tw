@@ -21,26 +21,21 @@ AzaleaMartBugCatcherScript:
 	jumptextfaceplayer AzaleaMartBugCatcherText
 
 AzaleaMartCooltrainerMText:
-	text "There's no GREAT"
-	line "BALL here. #"
-
-	para "BALLS will have"
-	line "to do."
-
-	para "I wish KURT would"
-	line "make me some of"
-	cont "his custom BALLS."
+	text "ここはスーパーきゅうが"
+	line "うってないから "
+	cont "モンスターきゅうだけか。"
+	para "ガンテツさんに"
+	line "とくせいボールを"
+	cont "つくってほしいなあ。"
 	done
 
 AzaleaMartBugCatcherText:
-	text "A GREAT BALL is"
-	line "better for catch-"
-	cont "ing #MON than a"
-	cont "# BALL."
-
-	para "But KURT's might"
-	line "be better some-"
-	cont "times."
+	text "つかまえるなら"
+	line "スーパーきゅうのほうが"
+	cont "いいんだけどね。"
+	para "でもたまには"
+	line "ガンテツのボールが"
+	cont "いいこともあるよ。"
 	done
 
 AzaleaMart_MapEvents:

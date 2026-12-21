@@ -104,66 +104,66 @@ PokemonMansionB1FG1Redraw:
 
 
 TrainerPokemonMansionB1FG1ASeenText:
-	text "Uh-oh. Where am"
-	line "I now?"
+	text "しまった。"
+	line "ここは"
+	cont "どこなんだ？"
 	done
 
 TrainerPokemonMansionB1FG1ABeatenText:
-	text "Awooh!"
+	text "うわあっ！"
 	done
 
 TrainerPokemonMansionB1FG1AAfterText:
-	text "You can find stuff"
-	line "lying around."
+	text "あちこちに"
+	line "いろいろおちてるぞ。"
 	done
 
 TrainerPokemonMansionB1FG1BSeenText:
-	text "This place is"
-	line "ideal for a lab."
+	text "けんきゅうには"
+	line "いいばしょだな。"
 	done
 
 TrainerPokemonMansionB1FG1BBeatenText:
-	text "What"
-	line "was that for?"
+	text "それは"
+	line "なんだよ？"
 	done
 
 TrainerPokemonMansionB1FG1BAfterText:
-	text "I like it here!"
-	line "It's conducive to"
-	cont "my studies!"
+	text "ここがすきさ！"
+	line "けんきゅうに"
+	cont "ぴったりだ！"
 	done
 
 PokemonMansionB1FG1DiaryScriptText:
-	text "Diary; Sept. 1"
-	line "MEWTWO is far too"
-	cont "powerful."
-	para "We have failed to"
-	line "curb its vicious"
-	cont "tendencies..."
+	text "にっき：９がつ１にち"
+	line "ミュウツーのちからは"
+	cont "つよすぎる。"
+	para "きょうぼうな"
+	line "ほんのうを"
+	cont "おさえきれない……"
 	done
 
 PokemonMansionB1FG1FoundKeyText:
-	text "<PLAYER> found"
-	line "SECRET KEY!"
+	text "<PLAYER>は"
+	line "ひみつのカギをみつけた"
 	done
 
 PokemonMansionB1FG1KeyInfoText:
-	text "<PLAYER> put the"
-	line "SECRET KEY in the"
-	cont "KEY ITEM pocket."
+	text "<PLAYER>は"
+	line "たいせつなものにしまった。"
 	done
 
 PokemonMansionB1FG1SwitchText:
-	text "A secret switch!"
-	para "Press it?"
+	text "ひみつのスイッチだ！"
+	para "おしてみるか？"
 	done
 
 PokemonMansionB1FG1SwitchPressedText:
-	text "Who wouldn't?"
+	text "おさないわけがない！"
 	done
 
 PokemonMansionB1FG1SwitchNotPressedText:
-	text "Not quite yet!"
+	text "やっぱりやめておこう"
 	done
 PokemonMansionB1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -45,47 +45,42 @@ OlivineLighthouse5FHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_OLIVINE_LIGHTHOUSE_5F_HIDDEN_HYPER_POTION
 
 SailorErnestSeenText:
-	text "I wanted to battle"
-	line "JASMINE, but she's"
+	text "ミカンとしょうぶ"
+	line "したかったんだけど"
 
-	para "not up to it now."
-	line "So, how about you?"
+	para "いまはムリみたいだ。"
+	line "きみがあいてする？"
 	done
 
 SailorErnestBeatenText:
-	text "Whoa, whoa. You're"
-	line "overwhelming!"
+	text "う うわあ！"
+	line "つよすぎるよ！"
 	done
 
 SailorErnestAfterBattleText:
-	text "A GYM LEADER isn't"
-	line "just about being"
+	text "ジムリーダーは"
+	line "つよいだけじゃない。"
 
-	para "strong. A LEADER"
-	line "also needs to be"
-	cont "compassionate."
+	para "やさしいこころも"
+	line "もっているんだな。"
 	done
 
 BirdKeeperDenisSeenText:
-	text "We're pretty high"
-	line "up here. My bird"
-
-	para "#MON are in"
-	line "prime form."
+	text "ここはけっこうたかい。"
+	line "ぼくのとりポケモンの"
+	cont "ちょうしもさいこうだ！"
 	done
 
 BirdKeeperDenisBeatenText:
-	text "Oops…They crashed…"
+	text "あちゃ……ついらく……"
 	done
 
 BirdKeeperDenisAfterBattleText:
-	text "My #MON learned"
-	line "how to use FLY in"
-	cont "CIANWOOD."
+	text "タンバシティで"
+	line "そらをとぶをおぼえた。"
 
-	para "Well, since I'm a"
-	line "loser, I'll FLY"
-	cont "across the sea…"
+	para "まけたしうみをこえて"
+	line "かえろうかな……"
 	done
 
 OlivineLighthouse5F_MapEvents:

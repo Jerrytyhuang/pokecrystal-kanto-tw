@@ -239,225 +239,209 @@ SSAquaGrandpaApproachesPlayerMovement:
 	step_end
 
 SSAquaCaptainExhaustingText:
-	text "Whew! Thanks for"
-	line "coming along."
+	text "ふう！きてくれて"
+	line "ありがとうよ。"
 
-	para "Keeping that lit-"
-	line "tle girl amused"
-	cont "was exhausting."
+	para "あのこに"
+	line "つかれたよ。"
 	done
 
 SSAquaCaptainHowDoYouLikeText:
-	text "How do you like"
-	line "S.S.AQUA's ride?"
+	text "アクアごうの"
+	line "のりごこちはどうだい？"
 
-	para "She practically"
-	line "skates across the"
-	cont "waves."
+	para "なみのうえをすべる"
+	line "ようだろう！"
 	done
 
 SSAquaCantFindGranddaughterText:
-	text "Oh, hello…"
+	text "ああ こんにちは……"
 
-	para "I still can't find"
-	line "my granddaughter."
+	para "まだまごむすめが"
+	line "みつからないんだ。"
 
-	para "If she's on the"
-	line "ship, that's OK."
+	para "ふねのなかにいれば"
+	line "いいんだが……"
 
-	para "She's an energetic"
-	line "child, so she may"
-
-	para "be bugging some-"
-	line "one. I'm worried…"
+	para "げんきなこだし"
+	line "だれかにめいわく"
+	cont "かけていないかこころはいで"
+	cont "……"
 	done
 
 SSAquaEntertainedGranddaughterText:
-	text "<PLAY_G>, was it?"
-	line "I heard you enter-"
-	cont "tained my grand-"
-	cont "daughter."
+	text "<PLAY_G>だね？"
+	line "まごのあそびあいてを"
+	cont "してくれたそうだね。"
 
-	para "I want to thank"
-	line "you for that."
+	para "ありがとう！"
 	done
 
 SSAquaGrandpaHaveThisText:
-	text "I know! I'd like"
-	line "you to have this!"
+	text "そうだ！おれいに"
+	line "これをうけとってくれ！"
 	done
 
 SSAquaGrandpaTravellingText:
-	text "We're traveling"
-	line "around the world."
+	text "せかいじゅうを"
+	line "たびしているんだ。"
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "CAPTAIN, play with"
-	line "me, please?"
+	text "せんちょう あそんで！"
+	line "ねえ いいでしょ？"
 
-	para "I'm bored! I want"
-	line "to play more!"
+	para "つまんないよ！"
+	line "もっとあそびたい！"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "Hi! Will you play"
-	line "with me?"
+	text "やあ！あそんでくれる？"
+	line "？"
 
-	para "…Oh!"
+	para "……えっ！"
 
-	para "Grandpa's worried"
-	line "about me?"
+	para "じいちゃんがしんぱい？"
 
-	para "I have to go!"
+	para "はやくもどらなきゃ！"
 
-	para "I have to go find"
-	line "Grandpa!"
+	para "おじいちゃんのとこへ！"
+	line "！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
-	text "Grandpa, here I"
-	line "am! I was playing"
-
-	para "with the CAPTAIN"
-	line "and this guy!"
+	text "おじいちゃん ここよ！"
+	line "せんちょうとおあにちゃん"
+	cont "とあそんでいた"
+	cont "の！"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
-	text "Grandpa, here I"
-	line "am! I was playing"
-
-	para "with the CAPTAIN"
-	line "and this big girl!"
+	text "おじいちゃん ここよ！"
+	line "せんちょうとおあねちゃん"
+	cont "とあそんでいた"
+	cont "の！"
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "I had lots of fun"
-	line "playing!"
+	text "たのしかったよ！"
+	line "！"
 	done
 
 PokefanmColinSeenText:
-	text "Hey, kid! Want to"
-	line "battle with me?"
+	text "おおい こぞう！"
+	line "しょうぶするか？"
 	done
 
 PokefanmColinBeatenText:
-	text "You're strong!"
+	text "つよいな！"
 	done
 
 PokefanmColinAfterBattleText:
-	text "You're traveling"
-	line "all alone?"
+	text "ひとりでたびかい？"
+	line "？"
 
-	para "Isn't your mom"
-	line "worried?"
+	para "ママはしんぱいしない？"
+	line "？"
 	done
 
 TwinsMegandpeg1SeenText:
-	text "You think I'm a"
-	line "baby?"
-	cont "That's not fair!"
+	text "あかちゃんあつかい"
+	line "するなよ！"
 	done
 
 TwinsMegandpeg1BeatenText:
-	text "Oh! We lost!"
+	text "ああん まけた！"
 	done
 
 TwinsMegandpeg1AfterBattleText:
-	text "Baby is a rude"
-	line "name to call us"
-	cont "girls!"
+	text "おんなのこにあかちゃん"
+	line "なんてしつれいだぞ！"
 	done
 
 TwinsMegandpeg2SeenText:
-	text "I'm not a baby!"
+	text "あかちゃんじゃないわ！"
+	line "！"
 
-	para "That's not nice to"
-	line "say to a lady!"
+	para "レディにたいして"
+	line "しつれいよ！"
 	done
 
 TwinsMegandpeg2BeatenText:
-	text "Oh! We lost!"
+	text "ああん まけた！"
 	done
 
 TwinsMegandpeg2AfterBattleText:
-	text "Sometimes, kids"
-	line "are smarter than"
-	cont "grown-ups!"
+	text "こどもでもおとなより"
+	line "かしこいこともね！"
 	done
 
 PsychicRodneySeenText:
-	text "Ssh! My brain is"
-	line "picking up radio"
-	cont "signals!"
+	text "しっ！ラジオでんぱを"
+	line "あたまがうけとってる！"
 	done
 
 PsychicRodneyBeatenText:
-	text "…I hear some-"
-	line "thing!"
+	text "……きこえてきたぞ！"
 	done
 
 PsychicRodneyAfterBattleText:
-	text "I get it. You can"
-	line "hear JOHTO's radio"
-	cont "on the FAST SHIP."
+	text "なるほど ふねでも"
+	line "ジョウトのラジオが"
+	cont "きけるんだな。"
 	done
 
 PokefanmJeremySeenText:
-	text "What do you think?"
-	line "My #MON are"
-	cont "beautiful, yes?"
+	text "どう？わたしの"
+	line "ポケモンきれいよね？"
 	done
 
 PokefanmJeremyBeatenText:
-	text "Oh, no! My beauti-"
-	line "ful #MON!"
+	text "ああっ！うつくしい"
+	line "わたしのポケモンが！"
 	done
 
 PokefanmJeremyAfterBattleText:
-	text "I must go to the"
-	line "#MON SALON and"
-	cont "fix them up nice!"
+	text "けづやサロンで"
+	line "きれいにしてあげ"
+	cont "なくちゃ！"
 	done
 
 PokefanfGeorgiaSeenText:
-	text "I'm going to shop"
-	line "at the DEPT.STORE"
-	cont "and then…"
+	text "デパートでかいもの"
+	line "してから……"
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "What was I going"
-	line "to do?"
+	text "あれ なんだったっけ？"
+	line "わすれちゃったわ。"
 	done
 
 PokefanfGeorgiaAfterBattleText:
-	text "Oh, yes! I have to"
-	line "get my #MON out"
-	cont "of DAY-CARE!"
+	text "そうだ！そだてやに"
+	line "あずけたポケモンを"
+	cont "むかえにいかなきゃ！"
 	done
 
 SupernerdShawnSeenText:
-	text "What kinds of #"
-	line "BALLS do you have"
-	cont "with you?"
+	text "どんなボールを"
+	line "もってるのかな？"
 	done
 
 SupernerdShawnBeatenText:
-	text "Wait! Stop! Don't!"
-	line "Please!"
+	text "まって！やめてくれ！"
+	line "たのむよ！"
 	done
 
 SupernerdShawnAfterBattleText:
-	text "You should use the"
-	line "right BALLS to fit"
-	cont "the situation."
+	text "ばしょにあわせて"
+	line "てきとうなボールを"
+	cont "つかいわけるといいよ。"
 	done
 
 SSAquaHasArrivedVermilionText:
-	text "FAST SHIP S.S.AQUA"
-	line "has arrived in"
-	cont "VERMILION CITY."
+	text "アクアごうは"
+	line "クチバシティについた！"
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

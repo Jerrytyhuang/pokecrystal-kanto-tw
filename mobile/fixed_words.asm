@@ -708,13 +708,13 @@ Function11c4be:
 
 String_11c4db:
 	db   "６つのことば<WO>くみあわせます"
-	next "かえたいところ<WO>えらぶと　でてくる"
-	next "ことばのグループから　いれかえたい"
+	next "かえたいところ<WO>えらぶと でてくる"
+	next "ことばのグループから いれかえたい"
 	next "たんご<WO>えらんでください"
 	db   "@"
 
 String_11c51b:
-	db "ぜんぶけす　やめる　　　けってい@"
+	db "ぜんぶけす やめる けってい@"
 
 Function11c52c:
 	call EZChat_ClearBottom12Rows
@@ -902,7 +902,7 @@ Function11c618:
 	ret
 
 EZChatString_Stop_Mode_Cancel:
-	db "けす　　　　モード　　　やめる@"
+	db "けす モード やめる@"
 
 Coords_11c63a:
 	dwcoord  1,  7
@@ -1593,7 +1593,7 @@ Function11ca19:
 
 String_11ca38:
 	db   "とうろくちゅう<NO>あいさつ<WO>ぜんぶ"
-	next "けしても　よろしいですか？@"
+	next "けしても よろしいですか?@"
 
 String_11ca57:
 	db   "はい"
@@ -1719,11 +1719,11 @@ Function11cab3:
 
 String_11cb1c:
 	db   "あいさつ<NO>とうろく<WO>ちゅうし"
-	next "しますか？@"
+	next "しますか?@"
 
 String_11cb31:
 	db   "とうろくちゅう<NO>あいさつ<WA>ほぞん"
-	next "されません<GA>よろしい　ですか？@"
+	next "されません<GA>よろしい ですか?@"
 
 Function11cb52:
 	ld hl, Unknown_11cc01
@@ -1851,20 +1851,20 @@ Unknown_11cc01:
 	dw String_11cc60
 
 String_11cc09:
-	db   "じこしょうかい　は"
-	next "この　あいさつで　いいですか？@"
+	db   "じこしょうかい は"
+	next "この あいさつで いいですか?@"
 
 String_11cc23:
-	db   "たいせん　<GA>はじまるとき　は"
-	next "この　あいさつで　いいですか？@"
+	db   "たいせん <GA>はじまるとき は"
+	next "この あいさつで いいですか?@"
 
 String_11cc42:
-	db   "たいせん　<NI>かったとき　は"
-	next "この　あいさつで　いいですか？@"
+	db   "たいせん <NI>かったとき は"
+	next "この あいさつで いいですか?@"
 
 String_11cc60:
-	db   "たいせん　<NI>まけたとき　は"
-	next "この　あいさつで　いいですか？@"
+	db   "たいせん <NI>まけたとき は"
+	next "この あいさつで いいですか?@"
 
 Unknown_11cc7e:
 	dw String_11cc86
@@ -1873,20 +1873,20 @@ Unknown_11cc7e:
 	dw String_11ccd4
 
 String_11cc86:
-	db   "じこしょうかい　の"
-	next "あいさつ<WO>とうろくした！@"
+	db   "じこしょうかい の"
+	next "あいさつ<WO>とうろくした!@"
 
 String_11cc9d:
-	db   "たいせん　<GA>はじまるとき　の"
-	next "あいさつ<WO>とうろくした！@"
+	db   "たいせん <GA>はじまるとき の"
+	next "あいさつ<WO>とうろくした!@"
 
 String_11ccb9:
-	db   "たいせん　<NI>かったとき　の"
-	next "あいさつ<WO>とうろくした！@"
+	db   "たいせん <NI>かったとき の"
+	next "あいさつ<WO>とうろくした!@"
 
 String_11ccd4:
-	db   "たいせん　<NI>まけたとき　の"
-	next "あいさつ<WO>とうろくした！@"
+	db   "たいせん <NI>まけたとき の"
+	next "あいさつ<WO>とうろくした!@"
 
 Function11ccef:
 	ld de, Unknown_11cfc6
@@ -1907,7 +1907,7 @@ Function11cd04:
 	ret
 
 String_11cd10:
-	db "なにか　ことば<WO>いれてください@"
+	db "なにか ことば<WO>いれてください@"
 
 Function11cd20:
 	call EZChat_ClearBottom12Rows
@@ -2010,12 +2010,12 @@ String_11cdc7:
 
 String_11cdd9:
 ; Words will be displayed in alphabetical order
-	db   "ことば<WO>アイウエオ　の"
-	next "じゅんばんで　ひょうじ　します@"
+	db   "ことば<WO>アイウエオ の"
+	next "じゅんばんで ひょうじ します@"
 
 String_11cdf5:
-	db   "しゅるいべつ　モード"  ; Category mode
-	next "アイウエオ　　モード@" ; ABC mode
+	db   "しゅるいべつ モード"  ; Category mode
+	next "アイウエオ モード@" ; ABC mode
 
 Function11ce0b:
 	call EZChat_ClearBottom12Rows
@@ -2228,10 +2228,10 @@ Unknown_11ceb9:
 
 String_11cf79:
 ; Hiragana table
-	db   "あいうえお　なにぬねの　や　ゆ　よ"
-	next "かきくけこ　はひふへほ　わ"
-	next "さしすせそ　まみむめも　そのた"
-	next "たちつてと　らりるれろ"
+	db   "あいうえお なにぬねの や ゆ よ"
+	next "かきくけこ はひふへほ わ"
+	next "さしすせそ まみむめも そのた"
+	next "たちつてと らりるれろ"
 	db   "@"
 
 Function11cfb5:

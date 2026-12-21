@@ -1,10 +1,10 @@
-	db "SLUDGE@" ; species name
-	dw 211, 660 ; height, weight
+	db "ヘドロ@" ; species name
+	dw 9, 300 ; height (dm), weight (hg)
 
-	db   "When two of these"
-	next "#MON's bodies"
-	next "are combined"
+	db   "2ひきのからだが"
+	next "まざりあうことで"
+	next "たいないのせいぶんが"
 
-	page "together, new"
-	next "poisons are"
-	next "created.@"
+	page "はんのうをおこし"
+	next "あたらしいどくそが"
+	next "うまれてしまう。@"

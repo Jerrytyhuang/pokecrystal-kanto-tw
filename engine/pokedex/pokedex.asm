@@ -1127,9 +1127,9 @@ Pokedex_DrawMainScreenBG:
 	ret
 
 String_SEEN:
-	db "SEEN", -1
+	db "みつけた@"
 String_OWN:
-	db "OWN", -1
+	db "つかまえた@"
 String_SELECT_OPTION:
 	db $3b, $48, $49, $4a, $44, $45, $46, $47 ; SELECT > OPTION
 	; fallthrough
@@ -1203,13 +1203,13 @@ Pokedex_DrawOptionScreenBG:
 	db $3b, " OPTION ", $3c, -1
 
 .Modes:
-	db   "NEW #DEX MODE"
-	next "OLD #DEX MODE"
-	next "A to Z MODE"
+	db   "しんがた　ずかん"
+	next "きゅうがた　ずかん"
+	next "あいうえお　じゅん"
 	db   "@"
 
 .UnownMode:
-	db "UNOWN MODE@"
+	db "アンノーン　ずかん@"
 
 Pokedex_DrawSearchScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1240,13 +1240,13 @@ Pokedex_DrawSearchScreenBG:
 	db $3d, "        ", $3e, -1
 
 .Types:
-	db   "TYPE1"
-	next "TYPE2"
+	db   "タイプ１"
+	next "タイプ２"
 	db   "@"
 
 .Menu:
-	db   "BEGIN SEARCH!!"
-	next "CANCEL"
+	db   "けんさく　かいし！！"
+	next "やめる"
 	db   "@"
 
 Pokedex_DrawSearchResultsScreenBG:
@@ -1280,9 +1280,9 @@ Pokedex_DrawSearchResultsScreenBG:
 	ret
 
 .BottomWindowText:
-	db   "SEARCH RESULTS"
-	next "  TYPE"
-	next "    FOUND!"
+	db   "けんさく　けっか"
+	next "　タイプ"
+	next "　みつかった！"
 	db   "@"
 
 Pokedex_PlaceSearchResultsTypeStrings:
@@ -1732,16 +1732,16 @@ Pokedex_DisplayModeDescription:
 	dw .UnownMode
 
 .NewMode:
-	db   "<PK><MN> are listed by"
-	next "evolution type.@"
+	db   "しんかの　じゅんばんで"
+	next "ならべています@"
 
 .OldMode:
-	db   "<PK><MN> are listed by"
-	next "official type.@"
+	db   "ずかんの　ばんごうで"
+	next "ならべています@"
 
 .ABCMode:
-	db   "<PK><MN> are listed"
-	next "alphabetically.@"
+	db   "なまえの　じゅんばんで"
+	next "ならべています@"
 
 .UnownMode:
 	db   "UNOWN are listed"
@@ -1767,8 +1767,8 @@ Pokedex_DisplayChangingModesMessage:
 	ret
 
 String_ChangingModesPleaseWait:
-	db   "Changing modes."
-	next "Please wait.@"
+	db   "きりかえちゅうです。"
+	next "おまちください。@"
 
 Pokedex_UpdateSearchMonType:
 	ld a, [wDexArrowCursorPosIndex]

@@ -58,76 +58,77 @@ RocketHideoutB1FHyperPotion:
 	itemball HYPER_POTION
 
 TrainerHideoutB1FRocket1SeenText:
-	text "Who are you? How"
-	line "did you get here?"
+	text "なんだ きみは？"
+	line "どうやって"
+	cont "ここに はいったんだ？"
 	done
 
 TrainerHideoutB1FRocket1BeatenText:
-	text "Oww!"
-	line "Beaten!"
+	text "いたい！"
+	line "まけたあ！"
 	done
 
 TrainerHideoutB1FRocket1AfterText:
-	text "Are you dissing"
-	line "TEAM ROCKET?"
+	text "ロケットだんを"
+	line "なめるなよ！"
 	done
 
 TrainerHideoutB1FRocket2SeenText:
-	text "You broke into"
-	line "our operation?"
+	text "アジトに"
+	line "しのびこんだのか？"
 	done
 
 TrainerHideoutB1FRocket2BeatenText:
-	text "Burnt!"
+	text "やられたあ！"
 	done
 
 TrainerHideoutB1FRocket2AfterText:
-	text "You're not going"
-	line "to get away with"
-	cont "this, brat!"
+	text "こぞう ここから"
+	line "にがしは しないぞ！"
 	done
 
 TrainerHideoutB1FRocket3SeenText:
-	text "Intruder alert!"
+	text "しんにゅうしゃだ！"
 	done
 
 TrainerHideoutB1FRocket3BeatenText:
-	text "I can't do it!"
+	text "もう ダメだあ！"
 	done
 
 TrainerHideoutB1FRocket3AfterText:
-	text "SILPH SCOPE?"
-	line "I don't know"
-	cont "where it is!"
+	text "シルフスコープ？"
+	line "どこに あるかなんて"
+	cont "しるかよ！"
 	done
 
 TrainerHideoutB1FRocket4SeenText:
-	text "Why did you come"
-	line "here?"
+	text "ここに なにしに"
+	line "きたんだ？"
 	done
 
 TrainerHideoutB1FRocket4BeatenText:
-	text "This won't do!"
+	text "これじゃ ダメだ！"
 	done
 
 TrainerHideoutB1FRocket4AfterText:
-	text "Okay, I'll talk!"
-	line "Take the elevator"
-	cont "to see my BOSS!"
+	text "わかった はなすよ！"
+	line "エレベーターに のれば"
+	cont "ボスに あえるぞ！"
 	done
 
 TrainerHideoutB1FRocket5SeenText:
-	text "Are you lost, you"
-	line "little rat?"
+	text "ちびネズミめ"
+	line "まよったのか？"
 	done
 
 TrainerHideoutB1FRocket5BeatenText:
-	text "Why...?"
+	text "どうして…？"
 	prompt
 
 TrainerHideoutB1FRocket5AfterText:
-	text "Uh-oh, that fight"
-	line "opened the door!"
+	text "しまった しょうぶで"
+	line "とびらが"
+	cont "あいちゃったぞ！"
 	done
 RocketHideoutB1FGen1_MapEvents:
 	db 0, 0 ; filler

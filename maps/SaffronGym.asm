@@ -113,179 +113,149 @@ SaffronGymStatue:
 	jumpstd GymStatue2Script
 
 SabrinaIntroText:
-	text "SABRINA: I knew"
-	line "you were coming…"
+	text "ナツメ：くるのは"
+	line "わかっていたわ……"
 
-	para "Three years ago I"
-	line "had a vision of"
-	cont "your arrival."
+	para "3ねんまえから"
+	line "よちしていたの。"
 
-	para "You're after my"
-	line "BADGE."
+	para "あたしのバッジが"
+	line "ほしいのね。"
 
-	para "I don't enjoy bat-"
-	line "tling, but it's my"
+	para "たたかいはすきじゃない"
+	line "けどリーダーだから"
 
-	para "duty as a LEADER"
-	line "to confer BADGES"
+	para "つよさをしめすひとには"
+	line "バッジをわたすぎむが"
 
-	para "on anyone who has"
-	line "proven him- or"
-	cont "herself worthy."
-
-	para "Since you wish it,"
-	line "I will show you my"
-	cont "psychic powers!"
+	para "あるの。"
+	line "のぞむならあたしの"
+	cont "ちょうのうりょくを！"
 	done
 
 SabrinaWinLossText:
-	text "SABRINA: Your"
-	line "power…"
+	text "ナツメ：あなたのちから"
 
-	para "It far exceeds"
-	line "what I foresaw…"
+	para "よちをはるかに"
+	line "こえていたわ……"
 
-	para "Maybe it isn't"
-	line "possible to fully"
+	para "みらいはすべて"
+	line "よめるわけじゃない……"
 
-	para "predict what the"
-	line "future holds…"
-
-	para "OK, you win. You"
-	line "earned yourself"
-	cont "MARSHBADGE."
+	para "いいわ かちよ。"
+	line "ゴールドバッジよ。"
 	done
 
 ReceivedMarshBadgeText:
-	text "<PLAYER> received"
-	line "MARSHBADGE."
+	text "<PLAYER>は"
+	line "ゴールドバッジをえた！"
 	done
 
 SabrinaMarshBadgeText:
-	text "SABRINA: MARSH-"
-	line "BADGE draws out"
+	text "ナツメ：ゴールドバッジ"
+	line "はひめられた"
+	cont "ちからをひきだすわ……"
 
-	para "your subliminal"
-	line "powers…"
+	para "あなたのつよさは"
+	line "よめなかったけれど"
+	cont "ひとつだけわかる。"
 
-	para "Although I failed"
-	line "to accurately pre-"
-	cont "dict your power,"
-	cont "this much I know"
-	cont "to be true."
-
-	para "You will become a"
-	line "celebrated and"
-	cont "beloved CHAMPION!"
+	para "みんなにあいされる"
+	line "チャンピオンになるわ！"
 	done
 
 SabrinaFightDoneText:
-	text "SABRINA: Your love"
-	line "for your #MON"
+	text "ナツメ：ポケモンへの"
+	line "あいがちょうのうりょく"
+	cont "をこえたのね……"
 
-	para "overwhelmed my"
-	line "psychic power…"
-
-	para "The power of love,"
-	line "I think, is also a"
-
-	para "kind of psychic"
-	line "power…"
+	para "あいのちからもひとつの"
+	line "ちょうのうりょくかも…"
 	done
 
 MediumRebeccaSeenText:
-	text "The power of all"
-	line "those you defeated"
-	cont "comes to me!"
+	text "たおされたみんなの"
+	line "ちからがぼくのなかに"
+	cont "あつまっている！"
 	done
 
 MediumRebeccaBeatenText:
-	text "Strong…"
-	line "Far too strong…"
+	text "つよい……"
+	line "つよすぎる……"
 	done
 
 MediumRebeccaAfterBattleText:
-	text "What is the source"
-	line "of your power?"
+	text "そのちからのみなもとは"
+	line "いったいなんなんだ？"
 	done
 
 PsychicFranklinSeenText:
-	text "Psychic power is"
-	line "the power of your"
-	cont "soul."
+	text "ちょうのうりょくとは"
+	line "こころのちからだ。"
 	done
 
 PsychicFranklinBeatenText:
-	text "Your soul has more"
-	line "power than mine!"
+	text "きみのこころのほうが"
+	line "ぼくよりつよい！"
 	done
 
 PsychicFranklinAfterBattleText:
-	text "You made your soul"
-	line "stronger, not just"
-	cont "your abilities."
+	text "わざだけじゃなく"
+	line "こころもつよくなった。"
 	done
 
 MediumDorisSeenText:
-	text "Fufufufu…"
-	line "I see it clearly."
+	text "フフフフ……"
+	line "ぜんぶおみとおしよ。"
 
-	para "I can see into"
-	line "your soul!"
+	para "こころがみえるの！"
 	done
 
 MediumDorisBeatenText:
-	text "Though I read you,"
-	line "I still lost…"
+	text "みとおしていても"
+	line "まけちゃうのね……"
 	done
 
 MediumDorisAfterBattleText:
-	text "Darn! I forgot"
-	line "that I predicted I"
-	cont "would lose to you."
+	text "くやしい！まけることも"
+	line "よちしていたのに……"
 	done
 
 PsychicJaredSeenText:
-	text "The FIGHTING DOJO"
-	line "next door was once"
-	cont "this city's GYM."
+	text "となりのかくとうジムは"
+	line "むかしこのまちの"
+	cont "ジムだったのよ。"
 	done
 
 PsychicJaredBeatenText:
-	text "I was no match…"
+	text "まるでかなわない……"
 	done
 
 PsychicJaredAfterBattleText:
-	text "KARATE KING, the"
-	line "master of the"
+	text "かくとうジムのリーダー"
+	line "カラテだいおうは"
 
-	para "FIGHTING DOJO, was"
-	line "just destroyed by"
-	cont "SABRINA."
+	para "ナツメにあっさり"
+	line "やられたのよ。"
 	done
 
 SaffronGymGuideText:
-	text "Yo, CHAMP in"
-	line "making!"
+	text "おーす！みらいの"
 
-	para "A trainer as"
-	line "skilled as you"
+	para "チャンピオン！"
+	line "おまえほどなら"
 
-	para "doesn't need to be"
-	line "told how to deal"
+	para "エスパータイプの"
+	line "たたかいかたなんて"
+	cont "おしえなくてもいいな？"
 
-	para "with psychic-type"
-	line "#MON, right?"
-
-	para "I expect great"
-	line "things from you!"
-
-	para "Good luck!"
+	para "きたいしてるぜ！"
+	line "がんばれよ！"
 	done
 
 SaffronGymGuideWinText:
-	text "That was another"
-	line "fantastic battle!"
+	text "またすばらしい"
+	line "しょうぶだったな！"
 	done
 
 SaffronGym_MapEvents:

@@ -552,20 +552,20 @@ HideoutB2FSpinMove36:
 	step_end
 
 TrainerHideoutB2FRocketSeenText:
-	text "BOSS said you can"
-	line "see GHOSTs with"
-	cont "the SILPH SCOPE!"
+	text "ボスがゆうには"
+	line "シルフスコープがあれば"
+	cont "ゆうれいがみえるそうだ！"
 	done
 
 TrainerHideoutB2FRocketBeatenText:
-	text "I surrender!"
+	text "こうさんだ！"
 	done
 
 TrainerHideoutB2FRocketAfterText:
-	text "The TEAM ROCKET HQ"
-	line "has 4 basement"
-	cont "floors. Can you"
-	cont "reach the BOSS?"
+	text "アジトはちか4かいまで"
+	line "あるんだぜ。"
+	cont "ボスのところまで"
+	cont "たどりつけるかな？"
 	done
 RocketHideoutB2FGen1_MapEvents:
 	db 0, 0 ; filler

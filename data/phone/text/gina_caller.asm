@@ -1,119 +1,103 @@
 GinaGettingInSyncWithMonText:
-	text "My @"
+	text "わたしと @"
 	text_ram wStringBuffer4
-	text " and"
-	line "I are getting more"
-
-	para "in sync with each"
-	line "other."
+	text_start
+	line "の いきが ぴったり"
+	cont "あうように なったの。"
 	done
 
 GinaDefeatedMonText:
-	text "We battled a wild"
+	text "やせいの"
 	line "@"
 	text_ram wStringBuffer4
-	text " and"
+	text "と"
+	cont "たたかって かったよ！"
 
-	para "managed to drop it"
-	line "in a close match."
-
-	para "We're getting into"
-	line "the groove!"
+	para "だんだん ちょうしが"
+	line "でてきた みたい！"
 	done
 
 GinaLostAMonText:
-	text "But, you know?"
+	text "でもね きいて？"
 
-	para "I still haven't"
-	line "caught @"
+	para "まだ"
+	line "@"
 	text_ram wStringBuffer4
-	text "."
+	text "。"
 
-	para "It's getting past"
-	line "frustrating…"
+	para "つかまえ られないの…"
+	line "くやしい なぁ…"
 	done
 
 GinaBattleRematchText:
-	text "Would you be my"
-	line "practice partner"
-	cont "again sometime?"
+	text "こんど また"
+	line "れんしゅう しようよ？"
 
-	para "I'll be waiting on"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "."
+	text_start
+	line "まってる ね。"
 
-	para "…Could you take it"
-	line "a little easier on"
-	cont "me next time?"
+	para "…こんどは すこし"
+	line "てかげん してね。"
+	cont "？"
 	done
 
 GinaHangUpText:
-	text "Bye! Let's chat"
-	line "again!"
+	text "バイバイ！ またね！"
 	done
 
 GinaRocketTakeoverRumorText:
-	text "Have you heard"
-	line "about TEAM ROCKET?"
+	text "ロケットだん の こと"
+	line "きいた？"
 
-	para "They've taken over"
-	line "the RADIO TOWER in"
-	cont "GOLDENROD."
+	para "コガネの ラジオとうが"
+	line "のっとられた のよ。"
 
-	para "Are the people"
-	line "inside safe?"
+	para "なかの ひとたち"
+	line "だいじょうぶ かな？"
 	done
 
 GinaFoundItemText:
-	text "I picked up some-"
-	line "thing nice today."
+	text "きょうね すごいものを"
+	line "ひろった のよ。"
 
-	para "I want you to have"
-	line "it, so I called!"
+	para "あげたくて"
+	line "でんわ したの！"
 
-	para "You will come for"
-	line "it, won't you?"
+	para "とりに くるよね？"
 
-	para "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text " is"
-	line "where I am."
+	text "。"
 	done
 
 GinaHaventFoundAnythingYetText:
-	text "Sorry, I haven't"
-	line "found anything"
+	text "ごめんね まだ"
+	line "なにもひろってないの…"
 
-	para "useful yet…"
-	line "I promise, if I"
-
-	para "find anything, you"
-	line "can have it!"
+	para "みつけたら ぜったい"
+	line "あげる からね！"
 	done
 
 GinaReminderText:
-	text "Oh, <PLAY_G>!"
-	line "How soon can I"
+	text "あっ <PLAY_G>！"
+	line "やくそくの しょうぶ"
+	cont "いつ くるの？"
+	cont "？"
 
-	para "expect to see you"
-	line "for our battle?"
-
-	para "Don't forget,"
+	para "ばしょは"
 	line "@"
 	text_ram wStringBuffer5
-	text "!"
+	text "よ！"
 	done
 
 GinaComePickUpText:
-	text "I'm getting really"
-	line "impatient, waiting"
+	text "プレゼントあげたくて"
+	line "もう まちきれないよ！"
+	cont "はやくとりにきて！"
 
-	para "to give you my"
-	line "present!"
-
-	para "Hurry over to"
-	line "@"
+	para "ばしょは @"
 	text_ram wStringBuffer5
-	text "!"
+	text "よ！"
 	done

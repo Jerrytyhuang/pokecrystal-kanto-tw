@@ -73,81 +73,68 @@ BillsHouseG1BillScript:
 
 
 BillsHouseG1NotAPokemonText:
-	text "Hiya! I'm a"
-	line "#MON..."
-	para "...No I'm not!"
-	para "Call me BILL!"
-	line "I'm a true blue"
-	cont "#MANIAC! Hey!"
-	para "What's with that"
-	line "skeptical look?"
-	para "I'm not joshing"
-	line "you, I screwed up"
-	cont "an experiment and"
-	cont "got combined with"
-	cont "a #MON!"
-	para "So, how about it?"
-	line "Help me out here!"
+	text "やあ！ぼくは ポケモン…"
+	para "…なんて ウソさ！"
+	para "マサキだ！しんじつの"
+	line "ポケモンマニアさ！おい"
+	cont "！"
+	para "なんだよ その うたがう"
+	line "めつきは？"
+	para "ウソじゃ ないって！"
+	line "じっけんで ポケモンと"
+	cont "がったい しちまった！"
+	para "たのむ！てつだってくれ"
+	line "！"
 	done
 
 BillsHouseG1GottaHelpText:
-	text "No!? Come on, you"
-	line "gotta help a guy"
-	cont "in deep trouble!"
-	para "What do you say,"
-	line "chief? Please?"
-	cont "OK? All right!"
+	text "いやだと！？たのむよ！"
+	line "こまってる ぼくを"
+	cont "たすけて くれよな！"
+	para "なあ あいぼう？たのむ"
+	line "よ！いいだろ？よし！"
 	done
 
 BillsHouseG1UseSeparatorText:
-	text "When I'm in the"
-	line "TELEPORTER, go to"
-	cont "my PC and run the"
-	cont "Cell Separation"
-	cont "System!"
+	text "ぼくが てんそうきに"
+	line "はいったら パソコンで"
+	cont "さいぼうぶんり して！"
 	done
 
 BillsHouseG1RunSeparatorText:
-	text "<PLAYER> ran the"
-	line "Cell Separation"
-	cont "System!"
+	text "<PLAYER>は パソコンで"
+	line "さいぼうぶんり した！"
 	done
 
 BillsHouseG1PCText:
-	text "It's BILL's PC."
+	text "マサキの パソコンだ。"
 	done
 
 BillsHouseG1ThankYouText:
-	text "BILL: Yeehah!"
-	para "Thanks, bud! I"
-	line "owe you one!"
-	para "So, did you come"
-	line "to see my #MON"
-	cont "collection?"
-	para "You didn't?"
-	line "That's a bummer."
-	para "I've got to thank"
-	line "you... Oh here,"
-	cont "maybe this'll do."
+	text "マサキ：やったー！"
+	para "ありがとう あいぼう！"
+	line "おれい するぜ！"
+	para "ぼくの ポケモン"
+	line "コレクションを みに？"
+	para "ちがうのか…ざんねん。"
+	para "おれい を しないと…"
+	line "そうだ これ やるよ。"
 	done
 
 BillsHouseG1NoRoomText:
-	text "You've got too"
-	line "much stuff, bud!"
+	text "もちものがいっぱいだぜ"
+	line "あいぼう！"
 	done
 
 BillsHouseG1GoInsteadText:
-	text "That cruise ship,"
-	line "S.S.ANNE, is in"
-	cont "VERMILION CITY."
-	para "Its passengers"
-	line "are all trainers!"
-	para "They invited me"
-	line "to their party,"
-	cont "but I can't stand"
-	cont "fancy do's."
-	para "Why don't you go"
-	line "instead of me?"
+	text "ごうかきゃくせん の"
+	line "サントアンヌごうだよ。"
+	para "じょうきゃくは みんな"
+	line "トレーナー なんだ！"
+	para "パーティーに よばれた"
+	line "けど かしこまったのは"
+	cont "にがて なんだよね。"
+	para "かわりにいってきてよ！"
 	done
 BillsHouseEra1_MapEvents:
 	db 0, 0 ; filler

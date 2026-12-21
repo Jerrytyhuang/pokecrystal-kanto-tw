@@ -1,10 +1,10 @@
-	db "SUPERPOWER@" ; species name
-	dw 503, 2870 ; height, weight
+	db "かいりき@" ; species name
+	dw 16, 1300 ; height (dm), weight (hg)
 
-	db   "With four arms"
-	next "that react more"
-	next "quickly than it"
+	db   "4ほんのうでは"
+	next "あたまのかんがえより"
+	next "はやくうごいて"
 
-	page "can think, it can"
-	next "execute many"
-	next "punches at once.@"
+	page "いっしゅんのうちに"
+	next "なんぱつもの"
+	next "パンチをはなつ。@"

@@ -1,529 +1,452 @@
 BuenaPhoneMorningAnswerText:
-	text "Hi, this is BUENA…"
+	text "はい アオイ……"
 
-	para "Oh! Good morning,"
-	line "<PLAY_G>!"
+	para "あ！おはよう "
+	line "<PLAY_G>！"
 
-	para "I'm kind of foggy"
-	line "in the morning…"
+	para "あさってちょっと"
+	line "ぼーっとするの……"
 	done
 
 BuenaPhoneDayAnswerText:
-	text "Hi, this is BUENA…"
-	line "Oh! Hi, <PLAY_G>!"
+	text "はい アオイ……"
+	line "あ！やあ<PLAY_G>！"
 
-	para "Do you tune into"
-	line "BUENA's show?"
+	para "アオイのばんぐみ"
+	line "きいてくれてる？"
 	done
 
 BuenaPhoneMidnightAnswerText:
-	text "This is BUENA."
-	line "I can't come to"
+	text "アオイです。いまは"
+	line "でんわにでられません。"
 
-	para "the phone right"
-	line "now."
+	para "おはなししたいひとは"
+	line "ラジオの"
 
-	para "If you want to"
-	line "chat, tune into"
-
-	para "BUENA's PASSWORD"
-	line "on the radio and"
-
-	para "give me a call"
-	line "after midnight!"
+	para "アオイのあいことば"
+	line "をきいてからよなかに"
+	cont "でんわしてくださいね！"
 	done
 
 BuenaPhoneNiteAnswerText:
-	text "Hi, this is BUENA…"
-	line "Oh! Hi, <PLAY_G>!"
+	text "はい アオイ……"
+	line "あ！やあ<PLAY_G>！"
 
-	para "I just got off"
-	line "work. "
+	para "いまおわったところ。"
 
-	para "Let me tell you,"
-	line "I'm exhausted!"
+	para "もうクタクタだよ"
+	line "！"
 	done
 
 BuenaPhoneMorningText:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
+	text "<PLAY_G>！"
+	line "やあ アオイよ！"
 
-	para "I got up early, so"
-	line "I decided to call!"
+	para "きょうははやおきして"
+	line "でんわしたんだ！"
 	done
 
 BuenaPhoneDayText:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
+	text "<PLAY_G>！"
+	line "やあ アオイよ！"
 
-	para "I needed someone"
-	line "to chat with!"
+	para "だれかとおしゃべり"
+	line "したくてね！"
 	done
 
 BuenaPhoneMidnightText:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
+	text "<PLAY_G>！"
+	line "やあ アオイよ！"
 
-	para "I'm just on my"
-	line "break."
+	para "いまちょうど"
+	line "きゅうけいちゅうなの。"
 	done
 
 BuenaPhoneNiteText:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
+	text "<PLAY_G>！"
+	line "やあ アオイよ！"
 
-	para "I couldn't sleep,"
-	line "so I called you."
+	para "ねむれないから"
+	line "でんわしちゃった。"
 	done
 
 BuenaPhoneRocketText:
-	text "Oh. Hi, <PLAY_G>!"
+	text "あら <PLAY_G>！"
 
-	para "You are how?"
+	para "げんきしてるかい？"
 
-	para "Aiyee! This isn't"
-	line "the time for me to"
+	para "きゃあ！じょうだん"
+	line "をいってるばあいじゃ"
+	cont "ないのよ！"
 
-	para "be cracking silly"
-	line "gag greetings!"
+	para "ラジオとうがたいへん！"
 
-	para "The RADIO TOWER is"
-	line "in deep trouble!"
-
-	para "<PLAY_G>, you'd"
-	line "better be careful!"
+	para "<PLAY_G>も"
+	line "きをつけてね！"
 	done
 
 BuenaPhoneWentOutWithBenText:
-	text "The other day, I"
-	line "went out to eat"
+	text "せんじつディージェイセージと"
+	line "しょくじにいったの！"
+	cont "ステキでしょ？"
 
-	para "with DJ BEN!"
-	line "Isn't it great?"
+	para "ばんぐみのきょくが"
+	line "いいってほめられた！"
 
-	para "Not only that, he"
-	line "said the music on"
+	para "ああん！どうしたら"
+	line "いいのかなあ？"
 
-	para "my program is"
-	line "cool!"
-
-	para "Oh, wow! Like,"
-	line "what should I do?"
-
-	para "…Oops, I have to"
-	line "get ready for my"
-
-	para "show! I'll catch"
-	line "you later!"
+	para "……いけない！"
+	line "そろそろばんぐみだ！"
+	cont "またあとでね！"
 	done
 
 BuenaPhoneReceptionistText:
-	text "You know the"
-	line "receptionist at"
-	cont "the RADIO TOWER?"
+	text "ラジオとうのうけつけ"
+	line "のひとしってる？"
 
-	para "'Welcome,' is all"
-	line "she ever says."
+	para "ふだんはいつも"
+	line "いらっしゃいませだけ。"
 
-	para "But she's really"
-	line "the chattiest"
+	para "でもほんとうは"
+	line "ラジオとういちばんの"
+	cont "おしゃべりなのよ。"
 
-	para "person at the"
-	line "RADIO TOWER."
+	para "だからずっとがまん"
+	line "してるのねきっと。"
 
-	para "So she must be"
-	line "holding back."
+	para "ちょっとおもしろい"
+	line "ひみつでしょ？"
 
-	para "Isn't that fun to"
-	line "know?"
-
-	para "Catch you later!"
+	para "じゃあまたね！"
 	done
 
 BuenaPhoneLuckyNumberShowText:
-	text "Tell me, <PLAY_G>."
-	line "Have you ever won"
+	text "おしえて <PLAY_G>。"
+	line "ラッキーチャンネルで"
+	cont "あたったことある？"
 
-	para "a prize on the"
-	line "LUCKY NUMBER SHOW?"
+	para "しかいのひとがじぶん"
+	line "だけあたらないって"
 
-	para "REED moans that"
-	line "he's never won, so"
+	para "あたるまではぜったい"
+	line "やめないっていってた。"
 
-	para "he vows to keep"
-	line "the show on the"
-	cont "air till he does."
-
-	para "Let's chat again!"
+	para "またあとでね！"
 	done
 
 BuenaPhoneStressedFromWorkText:
-	text "You know, last"
-	line "night…"
+	text "あのね きのうの"
+	line "よるね……"
 
-	para "I was so stressed"
-	line "out from work, I"
+	para "ストレスでおかしを"
+	line "いっぱいたべちゃった！"
 
-	para "ate a ton of junk"
-	line "food!"
+	para "クルミとダイエット"
+	line "のやくそくしたのに…"
 
-	para "MARY and I have"
-	line "this deal about"
-	cont "losing weight…"
+	para "こまっちゃった……"
 
-	para "This won't do…"
+	para "え？たいじゅうは"
+	line "いくつかって？"
 
-	para "Huh? What's the"
-	line "weight?"
+	para "それはゼッタイ"
+	line "！"
 
-	para "This has to be a"
-	line "total secret!"
+	para "ひみつよ！"
 
-	para "MARY weighs…"
+	para "キャッ！ク クルミ！"
 
-	para "Aiyee! M-MARY!"
-
-	para "Uh… Um… I… Sorry,"
-	line "wrong number!"
+	para "え あの……ごめん"
+	line "まちがいでんわでした！"
 	done
 
 BuenaPhoneProfessorOakText:
-	text "Yesterday, PROF."
-	line "OAK was in the"
+	text "きのうオーキドはかせ"
+	line "がしゅうろくにきたの。"
 
-	para "studio to tape his"
-	line "show."
+	para "あたしからあいさつに"
+	line "いっちゃった。"
 
-	para "So I went over and"
-	line "introduced myself."
+	para "そしたらなんと！"
+	line "あたしのばんぐみを"
+	cont "！"
 
-	para "Get this--he tunes"
-	line "in to my program!"
+	para "きいてるんだって！"
+	line "あ！オーキドはかせが"
 
-	para "Oh! Here comes"
-	line "PROF.OAK again!"
+	para "またきたわ！"
+	line "もうすこしはなして"
 
-	para "I'm going to chat"
-	line "him up again!"
-
-	para "Catch you later!"
+	para "くるね！またね！"
 	done
 
 BuenaPhoneGotAColdText:
-	text "…Cough, cough!"
+	text "……ゴホン ゴホン！"
 
-	para "Uhm sorry uh got"
-	line "uh code dite now."
+	para "ごめんね かぜで"
+	line "はながつまってるの。"
 
-	para "Buh uma pro so uh"
-	line "hav to cover id ub"
+	para "でもプロだから"
+	line "ばんぐみではぜったい"
 
-	para "so no un notice"
-	line "while uhm on air."
+	para "わからないように"
+	line "ごまかさなくちゃ。"
 
-	para "Uh fidz muh voice"
-	line "now."
+	para "のどをととのえよう。"
+	line "。"
 
-	para "I'll catch you on"
-	line "the fly. This has"
-	cont "been BUENA!"
+	para "それではまたラジオで"
+	line "あおいがおとどけ！"
 	done
 
 BuenaPhoneRadioCardQuestionsText:
-	text "Hey, <PLAY_G>."
-	line "You won that RADIO"
+	text "やあ <PLAY_G>。"
+	line "うけつけのクイズに"
 
-	para "CARD by beating"
-	line "the quiz at the"
+	para "せいかいしてラジオ"
+	line "カードもらったでしょ？"
 
-	para "reception desk,"
-	line "didn't you?"
+	para "じつはそのもんだい"
+	line "あたしがだしたのよ！"
+	cont "！"
 
-	para "Guess what? I made"
-	line "up the questions!"
+	para "……もしかして"
+	line "かんたんだったかな？"
 
-	para "…Were they too"
-	line "easy for you?"
-
-	para "Well, let's chat"
-	line "again!"
+	para "じゃあまたね！"
 	done
 
 BuenaPhonePikachuFanClubText:
-	text "I'm elated that"
-	line "more people are"
+	text "あいことばのさんかが"
+	line "ふえてきてとっても"
+	cont "うれしいのよ。"
 
-	para "taking part in my"
-	line "PASSWORD show."
+	para "でもこのまえの"
+	line "ピカチュウのときは"
 
-	para "But when PIKACHU"
-	line "was the password,"
+	para "もう……ふう……"
+	line "たいへんだったわ。"
 
-	para "it was uh… whew…"
-	line "overwhelming."
+	para "クラブのひとたちが"
+	line "おしよせてきて"
 
-	para "FAN CLUB people"
-	line "came in out in"
+	para "ピカチュウ！って"
+	line "おおごえでさけぶの。"
 
-	para "droves, shouting"
-	line "'PIKACHU!' over"
+	para "ラジオをきいていた"
+	line "ひともびっくり"
+	cont "したでしょうね！"
 
-	para "and over. I mean,"
-	line "they were loud."
+	para "じゃあしごとに"
+	line "もどらなくちゃ！"
 
-	para "Anyone tuning in"
-	line "around then must"
-
-	para "have been shocked"
-	line "by the racket!"
-
-	para "Anyway, back to"
-	line "work for me!"
-
-	para "Let's chat again!"
+	para "またあとでね！"
 	done
 
 BuenaPhoneRadioTowerDirectorText:
-	text "Guess what?"
-	line "The RADIO TOWER's"
+	text "きいてよ！ラジオとう"
+	line "のきょくちょうって"
+	cont "テレビだいすきなの！"
 
-	para "DIRECTOR is a big"
-	line "fan of TV!"
+	para "このまえファッション"
+	line "ばんぐみでくろい"
+	cont "スーツがいいって。"
 
-	para "A while ago, a"
-	line "fashion show on TV"
+	para "そしたらまいにち"
+	line "くろいスーツばかり"
 
-	para "said that black"
-	line "suits were in."
+	para "きてるのよ。でも"
+	line "テレビずきなのは"
 
-	para "Now all he wears"
-	line "are black suits."
+	para "ひみつだから"
+	line "いわないでね！"
 
-	para "But it's a secret"
-	line "that our DIRECTOR"
+	para "あ！きょくちょうが"
+	line "こっちにくるわ！"
 
-	para "is a TV fan, so if"
-	line "you see him, don't"
-
-	para "you dare mention"
-	line "it!"
-
-	para "Oh! The DIRECTOR"
-	line "will be here soon!"
-
-	para "Later! Tune into"
-	line "my show!"
+	para "またね！ばんぐみ"
+	line "きいてね！"
 	done
 
 BuenaPhoneWhenDoYouRelaxText:
-	text "<PLAY_G>, tell me."
+	text "<PLAY_G> "
+	line "おしえてほしいな。"
 
-	para "When do you relax"
-	line "the most?"
+	para "いちばんリラックス"
+	line "するときっていつ？"
 
-	para "For me, it has to"
-	line "be in the studio"
+	para "あたしはばんぐみが"
+	line "おわったあとに"
 
-	para "right after my"
-	line "show, enjoying a"
+	para "スタジオでのんびり"
+	line "おちゃをのむとき。"
 
-	para "nice cup of tea."
-	line "It's so pleasant"
-
-	para "that it gradually"
-	line "makes me drowsy…"
+	para "とってもきもちよくて"
+	line "だんだんねむくなって"
+	cont "きちゃうんだよね……"
 
 	para "<……> <……> <……>"
 
-	para "<……> <……> <……>Zzz"
+	para "<……><……><……>すやすや"
 
-	para "Oops, I drifted"
-	line "off just thinking"
+	para "あっ！おもいだして"
+	line "たらねちゃった！"
 
-	para "about it! How, uh…"
-	line "embarrassing!"
+	para "もう……はずかしい"
+	line "ったら！"
 
-	para "Please forget this"
-	line "happened! Later!"
+	para "いまのはわすれてね！"
+	line "じゃあね！"
 	done
 
 BuenaPhoneStarterPokemonText:
-	text "<PLAY_G>, what was"
-	line "the first #MON"
-	cont "you ever caught?"
+	text "<PLAY_G> "
+	line "さいしょにつかまえた"
+	cont "ポケモンってなに？"
 
-	para "…Oh, really?"
+	para "……へえ そうなの？"
 
-	para "I've seen lots of"
-	line "#MON around,"
+	para "あたしいろいろな"
+	line "ポケモンをみたけど"
+	cont "つかまえたことないの。"
 
-	para "but I've never"
-	line "caught one."
+	para "こんどためそうかな。"
+	line "。"
 
-	para "I should give it a"
-	line "try sometime."
+	para "クルミがさいしょに"
+	line "つかまえたのが"
+	cont "スリープだって。"
 
-	para "Did you know that"
-	line "the first #MON"
+	para "なんだかイメージと"
+	line "ちがうでしょ？"
 
-	para "MARY caught was a"
-	line "DROWZEE?"
+	para "でもしごとちゅうに"
+	line "ねむくなっちゃうから"
 
-	para "Isn't that so out"
-	line "of character?"
+	para "ファンのニャースと"
+	line "こうかんしたんだって。"
 
-	para "But MARY's DROWZEE"
-	line "kept making her"
+	para "またポケモンの"
+	line "はなししようね！"
 
-	para "fall asleep on the"
-	line "job, so she traded"
-
-	para "with a fan for a"
-	line "MEOWTH."
-
-	para "Let's chat about"
-	line "#MON again!"
-
-	para "Bye-bye!"
+	para "バイバイ！"
 	done
 
 BuenaPhoneCompanyVacationText:
-	text "Guess what? All of"
-	line "us from the RADIO"
+	text "きいて！ラジオとう"
+	line "みんなでりょこうに"
 
-	para "TOWER are going on"
-	line "a company vacation"
+	para "いくんだけどばしょが"
+	line "シオンのラジオとう！"
+	cont "。"
 
-	para "to the RADIO TOWER"
-	line "in LAVENDER."
+	para "せっかくのおやすみに"
+	line "またべつのラジオとう"
+	cont "にいくなんてねえ？"
 
-	para "We're wasting our"
-	line "vacation on a trip"
+	para "うみにいきたかった！"
+	line "！"
 
-	para "to another RADIO"
-	line "TOWER?"
+	para "<PLAY_G> あたしの"
+	line "ぶんまでおもいきり"
+	cont "たのしんでね！"
 
-	para "I'd much rather go"
-	line "to the beach!"
-
-	para "<PLAY_G>, I hope"
-	line "you have enough"
-
-	para "fun for both of us"
-	line "on your journey!"
-
-	para "Bye-bye!"
+	para "バイバイ！"
 	done
 
 BuenaPhoneBenAndFernText:
-	text "Did you know…?"
+	text "しってる……？"
 
-	para "BEN and FERN talk"
-	line "on the phone for"
+	para "セージとツゲって"
+	line "よくでんわでなんじ"
 
-	para "hours about what"
-	line "#MON music they"
+	para "かんもなんようびに"
+	line "どんなきょくをながす"
+	cont "かそうだんしてるの。"
 
-	para "should play on"
-	line "different days of"
-	cont "the week."
+	para "このまえセージが"
+	line "ツゲのラップに"
+	cont "うつっちゃってね。"
 
-	para "One time, FERN's"
-	line "rapping style kind"
+	para "しばらくへんてこな"
+	line "ダジャレっぽい"
 
-	para "of rubbed off on"
-	line "BEN weirdly."
+	para "ラップばかりうたって"
+	line "てたいへんだったわ。"
 
-	para "So we ended up"
-	line "enduring BEN's"
-
-	para "silly, chilly, a"
-	line "willy-nilly jive-"
-	cont "talking shtick for"
-	cont "a while."
-
-	para "Let's chat again!"
+	para "またあとでね！"
 	done
 
 BuenaPhoneGoingShoppingText:
-	text "I'm going shopping"
-	line "with MARY and LILY"
-	cont "soon."
+	text "こんどクルミとリリス"
+	line "といっしょに"
+	cont "かいものにいくんだ。"
 
-	para "It'll be great if"
-	line "GOLDENROD DEPT."
+	para "ちょうどコガネの"
+	line "バーゲンだったら"
+	cont "いいのになあ……"
 
-	para "STORE has a sale"
-	line "on when we go…"
+	para "<PLAY_G>もこんど"
+	line "いっしょにいこうよ！"
+	cont "！"
 
-	para "<PLAY_G>, maybe we"
-	line "can hook up too!"
-
-	para "Catch you later!"
+	para "じゃあまたね！"
 	done
 
 BuenaPhoneFavoriteSlotMachineAnswerText:
-	text "I'm thinking of"
-	line "going to the GAME"
-
-	para "CORNER tomorrow."
-	line "It's been a while."
+	text "あしたゲームコーナー"
+	line "にあそびにいくの。"
+	cont "ひさしぶりなのよね。"
 
 if DEF(_CRYSTAL_AU)
-	para "Some machines pays"
-	line "out a lot."
+	para "あたりやすいだいも"
+	line "あるんだって。"
 else
-	para "You see, I have my"
-	line "favorite machine…"
+	para "じつはおきにいりの"
+	line "だいがあるんだ……"
 
-	para "It pays out a lot,"
-	line "I kid you not!"
+	para "ほんとうにあたりが"
+	line "よくでるのよ！"
 endc
 
-	para "Huh? Nuh-uh, it's"
-	line "my secret!"
+	para "え？ダメダメ "
+	line "ひみつなんだから！"
 
-	para "You have to find"
-	line "it yourself!"
+	para "じぶんでさがしてね！"
+	line "！"
 
-	para "Catch you later!"
+	para "じゃあまたね！"
 	done
 
 BuenaPhonePokegearAnswerText:
-	text "Hey, <PLAY_G>. You"
-	line "use your #GEAR"
+	text "やあ<PLAY_G>。"
+	line "いつもポケギアで"
+	cont "ラジオきいてるよね？"
 
-	para "to listen to the"
-	line "radio, right?"
+	para "ポケギアはちずも"
+	line "みられるんだって"
+	cont "きいたわ。"
 
-	para "I heard that you"
-	line "can even display"
+	para "あたしほうこうおんち"
+	line "だからポケギアが"
+	cont "あるとべんりだなあ…"
 
-	para "town maps with"
-	line "#GEAR."
-
-	para "I have a bad sense"
-	line "of direction, so"
-
-	para "#GEAR would be"
-	line "handy…"
-
-	para "Anyway, thanks for"
-	line "calling! Later!"
+	para "でんわありがとう！"
+	line "バイバイ！"
 	done
 
 BuenaPhoneCoopedUpInRadioTowerAnswerText:
-	text "Is it sunny"
-	line "outside today?"
+	text "きょうのそとは"
+	line "はれてるのかな？"
 
-	para "When you're cooped"
-	line "up in the RADIO"
+	para "いつもラジオとうの"
+	line "なかにいるから"
 
-	para "TOWER as much as I"
-	line "am, you lose touch"
+	para "そとのことがよく"
+	line "わからないのよね。"
+	cont "。"
 
-	para "with the outside."
-	line "It can be boring."
-
-	para "Please call again!"
+	para "またでんわしてね！"
+	line "！"
 	done

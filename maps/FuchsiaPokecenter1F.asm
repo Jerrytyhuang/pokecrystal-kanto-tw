@@ -59,31 +59,27 @@ FuchsiaPokecenter1FJanineImpersonatorSpinMovement:
 	step_end
 
 FuchsiaPokecenter1FCooltrainerMText:
-	text "Hey! You have a"
-	line "brand new kind of"
-	cont "#DEX."
+	text "おっ そのずかん"
+	line "あたらしいタイプだな。"
 
-	para "Did PROF.OAK give"
-	line "that to you?"
+	para "オーキドはかせに"
+	line "もらったのかい？"
 	done
 
 FuchsiaPokecenter1FCooltrainerFText:
-	text "I got quite a"
-	line "shock at the GYM."
-
-	para "There were all"
-	line "these girls who"
-	cont "looked identical."
+	text "ジムにいったら"
+	line "おなじかおのおんなのこが"
+	cont "いっぱいいたわ。"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText1:
-	text "I'm JANINE! Hocus-"
-	line "pocus… Poof!"
+	text "あたしアンズ！へんしん！"
+	line "ぐるぐる……ドロン！"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText2:
-	text "See? I look just"
-	line "like her now!"
+	text "ほら！かのじょと"
+	line "そっくりでしょ？"
 	done
 
 FuchsiaPokecenter1F_MapEvents:

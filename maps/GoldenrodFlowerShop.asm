@@ -83,75 +83,57 @@ FlowerShopRadio: ; unreferenced
 	jumpstd Radio2Script
 
 GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
-	text "Have you seen that"
-	line "wiggly tree that's"
-
-	para "growing on ROUTE"
-	line "36?"
-
-	para "My little sister"
-	line "got all excited"
-
-	para "and went to see"
-	line "it…"
-
-	para "I'm worried… Isn't"
-	line "it dangerous?"
+	text "36ばんどうろの"
+	line "うごくふしぎなきを"
+	cont "みたことある？"
+	para "いもうとったらきいてすぐ"
+	line "みにいっちゃって……"
+	para "こころはいだわ……あぶなく"
+	line "ないのかしら？"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "Do you want to"
-	line "borrow the water"
-
-	para "bottle too?"
-	line "I don't want you"
-
-	para "doing anything"
-	line "dangerous with it."
+	text "じょうろかりたいの？"
+	line "あぶないことには"
+	cont "つかってほしくないな。"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "Oh, you're better"
-	line "than WHITNEY…"
-
-	para "You'll be OK,"
-	line "then. Here's the"
-	cont "SQUIRTBOTTLE!"
+	text "あら アカネちゃんに"
+	line "かったのね……"
+	para "それならやすこころだわ。"
+	line "ゼニガメじょうろを"
+	cont "かしてあげるね！"
 	done
 
 GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
-	text "Don't do anything"
-	line "too dangerous!"
+	text "あぶないことは"
+	line "しないでね！"
 	done
 
 GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText:
-	text "Lalala lalalala."
-	line "Have plenty of"
-	cont "water, my lovely!"
+	text "ラララ ララララ。"
+	line "おみずたくさんのんでね"
+	cont "かわいいおはなたち！"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "When I told my sis"
-	line "about the jiggly"
-
-	para "tree, she told me"
-	line "it's dangerous."
-
-	para "If I beat WHITNEY,"
-	line "I wonder if she'll"
-
-	para "lend me her water"
-	line "bottle…"
+	text "おあねちゃんにきのこと"
+	line "はなしたらあぶないって"
+	cont "いわれたの。"
+	para "アカネちゃんにかてば"
+	line "じょうろをかして"
+	cont "くれるかな……"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "Wow, you beat"
-	line "WHITNEY? Cool!"
+	text "えっ アカネちゃんに"
+	line "かったの？すごい！"
 	done
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
-	text "So it really was a"
-	line "#MON!"
+	text "あれほんとうに"
+	line "ポケモンだったんだ！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

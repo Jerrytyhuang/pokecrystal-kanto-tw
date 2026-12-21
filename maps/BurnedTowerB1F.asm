@@ -191,46 +191,38 @@ BurnedTowerB1FEusineMovement1:
 	step_end
 
 BurnedTowerB1FEusineText:
-	text "EUSINE: I dug a"
-	line "hole here, too…"
+	text "ミナキ:わたしも"
+	line "あなからおりてきた……"
 
-	para "I was shocked!"
+	para "おどろいたぞ！"
 
-	para "SUICUNE raced by"
-	line "like a blur, right"
+	para "スイクンがめのまえを"
+	line "しつかぜのように"
+	cont "はしりぬけていった！"
 
-	para "in front of my"
-	line "eyes!"
+	para "10ねんもおいつづけた"
+	line "スイクンをとうとう"
+	cont "このめでみたぞ。"
 
-	para "For ten years I"
-	line "chased SUICUNE,"
+	para "むねがいっぱいだ！"
 
-	para "and I finally got"
-	line "to see it."
+	para "<PLAYER> みんな"
+	line "きみのおかげだ！"
 
-	para "I'm all choked up!"
+	para "ありがとう！"
 
-	para "<PLAYER>, I owe"
-	line "this all to you!"
+	para "エンジュのでんせつの"
+	line "ポケモンはえらばれた"
+	cont "にんげんをちかづけて"
+	cont "ためすらしい。"
 
-	para "Thank you!"
+	para "わたしはスイクンの"
+	line "あとをおってみるよ。"
 
-	para "I heard that the"
-	line "legendary #MON"
+	para "<PLAYER> また"
+	line "いつかあおう！"
 
-	para "of ECRUTEAK test"
-	line "chosen humans by"
-
-	para "allowing them to"
-	line "get close."
-
-	para "I'm going to track"
-	line "SUICUNE."
-
-	para "<PLAYER>, let's"
-	line "meet again!"
-
-	para "Farewell!"
+	para "では さらばだ！"
 	done
 
 BurnedTowerB1F_MapEvents:

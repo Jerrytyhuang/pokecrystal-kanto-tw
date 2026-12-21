@@ -1,10 +1,10 @@
-	db "WOOL@" ; species name
-	dw 200, 170 ; height, weight
+	db "わたげ@" ; species name
+	dw 6, 78 ; height (dm), weight (hg)
 
-	db   "It stores lots of"
-	next "air in its soft"
-	next "fur, allowing it"
+	db   "ふわふわのたいもうに"
+	next "たくさんのくうきを"
+	next "ためこむので"
 
-	page "to stay cool in"
-	next "summer and warm"
-	next "in winter.@"
+	page "あついなつはすずしく"
+	next "さむいふゆも"
+	next "あったかなのだ。@"

@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 200, 170 ; height, weight
+	db "ようせい@" ; species name
+	dw 6, 75 ; height (dm), weight (hg)
 
-	db   "Though rarely"
-	next "seen, it becomes"
-	next "easier to spot,"
+	db   "ふだんはめったに"
+	next "みつからないのに"
+	next "まんげつのよるは"
 
-	page "for some reason,"
-	next "on the night of a "
-	next "full moon.@"
+	page "なぜかあつまってきて"
+	next "みつけやすくなる"
+	next "ふしぎなポケモン。@"

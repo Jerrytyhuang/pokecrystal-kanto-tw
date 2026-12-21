@@ -1,67 +1,63 @@
 GinaAskNumber1Text:
-	text "Whenever I see a"
-	line "strong trainer, I"
+	text "つよい トレーナーを"
+	line "みると おうえん"
+	cont "したく なるの。"
 
-	para "want to be their"
-	line "cheerleader."
+	para "さんぽの ときに"
+	line "どうぐを ひろうの。"
 
-	para "When I'm on my"
-	line "walk, I sometimes"
-	cont "pick up items."
+	para "なにか ひろったら"
+	line "きみに あげるよ！"
 
-	para "If I get anything,"
-	line "you can have it!"
+	para "でんわばんごうを"
+	line "おしえて くれる？"
 
-	para "Want to give me"
-	line "your number?"
-
-	para "I'll call as soon"
-	line "as I get anything."
+	para "ひろったら すぐに"
+	line "でんわ するから。"
 	done
 
 GinaAskNumber2Text:
-	text "If I find an item,"
-	line "you can have it!"
+	text "どうぐを ひろったら"
+	line "きみに あげるよ！"
 
-	para "Want to give me"
-	line "your number?"
+	para "でんわばんごうを"
+	line "おしえて くれる？"
 	done
 
 GinaNumberAcceptedText:
-	text "I'll call as soon"
-	line "as I get anything!"
+	text "ひろったら すぐに"
+	line "でんわ するから！"
 	done
 
 GinaNumberDeclinedText:
-	text "Is that so? Well,"
-	line "I'll still be"
-	cont "rooting for you!"
+	text "そう？ いいよ "
+	line "ずっと おうえん"
+	cont "してる からね！"
 	done
 
 GinaPhoneFullText:
-	text "But your phone is"
-	line "all filled up!"
+	text "でも でんわちょうが"
+	line "いっぱい だよ！"
 	done
 
 GinaRematchText:
-	text "I've been waiting!"
+	text "まってた よ！"
 
-	para "I've gotten a bit"
-	line "better at this!"
+	para "まえより うまく"
+	line "なったんだ から！"
 	done
 
 GinaGiftText:
-	text "So you're finally"
-	line "here!"
+	text "やっと きたね！"
 
-	para "I think this will"
-	line "make you happy."
+	para "きっと よろこぶと"
+	line "おもう よ。"
 	done
 
 GinaPackFullText:
-	text "Your PACK looks"
-	line "completely full."
+	text "リュックが いっぱい"
+	line "みたい だね。"
 
-	para "I'll have to hold"
-	line "on to this."
+	para "あずかって おくね。"
+	line "。"
 	done

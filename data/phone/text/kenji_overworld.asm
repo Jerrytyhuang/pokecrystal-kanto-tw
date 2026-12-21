@@ -1,67 +1,61 @@
 KenjiAskNumber1Text:
-	text "Our battle was"
-	line "remarkable!"
+	text "さっきのしょうぶは"
+	line "みごとだったぞ！"
 
-	para "I wish for some-"
-	line "thing to remember"
-	cont "you by!"
+	para "おまえのことを"
+	line "わすれたくない！"
 
-	para "Perhaps your phone"
-	line "number will do?"
+	para "でんわばんごうでも"
+	line "こうかんするか？"
 
-	para "My training makes"
-	line "it impossible to"
-	cont "chat much, but…"
+	para "しゅぎょうちゅうだから"
+	line "たくさんはなせないが…"
 	done
 
 KenjiAskNumber2Text:
-	text "My training makes"
-	line "chatting tough,"
-
-	para "but will you take"
-	line "down my number?"
+	text "しゅぎょうでいそがしい"
+	line "がおれのばんごうを"
+	cont "おぼえておくか？"
 	done
 
 KenjiNumberAcceptedText:
-	text "I must train"
-	line "harder to become"
-	cont "the mightiest!"
+	text "もっとしゅぎょうして"
+	line "さいきょうのからておう"
+	cont "をめざすぞ！"
 	done
 
 KenjiNumberDeclinedText:
-	text "If you decide you"
-	line "want my number,"
-	cont "come see me."
+	text "きがかわったらまた"
+	line "おれのところに"
+	cont "こえをかけろよ。"
 	done
 
 KenjiPhoneFullText:
-	text "Your phone appears"
-	line "to be full."
+	text "でんわちょうが"
+	line "いっぱいみたいだな。"
 
-	para "Come back later!"
+	para "またあとできな！"
 	done
 
 KenjiGiftText:
-	text "I wish to thank"
-	line "you, <PLAYER>!"
+	text "<PLAYER> おれいを"
+	line "いいたかったんだ！"
 
-	para "I've been training"
-	line "all alone…"
+	para "ずっとひとりきりで"
+	line "しゅぎょうしていた……"
 
-	para "I was happy that"
-	line "you cared to call…"
+	para "わざわざでんわを"
+	line "くれてほんとうに"
+	cont "うれしかったぞ……"
 
-	para "I want you to have"
-	line "this!"
+	para "これをうけとってくれ！"
 	done
 
 KenjiPackFullText:
-	text "Your strength will"
-	line "not let you carry"
+	text "おまえのもちものが"
+	line "いっぱいみたいだな！"
 
-	para "another thing!"
-	line "I will hold this"
-
-	para "till you lighten"
-	line "your PACK!"
+	para "あけてくるまでは"
+	line "おれがあずかって"
+	cont "おいてやるぞ！"
 	done

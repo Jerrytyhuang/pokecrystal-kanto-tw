@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
-	dw 100, 40 ; height, weight
+	db "ことり@" ; species name
+	dw 3, 20 ; height (dm), weight (hg)
 
-	db   "To protect its"
-	next "territory, it"
-	next "flies around"
+	db   "じぶんのなわばりをまもる"
+	next "ため やすむことなく"
+	next "そらをとびまわりながら"
 
-	page "ceaselessly,"
-	next "making high-"
-	next "pitched cries.@"
+	page "かんだかくするどいこえで"
+	next "あたりになきひびかせて"
+	next "けいかいしている。@"

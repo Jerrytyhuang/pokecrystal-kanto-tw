@@ -33,62 +33,61 @@ Route18G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute18G1ASeenText:
-	text "I always check"
-	line "every grassy area"
-	cont "for new #MON."
+	text "くさむらはぜんぶ"
+	line "しらべてあたらしい"
+	cont "ポケモンをさがすんだ。"
 	done
 
 TrainerRoute18G1ABeatenText:
-	text "Tch!"
+	text "ちぇっ！"
 	done
 
 TrainerRoute18G1AAfterText:
-	text "I wish I had a"
-	line "BIKE!"
+	text "じてんしゃが"
+	line "ほしいな！"
 	done
 
 TrainerRoute18G1BSeenText:
-	text "Kurukkoo!"
-	line "How do you like"
-	cont "my bird call?"
+	text "クルックー！"
+	line "とりのまね"
+	cont "うまいだろ？"
 	done
 
 TrainerRoute18G1BBeatenText:
-	text "I"
-	line "had to bug you!"
+	text "うるさかった"
+	line "かな！"
 	done
 
 TrainerRoute18G1BAfterText:
-	text "I also collect sea"
-	line "#MON on"
-	cont "weekends!"
+	text "しゅうまつはうみの"
+	line "ポケモンも"
+	cont "あつめてるんだ！"
 	done
 
 TrainerRoute18G1CSeenText:
-	text "This is my turf!"
-	line "Get out of here!"
+	text "ここはぼくのばしょだ！"
+	line "でてけ！"
 	done
 
 TrainerRoute18G1CBeatenText:
-	text "Darn!"
+	text "くそっ！"
 	done
 
 TrainerRoute18G1CAfterText:
-	text "This is my fave"
-	line "#MON hunting"
-	cont "area!"
+	text "ここはぼくのおきに"
+	line "いりのポケモン"
+	cont "ポイントなんだ！"
 	done
 
 Route18G1SignText:
-	text "ROUTE 18"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "１８ばんどうろ"
+	line "タマムシーセキチク"
 	done
 
 Route18G1CyclingRoadSignText:
-	text "CYCLING ROAD"
-	line "No pedestrians"
-	cont "permitted!"
+	text "サイクリングロード"
+	line "ほこうしゃは"
+	cont "つうこうきんし！"
 	done
 Route18Gen1_MapEvents:
 	db 0, 0 ; filler

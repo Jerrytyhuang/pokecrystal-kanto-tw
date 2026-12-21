@@ -19,14 +19,14 @@ CinnabarMartG1ScientistScript:
 	jumptextfaceplayer CinnabarMartG1ScientistScriptText
 
 CinnabarMartG1SilphWorkerFScriptText:
-	text "Don't they have X"
-	line "ATTACK? It's good"
-	cont "for battles!"
+	text "プラスパワーは"
+	line "うっていないのかな？"
+	cont "しょうぶで べんりだよ！"
 	done
 
 CinnabarMartG1ScientistScriptText:
-	text "It never hurts to"
-	line "have extra items!"
+	text "どうぐは おおめに"
+	line "もってて そんはないぞ！"
 	done
 CinnabarMartGen1_MapEvents:
 	db 0, 0 ; filler

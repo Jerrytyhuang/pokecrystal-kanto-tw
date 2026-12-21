@@ -70,35 +70,35 @@ Route6GateG1TryDrinkScript:
 
 
 Route6GateG1ParchedText:
-	text "Whoa, boy! I'm"
-	line "parched!"
-	para "... Huh? I can"
-	line "have this drink?"
-	cont "Gee, thanks!"
+	text "やあボウズ！"
+	line "のどがカラカラだよ！"
+	para "……"
+	line "えっ？そののみもの"
+	cont "くれるのか？"
+	cont "うわあ ありがとう！"
 	done
 
 Route6GateG1GoThroughText:
-	text "...Glug, glug..."
-	para "...Gulp..."
-	para "If you want to go"
-	line "to SAFFRON CITY..."
-	para "...You can go on"
-	line "through. I'll"
-	cont "share this with"
-	cont "the other guards!"
+	text "……ゴクッ ゴクッ…"
+	para "……ゴクン……"
+	para "ヤマブキシティへ"
+	line "いきたいなら……"
+	para "……かよっていいぞ。"
+	line "ほかのけいびいんにも"
+	cont "わけてやるよ！"
 	done
 
 Route6GateG1ThanksText:
-	text "Hi, thanks for the"
-	line "cool drinks!"
+	text "やあ つめたいのみもの"
+	line "ありがとうな！"
 	done
 
 Route6GateG1ThirstyText:
-	text "I'm on guard duty."
-	para "Gee, I'm thirsty,"
-	line "though!"
-	para "Oh, wait there,"
-	line "the road's closed."
+	text "けいびちゅうなんだ。"
+	para "でものどがかわくぜ！"
+	para "おい ちょっとまて"
+	line "このさきは"
+	cont "つうこうとめだ。"
 	done
 Route6SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

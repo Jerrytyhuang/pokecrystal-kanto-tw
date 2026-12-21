@@ -1,10 +1,10 @@
-	db "FIVE STAR@" ; species name
-	dw 407, 780 ; height, weight
+	db "いつつぼし@" ; species name
+	dw 14, 356 ; height (dm), weight (hg)
 
-	db   "In the daytime"
-	next "when it gets warm,"
-	next "it curls up inside"
+	db   "ひるまあたたかくなると"
+	next "おおきなはっぱに"
+	next "くるまって"
 
-	page "a big leaf and"
-	next "drifts off into"
-	next "a deep slumber.@"
+	page "きもちよさそうに"
+	next "ぐっすりと"
+	next "ねむっているのだ。@"

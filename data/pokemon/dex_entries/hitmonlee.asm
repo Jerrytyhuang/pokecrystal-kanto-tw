@@ -1,10 +1,10 @@
-	db "KICKING@" ; species name
-	dw 411, 1100 ; height, weight
+	db "キック@" ; species name
+	dw 15, 498 ; height (dm), weight (hg)
 
-	db   "It is also called"
-	next "the Kick Master."
-	next "It uses its"
+	db   "キックのおにとも"
+	next "よばれている。"
+	next "じゆうにのびちぢみ"
 
-	page "elastic legs to"
-	next "execute every"
-	next "known kick.@"
+	page "するあしをつかい"
+	next "あらゆるキックを"
+	next "くりだすのだ。@"

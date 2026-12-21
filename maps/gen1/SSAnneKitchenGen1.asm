@@ -41,67 +41,63 @@ SSAnneKitchenG1Cook6Script:
 	jumptextfaceplayer SSAnneKitchenG1Cook6ScriptText
 
 SSAnneKitchenG1Cook1ScriptText:
-	text "You, mon petit!"
-	line "We're busy here!"
-	cont "Out of the way!"
+	text "おい ぼうず！"
+	line "いまいそがしいんだ！"
+	cont "じゃまするなよ！"
 	done
 
 SSAnneKitchenG1Cook2ScriptText:
-	text "I saw an odd ball"
-	line "in the trash."
+	text "ごみばこのなかにへんな"
+	line "ボールをみつけたぜ。"
 	done
 
 SSAnneKitchenG1Cook3ScriptText:
-	text "I'm so busy I'm"
-	line "getting dizzy!"
+	text "いそがしくてめが"
+	line "まわりそうだ！"
 	done
 
 SSAnneKitchenG1Cook4ScriptText:
-	text "Hum-de-hum-de-"
-	line "ho..."
-	para "I peel spuds"
-	line "every day!"
-	cont "Hum-hum..."
+	text "フンフンーフンフンー"
+	para "まいにちイモのかわむきさ"
+	line "！"
+	cont "フンフン……"
 	done
 
 SSAnneKitchenG1Cook5ScriptText:
-	text "Did you hear about"
-	line "SNORLAX?"
-	para "All it does is"
-	line "eat and sleep!"
+	text "カビゴンをしってるか？"
+	para "いちにちちゅうたべてはねる"
+	line "だけなんだぜ！"
 	done
 
 SSAnneKitchenG1Cook6ScriptText:
-	text "Snivel...Sniff..."
-	para "I only get to"
-	line "peel onions..."
-	cont "Snivel..."
+	text "グスン……グスン……"
+	para "まいにちタマネギばかり"
+	line "きらされてるんだ……"
+	cont "グスン……"
 	done
 
 SSAnneKitchenG1ChefText:
-	text "Er-hem! Indeed I"
-	line "am le CHEF!"
-	para "Le main course is"
-	line "..."
+	text "コホン！わたくしがここの"
+	line "シェフなのだ！"
+	para "きょうのメインは……"
 	done
 
 SSAnneKitchenG1SalmonText:
-	text "Salade de Salmon!"
-	para "Les guests may"
-	line "gripe it's fish"
-	cont "again, however!"
+	text "サーモンサラダ！"
+	para "またさかなかときゃくがもんくを"
+	line "いいそうだな！"
 	done
 
 SSAnneKitchenG1EelsText:
-	text "Eels au Barbecue!"
-	para "Les guests will"
-	line "mutiny, I fear."
+	text "うなぎのかばやき！"
+	para "きゃくがぼうどうをおこすかも"
+	line "しれんぞ。"
 	done
 
 SSAnneKitchenG1BeefText:
-	text "Prime Beef Steak!"
-	para "But, have I enough"
-	line "fillets du beef?"
+	text "ごくじょうステーキ！"
+	para "だがぎゅうにくのざいこは"
+	line "あしりるかのう？"
 	done
 SSAnneKitchenGen1_MapEvents:
 	db 0, 0 ; filler

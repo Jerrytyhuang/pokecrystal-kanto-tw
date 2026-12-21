@@ -13,38 +13,32 @@ CeladonMansion2FBookshelf:
 	jumpstd DifficultBookshelfScript
 
 CeladonMansion2FComputerText:
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER>は"
+	line "パソコンをつけた。"
 
-	para "…"
+	para "……"
 
-	para "Someone was in the"
-	line "middle of compos-"
-	cont "ing an e-mail."
+	para "だれかがメールを"
+	line "かきかけている。"
 
-	para "…I hope you'll"
-	line "come visit KANTO."
+	para "……カントーにも"
+	line "ぜひきてほしい。"
 
-	para "I think you'll be"
-	line "surprised at how"
+	para "すっかりようすが"
+	line "かわっておどろくぞ。"
 
-	para "much things have"
-	line "changed here."
+	para "ジョウトにはいない"
+	line "ポケモンにも"
+	cont "たくさんあえるよ。"
 
-	para "You'll also see"
-	line "many #MON that"
+	para "プロデューサーへ"
 
-	para "aren't native to"
-	line "JOHTO."
-
-	para "To the PRODUCER"
-
-	para "…"
+	para "……"
 	done
 
 CeladonMansion2FMeetingRoomSignText:
-	text "GAME FREAK"
-	line "MEETING ROOM"
+	text "ゲーム エフアールイーエーケー"
+	line "かいぎしつ"
 	done
 
 CeladonMansion2F_MapEvents:

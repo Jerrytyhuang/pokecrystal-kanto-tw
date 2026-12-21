@@ -77,55 +77,53 @@ SSAnne2FG1WaiterScript:
 
 
 SSAnne2FG1WaiterScriptText:
-	text "This ship, she is"
-	line "a luxury liner"
-	cont "for trainers!"
-	para "At every port, we"
-	line "hold parties with"
-	cont "invited trainers!"
+	text "このふねはトレーナー"
+	line "せんようのごうかきゃくふね"
+	cont "なんだよ！"
+	para "よりみなとするたびに"
+	line "トレーナーをまねいて"
+	cont "パーティーをひらくのさ！"
 	done
 
 SSAnne2FG1RivalText:
-	text "<RIVAL>: Bonjour!"
-	line "<PLAYER>!"
-	para "Imagine seeing"
-	line "you here!"
-	para "<PLAYER>, were you"
-	line "really invited?"
-	para "So how's your"
-	line "#DEX coming?"
-	para "I already caught"
-	line "40 kinds, pal!"
-	para "Different kinds"
-	line "are everywhere!"
-	para "Crawl around in"
-	line "grassy areas!"
+	text "<RIVAL>「ボンジュール！"
+	line "<PLAYER>！"
+	para "こんなところであうとは"
+	line "おもわなかったぜ！"
+	para "<PLAYER> ほんとうに"
+	line "しょうたいされたのか？"
+	para "ずかんのほうは"
+	line "どれくらいすすんだ？"
+	para "おれはもう40しゅだぜ！"
+	para "いろんなばしょに"
+	line "ポケモンはいるんだぜ！"
+	para "くさむらをもっと"
+	line "さがしてみろよな！」"
 	done
 
 SSAnne2FG1RivalWinText:
-	text "Humph!"
-	para "At least you're"
-	line "raising your"
-	cont "#MON!"
+	text "ふんっ！"
+	para "ちゃんとそだててるのは"
+	line "みとめてやるよ！"
 	prompt
 
 SSAnne2FG1RivalLossText:
-	text "<PLAYER>! What are"
-	line "you, seasick?"
-	para "You should shape"
-	line "up, pal!"
+	text "<PLAYER>！どうした"
+	line " "
+	cont "ふねよいでもしたか？"
+	para "しっかりしろよな！"
 	prompt
 
 SSAnne2FG1RivalCutText:
-	text "<RIVAL>: I heard"
-	line "there was a CUT"
-	cont "master on board."
-	para "But, he was just a"
-	line "seasick, old man!"
-	para "But, CUT itself is"
-	line "really useful!"
-	para "You should go see"
-	line "him! Smell ya!"
+	text "<RIVAL>「このふねに"
+	line "いあいきりのたつじんが"
+	cont "いるってきいたんだ。"
+	para "いってみたらただの"
+	line "ふねよいじじいだった！"
+	para "でもいあいぎりみずからだは"
+	line "すごくべんりだぜ！"
+	para "おまえもいってみろよ！"
+	line "じゃあな！」"
 	done
 SSAnne2FGen1_MapEvents:
 	db 0, 0 ; filler
