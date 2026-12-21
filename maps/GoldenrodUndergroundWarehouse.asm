@@ -116,7 +116,7 @@ GruntM24AfterBattleText:
 
 GruntM14SeenText:
 	text "とおさないぞ！"
-	para "てきならこどもでも"
+	para "てきなら子供でも"
 	line "ようしゃしないぞ！"
 	cont "いくぞ！"
 	done
@@ -143,12 +143,12 @@ GruntM15BeatenText:
 	done
 
 GruntM15AfterBattleText:
-	text "ヘヘヘ！いいしょうぶ"
+	text "ヘヘヘ！いい勝負"
 	line "だったな！わすれんぞ！"
 	done
 
 DirectorIntroText:
-	text "きょくちょう：だれだ？"
+	text "きょくちょう:だれだ？"
 	line "助けにきてくれたのか？"
 	para "ありがとう！"
 	para "そうだ、ラジオとうは"
@@ -159,18 +159,18 @@ DirectorIntroText:
 	done
 
 DirectorCardKeyText:
-	text "きょくちょう：これで"
-	line "3階の扉がひらく。"
+	text "きょくちょう:これで"
+	line "3階のとびらがひらく。"
 	done
 
 DirectorAfterText:
 	text "どうかたのんだぞ。"
-	para "電波塔をうばわれたら"
+	para "電波とうをうばわれたら"
 	line "なにがおこるか"
 	cont "わからない！"
 	para "とくしゅなでんぱで"
 	line "ポケモンをあやつるかも"
-	para "たのめるのは君だけだ。"
+	para "たのめるのはきみだけだ。"
 	para "ラジオとうとぜんこくの"
 	line "ポケモンをすくって！"
 	done

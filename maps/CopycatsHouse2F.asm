@@ -199,34 +199,34 @@ CopycatSpinAroundMovementData:
 	step_end
 
 CopycatText_Male_1:
-	text "<PLAYER>：やあ！"
+	text "<PLAYER>:やあ！"
 	line "ポケモン好きかい？"
 
-	para "<PLAYER>：いや、"
+	para "<PLAYER>:いや、"
 	line "ぼくが聞いたんだよ。"
 
-	para "<PLAYER>：えっ？"
+	para "<PLAYER>:えっ？"
 	line "変な人だなあ！"
 	done
 
 CopycatText_QuickMimicking:
-	text "モノマネ娘：ん？"
+	text "モノマネむすめ:ん？"
 	line "真似をやめろって？"
 
 	para "でもこれが一番の"
-	line "趣味なんだもん！"
+	line "しゅみなんだもん！"
 	done
 
 CopycatText_Male_2:
-	text "<PLAYER>：やあ！"
+	text "<PLAYER>:やあ！"
 	line "ピッピ人形を"
 	cont "無くしたんだって？"
 
-	para "<PLAYER>：見つけたら"
+	para "<PLAYER>:見つけたら"
 	line "リニアパスを"
 	cont "くれるの？"
 
-	para "<PLAYER>：探して"
+	para "<PLAYER>:探して"
 	line "きてあげるよ。"
 
 	para "クチバへ行ったときに"
@@ -235,24 +235,24 @@ CopycatText_Male_2:
 	done
 
 CopycatText_Worried:
-	text "モノマネ娘：えっ？"
+	text "モノマネむすめ:えっ？"
 
 	para "人のやること勝手に"
 	line "決めちゃダメって？"
 
 	para "でも心配なの…"
-	line "もし誰かに拾われたら"
+	line "もしだれかに拾われたら"
 	cont "どうしよう？"
 	done
 
 CopycatText_GiveDoll:
-	text "モノマネ娘：やった！"
+	text "モノマネむすめ:やった！"
 	line "これこそ私の"
 	cont "ピッピ人形よ！"
 
-	para "右足の縫い目が"
+	para "右足のぬいめが"
 	line "その確かな"
-	cont "証拠なの！"
+	cont "しょうこなの！"
 	done
 
 CopycatText_GivePass:
@@ -262,51 +262,51 @@ CopycatText_GivePass:
 	done
 
 CopycatText_ExplainPass:
-	text "モノマネ娘：それが"
+	text "モノマネむすめ:それが"
 	line "リニアパスよ。"
 
 	para "昔、駅を作るのに"
-	line "前の家を壊したとき"
-	cont "貰ったんだ。"
+	line "前の家をこわしたとき"
+	cont "もらったんだ。"
 	done
 
 CopycatText_Male_3:
-	text "<PLAYER>：やあ！"
+	text "<PLAYER>:やあ！"
 	line "パスありがとう！"
 
-	para "<PLAYER>：なに？"
+	para "<PLAYER>:なに？"
 
-	para "<PLAYER>：真似まで"
+	para "<PLAYER>:真似まで"
 	line "するなんて"
 	cont "そんなに楽しいかい？"
 	done
 
 CopycatText_ItsAScream:
-	text "モノマネ娘：当然よ！"
+	text "モノマネむすめ:当然よ！"
 	line "すごく楽しいわ！"
 	done
 
 CopycatText_Female_1:
-	text "<PLAYER>：やあ！"
+	text "<PLAYER>:やあ！"
 	line "ポケモン好きでしょ。"
 
-	para "<PLAYER>：いや、"
+	para "<PLAYER>:いや、"
 	line "ぼくが聞いたんだよ。"
 
-	para "<PLAYER>：えっ？"
+	para "<PLAYER>:えっ？"
 	line "変な人だなあ！"
 	done
 
 CopycatText_Female_2:
-	text "<PLAYER>：やあ！"
+	text "<PLAYER>:やあ！"
 	line "ピッピ人形を本当に"
 	cont "無くしたのかい？"
 
-	para "<PLAYER>：見つけたら"
+	para "<PLAYER>:見つけたら"
 	line "本当にパスを"
 	cont "くれるのかい？"
 
-	para "<PLAYER>：よし、"
+	para "<PLAYER>:よし、"
 	line "探してあげるよ！"
 
 	para "クチバへ行ったときに"
@@ -315,29 +315,29 @@ CopycatText_Female_2:
 	done
 
 CopycatText_Female_3:
-	text "<PLAYER>：パスを"
+	text "<PLAYER>:パスを"
 	line "ありがとう！"
 
-	para "<PLAYER>：…なに？"
+	para "<PLAYER>:…なに？"
 
-	para "<PLAYER>：言葉や"
+	para "<PLAYER>:言葉や"
 	line "動きを真似するの"
 	cont "そんなに面白いかい？"
 	done
 
 CopycatsDodrioText1:
-	text "ドードリオ：ドード！"
+	text "ドードリオ:ドード！"
 	done
 
 CopycatsDodrioText2:
 	text "鏡よ鏡、"
 	line "この世で一番"
 
-	para "美しいのは誰？"
+	para "美しいのはだれ？"
 	done
 
 CopycatsHouse2FDollText:
-	text "珍しいポケモン！"
+	text "めずらしいポケモン！"
 	line "……あれ？"
 
 	para "ただの人形か…"

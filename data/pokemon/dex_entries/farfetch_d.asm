@@ -2,8 +2,8 @@
 	dw 8, 150 ; height (dm), weight (hg)
 
 	db   "ぜつめつさせないため"
-	next "さいきんでは"
-	next "カモネギをそだてる"
+	next "最近では"
+	next "カモネギを育てる"
 
 	page "ひとたちが"
 	next "ふえてきている"

@@ -30,21 +30,21 @@ GoldenrodDeptStore3FElevatorButton:
 GoldenrodDeptStore3FSuperNerdText:
 	text "お、おれはとにかく"
 	line "せっかちなんだ！"
-	para "しょうぶではいつも"
-	line "スピーダーをつかうぜ。"
+	para "勝負ではいつも"
+	line "スピーダーを使うぜ。"
 	cont "！"
 	done
 
 GoldenrodDeptStore3FRockerText:
 	text "なあ！スペシャルアップ"
-	line "ってつかってるかい？"
+	line "って使ってるかい？"
 	para "あれはいいぞ！とくこう"
 	line "がグーンとあがるんだ！"
 	done
 
 GoldenrodDeptStore3FDirectoryText:
 	text "しょうりをめざすきみに"
-	para "3F バトルフロア"
+	para "3階 バトルフロア"
 	done
 
 GoldenrodDeptStore3F_MapEvents:

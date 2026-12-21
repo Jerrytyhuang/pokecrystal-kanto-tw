@@ -79,10 +79,10 @@ GoldenrodVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FRESH WATER  ¥{d:GOLDENRODDEPTSTORE6F_FRESH_WATER_PRICE}@"
-	db "SODA POP     ¥{d:GOLDENRODDEPTSTORE6F_SODA_POP_PRICE}@"
-	db "LEMONADE     ¥{d:GOLDENRODDEPTSTORE6F_LEMONADE_PRICE}@"
-	db "CANCEL@"
+	db "エフアールイーエスエイチ ダブリューエーティーイーアール 円{d:GOLDENRODDEPTSTORE6F_FRESH_WATER_PRICE}@"
+	db "エスオーディーエー ピーオーピー 円{d:GOLDENRODDEPTSTORE6F_SODA_POP_PRICE}@"
+	db "エルイーエムオーエヌエーディーイー 円{d:GOLDENRODDEPTSTORE6F_LEMONADE_PRICE}@"
+	db "シーエーエヌシーイーエル@"
 
 GoldenrodDeptStore6FLassScript:
 	jumptextfaceplayer GoldenrodDeptStore6FLassText
@@ -97,7 +97,7 @@ GoldenrodDeptStore6FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodVendingText:
-	text "自動販売機だ！"
+	text "自動はんばい機だ！"
 	line "メニューがある。"
 	done
 
@@ -120,22 +120,22 @@ GoldenrodDeptStore6FLassText:
 	text "ラッキーチャンネルは"
 	line "聞いてるかい？"
 	para "当てたいなら"
-	line "いろんな人と交換して"
-	cont "いろんなIDを"
+	line "いろんな人と効果んして"
+	cont "いろんなアイディーを"
 	cont "集めるんだぞ！"
 	done
 
 GoldenrodDeptStore6FSuperNerdText:
-	text "買い物に疲れたら"
-	line "自販機のジュースさ。"
+	text "買い物につかれたら"
+	line "じはん機のジュースさ。"
 	cont "ポケモンもきっと"
 	cont "喜ぶぞ。"
 	done
 
 GoldenrodDeptStore6FDirectoryText:
 	text "一休みしよう！"
-	line "6F 休憩広場"
-	para "自動販売機コーナー"
+	line "6階 きゅうけい広場"
+	para "自動はんばい機コーナー"
 	done
 
 GoldenrodDeptStore6F_MapEvents:

@@ -5,21 +5,21 @@ ToddAskNumber1Text:
 	para "たまにおくじょうで"
 	line "とくばい するんだよ。"
 
-	para "でんわばんごうを"
-	line "おしえて くれる？"
+	para "電話番号を"
+	line "教えて くれる？"
 
 	para "とくばいが あったら"
-	line "でんわ するからさ。"
+	line "電話 するからさ。"
 	done
 
 ToddAskNumber2Text:
-	text "ばんごうを きいたら"
+	text "番号を きいたら"
 	line "とくばいの ときに"
-	cont "でんわ するよ。"
+	cont "電話 するよ。"
 	done
 
 ToddNumberAcceptedText:
-	text "まいにち コガネ"
+	text "毎日 コガネ"
 	line "ひゃっかてん みてる"
 	cont "から まかせて"
 	cont "おいて よ！"
@@ -31,18 +31,18 @@ ToddNumberDeclinedText:
 	cont "メモ しといてね。"
 
 	para "とくばいの ときに"
-	line "でんわ するからね。"
+	line "電話 するからね。"
 	done
 
 ToddPhoneFullText:
-	text "でんわちょうが"
+	text "電話ちょうが"
 	line "いっぱい みたいだね。"
 	cont "。"
 	done
 
 ToddRematchText:
 	text "まってた よ！"
-	line "そだてる ために"
+	line "育てる ために"
 	cont "かいもの も へらして"
 	cont "いたんだ から！"
 	done

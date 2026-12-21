@@ -77,7 +77,7 @@ VictoryRoadGateLeftBlackBeltText:
 	text "このみちはシロガネやま"
 	line "へつづいている。"
 
-	para "すごくつよい"
+	para "すごく強い"
 	line "ポケモンがいるぞ。"
 	done
 
@@ -85,8 +85,8 @@ VictoryRoadGateRightBlackBeltText:
 	text "ポケモンリーグへ"
 	line "いくのか？"
 
-	para "してんのうは"
-	line "おそろしくつよいぞ。"
+	para "四天王は"
+	line "おそろしく強いぞ。"
 
 	para "まちかまえて"
 	line "いるからな！"

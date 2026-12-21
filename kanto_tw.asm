@@ -1,19 +1,14 @@
-SECTION "Kanto TW DFS", ROMX
+SECTION "Kanto TW Core", ROMX
 
-INCLUDE "engine/kanto_tw/dfs.asm"
 INCLUDE "engine/kanto_tw/follower.asm"
-INCLUDE "engine/kanto_tw/naming.asm"
 INCLUDE "engine/kanto_tw/vermilion_gym.asm"
 INCLUDE "engine/kanto_tw/gift_moves.asm"
 
 SECTION "Kanto TW Pikachu Talk", ROMX
 
 INCLUDE "engine/kanto_tw/pikachu_power.asm"
-
 INCLUDE "engine/kanto_tw/pikachu_talk.asm"
-
 INCLUDE "data/pikachu_tw/pikapic_gfx.asm"
-
 INCLUDE "audio/pikachu_cries_tw.asm"
 
 SECTION "Kanto TW Pikachu Home", ROM0
@@ -68,26 +63,18 @@ ENDR
 	jr nz, .delay
 	ret
 
-INCLUDE "data/kanto_tw/font_data.asm"
-
-
-SECTION "Kanto TW Save Names", ROMX
-
-INCLUDE "engine/kanto_tw/save_names.asm"
-
-
 SECTION "Kanto TW Continue Objects", ROMX
 
 INCLUDE "engine/kanto_tw/continue_objects.asm"
 
-
 SECTION "Kanto TW Ghost", ROMX
 
 INCLUDE "engine/kanto_tw/gen1_ghost.asm"
-
 
 SECTION "Kanto TW Safari Battle", ROMX
 
 INCLUDE "engine/kanto_tw/safari_battle.asm"
 
 INCLUDE "engine/kanto_tw/yellow_title_intro.asm"
+
+INCLUDE "engine/kanto_tw/dfs8.asm"

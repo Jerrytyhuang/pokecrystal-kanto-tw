@@ -44,12 +44,12 @@ LavenderPokecenter1FTeacherText:
 	text "ポケモンのふえの"
 	line "ばんぐみがあるんだ。"
 
-	para "きくにはラジオの"
+	para "聞くにはラジオの"
 	line "かくちょうカードがね。"
 	done
 
 LavenderPokecenter1FYoungsterText:
-	text "はつでんしょがとまると"
+	text "発電所がとまると"
 	line "リニアもうごかない……"
 
 	para "ラジオきょくも"
@@ -60,7 +60,7 @@ LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
 	text "ラジオきょくちょうが"
 	line "うれしそうだったわ。"
 
-	para "はつでんしょがうごいて"
+	para "発電所がうごいて"
 	line "ばんぐみがさいかい"
 	cont "できたんだって！"
 	done

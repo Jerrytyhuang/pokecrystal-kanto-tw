@@ -1,10 +1,10 @@
 	db "こぐま@" ; species name
 	dw 6, 88 ; height (dm), weight (hg)
 
-	db   "いつも甘い蜜を"
+	db   "いつもあまいみつを"
 	next "なめ続けている。"
-	next "手のひらに蜜が"
+	next "手のひらにみつが"
 
-	page "たっぷり染み込んで"
+	page "たっぷりしみこんで"
 	next "いるので、手をなめて"
-	next "も甘いのである。@"
+	next "もあまいのである。@"

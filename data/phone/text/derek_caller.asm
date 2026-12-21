@@ -14,7 +14,7 @@ DerekCheekPinchingText:
 
 DerekDefeatedMonText:
 	text "そういえばこのまえ"
-	line "ピカチュウがやせいの"
+	line "ピカチュウが野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "！"
@@ -28,12 +28,12 @@ DerekDefeatedMonText:
 	line "ねえ？"
 
 	para "ぼくのピカチュウは"
-	line "さいこうだ！せかいいち"
+	line "さいこうだ！世界いち"
 	cont "なんだ！"
 	done
 
 DerekLostAMonText:
-	text "さっきやせいの"
+	text "さっき野生の"
 	line "ポケモンをみかけた。"
 	cont "@"
 	text_ram wStringBuffer4
@@ -54,7 +54,7 @@ DerekHangUpText:
 	done
 
 DerekBugCatchingContestText:
-	text "おぼえてる？きょうは"
+	text "おぼえてる？今日は"
 	line "むしとりたいかいだよ。"
 
 	para "きみもでるんだろう？"
@@ -77,7 +77,7 @@ DerekFoundItemText:
 
 DerekLetsGetTogetherText:
 	text "きっときにいるよ！"
-	line "げんきかい？"
+	line "元気かい？"
 
 	para "こんどあつまって"
 	line "おたがいのピカチュウ"

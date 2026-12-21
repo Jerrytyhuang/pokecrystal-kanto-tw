@@ -12,7 +12,7 @@ UndergroundPathRoute7G1ManScript:
 
 UndergroundPathRoute7G1ManScriptText:
 	text "タマムシの近くに"
-	line "ねむたい　ポケモンが"
+	line "ねむたい ポケモンが"
 	cont "でたらしいよ。"
 	done
 UndergroundPathRoute7Gen1_MapEvents:

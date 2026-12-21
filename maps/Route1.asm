@@ -81,19 +81,19 @@ Route1OakWalksToPlayerMovement:
 	step_end
 
 Route1OakWaitText:
-	text "オーキド：まて！"
+	text "オーキド:まて！"
 	line "そとへでるな！"
 	done
 
 Route1OakCloseText:
-	text "オーキド：あぶない！"
+	text "オーキド:あぶない！"
 
-	para "くさむらにはやせいの"
+	para "草むらには野生の"
 	line "ポケモンがいる！"
 	done
 
 Route1OakCaughtText:
-	text "オーキド：ふう……"
+	text "オーキド:ふう……"
 	line "いまのはピカチュウだ。"
 
 	para "ボールでつかまえて"
@@ -101,11 +101,11 @@ Route1OakCaughtText:
 	done
 
 Route1OakComeWithMeText:
-	text "くさむらではいつでも"
+	text "草むらではいつでも"
 	line "ポケモンがとびだす。"
 
-	para "じぶんのポケモンで"
-	line "みをまもるんだ。"
+	para "自分のポケモンで"
+	line "みを守るんだ。"
 
 	para "そうだ！ついてこい！"
 	done
@@ -165,9 +165,9 @@ Route1YoungsterText:
 	done
 
 Route1SignText:
-	text "1ばんどうろ"
+	text "1ばん道路"
 
-	para "マサラタウン　——"
+	para "マサラタウン ーー"
 	line "トキワシティ"
 	done
 

@@ -51,7 +51,7 @@ SeafoamB4FG1DangerSign:
 	jumptext SeafoamB4FG1DangerSignText
 
 SeafoamB4FG1StaticBoulderText:
-	text "いわが　ながれを"
+	text "いわが ながれを"
 	line "せきとめた。"
 	done
 
@@ -66,8 +66,8 @@ SeafoamB4FG1BouldersSignText:
 	done
 
 SeafoamB4FG1DangerSignText:
-	text "きけん！"
-	line "ながれが　はやいぞ！"
+	text "危険！"
+	line "ながれが 速いぞ！"
 	done
 SeafoamIslandsB4FGen1_MapEvents:
 	db 0, 0 ; filler

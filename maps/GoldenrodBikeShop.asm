@@ -47,7 +47,7 @@ GoldenrodBikeShopBicycle:
 
 GoldenrodBikeShopClerkIntroText:
 	text "……はあ……みせを"
-	line "ひらいたのにじてんしゃ"
+	line "ひらいたのに自転車"
 	cont "がぜんぜんうれない。"
 	cont "なんでかなあ？"
 	para "ぼくのかわりにのって"
@@ -55,37 +55,37 @@ GoldenrodBikeShopClerkIntroText:
 	done
 
 GoldenrodBikeShopClerkAgreedText:
-	text "ほんとうかい？やった！"
-	para "なまえとばんごうを"
-	line "おしえてくれたら"
-	cont "じてんしゃをかしてやる"
+	text "本当かい？やった！"
+	para "名前と番号を"
+	line "教えてくれたら"
+	cont "自転車をかしてやる"
 	done
 
 BorrowedABicycleText:
 	text "<PLAYER>は"
-	line "じてんしゃをかりた！"
+	line "自転車をかりた！"
 	done
 
 GoldenrodBikeShopClerkFirstRateBikesText:
-	text "ぼくのじてんしゃは"
+	text "ぼくの自転車は"
 	line "さいこうだぞ！どこでも"
 	cont "のっていけるからね。"
 	done
 
 GoldenrodBikeShopClerkRefusedText:
 	text "……はあ……やさしい"
-	line "ひとはいないのか……"
+	line "人はいないのか……"
 	done
 
 GoldenrodBikeShopJustReleasedCompactBikeText:
 	text "しんはつばい！"
-	para "おりたたみじてんしゃ"
+	para "おりたたみ自転車"
 	line "！"
 	done
 
 GoldenrodBikeShopBicycleText:
-	text "ピッカピカのあたらしい"
-	line "じてんしゃだ！"
+	text "ピッカピカの新しい"
+	line "自転車だ！"
 	done
 
 GoldenrodBikeShop_MapEvents:

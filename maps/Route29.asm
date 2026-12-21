@@ -247,7 +247,7 @@ DudeMovementData2b:
 	step_end
 
 CatchingTutorialBoxFullText:
-	text "ポケモンは くさむらに"
+	text "ポケモンは 草むらに"
 	line "かくれて いるぞ。"
 	para "いつ とびだすか"
 	line "わからない からな…"
@@ -264,7 +264,7 @@ CatchingTutorialIntroText:
 
 CatchingTutorialDebriefText:
 	text "こうして つかまえる。"
-	para "さきに　ＨＰを　へらすと"
+	para "さきに 体力を へらすと"
 	line "つかまえ やすく"
 	cont "なる ぞ。"
 	done
@@ -272,7 +272,7 @@ CatchingTutorialDebriefText:
 CatchingTutorialDeclinedText:
 	text "そうか、わかった。"
 	para "たくさん あるいて"
-	line "さがして みろよ。"
+	line "探して みろよ。"
 	done
 
 CatchingTutorialRepeatText:
@@ -282,17 +282,17 @@ CatchingTutorialRepeatText:
 
 Route29YoungsterText:
 	text "よっ。"
-	line "ポケモンは げんきか？"
+	line "ポケモンは 元気か？"
 	para "よわって いるなら"
 	line "むりをして"
-	cont "くさむらへはいるなよ。"
+	cont "草むらへはいるなよ。"
 	done
 
 Route29TeacherText:
 	text "あのがけ みえるか？"
 	line "とびおりるのは"
 	cont "こわい よな。"
-	para "でも くさむらを"
+	para "でも 草むらを"
 	line "とおらずに ワカバへ"
 	cont "いける ぞ。"
 	done
@@ -327,12 +327,12 @@ MeetTuscanyText:
 	cont "ぼくです。"
 	para "しょうかい します。"
 	line "ぼくは"
-	para "かようびの"
+	para "か曜日の"
 	line "ヒコ です。"
 	done
 
 TuscanyGivesGiftText:
-	text "あった きねんに"
+	text "あった 記念に"
 	line "ピンクのリボン"
 	cont "どうぞ。"
 	done
@@ -350,24 +350,24 @@ TuscanyTuesdayText:
 	text "ヒコ「おねえちゃんの"
 	line "ツキコに あった？"
 	para "おとうとの ミズオは？"
-	para "ぼくは 7にんきょうだい"
+	para "ぼくは 7にん今日だい"
 	line "の 2ばんめ さ。"
 	done
 
 TuscanyNotTuesdayText:
-	text "ヒコ「きょうは"
-	line "かようび じゃないね。"
+	text "ヒコ「今日は"
+	line "火曜日 じゃないね。"
 	cont "ざんねん…"
 	done
 
 Route29Sign1Text:
-	text "29ばん どうろ"
-	para "ヨシノ － ワカバ"
+	text "29ばん 道路"
+	para "ヨシノ ー ワカバ"
 	done
 
 Route29Sign2Text:
-	text "29ばん どうろ"
-	para "ヨシノ － ワカバ"
+	text "29ばん 道路"
+	para "ヨシノ ー ワカバ"
 	done
 
 Route29_MapEvents:

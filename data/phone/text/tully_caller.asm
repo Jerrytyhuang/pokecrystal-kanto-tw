@@ -11,7 +11,7 @@ TullyMonHasGrownText:
 
 TullyDefeatedMonText:
 	text "そういや野生のを"
-	line "倒したぞ。"
+	line "たおしたぞ。"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
@@ -19,7 +19,7 @@ TullyDefeatedMonText:
 	para "そいつがでかくて、"
 	line "これくらいあった。"
 
-	para "まあでんわじゃ"
+	para "まあ電話じゃ"
 	line "みえないけどな。"
 	cont "……"
 	done
@@ -29,12 +29,12 @@ TullyLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	cont "を逃したぞ。"
+	cont "をのがしたぞ。"
 
 	para "そいつがでかくて、"
 	line "これくらいあった。"
 
-	para "まあでんわじゃ"
+	para "まあ電話じゃ"
 	line "みえないけどな。"
 	cont "……"
 	done
@@ -58,9 +58,9 @@ TullyHangUpText:
 
 TullyFoundItemText:
 	text "水辺でいいものを"
-	line "みつけたぜ。"
+	line "見つけたぜ。"
 
-	para "やくそくどおり"
+	para "約束どおり"
 	line "きみにやるよ。"
 
 	para "@"
@@ -70,7 +70,7 @@ TullyFoundItemText:
 	done
 
 TullyNoItemText:
-	text "いいものみつけた"
+	text "いいもの見つけた"
 	line "かだって？"
 
 	para "まだだ。つりと同じ"

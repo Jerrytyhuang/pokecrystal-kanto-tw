@@ -160,7 +160,7 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "ミカン：……このこは"
+	text "ミカン:……このこは"
 	line "よるのうみを"
 	cont "てらしてきました。"
 
@@ -186,17 +186,17 @@ JasmineGetSomeMedicineText:
 	done
 
 JasmineCureAmphyText:
-	text "ミカン：……そのくすり"
+	text "ミカン:……そのくすり"
 	line "ききますか？"
 	done
 
 PlayerHandedSecretpotionText:
 	text "<PLAYER>は"
-	line "ひでんのくすり渡した。"
+	line "ひでんのくすりわたした。"
 	done
 
 JasmineDontBeOffendedText:
-	text "ミカン：……あの、"
+	text "ミカン:……あの、"
 	line "きにしないで……"
 
 	para "……わたしからでないと"
@@ -205,17 +205,17 @@ JasmineDontBeOffendedText:
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "ミカン：……"
+	text "ミカン:……"
 
 	para "アカリちゃん、"
 	line "どうですか？"
 	done
 
 JasmineThankYouText:
-	text "ミカン：……よかった、"
-	line "あんしんしました……"
+	text "ミカン:……よかった、"
+	line "安心しました……"
 
-	para "ほんとうに……"
+	para "本当に……"
 
 	para "ありがとう"
 	line "ございました。"
@@ -225,7 +225,7 @@ JasmineThankYouText:
 	done
 
 JasmineISeeText:
-	text "ミカン：……そうですか"
+	text "ミカン:……そうですか"
 	done
 
 JasmineAmphyHangOnText:
@@ -233,7 +233,7 @@ JasmineAmphyHangOnText:
 	done
 
 AmphyPalPalooText:
-	text "アカリ：……"
+	text "アカリ:……"
 	line "……デン……デンリュ…"
 	done
 
@@ -243,7 +243,7 @@ AmphyBreathingLaboredText:
 	done
 
 AmphyPaluPaluluText:
-	text "アカリ：デンリュ！"
+	text "アカリ:デンリュ！"
 	line "デンリュリュー！"
 	done
 

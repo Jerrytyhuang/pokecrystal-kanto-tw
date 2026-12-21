@@ -67,9 +67,9 @@ UnionCaveB1FBoulder:
 
 HikerPhillipSeenText:
 	text "ひさしぶりに"
-	line "ひとをみたぞ。"
+	line "人をみたぞ。"
 	para "はずかしがらず"
-	line "しょうぶしよう！"
+	line "勝負しよう！"
 	done
 
 HikerPhillipBeatenText:
@@ -90,14 +90,14 @@ HikerLeonardSeenText:
 
 HikerLeonardBeatenText:
 	text "ワハハ！"
-	line "げんきがいいな！"
+	line "元気がいいな！"
 	done
 
 HikerLeonardAfterBattleText:
 	text "この下にすんでるんだ。"
 	para "よかったら"
 	line "すんでいいぞ。"
-	para "ばしょは"
+	para "場所は"
 	line "たっぷりあるからな。"
 	done
 
@@ -118,7 +118,7 @@ PokemaniacAndrewAfterBattleText:
 	done
 
 PokemaniacCalvinSeenText:
-	text "ポケモンのけんきゅうに"
+	text "ポケモンの研究に"
 	line "ここへきたんだ。"
 	para "じっせんで"
 	line "せいかをみせるぞ！"
@@ -130,9 +130,9 @@ PokemaniacCalvinBeatenText:
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "けんきゅうのせいかを"
+	text "研究のせいかを"
 	line "はっぴょうしなきゃ。"
-	para "ウツギはかせみたいに"
+	para "ウツギ博士みたいに"
 	line "ゆうめいになれるかも。"
 	done
 

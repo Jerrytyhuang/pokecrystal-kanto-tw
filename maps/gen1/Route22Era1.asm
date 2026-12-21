@@ -169,9 +169,9 @@ Route22Era1RivalWinText:
 
 Route22Era1RivalLossText:
 	text "<RIVAL>:なんだよ？"
-	para "なんで2匹も"
+	para "なんで2ひきも"
 	line "持ってるのかって？"
-	para "おまえも捕まえろよ！"
+	para "おまえもつかまえろよ！"
 	prompt
 
 Route22Era1RivalAfterText:
@@ -189,14 +189,14 @@ Route22Era1Rival2BeforeText:
 	cont "こんなところで"
 	cont "会うとは思わなかった"
 	para "ポケモンリーグに"
-	line "挑戦するつもりか？"
+	line "ちょうせんするつもりか？"
 	para "バッジを全部"
 	line "集めたのかよ？"
 	cont "やるじゃねえか！"
 	para "よし！じゃあ"
 	line "<PLAYER>を"
 	cont "ポケモンリーグ前の"
-	cont "腕試しにしてやる！"
+	cont "うでだめしにしてやる！"
 	para "いくぜ！"
 	done
 
@@ -211,7 +211,7 @@ Route22Era1Rival2LossText:
 	line "<PLAYER>！"
 	cont "それが全力かよ？"
 	cont "まだまだだな！"
-	para "もっと鍛えてこいよ！"
+	para "もっときたえてこいよ！"
 	line "負け犬め！"
 	prompt
 
@@ -219,7 +219,7 @@ Route22Era1Rival2AfterText:
 	text "いい準備運動だったぜ"
 	line "ポケモンリーグへ"
 	cont "いく準備はばっちりだ"
-	para "<PLAYER>，"
+	para "<PLAYER>、"
 	line "おまえはまだ"
 	cont "修行が足りないぜ！"
 	para "まあ自分で"

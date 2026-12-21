@@ -38,7 +38,7 @@ Route16GateOfficerText:
 	line "サイクリングロードだ。"
 
 	para "ずっとくだりざかで"
-	line "きもちいいぞ。"
+	line "気持ちいいぞ。"
 
 	para "ふねやでんしゃでは"
 	line "あじわえない"
@@ -48,7 +48,7 @@ Route16GateOfficerText:
 Route16GateCannotPassText:
 	text "おい！まて！"
 
-	para "じてんしゃがないと"
+	para "自転車がないと"
 	line "サイクリングロードには"
 	cont "はいれないぞ。"
 	done

@@ -48,15 +48,15 @@ VermilionOldRodG1AskText:
 	done
 
 VermilionOldRodG1TakeText:
-	text "よし！　きにいったぞ！"
-	para "これで　つるがよい！"
+	text "よし！ きにいったぞ！"
+	para "これで つるがよい！"
 	line "！"
 	done
 
 VermilionOldRodG1WayOfLifeText:
 	text "つりとは"
 	line "いきかただ！"
-	para "うみから　かわへ"
+	para "うみから かわへ"
 	line "おおものをつってこい！"
 	cont "！"
 	done
@@ -67,13 +67,13 @@ VermilionOldRodG1NoText:
 
 VermilionOldRodG1FullText:
 	text "おっと！"
-	para "にもつが　いっぱいで"
+	para "にもつが いっぱいで"
 	line "もてないようだな！"
 	done
 
 VermilionOldRodG1HowText:
 	text "やあ、<PLAYER>！"
-	para "釣りの調子はどうだ？"
+	para "つりの調子はどうだ？"
 	done
 VermilionOldRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

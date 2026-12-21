@@ -232,14 +232,14 @@ VermilionGymG1GuideScript:
 
 TrainerGentlemanVermilionGymG1SeenText:
 	text "ぐんたいにいたころ"
-	line "，"
+	line "、"
 	cont "マチスはきびしい"
 	cont "じょうしだった！"
 	done
 
 TrainerGentlemanVermilionGymG1BeatenText:
 	text "とまれ！"
-	line "つよいじゃないか！"
+	line "強いじゃないか！"
 	done
 
 TrainerGentlemanVermilionGymG1AfterText:
@@ -250,7 +250,7 @@ TrainerGentlemanVermilionGymG1AfterText:
 
 TrainerGuitaristVermilionGymG1SeenText:
 	text "おれはかるいけど"
-	line "でんきはとくいさ！"
+	line "電気はとくいさ！"
 	done
 
 TrainerGuitaristVermilionGymG1BeatenText:
@@ -258,14 +258,14 @@ TrainerGuitaristVermilionGymG1BeatenText:
 	done
 
 TrainerGuitaristVermilionGymG1AfterText:
-	text "わかった、はなすよ！"
+	text "わかった、話すよ！"
 	para "マチスはドアのスイッチ"
 	line "をなにかのなかに"
 	cont "かくしたらしいぞ！"
 	done
 
 TrainerSailorVermilionGymG1SeenText:
-	text "ここはこどもの"
+	text "ここは子供の"
 	line "くるところじゃないぞ！"
 	done
 
@@ -275,11 +275,11 @@ TrainerSailorVermilionGymG1BeatenText:
 	done
 
 TrainerSailorVermilionGymG1AfterText:
-	text "マチスは２じゅうロック"
+	text "マチスは2じゅうロック"
 	line "をかけた！ヒントだぞ！"
-	para "１つめのスイッチの"
+	para "1つめのスイッチの"
 	line "すぐとなりに"
-	cont "２つめがあるぞ！"
+	cont "2つめがあるぞ！"
 	done
 
 VermilionGymG1TrashText:
@@ -291,15 +291,15 @@ VermilionGymG1Lock1Text:
 	text "あっ！ゴミバコのしたに"
 	line "スイッチがある！"
 	para "おしてみよう！"
-	para "１つめのロックがあいた"
+	para "1つめのロックがあいた"
 	line "！"
 	done
 
 VermilionGymG1Lock2Text:
 	text "ゴミバコのしたに"
-	line "もう１つスイッチがある"
+	line "もう1つスイッチがある"
 	para "おしてみよう！"
-	para "２つめのロックがあいた"
+	para "2つめのロックがあいた"
 	line "！"
 	para "とびらがひらいた！"
 	done
@@ -317,9 +317,9 @@ VermilionGymG1SurgeIntroText:
 	para "なんだこいつは、"
 	line "ちびっこチャレンジャー"
 	para "はっはっは！その"
-	line "ちっぽけなちからで"
+	line "ちっぽけな力で"
 	cont "よくいどんできたな！"
-	para "ポケモンしょうぶは"
+	para "ポケモン勝負は"
 	line "！"
 	cont "せんそうだ！みせてやる"
 	cont "！"
@@ -345,22 +345,22 @@ VermilionGymG1BadgeInfoText:
 	cont "！"
 	para "さらにいつでも"
 	line "そらをとぶが"
-	cont "つかえるようになるぞ！"
+	cont "つ変えるようになるぞ！"
 	para "とくべつなぼうずだ！"
 	line "これをもっていけ！"
 	done
 
 VermilionGymG1TMExplanationText:
-	text "マシン２４はりゅうの息"
+	text "マシン24はりゅうの息"
 	para "アドバイスをやろう！"
-	para "でんきはつよいが"
-	line "じめんタイプには"
+	para "電気は強いが"
+	line "地面タイプには"
 	cont "まったくきかないぞ！"
 	done
 
 VermilionGymG1NoRoomText:
 	text "おいぼうず、"
-	line "どうぐをせいりしてこい"
+	line "道具をせいりしてこい"
 	cont "！"
 	done
 
@@ -368,7 +368,7 @@ VermilionGymG1RematchAskText:
 	text "よう、ぼうず！"
 	para "ぼくのぶたいも"
 	line "つよくなったぞ。"
-	para "またしょうぶするか？"
+	para "また勝負するか？"
 	done
 
 VermilionGymG1RematchAcceptText:
@@ -380,12 +380,12 @@ VermilionGymG1RematchWinText:
 	prompt
 
 VermilionGymG1RematchAfterText:
-	text "いいしょうぶだった！"
+	text "いい勝負だった！"
 	line "いつでもまたこいよ！"
 	done
 
 VermilionGymG1RematchDeclineText:
-	text "じゅんびできたらこいよ"
+	text "準備できたらこいよ"
 	line "ぼうず！"
 	done
 
@@ -394,7 +394,7 @@ VermilionGymG1GuideText:
 	para "マチスのあだなは"
 	line "いなずまの"
 	cont "アメリカンだぞ！"
-	para "でんきポケモンの"
+	para "電気ポケモンの"
 	line "エキスパートだ！"
 	para "とりやみずタイプは"
 	line "あぶないぞ！"
@@ -405,7 +405,7 @@ VermilionGymG1GuideText:
 	done
 
 VermilionGymG1GuideWonText:
-	text "ふう！さっきのしょうぶ"
+	text "ふう！さっきの勝負"
 	line "ビリビリきたぜ！"
 	done
 VermilionGymGen1_MapEvents:

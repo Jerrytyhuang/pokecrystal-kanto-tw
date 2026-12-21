@@ -72,7 +72,7 @@ Route12HiddenElixer:
 
 FisherMartinSeenText:
 	text "つりも ポケモンも"
-	line "にんたいが だいじだ。"
+	line "にんたいが 大事だ。"
 	done
 
 FisherMartinBeatenText:
@@ -100,19 +100,19 @@ FisherStephenAfterBattleText:
 	done
 
 FisherBarneySeenText:
-	text "せいかつで いちばん"
-	line "だいじな ものは？"
+	text "せいかつで 一番"
+	line "大事な ものは？"
 	done
 
 FisherBarneyBeatenText:
-	text "こたえは すぐだ！"
+	text "答えは すぐだ！"
 	done
 
 FisherBarneyAfterBattleText:
-	text "やっぱり でんきが"
-	line "いちばん だいじだな。"
+	text "やっぱり 電気が"
+	line "一番 大事だな。"
 
-	para "はつでんしょがとまると"
+	para "発電所がとまると"
 	line "みんな おおさわぎだ。"
 	done
 
@@ -121,7 +121,7 @@ FisherKyleSeenText:
 	done
 
 FisherKyleBeatenText:
-	text "ほんとうにおぼえてる？"
+	text "本当におぼえてる？"
 	done
 
 FisherKyleAfterBattleText:
@@ -133,7 +133,7 @@ FisherKyleAfterBattleText:
 	done
 
 Route12SignText:
-	text "12ばん どうろ"
+	text "12ばん 道路"
 
 	para "きた シオンタウン"
 	done

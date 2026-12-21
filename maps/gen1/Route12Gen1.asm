@@ -100,8 +100,8 @@ TrainerRoute12G1AAfterText:
 
 TrainerRoute12G1BSeenText:
 	text "がまんだぞ！"
-	line "つりは　まつことが"
-	cont "だいじなんだ！"
+	line "つりは まつことが"
+	cont "大事なんだ！"
 	done
 
 TrainerRoute12G1BBeatenText:
@@ -110,14 +110,14 @@ TrainerRoute12G1BBeatenText:
 	done
 
 TrainerRoute12G1BAfterText:
-	text "いい　つりざおがあれば"
-	line "もっと　いいポケモンが"
+	text "いい つりざおがあれば"
+	line "もっと いいポケモンが"
 	cont "つれるのになあ！"
 	done
 
 TrainerRoute12G1CSeenText:
 	text "つきのいしは"
-	line "みつけたかい？"
+	line "見つけたかい？"
 	done
 
 TrainerRoute12G1CBeatenText:
@@ -126,23 +126,23 @@ TrainerRoute12G1CBeatenText:
 
 TrainerRoute12G1CAfterText:
 	text "つきのいしで"
-	line "ポケモンを　しんか"
+	line "ポケモンを 進化"
 	cont "させられたのに！"
 	done
 
 TrainerRoute12G1DSeenText:
-	text "でんきは　オレの"
+	text "電気は オレの"
 	line "とくいぶんやだ！"
 	done
 
 TrainerRoute12G1DBeatenText:
-	text "ていでん　した！"
+	text "ていでん した！"
 	done
 
 TrainerRoute12G1DAfterText:
-	text "水はでんきをとおす！"
-	line "うみの　ポケモンには"
-	cont "でんきわざを　つかえ！"
+	text "水は電気をとおす！"
+	line "うみの ポケモンには"
+	cont "電気わざを つかえ！"
 	done
 
 TrainerRoute12G1ESeenText:
@@ -156,8 +156,8 @@ TrainerRoute12G1EBeatenText:
 	done
 
 TrainerRoute12G1EAfterText:
-	text "ポケモンは　まけたけど"
-	line "つりなら　まけないぞ！"
+	text "ポケモンは まけたけど"
+	line "つりなら まけないぞ！"
 	done
 
 TrainerRoute12G1FSeenText:
@@ -172,12 +172,12 @@ TrainerRoute12G1FBeatenText:
 
 TrainerRoute12G1FAfterText:
 	text "いいさ、"
-	line "かちまけは　もう"
-	cont "きにして　ないんだ。"
+	line "かちまけは もう"
+	cont "きにして ないんだ。"
 	done
 
 TrainerRoute12G1GSeenText:
-	text "なにが　つれるかは"
+	text "なにが つれるかは"
 	line "わからないんだぞ！"
 	done
 
@@ -189,12 +189,12 @@ TrainerRoute12G1GBeatenText:
 TrainerRoute12G1GAfterText:
 	text "コイキングばかり"
 	line "つれるんだけど"
-	cont "よわいんだよな！"
+	cont "弱いんだよな！"
 	done
 
 Route12G1SignText:
-	text "12ばんどうろ"
-	line "きた　シオンタウン"
+	text "12ばん道路"
+	line "きた シオンタウン"
 	done
 
 Route12G1SportFishingSignText:
@@ -202,8 +202,8 @@ Route12G1SportFishingSignText:
 	done
 
 Route12G1SnorlaxText:
-	text "ねている　ポケモンが"
-	line "みちを　ふさいでいる！"
+	text "ねている ポケモンが"
+	line "みちを ふさいでいる！"
 	done
 
 Route12G1FluteAskText:
@@ -212,19 +212,19 @@ Route12G1FluteAskText:
 
 Route12G1FlutePlayText:
 	text "<PLAYER>は"
-	line "ポケモンの笛を吹いた！"
+	line "ポケモンの笛をふいた！"
 	done
 
 Route12G1WokeUpText:
 	text "カビゴンが目を覚ました"
-	para "ねおきが　わるくて"
-	line "おそいかかって　きた！"
+	para "ねおきが わるくて"
+	line "おそいかかって きた！"
 	done
 
 Route12G1CalmedText:
-	text "カビゴンは　おとなしく"
+	text "カビゴンは 大人しく"
 	line "なった！"
-	para "おおあくびを　して"
+	para "おおあくびを して"
 	line "山へかえっていった！"
 	done
 Route12Gen1_MapEvents:

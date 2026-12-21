@@ -1,12 +1,12 @@
 KenjiAskNumber1Text:
-	text "さっきのしょうぶは"
+	text "さっきの勝負は"
 	line "みごとだったぞ！"
 
 	para "おまえのことを"
-	line "わすれたくない！"
+	line "忘れたくない！"
 
-	para "でんわばんごうでも"
-	line "こうかんするか？"
+	para "電話番号でも"
+	line "効果んするか？"
 
 	para "しゅぎょうちゅうだから"
 	line "たくさんはなせないが…"
@@ -14,13 +14,13 @@ KenjiAskNumber1Text:
 
 KenjiAskNumber2Text:
 	text "しゅぎょうでいそがしい"
-	line "がおれのばんごうを"
+	line "がおれの番号を"
 	cont "おぼえておくか？"
 	done
 
 KenjiNumberAcceptedText:
 	text "もっとしゅぎょうして"
-	line "さいきょうのからておう"
+	line "さい今日のからておう"
 	cont "をめざすぞ！"
 	done
 
@@ -31,7 +31,7 @@ KenjiNumberDeclinedText:
 	done
 
 KenjiPhoneFullText:
-	text "でんわちょうが"
+	text "電話ちょうが"
 	line "いっぱいみたいだな。"
 
 	para "またあとできな！"
@@ -41,18 +41,18 @@ KenjiGiftText:
 	text "<PLAYER>、おれいを"
 	line "いいたかったんだ！"
 
-	para "ずっとひとりきりで"
+	para "ずっと一人きりで"
 	line "しゅぎょうしていた……"
 
-	para "わざわざでんわを"
-	line "くれてほんとうに"
+	para "わざわざ電話を"
+	line "くれて本当に"
 	cont "うれしかったぞ……"
 
 	para "これをうけとってくれ！"
 	done
 
 KenjiPackFullText:
-	text "おまえのもちものが"
+	text "おまえの持ち物が"
 	line "いっぱいみたいだな！"
 
 	para "あけてくるまでは"

@@ -404,14 +404,14 @@ EthanLabIntroText:
 	line "カントーからきた"
 	cont "<PLAY_G>かな？"
 	para "ぼくはヒビキ。"
-	line "さいしょのポケモンを"
+	line "最初のポケモンを"
 	cont "もらいにきたんだ！"
 	done
 
 ElmWelcomeEthanText:
 	text "ウツギ「おお！ヒビキ"
 	line "いいところにきたな！"
-	para "テーブルにあと２ひき"
+	para "テーブルにあと2ひき"
 	line "いるから"
 	cont "すきなのをえらべ！"
 	done
@@ -437,7 +437,7 @@ EthanPicksChikoritaText:
 EthanChallengeText:
 	text "ヒビキ「<PLAY_G>、"
 	line "さっそくポケモンを"
-	cont "しょうぶしようよ！"
+	cont "勝負しようよ！"
 	para "カントーチャンピオン"
 	line "の力、みたいんだ！"
 	done
@@ -445,18 +445,18 @@ EthanChallengeText:
 EthanLabWinText:
 	text "ヒビキ「わあ！さすが"
 	line "カントーチャンピオン"
-	cont "やっぱりつよいなあ！"
+	cont "やっぱり強いなあ！"
 	done
 
 EthanLabLossText:
 	text "ヒビキ「やったー！"
-	line "はじめてのしょうぶ"
+	line "はじめての勝負"
 	cont "かったぞ！"
 	done
 
 EthanAfterBattleText:
 	text "ヒビキ「きみとの"
-	line "しょうぶはあついね！"
+	line "勝負はあついね！"
 	para "ぼくもこのこを"
 	line "つれてジョウトのジム"
 	cont "にちょうせんするよ！"
@@ -968,8 +968,8 @@ ElmText_Intro:
 	para "とはすごいな！"
 	line "じつはきみに"
 	para "たのみがあるんだ。"
-	line "あたらしいポケモンの"
-	cont "けんきゅうをしてて"
+	line "新しいポケモンの"
+	cont "研究をしてて"
 	cont "てつだって"
 	para "もらえないかな？"
 	para "じつは……"
@@ -985,7 +985,7 @@ ElmText_Intro:
 	done
 
 ElmText_PokegearFromOak:
-	text "そだててほしいんだ。"
+	text "育ててほしいんだ。"
 	line "そうだ、オーキド博士"
 	cont "からこれをわたすよう"
 	para "たのまれていたよ。"
@@ -995,15 +995,15 @@ ElmText_PokegearFromOak:
 ElmText_PokegearPhone:
 	text "きっとやくだつよ！"
 	line "ポケギアは"
-	para "でんわにもなるんだ。"
+	para "電話にもなるんだ。"
 	line "ポケギアをひらいて"
-	cont "でんわのアイコンを"
+	cont "電話のアイコンを"
 	done
 
 ElmText_Accepted:
 	text "えらべばいいよ。"
 	para "ありがとう<PLAY_G>！"
-	line "ほんとうに"
+	line "本当に"
 	done
 
 ElmText_Refused:
@@ -1040,10 +1040,10 @@ ElmText_MissionFromMrPokemon:
 	cont "こんどはほんもの"
 	para "だっていうんだ。"
 	line "きになるんだけど"
-	cont "いまけんきゅうで"
+	cont "いま研究で"
 	para "いそがしくて……"
 	para "そうだ！"
-	para "<PLAY_G>，"
+	para "<PLAY_G>、"
 	line "いいことおもいついた"
 	cont "かわりにいってきて"
 	done
@@ -1051,16 +1051,16 @@ ElmText_MissionFromMrPokemon:
 ElmText_ChooseAPokemon:
 	text "くれないかな？"
 	line "そこのボールから"
-	cont "１ぴきえらんで"
-	para "そだててほしいんだ。"
+	cont "1ぴきえらんで"
+	para "育ててほしいんだ。"
 	line "<PLAY_G>がそのこの"
-	cont "さいしょのパートナー"
+	cont "最初のパートナー"
 	para "になるんだぞ！"
 	done
 
 ElmText_LetYourMonBattleIt:
 	text "さあ、えらんで！"
-	line "やせいのポケモンが"
+	line "野生のポケモンが"
 	cont "でたらそのポケモンで"
 	cont "たたかえばいいよ！"
 	done
@@ -1115,29 +1115,29 @@ ElmDirectionsText1:
 	line "ほぼまっすぐだから"
 	cont "すぐわかるよ。"
 	para "ねんのため"
-	line "でんわばんごうを"
-	cont "おしえておくよ。"
+	line "電話番号を"
+	cont "教えておくよ。"
 	cont "なにかあったら"
-	cont "でんわしてね！"
+	cont "電話してね！"
 	done
 
 ElmDirectionsText2:
 	text "ポケモンがつかれたら"
 	line "このマシンで"
-	cont "かいふくしてね。"
+	cont "回復してね。"
 	para "いつでも"
-	line "つかっていいよ。"
+	line "使っていいよ。"
 	done
 
 ElmDirectionsText3:
-	text "<PLAY_G>，"
+	text "<PLAY_G>、"
 	line "たのんだよ！"
 	done
 
 GotElmsNumberText:
 	text "<PLAYER>は"
-	line "ウツギ博士のでんわ"
-	cont "ばんごうをとうろく。"
+	line "ウツギ博士の電話"
+	cont "番号をとうろく。"
 	done
 
 ElmDescribesMrPokemonText:
@@ -1159,16 +1159,16 @@ ElmsLabHealingMachineText1:
 	done
 
 ElmsLabHealingMachineText2:
-	text "なんにつかうのかな？"
+	text "なんに使うのかな？"
 	line "ポケモンを"
 	done
 
 ElmAfterTheftText1:
-	text "かいふくするかい？"
+	text "回復するかい？"
 	line "ウツギ「<PLAY_G>、"
 	para "たいへんなんだ……"
 	line "あっ、そうだ！"
-	cont "じいさんのはっけんは"
+	cont "じいさんの発見は"
 	done
 
 ElmAfterTheftText2:
@@ -1193,11 +1193,11 @@ ElmAfterTheftText5:
 	para "ウツギ「なにっ？！"
 	line "オーキド博士が"
 	cont "ずかんを"
-	para "<PLAY_G>，"
+	para "<PLAY_G>、"
 	line "パワーアップしたって"
-	cont "ほんとうかい？"
+	cont "本当かい？"
 	para "す、すごいなあ！"
-	line "さすがひとをみるめ"
+	line "さすが人をみるめ"
 	para "があるね。"
 	para "さすがチャンピオンだ"
 	line "ポケモンとも"
@@ -1212,14 +1212,14 @@ ElmAfterTheftText6:
 	para "キキョウシティだよ。"
 	line "ジョウトのみちのりも"
 	cont "ながくなるだろう。"
-	para "しっかりじゅんびして"
+	para "しっかり準備して"
 	line "いくんだよ。"
 	done
 
 ElmStudyingEggText:
 	text "ウツギ「あきらめるな"
 	line "タマゴのことが"
-	cont "わかったらでんわする"
+	cont "わかったら電話する"
 	done
 
 ElmAideHasEggText:
@@ -1249,7 +1249,7 @@ ElmThoughtEggHatchedText:
 
 ShowElmTogepiText1:
 	text "ウツギ「<PLAY_G>、"
-	line "げんきそうだね！"
+	line "元気そうだね！"
 	done
 
 ShowElmTogepiText2:
@@ -1263,7 +1263,7 @@ ShowElmTogepiText3:
 	cont "うまれるんだ……"
 	para "いや、ぜんぶじゃ"
 	line "ないかもしれない。"
-	para "まだまだけんきゅう"
+	para "まだまだ研究"
 	line "することがあるなあ。"
 	done
 
@@ -1279,12 +1279,12 @@ ElmGiveEverstoneText1:
 ElmGiveEverstoneText2:
 	text "かわらずのいしだ。"
 	para "ポケモンはレベルが"
-	line "あがるとしんかする"
+	line "あがると進化する"
 	cont "ものもいる。"
 	para "かわらずのいしを"
 	line "もたせると"
-	para "しんかしないんだ。"
-	line "しんかさせたくない"
+	para "進化しないんだ。"
+	line "進化させたくない"
 	cont "ポケモンにもたせて"
 	done
 
@@ -1295,20 +1295,20 @@ ElmText_CallYou:
 	done
 
 AideText_AfterTheft:
-	text "でんわするからね。"
+	text "電話するからね。"
 	line "……はあ……"
 	cont "ぬすまれた"
 	para "ポケモン……"
 	line "いまどうしている"
 	para "んだろう。"
-	line "わるいひとにそだて"
+	line "悪いひとにそだて"
 	done
 
 ElmGiveMasterBallText1:
 	text "られるとわるくなる。"
 	line "！"
 	cont "ウツギ「<PLAY_G>、"
-	cont "おかげでけんきゅうが"
+	cont "おかげで研究が"
 	para "どんどんすすむよ！"
 	line "これをおれいに"
 	done
@@ -1321,19 +1321,19 @@ ElmGiveMasterBallText2:
 	cont "どんなポケモンも"
 	para "かならずつかまるぞ。"
 	line "みとめられた"
-	cont "けんきゅうしゃしか"
+	cont "研究しゃしか"
 	para "もてないんだ。"
 	line "ぼくよりきみのほうが"
 	cont "<PLAY_G>！"
 	done
 
 ElmGiveTicketText1:
-	text "うまくつかえるだろう"
+	text "うまくつ変えるだろう"
 	line "ウツギ「<PLAY_G>！"
 	para "きてくれたか！"
-	line "でんわしたのは"
+	line "電話したのは"
 	cont "わたしたいものが"
-	para "あったからなんだ。"
+	para "あっ宝なんだ。"
 	line "ほら！"
 	para "ふねのチケットだ。"
 	line "これでカントーへ"
@@ -1341,7 +1341,7 @@ ElmGiveTicketText1:
 
 ElmGiveTicketText2:
 	text "かえれるよ。"
-	para "ふねはアサギからだ。"
+	para "ふねはアサギ体。"
 	line "まあきみなら"
 	cont "<PLAY_G>。"
 	para "もうしってる"
@@ -1358,8 +1358,8 @@ ElmsLabMonEggText: ; unreferenced
 	done
 
 AideText_GiveYouPotion:
-	text "<PLAY_G>，"
-	line "けんきゅうしている"
+	text "<PLAY_G>、"
+	line "研究している"
 	cont "タマゴだ。"
 	done
 
@@ -1369,7 +1369,7 @@ AideText_AlwaysBusy:
 	done
 
 AideText_TheftTestimony:
-	text "ふたりきりだから"
+	text "二人きりだから"
 	line "いつもいそがしいよ。"
 	para "そとで大きなおとが"
 	line "したんだ……"
@@ -1377,7 +1377,7 @@ AideText_TheftTestimony:
 	para "だれかがポケモンを"
 	line "ぬすんでいたんだ。"
 	para "そんなひどいことを"
-	line "するひとがいるなんて"
+	line "する人がいるなんて"
 	cont "……はあ……"
 	para "ぬすまれた"
 	line "ポケモン……"
@@ -1387,7 +1387,7 @@ AideText_TheftTestimony:
 
 AideText_GiveYouBalls:
 	text "<PLAY_G>！"
-	para "わるいひとにそだて"
+	para "悪いひとにそだて"
 	line "られるとわるくなる。"
 	done
 
@@ -1396,7 +1396,7 @@ AideText_ExplainBalls:
 	line "あつめるときつかえ！"
 	para "ずかんをうめるには"
 	line "ポケモンをつかまえろ"
-	cont "やせいのポケモンに"
+	cont "野生のポケモンに"
 	done
 
 ElmsLabOfficerText1:
@@ -1415,20 +1415,20 @@ ElmsLabOfficerText1:
 	done
 
 ElmsLabOfficerText2:
-	text "なまえを"
+	text "名前を"
 	para "しってるかい？"
 	line "……シルバーか？"
-	para "よし、おぼえた！"
+	para "よし、覚えた！"
 	done
 
 ElmsLabWindowText1:
 	text "シルバーだな。"
-	para "きょうりょく感謝だ！"
-	line "まどがあいている。"
+	para "今日りょく感謝だ！"
+	line "まどが相手いる。"
 	done
 
 ElmsLabWindowText2:
-	text "きもちのいいかぜが"
+	text "気持ちのいいかぜが"
 	line "はいってくる。"
 	done
 
@@ -1437,7 +1437,7 @@ ElmsLabTravelTip1Text:
 	line "しのびこんだのか！"
 	para "<PLAYER>はほんを"
 	para "ひらいた。"
-	line "たびのコツ１："
+	line "たびのコツ1:"
 	done
 
 ElmsLabTravelTip2Text:
@@ -1445,29 +1445,29 @@ ElmsLabTravelTip2Text:
 	line "メニューがひらく。"
 	para "<PLAYER>はほんを"
 	para "ひらいた。"
-	line "たびのコツ２："
+	line "たびのコツ2:"
 	done
 
 ElmsLabTravelTip3Text:
 	text "レポートで"
-	line "きろくのこそう！"
+	line "記録のこそう！"
 	para "<PLAYER>はほんを"
 	para "ひらいた。"
-	line "たびのコツ３："
+	line "たびのコツ3:"
 	cont "バッグでセレクト"
 	done
 
 ElmsLabTravelTip4Text:
-	text "おすとどうぐを"
+	text "おすと道具を"
 	line "いれかえられる。"
 	para "<PLAYER>はほんを"
 	para "ひらいた。"
-	line "たびのコツ４："
-	cont "ワザをみるとき"
+	line "たびのコツ4:"
+	cont "ワザを見るとき"
 	done
 
 ElmsLabTrashcanText:
-	text "Ａボタンで"
+	text "エーボタンで"
 	line "ならびかえられる。"
 	done
 

@@ -33,7 +33,7 @@ WadeGreetText:
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "いいてんきだよね？"
+	line "いい天気だよね？"
 	done
 
 WadeGreetDayText:
@@ -43,7 +43,7 @@ WadeGreetDayText:
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "いいてんきだよね？"
+	line "いい天気だよね？"
 	done
 
 WadeGreetNiteText:
@@ -57,16 +57,16 @@ WadeGreetNiteText:
 
 WadeGenericText:
 	text "きみのポケモンは"
-	line "げんきにしてる？"
+	line "元気にしてる？"
 
 	para "ぼくのポケモンは"
-	line "げんきすぎてこまるよ"
+	line "元気すぎてこまるよ"
 	cont "。"
 
 	para "なかでも@"
 	text_ram wStringBuffer4
 	text_start
-	line "がいちばんたいへんで"
-	cont "あそぶだけでぼくが"
+	line "が一番たいへんで"
+	cont "遊ぶだけでぼくが"
 	cont "くたくたになるよ。"
 	done

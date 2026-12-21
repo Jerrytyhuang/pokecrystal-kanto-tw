@@ -104,7 +104,7 @@ MeetMomTalkedScript:
 	sjump MeetMomScript
 
 PokegearName:
-	db "#GEAR@"
+	db "#ジーイーエーアール@"
 
 PlayersHouse1FReceiveItemStd:
 	jumpstd ReceiveItemScript
@@ -212,14 +212,14 @@ MomWalksBackMovement:
 
 ElmsLookingForYouText:
 	text "あら、<PLAYER>！"
-	line "おとなりのウツギ博士"
+	line "大人りのウツギ博士"
 
 	para "がよんでいたわよ。"
 
 	para "なにかたのみたい"
 	line "ことがあるみたい。"
 
-	para "そう！わすれるとこ！"
+	para "そう！忘れるとこ！"
 	line "あなたのポケギア"
 
 	para "しゅうりから"
@@ -234,10 +234,10 @@ MomGivesPokegearText:
 
 	para "りっぱなトレーナーに"
 	line "なるにはひっすの"
-	cont "どうぐよね。"
+	cont "道具よね。"
 
-	para "あら、ようびがまだ"
-	line "せっていされてないわ"
+	para "あら、曜日がまだ"
+	line "設定されてないわ"
 
 	para "わすれずにいれてね！"
 	done
@@ -247,34 +247,34 @@ IsItDSTText:
 	done
 
 ComeHomeForDSTText:
-	text "サマータイムのとけい"
+	text "サマータイムの時計"
 	line "をかえたかったら"
 
-	para "いつでもおかあさんに"
+	para "いつでもお母さんに"
 	line "いってね。"
 
-	para "そうそう、でんわの"
+	para "そうそう、電話の"
 	line "つかいかたはわかる？"
 	done
 
 KnowTheInstructionsText:
 	text "ポケギアをひらいて"
-	line "でんわのアイコンを"
+	line "電話のアイコンを"
 	cont "えらぶのよね？"
 	done
 
 DontKnowTheInstructionsText:
-	text "せつめいしょをみるわ"
+	text "説明しょを見るわ"
 
 	para "ポケギアをひらいて"
-	line "でんわのアイコンね。"
+	line "電話のアイコンね。"
 	done
 
 InstructionsNextText:
-	text "ばんごうはメモリに"
-	line "ほぞんされるわ。"
+	text "番号はメモリに"
+	line "保存されるわ。"
 
-	para "かけたいひとを"
+	para "かけたい人を"
 	line "えらぶだけでいいの。"
 
 	para "べんりねえ！"
@@ -300,7 +300,7 @@ SoWhatWasProfElmsErrandText:
 	done
 
 ImBehindYouText:
-	text "おかあさんはいつでも"
+	text "お母さんはいつでも"
 
 	para "おうえんしてるわ！"
 	line "おはよう<PLAY_G>！"
@@ -328,10 +328,10 @@ NeighborText:
 	line "ウツギ博士のじょしゅ"
 
 	para "になりたいんだって。"
-	line "ポケモンがほんとうに"
+	line "ポケモンが本当に"
 
 	para "すきなのねえ！"
-	line "おかあさんのとくい"
+	line "お母さんのとくい"
 	done
 
 PlayersHouse1FStoveText:
@@ -353,10 +353,10 @@ PlayersHouse1FFridgeText:
 	done
 
 PlayersHouse1FTVText:
-	text "テレビでえいが："
+	text "テレビでえいが:"
 	line "ほしぞらのした"
 
-	para "２にんのしょうねんが"
+	para "2にんのしょうねんが"
 
 	para "ぼうけんへ……"
 	done

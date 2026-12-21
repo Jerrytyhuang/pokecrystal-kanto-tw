@@ -7,7 +7,7 @@ ItemPocketNames:
 	dw .TM
 	assert_table_length NUM_ITEM_TYPES
 
-.Item: db "どうぐ@"
-.Key:  db "たいせつ@"
+.Item: db "道具@"
+.Key:  db "大切@"
 .Ball: db "ボール@"
 .TM:   db "わざマシン@"

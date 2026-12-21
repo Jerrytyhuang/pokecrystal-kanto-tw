@@ -1,53 +1,5 @@
 ; Functions dealing with VRAM.
 
-TW_VBlankGDMA::
-; Kanto TW: send wTWStageAttr and wTWStageTile (32x18) to the BG map at
-; hBGMapAddress with two general-purpose DMAs (CPU halted, 72 x 16 bytes),
-; so a screen's attributes and tile ids change in the same VBlank.
-	ldh a, [rWBK]
-	push af
-	ld a, BANK(wTWStageAttr)
-	ldh [rWBK], a
-	ldh a, [rVBK]
-	push af
-	ldh a, [hBGMapAddress + 1]
-	and $1f
-	ld b, a
-	ldh a, [hBGMapAddress]
-	ld c, a
-	ld a, 1
-	ldh [rVBK], a
-	ld a, HIGH(wTWStageAttr)
-	ldh [rVDMA_SRC_HIGH], a
-	ld a, LOW(wTWStageAttr)
-	ldh [rVDMA_SRC_LOW], a
-	ld a, b
-	ldh [rVDMA_DEST_HIGH], a
-	ld a, c
-	ldh [rVDMA_DEST_LOW], a
-	ld a, BG_MAP_WIDTH * SCREEN_HEIGHT / 16 - 1
-	ldh [rVDMA_LEN], a
-	xor a
-	ldh [rVBK], a
-	ld a, HIGH(wTWStageTile)
-	ldh [rVDMA_SRC_HIGH], a
-	ld a, LOW(wTWStageTile)
-	ldh [rVDMA_SRC_LOW], a
-	ld a, b
-	ldh [rVDMA_DEST_HIGH], a
-	ld a, c
-	ldh [rVDMA_DEST_LOW], a
-	ld a, BG_MAP_WIDTH * SCREEN_HEIGHT / 16 - 1
-	ldh [rVDMA_LEN], a
-	pop af
-	ldh [rVBK], a
-	pop af
-	ldh [rWBK], a
-	xor a
-	ld [wTWGDMA], a
-	ld [wTWLcdValid], a
-	ret
-
 DMATransfer::
 ; Return carry if the transfer is completed.
 
@@ -172,12 +124,10 @@ UpdateBGMap::
 	ldh a, [hBGMapMode]
 	and a ; 0
 	ret z
-	ld hl, wTWLcdValid ; Kanto TW: the BG map changes (TW_LcdMark)
-	ld [hl], 0
 
 ; BG Map 0
 	dec a ; 1
-	jr z, .tiles_tw
+	jr z, .Tiles
 	dec a ; 2
 	jr z, .Attr
 
@@ -219,21 +169,6 @@ UpdateBGMap::
 
 	ld a, 0
 	ldh [rVBK], a
-	ret
-
-.tiles_tw
-; Kanto TW: bank-1 glyph attributes placed with hBGMapMode 0 are not on the
-; LCD yet: send attributes and tile ids together, a few rows per VBlank
-	ld a, [wTWAttrDirty]
-	and a
-	jr z, .Tiles
-	ldh a, [hROMBank]
-	push af
-	ld a, BANK(TW_VBlankTilesAttrs)
-	rst Bankswitch
-	call TW_VBlankTilesAttrs
-	pop af
-	rst Bankswitch
 	ret
 
 .Tiles:

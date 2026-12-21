@@ -46,7 +46,7 @@ Route32Pokecenter1FCooltrainerFScript:
 Route32Pokecenter1FFishingGuruText_Question:
 	text "ここはいい"
 	line "つりスポットだぞ。"
-	para "つってるひとを"
+	para "つってる人を"
 	line "みただろ？きみは？"
 	para "つりざおを"
 	line "やろうか？"
@@ -81,7 +81,7 @@ Route32Pokecenter1FCooltrainerFText:
 	text "ポケモンになにを"
 	line "もたせようかな？"
 	para "こうげきりょくが"
-	line "あがるどうぐがいいな。"
+	line "あがる道具がいいな。"
 	done
 
 Route32Pokecenter1F_MapEvents:

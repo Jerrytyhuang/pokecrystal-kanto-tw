@@ -24,7 +24,7 @@ UnusedSweetHoneyBagFullText: ; unreferenced
 UnusedSweetHoneyGiveText: ; unreferenced
 	text "ほら どうぞ！"
 	line "この あまいミツを"
-	cont "つかって みてね！"
+	cont "使って みてね！"
 	done
 
 UnusedGotSweetHoneyText: ; unreferenced

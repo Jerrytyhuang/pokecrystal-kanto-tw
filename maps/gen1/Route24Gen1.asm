@@ -108,7 +108,7 @@ Route24G1TM45:
 
 TrainerRoute24G1Bridge1SeenText:
 	text "ここはおおきな橋だ！"
-	line "ぼくたち５にんにかてば"
+	line "ぼくたち5にんにかてば"
 	cont "すごいしょうひんを"
 	cont "あげるぜ！"
 	para "じしんはあるか？"
@@ -116,26 +116,26 @@ TrainerRoute24G1Bridge1SeenText:
 	done
 
 TrainerRoute24G1Bridge1BeatenText:
-	text "全力をだしたから"
+	text "全力をだし宝"
 	done
 
 TrainerRoute24G1Bridge1AfterText:
 	text "くいはないよ！"
-	line "ぼくが２ばんめだ！"
+	line "ぼくが2ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge2SeenText:
 	text "ほんきでいくぞ！"
-	line "まけるなんて？"
+	line "負けるなんて？"
 	done
 
 TrainerRoute24G1Bridge2BeatenText:
-	text "全力をだしたから"
+	text "全力をだし宝"
 	done
 
 TrainerRoute24G1Bridge2AfterText:
 	text "くいはないよ！"
-	line "３ばんめだ！"
+	line "3ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge3SeenText:
@@ -144,12 +144,12 @@ TrainerRoute24G1Bridge3SeenText:
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
-	text "全力をだしたから"
+	text "全力をだし宝"
 	done
 
 TrainerRoute24G1Bridge3AfterText:
 	text "くいはないよ！"
-	line "４ばんめだ！"
+	line "4ばんめだ！"
 	done
 
 TrainerRoute24G1Bridge4SeenText:
@@ -162,12 +162,12 @@ TrainerRoute24G1Bridge4BeatenText:
 	done
 
 TrainerRoute24G1Bridge4AfterText:
-	text "全力をだしたから"
+	text "全力をだし宝"
 	line "くいはないよ！"
 	done
 
 TrainerRoute24G1Bridge5SeenText:
-	text "よし！５ばんめだ！"
+	text "よし！5ばんめだ！"
 	line "たたきのめしてやる！"
 	done
 
@@ -176,12 +176,12 @@ TrainerRoute24G1Bridge5BeatenText:
 	done
 
 TrainerRoute24G1Bridge5AfterText:
-	text "全力をだしたから"
+	text "全力をだし宝"
 	line "くいはないよ！"
 	done
 
 TrainerRoute24G1GrassSeenText:
-	text "くさむらから"
+	text "草むらから"
 	line "みてたぞ！"
 	done
 
@@ -195,7 +195,7 @@ TrainerRoute24G1GrassAfterText:
 	done
 
 Route24G1ContestText:
-	text "おめでとう！５にんの"
+	text "おめでとう！5にんの"
 	line "トレーナーにかちぬいた"
 	para "すごいしょうひんをやる"
 	line "！"
@@ -204,10 +204,10 @@ Route24G1ContestText:
 Route24G1JoinRocketText:
 	text "ところでロケットだんに"
 	line "はいらないか？"
-	para "ポケモンでわるいことを"
+	para "ポケモンで悪いことを"
 	line "するしゅうだんだ！"
 	para "はいらないか？"
-	para "ほんとうにいいのか？"
+	para "本当にいいのか？"
 	para "さあ、はいれよ！"
 	para "はいれっていってるだろ"
 	para "そうか、ならちょっと"
@@ -217,7 +217,7 @@ Route24G1JoinRocketText:
 	done
 
 Route24G1RocketBeatenText:
-	text "ああっ！つよいな！"
+	text "ああっ！強いな！"
 	prompt
 
 Route24G1RocketAfterText:
@@ -227,11 +227,11 @@ Route24G1RocketAfterText:
 	done
 
 Route24G1DamianOfferText:
-	text "そだてるのがへたなんだ"
+	text "育てるのがへたなんだ"
 	para "ちゃんとせわができず"
 	line "ヒトカゲをにがそうと"
 	cont "おもってるんだ……"
-	para "だいじにそだてて"
+	para "大事に育てて"
 	line "くれるならあげるよ。"
 	cont "。"
 	done
@@ -247,7 +247,7 @@ Route24G1DamianReleaseText:
 	done
 
 Route24G1DamianHowsItText:
-	text "ヒトカゲはげんきかい？"
+	text "ヒトカゲは元気かい？"
 	done
 Route24Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -185,7 +185,7 @@ Route39MiltankText:
 	done
 
 SailorEugeneSeenText:
-	text "アサギに戻ったばかり"
+	text "アサギにもどったばかり"
 
 	para "ポケモン勝負は"
 	line "いかがかな？"
@@ -196,8 +196,8 @@ SailorEugeneBeatenText:
 	done
 
 SailorEugeneAfterBattleText:
-	text "俺のポケモンは海外で"
-	line "捕まえて育てたんだ。"
+	text "おれのポケモンは海外で"
+	line "つかまえて育てたんだ。"
 	cont "。"
 
 	para "長い船旅の"
@@ -205,7 +205,7 @@ SailorEugeneAfterBattleText:
 	done
 
 PokefanmDerekSeenText:
-	text "自慢のピカチュウを"
+	text "じまんのピカチュウを"
 	line "見せびらかすチャンス"
 	done
 
@@ -215,9 +215,9 @@ PokefanmDerekBeatenText:
 	done
 
 PokefanMDerekText_NotBragging:
-	text "自慢話は聞かないわ！"
+	text "じまん話は聞かないわ！"
 
-	para "他人の自慢を聞かない"
+	para "他人のじまんを聞かない"
 	line "のがファン同士の"
 	cont "ルールなのよ！"
 	done
@@ -226,7 +226,7 @@ PokefanfRuthSeenText:
 	text "なんてかわいい"
 	line "ポケモンなの。"
 
-	para "お互いにポケモンを"
+	para "おたがいにポケモンを"
 	line "見せ合いましょうよ。"
 	done
 
@@ -238,7 +238,7 @@ PokefanfRuthAfterBattleText:
 	text "ベイビィポケモンって"
 	line "知ってる？"
 
-	para "きっと超かわいい"
+	para "きっとちょうかわいい"
 	line "わよね！"
 	done
 
@@ -260,10 +260,10 @@ PsychicNormanBeatenText:
 
 PsychicNormanAfterBattleText:
 	text "ポケモンにはそれぞれ"
-	line "違う才能があるだろう"
+	line "ちがう才能があるだろう"
 
 	para "人間も同じだ。"
-	line "誰にだって自分の"
+	line "だれにだって自分の"
 	cont "可能性があるのさ。"
 	done
 
@@ -292,22 +292,22 @@ PokefanfJaimeAfterBattleText:
 	line "ここで特訓するのが"
 	cont "好きみたいでね。"
 
-	para "ここで鍛えると"
+	para "ここできたえると"
 	line "よそよりも私に"
-	cont "懐きやすいみたい"
+	cont "なつきやすいみたい"
 	cont "なのよね。"
 	done
 
 Route39SignText:
 	text "39番道路"
 
-	para "アサギ － エンジュ"
+	para "アサギ ー エンジュ"
 	done
 
 MoomooFarmSignText:
 	text "モーモー牧場"
 
-	para "新鮮でおいしい"
+	para "しんせんでおいしい"
 	line "ミルクをどうぞ"
 	done
 
@@ -318,7 +318,7 @@ Route39TrainerTipsText:
 	line "ポケモンが落ちて"
 	cont "くるぞ。"
 
-	para "木によって違う種類の"
+	para "木によってちがう種類の"
 	line "ポケモンが出るから"
 	cont "。"
 

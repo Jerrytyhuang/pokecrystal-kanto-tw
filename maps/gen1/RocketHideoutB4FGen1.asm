@@ -155,7 +155,7 @@ HideoutB4FPaybackText:
 	line "はじをかかせたな！"
 	para "こぞう、"
 	line "しかえしの"
-	cont "じかんだ！"
+	cont "時間だ！"
 	done
 
 HideoutB4FDreadfulTwerpText:
@@ -165,7 +165,7 @@ HideoutB4FDreadfulTwerpText:
 
 HideoutB4FBlastOffText:
 	text "ロケットだん、また"
-	line "とばされる〜！"
+	line "とばされるー！"
 	done
 
 HideoutB4FGiovanniImpressedText:
@@ -180,8 +180,8 @@ HideoutB4FGiovanniCannotBeText:
 	prompt
 
 HideoutB4FGiovanniMeetAgainText:
-	text "ポケモンをたいせつに"
-	line "そだてているようだな。"
+	text "ポケモンを大切に"
+	line "育てているようだな。"
 	para "おまえのようなガキには"
 	line "わたしのねらいは"
 	cont "一生わからないだろう。"
@@ -209,7 +209,7 @@ HideoutB4FRocketAfterText:
 
 HideoutB4FFoundScopeText:
 	text "<PLAYER>は"
-	line "スコープをみつけた！"
+	line "スコープを見つけた！"
 	done
 
 HideoutB4FFoundLiftKeyText:

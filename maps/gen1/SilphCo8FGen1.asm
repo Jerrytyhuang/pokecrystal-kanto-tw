@@ -71,12 +71,12 @@ TrainerSilphCo8FG1ABeatenText:
 
 TrainerSilphCo8FG1AAfterText:
 	text "引き返さねえなら"
-	line "応援を"
+	line "おうえんを"
 	cont "呼ぶぞ！"
 	done
 
 TrainerSilphCo8FG1BSeenText:
-	text "おれたちの邪魔"
+	text "おれたちのじゃま"
 	line "しやがって！"
 	done
 
@@ -93,7 +93,7 @@ TrainerSilphCo8FG1BAfterText:
 
 TrainerSilphCo8FG1CSeenText:
 	text "おれはロケット"
-	line "4兄弟のひとりだ！"
+	line "4兄弟の一人だ！"
 	done
 
 TrainerSilphCo8FG1CBeatenText:

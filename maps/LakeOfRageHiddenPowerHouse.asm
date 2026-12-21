@@ -35,7 +35,7 @@ HiddenPowerGuyText1:
 	line "とおくまで きたな…"
 
 	para "ここで めいそうし"
-	line "あらたな ちからが"
+	line "あらたな 力が"
 	cont "めざめた のじゃ。"
 
 	para "きみの ポケモンにも"
@@ -48,12 +48,12 @@ HiddenPowerGuyText2:
 	line "めざめるパワー じゃ！"
 
 	para "ポケモンの ひめた"
-	line "ちからを ひきだして"
+	line "力を ひきだして"
 	cont "こうげき するぞ。"
 
 	para "タイプや いりょくは"
 	line "ポケモンごとに"
-	cont "かわるのじゃ。"
+	cont "変わるのじゃ。"
 	done
 
 HiddenPowerGuyText3:

@@ -177,12 +177,12 @@ Route46FruitTree2:
 HikerBaileySeenText:
 	text "よし！"
 	line "山のポケモンの"
-	cont "ちからをみせてやる！"
+	cont "力をみせてやる！"
 	done
 
 HikerBaileyBeatenText:
 	text "まいった！"
-	line "きみのちからを"
+	line "きみの力を"
 	cont "みとめるぜ！"
 	done
 
@@ -195,8 +195,8 @@ HikerBaileyAfterBattleText:
 
 CamperTedSeenText:
 	text "あたしもポケモンを"
-	line "そだてているの！"
-	para "しょうぶしてくれる？"
+	line "育てているの！"
+	para "勝負してくれる？"
 	done
 
 CamperTedBeatenText:
@@ -212,8 +212,8 @@ CamperTedAfterBattleText:
 
 PicnickerErin1SeenText:
 	text "あたしもポケモンを"
-	line "そだてているの！"
-	para "しょうぶしてくれる？"
+	line "育てているの！"
+	para "勝負してくれる？"
 	done
 
 PicnickerErin1BeatenText:
@@ -223,7 +223,7 @@ PicnickerErin1BeatenText:
 PicnickerErinAfterBattleText:
 	text "いろんなジムを"
 	line "まわったけど"
-	cont "コガネジムがいちばん。"
+	cont "コガネジムが一番。"
 	para "きれいなはなが"
 	line "いっぱいなの！"
 	done
@@ -233,14 +233,14 @@ PicnickerErin2BeatenText:
 	line "いつもまけちゃう！"
 	para "もっとがんばるわ！"
 	para "とにかくなんども"
-	line "しょうぶしてくれて"
+	line "勝負してくれて"
 	cont "ありがとう。"
-	cont "これ、やくそくの"
+	cont "これ、約束の"
 	cont "プレゼントよ。"
 	done
 
 Route46SignText:
-	text "46ばんどうろ"
+	text "46ばん道路"
 	para "このさき やまみち"
 	done
 

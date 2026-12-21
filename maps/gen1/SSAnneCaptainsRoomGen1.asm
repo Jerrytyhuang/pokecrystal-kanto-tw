@@ -63,8 +63,8 @@ SSAnneCaptainG1BetterText:
 	cont "だいぶらくになったよ！"
 	para "ぼくのいあいぎりを"
 	line "みてみたいかい？"
-	para "げんきだったら"
-	line "，"
+	para "元気だったら"
+	line "、"
 	cont "みせてあげたんだが……"
 	para "そうだ！"
 	line "これをあげよう！"
@@ -76,13 +76,13 @@ SSAnneCaptainG1BetterText:
 SSAnneCaptainG1NotSickText:
 	text "せんちょう「ふう！"
 	para "ふなよいもなおったし"
-	line "，"
-	cont "しゅっこうのじかんだ。"
+	line "、"
+	cont "しゅっこうの時間だ。"
 	done
 
 SSAnneCaptainG1NoRoomText:
 	text "おっと！"
-	line "どうぐがいっぱいで"
+	line "道具がいっぱいで"
 	cont "もてないみたいだぞ！"
 	done
 SSAnneCaptainsRoomGen1_MapEvents:

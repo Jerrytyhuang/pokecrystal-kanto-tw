@@ -43,14 +43,14 @@ TohjoFallsCaveRadioScript:
 	end
 
 TohjoFallsCaveGiovanniIntroText:
-	text "たきのうえのほらあなを"
-	line "みつけるとはな。"
+	text "た昨日えのほらあなを"
+	line "見つけるとはな。"
 
 	para "……きこえるか？"
 	line "ラジオからのよびかけが"
 
 	para "ロケットだんはきえても"
-	line "オレのちからはそのまま"
+	line "オレの力はそのまま"
 
 	para "もういちどサカキに"
 	line "いどむかくごはあるか？"
@@ -64,7 +64,7 @@ TohjoFallsCaveGiovanniAcceptText:
 TohjoFallsCaveGiovanniWinText:
 	text "……みごとだ！"
 	line "ここまでたどりついた"
-	cont "ここまでの腕前だな。"
+	cont "ここまでのうでまえだな。"
 	done
 
 TohjoFallsCaveGiovanniAfterText:
@@ -76,7 +76,7 @@ TohjoFallsCaveGiovanniAfterText:
 	done
 
 TohjoFallsCaveGiovanniDeclineText:
-	text "じゅんびができたら"
+	text "準備ができたら"
 	line "またやってこい。"
 	done
 

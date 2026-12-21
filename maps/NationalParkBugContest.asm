@@ -116,7 +116,7 @@ NationalParkBugContestHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 BugCatchingContestant1AText:
-	text "タケオ「ゆうしょうは"
+	text "タケオ「優勝は"
 	line "ぼくのもの！じゃますな"
 	done
 
@@ -128,8 +128,8 @@ BugCatchingContestant2AText:
 
 BugCatchingContestant3AText:
 	text "ニック「すばやい"
-	line "しょうぶようのポケモン"
-	cont "そだてて るんだ。"
+	line "勝負ようのポケモン"
+	cont "育てて るんだ。"
 	done
 
 BugCatchingContestant4AText:
@@ -137,7 +137,7 @@ BugCatchingContestant4AText:
 	line "きに しないんだ。"
 
 	para "めずらしい ポケモンを"
-	line "さがしてる だけさ。"
+	line "探してる だけさ。"
 	done
 
 BugCatchingContestant5AText:
@@ -148,7 +148,7 @@ BugCatchingContestant5AText:
 	done
 
 BugCatchingContestant6AText:
-	text "バリー「HPけずってから"
+	text "バリー「体力けずってから"
 	line "ボールを なげるのが"
 	cont "コツ だぞ。"
 	done
@@ -176,30 +176,30 @@ BugCatchingContestant9AText:
 
 BugCatchingContestant10AText:
 	text "チップ「むしポケモンの"
-	line "けんきゅう したんだ。"
+	line "研究 したんだ。"
 
-	para "ぜったい かつぞ。"
+	para "ぜったい 勝つぞ。"
 	done
 
 NationalParkBugContestRelaxationSquareText:
-	text "しぜんこうえん"
+	text "自然こうえん"
 	line "きゅうけい ひろば"
 	done
 
 NationalParkBugContestBattleNoticeText:
 	text "なにが かいてある？"
 
-	para "しょうぶは くさむらで"
+	para "勝負は 草むらで"
 	line "おこなって ください。"
 
-	para "しぜんこうえん 事務所"
+	para "自然こうえん 事務所"
 	done
 
 NationalParkBugContestTrainerTipsText:
 	text "トレーナー 豆知識！"
 
 	para "メールを ひらいて"
-	line "STARTで いんさつ！"
+	line "スタートで いんさつ！"
 	done
 
 NationalParkBugContest_MapEvents:

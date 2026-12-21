@@ -1,16 +1,16 @@
 JoeyAskNumber1Text:
-	text "なあ、でんわばんごう"
+	text "なあ、電話番号"
 	line "教えてくれよ！"
 
 	para "勝負したくなったら"
-	line "でんわするからさ。"
+	line "電話するからさ。"
 
 	para "おれも新人だから"
-	line "おたがい励みになる"
+	line "おたがいはげみになる"
 	done
 
 JoeyAskNumber2Text:
-	text "でんわばんごう"
+	text "電話番号"
 	line "教えてくれるか？"
 
 	para "負けっぱなしはイヤ"
@@ -20,7 +20,7 @@ JoeyAskNumber2Text:
 
 JoeyNumberAcceptedText:
 	text "うずうずしたら"
-	line "でんわかけるぜ！"
+	line "電話かけるぜ！"
 	cont "！"
 	done
 
@@ -33,7 +33,7 @@ JoeyNumberDeclinedText:
 
 JoeyPhoneFullText:
 	text "えっ、なんだって？"
-	line "でんわ帳いっぱいだ"
+	line "電話帳いっぱいだ"
 	done
 
 JoeyRematchText:

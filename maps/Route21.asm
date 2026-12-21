@@ -52,12 +52,12 @@ SwimmermSethBeatenText:
 
 SwimmermSethAfterBattleText:
 	text "グレンの火山に"
-	line "生意気な奴がいた。"
+	line "生意気なやつがいた。"
 	done
 
 SwimmerfNikkiSeenText:
 	text "私が勝ったら"
-	line "日焼け止め塗ってね！"
+	line "日焼け止めぬってね！"
 	done
 
 SwimmerfNikkiBeatenText:
@@ -70,7 +70,7 @@ SwimmerfNikkiAfterBattleText:
 	done
 
 FisherArnoldSeenText:
-	text "釣りに飽きたから"
+	text "つりにあき宝"
 	line "勝負しようぜ！"
 	done
 
@@ -79,8 +79,8 @@ FisherArnoldBeatenText:
 	done
 
 FisherArnoldAfterBattleText:
-	text "大人しく釣りに"
-	line "戻るよ…"
+	text "大人しくつりに"
+	line "もどるよ…"
 	done
 
 Route21_MapEvents:

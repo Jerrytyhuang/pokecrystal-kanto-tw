@@ -27,7 +27,7 @@ BrentAnswerPhoneNiteText:
 
 BrentGreetText:
 	text "やあ、<PLAYER>"
-	line "げんきかい？"
+	line "元気かい？"
 
 	para "おれだよ、"
 	line "@"
@@ -37,7 +37,7 @@ BrentGreetText:
 
 BrentGreetDayText:
 	text "やあ、<PLAYER>"
-	line "げんきかい？"
+	line "元気かい？"
 
 	para "おれだよ、"
 	line "@"
@@ -47,7 +47,7 @@ BrentGreetDayText:
 
 BrentGreetNiteText:
 	text "やあ、<PLAYER>"
-	line "げんきかい？"
+	line "元気かい？"
 
 	para "おれだよ、"
 	line "@"
@@ -60,7 +60,7 @@ BrentGenericText:
 	line "ポケモンセンターから"
 	cont "でてきたのみたぞ。"
 
-	para "よくかいふくさせて"
+	para "よく回復させて"
 	line "いるんだな。かんしん"
 	cont "するよ。"
 

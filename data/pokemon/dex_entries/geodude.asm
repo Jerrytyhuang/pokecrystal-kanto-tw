@@ -1,10 +1,10 @@
 	db "がんせき@" ; species name
 	dw 4, 200 ; height (dm), weight (hg)
 
-	db   "がんじょうなからだが"
+	db   "がんじょうな体が"
 	next "じまんなのだ。"
-	next "なかまどうしで"
+	next "仲間どうしで"
 
-	page "からだをぶつけあい"
+	page "体をぶつけあい"
 	next "どちらがかたいかを"
 	next "きそいあっている。@"

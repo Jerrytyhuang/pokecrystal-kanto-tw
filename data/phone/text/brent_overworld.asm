@@ -13,18 +13,18 @@ BrentAskNumber1Text:
 	cont "あこがれ なんだ。"
 
 	para "マサキの ことを"
-	line "おしえて やるから、"
+	line "教えて やるから、"
 
-	para "でんわばんごうを"
-	line "おしえて くれよ。"
+	para "電話番号を"
+	line "教えて くれよ。"
 	done
 
 BrentAskNumber2Text:
 	text "マサキの ことを"
-	line "おしえて やるから、"
+	line "教えて やるから、"
 
-	para "でんわばんごうを"
-	line "おしえて くれよ。"
+	para "電話番号を"
+	line "教えて くれよ。"
 	done
 
 BrentNumberAcceptedText:
@@ -38,14 +38,14 @@ BrentNumberAcceptedText:
 	done
 
 BrentNumberDeclinedText:
-	text "こうかい するぞ…"
+	text "効果い するぞ…"
 
 	para "しらない からな。"
 	line "……"
 	done
 
 BrentPhoneFullText:
-	text "おや？ でんわちょうが"
+	text "おや？ 電話ちょうが"
 	line "いっぱいだ。"
 
 	para "マニアなら ちゃんと"

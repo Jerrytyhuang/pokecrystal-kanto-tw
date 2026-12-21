@@ -48,7 +48,7 @@ RockTunnel1FG1Sign:
 
 TrainerRockTunnel1FG1HikerASeenText:
 	text "このトンネルは"
-	line "長いぜ、坊主！"
+	line "長いぜ、ぼうず！"
 	done
 
 TrainerRockTunnel1FG1HikerABeatenText:
@@ -58,7 +58,7 @@ TrainerRockTunnel1FG1HikerABeatenText:
 
 TrainerRockTunnel1FG1HikerAAfterText:
 	text "イワークに気をつけろ"
-	line "ぎゅっと締めつくぞ！"
+	line "ぎゅっとしめつくぞ！"
 	done
 
 TrainerRockTunnel1FG1HikerBSeenText:
@@ -67,20 +67,20 @@ TrainerRockTunnel1FG1HikerBSeenText:
 	done
 
 TrainerRockTunnel1FG1HikerBBeatenText:
-	text "勘弁してくれ！"
-	line "何やってんだ俺は？"
+	text "かんべんしてくれ！"
+	line "何やってんだおれは？"
 	cont "出口はどこだ？"
 	done
 
 TrainerRockTunnel1FG1HikerBAfterText:
-	text "12番道路の眠った"
+	text "12番道路のねむった"
 	line "ポケモンのせいで"
 	cont "こっちに回るハメに！"
 	done
 
 TrainerRockTunnel1FG1HikerCSeenText:
-	text "よそ者は俺様に"
-	line "敬意を払えよな！"
+	text "よそ者はおれ様に"
+	line "敬意をはらえよな！"
 	done
 
 TrainerRockTunnel1FG1HikerCBeatenText:
@@ -88,7 +88,7 @@ TrainerRockTunnel1FG1HikerCBeatenText:
 	done
 
 TrainerRockTunnel1FG1HikerCAfterText:
-	text "お前の腕なら"
+	text "お前のうでなら"
 	line "登山もいけるぜ！"
 	done
 
@@ -104,7 +104,7 @@ TrainerRockTunnel1FG1PokemaniacBeatenText:
 
 TrainerRockTunnel1FG1PokemaniacAfterText:
 	text "まあいい、ズバット"
-	line "でも捕まえて帰ろ！"
+	line "でもつかまえて帰ろ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerASeenText:
@@ -129,7 +129,7 @@ TrainerRockTunnel1FG1PicnickerBSeenText:
 
 TrainerRockTunnel1FG1PicnickerBBeatenText:
 	text "私のポケモンが"
-	line "みんな倒れたわ！"
+	line "みんなたおれたわ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBAfterText:
@@ -144,17 +144,17 @@ TrainerRockTunnel1FG1PicnickerCSeenText:
 
 TrainerRockTunnel1FG1PicnickerCBeatenText:
 	text "あなた"
-	line "容赦ないわね！"
+	line "ようしゃないわね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCAfterText:
 	text "ふう！全身"
-	line "汗だくになっちゃった"
+	line "あせだくになっちゃった"
 	done
 
 RockTunnel1FG1SignText:
 	text "イワヤマトンネル"
-	line "ハナダ－シオン"
+	line "ハナダーシオン"
 	done
 RockTunnel1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -278,13 +278,13 @@ Route31CooltrainerMText:
 	text "くらやみのほらあな…"
 	para "なかをてらせる"
 	line "ポケモンがいれば"
-	cont "たんけんしたいな。"
+	cont "探検したいな。"
 	done
 
 BugCatcherWade1SeenText:
 	text "たくさんポケモンを"
 	line "つかまえたぞ。"
-	cont "しょうぶしよう！"
+	cont "勝負しよう！"
 	done
 
 BugCatcherWade1BeatenText:
@@ -292,7 +292,7 @@ BugCatcherWade1BeatenText:
 	done
 
 BugCatcherWade1AfterText:
-	text "６ぴきもっていても"
+	text "6ぴきもっていても"
 	line "まだつかまえられるぞ"
 	cont "つかまえたら"
 	para "じどうでボックスへ"
@@ -302,11 +302,11 @@ BugCatcherWade1AfterText:
 
 Text_Route31SleepyMan:
 	text "ん？"
-	line "ポケモンをさがして"
+	line "ポケモンを探して"
 	para "あるきすぎたんだ。"
 	line "あしがいたいし"
 	para "ねむいし……"
-	line "やせいのポケモンなら"
+	line "野生のポケモンなら"
 	para "かんたんにつかまり"
 	line "そう……"
 	cont "……ぐう……"
@@ -333,19 +333,19 @@ Text_Route31ReadingMail:
 	para "しったよ。"
 	line "とどけてくれて"
 	para "ありがとう。"
-	line "ともだちもいいやつで"
+	line "友達もいいやつで"
 	para "きみもすてきだな！"
 	line "なにかおれいを"
 	para "したいな！"
 	line "そうだ！"
 	para "これをあげよう！"
-	line "わざマシン５０は"
+	line "わざマシン50は"
 	done
 
 Text_Route31DescribeNightmare:
 	text "あくむだよ。"
-	line "ねているあいての"
-	para "ＨＰをけずる"
+	line "ねている相手の"
+	para "体力をけずる"
 	line "こわいワザさ。"
 	cont "うう……"
 	para "こわいな……"
@@ -373,22 +373,22 @@ Text_Route31DeclinedToHandOverMail:
 
 Text_Route31CantTakeLastMon:
 	text "もらっちゃったら"
-	line "なにでたたかうんだ？"
+	line "なにで戦うんだ？"
 	cont "くらやみのほらあなで"
 	done
 
 Route31YoungsterText:
 	text "いいポケモンを"
-	line "みつけたんだ。"
-	cont "よくそだてて"
+	line "見つけたんだ。"
+	cont "よく育てて"
 	para "ハヤトにいどむぞ。"
 	line "キキョウシティの"
 	para "ジムリーダーなんだ。"
-	line "３１ばんどうろ"
+	line "31ばん道路"
 	done
 
 Route31SignText:
-	text "キキョウ－ヨシノ"
+	text "キキョウーヨシノ"
 	para "くらやみのほらあな"
 	done
 

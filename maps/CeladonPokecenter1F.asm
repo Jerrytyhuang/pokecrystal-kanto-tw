@@ -87,21 +87,21 @@ CeladonPokecenter1FPharmacistText:
 	done
 
 CeladonEusineText1:
-	text "ミナキ：やあ！"
+	text "ミナキ:やあ！"
 
-	para "ひさしぶりにこきょうへ"
+	para "ひさしぶりにこ今日へ"
 	line "もどってきたのさ。"
 	done
 
 EusineLeavesCeladonText:
-	text "<PLAYER>，"
+	text "<PLAYER>、"
 	line "きいたかい？"
 
 	para "スズのとうに"
 	line "にじいろのポケモンが"
 	cont "あらわれたらしい。"
 
-	para "体力もかいふくした"
+	para "体力も回復した"
 	line "エンジュへいくよ。"
 
 	para "またあとであおう、"
@@ -112,7 +112,7 @@ NoBeastsText:
 	text "ああ、そうそう、"
 	line "<PLAYER>."
 
-	para "でんせつのライコウと"
+	para "伝説のライコウと"
 	line "エンテイはもう"
 	cont "つかまえたかい？"
 
@@ -121,7 +121,7 @@ NoBeastsText:
 	para "そうか……"
 
 	para "どちらか1ぴきでも"
-	line "つかまえたらおしえて"
+	line "つかまえたら教えて"
 
 	para "たのむよ、"
 	line "<PLAYER>！"

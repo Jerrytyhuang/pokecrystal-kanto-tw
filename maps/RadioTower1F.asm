@@ -158,7 +158,7 @@ RadioTower1FRadioCardWomanScript:
 	end
 
 .RadioCardText:
-	db "RADIO CARD@"
+	db "アールエーディーアイオー シーエーアールディー@"
 
 .ReceiveItem:
 	jumpstd ReceiveItemScript
@@ -216,13 +216,13 @@ RadioTower1FReceptionistWelcomeText:
 
 RadioTower1FReceptionistNoToursText:
 	text "もうしわけありません"
-	line "きょうは見学できません"
+	line "今日は見学できません"
 	done
 
 RadioTower1FLuckyNumberManAskToPlayText:
 	text "こんにちは ラッキー"
 	line "ナンバーショーです！"
-	para "ポケモンのID番号を"
+	para "ポケモンのアイディー番号を"
 	line "確認しますか？"
 	para "見事あたれば"
 	line "賞品をプレゼント！"
@@ -247,33 +247,33 @@ RadioTower1FLuckyNumberManDotDotDotText:
 
 RadioTower1FLuckyNumberManComeAgainText:
 	text "また来週"
-	line "挑戦してくださいね！"
+	line "ちょうせんしてくださいね！"
 	done
 
 RadioTower1FLuckyNumberManPerfectMatchText:
 	text "わあ！5ケタ"
-	line "すべて一致です！"
+	line "すべていっちです！"
 	para "特賞が出ました！"
 	para "マスターボールどうぞ"
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "おっ 下3ケタ一致！"
+	text "おっ 下3ケタいっち！"
 	line "！"
 	para "2等のがくしゅう"
 	line "そうちをどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "あっ 下2ケタ一致！"
+	text "あっ 下2ケタいっち！"
 	line "！"
 	para "3等のポイントアップ"
 	line "をどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManNoneOfYourIDNumbersMatchText:
-	text "残念ですが一致した"
-	line "IDはありませんでした"
+	text "残念ですがいっちした"
+	line "アイディーはありませんでした"
 	done
 
 RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
@@ -285,13 +285,13 @@ RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
 
 RadioTower1FRadioCardWomanOfferQuizText:
 	text "ただいま特別クイズ"
-	line "を開催中です！"
+	line "をかいさい中です！"
 	para "5問続けて正解で"
-	line "ラジオカード進呈！"
-	para "ポケギアに挿せば"
+	line "ラジオカードしんてい！"
+	para "ポケギアにさせば"
 	line "いつでもどこでも"
-	cont "ラジオが聴けますよ！"
-	para "挑戦しますか？"
+	cont "ラジオがきけますよ！"
+	para "ちょうせんしますか？"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
@@ -325,7 +325,7 @@ RadioTower1FRadioCardWomanQuestion5Text:
 	text "すごい！また正解！"
 	line "最後の問題です:"
 	para "コガネゲームコーナー"
-	line "のスロットの絵柄に"
+	line "のスロットのえがらに"
 	cont "ヒトカゲはある？"
 	done
 
@@ -349,7 +349,7 @@ RadioTower1FRadioCardWomanTuneInText:
 
 RadioTower1FRadioCardWomanWrongAnswerText:
 	text "あーっ 残念はずれ！"
-	line "また挑戦してね。"
+	line "またちょうせんしてね。"
 	cont "！"
 	done
 
@@ -360,7 +360,7 @@ RadioTower1FRadioCardWomanNotTakingQuizText:
 	done
 
 RadioTower1FLassText:
-	text "マイクっていいDJね"
+	text "マイクっていいディージェイね"
 	line "あまい声でうっとり"
 	cont "しちゃうわ！"
 	done
@@ -368,15 +368,15 @@ RadioTower1FLassText:
 RadioTower1FYoungsterText:
 	text "ポケモン講座の"
 	line "クルミちゃん大好き！"
-	para "まだ声しか聴いたこと"
+	para "まだ声しかきいたこと"
 	line "ないんだけどね。"
 	done
 
 GruntM3SeenText:
-	text "ラジオ塔を"
+	text "ラジオとうを"
 	line "乗っ取ったぜ！"
 	para "ロケット団の本当の"
-	line "恐ろしさを教えてやる"
+	line "おそろしさを教えてやる"
 	cont "！"
 	para "おれたちの強さを"
 	line "思い知らせてやる！"
@@ -394,19 +394,19 @@ GruntM3AfterBattleText:
 	done
 
 RadioTower1FDirectoryText:
-	text "1F うけつけ"
-	line "2F はんばいぶ"
-	para "3F じんじぶ"
-	line "4F せいさくぶ"
-	para "5F きょくちょう室"
+	text "1階 うけつけ"
+	line "2階 はんばいぶ"
+	para "3階 じんじぶ"
+	line "4階 せいさくぶ"
+	para "5階 きょくちょう室"
 	done
 
 RadioTower1FLuckyChannelSignText:
 	text "ラッキーチャンネル！"
-	para "ID番号で賞品を"
+	para "アイディー番号で賞品を"
 	line "当てよう！"
-	para "どんどん交換して"
-	line "いろんなID番号を"
+	para "どんどん効果んして"
+	line "いろんなアイディー番号を"
 	cont "集めよう！"
 	done
 

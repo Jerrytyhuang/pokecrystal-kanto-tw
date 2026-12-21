@@ -1,9 +1,9 @@
 	db "えかき@" ; species name
 	dw 12, 580 ; height (dm), weight (hg)
 
-	db   "尻尾の先から出る"
+	db   "しっぽの先から出る"
 	next "不思議な液体の色は"
-	next "1匹ごとに違う。"
+	next "1ひきごとにちがう。"
 
 	page "それは生まれたとき"
 	next "から決まっている"

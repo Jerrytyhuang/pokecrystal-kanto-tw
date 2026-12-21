@@ -273,18 +273,18 @@ Text_UseTackle:
 
 Text_ThisIsABigBattle:
 	text "なんだよ？"
-	line "だいじなしょうぶ"
+	line "大事な勝負"
 	cont "なんだから"
 	cont "じゃまするなよ！"
 	done
 
 YoungsterJoey1SeenText:
-	text "さっきまけたから"
+	text "さっきまけ宝"
 	line "もっとポケモン"
 	cont "あつめたいんだ。"
 	para "おっ、よわそうだな！"
 	line "よし、"
-	cont "しょうぶだ！"
+	cont "勝負だ！"
 	done
 
 YoungsterJoey1BeatenText:
@@ -294,7 +294,7 @@ YoungsterJoey1BeatenText:
 
 YoungsterJoey1AfterText:
 	text "ポケモンがおおいほうが"
-	line "つよいのかな？"
+	line "強いのかな？"
 	para "いや！どうあっても"
 	line "このこといっしょに"
 	cont "がんばるぞ！"
@@ -303,7 +303,7 @@ YoungsterJoey1AfterText:
 YoungsterMikeySeenText:
 	text "きみも"
 	line "トレーナーだろ？"
-	para "ならしょうぶするぞ！"
+	para "なら勝負するぞ！"
 	done
 
 YoungsterMikeyBeatenText:
@@ -312,16 +312,16 @@ YoungsterMikeyBeatenText:
 	done
 
 YoungsterMikeyAfterText:
-	text "つよいトレーナーに"
+	text "強いトレーナーに"
 	line "なるのはむずかしいな。"
-	para "もっといろんなひとと"
-	line "たたかうぞ。"
+	para "もっといろんな人と"
+	line "戦うぞ。"
 	done
 
 BugCatcherDonSeenText:
 	text "むしはいないけど"
 	line "トレーナーを"
-	cont "みつけたぞ！"
+	cont "見つけたぞ！"
 	done
 
 BugCatcherDonBeatenText:
@@ -343,7 +343,7 @@ Route30YoungsterText_DirectionsToMrPokemonsHouse:
 
 Route30YoungsterText_EveryoneIsBattling:
 	text "みんなたのしそうに"
-	line "しょうぶしてる！"
+	line "勝負してる！"
 	cont "きみもどう？"
 	done
 
@@ -351,12 +351,12 @@ Route30CooltrainerFText:
 	text "ぼくはちがうよ。"
 	para "でもトレーナーと"
 	line "めがあったら"
-	cont "しょうぶなんだって。"
+	cont "勝負なんだって。"
 	done
 
 Route30SignText:
-	text "30ばんどうろ"
-	para "キキョウ－ヨシノ"
+	text "30ばん道路"
+	para "キキョウーヨシノ"
 	done
 
 MrPokemonsHouseDirectionsSignText:
@@ -370,15 +370,15 @@ MrPokemonsHouseSignText:
 
 Route30TrainerTipsText:
 	text "トレーナーのヒント"
-	para "ひとのポケモンは"
+	para "人のポケモンは"
 	line "ぬすんではいけない！"
-	para "ボールはやせいの"
+	para "ボールは野生の"
 	line "ポケモンになげよう！"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
 	text "またまけた……"
-	line "つよいな！"
+	line "強いな！"
 	para "そうだ、これ"
 	line "わたすのわすれてた。"
 	para "これでポケモンを"

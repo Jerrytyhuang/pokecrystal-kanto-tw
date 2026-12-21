@@ -49,7 +49,7 @@ GiveSuperRodText:
 	text "そうだろそうだろ！"
 	line "おもったとおりだ！"
 
-	para "ほれ、つりなかまよ！"
+	para "ほれ、つり仲間よ！"
 	line "すごいつりざおだ！"
 	done
 
@@ -58,7 +58,7 @@ GaveSuperRodText:
 	line "つりをしてごらん。"
 
 	para "さおがちがうと"
-	line "釣れるポケモンもちがう"
+	line "つれるポケモンもちがう"
 	done
 
 DontWantSuperRodText:

@@ -43,9 +43,9 @@ Route11Gate2FG1OaksAideScript:
 
 
 Route11Gate2FG1YoungsterScriptText:
-	text "ポケモン こうかんの"
-	line "あいてを さがしてるの"
-	para "でも きょうは だれも"
+	text "ポケモン 効果んの"
+	line "相手を 探してるの"
+	para "でも 今日は だれも"
 	line "いなさそうね。"
 	done
 
@@ -64,34 +64,34 @@ Route11Gate2FG1RightBinocularsText:
 
 Route11Gate2FG1AideAskText:
 	text "やあ！ おぼえてる？"
-	line "オーキドはかせの"
+	line "オーキド博士の"
 	cont "。"
-	para "ポケモンを 30しゅるい"
+	para "ポケモンを 30種類"
 	line "つかまえていたら"
-	para "いい どうぐを"
+	para "いい 道具を"
 	line "あげるよ。"
 	done
 
 Route11Gate2FG1AideGiveText:
 	text "すごいな！"
-	line "30しゅるい いじょう"
+	line "30種類 いじょう"
 	cont "つかまえたんだね！"
 	cont "これを あげるよ！"
 	done
 
 Route11Gate2FG1AideNotEnoughText:
-	text "まだ 30しゅるい いか…"
+	text "まだ 30種類 いか…"
 	line "つかまえたら"
 	cont "また きてくれよ！"
 	done
 
 Route11Gate2FG1AideItemfinderText:
-	text "みえない どうぐが"
+	text "みえない 道具が"
 	line "落ちてることも ある。"
 	para "ダウジングマシンは"
 	line "近くに 反応するよ。"
 	para "場所までは わからない"
-	line "じぶんで さがして"
+	line "自分で 探して"
 	cont "みてくれよな！"
 	done
 Route11Gate2FGen1_MapEvents:

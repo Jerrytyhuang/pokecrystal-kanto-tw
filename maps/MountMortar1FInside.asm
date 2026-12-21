@@ -70,13 +70,13 @@ PokemaniacMillerSeenText:
 	done
 
 PokemaniacMillerBeatenText:
-	text "こんな こどもに"
-	line "まける なんて…"
+	text "こんな 子供に"
+	line "負ける なんて…"
 	done
 
 PokemaniacMillerAfterBattleText:
 	text "こないだ カラテおうに"
-	line "しょうぶ いどまれたが"
+	line "勝負 いどまれたが"
 	cont "むちゃくちゃつよかった"
 
 	para "ぼこぼこに"

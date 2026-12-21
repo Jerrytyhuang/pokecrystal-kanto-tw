@@ -32,18 +32,18 @@ MahoganyPokecenter1FPokefanMText:
 
 MahoganyPokecenter1FYoungsterText:
 	text "ぼくはポケモンを"
-	line "はやめにしんか"
+	line "はやめに進化"
 
 	para "させないようにしてる"
-	line "おぼえたいワザを"
+	line "覚えたいワザを"
 	cont "おぼえてからさ。"
 	done
 
 MahoganyPokecenter1FCooltrainerFText:
-	text "しんかすれば"
-	line "たしかにつよいけど"
+	text "進化すれば"
+	line "たしかに強いけど"
 
-	para "ワザをおぼえるのが"
+	para "ワザを覚えるのが"
 	line "おそくなるからな。"
 	done
 

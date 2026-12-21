@@ -27,7 +27,6 @@ SelectTradeOrDayCareMon:
 	ret
 
 InitPartyMenuLayout:
-	call TWEnableAltRing
 	call LoadPartyMenuGFX
 	call InitPartyMenuWithCancel
 	call InitPartyMenuGFX
@@ -94,7 +93,7 @@ PlacePartyNicknames:
 	ld a, b
 	call GetNickname
 	pop hl
-	place_string_sq ; Kanto TW: 4-5 glyph names are squeezed to fit before the level
+	call PlaceString
 	pop hl
 	ld de, 2 * SCREEN_WIDTH
 	add hl, de
@@ -121,7 +120,7 @@ PlacePartyHPBar:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 12, 2 ; Kanto TW: level goes over the "HP:" label at 11-13
+	hlcoord 11, 2
 .loop
 	push bc
 	push hl
@@ -130,21 +129,9 @@ PlacePartyHPBar:
 	push hl
 	call PlacePartymonHPBar
 	pop hl
-	push de
-	; 4-tile bar: scale the 48-pixel value to 32 pixels (e * 2 / 3)
-	ld a, e
-	add a
-	ld e, 0
-.div3
-	sub 3
-	jr c, .div3_done
-	inc e
-	jr .div3
-.div3_done
-	ld d, 4
+	ld d, $6
 	ld b, $0
 	call DrawBattleHPBar
-	pop de
 	ld hl, wHPPals
 	ld a, [wSGBPals]
 	ld c, a
@@ -157,9 +144,6 @@ PlacePartyHPBar:
 	ld hl, wSGBPals
 	inc [hl]
 	pop hl
-	ld a, ' ' ; Kanto TW: drop the "HP:" label, the level sits there
-	ld [hli], a
-	ld [hld], a
 	ld de, 2 * SCREEN_WIDTH
 	add hl, de
 	pop bc
@@ -243,7 +227,7 @@ PlacePartyMonLevel:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 11, 2
+	hlcoord 8, 2
 .loop
 	push bc
 	push hl
@@ -285,7 +269,7 @@ PlacePartyMonStatus:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 11, 1 ; Kanto TW: the status glyph covers the level
+	hlcoord 5, 2
 .loop
 	push bc
 	push hl
@@ -300,10 +284,6 @@ PlacePartyMonStatus:
 	ld d, h
 	pop hl
 	call PlaceStatusString
-	jr z, .next
-	ld bc, SCREEN_WIDTH + 2
-	add hl, bc
-	ld [hl], ' '
 
 .next
 	pop hl
@@ -321,7 +301,7 @@ PlacePartyMonTMHMCompatibility:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 15, 1 ; Kanto TW: right of the level, level with the name (the 6th row 2 is under the textbox)
+	hlcoord 12, 2
 .loop
 	push bc
 	push hl
@@ -361,10 +341,10 @@ PlacePartyMonTMHMCompatibility:
 	ret
 
 .string_able
-	db "おぼえる@"
+	db "覚えられる@"
 
 .string_not_able
-	db "むり@"
+	db "覚えられない@"
 
 PlacePartyMonEvoStoneCompatibility:
 	ld a, [wPartyCount]
@@ -372,7 +352,7 @@ PlacePartyMonEvoStoneCompatibility:
 	ret z
 	ld c, a
 	ld b, 0
-	hlcoord 15, 1 ; Kanto TW: right of the level, level with the name (the 6th row 2 is under the textbox)
+	hlcoord 12, 2
 .loop
 	push bc
 	push hl
@@ -443,9 +423,9 @@ PlacePartyMonEvoStoneCompatibility:
 	ret
 
 .string_able
-	db "使える@"
+	db "覚えられる@"
 .string_not_able
-	db "むり@"
+	db "覚えられない@"
 
 PlacePartyMonGender:
 	ld a, [wPartyCount]
@@ -493,7 +473,7 @@ PlacePartyMonGender:
 	db "♀…メス@"
 
 .unknown
-	db "…不明@"
+	db "…ふめい@"
 
 PlacePartyMonMobileBattleSelection:
 	ld a, [wPartyCount]
@@ -564,13 +544,13 @@ PlacePartyMonMobileBattleSelection:
 	jr .loop2
 
 .String_Banme:
-	db "　ばんめ　　@" ; Place
+	db " ばんめ @" ; Place
 .String_Sanka_Shinai:
 	db "さんかしない@" ; Cancel
 .String_Kettei_Yameru:
-	db "けってい　　やめる@" ; Quit
+	db "決定 やめる@" ; Quit
 .Strings_1_2_3:
-	db "１@", "２@", "３@" ; 1st, 2nd, 3rd
+	db "1@", "２@", "３@" ; 1st, 2nd, 3rd
 
 PartyMenuCheckEgg:
 	ld a, LOW(wPartySpecies)
@@ -725,8 +705,8 @@ PartyMenuSelect:
 	ret
 
 PlacePartyMenuText:
-	hlcoord 0, 13
-	lb bc, 3, 18
+	hlcoord 0, 14
+	lb bc, 2, 18
 	call Textbox
 	ld a, [wPartyCount]
 	and a
@@ -749,7 +729,7 @@ PlacePartyMenuText:
 	push af
 	set NO_TEXT_SCROLL, a
 	ld [wOptions], a
-	hlcoord 1, 15
+	hlcoord 1, 16 ; Coord
 	call PlaceString
 	pop af
 	ld [wOptions], a
@@ -767,7 +747,7 @@ PartyMenuStrings:
 	dw ToWhichPKMNString
 
 ChooseAMonString:
-	db "ポケモンを選んで。@"
+	db "ポケモンをえらんで。@"
 
 UseOnWhichPKMNString:
 	db "どれに使う？@"
@@ -779,16 +759,16 @@ TeachWhichPKMNString:
 	db "どれに教える？@"
 
 MoveToWhereString:
-	db "どこに移す？@"
+	db "どこにうつす？@"
 
 ChooseAFemalePKMNString: ; unreferenced
-	db "♀のポケモン選んで。@"
+	db "♀のポケモンえらんで。@"
 
 ChooseAMalePKMNString: ; unreferenced
-	db "♂のポケモン選んで。@"
+	db "♂のポケモンえらんで。@"
 
 ToWhichPKMNString:
-	db "どれに持たせる？@"
+	db "どれにもたせる？@"
 
 YouHaveNoPKMNString:
 	db "ポケモンがいない！@"

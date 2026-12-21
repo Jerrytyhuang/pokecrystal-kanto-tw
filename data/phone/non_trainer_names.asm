@@ -10,8 +10,8 @@ NonTrainerCallerNames:
 	assert_table_length NUM_NONTRAINER_PHONECONTACTS + 1
 
 .none:     db "----------@"
-.mom:      db "ママ：@"
-.bill:     db "マサキ：@"
-.elm:      db "ウツギはかせ：@"
-.bikeshop: db "じてんしゃや：@"
-.buena:    db "アオイ：DJ@"
+.mom:      db "ママ:@"
+.bill:     db "マサキ:@"
+.elm:      db "ウツギ博士:@"
+.bikeshop: db "自転車や:@"
+.buena:    db "アオイ:ディージェイ@"

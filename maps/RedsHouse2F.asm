@@ -32,7 +32,7 @@ RedsHouse2FN64Text:
 	line "スーファミであそんだ！"
 
 	para "そろそろでかけよう。"
-	line "あそんでるひまはない！"
+	line "遊んでるひまはない！"
 	done
 
 RedsHouse2FPCText:

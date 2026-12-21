@@ -1,10 +1,10 @@
 	db "ガスじょう@" ; species name
 	dw 13, 1 ; height (dm), weight (hg)
 
-	db   "ガスじょうのからだで"
-	next "あいてをつつみこみ"
+	db   "ガスじょうの体で"
+	next "相手をつつみこみ"
 	next "ひふからどくを"
 
 	page "じわじわしみこませ"
-	next "えもののたいりょくを"
+	next "えものの体力を"
 	next "うばっていくのだ。@"

@@ -3,19 +3,19 @@ ParryAskNumber1Text:
 	line "だったな！ぜひまた"
 	cont "あいたいものだ！"
 
-	para "ばんごうをおしえて"
+	para "番号を教えて"
 	line "くれないか？"
 	done
 
 ParryAskNumber2Text:
-	text "おれのばんごうを"
+	text "おれの番号を"
 	line "とうろくしてこんど"
-	cont "またしょうぶするか？"
+	cont "また勝負するか？"
 	done
 
 ParryNumberAcceptedText:
 	text "たたかいたくなったら"
-	line "でんわするぜ！"
+	line "電話するぜ！"
 	done
 
 ParryNumberDeclinedText:
@@ -29,7 +29,7 @@ ParryNumberDeclinedText:
 	done
 
 ParryPhoneFullText:
-	text "おや？でんわちょうに"
+	text "おや？電話ちょうに"
 	line "あきがないみたいだな。"
 	cont "はいりきらないぞ。"
 	done
@@ -44,7 +44,7 @@ ParryRematchText:
 	done
 
 ParryPackFullText:
-	text "もちものがいっぱいに"
+	text "持ち物がいっぱいに"
 	line "みえるぞ！"
 
 	para "いまはもてないな。"
@@ -55,7 +55,7 @@ ParryRematchGiftText:
 	text "うむ、やはりおまえは"
 	line "ひとあじちがうな。"
 
-	para "もっとわかいうちから"
+	para "もっとわかいう力"
 	line "ポケモンをはじめて"
 	cont "いればなあ……"
 

@@ -38,13 +38,13 @@ HallOfFameG1OakText:
 	line "おめでとう！"
 	cont "<PLAYER>！"
 	para "このフロアは"
-	line "殿堂入りの部屋じゃ！"
+	line "でんどういりの部屋じゃ！"
 	para "ポケモンリーグの"
 	line "チャンピオンたちが"
 	cont "ここに栄光を"
-	cont "刻みつける！"
+	cont "刻見つける！"
 	para "そしてポケモンたちも"
-	line "殿堂として"
+	line "でんどうとして"
 	cont "記録されるのじゃ！"
 	para "<PLAYER>！"
 	line "新しいリーグの"
@@ -52,7 +52,7 @@ HallOfFameG1OakText:
 	cont "よくがんばったな！"
 	para "おめでとう<PLAYER>"
 	line "きみとポケモンは"
-	cont "殿堂入りじゃ！"
+	cont "でんどういりじゃ！"
 	done
 HallOfFameGen1_MapEvents:
 	db 0, 0 ; filler

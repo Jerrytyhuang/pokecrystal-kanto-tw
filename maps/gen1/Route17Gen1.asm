@@ -83,7 +83,7 @@ TrainerRoute17G1ASeenText:
 
 TrainerRoute17G1ABeatenText:
 	text "燃え"
-	line "尽きたぜ！"
+	line "つきたぜ！"
 	done
 
 TrainerRoute17G1AAfterText:
@@ -113,7 +113,7 @@ TrainerRoute17G1CSeenText:
 
 TrainerRoute17G1CBeatenText:
 	text "クラッシュ"
-	line "大爆発！"
+	line "大ばくはつ！"
 	done
 
 TrainerRoute17G1CAfterText:
@@ -127,7 +127,7 @@ TrainerRoute17G1DSeenText:
 	done
 
 TrainerRoute17G1DBeatenText:
-	text "煙が出てるぜ！"
+	text "けむりが出てるぜ！"
 	done
 
 TrainerRoute17G1DAfterText:
@@ -147,8 +147,8 @@ TrainerRoute17G1EBeatenText:
 
 TrainerRoute17G1EAfterText:
 	text "おれのビリリダマ"
-	line "廃墟の発電所で"
-	cont "捕まえたんだぜ。"
+	line "はいきょの発電所で"
+	cont "つかまえたんだぜ。"
 	done
 
 TrainerRoute17G1FSeenText:
@@ -175,7 +175,7 @@ TrainerRoute17G1GSeenText:
 
 TrainerRoute17G1GBeatenText:
 	text "ふうっ！"
-	line "いい汗かいたぜ！"
+	line "いいあ世界たぜ！"
 	done
 
 TrainerRoute17G1GAfterText:
@@ -212,7 +212,7 @@ TrainerRoute17G1IAfterText:
 
 TrainerRoute17G1JSeenText:
 	text "どけよボウズ！"
-	line "疲れてんだよ！"
+	line "つかれてんだよ！"
 	done
 
 TrainerRoute17G1JBeatenText:
@@ -221,7 +221,7 @@ TrainerRoute17G1JBeatenText:
 	done
 
 TrainerRoute17G1JAfterText:
-	text "ひと眠り"
+	text "ひとねむり"
 	line "するか……"
 	done
 
@@ -232,18 +232,18 @@ Route17G1NoticeSign1Text:
 	done
 
 Route17G1TrainerTips1Text:
-	text "おとくな掲示板"
-	para "ポケモンは1匹ずつ"
+	text "おとくなけいじ板"
+	para "ポケモンは1ひきずつ"
 	line "こせいがちがう。"
 	para "タイプとレベルが"
 	line "同じでも強さの"
-	cont "伸び方はちがうぞ。"
+	cont "のび方はちがうぞ。"
 	done
 
 Route17G1TrainerTips2Text:
-	text "おとくな掲示板"
-	para "坂道でAボタンか"
-	line "Bボタンを押すと"
+	text "おとくなけいじ板"
+	para "坂道でエーボタンか"
+	line "ビーボタンをおすと"
 	cont "止まることができる。"
 	done
 

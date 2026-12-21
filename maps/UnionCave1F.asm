@@ -87,7 +87,7 @@ UnionCave1FUnusedSign: ; unreferenced
 HikerRussellSeenText:
 	text "ヒワダへ行くのかい？"
 	para "勝負する資格が"
-	line "あるか俺のポケモンで"
+	line "あるかおれのポケモンで"
 	cont "試してやるぜ！"
 	done
 
@@ -98,7 +98,7 @@ HikerRussellBeatenText:
 HikerRussellAfterBattleText:
 	text "よし！決めたぞ。"
 	para "ポケモンが強くなる"
-	line "まで俺は絶対に"
+	line "までおれは絶対に"
 	cont "ここを出ないぞ！"
 	done
 
@@ -117,49 +117,49 @@ PokemaniacLarryBeatenText:
 
 PokemaniacLarryAfterBattleText:
 	text "毎週金曜日になると"
-	line "洞窟の奥から鳴き声が"
+	line "どうくつのおくから鳴き声が"
 	cont "聞こえるんだって。"
 	done
 
 HikerDanielSeenText:
-	text "うわっ！驚いた！"
+	text "うわっ！おどろいた！"
 	para "こんな所に人が"
 	line "いるとはな！"
 	done
 
 HikerDanielBeatenText:
-	text "うわっ！惨敗だぜ！"
+	text "うわっ！ざんぱいだぜ！"
 	done
 
 HikerDanielAfterBattleText:
 	text "おいしいシッポを"
-	line "騙されて買ったんだ。"
+	line "だまされて買ったんだ。"
 	para "あのポケモンが"
 	line "かわいそうだよ。"
 	done
 
 FirebreatherBillSeenText:
 	text "ズバットのちょうおん"
-	line "ぱで俺のポケモンが"
+	line "ぱでおれのポケモンが"
 	cont "混乱しっぱなしだ。"
 	para "ムカつくぜ！"
 	done
 
 FirebreatherBillBeatenText:
-	text "俺の炎が消えた！"
+	text "おれのほのおが消えた！"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "週末になると洞窟の"
-	line "奥から変な鳴き声が"
+	text "週末になるとどうくつの"
+	line "おくから変な鳴き声が"
 	cont "聞こえてくるんだ。"
 	done
 
 FirebreatherRaySeenText:
 	text "明かりがあれば"
-	line "洞窟も怖くない。"
+	line "どうくつもこわくない。"
 	para "強ければポケモンも"
-	line "怖くないんだ。"
+	line "こわくないんだ。"
 	done
 
 FirebreatherRayBeatenText:
@@ -167,13 +167,13 @@ FirebreatherRayBeatenText:
 	done
 
 FirebreatherRayAfterBattleText:
-	text "この洞窟を照らすのは"
-	line "俺のポケモンが吐く"
-	cont "炎なんだぜ。"
+	text "このどうくつを照らすのは"
+	line "おれのポケモンがはく"
+	cont "ほのおなんだぜ。"
 	done
 
 UnionCave1FUnusedSignText:
-	text "つながりの洞窟"
+	text "つながりのどうくつ"
 	done
 
 UnionCave1F_MapEvents:

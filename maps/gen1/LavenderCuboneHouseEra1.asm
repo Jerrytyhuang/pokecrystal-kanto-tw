@@ -25,10 +25,10 @@ LavenderCuboneHouseG1CuboneText:
 
 LavenderCuboneHouseG1GirlScriptText:
 	text "ひどいロケット団め！"
-	line "大嫌いだわ！"
+	line "だいきらいだわ！"
 	para "かわいそうな"
 	line "カラカラのお母さんが"
-	para "ロケット団から逃げて"
+	para "ロケット団からにげて"
 	line "殺されたのよ！"
 	done
 LavenderCuboneHouseEra1_MapEvents:

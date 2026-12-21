@@ -54,24 +54,24 @@ FuchsiaCityG1PokeCenterSign:
 FuchsiaCityG1Youngster1ScriptText:
 	text "サファリゲームやった？"
 	line "そこでしかでない"
-	cont "ポケモンも　いるよ。"
+	cont "ポケモンも いるよ。"
 	done
 
 FuchsiaCityG1GamblerScriptText:
 	text "サファリゾーンの前に"
 	line "動物園があるんだ。"
 	para "そのうらでポケモンを"
-	line "つかまえる　ゲームさ。"
+	line "つかまえる ゲームさ。"
 	done
 
 FuchsiaCityG1ErikScriptText:
-	text "マコト：サラはどこだ？"
-	line "ここで　まつって"
-	cont "やくそく　したのにな。"
+	text "マコト:サラはどこだ？"
+	line "ここで まつって"
+	cont "約束 したのにな。"
 	done
 
 FuchsiaCityG1Youngster2ScriptText:
-	text "あの　なかの"
+	text "あの なかの"
 	line "モンスターボールは"
 	cont "実はポケモンなんだよ。"
 	done
@@ -83,7 +83,7 @@ FuchsiaCityG1PokemonScriptText:
 FuchsiaCityG1SignText:
 	text "セキチクシティ"
 	line "みよ！"
-	cont "これが　ピンクいろ！"
+	cont "これが ピンクいろ！"
 	done
 
 FuchsiaCityG1SafariGameSignText:
@@ -93,55 +93,55 @@ FuchsiaCityG1SafariGameSignText:
 
 FuchsiaCityG1WardensHomeSignText:
 	text "サファリゾーン"
-	line "えんちょうの　いえ"
+	line "えんちょうの いえ"
 	done
 
 FuchsiaCityG1SafariZoneSignText:
-	text "ポケモンの　らくえん"
+	text "ポケモンの らくえん"
 	line "サファリゾーン"
 	done
 
 FuchsiaCityG1GymSignText:
-	text "セキチクシティ　ジム"
-	line "リーダー：キョウ"
-	para "どくの忍者マスター！"
+	text "セキチクシティ ジム"
+	line "リーダー:キョウ"
+	para "どくのにんじゃマスター！"
 	done
 
 FuchsiaCityG1ChanseySignText:
-	text "なまえ：ラッキー"
+	text "名前:ラッキー"
 	para "つかまえられるかは"
 	line "うんしだいだ。"
 	done
 
 FuchsiaCityG1VoltorbSignText:
-	text "なまえ：ビリリダマ"
+	text "名前:ビリリダマ"
 	para "まるでモンスターボール"
 	line "そっくりだ。"
 	done
 
 FuchsiaCityG1KangaskhanSignText:
-	text "なまえ：ガルーラ"
-	para "おなかの　ふくろで"
-	line "こどもを　そだてる"
-	cont "おかあさん"
+	text "名前:ガルーラ"
+	para "おなかの ふくろで"
+	line "子供を 育てる"
+	cont "お母さん"
 	cont "ポケモン。"
 	done
 
 FuchsiaCityG1SlowpokeSignText:
-	text "なまえ：ヤドン"
-	para "のんびり　やさん"
+	text "名前:ヤドン"
+	para "のんびり やさん"
 	line "やさしいぞ。"
 	done
 
 FuchsiaCityG1LaprasSignText:
-	text "なまえ：ラプラス"
-	para "うみの　おうじゃとも"
+	text "名前:ラプラス"
+	para "うみの おうじゃとも"
 	line "よばれている。"
 	done
 
 FuchsiaCityG1FossilSignText:
-	text "なまえ：オムナイト"
-	para "かせきからふっかつした"
+	text "名前:オムナイト"
+	para "かせきからふっ勝つした"
 	line "ポケモン。"
 	done
 FuchsiaCityGen1_MapEvents:

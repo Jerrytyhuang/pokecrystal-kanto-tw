@@ -69,26 +69,8 @@ GetAnimatedFrontpic:
 	push af
 	xor a
 	ldh [hBGMapMode], a
-	; Kanto TW: the pic and its animation frames go to VRAM bank 1 $9000
-	; (alt glyph slots 0-24): move the glyphs on screen out of there first
-	; and keep the slots for the frames until the animation is over
-	push hl
-	push de
-	push bc
-	farcall TW_PicFramesBegin
-	pop bc
-	pop de
-	pop hl
 	call _GetFrontpic
 	call GetAnimatedEnemyFrontpic
-	; forget the cached glyphs of those slots (keys only; registers kept)
-	push hl
-	push de
-	push bc
-	farcall TW_InvalidatePicSlots
-	pop bc
-	pop de
-	pop hl
 	pop af
 	ldh [rWBK], a
 	ret

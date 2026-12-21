@@ -70,45 +70,45 @@ PokemonTower7FG1FujiScript:
 
 
 PokemonTower7FG1StopText:
-	text "そこを　どけ！"
+	text "そこを どけ！"
 	done
 
 PokemonTower7FG1GrampaText:
-	text "この　じいさんが"
-	line "もんくを　いうから"
+	text "この じいさんが"
+	line "もんくを いうから"
 	cont "おしおきして"
 	cont "やってるのさ。"
 	para "おりこうさんなら"
-	line "さっさと　きえろ！"
+	line "さっさと きえろ！"
 	cont "さもないと勝負だ！"
 	done
 
 PokemonTower7FG1RegretText:
-	text "こうかい"
+	text "効果い"
 	line "するぜ！"
 	prompt
 
 PokemonTower7FG1BlastOffText:
-	text "ロケット団は　また"
+	text "ロケット団は また"
 	line "空にとんでったー！"
 	done
 
 PokemonTower7FG1FujiText:
-	text "フジろうじん：おや？"
+	text "フジろうじん:おや？"
 	line "助けにきてくれたのか？"
 	para "ありがとう。だが"
-	line "わしは　じぶんで"
-	cont "ここへ　きたのだ。"
-	para "カラカラのおかあさんの"
-	line "たましいを　しずめに"
+	line "わしは 自分で"
+	cont "ここへ きたのだ。"
+	para "カラカラのお母さんの"
+	line "たましいを しずめに"
 	cont "きたのだよ。"
-	para "ガラガラの　たましいは"
-	line "もう　あのよへ"
+	para "ガラガラの たましいは"
+	line "もう あのよへ"
 	cont "いったじゃろう。"
-	para "しんぱい　かけて"
+	para "心配 かけて"
 	line "すまなかったのう！"
-	para "この塔のふもとにある"
-	line "わしの　いえに"
+	para "このとうのふもとにある"
+	line "わしの いえに"
 	cont "きておくれ。"
 	done
 PokemonTower7FGen1_MapEvents:

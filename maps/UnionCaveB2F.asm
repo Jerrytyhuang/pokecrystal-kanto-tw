@@ -76,8 +76,8 @@ UnionCaveB2FHyperPotion:
 
 CooltrainermNickSeenText:
 	text "よのなかには"
-	para "センスのあるひとと"
-	line "ないひとがいる。"
+	para "センスのある人と"
+	line "ない人がいる。"
 	para "きみはどっちだ？"
 	done
 
@@ -95,7 +95,7 @@ CooltrainermNickAfterBattleText:
 
 CooltrainerfGwenSeenText:
 	text "しゅぎょうちゅうだ。"
-	line "しょうぶするか？"
+	line "勝負するか？"
 	done
 
 CooltrainerfGwenBeatenText:
@@ -105,14 +105,14 @@ CooltrainerfGwenBeatenText:
 
 CooltrainerfGwenAfterBattleText:
 	text "つよくなるまで"
-	line "ひとりできたえるぞ。"
+	line "一人できたえるぞ。"
 	done
 
 CooltrainerfEmmaSeenText:
 	text "すきなポケモンと"
 	line "いられるなら"
 	cont "どこへでもいくぞ。"
-	para "それがほんとうの"
+	para "それが本当の"
 	line "トレーナーだ。"
 	done
 

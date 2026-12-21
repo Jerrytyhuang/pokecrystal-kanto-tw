@@ -2,7 +2,7 @@
 	dw 13, 405 ; height (dm), weight (hg)
 
 	db   "すいちゅうをはやく"
-	next "およぐために"
+	next "泳ぐために"
 	next "カミソリのように"
 
 	page "するどいカマを"

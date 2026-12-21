@@ -19,7 +19,7 @@ VanceDefeatedMonText:
 	done
 
 VanceLostAMonText:
-	text "さっきやせいの"
+	text "さっき野生の"
 	line "をあとすこしのところで"
 	cont "@"
 	text_ram wStringBuffer4
@@ -32,24 +32,24 @@ VanceLostAMonText:
 	done
 
 VanceBattleRematchText:
-	text "はじめてあったばしょ、"
+	text "はじめてあった場所、"
 	line "@"
 	text_ram wStringBuffer5
 	text "。"
 
 	para "おぼえてるか？"
-	line "しょうぶしないか？"
+	line "勝負しないか？"
 
 	para "ここでまってるぞ。"
 	line "じゃあ、またな！"
 	done
 
 VanceHangUpText:
-	text "つぎのしょうぶを"
+	text "つぎの勝負を"
 	done
 
 VanceLookingForwardText:
-	text "つぎのしょうぶを"
+	text "つぎの勝負を"
 	line "たのしみにしてるぜ！"
 	done
 

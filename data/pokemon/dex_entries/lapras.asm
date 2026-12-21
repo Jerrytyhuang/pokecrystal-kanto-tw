@@ -2,7 +2,7 @@
 	dw 25, 2200 ; height (dm), weight (hg)
 
 	db   "やさしいせいかくの"
-	next "ポケモン。ひとを"
+	next "ポケモン。人を"
 	next "せなかにのせるのが"
 
 	page "だいすきで"

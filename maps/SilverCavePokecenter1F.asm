@@ -16,10 +16,10 @@ SilverCavePokecenter1FGrannyScript:
 SilverCavePokecenter1FGrannyText:
 	text "強さを求める者は"
 	line "危険と知りつつも"
-	cont "シロガネ山へ挑む……"
+	cont "シロガネ山へいどむ……"
 
-	para "信頼するポケモンと"
-	line "一緒ならどこへでも"
+	para "しんらいするポケモンと"
+	line "いっしょならどこへでも"
 	cont "行ける気がする"
 	cont "のだろうな……"
 	done

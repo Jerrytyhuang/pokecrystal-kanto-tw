@@ -114,10 +114,10 @@ FarmerMText_BuyMilk:
 	line "かんばんミルクだよ。"
 
 	para "ポケモンにのませれば"
-	line "HPがかいふくする！"
+	line "体力が回復する！"
 
 	para "いっぽんたったの"
-	line "¥{d:ROUTE39FARMHOUSE_MILK_PRICE}だよ。"
+	line "円{d:ROUTE39FARMHOUSE_MILK_PRICE}だよ。"
 	done
 
 FarmerMText_GotMilk:
@@ -126,12 +126,12 @@ FarmerMText_GotMilk:
 	done
 
 FarmerMText_NoMoney:
-	text "わるいが"
+	text "悪いが"
 	line "おかねがたりないぞ！"
 	done
 
 FarmerMText_NoRoom:
-	text "もちものが"
+	text "持ち物が"
 	line "いっぱいみたいだね。"
 	done
 
@@ -142,7 +142,7 @@ FarmerMText_NoSale:
 
 FarmerMText_Milking:
 	text "ミルクしぼりに"
-	line "いこうかな。"
+	line "い効果な。"
 	done
 
 FarmerFText_InTrouble:
@@ -173,11 +173,11 @@ FarmerFText_SnoreSpeech:
 	line "いびきだよ。"
 
 	para "ねむっているときに"
-	line "つかえるめずらしい"
+	line "つ変えるめずらしい"
 	cont "わざなんだ。"
 
 	para "うまくいかして"
-	line "つかってみなよ。"
+	line "使ってみなよ。"
 	done
 
 Route39Farmhouse_MapEvents:

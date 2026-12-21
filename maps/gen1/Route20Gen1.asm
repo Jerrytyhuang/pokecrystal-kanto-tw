@@ -115,13 +115,13 @@ TrainerRoute20G1DBeatenText:
 	done
 
 TrainerRoute20G1DAfterText:
-	text "ふたごじまは むかし"
+	text "ふたごじまは 昔"
 	line "ひとつの しまだった！"
 	done
 
 TrainerRoute20G1ESeenText:
 	text "オレの きたえた"
-	line "からだを みろ！"
+	line "体を みろ！"
 	done
 
 TrainerRoute20G1EBeatenText:
@@ -129,7 +129,7 @@ TrainerRoute20G1EBeatenText:
 	done
 
 TrainerRoute20G1EAfterText:
-	text "じぶん じゃなく"
+	text "自分 じゃなく"
 	line "ポケモンを きたえる"
 	cont "べきだったぜ！"
 	done
@@ -169,7 +169,7 @@ TrainerRoute20G1GAfterText:
 
 TrainerRoute20G1HSeenText:
 	text "かれしに おおきな"
-	line "真珠を もらったの！"
+	line "しんじゅを もらったの！"
 	done
 
 TrainerRoute20G1HBeatenText:
@@ -178,7 +178,7 @@ TrainerRoute20G1HBeatenText:
 	done
 
 TrainerRoute20G1HAfterText:
-	text "真珠を パルシェンに"
+	text "しんじゅを パルシェンに"
 	line "いれたら おおきく"
 	cont "なるのかな？"
 	done
@@ -201,7 +201,7 @@ TrainerRoute20G1IAfterText:
 
 TrainerRoute20G1JSeenText:
 	text "にしの グレンタウンに"
-	line "ポケモンけんきゅうじょ"
+	line "ポケモン研究じょ"
 	cont "が あるよ。"
 	done
 

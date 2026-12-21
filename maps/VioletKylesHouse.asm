@@ -19,7 +19,7 @@ Kyle:
 	end
 
 VioletKylesHousePokefanMText:
-	text "こうかんでもらった"
+	text "効果んでもらった"
 	line "ポケモンはよくそだつ。"
 	para "でもあうバッジが"
 	line "ないと"

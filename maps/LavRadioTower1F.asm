@@ -84,8 +84,8 @@ LavRadioTower1FOfficerText:
 	text "すみません、今は"
 	line "1階のみ公開中です。"
 
-	para "ジョウトのラジオ塔が"
-	line "悪者に占領されて"
+	para "ジョウトのラジオとうが"
+	line "悪者にせんりょうされて"
 	cont "警備を強化中です。"
 	done
 
@@ -94,7 +94,7 @@ LavRadioTower1FSuperNerd1Text:
 	line "働いています。"
 
 	para "いい番組を作ろうと"
-	line "頑張ってますよ。"
+	line "がんばってますよ。"
 	done
 
 LavRadioTower1FGentlemanText:
@@ -104,7 +104,7 @@ LavRadioTower1FGentlemanText:
 	line "放送できないんだ。"
 
 	para "このままじゃ私の"
-	line "努力が水の泡だ！"
+	line "努力がみずのあわだ！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
@@ -121,7 +121,7 @@ LavRadioTower1FGentlemanText_ReturnedMachinePart:
 
 LavRadioTower1FGentlemanText_GotExpnCard:
 	text "これでカントーの"
-	line "番組も聴けるぞ。"
+	line "番組もきけるぞ。"
 
 	para "ガハハハハ！"
 	done
@@ -131,17 +131,17 @@ LavRadioTower1FSuperNerd2Text:
 	line "音楽ディレクターさ！"
 
 	para "おや？ポケギアで"
-	line "番組が聴けないのか？"
+	line "番組がきけないのか？"
 
 	para "拡張カードがあれば"
-	line "聴けるようになるよ！"
+	line "きけるようになるよ！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
 	text "やあ！ぼくは"
 	line "音楽ディレクターさ！"
 
-	para "流れる素敵な音楽は"
+	para "流れるすてきな音楽は"
 	line "ぼくの担当なのさ！"
 
 	para "ラジオをつけて"
@@ -149,25 +149,25 @@ LavRadioTower1FSuperNerd2Text_GotExpnCard:
 	done
 
 LavRadioTower1FDirectoryText:
-	text "1階：受付"
-	line "2階：営業部"
+	text "1階:受付"
+	line "2階:営業部"
 
-	para "3階：総務部"
-	line "4階：制作部"
+	para "3階:総務部"
+	line "4階:制作部"
 
-	para "5階：局長室"
+	para "5階:局長室"
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "20ch：ポケモン"
+	text "20シーエイチ:ポケモン"
 	line "の笛の優しい音色"
 
 	para "ポケモンも元気に！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
-	text "棚にたくさんの"
-	line "CDとビデオがある。"
+	text "たなにたくさんの"
+	line "シーディーとビデオがある。"
 
 	para "ここは資料室"
 	line "みたいだ。"

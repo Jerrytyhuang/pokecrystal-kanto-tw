@@ -309,13 +309,13 @@ NationalParkLassText:
 	text "ほら！わたしの"
 	line "カバンを見てよ！"
 
-	para "図鑑のお気に入りを"
+	para "ずかんのお気に入りを"
 	line "プリントして"
-	cont "貼ってるの。"
+	cont "はってるの。"
 	done
 
 NationalParkPokefanFText:
-	text "娘からもらった"
+	text "むすめからもらった"
 	line "メールだよ。読むと"
 	cont "元気がでるんだ。"
 	done
@@ -343,7 +343,7 @@ NationalParkTeacher1Text_GotQuickClaw:
 	done
 
 NationalParkYoungster1Text:
-	text "図鑑からプリントした"
+	text "ずかんからプリントした"
 	line "シールで遊んでるの。"
 	done
 
@@ -366,7 +366,7 @@ NationalParkPersianText:
 	done
 
 NationalParkGameboyKidText:
-	text "ポケモン図鑑を"
+	text "ポケモンずかんを"
 	line "プリントしてるとこ。"
 
 	para "メールやボックスも"
@@ -375,13 +375,13 @@ NationalParkGameboyKidText:
 
 SchoolboyJack1SeenText:
 	text "ポケモンの世界は"
-	line "とっても奥深い。"
+	line "とってもおくぶかい。"
 
 	para "まだわからないことも"
 	line "たくさんある。"
 
 	para "でもきみよりは"
-	line "詳しいはずさ！"
+	line "くわしいはずさ！"
 	done
 
 SchoolboyJack1BeatenText:
@@ -397,27 +397,27 @@ SchoolboyJackTradeMonText:
 	para "わざマシンはぜんぶで"
 	line "{d:NUM_TMS}種ある。"
 
-	para "交換したポケモンは"
+	para "効果んしたポケモンは"
 	line "育ちが早いんだよ。"
 	done
 
 PokefanfBeverly1SeenText:
 	text "わたしのポケモン"
-	line "すごく可愛いでしょ。"
+	line "すごくかわいいでしょ。"
 
-	para "どれだけ自慢の子か"
+	para "どれだけじまんの子か"
 	line "教えてあげるわ。"
 	cont "うつくしい子たちなの"
 	done
 
 PokefanfBeverly1BeatenText:
-	text "自慢勝負なら"
+	text "じまん勝負なら"
 	line "負けないけど……"
 	done
 
 PokefanBeverlyCuteMonText:
 	text "きみのポケモンも"
-	line "なかなか可愛いわね。"
+	line "なかなかかわいいわね。"
 	done
 
 PokefanmWilliamSeenText:
@@ -443,7 +443,7 @@ PokefanFBeverlyMarillFriendText:
 	text "友達がマリルを"
 	line "飼ってるの！"
 
-	para "すごく可愛いのよ。"
+	para "すごくかわいいのよ。"
 
 	para "ああ わたしも"
 	line "マリルほしいな……"
@@ -461,7 +461,7 @@ LassKriseBeatenText:
 	done
 
 LassKriseAfterBattleText:
-	text "可愛いから見てるのか"
+	text "かわいいから見てるのか"
 	line "と思っちゃった！"
 	done
 
@@ -481,7 +481,7 @@ NationalParkBattleNoticeText:
 	done
 
 NationalParkTrainerTipsText:
-	text "おとくな掲示板"
+	text "おとくなけいじ板"
 
 	para "メールを開いて"
 	line "スタートでプリント。"

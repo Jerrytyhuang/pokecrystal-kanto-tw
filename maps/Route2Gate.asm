@@ -11,7 +11,7 @@ Route2GateScientistScript:
 	jumptextfaceplayer Route2GateScientistText
 
 Route2GateScientistText:
-	text "君は<PLAYER>か？"
+	text "きみは<PLAYER>か？"
 
 	para "オーキド博士の"
 	line "助手だよ。"

@@ -53,8 +53,8 @@ CherrygroveMartCooltrainerMText_PokeBallsInStock:
 	done
 
 CherrygroveMartYoungsterText:
-	text "くさむらをあるいたら"
-	line "，"
+	text "草むらをあるいたら"
+	line "、"
 	cont "むしポケモンにどくを"
 	cont "うけちゃったんだ！"
 	para "そのままあるいてたら"

@@ -1,10 +1,10 @@
 	db "ふくろう@" ; species name
 	dw 7, 212 ; height (dm), weight (hg)
 
-	db   "まいにちおなじ"
-	next "きまったじかんに"
-	next "なきはじめる。"
+	db   "毎日おなじ"
+	next "きまった時間に"
+	next "なき始める。"
 
-	page "とけいのかわりに"
+	page "時計のかわりに"
 	next "もちあるいている"
 	next "トレーナーもいる。@"

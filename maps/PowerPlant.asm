@@ -213,7 +213,7 @@ PowerPlantOfficer1ReturnToPostMovement:
 	step_end
 
 PowerPlantOfficer1AThiefBrokeInText:
-	text "はつでんしょにどろぼう"
+	text "発電所にどろぼう"
 
 	para "……よのなかもわるく"
 	line "なったものだ。"
@@ -228,7 +228,7 @@ PowerPlantOfficer1CeruleanShadyCharacterText:
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "ちょうさにきょうりょく"
+	text "ちょうさに今日りょく"
 	line "してくれないか？"
 	done
 
@@ -238,24 +238,24 @@ PowerPlantOfficer1HaveToBeefUpSecurityText:
 	done
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
-	text "はつでんきのだいじな"
+	text "はつ電気の大事な"
 	line "ぶひんがぬすまれた。"
 
-	para "あれがないとあたらしい"
-	line "はつでんきがうごかない"
+	para "あれがないと新しい"
+	line "はつ電気がうごかない"
 	done
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
-	text "はつでんきはちょうし"
+	text "はつ電気はちょうし"
 	line "バッチリ！じゅうぶんだ"
 	done
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
-	text "ここはむかし"
+	text "ここは昔"
 	line "すてられていたんだ。"
 
 	para "リニアをうごかすため"
-	line "もういちどつかえるよう"
+	line "もういちどつ変えるよう"
 	cont "にしたのさ。"
 	done
 
@@ -267,21 +267,21 @@ PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
 	text "しょちょうはこのおくに"
 	line "いるよ。"
 
-	para "はつでんきをこわされて"
-	line "しょちょうはかなしいし"
+	para "はつ電気をこわされて"
+	line "しょちょうは悲しいし"
 	cont "おこっているんだ……"
 	done
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
-	text "はつでんきがなおって"
+	text "はつ電気がなおって"
 	line "しょちょうもごきげんさ"
 	done
 
 PowerPlantGymGuide4MagnetTrainConsumesElectricityText:
 	text "リニアにはものすごい"
-	line "でんきがいるんだ。"
+	line "電気がいるんだ。"
 
-	para "はつでんきがとまって"
+	para "はつ電気がとまって"
 	line "いるとうごけないんだ"
 	done
 
@@ -291,9 +291,9 @@ PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "しょちょう：ぷんすか！"
+	text "しょちょう:ぷんすか！"
 
-	para "だいじなはつでんきを"
+	para "大事なはつ電気を"
 	line "こわしたのはどいつだ！"
 
 	para "つかまえたらおれの"
@@ -302,7 +302,7 @@ PowerPlantManagerWhoWouldRuinMyGeneratorText:
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "しょちょう：ゆるさん！"
+	text "しょちょう:ゆるさん！"
 
 	para "なきながらあやまっても"
 	line "なぐってやるぞ！"
@@ -311,10 +311,10 @@ PowerPlantManagerIWontForgiveCulpritText:
 	done
 
 PowerPlantManagerThatsThePartText:
-	text "しょちょう：おっ！そう"
+	text "しょちょう:おっ！そう"
 
 	para "それがぬすまれた"
-	line "はつでんきのぶひんだ！"
+	line "はつ電気のぶひんだ！"
 	cont "みつけてくれたのか！"
 	done
 
@@ -326,7 +326,7 @@ PowerPlantManagerTakeThisTMText:
 	done
 
 PowerPlantManagerTM07IsZapCannonText:
-	text "しょちょう：わざマシン"
+	text "しょちょう:わざマシン"
 	line "07はでんじほうだ。"
 
 	para "あたりにくいけど"
@@ -334,8 +334,8 @@ PowerPlantManagerTM07IsZapCannonText:
 	done
 
 PowerPlantManagerMyBelovedGeneratorText:
-	text "しょちょう：わしの"
-	line "はつでんきよ！"
+	text "しょちょう:わしの"
+	line "はつ電気よ！"
 
 	para "これからもがんばれよ！"
 	done

@@ -52,7 +52,7 @@ MainMenu:
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 16, 8 ; Kanto TW: 12x12 items reach one row lower
+	menu_coords 0, 0, 16, 7
 	dw .MenuData
 	db 1 ; default option
 
@@ -65,14 +65,14 @@ MainMenu:
 
 .Strings:
 ; entries correspond to MAINMENUITEM_* constants
-	db "つづきから@"
-	db "さいしょから@"
+	db "続きから 始める@"
+	db "最初から 始める@"
 	db "設定@"
-	db "ふしぎな贈物@"
+	db "不思議な おくりもの@"
 	db "モバイル@"
 	db "モバイルスタジアム@"
 if DEF(_DEBUG)
-	db "デバッグルーム@"
+	db "デバッグ@"
 endc
 
 .Jumptable:
@@ -305,27 +305,19 @@ MainMenu_PrintCurrentTimeAndDay:
 	ld b, a
 	decoord 1, 15
 	call .PrintDayOfWeek
-	; Kanto TW: 24-hour digits after the three 12x12 weekday glyphs. No
-	; time-of-day word here (PrintHour draws it as 12x12 glyphs on the row
-	; above, which would hit the box border).
-	hlcoord 8, 15
-	ld de, hHours
-	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNumBig
-	ld de, .colon
-	call PlaceString
-	ld h, b
-	ld l, c
+	decoord 4, 16
+	ldh a, [hHours]
+	ld c, a
+	farcall PrintHour
+	ld [hl], ':'
+	inc hl
 	ld de, hMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNumBig
+	call PrintNum
 	ret
 
-.colon
-	db "：@"
-
 .minString: ; unreferenced
-	db "分@"
+	db "ふん@"
 
 .PrintTimeNotSet:
 	hlcoord 1, 14
@@ -334,7 +326,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .TimeNotSetString:
-	db "じかん未設定@"
+	db "時間 み設定@"
 
 .MainMenuTimeUnknownText: ; unreferenced
 	text_far _MainMenuTimeUnknownText
@@ -356,15 +348,15 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .Days:
-	db "日曜日@"
-	db "月曜日@"
-	db "火曜日@"
-	db "水曜日@"
-	db "木曜日@"
-	db "金曜日@"
-	db "土曜日@"
+	db "にち@"
+	db "げつ@"
+	db "か@"
+	db "すい@"
+	db "もく@"
+	db "きん@"
+	db "ど@"
 .Day:
-	db "@"
+	db "曜日@"
 
 ClearTilemapEtc:
 	xor a

@@ -47,7 +47,7 @@ TradeCenterFriendScript: ; unreferenced
 	end
 
 TradeCenterFriendReadyText:
-	text "ともだちの じゅんびが"
+	text "友達の 準備が"
 	line "できました。"
 	done
 

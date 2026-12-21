@@ -1,7 +1,7 @@
 	db "いとはき@" ; species name
 	dw 5, 85 ; height (dm), weight (hg)
 
-	db   "獲物が巣に引っかかる"
+	db   "えものが巣に引っかかる"
 	next "と、じっと動かずに"
 	next "そのまま待ち続け、"
 

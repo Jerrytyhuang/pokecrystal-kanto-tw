@@ -12,39 +12,39 @@ _NameRaterHelloText::
 	text "はいはい！ わしは"
 	line "せいめいはんだんしじゃ"
 
-	para "ポケモンの なまえを"
+	para "ポケモンの 名前を"
 	line "うらなって おる。"
 
-	para "なまえを うらなって"
+	para "名前を うらなって"
 	line "ほしいかの？"
 	done
 
 _NameRaterWhichMonText::
 	text "どの ポケモンの"
-	line "なまえを みるかの？"
+	line "名前を 見るかの？"
 	prompt
 
 _NameRaterBetterNameText::
 	text "ふむ… @"
 	text_ram wStringBuffer1
 	text "……"
-	line "なかなか いいなまえ。"
+	line "なかなか いい名前。"
 
 	para "じゃが、もっと いい"
-	line "なまえに するか？"
+	line "名前に するか？"
 
-	para "もっと いい なまえを"
+	para "もっと いい 名前を"
 	line "つけて あげようか？"
 	done
 
 _NameRaterWhatNameText::
-	text "よし！ どんな なまえに"
+	text "よし！ どんな 名前に"
 	line "するかの？"
 	prompt
 
 _NameRaterFinishedText::
 	text "まえより ずっと"
-	line "いい なまえじゃ！"
+	line "いい 名前じゃ！"
 
 	para "よく やったな！"
 	done
@@ -58,10 +58,10 @@ _NameRaterPerfectNameText::
 	text "ふむ… @"
 	text_ram wStringBuffer1
 	text "？"
-	line "すばらしい なまえじゃ"
+	line "すばらしい 名前じゃ"
 	cont "カンペキ じゃぞ。"
 
-	para "これからも だいじに"
+	para "これからも 大事に"
 	line "@"
 	text_ram wStringBuffer1
 	text "して やるんじゃよ。"
@@ -76,7 +76,7 @@ _NameRaterSameNameText::
 	text "まえと おなじに"
 	line "みえるが、"
 
-	para "あたらしい なまえの"
+	para "新しい 名前の"
 	line "ほうが いいな！"
 
 	para "よく やったな！"
@@ -101,7 +101,7 @@ _BoostedExpPointsText::
 	line "おおめに @"
 	text_decimal wStringBuffer2, 2, 4
 	text_start
-	cont "けいけんちをもらった！"
+	cont "経験値をもらった！"
 	prompt
 
 _ExpPointsText::
@@ -109,7 +109,7 @@ _ExpPointsText::
 	text_start
 	line "@"
 	text_decimal wStringBuffer2, 2, 4
-	text "けいけんちをもらった！"
+	text "経験値をもらった！"
 	prompt
 
 _GoMonText::
@@ -126,7 +126,7 @@ _GoForItMonText::
 	text_end
 
 _YourFoesWeakGetmMonText::
-	text "あいてが よわってる！"
+	text "相手が よわってる！"
 	line "チャンスだ！ @"
 	text_end
 
@@ -137,7 +137,7 @@ _BattleMonNicknameText::
 
 _BattleMonNickCommaText::
 	text_ram wBattleMonNickname
-	text "，@"
+	text "、@"
 	text_end
 
 _ThatsEnoughComeBackText::
@@ -185,7 +185,7 @@ _TMHMNotCompatibleText::
 	line "は @"
 	text_ram wStringBuffer1
 	text_start
-	cont "と あいしょうが わるい"
+	cont "と あいしょうが 悪い"
 	para "おぼえられません！"
 	line "@"
 	text_ram wStringBuffer2
@@ -207,11 +207,11 @@ _ReceivedTMHMText::
 	prompt
 
 _MysteryGiftCanceledText::
-	text "つうしんをやめました。"
+	text "通信をやめました。"
 	prompt
 
 _MysteryGiftCommErrorText::
-	text "つうしん エラーです。"
+	text "通信 エラーです。"
 	prompt
 
 _RetrieveMysteryGiftText::
@@ -220,7 +220,7 @@ _RetrieveMysteryGiftText::
 	prompt
 
 _YourFriendIsNotReadyText::
-	text "ともだちの じゅんび中"
+	text "友達の 準備中"
 	prompt
 
 _MysteryGiftFiveADayText::
@@ -229,7 +229,7 @@ _MysteryGiftFiveADayText::
 	prompt
 
 _MysteryGiftOneADayText::
-	text "ごめんね。おなじひとと"
+	text "ごめんね。おなじ人と"
 	line "1にち 1かいまで。"
 	cont "。"
 	prompt
@@ -273,15 +273,15 @@ _NameCardNotRegisteredCardText::
 	prompt
 
 _NameCardLinkCancelledText::
-	text "つうしんをやめました。"
+	text "通信をやめました。"
 	prompt
 
 _NameCardLinkCommErrorText::
-	text "つうしん エラーです。"
+	text "通信 エラーです。"
 	prompt
 
 _BadgeRequiredText::
-	text "だめ！ あたらしい"
+	text "だめ！ 新しい"
 	line "バッジが ひつようだ。"
 	prompt
 
@@ -301,7 +301,7 @@ _CutNothingText::
 	prompt
 
 _BlindingFlashText::
-	text "まぶしい ひかりが"
+	text "まぶしい 光が"
 	line "あたりを てらす！@"
 	text_promptbutton
 	text_end
@@ -325,7 +325,7 @@ _AlreadySurfingText::
 
 _AskSurfText::
 	text "おだやかな みなもだ。"
-	line "なみのりを つかう？"
+	line "なみのりを 使う？"
 	done
 
 _UseWaterfallText::
@@ -340,7 +340,7 @@ _HugeWaterfallText::
 	done
 
 _AskWaterfallText::
-	text "たきのぼりを つかう？"
+	text "たきのぼりを 使う？"
 	done
 
 _UseDigText::
@@ -351,7 +351,7 @@ _UseDigText::
 
 _UseEscapeRopeText::
 	text "<PLAYER>は"
-	line "あなぬけのヒモをつかう"
+	line "あなぬけのヒモを使う"
 	done
 
 _CantUseDigText::
@@ -360,7 +360,7 @@ _CantUseDigText::
 	done
 
 _TeleportReturnText::
-	text "さいごの ポケモン"
+	text "最後の ポケモン"
 	line "センターへ もどる。"
 	done
 
@@ -372,7 +372,7 @@ _CantUseTeleportText::
 
 _AlreadyUsingStrengthText::
 	text "すでに かいりきを"
-	line "つかって います。"
+	line "使って います。"
 	prompt
 
 _UseStrengthText::
@@ -390,7 +390,7 @@ _MoveBoulderText::
 _AskStrengthText::
 	text "ポケモンなら いわを"
 	line "おせる かも。"
-	para "かいりきを つかう？"
+	para "かいりきを 使う？"
 	done
 
 _BouldersMoveText::
@@ -417,7 +417,7 @@ _MayPassWhirlpoolText::
 
 _AskWhirlpoolText::
 	text "うずしおが じゃまだ。"
-	para "うずしおを つかう？"
+	para "うずしおを 使う？"
 	done
 
 _UseHeadbuttText::
@@ -433,7 +433,7 @@ _HeadbuttNothingText::
 _AskHeadbuttText::
 	text "このきに ポケモンが"
 	line "いるかも しれない。"
-	para "ずつきを つかう？"
+	para "ずつきを 使う？"
 	done
 
 _UseRockSmashText::
@@ -450,7 +450,7 @@ _MaySmashText::
 _AskRockSmashText::
 	text "この いわ、"
 	line "くだけ そうだ。"
-	para "いわくだきを つかう？"
+	para "いわくだきを 使う？"
 	done
 
 _RodBiteText::
@@ -489,7 +489,7 @@ _GotOffBikeText::
 _AskCutText::
 	text "このきは いあいぎりで"
 	line "きることが できる！"
-	para "いあいぎりを つかう？"
+	para "いあいぎりを 使う？"
 	done
 
 _CanCutText::
@@ -518,7 +518,7 @@ _WhitedOutText::
 
 _ItemfinderItemNearbyText::
 	text "はんのう あり！"
-	line "ちかくに どうぐがある"
+	line "ちかくに 道具がある"
 	prompt
 
 _ItemfinderNopeText::
@@ -563,12 +563,12 @@ _UseSacredAshText::
 	done
 
 _AnEggCantHoldAnItemText::
-	text "タマゴに どうぐは"
+	text "タマゴに 道具は"
 	line "もたせられない。"
 	prompt
 
 _PackNoItemText::
-	text "どうぐが ありません。"
+	text "道具が ありません。"
 	done
 
 _AskThrowAwayText::
@@ -609,7 +609,7 @@ _RegisteredItemText::
 	prompt
 
 _CantRegisterText::
-	text "この どうぐは"
+	text "この 道具は"
 	line "とうろく できません。"
 	prompt
 
@@ -623,13 +623,13 @@ _PackEmptyText::
 	done
 
 _YouCantUseItInABattleText::
-	text "しょうぶ ちゅうは"
+	text "勝負 ちゅうは"
 	line "つかえない。"
 	prompt
 
 _AreYouABoyOrAreYouAGirlText::
-	text "きみは おとこのこ？"
-	line "それとも おんなのこ？"
+	text "きみは 男の子？"
+	line "それとも 女の子？"
 	done
 
 Text_BattleEffectActivate::
@@ -677,17 +677,17 @@ _BattleMadeWhirlwindText::
 
 _BattleTookSunlightText::
 	text_start
-	line "ひかりを あつめた！"
+	line "光を あつめた！"
 	prompt
 
 _BattleLoweredHeadText::
 	text_start
-	line "あたまを ひっこめた！"
+	line "頭を ひっこめた！"
 	prompt
 
 _BattleGlowingText::
 	text_start
-	line "ひかりを はなった！"
+	line "光を はなった！"
 	prompt
 
 _BattleFlewText::
@@ -789,14 +789,14 @@ _LeftWithDayCareManText::
 	done
 
 _BreedBrimmingWithEnergyText::
-	text "げんきが あふれてる。"
+	text "元気が あふれてる。"
 	prompt
 
 _BreedNoInterestText::
 	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "には きょうみがない。"
+	line "には 興味がない。"
 	prompt
 
 _BreedAppearsToCareForText::
@@ -817,7 +817,7 @@ _BreedShowsInterestText::
 	text "@"
 	text_ram wStringBuffer1
 	text_start
-	line "に きょうみがある。"
+	line "に 興味がある。"
 	prompt
 
 _EmptyMailboxText::
@@ -840,7 +840,7 @@ _MailMessageLostText::
 	done
 
 _MailAlreadyHoldingItemText::
-	text "すでに どうぐを"
+	text "すでに 道具を"
 	line "もって います。"
 	prompt
 
@@ -858,7 +858,7 @@ _YesPromptText:: ; unreferenced
 	prompt
 
 _NoPromptText:: ; unreferenced
-	text "No"
+	text "ナンバー"
 	prompt
 
 _AnimationTypeText:: ; unreferenced
@@ -873,7 +873,7 @@ _AnimationTypeText:: ; unreferenced
 	text_end ; unreferenced
 
 _MonNumberText:: ; unreferenced
-	text "ポケモンばんごう？"
+	text "ポケモン番号？"
 	done
 
 _WasSentToBillsPCText::
@@ -885,7 +885,7 @@ _WasSentToBillsPCText::
 
 _PCGottaHavePokemonText::
 	text "ポケモンが いないと"
-	line "でんわ できません！"
+	line "電話 できません！"
 	prompt
 
 _PCWhatText::
@@ -905,7 +905,7 @@ _PCNoSingleMonText::
 	prompt
 
 _PCCantDepositLastMonText::
-	text "さいごの 1ぴきは"
+	text "最後の 1ぴきは"
 	line "あずけられません！"
 	prompt
 
@@ -933,7 +933,7 @@ _ContestAlreadyCaughtText::
 
 _ContestJudging_FirstPlaceText::
 	text "むしとり たいかいの"
-	line "ゆうしょうは @"
+	line "優勝は @"
 	text_pause
 	text "……"
 
@@ -948,7 +948,7 @@ _ContestJudging_FirstPlaceText::
 _ContestJudging_FirstPlaceScoreText::
 	text_start
 
-	para "ゆうしょう スコアは"
+	para "優勝 スコアは"
 	line "@"
 	text_decimal wBugContestFirstPlaceScore, 2, 3
 	text "てん！"
@@ -958,7 +958,7 @@ _ContestJudging_SecondPlaceText::
 	text "2いは"
 	line "@"
 	text_ram wBugContestWinnerName
-	text "，"
+	text "、"
 
 	para "つかまえたのは"
 	line "@"
@@ -979,7 +979,7 @@ _ContestJudging_ThirdPlaceText::
 	text "3いは"
 	line "@"
 	text_ram wBugContestWinnerName
-	text "，"
+	text "、"
 
 	para "つかまえたのは"
 	line "@"
@@ -1007,11 +1007,11 @@ _MagikarpGuruMeasureText::
 	prompt
 
 _KarpGuruRecordText::
-	text "げんざいの きろく"
+	text "げんざいの 記録"
 
 	para "@"
 	text_ram wStringBuffer1
-	text " ほじしゃ："
+	text " ほじしゃ:"
 	line "@"
 	text_ram wMagikarpRecordHoldersName
 	text_promptbutton
@@ -1026,7 +1026,7 @@ _LuckyNumberMatchPartyText::
 	line "@"
 	text_ram wStringBuffer1
 	text "の"
-	cont "IDが あたりました！"
+	cont "アイディーが あたりました！"
 	prompt
 
 _LuckyNumberMatchPCText::
@@ -1036,14 +1036,14 @@ _LuckyNumberMatchPCText::
 	line "@"
 	text_ram wStringBuffer1
 	text "の"
-	cont "IDが あたりました！"
+	cont "アイディーが あたりました！"
 	prompt
 
 _CaughtAskNicknameText::
 	text "この"
 	line "@"
 	text_ram wStringBuffer1
-	text "になまえをつけますか？"
+	text "に名前をつけますか？"
 	done
 
 _PokecenterPCCantUseText::
@@ -1076,12 +1076,12 @@ _PlayersPCWithdrewItemsText::
 	prompt
 
 _PlayersPCNoRoomWithdrawText::
-	text "どうぐらんが"
+	text "道具らんが"
 	line "いっぱい です。"
 	prompt
 
 _PlayersPCNoItemsText::
-	text "どうぐが ありません！"
+	text "道具が ありません！"
 	prompt
 
 _PlayersPCHowManyDepositText::
@@ -1114,28 +1114,28 @@ _PokecenterPCWhoseText::
 
 _PokecenterBillsPCText::
 	text "マサキの パソコンと"
-	line "つうしん しました。"
+	line "通信 しました。"
 	para "ポケモン あずかり"
 	line "システム きどう！"
 	prompt
 
 _PokecenterPlayersPCText::
-	text "じぶんの パソコンと"
-	line "つうしん しました。"
-	para "どうぐ あずかり"
+	text "自分の パソコンと"
+	line "通信 しました。"
+	para "道具 あずかり"
 	line "システム きどう！"
 	prompt
 
 _PokecenterOaksPCText::
-	text "オーキドはかせの"
-	line "パソコンと つうしん。"
+	text "オーキド博士の"
+	line "パソコンと 通信。"
 	para "ずかん ひょうか"
 	line "システム きどう！"
 	prompt
 
 _PokecenterPCOaksClosedText::
 	text "……"
-	line "つうしんをきりました…"
+	line "通信をきりました…"
 	done
 
 _OakPCText1::
@@ -1145,25 +1145,25 @@ _OakPCText1::
 
 _OakPCText2::
 	text "いまの ポケモンずかん"
-	line "きろく："
+	line "記録:"
 	prompt
 
 _OakPCText3::
-	text "みつけた ポケモン："
+	text "見つけた ポケモン:"
 	line "@"
 	text_ram wStringBuffer3
 	text "ひき"
-	cont "つかまえた ポケモン："
+	cont "つかまえた ポケモン:"
 	line "@"
 	text_ram wStringBuffer4
 	text "ひき"
 
-	para "オーキドの ひょうか："
+	para "オーキドの ひょうか:"
 	done
 
 _OakRating01::
-	text "くさむらで ポケモンを"
-	line "さがして みよう！"
+	text "草むらで ポケモンを"
+	line "探して みよう！"
 	done
 
 _OakRating02::
@@ -1174,8 +1174,8 @@ _OakRating02::
 
 _OakRating03::
 	text "だんだん なれてきた。"
-	line "でも かんせいまでは"
-	cont "まだまだ これからだ。"
+	line "でも 完成までは"
+	cont "まだまだ これ体。"
 	done
 
 _OakRating04::
@@ -1196,9 +1196,9 @@ _OakRating05::
 
 _OakRating06::
 	text "レベルアップだけでなく"
-	line "しんかの いしを"
+	line "進化の いしを"
 
-	para "つかって しんかする"
+	para "使って 進化する"
 	line "ポケモンも いるぞ。"
 	done
 
@@ -1214,7 +1214,7 @@ _OakRating08::
 	done
 
 _OakRating09::
-	text "きまった じかんたいに"
+	text "きまった 時間たいに"
 	line "しか でない ポケモンも"
 	cont "いるぞ。"
 	done
@@ -1227,7 +1227,7 @@ _OakRating10::
 _OakRating11::
 	text "かんしん したぞ。"
 	line "つかまえるだけでなく"
-	cont "しんかも させているな"
+	cont "進化も させているな"
 	done
 
 _OakRating12::
@@ -1238,15 +1238,15 @@ _OakRating12::
 
 _OakRating13::
 	text "おお！ まえの"
-	line "けんきゅう より"
-	cont "おおく みつけたな！"
+	line "研究 より"
+	cont "おおく 見つけたな！"
 	done
 
 _OakRating14::
-	text "ともだちと こうかんは"
+	text "友達と 効果んは"
 	line "して いるか？"
 
-	para "ひとりでは ぜんぶ"
+	para "一人では ぜんぶ"
 	line "あつめにくい からな！"
 	done
 
@@ -1258,22 +1258,22 @@ _OakRating15::
 
 _OakRating16::
 	text "こんなに たくさん"
-	line "みつける とは！"
+	line "見つける とは！"
 
-	para "けんきゅうの おおきな"
+	para "研究の おおきな"
 	line "たすけに なるぞ！"
 	done
 
 _OakRating17::
 	text "たいした ものだ！"
-	line "きみは もう はかせに"
+	line "きみは もう 博士に"
 	cont "なれる レベルだ！"
 	done
 
 _OakRating18::
 	text "すごい ずかんだ！"
 	line "もう プロの"
-	cont "けんきゅうしゃ だな！"
+	cont "研究しゃ だな！"
 	done
 
 _OakRating19::
@@ -1285,15 +1285,15 @@ _OakRating19::
 	done
 
 _OakPCText4::
-	text "オーキドはかせの"
+	text "オーキド博士の"
 	line "パソコンをきりました。"
 	done
 
 _TrainerRankingExplanationText:: ; unreferenced
-	text "3しゅるいの トレーナー"
+	text "3種類の トレーナー"
 	line "ランキング！"
 
-	para "いま おくった きろくが"
+	para "いま おくった 記録が"
 	line "ランクイン するかも？"
 	cont "！"
 
@@ -1304,7 +1304,7 @@ _TrainerRankingNoDataText:: ; unreferenced
 	text "ランキング データが"
 	line "。"
 
-	para "つうしん して"
+	para "通信 して"
 	line "しゅとくしてください。"
 
 	para ""
@@ -1347,7 +1347,7 @@ _ItemsDiscardedText::
 	prompt
 
 _ItemsTooImportantText::
-	text "それはだいじなものだ。"
+	text "それは大事なものだ。"
 	line "すてることはできない！"
 	prompt
 
@@ -1363,7 +1363,7 @@ _PokemonSwapItemText::
 	text "から"
 	line "あずかった @"
 	text_ram wStringBuffer1
-	text "，"
+	text "、"
 
 	para "かわりに もたせた"
 	line "@"
@@ -1388,11 +1388,11 @@ _PokemonRemoveMailText::
 _PokemonNotHoldingText::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "は どうぐを"
+	line "は 道具を"
 	prompt
 
 _ItemStorageFullText::
-	text "これいじょう どうぐを"
+	text "これいじょう 道具を"
 	line "もてません。"
 	prompt
 
@@ -1417,7 +1417,7 @@ _PokemonAskSwapItemText::
 	done
 
 _ItemCantHeldText::
-	text "この どうぐは"
+	text "この 道具は"
 	line "もたせられません。"
 	prompt
 
@@ -1454,33 +1454,33 @@ _MailSentToPCText::
 	prompt
 
 _PokemonNotEnoughHPText::
-	text "HPが たりない！"
+	text "体力が たりない！"
 	prompt
 
 _MayRegisterItemText::
-	text "リュックの どうぐは"
-	line "SELECTボタンに"
+	text "リュックの 道具は"
+	line "セレクトボタンに"
 
 	para "とうろく して"
-	line "つかえるぞ！"
+	line "つ変えるぞ！"
 	done
 
 _OakText1::
 	text "やあ！ またせたな！"
 
-	para "ポケモンの せかいへ"
+	para "ポケモンの 世界へ"
 	line "ようこそ！"
 
-	para "わしの なまえは"
+	para "わしの 名前は"
 
 	para "オーキド。みんなからは"
-	line "ポケモンはかせ と"
+	line "ポケモン博士 と"
 	prompt
 
 _OakText2::
-	text "この せかいには"
+	text "この 世界には"
 	line "ポケモンと よばれる"
-	para "いきものが いる！@"
+	para "生き物が いる！@"
 	text_end
 
 _OakText3::
@@ -1490,11 +1490,11 @@ _OakText3::
 	text_end ; unreferenced
 
 _OakText4::
-	text "ひとと ポケモンは"
-	line "たすけあって くらす。"
+	text "人と ポケモンは"
+	line "助け合って 暮らす。"
 
-	para "あそぶ ものも いれば"
-	line "しょうぶを するものも"
+	para "遊ぶ ものも いれば"
+	line "勝負を するものも"
 	para "いる。"
 	prompt
 
@@ -1506,6 +1506,6 @@ _OakText5::
 	para "たくさん あるのじゃ。"
 	line "なぞが いっぱいだ。"
 
-	para "だから わしは まいにち"
-	line "けんきゅう しておる。"
+	para "だから わしは 毎日"
+	line "研究 しておる。"
 	prompt

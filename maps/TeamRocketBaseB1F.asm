@@ -630,7 +630,7 @@ SecurityCameraMovement9:
 
 CameraGrunt1SeenText:
 	text "おいっ！"
-	line "侵入者だ！"
+	line "しんにゅう者だ！"
 	done
 
 CameraGrunt1BeatenText:
@@ -638,24 +638,24 @@ CameraGrunt1BeatenText:
 	done
 
 CameraGrunt2SeenText:
-	text "俺の番だぜ！"
-	line "もう逃げられないぞ！"
+	text "おれの番だぜ！"
+	line "もうにげられないぞ！"
 	done
 
 CameraGrunt2BeatenText:
-	text "像の中に監視カメラが"
-	line "仕掛けてあるのだ。"
+	text "像の中にかんしカメラが"
+	line "しかけてあるのだ。"
 
-	para "秘密スイッチを押さぬ"
+	para "秘密スイッチをおさぬ"
 	line "限り何度でも"
 	cont "現れるぞ。"
 	done
 
 ScientistJedSeenText:
-	text "ここは昔、忍者の"
-	line "隠れ家だったのだ。"
+	text "ここは昔、にんじゃの"
+	line "かくれがだったのだ。"
 
-	para "侵入者を惑わす罠が"
+	para "しんにゅう者をまどわすわなが"
 	line "あちこちにあるぞ。"
 	done
 
@@ -667,11 +667,11 @@ ScientistJedAfterBattleText:
 	text "よし、アジトの秘密を"
 	line "教えてやろう。"
 
-	para "前の床にあるのは"
+	para "前のゆかにあるのは"
 	line "ワープパネルだ。"
 
-	para "踏むと入り口まで"
-	line "戻されてしまうぞ"
+	para "ふむと入り口まで"
+	line "もどされてしまうぞ"
 	cont "気を付けろよ。"
 	done
 
@@ -682,8 +682,8 @@ GruntM16SeenText:
 	para "度胸があるならあと"
 	line "一歩進んでみろ。"
 
-	para "床には罠がびっしり"
-	line "仕掛けてあるからな！"
+	para "ゆかにはわながびっしり"
+	line "しかけてあるからな！"
 	done
 
 GruntM16BeatenText:
@@ -691,23 +691,23 @@ GruntM16BeatenText:
 	done
 
 GruntM16AfterBattleText:
-	text "どこに罠があるかは"
-	line "俺にも分からんのだ。"
+	text "どこにわながあるかは"
+	line "おれにも分からんのだ。"
 
 	para "勇気を出して自分で"
-	line "歩いてみるんだな。"
+	line "歩いて見るんだな。"
 	done
 
 TeamRocketBaseB1FSecurityCameraText:
 	text "ペルシアンの像だ…"
 
-	para "目が怪しく"
+	para "目があやしく"
 	line "光っている。"
 	done
 
 TeamRocketBaseB1FSecretSwitchText:
 	text "秘密スイッチ発見！"
-	line "押してみよう。"
+	line "おしてみよう。"
 	done
 
 TeamRocketBaseB1FSwitchOffText:

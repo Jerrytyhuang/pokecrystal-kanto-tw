@@ -396,7 +396,7 @@ TMHM_DisplayPocketItems:
 	ld bc, 3
 	add hl, bc
 	push hl
-	place_string_sq ; Kanto TW: 5-glyph move names are squeezed
+	call PlaceString ; Kanto TW: 5-glyph move names are squeezed
 	pop hl
 	pop bc
 	ld a, c

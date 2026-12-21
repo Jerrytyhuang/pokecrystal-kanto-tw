@@ -149,8 +149,8 @@ CeladonGameCornerUnusedMovementData: ; unreferenced
 CeladonGameCornerReceptionistText:
 	text "いらっしゃいませ！"
 
-	para "となりのかうんたーで"
-	line "けいひんとこうかん。"
+	para "となりの買うんたーで"
+	line "けいひんと効果ん。"
 	done
 
 CeladonGameCornerPokefanMText:
@@ -160,14 +160,14 @@ CeladonGameCornerPokefanMText:
 
 CeladonGameCornerTeacherText:
 if DEF(_CRYSTAL_AU)
-	text "そとのてんきは"
+	text "そとの天気は"
 	line "とてもいいわね。"
 	done
 else
 	text "このだいにきめたぞ。"
 
-	para "きのうはぜんぶすった"
-	line "きょうはでるはずだ。"
+	para "昨日はぜんぶすった"
+	line "今日はでるはずだ。"
 	done
 endc
 
@@ -211,7 +211,7 @@ CeladonGameCornerFisherText2:
 	text "ガハハハッ！"
 
 	para "ひとにしんせつにすると"
-	line "きもちがいいなあ！"
+	line "気持ちがいいなあ！"
 	done
 
 CeladonGameCornerFisherNoCoinCaseText:
@@ -240,7 +240,7 @@ CeladonGymGuideText:
 
 	para "きみも"
 if DEF(_CRYSTAL_AU)
-	line "あそんでるの？"
+	line "遊んでるの？"
 else
 	line "スロットをね。"
 endc

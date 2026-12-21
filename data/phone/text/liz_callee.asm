@@ -15,7 +15,7 @@ LizAnswerPhoneDayText:
 	text "。"
 
 	para "あ、<PLAY_G>。"
-	line "げんきにしてる？"
+	line "元気にしてる？"
 	done
 
 LizAnswerPhoneNiteText:
@@ -43,7 +43,7 @@ LizGreetDayText:
 	text_ram wStringBuffer3
 	text "。"
 
-	para "さいきんどうしてる"
+	para "最近どうしてる"
 	line "かな？"
 	done
 
@@ -58,20 +58,20 @@ LizGreetNiteText:
 
 LizGenericText:
 	text "ちょっとひまだった"
-	line "からでんわしたの。"
+	line "から電話したの。"
 
 	para "そういえばきみの"
-	line "ポケモンはげんき？"
+	line "ポケモンは元気？"
 
-	para "まいにち"
+	para "毎日"
 	line "@"
 	text_ram wStringBuffer4
 	text "をキキョウ"
 	cont "のセンターにつれてく"
 
 	para "からいつでも"
-	line "バッチリげんきよ！"
+	line "バッチリ元気よ！"
 
-	para "うけつけのおねえさん"
+	para "うけつけのお姉さん"
 	line "ともなかよしなのよ！"
 	done

@@ -14,14 +14,14 @@ ErinDefeatedMonText:
 	text_ram wStringBuffer4
 	text "！"
 
-	para "ちゃんと そだてて"
+	para "ちゃんと 育てて"
 	line "いるんだ から！"
 	done
 
 ErinLostAMonText:
 	text "でもね、でもね…"
 
-	para "やせいの @"
+	para "野生の @"
 	text_ram wStringBuffer4
 	text_start
 	line "に また にげられたの。"
@@ -31,7 +31,7 @@ ErinLostAMonText:
 
 ErinBattleRematchText:
 	text "エリンよ。もういちど"
-	line "しょうぶ しない？"
+	line "勝負 しない？"
 
 	para "こんどは まけないよ！"
 
@@ -47,15 +47,15 @@ ErinHangUpText:
 
 ErinWorkingHardText:
 	text "いっしょうけんめい"
-	line "そだてて いるの！"
+	line "育てて いるの！"
 
-	para "また しょうぶ"
+	para "また 勝負"
 	line "してね！"
 	done
 
 ErinComeBattleText:
 	text "あっ <PLAY_G>！"
-	line "エリンと しょうぶよ！"
+	line "エリンと 勝負よ！"
 	cont "！"
 
 	para "場所は @"

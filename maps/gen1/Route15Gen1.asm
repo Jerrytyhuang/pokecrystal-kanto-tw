@@ -64,7 +64,7 @@ Route15G1Sign:
 	jumptext Route15G1SignText
 
 TrainerRoute15G1ASeenText:
-	text "こうかんしたばかりの"
+	text "効果んしたばかりの"
 	line "ポケモンを"
 	cont "ためさせてくれ！"
 	done
@@ -75,9 +75,9 @@ TrainerRoute15G1ABeatenText:
 	done
 
 TrainerRoute15G1AAfterText:
-	text "こうかんでえた"
+	text "効果んでえた"
 	line "ポケモンは"
-	cont "なまえをかえられない。"
+	cont "名前をかえられない。"
 	para "もとのトレーナーしか"
 	line "かえられないんだ。"
 	done
@@ -111,14 +111,14 @@ TrainerRoute15G1CBeatenText:
 	done
 
 TrainerRoute15G1CAfterText:
-	text "しょうぶにはむいて"
+	text "勝負にはむいて"
 	line "ないのかもな。"
 	done
 
 TrainerRoute15G1DSeenText:
 	text "ん？とりが"
 	line "ふるえているぞ！"
-	cont "つよいのか？"
+	cont "強いのか？"
 	done
 
 TrainerRoute15G1DBeatenText:
@@ -149,7 +149,7 @@ TrainerRoute15G1EAfterText:
 	done
 
 TrainerRoute15G1FSeenText:
-	text "ひとりぐらしだから"
+	text "一人ぐらしだから"
 	line "ポケモンを"
 	cont "かっているの！"
 	done
@@ -162,7 +162,7 @@ TrainerRoute15G1FBeatenText:
 TrainerRoute15G1FAfterText:
 	text "かえってポケモンと"
 	line "いっしょにいるのが"
-	cont "いちばんすきなの！"
+	cont "一番すきなの！"
 	done
 
 TrainerRoute15G1GSeenText:
@@ -201,22 +201,22 @@ TrainerRoute15G1HAfterText:
 
 TrainerRoute15G1ISeenText:
 	text "かっこいいものって？"
-	line "ポケモンこうかんだ！"
+	line "ポケモン効果んだ！"
 	done
 
 TrainerRoute15G1IBeatenText:
-	text "こうかんって"
+	text "効果んって"
 	line "いっただろ！"
 	done
 
 TrainerRoute15G1IAfterText:
-	text "いつもともだちと"
-	line "こうかんしてるんだ！"
+	text "いつも友達と"
+	line "効果んしてるんだ！"
 	done
 
 TrainerRoute15G1JSeenText:
 	text "ぼくのポケモンと"
-	line "あそんでみないか？"
+	line "遊んでみないか？"
 	done
 
 TrainerRoute15G1JBeatenText:
@@ -225,12 +225,12 @@ TrainerRoute15G1JBeatenText:
 	done
 
 TrainerRoute15G1JAfterText:
-	text "もっとよわいひとと"
+	text "もっと弱い人と"
 	line "しゅぎょうしよう。"
 	done
 
 Route15G1SignText:
-	text "１５ばんどうろ"
+	text "15ばん道路"
 	line "にし セキチクシティ"
 	done
 Route15Gen1_MapEvents:

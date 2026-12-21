@@ -92,25 +92,25 @@ TrainerSilphCo10FG1BBeatenText:
 	done
 
 TrainerSilphCo10FG1BAfterText:
-	text "おれを倒して満足か？"
+	text "おれをたおして満足か？"
 	line "さっさと家に"
 	cont "帰りやがれ！"
 	done
 
 SilphCo10FG1SilphWorkerFScriptText:
 	text "わあああっ！"
-	line "怖いよう！"
+	line "こわいよう！"
 	done
 
 SilphCo10FG1SilphWorkerFScriptAfterText:
 	text "泣いてたことは"
-	line "内緒にしてくれよ！"
+	line "ないしょにしてくれよ！"
 	done
 
 SilphCo10FG1CardKeyText:
 	text "ビンゴ！"
 	para "カードキーで"
-	line "扉が開いた！"
+	line "とびらが開いた！"
 	done
 
 SilphCo10FG1NeedCardKeyText:

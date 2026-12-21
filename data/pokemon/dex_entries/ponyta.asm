@@ -1,8 +1,8 @@
 	db "ひのうま@" ; species name
 	dw 10, 300 ; height (dm), weight (hg)
 
-	db   "毎日ぐんぐん伸びる"
-	next "草むらを飛び越えて"
+	db   "毎日ぐんぐんのびる"
+	next "草むらをとびこえて"
 	next "訓練することで、"
 
 	page "世界トップクラスの"

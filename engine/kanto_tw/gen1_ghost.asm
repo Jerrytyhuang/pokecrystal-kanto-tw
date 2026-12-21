@@ -78,17 +78,17 @@ TW_GhostTurn::
 	ret
 
 TWGhostName:
-	dname "ゆうれい", MON_NAME_LENGTH
+	dname "GHOST", MON_NAME_LENGTH
 
 TWGhostCantBeIDdText:
-	text "だめだ！正体を"
+	text "だめだ！ただしからだを"
 	line "みやぶれない！"
 	prompt
 
 TWGhostScaredText:
 	text_ram wBattleMonNickname
 	text "おびえてしまった！"
-	line "わざが出せない！"
+	line "わざがだせない！"
 	prompt
 
 TWGhostGetOutText:

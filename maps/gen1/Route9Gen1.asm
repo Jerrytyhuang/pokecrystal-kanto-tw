@@ -70,9 +70,9 @@ TrainerRoute9G1PicnickerABeatenText:
 	done
 
 TrainerRoute9G1PicnickerAAfterText:
-	text "このさきの　くらい"
-	line "トンネルを　とおるには"
-	cont "ひかりが　ひつようよ。"
+	text "このさきの くらい"
+	line "トンネルを とおるには"
+	cont "光が ひつようよ。"
 	done
 
 TrainerRoute9G1YoungsterAJSeenText:
@@ -82,11 +82,11 @@ TrainerRoute9G1YoungsterAJSeenText:
 
 TrainerRoute9G1YoungsterAJBeatenText:
 	text "ぼくの"
-	line "サンドが　まけた？"
+	line "サンドが まけた？"
 	done
 
 TrainerRoute9G1YoungsterAJAfterText:
-	text "サンドと　また"
+	text "サンドと また"
 	line "100連勝にいどむぞ。"
 	done
 
@@ -107,7 +107,7 @@ TrainerRoute9G1CamperAfterText:
 
 TrainerRoute9G1PicnickerBSeenText:
 	text "なめてると"
-	line "いたいめ　みるぞ！"
+	line "いたいめ 見るぞ！"
 	done
 
 TrainerRoute9G1PicnickerBBeatenText:
@@ -130,17 +130,17 @@ TrainerRoute9G1HikerABeatenText:
 	text "かかってこいよ！"
 	para "あ、ちょっとまって"
 	line "ポケモンが"
-	cont "みんな　たおれてた！"
+	cont "みんな たおれてた！"
 	done
 
 TrainerRoute9G1HikerAAfterText:
 	text "オレと勝負するとは"
-	line "いい　どきょうだな！"
+	line "いい ど今日だな！"
 	done
 
 TrainerRoute9G1HikerBSeenText:
 	text "ハハハ！"
-	line "タフな　ボウズだな！"
+	line "タフな ボウズだな！"
 	cont "！"
 	done
 
@@ -155,7 +155,7 @@ TrainerRoute9G1HikerBAfterText:
 	done
 
 TrainerRoute9G1BugCatcherASeenText:
-	text "まいにち　はやおきして"
+	text "毎日 はやおきして"
 	line "サナギから育てたんだ！"
 	cont "！"
 	done
@@ -179,17 +179,17 @@ TrainerRoute9G1HikerCSeenText:
 
 TrainerRoute9G1HikerCBeatenText:
 	text "ハハハハ！"
-	line "正々堂々まけた！"
+	line "せいせいどうどうまけた！"
 	done
 
 TrainerRoute9G1HikerCAfterText:
 	text "ハハハハ！"
-	line "ごうかいな　おとこは"
-	cont "いつも　わらうのさ！"
+	line "ごうかいな おとこは"
+	cont "いつも わらうのさ！"
 	done
 
 TrainerRoute9G1BugCatcherBSeenText:
-	text "ゆけ！　ぼくの"
+	text "ゆけ！ ぼくの"
 	line "スーパーむしポケモン！"
 	done
 
@@ -199,14 +199,14 @@ TrainerRoute9G1BugCatcherBBeatenText:
 	done
 
 TrainerRoute9G1BugCatcherBAfterText:
-	text "むしポケモン　きらい？"
-	line "それは大もんだいだ！"
+	text "むしポケモン きらい？"
+	line "それは大問題だ！"
 	cont "！"
 	done
 
 Route9G1SignText:
-	text "9ばんどうろ"
-	line "ハナダシティ－イワヤマ"
+	text "9ばん道路"
+	line "ハナダシティーイワヤマ"
 	done
 Route9Gen1_MapEvents:
 	db 0, 0 ; filler

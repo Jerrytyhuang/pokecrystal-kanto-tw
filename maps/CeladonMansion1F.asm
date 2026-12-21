@@ -44,7 +44,7 @@ CeladonMansion1FBookshelf:
 
 CeladonMansionManagerText:
 	text "愛しいポケモンが"
-	line "いつも一緒だから"
+	line "いつもいっしょだから"
 
 	para "ちっとも"
 	line "さみしくないのよ。"

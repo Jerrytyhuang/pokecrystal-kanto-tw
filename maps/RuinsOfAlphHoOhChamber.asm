@@ -109,7 +109,7 @@ RuinsOfAlphHoOhChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphHoOhChamberWallPatternLeftText:
-	text "かべにふしぎな"
+	text "かべに不思議な"
 	line "もようがうかんだ……"
 	done
 
@@ -118,7 +118,7 @@ RuinsOfAlphHoOhChamberUnownText: ; unreferenced
 	done
 
 RuinsOfAlphHoOhChamberWallPatternRightText:
-	text "かべにふしぎな"
+	text "かべに不思議な"
 	line "もようがうかんだ……"
 	done
 

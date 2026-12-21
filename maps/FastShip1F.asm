@@ -226,14 +226,14 @@ FastShip1FSailor2Text_FirstTime:
 
 	para "ポケモンがつかれたら"
 	line "ベッドでねむれば"
-	cont "げんきになりますよ。"
+	cont "元気になりますよ。"
 	done
 
 FastShip1FSailor2Text:
 	text "こちらがキャビンです。"
 
 	para "ベッドで一休みすれば"
-	line "ポケモンはぜんかいふく"
+	line "ポケモンはぜん回復"
 	cont "しますよ。"
 
 	para "目がさめるころには"
@@ -255,19 +255,19 @@ FastShip1FGrandpaText:
 
 	para "まごがいないんだよ！"
 
-	para "ちいさなおんなのこさ。"
+	para "ちいさな女の子さ。"
 	line "もしみかけたら"
-	cont "おしえてくれないか！"
+	cont "教えてくれないか！"
 	done
 
 FastShip1FSailor1Text_InOlivine:
 	text "高速船アクア号は"
-	line "アサギシティに到着！"
+	line "アサギシティにとうちゃく！"
 	done
 
 FastShip1FSailor1Text_InVermilion:
 	text "高速船アクア号は"
-	line "クチバシティに到着！"
+	line "クチバシティにとうちゃく！"
 	done
 
 FastShip1F_MapEvents:

@@ -99,15 +99,15 @@ UnusedMissingDaughterText: ; unreferenced
 	para "あそこにはちかづくなと"
 	line "いって おいたのに…"
 
-	para "ひとが きえたって"
+	para "人が きえたって"
 	line "うわさが あるんだ…"
 
 	para "どうすれば いいんだ？"
 	done
 
 EcruteakCityGramps1Text:
-	text "エンジュには むかし"
-	line "ふたつのとうがあった："
+	text "エンジュには 昔"
+	line "ふたつのとうがあった:"
 
 	para "ひがしと にしに"
 	line "1ぽんずつ たってた。"
@@ -127,12 +127,12 @@ EcruteakCityGramps2Text:
 
 EcruteakCityLass1Text:
 	text "これから おどりばで"
-	line "れんしゅう なの。"
+	line "練習 なの。"
 	cont "いっしょに くる？"
 	done
 
 EcruteakCityLass2Text:
-	text "むかし ここに あった"
+	text "昔 ここに あった"
 	line "とうの ことだけど…"
 
 	para "おばあちゃんのはなしで"
@@ -160,7 +160,7 @@ EcruteakCityFisherText_JasmineReturned:
 	text "アサギの とうだいの"
 	line "ポケモンがなおったぞ。"
 
-	para "また ふねが あんしんし"
+	para "また ふねが 安心し"
 	line "て よるも すすめるな。"
 	done
 
@@ -172,7 +172,7 @@ EcruteakCityYoungsterText:
 	done
 
 EcruteakCityGramps3Text:
-	text "とおい むかし…"
+	text "とおい 昔…"
 
 	para "この とうが かじで"
 	line "もえて、なもない 3びき"
@@ -186,11 +186,11 @@ EcruteakCityGramps3Text:
 
 	para "エンジュジムの"
 	line "リーダーに つたわる"
-	cont "でんせつ だ。"
+	cont "伝説 だ。"
 
 	para "わしか？"
 
-	para "わしも むかしは"
+	para "わしも 昔は"
 	line "トレーナーじゃ。ホホホ"
 	done
 
@@ -205,16 +205,16 @@ EcruteakCitySignText:
 TinTowerSignText:
 	text "スズのとう"
 
-	para "でんせつの ポケモンが"
+	para "伝説の ポケモンが"
 	line "すむと いわれる。"
 	done
 
 EcruteakGymSignText:
 	text "エンジュシティ"
 	line "ポケモンジム"
-	cont "リーダー：マツバ"
+	cont "リーダー:マツバ"
 
-	para "せんりがんを もつ"
+	para "せんりがんを 持つ"
 	line "しゅぎょうそう"
 	done
 

@@ -138,7 +138,7 @@ TrainerRoute16G1DAfterText:
 
 TrainerRoute16G1ESeenText:
 	text "腹が減って"
-	line "機嫌が悪いんだ！"
+	line "きげんが悪いんだ！"
 	done
 
 TrainerRoute16G1EBeatenText:
@@ -147,9 +147,9 @@ TrainerRoute16G1EBeatenText:
 	done
 
 TrainerRoute16G1EAfterText:
-	text "おれは凶暴な"
+	text "おれは今日ぼうな"
 	line "ポケモンが好きだ！"
-	cont "相手を切り裂くぜ！"
+	cont "相手をきりさくぜ！"
 	done
 
 TrainerRoute16G1FSeenText:
@@ -158,13 +158,13 @@ TrainerRoute16G1FSeenText:
 
 TrainerRoute16G1FBeatenText:
 	text "おれを"
-	line "怒らすなよ！"
+	line "いからすなよ！"
 	done
 
 TrainerRoute16G1FAfterText:
-	text "おれの凶悪な"
+	text "おれの今日あくな"
 	line "ポケモンでみんなを"
-	cont "驚かすのが好きだ！"
+	cont "おどろかすのが好きだ！"
 	done
 
 Route16G1CyclingRoadSignText:
@@ -178,23 +178,23 @@ Route16G1SignText:
 	done
 
 Route16G1SnorlaxText:
-	text "眠っているポケモンが"
+	text "ねむっているポケモンが"
 	line "道をふさいでいる！"
 	done
 
 Route16G1FluteAskText:
-	text "ポケモンのふえ吹く？"
+	text "ポケモンのふえふく？"
 	done
 
 Route16G1FlutePlayText:
 	text "<PLAYER>は"
-	line "ふえを吹いた！"
+	line "ふえをふいた！"
 	done
 
 Route16G1WokeUpText:
 	text "カビゴンが起きた！"
-	para "怒って"
-	line "襲いかかってきた！"
+	para "おこって"
+	line "おそいかかってきた！"
 	done
 
 Route16G1CalmedText:

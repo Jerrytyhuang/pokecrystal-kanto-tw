@@ -54,7 +54,7 @@ PokefanmCarterSeenText:
 	text "ここだけの話だが"
 	line "ずいぶん苦労して"
 
-	para "可愛いポケモンを"
+	para "かわいいポケモンを"
 	line "集めたんだぞ。"
 	done
 
@@ -104,7 +104,7 @@ PokefanmTrevorBeatenText:
 	done
 
 PokefanmTrevorAfterBattleText:
-	text "どこで捕まえたか"
+	text "どこでつかまえたか"
 	line "すぐわかる方法が"
 
 	para "あればいいのに"

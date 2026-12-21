@@ -90,9 +90,9 @@ CeladonDeptStore6FVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "おいしい水 ¥200@"
-	db "サイコソーダ ¥300@"
-	db "ミックスオレ ¥350@"
+	db "おいしい水 円200@"
+	db "サイコソーダ 円300@"
+	db "ミックスオレ 円350@"
 	db "やめる@"
 
 CeladonDeptStore6FDirectory:
@@ -102,7 +102,7 @@ CeladonDeptStore6FElevatorButton: ; unreferenced
 	jumpstd ElevatorButtonScript
 
 CeladonVendingText:
-	text "自動販売機だ！"
+	text "自動はんばい機だ！"
 	line "何を買おうかな。"
 	done
 
@@ -127,7 +127,7 @@ CeladonVendingNoSpaceText:
 
 CeladonDeptStore6FSuperNerdText:
 	text "ルーレット付きの"
-	line "自動販売機か……"
+	line "自動はんばい機か……"
 
 	para "最近はめったに"
 	line "見ないわね。"
@@ -141,8 +141,8 @@ CeladonDeptStore6FYoungsterText:
 	done
 
 CeladonDeptStore6FDirectoryText:
-	text "6F 屋上広場"
-	line "自動販売機"
+	text "6階 屋上広場"
+	line "自動はんばい機"
 	done
 
 CeladonDeptStore6F_MapEvents:

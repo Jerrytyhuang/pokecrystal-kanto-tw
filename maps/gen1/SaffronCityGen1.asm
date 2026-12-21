@@ -95,7 +95,7 @@ SaffronCityG1Rocket4ScriptText:
 	done
 
 SaffronCityG1Rocket5ScriptText:
-	text "わるいことをしてると"
+	text "悪いことをしてると"
 	line "いきているってかんじさ"
 	done
 
@@ -106,9 +106,9 @@ SaffronCityG1Rocket6ScriptText:
 
 SaffronCityG1Rocket7ScriptText:
 	text "シルフをてにいれれば"
-	line "せかいじゅうのポケモン"
+	line "世界じゅうのポケモン"
 	cont "をあやつれるんだ！"
-	cont "ひとりだけでロケット"
+	cont "一人だけでロケット"
 	done
 
 SaffronCityG1ScientistScriptText:
@@ -119,7 +119,7 @@ SaffronCityG1ScientistScriptText:
 
 SaffronCityG1SilphWorkerMScriptText:
 	text "いなくなった！"
-	line "これでまたあんしんして"
+	line "これでまた安心して"
 	cont "でかけられるわ！"
 	cont "みんなヤマブキシティに"
 	done
@@ -151,7 +151,7 @@ SaffronCityG1RockerScriptText:
 
 SaffronCityG1Rocket8ScriptText:
 	text "けいびちゅうだ。"
-	para "あやしいこどもは"
+	para "あやしい子供は"
 	line "とおせないぞ！"
 	done
 
@@ -167,7 +167,7 @@ SaffronCityG1FightingDojoSignText:
 
 SaffronCityG1GymSignText:
 	text "ヤマブキシティジム"
-	line "リーダー：ナツメ"
+	line "リーダー:ナツメ"
 	para "エスパーポケモンの"
 	line "たつじん！"
 	done
@@ -187,7 +187,7 @@ SaffronCityG1TrainerTips2Text:
 	line "つかまえやすいぞ。"
 	para "つかまえにくい"
 	line "ポケモンに"
-	cont "つかってみよう。"
+	cont "使ってみよう。"
 	done
 
 SaffronCityG1SilphCoSignText:

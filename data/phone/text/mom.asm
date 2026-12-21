@@ -20,14 +20,14 @@ MomPhoneLandmarkText:
 	done
 
 MomPhoneGenericAreaText:
-	text "ほんとうに"
+	text "本当に"
 	line "@"
 	text_ram wStringBuffer3
 	text "？"
 
-	para "おかあさんいったこと"
+	para "お母さんいったこと"
 	line "ないわ。たのしそうね！"
-	cont "，<PLAYER>。"
+	cont "、<PLAYER>。"
 	done
 
 MomPhoneNewBarkText:
@@ -56,7 +56,7 @@ MomOtherAreaText:
 	text_ram wStringBuffer3
 	text "なの？"
 
-	para "ポケモンしょうぶ"
+	para "ポケモン勝負"
 	line "がんばってね！"
 	done
 
@@ -66,13 +66,13 @@ MomDeterminedText:
 	para "でも、<PLAYER>は"
 	line "しっかりしてるから"
 
-	para "きっとだいじょうぶ"
+	para "きっと大事ょうぶ"
 	line "よね？"
 	done
 
 MomCheckBalanceText:
 	text "そういえばいま"
-	line "¥@"
+	line "円@"
 	text_ram wStringBuffer3
 	text "たまってるわよ。"
 
@@ -82,23 +82,23 @@ MomCheckBalanceText:
 
 MomImportantToSaveText:
 	text "ちゃんとちょきん"
-	line "しておくのはたいせつよ"
+	line "しておくのは大切よ"
 	done
 
 MomYoureNotSavingText:
 	text "あら、<PLAYER>、"
 	line "いまちょきんしてないの"
 
-	para "。ちょきんはじめる？"
+	para "。ちょきん始める？"
 	done
 
 MomYouveSavedText:
 	text "そういえばすでに"
-	line "¥@"
+	line "円@"
 	text_ram wStringBuffer3
 	text "たまってるわよ。"
 
-	para "またちょきんはじめる？"
+	para "またちょきん始める？"
 	line "？"
 	done
 
@@ -114,7 +114,7 @@ MomPhoneWontSaveMoneyText:
 
 MomPhoneHangUpText:
 	text "<PLAYER>、がんばって"
-	line "おかあさんはいつでも"
+	line "お母さんはいつでも"
 	cont "おうえんしてるわよ！"
 	done
 
@@ -122,7 +122,7 @@ MomPhoneNoPokemonText:
 	text "もしもし？"
 
 	para "あら、<PLAYER>！"
-	line "ウツギはかせが"
+	line "ウツギ博士が"
 	cont "まってるんじゃないの？"
 	done
 
@@ -130,9 +130,9 @@ MomPhoneNoPokedexText:
 	text "もしもし？"
 
 	para "あら、<PLAYER>！"
-	line "ウツギはかせのようじ"
+	line "ウツギ博士のようじ"
 
-	para "だいじなこと？"
+	para "大事なこと？"
 	line "ちゃんとやってね！"
 	done
 
@@ -148,7 +148,7 @@ MomPhoneLectureText:
 	text "もしもし？"
 
 	para "……<PLAYER>なの？"
-	line "ウツギはかせから"
+	line "ウツギ博士から"
 
 	para "ながいたびにでるって"
 	line "きいたわよ。"
@@ -157,5 +157,5 @@ MomPhoneLectureText:
 	line "いってほしかったわ…"
 
 	para "おかねはどうする？"
-	line "ちょきんしておこうか？"
+	line "ちょきんしてお効果？"
 	done

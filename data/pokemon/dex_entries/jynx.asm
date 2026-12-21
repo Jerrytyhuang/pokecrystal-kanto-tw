@@ -1,4 +1,4 @@
-	db "ひとがた@" ; species name
+	db "人がた@" ; species name
 	dw 14, 406 ; height (dm), weight (hg)
 
 	db   "いくつかの"

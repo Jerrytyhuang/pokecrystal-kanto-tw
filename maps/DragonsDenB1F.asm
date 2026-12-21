@@ -208,7 +208,7 @@ ClairText_Wait:
 	done
 
 ClairText_GiveDragonbreathDragonDen:
-	text "イブキ：さっきごめん。"
+	text "イブキ:さっきごめん。"
 
 	para "おわびにこれを"
 	line "あげるわ。"
@@ -238,7 +238,7 @@ ClairText_NoRoom:
 	done
 
 ClairText_WhatsTheMatterDragonDen:
-	text "イブキ：どうしたの？"
+	text "イブキ:どうしたの？"
 	line "ポケモンリーグには"
 	cont "いかないの？"
 
@@ -265,7 +265,7 @@ DragonShrineSignpostText:
 	text "りゅうのほこら"
 
 	para "このあなにすむという"
-	line "でんせつのドラゴンを"
+	line "伝説のドラゴンを"
 	cont "まつっている。"
 	done
 
@@ -274,16 +274,16 @@ RivalText_Training1:
 	line "なに？<PLAYER>？"
 
 	para "……いや、いまは"
-	line "しょうぶしない……"
+	line "勝負しない……"
 
 	para "まだおまえにかてる"
-	line "じゅんびができてない。"
+	line "準備ができてない。"
 
 	para "むりに戦わせるわけには"
 	line "いかないんだ。"
 
 	para "最強のトレーナーには"
-	line "じぶんをりっする"
+	line "自分をりっする"
 	cont "ことがひつようだ……"
 	done
 
@@ -301,7 +301,7 @@ CooltrainermDarinSeenText:
 	done
 
 CooltrainermDarinBeatenText:
-	text "つ、つよい！"
+	text "つ、強い！"
 	done
 
 CooltrainermDarinAfterBattleText:
@@ -332,7 +332,7 @@ CooltrainerfCaraAfterBattleText:
 	done
 
 TwinsLeaandpia1SeenText:
-	text "しらないひとが"
+	text "しらない人が"
 	line "きたわよ。"
 	done
 
@@ -342,7 +342,7 @@ TwinsLeaandpia1BeatenText:
 
 TwinsLeaandpia1AfterBattleText:
 	text "まるでワタルさまと"
-	line "たたかってるみたい。"
+	line "戦ってるみたい。"
 	done
 
 TwinsLeaandpia2SeenText:
@@ -356,11 +356,11 @@ TwinsLeaandpia2BeatenText:
 TwinsLeaandpia2AfterBattleText:
 	text "いいつけてやるわ。"
 
-	para "ちょうろうに怒られるよ"
+	para "ちょうろうにおこられるよ"
 	done
 
 Text_FoundDragonFang:
-	text "<PLAYER>はみつけた！"
+	text "<PLAYER>は見つけた！"
 	line "@"
 	text_ram wStringBuffer3
 	text "！"

@@ -41,7 +41,7 @@ SproutTower1FStatue:
 	jumptext SproutTower1FStatueText
 
 SageChowSeenText:
-	text "わしらはこの塔を"
+	text "わしらはこのとうを"
 	line "守っておる。"
 	para "すべてのポケモンに"
 	line "感謝をささげる"
@@ -67,13 +67,13 @@ SproutTower1FSage1Text:
 	done
 
 SproutTower1FSage2Text:
-	text "マダツボミの塔は"
-	line "むかし修行のために"
+	text "マダツボミのとうは"
+	line "昔修行のために"
 	cont "建てられたのじゃ。"
 	done
 
 SproutTower1FGrannyText:
-	text "30メートルを超える"
+	text "30メートルをこえる"
 	line "大きなマダツボミが"
 	cont "あったそうで……"
 	para "それがここの"

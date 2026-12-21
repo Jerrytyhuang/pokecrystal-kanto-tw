@@ -119,13 +119,13 @@ FalknerIntroText:
 	para "とりポケモンを"
 	line "バカにするな！"
 	para "とりポケモンの"
-	line "ほんとうのつよさを"
+	line "本当のつよさを"
 	cont "みせてやる！"
 	done
 
 FalknerWinLossText:
 	text "……くそっ！"
-	line "ちちのたいせつな"
+	line "ちちの大切な"
 	cont "とりポケモンが……"
 	para "わかった、"
 	line "これをうけとれ。"
@@ -136,7 +136,7 @@ FalknerWinLossText:
 
 ReceivedZephyrBadgeText:
 	text "<PLAYER>は"
-	line "ウイングバッジ獲得！"
+	line "ウイングバッジかくとく！"
 	done
 
 FalknerZephyrBadgeText:
@@ -144,7 +144,7 @@ FalknerZephyrBadgeText:
 	line "こうげきがあがる。"
 	para "それにいつでも"
 	line "フラッシュが"
-	cont "つかえるようになるぞ。"
+	cont "つ変えるようになるぞ。"
 	para "ほれ、これも"
 	line "もっていけ。"
 	done
@@ -152,14 +152,14 @@ FalknerZephyrBadgeText:
 FalknerTMMudSlapText:
 	text "わざマシンなら"
 	line "すぐにわざを"
-	cont "おぼえられるぞ。"
+	cont "覚えられるぞ。"
 	para "ただし1かいしか"
 	line "つかえないから"
 	cont "よくかんがえろ。"
 	para "わざマシン31は"
 	line "どろかけだ。"
 	para "ダメージをあたえて"
-	line "あいてのめいちゅうを"
+	line "相手のめいちゅうを"
 	cont "さげるわざだ。"
 	para "つまり"
 	line "こうしゅけんびさ。"
@@ -169,7 +169,7 @@ FalknerFightDoneText:
 	text "このさきのまちにも"
 	line "ジムはある。"
 	para "そこでうでを"
-	line "ためしてみるがいい。"
+	line "ためして見るがいい。"
 	para "おれももっと"
 	line "しゅぎょうして"
 	cont "最強のとりつかいだ！"
@@ -177,7 +177,7 @@ FalknerFightDoneText:
 
 BirdKeeperRodSeenText:
 	text "大事なのはこんじょう！"
-	para "みんなまいにち"
+	para "みんな毎日"
 	line "とりマスターをめざして"
 	cont "しゅぎょうしている。"
 	para "いくぞ！"
@@ -190,7 +190,7 @@ BirdKeeperRodBeatenText:
 BirdKeeperRodAfterBattleText:
 	text "ハヤトのじつりょくは"
 	line "ほんものだぞ！"
-	para "おれにかったからと"
+	para "おれにかっ宝と"
 	line "ゆだんするなよ！"
 	done
 
@@ -206,7 +206,7 @@ BirdKeeperAbeBeatenText:
 
 BirdKeeperAbeAfterBattleText:
 	text "しんじんに"
-	line "まけるとは"
+	line "負けるとは"
 	cont "なさけない……"
 	done
 
@@ -220,12 +220,12 @@ VioletGymGuideText:
 	para "しんじるかい？"
 	line "じゃあきけよ。"
 	para "くさタイプは"
-	line "ひこうによわい。"
+	line "飛行に弱い。"
 	cont "おぼえておけよ。"
 	done
 
 VioletGymGuideWinText:
-	text "いいしょうぶだった！"
+	text "いい勝負だった！"
 	line "そのちょうしで"
 	cont "チャンピオンを"
 	cont "めざせ！"

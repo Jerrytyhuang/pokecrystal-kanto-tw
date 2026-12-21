@@ -178,10 +178,10 @@ SwimmermSimonAfterBattleText:
 	done
 
 SwimmermRandallSeenText:
-	text "げんきいっぱいだな！"
+	text "元気いっぱいだな！"
 	line "ポケモンにのらないで"
 
-	para "じぶんでおよげよ！"
+	para "自分でおよげよ！"
 	line "しまった、まけた……"
 	done
 
@@ -198,7 +198,7 @@ SwimmerfElaineSeenText:
 	text "タンバシティへ"
 
 	para "いくのかい？"
-	line "そのまえにひとしょうぶ"
+	line "そのまえにひと勝負"
 	done
 
 SwimmerfElaineBeatenText:
@@ -206,7 +206,7 @@ SwimmerfElaineBeatenText:
 	done
 
 SwimmerfElaineAfterBattleText:
-	text "このしょうぶはまけた！"
+	text "この勝負はまけた！"
 	line "およぎならきみより"
 	cont "！"
 	done
@@ -220,7 +220,7 @@ SwimmerfPaulaSeenText:
 	done
 
 SwimmerfPaulaBeatenText:
-	text "つかまっておよぐの！"
+	text "つかまって泳ぐの！"
 	done
 
 SwimmerfPaulaAfterBattleText:
@@ -283,15 +283,15 @@ MeetMonicaText:
 	done
 
 MonicaGivesGiftText:
-	text "げつようびのツキコ。"
-	line "おともだちのしるしに"
+	text "げつ曜日のツキコ。"
+	line "お友達のしるしに"
 	cont "このプレゼントを"
 	done
 
 MonicaGaveGiftText:
 	text "あげるわ！"
-	line "ツキコ「このどうぐは"
-	cont "ひこうタイプのわざの"
+	line "ツキコ「この道具は"
+	cont "飛行タイプのわざの"
 
 	para "いりょくをあげるわ。"
 	line "とりポケモンに"
@@ -300,20 +300,20 @@ MonicaGaveGiftText:
 MonicaMondayText:
 	text "もたせてあげてね。"
 	line "ツキコ「わたしの"
-	cont "きょうだいはジョウトの"
+	cont "今日だいはジョウトの"
 
 	para "かくちにいるわ。"
-	line "みんなでさがしてみて"
+	line "みんなで探してみて"
 	done
 
 MonicaNotMondayText:
 	text "ちょうだいね！"
-	line "ツキコ「きょうは"
+	line "ツキコ「今日は"
 	cont "悲しいわ……"
 	done
 
 Route40SignText:
-	text "40ばんどうろ"
+	text "40ばん道路"
 
 	para "タンバ - アサギ"
 	done

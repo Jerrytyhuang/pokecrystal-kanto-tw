@@ -27,12 +27,12 @@ CeruleanBadgeHouseG1IntroText:
 	line "ポケモンバッジを"
 	cont "もてるのさ。"
 	para "ひとつは もってるな。"
-	para "バッジには驚くべき"
-	line "ひみつが あるのさ！"
+	para "バッジにはおどろくべき"
+	line "秘密が あるのさ！"
 	done
 
 CeruleanBadgeHouseG1BoulderText:
-	text "グレーバッジ：みんなの"
+	text "グレーバッジ:みんなの"
 	line "こうげきが すこし"
 	cont "。"
 	para "フラッシュも いつでも"
@@ -40,9 +40,9 @@ CeruleanBadgeHouseG1BoulderText:
 	done
 
 CeruleanBadgeHouseG1CascadeText:
-	text "ブルーバッジ：Lv30まで"
+	text "ブルーバッジ:レベル30まで"
 	line "の ポケモンが いうこと"
-	cont "を きくように なるぞ。"
+	cont "を 聞くように なるぞ。"
 	para "いあいぎりも そとで"
 	line "使えるようになるぞ。"
 	done

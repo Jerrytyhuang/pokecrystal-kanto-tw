@@ -20,7 +20,7 @@ SafariEastRestG1ScientistScriptText:
 	done
 
 SafariEastRestG1RockerScriptText:
-	text "ラッキーを捕まえた！"
+	text "ラッキーをつかまえた！"
 	para "がんばった かいが"
 	line "あったよ！"
 	done

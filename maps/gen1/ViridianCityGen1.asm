@@ -118,7 +118,7 @@ ViridianCityG1LeaderReturnedText:
 
 ViridianCityG1CaterpillarQuestionText:
 	text "もどってきたぞ！"
-	line "２しゅるいのむしの"
+	line "2種類のむしの"
 	cont "ちがいをしりたいかい？"
 	done
 
@@ -135,7 +135,7 @@ ViridianCityG1CaterpillarAnswerText:
 
 ViridianCityG1GirlCoffeeText:
 	text "ちょっとおじいちゃん！"
-	line "そんなに怒らないでよ！"
+	line "そんなにおこらないでよ！"
 	para "あさのコーヒーをまだ"
 	line "のんでないのよ。"
 	done
@@ -178,9 +178,9 @@ ViridianCityG1TrainerTips1Text:
 ViridianCityG1TrainerTips2Text:
 	text "おとくなけいじばん"
 	para "ポケモンのワザは"
-	line "ＰＰできまっている。"
+	line "ピーピーできまっている。"
 	cont "制限があるんだ。"
-	para "ＰＰをかいふくする"
+	para "ピーピーを回復する"
 	line "にはセンターで"
 	cont "やすませよう！"
 	done

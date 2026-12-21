@@ -341,11 +341,11 @@ PokemaniacBenAfterBattleText:
 	line "好きなものがあるか？"
 
 	para "ラジオのクルミさ。"
-	line "きっと可愛いぞ！"
+	line "きっとかわいいぞ！"
 	done
 
 PokemaniacBrentSeenText:
-	text "おっ 珍しいポケモン"
+	text "おっ めずらしいポケモン"
 	line "持ってないかい？"
 	done
 
@@ -355,8 +355,8 @@ PokemaniacBrentBeatenText:
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "珍しいポケモンを"
-	line "1匹持っていれば"
+	text "めずらしいポケモンを"
+	line "1ひき持っていれば"
 	cont "満足なんだ。"
 	done
 
@@ -390,11 +390,11 @@ FisherMarvinSeenText:
 	text "最近スランプでさ。"
 	line "。"
 
-	para "釣り具が悪いの"
+	para "つりぐが悪いの"
 	line "かなあ。"
 
 	para "ひと勝負して"
-	line "気分転換しようぜ！"
+	line "気分てんかんしようぜ！"
 	done
 
 FisherMarvinBeatenText:
@@ -403,9 +403,9 @@ FisherMarvinBeatenText:
 	done
 
 FisherMarvinAfterBattleText:
-	text "はがねのルアーボール"
-	line "は釣ったポケモンを"
-	cont "捕まえるのに最適だ。"
+	text "鋼のルアーボール"
+	line "はつったポケモンを"
+	cont "つかまえるのに最適だ。"
 
 	para "ハイパーボールより"
 	line "ずっと効くぞ。"
@@ -451,7 +451,7 @@ PicnickerTiffanyWantsPicnicText:
 PicnickerTiffanyClefairyText:
 	text "わたしのピッピって"
 	line "世界で一番"
-	cont "可愛いでしょ？"
+	cont "かわいいでしょ？"
 	done
 
 Route43Sign1Text:
@@ -467,7 +467,7 @@ Route43Sign2Text:
 	done
 
 Route43TrainerTipsText:
-	text "おとくな掲示板"
+	text "おとくなけいじ板"
 
 	para "すべてのポケモンには"
 	line "タイプによる"

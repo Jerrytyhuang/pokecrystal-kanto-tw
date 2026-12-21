@@ -51,8 +51,8 @@ FuchsiaCityFruitTree:
 	fruittree FRUITTREE_FUCHSIA_CITY
 
 FuchsiaCityYoungsterText:
-	text "いまのしてんのうには"
-	line "むかしセキチクジムの"
+	text "いまの四天王には"
+	line "昔セキチクジムの"
 	cont "リーダーだったひとよ。"
 	done
 
@@ -77,7 +77,7 @@ FuchsiaCitySignText:
 
 FuchsiaGymSignText:
 	text "セキチクシティジム"
-	line "リーダー：アンズ"
+	line "リーダー:アンズ"
 
 	para "どくをしこむにんじゃ"
 	done
@@ -98,14 +98,14 @@ WardensHomeSignText:
 SafariZoneClosedSignText:
 	text "えんちょうは"
 
-	para "がいこくりょこうちゅう"
+	para "がいこく旅行ちゅう"
 	line "のためやすみです。"
 	done
 
 NoLitteringSignText:
 	text "ゴミはすてないこと。"
 
-	para "ゴミはじぶんで"
+	para "ゴミは自分で"
 	line "もちかえりましょう。"
 	done
 

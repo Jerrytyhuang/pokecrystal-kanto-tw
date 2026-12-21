@@ -101,13 +101,13 @@ Jasmine_SteelTypeIntro:
 	cont "かいしますね。"
 
 	para "ジムリーダーのミカン"
-	line "はがねタイプです。"
+	line "鋼タイプです。"
 
-	para "……はがねタイプって"
+	para "……鋼タイプって"
 	line "しってますか？"
 
-	para "さいきんみつかった"
-	line "あたらしいタイプです"
+	para "最近みつかった"
+	line "新しいタイプです"
 
 	para "……あの……"
 	line "はじめていいですか？"
@@ -142,7 +142,7 @@ Text_ReceivedTM09: ; unreferenced
 	done
 
 Jasmine_IronTailSpeech:
-	text "わざマシン０９をえた"
+	text "わざマシン09をえた"
 	line "……そのマシンで"
 	cont "アイアンテールを"
 	done
@@ -157,7 +157,7 @@ OlivineGymGuideText:
 	text "がんばってね……"
 	line "ミカンはあたらしく"
 
-	para "みつかったはがねを"
+	para "みつかった鋼を"
 	line "つかいこなす。"
 	done
 
@@ -167,12 +167,12 @@ OlivineGymGuideWinText:
 	para "よくしらないんだ。"
 
 	para "すばらしい！"
-	line "はがねタイプ……"
+	line "鋼タイプ……"
 	cont "みちのタイプとの"
 	done
 
 OlivineGymGuidePreText:
-	text "せっきんしょうぶ"
+	text "せっきん勝負"
 	line "だったな！"
 
 	para "リーダーのミカンは"

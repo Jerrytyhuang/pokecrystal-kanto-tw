@@ -292,7 +292,7 @@ CamperIvanAfterBattleText:
 	done
 
 CamperElliotSeenText:
-	text "彼女の前でカッコいい"
+	text "かのじょの前でカッコいい"
 	line "ところを見せるぞ！"
 	done
 
@@ -302,13 +302,13 @@ CamperElliotBeatenText:
 	done
 
 CamperElliotAfterBattleText:
-	text "彼女の前で恥を"
+	text "かのじょの前ではじを"
 	line "かいてしまった……"
 	done
 
 PicnickerBrookeSeenText:
-	text "彼氏弱すぎて"
-	line "頼りにならないの。"
+	text "かれ氏弱すぎて"
+	line "たよりにならないの。"
 	done
 
 PicnickerBrookeBeatenText:
@@ -316,8 +316,8 @@ PicnickerBrookeBeatenText:
 	done
 
 PicnickerBrookeAfterBattleText:
-	text "彼氏よりポケモンの"
-	line "方が頼りになるわ。"
+	text "かれ氏よりポケモンの"
+	line "方がたよりになるわ。"
 	done
 
 PicnickerKimSeenText:
@@ -330,7 +330,7 @@ PicnickerKimBeatenText:
 	done
 
 PicnickerKimAfterBattleText:
-	text "ジムバッジって綺麗。"
+	text "ジムバッジってきれい。"
 	line "集めてるのよ。"
 	done
 
@@ -345,35 +345,35 @@ BirdKeeperBryanBeatenText:
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "すぐに逃げ出す"
+	text "すぐににげ出す"
 	line "ポケモンもいるんだ。"
 
 	para "ガンテツさんの"
 	line "スピードボールを使う"
 
 	para "といいぞ。しろぼんぐ"
-	line "りを渡すといつでも"
+	line "りをわたすといつでも"
 
 	para "特製ボールを"
 	line "作ってくれるんだ。"
 	done
 
 JugglerIrwin1SeenText:
-	text "俺の華麗なボール投げ"
+	text "おれのかれいなボール投げ"
 	line "を見せてやるよ！"
 	done
 
 JugglerIrwin1BeatenText:
-	text "ふう！驚きの実力"
+	text "ふう！おどろきの実力"
 	line "だな！"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "自慢のポケモンで"
-	line "驚かせようと思ったのに"
+	text "じまんのポケモンで"
+	line "おどろかせようと思ったのに"
 
 	para "逆にきみの強さに"
-	line "驚かされたよ！"
+	line "おどろかされたよ！"
 	done
 
 BugCatcherArnieSeenText:
@@ -387,7 +387,7 @@ BugCatcherArnieBeatenText:
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "俺のコンパンで"
+	text "おれのコンパンで"
 	line "虫取り大会に"
 	cont "優勝したんだぞ！"
 	done
@@ -401,13 +401,13 @@ BugCatcherArnieYanmaText:
 	done
 
 FirebreatherWaltSeenText:
-	text "火吹きの芸を"
+	text "火ふきの芸を"
 	line "練習してるんだ！"
 	done
 
 FirebreatherWaltBeatenText:
 	text "あちち！鼻先が"
-	line "焦げそうだったぜ！"
+	line "こげそうだったぜ！"
 	done
 
 FirebreatherWaltAfterBattleText:
@@ -433,7 +433,7 @@ OfficerDirkAfterBattleText:
 	done
 
 OfficerDirkPrettyToughText:
-	text "頼もしいポケモン"
+	text "たのもしいポケモン"
 	line "たちだなあ。"
 
 	para "それならどこへ行っても"

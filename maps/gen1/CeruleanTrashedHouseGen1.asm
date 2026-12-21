@@ -27,17 +27,17 @@ CeruleanTrashedHouseG1HoleSign:
 	jumptext CeruleanTrashedHouseG1HoleSignText
 
 CeruleanTrashedHouseG1GirlScriptText:
-	text "ロケット団は穴を掘って"
+	text "ロケット団は穴をほって"
 	line "悪いことをする気だ！"
 	done
 
 CeruleanTrashedHouseG1HoleSignText:
-	text "ロケット団が逃げ道を"
+	text "ロケット団がにげ道を"
 	line "のこして いったぞ！"
 	done
 
 CeruleanTrashedHouseG1StoleText:
-	text "憎らしいロケット団！"
+	text "にくらしいロケット団！"
 	para "ここを こんなふうに"
 	line "しちゃって！"
 	para "あなをほるわざマシンを"

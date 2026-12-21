@@ -73,8 +73,8 @@ NursePokerusText:
 	line "ちいさな 生き物が"
 	para "くっついて います。"
 	para "ポケモンは 元気なので"
-	line "だいじょうぶ ですが、"
-	para "ここでは 詳しいことが"
+	line "大事ょうぶ ですが、"
+	para "ここでは くわしいことが"
 	line "わかりません…"
 	cont "ごめんなさい。"
 	done
@@ -84,7 +84,7 @@ PokeComNursePokerusText:
 	line "ちいさな 生き物が"
 	para "くっついて います。"
 	para "ポケモンは 元気なので"
-	line "だいじょうぶ ですが、"
+	line "大事ょうぶ ですが、"
 	para "くわしいことは"
 	line "わかりません。"
 	done
@@ -110,7 +110,7 @@ TeamRocketOathText:
 	text "ロケットだん の おきて"
 	para "ポケモンを うばって"
 	line "かねもうけ！"
-	para "ポケモンを つかって"
+	para "ポケモンを 使って"
 	line "かねもうけ！"
 	para "すべての ポケモンは"
 	line "ロケットだん の"
@@ -132,7 +132,7 @@ LookTownMapText:
 	done
 
 WindowText:
-	text "じぶんが うつってる！"
+	text "自分が うつってる！"
 	line "なかなか いい感じ！"
 	done
 
@@ -142,7 +142,7 @@ TVText:
 
 HomepageText:
 	text "ポケモントップ…"
-	line "ずっと 更新されて"
+	line "ずっと こうしんされて"
 	para "いない みたいだ…"
 	line "…"
 	done
@@ -174,7 +174,7 @@ PokecenterSignText:
 	done
 
 MartSignText:
-	text "ポケモンの どうぐなら"
+	text "ポケモンの 道具なら"
 	line "なんでも そろう！"
 	para "フレンドリィショップ"
 	done
@@ -187,14 +187,14 @@ ContestResults_ReadyToJudgeText:
 	line "<……>"
 	para "受賞者が"
 	line "きまりました！"
-	para "じゅんびは いいか？"
+	para "準備は いいか？"
 	done
 
 ContestResults_PlayerWonAPrizeText:
 	text "第@"
 	text_ram wStringBuffer3
 	text "位の"
-	line "<PLAYER>，"
+	line "<PLAYER>、"
 	cont "しょうひん @"
 	text_ram wStringBuffer4
 	text "！"
@@ -243,10 +243,10 @@ GymStatue_CityGymText:
 	done
 
 GymStatue_WinningTrainersText:
-	text "リーダー：@"
+	text "リーダー:@"
 	text_ram wStringBuffer4
 	text_start
-	para "かちぬいたトレーナー："
+	para "かちぬいたトレーナー:"
 	line "<PLAYER>"
 	done
 
@@ -295,7 +295,7 @@ CoinVendor_CancelText:
 BugContestPrizeNoRoomText:
 	text "おや？ リュックが"
 	line "いっぱい だね。"
-	para "きょうは あずかって"
+	para "今日は あずかって"
 	line "おくから、あとで"
 	cont "とりに きてね。"
 	done

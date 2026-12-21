@@ -57,7 +57,7 @@ ReenaGreetNiteText:
 
 ReenaGenericText:
 	text "ねえ、きみのポケモン"
-	line "げんき してる？"
+	line "元気 してる？"
 
 	para "え？ ぜっこうちょう？"
 	line "ふーん…"

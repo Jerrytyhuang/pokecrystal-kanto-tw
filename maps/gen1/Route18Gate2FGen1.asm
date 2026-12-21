@@ -17,7 +17,7 @@ Route18Gate2FG1RightBinoculars:
 Route18Gate2FG1CookScriptText:
 	text "サイクリングロードで"
 	line "あぶない はしりかたを"
-	cont "するひとが いるわね。"
+	cont "する人が いるわね。"
 	done
 
 Route18Gate2FG1LeftBinocularsText:

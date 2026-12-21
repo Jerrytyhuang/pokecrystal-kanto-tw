@@ -24,19 +24,19 @@ CeruleanDiglett:
 
 CeruleanPoliceStationFishingGuruText:
 	text "最近この辺りで"
-	line "怪しい奴がウロウロ。"
+	line "あやしいやつがウロウロ。"
 
-	para "もし泥棒なら"
+	para "もしどろぼうなら"
 	line "絶対に許さないぞ！"
 	done
 
 CeruleanPoliceStationPokefanFText:
-	text "昔ここも強盗に"
+	text "昔ここもごうとうに"
 	line "入られたことがあって"
 	done
 
 CeruleanDiglettText:
-	text "ディグダ：グダグダ。"
+	text "ディグダ:グダグダ。"
 	done
 
 CeruleanPoliceStation_MapEvents:

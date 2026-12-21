@@ -71,13 +71,13 @@ HallOfFame_LanceText:
 
 	para "歴代チャンピオンを"
 	line "えいえんにのこし続ける"
-	cont "ばしょだ。"
+	cont "場所だ。"
 
-	para "その勇敢なポケモンも"
-	line "いっしょにきろくされる"
+	para "そのゆうかんなポケモンも"
+	line "いっしょに記録される"
 	cont "のだ。"
 
-	para "きょう、ここに"
+	para "今日、ここに"
 	line "新しいチャンピオンが"
 	cont "たんじょうした……"
 
@@ -90,12 +90,12 @@ HallOfFame_LanceText:
 	cont "トレーナー。"
 
 	para "すぐれたチャンピオンの"
-	line "しかくをもつあたらしい"
+	line "しかくを持つ新しい"
 	cont "新チャンピオンだ！"
 
 	para "<PLAY_G>、きみと"
-	line "仲間たちを殿堂入り"
-	cont "としてきろくしよう！"
+	line "仲間たちをでんどういり"
+	cont "として記録しよう！"
 	done
 
 HallOfFame_MapEvents:

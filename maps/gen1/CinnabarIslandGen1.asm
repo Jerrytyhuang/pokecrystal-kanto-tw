@@ -65,7 +65,7 @@ CinnabarIslandG1SignText:
 	done
 
 CinnabarIslandG1PokemonLabSignText:
-	text "ポケモンけんきゅうじょ"
+	text "ポケモン研究じょ"
 	done
 
 CinnabarIslandG1GymSignText:

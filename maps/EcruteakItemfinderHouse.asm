@@ -57,17 +57,17 @@ ItemFinderHouseRadio:
 
 EcruteakItemfinderAdventureText:
 	text "おお ポケモンと"
-	line "冒険中なのかい？"
+	line "ぼうけん中なのかい？"
 
-	para "冒険といったら"
+	para "ぼうけんといったら"
 	line "宝探しは欠かせないよ"
 
 	para "そう思うだろ？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "よし！冒険の"
-	line "醍醐味を知ってるな。"
+	text "よし！ぼうけんの"
+	line "だいご味を知ってるな。"
 
 	para "気に入った！これを"
 	line "きみにあげよう。"
@@ -87,7 +87,7 @@ ItemfinderExplanationText:
 	cont "自分で探してね。"
 
 	para "そうそう エンジュの"
-	line "焼けた塔にも道具が"
+	line "焼けたとうにも道具が"
 	cont "あるらしいよ。"
 	done
 
@@ -99,20 +99,20 @@ EcruteakItemfinderToEachHisOwnText:
 EcruteakHistoryBookText:
 	text "「エンジュの歴史」"
 
-	para "読んでみるかい？"
+	para "読んで見るかい？"
 	done
 
 EcruteakTwoTowersText:
 	text "昔 エンジュには"
-	line "2つの塔があった。"
+	line "2つのとうがあった。"
 
-	para "それぞれの塔に強い"
+	para "それぞれのとうに強い"
 	line "とりポケモンがいた。"
 
-	para "だが片方の塔が"
+	para "だが片方のとうが"
 	line "火事で焼けてしまった"
 
-	para "それ以来 2匹の"
+	para "それ以来 2ひきの"
 	line "ポケモンは姿を"
 	cont "見せなくなった……"
 
@@ -121,17 +121,17 @@ EcruteakTwoTowersText:
 
 EcruteakThreeMonText:
 	text "エンジュには街を"
-	line "かけめぐる3匹の"
+	line "かけめぐる3ひきの"
 	cont "ポケモンもいた。"
 
-	para "水と雷と炎から"
+	para "水とかみなりとほのおから"
 	line "生まれたと伝わる。"
 
 	para "だが強すぎる力を"
 	line "おさえきれず"
 	cont "苦しんでいた。"
 
-	para "そして3匹は"
+	para "そして3ひきは"
 	line "風のように遠くの"
 	cont "草原へ走り去った。"
 	done

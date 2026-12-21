@@ -166,7 +166,7 @@ CeruleanCityCooltrainerMText2:
 	done
 
 CeruleanCitySuperNerdText:
-	text "北の岬は"
+	text "北のみさきは"
 	line "デートの名所さ。"
 	cont "女の子に人気だよ！"
 	done
@@ -196,12 +196,12 @@ CeruleanCityFisherText:
 
 CeruleanCityFisherRocketTipText:
 	text "あやしい人が"
-	line "ハナダ岬の方へ"
+	line "ハナダみさきの方へ"
 	cont "歩いていったよ。"
 	done
 
 CeruleanCityYoungsterText1:
-	text "昔ここに洞窟があって"
+	text "昔ここにどうくつがあって"
 	line "ものすごく強い"
 	cont "ポケモンがいたんだ。"
 	done
@@ -237,14 +237,14 @@ CeruleanBikeShopSignText:
 CeruleanPoliceSignText:
 	text "はり紙がある……"
 
-	para "泥棒をなくして"
+	para "どろぼうをなくして"
 	line "明るく楽しい街へ！"
 
 	para "ハナダけいさつ"
 	done
 
 CeruleanCapeSignText:
-	text "この先 ハナダ岬"
+	text "この先 ハナダみさき"
 	done
 
 CeruleanLockedDoorText:

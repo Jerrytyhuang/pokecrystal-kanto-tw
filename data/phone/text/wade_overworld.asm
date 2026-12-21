@@ -3,14 +3,14 @@ WadeAskNumber1Text:
 	line "きにいったよ！"
 
 	para "毎日ここでポケモン"
-	line "をさがしてるんだ。"
+	line "を探してるんだ。"
 
 	para "草むらをあるいてると"
 	line "よくきのみが"
 	cont "。"
 
 	para "よかったらわけて"
-	line "あげる。ばんごうを"
+	line "あげる。番号を"
 	cont "教えてくれる？"
 	done
 
@@ -20,13 +20,13 @@ WadeAskNumber2Text:
 	cont "。"
 
 	para "よかったらわけて"
-	line "あげる。ばんごうを"
+	line "あげる。番号を"
 	cont "教えてくれる？"
 	done
 
 WadeNumberAcceptedText:
 	text "いいものをみつけ"
-	line "たらすぐにでんわ"
+	line "たらすぐに電話"
 	cont "するからね。"
 	done
 
@@ -37,7 +37,7 @@ WadeNumberDeclinedText:
 	done
 
 WadePhoneFullText:
-	text "でんわ帳にこれいじ"
+	text "電話帳にこれいじ"
 	line "ょうはいらない"
 	cont "みたいだね。"
 	done
@@ -49,7 +49,7 @@ WadeRematchText:
 
 WadeGiftText:
 	text "会えてよかった！"
-	line "これがみつけたやつ"
+	line "これが見つけたやつ"
 	cont "きみにあげるよ！"
 	done
 

@@ -197,14 +197,14 @@ FakeDirectorTextBefore1:
 
 FakeDirectorTextBefore2:
 	text "とでも思ったか？"
-	para "ざんねん！偽物さ！"
+	para "ざんねん！にせものさ！"
 	para "乗っ取りの準備のため"
 	line "局長に化けていた"
 	cont "のさ。"
 	para "本物の局長がどこに"
 	line "いるか知りたいか？"
 	para "教えてやってもいいが"
-	line "俺に勝ってからだな！"
+	line "おれに勝って体な！"
 	done
 
 FakeDirectorWinText:
@@ -214,8 +214,8 @@ FakeDirectorWinText:
 
 FakeDirectorTextAfter:
 	text "本物の局長は"
-	line "地下倉庫に閉じ込めた"
-	para "地下通路の一番奥"
+	line "地下倉庫にとじこめた"
+	para "地下通路の一番おく"
 	line "にあるぜ。"
 	para "そこまで行けるかな？"
 	line "ま、無理だろうがな。"
@@ -240,7 +240,7 @@ Executivef1AfterBattleText:
 	line "ロケット団の素晴らし"
 	cont "さは分かるまい。"
 	para "お前の実力は"
-	line "惜しいものだな。"
+	line "おしいものだな。"
 	done
 
 RadioTower5FRocketBossBeforeText:
@@ -248,16 +248,16 @@ RadioTower5FRocketBossBeforeText:
 	line "たどり着いたか？"
 	para "たいしたトレーナーだ"
 	line "な。"
-	para "このラジオ局を奪い、"
-	line "全国に向けて我々の"
+	para "このラジオ局をうばい、"
+	line "全国に向けてわれわれの"
 	cont "復活を宣言する。"
 	para "そうすれば修行中の"
 	line "サカキ様もきっと"
-	cont "お戻りになる。"
+	cont "おもどりになる。"
 	para "かつての栄光を再び！"
 	line "。"
-	para "誰にも我々の計画を"
-	line "邪魔させはしない！"
+	para "だれにもわれわれの計画を"
+	line "じゃまさせはしない！"
 	done
 
 RadioTower5FRocketBossWinText:
@@ -267,9 +267,9 @@ RadioTower5FRocketBossWinText:
 
 RadioTower5FRocketBossAfterText:
 	text "こんなことに……"
-	para "我々の夢も"
-	line "泡と消えたか。"
-	para "所詮わしには"
+	para "われわれの夢も"
+	line "あわと消えたか。"
+	para "しょせんわしには"
 	line "荷が重すぎたな。"
 	para "かつてサカキ様が"
 	line "されたように今日ここ"
@@ -289,29 +289,29 @@ RadioTower5FDirectorThankYouText:
 
 RadioTower5FDirectorDescribeClearBellText:
 	text "昔このコガネにも"
-	line "古い塔があったのだ。"
-	para "だが老朽化して"
-	line "取り壊し、ラジオ塔を"
+	line "古いとうがあったのだ。"
+	para "だがろうきゅう化して"
+	line "とりこわし、ラジオとうを"
 	cont "建てたのさ。"
 	para "工事のときに地下から"
-	line "あの鈴が出土した。"
+	line "あのすずが出土した。"
 	para "昔のコガネには"
 	line "いろんなポケモンが"
 	cont "。"
 	para "いたそうだ……"
-	para "あの鈴もエンジュの"
-	line "スズの塔と関係が……"
+	para "あのすずもエンジュの"
+	line "スズのとうと関係が……"
 	para "あっ！"
 	para "そういえば……"
 	para "ロケット団の話を"
-	line "盗み聞きしたのだが。"
-	para "スズの塔で何か"
+	line "ぬすみぎきしたのだが。"
+	para "スズのとうで何か"
 	line "異変が起きてるらしい"
-	para "詳しくは分からぬが"
+	para "くわしくは分からぬが"
 	line "様子を見に行って"
-	cont "みるといい。"
+	cont "見るといい。"
 	para "では局長室へ"
-	line "戻るとしよう。"
+	line "もどるとしよう。"
 	done
 
 RadioTower5FDirectorText:
@@ -320,23 +320,23 @@ RadioTower5FDirectorText:
 	para "私はポケモンが"
 	line "大好きなんだよ。」"
 	para "この愛を伝えたくて"
-	line "ラジオ塔を建てた"
+	line "ラジオとうを建てた"
 	cont "のさ。"
 	para "みんなに番組を好きに"
 	line "なってもらいたいね。"
 	done
 
 BenText:
-	text "ベン「僕の音楽、"
+	text "ベン「ぼくの音楽、"
 	line "聞いてくれてるかい？」"
 	done
 
 RadioTower5FDirectorsOfficeSignText:
-	text "5F 局長室"
+	text "5階 局長室"
 	done
 
 RadioTower5FStudio1SignText:
-	text "5F 第1スタジオ"
+	text "5階 第1スタジオ"
 	done
 
 RadioTower5F_MapEvents:

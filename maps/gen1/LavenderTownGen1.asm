@@ -63,7 +63,7 @@ LavenderTownG1GuessNotText:
 	text "ははは そうだよな。"
 	para "きみの かたの うえの"
 	line "しろい ては…"
-	cont "きっと 何かの見間違い"
+	cont "きっと 何かの見間ちがい"
 	done
 
 LavenderTownG1CooltrainerMScriptText:
@@ -77,13 +77,13 @@ LavenderTownG1SuperNerdScriptText:
 	text "ポケモンタワーに"
 	line "ゆうれいが でたんだ。"
 	para "ロケットだんに"
-	line "やられた 魂かもな。"
+	line "やられた たましいかもな。"
 	cont "。"
 	done
 
 LavenderTownG1SignText:
 	text "シオンタウン"
-	line "気高い 紫の町"
+	line "気高い むらさきの町"
 	done
 
 LavenderTownG1SilphScopeSignText:

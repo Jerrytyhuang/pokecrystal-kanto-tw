@@ -31,7 +31,7 @@ Route26HealHouseBookshelf:
 
 Route26HealHouseRestAWhileText:
 	text "きみのポケモン"
-	line "疲れてるみたいね。"
+	line "つかれてるみたいね。"
 	para "少し休ませて"
 	line "あげるといいよ。"
 	done

@@ -83,8 +83,8 @@ PokemonTower6FG1ScopeText:
 	text "シルフスコープが"
 	line "ゆうれいの正体を"
 	cont "みぬいた！"
-	para "それは　カラカラの"
-	line "おかあさんの"
+	para "それは カラカラの"
+	line "お母さんの"
 	cont "たましいだった！"
 	done
 
@@ -96,9 +96,9 @@ PokemonTower6FG1NoScopeText:
 	done
 
 PokemonTower6FG1CalmedText:
-	text "おかあさんのたましいは"
+	text "お母さんのたましいは"
 	line "しずまった。"
-	para "そして　あのよへ"
+	para "そして あのよへ"
 	line "たびだった！"
 	done
 
@@ -112,8 +112,8 @@ TrainerPokemonTower6FG1ABeatenText:
 	done
 
 TrainerPokemonTower6FG1AAfterText:
-	text "からだが　だるくて"
-	line "めまいが　するわ……"
+	text "体が だるくて"
+	line "めまいが するわ……"
 	done
 
 TrainerPokemonTower6FG1BSeenText:
@@ -132,7 +132,7 @@ TrainerPokemonTower6FG1BAfterText:
 	done
 
 TrainerPokemonTower6FG1CSeenText:
-	text "キーッ！　キーッ！"
+	text "キーッ！ キーッ！"
 	line "キヒヒヒヒ！！"
 	done
 
@@ -141,7 +141,7 @@ TrainerPokemonTower6FG1CBeatenText:
 	done
 
 TrainerPokemonTower6FG1CAfterText:
-	text "ここで　なにが"
+	text "ここで なにが"
 	line "おきたの？"
 	done
 PokemonTower6FGen1_MapEvents:

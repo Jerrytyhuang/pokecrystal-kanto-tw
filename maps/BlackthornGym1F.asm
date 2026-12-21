@@ -155,16 +155,16 @@ ClairIntroText:
 
 	para "ポケモンリーグの"
 	line "四天王とも"
-	cont "互角に戦えるわ。"
+	cont "ごかくに戦えるわ。"
 
 	para "それでも私に"
-	line "挑戦する気？"
+	line "ちょうせんする気？"
 
 	para "……いいでしょう。"
 	line "来なさい！"
 
 	para "ジムリーダーとして"
-	line "相手が誰だろうと"
+	line "相手がだれだろうと"
 	cont "全力でいくわ！"
 	done
 
@@ -172,7 +172,7 @@ ClairWinText:
 	text "私が負けたの？"
 
 	para "信じられない。"
-	line "何かの間違いよ…"
+	line "何かの間ちがいよ…"
 	done
 
 ClairText_GoToDragonsDen:
@@ -180,19 +180,19 @@ ClairText_GoToDragonsDen:
 
 	para "負けたとはいえ、"
 	line "ポケモンリーグに"
-	cont "挑む資格はないわ。"
+	cont "いどむ資格はないわ。"
 
-	para "そう、竜使いの"
+	para "そう、りゅうつかいの"
 	line "試練を受けなさい。"
 
 	para "このジムの裏にある"
-	line "竜の穴へ行くのよ。"
+	line "りゅうの穴へ行くのよ。"
 
 	para "そこの真ん中に"
-	line "小さな祠があるわ。"
+	line "小さなほこらがあるわ。"
 	cont "そこへ行きなさい。"
 
-	para "気を緩めてないって"
+	para "気をゆるめてないって"
 	line "証明できたら、"
 	cont "あなたを認めて"
 
@@ -215,7 +215,7 @@ BlackthornGymClairText_YouKeptMeWaiting:
 
 BlackthornGymText_ReceivedTM24:
 	text "<PLAYER>は"
-	line "技マシン24を得た！"
+	line "わざマシン24を得た！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
@@ -238,13 +238,13 @@ BlackthornGymClairText_League:
 	text "どうしたの？"
 
 	para "ポケモンリーグに"
-	line "挑戦するんでしょ？"
+	line "ちょうせんするんでしょ？"
 
 	para "場所を知らない"
 	line "わけじゃないわよね？"
 
 	para "ここからまず"
-	line "ワカバタウンへ戻って"
+	line "ワカバタウンへもどって"
 
 	para "東へなみのりしなさい"
 	line "険しい道よ。"
@@ -254,7 +254,7 @@ BlackthornGymClairText_League:
 
 	para "負けるくらいなら"
 	line "負けた私がもっと"
-	cont "悔しいんだから！"
+	cont "くやしいんだから！"
 
 	para "全力でいきなさい。"
 	done
@@ -301,7 +301,7 @@ CooltrainerfLolaSeenText:
 	para "生命のエネルギーに"
 	line "満ちあふれている。"
 
-	para "本気で挑まないと"
+	para "本気でいどまないと"
 	line "勝つことはできぬぞ。"
 	done
 
@@ -311,7 +311,7 @@ CooltrainerfLolaBeatenText:
 
 CooltrainerfLolaAfterBattleText:
 	text "ドラゴンポケモンは"
-	line "ドラゴン技が苦手だ。"
+	line "ドラゴン技がにがてだ。"
 	done
 
 BlackthornGymGuideText:
@@ -325,11 +325,11 @@ BlackthornGymGuideText:
 	line "神秘的で神聖な"
 	cont "ドラゴンポケモンだ。"
 
-	para "ダメージを与えるのも"
+	para "ダメージをあたえるのも"
 	line "一苦労だぞ。"
 
 	para "でも知ってるか？"
-	line "こおりタイプの技が"
+	line "氷タイプの技が"
 	cont "弱点だそうだな。"
 	done
 
@@ -338,7 +338,7 @@ BlackthornGymGuideWinText:
 	line "さすがだな！"
 
 	para "あとはポケモンリーグ"
-	line "に挑むだけだ。"
+	line "にいどむだけだ。"
 
 	para "チャンピオンまで"
 	line "あと一歩だぞ！"

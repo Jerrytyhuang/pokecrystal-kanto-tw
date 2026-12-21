@@ -10,7 +10,7 @@ AlanGettingStrongerText:
 
 AlanDefeatedMonText:
 	text "そういえばせんじつ"
-	line "やせいの"
+	line "野生の"
 
 	para "@"
 	text_ram wStringBuffer4
@@ -21,8 +21,8 @@ AlanDefeatedMonText:
 	done
 
 AlanLostAMonText:
-	text "そういえばきのう"
-	line "やせいの@"
+	text "そういえば昨日"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text_start
 	cont "ににげられちゃった"
@@ -42,7 +42,7 @@ AlanBattleRematchText:
 	text "。"
 
 	para "ぼくといっしょに"
-	line "しょうぶしないかい？"
+	line "勝負しないかい？"
 	done
 
 AlanHangUpText:
@@ -64,12 +64,12 @@ AlanHaventPickedUpAnythingText:
 	text "まだなにもひろえて"
 	line "ないんだよね。"
 
-	para "みつけたらまた"
-	line "でんわするよ。"
+	para "見つけたらまた"
+	line "電話するよ。"
 	done
 
 AlanReminderText:
-	text "はやくしょうぶ"
+	text "はやく勝負"
 	line "しないとせんじゅつを"
 	cont "！"
 

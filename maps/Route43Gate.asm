@@ -194,10 +194,10 @@ Rocket2Script_LetsYouPassNorth:
 
 RocketText_TollFee:
 	text "止まれ、"
-	line "小僧！"
+	line "こぞう！"
 
 	para "ここを通るなら"
-	line "¥{d:ROUTE43GATE_TOLL}だぜ。"
+	line "円{d:ROUTE43GATE_TOLL}だぜ。"
 	done
 
 RocketText_ThankYou:
@@ -211,9 +211,9 @@ RocketText_AllYouGot:
 
 RocketText_MakingABundle:
 	text "へへへ、"
-	line "大儲けだぜ。"
+	line "おおもうけだぜ。"
 
-	para "みんな怒りの湖を"
+	para "みんないかりの湖を"
 	line "見に行こうと"
 	cont "してるからな。"
 	done
@@ -237,7 +237,7 @@ Text_ReceivedTM30: ; unreferenced
 
 OfficerText_AvoidGrass:
 	text "この道なら草むらを"
-	line "避けられるぞ。"
+	line "さけられるぞ。"
 	done
 
 Route43Gate_MapEvents:

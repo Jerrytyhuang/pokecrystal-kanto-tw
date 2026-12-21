@@ -19,7 +19,7 @@ Route40BattleTowerGateTwinScript:
 	jumptextfaceplayer Route40BattleTowerGateTwinText
 
 Route40BattleTowerGateUnusedText1: ; unreferenced
-	text "君もバトルタワーを"
+	text "きみもバトルタワーを"
 	line "見に来たのかい？"
 
 	para "今はまだ"
@@ -30,9 +30,9 @@ Route40BattleTowerGateUnusedText2: ; unreferenced
 	text "バトルタワーが開いた！"
 	line "。"
 
-	para "挑んでみたいけど"
+	para "いどんでみたいけど"
 	line "勝ったときのキメ台詞"
-	cont "まだ浮かばないんだ。"
+	cont "まだうかばないんだ。"
 	done
 
 Route40BattleTowerGateRockerText:
@@ -45,9 +45,9 @@ Route40BattleTowerGateRockerText:
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced
-	text "タワーに挑むため"
+	text "タワーにいどむため"
 	line "ポケモンを"
-	cont "鍛えているんだ。"
+	cont "きたえているんだ。"
 	done
 
 Route40BattleTowerGateTwinText:

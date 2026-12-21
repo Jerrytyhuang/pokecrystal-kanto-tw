@@ -68,10 +68,10 @@ GiftSpearowMail:
 	next "べつのみちへ つうじる@"
 
 GiftSpearowName:
-	db "KENYA@"
+	db "ケーイーエヌワイエー@"
 
 GiftSpearowOTName:
-	db "RANDY@"
+	db "アールエーエヌディーワイ@"
 
 	db 0 ; unused
 
@@ -98,9 +98,9 @@ Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText:
 	text "おっと ぼうず！"
 	line "たのまれてくれないか？"
 	para "メールを もった"
-	line "ポケモンを ともだちに"
+	line "ポケモンを 友達に"
 	cont "とどけて ほしいんだ。"
-	para "31ばんどうろ にいる。"
+	para "31ばん道路 にいる。"
 	done
 
 Route35GoldenrodGateRandyThanksText:
@@ -119,8 +119,8 @@ Route35GoldenrodGatePlayerReceivedAMonWithMailText:
 
 Route35GoldenrodGateRandyWeirdTreeBlockingRoadText:
 	text "よんでも いいけど"
-	line "なくすなよ！ ばしょは"
-	cont "31ばん どうろ だ！"
+	line "なくすなよ！ 場所は"
+	cont "31ばん 道路 だ！"
 	para "さきに へんなきが"
 	line "あったけど"
 	cont "どいた かな？"
@@ -165,10 +165,10 @@ Route35GoldenrodGatePokefanFText_FoughtSudowoodo:
 	done
 
 Route35GoldenrodGateFisherText:
-	text "せかいに なんしゅるい"
+	text "世界に なん種類"
 	line "ポケモンがいるのかな。"
 	para "3ねんまえは"
-	line "150しゅるい だった。"
+	line "150種類 だった。"
 	done
 
 Route35GoldenrodGate_MapEvents:

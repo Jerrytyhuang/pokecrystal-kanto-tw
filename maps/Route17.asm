@@ -71,7 +71,7 @@ BikerRileySeenText:
 	done
 
 BikerRileyBeatenText:
-	text "うわ、つよいな！"
+	text "うわ、強いな！"
 	done
 
 BikerRileyAfterBattleText:
@@ -91,15 +91,15 @@ BikerJoelBeatenText:
 
 BikerJoelAfterBattleText:
 	text "かっこいいけど"
-	line "よわいと"
-	cont "かっこわるいな。"
+	line "弱いと"
+	cont "かっこ悪いな。"
 
 	para "もっときたえなきゃ…"
 	done
 
 BikerGlennSeenText:
-	text "おい！スピードしょうぶ"
-	line "してみるか？"
+	text "おい！スピード勝負"
+	line "して見るか？"
 	done
 
 BikerGlennBeatenText:

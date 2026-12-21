@@ -46,28 +46,28 @@ PlayersNeighborsHouseRadioScript:
 
 PlayersNeighborsDaughterText:
 	text "ピカチュウって"
-	line "しんかするポケモンなの"
-	para "ウツギはかせのはっけん"
+	line "進化するポケモンなの"
+	para "ウツギ博士の発見"
 	line "には おどろいたわ。"
-	para "しんかの けんきゅうで"
+	para "進化の 研究で"
 	line "ゆうめい なのよ。"
 	para "…はぁ…"
-	para "わたしもはかせみたいな"
-	line "けんきゅうしゃに"
+	para "わたしも博士みたいな"
+	line "研究しゃに"
 	cont "なりたい なぁ…"
 	done
 
 PlayersNeighborText:
-	text "むすめがウツギはかせの"
+	text "むすめがウツギ博士の"
 	line "じょしゅになりたいって"
-	para "ほんとうに ポケモンが"
+	para "本当に ポケモンが"
 	line "すき なのよ！"
 	para "まあ、"
 	line "わたしも すきだけど！"
 	done
 
 PlayerNeighborRadioText1:
-	text "オーキドはかせの"
+	text "オーキド博士の"
 	line "ポケモン こうざ！"
 	cont "また つぎも きいてね！"
 	done
@@ -77,7 +77,7 @@ PlayerNeighborRadioText2:
 	done
 
 PlayerNeighborRadioText3:
-	text "あいては　ＤＪクルミ"
+	text "相手は ディージェイクルミ"
 	line "でした！"
 	done
 

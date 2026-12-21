@@ -153,14 +153,14 @@ SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
 	done
 
 SaffronMagnetTrainStationOfficerArrivedInSaffronText:
-	text "ヤマブキ到着です。"
+	text "ヤマブキとうちゃくです。"
 
 	para "またご利用下さい。"
 	done
 
 SaffronMagnetTrainStationGymGuideText:
 	text "電気と磁力で走る"
-	line "超高速列車が"
+	line "ちょう高速列車が"
 	cont "リニアなんだ。"
 
 	para "電気がないとね…"
@@ -177,7 +177,7 @@ SaffronMagnetTrainStationTeacherText:
 	text "駅ができる前、"
 	line "あそこに家があった。"
 
-	para "モノマネ娘という"
+	para "モノマネむすめという"
 	line "女の子が住んでいた。"
 	done
 

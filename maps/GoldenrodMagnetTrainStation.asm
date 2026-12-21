@@ -106,8 +106,8 @@ GoldenrodMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 GoldenrodMagnetTrainStationOfficerTheTrainHasntComeInText:
 	text "まだ電車がこない……"
 	para "おきゃくさんをせおって"
-	line "はしっていこうかな！"
-	para "…なんて冗談さ。"
+	line "はしってい効果な！"
+	para "…なんてじょうだんさ。"
 	done
 
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
@@ -140,10 +140,10 @@ GoldenrodMagnetTrainStationGentlemanText:
 	text "私はここの社長です。"
 	line "。"
 	para "どんなポケモンよりも"
-	line "はやいれっしゃをつくる"
+	line "速いれっしゃを作る"
 	cont "のがゆめでした。"
 	para "ジョウトとカントーが"
-	line "ほんとうにちかづいた！"
+	line "本当にちかづいた！"
 	cont "。"
 	done
 

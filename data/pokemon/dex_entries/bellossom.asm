@@ -2,7 +2,7 @@
 	dw 4, 58 ; height (dm), weight (hg)
 
 	db   "キレイハナがあつまり"
-	next "おどりはじめると"
+	next "おどり始めると"
 	next "はなびらどうしが"
 
 	page "ふれあって"

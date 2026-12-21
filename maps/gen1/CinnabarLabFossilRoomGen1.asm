@@ -88,9 +88,9 @@ CinnabarLabFossilRoomG1HiyaText:
 	text "やあやあ！"
 	para "わしはえらい"
 	line "博士じゃ！"
-	para "ここで珍しい"
+	para "ここでめずらしい"
 	line "ポケモンの化石を"
-	cont "研究しとる！"
+	cont "研究し取る！"
 	para "きみ！化石を"
 	line "持っておらんか？"
 	done
@@ -103,7 +103,7 @@ CinnabarLabFossilRoomG1NoFossilText:
 CinnabarLabFossilRoomG1HelixText:
 	text "おお！それは"
 	line "カイの化石じゃ！"
-	para "絶滅した"
+	para "ぜつめつした"
 	line "ポケモン オムナイト"
 	cont "の化石じゃぞ！"
 	para "わしの復活マシンで"
@@ -114,7 +114,7 @@ CinnabarLabFossilRoomG1HelixText:
 CinnabarLabFossilRoomG1DomeText:
 	text "おお！それは"
 	line "こうらの化石じゃ！"
-	para "絶滅した"
+	para "ぜつめつした"
 	line "ポケモン カブトの"
 	cont "化石じゃぞ！"
 	para "わしの復活マシンで"
@@ -124,8 +124,8 @@ CinnabarLabFossilRoomG1DomeText:
 
 CinnabarLabFossilRoomG1AmberText:
 	text "おお！それは"
-	line "ひみつのコハクじゃ！"
-	para "絶滅した"
+	line "秘密のコハクじゃ！"
+	para "ぜつめつした"
 	line "ポケモン プテラの"
 	cont "化石じゃぞ！"
 	para "わしの復活マシンで"
@@ -151,7 +151,7 @@ CinnabarLabFossilRoomG1ComeAgainText:
 CinnabarLabFossilRoomG1Scientist2Text:
 	text "ポケモンの化石を"
 	line "復活させるマシンを"
-	cont "研究しとるのじゃ！"
+	cont "研究し取るのじゃ！"
 	done
 CinnabarLabFossilRoomGen1_MapEvents:
 	db 0, 0 ; filler

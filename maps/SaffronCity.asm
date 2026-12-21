@@ -107,10 +107,10 @@ SaffronCityMartSign:
 
 SaffronCityLass1Text:
 	text "ここにものまねが"
-	line "とくいなおんなのこが"
+	line "とくいな女の子が"
 	cont "すんでいるのよ。"
 
-	para "はなしかけたひとの"
+	para "はなしかけた人の"
 	line "まねをするから"
 	cont "ちょっとこんらんするわ"
 	done
@@ -138,7 +138,7 @@ SaffronCityPokefanMText_ReturnedMachinePart:
 	done
 
 SaffronCityCooltrainerMText:
-	text "しょうぶしたくて"
+	text "勝負したくて"
 	line "ジムにいったのに……"
 
 	para "となりのつかわれて"
@@ -153,7 +153,7 @@ SaffronCityCooltrainerFText:
 	line "ゆうめいな"
 	cont "シルフカンパニーだ。"
 
-	para "むかしロケットだんが"
+	para "昔ロケットだんが"
 	line "のっとろうとした"
 	cont "かいしゃだよ。"
 	done
@@ -161,7 +161,7 @@ SaffronCityCooltrainerFText:
 SaffronCityFisherText:
 	text "もぐ…もぐ…"
 
-	para "はつでんしょでなにか"
+	para "発電所でなにか"
 	line "たいへんなことがあった"
 
 	para "もぐ…もぐ…"
@@ -171,9 +171,9 @@ SaffronCityFisherText_ReturnedMachinePart:
 	text "らしいよ。もぐ…もぐ…"
 
 	para "もぐ…もぐ…"
-	line "はつでんしょでまえに"
+	line "発電所でまえに"
 
-	para "だいじけんがあったんだ"
+	para "大事けんがあったんだ"
 	line "もぐ…もぐ…"
 	done
 
@@ -187,7 +187,7 @@ SaffronCityYoungster2Text:
 	line "トキワシティに"
 
 	para "トレーナーハウスがある"
-	line "かくちからトレーナーが"
+	line "かく力トレーナーが"
 	done
 
 SaffronCityLass2Text:

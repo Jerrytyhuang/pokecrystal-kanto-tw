@@ -30,21 +30,20 @@ CommonBattleMenu:
 
 BattleMenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 6, 12, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
+	menu_coords 8, 12, SCREEN_WIDTH - 1, SCREEN_HEIGHT - 1
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
-; Kanto TW: glyphs are two rows tall, so start one row higher
-	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
+	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	dn 2, 2 ; rows, columns
-	db 5 ; spacing
+	db 6 ; spacing
 	dba .Text
 	dbw BANK(@), NULL
 
 .Text:
-	db "たたかう@"
-	db "ポケモン@"
+	db "戦う@"
+	db "<PKMN>@"
 	db "バッグ@"
 	db "にげる@"
 
@@ -55,21 +54,20 @@ SafariBattleMenuHeader:
 	db 1 ; default option
 
 .MenuData:
-; Kanto TW: glyphs are two rows tall, so match ContestBattleMenuHeader
-	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
+	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	dn 2, 2 ; rows, columns
-	db 12 ; spacing
+	db 11 ; spacing
 	dba .Text
 	dba .PrintSafariBallsRemaining
 
 .Text:
-	db "サファリ球×  @"
-	db "石を投げる@"
-	db "エサを投げる@"
-	db "にげる@"
+	db "サファりボール× @" ; "SAFARI BALL×  @"
+	db "エサをなげる@" ; "THROW BAIT"
+	db "いしをなげる@" ; "THROW ROCK"
+	db "にげる@" ; "RUN"
 
 .PrintSafariBallsRemaining:
-	hlcoord 9, 13
+	hlcoord 17, 13
 	ld de, wSafariBallsRemaining
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNum
@@ -82,20 +80,20 @@ ContestBattleMenuHeader:
 	db 1 ; default option
 
 .MenuData:
-	db STATICMENU_CURSOR | STATICMENU_DISABLE_B | STATICMENU_NO_TOP_SPACING ; flags
+	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	dn 2, 2 ; rows, columns
 	db 12 ; spacing
 	dba .Text
 	dba .PrintParkBallsRemaining
 
 .Text:
-	db "たたかう@"
-	db "ポケモン@"
-	db "パーク球×  @"
+	db "戦う@"
+	db "<PKMN>@"
+	db "パークボール× @"
 	db "にげる@"
 
 .PrintParkBallsRemaining:
-	hlcoord 13, 15
+	hlcoord 13, 16
 	ld de, wParkBallsRemaining
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNum

@@ -221,7 +221,7 @@ FastShipB1FSailorBlocksLeftMovement:
 FastShipB1FOnDutySailorText:
 	text "おい、ぼうず"
 	line "あいぼうを"
-	cont "さがしてくれないか？"
+	cont "探してくれないか？"
 
 	para "どこかでサボってる"
 	line "はずなんだ"
@@ -241,12 +241,12 @@ FastShipB1FOnDutySailorRefusedText:
 FastShipB1FOnDutySailorThanksText:
 	text "ありがとう、ぼうず！"
 	line "しっかりしかって"
-	cont "おいたから"
+	cont "おい宝"
 	cont "もうサボらんぞ！"
 	done
 
 FastShipB1FOnDutySailorSawLittleGirlText:
-	text "おんなのこかい？"
+	text "女の子かい？"
 
 	para "さっきここを"
 	line "とおっていったぞ。"
@@ -261,12 +261,12 @@ FastShipB1FOnDutySailorDirectionsText:
 
 SailorJeffSeenText:
 	text "きゅうけいちゅうの"
-	line "しょうぶはさいこうだ"
+	line "勝負はさいこうだ"
 	done
 
 SailorJeffBeatenText:
 	text "かってもまけても"
-	line "きゅうけいはおわりだ"
+	line "きゅうけいは終わりだ"
 	done
 
 SailorJeffAfterBattleText:
@@ -276,11 +276,11 @@ SailorJeffAfterBattleText:
 
 PicnickerDebraSeenText:
 	text "たいくつだな。"
-	line "しょうぶするか？"
+	line "勝負するか？"
 	done
 
 PicnickerDebraBeatenText:
-	text "わあ！つよいな！"
+	text "わあ！強いな！"
 	done
 
 PicnickerDebraAfterBattleText:
@@ -306,25 +306,25 @@ JugglerFritzAfterBattleText:
 
 SailorGarrettSeenText:
 	text "ここはふなのりの"
-	line "しごとばだぞ！"
+	line "仕事ばだぞ！"
 	done
 
 SailorGarrettBeatenText:
 	text "ホームで"
-	line "まけるなんて……"
+	line "負けるなんて……"
 	done
 
 SailorGarrettAfterBattleText:
 	text "クチバからアサギへ"
 	line "いくときはきゃくも"
-	cont "かわるんだぜ。"
+	cont "変わるんだぜ。"
 	done
 
 FisherJonahSeenText:
 	text "うみのうえなのに"
 	line "つりができない！"
 
-	para "つまらん！しょうぶだ"
+	para "つまらん！勝負だ"
 	line "！"
 	done
 
@@ -358,20 +358,20 @@ BlackbeltWaiAfterBattleText:
 SailorKennethSeenText:
 	text "ふなのりだが"
 
-	para "ポケモンもそだてて"
+	para "ポケモンも育てて"
 	line "めざせチャンピオンだ"
 	cont "まだしゅぎょうが"
 	done
 
 SailorKennethBeatenText:
 	text "たりないなあ……"
-	line "バッジが８こ！"
+	line "バッジが8こ！"
 	done
 
 SailorKennethAfterBattleText:
 	text "ジムリーダーに"
 	line "かったあかしだな。"
-	cont "つよいわけだ！"
+	cont "強いわけだ！"
 
 	para "せいとには"
 	done
@@ -401,7 +401,7 @@ SchoolboyNateBeatenText:
 	done
 
 SchoolboyNateAfterBattleText:
-	text "ラジオをきくとへんな"
+	text "ラジオを聞くとへんな"
 	line "でんぱがきこえるぞ。"
 	cont "アルフのいせきに"
 	done
@@ -418,7 +418,7 @@ SchoolboyRickyBeatenText:
 SchoolboyRickyAfterBattleText:
 	text "ほんによったら"
 	line "そのせきばんは"
-	cont "ぜんぶで４まいあるぞ"
+	cont "ぜんぶで4まいあるぞ"
 	done
 
 FastShipB1F_MapEvents:

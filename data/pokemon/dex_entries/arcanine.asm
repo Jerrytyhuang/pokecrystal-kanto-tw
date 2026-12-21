@@ -1,4 +1,4 @@
-	db "でんせつ@" ; species name
+	db "伝説@" ; species name
 	dw 19, 1550 ; height (dm), weight (hg)
 
 	db   "ふるいえまきには"
@@ -7,4 +7,4 @@
 
 	page "ひとびとがみとれたと"
 	next "しるされており"
-	next "むかしからあいされた。@"
+	next "昔からあいされた。@"

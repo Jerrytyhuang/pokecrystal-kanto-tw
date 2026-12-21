@@ -14,7 +14,7 @@ BeverlyDefeatedMonText:
 
 	para "やっぱりうちの子の"
 	line "ほうがずっと"
-	cont "可愛いわね！"
+	cont "かわいいわね！"
 	done
 
 BeverlyLostAMonText:
@@ -27,7 +27,7 @@ BeverlyLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text "。"
-	cont "ちょっぴり怒れたわ"
+	cont "ちょっぴりおこれたわ"
 	cont "。"
 	done
 

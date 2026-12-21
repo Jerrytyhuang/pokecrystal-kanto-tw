@@ -297,7 +297,7 @@ OlivinePortAskBoardText:
 	text "こうそくせんアクアごう"
 	line "へようこそ。"
 
-	para "きょうはのりますか？"
+	para "今日はのりますか？"
 	done
 
 OlivinePortAskTicketText:
@@ -329,19 +329,19 @@ OlivinePortNoTicketText:
 
 OlivinePortMondayShipText:
 	text "つぎのしゅっこうは"
-	line "げつようびです。"
+	line "げつ曜日です。"
 	done
 
 OlivinePortFridayShipText:
 	text "つぎのしゅっこうは"
-	line "きんようびです。"
+	line "きん曜日です。"
 	done
 
 OlivinePortFishingGuru1Text:
 	text "ここではシェルダーが"
 	line "よくつれるんだよ。"
 
-	para "ほかのばしょだと"
+	para "ほかの場所だと"
 	line "めずらしいんだって。"
 	done
 

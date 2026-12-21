@@ -72,12 +72,12 @@ TrainerSSAnne2FG1GentlemanAAfterText:
 	done
 
 TrainerSSAnne2FG1FisherSeenText:
-	text "わしの釣ったものを"
+	text "わしのつったものを"
 	line "見せてやろう！"
 	done
 
 TrainerSSAnne2FG1FisherBeatenText:
-	text "出し尽くし"
+	text "出しづくし"
 	line "ちまった！"
 	done
 
@@ -89,7 +89,7 @@ TrainerSSAnne2FG1FisherAfterText:
 
 TrainerSSAnne2FG1GentlemanBSeenText:
 	text "強いポケモンと"
-	line "珍しいポケモン"
+	line "めずらしいポケモン"
 	done
 
 TrainerSSAnne2FG1GentlemanBBeatenText:
@@ -98,7 +98,7 @@ TrainerSSAnne2FG1GentlemanBBeatenText:
 	done
 
 TrainerSSAnne2FG1GentlemanBAfterText:
-	text "私は強くて珍しい"
+	text "私は強くてめずらしい"
 	line "ポケモンが好みなのだ"
 	done
 
@@ -114,7 +114,7 @@ TrainerSSAnne2FG1LassBeatenText:
 
 TrainerSSAnne2FG1LassAfterText:
 	text "あら 強いポケモン"
-	line "ばかりで素敵ね！"
+	line "ばかりですてきね！"
 	done
 
 SSAnne2FG1GentlemanFerryScriptText:
@@ -131,7 +131,7 @@ SSAnne2FG1GrampsScriptText:
 SSAnne2FG1SafariGuyScriptText:
 	text "セキチクシティの"
 	line "サファリゾーンは？"
-	para "珍しいポケモンが"
+	para "めずらしいポケモンが"
 	line "いっぱいいるよ！！"
 	done
 
@@ -147,14 +147,14 @@ SSAnne2FG1BrunetteScriptText:
 	done
 
 SSAnne2FG1BeautyScriptText:
-	text "船酔いする人も"
+	text "ふなよいする人も"
 	line "多いんだってさ！"
 	done
 
 SSAnne2FG1SnorlaxGuyText:
 	text "いろんな場所を旅して"
-	line "，"
-	cont "こんなに眠るポケモン"
+	line "、"
+	cont "こんなにねむるポケモン"
 	cont "見たことないよ！"
 	para "こんな感じかな！"
 	done

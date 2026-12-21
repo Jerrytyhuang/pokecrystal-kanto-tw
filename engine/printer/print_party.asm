@@ -106,28 +106,28 @@ GBPrinterString_CheckingLink: next " CHECKING LINK...@"
 GBPrinterString_Transmitting: next "  TRANSMITTING...@"
 GBPrinterString_Printing: next "    PRINTING...@"
 GBPrinterString_PrinterError1:
-	db   " Printer Error 1"
+	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 1"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual."
+	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
+	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
 	db   "@"
 GBPrinterString_PrinterError2:
-	db   " Printer Error 2"
+	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 2"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual."
+	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
+	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
 	db   "@"
 GBPrinterString_PrinterError3:
-	db   " Printer Error 3"
+	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 3"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual."
+	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
+	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
 	db   "@"
 GBPrinterString_PrinterError4:
-	db   " Printer Error 4"
+	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 4"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual."
+	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
+	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
 	db   "@"
 
 PrintPartyMonPage1:
@@ -326,20 +326,20 @@ PlaceGenderAndShininess:
 	ret
 
 PrintParty_OTString:
-	db "OT/@"
+	db "オーティー/@"
 
 PrintParty_MoveString:
-	db "MOVE@"
+	db "エムオーブイイー@"
 
 PrintParty_IDNoString:
-	db "<ID>№@"
+	db "<ID>@"
 
 PrintParty_StatsString:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPCL.ATK"
-	next "SPCL.DEF"
-	next "SPEED"
+	db   "エーティーティーエーシーケー"
+	next "ディーイーエフイーエヌエスイー"
+	next "エスピーシーエル.エーティーケー"
+	next "エスピーシーエル.ディーイーエフ"
+	next "エスピーイーイーディー"
 	db   "@"
 
 PrintParty_NoMoveString:

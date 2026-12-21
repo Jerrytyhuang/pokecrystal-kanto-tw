@@ -342,7 +342,7 @@ Route27FisherText:
 
 CooltrainermBlakeSeenText:
 	text "つよそうだな。"
-	line "しょうぶしようぜ！"
+	line "勝負しようぜ！"
 	done
 
 CooltrainermBlakeBeatenText:
@@ -360,7 +360,7 @@ CooltrainermBlakeAfterBattleText:
 
 CooltrainermBrianSeenText:
 	text "おや？"
-	line "きみつよいだろう？"
+	line "きみ強いだろう？"
 	done
 
 CooltrainermBrianBeatenText:
@@ -375,8 +375,8 @@ CooltrainermBrianAfterBattleText:
 
 CooltrainerfReenaSeenText:
 	text "このあたりの"
-	line "やせいポケモンを"
-	cont "あまくみるなよ。"
+	line "野生ポケモンを"
+	cont "あまく見るなよ。"
 	done
 
 CooltrainerfReenaBeatenText:
@@ -385,30 +385,30 @@ CooltrainerfReenaBeatenText:
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "まだこどもだけど"
+	text "まだ子供だけど"
 	line "ゆだんできない"
-	cont "あいてね。"
+	cont "相手ね。"
 	done
 
 CooltrainerfMeganSeenText:
-	text "ここへくるひとは"
+	text "ここへくる人は"
 	line "すくないんだ。"
-	para "ひとりでしゅぎょう"
+	para "一人でしゅぎょう"
 	line "してるのかい？"
 	done
 
 CooltrainerfMeganBeatenText:
 	text "おやまあ！"
-	line "ほんとうにつよいな！"
+	line "本当に強いな！"
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "ポケモンのしんかまえと"
-	line "しんかごのちがいを"
+	text "ポケモンの進化まえと"
+	line "進化ごのちがいを"
 	cont "しらべてるんだ。"
-	para "しんかすればたしかに"
+	para "進化すればたしかに"
 	line "つよくなる。"
-	para "だけどわざをおぼえる"
+	para "だけどわざを覚える"
 	line "のがおそくなる"
 	cont "こともあるんだよ。"
 	done
@@ -420,7 +420,7 @@ PsychicGilbertSeenText:
 	para "うーん……"
 	para "わかったぞ！"
 	line "ポケモンリーグに"
-	cont "挑戦するんだろ！"
+	cont "ちょうせんするんだろ！"
 	done
 
 PsychicGilbertBeatenText:
@@ -453,7 +453,7 @@ BirdKeeperJose2AfterBattleText:
 TohjoFallsSignText:
 	text "トージョウのたき"
 	para "カントーとジョウトを"
-	line "つなぐばしょ"
+	line "つなぐ場所"
 	done
 
 Route27_MapEvents:

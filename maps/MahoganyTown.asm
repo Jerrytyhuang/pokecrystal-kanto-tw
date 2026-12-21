@@ -147,10 +147,10 @@ RageCandyBarMerchantTryOneText:
 
 	para "それならめいぶつの"
 	line "いかりまんじゅうを"
-	cont "たべてみなよ！"
+	cont "食べてみなよ！"
 
 	para "いまならたったの"
-	line "¥{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}だ！かうかい？"
+	line "円{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}だ！買うかい？"
 	done
 
 RageCandyBarMerchantSavorItText:
@@ -166,7 +166,7 @@ RageCandyBarMerchantRefusedText:
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "どうぐがいっぱいで"
+	text "道具がいっぱいで"
 	line "もてないぞ。"
 	done
 
@@ -218,15 +218,15 @@ MahoganyTownSignText:
 MahoganyTownRagecandybarSignText:
 	text "チョウジにきたら"
 	line "いかりまんじゅうを"
-	cont "わすれるなよ！"
+	cont "忘れるなよ！"
 	done
 
 MahoganyGymSignText:
 	text "チョウジタウンジム"
-	line "リーダー：ヤナギ"
+	line "リーダー:ヤナギ"
 
 	para "ふゆのきびしさを"
-	line "おしえるひと"
+	line "教えるひと"
 	done
 
 MahoganyTown_MapEvents:

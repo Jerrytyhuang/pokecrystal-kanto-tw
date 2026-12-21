@@ -36,12 +36,12 @@ CopycatsHouse1FBlisseyScript:
 	end
 
 CopycatsHouse1FPokefanMText:
-	text "娘は人のマネをする"
+	text "むすめは人のマネをする"
 	line "のが大好きなのよ。"
 
 	para "あまりに上手だから"
 	line "ご近所さんからは"
-	cont "モノマネ娘とよばれる"
+	cont "モノマネむすめとよばれる"
 	done
 
 CopycatsHouse1FPokefanFText:
@@ -58,7 +58,7 @@ CopycatsHouse1FPokefanFText_ReturnedMachinePart:
 	cont "なくしちゃったの。"
 
 	para "それからは"
-	line "モノマネの腕が"
+	line "モノマネのうでが"
 	cont "ますます上がったわ…"
 	done
 

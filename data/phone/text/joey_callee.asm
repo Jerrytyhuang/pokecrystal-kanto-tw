@@ -4,7 +4,7 @@ JoeyAnswerPhoneText:
 	text "！"
 
 	para "あ、<PLAYER>か？"
-	line "げんきにしてるか？"
+	line "元気にしてるか？"
 	done
 
 JoeyAnswerPhoneDayText:
@@ -13,7 +13,7 @@ JoeyAnswerPhoneDayText:
 	text "！"
 
 	para "あ、<PLAYER>か？"
-	line "げんきにしてるか？"
+	line "元気にしてるか？"
 	done
 
 JoeyAnswerPhoneNiteText:
@@ -22,16 +22,16 @@ JoeyAnswerPhoneNiteText:
 	text "！"
 
 	para "あ、<PLAYER>か？"
-	line "げんきにしてるか？"
+	line "元気にしてるか？"
 	done
 
 JoeyGreetText:
 	text "よお、<PLAYER>！"
-	line "げんきか？"
+	line "元気か？"
 
 	para "おれだよ、@"
 	text_ram wStringBuffer3
-	text "，"
+	text "、"
 	line "いまひまか？"
 	done
 
@@ -47,17 +47,17 @@ JoeyGreetDayText:
 
 JoeyGreetNiteText:
 	text "よお、<PLAYER>！"
-	line "げんきか？"
+	line "元気か？"
 
 	para "おれだよ、@"
 	text_ram wStringBuffer3
-	text "，"
+	text "、"
 	line "いまひまか？"
 	done
 
 JoeyGenericText:
 	text "おまえのポケモンは"
-	line "げんきにしてるか？"
+	line "元気にしてるか？"
 
 	para "おれの@"
 	text_ram wStringBuffer4
@@ -65,7 +65,7 @@ JoeyGenericText:
 	line "いつもどおりやるき"
 	cont "まんまんだぜ。"
 
-	para "ただひとりのあいぼう"
+	para "ただ一人のあいぼう"
 	line "だからいっしょに"
 	cont "つよくなるんだ！"
 	done

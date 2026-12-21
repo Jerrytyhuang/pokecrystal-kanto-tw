@@ -110,7 +110,7 @@ PicnickerHeidiBeatenText:
 	done
 
 PicnickerHeidiAfterBattleText:
-	text "お菓子をたくさん"
+	text "おかしをたくさん"
 	line "焼いてわけたの。"
 	done
 
@@ -123,7 +123,7 @@ CamperSidBeatenText:
 	done
 
 CamperSidAfterBattleText:
-	text "ごめん 勘ちがいだ。"
+	text "ごめん かんちがいだ。"
 	line "捨ててなかったね。"
 	done
 
@@ -142,7 +142,7 @@ PicnickerEdnaAfterBattleText:
 	done
 
 HikerTimSeenText:
-	text "シロガネ山こえて～"
+	text "シロガネ山こえてー"
 
 	para "シロガネ山って"
 	line "ジョウトだっけ？"

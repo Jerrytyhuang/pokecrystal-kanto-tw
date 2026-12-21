@@ -129,16 +129,16 @@ SilphCo11FG1Door1Script:
 
 
 SilphCo11FG1BeautyScriptText:
-	text "ひしょ：みんなを"
+	text "ひしょ:みんなを"
 	line "たすけて くれて"
 	cont "ありがとう！"
-	para "あなたの ゆうきに"
+	para "あなたの 勇気に"
 	line "かんどう したわ。"
 	done
 
 TrainerSilphCo11FG1BSeenText:
 	text "とまれ！ボスと"
-	line "やくそく はあるか？"
+	line "約束 はあるか？"
 	done
 
 TrainerSilphCo11FG1BBeatenText:
@@ -153,7 +153,7 @@ TrainerSilphCo11FG1BAfterText:
 	done
 
 SilphCo11FG1PresidentText:
-	text "しゃちょう：シルフを"
+	text "しゃちょう:シルフを"
 	line "救ってくれて感謝する！"
 	para "危機を救われた事"
 	line "わしは いっしょう"
@@ -168,14 +168,14 @@ SilphCo11FG1PresidentText:
 	done
 
 SilphCo11FG1MasterBallText:
-	text "しゃちょう：それは"
+	text "しゃちょう:それは"
 	line "どこにも うっていない"
 	cont "しろもの じゃ！"
-	para "ひみつに かいはつした"
+	para "秘密に かいはつした"
 	line "マスターボール試作品！"
 	para "どんな ポケモンでも"
-	line "必ず捕まえられる！"
-	para "つかう ときは"
+	line "必ずつかまえられる！"
+	para "使う ときは"
 	line "こっそり つかえよ。"
 	done
 
@@ -198,7 +198,7 @@ SilphCo11FG1JJText3:
 
 SilphCo11FG1JJText4:
 	text "ロケット団は"
-	line "ひかりの はやさで"
+	line "光の はやさで"
 	cont "とびさった！"
 	para "やなかんじ…"
 	done
@@ -207,12 +207,12 @@ SilphCo11FG1GiovanniText:
 	text "おお <PLAYER>！"
 	line "また あったな！"
 	para "いま しゃちょうと"
-	line "だいじな しょうだんの"
+	line "大事な しょうだんの"
 	cont "さいちゅう なんだ。"
-	para "おとなの じじょうに"
-	line "こどもは でるな…"
+	para "大人の じじょうに"
+	line "子供は でるな…"
 	para "さもなくば"
-	line "いたいめを みるぞ！"
+	line "いたいめを 見るぞ！"
 	done
 
 SilphCo11FG1GiovanniWinText:

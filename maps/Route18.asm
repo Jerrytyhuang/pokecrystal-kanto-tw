@@ -33,8 +33,8 @@ Route18Sign:
 	jumptext Route18SignText
 
 BirdKeeperBorisSeenText:
-	text "ポケモンをさがすなら"
-	line "くさむらをあるこうね"
+	text "ポケモンを探すなら"
+	line "草むらをあるこうね"
 	done
 
 BirdKeeperBorisBeatenText:
@@ -42,8 +42,8 @@ BirdKeeperBorisBeatenText:
 	done
 
 BirdKeeperBorisAfterBattleText:
-	text "つよいからしょうぶが"
-	line "たのしいんだろうね。"
+	text "強いから勝負が"
+	line "楽しいんだろうね。"
 	done
 
 BirdKeeperBobSeenText:
@@ -56,15 +56,15 @@ BirdKeeperBobBeatenText:
 	done
 
 BirdKeeperBobAfterBattleText:
-	text "じてんしゃがないと"
+	text "自転車がないと"
 	line "このちかみちは"
 	cont "とおれないんだよ。"
 	done
 
 Route18SignText:
-	text "18ばんどうろ"
+	text "18ばん道路"
 
-	para "タマムシシティ －"
+	para "タマムシシティ ー"
 	line "セキチクシティ"
 	done
 

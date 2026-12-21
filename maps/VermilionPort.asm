@@ -240,7 +240,7 @@ VermilionPortAskBoardingText:
 	text "こうそくせんアクアごう"
 	line "へようこそ。"
 
-	para "きょうはのりますか？"
+	para "今日はのりますか？"
 	done
 
 VermilionPortAskTicketText:
@@ -255,7 +255,7 @@ VermilionPortSSTicketText:
 	text "<PLAYER>は"
 	line "チケットをみせた。"
 
-	para "かくにんOKです！"
+	para "かくにんオーケーです！"
 	done
 
 VermilionPortNoTicketText:
@@ -270,12 +270,12 @@ VermilionPortNoTicketText:
 
 VermilionPortSailWednesdayText:
 	text "つぎのしゅっこうは"
-	line "すいようびです。"
+	line "すい曜日です。"
 	done
 
 VermilionPortSailSundayText:
 	text "つぎのしゅっこうは"
-	line "にちようびです。"
+	line "にち曜日です。"
 	done
 
 VermilionPortSuperNerdText:

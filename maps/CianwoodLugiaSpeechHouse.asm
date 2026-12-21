@@ -27,8 +27,8 @@ CianwoodLugiaSpeechHouseTeacherText:
 	para "とちゅうにあった"
 	line "4つのしまをおぼえてる"
 
-	para "あのしまにはでんせつの"
-	line "うみのいきものが"
+	para "あのしまには伝説の"
+	line "うみの生き物が"
 	cont "ひそんでるらしいぜ。"
 	done
 
@@ -37,14 +37,14 @@ CianwoodLugiaSpeechHouseLassText:
 	line "ないとあうことが"
 	cont "できないらしい。"
 
-	para "はねにはそのいきもの"
+	para "はねにはその生き物"
 	line "とおなじにおいが"
 	cont "ついているんだろうな。"
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
 	text "しまのまわりのうずは"
-	line "そのいきものが"
+	line "その生き物が"
 	cont "おこしてるらしい。"
 
 	para "うずをこえるには"

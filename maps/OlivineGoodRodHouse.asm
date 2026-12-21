@@ -45,16 +45,16 @@ OfferGoodRodText:
 	line "魚がいるはずじゃ！"
 
 	para "わしはここで"
-	line "30年も釣っとる。"
+	line "30年もつっ取る。"
 
 	para "きみも海に向かって"
-	line "釣りをしないかね？"
+	line "つりをしないかね？"
 	done
 
 GiveGoodRodText:
 	text "ガハハハ！"
 	line "また新しい"
-	cont "釣り仲間ができたぞ！"
+	cont "つり仲間ができたぞ！"
 	done
 
 GaveGoodRodText:
@@ -67,13 +67,13 @@ GaveGoodRodText:
 
 DontWantGoodRodText:
 	text "な、なんだと？"
-	line "釣りがきらいだと！？"
+	line "つりがきらいだと！？"
 	cont "信じられんわい！"
 	done
 
 HaveGoodRodText:
 	text "調子はどうじゃ？"
-	line "大物は釣れたかね？"
+	line "大物はつれたかね？"
 	done
 
 OlivineGoodRodHouse_MapEvents:

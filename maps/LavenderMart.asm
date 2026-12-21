@@ -21,11 +21,11 @@ LavenderMartRockerScript:
 	jumptextfaceplayer LavenderMartRockerText
 
 LavenderMartPokefanMText:
-	text "洞窟を探検するなら"
-	line "むしよけスプレー必須"
+	text "どうくつを探検するなら"
+	line "むしよけスプレーひっす"
 
 	para "探検は好きだけど"
-	line "まだ全部の洞窟は"
+	line "まだ全部のどうくつは"
 	cont "回ってないんだ。"
 	done
 

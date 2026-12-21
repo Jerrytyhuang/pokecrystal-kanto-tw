@@ -104,7 +104,7 @@ MovementData_AideFinishesLeavingPokecenter:
 	step_end
 
 VioletPokecenterElmsAideFavorText:
-	text "<PLAY_G>，"
+	text "<PLAY_G>、"
 	line "ひさしぶりです。"
 	para "ウツギ博士にたのまれ"
 	line "てきました。"
@@ -117,15 +117,15 @@ VioletPokecenterElmsAideFavorText:
 VioletPokecenterElmsAideGiveEggText:
 	text "ポケモンはタマゴで"
 	line "そだってから"
-	cont "かえるらしいです。"
-	para "げんきなポケモンと"
+	cont "変えるらしいです。"
+	para "元気なポケモンと"
 	line "いっしょにいることが"
-	cont "だいじだそうで。"
-	para "<PLAY_G>，"
+	cont "大事だそうで。"
+	para "<PLAY_G>、"
 	line "たよれるのは"
 	cont "きみだけです。"
 	para "かえったらウツギ博士"
-	line "にでんわしてね！"
+	line "に電話してね！"
 	cont "おっと、"
 	done
 
@@ -145,39 +145,39 @@ VioletPokecenterElmsAideRefuseText:
 	done
 
 VioletPokecenterElmsAideAskEggText:
-	text "<PLAY_G>，"
-	line "とおくのともだちと"
-	cont "つうしんたいせん"
+	text "<PLAY_G>、"
+	line "とおくの友達と"
+	cont "通信対戦"
 	done
 
 VioletPokecenterFarawayLinkText: ; unreferenced
 	text "できたらいいのにと"
 	line "おもっていたんだ。"
-	cont "いまタンバのともだち"
-	cont "とたいせんしたよ。"
+	cont "いまタンバの友達"
+	cont "と対戦したよ。"
 	done
 
 VioletPokecenterMobileAdapterText: ; unreferenced
 	text "モバイルアダプタが"
 	line "あればとおくの"
-	para "ともだちとも"
+	para "友達とも"
 	line "つながるんだね。"
 	cont "パソコンのあずかり"
 	cont "システムは"
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "マサキってひとが"
+	text "マサキって人が"
 	line "つくったんだって。"
 	cont "ちょっとまえに"
 	cont "ロケット団がカントー"
 	done
 
 VioletPokecenter1FGentlemanText:
-	text "でわるいことを"
+	text "で悪いことを"
 	line "していたらしい。"
 	cont "でもせいぎがかった。"
-	cont "ひとりのしょうねんが"
+	cont "一人のしょうねんが"
 	para "たおしたんだって。"
 	line "ポケモンはかしこい。"
 	cont "そんけいできない"

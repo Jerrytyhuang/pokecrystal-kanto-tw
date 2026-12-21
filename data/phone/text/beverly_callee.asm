@@ -44,7 +44,7 @@ BeverlyGreetDayText:
 	text_ram wStringBuffer3
 	text "。"
 
-	para "げんきにしてる？"
+	para "元気にしてる？"
 	done
 
 BeverlyGreetNiteText:
@@ -58,11 +58,11 @@ BeverlyGreetNiteText:
 
 BeverlyGenericText:
 	text "あなたのポケモンは"
-	line "げんきにしてる？"
+	line "元気にしてる？"
 
 	para "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "とってもげんきで"
-	cont "たくさんたべてるわ。"
+	line "とっても元気で"
+	cont "たくさん食べてるわ。"
 	done

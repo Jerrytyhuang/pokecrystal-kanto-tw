@@ -21,7 +21,7 @@ EcruteakMartGrannyScript:
 	jumptextfaceplayer EcruteakMartGrannyText
 
 EcruteakMartSuperNerdText:
-	text "俺のイーブイは"
+	text "おれのイーブイは"
 	line "エーフィに進化した。"
 
 	para "でも友達のは"
@@ -34,7 +34,7 @@ EcruteakMartSuperNerdText:
 
 EcruteakMartGrannyText:
 	text "元気のかけらがあれば"
-	line "瀕死のポケモンも"
+	line "ひんしのポケモンも"
 	cont "すぐ元気だぞ。"
 	done
 

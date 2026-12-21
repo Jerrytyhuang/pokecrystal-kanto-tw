@@ -16,7 +16,7 @@ CeladonHotelSuperNerdScript:
 
 CeladonHotelGrannyScriptText:
 	text "ポケモン？いや、"
-	line "ここは人が泊まる"
+	line "ここは人がとまる"
 	cont "ホテルだよ。"
 	para "もう満室だ。"
 	done
@@ -24,7 +24,7 @@ CeladonHotelGrannyScriptText:
 CeladonHotelBeautyScriptText:
 	text "弟と"
 	line "かれしといっしょに"
-	cont "りょこうなの。"
+	cont "旅行なの。"
 	para "タマムシシティは"
 	line "すてきなまちね！"
 	done

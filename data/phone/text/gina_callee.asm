@@ -15,7 +15,7 @@ GinaAnswerPhoneDayText:
 	text "……"
 
 	para "あっ <PLAY_G>！"
-	line "げんき してる？"
+	line "元気 してる？"
 	done
 
 GinaAnswerPhoneNiteText:
@@ -58,9 +58,9 @@ GinaGreetNiteText:
 
 GinaGenericText:
 	text "きみの ポケモン"
-	line "まだ つよいの？"
+	line "まだ 強いの？"
 
-	para "わたしは まいにち"
+	para "わたしは 毎日"
 	line "@"
 	text_ram wStringBuffer4
 	text "と"

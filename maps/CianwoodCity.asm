@@ -260,35 +260,35 @@ CianwoodCityPokefanMText:
 CianwoodCityLassText:
 	text "リーダーのシジマは"
 	line "かくとうポケモンと"
-	cont "いつも鍛えているんだ。"
+	cont "いつもきたえているんだ。"
 	done
 
 CianwoodCityUnusedText:
 	text "ここアサギのあいだには"
 	line "いくつか島がある。"
 
-	para "そこにはでんせつの"
+	para "そこには伝説の"
 	line "海の神さまがいるとさ"
 	done
 
 EusineSuicuneText:
-	text "ミナキ：よお、"
+	text "ミナキ:よお、"
 	line "<PLAYER>。"
 
 	para "いまのスイクンだろ？"
 
 	para "いっしゅんだったけど"
-	line "なみのうえをはしる"
+	line "なみのうえを走る"
 
 	para "スイクンのすがたが"
 	line "みえたんだ。"
 
 	para "うつくしくけだかい。"
 
-	para "まちやどうろを"
+	para "まちや道路を"
 	line "かけぬけるはやさは"
 
-	para "ほんとうにすごい……"
+	para "本当にすごい……"
 
 	para "すばらしい……"
 
@@ -297,7 +297,7 @@ EusineSuicuneText:
 
 	para "きめたぞ。"
 
-	para "きみとしょうぶして"
+	para "きみと勝負して"
 	line "スイクンに"
 	cont "みとめさせてみせる！"
 
@@ -320,7 +320,7 @@ EusineAfterText:
 	para "いまわかったよ。"
 
 	para "ぼくはこれからも"
-	line "スイクンをさがすよ。"
+	line "スイクンを探すよ。"
 
 	para "きっとまた"
 	line "あえるだろう。"
@@ -339,7 +339,7 @@ CianwoodGymSignText:
 	text "タンバシティ"
 	line "ポケモンジム"
 
-	para "リーダー：シジマ"
+	para "リーダー:シジマ"
 
 	para "ほえるこぶしで"
 	line "かたるおとこ"
@@ -355,7 +355,7 @@ CianwoodPharmacySignText:
 	done
 
 CianwoodPhotoStudioSignText:
-	text "タンバしゃしんかん"
+	text "タンバ写真かん"
 
 	para "記念写真をどうぞ！"
 	done

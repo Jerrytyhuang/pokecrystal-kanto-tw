@@ -3,9 +3,9 @@ ErinAskNumber1Text:
 	line "くやしいなあ。"
 
 	para "もっともっと"
-	line "鍛えないとね……"
+	line "きたえないとね……"
 
-	para "ばんごう教えるね。"
+	para "番号教えるね。"
 	line "エリンよ、忘れずに"
 
 	para "ねえ、またわたしと"
@@ -16,13 +16,13 @@ ErinAskNumber2Text:
 	text "またあなたと"
 	line "勝負したいの。"
 
-	para "でんわばんごう"
-	line "こうかんしない？"
+	para "電話番号"
+	line "効果んしない？"
 	done
 
 ErinNumberAcceptedText:
 	text "勝負したくなったら"
-	line "忘れずにでんわ"
+	line "忘れずに電話"
 	cont "するからね！"
 	done
 
@@ -35,7 +35,7 @@ ErinNumberDeclinedText:
 	done
 
 ErinPhoneFullText:
-	text "あーあ、でんわ帳が"
+	text "あーあ、電話帳が"
 	line "いっぱいみたいね。"
 	done
 

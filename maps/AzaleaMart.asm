@@ -30,7 +30,7 @@ AzaleaMartCooltrainerMText:
 	done
 
 AzaleaMartBugCatcherText:
-	text "捕まえるなら"
+	text "つかまえるなら"
 	line "スーパー球の方が"
 	cont "いいんだけどね。"
 	para "でもたまには"

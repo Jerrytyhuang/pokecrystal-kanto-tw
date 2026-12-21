@@ -63,7 +63,7 @@ FirebreatherOtisSeenText:
 
 FirebreatherOtisBeatenText:
 	text "晴れなのに"
-	line "びしょ濡れだよ…"
+	line "びしょぬれだよ…"
 	done
 
 FirebreatherOtisAfterBattleText:
@@ -94,7 +94,7 @@ YoungsterJimmySeenText:
 	done
 
 YoungsterJimmyBeatenText:
-	text "吹き飛ばされた！"
+	text "ふきとばされた！"
 	done
 
 YoungsterJimmyAfterBattleText:
@@ -116,7 +116,7 @@ FirebreatherBurtBeatenText:
 
 FirebreatherBurtAfterBattleText:
 	text "カントー一の"
-	line "火吹き男"
+	line "火ふき男"
 	cont "それがオレだ。"
 
 	para "トレーナーでは"

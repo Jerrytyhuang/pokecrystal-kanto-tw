@@ -24,9 +24,9 @@ Route19FuchsiaGateOfficerScript:
 
 Route19FuchsiaGateOfficerText:
 	text "グレン島の火山が"
-	line "噴火したんだ。"
+	line "ふんかしたんだ。"
 
-	para "噴出した岩で19番"
+	para "ふんしゅつした岩で19番"
 	line "水道が通行止めに"
 	cont "なっているよ。"
 
@@ -35,7 +35,7 @@ Route19FuchsiaGateOfficerText:
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "今回の噴火で怪我人は"
+	text "今回のふんかでけが人は"
 	line "いなかったそうだよ。"
 
 	para "本当によかったな！"

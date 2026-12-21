@@ -2,7 +2,7 @@
 	dw 13, 565 ; height (dm), weight (hg)
 
 	db   "めをとじていると"
-	next "からだのひょうめんから"
+	next "体のひょうめんから"
 	next "でるアルファ波が"
 
 	page "いつものばいの"

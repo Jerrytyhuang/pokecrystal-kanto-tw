@@ -17,7 +17,7 @@ CeruleanPokecenterG1GentlemanScript:
 
 CeruleanPokecenterG1SuperNerdScriptText:
 	text "マサキってやつな！"
-	para "珍しいポケモンの"
+	para "めずらしいポケモンの"
 	line "ためなら"
 	cont "なんでもするらしい！"
 	done
@@ -29,7 +29,7 @@ CeruleanPokecenterG1GentlemanScriptText:
 	para "みんなマサキを"
 	line "ねたんでるのよね。"
 	para "ポケモンを"
-	line "自慢したいでしょ？"
+	line "じまんしたいでしょ？"
 	done
 CeruleanPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

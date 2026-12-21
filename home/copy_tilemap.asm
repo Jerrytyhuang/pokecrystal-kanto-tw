@@ -1,6 +1,5 @@
 LoadTilemapToTempTilemap::
 ; Load wTilemap into wTempTilemap
-	farcall TW_OnTempBackup ; glyph slot owners at backup time
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wTempTilemap)
@@ -23,7 +22,6 @@ SafeLoadTempTilemapToTilemap::
 
 LoadTempTilemapToTilemap::
 ; Load wTempTilemap into wTilemap
-	farcall TW_KeepDisplayedGlyphs ; the current screen stays up while glyphs are re-drawn
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wTempTilemap)
@@ -34,6 +32,4 @@ LoadTempTilemapToTilemap::
 	call CopyBytes
 	pop af
 	ldh [rWBK], a
-	farcall TW_HealTempRestore ; re-draw glyphs whose slot was re-used meanwhile
-.healed ; (harness hook: restored screen checked here)
 	ret

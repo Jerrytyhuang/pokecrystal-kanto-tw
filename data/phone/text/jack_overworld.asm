@@ -2,30 +2,30 @@ JackAskNumber1Text:
 	text "きみの ちしきは"
 	line "すごいな！ すきだよ！"
 
-	para "しょうぶの コツを"
-	line "こうかん しないかい？"
+	para "勝負の コツを"
+	line "効果ん しないかい？"
 
 	para "いい じょうほうを"
-	line "きいたら でんわするよ"
+	line "きいたら 電話するよ"
 
-	para "でんわばんごうを"
-	line "おしえて くれるかい？"
+	para "電話番号を"
+	line "教えて くれるかい？"
 	done
 
 JackAskNumber2Text:
-	text "しょうぶの コツを"
-	line "こうかん しないかい？"
+	text "勝負の コツを"
+	line "効果ん しないかい？"
 
 	para "いい じょうほうを"
-	line "きいたら でんわするよ"
+	line "きいたら 電話するよ"
 
-	para "でんわばんごうを"
-	line "おしえて くれるかい？"
+	para "電話番号を"
+	line "教えて くれるかい？"
 	done
 
 JackNumberAcceptedText:
 	text "いいこと きいたら"
-	line "すぐ でんわ するよ！"
+	line "すぐ 電話 するよ！"
 	done
 
 JackNumberDeclinedText:
@@ -38,7 +38,7 @@ JackNumberDeclinedText:
 	done
 
 JackPhoneFullText:
-	text "あれ？ でんわちょうが"
+	text "あれ？ 電話ちょうが"
 	line "いっぱいで とうろく"
 	cont "できないよ。"
 	done

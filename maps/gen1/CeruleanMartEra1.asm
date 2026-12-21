@@ -20,15 +20,15 @@ CeruleanMartG1CooltrainerFScript:
 
 CeruleanMartG1CooltrainerMScriptText:
 	text "むしよけスプレーを"
-	line "つかえば むしや よわい"
-	cont "ポケモンを追い払える。"
+	line "つかえば むしや 弱い"
+	cont "ポケモンをおいはらえる。"
 	para "一番強いポケモンを"
 	line "せんとうに すると"
-	cont "こうかバツグン だぜ！"
+	cont "効果バツグン だぜ！"
 	done
 
 CeruleanMartG1CooltrainerFScriptText:
-	text "ふしぎなアメ知ってる？"
+	text "不思議なアメ知ってる？"
 	para "ポケモンが レベル1つ"
 	line "あがる らしいわよ！"
 	done

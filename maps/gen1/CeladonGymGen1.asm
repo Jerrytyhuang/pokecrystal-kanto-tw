@@ -159,11 +159,11 @@ TrainerCeladonGymG1LassABeatenText:
 TrainerCeladonGymG1LassAAfterText:
 	text "ふんっ！"
 	line "エリカ様がきっと"
-	cont "懲らしめてくれるわ！"
+	cont "こらしめてくれるわ！"
 	done
 
 TrainerCeladonGymG1BeautyASeenText:
-	text "退屈してたのよ。"
+	text "たいくつしてたのよ。"
 	done
 
 TrainerCeladonGymG1BeautyABeatenText:
@@ -174,13 +174,13 @@ TrainerCeladonGymG1BeautyABeatenText:
 TrainerCeladonGymG1BeautyAAfterText:
 	text "くさポケモンは"
 	line "みずに強いのよ！"
-	para "いわやじめんの"
+	para "いわや地面の"
 	line "相手にも有利だわ！"
 	done
 
 TrainerCeladonGymG1PicnickerSeenText:
 	text "あんた、もしかして"
-	line "例ののぞき魔？"
+	line "例ののぞきま？"
 	done
 
 TrainerCeladonGymG1PicnickerBeatenText:
@@ -214,7 +214,7 @@ TrainerCeladonGymG1BeautyBAfterText:
 TrainerCeladonGymG1LassBSeenText:
 	text "むしやほのおの"
 	line "ポケモンはここに"
-	cont "持ち込み禁止よ！"
+	cont "もちこみ禁止よ！"
 	done
 
 TrainerCeladonGymG1LassBBeatenText:
@@ -230,7 +230,7 @@ TrainerCeladonGymG1LassBAfterText:
 
 TrainerCeladonGymG1BeautyCSeenText:
 	text "はじめまして。"
-	line "私の趣味は"
+	line "私のしゅみは"
 	cont "ポケモン育成なの。"
 	done
 
@@ -241,7 +241,7 @@ TrainerCeladonGymG1BeautyCBeatenText:
 
 TrainerCeladonGymG1BeautyCAfterText:
 	text "もうすぐお見合いなの"
-	line "お行儀よくしないと"
+	line "おぎょうぎよくしないと"
 	cont "いけないわね。"
 	done
 
@@ -277,7 +277,7 @@ CeladonGymG1ErikaIntroText:
 	cont "ポケモンもくさタイプ"
 	cont "ばかりですの。"
 	para "あら、ごめんなさい"
-	line "挑戦しに来たとは"
+	line "ちょうせんしに来たとは"
 	cont "知りませんでした。"
 	para "よろしいですわ、"
 	line "でも負けませんことよ"
@@ -306,9 +306,9 @@ CeladonGymG1BadgeInfoText:
 	done
 
 CeladonGymG1TMExplanationText:
-	text "技マシン21はやつあた"
-	para "懐いていないほど"
-	line "威力が上がりますわ。"
+	text "わざマシン21はやつあた"
+	para "なついていないほど"
+	line "いりょくが上がりますわ。"
 	done
 
 CeladonGymG1NoRoomText:
@@ -319,7 +319,7 @@ CeladonGymG1NoRoomText:
 CeladonGymG1AdviceText:
 	text "図かんを集めてるの？"
 	line "感心しますわ。"
-	para "わたくしは綺麗でない"
+	para "わたくしはきれいでない"
 	line "ポケモンは集めません"
 	done
 

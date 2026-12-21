@@ -266,7 +266,7 @@ JanineText_ToxicSpeech:
 
 	para "どくどくは相手を"
 	line "どんどん重くなる"
-	cont "猛毒状態にする技よ。"
+	cont "もうどく状態にする技よ。"
 	done
 
 JanineText_ApplyMyself:
@@ -308,7 +308,7 @@ LassLindaBeatenText:
 
 LassLindaAfterText:
 	text "どう？わたしの変装"
-	line "完璧でしょ？"
+	line "かんぺきでしょ？"
 	done
 
 PicnickerCindyBeforeText:
@@ -327,7 +327,7 @@ PicnickerCindyBeatenText:
 
 PicnickerCindyAfterText:
 	text "もうそろそろ"
-	line "疲れたころかしら。"
+	line "つかれたころかしら。"
 	done
 
 CamperBarryBeforeText:

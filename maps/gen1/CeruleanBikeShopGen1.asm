@@ -61,10 +61,10 @@ CeruleanBikeShopG1Bicycle:
 
 
 CeruleanBikeShopG1WomanScriptText:
-	text "ふつうの　じてんしゃで"
+	text "ふつうの 自転車で"
 	line "じゅうぶんだわ！"
 	para "マウンテンバイクには"
-	line "カゴが　つかないのよ！"
+	line "カゴが つかないのよ！"
 	done
 
 CeruleanBikeShopG1YoungsterScriptText:
@@ -73,20 +73,20 @@ CeruleanBikeShopG1YoungsterScriptText:
 	done
 
 CeruleanBikeShopG1BicycleText:
-	text "ピカピカの　あたらしい"
-	line "じてんしゃだ！"
+	text "ピカピカの 新しい"
+	line "自転車だ！"
 	done
 
 CeruleanBikeShopG1WelcomeText:
 	text "いらっしゃい！"
 	line "ミラクルサイクルへ。"
-	para "きみに　ぴったりの"
-	line "じてんしゃが　あるよ！"
+	para "きみに ぴったりの"
+	line "自転車が あるよ！"
 	done
 
 CeruleanBikeShopG1DoYouLikeItText:
 	text "いい自転車だ！"
-	line "かってみるかい？"
+	line "かって見るかい？"
 	cont "1000000円だ"
 	done
 
@@ -95,31 +95,31 @@ CeruleanBikeShopG1CantAffordText:
 	done
 
 CeruleanBikeShopG1ComeAgainText:
-	text "また　きてね！"
+	text "また きてね！"
 	done
 
 CeruleanBikeShopG1VoucherText:
 	text "おお、それは……"
 	para "ひきかえけん！"
-	para "よし！これを　どうぞ！"
+	para "よし！これを どうぞ！"
 	done
 
 CeruleanBikeShopG1ExchangedText:
 	text "<PLAYER>は"
 	line "ひきかえけんを"
-	cont "じてんしゃに　かえた。"
+	cont "自転車に かえた。"
 	done
 
 CeruleanBikeShopG1HowDoYouLikeText:
-	text "あたらしい自転車の"
+	text "新しい自転車の"
 	line "のりごこちは どう？"
 	para "サイクリングロードや"
 	line "どうくつでものれるよ！"
 	done
 
 CeruleanBikeShopG1BagFullText:
-	text "にもつを　せいり"
-	line "したほうが　いいよ！"
+	text "にもつを せいり"
+	line "したほうが いいよ！"
 	done
 CeruleanBikeShopGen1_MapEvents:
 	db 0, 0 ; filler

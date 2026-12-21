@@ -263,7 +263,7 @@ SSAquaCantFindGranddaughterText:
 	para "ふねの中にいれば"
 	line "いいんだが……"
 
-	para "げんきなこだし"
+	para "元気なこだし"
 	line "だれかにめいわく"
 	cont "かけていないか心配で"
 	cont "……"
@@ -271,7 +271,7 @@ SSAquaCantFindGranddaughterText:
 
 SSAquaEntertainedGranddaughterText:
 	text "<PLAY_G>だね？"
-	line "まごのあそびあいてを"
+	line "まごのあそび相手を"
 	cont "してくれたそうだね。"
 
 	para "ありがとう！"
@@ -283,12 +283,12 @@ SSAquaGrandpaHaveThisText:
 	done
 
 SSAquaGrandpaTravellingText:
-	text "せかいじゅうを"
+	text "世界じゅうを"
 	line "たびしているんだ。"
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "せんちょう、あそんで！"
+	text "せんちょう、遊んで！"
 	line "ねえ、いいでしょ？"
 
 	para "つまんないよ！"
@@ -296,12 +296,12 @@ SSAquaGranddaughterCaptainPlayWithMeText:
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "やあ！あそんでくれる？"
+	text "やあ！遊んでくれる？"
 	line "？"
 
 	para "……えっ！"
 
-	para "じいちゃんがしんぱい？"
+	para "じいちゃんが心配？"
 
 	para "はやくもどらなきゃ！"
 
@@ -312,14 +312,14 @@ SSAquaGranddaughterHasToFindGrandpaText:
 SSAquaGranddaughterWasPlayingMText:
 	text "おじいちゃん、ここよ！"
 	line "せんちょうとお兄ちゃん"
-	cont "とあそんでいた"
+	cont "と遊んでいた"
 	cont "の！"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
 	text "おじいちゃん、ここよ！"
 	line "せんちょうとお姉ちゃん"
-	cont "とあそんでいた"
+	cont "と遊んでいた"
 	cont "の！"
 	done
 
@@ -330,18 +330,18 @@ SSAquaGranddaughterHadFunText:
 
 PokefanmColinSeenText:
 	text "おおい、こぞう！"
-	line "しょうぶするか？"
+	line "勝負するか？"
 	done
 
 PokefanmColinBeatenText:
-	text "つよいな！"
+	text "強いな！"
 	done
 
 PokefanmColinAfterBattleText:
-	text "ひとりでたびかい？"
+	text "一人でたびかい？"
 	line "？"
 
-	para "ママはしんぱいしない？"
+	para "ママは心配しない？"
 	line "？"
 	done
 
@@ -355,7 +355,7 @@ TwinsMegandpeg1BeatenText:
 	done
 
 TwinsMegandpeg1AfterBattleText:
-	text "おんなのこにあかちゃん"
+	text "女の子にあかちゃん"
 	line "なんてしつれいだぞ！"
 	done
 
@@ -372,13 +372,13 @@ TwinsMegandpeg2BeatenText:
 	done
 
 TwinsMegandpeg2AfterBattleText:
-	text "こどもでもおとなより"
+	text "子供でも大人より"
 	line "かしこいこともね！"
 	done
 
 PsychicRodneySeenText:
 	text "しっ！ラジオでんぱを"
-	line "あたまがうけとってる！"
+	line "頭がうけとってる！"
 	done
 
 PsychicRodneyBeatenText:
@@ -434,7 +434,7 @@ SupernerdShawnBeatenText:
 	done
 
 SupernerdShawnAfterBattleText:
-	text "ばしょにあわせて"
+	text "場所にあわせて"
 	line "てきとうなボールを"
 	cont "つかいわけるといいよ。"
 	done

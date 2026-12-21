@@ -109,7 +109,7 @@ PokemonTower2FG1RivalLossText:
 	text "<RIVAL>「お前の"
 	line "弱っちいポケモン"
 	cont "見せてみろよ！"
-	para "もっと鍛えてから"
+	para "もっときたえてから"
 	line "出直してこいよな！」"
 	prompt
 
@@ -117,10 +117,10 @@ PokemonTower2FG1RivalDexText:
 	text "ずかんの調子は"
 	line "どうだ、相棒？"
 	para "おれはさっき"
-	line "カラカラを捕まえたぜ"
+	line "カラカラをつかまえたぜ"
 	para "でも大人のガラガラは"
 	line "見つからなくてさ！"
-	para "もう一匹もいないん"
+	para "もう一ひきもいないん"
 	line "じゃないか？じゃあな"
 	cont "おれは行くぜ！"
 	para "まだまだやる事が"
@@ -130,7 +130,7 @@ PokemonTower2FG1RivalDexText:
 
 PokemonTower2FG1ChannelerScriptText:
 	text "わしらにもあの"
-	line "化けてる幽霊の正体が"
+	line "化けてるゆうれいの正体が"
 	cont "分からんのだ！"
 	para "シルフスコープが"
 	line "あれば正体が"

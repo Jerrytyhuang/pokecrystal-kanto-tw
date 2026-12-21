@@ -117,8 +117,8 @@ SwimmermHaroldBeatenText:
 
 SwimmermHaroldAfterBattleText:
 	text "夜の海は真っ暗で"
-	line "吸い込まれそうで"
-	cont "怖いんだ。"
+	line "すいこまれそうで"
+	cont "こわいんだ。"
 	done
 
 SwimmermTuckerSeenText:
@@ -132,17 +132,17 @@ SwimmermTuckerBeatenText:
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "彼女とセキチクまで"
+	text "かのじょとセキチクまで"
 	line "泳ぐことに…はあ…"
 	done
 
 SwimmerfDawnSeenText:
 	text "根性のない弱虫は"
-	line "大嫌いよ！"
+	line "だいきらいよ！"
 	done
 
 SwimmerfDawnBeatenText:
-	text "泳ぎなら君に"
+	text "泳ぎならきみに"
 	line "負けないぞ…"
 	done
 
@@ -150,12 +150,12 @@ SwimmerfDawnAfterBattleText:
 	text "セキチクからふたご島"
 	line "すぐそこなのに…"
 
-	para "まったく、彼氏って"
+	para "まったく、かれ氏って"
 	line "情けないわね！"
 	done
 
 SwimmermJeromeSeenText:
-	text "泳ぐのは苦手なの。"
+	text "泳ぐのはにがてなの。"
 	line "浅い所で遊んでるわ。"
 	done
 
@@ -164,7 +164,7 @@ SwimmermJeromeBeatenText:
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "泳ぐのは苦手だけど"
+	text "泳ぐのはにがてだけど"
 	line "海は大好きなの。"
 	done
 
@@ -177,7 +177,7 @@ Route19Fisher1Text:
 	done
 
 Route19Fisher1Text_RocksCleared:
-	text "汗だくだ。"
+	text "あせだくだ。"
 	line "泳ぎに行こう！"
 	done
 
@@ -188,13 +188,13 @@ Route19Fisher2Text:
 
 Route19Fisher2Text_RocksCleared:
 	text "工事が終わったぞ。"
-	line "また釣りができるな。"
+	line "またつりができるな。"
 	done
 
 Route19SignText:
 	text "19ばんすいどう"
 
-	para "セキチク—ふたごじま"
+	para "セキチクーふたごじま"
 	done
 
 CarefulSwimmingSignText:

@@ -1,10 +1,10 @@
 	db "くらげ@" ; species name
 	dw 9, 455 ; height (dm), weight (hg)
 
-	db   "波に揺られて海の上を"
-	next "漂いながら、"
-	next "毒のある触手で"
+	db   "波にゆられて海の上を"
+	next "ただよいながら、"
+	next "毒のあるしょくしゅで"
 
-	page "うっかり触れたものを"
-	next "突き刺してしまい、"
+	page "うっかりふれたものを"
+	next "つきさしてしまい、"
 	next "しびれさせる。@"

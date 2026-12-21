@@ -76,7 +76,7 @@ PewterCityCooltrainerFText:
 
 PewterCityBugCatcherText:
 	text "よるになるとピッピが"
-	line "おつきみ山であそぶんだ"
+	line "おつきみ山で遊ぶんだ"
 
 	para "でもまいばん"
 	line "でるわけじゃないよ。"
@@ -93,14 +93,14 @@ PewterCityGrampsText:
 	para "わかいころのわしを"
 	line "おもいだすよ。"
 
-	para "ほれ、むかしジョウトで"
-	line "みつけたものじゃ。"
+	para "ほれ、昔ジョウトで"
+	line "見つけたものじゃ。"
 	cont "もっていきなさい。"
 	done
 
 PewterCityGrampsText_GotSilverWing:
 	text "しらないまちへいって"
-	line "あたらしいともだちに"
+	line "新しい友達に"
 
 	para "であうのがたびだね。"
 	done
@@ -112,7 +112,7 @@ PewterCitySignText:
 
 PewterGymSignText:
 	text "ニビシティポケモンジム"
-	line "リーダー：タケシ"
+	line "リーダー:タケシ"
 
 	para "いしのようにかたい"
 	line "トレーナー"
@@ -121,7 +121,7 @@ PewterGymSignText:
 PewterMuseumSignText:
 	text "お知らせがはってある…"
 
-	para "ニビかがくはくぶつかん"
+	para "ニビかがく博物館"
 	line "ただいまこうじ中のため"
 	cont "おやすみです……"
 	done

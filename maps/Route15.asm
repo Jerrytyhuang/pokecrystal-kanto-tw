@@ -151,7 +151,7 @@ SchoolboyJohnnyBeatenText:
 	done
 
 SchoolboyJohnnyAfterBattleText:
-	text "歩き疲れたよ、"
+	text "あるきつかれたよ、"
 	line "ちょっと休みたい。"
 	done
 
@@ -171,9 +171,9 @@ SchoolboyBillyAfterBattleText:
 	done
 
 Route15SignText:
-	text "15ばんどうろ"
+	text "15ばん道路"
 
-	para "セキチク—シオン"
+	para "セキチクーシオン"
 	done
 
 Route15_MapEvents:

@@ -453,7 +453,7 @@ SupernerdTeruAfterBattleText:
 	done
 
 PokemaniacIssacSeenText:
-	text "散髪したばかりの"
+	text "さんぱつしたばかりの"
 	line "！"
 	para "ポケモンがどれだけ"
 	line "強いか見せてやる！"
@@ -464,13 +464,13 @@ PokemaniacIssacBeatenText:
 	done
 
 PokemaniacIssacAfterBattleText:
-	text "ポケモンを散髪して"
+	text "ポケモンをさんぱつして"
 	line "あげるとすごく"
 	cont "。"
 	done
 
 PokemaniacDonaldSeenText:
-	text "珍しいポケモンを"
+	text "めずらしいポケモンを"
 	line "持ってるみたいだな"
 	cont "見せてくれよ！"
 	done
@@ -481,11 +481,11 @@ PokemaniacDonaldBeatenText:
 	done
 
 PokemaniacDonaldAfterBattleText:
-	text "図鑑を集めてるのか？"
+	text "ずかんを集めてるのか？"
 	line "いい情報をやろう。"
 	para "33番道路の登山男"
 	line "アンソニーはいいやつ"
-	cont "珍しいポケモンを見たら"
+	cont "めずらしいポケモンを見たら"
 	cont "電話で教えてくれる。"
 	done
 
@@ -494,22 +494,22 @@ GoldenrodUndergroundTheDoorsLockedText:
 	done
 
 GoldenrodUndergroundTheDoorIsOpenText:
-	text "扉が開いた。"
+	text "とびらが開いた。"
 	done
 
 GoldenrodUndergroundBasementKeyOpenedDoorText:
-	text "地下の鍵で"
-	line "扉を開けた。"
+	text "地下のかぎで"
+	line "とびらを開けた。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
 	text "いらっしゃいませ！"
 	para "ここはポケモンサロン"
-	para "散髪兄弟のうち"
-	line "腕のいい兄の方だよ。"
+	para "さんぱつ兄弟のうち"
+	line "うでのいい兄の方だよ。"
 	para "500円でポケモンを"
 	line "きれいに整えるよ"
-	cont "やってみるかい？"
+	cont "やって見るかい？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAskWhichMonText:
@@ -536,15 +536,15 @@ GoldenrodUndergroundOlderHaircutBrotherYoullNeedMoreMoneyText:
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
-	text "1日に1匹だけなんだ。"
-	line "きょうはもう"
+	text "1日に1ひきだけなんだ。"
+	line "今日はもう"
 	cont "店じまいだよ。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
 	text "ポケモンサロンへ"
 	line "！"
-	para "散髪兄弟のうち"
+	para "さんぱつ兄弟のうち"
 	line "料金が安い方の"
 	cont "弟の方だよ。"
 	para "300円でポケモンを"
@@ -577,8 +577,8 @@ GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:
-	text "1日に1匹だけなんだ。"
-	line "ごめんよ きょうは"
+	text "1日に1ひきだけなんだ。"
+	line "ごめんよ 今日は"
 	cont "もう終わりだ。"
 	done
 
@@ -602,7 +602,7 @@ HaircutBrosText_MuchHappier:
 	done
 
 GoldenrodUndergroundWeAreNotOpenTodayText:
-	text "きょうはお休みだよ。"
+	text "今日はお休みだよ。"
 	done
 
 GoldenrodUndergroundNoEntryText:

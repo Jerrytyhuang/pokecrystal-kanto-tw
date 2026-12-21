@@ -14,10 +14,10 @@ GuideGentsHouseBookshelf:
 
 GuideGentsHouseGuideGentText:
 	text "わしが若いころは"
-	line "なかなか腕の立つ"
+	line "なかなかうでの立つ"
 	cont "トレーナーじゃった！"
 	para "ひとこと助言じゃ:"
-	line "たくさん捕まえること"
+	line "たくさんつかまえること"
 	para "そしてどの子も"
 	line "可愛がることじゃ！"
 	done

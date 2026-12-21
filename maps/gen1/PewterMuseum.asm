@@ -139,9 +139,9 @@ PewterMuseum1FGentlemanText:
 
 PewterMuseum1FAmberScientistText:
 	text "シーッ！このコハク"
-	line "ポケモンのＤＮＡが"
+	line "ポケモンのディーエヌエーが"
 	cont "入ってると思うんだ！"
-	para "でも同僚はだれも"
+	para "でもどうりょうはだれも"
 	line "相手にしないんだ……"
 	para "よし！"
 	line "これを持っていきな！"
@@ -151,16 +151,16 @@ PewterMuseum1FAmberScientistText:
 
 PewterMuseum1FGotOldAmberText:
 	text "<PLAYER>は"
-	line "ひみつのコハクを得た"
+	line "秘密のコハクを得た"
 	done
 
 PewterMuseum1FAmberScientistAfterText:
 	text "シーッ！コハクのこと"
-	line "内緒だぞ！"
+	line "ないしょだぞ！"
 	done
 
 PewterMuseum1FScientist3Text:
-	text "当館自慢の"
+	text "当館じまんの"
 	line "貴重な古代ポケモン"
 	cont "化石が2つあります！"
 	done
@@ -176,12 +176,12 @@ PewterMuseum1FFossil2Text:
 	done
 
 PewterMuseum1FAmberText:
-	text "コハクは透き通って"
-	line "金色に輝いている！"
+	text "コハクはすきとおって"
+	line "金色にかがやいている！"
 	done
 
 PewterMuseum1FAmberTakenText:
-	text "ひみつのコハクは"
+	text "秘密のコハクは"
 	line "もう手に入れた。"
 	done
 
@@ -259,20 +259,20 @@ PewterMuseum2FGrampsText:
 
 PewterMuseum2FScientistText:
 	text "ただいま宇宙展を"
-	line "開催中だよ。"
+	line "かいさい中だよ。"
 	done
 
 PewterMuseum2FTeacherText:
 	text "ピカチュウほしい！"
 	line "かわいいもん！"
 	para "パパにお願いして"
-	line "捕まえてもらうの！"
+	line "つかまえてもらうの！"
 	done
 
 PewterMuseum2FPokefanMText:
 	text "わかった、そのうち"
 	line "ピカチュウを"
-	cont "捕まえてやるよ！"
+	cont "つかまえてやるよ！"
 	done
 
 PewterMuseum2FShuttleText:
@@ -282,7 +282,7 @@ PewterMuseum2FShuttleText:
 PewterMuseum2FMoonStoneText:
 	text "お月見山に落ちた"
 	line "いんせき。"
-	para "（月の石？）"
+	para "「月の石？」"
 	done
 
 PewterMuseum2F_MapEvents:

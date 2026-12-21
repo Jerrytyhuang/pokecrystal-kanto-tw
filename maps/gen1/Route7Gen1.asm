@@ -12,7 +12,7 @@ Route7G1UndergroundSign:
 
 Route7G1UndergroundSignText:
 	text "ちかつうろ"
-	line "タマムシ－シオン"
+	line "タマムシーシオン"
 	done
 Route7Gen1_MapEvents:
 	db 0, 0 ; filler

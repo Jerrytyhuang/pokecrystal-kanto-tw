@@ -30,6 +30,10 @@ ReadTrainerParty:
 	dec a
 	ld c, a
 	ld b, 0
+	ld hl, TrainerGroupBanks
+	add hl, bc
+	ld a, [hl]
+	ld [wTrainerDataBank], a
 	ld hl, TrainerGroups
 	add hl, bc
 	add hl, bc
@@ -43,18 +47,18 @@ ReadTrainerParty:
 	dec b
 	jr z, .got_trainer
 .loop
-	ld a, [hli]
+	call GetTrainerByte
 	cp -1
 	jr nz, .loop
 	jr .skip_trainer
 .got_trainer
 
 .skip_name
-	ld a, [hli]
+	call GetTrainerByte
 	cp '@'
 	jr nz, .skip_name
 
-	ld a, [hli]
+	call GetTrainerByte
 	ld c, a
 	ld b, 0
 	ld d, h
@@ -94,12 +98,12 @@ TrainerType1:
 	ld h, d
 	ld l, e
 .loop
-	ld a, [hli]
+	call GetTrainerByte
 	cp $ff
 	ret z
 
 	ld [wCurPartyLevel], a
-	ld a, [hli]
+	call GetTrainerByte
 	ld [wCurPartySpecies], a
 	ld a, OTPARTYMON
 	ld [wMonType], a
@@ -113,12 +117,12 @@ TrainerType2:
 	ld h, d
 	ld l, e
 .loop
-	ld a, [hli]
+	call GetTrainerByte
 	cp $ff
 	ret z
 
 	ld [wCurPartyLevel], a
-	ld a, [hli]
+	call GetTrainerByte
 	ld [wCurPartySpecies], a
 	ld a, OTPARTYMON
 	ld [wMonType], a
@@ -136,7 +140,7 @@ TrainerType2:
 
 	ld b, NUM_MOVES
 .copy_moves
-	ld a, [hli]
+	call GetTrainerByte
 	ld [de], a
 	inc de
 	dec b
@@ -189,12 +193,12 @@ TrainerType3:
 	ld h, d
 	ld l, e
 .loop
-	ld a, [hli]
+	call GetTrainerByte
 	cp $ff
 	ret z
 
 	ld [wCurPartyLevel], a
-	ld a, [hli]
+	call GetTrainerByte
 	ld [wCurPartySpecies], a
 	ld a, OTPARTYMON
 	ld [wMonType], a
@@ -208,7 +212,7 @@ TrainerType3:
 	ld d, h
 	ld e, l
 	pop hl
-	ld a, [hli]
+	call GetTrainerByte
 	ld [de], a
 	jr .loop
 
@@ -217,12 +221,12 @@ TrainerType4:
 	ld h, d
 	ld l, e
 .loop
-	ld a, [hli]
+	call GetTrainerByte
 	cp $ff
 	ret z
 
 	ld [wCurPartyLevel], a
-	ld a, [hli]
+	call GetTrainerByte
 	ld [wCurPartySpecies], a
 
 	ld a, OTPARTYMON
@@ -239,7 +243,7 @@ TrainerType4:
 	ld e, l
 	pop hl
 
-	ld a, [hli]
+	call GetTrainerByte
 	ld [de], a
 
 	push hl
@@ -254,7 +258,7 @@ TrainerType4:
 
 	ld b, NUM_MOVES
 .copy_moves
-	ld a, [hli]
+	call GetTrainerByte
 	ld [de], a
 	inc de
 	dec b
@@ -301,7 +305,7 @@ TrainerType4:
 .copied_pp
 
 	pop hl
-	jr .loop
+	jp .loop
 
 ComputeTrainerReward:
 	ld hl, hProduct
@@ -356,6 +360,10 @@ GetTrainerName::
 	dec c
 	push bc
 	ld b, 0
+	ld hl, TrainerGroupBanks
+	add hl, bc
+	ld a, [hl]
+	ld [wTrainerDataBank], a
 	ld hl, TrainerGroups
 	add hl, bc
 	add hl, bc
@@ -366,13 +374,22 @@ GetTrainerName::
 
 .loop
 	dec b
-	jr z, CopyTrainerName
+	jr z, CopyTrainerNameFar
 
 .skip
-	ld a, [hli]
+	call GetTrainerByte
 	cp $ff
 	jr nz, .skip
 	jr .loop
+
+CopyTrainerNameFar:
+	ld de, wStringBuffer1
+	push de
+	ld bc, NAME_LENGTH
+	ld a, [wTrainerDataBank]
+	call FarCopyBytes
+	pop de
+	ret
 
 CopyTrainerName:
 	ld de, wStringBuffer1
@@ -380,6 +397,12 @@ CopyTrainerName:
 	ld bc, NAME_LENGTH
 	call CopyBytes
 	pop de
+	ret
+
+GetTrainerByte:
+	ld a, [wTrainerDataBank]
+	call GetFarByte
+	inc hl
 	ret
 
 IncompleteCopyNameFunction: ; unreferenced

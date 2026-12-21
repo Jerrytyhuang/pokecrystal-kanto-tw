@@ -21,22 +21,22 @@ BlackthornMartBlackBeltScript:
 	jumptextfaceplayer BlackthornMartBlackBeltText
 
 BlackthornMartCooltrainerMText:
-	text "げんきのかたまりは"
+	text "元気のかたまりは"
 	line "ショップにはないけど"
 	cont "ひんしのポケモンを"
-	cont "ぜんかいふくするぞ。"
+	cont "ぜん回復するぞ。"
 
 	para "ただしワザの"
-	line "ＰＰはかいふく"
+	line "ピーピーは回復"
 	cont "できないからな。"
 	done
 
 BlackthornMartBlackBeltText:
 	text "ゴールドスプレーは"
-	line "よわいポケモンが"
+	line "弱いポケモンが"
 
 	para "よってくるのをふせぐ"
-	line "いちばんながくきくぞ"
+	line "一番ながく聞くぞ"
 	done
 
 BlackthornMart_MapEvents:

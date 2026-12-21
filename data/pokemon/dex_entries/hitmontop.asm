@@ -2,7 +2,7 @@
 	dw 14, 480 ; height (dm), weight (hg)
 
 	db   "さかだちのしせいで"
-	next "あいてのタイミングを"
+	next "相手のタイミングを"
 	next "くるわせて"
 
 	page "そのままかれいな"

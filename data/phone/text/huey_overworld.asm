@@ -1,26 +1,26 @@
 HueyAskNumber1Text:
-	text "すげえ！ まけるのは"
+	text "すげえ！ 負けるのは"
 	line "ひさしぶり だぜ！"
 
-	para "なあ、でんわばんごう"
-	line "おしえて くれよ。"
+	para "なあ、電話番号"
+	line "教えて くれよ。"
 
-	para "たのしい しょうぶだ、"
+	para "楽しい 勝負だ、"
 	line "つよく なったら"
-	cont "でんわ するぜ！"
+	cont "電話 するぜ！"
 	done
 
 HueyAskNumber2Text:
-	text "なあ、でんわばんごう"
-	line "おしえて くれよ。"
+	text "なあ、電話番号"
+	line "教えて くれよ。"
 
-	para "たのしい しょうぶだ、"
+	para "楽しい 勝負だ、"
 	line "つよく なったら"
-	cont "でんわ するぜ！"
+	cont "電話 するぜ！"
 	done
 
 HueyNumberAcceptedText:
-	text "またしょうぶしような。"
+	text "また勝負しような。"
 	line "！"
 	done
 
@@ -30,7 +30,7 @@ HueyNumberDeclinedText:
 	done
 
 HueyPhoneFullText:
-	text "おい！ でんわちょうが"
+	text "おい！ 電話ちょうが"
 	line "いっぱい だぞ！"
 	done
 
@@ -47,18 +47,18 @@ HueyPackFullText:
 
 HueyRematchGiftText:
 	text "うわ！ やっぱり"
-	line "つよい なあ！"
+	line "強い なあ！"
 
 	para "<PLAYER>とは なんども"
 	line "たたかった けど"
 	cont "1かいも かてねえや。"
 	cont "。"
 
-	para "どうぐを たくさん"
+	para "道具を たくさん"
 	line "かって みたけど"
 	cont "だめ だったな…"
 
-	para "どうぐに たよっても"
+	para "道具に たよっても"
 	line "だめ なんだな。"
 
 	para "そうに ちがいねえ…"

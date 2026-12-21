@@ -38,7 +38,7 @@ SproutTower2FXAccuracy:
 
 SageNicoSeenText:
 	text "どんなにはげしく"
-	line "たたかっても"
+	line "戦っても"
 	cont "このとうは"
 	cont "びくともしない。"
 	done
@@ -51,7 +51,7 @@ SageNicoBeatenText:
 SageNicoAfterBattleText:
 	text "しなやかなはしらが"
 	line "このとうをまもり"
-	cont "じしんにもつよい。"
+	cont "じしんにも強い。"
 	done
 
 SageEdmondSeenText:
@@ -60,7 +60,7 @@ SageEdmondSeenText:
 	done
 
 SageEdmondBeatenText:
-	text "おお、よわいな！"
+	text "おお、弱いな！"
 	done
 
 SageEdmondAfterBattleText:

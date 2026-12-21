@@ -187,7 +187,7 @@ TrainerMtMoonB2FRocket1BeatenText:
 
 TrainerMtMoonB2FRocket1AfterText:
 	text "くそっ！仲間が"
-	line "黙ってねえぞ！"
+	line "だまってねえぞ！"
 	done
 
 TrainerMtMoonB2FRocket2SeenText:
@@ -221,7 +221,7 @@ TrainerMtMoonB2FRocket3AfterText:
 MtMoonB2FBothMineText:
 	text "おい、待てよ！"
 	para "この化石はおれが先に"
-	line "見つけた！どっちも俺"
+	line "見つけた！どっちもおれ"
 	done
 
 MtMoonB2FShareText:
@@ -272,7 +272,7 @@ MtMoonB2FStopRightThereText:
 MtMoonB2FFossilIsRocketsText:
 	text "その化石はロケット団"
 	line "のものだ！"
-	para "おとなしく渡すか、"
+	para "大人しくわたすか、"
 	line "勝負するか選べ！"
 	done
 
@@ -281,8 +281,8 @@ MtMoonB2FBratBeatUsText:
 	done
 
 MtMoonB2FBlastOffText:
-	text "またやな感じ〜っ！！"
-	line "（ブッ飛んだ！）"
+	text "またやな感じーっ！！"
+	line "「ブッ飛んだ！」"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

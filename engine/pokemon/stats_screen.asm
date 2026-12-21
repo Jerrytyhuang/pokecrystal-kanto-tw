@@ -21,7 +21,6 @@ BattleStatsScreenInit:
 	jr _MobileStatsScreenInit
 
 StatsScreenInit:
-	call TWEnableAltRing
 	ld hl, StatsScreenMain
 	jr StatsScreenInit_gotaddress
 
@@ -133,23 +132,11 @@ StatsScreen_WaitAnim:
 .try_anim
 	farcall SetUpPokeAnim
 	jr nc, .finish
-	farcall TW_StatsAnimRelease ; the pic animation is over: its VRAM tiles are free again
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_EGG, [hl]
 .finish
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_MON, [hl]
-	; Kanto TW: glyph cells carry a VRAM-bank attribute (alt ring), so a freshly drawn
-	; page needs the attribute map sent too, not only the tile ids
-	ld a, [wTWAttrDirty]
-	and a
-	jr z, .tiles_only
-	xor a
-	ld [wTWAttrDirty], a
-	farcall HDMATransferAttrmapAndTilemapToWRAMBank3
-	ret
-
-.tiles_only
 	farcall HDMATransferTilemapToWRAMBank3
 	ret
 
@@ -166,7 +153,6 @@ StatsScreen_Exit:
 	ret
 
 MonStatsInit:
-	farcall TW_StatsAnimReserve
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_EGG, [hl]
 	call ClearBGPalettes
@@ -189,7 +175,6 @@ MonStatsInit:
 	ret
 
 EggStatsInit:
-	farcall TW_StatsAnimReserve
 	call EggStatsScreen
 	ld a, [wJumptableIndex]
 	inc a
@@ -248,7 +233,7 @@ if DEF(_DEBUG)
 	jp StatsScreen_JoypadAction
 
 .HatchSoonString:
-	db "▶もうすぐ生まれる！@"
+	db "▶もうすぐ うまれる！@"
 endc
 
 StatsScreen_LoadPage:
@@ -453,11 +438,11 @@ StatsScreen_InitUpperHalf:
 	ld hl, .NicknamePointers
 	call GetNicknamePointer
 	call CopyNickname
-	hlcoord 8, 1
+	hlcoord 8, 2
 	call PlaceString
 	hlcoord 18, 0
 	call .PlaceGenderChar
-	hlcoord 9, 3
+	hlcoord 9, 4
 	ld a, '/'
 	ld [hli], a
 	ld a, [wBaseDexNo]
@@ -577,8 +562,6 @@ StatsScreen_LoadGFX:
 	ld c, a
 	farcall LoadStatsScreenPals
 	call DelayFrame
-	ld a, 1
-	ld [wTWAttrDirty], a ; the page just drawn: send its attributes too
 	ld hl, wStatsScreenFlags
 	set STATS_SCREEN_ANIMATE_MON, [hl]
 	ret
@@ -606,7 +589,7 @@ LoadPinkPage:
 	hlcoord 8, 9
 	ld [hl], $41 ; right HP/exp bar end cap
 	ld de, .Status_Type
-	hlcoord 0, 11
+	hlcoord 0, 12
 	call PlaceString
 	ld a, [wTempMonPokerusStatus]
 	ld b, a
@@ -621,7 +604,7 @@ LoadPinkPage:
 	ld a, [wMonType]
 	cp BOXMON
 	jr z, .StatusOK
-	hlcoord 5, 11
+	hlcoord 6, 13
 	push hl
 	ld de, wTempMonStatus
 	predef PlaceStatusString
@@ -630,7 +613,7 @@ LoadPinkPage:
 	jr .StatusOK
 .HasPokerus:
 	ld de, .PkrsStr
-	hlcoord 5, 11
+	hlcoord 1, 13
 	call PlaceString
 	jr .done_status
 .StatusOK:
@@ -649,7 +632,7 @@ LoadPinkPage:
 	dec b
 	jr nz, .vertical_divider
 	ld de, .ExpPointStr
-	hlcoord 10, 8
+	hlcoord 10, 9
 	call PlaceString
 	hlcoord 17, 14
 	call .PrintNextLevel
@@ -663,7 +646,7 @@ LoadPinkPage:
 	ld de, wExpToNextLevel
 	call PrintNum
 	ld de, .LevelUpStr
-	hlcoord 10, 11
+	hlcoord 10, 12
 	call PlaceString
 	ld de, .ToStr
 	hlcoord 14, 14
@@ -727,16 +710,16 @@ LoadPinkPage:
 	next "タイプ/@"
 
 .OK_str:
-	db "正常@"
+	db "ふつう@"
 
 .ExpPointStr:
 	db "経験値@"
 
 .LevelUpStr:
-	db "あと@"
+	db "つぎのレベル@"
 
 .ToStr:
-	db "で@"
+	db "あと@"
 
 .PkrsStr:
 	db "ポケルス@"
@@ -746,15 +729,8 @@ LoadGreenPage:
 	hlcoord 0, 8
 	call PlaceString
 	call .GetItemName
-	hlcoord 5, 8
-	ld a, [wTempMonItem]
-	and a
-	jr nz, .item_name
-	call PlaceString ; "---" lives in this ROM bank
-	jr .item_done
-.item_name
-	place_string_sq ; (name is in WRAM)
-.item_done
+	hlcoord 8, 8
+	call PlaceString
 	ld de, .Move
 	hlcoord 0, 10
 	call PlaceString
@@ -762,11 +738,11 @@ LoadGreenPage:
 	ld de, wListMoves_MoveIndicesBuffer
 	ld bc, NUM_MOVES
 	call CopyBytes
-	hlcoord 5, 10
+	hlcoord 8, 10
 	ld a, SCREEN_WIDTH * 2
 	ld [wListMovesLineSpacing], a
 	predef ListMoves
-	hlcoord 13, 11
+	hlcoord 12, 11
 	ld a, SCREEN_WIDTH * 2
 	ld [wListMovesLineSpacing], a
 	predef ListMovePP
@@ -785,7 +761,7 @@ LoadGreenPage:
 	ret
 
 .Item:
-	db "道具@"
+	db "持ち物@"
 
 .ThreeDashes:
 	db "---@"
@@ -824,7 +800,7 @@ LoadBluePage:
 	call GetNicknamePointer
 	call CopyNickname
 	farcall CorrectNickErrors
-	hlcoord 2, 14
+	hlcoord 2, 13
 	call PlaceString
 	ld a, [wTempMonCaughtGender]
 	and a
@@ -836,7 +812,7 @@ LoadBluePage:
 	jr z, .got_gender
 	ld a, '♀'
 .got_gender
-	hlcoord 9, 14
+	hlcoord 9, 13
 	ld [hl], a
 .done
 	ret
@@ -848,7 +824,7 @@ LoadBluePage:
 	dw wBufferMonOT
 
 IDNoString:
-	db "<ID>№@"
+	db "<ID>@"
 
 OTString:
 	db "おや/@"
@@ -1047,7 +1023,7 @@ if DEF(_DEBUG)
 	jr .placed_push_start
 
 .PushStartString:
-	db "▶スタート@"
+	db "▶スタートをおしてね@"
 
 .placed_push_start
 endc
@@ -1085,23 +1061,23 @@ EggString:
 	db "タマゴ@"
 
 FiveQMarkString:
-	db "?????@"
+	db "？？？？？@"
 
 EggSoonString:
-	db   "中から音がする。"
-	next "もうすぐ生まれる！@"
+	db   "なかからおとがする。"
+	next "もうすぐうまれる！@"
 
 EggCloseString:
-	db   "ときどき動いている。"
-	next "もうすぐ生まれそう。@"
+	db   "ときどきうごいている。"
+	next "もうすぐうまれそう。@"
 
 EggMoreTimeString:
-	db   "何が入ってるかな？"
-	next "もう少しじかんがかかる。@"
+	db   "なんがはいってるかな？"
+	next "もうすこし時間がかかる。@"
 
 EggALotMoreTimeString:
-	db   "このタマゴが生まれる"
-	next "にはじかんがかかる。@"
+	db   "このタマゴがうまれる"
+	next "には時間がかかる。@"
 
 StatsScreen_AnimateEgg:
 	call StatsScreen_GetAnimationParam

@@ -69,7 +69,7 @@ Route7GateG1TryDrinkScript:
 
 
 Route7GateG1ParchedText:
-	text "いやあ こども！"
+	text "いやあ 子供！"
 	line "のどが かわいたよ！"
 	para "……"
 	line "え？ こののみもの"

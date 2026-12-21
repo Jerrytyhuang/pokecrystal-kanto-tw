@@ -153,7 +153,7 @@ TrainerSailorHuey:
 
 SailorHueySeenText:
 	text "うみの おとこは いつも"
-	line "あつい しょうぶを"
+	line "あつい 勝負を"
 	cont "もとめて いるぜ！"
 	done
 
@@ -163,10 +163,10 @@ SailorHueyBeatenText:
 	done
 
 SailorHueyUnusedText: ; unreferenced
-	text "すごい ちからだ！"
+	text "すごい 力だ！"
 	line "おれと いっしょに"
 
-	para "こうかい しないか？"
+	para "効果い しないか？"
 	done
 
 GentlemanAlfredSeenText:

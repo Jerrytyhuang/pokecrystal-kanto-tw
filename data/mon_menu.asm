@@ -12,9 +12,9 @@ DEF NUM_MONMENUVALUES EQU const_value - 1
 MonMenuOptionStrings:
 ; entries correspond to MONMENUVALUE_* constants
 	list_start MOVE_NAME_LENGTH - 2
-	li "つよさみる"
-	li "いれかえる"
-	li "もちもの"
+	li "つよさ見る"
+	li "いれ変える"
+	li "持ち物"
 	li "やめる"
 	li "わざ"
 	li "メール"

@@ -41,13 +41,13 @@ HikerJimBeatenText:
 	done
 
 HikerJimAfterBattleText:
-	text "花粉症でくしゃみが"
+	text "花粉しょうでくしゃみが"
 	line "止まらないんだ！"
 	cont "ハッ…ハクション！"
 	done
 
 PokefanmRobertSeenText:
-	text "君もポケモン"
+	text "きみもポケモン"
 	line "好きだろ？"
 
 	para "ぼくもさ！"
@@ -66,9 +66,9 @@ PokefanmRobertAfterBattleText:
 	done
 
 Route10SignText:
-	text "10ばんどうろ"
+	text "10ばん道路"
 
-	para "ハナダシティ　—"
+	para "ハナダシティ ー"
 	line "シオンタウン"
 	done
 

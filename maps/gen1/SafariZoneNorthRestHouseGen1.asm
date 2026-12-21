@@ -19,12 +19,12 @@ SafariNorthRestG1ScientistScriptText:
 	line "みんな持って"
 	cont "帰っていいよ。"
 	para "全部拾おうとすると"
-	line "じかんが足りないけどね"
+	line "時間が足りないけどね"
 	done
 
 SafariNorthRestG1SafariZoneWorkerScriptText:
 	text "サファリゾーンの"
-	line "いちばん奥へいきな。"
+	line "一番おくへいきな。"
 	cont "賞品がもらえるぜ！"
 	done
 

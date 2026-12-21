@@ -35,7 +35,7 @@ CeladonDeptStore4FElevatorButton:
 
 CeladonDeptStore4FSuperNerdText:
 	text "なみのりメールを"
-	line "彼女に買うんだ。"
+	line "かのじょに買うんだ。"
 	cont "。"
 	done
 
@@ -48,7 +48,7 @@ CeladonDeptStore4FDirectoryText:
 	text "プレゼントで"
 	line "気持ちを伝えよう！"
 
-	para "4F ワイズギフト"
+	para "4階 ワイズギフト"
 	done
 
 CeladonDeptStore4F_MapEvents:

@@ -350,7 +350,7 @@ Route23G1PassCascadeText:
 
 Route23G1SignText:
 	text "チャンピオンロード関所"
-	line "－ポケモンリーグ"
+	line "ーポケモンリーグ"
 	done
 Route23Gen1_MapEvents:
 	db 0, 0 ; filler

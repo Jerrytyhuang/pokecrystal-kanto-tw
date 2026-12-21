@@ -35,7 +35,7 @@ ToddBattleRematchText:
 	text "きみはいまきっと"
 	line "ずっとつよくなってるね"
 
-	para "しょうぶでそのちからを"
+	para "勝負でその力を"
 	line "みせてくれないかい？"
 	cont "たのしみにしてるよ！"
 
@@ -54,7 +54,7 @@ ToddDepartmentStoreBargainSaleText:
 	line "みんなのイベントだ！"
 
 	para "コガネデパートの"
-	line "バーゲンがはじまるよ！"
+	line "バーゲンが始まるよ！"
 
 	para "やすい！お得！"
 	line "コガネシティの"
@@ -79,7 +79,7 @@ ToddSavingUpForBargainSaleText:
 ToddLookingForwardToBattleText:
 	text "どこにいるんだい？"
 
-	para "はやくしょうぶしようよ"
+	para "はやく勝負しようよ"
 	line "！"
 
 	para "ボク、@"

@@ -81,7 +81,7 @@ MountMortarB1FKiyoIntroText:
 	line "しゅぎょうしている！"
 
 	para "そこのおまえ！"
-	line "わしとしょうぶせよ！"
+	line "わしと勝負せよ！"
 
 	para "せいあああーっ！"
 	done
@@ -114,8 +114,8 @@ MountMortarB1FKiyoGotTyrogueText:
 	text "バルキーはかくとう"
 	line "タイプのポケモンだ。"
 
-	para "もっとつよいポケモンに"
-	line "しんかするぞ。"
+	para "もっと強いポケモンに"
+	line "進化するぞ。"
 
 	para "これからもがんばって。"
 	line "わしもきたえなおすぞ。"

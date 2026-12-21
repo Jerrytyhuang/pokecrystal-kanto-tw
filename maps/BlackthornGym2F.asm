@@ -85,16 +85,16 @@ CooltrainermCodySeenText:
 	done
 
 CooltrainermCodyBeatenText:
-	text "くそっ！俺にも"
+	text "くそっ！おれにも"
 	line "ドラゴンがあれば！"
 	done
 
 CooltrainermCodyAfterBattleText:
-	text "竜使い一族の者は"
+	text "りゅうつかい一族の者は"
 	line "長老に認められて"
 
 	para "初めてドラゴンを"
-	line "扱うことが"
+	line "あ使うことが"
 	cont "許されるのだ。"
 	done
 
@@ -104,7 +104,7 @@ CooltrainerfFranSeenText:
 	cont "いかないわ！"
 
 	para "イブキ様がきっと"
-	line "激怒されるもの！"
+	line "げきどされるもの！"
 	done
 
 CooltrainerfFranBeatenText:
@@ -113,7 +113,7 @@ CooltrainerfFranBeatenText:
 
 CooltrainerfFranAfterBattleText:
 	text "まずい……イブキ様に"
-	line "怒られちゃうわ……"
+	line "おこられちゃうわ……"
 	done
 
 BlackthornGym2FBoulderFellText:

@@ -29,7 +29,7 @@ VFSouthGateGirlText:
 
 VFSouthGateTwinText:
 	text "新しいポケモンを"
-	line "捕まえるなら、"
+	line "つかまえるなら、"
 	cont "あちこち歩くことだ。"
 	para "トキワの森の外にも"
 	line "別のポケモンが"
@@ -72,17 +72,17 @@ VFNorthGateGrampsScript:
 	jumptextfaceplayer VFNorthGateGrampsText
 
 VFNorthGateSuperNerdText:
-	text "森や洞窟にしか"
+	text "森やどうくつにしか"
 	line "いないポケモンも多い"
 	para "いろいろ探せば"
 	line "いろんな種類に会える"
 	done
 
 VFNorthGateGrampsText:
-	text "道端の小さな木に"
+	text "みちばたの小さな木に"
 	line "気づいたかい？"
 	para "特別な技を使えば"
-	line "切り倒すことが"
+	line "きりたおすことが"
 	cont "できるんだぜ。"
 	done
 

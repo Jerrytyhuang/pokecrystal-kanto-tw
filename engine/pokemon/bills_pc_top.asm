@@ -61,41 +61,9 @@ _BillsPC:
 	rst JumpTable
 	pop bc
 	ld a, b
-	jr c, .cancel
-	; Kanto TW: the box screen reloaded VRAM over the glyph slots of the
-	; restored top menu; draw its glyphs afresh
-	push bc
-	call .RedrawAfterBoxScreen
-	pop bc
-	ld a, b
-	jr .loop
+	jr nc, .loop
 .cancel
 	call CloseWindow
-	ret
-
-.RedrawAfterBoxScreen:
-; Kanto TW: the box screen used the VRAM bank 1 glyph ring and reloaded
-; sprite tiles; start the top screen over like .LogIn did: ring layout reset,
-; no stale bank-1 attributes, frame and "什麼？" text drawn afresh.
-	farcall TW_DisableAltRing ; CloseSubmenu reloads the tileset on log-out
-	ld hl, wAttrmap
-	ld bc, SCREEN_AREA
-.attr_loop
-	res B_OAM_BANK1, [hl]
-	inc hl
-	dec bc
-	ld a, b
-	or c
-	jr nz, .attr_loop
-	call ClearPCItemScreen
-	ld hl, wOptions
-	ld a, [hl]
-	push af
-	set NO_TEXT_SCROLL, [hl]
-	ld hl, .PCWhatText
-	call PrintText
-	pop af
-	ld [wOptions], a
 	ret
 
 .MenuHeader:
@@ -112,11 +80,11 @@ _BillsPC:
 	dw .strings
 
 .strings
-	db "つれていく@"
-	db "あずける@"
-	db "ボックスかえる@"
-	db "せいりする@"
-	db "じゃあな！@"
+	db "WITHDRAW <PK><MN>@"
+	db "DEPOSIT <PK><MN>@"
+	db "CHANGE BOX@"
+	db "MOVE <PK><MN> W/O MAIL@"
+	db "SEE YA!@"
 
 .Jumptable:
 	dw BillsPC_WithdrawMenu

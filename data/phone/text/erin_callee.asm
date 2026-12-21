@@ -56,7 +56,7 @@ ErinGreetNiteText:
 
 ErinGenericText:
 	text "ポケモンしっかり"
-	line "そだててる？"
+	line "育ててる？"
 
 	para "ねえ、@"
 	text_ram wStringBuffer3

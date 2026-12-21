@@ -88,7 +88,7 @@ Route3Era1SuperNerdText:
 	done
 
 Route3Era1SignText:
-	text "3ばんどうろ"
+	text "3ばん道路"
 	line "このさき おつきみやま"
 	done
 
@@ -134,18 +134,18 @@ R3Lass1BeatenText:
 	done
 
 R3Lass1AfterText:
-	text "しょうぶが いやなら"
+	text "勝負が いやなら"
 	line "じっと みつめちゃ"
 	cont "ダメよ！"
 	done
 
 R3BugCatcher2SeenText:
 	text "トレーナーかい？"
-	line "しょうぶ しようぜ！"
+	line "勝負 しようぜ！"
 	done
 
 R3BugCatcher2BeatenText:
-	text "あたらしい ポケモンが"
+	text "新しい ポケモンが"
 	line "いれば かてたのにな！"
 	done
 
@@ -188,8 +188,8 @@ R3Youngster2AfterText:
 	done
 
 R3BugCatcher3SeenText:
-	text "あたらしい ポケモンと"
-	line "しょうぶ しようぜ！"
+	text "新しい ポケモンと"
+	line "勝負 しようぜ！"
 	done
 
 R3BugCatcher3BeatenText:
@@ -199,7 +199,7 @@ R3BugCatcher3BeatenText:
 
 R3BugCatcher3AfterText:
 	text "そだてた ポケモンは"
-	line "やせいより"
+	line "野生より"
 	cont "つよく なるんだぜ！"
 	done
 
@@ -213,7 +213,7 @@ R3Lass3BeatenText:
 	done
 
 R3Lass3AfterText:
-	text "4ばんどうろは"
+	text "4ばん道路は"
 	line "おつきみやまの ふもと"
 	done
 

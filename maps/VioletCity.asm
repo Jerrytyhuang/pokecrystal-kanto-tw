@@ -191,14 +191,14 @@ Text_VeryNiceIndeed:
 
 Text_FollowEarl:
 	text "そうですか？"
-	line "ならべんきょうですね！"
+	line "なら勉強ですね！"
 	cont "ついてきなさい！"
 	done
 
 Text_HereTeacherIAm:
 	text "ここ、せんせいは"
 	line "わたしです。"
-	cont "ここでべんきょうする"
+	cont "ここで勉強する"
 	cont "とてもいいですよ！"
 	done
 
@@ -222,7 +222,7 @@ VioletCityGrampsText:
 	text "キキョウジムの"
 	line "ハヤトは"
 	cont "すごいトレーナーさ！"
-	para "おとうさんのジムを"
+	para "お父さんのジムを"
 	line "ひきついで"
 	cont "がんばってるんだ。"
 	done
@@ -244,7 +244,7 @@ VioletCitySignText:
 VioletGymSignText:
 	text "キキョウ ポケモンジム"
 	line "リーダー ハヤト"
-	para "かれいなひこうポケモン"
+	para "かれいな飛行ポケモン"
 	line "のつかいて！"
 	done
 

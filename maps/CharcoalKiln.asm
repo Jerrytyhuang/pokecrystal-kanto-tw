@@ -81,7 +81,7 @@ CharcoalKilnBossText1:
 	para "もりの かみさまが"
 	line "おこって いるのかも"
 	cont "しれない なあ…"
-	para "わるい よかんだ。"
+	para "悪い よかんだ。"
 	line "いえの なかに"
 	cont "いたほうが いいぞ。"
 	done
@@ -97,9 +97,9 @@ CharcoalKilnBossText2:
 
 CharcoalKilnBossText3:
 	text "ロケットだんをおいはら"
-	line "った うえに、ひとりで"
+	line "った うえに、一人で"
 	cont "ウバメのもり へ？"
-	para "どきょうが あるな！"
+	para "ど今日が あるな！"
 	line "きにいった ぞ。"
 	cont "わしらと いっしょに"
 	cont "しゅぎょう するか。"
@@ -108,7 +108,7 @@ CharcoalKilnBossText3:
 CharcoalKilnApprenticeText1:
 	text "ヤドンは どこへ"
 	line "いった んだろう？"
-	para "どこかで あそんで"
+	para "どこかで 遊んで"
 	line "いるの かな？"
 	done
 

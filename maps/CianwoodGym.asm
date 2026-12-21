@@ -154,10 +154,10 @@ ChuckIntroText1:
 	line "たどり着いたな！"
 
 	para "先に言っておくが"
-	line "俺は強いぞ！"
+	line "おれは強いぞ！"
 
-	para "俺のポケモンは"
-	line "岩をも砕くぜ！"
+	para "おれのポケモンは"
+	line "岩をもくだくぜ！"
 
 	para "見ていろよ！"
 	done
@@ -170,7 +170,7 @@ ChuckIntroText2:
 	done
 
 ChuckIntroText3:
-	text "どうだ！驚いたか！"
+	text "どうだ！おどろいたか！"
 
 	para "なに？"
 	line "ポケモンに関係ない？"
@@ -181,7 +181,7 @@ ChuckIntroText3:
 
 ChuckLossText:
 	text "え？なんだって？"
-	line "俺が負けた？"
+	line "おれが負けた？"
 
 	para "やるじゃないか！"
 	line "お前はショックバッジ"
@@ -195,7 +195,7 @@ GetStormBadgeText:
 
 ChuckExplainBadgeText:
 	text "ショックバッジで"
-	line "交換したポケモンも"
+	line "効果んしたポケモンも"
 	cont "レベル70まで"
 	cont "言うことを聞くぞ。"
 
@@ -221,16 +221,16 @@ ChuckAfterText:
 	para "負けは負けだ。"
 	line "！"
 
-	para "今日から俺は"
+	para "今日からおれは"
 	line "1日24時間修行するぞ"
 	done
 
 BlackbeltYoshiSeenText:
-	text "俺とポケモンには"
-	line "堅い絆がある。"
+	text "おれとポケモンには"
+	line "かたいきずながある。"
 
-	para "この絆は絶対に"
-	line "砕けやしない！"
+	para "このきずなは絶対に"
+	line "くだけやしない！"
 	done
 
 BlackbeltYoshiBeatenText:
@@ -239,27 +239,27 @@ BlackbeltYoshiBeatenText:
 
 BlackbeltYoshiAfterText:
 	text "お前とポケモンにも"
-	line "強い絆があるよう"
+	line "強いきずながあるよう"
 	cont "だな！"
 	done
 
 BlackbeltLaoSeenText:
-	text "俺たち格闘家に"
-	line "恐れるものなし！"
+	text "おれたちかくとう家に"
+	line "おそれるものなし！"
 	done
 
 BlackbeltLaoBeatenText:
-	text "なんたる衝撃！"
+	text "なんたるしょうげき！"
 	done
 
 BlackbeltLaoAfterText:
 	text "かくとうタイプは"
-	line "エスパーが苦手だ……"
+	line "エスパーがにがてだ……"
 	done
 
 BlackbeltNobSeenText:
 	text "問答無用。"
-	line "拳で語り合おうぜ！"
+	line "こぶしで語り合おうぜ！"
 	done
 
 BlackbeltNobBeatenText:
@@ -272,18 +272,18 @@ BlackbeltNobAfterText:
 	done
 
 BlackbeltLungSeenText:
-	text "俺の鉄拳が"
-	line "お前を粉砕するぜ！"
+	text "おれのてっけんが"
+	line "お前をふんさいするぜ！"
 	done
 
 BlackbeltLungBeatenText:
-	text "逆に砕かれた！"
+	text "逆にくだかれた！"
 	done
 
 BlackbeltLungAfterText:
 	text "ポケモンも負けた…"
-	line "俺のプライドも"
-	cont "粉々だ……"
+	line "おれのプライドも"
+	cont "こなごなだ……"
 	done
 
 CianwoodGym_MapEvents:

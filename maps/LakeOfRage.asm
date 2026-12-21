@@ -279,7 +279,7 @@ LakeOfRageLanceRadioSignalText:
 	line "無理やり進化している。"
 
 	para "チョウジタウンからの"
-	line "怪しい電波が原因だ。"
+	line "あやしい電波が原因だ。"
 
 	para "チョウジで待つぞ。"
 	line "<PLAY_G>。"
@@ -306,13 +306,13 @@ LakeOfRageGotRedScaleText:
 	done
 
 LakeOfRageGrampsText:
-	text "ギャラドスが怒ってる！"
+	text "ギャラドスがおこってる！"
 
-	para "不吉な前ぶれだ！"
+	para "ふきつな前ぶれだ！"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
-	text "ふきつなまえぶれだ！"
+	text "ふきつ名前ぶれだ！"
 	line "ははっ！コイキングが"
 	done
 
@@ -340,9 +340,9 @@ FisherAndreSeenText:
 	done
 
 FisherAndreBeatenText:
-	text "しょうぶだ！"
+	text "勝負だ！"
 	line "つりはじょうずだが"
-	cont "ポケモンしょうぶは"
+	cont "ポケモン勝負は"
 	done
 
 FisherAndreAfterBattleText:
@@ -369,7 +369,7 @@ FisherRaymondAfterBattleText:
 CooltrainermAaronSeenText:
 	text "つれないんだ？"
 	line "トレーナーと目が合えば"
-	cont "しょうぶしなくては"
+	cont "勝負しなくては"
 
 	para "ならない。"
 	done
@@ -380,7 +380,7 @@ CooltrainermAaronBeatenText:
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "いいしょうぶだった。"
+	text "いい勝負だった。"
 	line "ポケモンもトレーナーも"
 	cont "たたかいをとおして"
 	done
@@ -394,7 +394,7 @@ CooltrainerfLoisSeenText:
 	para "にげたのか？"
 	line "むだあしだったのか？"
 
-	para "そういえば、しょうぶ"
+	para "そういえば、勝負"
 	line "しようぜ！"
 	done
 
@@ -403,7 +403,7 @@ CooltrainerfLoisBeatenText:
 	done
 
 CooltrainerfLoisAfterBattleText:
-	text "そういえばむかし"
+	text "そういえば昔"
 	line "ピンクのバタフリーを"
 	cont "みたことがあるぞ。"
 	done
@@ -411,13 +411,13 @@ CooltrainerfLoisAfterBattleText:
 MeetWesleyText:
 	text "ミズオ「やあ！"
 
-	para "きょうはすいようび。"
+	para "今日はすい曜日。"
 	line "水曜のミズオだよ！"
 	done
 
 WesleyGivesGiftText:
 	text "よろしくね。"
-	line "きねんにこれをどうぞ！"
+	line "記念にこれをどうぞ！"
 	done
 
 WesleyGaveGiftText:
@@ -427,10 +427,10 @@ WesleyGaveGiftText:
 	done
 
 WesleyWednesdayText:
-	text "ミズオ「ボクをみつけた"
+	text "ミズオ「ボクを見つけた"
 	line "なんて、もしかして"
 
-	para "ほかのきょうだいにも"
+	para "ほかの今日だいにも"
 	line "あったのかな。"
 
 	para "それともぐうぜんかな？"

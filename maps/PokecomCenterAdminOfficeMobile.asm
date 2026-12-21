@@ -55,7 +55,7 @@ PokecomCenterAdminOfficeMobileComputer1:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "<POKEMON>　つうしん　クラブ@" ; # COM CLUB
+	db "<POKEMON> 通信 クラブ@" ; # COM CLUB
 	db "モバイルセンター@" ; MOBILE CENTER
 	db "やめる@" ; QUIT
 
@@ -97,8 +97,8 @@ PokecomCenterAdminOfficeMobileComputer2:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "でんわ<WO>つかうとき@" ; Use phone
-	db "でんわ<GA>つながらないとき@" ; Don't use phone
+	db "電話<WO>使うとき@" ; Use phone
+	db "電話<GA>つながらないとき@" ; Don't use phone
 	db "やめる@" ; QUIT
 
 PokecomCenterAdminOfficeMobileComputer3:
@@ -107,9 +107,9 @@ PokecomCenterAdminOfficeMobileComputer3:
 PokecomCenterAdminOfficeMobileScientist1Text:
 	text "ポケセンとモバイルは"
 	line "とおくのひとや"
-	cont "しらないひととも"
+	cont "しらない人とも"
 
-	para "こうかんやたいせんが"
+	para "効果んや対戦が"
 	line "できるように"
 	cont "つくられたんだ。"
 	done
@@ -125,7 +125,7 @@ PokecomCenterAdminOfficeMobileScientist2Text:
 	done
 
 PokecomCenterAdminOfficeMobileScientist3Text:
-	text "むせんつうしんの"
+	text "むせん通信の"
 	line "しんぽのおかげで"
 	cont "こんなに大きな"
 	cont "しせつができたんだ。"
@@ -133,8 +133,8 @@ PokecomCenterAdminOfficeMobileScientist3Text:
 
 PokecomCenterAdminOfficeMobileComputer1Text:
 	text "モバイルアダプタを"
-	line "つかうときの"
-	cont "ちゅういがいっぱい……"
+	line "使うときの"
+	cont "注意がいっぱい……"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_PokeComClub:
@@ -144,18 +144,18 @@ PokecomCenterAdminOfficeMobileComputer1Text_PokeComClub:
 
 	para "そこでは"
 	line "モバイルアダプタで"
-	cont "とおくのともだちと"
+	cont "とおくの友達と"
 	cont "あそべるんだ。"
 
-	para "あいてとおなじ"
-	line "しゅるいのアダプタが"
+	para "相手とおなじ"
+	line "種類のアダプタが"
 	cont "ひつようだぞ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_MobileCenter:
 	text "トレードコーナーや"
 	line "ポケモンニュースは"
-	cont "モバイルにでんわだ。"
+	cont "モバイルに電話だ。"
 
 	para "つなぐまえに"
 	line "とうろくをすませて"
@@ -163,8 +163,8 @@ PokecomCenterAdminOfficeMobileComputer1Text_MobileCenter:
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text:
-	text "でんわせつぞくの"
-	line "ちゅういがかいてある…"
+	text "電話せつぞくの"
+	line "注意がかいてある…"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
@@ -172,10 +172,10 @@ PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 	line "しっかりつないでね。"
 	cont "。"
 
-	para "でんぱのいいばしょで"
-	line "つかってね。"
+	para "でんぱのいい場所で"
+	line "使ってね。"
 
-	para "つうしん中に"
+	para "通信中に"
 	line "きらないでね。"
 	done
 
@@ -188,7 +188,7 @@ PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
 	para "つながらないときは"
 	line "サポートへ"
 	cont "おといあわせいただくか"
-	cont "せつめいしょをみてね。"
+	cont "説明しょをみてね。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer3Text:
@@ -206,7 +206,7 @@ PokecomCenterAdminOfficeMobileComputer3Text:
 	cont "つながりました。"
 
 	para "これからもがんばり"
-	line "せかいじゅうのみんなが"
+	line "世界じゅうのみんなが"
 	cont "つながるひを"
 	cont "めざしましょう！"
 

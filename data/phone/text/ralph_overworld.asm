@@ -8,29 +8,29 @@ RalphAskNumber1Text:
 	para "わかものはこういうの"
 	line "がすきなんだろ？"
 
-	para "ばんごうをこうかん"
-	line "しないか？みつけたら"
-	cont "おしえてやるぞ。"
+	para "番号を効果ん"
+	line "しないか？見つけたら"
+	cont "教えてやるぞ。"
 	done
 
 RalphAskNumber2Text:
 	text "ん？めずらしいのが"
-	line "でたらでんわして"
+	line "でたら電話して"
 	cont "ほしいんだろ？"
 	done
 
 RalphNumberAcceptedText:
 	text "よし、めずらしいのを"
-	line "みつけたられんらく"
+	line "見つけたられんらく"
 
 	para "してやるからな。"
 	line "わすれないぞ！"
 	done
 
 RalphNumberDeclinedText:
-	text "おお……じぶんの"
-	line "こどもにもばんごう"
-	cont "おしえてもらえんのに…"
+	text "おお……自分の"
+	line "子供にも番号"
+	cont "教えてもらえんのに…"
 
 	para "いまどきのわかものは"
 	line "みんなこうなのか？"
@@ -47,6 +47,6 @@ RalphPhoneFullText:
 RalphRematchText:
 	text "よお、ぼうず！"
 
-	para "きょうはまけないぞ！"
+	para "今日はまけないぞ！"
 	line "いくぞ！"
 	done

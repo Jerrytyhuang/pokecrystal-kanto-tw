@@ -797,15 +797,15 @@ Pokecenter2FMovementData_ReceptionistStepsRightLooksLeft_2:
 	step_end
 
 Text_BattleReceptionistMobile:
-	text "つうしんケーブルと"
+	text "通信ケーブルと"
 	line "モバイルのどちらで"
-	cont "たいせんしますか？"
+	cont "対戦しますか？"
 	done
 
 Text_TradeReceptionistMobile:
-	text "つうしんケーブルと"
+	text "通信ケーブルと"
 	line "モバイルのどちらで"
-	cont "こうかんしますか？"
+	cont "効果んしますか？"
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
@@ -813,43 +813,43 @@ Text_ThisWayToMobileRoom: ; unreferenced
 	done
 
 Text_BattleReceptionistIntro:
-	text "つうしんコロシアムへ"
+	text "通信コロシアムへ"
 	line "ようこそ。"
 
-	para "こちらではおともだちと"
-	line "たいせんができます。"
+	para "こちらではお友達と"
+	line "対戦ができます。"
 
-	para "たいせんしますか？"
+	para "対戦しますか？"
 	done
 
 Text_TradeReceptionistIntro:
 	text "トレードセンターへ"
 	line "ようこそ。"
 
-	para "こちらではおともだちと"
-	line "こうかんができます。"
+	para "こちらではお友達と"
+	line "効果んができます。"
 
-	para "こうかんしますか？"
+	para "効果んしますか？"
 	done
 
 Text_TimeCapsuleReceptionistIntro:
 	text "タイムカプセルへ"
 	line "ようこそ。"
 
-	para "かこのせかいと"
-	line "こうかんができます。"
+	para "かこの世界と"
+	line "効果んができます。"
 
 	para "じくうをこえた"
-	line "こうかんをしますか？"
+	line "効果んをしますか？"
 	done
 
 YourFriendIsNotReadyText:
-	text "おともだちのじゅんびが"
+	text "お友達の準備が"
 	line "まだのようです。"
 	prompt
 
 Text_MustSaveGame:
-	text "つうしんのまえに"
+	text "通信のまえに"
 	line "レポートをかきます。"
 	done
 
@@ -858,10 +858,10 @@ Text_PleaseWait:
 	done
 
 Text_LinkTimedOut:
-	text "じかんがたちすぎたため"
+	text "時間がたちすぎたため"
 	line "せつぞくがきれました。"
 
-	para "おともだちとれんらくを"
+	para "お友達とれんらくを"
 	line "とってください。"
 	prompt
 
@@ -897,7 +897,7 @@ Text_PleaseEnter: ; unreferenced
 	prompt
 
 Text_RejectNewMon:
-	text "すみません——"
+	text "すみませんーー"
 	line "つれてはいれません。"
 	cont "@"
 	text_ram wStringBuffer1
@@ -908,7 +908,7 @@ Text_RejectMonWithNewMove:
 	text "わすれてきてください"
 	line "@"
 	text_ram wStringBuffer2
-	text "をおぼえた"
+	text "を覚えた"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
@@ -928,7 +928,7 @@ Text_TimeCapsuleClosed:
 	done
 
 Text_TradeRoomClosed:
-	text "調整中の交換マシン"
+	text "調整中の効果んマシン"
 	line "ただいま調整中"
 	done
 
@@ -955,7 +955,7 @@ Text_MysteryGiftDeliveryGuy_Outro:
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
-	text "あ、もちものが"
+	text "あ、持ち物が"
 	line "いっぱいのようですね。"
 
 	para "かくちのセンターで"
@@ -991,12 +991,12 @@ Text_BrokeStadiumRules:
 	line "タマゴはのぞきます。"
 
 	para "6ひきはすべて"
-	line "べつべつのしゅるいで"
+	line "べつべつの種類で"
 
-	para "おなじどうぐは"
+	para "おなじ道具は"
 	line "もたせられません。"
 
-	para "じゅんびができたら"
+	para "準備ができたら"
 	line "またおこしください。"
 	done
 

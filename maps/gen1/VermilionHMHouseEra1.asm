@@ -12,7 +12,7 @@ VermilionHMHouseG1GentlemanScript:
 
 VermilionHMHouseG1GentlemanScriptText:
 	text "ポケモンが 秘伝技を"
-	line "おぼえると"
+	line "覚えると"
 	cont "わすれさせる ことが"
 	cont "できないんじゃ。"
 	para "おぼえさせる まえに"

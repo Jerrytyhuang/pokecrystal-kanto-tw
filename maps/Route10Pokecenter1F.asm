@@ -35,7 +35,7 @@ Route10Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
 Route10Pokecenter1FGentlemanText:
-	text "洞窟の横に"
+	text "どうくつの横に"
 	line "ポケモンセンター？"
 
 	para "すごく便利だね！"
@@ -43,9 +43,9 @@ Route10Pokecenter1FGentlemanText:
 
 Route10Pokecenter1FGymGuideText:
 	text "発電所の所長が"
-	line "強い人を捜してる。"
+	line "強い人を探してる。"
 
-	para "何か盗まれたみたいで"
+	para "何かぬすまれたみたいで"
 	line "取り返したいらしい。"
 	done
 

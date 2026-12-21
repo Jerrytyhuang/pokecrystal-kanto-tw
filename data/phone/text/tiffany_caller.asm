@@ -11,7 +11,7 @@ TiffanyMonIsAdorableText:
 
 TiffanyDefeatedMonText:
 	text "ねえねえ、さっき"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "……"
@@ -29,23 +29,23 @@ TiffanyDefeatedMonText:
 
 TiffanyLostAMonText:
 	text "ねえねえ、さっき"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "……"
 
 	para "にあってピッピが"
-	line "おびえたからいそいで"
+	line "おびえ宝いそいで"
 	cont "にげだしたのよ！"
 
 	para "ピッピはちゃんと"
-	line "まもってあげたいの。"
+	line "守ってあげたいの。"
 	cont "。"
 	done
 
 TiffanyBattleRematchText:
 	text "びっくりするかもだけど"
-	line "しょうぶしてみない？"
+	line "勝負してみない？"
 	cont "どうかな？"
 
 	para "ピッピといっしょに"
@@ -77,7 +77,7 @@ TiffanyFoundItemText:
 	line "ピンクのリボンを"
 	cont "かったんだ。"
 
-	para "かいすぎちゃったから"
+	para "かいすぎちゃっ宝"
 	line "ひとつあげるね！"
 
 	para "@"

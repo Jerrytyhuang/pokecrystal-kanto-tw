@@ -317,16 +317,16 @@ HikerErikSeenText:
 	line "準備をしておけよ！"
 
 	para "ちゃんとポケモンを"
-	line "鍛えているか"
+	line "きたえているか"
 	cont "見てやろう！"
 	done
 
 HikerErikBeatenText:
-	text "おっ、俺の負けだ！"
+	text "おっ、おれの負けだ！"
 	done
 
 HikerErikAfterBattleText:
-	text "フスベの氷の抜け道で"
+	text "フスベの氷のぬけみちで"
 	line "もう一回修行し直し"
 	cont "てくるぜ。"
 	done
@@ -335,12 +335,12 @@ HikerMichaelSeenText:
 	text "よう！気合入ってるな"
 	line "でも知ってるか？"
 
-	para "気合なら俺が"
+	para "気合ならおれが"
 	line "一番だぜ！"
 	done
 
 HikerMichaelBeatenText:
-	text "俺のポケモンまだ"
+	text "おれのポケモンまだ"
 	line "気合が足りないな！"
 	done
 
@@ -355,7 +355,7 @@ HikerMichaelAfterBattleText:
 	done
 
 HikerParry3SeenText:
-	text "俺のポケモンは"
+	text "おれのポケモンは"
 	line "パワー満タンだぜ！"
 	done
 
@@ -366,21 +366,21 @@ HikerParry3BeatenText:
 
 HikerParryAfterBattleText:
 	text "頭を使うのは"
-	line "苦手なんだよな。"
+	line "にがてなんだよな。"
 
 	para "だから力で"
-	line "押し通るのさ！"
+	line "おしとおるのさ！"
 	done
 
 HikerTimothySeenText:
 	text "なぜ山に登るのか？"
 
-	para "そこに山があるからだ"
+	para "そこに山がある体"
 
 	para "なぜポケモンを"
 	line "育てるのか？"
 
-	para "そこにいるからだ！"
+	para "そこにいる体！"
 	line "！"
 	done
 
@@ -402,7 +402,7 @@ HikerParryGivesIronText:
 	para "その調子だぞ！"
 
 	para "そうだ、これを持って"
-	line "いきな。前に渡せな"
+	line "いきな。前にわたせな"
 	cont "かったお礼だ。"
 	done
 
@@ -422,13 +422,13 @@ BlackbeltKenjiAfterBattleText:
 	text "どうやら非常手段が"
 	line "必要なようだな。"
 
-	para "もっと山奥に籠って"
+	para "もっとやまおくにこもって"
 	line "修行してくるぞ。"
 	done
 
 BlackbeltKenjiMorningText:
 	text "昼飯の前に"
-	line "もうひと頑張りだ！"
+	line "もう人がんばりだ！"
 	cont "。"
 	done
 
@@ -455,7 +455,7 @@ CooltrainermRyanAfterBattleText:
 	text "大切に育てているのが"
 	line "よく分かるよ。"
 
-	para "その絆がいざという"
+	para "そのきずながいざという"
 	line "ときにきみを救って"
 	cont "くれるだろう。"
 	done
@@ -464,12 +464,12 @@ CooltrainerfKellySeenText:
 	text "きみの戦術は"
 	line "どんなものかな？"
 
-	para "ただ強い技を撃つのは"
-	line "愚かなことだぜ。"
+	para "ただ強い技をうつのは"
+	line "おろかなことだぜ。"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "よし、俺の負けだ。"
+	text "よし、おれの負けだ。"
 	done
 
 CooltrainerfKellyAfterBattleText:

@@ -109,8 +109,8 @@ RuinsOfAlphOmanyteChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphOmanyteChamberWallPatternLeftText:
-	text "壁に不思議な"
-	line "模様が浮かんだ…"
+	text "かべに不思議な"
+	line "模様がうかんだ…"
 	done
 
 RuinsOfAlphOmanyteChamberUnownText: ; unreferenced
@@ -118,12 +118,12 @@ RuinsOfAlphOmanyteChamberUnownText: ; unreferenced
 	done
 
 RuinsOfAlphOmanyteChamberWallPatternRightText:
-	text "壁に不思議な"
-	line "模様が浮かんだ…"
+	text "かべに不思議な"
+	line "模様がうかんだ…"
 	done
 
 RuinsOfAlphOmanyteChamberWallHoleText:
-	text "壁に大きな穴が！"
+	text "かべに大きな穴が！"
 	done
 
 RuinsOfAlphOmanyteChamberAncientReplicaText:
@@ -132,9 +132,9 @@ RuinsOfAlphOmanyteChamberAncientReplicaText:
 	done
 
 RuinsOfAlphOmanyteChamberDescriptionText:
-	text "10本の触手を"
+	text "10本のしょくしゅを"
 	line "くねらせて海を"
-	cont "漂っていたポケモン。"
+	cont "ただよっていたポケモン。"
 	done
 
 RuinsOfAlphOmanyteChamber_MapEvents:

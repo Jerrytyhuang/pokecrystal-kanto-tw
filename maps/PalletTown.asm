@@ -100,7 +100,7 @@ PalletTownOakWaitText:
 PalletTownOakCloseText:
 	text "オーキド「危なかった！"
 
-	para "くさむらにはやせいの"
+	para "草むらには野生の"
 	line "ポケモンがいるぞ！"
 	done
 
@@ -113,26 +113,26 @@ PalletTownOakCaughtText:
 	done
 
 PalletTownOakComeWithMeText:
-	text "オーキド「くさむらでは"
+	text "オーキド「草むらでは"
 	line "とびだしてくるぞ。"
 
-	para "みをまもるためにも"
+	para "みを守るためにも"
 	line "自分のポケモンがいる。"
 
 	para "そうだ！ついてこい！"
 	done
 
 PalletTownTeacherText:
-	text "わたしもそだててるわ。"
+	text "わたしも育ててるわ。"
 
 	para "つよくなれば"
-	line "まもってくれるわ。"
+	line "守ってくれるわ。"
 	done
 
 PalletTownFisherText:
 	text "科学の力ってすげー！"
 
-	para "パソコンにどうぐや"
+	para "パソコンに道具や"
 	line "ポケモンを預けられる。"
 	para "んだぜ。"
 	done

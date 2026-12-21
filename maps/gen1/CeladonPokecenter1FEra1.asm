@@ -17,7 +17,7 @@ CeladonPokecenterG1BeautyScript:
 
 CeladonPokecenterG1GentlemanScriptText:
 	text "ポケモンのふえが"
-	line "眠っているポケモンを"
+	line "ねむっているポケモンを"
 	cont "起こせるのは、"
 	para "人間には聞こえない"
 	line "特別な音色を"
@@ -28,7 +28,7 @@ CeladonPokecenterG1BeautyScriptText:
 	text "セキチクシティから"
 	line "来たんだが、"
 	para "サイクリングロードの"
-	line "上り坂は疲れたぜ！"
+	line "上り坂はつかれたぜ！"
 	done
 CeladonPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

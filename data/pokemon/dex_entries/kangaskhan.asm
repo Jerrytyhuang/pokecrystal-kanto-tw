@@ -2,7 +2,7 @@
 	dw 22, 800 ; height (dm), weight (hg)
 
 	db   "おなかのふくろにいる"
-	next "こどもをねている"
+	next "子供をねている"
 	next "あいだにつぶさない"
 
 	page "ようにするため"

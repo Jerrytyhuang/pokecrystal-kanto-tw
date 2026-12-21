@@ -53,7 +53,7 @@ Route4HiddenUltraBall:
 
 BirdKeeperHankSeenText:
 	text "そだてちゅうなんだ。"
-	line "しょうぶしないか？"
+	line "勝負しないか？"
 	done
 
 BirdKeeperHankBeatenText:

@@ -75,7 +75,7 @@ CatchTutorial::
 	ret
 
 .Dude:
-	db "アニキ@"
+	db "DUDE@"
 
 .AutoInput:
 	db NO_INPUT, $ff ; end

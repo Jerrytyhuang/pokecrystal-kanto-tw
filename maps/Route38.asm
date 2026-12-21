@@ -338,12 +338,12 @@ BirdKeeperTobyAfterBattleText:
 	done
 
 SchoolboyChad1SeenText:
-	text "きょうまなんだことを"
+	text "今日まなんだことを"
 	line "ためさせてくれ。"
 	done
 
 SchoolboyChad1BeatenText:
-	text "まだべんきょうぶそく"
+	text "まだ勉強ぶそく"
 	line "だったようだ。"
 	done
 
@@ -352,7 +352,7 @@ SchoolboyChadSoManyTestsText:
 	line "ポケモンをやるひまが"
 	cont "ないんだ。"
 
-	para "だからあそぶときは"
+	para "だから遊ぶときは"
 	line "しゅうちゅうするぞ。"
 	done
 
@@ -371,7 +371,7 @@ LassDana1BeatenText:
 
 LassDanaMoomooMilkText:
 	text "いいじょうほうを"
-	line "おしえてあげるわ！"
+	line "教えてあげるわ！"
 
 	para "モーモーぼくじょうの"
 	line "ミルクはおいしいのよ"
@@ -391,8 +391,8 @@ BeautyValerieBeatenText:
 	done
 
 BeautyValerieAfterBattleText:
-	text "ポケモンをみると"
-	line "きもちがおちつくのよ"
+	text "ポケモンを見ると"
+	line "気持ちがおちつくのよ"
 	cont "かいがいにもいったし"
 	done
 
@@ -403,19 +403,19 @@ SailorHarrySeenText:
 	done
 
 SailorHarryBeatenText:
-	text "せかいクラスだな！"
-	line "せかいじゅうのひとが"
+	text "世界クラスだな！"
+	line "世界じゅうの人が"
 	done
 
 SailorHarryAfterBattleText:
 	text "ポケモンとたのしく"
-	line "くらしているんだ。"
+	line "暮らしているんだ。"
 	cont "わたしたちきれいで"
 	cont "すてきでしょ？"
 	done
 
 BeautyOliviaSeenText:
-	text "まいにちモーモー"
+	text "毎日モーモー"
 	line "ミルクをのんでるの。"
 	done
 
@@ -425,28 +425,28 @@ BeautyOliviaBeatenText:
 	done
 
 BeautyOliviaAfterBattleText:
-	text "１ぽんずつしか"
+	text "1ぽんずつしか"
 	line "うってくれないのよね"
 
-	para "３８ばんどうろ"
-	line "アサギ－エンジュ"
+	para "38ばん道路"
+	line "アサギーエンジュ"
 	done
 
 Route38SignText:
 	text "おとくなけいじばん"
 
-	para "ポケモンがしんか"
+	para "ポケモンが進化"
 	done
 
 Route38TrainerTipsText:
 	text "しそうになったら"
 
 	para "とめられるぞ。"
-	line "しんかのとちゅうに"
-	cont "Ｂボタンをおすんだ。"
+	line "進化のとちゅうに"
+	cont "ビーボタンをおすんだ。"
 
 	para "ポケモンがおどろいて"
-	line "しんかをやめるぞ。"
+	line "進化をやめるぞ。"
 	cont "。"
 
 	para "おぼえておこう。"

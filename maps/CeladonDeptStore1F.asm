@@ -51,18 +51,18 @@ CeladonDeptStore1FTeacherText:
 	done
 
 CeladonDeptStore1FDirectoryText:
-	text "１Ｆ サービス"
+	text "1階 サービス"
 
-	para "２Ｆ トレーナー"
+	para "2階 トレーナー"
 
-	para "３Ｆ わざマシン"
-	line "    コーナー"
+	para "3階 わざマシン"
+	line " コーナー"
 
-	para "４Ｆ ワイズギフト"
+	para "4階 ワイズギフト"
 
-	para "５Ｆ ドラッグ"
+	para "5階 ドラッグ"
 
-	para "６Ｆ やねうえひろば"
+	para "6階 やねうえひろば"
 	done
 
 CeladonDeptStore1F_MapEvents:

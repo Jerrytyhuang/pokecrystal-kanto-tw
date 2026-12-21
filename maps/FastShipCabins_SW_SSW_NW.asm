@@ -117,12 +117,12 @@ FirebreatherLyleSeenText:
 	done
 
 FirebreatherLyleBeatenText:
-	text "しゅ……ひがちいさい"
+	text "しゅ……ひが小さい"
 	done
 
 FirebreatherLyleAfterBattleText:
 	text "うみの上だとほのおは"
-	line "よわいのかな。"
+	line "弱いのかな。"
 
 	para "かんけいない？"
 	line "ほんとか？"
@@ -135,7 +135,7 @@ BugCatcherKenSeenText:
 	done
 
 BugCatcherKenBeatenText:
-	text "わあ、つよいね！"
+	text "わあ、強いね！"
 	done
 
 BugCatcherKenAfterBattleText:
@@ -145,17 +145,17 @@ BugCatcherKenAfterBattleText:
 	done
 
 BeautyCassieSeenText:
-	text "なやみをわすれたい。"
-	line "しょうぶしよう！"
+	text "なやみを忘れたい。"
+	line "勝負しよう！"
 	done
 
 BeautyCassieBeatenText:
-	text "こころが泣いてる……"
+	text "心が泣いてる……"
 	done
 
 BeautyCassieAfterBattleText:
 	text "しつれんのたびには"
-	line "ふねがいちばんだわ。"
+	line "ふねが一番だわ。"
 
 	para "でもこうそくせんは"
 	line "はやすぎてかなしむ"
@@ -195,7 +195,7 @@ FastShipBedText1:
 
 FastShipBedText2:
 	text "ちょっとねよう……"
-	line "ああ、げんきいっぱい"
+	line "ああ、元気いっぱい"
 	done
 
 FastShipArrivedOlivineText:

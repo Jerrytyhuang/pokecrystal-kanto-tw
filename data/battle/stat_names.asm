@@ -8,5 +8,5 @@ StatNames:
 	li "とくぼう"
 	li "めいちゅう"
 	li "かいひ"
-	li "のうりょく" ; used for BattleCommand_Curse
+	li "能力" ; used for BattleCommand_Curse
 	assert_list_length NUM_LEVEL_STATS

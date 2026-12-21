@@ -21,7 +21,7 @@ Route31VioletGateOfficerText:
 
 Route31VioletGateCooltrainerFText:
 	text "とおくにきすぎた。"
-	line "うちへでんわしよう！"
+	line "うちへ電話しよう！"
 	done
 
 Route31VioletGate_MapEvents:

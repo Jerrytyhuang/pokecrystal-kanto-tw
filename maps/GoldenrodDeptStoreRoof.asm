@@ -99,7 +99,7 @@ GoldenrodDeptStoreRoofPokefanFText:
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "え？ おとなだって"
+	text "え？ 大人だって"
 	line "すきでも いいでしょ？"
 	para "ぬいぐるみ ぜんぶ"
 	line "あつめるんだ から！"
@@ -142,7 +142,7 @@ GoldenrodDeptStoreRoofBugCatcherText:
 	done
 
 Binoculars1Text:
-	text "ぼうえんきょう で"
+	text "ぼうえん今日 で"
 	line "とおくまで みえるぞ。"
 	para "いえが みえるかも…"
 	line "あの みどりの やねの"
@@ -151,10 +151,10 @@ Binoculars1Text:
 
 Binoculars2Text:
 	text "おい！ トレーナーが"
-	line "しょうぶ してるぞ！"
+	line "勝負 してるぞ！"
 	para "はっぱカッターを"
 	line "だした ぞ！"
-	para "みてたら しょうぶ"
+	para "みてたら 勝負"
 	line "したく なったよ！"
 	done
 

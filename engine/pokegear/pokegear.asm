@@ -113,7 +113,6 @@ PokeGear:
 
 Pokegear_LoadGFX:
 	call ClearVBank1
-	call TWEnableAltRing ; Kanto TW: full-screen UI, VRAM bank 1 $9000 is free for glyphs
 	ld hl, TownMapGFX
 	ld de, vTiles2
 	ld a, BANK(TownMapGFX)
@@ -321,7 +320,7 @@ InitPokegearTilemap:
 	ret
 
 .switch
-	db " 切替▶@"
+	db " SWITCH▶@"
 
 .Map:
 	ld a, [wPokegearMapPlayerIconLandmark]
@@ -1250,9 +1249,9 @@ PokegearPhoneContactSubmenu:
 .CallDeleteCancelStrings:
 	dwcoord 10, 6
 	db 3
-	db   "電話"
-	next "削除"
-	next "やめる"
+	db   "CALL"
+	next "DELETE"
+	next "CANCEL"
 	db   "@"
 
 .CallDeleteCancelJumptable:
@@ -1263,8 +1262,8 @@ PokegearPhoneContactSubmenu:
 .CallCancelStrings:
 	dwcoord 10, 8
 	db 2
-	db   "電話"
-	next "やめる"
+	db   "CALL"
+	next "CANCEL"
 	db   "@"
 
 .CallCancelJumptable:
@@ -1452,7 +1451,7 @@ LoadPokegearRadioChannelPointer: ; unreferenced
 
 RadioChannels:
 ; entries correspond to constants/radio_constants.asm
-; frequency value given here = 4 × ingame_frequency － 2
+; frequency value given here = 4 × ingame_frequency − 2
 	dbw 16, .PKMNTalkAndPokedexShow ; 04.5
 	dbw 28, .PokemonMusic           ; 07.5
 	dbw 32, .LuckyChannel           ; 08.5
@@ -1612,7 +1611,7 @@ LoadStation_BuenasPassword:
 	ld de, BuenasPasswordName
 	ret
 
-BuenasPasswordName:    db "アオイのあいことば@"
+BuenasPasswordName:    db "BUENA'S PASSWORD@"
 NotBuenasPasswordName: db "@"
 
 LoadStation_UnownRadio:
@@ -1745,15 +1744,15 @@ NoRadioName:
 	call Textbox
 	ret
 
-OaksPKMNTalkName:     db "オーキド博士の講座@"
-PokedexShowName:      db "ポケモン図鑑番組@"
-PokemonMusicName:     db "ポケモン音楽@"
-LuckyChannelName:     db "ラッキーチャンネル@"
+OaksPKMNTalkName:     db "OAK's <PK><MN> Talk@"
+PokedexShowName:      db "#DEX Show@"
+PokemonMusicName:     db "#MON Music@"
+LuckyChannelName:     db "Lucky Channel@"
 UnownStationName:     db "?????@"
 
-PlacesAndPeopleName:  db "街と人のうわさ@"
-LetsAllSingName:      db "みんなで歌おう！@"
-PokeFluteStationName: db "ポケモンのふえ@"
+PlacesAndPeopleName:  db "Places & People@"
+LetsAllSingName:      db "Let's All Sing!@"
+PokeFluteStationName: db "# FLUTE@"
 
 _TownMap:
 	ld hl, wOptions
@@ -2191,7 +2190,7 @@ TownMapBubble:
 	ret
 
 .Where:
-	db "どこへ行く？@"
+	db "Where?@"
 
 .Name:
 ; We need the map location of the default flypoint
@@ -2517,7 +2516,7 @@ Pokedex_GetArea:
 	ret
 
 .String_SNest:
-	db "の生息地@"
+	db "'s NEST@"
 
 .GetAndPlaceNest:
 	ld [wTownMapCursorLandmark], a

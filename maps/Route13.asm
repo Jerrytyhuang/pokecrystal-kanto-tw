@@ -102,12 +102,12 @@ PokefanmJoshuaBeatenText:
 
 PokefanmJoshuaAfterBattleText:
 	text "いろいろもってるけど"
-	line "ピカチュウがいちばん！"
+	line "ピカチュウが一番！"
 	done
 
 BirdKeeperPerrySeenText:
 	text "すばやさはとりポケモン"
-	line "のいちばんのとくちょう"
+	line "の一番のとくちょう"
 	done
 
 BirdKeeperPerryBeatenText:
@@ -156,7 +156,7 @@ Route13TrainerTipsText:
 	done
 
 Route13SignText:
-	text "13ばんどうろ"
+	text "13ばん道路"
 
 	para "きた ちんもくのはし"
 	done

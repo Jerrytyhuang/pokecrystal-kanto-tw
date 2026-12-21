@@ -57,12 +57,12 @@ Route12SuperRodG1WayOfLifeText:
 	text "つりとは"
 	line "いきかた なんだ！"
 	para "うみから かわまで"
-	line "大物を釣り上げろ！"
+	line "大物をつりあげろ！"
 	done
 
 Route12SuperRodG1NoText:
 	text "はあ…"
-	line "ほんとうに"
+	line "本当に"
 	cont "ざんねん だ…"
 	done
 

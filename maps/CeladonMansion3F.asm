@@ -86,14 +86,14 @@ GameFreakGameDesignerText:
 
 	para "ぼくはゲームデザイナー"
 
-	para "ずかんをかんせい"
+	para "ずかんを完成"
 	line "させるのはたいへんだが"
 	cont "あきらめないでね！"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
 	text "うわあ！すごい！"
-	line "ずかんかんせいだな！"
+	line "ずかん完成だな！"
 
 	para "おめでとう！"
 	done
@@ -120,7 +120,7 @@ GameFreakGraphicArtistPrintDiplomaText:
 	text "ぼくはグラフィッカー。"
 
 	para "おお、ずかんを"
-	line "かんせいさせたのかい？"
+	line "完成させたのかい？"
 
 	para "ひょうしょうじょうを"
 	line "いんさつしようか？"
@@ -141,7 +141,7 @@ GameFreakProgrammerText:
 	line "プログラマーさ。"
 
 	para "スロットマシンで"
-	line "あそんでみてよ！"
+	line "遊んでみてよ！"
 	done
 
 GameFreakCharacterDesignerText:
@@ -154,13 +154,13 @@ GameFreakCharacterDesignerText:
 	done
 
 CeladonMansion3FDevRoomSignText:
-	text "GAME FREAK"
+	text "ゲーム エフアールイーエーケー"
 	line "かいはつしつ"
 	done
 
 CeladonMansion3FDrawingText:
 	text "きれいにえがかれた"
-	line "おんなのこのえだ。"
+	line "女の子のえだ。"
 	done
 
 CeladonMansion3FGameProgramText:

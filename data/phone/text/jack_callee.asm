@@ -13,8 +13,8 @@ JackAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "<PLAY_G>、さいきん"
-	line "げんきにしてる？"
+	para "<PLAY_G>、最近"
+	line "元気にしてる？"
 	done
 
 JackAnswerPhoneNiteText:
@@ -32,7 +32,7 @@ JackGreetText:
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "げんきにしてるかい？"
+	line "元気にしてるかい？"
 	done
 
 JackGreetDayText:
@@ -42,7 +42,7 @@ JackGreetDayText:
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "いいてんきだよね？"
+	line "いい天気だよね？"
 	done
 
 JackGreetNiteText:
@@ -56,7 +56,7 @@ JackGreetNiteText:
 
 JackGenericText:
 	text "きみのポケモンは"
-	line "げんきにしてるかい？"
+	line "元気にしてるかい？"
 
 	para "ぼくの@"
 	text_ram wStringBuffer4

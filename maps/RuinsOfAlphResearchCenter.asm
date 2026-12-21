@@ -198,7 +198,7 @@ RuinsOfAlphResearchCenterModifiedDexText:
 	line "記録するオプション"
 	cont "をつけたのだ。"
 
-	para "捕まえた順番に"
+	para "つかまえた順番に"
 	line "記録されていくぞ。"
 	done
 
@@ -208,7 +208,7 @@ RuinsOfAlphResearchCenterDexUpgradedText:
 	done
 
 RuinsOfAlphResearchCenterScientist3Text:
-	text "捕まえたアンノーンが"
+	text "つかまえたアンノーンが"
 	line "記録されていく。"
 
 	para "全部で何種類いるか"
@@ -217,9 +217,9 @@ RuinsOfAlphResearchCenterScientist3Text:
 
 RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
 	text "アンノーンを全部"
-	line "捕まえたのか？"
+	line "つかまえたのか？"
 
-	para "すごい偉業だぞ！"
+	para "すごいいぎょうだぞ！"
 
 	para "このプリンターで"
 	line "アンノーンを印刷"
@@ -229,24 +229,24 @@ RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
 	done
 
 RuinsOfAlphResearchCenterScientist1Text:
-	text "この遺跡はおよそ"
+	text "このいせきはおよそ"
 	line "1500年前のものだ。"
 
-	para "誰が何のために"
+	para "だれが何のために"
 	line "建てたのかは今も"
-	cont "謎のままだ。"
+	cont "なぞのままだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotUnownDex:
-	text "遺跡に何種類の"
+	text "いせきに何種類の"
 	line "ポケモンがいるのかな"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
-	text "遺跡にポケモンが"
+	text "いせきにポケモンが"
 	line "現れたって？"
 
-	para "驚くべき発見だ！"
+	para "おどろくべき発見だ！"
 
 	para "さっそく調査して"
 	line "みなくては。"
@@ -254,7 +254,7 @@ RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
 	text "きみの協力のおかげで"
-	line "遺跡の調査が"
+	line "いせきの調査が"
 	cont "ずいぶん進んだぞ。"
 
 	para "ここはポケモンの"
@@ -263,18 +263,18 @@ RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
 	done
 
 RuinsOfAlphResearchCenterScientist2Text:
-	text "遺跡の壁には"
-	line "奇妙な模様がある。"
+	text "いせきのかべには"
+	line "きみょうな模様がある。"
 
-	para "きっとこれが謎を解く"
-	line "鍵なのだ。"
+	para "きっとこれがなぞを解く"
+	line "かぎなのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
-	text "遺跡で見た不思議な"
+	text "いせきで見た不思議な"
 	line "ポケモンか？"
 
-	para "壁の模様にそっくりな"
+	para "かべの模様にそっくりな"
 	line "姿をしてるのだ。"
 
 	para "うーむ……"
@@ -284,8 +284,8 @@ RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
 	done
 
 RuinsOfAlphResearchCenterUnusedText1: ; unreferenced
-	text "何かが遺跡に"
-	line "謎の模様を現せた"
+	text "何かがいせきに"
+	line "なぞの模様を現せた"
 	cont "と考えているのだ。"
 
 	para "今それを重点的に"
@@ -295,9 +295,9 @@ RuinsOfAlphResearchCenterUnusedText1: ; unreferenced
 RuinsOfAlphResearchCenterUnusedText2: ; unreferenced
 	text "私の研究によると……"
 
-	para "あの謎の模様は"
+	para "あのなぞの模様は"
 	line "ポケモンセンターが"
-	cont "建った頃に現れた。"
+	cont "建ったころに現れた。"
 
 	para "つまり電波が関係"
 	line "しているはずだ……"
@@ -307,18 +307,18 @@ RuinsOfAlphResearchCenterScientist2Text_GotAllUnown:
 	text "なぜ今になって"
 	line "古代の模様が？"
 
-	para "謎は深まるばかりだ…"
+	para "なぞは深まるばかりだ…"
 	done
 
 RuinsOfAlphResearchCenterComputerText:
-	text "アルフの遺跡"
+	text "アルフのいせき"
 
 	para "調査10年目"
 	done
 
 RuinsOfAlphResearchCenterComputerText_GotAllUnown:
-	text "謎のポケモン"
-	line "名：アンノーン"
+	text "なぞのポケモン"
+	line "名:アンノーン"
 
 	para "全{d:NUM_UNOWN}種を確認。"
 	done
@@ -340,8 +340,8 @@ RuinsOfAlphResearchCenterProfSilktreePhotoText:
 RuinsOfAlphResearchCenterAcademicBooksText:
 	text "学術書がたくさんある"
 
-	para "古代の遺跡……"
-	line "古代人の謎……"
+	para "古代のいせき……"
+	line "古代人のなぞ……"
 	done
 
 RuinsOfAlphResearchCenter_MapEvents:

@@ -149,7 +149,7 @@ Text_ClairIsOut:
 	line "ジムのうらのりゅうの"
 	cont "あなにいきました。"
 
-	para "いつ戻ってくるかは"
+	para "いつもどってくるかは"
 	line "わかりません。"
 	done
 
@@ -162,7 +162,7 @@ Text_ClairIsIn:
 	done
 
 Text_ClairIsBeaten:
-	text "イブキにかつたのか？"
+	text "イブキに勝つたのか？"
 
 	para "そりゃすごい！"
 
@@ -193,7 +193,7 @@ BlackBeltText_WeirdRadio:
 	done
 
 BlackBeltText_VoicesInMyHead:
-	text "うわっ！あたまの中に"
+	text "うわっ！頭の中に"
 	line "へんのこえがきこえる！"
 
 	para "あれ？ラジオを"
@@ -211,9 +211,9 @@ BlackthornYoungsterText:
 	done
 
 MeetSantosText:
-	text "サトシ：……"
+	text "サトシ:……"
 
-	para "きょうは土曜日……"
+	para "今日は土曜日……"
 
 	para "ぼくは土曜日の"
 	line "サトシ……"
@@ -224,7 +224,7 @@ SantosGivesGiftText:
 	done
 
 SantosGaveGiftText:
-	text "サトシ：……"
+	text "サトシ:……"
 
 	para "のろいのおふだ……"
 
@@ -236,7 +236,7 @@ SantosGaveGiftText:
 	done
 
 SantosSaturdayText:
-	text "サトシ：……"
+	text "サトシ:……"
 
 	para "つぎの土曜日に"
 	line "またあおう……"
@@ -246,15 +246,15 @@ SantosSaturdayText:
 	done
 
 SantosNotSaturdayText:
-	text "サトシ：きょうは"
+	text "サトシ:今日は"
 	line "土曜日じゃない……"
 	done
 
 BlackthornCooltrainerF2Text:
-	text "わあ、こおりのぬけみち"
+	text "わあ、氷のぬけみち"
 	line "からきたの？"
 
-	para "すごくつよい"
+	para "すごく強い"
 	line "トレーナーなんだね！"
 	done
 
@@ -266,7 +266,7 @@ BlackthornCitySignText:
 
 BlackthornGymSignText:
 	text "フスベシティジム"
-	line "リーダー：イブキ"
+	line "リーダー:イブキ"
 
 	para "せいなるドラゴン"
 	line "ポケモンのつかい手"

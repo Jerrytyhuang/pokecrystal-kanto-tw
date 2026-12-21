@@ -101,10 +101,10 @@ MoveTutorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FLAMETHROWER@"
-	db "THUNDERBOLT@"
-	db "ICE BEAM@"
-	db "CANCEL@"
+	db "エフエルエーエムイーティーエイチアールオーダブリューイーアール@"
+	db "ティーエイチユーエヌディーイーアールビーオーエルティー@"
+	db "アイシーイー ビーイーエーエム@"
+	db "シーエーエヌシーイーエル@"
 
 .Refused:
 	writetext GoldenrodCityMoveTutorAwwButTheyreAmazingText
@@ -283,7 +283,7 @@ GoldenrodCityMoveTutorWalkAroundPlayerThenEnterGameCornerMovement:
 
 GoldenrodCityPokefanMText:
 	text "ふるいラジオとうを"
-	line "とりこわしてあたらしい"
+	line "とりこわして新しい"
 	cont "のをたてたんだよ。"
 	done
 
@@ -301,7 +301,7 @@ GoldenrodCityCooltrainerF1Text:
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
 	text "あのくろいふくのひと、"
-	line "ほんとうにロケットだん"
+	line "本当にロケットだん"
 	cont "なんて信じられない！"
 	done
 
@@ -323,13 +323,13 @@ GoldenrodCityCooltrainerF2Text_GotRadioCard:
 GoldenrodCityYoungster2Text:
 	text "へへへ……"
 	para "デパートのちかで"
-	line "あそんでいたら"
+	line "遊んでいたら"
 	cont "おこられちゃった。"
 	done
 
 GoldenrodCityLassText:
 	text "あのいえのおじさんは"
-	line "ポケモンのなまえを"
+	line "ポケモンの名前を"
 	cont "うらなったり、かえて"
 	cont "くれたりするんだよ。"
 	done
@@ -354,7 +354,7 @@ GoldenrodCityRocket1Text:
 	done
 
 GoldenrodCityRocket2Text:
-	text "ラジオ塔のっとりは…"
+	text "ラジオとうのっとりは…"
 	para "なに？おまえには"
 	line "！"
 	done
@@ -365,7 +365,7 @@ GoldenrodCityRocket3Text:
 	done
 
 GoldenrodCityRocket4Text:
-	text "どうぐにすぎないさ！"
+	text "道具にすぎないさ！"
 	line "もうすぐオレたちの"
 	para "ゆめがかなう……"
 	line "長い戦いだったぜ……"
@@ -373,13 +373,13 @@ GoldenrodCityRocket4Text:
 
 GoldenrodCityRocket5Text:
 	text "おいガキ！ここは"
-	line "おまえのくるばしょじゃ"
+	line "おまえのくる場所じゃ"
 	cont "！"
 	done
 
 GoldenrodCityRocket6Text:
 	text "ない！かえりな！"
-	line "ロケットだんの怖さ"
+	line "ロケットだんのこわさ"
 	done
 
 GoldenrodCityStationSignText:
@@ -391,7 +391,7 @@ GoldenrodCityRadioTowerSignText:
 	done
 
 GoldenrodDeptStoreSignText:
-	text "コガネのラジオ塔"
+	text "コガネのラジオとう"
 	line "！"
 	para "ポケモングッズなら"
 	done
@@ -409,7 +409,7 @@ GoldenrodCitySignText:
 
 GoldenrodCityBikeShopSignText:
 	text "にぎやかなはなのみやこ"
-	para "せかいは自転車みち！"
+	para "世界は自転車みち！"
 	done
 
 GoldenrodCityGameCornerSignText:
@@ -432,7 +432,7 @@ GoldenrodCityUndergroundSignSouthText:
 	done
 
 GoldenrodCityPokeComCenterSignText: ; unreferenced
-	text "通信のべんきょうなら"
+	text "通信の勉強なら"
 	para "ポケモン通信センター"
 	done
 
@@ -443,7 +443,7 @@ GoldenrodCityFlowerShopSignText:
 GoldenrodCityMoveTutorAskTeachAMoveText:
 	text "きみさえよければ"
 	line "ポケモンにすごいわざを"
-	cont "おしえてあげようか？"
+	cont "教えてあげようか？"
 	para "技を教えてほしいか？"
 	done
 
@@ -459,7 +459,7 @@ GoldenrodCityMoveTutorAwwButTheyreAmazingText:
 
 GoldenrodCityMoveTutorWhichMoveShouldITeachText:
 	text "わっはっは！"
-	line "こうかいはさせないよ！"
+	line "効果いはさせないよ！"
 	para "どのわざにする？"
 	done
 

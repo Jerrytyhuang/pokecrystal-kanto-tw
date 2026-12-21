@@ -62,7 +62,7 @@ MrPsychicYellowText2:
 	text "わざマシン29は"
 	line "サイコキネシス！"
 
-	para "相手の特殊能力を"
+	para "相手のとくしゅ能力を"
 	line "下げることもある。"
 	done
 

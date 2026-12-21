@@ -22,12 +22,12 @@ OlivineLighthouse1FSailorText:
 	done
 
 OlivineLighthouse1FPokefanFText:
-	text "むかしは よるになると"
+	text "昔は よるになると"
 	line "ポケモンが アサギの"
 	cont "うみをてらしてたんだ。"
 
 	para "この とうだいは"
-	line "その ポケモンを きねん"
+	line "その ポケモンを 記念"
 	cont "して たてられたのよ。"
 	done
 

@@ -3,29 +3,29 @@ DerekAskNumber1Text:
 	line "ふわふわでやわらかくて"
 	cont "かわいいなあ！"
 
-	para "ともだちになろうよ！"
+	para "友達になろうよ！"
 	line "ピカチュウすきに"
-	cont "わるいやつはいない！"
+	cont "悪いやつはいない！"
 
 	para "ピカチュウのはなし"
 	line "しようよ！"
 
-	para "でんわばんごう"
-	line "おしえてくれない？"
+	para "電話番号"
+	line "教えてくれない？"
 	done
 
 DerekAskNumber2Text:
 	text "ピカチュウのはなし"
 	line "しようよ！"
 
-	para "でんわばんごう"
-	line "おしえてくれない？"
+	para "電話番号"
+	line "教えてくれない？"
 	done
 
 DerekNumberAcceptedText:
 	text "ピカチュウさいこう！"
 	line "なにかあったら"
-	cont "でんわするからね。"
+	cont "電話するからね。"
 	done
 
 DerekNumberDeclinedText:
@@ -36,12 +36,12 @@ DerekNumberDeclinedText:
 	done
 
 DerekPhoneFullText:
-	text "ちょっと！でんわちょう"
+	text "ちょっと！電話ちょう"
 	line "がいっぱいだぞ！"
 	done
 
 DerekGiftText:
-	text "さがしてたんだ！"
+	text "探してたんだ！"
 	line "ほら、これをみてくれ！"
 	cont "これなんだ！"
 

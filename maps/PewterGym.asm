@@ -115,7 +115,7 @@ BrockBoulderBadgeText:
 	line "ありがとう。"
 
 	para "くやしい けど"
-	line "たのしいしょうぶだった"
+	line "楽しい勝負だった"
 
 	para "その グレーバッジで"
 	line "きみの ポケモンが"
@@ -123,8 +123,8 @@ BrockBoulderBadgeText:
 	done
 
 BrockFightDoneText:
-	text "タケシ「せかいはひろく"
-	line "きみみたいな つよい"
+	text "タケシ「世界はひろく"
+	line "きみみたいな 強い"
 	cont "トレーナーがいるんだな"
 
 	para "みてろよ！"
@@ -135,18 +135,18 @@ BrockFightDoneText:
 CamperJerrySeenText:
 	text "この ジムの トレーナー"
 	line "は いわタイプを"
-	cont "つかって くる。"
+	cont "使って くる。"
 
 	para "いわタイプは まもりが"
 	line "とても たかい。"
 
 	para "ながびく かも"
-	line "しれないが、じゅんびは"
+	line "しれないが、準備は"
 	cont "いいか？"
 	done
 
 CamperJerryBeatenText:
-	text "ぜったい このしょうぶ"
+	text "ぜったい この勝負"
 	line "かって みせる…"
 	done
 
@@ -154,9 +154,9 @@ CamperJerryAfterBattleText:
 	text "おい！ ジョウトの"
 	line "トレーナー！"
 
-	para "タケシは つよいぞ。"
+	para "タケシは 強いぞ。"
 	line "なめて かかると"
-	cont "痛いめを みるぜ！"
+	cont "痛いめを 見るぜ！"
 	done
 
 PewterGymGuideText:
@@ -177,7 +177,7 @@ PewterGymGuideWinText:
 	cont "とっぱ だな。"
 
 	para "みごとな たたかいぶり"
-	line "ほんとうに"
+	line "本当に"
 	cont "すごい ぞ！"
 	done
 

@@ -2,8 +2,8 @@
 	dw 12, 186 ; height (dm), weight (hg)
 
 	db   "頭の大きな花びらを"
-	next "激しく揺さぶって、"
-	next "猛毒の花粉を"
+	next "激しくゆさぶって、"
+	next "もうどくの花粉を"
 
 	page "大量にばらまき、"
 	next "辺りの空気を黄色く"

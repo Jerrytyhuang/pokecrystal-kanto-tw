@@ -37,7 +37,7 @@ Route6UndergroundPathSign:
 	jumptext Route6UndergroundPathSignText
 
 Route6PokefanMText:
-	text "はつでんしょのもんだ"
+	text "発電所のもんだ"
 	line "いがかたづくまで"
 	cont "つうこうどめだぞ。"
 	done
@@ -45,13 +45,13 @@ Route6PokefanMText:
 Route6UndergroundPathSignText:
 	text "ちかつうろ"
 
-	para "ハナダ－"
+	para "ハナダー"
 	line "クチバ"
 	done
 
 PokefanmRexSeenText:
 	text "ぼくのゴマゾウは"
-	line "せかいいちかわいい！"
+	line "世界いちかわいい！"
 	done
 
 PokefanmRexBeatenText:
@@ -63,12 +63,12 @@ PokefanmRexAfterBattleText:
 	line "かわいさ！"
 
 	para "とろけそうでしょ？"
-	line "ほんとうに！"
+	line "本当に！"
 	done
 
 PokefanmAllanSeenText:
 	text "ぼくのヒメグマは"
-	line "せかいいちかわいい！"
+	line "世界いちかわいい！"
 	done
 
 PokefanmAllanBeatenText:
@@ -80,7 +80,7 @@ PokefanmAllanAfterBattleText:
 	line "かわいさ！"
 
 	para "とろけそうでしょ？"
-	line "ほんとうに！"
+	line "本当に！"
 	done
 
 Route6_MapEvents:

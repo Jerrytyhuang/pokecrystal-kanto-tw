@@ -228,7 +228,7 @@ VictoryRoadEthanBeforeText:
 	line "きみをこえるために"
 	cont "きたえてきたんだ。"
 	para "ぜんりょくの6ひきで"
-	line "あいてをしてやるぜ！"
+	line "相手をしてやるぜ！"
 	done
 
 VictoryRoadEthanDefeatText:
@@ -257,21 +257,21 @@ VictoryRoadRivalBeforeText:
 
 	para "……わらわせるな。"
 
-	para "おまえはオレよりよわい"
+	para "おまえはオレより弱い"
 
 	para "まえのオレとは"
 	line "ちがうんだ。"
 
-	para "いまはさいきょうの"
+	para "いまはさい今日の"
 	line "ポケモンをつれている。"
 	cont "オレはむてきだ！"
 
 	para "<PLAYER>！"
-	line "しょうぶしろ！"
+	line "勝負しろ！"
 	done
 
 VictoryRoadRivalDefeatText:
-	text "……まけるなんて……"
+	text "……負けるなんて……"
 
 	para "ぜんりょくを"
 	line "だしたのに……"
@@ -285,7 +285,7 @@ VictoryRoadRivalDefeatText:
 	done
 
 VictoryRoadRivalAfterText:
-	text "……さいきょうになる"
+	text "……さい今日になる"
 	line "というもくひょうは"
 	cont "あきらめない……"
 
@@ -294,7 +294,7 @@ VictoryRoadRivalAfterText:
 	cont "もっとつよくなる……"
 
 	para "そしたらまた"
-	line "しょうぶをいどむ。"
+	line "勝負をいどむ。"
 
 	para "ぜんりょくでおまえを"
 	line "たおしてみせる。"
@@ -306,7 +306,7 @@ VictoryRoadRivalAfterText:
 VictoryRoadRivalVictoryText:
 	text "……ふん！"
 
-	para "けっきょくほんとうの"
+	para "けっきょく本当の"
 	line "つよさにかてるものは"
 	cont "ないんだ。"
 

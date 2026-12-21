@@ -65,7 +65,7 @@ SandstormHouseSandstormDescription:
 	para "りょうほうにダメージを"
 	line "あたえるわざさ。"
 	para "上級者むけだ。"
-	para "ためしてみるがいい。"
+	para "ためして見るがいい。"
 	line "がんばってね！"
 	done
 

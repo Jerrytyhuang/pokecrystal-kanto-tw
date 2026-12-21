@@ -53,22 +53,22 @@ SSAnne1FG1TM08:
 
 TrainerSSAnne1FG1GentlemanASeenText:
 	text "わしはいつも一人旅！"
-	para "ポケモンだけが　わしの"
-	line "ともだちじゃ！"
+	para "ポケモンだけが わしの"
+	line "友達じゃ！"
 	done
 
 TrainerSSAnne1FG1GentlemanABeatenText:
 	text "おおっ、"
-	line "わしの　ともだちが……"
+	line "わしの 友達が……"
 	done
 
 TrainerSSAnne1FG1GentlemanAAfterText:
-	text "友達はだいじにせよ！"
+	text "友達は大事にせよ！"
 	done
 
 TrainerSSAnne1FG1GentlemanBSeenText:
 	text "こぞう！"
-	line "かってに　はいるな！"
+	line "かってに はいるな！"
 	done
 
 TrainerSSAnne1FG1GentlemanBBeatenText:
@@ -77,12 +77,12 @@ TrainerSSAnne1FG1GentlemanBBeatenText:
 	done
 
 TrainerSSAnne1FG1GentlemanBAfterText:
-	text "ひとりに　してほしい！"
+	text "一人に してほしい！"
 	line "でていけ！"
 	done
 
 TrainerSSAnne1FG1YoungsterSeenText:
-	text "ポケモンが　だいすき！"
+	text "ポケモンが だいすき！"
 	line "あなたは？"
 	done
 
@@ -92,21 +92,21 @@ TrainerSSAnne1FG1YoungsterBeatenText:
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "ともだちに　ならない？"
+	text "友達に ならない？"
 	line "？"
-	para "それでポケモン交換"
+	para "それでポケモン効果ん"
 	line "できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
-	text "せかいじゅうから"
+	text "世界じゅうから"
 	line "あつめたポケモンだぞ！"
 	cont "！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
 	text "うそだろ！"
-	line "せかいを　まわって"
+	line "世界を まわって"
 	cont "あつめたんだぞ！"
 	done
 
@@ -114,7 +114,7 @@ TrainerSSAnne1FG1LassAfterText:
 	text "世界をしるポケモンを"
 	line "きずつけたな！"
 	para "ポケモンセンターで"
-	line "なおしてやって　くれ！"
+	line "なおしてやって くれ！"
 	done
 
 SSAnne1FG1Girl1ScriptText:
@@ -123,29 +123,29 @@ SSAnne1FG1Girl1ScriptText:
 	done
 
 SSAnne1FG1ManScriptText:
-	text "ふねの　たびは"
+	text "ふねの たびは"
 	line "ゆうがでいいですわね！"
 	done
 
 SSAnne1FG1LittleGirlScriptText:
-	text "どこへ　いくにも"
+	text "どこへ いくにも"
 	line "プクリンといっしょよ！"
 	done
 
 SSAnne1FG1Girl2ScriptText:
-	text "ふねで　せかいを"
-	line "たびして　いるのよ。"
+	text "ふねで 世界を"
+	line "たびして いるのよ。"
 	done
 
 SSAnne1FG1AgentScriptText:
-	text "しっ！　わたくしは"
-	line "こくさいけいさつ　だ！"
+	text "しっ！ わたくしは"
+	line "こくさいけいさつ だ！"
 	para "ロケット団を"
-	line "おうて　いるのだ！"
+	line "おうて いるのだ！"
 	done
 
 SSAnne1FG1WigglytuffText:
-	text "プクリン：プップ"
+	text "プクリン:プップ"
 	line "プルーッ！"
 	done
 SSAnne1FRoomsGen1_MapEvents:

@@ -1,27 +1,27 @@
 GavenAskNumber1Text:
-	text "うわ、つよいな。"
+	text "うわ、強いな。"
 	line "こんなにほんきで"
 	cont "たたかったのひさしぶり"
 
-	para "ばんごうをおしえて"
+	para "番号を教えて"
 	line "くれないか？"
 
 	para "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "となかまをかいふく"
+	line "と仲間を回復"
 	cont "させたらもういちど"
 	cont "たたかいたいんだ。"
 	done
 
 GavenAskNumber2Text:
-	text "ばんごうをおしえて"
+	text "番号を教えて"
 	line "くれないか？"
 
 	para "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "となかまをかいふく"
+	line "と仲間を回復"
 	cont "させたらもういちど"
 	cont "たたかいたいんだ。"
 	done
@@ -48,6 +48,6 @@ GavenRematchText:
 	text "やあ！まってたぜ！"
 	line "！"
 
-	para "こんどこそかつぞ！"
+	para "こんどこそ勝つぞ！"
 	line "！"
 	done

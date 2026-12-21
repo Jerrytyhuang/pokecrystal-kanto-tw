@@ -32,7 +32,7 @@ CeladonChiefHouseSailorScriptText:
 	text "ゲームコーナーの"
 	line "ポスターに さわるな！"
 	para "ポスターの うらに"
-	line "ひみつの スイッチなど"
+	line "秘密の スイッチなど"
 	cont "ないからな！"
 	done
 CeladonChiefHouseGen1_MapEvents:

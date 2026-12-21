@@ -2,7 +2,7 @@ _BTGreetingM1Text:
 	text "こんにちは！よろしく"
 	line "お願いします！"
 
-	para "素晴らしい勝負が"
+	para "すばらしい勝負が"
 	line "できるといいですね。"
 	done
 
@@ -18,7 +18,7 @@ _BTWinM1Text:
 
 _BTGreetingM2Text:
 	text "仕事、仕事、仕事…"
-	line "いつも大忙しだよ！"
+	line "いつもおおいそがしだよ！"
 	done
 
 _BTLossM2Text:
@@ -27,13 +27,13 @@ _BTLossM2Text:
 	done
 
 _BTWinM2Text:
-	text "忙しいんだ！戦う"
-	line "暇なんてないぞ！"
+	text "いそがしいんだ！戦う"
+	line "ひまなんてないぞ！"
 	done
 
 _BTGreetingM3Text:
-	text "覚悟しろ！"
-	line "全力で攻めるぞ！"
+	text "かくごしろ！"
+	line "全力でせめるぞ！"
 	done
 
 _BTLossM3Text:
@@ -52,22 +52,22 @@ _BTGreetingM4Text:
 	done
 
 _BTLossM4Text:
-	text "へへっ、甘いな！"
+	text "へへっ、あまいな！"
 	line "勝てるわけないだろ！"
 	done
 
 _BTWinM4Text:
 	text "マジかよ？"
-	line "容赦ないな！"
+	line "ようしゃないな！"
 	done
 
 _BTGreetingM5Text:
-	text "毎日ポケモン三昧！"
+	text "毎日ポケモンさんまい！"
 	line "勝負が大好きなんだ！"
 	done
 
 _BTLossM5Text:
-	text "俺は絶好調だけど"
+	text "おれは絶好調だけど"
 	line "お前はまだまだだな！"
 	done
 
@@ -77,7 +77,7 @@ _BTWinM5Text:
 	done
 
 _BTGreetingM6Text:
-	text "やあ！正々堂々と"
+	text "やあ！せいせいどうどうと"
 	line "勝負しようぜ！"
 	done
 
@@ -87,13 +87,13 @@ _BTLossM6Text:
 	done
 
 _BTWinM6Text:
-	text "頼むよ！一度だけ"
+	text "たのむよ！一度だけ"
 	line "勝たせてくれよ！"
 	done
 
 _BTGreetingM7Text:
-	text "僕の勝負の強さを"
-	line "見てみるかい？"
+	text "ぼくの勝負の強さを"
+	line "見て見るかい？"
 	done
 
 _BTLossM7Text:
@@ -103,12 +103,12 @@ _BTLossM7Text:
 
 _BTWinM7Text:
 	text "うう…やっぱり"
-	line "僕は弱いな…"
+	line "ぼくは弱いな…"
 	done
 
 _BTGreetingM8Text:
 	text "おい、勝負だ。"
-	line "俺が相手をしてやる。"
+	line "おれが相手をしてやる。"
 	done
 
 _BTLossM8Text:
@@ -118,15 +118,15 @@ _BTLossM8Text:
 
 _BTWinM8Text:
 	text "…うむ…何も"
-	line "嬉しくないな…"
+	line "うれしくないな…"
 	done
 
 _BTGreetingM9Text:
 	text "私がお前の"
 	line "相手だ。"
 
-	para "叩きのめされる"
-	line "覚悟をしろ。"
+	para "たたきのめされる"
+	line "かくごをしろ。"
 	done
 
 _BTLossM9Text:
@@ -136,7 +136,7 @@ _BTLossM9Text:
 
 _BTWinM9Text:
 	text "ありえない！何かの"
-	line "間違いに違いない！"
+	line "間ちがいにちがいない！"
 	done
 
 _BTGreetingM10Text:
@@ -146,7 +146,7 @@ _BTGreetingM10Text:
 
 _BTLossM10Text:
 	text "わっはっは！"
-	line "汗もかかなかったぞ！"
+	line "あせもかかなかったぞ！"
 	done
 
 _BTWinM10Text:
@@ -156,7 +156,7 @@ _BTWinM10Text:
 
 _BTGreetingM11Text:
 	text "<……><……><……>"
-	line "<……><……>しょうぶ？"
+	line "<……><……>勝負？"
 	done
 
 _BTLossM11Text:
@@ -173,7 +173,7 @@ _BTGreetingM12Text:
 	text "リーダーにでも"
 	line "なりたいのか？"
 
-	para "ならまずは俺が"
+	para "ならまずはおれが"
 	line "相手をしてやる！"
 	done
 
@@ -181,7 +181,7 @@ _BTLossM12Text:
 	text "あと10年は修行"
 	line "してきたらどうだ。"
 
-	para "腕を磨いてから"
+	para "うでをみがいてから"
 	line "出直してこい。"
 	done
 
@@ -189,7 +189,7 @@ _BTWinM12Text:
 	text "お前の才能は"
 	line "底知れないな。"
 
-	para "もう誰にも"
+	para "もうだれにも"
 	line "止められないぞ！"
 	done
 
@@ -200,16 +200,16 @@ _BTGreetingM13Text:
 
 _BTLossM13Text:
 	text "勝つと思ったよ。"
-	line "俺って天才だな！"
+	line "おれって天才だな！"
 	done
 
 _BTWinM13Text:
 	text "あれ？計画が"
-	line "全部狂っちゃった…"
+	line "全部くるっちゃった…"
 	done
 
 _BTGreetingM14Text:
-	text "賭けてもいい、お前は"
+	text "かけてもいい、お前は"
 	line "絶対に勝てないぞ！"
 	done
 
@@ -230,12 +230,12 @@ _BTGreetingM15Text:
 
 _BTLossM15Text:
 	text "この勝負…"
-	line "退屈すぎるな！"
+	line "たいくつすぎるな！"
 	done
 
 _BTWinM15Text:
 	text "…勝負からは絶対に"
-	line "逃げ出さないぞ！"
+	line "にげ出さないぞ！"
 	done
 
 _BTGreetingM16Text:
@@ -244,17 +244,17 @@ _BTGreetingM16Text:
 	done
 
 _BTLossM16Text:
-	text "悪いな！俺の方が"
+	text "悪いな！おれの方が"
 	line "勝ちたかったんだ！"
 	done
 
 _BTWinM16Text:
 	text "わはは！おめでとう！"
-	line "全力は尽くしたよ！"
+	line "全力はつくしたよ！"
 	done
 
 _BTGreetingM17Text:
-	text "俺のポケモン技術は"
+	text "おれのポケモン技術は"
 	line "神業レベルだぞ！"
 	done
 
@@ -262,17 +262,17 @@ _BTLossM17Text:
 	text "お前はまだまだ"
 	line "道半ばだな。"
 
-	para "よし、頑張れよ！"
-	line "幸運を祈るぞ！"
+	para "よし、がんばれよ！"
+	line "幸運をいのるぞ！"
 	done
 
 _BTWinM17Text:
-	text "はぁ…俺に勝って"
+	text "はぁ…おれに勝って"
 	line "他に負けるなよ。"
 	done
 
 _BTGreetingM18Text:
-	text "あんた誰だい？"
+	text "あんただれだい？"
 	line "知らない顔だね…"
 	done
 
@@ -280,12 +280,12 @@ _BTLossM18Text:
 	text "今のはきっと"
 	line "気のせいだろう。"
 
-	para "ここには誰も"
+	para "ここにはだれも"
 	line "いないようだな…"
 	done
 
 _BTWinM18Text:
-	text "俺は誰だ？"
+	text "おれはだれだ？"
 	line "自分でも分からん…"
 	done
 
@@ -295,13 +295,13 @@ _BTGreetingM19Text:
 	done
 
 _BTLossM19Text:
-	text "どうやら違う"
+	text "どうやらちがう"
 	line "ようだな…"
 	done
 
 _BTWinM19Text:
 	text "するとお前がやはり"
-	line "噂に聞くあの…"
+	line "うわさに聞くあの…"
 	done
 
 _BTGreetingM20Text:
@@ -328,13 +328,13 @@ _BTGreetingM21Text:
 	done
 
 _BTLossM21Text:
-	text "ほらな？俺のポケモン"
+	text "ほらな？おれのポケモン"
 	line "やっぱり最強だろ。"
 	done
 
 _BTWinM21Text:
-	text "くそっ！俺のポケモン"
-	line "臆病者ばっかりだ！"
+	text "くそっ！おれのポケモン"
+	line "ああ病者ばっかりだ！"
 	done
 
 _BTGreetingM22Text:
@@ -353,7 +353,7 @@ _BTWinM22Text:
 	done
 
 _BTGreetingM23Text:
-	text "ちゃんと戦い抜けるか"
+	text "ちゃんと戦いぬけるか"
 	line "少し不安だな…"
 	done
 
@@ -374,12 +374,12 @@ _BTGreetingM24Text:
 
 _BTLossM24Text:
 	text "うおおお！やっぱり"
-	line "俺は天才だったんだ！"
+	line "おれは天才だったんだ！"
 	done
 
 _BTWinM24Text:
 	text "あうっ！負けるのは"
-	line "大嫌いなんだよ！"
+	line "だいきらいなんだよ！"
 	done
 
 _BTGreetingM25Text:
@@ -393,7 +393,7 @@ _BTLossM25Text:
 	done
 
 _BTWinM25Text:
-	text "ああ、惜しかった！"
+	text "ああ、おしかった！"
 	line "あと少しだったのに！"
 	done
 
@@ -414,12 +414,12 @@ _BTWinF1Text:
 
 _BTGreetingF2Text:
 	text "見て！私のポケモン"
-	line "超かわいいでしょ！"
+	line "ちょうかわいいでしょ！"
 	done
 
 _BTLossF2Text:
 	text "本当に最高に"
-	line "魅力的でしょ？"
+	line "みりょく的でしょ？"
 	done
 
 _BTWinF2Text:
@@ -439,7 +439,7 @@ _BTLossF3Text:
 
 _BTWinF3Text:
 	text "ああ、あなたとは"
-	line "格が違うのよ。"
+	line "格がちがうのよ。"
 	done
 
 _BTGreetingF4Text:
@@ -458,12 +458,12 @@ _BTWinF4Text:
 	done
 
 _BTGreetingF5Text:
-	text "まあ、珍しい"
+	text "まあ、めずらしい"
 	line "ポケモンを連れたのね。"
 	done
 
 _BTLossF5Text:
-	text "1匹分けて"
+	text "1ひき分けて"
 	line "くれないかしら？"
 	done
 
@@ -514,7 +514,7 @@ _BTLossF8Text:
 
 _BTWinF8Text:
 	text "ひどいわ！いじわるな"
-	line "人なんて大嫌い！"
+	line "人なんてだいきらい！"
 	done
 
 _BTGreetingF9Text:
@@ -538,7 +538,7 @@ _BTGreetingF10Text:
 	done
 
 _BTLossF10Text:
-	text "もう諦めるの？"
+	text "もうあきらめるの？"
 	line "弱すぎるわよ！"
 	done
 
@@ -579,7 +579,7 @@ _BTWinF12Text:
 
 _BTGreetingF13Text:
 	text "バトルタワーはまさに"
-	line "猛者だらけの場所よ！"
+	line "もさだらけの場所よ！"
 	done
 
 _BTLossF13Text:
@@ -589,7 +589,7 @@ _BTLossF13Text:
 
 _BTWinF13Text:
 	text "まあ、連勝も"
-	line "狙えるかもね！"
+	line "ねらえるかもね！"
 	done
 
 _BTGreetingF14Text:
@@ -604,7 +604,7 @@ _BTLossF14Text:
 
 _BTWinF14Text:
 	text "ねえ、何か"
-	line "交換しない？"
+	line "効果んしない？"
 	done
 
 _BTGreetingF15Text:
@@ -614,10 +614,10 @@ _BTGreetingF15Text:
 
 _BTLossF15Text:
 	text "ほらね、一気に"
-	line "押し切っちゃったわ！"
+	line "おしきっちゃったわ！"
 	done
 
 _BTWinF15Text:
-	text "嘘！こんなの"
+	text "うそ！こんなの"
 	line "現実じゃないわ！"
 	done

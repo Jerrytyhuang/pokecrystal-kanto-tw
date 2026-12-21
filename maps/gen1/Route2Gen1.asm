@@ -24,7 +24,7 @@ Route2G1HPUp:
 
 Route2G1SignText:
 	text "2番道路"
-	para "トキワシティ －"
+	para "トキワシティ ー"
 	line "ニビシティ"
 	done
 

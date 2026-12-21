@@ -71,8 +71,8 @@ TrainerRoute25G1Youngster1BeatenText:
 
 TrainerRoute25G1Youngster1AfterText:
 	text "ポケモンには弱点が"
-	line "ある。色々なタイプを"
-	cont "そだてると いいぞ。"
+	line "ある。いろいろなタイプを"
+	cont "育てると いいぞ。"
 	done
 
 TrainerRoute25G1Youngster2SeenText:
@@ -87,12 +87,12 @@ TrainerRoute25G1Youngster2BeatenText:
 
 TrainerRoute25G1Youngster2AfterText:
 	text "サントアンヌごう には"
-	line "せかいじゅう の"
+	line "世界じゅう の"
 	cont "トレーナーが いたわ。"
 	done
 
 TrainerRoute25G1CooltrainerMSeenText:
-	text "俺はクールなんだぜ！"
+	text "おれはクールなんだぜ！"
 	line "かのじょも いるんだ！"
 	done
 
@@ -102,7 +102,7 @@ TrainerRoute25G1CooltrainerMBeatenText:
 
 TrainerRoute25G1CooltrainerMAfterText:
 	text "まあいいさ かのじょが"
-	line "慰めてくれるしな。"
+	line "なぐさめてくれるしな。"
 	done
 
 TrainerRoute25G1Lass1SeenText:
@@ -115,12 +115,12 @@ TrainerRoute25G1Lass1BeatenText:
 	done
 
 TrainerRoute25G1Lass1AfterText:
-	text "彼氏もあなたみたいに"
+	text "かれ氏もあなたみたいに"
 	line "強かったらいいのに！"
 	done
 
 TrainerRoute25G1Youngster3SeenText:
-	text "あなたと たたかうと"
+	text "あなたと 戦うと"
 	line "おもって いたわ！"
 	done
 
@@ -130,18 +130,18 @@ TrainerRoute25G1Youngster3BeatenText:
 
 TrainerRoute25G1Youngster3AfterText:
 	text "こんらんや ねむりなら"
-	line "ポケモンを入れ替えろ！"
+	line "ポケモンをいれかえろ！"
 	cont "！"
 	done
 
 TrainerRoute25G1Lass2SeenText:
-	text "ともだちが かわいい"
+	text "友達が かわいい"
 	line "ポケモンを持ってるの。"
 	cont "！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
-	text "もう羨ましくないわ。"
+	text "もううらやましくないわ。"
 	done
 
 TrainerRoute25G1Lass2AfterText:
@@ -162,7 +162,7 @@ TrainerRoute25G1Hiker1BeatenText:
 
 TrainerRoute25G1Hiker1AfterText:
 	text "くそっ！なかで"
-	line "ズバットに噛まれたぜ。"
+	line "ズバットにかまれたぜ。"
 	done
 
 TrainerRoute25G1Hiker2SeenText:
@@ -181,7 +181,7 @@ TrainerRoute25G1Hiker2AfterText:
 
 TrainerRoute25G1Hiker3SeenText:
 	text "マサキに いくなら"
-	line "まず オレと しょうぶだ"
+	line "まず オレと 勝負だ"
 	done
 
 TrainerRoute25G1Hiker3BeatenText:

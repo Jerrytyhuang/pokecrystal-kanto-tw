@@ -83,18 +83,18 @@ KogaScript_KogaBeforeText:
 
 	para "わしが四天王キョウ。"
 
-	para "闇に潜む"
-	line "忍びの者じゃ！"
+	para "やみにひそむ"
+	line "しのびの者じゃ！"
 
-	para "巧妙な忍術で"
+	para "こうみょうなにんじゅつで"
 	line "混乱させ"
-	cont "打ち倒してくれよう！"
+	cont "うちたおしてくれよう！"
 
-	para "混乱、眠り、"
-	line "猛毒……"
+	para "混乱、ねむり、"
+	line "もうどく……"
 
-	para "わしの恐ろしい技を"
-	line "受けてみるがよい！"
+	para "わしのおそろしい技を"
+	line "受けて見るがよい！"
 
 	para "フォッフォッフォ！"
 
@@ -113,7 +113,7 @@ KogaScript_KogaDefeatText:
 	text "持てる力は"
 	line "すべて出し切った。"
 
-	para "だが及ばなんだ。"
+	para "だがおよばなんだ。"
 	line "もっと修行を"
 	cont "積まねばならぬ。"
 

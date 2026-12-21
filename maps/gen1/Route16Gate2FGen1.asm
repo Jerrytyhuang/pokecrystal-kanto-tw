@@ -24,17 +24,17 @@ Route16Gate2FG1LittleBoyScriptText:
 
 Route16Gate2FG1LittleGirlScriptText:
 	text "いっしょに"
-	line "じてんしゃのるの！"
+	line "自転車のるの！"
 	done
 
 Route16Gate2FG1LeftBinocularsText:
-	text "ぼうえんきょうをみた。"
+	text "ぼうえん今日をみた。"
 	para "タマムシデパート"
 	line "がみえる！"
 	done
 
 Route16Gate2FG1RightBinocularsText:
-	text "ぼうえんきょうをみた。"
+	text "ぼうえん今日をみた。"
 	para "ながいうみの"
 	line "みちがある！"
 	done

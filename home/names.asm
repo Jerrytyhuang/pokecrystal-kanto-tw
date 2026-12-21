@@ -244,12 +244,12 @@ GetTMHMName::
 	ret
 
 .TMText:
-	db "わざマシン" ; Kanto TW: 1-byte Latin "TM" would hit glyph-ring tiles
+	db "TM"
 .TMTextEnd:
 	db "@"
 
 .HMText:
-	db "ひでんマシン"
+	db "HM"
 .HMTextEnd:
 	db "@"
 

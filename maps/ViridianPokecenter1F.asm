@@ -44,7 +44,7 @@ ViridianPokecenter1FCooltrainerMText:
 	text "トキワのジムリーダー"
 	line "一体どこへ行ったんだ"
 
-	para "挑戦したかったのにな"
+	para "ちょうせんしたかったのにな"
 	done
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
@@ -65,7 +65,7 @@ ViridianPokecenter1FCooltrainerFText:
 	done
 
 ViridianPokecenter1FBugCatcherText:
-	text "俺の夢はジムリーダー"
+	text "おれの夢はジムリーダー"
 	line "になることだぜ。"
 	done
 

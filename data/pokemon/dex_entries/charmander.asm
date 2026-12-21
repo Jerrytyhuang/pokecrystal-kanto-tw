@@ -1,7 +1,7 @@
 	db "とかげ@" ; species name
 	dw 6, 85 ; height (dm), weight (hg)
 
-	db   "げんきであれば"
+	db   "元気であれば"
 	next "すこしぬれても"
 	next "しっぽのさきにもえる"
 

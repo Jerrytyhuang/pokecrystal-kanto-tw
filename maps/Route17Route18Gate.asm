@@ -39,13 +39,13 @@ Route17Route18GateOfficerText:
 	done
 
 Route17Route18GateCannotPassText:
-	text "まって！ じてんしゃ"
+	text "まって！ 自転車"
 	line "もって ないのか？"
 
 	para "さきは サイクリング"
 	line "ロード だぞ。"
 
-	para "じてんしゃが ないと"
+	para "自転車が ないと"
 	line "とおれない ぞ。"
 	done
 

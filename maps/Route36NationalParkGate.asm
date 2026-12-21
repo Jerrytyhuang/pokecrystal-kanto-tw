@@ -474,16 +474,16 @@ Route36NationalParkGatePlayerWaitWithContestantsMovement:
 	step_end
 
 Route36NationalParkGateOfficer1AskToParticipateText:
-	text "きょうは@"
+	text "今日は@"
 	text_ram wStringBuffer3
 	text "。"
 	line "つまり虫取り大会の"
-	cont "開催日です。"
+	cont "かいさい日です。"
 
 	para "ルールは簡単。"
-	line "ポケモンを1匹連れて"
+	line "ポケモンを1ひき連れて"
 
-	para "むしポケモンを捕まえ"
+	para "むしポケモンをつかまえ"
 	line "点数を競います。"
 
 	para "参加しますか？"
@@ -501,24 +501,24 @@ Route36NationalParkGatePlayerReceivedParkBallsText:
 
 Route36NationalParkGateOfficer1ExplainsRulesText:
 	text "一番強いむしポケモン"
-	line "を捕まえたら優勝です"
+	line "をつかまえたら優勝です"
 
-	para "制限じかんは"
+	para "制限時間は"
 	line "{d:BUG_CONTEST_MINUTES}ぷんです。"
 
 	para "ボールがなくなっても"
-	line "終了となります。"
+	line "しゅうりょうとなります。"
 
-	para "最後に捕まえた"
+	para "最後につかまえた"
 	line "ポケモンはもらえます"
 
 	para "最強のむしポケモンを"
-	line "捕まえてくださいね！"
+	line "つかまえてくださいね！"
 	done
 
 Route36NationalParkGateOfficer1AskToUseFirstMonText:
 	text "おっと……"
-	line "2匹以上のポケモンを"
+	line "2ひき以上のポケモンを"
 	cont "お持ちですね。"
 
 	para "先頭の"
@@ -544,7 +544,7 @@ Route36NationalParkGatePlayersMonLeftWithHelperText:
 Route36NationalParkGateOfficer1ChooseMonAndComeBackText:
 	text "参加するポケモンを"
 	line "選んでから"
-	cont "またお越しください。"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1TakePartInFutureText:
@@ -559,7 +559,7 @@ Route36NationalParkGateOfficer1FirstMonCantBattleText:
 
 	para "別のポケモンを"
 	line "選んでから"
-	cont "またお越しください。"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
@@ -567,11 +567,11 @@ Route36NationalParkGateOfficer1MakeRoomText:
 	line "手持ちもボックスも"
 	cont "いっぱいですね。"
 
-	para "むしポケモンを捕って"
+	para "むしポケモンをとって"
 	line "もあずかれません。"
 
 	para "空きを作ってから"
-	line "またお越しください。"
+	line "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
@@ -580,14 +580,14 @@ Route36NationalParkGateOfficer1EggAsFirstMonText:
 
 	para "別のポケモンを"
 	line "選んでから"
-	cont "またお越しください。"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1WantToFinishText:
 	text "あと残り@"
 	text_ram wStringBuffer3
 	text "ぷんです。"
-	line "ここで終了しますか？"
+	line "ここでしゅうりょうしますか？"
 	done
 
 Route36NationalParkGateOfficer1WaitHereForAnnouncementText:
@@ -601,8 +601,8 @@ Route36NationalParkGateOfficer1OkGoFinishText:
 	done
 
 Route36NationalParkGateOfficer1ContestIsOverText:
-	text "きょうの虫取り大会は"
-	line "終了しました。"
+	text "今日の虫取り大会は"
+	line "しゅうりょうしました。"
 	cont "また参加してね。"
 	done
 
@@ -644,19 +644,19 @@ BugCatchingContestant3BText:
 	done
 
 BugCatchingContestant3BStillCompetingText:
-	text "ニック:珍しい色だと"
+	text "ニック:めずらしい色だと"
 	line "点数が高くなるのか"
 	cont "なあ？"
 	done
 
 BugCatchingContestant4BText:
 	text "ウィリアム:優勝かい"
-	line "何を捕まえたんだい？"
+	line "何をつかまえたんだい？"
 	done
 
 BugCatchingContestant4BStillCompetingText:
 	text "ウィリアム:欲しいの"
-	line "を捕まえられたから"
+	line "をつかまえられ宝"
 	cont "満足さ。"
 	done
 
@@ -667,12 +667,12 @@ BugCatchingContestant5BText:
 
 BugCatchingContestant5BStillCompetingText:
 	text "ベニー:昔ストライク"
-	line "を捕まえたけど"
+	line "をつかまえたけど"
 	cont "優勝できなかったよ。"
 	done
 
 BugCatchingContestant6BText:
-	text "バリー:きみが捕った"
+	text "バリー:きみがとった"
 	line "そのポケモン……"
 	cont "すごすぎるよ！"
 	done
@@ -682,7 +682,7 @@ BugCatchingContestant6BStillCompetingText:
 	line "むしポケモンの方が"
 	cont "勝ちやすいみたいだ。"
 
-	para "でも審査はほかにも"
+	para "でもしんさはほかにも"
 	line "見るところがあるね。"
 	done
 
@@ -749,10 +749,10 @@ UnusedBugCatchingContestExplanationText:
 ; duplicate of BugCatchingContestExplanationText in Route35NationalParkGate.asm
 	text "虫取り大会は"
 	line "火曜と木曜と"
-	cont "土曜に開催します。"
+	cont "土曜にかいさいします。"
 
 	para "参加すれば賞品も"
-	line "あり最後の1匹も"
+	line "あり最後の1ひきも"
 	cont "お持ち帰りできます。"
 	done
 
@@ -760,11 +760,11 @@ Route36NationalParkGateOfficer1WellHoldPrizeText:
 	text "おっと……バッグが"
 	line "いっぱいですね。"
 
-	para "賞品はきょうじゅうに"
+	para "賞品は今日じゅうに"
 	line "お受け取りください。"
 
 	para "空きを作ってから"
-	line "またお越しください。"
+	line "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:

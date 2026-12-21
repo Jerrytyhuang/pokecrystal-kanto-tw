@@ -35,7 +35,7 @@ Route24RocketScript:
 	end
 
 Route24RocketSeenText:
-	text "おい小僧！オレは"
+	text "おいこぞう！オレは"
 	line "ロケット団員だぜ！"
 
 	para "外国から来た"
@@ -48,7 +48,7 @@ Route24RocketSeenText:
 	line "だがオレに勝ったら"
 	cont "教えてやろう！"
 
-	para "いくぞ、小僧！"
+	para "いくぞ、こぞう！"
 	done
 
 Route24RocketBeatenText:
@@ -63,14 +63,14 @@ Route24RocketAfterBattleText:
 	text "よし秘密を教えよう。"
 
 	para "発電機の部品は"
-	line "ハナダジムに隠した。"
+	line "ハナダジムにかくした。"
 
-	para "プールに放り込んだ。"
+	para "プールにほうりこんだ。"
 	line "真ん中を探しな。"
 
 	para "だが忘れるなよ！"
 	line "ジョウトの仲間が"
-	cont "必ず復讐するぜ！"
+	cont "必ずふくしゅうするぜ！"
 	done
 
 Route24RocketDisappearsText:

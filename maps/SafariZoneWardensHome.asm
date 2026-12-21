@@ -35,7 +35,7 @@ WardensGranddaughterText1:
 	text "おじいちゃんはサファリ"
 	line "の えんちょう だった。"
 
-	para "とつぜん りょこうする"
+	para "とつぜん 旅行する"
 	line "と かいがいへ いった。"
 
 	para "そのまま サファリを"
@@ -51,13 +51,13 @@ WardensGranddaughterText2:
 WardenPhotoText:
 	text "えがおの おじいさんと"
 	line "まわりの ポケモンの"
-	cont "しゃしん だ。"
+	cont "写真 だ。"
 	done
 
 SafariZonePhotoText:
 	text "ひろい そうげんで"
 	line "めずらしい ポケモンが"
-	cont "あそぶ しゃしん だ。"
+	cont "遊ぶ 写真 だ。"
 	done
 
 SafariZoneWardensHome_MapEvents:

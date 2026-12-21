@@ -752,15 +752,15 @@ IlexForestPlayerStepsDownMovement:
 
 IlexForestApprenticeIntroText:
 	text "ああ、まずいな…"
-	line "親方に怒られ"
+	line "親方におこられ"
 	cont "ちゃうよ…"
 	para "炭焼き用の木を切る"
 	line "カモネギが"
-	cont "逃げたんだ。"
+	cont "にげたんだ。"
 	para "ウバメの森じゃ"
 	line "探せないよ。"
 	para "広くて暗くて"
-	line "怖いし…"
+	line "こわいし…"
 	done
 
 IlexForestApprenticeAfterText:
@@ -777,12 +777,12 @@ Text_ItsTheMissingPokemon:
 	done
 
 Text_Kwaaaa:
-	text "カモネギ：ガアッ！"
+	text "カモネギ:ガアッ！"
 	done
 
 Text_CharcoalMasterIntro:
 	text "あ！うちのカモネギ！"
-	para "君が見つけて"
+	para "きみが見つけて"
 	line "くれたのかい？"
 	cont "助かったよ！"
 	para "こいつがいないと"
@@ -814,14 +814,14 @@ Text_CharcoalMasterTalkAfter:
 Text_HeadbuttIntro:
 	text "何してるかって？"
 	para "ずつきで木を"
-	line "揺らしてるんだ。"
+	line "ゆらしてるんだ。"
 	para "面白いぞ。"
-	line "君もやってみろよ！"
+	line "きみもやってみろよ！"
 	done
 
 Text_HeadbuttOutro:
-	text "ずつきで揺らすと"
-	para "たまに寝ている"
+	text "ずつきでゆらすと"
+	para "たまにねている"
 	line "ポケモンが落ちるんだ"
 	done
 
@@ -832,40 +832,40 @@ Text_IlexForestLass:
 
 IlexForestSignpostText:
 	text "ウバメの森の木は"
-	line "茂りすぎて"
+	line "しげりすぎて"
 	cont "空が見えない。"
 	para "落とし物には"
 	line "気をつけて。"
 	done
 
 Text_IlexForestShrine:
-	text "ウバメの森の祠…"
+	text "ウバメの森のほこら…"
 	para "森の守り神を"
-	line "祀っているんだ…"
+	line "まつっているんだ…"
 	done
 
 Text_ShrineCelebiEvent:
-	text "ウバメの森の祠…"
+	text "ウバメの森のほこら…"
 	para "森の守り神を"
-	line "祀っているんだ…"
+	line "まつっているんだ…"
 	para "おや？何だろう？"
 	para "穴が開いてる。"
-	line "ＧＳボールが"
+	line "ジーエスボールが"
 	cont "入りそうだ。"
-	para "ＧＳボールを"
+	para "ジーエスボールを"
 	line "入れますか？"
 	done
 
 Text_InsertGSBall:
 	text "<PLAYER>は"
-	line "ＧＳボールを入れた。"
+	line "ジーエスボールを入れた。"
 	done
 
 Text_KurtCaughtCelebi:
 	text "ふう、すごかったな！"
-	para "<PLAYER>，"
+	para "<PLAYER>、"
 	line "ありがとうよ！"
-	para "祠の伝説は"
+	para "ほこらの伝説は"
 	line "本当だったんだな。"
 	para "さっきの光景で"
 	line "ひらめいたぞ。"
@@ -876,9 +876,9 @@ Text_KurtCaughtCelebi:
 
 BugCatcherWayneSeenText:
 	text "そっと近づくなよ！"
-	line "驚くじゃないか！"
+	line "おどろくじゃないか！"
 	para "ポケモンが"
-	line "逃げちまったぞ！"
+	line "にげちまったぞ！"
 	done
 
 BugCatcherWayneBeatenText:

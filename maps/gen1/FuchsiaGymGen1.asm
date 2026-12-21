@@ -157,10 +157,10 @@ FuchsiaGymG1GymGuideScript:
 
 
 TrainerFuchsiaGymG1BSeenText:
-	text "ポケモンしょうぶは"
+	text "ポケモン勝負は"
 	line "力だけじゃない！"
 	para "せんりゃくだ！"
-	para "ちからまかせを"
+	para "力まかせを"
 	line "うわまわる戦法だ！"
 	done
 
@@ -170,8 +170,8 @@ TrainerFuchsiaGymG1BBeatenText:
 	done
 
 TrainerFuchsiaGymG1BAfterText:
-	text "ちからもちで"
-	line "あたまもよいのか？"
+	text "力もちで"
+	line "頭もよいのか？"
 	cont "いいせんりゃくだ！"
 	done
 
@@ -207,7 +207,7 @@ TrainerFuchsiaGymG1DAfterText:
 	text "どくやねむりの"
 	line "ワザがすきさ。"
 	cont "たたかいがおわっても"
-	cont "こうかがのこるからな"
+	cont "効果がのこるからな"
 	done
 
 TrainerFuchsiaGymG1ESeenText:
@@ -232,7 +232,7 @@ TrainerFuchsiaGymG1FSeenText:
 	text "おれもキョウせんせい"
 	line "からにんじゅつを"
 	cont "まなんでいる！"
-	para "むかしからにんじゃは"
+	para "昔からにんじゃは"
 	line "どうぶつをつかった！"
 	done
 
@@ -242,7 +242,7 @@ TrainerFuchsiaGymG1FBeatenText:
 
 TrainerFuchsiaGymG1FAfterText:
 	text "まだまだ"
-	line "べんきょうぶそくだ！"
+	line "勉強ぶそくだ！"
 	done
 
 TrainerFuchsiaGymG1GSeenText:
@@ -258,9 +258,9 @@ TrainerFuchsiaGymG1GBeatenText:
 	done
 
 TrainerFuchsiaGymG1GAfterText:
-	text "ひかりあるところに"
+	text "光あるところに"
 	line "かげがある！"
-	para "ひかりとかげ！"
+	para "光とかげ！"
 	line "どっちをえらぶ？"
 	done
 
@@ -270,7 +270,7 @@ FuchsiaGymG1KogaIntroText:
 	line "このおれに"
 	cont "いどむとはな！"
 	para "よかろう、にんじゃの"
-	line "ほんとうのきょうふを"
+	line "本当の今日ふを"
 	cont "みせてやろう！"
 	para "どくやねむりのワザの"
 	line "おそろしさを"
@@ -295,7 +295,7 @@ FuchsiaGymG1BadgeInfoText:
 	line "ポケモンのぼうぎょが"
 	cont "アップするぞ！"
 	para "さらに外でも"
-	line "なみのりがつかえる！"
+	line "なみのりがつ変える！"
 	done
 
 FuchsiaGymG1TakeThisText:
@@ -304,22 +304,22 @@ FuchsiaGymG1TakeThisText:
 	done
 
 FuchsiaGymG1TMExplanationText:
-	text "わざマシン０６は"
+	text "わざマシン06は"
 	line "どくどくだ！"
-	para "４００ねんいじょう"
+	para "400ねんいじょう"
 	line "つたわる"
 	cont "ひでんのワザだ！"
 	done
 
 FuchsiaGymG1NoRoomText:
 	text "こぞう、"
-	line "もちものを"
+	line "持ち物を"
 	cont "せいりしてこい！"
 	done
 
 FuchsiaGymG1AfterText:
 	text "どくどくをうけると"
-	line "たたかうたびに"
+	line "戦うたびに"
 	cont "くるしくなるぞ！"
 	para "てきもおそれる"
 	line "にちがいない！"
@@ -342,9 +342,9 @@ FuchsiaGymG1RematchWinText:
 	prompt
 
 FuchsiaGymG1RematchAfterText:
-	text "ひかりあるところに"
+	text "光あるところに"
 	line "かげがある……"
-	cont "きみはひかりなのだな"
+	cont "きみは光なのだな"
 	done
 
 FuchsiaGymG1GuideText:
@@ -354,7 +354,7 @@ FuchsiaGymG1GuideText:
 	para "キョウはちかくに"
 	line "みえるがじゃまされる"
 	para "カベのすきまを"
-	line "さがして"
+	line "探して"
 	cont "すすめ！"
 	done
 

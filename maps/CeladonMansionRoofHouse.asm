@@ -44,12 +44,12 @@ CeladonMansionRoofHousePharmacistNotNightText:
 	cont "日がしずんだあとに"
 
 	para "またきてくれよな！"
-	line "むかしむかし、"
+	line "昔昔、"
 	done
 
 CeladonMansionRoofHousePharmacistStoryText:
 	text "ある男の子が"
-	line "あたらしいじてんしゃを"
+	line "新しい自転車を"
 
 	para "もらったんだ……"
 	line "男の子はおおよろこびで"
@@ -69,10 +69,10 @@ CeladonMansionRoofHousePharmacistStoryText:
 	line "おもくてこげない！"
 
 	para "足を止めたとたん、"
-	line "じてんしゃがうしろに"
+	line "自転車がうしろに"
 	cont "さがりはじめた！"
 
-	para "まるでじてんしゃに"
+	para "まるで自転車に"
 	line "のろいがかかって"
 	cont "ひきずりこまれそう！"
 
@@ -98,7 +98,7 @@ CeladonMansionRoofHousePharmacistCurseText:
 	text "わざマシン03は"
 	line "「のろい」だ。"
 
-	para "相手のHPを少しずつ"
+	para "相手の体力を少しずつ"
 	line "けずっていく"
 	cont "おそろしいわざだぞ。"
 	done

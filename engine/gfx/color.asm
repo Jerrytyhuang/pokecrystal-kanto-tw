@@ -584,18 +584,16 @@ ApplyPals::
 	ret
 
 ApplyAttrmap::
-	farcall TW_FixGlyphAttrs
 	ldh a, [rLCDC]
 	bit B_LCDC_ENABLE, a
 	jr z, .UpdateVBank1
-	; Kanto TW: send tile ids and attributes together, cell by cell (the
-	; attributes alone over 4 frames showed new palettes on old tiles: the
-	; battle mons flashed in the text-box palette after the move menu)
 	ldh a, [hBGMapMode]
 	push af
-	xor a
+	ld a, $2
 	ldh [hBGMapMode], a
-	call TWAtomicBGTransfer
+	call DelayFrame
+	call DelayFrame
+	call DelayFrame
 	call DelayFrame
 	pop af
 	ldh [hBGMapMode], a

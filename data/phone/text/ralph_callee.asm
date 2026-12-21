@@ -1,7 +1,7 @@
 RalphAnswerPhoneText:
 	text "もしもし <PLAY_G>か"
 
-	para "でんわで なまえを"
+	para "電話で 名前を"
 	line "いうのは えらいな。"
 	cont "いいこ だぞ。"
 	done
@@ -9,7 +9,7 @@ RalphAnswerPhoneText:
 RalphAnswerPhoneDayText:
 	text "もしもし <PLAY_G>か"
 
-	para "でんわで なまえを"
+	para "電話で 名前を"
 	line "いうのは えらいな。"
 	cont "いいこ だぞ。"
 	done
@@ -17,7 +17,7 @@ RalphAnswerPhoneDayText:
 RalphAnswerPhoneNiteText:
 	text "もしもし <PLAY_G>か"
 
-	para "でんわで なまえを"
+	para "電話で 名前を"
 	line "いうのは えらいな。"
 	cont "いいこ だぞ。"
 	done
@@ -44,7 +44,7 @@ RalphGreetNiteText:
 	done
 
 RalphGenericText:
-	text "ポケモンは げんきか？"
+	text "ポケモンは 元気か？"
 	line "ちゃんと かわいがって"
 	cont "やるんだ ぞ。"
 	cont "！"

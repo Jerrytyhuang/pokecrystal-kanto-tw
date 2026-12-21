@@ -2,9 +2,9 @@
 	dw 9, 64 ; height (dm), weight (hg)
 
 	db   "ひなたぼっこがすき。"
-	next "あたまのはっぱで"
+	next "頭のはっぱで"
 	next "まわりのおんどを"
 
 	page "さぐりだして"
-	next "あたたかいばしょへと"
+	next "あたたかい場所へと"
 	next "いどうするのだ。@"

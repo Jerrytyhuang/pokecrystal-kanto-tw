@@ -1,10 +1,10 @@
 	db "つちへび@" ; species name
 	dw 15, 140 ; height (dm), weight (hg)
 
-	db   "たいようのひかりが"
+	db   "たいようの光が"
 	next "とどかないふかい"
 	next "どうくつのおくで"
 
 	page "ほとんど"
 	next "うごくことなく"
-	next "じっとくらしている。@"
+	next "じっと暮らしている。@"

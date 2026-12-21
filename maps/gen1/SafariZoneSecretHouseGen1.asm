@@ -36,18 +36,18 @@ SafariSecretG1WonText:
 	line "最初のトレーナーは"
 	cont "きみだ！"
 	para "キャンペーンの賞品が"
-	line "誰にも渡らないかと"
+	line "だれにもわたらないかと"
 	cont "心配していたんだ。"
 	para "おめでとう！"
 	line "きみの勝ちだ！"
 	done
 
 SafariSecretG1SurfText:
-	text "秘伝マシン03は"
+	text "ひでんマシン03は"
 	line "なみのりだ！"
 	para "ポケモンがきみを乗せ"
-	line "海を渡れるぞ！"
-	para "しかも秘伝マシンは"
+	line "海をわたれるぞ！"
+	para "しかもひでんマシンは"
 	line "なくならない！"
 	cont "何度でも使えるぞ！"
 	para "こんなすごい賞品が"

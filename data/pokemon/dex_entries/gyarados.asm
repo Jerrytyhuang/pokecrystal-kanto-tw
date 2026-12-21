@@ -1,4 +1,4 @@
-	db "きょうあく@" ; species name
+	db "今日あく@" ; species name
 	dw 65, 2350 ; height (dm), weight (hg)
 
 	db   "あらそいがおこるたび"
@@ -7,4 +7,4 @@
 
 	page "もやしつくす"
 	next "というおそろしい"
-	next "でんせつがある。@"
+	next "伝説がある。@"

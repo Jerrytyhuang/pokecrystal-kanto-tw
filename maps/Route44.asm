@@ -363,7 +363,7 @@ FisherEdgarAfterBattleText:
 	done
 
 BirdKeeperVance1SeenText:
-	text "でんせつのとりポケモン"
+	text "伝説のとりポケモン"
 	line "をしってるか？"
 	done
 
@@ -375,11 +375,11 @@ BirdKeeperVance1BeatenText:
 BirdKeeperVanceLegendaryBirdsText:
 	text "フリーザー、サンダー、"
 	line "ファイヤーが3びきの"
-	cont "でんせつのとりだ。"
+	cont "伝説のとりだ。"
 	cont "。"
 
 	para "でもほかにも"
-	line "でんせつのとりポケモン"
+	line "伝説のとりポケモン"
 	cont "がいるらしいぞ。"
 	done
 
@@ -402,8 +402,8 @@ PsychicPhilBeatenText:
 	done
 
 PsychicPhilAfterBattleText:
-	text "かつとしんじることが"
-	line "たいせつなのよ。"
+	text "勝つとしんじることが"
+	line "大切なのよ。"
 	done
 
 PokemaniacZachSeenText:
@@ -442,14 +442,14 @@ CooltrainermAllenBeatenText:
 
 CooltrainermAllenAfterBattleText:
 	text "わあ、バッジいっぱい。"
-	line "さすがにつよいな。"
+	line "さすがに強いな。"
 	cont "。"
 
 	para "エンジュジムのマツバは"
 	line "まだしゅぎょうしてる"
 	cont "のかなあ？"
 
-	para "むかしコテンパンに"
+	para "昔コテンパンに"
 	line "やられたんだ。"
 	done
 
@@ -457,8 +457,8 @@ CooltrainerfCybilSeenText:
 	text "つよそうだな。"
 
 	para "すぐれたトレーナーは"
-	line "ほんのうでつよいあいて"
-	cont "をさがすものだ。"
+	line "ほんのうで強い相手"
+	cont "を探すものだ。"
 	done
 
 CooltrainerfCybilBeatenText:
@@ -467,7 +467,7 @@ CooltrainerfCybilBeatenText:
 	done
 
 CooltrainerfCybilAfterBattleText:
-	text "なんどもたたかって"
+	text "なんども戦って"
 	line "つよくなるんだ。"
 	cont "。"
 
@@ -477,14 +477,14 @@ CooltrainerfCybilAfterBattleText:
 	done
 
 Route44Sign1Text:
-	text "44ばんどうろ"
-	line "こおりのぬけみち"
+	text "44ばん道路"
+	line "氷のぬけみち"
 	done
 
 Route44Sign2Text:
-	text "44ばんどうろ"
+	text "44ばん道路"
 
-	para "チョウジ － フスベ"
+	para "チョウジ ー フスベ"
 	done
 
 Route44_MapEvents:

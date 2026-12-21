@@ -28,8 +28,8 @@ CherrygroveGymSpeechHousePokefanMText:
 CherrygroveGymSpeechHouseBugCatcherText:
 	text "大きくなったら"
 	line "ジムリーダーになるぞ！"
-	para "ともだちのポケモンと"
-	line "しょうぶして"
+	para "友達のポケモンと"
+	line "勝負して"
 	cont "つよくしているん"
 	cont "だよ！"
 	done

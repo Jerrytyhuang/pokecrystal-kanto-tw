@@ -155,8 +155,8 @@ def main() -> int:
         return 1
     outdir = ROOT / "patches"
     outdir.mkdir(exist_ok=True)
-    ips = outdir / "pokecrystal-kanto-tw.ips"
-    bps = outdir / "pokecrystal-kanto-tw.bps"
+    ips = outdir / "pokecrystal-kanto-jp.ips"
+    bps = outdir / "pokecrystal-kanto-jp.bps"
     alts = []
     rev1_path = next((p for p in REV1_CANDIDATES if p.exists()), None)
     if rev1_path and sha1(rev1_path.read_bytes()) == EXPECTED_REV1:
@@ -165,7 +165,7 @@ def main() -> int:
     else:
         print("WARNING: v1.1 ROM not found; IPS will only be exact on v1.0", file=sys.stderr)
     write_ips(src, dst, ips, tuple(alts))
-    write_bps(src, dst, bps, metadata=b"pokecrystal-kanto-tw")
+    write_bps(src, dst, bps, metadata=b"pokecrystal-kanto-jp")
     print("stock", h)
     print("patched", sha1(dst))
     print("wrote", ips, ips.stat().st_size)

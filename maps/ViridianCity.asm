@@ -115,15 +115,15 @@ ViridianCityMartSign:
 
 ViridianCityCoffeeGrampsQuestionText:
 	text "やあ若いの！"
-	line "コーヒーを2杯飲んで"
+	line "コーヒーを2ばい飲んで"
 
-	para "目が冴えてるぞ！"
+	para "目がさえてるぞ！"
 
 	para "話し相手が欲しい"
-	line "お前で我慢しよう！"
+	line "お前でがまんしよう！"
 
 	para "こう見えてわしは"
-	line "昔ポケモン捕まえの"
+	line "昔ポケモンつかまえの"
 	cont "名人だったのだ。"
 
 	para "信じるかね？"
@@ -136,7 +136,7 @@ ViridianCityCoffeeGrampsBelievedText:
 	done
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "何だと小僧！"
+	text "何だとこぞう！"
 
 	para "もう少し若けりゃ"
 	line "痛い目をみせて"
@@ -154,9 +154,9 @@ ViridianCityGrampsNearGymText:
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "挑むつもりかね？"
+	text "いどむつもりかね？"
 
-	para "幸運を祈るよ。"
+	para "幸運をいのるよ。"
 	line "必要だろうからな。"
 	done
 
@@ -164,11 +164,11 @@ ViridianCityDreamEaterFisherText:
 	text "ふわあ…"
 
 	para "日の当たる所で"
-	line "寝てたみたいだ。"
+	line "ねてたみたいだ。"
 
 	para "…スリープにゆめを"
 	line "食われるゆめを見た。"
-	cont "妙だなあ。"
+	cont "みょうだなあ。"
 
 	para "おや？"
 	line "これは何だ？"
@@ -176,7 +176,7 @@ ViridianCityDreamEaterFisherText:
 	para "このわざマシンは"
 	line "どこから出たんだ？"
 
-	para "薄気味悪いから"
+	para "うす気味悪いから"
 	line "お前にやるよ。"
 	done
 
@@ -189,7 +189,7 @@ ViridianCityDreamEaterFisherGotDreamEaterText:
 
 ViridianCityYoungsterText:
 	text "トキワの森には"
-	line "色々落ちてるらしい。"
+	line "いろいろ落ちてるらしい。"
 	done
 
 ViridianCitySignText:
@@ -200,7 +200,7 @@ ViridianCitySignText:
 
 ViridianGymSignText:
 	text "トキワポケモンジム"
-	line "リーダー：……"
+	line "リーダー:……"
 
 	para "この先の文字が"
 	line "読めない……"
@@ -210,7 +210,7 @@ ViridianCityWelcomeSignText:
 	text "ようこそトキワへ"
 
 	para "セキエイ高原へ"
-	line "続く玄関口"
+	line "続くげんかん口"
 	done
 
 TrainerHouseSignText:

@@ -21,7 +21,7 @@ PokemonTower1FG1ChannelerScript:
 PokemonTower1FG1ReceptionistScriptText:
 	text "ポケモンタワーは"
 	line "なくなった ポケモンを"
-	cont "まつる 塔だよ。"
+	cont "まつる とうだよ。"
 	done
 
 PokemonTower1FG1WomanScriptText:

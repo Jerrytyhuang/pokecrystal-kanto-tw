@@ -51,7 +51,7 @@ CinnabarIslandBlueText:
 	line "チャンピオンだった…"
 
 	para "おせっかいなレッドに"
-	line "邪魔されたがな……"
+	line "じゃまされたがな……"
 
 	para "それで なんの用だ？"
 	line "戦いたいのか？"
@@ -61,22 +61,22 @@ CinnabarIslandBlueText:
 
 	para "まわりを見てみろ……"
 
-	para "火山が噴火して"
+	para "火山がふんかして"
 	line "街がひとつ丸ごと"
 	cont "消えてしまった。"
 
 	para "ポケモン勝負で"
 	line "勝った負けたと言っても"
 
-	para "自然が怒れば"
-	line "一瞬で全部消える。"
+	para "自然がおこれば"
+	line "いっしゅんで全部消える。"
 
 	para "……"
 
 	para "そういうことだ……"
 
 	para "でも おれだって"
-	line "トレーナーの端くれ。"
+	line "トレーナーのはしくれ。"
 
 	para "強い相手を見れば"
 	line "戦いたくもなる。"
@@ -100,7 +100,7 @@ CinnabarIslandSignText:
 	text "グレン島"
 
 	para "燃え上がる情熱の"
-	line "炎の島"
+	line "ほのおの島"
 	done
 
 CinnabarIsland_MapEvents:

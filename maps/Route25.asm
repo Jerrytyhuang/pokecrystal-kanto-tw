@@ -237,7 +237,7 @@ Route25MistyLeavesMovement:
 
 Route25MistyDateText:
 	text "カスミ:あっ！なんで"
-	line "邪魔しにくるのよ！"
+	line "じゃましにくるのよ！"
 
 	para "こういう人のこと"
 	line "何ていうか知ってる？"
@@ -259,9 +259,9 @@ Route25MistyDateText:
 
 SchoolboyDudleySeenText:
 	text "6人のトレーナーに"
-	line "勝ったら豪華賞品！"
+	line "勝ったらごうか賞品！"
 
-	para "挑戦するかい？"
+	para "ちょうせんするかい？"
 	done
 
 SchoolboyDudleyBeatenText:
@@ -269,8 +269,8 @@ SchoolboyDudleyBeatenText:
 	done
 
 SchoolboyDudleyAfterBattleText:
-	text "全力を尽くした。"
-	line "悔いはないよ。"
+	text "全力をつくした。"
+	line "くいはないよ。"
 	done
 
 LassEllenSeenText:
@@ -283,8 +283,8 @@ LassEllenBeatenText:
 	done
 
 LassEllenAfterBattleText:
-	text "全力を尽くした。"
-	line "悔いはないよ。"
+	text "全力をつくした。"
+	line "くいはないよ。"
 	done
 
 SchoolboyJoeSeenText:
@@ -297,13 +297,13 @@ SchoolboyJoeBeatenText:
 	done
 
 SchoolboyJoeAfterBattleText:
-	text "全力を尽くした。"
-	line "悔いはないよ。"
+	text "全力をつくした。"
+	line "くいはないよ。"
 	done
 
 LassLauraSeenText:
 	text "わたしが4人目よ！"
-	line "疲れたかしら？"
+	line "つかれたかしら？"
 	done
 
 LassLauraBeatenText:
@@ -311,8 +311,8 @@ LassLauraBeatenText:
 	done
 
 LassLauraAfterBattleText:
-	text "全力を尽くした。"
-	line "悔いはないよ。"
+	text "全力をつくした。"
+	line "くいはないよ。"
 	done
 
 CamperLloydSeenText:
@@ -325,8 +325,8 @@ CamperLloydBeatenText:
 	done
 
 CamperLloydAfterBattleText:
-	text "全力を尽くした。"
-	line "悔いはないよ。"
+	text "全力をつくした。"
+	line "くいはないよ。"
 	done
 
 LassShannonSeenText:
@@ -339,8 +339,8 @@ LassShannonBeatenText:
 	done
 
 LassShannonAfterBattleText:
-	text "全力を尽くした。"
-	line "悔いはないよ。"
+	text "全力をつくした。"
+	line "くいはないよ。"
 	done
 
 SupernerdPatSeenText:
@@ -348,12 +348,12 @@ SupernerdPatSeenText:
 
 	para "あの6人とは無関係。"
 
-	para "疲れてるところを"
-	line "狙ってやったのさ！"
+	para "つかれてるところを"
+	line "ねらってやったのさ！"
 	done
 
 SupernerdPatBeatenText:
-	text "ぜんぜん疲れてない？"
+	text "ぜんぜんつかれてない？"
 	done
 
 SupernerdPatAfterBattleText:

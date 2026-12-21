@@ -146,22 +146,22 @@ VermilionCityG1HarborSign:
 
 
 VermilionCityG1BeautyScriptText:
-	text "ここは環境汚染に"
+	text "ここはかん今日おせんに"
 	line "気をつけてるの！"
 	para "ベトベターは毒の"
-	line "汚泥で増えるそうよ！"
+	line "おでいで増えるそうよ！"
 	done
 
 VermilionCityG1Gambler2ScriptText:
 	text "この土地に家を建てる"
 	line "予定なんだ。"
 	para "ポケモンが地面を"
-	line "踏み固めてるよ。"
+	line "ふみかためてるよ。"
 	done
 
 VermilionCityG1Sailor2ScriptText:
 	text "サントアンヌ号は"
-	line "有名な豪華客船さ。"
+	line "有名なごうか客船さ。"
 	para "毎年一回クチバ港に"
 	line "寄港するんだ。"
 	done
@@ -172,18 +172,18 @@ VermilionCityG1SignText:
 	done
 
 VermilionCityG1NoticeSignText:
-	text "ちゅうい！"
-	para "12番道路は眠った"
+	text "注意！"
+	para "12番道路はねむった"
 	line "ポケモンに道を"
-	cont "塞がれています。"
+	cont "ふさがれています。"
 	para "イワヤマトンネルから"
-	line "シオンへ迂回を。"
+	line "シオンへうかいを。"
 	para "クチバ警察署"
 	done
 
 VermilionCityG1FanClubSignText:
 	text "ポケモン大好きクラブ"
-	line "ファンみんな大歓迎！"
+	line "ファンみんな大かんげい！"
 	done
 
 VermilionCityG1GymSignText:
@@ -228,7 +228,7 @@ VermilionCityG1Gambler1Text:
 VermilionCityG1Gambler1LeftText:
 	text "サントアンヌ号はもう"
 	line "出港しちゃったよ！"
-	para "戻ってくるのは来年"
+	para "もどってくるのは来年"
 	line "だろうね。"
 	done
 
@@ -238,7 +238,7 @@ VermilionCityG1MachopText:
 	done
 
 VermilionCityG1MachopStompText:
-	text "地面を踏み固めてる。"
+	text "地面をふみかためてる。"
 	line "。"
 	done
 
@@ -255,13 +255,13 @@ VermilionCityG1JennyOfferText:
 	line "トレーナーなんだね！"
 	para "いたずら好きの"
 	line "ゼニガメを保護したの"
-	para "面倒を見てくれるかい"
+	para "めんどうを見てくれるかい"
 	line "？"
 	done
 
 VermilionCityG1JennyTakeText:
 	text "よし！ゼニガメを"
-	line "よろしく頼むよ！"
+	line "よろしくたのむよ！"
 	done
 
 VermilionCityG1JennyNoText:

@@ -40,24 +40,24 @@ PewterPokecenter1FTeacherText:
 	line "グレンとうのジムも"
 	cont "なくなったんだって。"
 
-	para "ほんとうにおどろいた。"
+	para "本当におどろいた。"
 
-	para "……ん？でんわ中だ、"
+	para "……ん？電話中だ、"
 	line "あっちへいけよ！"
 	done
 
 PewterJigglypuffText:
-	text "プリン：プー"
+	text "プリン:プー"
 	line "ププー！"
 	done
 
 PewterPokecenter1FBugCatcherText:
-	text "プリンのうたをきくと"
+	text "プリンのうたを聞くと"
 	line "ほとんどのポケモンが"
 	cont "ねむくなるんだ。"
 
 	para "ねている間だけ"
-	line "つかえるわざも"
+	line "つ変えるわざも"
 	cont "あるらしいよ。"
 	done
 

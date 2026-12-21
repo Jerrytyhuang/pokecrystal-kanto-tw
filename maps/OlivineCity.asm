@@ -171,9 +171,9 @@ OlivineCityRivalText:
 	para "またおまえか？"
 
 	para "ビビるな、おまえなど"
-	line "あいてにするきもない。"
+	line "相手にするきもない。"
 
-	para "よわいといえばここの"
+	para "弱いといえばここの"
 	line "ジムリーダーはいま"
 	cont "ここにはいないぞ。"
 
@@ -200,9 +200,9 @@ OlivineCitySailor1Text:
 	line "あぶないけれど"
 
 	para "まっくらなよるのうみは"
-	line "もっときけんなのよ！"
+	line "もっと危険なのよ！"
 
-	para "とうだいのひかりが"
+	para "とうだいの光が"
 	line "みちをしめさないと"
 	cont "ふねはぜんぜん"
 	cont "すすめないのよ。"
@@ -234,7 +234,7 @@ OlivineCitySailor2Text:
 OlivineCitySignText:
 	text "アサギシティ"
 
-	para "がいこくにいちばん"
+	para "がいこくに一番"
 	line "ちかいみなとまち"
 	done
 
@@ -245,7 +245,7 @@ OlivineCityPortSignText:
 
 OlivineGymSignText:
 	text "アサギシティジム"
-	line "リーダー：ミカン"
+	line "リーダー:ミカン"
 
 	para "てっぺきのガードガール"
 	done

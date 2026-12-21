@@ -41,7 +41,7 @@ TrainerPokemonTower4FG1ABeatenText:
 	done
 
 TrainerPokemonTower4FG1AAfterText:
-	text "きっと　ゆめを"
+	text "きっと ゆめを"
 	line "みてるのね……"
 	done
 
@@ -68,11 +68,11 @@ TrainerPokemonTower4FG1CSeenText:
 
 TrainerPokemonTower4FG1CBeatenText:
 	text "えっ？"
-	line "だれ？　なに？"
+	line "だれ？ なに？"
 	done
 
 TrainerPokemonTower4FG1CAfterText:
-	text "なくなった　ポケモンの"
+	text "なくなった ポケモンの"
 	line "やすらかなねむりを……"
 	done
 PokemonTower4FGen1_MapEvents:

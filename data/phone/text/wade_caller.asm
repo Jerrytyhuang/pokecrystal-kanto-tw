@@ -15,7 +15,7 @@ WadeAreYourMonGrowingText:
 
 WadeDefeatedMonText:
 	text "さっき いちげきで"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
@@ -26,7 +26,7 @@ WadeDefeatedMonText:
 	done
 
 WadeLostAMonText:
-	text "さっき やせいの"
+	text "さっき 野生の"
 	line "@"
 	text_ram wStringBuffer4
 	text_start
@@ -40,7 +40,7 @@ WadeLostAMonText:
 	done
 
 WadeBattleRematchText:
-	text "ポケモン しょうぶ"
+	text "ポケモン 勝負"
 	line "しない かい？"
 
 	para "こんどは まえと"
@@ -58,7 +58,7 @@ WadeHangUpText:
 	done
 
 WadeBugCatchingContestText:
-	text "きょう しぜんこうえん"
+	text "今日 自然こうえん"
 	line "むしとりたいかい だよ"
 
 	para "<PLAY_G> は"
@@ -85,13 +85,13 @@ WadeNoBerriesText:
 	para "ごめんね、まだ"
 	line "ひろって ないんだ。"
 
-	para "ひろったら でんわ"
+	para "ひろったら 電話"
 	line "するから もう少し"
 	cont "まってて ね。"
 	done
 
 WadeQuickBattleText:
-	text "はやく しょうぶしよ！"
+	text "はやく 勝負しよ！"
 
 	para "場所は @"
 	text_ram wStringBuffer5

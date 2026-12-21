@@ -64,10 +64,10 @@ BlaineIntroText:
 	text "カツラ「ウオーッ！」"
 
 	para "グレンのジムは"
-	line "噴火で焼失したわい。"
+	line "ふんかで焼失したわい。"
 
-	para "だが今はこの洞窟で"
-	line "ジムを再開しとる。"
+	para "だが今はこのどうくつで"
+	line "ジムを再開し取る。"
 
 	para "わしに勝てたなら"
 	line "バッジをやろう！"
@@ -78,7 +78,7 @@ BlaineIntroText:
 
 BlaineWinLossText:
 	text "カツラ「お見事じゃ。"
-	line "燃え尽きたわい……」"
+	line "もえつきたわい……」"
 
 	para "クリムゾンバッジだ！"
 	done
@@ -97,7 +97,7 @@ BlaineAfterBattleText:
 	done
 
 BlaineFightDoneText:
-	text "カツラ「わしの炎は"
+	text "カツラ「わしのほのおは"
 	line "もっと強くなるぞ。"
 	cont "覚えておれよ！」"
 	done
@@ -111,7 +111,7 @@ SeafoamGymGuideWinText:
 	line "なってて探すのに"
 	cont "苦労したぜ。"
 
-	para "ま、俺の助言なしでも"
+	para "ま、おれの助言なしでも"
 	line "お前は十分強いな！"
 	done
 

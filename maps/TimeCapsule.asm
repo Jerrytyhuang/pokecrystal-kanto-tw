@@ -47,7 +47,7 @@ TimeCapsuleFriendScript:
 	end
 
 .FriendReadyText:
-	text "おともだちのじゅんびが"
+	text "お友達の準備が"
 	line "できました。"
 	done
 

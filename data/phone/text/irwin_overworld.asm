@@ -1,6 +1,6 @@
 IrwinAskNumber1Text:
 	text "きみはいままでで"
-	line "さいきょうのトレーナー"
+	line "さい今日のトレーナー"
 
 	para "えっ？ヤドンをみんな"
 	line "すくったってきみかい？"
@@ -8,16 +8,16 @@ IrwinAskNumber1Text:
 
 	para "どおりでかてないわけだ"
 
-	para "ねえ！でんわばんごう"
-	line "おしえてくれよ！"
+	para "ねえ！電話番号"
+	line "教えてくれよ！"
 
 	para "これからのきみの"
 	line "かつやくをしりたいんだ"
 	done
 
 IrwinAskNumber2Text:
-	text "でんわばんごうを"
-	line "おしえてくれるかい？"
+	text "電話番号を"
+	line "教えてくれるかい？"
 	done
 
 IrwinNumberAcceptedText:
@@ -38,7 +38,7 @@ IrwinNumberDeclinedText:
 	done
 
 IrwinPhoneFullText:
-	text "でんわちょうがもう"
+	text "電話ちょうがもう"
 	line "いっぱいみたいだ……"
 
 	para "にんきものなんだね！"

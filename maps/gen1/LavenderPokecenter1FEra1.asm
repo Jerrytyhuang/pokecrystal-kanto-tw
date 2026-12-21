@@ -23,7 +23,7 @@ LavenderPokecenterG1GentlemanScriptText:
 LavenderPokecenterG1LittleGirlScriptText:
 	text "カラカラのお母さんが"
 	line "よ、"
-	cont "ロケット団から逃げて"
+	cont "ロケット団からにげて"
 	cont "死んだのを見たんだ！"
 	done
 LavenderPokecenter1FEra1_MapEvents:

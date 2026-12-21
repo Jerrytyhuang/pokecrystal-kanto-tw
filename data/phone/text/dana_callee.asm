@@ -21,7 +21,7 @@ DanaAnswerPhoneNiteText:
 	text "。"
 
 	para "<PLAY_G>かな？"
-	line "げんきしてる？"
+	line "元気してる？"
 	done
 
 DanaGreetText:
@@ -55,9 +55,9 @@ DanaGenericText:
 	text "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "げんきすぎてこわい"
+	line "元気すぎてこわい"
 	cont "くらいなのよ。"
 
 	para "きみのポケモンは"
-	line "げんきにしてる？"
+	line "元気にしてる？"
 	done

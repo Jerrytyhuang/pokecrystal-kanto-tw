@@ -93,7 +93,7 @@ PlayersHousePCScript:
 	end
 
 PlayersRadioText1:
-	text "オーキドはかせの"
+	text "オーキド博士の"
 	line "ポケモンこうざ！"
 	cont "じかいもおたのしみに！"
 	done
@@ -103,8 +103,8 @@ PlayersRadioText2:
 	done
 
 PlayersRadioText3:
-	text "おあいては"
-	line "DJクルミでした！"
+	text "お相手は"
+	line "ディージェイクルミでした！"
 	done
 
 PlayersRadioText4:

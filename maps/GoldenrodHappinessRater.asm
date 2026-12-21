@@ -70,7 +70,7 @@ HappinessRatersHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodHappinessRaterTeacherText:
-	text "ポケモンをたいせつに"
+	text "ポケモンを大切に"
 	line "していればきっと"
 	cont "あいじょうをかえすわ。"
 	para "ん？ちょっとみせて。"
@@ -111,7 +111,7 @@ GoldenrodHappinessRatingText_LooksMean:
 	done
 
 GoldenrodHappinessRaterPokefanMText:
-	text "しょうぶにまけてばかり"
+	text "勝負にまけてばかり"
 	line "でひんしにさせすぎた。"
 	cont "……"
 	para "だからポケモンが"
@@ -120,7 +120,7 @@ GoldenrodHappinessRaterPokefanMText:
 	done
 
 GoldenrodHappinessRaterTwinText:
-	text "どうぐをつかうと"
+	text "道具を使うと"
 	line "ポケモンがいつも"
 	cont "すごくよろこぶのよ！"
 	done

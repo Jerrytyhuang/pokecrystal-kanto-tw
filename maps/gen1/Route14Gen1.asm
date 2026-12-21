@@ -61,7 +61,7 @@ Route14G1Sign:
 	jumptext Route14G1SignText
 
 TrainerRoute14G1ASeenText:
-	text "技マシンを使って"
+	text "わざマシンを使って"
 	line "いい技を"
 	cont "覚えさせるんだ！"
 	done
@@ -72,7 +72,7 @@ TrainerRoute14G1ABeatenText:
 	done
 
 TrainerRoute14G1AAfterText:
-	text "秘伝マシン持ってるか"
+	text "ひでんマシン持ってるか"
 	line "その技はポケモンが"
 	cont "ずっと忘れられないぞ"
 	cont "。"
@@ -81,7 +81,7 @@ TrainerRoute14G1AAfterText:
 TrainerRoute14G1BSeenText:
 	text "おれのとりポケモンは"
 	line "戦いの準備"
-	cont "万端だぜ。"
+	cont "ばんたんだぜ。"
 	done
 
 TrainerRoute14G1BBeatenText:
@@ -95,9 +95,9 @@ TrainerRoute14G1BAfterText:
 	done
 
 TrainerRoute14G1CSeenText:
-	text "タマムシで技マシンが"
+	text "タマムシでわざマシンが"
 	line "売ってるぜ！"
-	cont "でも秘伝マシンは"
+	cont "でもひでんマシンは"
 	cont "めったに手に入らねえ"
 	done
 
@@ -109,7 +109,7 @@ TrainerRoute14G1CBeatenText:
 TrainerRoute14G1CAfterText:
 	text "同じタイプの技を"
 	line "覚えさせると"
-	cont "威力が上がるんだぜ。"
+	cont "いりょくが上がるんだぜ。"
 	done
 
 TrainerRoute14G1DSeenText:
@@ -119,18 +119,18 @@ TrainerRoute14G1DSeenText:
 	done
 
 TrainerRoute14G1DBeatenText:
-	text "撃ち"
+	text "うち"
 	line "落とされた！"
 	done
 
 TrainerRoute14G1DAfterText:
 	text "とりポケモンは"
-	line "おれの恋人さ！"
+	line "おれのこいびとさ！"
 	done
 
 TrainerRoute14G1ESeenText:
 	text "伝説のポケモンの"
-	line "噂を聞いたことが"
+	line "うわさを聞いたことが"
 	cont "あるかい？"
 	done
 
@@ -140,7 +140,7 @@ TrainerRoute14G1EBeatenText:
 	done
 
 TrainerRoute14G1EAfterText:
-	text "伝説の3匹は"
+	text "伝説の3ひきは"
 	line "どれもすごい"
 	cont "とりポケモンなんだ。"
 	done
@@ -180,7 +180,7 @@ TrainerRoute14G1GAfterText:
 
 TrainerRoute14G1HSeenText:
 	text "いいぜ！"
-	line "ちょうど暇つぶしを"
+	line "ちょうどひまつぶしを"
 	cont "探してたんだ！"
 	done
 
@@ -218,7 +218,7 @@ TrainerRoute14G1JSeenText:
 	done
 
 TrainerRoute14G1JBeatenText:
-	text "吹き飛"
+	text "ふき飛"
 	line "ばされた！"
 	done
 

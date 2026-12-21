@@ -60,11 +60,11 @@ TW_DrawNamingKeyboard::
 	ret
 
 .Page:
-	db "ページ@"
+	db "翻頁@"
 .Del:
-	db "けす@"
+	db "刪除@"
 .End:
-	db "おわり@"
+	db "結束@"
 
 .PlaceOne:
 	ld a, [de]

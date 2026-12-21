@@ -45,7 +45,7 @@ SoulHouseTeacherText:
 
 SoulHouseLassText:
 	text "たくさんあるんだ。"
-	line "おかあさんと一緒に"
+	line "お母さんといっしょに"
 	done
 
 SoulHouseGrannyText:
@@ -53,7 +53,7 @@ SoulHouseGrannyText:
 	line "いっしょにくらした"
 
 	para "ポケモンたち……"
-	line "まごのようにだいじに"
+	line "まごのように大事に"
 	done
 
 SoulHouse_MapEvents:

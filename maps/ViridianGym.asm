@@ -62,7 +62,7 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "グリーン：よう！"
+	text "グリーン:よう！"
 	line "ついにここまで来たか"
 
 	para "グレン島では"
@@ -74,7 +74,7 @@ LeaderBlueBeforeText:
 	para "……"
 
 	para "ジョウトのジムを"
-	line "全部制覇したって？"
+	line "全部せいはしたって？"
 
 	para "ふん！ジョウトの"
 	line "ジムもたいした"
@@ -86,20 +86,20 @@ LeaderBlueBeforeText:
 	line "勝負で確かめて"
 	cont "やるぜ！"
 
-	para "覚悟はいいか、"
+	para "かくごはいいか、"
 	line "ジョウトの王者よ？"
 	done
 
 LeaderBlueWinText:
-	text "グリーン：なんだと？"
+	text "グリーン:なんだと？"
 
-	para "この俺が"
+	para "このおれが"
 	line "負けるなんて…"
 
 	para "……"
 
 	para "ちっ、仕方ない…"
-	line "持ってけ——"
+	line "持ってけーー"
 	cont "グリーンバッジだ。"
 	done
 
@@ -109,23 +109,23 @@ Text_ReceivedEarthBadge:
 	done
 
 LeaderBlueAfterText:
-	text "グリーン：……"
+	text "グリーン:……"
 
-	para "俺の見込み違いだ。"
-	line "確かに腕のある"
+	para "おれのみこみちがいだ。"
+	line "確かにうでのある"
 	cont "トレーナーだな。"
 
 	para "だがいつか必ず"
-	line "お前を倒してやる！"
+	line "お前をたおしてやる！"
 
 	para "忘れるなよ！"
 	done
 
 LeaderBlueEpilogueText:
-	text "グリーン：いいか。"
+	text "グリーン:いいか。"
 
-	para "俺が倒すまで"
-	line "他の奴に負けんじゃ"
+	para "おれがたおすまで"
+	line "他のやつに負けんじゃ"
 	cont "ねえぞ！わかったな？"
 	done
 
@@ -137,18 +137,18 @@ ViridianGymGuideText:
 
 	para "ここのリーダーは"
 	line "3年前王者と"
-	cont "激戦を繰り広げた男だ"
+	cont "激戦をくりひろげた男だ"
 
 	para "手強い相手だぞ。"
 
 	para "全力で"
-	line "挑んでこい！"
+	line "いどんでこい！"
 	done
 
 ViridianGymGuideWinText:
 	text "すごいな、お前…"
 
-	para "涙が出そうなほど"
+	para "なみだが出そうなほど"
 	line "熱い勝負だったぜ。"
 	cont "感動したぞ。"
 	done

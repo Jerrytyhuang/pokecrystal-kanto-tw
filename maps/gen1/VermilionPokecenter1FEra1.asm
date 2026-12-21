@@ -17,7 +17,7 @@ VermilionPokecenterG1SailorScript:
 
 VermilionPokecenterG1FishingGuruScriptText:
 	text "おなじレベルでも"
-	line "ポケモンののうりょくは"
+	line "ポケモンの能力は"
 	cont "ちがってくるぞ。"
 	para "トレーナーがそだてた"
 	line "ポケモンは野生より強い"

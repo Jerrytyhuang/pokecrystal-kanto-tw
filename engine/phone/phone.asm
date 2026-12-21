@@ -636,19 +636,18 @@ GetCallerName:
 	and a
 	jr z, .NotTrainer
 
-	; Kanto TW: CJK glyphs are 2 tiles tall, so name + class share one row
-	; (squeezed if 4+ glyphs) instead of overlapping across rows y and y+1.
 	call Phone_GetTrainerName
+	push hl
 	push bc
-	place_string_sq
-	ld a, ' '
+	call PlaceString
+	ld a, ':'
 	ld [bc], a
-	inc bc
-	ld h, b
-	ld l, c
 	pop bc
+	pop hl
+	ld de, SCREEN_WIDTH + 3
+	add hl, de
 	call Phone_GetTrainerClassName
-	place_string_sq
+	call PlaceString
 	ret
 
 .NotTrainer:

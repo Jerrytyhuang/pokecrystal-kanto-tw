@@ -1,10 +1,10 @@
-	db "かえる@" ; species name
+	db "変える@" ; species name
 	dw 11, 339 ; height (dm), weight (hg)
 
-	db   "喉を大きく膨らませて"
+	db   "のどを大きくふくらませて"
 	next "大きな声で歌い出すと"
 	next "近くにいたニョロモや"
 
 	page "ニョロゾたちが"
-	next "次々と周りに"
+	next "つぎつぎと周りに"
 	next "集まってくる。@"

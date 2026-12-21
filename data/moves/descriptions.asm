@@ -265,7 +265,7 @@ MoveFDDescription:
 MoveFEDescription:
 MoveFFDescription:
 Move00Description:
-	db "?@"
+	db "？@"
 
 PoundDescription:
 	db   "前足やしっぽで"
@@ -277,11 +277,11 @@ KarateChopDescription:
 
 DoubleslapDescription:
 	db   "連続で"
-	next "２〜５回たたく。@"
+	next "2ー5回たたく。@"
 
 CometPunchDescription:
 	db   "連続で"
-	next "２〜５回なぐる。@"
+	next "2ー5回なぐる。@"
 
 MegaPunchDescription:
 	db   "力をこめて"
@@ -292,19 +292,19 @@ PayDayDescription:
 	next "後で拾える。@"
 
 FirePunchDescription:
-	db   "炎のパンチ。"
+	db   "ほのおのパンチ。"
 	next "ときどきやけどにする。@"
 
 IcePunchDescription:
-	db   "冷凍のパンチ。"
-	next "ときどきこおりにする。@"
+	db   "れいとうのパンチ。"
+	next "ときどき氷にする。@"
 
 ThunderpunchDescription:
 	db   "電気のパンチ。"
 	next "ときどきまひにする。@"
 
 ScratchDescription:
-	db   "鋭いツメで"
+	db   "するどいツメで"
 	next "相手をひっかく。@"
 
 VicegripDescription:
@@ -313,15 +313,15 @@ VicegripDescription:
 
 GuillotineDescription:
 	db   "ハサミで断つ。"
-	next "一撃ひっさつ。@"
+	next "いちげきひっさつ。@"
 
 RazorWindDescription:
-	db   "１ターン目でため"
-	next "２ターン目で攻撃。@"
+	db   "1ターン目でため"
+	next "2ターン目でこうげき。@"
 
 SwordsDanceDescription:
-	db   "戦いのまいを踊り"
-	next "攻撃をぐーんと上昇。@"
+	db   "戦いのまいをおどり"
+	next "こうげきをぐーんとじょうしょう。@"
 
 CutDescription:
 	db   "ツメやカマで"
@@ -329,7 +329,7 @@ CutDescription:
 
 GustDescription:
 	db   "強い風をおこして"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 WingAttackDescription:
 	db   "つばさを広げて"
@@ -337,15 +337,15 @@ WingAttackDescription:
 
 WhirlwindDescription:
 	db   "相手をふきとばし"
-	next "戦闘を終わらせる。@"
+	next "せんとうを終わらせる。@"
 
 FlyDescription:
-	db   "１ターン目で飛び"
-	next "２ターン目で攻撃。@"
+	db   "1ターン目で飛び"
+	next "2ターン目でこうげき。@"
 
 BindDescription:
 	db   "相手を"
-	next "２〜５回しばる。@"
+	next "2ー5回しばる。@"
 
 SlamDescription:
 	db   "しっぽやツルで"
@@ -356,11 +356,11 @@ VineWhipDescription:
 	next "相手をむち打つ。@"
 
 StompDescription:
-	db   "ふみつけ攻撃。"
+	db   "ふみつけこうげき。"
 	next "ときどきひるませる。@"
 
 DoubleKickDescription:
-	db   "両足で２回"
+	db   "両足で2回"
 	next "連続でける。@"
 
 MegaKickDescription:
@@ -380,24 +380,24 @@ SandAttackDescription:
 	next "命中を下げる。@"
 
 HeadbuttDescription:
-	db   "頭突きで攻撃。"
+	db   "ずつきでこうげき。"
 	next "ときどきひるませる。@"
 
 HornAttackDescription:
-	db   "鋭いツノで"
+	db   "するどいツノで"
 	next "相手をつきさす。@"
 
 FuryAttackDescription:
-	db   "ツノや嘴で連続"
-	next "２〜５回つく。@"
+	db   "ツノやくちばしで連続"
+	next "2ー5回つく。@"
 
 HornDrillDescription:
 	db   "ツノでえぐる。"
-	next "一撃ひっさつ。@"
+	next "いちげきひっさつ。@"
 
 TackleDescription:
 	db   "体全体で"
-	next "ぶつかっていく。@"
+	next "ぶ使っていく。@"
 
 BodySlamDescription:
 	db   "体でのしかかる。"
@@ -405,39 +405,39 @@ BodySlamDescription:
 
 WrapDescription:
 	db   "相手にまきつき"
-	next "２〜５回攻撃する。@"
+	next "2ー5回こうげきする。@"
 
 TakeDownDescription:
 	db   "はげしくぶつかり"
 	next "自分も傷つく。@"
 
 ThrashDescription:
-	db   "２〜３回あばれ"
+	db   "2ー3回あばれ"
 	next "後で混乱する。@"
 
 DoubleEdgeDescription:
-	db   "すてみの突撃。"
+	db   "すてみのとつげき。"
 	next "自分も傷つく。@"
 
 TailWhipDescription:
 	db   "しっぽをふって"
-	next "防御を下げる。@"
+	next "ぼうぎょを下げる。@"
 
 PoisonStingDescription:
 	db   "毒ばりでさす。"
 	next "ときどきどくにする。@"
 
 TwineedleDescription:
-	db   "２本の毒ばりで"
-	next "２回連続でさす。@"
+	db   "2本の毒ばりで"
+	next "2回連続でさす。@"
 
 PinMissileDescription:
-	db   "鋭い針を連続"
-	next "２〜５回とばす。@"
+	db   "するどい針を連続"
+	next "2ー5回とばす。@"
 
 LeerDescription:
-	db   "鋭い目つきで"
-	next "防御を下げる。@"
+	db   "するどい目つきで"
+	next "ぼうぎょを下げる。@"
 
 BiteDescription:
 	db   "歯でかみつく。"
@@ -445,7 +445,7 @@ BiteDescription:
 
 GrowlDescription:
 	db   "かわいく鳴いて"
-	next "攻撃を下げる。@"
+	next "こうげきを下げる。@"
 
 RoarDescription:
 	db   "ほえて野生の"
@@ -456,12 +456,12 @@ SingDescription:
 	next "相手をねむらせる。@"
 
 SupersonicDescription:
-	db   "超音波を出して"
+	db   "ちょう音波を出して"
 	next "相手を混乱させる。@"
 
 SonicboomDescription:
-	db   "必ず２０の"
-	next "ダメージを与える。@"
+	db   "必ず20の"
+	next "ダメージをあたえる。@"
 
 DisableDescription:
 	db   "相手の直前の"
@@ -469,54 +469,54 @@ DisableDescription:
 
 AcidDescription:
 	db   "ようかいえき。"
-	next "ときどき防御を下げる。@"
+	next "ときど希望ぎょを下げる。@"
 
 EmberDescription:
-	db   "小さな炎を吐く。"
+	db   "小さなほのおをはく。"
 	next "ときどきやけどにする。@"
 
 FlamethrowerDescription:
-	db   "激しい炎を吐く。"
+	db   "激しいほのおをはく。"
 	next "ときどきやけどにする。@"
 
 MistDescription:
-	db   "白い霧で能力を"
+	db   "白いきりで能力を"
 	next "下げられなくする。@"
 
 WaterGunDescription:
-	db   "水のたまを撃って"
-	next "相手を攻撃する。@"
+	db   "水のたまをうって"
+	next "相手をこうげきする。@"
 
 HydroPumpDescription:
 	db   "強い水の流れで"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 SurfDescription:
 	db   "大きな波をおこし"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 IceBeamDescription:
-	db   "冷凍ビーム。"
-	next "ときどきこおりにする。@"
+	db   "れいとうビーム。"
+	next "ときどき氷にする。@"
 
 BlizzardDescription:
-	db   "激しい吹雪。"
-	next "ときどきこおりにする。@"
+	db   "激しいふぶき。"
+	next "ときどき氷にする。@"
 
 PsybeamDescription:
-	db   "奇妙な光線。"
+	db   "きみょうな光線。"
 	next "ときどき混乱させる。@"
 
 BubblebeamDescription:
-	db   "あわを吹き出す。"
+	db   "あわをふきだす。"
 	next "ときどき素早さ下げ。@"
 
 AuroraBeamDescription:
-	db   "虹色の光線。"
-	next "ときどき攻撃を下げる。@"
+	db   "にじいろの光線。"
+	next "ときどきこうげきを下げる。@"
 
 HyperBeamDescription:
-	db   "強力な攻撃だが"
+	db   "強力なこうげきだが"
 	next "次のターン休む。@"
 
 PeckDescription:
@@ -525,7 +525,7 @@ PeckDescription:
 
 DrillPeckDescription:
 	db   "体を回転して"
-	next "嘴でつきさす。@"
+	next "くちばしでつきさす。@"
 
 SubmissionDescription:
 	db   "すてみの投げ技。"
@@ -536,7 +536,7 @@ LowKickDescription:
 	next "ときどきひるませる。@"
 
 CounterDescription:
-	db   "物理攻撃を"
+	db   "物理こうげきを"
 	next "倍にして返す。@"
 
 SeismicTossDescription:
@@ -548,28 +548,28 @@ StrengthDescription:
 	next "相手をなぐりつける。@"
 
 AbsorbDescription:
-	db   "ＨＰを吸いとる。"
+	db   "体力を吸いとる。"
 	next "半分回復する。@"
 
 MegaDrainDescription:
-	db   "ＨＰを吸いとる。"
+	db   "体力を吸いとる。"
 	next "半分回復する。@"
 
 LeechSeedDescription:
 	db   "タネを植えつけ"
-	next "毎ターンＨＰ吸収。@"
+	next "毎ターン体力吸収。@"
 
 GrowthDescription:
 	db   "体を成長させて"
-	next "特攻を上げる。@"
+	next "とっこうを上げる。@"
 
 RazorLeafDescription:
 	db   "葉をとばす。"
 	next "急所に当たりやすい。@"
 
 SolarbeamDescription:
-	db   "１ターンで光吸収"
-	next "２ターン目で攻撃。@"
+	db   "1ターンで光吸収"
+	next "2ターン目でこうげき。@"
 
 PoisonpowderDescription:
 	db   "毒の粉をまいて"
@@ -584,7 +584,7 @@ SleepPowderDescription:
 	next "ねむらせる。@"
 
 PetalDanceDescription:
-	db   "２〜３回まい"
+	db   "2ー3回まい"
 	next "後で混乱する。@"
 
 StringShotDescription:
@@ -592,51 +592,51 @@ StringShotDescription:
 	next "素早さを下げる。@"
 
 DragonRageDescription:
-	db   "必ず４０の"
-	next "ダメージを与える。@"
+	db   "必ず40の"
+	next "ダメージをあたえる。@"
 
 FireSpinDescription:
-	db   "炎のうずの中に"
-	next "２〜５回とじこめる@"
+	db   "ほのおのうずの中に"
+	next "2ー5回とじこめる@"
 
 ThundershockDescription:
 	db   "電気ショック。"
 	next "ときどきまひにする。@"
 
 ThunderboltDescription:
-	db   "強力な電撃。"
+	db   "強力なでんげき。"
 	next "ときどきまひにする。@"
 
 ThunderWaveDescription:
-	db   "弱い電撃で"
+	db   "弱いでんげきで"
 	next "相手をまひにする。@"
 
 ThunderDescription:
-	db   "雷を落とす。"
+	db   "かみなりを落とす。"
 	next "ときどきまひにする。@"
 
 RockThrowDescription:
 	db   "岩を落として"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 EarthquakeDescription:
-	db   "地震をおこす。"
+	db   "じしんをおこす。"
 	next "飛行には当たらぬ。@"
 
 FissureDescription:
 	db   "割れ目に落とし"
-	next "一撃ひっさつ。@"
+	next "いちげきひっさつ。@"
 
 DigDescription:
-	db   "１ターンで穴掘り"
-	next "２ターン目で攻撃。@"
+	db   "1ターンであなほり"
+	next "2ターン目でこうげき。@"
 
 ToxicDescription:
 	db   "もうどくにして"
 	next "ダメージが増える。@"
 
 ConfusionDescription:
-	db   "念力攻撃。"
+	db   "念力こうげき。"
 	next "ときどき混乱させる。@"
 
 PsychicMDescription:
@@ -649,19 +649,19 @@ HypnosisDescription:
 
 MeditateDescription:
 	db   "力をひきだし"
-	next "攻撃を上げる。@"
+	next "こうげきを上げる。@"
 
 AgilityDescription:
 	db   "体を軽くして"
-	next "素早さぐーんと上昇@"
+	next "素早さぐーんとじょうしょう@"
 
 QuickAttackDescription:
 	db   "すごい速さで"
-	next "必ず先制攻撃。@"
+	next "必ず先制こうげき。@"
 
 RageDescription:
-	db   "攻撃をうけると"
-	next "攻撃が上がる。@"
+	db   "こうげきをうけると"
+	next "こうげきが上がる。@"
 
 TeleportDescription:
 	db   "野生ポケモンから"
@@ -677,43 +677,43 @@ MimicDescription:
 
 ScreechDescription:
 	db   "いやなおとで"
-	next "防御ぐーんと下降。@"
+	next "ぼうぎょぐーんと下降。@"
 
 DoubleTeamDescription:
 	db   "分身をつくり"
-	next "回避率を上げる。@"
+	next "かいひ率を上げる。@"
 
 RecoverDescription:
-	db   "最大ＨＰの"
+	db   "最大体力の"
 	next "半分を回復する。@"
 
 HardenDescription:
 	db   "体をかたくして"
-	next "防御を上げる。@"
+	next "ぼうぎょを上げる。@"
 
 MinimizeDescription:
 	db   "体を小さくして"
-	next "回避率を上げる。@"
+	next "かいひ率を上げる。@"
 
 SmokescreenDescription:
-	db   "煙を出して"
+	db   "けむりを出して"
 	next "命中率を下げる。@"
 
 ConfuseRayDescription:
-	db   "怪しい光で"
+	db   "あやしい光で"
 	next "相手を混乱させる。@"
 
 WithdrawDescription:
 	db   "カラにこもり"
-	next "防御を上げる。@"
+	next "ぼうぎょを上げる。@"
 
 DefenseCurlDescription:
 	db   "体を丸くして"
-	next "防御を上げる。@"
+	next "ぼうぎょを上げる。@"
 
 BarrierDescription:
 	db   "バリアーをはって"
-	next "防御ぐーんと上昇。@"
+	next "ぼうぎょぐーんとじょうしょう。@"
 
 LightScreenDescription:
 	db   "光のカベをはり"
@@ -725,14 +725,14 @@ HazeDescription:
 
 ReflectDescription:
 	db   "リフレクターで"
-	next "防御を上げる。@"
+	next "ぼうぎょを上げる。@"
 
 FocusEnergyDescription:
 	db   "気合をためて"
 	next "急所に当たりやすい@"
 
 BideDescription:
-	db   "２〜３回耐えて"
+	db   "2ー3回たえて"
 	next "倍にして返す。@"
 
 MetronomeDescription:
@@ -744,19 +744,19 @@ MirrorMoveDescription:
 	next "まねして出す。@"
 
 SelfdestructDescription:
-	db   "強力な攻撃だが"
-	next "自分が倒れる。@"
+	db   "強力なこうげきだが"
+	next "自分がたおれる。@"
 
 EggBombDescription:
 	db   "タマゴを投げて"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 LickDescription:
 	db   "舌でなめる。"
 	next "ときどきまひにする。@"
 
 SmogDescription:
-	db   "どくガスを吐く。"
+	db   "どくガスをはく。"
 	next "ときどきどくにする。@"
 
 SludgeDescription:
@@ -768,7 +768,7 @@ BoneClubDescription:
 	next "ときどきひるませる。@"
 
 FireBlastDescription:
-	db   "大字の炎。"
+	db   "大字のほのお。"
 	next "ときどきやけどにする。@"
 
 WaterfallDescription:
@@ -777,19 +777,19 @@ WaterfallDescription:
 
 ClampDescription:
 	db   "カラで相手を"
-	next "２〜５回はさむ。@"
+	next "2ー5回はさむ。@"
 
 SwiftDescription:
 	db   "星をとばす。"
-	next "攻撃は必ず当たる。@"
+	next "こうげきは必ず当たる。@"
 
 SkullBashDescription:
-	db   "１ターン頭を下げ"
-	next "２ターン目で攻撃。@"
+	db   "1ターン頭を下げ"
+	next "2ターン目でこうげき。@"
 
 SpikeCannonDescription:
 	db   "トゲを連続"
-	next "２〜５回とばす。@"
+	next "2ー5回とばす。@"
 
 ConstrictDescription:
 	db   "からみつく。"
@@ -797,14 +797,14 @@ ConstrictDescription:
 
 AmnesiaDescription:
 	db   "頭を空にして"
-	next "特防ぐーんと上昇。@"
+	next "特防ぐーんとじょうしょう。@"
 
 KinesisDescription:
 	db   "スプーンを曲げて"
 	next "命中を下げる。@"
 
 SoftboiledDescription:
-	db   "最大ＨＰの"
+	db   "最大体力の"
 	next "半分を回復する。@"
 
 HiJumpKickDescription:
@@ -825,19 +825,19 @@ PoisonGasDescription:
 
 BarrageDescription:
 	db   "丸いたまを連続"
-	next "２〜５回投げる。@"
+	next "2ー5回投げる。@"
 
 LeechLifeDescription:
 	db   "血を吸って"
-	next "半分ＨＰを回復。@"
+	next "半分体力を回復。@"
 
 LovelyKissDescription:
 	db   "こわい顔でキス。"
 	next "相手をねむらせる。@"
 
 SkyAttackDescription:
-	db   "１ターン目でため"
-	next "２ターン目で攻撃。@"
+	db   "1ターン目でため"
+	next "2ターン目でこうげき。@"
 
 TransformDescription:
 	db   "相手のポケモンに"
@@ -852,7 +852,7 @@ DizzyPunchDescription:
 	next "ときどき混乱させる。@"
 
 SporeDescription:
-	db   "胞子をまいて"
+	db   "ほうしをまいて"
 	next "相手をねむらせる。@"
 
 FlashDescription:
@@ -860,8 +860,8 @@ FlashDescription:
 	next "命中率を下げる。@"
 
 PsywaveDescription:
-	db   "念力の波で攻撃。"
-	next "威力は毎回かわる。@"
+	db   "念力の波でこうげき。"
+	next "いりょくは毎回変わる。@"
 
 SplashDescription:
 	db   "はねるだけで"
@@ -869,27 +869,27 @@ SplashDescription:
 
 AcidArmorDescription:
 	db   "体をとかして"
-	next "防御ぐーんと上昇。@"
+	next "ぼうぎょぐーんとじょうしょう。@"
 
 CrabhammerDescription:
 	db   "ハサミで打つ。"
 	next "急所に当たりやすい@"
 
 ExplosionDescription:
-	db   "すごい威力だが"
-	next "自分が倒れる。@"
+	db   "すごいいりょくだが"
+	next "自分がたおれる。@"
 
 FurySwipesDescription:
 	db   "ツメで連続"
-	next "２〜５回ひっかく。@"
+	next "2ー5回ひっかく。@"
 
 BonemerangDescription:
 	db   "ホネを投げて"
-	next "２回ダメージ。@"
+	next "2回ダメージ。@"
 
 RestDescription:
-	db   "２ターン眠って"
-	next "ＨＰすべて回復。@"
+	db   "2ターンねむって"
+	next "体力すべて回復。@"
 
 RockSlideDescription:
 	db   "岩を落とす。"
@@ -901,18 +901,18 @@ HyperFangDescription:
 
 SharpenDescription:
 	db   "体をかくばらせて"
-	next "攻撃を上げる。@"
+	next "こうげきを上げる。@"
 
 ConversionDescription:
 	db   "自分のタイプを"
 	next "技と同じにする。@"
 
 TriAttackDescription:
-	db   "３種の光線を"
+	db   "3種の光線を"
 	next "どうじに発射する。@"
 
 SuperFangDescription:
-	db   "相手のＨＰを"
+	db   "相手の体力を"
 	next "半分に減らす。@"
 
 SlashDescription:
@@ -920,11 +920,11 @@ SlashDescription:
 	next "急所に当たりやすい@"
 
 SubstituteDescription:
-	db   "ＨＰ１／４で"
-	next "みがわりをつくる。@"
+	db   "体力1/4で"
+	next "みがわりを作る。@"
 
 StruggleDescription:
-	db   "ＰＰがなくなると"
+	db   "ピーピーがなくなると"
 	next "くり出す技。@"
 
 SketchDescription:
@@ -932,11 +932,11 @@ SketchDescription:
 	next "ずっと覚えられる。@"
 
 TripleKickDescription:
-	db   "３回連続でけり"
-	next "威力があがる。@"
+	db   "3回連続でけり"
+	next "いりょくがあがる。@"
 
 ThiefDescription:
-	db   "攻撃ついでに"
+	db   "こうげきついでに"
 	next "道具をぬすむ。@"
 
 SpiderWebDescription:
@@ -952,7 +952,7 @@ NightmareDescription:
 	next "毎ターンダメージ。@"
 
 FlameWheelDescription:
-	db   "炎をまとい突撃。"
+	db   "ほのおをまといとつげき。"
 	next "ときどきやけどにする。@"
 
 SnoreDescription:
@@ -964,11 +964,11 @@ CurseDescription:
 	next "効果が変わる。@"
 
 FlailDescription:
-	db   "ＨＰが少ないほど"
-	next "威力が上がる。@"
+	db   "体力が少ないほど"
+	next "いりょくが上がる。@"
 
 Conversion2Description:
-	db   "耐性のあるタイプ"
+	db   "たいせいのあるタイプ"
 	next "に変化する。@"
 
 AeroblastDescription:
@@ -980,24 +980,24 @@ CottonSporeDescription:
 	next "素早さぐーんと下降@"
 
 ReversalDescription:
-	db   "ＨＰが少ないほど"
-	next "威力が上がる。@"
+	db   "体力が少ないほど"
+	next "いりょくが上がる。@"
 
 SpiteDescription:
 	db   "直前の相手の技の"
-	next "ＰＰを減らす。@"
+	next "ピーピーを減らす。@"
 
 PowderSnowDescription:
-	db   "こなゆきを吹く。"
-	next "ときどきこおりにする。@"
+	db   "こなゆきをふく。"
+	next "ときどき氷にする。@"
 
 ProtectDescription:
-	db   "攻撃をうけない。"
+	db   "こうげきをうけない。"
 	next "失敗もある。@"
 
 MachPunchDescription:
 	db   "高速パンチ。"
-	next "必ず先制攻撃。@"
+	next "必ず先制こうげき。@"
 
 ScaryFaceDescription:
 	db   "こわいかおで"
@@ -1005,15 +1005,15 @@ ScaryFaceDescription:
 
 FaintAttackDescription:
 	db   "そっと近づき"
-	next "攻撃は必ず当たる。@"
+	next "こうげきは必ず当たる。@"
 
 SweetKissDescription:
 	db   "かわいいキスで"
 	next "相手を混乱させる。@"
 
 BellyDrumDescription:
-	db   "ＨＰをけずって"
-	next "攻撃を最大にする。@"
+	db   "体力をけずって"
+	next "こうげきを最大にする。@"
 
 SludgeBombDescription:
 	db   "ヘドロを投げる。"
@@ -1032,71 +1032,71 @@ SpikesDescription:
 	next "こうたいじにダメージ。@"
 
 ZapCannonDescription:
-	db   "電磁砲を撃つ。"
+	db   "電磁ほうをうつ。"
 	next "必ずまひにする。@"
 
 ForesightDescription:
-	db   "相手の回避率の"
-	next "上昇を無効にする。@"
+	db   "相手のかいひ率の"
+	next "じょうしょうを無効にする。@"
 
 DestinyBondDescription:
-	db   "自分が倒れると"
-	next "相手も倒れる。@"
+	db   "自分がたおれると"
+	next "相手もたおれる。@"
 
 PerishSongDescription:
-	db   "歌を聞くとお互い"
-	next "３ターン後にひんし@"
+	db   "歌を聞くとおたがい"
+	next "3ターン後にひんし@"
 
 IcyWindDescription:
 	db   "こごえる風で"
 	next "素早さを下げる。@"
 
 DetectDescription:
-	db   "攻撃をうけない。"
+	db   "こうげきをうけない。"
 	next "失敗もある。@"
 
 BoneRushDescription:
 	db   "ホネで連続"
-	next "２〜５回なぐる。@"
+	next "2ー5回なぐる。@"
 
 LockOnDescription:
 	db   "ねらいをさだめ"
 	next "次は必ず当たる。@"
 
 OutrageDescription:
-	db   "２〜３回あばれ"
+	db   "2ー3回あばれ"
 	next "後で混乱する。@"
 
 SandstormDescription:
-	db   "砂嵐をおこし"
+	db   "すなあらしをおこし"
 	next "毎ターンダメージ。@"
 
 GigaDrainDescription:
-	db   "ＨＰを吸いとる。"
+	db   "体力を吸いとる。"
 	next "半分回復する。@"
 
 EndureDescription:
-	db   "どんな攻撃でも"
-	next "ＨＰ１は残る。@"
+	db   "どんなこうげきでも"
+	next "体力1は残る。@"
 
 CharmDescription:
 	db   "あまえて相手の"
-	next "攻撃ぐーんと下降。@"
+	next "こうげきぐーんと下降。@"
 
 RolloutDescription:
-	db   "５回ころがり"
-	next "威力が上がる。@"
+	db   "5回ころがり"
+	next "いりょくが上がる。@"
 
 FalseSwipeDescription:
 	db   "手加減して"
-	next "ＨＰを１だけ残す。@"
+	next "体力を1だけ残す。@"
 
 SwaggerDescription:
 	db   "相手を混乱させ"
-	next "攻撃ぐーんと上昇。@"
+	next "こうげきぐーんとじょうしょう。@"
 
 MilkDrinkDescription:
-	db   "最大ＨＰの"
+	db   "最大体力の"
 	next "半分を回復する。@"
 
 SparkDescription:
@@ -1105,11 +1105,11 @@ SparkDescription:
 
 FuryCutterDescription:
 	db   "連続で当てると"
-	next "威力が上がる。@"
+	next "いりょくが上がる。@"
 
 SteelWingDescription:
 	db   "かたいつばさで"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 MeanLookDescription:
 	db   "黒いまなざしで"
@@ -1129,31 +1129,31 @@ HealBellDescription:
 
 ReturnDescription:
 	db   "なついているほど"
-	next "威力が上がる。@"
+	next "いりょくが上がる。@"
 
 PresentDescription:
-	db   "ばくだんを渡す。"
+	db   "ばくだんをわたす。"
 	next "ときどき回復させる。@"
 
 FrustrationDescription:
 	db   "なついていない"
-	next "ほど威力が上がる。@"
+	next "ほどいりょくが上がる。@"
 
 SafeguardDescription:
 	db   "味方を状態異常"
 	next "から守りぬく。@"
 
 PainSplitDescription:
-	db   "お互いのＨＰを"
+	db   "おたがいの体力を"
 	next "たして半分にする。@"
 
 SacredFireDescription:
-	db   "聖なる炎で攻撃。"
+	db   "聖なるほのおでこうげき。"
 	next "ときどきやけどにする。@"
 
 MagnitudeDescription:
-	db   "地震をおこす。"
-	next "威力はランダム。@"
+	db   "じしんをおこす。"
+	next "いりょくはランダム。@"
 
 DynamicpunchDescription:
 	db   "全力のパンチ。"
@@ -1164,8 +1164,8 @@ MegahornDescription:
 	next "はげしくつっこむ。@"
 
 DragonbreathDescription:
-	db   "強力な息を吐き"
-	next "相手を攻撃する。@"
+	db   "強力な息をはき"
+	next "相手をこうげきする。@"
 
 BatonPassDescription:
 	db   "能力変化を残し"
@@ -1173,47 +1173,47 @@ BatonPassDescription:
 
 EncoreDescription:
 	db   "同じ技を相手が"
-	next "２〜６回くり返す。@"
+	next "2ー6回くり返す。@"
 
 PursuitDescription:
 	db   "相手が交代すると"
-	next "威力が倍になる。@"
+	next "いりょくが倍になる。@"
 
 RapidSpinDescription:
 	db   "高速で回転して"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 SweetScentDescription:
 	db   "あまいかおりで"
-	next "回避率を下げる。@"
+	next "かいひ率を下げる。@"
 
 IronTailDescription:
-	db   "鋼の尾で打つ。"
-	next "ときどき防御を下げる。@"
+	db   "鋼のおで打つ。"
+	next "ときど希望ぎょを下げる。@"
 
 MetalClawDescription:
 	db   "鋼のツメでかく。"
-	next "ときどき攻撃を上げる。@"
+	next "ときどきこうげきを上げる。@"
 
 VitalThrowDescription:
-	db   "後攻になるが"
-	next "攻撃は必ず当たる。@"
+	db   "こうこうになるが"
+	next "こうげきは必ず当たる。@"
 
 MorningSunDescription:
-	db   "ＨＰを回復する。"
-	next "じかんたいで量変化。@"
+	db   "体力を回復する。"
+	next "時間たいで量変化。@"
 
 SynthesisDescription:
-	db   "ＨＰを回復する。"
-	next "じかんたいで量変化。@"
+	db   "体力を回復する。"
+	next "時間たいで量変化。@"
 
 MoonlightDescription:
-	db   "ＨＰを回復する。"
-	next "じかんたいで量変化。@"
+	db   "体力を回復する。"
+	next "時間たいで量変化。@"
 
 HiddenPowerDescription:
 	db   "ポケモンによって"
-	next "威力が変わる。@"
+	next "いりょくが変わる。@"
 
 CrossChopDescription:
 	db   "十字にチョップ。"
@@ -1221,22 +1221,22 @@ CrossChopDescription:
 
 TwisterDescription:
 	db   "たつまきをおこし"
-	next "相手を攻撃する。@"
+	next "相手をこうげきする。@"
 
 RainDanceDescription:
-	db   "５ターンの間"
-	next "水の威力が上がる。@"
+	db   "5ターンの間"
+	next "水のいりょくが上がる。@"
 
 SunnyDayDescription:
-	db   "５ターンの間"
-	next "炎の威力が上がる。@"
+	db   "5ターンの間"
+	next "ほのおのいりょくが上がる。@"
 
 CrunchDescription:
-	db   "鋭い歯でかむ。"
+	db   "するどい歯でかむ。"
 	next "ときどき特防を下げる。@"
 
 MirrorCoatDescription:
-	db   "特殊攻撃を"
+	db   "とくしゅこうげきを"
 	next "倍にして返す。@"
 
 PsychUpDescription:
@@ -1244,29 +1244,29 @@ PsychUpDescription:
 	next "自分にコピーする。@"
 
 ExtremespeedDescription:
-	db   "しんそくで突撃。"
-	next "必ず先制攻撃。@"
+	db   "しんそくでとつげき。"
+	next "必ず先制こうげき。@"
 
 AncientpowerDescription:
 	db   "原始の力。"
 	next "ときどき全能力アップ。@"
 
 ShadowBallDescription:
-	db   "黒い影を投げる。"
+	db   "黒いかげを投げる。"
 	next "ときどき特防を下げる。@"
 
 FutureSightDescription:
-	db   "２ターン後に"
-	next "ダメージを与える。@"
+	db   "2ターン後に"
+	next "ダメージをあたえる。@"
 
 RockSmashDescription:
-	db   "岩をくだく拳。"
-	next "ときどき防御を下げる。@"
+	db   "岩をくだくこぶし。"
+	next "ときど希望ぎょを下げる。@"
 
 WhirlpoolDescription:
 	db   "うずの中に相手を"
-	next "２〜５回とじこめる@"
+	next "2ー5回とじこめる@"
 
 BeatUpDescription:
 	db   "仲間のポケモン"
-	next "全員で攻撃する。@"
+	next "全員でこうげきする。@"

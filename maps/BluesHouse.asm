@@ -101,7 +101,7 @@ DaisyOfferGroomingText:
 	para "あら、ポケモンが"
 	line "すこしよごれてるわ。"
 
-	para "１ぴきブラッシング"
+	para "1ぴきブラッシング"
 	line "してあげようか？"
 	done
 
@@ -118,7 +118,7 @@ DaisyAlrightText:
 GroomedMonLooksContentText:
 	text_ram wStringBuffer3
 	text "とっても"
-	line "きもちよさそう。"
+	line "気持ちよさそう。"
 	done
 
 DaisyAllDoneText:
@@ -133,8 +133,8 @@ DaisyAllDoneText:
 	done
 
 DaisyAlreadyGroomedText:
-	text "ナナミ「まいにち"
-	line "このじかんにお茶なの"
+	text "ナナミ「毎日"
+	line "この時間にお茶なの"
 
 	para "いっしょにどうぞ。"
 	done

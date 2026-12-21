@@ -1,18 +1,18 @@
 WiltonAskNumber1Text:
 	text "うむ、なかなか"
-	line "たのしい勝負だった"
+	line "楽しい勝負だった"
 
 	para "つりをしてるとたまに"
 	line "道具をつるんだよ。"
 
-	para "いるかい？でんわ"
-	line "ばんごうおしえて。"
+	para "いるかい？電話"
+	line "番号教えて。"
 	done
 
 WiltonAskNumber2Text:
 	text "つれたらあげるよ。"
-	line "でんわばんごうを"
-	cont "おしえてくれ。"
+	line "電話番号を"
+	cont "教えてくれ。"
 	done
 
 WiltonNumberAcceptedText:

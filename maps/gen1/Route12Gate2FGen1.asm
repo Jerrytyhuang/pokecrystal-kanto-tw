@@ -32,7 +32,7 @@ Route12Gate2FG1BrunetteGirlScript:
 
 Route12Gate2FG1LeftBinocularsText:
 	text "望遠鏡をのぞいた。"
-	para "男が釣りをしている！"
+	para "男がつりをしている！"
 	done
 
 Route12Gate2FG1RightBinocularsText:

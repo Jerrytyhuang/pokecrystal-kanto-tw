@@ -1,10 +1,10 @@
 	db "やしのみ@" ; species name
 	dw 20, 1200 ; height (dm), weight (hg)
 
-	db   "よいかんきょうだと"
-	next "たくさんのあたまが"
+	db   "よいかん今日だと"
+	next "たくさんの頭が"
 	next "はえてくる。"
 
-	page "おちたあたまは"
+	page "おちた頭は"
 	next "タマタマになって"
-	next "くらしていくのだ。@"
+	next "暮らしていくのだ。@"

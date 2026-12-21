@@ -59,8 +59,8 @@ CianwoodGymGuideText:
 	para "エスパータイプで"
 	line "ほんろうするのが"
 
-	para "いちばんこうかてきだ。"
-	line "ちからまかせにくるまえ"
+	para "一番効果てきだ。"
+	line "力まかせにくるまえ"
 
 	para "にかたづけよう。"
 	line "ジムのおおきないわは"
@@ -80,18 +80,18 @@ CianwoodGymGuideWinText:
 	done
 
 CianwoodPokecenter1FUnusedText1: ; unreferenced
-	text "ともだちにじまんの"
+	text "友達にじまんの"
 	line "ポケモンをみせたく"
 	cont "ならない？"
 
 	para "そだてたポケモンを"
-	line "キキョウのともだちに"
+	line "キキョウの友達に"
 	cont "みせてあげたいんだ。"
 	done
 
 CianwoodPokecenter1FUnusedText2: ; unreferenced
-	text "キキョウのともだちと"
-	line "つうしんたいせんしてる"
+	text "キキョウの友達と"
+	line "通信対戦してる"
 
 	para "いまは5しょう7はい。"
 	line "もっとがんばらなきゃ！"
@@ -102,7 +102,7 @@ CianwoodPokecenter1FSuperNerdText:
 	line "みせるのがだいすき！"
 	cont "きみもそうだろ？"
 
-	para "もっとしょうぶして"
+	para "もっと勝負して"
 	line "ぼくのポケモンを"
 	cont "みせびらかすぞ！"
 	done

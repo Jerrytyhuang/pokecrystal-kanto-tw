@@ -90,11 +90,11 @@ MagikarpHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MagikarpLengthRaterText_LakeOfRageHistory:
-	text "怒りの湖は暴れた"
+	text "いかりの湖は暴れた"
 	line "ギャラドスが作った"
 	cont "クレーターだったんだ"
 
-	para "そこに雨水が溜まり"
+	para "そこに雨水がたまり"
 	line "この湖になったという"
 	cont "話だよ。"
 
@@ -103,7 +103,7 @@ MagikarpLengthRaterText_LakeOfRageHistory:
 	cont "伝わっている話さ。"
 
 	para "昔は元気なコイキング"
-	line "がよく釣れたのに"
+	line "がよくつれたのに"
 	cont "なあ……"
 
 	para "今どうなってるのか"
@@ -117,17 +117,17 @@ MagikarpLengthRaterText_MenInBlack:
 	done
 
 MagikarpLengthRaterText_WorldsLargestMagikarp:
-	text "怒りの湖がやっと"
+	text "いかりの湖がやっと"
 	line "静かになったよ。"
 
 	para "コイキングたちも"
-	line "戻ってきたしね。"
+	line "もどってきたしね。"
 
 	para "世界一のコイキングを"
-	line "見る夢が叶うかも"
+	line "見る夢がかなうかも"
 	cont "しれないな！"
 
-	para "釣り竿を持ってる？"
+	para "つりざおを持ってる？"
 	line "ぜひ手伝ってくれよ。"
 	done
 
@@ -151,7 +151,7 @@ MagikarpLengthRaterText_Bonus:
 	text "記録が何より大切さ。"
 
 	para "これはおまけの"
-	line "ご褒美だよ！"
+	line "ごほうびだよ！"
 	done
 
 MagikarpLengthRaterText_TooShort:
@@ -171,7 +171,7 @@ MagikarpLengthRaterText_NotMagikarp:
 MagikarpLengthRaterText_Refused:
 	text "そうか……まだ"
 	line "見せられるサイズは"
-	cont "釣れてないんだね。"
+	cont "つれてないんだね。"
 	done
 
 LakeOfRageMagikarpHouseUnusedRecordText:
@@ -179,7 +179,7 @@ LakeOfRageMagikarpHouseUnusedRecordText:
 
 	para "@"
 	text_ram wStringBuffer4
-	text "釣った"
+	text "つった"
 	line "@"
 	text_ram wStringBuffer3
 	text_end

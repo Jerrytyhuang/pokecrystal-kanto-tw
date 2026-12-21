@@ -28,7 +28,7 @@ MobileTradeRoomConsoleScript:
 	end
 
 MobileTradeRoom_EstablishingCommsText:
-	text "つうしんせつぞく"
+	text "通信せつぞく"
 	line "しています……"
 	done
 

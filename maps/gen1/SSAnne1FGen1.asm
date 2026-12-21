@@ -14,19 +14,19 @@ SSAnne1FG1SailorScript:
 
 SSAnne1FG1WaiterScriptText:
 	text "こんにちは！"
-	para "わたくしは　このふねの"
+	para "わたくしは このふねの"
 	line "ウェイターです！"
-	para "ごようめいは　なんでも"
+	para "ごようめいは なんでも"
 	line "おもうしつけください。"
 	cont "！"
-	para "おおっ！　くちかずの"
+	para "おおっ！ くちかずの"
 	line "少ないタフガイですな！"
 	done
 
 SSAnne1FG1SailorScriptText:
 	text "お客さまはたいくつ！"
-	para "ひまな　おきゃくさまに"
-	line "しょうぶを"
+	para "ひまな おきゃくさまに"
+	line "勝負を"
 	cont "いどまれるかもです"
 	done
 SSAnne1FGen1_MapEvents:

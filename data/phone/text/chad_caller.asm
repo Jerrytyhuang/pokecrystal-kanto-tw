@@ -15,7 +15,7 @@ ChadObservingWildText:
 
 ChadDefeatedMonText:
 	text "そうそう、こないだ"
-	line "野生のを倒したよ。"
+	line "野生のをたおしたよ。"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
@@ -31,8 +31,8 @@ ChadLostAMonText:
 	line "つかまえられたのに"
 	cont "@"
 	text_ram wStringBuffer4
-	text "，"
-	cont "逃げられちゃった。"
+	text "、"
+	cont "にげられちゃった。"
 
 	para "よく観察したい"
 	line "@"
@@ -44,7 +44,7 @@ ChadLostAMonText:
 ChadBattleRematchText:
 	text "勝負しない？"
 	line "たまに戦わないと"
-	cont "腕がなまるからね。"
+	cont "うでがなまるからね。"
 
 	para "@"
 	text_ram wStringBuffer5
@@ -71,9 +71,9 @@ ChadDaisyGossipText:
 	text "オーキド博士には"
 	line "ナナミって孫がいる"
 
-	para "彼女がそばにいると"
+	para "かのじょがそばにいると"
 	line "どんなポケモンも"
-	cont "おとなしくなるって"
+	cont "大人しくなるって"
 	cont "。"
 	done
 
@@ -91,7 +91,7 @@ ChadProfElmGossipText:
 
 ChadProfOaksDreamGossipText:
 	text "オーキド博士の夢は"
-	line "かんぺきな図鑑を"
+	line "かんぺきなずかんを"
 	cont "作ることなんだ。"
 
 	para "手伝えるきみが"
@@ -144,7 +144,7 @@ ChadProfOakTrainerGossipText:
 
 	para "でも勝負より"
 	line "ポケモンそのものに"
-	cont "きょうみを持った。"
+	cont "興味を持った。"
 
 	para "それでトレーナーを"
 	line "やめて研究者に"
@@ -157,9 +157,9 @@ ChadDaisyTeaGossipText:
 
 	para "毎日午後三じに"
 	line "お茶を飲むらしい。"
-	cont "一じかんほどね。"
+	cont "一時間ほどね。"
 
-	para "ぼくも一緒にお茶して"
+	para "ぼくもいっしょにお茶して"
 	line "博士の話を"
 	cont "聞きたいなあ。"
 	done
@@ -185,7 +185,7 @@ ChadGoingToStudyHardText:
 	done
 
 ChadReminderText:
-	text "勝負のやくそく"
+	text "勝負の約束"
 	line "おぼえてるかい？"
 
 	para "場所は@"

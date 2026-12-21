@@ -15,7 +15,7 @@ MalePlayerNameArray:
 	db "ヒビキ@"
 	db "タケル@"
 	db 2 ; title indent
-	db " なまえ @" ; title
+	db " 名前 @" ; title
 
 KrisNameMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -34,7 +34,7 @@ FemalePlayerNameArray:
 	db "コトネ@"
 	db "ハルカ@"
 	db 2 ; title indent
-	db " なまえ @" ; title
+	db " 名前 @" ; title
 
 RivalNameMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -53,4 +53,4 @@ RivalNameArray:
 	db "シルバ@"
 	db "カズ@"
 	db 2 ; title indent
-	db " なまえ @" ; title
+	db " 名前 @" ; title

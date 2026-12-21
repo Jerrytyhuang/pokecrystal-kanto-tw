@@ -111,7 +111,7 @@ TrainerHideoutB1FRocket4BeatenText:
 	done
 
 TrainerHideoutB1FRocket4AfterText:
-	text "わかった、はなすよ！"
+	text "わかった、話すよ！"
 	line "エレベーターに のれば"
 	cont "ボスに あえるぞ！"
 	done
@@ -126,7 +126,7 @@ TrainerHideoutB1FRocket5BeatenText:
 	prompt
 
 TrainerHideoutB1FRocket5AfterText:
-	text "しまった、しょうぶで"
+	text "しまった、勝負で"
 	line "とびらが"
 	cont "あいちゃったぞ！"
 	done

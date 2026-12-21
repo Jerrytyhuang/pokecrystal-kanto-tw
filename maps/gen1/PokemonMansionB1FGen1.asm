@@ -119,8 +119,8 @@ TrainerPokemonMansionB1FG1AAfterText:
 	done
 
 TrainerPokemonMansionB1FG1BSeenText:
-	text "けんきゅうには"
-	line "いいばしょだな。"
+	text "研究には"
+	line "いい場所だな。"
 	done
 
 TrainerPokemonMansionB1FG1BBeatenText:
@@ -130,22 +130,22 @@ TrainerPokemonMansionB1FG1BBeatenText:
 
 TrainerPokemonMansionB1FG1BAfterText:
 	text "ここがすきさ！"
-	line "けんきゅうに"
+	line "研究に"
 	cont "ぴったりだ！"
 	done
 
 PokemonMansionB1FG1DiaryScriptText:
-	text "にっき：９がつ１にち"
+	text "にっき:9がつ1にち"
 	line "ミュウツーの力は"
 	cont "つよすぎる。"
-	para "きょうぼうな"
+	para "今日ぼうな"
 	line "ほんのうを"
 	cont "おさえきれない……"
 	done
 
 PokemonMansionB1FG1FoundKeyText:
 	text "<PLAYER>は"
-	line "ひみつのカギをみつけた"
+	line "秘密のカギを見つけた"
 	done
 
 PokemonMansionB1FG1KeyInfoText:
@@ -154,8 +154,8 @@ PokemonMansionB1FG1KeyInfoText:
 	done
 
 PokemonMansionB1FG1SwitchText:
-	text "ひみつのスイッチだ！"
-	para "おしてみるか？"
+	text "秘密のスイッチだ！"
+	para "おして見るか？"
 	done
 
 PokemonMansionB1FG1SwitchPressedText:

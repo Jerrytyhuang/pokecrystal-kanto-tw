@@ -274,7 +274,7 @@ DragonShrineQuestion1_MenuHeader:
 	db 3 ; items
 	db "あいぼう@"
 	db "ぶか@"
-	db "ともだち@"
+	db "友達@"
 
 DragonShrineQuestion2_MenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -298,8 +298,8 @@ DragonShrineQuestion3_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "よわいひと@"
-	db "つよいひと@"
+	db "弱いひと@"
+	db "強いひと@"
 	db "だれでも@"
 
 DragonShrineQuestion4_MenuHeader:
@@ -324,9 +324,9 @@ DragonShrineQuestion5_MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR | STATICMENU_DISABLE_B ; flags
 	db 3 ; items
-	db "つよいほう@"
+	db "強いほう@"
 	db "どちらも@"
-	db "よわいほう@"
+	db "弱いほう@"
 
 DragonShrinePlayerWalkInMovement:
 	slow_step UP
@@ -395,7 +395,7 @@ DragonShrineElderGreetingText:
 	text "うむ…よくここへ"
 	line "まいったな。"
 
-	para "りゆうはいわずとも"
+	para "理由はいわずとも"
 	line "わかっておる。"
 
 	para "イブキにたのまれて"
@@ -408,7 +408,7 @@ DragonShrineElderGreetingText:
 	line "させてもらうぞ。"
 
 	para "いくつか質問に"
-	line "こたえるだけでよい。"
+	line "答えるだけでよい。"
 
 	para "よいかな？"
 	done
@@ -419,7 +419,7 @@ DragonShrineQuestion1Text:
 	done
 
 DragonShrineQuestion2Text:
-	text "しょうぶにかつのに"
+	text "勝負にかつのに"
 	line "たすけになるものは？"
 	done
 
@@ -430,32 +430,32 @@ DragonShrineQuestion3Text:
 
 DragonShrineQuestion4Text:
 	text "ポケモンそだてで"
-	line "いちばん大切なことは？"
+	line "一番大切なことは？"
 	done
 
 DragonShrineQuestion5Text:
-	text "つよいポケモン"
-	line "よわいポケモン。"
+	text "強いポケモン"
+	line "弱いポケモン。"
 
-	para "どちらがだいじじゃ？"
+	para "どちらが大事じゃ？"
 	done
 
 DragonShrinePassedTestText:
 	text "うむ…わかったぞ…"
 
 	para "おまえはポケモンを"
-	line "たいせつにしておる。"
+	line "大切にしておる。"
 
 	para "みごとじゃ。"
 
 	para "そのしんねんこそ"
-	line "いちばんだいじなのだ！"
+	line "一番大事なのだ！"
 
 	para "<PLAYER>よ、"
-	line "それをわすれるな。"
+	line "それを忘れるな。"
 
 	para "ポケモンリーグでも"
-	line "かならずちからになる。"
+	line "かならず力になる。"
 	done
 
 DragonShrineMustIInformLanceText:
@@ -465,16 +465,16 @@ DragonShrineMustIInformLanceText:
 	line "りっぱなものじゃ！"
 
 	para "まけをみとめて"
-	line "ライジングバッジ渡せ！"
+	line "ライジングバッジわたせ！"
 
 	para "…それともワタルに"
-	line "いっておこうかの？"
+	line "いってお効果の？"
 	done
 
 DragonShrineElderScoldsClairText:
 	text "イブキ…"
 
-	para "じぶんにたりなくて"
+	para "自分にたりなくて"
 	line "このこにあるものを"
 	cont "よくかんがえよ。"
 	done
@@ -495,7 +495,7 @@ DragonShrineTakeThisDratiniText:
 
 	para "このミニリュウを"
 	line "みとめたあかしとして"
-	cont "うけとるがよい。"
+	cont "うけ取るがよい。"
 	done
 
 DragonShrinePlayerReceivedDratiniText:
@@ -528,9 +528,9 @@ DragonShrineRivalIsInTrainingText:
 	text "おまえとおなじ年ごろの"
 	line "しょうねんもきている。"
 
-	para "むかしのイブキに"
+	para "昔のイブキに"
 	line "そっくりで"
-	cont "少ししんぱいじゃ…"
+	cont "少し心配じゃ…"
 	done
 
 DragonShrineWrongAnswerText1:
@@ -568,7 +568,7 @@ DragonShrineElder3Text:
 DragonShrineClairYouPassedText:
 	text "どうだった？"
 
-	para "きくまでも"
+	para "聞くまでも"
 	line "なかったわね。"
 
 	para "だめだったんでしょ？"
@@ -602,17 +602,17 @@ DragonShrineHereRisingBadgeText:
 
 DragonShrinePlayerReceivedRisingBadgeText:
 	text "<PLAYER>は"
-	line "ライジングバッジ獲得！"
+	line "ライジングバッジかくとく！"
 	done
 
 DragonShrineRisingBadgeExplanationText:
 	text "ライジングバッジあれば"
 	line "ポケモンがたきのぼりを"
-	cont "つかえるようになるわ。"
+	cont "つ変えるようになるわ。"
 
 	para "それにすべての"
 	line "ポケモンがあなたの"
-	cont "いうことをきくわ。"
+	cont "いうことを聞くわ。"
 	done
 
 DragonShrineSpeechlessText:

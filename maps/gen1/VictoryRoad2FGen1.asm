@@ -146,7 +146,7 @@ VR2FG1MoltresText:
 TrainerVR2FG1ASeenText:
 	text "チャンピオンロードは"
 	line "トレーナーの"
-	cont "さいごの しれんだ！"
+	cont "最後の しれんだ！"
 	done
 
 TrainerVR2FG1ABeatenText:
@@ -187,7 +187,7 @@ TrainerVR2FG1CBeatenText:
 
 TrainerVR2FG1CAfterText:
 	text "チャンピオンロードを"
-	line "あるく しかくが"
+	line "歩く しかくが"
 	cont "あるな！"
 	done
 

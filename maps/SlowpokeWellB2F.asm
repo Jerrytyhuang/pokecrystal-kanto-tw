@@ -31,7 +31,7 @@ SlowpokeWellB2FTMRainDance:
 	itemball TM_RAIN_DANCE
 
 SlowpokeWellB2FGymGuideText:
-	text "ヤドンが しんかする"
+	text "ヤドンが 進化する"
 	line "ところを"
 	cont "まって いるんだ。"
 	para "みて いたら"
@@ -46,7 +46,7 @@ SlowpokeWellB2FGymGuideText:
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
 	text "ヤドンの まねをする。"
-	para "しんかする まで"
+	para "進化する まで"
 	line "じっと まつぞ。"
 	done
 

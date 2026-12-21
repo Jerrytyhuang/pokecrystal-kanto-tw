@@ -150,18 +150,18 @@ Route33FruitTree:
 
 HikerAnthony2SeenText:
 	text "トンネルぬけたけど"
-	line "まだまだげんき"
+	line "まだまだ元気"
 	cont "いっぱいだぞ。"
 	done
 
 HikerAnthony2BeatenText:
 	text "わあ！"
-	line "もっとげんきだな！"
+	line "もっと元気だな！"
 	done
 
 HikerAnthony2AfterText:
 	text "やまおとこは"
-	line "山がいちばんげんきだ。"
+	line "山が一番元気だ。"
 	done
 
 HikerAnthonyDunsparceText:
@@ -169,7 +169,7 @@ HikerAnthonyDunsparceText:
 	line "つかまえたかい？"
 	para "ぼくもつかまえたよ。"
 	para "あかるいところで"
-	line "よくみると"
+	line "よく見ると"
 	cont "へんなかおだぞ！"
 	done
 
@@ -185,7 +185,7 @@ Route33LassText:
 	done
 
 Route33SignText:
-	text "33ばんどうろ"
+	text "33ばん道路"
 	done
 
 Route33_MapEvents:

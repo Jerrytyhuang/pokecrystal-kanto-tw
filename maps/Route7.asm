@@ -12,11 +12,11 @@ Route7LockedDoor:
 Route7UndergroundPathSignText:
 	text "チラシになにかいてある"
 
-	para "…マナーのわるい"
+	para "…マナーの悪い"
 	line "トレーナーが"
 
 	para "ちかつうろで"
-	line "しょうぶをして"
+	line "勝負をして"
 
 	para "めいわくのため"
 	line "ちかつうろを"

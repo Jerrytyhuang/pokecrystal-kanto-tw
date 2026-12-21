@@ -11,8 +11,8 @@ Route11Gate1FG1GuardScript:
 	jumptextfaceplayer Route11Gate1FG1GuardScriptText
 
 Route11Gate1FG1GuardScriptText:
-	text "たくさん捕まえると"
-	line "，"
+	text "たくさんつかまえると"
+	line "、"
 	cont "名前つけが大変だろ？"
 	para "シオンタウンに"
 	line "ニックネームを"

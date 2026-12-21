@@ -232,7 +232,7 @@ PokemonNames::
 	dname "キングドラ"
 	dname "ゴマゾウ"
 	dname "ドンファン"
-	dname "ポリゴン２"
+	dname "ポリゴン2"
 	dname "オドシシ"
 	dname "ドーブル"
 	dname "バルキー"

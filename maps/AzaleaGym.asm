@@ -151,10 +151,10 @@ BugsyText_INeverLose:
 	text "ぼくはツクシ！"
 	line "むしポケモンなら"
 	cont "まけないよ。"
-	para "けんきゅうして"
+	para "研究して"
 	line "むしポケモンの"
-	cont "けん威になるんだ！"
-	para "けんきゅうの"
+	cont "けんいになるんだ！"
+	para "研究の"
 	line "成果を見せるよ。"
 	done
 
@@ -162,7 +162,7 @@ BugsyText_ResearchIncomplete:
 	text "わあ、すごい！"
 	line "ポケモン博士だね！"
 	para "ぼくの研究も"
-	line "まだ途中だった。"
+	line "まだとちゅうだった。"
 	para "わかった、負けだ。"
 	line "これを受け取って。"
 	done
@@ -175,12 +175,12 @@ Text_ReceivedHiveBadge:
 BugsyText_HiveBadgeSpeech:
 	text "インセクトバッジの"
 	line "効果を知ってる？"
-	para "レベル３０以下の"
+	para "レベル30以下の"
 	line "ポケモンが"
-	para "交換したものも"
+	para "効果んしたものも"
 	line "言うことを聞くよ。"
 	para "いあいぎりを"
-	line "戦闘の外でも"
+	line "せんとうの外でも"
 	cont "使えるようになるよ。"
 	para "ほら、これも"
 	line "あげるよ。"
@@ -190,7 +190,7 @@ BugsyText_FuryCutterSpeech:
 	text "わざマシン49は"
 	line "れんぞくぎりだよ。"
 	para "はずさなければ"
-	line "毎ターン威力が"
+	line "毎ターンいりょくが"
 	cont "上がっていくんだ。"
 	para "戦いが長引くほど"
 	line "強くなるよ。"
@@ -200,8 +200,8 @@ BugsyText_FuryCutterSpeech:
 
 BugsyText_BugMonsAreDeep:
 	text "むしポケモンは"
-	line "奥深くて、まだ"
-	cont "謎がいっぱいさ。"
+	line "おくふかくて、まだ"
+	cont "なぞがいっぱいさ。"
 	para "好きなポケモンを"
 	line "よく研究してね。"
 	done
@@ -231,7 +231,7 @@ BugCatcherAlSeenText:
 	done
 
 BugCatcherAlBeatenText:
-	text "君の強さが"
+	text "きみの強さが"
 	line "証明されたね…"
 	done
 
@@ -244,7 +244,7 @@ BugCatcherAlAfterBattleText:
 
 BugCatcherJoshSeenText:
 	text "ヤドンを助けたのは"
-	line "君？わあ、"
+	line "きみ？わあ、"
 	cont "すごいんだね！"
 	para "でもぼくの"
 	line "ポケモンも強いよ！"
@@ -260,56 +260,56 @@ BugCatcherJoshAfterBattleText:
 	done
 
 TwinsAmyandmay1SeenText:
-	text "アヤ：やあ！"
-	line "リーダーに挑むの？"
+	text "アヤ:やあ！"
+	line "リーダーにいどむの？"
 	cont "だめだよ！"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "アヤとミチ："
+	text "アヤとミチ:"
 	line "二人とも負けちゃった"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "アヤ：ほんとに"
+	text "アヤ:ほんとに"
 	line "強いんだね！"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "ミチ：リーダーに？"
-	line "先に私たちを倒して！"
+	text "ミチ:リーダーに？"
+	line "先に私たちをたおして！"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "アヤとミチ："
+	text "アヤとミチ:"
 	line "二人とも負けちゃった"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "ミチ：私たちの"
+	text "ミチ:私たちの"
 	line "むしポケモンが！"
 	cont "残念だわ。"
 	done
 
 AzaleaGymGuideText:
-	text "よう、挑戦者！"
+	text "よう、ちょうせん者！"
 	para "ツクシは若いが"
 	line "むしポケモンの"
 	cont "知識は本物だぜ。"
 	para "オレの助言なしじゃ"
 	line "苦戦するかもな。"
 	para "そうだな…"
-	line "むしは炎に弱いぞ。"
-	para "ひこうタイプの技も"
+	line "むしはほのおに弱いぞ。"
+	para "飛行タイプの技も"
 	line "効果ばつぐんだぜ。"
 	done
 
 AzaleaGymGuideWinText:
 	text "いい戦いだった！"
 	line "若いトレーナー"
-	cont "同士の素晴らしい"
+	cont "同士のすばらしい"
 	cont "勝負だったぜ。"
-	para "君たちみたいな"
+	para "きみたちみたいな"
 	line "人がいるなら"
 	cont "未来は明るいぜ！"
 	done

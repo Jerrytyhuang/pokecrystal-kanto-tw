@@ -186,7 +186,7 @@ WhitneyBeforeText:
 	text "やあ！私はアカネ！"
 	para "みんなポケモンやってる"
 	line "から私も始めたの！"
-	para "超カワイイよね！"
+	para "ちょうカワイイよね！"
 	line "！"
 	para "私と戦うの？"
 	line "強いんだからね！"
@@ -222,7 +222,7 @@ PlayerReceivedPlainBadgeText:
 
 WhitneyPlainBadgeText:
 	text "バッジがあれば"
-	line "戦闘の外でも"
+	line "せんとうの外でも"
 	cont "かいりきが使えるよ。"
 	para "それに素早さも"
 	line "アップするよ！"
@@ -232,14 +232,14 @@ WhitneyPlainBadgeText:
 
 WhitneyAttractText:
 	text "それはメロメロ！"
-	line "ポケモンの魅力を"
+	line "ポケモンのみりょくを"
 	cont "引き出す技よ。"
 	para "私みたいな美少女に"
 	line "ピッタリでしょ？"
 	done
 
 WhitneyGoodCryText:
-	text "ああ～泣いたら"
+	text "ああー泣いたら"
 	line "スッキリした！"
 	para "また遊びに来てね！"
 	line "バイバイ！"
@@ -275,16 +275,16 @@ LassBridgetBeatenText:
 
 LassBridgetAfterBattleText:
 	text "アカネに勝ちたいのに"
-	line "…悔しいわ。"
-	para "大丈夫！負けたら"
-	line "また頑張ればいいの！"
+	line "…くやしいわ。"
+	para "大事ょうぶ！負けたら"
+	line "またがんばればいいの！"
 	cont "！"
 	done
 
 BridgetWhitneyCriesText:
 	text "アカネを泣かせちゃ"
 	line "ったわね。"
-	para "大丈夫、すぐ泣き"
+	para "大事ょうぶ、すぐ泣き"
 	line "やむわ。負けると"
 	cont "いつも泣くの。"
 	done
@@ -304,7 +304,7 @@ BeautyVictoriaBeatenText:
 BeautyVictoriaAfterBattleText:
 	text "私に勝つなんて"
 	line "本当に強いわね！"
-	cont "頑張ってね！"
+	cont "がんばってね！"
 	done
 
 BeautySamanthaSeenText:
@@ -318,7 +318,7 @@ BeautySamanthaBeatenText:
 	done
 
 BeautySamanthaAfterBattleText:
-	text "色々なタイプ用に"
+	text "いろいろなタイプ用に"
 	line "技を覚えさせたの。"
 	cont "……"
 	done
@@ -335,7 +335,7 @@ GoldenrodGymGuideText:
 GoldenrodGymGuideWinText:
 	text "勝ったのか！すごい！"
 	line "オレはお姉さん達を"
-	cont "眺めてたぜ。"
+	cont "ながめてたぜ。"
 	done
 
 GoldenrodGym_MapEvents:

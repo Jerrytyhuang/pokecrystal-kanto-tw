@@ -145,7 +145,7 @@ DanceTheaterFancyPanel:
 	jumptext DanceTheaterFancyPanelText
 
 KimonoGirlNaokoSeenText:
-	text "可愛いポケモンどすな"
+	text "かわいいポケモンどすな"
 	line "勝負でその姿を"
 	cont "見せておくれやす？"
 	done
@@ -162,10 +162,10 @@ KimonoGirlNaokoAfterBattleText:
 
 KimonoGirlSayoSeenText:
 	text "いつもポケモンと"
-	line "いっしょに踊るの。"
+	line "いっしょにおどるの。"
 
 	para "もちろんしっかり"
-	line "鍛えてるんよ。"
+	line "きたえてるんよ。"
 	done
 
 KimonoGirlSayoBeatenText:
@@ -174,7 +174,7 @@ KimonoGirlSayoBeatenText:
 	done
 
 KimonoGirlSayoAfterBattleText:
-	text "踊りも"
+	text "おどりも"
 	line "ポケモン勝負も"
 
 	para "リズム感がとっても"
@@ -200,7 +200,7 @@ KimonoGirlZukiAfterBattleText:
 	done
 
 KimonoGirlKuniSeenText:
-	text "あら 可愛いお方。"
+	text "あら かわいいお方。"
 	line "わたしとひと勝負"
 	cont "してみまへんか？"
 	done
@@ -218,7 +218,7 @@ KimonoGirlKuniAfterBattleText:
 	done
 
 KimonoGirlMikiSeenText:
-	text "踊りは気に入った？"
+	text "おどりは気に入った？"
 	line "ポケモン勝負も"
 	cont "得意どすえ。"
 	done
@@ -229,7 +229,7 @@ KimonoGirlMikiBeatenText:
 	done
 
 KimonoGirlMikiAfterBattleText:
-	text "踊りを見てくれる"
+	text "おどりを見てくれる"
 	line "お客さんがいるから"
 	cont "続けていけるんよ。"
 
@@ -238,18 +238,18 @@ KimonoGirlMikiAfterBattleText:
 	done
 
 SurfGuyNeverLeftAScratchText:
-	text "舞妓さんは踊りだけ"
+	text "まいこさんはおどりだけ"
 	line "やなくポケモン勝負"
 
 	para "もすごいんよ。"
 
-	para "毎回挑んでるのに"
+	para "毎回いどんでるのに"
 	line "まったく歯が"
 	cont "たたへんのや……"
 	done
 
 SurfGuyLadGiftText:
-	text "ボウズ！舞妓さんを"
+	text "ボウズ！まいこさんを"
 	line "全員やっつけたら"
 
 	para "わしから"
@@ -257,7 +257,7 @@ SurfGuyLadGiftText:
 	done
 
 SurfGuyLassieGiftText:
-	text "お嬢ちゃん！舞妓を"
+	text "おじょうちゃん！まいこを"
 	line "全員やっつけたら"
 
 	para "わしから"
@@ -266,13 +266,13 @@ SurfGuyLassieGiftText:
 
 SurfGuyLikeADanceText:
 	text "さっきの戦い方は"
-	line "まるで踊りのようだ！"
+	line "まるでおどりのようだ！"
 
 	para "めったに見られん"
-	line "すばらしい舞台じゃ！"
+	line "すばらしいぶたいじゃ！"
 
 	para "これをきみにやるよ。"
-	line "遠慮せず受け取れ！"
+	line "えんりょせず受け取れ！"
 	done
 
 SurfGuySurfExplanationText:
@@ -284,8 +284,8 @@ SurfGuySurfExplanationText:
 
 SurfGuyElegantKimonoGirlsText:
 	text "わたしのポケモンも"
-	line "舞妓さんみたいに"
-	cont "優雅だといいな……"
+	line "まいこさんみたいに"
+	cont "ゆうがだといいな……"
 	done
 
 RhydonText:
@@ -294,10 +294,10 @@ RhydonText:
 	done
 
 DanceTheaterCooltrainerMText:
-	text "あの旦那さんいつも"
+	text "あのだんなさんいつも"
 	line "サイドンを連れてるの"
 
-	para "なみのりも踊りも"
+	para "なみのりもおどりも"
 	line "できるポケモンが"
 	cont "ほしいんだって。"
 
@@ -306,15 +306,15 @@ DanceTheaterCooltrainerMText:
 	done
 
 DanceTheaterGrannyText:
-	text "舞妓さんって本当に"
+	text "まいこさんって本当に"
 	line "きれいよね……"
 
 	para "でもすごく厳しい"
 	line "けいこをしてる"
 	cont "らしいわ。"
 
-	para "いろんな礼儀作法も"
-	line "身につけて舞台に立つの"
+	para "いろんなれいぎ作法も"
+	line "身につけてぶたいに立つの"
 
 	para "心から好きなら"
 	line "なんでもできるもの"
@@ -323,12 +323,12 @@ DanceTheaterGrannyText:
 
 DanceTheaterFancyPanelText:
 	text "花の絵がきれいに"
-	line "描かれた華やかな"
+	line "えがかれたはなやかな"
 	cont "びょうぶだ。"
 	done
 
 DanceTheaterAlreadyHaveHMText:
-	text "おお もう持っとるか"
+	text "おお もう持っ取るか"
 	line "なら他の人にやるわ。"
 	done
 

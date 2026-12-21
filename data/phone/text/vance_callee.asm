@@ -7,7 +7,7 @@ VanceAnswerPhoneText:
 	para "おはよう、<PLAY_G>！"
 
 	para "とりポケモンは"
-	line "そだてているか？"
+	line "育てているか？"
 	done
 
 VanceAnswerPhoneDayText:
@@ -62,12 +62,12 @@ VanceGreetNiteText:
 
 VanceGenericText:
 	text "きみもポケモンも"
-	line "げんきか？"
+	line "元気か？"
 
 	para "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "でんせつのとりポケモン"
+	line "伝説のとりポケモン"
 
 	para "ともわたりあえるほど"
 	line "つよくなったきがするぜ"

@@ -127,7 +127,7 @@ VermilionCityTeacherText:
 	text "クチバみなとは"
 	line "カントーのうみの入口。"
 
-	para "せかいじゅうから"
+	para "世界じゅうから"
 	line "ごうかなふねが"
 	cont "よってくるんだ。"
 	done
@@ -141,12 +141,12 @@ VermilionMachopOwnerText:
 	done
 
 VermilionMachopText1:
-	text "ワンリキー：グオオー！"
+	text "ワンリキー:グオオー！"
 	done
 
 VermilionMachopText2:
 	text "ワンリキーがほえながら"
-	line "じめんをふみならして"
+	line "地面をふみならして"
 	cont "いる。"
 	done
 
@@ -172,13 +172,13 @@ VermilionCityRadioNearSnorlaxText:
 	done
 
 VermilionCityBadgeGuyTrainerText:
-	text "カントーにはつよい"
+	text "カントーには強い"
 	line "トレーナーがたくさん。"
 
 	para "リーダーたちは"
-	line "とくにつよいぞ。"
+	line "とくに強いぞ。"
 
-	para "かつのは"
+	para "勝つのは"
 	line "かんたんじゃない。"
 	done
 
@@ -188,7 +188,7 @@ VermilionCityBadgeGuySomeBadgesText:
 	cont "い？"
 
 	para "ここのトレーナーは"
-	line "みんなつよいだろ？"
+	line "みんな強いだろ？"
 	done
 
 VermilionCityBadgeGuyMostBadgesText:
@@ -197,7 +197,7 @@ VermilionCityBadgeGuyMostBadgesText:
 	cont "せいはしそうだな。"
 
 	para "8こあつめたら"
-	line "またおしえてくれよ。"
+	line "また教えてくれよ。"
 	done
 
 VermilionCityBadgeGuyAllBadgesText:
@@ -212,7 +212,7 @@ VermilionCityBadgeGuyAllBadgesText:
 
 VermilionCityBadgeGuyBattleEdgeText:
 	text "いろんなタイプの"
-	line "ポケモンをそだてると"
+	line "ポケモンを育てると"
 	cont "ゆうりになるぞ。"
 
 	para "カントーのバッジも"
@@ -227,7 +227,7 @@ VermilionCitySignText:
 
 VermilionGymSignText:
 	text "クチバシティジム"
-	line "リーダー：マチス"
+	line "リーダー:マチス"
 
 	para "イナズマアメリカン！"
 	done

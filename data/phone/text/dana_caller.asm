@@ -4,23 +4,23 @@ DanaTakingPhotosText:
 	text_start
 	line "ますますきれい！"
 
-	para "しゃしんをいっぱい"
+	para "写真をいっぱい"
 	line "とっちゃった！"
 	done
 
 DanaDefeatedMonText:
 	text "いっしゅんでたおした"
-	line "やせいの@"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "まえにおしえてくれた"
+	para "まえに教えてくれた"
 	line "アドバイスのおかげ"
 	cont "だとおもうの。"
 	done
 
 DanaLostAMonText:
-	text "ねえきいて！やせいの"
+	text "ねえきいて！野生の"
 	line "@"
 	text_ram wStringBuffer4
 	text_start
@@ -39,7 +39,7 @@ DanaBattleRematchText:
 	text "。"
 
 	para "ちかくにいたら"
-	line "しょうぶしようよ！"
+	line "勝負しようよ！"
 
 	para "まってるからね！"
 	done
@@ -52,7 +52,7 @@ DanaFoundItemText:
 	text "ねえねえ！すてきな"
 	line "プレゼントもらった！"
 
-	para "やくそくどおり"
+	para "約束どおり"
 	line "これをあげるね！"
 
 	para "きっときにいるはず。"
@@ -67,7 +67,7 @@ DanaCanYouWaitABitLongerText:
 	line "ほしいんでしょ？"
 
 	para "ひとつもらったけど"
-	line "これはじぶんのぶん"
+	line "これは自分のぶん"
 	cont "にしておくの。"
 
 	para "もうちょっとまってね"
@@ -75,8 +75,8 @@ DanaCanYouWaitABitLongerText:
 	done
 
 DanaReminderText:
-	text "もしもし！しょうぶの"
-	line "やくそくわすれてない？"
+	text "もしもし！勝負の"
+	line "約束わすれてない？"
 	cont "？"
 
 	para "あたしは@"

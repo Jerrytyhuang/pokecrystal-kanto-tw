@@ -29,7 +29,7 @@ JoseLostAMonText:
 	text "……"
 
 	para "つかまえるはずが"
-	line "思ったより速く逃げ"
+	line "思ったより速くにげ"
 	cont "られちゃったよ。"
 	cont "。"
 	done
@@ -57,7 +57,7 @@ JoseFoundItemText:
 	line "ものをくわえて"
 	cont "きたんだよ。"
 
-	para "やくそくどおり"
+	para "約束どおり"
 	line "きみにやるぜ。"
 
 	para "@"
@@ -67,11 +67,11 @@ JoseFoundItemText:
 	done
 
 JoseHaventGottenItemYetText:
-	text "やくそくしたやつ"
+	text "約束したやつ"
 	line "まだないんだ。"
 
 	para "手に入れたらすぐ"
-	line "でんわするから"
+	line "電話するから"
 	cont "ちょっと待ってな。"
 	done
 

@@ -2,9 +2,9 @@
 	dw 3, 30 ; height (dm), weight (hg)
 
 	db   "いんせきがおちた"
-	next "ばしょがみつかれば"
+	next "場所がみつかれば"
 	next "そのちかくには"
 
 	page "かならずピィが"
-	next "くらしているという"
+	next "暮らしているという"
 	next "うわさがある。@"

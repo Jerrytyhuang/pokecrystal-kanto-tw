@@ -4,7 +4,7 @@ JackIntelligenceKeepsRisingText:
 	text_start
 	line "かしこく なって、"
 	cont "きみの ポケモンより"
-	cont "あたま いいかも！"
+	cont "頭 いいかも！"
 	done
 
 JackDefeatedMonText:
@@ -13,7 +13,7 @@ JackDefeatedMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "じょうほう こうかんの"
+	para "じょうほう 効果んの"
 	line "せいか が でたね。"
 	cont "。"
 	done
@@ -31,9 +31,9 @@ JackLostAMonText:
 	done
 
 JackBattleRematchText:
-	text "しょうぶ しようよ。"
-	line "あたまを つかった"
-	cont "しょうぶ を みせるよ"
+	text "勝負 しようよ。"
+	line "頭を つかった"
+	cont "勝負 を みせるよ"
 
 	para "場所は @"
 	text_ram wStringBuffer5
@@ -66,7 +66,7 @@ JackRolloutTriviaText:
 JackSolarbeamTriviaText:
 	text "しって いるかい…？"
 
-	para "ひざしが つよいと"
+	para "ひざしが 強いと"
 	line "「ソーラービーム」が"
 	cont "ためずに だせるんだ"
 	cont "よ。"
@@ -84,7 +84,7 @@ JackStompTriviaText:
 JackGustTriviaText:
 	text "しって いるかい…？"
 
-	para "あいてが「そらをとぶ」"
+	para "相手が「そらをとぶ」"
 	line "のとき「かぜおこし」の"
 	cont "いりょくが あがるよ。"
 	done
@@ -92,7 +92,7 @@ JackGustTriviaText:
 JackTwisterTriviaText:
 	text "しって いるかい…？"
 
-	para "あいてが「そらをとぶ」"
+	para "相手が「そらをとぶ」"
 	line "のとき「たつまき」の"
 	cont "いりょくが あがるよ。"
 	done
@@ -100,7 +100,7 @@ JackTwisterTriviaText:
 JackEarthquakeTriviaText:
 	text "しって いるかい…？"
 
-	para "あいてが「あなをほる」"
+	para "相手が「あなをほる」"
 	line "のとき「じしん」の"
 	cont "いりょくが あがるよ。"
 	done
@@ -108,7 +108,7 @@ JackEarthquakeTriviaText:
 JackMagnitudeTriviaText:
 	text "しって いるかい…？"
 
-	para "あいてが「あなをほる」"
+	para "相手が「あなをほる」"
 	line "時「マグニチュード」の"
 	cont "の いりょく あがるよ"
 	done
@@ -116,7 +116,7 @@ JackMagnitudeTriviaText:
 JackSandstormTriviaText:
 	text "しって いるかい…？"
 
-	para "いわ・じめん・はがね"
+	para "いわ・地面・鋼"
 	line "タイプは「すなあらし」"
 	cont "のダメージ うけないよ"
 	cont "。"
@@ -125,7 +125,7 @@ JackSandstormTriviaText:
 JackSunnyDayTriviaText:
 	text "しって いるかい…？"
 
-	para "ひざしが つよいと"
+	para "ひざしが 強いと"
 	line "みず タイプの わざが"
 	cont "よわく なるんだよ。"
 	done
@@ -139,23 +139,23 @@ JackRainDanceTriviaText:
 	done
 
 JackHeardSomeGreatTipsText:
-	text "ともだちから すごい"
+	text "友達から すごい"
 	line "ワザを きいたんだ。"
 
-	para "あとで おしえてくれる"
+	para "あとで 教えてくれる"
 
 	para "わかったら すぐに"
-	line "でんわで おしえるよ。"
+	line "電話で 教えるよ。"
 	cont "まってて ね。"
 	done
 
 JackReminderText:
 	text "やあ <PLAY_G>！"
 
-	para "やくそくを おぼえて"
+	para "約束を おぼえて"
 	line "いるかい？"
 
-	para "はやく しょうぶ"
+	para "はやく 勝負"
 	line "しようよ！"
 
 	para "場所は @"

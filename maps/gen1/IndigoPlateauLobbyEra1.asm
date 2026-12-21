@@ -92,7 +92,7 @@ IndigoLobbyG1JohtoE4PromptText:
 	done
 
 IndigoLobbyG1JohtoE4DeclineText:
-	text "じゅんびが できたら"
+	text "準備が できたら"
 	line "また きてくれよな！"
 	done
 
@@ -100,9 +100,9 @@ IndigoLobbyG1GymGuideScriptText:
 	text "よお！ みらいの王者！"
 	para "ポケモンリーグでは"
 	line "四天王と れんぞくで"
-	cont "たたかうことに なる。"
+	cont "戦うことに なる。"
 	para "まけたら"
-	line "さいしょから"
+	line "最初から"
 	cont "やりなおしだ！"
 	para "ここが ぶたいだ！"
 	line "がんばれよ！"
@@ -110,7 +110,7 @@ IndigoLobbyG1GymGuideScriptText:
 
 IndigoLobbyG1CooltrainerFScriptText:
 	text "ここから さきは"
-	line "ひとりずつ 四天王に"
+	line "一人ずつ 四天王に"
 	cont "ちょうせんするんだ！"
 	para "かてば つぎの"
 	line "トレーナーへの"

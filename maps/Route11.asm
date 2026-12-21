@@ -64,11 +64,11 @@ Route11HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 YoungsterOwenSeenText:
-	text "しょうぶで ずるは"
+	text "勝負で ずるは"
 	line "ダメ だぞ！"
 
 	para "どうどうと"
-	line "しょうぶ しようぜ！"
+	line "勝負 しようぜ！"
 	done
 
 YoungsterOwenBeatenText:
@@ -84,7 +84,7 @@ YoungsterOwenAfterBattleText:
 	done
 
 YoungsterJasonSeenText:
-	text "たんパンで くさむらに"
+	text "たんパンで 草むらに"
 	line "はいると チクチク"
 	cont "するな。"
 	done
@@ -95,7 +95,7 @@ YoungsterJasonBeatenText:
 	done
 
 YoungsterJasonAfterBattleText:
-	text "くさむらで もっと"
+	text "草むらで もっと"
 	line "つかまえて くるぞ！"
 	done
 
@@ -122,20 +122,20 @@ PsychicFidelSeenText:
 	done
 
 PsychicFidelBeatenText:
-	text "ここまで つよいとは"
+	text "ここまで 強いとは"
 	line "おもわなかった…"
 	done
 
 PsychicFidelAfterBattleText:
-	text "しんじる ちから…"
+	text "しんじる 力…"
 
 	para "ポケモンをしんじるから"
-	line "こんなに つよい"
+	line "こんなに 強い"
 	cont "んだな。"
 	done
 
 Route11SignText:
-	text "11ばん どうろ"
+	text "11ばん 道路"
 	done
 
 Route11_MapEvents:

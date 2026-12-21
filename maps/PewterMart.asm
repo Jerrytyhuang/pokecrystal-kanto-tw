@@ -30,7 +30,7 @@ PewterMartYoungsterText:
 	done
 
 PewterMartSuperNerdText:
-	text "むかしへんなおじさんが"
+	text "昔へんなおじさんが"
 	line "コイキングをうっていた"
 	cont "んだよ。"
 

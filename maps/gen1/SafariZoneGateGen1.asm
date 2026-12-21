@@ -69,8 +69,8 @@ SafariGateG1MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "ふつう ¥500@"
-	db "VIP ¥5000@"
+	db "ふつう 円500@"
+	db "ブイアイピー 円5000@"
 	db "やめる@"
 
 SafariGateG1BlockScript:
@@ -100,10 +100,10 @@ SafariGateG1SafariZoneWorker2ScriptText:
 	text "サファリゾーン には"
 	line "4つの エリアが ある。"
 	para "それぞれの エリアに"
-	line "違うポケモンがいる。"
-	para "ふつうは ¥500 で"
-	line "500ぽ まで。VIPは"
-	cont "¥5000 で むせいげん！"
+	line "ちがうポケモンがいる。"
+	para "ふつうは 円500 で"
+	line "500ぽ まで。ブイアイピーは"
+	cont "円5000 で むせいげん！"
 	done
 
 SafariGateG1WelcomeText:
@@ -112,23 +112,23 @@ SafariGateG1WelcomeText:
 	done
 
 SafariGateG1JoinText:
-	text "ふつう¥500 500ぽ まで"
+	text "ふつう円500 500ぽ まで"
 	line "サファリ球30こ付！"
-	para "VIP¥5000歩数無制限！"
-	line "じぶんの ボールも OK！"
+	para "ブイアイピー円5000歩数無制限！"
+	line "自分の ボールも オーケー！"
 	para "どちらに しますか？"
 	done
 
 SafariGateG1NormalOkText:
-	text "頑張ってくださいね！"
+	text "がんばってくださいね！"
 	line "サファリボール30こ"
 	cont "500ぽ までですよ！"
 	done
 
 SafariGateG1VipOkText:
-	text "VIPお買い上げ感謝！"
+	text "ブイアイピーお買い上げ感謝！"
 	line "ほすうむせいげん で"
-	cont "たっぷり捕まえてね！"
+	cont "たっぷりつかまえてね！"
 	done
 
 SafariGateG1NoMoneyText:

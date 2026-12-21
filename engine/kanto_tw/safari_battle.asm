@@ -37,11 +37,11 @@ TW_SafariMudAction::
 
 .ThrewMudText:
 	text "<PLAYER>は"
-	line "石を投げた！"
+	line "いしを なげた！"
 	prompt
 
 .AngryText:
-	text "野生の<ENEMY>は"
+	text "野生の <ENEMY>は"
 	line "おこっている！"
 	prompt
 
@@ -56,12 +56,12 @@ TW_SafariBaitAction::
 
 .ThrewBaitText:
 	text "<PLAYER>は"
-	line "エサを投げた！"
+	line "エサを なげた！"
 	prompt
 
 .EatingText:
-	text "野生の<ENEMY>は"
-	line "エサを食べている！"
+	text "野生の <ENEMY>は"
+	line "エサを 食べている！"
 	prompt
 
 TW_SafariBallsOutAction::
@@ -75,7 +75,8 @@ TW_SafariBallsOutAction::
 	ret
 
 .BallsOutText:
-	text "サファリ球がなくなった！"
+	text "サファリボールが"
+	line "なくなった！"
 	prompt
 
 ; Returns carry set if the wild mon fled (battle over), nc to continue.
@@ -125,21 +126,21 @@ TW_SafariEnemyTurn::
 	ret
 
 .WatchingText:
-	text "野生の<ENEMY>は"
-	line "ようすを見ている！"
+	text "野生の <ENEMY>は"
+	line "ようすを みている！"
 	prompt
 
 .EatingText:
-	text "野生の<ENEMY>は"
-	line "エサを食べている！"
+	text "野生の <ENEMY>は"
+	line "エサを 食べている！"
 	prompt
 
 .AngryText:
-	text "野生の<ENEMY>は"
+	text "野生の <ENEMY>は"
 	line "おこっている！"
 	prompt
 
 .FledText:
-	text "野生の<ENEMY>は"
+	text "野生の <ENEMY>は"
 	line "にげだした！"
 	prompt

@@ -1,7 +1,7 @@
 	db "ながはな@" ; species name
 	dw 5, 335 ; height (dm), weight (hg)
 
-	db   "人影のない静かな朝、"
+	db   "ひとかげのない静かな朝、"
 	next "水辺にやってくると"
 	next "長い鼻を器用に使って"
 

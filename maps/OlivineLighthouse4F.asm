@@ -51,10 +51,10 @@ LassConnie1SeenText:
 	text "ミカンはこの町の"
 	line "ジムリーダーだ。"
 
-	para "ジムへ連れ戻しに"
+	para "ジムへつれもどしに"
 	line "来たんだよ。"
 
-	para "邪魔はさせないぜ！"
+	para "じゃまはさせないぜ！"
 	done
 
 LassConnie1BeatenText:
@@ -64,11 +64,11 @@ LassConnie1BeatenText:
 LassConnie1AfterBattleText:
 	text "確かに自分の子が"
 	line "病気になったら"
-	cont "誰でも心配するな。"
+	cont "だれでも心配するな。"
 
 	para "ミカンがジムに"
-	line "戻れるよう"
-	cont "祈っておくよ。"
+	line "もどれるよう"
+	cont "いのっておくよ。"
 	done
 
 OlivineLighthouse4F_MapEvents:

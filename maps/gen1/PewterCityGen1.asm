@@ -93,7 +93,7 @@ PewterCityG1Sign:
 
 PewterCityG1CooltrainerFText:
 	text "ピッピは月から来たと"
-	line "いう噂があるの！"
+	line "いううわさがあるの！"
 	para "月の石がお月見山に"
 	line "落ちてから"
 	cont "現れたそうよ。"
@@ -106,7 +106,7 @@ PewterCityG1CooltrainerMText:
 	line "みたいな連中だが、"
 	para "ニビジムのタケシは"
 	line "かなり本気の男だぜ！"
-	cont "（ほんとだぞ！）"
+	cont "「ほんとだぞ！」"
 	done
 
 PewterCityG1DidYouCheckMuseumText:
@@ -121,7 +121,7 @@ PewterCityG1FossilsAmazingText:
 
 PewterCityG1YouHaveToGoText:
 	text "本当かい？"
-	line "ぜひ行ってみるといい"
+	line "ぜひ行って見るといい"
 	para "すぐそこにあるぜ！"
 	line "入館料はかかるけど"
 	cont "見る価値はあるさ！"
@@ -147,15 +147,15 @@ PewterCityG1SprayingRepelText:
 PewterCityG1YoungsterFollowMeText:
 	text "きみトレーナーかい？"
 	para "タケシが新しい"
-	line "挑戦者を待ってるぞ！"
+	line "ちょうせん者を待ってるぞ！"
 	para "まずジムに"
-	line "挑戦してみなよ！"
+	line "ちょうせんしてみなよ！"
 	done
 
 PewterCityG1YoungsterTakeOnText:
-	text "腕に自信があれば"
+	text "うでに自信があれば"
 	line "次のジムへ"
-	cont "挑戦するといいさ！"
+	cont "ちょうせんするといいさ！"
 	done
 
 PewterCityG1TrainerTipsText:
@@ -167,11 +167,11 @@ PewterCityG1TrainerTipsText:
 	done
 
 PewterCityG1PoliceNoticeText:
-	text "ちゅうい！"
+	text "注意！"
 	para "お月見山で化石を"
-	line "盗む泥棒が出た！"
+	line "ぬすむどろぼうが出た！"
 	para "情報があれば"
-	line "ニビ警察へ連絡を！"
+	line "ニビ警察へれんらくを！"
 	done
 
 PewterCityG1MuseumSignText:
@@ -182,7 +182,7 @@ PewterCityG1GymSignText:
 	text "ニビシティ"
 	line "ポケモンジム"
 	cont "リーダー タケシ"
-	para "硬い意思の"
+	para "かたい意思の"
 	line "ポケモントレーナー！"
 	done
 

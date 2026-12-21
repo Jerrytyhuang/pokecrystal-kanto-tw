@@ -9,8 +9,8 @@ JoseAskNumber1Text:
 	line "またひろってきたら"
 	cont "わけてやるよ。"
 
-	para "ばんごうおしえて"
-	line "でんわするから。"
+	para "番号教えて"
+	line "電話するから。"
 
 	para "まあ期待しすぎるな"
 	line "よな！"
@@ -22,13 +22,13 @@ JoseAskNumber2Text:
 	cont "ひろったらやるよ。"
 	cont "。"
 
-	para "ばんごうおしえて"
-	line "でんわするから。"
+	para "番号教えて"
+	line "電話するから。"
 	done
 
 JoseNumberAcceptedText:
 	text "いいもの手に入れば"
-	line "すぐでんわするぜ。"
+	line "すぐ電話するぜ。"
 	done
 
 JoseNumberDeclinedText:
@@ -38,7 +38,7 @@ JoseNumberDeclinedText:
 	done
 
 JosePhoneFullText:
-	text "あれ？でんわ帳が"
+	text "あれ？電話帳が"
 	line "いっぱいだぜ。"
 	done
 
@@ -58,7 +58,7 @@ JoseGiftText:
 	done
 
 JosePackFullText:
-	text "あれ？もちものが"
+	text "あれ？持ち物が"
 	line "いっぱいみたいだな"
 	cont "あとできなよ。"
 	done

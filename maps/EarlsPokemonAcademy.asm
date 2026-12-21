@@ -118,7 +118,7 @@ AcademyBlackboard:
 	db "まひ@"
 	db "ねむり@"
 	db "やけど@"
-	db "こおり@"
+	db "氷@"
 	db "やめる@"
 
 AcademyNotebook:
@@ -166,7 +166,7 @@ AcademyEarlIntroText:
 	line "ハイ！"
 	para "アナタをもっとよい"
 	line "トレーナーに"
-	cont "おしえる、ワタシ！"
+	cont "教える、ワタシ！"
 	para "なに知りたいアナタ？"
 	line "かちたいと"
 	cont "おもってる？"
@@ -174,11 +174,11 @@ AcademyEarlIntroText:
 
 AcademyEarlTeachHowToWinText:
 	text "ヨシ！"
-	line "おしえる、ワタシ！"
-	para "たたかうとき、"
-	line "リストのいちばん上の"
+	line "教える、ワタシ！"
+	para "戦うとき、"
+	line "リストの一番上の"
 	cont "ポケモンが先に出る！"
-	para "順番をかえると"
+	para "順番を変えると"
 	line "らくに勝てる、"
 	cont "かも！"
 	para "もっとききたい"
@@ -193,14 +193,14 @@ AcademyEarlTeachMoreText:
 
 AcademyEarlTeachHowToRaiseWellText:
 	text "ヨシ！"
-	line "おしえる、ワタシ！"
+	line "教える、ワタシ！"
 	para "ポケモンは"
 	line "すこしでも戦えば"
-	cont "けいけんちを"
+	cont "経験値を"
 	cont "もらえる！"
 	para "リストの上には"
-	line "よわいポケモンおく。"
-	para "すぐ交替する！"
+	line "弱いポケモンおく。"
+	para "すぐこうたいする！"
 	para "そうすれば弱い"
 	line "ポケモンも"
 	cont "つよくなる！"
@@ -209,7 +209,7 @@ AcademyEarlTeachHowToRaiseWellText:
 AcademyEarlNoMoreToTeachText:
 	text "おお！かしこい"
 	line "せいと、アナタ！"
-	cont "もうおしえること"
+	cont "もう教えること"
 	cont "ない、ワタシ！"
 	para "ポケモンを大切に"
 	line "する、ゼッタイ！"
@@ -224,13 +224,13 @@ EarlsPokemonAcademyYoungster1Text:
 
 EarlsPokemonAcademyGameboyKid1Text:
 	text "一番強いポケモンを"
-	line "隣の人に"
-	cont "交換したんだ。"
+	line "となりの人に"
+	cont "効果んしたんだ。"
 	done
 
 EarlsPokemonAcademyGameboyKid2Text:
 	text "あれ？"
-	line "貰ったポケモンが"
+	line "もらったポケモンが"
 	cont "道具を持ってる！"
 	done
 
@@ -238,9 +238,9 @@ EarlsPokemonAcademyYoungster2Text:
 	text "木の実を持たせると"
 	line "戦いの最中に"
 	cont "自分で回復するよ。"
-	para "他にも色々"
+	para "他にもいろいろ"
 	line "持たせられるけど…"
-	para "ノートをとるのは"
+	para "ノートを取るのは"
 	line "大変だよ…"
 	done
 
@@ -256,12 +256,12 @@ AcademyBlackboardText2: ; unreferenced
 
 AcademyPoisonText:
 	text "どく状態だと"
-	line "どんどんＨＰが"
+	line "どんどん体力が"
 	cont "減っていく。"
 	para "戦いの後も"
 	line "消えないし"
 	cont "歩くたびに"
-	cont "ＨＰが減る。"
+	cont "体力が減る。"
 	para "治すには"
 	line "どくけしを使おう。"
 	done
@@ -287,8 +287,8 @@ AcademySleepText:
 
 AcademyBurnText:
 	text "やけどはどんどん"
-	line "ＨＰが減る。"
-	para "攻撃力も下がるぞ。"
+	line "体力が減る。"
+	para "こうげき力も下がるぞ。"
 	para "戦いの後も"
 	line "消えない。"
 	para "治すには"
@@ -296,20 +296,20 @@ AcademyBurnText:
 	done
 
 AcademyFreezeText:
-	text "こおり状態になると"
+	text "氷状態になると"
 	line "何もできない。"
 	para "戦いの後も"
-	line "凍ったままだ。"
-	para "こおりなおしで"
-	line "溶かそう。"
+	line "こおったままだ。"
+	para "氷なおしで"
+	line "とかそう。"
 	done
 
 AcademyNotebookText:
 	text "この子のノートだ…"
 	line "のぞいてみよう。"
 	para "モンスターボールで"
-	line "ポケモンを捕まえる。"
-	para "手持ちは6匹まで"
+	line "ポケモンをつかまえる。"
+	para "手持ちは6ひきまで"
 	line "持てる。"
 	para "続きを読む？"
 	done
@@ -318,7 +318,7 @@ AcademyNotebookText1:
 	text "ボールを投げる前に"
 	line "相手を弱らせる。"
 	para "どくややけどなら"
-	line "もっと捕まえ"
+	line "もっとつかまえ"
 	cont "やすい。"
 	para "続きを読む？"
 	done
@@ -327,22 +327,22 @@ AcademyNotebookText2:
 	text "相手をこんらん"
 	line "させる技もある。"
 	para "こんらんすると"
-	line "自分を攻撃する"
+	line "自分をこうげきする"
 	para "こともある。"
 	line "戦いから出ると治る。"
 	para "続きを読む？"
 	done
 
 AcademyNotebookText3:
-	text "ポケモンを捕まえ"
+	text "ポケモンをつかまえ"
 	line "戦わせる人が"
 	cont "ポケモントレーナー。"
 	para "ジムに行って"
 	line "他のトレーナーを"
-	cont "倒すべき。"
+	cont "たおすべき。"
 	para "次のページは…"
 	line "真っ白だ！"
-	para "男の子：えへへ…"
+	para "男の子:えへへ…"
 	para "まだそこまで"
 	line "書いてないんだ…"
 	done

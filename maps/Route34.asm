@@ -512,7 +512,7 @@ YoungsterSamuelSeenText:
 
 YoungsterSamuelBeatenText:
 	text "とおりすがりに"
-	line "まけるなんて！"
+	line "負けるなんて！"
 	done
 
 YoungsterSamuelMobileText: ; unreferenced
@@ -531,12 +531,12 @@ YoungsterSamuelAfterText:
 
 YoungsterIanSeenText:
 	text "なりたいからね。"
-	line "クラスでいちばん"
+	line "クラスで一番"
 	done
 
 YoungsterIanBeatenText:
-	text "ポケモンがつよいんだ"
-	line "まさか！もっとつよい"
+	text "ポケモンが強いんだ"
+	line "まさか！もっと強い"
 	done
 
 YoungsterIanAfterText:
@@ -562,7 +562,7 @@ CamperTodd1AfterText:
 	done
 
 CamperToddSaleText:
-	text "どうぐをつかったり"
+	text "道具をつかったり"
 	para "してみようかな……"
 	line "あおぞらのしたで"
 	done
@@ -578,13 +578,13 @@ PicnickerGina1BeatenText:
 	done
 
 PicnickerGina1AfterText:
-	text "れんしゅうしようよ！"
+	text "練習しようよ！"
 	line "やっぱり"
 	done
 
 OfficerKeithSeenText:
 	text "かてないわ……"
-	line "つよすぎてれんしゅう"
+	line "つよすぎて練習"
 	done
 
 OfficerKeithWinText:
@@ -594,12 +594,12 @@ OfficerKeithWinText:
 
 OfficerKeithAfterText:
 	text "なにしてるんだ？"
-	line "こどもにしては"
+	line "子供にしては"
 	cont "なかなかやるな。"
 	done
 
 OfficerKeithDaytimeText:
-	text "きょうはいじょうなし"
+	text "今日はいじょうなし"
 	line "いいこにして"
 	done
 
@@ -639,7 +639,7 @@ CooltrainerfIreneAfterText2:
 	text "エリン「うう…"
 	line "つよすぎるよー！"
 	para "エリン「おねえちゃん"
-	line "がかたきをとるわ！"
+	line "がかたきを取るわ！"
 	done
 
 CooltrainerfJennSeenText:
@@ -648,8 +648,8 @@ CooltrainerfJennSeenText:
 	done
 
 CooltrainerfJennBeatenText:
-	text "わたしたちのひみつの"
-	line "ばしょなの！"
+	text "わたしたちの秘密の"
+	line "場所なの！"
 	done
 
 CooltrainerfJennAfterText1:
@@ -670,18 +670,18 @@ CooltrainerfKateSeenText:
 
 CooltrainerfKateBeatenText:
 	text "ジェーン「おひさま"
-	line "あびるとげんきになる"
+	line "あびると元気になる"
 	done
 
 CooltrainerfKateOfferSoftSandText:
 	text "ケイト「いもうとたち"
 	line "になにしたのよ！"
 	para "ケイト「まさか！"
-	line "まけるなんて……"
+	line "負けるなんて……"
 	done
 
 CooltrainerfKateAfterText:
-	text "ケイト「つよいわね。"
+	text "ケイト「強いわね。"
 	line "かなわないわ。"
 	para "これをあげる。"
 	line "うけとるしかくありよ"
@@ -689,26 +689,26 @@ CooltrainerfKateAfterText:
 	done
 
 Route34IlexForestSignText:
-	text "しょうぶしてごめんね"
+	text "勝負してごめんね"
 	done
 
 Route34SignText:
-	text "ここまでくるひとが"
+	text "ここまでくる人が"
 	para "いるとはおもわなくて"
 	para "おどろいたわ。"
 	done
 
 Route34TrainerTipsText:
 	text "このさき ウバメのもり"
-	para "３４ばんどうろ"
-	line "コガネ－ヒワダ"
+	para "34ばん道路"
+	line "コガネーヒワダ"
 	para "ウバメのもりけいゆ"
 	line "おとくなけいじばん"
 	done
 
 DayCareSignText:
-	text "きのみのきはまいにち"
-	para "あたらしいみをつける"
+	text "きのみのきは毎日"
+	para "新しいみをつける"
 	line "どのきになにがなるか"
 	done
 

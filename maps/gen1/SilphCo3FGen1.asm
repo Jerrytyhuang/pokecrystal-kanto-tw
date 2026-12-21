@@ -80,7 +80,7 @@ SilphCo3FG1Door2Script:
 
 
 TrainerSilphCo3FG1ASeenText:
-	text "邪魔をするな、"
+	text "じゃまをするな、"
 	line "ガキめ！"
 	done
 
@@ -92,7 +92,7 @@ TrainerSilphCo3FG1ABeatenText:
 TrainerSilphCo3FG1AAfterText:
 	text "ヒントをやろうか？"
 	line "カードキーがあれば"
-	cont "扉が開くんだ！"
+	cont "とびらが開くんだ！"
 	done
 
 TrainerSilphCo3FG1BSeenText:
@@ -102,8 +102,8 @@ TrainerSilphCo3FG1BSeenText:
 	done
 
 TrainerSilphCo3FG1BBeatenText:
-	text "本当に俺を"
-	line "倒しちまった！"
+	text "本当におれを"
+	line "たおしちまった！"
 	done
 
 TrainerSilphCo3FG1BAfterText:
@@ -129,7 +129,7 @@ SilphCo3FG1SilphWorkerMScriptAfterText:
 SilphCo3FG1CardKeyText:
 	text "ビンゴ！"
 	para "カードキーで"
-	line "扉が開いた！"
+	line "とびらが開いた！"
 	done
 
 SilphCo3FG1NeedCardKeyText:

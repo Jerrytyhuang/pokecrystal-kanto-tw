@@ -24,4 +24,4 @@ BuenasPasswordTable:
 .Types:         db BUENA_STRING,  6, "ひこう@", "むし@", "くさ@"
 .Moves:         db BUENA_MOVE,   12, TACKLE, GROWL, MUD_SLAP
 .XItems:        db BUENA_ITEM,   12, X_ATTACK, X_DEFEND, X_SPEED
-.RadioStations: db BUENA_STRING, 13, "ポケモン講座@", "ポケモン音楽@", "ラッキー局@"
+.RadioStations: db BUENA_STRING, 13, "ポケモンこうざ@", "ポケモンおんがく@", "ラッキーきょく@"

@@ -136,7 +136,7 @@ SwimmermCharlieSeenText:
 	line "いい きぶん だわ。"
 	cont "。"
 
-	para "いいよ、あいてに"
+	para "いいよ、相手に"
 	line "なって あげる！"
 	done
 
@@ -175,11 +175,11 @@ SwimmermBerkeSeenText:
 	line "しまが みえるか？"
 
 	para "きっと なにか"
-	line "ひみつが あるぞ！"
+	line "秘密が あるぞ！"
 	done
 
 SwimmermBerkeBeatenText:
-	text "つよさの ひみつは"
+	text "つよさの 秘密は"
 	line "いったい なんだ？"
 	done
 
@@ -198,7 +198,7 @@ SwimmermBerkeAfterBattleText:
 SwimmermKirkSeenText:
 	text "ここは なみが たかい。"
 
-	para "およぐと すぐ"
+	para "泳ぐと すぐ"
 	line "つかれる ぞ。"
 	done
 
@@ -214,7 +214,7 @@ SwimmermKirkAfterBattleText:
 
 SwimmermMathewSeenText:
 	text "うずまきじまの"
-	line "ひみつを さがしに？"
+	line "秘密を さがしに？"
 	cont "？"
 	done
 
@@ -225,7 +225,7 @@ SwimmermMathewBeatenText:
 
 SwimmermMathewAfterBattleText:
 	text "うずまきじまの"
-	line "ひみつ だけど…"
+	line "秘密 だけど…"
 
 	para "なかは まっくら ぞ！"
 	done
@@ -234,12 +234,12 @@ SwimmerfKayleeSeenText:
 	text "うずまきじまへ"
 	line "むかって いるんだ。"
 
-	para "ともだちと たんけん"
+	para "友達と 探検"
 	line "するんだよ。"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "そうやって たたかう"
+	text "そうやって 戦う"
 	line "のか？"
 	done
 
@@ -264,13 +264,13 @@ SwimmerfSusieBeatenText:
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "むかし ラプラスに"
-	line "のった おとこのこの"
+	text "昔 ラプラスに"
+	line "のった 男の子の"
 	cont "うたが あったよね。"
 	done
 
 SwimmerfDeniseSeenText:
-	text "いい てんきで"
+	text "いい 天気で"
 	line "ぼーっと するぜ！"
 	done
 
@@ -280,7 +280,7 @@ SwimmerfDeniseBeatenText:
 
 SwimmerfDeniseAfterBattleText:
 	text "ひやけは はだに"
-	line "わるい からな。"
+	line "悪い からな。"
 
 	para "でも ぬらないぞ。"
 	line "。"
@@ -293,12 +293,12 @@ SwimmerfKaraSeenText:
 	line "うかんで やすめ。"
 
 	para "いきを ととのえて"
-	line "たいりょくを かいふく"
+	line "体力を 回復"
 	cont "できる ぞ。"
 	done
 
 SwimmerfKaraBeatenText:
-	text "おっ！ たいりょくが"
+	text "おっ！ 体力が"
 	line "おれより あるな。"
 	done
 

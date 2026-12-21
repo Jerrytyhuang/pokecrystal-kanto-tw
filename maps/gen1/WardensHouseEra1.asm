@@ -44,12 +44,12 @@ WardensHouseG1WardenScript:
 
 
 WardensHouseG1DisplayText:
-	text "ポケモンの　しゃしんと"
-	line "かせきが　ある。"
+	text "ポケモンの 写真と"
+	line "かせきが ある。"
 	done
 
 WardensHouseG1MumbleText:
-	text "えんちょう：ヒッホッ"
+	text "えんちょう:ヒッホッ"
 	line "ヘヒホッ！"
 	para "ハッハヒイ"
 	line "ハハヒホ。"
@@ -59,21 +59,21 @@ WardensHouseG1MumbleText:
 WardensHouseG1GaveTeethText:
 	text "<PLAYER>は金の入れ歯を"
 	line "えんちょうにわたした！"
-	para "えんちょうは　いればを"
+	para "えんちょうは いればを"
 	line "はめた！"
 	done
 
 WardensHouseG1ThanksText:
-	text "えんちょう：ありがとう"
-	line "ボウズ！　だれにも"
+	text "えんちょう:ありがとう"
+	line "ボウズ！ だれにも"
 	cont "言葉が通じなくてな！"
 	para "これをおれいにやろう！"
 	done
 
 WardensHouseG1StrengthText:
-	text "えんちょう：ひでん04"
-	line "は　かいりきだ！"
-	para "おおきな　いわも"
+	text "えんちょう:ひでん04"
+	line "は かいりきだ！"
+	para "おおきな いわも"
 	line "うごかせるぞ！"
 	done
 WardensHouseEra1_MapEvents:

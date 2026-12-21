@@ -113,28 +113,28 @@ VR3FG1TMExplosion:
 	itemball TM_STEEL_WING ; Gen 1 TM47 (Explosion) -> Crystal TM47 by number
 
 VR3FG1BoulderFellText:
-	text "いわが　あなに"
+	text "いわが あなに"
 	line "おちた！"
 	done
 
 TrainerVR3FG1ASeenText:
-	text "てんさい　しょうねんの"
+	text "てんさい しょうねんの"
 	line "うわさを"
 	cont "きいたぞ！"
 	done
 
 TrainerVR3FG1ABeatenText:
 	text "うわさは"
-	line "ほんとう　だったな！"
+	line "本当 だったな！"
 	done
 
 TrainerVR3FG1AAfterText:
-	text "ロケット団の　サカキを"
+	text "ロケット団の サカキを"
 	line "たおしたって？"
 	done
 
 TrainerVR3FG1BSeenText:
-	text "きみの　じつりょくを"
+	text "きみの じつりょくを"
 	line "ぼくが"
 	cont "ためしてやる！"
 	done
@@ -145,13 +145,13 @@ TrainerVR3FG1BBeatenText:
 	done
 
 TrainerVR3FG1BAfterText:
-	text "ぼくの　じつりょくを"
+	text "ぼくの じつりょくを"
 	line "思い知ら"
 	cont "されたよ！"
 	done
 
 TrainerVR3FG1CSeenText:
-	text "えらばれた　ものだけが"
+	text "えらばれた ものだけが"
 	line "ここを"
 	cont "とおれるのさ！"
 	done
@@ -162,25 +162,25 @@ TrainerVR3FG1CBeatenText:
 	done
 
 TrainerVR3FG1CAfterText:
-	text "ここの　トレーナーは"
+	text "ここの トレーナーは"
 	line "みんな"
 	cont "ポケモンリーグへいく！"
 	cont "きをつけろ！"
 	done
 
 TrainerVR3FG1DSeenText:
-	text "トレーナーは　つよい"
-	line "あいてを　もとめて"
+	text "トレーナーは 強い"
+	line "相手を もとめて"
 	cont "いきるのさ！"
 	done
 
 TrainerVR3FG1DBeatenText:
 	text "おおっ！"
-	line "つよいな！"
+	line "強いな！"
 	done
 
 TrainerVR3FG1DAfterText:
-	text "きびしい　たたかいを"
+	text "きびしい たたかいを"
 	line "のりこえて"
 	cont "つよくなるのさ！"
 	done

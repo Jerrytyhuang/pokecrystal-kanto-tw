@@ -41,12 +41,12 @@ GoldenrodDeptStore1FGentlemanText:
 	done
 
 GoldenrodDeptStore1FPokefanFText:
-	text "きょうもはりきって"
+	text "今日もはりきって"
 	line "おかいものするわよ！"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "おかあさん、バーゲンが"
+	text "お母さん、バーゲンが"
 	line "じょうずでいつもやすく"
 	cont "かっているんだよ。"
 	done

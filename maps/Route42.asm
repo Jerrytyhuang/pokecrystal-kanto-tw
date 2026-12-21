@@ -224,7 +224,7 @@ Route42SuicuneMovement:
 	step_end
 
 FisherTullySeenText:
-	text "釣り上げた"
+	text "つりあげた"
 	line "ポケモンの強さを"
 	cont "見せてやろう！"
 	done
@@ -235,11 +235,11 @@ FisherTullyBeatenText:
 	done
 
 FisherTullyAfterBattleText:
-	text "自分で釣った"
+	text "自分でつった"
 	line "ポケモンで王者になる"
 
-	para "それが釣りの"
-	line "醍醐味だぜ！"
+	para "それがつりの"
+	line "だいご味だぜ！"
 	done
 
 HikerBenjaminSeenText:
@@ -271,39 +271,39 @@ PokemaniacShaneBeatenText:
 	done
 
 PokemaniacShaneAfterBattleText:
-	text "ポケモン図鑑を"
+	text "ポケモンずかんを"
 	line "集めているのかい？"
 
-	para "すごいな、珍しい"
+	para "すごいな、めずらしい"
 	line "ポケモンにも"
 	cont "会ったんだろうな！"
 
 	para "見せてくれよ。"
-	line "頼むよ？"
+	line "たのむよ？"
 	done
 
 Route42Sign1Text:
-	text "42ばんどうろ"
+	text "42ばん道路"
 
-	para "エンジュ—チョウジ"
+	para "エンジューチョウジ"
 	done
 
 MtMortarSign1Text:
 	text "スリバチやま"
 
-	para "中に滝の洞窟あり"
+	para "中にたきのどうくつあり"
 	done
 
 MtMortarSign2Text:
 	text "スリバチやま"
 
-	para "中に滝の洞窟あり"
+	para "中にたきのどうくつあり"
 	done
 
 Route42Sign2Text:
-	text "42ばんどうろ"
+	text "42ばん道路"
 
-	para "エンジュ—チョウジ"
+	para "エンジューチョウジ"
 	done
 
 Route42_MapEvents:

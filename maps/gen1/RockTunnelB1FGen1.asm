@@ -49,7 +49,7 @@ TrainerRockTunnelB1FG1PokemaniacC:
 	jumptextfaceplayer TrainerRockTunnelB1FG1PokemaniacCAfterText
 
 TrainerRockTunnelB1FG1PicnickerASeenText:
-	text "やまおとこは　えだを"
+	text "やまおとこは えだを"
 	line "めじるしにのこすんだ。"
 	done
 
@@ -59,7 +59,7 @@ TrainerRockTunnelB1FG1PicnickerABeatenText:
 	done
 
 TrainerRockTunnelB1FG1PicnickerAAfterText:
-	text "いえに　かえりたい！"
+	text "いえに かえりたい！"
 	done
 
 TrainerRockTunnelB1FG1HikerASeenText:
@@ -69,7 +69,7 @@ TrainerRockTunnelB1FG1HikerASeenText:
 
 TrainerRockTunnelB1FG1HikerABeatenText:
 	text "うわあ！"
-	line "ちからまけした！"
+	line "力まけした！"
 	done
 
 TrainerRockTunnelB1FG1HikerAAfterText:
@@ -78,8 +78,8 @@ TrainerRockTunnelB1FG1HikerAAfterText:
 	done
 
 TrainerRockTunnelB1FG1PokemaniacASeenText:
-	text "ポケモン図鑑もってる？"
-	line "ぼくも　ほしいなあ！"
+	text "ポケモンずかんもってる？"
+	line "ぼくも ほしいなあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacABeatenText:
@@ -88,8 +88,8 @@ TrainerRockTunnelB1FG1PokemaniacABeatenText:
 	done
 
 TrainerRockTunnelB1FG1PokemaniacAAfterText:
-	text "ずかんがかんせいしたら"
-	line "ぼくにも　くれる？"
+	text "ずかんが完成したら"
+	line "ぼくにも くれる？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBSeenText:
@@ -104,12 +104,12 @@ TrainerRockTunnelB1FG1PokemaniacBBeatenText:
 
 TrainerRockTunnelB1FG1PokemaniacBAfterText:
 	text "コスプレの人はポケモン"
-	line "のかっこうであそぶんだ"
+	line "のかっこうで遊ぶんだ"
 	done
 
 TrainerRockTunnelB1FG1HikerBSeenText:
 	text "ぼくのポケモンのわざで"
-	line "なかせて　やるぞ！"
+	line "なかせて やるぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerBBeatenText:
@@ -118,13 +118,13 @@ TrainerRockTunnelB1FG1HikerBBeatenText:
 	done
 
 TrainerRockTunnelB1FG1HikerBAfterText:
-	text "やまには　いわタイプの"
+	text "やまには いわタイプの"
 	line "ポケモンがよくいるぞ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBSeenText:
 	text "あまりここはこないが"
-	line "しょうぶ　してやるよ！"
+	line "勝負 してやるよ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBBeatenText:
@@ -134,12 +134,12 @@ TrainerRockTunnelB1FG1PicnickerBBeatenText:
 
 TrainerRockTunnelB1FG1PicnickerBAfterText:
 	text "小さいポケモンがすき！"
-	line "，"
+	line "、"
 	cont "大きいのはこわいもん！"
 	done
 
 TrainerRockTunnelB1FG1HikerCSeenText:
-	text "とっておきの　わざで"
+	text "とっておきの わざで"
 	line "かかってこいよ！"
 	done
 
@@ -149,13 +149,13 @@ TrainerRockTunnelB1FG1HikerCBeatenText:
 	done
 
 TrainerRockTunnelB1FG1HikerCAfterText:
-	text "おまえに　かてるように"
+	text "おまえに かてるように"
 	line "きたえ直すぜ、ボウズ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCSeenText:
-	text "いえでは　いつも"
-	line "ポケモンを描いてるんだ"
+	text "いえでは いつも"
+	line "ポケモンをえがいてるんだ"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCBeatenText:
@@ -164,7 +164,7 @@ TrainerRockTunnelB1FG1PokemaniacCBeatenText:
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCAfterText:
-	text "ぼくは　えかきだ。"
+	text "ぼくは えかきだ。"
 	line "せんしじゃないよ。"
 	done
 RockTunnelB1FGen1_MapEvents:

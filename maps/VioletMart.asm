@@ -22,11 +22,11 @@ VioletMartCooltrainerMScript:
 
 VioletMartGrannyText:
 	text "つかまえた ばかりの"
-	line "ポケモンはよわいかも。"
+	line "ポケモンは弱いかも。"
 	para "でも いつかは"
 	line "つよく なるよ。"
 	para "あいを もって"
-	line "そだてて あげようね。"
+	line "育てて あげようね。"
 	done
 
 VioletMartCooltrainerMText:
@@ -34,7 +34,7 @@ VioletMartCooltrainerMText:
 	line "や どくけしを"
 	cont "もてる んだ。"
 	para "でも にんげんの"
-	line "どうぐは つかいかたが"
+	line "道具は つかいかたが"
 	cont "わからない みたい。"
 	done
 

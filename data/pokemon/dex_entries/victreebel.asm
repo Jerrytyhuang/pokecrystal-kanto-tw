@@ -1,10 +1,10 @@
 	db "ハエとり@" ; species name
 	dw 17, 155 ; height (dm), weight (hg)
 
-	db   "一度体の中に飲み込ま"
+	db   "一度体の中にのみこま"
 	next "れてしまうと、"
-	next "どんなに硬いものでも"
+	next "どんなにかたいものでも"
 
 	page "たちまち消化液で"
-	next "跡形もなく溶けて"
+	next "あとかたもなくとけて"
 	next "なくなってしまう。@"

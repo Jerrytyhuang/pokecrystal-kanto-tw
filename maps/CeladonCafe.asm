@@ -145,7 +145,7 @@ Fisher2Text_Quantity:
 	text "しつ より"
 	line "りょう だよな！"
 
-	para "まんぷくが いちばん！"
+	para "まんぷくが 一番！"
 	done
 
 Fisher3Text_MunchMunch:
@@ -155,7 +155,7 @@ Fisher3Text_MunchMunch:
 Fisher3Text_GoldenrodIsBest:
 	text "ここも おいしいけど"
 	line "コガネの りょうりが"
-	cont "せかいいち だね。"
+	cont "世界いち だね。"
 	done
 
 TeacherText_CrunchCrunch:
@@ -166,8 +166,8 @@ TeacherText_NoCoinCase:
 	text "ここではコインケースは"
 	line "もらえない ぞ。"
 
-	para "ジョウトを さがして"
-	line "みるんだ な。"
+	para "ジョウトを 探して"
+	line "見るんだ な。"
 	done
 
 TeacherText_KeepEating:
@@ -182,10 +182,10 @@ TeacherText_MoreChef:
 
 EatathonContestPosterText:
 	text "おおぐい たいかい！"
-	line "じかん むせいげん！"
+	line "時間 むせいげん！"
 
-	para "おわりのないたたかい！"
-	line "いちばん たべたひとは"
+	para "終わりのないたたかい！"
+	line "一番 たべた人は"
 	cont "ぜんぶ ただ！"
 	done
 
@@ -193,7 +193,7 @@ FoundLeftoversText:
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "！"
 	done
 
 NoRoomForLeftoversText:

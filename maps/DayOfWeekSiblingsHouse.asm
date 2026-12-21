@@ -23,14 +23,14 @@ DayOfWeekSiblingsHousePokedexScript:
 DayOfWeekSiblingsHousePokedexText1:
 	text "何か文字が"
 	line "書いてある。"
-	para "読んでみる？"
+	para "読んで見る？"
 	done
 
 DayOfWeekSiblingsHousePokedexText2:
 	text "弟・妹たちへ"
 	para "わたしたちは"
 	line "トレーナーの役に立つ"
-	cont "のが誇りです。"
+	cont "のがほこりです。"
 	para "話しかけられたら"
 	line "便利な道具を"
 	cont "あげてね。"
@@ -45,7 +45,7 @@ DayOfWeekSiblingsHousePokedexText3:
 	para "火曜 ヒコ"
 	line "29番道路"
 	para "水曜 ミズオ"
-	line "怒りの湖"
+	line "いかりの湖"
 	para "木曜 モクコ"
 	line "36番道路"
 	para "金曜 カネオ"

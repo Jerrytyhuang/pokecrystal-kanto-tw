@@ -58,20 +58,20 @@ SaffronPokecenter1FTeacherMobileText:
 	line "通信できるんだ！"
 
 	para "ジョウトの友達に"
-	line "マリルを頼もうかな！"
+	line "マリルをたのもうかな！"
 	done
 
 SaffronPokecenter1FFisherText:
 	text "さっきイワヤマを通っ"
 	line "たら発電所の方で"
-	cont "何か騒ぎがあったよ。"
+	cont "何かさわぎがあったよ。"
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "洞窟は崩れやすいのさ"
+	text "どうくつはくずれやすいのさ"
 
 	para "ここ数年でハナダの"
-	line "洞窟みたいに消えた"
+	line "どうくつみたいに消えた"
 	cont "場所もあるからな。"
 
 	para "プロの登山家には"

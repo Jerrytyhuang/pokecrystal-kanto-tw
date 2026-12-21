@@ -1,8 +1,8 @@
 	db "あひる@" ; species name
 	dw 8, 196 ; height (dm), weight (hg)
 
-	db   "いつも眠っている"
-	next "脳の細胞が"
+	db   "いつもねむっている"
+	next "脳のさいぼうが"
 	next "たまたま目覚めたとき"
 
 	page "にだけ、強大な"

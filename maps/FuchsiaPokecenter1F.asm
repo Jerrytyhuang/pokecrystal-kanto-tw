@@ -60,9 +60,9 @@ FuchsiaPokecenter1FJanineImpersonatorSpinMovement:
 
 FuchsiaPokecenter1FCooltrainerMText:
 	text "おっ、そのずかん"
-	line "あたらしいタイプだな。"
+	line "新しいタイプだな。"
 
-	para "オーキドはかせに"
+	para "オーキド博士に"
 	line "もらったのかい？"
 	done
 

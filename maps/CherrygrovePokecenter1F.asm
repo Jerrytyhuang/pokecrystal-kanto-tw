@@ -44,20 +44,20 @@ CherrygrovePokecenter1FFisherText:
 CherrygrovePokecenter1FGentlemanText:
 	text "あのパソコンは"
 	line "どのトレーナーでも"
-	cont "ただでつかえるのよ。"
+	cont "ただでつ変えるのよ。"
 	done
 
 CherrygrovePokecenter1FTeacherText:
-	text "２かいのつうしん"
+	text "2かいの通信"
 	line "センターができたの。"
 	para "でもまだ"
-	line "じゅんびちゅうよ。"
+	line "準備ちゅうよ。"
 	done
 
 CherrygrovePokecenter1FTeacherText_CommCenterOpen:
-	text "２かいのつうしん"
+	text "2かいの通信"
 	line "センターができたの。"
-	para "さっそくこうかん"
+	para "さっそく効果ん"
 	line "してきたわ！"
 	done
 

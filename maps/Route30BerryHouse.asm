@@ -29,16 +29,16 @@ Route30BerryHouseBookshelf:
 Route30BerrySpeechHouseMonEatBerriesText:
 	text "しってるかい？"
 	line "ポケモンはきのみを"
-	para "たべるんだよ。"
+	para "食べるんだよ。"
 	line "ボクのポケモンも"
-	cont "きのみをたべて"
-	para "げんきになったんだ。"
+	cont "きのみを食べて"
+	para "元気になったんだ。"
 	done
 
 Route30BerrySpeechHouseCheckTreesText:
 	text "はい、きみにも1こ！"
 	line "きのみを木から"
-	cont "さがしてみるといいよ。"
+	cont "探して見るといいよ。"
 	cont "ぽろっとおちてくるよ。"
 	done
 

@@ -61,13 +61,13 @@ Route11G1DiglettsCaveSign:
 	jumptext Route11G1DiglettsCaveSignText
 
 TrainerRoute11G1ASeenText:
-	text "かちでも　まけでも"
+	text "かちでも まけでも"
 	line "ひきわけでも！"
 	done
 
 TrainerRoute11G1ABeatenText:
 	text "おっと！"
-	line "うんが　なかったな！"
+	line "うんが なかったな！"
 	done
 
 TrainerRoute11G1AAfterText:
@@ -76,9 +76,9 @@ TrainerRoute11G1AAfterText:
 	done
 
 TrainerRoute11G1BSeenText:
-	text "しょうぶ！"
+	text "勝負！"
 	line "いつでも"
-	cont "たのしいぜ！"
+	cont "楽しいぜ！"
 	done
 
 TrainerRoute11G1BBeatenText:
@@ -87,13 +87,13 @@ TrainerRoute11G1BBeatenText:
 	done
 
 TrainerRoute11G1BAfterText:
-	text "ポケモンの　せかいで"
-	line "びびっちゃ　だめだぞ！"
+	text "ポケモンの 世界で"
+	line "びびっちゃ だめだぞ！"
 	done
 
 TrainerRoute11G1CSeenText:
 	text "さあ、"
-	line "ズルは　なしだぞ！"
+	line "ズルは なしだぞ！"
 	done
 
 TrainerRoute11G1CBeatenText:
@@ -103,12 +103,12 @@ TrainerRoute11G1CBeatenText:
 
 TrainerRoute11G1CAfterText:
 	text "ぜんりょくはつくした！"
-	line "くいは　ないぜ！"
+	line "くいは ないぜ！"
 	done
 
 TrainerRoute11G1DSeenText:
 	text "きをつけろ！"
-	line "いま　でんせんを"
+	line "いま でんせんを"
 	cont "しいてるんだ！"
 	done
 
@@ -119,23 +119,23 @@ TrainerRoute11G1DBeatenText:
 
 TrainerRoute11G1DAfterText:
 	text "せつでんを"
-	line "よびかけて　くれよ！"
+	line "よびかけて くれよ！"
 	done
 
 TrainerRoute11G1ESeenText:
 	text "トレーナーなりたてだ"
 	line "だけど、オレなら"
-	cont "かてると　おもうんだ！"
+	cont "かてると おもうんだ！"
 	done
 
 TrainerRoute11G1EBeatenText:
-	text "オレの　ポケモンが"
+	text "オレの ポケモンが"
 	line "やられた！"
 	done
 
 TrainerRoute11G1EAfterText:
 	text "なんだよ？"
-	line "ほっといて　くれよ！"
+	line "ほっといて くれよ！"
 	done
 
 TrainerRoute11G1FSeenText:
@@ -150,7 +150,7 @@ TrainerRoute11G1FBeatenText:
 
 TrainerRoute11G1FAfterText:
 	text "まぐれだ！"
-	line "たまたま　まぐれだ！"
+	line "たまたま まぐれだ！"
 	done
 
 TrainerRoute11G1GSeenText:
@@ -164,57 +164,57 @@ TrainerRoute11G1GBeatenText:
 	done
 
 TrainerRoute11G1GAfterText:
-	text "ただの　うんさ。"
-	line "うんが　よかっただけ。"
+	text "ただの うんさ。"
+	line "うんが よかっただけ。"
 	done
 
 TrainerRoute11G1HSeenText:
 	text "クラスで"
-	line "いちばん　つよいんだ！"
+	line "一番 強いんだ！"
 	done
 
 TrainerRoute11G1HBeatenText:
 	text "くそー！"
-	line "ポケモンを　もっと"
-	cont "つよく　しなきゃ！"
+	line "ポケモンを もっと"
+	cont "つよく しなきゃ！"
 	done
 
 TrainerRoute11G1HAfterText:
-	text "ふとった　ポケモンが"
+	text "ふとった ポケモンが"
 	line "やまから"
 	cont "おりてくるんだ。"
 	para "つかまえたら"
-	line "すごく　つよいぞ。"
+	line "すごく 強いぞ。"
 	done
 
 TrainerRoute11G1ISeenText:
 	text "こうあつでんりゅうに"
-	line "ちゅうい！"
+	line "注意！"
 	done
 
 TrainerRoute11G1IBeatenText:
 	text "わあ！"
-	line "ビリビリ　きたな！"
+	line "ビリビリ きたな！"
 	done
 
 TrainerRoute11G1IAfterText:
 	text "さて、"
-	line "しごとに　もどるか。"
+	line "仕事に もどるか。"
 	done
 
 TrainerRoute11G1JSeenText:
 	text "ポケモンたちの"
-	line "じゅんびはオッケーだ！"
+	line "準備はオッケーだ！"
 	done
 
 TrainerRoute11G1JBeatenText:
 	text "つよすぎる！"
-	line "まだまだ　あまかった！"
+	line "まだまだ あまかった！"
 	done
 
 TrainerRoute11G1JAfterText:
-	text "もっと　つよい"
-	line "ポケモンを　さがそう！"
+	text "もっと 強い"
+	line "ポケモンを さがそう！"
 	done
 
 Route11G1DiglettsCaveSignText:

@@ -112,10 +112,10 @@ BillTakeThisEeveeText:
 	cont "もらってくれないか。"
 	para "タイムカプセルを"
 	line "調整してたら来たんだ"
-	para "誰かが面倒をみないと"
-	line "でも外に出るのは苦手"
+	para "だれかがめんどうをみないと"
+	line "でも外に出るのはにがて"
 	cont "。"
-	para "いっしょに冒険して"
+	para "いっしょにぼうけんして"
 	line "くれないか <PLAYER>？"
 	done
 
@@ -194,7 +194,7 @@ BillsYoungerSisterRefusedNumberText:
 	done
 
 BillsYoungerSisterPhoneFullText:
-	text "でんわちょうが"
+	text "電話ちょうが"
 	line "いっぱいだよ。"
 	done
 

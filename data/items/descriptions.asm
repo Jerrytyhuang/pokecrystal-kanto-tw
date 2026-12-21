@@ -261,26 +261,26 @@ ItemDescriptions:
 
 MasterBallDesc:
 	db   "最高性能のボール。"
-	next "必ず捕まえられる。@"
+	next "必ずつかまえられる。@"
 
 UltraBallDesc:
-	db   "ポケモンが捕まえ"
+	db   "ポケモンがつかまえ"
 	next "やすい高性能な球。@"
 
 BrightpowderDesc:
 	db   "相手の命中を"
-	next "下げる。（持たせる）@"
+	next "下げる。「持たせる」@"
 
 GreatBallDesc:
-	db   "そこそこ捕まえ"
+	db   "そこそこつかまえ"
 	next "やすいボール。@"
 
 PokeBallDesc:
-	db   "ポケモンを捕まえる"
+	db   "ポケモンをつかまえる"
 	next "ためのボール。@"
 
 TeruSama1Desc:
-	db   "?@"
+	db   "？@"
 
 BicycleDesc:
 	db   "折りたたみ自転車。"
@@ -295,7 +295,7 @@ AntidoteDesc:
 	next "治す。@"
 
 BurnHealDesc:
-	db   "火傷状態のポケモン"
+	db   "やけど状態のポケモン"
 	next "を治す。@"
 
 IceHealDesc:
@@ -303,43 +303,43 @@ IceHealDesc:
 	next "治す。@"
 
 AwakeningDesc:
-	db   "眠っているポケモン"
+	db   "ねむっているポケモン"
 	next "を起こす。@"
 
 ParlyzHealDesc:
-	db   "麻痺状態のポケモン"
+	db   "まひ状態のポケモン"
 	next "を治す。@"
 
 FullRestoreDesc:
-	db   "HPと状態異常を"
+	db   "体力と状態異常を"
 	next "全回復する。@"
 
 MaxPotionDesc:
-	db   "ポケモンのHPを"
+	db   "ポケモンの体力を"
 	next "全回復する。@"
 
 HyperPotionDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ200。@"
+	db   "ポケモンの体力を"
+	next "体力200。@"
 
 SuperPotionDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ50。@"
+	db   "ポケモンの体力を"
+	next "体力50。@"
 
 PotionDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ20。@"
+	db   "ポケモンの体力を"
+	next "体力20。@"
 
 EscapeRopeDesc:
-	db   "洞窟などから"
-	next "抜け出せる。@"
+	db   "どうくつなどから"
+	next "ぬけだせる。@"
 
 RepelDesc:
 	db   "100歩の間"
 	next "弱い敵が出ない。@"
 
 MaxElixerDesc:
-	db   "ポケモン1匹のPP"
+	db   "ポケモン1ひきのピーピー"
 	next "をすべて回復する。@"
 
 FireStoneDesc:
@@ -360,22 +360,22 @@ OaksParcelDesc:
 	next "@"
 
 TeruSama2Desc:
-	db   "?@"
+	db   "？@"
 
 HPUpDesc:
-	db   "ポケモン1匹の"
-	next "HPを高める。@"
+	db   "ポケモン1ひきの"
+	next "体力を高める。@"
 
 ProteinDesc:
-	db   "ポケモン1匹の"
-	next "攻撃を高める。@"
+	db   "ポケモン1ひきの"
+	next "こうげきを高める。@"
 
 IronDesc:
-	db   "ポケモン1匹の"
-	next "防御を高める。@"
+	db   "ポケモン1ひきの"
+	next "ぼうぎょを高める。@"
 
 CarbosDesc:
-	db   "ポケモン1匹の"
+	db   "ポケモン1ひきの"
 	next "素早さを高める。@"
 
 LuckyPunchDesc:
@@ -383,8 +383,8 @@ LuckyPunchDesc:
 	next "高める。@"
 
 CalciumDesc:
-	db   "ポケモン1匹の"
-	next "特攻を高める。@"
+	db   "ポケモン1ひきの"
+	next "とっこうを高める。@"
 
 RareCandyDesc:
 	db   "ポケモンのレベルを"
@@ -392,15 +392,15 @@ RareCandyDesc:
 
 XAccuracyDesc:
 	db   "命中率を上げる。"
-	next "（戦闘中のみ）@"
+	next "「せんとう中のみ」@"
 
 LeafStoneDesc:
 	db   "特定のポケモンを"
 	next "進化させる。@"
 
 MetalPowderDesc:
-	db   "メタモンの防御UP。"
-	next "（持たせる）@"
+	db   "メタモンのぼうぎょアップ。"
+	next "「持たせる」@"
 
 NuggetDesc:
 	db   "純金製。お店で"
@@ -408,23 +408,23 @@ NuggetDesc:
 
 PokeDollDesc:
 	db   "野生ポケモンから"
-	next "逃げられる。@"
+	next "にげられる。@"
 
 FullHealDesc:
 	db   "すべての状態異常を"
 	next "治す。@"
 
 ReviveDesc:
-	db   "瀕死のHPを半分"
+	db   "ひんしの体力を半分"
 	next "回復する。@"
 
 MaxReviveDesc:
-	db   "瀕死のHPを全回復"
+	db   "ひんしの体力を全回復"
 	next "する。@"
 
 GuardSpecDesc:
 	db   "能力低下を防ぐ。"
-	next "（戦闘中のみ）@"
+	next "「せんとう中のみ」@"
 
 SuperRepelDesc:
 	db   "200歩の間"
@@ -436,88 +436,88 @@ MaxRepelDesc:
 
 DireHitDesc:
 	db   "急所に当たりやすい。"
-	next "（戦闘中のみ）@"
+	next "「せんとう中のみ」@"
 
 TeruSama3Desc:
-	db   "?@"
+	db   "？@"
 
 FreshWaterDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ50。@"
+	db   "ポケモンの体力を"
+	next "体力50。@"
 
 SodaPopDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ60。@"
+	db   "ポケモンの体力を"
+	next "体力60。@"
 
 LemonadeDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ80。@"
+	db   "ポケモンの体力を"
+	next "体力80。@"
 
 XAttackDesc:
-	db   "攻撃を上げる。"
-	next "（戦闘中のみ）@"
+	db   "こうげきを上げる。"
+	next "「せんとう中のみ」@"
 
 TeruSama4Desc:
-	db   "?@"
+	db   "？@"
 
 XDefendDesc:
-	db   "防御を上げる。"
-	next "（戦闘中のみ）@"
+	db   "ぼうぎょを上げる。"
+	next "「せんとう中のみ」@"
 
 XSpeedDesc:
 	db   "素早さを上げる。"
-	next "（戦闘中のみ）@"
+	next "「せんとう中のみ」@"
 
 XSpecialDesc:
-	db   "特攻を上げる。"
-	next "（戦闘中のみ）@"
+	db   "とっこうを上げる。"
+	next "「せんとう中のみ」@"
 
 CoinCaseDesc:
 	db   "コインを9999枚"
 	next "まで入れられる。@"
 
 ItemfinderDesc:
-	db   "近くの隠れた"
+	db   "近くのかくれた"
 	next "道具を探す。@"
 
 TeruSama5Desc:
-	db   "?@"
+	db   "？@"
 
 ExpShareDesc:
 	db   "経験値を分ける。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 OldRodDesc:
 	db   "水辺でポケモンを"
-	next "釣れる。@"
+	next "つれる。@"
 
 GoodRodDesc:
-	db   "ポケモンを釣る"
-	next "いい釣り竿。@"
+	db   "ポケモンをつる"
+	next "いいつりざお。@"
 
 SilverLeafDesc:
 	db   "不思議な"
 	next "銀色の葉っぱ。@"
 
 SuperRodDesc:
-	db   "ポケモンを釣る"
-	next "最高の釣り竿。@"
+	db   "ポケモンをつる"
+	next "最高のつりざお。@"
 
 PPUpDesc:
-	db   "技1つの最大PP"
+	db   "技1つの最大ピーピー"
 	next "を増やす。@"
 
 EtherDesc:
-	db   "技1つのPPを"
-	next "ＰＰ10。@"
+	db   "技1つのピーピーを"
+	next "ピーピー10。@"
 
 MaxEtherDesc:
-	db   "技1つのPPを"
+	db   "技1つのピーピーを"
 	next "全回復する。@"
 
 ElixerDesc:
-	db   "全技のPPを"
-	next "ＰＰ10。@"
+	db   "全技のピーピーを"
+	next "ピーピー10。@"
 
 RedScaleDesc:
 	db   "赤いギャラドスの"
@@ -537,90 +537,90 @@ MysteryEggDesc:
 
 ClearBellDesc:
 	db   "やさしい音色が"
-	next "響く鈴。@"
+	next "ひびくすず。@"
 
 SilverWingDesc:
 	db   "不思議な"
 	next "銀色の羽根。@"
 
 MoomooMilkDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ100。@"
+	db   "ポケモンの体力を"
+	next "体力100。@"
 
 QuickClawDesc:
 	db   "たまに先制する。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 PsnCureBerryDesc:
 	db   "自分で毒を治す。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 GoldLeafDesc:
 	db   "不思議な"
 	next "金色の葉っぱ。@"
 
 SoftSandDesc:
-	db   "地面技の威力UP。"
-	next "（持たせる）@"
+	db   "地面技のいりょくアップ。"
+	next "「持たせる」@"
 
 SharpBeakDesc:
-	db   "飛行技の威力UP。"
-	next "（持たせる）@"
+	db   "飛行技のいりょくアップ。"
+	next "「持たせる」@"
 
 PrzCureBerryDesc:
-	db   "自分で麻痺を治す。"
-	next "（持たせる）@"
+	db   "自分でまひを治す。"
+	next "「持たせる」@"
 
 BurntBerryDesc:
 	db   "自分で氷を治す。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 IceBerryDesc:
-	db   "自分で火傷を治す。"
-	next "（持たせる）@"
+	db   "自分でやけどを治す。"
+	next "「持たせる」@"
 
 PoisonBarbDesc:
-	db   "毒技の威力UP。"
-	next "（持たせる）@"
+	db   "毒技のいりょくアップ。"
+	next "「持たせる」@"
 
 KingsRockDesc:
-	db   "たまに相手を怯ます。"
-	next "（持たせる）@"
+	db   "たまに相手をひるます。"
+	next "「持たせる」@"
 
 BitterBerryDesc:
 	db   "自分で混乱を治す。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 MintBerryDesc:
-	db   "自分で眠りから醒め"
-	next "る。（持たせる）@"
+	db   "自分でねむりからさめ"
+	next "る。「持たせる」@"
 
 RedApricornDesc:
 	db   "赤い"
 	next "ぼんぐりの実。@"
 
 TinyMushroomDesc:
-	db   "普通のキノコ。"
+	db   "ふつうのキノコ。"
 	next "安く売れる。@"
 
 BigMushroomDesc:
-	db   "珍しいキノコ。"
+	db   "めずらしいキノコ。"
 	next "高く売れる。@"
 
 SilverPowderDesc:
-	db   "虫技の威力UP。"
-	next "（持たせる）@"
+	db   "虫技のいりょくアップ。"
+	next "「持たせる」@"
 
 BluApricornDesc:
 	db   "青い"
 	next "ぼんぐりの実。@"
 
 TeruSama6Desc:
-	db   "?@"
+	db   "？@"
 
 AmuletCoinDesc:
 	db   "賞金が2倍になる。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 YlwApricornDesc:
 	db   "黄色い"
@@ -635,86 +635,86 @@ CleanseTagDesc:
 	next "出会いにくくなる。@"
 
 MysticWaterDesc:
-	db   "水技の威力UP。"
-	next "（持たせる）@"
+	db   "水技のいりょくアップ。"
+	next "「持たせる」@"
 
 TwistedSpoonDesc:
-	db   "超能力技の威力UP。"
-	next "（持たせる）@"
+	db   "ちょう能力技のいりょくアップ。"
+	next "「持たせる」@"
 
 WhtApricornDesc:
 	db   "白い"
 	next "ぼんぐりの実。@"
 
 BlackbeltDesc:
-	db   "格闘技の威力UP。"
-	next "（持たせる）@"
+	db   "かくとう技のいりょくアップ。"
+	next "「持たせる」@"
 
 BlkApricornDesc:
 	db   "黒い"
 	next "ぼんぐりの実。@"
 
 TeruSama7Desc:
-	db   "?@"
+	db   "？@"
 
 PnkApricornDesc:
-	db   "桃色の"
+	db   "ももいろの"
 	next "ぼんぐりの実。@"
 
 BlackGlassesDesc:
-	db   "悪技の威力UP。"
-	next "（持たせる）@"
+	db   "悪技のいりょくアップ。"
+	next "「持たせる」@"
 
 SlowpokeTailDesc:
 	db   "とても美味しい。"
 	next "高く売れる。@"
 
 PinkBowDesc:
-	db   "ノーマル技威力UP。"
-	next "（持たせる）@"
+	db   "ノーマル技いりょくアップ。"
+	next "「持たせる」@"
 
 StickDesc:
-	db   "普通のネギ。"
+	db   "ふつうのネギ。"
 	next "安く売れる。@"
 
 SmokeBallDesc:
-	db   "野生から逃げられる。"
-	next "（持たせる）@"
+	db   "野生からにげられる。"
+	next "「持たせる」@"
 
 NeverMeltIceDesc:
-	db   "氷技の威力UP。"
-	next "（持たせる）@"
+	db   "氷技のいりょくアップ。"
+	next "「持たせる」@"
 
 MagnetDesc:
-	db   "電気技の威力UP。"
-	next "（持たせる）@"
+	db   "電気技のいりょくアップ。"
+	next "「持たせる」@"
 
 MiracleBerryDesc:
 	db   "状態異常を治す。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 PearlDesc:
-	db   "きれいな真珠。"
+	db   "きれいなしんじゅ。"
 	next "安く売れる。@"
 
 BigPearlDesc:
-	db   "大きくて美しい真珠。"
+	db   "大きくて美しいしんじゅ。"
 	next "高く売れる。@"
 
 EverStoneDesc:
 	db   "進化を止める。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 SpellTagDesc:
-	db   "ゴースト技威力UP。"
-	next "（持たせる）@"
+	db   "ゴースト技いりょくアップ。"
+	next "「持たせる」@"
 
 RageCandyBarDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ20。@"
+	db   "ポケモンの体力を"
+	next "体力20。@"
 
 GSBallDesc:
-	db   "謎めいた"
+	db   "なぞめいた"
 	next "モンスターボール。@"
 
 BlueCardDesc:
@@ -722,26 +722,26 @@ BlueCardDesc:
 	next "カード。@"
 
 MiracleSeedDesc:
-	db   "草技の威力UP。"
-	next "（持たせる）@"
+	db   "草技のいりょくアップ。"
+	next "「持たせる」@"
 
 ThickClubDesc:
 	db   "何かの骨。"
 	next "安く売れる。@"
 
 FocusBandDesc:
-	db   "たまにHP1で耐える。"
-	next "（持たせる）@"
+	db   "たまに体力1でたえる。"
+	next "「持たせる」@"
 
 TeruSama8Desc:
-	db   "?@"
+	db   "？@"
 
 EnergyPowderDesc:
-	db   "HPを50回復。"
+	db   "体力を50回復。"
 	next "とても苦い。@"
 
 EnergyRootDesc:
-	db   "HPを200回復。"
+	db   "体力を200回復。"
 	next "とても苦い。@"
 
 HealPowderDesc:
@@ -749,19 +749,19 @@ HealPowderDesc:
 	next "とても苦い。@"
 
 RevivalHerbDesc:
-	db   "瀕死を復活させる。"
+	db   "ひんしを復活させる。"
 	next "とても苦い。@"
 
 HardStoneDesc:
-	db   "岩技の威力UP。"
-	next "（持たせる）@"
+	db   "岩技のいりょくアップ。"
+	next "「持たせる」@"
 
 LuckyEggDesc:
 	db   "経験値を多く得る。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 CardKeyDesc:
-	db   "ラジオ塔の鉄の扉を"
+	db   "ラジオとうの鉄のとびらを"
 	next "開けるカギ。@"
 
 MachinePartDesc:
@@ -769,11 +769,11 @@ MachinePartDesc:
 	next "機械の部品。@"
 
 EggTicketDesc:
-	db   "コガネの交換所で"
+	db   "コガネの効果ん所で"
 	next "使える。@"
 
 LostItemDesc:
-	db   "モノマネ娘がなくした"
+	db   "モノマネむすめがなくした"
 	next "ピッピ人形。@"
 
 StardustDesc:
@@ -785,7 +785,7 @@ StarPieceDesc:
 	next "とても高く売れる。@"
 
 BasementKeyDesc:
-	db   "扉を開ける"
+	db   "とびらを開ける"
 	next "カギ。@"
 
 PassDesc:
@@ -793,110 +793,110 @@ PassDesc:
 	next "乗車パス。@"
 
 TeruSama9Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama10Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama11Desc:
-	db   "?@"
+	db   "？@"
 
 CharcoalDesc:
-	db   "炎技の威力UP。"
-	next "（持たせる）@"
+	db   "ほのお技のいりょくアップ。"
+	next "「持たせる」@"
 
 BerryJuiceDesc:
-	db   "ポケモンのHPを"
-	next "ＨＰ20。@"
+	db   "ポケモンの体力を"
+	next "体力20。@"
 
 ScopeLensDesc:
 	db   "急所に当たりやすい。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 TeruSama12Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama13Desc:
-	db   "?@"
+	db   "？@"
 
 MetalCoatDesc:
-	db   "鋼技の威力UP。"
-	next "（持たせる）@"
+	db   "鋼技のいりょくアップ。"
+	next "「持たせる」@"
 
 DragonFangDesc:
-	db   "ドラゴン技威力UP。"
-	next "（持たせる）@"
+	db   "ドラゴン技いりょくアップ。"
+	next "「持たせる」@"
 
 TeruSama14Desc:
-	db   "?@"
+	db   "？@"
 
 LeftoversDesc:
-	db   "戦闘中HP回復。"
-	next "（持たせる）@"
+	db   "せんとう中体力回復。"
+	next "「持たせる」@"
 
 TeruSama15Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama16Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama17Desc:
-	db   "?@"
+	db   "？@"
 
 MysteryBerryDesc:
-	db   "自分でPP回復。"
-	next "（持たせる）@"
+	db   "自分でピーピー回復。"
+	next "「持たせる」@"
 
 DragonScaleDesc:
-	db   "珍しいドラゴン"
+	db   "めずらしいドラゴン"
 	next "系の道具。@"
 
 BerserkGeneDesc:
-	db   "攻撃が上がるが"
+	db   "こうげきが上がるが"
 	next "混乱する。@"
 
 TeruSama18Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama19Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama20Desc:
-	db   "?@"
+	db   "？@"
 
 SacredAshDesc:
-	db   "手持ちの瀕死を"
+	db   "手持ちのひんしを"
 	next "全員復活させる。@"
 
 HeavyBallDesc:
 	db   "重いポケモンを"
-	next "捕まえやすい。@"
+	next "つかまえやすい。@"
 
 FlowerMailDesc:
-	db   "花柄の"
-	next "メール。（持たせる）@"
+	db   "はながらの"
+	next "メール。「持たせる」@"
 
 LevelBallDesc:
 	db   "レベルの低い相手を"
-	next "捕まえやすい。@"
+	next "つかまえやすい。@"
 
 LureBallDesc:
-	db   "釣り上げた相手を"
-	next "捕まえやすい。@"
+	db   "つりあげた相手を"
+	next "つかまえやすい。@"
 
 FastBallDesc:
-	db   "逃げ足の速い相手を"
-	next "捕まえやすい。@"
+	db   "にげ足の速い相手を"
+	next "つかまえやすい。@"
 
 TeruSama21Desc:
-	db   "?@"
+	db   "？@"
 
 LightBallDesc:
 	db   "不思議な電気の玉。"
-	next "（持たせる）@"
+	next "「持たせる」@"
 
 FriendBallDesc:
-	db   "ポケモンが懐き"
+	db   "ポケモンがなつき"
 	next "やすいボール。@"
 
 MoonBallDesc:
@@ -905,7 +905,7 @@ MoonBallDesc:
 
 LoveBallDesc:
 	db   "異性のポケモンを"
-	next "捕まえやすい。@"
+	next "つかまえやすい。@"
 
 NormalBoxDesc:
 	db   "開けて中身を"
@@ -920,105 +920,105 @@ SunStoneDesc:
 	next "進化させる。@"
 
 PolkadotBowDesc:
-	db   "ノーマル技威力UP。"
-	next "（持たせる）@"
+	db   "ノーマル技いりょくアップ。"
+	next "「持たせる」@"
 
 TeruSama22Desc:
-	db   "?@"
+	db   "？@"
 
 UpGradeDesc:
 	db   "シルフ社製の"
 	next "不思議な箱。@"
 
 BerryDesc:
-	db   "自分でHP10回復。"
-	next "（持たせる）@"
+	db   "自分で体力10回復。"
+	next "「持たせる」@"
 
 GoldBerryDesc:
-	db   "自分でHP30回復。"
-	next "（持たせる）@"
+	db   "自分で体力30回復。"
+	next "「持たせる」@"
 
 SquirtBottleDesc:
 	db   "木の実に水をやる"
 	next "じょうろ。@"
 
 TeruSama23Desc:
-	db   "?@"
+	db   "？@"
 
 ParkBallDesc:
 	db   "虫取り大会用の"
 	next "ボール。@"
 
 RainbowWingDesc:
-	db   "虹色に輝く"
+	db   "にじいろにかがやく"
 	next "不思議な羽根。@"
 
 TeruSama24Desc:
-	db   "?@"
+	db   "？@"
 
 BrickPieceDesc:
-	db   "珍しい"
+	db   "めずらしい"
 	next "レンガのかけら。@"
 
 SurfMailDesc:
-	db   "ラプラス柄の"
-	next "メール。（持たせる）@"
+	db   "ラプラスがらの"
+	next "メール。「持たせる」@"
 
 LiteBlueMailDesc:
-	db   "ミニリュウ柄の"
-	next "メール。（持たせる）@"
+	db   "ミニリュウがらの"
+	next "メール。「持たせる」@"
 
 PortraitMailDesc:
 	db   "持ち主の姿が"
-	next "浮かぶメール。@"
+	next "うかぶメール。@"
 
 LovelyMailDesc:
-	db   "ハート柄の"
-	next "メール。（持たせる）@"
+	db   "ハートがらの"
+	next "メール。「持たせる」@"
 
 EonMailDesc:
-	db   "イーブイ柄の"
-	next "メール。（持たせる）@"
+	db   "イーブイがらの"
+	next "メール。「持たせる」@"
 
 MorphMailDesc:
-	db   "メタモン柄の"
-	next "メール。（持たせる）@"
+	db   "メタモンがらの"
+	next "メール。「持たせる」@"
 
 BlueSkyMailDesc:
-	db   "空柄の"
-	next "メール。（持たせる）@"
+	db   "空がらの"
+	next "メール。「持たせる」@"
 
 MusicMailDesc:
-	db   "ネイティ柄の"
-	next "メール。（持たせる）@"
+	db   "ネイティがらの"
+	next "メール。「持たせる」@"
 
 MirageMailDesc:
-	db   "ミュウ柄の"
-	next "メール。（持たせる）@"
+	db   "ミュウがらの"
+	next "メール。「持たせる」@"
 
 TeruSama25Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama26Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama27Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama28Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama29Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama30Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama31Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama32Desc:
-	db   "?@"
+	db   "？@"
 
 TeruSama33Desc:
-	db   "?@"
+	db   "？@"

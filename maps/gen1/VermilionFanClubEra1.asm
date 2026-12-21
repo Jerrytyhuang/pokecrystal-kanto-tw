@@ -110,7 +110,7 @@ VermilionFanClubG1StoryText:
 	line "……"
 	cont "あったかいんじゃ…"
 	para "…おっと！ もうこんな"
-	line "じかんか！"
+	line "時間か！"
 	cont "ながばなし だったな！"
 	para "聞いてくれて 感謝！"
 	line "これを あげよう！"
@@ -122,12 +122,12 @@ VermilionFanClubG1VoucherText:
 	done
 
 VermilionFanClubG1ExplainText:
-	text "じてんしゃと こうかん"
+	text "自転車と 効果ん"
 	line "しておいで！"
 	para "わしは オニドリルが"
 	line "そらをとんで くれる"
 	cont "！"
-	para "じてんしゃは いらんよ"
+	para "自転車は いらんよ"
 	line "！"
 	para "たのしんで くれよ！"
 	done

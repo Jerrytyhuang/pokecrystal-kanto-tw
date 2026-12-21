@@ -3,47 +3,47 @@ AlanAskNumber1Text:
 	line "ためになる もんだね。"
 
 	para "あるきながらよんでると"
-	line "下ばかり みるから、"
+	line "下ばかり 見るから、"
 
-	para "おちている どうぐに"
+	para "おちている 道具に"
 	line "気づき やすいんだ。"
 
 	para "こんど何かひろったら"
 	line "きみに あげるよ。"
 
-	para "でんわばんごう"
-	line "おしえて くれない？"
+	para "電話番号"
+	line "教えて くれない？"
 	done
 
 AlanAskNumber2Text:
 	text "なにか ひろったら"
 	line "きみに あげるよ。"
 
-	para "だから でんわばんごう"
-	line "おしえて くれない？"
+	para "だから 電話番号"
+	line "教えて くれない？"
 	done
 
 AlanNumberAcceptedText:
 	text "ひろったら すぐ"
-	line "でんわ するから、"
+	line "電話 するから、"
 	cont "まかせて おいてよ！"
 	done
 
 AlanNumberDeclinedText:
-	text "あっそ… べんきょうの"
-	line "息ぬきにでんわしようと"
+	text "あっそ… 勉強の"
+	line "息ぬきに電話しようと"
 	cont "おもったのに…"
 	done
 
 AlanPhoneFullText:
-	text "でんわがいっぱいだよ"
+	text "電話がいっぱいだよ"
 	line "とうろく できないよ。"
 	done
 
 AlanRematchText:
 	text "まってた んだよ！"
 
-	para "きょうは じゅんび"
+	para "今日は 準備"
 	line "ばっちり なんだ！"
 	done
 
@@ -55,7 +55,7 @@ AlanGiftText:
 AlanPackFullText:
 	text "おっと！"
 
-	para "どうぐが いっぱい"
+	para "道具が いっぱい"
 	line "みたい だね！"
 
 	para "あずかって おくから"

@@ -1,16 +1,16 @@
 BrentRareTradeText:
 	text "そういえばこのまえ"
-	line "こうかんでめずらしい"
+	line "効果んでめずらしい"
 	cont "ポケモンもらったんだ。"
 
 	para "なにかしりたいか？"
 
-	para "へへ、ひみつだよ！"
+	para "へへ、秘密だよ！"
 	done
 
 BrentDefeatedMonText:
 	text "そういえばさっき"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
@@ -20,7 +20,7 @@ BrentDefeatedMonText:
 	done
 
 BrentLostAMonText:
-	text "そういえば1じかん"
+	text "そういえば1時間"
 	line "まえにレアなポケモンを"
 	cont "みかけたんだ。"
 
@@ -36,14 +36,14 @@ BrentBattleRematchText:
 	text "どうせいつもみたいに"
 	line "ひまなんだろう？"
 
-	para "しょうぶしないか？"
+	para "勝負しないか？"
 	line "？"
 
 	para "オレのレアポケモンを"
 	line "おがめるチャンスだぞ！"
 	cont "おトクだぜ！"
 
-	para "ばしょはいつもの"
+	para "場所はいつもの"
 	line "そこ、@"
 	text_ram wStringBuffer5
 	text "。"
@@ -78,13 +78,13 @@ BrentRoute25GossipText:
 	text "しってたか……？"
 	line "マサキはいまカントーの"
 
-	para "25ばんどうろにいるぜ"
+	para "25ばん道路にいるぜ"
 	line "。"
 	done
 
 BrentAbraGossipText:
 	text "しってたか……？"
-	line "マサキがさいしょに"
+	line "マサキが最初に"
 
 	para "つかまえたのはケーシィ"
 	line "らしいぜ。"
@@ -106,7 +106,7 @@ BrentMilkGossipText:
 
 BrentBattlingGossipText:
 	text "しってたか……？"
-	line "マサキはしょうぶが"
+	line "マサキは勝負が"
 
 	para "にがてらしいぜ。"
 	done
@@ -115,7 +115,7 @@ BrentFlowerShopGossipText:
 	text "しってたか……？"
 	line "マサキははなやの"
 
-	para "おねえさんがすきらしい"
+	para "お姉さんがすきらしい"
 	line "。"
 	done
 
@@ -123,7 +123,7 @@ BrentKimonoGirlGossipText:
 	text "しってたか……？"
 	line "マサキのかあちゃんは"
 
-	para "むかしまいこはんだって"
+	para "昔まいこはんだって"
 	done
 
 BrentSorryImTooBusyText:
@@ -134,7 +134,7 @@ BrentSorryImTooBusyText:
 	line "いそがしいんだ。"
 
 	para "またひまなときに"
-	line "でんわするよ。"
+	line "電話するよ。"
 	done
 
 BrentReminderText:

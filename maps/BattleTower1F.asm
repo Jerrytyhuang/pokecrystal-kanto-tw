@@ -351,7 +351,7 @@ Text_BattleTowerWelcomesYou:
 	text "バトルタワーようこそ！"
 
 	para "バトルルームへ"
-	line "ごあんないします。"
+	line "ご案内します。"
 	done
 
 Text_WantToGoIntoABattleRoom:
@@ -369,7 +369,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	line "ポケモン勝負のための"
 	cont "しせつです。"
 
-	para "かくちからたくさんの"
+	para "かく力たくさんの"
 	line "トレーナーがあつまり"
 	cont "特別なバトルルームで"
 	cont "うでをきそっています。"
@@ -382,7 +382,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	line "7人のトレーナーがいる"
 
 	para "7にんぜんいんにかち"
-	line "すぐれたせいせきを"
+	line "すぐれた成績を"
 	cont "のこすとそのルームの"
 	cont "リーダーになれます。"
 
@@ -400,7 +400,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	line "必ずレポートを書いて"
 
 	para "かかないとそのルームの"
-	line "挑戦は無効です。"
+	line "ちょうせんは無効です。"
 
 	para ""
 	done
@@ -410,7 +410,7 @@ Text_BattleTowerIntroduction_2:
 	line "ポケモン勝負のための"
 	cont "しせつです。"
 
-	para "かくちからたくさんの"
+	para "かく力たくさんの"
 	line "トレーナーがあつまり"
 	cont "特別なバトルルームで"
 	cont "うでをきそっています。"
@@ -429,7 +429,7 @@ Text_BattleTowerIntroduction_2:
 	line "必ずレポートを書いて"
 
 	para "かかないとそのルームの"
-	line "挑戦は無効です。"
+	line "ちょうせんは無効です。"
 
 	para ""
 	done
@@ -462,7 +462,7 @@ Text_BeatenAllTheTrainers_Mobile: ; unreferenced
 	para "ぜんいんに"
 	line "しょうりしました！"
 
-	para "<PLAYER>のせいせきは"
+	para "<PLAYER>の成績は"
 	line "登録にふさわしいです"
 
 	para "つぎのリーダーに"
@@ -484,7 +484,7 @@ Text_CongratulationsYouveBeatenAllTheTrainers:
 	done
 
 Text_AskRegisterRecord_Mobile: ; unreferenced
-	text "このきろくをセンターに"
+	text "この記録をセンターに"
 	line "とうろくしますか？"
 	done
 
@@ -498,7 +498,7 @@ Text_PlayerGotFive:
 	text_end
 
 Text_YourPackIsStuffedFull:
-	text "おや、もちものが"
+	text "おや、持ち物が"
 	line "いっぱいのようですね。"
 
 	para "持ち物を整理してから"
@@ -525,13 +525,13 @@ Text_WouldYouLikeToHearAboutTheBattleTower:
 	done
 
 Text_CantBeRegistered:
-	text "まえのルームのきろくは"
+	text "まえのルームの記録は"
 	line "とうろくできませんが"
 	cont "よろしいですか？"
 	done
 
 Text_CantBeRegistered_PreviousRecordDeleted:
-	text "まえのルームのきろくは"
+	text "まえのルームの記録は"
 	line "とうろくできません。"
 
 	para "いまの記録もきえますが"
@@ -555,8 +555,8 @@ Text_BattleTowerRules:
 	text "えらんでたたかいます。"
 	line "3ひきはべつべつの"
 
-	para "種類は別々にして下さい"
-	line "もたせるどうぐも"
+	para "種類はべつべつにして下さい"
+	line "もたせる道具も"
 
 	para "べつべつにします。"
 	line "レベルせいげんのある"
@@ -576,7 +576,7 @@ Text_BattleTower_LeftWithoutSaving:
 	done
 
 Text_YourMonWillBeHealedToFullHealth:
-	text "ポケモンをぜんかいふく"
+	text "ポケモンをぜん回復"
 	line "いたします。"
 	done
 
@@ -611,11 +611,11 @@ Text_SaveBeforeReentry:
 
 Text_CancelYourBattleRoomChallenge:
 	text "こんかいのルームへの"
-	line "挑戦をやめますか？"
+	line "ちょうせんをやめますか？"
 	done
 
 Text_RegisterRecordOnFile_Mobile: ; unreferenced
-	text "まえのきろくが"
+	text "まえの記録が"
 	line "のこっていますが"
 	cont "とうろくしますか？"
 	done
@@ -635,19 +635,19 @@ Text_FiveDayBattleLimit_Mobile:
 
 Text_TooMuchTimeElapsedNoRegister:
 	text "もうしわけありません。"
-	line "ちょうせんからじかんが"
+	line "ちょうせんから時間が"
 	cont "たちすぎたため、"
 
-	para "こんかいのきろくは"
+	para "こんかいの記録は"
 	line "とうろくできません。"
 	done
 
 Text_RegisterRecordTimedOut_Mobile: ; unreferenced
 	text "もうしわけありません。"
-	line "ちょうせんからじかんが"
+	line "ちょうせんから時間が"
 	cont "たちすぎたため、"
 
-	para "さいきんのきろくは"
+	para "最近の記録は"
 	line "とうろくできません。"
 	done
 
@@ -672,7 +672,7 @@ Text_MayNotEnterABattleRoomUnderL70:
 
 Text_BattleTowerYoungster:
 	text "せんようです。"
-	line "ひとりめにあっさり"
+	line "一人めにあっさり"
 	cont "まけてしまった……"
 	done
 
@@ -683,18 +683,18 @@ Text_BattleTowerCooltrainerF:
 	done
 
 Text_BattleTowerGranny:
-	text "どうぐをつかえないのは"
+	text "道具をつかえないのは"
 	line "きびしいルールだな。"
-	cont "ポケモンにどうぐを"
+	cont "ポケモンに道具を"
 
 	para "もたせるのが"
-	line "しょうぶのカギだぞ。"
+	line "勝負のカギだぞ。"
 	cont "むしポケモンだけで"
 	done
 
 Text_BattleTowerBugCatcher:
 	text "どこまでいけるか"
-	line "ためしてみるぜ！"
+	line "ためして見るぜ！"
 	cont "。"
 
 	para "ほのおタイプにだけは"

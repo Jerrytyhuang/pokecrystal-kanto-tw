@@ -19,12 +19,12 @@ CinnabarPokecenter1FFisherScript:
 
 CinnabarPokecenter1FCooltrainerFText:
 	text "グレンジムのカツラは"
-	line "フタゴ島の洞窟に"
-	cont "ひとりで住んでるらしい"
+	line "フタゴ島のどうくつに"
+	cont "一人で住んでるらしい"
 	done
 
 CinnabarPokecenter1FFisherText:
-	text "火山が噴火して"
+	text "火山がふんかして"
 	line "もう1年たつんだね。"
 	done
 

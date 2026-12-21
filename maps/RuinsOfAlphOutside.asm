@@ -163,7 +163,7 @@ RuinsOfAlphOutsideScientistText:
 	para "いせきの かべの"
 	line "もじに にてるぞ。"
 
-	para "もし ほんとうに"
+	para "もし 本当に"
 	line "ポケモン なら"
 	cont "もっと いるはずだ。"
 
@@ -174,7 +174,7 @@ RuinsOfAlphOutsideScientistText:
 
 SuperNerdStanSeenText:
 	text "なんだ？"
-	line "けんきゅう ちゅうだ"
+	line "研究 ちゅうだ"
 	cont "じゃま するな！"
 	done
 
@@ -199,8 +199,8 @@ SuperNerdStanAfterBattleText:
 	done
 
 PsychicNathanSeenText:
-	text "うーん… ふしぎな"
-	line "ばしょ だ。"
+	text "うーん… 不思議な"
+	line "場所 だ。"
 	done
 
 PsychicNathanBeatenText:
@@ -223,7 +223,7 @@ RuinsOfAlphSignText:
 
 RuinsOfAlphResearchCenterSignText:
 	text "アルフの いせき"
-	line "けんきゅうじょ"
+	line "研究所"
 
 	para "アルフの いせきの"
 	line "けんい が そろってる"
@@ -241,7 +241,7 @@ RuinsOfAlphOutsideFisherText1:
 	done
 
 RuinsOfAlphOutsideFisherText2:
-	text "おおきな ひみつが"
+	text "おおきな 秘密が"
 	line "かくれて いるぞ！"
 
 	para "…たぶん な…"
@@ -249,13 +249,13 @@ RuinsOfAlphOutsideFisherText2:
 
 RuinsOfAlphOutsideYoungster1Text:
 	text "アンノーンは たくさん"
-	line "しゅるいが あるから"
-	cont "あんごうに つかうぞ。"
+	line "種類が あるから"
+	cont "あんごうに 使うぞ。"
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "Ａ……Ｈ……Ｅ……"
-	line "A… D… うーん…"
+	text "エー……エイチ……イー……"
+	line "エー… ディー… うーん…"
 
 	para "なんだ？"
 

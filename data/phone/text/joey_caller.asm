@@ -12,18 +12,18 @@ JoeyMonLookingSharperText:
 
 JoeyDefeatedMonText:
 	text "そういえばこのまえ"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
 
 	para "よゆうだったよ。"
 	line "ま、オレたちこんなに"
-	cont "つよいしな！"
+	cont "強いしな！"
 	done
 
 JoeyLostAMonText:
-	text "そういえばやせいの"
+	text "そういえば野生の"
 	line "@"
 	text_ram wStringBuffer4
 	text "をみたぞ！"
@@ -36,11 +36,11 @@ JoeyLostAMonText:
 	done
 
 JoeyBattleRematchText:
-	text "こんどしょうぶしよう！"
+	text "こんど勝負しよう！"
 	line "！"
 
 	para "こんどはちがうって"
-	line "やくそくするぜ！"
+	line "約束するぜ！"
 
 	para "オレ、@"
 	text_ram wStringBuffer5
@@ -59,17 +59,17 @@ JoeyDevisingStrategiesText:
 	line "@"
 	text_ram wStringBuffer4
 	text "のわざを"
-	cont "けんきゅうしてるんだ。"
+	cont "研究してるんだ。"
 
 	para "いいのがおもいついたら"
-	line "またしょうぶしようぜ！"
+	line "また勝負しようぜ！"
 	done
 
 JoeyReminderText:
 	text "<PLAYER>、おそいぞ！"
 	line "なにしてるんだ！"
 
-	para "はやくしょうぶしにこい"
+	para "はやく勝負しにこい"
 
 	para "オレ、@"
 	text_ram wStringBuffer5

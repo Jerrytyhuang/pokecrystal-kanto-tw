@@ -1,6 +1,6 @@
 _FruitBearingTreeText::
 	text "きのみが なる木だ。"
-	line "しらべて みる？"
+	line "しらべて 見る？"
 	done
 
 _HeyItsFruitText::
@@ -41,7 +41,7 @@ _RecoveredSomeHPText::
 	text_start
 	line "回復した！@"
 	text_decimal wCurHPAnimDeltaHP, 2, 3
-	text "ＨＰ！"
+	text "体力！"
 	done
 
 _CuredOfPoisonText::
@@ -65,7 +65,7 @@ _BurnWasHealedText::
 _WasDefrostedText::
 	text_ram wStringBuffer1
 	text_start
-	line "の こおりが とけた。"
+	line "の 氷が とけた。"
 	done
 
 _WokeUpText::
@@ -83,7 +83,7 @@ _HealthReturnedText::
 _RevitalizedText::
 	text_ram wStringBuffer1
 	text_start
-	line "は げんきを とりもどす"
+	line "は 元気を とりもどす"
 	done
 
 _GrewToLevelText::
@@ -152,15 +152,15 @@ _OakTimeWokeUpText::
 	text "<……><……><……><……><……><……>"
 	line "<……><……><……><……><……><……>"
 
-	para "ふぁ〜あ… ん？なに？"
-	line "おこさないで くれよ！"
+	para "ふぁーあ… ん？なに？"
+	line "起こさないで くれよ！"
 
-	para "いま なんじか"
+	para "いま 何時か"
 	line "みてくれないか？"
 	prompt
 
 _OakTimeWhatTimeIsItText::
-	text "いま なんじ？"
+	text "いま 何時？"
 	done
 
 _OakTimeWhatHoursText::
@@ -172,7 +172,7 @@ _OakTimeHoursQuestionMarkText::
 	done
 
 _OakTimeHowManyMinutesText::
-	text "それで なんぷん？"
+	text "それで 何分？"
 	done
 
 _OakTimeWhoaMinutesText::
@@ -199,7 +199,7 @@ _OakTimeSoDarkText::
 	done
 
 _OakTimeWhatDayIsItText::
-	text "きょうは なんようび？"
+	text "今日は なん曜日？"
 	done
 
 _OakTimeIsItText::
@@ -219,18 +219,18 @@ _CheckCellPhoneAdapterText:: ; unreferenced
 	done
 
 _CheckCDMAAdapterText:: ; unreferenced
-	text "CDMAアダプタを"
+	text "シーディーエムエーアダプタを"
 	line "。"
 	done
 
 _CheckDOCOMOPHSAdapterText:: ; unreferenced
-	text "ドコモPHSアダプタを"
+	text "ドコモピーエイチエスアダプタを"
 	line "かくにんしてください。"
 	done
 
 _CheckDDIPHSAdapterText:: ; unreferenced
-	text "DDI PHSアダプタを"
-	line "かくにんしてください。"
+	text "ディーディーアイ ピーエイチエスア"
+	line "ダプタをかくにんしてください。"
 	done
 
 _CheckMobileAdapterText:: ; unreferenced
@@ -241,7 +241,7 @@ _CheckMobileAdapterText:: ; unreferenced
 ; Mobile Adapter End
 
 _ThePasswordIsText:: ; unreferenced
-	text "パスワードは："
+	text "パスワードは:"
 	line ""
 	done
 
@@ -250,7 +250,7 @@ _IsThisOKText:: ; unreferenced
 	done
 
 _EnterTheIDNoText:: ; unreferenced
-	text "IDナンバーを いれてね"
+	text "アイディーナンバーを いれてね"
 	done
 
 _EnterTheAmountText:: ; unreferenced
@@ -295,7 +295,7 @@ _PutAwayAndSetUpText::
 	text "を しまって、"
 	line "@"
 	text_ram wStringBuffer3
-	text "，"
+	text "、"
 
 	para "を おいた。"
 	line "@"
@@ -335,18 +335,18 @@ _LookAdorableDecoText::
 
 _LookGiantDecoText::
 	text "大きな ぬいぐるみだ！"
-	line "フワフワできもちいい！"
+	line "フワフワで気持ちいい！"
 	cont "。"
 	done
 
 _MomHiHowAreYouText::
 	text "やあ <PLAYER>！"
-	line "げんき してる？"
+	line "元気 してる？"
 	prompt
 
 _MomFoundAnItemText::
 	text "かいものの とちゅうで"
-	line "べんりな どうぐを"
+	line "べんりな 道具を"
 	prompt
 
 _MomBoughtWithYourMoneyText::
@@ -360,7 +360,7 @@ _MomItsInPCText::
 	done
 
 _MomFoundADollText::
-	text "きょう かいもので"
+	text "今日 かいもので"
 	line "かわいい ぬいぐるみを"
 	prompt
 
@@ -405,7 +405,7 @@ _ForYourMonSendsText::
 	text "の"
 	line "@"
 	text_ram wPlayerTrademonSpeciesName
-	text "，"
+	text "、"
 	done
 
 _OTSendsText::
@@ -458,11 +458,11 @@ _MobilePlayersMonTradeText::
 	text "の"
 	line "@"
 	text_ram wPlayerTrademonSpeciesName
-	text "こうかん ちゅう…"
+	text "効果ん ちゅう…"
 	done
 
 _MobileTakeGoodCareOfMonText::
-	text "を だいじに してね"
+	text "を 大事に してね"
 	line "@"
 	text_ram wOTTrademonSpeciesName
 	text "よ。"
@@ -473,11 +473,11 @@ _MobilePlayersMonTrade2Text::
 	text "の"
 	line "@"
 	text_ram wPlayerTrademonSpeciesName
-	text "こうかん ちゅう…"
+	text "効果ん ちゅう…"
 	done
 
 _MobileTakeGoodCareOfText::
-	text "を だいじに してね"
+	text "を 大事に してね"
 	line "@"
 	text_ram wOTTrademonSpeciesName
 	text "よ。"
@@ -502,7 +502,7 @@ _OPT_IntroText2::
 
 _OPT_IntroText3::
 	text_start
-	line "あいては クルミです！"
+	line "相手は クルミです！"
 	done
 
 _OPT_OakText1::
@@ -544,7 +544,7 @@ _OPT_WigglySlicklyText::
 
 _OPT_AptlyNamedText::
 	text_start
-	line "まさに なまえどおり"
+	line "まさに 名前どおり"
 	done
 
 _OPT_UndeniablyKindOfText::
@@ -594,7 +594,7 @@ _OPT_LooksInWaterText::
 
 _OPT_EvolutionMustBeText::
 	text_start
-	line "しんか したら きっと"
+	line "進化 したら きっと"
 	done
 
 _OPT_ProvocativelyText::
@@ -609,7 +609,7 @@ _OPT_FlippedOutText::
 
 _OPT_HeartMeltinglyText::
 	text_start
-	line "こころが とろけそう"
+	line "心が とろけそう"
 	done
 
 _OPT_CuteText::
@@ -624,7 +624,7 @@ _OPT_WeirdText::
 
 _OPT_PleasantText::
 	text_start
-	line "きもちいいわ。"
+	line "気持ちいいわ。"
 	done
 
 _OPT_BoldSortOfText::
@@ -708,7 +708,7 @@ _PokedexShowText::
 
 _BenIntroText1::
 	text_start
-	line "ベン「ポケモンおんがく"
+	line "ベン「ポケモン音楽"
 	done
 
 _BenIntroText2::
@@ -718,7 +718,7 @@ _BenIntroText2::
 
 _BenIntroText3::
 	text_start
-	line "DJ ベン です！"
+	line "ディージェイ ベン です！"
 	done
 
 _FernIntroText1::
@@ -728,14 +728,14 @@ _FernIntroText1::
 
 _FernIntroText2::
 	text_start
-	line "DJ ファーン です！"
+	line "ディージェイ ファーン です！"
 	done
 
 _BenFernText1::
 	text_start
-	line "きょうは @"
+	line "今日は @"
 	text_today
-	text "，"
+	text "、"
 	done
 
 _BenFernText2A::
@@ -767,7 +767,7 @@ _LC_Text1::
 
 _LC_Text2::
 	text_start
-	line "きょうも げんき？"
+	line "今日も 元気？"
 	done
 
 _LC_Text3::
@@ -792,7 +792,7 @@ _LC_Text6::
 
 _LC_Text7::
 	text_start
-	line "こんしゅうの ばんごう"
+	line "こんしゅうの 番号"
 	done
 
 _LC_Text8::
@@ -837,12 +837,12 @@ _PnP_Text1::
 
 _PnP_Text2::
 	text_start
-	line "おあいては"
+	line "お相手は"
 	done
 
 _PnP_Text3::
 	text_start
-	line "DJ リリー です！"
+	line "ディージェイ リリー です！"
 	done
 
 _PnP_Text4::
@@ -955,7 +955,7 @@ _RocketRadioText2::
 
 _RocketRadioText3::
 	text_start
-	line "3ねんの じゅんびをへて"
+	line "3ねんの 準備をへて"
 	done
 
 _RocketRadioText4::
@@ -1006,7 +1006,7 @@ _BuenaRadioText1::
 
 _BuenaRadioText2::
 	text_start
-	line "きょうの あいことばは"
+	line "今日の あい言葉は"
 	done
 
 _BuenaRadioText3::
@@ -1048,12 +1048,12 @@ _BuenaRadioMidnightText2::
 
 _BuenaRadioMidnightText3::
 	text_start
-	line "そろそろ おわり！"
+	line "そろそろ 終わり！"
 	done
 
 _BuenaRadioMidnightText4::
 	text_start
-	line "さいごまできいてくれて"
+	line "最後まできいてくれて"
 	done
 
 _BuenaRadioMidnightText5::
@@ -1068,12 +1068,12 @@ _BuenaRadioMidnightText6::
 
 _BuenaRadioMidnightText7::
 	text_start
-	line "おあいては"
+	line "お相手は"
 	done
 
 _BuenaRadioMidnightText8::
 	text_start
-	line "DJ アオイでした！"
+	line "ディージェイ アオイでした！"
 	done
 
 _BuenaRadioMidnightText9::
@@ -1113,7 +1113,7 @@ _ThatCantBeUsedRightNowText:: ; unreferenced
 	prompt
 
 _ThatItemCantBePutInThePackText:: ; unreferenced
-	text "この どうぐは"
+	text "この 道具は"
 	line "リュックにいれられない"
 	done
 
@@ -1125,11 +1125,11 @@ _TheItemWasPutInThePackText:: ; unreferenced
 	done
 
 _RemainingTimeText:: ; unreferenced
-	text "のこり じかん"
+	text "のこり 時間"
 	done
 
 _YourMonsHPWasHealedText:: ; unreferenced
-	text "ポケモンの HP回復！"
+	text "ポケモンの 体力回復！"
 	line "。"
 	prompt
 
@@ -1138,7 +1138,7 @@ _WarpingText:: ; unreferenced
 	done
 
 _ChangeWhichNumberText:: ; unreferenced
-	text "どの すうじを かえる？"
+	text "どの すうじを 変える？"
 	line "？"
 	done
 
@@ -1189,15 +1189,15 @@ _EndText:: ; unreferenced
 	done
 
 _ForABoyText:: ; unreferenced
-	text "おとこのこ よう！"
+	text "男の子 よう！"
 	done
 
 _ForAGirlText:: ; unreferenced
-	text "おんなのこ よう！"
+	text "女の子 よう！"
 	done
 
 _DoesntConcernABoyText:: ; unreferenced
-	text "おとこのこに むかんけ"
+	text "男の子に むかんけ"
 	done
 
 _TheBoxIsFullText:: ; unreferenced
@@ -1207,7 +1207,7 @@ _TheBoxIsFullText:: ; unreferenced
 ; Mobile Adapter
 
 _NewCardArrivedText::
-	text "あたらしい カードを"
+	text "新しい カードを"
 	line "もらった！ @"
 	text_ram wStringBuffer2
 	text "。"
@@ -1227,19 +1227,19 @@ _CardWasListedText::
 	prompt
 
 _StartingLinkText::
-	text "つうしん かいし。"
+	text "通信 かいし。"
 	done
 
 _LinkTerminatedText::
-	text "つうしんが きれた。"
+	text "通信が きれた。"
 	done
 
 _ClosingLinkText::
-	text "つうしんをおわります。"
+	text "通信を終わります。"
 	done
 
 _ClearTimeLimitText:: ; unreferenced
-	text "じかんせいげんをけす？"
+	text "時間せいげんをけす？"
 	line "？"
 	done
 
@@ -1256,7 +1256,7 @@ _TradingMonForOTMonText::
 	text "@"
 	text_ram wStringBuffer2
 	text_start
-	line "を こうかんちゅう @"
+	line "を 効果んちゅう @"
 	text_ram wStringBuffer1
 	text "……"
 	done
@@ -1285,7 +1285,7 @@ _BugCatchingContestIsOverText::
 
 _RepelWoreOffText::
 	text "むしよけスプレーの"
-	line "こうかが きれた。"
+	line "効果が きれた。"
 	done
 
 _PlayerFoundItemText::
@@ -1310,7 +1310,7 @@ _JustSawSomeRareMonText::
 	text "。"
 
 	para "また みかけたら"
-	line "すぐに でんわ"
+	line "すぐに 電話"
 	cont "するよ！"
 	prompt
 
@@ -1341,7 +1341,7 @@ _NoCoinCaseText::
 	prompt
 
 _NPCTradeCableText::
-	text "それでは つうしん"
+	text "それでは 通信"
 	line "ケーブルをつないでね。"
 	prompt
 
@@ -1349,7 +1349,7 @@ Text_NPCTraded::
 	text "<PLAYER>は @"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "を こうかんした @"
+	line "を 効果んした @"
 	text_ram wStringBuffer2
 	text "。@"
 	text_end
@@ -1371,11 +1371,11 @@ _NPCTradeIntroText1::
 	para "ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "と こうかんしない？"
+	text "と 効果んしない？"
 	done
 
 _NPCTradeCancelText1::
-	text "こうかん しないのか？"
+	text "効果ん しないのか？"
 	line "ちぇっ…"
 	done
 
@@ -1399,22 +1399,22 @@ _NPCTradeAfterText1::
 	text "やあ！ ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "げんき してる？"
+	text "元気 してる？"
 	done
 
 _NPCTradeIntroText2::
-	text "ねえ、さがしてる"
+	text "ねえ、探してる"
 	line "ポケモンが いるんだ。"
 
 	para "もし"
 	line "@"
 	text_ram wStringBuffer1
-	text "，"
+	text "、"
 
 	para "ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "と こうかんしない？"
+	text "と 効果んしない？"
 	done
 
 _NPCTradeCancelText2::
@@ -1446,7 +1446,7 @@ _NPCTradeAfterText2::
 	line "@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	cont "げんきに してるよ！"
+	cont "元気に してるよ！"
 	done
 
 _NPCTradeIntroText3::
@@ -1462,11 +1462,11 @@ _NPCTradeIntroText3::
 	para "ぼくの"
 	line "@"
 	text_ram wStringBuffer2
-	text "と こうかんしない？"
+	text "と 効果んしない？"
 	done
 
 _NPCTradeCancelText3::
-	text "こうかん しないの？"
+	text "効果ん しないの？"
 	line "ざんねん だなぁ…"
 	done
 
@@ -1477,7 +1477,7 @@ _NPCTradeWrongText3::
 	text "。"
 
 	para "もし もっていたら"
-	line "こうかん してね。"
+	line "効果ん してね。"
 	done
 
 _NPCTradeCompleteText3::
@@ -1493,7 +1493,7 @@ _NPCTradeAfterText3::
 	line "@"
 	text_ram wStringBuffer2
 	text_start
-	cont "げんき してる？"
+	cont "元気 してる？"
 
 	para "きみの @"
 	text_ram wMonOrItemNameBuffer
@@ -1505,17 +1505,17 @@ _NPCTradeCompleteText4::
 	done
 
 _NPCTradeAfterText4::
-	text "こうかんって ふしぎ…"
+	text "効果んって 不思議…"
 
 	para "まだまだ"
-	line "おぼえることいっぱい"
+	line "覚えることいっぱい"
 	done
 
 _MomLeavingText1::
 	text "まあ、かわいい"
 	line "ポケモンだこと。"
 
-	para "どこで みつけたの？"
+	para "どこで 見つけたの？"
 	line "のね？"
 
 	para "……"
@@ -1523,7 +1523,7 @@ _MomLeavingText1::
 	para "そう、ぼうけんに"
 	line "でかけるのね…"
 
-	para "よし！ おかあさんも"
+	para "よし！ お母さんも"
 	line "てつだおうかな。"
 
 	para "でも なにを"
@@ -1533,9 +1533,9 @@ _MomLeavingText1::
 	line "あずかって あげよう。"
 
 	para "ながい たびには"
-	line "おかねが だいじだもの"
+	line "おかねが 大事だもの"
 
-	para "おかあさんに ちょきん"
+	para "お母さんに ちょきん"
 	line "していく？"
 	done
 
@@ -1550,7 +1550,7 @@ _MomLeavingText3::
 	text "きをつけて ね。"
 
 	para "ポケモンは パートナー"
-	line "ちからを あわせてね。"
+	line "力を あわせてね。"
 	cont "。"
 
 	para "さあいってらっしゃい！"
@@ -1580,7 +1580,7 @@ _MomTakeMoneyText::
 	done
 
 _MomSaveMoneyText::
-	text "おかあさんに ちょきん"
+	text "お母さんに ちょきん"
 	line "して いく？"
 	done
 
@@ -1605,7 +1605,7 @@ _MomNotEnoughRoomInBankText::
 	prompt
 
 _MomStartSavingMoneyText::
-	text "わかったわ。だいじに"
+	text "わかったわ。大事に"
 	line "あずかって おくね！"
 
 	para "<PLAYER>、がんばって"
@@ -1613,7 +1613,7 @@ _MomStartSavingMoneyText::
 	done
 
 _MomStoredMoneyText::
-	text "おかねはだいじょうぶ。"
+	text "おかねは大事ょうぶ。"
 	line "いってらっしゃい！"
 	done
 
@@ -1633,7 +1633,7 @@ _DaycareDummyText::
 _DayCareManIntroText::
 	text "そだてや じいさんじゃ"
 	line "ポケモンを あずかって"
-	cont "そだてて やろうか？"
+	cont "育てて やろうか？"
 	done
 
 _DayCareManIntroEggText::
@@ -1641,14 +1641,14 @@ _DayCareManIntroEggText::
 	line "タマゴの ことは"
 	cont "？"
 
-	para "ばあさんと ふたりで"
-	line "そだてて おったらな、"
+	para "ばあさんと 二人で"
+	line "育てて おったらな、"
 
-	para "タマゴをみつけたのじゃ"
+	para "タマゴを見つけたのじゃ"
 	line "もう おどろいたのう！"
 	cont "まったく びっくらじゃ"
 
-	para "ふしぎじゃろう？"
+	para "不思議じゃろう？"
 	line "そうじゃろう？"
 
 	para "さて、ポケモンを"
@@ -1660,7 +1660,7 @@ _DayCareLadyIntroText::
 	line "。"
 
 	para "ポケモンを あずかって"
-	line "そだてて やろうか？"
+	line "育てて やろうか？"
 	done
 
 _DayCareLadyIntroEggText::
@@ -1668,14 +1668,14 @@ _DayCareLadyIntroEggText::
 	line "タマゴの ことは"
 	cont "？"
 
-	para "じいさんと ふたりで"
-	line "そだてて おったらな、"
+	para "じいさんと 二人で"
+	line "育てて おったらな、"
 
-	para "タマゴをみつけたのじゃ"
+	para "タマゴを見つけたのじゃ"
 	line "もう おどろいたわい！"
 	cont "まったく びっくらじゃ"
 
-	para "ふしぎ じゃろう？"
+	para "不思議 じゃろう？"
 	line "そうじゃろう？"
 
 	para "ポケモンを あずけて"
@@ -1738,7 +1738,7 @@ _YourMonHasGrownText::
 	text "あがったぞ。"
 
 	para "ひきとるなら"
-	line "りょうきんは ¥@"
+	line "りょうきんは 円@"
 	text_decimal wStringBuffer2 + 2, 3, 4
 	text "。"
 	done
@@ -1766,7 +1766,7 @@ _BackAlreadyText::
 	line "あずかりたいところじゃ"
 
 	para "ひきとるなら"
-	line "りょうきんは ¥100じゃ"
+	line "りょうきんは 円100じゃ"
 	done
 
 _HaveNoRoomText::
@@ -1794,7 +1794,7 @@ _FoundAnEggText::
 	text "おお、きたか！"
 
 	para "ポケモンを あずかって"
-	line "そだてて おったらな、"
+	line "育てて おったらな、"
 	cont "おどろいた ことに！"
 
 	para "きみのポケモンのそばに"
@@ -1811,7 +1811,7 @@ _ReceivedEggText::
 	done
 
 _TakeGoodCareOfEggText::
-	text "だいじにそだてるんじゃ"
+	text "大事に育てるんじゃ"
 	done
 
 _IllKeepItThanksText::
@@ -1827,7 +1827,7 @@ _NoRoomForEggText::
 
 _WhichMonPhotoText::
 	text "どの ポケモンを"
-	line "とるんだい？"
+	line "取るんだい？"
 	prompt
 
 _HoldStillText::

@@ -199,9 +199,9 @@ CeruleanGymGruntIntroText:
 	text "おっと！ごめんなさい"
 	line "ケガはない？"
 
-	para "今とても忙しいんだ。"
-	line "話す暇はないよ。"
-	cont "誰かに見られると"
+	para "今とてもいそがしいんだ。"
+	line "話すひまはないよ。"
+	cont "だれかに見られると"
 	cont "まずいんだ…"
 	done
 
@@ -212,14 +212,14 @@ CeruleanGymGruntBigMistakeText:
 	done
 
 CeruleanGymGruntByeText:
-	text "おい！俺を見たこと"
+	text "おい！おれを見たこと"
 	line "今すぐ忘れろ！"
 
 	para "何も見なかった、"
 	line "聞かなかった！"
 
 	para "わかったな？"
-	line "じゃあな、小僧！"
+	line "じゃあな、こぞう！"
 
 	para "とっとと消えろ！"
 	done
@@ -227,7 +227,7 @@ CeruleanGymGruntByeText:
 CeruleanGymNote1Text:
 	text "ごめん、少し"
 	line "出かけています。"
-	cont "リーダー　カスミ"
+	cont "リーダー カスミ"
 	done
 
 CeruleanGymNote2Text:
@@ -237,13 +237,13 @@ CeruleanGymNote2Text:
 	done
 
 MistyIntroText:
-	text "カスミ：待ってたわよ"
+	text "カスミ:待ってたわよ"
 	line "おじゃま虫さん！"
 
 	para "ジョウトのバッジは"
 	line "たくさんあっても"
 
-	para "私を甘く見ない"
+	para "私をあまく見ない"
 	line "ほうがいいわよ！"
 
 	para "私の水ポケモンは"
@@ -251,7 +251,7 @@ MistyIntroText:
 	done
 
 MistyWinLossText:
-	text "カスミ：本当に"
+	text "カスミ:本当に"
 	line "強いんだね…"
 
 	para "実力を認めるわ…"
@@ -266,8 +266,8 @@ ReceivedCascadeBadgeText:
 	done
 
 MistyFightDoneText:
-	text "カスミ：ジョウトには"
-	line "君みたいに強い"
+	text "カスミ:ジョウトには"
+	line "きみみたいに強い"
 	cont "トレーナー多いの？"
 
 	para "私もいつか"
@@ -283,7 +283,7 @@ SwimmerfDianaSeenText:
 	done
 
 SwimmerfDianaBeatenText:
-	text "降参！君の"
+	text "降参！きみの"
 	line "勝ちだよ！"
 	done
 
@@ -293,17 +293,17 @@ SwimmerfDianaAfterBattleText:
 	done
 
 SwimmerfBrianaSeenText:
-	text "優雅な泳ぎに"
-	line "驚かないでね。"
+	text "ゆうがな泳ぎに"
+	line "おどろかないでね。"
 	done
 
 SwimmerfBrianaBeatenText:
 	text "あら、落ち着いて"
-	line "私を倒したわね…"
+	line "私をたおしたわね…"
 	done
 
 SwimmerfBrianaAfterBattleText:
-	text "私に勝ったからって"
+	text "私に勝っ宝って"
 	line "調子に乗らないで！"
 
 	para "油断してると"

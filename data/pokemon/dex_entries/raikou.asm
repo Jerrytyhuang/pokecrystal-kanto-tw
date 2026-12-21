@@ -1,10 +1,10 @@
 	db "いかずち@" ; species name
 	dw 19, 1780 ; height (dm), weight (hg)
 
-	db   "体内に激しい雷の"
+	db   "体内に激しいかみなりの"
 	next "エネルギーをためた"
-	next "荒々しいポケモン。"
+	next "あらあらしいポケモン。"
 
-	page "稲妻を放ちながら"
+	page "いなずまを放ちながら"
 	next "広大な大地を"
-	next "駆け巡っている。@"
+	next "かけめぐっている。@"

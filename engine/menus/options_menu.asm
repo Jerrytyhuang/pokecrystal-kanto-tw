@@ -11,7 +11,6 @@
 DEF NUM_OPTIONS EQU const_value ; 8
 
 _Option:
-	call TWEnableAltRing
 ; BUG: Options menu fails to clear joypad state on initialization (see docs/bugs_and_glitches.md)
 	ld hl, hInMenu
 	ld a, [hl]
@@ -22,7 +21,7 @@ _Option:
 	ld b, SCREEN_HEIGHT - 2
 	ld c, SCREEN_WIDTH - 2
 	call Textbox
-	hlcoord 2, 1
+	hlcoord 2, 2
 	ld de, StringOptions
 	call PlaceString
 	xor a
@@ -78,13 +77,13 @@ _Option:
 StringOptions:
 ; Kanto TW: 12x12 glyphs are two rows tall, so each label and its value
 ; share one line (label at col 2, value at col 11), two rows apart
-	db "文字の速さ：<LF><LF>"
-	db "戦闘アニメ：<LF><LF>"
-	db "試合ルール：<LF><LF>"
-	db "サウンド：<LF><LF>"
-	db "プリント：<LF><LF>"
-	db "メニュー説明：<LF><LF>"
-	db "ウインドウ：タイプ<LF><LF>"
+	db "もじのはやさ:<LF><LF>"
+	db "せんとうアニメ:<LF><LF>"
+	db "しあいルール:<LF><LF>"
+	db "サウンド:<LF><LF>"
+	db "プリント:<LF><LF>"
+	db "メニュー説明:<LF><LF>"
+	db "ウインドウ:タイプ<LF><LF>"
 	db "やめる@"
 
 GetOptionPointer:
@@ -148,7 +147,7 @@ Options_TextSpeed:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 1
+	hlcoord 11, 3
 	call PlaceString
 	and a
 	ret
@@ -160,8 +159,8 @@ Options_TextSpeed:
 	dw .Slow
 
 .Fast: db "速い@"
-.Mid:  db "普通@"
-.Slow: db "遅い@"
+.Mid:  db "ふつう@"
+.Slow: db "おそい@"
 
 GetTextSpeed:
 ; converts TEXT_DELAY_* value in a to OPT_TEXT_SPEED_* value in c,
@@ -218,13 +217,13 @@ Options_BattleScene:
 	ld de, .Off
 
 .Display:
-	hlcoord 11, 3
+	hlcoord 11, 5
 	call PlaceString
 	and a
 	ret
 
 .On:  db "見る@"
-.Off: db "見ない@"
+.Off: db "みない@"
 
 Options_BattleStyle:
 	ld hl, wOptions
@@ -256,7 +255,7 @@ Options_BattleStyle:
 	ld de, .Set
 
 .Display:
-	hlcoord 11, 5
+	hlcoord 11, 7
 	call PlaceString
 	and a
 	ret
@@ -301,7 +300,7 @@ Options_Sound:
 	ld de, .Stereo
 
 .Display:
-	hlcoord 11, 7
+	hlcoord 11, 9
 	call PlaceString
 	and a
 	ret
@@ -355,7 +354,7 @@ Options_Print:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 9
+	hlcoord 11, 11
 	call PlaceString
 	and a
 	ret
@@ -368,11 +367,11 @@ Options_Print:
 	dw .Darker
 	dw .Darkest
 
-.Lightest: db "いちばんうすい@"
-.Lighter:  db "うすい@"
-.Normal:   db "ふつう@"
-.Darker:   db "こい@"
-.Darkest:  db "いちばんこい@"
+.Lightest: db "うすい2@"
+.Lighter:  db "うすい1@"
+.Normal:   db "ふつう @"
+.Darker:   db "こい1 @"
+.Darkest:  db "こい2 @"
 
 GetPrinterSetting:
 ; converts GBPRINTER_* value in a to OPT_PRINT_* value in c,
@@ -441,13 +440,13 @@ Options_MenuAccount:
 	ld de, .On
 
 .Display:
-	hlcoord 11, 11
+	hlcoord 11, 13
 	call PlaceString
 	and a
 	ret
 
-.Off: db "なし@"
-.On:  db "あり@"
+.Off: db "みない@"
+.On:  db "見る@"
 
 Options_Frame:
 	ld hl, wTextboxFrame
@@ -473,12 +472,9 @@ Options_Frame:
 	ld [hl], a
 UpdateFrame:
 	ld a, [wTextboxFrame]
-	inc a
-	ld [wStringBuffer2], a
-	hlcoord 16, 13 ; where on the screen the number is drawn (12 px digit)
-	ld de, wStringBuffer2
-	lb bc, 1, 2 ; two columns: PrintNum pads a lone digit with blanks
-	call PrintNumBig
+	hlcoord 16, 15 ; where on the screen the number is drawn
+	add '1'
+	ld [hl], a
 	call LoadFontsExtra
 	and a
 	ret
@@ -551,7 +547,7 @@ Options_UpdateCursorPosition:
 	add hl, de
 	dec c
 	jr nz, .loop
-	hlcoord 1, 1
+	hlcoord 1, 2
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, [wJumptableIndex]
 	call AddNTimes

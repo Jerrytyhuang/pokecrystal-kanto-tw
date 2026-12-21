@@ -457,9 +457,9 @@ KurtsHouseKurtMakingBallsMustWaitText:
 	line "まってくれ。"
 	para "ロケット団しってるか？"
 	line "まあいい、"
-	cont "おしえてやろう。"
-	para "ポケモンをわるいことに"
-	line "つかうわるもの"
+	cont "教えてやろう。"
+	para "ポケモンを悪いことに"
+	line "使うわるもの"
 	cont "のあつまりじゃ。"
 	para "3ねんまえに"
 	line "解散したはずなのに。"
@@ -475,21 +475,21 @@ KurtsHouseKurtMakingBallsMustWaitText:
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
-	text "ガンテツ：やあ<PLAYER>"
+	text "ガンテツ:やあ<PLAYER>"
 	line "！"
-	para "いどでの活躍は"
+	para "いどでのかつやくは"
 	line "みごとだったぞ。"
 	para "きにいった！"
 	para "きみのようなひとに"
-	line "ボールをつくるのは"
+	line "ボールを作るのは"
 	cont "めいよじゃ。"
 	para "いまはこれだけじゃが"
 	line "うけとっておくれ。"
 	done
 
 KurtsHouseKurtBallsFromApricornsText:
-	text "ガンテツ：ぼんぐりから"
-	line "ボールをつくるんじゃ。"
+	text "ガンテツ:ぼんぐりから"
+	line "ボールを作るんじゃ。"
 	para "きからぼんぐりをとって"
 	line "もってきたら"
 	para "ボールに"
@@ -497,43 +497,43 @@ KurtsHouseKurtBallsFromApricornsText:
 	done
 
 KurtsHouseKurtAskYouHaveAnApricornText:
-	text "ガンテツ：ぼんぐりを"
+	text "ガンテツ:ぼんぐりを"
 	line "もってきたか？"
 	para "よし！これで"
 	line "つくってやろう。"
 	done
 
 KurtsHouseKurtItWillTakeADayText:
-	text "ガンテツ：1こ作るのに"
+	text "ガンテツ:1こ作るのに"
 	line "1にちかかる。"
 	cont "またあとできなさい。"
 	done
 
 KurtsHouseKurtThatsALetdownText:
-	text "ガンテツ：おお……"
+	text "ガンテツ:おお……"
 	line "ざんねんじゃ。"
 	done
 
 KurtsHouseKurtDontBotherMeText:
-	text "ガンテツ：仕事中じゃ！"
+	text "ガンテツ:仕事中じゃ！"
 	line "じゃまするな！"
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "ガンテツ：お、<PLAYER>"
+	text "ガンテツ:お、<PLAYER>"
 	line "！"
 	cont "ちょうどできたぞ。"
 	cont "もっていきなさい！"
 	done
 
 KurtsHouseKurtTurnedOutGreatText:
-	text "ガンテツ：いい出来だ。"
+	text "ガンテツ:いい出来だ。"
 	para "これでポケモンを"
 	line "つかまえてみなさい。"
 	done
 
 KurtsHouseKurtGranddaughterHelpingWorkFasterText:
-	text "ガンテツ：まごが"
+	text "ガンテツ:まごが"
 	line "てつだってくれて"
 	cont "はやくなったぞ。"
 	done
@@ -546,7 +546,7 @@ KurtsHouseKurtWhatIsThatText:
 	para "なんだかちがう"
 	line "もののようじゃ。"
 	para "しらべて"
-	line "みることにしよう。"
+	line "見ることにしよう。"
 	done
 
 KurtsHouseKurtImCheckingItNowText:
@@ -569,7 +569,7 @@ KurtsHouseKurtThisBallStartedToShakeText:
 
 KurtsGranddaughterSlowpokeGoneText:
 	text "ヤドンが消えた……"
-	line "わるいひとに"
+	line "悪いひとに"
 	cont "つれていかれたの？"
 	done
 
@@ -587,7 +587,7 @@ KurtsGranddaughterSlowpokeBackText:
 
 KurtsGranddaughterDadText:
 	text "パパはシルフで"
-	line "ボールをけんきゅう中。"
+	line "ボールを研究中。"
 	para "おじいちゃんと"
 	line "ヤドンといっしょに"
 	cont "おるすばんしてるの。"
@@ -602,24 +602,24 @@ KurtsGranddaughterHelpText:
 	done
 
 KurtsGranddaughterFunText:
-	text "ボールづくりたのしい！"
+	text "ボールづくり楽しい！"
 	done
 
 KurtsGranddaughterGSBallText:
 	text "おじいちゃんは"
 	line "ボールをしらべてるの。"
-	para "おわるまで"
+	para "終わるまで"
 	line "まってるんだ。"
 	done
 
 KurtsHouseSlowpokeText:
-	text "ヤドン：……"
+	text "ヤドン:……"
 	line "あくび？"
 	done
 
 KurtsHouseOakPhotoText:
 	text "……わかいころの"
-	line "オーキドはかせ？"
+	line "オーキド博士？"
 	done
 
 KurtsHouseCelebiStatueText:

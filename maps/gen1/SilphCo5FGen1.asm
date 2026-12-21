@@ -124,7 +124,7 @@ SilphCo5FG1Door3Script:
 
 
 TrainerSilphCo5FG1ASeenText:
-	text "こどもがここを"
+	text "子供がここを"
 	line "うろついていると"
 	cont "きいたぞ。"
 	done
@@ -141,7 +141,7 @@ TrainerSilphCo5FG1AAfterText:
 
 TrainerSilphCo5FG1BSeenText:
 	text "モンスターボールを"
-	line "けんきゅうしているぞ！"
+	line "研究しているぞ！"
 	cont "くそっ！"
 	done
 
@@ -151,20 +151,20 @@ TrainerSilphCo5FG1BBeatenText:
 	done
 
 TrainerSilphCo5FG1BAfterText:
-	text "つかまるさいきょうの"
+	text "つかまるさい今日の"
 	line "ボールを開発中だ！"
 	cont "なに？ここに"
 	done
 
 TrainerSilphCo5FG1CSeenText:
-	text "こどもがいるはず"
+	text "子供がいるはず"
 	line "ないんだぞ！"
 	cont "なんて"
 	done
 
 TrainerSilphCo5FG1CBeatenText:
 	text "ことだ！"
-	line "まだ５かいだぞ。"
+	line "まだ5かいだぞ。"
 	done
 
 TrainerSilphCo5FG1CAfterText:
@@ -184,7 +184,7 @@ TrainerSilphCo5FG1DBeatenText:
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "ドガースはしんかすると"
+	text "ドガースは進化すると"
 	para "マタドガスになるぞ！"
 	line "ポケモンレポートだ！"
 	done
@@ -192,7 +192,7 @@ TrainerSilphCo5FG1DAfterText:
 SilphCo5FG1PokemonReport1ScriptText:
 	text "ポケモン"
 	line "レポートだ！"
-	para "ポケモンけんきゅうじょ"
+	para "ポケモン研究じょ"
 	line "がつくりだした最初の"
 	cont "バーチャルポケモン"
 	cont "それがポリゴンだ。"
@@ -201,7 +201,7 @@ SilphCo5FG1PokemonReport1ScriptText:
 SilphCo5FG1PokemonReport2ScriptText:
 	text "ポケモン"
 	line "レポートだ！"
-	para "１６０しゅいじょう"
+	para "160しゅいじょう"
 	line "のワザがこれまでに"
 	cont "かくにんされている。"
 	done
@@ -209,9 +209,9 @@ SilphCo5FG1PokemonReport2ScriptText:
 SilphCo5FG1PokemonReport3ScriptText:
 	text "ポケモン"
 	line "レポートだ！"
-	para "４しゅのポケモンは"
-	line "つうしんこうかんでしか"
-	cont "しんかしない。"
+	para "4しゅのポケモンは"
+	line "通信効果んでしか"
+	cont "進化しない。"
 	done
 
 SilphCo5FG1SilphWorkerMScriptText:

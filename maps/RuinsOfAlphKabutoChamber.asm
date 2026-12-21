@@ -148,23 +148,23 @@ RuinsOfAlphKabutoChamberSkyfallTopMovement:
 RuinsOfAlphKabutoChamberReceptionistText:
 	text "このせきしつへようこそ"
 
-	para "こだいのひとがかいた"
+	para "こだいの人がかいた"
 	line "ポケモンのえの"
 	cont "スライドパネルがある。"
 
 	para "パネルをうごかして"
-	line "えをかんせいさせろ。"
+	line "えを完成させろ。"
 
 	para "みぎがわにポケモンの"
-	line "せつめいがかいてある。"
+	line "説明がかいてある。"
 
-	para "おくのけんきゅういんが"
+	para "おくの研究いんが"
 	line "あたらしくみつかった"
 	cont "もようをしらべてるよ。"
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
-	text "さいきんかべにへんな"
+	text "最近かべにへんな"
 	line "もようがうかんだんだ。"
 
 	para "すこしまえまでは"
@@ -175,9 +175,9 @@ RuinsOfAlphKabutoChamberScientistCrypticText:
 
 RuinsOfAlphKabutoChamberScientistHoleText:
 	text "あっ！またおおきな"
-	line "あながあいている！"
+	line "あなが相手いる！"
 
-	para "ひとがとおれるくらい"
+	para "人がとおれるくらい"
 	line "おおきなあなだぞ！"
 	done
 
@@ -202,8 +202,8 @@ RuinsOfAlphKabutoChamberUnusedText: ; unreferenced
 	done
 
 RuinsOfAlphKabutoChamberWallPatternLeftText:
-	text "かべにふしぎな"
-	line "模様が浮かんでいる…"
+	text "かべに不思議な"
+	line "模様がうかんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
@@ -211,13 +211,13 @@ RuinsOfAlphKabutoChamberUnownText: ; unreferenced
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:
-	text "かべにふしぎな"
-	line "模様が浮かんでいる…"
+	text "かべに不思議な"
+	line "模様がうかんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberWallHoleText:
 	text "かべにおおきな"
-	line "あながあいている！"
+	line "あなが相手いる！"
 	done
 
 RuinsOfAlphKabutoChamberAncientReplicaText:

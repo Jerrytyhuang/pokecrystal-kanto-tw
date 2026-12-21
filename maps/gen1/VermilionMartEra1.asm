@@ -20,7 +20,7 @@ VermilionMartG1CooltrainerFScript:
 
 VermilionMartG1CooltrainerMScriptText:
 	text "ポケモンを 悪事に"
-	line "つかう やつが いるの。"
+	line "使う やつが いるの。"
 	para "ロケットだんは レアな"
 	line "ポケモンを 売買する"
 	para "人気のない 使えない"

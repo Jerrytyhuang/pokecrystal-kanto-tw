@@ -50,17 +50,17 @@ Route10G1PokecenterSign:
 TrainerRoute10G1PokemaniacASeenText:
 	text "わあ きみも"
 	line "ポケモンマニア かい？"
-	cont "図鑑を見るかい？"
+	cont "ずかんを見るかい？"
 	done
 
 TrainerRoute10G1PokemaniacABeatenText:
 	text "ふん。"
-	line "怒ってなんかいないさ！"
+	line "おこってなんかいないさ！"
 	done
 
 TrainerRoute10G1PokemaniacAAfterText:
 	text "うちには もっと"
-	line "珍しいポケモンが！"
+	line "めずらしいポケモンが！"
 	done
 
 TrainerRoute10G1HikerASeenText:
@@ -82,7 +82,7 @@ TrainerRoute10G1HikerAAfterText:
 
 TrainerRoute10G1PokemaniacBSeenText:
 	text "やあ ぼうや"
-	line "僕のポケモン見るかい？"
+	line "ぼくのポケモン見るかい？"
 	done
 
 TrainerRoute10G1PokemaniacBBeatenText:
@@ -91,7 +91,7 @@ TrainerRoute10G1PokemaniacBBeatenText:
 	done
 
 TrainerRoute10G1PokemaniacBAfterText:
-	text "ぼくに かったから"
+	text "ぼくに かっ宝"
 	line "きみなんか きらいだ！"
 	done
 
@@ -117,7 +117,7 @@ TrainerRoute10G1HikerBSeenText:
 	done
 
 TrainerRoute10G1HikerBBeatenText:
-	text "あたまが"
+	text "頭が"
 	line "スッキリ したよ！"
 	done
 
@@ -150,7 +150,7 @@ Route10G1RockTunnelSignText:
 	done
 
 Route10G1PowerPlantSignText:
-	text "むじんはつでんしょ"
+	text "むじん発電所"
 	done
 Route10Gen1_MapEvents:
 	db 0, 0 ; filler

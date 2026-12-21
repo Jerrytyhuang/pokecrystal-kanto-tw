@@ -93,8 +93,8 @@ TrainerPokemonMansion1FG1AAfterText:
 	done
 
 PokemonMansion1FG1SwitchText:
-	text "ひみつのスイッチだ！"
-	para "おしてみるか？"
+	text "秘密のスイッチだ！"
+	para "おして見るか？"
 	done
 
 PokemonMansion1FG1SwitchPressedText:

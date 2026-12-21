@@ -83,25 +83,25 @@ BrunoScript_BrunoBeforeText:
 
 	para "自分とポケモンの"
 	line "可能性を信じて"
-	cont "限界まで鍛え"
-	cont "抜いている。"
+	cont "限界まできたえ"
+	cont "ぬいている。"
 
 	para "そうやってわしらは"
 	line "強くなったのだ。"
 
 	para "わしらの力に"
-	line "耐えられるかな？"
+	line "たえられるかな？"
 
 	para "む？その目に迷いは"
 	line "ないようだな。"
-	cont "いい覚悟だ。"
+	cont "いいかくごだ。"
 	cont "戦うにふさわしい！"
 
 	para "準備はいいか、"
 	line "<PLAYER>？"
 
-	para "圧倒的な力の前に"
-	line "ひれ伏すがよい！"
+	para "あっとう的な力の前に"
+	line "ひれふすがよい！"
 
 	para "ウオオオーッ！"
 	done
@@ -116,7 +116,7 @@ BrunoScript_BrunoDefeatText:
 	line "もう何も言う資格は"
 	cont "ない……"
 
-	para "次の挑戦へ"
+	para "次のちょうせんへ"
 	line "進むがよい！"
 	done
 

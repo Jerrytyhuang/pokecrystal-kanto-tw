@@ -14,7 +14,7 @@ Route36RuinsOfAlphGateGrampsScript:
 	jumptextfaceplayer Route36RuinsOfAlphGateGrampsText
 
 Route36RuinsOfAlphGateOfficerText:
-	text "あんないせきをだれが"
+	text "案内せきをだれが"
 	line "なんのためにつくった"
 	cont "のかきにならないか？"
 	done
@@ -24,7 +24,7 @@ Route36RuinsOfAlphGateGrampsText:
 	line "みたかい？"
 	para "あれのせいで"
 	line "アルフのいせきにくる"
-	cont "ひとがへったのかも。"
+	cont "人がへったのかも。"
 	done
 
 Route36RuinsOfAlphGate_MapEvents:

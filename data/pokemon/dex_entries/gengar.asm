@@ -1,10 +1,10 @@
 	db "シャドー@" ; species name
 	dw 15, 405 ; height (dm), weight (hg)
 
-	db   "よるになるとひとの"
+	db   "よるになると人の"
 	next "かげにかくれて"
 	next "たいおんをうばう。"
 
 	page "ねつをうばわれた"
-	next "ひとはさむけがして"
+	next "人はさむけがして"
 	next "ふるえがとまらない。@"

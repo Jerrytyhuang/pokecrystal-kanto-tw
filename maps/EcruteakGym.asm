@@ -183,12 +183,12 @@ MortyIntroText:
 	para "エンジュでは昔から"
 	line "ポケモンを敬ってきた"
 
-	para "虹色のポケモンが"
+	para "にじいろのポケモンが"
 	line "真に強いトレーナーの"
-	cont "前に舞い降りるという"
+	cont "前にまいおりるという"
 	cont "伝説がある。"
 
-	para "僕はその伝説を信じ、"
+	para "ぼくはその伝説を信じ、"
 	line "ここでずっと"
 	cont "修行してきた。"
 
@@ -198,10 +198,10 @@ MortyIntroText:
 	para "あと少し…"
 
 	para "あと少し強くなれば"
-	line "虹色のポケモンと出会"
+	line "にじいろのポケモンと出会"
 	cont "う未来が見えるはずだ"
 
-	para "きみは僕をそこへ"
+	para "きみはぼくをそこへ"
 	line "導く存在だ！"
 	done
 
@@ -209,7 +209,7 @@ MortyWinLossText:
 	text "まだ足りないのか…"
 
 	para "分かった、このバッジ"
-	line "をきみに渡そう。"
+	line "をきみにわたそう。"
 	done
 
 Text_ReceivedFogBadge:
@@ -231,7 +231,7 @@ MortyText_FogBadgeSpeech:
 
 MortyText_ShadowBallSpeech:
 	text "シャドーボールだ。"
-	line "ダメージを与えつつ"
+	line "ダメージをあたえつつ"
 	cont "特防を下げられる。"
 
 	para "気に入ったら使ってね"
@@ -243,14 +243,14 @@ MortyFightDoneText:
 	para "きみの旅はもう"
 	line "遠い場所まで行ってる"
 
-	para "僕よりもずっと"
+	para "ぼくよりもずっと"
 	line "多くを見てきたんだ。"
 
-	para "正直羨ましいよ…"
+	para "正直うらやましいよ…"
 	done
 
 SageJeffreySeenText:
-	text "ポケモンと一緒に"
+	text "ポケモンといっしょに"
 	line "春を過ごした。"
 
 	para "夏も、秋も、"
@@ -258,7 +258,7 @@ SageJeffreySeenText:
 
 	para "また春が来た。"
 	line "ずっとずっと"
-	cont "一緒にいるのさ。"
+	cont "いっしょにいるのさ。"
 	done
 
 SageJeffreyBeatenText:
@@ -271,7 +271,7 @@ SageJeffreyAfterBattleText:
 	done
 
 SagePingSeenText:
-	text "僕たちのポケモンに"
+	text "ぼくたちのポケモンに"
 	line "傷をつけられるかな？"
 	done
 
@@ -283,7 +283,7 @@ SagePingAfterBattleText:
 	text "ここはゴーストタイプ"
 	line "専門のジムだ。"
 
-	para "ノーマルの攻撃は"
+	para "ノーマルのこうげきは"
 	line "当たらないぞ！"
 	done
 
@@ -301,7 +301,7 @@ MediumMarthaAfterBattleText:
 	done
 
 MediumGraceSeenText:
-	text "見えない床に"
+	text "見えないゆかに"
 	line "困ってるのかしら？"
 
 	para "ヒントが欲しいなら"
@@ -313,7 +313,7 @@ MediumGraceBeatenText:
 	done
 
 MediumGraceAfterBattleText:
-	text "いいわ、見えない床の"
+	text "いいわ、見えないゆかの"
 	line "秘密を教えてあげる。"
 
 	para "道は目の前よ！"
@@ -332,8 +332,8 @@ EcruteakGymGuideWinText:
 	text "ふう、<PLAYER>。"
 	line "すごかったぞ！"
 
-	para "俺は怖くて隅っこで"
-	line "震えてたぜ！"
+	para "おれはこわくてすみっこで"
+	line "ふるえてたぜ！"
 	done
 
 EcruteakGymClosedText:

@@ -45,11 +45,11 @@ OlivineLighthouse5FHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_OLIVINE_LIGHTHOUSE_5F_HIDDEN_HYPER_POTION
 
 SailorErnestSeenText:
-	text "ミカンとしょうぶ"
+	text "ミカンと勝負"
 	line "したかったんだけど"
 
 	para "いまはムリみたいだ。"
-	line "きみがあいてする？"
+	line "きみが相手する？"
 	done
 
 SailorErnestBeatenText:
@@ -59,9 +59,9 @@ SailorErnestBeatenText:
 
 SailorErnestAfterBattleText:
 	text "ジムリーダーは"
-	line "つよいだけじゃない。"
+	line "強いだけじゃない。"
 
-	para "やさしいこころも"
+	para "やさしい心も"
 	line "もっているんだな。"
 	done
 
@@ -77,7 +77,7 @@ BirdKeeperDenisBeatenText:
 
 BirdKeeperDenisAfterBattleText:
 	text "タンバシティで"
-	line "そらをとぶをおぼえた。"
+	line "そらをとぶを覚えた。"
 
 	para "まけたしうみをこえて"
 	line "かえろうかな……"

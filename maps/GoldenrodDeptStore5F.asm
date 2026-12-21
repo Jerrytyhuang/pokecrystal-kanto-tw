@@ -145,7 +145,7 @@ GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
 	text "よく なついて ますね。"
-	para "なかよしな ふたりに"
+	para "なかよしな 二人に"
 	line "ぴったりなわざマシンよ"
 	cont "！"
 	done
@@ -169,28 +169,28 @@ GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
-	text "ふしぎな おくりもの！"
+	text "不思議な おくりもの！"
 	para "ピッとする だけで"
 	line "プレゼントがもらえるよ"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
-	text "ふしぎなおくりもの は"
+	text "不思議なおくりもの は"
 	line "ゲームボーイカラーで"
 	cont "つかえます。"
 	done
 
 GoldenrodDeptStore5FLassText:
-	text "にちようび に"
-	line "おねえさんがポケモンを"
+	text "にち曜日 に"
+	line "お姉さんがポケモンを"
 	cont "みに くるのよ。"
 	para "わざマシンもくれること"
 	line "が あるのよ！"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "こうかんしたポケモンの"
-	line "なまえはかえられない。"
+	text "効果んしたポケモンの"
+	line "名前はかえられない。"
 	para "まえの トレーナーの"
 	line "おもいがこもってるの。"
 	done

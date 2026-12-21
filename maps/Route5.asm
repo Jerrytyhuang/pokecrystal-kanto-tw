@@ -24,7 +24,7 @@ Route5PokefanMText:
 Route5UndergroundPathSignText:
 	text "ちかつうろ"
 
-	para "ハナダシティ　—"
+	para "ハナダシティ ー"
 	line "クチバシティ"
 	done
 
@@ -32,7 +32,7 @@ HouseForSaleSignText:
 	text "なんだろう？"
 
 	para "売り出し中…"
-	line "誰も住んでいない。"
+	line "だれも住んでいない。"
 	done
 
 Route5_MapEvents:

@@ -84,7 +84,7 @@ ViridianMartClerkHeyText:
 	done
 
 ViridianMartParcelQuestText:
-	text "オーキドはかせから"
+	text "オーキド博士から"
 	line "おとどけものの注文"
 
 	para "とどけて くれないか？"
@@ -92,13 +92,13 @@ ViridianMartParcelQuestText:
 	done
 
 ViridianMartClerkPleaseDeliverText:
-	text "これをオーキドはかせに"
+	text "これをオーキド博士に"
 	line "わたして くれよ！"
 	done
 
 ViridianMartLassText:
 	text "ここの ジムリーダーは"
-	line "すごく つよいぞ。"
+	line "すごく 強いぞ。"
 	done
 
 ViridianMartCooltrainerMText:

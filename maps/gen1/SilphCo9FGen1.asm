@@ -160,7 +160,7 @@ TrainerSilphCo9FG1AAfterText:
 TrainerSilphCo9FG1BSeenText:
 	text "おまえのポケモン"
 	line "弱点があるぞ！"
-	cont "そこを徹底的に"
+	cont "そこをてってい的に"
 	cont "ついてやる！"
 	done
 
@@ -177,7 +177,7 @@ TrainerSilphCo9FG1BAfterText:
 
 TrainerSilphCo9FG1CSeenText:
 	text "おれはロケット"
-	line "4兄弟のひとりだ！"
+	line "4兄弟の一人だ！"
 	done
 
 TrainerSilphCo9FG1CBeatenText:
@@ -187,13 +187,13 @@ TrainerSilphCo9FG1CBeatenText:
 
 TrainerSilphCo9FG1CAfterText:
 	text "兄弟たちが"
-	line "仇をとってくれるぞ！"
+	line "あだをとってくれるぞ！"
 	done
 
 SilphCo9FG1NurseTiredText:
 	text "なんだか"
-	line "疲れてるみたいね！"
-	cont "すこしお昼寝"
+	line "つかれてるみたいね！"
+	cont "すこしおひるね"
 	cont "していくといいわ！"
 	done
 

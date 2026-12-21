@@ -165,15 +165,15 @@ SproutTowerElderLecturesRivalText:
 	text "ちょうろう「トレーナー"
 	line "としての うでは"
 	cont "たしか だな。"
-	para "やくそく どおり"
+	para "約束 どおり"
 	line "ひでんマシンを"
 	cont "やろう。"
-	para "しかし ひとこという："
+	para "しかし ひとこという:"
 	line "ポケモンを もっと"
-	cont "たいせつに せい。"
+	cont "大切に せい。"
 	para "たたかいかたが"
 	line "きびし すぎる。"
-	para "ポケモンは どうぐでは"
+	para "ポケモンは 道具では"
 	line "ない のだ…"
 	done
 
@@ -186,26 +186,26 @@ SproutTowerRivalOnlyCareAboutStrongText:
 	para "ポケモンを やさしく"
 	line "しろなんて バカな"
 	cont "ヤツには まけないぞ。"
-	para "かてる つよいポケモン"
+	para "かてる 強いポケモン"
 	line "だけ あればいい。"
-	para "よわい ポケモンなんか"
+	para "弱い ポケモンなんか"
 	line "しらない ね。"
 	done
 
 SproutTowerRivalUsedEscapeRopeText:
 	text "シルバーは"
-	line "あなぬけのヒモをつかう"
+	line "あなぬけのヒモを使う"
 	done
 
 SageLiSeenText:
 	text "よく ここまで きた！"
 	para "マダツボミのとう は"
-	line "しゅぎょうの ばしょ。"
-	para "ひとと ポケモンが"
+	line "しゅぎょうの 場所。"
+	para "人と ポケモンが"
 	line "きずなを ためし、"
 	cont "あかるい みらいを"
-	cont "つくる のじゃ。"
-	para "わしが さいごだ。"
+	cont "作る のじゃ。"
+	para "わしが 最後だ。"
 	para "きみと ポケモンの"
 	line "きずなを"
 	cont "みせて みよ！"
@@ -218,7 +218,7 @@ SageLiBeatenText:
 SageLiTakeThisFlashText:
 	text "きみたち なら"
 	line "この わざを むりなく"
-	cont "つかえる だろう。"
+	cont "つ変える だろう。"
 	para "フラッシュの"
 	line "ひでんマシンじゃ。"
 	done
@@ -227,7 +227,7 @@ SageLiFlashExplanationText:
 	text "フラッシュはくらやみを"
 	line "あかるく てらす。"
 	para "ただし いどうちゅうに"
-	line "つかう なら"
+	line "使う なら"
 	cont "キキョウジムの"
 	cont "バッジが いるぞ。"
 	done
@@ -251,13 +251,13 @@ SageJinAfterBattleText:
 	text "ポケモンがつよくなると"
 	line "トレーナーもつよくなる"
 	para "いや、まて。"
-	line "トレーナーがつよいと"
+	line "トレーナーが強いと"
 	cont "ポケモンも つよくなる"
 	done
 
 SageTroySeenText:
 	text "ポケモンを しんじる"
-	line "こころを みせてみよ。"
+	line "心を みせてみよ。"
 	done
 
 SageTroyBeatenText:
@@ -278,11 +278,11 @@ SageNealSeenText:
 
 SageNealBeatenText:
 	text "ひかって いるのは"
-	line "わしの あたまじゃ！"
+	line "わしの 頭じゃ！"
 	done
 
 SageNealAfterBattleText:
-	text "たびじに ひかりが"
+	text "たびじに 光が"
 	line "あります ように。"
 	done
 

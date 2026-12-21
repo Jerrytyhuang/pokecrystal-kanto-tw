@@ -45,14 +45,14 @@ OlivineCafeStrengthSailorText:
 	para "それじゃあおおきないわ"
 	line "はおせないぞ。"
 
-	para "ほれ、これをつかって"
+	para "ほれ、これを使って"
 	line "かいりきをおぼえさせろ"
 	done
 
 OlivineCafeStrengthSailorText_GotStrength:
 	text "うみのうえでは"
-	line "たよれるのはじぶんの"
-	cont "からだだけだ！"
+	line "たよれるのは自分の"
+	cont "体だけだ！"
 
 	para "じまんはこの"
 	line "きたえたきんにくだぜ！"
@@ -70,7 +70,7 @@ OlivineCafeSailorText:
 	cont "たちよるんだ。"
 
 	para "ここのりょうりをくうと"
-	line "ちからがわいて"
+	line "力がわいて"
 	cont "とまらないぜ！"
 	done
 

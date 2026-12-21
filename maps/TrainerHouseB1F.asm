@@ -118,7 +118,7 @@ TrainerHouseB1FIntroText:
 	done
 
 TrainerHouseB1FYourOpponentIsText:
-	text "きょうの相手は"
+	text "今日の相手は"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
@@ -130,7 +130,7 @@ TrainerHouseB1FAskWantToBattleText:
 	done
 
 TrainerHouseB1FGoRightInText:
-	text "どうぞ奥へ"
+	text "どうぞおくへ"
 
 	para "お進みください。"
 	line "すぐ始められます。"
@@ -144,8 +144,8 @@ TrainerHouseB1FPleaseComeAgainText:
 
 TrainerHouseB1FSecondChallengeDeniedText:
 	text "申し訳ありません。"
-	line "きょうの挑戦は"
-	cont "もう終了しています。"
+	line "今日のちょうせんは"
+	cont "もうしゅうりょうしています。"
 
 	para "ご利用は1日1回まで"
 	line "となっております。"

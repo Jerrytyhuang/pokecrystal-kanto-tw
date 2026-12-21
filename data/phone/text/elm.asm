@@ -10,7 +10,7 @@ ElmPhoneSawMrPokemonText:
 	text "もしもし、<PLAY_G>？"
 	para "じいさんに会えた？"
 	line "よかった！気をつけて"
-	cont "戻ってきてね！"
+	cont "もどってきてね！"
 	done
 
 ElmPhonePokemonStolenText:
@@ -43,7 +43,7 @@ ElmPhoneHowIsTheEggText:
 	para "タマゴどうなった？"
 	line "変化あったかな？"
 	para "何かあったら"
-	line "でんわしてね。"
+	line "電話してね。"
 	done
 
 ElmPhoneEggHatchedText:
@@ -59,23 +59,23 @@ ElmPhoneEggHatchedText:
 ElmPhoneDiscoveredHatchTimeText:
 	text "もしもし、<PLAY_G>？"
 	para "新しい発見だよ。"
-	para "タマゴがかえるまで"
-	line "のじかんはポケモン"
-	cont "ごとに違うんだ。"
+	para "タマゴが変えるまで"
+	line "の時間はポケモン"
+	cont "ごとにちがうんだ。"
 	done
 
 ElmPhoneInvestigatingEggMovesText:
 	text "もしもし、<PLAY_G>？"
 	para "生まれたばかりの"
-	line "ポケモンがおぼえる"
-	cont "わざはまだ謎なんだ"
+	line "ポケモンが覚える"
+	cont "わざはまだなぞなんだ"
 	para "今それを調べて"
 	line "いるところだよ。"
 	done
 
 ElmPhoneDiscoveredPokerusText:
 	text "もしもし、<PLAY_G>？"
-	para "ふしぎなことを"
+	para "不思議なことを"
 	line "発見したんだよ。"
 	para "ポケルスっていう"
 	line "ものがポケモンに"
@@ -87,7 +87,7 @@ ElmPhoneDiscoveredPokerusText:
 	line "ほかのポケモンにも"
 	cont "うつるみたい。"
 	cont "でもそれだけさ。"
-	para "とくに影響はなく"
+	para "とくにえい今日はなく"
 	line "しばらくすると"
 	cont "自然に消える"
 	cont "みたいだね。"
@@ -105,7 +105,7 @@ ElmPhoneDisasterText:
 	para "どうすればいい？"
 	line "その……ああ……"
 	para "いますぐ"
-	line "戻ってきてくれ！"
+	line "もどってきてくれ！"
 	done
 
 ElmPhoneEggAssistantText:
@@ -120,17 +120,17 @@ ElmPhoneEggAssistantText:
 	done
 
 ElmPhoneRadioTowerRocketTakeoverText:
-	text "<PLAY_G>，"
+	text "<PLAY_G>、"
 	line "最近どうだい？"
-	para "でんわしたのはね、"
+	para "電話したのはね、"
 	line "ラジオがちょっと"
 	cont "おかしいんだよ。"
 	para "ロケット団のことを"
 	line "話してるんだ。"
-	para "<PLAY_G>，"
+	para "<PLAY_G>、"
 	line "何か知ってるかい？"
 	para "まさかロケット団が"
-	line "また戻ってきた？"
+	line "またもどってきた？"
 	cont "いや、ありえないか"
 	para "じゃましてごめん。"
 	line "気をつけてね！"

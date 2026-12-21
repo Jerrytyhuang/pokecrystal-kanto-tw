@@ -41,22 +41,22 @@ GoldenrodDeptStore2FElevatorButton:
 
 GoldenrodDeptStore2FUnusedText1: ; unreferenced
 	text "ポケモンにもたせる"
-	line "どうぐをうるんだ。"
+	line "道具をうるんだ。"
 	para "おまけだから"
 	line "もたせてみてね。"
 	done
 
 GoldenrodDeptStore2FUnusedText2: ; unreferenced
-	text "どうぐをもたせると"
-	line "あたらしいせんじゅつ"
+	text "道具をもたせると"
+	line "新しいせんじゅつ"
 	cont "がうまれそうだね。"
-	cont "ポケギアのでんわ"
+	cont "ポケギアの電話"
 	done
 
 GoldenrodDeptStore2FYoungsterText:
-	text "ちょうは１０けん"
+	text "ちょうは10けん"
 	line "しかはいらないんだ。"
-	para "だれのばんごうを"
+	para "だれの番号を"
 	line "のこすかまようなあ。"
 	done
 
@@ -67,7 +67,7 @@ GoldenrodDeptStore2FCooltrainerFText:
 	done
 
 GoldenrodDeptStore2FGentlemanText:
-	text "このデパートをみると"
+	text "このデパートを見ると"
 	line "コガネはおおまちだと"
 	cont "おもうよ。"
 	para "ほかのまちとは"
@@ -76,7 +76,7 @@ GoldenrodDeptStore2FGentlemanText:
 
 GoldenrodDeptStore2FDirectoryText:
 	text "たびのとも"
-	para "２Ｆ トレーナーズ"
+	para "2階 トレーナーズ"
 	done
 
 GoldenrodDeptStore2F_MapEvents:

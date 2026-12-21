@@ -25,7 +25,7 @@ CinnabarMartG1SilphWorkerFScriptText:
 	done
 
 CinnabarMartG1ScientistScriptText:
-	text "どうぐは おおめに"
+	text "道具は おおめに"
 	line "持ってて 損はないぞ！"
 	done
 CinnabarMartGen1_MapEvents:

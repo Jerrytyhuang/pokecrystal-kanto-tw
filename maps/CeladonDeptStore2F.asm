@@ -57,7 +57,7 @@ CeladonDeptStore2FDirectoryText:
 	text "トレーナーのための"
 	line "厳選グッズ！"
 
-	para "2F トレーナーズ"
+	para "2階 トレーナーズ"
 	done
 
 CeladonDeptStore2F_MapEvents:

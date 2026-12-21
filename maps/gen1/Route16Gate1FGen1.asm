@@ -45,7 +45,7 @@ Route16Gate1FG1PushMovement:
 
 Route16Gate1FG1GamblerScriptText:
 	text "どうやって入ったの？"
-	line "頑張るわね！"
+	line "がんばるわね！"
 	done
 
 Route16Gate1FG1WaitText:

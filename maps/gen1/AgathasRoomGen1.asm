@@ -61,22 +61,22 @@ AgathaG1Script:
 
 
 AgathaG1IntroText:
-	text "わしは してんのうの"
+	text "わしは 四天王の"
 	line "キクコ じゃ！"
 	para "オーキドが おまえに"
-	line "きょうみを もって"
+	line "興味を もって"
 	cont "おるようじゃな！"
 	para "あの おいぼれも"
-	line "むかしは つよくて"
+	line "昔は つよくて"
 	cont "いいおとこ じゃった！"
-	cont "だが それも なんじゅう"
+	cont "だが それも 何時ゅう"
 	cont "ねんも まえのはなし！"
 	para "いまでは ずかんなぞ"
 	line "いじって ばかりじゃ！"
 	cont "ポケモンずかん など"
 	cont "まちがっておる！"
 	para "ポケモンは"
-	line "たたかうもの じゃ！"
+	line "戦うもの じゃ！"
 	para "<PLAYER>！"
 	line "本当のトレーナーの"
 	cont "たたかいという ものを"
@@ -86,7 +86,7 @@ AgathaG1IntroText:
 AgathaG1WinText:
 	text "ほっほっ！"
 	line "おまえは とくべつな"
-	cont "こども じゃな！"
+	cont "子供 じゃな！"
 	prompt
 
 AgathaG1AfterText:
@@ -96,11 +96,11 @@ AgathaG1AfterText:
 	cont "わけが わかったぞ！"
 	para "もう わしからは"
 	line "いうことは ない！"
-	cont "さあ いけ、こどもよ！"
+	cont "さあ いけ、子供よ！"
 	done
 
 AgathaG1DontRunAwayText:
-	text "だれの こえか："
+	text "だれの こえか:"
 	line "にげるな！"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)

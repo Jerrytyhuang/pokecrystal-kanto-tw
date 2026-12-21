@@ -263,7 +263,7 @@ PlateauRivalLeavesMovement:
 
 IndigoPlateauPokecenter1FCooltrainerMText:
 	text "ポケモンリーグでは"
-	line "してんのうが"
+	line "四天王が"
 	cont "まちうけている。"
 
 	para "ぜんいんに"
@@ -277,8 +277,8 @@ PlateauEthanText1:
 	text "ヒビキ「<PLAYER>！"
 	line "セキエイこうげんで"
 	cont "またあったな！"
-	para "四天王に挑む前に"
-	line "オレとひとしょうぶ"
+	para "四天王にいどむ前に"
+	line "オレとひと勝負"
 	cont "しようぜ！"
 	done
 
@@ -293,9 +293,9 @@ PlateauEthanLoseText:
 	done
 
 PlateauEthanText2:
-	text "ヒビキ「ふう、たのしい"
-	line "しょうぶだったぜ！"
-	para "してんのうあいてに"
+	text "ヒビキ「ふう、楽しい"
+	line "勝負だったぜ！"
+	para "四天王相手に"
 	line "おおあばれしてこいよ！"
 	done
 
@@ -313,7 +313,7 @@ PlateauRivalText1:
 	cont "こてんぱんにするぜ。"
 
 	para "<PLAYER>！"
-	line "しょうぶだ！"
+	line "勝負だ！"
 	done
 
 PlateauRivalWinText:
@@ -337,16 +337,16 @@ PlateauRivalLoseText:
 	text "……"
 
 	para "ふう……"
-	line "なかまといっしょなら"
+	line "仲間といっしょなら"
 
 	para "きっと"
 	line "チャンピオンになれるぜ"
 	done
 
 TeleportGuyText1:
-	text "おっ！してんのうに"
+	text "おっ！四天王に"
 	line "ちょうせんするのか？"
-	cont "じゅんびはいいのか？"
+	cont "準備はいいのか？"
 
 	para "もっときたえたいなら"
 	line "いいことがあるぜ。"
@@ -357,7 +357,7 @@ TeleportGuyText1:
 	para "テレポートで"
 	line "いえまでおくってやる。"
 
-	para "いまからかえるかい？"
+	para "いまから変えるかい？"
 	done
 
 TeleportGuyYesText:

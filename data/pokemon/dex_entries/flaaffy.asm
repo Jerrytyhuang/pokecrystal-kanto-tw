@@ -1,10 +1,10 @@
 	db "わたげ@" ; species name
 	dw 8, 133 ; height (dm), weight (hg)
 
-	db   "ゴムのようにでんきを"
+	db   "ゴムのように電気を"
 	next "とおさないひふなので"
 	next "たいもうのなかに"
 
 	page "たくさんの"
-	next "でんきをためても"
-	next "じぶんはへいきだ。@"
+	next "電気をためても"
+	next "自分はへいきだ。@"

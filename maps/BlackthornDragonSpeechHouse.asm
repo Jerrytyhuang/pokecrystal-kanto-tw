@@ -31,7 +31,7 @@ BlackthornDragonSpeechHouseGrannyText:
 
 	para "そのため このまちには"
 	line "ドラゴンに まつわる"
-	cont "でんせつがおおいのです"
+	cont "伝説がおおいのです"
 	done
 
 BlackthornDragonSpeechHouseDratiniText:

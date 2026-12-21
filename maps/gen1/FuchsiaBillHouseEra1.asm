@@ -34,7 +34,7 @@ FuchsiaBillHouseG1BillsGrandpaScriptText:
 FuchsiaBillHouseG1YoungsterScriptText:
 	text "マサキは自分の"
 	line "ポケモンデータを"
-	cont "パソコンにためとる！"
+	cont "パソコンにため取る！"
 	para "見せてくれたかい？"
 	done
 FuchsiaBillHouseEra1_MapEvents:

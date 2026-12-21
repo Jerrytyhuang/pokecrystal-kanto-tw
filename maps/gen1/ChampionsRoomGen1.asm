@@ -123,7 +123,7 @@ ChampionG1PlayerExitMovement:
 
 
 ChampionG1RivalIntroText:
-	text "<RIVAL>：やあ！"
+	text "<RIVAL>:やあ！"
 	para "まってたぜ"
 	line "<PLAYER>！"
 	para "オレの ライバルなら"
@@ -131,7 +131,7 @@ ChampionG1RivalIntroText:
 	cont "張り合いがないからな！"
 	para "ポケモンずかん を"
 	line "あつめながら オレは"
-	cont "つよい ポケモンを"
+	cont "強い ポケモンを"
 	cont "さがしまわったんだ！"
 	para "それだけ じゃない！"
 	line "どんなタイプにも勝てる"
@@ -142,15 +142,15 @@ ChampionG1RivalIntroText:
 	para "<PLAYER>！"
 	line "それが どんな いみか"
 	cont "わかるか？"
-	para "おしえて やろう！"
-	para "オレは せかいで"
+	para "教えて やろう！"
+	para "オレは 世界で"
 	line "一番強いトレーナーだ！"
 	done
 
 ChampionG1RivalWinText:
 	text "うそだ！"
 	line "そんな はずはない！"
-	cont "俺の最強チームが"
+	cont "おれの最強チームが"
 	cont "やぶれる なんて！"
 	para "あれだけ どりょくして"
 	line "チャンピオンに なった"
@@ -175,36 +175,36 @@ ChampionG1RivalLossText:
 
 ChampionG1RivalAfterText:
 	text "なぜだ？"
-	line "なぜ俺が負けたんだ？"
+	line "なぜおれが負けたんだ？"
 	para "ポケモンの育て方に"
 	line "まちがいは なかった"
 	cont "はずなのに…"
 	para "くそっ！"
-	line "おまえが あたらしい"
+	line "おまえが 新しい"
 	cont "チャンピオン だ！"
 	para "みとめたくは"
 	line "ないけどな。"
 	done
 
 ChampionG1OakCallText:
-	text "オーキド博士："
+	text "オーキド博士:"
 	line "<PLAYER>！"
 	done
 
 ChampionG1OakCongratsText:
-	text "オーキド：かったのか！"
+	text "オーキド:かったのか！"
 	line "おめでとう！"
-	cont "きみが あたらしい"
+	cont "きみが 新しい"
 	cont "リーグチャンピオン！"
 	para "ピカチュウと旅立って"
-	line "から きみは ほんとうに"
+	line "から きみは 本当に"
 	cont "おおきく せいちょう"
-	para "<PLAYER>，"
+	para "<PLAYER>、"
 	line "したのう！"
 	done
 
 ChampionG1OakDisappointedText:
-	text "オーキド：<RIVAL>！"
+	text "オーキド:<RIVAL>！"
 	line "ざんねん じゃ！"
 	para "四天王を破ったと"
 	line "きいて いそいで"
@@ -214,7 +214,7 @@ ChampionG1OakDisappointedText:
 	para "<RIVAL>！"
 	line "なぜ まけたのか"
 	cont "わかるか？"
-	para "ポケモンへの信頼と"
+	para "ポケモンへのしんらいと"
 	line "あいじょうを わすれて"
 	cont "おるからじゃ！"
 	para "それでは いつまでも"
@@ -223,10 +223,10 @@ ChampionG1OakDisappointedText:
 	done
 
 ChampionG1OakComeWithMeText:
-	text "オーキド：<PLAYER>！"
+	text "オーキド:<PLAYER>！"
 	para "わかったじゃろう。"
-	line "勝利は君一人の"
-	cont "ちから では ない！"
+	line "勝利はきみ一人の"
+	cont "力 では ない！"
 	para "きみと ポケモンの"
 	line "きずなが すばらしい"
 	cont "から じゃ！"

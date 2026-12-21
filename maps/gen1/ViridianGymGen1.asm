@@ -369,7 +369,7 @@ TrainerViridianGymG1AAfterText:
 
 TrainerViridianGymG1BSeenText:
 	text "うおおおお！"
-	line "怒りに火を"
+	line "いかりに火を"
 	cont "つけてやる！"
 	done
 
@@ -383,7 +383,7 @@ TrainerViridianGymG1BAfterText:
 	done
 
 TrainerViridianGymG1CSeenText:
-	text "ポケモンと一緒に"
+	text "ポケモンといっしょに"
 	line "すばらしい音楽を"
 	cont "奏でてるのさ！"
 	done
@@ -417,7 +417,7 @@ TrainerViridianGymG1DAfterText:
 
 TrainerViridianGymG1ESeenText:
 	text "本当の天才は"
-	line "華麗に"
+	line "かれいに"
 	cont "勝利するのだ！"
 	done
 
@@ -427,7 +427,7 @@ TrainerViridianGymG1EBeatenText:
 	done
 
 TrainerViridianGymG1EAfterText:
-	text "ボスに怒られる！"
+	text "ボスにおこられる！"
 	done
 
 TrainerViridianGymG1FSeenText:
@@ -449,12 +449,12 @@ TrainerViridianGymG1FAfterText:
 TrainerViridianGymG1GSeenText:
 	text "ムチが鳴れば"
 	line "おまえのポケモンも"
-	cont "震え上がるぞ！"
+	cont "ふるえあがるぞ！"
 	done
 
 TrainerViridianGymG1GBeatenText:
 	text "イタッ！"
-	line "跳ね返ってきた！"
+	line "はねかえってきた！"
 	done
 
 TrainerViridianGymG1GAfterText:
@@ -467,7 +467,7 @@ TrainerViridianGymG1HSeenText:
 	text "トキワジムは長く"
 	line "閉まっていたが"
 	cont "ついにリーダーが"
-	cont "戻ってきたぞ！"
+	cont "もどってきたぞ！"
 	done
 
 TrainerViridianGymG1HBeatenText:
@@ -476,7 +476,7 @@ TrainerViridianGymG1HBeatenText:
 
 TrainerViridianGymG1HAfterText:
 	text "ここのリーダーを"
-	line "倒した者だけが"
+	line "たおした者だけが"
 	cont "ポケモンリーグへ"
 	cont "進めるんだ！"
 	done
@@ -521,20 +521,20 @@ ViridianGymG1BadgeInfoText:
 	line "トレーナーとして"
 	cont "強くなった証だ！"
 	para "これでポケモンリーグ"
-	line "へ挑戦できる！"
+	line "へちょうせんできる！"
 	done
 
 ViridianGymG1TakeThisText:
 	text "ポケモンリーグへの"
-	line "挑戦の記念に"
-	cont "これを贈ろう！"
+	line "ちょうせんの記念に"
+	cont "これをおくろう！"
 	done
 
 ViridianGymG1TMExplanationText:
 	text "わざマシン27は"
 	line "おんがえしだ！"
 	para "ポケモンがなつくほど"
-	line "威力が上がるぞ！"
+	line "いりょくが上がるぞ！"
 	para "ずっと昔このジムを"
 	line "仕切っていたころから"
 	cont "持っていたものだ…"
@@ -553,7 +553,7 @@ ViridianGymG1FarewellText:
 	line "永遠に解散だ！"
 	para "残りの人生は"
 	line "ポケモンの研究に"
-	cont "捧げるとしよう！"
+	cont "ささげるとしよう！"
 	para "また会う日まで！"
 	line "さらばだ！"
 	done
@@ -591,12 +591,12 @@ ViridianGymG1GuideText:
 	text "おーす！未来の王者！"
 	para "トキワのリーダーの"
 	line "正体は"
-	cont "俺も知らないんだ！"
+	cont "おれも知らないんだ！"
 	para "全リーダーの中で"
-	line "いちばん手ごわい"
-	cont "相手に違いないぜ！"
+	line "一番手ごわい"
+	cont "相手にちがいないぜ！"
 	para "ここのトレーナーは"
-	line "みんなじめんタイプ"
+	line "みんな地面タイプ"
 	cont "のポケモンが"
 	cont "好きらしいぜ！"
 	done

@@ -1,5 +1,5 @@
 ChadAskNumber1Text:
-	text "え？それって図鑑？"
+	text "え？それってずかん？"
 	line "オーキド博士に"
 	cont "会ったのかい？"
 
@@ -10,7 +10,7 @@ ChadAskNumber1Text:
 	line "ようなポケモン"
 	cont "研究者になること。"
 
-	para "でんわばんごうを"
+	para "電話番号を"
 	line "教えてくれる？"
 
 	para "オーキド博士の話"
@@ -19,7 +19,7 @@ ChadAskNumber1Text:
 	done
 
 ChadAskNumber2Text:
-	text "でんわばんごうを"
+	text "電話番号を"
 	line "教えてくれる？"
 
 	para "オーキド博士の話"
@@ -40,7 +40,7 @@ ChadNumberDeclinedText:
 	done
 
 ChadPhoneFullText:
-	text "でんわ帳がもう"
+	text "電話帳がもう"
 	line "いっぱいだよ！"
 	done
 

@@ -75,7 +75,7 @@ MrFujisHouseG1FujiQuestText:
 	line "<PLAYER>。"
 	para "ポケモンへの愛が"
 	line "なければ"
-	cont "図鑑を完成させるのも"
+	cont "ずかんを完成させるのも"
 	cont "難しいじゃろう。"
 	para "これがきっと"
 	line "役に立つはずじゃ。"
@@ -83,9 +83,9 @@ MrFujisHouseG1FujiQuestText:
 
 MrFujisHouseG1FluteText:
 	text "ポケモンのふえを"
-	line "聞けば眠った"
+	line "聞けばねむった"
 	cont "ポケモンが目を覚ます"
-	para "眠っているポケモン"
+	para "ねむっているポケモン"
 	line "すべてに効くぞ。"
 	done
 
@@ -97,7 +97,7 @@ MrFujisHouseG1NoRoomText:
 MrFujisHouseG1HelpedText:
 	text "フジ老人:"
 	line "わしのふえは"
-	cont "役に立っとるかな？"
+	cont "役に立っ取るかな？"
 	done
 
 MrFujisHouseG1PsyduckText:
@@ -125,8 +125,8 @@ MrFujisHouseG1LittleGirlScriptText:
 
 MrFujisHouseG1PokedexText:
 	text "月刊ポケモン"
-	line "大プレゼント抽選！"
-	para "応募用紙は……"
+	line "大プレゼントちゅうせん！"
+	para "おうぼ用紙は……"
 	para "ない！"
 	line "切り取られている！"
 	done

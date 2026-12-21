@@ -157,7 +157,7 @@ PryceText_Intro:
 
 	para "せんぱい と して"
 	line "その いみを"
-	cont "おしえて やろう。"
+	cont "教えて やろう。"
 
 	para "きみがうまれるまえから"
 	line "わしは ポケモンと"
@@ -166,14 +166,14 @@ PryceText_Intro:
 	para "かんたんには まけんぞ"
 
 	para "ふゆの ヤナギ、"
-	line "ちからを みせよう！"
+	line "力を みせよう！"
 	done
 
 PryceText_Impressed:
 	text "ほう、その じつりょく"
 	line "みごと じゃ。"
 
-	para "その つよい いしなら"
+	para "その 強い いしなら"
 	line "きみは きっと"
 
 	para "じんせいのどんなかべも"
@@ -193,7 +193,7 @@ PryceText_GlacierBadgeSpeech:
 	cont "たかめる ぞ。"
 
 	para "さらに うずしお を"
-	line "つかえるようになるぞ。"
+	line "つ変えるようになるぞ。"
 
 	para "これも うけとれ…"
 	line "おくりもの じゃ！"
@@ -211,19 +211,19 @@ PryceText_IcyWindSpeech:
 	done
 
 PryceText_CherishYourPokemon:
-	text "こおりが とければ"
+	text "氷が とければ"
 	line "はるが くる。"
 
 	para "きみと ポケモンの"
 	line "みらいは まだまだ"
 	cont "ながい。"
 
-	para "いっしょの じかんを"
-	line "だいじに せいよ！"
+	para "いっしょの 時間を"
+	line "大事に せいよ！"
 	done
 
 BoarderRonaldSeenText:
-	text "こおりづけ に して"
+	text "氷づけ に して"
 	line "なにも できないように"
 	cont "して やるぞ！"
 	done
@@ -243,7 +243,7 @@ BoarderBradSeenText:
 	text "この ジムの ゆかは"
 	line "よく すべる ぞ。"
 
-	para "たのしい だろ？"
+	para "楽しい だろ？"
 
 	para "でも あそびで"
 	line "やってるわけじゃない！"
@@ -261,25 +261,25 @@ BoarderBradAfterBattleText:
 	done
 
 BoarderDouglasSeenText:
-	text "ヤナギのひみつしってる"
+	text "ヤナギの秘密しってる"
 	done
 
 BoarderDouglasBeatenText:
-	text "よし、おしえてやるよ"
-	line "ヤナギの ひみつをな。"
+	text "よし、教えてやるよ"
+	line "ヤナギの 秘密をな。"
 	done
 
 BoarderDouglasAfterBattleText:
-	text "ヤナギのつよさのひみつ"
+	text "ヤナギのつよさの秘密"
 
-	para "まいにちたきにうたれて"
-	line "こころと からだを"
+	para "毎日たきにうたれて"
+	line "心と 体を"
 	cont "きたえて いるのさ。"
 	done
 
 SkierRoxanneSeenText:
 	text "ヤナギに あうには"
-	line "すべるまえに あたまを"
+	line "すべるまえに 頭を"
 	cont "つかわないと な。"
 	done
 
@@ -312,8 +312,8 @@ MahoganyGymGuideText:
 	text "ヤナギは 50ねんの"
 	line "ベテラントレーナーだ。"
 
-	para "こおり タイプの わざで"
-	line "あいてをこおらせるのが"
+	para "氷 タイプの わざで"
+	line "相手をこおらせるのが"
 	cont "とくい らしい。"
 
 	para "あつい とうしで"
@@ -325,7 +325,7 @@ MahoganyGymGuideWinText:
 	line "きみは もっとすごい！"
 
 	para "せだいを こえた"
-	line "あつい しょうぶだ！"
+	line "あつい 勝負だ！"
 	done
 
 MahoganyGym_MapEvents:

@@ -33,10 +33,10 @@ EcruteakLugiaSpeechHouseGrampsText:
 
 EcruteakLugiaSpeechHouseYoungsterText:
 	text "そんなおおきなポケモン"
-	line "ほんとうにいるのかな？"
+	line "本当にいるのかな？"
 
 	para "もしいるとしたら"
-	line "すごくつよいだろうな。"
+	line "すごく強いだろうな。"
 	done
 
 EcruteakLugiaSpeechHouse_MapEvents:

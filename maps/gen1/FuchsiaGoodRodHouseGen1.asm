@@ -37,11 +37,11 @@ FuchsiaGoodRodG1FishingGuruScript:
 
 
 FuchsiaGoodRodG1AskText:
-	text "わしは釣り名人の"
-	line "兄なんじゃ！"
-	para "釣りがもう大〜好き"
+	text "わしはつり名人の"
+	line "兄何時ゃ！"
+	para "つりがもう大ー好き"
 	line "でのう！"
-	para "きみは釣り好きかい？"
+	para "きみはつりずきかい？"
 	done
 
 FuchsiaGoodRodG1YesText:
@@ -59,7 +59,7 @@ FuchsiaGoodRodG1NoText:
 
 FuchsiaGoodRodG1AfterText:
 	text "やあ、<PLAYER>！"
-	para "釣れとるかい？"
+	para "つれ取るかい？"
 	done
 FuchsiaGoodRodHouseGen1_MapEvents:
 	db 0, 0 ; filler

@@ -62,7 +62,7 @@ BethGenericText:
 	text "あなたポケモンセンター"
 	line "よくいくほう？"
 
-	para "あたしはまいにちよ。"
+	para "あたしは毎日よ。"
 	line "ポケモンのけんこうを"
 
 	para "きづかうのが"

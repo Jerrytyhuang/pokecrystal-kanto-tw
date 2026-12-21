@@ -20,7 +20,7 @@ GavenDefeatedMonText:
 	text "。"
 
 	para "をたおしたんだ。あんな"
-	line "つよい@"
+	line "強い@"
 	text_ram wStringBuffer4
 	text "……"
 
@@ -31,7 +31,7 @@ GavenDefeatedMonText:
 
 GavenLostAMonText:
 	text "それにこのまえ"
-	line "やせいのやつを"
+	line "野生のやつを"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
@@ -45,7 +45,7 @@ GavenLostAMonText:
 	done
 
 GavenBattleRematchText:
-	text "しょうぶしようぜ！"
+	text "勝負しようぜ！"
 
 	para "おれは@"
 	text_ram wStringBuffer5
@@ -62,7 +62,7 @@ GavenHangUpText:
 
 GavenHangUpNotThursdayText:
 	text "どうやってきみに"
-	line "かつかかんがえてるよ。"
+	line "勝つかかんがえてるよ。"
 	done
 
 GavenReminderText:

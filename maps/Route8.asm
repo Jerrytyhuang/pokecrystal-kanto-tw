@@ -92,7 +92,7 @@ BikerDwayneAfterBattleText:
 	done
 
 BikerHarrisSeenText:
-	text "けいさつがちかつうろ"
+	text "けいさつがち勝つうろ"
 	line "ふうさしやがった！"
 	done
 
@@ -102,7 +102,7 @@ BikerHarrisBeatenText:
 
 BikerHarrisAfterBattleText:
 	text "ジョウトのがきに"
-	line "まけるとは…"
+	line "負けるとは…"
 	done
 
 BikerZekeSeenText:
@@ -121,7 +121,7 @@ BikerZekeAfterBattleText:
 
 SupernerdSamSeenText:
 	text "リニアはどうやって"
-	line "はしっているんだ？"
+	line "は知っているんだ？"
 	done
 
 SupernerdSamBeatenText:
@@ -130,7 +130,7 @@ SupernerdSamBeatenText:
 	done
 
 SupernerdSamAfterBattleText:
-	text "じしゃくのちからは"
+	text "じしゃくの力は"
 	done
 
 SupernerdTomSeenText:
@@ -140,12 +140,12 @@ SupernerdTomSeenText:
 
 SupernerdTomBeatenText:
 	text "ずいぶんあつめたな。"
-	line "やっぱりつよいか…"
+	line "やっぱり強いか…"
 	done
 
 SupernerdTomAfterBattleText:
 	text "ジムバッジがあると"
-	line "しょうぶでゆうりだな"
+	line "勝負でゆうりだな"
 	done
 
 Route8LockedDoorText:

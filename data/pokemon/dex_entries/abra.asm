@@ -1,9 +1,9 @@
 	db "ねんりき@" ; species name
 	dw 9, 195 ; height (dm), weight (hg)
 
-	db   "じぶんにさいみんをかけ"
+	db   "自分にさいみんをかけ"
 	next "ねているあいだでも"
-	next "きけんをさっちすると"
+	next "危険をさっちすると"
 
 	page "すぐにテレポートで"
 	next "にげだしてしまう。@"

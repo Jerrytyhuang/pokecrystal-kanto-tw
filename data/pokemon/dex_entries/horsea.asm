@@ -1,10 +1,10 @@
 	db "ドラゴン@" ; species name
 	dw 4, 80 ; height (dm), weight (hg)
 
-	db   "あんぜんなばしょでは"
-	next "なかまどうしで"
+	db   "安全な場所では"
+	next "仲間どうしで"
 	next "おたがいのしっぽを"
 
 	page "からませあって"
-	next "あそんでいるすがたが"
+	next "遊んでいるすがたが"
 	next "よくみられる。@"

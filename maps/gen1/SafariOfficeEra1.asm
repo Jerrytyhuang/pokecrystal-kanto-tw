@@ -36,7 +36,7 @@ SafariOfficeG1SafariZoneWorker3ScriptText:
 	line "わからなかったよ。"
 	cont "はなしかたが"
 	para "ちょっとへんなんだな！"
-	line "ほんとうに。"
+	line "本当に。"
 	done
 SafariOfficeEra1_MapEvents:
 	db 0, 0 ; filler

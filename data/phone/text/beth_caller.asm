@@ -6,12 +6,12 @@ BethExhilaratingRideText:
 
 	para "@"
 	text_ram wStringBuffer4
-	text "はしるのが"
-	line "とってもはやいの。"
+	text "走るのが"
+	line "とっても速いの。"
 
 	para "せなかにのって"
 	line "ぜんそくりょくで"
-	cont "はしるとさいこうよ！"
+	cont "走るとさいこうよ！"
 	done
 
 BethDefeatedMonText:
@@ -21,7 +21,7 @@ BethDefeatedMonText:
 	text "ある？"
 
 	para "さっき1ぴきと"
-	line "しょうぶしたんだけど…"
+	line "勝負したんだけど…"
 
 	para "おもったよりはやくって"
 	line "びっくりしちゃったわ。"
@@ -32,7 +32,7 @@ BethDefeatedMonText:
 	done
 
 BethLostAMonText:
-	text "あ、さっきやせいの"
+	text "あ、さっき野生の"
 	line "みたの！@"
 	text_ram wStringBuffer4
 	text "。"
@@ -41,17 +41,17 @@ BethLostAMonText:
 	line "ボールがぜんぶ"
 	cont "なくなってたのよ。"
 
-	para "どうぐのチェックは"
+	para "道具のチェックは"
 	line "いつもしておかないと"
 	cont "こまっちゃうわね。"
 
-	para "あたしのしっぱいを"
+	para "あたしの失敗を"
 	line "いかしてね。"
 	done
 
 BethBattleRematchText:
-	text "しょうぶしない？"
-	line "こんどはかつわよ！"
+	text "勝負しない？"
+	line "こんどは勝つわよ！"
 
 	para "あたし、@"
 	text_ram wStringBuffer5
@@ -65,7 +65,7 @@ BethHangUpText:
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "またこんどしょうぶよ！"
+	text "またこんど勝負よ！"
 	line "！"
 	done
 
@@ -73,7 +73,7 @@ BethReminderText:
 	text "あの…<PLAY_G>？"
 	line "どうしたの？"
 
-	para "やくそくわすれちゃった"
+	para "約束わすれちゃった"
 	line "のかしら？"
 
 	para "@"

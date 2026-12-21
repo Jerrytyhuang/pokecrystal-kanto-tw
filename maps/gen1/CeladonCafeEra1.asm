@@ -40,7 +40,7 @@ CeladonDinerTrashcanScript:
 CeladonDinerCookScriptText:
 	text "やあ！"
 	para "いまは"
-	line "休憩中だよ。"
+	line "きゅうけい中だよ。"
 	done
 
 CeladonDinerWomanScriptText:

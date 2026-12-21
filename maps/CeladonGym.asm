@@ -111,11 +111,11 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "エリカ：こんにちは…"
+	text "エリカ:こんにちは…"
 	line "いいお天気ですね、"
 
 	para "気持ちよくて…"
-	line "眠くなりますね…"
+	line "ねむくなりますね…"
 
 	para "私はエリカ、"
 	line "タマムシジムの"
@@ -123,10 +123,10 @@ ErikaBeforeBattleText:
 
 	para "…あら？ジョウトから"
 	line "いらっしゃったの？"
-	cont "珍しいですね…"
+	cont "めずらしいですね…"
 
 	para "あら、ごめんなさい。"
-	line "挑戦にいらしたのに"
+	line "ちょうせんにいらしたのに"
 	cont "気づきませんでした。"
 
 	para "でも、私も負けません"
@@ -134,7 +134,7 @@ ErikaBeforeBattleText:
 	done
 
 ErikaBeatenText:
-	text "エリカ：あらあ！"
+	text "エリカ:あらあ！"
 	line "負けましたわ…"
 
 	para "本当に強いですね…"
@@ -149,16 +149,16 @@ PlayerReceivedRainbowBadgeText:
 	done
 
 ErikaExplainTMText:
-	text "エリカ：楽しい"
+	text "エリカ:楽しい"
 	line "試合でしたわ。"
 
-	para "私も刺激を受けました"
+	para "私もしげきを受けました"
 	line "このわざマシンを"
 	cont "どうぞ。"
 
 	para "ギガドレインです。"
 
-	para "与えたダメージの"
+	para "あたえたダメージの"
 	line "半分を吸い取って"
 	cont "ポケモンの体力を"
 	cont "回復する技です。"
@@ -168,8 +168,8 @@ ErikaExplainTMText:
 	done
 
 ErikaAfterBattleText:
-	text "エリカ：負けるのは"
-	line "悔しいですね…"
+	text "エリカ:負けるのは"
+	line "くやしいですね…"
 
 	para "でもこんなに強い"
 	line "トレーナーがいると"
@@ -180,7 +180,7 @@ ErikaAfterBattleText:
 
 LassMichelleSeenText:
 	text "女の子だけのジムは"
-	line "珍しいですか？"
+	line "めずらしいですか？"
 	done
 
 LassMichelleBeatenText:
@@ -194,7 +194,7 @@ LassMichelleAfterBattleText:
 
 PicnickerTanyaSeenText:
 	text "あら、勝負ですか？"
-	line "ちょっと怖いけど"
+	line "ちょっとこわいけど"
 	cont "いいですよ！"
 	done
 
@@ -233,7 +233,7 @@ TwinsJoAndZoe1BeatenText:
 	done
 
 TwinsJoAndZoe1AfterBattleText:
-	text "エリカ様が仇を"
+	text "エリカ様があだを"
 	line "討ってくださるわ！"
 	done
 

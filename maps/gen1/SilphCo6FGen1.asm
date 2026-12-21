@@ -99,7 +99,7 @@ SilphCo6FG1Door1Script:
 
 TrainerSilphCo6FG1ASeenText:
 	text "おれはロケット四兄弟"
-	line "のひとりだ！"
+	line "の一人だ！"
 	done
 
 TrainerSilphCo6FG1ABeatenText:
@@ -110,11 +110,11 @@ TrainerSilphCo6FG1ABeatenText:
 TrainerSilphCo6FG1AAfterText:
 	text "かまわん！"
 	line "兄貴たちがきっと"
-	cont "仇を取ってくれる！"
+	cont "あだを取ってくれる！"
 	done
 
 TrainerSilphCo6FG1BSeenText:
-	text "あの憎たらしい"
+	text "あのにくたらしい"
 	line "社長め！"
 	para "おれをチクシ支店へ"
 	line "飛ばそうとしたんだ！"
@@ -147,14 +147,14 @@ TrainerSilphCo6FG1CAfterText:
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptText:
-	text "ロケット団が押し入り"
+	text "ロケット団がおしいり"
 	line "このビルを"
-	cont "占領したんだ！"
+	cont "せんりょうしたんだ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptAfterText:
 	text "よし、"
-	line "仕事に戻るぞ！"
+	line "仕事にもどるぞ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptText:
@@ -163,34 +163,34 @@ SilphCo6FG1SilphWorkerM2ScriptText:
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptAfterText:
-	text "わたし達婚約したの！"
+	text "わたし達こんやくしたの！"
 	line "うふふっ！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptText:
-	text "彼を見てよ！"
-	line "ほんとに怖がりなの！"
+	text "かれを見てよ！"
+	line "ほんとにこわがりなの！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptAfterText:
 	text "かわいそうだから"
-	line "私がお嫁さんに"
+	line "私がおよめさんに"
 	cont "なってあげるの！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptText:
 	text "ロケット団はポケモン"
-	line "で世界征服を"
-	cont "企んでるんだ！"
+	line "で世界せいふくを"
+	cont "たくらんでるんだ！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptAfterText:
 	text "きみのおかげで"
-	line "ロケット団が逃げたよ"
+	line "ロケット団がにげたよ"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptText:
-	text "奴らの狙いはきっと"
+	text "やつらのねらいはきっと"
 	line "シルフ社の"
 	cont "ポケモン製品だな。"
 	done
@@ -204,7 +204,7 @@ SilphCo6FG1SilphWorkerM3ScriptAfterText:
 SilphCo6FG1CardKeyText:
 	text "ビンゴ！"
 	para "カードキーで"
-	line "扉が開いた！"
+	line "とびらが開いた！"
 	done
 
 SilphCo6FG1NeedCardKeyText:

@@ -562,27 +562,27 @@ RocketBaseExecutiveFHoldItText:
 	done
 
 RocketBaseBossFThrashText:
-	text "こんなこどもに"
+	text "こんな子供に"
 	line "うろつかれては"
 
 	para "ロケット団の"
-	line "プライドにかかわる。"
+	line "プライドにか変わる。"
 
 	para "どんなにつよくても"
-	line "ふたりあいてでは"
+	line "二人相手では"
 	cont "かてっこないぞ。"
 
-	para "わるいな、ぼうず。"
+	para "悪いな、ぼうず。"
 	line "かくごしな！"
 	done
 
 RocketBaseLanceShareFunText:
-	text "おい！ひとりじめするな"
+	text "おい！一人じめするな"
 	line "おれにもたのしませろ！"
 	done
 
 RocketBaseBossDontMeddleText:
-	text "なに？なかまが"
+	text "なに？仲間が"
 	line "いたのか？"
 
 	para "ほこりはないのか"
@@ -596,7 +596,7 @@ RocketBaseBossDontMeddleText:
 	done
 
 RocketBaseBossWinText:
-	text "ちっ、つよいな。"
+	text "ちっ、強いな。"
 
 	para "おしいことだ。"
 
@@ -612,7 +612,7 @@ RocketBaseBossRetreatText:
 
 	para "だがかまわん。"
 	line "でんぱのじっけんは"
-	cont "だいせいこうだ。"
+	cont "だい成功だ。"
 
 	para "ここがどうなろうと"
 	line "しったことか。"
@@ -630,7 +630,7 @@ RocketBaseBossRetreatText:
 	done
 
 RocketBaseLancePostBattleText:
-	text "ワタル：かたづいたな。"
+	text "ワタル:かたづいたな。"
 	line "ここのロケット団は"
 	cont "ぜんぶたおしたぞ。"
 
@@ -641,7 +641,7 @@ RocketBaseLancePostBattleText:
 
 RocketBaseLancePowerOffText:
 	text "すまない、<PLAY_G>。"
-	line "きみがつよかったから"
+	line "きみがつよかっ宝"
 
 	para "うしろでみていた"
 	line "だけなんだ。"
@@ -674,11 +674,11 @@ RockerBaseLanceElectrodeFaintText:
 	done
 
 RocketBaseLancesSideText:
-	text "ワタル：ここはまかせろ"
+	text "ワタル:ここはまかせろ"
 	done
 
 RocketBaseLanceElectrodeDoneText:
-	text "ワタル：やっとでんぱが"
+	text "ワタル:やっとでんぱが"
 	line "とまったな。"
 
 	para "いかりのみずうみも"
@@ -734,17 +734,17 @@ RocketBaseLanceMonMasterText:
 	done
 
 LanceHealsText1:
-	text "ワタル：大丈夫か？"
+	text "ワタル:大事ょうぶか？"
 
 	para "ポケモンが傷ついて"
 	line "つかれているな。"
 
 	para "ほれ、わしのくすりを"
-	line "つかってくれ。"
+	line "使ってくれ。"
 	done
 
 LanceHealsText2:
-	text "ワタル：<PLAY_G>、"
+	text "ワタル:<PLAY_G>、"
 	line "ポケモンのために"
 	cont "いっしょにがんばろう。"
 	done
@@ -776,7 +776,7 @@ GruntM18SeenText:
 	done
 
 GruntM18BeatenText:
-	text "まけるとおもったよ…"
+	text "負けるとおもったよ…"
 	done
 
 GruntM18AfterBattleText:
@@ -804,8 +804,8 @@ GruntM19AfterBattleText:
 	text "パスワードはボスしか"
 	line "しらないぞ。"
 
-	para "ボスのばしょ？しらん。"
-	line "じぶんでさがしな。"
+	para "ボスの場所？しらん。"
+	line "自分でさがしな。"
 	done
 
 RocketBaseDoorNoPasswordText:

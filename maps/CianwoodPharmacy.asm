@@ -66,7 +66,7 @@ PharmacistDescribeSecretpotionText:
 	line "効き目が強すぎる。"
 
 	para "いざというときにしか"
-	line "渡さないのじゃ。"
+	line "わたさないのじゃ。"
 	done
 
 CianwoodPharmacy_MapEvents:

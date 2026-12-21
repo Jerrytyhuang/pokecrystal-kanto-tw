@@ -78,7 +78,7 @@ SSAnne2FG1WaiterScript:
 
 SSAnne2FG1WaiterScriptText:
 	text "この船はトレーナー"
-	line "専用の豪華客船"
+	line "専用のごうか客船"
 	cont "なんだよ！"
 	para "寄港するたびに"
 	line "トレーナーを招いて"
@@ -109,8 +109,8 @@ SSAnne2FG1RivalWinText:
 
 SSAnne2FG1RivalLossText:
 	text "<PLAYER>！どうした"
-	line "，"
-	cont "船酔いでもしたか？"
+	line "、"
+	cont "ふなよいでもしたか？"
 	para "しっかりしろよな！"
 	prompt
 
@@ -119,7 +119,7 @@ SSAnne2FG1RivalCutText:
 	line "居合切りの達人が"
 	cont "いるって聞いたんだ。"
 	para "行ってみたらただの"
-	line "船酔いじじいだった！"
+	line "ふなよいじじいだった！"
 	para "でもいあいぎり自体は"
 	line "すごく便利だぜ！"
 	para "お前も行ってみろよ！"

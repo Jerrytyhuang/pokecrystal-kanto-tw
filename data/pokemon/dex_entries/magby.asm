@@ -1,7 +1,7 @@
 	db "ひだね@" ; species name
 	dw 7, 214 ; height (dm), weight (hg)
 
-	db   "うまれつきくちから"
+	db   "うまれつきく力"
 	next "600どのほのおを"
 	next "はきだしている。"
 

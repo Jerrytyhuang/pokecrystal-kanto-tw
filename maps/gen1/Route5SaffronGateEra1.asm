@@ -94,7 +94,7 @@ Route5GateG1ThanksText:
 	done
 
 Route5GateG1ThirstyText:
-	text "俺は見張り中だ。"
+	text "おれは見張り中だ。"
 	para "だが のどが かわいた！"
 	para "おい まてよ"
 	line "このみちは"

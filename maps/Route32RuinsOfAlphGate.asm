@@ -25,7 +25,7 @@ Route32RuinsOfAlphGateOfficerText:
 	done
 
 Route32RuinsOfAlphGatePokefanMText:
-	text "いせき けんきゅう？"
+	text "いせき 研究？"
 	para "みらいの かがくしゃ"
 	line "みたい だね。"
 	done

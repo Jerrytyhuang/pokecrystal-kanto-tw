@@ -238,9 +238,9 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "ケーシィ     {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
-	db "カラカラ     {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
-	db "ソーナンス   {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
+	db "ケーシィ {d:GOLDENRODGAMECORNER_ABRA_COINS}@"
+	db "カラカラ {d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
+	db "ソーナンス {d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
 	db "やめる@"
 
 GoldenrodGameCornerPharmacistScript:
@@ -322,7 +322,7 @@ GoldenrodGameCornerCardFlipMachineScript:
 GoldenrodGameCornerPrizeVendorIntroText:
 	text "いらっしゃいませ！"
 	para "こちらでコインを"
-	line "景品と交換します"
+	line "景品と効果んします"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
@@ -367,7 +367,7 @@ if DEF(_CRYSTAL_AU)
 	done
 else
 	text "このスロットで"
-	line "ずっとあそんでるんだ。"
+	line "ずっと遊んでるんだ。"
 
 	para "ほかのよりあたりやすい"
 	line "きがするんだよね。"
@@ -377,7 +377,7 @@ endc
 GoldenrodGameCornerPokefanM1Text:
 if DEF(_CRYSTAL_AU)
 	text "タマムシのとは"
-	line "だいが一緒じゃないね"
+	line "だいがいっしょじゃないね"
 	done
 else
 	text "この新しいスロットが"
@@ -417,7 +417,7 @@ else
 endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "かつまではぜったいに"
+	text "勝つまではぜったいに"
 	line "あきらめないぞ！"
 	done
 
@@ -425,7 +425,7 @@ GoldenrodGameCornerGentlemanText:
 	text "ポケモンにふぶきを"
 	line "おぼえさせたんだ。"
 	para "コインためるのは大変"
-	line "だが甲斐があったぜ！"
+	line "だがかいがあったぜ！"
 	done
 
 GoldenrodGameCornerPokefanM2Text:

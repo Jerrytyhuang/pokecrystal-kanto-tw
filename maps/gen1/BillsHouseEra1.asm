@@ -111,7 +111,7 @@ BillsHouseG1PCText:
 	done
 
 BillsHouseG1ThankYouText:
-	text "マサキ：やったー！"
+	text "マサキ:やったー！"
 	para "ありがとう あいぼう！"
 	line "おれい するぜ！"
 	para "ぼくの ポケモン"

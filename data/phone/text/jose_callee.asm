@@ -62,7 +62,7 @@ JoseGenericText:
 	para "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "げんきすぎてこまるよ。"
+	line "元気すぎてこまるよ。"
 
 	para "いちどとびだすと"
 	line "なかなかかえって"

@@ -554,7 +554,7 @@ HideoutB2FSpinMove36:
 TrainerHideoutB2FRocketSeenText:
 	text "ボスが言うには"
 	line "シルフスコープがあれば"
-	cont "幽霊が見えるそうだ！"
+	cont "ゆうれいが見えるそうだ！"
 	done
 
 TrainerHideoutB2FRocketBeatenText:

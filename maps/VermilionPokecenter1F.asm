@@ -36,15 +36,15 @@ VermilionPokecenter1FBugCatcherScript:
 
 VermilionPokecenter1FFishingGuruText:
 	text "ディグダの穴の前で"
-	line "ポケモンが寝てるよ。"
+	line "ポケモンがねてるよ。"
 
-	para "捕まえるチャンスだが"
+	para "つかまえるチャンスだが"
 	line "どうやって起こそう？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
 	text "前ディグダの穴の前に"
-	line "寝てるポケモンがいた"
+	line "ねてるポケモンがいた"
 
 	para "もういなくなった"
 	line "みたいだね。"

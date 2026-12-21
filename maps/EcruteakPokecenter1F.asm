@@ -109,12 +109,12 @@ EcruteakPokecenter1F_BillText2:
 	text "タイムカプセルの"
 	line "調整がおわったよ。"
 
-	para "ポケモンこうかんは"
+	para "ポケモン効果んは"
 	line "しってるよね？"
 
 	para "タイムカプセルなら"
-	line "かこのせかいと"
-	cont "こうかんできるんだ。"
+	line "かこの世界と"
+	cont "効果んできるんだ。"
 
 	para "でもかこになかった"
 	line "ものは送れないんだ。"
@@ -127,17 +127,17 @@ EcruteakPokecenter1F_BillText2:
 	para "だからかこにないものは"
 	line "はずしておいてね。"
 
-	para "つまり新しくみつけた"
+	para "つまり新しく見つけた"
 	line "ポケモンやわざは"
 	cont "タイムカプセルには"
 	cont "いれられないんだ。"
 
-	para "しんぱいしないで。"
+	para "心配しないで。"
 	line "調整はおわったよ。"
 
-	para "あしたからかくちの"
+	para "明日からかくちの"
 	line "ポケモンセンターで"
-	cont "つかえるようになるよ。"
+	cont "つ変えるようになるよ。"
 
 	para "コガネのかぞくのもとへ"
 	line "いそいでかえらなきゃ。"
@@ -154,11 +154,11 @@ EcruteakPokecenter1FPokefanMText:
 	done
 
 EcruteakPokecenter1FPokefanMTextMobile:
-	text "もっといろんなひとと"
+	text "もっといろんな人と"
 	line "たたかいたいだろ？"
 
 	para "トレーナーがあつまる"
-	line "ばしょがあるらしいぞ。"
+	line "場所があるらしいぞ。"
 
 	para "どこかって？"
 

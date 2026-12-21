@@ -64,7 +64,7 @@ TrainerSSAnneB1FG1SailorASeenText:
 
 TrainerSSAnneB1FG1SailorABeatenText:
 	text "そのとおりだ！"
-	line "いいしょうぶ だぞ！"
+	line "いい勝負 だぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorAAfterText:
@@ -104,7 +104,7 @@ TrainerSSAnneB1FG1SailorCAfterText:
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
-	text "げんきな こぞうは"
+	text "元気な こぞうは"
 	line "すきだぜ！"
 	cont "！"
 	done
@@ -154,7 +154,7 @@ TrainerSSAnneB1FG1FisherAfterText:
 
 SSAnneB1FG1SuperNerdScriptText:
 	text "あいぼうの ゴーリキー"
-	line "ちからが つよいんだ！"
+	line "力が 強いんだ！"
 	para "かいりきで おおきな"
 	line "いわも おせるぞ！"
 	done

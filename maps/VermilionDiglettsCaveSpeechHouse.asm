@@ -11,7 +11,7 @@ VermilionDiglettsCaveSpeechHouseGentlemanScript:
 
 VermilionDiglettsCaveSpeechHouseGentlemanText:
 	text "ディグダが何年も"
-	line "かけて掘った穴だ。"
+	line "かけてほった穴だ。"
 
 	para "遠くの街まで続いて"
 	line "いるそうだよ。"

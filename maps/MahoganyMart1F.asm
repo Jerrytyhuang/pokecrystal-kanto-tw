@@ -166,7 +166,7 @@ MahoganyMart1FRageCandyBarText: ; unreferenced
 
 MahoganyMart1FPharmacistText_LanceEntered:
 	text "うわあ……"
-	line "ひみつのかいだんが"
+	line "秘密のかいだんが"
 	cont "みつかった……"
 	done
 
@@ -197,7 +197,7 @@ MahoganyMart1FLanceRadioText:
 
 	para "やっぱりあの"
 	line "あやしいでんぱは"
-	cont "ここからだったか。"
+	cont "ここ体ったか。"
 	done
 
 MahoganyMart1FLanceStairsText:

@@ -20,7 +20,7 @@ CinnabarLabG1TestingRoomSign:
 
 CinnabarLabG1FishingGuruScriptText:
 	text "ここでは ポケモンを"
-	line "くわしく けんきゅう"
+	line "くわしく 研究"
 	cont "しています。"
 	para "めずらしい ポケモンを"
 	line "しらべてほしいと"

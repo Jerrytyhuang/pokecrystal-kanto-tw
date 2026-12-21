@@ -38,7 +38,7 @@ TrainerPokemonTower3FG1ABeatenText:
 
 TrainerPokemonTower3FG1AAfterText:
 	text "シルバースコープなら"
-	line "幽霊の正体が"
+	line "ゆうれいの正体が"
 	cont "はっきりわかるよ。"
 	done
 
@@ -59,12 +59,12 @@ TrainerPokemonTower3FG1BAfterText:
 
 TrainerPokemonTower3FG1CSeenText:
 	text "退散せよ！"
-	line "悪霊め！"
+	line "あくりょうめ！"
 	done
 
 TrainerPokemonTower3FG1CBeatenText:
 	text "ふうっ！"
-	line "悪霊は去ったわ！"
+	line "あくりょうは去ったわ！"
 	done
 
 TrainerPokemonTower3FG1CAfterText:

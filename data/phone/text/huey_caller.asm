@@ -1,5 +1,5 @@
 HueyBattleRematchText:
-	text "おい、しょうぶを"
+	text "おい、勝負を"
 	line "もうしこむぜ！"
 
 	para "こんどはまえみたいには"
@@ -17,17 +17,17 @@ HueyHangUpText:
 	done
 
 HueyWeHaveToBattleAgainSometimeText:
-	text "またこんどしょうぶ"
+	text "またこんど勝負"
 	line "しようぜ。"
 
-	para "きみにかつまで"
+	para "きみに勝つまで"
 	line "なんどでもいどんで"
 	cont "やるからな！"
 	done
 
 HueyReminderText:
-	text "おい、しょうぶの"
-	line "やくそくわすれてないな"
+	text "おい、勝負の"
+	line "約束わすれてないな"
 
 	para "@"
 	text_ram wStringBuffer5

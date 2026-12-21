@@ -380,22 +380,22 @@ NewBarkTownWelcomeText:
 	para "おめでとう！"
 	line "ジョウト地方への"
 	cont "第一歩だね！"
-	para "僕がウツギ博士だよ。"
+	para "ぼくがウツギ博士だよ。"
 	line "オーキド博士から"
-	cont "連絡をもらって"
+	cont "れんらくをもらって"
 	cont "ずっと待っていたよ。"
-	para "さあ、まずは僕の"
+	para "さあ、まずはぼくの"
 	line "研究所へ入ろう！"
 	done
 
 NewBarkTownJohtoCardText:
 	text "<PLAYER>のカードが"
 	line "ジョウト仕様に"
-	cont "切り替わった！"
+	cont "きりかわった！"
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "鍵が掛かっている。"
+	text "かぎがかかっている。"
 	para "クリスは旅に"
 	line "出ているみたいだ。"
 	done
@@ -439,7 +439,7 @@ Text_TellMomIfLeaving:
 
 Text_CallMomOnGear:
 	text "ポケギアでウツギ博士"
-	line "に電話して近況を"
+	line "に電話してきん今日を"
 	cont "教えてあげてね。"
 	done
 
@@ -463,7 +463,7 @@ NewBarkTownRivalText2:
 
 NewBarkTownSignText:
 	text "ワカバタウン"
-	para "始まりの風が吹く"
+	para "始まりの風がふく"
 	line "静かな町"
 	done
 

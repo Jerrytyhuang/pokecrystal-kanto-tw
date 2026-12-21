@@ -276,19 +276,19 @@ DayToTextScript:
 	getstring STRING_BUFFER_3, .SaturdayText
 	end
 .SundayText:
-	db "日曜日@"
+	db "SUNDAY@"
 .MondayText:
-	db "月曜日@"
+	db "MONDAY@"
 .TuesdayText:
-	db "火曜日@"
+	db "TUESDAY@"
 .WednesdayText:
-	db "水曜日@"
+	db "WEDNESDAY@"
 .ThursdayText:
-	db "木曜日@"
+	db "THURSDAY@"
 .FridayText:
-	db "金曜日@"
+	db "FRIDAY@"
 .SaturdayText:
-	db "土曜日@"
+	db "SATURDAY@"
 
 GoldenrodRocketsScript:
 	clearevent EVENT_GOLDENROD_CITY_ROCKET_TAKEOVER

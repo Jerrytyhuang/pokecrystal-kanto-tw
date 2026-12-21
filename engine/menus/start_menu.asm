@@ -186,7 +186,7 @@ StartMenu::
 	dw StartMenu_Pokegear, .PokegearString, .PokegearDesc
 	dw StartMenu_Quit,     .QuitString,     .QuitDesc
 
-.PokedexString:  db "図鑑@"
+.PokedexString:  db "ポケモンずかん@"
 .PartyString:    db "ポケモン@"
 .PackString:     db "バッグ@"
 .StatusString:   db "<PLAYER>@"
@@ -197,40 +197,40 @@ StartMenu::
 .QuitString:     db "やめる@"
 
 .PokedexDesc:
-	db   "ポケモン"
-	next "図鑑@"
+	db   "ポケモンの"
+	next "データべース@"
 
 .PartyDesc:
-	db   "手持ちの"
+	db   "てもちの ポケモンの"
 	next "状態@"
 
 .PackDesc:
-	db   "いろんな道具"
-	next "が入っている@"
+	db   "道具を"
+	next "使う 見る@"
 
 .PokegearDesc:
 	db   "トレーナーの"
-	next "大切なギア@"
+	next "べんりグッズ@"
 
 .StatusDesc:
 	db   "自分の"
-	next "状態を見る@"
+	next "状態@"
 
 .SaveDesc:
-	db   "ここまでの"
-	next "記録を書く@"
+	db   "これまでの 記録を"
+	next "のこす@"
 
 .OptionDesc:
-	db   "いろんな"
-	next "設定を変える@"
+	db   "ゲームの 設定を"
+	next "変える@"
 
 .ExitDesc:
-	db   "このメニュー"
-	next "をとじる@"
+	db   "この メニューを"
+	next "とじる@"
 
 .QuitDesc:
-	db   "やめて"
-	next "採点する。@"
+	db   "キューユーアイティー エーエヌディー"
+	next "ビーイー ジェイユーディージーイーディー.@"
 
 .OpenMenu:
 	ld a, [wMenuSelection]

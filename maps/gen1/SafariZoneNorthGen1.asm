@@ -25,11 +25,11 @@ SafariNorthG1TrainerTips3:
 	jumptext SafariNorthG1TrainerTips3Text
 
 SafariNorthG1RestHouseSignText:
-	text "休憩ハウス"
+	text "きゅうけいハウス"
 	done
 
 SafariNorthG1TrainerTips1Text:
-	text "お尋ねもの"
+	text "おたずねもの"
 	para "園長が落とした"
 	line "金の入れ歯を探して！"
 	para "園長より"
@@ -42,13 +42,13 @@ SafariNorthG1SignText:
 SafariNorthG1TrainerTips2Text:
 	text "トレーナーへの助言"
 	para "ポケモンは草むらに"
-	line "隠れているぞ！"
+	line "かくれているぞ！"
 	done
 
 SafariNorthG1TrainerTips3Text:
 	text "トレーナーへの助言"
 	para "秘密ハウスを見つけて"
-	line "無料で秘伝マシンを"
+	line "無料でひでんマシンを"
 	cont "もらおう！"
 	done
 SafariZoneNorthGen1_MapEvents:

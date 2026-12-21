@@ -37,7 +37,7 @@ Route16FlyHouseG1FearowScriptText:
 	done
 
 Route16FlyHouseG1SecretText:
-	text "あら、ひみつきちを"
+	text "あら、秘密きちを"
 	line "みつけちゃったのね！"
 	para "私が ここにいること"
 	line "ないしょに してね。"

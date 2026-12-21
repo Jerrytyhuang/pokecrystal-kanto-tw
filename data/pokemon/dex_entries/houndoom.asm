@@ -1,7 +1,7 @@
 	db "ダーク@" ; species name
 	dw 14, 350 ; height (dm), weight (hg)
 
-	db   "くちからはきだす"
+	db   "く力はきだす"
 	next "はなをつくにおいの"
 	next "はげしいほのおは"
 

@@ -101,7 +101,7 @@ CeruleanMelanieG1BulbasaurText:
 	done
 
 CeruleanMelanieG1OddishText:
-	text "ナゾノクサ「ゾノ〜」"
+	text "ナゾノクサ「ゾノー」"
 	done
 
 CeruleanMelanieG1SandshrewText:

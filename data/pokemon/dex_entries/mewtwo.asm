@@ -2,7 +2,7 @@
 	dw 20, 1220 ; height (dm), weight (hg)
 
 	db   "だれも知らない深い"
-	next "洞窟で静かに眠る"
+	next "どうくつで静かにねむる"
 	next "といわれている。"
 
 	page "戦うために人間が"

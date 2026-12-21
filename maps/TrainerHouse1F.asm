@@ -37,12 +37,12 @@ TrainerHouseIllegibleBook:
 TrainerHouse1FReceptionistText:
 	text "トレーナーハウスへ"
 	line "ようこそ！トキワで"
-	cont "一番人気の施設です。"
+	cont "一番人気のしせつです。"
 
 	para "トレーナーの方のみ"
 	line "入場できます。"
 
-	para "地下で腕利きの相手と"
+	para "地下でうでききの相手と"
 	line "練習試合ができますよ"
 	cont "。"
 	done
@@ -53,7 +53,7 @@ TrainerHouse1FCooltrainerMText:
 
 	para "多くのトレーナーが"
 	line "高原へ行く前にここを"
-	cont "通るため、この施設が"
+	cont "通るため、このしせつが"
 	cont "建てられました。"
 	done
 
@@ -80,14 +80,14 @@ TrainerHouse1FYoungsterText:
 TrainerHouse1FGentlemanText:
 	text "ふう……バトルの"
 	line "合間にちょっと"
-	cont "休憩中なんだ。"
+	cont "きゅうけい中なんだ。"
 	done
 
 TrainerHouseSign1Text:
 	text "地下のバトル場で"
 	line "練習試合ができるぞ。"
 
-	para "腕に自信のある者は"
+	para "うでに自信のある者は"
 	line "ぜひ参加してくれ。"
 	done
 
@@ -95,7 +95,7 @@ TrainerHouseSign2Text:
 	text "練習試合にルールは"
 	line "一切なし。"
 
-	para "野生の戦いの如く"
+	para "野生の戦いのごとく"
 	line "何でもありだぜ！"
 	done
 
@@ -103,7 +103,7 @@ TrainerHouseIllegibleText:
 	text "……なんだこれ？"
 	line "戦術メモかな？"
 
-	para "イワークが這った"
+	para "イワークがはった"
 	line "みたいな字だな……"
 
 	para "さっぱり読めや"

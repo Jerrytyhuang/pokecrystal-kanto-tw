@@ -222,7 +222,7 @@ BurnedTowerRival_BeforeText:
 
 	para "こんなボロい所に"
 	line "わざわざ来たのに"
-	cont "無駄足だったぜ！"
+	cont "むだあしだったぜ！"
 
 	para "全部お前のせいだ！"
 	done
@@ -230,8 +230,8 @@ BurnedTowerRival_BeforeText:
 BurnedTowerRival_WinText:
 	text "…ふん！"
 
-	para "弱い奴との戦いは"
-	line "嫌いなんだ。"
+	para "弱いやつとの戦いは"
+	line "きらいなんだ。"
 
 	para "やりがいが"
 	line "まるでないしな。"
@@ -242,84 +242,84 @@ BurnedTowerRival_AfterText1:
 
 	para "どうせ出会っても"
 	line "お前には伝説を"
-	cont "捕まえられない。"
+	cont "つかまえられない。"
 	done
 
 BurnedTowerRival_LossText:
 	text "…ふん！"
 
-	para "弱い奴との戦いは"
-	line "嫌いなんだ。"
+	para "弱いやつとの戦いは"
+	line "きらいなんだ。"
 
-	para "じかんの無駄だな。"
+	para "時間のむだだな。"
 	done
 
 BurnedTowerRival_AfterText2:
 	text "ふん！"
 
 	para "穴に落ちるなんて"
-	line "バカな奴だな！"
+	line "バカなやつだな！"
 
 	para "いい気味だぜ！"
 	done
 
 BurnedTowerEthan_BeforeText:
-	text "ヒビキ：<PLAYER>！"
+	text "ヒビキ:<PLAYER>！"
 	line "ぼくも調べて"
-	cont "焼けた塔に来たんだ。"
+	cont "焼けたとうに来たんだ。"
 	para "会ったついでだ、"
 	line "ぼくに実力を"
 	cont "試させてよ！"
 	done
 
 BurnedTowerEthan_WinText:
-	text "ヒビキ：うわあ…"
+	text "ヒビキ:うわあ…"
 	line "進化しても勝てない！"
 	done
 
 BurnedTowerEthan_LossText:
-	text "ヒビキ：やったあ！"
+	text "ヒビキ:やったあ！"
 	line "ぼくも強くなったね！"
 	done
 
 BurnedTowerEthan_AfterText:
-	text "ヒビキ：君と戦うと"
+	text "ヒビキ:きみと戦うと"
 	line "いつも燃えるよ！"
-	para "あっ、待って——"
-	line "足元が揺れてない？"
+	para "あっ、待ってーー"
+	line "足元がゆれてない？"
 	done
 
 BurnedTower1FEusineIntroText:
-	text "ミナキ：ぼくは"
+	text "ミナキ:ぼくは"
 	line "ミナキという者だ。"
 
 	para "スイクンという"
 	line "ポケモンを追っている"
 
-	para "君は……？"
+	para "きみは……？"
 
 	para "<PLAYER>か！"
 	line "よろしくな！"
 
 	para "スイクンがこの"
-	line "焼けた塔にいると"
+	line "焼けたとうにいると"
 	cont "聞いて来たんだ。"
 
 	para "だが一体どこに"
-	line "隠れているんだろう？"
+	line "かくれているんだろう？"
 	done
 
 BurnedTower1FEusineText:
-	text "ミナキ：スイクンが"
-	line "この焼けた塔に"
+	text "ミナキ:スイクンが"
+	line "この焼けたとうに"
 	cont "いると聞いたんだ。"
 
 	para "だが一体どこに"
-	line "隠れているんだろう？"
+	line "かくれているんだろう？"
 	done
 
 BurnedTower1FMortyText:
-	text "マツバ：エンジュの"
+	text "マツバ:エンジュの"
 	line "リーダーとして"
 	cont "伝説を研究してる。"
 
@@ -327,7 +327,7 @@ BurnedTower1FMortyText:
 	line "ライコウの伝説だ。"
 
 	para "ミナキが来たので"
-	line "一緒にこの塔を"
+	line "いっしょにこのとうを"
 	cont "調べてるんだよ。"
 	done
 

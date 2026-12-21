@@ -140,12 +140,12 @@ ForgetMove:
 	ld b, NUM_MOVES * 2
 	ld c, MOVE_NAME_LENGTH
 	call Textbox
-	hlcoord 5 + 2, 2 + 1 ; Kanto TW: 2-row glyphs, the 4th move must stay above the bottom border
+	hlcoord 5 + 2, 2 + 2
 	ld a, SCREEN_WIDTH * 2
 	ld [wListMovesLineSpacing], a
 	predef ListMoves
 	; w2DMenuData
-	ld a, $3
+	ld a, $4
 	ld [w2DMenuCursorInitY], a
 	ld a, $6
 	ld [w2DMenuCursorInitX], a

@@ -124,7 +124,7 @@ TrainerRoute19G1DAfterText:
 
 TrainerRoute19G1ESeenText:
 	text "もぐってポケモンを"
-	line "捕まえようとしたけど"
+	line "つかまえようとしたけど"
 	cont "ダメだったよ！"
 	done
 
@@ -134,7 +134,7 @@ TrainerRoute19G1EBeatenText:
 
 TrainerRoute19G1EAfterText:
 	text "海のポケモンは"
-	line "釣りで狙うんだな！"
+	line "つりでねらうんだな！"
 	done
 
 TrainerRoute19G1FSeenText:
@@ -201,7 +201,7 @@ TrainerRoute19G1IAfterText:
 
 TrainerRoute19G1JSeenText:
 	text "ここまで泳いだけど"
-	line "もう疲れたよ。"
+	line "もうつかれたよ。"
 	done
 
 TrainerRoute19G1JBeatenText:

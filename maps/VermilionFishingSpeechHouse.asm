@@ -16,15 +16,15 @@ FishingDudesHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 FishingDudeText:
-	text "オレはつりきょうだいの"
+	text "オレはつり今日だいの"
 
-	para "いちばんうえのあにさ。"
+	para "一番うえのあにさ。"
 	line "いかりのみずうみの"
 
 	para "つりめいじんにあったか"
-	line "せかいいちおおきな"
+	line "世界いちおおきな"
 
-	para "コイキングをみるのが"
+	para "コイキングを見るのが"
 	line "かれのゆめなんだ。"
 
 	para "つりあげたら"
@@ -32,8 +32,8 @@ FishingDudeText:
 	done
 
 FishingDudesHousePhotoText:
-	text "つりをしているひとの"
-	line "しゃしんだ……"
+	text "つりをしている人の"
+	line "写真だ……"
 
 	para "たのしそうにみえる。"
 	done

@@ -25,7 +25,7 @@ VioletNicknameSpeechHouseBirdScript:
 
 VioletNicknameSpeechHouseTeacherText:
 	text "すきなたべものの"
-	line "なまえをつけるのよ。"
+	line "名前をつけるのよ。"
 	para "あ、ポケモンの"
 	line "ニックネームの"
 	cont "はなしよ。"

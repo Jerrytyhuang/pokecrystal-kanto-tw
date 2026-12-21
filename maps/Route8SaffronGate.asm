@@ -13,7 +13,7 @@ Route8SaffronGateOfficerText:
 	text "シオンタウンにいった"
 
 	para "ことはあるかい？"
-	line "高いラジオ塔があるよ。"
+	line "高いラジオとうがあるよ。"
 	done
 
 Route8SaffronGate_MapEvents:

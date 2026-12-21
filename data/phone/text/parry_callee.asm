@@ -60,11 +60,11 @@ ParryGreetNiteText:
 
 ParryGenericText:
 	text "ポケモンは"
-	line "げんきか？"
+	line "元気か？"
 
 	para "わしと @"
 	text_ram wStringBuffer4
 	text_start
-	line "は げんき いっぱい"
+	line "は 元気 いっぱい"
 	cont "だぞ！ ハハハ！"
 	done

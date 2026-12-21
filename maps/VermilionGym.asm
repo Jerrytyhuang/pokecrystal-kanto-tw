@@ -107,10 +107,10 @@ LtSurgeIntroText:
 	line "ベイビー！"
 
 	para "おれに いどむとは"
-	line "いい どきょうじゃ"
+	line "いい ど今日じゃ"
 	cont "ねえか！"
 
-	para "でんき ポケモンなら"
+	para "電気 ポケモンなら"
 	line "おれが ナンバー1 だ！"
 
 	para "せんじょうでも"
@@ -122,7 +122,7 @@ LtSurgeIntroText:
 
 LtSurgeWinLossText:
 	text "マチス「うおーー！"
-	line "つよいじゃ ねえか！"
+	line "強いじゃ ねえか！"
 
 	para "よし！ オレンジバッジ"
 	line "おまえの ものだ！"
@@ -130,7 +130,7 @@ LtSurgeWinLossText:
 
 ReceivedThunderBadgeText:
 	text "<PLAYER>は"
-	line "オレンジバッジGET！"
+	line "オレンジバッジジーイーティー！"
 	done
 
 LtSurgeThunderBadgeText:
@@ -170,8 +170,8 @@ GentlemanGregoryAfterBattleText:
 
 GuitaristVincentSeenText:
 	text "マチスは おれの"
-	line "でんき ポケモンの"
-	cont "ちからを みとめたんだ"
+	line "電気 ポケモンの"
+	cont "力を みとめたんだ"
 
 	para "おれに かてると"
 	line "おもってる のか？"
@@ -179,7 +179,7 @@ GuitaristVincentSeenText:
 
 GuitaristVincentBeatenText:
 	text "うおお、しびれる"
-	line "しょうぶ だったぜ！"
+	line "勝負 だったぜ！"
 	done
 
 GuitaristVincentAfterBattleText:
@@ -200,7 +200,7 @@ JugglerHortonBeatenText:
 
 JugglerHortonAfterBattleText:
 	text "ゆだん するなよ…"
-	line "マチスは つよいぜ。"
+	line "マチスは 強いぜ。"
 	done
 
 VermilionGymGuideText:
@@ -220,7 +220,7 @@ VermilionGymGuideText:
 
 VermilionGymGuideWinText:
 	text "ふう！ あつい"
-	line "しょうぶ だったな！"
+	line "勝負 だったな！"
 
 	para "ドキドキ したぜ。"
 	done

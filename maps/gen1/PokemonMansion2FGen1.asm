@@ -82,7 +82,7 @@ TrainerPokemonMansion2FG1ASeenText:
 
 TrainerPokemonMansion2FG1ABeatenText:
 	text "そんなあ！"
-	line "オレの おたからが！"
+	line "オレの お宝が！"
 	done
 
 TrainerPokemonMansion2FG1AAfterText:
@@ -92,22 +92,22 @@ TrainerPokemonMansion2FG1AAfterText:
 	done
 
 PokemonMansion2FG1Diary1ScriptText:
-	text "にっき：7がつ 5か"
+	text "にっき:7がつ 5か"
 	line "みなみアメリカ ギアナ"
 	para "ジャングルの おくちで"
-	line "あたらしい ポケモンを"
-	cont "はっけん した。"
+	line "新しい ポケモンを"
+	cont "発見 した。"
 	done
 
 PokemonMansion2FG1Diary2ScriptText:
-	text "にっき：7がつ 10か"
-	line "あたらしく みつけた"
+	text "にっき:7がつ 10か"
+	line "あたらしく 見つけた"
 	cont "ポケモンに ミュウと"
 	cont "なづけた。"
 	done
 
 PokemonMansion2FG1SwitchText:
-	text "ひみつの スイッチ！"
+	text "秘密の スイッチ！"
 	para "おして みますか？"
 	done
 

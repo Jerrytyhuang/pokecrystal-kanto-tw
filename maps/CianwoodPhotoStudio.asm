@@ -30,7 +30,7 @@ CianwoodPhotoStudioFishingGuruText_Question:
 	line "連れてるねえ。"
 
 	para "記念に写真を"
-	line "撮ってみないかい？"
+	line "とってみないかい？"
 	done
 
 CianwoodPhotoStudioFishingGuruText_Yes:

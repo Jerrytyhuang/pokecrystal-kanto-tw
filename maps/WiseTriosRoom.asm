@@ -134,7 +134,7 @@ WiseTriosRoomSage1Text:
 	para "スイクン、エンテイ、"
 	line "ライコウがめざめたか…"
 
-	para "でんせつはほんとうか？"
+	para "伝説は本当か？"
 	done
 
 WiseTriosRoomSage2Text:
@@ -148,31 +148,31 @@ WiseTriosRoomSage2Text:
 
 WiseTriosRoomSage3BlocksExitText:
 	text "エンジュジムのバッジを"
-	line "もつものはスズのとうに"
+	line "持つものはスズのとうに"
 	cont "はいれる。"
 
 	para "だがスイクンたちが"
-	line "めざめたからには"
+	line "めざめ宝には"
 	cont "はいるな！"
 	done
 
 WiseTriosRoomSage3Text:
 	text "われら3にんのぼんずは"
-	line "でんせつのポケモンの"
+	line "伝説のポケモンの"
 	cont "まもりてじゃ。"
 	done
 
 SageGakuSeenText:
-	text "ポケモンのこころに"
+	text "ポケモンの心に"
 	line "ふれるトレーナーが"
 	cont "あらわれるとき"
 
 	para "スズのとうでポケモンが"
 	line "ためすという。"
 
-	para "でんせつがほんとうに！"
+	para "伝説が本当に！"
 
-	para "でんせつのスイクンが"
+	para "伝説のスイクンが"
 	line "あらわれたのじゃ！"
 
 	para "おまえにしかくがあるか"
@@ -180,7 +180,7 @@ SageGakuSeenText:
 	done
 
 SageGakuBeatenText:
-	text "おもったよりつよいか？"
+	text "おもったより強いか？"
 	line "そうかもしれぬ……"
 	done
 
@@ -209,7 +209,7 @@ SageMasaBeatenText:
 	done
 
 SageMasaAfterBattleText:
-	text "むかしここには9かいの"
+	text "昔ここには9かいの"
 	line "とうが2つあった。"
 
 	para "ポケモンをめざめさせる"
@@ -242,29 +242,29 @@ SageMasaAfterBattleText:
 	done
 
 SageKojiSeenText:
-	text "おまえのちからを"
+	text "おまえの力を"
 	line "みせてみよ！"
 	done
 
 SageKojiBeatenText:
-	text "つよい！"
+	text "強い！"
 	line "なぜじゃ？"
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "おまえが……でんせつの"
+	text "おまえが……伝説の"
 	line "まつトレーナーなのか？"
 	done
 
 SageKojiAfterBattleSpeechText:
 	text "わかった……"
 
-	para "われらにはでんせつの"
-	line "ポケモンをまもる"
+	para "われらには伝説の"
+	line "ポケモンを守る"
 	cont "せきにんがある。"
 
-	para "ほんとうのちからと"
-	line "こころをもつものだけ"
+	para "本当の力と"
+	line "心を持つものだけ"
 	cont "とおすのじゃ。"
 
 	para "すすむがよい。"

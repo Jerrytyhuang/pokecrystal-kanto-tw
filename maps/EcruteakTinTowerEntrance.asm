@@ -152,7 +152,7 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 EcruteakTinTowerEntranceSageText:
 	text "エンジュバッジを"
 	line "持たない者は"
-	cont "スズの塔に入れぬ。"
+	cont "スズのとうに入れぬ。"
 
 	para "すまないが"
 	line "引き取ってくれ。"
@@ -161,7 +161,7 @@ EcruteakTinTowerEntranceSageText:
 EcruteakTinTowerEntranceSageText_GotFogBadge:
 	text "エンジュバッジを"
 	line "持たない者は"
-	cont "スズの塔に入れぬ。"
+	cont "スズのとうに入れぬ。"
 
 	para "あっ！"
 
@@ -175,13 +175,13 @@ EcruteakTinTowerEntranceSageText_NoClearBell:
 
 	para "申し訳ないが今は"
 	line "通すことができない。"
-	cont "戻ってくれ。"
+	cont "もどってくれ。"
 
-	para "……心を鎮めるもの…"
+	para "……心をしずめるもの…"
 	line "…"
 
-	para "三賢者様の言葉は"
-	line "いつも奥深い……"
+	para "三けんじゃ様の言葉は"
+	line "いつもおくぶかい……"
 	done
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
@@ -190,26 +190,26 @@ EcruteakTinTowerEntranceSageText_HearsClearBell:
 
 	para "申し訳ないが今は"
 	line "通すことができない。"
-	cont "戻ってくれ。"
+	cont "もどってくれ。"
 
 	para "…………"
 
 	para "あっ！"
 
-	para "この透明な鈴の"
+	para "このとうめいなすずの"
 	line "音色は……！"
 
 	para "なんと美しい！"
 
-	para "これほど澄んだ"
+	para "これほどすんだ"
 	line "音色は初めてだ！"
 
-	para "この鈴は持つ者の"
+	para "このすずは持つ者の"
 	line "心を映し出す。"
 
 	para "きみなら……"
 
-	para "スズの塔に入る"
+	para "スズのとうに入る"
 	line "資格があるかもしれぬ"
 
 	para "お通りください。"
@@ -220,21 +220,21 @@ EcruteakTinTowerEntranceSageText_PleaseDoGoOn:
 	done
 
 EcruteakTinTowerEntranceSageText_HeardClearBell:
-	text "この鈴は持つ者の"
+	text "このすずは持つ者の"
 	line "心を映し出す。"
 
 	para "きみなら……"
 
-	para "スズの塔に入る"
+	para "スズのとうに入る"
 	line "資格があるかもしれぬ"
 
 	para "お通りください。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "この先のスズの塔は"
+	text "この先のスズのとうは"
 	line "神聖で美しい"
-	cont "九重の塔だ。"
+	cont "九重のとうだ。"
 
 	para "見上げるだけで"
 	line "心が安らぐと"
@@ -242,21 +242,21 @@ EcruteakTinTowerEntranceWanderingSageText:
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "スズの塔が揺れた！"
+	text "スズのとうがゆれた！"
 
 	para "あのポケモンが"
-	line "戻ってきたのだ！"
+	line "もどってきたのだ！"
 	done
 
 EcruteakTinTowerEntranceGrampsText:
-	text "二つの塔……"
-	line "二匹のポケモン……"
+	text "二つのとう……"
+	line "二ひきのポケモン……"
 
-	para "だが一つの塔が焼け"
-	line "二匹は共に飛び去り"
+	para "だが一つのとうが焼け"
+	line "二ひきは共に飛び去り"
 	cont "二度と"
 
-	para "戻らなかったのだ。"
+	para "もどらなかったのだ。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:

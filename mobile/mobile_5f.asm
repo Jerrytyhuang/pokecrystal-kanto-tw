@@ -4673,12 +4673,12 @@ Function17f6b7:
 	ret
 
 MobileCommunicationErrorText:
-	db "つうしんエラー　　　ー@"
+	db "つうしんエラー ー@"
 
 String_17f6e8: ; unreferenced
 	db   "みていぎ<NO>エラーです"
 	next "プログラム<WO>"
-	next "かくにん　してください"
+	next "かくにん してください"
 	db   "@"
 
 MobileErrorCodeTable:
@@ -4834,133 +4834,114 @@ MobileErrorCodes_33: db 19
 	dw -1, MobileErrorCode_ServerErrorText
 
 MobileErrorCode_10_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_11_000_Text:
-	db "通信エラー@"
 MobileErrorCode_13_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_12_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_15_000_Text:
-	db "通信エラー@"
 MobileErrorCode_15_001_Text:
-	db "通信エラー@"
 MobileErrorCode_15_002_Text:
-	db "通信エラー@"
 MobileErrorCode_15_003_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_CommuncationErrorText:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_22_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_23_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_ServerErrorText:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_14_000_Text:
-	db "通信エラー@"
 MobileErrorCode_25_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_32_503_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_30_450_Text:
-	db "通信エラー@"
 MobileErrorCode_30_550_Text:
-	db "通信エラー@"
 MobileErrorCode_30_551_Text:
-	db "通信エラー@"
 MobileErrorCode_30_553_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_31_002_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_31_003_Text:
-	db "通信エラー@"
 MobileErrorCode_33_201_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_32_403_Text:
-	db "通信エラー@"
 MobileErrorCode_32_404_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_26_000_Text:
-	db "通信エラー@"
 MobileErrorCode_32_408_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_33_101_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_33_102_Text:
-	db "通信エラー@"
 MobileErrorCode_33_299_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_ServerConnectionFailedText:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_33_103_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_33_106_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_33_104_Text:
-	db "通信エラー@"
 MobileErrorCode_33_105_Text:
-	db "通信エラー@"
 MobileErrorCode_33_203_Text:
-	db "通信エラー@"
 MobileErrorCode_33_206_Text:
-	db "通信エラー@"
 MobileErrorCode_101_004_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_101_006_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_101_001_Text:
-	db "通信エラー@"
 MobileErrorCode_101_002_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_101_003_Text:
-	db "通信エラー@"
 MobileErrorCode_101_008_Text:
-	db "通信エラー@"
 MobileErrorCode_101_009_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_101_007_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 MobileErrorCode_101_005_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 String_17fe9a: ; unreferenced
 ; Cannot send your save data because Pokémon News is being updated.
 ; Please send your save data after loading new Pokémon News.
 	db   "ポケモンニュースが"
 	next "あたらしくなっているので"
-	next "レポートを　おくれません"
-	next "あたらしい　ポケモンニュースの"
-	next "よみこみを　さきに　してください"
+	next "レポートを おくれません"
+	next "あたらしい ポケモンニュースの"
+	next "よみこみを さきに してください"
 	db   "@"
 
 MobileErrorCode_101_000_Text:
-	db "通信エラー@"
+	db "つうしんエラー@"
 
 Function17ff23:
 	ldh a, [hJoyPressed]

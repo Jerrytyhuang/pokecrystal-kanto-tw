@@ -139,11 +139,11 @@ TrainerFightingDojoG1BAfterText:
 	text "しはんに あえば"
 	line "わかるぞ！"
 	para "オレなんか しはんに"
-	line "くらべたら こどもだ！"
+	line "くらべたら 子供だ！"
 	done
 
 TrainerFightingDojoG1CSeenText:
-	text "強いという噂だ！"
+	text "強いといううわさだ！"
 	line "みせて もらおうか！"
 	done
 
@@ -170,13 +170,13 @@ TrainerFightingDojoG1DBeatenText:
 	done
 
 TrainerFightingDojoG1DAfterText:
-	text "怖いものがあるとすれば"
+	text "こわいものがあるとすれば"
 	line "エスパーだけ だな！"
 	done
 
 TrainerFightingDojoG1ESeenText:
 	text "ふはっ！"
-	para "俺たちの道場に"
+	para "おれたちの道場に"
 	line "のりこんで きたな！"
 	done
 
@@ -196,7 +196,7 @@ FightingDojoG1MasterText:
 	para "わしがカラテ大王！"
 	line "ここの あるじ じゃ！"
 	para "わしらに いどむとは"
-	line "いいどきょう だ！"
+	line "いいど今日 だ！"
 	cont "ようしゃ せんぞ！"
 	para "うおおおっ！"
 	done
@@ -213,7 +213,7 @@ FightingDojoG1GiveMonText:
 	line "わしらの看板だけは"
 	cont "もって いかんでくれ！"
 	para "かわりに わしの"
-	line "だいじな かくとう"
+	line "大事な かくとう"
 	cont "ポケモンを やろう！"
 	para "すきな ほうを"
 	line "えらぶが いい！"

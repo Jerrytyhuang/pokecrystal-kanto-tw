@@ -17,12 +17,12 @@ ReenaMonsIsAPerfectMatchText:
 	done
 
 ReenaDefeatedMonText:
-	text "やせいの"
+	text "野生の"
 	line "@"
 	text_ram wStringBuffer4
 	text "あったことある？"
 
-	para "きくまでもないわ！"
+	para "聞くまでもないわ！"
 
 	para "@"
 	text_ram wStringBuffer4
@@ -32,10 +32,10 @@ ReenaDefeatedMonText:
 	done
 
 ReenaLostAMonText:
-	text "やせいのポケモンを"
+	text "野生のポケモンを"
 	line "にがしたことある？"
 
-	para "きくまでもないわ！"
+	para "聞くまでもないわ！"
 
 	para "つかまえられない"
 	line "なんてありえない…"
@@ -46,9 +46,9 @@ ReenaLostAMonText:
 	done
 
 ReenaBattleRematchText:
-	text "しょうぶしてあげるわ！"
+	text "勝負してあげるわ！"
 
-	para "ばしょは"
+	para "場所は"
 	line "@"
 	text_ram wStringBuffer5
 	text "！"
@@ -72,7 +72,7 @@ ReenaForwardText:
 ReenaHurryText:
 	text "なにグズグズしてるの？"
 
-	para "ばしょは"
+	para "場所は"
 	line "@"
 	text_ram wStringBuffer5
 	text "よ！"

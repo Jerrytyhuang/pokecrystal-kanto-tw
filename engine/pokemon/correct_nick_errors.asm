@@ -13,10 +13,18 @@ CorrectNickErrors::
 	ld a, [de]
 	cp '@' ; terminator
 	jr z, .end
-
-; Kanto TW: names are 2-byte CJK codes ($01-$5F lead bytes), so the
-; text-command scrub would corrupt them; only enforce the terminator.
+; 2-byte JP8 character ($01..$10 lead byte)?
+	and a
+	jr z, .check_cmd
+	cp $11
+	jr nc, .check_cmd
+	inc de
+	dec b
+	jr z, .end
 	jr .done
+.check_cmd
+
+; check if this char is a text command
 	ld hl, .textcommands
 	dec hl
 .loop

@@ -24,7 +24,7 @@ OlivinePunishmentSpeechHouseDadText:
 	line "4つのむじんとうが"
 	cont "あるんだよ。"
 
-	para "わるいこはしまに"
+	para "悪いこはしまに"
 	line "つれていかれて"
 	cont "おしおきされるんだぞ！"
 	done

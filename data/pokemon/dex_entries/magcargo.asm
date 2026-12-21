@@ -2,7 +2,7 @@
 	dw 8, 550 ; height (dm), weight (hg)
 
 	db   "ようがんのように"
-	next "あついからだからは"
+	next "あつい体からは"
 	next "いつもゆげがでている。"
 
 	page "たまにせなかの"

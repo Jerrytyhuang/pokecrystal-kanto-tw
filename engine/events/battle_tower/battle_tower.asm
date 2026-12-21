@@ -480,7 +480,7 @@ endr
 	ret
 
 BT_ChrisName:
-	db "CHRIS@"
+	db "シーエイチアールアイエス@"
 
 Function17042c:
 	ld hl, w3_d202TrainerData
@@ -1309,7 +1309,7 @@ endr
 	ret
 
 String_MysteryJP:
-	dname "なぞ", NAME_LENGTH_JAPANESE ; "MYSTERY"
+	dname "ナゾ", NAME_LENGTH_JAPANESE ; "MYSTERY"
 
 BattleTowerAction_0F:
 	ldh a, [rWBK]

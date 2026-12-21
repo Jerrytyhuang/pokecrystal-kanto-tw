@@ -29,7 +29,7 @@ FightingDojoBlackBeltText:
 
 FightingDojoSign1Text:
 	text "おこなった ことが"
-	line "そのまま かえるぞ！"
+	line "そのまま 変えるぞ！"
 	done
 
 FightingDojoSign2Text:

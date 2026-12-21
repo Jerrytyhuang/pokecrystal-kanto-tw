@@ -330,10 +330,10 @@ OaksLabOakTakePikachuText:
 	done
 
 OaksLabOakAfterGiveText:
-	text "オーキド「やせいの"
+	text "オーキド「野生の"
 	line "ポケモンが でたら、"
 	para "きみの ポケモンで"
-	line "たたかえる ぞ！"
+	line "たた変える ぞ！"
 
 	para "そして つぎの まちへ"
 	line "すすむ のだ。"
@@ -351,7 +351,7 @@ OaksLabOakWhoIsHeText:
 	text "オーキド「おお、これは"
 	line "わしの まごじゃ。"
 
-	para "なまえは なんといった"
+	para "名前は なんといった"
 	line "かな？"
 	done
 
@@ -367,7 +367,7 @@ OaksLabRivalTakesEeveeText:
 	text "<RIVAL>「やったぜ！"
 	line "イーブイ もらうぞ！"
 
-	para "<PLAYER>，"
+	para "<PLAYER>、"
 	line "じゃまするな よ！"
 	done
 
@@ -376,7 +376,7 @@ OaksLabRivalChallengeText:
 	line "<PLAYER>！"
 
 	para "どっちの ポケモンが"
-	line "つよいか"
+	line "強いか"
 	cont "くらべて みようぜ！"
 	done
 
@@ -393,7 +393,7 @@ OaksLabRivalLossText:
 OaksLabRivalAfterWinText:
 	text "<RIVAL>「くそっ！"
 
-	para "たくさん たたかって"
+	para "たくさん 戦って"
 	line "もっと つよく"
 	cont "してやる ぜ！"
 
@@ -404,9 +404,9 @@ OaksLabRivalAfterWinText:
 OaksLabRivalAfterLossText:
 	text "<RIVAL>「どうだ！"
 	line "おれの ポケモンの"
-	cont "ほうが つよいだろ！"
+	cont "ほうが 強いだろ！"
 
-	para "たくさん たたかって"
+	para "たくさん 戦って"
 	line "もっと つよくするぜ！"
 
 	para "<PLAYER> じいちゃん！"
@@ -415,11 +415,11 @@ OaksLabRivalAfterLossText:
 
 OaksLabOakGoToViridianText:
 	text "オーキド「きたのトキワ"
-	line "へ いって みるのだ。"
+	line "へ いって 見るのだ。"
 	done
 
 OaksLabOakBeforeStarterText:
-	text "オーキド「くさむらは"
+	text "オーキド「草むらは"
 	line "あぶない ぞ。"
 
 	para "あとで はなしが"
@@ -454,12 +454,12 @@ OaksLabGivePokedexText:
 	line "たのみが ある。"
 
 	para "これがポケモンずかん。"
-	line "みつけた ポケモンや"
+	line "見つけた ポケモンや"
 	para "つかまえた ポケモンが"
-	line "きろく される。"
+	line "記録 される。"
 
-	para "この みかんせいの"
-	line "ずかんをかんせいさせて"
+	para "この み完成の"
+	line "ずかんを完成させて"
 	done
 
 OaksLabGotPokedexText:
@@ -471,7 +471,7 @@ OaksLabGiveBallsText:
 	text "オーキド「ボールも"
 	line "わけて やろう。"
 
-	para "やせいの ポケモンに"
+	para "野生の ポケモンに"
 	line "なげて つかまえろ。"
 	done
 
@@ -495,10 +495,10 @@ OaksLabOakChampionText:
 	cont "おめでとう！"
 
 	para "きみと ピカチュウは"
-	line "ほんとうに すごいぞ！"
+	line "本当に すごいぞ！"
 
 	para "わしの でしの"
-	line "ウツギはかせがジョウト"
+	line "ウツギ博士がジョウト"
 	cont "の ワカバに いる。"
 
 	para "ジョウトにはカントーに"
@@ -513,7 +513,7 @@ OaksLabOakWaterfallText:
 	text "たきのぼり じゃ。"
 	line "たきを のぼれるぞ。"
 
-	para "22ばんどうろの"
+	para "22ばん道路の"
 	line "うけつけから みなみへ"
 	cont "むかうと、"
 
@@ -530,7 +530,7 @@ OaksLabOakGoToJohtoText:
 	line "みなみへ すすめば"
 	cont "ジョウト じゃ！"
 
-	para "ウツギはかせが"
+	para "ウツギ博士が"
 	line "ワカバで まってるぞ！"
 	done
 
@@ -543,10 +543,10 @@ OaksLabOakCheckDexText:
 	done
 
 OaksLabOakAfterDexText:
-	text "オーキド「やせいの"
+	text "オーキド「野生の"
 	line "ポケモンが でたら、"
 	para "きみの ポケモンで"
-	line "たたかえる ぞ！"
+	line "たた変える ぞ！"
 
 	para "ずかんの こと、"
 	line "たのんだ ぞ。"
@@ -559,13 +559,13 @@ OaksLabRivalWaitingText:
 	done
 
 OaksLabRivalAfterText:
-	text "<RIVAL>："
+	text "<RIVAL>:"
 	line "おれの ポケモンの"
 	cont "ほうが つよそうだぜ！"
 	done
 
 OaksAssistant1Text:
-	text "はかせの ラジオは"
+	text "博士の ラジオは"
 	line "ここでは きけません。"
 
 	para "ききたかった のになあ"
@@ -575,13 +575,13 @@ OaksAssistant1Text:
 OaksAssistant2Text:
 	text "ずかんの しりょうが"
 	line "あつまって、"
-	para "はかせの けんきゅうが"
+	para "博士の 研究が"
 	line "はかどって います。"
 	done
 
 OaksAssistant3Text:
 	text "ないしょ だけど、"
-	line "オーキドはかせの"
+	line "オーキド博士の"
 	para "ラジオは じつは"
 	line "なまほうそうじゃない。"
 	done
@@ -608,8 +608,8 @@ OaksLabPCText:
 
 	para "……"
 
-	para "オーキドはかせ、"
-	line "けんきゅうは順調か？"
+	para "オーキド博士、"
+	line "研究は順調か？"
 
 	para "こちらもがんばってる。"
 	line "ナナミ"

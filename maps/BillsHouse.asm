@@ -215,7 +215,7 @@ BillsGrandpaIntroText:
 
 	para "いまジョウトで"
 	line "パソコンの仕事じゃ。"
-	cont "わしが留守番しとる。"
+	cont "わしが留守番し取る。"
 	done
 
 BillsGrandpaAskToSeeMonText:
@@ -238,7 +238,7 @@ BillsGrandpaShownPokemonText:
 	text "おお これが"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "？"
 
 	para "かわいいのう！"
 	line "見せてくれて感謝！"
@@ -256,11 +256,11 @@ BillsGrandpaComeAgainText:
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "たくさんの可愛い"
+	text "たくさんのかわいい"
 	line "ポケモンを見せて"
 	cont "くれてありがとう。"
 
-	para "きょうは楽しかった。"
+	para "今日は楽しかった。"
 	line "長生きはするものじゃ"
 	done
 
@@ -308,11 +308,11 @@ BillsGrandpaGrowlitheText:
 
 BillsGrandpaVulpixText:
 	text "しっぽが6本もある"
-	line "可愛いポケモンが"
+	line "かわいいポケモンが"
 	cont "いるらしいぞ。"
 
-	para "そんな可愛い子を"
-	line "抱いてみたいのう。"
+	para "そんなかわいい子を"
+	line "いだいてみたいのう。"
 	done
 
 BillsGrandpaPichuText:

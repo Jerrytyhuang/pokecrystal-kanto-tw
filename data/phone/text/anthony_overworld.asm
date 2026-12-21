@@ -1,25 +1,25 @@
 AnthonyAskNumber1Text:
 	text "ところでオレ山おとこ。"
-	line "山や洞窟によく"
+	line "山やどうくつによく"
 	cont "いくんだ。"
 
 	para "たまにめずらしい"
 	line "ポケモンをみかけるよ。"
 
-	para "こんどみつけたら"
-	line "でんわでおしえて"
+	para "こんど見つけたら"
+	line "電話で教えて"
 	cont "あげよう。"
 
-	para "でんわばんごう"
-	line "こうかんしないか？"
+	para "電話番号"
+	line "効果んしないか？"
 	done
 
 AnthonyAskNumber2Text:
 	text "めずらしいポケモン"
-	line "みつけたらでんわするよ"
+	line "見つけたら電話するよ"
 
-	para "でんわばんごう"
-	line "こうかんしないか？"
+	para "電話番号"
+	line "効果んしないか？"
 	done
 
 AnthonyNumberAcceptedText:
@@ -34,7 +34,7 @@ AnthonyNumberDeclinedText:
 	done
 
 AnthonyPhoneFullText:
-	text "でんわちょうが"
+	text "電話ちょうが"
 	line "いっぱいでとうろく"
 	cont "できないみたいだぞ。"
 	done

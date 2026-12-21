@@ -129,12 +129,12 @@ TrainerSilphCo2FG1BAfterText:
 	done
 
 TrainerSilphCo2FG1CSeenText:
-	text "こどもは"
+	text "子供は"
 	line "はいっちゃだめだ！"
 	done
 
 TrainerSilphCo2FG1CBeatenText:
-	text "つよいな！"
+	text "強いな！"
 	done
 
 TrainerSilphCo2FG1CAfterText:
@@ -169,10 +169,10 @@ SilphCo2FG1WorkerFGiveText:
 	done
 
 SilphCo2FG1WorkerFTMText:
-	text "わざマシン３６は"
+	text "わざマシン36は"
 	line "ヘドロばくだんだ！"
 	para "どくのヘドロで"
-	line "あいてをこうげきし"
+	line "相手をこうげきし"
 	cont "ときどきどくに"
 	cont "するぞ！"
 	done

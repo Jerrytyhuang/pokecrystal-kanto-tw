@@ -12,7 +12,7 @@ SSAnne3FG1SailorScript:
 
 SSAnne3FG1SailorScriptText:
 	text "うちらの船長は"
-	line "剣の達人なんだ！"
+	line "けんの達人なんだ！"
 	para "ポケモンにいあいぎり"
 	line "も教えられるぜ！"
 	done

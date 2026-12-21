@@ -104,7 +104,7 @@ VFBugCatcher1BeatenText:
 	done
 
 VFBugCatcher1AfterText:
-	text "しーっ！虫が逃げて"
+	text "しーっ！虫がにげて"
 	line "しまうだろ！"
 	done
 
@@ -116,12 +116,12 @@ VFBugCatcher2SeenText:
 
 VFBugCatcher2BeatenText:
 	text "あれ？ポケモンが"
-	line "みんな倒れたぞ！"
+	line "みんなたおれたぞ！"
 	done
 
 VFBugCatcher2AfterText:
 	text "くそっ！もっと強い"
-	line "ポケモン捕まえよ！"
+	line "ポケモンつかまえよ！"
 	done
 
 VFBugCatcher3SeenText:
@@ -137,7 +137,7 @@ VFBugCatcher3BeatenText:
 VFBugCatcher3AfterText:
 	text "地面に道具が落ちて"
 	line "いることもあるぜ！"
-	para "俺も落とした物を"
+	para "おれも落とした物を"
 	line "探してるんだ！"
 	done
 
@@ -163,18 +163,18 @@ VFBugCatcher4SeenText:
 	done
 
 VFBugCatcher4BeatenText:
-	text "あんなに頑張ったのに"
+	text "あんなにがんばったのに"
 	done
 
 VFBugCatcher4AfterText:
 	text "トランセルはかっこいい"
-	line "攻撃そのものが"
-	cont "防御なんだからな！"
+	line "こうげきそのものが"
+	cont "ぼうぎょなんだからな！"
 	done
 
 VFYoungster2Text:
 	text "ボールがなくなって"
-	line "ポケモンが捕まえられ"
+	line "ポケモンがつかまえられ"
 	cont "ないんだ！"
 	para "多めに持ってくる方が"
 	line "いいぞ！"
@@ -183,7 +183,7 @@ VFYoungster2Text:
 VFTrainerTips1Text:
 	text "トレーナーへの助言"
 	para "勝負したくないなら"
-	line "草むらを避けろ！"
+	line "草むらをさけろ！"
 	done
 
 VFAntidoteSignText:
@@ -196,7 +196,7 @@ VFAntidoteSignText:
 VFTrainerTips2Text:
 	text "トレーナーへの助言"
 	para "パソコンからオーキド"
-	line "博士に連絡すると"
+	line "博士にれんらくすると"
 	cont "ずかんを評価して"
 	cont "もらえるぞ！"
 	done
@@ -204,17 +204,17 @@ VFTrainerTips2Text:
 VFTrainerTips3Text:
 	text "トレーナーへの助言"
 	para "人のポケモンを"
-	line "奪ってはいけない！"
+	line "うばってはいけない！"
 	para "野生のポケモンだけを"
-	line "捕まえよう！"
+	line "つかまえよう！"
 	done
 
 VFTrainerTips4Text:
 	text "トレーナーへの助言"
-	para "捕まえる前にまず"
+	para "つかまえる前にまず"
 	line "弱らせよう！"
 	para "元気なままだと"
-	line "逃げることもあるぞ！"
+	line "にげることもあるぞ！"
 	done
 
 VFLeavingSignText:

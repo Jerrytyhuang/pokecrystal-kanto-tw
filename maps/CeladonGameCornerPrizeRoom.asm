@@ -116,9 +116,9 @@ CeladonPrizeRoom_TMMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "技マシン32 {d:CELADONGAMECORNERPRIZEROOM_TM32_COINS}@"
-	db "技マシン29 {d:CELADONGAMECORNERPRIZEROOM_TM29_COINS}@"
-	db "技マシン15 {d:CELADONGAMECORNERPRIZEROOM_TM15_COINS}@"
+	db "わざマシン32 {d:CELADONGAMECORNERPRIZEROOM_TM32_COINS}@"
+	db "わざマシン29 {d:CELADONGAMECORNERPRIZEROOM_TM29_COINS}@"
+	db "わざマシン15 {d:CELADONGAMECORNERPRIZEROOM_TM15_COINS}@"
 	db "やめる@"
 
 CeladonGameCornerPrizeRoomPokemonVendor:
@@ -203,7 +203,7 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
 	db "ピカチュウ {d:CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS}@"
-	db "ポリゴン   {d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
+	db "ポリゴン {d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
 	db "ヨーギラス {d:CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS}@"
 	db "やめる@"
 
@@ -232,8 +232,8 @@ endc
 CeladonPrizeRoom_PrizeVendorIntroText:
 	text "いらっしゃいませ！"
 
-	para "コインを素敵な景品と"
-	line "交換できますよ！"
+	para "コインをすてきな景品と"
+	line "効果んできますよ！"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:

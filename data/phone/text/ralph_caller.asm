@@ -16,7 +16,7 @@ RalphDefeatedMonText:
 	text "。"
 
 	para "むすこに話したら"
-	line "じぶんでもできると"
+	line "自分でもできると"
 	cont "わらわれたよ。"
 
 	para "だんだんナマイキに"
@@ -24,11 +24,11 @@ RalphDefeatedMonText:
 	done
 
 RalphLostAMonText:
-	text "きのうむすこの前で"
+	text "昨日むすこの前で"
 	line "野生のを"
 	cont "@"
 	text_ram wStringBuffer4
-	text "逃した"
+	text "のがした"
 	cont "んじゃ。"
 
 	para "おちこんでいたら"
@@ -40,7 +40,7 @@ RalphLostAMonText:
 	done
 
 RalphBattleRematchText:
-	text "ひと勝負してみるか"
+	text "ひと勝負して見るか"
 	line "な？"
 
 	para "よし、きまりじゃ！"
@@ -56,7 +56,7 @@ RalphBattleRematchText:
 
 RalphHangUpText:
 	text "たまにはママにも"
-	line "でんわしてやれよ！"
+	line "電話してやれよ！"
 	done
 
 RalphItemText:
@@ -110,6 +110,6 @@ RalphHurryText:
 	para "ハリーセンつりに"
 	line "？"
 
-	para "32ばんどうろだ。"
+	para "32ばん道路だ。"
 	line "はやくおいで！"
 	done

@@ -62,7 +62,7 @@ PokemonTower5FG1PurifiedText:
 	done
 
 PokemonTower5FG1ChannelerScriptText:
-	text "こどもよ こっちへ！"
+	text "子供よ こっちへ！"
 	line "しろいまほうで ここを"
 	cont "ふういん したのじゃ！"
 	para "ここで やすんで"
@@ -85,7 +85,7 @@ TrainerPokemonTower5FG1AAfterText:
 
 TrainerPokemonTower5FG1BSeenText:
 	text "おまえも…わしらの…"
-	line "なかまに…なれ…"
+	line "仲間に…なれ…"
 	done
 
 TrainerPokemonTower5FG1BBeatenText:

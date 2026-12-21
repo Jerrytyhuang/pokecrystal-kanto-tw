@@ -3,20 +3,20 @@ AnthonyMonAteSomeBerriesText:
 	line "@"
 	text_ram wStringBuffer4
 	text "が きのみを"
-	cont "たべて いたんだ。"
+	cont "食べて いたんだ。"
 
-	para "おいしそうにたべるから"
+	para "おいしそうに食べるから"
 	line "おれも ひとくち"
 	cont "かじって みたんだ。"
 
-	para "人間が たべて いいのか"
+	para "人間が 食べて いいのか"
 	line "わからんがうまかったぜ"
 	cont "！"
 	done
 
 AnthonyDefeatedMonText:
-	text "さいきん よく"
-	line "やせいの @"
+	text "最近 よく"
+	line "野生の @"
 	text_ram wStringBuffer4
 	text "。"
 
@@ -26,12 +26,12 @@ AnthonyDefeatedMonText:
 
 AnthonyLostAMonText:
 	text "こないだ"
-	line "やせいの @"
+	line "野生の @"
 	text_ram wStringBuffer4
 	text_start
-	cont "しょうぶ してたら…"
+	cont "勝負 してたら…"
 
-	para "とおりのおねえさんに"
+	para "とおりのお姉さんに"
 	line "みとれて いたら"
 	cont "にげられ ちまったよ。"
 
@@ -42,7 +42,7 @@ AnthonyLostAMonText:
 
 AnthonyBattleRematchText:
 	text "よし、いまから"
-	line "しょうぶ しようぜ！"
+	line "勝負 しようぜ！"
 
 	para "場所は @"
 	text_ram wStringBuffer5
@@ -54,14 +54,14 @@ AnthonyBattleRematchText:
 
 AnthonyHangUpText:
 	text "じゃあな！"
-	line "げんきで やれよ！"
+	line "元気で やれよ！"
 	done
 
 AnthonySwarmText:
 	text "<PLAYER>！"
 	line "すごいぞ！"
 
-	para "きのう"
+	para "昨日"
 	line "@"
 	text_ram wStringBuffer5
 	text "に"
@@ -71,29 +71,29 @@ AnthonySwarmText:
 	line "@"
 	text_ram wStringBuffer4
 	text "！"
-	cont "を みつけたんだ！"
+	cont "を 見つけたんだ！"
 
 	para "どうやら @"
 	text_ram wStringBuffer4
 	text_start
 	line "は おくびょうで、"
 
-	para "つよい ポケモンの"
-	line "いる ばしょには"
+	para "強い ポケモンの"
+	line "いる 場所には"
 	cont "いない らしいぜ。"
 	done
 
 AnthonyWasntPayingAttentionText:
 	text "めずらしいポケモンか？"
 
-	para "わるいな！ のぼるのに"
+	para "悪いな！ のぼるのに"
 	line "むちゅうでみてなかった"
 	cont "よ。"
 	done
 
 AnthonyReminderText:
-	text "おい！ しょうぶの"
-	line "やくそくわすれてないか"
+	text "おい！ 勝負の"
+	line "約束わすれてないか"
 	cont "？"
 
 	para "場所は @"
@@ -104,12 +104,12 @@ AnthonyReminderText:
 
 AnthonyHurryText:
 	text "えっ？ ノコッチの"
-	line "いる ばしょか？"
+	line "いる 場所か？"
 
 	para "くらやみのほらあなだ！"
 
 	para "まえにも いったが、"
-	line "つよい ポケモンが"
+	line "強い ポケモンが"
 
 	para "いる ところには"
 	line "ノコッチは でないぞ。"

@@ -78,13 +78,13 @@ LoreleiG1IntroText:
 	line "ポケモンリーグへ！"
 	para "わたしは四天王の"
 	line "カンナよ！"
-	para "こおりタイプの"
+	para "氷タイプの"
 	line "ポケモンなら"
 	cont "わたしは負けないわ！"
-	para "こおりの技は"
+	para "氷の技は"
 	line "強力なのよ！"
 	para "あなたのポケモンも"
-	line "凍ってしまえば"
+	line "こおってしまえば"
 	cont "あとはわたしの"
 	cont "思いのままよ！"
 	para "ふふふっ！"
@@ -101,14 +101,14 @@ LoreleiG1AfterText:
 	line "手ごわいようね！"
 	cont "さあ進みなさい！"
 	para "でもポケモンリーグの"
-	line "本当の恐ろしさは"
+	line "本当のおそろしさは"
 	cont "これから味わうことに"
 	cont "なるわよ！"
 	done
 
 E4G1DontRunAwayText:
-	text "誰かの声:"
-	line "逃げるな！"
+	text "だれかの声:"
+	line "にげるな！"
 	done
 LoreleisRoomGen1_MapEvents:
 	db 0, 0 ; filler

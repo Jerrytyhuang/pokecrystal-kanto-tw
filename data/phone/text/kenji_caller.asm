@@ -22,9 +22,9 @@ KenjiCallMeBackAnotherTimeText:
 
 KenjiIllHaveTimeToChatTomorrowText:
 	text "修行中は話せない！"
-	line "わるいな！"
+	line "悪いな！"
 
-	para "あしたなら話せるぜ"
+	para "明日なら話せるぜ"
 	line "！"
 
 	para "イヤッホー！"
@@ -37,7 +37,7 @@ KenjiHangUpMorningText:
 	done
 
 KenjiTakingABreakText:
-	text "いま45ばんどうろ"
+	text "いま45ばん道路"
 	line "でひと休み中だぞ！"
 
 	para "よかったらついでに"

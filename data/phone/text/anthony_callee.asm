@@ -58,13 +58,13 @@ AnthonyGreetNiteText:
 
 AnthonyGenericText:
 	text "ポケモンたちは"
-	line "げんきにしてるか？"
+	line "元気にしてるか？"
 
 	para "わしと@"
 	text_ram wStringBuffer4
 	text_start
-	line "げんきがあまって"
+	line "元気があまって"
 
-	para "まいにちやまにのぼって"
+	para "毎日やまにのぼって"
 	line "いるぞ！"
 	done

@@ -65,9 +65,9 @@ BattleTowerOutsideBeautyText_NotYetOpen: ; unreferenced
 
 BattleTowerOutsideBeautyText:
 	text "出られるポケモンは"
-	line "3匹だけなんだ。"
+	line "3ひきだけなんだ。"
 
-	para "どの3匹を"
+	para "どの3ひきを"
 	line "勝負に出すか"
 	cont "なやんじゃうな……"
 	done
@@ -83,7 +83,7 @@ BattleTowerOutsideSailorText_Mobile: ; unreferenced
 
 BattleTowerOutsideSailorText:
 	text "ふふふ、仕事を"
-	line "抜け出してきたよ。"
+	line "ぬけだしてきたよ。"
 
 	para "勝つまでは絶対に"
 	line "やめられないぞ！"
@@ -100,16 +100,16 @@ BattleTowerOutsideSignText:
 	text "バトルタワー"
 
 	para "最強のトレーナー"
-	line "挑戦を待つ！"
+	line "ちょうせんを待つ！"
 	done
 
 BattleTowerOutsideText_DoorsClosed: ; unreferenced
-	text "バトルタワーの扉は"
+	text "バトルタワーのとびらは"
 	line "かたく閉ざされてる…"
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced
-	text "扉が開いている！"
+	text "とびらが開いている！"
 	done
 
 BattleTowerOutside_MapEvents:

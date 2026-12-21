@@ -60,11 +60,11 @@ CelebrityText2:
 	line "みんなおいかけてくる。"
 
 	para "ちょっとしずかに"
-	line "ひとりでいたいの……"
+	line "一人でいたいの……"
 	done
 
 CelebritysFearowText:
-	text "オニドリル：フィーロ！"
+	text "オニドリル:フィーロ！"
 	done
 
 Route28SteelWingHouse_MapEvents:

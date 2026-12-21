@@ -236,7 +236,7 @@ TrainerSilphCo7FG1ASeenText:
 
 TrainerSilphCo7FG1ABeatenText:
 	text "ねんねの"
-	line "じかんだ！"
+	line "時間だ！"
 	done
 
 TrainerSilphCo7FG1AAfterText:
@@ -257,29 +257,29 @@ TrainerSilphCo7FG1BBeatenText:
 	done
 
 TrainerSilphCo7FG1BAfterText:
-	text "ちいさいのに"
+	text "小さいのに"
 	line "すごい"
 	cont "トレーナーだな！"
 	done
 
 TrainerSilphCo7FG1CSeenText:
-	text "ロケットよんきょうだい"
-	line "の ひとりだぜ！"
+	text "ロケットよん今日だい"
+	line "の 一人だぜ！"
 	done
 
 TrainerSilphCo7FG1CBeatenText:
 	text "うわっ！"
-	line "きょうだい、まけたぞ！"
+	line "今日だい、まけたぞ！"
 	done
 
 TrainerSilphCo7FG1CAfterText:
 	text "かまわないさ。"
-	line "きょうだいが オレの"
+	line "今日だいが オレの"
 	cont "かたきを うつぜ！"
 	done
 
 TrainerSilphCo7FG1DSeenText:
-	text "子供の 侵入者とは"
+	text "子供の しんにゅう者とは"
 	line "おまえの ことか！"
 	done
 
@@ -312,8 +312,8 @@ SilphCo7FG1GotLaprasText:
 SilphCo7FG1LaprasInfoText:
 	text "ラプラスだよ。"
 	line "とても かしこいんだ。"
-	para "けんきゅうしつで"
-	line "そだてて いたけど"
+	para "研究しつで"
+	line "育てて いたけど"
 	cont "きみの ところに"
 	cont "いったほうが いい！"
 	para "きみなら いい"
@@ -358,7 +358,7 @@ SilphCo7FG1RivalText:
 SilphCo7FG1RivalWinText:
 	text "なるほどな！"
 	para "ロケットだんの ボスに"
-	line "いどむ じゅんびは"
+	line "いどむ 準備は"
 	cont "できてるって わけか！"
 	prompt
 
@@ -366,7 +366,7 @@ SilphCo7FG1RivalLossText:
 	text "<RIVAL>「なんて"
 	line "いったら いいかな？"
 	para "オレたちの レベルじゃ"
-	line "まだ はやいって"
+	line "まだ 速いって"
 	cont "ことさ！"
 	prompt
 
@@ -375,17 +375,17 @@ SilphCo7FG1RivalAfterText:
 	para "オレは うえへ"
 	line "すすむぜ！"
 	para "ずかんを みてると"
-	line "つよい ポケモンや"
-	cont "しんかの しかたが"
+	line "強い ポケモンや"
+	cont "進化の しかたが"
 	cont "わかって くるよ！"
 	para "ポケモンリーグで"
 	line "四天王を"
 	cont "けちらして"
 	cont "やるぜ！"
-	para "せかいで いちばん"
-	line "つよい トレーナーに"
+	para "世界で 一番"
+	line "強い トレーナーに"
 	cont "なるんだ！"
-	para "<PLAYER>，"
+	para "<PLAYER>、"
 	line "がんばれよ！"
 	cont "あせるなよ！"
 	cont "じゃーな！"
@@ -425,7 +425,7 @@ SilphCo7FG1SilphWorkerM4ScriptText:
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptAfterText:
-	text "もう あんぜんだ！"
+	text "もう 安全だ！"
 	line "ありがとう！"
 	done
 

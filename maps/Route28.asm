@@ -10,7 +10,7 @@ Route28HiddenRareCandy:
 	hiddenitem RARE_CANDY, EVENT_ROUTE_28_HIDDEN_RARE_CANDY
 
 Route28SignText:
-	text "２８ばんどうろ"
+	text "28ばん道路"
 	done
 
 Route28_MapEvents:

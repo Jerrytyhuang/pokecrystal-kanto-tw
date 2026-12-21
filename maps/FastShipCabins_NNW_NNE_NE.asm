@@ -164,7 +164,7 @@ CooltrainerfCarolAfterBattleText:
 PokemaniacEthanSeenText:
 	text "アオイちゃんって"
 	line "しってる？カントーの"
-	cont "にんきDJなのよ。"
+	cont "にんきディージェイなのよ。"
 	done
 
 PokemaniacEthanBeatenText:
@@ -180,8 +180,8 @@ PokemaniacEthanAfterBattleText:
 	done
 
 HikerNolandSeenText:
-	text "ひとりかい？"
-	line "しょうぶしようぜ！"
+	text "一人かい？"
+	line "勝負しようぜ！"
 	done
 
 HikerNolandBeatenText:
@@ -201,11 +201,11 @@ SailorStanlySeenText:
 	para "サボってなんかない！"
 
 	para "このへやが"
-	line "あいてたから"
+	line "相手宝"
 	cont "ちょっとひるねだ！"
 
 	para "ごたくはいい！"
-	line "しょうぶしろ！"
+	line "勝負しろ！"
 	done
 
 SailorStanlyBeatenText:
@@ -214,13 +214,13 @@ SailorStanlyBeatenText:
 	done
 
 SailorStanlyAfterBattleText:
-	text "ふなのりはまいにち"
-	line "たいりょくしょうぶで"
+	text "ふなのりは毎日"
+	line "体力勝負で"
 	cont "つかれるんだ！"
 	done
 
 GentlemanEdwardSeenText:
-	text "しまった、たいせつな"
+	text "しまった、大切な"
 	line "ものをなくした。"
 	cont "。"
 	done

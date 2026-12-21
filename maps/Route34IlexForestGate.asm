@@ -88,7 +88,7 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "あら、図鑑を"
+	text "あら、ずかんを"
 	line "作っているの？"
 	para "ポケモンが出ないと"
 	line "大変よね。"
@@ -112,13 +112,13 @@ Route34IlexForestGateTeacher_ForestIsRestless:
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "バタフリー：フゥッ！"
+	text "バタフリー:フゥッ！"
 	done
 
 Route34IlexForestGateLassText:
-	text "守り神を祀る祠は"
+	text "守り神をまつるほこらは"
 	line "もう見たかしら？"
-	para "じくうを超えて"
+	para "じくうをこえて"
 	line "森を守ってるの。"
 	para "きっと草タイプの"
 	line "ポケモンよ。"

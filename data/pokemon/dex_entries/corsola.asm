@@ -1,7 +1,7 @@
 	db "さんご@" ; species name
 	dw 6, 50 ; height (dm), weight (hg)
 
-	db   "あたまのえだから"
+	db   "頭のえだから"
 	next "きれいなうみの"
 	next "えいようをすいとる。"
 

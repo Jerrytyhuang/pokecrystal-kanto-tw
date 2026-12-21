@@ -2,9 +2,9 @@
 	dw 3, 10 ; height (dm), weight (hg)
 
 	db   "みじかいあしで"
-	next "あるくよりも"
+	next "歩くよりも"
 	next "ボールのように"
 
-	page "やわらかいからだで"
+	page "やわらかい体で"
 	next "はずんでいどうする"
-	next "ほうがはやいのだ。@"
+	next "ほうが速いのだ。@"

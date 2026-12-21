@@ -314,7 +314,6 @@ ROMX $7d
 ROMX $7e
 	"Crystal Events"
 ROMX $7f
-	"Kanto TW DFS"
 	"Events" ; moved out of $25: the Maps bank needs room for Gen 1 era headers
 	org $7de0
 	"Stadium 2 Checksums"
@@ -364,7 +363,6 @@ SRAM $00
 	"Scratch"
 	org $a600
 	"SRAM Bank 0"
-	"Kanto TW Names"
 	org $b200
 	"Backup Save"
 SRAM $01

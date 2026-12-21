@@ -1,26 +1,26 @@
 VanceAskNumber1Text:
-	text "きみ、ほんとうに"
-	line "つよい んだな。"
+	text "きみ、本当に"
+	line "強い んだな。"
 
 	para "でも このまま"
 	line "おわらせ たくない…"
 
-	para "そうだ！ ばんごう"
-	line "おしえて くれないか？"
+	para "そうだ！ 番号"
+	line "教えて くれないか？"
 
 	para "こんど また"
-	line "しょうぶ しようぜ！"
+	line "勝負 しようぜ！"
 	done
 
 VanceAskNumber2Text:
-	text "つよい トレーナーと"
+	text "強い トレーナーと"
 	line "たくさん たたかいたい"
 
-	para "でんわばんごう"
-	line "おしえて くれないか？"
+	para "電話番号"
+	line "教えて くれないか？"
 
 	para "こんど また"
-	line "しょうぶ しようぜ！"
+	line "勝負 しようぜ！"
 	done
 
 VanceNumberAcceptedText:
@@ -31,14 +31,14 @@ VanceNumberAcceptedText:
 
 VanceNumberDeclinedText:
 	text "とり ポケモン つかい"
-	line "の ともだち 悪くない"
+	line "の 友達 悪くない"
 	cont "……"
 
 	para "もういちど かんがえよ"
 	done
 
 VancePhoneFullText:
-	text "でんわちょうが"
+	text "電話ちょうが"
 	line "いっぱいだ。ひとつ"
 	cont "けして くれよ！"
 	done
@@ -55,12 +55,12 @@ VancePackFullText:
 	done
 
 VanceRematchGiftText:
-	text "ほんとうに"
-	line "つよい んだな！"
+	text "本当に"
+	line "強い んだな！"
 
-	para "なんども あいて"
+	para "なんども 相手"
 	line "してくれて ありがとう"
-	cont "べんきょうに なった。"
+	cont "勉強に なった。"
 
 	para "そうだ！ これは"
 	line "おれい だ！"

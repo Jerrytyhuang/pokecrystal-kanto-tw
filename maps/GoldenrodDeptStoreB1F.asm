@@ -75,8 +75,8 @@ GoldenrodDeptStoreB1FUltraBall:
 
 GoldenrodDeptStoreB1FBlackBelt1Text:
 	text "おいガキ！"
-	line "邪魔だぞ！"
-	para "俺たちは裏で働く"
+	line "じゃまだぞ！"
+	para "おれたちは裏で働く"
 	line "のがポリシーなんだ！"
 	done
 

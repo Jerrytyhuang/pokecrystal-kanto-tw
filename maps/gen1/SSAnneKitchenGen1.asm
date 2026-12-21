@@ -41,9 +41,9 @@ SSAnneKitchenG1Cook6Script:
 	jumptextfaceplayer SSAnneKitchenG1Cook6ScriptText
 
 SSAnneKitchenG1Cook1ScriptText:
-	text "おい、坊主！"
-	line "今忙しいんだ！"
-	cont "邪魔するなよ！"
+	text "おい、ぼうず！"
+	line "今いそがしいんだ！"
+	cont "じゃまするなよ！"
 	done
 
 SSAnneKitchenG1Cook2ScriptText:
@@ -52,12 +52,12 @@ SSAnneKitchenG1Cook2ScriptText:
 	done
 
 SSAnneKitchenG1Cook3ScriptText:
-	text "忙しくて目が"
+	text "いそがしくて目が"
 	line "回りそうだ！"
 	done
 
 SSAnneKitchenG1Cook4ScriptText:
-	text "フンフン〜フンフン〜"
+	text "フンフンーフンフンー"
 	para "毎日イモの皮むきさ"
 	line "！"
 	cont "フンフン……"
@@ -65,7 +65,7 @@ SSAnneKitchenG1Cook4ScriptText:
 
 SSAnneKitchenG1Cook5ScriptText:
 	text "カビゴンを知ってるか？"
-	para "一日中食べては寝る"
+	para "一日中食べてはねる"
 	line "だけなんだぜ！"
 	done
 
@@ -89,7 +89,7 @@ SSAnneKitchenG1SalmonText:
 	done
 
 SSAnneKitchenG1EelsText:
-	text "うなぎの蒲焼！"
+	text "うなぎのかばやき！"
 	para "客が暴動を起こすかも"
 	line "しれんぞ。"
 	done

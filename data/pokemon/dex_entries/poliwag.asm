@@ -2,7 +2,7 @@
 	dw 6, 124 ; height (dm), weight (hg)
 
 	db   "お腹のうずまき模様は"
-	next "皮膚を通して透けた"
+	next "ひふを通してすけた"
 	next "内臓なのだ。"
 
 	page "ごはんを食べた後は"

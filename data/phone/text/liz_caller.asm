@@ -15,7 +15,7 @@ LizDefeatedMonText:
 	text "それにね、えーっと…"
 
 	para "さっき いちげきで"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "たおした んだから。"
@@ -33,7 +33,7 @@ LizLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "みたのに でんわ中で"
+	para "みたのに 電話中で"
 	line "にげられ ちゃった。"
 	cont "もう くやしいっ！"
 	done
@@ -43,7 +43,7 @@ LizBattleRematchText:
 	line "？"
 
 	para "わたし ひまなの。"
-	line "よかったら しょうぶ"
+	line "よかったら 勝負"
 	cont "しない？"
 
 	para "場所は @"
@@ -58,7 +58,7 @@ LizWrongNumberText:
 	text "もしもし タニア？"
 	line "ユウコ だけど。"
 
-	para "げんき？ わたしは"
+	para "元気？ わたしは"
 	line "ひま すぎて たいへん！"
 
 	para "あれ… まちがえた？"
@@ -92,7 +92,7 @@ LizFalknerGossipText:
 	cont "？"
 
 	para "でも しゅぎょう中の"
-	line "おとうさんは もっと"
+	line "お父さんは もっと"
 	cont "かっこいい んだって。"
 
 	para "あって みたいなあ。"
@@ -120,7 +120,7 @@ LizSurfPikachuGossipText:
 	para "でも なみのり"
 	line "ピカチュウが ないの。"
 
-	para "ともだちも もってない"
+	para "友達も もってない"
 	line "めずらしい みたい。"
 	cont "！"
 
@@ -135,7 +135,7 @@ LizMooMooMilkGossipText:
 	line "？"
 
 	para "モーモーぼくじょうで"
-	line "かえる んだって。"
+	line "変える んだって。"
 
 	para "けんこうに いいし"
 	line "びようにも いいのよ。"
@@ -146,7 +146,7 @@ LizMooMooMilkGossipText:
 LizSalonGossipText:
 	text "きいて、きいて！"
 
-	para "コガネに きょうだいの"
+	para "コガネに 今日だいの"
 	line "びようしつが あるの。"
 	cont "。"
 
@@ -178,7 +178,7 @@ LizWhitneyGossipText:
 LizBugCatchingContestGossipText:
 	text "きいて、きいて！"
 
-	para "しぜんこうえんの"
+	para "自然こうえんの"
 	line "むしとりたいかいは？"
 
 	para "いちど でたけど"
@@ -188,7 +188,7 @@ LizBugCatchingContestGossipText:
 	para "でもね、きいてよ！"
 
 	para "その キャタピーで"
-	line "ゆうしょう したのよ！"
+	line "優勝 したのよ！"
 	cont "すごく ない？"
 	done
 
@@ -241,7 +241,7 @@ LizFawningOverMonText:
 	line "かわいい…"
 
 	para "…あら！ もうこんな"
-	line "じかん！ ながばなしね"
+	line "時間！ ながばなしね"
 
 	para "おしゃべり に つきあわ"
 	line "せて ごめんね！"
@@ -252,7 +252,7 @@ LizReminderText:
 	text "いま ひまなのよ。"
 	line "！"
 
-	para "すぐ しょうぶしよう！"
+	para "すぐ 勝負しよう！"
 
 	para "場所は @"
 	text_ram wStringBuffer5

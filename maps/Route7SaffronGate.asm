@@ -23,7 +23,7 @@ Route7SaffronGuardScript:
 	end
 
 Route7SaffronGuardPowerPlantText:
-	text "はつでんしょのじけん"
+	text "発電所のじけん"
 	line "きいたか？"
 
 	para "ひがしにあるシオンの"
@@ -31,7 +31,7 @@ Route7SaffronGuardPowerPlantText:
 	done
 
 Route7SaffronGuardSeriousText:
-	text "けいびのしごとは"
+	text "けいびの仕事は"
 	line "まじめにやってるぞ。"
 
 	para "おっ！ずかんがあるな。"

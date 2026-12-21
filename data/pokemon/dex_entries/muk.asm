@@ -2,7 +2,7 @@
 	dw 12, 300 ; height (dm), weight (hg)
 
 	db   "移動するたびに体から"
-	next "強烈な猛毒が"
+	next "今日れつなもうどくが"
 	next "染み出してくる。"
 
 	page "通りすぎた土地には"

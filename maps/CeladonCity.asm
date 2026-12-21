@@ -80,11 +80,11 @@ CeladonCityFisherText:
 	line "あたしのあいぼうよ。"
 
 	para "カエルのポケモンに"
-	line "しんかするのかな？"
+	line "進化するのかな？"
 	done
 
 CeladonCityPoliwrathText:
-	text "ニョロボン：グワッ！"
+	text "ニョロボン:グワッ！"
 	done
 
 CeladonCityTeacher1Text:
@@ -96,14 +96,14 @@ else
 	text "またまけちゃった……"
 
 	para "いまどきはあたしたち"
-	line "おんなのこもスロットを"
+	line "女の子もスロットを"
 
 	para "たのしむのよ。"
 	done
 endc
 
 CeladonCityGramps1Text:
-	text "さいきんベトベターが"
+	text "最近ベトベターが"
 	line "でてくるのよね。"
 
 	para "いえのまえのいけも"
@@ -111,17 +111,17 @@ CeladonCityGramps1Text:
 	cont "いっぱいすんでるの。"
 
 	para "どこからきたのかしら？"
-	line "もんだいだわ……"
+	line "問題だわ……"
 	done
 
 CeladonCityGramps2Text:
 	text "フフフ！このジムは"
-	line "ステキよ！おんなのこ"
+	line "ステキよ！女の子"
 	cont "しかはいれないの！"
 	done
 
 CeladonCityYoungster1Text:
-	text "ひみつをおしえようか？"
+	text "秘密をおしえようか？"
 
 	para "タマムシマンションには"
 	line "うらぐちがあるのよ。"
@@ -138,7 +138,7 @@ CeladonCityYoungster2Text:
 
 CeladonCityTeacher2Text:
 	text "タマムシデパートは"
-	line "いちばんおおきくて"
+	line "一番おおきくて"
 	cont "しなぞろえもさいこう。"
 
 	para "ここにないものは"
@@ -154,7 +154,7 @@ CeladonCityLassText_Mobile: ; unreferenced
 
 	para "コガネのセンターが"
 	line "すごくおおきくなった"
-	cont "ってほんとう？"
+	cont "って本当？"
 
 	para "すごいなあ！"
 	line "カントーにもそんな"
@@ -162,7 +162,7 @@ CeladonCityLassText_Mobile: ; unreferenced
 	done
 
 CeladonCityLassText:
-	text "じめんをみてあるくと"
+	text "地面をみて歩くと"
 	line "めがまわっちゃうよ。"
 	done
 
@@ -175,9 +175,9 @@ CeladonCitySignText:
 
 CeladonGymSignText:
 	text "タマムシシティジム"
-	line "リーダー：エリカ"
+	line "リーダー:エリカ"
 
-	para "しぜんをあいするひめ"
+	para "自然をあいするひめ"
 	done
 
 CeladonCityDeptStoreSignText:
@@ -192,7 +192,7 @@ CeladonCityMansionSignText:
 
 CeladonCityGameCornerSignText:
 if DEF(_CRYSTAL_AU)
-	text "おとなのあそびば"
+	text "大人のあそびば"
 	line "ゲームコーナー"
 	done
 else
@@ -205,9 +205,9 @@ CeladonCityTrainerTipsText:
 	text "トレーナーのチエ！"
 
 	para "エフェクトガードで"
-	line "のうりょくがさがらない"
+	line "能力がさがらない"
 
-	para "どうぐのかいものは"
+	para "道具のかいものは"
 	line "タマムシデパートへ"
 	cont "おこしください！"
 	done

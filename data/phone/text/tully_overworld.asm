@@ -1,38 +1,38 @@
 TullyAskNumber1Text:
 	text "やあ、きみも"
-	line "さいきょう めざすか？"
+	line "さい今日 めざすか？"
 	cont "おれと おなじだな！"
-	cont "なかま だぜ！"
+	cont "仲間 だぜ！"
 
-	para "みずべで どうぐを"
+	para "みずべで 道具を"
 	line "ひろったら わけて"
 	cont "やるぜ。"
 
-	para "でんわばんごう"
-	line "おしえて くれよ。"
+	para "電話番号"
+	line "教えて くれよ。"
 	done
 
 TullyAskNumber2Text:
-	text "みずべで どうぐを"
+	text "みずべで 道具を"
 	line "ひろったら わけて"
 	cont "やるぜ。"
 
-	para "でんわばんごう"
-	line "おしえて くれよ。"
+	para "電話番号"
+	line "教えて くれよ。"
 	done
 
 TullyNumberAcceptedText:
 	text "いいもの ひろったら"
-	line "でんわ するよ。"
+	line "電話 するよ。"
 	done
 
 TullyNumberDeclinedText:
 	text "そうかい？ じゃあ"
-	line "じぶんで つかうぜ。"
+	line "自分で 使うぜ。"
 	done
 
 TullyPhoneFullText:
-	text "でんわちょうが"
+	text "電話ちょうが"
 	line "。"
 
 	para "いっぱい だね。"
@@ -51,7 +51,7 @@ TullyRematchText:
 TullyGiftText:
 	text "おっ きたな！"
 
-	para "やくそくどおり"
+	para "約束どおり"
 	line "これ やるぜ！"
 	done
 

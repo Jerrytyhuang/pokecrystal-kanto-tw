@@ -120,8 +120,8 @@ TwinsAnnandanne1SeenText:
 	done
 
 TwinsAnnandanne1BeatenText:
-	text "ふたり「うーん…"
-	line "ちょっと つよいわね。"
+	text "二人「うーん…"
+	line "ちょっと 強いわね。"
 	done
 
 TwinsAnnandanne1AfterBattleText:
@@ -136,13 +136,13 @@ TwinsAnnandanne2SeenText:
 	done
 
 TwinsAnnandanne2BeatenText:
-	text "ふたり「うーん…"
-	line "ちょっと つよいわね。"
+	text "二人「うーん…"
+	line "ちょっと 強いわね。"
 	done
 
 TwinsAnnandanne2AfterBattleText:
 	text "アニ「わたしたちと"
-	line "ポケモンの きもちは"
+	line "ポケモンの 気持ちは"
 	cont "ひとつ なの。"
 	done
 
@@ -155,22 +155,22 @@ PsychicGregSeenText:
 	done
 
 PsychicGregBeatenText:
-	text "まけた。かなしい"
+	text "まけた。悲しい"
 	line "な…"
 	done
 
 PsychicGregAfterBattleText:
 	text "ねむり や まひは"
-	line "しょうぶの いい"
+	line "勝負の いい"
 	cont "テクニック だぞ。"
 	done
 
 MeetSunnyText:
 	text "ニチコ「やあ！"
 
-	para "にちようびの"
+	para "にち曜日の"
 	line "ニチコ だよ。つまり"
-	cont "きょうは にちようび！"
+	cont "今日は にち曜日！"
 	done
 
 SunnyGivesGiftText1:
@@ -197,16 +197,16 @@ SunnyGaveGiftText:
 
 	para "あっ！ おもいだした！"
 
-	para "でんき タイプの"
+	para "電気 タイプの"
 	line "ポケモンに もたせて。"
 
 	para "ツキコねえちゃんが"
-	line "でんき わざが"
+	line "電気 わざが"
 	cont "つよくなる って！"
 	done
 
 SunnySundayText:
-	text "ニチコ「きょうだいは"
+	text "ニチコ「今日だいは"
 	line "ツキコ、ヒコ、"
 	cont "ミズオ、モクオ、"
 	cont "カネオ、そして"
@@ -217,13 +217,13 @@ SunnySundayText:
 	done
 
 SunnyNotSundayText:
-	text "ニチコ「きょうは"
-	line "にちようび じゃない？"
-	cont "あれ… わすれた！"
+	text "ニチコ「今日は"
+	line "にち曜日 じゃない？"
+	cont "あれ… 忘れた！"
 	done
 
 Route37SignText:
-	text "37ばん どうろ"
+	text "37ばん 道路"
 	done
 
 Route37_MapEvents:

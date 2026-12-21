@@ -46,23 +46,23 @@ Route15Gate2FG1BinocularsText:
 
 Route15Gate2FG1AideAskText:
 	text "やあ！ おぼえてる？"
-	line "オーキドはかせの"
+	line "オーキド博士の"
 	cont "。"
-	para "ポケモンを 50しゅるい"
+	para "ポケモンを 50種類"
 	line "つかまえていたら"
-	para "いい どうぐを"
+	para "いい 道具を"
 	line "あげるよ。"
 	done
 
 Route15Gate2FG1AideGiveText:
 	text "すごいな！"
-	line "50しゅるい いじょう"
+	line "50種類 いじょう"
 	cont "つかまえたんだね！"
 	cont "これを あげるよ！"
 	done
 
 Route15Gate2FG1AideNotEnoughText:
-	text "まだ 50しゅるい いか…"
+	text "まだ 50種類 いか…"
 	line "つかまえたら"
 	cont "また きてくれよ！"
 	done

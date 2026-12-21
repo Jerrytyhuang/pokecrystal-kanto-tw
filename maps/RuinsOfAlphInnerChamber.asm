@@ -40,7 +40,7 @@ RuinsOfAlphInnerChamberStatue:
 	jumptext RuinsOfAlphInnerChamberStatueText
 
 RuinsOfAlphStrangePresenceText:
-	text "なんだかふしぎな"
+	text "なんだか不思議な"
 	line "けはいがする……"
 	done
 

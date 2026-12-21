@@ -36,9 +36,9 @@ MahoganyRedGyaradosSpeechHouseBlackBeltText:
 	text "湖に赤いギャラドスが"
 	line "現れたらしいよ。"
 
-	para "変だな、普段は"
-	line "普通のギャラドスさえ"
-	cont "滅多にいないのに…"
+	para "変だな、ふだんは"
+	line "ふつうのギャラドスさえ"
+	cont "めったにいないのに…"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText:

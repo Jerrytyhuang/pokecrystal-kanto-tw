@@ -52,7 +52,7 @@ BirdKeeperTheoSeenText:
 	done
 
 BirdKeeperTheoBeatenText:
-	text "ほんとうに"
+	text "本当に"
 	line "心配してるんだな……"
 	done
 
@@ -67,13 +67,13 @@ BirdKeeperTheoAfterBattleText:
 
 SailorTerrellSeenText:
 	text "ふなのりはやさしくて"
-	line "つよいんだ。"
+	line "強いんだ。"
 	cont "きみはどうだい？"
 	done
 
 SailorTerrellBeatenText:
 	text "きみもやさしくて"
-	line "つよいんだな……"
+	line "強いんだな……"
 	done
 
 SailorTerrellAfterBattleText:
@@ -81,14 +81,14 @@ SailorTerrellAfterBattleText:
 	line "ジムをのぞくんだが、"
 
 	para "いつのまにか"
-	line "リーダーのつかう"
+	line "リーダーの使う"
 	cont "タイプがかわってたぜ。"
 	done
 
 GentlemanPrestonSeenText:
-	text "せかいじゅうをたびして"
+	text "世界じゅうをたびして"
 	line "きたえている。"
-	cont "ひとしょうぶたのむ。"
+	cont "ひと勝負たのむ。"
 	done
 
 GentlemanPrestonBeatenText:
@@ -97,7 +97,7 @@ GentlemanPrestonBeatenText:
 	done
 
 GentlemanPrestonAfterBattleText:
-	text "ミカンはむかし"
+	text "ミカンは昔"
 	line "イワークみたいないわ"
 	cont "タイプを使ってたんだ。"
 	done

@@ -276,7 +276,7 @@ CooltrainermJakeBeatenText:
 CooltrainermJakeAfterBattleText:
 	text "リーグで勝つのは"
 	line "そう簡単じゃない。"
-	para "もっと鍛えないとな。"
+	para "もっときたえないとな。"
 	para "リーグの四天王は"
 	line "ジムリーダーよりも"
 	cont "強いらしいぞ。"
@@ -317,7 +317,7 @@ CooltrainerfJoyceBeatenText:
 
 CooltrainerfJoyceAfterBattleText:
 	text "8人のジムリーダーを"
-	line "倒して"
+	line "たおして"
 	cont "自信があったんだが。"
 	para "次はもっと"
 	line "がんばらなきゃな。"
@@ -361,12 +361,12 @@ PsychicRichardBeatenText:
 PsychicRichardAfterBattleText:
 	text "人もポケモンも"
 	line "経験で成長するわ。"
-	para "なまけて天狗に"
+	para "なまけててんぐに"
 	line "ならないでね。"
 	done
 
 FisherScottSeenText:
-	text "きょうは調子が"
+	text "今日は調子が"
 	line "ばつぐんなんだ！"
 	para "チャンピオンにだって"
 	line "勝てそうだよ！"
@@ -378,7 +378,7 @@ FisherScottBeatenText:
 	done
 
 FisherScottAfterBattleText:
-	text "釣りと同じで"
+	text "つりと同じで"
 	line "ポケモン勝負も"
 	cont "あきらめたら終わりだ"
 	done

@@ -68,7 +68,7 @@ MtMoon1FTM12:
 
 TrainerMtMoon1FHikerSeenText:
 	text "うわっ！おどかすなよ"
-	line "なんだ、こどもか"
+	line "なんだ、子供か"
 	cont "！"
 	done
 
@@ -77,12 +77,12 @@ TrainerMtMoon1FHikerBeatenText:
 	done
 
 TrainerMtMoon1FHikerAfterText:
-	text "こどもはここは"
+	text "子供はここは"
 	line "だめだぞ！"
 	done
 
 TrainerMtMoon1FYoungsterSeenText:
-	text "きみもたんけんかい？"
+	text "きみも探検かい？"
 	done
 
 TrainerMtMoon1FYoungsterBeatenText:
@@ -90,7 +90,7 @@ TrainerMtMoon1FYoungsterBeatenText:
 	done
 
 TrainerMtMoon1FYoungsterAfterText:
-	text "おんなのこにいいとこ"
+	text "女の子にいいとこ"
 	line "みせたいんだ。"
 	done
 
@@ -117,12 +117,12 @@ TrainerMtMoon1FSuperNerdBeatenText:
 	done
 
 TrainerMtMoon1FSuperNerdAfterText:
-	text "もっとつよいのを"
+	text "もっと強いのを"
 	line "さがさないと。"
 	done
 
 TrainerMtMoon1FLass2SeenText:
-	text "なに？ともだちを"
+	text "なに？友達を"
 	line "まってるだけだよ。"
 	done
 
@@ -160,12 +160,12 @@ TrainerMtMoon1FBugCatcher2BeatenText:
 
 TrainerMtMoon1FBugCatcher2AfterText:
 	text "ズバットはやっかいだ！"
-	line "でも１ぴきつかまえると"
+	line "でも1ぴきつかまえると"
 	cont "やくにたつぞ。"
 	done
 
 MtMoon1FZubatSignText:
-	text "きゅうけつにちゅうい！"
+	text "きゅうけつに注意！"
 	line "！"
 	done
 MountMoonEra1_MapEvents:

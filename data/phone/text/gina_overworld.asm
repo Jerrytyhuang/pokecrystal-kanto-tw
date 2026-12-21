@@ -1,32 +1,32 @@
 GinaAskNumber1Text:
-	text "つよい トレーナーを"
-	line "みると おうえん"
+	text "強い トレーナーを"
+	line "見ると おうえん"
 	cont "したく なるの。"
 
 	para "さんぽの ときに"
-	line "どうぐを ひろうの。"
+	line "道具を ひろうの。"
 
 	para "なにか ひろったら"
 	line "きみに あげるよ！"
 
-	para "でんわばんごうを"
-	line "おしえて くれる？"
+	para "電話番号を"
+	line "教えて くれる？"
 
 	para "ひろったら すぐに"
-	line "でんわ するから。"
+	line "電話 するから。"
 	done
 
 GinaAskNumber2Text:
-	text "どうぐを ひろったら"
+	text "道具を ひろったら"
 	line "きみに あげるよ！"
 
-	para "でんわばんごうを"
-	line "おしえて くれる？"
+	para "電話番号を"
+	line "教えて くれる？"
 	done
 
 GinaNumberAcceptedText:
 	text "ひろったら すぐに"
-	line "でんわ するから！"
+	line "電話 するから！"
 	done
 
 GinaNumberDeclinedText:
@@ -36,7 +36,7 @@ GinaNumberDeclinedText:
 	done
 
 GinaPhoneFullText:
-	text "でも でんわちょうが"
+	text "でも 電話ちょうが"
 	line "いっぱい だよ！"
 	done
 

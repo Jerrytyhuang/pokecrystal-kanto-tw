@@ -306,10 +306,10 @@ AzaleaTownPlayerLeavesKurtsHouseMovement:
 	step_end
 
 AzaleaTownRivalBeforeText:
-	text "……おまえにきく。"
+	text "……おまえに聞く。"
 	para "ロケットだんが"
-	line "ふっかつしたってのは"
-	para "ほんとうか？"
+	line "ふっ勝つしたってのは"
+	para "本当か？"
 	line "なんだと？たおした？"
 	cont "ハッ！ウソをつくな。"
 	para "ほんきでいってるのか？"
@@ -326,22 +326,22 @@ AzaleaTownRivalWinText:
 	done
 
 AzaleaTownRivalAfterText:
-	text "おれはよわいやつが"
+	text "おれは弱いやつが"
 	para "だいきらいだ。"
 	line "ポケモンでも"
 	cont "トレーナーでもな。"
 	para "おれはつよくなって"
-	line "よわいやつをぜんぶ"
+	line "弱いやつをぜんぶ"
 	cont "けしさってやる。"
 	para "ロケットだんもそうだ。"
 	para "むれているときは"
 	line "えらそうにしているが"
-	para "ひとりになったとたん"
+	para "一人になったとたん"
 	line "よわっちくなる。"
 	para "どいつもこいつも"
 	para "じゃまだ、どけ！"
 	line "おまえみたいな"
-	cont "よわいやつはじゃまだ。"
+	cont "弱いやつはじゃまだ。"
 	done
 
 AzaleaTownRivalLossText:
@@ -350,28 +350,28 @@ AzaleaTownRivalLossText:
 	done
 
 AzaleaTownEthanBeforeText:
-	text "ヒビキ：<PLAYER>！"
+	text "ヒビキ:<PLAYER>！"
 	line "こんどはピカチュウだけ"
 	cont "じゃかたせないぞ！"
-	para "32ばんどうろで"
-	line "でんきがきかないウパー"
+	para "32ばん道路で"
+	line "電気がきかないウパー"
 	cont "をつかまえたんだ！"
 	para "たたかったばかりだが"
-	line "しょうぶだ！"
+	line "勝負だ！"
 	done
 
 AzaleaTownEthanWinText:
-	text "ヒビキ：くそっ……"
+	text "ヒビキ:くそっ……"
 	line "ウパーでもダメか！"
 	done
 
 AzaleaTownEthanLossText:
-	text "ヒビキ：やったあ！"
+	text "ヒビキ:やったあ！"
 	line "とっくんのせいかだ！"
 	done
 
 AzaleaTownEthanAfterText:
-	text "ヒビキ：さすがだな、"
+	text "ヒビキ:さすがだな、"
 	line "チャンピオンには"
 	para "まだかなわないや。"
 	line "もっときたえてくるよ！"
@@ -387,7 +387,7 @@ AzaleaTownRocket1Text:
 AzaleaTownRocket2Text:
 	text "おいしいシッポって"
 	line "しってるか？うまいぞ！"
-	para "いいことをおしえて"
+	para "いいことを教えて"
 	line "やっただろ？"
 	done
 
@@ -410,7 +410,7 @@ AzaleaTownTeacherText:
 	text "ガンテツにボールを"
 	line "つくってもらいに"
 	para "きたのかい？"
-	line "そういうひとがおおいよ"
+	line "そういう人がおおいよ"
 	done
 
 AzaleaTownYoungsterText:
@@ -425,7 +425,7 @@ AzaleaTownYoungsterText:
 	done
 
 AzaleaTownSlowpokeText1:
-	text "ヤドン：……"
+	text "ヤドン:……"
 	para "<……> <……> <……>"
 	done
 
@@ -434,7 +434,7 @@ AzaleaTownSlowpokeText2:
 	done
 
 WoosterText:
-	text "ウパー：グヨ……"
+	text "ウパー:グヨ……"
 	done
 
 AzaleaTownKurtText1:
@@ -445,8 +445,8 @@ AzaleaTownKurtText1:
 	done
 
 AzaleaTownKurtText2:
-	text "<PLAYER>，"
-	line "ＧＳボールをかえすよ！"
+	text "<PLAYER>、"
+	line "ジーエスボールをかえすよ！"
 	done
 
 AzaleaTownKurtText3:
@@ -457,8 +457,8 @@ AzaleaTownKurtText3:
 
 AzaleaTownSignText:
 	text "ヒワダタウン"
-	para "ひととポケモンが"
-	line "しあわせにくらす"
+	para "人とポケモンが"
+	line "しあわせに暮らす"
 	cont "まち"
 	done
 
@@ -469,8 +469,8 @@ KurtsHouseSignText:
 AzaleaGymSignText:
 	text "ヒワダタウン"
 	line "ポケモンジム"
-	para "リーダー：ツクシ"
-	para "あるくむしポケモン"
+	para "リーダー:ツクシ"
+	para "歩くむしポケモン"
 	line "だいひゃっか"
 	done
 
@@ -480,7 +480,7 @@ SlowpokeWellSignText:
 	para "ヤドンがあくびをすると"
 	line "あめがふるという"
 	cont "いいつたえがある。"
-	para "きろくでは"
+	para "記録では"
 	line "400ねんまえに"
 	cont "ヤドンのあくびで"
 	cont "ひでりがおわった。"

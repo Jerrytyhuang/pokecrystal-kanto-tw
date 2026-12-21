@@ -134,7 +134,7 @@ TrainerSilphCo4FG1CBeatenText:
 	done
 
 TrainerSilphCo4FG1CAfterText:
-	text "１１かいの"
+	text "11かいの"
 	line "ボスに"
 	cont "ほうこくしないと！"
 	done

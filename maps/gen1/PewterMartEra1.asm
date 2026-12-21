@@ -23,7 +23,7 @@ PewterMartG1YoungsterScriptText:
 	line "変なさかなポケモンを"
 	cont "かわされたんだ！"
 	para "ものすごくよわくて"
-	line "５００円もしたのに！"
+	line "500円もしたのに！"
 	done
 
 PewterMartG1SuperNerdScriptText:

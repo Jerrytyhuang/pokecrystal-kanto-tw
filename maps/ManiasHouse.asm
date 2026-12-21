@@ -100,20 +100,20 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 ManiaText_AskLookAfterShuckle:
-	text "こ、怖かったよ！"
+	text "こ、こわかったよ！"
 
-	para "君くらいの年齢で"
-	line "目つきの悪い長髪の"
-	cont "男が押し入ったんだ。"
+	para "きみくらいのねんれいで"
+	line "目つきの悪いちょうはつの"
+	cont "男がおしいったんだ。"
 
-	para "怖くて大事な"
-	line "ポケモンを渡したよ！"
+	para "こわくて大事な"
+	line "ポケモンをわたしたよ！"
 
-	para "もう1匹残ってるけど"
+	para "もう1ひき残ってるけど"
 	line "また来られたら"
 	cont "どうしよう？"
 
-	para "君、強そうだから"
+	para "きみ、強そうだから"
 	line "この子を預かって"
 	cont "くれないかい？"
 	done
@@ -157,11 +157,11 @@ ManiaText_ShuckleNotThere:
 	done
 
 ManiaText_ShuckleLikesYou:
-	text "すっかり君に"
-	line "懐いてるみたいだね。"
+	text "すっかりきみに"
+	line "なついてるみたいだね。"
 
 	para "よし、この子は"
-	line "君にあげるよ。"
+	line "きみにあげるよ。"
 
 	para "でも絶対に"
 	line "大切にしてあげてね！"
@@ -169,19 +169,19 @@ ManiaText_ShuckleLikesYou:
 
 ManiaText_SameAsBeingRobbed:
 	text "だめだよ、そんな…"
-	line "奪われたのと"
+	line "うばわれたのと"
 	cont "同じじゃないか。"
 	done
 
 ManiaText_HappinessSpeech:
 	text "優しい飼い主と"
-	line "一緒ならポケモンも"
+	line "いっしょならポケモンも"
 	cont "幸せなんだよ。"
 	done
 
 ManiaText_ShuckleIsYourLastMon:
 	text "ぼくが返してもらうと"
-	line "君は何で戦うんだい？"
+	line "きみは何で戦うんだい？"
 	cont "困るだろう？"
 	done
 

@@ -21,10 +21,10 @@ Route29Route46GateOfficerText:
 
 Route29Route46GateYoungsterText:
 	text "このさきには"
-	line "べつのしゅるいの"
+	line "べつの種類の"
 	cont "ポケモンがいるよ。"
 	para "ぜんぶあつめたいなら"
-	line "いろいろさがしてね。"
+	line "いろいろ探してね。"
 	done
 
 Route29Route46Gate_MapEvents:

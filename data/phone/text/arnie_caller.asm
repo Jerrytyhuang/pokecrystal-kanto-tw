@@ -2,9 +2,9 @@ ArnieMonIsSoCuteText:
 	text "ぼくはいつも"
 	line "@"
 	text_ram wStringBuffer4
-	text "と一緒さ！"
+	text "といっしょさ！"
 
-	para "すごく可愛いんだ。"
+	para "すごくかわいいんだ。"
 	line "大好きだよ！"
 	done
 
@@ -85,8 +85,8 @@ ArnieHurryText:
 	line "こないのかい？"
 
 	para "はやくないと"
-	line "ヤンヤンマ逃すよ。"
+	line "ヤンヤンマのがすよ。"
 
-	para "35ばんどうろへ！"
+	para "35ばん道路へ！"
 	line "！"
 	done

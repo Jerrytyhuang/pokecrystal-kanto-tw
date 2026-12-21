@@ -70,7 +70,7 @@ TrainerRoute21G1AAfterText:
 
 TrainerRoute21G1BSeenText:
 	text "たいりょう だぞ！"
-	line "しょうぶ するか？"
+	line "勝負 するか？"
 	done
 
 TrainerRoute21G1BBeatenText:
@@ -84,8 +84,8 @@ TrainerRoute21G1BAfterText:
 	done
 
 TrainerRoute21G1CSeenText:
-	text "うみは こころも"
-	line "からだも あらって"
+	text "うみは 心も"
+	line "体も あらって"
 	cont "くれるんだ！"
 	done
 
@@ -100,11 +100,11 @@ TrainerRoute21G1CAfterText:
 
 TrainerRoute21G1DSeenText:
 	text "およいでるだけで"
-	line "なにが わるい？"
+	line "なにが 悪い？"
 	done
 
 TrainerRoute21G1DBeatenText:
-	text "ひきょうな"
+	text "ひ今日な"
 	line "ふいうちだ！"
 	done
 
@@ -142,7 +142,7 @@ TrainerRoute21G1FBeatenText:
 
 TrainerRoute21G1FAfterText:
 	text "もう つかれたよ！"
-	line "でも じてんしゃと"
+	line "でも 自転車と"
 	cont "マラソンが"
 	cont "のこってるんだ！"
 	done

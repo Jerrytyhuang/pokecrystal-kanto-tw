@@ -1,7 +1,7 @@
 	db "たいよう@" ; species name
 	dw 9, 265 ; height (dm), weight (hg)
 
-	db   "あいてのつぎのうごきを"
+	db   "相手のつぎのうごきを"
 	next "よちするときには"
 	next "ふたまたにわかれた"
 

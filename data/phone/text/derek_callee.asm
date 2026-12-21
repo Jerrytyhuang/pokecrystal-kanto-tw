@@ -2,21 +2,21 @@ DerekAnswerPhoneText:
 	text "やあ <PLAY_G>かな？"
 
 	para "おはようピカ。"
-	line "げんきピカ？"
+	line "元気ピカ？"
 	done
 
 DerekAnswerPhoneDayText:
 	text "やあ <PLAY_G>かな？"
 
 	para "こんにちはピカ。"
-	line "げんきピカ？"
+	line "元気ピカ？"
 	done
 
 DerekAnswerPhoneNiteText:
 	text "やあ <PLAY_G>かな？"
 
 	para "こんばんはピカ。"
-	line "げんきピカ？"
+	line "元気ピカ？"
 	done
 
 DerekGreetText:
@@ -25,8 +25,8 @@ DerekGreetText:
 
 	para "ぼく @"
 	text_ram wStringBuffer3
-	text "，"
-	line "げんきピカ？"
+	text "、"
+	line "元気ピカ？"
 	done
 
 DerekGreetDayText:
@@ -35,8 +35,8 @@ DerekGreetDayText:
 
 	para "ぼく @"
 	text_ram wStringBuffer3
-	text "，"
-	line "げんきピカ？"
+	text "、"
+	line "元気ピカ？"
 	done
 
 DerekGreetNiteText:
@@ -58,6 +58,6 @@ DerekGenericText:
 	para "が わらったんだ！"
 	line "！"
 
-	para "きもちが つうじてる"
+	para "気持ちが つうじてる"
 	line "からに ちがいない！"
 	done

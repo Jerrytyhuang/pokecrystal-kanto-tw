@@ -35,7 +35,7 @@ ChadGreetText:
 	para "ボク、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "げんきだった？"
+	line "元気だった？"
 	done
 
 ChadGreetDayText:
@@ -45,7 +45,7 @@ ChadGreetDayText:
 	para "ボク、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "げんきだった？"
+	line "元気だった？"
 	done
 
 ChadGreetNiteText:
@@ -55,22 +55,22 @@ ChadGreetNiteText:
 	para "ボク、@"
 	text_ram wStringBuffer3
 	text "。"
-	line "げんきだった？"
+	line "元気だった？"
 	done
 
 ChadGenericText:
 	text "きみのポケモンたちは"
-	line "げんきかい？"
+	line "元気かい？"
 
-	para "オーキドはかせの"
+	para "オーキド博士の"
 	line "しりあいだもん、"
-	cont "げんきにきまってるね！"
+	cont "元気にきまってるね！"
 
 	para "ボクのポケモンも"
-	line "とってもげんきだよ。"
+	line "とっても元気だよ。"
 
 	para "なんせボクのゆめは"
-	line "ポケモンはかせだから"
+	line "ポケモン博士だから"
 	cont "とうぜんといえば"
 	cont "とうぜんだけどね。"
 	done

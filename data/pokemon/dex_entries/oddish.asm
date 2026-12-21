@@ -2,8 +2,8 @@
 	dw 5, 54 ; height (dm), weight (hg)
 
 	db   "昼間はまぶしい光を"
-	next "避けて涼しい地面の"
-	next "中に潜っている。"
+	next "さけてすずしい地面の"
+	next "中にもぐっている。"
 
 	page "夜になると月の光を"
 	next "たくさん浴びて"

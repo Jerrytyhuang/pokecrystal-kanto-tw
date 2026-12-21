@@ -417,7 +417,7 @@ Route36SuicuneMovement:
 UseSquirtbottleText:
 	text "へんな木がある。"
 	line "ゼニガメじょうろを"
-	cont "つかってみますか？"
+	cont "使ってみますか？"
 	done
 
 UsedSquirtbottleText:
@@ -461,7 +461,7 @@ RockSmashGuyText1:
 	para "あの木をへしおって"
 	line "やろうとおもったんだ。"
 	cont "でもダメだった！"
-	para "オレってよわいなあ！"
+	para "オレって弱いなあ！"
 	line "あのじゃまな木を"
 	done
 
@@ -513,7 +513,7 @@ Route36LassText_ClearedSudowoodo:
 	done
 
 PsychicMarkSeenText:
-	text "きみのこころをよむぞ！"
+	text "きみの心をよむぞ！"
 	done
 
 PsychicMarkBeatenText:
@@ -521,13 +521,13 @@ PsychicMarkBeatenText:
 	done
 
 PsychicMarkAfterBattleText:
-	text "あいてのかんがえが"
+	text "相手のかんがえが"
 	line "わかればもっと"
 	cont "つよくなれるのに。"
 	done
 
 SchoolboyAlan1SeenText:
-	text "べんきょうのおかげで"
+	text "勉強のおかげで"
 	line "どんなポケモンにも"
 	cont "たいおうできるぞ！"
 	done
@@ -539,15 +539,15 @@ SchoolboyAlan1BeatenText:
 
 SchoolboyAlanBooksText:
 	text "くそっ。"
-	line "まいにち5じかんも"
-	cont "べんきょうしてるのに。"
-	para "べんきょうはほんを"
+	line "毎日5時間も"
+	cont "勉強してるのに。"
+	para "勉強はほんを"
 	line "よむだけじゃないんだな"
 	done
 
 MeetArthurText:
 	text "モクオ「きみはだれ？"
-	para "ボクはもくようびの"
+	para "ボクはもく曜日の"
 	line "モクオだよ。"
 	done
 
@@ -557,7 +557,7 @@ ArthurGivesGiftText:
 
 ArthurGaveGiftText:
 	text "モクオ「いわタイプの"
-	line "わざをつかうポケモンに"
+	line "わざを使うポケモンに"
 	cont "もたせてごらん。"
 	para "いわタイプのこうげきが"
 	line "つよくなるよ。"
@@ -565,19 +565,19 @@ ArthurGaveGiftText:
 
 ArthurThursdayText:
 	text "モクオ「ボクは"
-	line "もくようびのモクオ。"
-	para "7にんきょうだいの"
+	line "もく曜日のモクオ。"
+	para "7にん今日だいの"
 	line "じなんなんだよ。"
 	done
 
 ArthurNotThursdayText:
-	text "モクオ「きょうは"
-	line "もくようびじゃない。"
+	text "モクオ「今日は"
+	line "もく曜日じゃない。"
 	cont "ざんねんだなあ。"
 	done
 
 Route36SignText:
-	text "36ばんどうろ"
+	text "36ばん道路"
 	done
 
 RuinsOfAlphNorthSignText:
@@ -587,10 +587,10 @@ RuinsOfAlphNorthSignText:
 
 Route36TrainerTips1Text:
 	text "おとくなけいじばん"
-	para "おなじしゅるいの"
+	para "おなじ種類の"
 	line "ポケモンでも、"
-	cont "のうりょくはちがう。"
-	para "さいしょはにている"
+	cont "能力はちがう。"
+	para "最初はにている"
 	line "かもしれない。"
 	para "でもそだつにつれて"
 	line "だんだんとさが"
@@ -603,7 +603,7 @@ Route36TrainerTips2Text:
 	line "いつでもいりぐちに"
 	cont "もどれる。"
 	para "どうくつなどの"
-	line "たんけんにべんりだ。"
+	line "探検にべんりだ。"
 	done
 
 Route36_MapEvents:

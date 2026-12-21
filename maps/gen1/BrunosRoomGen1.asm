@@ -61,17 +61,17 @@ BrunoG1Script:
 
 
 BrunoG1IntroText:
-	text "オレは　してんのうの"
+	text "オレは 四天王の"
 	line "シバだ！"
-	para "きびしい　しゅぎょうで"
-	line "ひとも　ポケモンも"
+	para "きびしい しゅぎょうで"
+	line "ひとも ポケモンも"
 	cont "つよく"
 	cont "なれるのだ！"
-	para "オレは　ポケモンと"
-	line "いっしょに　まいにち"
+	para "オレは ポケモンと"
+	line "いっしょに 毎日"
 	cont "きたえている！"
 	para "<PLAYER>！"
-	para "圧倒的な力で"
+	para "あっとう的な力で"
 	line "おまえを"
 	cont "たたきつぶす！"
 	para "ウーッ！"
@@ -79,18 +79,18 @@ BrunoG1IntroText:
 
 BrunoG1WinText:
 	text "なぜだ！"
-	line "オレが　まけるとは！"
+	line "オレが 負けるとは！"
 	prompt
 
 BrunoG1AfterText:
-	text "オレの　やくめは"
+	text "オレの やくめは"
 	line "おわった！"
-	para "つぎの　ちょうせんへ"
-	line "すすむが　いい！"
+	para "つぎの ちょうせんへ"
+	line "すすむが いい！"
 	done
 
 BrunoG1DontRunAwayText:
-	text "だれかの　こえ："
+	text "だれかの こえ:"
 	line "にげるな！"
 	done
 ; the movements / text live in this map's bank (a script can't point into Lorelei's bank)

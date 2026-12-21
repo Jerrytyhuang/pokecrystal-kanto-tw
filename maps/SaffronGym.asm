@@ -113,7 +113,7 @@ SaffronGymStatue:
 	jumpstd GymStatue2Script
 
 SabrinaIntroText:
-	text "ナツメ：くるのは"
+	text "ナツメ:くるのは"
 	line "わかっていたわ……"
 
 	para "3ねんまえから"
@@ -130,11 +130,11 @@ SabrinaIntroText:
 
 	para "あるの。"
 	line "のぞむならあたしの"
-	cont "ちょうのうりょくを！"
+	cont "ちょう能力を！"
 	done
 
 SabrinaWinLossText:
-	text "ナツメ：あなたのちから"
+	text "ナツメ:あなたの力"
 
 	para "よちをはるかに"
 	line "こえていたわ……"
@@ -152,9 +152,9 @@ ReceivedMarshBadgeText:
 	done
 
 SabrinaMarshBadgeText:
-	text "ナツメ：ゴールドバッジ"
+	text "ナツメ:ゴールドバッジ"
 	line "はひめられた"
-	cont "ちからをひきだすわ……"
+	cont "力をひきだすわ……"
 
 	para "あなたのつよさは"
 	line "よめなかったけれど"
@@ -165,50 +165,50 @@ SabrinaMarshBadgeText:
 	done
 
 SabrinaFightDoneText:
-	text "ナツメ：ポケモンへの"
-	line "あいがちょうのうりょく"
+	text "ナツメ:ポケモンへの"
+	line "あいがちょう能力"
 	cont "をこえたのね……"
 
-	para "あいのちからもひとつの"
-	line "ちょうのうりょくかも…"
+	para "あいの力もひとつの"
+	line "ちょう能力かも…"
 	done
 
 MediumRebeccaSeenText:
 	text "たおされたみんなの"
-	line "ちからがぼくのなかに"
+	line "力がぼくのなかに"
 	cont "あつまっている！"
 	done
 
 MediumRebeccaBeatenText:
-	text "つよい……"
+	text "強い……"
 	line "つよすぎる……"
 	done
 
 MediumRebeccaAfterBattleText:
-	text "そのちからのみなもとは"
+	text "その力のみなもとは"
 	line "いったいなんなんだ？"
 	done
 
 PsychicFranklinSeenText:
-	text "ちょうのうりょくとは"
-	line "こころのちからだ。"
+	text "ちょう能力とは"
+	line "心の力だ。"
 	done
 
 PsychicFranklinBeatenText:
-	text "きみのこころのほうが"
-	line "ぼくよりつよい！"
+	text "きみの心のほうが"
+	line "ぼくより強い！"
 	done
 
 PsychicFranklinAfterBattleText:
 	text "わざだけじゃなく"
-	line "こころもつよくなった。"
+	line "心もつよくなった。"
 	done
 
 MediumDorisSeenText:
 	text "フフフフ……"
 	line "ぜんぶおみとおしよ。"
 
-	para "こころがみえるの！"
+	para "心がみえるの！"
 	done
 
 MediumDorisBeatenText:
@@ -217,13 +217,13 @@ MediumDorisBeatenText:
 	done
 
 MediumDorisAfterBattleText:
-	text "くやしい！まけることも"
+	text "くやしい！負けることも"
 	line "よちしていたのに……"
 	done
 
 PsychicJaredSeenText:
 	text "となりのかくとうジムは"
-	line "むかしこのまちの"
+	line "昔このまちの"
 	cont "ジムだったのよ。"
 	done
 
@@ -255,7 +255,7 @@ SaffronGymGuideText:
 
 SaffronGymGuideWinText:
 	text "またすばらしい"
-	line "しょうぶだったな！"
+	line "勝負だったな！"
 	done
 
 SaffronGym_MapEvents:

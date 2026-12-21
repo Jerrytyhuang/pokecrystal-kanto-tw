@@ -4,28 +4,28 @@ ArnieAskNumber1Text:
 	cont "？"
 
 	para "ぜったいそうだとおもい"
-	line "ずっとさがしてるんだ。"
+	line "ずっと探してるんだ。"
 
-	para "みつけたらみんなに"
-	line "おしえてあげたくて"
+	para "見つけたらみんなに"
+	line "教えてあげたくて"
 	cont "たまらないんだ。"
 
 	para "そうだ！きみの"
-	line "ばんごうをおしえてよ。"
+	line "番号を教えてよ。"
 	done
 
 ArnieAskNumber2Text:
 	text "めずらしいポケモンを"
-	line "みつけたらしらせたい。"
+	line "見つけたらしらせたい。"
 
-	para "ばんごうをおしえて"
+	para "番号を教えて"
 	line "くれないか！"
 	done
 
 ArnieNumberAcceptedText:
 	text "すごいポケモンを"
-	line "みつけたらかならず"
-	cont "でんわするからね！"
+	line "見つけたらかならず"
+	cont "電話するからね！"
 	done
 
 ArnieNumberDeclinedText:
@@ -34,7 +34,7 @@ ArnieNumberDeclinedText:
 	done
 
 ArniePhoneFullText:
-	text "ばんごうをとうろくする"
+	text "番号をとうろくする"
 	line "あきがないみたいだ。"
 
 	para "あきができたら"

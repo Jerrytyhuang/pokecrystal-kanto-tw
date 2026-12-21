@@ -3,18 +3,18 @@ LizAskNumber1Text:
 	line "たび なの？"
 	cont "すてき ですね！"
 
-	para "ともだちに なりましょ"
-	line "でんわばんごうを"
-	cont "おしえて くれる？"
+	para "友達に なりましょ"
+	line "電話番号を"
+	cont "教えて くれる？"
 
 	para "たびの おはなしを"
 	line "きかせて ほしいの！"
 	done
 
 LizAskNumber2Text:
-	text "ともだちに なりましょ"
-	line "でんわばんごうを"
-	cont "おしえて くれる？"
+	text "友達に なりましょ"
+	line "電話番号を"
+	cont "教えて くれる？"
 
 	para "たびの おはなしを"
 	line "きかせて ほしいの！"
@@ -22,17 +22,17 @@ LizAskNumber2Text:
 
 LizNumberAcceptedText:
 	text "おもしろい はなしを"
-	line "きいたら でんわ"
+	line "きいたら 電話"
 	cont "するからね。"
 	done
 
 LizNumberDeclinedText:
-	text "あら… ともだちに"
+	text "あら… 友達に"
 	line "なって くれないの？"
 	done
 
 LizPhoneFullText:
-	text "まって！ でんわちょう"
+	text "まって！ 電話ちょう"
 	line "が いっぱい だよ！"
 	done
 

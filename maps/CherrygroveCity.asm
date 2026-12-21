@@ -385,12 +385,12 @@ GuideGentIntroText:
 	text "きみ、しんじんの"
 	line "トレーナー だな？"
 	cont "みれば わかるぞ！"
-	para "だいじょうぶ！"
-	line "だれだって さいしょは"
+	para "大事ょうぶ！"
+	line "だれだって 最初は"
 	cont "しんじん なのだ！"
 	para "よかったら、"
 	line "わしが いろいろ"
-	cont "おしえて やろう。"
+	cont "教えて やろう。"
 	done
 
 GuideGentTourText1:
@@ -402,7 +402,7 @@ GuideGentPokecenterText:
 	text "ポケモンセンター だ。"
 	line "すぐに ポケモンを"
 	cont "なおして くれるぞ。"
-	para "よく つかうから"
+	para "よく 使うから"
 	line "おぼえて おくと"
 	cont "べんり じゃ。"
 	done
@@ -411,17 +411,17 @@ GuideGentMartText:
 	text "ここは"
 	line "フレンドリィショップ。"
 	para "モンスターボールや"
-	line "べんりな どうぐを"
+	line "べんりな 道具を"
 	cont "うって いる"
 	cont "おみせ だよ。"
 	done
 
 GuideGentRoute30Text:
 	text "この さきは"
-	line "30ばん どうろだ。"
+	line "30ばん 道路だ。"
 	para "トレーナーたちが"
 	line "じまんの ポケモンで"
-	cont "しょうぶ してくるぞ。"
+	cont "勝負 してくるぞ。"
 	done
 
 GuideGentSeaText:
@@ -460,15 +460,15 @@ GuideGentNoText:
 
 CherrygroveRivalText_Seen:
 	text "<……> <……> <……>"
-	para "けんきゅうじょで"
+	para "研究所で"
 	line "ポケモン もらったのか"
 	para "もったいない。"
-	line "おまえみたいなよわいや"
+	line "おまえみたいな弱いや"
 	para "<……> <……> <……>"
 	para "わからん のか？"
 	line "？"
 	para "ふん、おれだって"
-	line "つよいポケモンもってる"
+	line "強いポケモンもってる"
 	para "みせて やるよ！"
 	done
 
@@ -480,21 +480,21 @@ RivalCherrygroveWinText:
 CherrygroveRivalText_YouLost:
 	text "<……> <……> <……>"
 	para "おれのなは ？？？。"
-	para "せかいで いちばん"
-	line "つよい トレーナーに"
+	para "世界で 一番"
+	line "強い トレーナーに"
 	cont "なって やる。"
 	done
 
 RivalCherrygroveLossText:
 	text "ふん。"
-	line "じかんの むだだ。"
+	line "時間の むだだ。"
 	done
 
 CherrygroveRivalText_YouWon:
 	text "<……> <……> <……>"
 	para "おれのなは ？？？。"
-	para "せかいで いちばん"
-	line "つよい トレーナーに"
+	para "世界で 一番"
+	line "強い トレーナーに"
 	cont "なって やる。"
 	done
 
@@ -503,12 +503,12 @@ CherrygroveEthanBeforeText:
 	line "さっきの ひと だれ？"
 	para "でも ここに いるなら"
 	line "ついでに ぼくとも"
-	cont "しょうぶ しようよ！"
+	cont "勝負 しようよ！"
 	done
 
 CherrygroveEthanWinText:
 	text "ヒビキ「2れんせんでも"
-	line "やっぱり つよいなぁ…"
+	line "やっぱり 強いなぁ…"
 	done
 
 CherrygroveEthanLossText:
@@ -518,8 +518,8 @@ CherrygroveEthanLossText:
 
 CherrygroveEthanAfterWinText:
 	text "ヒビキ「さすがだ！"
-	line "ピカチュウもあたらしい"
-	cont "なかまも てごわいな…"
+	line "ピカチュウも新しい"
+	cont "仲間も てごわいな…"
 	para "ぼくも きたえるから"
 	line "つぎに あうときは"
 	cont "もっと つよくなるよ！"
@@ -530,7 +530,7 @@ CherrygroveEthanAfterLossText:
 	line "あとで ずるいかも"
 	cont "しれないけどかちはかち"
 	para "おたがい つよくなって"
-	line "また しょうぶ しよう！"
+	line "また 勝負 しよう！"
 	done
 
 CherrygroveTeacherText_NoMapCard:
@@ -544,7 +544,7 @@ CherrygroveTeacherText_NoMapCard:
 
 CherrygroveTeacherText_HaveMapCard:
 	text "ポケモンといっしょなら"
-	line "どこでも たのしいよ。"
+	line "どこでも 楽しいよ。"
 	done
 
 CherrygroveYoungsterText_NoPokedex:
@@ -554,7 +554,7 @@ CherrygroveYoungsterText_NoPokedex:
 
 CherrygroveYoungsterText_HavePokedex:
 	text "みちの トレーナーと"
-	line "しょうぶ したんだ。"
+	line "勝負 したんだ。"
 	para "ぼくの ポケモン"
 	line "ボロボロに まけたよ！"
 	para "ポケモンセンターへ"
@@ -563,7 +563,7 @@ CherrygroveYoungsterText_HavePokedex:
 
 MysticWaterGuyTextBefore:
 	text "つかまえた ポケモンが"
-	line "どうぐをもってたんだ。"
+	line "道具をもってたんだ。"
 	para "たしか"
 	line "しんぴのしずく かな。"
 	para "ぼくは つかわないけど"
@@ -582,7 +582,7 @@ CherrygroveCitySignText:
 	done
 
 GuideGentsHouseSignText:
-	text "あんないじいさんのいえ"
+	text "案内じいさんのいえ"
 	done
 
 CherrygroveCity_MapEvents:

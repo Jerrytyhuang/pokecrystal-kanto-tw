@@ -9,20 +9,20 @@ WiltonMonHasGrownText:
 	done
 
 WiltonDefeatedMonText:
-	text "やせいの"
+	text "野生の"
 	line "@"
 	text_ram wStringBuffer4
 	text "……"
 
 	para "たおしたが、やはり"
-	line "しょうぶ より"
+	line "勝負 より"
 	cont "つりの ほうが"
-	cont "たのしい なあ。"
+	cont "楽しい なあ。"
 	done
 
 WiltonLostAMonText:
 	text "さっき あとすこしで"
-	line "やせいの"
+	line "野生の"
 	cont "@"
 	text_ram wStringBuffer4
 	text "。"
@@ -39,7 +39,7 @@ WiltonBattleRematchText:
 	cont "ぜんぜん つれん！"
 
 	para "ひまつぶし に"
-	line "しょうぶ しようぜ！"
+	line "勝負 しようぜ！"
 	cont "。"
 	done
 
@@ -49,7 +49,7 @@ WiltonHangUpText:
 
 WiltonFoundItemText:
 	text "つりを してたら"
-	line "どうぐが つれたぞ。"
+	line "道具が つれたぞ。"
 
 	para "@"
 	text_ram wStringBuffer5
@@ -75,15 +75,15 @@ WiltonNotBitingText:
 	para "まえほど つれない"
 	line "なあ…"
 
-	para "ぜひ しょうぶ"
+	para "ぜひ 勝負"
 	line "して くれよ！"
 	done
 
 WiltonWantThisText:
-	text "どうぐは いらんのか？"
+	text "道具は いらんのか？"
 	line "ないのか？"
 
-	para "え？ ばしょが"
+	para "え？ 場所が"
 	line "わからん のか？"
 
 	para "@"

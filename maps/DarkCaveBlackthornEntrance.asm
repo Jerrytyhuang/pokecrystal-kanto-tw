@@ -32,7 +32,7 @@ DarkCaveBlackthornEntranceTMSnore:
 	itemball TM_SNORE
 
 DarkCaveBlackthornEntrancePharmacistText1:
-	text "うわっ！驚かせや"
+	text "うわっ！おどろかせや"
 	line "がって！"
 
 	para "くろいメガネのせいで"
@@ -50,7 +50,7 @@ DarkCaveBlackthornEntrancePharmacistText1:
 
 DarkCaveBlackthornEntrancePharmacistText2:
 	text "くろいメガネは悪技の"
-	line "威力を上げるぞ。"
+	line "いりょくを上げるぞ。"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

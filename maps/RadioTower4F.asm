@@ -110,33 +110,33 @@ RadioTower4FFisherText:
 	done
 
 RadioTower4FDJMaryText:
-	text "クルミ：どうして？"
+	text "クルミ:どうして？"
 	line "こんなめにあうの？"
 	cont "？"
 	para "ニャース、たすけて！"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
-	text "クルミ：おお！"
+	text "クルミ:おお！"
 	line "ちいさなすくいぬし！"
 	para "おれいにこれを"
 	line "うけとってくれる？"
 	done
 
 RadioTower4FDJMaryText_GivePinkBow:
-	text "クルミ：ノーマルわざを"
-	line "つかうポケモンに"
+	text "クルミ:ノーマルわざを"
+	line "使うポケモンに"
 	cont "ぴったりよ。"
 	done
 
 RadioTower4FDJMaryText_After:
-	text "クルミ：オーキドの"
+	text "クルミ:オーキドの"
 	line "ポケモンこうざも"
 	cont "きいてね！"
 	done
 
 RadioTowerMeowthText:
-	text "ニャース：ニャア……"
+	text "ニャース:ニャア……"
 	done
 
 GruntM10SeenText:
@@ -151,7 +151,7 @@ GruntM10BeatenText:
 
 GruntM10AfterBattleText:
 	text "しんじられない！"
-	line "オレがまけるなんて！"
+	line "オレが負けるなんて！"
 	done
 
 Executivem2SeenText:
@@ -208,11 +208,11 @@ ScientistRichAfterBattleText:
 	done
 
 RadioTower4FProductionSignText:
-	text "4かい　せいさくぶ"
+	text "4かい せいさくぶ"
 	done
 
 RadioTower4FStudio2SignText:
-	text "4かい　だい2スタジオ"
+	text "4かい だい2スタジオ"
 	done
 
 RadioTower4F_MapEvents:

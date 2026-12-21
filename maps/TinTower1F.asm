@@ -308,10 +308,10 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "ミナキ：すばらしい！"
+	text "ミナキ:すばらしい！"
 	line "さいこうだ！"
 
-	para "こんなすごいしょうぶは"
+	para "こんなすごい勝負は"
 	line "はじめてみた。"
 
 	para "むねがアツくなる"
@@ -321,34 +321,34 @@ TinTower1FEusineSuicuneText:
 	line "<PLAYER>、きみは"
 	cont "もっとすごい！"
 
-	para "スイクンのふしぎな"
-	line "ちからがにじいろの"
+	para "スイクンの不思議な"
+	line "力がにじいろの"
 	cont "ポケモンをよぶという。"
 
 	para "もしかしたら"
-	line "きょうのことで"
+	line "今日のことで"
 	cont "あらわれるかもな。"
 
-	para "もっとふかくでんせつを"
-	line "しらべてみるよ。"
+	para "もっとふかく伝説を"
+	line "しらべて見るよ。"
 
-	para "いいしょうぶを"
+	para "いい勝負を"
 	line "みせてくれてありがとう"
 
 	para "またな、<PLAYER>！"
 	done
 
 TinTower1FSage1Text:
-	text "でんせつによると……"
+	text "伝説によると……"
 
-	para "ひととポケモンの"
-	line "こころがかよいあうとき"
+	para "人とポケモンの"
+	line "心がかよいあうとき"
 
 	para "にじいろのポケモンが"
 	line "まいおりるという……"
 
-	para "でんせつのポケモンが"
-	line "ぼくらひとをためして"
+	para "伝説のポケモンが"
+	line "ぼくら人をためして"
 	cont "いるのかな？"
 	done
 
@@ -357,7 +357,7 @@ TinTower1FSage2Text:
 	line "なもない3びきの"
 	cont "ポケモンがしんだ。"
 
-	para "かなしいことじゃ。"
+	para "悲しいことじゃ。"
 
 	para "しかし……"
 
@@ -377,9 +377,9 @@ TinTower1FSage2Text:
 	done
 
 TinTower1FSage3Text:
-	text "2つのとうはひとと"
+	text "2つのとうは人と"
 	line "ポケモンのゆうじょうと"
-	cont "きぼうをはぐくむため"
+	cont "希望をはぐくむため"
 	cont "たてられたという。"
 
 	para "700ねんまえのはなし"
@@ -393,7 +393,7 @@ TinTower1FSage4Text1:
 	done
 
 TinTower1FSage5Text1:
-	text "これがおまえをまもる。"
+	text "これがおまえを守る。"
 	line "うけとれ。"
 	done
 
@@ -419,7 +419,7 @@ TinTower1FEusineHoOhText:
 	para "すべてぼくの"
 	line "おもったとおりだ。"
 
-	para "けんきゅうのせいかも"
+	para "研究のせいかも"
 	line "なかなかだろ。"
 
 	para "これからもポケモンを"
@@ -427,8 +427,8 @@ TinTower1FEusineHoOhText:
 	done
 
 TinTower1FSage4Text2:
-	text "でんせつのポケモンは"
-	line "3つのちからをあらわす"
+	text "伝説のポケモンは"
+	line "3つの力をあらわす"
 
 	para "とうをうったいかずち。"
 
@@ -438,10 +438,10 @@ TinTower1FSage4Text2:
 	done
 
 TinTower1FSage5Text3:
-	text "でんせつのポケモンが"
+	text "伝説のポケモンが"
 	line "あらわれたとき……"
 
-	para "みたひとはみんな"
+	para "みた人はみんな"
 	line "おそれおののいた。"
 
 	para "さらに……"
@@ -449,7 +449,7 @@ TinTower1FSage5Text3:
 	para "むだとはしらずに"
 	line "こうげきしたものもいた"
 
-	para "でんせつのポケモンは"
+	para "伝説のポケモンは"
 	line "それをしってひとびとを"
 	cont "はなれていった。"
 	done
@@ -463,7 +463,7 @@ TinTower1FSage6Text2:
 	line "かんけいがあるらしい。"
 
 	para "アンノーンとスイクンは"
-	line "きっとふしぎな"
+	line "きっと不思議な"
 	cont "きずなでむすばれてる。"
 	done
 
