@@ -89,6 +89,7 @@ DEF NUM_CRYSTAL_RIVAL1 EQU const_value - 1 ; Kanto TW: Crystal's own rival fight
 	; era1-gen end
 
 	trainerclass POKEMON_PROF ; a
+	const OAK1
 
 	trainerclass WILL ; b
 	const WILL1

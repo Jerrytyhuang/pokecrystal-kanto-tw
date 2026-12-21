@@ -1,31 +1,31 @@
 	object_const_def
-	const SILVERCAVEROOM3_RED
+	const SILVERCAVEROOM3_OAK
 
 SilverCaveRoom3_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
 
-Red:
+OakSummitBoss:
 	special FadeOutMusic
 	faceplayer
 	opentext
-	writetext RedSeenText
+	writetext OakSummitSeenText
 	waitbutton
 	closetext
-	winlosstext RedWinLossText, RedWinLossText
-	loadtrainer RED, RED1
+	winlosstext OakSummitWinLossText, OakSummitWinLossText
+	loadtrainer POKEMON_PROF, OAK1
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
 	special FadeOutMusic
 	opentext
-	writetext RedLeavesText
+	writetext OakSummitLeavesText
 	waitbutton
 	closetext
 	special FadeOutToBlack
 	special ReloadSpritesNoPalettes
-	disappear SILVERCAVEROOM3_RED
+	disappear SILVERCAVEROOM3_OAK
 	pause 15
 	special FadeInFromBlack
 	pause 30
@@ -34,18 +34,31 @@ Red:
 	credits
 	end
 
-RedSeenText:
-	text "<……> <……> <……> <……> <……>"
-	line " <……> <……> <……> <……> <……>"
+OakSummitSeenText:
+	text "おお <PLAY_G>！"
+	line "ついに ここまで きたか！"
+
+	para "カントーと ジョウトの"
+	line "すべてを のりこえた きみに"
+	cont "わしの ほんきを みせよう。"
+
+	para "むかし ポケモンチャンピオンと"
+	line "よばれた オーキド ユキナリが"
+	cont "さいごの あいてじゃ！"
 	done
 
-RedWinLossText:
-	text "<……> <……> <……> <……> <……>"
+OakSummitWinLossText:
+	text "おお<……> みごとじゃ！"
+	line "きみと ポケモンの きずな"
+	cont "たしかに みとどけたぞ！"
 	done
 
-RedLeavesText:
-	text "<……> <……> <……> <……> <……>"
-	line " <……> <……> <……> <……> <……>"
+OakSummitLeavesText:
+	text "ありがとう <PLAY_G>。"
+	line "わしも むねが あつくなったぞ。"
+
+	para "これからも ポケモンたちと"
+	line "すばらしい たびを つづけなさい！"
 	done
 
 SilverCaveRoom3_MapEvents:
@@ -59,4 +72,4 @@ SilverCaveRoom3_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  9, 10, SPRITE_RED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Red, EVENT_RED_IN_MT_SILVER
+	object_event  9, 10, SPRITE_OAK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OakSummitBoss, EVENT_RED_IN_MT_SILVER
