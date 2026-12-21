@@ -480,7 +480,7 @@ endr
 	ret
 
 BT_ChrisName:
-	db "シーエイチアールアイエス@"
+	db "クリス@"
 
 Function17042c:
 	ld hl, w3_d202TrainerData

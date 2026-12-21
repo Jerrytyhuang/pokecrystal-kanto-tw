@@ -495,19 +495,16 @@ Route36NationalParkGateOfficer1GiveParkBallsText:
 	done
 
 Route36NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER>はディー:ビーユージーシー"
-	line "オーエヌティーイーエスティービーエー"
-	cont "エルエルエスこもらった！"
+	text "<PLAYER>は パークボールを"
+	line "{d:BUG_CONTEST_BALLS}こ もらった！"
 	done
 
 Route36NationalParkGateOfficer1ExplainsRulesText:
 	text "いちばんつよいむしポケモン"
 	line "をつかまえたらゆうしょうです"
 
-	para "せいげんじかんはディー:ビーユージー"
-	line "シーオーエヌティーイーエスティーエ"
-	cont "ムアイエヌユーティーイーエスぷんで"
-	cont "す。"
+	para "せいげんじかんは"
+	line "{d:BUG_CONTEST_MINUTES}ぷん です。"
 
 	para "ボールがなくなっても"
 	line "しゅうりょうとなります。"

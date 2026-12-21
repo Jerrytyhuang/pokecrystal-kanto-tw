@@ -152,9 +152,9 @@ GoldenrodGameCornerTMVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "わざマシン25 ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールわざマシン25シーオーアイエヌエス@"
-	db "わざマシン14 ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールわざマシン14シーオーアイエヌエス@"
-	db "わざマシン38 ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールわざマシン38シーオーアイエヌエス@"
+	db "わざマシン25　{d:GOLDENRODGAMECORNER_TM25_COINS}@"
+	db "わざマシン14　{d:GOLDENRODGAMECORNER_TM14_COINS}@"
+	db "わざマシン38　{d:GOLDENRODGAMECORNER_TM38_COINS}@"
 	db "やめる@"
 
 GoldenrodGameCornerPrizeMonVendorScript:
@@ -238,9 +238,9 @@ GoldenrodGameCornerPrizeMonVendorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "ケーシィ ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールエービーアールエーシーオーアイエヌエス@"
-	db "カラカラ ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールシーユービーオーエヌイーシーオーアイエヌエス@"
-	db "ソーナンス ディー:ジーオーエルディーイーエヌアールオーディージーエーエムイーシーオーアールエヌイーアールダブリューオービービーユーエフエフイーティーシーオーアイエヌエス@"
+	db "ケーシィ　　　{d:GOLDENRODGAMECORNER_ABRA_COINS}@"
+	db "カラカラ　　　{d:GOLDENRODGAMECORNER_CUBONE_COINS}@"
+	db "ソーナンス　　{d:GOLDENRODGAMECORNER_WOBBUFFET_COINS}@"
 	db "やめる@"
 
 GoldenrodGameCornerPharmacistScript:

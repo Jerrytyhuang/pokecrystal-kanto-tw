@@ -149,11 +149,8 @@ RageCandyBarMerchantTryOneText:
 	line "いかりまんじゅうを"
 	cont "たべてみなよ！"
 
-	para "いまならたったの円ディー:エムエー"
-	line "エイチオージーエーエヌワイティーオー"
-	cont "ダブリューエヌアールエージーイーシー"
-	cont "エーエヌディーワイビーエーアールピー"
-	cont "アールアイシーイーだ！かうかい？"
+	para "いまなら たったの"
+	line "{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}円だ！ かうかい？"
 	done
 
 RageCandyBarMerchantSavorItText:

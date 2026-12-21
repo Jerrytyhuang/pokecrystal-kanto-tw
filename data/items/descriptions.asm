@@ -939,7 +939,7 @@ GoldBerryDesc:
 	next "「もたせる」@"
 
 SquirtBottleDesc:
-	db   "きのじつにみずをやる"
+	db   "きのみに みずをやる"
 	next "じょうろ。@"
 
 TeruSama23Desc:

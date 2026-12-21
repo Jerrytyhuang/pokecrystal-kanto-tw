@@ -154,7 +154,7 @@ GameFreakCharacterDesignerText:
 	done
 
 CeladonMansion3FDevRoomSignText:
-	text "ゲーム エフアールイーエーケー"
+	text "ゲームフリーク"
 	line "かいはつしつ"
 	done
 

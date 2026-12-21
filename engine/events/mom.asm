@@ -627,16 +627,16 @@ MomJustDoWhatYouCanText:
 	text_end
 
 Mom_SavedString:
-	db "エスエーブイイーディー@"
+	db "あずけている@"
 
 Mon_WithdrawString:
-	db "ダブリューアイティーエイチディーアールエーダブリュー@"
+	db "ひきだす@"
 
 Mom_DepositString:
-	db "ディーイーピーオーエスアイティー@"
+	db "あずける@"
 
 Mom_HeldString:
-	db "エイチイーエルディー@"
+	db "もっている@"
 
 BankOfMom_MenuHeader:
 	db MENU_BACKUP_TILES ; flags

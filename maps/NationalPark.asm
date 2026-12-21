@@ -394,8 +394,8 @@ SchoolboyJackTradeMonText:
 
 	para "たとえば……"
 
-	para "わざマシンはぜんぶでディー:エヌユー"
-	line "エムティーエムエスしゅある。"
+	para "わざマシンは ぜんぶで"
+	line "{d:NUM_TMS}しゅるい ある。"
 
 	para "こうかんしたポケモンは"
 	line "そだちがはやいんだよ。"

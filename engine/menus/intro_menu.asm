@@ -784,9 +784,9 @@ NamePlayer:
 	ret
 
 .Chris:
-	dname "RED", NAME_LENGTH
+	dname "レッド", NAME_LENGTH
 .Kris:
-	dname "LEAF", NAME_LENGTH
+	dname "リーフ", NAME_LENGTH
 
 GSShowPlayerNamingChoices: ; unreferenced
 	call LoadMenuHeader

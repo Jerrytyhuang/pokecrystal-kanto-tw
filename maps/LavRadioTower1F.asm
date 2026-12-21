@@ -159,7 +159,7 @@ LavRadioTower1FDirectoryText:
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "20シーエイチ：ポケモン"
+	text "20チャンネル：ポケモン"
 	line "のふえのやさしいおといろ"
 
 	para "ポケモンもげんきに！"

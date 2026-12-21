@@ -37,7 +37,7 @@ CeladonMansion2FComputerText:
 	done
 
 CeladonMansion2FMeetingRoomSignText:
-	text "ゲーム エフアールイーエーケー"
+	text "ゲームフリーク"
 	line "かいぎしつ"
 	done
 

@@ -21,9 +21,9 @@ AzaleaMartBugCatcherScript:
 	jumptextfaceplayer AzaleaMartBugCatcherText
 
 AzaleaMartCooltrainerMText:
-	text "ここはスーパーきゅうが"
+	text "ここは スーパーボールが"
 	line "うってないから "
-	cont "モンスターきゅうだけか。"
+	cont "モンスターボール だけか。"
 	para "ガンテツさんに"
 	line "とくせいボールを"
 	cont "つくってほしいなあ。"
@@ -31,7 +31,7 @@ AzaleaMartCooltrainerMText:
 
 AzaleaMartBugCatcherText:
 	text "つかまえるなら"
-	line "スーパーきゅうのほうが"
+	line "スーパーボール のほうが"
 	cont "いいんだけどね。"
 	para "でもたまには"
 	line "ガンテツのボールが"

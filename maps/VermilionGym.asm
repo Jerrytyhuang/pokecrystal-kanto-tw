@@ -130,7 +130,7 @@ LtSurgeWinLossText:
 
 ReceivedThunderBadgeText:
 	text "<PLAYER>は"
-	line "オレンジバッジジーイーティー！"
+	line "オレンジバッジを てにいれた！"
 	done
 
 LtSurgeThunderBadgeText:

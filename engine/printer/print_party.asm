@@ -102,32 +102,32 @@ PrintPage2:
 
 GBPrinterStrings: ; used only for BANK(GBPrinterStrings)
 GBPrinterString_Null: db "@"
-GBPrinterString_CheckingLink: next " CHECKING LINK...@"
-GBPrinterString_Transmitting: next "  TRANSMITTING...@"
-GBPrinterString_Printing: next "    PRINTING...@"
+GBPrinterString_CheckingLink: next " つうしんちゅう...@"
+GBPrinterString_Transmitting: next " データを おくってます@"
+GBPrinterString_Printing: next " プリントちゅう...@"
 GBPrinterString_PrinterError1:
-	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 1"
+	db   " プリンタ エラー １"
 	next ""
-	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
-	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
+	next "ゲームボーイプリンタの"
+	next "せつめいしょを よんでね！"
 	db   "@"
 GBPrinterString_PrinterError2:
-	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 2"
+	db   " プリンタ エラー ２"
 	next ""
-	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
-	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
+	next "ゲームボーイプリンタの"
+	next "せつめいしょを よんでね！"
 	db   "@"
 GBPrinterString_PrinterError3:
-	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 3"
+	db   " プリンタ エラー ３"
 	next ""
-	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
-	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
+	next "ゲームボーイプリンタの"
+	next "せつめいしょを よんでね！"
 	db   "@"
 GBPrinterString_PrinterError4:
-	db   " ピーアールアイエヌティーイーアール イーアールアールオーアール 4"
+	db   " プリンタ エラー ４"
 	next ""
-	next "シーエイチイーシーケー ティーエイチイー ゲーム ビーオーワイ"
-	next "ピーアールアイエヌティーイーアール エムエーエヌユーエーエル."
+	next "ゲームボーイプリンタの"
+	next "せつめいしょを よんでね！"
 	db   "@"
 
 PrintPartyMonPage1:
@@ -326,20 +326,20 @@ PlaceGenderAndShininess:
 	ret
 
 PrintParty_OTString:
-	db "オーティー/@"
+	db "おや／@"
 
 PrintParty_MoveString:
-	db "エムオーブイイー@"
+	db "わざ@"
 
 PrintParty_IDNoString:
 	db "<ID>@"
 
 PrintParty_StatsString:
-	db   "エーティーティーエーシーケー"
-	next "ディーイーエフイーエヌエスイー"
-	next "エスピーシーエル.エーティーケー"
-	next "エスピーシーエル.ディーイーエフ"
-	next "エスピーイーイーディー"
+	db   "こうげき"
+	next "ぼうぎょ"
+	next "とくこう"
+	next "とくぼう"
+	next "すばやさ"
 	db   "@"
 
 PrintParty_NoMoveString:

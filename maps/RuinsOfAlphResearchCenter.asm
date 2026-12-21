@@ -320,8 +320,7 @@ RuinsOfAlphResearchCenterComputerText_GotAllUnown:
 	text "なぞのポケモン"
 	line "めい：アンノーン"
 
-	para "ぜんディー:エヌユーエムユーエヌオー"
-	line "ダブリューエヌしゅをかくにん。"
+	para "ぜん {d:NUM_UNOWN}しゅを かくにん。"
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:

@@ -113,10 +113,9 @@ DrawPokedexSearchResultsWindow:
 
 .esults_D
 ; (SEARCH R)
-	db   "ESULTS"
+	db   "けっか"
 	next ""
-; (### FOUN)
-	next "D!@"
+	next "ひき！@"
 
 DrawDexEntryScreenRightEdge:
 	ldh a, [hBGMapAddress]

@@ -68,10 +68,10 @@ GiftSpearowMail:
 	next "べつのみちへ つうじる@"
 
 GiftSpearowName:
-	db "ケーイーエヌワイエー@"
+	db "ひきゃく@"
 
 GiftSpearowOTName:
-	db "アールエーエヌディーワイ@"
+	db "ひろし@"
 
 	db 0 ; unused
 

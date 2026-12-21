@@ -116,10 +116,8 @@ FarmerMText_BuyMilk:
 	para "ポケモンにのませれば"
 	line "たいりょくがかいふくする！"
 
-	para "いっぽんたったの円ディー:アールオー"
-	line "ユーティーイー39エフエーアールエ"
-	cont "ムエイチオーユーエスイーエムアイエ"
-	cont "ルケーピーアールアイシーイーだよ。"
+	para "いっぽん たったの"
+	line "{d:ROUTE39FARMHOUSE_MILK_PRICE}円だよ。"
 	done
 
 FarmerMText_GotMilk:

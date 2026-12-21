@@ -79,10 +79,10 @@ GoldenrodVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "エフアールイーエスエイチ ダブリューエーティーイーアール 円ディー:ジーオーエルディーイーエヌアールオーディーディーイーピーティーエスティーオーアールイー6エフエフアールイーエスエイチダブリューエーティーイーアールピーアールアイシーイー@"
-	db "エスオーディーエー ピーオーピー 円ディー:ジーオーエルディーイーエヌアールオーディーディーイーピーティーエスティーオーアールイー6エフエスオーディーエーピーオーピーピーアールアイシーイー@"
-	db "エルイーエムオーエヌエーディーイー 円ディー:ジーオーエルディーイーエヌアールオーディーディーイーピーティーエスティーオーアールイー6エフエルイーエムオーエヌエーディーイーピーアールアイシーイー@"
-	db "シーエーエヌシーイーエル@"
+	db "おいしいみず　{d:GOLDENRODDEPTSTORE6F_FRESH_WATER_PRICE}円@"
+	db "サイコソーダ　{d:GOLDENRODDEPTSTORE6F_SODA_POP_PRICE}円@"
+	db "ミックスオレ　{d:GOLDENRODDEPTSTORE6F_LEMONADE_PRICE}円@"
+	db "やめる@"
 
 GoldenrodDeptStore6FLassScript:
 	jumptextfaceplayer GoldenrodDeptStore6FLassText

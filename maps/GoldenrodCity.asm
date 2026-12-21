@@ -101,10 +101,10 @@ MoveTutorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "エフエルエーエムイーティーエイチアールオーダブリューイーアール@"
-	db "ティーエイチユーエヌディーイーアールビーオーエルティー@"
-	db "アイシーイー ビーイーエーエム@"
-	db "シーエーエヌシーイーエル@"
+	db "かえんほうしゃ@"
+	db "１０まんボルト@"
+	db "れいとうビーム@"
+	db "やめる@"
 
 .Refused:
 	writetext GoldenrodCityMoveTutorAwwButTheyreAmazingText

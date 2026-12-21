@@ -116,9 +116,9 @@ CeladonPrizeRoom_TMMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "わざマシン32 ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムわざマシン32シーオーアイエヌエス@"
-	db "わざマシン29 ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムわざマシン29シーオーアイエヌエス@"
-	db "わざマシン15 ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムわざマシン15シーオーアイエヌエス@"
+	db "わざマシン32　{d:CELADONGAMECORNERPRIZEROOM_TM32_COINS}@"
+	db "わざマシン29　{d:CELADONGAMECORNERPRIZEROOM_TM29_COINS}@"
+	db "わざマシン15　{d:CELADONGAMECORNERPRIZEROOM_TM15_COINS}@"
 	db "やめる@"
 
 CeladonGameCornerPrizeRoomPokemonVendor:
@@ -202,9 +202,9 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "ピカチュウ ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムピーアイケーエーシーエイチユーシーオーアイエヌエス@"
-	db "ポリゴン ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムピーオーアールワイジーオーエヌシーオーアイエヌエス@"
-	db "ヨーギラス ディー:シーイーエルエーディーオーエヌジーエーエムイーシーオーアールエヌイーアールピーアールアイゼットイーアールオーオーエムエルエーアールブイアイティーエーアールシーオーアイエヌエス@"
+	db "ピカチュウ　　{d:CELADONGAMECORNERPRIZEROOM_PIKACHU_COINS}@"
+	db "ポリゴン　　　{d:CELADONGAMECORNERPRIZEROOM_PORYGON_COINS}@"
+	db "ヨーギラス　　{d:CELADONGAMECORNERPRIZEROOM_LARVITAR_COINS}@"
 	db "やめる@"
 
 CeladonGameCornerPrizeRoomGentlemanText:

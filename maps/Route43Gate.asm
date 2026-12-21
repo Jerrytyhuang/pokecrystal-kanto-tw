@@ -196,9 +196,8 @@ RocketText_TollFee:
 	text "とまれ "
 	line "こぞう！"
 
-	para "ここをとおるなら円ディー:アールオー"
-	line "ユーティーイー43ジーエーティーイー"
-	cont "ティーオーエルエルだぜ。"
+	para "ここを とおるなら"
+	line "{d:ROUTE43GATE_TOLL}円 だぜ。"
 	done
 
 RocketText_ThankYou:

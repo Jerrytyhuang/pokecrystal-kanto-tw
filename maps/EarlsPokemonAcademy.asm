@@ -235,7 +235,7 @@ EarlsPokemonAcademyGameboyKid2Text:
 	done
 
 EarlsPokemonAcademyYoungster2Text:
-	text "きのじつをもたせると"
+	text "きのみを もたせると"
 	line "たたかいのさいちゅうに"
 	cont "じぶんでかいふくするよ。"
 	para "ほかにもいろ"

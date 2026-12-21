@@ -158,7 +158,7 @@ RadioTower1FRadioCardWomanScript:
 	end
 
 .RadioCardText:
-	db "アールエーディーアイオー シーエーアールディー@"
+	db "ラジオカード@"
 
 .ReceiveItem:
 	jumpstd ReceiveItemScript

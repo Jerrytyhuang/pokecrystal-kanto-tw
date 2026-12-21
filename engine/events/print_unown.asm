@@ -203,20 +203,20 @@ endc
 	ret
 
 AlphRuinsStampString:
-	db " ALPH RUINS STAMP@"
+	db " アルフのいせき スタンプ@"
 
 UnownDexDoWhatString:
-	db "Do what?@"
+	db "どうする？@"
 
 UnownDexMenuString:
-	db   UNOWNSTAMP_BOLD_A, " PRINT"
-	next UNOWNSTAMP_BOLD_B, " CANCEL"
-	next "← PREVIOUS"
-	next "→ NEXT"
+	db   UNOWNSTAMP_BOLD_A, " プリント"
+	next UNOWNSTAMP_BOLD_B, " やめる"
+	next "← まえへ"
+	next "→ つぎへ"
 	db   "@"
 
 UnownDexVacantString:
-	db "VACANT@"
+	db "あき@"
 
 UnownDexATile:
 INCBIN "gfx/printer/bold_a.1bpp"

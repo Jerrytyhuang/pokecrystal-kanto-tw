@@ -504,7 +504,7 @@ BlizzardDescription:
 	next "ときどきこおりにする。@"
 
 PsybeamDescription:
-	db   "きみょうなひかりせん。"
+	db   "きみょうな こうせん。"
 	next "ときどきこんらんさせる。@"
 
 BubblebeamDescription:
@@ -512,7 +512,7 @@ BubblebeamDescription:
 	next "ときどきすばやささげ。@"
 
 AuroraBeamDescription:
-	db   "にじいろのひかりせん。"
+	db   "にじいろの こうせん。"
 	next "ときどきこうげきをさげる。@"
 
 HyperBeamDescription:
@@ -636,11 +636,11 @@ ToxicDescription:
 	next "ダメージがふえる。@"
 
 ConfusionDescription:
-	db   "ねんちからこうげき。"
+	db   "ねんりき こうげき。"
 	next "ときどきこんらんさせる。@"
 
 PsychicMDescription:
-	db   "あながちからなねんちから。"
+	db   "つよい ねんりき。"
 	next "ときどきとくぼうをさげる。@"
 
 HypnosisDescription:
@@ -860,7 +860,7 @@ FlashDescription:
 	next "めいちゅうりつをさげる。@"
 
 PsywaveDescription:
-	db   "ねんちからのなみでこうげき。"
+	db   "ふしぎな なみで こうげき。"
 	next "いちからはまいかいかわる。@"
 
 SplashDescription:
@@ -908,7 +908,7 @@ ConversionDescription:
 	next "わざとおなじにする。@"
 
 TriAttackDescription:
-	db   "３しゅのひかりせんを"
+	db   "３しゅの こうせんを"
 	next "どうじにはっしゃする。@"
 
 SuperFangDescription:

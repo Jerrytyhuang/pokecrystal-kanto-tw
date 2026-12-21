@@ -1171,11 +1171,11 @@ Pokedex_DrawDexEntryScreenBG:
 .Number: ; unreferenced
 	db $5c, $5d, -1 ; No.
 .Height:
-	db "HT  ?", $5e, "??", $5f, -1 ; HT  ?'??"
+	db "たかさ ？", $5e, "？？", $5f, -1
 .Weight:
-	db "WT   ???lb", -1
+	db "おもさ　？？？", -1
 .MenuItems:
-	db $3b, " PAGE AREA CRY PRNT", -1
+	db $3b, " せつめい ありか なきこえ きろく ", -1
 
 Pokedex_DrawOptionScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1200,7 +1200,7 @@ Pokedex_DrawOptionScreenBG:
 	ret
 
 .Title:
-	db $3b, " OPTION ", $3c, -1
+	db $3b, " せってい ", $3c, -1
 
 .Modes:
 	db   "しんがた　ずかん"
@@ -1234,7 +1234,7 @@ Pokedex_DrawSearchScreenBG:
 	ret
 
 .Title:
-	db $3b, " SEARCH ", $3c, -1
+	db $3b, " けんさく ", $3c, -1
 
 .TypeLeftRightArrows:
 	db $3d, "        ", $3e, -1
