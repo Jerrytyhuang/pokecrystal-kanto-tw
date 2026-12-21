@@ -11,6 +11,7 @@
 DEF NUM_OPTIONS EQU const_value ; 8
 
 _Option:
+	call TWEnableAltRing
 ; BUG: Options menu fails to clear joypad state on initialization (see docs/bugs_and_glitches.md)
 	ld hl, hInMenu
 	ld a, [hl]
@@ -21,7 +22,7 @@ _Option:
 	ld b, SCREEN_HEIGHT - 2
 	ld c, SCREEN_WIDTH - 2
 	call Textbox
-	hlcoord 2, 2
+	hlcoord 2, 1
 	ld de, StringOptions
 	call PlaceString
 	xor a
@@ -77,13 +78,13 @@ _Option:
 StringOptions:
 ; Kanto TW: 12x12 glyphs are two rows tall, so each label and its value
 ; share one line (label at col 2, value at col 11), two rows apart
-	db "もじのはやさ:<LF><LF>"
-	db "せんとうアニメ:<LF><LF>"
-	db "しあいルール:<LF><LF>"
-	db "サウンド:<LF><LF>"
-	db "プリント:<LF><LF>"
-	db "メニュー説明:<LF><LF>"
-	db "ウインドウ:タイプ<LF><LF>"
+	db "はやさ　：<LF><LF>"
+	db "アニメ　：<LF><LF>"
+	db "ルール　：<LF><LF>"
+	db "サウンド：<LF><LF>"
+	db "プリント：<LF><LF>"
+	db "せつめい：<LF><LF>"
+	db "わく    ：しゅるい<LF><LF>"
 	db "やめる@"
 
 GetOptionPointer:
@@ -147,7 +148,7 @@ Options_TextSpeed:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 3
+	hlcoord 11, 1
 	call PlaceString
 	and a
 	ret
@@ -217,13 +218,13 @@ Options_BattleScene:
 	ld de, .Off
 
 .Display:
-	hlcoord 11, 5
+	hlcoord 11, 3
 	call PlaceString
 	and a
 	ret
 
 .On:  db "見る@"
-.Off: db "みない@"
+.Off: db "見ない@"
 
 Options_BattleStyle:
 	ld hl, wOptions
@@ -255,7 +256,7 @@ Options_BattleStyle:
 	ld de, .Set
 
 .Display:
-	hlcoord 11, 7
+	hlcoord 11, 5
 	call PlaceString
 	and a
 	ret
@@ -300,7 +301,7 @@ Options_Sound:
 	ld de, .Stereo
 
 .Display:
-	hlcoord 11, 9
+	hlcoord 11, 7
 	call PlaceString
 	and a
 	ret
@@ -354,7 +355,7 @@ Options_Print:
 	ld e, [hl]
 	inc hl
 	ld d, [hl]
-	hlcoord 11, 11
+	hlcoord 11, 9
 	call PlaceString
 	and a
 	ret
@@ -440,12 +441,12 @@ Options_MenuAccount:
 	ld de, .On
 
 .Display:
-	hlcoord 11, 13
+	hlcoord 11, 11
 	call PlaceString
 	and a
 	ret
 
-.Off: db "みない@"
+.Off: db "見ない@"
 .On:  db "見る@"
 
 Options_Frame:
@@ -472,9 +473,12 @@ Options_Frame:
 	ld [hl], a
 UpdateFrame:
 	ld a, [wTextboxFrame]
-	hlcoord 16, 15 ; where on the screen the number is drawn
-	add '1'
-	ld [hl], a
+	inc a
+	ld [wStringBuffer2], a
+	hlcoord 16, 13 ; where on the screen the number is drawn (12 px digit)
+	ld de, wStringBuffer2
+	lb bc, 1, 2 ; two columns: PrintNum pads a lone digit with blanks
+	call PrintNumBig
 	call LoadFontsExtra
 	and a
 	ret
@@ -547,7 +551,7 @@ Options_UpdateCursorPosition:
 	add hl, de
 	dec c
 	jr nz, .loop
-	hlcoord 1, 2
+	hlcoord 1, 1
 	ld bc, 2 * SCREEN_WIDTH
 	ld a, [wJumptableIndex]
 	call AddNTimes

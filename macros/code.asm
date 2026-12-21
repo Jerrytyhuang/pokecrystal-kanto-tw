@@ -88,3 +88,14 @@ if _NARG == 0
 	sine_table 32
 endc
 ENDM
+
+MACRO place_string_sq
+; Kanto TW: PlaceString that squeezes names of 4+ glyphs to a 12 px pitch.
+; hl = tile, de = string, which must be in WRAM (the call switches ROM
+; bank). Returns bc = tile after the string; clobbers hl, a.
+	ld a, l
+	ld [wTWDestHL], a
+	ld a, h
+	ld [wTWDestHL + 1], a
+	callfar TW_PlaceStringSq
+ENDM

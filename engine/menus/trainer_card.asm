@@ -9,6 +9,7 @@
 	const TRAINERCARDSTATE_QUIT          ; 6
 
 TrainerCard:
+	call TWEnableAltRing
 	ld a, [wStateFlags]
 	push af
 	xor a
@@ -266,23 +267,25 @@ TrainerCard_PrintTopHalfOfCard:
 	hlcoord 0, 0
 	ld d, 5
 	call TrainerCard_InitBorder
-	hlcoord 2, 2
+	hlcoord 2, 1 ; Kanto TW: 2-row glyphs sit above the divider on row 3
 	ld de, .Name_Money
 	call PlaceString
 	hlcoord 2, 4
 	ld de, .ID_No
 	call TrainerCardSetup_PlaceTilemapString
-	hlcoord 7, 2
+	hlcoord 7, 1
 	ld de, wPlayerName
 	call PlaceString
 	hlcoord 5, 4
 	ld de, wPlayerID
 	lb bc, PRINTNUM_LEADINGZEROS | 2, 5
 	call PrintNum
-	hlcoord 7, 6
+	hlcoord 6, 5
 	ld de, wMoney
-	lb bc, PRINTNUM_MONEY | 3, 6
-	call PrintNum
+	lb bc, 3, 7
+	call PrintNumBig
+	ld de, .YuanString
+	call PlaceString
 	hlcoord 1, 3
 	ld de, .HorizontalDivider
 	call TrainerCardSetup_PlaceTilemapString
@@ -296,7 +299,10 @@ TrainerCard_PrintTopHalfOfCard:
 .Name_Money:
 	db   "名前/"
 	next ""
-	next "おこづかい@"
+	next "<LF>お金@"
+
+.YuanString:
+	db "円@"
 
 .ID_No:
 	db $27, $28, -1 ; ID NO
@@ -318,7 +324,7 @@ TrainerCard_Page1_PrintChampionStar:
 	jp PlaceString
 
 .KantoChampion:
-	db "チャンピオン@"
+	db "★王者@"
 
 TrainerCard_Page1_PrintDexCaught_GameTime:
 	hlcoord 2, 10
@@ -332,9 +338,9 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	ld b, wEndPokedexCaught - wPokedexCaught
 	call CountSetBits
 	ld de, wNumSetBits
-	hlcoord 15, 10
+	hlcoord 14, 10
 	lb bc, 1, 3
-	call PrintNum
+	call PrintNumBig
 	call TrainerCard_Page1_PrintGameTime
 	hlcoord 2, 8
 	ld de, .StatusTilemap
@@ -349,7 +355,7 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 
 .Dex_PlayTime:
 	db   "ずかん"
-	next "プレイ時間@"
+	next "時間@"
 
 .Unused: ; unreferenced
 	db "@"
@@ -361,9 +367,10 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 	db $29, $2a, $2b, $2c, $2d, -1
 
 TrainerCard_Page2_3_InitObjectsAndStrings:
+	; TW: caption is zh-TW text (was the "BADGES" graphic tiles $79-$7d)
 	hlcoord 2, 8
-	ld de, .BadgesTilemap
-	call TrainerCardSetup_PlaceTilemapString
+	ld de, .BadgesText
+	call PlaceString
 	hlcoord 2, 10
 	ld a, $29
 	ld c, 4
@@ -390,8 +397,8 @@ endr
 	call TrainerCard_Page2_3_OAMUpdate
 	ret
 
-.BadgesTilemap:
-	db $79, $7a, $7b, $7c, $7d, -1 ; "BADGES"
+.BadgesText:
+	db "バッジ@"
 
 TrainerCardSetup_PlaceTilemapString:
 .loop
@@ -497,18 +504,18 @@ TrainerCard_Page2_3_PlaceLeadersFaces:
 	ret
 
 TrainerCard_Page1_PrintGameTime:
-	hlcoord 11, 12
+	hlcoord 10, 12
 	ld de, wGameTimeHours
 	lb bc, 2, 4
-	call PrintNum
-	inc hl
+	call PrintNumBig
+	inc hl ; the blinking colon tile
 	ld de, wGameTimeMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	call PrintNum
+	call PrintNumBig
 	ldh a, [hVBlankCounter]
 	and $1f
 	ret nz
-	hlcoord 15, 12
+	hlcoord 14, 12
 	ld a, [hl]
 	xor ' ' ^ $2e ; alternate between space and small colon ($2e) tiles
 	ld [hl], a
