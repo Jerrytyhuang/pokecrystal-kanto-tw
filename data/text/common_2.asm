@@ -1449,7 +1449,7 @@ _MailboxFullText::
 	prompt
 
 _MailSentToPCText::
-	text "メールを パソコンに"
+	text "メールをパソコンに"
 	line "おくりました。"
 	prompt
 
@@ -1466,20 +1466,21 @@ _MayRegisterItemText::
 	done
 
 _OakText1::
-	text "やあ！ またせたな！"
+	text "やあ！またせたな！"
 
 	para "ポケモンの 世界へ"
 	line "ようこそ！"
 
 	para "わしの 名前は"
+	line "オーキドじゃ。"
 
-	para "オーキド。みんなからは"
-	line "ポケモン博士 と"
+	para "みんなからは"
+	line "ポケモン博士と"
 	prompt
 
 _OakText2::
 	text "この 世界には"
-	line "ポケモンと よばれる"
+	line "ポケモンとよばれる"
 	para "生き物が いる！@"
 	text_end
 
@@ -1491,7 +1492,7 @@ _OakText3::
 
 _OakText4::
 	text "人と ポケモンは"
-	line "助け合って 暮らす。"
+	line "助け合って暮らす。"
 
 	para "遊ぶ ものも いれば"
 	line "勝負を するものも"
@@ -1503,8 +1504,8 @@ _OakText5::
 	line "ついては まだまだ"
 	para "わからない ことが"
 
-	para "たくさん あるのじゃ。"
-	line "なぞが いっぱいだ。"
+	para "たくさん ある。"
+	line "なぞがいっぱいだ。"
 
 	para "だから わしは 毎日"
 	line "研究 しておる。"

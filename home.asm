@@ -61,3 +61,17 @@ INCLUDE "home/audio.asm"
 INCLUDE "home/mobile.asm"
 
 INCLUDE "home/kanto_tw.asm"
+
+
+SECTION "Kanto TW Home BG Transfer", ROM0
+
+TWAtomicBGTransfer::
+; Preserves bc, de, hl (WaitBGMap2 callers rely on it).
+	push hl
+	push de
+	push bc
+	farcall TW_AtomicBGTransfer
+	pop bc
+	pop de
+	pop hl
+	ret

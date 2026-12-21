@@ -52,7 +52,7 @@ MainMenu:
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 16, 7
+	menu_coords 0, 0, 17, 7
 	dw .MenuData
 	db 1 ; default option
 
@@ -65,8 +65,8 @@ MainMenu:
 
 .Strings:
 ; entries correspond to MAINMENUITEM_* constants
-	db "続きから 始める@"
-	db "最初から 始める@"
+	db "続きから始める@"
+	db "最初から始める@"
 	db "設定@"
 	db "不思議な おくりもの@"
 	db "モバイル@"

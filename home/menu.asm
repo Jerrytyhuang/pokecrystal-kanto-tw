@@ -416,7 +416,7 @@ CopyNameFromMenu::
 	ret
 
 YesNoBox::
-	lb bc, SCREEN_WIDTH - 6, 7
+	lb bc, SCREEN_WIDTH - 9, 7 ; Kanto JP: 9 wide (fits はい / いいえ)
 
 PlaceYesNoBox::
 	jr _YesNoBox
@@ -431,18 +431,16 @@ _YesNoBox::
 	ld hl, YesNoMenuHeader
 	call CopyMenuHeader
 	pop bc
-; This seems to be an overflow prevention,
-; but it was coded wrong.
 	ld a, b
-	cp SCREEN_WIDTH - 1 - 5
-	jr nz, .okay ; should this be "jr nc"?
-	ld a, SCREEN_WIDTH - 1 - 5
+	cp SCREEN_WIDTH - 9
+	jr c, .okay
+	ld a, SCREEN_WIDTH - 9
 	ld b, a
 
 .okay
 	ld a, b
 	ld [wMenuBorderLeftCoord], a
-	add 5
+	add 8 ; Kanto JP: border, cursor, three 12x12 glyphs (いいえ), border
 	ld [wMenuBorderRightCoord], a
 	ld a, c
 	ld [wMenuBorderTopCoord], a
@@ -472,7 +470,7 @@ InterpretTwoOptionMenu::
 
 YesNoMenuHeader::
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 10, 5, 15, 9
+	menu_coords 8, 5, 15, 9
 	dw .MenuData
 	db 1 ; default option
 
@@ -558,7 +556,7 @@ AutomaticGetMenuBottomCoord::
 	ld c, a
 	ld a, [wMenuDataItems]
 	add a
-	inc a
+	add 2 ; Kanto TW: 12x12 rows need one more tile above the border
 	ld b, a
 	ld a, [wMenuBorderTopCoord]
 	add b

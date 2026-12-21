@@ -402,3 +402,21 @@ s7_a001:: db
 sMobileAdapterStatus2:: db
 
 ENDSECTION
+
+
+SECTION "Kanto TW Names", SRAM
+
+; PKHeX-safe Chinese names (engine/kanto_tw/save_names.asm). Unused by Crystal.
+sKantoTWNames::
+	ds 2 ; magic
+sTWPlayerFallback:: ds NAME_LENGTH
+sTWPlayerCJK::      ds NAME_LENGTH
+sTWRivalFallback::  ds NAME_LENGTH
+sTWRivalCJK::       ds NAME_LENGTH
+sTWCurMon::   db
+sTWNextSlot:: db
+sTWKey::      ds 4
+sTWScratch::  ds NAME_LENGTH
+sTWEntries::  ds 32 * (5 + 2 * NAME_LENGTH)
+sTWClaimed::  ds 32 / 8 ; restore: entries already given to a party mon
+sKantoTWNamesEnd::

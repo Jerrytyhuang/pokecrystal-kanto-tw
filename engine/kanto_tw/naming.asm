@@ -54,17 +54,17 @@ TW_DrawNamingKeyboard::
 	hlcoord 8, 14
 	ld de, .Del
 	call PlaceString
-	hlcoord 14, 14
+	hlcoord 13, 14
 	ld de, .End
 	call PlaceString
 	ret
 
 .Page:
-	db "翻頁@"
+	db "ページ@"
 .Del:
-	db "刪除@"
+	db "けす@"
 .End:
-	db "結束@"
+	db "おわり@"
 
 .PlaceOne:
 	ld a, [de]

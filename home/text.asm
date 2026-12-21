@@ -1,7 +1,21 @@
 ClearBox::
-; Fill a c*b box at hl with blank tiles.
-	ld a, ' '
-	; fallthrough
+; Fill a c*b box at hl with blank tiles, and clear the VRAM-bank bit
+; (and X/Y flip) so leftover CJK glyphs in bank 1 disappear.
+; Palette bits are kept: battle pics and HUDs must not be forced onto
+; the text palette (that made the player back pic, or any later send-out /
+; move / bag / switch redraw, go black-and-white).
+; Kanto TW: TW_ClearBox also holds back the glyph slots of the cells it
+; blanks (the LCD still shows them until the BG map is refreshed).
+	; (not farcall: that would clobber hl)
+	ldh a, [hROMBank]
+	push af
+	ld a, BANK(TW_ClearBox)
+	rst Bankswitch
+	call TW_ClearBox
+	pop af
+	rst Bankswitch
+	ret
+
 
 FillBoxWithByte::
 .row
@@ -128,10 +142,6 @@ SpeechTextbox::
 	ld c, TEXTBOX_INNERW
 	jp Textbox
 
-GameFreakText:: ; unreferenced
-	text "ゲームフりーク！" ; "GAMEFREAK!"
-	done
-
 RadioTerminator::
 	ld hl, .stop
 	ret
@@ -145,7 +155,7 @@ PrintText::
 
 BuenaPrintText::
 	push hl
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 	call ClearBox
 	pop hl
@@ -165,38 +175,24 @@ SetUpTextbox::
 	ret
 
 PlaceString::
+	xor a
+	ld [wTWScanOK], a ; Kanto TW: a new string re-scans the screen for free glyph slots
 	push hl
 	; fallthrough
 
 PlaceNextChar::
 	ld a, [de]
 	cp '@'
-	jr z, .done_str
-	and a
-	jr z, CheckDict
-	cp $11
-	jr c, JP8_TextChar
-	jr CheckDict
-.done_str
+	jr nz, .not_term
 	ld b, h
 	ld c, l
 	pop hl
 	ret
 
-JP8_TextChar:
-	ld [wTWByte0], a
-	inc de
-	ld a, [de]
-	ld [wTWByte1], a
-	push de
-	push hl
-	farcall JP8_PlaceChar
-	pop hl
-	pop de
-	ld a, b
-	ld [hli], a
-	call PrintLetterDelay
-	jr NextChar
+.not_term
+	call TW_CheckCJK
+	jr nc, CheckDict
+	jp PlaceNextChar
 
 DummyChar:: ; unreferenced
 	pop de
@@ -272,6 +268,38 @@ ENDM
 	jp NextChar
 
 .not_diacritic
+	cp FIRST_REGULAR_TEXT_CHAR
+	jr nc, .place
+; dakuten or handakuten
+	cp $40
+	jr nc, .handakuten
+; dakuten
+	cp FIRST_HIRAGANA_DAKUTEN_CHAR
+	jr nc, .hiragana_dakuten
+; katakana dakuten
+	add $85 - $05
+	jr .place_dakuten
+
+.hiragana_dakuten
+	add $b6 - $26
+.place_dakuten
+	ld b, 'ﾞ' ; dakuten
+	call Diacritic
+	jr .place
+
+.handakuten
+	cp $44
+	jr nc, .hiragana_handakuten
+; katakana handakuten
+	add $99 - $40
+	jr .place_handakuten
+
+.hiragana_handakuten
+	add $ca - $44
+.place_handakuten
+	ld b, 'ﾟ' ; handakuten
+	call Diacritic
+
 .place
 	ld [hli], a
 	call PrintLetterDelay
@@ -359,8 +387,9 @@ PlaceEnemysName::
 	jr PlaceCommandCharacter
 
 .rival
-	ld de, wRivalName
+	ld de, wOTClassName ; Kanto TW: GetOTName put the right rival's name here
 	jr PlaceCommandCharacter
+
 
 .linkbattle
 	ld de, wOTClassName
@@ -386,22 +415,23 @@ PlaceCommandCharacter::
 	pop de
 	jp NextChar
 
-TMCharText::      db "技マシン@"
-TrainerCharText:: db "トレーナー@"
-PCCharText::      db "パソコン@"
-RocketCharText::  db "ロケット団@"
+TMCharText::      db "TM@"
+TrainerCharText:: db "TRAINER@"
+PCCharText::      db "PC@"
+RocketCharText::  db "ROCKET@"
+PlacePOKeText::   db "POKé@"
 KougekiText::     db "こうげき@"
 SixDotsCharText:: db "……@"
-EnemyText::       db "敵の @"
-PlacePKMNText::   db "ポケモン@"
-PlacePOKeText::
-PlacePOKEText::   db "ポケ@"
-String_Space::    db " "
+EnemyText::       db "相手の@"
+PlacePKMNText::   db "<PK><MN>@"
+PlacePOKEText::   db "<PO><KE>@"
+String_Space::    db " @"
+; These strings have been dummied out.
 PlaceJPRouteText::
 PlaceWatashiText::
-PlaceKokoWaText::  db "@"
-KunSuffixText::    db "くん@"
-ChanSuffixText::   db "ちゃん@"
+PlaceKokoWaText:: db "@"
+KunSuffixText::   db "@"
+ChanSuffixText::  db "@"
 
 NextLineChar::
 	pop hl
@@ -462,6 +492,12 @@ LineChar::
 	pop hl
 	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
 	push hl
+	push de
+	lb bc, 2, TEXTBOX_INNERW
+	call ClearBox
+	pop de
+	pop hl
+	push hl
 	jp NextChar
 
 Paragraph::
@@ -477,7 +513,7 @@ Paragraph::
 .linkbattle
 	call Text_WaitBGMap
 	call PromptButton
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
 	call ClearBox
 	call UnloadBlinkingCursor
@@ -567,8 +603,15 @@ NullChar::
 	jp NextChar
 
 TextScroll::
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
-	decoord TEXTBOX_INNERX, TEXTBOX_INNERY - 1
+; Scroll the inner box up one row (do not write into the top border).
+; Kanto TW: wAttrmap and wTWCellTile scroll with the tile ids
+; (TW_ScrollTextAttrs). Alt-ring glyphs (VRAM bank 1) moved up from the lower
+; line kept the bank-0 attribute of the cell they landed in, so the LCD showed
+; battle pic tiles with those ids (trainer battle 派出 text). Interrupts stay
+; off until both buffers have moved, so no VBlank sends a half-scrolled box.
+	di
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 1
+	decoord TEXTBOX_INNERX, TEXTBOX_INNERY
 	ld a, TEXTBOX_INNERH - 1
 
 .col
@@ -590,10 +633,12 @@ TextScroll::
 	dec a
 	jr nz, .col
 
-	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + 2
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY + TEXTBOX_INNERH - 1
 	ld a, ' '
 	ld bc, TEXTBOX_INNERW
 	call ByteFill
+	farcall TW_ScrollTextAttrs ; Kanto TW: the glyphs' VRAM-bank bits move too
+	ei
 	ld c, 5
 	call DelayFrames
 	ret
@@ -866,7 +911,7 @@ TextCommand_DECIMAL::
 	swap a
 	set PRINTNUM_LEFTALIGN_F, a
 	ld b, a
-	call PrintNum
+	call PrintNumBig ; Kanto TW: 12 px digits that match the CJK text
 	ld b, h
 	ld c, l
 	pop hl
@@ -951,7 +996,7 @@ TextCommand_DOTS::
 
 .loop
 	push de
-	ld a, $75 ; ellipsis tile in FontExtra
+	ld a, '…'
 	ld [hli], a
 	call GetJoypad
 	ldh a, [hJoyDown]
@@ -1037,11 +1082,11 @@ TextCommand_DAY::
 	dw .Fri
 	dw .Satur
 
-.Sun:    db "日@"
-.Mon:    db "月@"
-.Tues:   db "火@"
-.Wednes: db "水@"
-.Thurs:  db "木@"
-.Fri:    db "金@"
-.Satur:  db "土@"
-.Day:    db "曜日@"
+.Sun:    db "日曜@"
+.Mon:    db "月曜@"
+.Tues:   db "火曜@"
+.Wednes: db "水曜@"
+.Thurs:  db "木曜@"
+.Fri:    db "金曜@"
+.Satur:  db "土曜@"
+.Day:    db "日@"

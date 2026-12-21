@@ -1,4 +1,4 @@
-# ポケットモンスター クリスタル・カントー編（日本語・漢字版 / 8×8 美咲フォント・小6教育漢字準拠）
+# ポケットモンスター クリスタル・カントー編（日本語・漢字版 / 10×10 Fusion Pixel フォント・小6教育漢字準拠）
 
 ![kanto-jp showcase](docs/img/kanto_jp_showcase.png)
 
@@ -7,9 +7,9 @@
 > **ひらがな・カタカナのみの純正 8×8 版** をお探しの場合は [`kanto-jp-kana`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp-kana) ブランチをご利用ください。
 
 ## 主な特徴
-- **8×8 ネイティブサイズ 1 タイル漢字 DFS エンジン（`JP8` / 美咲ゴシック第2）**：1 文字あたり 8×8 ピクセル（1 タイル）の動的フォントキャッシュ（VRAM 96 スロット常駐）を採用。従来の 12×12 フォントのような枠はみ出しや行間圧迫を解消し、1 行最大 18 文字のゆったりとした読みやすさを実現しました（全 931 グリフ収録：ひらがな・カタカナ・全角記号・教育漢字 752 字）。
+- **10×10 Fusion Pixel (`ja`) 漢字 DFS エンジン（12×12 セル中央配置）**：`fusion-pixel-10px-monospaced-ja`（10×10 ピクセル）を 12×12 DFS セル中央に配置し、上下左右 1px の余白を確保。8×8 よりくっきり鮮明で、12×12 よりすっきり軽やかな視認性を実現しました（全 1,058 グリフ収録 / 10 チャンク 28,848 bytes）。
 - **日本小学校 6 年生「教育漢字（1,026 字）」基準に完全準拠**：文部科学省 2020 年度指導要領の小学 1〜6 年生教育漢字に合わせ、全 872 マップ・データおよび UI テキストを正規化。教育漢字外の難読漢字はすべてひらがなへ統一し、日常的なひらがな語句は適切な小 6 までの漢字へ表記を統一しています。
-- **4 ページ式 8×8 かな名前入力画面（BW スタイル）**：漢字モードでも名前入力はひらがな・カタカナ 4 ページ式（`SELECT` または「かえる」で切替、`゛`/`゜` 濁点・半濁点対応）で快適に操作できます。
+- **かな名前入力画面（ページ切替式・漢字 IME なし）**：漢字モードでも名前入力はかな入力でシンプルに操作できます。
 - **カントー 3 周目フルコンテンツ収録**：1 周目ピカチュウ版オープニング＆タイトル、連れているピカチュウの会話、サファリゾーン、347 名の初代トレーナーパーティ、2 周目以降のジョウト＆クリスタル本編を完全収録。
 - **標準 2 MB（MBC3 + RTC）仕様**：実機・フラッシュカート・主要 GBC エミュレータで動作します。
 - ※ 文字コード体系が異なるため、セーブデータ（`.sav`）は純かな版（`kanto-jp-kana`）と非互換です。
@@ -20,10 +20,10 @@
 
 | パッチファイル | 対応ベース ROM | SHA-1 |
 | :--- | :--- | :--- |
-| `patches/pokecrystal-kanto-jp.bps` | US v1.0 (`f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`) | `5c3c48c1ad560aed246062277e2385a8884c4033` |
-| `patches/pokecrystal-kanto-jp.ips` | US v1.0 / US v1.1 (`f2f52230b536214ef7c9924f483392993e226cfb`) | `51d819e9fc7e6a2ac1f49317d73f9a8c29532385` |
+| `patches/pokecrystal-kanto-jp.bps` | US v1.0 (`f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`) | `bbe87bbd4e0a99b9acc6fd73c090669bcb1ee146` |
+| `patches/pokecrystal-kanto-jp.ips` | US v1.0 / US v1.1 (`f2f52230b536214ef7c9924f483392993e226cfb`) | `0bc5676382803d5d7806926ef5e0ac1751b8c295` |
 
-- **出力 ROM (`pokecrystal.gbc`, 2 MB, MBC3+TIMER+RAM+BATTERY)** SHA-1：`2cd505a8f908ad1b38d00842fffd1a6ec52966f5`
+- **出力 ROM (`pokecrystal.gbc`, 2 MB, MBC3+TIMER+RAM+BATTERY)** SHA-1：`811a9574de5c17b1bed474ebbe1b278d55955c0c`
 
 ```bash
 python3 tools-tw/apply_patch.py pokecrystal-us-v10.gbc patches/pokecrystal-kanto-jp.bps pokecrystal-kanto-jp.gbc
@@ -43,5 +43,5 @@ make -j4 pokecrystal.gbc
 | :--- | :--- | :--- |
 | `kanto-tw` | 繁体字中国語（12×12 DFS） | https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-tw |
 | `kanto-en` | 英語（純正 8×8） | https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-en |
-| `kanto-jp` | 日本語・漢字モード（8×8 美咲 DFS・小6教育漢字準拠） | https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp |
+| `kanto-jp` | 日本語・漢字モード（10×10 Fusion Pixel DFS・小6教育漢字準拠） | https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp |
 | `kanto-jp-kana` | 日本語・ひらがな／カタカナモード（純正 8×8） | https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp-kana |

@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BDF_PATH = ROOT / "tools-tw/fonts/fusion-pixel-12px-monospaced-zh_tw.bdf"
+BDF_PATH = Path("/tmp/fusion10/fusion-pixel-10px-monospaced-ja.bdf")
 OUT_BIN = ROOT / "gfx/kanto_tw/font_12x12.bin"
 OUT_BIN_A = ROOT / "gfx/kanto_tw/font_12x12_a.bin"
 OUT_BIN_B = ROOT / "gfx/kanto_tw/font_12x12_b.bin"
@@ -61,7 +61,7 @@ SEED = (
 )
 
 CJK_RE = re.compile(
-    r"[\u2160-\u217F\u3300-\u33FF\u3400-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF\u2014\u2018-\u201D\u2026\u00B7\u2605]"
+    r"[\u2160-\u217F\u3300-\u33FF\u3400-\u9FFF\uF900-\uFAFF\u3000-\u30FF\uFF00-\uFFEF\u2014\u2018-\u201D\u2026\u00B7\u2605]"
 )
 
 
@@ -207,11 +207,11 @@ def pack_glyph(rows: list[str], bbx, font_bbx) -> bytes:
             continue
         val = int(hexrow, 16)
         bits = len(hexrow) * 4
-        # x: place at gox - fox
-        xoff = gox - fox
-        # y: top of font bbox is at row 0. Glyph row i is at
-        # (fh - 1 - (goy - foy) - (gh - 1) + i) = i + (foy + fh - goy - gh)
-        y = i + (foy + fh - goy - gh)
+        # Center smaller fonts (e.g. 10x10 Fusion-JP) inside the 12x12 DFS cell.
+        xpad = max(0, (12 - fw) // 2)
+        ypad = max(0, (12 - fh) // 2)
+        xoff = xpad + (gox - fox)
+        y = ypad + i + (foy + fh - goy - gh)
         if y < 0 or y >= 12:
             continue
         if xoff >= 0:

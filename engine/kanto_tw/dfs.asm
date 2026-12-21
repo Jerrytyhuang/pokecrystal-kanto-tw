@@ -756,12 +756,9 @@ TW_AllocSlot:
 	; by it (marked below and in .hit) and loses cells to its own text, so the
 	; scan of the first glyph stays valid (conservative) for the rest of it.
 	; Re-scanning for every glyph took most of a frame each (menus were slow).
-	ld a, [wTWScanUse]
-	and a
-	jr z, .rescan
-	ld a, [wTWScanOK]
-	and a
-	jp nz, .scanned
+	; Always rescan wTilemap on a slot miss so glyphs cleared by para/line
+	; do not stay stuck as used=3 and force eviction of visible glyphs.
+	jr .rescan
 .rescan
 	ld a, [wTWScanUse]
 	ld [wTWScanOK], a

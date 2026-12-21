@@ -1,6 +1,19 @@
 ClearBGPalettes::
 	call ClearPalettes
 WaitBGMap::
+; Kanto TW: alt-ring glyphs placed while hBGMapMode was 0 need their
+; bank-1 attributes sent too (mode 1 sends tile ids only).
+; On CGB during normal VBlank, GDMA sends the whole screen in 1 frame instead of 4.
+	ld a, [wTWAttrDirty]
+	and a
+	jr nz, WaitBGMap2.attrs
+	ldh a, [hCGB]
+	and a
+	jr z, .dmg
+	ldh a, [hVBlank]
+	and a
+	jr z, WaitBGMap2.attrs
+.dmg
 ; Tell VBlank to update BG Map
 	ld a, 1 ; BG Map 0 tiles
 	ldh [hBGMapMode], a
@@ -13,11 +26,16 @@ WaitBGMap2::
 	ldh a, [hCGB]
 	and a
 	jr z, .bg0
-
-	ld a, 2
+.attrs
+; Kanto TW: each cell's attribute and tile id go out together (sending all the
+; attributes first showed the new text palette over the old tiles: a blue flash)
+	xor a
+	ld [wTWAttrDirty], a
 	ldh [hBGMapMode], a
-	ld c, 4
-	call DelayFrames
+	call TWAtomicBGTransfer
+	ld a, 1
+	ldh [hBGMapMode], a
+	ret
 
 .bg0
 	ld a, 1
@@ -65,6 +83,10 @@ CopyAttrmapAndTilemapToWRAMBank3: ; unreferenced
 	ret
 
 _CopyTilemapAtOnce:
+; Kanto TW: each cell's attribute and tile id are written in the same H-blank
+; (TW_AtomicBGTransfer). The old copy sent every attribute, then every tile id,
+; and ran past VBlank: for a frame the top rows showed the new palettes over
+; the old tiles (blue/lavender battle mons).
 	ldh a, [hBGMapMode]
 	push af
 	xor a
@@ -75,72 +97,12 @@ _CopyTilemapAtOnce:
 	xor a
 	ldh [hMapAnims], a
 
-.wait
-	ldh a, [rLY]
-	cp $80 - 1
-	jr c, .wait
-
-	di
-	ld a, BANK(vAttrmap0)
-	ldh [rVBK], a
-	hlcoord 0, 0, wAttrmap
-	call .CopyBGMapViaStack
-	ld a, BANK(vTilemap0)
-	ldh [rVBK], a
-	hlcoord 0, 0
-	call .CopyBGMapViaStack
-
-.wait2
-	ldh a, [rLY]
-	cp $80 - 1
-	jr c, .wait2
-	ei
+	call TWAtomicBGTransfer
 
 	pop af
 	ldh [hMapAnims], a
 	pop af
 	ldh [hBGMapMode], a
-	ret
-
-.CopyBGMapViaStack:
-; Copy all tiles to vBGMap
-	ld [hSPBuffer], sp
-	ld sp, hl
-	ldh a, [hBGMapAddress + 1]
-	ld h, a
-	ld l, 0
-	ld a, SCREEN_HEIGHT
-	ldh [hTilesPerCycle], a
-	ld b, STAT_BUSY
-	ld c, LOW(rSTAT)
-
-.loop
-rept SCREEN_WIDTH / 2
-	pop de
-; wait until PPU v/hblank mode
-.loop\@
-	ldh a, [c]
-	and b
-	jr nz, .loop\@
-; load vBGMap
-	ld [hl], e
-	inc l
-	ld [hl], d
-	inc l
-endr
-
-	ld de, TILEMAP_WIDTH - SCREEN_WIDTH
-	add hl, de
-	ldh a, [hTilesPerCycle]
-	dec a
-	ldh [hTilesPerCycle], a
-	jr nz, .loop
-
-	ldh a, [hSPBuffer]
-	ld l, a
-	ldh a, [hSPBuffer + 1]
-	ld h, a
-	ld sp, hl
 	ret
 
 SetDefaultBGPAndOBP::

@@ -888,7 +888,10 @@ wUnusedMapBufferEnd::
 
 
 SECTION "Kanto TW Glyph Scratch", WRAM0
-wTrainerDataBank:: db
+wTWGlyphBuf:: ds 24
+wTWTileBase:: db
+wTWAltRing:: db
+wTWAltSlot:: db
 wTWNameCache:: db ; last drawn wNamingScreenCurNameLength ($ff = redraw)
 wTWGlyphKey:: dw
 wTWTileAttr:: db ; BG attribute of the glyph being placed
@@ -1944,14 +1947,16 @@ wHoursSince:: db
 wDaysSince:: db
 
 
+SECTION "Kanto TW BG Stage", WRAMX, BANK[2], ALIGN[4]
+; wAttrmap / wTilemap padded to 32 columns for TW_GDMAScreen (GDMA source)
+wTWStageAttr:: ds BG_MAP_WIDTH * SCREEN_HEIGHT
+wTWStageTile:: ds BG_MAP_WIDTH * SCREEN_HEIGHT
 
 
 SECTION "Kanto TW Glyph Cache", WRAMX, BANK[2]
 ; glyph index + 1 owning each 12x12 DFS slot in VRAM bank 1 (0 = empty)
 ; slots 0-23: main ring (bank 0 tiles $80-$DF)
 ; slots 24-53: alt ring (bank 1 tiles $00-$77), only while wTWAltOK
-wJP8SlotGlyph:: ds 96 * 2
-wJP8SlotUsed:: ds 96
 wTWSlotGlyph:: ds 54 * 2
 ; 1 if the slot's tiles are currently referenced by wTilemap
 	align 6 ; one 256-byte page (TW_AllocSlot uses a fixed high byte)
@@ -3869,3 +3874,6 @@ wWindowStack:: ds $1000 - 1
 wWindowStackBottom:: ds 1
 
 ENDSECTION
+
+SECTION "Kanto TW Trainer Bank", WRAMX, BANK[1]
+wTrainerDataBank:: db

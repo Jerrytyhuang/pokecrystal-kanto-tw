@@ -5,6 +5,7 @@ DEF NAMINGSCREEN_MIDDLELINE EQU '→' ; $eb
 DEF NAMINGSCREEN_UNDERLINE  EQU '<DOT>' ; $f2
 
 _NamingScreen:
+	call TWEnableAltRing
 	call DisableSpriteUpdates
 	call NamingScreen
 	call ReturnToMapWithSpeechTextbox
@@ -50,10 +51,39 @@ NamingScreen:
 	call DisableLCD
 	call LoadNamingScreenGFX
 	call NamingScreen_InitText
-	ld a, LCDC_DEFAULT
-	ldh [rLCDC], a
+; Establish IME/vblank, then draw the keyboard with the LCD off.
+; farcall must be used: this routine lives in ROMX and cannot bankswitch itself.
+	call EnableLCD
+	ei
+	call DelayFrame
+	call DisableLCD
+	ld a, [wOptions]
+	push af
+	set NO_TEXT_SCROLL, a
+	ld [wOptions], a
+	ld a, [wTextboxFlags]
+	push af
+	res TEXT_DELAY_F, a
+	ld [wTextboxFlags], a
+	di
+	farcall TW_DrawNamingKeyboard
+	pop af
+	ld [wTextboxFlags], a
+	pop af
+	ld [wOptions], a
+	call EnableLCD
+	ei
+	call DelayFrame
+	; Title glyphs go to the secondary ring (VRAM bank 1, slots 8+) so the
+	; 21 keyboard glyphs keep the main ring to themselves.
+	ld a, 1
+	ld [wTWAltRing], a
+	ld a, 8
+	ld [wTWAltSlot], a
 	call .GetNamingScreenSetup
-	call WaitBGMap
+	xor a
+	ld [wTWAltRing], a
+	call WaitBGMap2
 	call FinishBGMapTransfer
 	call SetDefaultBGPAndOBP
 	call NamingScreen_InitNameEntry
@@ -95,14 +125,14 @@ NamingScreenJumptable:
 	ld a, [wCurPartySpecies]
 	ld [wNamedObjectIndex], a
 	call GetPokemonName
-	hlcoord 5, 2
+	hlcoord 5, 1
 	call PlaceString
 	ld l, c
 	ld h, b
 	ld de, .NicknameStrings
 	call PlaceString
 	inc de
-	hlcoord 5, 4
+	hlcoord 5, 3
 	call PlaceString
 	farcall GetGender
 	jr c, .genderless
@@ -117,7 +147,7 @@ NamingScreenJumptable:
 	ret
 
 .NicknameStrings:
-	db "エス@"
+	db "の@"
 	db "ニックネームは？@"
 
 .Player:
@@ -130,7 +160,7 @@ NamingScreenJumptable:
 	ret
 
 .PlayerNameString:
-	db "お名前は？@"
+	db "おなまえは？@"
 
 .Rival:
 	ld de, RivalSpriteGFX
@@ -143,7 +173,7 @@ NamingScreenJumptable:
 	ret
 
 .RivalNameString:
-	db "ライバルの 名前は？@"
+	db "ライバルの名前は？@"
 
 .Mom:
 	ld de, MomSpriteGFX
@@ -156,7 +186,7 @@ NamingScreenJumptable:
 	ret
 
 .MomNameString:
-	db "お母さんの 名前は？@"
+	db "ママの名前は？@"
 
 .Box:
 	ld de, PokeBallSpriteGFX
@@ -173,14 +203,14 @@ NamingScreenJumptable:
 	ld hl, SPRITEANIMSTRUCT_FRAMESET_ID
 	add hl, bc
 	ld [hl], $0
-	hlcoord 5, 2
+	hlcoord 5, 1
 	ld de, .BoxNameString
 	call PlaceString
 	call .StoreBoxIconParams
 	ret
 
 .BoxNameString:
-	db "ボックスの 名前は？@"
+	db "ボックスの名前は？@"
 
 .Friend:
 	hlcoord 3, 2
@@ -190,7 +220,7 @@ NamingScreenJumptable:
 	ret
 
 .FriendsNameString:
-	db "お友達 の 名前は？@"
+	db "おともだち　の　なまえは？@"
 
 .LoadSprite:
 	push de
@@ -226,17 +256,17 @@ NamingScreenJumptable:
 
 .StoreMonIconParams:
 	ld a, MON_NAME_LENGTH - 1
-	hlcoord 5, 6
+	hlcoord 5, 5
 	jr .StoreParams
 
 .StoreSpriteIconParams:
 	ld a, PLAYER_NAME_LENGTH - 1
-	hlcoord 5, 6
+	hlcoord 5, 5
 	jr .StoreParams
 
 .StoreBoxIconParams:
 	ld a, BOX_NAME_LENGTH - 1
-	hlcoord 5, 4
+	hlcoord 5, 3
 	jr .StoreParams
 
 .StoreParams:
@@ -273,10 +303,17 @@ NamingScreen_InitText:
 
 .not_box
 	call ClearBox
-	xor a
-	ld [wNamingScreenLetterCase], a
-	call NamingScreen_LoadInputPagePtr
+	ld de, NameInputUpper
 NamingScreen_ApplyTextInputMode:
+	call NamingScreen_IsTargetBox
+	jr nz, .not_box
+	assert BoxNameInputLower - NameInputLower == BoxNameInputUpper - NameInputUpper
+	ld hl, BoxNameInputLower - NameInputLower
+	add hl, de
+	ld d, h
+	ld e, l
+
+.not_box
 	push de
 	hlcoord 1, 8
 	lb bc, 7, 18
@@ -291,54 +328,8 @@ NamingScreen_ApplyTextInputMode:
 	lb bc, 1, 18
 	call ClearBox
 	pop de
-	hlcoord 2, 8
-	ld b, $5
-	call NamingScreen_IsTargetBox
-	jr nz, .row
-	hlcoord 2, 6
-	ld b, $6
-
-.row
-	push bc
-	push hl
-	call PlaceString
-	inc de
-	pop hl
-	ld bc, 2 * SCREEN_WIDTH
-	add hl, bc
-	pop bc
-	dec b
-	jr nz, .row
+	; Keyboard is drawn while the LCD is still off (see SetUpNamingScreen).
 	ret
-
-NamingScreen_LoadInputPagePtr:
-	ld a, [wNamingScreenLetterCase]
-	and 3
-	ld e, a
-	ld d, 0
-	ld hl, NamingScreen_InputPageTable
-	call NamingScreen_IsTargetBox
-	jr nz, .got_tbl
-	ld hl, NamingScreen_BoxInputPageTable
-.got_tbl
-	add hl, de
-	add hl, de
-	ld e, [hl]
-	inc hl
-	ld d, [hl]
-	ret
-
-NamingScreen_InputPageTable:
-	dw NameInputPage0
-	dw NameInputPage1
-	dw NameInputPage2
-	dw NameInputPage3
-
-NamingScreen_BoxInputPageTable:
-	dw BoxNameInputPage0
-	dw BoxNameInputPage1
-	dw BoxNameInputPage2
-	dw BoxNameInputPage3
 
 NamingScreenJoypadLoop:
 	call JoyTextDelay
@@ -362,16 +353,24 @@ NamingScreenJoypadLoop:
 	ret
 
 .UpdateStringEntry:
+; Redraw only when the entry changed: CJK glyphs are blitted to VRAM,
+; so redrawing every frame would churn the glyph ring.
+	farcall TW_NameEntryChanged
+	ret nc
 	xor a
 	ldh [hBGMapMode], a
-	hlcoord 1, 4
+	hlcoord 1, 5
 	call NamingScreen_IsTargetBox
 	jr nz, .got_coords
-	hlcoord 1, 2
+	hlcoord 1, 3
 
 .got_coords
 	lb bc, 2, 18
 	call ClearBox
+	ld a, 1
+	ld [wTWAltRing], a
+	xor a
+	ld [wTWAltSlot], a
 	ld hl, wNamingScreenDestinationPointer
 	ld e, [hl]
 	inc hl
@@ -381,9 +380,9 @@ NamingScreenJoypadLoop:
 	ld h, [hl]
 	ld l, a
 	call PlaceString
-	ld a, $1
-	ldh [hBGMapMode], a
-	ret
+	xor a
+	ld [wTWAltRing], a
+	jp WaitBGMap2
 
 .RunJumptable:
 	jumptable .Jumptable, wJumptableIndex
@@ -438,8 +437,7 @@ NamingScreenJoypadLoop:
 	jr z, .b
 	cp $3
 	jr z, .end
-	call NamingScreen_GetLastCharacter
-	call NamingScreen_TryAddCharacter
+	farcall TW_TryAddNamingChar
 	ret nc
 
 .start
@@ -449,17 +447,14 @@ NamingScreenJoypadLoop:
 	ld b, [hl]
 	ld hl, SPRITEANIMSTRUCT_VAR1
 	add hl, bc
-	ld [hl], $8
+	ld [hl], $4
 	ld hl, SPRITEANIMSTRUCT_VAR2
 	add hl, bc
-	ld [hl], $4
-	call NamingScreen_IsTargetBox
-	ret nz
-	inc [hl]
+	ld [hl], $3
 	ret
 
 .b
-	call NamingScreen_DeleteCharacter
+	farcall TW_DeleteNamingChar
 	ret
 
 .end
@@ -472,10 +467,8 @@ NamingScreenJoypadLoop:
 	ld hl, wNamingScreenLetterCase
 	ld a, [hl]
 	inc a
-	and 3
 	ld [hl], a
-	call NamingScreen_LoadInputPagePtr
-	call NamingScreen_ApplyTextInputMode
+	farcall TW_DrawNamingKeyboard
 	ret
 
 .GetCursorPosition:
@@ -489,10 +482,10 @@ NamingScreen_GetCursorPosition:
 	add hl, bc
 	ld a, [hl]
 	push bc
-	ld b, $4
+	ld b, $3
 	call NamingScreen_IsTargetBox
 	jr nz, .not_box
-	inc b
+	; box uses the same 3-row + command layout
 .not_box
 	cp b
 	pop bc
@@ -500,9 +493,9 @@ NamingScreen_GetCursorPosition:
 	ld hl, SPRITEANIMSTRUCT_VAR1
 	add hl, bc
 	ld a, [hl]
-	cp $3
+	cp $2
 	jr c, .case_switch
-	cp $6
+	cp $4
 	jr c, .delete
 	ld a, $3
 	ret
@@ -529,11 +522,7 @@ NamingScreen_AnimateCursor:
 	ld hl, SPRITEANIMSTRUCT_YOFFSET
 	add hl, bc
 	ld [hl], e
-	ld d, $4
-	call NamingScreen_IsTargetBox
-	jr nz, .ok
-	inc d
-.ok
+	ld d, $3
 	cp d
 	ld de, .LetterEntries
 	ld a, SPRITE_ANIM_FRAMESET_TEXT_ENTRY_CURSOR - SPRITE_ANIM_FRAMESET_TEXT_ENTRY_CURSOR ; 0
@@ -559,10 +548,10 @@ NamingScreen_AnimateCursor:
 	ret
 
 .LetterEntries:
-	db $00, $10, $20, $30, $40, $50, $60, $70, $80
+	db $00, $18, $30, $48, $60
 
 .CaseDelEnd:
-	db $00, $00, $00, $30, $30, $30, $60, $60, $60
+	db $00, $00, $30, $30, $60
 
 .GetDPad:
 	ld hl, hJoyLast
@@ -587,7 +576,7 @@ NamingScreen_AnimateCursor:
 	ld hl, SPRITEANIMSTRUCT_VAR1
 	add hl, bc
 	ld a, [hl]
-	cp $8
+	cp $4
 	jr nc, .wrap_left
 	inc [hl]
 	ret
@@ -601,9 +590,7 @@ NamingScreen_AnimateCursor:
 	jr nz, .no_wrap_target_left
 	xor a
 .no_wrap_target_left
-	ld e, a
 	add a
-	add e
 	ld hl, SPRITEANIMSTRUCT_VAR1
 	add hl, bc
 	ld [hl], a
@@ -622,19 +609,18 @@ NamingScreen_AnimateCursor:
 	ret
 
 .wrap_right
-	ld [hl], $8
+	ld [hl], $4
 	ret
 
 .target_left
-	cp $1
+	dec a
 	jr nz, .no_wrap_target_right
-	ld a, $4
+	ld a, 2
+	jr .store_target_left
 .no_wrap_target_right
 	dec a
-	dec a
-	ld e, a
+.store_target_left
 	add a
-	add e
 	ld hl, SPRITEANIMSTRUCT_VAR1
 	add hl, bc
 	ld [hl], a
@@ -646,13 +632,13 @@ NamingScreen_AnimateCursor:
 	ld a, [hl]
 	call NamingScreen_IsTargetBox
 	jr nz, .not_box
-	cp $5
+	cp $3
 	jr nc, .wrap_up
 	inc [hl]
 	ret
 
 .not_box
-	cp $4
+	cp $3
 	jr nc, .wrap_up
 	inc [hl]
 	ret
@@ -671,50 +657,11 @@ NamingScreen_AnimateCursor:
 	ret
 
 .wrap_down
-	ld [hl], $4
-	call NamingScreen_IsTargetBox
-	ret nz
-	inc [hl]
+	ld [hl], $3
 	ret
 
 NamingScreen_TryAddCharacter:
-	ld a, [wTWByte0]
-	and a
-	jr nz, .add_jp8
-	ld a, [wNamingScreenLastCharacter]
-	cp 'ﾞ'
-	jr z, .apply_dakuten
-	cp 'ﾟ'
-	jr z, .apply_handakuten
-	jr MailComposition_TryAddCharacter
-.apply_dakuten
-	ld hl, Dakutens
-	jp AddDakutenToCharacter
-.apply_handakuten
-	ld hl, Handakutens
-	jp AddDakutenToCharacter
-.add_jp8
-	ld a, [wNamingScreenMaxNameLength]
-	sub 2
-	jr c, .full_jp8
-	ld c, a
-	ld a, [wNamingScreenCurNameLength]
-	cp c
-	jr z, .fits_jp8
-	jr nc, .full_jp8
-.fits_jp8
-	call NamingScreen_GetTextCursorPosition
-	ld a, [wTWByte0]
-	ld [hli], a
-	ld a, [wNamingScreenLastCharacter]
-	ld [hl], a
-	ld hl, wNamingScreenCurNameLength
-	inc [hl]
-	jp NamingScreen_AdvanceCursor_CheckEndOfString
-.full_jp8
-	scf
-	ret
-
+	ld a, [wNamingScreenLastCharacter] ; lost
 MailComposition_TryAddCharacter:
 	ld a, [wNamingScreenMaxNameLength]
 	ld c, a
@@ -743,54 +690,29 @@ NamingScreen_AdvanceCursor_CheckEndOfString:
 	scf
 	ret
 
-AddDakutenToCharacter:
+AddDakutenToCharacter: ; unreferenced
 	ld a, [wNamingScreenCurNameLength]
-	cp 2
-	ret c
+	and a
+	ret z
 	push hl
 	ld hl, wNamingScreenCurNameLength
 	dec [hl]
-	dec [hl]
 	call NamingScreen_GetTextCursorPosition
-	ld b, [hl]
-	inc hl
 	ld c, [hl]
 	pop hl
 
 .loop
 	ld a, [hli]
 	cp -1
-	jr z, .no_match
-	cp b
-	jr nz, .skip3
-	ld a, [hli]
+	jr z, NamingScreen_AdvanceCursor_CheckEndOfString
 	cp c
 	jr z, .done
-	inc hl
-	inc hl
-	jr .loop
-.skip3
-	inc hl
-	inc hl
 	inc hl
 	jr .loop
 
 .done
-	ld d, [hl]
-	inc hl
-	ld e, [hl]
-	push de
-	call NamingScreen_GetTextCursorPosition
-	pop de
-	ld [hl], d
-	inc hl
-	ld [hl], e
-.no_match
-	ld hl, wNamingScreenCurNameLength
-	inc [hl]
-	inc [hl]
-	and a
-	ret
+	ld a, [hl]
+	jr NamingScreen_LoadNextCharacter
 
 INCLUDE "data/text/unused_dakutens.asm"
 
@@ -799,32 +721,6 @@ NamingScreen_DeleteCharacter:
 	ld a, [hl]
 	and a
 	ret z
-	cp 2
-	jr c, .del_one
-	; Check if preceding 2 bytes start with a JP8 lead byte ($01..$10)
-	dec [hl]
-	dec [hl]
-	call NamingScreen_GetTextCursorPosition
-	ld a, [hl]
-	and a
-	jr z, .restore_one
-	cp $11
-	jr nc, .restore_one
-	; Delete 2-byte JP8 char
-	ld [hl], NAMINGSCREEN_UNDERLINE
-	inc hl
-	ld [hl], NAMINGSCREEN_MIDDLELINE
-	inc hl
-	ld a, [hl]
-	cp NAMINGSCREEN_UNDERLINE
-	ret nz
-	ld [hl], NAMINGSCREEN_MIDDLELINE
-	ret
-.restore_one
-	ld hl, wNamingScreenCurNameLength
-	inc [hl]
-	inc [hl]
-.del_one
 	dec [hl]
 	call NamingScreen_GetTextCursorPosition
 	ld [hl], NAMINGSCREEN_UNDERLINE
@@ -927,11 +823,7 @@ NamingScreen_GetLastCharacter:
 
 .done
 	add hl, de
-	ld c, [hl]
-	farcall JP8_TileToChar
-	ld a, b
-	ld [wTWByte0], a
-	ld a, c
+	ld a, [hl]
 	ld [wNamingScreenLastCharacter], a
 	ret
 
@@ -1076,7 +968,7 @@ INCBIN "gfx/naming_screen/mail.2bpp"
 	ret
 
 .PleaseWriteAMailString: ; unreferenced
-	db "メールを かいてね@"
+	db "メールを　かいてね@"
 
 .InitCharset:
 	call FinishBGMapTransfer
