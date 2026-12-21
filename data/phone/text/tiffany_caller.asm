@@ -39,7 +39,7 @@ TiffanyLostAMonText:
 	cont "にげだしたのよ！"
 
 	para "ピッピはちゃんと"
-	line "まもってあげたいの。。"
+	line "まもってあげたいの。"
 	done
 
 TiffanyBattleRematchText:

@@ -27,7 +27,7 @@ Route40BattleTowerGateUnusedText1: ; unreferenced
 	done
 
 Route40BattleTowerGateUnusedText2: ; unreferenced
-	text "バトルタワーがひらいた！。"
+	text "バトルタワーがひらいた！"
 
 	para "いどんでみたいけど"
 	line "かったときのきめぜりふ"

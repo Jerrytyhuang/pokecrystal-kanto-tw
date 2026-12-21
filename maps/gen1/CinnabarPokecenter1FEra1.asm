@@ -31,7 +31,7 @@ CinnabarPokecenterG1GentlemanScriptText:
 	line "はやく そだつって"
 	cont "うわさだよ。"
 	para "ためしてみる かちが"
-	line "ありそうだな。。"
+	line "ありそうだな。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

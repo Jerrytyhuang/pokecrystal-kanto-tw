@@ -19,7 +19,7 @@ JoseAskNumber1Text:
 JoseAskNumber2Text:
 	text "きみもすきか？"
 	line "カモネギがまた"
-	cont "ひろったらやるよ。。"
+	cont "ひろったらやるよ。"
 
 	para "ばんごうおしえて"
 	line "でんわするから。"

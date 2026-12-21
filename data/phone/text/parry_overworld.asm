@@ -47,7 +47,7 @@ ParryPackFullText:
 	text "もちものがいっぱいに"
 	line "みえるぞ！"
 
-	para "いまはもてないな。。"
+	para "いまはもてないな。"
 	done
 
 ParryRematchGiftText:

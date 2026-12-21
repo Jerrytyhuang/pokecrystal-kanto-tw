@@ -14,7 +14,7 @@ JackDefeatedMonText:
 	text "。"
 
 	para "じょうほう こうかんの"
-	line "せいか が でたね。。"
+	line "せいか が でたね。"
 	done
 
 JackLostAMonText:
@@ -76,7 +76,7 @@ JackStompTriviaText:
 
 	para "あいてが「ちいさくなる」"
 	line "したら「ふみつけ」の"
-	cont "いりょくが あがるよ。。"
+	cont "いりょくが あがるよ。"
 	done
 
 JackGustTriviaText:

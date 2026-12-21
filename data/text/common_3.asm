@@ -89,11 +89,11 @@ _MobileBattleRulesText::
 	line "3びきを えらびます。"
 
 	para "1にちに 10ぷんまで"
-	line "たいせん できます。。"
+	line "たいせん できます。"
 
 	para "じかんないにきまらぬとき"
 	line "たおれたかずが すくない"
-	cont "ほうが かち です。。"
+	cont "ほうが かち です。"
 
 	para "おなじ かずの ときは"
 	line "へった たいりょくが すくない。"
@@ -341,7 +341,7 @@ _SeerMoreCareText::
 	text "そうそう…"
 
 	para "もっと たいせつに"
-	line "そだててやるんじゃぞ。。"
+	line "そだててやるんじゃぞ。"
 	done
 
 _SeerMoreConfidentText::
@@ -362,7 +362,7 @@ _SeerMuchStrengthText::
 	para "@"
 	text_ram wSeerNickname
 	text "そだって"
-	line "だいぶつよくなったな。。"
+	line "だいぶつよくなったな。"
 	done
 
 _SeerMightyText::
@@ -391,7 +391,7 @@ _SeerImpressedText::
 	line "つよい @"
 	text_ram wSeerNickname
 	text_start
-	cont "ひさしぶり じゃ。。"
+	cont "ひさしぶり じゃ。"
 
 	para "だれが みても"
 	line "@"
@@ -668,7 +668,7 @@ _SlotsDarnText::
 _MobileStadiumEntryText::
 	text "エヌ64 ポケモンスタジアム"
 	line "きんぎんの モバイル"
-	cont "スタジアムをよみます。。"
+	cont "スタジアムをよみます。"
 
 	para "よみこみますか？"
 	done
@@ -753,7 +753,7 @@ _MobileCardFolderIntro3Text::
 _MobileCardFolderIntro4Text::
 	text "カードを まもるため "
 	line "フォルダにパスワードを"
-	cont "つけて ください。。"
+	cont "つけて ください。"
 
 	para ""
 	done

@@ -76,7 +76,7 @@ LavenderTownG1SuperNerdScriptText:
 	text "ポケモンタワーに"
 	line "ゆうれいが でたんだ。"
 	para "ロケットだんに"
-	line "やられた たましいかもな。。"
+	line "やられた たましいかもな。"
 	done
 
 LavenderTownG1SignText:

@@ -190,7 +190,7 @@ BuenaPhoneGotAColdText:
 	para "わからないように"
 	line "ごまかさなくちゃ。"
 
-	para "のどをととのえよう。。"
+	para "のどをととのえよう。"
 
 	para "それではまたラジオで"
 	line "あおいがおとどけ！"
@@ -306,7 +306,7 @@ BuenaPhoneStarterPokemonText:
 	line "ポケモンをみたけど"
 	cont "つかまえたことないの。"
 
-	para "こんどためそうかな。。"
+	para "こんどためそうかな。"
 
 	para "クルミがさいしょに"
 	line "つかまえたのが"
@@ -332,7 +332,7 @@ BuenaPhoneCompanyVacationText:
 	line "みんなでりょこうに"
 
 	para "いくんだけどばしょが"
-	line "シオンのラジオとう！。"
+	line "シオンのラジオとう！"
 
 	para "せっかくのおやすみに"
 	line "またべつのラジオとう"
@@ -434,7 +434,7 @@ BuenaPhoneCoopedUpInRadioTowerAnswerText:
 	line "なかにいるから"
 
 	para "そとのことがよく"
-	line "わからないのよね。。"
+	line "わからないのよね。"
 
 	para "またでんわしてね！！"
 	done

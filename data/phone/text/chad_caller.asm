@@ -22,7 +22,7 @@ ChadDefeatedMonText:
 
 	para "まいにちちゃんとべんきょう"
 	line "してるからとうぜんの"
-	cont "けっかだね！。"
+	cont "けっかだね！"
 	done
 
 ChadLostAMonText:

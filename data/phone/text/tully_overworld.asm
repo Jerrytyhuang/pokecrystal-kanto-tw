@@ -56,5 +56,5 @@ TullyGiftText:
 TullyPackFullText:
 	text "リュック いっぱいか？"
 
-	para "あとで とりにきてな。。"
+	para "あとで とりにきてな。"
 	done

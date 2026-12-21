@@ -131,7 +131,7 @@ TrainerRoute8G1SuperNerdCBeatenText:
 
 TrainerRoute8G1SuperNerdCAfterText:
 	text "ヤマブキのゲートで"
-	line "あしどめされてるのよ。。"
+	line "あしどめされてるのよ。"
 	done
 
 TrainerRoute8G1LassBSeenText:

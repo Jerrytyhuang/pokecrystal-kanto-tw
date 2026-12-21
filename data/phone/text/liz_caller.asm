@@ -76,7 +76,7 @@ LizRuinsOfAlphGossipText:
 	line "ラジオを きいてたら "
 
 	para "へん な でんぱが"
-	line "はいってきた のよ！。"
+	line "はいってきた のよ！"
 
 	para "あれ なんだったの？"
 	line "こわかった わぁ！"
@@ -92,7 +92,7 @@ LizFalknerGossipText:
 	line "おとうさんは もっと"
 	cont "かっこいい んだって。"
 
-	para "あって みたいなあ。！"
+	para "あって みたいなあ！"
 	done
 
 LizEarlGossipText:
@@ -117,7 +117,7 @@ LizSurfPikachuGossipText:
 	line "ピカチュウが ないの。"
 
 	para "ともだちも もってない"
-	line "めずらしい みたい。！"
+	line "めずらしい みたい！"
 
 	para "てに いれたら"
 	line "みんなに じまんするの"
@@ -141,7 +141,7 @@ LizSalonGossipText:
 	text "きいて きいて！"
 
 	para "コガネに きょうだいの"
-	line "びようしつが あるの。。"
+	line "びようしつが あるの。"
 
 	para "おにいちゃんは うまい"
 	line "けど おとうとは…"
@@ -203,7 +203,7 @@ LizForgotGossipText:
 
 	para "えーっと… あれ？！"
 
-	para "わすれ ちゃったわ。！"
+	para "わすれ ちゃったわ！"
 	done
 
 LizFawningOverMonText:
@@ -238,7 +238,7 @@ LizFawningOverMonText:
 	done
 
 LizReminderText:
-	text "いま ひまなのよ。！"
+	text "いま ひまなのよ！"
 
 	para "すぐ しょうぶしよう！"
 

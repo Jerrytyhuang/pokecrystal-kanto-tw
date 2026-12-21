@@ -237,7 +237,7 @@ VermilionCityG1MachopText:
 	done
 
 VermilionCityG1MachopStompText:
-	text "じめんをふみかためてる。。"
+	text "じめんをふみかためてる。"
 	done
 
 VermilionCityG1JennyText:

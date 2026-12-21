@@ -212,7 +212,7 @@ CeruleanCityG1SignText:
 CeruleanCityG1TrainerTipsText:
 	text "トレーナーの ヒント"
 	para "しんかの とちゅうで"
-	line "ビーボタンで キャンセル！。"
+	line "ビーボタンで キャンセル！"
 	done
 
 CeruleanCityG1BikeShopSignText:

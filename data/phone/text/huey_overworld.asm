@@ -20,7 +20,7 @@ HueyAskNumber2Text:
 	done
 
 HueyNumberAcceptedText:
-	text "またしょうぶしような。！"
+	text "またしょうぶしような！"
 	done
 
 HueyNumberDeclinedText:
@@ -40,7 +40,7 @@ HueyRematchText:
 
 HueyPackFullText:
 	text "おっと… リュックが"
-	line "いっぱいだ。あとでな！。"
+	line "いっぱいだ。あとでな！"
 	done
 
 HueyRematchGiftText:
@@ -49,7 +49,7 @@ HueyRematchGiftText:
 
 	para "<PLAYER>とは なんども"
 	line "たたかった けど"
-	cont "1かいも かてねえや。。"
+	cont "1かいも かてねえや。"
 
 	para "どうぐを たくさん"
 	line "かって みたけど"

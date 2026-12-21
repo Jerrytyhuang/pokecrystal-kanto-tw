@@ -174,7 +174,7 @@ BillsMomText_AfterEcruteak:
 BillsYoungerSisterUsefulNumberText:
 	text "きみトレーナー？"
 	para "それならべんりな"
-	line "でんわばんごうをあげるよ！。"
+	line "でんわばんごうをあげるよ！"
 	done
 
 RecordedBillsNumberText:

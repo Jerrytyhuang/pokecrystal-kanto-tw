@@ -30,7 +30,7 @@ WadeLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	cont "に にげられた んだ。。"
+	cont "に にげられた んだ。"
 
 	para "よくいる ポケモン…"
 	line "でも あとすこしで"

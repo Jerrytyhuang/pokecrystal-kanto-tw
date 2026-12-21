@@ -60,5 +60,5 @@ JoeyRematchGiftText:
 
 	para "ほら これやるぜ。"
 	line "これでつよくなれよ。"
-	cont "おれもつよくなるさ。！"
+	cont "おれもつよくなるさ！"
 	done

@@ -24,7 +24,7 @@ CeruleanPokecenterG1SuperNerdScriptText:
 
 CeruleanPokecenterG1GentlemanScriptText:
 	text "マサキをしってる？"
-	para "ポケモンマニアさ。！"
+	para "ポケモンマニアさ！"
 	para "みんなマサキを"
 	line "ねたんでるのよね。"
 	para "ポケモンを"

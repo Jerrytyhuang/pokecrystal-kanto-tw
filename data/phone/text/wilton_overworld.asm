@@ -17,7 +17,7 @@ WiltonAskNumber2Text:
 
 WiltonNumberAcceptedText:
 	text "いいのがつれたら"
-	line "しらせるからな。。"
+	line "しらせるからな。"
 	done
 
 WiltonNumberDeclinedText:

@@ -79,5 +79,5 @@ BethReminderText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "そこでまってるわよ！。"
+	para "そこでまってるわよ！"
 	done

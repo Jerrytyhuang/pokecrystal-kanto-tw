@@ -134,7 +134,7 @@ TrainerRoute25G1Youngster3AfterText:
 
 TrainerRoute25G1Lass2SeenText:
 	text "ともだちが かわいい"
-	line "ポケモンをもってるの。！"
+	line "ポケモンをもってるの！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:

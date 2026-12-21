@@ -230,7 +230,7 @@ _MysteryGiftFiveADayText::
 
 _MysteryGiftOneADayText::
 	text "ごめんね。おなじひとと"
-	line "1にち 1かいまで。。"
+	line "1にち 1かいまで。"
 	prompt
 
 _MysteryGiftSentText::

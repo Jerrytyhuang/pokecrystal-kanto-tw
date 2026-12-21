@@ -469,7 +469,7 @@ GoldenrodCityMoveTutorHmTooBadText:
 GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
 	text "このわざのすごさが"
 	line "わかればきみも"
-	cont "いちにんまえだぜ！。"
+	cont "いちにんまえだぜ！"
 	done
 
 GoldenrodCityMoveTutorFarewellKidText:

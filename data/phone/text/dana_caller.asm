@@ -24,7 +24,7 @@ DanaLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "にまたにげられたの！。"
+	para "にまたにげられたの！"
 
 	para "あとすこしだったのに"
 	line "ほんのちょっとで"

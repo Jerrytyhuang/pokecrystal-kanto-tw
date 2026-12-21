@@ -228,7 +228,7 @@ Route24G1DamianOfferText:
 	line "ヒトカゲをにがそうと"
 	cont "おもってるんだ……"
 	para "だいじにそだてて"
-	line "くれるならあげるよ。。"
+	line "くれるならあげるよ。"
 	done
 
 Route24G1DamianTakeCareText:

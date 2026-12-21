@@ -36,7 +36,7 @@ GavenLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "にがしちゃったんだ。。"
+	para "にがしちゃったんだ。"
 
 	para "いっぽまちがえると"
 	line "ぜんぶパーだ……"

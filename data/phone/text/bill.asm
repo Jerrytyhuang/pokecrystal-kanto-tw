@@ -2,21 +2,21 @@ BillPhoneMornGreetingText:
 	text "おはようございます！"
 
 	para "こちらはポケモン"
-	line "あずかりシステムです！。"
+	line "あずかりシステムです！"
 	done
 
 BillPhoneDayGreetingText:
 	text "こんにちは！"
 
 	para "こちらはポケモン"
-	line "あずかりシステムです！。"
+	line "あずかりシステムです！"
 	done
 
 BillPhoneNiteGreetingText:
 	text "こんばんは！"
 
 	para "こちらはポケモン"
-	line "あずかりシステムです！。"
+	line "あずかりシステムです！"
 	done
 
 BillPhoneGenericText:

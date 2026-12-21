@@ -238,7 +238,7 @@ BillsGrandpaShownPokemonText:
 	text "おお これが"
 	line "@"
 	text_ram wStringBuffer3
-	text "?"
+	text "？"
 
 	para "かわいいのう！"
 	line "みせてくれてかんしゃ！"

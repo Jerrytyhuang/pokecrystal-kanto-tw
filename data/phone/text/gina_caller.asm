@@ -39,7 +39,7 @@ GinaBattleRematchText:
 	line "まってる ね。"
 
 	para "…こんどは すこし"
-	line "てかげん してね。？"
+	line "てかげん してね？"
 	done
 
 GinaHangUpText:

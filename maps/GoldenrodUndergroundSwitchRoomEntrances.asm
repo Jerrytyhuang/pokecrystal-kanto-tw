@@ -763,7 +763,7 @@ GruntM13BeatenText:
 
 GruntM13AfterBattleText:
 	text "ロケットだんにさからう"
-	line "なんていいどきょうだぜ！。"
+	line "なんていいどきょうだぜ！"
 	done
 
 SwitchRoomText_Switch1:
@@ -806,7 +806,7 @@ SwitchRoomText_Switch3:
 	done
 
 SwitchRoomText_Emergency:
-	text "「きんきゅうスイッチ」だ。。"
+	text "「きんきゅうスイッチ」だ。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

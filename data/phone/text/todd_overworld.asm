@@ -36,7 +36,7 @@ ToddNumberDeclinedText:
 
 ToddPhoneFullText:
 	text "でんわちょうが"
-	line "いっぱい みたいだね。。"
+	line "いっぱい みたいだね。"
 	done
 
 ToddRematchText:

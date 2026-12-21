@@ -282,7 +282,7 @@ TrainerSailorVermilionGymG1AfterText:
 	done
 
 VermilionGymG1TrashText:
-	text "ちがう！ゴミだけだ。！"
+	text "ちがう！ゴミだけだ！"
 	done
 
 VermilionGymG1Lock1Text:
@@ -301,7 +301,7 @@ VermilionGymG1Lock2Text:
 	done
 
 VermilionGymG1FailText:
-	text "ちがう！ゴミだけだ。！"
+	text "ちがう！ゴミだけだ！"
 	para "あれ？でんしロックが"
 	line "またかかってしまった！"
 	done

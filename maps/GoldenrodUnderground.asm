@@ -437,7 +437,7 @@ SupernerdTeruSeenText:
 	text "しょうぶでタイプあいしょうを"
 	line "かんがえてるかい？"
 	para "あいしょうがわかれば"
-	line "たたかいやすくなるよ！。"
+	line "たたかいやすくなるよ！"
 	done
 
 SupernerdTeruBeatenText:

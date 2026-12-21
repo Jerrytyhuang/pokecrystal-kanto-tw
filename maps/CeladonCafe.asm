@@ -183,7 +183,7 @@ FoundLeftoversText:
 	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer3
-	text "!"
+	text "を みつけた！"
 	done
 
 NoRoomForLeftoversText:

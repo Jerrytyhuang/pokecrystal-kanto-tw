@@ -47,7 +47,7 @@ WiltonGreetNiteText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "おそくにすまないな。。"
+	para "おそくにすまないな。"
 	done
 
 WiltonGenericText:

@@ -406,7 +406,7 @@ GoldenrodPokecomCenterMakingPreparationsText: ; unreferenced
 
 GoldenrodPokecomCenterSaveBeforeNewsMachineText: ; unreferenced
 	text "きどうまえにレポートを"
-	line "かきます。。"
+	line "かきます。"
 	done
 
 GoldenrodPokecomCenterPerson1Text: ; unreferenced
@@ -467,7 +467,7 @@ GoldenrodPokecomCenterPerson7Text: ; unreferenced
 	done
 
 GoldenrodPokecomCenterPerson8Text: ; unreferenced
-	text "まだつかえないみたい。。"
+	text "まだつかえないみたい。"
 	para "でもさいせんたんのばしょに"
 	line "いちはやくこられて"
 	cont "いいきぶんだわ。"

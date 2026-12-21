@@ -46,5 +46,5 @@ RalphGreetNiteText:
 RalphGenericText:
 	text "ポケモンは げんきか？"
 	line "ちゃんと かわいがって"
-	cont "やるんだ ぞ。！"
+	cont "やるんだ ぞ！"
 	done

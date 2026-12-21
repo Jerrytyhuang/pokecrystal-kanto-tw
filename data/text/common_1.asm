@@ -121,7 +121,7 @@ _PasscodeSetText::
 	text "パスワードが きまった"
 
 	para "つぎから フォルダを"
-	line "ひらくとき いれてね。。"
+	line "ひらくとき いれてね。"
 
 	para ""
 	done
@@ -330,7 +330,7 @@ _LookAdorableDecoText::
 
 _LookGiantDecoText::
 	text "おおきな ぬいぐるみだ！"
-	line "フワフワできもちいい！。"
+	line "フワフワできもちいい！"
 	done
 
 _MomHiHowAreYouText::
@@ -1102,7 +1102,7 @@ _EnemyUsedOnText::
 	prompt
 
 _ThatCantBeUsedRightNowText:: ; unreferenced
-	text "いまは つかえない。。"
+	text "いまは つかえない。"
 	prompt
 
 _ThatItemCantBePutInThePackText:: ; unreferenced
@@ -1122,7 +1122,7 @@ _RemainingTimeText:: ; unreferenced
 	done
 
 _YourMonsHPWasHealedText:: ; unreferenced
-	text "ポケモンの たいりょくかいふく！。"
+	text "ポケモンの たいりょくかいふく！"
 	prompt
 
 _WarpingText:: ; unreferenced
@@ -1540,7 +1540,7 @@ _MomLeavingText3::
 	text "きをつけて ね。"
 
 	para "ポケモンは パートナー"
-	line "ちからを あわせてね。。"
+	line "ちからを あわせてね。"
 
 	para "さあいってらっしゃい！"
 	done
@@ -1807,7 +1807,7 @@ _IllKeepItThanksText::
 
 _NoRoomForEggText::
 	text "てもちがいっぱいじゃ。"
-	line "あとで きておくれ。。"
+	line "あとで きておくれ。"
 	done
 
 _WhichMonPhotoText::
