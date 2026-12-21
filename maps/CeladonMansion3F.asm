@@ -82,18 +82,18 @@ CeladonMansion3FReferenceMaterial:
 	jumptext CeladonMansion3FReferenceMaterialText
 
 GameFreakGameDesignerText:
-	text "そうか！"
+	text "そーですかー！"
 
-	para "ぼくはゲームデザイナー"
+	para "ぼくは ゲーム デザイナー"
 
-	para "ずかんをかんせい"
-	line "させるのはたいへんだが"
-	cont "あきらめないでね！"
+	para "ポケモンずかん ぜんぶ あつめるの"
+	line "たいへん だけど がんばって！"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "うわあ！すごい！"
-	line "ずかんかんせいだな！"
+	text "わあ すごい！"
+	line "とうとう ポケモンずかん"
+	cont "ぜんぶの ぺージを かきこんだね！"
 
 	para "おめでとう！"
 	done
@@ -105,74 +105,63 @@ GameFreakGameDesignerPauseForDiplomaText:
 GameFreakGameDesignerAfterDiplomaText:
 	text "グラフィッカーが"
 	line "ひょうしょうじょうを"
-
-	para "いんさつしてくれるよ。"
-	line "みんなにじまんしよう！"
+	cont "プりントして くれるよ！"
+	cont "みんなに みせて あげて！"
 	done
 
 GameFreakGraphicArtistText:
-	text "ぼくはグラフィッカー。"
-
-	para "きみをかいたのさ！"
+	text "おれ グラフィッカー！"
+	line "おまえを かいたの おれさ！"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "ぼくはグラフィッカー。"
+	text "おれ グラフィッカー！"
 
-	para "おお ずかんを"
-	line "かんせいさせたのかい？"
-
-	para "ひょうしょうじょうを"
-	line "いんさつしようか？"
+	para "おっ ずかん かんせい したんだ！"
+	line "きねんに ひょうしょうじょうを"
+	cont "プりント して あげようか？"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "いんさつしたいときは"
-	line "いつでもいってね。"
+	text "プりント したく なったら"
+	line "こえを かけてね！"
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "ちょっとぐあいがわるく"
-	line "ちゅうしになっちゃった"
+	text "なんとなく ちょうしが わるいね"
+	line "プりントは ちゅうし するよ！"
 	done
 
 GameFreakProgrammerText:
-	text "ぼくかい？ぼくは"
-	line "プログラマーさ。"
-
-	para "スロットマシンで"
-	line "あそんでみてよ！"
+	text "おれさま？"
+	line "プログラマーだ！ スロット やれよ！"
 	done
 
 GameFreakCharacterDesignerText:
-	text "ふたごちゃんって"
-	line "かわいいよね？"
+	text "ふたごちゃん かわいい でしょ！"
 
-	para "ミカンもかわいいな。"
+	para "ミカンちゃんも くー！"
 
-	para "ああ だいすきだ！"
+	para "たまらんー！"
 	done
 
 CeladonMansion3FDevRoomSignText:
-	text "ゲームフリーク"
-	line "かいはつしつ"
+	text "ゲームフりーク かいはつ しつ"
 	done
 
 CeladonMansion3FDrawingText:
-	text "きれいにえがかれた"
-	line "おんなのこのえだ。"
+	text "きれいな え が かいてある"
+	line "<……>みりょくてきな おんなのこだ！"
 	done
 
 CeladonMansion3FGameProgramText:
-	text "ゲームのプログラムだ。"
-	line "いじるとバグが"
-	cont "でちゃうかも！"
+	text "ゲームの プログラムだ！"
+	line "これ かえたら バグる かも！"
 	done
 
 CeladonMansion3FReferenceMaterialText:
-	text "いろんなしりょうが"
-	line "ぎっしりつまって"
-	cont "ピッピのにんぎょうも。"
+	text "いろんな しりょうが いっぱい"
+	line "<……>ピッピにんぎょう だ！"
 	done
 
 CeladonMansion3F_MapEvents:

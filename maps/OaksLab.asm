@@ -565,54 +565,57 @@ OaksLabRivalAfterText:
 	done
 
 OaksAssistant1Text:
-	text "はかせの ラジオは"
-	line "ここでは きけません。"
-
-	para "ききたかった のになあ"
-	line "ざんねん。"
+	text "はかせの ポケモンこうざ"
+	line "カントーでは ほうそう してません"
+	cont "ききたいのに ざんねんです"
 	done
 
 OaksAssistant2Text:
-	text "ずかんの しりょうが"
-	line "あつまって "
-	para "はかせの けんきゅうが"
-	line "はかどって います。"
+	text "<PLAY_G>が"
+	line "ずかんを つくって くれてるので"
+	cont "はかせの けんきゅうが"
+	cont "はかどってますよ！"
 	done
 
 OaksAssistant3Text:
-	text "ないしょ だけど "
-	line "オーキドはかせの"
-	para "ラジオは じつは"
-	line "なまほうそうじゃない。"
+	text "<……>ここだけの はなし ですよ！"
+
+	para "オーキドはかせの ポケモンこうざは"
+	line "なまほうそう じゃ ないのです！"
 	done
 
 OaksLabPoster1Text:
-	text "スタートボタンで"
-	line "メニューが ひらくぞ。"
+	text "スタート ボタンを プシュ！"
+	line "おすと メニューが ひらくなり"
 	done
 
 OaksLabPoster2Text:
-	text "なかにレポートがある。"
-
-	para "こまめに かいて"
-	line "おこう な。"
+	text "セーブするには ポケモン レポート"
+	line "こまめに かくと いいなり"
 	done
 
 OaksLabTrashcanText:
-	text "なにも ない…"
+	text "なかは からっぽ<……>"
 	done
 
 OaksLabPCText:
-	text "パソコンに メールが"
-	line "とどいて いる。"
+	text "パソコンを みると"
+	line "なんと でんしメールが きていた！"
 
-	para "……"
+	para "<……> <……> <……>"
 
-	para "オーキドはかせ "
-	line "けんきゅうはじゅんちょうか？"
+	para "オーキドはかせの けんきゅうは"
+	line "すすんで いますか？"
 
-	para "こちらもがんばってる。"
-	line "ナナミ"
+	para "わたしの ほうは<……>"
+	line "がんばっている さいちゅう です！"
+
+	para "ところで <PLAY_G>が"
+	line "がんばっていると うわさに きいて"
+	cont "とても うれしいです！"
+
+	para "<……> ワカバタウン ウツギ より"
+	line "<……> <……> <……>"
 	done
 
 OaksLab_MapEvents:

@@ -178,83 +178,77 @@ VioletCitySpinningEarl_MovementData:
 	step_end
 
 Text_EarlAsksIfYouBeatFalkner:
-	text "ハロー！"
-	line "トレーナーですか？"
-	para "ジムリーダーにかって"
-	line "きましたか？"
+	text "はーい あなた トレーナーですね"
+	line "ジムりーダーには かてましたかあ？"
 	done
 
 Text_VeryNiceIndeed:
-	text "オーララ！"
-	line "とってもナイスですね！"
+	text "それは すーごい ですねー！"
 	done
 
 Text_FollowEarl:
-	text "そうですか？"
-	line "ならべんきょうですね！"
-	cont "ついてきなさい！"
+	text "そーですかー"
+	line "それでは べんきょー するですよ"
+	cont "では ついてくる ですよー"
 	done
 
 Text_HereTeacherIAm:
-	text "ここ せんせいは"
-	line "わたしです。"
-	cont "ここでべんきょうする"
-	cont "とてもいいですよ！"
+	text "ワタシ ここの せんせー！"
+
+	para "あなた ここで"
+	line "べんきょー すると いいねー"
 	done
 
 VioletCityLassText:
-	text "マダツボミのとうには"
-	line "ゴーストがでるって。"
-	para "ノーマルタイプのわざは"
-	line "ゴーストには"
-	cont "きかないらしいよ。"
+	text "マダツボミのとう よるに なると"
+	line "おばけが でるって うわさよ"
+
+	para "でね ポケモンを たたかわせても"
+	line "ノーマルタイプの わざじゃ"
+	cont "ぜんぜん きかなかったんですって"
 	done
 
 VioletCitySuperNerdText:
-	text "やあ ポケモンの"
-	line "トレーナーかい？"
-	para "ここのジムリーダーに"
-	line "かてれば"
-	cont "いちにんまえだよ！"
+	text "おっ ポケモントレーナーか？"
+
+	para "このまちの ジムりーダーに かてたら"
+	line "トレーナーとしても"
+	cont "いちにんまえ だろうなあ"
 	done
 
 VioletCityGrampsText:
-	text "キキョウジムの"
-	line "ハヤトは"
-	cont "すごいトレーナーさ！"
-	para "おとうさんのジムを"
-	line "ひきついで"
-	cont "がんばってるんだ。"
+	text "キキョウ ポケモンジムの"
+	line "ハヤトは すごうでの トレーナー！"
+
+	para "ちちおやの あとを うけて"
+	line "りっぱに ジムを まもっとるぞ！"
 	done
 
 VioletCityYoungsterText:
-	text "むこうでうごくきを"
-	line "みたんだよ！"
-	para "さわったら"
-	line "くねくねおどりだした！"
-	cont "かっこいいな！"
+	text "このさきで うごく き みた！"
+
+	para "さわると ふらふら おどりだすんだ"
+	line "すんごい おもしろいぜ"
 	done
 
 VioletCitySignText:
-	text "キキョウシティ"
-	para "なつかしい"
-	line "かおりのまち"
+	text "ここは キキョウ シティ"
+	line "なつかしい かおりのする まち"
 	done
 
 VioletGymSignText:
-	text "キキョウ ポケモンジム"
-	line "リーダー ハヤト"
-	para "かれいなひこうポケモン"
-	line "のつかいて！"
+	text "キキョウ シティ ポケモンジム"
+	line "りーダー ハヤト"
+	cont "かれいなる ひこうポケモン つかい！"
 	done
 
 SproutTowerSignText:
-	text "マダツボミのとう"
-	para "ポケモンのみちをしる"
+	text "ここは マダツボミのとう"
+	line "ポケモンの しゅぎょうを なされよ"
 	done
 
 EarlsPokemonAcademySignText:
-	text "ポケモンがっこう"
+	text "ジョバンニせんせいの ポケモンじゅく"
 	done
 
 VioletCity_MapEvents:

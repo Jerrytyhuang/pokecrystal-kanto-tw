@@ -265,128 +265,118 @@ Route26MaxElixer:
 	itemball MAX_ELIXER
 
 CooltrainermJakeSeenText:
-	text "ポケモンリーグまえの"
-	line "さいごのしあげだぜ。"
+	text "ポケモンりーグ ちょうせんの ため"
+	line "さいごの ちょうせいを してるんだ"
 	done
 
 CooltrainermJakeBeatenText:
-	text "しくじった！"
+	text "し しくじった！"
 	done
 
 CooltrainermJakeAfterBattleText:
-	text "リーグでかつのは"
-	line "そうかんたんじゃない。"
-	para "もっときたえないとな。"
-	para "リーグのしてんのうは"
-	line "ジムリーダーよりも"
-	cont "つよいらしいぞ。"
+	text "もっと ポケモン きたえないと"
+	line "かちぬくのは きびしそうだ"
+
+	para "いままでの ジムりーダーより"
+	line "はるかに つよいと きくからな"
+	cont "ポケモンりーグにいる してんのうは！"
 	done
 
 CooltrainermGaven3SeenText:
-	text "きびしいしょうぶをして"
-	line "ひとはつよくなるんだ。"
+	text "きびしい たたかいを つづけて"
+	line "ほんとうの つよさが みに つく！"
 	done
 
 CooltrainermGaven3BeatenText:
-	text "ガアッ！"
-	line "じんせいはしょうぶより"
-	cont "もっときびしいぜ！"
+	text "じんせいって もっと きびしい！"
 	done
 
 CooltrainermGavenAfterText:
-	text "ポケモンリーグへ"
-	line "いくには"
-	cont "チャンピオンロードだ"
-	para "だがそこは"
-	line "とてもけわしいみち。"
-	para "めったにひとが"
-	line "とおらないぞ！"
+	text "ポケモンりーグに いくには"
+	line "チャンピオンロードを こえないと<……>"
+
+	para "でも チャンピオンロード"
+	line "だれも いないほど きびしいんだ"
 	done
 
 CooltrainerfJoyceSeenText:
-	text "ここまできたなら"
-	line "かなりつよいんだろうな"
-	para "このしょうぶで"
-	line "ぜんりょくをだすぜ！"
+	text "ここにいる ってことは"
+	line "それなりの じつりょくしゃ！"
+
+	para "わたしも ぜんりょくで"
+	line "おあいて するわ！"
 	done
 
 CooltrainerfJoyceBeatenText:
-	text "まさか！"
-	line "しんじられない！"
+	text "うそ！"
+	line "しんじられない"
 	done
 
 CooltrainerfJoyceAfterBattleText:
-	text "8にんのジムリーダーを"
-	line "たおして"
-	cont "じしんがあったんだが。"
-	para "つぎはもっと"
-	line "がんばらなきゃな。"
+	text "８にんの ジムりーダーに かって"
+	line "じしん あったのに<……>"
+
+	para "もっと がんばらなくちゃ！"
 	done
 
 CooltrainerfBeth1SeenText:
-	text "<RIVAL>っていう"
-	line "トレーナーに まけた。"
+	text "<RIVAL> っていう"
+	line "トレーナーに まけたの<……>"
 
-	para "たしかに つよい だけど……"
-	line "かつためなら しゅだんを"
-	cont "えらばない みたいだった。"
-	para "あのこのポケモンが"
-	line "かわいそうだわ。"
+	para "すごく つよかったけど"
+	line "ぜったいに かたなきゃって かんじで"
+	cont "ポケモン かわいそうだったよ"
 	done
 
 CooltrainerfBeth1BeatenText:
-	text "ポケモンはたたかいの"
-	line "どうぐじゃない。"
+	text "やっぱり ポケモンは"
+	line "たたかいの どうぐ じゃないのよね"
 	done
 
 CooltrainerfBethAfterText:
-	text "ポケモンは"
-	line "かけがえのない"
-	cont "いっしょうのあいぼうだ。"
+	text "ポケモンは いっしょう いっしょの"
+	line "だいじな パートナー なんだから"
 	done
 
 PsychicRichardSeenText:
-	text "わあ バッジを"
-	line "たくさんもってるね！"
-	cont "かんしんしたわ。"
-	para "でもバッジをあつめた"
-	line "だけでまんぞく"
-	cont "しないわよね？"
+	text "その バッジの かず"
+	line "たいしたもんだぜ！"
+
+	para "でも バッジを あつめただけで"
+	line "まんぞく してるんじゃ ないだろうな"
 	done
 
 PsychicRichardBeatenText:
-	text "いいしょうぶだったわ！"
+	text "いい ファイト だったぜ！"
 	done
 
 PsychicRichardAfterBattleText:
-	text "ひともポケモンも"
-	line "けいけんでせいちょうするわ。"
-	para "なまけててんぐに"
-	line "ならないでね。"
+	text "あらゆる ことを けいけんして"
+	line "ひとも ポケモンも そだっていく"
+
+	para "きみ これからも"
+	line "ゆだん せずに がんばるんだぜ！"
 	done
 
 FisherScottSeenText:
-	text "きょうはちょうしが"
-	line "ばつぐんなんだ！"
-	para "チャンピオンにだって"
-	line "かてそうだよ！"
+	text "きょうは ぜっこうちょう！"
+	line "いまなら ポケモンりーグの"
+	cont "チャンピオンにだって かてそうだ！"
 	done
 
 FisherScottBeatenText:
-	text "だめだ！"
-	line "いまのはナシだ！"
+	text "あらら"
+	line "しょうぶは ダメかあ"
 	done
 
 FisherScottAfterBattleText:
-	text "つりとおなじで"
-	line "ポケモンしょうぶも"
-	cont "あきらめたらおわりだ"
+	text "つりも ポケモンも"
+	line "あきらめたら そこで おわり だな"
 	done
 
 Route26SignText:
-	text "26ばんどうろ"
-	para "ポケモンリーグ"
-	line "うけつけゲート"
+	text "ここは ２６ばん どうろ"
+	line "ポケモン りーグ うけつけゲート"
 	done
 
 Route26_MapEvents:

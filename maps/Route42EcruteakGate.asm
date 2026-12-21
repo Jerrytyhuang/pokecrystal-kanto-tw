@@ -10,11 +10,9 @@ Route42EcruteakGateOfficerScript:
 	jumptextfaceplayer Route42EcruteakGateOfficerText
 
 Route42EcruteakGateOfficerText:
-	text "スリバチやまのなかは"
-	line "めいろみたいだぞ。"
-
-	para "まいごにならないよう"
-	line "きをつけてな。"
+	text "スりバチやまの なかは"
+	line "てんねんの めいろ"
+	cont "まよわないよう ちゅうい しなよ"
 	done
 
 Route42EcruteakGate_MapEvents:

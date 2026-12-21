@@ -71,75 +71,74 @@ Route12HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_12_HIDDEN_ELIXER
 
 FisherMartinSeenText:
-	text "つりも ポケモンも"
-	line "にんたいが だいじだ。"
+	text "つりは にんたい"
+	line "ポケモンも にんたい！"
 	done
 
 FisherMartinBeatenText:
-	text "うわぁぁ！"
+	text "にん にん！"
 	done
 
 FisherMartinAfterBattleText:
-	text "きが みじかくて"
-	line "つりに むかないな…"
+	text "たんきな ボクには"
+	line "つりは むいてないのかも<……>"
 	done
 
 FisherStephenSeenText:
-	text "ラジオを ききながら"
-	line "つるのは さいこうだ。"
+	text "つり しながら ラジオに"
+	line "みみを かたむける しあわせ！"
 	done
 
 FisherStephenBeatenText:
-	text "ラジオの せいで"
-	line "きが ちったよ！"
+	text "ラジオ ききながらだったから<……>"
+	line "だから まけたんだよ！"
 	done
 
 FisherStephenAfterBattleText:
-	text "カントーの ラジオは"
-	line "ばんぐみがゆたかだろ。"
+	text "カントーの ラジオほうそう"
+	line "きいたことある？"
+	cont "いろんな ばんぐみ やってるよ"
 	done
 
 FisherBarneySeenText:
-	text "せいかつで いちばん"
-	line "だいじな ものは？"
+	text "にちじょうの せいかつで"
+	line "たいせつなもの なーんだ？"
 	done
 
 FisherBarneyBeatenText:
-	text "こたえは すぐだ！"
+	text "こたえは このあと すぐ！"
 	done
 
 FisherBarneyAfterBattleText:
-	text "やっぱり でんきが"
-	line "いちばん だいじだな。"
+	text "ボクは やっぱり"
+	line "でんき だと おもうんだ"
 
-	para "はつでんしょがとまると"
-	line "みんな おおさわぎだ。"
+	para "じゃなかったら はつでんしょが"
+	line "うごかないくらいで あんなに"
+	cont "みんなが あわてたり しないよ"
 	done
 
 FisherKyleSeenText:
-	text "おぼえて いるか？"
+	text "きみは おぼえているか<……>！？"
 	done
 
 FisherKyleBeatenText:
-	text "ほんとうにおぼえてる？"
+	text "おぼえてるのかー！？"
 	done
 
 FisherKyleAfterBattleText:
-	text "さおに ひきが くる"
-	line "あの しゅんかん…"
-
-	para "つりびと に は"
-	line "たまらない ぜ！"
+	text "ポケモンが つれる ときの"
+	line "あの さおを つたわる てごたえ！"
+	cont "つりの だいごみ だよね！"
 	done
 
 Route12SignText:
-	text "12ばん どうろ"
-
-	para "きた シオンタウン"
+	text "ここは １２ばん どうろ"
+	line "きた <……> シオンタウン"
 	done
 
 FishingSpotSignText:
-	text "つり スポット"
+	text "ここは つりの めいしょ"
 	done
 
 Route12_MapEvents:

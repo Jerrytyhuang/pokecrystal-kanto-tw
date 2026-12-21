@@ -160,88 +160,82 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "ミカン：……このこは"
-	line "よるのうみを"
-	cont "てらしてきました。"
+	text "ミカン「<……> この ポケモン いつも"
+	line "うみを てらして くれてたの"
 
-	para "……でもとつぜん"
-	line "びょうきに……"
-	cont "くるしそうなんです……"
+	para "<……> でも "
+	line "いきなり ぐったり して"
+	cont "いきも たえだえ<……>"
 
-	para "……タンバには"
-	line "いいくすりやがあると……"
+	para "<……> うみのむこう タンバには"
+	line "すごい くすりやさんが"
+	cont "いるそうですけど<……>"
 
-	para "でもうみのむこう…………"
-
-	para "アカリちゃんをおいて"
-	line "いけません……"
+	para "わたし アカりちゃんの そばを"
+	line "はなれる わけには いかないし<……>"
 	done
 
 JasmineGetSomeMedicineText:
-	text "……くすりをとってきて"
-	line "くれませんか？"
-	cont "おねがいします……"
+	text "<……> あ あのう おねがいです"
+	line "わたしの かわりに くすりを"
+	cont "もらってきて いただけませんか？"
 	done
 
 JasmineCureAmphyText:
-	text "ミカン：……そのくすり"
-	line "ききますか？"
+	text "ミカン「<……> その くすりで"
+	line "アカりちゃん なおせるの ですか？"
 	done
 
 PlayerHandedSecretpotionText:
-	text "<PLAYER>は"
-	line "ひでんのくすりわたした。"
+	text "<PLAYER>は ミカンに"
+	line "ひでんのくすりを わたした"
 	done
 
 JasmineDontBeOffendedText:
-	text "ミカン：……あの "
-	line "きにしないで……"
+	text "ミカン「<……> あ あの"
+	line "きを わるく しないでくださいね"
 
-	para "……わたしからでないと"
-	line "くすりをのんで"
-	cont "くれないんです……"
+	para "<……> アカりちゃん"
+	line "わたしいがいの ひと から"
+	cont "ものを うけとらないから"
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "ミカン：……"
+	text "ミカン「<……> <……> <……>"
 
-	para "アカリちゃん "
-	line "どうですか？"
+	para "アカりちゃん ぐあいは どう？"
 	done
 
 JasmineThankYouText:
-	text "ミカン：……よかった "
-	line "あんしんしました……"
+	text "ミカン「<……> ああ よかった"
+	line "ほんとに よかったです"
 
-	para "ほんとうに……"
+	para "ありがとう ございます"
+	line "あなたの おかげ です"
 
-	para "ありがとう"
-	line "ございました。"
-
-	para "……ジムにもどります。……"
+	para "<……> では わたし"
+	line "ジムに もどります"
 	done
 
 JasmineISeeText:
-	text "ミカン：……そうですか"
+	text "ミカン「<……> そう ですか"
 	done
 
 JasmineAmphyHangOnText:
-	text "……がんばって！"
+	text "<……> アカりちゃん がんばって！"
 	done
 
 AmphyPalPalooText:
-	text "アカリ：……"
-	line "……デン……デンリュ…"
+	text "アカりちゃん「<……> <……> <……>"
+	line "<……> ぱ<……> ぱるう"
 	done
 
 AmphyBreathingLaboredText:
-	text "いきをするのも"
-	line "くるしそうだ……"
+	text "いきを するのも くるしそう"
 	done
 
 AmphyPaluPaluluText:
-	text "アカリ：デンリュ！"
-	line "デンリュリュー！"
+	text "アカりちゃん「パルッ！ パルルッ！"
 	done
 
 OlivineLighthouse6F_MapEvents:

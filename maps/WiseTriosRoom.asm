@@ -129,156 +129,161 @@ WiseTriosRoomSageAllowsPassageMovement:
 	step_end
 
 WiseTriosRoomSage1Text:
-	text "おどろきじゃ！"
+	text "なんということだ！"
 
-	para "スイクン エンテイ "
-	line "ライコウがめざめたか…"
+	para "スイクン エンテイ ライコウさまが"
+	line "めざめられた らしい…"
 
-	para "でんせつはほんとうか？"
+	para "あの でんせつが おきるというのか？"
 	done
 
 WiseTriosRoomSage2Text:
-	text "やけたとうでしゅぎょう"
-	line "しておるがあんなあなは"
-	cont "きいたことがない。"
+	text "わたしたちも やけたとうで"
+	line "しゅぎょうを しておりますが"
+	cont "あなが あいたなど きいたことも"
+	cont "ございません"
 
-	para "だれかがわざと"
-	line "あけたにちがいない。"
+	para "だれかが わざと あなを"
+	line "つくったとしか かんがえられません…"
 	done
 
 WiseTriosRoomSage3BlocksExitText:
-	text "エンジュジムのバッジを"
-	line "もつものはスズのとうに"
-	cont "はいれる。"
+	text "スズのとうは エンジュの"
+	line "ジムバッジを もっていれば"
+	cont "はいれるのじゃが"
 
-	para "だがスイクンたちが"
-	line "めざめたからには"
-	cont "はいるな！"
+	para "スイクン エンテイ ライコウさまが"
+	line "めざめられた いま"
+
+	para "ごえんりょ ねがいたい！"
 	done
 
 WiseTriosRoomSage3Text:
-	text "われら3にんのぼんずは"
-	line "でんせつのポケモンの"
-	cont "まもりてじゃ。"
+	text "わたしたちは でんせつの ポケモンを"
+	line "まもっている ３にんしゅうじゃ"
 	done
 
 SageGakuSeenText:
-	text "ポケモンのこころに"
-	line "ふれるトレーナーが"
-	cont "あらわれるとき"
+	text "でんせつでは ポケモンと"
+	line "こころを かよわせる"
+	cont "じんぶつが あらわれたとき"
 
-	para "スズのとうでポケモンが"
-	line "ためすという。"
+	para "スズのとうで そのじんぶつを ためす"
+	line "と ある<……>"
 
-	para "でんせつがほんとうに！"
+	para "その でんせつどおり"
 
-	para "でんせつのスイクンが"
-	line "あらわれたのじゃ！"
+	para "ポケモン… スイクンさまが"
+	line "おこしに なった！"
 
-	para "おまえにしかくがあるか"
-	line "われらがためす！"
+	para "わたしたち ３にんしゅうが"
+	line "きみに その しかくが あるのか"
+	cont "たしかめる！"
 	done
 
 SageGakuBeatenText:
-	text "おもったよりつよいか？"
-	line "そうかもしれぬ……"
+	text "よそう いじょうに つよい…"
+	line "<……> もしや<……>"
 	done
 
 SageGakuAfterBattleText:
-	text "ねむっている3びきを"
-	line "みたというのは"
-	cont "おまえのことか？"
+	text "きみが おやすみに なっていた"
+	line "スイクン エンテイ ライコウさまを"
+	cont "みた という かたか"
 
-	para "しんじられぬ！"
+	para "しんじられん！"
 
-	para "ねむっているすがたは"
-	line "みえないはずなのじゃ…"
+	para "でんせつでは おやすみに"
+	line "なられているときは みえない"
+	cont "と あるのに<……>"
 	done
 
 SageMasaSeenText:
-	text "しんじつをたくしても"
-	line "よいものか？"
+	text "あなたに しんじつを つたえて"
+	line "よいものか どうか"
 
-	para "おまえのしかくを"
-	line "たしかめねばならぬ。"
+	para "おちから はいけん いたします"
 	done
 
 SageMasaBeatenText:
-	text "……しんじつを"
-	line "かたろう……"
+	text "<……><……>"
+	line "しんじつを おはなし しましょう"
 	done
 
 SageMasaAfterBattleText:
-	text "むかしここには9かいの"
-	line "とうが2つあった。"
+	text "むかしは ９じゅうの とうが"
+	line "２つ ありました"
 
-	para "ポケモンをめざめさせる"
-	line "かねのとうと"
+	para "ポケモンを おこす とう と"
+	line "いわれた かねのとう"
 
-	para "ポケモンをやすませる"
-	line "スズのとうじゃ。"
+	para "ポケモンを やすめる とう と"
+	line "いわれた スズのとう です"
 
-	para "うえからのながめは"
-	line "それはみごとだったろう"
+	para "それは すばらしい けしき"
+	line "だったに ちがいありません"
 
-	para "かねのとうのてっぺん"
-	line "にはぎんいろの"
-	cont "おおきなポケモンがいた"
+	para "そのころの かねのとうには"
+	line "おおきな ぎんいろの ポケモンが"
+	cont "はねを やすめていた そうです"
 
-	para "しかし……"
+	para "ところが…"
 
-	para "150ねんほどまえ"
-	line "ひとつのとうに"
-	cont "かみなりがおちた。"
+	para "いまから およそ１５０ねん まえ"
+	line "１つの とう に"
+	cont "かみなりが おちたそうです"
 
-	para "ほのおは3にちのあいだ"
-	line "もえつづけた。"
+	para "そのため とう は"
+	line "ものすごい ほのおに つつまれ"
+	cont "３にちも もえつづけた そうです"
 
-	para "とつぜんのおおあめで"
-	line "ようやくひがきえた。"
+	para "そして…"
 
-	para "それがやけたとうの"
-	line "はじまりじゃ。"
+	para "とつぜんの おおあめに よって"
+	line "きえたそうです"
+
+	para "それが いまの やけたとう なのです"
 	done
 
 SageKojiSeenText:
-	text "おまえのちからを"
-	line "みせてみよ！"
+	text "きみの ちから みせてもらうぞ！"
 	done
 
 SageKojiBeatenText:
-	text "つよい！"
-	line "なぜじゃ？"
+	text "つ つよい… つよすぎる"
+	line "なぜだ！？"
 	done
 
 SageKojiAfterBattleQuestionText:
-	text "おまえが……でんせつの"
-	line "まつトレーナーなのか？"
+	text "きみ！ もしや！？"
+	line "でんせつの ポケモンたちが"
+	cont "まっている かたか！？"
 	done
 
 SageKojiAfterBattleSpeechText:
-	text "わかった……"
+	text "なるほど<……>"
 
-	para "われらにはでんせつの"
-	line "ポケモンをまもる"
-	cont "せきにんがある。"
+	para "わたしたち ３にんしゅうは"
+	line "でんせつの ポケモンを おまもりし"
 
-	para "ほんとうのちからと"
-	line "こころをもつものだけ"
-	cont "とおすのじゃ。"
+	para "しんじつの ちからと こころを"
+	line "もった ひとを とおすように"
+	cont "いわれています"
 
-	para "すすむがよい。"
-	line "スズのとうへはいれ。"
+	para "どうぞ おとおり ください"
 
-	para "スイクンがそこで"
-	line "おまえをためすだろう。"
+	para "そして このさきの"
+	line "スズのとうに おはいりください"
+
+	para "スイクンさまは あなたを おためしに"
+	line "なるでしょう"
 	done
 
 SageKojiAfterBattleFinalText:
-	text "すすむがよい。"
+	text "どうぞ おとおり ください"
 
-	para "スイクンがそこで"
-	line "おまえをためすだろう。"
+	para "スイクンさまは あなたを おためしに"
+	line "なるでしょう"
 	done
 
 WiseTriosRoom_MapEvents:

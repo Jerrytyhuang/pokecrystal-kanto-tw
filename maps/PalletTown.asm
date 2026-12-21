@@ -123,36 +123,35 @@ PalletTownOakComeWithMeText:
 	done
 
 PalletTownTeacherText:
-	text "わたしもそだててるわ。"
-
-	para "つよくなれば"
-	line "まもってくれるわ。"
+	text "わたしも"
+	line "ポケモンを そだててるの！"
+	cont "いまじゃ ガードマンの かわりよ！"
 	done
 
 PalletTownFisherText:
-	text "かがくのちからってすげー！"
+	text "かがくの ちからって すげー！"
 
-	para "パソコンにどうぐや"
-	line "ポケモンをあずけられる。"
-	para "んだぜ。"
+	para "いまの パソコンつうしんは"
+	line "じだいを こえて"
+	cont "ポケモンの やりとりが できるんだと"
 	done
 
 PalletTownSignText:
-	text "マサラタウン"
-	line "マサラはまっしろ"
-	para "はじまりのいろ！"
+	text "ここは マサラ タウン"
+	line "マサラは まっしろ けがれなき いろ"
 	done
 
 RedsHouseSignText:
-	text "<PLAYER>のいえ"
+	text "ここは レッド のいえ"
 	done
 
 OaksLabSignText:
-	text "オーキドポケモンけんきゅう"
+	text "ここは オーキド はかせの"
+	line "ポケモン けんきゅうじょ"
 	done
 
 BluesHouseSignText:
-	text "<RIVAL>のいえ"
+	text "ここは グりーン のいえ"
 	done
 
 PalletTown_MapEvents:

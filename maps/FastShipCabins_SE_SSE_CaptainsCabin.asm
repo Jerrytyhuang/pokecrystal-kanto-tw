@@ -239,202 +239,187 @@ SSAquaGrandpaApproachesPlayerMovement:
 	step_end
 
 SSAquaCaptainExhaustingText:
-	text "ふう！きてくれて"
-	line "ありがとうよ。"
+	text "いやー たすかったよ！"
 
-	para "あのこに"
-	line "つかれたよ。"
+	para "あの おんなのこの"
+	line "あそびあいてを するのに つかれて"
+	cont "こまっていた ところなんだ"
 	done
 
 SSAquaCaptainHowDoYouLikeText:
-	text "アクアごうの"
-	line "のりごこちはどうだい？"
+	text "わが アクアごうの"
+	line "のりごこちは どうだい！？"
+	cont "うみのうえを すべるように"
 
-	para "なみのうえをすべる"
-	line "ようだろう！"
+	para "はしっていくだろう！"
 	done
 
 SSAquaCantFindGranddaughterText:
-	text "ああ こんにちは……"
+	text "やあ キミかあ<……>"
+	line "まごが みつからないんだよ<……>"
 
-	para "まだまごむすめが"
-	line "みつからないんだ。"
-
-	para "ふねのなかにいれば"
-	line "いいんだが……"
-
-	para "げんきなこだし"
-	line "だれかにめいわく"
-	cont "かけていないかしんぱいで……"
+	para "ふねの どこかに いるなら"
+	line "そんなに しんぱいじゃ ないが"
+	cont "げんきの いい おんなのこ だから"
+	cont "だれかに めいわくを かけているかも"
+	cont "そう おもうと しんぱいだ<……>"
 	done
 
 SSAquaEntertainedGranddaughterText:
-	text "<PLAY_G>だね？"
-	line "まごのあそびあいてを"
-	cont "してくれたそうだね。"
-
-	para "ありがとう！"
+	text "ええと <PLAY_G> だったかね"
+	line "まごと あそんで くれた そうだね"
+	cont "ありがとう！"
+	cont "わたしからも おれいを いわせてくれ"
 	done
 
 SSAquaGrandpaHaveThisText:
-	text "そうだ！おれいに"
-	line "これをうけとってくれ！"
+	text "そうだ！ もしよかったら"
+	line "これを もらって くれないか！"
 	done
 
 SSAquaGrandpaTravellingText:
-	text "せかいじゅうを"
-	line "たびしているんだ。"
+	text "わたしたちは せかいじゅうを"
+	line "たびして まわっているんだよ"
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "せんちょう あそんで！"
-	line "ねえ いいでしょ？"
+	text "せんちょうさん"
+	line "あたしと あそんでー！"
 
-	para "つまんないよ！"
-	line "もっとあそびたい！"
+	para "つまんなーい！"
+	line "もっと あそびたいよー！"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "やあ！あそんでくれる？？"
-
-	para "……えっ！"
-
-	para "じいちゃんがしんぱい？"
-
-	para "はやくもどらなきゃ！"
-
-	para "おじいちゃんのとこへ！！"
+	text "ねえねえ"
+	line "あたしと あそんでくれる？"
+	cont "<……>えっ！"
+	cont "おじいちゃんが しんぱい してる？"
+	cont "じゃあ あたし かえる！"
+	cont "おじいちゃんとこ かえる！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
-	text "おじいちゃん ここよ！"
-	line "せんちょうとおあにちゃん"
-	cont "とあそんでいた"
-	cont "の！"
+	text "おじいちゃん ただいまー！"
+	line "せんちょうさんとー"
+	cont "おにいちゃんとー"
+	cont "あそんでたのー！"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
-	text "おじいちゃん ここよ！"
-	line "せんちょうとおあねちゃん"
-	cont "とあそんでいた"
-	cont "の！"
+	text "おじいちゃん ただいまー！"
+	line "せんちょうさんとー"
+	cont "おねえちゃんとー"
+	cont "おはなし してたのー！"
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "たのしかったよ！！"
+	text "みんなと あそべて"
+	line "すっごく たのしかった！"
 	done
 
 PokefanmColinSeenText:
-	text "おおい こぞう！"
-	line "しょうぶするか？"
+	text "おじさんと しょうぶ しよう！"
 	done
 
 PokefanmColinBeatenText:
-	text "つよいな！"
+	text "つよいなあ！"
 	done
 
 PokefanmColinAfterBattleText:
-	text "ひとりでたびかい？？"
-
-	para "ママはしんぱいしない？？"
+	text "きみは ひとりたび かい？"
+	line "おかあさん しんぱい してない？"
 	done
 
 TwinsMegandpeg1SeenText:
-	text "あかちゃんあつかい"
-	line "するなよ！"
+	text "ちびっこ だと おもってるですか？"
+	line "そんなこと ないんだからあ"
 	done
 
 TwinsMegandpeg1BeatenText:
-	text "ああん まけた！"
+	text "あら まけちゃった！"
 	done
 
 TwinsMegandpeg1AfterBattleText:
-	text "おんなのこにあかちゃん"
-	line "なんてしつれいだぞ！"
+	text "ちびっこ って よびかた"
+	line "こどもにたいして しつれい だもん！"
 	done
 
 TwinsMegandpeg2SeenText:
-	text "あかちゃんじゃないわ！！"
-
-	para "レディにたいして"
-	line "しつれいよ！"
+	text "あたしたち ちびっこ じゃないですう"
+	line "そんなの レディに しつれい ですう"
 	done
 
 TwinsMegandpeg2BeatenText:
-	text "ああん まけた！"
+	text "あら まけちゃった！"
 	done
 
 TwinsMegandpeg2AfterBattleText:
-	text "こどもでもおとなより"
-	line "かしこいこともね！"
+	text "ぜったい こどもの ほうが"
+	line "かしこいときが あるんだもん！"
 	done
 
 PsychicRodneySeenText:
-	text "しっ！ラジオでんぱを"
-	line "あたまがうけとってる！"
+	text "むむ！ ボクの ずのうが"
+	line "でんぱを キャッチした！"
 	done
 
 PsychicRodneyBeatenText:
-	text "……きこえてきたぞ！"
+	text "<……>なにか きこえる！"
 	done
 
 PsychicRodneyAfterBattleText:
-	text "なるほど ふねでも"
-	line "ジョウトのラジオが"
-	cont "きけるんだな。"
+	text "そうか こうそくせんの なかは"
+	line "ジョウトの ラジオが きけるんだ！"
 	done
 
 PokefanmJeremySeenText:
-	text "どう？わたしの"
-	line "ポケモンきれいよね？"
+	text "どう？ わがはいの ポケモン"
+	line "とっても キレイ だろう？"
 	done
 
 PokefanmJeremyBeatenText:
-	text "ああっ！うつくしい"
-	line "わたしのポケモンが！"
+	text "ああ<……>！"
+	line "せっかく キレイに したのに！"
 	done
 
 PokefanmJeremyAfterBattleText:
-	text "けづやサロンで"
-	line "きれいにしてあげ"
-	cont "なくちゃ！"
+	text "ポケモン びようしつで"
+	line "また キレイに してもらおう！"
 	done
 
 PokefanfGeorgiaSeenText:
-	text "デパートでかいもの"
-	line "してから……"
+	text "ひゃっかてんで おかいもの！"
+	line "それからね<……>"
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "あれ なんだったっけ？"
-	line "わすれちゃったわ。"
+	text "なんだったかしら<……>？"
 	done
 
 PokefanfGeorgiaAfterBattleText:
-	text "そうだ！そだてやに"
-	line "あずけたポケモンを"
-	cont "むかえにいかなきゃ！"
+	text "そうそう そだてやさんに あずけた"
+	line "ポケモン ひきとりに いかなくちゃ！"
 	done
 
 SupernerdShawnSeenText:
-	text "どんなボールを"
-	line "もってるのかな？"
+	text "キミ モンスターボールを"
+	line "なんしゅるい もってる？"
 	done
 
 SupernerdShawnBeatenText:
-	text "まって！やめてくれ！"
-	line "たのむよ！"
+	text "いや ちょっと"
+	line "キミ やめてっ！"
 	done
 
 SupernerdShawnAfterBattleText:
-	text "ばしょにあわせて"
-	line "てきとうなボールを"
-	cont "つかいわけるといいよ。"
+	text "ボールは じょうきょうによって"
+	line "つかいわけた ほうが いいですよ"
 	done
 
 SSAquaHasArrivedVermilionText:
-	text "アクアごうは"
-	line "クチバシティについた！"
+	text "こうそくせん アクアごうは"
+	line "クチバこうに とうちゃくしました！"
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

@@ -21,20 +21,20 @@ LavenderMartRockerScript:
 	jumptextfaceplayer LavenderMartRockerText
 
 LavenderMartPokefanMText:
-	text "どうくつをたんけんするなら"
-	line "むしよけスプレーひっす"
+	text "どうくつ たんけんの ときは"
+	line "むしよけスプレーが だいかつやく！"
 
-	para "たんけんはすきだけど"
-	line "まだぜんぶのどうくつは"
-	cont "まわってないんだ。"
+	para "たんけん だいすきな わしでも"
+	line "どうくつの ぜんぶの ばしょには"
+	cont "まだ いったことが ないんだよ"
 	done
 
 LavenderMartRockerText:
-	text "ジョウトのヒワダに"
-	line "ボールをてづくりする"
-	cont "しょくにんがいるらしいよ。"
+	text "ジョウトの ヒワダって ところに"
+	line "とくせいの ボールを つくる"
+	cont "しょくにんが いるらしいね！"
 
-	para "いくつかほしいなあ！"
+	para "ぼくも ほしいなあ！"
 	done
 
 LavenderMart_MapEvents:

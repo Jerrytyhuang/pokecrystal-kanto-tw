@@ -189,180 +189,140 @@ CianwoodCityEusineDepartMovement:
 	step_end
 
 ChucksWifeEasierToFlyText:
-	text "うみをわたって"
-	line "ここへきたのかい？"
+	text "あの うみを わたってきたの？"
+	line "それは たいへん だったでしょ"
 
-	para "たいへんだったね。"
-
-	para "ポケモンがそらをとぶ"
-	line "をおぼえていれば"
-
-	para "いどうもぐっと"
-	line "らくになるんだけどね。"
+	para "ポケモンが そらを とぶ わざを"
+	line "おぼえていれば らく なんだけど<……>"
 	done
 
 ChucksWifeBeatChuckText:
-	text "でもこのまちの"
-	line "ジムバッジがないと"
-	cont "つかいこなせないの。"
-
-	para "ここのリーダーに"
-	line "かったらまた"
-	cont "はなしかけてね。"
-
-	para "いいものを"
-	line "あげるわよ。"
+	text "ジムバッジが ないと つかえないのよ"
+	line "あなた このまちの ジムりーダーに"
+	cont "かったら また いらっしゃい"
+	cont "いいものを あげるから"
 	done
 
 ChucksWifeGiveHMText:
-	text "それはタンバジムの"
-	line "バッジね！"
+	text "それは タンバの ジムバッジ！"
 
-	para "じゃあひでんマシンを"
-	line "あげるわね。"
+	para "じゃあ この ひでんマシンを"
+	line "もっていくと いいわ"
 	done
 
 ChucksWifeFlySpeechText:
-	text "ポケモンに"
-	line "「そらをとぶ」をおぼえ"
-
-	para "いちどいったまちなら"
-	line "いっしゅんでとんで"
-	cont "いけるわよ。"
+	text "そらをとぶを おぼえさせると"
+	line "いままで いった ばしょに"
+	cont "いっしゅんで いけるように なるわ"
 	done
 
 ChucksWifeChubbyText:
-	text "だんながまけたなら"
-	line "もっとしゅぎょうだね。"
+	text "ふふふ うちの だんなったら"
+	line "あなたに まけたから とっくんね"
 
-	para "ちょうどさいきん"
-	line "ふとりぎみだったし。"
+	para "いいのよ さいきん"
+	line "おなか たるんできたから"
 	done
 
 CianwoodCityYoungsterText:
-	text "「そらをとぶ」なら"
-	line "アサギシティへも"
-	cont "すぐもどれるわよ。"
+	text "そらをとぶ わざが つかえると"
+	line "アサギシティにも すぐ いけるよね！"
 	done
 
 CianwoodCityPokefanMText:
-	text "まちのきたのいわは"
-	line "くだけるらしいぞ。"
+	text "まちの きたにある いわを くだくと"
+	line "いろんな ものが でてくるんだわ"
 
-	para "なかになにか"
-	line "かくれているかもな。"
-
-	para "ポケモンに"
-	line "「いわくだき」で"
-	cont "わらせるといい。"
+	para "いわを こわしたきゃ"
+	line "ポケモンに いわくだきを"
+	cont "させりゃあ いいんだわ"
 	done
 
 CianwoodCityLassText:
-	text "リーダーのシジマは"
-	line "かくとうポケモンと"
-	cont "いつもきたえているんだ。"
+	text "ジムりーダーの シジマさん"
+	line "かくとうポケモン きたえるのに"
+	cont "じぶんが あいて してあげるのよ"
 	done
 
 CianwoodCityUnusedText:
-	text "ここアサギのあいだには"
-	line "いくつかしまがある。"
+	text "ここと アサギの あいだに"
+	line "いくつか しまが あったでしょ"
 
-	para "そこにはでんせつの"
-	line "うみのかみさまがいるとさ"
+	para "なかには うみのかみさまが"
+	line "すんでいるって はなし なの"
 	done
 
 EusineSuicuneText:
-	text "ミナキ：よお "
-	line "<PLAYER>。"
+	text "ミナキ「よう <PLAYER>"
 
-	para "いまのスイクンだろ？"
+	para "いまの<……>"
+	line "スイクンじゃなかったか？"
 
-	para "いっしゅんだったけど"
-	line "なみのうえをはしる"
+	para "ちらっとしか みえなかったが"
+	line "うみの うえを スイクンが"
+	cont "はしっていった ように みえたぜ…"
 
-	para "スイクンのすがたが"
-	line "みえたんだ。"
+	para "スイクンは うつくしくて りりしい"
 
-	para "うつくしくけだかい。"
+	para "しかも ものすごい はやさで"
+	line "まちや みちを かけめぐる"
 
-	para "まちやどうろを"
-	line "かけぬけるはやさは"
+	para "すばらしい"
 
-	para "ほんとうにすごい……"
+	para "わたしも もっと ちかくで"
+	line "スイクンを みてみたいのだが<……>"
 
-	para "すばらしい……"
+	para "よし！"
 
-	para "もっとちかくで"
-	line "みてみたいものだ……"
+	para "トレーナーである きみと たたかって"
+	line "わたしも スイクンに みとめてもらう"
 
-	para "きめたぞ。"
-
-	para "きみとしょうぶして"
-	line "スイクンに"
-	cont "みとめさせてみせる！"
-
-	para "さあ <PLAYER>。"
-	line "いまここでしょうぶだ！"
+	para "さっそく しょうぶだ！"
+	line "いくぞ <PLAYER>！"
 	done
 
 EusineBeatenText:
-	text "くやしいけど"
-	line "きみのかちだ。"
+	text "くやしいけど わたしの まけだ！"
 	done
 
 EusineAfterText:
-	text "きみはすごいな "
-	line "<PLAYER>！"
+	text "すごいぜ <PLAYER>！"
 
-	para "ポケモンたちが"
-	line "きみにひかれるわけだ。"
+	para "どうりで <PLAYER>のまわりを…"
 
-	para "いまわかったよ。"
+	para "なるほど"
 
-	para "ぼくはこれからも"
-	line "スイクンをさがすよ。"
+	para "わたしは スイクンをさがす"
 
-	para "きっとまた"
-	line "あえるだろう。"
-
-	para "またな！"
+	para "また あうであろう"
+	line "じゃあな！"
 	done
 
 CianwoodCitySignText:
-	text "タンバシティ"
-
-	para "あらいなみにかこまれた"
-	line "みなとまち"
+	text "ここは タンバ シティ"
+	line "あらなみに かこまれた うみのまち"
 	done
 
 CianwoodGymSignText:
-	text "タンバシティ"
-	line "ポケモンジム"
-
-	para "リーダー：シジマ"
-
-	para "ほえるこぶしで"
-	line "かたるおとこ"
+	text "タンバ シティ ポケモンジム"
+	line "りーダー シジマ"
+	cont "うなる こぶしで かたる おとこ"
 	done
 
 CianwoodPharmacySignText:
-	text "500ねんのれきし"
-
-	para "タンバのくすりや"
-
-	para "どんなおくすりも"
-	line "そうだんにのります"
+	text "そうぎょう ５００ねん"
+	line "タンバ くすりや"
+	cont "くすりの そうだん まっております"
 	done
 
 CianwoodPhotoStudioSignText:
-	text "タンバしゃしんかん"
-
-	para "きねんしゃしんをどうぞ！"
+	text "タンバ しゃしんオヤジ"
+	line "たびの きねんに １まい どうぞ"
 	done
 
 CianwoodPokeSeerSignText:
 	text "このさき"
-	line "ポケモンうらないや"
+	line "なんでも おみとおし"
 	done
 
 CianwoodAlreadyHaveHMText:

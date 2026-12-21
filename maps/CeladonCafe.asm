@@ -117,76 +117,66 @@ CeladonCafeTrashcan:
 	jumpstd TrashCanScript
 
 ChefText_Eatathon:
-	text "いらっしゃいませ！"
+	text "らっしゃい！"
 
-	para "いまおおぐいたいかいを"
-	line "ひらいて おります。"
-
-	para "すみませんがちゅうもん"
-	line "は うけつけて いません"
+	para "おおぐい コンテストの"
+	line "さいちゅう なんだ！"
+	cont "わるいね！"
 	done
 
 Fisher1Text_Snarfle:
-	text "…ズズッ モグモグ…"
+	text "もぐもぐ<……>！"
 	done
 
 Fisher1Text_Concentration:
-	text "はなしかけないで！"
-
-	para "しゅうちゅうが"
-	line "きれる だろ！"
+	text "はなし かけないで くれ！"
+	line "きが ちっちゃうよ！"
 	done
 
 Fisher2Text_GulpChew:
-	text "…ゴクン…モグモグ…"
+	text "むしゃむしゃ<……>！"
 	done
 
 Fisher2Text_Quantity:
-	text "しつ より"
-	line "りょう だよな！"
-
-	para "まんぷくが いちばん！"
+	text "ゴハンは あじ よりも りょう！"
+	line "まんぷくに なれば まんぞく！"
 	done
 
 Fisher3Text_MunchMunch:
-	text "ポリポリ ポリポリ…"
+	text "がつがつ<……>！"
 	done
 
 Fisher3Text_GoldenrodIsBest:
 	text "ここも おいしいけど"
-	line "コガネの りょうりが"
-	cont "せかいいち だね。"
+	line "やっぱ たべものは"
+	cont "コガネが いちばん だな！"
 	done
 
 TeacherText_CrunchCrunch:
-	text "ポリポリ…ポリポリ…"
+	text "ばりばり<……>！"
 	done
 
 TeacherText_NoCoinCase:
-	text "ここではコインケースは"
-	line "もらえない ぞ。"
-
-	para "ジョウトを さがして"
-	line "みるんだ な。"
+	text "この おみせに コインケースを"
+	line "くれる ひとは いないわよ"
+	cont "ジョウトで さがして みてよ"
 	done
 
 TeacherText_KeepEating:
-	text "ポリポリ…ポリポリ…"
+	text "ばりばり<……>！"
 
-	para "まだまだたべられるぞ！"
+	para "まだまだ たべられるわ！"
 	done
 
 TeacherText_MoreChef:
-	text "マスター おかわり！"
+	text "おかわり！ マスター！"
 	done
 
 EatathonContestPosterText:
-	text "おおぐい たいかい！"
+	text "おおぐい コンテスト！"
 	line "じかん むせいげん！"
-
-	para "おわりのないたたかい！"
-	line "いちばん たべたひとは"
-	cont "ぜんぶ ただ！"
+	cont "おわりの ない バトル！"
+	cont "１ばんのひとは タダになります！"
 	done
 
 FoundLeftoversText:
@@ -198,7 +188,7 @@ FoundLeftoversText:
 
 NoRoomForLeftoversText:
 	text "しかし <PLAYER>は"
-	line "これいじょうもてない…"
+	line "これ いじょう どうぐを もてない！"
 	done
 
 CeladonCafe_MapEvents:

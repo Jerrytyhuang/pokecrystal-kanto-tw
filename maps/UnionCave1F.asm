@@ -85,95 +85,89 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "ヒワダへいくのかい？"
-	para "しょうぶするしかくが"
-	line "あるかおれのポケモンで"
-	cont "ためしてやるぜ！"
+	text "ヒワダタウンに むかうのか？"
+	line "ここを ぬけられるか"
+	cont "わしの ポケモンで ためしてやろう！"
 	done
 
 HikerRussellBeatenText:
-	text "お お おおっ！"
+	text "ありゃりゃ<……>"
 	done
 
 HikerRussellAfterBattleText:
-	text "よし！きめたぞ。"
-	para "ポケモンがつよくなる"
-	line "までおれはぜったいに"
-	cont "ここをでないぞ！"
+	text "おーしっ！ きめたっ！"
+
+	para "わしの ポケモンが つよくなるまで"
+	line "ここから でないっ！"
 	done
 
 PokemaniacLarrySeenText:
-	text "ポケモンをさがして"
-	line "あちこちあるいてるの。"
-	para "きみもさがしてるの？"
-	para "ならしゅうしゅうのライバル"
-	line "ってわけだね！"
+	text "ポケモン さがして にしひがし"
+	line "きみも ポケモン さがしにきたの？"
+
+	para "じゃあ ぼくの コレクションの"
+	line "きょうそうあいて だな！"
 	done
 
 PokemaniacLarryBeatenText:
-	text "ううっ……"
-	line "かわいいポケモンが…"
+	text "ああ ぼくの ポケモンちゃん<……>"
 	done
 
 PokemaniacLarryAfterBattleText:
-	text "まいしゅうきんようびになると"
-	line "どうくつのおくからなきごえが"
-	cont "きこえるんだって。"
+	text "きんようびに なるたびに"
+	line "どうくつの おくから"
+	cont "ポケモンの なきごえが きこえるんだ"
 	done
 
 HikerDanielSeenText:
-	text "うわっ！おどろいた！"
-	para "こんなところにひとが"
-	line "いるとはな！"
+	text "おっと びっくり どっきり"
+	line "こんなところに ひとが いるなんて！"
 	done
 
 HikerDanielBeatenText:
-	text "うわっ！ざんぱいだぜ！"
+	text "おっと びっくり どっきり"
+	line "こんなに つよいひとが いるなんて！"
 	done
 
 HikerDanielAfterBattleText:
-	text "おいしいシッポを"
-	line "だまされてかったんだ。"
-	para "あのポケモンが"
-	line "かわいそうだよ。"
+	text "だまされたのか うっかり"
+	line "ヤドンのシッポ かってしまったよ"
+	cont "なーんか ヤドン かわいそうだ"
 	done
 
 FirebreatherBillSeenText:
-	text "ズバットのちょうおん"
-	line "ぱでおれのポケモンが"
-	cont "こんらんしっぱなしだ。"
-	para "ムカつくぜ！"
+	text "ズバットの ちょうおんぱで"
+	line "こんらん させられてばかり"
+	cont "なんだか あたまに きたぞ！"
 	done
 
 FirebreatherBillBeatenText:
-	text "おれのほのおがきえた！"
+	text "も え つ き た"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "しゅうまつになるとどうくつの"
-	line "おくからへんななきごえが"
-	cont "きこえてくるんだ。"
+	text "しゅうまつに なると"
+	line "どうくつの おくから"
+	cont "ふしぎな なきごえが きこえるぞ"
 	done
 
 FirebreatherRaySeenText:
-	text "あかりがあれば"
-	line "どうくつもこわくない。"
-	para "つよければポケモンも"
-	line "こわくないんだ。"
+	text "あかるければ どうくつ こわくない"
+	line "つよければ ポケモン こわくない"
 	done
 
 FirebreatherRayBeatenText:
-	text "フラッシュ！"
+	text "ふらーっしゅ！！"
 	done
 
 FirebreatherRayAfterBattleText:
-	text "このどうくつをてらすのは"
-	line "おれのポケモンがはく"
-	cont "ほのおなんだぜ。"
+	text "おれの ポケモンが"
+	line "ほのおで てらしてるから"
+	cont "この どうくつは あかるいんだぞ！"
 	done
 
 UnionCave1FUnusedSignText:
-	text "つながりのどうくつ"
+	text "つながりの どうくつ"
 	done
 
 UnionCave1F_MapEvents:

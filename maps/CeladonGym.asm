@@ -111,145 +111,129 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "エリカ：こんにちは…"
-	line "いいおてんきですね "
+	text "エりカ「はあーい<……>"
+	line "よい おてんき ですね"
+	cont "<……> つい ウトウト"
+	cont "ねむって しまい そうだわ<……>"
 
-	para "きもちよくて…"
-	line "ねむくなりますね…"
+	para "わたくし タマムシ ジムの"
+	line "エりカと もうします"
 
-	para "わたくしはエリカ "
-	line "タマムシジムの"
-	cont "リーダーです。"
+	para "<……> <……>まあ！"
+	line "ジョウトから はるばると"
 
-	para "…あら？ジョウトから"
-	line "いらっしゃったの？"
-	cont "めずらしいですね…"
+	para "<……> えっ"
+	line "しあいの もうしこみ ですの？"
 
-	para "あら ごめんなさい。"
-	line "ちょうせんにいらしたのに"
-	cont "きづきませんでした。"
-
-	para "でも わたくしもまけません"
-	line "わよ。"
+	para "そんな<……>"
+	line "わたくし まけませんわよ"
 	done
 
 ErikaBeatenText:
-	text "エリカ：あらあ！"
-	line "まけましたわ…"
+	text "エりカ「<……>！"
+	line "まいり ましたわ"
 
-	para "ほんとうにつよいですね…"
+	para "おつよい ですのね<……>"
 
-	para "レインボーバッジを"
-	line "さしあげますね…"
+	para "この レインボーバッジ"
+	line "さしあげますわ"
 	done
 
 PlayerReceivedRainbowBadgeText:
 	text "<PLAYER>は"
-	line "レインボーバッジいるて"
+	line "レインボーバッジを もらった！"
 	done
 
 ErikaExplainTMText:
-	text "エリカ：たのしい"
-	line "しあいでしたわ。"
+	text "エりカ「すばらしい しあい でしたわ"
+	line "わたくし かんどう いたしました"
+	cont "この わざマシンを さしあげますわ"
 
-	para "わたくしもしげきをうけました"
-	line "このわざマシンを"
-	cont "どうぞ。"
+	para "ギガドレイン といって"
+	line "あたえた ダメージの はんぶんが"
+	cont "ポケモンの えいように なる"
+	cont "すばらしい わざ です"
 
-	para "ギガドレインです。"
-
-	para "あたえたダメージの"
-	line "はんぶんをすいとって"
-	cont "ポケモンのたいりょくを"
-	cont "かいふくするわざです。"
-
-	para "よろしければ"
-	line "つかってくださいね…"
+	para "よろしかったら"
+	line "おつかいに なって"
 	done
 
 ErikaAfterBattleText:
-	text "エリカ：まけるのは"
-	line "くやしいですね…"
+	text "エりカ「まける というのは"
+	line "くやしい もの ですね<……>"
 
-	para "でもこんなにつよい"
-	line "トレーナーがいると"
-
-	para "わたくしもつよくなろうと"
-	line "おもえますわ…"
+	para "しかし つよい かたが いらっしゃる"
+	line "ことは はげみにも なりますわ"
 	done
 
 LassMichelleSeenText:
-	text "おんなのこだけのジムは"
-	line "めずらしいですか？"
+	text "あら なにかしら？"
+	line "おんなのこ ばかりの ジムが"
+	cont "そんなに めずらしい？"
 	done
 
 LassMichelleBeatenText:
-	text "もう いやだわ！"
+	text "ああん くやしい！"
 	done
 
 LassMichelleAfterBattleText:
-	text "ちょっとゆだん"
-	line "しただけですわ！"
+	text "ちょっと ゆだん しただけよ！"
 	done
 
 PicnickerTanyaSeenText:
-	text "あら しょうぶですか？"
-	line "ちょっとこわいけど"
-	cont "いいですよ！"
+	text "えーっ ポケモンしょうぶ なの？"
+	line "どきどき するけど やってみようかな"
 	done
 
 PicnickerTanyaBeatenText:
-	text "あら もうおわり？"
+	text "えーっ ウソでしょー"
 	done
 
 PicnickerTanyaAfterBattleText:
-	text "まあ バッジが"
-	line "たくさん！どうりで"
-	cont "かてないわけですわ！"
+	text "えーっ そんなに バッジもってるの"
+	line "だったら かてないよお"
 	done
 
 BeautyJuliaSeenText:
-	text "いま はなをみてました？"
-	line "それともわたくし？"
+	text "あら？ おはなと わたし"
+	line "どっちに みとれたの？"
 	done
 
 BeautyJuliaBeatenText:
-	text "もう いやだわ！"
+	text "やあねえ もう！"
 	done
 
 BeautyJuliaAfterBattleText:
-	text "どうすればエリカさま"
-	line "みたいにじょうひんな"
-	cont "じょせいになれるかしら？"
+	text "どうしたら エりカさん みたいに"
+	line "おしとやかに なれるのかしら？"
 	done
 
 TwinsJoAndZoe1SeenText:
-	text "エリカさまにならった"
-	line "ポケモンの わざを"
-	cont "みせてあげるわ！"
+	text "エりカおねえちゃんに おそわった"
+	line "ポケモンのわざ みせる でしゅ！"
 	done
 
 TwinsJoAndZoe1BeatenText:
-	text "ああ…まけたわ…"
+	text "まけちった でしゅ<……>"
 	done
 
 TwinsJoAndZoe1AfterBattleText:
-	text "エリカさまがあだを"
-	line "うってくださるわ！"
+	text "エりカおねえちゃんに"
+	line "しかえし して もらう でしゅ！"
 	done
 
 TwinsJoAndZoe2SeenText:
-	text "わたくしたちはエリカさまを"
-	line "おまもりしますの！"
+	text "エりカおねえちゃんは"
+	line "わたちたちが まもる でしゅ！"
 	done
 
 TwinsJoAndZoe2BeatenText:
-	text "かてませんでした…"
+	text "かてなかった でしゅ<……>"
 	done
 
 TwinsJoAndZoe2AfterBattleText:
-	text "エリカさまはわたくしたちより"
-	line "ずっとおつよいのよ！"
+	text "エりカおねえちゃんは"
+	line "もっと つよい でしゅ！"
 	done
 
 CeladonGym_MapEvents:

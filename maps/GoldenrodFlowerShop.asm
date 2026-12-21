@@ -83,57 +83,51 @@ FlowerShopRadio: ; unreferenced
 	jumpstd Radio2Script
 
 GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
-	text "36ばんどうろの"
-	line "うごくふしぎなきを"
-	cont "みたことある？"
-	para "いもうとったらきいてすぐ"
-	line "みにいっちゃって……"
-	para "しんぱいだわ……あぶなく"
-	line "ないのかしら？"
+	text "３６ばんどうろに はえた"
+	line "うごくきって みたことある？"
+
+	para "わたしの いもうとが"
+	line "おもしろがって みにいっちゃったの…"
+	cont "あぶなくないのかしら しんぱいだわ…"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "じょうろかりたいの？"
-	line "あぶないことには"
-	cont "つかってほしくないな。"
+	text "キミも じょうろを かりたいの？"
+	line "あぶないこと かんがえちゃ ダメよ"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "あら アカネちゃんに"
-	line "かったのね……"
-	para "それならあんしんだわ。"
-	line "ゼニガメじょうろを"
-	cont "かしてあげるね！"
+	text "あら あなた"
+	line "アカネちゃんより つよいんだ<……>"
+
+	para "それなら だいじょうぶね"
+	line "この ゼニガメじょうろを あげるわ"
 	done
 
 GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
-	text "あぶないことは"
-	line "しないでね！"
+	text "あまり あぶないことを しちゃダメよ"
 	done
 
 GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText:
-	text "ラララ ララララ。"
-	line "おみずたくさんのんでね"
-	cont "かわいいおはなたち！"
+	text "ラララ ララララ"
+	line "たーっぷり おみずを あげるわよ"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "おあねちゃんにきのこと"
-	line "はなしたらあぶないって"
-	cont "いわれたの。"
-	para "アカネちゃんにかてば"
-	line "じょうろをかして"
-	cont "くれるかな……"
+	text "うちの おねえちゃんに"
+	line "うごく きの はなしを したら"
+	cont "あぶないから やめなさい だって！"
+
+	para "アカネちゃんに かてたら"
+	line "じょうろ かして くれるかなぁ<……>"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "えっ アカネちゃんに"
-	line "かったの？すごい！"
+	text "アカネちゃんに かつなんて すごいね"
 	done
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
-	text "あれほんとうに"
-	line "ポケモンだったんだ！"
+	text "やっぱり ポケモン だったのね！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

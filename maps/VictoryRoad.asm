@@ -250,68 +250,58 @@ VictoryRoadEthanAfterText:
 	done
 
 VictoryRoadRivalBeforeText:
-	text "まちやがれ。"
+	text "まてよ"
 
-	para "……ポケモンリーグに"
-	line "ちょうせんするきか？"
+	para "<……> いまから ポケモン りーグ"
+	line "ちょうせん か？"
 
-	para "……わらわせるな。"
+	para "<……> ふざけるなよ"
+	line "オレよりも よわいくせに"
 
-	para "おまえはオレよりよわい"
+	para "いままでの オレと おもうなよ！"
 
-	para "まえのオレとは"
-	line "ちがうんだ。"
-
-	para "いまはさいきょうの"
-	line "ポケモンをつれている。"
-	cont "オレはむてきだ！"
+	para "さいこう さいきょうの"
+	line "ポケモンを てにいれた！"
+	cont "オレには だれも かてないぜ！"
 
 	para "<PLAYER>！"
-	line "しょうぶしろ！"
+	line "オレと しょうぶ しろ！"
 	done
 
 VictoryRoadRivalDefeatText:
-	text "……まけるなんて……"
+	text "<……> かてなかった"
 
-	para "ぜんりょくを"
-	line "だしたのに……"
+	para "ぜんりょくで たたかったのに<……>"
 
-	para "おまえにあって"
-	line "オレにないもの……"
+	para "おまえが もっていて"
+	line "オレに ない もの<……>"
 
-	para "あのドラゴンつかいが"
-	line "いっていたことが"
-	cont "すこしわかってきた……"
+	para "あの ドラゴンつかいに いわれたこと"
+	line "なんとなく わかったかもな<……>"
 	done
 
 VictoryRoadRivalAfterText:
-	text "……さいきょうになる"
-	line "というもくひょうは"
-	cont "あきらめない……"
+	text "<……> <……> <……>"
 
-	para "なぜまけたのかを"
-	line "みつけだして"
-	cont "もっとつよくなる……"
+	para "オレは さいきょうの トレーナーを"
+	line "あきらめた わけじゃない"
 
-	para "そしたらまた"
-	line "しょうぶをいどむ。"
+	para "いまの オレが かてない りゆう"
+	line "きっと みつけだして つよくなる"
+	cont "そして おまえに いどむ"
 
-	para "ぜんりょくでおまえを"
-	line "たおしてみせる。"
+	para "そのときは もてる ちから"
+	line "すべて だして まかしてやるさ"
 
-	para "……ふん！それまで"
-	line "しっかりきたえておけよ"
+	para "<……> フン！"
+	line "せいぜい がんばるが いいさ"
 	done
 
 VictoryRoadRivalVictoryText:
-	text "……ふん！"
+	text "<……> フン！"
 
-	para "けっきょくほんとうの"
-	line "つよさにかてるものは"
-	cont "ないんだ。"
-
-	para "ほかにはなにも"
-	line "いらない。"
+	para "やっぱり だいじ なのは つよさ"
+	line "ほかには なんにも いらないさ"
 	done
 
 VictoryRoad_MapEvents:

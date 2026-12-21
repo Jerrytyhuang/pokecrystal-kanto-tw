@@ -28,37 +28,39 @@ GoldenrodDeptStore1FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore1FReceptionistText:
-	text "コガネデパートへ"
-	line "ようこそ！"
+	text "いらっしゃいませ！"
+	line "コガネ ひゃっかてん です"
 	done
 
 GoldenrodDeptStore1FGentlemanText:
-	text "このデパートは"
-	line "しなぞろえがすごいわ。"
-	para "ゲームコーナーでしか"
-	line "もらえないものもあるの。。"
+	text "コガネの ひゃっかてん には"
+	line "いろんな ものが そろっとる"
+
+	para "でもね このまちの"
+	line "ゲームコーナーの けいひん でないと"
+	cont "てに はいらない ものも あるんだよ"
 	done
 
 GoldenrodDeptStore1FPokefanFText:
-	text "きょうもはりきって"
-	line "おかいものするわよ！"
+	text "さあ きょうも"
+	line "たくさん おかいもの するわよ！"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "おかあさん バーゲンが"
-	line "じょうずでいつもやすく"
-	cont "かっているんだよ。"
+	text "おかあさんは かいもの じょうず"
+
+	para "ちょっと やすい ねだんで"
+	line "どうぐを かって くるよ"
 	done
 
 GoldenrodDeptStore1FDirectoryText:
-	text "1かい サービスあんない"
-	para "2かい トレーナーズ"
-	para "3かい バトルグッズ"
-	para "4かい くすりうりば"
-	para "5かい わざマシン"
-	line "うりば"
-	para "6かい いこいのひろば"
-	para "おくじょう てんぼうだい"
+	text "１かい<……>サービス カウンター"
+	line "２かい<……>トレーナーズ マーケット"
+	cont "３かい<……>バトル コレクション"
+	cont "４かい<……>メディシン ボックス"
+	cont "５かい<……>わざマシン コーナー"
+	cont "６かい<……>いこいの ひろば"
+	cont "おくじょう<……>てんぼうだい"
 	done
 
 GoldenrodDeptStore1F_MapEvents:

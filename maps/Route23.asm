@@ -12,12 +12,11 @@ IndigoPlateauSign:
 	jumptext IndigoPlateauSignText
 
 IndigoPlateauSignText:
-	text "セキエイこうげん"
+	text "ここは セキエイ こうげん"
 
-	para "トレーナー たちの"
-	line "さいしゅうもくひょう！"
-
-	para "ポケモンリーグ ほんぶ"
+	para "ポケモン トレーナーの ちょうてん！"
+	line "ポケモンの さいこう きかん"
+	cont "ポケモン りーグ ほんぶ"
 	done
 
 Route23_MapEvents:

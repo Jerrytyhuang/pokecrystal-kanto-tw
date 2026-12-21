@@ -32,25 +32,22 @@ DarkCaveBlackthornEntranceTMSnore:
 	itemball TM_SNORE
 
 DarkCaveBlackthornEntrancePharmacistText1:
-	text "うわっ！おどろかせや"
-	line "がって！"
+	text "うわ！ びっくりした！"
 
-	para "くろいメガネのせいで"
-	line "きづかなかったぜ。"
+	para "くろいメガネを かけてるから"
+	line "ぜんぜん きづかなかった！"
 
-	para "ここでなんしてるかって"
+	para "ここで なにしてるかって？"
 
-	para "こまかいことは"
-	line "きにするなよ。"
-
-	para "このくろいメガネやる"
-	line "からオレをみなかった"
-	cont "ことにしろよ？"
+	para "まあ いいじゃないか"
+	line "きみにも くろいメガネを あげるから"
+	cont "きに しないでよ"
 	done
 
 DarkCaveBlackthornEntrancePharmacistText2:
-	text "くろいメガネはあくわざの"
-	line "いりょくをあげるぞ。"
+	text "くろいメガネ<……>"
+	line "ポケモンに もたせると あくタイプの"
+	cont "わざの こうげきりょくが あがるんだ"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

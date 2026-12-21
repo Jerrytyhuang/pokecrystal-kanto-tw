@@ -23,20 +23,20 @@ CeruleanDiglett:
 	end
 
 CeruleanPoliceStationFishingGuruText:
-	text "さいきんこのあたりで"
-	line "あやしいやつがウロウロ。"
+	text "あやしい ヤツが"
+	line "ウロウロ してるって はなしだ！"
 
-	para "もしどろぼうなら"
-	line "ぜったいにゆるさないぞ！"
+	para "ドロボー だったら"
+	line "ワシが ゆるさーん！"
 	done
 
 CeruleanPoliceStationPokefanFText:
-	text "むかしここもごうとうに"
-	line "はいられたことがあって"
+	text "むかしね"
+	line "ドロボーに はいられたことが あるの"
 	done
 
 CeruleanDiglettText:
-	text "ディグダ：グダグダ。"
+	text "ディグダ「だぐ だぐ"
 	done
 
 CeruleanPoliceStation_MapEvents:

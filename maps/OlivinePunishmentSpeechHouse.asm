@@ -20,18 +20,16 @@ OlivinePunishmentSpeechHouseBookshelf1:
 	jumpstd MagazineBookshelfScript
 
 OlivinePunishmentSpeechHouseDadText:
-	text "タンバにむかううみに"
-	line "4つのむじんとうが"
-	cont "あるんだよ。"
+	text "タンバへ いく とちゅうに"
+	line "４つの むじんとうが あるんだ"
 
-	para "わるいこはしまに"
-	line "つれていかれて"
-	cont "おしおきされるんだぞ！"
+	para "わるい こどもは おしおきに"
+	line "その しまへ つれてくのさ！"
 	done
 
 OlivinePunishmentSpeechHouseDaughterText:
-	text "いたずらするといつも"
-	line "パパにそういわれるの。"
+	text "あたしが イタズラすると"
+	line "おとうさん すぐに おどかすのよ…"
 	done
 
 OlivinePunishmentSpeechHouse_MapEvents:

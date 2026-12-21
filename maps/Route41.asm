@@ -132,191 +132,158 @@ Route41HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 SwimmermCharlieSeenText:
-	text "ここは あたたかくて"
-	line "いい きぶん だわ。。"
-
-	para "いいよ あいてに"
-	line "なって あげる！"
+	text "ここいらの うみは あたたかい"
+	line "からだも ほぐれて いい かんじだ"
+	cont "ちょっと あいて してやろう！"
 	done
 
 SwimmermCharlieBeatenText:
-	text "うわ！ ゆびが"
-	line "ふやけ ちゃった！"
+	text "ふ ふやけた<……>"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "うみに うかんでると"
-	line "リラックスするでしょ？"
+	text "こうやって うかんでると"
+	line "ここち いい よな"
 	done
 
 SwimmermGeorgeSeenText:
-	text "つかれ ちゃった。"
-	line "かったら ポケモンに"
-	cont "のせて もらおうかな。"
+	text "ちょっと つかれてきた"
+	line "ぼくが かったら"
+	cont "きみの ポケモンを かしてくれない？"
 	done
 
 SwimmermGeorgeBeatenText:
-	text "ふう ふう…"
+	text "はあ はあ"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "タンバは まだとおいな。"
-
-	para "アサギへ もどるのも"
-	line "たいへん だ。"
-
-	para "どうしよう かな？"
+	text "タンバ まで とおいなあ"
+	line "アサギに もどるのも つらそうだし"
+	cont "どうしようかな？"
 	done
 
 SwimmermBerkeSeenText:
-	text "うずまきに かこまれた"
-	line "しまが みえるか？"
-
-	para "きっと なにか"
-	line "ひみつが あるぞ！"
+	text "うずで かこまれた しま"
+	line "ひみつが あると おもわんか？"
 	done
 
 SwimmermBerkeBeatenText:
-	text "つよさの ひみつは"
-	line "いったい なんだ？"
+	text "きみの つよさ"
+	line "きっと ひみつが あるー！"
 	done
 
 SwimmermBerkeAfterBattleText:
-	text "あらしの よる…"
-	line "のこと だ…"
+	text "あらしの よるの はなしだ"
 
-	para "おおきな ポケモンが"
-	line "しまから とびだした。。"
-
-	para "ぎんいろの つばさから"
-	line "はねが おちていたぞ。"
+	para "うずまきじま から"
+	line "おおきな ポケモンが"
+	cont "ぎんいろのはねを ちらしながら"
+	cont "とんでいったの みたことあるよ"
 	done
 
 SwimmermKirkSeenText:
-	text "ここは なみが たかい。"
-
-	para "およぐと すぐ"
-	line "つかれる ぞ。"
+	text "この うみは なみが はげしくて"
+	line "およいでても つかれちゃうよ"
 	done
 
 SwimmermKirkBeatenText:
-	text "つかれ はてた！"
+	text "ば ばてた"
 	done
 
 SwimmermKirkAfterBattleText:
-	text "ながれが つよくて"
-	line "あの しまには"
-	cont "およげ ないぞ。"
+	text "しおの ながれに じゃま されて"
+	line "あの しまに たどりつけないんだ"
 	done
 
 SwimmermMathewSeenText:
-	text "うずまきじまの"
-	line "ひみつを さがしに？？"
+	text "きみも うずまきじまの ひみつを"
+	line "さぐりに きたのか？"
 	done
 
 SwimmermMathewBeatenText:
-	text "おお スタミナが"
-	line "すごい な！"
+	text "うう てごわい"
 	done
 
 SwimmermMathewAfterBattleText:
-	text "うずまきじまの"
-	line "ひみつ だけど…"
-
-	para "なかは まっくら ぞ！"
+	text "うずまきじまの ひみつ<……>"
+	line "とりあえず なかは まっくらだ！"
 	done
 
 SwimmerfKayleeSeenText:
-	text "うずまきじまへ"
-	line "むかって いるんだ。"
-
-	para "ともだちと たんけん"
-	line "するんだよ。"
+	text "ともだちと いっしょに"
+	line "うずまきじまを たんけん するの！"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "そうやって たたかう"
-	line "のか？"
+	text "ふーん そうなんだ"
 	done
 
 SwimmerfKayleeAfterBattleText:
-	text "うずまきじまの おくに"
-	line "おおきな ポケモンが"
-	cont "いる らしいよ。"
-
-	para "どんな ポケモンか"
-	line "きに なるなあ。"
+	text "うずまきじまの ちか には"
+	line "おっきな ポケモンが いるらしいけど"
+	cont "どんな ポケモン かしら？"
 	done
 
 SwimmerfSusieSeenText:
-	text "ポケモンに のるすがた"
-	line "とっても エレガント"
-	cont "ね。"
+	text "あら？ ポケモンに のって"
+	line "なんだか ゆうが ですわね"
 	done
 
 SwimmerfSusieBeatenText:
-	text "ぼろまけ だわ。……"
+	text "がっかり ですわ"
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "むかし ラプラスに"
-	line "のった おとこのこの"
-	cont "うたが あったよね。"
+	text "ラプラスに のった しょうねん"
+	line "そんな うた なかったかしら？"
 	done
 
 SwimmerfDeniseSeenText:
-	text "いい てんきで"
-	line "ぼーっと するぜ！"
+	text "いい てんき なのよね<……>"
+	line "うっとり しちゃう"
 	done
 
 SwimmerfDeniseBeatenText:
-	text "おおおお！"
+	text "やーん"
 	done
 
 SwimmerfDeniseAfterBattleText:
-	text "ひやけは はだに"
-	line "わるい からな。"
+	text "ひやけは おはだの てんてき"
 
-	para "でも ぬらないぞ。。"
-
-	para "うみを よごさないぞ。"
+	para "だからって クりームは ぬってないわ"
+	line "うみが よごれちゃうもの"
 	done
 
 SwimmerfKaraSeenText:
-	text "つかれたら うみに"
-	line "うかんで やすめ。"
-
-	para "いきを ととのえて"
-	line "たいりょくを かいふく"
-	cont "できる ぞ。"
+	text "およぎながら やすむときは"
+	line "たちおよぎ を すればいいのよ"
+	cont "つかれも とれて げんきいっぱい！"
 	done
 
 SwimmerfKaraBeatenText:
-	text "おっ！ たいりょくが"
-	line "おれより あるな。"
+	text "もう！ あなたの ほうが"
+	line "げんき いっぱいね！"
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "しまの おくから"
-	line "なきごえが きこえたぞ"
+	text "そういえば しまの おく から"
+	line "なにかの なきごえが きこえてきたわ"
 	done
 
 SwimmerfWendySeenText:
-	text "よるになるとヒトデマン"
-	line "が かいめんちかくに"
-	cont "あつまる んだ。"
+	text "よるに なるとね"
+	line "ヒトデマンが すいめん ちかくに"
+	cont "あつまって くるのよ"
 	done
 
 SwimmerfWendyBeatenText:
-	text "あらまぁ…"
+	text "<……> あらあら"
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "ヒトデマンの むれが"
-	line "ひかる ようすは "
-
-	para "こわい くらい"
-	line "きれい なのよ。"
+	text "あつまった ヒトデマン"
+	line "いっせいに ひかりだすの！"
+	cont "こわいくらいに きれい だったわ！"
 	done
 
 Route41_MapEvents:

@@ -100,51 +100,45 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 ManiaText_AskLookAfterShuckle:
-	text "こ こわかったよ！"
+	text "な なんてことだ<……>"
 
-	para "きみくらいのねんれいで"
-	line "めつきのあくいちょうはつの"
-	cont "おとこがおしいったんだ。"
+	para "きみと おなじくらいの としごろで"
+	line "めつきが するどくて"
+	cont "かみのけ ながくて"
+	cont "なんだか こわそうな しょうねんに"
+	cont "だいじな ポケモンを とられたよ！"
 
-	para "こわくてだいじな"
-	line "ポケモンをわたしたよ！"
+	para "てもとに １ぴき のこっているけど"
+	line "また おそわれたら どうしよう<……>"
 
-	para "もう1ひきのこってるけど"
-	line "またこられたら"
-	cont "どうしよう？"
-
-	para "きみ つよそうだから"
-	line "このこをあずかって"
-	cont "くれないかい？"
+	para "きみ つよそうだな"
+	line "しばらく ポケモン あずかってよ！"
 	done
 
 ManiaText_TakeCareOfShuckle:
-	text "ああ ありがとう！"
-
-	para "だいじにしてあげてね！"
+	text "じゃ じゃあ たのむ！"
+	line "だいじに してやってくれよ"
 	done
 
 ManiaText_GotShuckle:
-	text "<PLAYER>は"
-	line "ポケモンをあずかった。"
+	text "<PLAYER>は マニアから"
+	line "ポケモンを あずかった！"
 	done
 
 ManiaText_PartyFull:
-	text "てもちのポケモンが"
-	line "いっぱいみたいだ。"
+	text "ポケモン いっぱいだよ"
 	done
 
 ManiaText_IfHeComesBack:
-	text "ああ…またきたら"
-	line "どうすればいいんだ？"
+	text "そ そんなあ"
+	line "また おそわれたら どうしよう"
 	done
 
 ManiaText_CanIHaveMyMonBack:
-	text "やあ！ぼくの"
-	line "ポケモンはげんきかい？"
+	text "ぼくの ポケモン げんき？"
 
-	para "もうあんぜんそうだし"
-	line "かえしてくれるかい？"
+	para "もう おそわれそうに ないし"
+	line "ポケモン かえしてほしいんだ"
 	done
 
 ManiaText_ThankYou:
@@ -152,31 +146,26 @@ ManiaText_ThankYou:
 	done
 
 ManiaText_ShuckleNotThere:
-	text "あれ？ぼくのポケモン"
-	line "もってないみたいだ。"
+	text "ぼくの ポケモン いないじゃん"
 	done
 
 ManiaText_ShuckleLikesYou:
-	text "すっかりきみに"
-	line "なついてるみたいだね。"
+	text "ぼくの ポケモン"
+	line "きみに なついちゃってるな"
 
-	para "よし このこは"
-	line "きみにあげるよ。"
-
-	para "でもぜったいに"
-	line "たいせつにしてあげてね！"
+	para "わかった！ ポケモンは ゆずる！"
+	line "そのかわり だいじに してくれよ"
 	done
 
 ManiaText_SameAsBeingRobbed:
-	text "だめだよ そんな…"
-	line "うばわれたのと"
-	cont "おなじじゃないか。"
+	text "そ そんなあ"
+	line "だったら おそわれたのと おなじだ"
 	done
 
 ManiaText_HappinessSpeech:
-	text "やさしいかいぬしと"
-	line "いっしょならポケモンも"
-	cont "しあわせなんだよ。"
+	text "ポケモンにとって しあわせ なのは"
+	line "だいじに してくれる ひとと"
+	cont "いっしょに いること じゃないかな"
 	done
 
 ManiaText_ShuckleIsYourLastMon:

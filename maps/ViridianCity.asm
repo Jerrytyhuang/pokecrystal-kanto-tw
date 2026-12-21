@@ -114,110 +114,88 @@ ViridianCityMartSign:
 	jumpstd MartSignScript
 
 ViridianCityCoffeeGrampsQuestionText:
-	text "やあわかいの！"
-	line "コーヒーを2ばいのんで"
+	text "ういーっ！ ひっく<……> まちやがれ！"
+	line "わしの はなしを きけ！"
 
-	para "めがさえてるぞ！"
+	para "こうみえても むかしは"
+	line "ポケモンを つかまえるのが"
+	cont "うまかったんじゃ！"
 
-	para "はなしあいてがほしい"
-	line "おまえでがまんしよう！"
-
-	para "こうみえてわしは"
-	line "むかしポケモンつかまえの"
-	cont "めいじんだったのだ。"
-
-	para "しんじるかね？"
+	para "しんじて くれるかの？"
 	done
 
 ViridianCityCoffeeGrampsBelievedText:
-	text "よしよし。そうさ "
-	line "わしはむかし"
-	para "ただものではないぞ！"
+	text "そうじゃろ そうじゃろ"
+	line "うんうん"
 	done
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "なんだとこぞう！"
+	text "なにを こわっぱ が！"
 
-	para "もうすこしわかけりゃ"
-	line "いたいめをみせて"
-	cont "やるのに。ふん！"
+	para "わしが もうすこし わかけりゃ"
+	line "おてほんを みせて やったのにな"
 	done
 
 ViridianCityGrampsNearGymText:
-	text "このジムはさいきん"
-	line "リーダーがきまった。"
+	text "さいきんまで この ジムには"
+	line "りーダーが いなかったのじゃ"
 
-	para "マサラのわかものが"
-	line "リーダーになったが"
-
-	para "よくるすにしてるよ。"
+	para "さいきん マサラの わかものが"
+	line "りーダーに なった そうじゃが"
+	cont "<……>はて いま るす じゃの"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "いどむつもりかね？"
-
-	para "こううんをいのるよ。"
-	line "ひつようだろうからな。"
+	text "りーダーと たたかうのかい？"
+	line "がんばりなさいよ"
 	done
 
 ViridianCityDreamEaterFisherText:
-	text "ふわあ…"
+	text "ふあー！"
+	line "ひなたぼっこ してて"
+	cont "ねむって しまった！"
 
-	para "ひのあたるところで"
-	line "ねてたみたいだ。"
+	para "<……> へんな ゆめを みた"
+	line "スりープが ゆめを くっていた！"
+	cont "<……>およ？ ぼく いつのまに"
+	cont "わざマシン もってるけど？"
 
-	para "…スリープにゆめを"
-	line "くわれるゆめをみた。"
-	cont "みょうだなあ。"
-
-	para "おや？"
-	line "これはなんだ？"
-
-	para "このわざマシンは"
-	line "どこからでたんだ？"
-
-	para "うすきみあくいから"
-	line "おまえにやるよ。"
+	para "うーん"
+	line "きみが わるい！"
+	cont "これ きみに あげる！"
 	done
 
 ViridianCityDreamEaterFisherGotDreamEaterText:
-	text "わざマシン42は"
-	line "ゆめくい……"
-
-	para "……ぐう……"
+	text "わざマシン４２の なかみは<……>"
+	line "ゆめくい だよ<……>"
+	cont "<……> ぐー<……>"
 	done
 
 ViridianCityYoungsterText:
 	text "トキワのもりには"
-	line "いろおちてるらしい。"
+	line "みえない どうぐが いっぱい"
+	cont "おちているって はなし だよ！"
 	done
 
 ViridianCitySignText:
-	text "トキワシティ"
-
-	para "みどりがえいえんにつづくらくえん"
+	text "ここは トキワ シティ"
+	line "トキワは みどり えいえんのいろ"
 	done
 
 ViridianGymSignText:
-	text "トキワポケモンジム"
-	line "リーダー：……"
-
-	para "このさきのもじが"
-	line "よめない……"
+	text "トキワ シティ ポケモンジム"
+	line "りーダー <……>"
+	cont "あとは もじが よめない！"
 	done
 
 ViridianCityWelcomeSignText:
-	text "ようこそトキワへ"
-
-	para "セキエイこうげんへ"
-	line "つづくげんかんくち"
+	text "セキエイこうげん いりぐち の まち"
+	line "トキワ シティへ ようこそ！"
 	done
 
 TrainerHouseSignText:
-	text "トレーナーハウス"
-
-	para "いちりゅうトレーナーの"
-	line "たいせんクラブ"
+	text "トレーナー ハウス"
+	line "つわものの つどう ばしょ"
 	done
 
 ViridianCityNorthBlockedText:

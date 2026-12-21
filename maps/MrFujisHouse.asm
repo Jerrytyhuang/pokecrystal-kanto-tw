@@ -44,30 +44,32 @@ MrFujisHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrFujisHouseSuperNerdText:
-	text "フジろうじんはここですが"
-	line "いまはるすにしている。"
+	text "フジろうじんの いえは ここですが"
+	line "おじいさんは ここに いませんよ"
 
-	para "たましいのいえにいるよ"
+	para "たましいのいえ に"
+	line "いってみて ください"
 	done
 
 MrFujisHouseLassText:
-	text "ポケモンをすててしまう"
-	line "つめたいひともいます。"
+	text "ポケモンの せわを"
+	line "しなくなる ひとが いるのよ"
 
-	para "おじいさんはそんな"
-	line "ポケモンをせわしている"
+	para "かわいそうな ポケモンたちを"
+	line "おじいちゃんは あずかって"
+	cont "そだてて いるの"
 	done
 
 MrFujisPsyduckText:
-	text "コダック「グ グァ？"
+	text "コダック「ぐ ぐわ？"
 	done
 
 MrFujisNidorinoText:
-	text "ニドリーノ「グオッ！"
+	text "ニドりーノ「ギュン！！"
 	done
 
 MrFujisPidgeyText:
-	text "ポッポ「ピピッ！"
+	text "ポッポ「ぽっぽー！"
 	done
 
 MrFujisHouse_MapEvents:

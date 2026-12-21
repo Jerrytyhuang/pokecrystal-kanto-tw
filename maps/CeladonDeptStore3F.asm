@@ -48,45 +48,38 @@ CeladonDeptStore3FDirectory:
 	jumptext CeladonDeptStore3FDirectoryText
 
 CeladonDeptStore3FYoungsterText:
-	text "このわざマシンを"
-	line "どのポケモンにつかうか"
-	cont "まよっちゃうな………"
+	text "どの ポケモンに"
+	line "わざマシンを つかおうか<……>"
+	cont "うー まようなー"
 	done
 
 CeladonDeptStore3FGameboyKid1Text:
-	text "しまった！アップグレ"
-	line "をはずさないまま"
-	cont "こうかんにだして"
-	cont "しまったよ！"
+	text "あれ！"
+	line "アップグレードを もたせたまま"
+	cont "こうかんに だしちゃった！"
 	done
 
 CeladonDeptStore3FGameboyKid2Text:
-	text "やった！ついに"
-	line "ポリゴンをてにいれた！"
+	text "やったー！"
+	line "とうとう ポりゴンが もらえる！"
 
-	para "スロットがへたで"
-	line "なかなかコインが"
-	cont "たまらなかったんだ。……"
+	para "ぼく スロットが へタだから"
+	line "コインが たまらなかったんだ<……>"
 
-	para "……あれっ？"
+	para "<……> あー？"
 
-	para "もらったポリゴンが"
-	line "べつのポケモンに"
-	cont "なっちゃった！"
+	para "てんそう されて きた ポりゴンが"
+	line "べつの ポケモンに！？"
 	done
 
 CeladonDeptStore3FSuperNerdText:
-	text "わざマシンうりばには"
-	line "めずらしいわざも"
-	cont "うってるよ。"
+	text "わざマシン·ショップには"
+	line "めずらしい わざマシンが うってるよ"
 	done
 
 CeladonDeptStore3FDirectoryText:
-	text "3かい わざマシン"
-	line " コーナー"
-
-	para "ポケモンをもっと"
-	line "つよくしよう！"
+	text "３かい <……> わざマシン·ショップ"
+	line "あなたの ポケモンを つよくする！"
 	done
 
 CeladonDeptStore3F_MapEvents:

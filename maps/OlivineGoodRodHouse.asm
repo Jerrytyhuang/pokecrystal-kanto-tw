@@ -39,41 +39,34 @@ GoodRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferGoodRodText:
-	text "アサギはうみにめんしてる"
+	text "アサギと いえば うみ！"
+	line "うみと いえば つり！"
 
-	para "うみがあるなら"
-	line "さかながいるはずじゃ！"
+	para "わしは ここで ３０ねん"
+	line "つりを しとるんだ"
 
-	para "わしはここで"
-	line "30ねんもつっとる。"
-
-	para "きみもうみにむかって"
-	line "つりをしないかね？"
+	para "きみも うみに むかって"
+	line "つりで ちょうせん してみるかね？"
 	done
 
 GiveGoodRodText:
-	text "ガハハハ！"
-	line "またあたらしい"
-	cont "つりなかまができたぞ！"
+	text "おっほっほう！"
+	line "つりびと たんじょうだ！"
 	done
 
 GaveGoodRodText:
-	text "さかなはうみだけじゃ"
-	line "ないんじゃぞ。"
-
-	para "みずのあるところなら"
-	line "どこにでもおる。"
+	text "うみ だけじゃなく"
+	line "みずの ある ところなら"
+	cont "どこでも つりざお つかうといいぞ"
 	done
 
 DontWantGoodRodText:
-	text "な なんだと？"
-	line "つりがきらいだと！？"
-	cont "しんじられんわい！"
+	text "なんじゃと！"
+	line "つりが きらい！ しんじられんのお"
 	done
 
 HaveGoodRodText:
-	text "ちょうしはどうじゃ？"
-	line "おおものはつれたかね？"
+	text "どう？ おおもの つれたかね？"
 	done
 
 OlivineGoodRodHouse_MapEvents:

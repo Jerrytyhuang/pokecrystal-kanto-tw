@@ -199,148 +199,133 @@ CopycatSpinAroundMovementData:
 	step_end
 
 CopycatText_Male_1:
-	text "<PLAYER>：やあ！"
-	line "ポケモンすきかい？"
+	text "<PLAYER>「やあ！ こんにちは！"
+	line "きみ ポケモン すきかい？"
 
-	para "<PLAYER>：いや "
-	line "ぼくがきいたんだよ。"
+	para "<PLAYER>「ぼく じゃなくって"
+	line "きみに きいてるんだ けど"
 
-	para "<PLAYER>：えっ？"
-	line "へんなひとだなあ！"
+	para "<PLAYER>「<……> えー なんだよ！"
+	line "へンな やつ だなあ！"
 	done
 
 CopycatText_QuickMimicking:
-	text "モノマネむすめ：ん？"
-	line "まねをやめろって？"
+	text "モノマネむすめ「<……> なに？"
+	line "ひとの マネ すんなって？"
 
-	para "でもこれがいちばんの"
-	line "しゅみなんだもん！"
+	para "だって あたし"
+	line "ものまね しゅみ なんだ もん！"
 	done
 
 CopycatText_Male_2:
-	text "<PLAYER>：やあ！"
-	line "ピッピにんぎょうを"
-	cont "なくしたんだって？"
+	text "<PLAYER>「やあ！ こんにちは！"
+	line "ピッピにんぎょうを なくして"
+	cont "こまってる みたいだね！"
 
-	para "<PLAYER>：みつけたら"
-	line "リニアパスを"
-	cont "くれるの？"
+	para "<PLAYER>「みつけて あげたら"
+	line "ていきけんを もらえるの？"
 
-	para "<PLAYER>：さがして"
-	line "きてあげるよ。"
+	para "<PLAYER>「じゃあ ぼくが"
+	line "さがして あげよう！"
 
-	para "クチバへいったときに"
-	line "なくしたと"
-	cont "おもうのかい？"
+	para "クチバ シティに いったとき"
+	line "おとしたかも しれないんだね！"
 	done
 
 CopycatText_Worried:
-	text "モノマネむすめ：えっ？"
+	text "モノマネむすめ「<……> なに？"
+	line "かってに きめるなって？"
 
-	para "ひとのやることかてに"
-	line "きめちゃダメって？"
-
-	para "でもしんぱいなの…"
-	line "もしだれかにひろわれたら"
-	cont "どうしよう？"
+	para "だって こまってるんだもん<……>"
+	line "だれかに ひろわれたのかな<……>？"
 	done
 
 CopycatText_GiveDoll:
-	text "モノマネむすめ：やった！"
-	line "これこそわたくしの"
-	cont "ピッピにんぎょうよ！"
-
-	para "みぎあしのぬいめが"
-	line "そのたしかな"
-	cont "しょうこなの！"
+	text "モノマネむすめ「わあー！"
+	line "わたしの ピッピにんぎょう！"
+	cont "ほら みぎあしの つけねの キズ！"
+	cont "これが しょうこ なの！"
 	done
 
 CopycatText_GivePass:
-	text "やくそくとおりこの"
-	line "リニアパスを"
-	cont "あなたにあげるわ！"
+	text "やくそくどおり はい これ！"
+	line "りニアの ていきけんよ！"
 	done
 
 CopycatText_ExplainPass:
-	text "モノマネむすめ：それが"
-	line "リニアパスよ。"
+	text "モノマネむすめ「りニアに のるとき"
+	line "つかう ていきけん なの！"
 
-	para "むかし えきをつくるのに"
-	line "まえのいえをこわしたとき"
-	cont "もらったんだ。"
+	para "まえに すんでいた いえが"
+	line "りニアのえきに なるとき"
+	cont "てつどうがいしゃの ひとが"
+	cont "くれた もの なのよ"
 	done
 
 CopycatText_Male_3:
-	text "<PLAYER>：やあ！"
-	line "パスありがとう！"
+	text "<PLAYER>「やあ！ さっきは"
+	line "りニアの ていきけん ありがと！"
 
-	para "<PLAYER>：なに？"
+	para "<PLAYER>「<……> なーに？"
 
-	para "<PLAYER>：まねまで"
-	line "するなんて"
-	cont "そんなにたのしいかい？"
+	para "<PLAYER>「ぼくの まね して"
+	line "そんなに たのしい かい？"
 	done
 
 CopycatText_ItsAScream:
-	text "モノマネむすめ：とうぜんよ！"
-	line "すごくたのしいわ！"
+	text "モノマネむすめ「うん<……>！"
+	line "とっても たのしいー！"
 	done
 
 CopycatText_Female_1:
-	text "<PLAYER>：やあ！"
-	line "ポケモンすきでしょ。"
+	text "<PLAYER>「こんにちは！"
+	line "ポケモン すきなんですって？"
 
-	para "<PLAYER>：いや "
-	line "ぼくがきいたんだよ。"
+	para "<PLAYER>「わたし じゃなくって"
+	line "あなたに きいてるんだ けど"
 
-	para "<PLAYER>：えっ？"
-	line "へんなひとだなあ！"
+	para "<PLAYER>「<……> もー なによ！"
+	line "へンな おんなのこ ね！"
 	done
 
 CopycatText_Female_2:
-	text "<PLAYER>：やあ！"
-	line "ピッピにんぎょうをほんとうに"
-	cont "なくしたのかい？"
+	text "<PLAYER>「ねえねえ！"
+	line "ピッピにんぎょう"
+	cont "なくしたって ほんと？"
 
-	para "<PLAYER>：みつけたら"
-	line "ほんとうにパスを"
-	cont "くれるのかい？"
+	para "<PLAYER>「みつけて あげたら"
+	line "ていきけんを もらえるの？"
 
-	para "<PLAYER>：よし "
-	line "さがしてあげるよ！"
+	para "<PLAYER>「じゃあ わたしが"
+	line "さがしてきて あげる！"
 
-	para "クチバへいったときに"
-	line "なくしたと"
-	cont "おもうのかい？"
+	para "クチバ シティに いったとき"
+	line "おとしたかも しれないのね？"
 	done
 
 CopycatText_Female_3:
-	text "<PLAYER>：パスを"
-	line "ありがとう！"
+	text "<PLAYER>「さっきは りニアの"
+	line "ていきけん ありがと！"
 
-	para "<PLAYER>：…なに？"
+	para "<PLAYER>「<……> なーに？"
 
-	para "<PLAYER>：ことばや"
-	line "うごきをまねするの"
-	cont "そんなにめんしろいかい？"
+	para "<PLAYER>「わたしの まね するの"
+	line "そんなに たのしい？"
 	done
 
 CopycatsDodrioText1:
-	text "ドードリオ：ドード！"
+	text "ドードりオ「ギー ギーッ！"
 	done
 
 CopycatsDodrioText2:
-	text "かがみよきょう "
-	line "このよでいちばん"
-
-	para "うつくしいのはだれ？"
+	text "<……> カガミ ヨ カガミ！"
+	line "セカイデ イチバン キレイナ"
+	cont "オンナノコハ ダーレ？"
 	done
 
 CopycatsHouse2FDollText:
-	text "めずらしいポケモン！"
-	line "……あれ？"
-
-	para "ただのにんぎょうか…"
+	text "これは めずらしい ポケモン！？"
+	line "<……> あれ？ ぬいぐるみ だった"
 	done
 
 CopycatsHouse2F_MapEvents:

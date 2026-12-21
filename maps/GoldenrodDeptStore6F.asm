@@ -97,8 +97,8 @@ GoldenrodDeptStore6FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodVendingText:
-	text "じどうはんばいきだ！"
-	line "メニューがある。"
+	text "じどう はんばいき だ！"
+	line "ほしい のみものは<……> <……>"
 	done
 
 GoldenrodClangText:
@@ -109,33 +109,32 @@ GoldenrodClangText:
 	done
 
 GoldenrodVendingNoMoneyText:
-	text "おかねがたりないや。"
+	text "おかねが たりないぞ！"
 	done
 
 GoldenrodVendingNoSpaceText:
-	text "バッグがいっぱいだ。"
+	text "これ いじょう もてない！"
 	done
 
 GoldenrodDeptStore6FLassText:
-	text "ラッキーチャンネルは"
-	line "きいてるかい？"
-	para "あてたいなら"
-	line "いろんなひととこうかんして"
-	cont "いろんなアイディーを"
-	cont "あつめるんだぞ！"
+	text "ねえ あなた ラジオの "
+	line "ラッキーチャンネル きいてる？"
+
+	para "あれって いろんな ひとと"
+	line "ポケモンこうかん して"
+	cont "いろんな アイディ あつめたほうが"
+	cont "あたりやすく なるのよね"
 	done
 
 GoldenrodDeptStore6FSuperNerdText:
-	text "かいものにつかれたら"
-	line "じはんきのジュースさ。"
-	cont "ポケモンもきっと"
-	cont "よろこぶぞ。"
+	text "つかれたときは じどうはんばいきの"
+	line "のみものが １ばん！"
+	cont "ポケモンも のみもの だいすきなんだ"
 	done
 
 GoldenrodDeptStore6FDirectoryText:
-	text "ひとやすみしよう！"
-	line "６かい きゅうけいひろば"
-	para "じどうはんばいきコーナー"
+	text "おかいものに つかれたら"
+	line "６かい<……>いこいの ひろば"
 	done
 
 GoldenrodDeptStore6F_MapEvents:

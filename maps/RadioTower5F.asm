@@ -191,149 +191,172 @@ RadioTower5FPlayerTwoStepsLeftMovement:
 	step_end
 
 FakeDirectorTextBefore1:
-	text "き きみ！たすけに"
-	line "きてくれたのか？"
+	text "き きみは！"
+	line "たすけに きてくれたのか<……>"
 	done
 
 FakeDirectorTextBefore2:
-	text "とでもおもったか？"
-	para "ざんねん！にせものさ！"
-	para "のっとりのじゅんびのため"
-	line "きょくちょうにばけていた"
-	cont "のさ。"
-	para "ほんもののきょくちょうがどこに"
-	line "いるかしりたいか？"
-	para "おしえてやってもいいが"
-	line "おれにかってからだな！"
+	text "なんて いわれるとでも おもったか！"
+	line "おれさまは にせものだ！"
+
+	para "ほんものの ふりを して"
+	line "のっとる じゅんびを していたのだ"
+
+	para "はーはは きょくちょうの"
+	line "いばしょを しりたいか！"
+
+	para "いいぜ おしえてやろう"
+	line "ただし おれさまに かてたらな！"
 	done
 
 FakeDirectorWinText:
-	text "わ わかった。"
-	line "おしえてやるよ。"
+	text "わ わかった<……>"
+	line "きょくちょうの いばしょ おしえる"
 	done
 
 FakeDirectorTextAfter:
-	text "ほんもののきょくちょうは"
-	line "ちかそうこにとじこめた"
-	para "ちかつうろのいちばんおく"
-	line "にあるぜ。"
-	para "そこまでいけるかな？"
-	line "ま むりだろうがな。"
+	text "ほんものの きょくちょうは<……>"
+
+	para "ちかそうこに とじこめている！"
+
+	para "ちかそうこ わかるか？"
+	line "ちかつうろの おくの さらに おく"
+	cont "そこまで たどりつけるかな<……>"
 	done
 
 Executivef1SeenText:
-	text "チョウジのアジトで"
-	line "たたかったのおぼえてるか？"
-	para "あのときはまけたが"
-	line "いまたびはぜったいにまけぬ！"
+	text "あら？"
+	line "チョウジの アジトで あったわね"
+
+	para "あのときは まけたけど"
+	line "こんどは そうは いかないわよ"
 	done
 
 Executivef1BeatenText:
-	text "そんなばかな！"
-	para "あれほどぜんりょくで"
-	line "たたかったのに……"
+	text "<……>！"
+
+	para "ぜんりょくで たたかったのに<……>"
+	line "まさか まけるだ なんて<……>"
 	done
 
 Executivef1AfterBattleText:
-	text "<PLAYER>だったな？"
-	para "おまえみたいなガキには"
-	line "ロケットだんのすばらし"
-	cont "さはわかるまい。"
-	para "おまえのじつりょくは"
-	line "おしいものだな。"
+	text "<PLAYER>って いったわね"
+
+	para "あなたのような こども には"
+	line "わたくしたちの すばらしさ"
+	cont "りかい できないようね"
+
+	para "ざんねんだわ"
+	line "あなたの つよさ きにいってたのに"
 	done
 
 RadioTower5FRocketBossBeforeText:
-	text "ほう ここまで"
-	line "たどりついたか？"
-	para "たいしたトレーナーだ"
-	line "な。"
-	para "このラジオきょくをうばい "
-	line "ぜんこくにむけてわれわれの"
-	cont "ふっかつをせんげんする。"
-	para "そうすればしゅぎょうちゅうの"
-	line "サカキさまもきっと"
-	cont "おもどりになる。"
-	para "かつてのさかえひかりをふたたび！。"
-	para "だれにもわれわれのけいかくを"
-	line "じゃまさせはしない！"
+	text "おやおや ここまで きましたか"
+
+	para "なかなか ゆうしゅうな"
+	line "トレーナーの ようですね"
+
+	para "われわれは ラジオきょくを"
+	line "のっとり ぜんこくに"
+	cont "ふっかつ せんげんを するのです"
+
+	para "そうすれば どこかで"
+	line "しゅぎょうちゅうの サカキさまも"
+	cont "もどられるに ちがいない"
+
+	para "あの むかしの えいこうを"
+	line "とりもどすのです<……>"
+	cont "その じゃまは させませんよ！"
 	done
 
 RadioTower5FRocketBossWinText:
-	text "ああ…サカキさま "
-	line "おゆるしください！"
+	text "<……> ぐう"
+	line "サカキさま おゆるしください<……>"
 	done
 
 RadioTower5FRocketBossAfterText:
-	text "こんなことに……"
-	para "われわれのゆめも"
-	line "あわときえたか。"
-	para "しょせんわしには"
-	line "にがおもすぎたな。"
-	para "かつてサカキさまが"
-	line "されたようにきょうここ"
-	cont "でかいさんをせんげんしよう。"
-	para "さらばだ。"
+	text "<……> ああ なんという ことだ"
+
+	para "すべての ゆめが"
+	line "いま おわりましたよ"
+	cont " "
+	line "やはり わたしでは むり でしたか"
+
+	para "わかりました"
+	line "サカキさまが そうしたように"
+	cont "わたしたち ロケットだんは"
+	cont "ここで かいさん しましょう"
+
+	para "さらばです"
 	done
 
 RadioTower5FDirectorThankYouText:
-	text "きょくちょう「<PLAY_G> "
-	line "ありがとう！」"
-	para "きみのゆうきがぜんこくの"
-	line "ポケモンをすくった！"
-	para "つまらないものだが"
-	line "これをうけとってくれ。"
+	text "きょくちょう「おお <PLAY_G>"
+	line "ほんと ありがとう れいをいうよ"
+
+	para "きみの ゆうきある こうどうが"
+	line "ぜんこくのポケモンを すくったんだ"
+
+	para "これは わずかばかりだけど"
+	line "わたしの きもちだよ"
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
-	text "むかしこのコガネにも"
-	line "ふるいとうがあったのだ。"
-	para "だがろうきゅうかして"
-	line "とりこわし ラジオとうを"
-	cont "たてたのさ。"
-	para "こうじのときにちかから"
-	line "あのすずがしゅつどした。"
-	para "むかしのコガネには"
-	line "いろんなポケモンが。"
-	para "いたそうだ……"
-	para "あのすずもエンジュの"
-	line "スズのとうとかんけいが……"
-	para "あっ！"
-	para "そういえば……"
-	para "ロケットだんのはなしを"
-	line "ぬすみぎきしたのだが。"
-	para "スズのとうでなんか"
-	line "いへんがおきてるらしい"
-	para "くわしくはわからぬが"
-	line "ようすをみにいって"
-	cont "みるといい。"
-	para "ではきょくちょうしつへ"
-	line "もどるとしよう。"
+	text "コガネにも とうが あったが"
+	line "ふるくて たおれそう だったから"
+	cont "ラジオとうに したんだよ"
+
+	para "その こうじの とき"
+	line "じめんを ほっていたら"
+	cont "みつかったのが そのスズ なんだ"
+
+	para "むかしは コガネにも"
+	line "いろいろな ポケモンが"
+	cont "すんでいた というからね"
+
+	para "ひょっとしたら…"
+
+	para "エンジュにある スズのとうと"
+	line "なにか かんけいがある スズかも"
+	cont "しれないね"
+
+	para "あ！"
+
+	para "そういえば<……>"
+
+	para "さっき ロケットだんが"
+	line "うわさを していたんだが"
+
+	para "スズのとうで なにやら"
+	line "じけんが おきている らしい"
+
+	para "よくは わからんが いってみると"
+	line "いいかも しれない"
+
+	para "では わたしは"
+	line "きょくちょうしつに もどるよ"
 	done
 
 RadioTower5FDirectorText:
-	text "きょくちょう「やあ "
-	line "<PLAY_G>！"
-	para "わたくしはポケモンが"
-	line "だいすきなんだよ。」"
-	para "このあいをつたえたくて"
-	line "ラジオとうをたてた"
-	cont "のさ。"
-	para "みんなにばんぐみをすきに"
-	line "なってもらいたいね。"
+	text "きょくちょう「<PLAY_G>"
+	line "わたしは ポケモンが すきで すきで"
+	cont "その きもちを つたえたくて"
+	cont "ラジオほうそうを はじめたんだ！"
+
+	para "みんなが ばんぐみを"
+	line "たのしんでくれると うれしいね"
 	done
 
 BenText:
-	text "ベン「ぼくのおんがく "
-	line "きいてくれてるかい？」"
+	text "セージ「おんがく きいてる？"
 	done
 
 RadioTower5FDirectorsOfficeSignText:
-	text "５かい きょくちょうしつ"
+	text "５かい <……> きょくちょうしつ"
 	done
 
 RadioTower5FStudio1SignText:
-	text "５かい だい1スタジオ"
+	text "５かい <……> だい１スタジオ"
 	done
 
 RadioTower5F_MapEvents:

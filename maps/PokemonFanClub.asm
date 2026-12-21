@@ -119,133 +119,153 @@ PokemonFanClubBraggingSign:
 	jumptext PokemonFanClubBraggingSignText
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "わしはファンクラブの"
-	line "かいちょうじゃ！"
+	text "ポケモン だいすき クラブの"
+	line "かいちょうは わし じゃ！"
 
-	para "150ひきいじょう"
-	line "そだてたことがあるぞ。"
+	para "そだてた ポケモンは"
+	line "１５０ぴきを こえとる！"
 
-	para "ポケモンには"
-	line "うるさいぞ！"
-	cont "ポケモンがだいすきだ。"
+	para "ポケモンに かんしては"
+	line "ホント うるさい ですぞ！"
 
-	para "わしのポケモンじまんを"
-	line "ききにきたのか？"
-	cont "そうなのか？"
+	para "きみは わしの ポケモン じまんを"
+	line "ききに きたの かね？"
 	done
 
 PokemonFanClubChairmanRapidashText:
-	text "よし！よくきけ！"
+	text "そうか！"
+	line "では さっそく はじめるか！"
 
-	para "いちばんすきなギャロップ"
-	line "かわいくてかしこくて…"
-	cont "さいこうにカッコいい！"
+	para "あのな<……> わしの おきにいりの"
+	line "ギャロップがな<……> <……>"
 
-	para "ねるときいだくとあたたかく"
-	line "きもちよくて…"
-	cont "もうかんぺきじゃ！"
+	para "<……> でな<……> が<……>"
+	line "<……> <……> かわいくてな<……>"
+	cont "たまらん<……> くう<……>"
+	cont "<……> さらに<……> もう<……>"
+	cont "すごすぎ<……> <……> で<……>"
+	cont "<……> そう おもうか<……>"
+	cont "<……> はー！"
 
-	para "おお こんなじかん！"
-	line "はなしすぎたな！"
+	para "<……> <……> だきしめて<……>"
+	line "ねるときも<……>"
+	cont "おフロのときも<……>"
+	cont "<……> じゃろ<……> <……>"
+	cont "<……> <……> すばらし<……>！"
+	cont "<……> うつくし<……>"
+	cont "<……> <……> ありゃ！"
+	cont "もう こんな じかんか！"
+	cont "ちょっと しゃべり すぎたわい！"
 	done
 
 PokemonFanClubChairmanIWantYouToHaveThisText:
-	text "きいてくれたおれいに"
-	line "これをやるぞ！"
+	text "わしの ポケモン じまんを"
+	line "おとなしく きいてた おれいに"
+	cont "<……>これは きもち じゃ！"
 	done
 
 PokemonFanClubChairmanItsARareCandyText:
-	text "ポケモンがつよくなる"
-	line "ふしぎなアメじゃ。"
+	text "ポケモンが つよくなる"
+	line "ふしぎな アメ じゃ！"
 
-	para "わしはたたかってそだてるは"
-	line "だからやるぞ。"
+	para "いっしょに たたかって"
+	line "つよくなる ほうが"
+	cont "わしは すきなのでな"
+
+	para "その アメは きみに あげよう！"
 	done
 
 PokemonFanClubChairmanMoreTalesToTellText:
-	text "やあ <PLAY_G>！"
+	text "やー やー <PLAY_G>！"
 
-	para "またわしのはなしを"
-	line "ききにきたのか？"
+	para "また わしの ポケモン じまんを"
+	line "ききに きたの かね！"
 
-	para "ちがうのか？まだまだ"
-	line "はなしはあるのになあ…"
+	para "<……> え？ ちがう？"
+	line "なんじゃ<……> つまらん"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
-	text "ざんねんじゃ…"
-
-	para "ききたくなったらこい"
+	text "なんじゃ つまらん<……>"
+	line "きく きに なったら きてくれい！"
 	done
 
 PokemonFanClubReceptionistText:
-	text "かいちょうのポケモンはなしは"
-	line "とまらないのよ…"
+	text "うちの かいちょうは"
+	line "ホント ポケモンに うるさいの！"
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "ピッピがゆびをふるで"
-	line "ゆびをゆらすしぐさが"
-	cont "ちょうかわいいの！"
+	text "ゆびを ふってる"
+	line "しぐさ と いったら<……>"
+	cont "むふー！"
+	cont "ピッピ たまらーん！"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "ピッピがすきだけど"
-	line "つかまえられないから"
-	cont "ひろったにんぎょうをいだいてる"
+	text "ピッピが だいすき だけど"
+	line "どうしても つかまえられなくて"
+
+	para "しょうがない から"
+	line "ひろった ピッピにんぎょうで"
+	cont "ガマン してるんだ<……>"
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
-	text "あら なくしたこが"
-	line "かなしんでるのね…"
+	text "そうか この にんぎょうを"
+	line "おとした おんなのこが"
+	cont "かなしんで いるんだ<……>"
 
-	para "わかったわ これを"
-	line "かえしてあげてね。"
+	para "わかったよ！"
+	line "ピッピにんぎょうを そのこに"
+	cont "かえしてあげて！"
 
-	para "いつかほんもののピッピと"
-	line "ともだちになるから"
-	cont "しんぱいしないで！"
+	para "ぼくは じぶんの ちからで"
+	line "ピッピと ともだちに なるよ！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:
 	text "<PLAYER>は"
-	line "ピッピにんぎょうをうけとる"
+	line "ピッピにんぎょうを あずかった！"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "みててね かならずほんものの"
-	line "ピッピとともだちになる！"
+	text "ほんものの ピッピと"
+	line "ぜったいに ともだちに なるぞ！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "にもつがいっぱいだよ。"
+	text "きみの りュック"
+	line "いっぱい だよ！"
 	done
 
 PokemonFanClubTeacherText:
-	text "みて かわいい"
-	line "ベイリーフよ！"
+	text "みて みて！"
+	line "わたしの べイりーフ！"
 
-	para "あたまのはっぱかわいい！"
+	para "あたまの はっぱが"
+	line "すっごく キュート！"
 	done
 
 PokemonFanClubClefairyDollText:
-	text "ピッピだ！…あれ？"
+	text "ピッピだ！"
+	line "<……> ？"
 
-	para "そうか にんぎょうだね。"
+	para "なんだ ピッピにんぎょう だ！"
 	done
 
 PokemonFanClubBayleefText:
-	text "ベイリーフ：リリーフ！"
+	text "べイりーフ「り りーふ！"
 	done
 
 PokemonFanClubListenSignText:
-	text "ひとのはなしはれいぎただしく"
-	line "ききましょうね。"
+	text "かいぬしの じまん ばなしには"
+	line "しずかに みみを かたむけよう！"
 	done
 
 PokemonFanClubBraggingSignText:
-	text "だれかがじまんしたら"
-	line "じまんしかえせばいいの！"
+	text "ひとの じまん ばなしは"
+	line "１０ばい にして かえそう！"
 	done
 
 PokemonFanClub_MapEvents:

@@ -149,43 +149,40 @@ Route33FruitTree:
 	fruittree FRUITTREE_ROUTE_33
 
 HikerAnthony2SeenText:
-	text "トンネルぬけたけど"
-	line "まだまだげんき"
-	cont "いっぱいだぞ。"
+	text "どうくつ ぬけた ばかりだが"
+	line "まだまだ げんき だぞー！"
 	done
 
 HikerAnthony2BeatenText:
-	text "わあ！"
-	line "もっとげんきだな！"
+	text "おおっ！"
+	line "おまえの ほうが げんき だな！"
 	done
 
 HikerAnthony2AfterText:
-	text "やまおとこは"
-	line "やまがいちばんげんきだ。"
+	text "やまおとこは やまに いれば"
+	line "げんき １００ばい ってな もんだ！"
 	done
 
 HikerAnthonyDunsparceText:
-	text "おっ ノコッチ"
-	line "つかまえたかい？"
-	para "ぼくもつかまえたよ。"
-	para "あかるいところで"
-	line "よくみると"
-	cont "へんなかおだぞ！"
+	text "ノコッチ つかまえて きたか？"
+
+	para "わしも つかまえたけど"
+	line "あかるい ところで みると"
+	cont "おもしろい かお してるなあ！"
 	done
 
 Route33LassText:
-	text "ふう ふう……"
-	para "ようやくどうくつを"
-	line "ぬけられたよ。"
-	para "おもってたより"
-	line "おおきかったな。"
-	para "つかれてぜんぶ"
-	line "しらべられずに"
-	cont "でちゃったよ。"
+	text "はあ はあ…"
+	line "やっと どうくつを ぬけたわ"
+
+	para "おもったより なかが"
+	line "ずっと ひろいんだもの"
+	cont "ぜんぶ みてまわれない うちに"
+	cont "つかれて でてきちゃった"
 	done
 
 Route33SignText:
-	text "33ばんどうろ"
+	text "ここは ３３ばん どうろ"
 	done
 
 Route33_MapEvents:

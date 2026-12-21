@@ -75,58 +75,55 @@ UnionCaveB2FHyperPotion:
 	itemball HYPER_POTION
 
 CooltrainermNickSeenText:
-	text "よのなかには"
-	para "センスのあるひとと"
-	line "ないひとがいる。"
-	para "きみはどっちだ？"
+	text "よのなかには ２しゅるいの"
+	line "にんげんが いるんだ"
+	cont "センスの ある やつと ない やつ"
+
+	para "きみは どっちかな？"
 	done
 
 CooltrainermNickBeatenText:
-	text "きみのセンスは"
-	line "かがやいているぞ！"
+	text "きらり ひかっている！"
 	done
 
 CooltrainermNickAfterBattleText:
-	text "みとめよう きみの"
-	line "スタイルはあざやかで"
-	cont "カラフルだ。"
-	para "もっとつよくなるぞ！"
+	text "きみの ポケモンの センス"
+	line "みどころが あった ひかってた！"
+	cont "きっと つよく なるよ！"
 	done
 
 CooltrainerfGwenSeenText:
-	text "しゅぎょうちゅうだ。"
-	line "しょうぶするか？"
+	text "ただいま ここで とっくん してるの"
+	line "あなた つきあって くださらない？"
 	done
 
 CooltrainerfGwenBeatenText:
-	text "ああ まさか！"
-	line "つよすぎるよ。"
+	text "ああん もう！"
+	line "つよすぎるわよ！"
 	done
 
 CooltrainerfGwenAfterBattleText:
-	text "つよくなるまで"
-	line "ひとりできたえるぞ。"
+	text "つよく なるまで"
+	line "ひとしれず とっくん するのよ！"
 	done
 
 CooltrainerfEmmaSeenText:
-	text "すきなポケモンと"
-	line "いられるなら"
-	cont "どこへでもいくぞ。"
-	para "それがほんとうの"
-	line "トレーナーだ。"
+	text "すきな ポケモンが いるのなら"
+	line "どんなところにだって いくわ"
+	cont "それが トレーナー なのよ！"
 	done
 
 CooltrainerfEmmaBeatenText:
-	text "それよりかわいいこを"
-	line "なでていたいのにな！"
+	text "わたし しょうぶ するより"
+	line "ポケモン かわいがるほうが すきかも"
 	done
 
 CooltrainerfEmmaAfterBattleText:
-	text "いっしゅうかんに"
-	line "いちどだけみずべに"
-	cont "ポケモンがくるらしい"
-	para "みてみたいなあ"
-	line "そのポケモン……"
+	text "まいしゅう １どだけ"
+	line "みずべに ポケモンが やってくるの"
+
+	para "その ポケモンに あいたいなあ<……>"
+	line "なんて おもってるの"
 	done
 
 UnionCaveB2F_MapEvents:

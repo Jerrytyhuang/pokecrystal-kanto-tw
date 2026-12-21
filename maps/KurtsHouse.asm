@@ -449,180 +449,179 @@ KurtsHouseKurtGoAroundPlayerThenExitHouseMovement:
 	step_end
 
 KurtsHouseKurtMakingBallsMustWaitText:
-	text "ん？だれじゃ？"
-	para "<PLAYER>か？"
-	line "ボールをつくって"
-	cont "ほしいのか？"
-	para "すまんがちょっと"
-	line "まってくれ。"
-	para "ロケットだんしってるか？"
-	line "まあいい "
-	cont "おしえてやろう。"
-	para "ポケモンをわるいことに"
-	line "つかうわるもの"
-	cont "のあつまりじゃ。"
-	para "3ねんまえに"
-	line "かいさんしたはずなのに。"
-	para "やつらはいどのなかで"
-	line "ヤドンのしっぽをきって"
-	cont "うりさばいて"
-	cont "おるんだ！"
-	para "だからわしが"
-	line "おしおきしてやる！"
-	para "がんばれよ ヤドン！"
-	line "ガンテツじいさんが"
-	cont "いまたすけにいくぞ！"
+	text "おう おまえは だれや？"
+
+	para "そうか <PLAYER> いうんか"
+	line "ボールを つくってほしいんか？"
+	cont "わるいが それどころ ちゃうんや"
+
+	para "ロケットだん しってるか？"
+	line "いや しらなくてもええ"
+	cont "はなしを すすめるぞ"
+
+	para "ロケットだん いうのは"
+	line "ポケモンを むりやり わるさにつかう"
+	cont "ろくでもない れんちゅうや"
+
+	para "３ねんまえに"
+	line "かいさん したはず なんやが<……>"
+
+	para "とにかく そいつらが"
+	line "いどで ヤドンの シッポを"
+	cont "きっては うりさばいとるんや"
+
+	para "だから わしが いって"
+	line "ちと こらしめたるんや！"
+
+	para "よーし！ まってろ ヤドン！"
+	line "おとこガンテツが たすけたるぞ！"
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
-	text "ガンテツ：やあ<PLAYER>！"
-	para "いどでのかつやくは"
-	line "みごとだったぞ。"
-	para "きにいった！"
-	para "きみのようなひとに"
-	line "ボールをつくるのは"
-	cont "めいよじゃ。"
-	para "いまはこれだけじゃが"
-	line "うけとっておくれ。"
+	text "ガンテツ「おう <PLAYER>"
+	line "いどでの おまえさんの はたらき"
+	cont "そりゃもう みごとの ひとこと！"
+
+	para "わしは おまえさんが きにいった！"
+	line "おまえみたいな トレーナーにやったら"
+	cont "ボールを つくってやりたいわい"
+
+	para "いま てもとに あるのは"
+	line "これだけやが とりあえず もってけ！"
 	done
 
 KurtsHouseKurtBallsFromApricornsText:
-	text "ガンテツ：ぼんぐりから"
-	line "ボールをつくるんじゃ。"
-	para "きからぼんぐりをとって"
-	line "もってきたら"
-	para "ボールに"
-	line "してやろう。"
+	text "ガンテツ「わしは ぼんぐり つかって"
+	line "とくせいの ボールを つくっとる"
+
+	para "そこいらの ぼんぐりの きを しらべ"
+	line "みを あつめてくると ええぞ"
+	cont "そしたら わしが ボールつくったる"
 	done
 
 KurtsHouseKurtAskYouHaveAnApricornText:
-	text "ガンテツ：ぼんぐりを"
-	line "もってきたか？"
-	para "よし！これで"
-	line "つくってやろう。"
+	text "ガンテツ「おおっ"
+	line "ぼんぐり もっとるやないか！"
+
+	para "よっしゃ ボール つくったるわ！"
 	done
 
 KurtsHouseKurtItWillTakeADayText:
-	text "ガンテツ：1こつくるのに"
-	line "1にちかかる。"
-	cont "またあとできなさい。"
+	text "ガンテツ「ボールに するまで"
+	line "１にちほど かかるからの"
+	cont "また とりに くるが ええぞ"
 	done
 
 KurtsHouseKurtThatsALetdownText:
-	text "ガンテツ：おお……"
-	line "ざんねんじゃ。"
+	text "ガンテツ「そうか<……>"
+	line "なんか がっかり したわい"
 	done
 
 KurtsHouseKurtDontBotherMeText:
-	text "ガンテツ：しごとちゅうじゃ！"
-	line "じゃまするな！"
+	text "ガンテツ「いま つくっとるわい"
+	line "じゃまを するでないわっ！"
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "ガンテツ：お <PLAYER>！"
-	cont "ちょうどできたぞ。"
-	cont "もっていきなさい！"
+	text "ガンテツ「おお <PLAYER>か"
+	line "いまな ボールが できたばかりや"
+	cont "もっていくが ええぞ！"
 	done
 
 KurtsHouseKurtTurnedOutGreatText:
-	text "ガンテツ：いいできだ。"
-	para "これでポケモンを"
-	line "つかまえてみなさい。"
+	text "ガンテツ「かいしんの できじゃ！"
+
+	para "それで つかまえられるか どうか"
+	line "ポケモンと しょうぶ してみい！"
 	done
 
 KurtsHouseKurtGranddaughterHelpingWorkFasterText:
-	text "ガンテツ：まごが"
-	line "てつだってくれて"
-	cont "はやくなったぞ。"
+	text "ガンテツ「まごが てつだってくれて"
+	line "しごとが はかどるように なったわい"
 	done
 
 KurtsHouseKurtWhatIsThatText:
-	text "こ これはなんだ？"
-	para "みたこともないな。"
-	para "モンスターボールに"
-	line "にておるが"
-	para "なんだかちがう"
-	line "もののようじゃ。"
-	para "しらべて"
-	line "みることにしよう。"
+	text "そ そ それは！！"
+
+	para "なんじゃ？"
+	line "はじめて みたぞ！"
+
+	para "モンスターボールに よくにているが…"
+	line "べつの どうぐの ようじゃな"
+
+	para "ちょっと しらべさせてくれ"
 	done
 
 KurtsHouseKurtImCheckingItNowText:
-	text "しらべておるところじゃ。"
+	text "いま しらべている ところじゃ"
 	done
 
 KurtsHouseKurtAhHaISeeText:
-	text "おお！なるほど！"
-	line "そういうことか……"
+	text "ほうほう！ なるほど！ ふむふむ！"
 	done
 
 KurtsHouseKurtThisBallStartedToShakeText:
 	text "<PLAYER>！"
-	para "しらべておったら"
-	line "このボールが"
-	cont "うごきだしたんじゃ。"
-	para "なかになにか"
-	line "はいっておる！"
+
+	para "しらべていたら きゅうに"
+	line "この ボールが ブルブル"
+	cont "ふるえだしてな"
+
+	para "なにか あると おもうんじゃが…！！"
 	done
 
 KurtsGranddaughterSlowpokeGoneText:
-	text "ヤドンがきえた……"
-	line "わるいひとに"
-	cont "つれていかれたの？"
+	text "ヤドン いなくなっちゃった<……>"
+	line "どうしよう<……>"
+	cont "わるい ひとに つれさられたの？"
 	done
 
 KurtsGranddaughterLonelyText:
-	text "じいちゃんがいない……"
-	line "さびしいよ……"
+	text "おじいちゃん どこ いったの<……>？"
+	line "あたし さみしいよう<……>"
 	done
 
 KurtsGranddaughterSlowpokeBackText:
-	text "パパのくれたヤドンが"
-	line "もどってきたの！"
-	cont "しっぽもまた"
-	cont "はえてきたんだよ！"
+	text "おとうさんに もらった"
+	line "あたしの ヤドン かえってきた！"
+	cont "シッポも また はえてくるの！"
 	done
 
 KurtsGranddaughterDadText:
-	text "パパはシルフで"
-	line "ボールをけんきゅうちゅう。"
-	para "おじいちゃんと"
-	line "ヤドンといっしょに"
-	cont "おるすばんしてるの。"
+	text "おとうさん シルフって かいしゃで"
+	line "あたらしい モンスターボールの"
+	cont "けんきゅう してるの"
+
+	para "そのあいだ あたしは"
+	line "おじいちゃんと ヤドンと おるすばん"
 	done
 
 KurtsGranddaughterHelpText:
-	text "おじいちゃんの"
-	line "おてつだいできるの！"
-	para "いいボールを"
-	line "つくってあげるから"
-	cont "まっててね！"
+	text "おじいちゃんの おてつだい してるの"
+	line "がんばって つくるから まっててね"
 	done
 
 KurtsGranddaughterFunText:
-	text "ボールづくりたのしい！"
+	text "ボール つくりって たのしいね！"
 	done
 
 KurtsGranddaughterGSBallText:
-	text "おじいちゃんは"
-	line "ボールをしらべてるの。"
-	para "おわるまで"
-	line "まってるんだ。"
+	text "おじいちゃんが ボールを"
+	line "しらべて いるから"
+
+	para "おわるまで まってるの"
 	done
 
 KurtsHouseSlowpokeText:
-	text "ヤドン：……"
-	line "あくび？"
+	text "ヤドン「<……> <……> やあん？"
 	done
 
 KurtsHouseOakPhotoText:
-	text "……わかいころの"
-	line "オーキドはかせ？"
+	text "<……> わかいころの オーキドはかせ？"
 	done
 
 KurtsHouseCelebiStatueText:
-	text "もりのまもりがみの"
-	line "せきぞうだ。"
+	text "もりのかみさまを まつってある"
 	done
 
 KurtsHouse_MapEvents:

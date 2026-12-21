@@ -205,94 +205,94 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "ワタル「まっていたぞ"
-	line "<PLAY_G>！"
+	text "ワタル「まっていたよ！"
 
-	para "きみの じつりょくなら"
-	line "かならず ここへ くると"
-	cont "しんじていた。"
+	para "<PLAY_G>！"
 
-	para "いまさら ことばは いらぬ。"
-	line "どちらが つよいか"
-	cont "しょうぶで きめよう！"
+	para "きみの じつりょく なら いずれ"
+	line "ここまで くることは わかっていた"
 
-	para "ポケモンリーグの"
-	line "チャンピオン として"
-	cont "いどみを うけよう！"
+	para "なにも いうことは ない！"
+
+	para "ただ どちらが つよいか"
+	line "たたかって きめるだけ！"
+
+	para "さいきょうの トレーナー として"
+	line "りーグ チャンピオン として"
+
+	para "ドラゴンつかいの ワタル"
+	line "いざ まいる！"
 	done
 
 LanceBattleWinText:
-	text "……おわったな。"
-	line "だが ふしぎな きもちだ。"
+	text "<……> おわった"
 
-	para "まけて くやしいとは"
-	line "おもわない。"
-	cont "むしろ うれしいぞ。"
+	para "だけど ふしぎな きぶん だよ"
 
-	para "あたらしい おうじゃの"
-	line "たんじょうに たちあえて"
-	cont "よかった！"
+	para "きっと まけた くやしさより"
+	line "いい チャンピオンの たんじょうに"
+	cont "たちあえた よろこびの ほうが"
+	cont "おおきいから かな"
 	done
 
 LanceBattleAfterText:
-	text "……ふう。"
-	line "ほんとうに つよく"
-	cont "なったな <PLAY_G>。"
+	text "<……> ふう"
 
-	para "きみの つよく まっすぐな"
-	line "こころに ポケモンが"
-	cont "こたえたんだ。"
+	para "つよく なったね"
+	line "<PLAY_G>"
+	cont "ほんとうに つよく なったよ"
 
-	para "これからも ポケモンと"
-	line "いっしょに"
-	cont "つよくなっていけ。"
+	para "トレーナーの きみが"
+	line "ただしくて つよい こころを もてば"
+	cont "ポケモンも それに こたえてくれる"
+
+	para "そうして トレーナーも ポケモンも"
+	line "どんどん つよくなって いくんだ<……>"
 	done
 
 LancesRoomMaryOhNoOakText:
-	text "クルミ「ああっ！"
-	line "おわっちゃった！"
-
-	para "オーキドはかせが あるくのが"
-	line "おそいからよ……"
+	text "クルミ「あー おわっちゃったあ！"
+	line "もー はかせが おそいからですよう！"
 	done
 
 LancesRoomOakCongratulationsText:
 	text "オーキド「おお <PLAY_G>！"
-	line "ひさしぶりじゃな。"
+	line "ひさしぶり じゃのう"
+	cont "いやあ りっぱになった"
 
-	para "ますます りっぱに"
-	line "なったのう。"
+	para "ポケモン りーグ せいは"
+	line "ほんとうに すごい ことじゃ！"
 
-	para "リーグせいは みごとじゃぞ！"
-	line "ポケモンへの どりょくと"
-	cont "しんらいと あいじょうの"
-	cont "おかげじゃな。"
+	para "きみが ポケモンへの"
+	line "しんらいと あいじょうを わすれずに"
+	cont "こつこつと やってきた"
+	cont "けっかが みのったのじゃよ"
 
-	para "ポケモンたちも よくがんばった。"
-	line "きみを しんじたから"
-	cont "こそじゃぞ。"
+	para "いやあ ポケモンたちも えらいぞ"
+	line "ポケモンも トレーナーのこと"
+	cont "しんじているから がんばれるのじゃ！"
 
-	para "おめでとう <PLAY_G>！"
+	para "<PLAY_G>"
+	line "ほんとうに おめでとう！"
 	done
 
 LancesRoomMaryInterviewText:
-	text "クルミ「さあ "
-	line "しんチャンピオンに"
-	cont "インタビューよ！"
+	text "クルミ「じゃー あたらしい"
+	line "チャンピオンの インタビューですう"
 	done
 
 LancesRoomNoisyText:
-	text "ワタル「すこし"
-	line "にぎやかだな……"
+	text "ワタル「<……> なんだか"
+	line "さわがしく なってきたな<……>"
 
-	para "<PLAY_G> すこし"
-	line "きてくれるか？"
+	para "<PLAY_G> ちょっと！"
+
+	para "ついて きてくれないか"
 	done
 
 LancesRoomMaryNoInterviewText:
-	text "クルミ「ちょっと！"
-	line "まだインタビューが"
-	cont "おわってないわよ！"
+	text "クルミ「あー インタビュー"
+	line "まだ ですようー"
 	done
 
 LancesRoom_MapEvents:

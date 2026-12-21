@@ -143,132 +143,136 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "ガンテツ「お <PLAYER>！"
-	para "うえでみはりをしてた"
-	line "やつをどなりつけたんだ"
-	para "そしたらあやまって"
-	line "いどにおちてな。"
-	para "こしをうって"
-	line "うごけないんだよ。"
-	para "くそっ！からだが"
-	line "うごけばオレの"
-	cont "ポケモンでおしおき"
-	cont "してやるところだが……"
-	para "しかたない。"
-	para "<PLAYER> "
-	line "オレのかわりに"
-	cont "おまえのうでをみせろ！"
+	text "ガンテツ「おう <PLAYER>か"
+
+	para "うえで みはってた やつは"
+	line "おおごえで しかりとばしたら"
+	cont "にげよったがな<……>"
+
+	para "わし いどから おちてしもて"
+	line "こしを うって うごけんのじゃ"
+
+	para "くそう<……> げんきなら"
+	line "わしの ポケモンが"
+	cont "ちょちょいと こらしめたのに<……>"
+
+	para "まあええ <PLAYER>！ "
+	line "わしの かわりに"
+	cont "トレーナーだましいを みせるのじゃ！"
 	done
 
 KurtLeaveSlowpokeWellText:
-	text "ガンテツ「よく やった"
-	line "<PLAYER>！"
+	text "ガンテツ「<PLAYER> ようやったな"
+	line "ロケットだんの やつら"
+	cont "にげていきおったわい"
 
-	para "ロケットだんは にげた。"
-	line "こしも おさまってきた。"
-	cont "さあ そとへ でよう。"
+	para "こしの ぐあいも よくなったし "
+	line "わしらも かえるとしようぞ"
 	done
 
 GruntM29SeenText:
-	text "くそっ！ うえで みはりを"
-	line "してたら じじいに どなられて"
-	cont "おどろいたんだ。"
+	text "ちくしょう うえで みはっていたのに"
+	line "なんだ あの じいさん"
 
-	para "その ひょうしに ここへ"
-	line "おちちまった。"
-	cont "おまえで きをはらしてやる！"
+	para "いきなり おおごえ だすから"
+	line "おどろいて いどに おちてしまった"
+
+	para "ええい うさばらしに"
+	line "おまえを いじめると するか！"
 	done
 
 GruntM29BeatenText:
-	text "ああっ！ きょうは ついてないぜ！"
+	text "あー もー"
+	line "ぜんぜん だめだめだ！"
 	done
 
 GruntM29AfterBattleText:
-	text "そうさ オレたちが"
-	cont "ヤドンのしっぽを"
-	para "きってうってるんだ。"
-	line "ぜんぶかねのためさ。"
-	para "そうさ！オレたちは"
-	line "ロケットだん！"
-	para "かねのためなら"
-	line "なんでもやるぜ！"
+	text "そうだよ おれたちが"
+	line "ヤドンの シッポを きっては"
+	cont "うっていたんだよ"
+
+	para "それも これも かねもうけの ためさ"
+	line "そう かねの ためなら"
+	cont "なんだってするのが ロケットだん！"
 	done
 
 GruntM1SeenText:
-	text "なんだと？"
-	para "オレたちのしごとを"
-	line "じゃまするなら"
-	cont "ようしゃしないぞ！"
+	text "なんだ？"
+
+	para "おれたちの しごと じゃま するなら"
+	line "ようしゃは しないぞ！"
 	done
 
 GruntM1BeatenText:
-	text "きょうはゆるしてやる "
-	line "おぼえてろよ！"
+	text "くっ！ なかなか やるな"
+	line "だが つぎからは そうは いかないぜ"
 	done
 
 TrainerGruntM1WhenTalkText:
-	text "3ねんまえに"
-	line "かいさんしたさ。"
-	para "でもオレたちはかげで"
-	line "ずっとかつどうしてる。"
-	para "これからどうなるか"
-	line "みていろよ！"
+	text "たしかに われら ロケットだんは"
+	line "３ねんまえに かいさんした"
+
+	para "だがな こうして ちかに もぐり"
+	line "かつどうを つづけていたのだ"
+
+	para "これから なにが おきるか"
+	line "たのしみに してるが いいぜ！"
 	done
 
 GruntM2SeenText:
-	text "おいしいしっぽを"
-	line "とるなだって？"
-	para "おまえのいうことを"
-	line "きいたらロケットだんの"
-	cont "なまえにキズがつくぜ！"
+	text "シッポを とるのを やめろって？"
+
+	para "ひとに いわれて やめてたら"
+	line "ロケットだんの なが すたるぜ！"
 	done
 
 GruntM2BeatenText:
-	text "つ……つよすぎる……"
+	text "つ つよすぎる<……>"
 	done
 
 GruntM2AfterBattleText:
-	text "かねがいるから"
-	line "しっぽをうってるけど…"
-	para "したっぱは"
-	line "つらいよなあ！"
+	text "かねもうけ とは いえ"
+	line "ヤドンのシッポを うるなんて<……>"
+
+	para "したっぱは つらいぜ<……>"
 	done
 
 GruntF1SeenText:
-	text "しっぽをとるなだと？"
-	para "だったらオレたちを"
-	line "ぜんいんたおしてみろ！"
+	text "シッポを とるのを やめろって？"
+
+	para "じゃあ わたしたち"
+	line "ぜんいんを たおして ごらん！"
 	done
 
 GruntF1BeatenText:
-	text "このクソガキめ！"
+	text "まあ こにくたらしい"
 	done
 
 GruntF1AfterBattleText:
-	text "ヤドンのしっぽは"
-	line "またすぐにはえてくる！"
-	para "うってなにが"
-	line "わるいんだ？"
+	text "ヤドンのシッポ なんて"
+	line "すぐに はえてくる じゃない"
+	cont "それを うって なにが わるいのよ！"
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "しっぽをきられた"
-	line "ヤドンがいる……"
-	para "あれ？メールをもってる"
-	line "よんでみますか？"
+	text "ヤドンだ<……>"
+	line "シッポを きられている<……>"
+
+	para "おや メールを もっている"
+	line "よんでみる？"
 	done
 
 SlowpokeWellB1FSlowpokeMailText:
-	text "<PLAYER>はよんだ。"
-	para "おりこうにして "
-	line "おじいちゃんとヤドンと"
-	cont "るすばんしてるんだよ。"
-	para "パパより"
+	text "<PLAYER>は"
+	line "メールを よんでみた！"
+
+	para "おじいさんと ヤドンと なかよく"
+	line "おるすばんしてね   おとうさんより"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "しっぽをきられた"
-	line "ヤドンがいる……"
+	text "ヤドンだ<……>"
+	line "シッポを きられている<……>"
 	done
 
 SlowpokeWellB1F_MapEvents:

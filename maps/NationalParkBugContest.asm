@@ -116,90 +116,80 @@ NationalParkBugContestHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 BugCatchingContestant1AText:
-	text "タケオ「ゆうしょうは"
-	line "ぼくのもの！じゃますな"
+	text "ミキヤス「ゆうしょうは このボク！"
+	line "じゃま するなよな！"
 	done
 
 BugCatchingContestant2AText:
-	text "エド「パラセクトの"
-	line "キノコのほうしで"
-	cont "ねむらせる ぞ。"
+	text "ヨウジ「オレの パラセクト"
+	line "キノコのほうし つかって"
+	cont "でてきた ポケモンを ねむらせるぜ"
 	done
 
 BugCatchingContestant3AText:
-	text "ニック「すばやい"
-	line "しょうぶようのポケモン"
-	cont "そだてて るんだ。"
+	text "ケン「たいかいの ために"
+	line "すばやい ポケモン そだててる！"
 	done
 
 BugCatchingContestant4AText:
-	text "ウィル「かちまけは"
-	line "きに しないんだ。"
-
-	para "めずらしい ポケモンを"
-	line "さがしてる だけさ。"
+	text "アキヒト「ゆうしょうは いいから"
+	line "めずらしい ポケモン さがしとるよ"
 	done
 
 BugCatchingContestant5AText:
-	text "ベニー「シーッ！"
-	line "ストライクがにげるぞ。"
-
-	para "あとで はなそう。"
+	text "サダオ「<……> しー"
+	line "ストライクが にげるだろ あとでな"
 	done
 
 BugCatchingContestant6AText:
-	text "バリー「たいりょくけずってから"
-	line "ボールを なげるのが"
-	cont "コツ だぞ。"
+	text "ユウイチ「むしポケモンを"
+	line "つかまえるときも よわらせてから"
+	cont "ボールを なげるのが だいじだね"
 	done
 
 BugCatchingContestant7AText:
-	text "シンディ「むしポケモン"
-	line "だいすき なの。"
-
-	para "きみも すきだよね。"
+	text "サトミ「なあに？ おんなのこが"
+	line "むしポケモン あつめるの おかしい？"
 	done
 
 BugCatchingContestant8AText:
-	text "ジョシュ「あかちゃんの"
-	line "ころから むしポケモン"
-	cont "あつめて るんだ。"
-
-	para "ぜったい まけないぞ！"
+	text "トモミチ「うまれてから ずっと"
+	line "むしポケモンだけ つかまえてる！"
+	cont "そんな ぼくが まけるわけないだろ！"
 	done
 
 BugCatchingContestant9AText:
-	text "サム「しゃべってるなら"
-	line "はやく むしポケモンを"
-	cont "さがそう よ。"
+	text "コウタ「はなしてる ひまが あったら"
+	line "ポケモン さがしたら？"
 	done
 
 BugCatchingContestant10AText:
-	text "チップ「むしポケモンの"
-	line "けんきゅう したんだ。"
-
-	para "ぜったい かつぞ。"
+	text "トモユキ「むしポケモンの こと"
+	line "たくさん べんきょう したからね"
+	cont "かならず ゆうしょう するよ！"
 	done
 
 NationalParkBugContestRelaxationSquareText:
-	text "しぜんこうえん"
-	line "きゅうけい ひろば"
+	text "いこいの ひろば"
+	line "しぜん こうえん"
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "なにが かいてある？"
+	text "チラシが はって ある！"
 
-	para "しょうぶは くさむらで"
-	line "おこなって ください。"
+	para "ポケモン しょうぶは"
+	line "くさむら だけで おねがいします"
 
-	para "しぜんこうえん じむしょ"
+	para "<……>しぜん こうえん"
+	line "かんり じむしょ より<……>"
 	done
 
 NationalParkBugContestTrainerTipsText:
-	text "トレーナー まめちしき！"
+	text "おとくな けいじばん！"
 
-	para "メールを ひらいて"
-	line "スタートで いんさつ！"
+	para "メールのがめんで"
+	line "スタートボタンを プッシュ！"
+	cont "メールを プりントできます！"
 	done
 
 NationalParkBugContest_MapEvents:

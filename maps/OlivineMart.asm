@@ -21,23 +21,20 @@ OlivineMartLassScript:
 	jumptextfaceplayer OlivineMartLassText
 
 OlivineMartCooltrainerFText:
-	text "うみをわたるわざをおぼえた"
-	line "ポケモンはもう"
-	cont "もっているかい？"
+	text "あなたの ポケモン"
+	line "ひとをのせて うみをすすむ わざは"
+	cont "もう おぼえてるの かしら？"
 	done
 
 OlivineMartLassText:
-	text "このバタフリーは"
-	line "かいがいのかれしからもらっ"
+	text "がいこくに いる"
+	line "かれ から もらった バタフりー"
+	cont "メール もってたの！"
 
-	para "たの。"
-	line "てがみももってたのよ。"
+	para "なんて かかれてたか しりたい？"
+	line "えーとね<……>"
 
-	para "なんてかいてあったか"
-	line "しりたい？"
-
-	para "うーん……ダメ！"
-	line "ヒミツよ！"
+	para "やっぱり ひ·み·つ！"
 	done
 
 OlivineMart_MapEvents:

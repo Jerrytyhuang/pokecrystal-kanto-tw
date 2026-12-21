@@ -196,154 +196,138 @@ CeruleanGymGruntBacksAwayMovement:
 	step_end
 
 CeruleanGymGruntIntroText:
-	text "おっと！ごめんなさい"
-	line "ケガはない？"
-
-	para "いまとてもいそがしいんだ。"
-	line "はなすひまはないよ。"
-	cont "だれかにみられると"
-	cont "まずいんだ…"
+	text "オー！ ソーりー！"
+	line "ユー けが ナッシング ですかー？"
+	cont "わたし べりー ビジーね！"
+	cont "ユーと ゆっくり トーキング"
+	cont "できませーん！"
+	cont "だれかに みられたら"
+	cont "わたし こまりまーす！"
 	done
 
 CeruleanGymGruntBigMistakeText:
-	text "まずい！みられた！"
-	line "たいへんなミスを"
-	cont "しちまった！"
+	text "<……>オー ノー！"
+	line "すでに ユーに みられました！"
+	cont "ビッグ マイ ミステイク！"
 	done
 
 CeruleanGymGruntByeText:
-	text "おい！おれをみたこと"
-	line "いますぐわすれろ！"
+	text "へイ ユー！"
+	line "このこと フォーゲットするね！"
+	cont "ユーは なにも みない"
+	cont "きかない しらないね！"
 
-	para "なんもみなかった "
-	line "きかなかった！"
-
-	para "わかったな？"
-	line "じゃあな こぞう！"
-
-	para "とっとときえろ！"
+	para "バイ キッド！"
+	line "ロング グッドバイ！！"
 	done
 
 CeruleanGymNote1Text:
-	text "ごめん すこし"
-	line "でかけています。"
-	cont "リーダー カスミ"
+	text "ちょっと でかけてます"
+	line "<……> ジム りーダー カスミ"
 	done
 
 CeruleanGymNote2Text:
-	text "カスミがいないので"
-	line "わたくしたちもでかけます。"
-	cont "ジムトレーナーいちどう"
+	text "カスミさんが いないので"
+	line "あそびに いってます"
+	cont "<……> ジム トレーナー いちどう"
 	done
 
 MistyIntroText:
-	text "カスミ：まってたわよ"
-	line "おじゃまむしさん！"
+	text "カスミ「きたわね！"
+	line "オジャマムシ！"
 
-	para "ジョウトのバッジは"
-	line "たくさんあっても"
+	para "ジョウトの ジム バッジを"
+	line "たくさん もってる みたいだけど"
+	cont "なめて もらっちゃ こまるわ！"
 
-	para "わたくしをあまくみない"
-	line "ほうがいいわよ！"
-
-	para "わたくしのみずポケモンは"
-	line "すっごくつよいんだから"
+	para "わたしの みずタイプの ポケモンは"
+	line "つよいわよっ！"
 	done
 
 MistyWinLossText:
-	text "カスミ：ほんとうに"
-	line "つよいんだね…"
+	text "カスミ「やるじゃない<……>"
 
-	para "じつりょくをみとめるわ…"
+	para "あんたの じつりょく"
+	line "すなおに みとめるわ<……>"
 
-	para "あげる これが"
-	line "ブルーバッジよ。"
+	para "はい これ"
+	line "ブルーバッジよ！"
 	done
 
 ReceivedCascadeBadgeText:
-	text "<PLAYER>は"
-	line "ブルーバッジいるて！"
+	text "<PLAYER>は カスミから"
+	line "ブルーバッジを もらった！"
 	done
 
 MistyFightDoneText:
-	text "カスミ：ジョウトには"
-	line "きみみたいにつよい"
-	cont "トレーナーおおいの？"
+	text "カスミ「つよい トレーナーが"
+	line "ジョウトには たくさん いるの？"
+	cont "あんた みたいに"
 
-	para "わたくしもいつか"
-	line "たびにでて"
-
-	para "もっとつよいひとと"
-	line "たたかってみたいわ！"
+	para "あたしも いつか たびに でて"
+	line "つよい トレーナーと たたかうわ！"
 	done
 
 SwimmerfDianaSeenText:
-	text "おまたせしたね。"
-	line "さあはじめよう！"
+	text "ゴメンねー るす しちゃって！"
+	line "さっそく しょうぶ しましょうか！"
 	done
 
 SwimmerfDianaBeatenText:
-	text "こうさん！きみの"
-	line "かちだよ！"
+	text "まいったわ！"
+	line "わたしの まけ！"
 	done
 
 SwimmerfDianaAfterBattleText:
-	text "おとなしくおよいでる"
-	line "ことにするよ。"
+	text "おとなしく およいでまーす"
 	done
 
 SwimmerfBrianaSeenText:
-	text "ゆうがなおよぎに"
-	line "おどろかないでね。"
+	text "わたくしの かれいな"
+	line "およぎを みても びびらないでよ！"
 	done
 
 SwimmerfBrianaBeatenText:
-	text "あら おちついて"
-	line "わたくしをたおしたわね…"
+	text "ぜんぜん びびってない<……>"
+	line "すごく れいせい だわ<……>！"
 	done
 
 SwimmerfBrianaAfterBattleText:
-	text "わたくしにかったからって"
-	line "ちょうしにのらないで！"
-
-	para "ゆだんしてると"
-	line "カスミにコテンパン"
-	cont "にされるわよ！"
+	text "わたくしを たおした からって"
+	line "あんしんしない ことね！"
+	cont "カスミは ほんと つよいわよ！"
 	done
 
 SwimmermParkerSeenText:
-	text "ぶくぶく…"
+	text "おわっぷ！"
 
-	para "わたくしからいくよ！"
-	line "かかってきなさい！"
+	para "まずは おれが あいてだ！"
+	line "かかって こい！"
 	done
 
 SwimmermParkerBeatenText:
-	text "そんなはずは…"
+	text "こんな はずは ない"
 	done
 
 SwimmermParkerAfterBattleText:
-	text "ここすうねんでカスミは"
-	line "すごくつよくなったわ。"
-
-	para "ゆだんすると"
-	line "まけちゃうわよ！"
+	text "カスミは ここ すうねんで"
+	line "どんどん つよく なってるんだ！"
+	cont "ゆだん しない ことだな！"
+	cont "いたい め に あうぜ！"
 	done
 
 CeruleanGymGuideText:
-	text "よう！みらいのおうじゃ！"
+	text "おーす！"
+	line "みらいの チャンピオン！"
 
-	para "カスミがいなかった"
-	line "からオレもちょっと"
-	cont "あそんでたよ。へへ。"
+	para "カスミたちが いないもんだから"
+	line "オレっちも あそびに いっちゃった！"
+	cont "わははははっ！"
 	done
 
 CeruleanGymGuideWinText:
-	text "ふう おまえのつよさ"
-	line "よくわかったぜ。"
-
-	para "あいかわらずさいこうの"
-	line "バトルだったな！"
+	text "さすがに つよいな！"
+	line "いい たたかい だったぜ！"
 	done
 
 CeruleanGym_MapEvents:

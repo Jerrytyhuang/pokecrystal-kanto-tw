@@ -11,16 +11,14 @@ Route2GateScientistScript:
 	jumptextfaceplayer Route2GateScientistText
 
 Route2GateScientistText:
-	text "きみは<PLAYER>か？"
+	text "あなたが <PLAY_G>？"
 
-	para "オーキドはかせの"
-	line "すけてだよ。"
+	para "オーキドはかせの じょしゅを"
+	line "している ものです"
 
-	para "ここにくるとはね。"
-
-	para "はかせのけんきゅうじょは"
-	line "すぐちかくの"
-	cont "マサラタウンだよ。"
+	para "もう ここまで きていたんですね！"
+	line "オーキドはかせの けんきゅうじょは"
+	cont "この ちかくの マサラ タウンですよ"
 	done
 
 Route2Gate_MapEvents:

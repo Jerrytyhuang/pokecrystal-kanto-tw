@@ -65,43 +65,40 @@ MountMortar1FInsideHiddenMaxRepel:
 	hiddenitem MAX_REPEL, EVENT_MOUNT_MORTAR_1F_INSIDE_HIDDEN_MAX_REPEL
 
 PokemaniacMillerSeenText:
-	text "こんどこそ ぜったい"
-	line "まけない ぞ！"
+	text "こんどは まけないぞー！"
 	done
 
 PokemaniacMillerBeatenText:
-	text "こんな こどもに"
-	line "まける なんて…"
+	text "こんな こどもにも まけるなんて…"
 	done
 
 PokemaniacMillerAfterBattleText:
-	text "こないだ カラテおうに"
-	line "しょうぶ いどまれたが"
-	cont "むちゃくちゃつよかった"
+	text "このまえ からてかの おっさんに"
+	line "しょうぶを いどまれたんだけど"
 
-	para "ぼこぼこに"
-	line "やられた ぜ。"
+	para "メチャクチャ つよくて"
+	line "ボロボロに されちゃったよ…"
 
-	para "しゅぎょう するって"
-	line "おくへ いったけど"
-	cont "どうしてる かな？"
+	para "しゅぎょうするって おくに"
+	line "はいっていったけど げんきかな？"
 	done
 
 SupernerdMarkusSeenText:
-	text "おーい！ カズ！"
+	text "おーい！ タカフミー！"
 	done
 
 SupernerdMarkusBeatenText:
-	text "ひとちがい だった…"
+	text "ありゃ ひとちがい…"
 	done
 
 SupernerdMarkusAfterBattleText:
-	text "スリバチやま にきたら"
-	line "あいぼうと はぐれた…"
+	text "すりばちやまを"
+	line "ちょうさ するために きたんだけど"
+	cont "なかまと はぐれちゃったんだよ…"
 
-	para "たきのぼりの シードラ"
-	line "つれた トレーナーを"
-	cont "みなかった か？"
+	para "たきのぼりを つかう"
+	line "シードラを つかってくる"
+	cont "トレーナーに あわなかった？"
 	done
 
 MountMortar1FInside_MapEvents:

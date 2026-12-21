@@ -79,47 +79,40 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "フォッフォッフォ！"
+	text "<……> ファ ファ ファ！"
 
-	para "わしがしてんのうキョウ。"
+	para "せっしゃは してんのうの キョウ！"
+	line "いまに いきる しのび よ！"
 
-	para "やみにひそむ"
-	line "しのびのものじゃ！"
+	para "せっしゃの たたかいかた"
+	line "ひとすじなわ では いかんぞ！"
 
-	para "こうみょうなにんじゅつで"
-	line "こんらんさせ"
-	cont "うちたおしてくれよう！"
+	para "まどわし ねむらせ"
+	line "どくを くらわせる<……>"
 
-	para "こんらん ねむり "
-	line "もうどく……"
+	para "まさに へんげんじざい"
+	line "あやしの わざ よ！"
 
-	para "わしのおそろしいわざを"
-	line "うけてみるがよい！"
+	para "<……> ファ ファ ファ！"
 
-	para "フォッフォッフォ！"
-
-	para "たたかいはちからまかせ"
-	line "だけではない。"
-	cont "すぐわかるぞ！"
+	para "ちから だけでは およばない "
+	line "ポケモンの おくぶかさ"
+	cont "たっぷりと あじわうが よい！"
 	done
 
 KogaScript_KogaBeatenText:
-	text "ぬうっ！"
-	line "じつりょくを"
-	cont "しょうめいしおったな！"
+	text "おお！"
+	line "おぬし やりおるな！"
 	done
 
 KogaScript_KogaDefeatText:
-	text "もてるちからは"
-	line "すべてだしきった。"
+	text "もてる すべてを だしつくした"
 
-	para "だがおよばなんだ。"
-	line "もっとしゅぎょうを"
-	cont "つまねばならぬ。"
+	para "それで かなわぬなら"
+	line "さらに しょうじん するだけよ"
 
-	para "つぎのへやへいき"
-	line "さらなるしれんを"
-	cont "うけるがよい！"
+	para "おぬし！ つぎの へやに すすみ"
+	line "じぶんの じつりょく ためすがよい！"
 	done
 
 KogasRoom_MapEvents:

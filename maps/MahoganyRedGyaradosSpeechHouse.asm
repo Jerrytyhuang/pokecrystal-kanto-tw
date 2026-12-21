@@ -33,24 +33,22 @@ MahoganyRedGyaradosSpeechHouseUnusedBookshelf2: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 MahoganyRedGyaradosSpeechHouseBlackBeltText:
-	text "みずうみにあかいギャラドスが"
-	line "あらわれたらしいよ。"
+	text "まっかな ギャラドスが"
+	line "みずうみに あらわれたらしいな！"
 
-	para "へんだな ふだんは"
-	line "ふつうのギャラドスさえ"
-	cont "めったにいないのに…"
+	para "あの みずうみに ギャラドスが"
+	line "いることだって めずらしいのに<……>"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText:
-	text "すきなラジオばんぐみ？"
-	line "やっぱりポケモン"
-	cont "ミュージックかな。"
+	text "わたしが すきな ラジオばんぐみ？"
+	line "うーん ポケモンミュージック かな"
 	done
 
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
-	text "ラジオからへんな"
-	line "わらいごえがきこえて…"
-	cont "なんだかふきみだわ。"
+	text "さいきん ラジオから"
+	line "わらいごえが きこえてくるの<……>"
+	cont "なんだか ぶきみ だわ"
 	done
 
 MahoganyRedGyaradosSpeechHouse_MapEvents:

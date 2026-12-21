@@ -143,151 +143,139 @@ BlackthornCityMartSign:
 	jumpstd MartSignScript
 
 Text_ClairIsOut:
-	text "もうしわけありません。"
+	text "もうしわけ ございません"
 
-	para "リーダーのイブキなら"
-	line "ジムのうらのりゅうの"
-	cont "あなにいきました。"
+	para "ジムりーダーの イブキさまは"
+	line "ジムの うらにある りゅうのあなへ"
+	cont "ようじで でかけて おります"
 
-	para "いつもどってくるかは"
-	line "わかりません。"
+	para "もどられるのは いつに なるやら…"
 	done
 
 Text_ClairIsIn:
-	text "リーダーのイブキが"
-	line "まっていますよ。"
+	text "ジムりーダーの イブキさまが"
+	line "おまちになって おります"
 
-	para "まあ ふつうのやつじゃ"
-	line "かてないだろうけどな。"
+	para "ですが なみたいていの"
+	line "じつりょく では かてませんよ"
 	done
 
 Text_ClairIsBeaten:
-	text "イブキにかつたのか？"
+	text "イブキさまに かたれたのですか！"
+	line "それは すごい…"
 
-	para "そりゃすごい！"
-
-	para "ワタルいがいには"
-	line "だれにもまけたことが"
-	cont "ないってきいたぞ。"
+	para "ワタルさま いがいに"
+	line "まけるのを みるのは はじめてです！"
 	done
 
 BlackthornGrampsRefusesEntryText:
-	text "だめだ。えらばれた"
-	line "ものしかここでは"
-	cont "しゅぎょうできない。"
+	text "ここは えらばれた トレーナーだけが"
+	line "しゅぎょうを ゆるされた ばしょ"
+	cont "おひきとり くださいまし"
 	done
 
 BlackthornGrampsGrantsEntryText:
-	text "イブキがいいなら"
-	line "そふのちょうろうも"
-	cont "きっとなっとく"
-	cont "してくれるはずだ。"
+	text "まごの イブキさまが"
+	line "おゆるしに なった ならば"
 
-	para "とおっていいぞ。"
+	para "ちょうろうさまも"
+	line "きっと おゆるしに なるじゃろう…"
+
+	para "どうぞ おとおり くださいまし"
 	done
 
 BlackBeltText_WeirdRadio:
-	text "ラジオこわれたか？"
-	line "さいきんへんのでんぱしか"
-	cont "きこえないんだ。"
+	text "ラジオ こわれたのか？"
+	line "なんだか さいきん おかしな"
+	cont "ほうそう しか きこえないんだ"
 	done
 
 BlackBeltText_VoicesInMyHead:
-	text "うわっ！あたまのなかに"
-	line "へんのこえがきこえる！"
+	text "うおーっ"
+	line "でんぱ ビりビり だぜーっ！"
 
-	para "あれ？ラジオを"
-	line "きいてただけか！"
+	para "んっ？"
+	line "ラジオ きいてるんだよ"
 	done
 
 BlackthornCooltrainerF1Text:
-	text "わざわすれさせに"
-	line "きたのか？"
+	text "あら あなたも"
+	line "ポケモンの わざ わすれさせるの？"
 	done
 
 BlackthornYoungsterText:
-	text "ドラゴンつかいはみんな"
-	line "フスベしゅっしんだ。"
+	text "ドラゴンつかいと よばれる"
+	line "ポケモントレーナーは みんな"
+	cont "フスべシティの しゅっしん なんだよ"
 	done
 
 MeetSantosText:
-	text "サトシ：……"
+	text "ツチオ「<……> <……> <……>"
 
-	para "きょうはどようび……"
-
-	para "ぼくはどようびの"
-	line "サトシ……"
+	para "ぼく どようびの ツチオ<……>"
 	done
 
 SantosGivesGiftText:
-	text "これあげる……"
+	text "これ あげるよ<……>"
 	done
 
 SantosGaveGiftText:
-	text "サトシ：……"
+	text "ツチオ「<……> <……> <……>"
 
-	para "のろいのおふだ……"
+	para "のろいのおふだ<……>"
 
-	para "ゴーストタイプのわざが"
-	line "つよくなるよ……"
-
-	para "なんだか"
-	line "ぶきみだよね……"
+	para "ゴーストタイプの わざが つよくなる"
+	line "キミが おどろく くらい ね<……>"
 	done
 
 SantosSaturdayText:
-	text "サトシ：……"
+	text "ツチオ「<……> <……> <……>"
 
-	para "つぎのどようびに"
-	line "またあおう……"
+	para "こんどの どようびに"
+	line "また あおうね<……>"
 
-	para "もうべつのものは"
-	line "あげないよ……"
+	para "もう あげるものは ないけど<……>"
 	done
 
 SantosNotSaturdayText:
-	text "サトシ：きょうは"
-	line "どようびじゃない……"
+	text "ツチオ「きょうは どようびじゃ"
+	line "ないよ<……>"
+	cont "<……> <……> <……> <……> <……>"
 	done
 
 BlackthornCooltrainerF2Text:
-	text "わあ こおりのぬけみち"
-	line "からきたの？"
+	text "へえ！"
+	line "こおりのぬけみちを ぬけてきたの！"
 
-	para "すごくつよい"
-	line "トレーナーなんだね！"
+	para "あなた ポケモントレーナーとして"
+	line "けっこう すごうで なのね！！"
 	done
 
 BlackthornCitySignText:
-	text "フスベシティ"
-
-	para "しずかなやまあいのまち"
+	text "ここは フスべ シティ"
+	line "やまあいに たたずむ しずかな まち"
 	done
 
 BlackthornGymSignText:
-	text "フスベシティジム"
-	line "リーダー：イブキ"
-
-	para "せいなるドラゴン"
-	line "ポケモンのつかいて"
+	text "フスべ シティ ポケモンジム"
+	line "りーダー イブキ"
+	cont "せいなる ドラゴンポケモン つかい！"
 	done
 
 MoveDeletersHouseSignText:
-	text "わすれおやじのいえ"
+	text "なんでも わすれる？ オヤジ のいえ"
 	done
 
 DragonDensSignText:
-	text "このさきりゅうのあな"
+	text "このさき りゅうのあな"
 	done
 
 BlackthornCityTrainerTipsText:
-	text "おとくなけいじばん！"
+	text "おとくな けいじばん！"
 
-	para "ポケモンにきせきのみを"
-	line "もたせておくと"
-
-	para "すべてのいじょうを"
-	line "なおしてくれるぞ。"
+	para "きせきのみ を もたせていると"
+	line "どんな とくしゅ じょうたいも"
+	cont "かいふく します！"
 	done
 
 BlackthornCity_MapEvents:

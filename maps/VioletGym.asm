@@ -111,124 +111,137 @@ VioletGymStatue:
 	jumpstd GymStatue2Script
 
 FalknerIntroText:
-	text "キキョウジムの"
-	line "リーダーのハヤトだ！"
-	para "でんげきでとりのはねを"
-	line "おれるなどと"
-	cont "いうやつがいるが……"
-	para "とりポケモンを"
-	line "バカにするな！"
-	para "とりポケモンの"
-	line "ほんとうのつよさを"
-	cont "みせてやる！"
+	text "おれが キキョウ ポケモンジム"
+	line "りーダーの ハヤト！"
+
+	para "せけん じゃ"
+	line "ひこうタイプの ポケモンなんか"
+	cont "でんげきで いちころ<……>"
+
+	para "そう とりポケモンを ばかにする"
+	line "おれは それが ゆるせない！"
+
+	para "おおぞらを かれいに まう"
+	line "とりポケモンの ほんとうの すごさ"
+	cont "おもいしらせて やるよ！"
 	done
 
 FalknerWinLossText:
-	text "……くそっ！"
-	line "ちちのたいせつな"
-	cont "とりポケモンが……"
-	para "わかった "
-	line "これをうけとれ。"
-	para "ポケモンリーグに"
-	line "みとめられた"
-	cont "ウイングバッジだ。"
+	text "<……>ちくしょう"
+	line "とうさんが たいせつに していた"
+	cont "ポケモンが<……>"
+
+	para "わかった"
+	line "これを もっていけよ！"
+
+	para "ポケモン りーグ こうにん"
+	line "ウイングバッジ だ！"
 	done
 
 ReceivedZephyrBadgeText:
-	text "<PLAYER>は"
-	line "ウイングバッジかくとく！"
+	text "<PLAYER>は ハヤトから"
+	line "ウイングバッジを もらった！"
 	done
 
 FalknerZephyrBadgeText:
-	text "ウイングバッジで"
-	line "こうげきがあがる。"
-	para "それにいつでも"
-	line "フラッシュが"
-	cont "つかえるようになるぞ。"
-	para "ほれ これも"
-	line "もっていけ。"
+	text "ウイングバッジを もっていると"
+	line "きみの ポケモンの"
+	cont "こうげき りょくが アップする！"
+
+	para "あと フラッシュ という"
+	line "わざを おぼえている ポケモンは"
+	cont "たたかっていない ときでも"
+	cont "フラッシュが つかえる！"
+
+	para "それから こいつも もっていけよ"
 	done
 
 FalknerTMMudSlapText:
-	text "わざマシンなら"
-	line "すぐにわざを"
-	cont "おぼえられるぞ。"
-	para "ただし1かいしか"
-	line "つかえないから"
-	cont "よくかんがえろ。"
-	para "わざマシン31は"
-	line "どろかけだ。"
-	para "ダメージをあたえて"
-	line "あいてのめいちゅうを"
-	cont "さげるわざだ。"
-	para "つまり"
-	line "こうしゅけんびさ。"
+	text "わざマシンを つかえば"
+	line "いっしゅんで ポケモンに"
+	cont "わざを おしえることが できる！"
+
+	para "ただし つかいすて だから"
+	line "よく かんがえて つかわないとな"
+
+	para "ちなみに わざマシン３１の なかには"
+	line "どろかけ が はいっている"
+
+	para "あいての めいちゅうりつを さげつつ"
+	line "ダメージを あたえる"
+
+	para "つまり こうげきと まもりが"
+	line "どうじに できる わざ さ"
 	done
 
 FalknerFightDoneText:
-	text "このさきのまちにも"
-	line "ジムはある。"
-	para "そこでうでを"
-	line "ためしてみるがいい。"
-	para "おれももっと"
-	line "しゅぎょうして"
-	cont "さいきょうのとりつかいだ！"
+	text "このさき いろんな まちに"
+	line "ポケモンジムが あるから"
+	cont "そこで うでだめしを するといい"
+
+	para "おれは さいきょうの"
+	line "とりつかいに なるため"
+	cont "ポケモンと おのれを きたえるよ！"
 	done
 
 BirdKeeperRodSeenText:
-	text "だいじなのはこんじょう！"
-	para "みんなまいにち"
-	line "とりマスターをめざして"
-	cont "しゅぎょうしている。"
-	para "いくぞ！"
+	text "あいことばは どこんじょうっ！！"
+
+	para "ここに あつまった にんげんは"
+	line "とりポケモンで さいきょうを めざし"
+	cont "あさばん とっくん してる！"
+
+	para "かかって こーいっ！"
 	done
 
 BirdKeeperRodBeatenText:
-	text "ぐあああ！"
+	text "がーん！！"
 	done
 
 BirdKeeperRodAfterBattleText:
-	text "ハヤトのじつりょくは"
-	line "ほんものだぞ！"
-	para "おれにかったからと"
-	line "ゆだんするなよ！"
+	text "ハヤトさんの"
+	line "じつりょくは ほんもの だ！"
+
+	para "おれに かった ぐらいで"
+	line "ちょうしに のるなよ！"
 	done
 
 BirdKeeperAbeSeenText:
-	text "ハヤトにいどむ"
-	line "しかくがあるか"
-	cont "ためしてやる！"
+	text "ハヤトさんに ちょうせん できるか"
+	line "たしかめて やるぜ！"
 	done
 
 BirdKeeperAbeBeatenText:
-	text "そんなばかな！"
+	text "ほんとかよー！？"
 	done
 
 BirdKeeperAbeAfterBattleText:
-	text "しんじんに"
-	line "まけるとは"
-	cont "なさけない……"
+	text "トレーナーに なったばかりの"
+	line "やつに まけるとは なさけない<……>"
 	done
 
 VioletGymGuideText:
-	text "おっ！アドバイス"
-	line "してやるよ！"
-	cont "きいてくれ！"
-	para "おれをしんじろ！"
-	line "しんじればチャンピオンの"
-	cont "ゆめもかなうぞ。"
-	para "しんじるかい？"
-	line "じゃあきけよ。"
-	para "くさタイプは"
-	line "ひこうによわい。"
-	cont "おぼえておけよ。"
+	text "おーっす！"
+	line "おれは トレーナーじゃないが"
+	cont "アドバイスは できるぜ！"
+
+	para "しんじろよ！"
+	line "しんじれば"
+	cont "チャンピオンだって ゆめ じゃない！"
+
+	para "そうか きいてくれるか！"
+	line "いいか！"
+
+	para "くさタイプは ひこうタイプに"
+	line "ものすごく あいしょうが わるい"
+	cont "ようちゅうい だぜ！"
 	done
 
 VioletGymGuideWinText:
-	text "いいしょうぶだった！"
-	line "そのちょうしで"
-	cont "チャンピオンを"
-	cont "めざせ！"
+	text "ナイス ファイト！"
+	line "その ちょうしで いっきに"
+	cont " "
+	line "ポケモン チャンピオンだぜ！"
 	done
 
 VioletGym_MapEvents:

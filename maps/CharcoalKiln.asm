@@ -76,60 +76,57 @@ CharcoalKilnRadio:
 	jumpstd Radio2Script
 
 CharcoalKilnBossText1:
-	text "まちの ヤドンが"
-	line "みんな いなくなった。"
-	para "もりの かみさまが"
-	line "おこって いるのかも"
-	cont "しれない なあ…"
-	para "わるい よかんだ。"
-	line "いえの なかに"
-	cont "いたほうが いいぞ。"
+	text "まちから ヤドンが いなくなった"
+
+	para "うーん もりのかみさまが"
+	line "おいかり なのか<……>？"
+
+	para "なんにしろ よくねえ しらせ かもな"
+	line "こんなときは じっとしてるに かぎる"
 	done
 
 CharcoalKilnBossText2:
-	text "ヤドンがもどってきた…"
-	para "でも でしが まだ"
-	line "ウバメのもり から"
-	cont "かえって こないんだ。"
-	para "あの なまけものめ"
-	line "どこへ いったんだ？"
+	text "ヤドンは もどってきたが<……>"
+
+	para "こんどは みならいの やつ"
+	line "ウバメのもりから かえってこねえ"
+	cont "いつまで あそんでんだか<……>"
+
+	para "ったく！"
+	line "しょうがねえ やつ だ！"
 	done
 
 CharcoalKilnBossText3:
-	text "ロケットだんをおいはら"
-	line "った うえに ひとりで"
-	cont "ウバメのもり へ？"
-	para "どきょうが あるな！"
-	line "きにいった ぞ。"
-	cont "わしらと いっしょに"
-	cont "しゅぎょう するか。"
+	text "ロケットだんを おいはらい"
+	line "ウバメのもりも おそれずに はいる"
+
+	para "おまえさんの どきょう きにいった！"
+	line "どうだ！ わしらと いっしょに"
+	cont "しゅぎょう しないか？"
 	done
 
 CharcoalKilnApprenticeText1:
-	text "ヤドンは どこへ"
-	line "いった んだろう？"
-	para "どこかで あそんで"
-	line "いるの かな？"
+	text "どうして ヤドン いなくなったんだ"
+	line "どこか あそびに いってるのかな？"
 	done
 
 CharcoalKilnApprenticeText2:
-	text "すまない "
-	line "おれいを わすれてた。"
-	para "わしのやいたもくたん。"
-	para "ほのおポケモンに"
-	line "もたせると"
-	cont "よろこぶ ぞ。"
+	text "そういや"
+	line "きみに おれいを してなかったっけ"
+
+	para "これ おれが やいた スミ なんだ"
+	line "ほのおタイプの ポケモンに"
+	cont "もたせると よろこぶと おもうよ！"
 	done
 
 CharcoalKilnApprenticeText3:
-	text "ヤドンが もどり "
-	line "カモネギも"
-	cont "みつかった な。"
-	para "きみは すごいよ！"
+	text "ヤドンも もどってきたし"
+	line "カモネギも みつかった"
+	cont "きみ かなり かっこいいね！"
 	done
 
 FarfetchdText:
-	text "カモネギ「ガーッ！"
+	text "カモネギ「くわー"
 	done
 
 CharcoalKiln_MapEvents:

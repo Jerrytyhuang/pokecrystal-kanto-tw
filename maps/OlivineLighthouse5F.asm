@@ -45,42 +45,37 @@ OlivineLighthouse5FHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_OLIVINE_LIGHTHOUSE_5F_HIDDEN_HYPER_POTION
 
 SailorErnestSeenText:
-	text "ミカンとしょうぶ"
-	line "したかったんだけど"
-
-	para "いまはムリみたいだ。"
-	line "きみがあいてする？"
+	text "ミカンさんと しょうぶ したかったが"
+	line "それどころじゃ ないようだ"
+	cont "かわりに あいて してくれんかね"
 	done
 
 SailorErnestBeatenText:
-	text "う うわあ！"
-	line "つよすぎるよ！"
+	text "おお おお！"
+	line "なんという つよさだ！"
 	done
 
 SailorErnestAfterBattleText:
-	text "ジムリーダーは"
-	line "つよいだけじゃない。"
-
-	para "やさしいこころも"
-	line "もっているんだな。"
+	text "つよいだけが ジムりーダー じゃない"
+	line "やさしさも ひつよう ってことだな"
 	done
 
 BirdKeeperDenisSeenText:
-	text "ここはけっこうたかい。"
-	line "ぼくのとりポケモンの"
-	cont "ちょうしもさいこうだ！"
+	text "そらが ちかいからな"
+	line "ぼくの とりポケ ぜっこうちょう！"
 	done
 
 BirdKeeperDenisBeatenText:
-	text "あちゃ……ついらく……"
+	text "ありゃりゃ"
+	line "いきなり ぜっふちょう<……>"
 	done
 
 BirdKeeperDenisAfterBattleText:
-	text "タンバシティで"
-	line "そらをとぶをおぼえた。"
+	text "ぼくの ポケモン タンバで"
+	line "そらをとぶ わざを おぼえたよ"
 
-	para "まけたしうみをこえて"
-	line "かえろうかな……"
+	para "さてと まけちゃったし"
+	line "うみを こえて どこかに いこうかな"
 	done
 
 OlivineLighthouse5F_MapEvents:

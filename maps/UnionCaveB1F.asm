@@ -66,74 +66,69 @@ UnionCaveB1FBoulder:
 	jumpstd StrengthBoulderScript
 
 HikerPhillipSeenText:
-	text "ひさしぶりに"
-	line "ひとをみたぞ。"
-	para "はずかしがらず"
-	line "しょうぶしよう！"
+	text "ああ ひさしぶりに ひとを みた<……>"
+	line "じゃあ さっそく ポケモンだな！"
 	done
 
 HikerPhillipBeatenText:
-	text "ううっ……"
+	text "ぐう<……>"
 	done
 
 HikerPhillipAfterBattleText:
-	text "もうずっとまえから"
-	line "まよってるんだ……"
-	para "ここはいいけど"
-	line "おなかがすいたよ！"
+	text "ずーっと まよってて<……>"
+
+	para "ここから でられないのは かまわんが"
+	line "はら へったなあ もう"
 	done
 
 HikerLeonardSeenText:
-	text "おや！"
-	line "おきゃくさんだ！"
+	text "おお ひさしぶりの おきゃく だな！"
 	done
 
 HikerLeonardBeatenText:
-	text "ワハハ！"
-	line "げんきがいいな！"
+	text "わはははー"
+	line "げんきな こどもだ！"
 	done
 
 HikerLeonardAfterBattleText:
-	text "このしたにすんでるんだ。"
-	para "よかったら"
-	line "すんでいいぞ。"
-	para "ばしょは"
-	line "たっぷりあるからな。"
+	text "おれ ここで くらしてる！"
+	line "きみも きにいったら すんでいいぞ"
+	cont "ばしょは いっぱい あいてるしな"
 	done
 
 PokemaniacAndrewSeenText:
-	text "だれだ？"
-	para "ぼくとポケモンの"
-	line "じゃまをするな！"
+	text "だれ？ ぼくと ポケモンしか"
+	line "いない せかいを じゃましないでよ！"
 	done
 
 PokemaniacAndrewBeatenText:
-	text "あ あっちいけ！"
+	text "うう<……>"
+	line "あっち いけ！"
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "ぼくとポケモンだけ。"
-	line "それだけで"
-	cont "しあわせすぎるんだ。"
+	text "ぼくと ポケモン ばかり<……>"
+	line "ああ ぼかあ しあわせ だなあ"
 	done
 
 PokemaniacCalvinSeenText:
-	text "ポケモンのけんきゅうに"
-	line "ここへきたんだ。"
-	para "じっせんで"
-	line "せいかをみせるぞ！"
+	text "ポケモンのこと しらべるため"
+	line "こんなところまで やってきましたあ"
+
+	para "ぼくの ちょうさけっか"
+	line "じっせんで おしえてあげよう！"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "ぎゃくにみせつけ"
-	line "られたな！"
+	text "ぼくが おしえられたあ"
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "けんきゅうのせいかを"
-	line "はっぴょうしなきゃ。"
-	para "ウツギはかせみたいに"
-	line "ゆうめいになれるかも。"
+	text "そろそろ ちょうさ したこと"
+	line "まとめて はっぴょう しようかな"
+
+	para "そうすりゃ ウツギはかせ みたいに"
+	line "ゆうめいに なれるかも"
 	done
 
 UnionCaveB1F_MapEvents:

@@ -34,73 +34,59 @@ CeladonMansionRoofHousePharmacistScript:
 	end
 
 CeladonMansionRoofHousePharmacistIntroText:
-	text "こわいはなしを"
-	line "してあげようか……"
+	text "わたしが とっておきの"
+	line "こわーい はなしを きかせよう<……>"
 	done
 
 CeladonMansionRoofHousePharmacistNotNightText:
-	text "でもそとがあかるいと"
-	line "あんまりこわくないな。"
-	cont "ひがしずんだあとに"
+	text "<……> おっと！"
+	line "あかるいときに はなしても"
+	cont "ぜんぜん おもしろく ないね！"
 
-	para "またきてくれよな！"
-	line "むかしむかし "
+	para "たいようが しずんだら きてよ！"
 	done
 
 CeladonMansionRoofHousePharmacistStoryText:
-	text "あるおとこのこが"
-	line "あたらしいじてんしゃを"
+	text "ある おとこのこが しんぴんの"
+	line "じてんしゃを かってもらった<……>"
 
-	para "もらったんだ……"
-	line "おとこのこはおおよろこびで"
+	para "おとこのこは うれしくて さっそく"
+	line "じてんしゃで あそびにいった<……>"
 
-	para "すぐにそとへ"
-	line "のりだした……"
+	para "きがついたら ひが しずんでいた"
+	line "あたりは まっくら やみのなか<……>"
+	cont "うれしくて きづかなかったのだ<……>"
 
-	para "むなかでこいでいるうち"
-	line "ひがしずんだことにも"
-	cont "きづかなかった……"
+	para "とつぜん じてんしゃの スピードが"
+	line "がくん と おそくなった！"
+	cont "ぺダルが おもくなった！"
+	cont "こぐのを やめると じてんしゃは"
+	cont "ずるずると うしろへ さがっていく！"
 
-	para "まっくらなよるみちを"
-	line "かえっていると"
-	cont "きゅうにおもくなった！"
+	para "のろいの じてんしゃが おとこのこを"
+	line "じごくへ つれていくかのように<……>"
 
-	para "ペダルがすごく"
-	line "おもくてこげない！"
+	para "<……> <……> <……>"
 
-	para "あしをとめたとたん "
-	line "じてんしゃがうしろに"
-	cont "さがりはじめた！"
+	para "<……> <……> <……>"
 
-	para "まるでじてんしゃに"
-	line "のろいがかかって"
-	cont "ひきずりこまれそう！"
+	para "ぎゃーーーーーっ！！"
 
-	para "……"
+	para "そこは サイクりング ロードの"
+	line "のぼりざか だった！"
 
-	para "……"
+	para "<……> <……> <……>"
+	line "おあとが よろしい ようで<……>"
 
-	para "ぎゃああああっ！"
-
-	para "じつはサイクリングどう"
-	line "のさかみちをのぼって"
-	cont "いただけだったんだ！"
-
-	para "……"
-	line "ドンドコ ドンドコ！"
-
-	para "きいてくれてかんしゃ！"
-	line "おれいにわざマシン03"
-	cont "あげよう！"
+	para "はなしを きいてくれた きみには"
+	line "はい これ わざマシン０３！"
 	done
 
 CeladonMansionRoofHousePharmacistCurseText:
-	text "わざマシン03は"
-	line "「のろい」だ。"
-
-	para "あいてのたいりょくをすこしずつ"
-	line "けずっていく"
-	cont "おそろしいわざだぞ。"
+	text "わざマシン０３は のろい！"
+	line "あいての たいりょくを"
+	cont "じわじわ けずっていく"
+	cont "おそろしい わざ だよ！"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

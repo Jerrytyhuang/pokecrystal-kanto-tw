@@ -178,171 +178,166 @@ EcruteakGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "よくここへきたな。"
+	text "よく きたね"
 
-	para "エンジュではむかしから"
-	line "ポケモンをうやまってきた"
+	para "エンジュでは"
+	line "むかしから ポケモンを"
+	cont "かみさまとして まつっていた"
 
-	para "にじいろのポケモンが"
-	line "しんにつよいトレーナーの"
-	cont "まえにまいおりるという"
-	cont "でんせつがある。"
+	para "そして しんの じつりょくを もつ"
+	line "トレーナーの まえに"
+	cont "にじいろのポケモンが まいおりる<……>"
+	cont "そう つたえられている"
 
-	para "ぼくはそのでんせつをしんじ "
-	line "ここでずっと"
-	cont "しゅぎょうしてきた。"
+	para "ぼくは その いいつたえを しんじ"
+	line "うまれたときから ずっと ここで"
+	cont "ひみつの しゅぎょうを している"
 
-	para "おかげでほかのひとには"
-	line "みえないものがみえる"
+	para "その おかげで"
+	line "ほかの ひとには みえない ものも"
+	cont "みえるように なった"
 
-	para "あとすこし…"
+	para "もうすこし<……>"
 
-	para "あとすこしつよくなれば"
-	line "にじいろのポケモンとであい"
-	cont "うみらいがみえるはずだ"
+	para "もうすこしで"
+	line "にじいろの ポケモンに あえる"
+	cont "そんな みらいが みえそうなんだ"
 
-	para "きみはぼくをそこへ"
-	line "みちびくそんざいだ！"
+	para "そのための しゅぎょう"
+	line "きみ にも"
+	cont "きょうりょく してもらうよ"
 	done
 
 MortyWinLossText:
-	text "まだたりないのか…"
+	text "まだ たりないのか"
 
-	para "わかった このバッジ"
-	line "をきみにわたそう。"
+	para "わかった"
+	line "この バッジは きみの ものだよ！"
 	done
 
 Text_ReceivedFogBadge:
-	text "<PLAYER>は"
-	line "ファントムバッジえた"
+	text "<PLAYER>は マツバから"
+	line "ファントムバッジを もらった！"
 	done
 
 MortyText_FogBadgeSpeech:
-	text "ファントムバッジで"
-	line "レベル50までのこが"
-	cont "いうことをきく。"
+	text "ファントムバッジを もっていると"
+	line "レべル５０までの ポケモンなら"
+	cont "どんなポケモンも きみに したがう"
 
-	para "なみのりをおぼえたこは"
-	line "そとでもじゆうに"
-	cont "つかえるようになるぞ。"
+	para "あと なみのり という"
+	line "わざが つかえるようになる"
 
-	para "これもあげよう。"
+	para "それから これも ゆずろう"
 	done
 
 MortyText_ShadowBallSpeech:
-	text "シャドーボールだ。"
-	line "ダメージをあたえつつ"
-	cont "とくぼうをさげられる。"
+	text "なかみは シャドーボール"
 
-	para "きにはいったらつかってね"
+	para "ただ こうげき するだけでなく"
+	line "まれに とくしゅぼうぎょも さげる"
+
+	para "きにいったら つかうと いいよ"
 	done
 
 MortyFightDoneText:
-	text "なるほどね…"
+	text "そうか"
 
-	para "きみのたびはもう"
-	line "とおいばしょまでいってる"
+	para "きみは いろんなところを ぼうけんし"
+	line "ぼくの しらない ものを"
+	cont "いろいろと みてきたんだね<……>"
 
-	para "ぼくよりもずっと"
-	line "おおくをみてきたんだ。"
-
-	para "しょうじきうらやましいよ…"
+	para "それも うらやましいな"
 	done
 
 SageJeffreySeenText:
-	text "ポケモンといっしょに"
-	line "はるをすごした。"
+	text "ポケモンと いっしょに はるをすごし"
+	line "なつから あき そして ふゆ"
+	cont "すると また はるが きて<……>"
 
-	para "なつも あきも "
-	line "ふゆも……"
-
-	para "またはるがきた。"
-	line "ずっとずっと"
-	cont "いっしょにいるのさ。"
+	para "そうして わたしたちは ずっと"
+	line "ポケモンと くらしてきたのです"
 	done
 
 SageJeffreyBeatenText:
-	text "かちもまけもしった。"
+	text "かちも まけも"
+	line "いっぱい ありましたよ"
 	done
 
 SageJeffreyAfterBattleText:
-	text "ポケモンはどこから"
-	line "やってくるんだろう？"
+	text "ポケモンは どこから きたのかのう"
 	done
 
 SagePingSeenText:
-	text "ぼくたちのポケモンに"
-	line "きずをつけられるかな？"
+	text "わたしたちの ポケモンに"
+	line "ダメージを あたえられるか？"
 	done
 
 SagePingBeatenText:
-	text "ああっ！おみごとだ！"
+	text "おお なかなか！"
 	done
 
 SagePingAfterBattleText:
-	text "ここはゴーストタイプ"
-	line "せんもんのジムだ。"
+	text "わたしたちが くりだす ポケモンは"
+	line "ゴーストタイプ ばかり"
 
-	para "ノーマルのこうげきは"
-	line "あたらないぞ！"
+	para "ノーマルタイプの こうげき じゃ"
+	line "ダメージを あたえられない！"
 	done
 
 MediumMarthaSeenText:
-	text "かつのはわたくしよ！"
+	text "かっ かーつっ！！"
 	done
 
 MediumMarthaBeatenText:
-	text "ま ま まけたわ！"
+	text "まっ まけたー！"
 	done
 
 MediumMarthaAfterBattleText:
-	text "いちばんかちたいとねがうもの"
-	line "がしょうりをつかむのよ！"
+	text "さいごは かちたい という"
+	line "きもちの つよいほうが かつ！"
 	done
 
 MediumGraceSeenText:
-	text "みえないゆかに"
-	line "こまってるのかしら？"
-
-	para "ヒントがほしいなら"
-	line "わたくしにかってごらん！"
+	text "みえない ゆかに とまどっておるな"
+	line "わたしに かてたら"
+	cont "いいことを おしえてやるぞよ！"
 	done
 
 MediumGraceBeatenText:
-	text "な なんだって？"
+	text "なな なんとっ！"
 	done
 
 MediumGraceAfterBattleText:
-	text "いいわ みえないゆかの"
-	line "ひみつをおしえてあげる。"
+	text "よかろう"
+	line "みえない ゆかの なぞ おしえよう"
 
-	para "みちはめのまえよ！"
+	para "わたしたちの めの まえ"
+	line "そこに みちは ある！"
 	done
 
 EcruteakGymGuideText:
-	text "ここのトレーナーは"
-	line "ひみつをもっているわ。"
+	text "ここの トレーナーたちは"
+	line "ひみつの もくてきが あって"
+	cont "しゅぎょうを つづけていると いう"
 
-	para "かてばエンジュの"
-	line "ひみつをおしえてくれる"
-	cont "かもしれないわよ。"
+	para "かてば エンジュの ひみつに ついて"
+	line "なにか おしえて もらえるかもな"
 	done
 
 EcruteakGymGuideWinText:
-	text "ふう <PLAYER>。"
-	line "すごかったぞ！"
+	text "ふはー <PLAYER>"
+	line "よく かてたな！"
 
-	para "おれはこわくてすみっこで"
-	line "ふるえてたぜ！"
+	para "おれなんか こわくて"
+	line "すみっこで ふるえてたぜ"
 	done
 
 EcruteakGymClosedText:
-	text "リーダーのマツバは"
-	line "いまるすにしてます。"
+	text "いま りーダーの マツバは おらん"
+	line "すまんが ひきとって もらおうかの"
 
-	para "すみませんがかえって。"
-
-	para "ふふふふっ。"
+	para "ほっほっほっほ"
 	done
 
 EcruteakGym_MapEvents:

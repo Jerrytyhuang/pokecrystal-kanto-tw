@@ -35,78 +35,66 @@ TrainerHouseIllegibleBook:
 	jumptext TrainerHouseIllegibleText
 
 TrainerHouse1FReceptionistText:
-	text "トレーナーハウスへ"
-	line "ようこそ！トキワで"
-	cont "いちばんにんきのしせつです。"
+	text "ここは トレーナー ハウス"
+	line "トキワ シティの しん めいしょ！"
+	cont "トレーナーの しゃこうのば です！"
 
-	para "トレーナーのほうのみ"
-	line "にゅうじょうできます。"
-
-	para "ちかでうでききのあいてと"
-	line "れんしゅうしあいができますよ。"
+	para "ちかの れんしゅうじょうで"
+	line "たいせんも できますよ！"
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "トキワはセキエイたかはら"
-	line "にいちばんちかいまちです。"
+	text "トキワは セキエイこうげんに"
+	line "いちばん ちかい まち"
 
-	para "おおくのトレーナーが"
-	line "こうげんへいくまえにここを"
-	cont "とおるため このしせつが"
-	cont "たてられました。"
+	para "セキエイこうげんを めざす"
+	line "トレーナーが たくさん たちよるから"
+	cont "この しせつが できたのさ"
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "ちかでれんしゅうしあいが"
-	line "おこなわれているのよ。"
+	text "ちかの へやで"
+	line "れんしゅう じあいを してるの"
 
-	para "ジョウトのトレーナー"
-	line "がどれほどつよいか"
-	cont "みてみたいわね。"
+	para "ジョウトの トレーナーの じつりょく"
+	line "みせて ほしいわ！"
 	done
 
 TrainerHouse1FYoungsterText:
-	text "いろんなばしょをたびして"
-	line "たたかわないとおうじゃには"
-	cont "なれないのかも"
-	cont "しれないな。"
+	text "いろんな まちへ いって"
+	line "いろんな ひとと たたかわないと"
+	cont "チャンピオンに なれない かなあ"
 
-	para "マサラしゅっしんのおうじゃは"
-	line "カントーちゅうのまちを"
-	cont "まわったそうだよ。"
+	para "マサラの チャンピオンも"
+	line "カントー ぜんぶの まちを"
+	cont "たびして あるいたんだって！"
 	done
 
 TrainerHouse1FGentlemanText:
-	text "ふう……バトルの"
-	line "あいまにちょっと"
-	cont "きゅうけいちゅうなんだ。"
+	text "ふー<……>"
+	line "ポケモン しょうぶに つかれたから"
+	cont "ひとやすみ<……>"
 	done
 
 TrainerHouseSign1Text:
-	text "ちかのバトルじょうで"
-	line "れんしゅうしあいができるぞ。"
-
-	para "うでにじしんのあるものは"
-	line "ぜひさんかしてくれ。"
+	text "ちか トレーニングじょう"
+	line "れんしゅう じあいを かいさい！"
+	cont "うでじまんの トレーナーは"
+	cont "ふるって ごさんか ください！"
 	done
 
 TrainerHouseSign2Text:
-	text "れんしゅうしあいにルールは"
-	line "いっさいなし。"
-
-	para "やせいのたたかいのごとく"
-	line "なんでもありだぜ！"
+	text "ルール きせいは ありません！"
+	line "どうろ での フりーバトルと"
+	cont "おなじ です！"
 	done
 
 TrainerHouseIllegibleText:
-	text "……なんだこれ？"
-	line "せんじゅつメモかな？"
+	text "<……> なに なに"
+	line "たいせん こうりゃく メモ<……>？"
 
-	para "イワークがはった"
-	line "みたいなじだな……"
-
-	para "さっぱりよめや"
-	line "しないな……"
+	para "イワークが あるいた あと"
+	line "みたいな もじで よめない<……>！"
 	done
 
 TrainerHouse1F_MapEvents:

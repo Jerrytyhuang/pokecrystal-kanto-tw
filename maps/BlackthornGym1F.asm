@@ -148,200 +148,178 @@ BlackthornGymStatue:
 	jumpstd GymStatue2Script
 
 ClairIntroText:
-	text "わたくしがイブキよ。"
+	text "わたしは イブキ！"
 
-	para "せかいさいきょうの"
-	line "ドラゴンつかいね。"
+	para "せかいで いちばんの"
+	line "ドラゴンつかい よ"
 
-	para "ポケモンリーグの"
-	line "してんのうとも"
-	cont "ごかくにたたかえるわ。"
+	para "じつりょくも ポケモンりーグ"
+	line "してんのうに だって"
+	cont "まけてなんか ないわよ！"
+	cont "どう それでも たたかうの？"
 
-	para "それでもわたくしに"
-	line "ちょうせんするき？"
+	para "<……> そう わかったわ"
+	line "じゃ はじめましょう！"
 
-	para "……いいでしょう。"
-	line "きなさい！"
-
-	para "ジムリーダーとして"
-	line "あいてがだれだろうと"
-	cont "ぜんりょくでいくわ！"
+	para "わたしも ジムりーダーとして"
+	line "ぜんりょくで あいて してあげる！"
 	done
 
 ClairWinText:
-	text "わたくしがまけたの？"
+	text "この わたしが まけるなんて<……>"
 
-	para "しんじられない。"
-	line "なんかのまちがいよ…"
+	para "しんじられない"
+	line "なにかの まちがいよ<……>"
 	done
 
 ClairText_GoToDragonsDen:
-	text "まだみとめないわよ。"
+	text "わたしは みとめないわ"
 
-	para "まけたとはいえ "
-	line "ポケモンリーグに"
-	cont "いどむしかくはないわ。"
+	para "まけて いうのも なんだけど"
+	line "あなたの かんがえかた じゃ"
+	cont "ポケモンりーグに ちょうせん なんて"
+	cont "むり よ"
 
-	para "そう りゅうつかいの"
-	line "しれんをうけなさい。"
+	para "<……> そうだわ！"
 
-	para "このジムのうらにある"
-	line "りゅうのあなへいくのよ。"
+	para "この ポケモンジムの うらに"
+	line "りゅうのあな とよばれる"
+	cont "ばしょが あるの"
 
-	para "そこのまんなかに"
-	line "ちいさなほこらがあるわ。"
-	cont "そこへいきなさい。"
+	para "ちゅうおうに ほこらが あるから"
+	line "そこへ いきなさい"
 
-	para "きをゆるめてないって"
-	line "しょうめいできたら "
-	cont "あなたをみとめて"
+	para "もし そこで あなたが"
+	line "あまい かんがえを かえられたなら"
 
-	para "このジムバッジに"
-	line "ふさわしいとみとめる！"
+	para "ジムバッジを わたすに ふさわしい"
+	line "トレーナーとして みとめてあげるわ！"
 	done
 
 ClairText_TooMuchToExpect:
 	text "どうしたの？"
 
-	para "あなたにはすこし"
-	line "むずかしかったかしら？"
+	para "やっぱり あなたじゃ むり かしら？"
 	done
 
 BlackthornGymClairText_YouKeptMeWaiting:
-	text "またせたわね！"
-
-	para "ほら！うけとりなさい"
+	text "おそいわよ！"
+	line "さっさと うけとりなさい！"
 	done
 
 BlackthornGymText_ReceivedTM24:
-	text "<PLAYER>は"
-	line "わざマシン24をえた！"
+	text "<PLAYER>は イブキから"
+	line "わざマシン２４を もらった！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
-	text "なかみは"
-	line "りゅうのいぶきよ。"
+	text "なかに はいっているのは"
+	line "りゅうのいぶき"
 
-	para "べ べつにわたくしのいきとは"
-	line "かんけいないんだから！"
-
-	para "いらないなら"
-	line "もたなくてもいいのよ"
+	para "<……> べつに シャレじゃ ないわよ"
+	line "いらないなら むりして"
+	cont "もっていかなくても いいのよ"
 	done
 
 BlackthornGymClairText_BagFull:
-	text "なんだ バッグが"
-	line "いっぱいなの？"
+	text "なによ！"
+	line "せいり されてないじゃないの！"
 	done
 
 BlackthornGymClairText_League:
 	text "どうしたの？"
+	line "ポケモンりーグに むかうんでしょう？"
 
-	para "ポケモンリーグに"
-	line "ちょうせんするんでしょ？"
+	para "ばしょは しってるの？"
 
-	para "ばしょをしらない"
-	line "わけじゃないわよね？"
+	para "ここからだと そうね…"
+	line "まずは ワカバタウンに いくといいわ"
 
-	para "ここからまず"
-	line "ワカバタウンへもどって"
+	para "そこから なみのりで"
+	line "ずっと ひがしに すすんで いけば"
+	cont "ポケモンりーグに とうちゃく するわ"
+	cont "でも きびしい みちのりに なるわよ"
 
-	para "ひがしへなみのりしなさい"
-	line "けわしいみちよ。"
+	para "それと… ポケモンりーグでも"
+	line "まけることは ゆるさないからね！"
 
-	para "ポケモンリーグで"
-	line "まけないでよね！"
+	para "そうでないと まけた わたしが "
+	line "みじめに なるでしょ！"
 
-	para "まけるくらいなら"
-	line "まけたわたくしがもっと"
-	cont "くやしいんだから！"
-
-	para "ぜんりょくでいきなさい。"
+	para "…がんばりなさい"
 	done
 
 CooltrainermPaulSeenText:
-	text "ドラゴンとたたかうのは"
-	line "はじめてかしら？"
-
-	para "どれほどつよいか"
-	line "みせてあげるわ！"
+	text "はじめて たたかう ドラゴンつかいの"
+	line "つよさ おもいしるが いい！"
 	done
 
 CooltrainermPaulBeatenText:
-	text "わたくしのドラゴンが"
-	line "まけたの？"
+	text "ボクの ドラゴンが まけるなんて！"
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "ワタルさまがまた"
-	line "あなたにあいたいって"
-	cont "ありえないわ！"
+	text "えっ！ ワタルさまに"
+	line "また あおうって いわれたのかい？"
+	cont "まさか… そんな はず ないよ！"
 	done
 
 CooltrainermMikeSeenText:
-	text "わたくしがまけるかくりつ？"
-	line "1もないわね！"
+	text "ぼくが まける ようそ なんて"
+	line "１パーセントも ないね！"
 	done
 
 CooltrainermMikeBeatenText:
-	text "おかしいわ。"
+	text "おかしいなあ"
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "じぶんにたりないものが"
-	line "わかったきがするわ。"
-
-	para "おしえてくれてかんしゃね！"
+	text "じぶんの みじゅくさを おもいしった"
+	line "それを おしえてくれた"
+	cont "きみに かんしゃ するぜ！"
 	done
 
 CooltrainerfLolaSeenText:
-	text "ドラゴンはしんせいな"
-	line "ポケモンなのだ。"
-
-	para "せいめいのエネルギーに"
-	line "みちあふれている。"
-
-	para "ほんきでいどまないと"
-	line "かつことはできぬぞ。"
+	text "ドラゴンは せいなる いきもの"
+	line "せいめいりょく あふれた ポケモン"
+	cont "ほんきで こないと たおせないわよ！"
 	done
 
 CooltrainerfLolaBeatenText:
-	text "よくやった！"
+	text "なかなか やるじゃない"
 	done
 
 CooltrainerfLolaAfterBattleText:
-	text "ドラゴンポケモンは"
-	line "ドラゴンわざがにがてだ。"
+	text "そうね ドラゴンが にがて なのは"
+	line "ドラゴンタイプの わざ なの"
 	done
 
 BlackthornGymGuideText:
-	text "よう！みらいのおうじゃ！"
+	text "おーす！"
+	line "みらいの チャンピオン！"
 
-	para "ながいたびもようやく"
-	line "ゴールがみえたな！"
-	cont "まかせとけ！"
+	para "ようやく ここまで きたな"
+	line "もう ひといきだ！"
+	cont "おれも きょうりょく するぜ！"
 
-	para "イブキがつかうのは"
-	line "しんぴてきでしんせいな"
-	cont "ドラゴンポケモンだ。"
+	para "イブキが つかう ポケモンは"
+	line "でんせつの いきもの"
+	cont "せいなる ドラゴン ポケモン！"
 
-	para "ダメージをあたえるのも"
-	line "いちくろうだぞ。"
+	para "ちょっとや そっとじゃ"
+	line "ダメージを あたえられない！"
 
-	para "でもしってるか？"
-	line "こおりタイプのわざが"
-	cont "じゃくてんだそうだな。"
+	para "<……> だがな"
+	line "こおりタイプの わざには"
+	cont "よわいって はなし だぜ！"
 	done
 
 BlackthornGymGuideWinText:
-	text "イブキにかつとは"
-	line "さすがだな！"
+	text "イブキに かつなんて"
+	line "たいした もんだぜ！"
 
-	para "あとはポケモンリーグ"
-	line "にいどむだけだ。"
-
-	para "チャンピオンまで"
-	line "あといちほだぞ！"
+	para "あとはポケモンりーグに ちょうせん！"
+	line "めざせ チャンピオン！ だな"
 	done
 
 BlackthornGym1F_MapEvents:

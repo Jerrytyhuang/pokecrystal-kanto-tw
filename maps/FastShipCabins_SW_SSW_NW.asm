@@ -112,96 +112,96 @@ FastShipCabinsNorthwestCabinTrashcan:
 	jumpstd TrashCanScript
 
 FirebreatherLyleSeenText:
-	text "カントーでひふきの"
-	line "ショーをやるんだ！"
+	text "カントーへ いって"
+	line "ほのおの パフォーマンスを"
+	cont "ひろう するのだ！"
 	done
 
 FirebreatherLyleBeatenText:
-	text "しゅ……ひがちいさい"
+	text "ぶす ぶす<……>"
+	line "ほのおが ちいさい<……>"
 	done
 
 FirebreatherLyleAfterBattleText:
-	text "うみのうえだとほのおは"
-	line "よわいのかな。"
+	text "やっぱり うみの うえじゃ"
+	line "ほのおは よわいのか<……>"
 
 	para "かんけいない？"
-	line "ほんとか？"
+	line "そうなの？"
 	done
 
 BugCatcherKenSeenText:
-	text "おばあちゃんちで"
-	line "むしとりもするんだ。！"
+	text "おばあちゃんちに いって"
+	line "むしとり するんだ！"
 	done
 
 BugCatcherKenBeatenText:
-	text "わあ つよいね！"
+	text "うひゃー！ つよいね！"
 	done
 
 BugCatcherKenAfterBattleText:
-	text "ジョウトのきには"
-	line "ポケモンがいっぱいだ！"
+	text "ジョウトの き には"
+	line "たくさん ポケモンが いるんだよ！"
 	done
 
 BeautyCassieSeenText:
-	text "なやみをわすれたい。"
-	line "しょうぶしよう！"
+	text "ポケモンしょうぶで"
+	line "かなしみを まぎらわすのよ"
+	cont "つきあってもらうわ！"
 	done
 
 BeautyCassieBeatenText:
-	text "こころがないてる……"
+	text "わたしの こころが ないてる<……>"
 	done
 
 BeautyCassieAfterBattleText:
-	text "しつれんの たびには"
-	line "ふねが いちばんだわ。"
+	text "しつれんの かなしみを いやすには"
+	line "ふなたびが いちばん だけど<……>"
 
-	para "でも こうそくせんは"
-	line "はやすぎて かなしむ"
-	cont "ヒマが ないわ。"
+	para "こうそくせんじゃ はやすぎて"
+	line "じょうちょ が ないわね"
 	done
 
 GuitaristClydeSeenText:
-	text "コガネの ラジオきょくで"
-	line "じさくの うたを"
-	cont "うたうんだ！"
+	text "コガネの ラジオきょくへ"
+	line "うたを うりこみに いくのだ！"
 	done
 
 GuitaristClydeBeatenText:
-	text "うわ！ うらがえった！"
+	text "ぎゅいいいんっ！"
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "バトルタワーで"
-	line "デビュー したかった…"
+	text "ついでに バトルタワーでも かるく"
+	line "デビュー しようと おもってたのに…"
 
-	para "クチバに もどって"
-	line "きたえなおすか……"
+	para "このまま クチバに もどって"
+	line "きたえなおしかな…"
 	done
 
 GuitaristClydeAfterBattleText:
-	text "ラジオと いえば"
-	line "こんしゅうの ラッキー"
-	cont "ナンバー なんだっけ？"
+	text "ラジオきょくと いえば"
+	line "こんしゅうの ラッキーチャンネル"
+	cont "あたりばんごうは なんばんかな<……>"
 	done
 
 FastShipBedText1:
-	text "いい ベッドだな！"
-	line "ちょっと ねよう……"
+	text "ふかふか の べッドだ！"
+	line "ゆっくり やすもう<……>"
 	done
 
 FastShipBedText2:
-	text "ああ げんきいっぱいに"
-	line "なったぞ！"
+	text "すっかり げんきに なった！"
 	done
 
 FastShipArrivedOlivineText:
-	text "こうそくせん アクアは"
-	line "アサギに つきました。"
+	text "こうそくせん アクアごうは"
+	line "アサギこうに とうちゃくしました！"
 	done
 
 FastShipArrivedVermilionText:
-	text "こうそくせん アクアは"
-	line "クチバに つきました。"
+	text "こうそくせん アクアごうは"
+	line "クチバこうに とうちゃくしました！"
 	done
 
 FastShipCabins_SW_SSW_NW_MapEvents:

@@ -76,84 +76,87 @@ Route8FruitTree:
 	fruittree FRUITTREE_ROUTE_8
 
 BikerDwayneSeenText:
-	text "カントーポケモン"
-	line "れんごうだ！"
-
-	para "ひきつぶしてやるぜ！"
+	text "オレら トレーナー グループ"
+	line "（カントー ポケモン れんごう）！"
+	cont "おまえ なんか こうだ！"
 	done
 
 BikerDwayneBeatenText:
-	text "ご ごめんなさい！"
+	text "ご ごめんなさーい！"
 	done
 
 BikerDwayneAfterBattleText:
-	text "カントーれんごうは"
-	line "ふめつだぞ！"
+	text "（カントー ポケモン れんごう）は"
+	line "えいえんに ふめつだっ！"
 	done
 
 BikerHarrisSeenText:
-	text "けいさつがちかつうろ"
-	line "ふうさしやがった！"
+	text "オレたちの なわばり"
+	line "ちかつうろを へいさ しやがった！"
+	cont "むかつくーっ！"
 	done
 
 BikerHarrisBeatenText:
-	text "ゆるしてくれ！"
+	text "ゆ ゆるして くださーい！"
 	done
 
 BikerHarrisAfterBattleText:
-	text "ジョウトのがきに"
-	line "まけるとは…"
+	text "ジョウトの ヤツに"
+	line "まけて しまった<……>！"
 	done
 
 BikerZekeSeenText:
-	text "カントーポケモン"
-	line "れんごう！さいこうだぜ！"
+	text "（カントー ポケモン れんごう）"
+	line "ヨロシクっ！"
 	done
 
 BikerZekeBeatenText:
-	text "うわっ！すみません！"
+	text "す すみませーん！"
 	done
 
 BikerZekeAfterBattleText:
-	text "これからはめいわくを"
-	line "かけないようにする…"
+	text "これからは あまり"
+	line "ひとに めいわくを"
+	cont "かけない ように します<……>ハイ"
 	done
 
 SupernerdSamSeenText:
-	text "リニアはどうやって"
-	line "はしっているんだ？"
+	text "りニアの メカニズム って"
+	line "どう なってるのかなー？"
 	done
 
 SupernerdSamBeatenText:
-	text "リニアをちょっと"
-	line "みたかっただけだよ…"
+	text "りニアを ひとめ だけでも"
+	line "みたかった <……> <……>"
 	done
 
 SupernerdSamAfterBattleText:
-	text "じしゃくの ちからは すごいな！"
+	text "じしゃくの ちからって"
+	line "すげー！"
 	done
 
 SupernerdTomSeenText:
-	text "ふん…… バッジを"
-	line "ずいぶん あつめたな。"
+	text "ほぅ… きみは ジムバッジを"
+	line "たくさん もっている ようだね"
 	done
 
 SupernerdTomBeatenText:
-	text "やっぱり つよいか……"
+	text "おもった とおりだ… つよい！"
 	done
 
 SupernerdTomAfterBattleText:
-	text "ジムバッジがあると"
-	line "しょうぶでゆうりだな"
+	text "ジムバッジを もっていると"
+	line "たいせんが ゆうりに なるんだよ"
 	done
 
 Route8LockedDoorText:
-	text "かぎがかかってる…"
+	text "カギが かかっている！"
+	line "<……>あけられない！"
 	done
 
 Route8UndergroundPathSignText:
-	text "チラシはやぶれて"
-	line "よめない…"
+	text "<……> チラシが はがされてる"
+	line "よめない <……>！"
 	done
 
 Route8_MapEvents:

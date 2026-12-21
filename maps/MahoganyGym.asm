@@ -148,184 +148,171 @@ MahoganyGymStatue:
 	jumpstd GymStatue2Script
 
 PryceText_Intro:
-	text "ポケモンは われわれと"
-	line "おなじように"
-	cont "いろいろけいけんする。"
+	text "ポケモンも ひとも"
+	line "いきていると いろいろ ある"
 
-	para "わしも これまでに"
-	line "おおくの くるしみを"
+	para "わたしも いろいろ"
+	line "つらいことを あじわった"
 
-	para "せんぱい と して"
-	line "その いみを"
-	cont "おしえて やろう。"
+	para "じんせいの せんぱい として"
+	line "それを おしえて やろう"
 
-	para "きみがうまれるまえから"
-	line "わしは ポケモンと"
-	cont "ともに あった。"
+	para "きみが うまれるまえから"
+	line "ポケモンと いっしょに いる"
+	cont "おいそれと まけたりは せん"
 
-	para "かんたんには まけんぞ"
-
-	para "ふゆの ヤナギ "
-	line "ちからを みせよう！"
+	para "ふゆの ヤナギと よばれる"
+	line "その じつりょく みせてやろうかの"
 	done
 
 PryceText_Impressed:
-	text "ほう その じつりょく"
-	line "みごと じゃ。"
+	text "うんうん"
+	line "みごとな たたかいっぷり"
 
-	para "その つよい いしなら"
-	line "きみは きっと"
+	para "その つよい きもちが あれば"
+	line "なにが あっても"
+	cont "のりこえて いけるだろうよ"
 
-	para "じんせいのどんなかべも"
-	line "のりこえられるだろう。"
-
-	para "バッジを うけとれ！"
+	para "うむ！"
+	line "この バッジを もっていきなさい"
 	done
 
 Text_ReceivedGlacierBadge:
-	text "<PLAYER>は"
-	line "アイスバッジをもらった"
+	text "<PLAYER>は ヤナギから"
+	line "アイスバッジを もらった！"
 	done
 
 PryceText_GlacierBadgeSpeech:
-	text "その バッジは"
-	line "とくこう と とくぼうを"
-	cont "たかめる ぞ。"
+	text "それを もっておると"
+	line "とくしゅのうりょくが たかくなる"
 
-	para "さらに うずしお を"
-	line "つかえるようになるぞ。"
+	para "それから"
+	line "あれくるう うずの うえを すすめる"
+	cont "うずしお なる わざも つかえる"
 
-	para "これも うけとれ…"
-	line "おくりもの じゃ！"
+	para "それから こいつは"
+	line "わしからの せんべつ だよ"
 	done
 
 PryceText_IcyWindSpeech:
-	text "その わざマシンは"
-	line "こごえるかぜ じゃ。"
+	text "そいつは こごえるかぜ"
 
-	para "ダメージと ともに"
-	line "すばやさを さげるぞ。"
+	para "ダメージを あたえつつ"
+	line "すばやさを さげる<……>"
 
-	para "ふゆの きびしさを"
-	line "あらわす わざじゃ。"
+	para "まさに ふゆの きびしさを"
+	line "かんじさせる わざ よ"
 	done
 
 PryceText_CherishYourPokemon:
-	text "こおりが とければ"
-	line "はるが くる。"
+	text "こおりと ゆきが とければ<……>"
+	line "はるに なる"
 
-	para "きみと ポケモンの"
-	line "みらいは まだまだ"
-	cont "ながい。"
-
-	para "いっしょの じかんを"
-	line "だいじに せいよ！"
+	para "きみは これから ながいじかん"
+	line "ポケモンと いっしょに いられる"
+	cont "それを たいせつ にな"
 	done
 
 BoarderRonaldSeenText:
-	text "こおりづけ に して"
-	line "なにも できないように"
-	cont "して やるぞ！"
+	text "きみの ポケモン こおらせて"
+	line "なにも できなく してやるぜ！"
 	done
 
 BoarderRonaldBeatenText:
-	text "くそっ なにも"
-	line "できねえ…"
+	text "こっちが なにも できなかったか"
 	done
 
 BoarderRonaldAfterBattleText:
-	text "こおって いても"
-	line "だせる わざが"
-	cont "ある はずだ。"
+	text "そういえば<……> こおらされても"
+	line "つかえる わざも あるらしいな"
 	done
 
 BoarderBradSeenText:
-	text "この ジムの ゆかは"
-	line "よく すべる ぞ。"
+	text "この チョウジジムは"
+	line "つるつる すべって たのしいだろ？"
 
-	para "たのしい だろ？"
-
-	para "でも あそびで"
-	line "やってるわけじゃない！"
+	para "だからって オレたち"
+	line "あそんでるわけじゃ ないぜ！"
 	done
 
 BoarderBradBeatenText:
-	text "ほんきなのが"
-	line "わかった か？"
+	text "すこしは オレたちの ほんき"
+	line "わかってくれたか？"
 	done
 
 BoarderBradAfterBattleText:
-	text "いい ジムだよな。"
-	line "ポケモンと すべるのが"
-	cont "すき なんだ！"
+	text "この ジムは いいぜ"
+	line "いつだって ポケモンと いっしょに"
+	cont "すべって いられるもんな！"
 	done
 
 BoarderDouglasSeenText:
-	text "ヤナギのひみつしってる"
+	text "おれは ヤナギさんの つよさ"
+	line "その ひみつを しっているぜ！"
 	done
 
 BoarderDouglasBeatenText:
-	text "よし おしえてやるよ"
-	line "ヤナギの ひみつをな。"
+	text "しょうがない"
+	line "ひみつを おしえて やろう"
 	done
 
 BoarderDouglasAfterBattleText:
-	text "ヤナギのつよさのひみつ"
+	text "ヤナギさんが つよい りゆう<……>"
 
-	para "まいにちたきにうたれて"
-	line "こころと からだを"
-	cont "きたえて いるのさ。"
+	para "それは まいにち"
+	line "つめたい たきに うたれて"
+	cont "みも こころも きたえてるからだ！"
 	done
 
 SkierRoxanneSeenText:
-	text "ヤナギに あうには"
-	line "すべるまえに あたまを"
-	cont "つかわないと な。"
+	text "ジムりーダーの ヤナギさんに"
+	line "あいたいなら かんがえて"
+	cont "すべる ひつようが あるわよ！"
 	done
 
 SkierRoxanneBeatenText:
-	text "すべる うでは"
-	line "まけない ぜ！"
+	text "もおー"
+	line "スキーだったら まけてないのに<……>"
 	done
 
 SkierRoxanneAfterBattleText:
-	text "せいかくにすべらないと"
-	line "この ジムでは"
-	cont "すすめない ぞ。"
+	text "きちんと すべらないと"
+	line "いきたいところへ いけないのが"
+	cont "このジムの だいごみ なのよね"
 	done
 
 SkierClarissaSeenText:
-	text "ぼくの ターンをみろ！"
+	text "みてよ！ かれいな シュプール！！"
 	done
 
 SkierClarissaBeatenText:
-	text "うわっ！ すべって"
-	line "ころんだ ぜ！"
+	text "いやん！"
+	line "びっくりして しりもち ついちゃった"
 	done
 
 SkierClarissaAfterBattleText:
-	text "じまん しなければ"
-	line "よかった な…"
+	text "ポケモンしょうぶ なのに"
+	line "スキーのうでまえ じまん しちゃった"
 	done
 
 MahoganyGymGuideText:
-	text "ヤナギは 50ねんの"
-	line "ベテラントレーナーだ。"
+	text "ヤナギさんは ポケモンと ５０ねんも"
+	line "つきあっている つわもの！"
 
-	para "こおり タイプの わざで"
-	line "あいてをこおらせるのが"
-	cont "とくい らしい。"
+	para "こおりタイプの わざで"
+	line "あいての ポケモンを"
+	cont "こおらせるのが とくい という！"
 
-	para "あつい とうしで"
-	line "とかして やれ！"
+	para "だったら こっちは"
+	line "もえる じょうねつで とかしてやれ！"
 	done
 
 MahoganyGymGuideWinText:
-	text "ヤナギも すごいが"
-	line "きみは もっとすごい！"
+	text "ヤナギさんも すごいが"
+	line "かった おまえも すごかったぞ！"
 
-	para "せだいを こえた"
-	line "あつい しょうぶだ！"
+	para "ねんれいを こえた"
+	line "あつい バトル だったぜ！"
 	done
 
 MahoganyGym_MapEvents:

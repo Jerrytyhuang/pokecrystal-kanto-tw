@@ -85,95 +85,95 @@ Route15PPUp:
 	itemball PP_UP
 
 TeacherColetteSeenText:
-	text "わすれものはない？"
+	text "わすれものは ないかしら？"
 	done
 
 TeacherColetteBeatenText:
-	text "きゃっ！"
+	text "きゃーっ！"
 	done
 
 TeacherColetteAfterBattleText:
-	text "せんせいになるまえは"
-	line "よくわすれものをしたわ。"
+	text "せんせいも こどものころ"
+	line "よく わすれもの しちゃったわ"
 	done
 
 TeacherHillarySeenText:
-	text "いいてんきのひは"
-	line "こどもたちもそとで"
-	cont "あそびたいわよね。"
+	text "おてんきの いい ひは"
+	line "きょうしつで べんきょう するより"
+	cont "こうていで うんどう したいわね！"
 	done
 
 TeacherHillaryBeatenText:
-	text "まけるつもりないのに…"
+	text "まけちゃった<……>"
 	done
 
 TeacherHillaryAfterBattleText:
-	text "べんきょうもだいじだけど"
-	line "うんどうもおなじくらいだいじ"
+	text "べんきょうは だいじ だけど"
+	line "うんどうも たいせつ なのよ！"
 	done
 
 SchoolboyKippSeenText:
-	text "まって さきにママに"
-	line "でんわしないと。"
+	text "ちょっと まって"
+	line "おかあさんに でんわ するから"
 	done
 
 SchoolboyKippBeatenText:
-	text "ごめんね ママ！"
-	line "まけちゃった！"
+	text "ごめんね おかあさん！"
+	line "ボク まけちゃった！"
 	done
 
 SchoolboyKippAfterBattleText:
-	text "ママがしんぱいするから"
-	line "よくでんわするの。"
+	text "すごく しんぱいするからね"
+	line "よく おかあさんに でんわ するよ"
 	done
 
 SchoolboyTommySeenText:
-	text "しょうぶしよう！"
-	line "まけないぞ！"
+	text "たいせん しようよ！"
+	line "ぼく まけないよ！"
 	done
 
 SchoolboyTommyBeatenText:
-	text "しゅくだいわすれた！"
+	text "じゅくの しゅくだい"
+	line "わすれてたー！"
 	done
 
 SchoolboyTommyAfterBattleText:
-	text "サヨナラ！がいこくごの"
-	line "じゅぎょうでならったんだ。"
+	text "ハウ ドゥー ユー ドゥー！"
+	line "きのう ならった ばっかり！"
 	done
 
 SchoolboyJohnnySeenText:
-	text "シオンのラジオきょくへ"
-	line "えんそくにいくんだ。"
+	text "シオン タウンの ラジオとうに"
+	line "しゃかいか けんがくに いくんだ！"
 	done
 
 SchoolboyJohnnyBeatenText:
-	text "つよすぎるよ！"
+	text "すごく つよいなあ！"
 	done
 
 SchoolboyJohnnyAfterBattleText:
-	text "あるきつかれたよ "
-	line "ちょっとやすみたい。"
+	text "あるくの つかれちゃった<……>"
+	line "やすみたいよ"
 	done
 
 SchoolboyBillySeenText:
-	text "いちばんすきなじゅぎょうは"
-	line "たいいくなんだ！"
+	text "ボクの とくい かもくは"
+	line "たいいく だよ！"
 	done
 
 SchoolboyBillyBeatenText:
-	text "うそだろ！"
-	line "どうしてまけた？"
+	text "やべーっ！"
+	line "まけたーっ！"
 	done
 
 SchoolboyBillyAfterBattleText:
-	text "がっこうでポケモンを"
-	line "おしえるならいちばんだな！"
+	text "じゅぎょうに ポケモンが あったら"
+	line "ボクが いちばん なのに！"
 	done
 
 Route15SignText:
-	text "15ばんどうろ"
-
-	para "セキチクーシオン"
+	text "ここは １５ばん どうろ"
+	line "セキチクシティ <……> シオンタウン"
 	done
 
 Route15_MapEvents:

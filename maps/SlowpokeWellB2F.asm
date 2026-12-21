@@ -31,23 +31,22 @@ SlowpokeWellB2FTMRainDance:
 	itemball TM_RAIN_DANCE
 
 SlowpokeWellB2FGymGuideText:
-	text "ヤドンが しんかする"
-	line "ところを"
-	cont "まって いるんだ。"
-	para "みて いたら"
-	line "きづいた ことがある。"
-	para "おうじゃのしるし を"
-	line "もった ヤドンは"
-	para "よく シェルダーに"
-	line "かまれる んだ。"
-	para "はい おうじゃのしるし"
-	line "ひとつ あげるよ。"
+	text "ぼくは ここで"
+	line "ヤドンが しんかする しゅんかんを"
+	cont "まっているんだよ"
+
+	para "かんさつしてて わかったのは"
+	line "おうじゃのしるしを もってる"
+	cont "ヤドンは どうしてだか"
+	cont "シェルダーに よく かみつかれる"
+
+	para "そうだ きみにも"
+	line "おうじゃのしるし わけてあげよう！"
 	done
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
-	text "ヤドンの まねをする。"
-	para "しんかする まで"
-	line "じっと まつぞ。"
+	text "ヤドンを まねして きながに"
+	line "しんかする しゅんかんを まつよ"
 	done
 
 SlowpokeWellB2F_MapEvents:

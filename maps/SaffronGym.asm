@@ -113,149 +113,147 @@ SaffronGymStatue:
 	jumpstd GymStatue2Script
 
 SabrinaIntroText:
-	text "ナツメ：くるのは"
-	line "わかっていたわ……"
+	text "ナツメ「<……> やっぱり きたわね！"
 
-	para "3ねんまえから"
-	line "よちしていたの。"
+	para "あなたが くる よかんは"
+	line "３ねんまえ から あったのよ"
 
-	para "あたしのバッジが"
-	line "ほしいのね。"
+	para "あなたの もくてきは"
+	line "ズバり わたしの もつ バッジ！"
 
-	para "たたかいはすきじゃない"
-	line "けどリーダーだから"
+	para "わたし たたかいは"
+	line "すきじゃ ないけど<……>"
+	cont "バッジを ふさわしい あいてに"
+	cont "わたすことが りーダーの つとめ"
 
-	para "つよさをしめすひとには"
-	line "バッジをわたすぎむが"
-
-	para "あるの。"
-	line "のぞむならあたしの"
-	cont "ちょうのうりょくを！"
+	para "あなたが のぞむの なら"
+	line "わたしの エスパー のうりょく"
+	cont "みせて あげるわ！"
 	done
 
 SabrinaWinLossText:
-	text "ナツメ：あなたのちから"
+	text "ナツメ「この つよさ<……>！"
+	line "よそく いじょう だわ<……>！"
+	cont "かんぜんな みらい よちは"
+	cont "できないのかも<……>"
 
-	para "よちをはるかに"
-	line "こえていたわ……"
-
-	para "みらいはすべて"
-	line "よめるわけじゃない……"
-
-	para "いいわ かちよ。"
-	line "ゴールドバッジよ。"
+	para "わかったわ わたしの"
+	line "ゴールドバッジを"
+	cont "あなたに さしあげ ましょう"
 	done
 
 ReceivedMarshBadgeText:
 	text "<PLAYER>は"
-	line "ゴールドバッジをえた！"
+	line "ゴールドバッジを もらった！"
 	done
 
 SabrinaMarshBadgeText:
-	text "ナツメ：ゴールドバッジ"
-	line "はひめられた"
-	cont "ちからをひきだすわ……"
+	text "ナツメ「その ゴールドバッジは"
+	line "あなたの せんざいてき ちからを"
+	cont "ひきだして くれる もの<……>"
 
-	para "あなたのつよさは"
-	line "よめなかったけれど"
-	cont "ひとつだけわかる。"
+	para "あなたの つよさを"
+	line "せいかくに よち できなかったけど"
+	cont "これだけは はっきり わかる<……>"
 
-	para "みんなにあいされる"
-	line "チャンピオンになるわ！"
+	para "あなたの みらいは あかるい"
+	line "すばらしい チャンピオン として"
+	cont "みんなに かんげい されるわ！"
 	done
 
 SabrinaFightDoneText:
-	text "ナツメ：ポケモンへの"
-	line "あいがちょうのうりょく"
-	cont "をこえたのね……"
+	text "ナツメ「<……>あなたの"
+	line "ポケモンへの あいじょうが"
+	cont "わたしの ちょうのうりょくに"
+	cont "まさった ようね<……>"
 
-	para "あいのちからもひとつの"
-	line "ちょうのうりょくかも…"
+	para "その あいじょうの ちからも"
+	line "ちょうのうりょくの ひとつ"
+	cont "わたし そう おもうの<……>"
 	done
 
 MediumRebeccaSeenText:
-	text "たおされたみんなの"
-	line "ちからがぼくのなかに"
-	cont "あつまっている！"
+	text "おぬしが たおしてきた"
+	line "もの たちの ちからが"
+	cont "わたしの からだに ながれこむ！"
 	done
 
 MediumRebeccaBeatenText:
-	text "つよい……"
-	line "つよすぎる……"
+	text "つよい つよすぎる！"
 	done
 
 MediumRebeccaAfterBattleText:
-	text "そのちからのみなもとは"
-	line "いったいなんなんだ？"
+	text "おぬしの ちからの みなもとは"
+	line "なんなのじゃー！"
 	done
 
 PsychicFranklinSeenText:
-	text "ちょうのうりょくとは"
-	line "こころのちからだ。"
+	text "ちょうのうりょくは"
+	line "こころの ちから！"
 	done
 
 PsychicFranklinBeatenText:
-	text "きみのこころのほうが"
-	line "ぼくよりつよい！"
+	text "こころの つよさで"
+	line "まけたーっ！"
 	done
 
 PsychicFranklinAfterBattleText:
-	text "わざだけじゃなく"
-	line "こころもつよくなった。"
+	text "わざ だけでなく"
+	line "こころも きたえられている！"
 	done
 
 MediumDorisSeenText:
-	text "フフフフ……"
-	line "ぜんぶおみとおしよ。"
+	text "ふふふ<……>"
+	line "みえる みえるぞ<……>！"
 
-	para "こころがみえるの！"
+	para "おぬしの こころのなか"
+	line "はっきりと みえるのじゃ！"
 	done
 
 MediumDorisBeatenText:
-	text "みとおしていても"
-	line "まけちゃうのね……"
+	text "てのうち わかっても"
+	line "まけは まけーっ！"
 	done
 
 MediumDorisAfterBattleText:
-	text "くやしい！まけることも"
-	line "よちしていたのに……"
+	text "しまった！"
+	line "おぬしに まけること"
+	cont "よち していたのに"
+	cont "わすれていたっ！"
 	done
 
 PsychicJaredSeenText:
-	text "となりのかくとうジムは"
-	line "むかしこのまちの"
-	cont "ジムだったのよ。"
+	text "となりの かくとう どうじょうは"
+	line "かつては この まちの"
+	cont "ジム だったのだ！"
 	done
 
 PsychicJaredBeatenText:
-	text "まるでかなわない……"
+	text "かなわぬ<……>"
 	done
 
 PsychicJaredAfterBattleText:
-	text "かくとうジムのリーダー"
-	line "カラテだいおうは"
+	text "どうじょうの しはん"
+	line "カラテ だいおうも"
 
-	para "ナツメにあっさり"
-	line "やられたのよ。"
+	para "ナツメさんに こてんぱんに"
+	line "やられたのさ！"
 	done
 
 SaffronGymGuideText:
-	text "おーす！みらいの"
+	text "おーす！"
+	line "みらいの チャンピオン！"
 
-	para "チャンピオン！"
-	line "おまえほどなら"
+	para "あんた ほどの トレーナーなら"
+	line "エスパー タイプの こうりゃくほうは"
+	cont "もちろん しってるよな！"
 
-	para "エスパータイプの"
-	line "たたかいかたなんて"
-	cont "おしえなくてもいいな？"
-
-	para "きたいしてるぜ！"
-	line "がんばれよ！"
+	para "きたい してるぜ！"
+	line "グッド ラック！"
 	done
 
 SaffronGymGuideWinText:
-	text "またすばらしい"
-	line "しょうぶだったな！"
+	text "すばらしい たたかい だったぜ！"
 	done
 
 SaffronGym_MapEvents:

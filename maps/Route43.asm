@@ -323,159 +323,140 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "ポケモンがだいすきさ！！"
+	text "ぼくは ポケモンが だいすきだ！"
 
-	para "だからあつめはじめたし"
-	line "これからもずっと"
-	cont "あつめつづけるんだ！"
+	para "だから ずっと ずーっと"
+	line "ポケモンと いっしょに いるのだ！"
 	done
 
 PokemaniacBenBeatenText:
-	text "なんてことするの！？"
+	text "なんてことを！"
 	done
 
 PokemaniacBenAfterBattleText:
-	text "ポケモンのほかに"
-	line "すきなものがあるか？"
+	text "ポケモンの ほかに すきなもの？"
 
-	para "ラジオのクルミさ。"
-	line "きっとかわいいぞ！"
+	para "<……> ラジオの クルミちゃん"
+	line "きっと かわいいよ"
 	done
 
 PokemaniacBrentSeenText:
-	text "おっ めずらしいポケモン"
-	line "もってないかい？"
+	text "おたく なにか めずらしい"
+	line "ポケモン もってない？"
 	done
 
 PokemaniacBrentBeatenText:
-	text "ああ かわいそうな"
-	line "ポケモンたち！"
+	text "ぼくの ポケモンちゃーん！"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "めずらしいポケモンを"
-	line "1ひきもっていれば"
-	cont "まんぞくなんだ。"
+	text "ぼくなら めずらしい ポケモン"
+	line "もっているだけで しあわせ だなあ"
 	done
 
 PokemaniacRonSeenText:
-	text "ねえきいてよ！"
+	text "きいてくれよ！"
 
-	para "<RIVAL>ってやつが"
-	line "ぼくのポケモンを"
-	cont "バカにしたんだ！"
+	para "<RIVAL> って やつが"
+	line "ぼくの だいじな ポケモンを"
+	cont "バカに したんだよ！"
 
-	para "くそっ！"
-	line "じまんのポケモンなのに"
+	para "ちくしょー"
+	line "ぼくの ポケモン すごいんだぞ！"
 	done
 
 PokemaniacRonBeatenText:
-	text "おれのニドキング"
-	line "いいうごきだろ！"
+	text "どう ぼくの ニドキング"
+	line "けっこう やるだろ？"
 	done
 
 PokemaniacRonAfterBattleText:
-	text "ひとそれぞれすきな"
-	line "ポケモンがちがうのは"
-	cont "あたりまえさ。"
+	text "どーゆー ポケモンが すき なんて"
+	line "ひとそれぞれで いーと おもうんだ"
 
-	para "いちばんつよいこだけを"
-	line "もっていればいいわけ"
-	cont "じゃないんだよ。"
+	para "つよーい ポケモンだけが"
+	line "ポケモンって わけじゃ ないからね"
 	done
 
 FisherMarvinSeenText:
-	text "さいきんスランプでさ。。"
+	text "さいきん スランプ なんだよな"
+	line "つかってる どうぐが わるいのか"
 
-	para "つりぐがあくいの"
-	line "かなあ。"
-
-	para "ひとしょうぶして"
-	line "きぶんてんかんしようぜ！"
+	para "まあいい きぶんを かえよう"
+	line "ポケモン しょうぶだ！"
 	done
 
 FisherMarvinBeatenText:
-	text "まけたけど"
-	line "きぶんがはれたよ。"
+	text "まけたが"
+	line "いい きぶんてんかん になったよ"
 	done
 
 FisherMarvinAfterBattleText:
-	text "はがねのルアーボール"
-	line "はつったポケモンを"
-	cont "つかまえるのにさいてきだ。"
+	text "ふむう<……> やはり つりあげた"
+	line "ポケモン つかまえるなら"
+	cont "ガンテツさんの ルアーボールだな！"
 
-	para "ハイパーボールより"
-	line "ずっときくぞ。"
+	para "ハイパーボールよりも"
+	line "だんぜん つかまえやすいわい！"
 	done
 
 CamperSpencerSeenText:
-	text "ポケモンとできること"
-	line "ってたくさんあって"
-	cont "すっごくたのしいよね！"
+	text "ポケモンと いっしょに いると"
+	line "いろんなこと できて たのしいよ！"
 	done
 
 CamperSpencerBeatenText:
-	text "まけはたのしくないよ。……"
+	text "まけると たのしくないね"
 	done
 
 CamperSpencerAfterBattleText:
-	text "いかりのみずうみで"
-	line "なんがおきたんだろう？"
-
-	para "キャンプにいく"
-	line "よていだったのに。"
+	text "いかりのみずうみで なにが あるの？"
+	line "ぼくたち キャンプする つもりだけど"
 	done
 
 PicnickerTiffanySeenText:
-	text "きみもいかりのみずうみへ"
-	line "いくのかい？"
-
-	para "そのまえにあそぼうぜ！"
+	text "きみも いかりのみずうみに いくの？"
+	line "そのまえに ちょっと あそぼうよ！"
 	done
 
 PicnickerTiffanyBeatenText:
-	text "あっ あそびすぎた！"
+	text "あそびすぎちゃった"
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "ポケモンと"
-	line "ピクニックちゅうなの。"
-
-	para "いっしょにする？"
+	text "ポケモンと いっしょに ピクニック"
+	line "きみも いっしょに どう？"
 	done
 
 PicnickerTiffanyClefairyText:
-	text "わたしのピッピって"
-	line "せかいでいちばん"
-	cont "かわいいでしょ？"
+	text "ねぇ わたしの ピッピちゃん"
+	line "すっごく かわいいでしょ？"
 	done
 
 Route43Sign1Text:
-	text "43ばんどうろ"
-
-	para "いかりのみずうみーチョウジ"
+	text "ここは ４３ばん どうろ"
+	line "いかりの みずうみ"
+	cont "<……> チョウジタウン"
 	done
 
 Route43Sign2Text:
-	text "43ばんどうろ"
-
-	para "いかりのみずうみーチョウジ"
+	text "ここは ４３ばん どうろ"
+	line "いかりの みずうみ"
+	cont "<……> チョウジタウン"
 	done
 
 Route43TrainerTipsText:
-	text "おとくなけいじばん"
+	text "おとくな けいじばん！"
 
-	para "すべてのポケモンには"
-	line "タイプによる"
-	cont "ゆうりふりがある。"
+	para "ポケモンには タイプの"
+	line "あいしょうが あります"
 
-	para "あいしょうがあくいと"
-	line "レベルがたかくても"
-	cont "まけることがあるぞ。"
+	para "レべルが たかくても それだけで"
+	line "かてる わけでは ありません"
 
-	para "どのタイプがゆうりか"
-	line "ふりかしっかり"
-	cont "おぼえておこう。"
+	para "じぶんの ポケモンの タイプは"
+	line "なにが とくいで なにが にがてか"
+	cont "はあく しておきましょう"
 	done
 
 Route43_MapEvents:

@@ -161,133 +161,135 @@ Route40_StepUp4Movement: ; unreferenced
 	step_end
 
 SwimmermSimonSeenText:
-	text "うみにはいるまえに"
-	line "かならずじゅんびたいそう"
+	text "みずに はいる まえには"
+	line "じゅんび うんどう！"
 
-	para "をしないとね。"
+	para "これは きほん だからな！"
 	done
 
 SwimmermSimonBeatenText:
-	text "わかった！ まいったよ！"
+	text "うー まいった！"
 	done
 
 SwimmermSimonAfterBattleText:
-	text "タンバシティは"
-	line "まだまだ さきだぜ。"
+	text "ここから タンバまで"
+	line "けっこう きょりが あるぞ！"
 	done
 
 SwimmermRandallSeenText:
-	text "おい わかいのに げんきだな！"
-	line "ポケモンに のらないで"
-	cont "じぶんで およげよ！"
+	text "げんきな こどもなら"
+	line "ポケモンに のらず およぎなさい！"
 	done
 
 SwimmermRandallBeatenText:
-	text "しまった まけた……"
+	text "まけちゃった"
 	done
 
 SwimmermRandallAfterBattleText:
-	text "すいえいは ぜんしんを"
-	line "きたえるから けんこうに いいぞ。"
+	text "およぐのは ぜんしんを つかうから"
+	line "けんこうに いいこと なのだ！"
 	done
 
 SwimmerfElaineSeenText:
-	text "タンバシティへ いくのかい？"
-	line "そのまえに ひとしょうぶ どうだい？"
+	text "タンバまで およぎきる つもり？"
+
+	para "そのまえに ちょっと"
+	line "ひとしょうぶ しない？"
 	done
 
 SwimmerfElaineBeatenText:
-	text "この しょうぶは まけた！"
+	text "わたしの まけね"
 	done
 
 SwimmerfElaineAfterBattleText:
-	text "およぎなら きみより"
-	line "ずっと じょうずさ。"
+	text "およぎじゃ わたしの ほうが"
+	line "うえ だと おもうんだけどな"
 	done
 
 SwimmerfPaulaSeenText:
-	text "うきわなんて いらないわ。"
-	line "うみの ポケモンに つかまって"
-	cont "およぐの！"
+	text "うきわの かわりに"
+	line "うみの ポケモンに つかまってるの"
 	done
 
 SwimmerfPaulaBeatenText:
-	text "おっと めが まわる！"
+	text "うーん"
+	line "くらくら しちゃう"
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "こうして うみに うかべば"
-	line "なみが わたしを はこんでくれるの。"
+	text "こうやって ぷかぷか うかんでると"
+	line "なみに ながされちゃうのよ"
 	done
 
 Route40Lass1Text:
-	text "ここからは みえないけど"
-	line "うみの むこうが タンバシティよ。"
+	text "ここからじゃ みえないけど"
+	line "おおきな うみを こえていくと"
+	cont "タンバって まちが あるのよ"
 	done
 
 Route40PokefanMText:
-	text "おっ！ まえに でっかい"
-	line "たてものが あるぞ！"
-	cont "なんだろう あそこ？"
+	text "む！ このさきに いくと"
+	line "なにやら でっかい たてものが！"
+	cont "なんだ なんだ？"
 	done
 
 Route40PokefanMText_Mobile:
-	text "みろよ！ しんけんな トレーナーが"
-	line "ぞくぞく はいっていくぜ。"
-	cont "なにか あったのか？"
+	text "む！ つよそうな トレーナーが"
+	line "いっぱい はいってくぞ！"
+	cont "なんだ なんだ？"
 	done
 
 Route40Lass2Text:
-	text "ふねで アサギシティへ"
-	line "かんこうに きたんだ。"
+	text "ふねで アサギに かんこうにきたの！"
 
-	para "みなとまちの ふんいきは"
-	line "とかいとは ぜんぜん ちがうな。"
+	para "とかい とは ちがった"
+	line "みなとまちって ムードが いいわねえ"
 	done
 
 Route40StandingYoungsterText:
-	text "バトルタワーには もう いったかい？"
+	text "バトルタワーは もう いった？"
 
-	para "きっと すごい トレーナーが"
-	line "たくさん あつまっているんだろうな。"
+	para "かなり つよい トレーナーが"
+	line "あつまってる らしいけど…"
 
-	para "でも バッジを そんなに もってる"
-	line "きみなら きっと やれるはずさ。"
+	para "それだけ バッジを もっているんなら"
+	line "かなり いいせん いけるんじゃない？"
 	done
 
 MeetMonicaText:
-	text "ツキコ「はじめまして。"
-	line "わたしは げつようびの ツキコ。"
+	text "ツキコ「はじめまして！"
+	line "わたし げつようびの ツキコ です"
 	done
 
 MonicaGivesGiftText:
-	text "おともだちの しるしに"
-	line "この プレゼントを あげるわ！"
+	text "おちかづきの しるしに はい これ！"
 	done
 
 MonicaGaveGiftText:
-	text "ツキコ「この どうぐは"
-	line "ひこうタイプの わざの"
-	cont "いりょくを あげるわ。"
+	text "ツキコ「それは ひこうタイプの"
+	line "こうげきりょくを あげる どうぐ"
 
-	para "とりポケモンに もたせてあげてね。"
+	para "あなたの とりポケモンに"
+	line "もたせると いいわよ！"
 	done
 
 MonicaMondayText:
-	text "ツキコ「わたしの きょうだいは"
-	line "ジョウトの かくちに いるわ。"
-	cont "さがしてみて ちょうだいね！"
+	text "ツキコ「わたしの"
+	line "おとうと や いもうと たちが"
+	cont "いろんな ばしょに いるわ"
+
+	para "さがして みてね！"
 	done
 
 MonicaNotMondayText:
 	text "ツキコ「きょうは げつようびじゃ"
-	line "ないから かなしいわ……"
+	line "ないみたいね<……>"
+	cont "ざんねんだわ"
 	done
 
 Route40SignText:
-	text "40ばんどうろ"
-
-	para "タンバ - アサギ"
+	text "ここは ４０ばん すいどう"
+	line "タンバシティ <……> アサギシティ"
 	done
 
 Route40_MapEvents:

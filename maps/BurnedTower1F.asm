@@ -210,57 +210,53 @@ BurnedTower1FEusineMovement:
 	step_end
 
 BurnedTowerRival_BeforeText:
-	text "…………"
+	text "<……> <……> <……>"
 
-	para "…ふん おまえか。"
+	para "<……> なんだ おまえ か"
 
-	para "でんせつのポケモンが"
-	line "いるときいて"
-	cont "きてみたんだ。"
+	para "ここに ねむると いわれる"
+	line "でんせつの ポケモンを"
+	cont "さがしに わざわざ きたが"
+	cont "そんな ポケモン どこにも いない！"
 
-	para "なのになんもない！"
+	para "せっかく オレが"
+	line "こんなところ まで きてやったのに"
+	cont "ふざけやがって！"
 
-	para "こんなボロいところに"
-	line "わざわざきたのに"
-	cont "むだあしだったぜ！"
-
-	para "ぜんぶおまえのせいだ！"
+	para "おまえの せいだぞ！"
 	done
 
 BurnedTowerRival_WinText:
-	text "…ふん！"
+	text "<……> ふん！"
 
-	para "よわいやつとのたたかいは"
-	line "きらいなんだ。"
-
-	para "やりがいが"
-	line "まるでないしな。"
+	para "これだから よわい やつと"
+	line "たたかうの イヤ なんだ"
+	cont "つい あそびすぎてしまう"
 	done
 
 BurnedTowerRival_AfterText1:
-	text "…まあいい。"
+	text "<……> まあ いいさ"
 
-	para "どうせであっても"
-	line "おまえにはでんせつを"
-	cont "つかまえられない。"
+	para "おまえ なんかに"
+	line "でんせつの ポケモン"
+	cont "つかまえられる わけ ないさ"
 	done
 
 BurnedTowerRival_LossText:
-	text "…ふん！"
+	text "<……> フン！"
 
-	para "よわいやつとのたたかいは"
-	line "きらいなんだ。"
-
-	para "じかんのむだだな。"
+	para "これだから よわい やつと"
+	line "たたかうの イヤ なんだ"
+	cont "じかんの むだでしか ないぜ"
 	done
 
 BurnedTowerRival_AfterText2:
-	text "ふん！"
+	text "ふん"
 
-	para "あなにおちるなんて"
-	line "バカなやつだな！"
+	para "なに あな なんかに おちてんだ"
+	line "ドジな ヤツ"
 
-	para "いいきみだぜ！"
+	para "ざまあみろ！"
 	done
 
 BurnedTowerEthan_BeforeText:
@@ -290,45 +286,40 @@ BurnedTowerEthan_AfterText:
 	done
 
 BurnedTower1FEusineIntroText:
-	text "ミナキ：ぼくは"
-	line "ミナキというものだ。"
+	text "ミナキ「わたしは スイクンという"
+	line "ポケモンを さがして たびをしている"
+	cont "ミナキというものだ"
 
-	para "スイクンという"
-	line "ポケモンをおっている"
+	para "きみは…"
 
-	para "きみは……？"
+	para "<PLAYER>というのか よろしく！"
 
-	para "<PLAYER>か！"
-	line "よろしくな！"
+	para "この やけたとうに スイクンが"
+	line "いるという はなしを きいて"
+	cont "やって きたが<……>"
 
-	para "スイクンがこの"
-	line "やけたとうにいると"
-	cont "きいてきたんだ。"
-
-	para "だがいったいどこに"
-	line "かくれているんだろう？"
+	para "いったい どこに いるのやら…"
 	done
 
 BurnedTower1FEusineText:
-	text "ミナキ：スイクンが"
-	line "このやけたとうに"
-	cont "いるときいたんだ。"
+	text "ミナキ「この やけたとうに"
+	line "スイクンが いるという はなしを"
+	cont "きいて やって きたが<……>"
 
-	para "だがいったいどこに"
-	line "かくれているんだろう？"
+	para "いったい どこに いるのやら…"
 	done
 
 BurnedTower1FMortyText:
-	text "マツバ：エンジュの"
-	line "リーダーとして"
-	cont "でんせつをけんきゅうしてる。"
+	text "マツバ「エンジュの ジムりーダーは"
+	line "でんせつのポケモンと いわれている"
 
-	para "スイクン エンテイ"
-	line "ライコウのでんせつだ。"
+	para "スイクン エンテイ ライコウに"
+	line "ついて いろいろと"
+	cont "べんきょう しなければ ならないんだ"
 
-	para "ミナキがきたので"
-	line "いっしょにこのとうを"
-	cont "しらべてるんだよ。"
+	para "ミナキくんが きているので"
+	line "いっしょに この とうを"
+	cont "しらべようと おもってね"
 	done
 
 BurnedTower1F_MapEvents:

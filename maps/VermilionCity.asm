@@ -124,127 +124,113 @@ VermilionCityHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_VERMILION_CITY_HIDDEN_FULL_HEAL
 
 VermilionCityTeacherText:
-	text "クチバみなとは"
-	line "カントーのうみのいりぐち。"
+	text "ここ クチバの みなとは"
+	line "カントーの うみの げんかんなの"
 
-	para "せかいじゅうから"
-	line "ごうかなふねが"
-	cont "よってくるんだ。"
+	para "がいこくから"
+	line "ごうかきゃくせんも きてたのよ"
 	done
 
 VermilionMachopOwnerText:
-	text "ポケモンと"
-	line "とちをならしてるんだ。"
-
-	para "でもおかねがなくて"
-	line "まだたてられない……"
+	text "ポケモンに じならし させとるが"
+	line "ビルを たてる おかねが ないのじゃ"
 	done
 
 VermilionMachopText1:
-	text "ワンリキー：グオオー！"
+	text "ワンりキー「ごおーっ ごごごー"
 	done
 
 VermilionMachopText2:
-	text "ワンリキーがほえながら"
-	line "じめんをふみならして"
-	cont "いる。"
+	text "ワンりキーは うなり ながら"
+	line "じめんを ならしてる！"
 	done
 
 VermilionCitySuperNerdText:
-	text "カントーのジムは8こ。"
+	text "カントーにも"
+	line "８つの ジムが あるんだ"
 
-	para "あのおおきいたてものが"
-	line "クチバジムだよ。"
+	para "ほら そこの おおきな たてものが"
+	line "クチバの ポケモン ジムさ！"
 	done
 
 VermilionCitySnorlaxSleepingText:
-	text "カビゴンがきもちよさ"
-	line "にいびきをかいている…"
+	text "カビゴンは きもちよさそうに"
+	line "いびきを かいている<……>"
 	done
 
 VermilionCityRadioNearSnorlaxText:
-	text "ポケギアをねている"
-	line "カビゴンにちかづけた…"
+	text "カビゴンに"
+	line "ポケギアを ちかづけた<……>"
 
-	para "……"
+	para "<……> <……> <……> <……> <……>"
+	line " <……> <……> <……> <……> <……>"
 
-	para "カビゴンがめをさました"
+	para "カビゴンが めをさました！"
 	done
 
 VermilionCityBadgeGuyTrainerText:
-	text "カントーにはつよい"
-	line "トレーナーがたくさん。"
+	text "カントーの ジムには"
+	line "つよい トレーナーが あつまってる"
 
-	para "リーダーたちは"
-	line "とくにつよいぞ。"
-
-	para "かつのは"
-	line "かんたんじゃない。"
+	para "とくに ジムりーダーは きょうてき"
+	line "かんたんには かてないと おもうよ"
 	done
 
 VermilionCityBadgeGuySomeBadgesText:
-	text "カントーのバッジは"
-	line "もうあつめはじめたか"
-	cont "い？"
+	text "カントーの ジム バッジを"
+	line "あつめはじめたんだね！"
 
-	para "ここのトレーナーは"
-	line "みんなつよいだろ？"
+	para "てごわい トレーナーが"
+	line "いっぱい いるだろう！"
 	done
 
 VermilionCityBadgeGuyMostBadgesText:
-	text "すぐにぜんぶの"
-	line "カントーのジムを"
-	cont "せいはしそうだな。"
+	text "あと ひといきで"
+	line "カントー ジムも せいは だね！"
 
-	para "8こあつめたら"
-	line "またおしえてくれよ。"
+	para "８こ ぜんぶ あつめたら"
+	line "ぼくに おしえてくれ！"
 	done
 
 VermilionCityBadgeGuyAllBadgesText:
-	text "おめでとう！"
+	text "おめでとう！ カントーの バッジを"
+	line "ぜんぶ あつめたね！"
 
-	para "カントーのバッジを"
-	line "ぜんぶあつめたんだな！"
-
-	para "どりょくをたたえて"
-	line "ごほうびをやろう！"
+	para "がんばった きみには"
+	line "これを あげよう！"
 	done
 
 VermilionCityBadgeGuyBattleEdgeText:
-	text "いろんなタイプの"
-	line "ポケモンをそだてると"
-	cont "ゆうりになるぞ。"
+	text "ともだちと たたかう ときは"
+	line "いろんな タイプを もってると"
+	cont "ゆうり だからね"
 
-	para "カントーのバッジも"
-	line "きっとやくだつさ。"
+	para "きっと カントーの バッジが"
+	line "やくにたつと おもうよ！"
 	done
 
 VermilionCitySignText:
-	text "クチバシティ"
-
-	para "ゆうやけのみえるみなと"
+	text "ここは クチバ シティ"
+	line "クチバは オレンジ ゆうやけのいろ"
 	done
 
 VermilionGymSignText:
-	text "クチバシティジム"
-	line "リーダー：マチス"
-
-	para "イナズマアメリカン！"
+	text "クチバ シティ ポケモンジム"
+	line "りーダー マチス"
+	cont "イナズマ アメりカン！"
 	done
 
 PokemonFanClubSignText:
-	text "ポケモンだいすきクラブ"
-
-	para "ポケモンずきなら"
-	line "だれでもかんげい！"
+	text "こちら ポケモン だいすき クラブ"
+	line "ポケモンずき だれでも かんげい！"
 	done
 
 VermilionCityDiglettsCaveSignText:
-	text "ディグダのあな"
+	text "ディグダの あな"
 	done
 
 VermilionCityPortSignText:
-	text "クチバこういりぐち"
+	text "クチバ みなと いりぐち"
 	done
 
 VermilionCity_MapEvents:

@@ -103,131 +103,119 @@ VermilionGymStatue:
 	jumpstd GymStatue2Script
 
 LtSurgeIntroText:
-	text "マチス「ヘイ！"
-	line "ベイビー！"
+	text "マチス「へーイ！"
+	line "プア りトル キッド！"
 
-	para "おれに いどむとは"
-	line "いい どきょうじゃ"
-	cont "ねえか！"
+	para "ミーに たたかいを いどむなんて"
+	line "ユーは みのほどしらず！"
+	cont "ミーの エレクトりック ポケモン"
+	cont "ナンバー ワン ねー！"
 
-	para "でんき ポケモンなら"
-	line "おれが ナンバー1 だ！"
+	para "せんじょうじゃ まけたこと"
+	line "アりマセーン！！"
 
-	para "せんじょうでも"
-	line "まけたこと ねえぜ！"
-
-	para "てきと おなじに"
-	line "シビれさせて やる！"
+	para "ユーも てきの ソルジャー みたく"
+	line "びりびり シビレさせてあげるよ！"
 	done
 
 LtSurgeWinLossText:
-	text "マチス「うおーー！"
-	line "つよいじゃ ねえか！"
+	text "マチス「オー ノー！"
+	line "ユー は ストロング！"
 
-	para "よし！ オレンジバッジ"
-	line "おまえの ものだ！"
+	para "オッケー！"
+	line "オレンジバッジ やるヨ！"
 	done
 
 ReceivedThunderBadgeText:
-	text "<PLAYER>は"
-	line "オレンジバッジを てにいれた！"
+	text "<PLAYER>は マチスから"
+	line "オレンジバッジを もらった！"
 	done
 
 LtSurgeThunderBadgeText:
-	text "マチス「オレンジバッジ"
-	line "は ポケモンの"
-	cont "すばやさが あがるぞ。"
+	text "マチス「オレンジバッジ もってると"
+	line "ユーの ポケモン スピード アップ！"
 
-	para "おれに かったあかしだ"
-	line "ほこりを もって"
-	cont "もってろよ！"
+	para "ミーに かった あかし ネー！"
+	line "たいせつ する グッド！"
 	done
 
 LtSurgeFightDoneText:
-	text "マチス「ヘイ ぼうず！"
-	line "がんばってる か？"
+	text "マチス「へイ！ ユー！"
+	line "がんばって ますかー？"
 
-	para "おれたちも まだまだ"
-	line "たたかい つづけるぜ！"
+	para "ミーと ポケモンも"
+	line "がんばって マース！"
 	done
 
 GentlemanGregorySeenText:
-	text "マチスに かちたい"
-	line "のか？"
-
-	para "そうは させねえぜ！"
+	text "マチス しょうさを"
+	line "たおしに きたのか！"
+	cont "そうは させないっ！"
 	done
 
 GentlemanGregoryBeatenText:
-	text "たいちょう "
-	line "すみません！"
+	text "もうしわけ ありません！"
+	line "マチス しょうさ！"
 	done
 
 GentlemanGregoryAfterBattleText:
-	text "ぐんたいに いたころ"
-	line "マチスに たすけられた"
+	text "ぐんたいに いた ころだ<……>"
+	line "わたしは マチス しょうさに"
+	cont "いのちを すくわれた<……>！"
 	done
 
 GuitaristVincentSeenText:
-	text "マチスは おれの"
-	line "でんき ポケモンの"
-	cont "ちからを みとめたんだ"
-
-	para "おれに かてると"
-	line "おもってる のか？"
+	text "でんき つかいの うでを"
+	line "マチスさんに みとめられた！"
+	cont "オレに かてるかな！？"
 	done
 
 GuitaristVincentBeatenText:
-	text "うおお しびれる"
-	line "しょうぶ だったぜ！"
+	text "ひゅー！ しびれた！"
 	done
 
 GuitaristVincentAfterBattleText:
-	text "ジムの しかけが"
-	line "うごいてたら もう"
-	cont "まるやき だったぜ…"
+	text "ジムの しかけが うごいてれば"
+	line "おまえなんか たおせたのに<……>！"
 	done
 
 JugglerHortonSeenText:
-	text "たおして やる！"
-	line "しびれさせて やるぜ！"
+	text "おまえは オレが たおす！"
+	line "かくごしろっ！"
 	done
 
 JugglerHortonBeatenText:
-	text "うわぁぁ！"
-	line "ぼろまけ だ…"
+	text "ぐはあっ！"
+	line "つよいっ！"
 	done
 
 JugglerHortonAfterBattleText:
-	text "ゆだん するなよ…"
-	line "マチスは つよいぜ。"
+	text "オレに かったからって"
+	line "あんしん するなよ<……>"
+	cont "マチス しょうさは つよいぜ<……>"
 	done
 
 VermilionGymGuideText:
-	text "みらいのチャンピオン！"
+	text "おーす！"
+	line "みらいの チャンピオン！"
+	cont "あんた ラッキーだよ！"
 
-	para "こんかいはラッキーだな"
+	para "いつも マチスは ようじんぶかく"
+	line "トラップを しかけてるけど"
+	cont "いまは さいわい こしょうちゅう！"
 
-	para "マチスはようじんぶかく"
-	line "わなを しかけてる。"
-
-	para "でも へへっ いまは"
-	line "うごいて ないぞ。"
-
-	para "そのまま マチスに"
-	line "いどめる ぞ！"
+	para "こころ おきなく"
+	line "マチスと たたかってくれ！"
 	done
 
 VermilionGymGuideWinText:
-	text "ふう！ あつい"
-	line "しょうぶ だったな！"
-
-	para "ドキドキ したぜ。"
+	text "エキサイティングな しあいだ！"
+	line "きんちょう したぜ！"
 	done
 
 VermilionGymTrashCanText:
-	text "ちがう！ ただの"
-	line "ゴミ だけだ。"
+	text "ガサゴソ<……>！"
+	line "なかは ゴミ ばっかり！"
 	done
 
 VermilionGym_MapEvents:

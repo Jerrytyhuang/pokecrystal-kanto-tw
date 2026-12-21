@@ -319,166 +319,145 @@ Route44HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_44_HIDDEN_ELIXER
 
 FisherWilton1SeenText:
-	text "あっ！ぼくのニョロモが"
-	line "にげちゃったじゃないか"
-
-	para "どうしてくれるんだ？"
+	text "ああ！ きみの せいで"
+	line "ニョロモが にげた じゃないか！"
+	cont "どうして くれるのかね！"
 	done
 
 FisherWilton1BeatenText:
-	text "まあ いいか。"
+	text "もう いいよ"
 	done
 
 FisherWiltonHugePoliwagText:
-	text "いまにげたニョロモ……"
-	line "ものすごく"
-	cont "おおきかったんだ。"
-
-	para "5メートルはあったって"
-	line "ぜったいいいれるぞ！"
+	text "にげた ニョロモ<……>"
+	line "あれは でかかった"
+	cont "５メートルくらい あったね！"
 	done
 
 FisherEdgarSeenText:
-	text "つれなくなるまで"
-	line "つりつづけるぞ。"
-
-	para "たおれるまで"
-	line "たたかいつづけるぞ。"
-
-	para "それがぼくらの"
-	line "きずななんだ。"
+	text "つって つって つりまくり"
+	line "かって かって かちまくる！"
+	cont "それが わしと ポケモンの かんけい"
 	done
 
 FisherEdgarBeatenText:
-	text "うーん……"
-	line "おかしいなあ。"
+	text "<……> んー なんだかな"
 	done
 
 FisherEdgarAfterBattleText:
-	text "これで100しょう"
-	line "101ぱいだ。"
+	text "これで １００しょう １０１ぱい"
 
-	para "しばらくやすむよ。。"
+	para "まけこし だ<……>"
+	line "しばらく しょうぶは やめよう"
 	done
 
 BirdKeeperVance1SeenText:
-	text "でんせつのとりポケモン"
-	line "をしってるか？"
+	text "でんせつの とりポケモン について"
+	line "なにか しってるかい？"
 	done
 
 BirdKeeperVance1BeatenText:
-	text "ふう！やるな！。"
+	text "ひゅー やるなあ"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "フリーザー サンダー "
-	line "ファイヤーが3びきの"
-	cont "でんせつのとりだ。。"
+	text "でんせつの とりポケモンは"
+	line "３しゅるい いて ファイヤー"
+	cont " "
+	line "サンダー フりーザー っていうんだ"
 
-	para "でもほかにも"
-	line "でんせつのとりポケモン"
-	cont "がいるらしいぞ。"
+	para "でも ほかにも でんせつの"
+	line "とりポケモン いるらしいんだよ"
 	done
 
 BirdKeeperVance2BeatenText:
-	text "どうしてきみに"
-	line "かてないんだろう？"
+	text "どうして きみには"
+	line "こう かてないんだろうなあ…"
 
-	para "そうだ これをあげる。"
-	line "まえにわたせなかった"
-	cont "プレゼントだよ。"
+	para "おっと そうだ こないだ"
+	line "あげられなかった これ あげる！"
 	done
 
 PsychicPhilSeenText:
-	text "ぜったいかつぞ！"
+	text "かつぞ！"
+	line "ぜったいに かつぞ！"
 	done
 
 PsychicPhilBeatenText:
-	text "あ……このまけかたは"
-	line "ショックだ……"
+	text "<……> がーん"
+	line "ショック おおきいよ！"
 	done
 
 PsychicPhilAfterBattleText:
-	text "かつとしんじることが"
-	line "たいせつなのよ。"
+	text "なにかを やるとき"
+	line "つよく おもうことって だいじだ！"
 	done
 
 PokemaniacZachSeenText:
-	text "めずらしいポケモンの"
-	line "ためならなんでも"
-	cont "するわよ！"
+	text "めずらしい ポケモンは"
+	line "どんなこと したって ほしいよー！"
 	done
 
 PokemaniacZachBeatenText:
-	text "あら あなたのポケモン"
-	line "ステキね。"
+	text "あー"
+	line "きみの ポケモン いいなあ！"
 	done
 
 PokemaniacZachAfterBattleText:
-	text "ふだんとちがういろの"
-	line "ポケモンってとっても"
-	cont "かちがあるのよ。"
-
-	para "え？ちがうって"
-	line "いうの？"
+	text "おなじ ポケモンでも"
+	line "いろが ちがうと かちが あがるよ！"
+	cont "えっ そんなこと ない？"
 	done
 
 CooltrainermAllenSeenText:
-	text "みればわかる きみは"
-	line "すごいトレーナーだ。"
+	text "その つらがまえ みのこなし"
+	line "なかなか できる って かんじだ！"
 
-	para "ぼくもそこそこだから"
-	line "わかるのさ。きみも"
-	cont "たつじんだね。"
+	para "ぼくも ポケモン つよいからね"
+	line "みただけで じつりょくが わかる！"
 	done
 
 CooltrainermAllenBeatenText:
-	text "ちっ！かんぜんに"
-	line "まけたよ。"
+	text "<……>！"
+	line "かんぜんに ぼくの まけだよ"
 	done
 
 CooltrainermAllenAfterBattleText:
-	text "わあ バッジいっぱい。"
-	line "さすがにつよいな。。"
+	text "そんなに バッジを もっているのか！"
+	line "どうりで つよい わけ だよ！"
 
-	para "エンジュジムのマツバは"
-	line "まだしゅぎょうしてる"
-	cont "のかなあ？"
-
-	para "むかしコテンパンに"
-	line "やられたんだ。"
+	para "そういえば エンジュジムの マツバ"
+	line "いまも しゅぎょう しているのかな"
+	cont "あいつには くるしめられたよ"
 	done
 
 CooltrainerfCybilSeenText:
-	text "つよそうだな。"
+	text "あなた つよそうね<……>"
 
-	para "すぐれたトレーナーは"
-	line "ほんのうでつよいあいて"
-	cont "をさがすものだ。"
+	para "つよい あいてを もとめるのは"
+	line "トレーナーの ほんのう よ！"
 	done
 
 CooltrainerfCybilBeatenText:
-	text "ダメだ！ぜんぜん"
-	line "たりない。"
+	text "ああ だめだめ"
 	done
 
 CooltrainerfCybilAfterBattleText:
-	text "なんどもたたかって"
-	line "つよくなるんだ。。"
+	text "いろんな たたかいを けいけんして"
+	line "みんな つよくなって いくのよ"
 
-	para "おれもいくせんをこえて"
-	line "エリートになったのさ。。"
+	para "エりートトレーナーに なるまで"
+	line "あたしも たくさん たたかったわ"
 	done
 
 Route44Sign1Text:
-	text "44ばんどうろ"
-	line "こおりのぬけみち"
+	text "ここは ４４ばん どうろ"
+	line "このさき こおりの ぬけみち"
 	done
 
 Route44Sign2Text:
-	text "44ばんどうろ"
-
-	para "チョウジ ー フスベ"
+	text "ここは ４４ばん どうろ"
+	line "チョウジタウン <……> フスべシティ"
 	done
 
 Route44_MapEvents:

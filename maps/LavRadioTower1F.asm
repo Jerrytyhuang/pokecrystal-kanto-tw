@@ -77,101 +77,99 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 
 LavRadioTower1FReceptionistText:
 	text "ようこそ！"
-	line "このフロアは じゆうに"
-	cont "ごけんがくください。"
+
+	para "１かい フロアは"
+	line "けんがく じゆう です！"
 	done
 
 LavRadioTower1FOfficerText:
-	text "すみません いまは"
-	line "1かいのみこうかいちゅうです。"
+	text "けんがくは １かい フロア だけです"
 
-	para "ジョウトのラジオとうが"
-	line "わるものにせんりょうされて"
-	cont "けいびをきょうかちゅうです。"
+	para "ジョウトの ラジオとうが"
+	line "あくにんに せんりょう されたので"
+	cont "けいびを きょうか したのです！"
 	done
 
 LavRadioTower1FSuperNerd1Text:
-	text "ここでおおくのひとが"
-	line "はたらいています。"
+	text "たくさんの ひとが"
+	line "ラジオとうで はたらいてるんだって！"
 
-	para "いいばんぐみをつくろうと"
-	line "がんばってますよ。"
+	para "おもしろい ばんぐみを つくるために"
+	line "みんな がんばってるんだね！"
 	done
 
 LavRadioTower1FGentlemanText:
-	text "ああ たいへんなことに！"
+	text "ああ エライこっちゃー！"
 
-	para "はつでんしょがとまって"
-	line "ほうそうできないんだ。"
+	para "はつでんしょが うごかないと"
+	line "ラジオほうそうも できなくなる！"
 
-	para "このままじゃわたくしの"
-	line "どりょくがみずのあわだ！"
+	para "せっかく ラジオを はじめたのに"
+	line "ほうそう できなく なったら"
+	cont "ワシゃあ はめつ じゃあー！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
-	text "あ！はつでんしょをなおした"
-	line "はつでんしょをなおした"
-	cont "<PLAY_G>だね！"
+	text "おお！"
+	line "キミが はつでんしょ じけんを"
+	cont "かいけつした <PLAY_G>か！"
 
-	para "おかげでクビにならず"
-	line "にすんだ！だいおんにんだ！"
+	para "キミの おかげで ワシゃあ"
+	line "クビに ならずに すんだわい！"
+	cont "ほんとに たすかったよっ！"
 
-	para "おれいにこれを"
-	line "うけとってくれ。"
+	para "ワシの きもちだ！"
+	line "これを うけとって くれたまえ！"
 	done
 
 LavRadioTower1FGentlemanText_GotExpnCard:
-	text "これでカントーの"
-	line "ばんぐみもきけるぞ。"
-
-	para "ガハハハハ！"
+	text "それが あれば"
+	line "あたらしい ラジオばんぐみを"
+	cont "きくことが できるように なるぞ！"
+	cont "がっはっはっはっはっはっ！"
 	done
 
 LavRadioTower1FSuperNerd2Text:
-	text "やあ！ぼくは"
-	line "おんがくディレクターさ！"
+	text "はあーい！"
+	line "ボクは おんがく ばんぐみの"
+	cont "スーパー ディレクター！"
 
-	para "おや？ポケギアで"
-	line "ばんぐみがきけないのか？"
+	para "<……>おや キミの ポケギアじゃ"
+	line "ざんねんだけど ボクの ばんぐみを"
+	cont "じゅしん できないね！"
 
-	para "かくちょうカードがあれば"
-	line "きけるようになるよ！"
+	para "グレードアップした ラジオカードを"
+	line "つければ きけるように なるよ！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
-	text "やあ！ぼくは"
-	line "おんがくディレクターさ！"
+	text "はあーい！"
+	line "ボクは おんがく ばんぐみの"
+	cont "スーパー ディレクター！"
 
-	para "ながれるすてきなおんがくは"
-	line "ぼくのたんとうなのさ！"
-
-	para "ラジオをつけて"
-	line "たのしんでね！"
+	para "うつくしい メロディを"
+	line "ながしてるのよ！"
+	cont "ヨロシクねっ！"
 	done
 
 LavRadioTower1FDirectoryText:
-	text "1かい：うけつけ"
-	line "2かい：えいぎょうぶ"
-
-	para "3かい：そうむぶ"
-	line "4かい：せいさくぶ"
-
-	para "5かい：きょくちょうしつ"
+	text "１かい <……> うけつけ"
+	line "２かい <……> えいぎょうぶ"
+	cont "３かい <……> そうむぶ"
+	cont "４かい <……> せいさくしつ"
+	cont "５かい <……> きょくちょうしつ"
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "20チャンネル：ポケモン"
-	line "のふえのやさしいおといろ"
-
-	para "ポケモンもげんきに！"
+	text "きよらかな ふえの ねいろで"
+	line "ポケモンも うきうき！"
+	cont "チャンネル ２０！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
-	text "たなにたくさんの"
-	line "シーディーとビデオがある。"
-
-	para "ここはしりょうしつ"
-	line "みたいだ。"
+	text "ポケモンの シーディーと"
+	line "ビデオが たくさん ならんでる！"
+	cont "ばんぐみの しりょう かな？"
 	done
 
 LavRadioTower1F_MapEvents:

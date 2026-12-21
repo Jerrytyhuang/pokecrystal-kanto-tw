@@ -23,19 +23,17 @@ Route7SaffronGuardScript:
 	end
 
 Route7SaffronGuardPowerPlantText:
-	text "はつでんしょのじけん"
-	line "きいたか？"
+	text "はつでんしょで じこが"
+	line "あったみたいだね"
 
-	para "ひがしにあるシオンの"
-	line "ちかくさ。"
+	para "はつでんしょは はんたいがわ"
+	line "シオンの ほうに あるよ"
 	done
 
 Route7SaffronGuardSeriousText:
-	text "けいびのしごとは"
-	line "まじめにやってるぞ。"
-
-	para "おっ！ずかんがあるな。"
-	line "よし とおっていいぞ。"
+	text "わたしは まじめな けいびいん"
+	line "それは ポケモンずかん だね！"
+	cont "とおって よしっ！"
 	done
 
 Route7SaffronGate_MapEvents:

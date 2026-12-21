@@ -171,155 +171,165 @@ MrPokemonsHouse_OakExits:
 	step_end
 
 MrPokemonIntroText1:
-	text "やあやあ！"
-	line "きみがきっと"
-	cont "<PLAY_G>だね。"
-	para "ウツギはかせから"
-	line "きいているよ。"
+	text "やあやあ"
+	line "きみが <PLAY_G> だね"
+
+	para "ウツギはかせ から"
+	line "れんらくが あって まってたんだ"
 	done
 
 MrPokemonIntroText2:
-	text "これがウツギはかせに"
-	line "しらべてほしい"
-	cont "ものなんだ。"
+	text "これが ウツギはかせに"
+	line "しらべて もらいたい もの だよ！"
 	done
 
 MrPokemonsHouse_GotEggText:
-	text "<PLAYER>は"
-	line "タマゴをもらった！"
+	text "<PLAYER>は ポケモンじいさん から"
+	line "ふしぎなタマゴを あずかった！"
 	done
 
 MrPokemonIntroText3:
-	text "そだてやをしている"
-	line "しりあいのふうふが"
-	cont "いるんだよ。"
-	para "そのタマゴは"
-	line "そのふうふにもらった。"
-	para "きになってね "
-	line "ウツギはかせに"
-	cont "てがみをかいたのさ。"
-	para "ポケモンのしんかなら"
-	line "ウツギはかせが"
-	cont "いちばんくわしいからね"
+	text "ポケモンを あずかって そだててる"
+	line "ふうふが いるんだがの"
+	cont "そこで もらった もの なんだよ"
+
+	para "もしかしたら<……> と おもって"
+	line "ウツギはかせに メールおくったんだ"
+
+	para "ポケモンしんかの けんきゅう なら"
+	line "ウツギはかせが いちばん！"
 	done
 
 MrPokemonIntroText4:
-	text "あのオーキドはかせも"
-	line "そうみとめて"
-	cont "いるんだよ。"
+	text "なにせ この オーキドはかせも"
+	line "みとめる ほど だからのう"
 	done
 
 MrPokemonIntroText5:
-	text "わたしのよそうが"
-	line "あたっていれば"
-	cont "ウツギはかせなら"
-	cont "きっとわかるはずさ。"
+	text "わしの そうぞうが あたってるか<……>"
+	line "ウツギはかせ なら わかる ハズだ！"
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
-	text "ウツギはかせのところへ"
-	line "もどるのかい？"
-	para "ポケモンをすこし"
-	line "やすませていってね。"
+	text "ウツギはかせの ところに"
+	line "もどる つもり なんだろう？"
+
+	para "すこし ポケモンを"
+	line "やすませるが よかろう！"
 	done
 
 MrPokemonText_ImDependingOnYou:
-	text "たのんだよ！"
+	text "それじゃ よろしく たのむよ！"
 	done
 
 MrPokemonText_AlwaysNewDiscoveries:
-	text "じんせいはすばらしい！"
-	line "まいにちがはっけんだ！"
+	text "よのなかは おもしろい のう！"
+	line "いろんな はっけんが あるからの！"
 	done
 
 MrPokemonsHouse_OakText1:
-	text "オーキド：ほう！"
-	line "<PLAY_G>！"
-	cont "ジョウトにきたのか！"
-	para "ふるくからのともだちの"
-	line "ポケモンじいさんに"
-	para "あいにきてな。"
-	line "ウツギのおつかいと"
-	cont "きいてまっていたよ。"
-	para "おっ！これはなんだ？"
-	line "めずらしいポケモンだ！"
-	para "みせておくれ……"
+	text "オーキド「ほっほ！"
+	line "キミが <PLAY_G> か！"
+
+	para "わしは オーキド"
+	line "ポケモン けんきゅうか じゃよ！"
+
+	para "ふるい ともだちの"
+	line "ポケモンじいさんを たずねて みたら"
+	cont "ウツギくんの ところ から"
+	cont "おつかいが くると きいて"
+	cont "まってたんじゃよ！"
+
+	para "ほほうっ！"
+	line "めずらしい ポケモンを もってるな！"
+
+	para "それに<……> <……>"
+
 	para "ふむ なるほど！"
-	para "ウツギがきみに"
-	line "ポケモンをたくした"
-	cont "わけがわかったぞ。"
-	para "わしらけんきゅうしゃに"
-	line "とってポケモンは"
-	cont "ともだちだからな。"
-	para "きみならあいじょうを"
-	line "もってそだてて"
-	cont "くれるとみたんだろう。"
-	para "……そうだ！"
-	para "<PLAY_G> "
-	line "ずかんをすこし"
-	cont "かしてくれないか。"
-	para "さいしんのかたちにして"
-	line "ジョウトのポケモンも"
-	cont "きろくできるように"
-	cont "してやろう。"
-	para "これでジョウトで"
-	line "みつけたりつかまえた"
-	cont "ポケモンがじどうで"
-	cont "きろくされるぞ！"
+
+	para "ウツギくんが ポケモンを あげて"
+	line "キミに おつかいを たのんだ りゆう"
+	cont "なっとく したよ！"
+
+	para "わしや ウツギくんの ような"
+	line "けんきゅうしゃに とって ポケモンは"
+	cont "だいじな ともだち じゃからな！"
+
+	para "キミならば ポケモンを だいじに"
+	line "そだてて くれそうだと いうことじゃ"
+
+	para "<……> そうじゃ！"
+
+	para "キミを みこんで わしからも"
+	line "ひとつ おねがい しようかの！"
+
+	para "じつはな<……>"
+
+	para "ほれ！"
+	line "この ポケモンずかん じゃ！"
+
+	para "みつけた ポケモンの データが"
+	line "じどうてきに かきこまれて"
+	cont "ぺージが ふえていく という"
+	cont "ハイテクな ずかん なのじゃよ！"
 	done
 
 MrPokemonsHouse_GetDexText:
-	text "<PLAYER>のずかんが"
-	line "バージョンアップした！"
+	text "<PLAYER>は オーキドはかせから"
+	line "ポケモンずかんを もらった！"
 	done
 
 MrPokemonsHouse_OakText2:
-	text "たくさんのポケモンに"
-	line "あってずかんを"
-	cont "かんせいさせてくれ！"
-	para "おっと ながいしたな。"
-	para "これからコガネで"
-	line "ラジオのしゅうろくが"
-	cont "あるんだった。"
-	para "<PLAY_G> "
-	line "たのんだよ！"
+	text "たくさんの ポケモンと であい"
+	line "この ずかんを"
+	cont "かんぺきに してほしいのじゃ！"
+
+	para "おっと！"
+	line "ながいを した ようじゃ！"
+
+	para "これから コガネシティへ いって"
+	line "いつもの ラジオばんぐみの"
+	cont "しゅうろくを せねば ならんのだ！"
+
+	para "それじゃ <PLAY_G>！"
+	line "よろしく たのんだぞ！"
 	done
 
 MrPokemonText_GimmeTheScale:
-	text "おっ？そのウロコは！"
-	line "それはなんだい？"
-	cont "あかいギャラドス？"
-	para "めずらしい！"
-	line "ほ ほしいなあ……"
-	para "<PLAY_G> "
-	line "わたしとこうかん"
-	cont "してくれないかい？"
-	para "オーキドはかせに"
-	line "もらったがくしゅう"
-	cont "そうちとこうかんだ。"
+	text "ん？ その ウロコは？"
+	line "なぬ！ あかい ギャラドス！？"
+
+	para "そっ それは めずらしい！"
+	line "ほ ほしいのう<……>"
+
+	para "<PLAY_G>"
+	line "わしが オーキドはかせから もらった"
+	cont "この がくしゅうそうちと"
+	cont "こうかん してくれんかね？"
 	done
 
 MrPokemonText_Disappointed:
-	text "ざんねんだ。"
-	line "とってもめずらしい"
-	cont "ものなんだけどね。"
+	text "そうか そりゃ ざんねんだ"
+	line "かなり めずらしいモノ なんだが<……>"
 	done
 
 MrPokemonsHouse_ForeignMagazinesText:
-	text "がいこくのざっしが"
-	para "ぎっしり。タイトルも"
-	line "よめないや……"
+	text "せかいじゅうの ざっしが"
+	line "いっぱい ならんでいる！"
+
+	para "<……> <……>"
+	line "タイトルが よめない<……>"
 	done
 
 MrPokemonsHouse_BrokenComputerText:
-	text "おおきなパソコンだ。"
-	line "ん……こわれている。"
+	text "おおきな コンピュータ！"
+	line "<……> こわれてる みたい"
 	done
 
 MrPokemonsHouse_StrangeCoinsText:
-	text "ふしぎなコインだらけ！"
-	para "がいこくのものかも"
-	line "しれない……"
+	text "みたことの ない コインが"
+	line "いっぱい ちらばってる！"
+	cont "どこかの くにの おかね かな？"
 	done
 
 MrPokemonsHouse_MapEvents:

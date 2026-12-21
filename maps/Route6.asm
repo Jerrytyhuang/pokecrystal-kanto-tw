@@ -37,50 +37,48 @@ Route6UndergroundPathSign:
 	jumptext Route6UndergroundPathSignText
 
 Route6PokefanMText:
-	text "はつでんしょのもんだ"
-	line "いがかたづくまで"
-	cont "つうこうどめだぞ。"
+	text "はつでんしょの じこが"
+	line "かいけつ するまで"
+	cont "つうこうきんし なんだって！"
 	done
 
 Route6UndergroundPathSignText:
-	text "ちかつうろ"
-
-	para "ハナダー"
-	line "クチバ"
+	text "ここから ちかつうろ"
+	line "ハナダシティ <……> クチバシティ"
 	done
 
 PokefanmRexSeenText:
-	text "ぼくのゴマゾウは"
-	line "せかいいちかわいい！"
+	text "だから わたしの ゴマゾウちゃんが"
+	line "せかいで １ばん かわいいん です！"
 	done
 
 PokefanmRexBeatenText:
-	text "ぼくのゴマゾウ！"
+	text "わたしの ゴマゾウちゃんがー！"
 	done
 
 PokefanmRexAfterBattleText:
-	text "みてみてゴマゾウの"
-	line "かわいさ！"
+	text "みてくださいよ この"
+	line "ゴマゾウちゃんの あまえた しぐさ！"
 
-	para "とろけそうでしょ？"
-	line "ほんとうに！"
+	para "もう かわいくて かわいくて"
+	line "クゥーって かんじに なるでしょ？"
 	done
 
 PokefanmAllanSeenText:
-	text "ぼくのヒメグマは"
-	line "せかいいちかわいい！"
+	text "だから わたしの ヒメグマちゃんが"
+	line "せかいで １ばん かわいいん です！"
 	done
 
 PokefanmAllanBeatenText:
-	text "ぼくのヒメグマ！"
+	text "わたしの ヒメグマちゃんがー！"
 	done
 
 PokefanmAllanAfterBattleText:
-	text "みてみてヒメグマの"
-	line "かわいさ！"
+	text "みてくださいよ この"
+	line "ヒメグマちゃんの あまえた しぐさ！"
 
-	para "とろけそうでしょ？"
-	line "ほんとうに！"
+	para "もう かわいくて かわいくて"
+	line "クゥーって かんじに なるでしょ？"
 	done
 
 Route6_MapEvents:

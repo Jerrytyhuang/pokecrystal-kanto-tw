@@ -267,124 +267,126 @@ Route30_MikeysRattataAttacksMovement:
 	step_end
 
 Text_UseTackle:
-	text "いけ！コラッタ！"
-	para "たいあたり！"
+	text "いけっ コラッタ！"
+
+	para "たいあたりっ！！"
 	done
 
 Text_ThisIsABigBattle:
 	text "なんだよ？"
-	line "だいじなしょうぶ"
-	cont "なんだから"
-	cont "じゃまするなよ！"
+	line "だいじな しょうぶ なんだ！"
+	cont "むこうに いっててよ！"
 	done
 
 YoungsterJoey1SeenText:
-	text "さっきまけたから"
-	line "もっとポケモン"
-	cont "あつめたいんだ。"
-	para "おっ よわそうだな！"
-	line "よし "
-	cont "しょうぶだ！"
+	text "さっき まけて くやしいから"
+	line "ポケモン さがしてるんだよ"
+
+	para "でも おまえ よわそうだな<……>"
+	line "よしっ！ しょうぶ しようぜ！"
 	done
 
 YoungsterJoey1BeatenText:
-	text "ああっ！またまけた！"
-	line "くそっ！"
+	text "ああ また まけた…！"
+	line "くやしいー！"
 	done
 
 YoungsterJoey1AfterText:
-	text "ポケモンがおおいほうが"
-	line "つよいのかな？"
-	para "いや！どうあっても"
-	line "このこといっしょに"
-	cont "がんばるぞ！"
+	text "やっぱ もっと ポケモンもってないと"
+	line "しょうぶのとき きびしいのか？"
+
+	para "…いや！ こうなったら"
+	line "オレは いじでも"
+	cont "こいつだけで つよくなってやるぜ！"
 	done
 
 YoungsterMikeySeenText:
-	text "きみも"
-	line "トレーナーだろ？"
-	para "ならしょうぶするぞ！"
+	text "おまえ ポケモントレーナーだろ？"
+	line "だったら ポケモン しょうぶ だぜ！"
 	done
 
 YoungsterMikeyBeatenText:
-	text "おかしいな。"
-	line "ずっとかってたのに。"
+	text "おかしいな？"
+	line "さっきは かったのに"
 	done
 
 YoungsterMikeyAfterText:
-	text "つよいトレーナーに"
-	line "なるのはむずかしいな。"
-	para "もっといろんなひとと"
-	line "たたかうぞ。"
+	text "ポケモンの みちは"
+	line "ながく けわしいんだなあ<……>"
+
+	para "よーし！ いろんな トレーナーと"
+	line "しょうぶして きたえてくるぜ！"
 	done
 
 BugCatcherDonSeenText:
-	text "むしはいないけど"
-	line "トレーナーを"
-	cont "みつけたぞ！"
+	text "むしポケモンの かわりに"
+	line "トレーナー はっけん！"
 	done
 
 BugCatcherDonBeatenText:
-	text "あああ！"
-	line "つよすぎる！"
+	text "あう つよいなー！"
 	done
 
 BugCatcherDonAfterText:
-	text "ポケモンつかまえてたら"
-	line "ボールが"
-	cont "なくなっちゃった。"
-	para "もっとかえばよかった…"
+	text "ポケモン つかまえてたら"
+	line "モンスターボール なくなって<……>"
+
+	para "もっと たくさん"
+	line "かっておけば よかったよ"
 	done
 
 Route30YoungsterText_DirectionsToMrPokemonsHouse:
-	text "ポケモンじいさんのいえ？"
-	line "もうすこしさきだよ。"
+	text "ポケモンじいさんの いえ？"
+	line "もうすこし さき だよ"
 	done
 
 Route30YoungsterText_EveryoneIsBattling:
-	text "みんなたのしそうに"
-	line "しょうぶしてる！"
-	cont "きみもどう？"
+	text "みんな ポケモン しょうぶを"
+	line "たのしんで いるよ！"
+	cont "よかったら きみも どう？"
 	done
 
 Route30CooltrainerFText:
-	text "ぼくはちがうよ。"
-	para "でもトレーナーと"
-	line "めがあったら"
-	cont "しょうぶなんだって。"
+	text "わたし トレーナーじゃ ないわよ"
+
+	para "でも トレーナーどうし"
+	line "しせんが あうのは"
+	cont "しょうぶしようって サイン なのよね"
 	done
 
 Route30SignText:
-	text "30ばんどうろ"
-	para "キキョウーヨシノ"
+	text "ここは ３０ばん どうろ"
+	line "キキョウシティ <……> ヨシノシティ"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "ポケモンじいさんのいえ"
-	line "このさき！"
+	text "ここを まっすぐ！"
+	line "ポケモンじいさん のいえ"
 	done
 
 MrPokemonsHouseSignText:
-	text "ポケモンじいさんのいえ"
+	text "ポケモンじいさん のいえ"
 	done
 
 Route30TrainerTipsText:
-	text "トレーナーのヒント"
-	para "ひとのポケモンは"
-	line "ぬすんではいけない！"
-	para "ボールはやせいの"
-	line "ポケモンになげよう！"
+	text "おとくな けいじばん！"
+
+	para "ひとの ポケモン"
+	line "とったら どろぼう！"
+
+	para "モンスターボールは やせいの"
+	line "ポケモンにだけ なげつけよう！"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
-	text "またまけた……"
-	line "つよいな！"
-	para "そうだ これ"
-	line "わたすのわすれてた。"
-	para "これでポケモンを"
-	line "つよくしてね！"
-	para "ぼくももっと"
-	line "つよくなるよ。"
+	text "また まけちまったか…"
+	line "おまえ ほんとーに つよいな！"
+
+	para "そうだ！"
+	line "わたすの わすれる ところだった！"
+
+	para "これで もっと つよくなれよな"
+	line "おれも もっと つよくなるからさ！"
 	done
 
 Route30_MapEvents:

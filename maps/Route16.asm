@@ -20,10 +20,8 @@ CyclingRoadSign:
 	jumptext CyclingRoadSignText
 
 CyclingRoadSignText:
-	text "サイクリングロード"
-
-	para "いっきにくだりざか"
-	line "かけぬけろ！"
+	text "さかみちを たのしもう！"
+	line "サイクりング ロード！"
 	done
 
 Route16_MapEvents:

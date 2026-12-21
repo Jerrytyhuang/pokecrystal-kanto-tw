@@ -14,14 +14,13 @@ Route31VioletGateCooltrainerFScript:
 	jumptextfaceplayer Route31VioletGateCooltrainerFText
 
 Route31VioletGateOfficerText:
-	text "やあ！"
-	line "マダツボミのとうには"
-	cont "もういったかい？"
+	text "おっ キミは"
+	line "マダツボミのとうの けんがく した？"
 	done
 
 Route31VioletGateCooltrainerFText:
-	text "とおくにきすぎた。"
-	line "うちへでんわしよう！"
+	text "ずいぶんと とおくに きちゃった！"
+	line "おうちに でんわ しようっと！"
 	done
 
 Route31VioletGate_MapEvents:

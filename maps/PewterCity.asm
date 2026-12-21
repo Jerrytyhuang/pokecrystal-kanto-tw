@@ -67,74 +67,66 @@ PewterCityFruitTree2:
 	fruittree FRUITTREE_PEWTER_CITY_2
 
 PewterCityCooltrainerFText:
-	text "ニビジムにはもう"
-	line "いったのかい？"
+	text "ニビの ジムには いった？"
 
-	para "リーダーはいわタイプの"
-	line "つかいてだよ。"
+	para "いわタイプの ポケモンを つかう"
+	line "ジムりーダーが いるわよ！"
 	done
 
 PewterCityBugCatcherText:
-	text "よるになるとピッピが"
-	line "おつきみやまであそぶんだ"
+	text "よるに なると"
+	line "おつきみやまに ピッピが"
+	cont "やってくる らしいよ"
 
-	para "でもまいばん"
-	line "でるわけじゃないよ。"
+	para "まいにちじゃ ない みたいだけど"
 	done
 
 PewterCityGrampsText:
-	text "おお ジョウトから"
-	line "とおくきたのかい？"
+	text "ほう！"
+	line "ジョウトから はるばる きたのか！"
 
-	para "なつかしいなあ。"
-	line "わしもわかいころ"
-	cont "ジョウトへいったよ。"
+	para "うむ なつかしいの"
+	line "わしも わかいころ ジョウトで"
+	cont "トレーナーしゅぎょうを してたのだ"
 
-	para "わかいころのわしを"
-	line "おもいだすよ。"
-
-	para "ほれ むかしジョウトで"
-	line "みつけたものじゃ。"
-	cont "もっていきなさい。"
+	para "きみには したしみが わくよ"
+	line "ジョウトで みつけた この はね"
+	cont "きみに おゆずりしようぞ！"
 	done
 
 PewterCityGrampsText_GotSilverWing:
-	text "しらないまちへいって"
-	line "あたらしいともだちに"
-
-	para "であうのがたびだね。"
+	text "いろんな ところへ いき"
+	line "いろんな はっけんを する"
+	cont "それが たびの だいごみ なんだ"
 	done
 
 PewterCitySignText:
-	text "ニビシティ"
-	line "いしのようにはいいろのまち"
+	text "ここは ニビ シティ"
+	line "ニビは はいいろ いしの いろ"
 	done
 
 PewterGymSignText:
-	text "ニビシティポケモンジム"
-	line "リーダー：タケシ"
-
-	para "いしのようにかたい"
-	line "トレーナー"
+	text "ニビ シティ ポケモンジム"
+	line "りーダー タケシ"
+	cont "つよくて かたい いしの おとこ"
 	done
 
 PewterMuseumSignText:
-	text "おしらせがはってある…"
+	text "<……> チラシが はって ある！"
 
-	para "ニビかがくはくぶつかん"
-	line "ただいまこうじちゅうのため"
-	cont "おやすみです……"
+	para "ニビ かがく はくぶつかんは"
+	line "かいそう こうじのため へいさちゅう"
 	done
 
 PewterCityMtMoonGiftShopSignText:
-	text "おしらせがはってある…"
+	text "<……> チラシが はって ある！"
 
-	para "おつきみやまみやげてん"
-	line "オープンしました！"
+	para "おつきみやま みやげものやが"
+	line "オープン しました！"
 	done
 
 PewterCityWelcomeSignText:
-	text "ようこそニビシティへ！"
+	text "ようこそ ニビ シティへ！"
 	done
 
 PewterCity_MapEvents:

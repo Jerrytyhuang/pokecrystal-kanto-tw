@@ -42,45 +42,46 @@ TrainerFisherArnold:
 	end
 
 SwimmermSethSeenText:
-	text "りくがみえたぞ！"
-	line "あとすこしだ！"
+	text "がんばれ！"
+	line "りくちが みえてきた！"
 	done
 
 SwimmermSethBeatenText:
-	text "ぶくぶく…"
+	text "ざっぱーん！"
 	done
 
 SwimmermSethAfterBattleText:
-	text "グレンのひやまに"
-	line "なまいきなやつがいた。"
+	text "グレン タウンの ふんかこうに"
+	line "かっこつけた ヤツ ひとり いたな"
 	done
 
 SwimmerfNikkiSeenText:
-	text "わたくしがかったら"
-	line "ひやけとめぬってね！"
+	text "あら！ あなた"
+
+	para "わたしが かったら サンオイル"
+	line "ぬって もらうわよ！"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "ひやけがしんぱいよ…"
+	text "ひやけが きに なるわ<……>"
 	done
 
 SwimmerfNikkiAfterBattleText:
-	text "ひにやけてシミに"
-	line "ならないようにしなきゃ"
+	text "シミ ソバカスが しんぱいな"
+	line "としごろ なのよ わたし"
 	done
 
 FisherArnoldSeenText:
-	text "つりにあきたから"
-	line "しょうぶしようぜ！"
+	text "つりも あきた！"
+	line "よし！ しょうぶだ！"
 	done
 
 FisherArnoldBeatenText:
-	text "かんぱいだ…"
+	text "ざんぱい だ<……>"
 	done
 
 FisherArnoldAfterBattleText:
-	text "おとなしくつりに"
-	line "もどるよ…"
+	text "おとなしく つりを してるよ<……>"
 	done
 
 Route21_MapEvents:

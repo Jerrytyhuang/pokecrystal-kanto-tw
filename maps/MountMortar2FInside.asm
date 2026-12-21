@@ -45,20 +45,21 @@ MountMortar2FInsideHiddenFullRestore:
 	hiddenitem FULL_RESTORE, EVENT_MOUNT_MORTAR_2F_INSIDE_HIDDEN_FULL_RESTORE
 
 SupernerdHughSeenText:
-	text "よお！マーカス！"
+	text "おーい！ ガクジー！"
 	done
 
 SupernerdHughBeatenText:
-	text "すまん ひとちがいだ。"
+	text "ゴメン まちがえた…"
 	done
 
 SupernerdHughAfterBattleText:
-	text "スリバチやまを"
-	line "しらべているんだが。"
+	text "すりばちやまを"
+	line "ちょうさ するために きたんだけど"
+	cont "なかまと はぐれちゃったんだよ…"
 
-	para "かいりきのヤドンを"
-	line "つれたトレーナーを"
-	cont "みなかったかい？"
+	para "かいりきを つかう"
+	line "ヤドンを つかってくる"
+	cont "トレーナーに あわなかった？"
 	done
 
 MountMortar2FInside_MapEvents:

@@ -32,32 +32,32 @@ WardensHomeBookshelf:
 	jumpstd PictureBookshelfScript
 
 WardensGranddaughterText1:
-	text "おじいちゃんはサファリ"
-	line "の えんちょう だった。"
+	text "あたしの おじいちゃんは"
+	line "サファりゾーンの えんちょうよ！"
 
-	para "とつぜん りょこうする"
-	line "と かいがいへ いった。"
+	para "<……> だったんだけど"
+	line "いま がいこくへ りょこうちゅう"
+	cont "（たびに いくぞー！） って"
+	cont "ひとりで いっちゃったわ！"
 
-	para "そのまま サファリを"
-	line "しめて しまったの。"
+	para "そのとき サファりゾーンを"
+	line "やめちゃったの！"
 	done
 
 WardensGranddaughterText2:
-	text "みんな ざんねんだった"
-	line "けど おじいちゃんは"
-	cont "がんこ だからなあ…"
+	text "サファりゾーンが なくなって"
+	line "ざんねんがってる ひとが いるけど"
+	cont "おじいちゃん ガンコ だったから！"
 	done
 
 WardenPhotoText:
-	text "えがおの おじいさんと"
-	line "まわりの ポケモンの"
-	cont "しゃしん だ。"
+	text "たくさんの ポケモンに かこまれて"
+	line "えがおの おじいさんが うつってる！"
 	done
 
 SafariZonePhotoText:
-	text "ひろい そうげんで"
-	line "めずらしい ポケモンが"
-	cont "あそぶ しゃしん だ。"
+	text "どこかの だいそうげん"
+	line "めずらしい ポケモンが うつってる！"
 	done
 
 SafariZoneWardensHome_MapEvents:

@@ -306,47 +306,52 @@ AzaleaTownPlayerLeavesKurtsHouseMovement:
 	step_end
 
 AzaleaTownRivalBeforeText:
-	text "……おまえにきく。"
-	para "ロケットだんが"
-	line "ふっかつしたってのは"
-	para "ほんとうか？"
-	line "なんだと？たおした？"
-	cont "ハッ！ウソをつくな。"
-	para "ほんきでいってるのか？"
-	line "ならおまえの"
-	cont "うでをみてやろう。"
+	text "<……> ききたいことが ある"
+
+	para "<……> ロケットだんが"
+	line "ふっかつ してるって ほんとか？"
+
+	para "なに おまえが たおした だって？"
+	line "ウソ いうなよな"
+
+	para "<……> ほんとかよ？"
+	line "じゃあ その じつりょく"
+	cont "オレに みせてみろ"
 	done
 
 AzaleaTownRivalWinText:
-	text "……フン！"
-	line "やくたたずのポケモンめ"
-	para "いいか おまえは"
-	line "おれのポケモンが"
-	cont "よわかっただけだ。"
+	text "<……> フン！"
+	line "つかえない ポケモン だぜ"
+
+	para "<……> いいか おまえが かてたのは"
+	line "オレの ポケモンが よわかったからさ"
 	done
 
 AzaleaTownRivalAfterText:
-	text "おれはよわいやつが"
-	para "だいきらいだ。"
-	line "ポケモンでも"
-	cont "トレーナーでもな。"
-	para "おれはつよくなって"
-	line "よわいやつをぜんぶ"
-	cont "けしさってやる。"
-	para "ロケットだんもそうだ。"
-	para "むれているときは"
-	line "えらそうにしているが"
-	para "ひとりになったとたん"
-	line "よわっちくなる。"
-	para "どいつもこいつも"
-	para "じゃまだ どけ！"
-	line "おまえみたいな"
-	cont "よわいやつはじゃまだ。"
+	text "<……> オレは よわい やつが"
+	line "だいっきらい なんだよ"
+
+	para "ポケモン だろうが"
+	line "トレーナー だろうが<……>"
+
+	para "そういう よわい やつら"
+	line "ぜんぶ つぶすため"
+	cont "オレは つよくなる<……>"
+
+	para "ロケットだんも おなじ"
+
+	para "ひとり ひとりは よわいくせに"
+	line "あつまって えらそうに する やつら"
+	cont "ぜったいに ゆるせない"
+
+	para "<……> おまえは じゃま するなよ"
+	line "よわい やつが うろちょろ してると"
+	cont "めざわり だからな"
 	done
 
 AzaleaTownRivalLossText:
-	text "……フン！"
-	line "やっぱりウソか。"
+	text "<……> フン！"
+	line "やっぱり さっきの ウソなんだろ"
 	done
 
 AzaleaTownEthanBeforeText:
@@ -378,121 +383,116 @@ AzaleaTownEthanAfterText:
 	done
 
 AzaleaTownRocket1Text:
-	text "なかはあぶないから"
-	line "みはってるんだ。"
-	para "しんせつなやつ"
-	line "だろう？"
+	text "なかは あぶないからな"
+	line "こうして だれも はいらないよう"
+	cont "みはっているのだよ"
+
+	para "くー おれって いいひと？"
 	done
 
 AzaleaTownRocket2Text:
-	text "おいしいシッポって"
-	line "しってるか？うまいぞ！"
-	para "いいことをおしえて"
-	line "やっただろ？"
+	text "きみ ヤドンのシッポって しってる？"
+	line "ウワサだけど おいしい らしいね"
+
+	para "こんな いいこと おしえる なんて"
+	line "くー おれって いいひと？"
 	done
 
 AzaleaTownGrampsTextBefore:
-	text "まちのヤドンたちが"
-	line "いなくなったんだ……"
-	para "シッポがどこかで"
-	line "うられているという"
-	cont "うわさがあるんだ。"
+	text "まちから ヤドンが きえた<……>"
+
+	para "どこぞでは ヤドンのシッポが"
+	line "うられているという はなし だし<……>"
 	done
 
 AzaleaTownGrampsTextAfter:
-	text "ヤドンがもどってきた。"
-	para "どこかでさぼって"
-	line "いただけなのかも"
-	cont "しれないね。"
+	text "ヤドンが もどってきたよ"
+	line "まあ のんびりやの ヤドンのことだし"
+	cont "どこかで のんびり してただけかもな"
 	done
 
 AzaleaTownTeacherText:
-	text "ガンテツにボールを"
-	line "つくってもらいに"
-	para "きたのかい？"
-	line "そういうひとがおおいよ"
+	text "あなたも ガンテツさんに"
+	line "ボールを つくってもらいに きたの？"
+	cont "おおいのよね そういう ひと"
 	done
 
 AzaleaTownYoungsterText:
-	text "ヒワダをぬけると"
-	line "ウバメのもりだ。"
-	para "でもほそいきが"
-	line "じゃましていて"
-	cont "とおれないんだ。"
-	para "すみやのおじさんの"
-	line "ポケモンがいあいぎりで"
-	cont "きってくれるよ。"
+	text "ヒワダの まちを ぬけると"
+	line "ウバメの もり"
+
+	para "でも ほそい きが じゃまして"
+	line "さきに すすめない"
+
+	para "スミしょくにんの ポケモンなら"
+	line "きを きる わざを おぼえてるけどね"
 	done
 
 AzaleaTownSlowpokeText1:
-	text "ヤドン：……"
+	text "ヤドン「<……> <……> <……>"
+
 	para "<……> <……> <……>"
 	done
 
 AzaleaTownSlowpokeText2:
-	text "<……><……>あくび？"
+	text "<……> <……> やあん？"
 	done
 
 WoosterText:
-	text "ウパー：グヨ……"
+	text "ミズウオ「<……> グギョ"
 	done
 
 AzaleaTownKurtText1:
-	text "ウバメのもりが"
-	line "さわがしいんだ！"
-	para "いったいなにが"
-	line "おこったんだろう？"
+	text "ウバメのもりが ざわめいておる！"
+	line "なにごとじゃ！"
 	done
 
 AzaleaTownKurtText2:
-	text "<PLAYER> "
-	line "ジーエスボールをかえすよ！"
+	text "<PLAYER>！"
+	line "ジーエスボールは かえす！"
 	done
 
 AzaleaTownKurtText3:
-	text "ウバメのもりが"
-	line "どうしてさわがしいのか"
-	cont "みてきてくれないか？"
+	text "ウバメのもりが ざわめいている"
+	line "げんいんを しらべてきてくれんか？"
 	done
 
 AzaleaTownSignText:
-	text "ヒワダタウン"
-	para "ひととポケモンが"
-	line "しあわせにくらす"
-	cont "まち"
+	text "ここは ヒワダ タウン"
+	line "ポケモンと ひとが"
+	cont "ともに なかよく くらす まち"
 	done
 
 KurtsHouseSignText:
-	text "ガンテツのいえ"
+	text "ここは ガンテツ のいえ"
 	done
 
 AzaleaGymSignText:
-	text "ヒワダタウン"
-	line "ポケモンジム"
-	para "リーダー：ツクシ"
-	para "あるくむしポケモン"
-	line "だいひゃっか"
+	text "ヒワダ タウン ポケモンジム"
+	line "りーダー ツクシ"
+	cont "あるく むしポケ だいひゃっか"
 	done
 
 SlowpokeWellSignText:
 	text "ヤドンのいど"
-	para "またのなをあまごいいど"
-	para "ヤドンがあくびをすると"
-	line "あめがふるという"
-	cont "いいつたえがある。"
-	para "きろくでは"
-	line "400ねんまえに"
-	cont "ヤドンのあくびで"
-	cont "ひでりがおわった。"
+	line "べつめい あめふらしの いど"
+
+	para "この ちほうでは"
+	line "ヤドンが あくびを するたびに"
+	cont "あめが ふると しんじられています"
+
+	para "じっさい ４００ねんまえの"
+	line "ひでりのとき みんなを すくったのは"
+	cont "ヤドンが あくびを したからだと"
+	cont "とうじの きろくに のこされています"
 	done
 
 CharcoalKilnSignText:
-	text "すみやきごや"
+	text "ここは スミしょくにんの こや"
 	done
 
 AzaleaTownIlexForestSignText:
-	text "ウバメのもり"
-	para "ゲートからどうぞ。"
+	text "ゲートを ぬけると ウバメのもり"
 	done
 
 AzaleaTown_MapEvents:

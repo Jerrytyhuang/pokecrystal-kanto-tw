@@ -25,13 +25,14 @@ OlivineHouseBetaBookshelf2:
 	jumpstd MagazineBookshelfScript
 
 OlivineHouseBetaTeacherText:
-	text "ポケモンがびょうきのとき"
-	line "エンジュのくすりやさんが"
-	cont "くすりをつくってくれたの。"
+	text "あたしの ポケモンが"
+	line "びょうきに なったときは"
+	cont "エンジュの クスりやさんに"
+	cont "クスりを つくって もらったの"
 	done
 
 OlivineHouseBetaRhydonText:
-	text "サイドン「グオオッ！」"
+	text "サイドン「ぐごーおお！"
 	done
 
 OlivineHouseBeta_MapEvents:

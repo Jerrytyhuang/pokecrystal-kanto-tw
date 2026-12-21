@@ -62,95 +62,87 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "グリーン：よう！"
-	line "ついにここまできたか"
+	text "グりーン「よお きたな"
 
-	para "グレンしまでは"
-	line "きのりがしなかったが"
+	para "グレンじゃ ちょっと"
+	line "ナーバスに なった けど"
+	cont "いまは むしょうに"
+	cont "たたかいたい きぶん だぜ！"
 
-	para "いまはたたかうじゅんびが"
-	line "バッチリできてるぜ！"
+	para "<……> <……> <……>"
 
-	para "……"
+	para "おまえが ジョウトのジムを"
+	line "ぜんぶ せいは したって？"
 
-	para "ジョウトのジムを"
-	line "ぜんぶせいはしたって？"
+	para "ジョウトの レべルが"
+	line "ひくいんじゃ ねえのか？"
 
-	para "ふん！ジョウトの"
-	line "ジムもたいした"
-	cont "ことないな。"
+	para "まあ いいさ"
+	line "たたかえば わかることだ"
+	cont "おまえの じつりょくが"
+	cont "ホンモノか どうかはな！"
 
-	para "あくくおもうなよ "
-
-	para "じつりょくがあるか"
-	line "しょうぶでたしかめて"
-	cont "やるぜ！"
-
-	para "かくごはいいか "
-	line "ジョウトのおうじゃよ？"
+	para "いくぜ！"
+	line "ジョウトの チャンピオン！"
 	done
 
 LeaderBlueWinText:
-	text "グリーン：なんだと？"
+	text "グりーン「バカなっ！"
 
-	para "このおれが"
-	line "まけるなんて…"
+	para "オレが こんな ヤツに"
+	line "まける なんてっ！！"
 
-	para "……"
-
-	para "ちっ しかたない…"
-	line "もってけーー"
-	cont "グリーンバッジだ。"
+	para "<……> <……> <……>"
+	line "<……> ちっ しょうがねえ"
+	cont "ほら グりーンバッジだ"
+	cont "おまえに やるよ！"
 	done
 
 Text_ReceivedEarthBadge:
-	text "<PLAYER>は"
-	line "グリーンバッジいるて！"
+	text "<PLAYER>は グりーンから"
+	line "グりーンバッジを もらった！"
 	done
 
 LeaderBlueAfterText:
-	text "グリーン：……"
+	text "グりーン「<……> <……> <……>"
 
-	para "おれのみこみちがいだ。"
-	line "たしかにうでのある"
-	cont "トレーナーだな。"
+	para "オレが まちがってたよ"
+	line "おまえは ほんもの だよ"
+	cont "つよい トレーナーだ！"
+	cont "すなおに みとめるぜ！"
 
-	para "だがいつかかならず"
-	line "おまえをたおしてやる！"
+	para "だがな！"
+	line "わすれるな！"
 
-	para "わすれるなよ！"
+	para "いつか オレが おまえを"
+	line "たおすからなっ！"
 	done
 
 LeaderBlueEpilogueText:
-	text "グリーン：いいか。"
+	text "グりーン「いいか！"
 
-	para "おれがたおすまで"
-	line "ほかのやつにまけんじゃ"
-	cont "ねえぞ！わかったな？"
+	para "オレが たおすまで"
+	line "まけるんじゃねーぞ！"
 	done
 
 ViridianGymGuideText:
-	text "ようみらいのおうじゃ！"
+	text "おーす！"
+	line "みらいの チャンピオン！"
+	cont "ちょうしは どうだい？"
+	cont "こうちょう そうだな！"
 
-	para "ちょうしはどうだ？"
-	line "ぜっこうちょうみたいだな。"
+	para "３ねんまえ チャンピオンと"
+	line "たたかった おとこが"
+	cont "この ジムの りーダーだ"
 
-	para "ここのリーダーは"
-	line "3ねんまえおうじゃと"
-	cont "げきせんをくりひろげたおとこだ"
-
-	para "てつよいあいてだぞ。"
-
-	para "ぜんりょくで"
-	line "いどんでこい！"
+	para "てごわいぜ！"
+	line "がんばれよ！"
 	done
 
 ViridianGymGuideWinText:
-	text "すごいな おまえ…"
-
-	para "なみだがでそうなほど"
-	line "あついしょうぶだったぜ。"
-	cont "かんどうしたぞ。"
+	text "さすが つよいねっ！"
+	line "オレ なみだが でてきたよ"
+	cont "かんどうてきな しょうぶ だったぜ！"
 	done
 
 ViridianGym_MapEvents:

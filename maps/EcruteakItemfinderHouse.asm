@@ -56,84 +56,75 @@ ItemFinderHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakItemfinderAdventureText:
-	text "おお ポケモンと"
-	line "ぼうけんちゅうなのかい？"
+	text "ほう！ ポケモンと いっしょに"
+	line "たんけんの たびを しているのか"
 
-	para "ぼうけんといったら"
-	line "たからさがしはかかせないよ"
-
-	para "そうおもうだろ？"
+	para "たんけんと いえば たからさがし！"
+	line "そう おもうだろ？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "よし！ぼうけんの"
-	line "だいごみをしってるな。"
+	text "おお！"
+	line "おとこの ロマンが わかってるな"
 
-	para "きにはいった！これを"
-	line "きみにあげよう。"
+	para "きにいった！"
+	line "これを もっていきな！"
 	done
 
 ItemfinderExplanationText:
-	text "よのなかにはめにみえん"
-	line "どうぐがたくさん"
-	cont "じめんにおちている。"
+	text "みえなくても あちこちに"
+	line "どうぐが おちている"
 
-	para "ダウジングマシンなら"
-	line "ちかくのじめんにどうぐが"
-	cont "あるかしらべられるぞ。"
+	para "ダウジングマシンを つかうと"
+	line "きみの ちかくに"
+	cont "どうぐが おちているか どうか"
+	cont "しらべることが できる"
 
-	para "ただせいかくなばしょまで"
-	line "おしえてはくれないから"
-	cont "じぶんでさがしてね。"
+	para "ただし どこに おちているかまでは"
+	line "わからないから じぶんで さがせよ"
 
-	para "そうそう エンジュの"
-	line "やけたとうにもどうぐが"
-	cont "あるらしいよ。"
+	para "そうだ！"
+	line "エンジュの やけた とう にも"
+	cont "たからが あるという ウワサだな"
 	done
 
 EcruteakItemfinderToEachHisOwnText:
-	text "ふむ……ひとそれぞれ"
-	line "しかたないね……"
+	text "<……> そうか"
+	line "まあ ひと それぞれだ"
 	done
 
 EcruteakHistoryBookText:
-	text "「エンジュのれきし」"
+	text "エンジュの れきし<……>"
 
-	para "よんでみるかい？"
+	para "よんでみますか？"
 	done
 
 EcruteakTwoTowersText:
-	text "むかし エンジュには"
-	line "2つのとうがあった。"
+	text "エンジュには ２つの とうが あり"
+	line "それぞれ ポケモンが"
+	cont "まいおりる ばしょ でした"
 
-	para "それぞれのとうにつよい"
-	line "とりポケモンがいた。"
+	para "ですが とうが もえていらい"
+	line "ポケモンを みかけなくなった<……>"
+	cont "そう つたえられています"
 
-	para "だがかたほうのとうが"
-	line "かじでやけてしまった"
-
-	para "それいらい 2ひきの"
-	line "ポケモンはすがたを"
-	cont "みせなくなった……"
-
-	para "つづきをよむかい？"
+	para "つづきを よみますか？"
 	done
 
 EcruteakThreeMonText:
-	text "エンジュにはまちを"
-	line "かけめぐる3ひきの"
-	cont "ポケモンもいた。"
+	text "また エンジュには"
+	line "まちの まわりを かけめぐる"
+	cont "ポケモンたちが いました"
 
-	para "みずとかみなりとほのおから"
-	line "うまれたとつたわる。"
+	para "それぞれ"
+	line "かみなり ほのお みず の"
+	cont "うまれかわり と いわれてました"
 
-	para "だがつよすぎるちからを"
-	line "おさえきれず"
-	cont "くるしんでいた。"
-
-	para "そして3ひきは"
-	line "かぜのようにとおくの"
-	cont "くさはらへはしりさった。"
+	para "ですが じぶんたちの"
+	line "つよすぎる ちからを もてあまし"
+	cont "あちこちの くさむらを"
+	cont "かぜのように かけぬけていた<……>"
+	cont "そう つたえられています"
 	done
 
 EcruteakItemfinderHouse_MapEvents:

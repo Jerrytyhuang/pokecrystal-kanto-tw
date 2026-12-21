@@ -22,36 +22,35 @@ SoulHouseGrannyScript:
 	jumptextfaceplayer SoulHouseGrannyText
 
 MrFujiText:
-	text "フジ「よくきたな。"
+	text "フジ「やあ よく きたね"
 
-	para "うむ……きみは"
-	line "ポケモンにやさしいな。"
+	para "ふむふむ<……> きみは ポケモンを"
+	line "だいじに そだてている ようじゃね"
 
-	para "ポケモンをあいするひと"
-	line "がここへきて"
-	cont "はかまいりをするんだ。"
+	para "ここは ポケモンを あいする ひとが"
+	line "あつまる ばしょ"
 
-	para "たましいに"
-	line "いのりをささげてくれ。"
+	para "どうか きみも いのって くれんか"
+	line "ポケモンたちは よろこぶじゃろう"
 	done
 
 SoulHouseTeacherText:
-	text "ここには ほかにも"
-	line "ポケモンの ぼちがある。"
+	text "ポケモンの おはかは"
+	line "これだけじゃ ないみたいよ"
 
 	para "フジろうじんしか はいれない"
-	line "へやも たくさん あるんだ。"
+	line "へやに たくさん あるらしいわ"
 	done
 
 SoulHouseLassText:
 	text "おかあさんと いっしょに"
-	line "おはかまいりに きたの……"
+	line "おはかまいりに きたの<……>"
 	done
 
 SoulHouseGrannyText:
-	text "いっしょに くらした"
-	line "ポケモンたち……"
-	cont "まごのように だいじに していたよ。"
+	text "いっしょに くらしてた"
+	line "ポケモンは"
+	cont "まご みたいな もんじゃ<……>"
 	done
 
 SoulHouse_MapEvents:

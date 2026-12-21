@@ -57,52 +57,47 @@ Route3MtMoonSquareSign:
 	jumptext Route3MtMoonSquareSignText
 
 FirebreatherOtisSeenText:
-	text "ああ！あいかわらず"
-	line "いいてんきだね。"
+	text "あー！"
+	line "きょうも いい てんきだーっ！"
 	done
 
 FirebreatherOtisBeatenText:
-	text "はれなのに"
-	line "びしょぬれだよ…"
+	text "てんきは はれ でも"
+	line "オレの こころは あめ<……>"
 	done
 
 FirebreatherOtisAfterBattleText:
-	text "あめのひは"
-	line "ひがつき"
-	cont "にくいんだ…"
+	text "あめ ふると"
+	line "ひ が つきにくいんだよね"
+	cont "ボッ！"
 	done
 
 YoungsterWarrenSeenText:
-	text "うーん…どうしよう"
-	line "わからないよ…"
+	text "うーん<……>"
+	line "どうしようかなあ<……>"
 	done
 
 YoungsterWarrenBeatenText:
-	text "まけるとおもったよ…"
+	text "やっぱり まけた<……>"
 	done
 
 YoungsterWarrenAfterBattleText:
-	text "つよそうだな。"
-
-	para "たたかうのは"
-	line "やめておくよ…"
+	text "きみ つよそうだから"
+	line "たたかうの こわかったんだ ぼく<……>"
 	done
 
 YoungsterJimmySeenText:
-	text "かぜのように"
-	line "はやくはしるぜ！"
+	text "ぼくは かぜのこ"
+	line "げんきな こ！"
 	done
 
 YoungsterJimmyBeatenText:
-	text "ふきとばされた！"
+	text "ぴゅー！"
 	done
 
 YoungsterJimmyAfterBattleText:
-	text "いちねんちゅう"
-	line "たんぱんさ。"
-
-	para "これがオレの"
-	line "ポリシーだ。"
+	text "いちねんじゅう たんパン！"
+	line "これが おいらの ポりシーさ！"
 	done
 
 FirebreatherBurtSeenText:
@@ -111,23 +106,18 @@ FirebreatherBurtSeenText:
 	done
 
 FirebreatherBurtBeatenText:
-	text "あつっ！"
+	text "アチーッ！"
 	done
 
 FirebreatherBurtAfterBattleText:
-	text "カントーいちの"
-	line "ひふきおとこ"
-	cont "それがオレだ。"
-
-	para "トレーナーでは"
-	line "いちばんじゃないけど…"
+	text "カントー いちばんの"
+	line "ひふき げいにんとは おれのこと！"
+	cont "<……>ポケモン しょうぶは まけたけど"
 	done
 
 Route3MtMoonSquareSignText:
-	text "おつきみやまひろば"
-
-	para "かいだんをのぼるだけ"
-	line "だぞ。"
+	text "おつきみやま ひろば"
+	line "<……>かいだんを のぼって すぐ！"
 	done
 
 Route3_MapEvents:

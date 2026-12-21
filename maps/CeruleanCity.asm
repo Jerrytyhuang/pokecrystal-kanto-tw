@@ -148,107 +148,102 @@ CeruleanCityHiddenBerserkGene:
 	hiddenitem BERSERK_GENE, EVENT_FOUND_BERSERK_GENE_IN_CERULEAN_CITY
 
 CeruleanCityCooltrainerMText1:
-	text "カントーのはつでんしょかい"
+	text "カントーの はつでんしょなら…"
 
-	para "ここからひがしへすすんだ"
-	line "9ばんどうろのさきだよ。"
+	para "ひがしに のびている"
+	line "９ばん どうろの さき だよ"
 
-	para "なにやらじこが"
-	line "おきたらしいよ。"
+	para "じこが あったらしい けど…"
 	done
 
 CeruleanCityCooltrainerMText2:
-	text "ポケモンぜんぶあつめて"
-	line "いるのかい？"
+	text "ほほう！"
+	line "すべての ポケモンを あつめてる？"
 
-	para "たいへんだろうけど"
-	line "たのしそうだね。"
+	para "たいへん だろうが"
+	line "やりがいも あるんだろうな"
 	done
 
 CeruleanCitySuperNerdText:
-	text "きたのみさきは"
-	line "デートのめいしょさ。"
-	cont "おんなのこににんきだよ！"
+	text "きたに ある みさきは"
+	line "おんなのこに にんきの"
+	cont "デートスポットさ！"
 	done
 
 CeruleanCitySlowbroText:
-	text "ヤドラン:ヤドーン？"
+	text "ヤドラン「やーあ？"
 	done
 
 CeruleanCityCooltrainerFText1:
-	text "ぼくとヤドランの"
-	line "コンビはさいきょうさ！"
+	text "わたしと ヤドランの コンビ"
+	line "すごいんだから！"
 	done
 
 CeruleanCityCooltrainerFText2:
-	text "ヤドラン！"
-	line "ねんりきをみせてやれ"
+	text "さあ ヤドラン"
+	line "ねんりき だすのよ！"
 	done
 
 CeruleanCityCooltrainerFText3:
-	text "……"
+	text "<……> <……> <……> <……>"
+	line " <……> <……> <……> <……>"
 	done
 
 CeruleanCityFisherText:
-	text "ハナダジムのカスミの"
-	line "だいファンなのよ！"
+	text "ハナダ ジムの カスミちゃん！"
+	line "ぼく ファンなんです！"
 	done
 
 CeruleanCityFisherRocketTipText:
-	text "あやしいひとが"
-	line "ハナダみさきのほうへ"
-	cont "あるいていったよ。"
+	text "すごく あやしい ひとが"
+	line "ハナダのみさきへ いったよ！"
 	done
 
 CeruleanCityYoungsterText1:
-	text "むかしここにどうくつがあって"
-	line "ものすごくつよい"
-	cont "ポケモンがいたんだ。"
+	text "すっごく つよい ポケモンのいる"
+	line "どうくつが あったんだよ！"
 	done
 
 CeruleanCityYoungsterText2:
-	text "あれ？"
+	text "あれ<……>？"
 
-	para "ダウジングマシンが"
-	line "はんのうしている……"
+	para "ぼくの ダウジングマシンが"
+	line "はんのう してるぞ<……>？"
 	done
 
 CeruleanCitySignText:
-	text "ハナダシティ"
-
-	para "しんぴのあおいひかりに"
-	line "つつまれたまち"
+	text "ここは ハナダ シティ"
+	line "ハナダは みずいろ しんぴのいろ"
 	done
 
 CeruleanGymSignText:
-	text "ハナダ ポケモンジム"
-	line "リーダー:カスミ"
-
-	para "おてんばにんぎょ"
+	text "ハナダ シティ ポケモンジム"
+	line "りーダー カスミ"
+	cont "おてんば にんぎょ"
 	done
 
 CeruleanBikeShopSignText:
-	text "はりがみがある……"
+	text "<……>チラシが はってある！"
 
-	para "サイクルショップは"
-	line "コガネへいてんした……"
+	para "<……>ミラクル サイクルは"
+	line "ジョウト コガネ シティへ"
+	cont "ひっこし ました<……>"
 	done
 
 CeruleanPoliceSignText:
-	text "はりがみがある……"
+	text "<……>チラシが はってある！"
 
-	para "どろぼうをなくして"
-	line "あかるくたのしいまちへ！"
-
-	para "ハナダけいさつ"
+	para "ドロボーは やめましょう"
+	line "みんな なかよく あかるい まち"
+	cont "<……> ハナダ けいさつ より"
 	done
 
 CeruleanCapeSignText:
-	text "このさき ハナダみさき"
+	text "このさき ハナダのみさき"
 	done
 
 CeruleanLockedDoorText:
-	text "かぎがかかってる……"
+	text "<……> カギが かかっている！"
 	done
 
 CeruleanCity_MapEvents:

@@ -25,44 +25,32 @@ CeladonDeptStore1FElevatorButton:
 
 CeladonDeptStore1FReceptionistText:
 	text "いらっしゃいませ！"
-	line "タマムシデパートです"
+	line "タマムシ デパートに ようこそ！"
 
-	para "フロアガイドは"
-	line "カベにはってあります"
+	para "かく フロアの あんないは"
+	line "みぎの ボードを ごらん ください"
 	done
 
 CeladonDeptStore1FGentlemanText:
-	text "このデパートは"
-	line "コガネシティのみせと"
-	cont "おなじチェーンよ。"
-
-	para "おなじじきに"
-	line "りニューアルしたの。"
+	text "しまいてんの"
+	line "コガネ ひゃっかてん に あわせて"
+	cont "この デパートも"
+	cont "かいそう した らしいよ"
 	done
 
 CeladonDeptStore1FTeacherText:
-	text "はじめてきたんだ。"
-	line "ここへね。"
-
-	para "ひろいなあ……"
-
-	para "まよいそうで"
-	line "こわいな。"
+	text "はじめて きたけど<……>"
+	line "すごく おおきくて"
+	cont "まよっちゃいそうだわ！"
 	done
 
 CeladonDeptStore1FDirectoryText:
-	text "１エフ サービス"
-
-	para "２エフ トレーナー"
-
-	para "３エフ わざマシン"
-	line " コーナー"
-
-	para "４エフ ワイズギフト"
-
-	para "５エフ ドラッグ"
-
-	para "６エフ やねうえひろば"
+	text "１かい <……> サービス·カウンター"
+	line "２かい <……> トレーナーズ·ショップ"
+	cont "３かい <……> わざマシン·ショップ"
+	cont "４かい <……> ワイズマン·ギフト"
+	cont "５かい <……> ドラッグ·ストア"
+	cont "６かい <……> いこいの ひろば"
 	done
 
 CeladonDeptStore1F_MapEvents:

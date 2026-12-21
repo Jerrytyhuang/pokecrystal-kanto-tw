@@ -21,17 +21,18 @@ CeruleanMart_CooltrainerF:
 	jumptextfaceplayer CeruleanMart_CooltrainerFText
 
 CeruleanMart_CooltrainerMText:
-	text "ハナダみさきには"
-	line "トレーナーがいっぱい。"
+	text "ハナダのみさきに いく とちゅうに"
+	line "たくさん トレーナーが いるんだ"
 
-	para "みんなうでだめしを"
-	line "したいんだろうね。"
+	para "とおりかかった トレーナーの"
+	line "じつりょくを ためしているのさ"
 	done
 
 CeruleanMart_CooltrainerFText:
-	text "このまちでやつらに"
-	line "かてるのはカスミくらい"
-	cont "だろうね。"
+	text "ハナダのみさきに いる"
+	line "トレーナーたちに かてる ひとって"
+	cont "この まちじゃ ジムりーダーの"
+	cont "カスミちゃん くらいね！"
 	done
 
 CeruleanMart_MapEvents:

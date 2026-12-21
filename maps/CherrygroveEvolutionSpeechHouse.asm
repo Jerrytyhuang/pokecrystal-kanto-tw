@@ -25,15 +25,16 @@ CherrygroveEvolutionSpeechHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 CherrygroveEvolutionSpeechHouseYoungsterText:
-	text "ポケモンはたたかって"
-	line "けいけんをつむと"
-	cont "すがたをかえるんだ。"
+	text "ポケモンって"
+	line "たたかっていると けいけん つんで"
+	cont "すがたかたちが かわっちゃうんだよ"
 	done
 
 CherrygroveEvolutionSpeechHouseLassText:
-	text "ポケモンがかえるの？"
-	para "もしほんとうなら"
-	line "びっくりしちゃうわ！"
+	text "ポケモン すがた かわっちゃうの？"
+
+	para "いきなり かわったら"
+	line "ビックり しちゃうわね！"
 	done
 
 CherrygroveEvolutionSpeechHouse_MapEvents:

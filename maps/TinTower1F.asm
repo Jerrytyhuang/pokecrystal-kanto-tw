@@ -308,163 +308,162 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "ミナキ：すばらしい！"
-	line "さいこうだ！"
+	text "ミナキ「すごい！ すごすぎる！"
 
-	para "こんなすごいしょうぶは"
-	line "はじめてみた。"
+	para "こんな すばらしい たたかいを"
+	line "みたのは はじめてだ"
+	cont "かんげきしたよ"
 
-	para "むねがアツくなる"
-	line "たたかいだったよ。"
+	para "スイクンも すごかったが"
+	line "<PLAYER>も すごかったぜ！"
 
-	para "スイクンもすごいけど"
-	line "<PLAYER> きみは"
-	cont "もっとすごい！"
+	para "ふしぎな ちからを もつ スイクンは"
+	line "にじいろの ポケモンを"
+	cont "よびよせる らしいぜ"
 
-	para "スイクンのふしぎな"
-	line "ちからがにじいろの"
-	cont "ポケモンをよぶという。"
+	para "こんかいの ことで"
+	line "いつのひか その ポケモンが"
+	cont "すがたを みせるかも しれない"
 
-	para "もしかしたら"
-	line "きょうのことで"
-	cont "あらわれるかもな。"
+	para "わたしも でんせつについて"
+	line "いろいろと しらべてみる つもりだ"
 
-	para "もっとふかくでんせつを"
-	line "しらべてみるよ。"
+	para "すばらしい たたかいを みせてくれた"
+	line "きみに かんしゃするぜ"
 
-	para "いいしょうぶを"
-	line "みせてくれてありがとう"
-
-	para "またな <PLAYER>！"
+	para "じゃあな <PLAYER>！"
 	done
 
 TinTower1FSage1Text:
-	text "でんせつによると……"
+	text "でんせつでは…"
 
-	para "ひととポケモンの"
-	line "こころがかよいあうとき"
+	para "ひとと ポケモンが こころを"
+	line "かよわせるとき"
+	cont "にじいろの ポケモンが まいおりる"
 
-	para "にじいろのポケモンが"
-	line "まいおりるという……"
+	para "というが…"
 
-	para "でんせつのポケモンが"
-	line "ぼくらひとをためして"
-	cont "いるのかな？"
+	para "でんせつの ポケモンたちが"
+	line "ひとを ためしている！"
+
+	para "という ことなのだろうか？"
 	done
 
 TinTower1FSage2Text:
-	text "かねのとうがもえたとき"
-	line "なもない3びきの"
-	cont "ポケモンがしんだ。"
+	text "かねのとうが やけたとき"
+	line "なもない ポケモンたちが ３たい"
+	cont "いきたえた らしいのです"
+	cont "かなしいことです"
 
-	para "かなしいことじゃ。"
+	para "ですが…"
 
-	para "しかし……"
+	para "そこに にじいろの ポケモン"
 
-	para "にじいろのポケモン……"
+	para "すなわち…"
 
-	para "つまり……"
+	para "ホウオウさまが そらより あらわれ"
+	line "３たいの ポケモンたちを"
+	cont "よみがえらせました"
 
-	para "ホウオウがまいおりて"
-	line "3びきのポケモンに"
-	cont "いのちをさずけた。"
+	para "それが…"
 
-	para "それが……"
+	para "スイクン エンテイ ライコウさま"
+	line "なのです"
 
-	para "スイクン エンテイ "
-
-	para "ライコウなのじゃ。"
+	para "そういう はなしを きいております"
 	done
 
 TinTower1FSage3Text:
-	text "2つのとうはひとと"
-	line "ポケモンのゆうじょうと"
-	cont "きぼうをはぐくむため"
-	cont "たてられたという。"
+	text "２つの とうは ポケモンと ひとの"
+	line "ゆうじょうと きぼうを ねがって"
+	cont "つくられた そうじゃ"
 
-	para "700ねんまえのはなし"
-	line "だがそのおもいはいまも"
-	cont "かわっておらん。"
+	para "もう ７００ねんも"
+	line "まえの ことじゃが"
+	cont "たいせつな ことじゃ"
 	done
 
 TinTower1FSage4Text1:
-	text "ホウオウがこのスズの"
-	line "とうにおりたったぞ！"
+	text "この スズのとうに ホウオウさまが"
+	line "まいおりたらしい"
 	done
 
 TinTower1FSage5Text1:
-	text "これがおまえをまもる。"
-	line "うけとれ。"
+	text "あなたのみを まもる"
+	line "これを おもちくだされ"
 	done
 
 TinTower1FSage5Text2:
-	text "さあ いけ。"
+	text "さあ すすみなさい"
 	done
 
 TinTower1FSage6Text1:
-	text "おまえはためされて"
-	line "いるのだ。"
-
-	para "まよいをすてて"
-	line "まえにすすめ。"
+	text "やはり きみは"
+	line "ためされて いるのじゃろう"
+	cont "まよいを けして すすむのじゃ"
 	done
 
 TinTower1FEusineHoOhText:
-	text "やっぱりな。"
+	text "やっぱり <PLAYER>が"
+	line "にじいろの ポケモンに あえたんだね"
 
-	para "<PLAYER>ならきっと"
-	line "にじいろのポケモンに"
-	cont "あえるとおもってたよ。"
+	para "わたしが おもいえがいた"
+	line "とおりだった"
 
-	para "すべてぼくの"
-	line "おもったとおりだ。"
+	para "わたしの けんきゅうも"
+	line "すてたもんじゃないな"
 
-	para "けんきゅうのせいかも"
-	line "なかなかだろ。"
-
-	para "これからもポケモンを"
-	line "おいかけるぞ！"
+	para "もっともっと ポケモンのことを"
+	line "べんきょうして"
+	cont "りっぱな マニアになるぜ！"
 	done
 
 TinTower1FSage4Text2:
-	text "でんせつのポケモンは"
-	line "3つのちからをあらわす"
+	text "でんせつの ポケモンたちには"
+	line "とうにおちた かみなり"
 
-	para "とうをうったいかずち。"
+	para "とうを やきつくした ほのお"
 
-	para "とうをやいたほのお。"
+	para "とうの ほのおを けした あめ"
 
-	para "ひをけしたあめ……"
+	para "この３つの ちからが"
+	line "やどっていると いわれている"
 	done
 
 TinTower1FSage5Text3:
-	text "でんせつのポケモンが"
-	line "あらわれたとき……"
+	text "でんせつの ポケモンが"
+	line "たんじょう したときのことです"
 
-	para "みたひとはみんな"
-	line "おそれおののいた。"
+	para "それを みていた ひとたちは"
+	line "かれらを おそれ"
 
-	para "さらに……"
+	para "そして<……>"
 
-	para "むだとはしらずに"
-	line "こうげきしたものもいた"
+	para "むりな こうげきを するものまで"
+	line "あらわれたそうです"
 
-	para "でんせつのポケモンは"
-	line "それをしってひとびとを"
-	cont "はなれていった。"
+	para "じぶんたちの ちからを しっていた"
+	line "でんせつの ポケモンたちは"
+
+	para "そんな ひとたちに こうげきはせず"
+	line "ひたすら かけまわったそうです"
 	done
 
 TinTower1FSage6Text2:
-	text "スイクンとホウオウは"
-	line "とくにしたしいと"
-	cont "いわれている。"
+	text "でんせつの ポケモンの なかでも"
+	line "スイクンさまは もっとも"
+	cont "ホウオウさまに ちかいそんざいと"
+	cont "いわれておるのじゃ"
 
-	para "アンノーンとも"
-	line "かんけいがあるらしい。"
+	para "そして また アンノーンという"
+	line "ポケモンとも なにか つながりが"
+	cont "あるらしいと きいておる"
 
-	para "アンノーンとスイクンは"
-	line "きっとふしぎな"
-	cont "きずなでむすばれてる。"
+	para "アンノーンという ポケモンも"
+	line "スイクンさまも ともに"
+
+	para "ちからを だしあって"
+	line "きょうりょくして おるのじゃろう"
 	done
 
 TinTower1F_MapEvents:

@@ -38,29 +38,28 @@ GoldenrodDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore4FCooltrainerMText:
-	text "オレはつよいポケモンが"
-	line "だいすきなんだ。"
-	para "タウリンをのませて"
-	line "こうげきをきたえるぜ！。"
+	text "つよい ポケモンが すきでよ"
+	line "タウりン あげまくって"
+	cont "こうげきりょく あげまくり だぜ！"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
-	text "ブロムヘキシンは"
-	line "ぼうぎょをたかめるぞ。"
+	text "ブロムへキシンでね ポケモンの "
+	line "ぼうぎょりょくが アップするの！"
 	done
 
 GoldenrodDeptStore4FGameboyKidText:
-	text "つうしんこうかんで"
-	line "しんかするポケモンもいる"
-	para "ゴーリキー ユンゲラー"
-	line "ゴースト ゴローン。"
-	cont "それくらいはしってるぜ。"
-	para "ほかにもいるらしいぞ。"
+	text "つうしんケーブルを とおることで"
+	line "しんか する ポケモンも いるよ"
+
+	para "ゴーりキー ユンゲラー ゴースト"
+	line "ゴローンの ４しゅるい だけど"
+	cont "ほかにも いるって はなし だな"
 	done
 
 GoldenrodDeptStore4FDirectoryText:
-	text "ポケモンをつよくする！"
-	para "4かい くすりうりば"
+	text "ポケモンの のうりょく アップ！"
+	line "４かい<……>メディシン ボックス"
 	done
 
 GoldenrodDeptStore4F_MapEvents:

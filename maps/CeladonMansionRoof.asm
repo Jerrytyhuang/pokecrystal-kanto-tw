@@ -13,19 +13,16 @@ CeladonMansionRoofGraffiti:
 	jumptext CeladonMansionRoofGraffitiText
 
 CeladonMansionRoofFisherText:
-	text "たかいところが"
-	line "だいすきさ！"
+	text "おれ たかいところ だいすき！"
 
-	para "おれよりたかいところ"
-	line "がすきなのは"
-	cont "けむりくらいだぜ！"
+	para "こんなに たかいところ すきなのは"
+	line "おれと けむり くらいだろうな！"
 	done
 
 CeladonMansionRoofGraffitiText:
-	text "カベにラクガキだ……"
+	text "かべに らくがきが かいてある…"
 
-	para "<PLAYER>は"
-	line "ヒゲをかきくわえた！"
+	para "<PLAYER>は ヒゲを かきたした！"
 	done
 
 CeladonMansionRoof_MapEvents:

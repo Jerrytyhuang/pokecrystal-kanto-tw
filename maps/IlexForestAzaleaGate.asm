@@ -14,15 +14,13 @@ IlexForestAzaleaGateGrannyScript:
 	jumptextfaceplayer IlexForestAzaleaGateGrannyText
 
 IlexForestAzaleaGateOfficerText:
-	text "ウバメのもりはひろい。"
-	line "きをつけてな！"
-	cont "まよわないように。"
+	text "ウバメのもりは ひろいからね"
+	line "まよわないよう きを つけてね！"
 	done
 
 IlexForestAzaleaGateGrannyText:
-	text "このもりには"
-	line "かみさまがいるんだ。"
-	para "いたずらしちゃダメだぞ"
+	text "もりには かみさまが いるという<……>"
+	line "わるさをしたら いかんぞい"
 	done
 
 IlexForestAzaleaGate_MapEvents:

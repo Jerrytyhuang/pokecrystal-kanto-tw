@@ -30,45 +30,39 @@ TrainerSailorKent:
 	end
 
 SailorKentSeenText:
-	text "ミカンさんここの"
-	line "ポケモンしんぱいしてる。"
-
-	para "さいきんはわらうことも"
-	line "なくなっちゃった。"
+	text "ミカンちゃん<……>"
+	line "ポケモンが しんぱい なんだろな"
+	cont "クスり とも わらわないんだ"
 	done
 
 SailorKentBeatenText:
-	text "わたくしもわらえないよ…"
+	text "おれも わらえない<……>"
 	done
 
 SailorKentAfterBattleText:
-	text "びょうきといえば "
-	line "タンバシティに"
-	cont "いいやっきょくがあるらしい"
+	text "くすり<……>"
+	line "そうだ！ タンバには うでのいい"
+	cont "くすりやが いるって はなしだ！"
 	done
 
 LassConnie1SeenText:
-	text "ミカンはこのまちの"
-	line "ジムリーダーだ。"
+	text "ミカンちゃん"
+	line "このまちの ジムりーダーなのに<……>"
 
-	para "ジムへつれもどしに"
-	line "きたんだよ。"
-
-	para "じゃまはさせないぜ！"
+	para "あたし つれもどす つもりなの"
+	line "だれにも じゃまは させないわよ！"
 	done
 
 LassConnie1BeatenText:
-	text "うわっ！ポケモンが！"
+	text "ああ わたしの ポケモン！"
 	done
 
 LassConnie1AfterBattleText:
-	text "たしかにじぶんのこが"
-	line "びょうきになったら"
-	cont "だれでもしんぱいするな。"
+	text "そうね だれだって ポケモン"
+	line "きずついたら しんぱい するわよね"
 
-	para "ミカンがジムに"
-	line "もどれるよう"
-	cont "いのっておくよ。"
+	para "ミカンちゃんが ジムに もどれるよう"
+	line "わたし おいのり するわ"
 	done
 
 OlivineLighthouse4F_MapEvents:

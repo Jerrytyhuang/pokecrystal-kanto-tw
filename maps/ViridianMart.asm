@@ -97,15 +97,15 @@ ViridianMartClerkPleaseDeliverText:
 	done
 
 ViridianMartLassText:
-	text "ここの ジムリーダーは"
-	line "すごく つよいぞ。"
+	text "この まちの ジムりーダー"
+	line "すごく クールで かっこいいのよ！"
 	done
 
 ViridianMartCooltrainerMText:
-	text "グレンじまに"
+	text "グレン タウンには いった？"
 
-	para "みなみの とおい"
-	line "しまに あるんだ。"
+	para "ここから ずっと みなみの"
+	line "しまが グレン なんだよ！"
 	done
 
 ViridianMart_MapEvents:

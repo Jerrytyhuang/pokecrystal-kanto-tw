@@ -148,170 +148,176 @@ AzaleaGymStatue:
 	jumpstd GymStatue2Script
 
 BugsyText_INeverLose:
-	text "ぼくはツクシ！"
-	line "むしポケモンなら"
-	cont "まけないよ。"
-	para "けんきゅうして"
-	line "むしポケモンの"
-	cont "けんいになるんだ！"
-	para "けんきゅうの"
-	line "せいかをみせるよ。"
+	text "ぼく ツクシ！"
+	line "むしポケモンの ことなら"
+	cont "だれにも まけないよ！"
+
+	para "なんたって しょうらいは"
+	line "むしポケモン けんきゅうで"
+	cont "えらい はかせに なるんだから！"
+
+	para "というわけで ぼくの"
+	line "けんきゅうの せいか みせてあげるよ"
 	done
 
 BugsyText_ResearchIncomplete:
-	text "わあ すごい！"
-	line "ポケモンはかせだね！"
-	para "ぼくのけんきゅうも"
-	line "まだとちゅうだった。"
-	para "わかった まけだ。"
-	line "これをうけとって。"
+	text "うわ すごい！"
+	line "きみ ポケモンに くわしいんだね！"
+
+	para "あーあ"
+	line "ぼくの けんきゅうも まだまだだ！"
+
+	para "うん！ わかったよ"
+	line "この バッジを もっていってよ！"
 	done
 
 Text_ReceivedHiveBadge:
-	text "<PLAYER>は"
-	line "インセクトバッジいるて"
+	text "<PLAYER>は ツクシから"
+	line "インセクトバッジを もらった！"
 	done
 
 BugsyText_HiveBadgeSpeech:
 	text "インセクトバッジの"
-	line "こうかをしってる？"
-	para "レベル３０いかの"
-	line "ポケモンが"
-	para "こうかんしたものも"
-	line "いうことをきくよ。"
-	para "いあいぎりを"
-	line "せんとうのそとでも"
-	cont "つかえるようになるよ。"
-	para "ほら これも"
-	line "あげるよ。"
+	line "こうかは しってる？"
+
+	para "インセクトバッジをね つけてると"
+	line "ひとから もらった ポケモンでも"
+	cont "レべル ３０までの ポケモンが"
+	cont "すなおに なるよ！"
+
+	para "あとね いあいぎりを おぼえた"
+	line "ポケモンは たたかっていないときでも"
+	cont "その わざを つかえるんだよ！"
+
+	para "それと これを もっていって！"
 	done
 
 BugsyText_FuryCutterSpeech:
-	text "わざマシン49は"
-	line "れんぞくぎりだよ。"
-	para "はずさなければ"
-	line "まいターンいりょくが"
-	cont "あがっていくんだ。"
-	para "たたかいがながびくほど"
-	line "つよくなるよ。"
-	para "すごいでしょ？"
-	line "ぼくがみつけたんだ！"
+	text "わざマシン４９の なかみは"
+	line "れんぞくぎり だよ！"
+
+	para "こうげきが はずれない かぎり"
+	line "いりょくが どんどん あがる！"
+
+	para "たたかいが ながく なるほど"
+	line "ゆうりに なるんだ！"
+
+	para "どう すごい でしょ！？"
+	line "ぼくの はっけん なんだよ"
 	done
 
 BugsyText_BugMonsAreDeep:
-	text "むしポケモンは"
-	line "おくふかくて まだ"
-	cont "なぞがいっぱいさ。"
-	para "すきなポケモンを"
-	line "よくけんきゅうしてね。"
+	text "むしポケモンは おくが ふかいんだ"
+	line "まだまだ けんきゅう することが"
+	cont "いっぱい あるんだよ"
+
+	para "きみも すきな ポケモン"
+	line "てっていてきに しらべたら どう？"
 	done
 
 BugCatcherBennySeenText:
-	text "むしポケモンは"
-	line "はやくしんかするから"
-	para "つよくなるのも"
-	line "すごくはやいよ。"
+	text "むしポケモンは しんかが はやい！"
+	line "わかる？ それだけ"
+	cont "はやく つよくなるって ことだよ！"
 	done
 
 BugCatcherBennyBeatenText:
-	text "しんかだけじゃ"
-	line "たりないのか！"
+	text "しんか させただけじゃ だめかあ"
 	done
 
 BugCatcherBennyAfterBattleText:
-	text "しんかすれば"
-	line "ポケモンはつよくなる。"
-	cont "ほんとうだよ！"
+	text "ポケモンが しんか すると"
+	line "パワーアップ するのは ほんとだよ！"
 	done
 
 BugCatcherAlSeenText:
-	text "むしポケモンは"
-	line "カッコよくてつよい！"
-	para "しょうめいしてみせる！"
+	text "かっこよくて つよい"
+	line "むしポケモンの みりょく"
+	cont "おしえてやるぜ！"
 	done
 
 BugCatcherAlBeatenText:
-	text "きみのつよさが"
-	line "しょうめいされたね…"
+	text "きみの つよさを おしえられたぜ！"
 	done
 
 BugCatcherAlAfterBattleText:
-	text "むしポケモンは"
-	line "カッコいいのに"
-	cont "おんなのこにはふにんきさ。"
-	para "なんでかなあ…"
+	text "こんなに かっこいいのに"
+	line "むしポケモン きらいって いう"
+	cont "おんなのこ けっこう いるんだよ"
+	cont "どうしてだか わかんないや"
 	done
 
 BugCatcherJoshSeenText:
-	text "ヤドンをたすけたのは"
-	line "きみ？わあ "
-	cont "すごいんだね！"
-	para "でもぼくの"
-	line "ポケモンもつよいよ！"
+	text "ヤドンを たすけたんだって？"
+	line "なかなか やるな"
+
+	para "でも おれの ポケモンも"
+	line "そだってるから かなり つよいぜ！"
 	done
 
 BugCatcherJoshBeatenText:
-	text "うううっ！"
+	text "ぐぐぐ<……>"
 	done
 
 BugCatcherJoshAfterBattleText:
-	text "もっといいわざを"
-	line "おぼえさせないと…"
+	text "もっと つよい わざを"
+	line "おしえないと かてないのかなあ"
 	done
 
 TwinsAmyandmay1SeenText:
-	text "アヤ：やあ！"
-	line "リーダーにいどむの？"
-	cont "だめだよ！"
+	text "クミ「えー りーダーに"
+	line "ちょうせん ですかー？"
+	cont "そんなの むりむり ですー"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "アヤとミチ："
-	line "ふたりともまけちゃった"
+	text "クミとルミ「あらあら ですー"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "アヤ：ほんとに"
-	line "つよいんだね！"
+	text "クミ「すごいですー つよいですー"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "ミチ：リーダーに？"
-	line "さきにわたくしたちをたおして！"
+	text "ルミ「えー りーダーに"
+	line "ちょうせん ですかー？"
+	cont "じゃあ さっそく たたかうですー"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "アヤとミチ："
-	line "ふたりともまけちゃった"
+	text "クミとルミ「あらあら ですー"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "ミチ：わたくしたちの"
-	line "むしポケモンが！"
-	cont "ざんねんだわ。"
+	text "ルミ「むしポケモンさん まけちゃった"
+	line "ざんねん ですー"
 	done
 
 AzaleaGymGuideText:
-	text "よう ちょうせんしゃ！"
-	para "ツクシはわかいが"
-	line "むしポケモンの"
-	cont "ちしきはほんものだぜ。"
-	para "オレのじょげんなしじゃ"
-	line "くせんするかもな。"
-	para "そうだな…"
-	line "むしはほのおによわいぞ。"
-	para "ひこうタイプのわざも"
-	line "こうかばつぐんだぜ。"
+	text "オッス"
+	line "チャレンジャー！"
+
+	para "ツクシは まだ おさないけれど"
+	line "むしポケモンの ちしき なら"
+	cont "おとなにだって まけてない！"
+
+	para "アドバイスが ないと つらいだろ？"
+	line "よーし まかせとけ！"
+
+	para "そうだな！"
+	line "むしポケモンは ほのおが きらいだ！"
+
+	para "あと ひこうタイプの わざも"
+	line "こうか ばつぐん だな！"
 	done
 
 AzaleaGymGuideWinText:
-	text "いいたたかいだった！"
-	line "わかいトレーナー"
-	cont "どうしのすばらしい"
-	cont "しょうぶだったぜ。"
-	para "きみたちみたいな"
-	line "ひとがいるなら"
-	cont "みらいはあかるいぜ！"
+	text "やるじゃないか！"
+	line "わかい トレーナーどうしの"
+	cont "はげしい バトル<……>"
+
+	para "ポケモンせかいの"
+	line "みらいは あかるいな！"
 	done
 
 AzaleaGym_MapEvents:

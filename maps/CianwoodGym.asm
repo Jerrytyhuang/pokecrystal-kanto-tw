@@ -148,140 +148,130 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "わっはっは！"
+	text "おっしゃ！"
+	line "ここまで きたかーっ！"
+	cont "いっとくが わしは つよいぞ！"
 
-	para "よくここまで"
-	line "たどりついたな！"
+	para "きたえた ポケモンは"
+	line "いわを くだき"
+	cont "ホネをも こなみじん にする！"
 
-	para "さきにいっておくが"
-	line "おれはつよいぞ！"
-
-	para "おれのポケモンは"
-	line "いわをもくだくぜ！"
-
-	para "みていろよ！"
+	para "ちょっと みておれ"
 	done
 
 ChuckIntroText2:
-	text "シジマ「せやあっ！」……"
+	text "シジマ「ううー"
+	line "<……> <……> <……>"
 
-	para "おおおっ！"
+	para "どりゃああ！！"
 	done
 
 ChuckIntroText3:
-	text "どうだ！おどろいたか！"
+	text "どうだ！ おじけづいたろ！"
 
-	para "なに？"
-	line "ポケモンにかんけいない？"
-	cont "それもそうだな！"
-
-	para "よし しょうぶだ！"
+	para "なに ポケモンとは かんけい ない？"
+	line "それも そうだ！"
+	cont "では しょうぶと いくかあ！"
 	done
 
 ChuckLossText:
-	text "え？なんだって？"
-	line "おれがまけた？"
+	text "おりょ？"
+	line "わしが まけるとは<……>"
 
-	para "やるじゃないか！"
-	line "おまえはショックバッジ"
-	cont "にふさわしいぞ！"
+	para "こりゃ まいった！"
+	line "よーしっ！ この ショックバッジは"
+	cont "おまえに ふさわしい！"
 	done
 
 GetStormBadgeText:
-	text "<PLAYER>は"
-	line "ショックバッジをえた"
+	text "<PLAYER>は シジマから"
+	line "ショックバッジを もらった！"
 	done
 
 ChuckExplainBadgeText:
-	text "ショックバッジで"
-	line "こうかんしたポケモンも"
-	cont "レベル70まで"
-	cont "いうことをきくぞ。"
+	text "ショックバッジが あれば"
+	line "ひとから もらった ポケモンでも"
+	cont "レべル７０までなら いうことをきく"
 
-	para "さらにそとでも"
-	line "そらをとぶがつかえる！"
+	para "ポケモンの わざで そらをとべる！"
 
-	para "これももってけ！"
+	para "うむっ ついでだ"
+	line "こいつも もってけ！"
 	done
 
 ChuckExplainTMText:
-	text "なかみは"
-	line "ばくれつパンチだ。"
+	text "わざマシン０１の なかみは"
+	line "ばくれつパンチ！！"
 
-	para "あたりにくいが"
-	line "あたればあいてを"
-	cont "こんらんさせられるぞ！"
+	para "あたるかどうか いちか ばちか だが"
+	line "あたれば ぜったいに"
+	cont "こんらん させるほどの"
+	cont "いちげきを おみまい するぞ！"
 	done
 
 ChuckAfterText:
-	text "わっはっは！"
-	line "あついしょうぶだったぜ！"
+	text "わはは！"
+	line "わし たのしかったよ！"
 
-	para "まけはまけだ。！"
-
-	para "きょうからおれは"
-	line "1か24じかんしゅぎょうするぞ"
+	para "でも まけは まけ だからなあ"
+	line "あしたから ２４じかん とっくんだ！"
 	done
 
 BlackbeltYoshiSeenText:
-	text "おれとポケモンには"
-	line "かたいきずながある。"
-
-	para "このきずなはぜったいに"
-	line "くだけやしない！"
+	text "わしと ポケモンは"
+	line "あつい ゆうじょうで むすばれとる！"
+	cont "だれにも やぶることは できんぞ！"
 	done
 
 BlackbeltYoshiBeatenText:
-	text "しんじられん！"
+	text "ほんと かー！？"
 	done
 
 BlackbeltYoshiAfterText:
-	text "おまえとポケモンにも"
-	line "つよいきずながあるよう"
-	cont "だな！"
+	text "おまえと ポケモンも なかなか"
+	line "つよい むすびつきの ようだな！"
 	done
 
 BlackbeltLaoSeenText:
-	text "おれたちかくとうかに"
-	line "おそれるものなし！"
+	text "おれたち かくとうかに"
+	line "こわいもの なんて ないぞ！"
 	done
 
 BlackbeltLaoBeatenText:
-	text "なんたるしょうげき！"
+	text "ががーん！"
 	done
 
 BlackbeltLaoAfterText:
-	text "かくとうタイプは"
-	line "エスパーがにがてだ……"
+	text "かくとう ポケモンは"
+	line "ちょうのうりょくが こわいんだよな"
 	done
 
 BlackbeltNobSeenText:
-	text "もんどうむよう。"
-	line "こぶしでかたりあおうぜ！"
+	text "はだか いっかん！"
+	line "ことばは いらない"
+	cont "こぶしで かたろう！"
 	done
 
 BlackbeltNobBeatenText:
-	text "……"
+	text "<……> <……> <……>"
 	done
 
 BlackbeltNobAfterText:
-	text "まけた！"
-	line "もんくなしだ！"
+	text "まけたら はなすことは ない！"
 	done
 
 BlackbeltLungSeenText:
-	text "おれのてっけんが"
-	line "おまえをふんさいするぜ！"
+	text "うなる こぶしで おまえの "
+	line "ポケモンを こなごなに してやろう！"
 	done
 
 BlackbeltLungBeatenText:
-	text "ぎゃくにくだかれた！"
+	text "こ こなごな だ<……>"
 	done
 
 BlackbeltLungAfterText:
-	text "ポケモンもまけた…"
-	line "おれのプライドも"
-	cont "こなごなだ……"
+	text "じまんの ポケモンが まけるなんて"
+	line "プライド こなごな だな<……>"
 	done
 
 CianwoodGym_MapEvents:

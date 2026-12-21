@@ -327,133 +327,118 @@ Route27FisherStepLeftOnceMovement:
 	step_end
 
 Route27FisherHeyText:
-	text "おーい！"
+	text "おいっ！"
 	done
 
 Route27FisherText:
-	text "カントーのほうから"
-	line "きたんだろう？"
-	para "にしへずっと"
-	line "なみのりしていけば"
-	cont "ワカバタウンだぜ。"
-	para "そこがジョウトの"
-	line "いりぐちだよ。"
+	text "きみは いま！"
+
+	para "カントーちほう への"
+	line "だいいっぽを ふみだした！"
+
+	para "なんだったら タウンマップで"
+	line "かくにんして ごらん！"
 	done
 
 CooltrainermBlakeSeenText:
-	text "つよそうだな。"
-	line "しょうぶしようぜ！"
+	text "なかなか つよそうだな"
+	line "ひとつ おてあわせ ねがおうか！"
 	done
 
 CooltrainermBlakeBeatenText:
-	text "うわあっ！"
+	text "<……>！"
 	done
 
 CooltrainermBlakeAfterBattleText:
-	text "このきびしいたびを"
-	line "のりこえたとき"
-	cont "しんじつがみえる！"
-	para "へへ ごめん。"
-	line "かっこいいことを"
-	cont "いいたかっただけさ。"
+	text "この ながい みちのり こえたとき"
+	line "きっと なにかが わかるはず"
+
+	para "ごめん なんとなく"
+	line "かっこいいこと いってみただけ"
 	done
 
 CooltrainermBrianSeenText:
-	text "おや？"
-	line "きみつよいだろう？"
+	text "むむ きさま できるな！"
 	done
 
 CooltrainermBrianBeatenText:
-	text "やっぱりな！"
+	text "おもった とおりだ！"
 	done
 
 CooltrainermBrianAfterBattleText:
-	text "いいトレーナーは"
-	line "いいトレーナーが"
-	cont "わかるものさ。"
+	text "つよい トレーナー には"
+	line "つよい トレーナーが わかるのだよ！"
 	done
 
 CooltrainerfReenaSeenText:
-	text "このあたりの"
-	line "やせいポケモンを"
-	cont "あまくみるなよ。"
+	text "このあたりの ポケモン"
+	line "やせい とはいえ あなどれないわ！"
 	done
 
 CooltrainerfReenaBeatenText:
-	text "おっと！"
-	line "つよすぎるわ！"
+	text "ああ つよい！"
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "まだこどもだけど"
-	line "ゆだんできない"
-	cont "あいてね。"
+	text "あなたも こども とはいえ"
+	line "あなどれなかった ようね！"
 	done
 
 CooltrainerfMeganSeenText:
-	text "ここへくるひとは"
-	line "すくないんだ。"
-	para "ひとりでしゅぎょう"
-	line "してるのかい？"
+	text "あら めずらしい"
+	line "ひとが とおる なんて"
+	cont "むしゃしゅぎょうの とちゅう？"
 	done
 
 CooltrainerfMeganBeatenText:
-	text "おやまあ！"
-	line "ほんとうにつよいな！"
+	text "えー つよいんだ"
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "ポケモンのしんかまえと"
-	line "しんかごのちがいを"
-	cont "しらべてるんだ。"
-	para "しんかすればたしかに"
-	line "つよくなる。"
-	para "だけどわざをおぼえる"
-	line "のがおそくなる"
-	cont "こともあるんだよ。"
+	text "しんか させたり させなかったりで"
+	line "ポケモンの とくちょうを"
+	cont "みきわめようと してるの"
+
+	para "しんか させると つよくなるけど"
+	line "わざを おぼえるのは おそくなるわね"
 	done
 
 PsychicGilbertSeenText:
-	text "なにもいうな！"
-	para "きみのかんがえを"
-	line "あててみせよう。"
-	para "うーん……"
-	para "わかったぞ！"
-	line "ポケモンリーグに"
-	cont "ちょうせんするんだろ！"
+	text "きみの かんがえ あててみせよう"
+
+	para "<……> んんん"
+
+	para "わかった！"
+	line "ポケモンりーグ ちょうせん だろ！"
 	done
 
 PsychicGilbertBeatenText:
-	text "すごいな！"
+	text "<……> つよい！"
 	done
 
 PsychicGilbertAfterBattleText:
-	text "きみのじつりょくなら"
-	line "リーグでもきっと"
-	cont "かつやくできるぜ。"
-	para "オレのかんが"
-	line "そういっているよ。"
+	text "きみの つよさ なら"
+	line "ポケモンりーグでも やれそうだ"
+	cont "そんな よかんが するんだ"
 	done
 
 BirdKeeperJose2SeenText:
-	text "ピヨ！ピヨ！"
-	line "ピヨピヨピヨ！"
+	text "ピーッ ピューッ ピヒイィ！"
 	done
 
 BirdKeeperJose2BeatenText:
-	text "ピヨ！"
+	text "ピィーッ！"
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "オレたちとりつかいは"
-	line "なきまねでポケモンに"
-	cont "しじをだすんだ。"
+	text "おれたち とりつかいは"
+	line "くちぶえで ポケモンの なきごえを"
+	cont "まね して めいれい するんだ"
 	done
 
 TohjoFallsSignText:
-	text "トージョウのたき"
-	para "カントーとジョウトを"
-	line "つなぐばしょ"
+	text "ここは トージョウのたき"
+	line "カントーと ジョウトの さかいめ"
 	done
 
 Route27_MapEvents:

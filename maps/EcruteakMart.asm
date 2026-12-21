@@ -21,21 +21,20 @@ EcruteakMartGrannyScript:
 	jumptextfaceplayer EcruteakMartGrannyText
 
 EcruteakMartSuperNerdText:
-	text "おれのイーブイは"
-	line "エーフィにしんかした。"
+	text "ぼくの イーブイ"
+	line "エーフィに しんか したよ"
 
-	para "でもともだちのは"
-	line "ブラッキーになった。"
+	para "でも ともだちの イーブイは"
+	line "ブラッキーに しんか したよ"
 
-	para "おなじようにそだてた"
-	line "はずなのになあ……"
-	cont "ふしぎだなあ……"
+	para "なにが ちがったんだろな"
+	line "ふたりとも ずっと イーブイのまま"
+	cont "そだてて いたのに<……>"
 	done
 
 EcruteakMartGrannyText:
-	text "げんきのかけらがあれば"
-	line "ひんしのポケモンも"
-	cont "すぐげんきだぞ。"
+	text "げんきのかけらを つかってあげると"
+	line "ひんしの ポケモンも とびおきますよ"
 	done
 
 EcruteakMart_MapEvents:

@@ -29,15 +29,14 @@ RedsHouse2FPCScript:
 
 RedsHouse2FN64Text:
 	text "<PLAYER>は"
-	line "スーファミであそんだ！"
-
-	para "そろそろでかけよう。"
-	line "あそんでるひまはない！"
+	line "ロクヨンを してる！"
+	cont "<……> <……> よし！"
+	cont "そろそろ でかけよう！"
 	done
 
 RedsHouse2FPCText:
-	text "パソコンはまだ"
-	line "でんげんがきれている。"
+	text "<……>ながい あいだ"
+	line "つかわれて いない みたい"
 	done
 
 RedsHouse2F_MapEvents:

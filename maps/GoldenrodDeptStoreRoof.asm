@@ -93,82 +93,84 @@ PokeDollVendingMachine:
 	jumptext PokeDollVendingMachineText
 
 GoldenrodDeptStoreRoofPokefanFText:
-	text "ふう つかれた。"
-	para "ときどき おくじょうで"
-	line "やすんで いるの。"
+	text "ふう！ つかれた！"
+
+	para "たまに ショッピングの いきぬきに"
+	line "おくじょうに あがって くるのよ"
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "え？ おとなだって"
-	line "すきでも いいでしょ？"
-	para "ぬいぐるみ ぜんぶ"
-	line "あつめるんだ から！"
+	text "なに？ べつに おとなが"
+	line "むちゅうに なっても いいでしょ！"
+
+	para "おれは まいにち かよって"
+	line "にんぎょう ぜんぶ あつめるぞー！"
 	done
 
 GoldenrodDeptStoreRoofTwinText:
-	text "ときどき ここで"
-	line "とくばいをするんだよ。"
+	text "たまに この ばしょで"
+	line "やすうりしてる ときが あるよ"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
-	text "うわぁ すごい！"
+	text "おおっ すげー！"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
-	text "じゃま しないで"
-	line "くれるかな？"
+	text "ちょっと じゃましないでよ！"
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "ほしいものが あるけど"
-	line "おかねが たりない…"
-	para "きのみを うって"
-	line "おかねに しようかな…"
+	text "どうしても ほしいもんが あるが"
+	line "こづかいが たりない…"
+
+	para "ひたすら ためた きのみを"
+	line "うってしまおうかな…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
-	text "もう どれも"
-	line "やすくて びっくり！"
-	para "かいすぎて リュックが"
-	line "いっぱい だよ！"
+	text "あれも これも やすいわ！"
+	line "もう かいもの しすぎちゃって"
+	cont "りュックが ぎゅうぎゅうよ"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "いつも だいじなときに"
-	line "まひや どくになる…"
-	para "なんでもなおし を"
-	line "かいきたが まだあるか？"
+	text "ボクのポケモン いざってときに"
+	line "すぐ まひしたり どくに"
+	cont "やられちゃうから"
+	cont "なんでもなおし かいにきたんだけど"
+	cont "まだ のこっているかな…"
 	done
 
 Binoculars1Text:
-	text "ぼうえんきょう で"
-	line "とおくまで みえるぞ。"
-	para "いえが みえるかも…"
-	line "あの みどりの やねの"
-	cont "いえ かな？"
+	text "ぼうえんきょうで とおくが みえる！"
+	line "じぶんの うちも みえそう！"
+	cont "あの みどりのやねの いえかな？"
 	done
 
 Binoculars2Text:
-	text "おい！ トレーナーが"
-	line "しょうぶ してるぞ！"
-	para "はっぱカッターを"
-	line "だした ぞ！"
-	para "みてたら しょうぶ"
-	line "したく なったよ！"
+	text "あっ！ だれかと だれかが"
+	line "どうろで しょうぶ してる！"
+
+	para "ポケモンが はっぱを"
+	line "いっぱい とばしてる！"
+	cont "みてたら しょうぶしたくなってきた！"
 	done
 
 Binoculars3Text:
-	text "つりびとがコイキングを"
-	line "いっぱい つったぞ…"
-	para "はねて いるぞ！"
-	para "しぶきが すごいな。！"
+	text "おじさんが つぎつぎと つりあげた"
+	line "たいりょうの コイキングが"
+	cont "いっせいに はねてる…"
+
+	para "すごい みずしぶきだ！"
 	done
 
 PokeDollVendingMachineText:
-	text "ぬいぐるみの"
-	line "じはんき かな？"
-	para "おかねを いれて まわす……"
-	para "でも もう からっぽ。……"
+	text "おかねを いれて ハンドルをまわすと"
+	line "ちいさい ポケモンにんぎょうが"
+	cont "でてくる はんばいきだ！"
+
+	para "でも ほとんど からっぽ…"
 	done
 
 GoldenrodDeptStoreRoof_MapEvents:

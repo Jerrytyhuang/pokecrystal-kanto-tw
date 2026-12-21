@@ -275,173 +275,157 @@ Route35FruitTree:
 	fruittree FRUITTREE_ROUTE_35
 
 CamperIvanSeenText:
-	text "ラジオのポケモンこうざ"
-	line "をきいてるんだ。"
-
-	para "つよくなったきぶんだぜ。"
+	text "ラジオで いろいろ ポケモンの"
+	line "じょうほう あつめてるからね"
+	cont "けっこう つよいと おもうよ"
 	done
 
 CamperIvanBeatenText:
-	text "まいりました！"
+	text "まいった！"
 	done
 
 CamperIvanAfterBattleText:
-	text "ラジオのおんがくでやせいの"
-	line "ポケモンのきぶんが"
-	cont "かわるんだってさ。"
+	text "ラジオばんぐみの おんがくで"
+	line "やせいの ポケモン げんきになったり"
+	cont "おとなしくなったり するんだよ！"
 	done
 
 CamperElliotSeenText:
-	text "かのじょのまえでカッコいい"
-	line "ところをみせるぞ！"
+	text "よーし！ かのじょに"
+	line "いいところ みせようかな！"
 	done
 
 CamperElliotBeatenText:
-	text "いちかいくらいかたせて"
-	line "くれてもいいのに……"
+	text "きみ<……>"
+	line "まけて くれよ<……>"
 	done
 
 CamperElliotAfterBattleText:
-	text "かのじょのまえではじを"
-	line "かいてしまった……"
+	text "かのじょに かっこわるい ところ"
+	line "みられちゃったなあ<……>"
 	done
 
 PicnickerBrookeSeenText:
-	text "かれしよわすぎて"
-	line "たよりにならないの。"
+	text "あたしの かれ よわくて"
+	line "たよりに ならないの<……>"
 	done
 
 PicnickerBrookeBeatenText:
-	text "わあ！あなたつよいね！"
+	text "あら つよいんだ！"
 	done
 
 PicnickerBrookeAfterBattleText:
-	text "かれしよりポケモンの"
-	line "ほうがたよりになるわ。"
+	text "かれ より ポケモンの ほうが"
+	line "たよりに なるのも こまりものね"
 	done
 
 PicnickerKimSeenText:
-	text "あなたもジムにいくの"
-	line "わたくしもよ！"
+	text "あなた ポケモンジムに いってるの？"
+	line "あたしも そうなのよ"
 	done
 
 PicnickerKimBeatenText:
-	text "ああ かてないわ……"
+	text "うーん かてないわ"
 	done
 
 PicnickerKimAfterBattleText:
-	text "ジムバッジってきれい。"
-	line "あつめてるのよ。"
+	text "ジムで もらえる バッジ"
+	line "きれい だから あつめてるのよ"
 	done
 
 BirdKeeperBryanSeenText:
-	text "きみはどのボールを"
-	line "つかってるんだい？"
+	text "きみ ポケモン つかまえるとき"
+	line "どんな ボール つかってる？"
 	done
 
 BirdKeeperBryanBeatenText:
-	text "おっと！はやさが"
-	line "たりなかったな！"
+	text "ひゃあ"
+	line "すばやさが たりてないかあ"
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "すぐににげだす"
-	line "ポケモンもいるんだ。"
+	text "すぐ にげる ポケモン いるだろ？"
+	line "そんなとき やくに たつのは"
+	cont "ガンテツさんの スピードボール！"
 
-	para "ガンテツさんの"
-	line "スピードボールをつかう"
-
-	para "といいぞ。しろぼんぐ"
-	line "りをわたすといつでも"
-
-	para "とくせいボールを"
-	line "つくってくれるんだ。"
+	para "おれ しろい ぼんぐり みつけては"
+	line "ガンテツさんの ところに もってって"
+	cont "とくせいボールに してもらってんだ"
 	done
 
 JugglerIrwin1SeenText:
-	text "おれのかれいなボールなげ"
-	line "をみせてやるよ！"
+	text "みよ！"
+	line "この かれいな ボールさばき！"
 	done
 
 JugglerIrwin1BeatenText:
-	text "ふう！おどろきのみりょく"
-	line "だな！"
+	text "ひゅー しびれた"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "じまんのポケモンで"
-	line "おどろかせようとおもったのに"
-
-	para "ぎゃくにきみのつよさに"
-	line "おどろかされたよ！"
+	text "じまんの ポケモンで"
+	line "しびれさせようと おもっていたのに"
+	cont "きみの つよさに しびれたよ<……>！"
 	done
 
 BugCatcherArnieSeenText:
-	text "むしポケモンがいれば"
-	line "どこへだっていくぜ！"
-	cont "おっす！"
+	text "むしポケモンが いるなら"
+	line "どんな ところに だって いくよ"
 	done
 
 BugCatcherArnieBeatenText:
-	text "あれ？なんでまけた？"
+	text "あっれー？"
+	line "まける はず ないんだけどなー"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "おれのコンパンで"
-	line "むしとりたいかいに"
-	cont "ゆうしょうしたんだぞ！"
+	text "おれの だいじな コンパン"
+	line "こうえんの むしとりたいかいで"
+	cont "ゆうしょう したときの ポケモンだぜ"
 	done
 
 BugCatcherArnieYanmaText:
-	text "わあ……あそこに"
-	line "ヤンヤンマがいっぱい"
+	text "すごい… こんなに いっぱいの"
+	line "ヤンヤンマが いるなんて！"
 
-	para "びっくりしてうごけなく"
-	line "なっちゃったよ。"
+	para "かんどう しちゃって うごけないよ！"
 	done
 
 FirebreatherWaltSeenText:
-	text "ひふきのげいを"
-	line "れんしゅうしてるんだ！"
+	text "こんな ところで"
+	line "ひを ふく れんしゅうっ！"
 	done
 
 FirebreatherWaltBeatenText:
-	text "あちち！はなさきが"
-	line "こげそうだったぜ！"
+	text "あちちち"
+	line "はなの さきっぽ こげちゃった"
 	done
 
 FirebreatherWaltAfterBattleText:
-	text "ラジオのマーチは"
-	line "やせいポケモンを"
-	cont "ひきよせるんだって。"
+	text "ラジオで ポケモンマーチ きいてると"
+	line "いつもより ポケモンが とびだすぞ！"
 	done
 
 OfficerDirkSeenText:
-	text "よるはきけんがいっぱいだ"
+	text "よるは きけんが いっぱいだ！"
 	done
 
 OfficerDirkBeatenText:
-	text "おやまあ！"
+	text "おっとっと"
 	done
 
 OfficerDirkAfterBattleText:
-	text "よるにはよるの"
-	line "たのしさがあるさ。"
-
-	para "でもむりするんじゃ"
-	line "ないぞ？"
+	text "よるは よるで たのしいんだよね"
+	line "じゃ あんまり むり しないでね"
 	done
 
 OfficerDirkPrettyToughText:
-	text "たのもしいポケモン"
-	line "たちだなあ。"
-
-	para "それならどこへいっても"
-	line "あんしんだね。"
+	text "つよそうな ポケモンだ"
+	line "それなら どこへいっても あんしんだ"
 	done
 
 Route35SignText:
-	text "35ばんどうろ"
+	text "ここは ３５ばん どうろ"
 	done
 
 Route35_MapEvents:

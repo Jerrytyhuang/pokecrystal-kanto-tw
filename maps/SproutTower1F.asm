@@ -41,54 +41,55 @@ SproutTower1FStatue:
 	jumptext SproutTower1FStatueText
 
 SageChowSeenText:
-	text "わしらはこのとうを"
-	line "まもっておる。"
-	para "すべてのポケモンに"
-	line "かんしゃをささげる"
-	cont "ばしょなのじゃ。"
+	text "わたしたちが この とうを"
+	line "おまもり しているのは"
+
+	para "ポケモンへの かんしゃの きもちを"
+	line "つねに わすれぬように するため！"
 	done
 
 SageChowBeatenText:
-	text "あ ありがとう！"
+	text "あ ありがとー！"
 	done
 
 SageChowAfterBattleText:
-	text "すべてのいのちは"
-	line "たがいにささえあって"
-	cont "いきておる。"
-	para "いつもかんしゃのこころを"
-	line "わすれてはならぬ。"
+	text "すべての いのち"
+	line "たすけあい いきてゆく<……>"
+
+	para "かんしゃの きもちを"
+	line "わすれては いけません"
 	done
 
 SproutTower1FSage1Text:
-	text "さいじょうかいまでたどり"
-	line "ついたものだけが"
-	cont "ひでんマシンをうる。"
+	text "いちばん うえまで"
+	line "のぼれた ものだけが"
+	cont "ひでんの わざを もらえるのです"
 	done
 
 SproutTower1FSage2Text:
-	text "マダツボミのとうは"
-	line "むかししゅぎょうのために"
-	cont "たてられたのじゃ。"
+	text "ここ マダツボミのとうは"
+	line "ポケモン しゅぎょうの ため"
+	cont "むかし たてられました"
 	done
 
 SproutTower1FGrannyText:
-	text "30メートルをこえる"
-	line "おおきなマダツボミが"
-	cont "あったそうで……"
-	para "それがここの"
-	line "ちゅうしんのはしらになった。"
+	text "３０メートルもの"
+	line "きょだいな マダツボミ"
+
+	para "その からだが"
+	line "とうの ちゅうしんの はしらに"
+	cont "なったと いわれてるんじゃ"
 	done
 
 SproutTower1FTeacherText:
-	text "はしらがゆれてるだろ？"
-	para "うえのきざはしでだれかが"
-	line "しゅぎょうしてるのさ。"
+	text "はしらが びみょうに ゆれてるでしょ"
+	line "うえで おぼうさんたちが"
+	cont "しゅぎょうを しているのね"
 	done
 
 SproutTower1FStatueText:
-	text "ポケモンのせきぞう……"
-	para "とてもりっぱだなあ。"
+	text "ポケモンが まつられている<……>"
+	line "どこか こうごうしい かんじ"
 	done
 
 SproutTower1F_MapEvents:

@@ -227,62 +227,61 @@ VermilionPortApproachFastShipRightMovement:
 	step_end
 
 VermilionPortDepartingText:
-	text "まもなくしゅっこうです"
-	line "おいそぎください。"
+	text "まもなく しゅっこう です"
+	line "じょうせん してください"
 	done
 
 VermilionPortCantBoardText:
-	text "すみません いまは"
-	line "のれませんよ。"
+	text "ふねには のれません！"
 	done
 
 VermilionPortAskBoardingText:
-	text "こうそくせんアクアごう"
-	line "へようこそ。"
-
-	para "きょうはのりますか？"
+	text "ようこそ！"
+	line "こうそくせん アクアごうへ！"
+	cont "じょうせん しますか？"
 	done
 
 VermilionPortAskTicketText:
-	text "チケットをどうぞ。"
+	text "それでは チケットを はいけんします"
 	done
 
 VermilionPortComeAgainText:
-	text "またおまちしてます！"
+	text "またの ごりようを"
+	line "よろしく おねがいします"
 	done
 
 VermilionPortSSTicketText:
-	text "<PLAYER>は"
-	line "チケットをみせた。"
+	text "<PLAYER>は せんいんに"
+	line "ふねのチケットを みせた！"
 
-	para "かくにんオーケーです！"
+	para "はい！ けっこう です！"
 	done
 
 VermilionPortNoTicketText:
-	text "<PLAYER>はチケットを"
-	line "だそうとした……"
+	text "<PLAYER>は せんいんに"
+	line "チケットを みせようとした<……>"
+	cont "チケットが<……> ない<……>！"
 
-	para "しかもっていない！"
+	para "<……>もうしわけ ありません！"
 
-	para "すみません！チケットが"
-	line "ないとのれません。"
+	para "はいれる のは"
+	line "チケットの ある かた だけです"
 	done
 
 VermilionPortSailWednesdayText:
-	text "つぎのしゅっこうは"
-	line "すいようびです。"
+	text "こうそくせんの しゅっこうは"
+	line "つぎの すいようび です"
 	done
 
 VermilionPortSailSundayText:
-	text "つぎのしゅっこうは"
-	line "にちようびです。"
+	text "こうそくせんの しゅっこうは"
+	line "つぎの にちようび です"
 	done
 
 VermilionPortSuperNerdText:
-	text "ジョウトからきたの？"
-
-	para "めずらしいポケモンが"
-	line "いっぱいいるらしいね。"
+	text "きみは ジョウトから きたの？"
+	line "あそこには めずらしい ポケモンが"
+	cont "たくさん いるらしいね"
 	done
 
 VermilionPort_MapEvents:

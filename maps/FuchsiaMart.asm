@@ -21,14 +21,15 @@ FuchsiaMartCooltrainerFScript:
 	jumptextfaceplayer FuchsiaMartCooltrainerFText
 
 FuchsiaMartFisherText:
-	text "サファリのおみやげ"
-	line "かいたかったのに"
-	cont "おやすみなんだって……"
+	text "サファりゾーンの おみやげを"
+	line "かおうと おもって きたのに"
+	cont "きゅうぎょうちゅう とは"
+	cont "ほんと ついてないよ！"
 	done
 
 FuchsiaMartCooltrainerFText:
-	text "えんちょうのまごが"
-	line "このまちにすんでるよ。"
+	text "えんちょうの おまご さんが"
+	line "この まちに いるわよ"
 	done
 
 FuchsiaMart_MapEvents:

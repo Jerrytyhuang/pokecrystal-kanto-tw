@@ -88,40 +88,43 @@ Route34IlexForestGateTeacherReturnsMovement:
 	step_end
 
 Route34IlexForestGateTeacherText:
-	text "あら ずかんを"
-	line "つくっているの？"
-	para "ポケモンがでないと"
-	line "たいへんよね。"
-	cont "このわざマシンを"
-	cont "つかってみて。"
+	text "あん あなた"
+	line "ポケモンずかん つくってるの？"
+
+	para "ポケモンが でてこないと たいへんね"
+	line "よかったら この わざマシン"
+	cont "つかってみたら どうかしらん？"
 	done
 
 Route34IlexForestGateTeacher_GotSweetScent:
-	text "あまいかおりよ。"
-	para "ポケモンがでる"
-	line "ばしょでつかうと"
-	para "ポケモンが"
-	line "よってくるわ。"
+	text "なかみは あまいかおり"
+
+	para "ポケモンが でてきそうな"
+	line "ばしょで つかうと<……>"
+
+	para "あまいかおりに さそわれて"
+	line "ポケモンが あらわれるんだからあ"
 	done
 
 Route34IlexForestGateTeacher_ForestIsRestless:
-	text "ウバメのもりが"
-	line "なんだかへんなの…"
-	para "いまはちかづかない"
-	line "ほうがいいわよ。"
+	text "ウバメのもりの ようすが"
+	line "へんなの…"
+
+	para "いまは いかない ほうが"
+	line "いいと おもうわ"
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "バタフリー：フゥッ！"
+	text "バタフりー「フイイイッ！"
 	done
 
 Route34IlexForestGateLassText:
-	text "まもりがみをまつるほこらは"
-	line "もうみたかしら？"
-	para "じくうをこえて"
-	line "もりをまもってるの。"
-	para "きっとくさタイプの"
-	line "ポケモンよ。"
+	text "あなた もりのかみさまの"
+	line "ほこらに おまいりした？"
+
+	para "もりのかみさまは じかんを こえて"
+	line "もりを みまもって くれてるのよ"
+	cont "きっと くさポケモン なのね"
 	done
 
 

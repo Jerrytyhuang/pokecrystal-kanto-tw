@@ -164,48 +164,56 @@ MountMoonEthanTextAfter:
 MountMoonRivalTextBefore:
 	text "<……> <……> <……>"
 
-	para "ひさしぶりだな "
-	line "<PLAYER>。"
+	para "ひさしぶりだな <PLAYER>"
 
-	para "…まけてからずっと"
-	line "じぶんにたりないものを"
-	cont "かんがえていた…"
+	para "<……> オレは おまえに まけてから"
+	line "じぶんに なにが たりないのか"
+	cont "こいつらと いっしょに"
+	cont "ずっと かんがえてた<……>"
 
-	para "やっとこたえがでた。"
-	line "みせてやろう！"
+	para "そして みつけだした こたえ"
+	line "<PLAYER>！"
+	cont "おまえに みせてやるよ"
 	done
 
 MountMoonRivalTextWin:
 	text "<……> <……> <……>"
 
-	para "さいこうにそだてた"
-	line "つもりだったのに…"
+	para "こいつらの もてる ちから"
+	line "さいだいげんに だせるよう"
+	cont "そだてた つもり なのに<……>"
 
-	para "…まだたりないのか…"
+	para "<……> まだ たりないのか"
 	done
 
 MountMoonRivalTextAfter:
 	text "<……> <……> <……>"
 
-	para "…どうどうとした"
-	line "しょうりだ。まけた。"
+	para "<……> たしかに オレの まけだ"
 
-	para "だがおわりじゃない！"
-	line "このなかまがいれば"
-	cont "もっとつよくなれる。"
+	para "それは みとめるよ"
+	line "だけど これで おわり じゃない"
 
-	para "いつかぜったいに"
-	line "おまえにかってやる！"
+	para "いつか さいきょうの"
+	line "ポケモントレーナーに なってみせる"
+
+	para "<……> こいつらも"
+	line "オレに ついてきて くれるからな"
+
+	para "<……> いいか <PLAYER>"
+	line "いつか おまえを たおして"
+	cont "オレの つよさ おしえてやるからな"
 	done
 
 MountMoonRivalTextLoss:
 	text "<……> <……> <……>"
 
-	para "かりはかえしたぞ。"
+	para "これで かりは かえした"
 
-	para "なかまといっしょに"
-	line "チャンピオンをたおし"
-	cont "せかいさいきょうだ！"
+	para "<……> あとは こいつらと いっしょに"
+	line "チャンピオンを たおして"
+	cont "せかい さいきょうの"
+	cont "ポケモントレーナーに なるぜ"
 	done
 
 MountMoon_MapEvents:

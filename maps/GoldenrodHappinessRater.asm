@@ -80,47 +80,46 @@ GoldenrodHappinessRaterTeacherText:
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:
-	text "すごくしあわせそう！"
-	line "だいすきみたいね！"
+	text "とっても しあわせそう！"
+	line "きっと ものすごく"
+	cont "あなたに なついているのね！"
 	done
 
 GoldenrodHappinessRatingText_ReallyTrustsYou:
-	text "あなたをすごく"
-	line "しんらいしてるみたい。"
+	text "あなたのこと しんじてる"
+	line "そんな かんじが するわ"
 	done
 
 GoldenrodHappinessRatingText_SortOfHappy:
-	text "あなたになついてて"
-	line "たのしそうにしてるわ。"
+	text "あなたに なついてるのね"
+	line "なんだか しあわせ そうだわ"
 	done
 
 GoldenrodHappinessRatingText_QuiteCute:
-	text "かわいいポケモン"
-	line "よねえ。"
+	text "けっこう かわいいわね"
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "もっとやさしくして。"
-	line "まだなれてないみたい。。"
+	text "もっと かわいがってあげたら どう？"
+	line "まだ あなたに なれてないみたいよ"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
-	text "あまりすきじゃない"
-	line "みたい。こわいかお……"
+	text "ぜんぜん なついてないようね"
+	line "なんだか めつきが わるいわ"
 	done
 
 GoldenrodHappinessRaterPokefanMText:
-	text "しょうぶにまけてばかり"
-	line "でひんしにさせすぎた。……"
-	para "だからポケモンが"
-	line "なついてくれないのか"
-	cont "しら……"
+	text "いつも ポケモンしょうぶで まけて"
+	line "ひんしに させてばかり<……>"
+
+	para "それが りゆう なのか"
+	line "ポケモン なついてくれないんだよ"
 	done
 
 GoldenrodHappinessRaterTwinText:
-	text "どうぐをつかうと"
-	line "ポケモンがいつも"
-	cont "すごくよろこぶのよ！"
+	text "ポケモンに どうぐ つかってあげると"
+	line "すごく うれしそうに するの！"
 	done
 
 GoldenrodHappinessRater_MapEvents:

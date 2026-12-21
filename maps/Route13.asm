@@ -78,92 +78,96 @@ Route13HiddenCalcium:
 	hiddenitem CALCIUM, EVENT_ROUTE_13_HIDDEN_CALCIUM
 
 PokefanmAlexSeenText:
-	text "けだかいポケモンの"
-	line "まえにひざまずけ！"
+	text "わがはいの いげん たっぷりの"
+	line "ポケモンたちに ひれふすが よい！"
 	done
 
 PokefanmAlexBeatenText:
-	text "おうけをわらうのか！"
+	text "むっ むねん <……>"
 	done
 
 PokefanmAlexAfterBattleText:
-	text "いつかおうさまに"
-	line "なりたいとおもわない？"
+	text "おとこ として うまれたからには"
+	line "おうさまに なってみたいだろ"
 	done
 
 PokefanmJoshuaSeenText:
-	text "うふふ！かわいい"
-	line "ピカチュウぐんだんと？"
+	text "うふふふふっ！"
+	line "ピカチュウたちと しょうぶ しない？"
 	done
 
 PokefanmJoshuaBeatenText:
-	text "ピ ピカチュウ！"
+	text "ピッ ピカチュウがっ！"
 	done
 
 PokefanmJoshuaAfterBattleText:
-	text "いろいろもってるけど"
-	line "ピカチュウがいちばん！"
+	text "キミは たくさん ポケモンを"
+	line "もっている みたいだけど"
+	cont "やっぱり ピカチュウが さいこう！"
 	done
 
 BirdKeeperPerrySeenText:
-	text "すばやさはとりポケモン"
-	line "のいちばんのとくちょう"
+	text "すばやい うごきが"
+	line "とりポケモンの とくちょうさ！"
 	done
 
 BirdKeeperPerryBeatenText:
-	text "スピードでまけた……"
+	text "すばやさで まけている！？"
+	line "この オレがっ！？"
 	done
 
 BirdKeeperPerryAfterBattleText:
-	text "きみのポケモン"
-	line "よくそだってるね。"
+	text "すばらしく きたえられてるね"
+	line "キミの ポケモンたちは！"
 	done
 
 BirdKeeperBretSeenText:
-	text "ぼくのポケモンみてよ！"
-	line "このつやとはねをさ。"
+	text "みろよ ボクの ポケモン！"
+	line "すばらしい いろと ツヤだろう！"
 	done
 
 BirdKeeperBretBeatenText:
-	text "くそっ！まだたりない！"
+	text "くそーっ！"
+	line "かなわないのかっ！"
 	done
 
 BirdKeeperBretAfterBattleText:
-	text "ていれをしてあげると"
-	line "ポケモンはよろこぶよ。"
+	text "ていれをして キレイに すると"
+	line "ポケモンも よろこぶよね！"
 	done
 
 HikerKennySeenText:
-	text "イワヤマトンネルで"
-	line "イワークをつかまえるぞ"
+	text "イワヤマトンネルへ いこう かな"
+	line "イワークを つかまえにね！"
 	done
 
 HikerKennyBeatenText:
-	text "まけちゃった……"
+	text "まけたっ！"
 	done
 
 HikerKennyAfterBattleText:
-	text "ちけいはかわらないよう"
-	line "にみえてすこしずつ"
-	cont "かわっていくのさ。"
+	text "しぜんの ちけい って いつも"
+	line "おなじ みたいだけど"
+
+	para "じつは すこしずつ"
+	line "かたちが かわってるんだよ"
 	done
 
 Route13TrainerTipsText:
-	text "おとくなじょうほう"
+	text "<……> おとくな けいじばん！"
 
-	para "ほら！このはしらの"
-	line "ひだりがわをみて！"
+	para "そこ そこ！"
+	line "くいを はさんで ひだり がわ"
 	done
 
 Route13SignText:
-	text "13ばんどうろ"
-
-	para "きた ちんもくのはし"
+	text "ここは １３ばん どうろ"
+	line "きた <……> サイレンズ ブりッジ"
 	done
 
 Route13DirectionsSignText:
-	text "きた シオンタウン"
-	line "にし セキチクシティ"
+	text "きた <……> シオンタウン"
+	line "にし <……> セキチクシティ"
 	done
 
 Route13_MapEvents:

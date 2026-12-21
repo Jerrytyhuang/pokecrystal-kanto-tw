@@ -191,38 +191,32 @@ BurnedTowerB1FEusineMovement1:
 	step_end
 
 BurnedTowerB1FEusineText:
-	text "ミナキ:わたしも"
-	line "あなからおりてきた……"
+	text "ミナキ「わたしも あなをほって"
+	line "おりてきたら<……>…"
 
-	para "おどろいたぞ！"
+	para "おどろいたぜ！"
 
-	para "スイクンがめのまえを"
-	line "しつかぜのように"
-	cont "はしりぬけていった！"
+	para "めのまえを ものすごい いきおいで"
+	line "スイクンが かけていった"
 
-	para "10ねんもおいつづけた"
-	line "スイクンをとうとう"
-	cont "このめでみたぞ。"
+	para "スイクンを おいかけて １０ねん"
+	line "ようやく であうことが できた"
 
-	para "むねがいっぱいだ！"
+	para "かんどうだぜ！"
 
-	para "<PLAYER> みんな"
-	line "きみのおかげだ！"
+	para "これも <PLAYER>の おかげだ"
+	line "ありがとう！"
 
-	para "ありがとう！"
+	para "エンジュに つたわる"
+	line "でんせつの ポケモンは"
+	cont "みとめた ひとを ちかづけて ためす"
 
-	para "エンジュのでんせつの"
-	line "ポケモンはえらばれた"
-	cont "にんげんをちかづけて"
-	cont "ためすらしい。"
+	para "そうきいたことが あるぜ"
 
-	para "わたしはスイクンの"
-	line "あとをおってみるよ。"
+	para "わたしは スイクンを おう"
 
-	para "<PLAYER> また"
-	line "いつかあおう！"
-
-	para "では さらばだ！"
+	para "では <PLAYER> またあおう！"
+	line "さらばだ！"
 	done
 
 BurnedTowerB1F_MapEvents:

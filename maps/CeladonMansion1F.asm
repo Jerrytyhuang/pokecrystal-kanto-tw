@@ -43,31 +43,29 @@ CeladonMansion1FBookshelf:
 	jumpstd PictureBookshelfScript
 
 CeladonMansionManagerText:
-	text "いとしいポケモンが"
-	line "いつもいっしょだから"
+	text "ポケモンに かこまれてると"
+	line "ひとり ぐらしも <……>"
+	cont "さびしく ないよ <……>"
 
-	para "ちっとも"
-	line "さみしくないのよ。"
-
-	para "ニャースなんて"
-	line "おかねをひろってくるわ。"
+	para "うちの ニャースは <……>"
+	line "たまに おかね ひろって くるの"
 	done
 
 CeladonMansion1FMeowthText:
-	text "ニャース:ニャー！"
+	text "ニャース「にゃーご！"
 	done
 
 CeladonMansion1FClefairyText:
-	text "ピッピ:ピッピー！"
+	text "ピッピ「ぴ ぴっぴ！"
 	done
 
 CeladonMansion1FNidoranFText:
-	text "ニドラン:ギャオ！"
+	text "ニドラン「きゃ きゃう！"
 	done
 
 CeladonMansionManagersSuiteSignText:
-	text "タマムシマンション"
-	line "かんりにんしつ"
+	text "タマムシ マンション"
+	line "<……> かんりにん しつ"
 	done
 
 CeladonMansion1F_MapEvents:

@@ -33,26 +33,25 @@ Rattey:
 	end
 
 ViridianNicknameSpeechHousePokefanMText:
-	text "ポケモンになまえを"
-	line "つけるのすきかい？"
+	text "ポケモンの ニックネーム"
+	line "ちゃんと かんがえて つけてる？"
 
-	para "いいニックネームなら"
-	line "こうかんするときも"
-	cont "たのしいぞ。"
+	para "ニックネームを つけて おくと"
+	line "ひとと こうかん した とき"
+	cont "たのしい よね！"
 	done
 
 ViridianNicknameSpeechHouseLassText:
-	text "オニドリルのオニと"
-	line "コラッタのラッタが"
-	cont "ここにいるよ。"
+	text "オニスズメの オニチャンと"
+	line "コラッタの コーチャン よ！"
 	done
 
 SpearyText:
-	text "オニ：チュチュチュ！"
+	text "オニチャン「ちゅ ちゅん！"
 	done
 
 RatteyText:
-	text "ラッタ：チチチ！"
+	text "コーチャン「きっきーっ！"
 	done
 
 ViridianNicknameSpeechHouse_MapEvents:

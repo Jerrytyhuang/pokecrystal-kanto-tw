@@ -10,8 +10,7 @@ CeruleanGymBadgeSpeechHousePokefanMScript:
 	jumptextfaceplayer CeruleanGymBadgeSpeechHousePokefanMText
 
 CeruleanGymBadgeSpeechHousePokefanMText:
-	text "カントーのジムバッジ"
-	line "をあつめているのかい？"
+	text "カントーの ジムバッジ あつめてる？"
 	done
 
 CeruleanGymBadgeSpeechHouse_MapEvents:

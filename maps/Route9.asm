@@ -84,98 +84,98 @@ Route9HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_9_HIDDEN_ETHER
 
 CamperDeanSeenText:
-	text "イワヤマトンネルを"
-	line "たんけんしにきたのさ。"
+	text "イワヤマ トンネルを"
+	line "たんけんしに きたのさ！"
 	done
 
 CamperDeanBeatenText:
-	text "わあ！あぶない！"
+	text "や やばい！"
 	done
 
 CamperDeanAfterBattleText:
-	text "トンネルにはいるまえに"
-	line "ケガしちゃったよ。"
-
-	para "いそいでセンターに"
-	line "つれていこう。"
+	text "トンネル はいるまえに"
+	line "ポケモン キズついちゃった"
+	cont "ポケモン センター いこうっと！"
 	done
 
 PicnickerHeidiSeenText:
-	text "ピクニックしたことは"
-	line "ある？たのしいよ！"
+	text "あなた ピクニック したこと ある？"
+	line "とっても おもしろいのよ！"
 	done
 
 PicnickerHeidiBeatenText:
-	text "おおおっ！"
+	text "いやーん！"
 	done
 
 PicnickerHeidiAfterBattleText:
-	text "おかしをたくさん"
-	line "やいてわけたの。"
+	text "たくさん おかしを つくって"
+	line "みんなで たべるの！"
+	cont "おいしいわよ！"
 	done
 
 CamperSidSeenText:
-	text "おい！ぽいすてきんし！"
+	text "おい おまえ！"
+	line "タバコの ポイすて きんしだよ！"
 	done
 
 CamperSidBeatenText:
-	text "ちゅういしただけだぞ…"
+	text "ちゅういした だけ なのに<……>"
 	done
 
 CamperSidAfterBattleText:
-	text "ごめん かんちがいだ。"
-	line "すててなかったね。"
+	text "タバコなんて すって ないね"
+	line "ボクの みまちがえ だった"
 	done
 
 PicnickerEdnaSeenText:
-	text "みんなでゴミは"
-	line "もちかえろうな。"
+	text "ゴミは きちんと じぶんで"
+	line "もちかえらなくちゃ いけないのよ！"
 	done
 
 PicnickerEdnaBeatenText:
-	text "あっ…まけた…"
+	text "ああ<……>"
+	line "まけちゃった<……>"
 	done
 
 PicnickerEdnaAfterBattleText:
-	text "せつでんもだいじだけど"
-	line "しぜんをまもるのもだいじ。"
+	text "でんきも たいせつ だけど"
+	line "しぜんも たいせつに してね"
 	done
 
 HikerTimSeenText:
-	text "シロガネやまこえてー"
+	text "やーまーは しろーがねー<……>"
 
-	para "シロガネやまって"
-	line "ジョウトだっけ？"
+	para "シロガネって やまが"
+	line "ジョウトに あるでしょ？"
 	done
 
 HikerTimBeatenText:
-	text "うたにむちゅうで……"
+	text "うたに むちゅうで"
+	line "ポケモン おろそか<……>"
 	done
 
 HikerTimAfterBattleText:
-	text "しょうぶでだいじなのは"
-	line "しゅうちゅうりょくだね。"
+	text "たたかいは しゅうちゅうりょく！"
 	done
 
 HikerSidneySeenText:
-	text "ひみつをおしえてあげる。"
-	line "でもさきにしょうぶね！"
+	text "ヒミツを おしえて あげよう！"
+	line "でも そのまえに ポケモンだ！"
 	done
 
 HikerSidneyBeatenText:
-	text "あらら しまった！"
-	line "まけちゃった……"
+	text "くそ！"
+	line "まけたか！"
 	done
 
 HikerSidneyAfterBattleText:
-	text "はつでんしょはあのおがわの"
-	line "むこうにあるわよ。"
+	text "ほそい かわを わたると"
+	line "おおきな はつでんしょが あるぜ"
 	done
 
 Route9SignText:
-	text "9ばんどうろ"
-
-	para "ハナダーイワヤマ"
+	text "ここは ９ばん どうろ"
+	line "ハナダ <……> イワヤマ トンネル"
 	done
 
 Route9_MapEvents:

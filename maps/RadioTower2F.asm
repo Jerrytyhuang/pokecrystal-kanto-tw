@@ -344,202 +344,231 @@ RadioTower2FPlayerWalksToMicrophoneMovement:
 	step_end
 
 RadioTower2FSuperNerdText:
-	text "どこでもラジオは"
-	line "きけるわよ。しゅうはすうを"
-	cont "あわせてみてね！"
+	text "どこでも ラジオは きけるからね！"
+	line "どこでも ラジオを きいてくれよ！"
 	done
 
 RadioTower2FTeacherText:
-	text "ラジオのこもりうたなら"
-	line "ポケモンもねむるかも"
-	cont "しれないね。"
+	text "ラジオから ながれる こもりうたでも"
+	line "ポケモンは ねむっちゃうのよ"
 	done
 
 RadioTower2FTeacherText_Rockets:
-	text "どうしてラジオとうを"
-	line "せんりょうするんだろう？"
+	text "ラジオきょくを せんりょう して"
+	line "どうする つもり なのかしら<……>？"
 	done
 
 RadioTowerJigglypuffText:
-	text "プリン：プリーン…"
+	text "プりンちゃん「ぷう<……> ぷぷう<……>"
 	done
 
 RadioTower2FBlackBelt1Text:
-	text "すみません かんけいしゃ"
-	line "いがいはたちいりきんしです。"
-	para "まえはちがったのに…"
-	line "きょくちょうのようすが"
-	cont "おかしいんです…"
+	text "ここからうえは かんけいしゃ いがい"
+	line "たちいりきんし なんだ<……>"
+
+	para "むかしは そんなこと なかったのに"
+	line "いまの きょくちょう おかしいよ"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "ごじゆうにけんがくどうぞ！"
-	para "きょくちょうももとのように"
-	line "やさしくなりました。"
+	text "どこでも けんがく じゆう だよ"
+	line "むかしの ように やさしい"
+	cont "きょくちょうに もどったんだよ！"
 	done
 
 GruntM4SeenText:
-	text "3ねんまえにかいさんさせられ"
-	line "たが ここでふたたび"
-	cont "ふっかつするのだ！"
+	text "３ねんまえ ロケットだんは"
+	line "かいさんに おいこまれた<……>"
+
+	para "だが われわれは"
+	line "ここで ふっかつ するのだ！"
 	done
 
 GruntM4BeatenText:
-	text "うわ！ちょうしにのるな！"
+	text "ぐう"
+	line "かわいくない やつ"
 	done
 
 GruntM4AfterBattleText:
-	text "ふっかつけいかくのじゃまは"
-	line "ぜったいにさせないぞ！"
+	text "おまえ なんかに"
+	line "ふっかつの じゃまは させないぞ！"
 	done
 
 GruntM5SeenText:
-	text "ポケモンをうばいとる"
-	line "ロケットだんだ！"
-	para "あくじはたのしいぜ！"
-	line "こわいか？"
+	text "おれたちは"
+	line "ポケモン マフィア ロケットだん！"
+	cont "わるいこと だいすき なのさ"
+
+	para "おっと おじけづいたか？"
 	done
 
 GruntM5BeatenText:
-	text "せいぎのみかたの"
-	line "つもりか？"
+	text "せいぎの みかたの つもりか？"
 	done
 
 GruntM5AfterBattleText:
-	text "まいにちあくことしてるわけじゃ"
-	line "ない。すきなことを"
-	cont "やってるだけさ。"
+	text "べつに おれたちは"
+	line "わるいこと してるわけ じゃない！"
+	cont "ただ すきなことを してるだけさ"
 	done
 
 GruntM6SeenText:
-	text "おいおいじゃまだぜ！"
+	text "おいおい！"
+	line "おれたちの じゃまを するんじゃねえ"
 	done
 
 GruntM6BeatenText:
-	text "うわあ こうさんだ。"
+	text "うう<……> まいった"
 	done
 
 GruntM6AfterBattleText:
-	text "かんぶがここをせんりょう"
-	line "している。"
-	para "おおきなけいかくがある"
-	line "みたいだけどなんかな？"
+	text "かんぶたちは ここを のっとり"
+	line "でかいことを する つもりらしい"
+	cont "さーて なにを するのかな？"
 	done
 
 GruntF2SeenText:
-	text "ハハハ！"
-	para "つまらんな せんりょうも"
-	line "かんたんすぎるぜ！"
-	para "たいくつしのぎになれ！"
+	text "ほほほ！"
+	line "かんたんに せんりょう できて"
+	cont "たいくつ だったの！"
+
+	para "あなた たのしませて くれる？"
 	done
 
 GruntF2BeatenText:
-	text "な なにものだ！？"
+	text "あなた なにもの！？"
 	done
 
 GruntF2AfterBattleText:
-	text "オレにかつとは…"
-	line "このかりはわすれないぞ"
+	text "わたしより つよいなんて<……>"
+
+	para "ゆるせない！"
 	done
 
 RadioTower2FBuenaShowIntroductionText:
-	text "アオイ：やあアオイよ"
-	para "「あいことば」という"
-	line "ラジオばんぐみしってる？"
-	para "ばんぐみでいったことばを"
-	line "おしえてくれたら"
-	cont "ポイントをあげるの。"
-	para "ポイントをあつめたら"
-	line "あそこのおあねさんと"
-	cont "けいひんにこうかんできるよ！"
-	para "ほら これがせんようの"
-	line "ポイントカードよ！"
+	text "アオイ「はーい わたし アオイ！"
+
+	para "あいことば っていう"
+	line "ラジオばんぐみ しってる？"
+
+	para "この ばんぐみで ながれている"
+	line "あいことばを わたしに おしえると"
+	cont "ポイントを もらえるの"
+
+	para "その ポイントを ためると"
+	line "そこにいる おねえさんが"
+	cont "すてきな けいひんと"
+	cont "こうかん してくれるのよ！"
+
+	para "はい！"
+
+	para "これが ポイントを ためる"
+	line "カードよ！"
+
+	para "あなたに あげるね！"
 	done
 
 RadioTower2FBuenaTuneInToMyShowText:
-	text "アオイ：わたくしのばんぐみを"
-	line "きいてね！"
+	text "アオイ「わたしの あいことば"
+	line "ばんぐみを よろしくね！"
 	done
 
 RadioTower2FBuenaDoYouKnowPasswordText:
-	text "アオイ：やあ！ばんぐみ"
-	line "きいてくれた？"
-	para "きょうのあいことばは？"
+	text "アオイ「わたしの ラジオばんぐみ"
+	line "きいて くれたかな？"
+
+	para "きょうの あいことば おぼえてる？"
 	done
 
 RadioTower2FBuenaJoinTheShowText:
-	text "アオイ：わあかんしゃ！"
-	para "おなまえは？"
-	para "……<PLAY_G> オーケー！"
-	para "さあ<PLAY_G> いっしょに"
-	line "さんかしよう！"
+	text "アオイ「わー どうも ありがとう！"
+	line "えっとー おなまえは？"
+
+	para "<……><PLAY_G>ね！"
+
+	para "それじゃ <PLAY_G>も"
+	line "ばんぐみに さんかしてね！"
 	done
 
 RadioTower2FBuenaEveryoneSayPasswordText:
-	text "アオイ：みんな"
-	line "じゅんびはいい？"
-	para "みんないっしょに"
-	line "<PLAY_G>のためさけぼう"
-	cont "さけぼう！"
+	text "アオイ「みんな いくわよ！"
+
+	para "<PLAY_G>が こたえる"
+	line "きょうの あいことば"
+
+	para "いっちゃってー！"
 	done
 
 RadioTower2FBuenaComeBackAfterListeningText:
-	text "アオイ：きいてから"
-	line "またきてね！オーケー？！"
+	text "アオイ「それじゃ"
+	line "ばんぐみを きいたら"
+	cont "また きてね！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
-	text "アオイ：ごめんね…"
-	para "1か1かいだけなの。。"
-	para "またあしたちょうせんしてね！"
+	text "アオイ「ごめんねー"
+	line "もんだいに こたえられるのは"
+	cont "いちにち いっかい だけなの"
+
+	para "また あした きてね！"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
-	text "アオイ：せいかい！"
-	para "ほんとうにきいてるのね！"
-	line "うれしいわ！"
-	para "1てんゲット！おめでとう"
+	text "アオイ「きゃー せいかいよ！"
+
+	para "ちゃんと きいて くれたのね！"
+	line "うれしいなー"
+
+	para "はい １ポイント あげまーす！"
+	line "おめでとう！！"
 	done
 
 RadioTower2FBuenaDidYouForgetText:
-	text "アオイ：あら…"
-	line "ちがうみたいよ…"
-	para "わすれちゃったかな？"
+	text "アオイ「あーん"
+	line "ざんねん はずれでーす！"
+
+	para "あいことば わすれちゃったかな？"
 	done
 
 RadioTower2FBuenaThanksForComingText:
-	text "アオイ：だいせいかい！"
-	line "ゲストは<PLAY_G>！"
-	cont "ありがとう！"
-	para "リスナーのみんなも"
-	line "あそびにきてね！"
-	cont "まってるよ！"
+	text "アオイ「はい！"
+	line "いま こたえて くれたのは"
+	cont "<PLAY_G> でしたー！"
+	cont "どうも ありがとう"
+
+	para "みんなも きてね！"
+	line "まってまーす！"
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "アオイ：え？きょうは…？"
-	para "「たすけて」だよ！"
+	text "アオイ「えっ！"
+	line "きょうの あいことば？"
+
+	para "もちろん たすけてー でしょ！"
 	done
 
 RadioTower2FBuenaCardIsFullText:
-	text "アオイ：ポイントが"
-	line "まんたんになったよ！"
-	para "すてきなけいひんと"
-	line "こうかんしてね！"
+	text "アオイ「ポイントが"
+	line "もう いっぱいです！"
+
+	para "けいひんと こうかん してね！"
 	done
 
 RadioTower2FBuenaTuneInAfterSixText:
-	text "アオイ：まいばん6じー"
-	line "0じにきいてね！！"
-	para "おわったらぜひ"
-	line "あそびにきてね！"
+	text "アオイ「あいことば ばんぐみは"
+	line "まいにち ごご６じから"
+	cont "０じまで やってまーす！"
+
+	para "ばんぐみ きいたら きてね！"
 	done
 
 RadioTower2FBuenaNoBlueCardText:
-	text "アオイ：ブルーカード"
-	line "わすれちゃった？"
-	para "カードがないと"
-	line "あげられないの。"
+	text "アオイ「あら？"
+	line "ブルーカードを もってくるの"
+	cont "わすれちゃったかな？"
+
+	para "ブルーカードが ないと"
+	line "ポイントを あげられないの…"
 	done
 
 RadioTower2FBuenaOfferPhoneNumberText:
@@ -556,56 +585,56 @@ RadioTower2FBuenaOfferPhoneNumberText:
 	done
 
 RadioTower2FBuenaOfferNumberAgainText:
-	text "アオイ：<PLAY_G> "
-	line "ばんごうとうろくする？？"
+	text "アオイ「<PLAY_G>"
+	line "わたしの でんわばんごう"
+	cont "とうろく する？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
-	text "<PLAYER>はアオイの"
-	line "ばんごうをとうろくした！"
+	text "<PLAYER>は アオイの"
+	line "でんわばんごうを とうろく した！"
 	done
 
 RadioTower2FBuenaCallMeText:
-	text "アオイ：でんわ"
-	line "まってるからね！"
+	text "アオイ「でんわ まってるね！"
 	done
 
 RadioTower2FBuenaSadRejectedText:
-	text "アオイ：あら…"
-	line "とくべつなのに…"
+	text "アオイ「えー とくべつ"
+	line "だいサービス なのになあ…"
 	done
 
 RadioTower2FBuenaYourPhoneIsFullText:
-	text "アオイ：<PLAY_G>の"
-	line "でんわちょういっぱい"
-	cont "みたいね…"
+	text "アオイ「<PLAY_G>の でんわ"
+	line "いっぱいで とうろく できないよー"
 	done
 
 RadioTower2FBuenaReceptionistPointsForPrizesText:
-	text "ためたポイントで"
-	line "すきなけいひんと"
-	cont "こうかんできるわよ！"
+	text "たまった ポイントを つかえば"
+	line "こちらで おすきな けいひんと"
+	cont "こうかん できます！"
 	done
 
 RadioTower2FBuenaReceptionistNoCardText:
-	text "ブルーカードがないと"
-	line "こうかんできないよ。"
-	cont "わすれないでね！"
+	text "ブルーカードを もっていないと"
+	line "けいひんと こうかん できません"
+
+	para "ブルーカードを わすれずに"
+	line "また きてくださいね！"
 	done
 
 RadioTower2FSalesSignText:
-	text "2かい はんばいぶ"
+	text "２かい <……> えいぎょうぶ"
 	done
 
 RadioTower2FOaksPKMNTalkSignText:
-	text "オーキドはかせの"
-	line "ポケモンこうざ"
-	para "にんきラジオばんぐみ！"
+	text "オーキドはかせの ポケモンこうざ"
+	line "こうひょう ほうそうちゅう！"
 	done
 
 RadioTower2FPokemonRadioSignText:
-	text "いつでもどこでも"
-	line "ポケモンラジオ"
+	text "２４じかん いつでも"
+	line "どこでも ポケモンラジオ"
 	done
 
 RadioTower2F_MapEvents:

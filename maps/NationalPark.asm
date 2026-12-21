@@ -306,86 +306,78 @@ NationalParkHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 NationalParkLassText:
-	text "ほら！わたしの"
-	line "カバンをみてよ！"
+	text "みて みて！"
+	line "わたしの バッグ！"
 
-	para "ずかんのおきにいりを"
-	line "プリントして"
-	cont "はってるの。"
+	para "だいすきな ポケモンの ずかんを"
+	line "プりントして はってるの！"
 	done
 
 NationalParkPokefanFText:
-	text "むすめからもらった"
-	line "メールだよ。よむと"
-	cont "げんきがでるんだ。"
+	text "この ちいさな かみはね"
+	line "むすめに もらった メールなの"
+	cont "うれしいわ"
 	done
 
 NationalParkTeacher1Text:
-	text "みんなよくきいて！"
+	text "はい ちゅうもーく！"
 
-	para "……おっと つい"
-	line "せんせいのくせが"
-	cont "でてしまうわね。"
+	para "<……>あら いけない"
+	line "きょうし してる クセが でちゃった"
 
-	para "あなたもポケモン"
-	line "トレーナーよね。"
+	para "あなた ポケモン トレーナーね"
 
-	para "がんばっているから"
-	line "これをあげるわ。"
+	para "いっしょうけんめい がんばってる"
+	line "みたいだから これを あげるわ！"
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "ポケモンにその"
-	line "せんせいのツメを"
-
-	para "もたせてみて。"
-	line "せんせいできるかも。"
+	text "その せんせいのツメ は"
+	line "ポケモンに もたせると"
+	cont "たまに せんせい こうげき を"
+	cont "するように なるのよ！"
 	done
 
 NationalParkYoungster1Text:
-	text "ずかんからプリントした"
-	line "シールであそんでるの。"
+	text "プりントした ポケモン ずかんで"
+	line "ともだちと あそんでるんだ！"
 	done
 
 NationalParkYoungster2Text:
-	text "かったらあいての"
-	line "シールがもらえるよ。"
+	text "かてば あいての ずかんシールを"
+	line "もらえるのさ！"
 	done
 
 NationalParkTeacher2Text:
-	text "こうえんのおさんぽはすき"
-	line "だけどくさむらには"
-	cont "はいらないようにしてる"
+	text "いつも こうえんを さんぽ してるの"
+	line "くさの なかには はいらないけどね"
 
-	para "トレーナーにすぐ"
-	line "みつかるからね……"
+	para "だって ポケモン トレーナーが"
+	line "しょうぶを しかけて くる からよ！"
 	done
 
 NationalParkPersianText:
-	text "ペルシアン:シャア！"
+	text "ぺルシアン「フ フシャーッ！"
 	done
 
 NationalParkGameboyKidText:
 	text "ポケモンずかんを"
-	line "プリントしてるとこ。"
+	line "プりンタで プりント してるんだ！"
 
-	para "メールやボックスも"
-	line "プリントできるよ。"
+	para "メールや パソコンの ボックスも"
+	line "プりントできるんだよ！"
 	done
 
 SchoolboyJack1SeenText:
-	text "ポケモンのせかいは"
-	line "とってもおくぶかい。"
+	text "ポケモンは おくが ふかい"
+	line "まだまだ しらないことが いっぱい"
 
-	para "まだわからないことも"
-	line "たくさんある。"
-
-	para "でもきみよりは"
-	line "くわしいはずさ！"
+	para "でもね ぼくの ちしきは"
+	line "きみ より たくさん あるよ！"
 	done
 
 SchoolboyJack1BeatenText:
-	text "な な なんだと？"
+	text "むむむ？"
 	done
 
 SchoolboyJackTradeMonText:
@@ -402,89 +394,83 @@ SchoolboyJackTradeMonText:
 	done
 
 PokefanfBeverly1SeenText:
-	text "わたしのポケモン"
-	line "すごくかわいいでしょ。"
-
-	para "どれだけじまんのこか"
-	line "おしえてあげるわ。"
-	cont "うつくしいこたちなの"
+	text "あたしの ポケモン"
+	line "かわいいんですのよ"
+	cont "ちょっと じまん させていただくわ"
 	done
 
 PokefanfBeverly1BeatenText:
-	text "じまんしょうぶなら"
-	line "まけないけど……"
+	text "しょうぶ じゃ かないませんわ"
+	line "じまん なら まけませんのに…"
 	done
 
 PokefanBeverlyCuteMonText:
-	text "きみのポケモンも"
-	line "なかなかかわいいわね。"
+	text "あなたの ポケモンちゃんも"
+	line "とっても キュートだと おもいますわ"
 	done
 
 PokefanmWilliamSeenText:
-	text "たとえすかれなくても"
-	line "わたしたちは"
-	cont "あいしつづけるの。"
-
-	para "それがポケモンファン"
-	line "ってものさ。"
+	text "ひたすらに ポケモンを かわいがる！"
+	line "きらわれても かわいがる！"
+	cont "それが だいすきクラブの きまり！"
 	done
 
 PokefanmWilliamBeatenText:
-	text "わ わたしのポケモン"
+	text "ポ ポケモンちゃん！"
 	done
 
 PokefanmWilliamAfterBattleText:
-	text "しょうぶはまけたけど"
-	line "かわいさなら"
-	cont "わたしのかちよ！"
+	text "しょうぶには まけた けど"
+	line "わしの ポケモンの ほうが"
+	cont "ラブりーだから わしの かち！"
 	done
 
 PokefanFBeverlyMarillFriendText:
-	text "ともだちがマリルを"
-	line "かってるの！"
+	text "おともだち マりル もってますの！"
+	line "マりルって かわいいですわよね"
 
-	para "すごくかわいいのよ。"
-
-	para "ああ わたしも"
-	line "マリルほしいな……"
+	para "いいわね マりル"
+	line "わたしも ほしいですわ…"
 	done
 
 LassKriseSeenText:
-	text "なあに？どうして"
-	line "じっとみてるの？"
+	text "なあに？"
+	line "ひとのかお じろじろ みて"
 
-	para "あ しょうぶしたいの？"
+	para "えっ しょうぶ なの"
 	done
 
 LassKriseBeatenText:
-	text "……むむっ……"
+	text "<……> うーん"
 	done
 
 LassKriseAfterBattleText:
-	text "かわいいからみてるのか"
-	line "とおもっちゃった！"
+	text "あたしが かわいいから"
+	line "じっと みてるのかと"
+	cont "おもっちゃった！"
 	done
 
 NationalParkRelaxationSquareText:
-	text "いこいのひろば"
-	line "しぜんこうえん"
+	text "いこいの ひろば"
+	line "しぜん こうえん"
 	done
 
 NationalParkBattleNoticeText:
-	text "なんてかいて"
-	line "あるのかな？"
+	text "チラシが はって ある！"
 
-	para "ポケモンしょうぶは"
-	line "くさむらのなかで。"
+	para "ポケモン しょうぶは"
+	line "くさむら だけで おねがいします"
 
-	para "しぜんこうえんかんりしつ"
+	para "<……>しぜん こうえん"
+	line "かんり じむしょ より<……>"
 	done
 
 NationalParkTrainerTipsText:
-	text "おとくなけいじばん"
+	text "おとくな けいじばん！"
 
-	para "メールをひらいて"
-	line "スタートでプリント。"
+	para "メールのがめんで"
+	line "スタートボタンを プッシュ！"
+	cont "メールを プりントできます！"
 	done
 
 NationalPark_MapEvents:

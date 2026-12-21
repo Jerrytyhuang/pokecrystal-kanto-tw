@@ -13,11 +13,9 @@ Route16FuchsiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 Route16FuchsiaSpeechHouseSuperNerdText:
-	text "サイクリングロードを"
-	line "ずっとくだっていくと"
-
-	para "セキチクシティに"
-	line "つくんだよ。"
+	text "サイクりング ロードを"
+	line "くだって いくと"
+	cont "セキチクシティへ いけるよ"
 	done
 
 Route16FuchsiaSpeechHouse_MapEvents:

@@ -154,76 +154,67 @@ RageCandyBarMerchantTryOneText:
 	done
 
 RageCandyBarMerchantSavorItText:
-	text "よし！じっくりあじわえ"
+	text "おう じっくり あじわいな！"
 	done
 
 RageCandyBarMerchantNotEnoughMoneyText:
-	text "おかねがたりないぞ。"
+	text "おかねが たりないよ"
 	done
 
 RageCandyBarMerchantRefusedText:
-	text "そうか ざんねんだ。"
+	text "あっ そう<……>"
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "どうぐがいっぱいで"
-	line "もてないぞ。"
+	text "それ いじょう もてないよ"
 	done
 
 RageCandyBarMerchantSoldOutText:
-	text "いかりまんじゅうは"
-	line "うりきれだよ。"
-
-	para "かたづけちゅうだ "
-	line "じゃまするなぼうず。"
+	text "いかりまんじゅうは うりきれ"
+	line "あとかたづけを してるんだ"
+	cont "さあ じゃま しないでおくれ"
 	done
 
 MahoganyTownGrampsText:
-	text "あばれてる ギャラドスを"
-	line "みに いくのかい？"
+	text "おまえさんも みずうみに いって"
+	line "ギャラドスの おどりを みるのかね"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "コイキングが いかりの"
-	line "みずうみに もどったぞ。"
-	cont "つりびとには いいニュースだな。"
+	text "いかりのみずうみ じゃがな"
+	line "コイキングが もどってきたらしいの"
+
+	para "これで みずうみの ほとりの"
+	line "つりびとも よろこんでるじゃろ"
 	done
 
 MahoganyTownFisherText:
-	text "せっかく きたんだから"
-	line "かんこう していってくれよな。"
+	text "ほらほら せっかく きたんだ"
+	line "ゆっくり かんこう しなよ"
 
-	para "いまなら きたの"
-	line "いかりのみずうみへ"
-	cont "いってみるといいぞ。"
+	para "いま きたにある"
+	line "いかりのみずうみが みもの だぜ"
 	done
 
 MahoganyTownLassText:
-	text "おばあちゃんのみせにも"
-	line "よってみな！ほかでは"
-	cont "かえないものが"
-	cont "うってるぞ。"
+	text "おばあちゃんの おみせに よってって"
+	line "ここでしか かえないものも あるのよ"
 	done
 
 MahoganyTownSignText:
-	text "チョウジタウン"
-
-	para "ようこそ"
-	line "にんじゃのさとへ"
+	text "ここは チョウジ タウン"
+	line "ようこそ にんじゃの さとへ"
 	done
 
 MahoganyTownRagecandybarSignText:
-	text "チョウジにきたら"
-	line "いかりまんじゅうを"
-	cont "わすれるなよ！"
+	text "チョウジ タウンに きたなら"
+	line "めいぶつ （いかりまんじゅう）！！"
 	done
 
 MahoganyGymSignText:
-	text "チョウジタウンジム"
-	line "リーダー：ヤナギ"
-
-	para "ふゆのきびしさを"
-	line "おしえるひと"
+	text "チョウジ タウン ポケモンジム"
+	line "りーダー ヤナギ"
+	cont "ふゆの きびしさを おしえるもの"
 	done
 
 MahoganyTown_MapEvents:

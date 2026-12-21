@@ -382,119 +382,120 @@ CherrygroveCity_EthanExits:
 	step_end
 
 GuideGentIntroText:
-	text "きみ しんじんの"
-	line "トレーナー だな？"
-	cont "みれば わかるぞ！"
-	para "だいじょうぶ！"
-	line "だれだって さいしょは"
-	cont "しんじん なのだ！"
-	para "よかったら "
-	line "わしが いろいろ"
-	cont "おしえて やろう。"
+	text "おまえさん しんまいトレーナーだろ？"
+	line "ずぼし じゃな！"
+
+	para "よいよい"
+	line "だれだって はじめてはある"
+
+	para "よければ わしが"
+	line "いろいろと おしえて やろうかの？"
 	done
 
 GuideGentTourText1:
-	text "よし それでは"
-	line "ついて おいで！"
+	text "よし ばっちり あんない するぞ！"
 	done
 
 GuideGentPokecenterText:
-	text "ポケモンセンター だ。"
-	line "すぐに ポケモンを"
-	cont "なおして くれるぞ。"
-	para "よく つかうから"
-	line "おぼえて おくと"
-	cont "べんり じゃ。"
+	text "ここは ポケモンセンター！"
+	line "きずついた ポケモンを あずけると"
+	cont "あっというまに なおしてくれる！"
+
+	para "これからさき なんかいも"
+	line "せわに なるじゃろう"
+	cont "おぼえておいた ほうが ええぞ！"
 	done
 
 GuideGentMartText:
-	text "ここは"
-	line "フレンドリィショップ。"
-	para "モンスターボールや"
-	line "べんりな どうぐを"
-	cont "うって いる"
-	cont "おみせ だよ。"
+	text "ここは フレンドりィショップ！"
+	line "ポケモンを つかまえる ボールとか"
+	cont "いろんな グッズが うってるぞ！"
 	done
 
 GuideGentRoute30Text:
-	text "この さきは"
-	line "30ばん どうろだ。"
-	para "トレーナーたちが"
-	line "じまんの ポケモンで"
-	cont "しょうぶ してくるぞ。"
+	text "このさきは ３０ばん どうろ！"
+	line "みんな じまんの ポケモンを"
+	cont "たたかわせて いるぞ！"
 	done
 
 GuideGentSeaText:
-	text "みれば わかるとおり"
-	line "ここは うみだ。"
-	para "みずの なかにしか"
-	line "いないポケモンもいる。"
+	text "ここは ごらんのとおり うみ！"
+
+	para "みずの なかにしか いない"
+	line "ポケモンも いるんじゃ！"
 	done
 
 GuideGentGiftText:
-	text "ここが…"
-	para "わしの いえだ！"
-	line "つきあってありがとう。"
-	para "おれいを あげよう。"
+	text "ここは<……>"
+
+	para "わしの いえじゃ"
+	line "つきあってくれて ありがとよ"
+
+	para "こいつは おれい じゃ"
 	done
 
 GotMapCardText:
-	text "<PLAYER>の ポケギアに"
-	line "マップカードが"
-	cont "はいった！"
+	text "<PLAYER>の ポケモンギアで"
+	line "マップが みられるように なった！"
 	done
 
 GuideGentPokegearText:
-	text "ポケギアは カードが"
-	line "ふえるほど"
-	cont "べんりに なるぞ。"
-	para "よい たびを！"
+	text "ポケモンギアは"
+	line "べんりカード を とりつけると"
+	cont "どんどん べんりに なるのじゃ！"
+
+	para "それじゃ がんばるんじゃぞ！"
 	done
 
 GuideGentNoText:
-	text "おお…"
-	line "しゅみ なんだがな…"
-	para "まあ きたくなったら"
-	line "いつでも きてくれ。"
+	text "そうか<……>"
+	line "わしの たのしみ なんじゃが<……>"
+	cont "まあ ええ きがむいたら おいで"
 	done
 
 CherrygroveRivalText_Seen:
 	text "<……> <……> <……>"
-	para "けんきゅうじょで"
-	line "ポケモン もらったのか"
-	para "もったいない。"
-	line "おまえみたいなよわいや"
+
+	para "おまえ けんきゅうしょで"
+	line "ポケモン もらってたな"
+	cont "よわいくせに もったいないぜ"
+
 	para "<……> <……> <……>"
-	para "わからん のか？？"
-	para "ふん おれだって"
-	line "つよいポケモンもってる"
-	para "みせて やるよ！"
+
+	para "なんだよ なに いわれてるのか"
+	line "わからないのか"
+
+	para "<……> だったら しかたない"
+	line "オレも いいポケモン もってるからな"
+	cont "どういうことか おしえて やるよ"
 	done
 
 RivalCherrygroveWinText:
-	text "ふん。"
-	line "かって うれしいか？"
+	text "<……> フン！"
+	line "かてて うれしいか？"
 	done
 
 CherrygroveRivalText_YouLost:
 	text "<……> <……> <……>"
-	para "おれのなは ？？？。"
-	para "せかいで いちばん"
-	line "つよい トレーナーに"
-	cont "なって やる。"
+
+	para "オレの なまえは ？？？"
+
+	para "せかいで いちばん つよい"
+	line "ポケモントレーナーになる おとこ さ"
 	done
 
 RivalCherrygroveLossText:
-	text "ふん。"
-	line "じかんの むだだ。"
+	text "<……> フン！"
+	line "じかんの むだ だったか"
 	done
 
 CherrygroveRivalText_YouWon:
 	text "<……> <……> <……>"
-	para "おれのなは ？？？。"
-	para "せかいで いちばん"
-	line "つよい トレーナーに"
-	cont "なって やる。"
+
+	para "オレの なまえは ？？？"
+
+	para "せかいで いちばん つよい"
+	line "ポケモントレーナーになる おとこ さ"
 	done
 
 CherrygroveEthanBeforeText:
@@ -533,55 +534,53 @@ CherrygroveEthanAfterLossText:
 	done
 
 CherrygroveTeacherText_NoMapCard:
-	text "ポケモンセンターの"
-	line "となりの おじいさんに"
-	cont "はなした かい？"
-	para "ポケギアに ジョウトの"
-	line "マップを いれて"
-	cont "くれる よ。"
+	text "ポケモンセンターの そばに いる"
+	line "おじいさんの はなし きいた？"
+
+	para "あなたの もってる ポケギアで"
+	line "ジョウトちほうの タウンマップが"
+	cont "みられるように してもらえるわ"
 	done
 
 CherrygroveTeacherText_HaveMapCard:
-	text "ポケモンといっしょなら"
-	line "どこでも たのしいよ。"
+	text "ポケモンと いっしょなら"
+	line "どこに いくのも たのしいわよね"
 	done
 
 CherrygroveYoungsterText_NoPokedex:
-	text "ポケモンじいさんのいえ"
-	line "は もっと さきだよ。"
+	text "ポケモンじいさんの いえ"
+	line "ここから けっこう さき だよ"
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "みちの トレーナーと"
-	line "しょうぶ したんだ。"
-	para "ぼくの ポケモン"
-	line "ボロボロに まけたよ！"
-	para "ポケモンセンターへ"
-	line "いかなきゃ なあ。"
+	text "どうろに たってる トレーナーと"
+	line "ゆうかんに たたかったんだけど<……>"
+
+	para "ぼくの ポケモン まけて "
+	line "ボロボロに なっちゃった<……>"
+	cont "ポケモンセンターに いかないと<……>"
 	done
 
 MysticWaterGuyTextBefore:
-	text "つかまえた ポケモンが"
-	line "どうぐをもってたんだ。"
-	para "たしか"
-	line "しんぴのしずく かな。"
-	para "ぼくは つかわないけど"
-	line "きみ いる？"
+	text "このまえ つった ポケモンが"
+	line "どうぐを もってたよ"
+
+	para "しんぴのしずく っていうらしいけど"
+	line "わし ポケモン つるだけだから"
+	cont "よかったら きみ もっていきなよ"
 	done
 
 MysticWaterGuyTextAfter:
-	text "じゃ つりを"
-	line "つづける よ。"
+	text "さてと んじゃ つりを つづけるか"
 	done
 
 CherrygroveCitySignText:
-	text "ヨシノシティ"
-	para "かわいく かおる"
-	line "はなの まち"
+	text "ここは ヨシノ シティ"
+	line "かわいい はなの かおる まち"
 	done
 
 GuideGentsHouseSignText:
-	text "あんないじいさんのいえ"
+	text "ここは あんない じいさん のいえ"
 	done
 
 CherrygroveCity_MapEvents:

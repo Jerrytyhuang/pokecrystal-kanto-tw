@@ -7,10 +7,8 @@ VictoryRoadEntranceSign:
 	jumptext VictoryRoadEntranceSignText
 
 VictoryRoadEntranceSignText:
-	text "ポケモンリーグ"
-
-	para "チャンピオンロード"
-	line "いりぐち"
+	text "ここは ポケモン りーグ"
+	line "チャンピオンロード いりぐち"
 	done
 
 Route22_MapEvents:

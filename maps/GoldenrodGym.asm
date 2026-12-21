@@ -183,156 +183,172 @@ BridgetWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "やあ！わたくしはアカネ！"
-	para "みんなポケモンやってる"
-	line "からわたくしもはじめたの！"
-	para "ちょうカワイイよね！！"
-	para "わたくしとたたかうの？"
-	line "つよいんだからね！"
+	text "はーい！"
+	line "うちが アカネちゃーん！！"
+
+	para "みんな ポケモン やってるやん"
+	line "うちも はじめたら"
+	cont "もー めっちゃ かわいーて！"
+
+	para "えー ちょうせん するの？"
+	line "ゆうとくけど うち"
+	cont "めっちゃ つよいで！"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "うっ…"
-	para "…うわーん！"
-	line "ひどーい！"
-	para "ほんきだすなんて"
-	line "いじわるっ！"
+	text "うう<……>"
+
+	para "<……> うわーん！！"
+	line "ひどいよ ひどいよ！！"
+
+	para "むきに なんないでよ！！"
+	line "もお こども なんやから<……>"
 	done
 
 WhitneyYouMeanieText:
-	text "うわーん！"
-	para "うわーん！"
-	para "…ぐすん…"
-	line "ひどいよぉ！"
+	text "わーん！！"
+
+	para "わーん！！"
+
+	para "<……> ぐっすん ひっぐ"
+	line "<……> ひどいよお！！"
 	done
 
 WhitneyWhatDoYouWantText:
-	text "…ぐすん…"
-	para "え？なに？"
-	line "バッジのこと？"
-	para "あ わすれてた。"
-	line "レギュラーバッジよ。"
+	text "<……>ぐすん"
+
+	para "なに？ まだ なんか あるの？"
+	line "ああ バッジ？"
+
+	para "ごめん わすれてた"
+	line "はい レギュラーバッジ"
+	cont "これが ほしいんでしょ！"
 	done
 
 PlayerReceivedPlainBadgeText:
-	text "<PLAYER>は"
-	line "バッジをうけとった！"
+	text "<PLAYER>は アカネから"
+	line "レギュラーバッジを もらった！"
 	done
 
 WhitneyPlainBadgeText:
-	text "バッジがあれば"
-	line "せんとうのそとでも"
-	cont "かいりきがつかえるよ。"
-	para "それにすばやさも"
-	line "アップするよ！"
-	para "そうだ これも"
-	line "あげるね！"
+	text "レギュラーバッジを もってると"
+	line "たたかってない ときでも"
+	cont "かいりきの わざが つかえるし"
+	cont "ポケモンの すばやさも あがるんよ"
+
+	para "あとは これも あげる！"
 	done
 
 WhitneyAttractText:
-	text "それはメロメロ！"
-	line "ポケモンのみりょくを"
-	cont "ひきだすわざよ。"
-	para "わたくしみたいなびしょうじょに"
-	line "ピッタリでしょ？"
+	text "なかみは メロメロ ゆーて"
+	line "ポケモンの みりょくを"
+	cont "さいだいげんに つかう わざ やねん"
+	cont "かわいー うちに ぴったし やろ？"
 	done
 
 WhitneyGoodCryText:
-	text "ああーないたら"
-	line "スッキリした！"
-	para "またあそびにきてね！"
+	text "ふう！"
+	line "ないたら すっきり しちゃった！"
+
+	para "ほな また あそびに おいでーな！"
 	line "バイバイ！"
 	done
 
 LassCarrieSeenText:
-	text "かわいいからって"
-	line "ゆだんしないで！"
-	cont "つよいんだから！"
+	text "あたしの ポケモン かわいいからって"
+	line "ゆだんしてると いたいめ みるわよ！"
 	done
 
 LassCarrieBeatenText:
-	text "くやしい…よわいって"
-	line "おもってたのに…"
+	text "やっちゃった<……>"
+	line "あたしが ゆだん しちゃったみたい"
 	done
 
 LassCarrieAfterBattleText:
-	text "わたくしのポケモンもわたくしを"
-	line "かわいいっておもうかな"
+	text "ポケモンのほうは"
+	line "あたしのこと かわいいって"
+	cont "おもって くれてるのかな？"
 	done
 
 LassBridgetSeenText:
-	text "つよいポケモンより"
-	line "かわいいポケモンが"
-	cont "すき！"
-	para "でもうちのこは"
-	line "かわいくてつよいよ！"
+	text "つよい ポケモン より"
+	line "かわいい ポケモンが すきー！"
+
+	para "でも あたしが もってるのは"
+	line "つよくて かわいい ポケモンよ！"
 	done
 
 LassBridgetBeatenText:
-	text "いや いやいや！"
+	text "あーん ダメダメー！"
 	done
 
 LassBridgetAfterBattleText:
-	text "アカネにかちたいのに"
-	line "…くやしいわ。"
-	para "だいじょうぶ！まけたら"
-	line "またがんばればいいの！！"
+	text "アカネちゃんに かてるよう"
+	line "がんばってるのに まだまだ なのかな"
+	cont "なーんか おちこんじゃう<……>"
+
+	para "なーんてね"
+	line "まけたら つぎ がんばればいいのよ！"
 	done
 
 BridgetWhitneyCriesText:
-	text "アカネをなかせちゃ"
-	line "ったわね。"
-	para "だいじょうぶ すぐなき"
-	line "やむわ。まけると"
-	cont "いつもなくの。"
+	text "あーあ アカネちゃん"
+	line "なかしちゃったのね"
+
+	para "だいじょうぶ！"
+	line "しばらくしたら なきやむから"
+	cont "まけると いつも ないちゃうのよ"
 	done
 
 BeautyVictoriaSeenText:
-	text "あらかわいい"
-	line "トレーナーね！"
-	para "きにはいったけど"
-	line "てかげんしないわよ！"
+	text "あら かわいい トレーナーね！"
+	line "おねーさん きにいっちゃった！"
+	cont "でも てかげんは しないわよ！"
 	done
 
 BeautyVictoriaBeatenText:
-	text "あれ もう"
-	line "おわっちゃった？"
+	text "えーと<……>"
+	line "あら おわってる？"
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "わたくしにかつなんて"
-	line "ほんとうにつよいわね！"
-	cont "がんばってね！"
+	text "おねーさんを まかすなんて"
+	line "すごい すごーい！"
+	cont "その ちょうしで がんばってね"
 	done
 
 BeautySamanthaSeenText:
-	text "ほんきをださないと"
-	line "こてんぱんにするわ！"
+	text "ほんきで こないと"
+	line "きつーいの おみまい しちゃうわよ！"
 	done
 
 BeautySamanthaBeatenText:
-	text "うそ！あ ニャース"
-	line "ごめんね！"
+	text "いやーん！！"
+	line "ごめんね わたしの ニャースちゃん"
 	done
 
 BeautySamanthaAfterBattleText:
-	text "いろなタイプように"
-	line "わざをおぼえさせたの。……"
+	text "どんな タイプの ポケモンも"
+	line "こうげき できるように"
+	cont "わざを おしえたんだけどな"
 	done
 
 GoldenrodGymGuideText:
-	text "ようみらいのおうじゃ！"
-	para "このジムはぜんいん"
-	line "ノーマルタイプの"
-	cont "つかいてだぜ。"
-	para "かくとうタイプが"
-	line "オススメだぜ。"
+	text "おーす！"
+	line "みらいの チャンピオン！"
+
+	para "この ジムは"
+	line "ノーマルタイプ ポケモンの"
+	cont "つかいてが あつまっている！"
+
+	para "たたかわせる なら"
+	line "かくとうタイプの"
+	cont "ポケモンが おすすめ だな！"
 	done
 
 GoldenrodGymGuideWinText:
-	text "かったのか！すごい！"
-	line "オレはおあねさんたちを"
-	cont "ながめてたぜ。"
+	text "かったか？ それは よかった！"
+	line "おれは おんなのこに みとれていたよ"
 	done
 
 GoldenrodGym_MapEvents:

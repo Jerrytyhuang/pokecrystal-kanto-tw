@@ -23,22 +23,18 @@ Route19FuchsiaGateOfficerScript:
 	end
 
 Route19FuchsiaGateOfficerText:
-	text "グレンしまのひやまが"
-	line "ふんかしたんだ。"
+	text "グレンの ふんかで"
+	line "１９ばん すいどうの みちが"
+	cont "いわで とおれなく なってるよ"
 
-	para "ふんしゅつしたいわで19ばん"
-	line "すいどうがつうこうとめに"
-	cont "なっているよ。"
-
-	para "グレンのひとたちは"
-	line "ぶじかなあ……"
+	para "グレンタウンの ひとたちって"
+	line "だいじょうぶかなぁ？"
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "いまかいのふんかでけがにんは"
-	line "いなかったそうだよ。"
-
-	para "ほんとうによかったな！"
+	text "グレンタウンの ひとって"
+	line "みんな ぶじだった みたいだね"
+	cont "よかった よかった"
 	done
 
 Route19FuchsiaGate_MapEvents:

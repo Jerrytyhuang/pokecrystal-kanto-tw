@@ -17,21 +17,20 @@ CherrygroveGymSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CherrygroveGymSpeechHousePokefanMText:
-	text "トレーナーとしての"
-	line "じつりょくを"
-	cont "しりたいのかい？"
-	para "それならジョウトの"
-	line "ポケモンジムをまわって"
-	cont "バッジをあつめな。"
+	text "ポケモントレーナー として"
+	line "じつりょくを たしかめるのか？"
+
+	para "だったら ジョウトちほうの"
+	line "かくちに ある ポケモンジムで"
+	cont "バッジを あつめる ことだな！"
 	done
 
 CherrygroveGymSpeechHouseBugCatcherText:
-	text "おおきくなったら"
-	line "ジムリーダーになるぞ！"
-	para "ともだちのポケモンと"
-	line "しょうぶして"
-	cont "つよくしているん"
-	cont "だよ！"
+	text "ぼく おおきくなったら"
+	line "がんばって ジムりーダーに なる！"
+
+	para "そのため ともだちの ポケモンと"
+	line "たたかわせて きたえるんだ！"
 	done
 
 CherrygroveGymSpeechHouse_MapEvents:

@@ -40,43 +40,39 @@ SandstormHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 SandstormHouseWomanText1:
-	text "ポケモンをつれて"
-	line "どこへいくの？"
-	para "ポケモンリーグ？"
-	para "きみのポケモンは"
-	line "きみをしんじて"
-	cont "かてるかな？"
-	para "みせてごらん……"
+	text "ひょひょひょ"
+	line "ポケモンつれて どこ いくんじゃ？"
+
+	para "ポケモン りーグか"
+	line "かちぬけるほど つよい"
+	cont "きずなを もっておるのか？"
+
+	para "どれどれ おぬしの ポケモン<……>"
 	done
 
 SandstormHouseWomanLoyalText:
-	text "おお！"
-	line "ポケモンがきみを"
-	cont "しんらいしてるね。"
-	para "いいトレーナーに"
-	line "あえてうれしいよ。"
-	para "ほれ これをやろう。"
-	line "きをつけていくんだよ。"
+	text "おお けっこう なついとるの"
+	line "いいトレーナー みると うれしいの"
+
+	para "これは せんべつ！"
+	line "もって いきなさいよ"
 	done
 
 SandstormHouseSandstormDescription:
-	text "わざマシン37は"
-	line "すなあらしだ。"
-	para "りょうほうにダメージを"
-	line "あたえるわざさ。"
-	para "じょうきゅうしゃむけだ。"
-	para "ためしてみるがいい。"
-	line "がんばってね！"
+	text "わざマシン３７は すなあらし！"
+
+	para "つかうと おたがい ダメージをうける"
+	line "じょうきゅうしゃ むけの わざ"
+
+	para "まっ がんばりなさいよ"
 	done
 
 SandstormHouseWomanDisloyalText:
-	text "もっとしんらい"
-	line "してくれないと"
-	cont "このさき"
-	cont "たいへんだよ。"
-	para "しんらいこそ"
-	line "ポケモンとトレーナーの"
-	cont "きずなだからね。"
+	text "もうちっと なついてもらわんと"
+	line "かちぬくのは きびしそうじゃの"
+
+	para "トレーナーと ポケモンを つなぐのは"
+	line "しんらい じゃからの"
 	done
 
 Route27SandstormHouse_MapEvents:

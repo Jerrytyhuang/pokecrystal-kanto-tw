@@ -36,34 +36,33 @@ SuperRodHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 OfferSuperRodText:
-	text "わしはつりめいじんてい。"
+	text "わしは つりオヤジ おとうと！"
+	line "キミは つりが すきそうな"
+	cont "かおを しておるな！"
+	cont "わしの め に くるいは ない！"
 
-	para "きみもつりが"
-	line "すきそうだな！"
-
-	para "どうだい？"
+	para "どうじゃ？"
 	line "あたりだろう？"
 	done
 
 GiveSuperRodText:
-	text "そうだろそうだろ！"
-	line "おもったとおりだ！"
-
-	para "ほれ つりなかまよ！"
-	line "すごいつりざおだ！"
+	text "うむ うむ！"
+	line "おもった とおりじゃ！"
+	cont "つりずきの キミに これを やろう！"
+	cont "すごいつりざお じゃ！"
 	done
 
 GaveSuperRodText:
-	text "みずがあればどこでも"
-	line "つりをしてごらん。"
+	text "いろんな ところで"
+	line "つりを たのしんでくれ！"
 
-	para "さおがちがうと"
-	line "つれるポケモンもちがう"
+	para "つかう つりざおで"
+	line "つれる ポケモンが ちがうぞ！"
 	done
 
 DontWantSuperRodText:
-	text "あれ？わしのめの"
-	line "まちがいだったか？"
+	text "ありゃ？"
+	line "わしの よそうが はずれたな<……>"
 	done
 
 Route12SuperRodHouse_MapEvents:

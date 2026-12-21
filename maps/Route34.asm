@@ -506,13 +506,12 @@ Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
 	step_end
 
 YoungsterSamuelSeenText:
-	text "ここはぼくの"
-	line "とっくんじょうだ！"
+	text "この あたりは おれの"
+	line "れんしゅう ばしょ なんだ！"
 	done
 
 YoungsterSamuelBeatenText:
-	text "とおりすがりに"
-	line "まけるなんて！"
+	text "とおりすがりの やつに まけた！"
 	done
 
 YoungsterSamuelMobileText: ; unreferenced
@@ -522,182 +521,183 @@ YoungsterSamuelMobileText: ; unreferenced
 	done
 
 YoungsterSamuelAfterText:
-	text "もっと とっくんするぞ！"
-	line "ジムリーダーに なりたいからね。"
+	text "きみ もう コガネに いった？"
+	line "ポケモンセンターが かわってて"
+	cont "びっくり しただろ？"
 	done
 
 YoungsterIanSeenText:
-	text "クラスで いちばん"
-	line "ポケモンが つよいんだ！"
+	text "ぼく クラスで いちばん"
+	line "ポケモン つよいんだよ！"
 	done
 
 YoungsterIanBeatenText:
-	text "まさか！ もっと つよい"
-	line "トレーナーが いるとは！"
+	text "トホホ<……>"
+	line "うえには うえが いるのか<……>"
 	done
 
 YoungsterIanAfterText:
-	text "これからも がんばって"
-	line "クラスの にんきものに なるんだ！"
+	text "クラスで じまん するため"
+	line "いろいろ どりょく してるんだ"
 	done
 
 CamperTodd1SeenText:
-	text "そだてかたには じしんが あるんだ。"
-	line "みていくかい？"
+	text "ポケモン そだてるの じしん あるよ"
+	line "ちょっと しょうぶ しようよ！"
 	done
 
 CamperTodd1BeatenText:
-	text "そだてかたが"
-	line "まちがっていたのかな……"
+	text "そだてかた まちがえたかな？"
 	done
 
 CamperTodd1AfterText:
-	text "そだてやに あずけたり"
-	line "どうぐを つかったり"
-	cont "してみようかな……"
+	text "うーん…"
+	line "そだてやさんに あずけようかな？"
+	cont "どうぐを つかおうかな？"
 	done
 
 CamperToddSaleText:
-	text "あおぞらの したで おかいもの！"
-	line "おくじょうの ふんいき"
-	cont "さいこうだな！"
+	text "そらの したで かいもの！"
+	line "おくじょうは きぶん いいよねー"
 	done
 
 PicnickerGina1SeenText:
-	text "トレーナーさんね？"
-	line "れんしゅう しようよ！"
+	text "あなた ポケモン トレーナーなの？"
+	line "じゃ れんしゅうあいてに なってよ！"
 	done
 
 PicnickerGina1BeatenText:
-	text "やっぱり かてないわ……"
+	text "だめ！"
+	line "ぜんぜん かてないわ！"
 	done
 
 PicnickerGina1AfterText:
-	text "つよすぎて れんしゅうに"
-	line "ならないわよ。"
+	text "あなた じゃ つよすぎて"
+	line "れんしゅうに ならないわ！"
 	done
 
 OfficerKeithSeenText:
-	text "だれだ？"
-	line "なに してるんだ？"
+	text "きみ きみ"
+	line "そこで なに してるのかね？"
 	done
 
 OfficerKeithWinText:
-	text "こどもにしては なかなか やるな。"
+	text "つよい おこさま だね！"
 	done
 
 OfficerKeithAfterText:
-	text "きょうは いじょうなし！"
-	line "いいこにして わるさは するなよ。"
+	text "みまわり いじょう なし！"
+	line "きみも きを つけるんだよ"
 	done
 
 OfficerKeithDaytimeText:
-	text "パトロールちゅうだ。"
-	line "ふしんしゃが いないか みてるぞ。"
+	text "あやしい にんげんが いないか"
+	line "みまわって いるのです"
 	done
 
 PokefanmBrandonSeenText:
-	text "そだてやから ひきとったばかりだ！"
-	line "どれくらい つよく なったかな！"
+	text "そだてやさん から"
+	line "ひきとったばかりの ポケモン"
+	cont "どれだけ つよくなったか みるぞ！"
 	done
 
 PokefanmBrandonBeatenText:
-	text "どうして こうなる？"
+	text "なんで そーなるの！？"
 	done
 
 PokefanmBrandonAfterText:
-	text "しらない ワザを おぼえてて"
-	line "おどろいたよ！"
+	text "ポケモン いつのまにか"
+	line "しらない わざを おぼえてたから"
+	cont "わしが とまどって しまった"
 	done
 
 CooltrainerfIreneSeenText:
-	text "エリン「きゃあ！"
-	line "みつかっちゃった！"
+	text "マりサ「きゃっ！"
+	line "しらないこが きたわっ！"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "エリン「うう……"
-	line "つよすぎるよー！"
+	text "マりサ「いやーん つよいわ！"
 	done
 
 CooltrainerfIreneAfterText1:
-	text "エリン「おねえちゃんが"
-	line "かたきを とるわ！"
+	text "マりサ「マりア おねえさんに"
+	line "しかえし してもらうからっ！"
 	done
 
 CooltrainerfIreneAfterText2:
-	text "エリン「この はまべ"
-	line "すてきでしょ？"
-	cont "わたしたちの ひみつの ばしょなの！"
+	text "マりサ「きれいな すなはまでしょ？"
+	line "わたしたちの ヒミツのばしょ なの！"
 	done
 
 CooltrainerfJennSeenText:
-	text "ジェーン「エリンを いじめて"
-	line "にげるきね！"
+	text "マりカ「よくも やったわね！"
+	line "マりサの かたきっ！"
 	done
 
 CooltrainerfJennBeatenText:
-	text "ジェーン「ごめんね エリン！"
-	line "まけたわ！"
+	text "マりカ「ごめんなさい"
+	line "マりサ！ ねえさん！"
 	done
 
 CooltrainerfJennAfterText1:
-	text "ジェーン「ちょうしに のらないでね！"
-	line "おねえさまは つよいわ！"
+	text "マりカ「ゆだん しない ことね！"
+	line "マりアねえさんは つよいわよ！"
 	done
 
 CooltrainerfJennAfterText2:
-	text "ジェーン「おひさま あびると"
-	line "げんきに なるわね。"
+	text "マりカ「おひさまの ひかりは"
+	line "からだを じょうぶに するのよ！"
 	done
 
 CooltrainerfKateSeenText:
-	text "ケイト「いもうとたちに"
-	line "なに したのよ！"
+	text "マりア「いもうと たちを"
+	line "ずいぶん かわいがって くれたわね！"
 	done
 
 CooltrainerfKateBeatenText:
-	text "ケイト「まさか！"
-	line "まけるなんて……"
+	text "マりア「わたしが"
+	line "まける なんてっ！"
 	done
 
 CooltrainerfKateOfferSoftSandText:
-	text "ケイト「つよいわね。"
-	line "かなわないわ。"
+	text "マりア「つよいのね"
+	line "まけたわ かんぺきに<……>"
 
-	para "これを あげる。"
-	line "うけとる しかく ありよ！"
+	para "これを あげるわ！"
 	done
 
 CooltrainerfKateAfterText:
-	text "ケイト「いきなり しょうぶして"
-	line "ごめんね。"
+	text "マりア「ごめんなさい"
+	line "いきなり たたかいを いどんで"
 
-	para "ここまで くるひとが いるとは"
-	line "おもわなくて おどろいたわ。"
+	para "だれも こないと おもってたから"
+	line "すこし びっくり したの"
 	done
 
 Route34IlexForestSignText:
-	text "このさき ウバメのもり"
+	text "ゲートを ぬけると ウバメのもり"
 	done
 
 Route34SignText:
-	text "34ばんどうろ"
-	line "コガネ - ヒワダ"
-	cont "ウバメのもり けいゆ"
+	text "ここは ３４ばん どうろ"
+	line "コガネシティ <……> ヒワダタウン"
+	cont "とちゅう ウバメのもり"
 	done
 
 Route34TrainerTipsText:
 	text "おとくな けいじばん！"
 
-	para "きのみの きは まいにち"
-	line "あたらしい みを つける。"
-	cont "どのきに なるか おぼえよう！"
+	para "みのなるきは １にち たつと"
+	line "あたらしい きのみを つけます"
+
+	para "どこに なにが なるか"
+	line "おぼえておいて また きましょう！"
 	done
 
 DayCareSignText:
-	text "ポケモン そだてや"
-	line "たいせつな ポケモン おあずかり！"
+	text "ここは そだてや"
+	line "あなたの ポケモン そだてます"
 	done
 
 Route34_MapEvents:

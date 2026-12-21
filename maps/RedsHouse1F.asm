@@ -52,10 +52,8 @@ RedsMomAfterText:
 	done
 
 RedsHouse1FTVText:
-	text "ジョウトではみれない"
-	line "ばんぐみがあるけど…"
-
-	para "でかけるほうがさきね！"
+	text "ジョウトでは みたこと ない"
+	line "ばんぐみを ほうそう してる<……>！"
 	done
 
 RedsHouse1F_MapEvents:

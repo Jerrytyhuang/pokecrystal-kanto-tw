@@ -29,23 +29,23 @@ SilphCoOfficerScript:
 
 SilphCoReceptionistText:
 	text "いらっしゃいませ！"
-	line "シルフカンパニーほんしゃ"
+	line "シルフ カンパニー"
+	cont "ほんしゃ ビルで ございます！"
 	done
 
 SilphCoOfficerText:
-	text "うえのきざはしはかんけいしゃいがい"
-	line "たちいりきんしです。"
+	text "２かい より うえには"
+	line "しゃいん しか はいれないよ"
 
-	para "でもせっかくですので"
-	line "きねんにこれをどうぞ。"
+	para "でも とおい ところから"
+	line "はるばる やってきた キミには"
+	cont "これを あげよう！"
 	done
 
 SilphCoOfficerText_GotUpGrade:
-	text "シルフカンパニーの"
-	line "さいしんしょうひんです。"
-
-	para "まだおみせには"
-	line "ならんでいませんよ。"
+	text "シルフ カンパニーの"
+	line "しんせいひん なんだ！"
+	cont "まだ どこにも うってないよ！"
 	done
 
 SilphCo1F_MapEvents:

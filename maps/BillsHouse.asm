@@ -210,28 +210,28 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "ん？マサキをしってる"
-	line "わたしのまごじゃよ。"
+	text "おや？ あんた"
+	line "マサキの ことを しっとるのかね？"
+	cont "マサキは わしの まごじゃ！"
 
-	para "いまジョウトで"
-	line "パソコンのしごとじゃ。"
-	cont "わしがるすばんしとる。"
+	para "ジョウトで パソコン<……> なんとかの"
+	line "しごとを しているのでな"
+	cont "わしが るすばん しているのじゃ！"
 	done
 
 BillsGrandpaAskToSeeMonText:
-	text "もしそのポケモンを"
-	line "もってたらわしに"
-	cont "みせてくれんか？"
+	text "その ポケモンを もっていたら"
+	line "ぜひ みせて ほしいのじゃが<……>"
 	done
 
 BillsGrandpaExcitedToSeeText:
-	text "みせてくれるのか？"
-	line "しんせつなこじゃのう！"
+	text "おお みせて くれるか！"
+	line "ありがたいのう！"
 	done
 
 BillsGrandpaYouDontHaveItTextText:
-	text "もっておらんのか？"
-	line "そりゃざんねんじゃ……"
+	text "もっていないのかい？"
+	line "ざんねん じゃのう<……>"
 	done
 
 BillsGrandpaShownPokemonText:
@@ -247,84 +247,74 @@ BillsGrandpaShownPokemonText:
 BillsGrandpaTokenOfAppreciationText:
 	text "ありがとう！"
 
-	para "おれいにこれを"
-	line "うけとってくれ。"
+	para "おれいに これを あげよう！"
 	done
 
 BillsGrandpaComeAgainText:
-	text "またあそびにきてくれ。"
+	text "また あそびに おいで"
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "たくさんのかわいい"
-	line "ポケモンをみせて"
-	cont "くれてありがとう。"
+	text "かわいい ポケモンを"
+	line "たくさん みせて もらったね"
+	cont "ありがとう！"
 
-	para "きょうはたのしかった。"
-	line "ながいきはするものじゃ"
+	para "すごく たのしかったよ！"
+	line "いやあ ながいきは するもんじゃ！"
 	done
 
 BillsGrandpaWrongPokemonText:
-	text "ん？"
+	text "うーむ<……>"
 
-	para "うわさにきいたのと"
-	line "ちがうみたいじゃな。"
+	para "はなしに きいた ポケモンは"
+	line "それでは ないみたい じゃのう<……>"
 	done
 
 BillsGrandpaLickitungText:
-	text "まごのマサキから"
-	line "ベロのながいポケモンが"
-	cont "いるときいたぞ。"
+	text "まごの マサキが いっていたが"
+	line "ながーい したで ぺろり！ と"
+	cont "なめる ポケモンが いるそうじゃの"
 	done
 
 BillsGrandpaOddishText:
-	text "まるくてみどりいろの"
-	line "ポケモンがいると"
-	cont "まごからきいたぞ"
-
-	para "あたまにはっぱがある。"
+	text "そうそう まごに きいたんじゃが"
+	line "まるくて みどりいろで"
+	cont "あたまに はっぱが はえている"
+	cont "ポケモンが いるそうじゃの"
 	done
 
 BillsGrandpaStaryuText:
-	text "からだのなかにあかいたまが"
-	line "あるうみべのポケモンを"
-	cont "しっておるか？"
+	text "からだに あかい たまのある"
+	line "うみの ポケモンが いるじゃろ？"
+	cont "ほしの かたちをした やつじゃ"
 
-	para "ほしみたいなかたちで"
-	line "よるにでるらしい"
-	cont "ポケモンじゃ。"
-
-	para "いちどみてみたいのう。"
+	para "よるになると あらわれる そうじゃが"
+	line "わしゃあ みて みたいのー！"
 	done
 
 BillsGrandpaGrowlitheText:
-	text "トレーナーにちゅうじつな"
-	line "ポケモンがいると"
-	cont "マサキがいってたぞ。"
-
-	para "ほえるのが"
-	line "とくいらしいのう。"
+	text "おやの トレーナーに ちゅうじつで"
+	line "ほえることが とくいな ポケモンが"
+	cont "いると マサキに きいたぞ"
 	done
 
 BillsGrandpaVulpixText:
-	text "しっぽが6ぽんもある"
-	line "かわいいポケモンが"
-	cont "いるらしいぞ。"
+	text "６ぽんの しっぽを もった"
+	line "キュートな ポケモンが いるそうじゃ"
 
-	para "そんなかわいいこを"
-	line "いだいてみたいのう。"
+	para "わしも いちど そのポケモンを"
+	line "だきしめてみたい ものじゃー"
 	done
 
 BillsGrandpaPichuText:
-	text "すごくにんきの"
-	line "あの"
-	cont "ポケモンしってるか？"
+	text "だいにんきの ポケモンが"
+	line "いるじゃろう！"
 
-	para "きいろいからだで"
-	line "あかいほっぺのこじゃ。"
+	para "ほれ！ きいろい からだで"
+	line "あかい ほっぺたの ポケモンじゃ！"
 
-	para "しんかするまえのすがたを"
-	line "みてみたいのう。"
+	para "それが しんかする まえのすがた"
+	line "いちど みてみたい ものじゃー！"
 	done
 
 BillsHouse_MapEvents:

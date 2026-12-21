@@ -751,148 +751,142 @@ IlexForestPlayerStepsDownMovement:
 	step_end
 
 IlexForestApprenticeIntroText:
-	text "ああ まずいな…"
-	line "おやかたにおこられ"
-	cont "ちゃうよ…"
-	para "すみやきようのきをきる"
-	line "カモネギが"
-	cont "にげたんだ。"
-	para "ウバメのもりじゃ"
-	line "さがせないよ。"
-	para "ひろくてくらくて"
-	line "こわいし…"
+	text "どうしよう！"
+	line "おやかたに おこられる！"
+
+	para "スミの ざいりょうになる"
+	line "きを きる カモネギが"
+	cont "ゆくえふめいに なっちゃった！"
+
+	para "くらくて ひろい ウバメのもりに"
+	line "ひとりじゃ こわくて すすめないよ"
 	done
 
 IlexForestApprenticeAfterText:
-	text "わあ！"
-	line "ほんとうにありがとう！"
-	para "ぼくバッジがないから"
-	line "おやかたのポケモンは"
-	cont "いうこときかないんだ"
+	text "きみ ありがとな！"
+
+	para "おれ バッジ もってないから"
+	line "おやかたの ポケモン"
+	cont "おれの いうこと きかないんだよ"
 	done
 
 Text_ItsTheMissingPokemon:
-	text "いなくなった"
-	line "ポケモンだ！"
+	text "まいごの ポケモンだ！"
 	done
 
 Text_Kwaaaa:
-	text "カモネギ：ガアッ！"
+	text "カモネギ「くわー"
 	done
 
 Text_CharcoalMasterIntro:
-	text "あ！うちのカモネギ！"
-	para "きみがみつけて"
-	line "くれたのかい？"
-	cont "たすかったよ！"
-	para "こいつがいないと"
-	line "すみやきのきが"
-	cont "きれないんだ。"
+	text "おお！ カモネギ！"
+	line "あんたが みつけてくれたか！"
+
+	para "きを きる こいつが いないと"
+	line "オレたち スミが つくれねえ！"
+
 	para "ありがとうよ！"
-	para "なんかおれいを…"
-	para "そうだ！"
-	line "これをやるよ。"
+	line "れいを しないと いけねえな<……>"
+
+	para "そうだ！ こいつを もってきな！"
 	done
 
 Text_CharcoalMasterOutro:
-	text "いあいぎりの"
-	line "ひでんマシンだ。"
-	cont "おぼえさせれば"
-	cont "ほそいきをきれるぞ。"
-	para "もちろんヒワダの"
-	line "バッジがひつようだ"
-	cont "けどな。"
+	text "そいつは ひでん いあいぎり！！"
+	line "ポケモンに おぼえさせて"
+	cont "ほそい きを きるんだ！"
+
+	para "もっとも ヒワダの ジムバッジを"
+	line "もってないと つかえないけどな"
 	done
 
 Text_CharcoalMasterTalkAfter:
-	text "ぼくのすみやきの"
-	line "でしになるかい？"
-	para "10ねんでひとりまえに"
-	line "なれるぞ！"
+	text "オレのところで しゅぎょう するか？"
+	line "１０ねんで いちにんまえだ！"
 	done
 
 Text_HeadbuttIntro:
-	text "なんしてるかって？"
-	para "ずつきできを"
-	line "ゆらしてるんだ。"
-	para "めんしろいぞ。"
-	line "きみもやってみろよ！"
+	text "なにしてるかって？"
+
+	para "ずつきで きを ゆらしてんだよ"
+	line "おもしろいから"
+	cont "おまえさんも やってみるぜよ！"
 	done
 
 Text_HeadbuttOutro:
-	text "ずつきでゆらすと"
-	para "たまにねている"
-	line "ポケモンがおちるんだ"
+	text "きを ずつきで ゆらすとだな"
+	line "たまーに ねている"
+	cont "ポケモンが おちてくるぜよ"
 	done
 
 Text_IlexForestLass:
-	text "もりのまもりがみに"
-	line "なんかあったのかな？"
+	text "もりのかみさまに"
+	line "なにか あったのかしら…"
 	done
 
 IlexForestSignpostText:
-	text "ウバメのもりのきは"
-	line "しげりすぎて"
-	cont "そらがみえない。"
-	para "おとしものには"
-	line "きをつけて。"
+	text "この ウバメのもりは"
+	line "きが うっそうと おいしげり"
+	cont "そらも みえないほどです"
+
+	para "うすぐらいので あしもとの"
+	line "おとしものに ちゅうい してください"
 	done
 
 Text_IlexForestShrine:
-	text "ウバメのもりのほこら…"
-	para "もりのまもりがみを"
-	line "まつっているんだ…"
+	text "ウバメのもりの ほこら<……>"
+	line "もりのかみさまを まつってある"
 	done
 
 Text_ShrineCelebiEvent:
-	text "ウバメのもりのほこら…"
-	para "もりのまもりがみを"
-	line "まつっているんだ…"
-	para "おや？なんだろう？"
-	para "あながひらいてる。"
-	line "ジーエスボールが"
-	cont "はいりそうだ。"
-	para "ジーエスボールを"
-	line "いれますか？"
+	text "ウバメのもりの ほこら<……>"
+	line "もりの かみさまを まつってある"
+
+	para "あれ？"
+
+	para "ジーエスボールが おけるような"
+	line "あなが あいている！"
+
+	para "おいて みますか？"
 	done
 
 Text_InsertGSBall:
-	text "<PLAYER>は"
-	line "ジーエスボールをいれた。"
+	text "<PLAYER>は ジーエスボールを"
+	line "ほこらに おいた！"
 	done
 
 Text_KurtCaughtCelebi:
-	text "ふう すごかったな！"
-	para "<PLAYER> "
-	line "ありがとうよ！"
-	para "ほこらのでんせつは"
-	line "ほんとうだったんだな。"
-	para "さっきのこうけいで"
-	line "ひらめいたぞ。"
-	para "もっとすごいボールを"
-	line "つくれそうだ！"
-	para "じゃあな！"
+	text "いやー すごかった！"
+
+	para "<PLAYER>！"
+	line "すばらしいものを みさせて"
+	cont "もらったわい"
+
+	para "あの ほこらに まつわる はなしは"
+	line "ほんとう だったんじゃな"
+
+	para "さあ いいもの みたら"
+	line "ボールが つくりたくなったわい"
+
+	para "かえるぞ！"
 	done
 
 BugCatcherWayneSeenText:
-	text "そっとちかづくなよ！"
-	line "おどろくじゃないか！"
-	para "ポケモンが"
-	line "にげちまったぞ！"
+	text "きゅうに はなしかけないでよ！"
+	line "ポケモンが にげちゃったじゃないか！"
 	done
 
 BugCatcherWayneBeatenText:
-	text "あんなポケモン"
-	line "みたことないぜ…"
+	text "はじめて みる"
+	line "ポケモン だったのに…"
 	done
 
 BugCatcherWayneAfterBattleText:
-	text "ずつきをしたら"
-	line "みたこともない"
-	cont "ポケモンがきから"
-	cont "おちてきたんだ。"
-	para "べつのばしょでも"
-	line "ためしてみよう。"
+	text "このきに ずつきを したら"
+	line "はじめてみる ポケモンが おちてきた"
+
+	para "もっと いろんな ばしょで"
+	line "きに ずつき してみようかな…"
 	done
 
 IlexForest_MapEvents:

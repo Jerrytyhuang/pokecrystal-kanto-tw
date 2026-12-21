@@ -79,43 +79,34 @@ WillsRoom_EnterMovement:
 	step_end
 
 WillScript_WillBeforeText:
-	text "ポケモンリーグへ"
-	line "ようこそ！"
-	cont "<PLAYER>。"
+	text "ようこそ ポケモン りーグへ！"
 
-	para "しょうかい しよう。"
-	line "してんのうのイツキだ。"
+	para "ボクの なまえは イツキ"
 
-	para "せかいちゅうで しゅぎょう"
-	line "して エスパータイプを"
-	cont "きたえあげた のだ。"
+	para "せかいを たびしてまわり"
+	line "エスパーポケモンの"
+	cont "しゅぎょうに あけくれた"
 
-	para "みとめられて とうとう"
-	line "してんのうに なった。"
+	para "そして ようやく"
+	line "してんのうの ひとりに なったんだ"
 
-	para "もっと つよくなるぞ！"
-
-	para "まける ことなど"
-	line "かんがえて いない！"
+	para "ボクは もっと つよくなる！"
+	line "ここで まけるわけには いかない！"
 	done
 
 WillScript_WillBeatenText:
-	text "し… しんじられない"
-	line "まける なんて…"
+	text "<……> まいったよ"
 	done
 
 WillScript_WillDefeatText:
-	text "まけても じぶんの"
-	line "みちは かえない。"
-	cont "すすむ のみだ。"
+	text "まけたから といって"
+	line "ボクの やることは かわらない"
+	cont "トレーナーの ちょうてんに たつため"
+	cont "たたかい つづけるだけ"
 
-	para "たたかい つづけて"
-	line "すべての トレーナーの"
-	cont "ちょうてんに たつぞ！"
-
-	para "ゆけ <PLAYER> "
-	line "してんのうの ちからを"
-	cont "あじわう がよい。"
+	para "きみは つぎに すすんで"
+	line "ほんとうの してんのうの こわさ"
+	cont "たしかめるが いい！"
 	done
 
 WillsRoom_MapEvents:

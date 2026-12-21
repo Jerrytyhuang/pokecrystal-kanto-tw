@@ -165,50 +165,44 @@ MahoganyMart1FRageCandyBarText: ; unreferenced
 	done
 
 MahoganyMart1FPharmacistText_LanceEntered:
-	text "うわあ……"
-	line "ひみつのかいだんが"
-	cont "みつかった……"
+	text "ちか への かいだん"
+	line "ばれちまった<……>"
 	done
 
 MahoganyMart1FBlackBeltText:
-	text "ふふっ！じっけんは"
-	line "じゅんちょうだぞ。"
+	text "へっへっへ！"
+	line "じっけんは だいせいこう！"
 
-	para "コイキングはやすいが"
-	line "ギャラドスは"
-	cont "もうかるからな。"
+	para "コイキングじゃ うれないが"
+	line "ギャラドスなら うりものに なるぜ"
 	done
 
 MahoganyMart1FBlackBeltText_LanceEntered:
-	text "ぐえっ……"
+	text "うう<……>"
 
-	para "あいつのドラゴン"
-	line "つよすぎる……"
+	para "あいつの ドラゴン ポケモン<……>"
+	line "つよすぎる<……>"
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "ワタル「カイリュー "
-	line "はかいこうせん。"
+	text "ワタル「カイりュー はかいこうせん"
 	done
 
 MahoganyMart1FLanceRadioText:
-	text "すこしおそかったな。"
-	line "<PLAY_G>。"
+	text "おそかったね <PLAY_G>！"
 
-	para "やっぱりあの"
-	line "あやしいでんぱは"
-	cont "ここからだったか。"
+	para "やはり ここ から"
+	line "おかしな でんぱが ながされてる"
 	done
 
 MahoganyMart1FLanceStairsText:
-	text "かいだんはここだ。"
+	text "かいだんは ここだ！"
 	done
 
 MahoganyMart1FLanceSplitUpText:
-	text "ワタル「<PLAY_G> "
-	line "てわけしてしらべよう"
-
-	para "おれはさきにいくぞ。"
+	text "ワタル「<PLAY_G>！"
+	line "てわけして なかを さぐろう！"
+	cont "おれから さきに いくよ！"
 	done
 
 MahoganyMart1F_MapEvents:

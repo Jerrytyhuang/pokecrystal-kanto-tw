@@ -127,7 +127,8 @@ ClefairyFleeMovement:
 
 DontLitterSignText:
 	text "おつきみやま ひろば"
-	line "ゴミを すてないでね"
+	line "<……>ゴミの なげすては"
+	cont "やめましょう！"
 	done
 
 MountMoonSquare_MapEvents:

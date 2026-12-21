@@ -313,197 +313,167 @@ Route45HiddenPpUp:
 	hiddenitem PP_UP, EVENT_ROUTE_45_HIDDEN_PP_UP
 
 HikerErikSeenText:
-	text "いつでもばんぜんの"
-	line "じゅんびをしておけよ！"
-
-	para "ちゃんとポケモンを"
-	line "きたえているか"
-	cont "みてやろう！"
+	text "そなえ あれば うれい なし！"
+	line "ポケモン きたえてるか みせてみろ！"
 	done
 
 HikerErikBeatenText:
-	text "おっ おれのまけだ！"
+	text "おうっ まけた"
 	done
 
 HikerErikAfterBattleText:
-	text "フスベのこおりのぬけみちで"
-	line "もういちかいしゅぎょうしなおし"
-	cont "てくるぜ。"
+	text "フスべの こおりのぬけみち に"
+	line "もどって きたえなおすと するか"
 	done
 
 HikerMichaelSeenText:
-	text "よう！きあいはいってるな"
-	line "でもしってるか？"
-
-	para "きあいならおれが"
-	line "いちばんだぜ！"
+	text "おう！ げんき そうだな"
+	line "だが げんき なら"
+	cont "おじさん だって まけてないぞ！"
 	done
 
 HikerMichaelBeatenText:
-	text "おれのポケモンまだ"
-	line "きあいがたりないな！"
+	text "おじさんは まけてないが"
+	line "ポケモンの げんきが なかったな"
 	done
 
 HikerMichaelAfterBattleText:
-	text "マックスアップって"
-	line "うまいよなあ！"
+	text "おじさんの だいこうぶつは"
+	line "マックスアップ！"
 
-	para "ついポケモンのぶんまで"
-	line "のんじまうんだ！"
-
-	para "たまらんぜ！"
+	para "おいしいから ついつい"
+	line "ポケモンのぶんも のんじゃうんだ"
 	done
 
 HikerParry3SeenText:
-	text "おれのポケモンは"
-	line "パワーまんたんだぜ！"
+	text "わしの ポケモンは"
+	line "ちから じまん だぞ！"
 	done
 
 HikerParry3BeatenText:
-	text "わはは！かんぱいだぜ！！"
+	text "わっはっは"
+	line "おじさんの まけだ！"
 	done
 
 HikerParryAfterBattleText:
-	text "あたまをつかうのは"
-	line "にがてなんだよな。"
-
-	para "だからちからで"
-	line "おしとおるのさ！"
+	text "かんがえるの にがて でな"
+	line "とにかく がんがん せめるんだよ"
 	done
 
 HikerTimothySeenText:
-	text "なぜやまにのぼるのか？"
+	text "どうして やまに のぼるのか"
+	line "<……> そこに やまが あるからだ"
 
-	para "そこにやまがあるからだ"
-
-	para "なぜポケモンを"
-	line "そだてるのか？"
-
-	para "そこにいるからだ！！"
+	para "どうして ポケモン するのか"
+	line "そりゃ ポケモンが いるからだ！"
 	done
 
 HikerTimothyBeatenText:
-	text "はいぼくも……"
-	line "そこにあるのか！"
+	text "そこに まけが あったー！"
 	done
 
 HikerTimothyAfterBattleText:
-	text "じんせいさいこうのできごとは"
-	line "ポケモンにであえた"
-	cont "ことだな。"
+	text "じんせいの いちばんの よろこび"
+	line "そりゃ ポケモンと であえたことだ！"
 	done
 
 HikerParryGivesIronText:
-	text "どうやってもきみに"
-	line "かてないなあ！"
+	text "いやいや ほんとに かなわんな！"
+	line "その ちょうしで がんばれよ！"
 
-	para "そのちょうしだぞ！"
-
-	para "そうだ これをもって"
-	line "いきな。まえにわたせな"
-	cont "かったおれいだ。"
+	para "このあいだの わすれもの"
+	line "きょうこそ もらってくれ！"
 	done
 
 BlackbeltKenji3SeenText:
-	text "ここでずっとひとりで"
-	line "しゅぎょうしてきたんだ。"
+	text "ここで ひとり"
+	line "しゅぎょうを していた<……>"
 
-	para "そのせいかを"
-	line "みせてやろう！"
+	para "その せいか みせてやろう！"
 	done
 
 BlackbeltKenji3BeatenText:
-	text "うわあああっ！"
+	text "どっひゃーっ！"
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "どうやらひじょうしゅだんが"
-	line "ひつようなようだな。"
-
-	para "もっとやまおくにこもって"
-	line "しゅぎょうしてくるぞ。"
+	text "まゆげを そって"
+	line "やまごもりでも せねば ならぬか<……>"
 	done
 
 BlackbeltKenjiMorningText:
-	text "ちゅうはんのまえに"
-	line "もうひとがんばりだ！。"
+	text "ひるの きゅうけい じかんまで"
+	line "もうすこし しゅぎょうだ！"
 	done
 
 BlackbeltKenjiNightText:
-	text "ひるやすみにたっぷり"
-	line "やすんだから"
-	cont "ぜっこうちょうだぞ！"
+	text "ひるま たっぷり やすんだから"
+	line "たいりょく かいふく！"
 
-	para "しゅぎょうさいかいだ！！"
+	para "また しゅぎょうを はじめるぞー！"
 	done
 
 CooltrainermRyanSeenText:
-	text "ポケモンいくせいについて"
-	line "どうかんがえている？"
+	text "きみは どんな かんがえで"
+	line "ポケモンを そだてて いるんだい？"
 	done
 
 CooltrainermRyanBeatenText:
-	text "きみはりっぱだよ！。"
+	text "さすが だね"
 	done
 
 CooltrainermRyanAfterBattleText:
-	text "たいせつにそだてているのが"
-	line "よくわかるよ。"
+	text "だいじに ポケモン そだててるね"
 
-	para "そのきずながいざという"
-	line "ときにきみをすくって"
-	cont "くれるだろう。"
+	para "そういう きずな って"
+	line "いざ というとき だいじに なるよ！"
 	done
 
 CooltrainerfKellySeenText:
-	text "きみのせんじゅつは"
-	line "どんなものかな？"
+	text "ポケモンで たたかうとき"
+	line "あなた なにか かんがえてる？"
 
-	para "ただつよいわざをうつのは"
-	line "おろかなことだぜ。"
+	para "むやみに つよい わざを"
+	line "めいれいする だけじゃ ダメなのよ"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "よし おれのまけだ。"
+	text "<……> わたしの まけね"
 	done
 
 CooltrainerfKellyAfterBattleText:
-	text "つよすぎるわざは"
-	line "すきじゃないんだ。"
+	text "そうね あまり つよすぎる"
+	line "わざは このみ じゃないわ"
 
-	para "かちたいけど"
-	line "きずつけたくないのさ。"
+	para "しょうぶは かちたいけど"
+	line "べつに ポケモン きずつけたい"
+	cont "わけじゃないもの"
 	done
 
 Route45DummyText:
-	text "わたくしすっごくつよいんだ"
-	line "から！"
+	text "ボクは すごく つよいよ！"
 
-	para "どれくらいつよいか"
-	line "しょうめいできるばしょは"
-	cont "ないかしら？"
+	para "どこかで ボクの つよさ"
+	line "ためせる ところ ないかなあ…"
 	done
 
 CamperQuentinSeenText:
-	text "わたくしすっごくつよいんだ"
-	line "から！"
+	text "ボクは すごく つよいよ！"
 	done
 
 CamperQuentinBeatenText:
-	text "バトルタワーじゃ"
-	line "つよかったのになあ……"
+	text "バトルタワーでは"
+	line "すごく つよかったんだけどな…"
 	done
 
 CamperQuentinAfterBattleText:
-	text "バトルタワーいった？？"
-
-	para "あそこじゃまけたこと"
-	line "ないのに……"
+	text "バトルタワーには いった？"
+	line "あそこなら ぜったい まけないのに…"
 	done
 
 Route45SignText:
-	text "45ばんどうろ"
-	line "このさきやまみち"
+	text "ここは ４５ばん どうろ"
+	line "このさき マウンテン ロード"
 	done
 
 Route45_MapEvents:

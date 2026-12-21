@@ -86,62 +86,56 @@ Route2HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_2_HIDDEN_REVIVE
 
 BugCatcherRobSeenText:
-	text "むしポケモン つよいぞ"
-	line "まける かくご しろ！"
+	text "ボクの むしポケモン つよいぜ！"
+	line "かくごしろ！"
 	done
 
 BugCatcherRobBeatenText:
-	text "まけた ぜ…"
+	text "やられたー！"
 	done
 
 BugCatcherRobAfterBattleText:
-	text "もっと つよい"
-	line "むしを さがすぞ！"
+	text "もっと つよい むしポケモン"
+	line "さがそー っと！"
 	done
 
 BugCatcherEdSeenText:
-	text "たんパンで くさむらに"
-	line "はいると キズだらけ"
-	cont "に なるかな？"
+	text "はんズボンで くさむらに はいると"
+	line "くさで あしを きったり しない？"
 	done
 
 BugCatcherEdBeatenText:
-	text "いたた いたた！"
+	text "いたたたたた<……>！"
 	done
 
 BugCatcherEdAfterBattleText:
-	text "おふろの ときに"
-	line "しみる んだよな。"
+	text "おフロに はいると"
+	line "しみるんだよね すごく！"
 	done
 
 BugCatcherDougSeenText:
-	text "なんで おんなのこは"
-	line "むしが きらいなんだ？"
+	text "おんなのこ って どうして"
+	line "むしポケモン きらい かなあ？"
 	done
 
 BugCatcherDougBeatenText:
-	text "ダメ だぁ！"
+	text "だめだ！"
 	done
 
 BugCatcherDougAfterBattleText:
-	text "むしのおなか おすと"
-	line "ぷにぷに して"
-
-	para "ぬいぐるみ みたいだ。"
-
-	para "あの さわりごこち"
-	line "だいすき なんだ！"
+	text "むしポケモンの おなかを"
+	line "つまんだ ときの"
+	cont "ぷにぷに した かんしょく！"
+	cont "アレが いいのにっ！"
 	done
 
 Route2SignText:
-	text "2ばん どうろ"
-
-	para "トキワシティ ー"
-	line "ニビシティ"
+	text "ここは ２ばん どうろ"
+	line "トキワシティ <……> ニビシティ"
 	done
 
 Route2DiglettsCaveSignText:
-	text "ディグダのあな"
+	text "ここは ディグダの あな"
 	done
 
 Route2_MapEvents:

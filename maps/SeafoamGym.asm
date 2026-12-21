@@ -61,65 +61,70 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "カツラ「ウオーッ！」"
+	text "カツラ「うおおーいっ！"
 
-	para "グレンのジムは"
-	line "ふんかでしょうしつしたわい。"
+	para "グレンに あった わしの ジムが"
+	line "きえて なくなった！"
 
-	para "だがいまはこのどうくつで"
-	line "ジムをさいかいしとる。"
+	para "ほのお ポケモンを あやつる"
+	line "わしの ジムが"
+	cont "かざんに やかれて しまった！"
 
-	para "わしにかてたなら"
-	line "バッジをやろう！"
+	para "うおおーいっ！"
 
-	para "はっ！やけどなおしを"
-	line "よういしておくんだな！"
+	para "だが わしは この どうくつで"
+	line "りーダーの つとめを はたしている！"
+
+	para "みごと わしに かてれば"
+	line "バッジを わたそう！"
+
+	para "うおおーす！"
+	line "やけどなおしの よういは いいか！"
 	done
 
 BlaineWinLossText:
-	text "カツラ「おみごとじゃ。"
-	line "もえつきたわい……」"
+	text "カツラ「み <……> みごと！"
+	line "わしは もえつきた<……>！"
 
-	para "クリムゾンバッジだ！"
+	para "クりムゾンバッジを うけとってくれ！"
 	done
 
 ReceivedVolcanoBadgeText:
-	text "<PLAYER>はクリムゾン"
-	line "バッジをてにいれた！"
+	text "<PLAYER>は カツラから"
+	line "クりムゾンバッジを もらった！"
 	done
 
 BlaineAfterBattleText:
-	text "カツラ「こんかいはまけた"
-	line "がつぎはまけぬぞ。」"
-
-	para "グレンジムがさいけんでき"
-	line "たらまたしょうぶしよう！"
+	text "カツラ「こんかいは わしの まけだが"
+	line "グレン ジムを つくり なおして"
+	cont "つぎこそは かつ！"
+	cont "いつか また たたかおう！"
 	done
 
 BlaineFightDoneText:
-	text "カツラ「わしのほのおは"
-	line "もっとつよくなるぞ。"
-	cont "おぼえておれよ！」"
+	text "カツラ「わしの ほのお ポケモンを"
+	line "パワーアップ させるぞ！"
 	done
 
 SeafoamGymGuideWinText:
-	text "よっ！"
+	text "おーす！"
 
-	para "…えっ？もうおわった"
+	para "<……> あれ？"
+	line "おわっちゃった みたいだなあ"
 
-	para "わるいわるい！ジムがなく"
-	line "なっててさがすのに"
-	cont "くろうしたぜ。"
+	para "スマン スマン！"
+	line "グレンに ジムが なくってさあ"
+	cont "さがしたよ オレっち！"
 
-	para "ま おれのじょげんなしでも"
-	line "おまえはじゅうぶんつよいな！"
+	para "まあ オレの アドバイス なくても"
+	line "あんた つよそう だからねえー"
+	cont "かてるって しんじてたよ！"
 	done
 
 SeafoamGymGuideWinText2:
-	text "リーダーがいれば"
-	line "どこでもジムなのさ。"
-
-	para "たてものなどいらぬわい。"
+	text "ジムりーダーが いれば"
+	line "そこが ポケモンジム！"
+	cont "たてもの なんか かんけい ないさ"
 	done
 
 SeafoamGym_MapEvents:

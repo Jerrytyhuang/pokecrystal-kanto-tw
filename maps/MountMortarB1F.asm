@@ -73,59 +73,54 @@ MountMortarB1FHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_MOUNT_MORTAR_B1F_HIDDEN_MAX_REVIVE
 
 MountMortarB1FKiyoIntroText:
-	text "おおっ！"
+	text "オスッ！"
+	line "わしが カラテ だいおう である！"
 
-	para "わしはカラテだいおう！"
+	para "くらい ほらあなで ひとり"
+	line "しゅぎょうを する おとこだ！"
 
-	para "このくらやみのなかで"
-	line "しゅぎょうしている！"
-
-	para "そこのおまえ！"
-	line "わしとしょうぶせよ！"
-
-	para "せいあああーっ！"
+	para "おい！"
+	line "おぬし！"
+	cont "わしと たたかえっ！"
+	cont "トオりャー！"
 	done
 
 MountMortarB1FKiyoWinText:
-	text "ぬわあああっ！"
-	line "まけたーっ！"
+	text "ウオりャ！"
+	line "だー！ やられたあー！"
 	done
 
 MountMortarB1FTyrogueRewardText:
-	text "ま まけてしまった……"
+	text "むむ<……> むねんっ！"
+	line "まだ しゅぎょうが たりぬか<……>！"
 
-	para "まだまだしゅぎょうが"
-	line "たりぬということか……"
+	para "くやしいが まけは まけ！"
+	line "いさぎよく みとめるぞ！"
 
-	para "だがまけはまけだ "
-	line "いさぎよくみとめよう。"
-
-	para "かったあかしに"
-	line "めずらしいかくとう"
-	cont "ポケモンをやろう。"
+	para "おぬし！ かった あかしとして"
+	line "わしの だいじな"
+	cont "かくとう ポケモンを わたす！"
 	done
 
 MountMortarB1FReceiveMonText:
-	text "<PLAYER>は"
-	line "バルキーをもらった！"
+	text "<PLAYER>は カラテ だいおうから"
+	line "バルキーを もらった！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "バルキーはかくとう"
-	line "タイプのポケモンだ。"
+	text "バルキーは かくとうタイプ！"
 
-	para "もっとつよいポケモンに"
-	line "しんかするぞ。"
+	para "そだてると つよーい ポケモンに"
+	line "しんか するらしいのだ！"
 
-	para "これからもがんばって。"
-	line "わしもきたえなおすぞ。"
-
-	para "さらばじゃ！"
+	para "おぬしも がんばれっ！"
+	line "わしも しゅぎょうを つづけるのだ！"
+	cont "ウオッスッ！"
 	done
 
 MountMortarB1FKiyoFullPartyText:
-	text "てもちのポケモンが"
-	line "いっぱいじゃ！"
+	text "ウスッ！"
+	line "いっぱいで もてないぞ！"
 	done
 
 MountMortarB1F_MapEvents:

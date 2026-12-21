@@ -219,202 +219,194 @@ FastShipB1FSailorBlocksLeftMovement:
 	step_end
 
 FastShipB1FOnDutySailorText:
-	text "おい ぼうず"
-	line "あいぼうを"
-	cont "さがしてくれないか？"
+	text "ねえ ねえ きみ きみ"
+	line "ともだちを さがしてくれないか？"
 
-	para "どこかでサボってる"
-	line "はずなんだ"
-	cont "まったくナマケモノだ"
+	para "しごと さぼって どこにいったんだか"
+	line "まったく もう<……>！"
 
-	para "さがしにいきたいが"
-	line "みはりちゅうなんだ。"
+	para "ぼくも さがしにいきたいんだけど"
+	line "しごとを しなきゃ ダメだし<……>"
 	done
 
 FastShipB1FOnDutySailorRefusedText:
-	text "やれやれ……"
-
-	para "せんちょうに"
-	line "おこられるぞ……"
+	text "こまったなあ<……>"
+	line "せんちょうに おおめだま だよ"
 	done
 
 FastShipB1FOnDutySailorThanksText:
-	text "ありがとう ぼうず！"
-	line "しっかりしかって"
-	cont "おいたから"
-	cont "もうサボらんぞ！"
+	text "ありがとう！"
+	line "しごとを さぼらないように"
+	cont "しっかり クギを さしておいたよ！"
 	done
 
 FastShipB1FOnDutySailorSawLittleGirlText:
-	text "おんなのこかい？"
+	text "えっ おんなのこ？"
 
-	para "さっきここを"
-	line "とおっていったぞ。"
+	para "そういえば"
+	line "ここをとおった きもするなぁ"
 	done
 
 FastShipB1FOnDutySailorDirectionsText:
-	text "このさきはしょくどう"
+	text "このさきは しょくどう だよ"
 
-	para "おくのかいだんから"
-	line "せんちょうしつだぞ。"
+	para "おくの かいだんは せんちょうしつに"
+	line "つづいて いるよ"
 	done
 
 SailorJeffSeenText:
-	text "きゅうけいちゅうの"
-	line "しょうぶはさいこうだ"
+	text "しごとの あいまの きゅうけいは"
+	line "ポケモンしょうぶが いちばん！"
 	done
 
 SailorJeffBeatenText:
-	text "かってもまけても"
-	line "きゅうけいはおわりだ"
+	text "かっても まけても"
+	line "きゅうけい しゅうりょうーっ！"
 	done
 
 SailorJeffAfterBattleText:
-	text "ほんきじゃないと"
-	line "かてないな。"
+	text "ほんごし いれないと"
+	line "つよく なれないのか<……>！？"
 	done
 
 PicnickerDebraSeenText:
-	text "たいくつだな。"
-	line "しょうぶするか？"
+	text "ちょっと タイクツね！"
+	line "あたしと しょうぶ しようよ！"
 	done
 
 PicnickerDebraBeatenText:
-	text "わあ！つよいな！"
+	text "いやん つよいわね！"
 	done
 
 PicnickerDebraAfterBattleText:
-	text "ヤマブキにタマムシ…"
-	line "カントーには"
-	cont "おおきなまちがおおいな"
+	text "ヤマブキ<……>"
+	line "タマムシ<……>"
+	cont "カントーにも おおきな まちが"
+	cont "たくさん あるって はなしよ！"
 	done
 
 JugglerFritzSeenText:
-	text "うう……"
-	line "ふなよいだ……"
+	text "うっぷ！"
+	line "ふなよい しちゃいました！"
 	done
 
 JugglerFritzBeatenText:
-	text "うごけないよ……"
+	text "もう うごけません<……>"
 	done
 
 JugglerFritzAfterBattleText:
-	text "もうふねはこりごりだ"
-	line "つぎはリニアに"
-	cont "のるぞ！"
+	text "ふねは ダメだ<……>"
+	line "こんどは りニアに のろう<……>"
 	done
 
 SailorGarrettSeenText:
-	text "ここはふなのりの"
-	line "しごとばだぞ！"
+	text "ここは オレたち ふなのりの"
+	line "しんせいな しごとばだ！"
 	done
 
 SailorGarrettBeatenText:
-	text "ホームで"
-	line "まけるなんて……"
+	text "ホームグラウンドで"
+	line "まけてしまった！"
 	done
 
 SailorGarrettAfterBattleText:
-	text "クチバからアサギへ"
-	line "いくときはきゃくも"
-	cont "かわるんだぜ。"
+	text "クチバから アサギに いくときは"
+	line "おきゃくさんの かおぶれが"
+	cont "かわってるんだよ！"
 	done
 
 FisherJonahSeenText:
-	text "うみのうえなのに"
-	line "つりができない！"
-
-	para "つまらん！しょうぶだ！"
+	text "ふねに のっても つりは できず"
+	line "たいくつだ しょうぶしろ！"
 	done
 
 FisherJonahBeatenText:
-	text "た たいくつじゃない"
+	text "た"
+	line "たいくつは まぎれた<……>"
 	done
 
 FisherJonahAfterBattleText:
-	text "クチバについたら"
-	line "ふねばでつるぞ。"
+	text "クチバの さんばしで"
+	line "つりを たのしもうと おもってね！"
 	done
 
 BlackbeltWaiSeenText:
-	text "ふねのゆれにたえて"
-	line "あしこしを"
-	cont "きたえているぞ！"
+	text "うおーすっ！"
+	line "ふねの ゆれに たえることで"
+	cont "あしこしを きたえるっす！"
 	done
 
 BlackbeltWaiBeatenText:
-	text "めがまわるー！"
+	text "うおーすっ！"
+	line "ごろごろーっ！"
 	done
 
 BlackbeltWaiAfterBattleText:
-	text "ジョウトにカラテおう"
-	line "がいなかったんだ。"
+	text "ジョウトで しゅぎょうする"
+	line "カラテだいおうに あえなかったっす"
 
-	para "どうくつでしゅぎょう"
-	line "してるらしいぞ。"
+	para "どこかの どうくつで"
+	line "しゅぎょう してる はずなのに<……>"
 	done
 
 SailorKennethSeenText:
-	text "ふなのり だが"
-	line "ポケモンも そだてて"
-	cont "めざせ チャンピオンだ！"
+	text "おれ ふなのり！"
+
+	para "だけど チャンピオンめざして"
+	line "ポケモンの とっくんちゅう！"
 	done
 
 SailorKennethBeatenText:
-	text "まだ しゅぎょうが"
-	line "たりないなあ……"
+	text "れんしゅうぶそくは かくせない！"
 	done
 
 SailorKennethAfterBattleText:
-	text "バッジが 8こ！"
-	line "ジムリーダーに かった"
-	cont "あかしだな。つよいわけだ！"
+	text "<……>もしかして ８つの バッジは"
+	line "ジムりーダー たおした しょうこ？"
+
+	para "どうりで つよい わけだ！"
 	done
 
 TeacherShirleySeenText:
-	text "せいとには"
-	line "てを ださせないわよ！"
+	text "わたしの せいと たちに"
+	line "てを ださないでっ！"
 	done
 
 TeacherShirleyBeatenText:
-	text "きゃあ！"
+	text "きゃあっ！"
 	done
 
 TeacherShirleyAfterBattleText:
-	text "キキョウの はずれの"
-	line "いせきへ けんがくに"
-	cont "いくのよ。"
+	text "キキョウ シティの"
+	line "いせき けんがくに いくのよ"
 	done
 
 SchoolboyNateSeenText:
-	text "アルフの いせきを"
-	line "しってるかい？"
+	text "ねえ"
+	line "アルフのいせき って しってる？"
 	done
 
 SchoolboyNateBeatenText:
-	text "うわっ！"
+	text "うきゃーっ！"
 	done
 
 SchoolboyNateAfterBattleText:
-	text "いせきの なかで"
-	line "ラジオを きくと へんな"
-	cont "でんぱが きこえるぞ。"
+	text "いせきの なかで ラジオを きくと"
+	line "ふしぎな おとが きこえる らしいよ"
 	done
 
 SchoolboyRickySeenText:
 	text "アルフの いせきに"
-	line "へんな せきばんの"
-	cont "パズルが あるんだ。"
+	line "ふしぎな せきばんが あるんだって！"
 	done
 
 SchoolboyRickyBeatenText:
-	text "ボロまけだ！"
+	text "やられたーっ！"
 	done
 
 SchoolboyRickyAfterBattleText:
-	text "ほんによったら"
-	line "そのせきばんは"
-	cont "ぜんぶで４まいあるぞ"
+	text "ほんで よんだんだけど"
+	line "せきばんは ４つ あるみたいだね！"
 	done
 
 FastShipB1F_MapEvents:

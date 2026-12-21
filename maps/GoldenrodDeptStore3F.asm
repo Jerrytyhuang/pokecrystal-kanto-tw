@@ -28,22 +28,23 @@ GoldenrodDeptStore3FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore3FSuperNerdText:
-	text "お おれはとにかく"
-	line "せっかちなんだ！"
-	para "しょうぶではいつも"
-	line "スピーダーをつかうぜ。！"
+	text "お おれ せ せっかち だから"
+	line "ポ ポケモン しょうぶの ときも"
+	cont "スピーダー つかって"
+	cont "ポ ポケモンの すばやさ あげてる！"
 	done
 
 GoldenrodDeptStore3FRockerText:
-	text "なあ！スペシャルアップ"
-	line "ってつかってるかい？"
-	para "あれはいいぞ！とくこう"
-	line "がグーンとあがるんだ！"
+	text "おう たたかうとき ポケモンに"
+	line "スぺシャルアップは つかってるか？"
+
+	para "とくしゅ のうりょくが あがって"
+	line "ばっちり いいかんじ だぜ！"
 	done
 
 GoldenrodDeptStore3FDirectoryText:
-	text "しょうりをめざすきみに"
-	para "３かい バトルフロア"
+	text "しょうぶに かつために"
+	line "３かい<……>バトル コレクション"
 	done
 
 GoldenrodDeptStore3F_MapEvents:

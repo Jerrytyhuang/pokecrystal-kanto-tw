@@ -165,10 +165,8 @@ Route1YoungsterText:
 	done
 
 Route1SignText:
-	text "1ばんどうろ"
-
-	para "マサラタウン ーー"
-	line "トキワシティ"
+	text "ここは １ばん どうろ"
+	line "マサラタウン <……> トキワシティ"
 	done
 
 Route1_MapEvents:

@@ -74,111 +74,90 @@ PewterGymStatue:
 	jumpstd GymStatue2Script
 
 BrockIntroText:
-	text "タケシ「おお ジョウト"
-	line "からの ちょうせんしゃ"
-	cont "とは めずらしいな。"
+	text "タケシ「ジョウトから"
+	line "ちょうせんとは めずらしい！"
 
-	para "おれはニビジムリーダー"
-	line "タケシ だ。"
+	para "おれは ニビ ポケモン ジム"
+	line "りーダーの タケシ！"
+	cont "いわ タイプの エキスパートさ！"
 
-	para "いわ タイプの"
-	line "エキスパート だ。"
+	para "ちょっとや そっとの こうげきじゃ"
+	line "おれの ポケモンたちは へいき"
+	cont "いたくも かゆくも ないぜ！"
 
-	para "おれの ポケモンの"
-	line "まもりは かたいぞ。"
-
-	para "かんたんにはダメージを"
-	line "あたえ られないぜ！"
-
-	para "かかって こい！"
+	para "かかってこい！"
 	done
 
 BrockWinLossText:
-	text "タケシ「いわのような"
-	line "まもりを とっぱ"
-	cont "されるとは…"
+	text "タケシ「<……>まもりを うわまわる"
+	line "きょうれつな こうげき<……>"
+	cont "おれの よそう いじょうだ<……>！"
 
-	para "おもった いじょうの"
-	line "つよさ だぜ…"
-
-	para "この バッジを"
-	line "うけとれ！"
+	para "さあ この バッジを"
+	line "もっていって くれ！"
 	done
 
 ReceivedBoulderBadgeText:
-	text "<PLAYER>は"
-	line "グレーバッジをもらった"
+	text "<PLAYER>は タケシから"
+	line "グレーバッジを もらった！"
 	done
 
 BrockBoulderBadgeText:
-	text "タケシ「<PLAY_G> "
-	line "ありがとう。"
+	text "タケシ「ありがとう"
+	line "<PLAY_G>！"
+	cont "いい しあいが できた！"
 
-	para "くやしい けど"
-	line "たのしいしょうぶだった"
-
-	para "その グレーバッジで"
-	line "きみの ポケモンが"
-	cont "もっと つよくなるぞ。"
+	para "ぼくの グレーバッジで"
+	line "きみの ポケモンは"
+	cont "さらに つよくなるよ"
+	cont "ちょっと くやしい けどね！"
 	done
 
 BrockFightDoneText:
-	text "タケシ「せかいはひろく"
-	line "きみみたいな つよい"
-	cont "トレーナーがいるんだな"
+	text "タケシ「よのなかは ひろいな<……>"
+	line "こんなに つよい トレーナーが"
+	cont "まだまだ たくさん いるんだ"
 
-	para "みてろよ！"
-	line "おれも もっと"
-	cont "つよく なるぞ！"
+	para "おれも もっと もっと"
+	line "つよい トレーナーに なるよ！"
 	done
 
 CamperJerrySeenText:
-	text "この ジムの トレーナー"
-	line "は いわタイプを"
-	cont "つかって くる。"
+	text "ここは いわ ポケモンを"
+	line "あつかう トレーナーの ジム！"
 
-	para "いわタイプは まもりが"
-	line "とても たかい。"
+	para "いわタイプは ぼうぎょりょくが"
+	line "たかい からな！"
 
-	para "ながびく かも"
-	line "しれないが じゅんびは"
-	cont "いいか？"
+	para "たたかいが ながびくぜ！"
+	line "かくご しろよ！"
 	done
 
 CamperJerryBeatenText:
-	text "ぜったい このしょうぶ"
-	line "かって みせる…"
+	text "たたかいは かたなくちゃ<……>"
 	done
 
 CamperJerryAfterBattleText:
-	text "おい！ ジョウトの"
-	line "トレーナー！"
-
-	para "タケシは つよいぞ。"
-	line "なめて かかると"
-	cont "いたいめを みるぜ！"
+	text "タケシさんは つよいぜ！"
+	line "ゆだん すると いたい めに あうぜ"
+	cont "ジョウトの トレーナー！"
 	done
 
 PewterGymGuideText:
-	text "みらいのチャンピオン！"
-	line "いい ちょうしだぜ！"
+	text "おーす みらいの チャンピオン！"
+	line "ちょうし よさそう だなあ！"
 
-	para "カントーのジムリーダー"
-	line "に いどんでる のか？"
+	para "カントーの ジム りーダーと"
+	line "たたかってるかい？"
 
-	para "ジョウトと おなじで"
-	line "みんな つよくて"
-	cont "ねっしん だぜ。"
+	para "ジョウトに まけず おとらず"
+	line "てごわい ヤツら だぜ！"
 	done
 
 PewterGymGuideWinText:
-	text "みらいのチャンピオン！"
-	line "ここは らくらく"
-	cont "とっぱ だな。"
-
-	para "みごとな たたかいぶり"
-	line "ほんとうに"
-	cont "すごい ぞ！"
+	text "さすが みらいの チャンピオン！"
+	line "あぶなげない たたかい だったぜ！"
+	cont "かんどう したよ いや ホント！"
 	done
 
 PewterGym_MapEvents:

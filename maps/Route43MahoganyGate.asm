@@ -23,14 +23,13 @@ Route43MahoganyGateOfficer:
 	end
 
 Route43MahoganyGateOfficerText:
-	text "さいきんここをとおるひとは"
-	line "みんないかりのみずうみへ"
-	cont "むかうひとばかりだよ。"
+	text "さいきん いかりのみずうみに"
+	line "いく ひと ばかりだよ"
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:
-	text "さいきんいかりのみずうみへいくひと"
-	line "もへってきたなあ。"
+	text "さいきん いかりのみずうみに"
+	line "だれも いかないよ"
 	done
 
 Route43MahoganyGate_MapEvents:

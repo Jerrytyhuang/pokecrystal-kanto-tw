@@ -21,21 +21,19 @@ VioletMartCooltrainerMScript:
 	jumptextfaceplayer VioletMartCooltrainerMText
 
 VioletMartGrannyText:
-	text "つかまえた ばかりの"
-	line "ポケモンはよわいかも。"
-	para "でも いつかは"
-	line "つよく なるよ。"
-	para "あいを もって"
-	line "そだてて あげようね。"
+	text "つかまえた ばかりじゃ"
+	line "よわい ポケモンでも そだてりゃ"
+	cont "いつかは つよくなりますよ"
+
+	para "だいじ なのは ポケモンへの"
+	line "あいじょう だと おもいます"
 	done
 
 VioletMartCooltrainerMText:
-	text "ポケモンは キズぐすり"
-	line "や どくけしを"
-	cont "もてる んだ。"
-	para "でも にんげんの"
-	line "どうぐは つかいかたが"
-	cont "わからない みたい。"
+	text "ポケモンも どうぐ もてるけど"
+	line "キズぐすりとか どくけしとか"
+	cont "ひとが つくった どうぐは"
+	cont "つかいかたが わからん ようだな"
 	done
 
 VioletMart_MapEvents:

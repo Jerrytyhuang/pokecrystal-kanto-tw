@@ -107,101 +107,97 @@ CarefulSwimmingSign:
 	jumptext CarefulSwimmingSignText
 
 SwimmermHaroldSeenText:
-	text "よるのうみでおよいだこと"
-	line "あるかい？"
+	text "くらく なって から"
+	line "うみで およいだこと ある？"
 	done
 
 SwimmermHaroldBeatenText:
-	text "ぶくぶく…"
+	text "ざっぷーんっ！"
 	done
 
 SwimmermHaroldAfterBattleText:
-	text "よるのうみはまっくらで"
-	line "すいこまれそうで"
-	cont "こわいんだ。"
+	text "よるに なると うみが まっくろで"
+	line "すいこまれそうな きぶんに なるよ"
 	done
 
 SwimmermTuckerSeenText:
-	text "はあ はあ…"
-	line "もう…すこしで…"
-	cont "セキチクなのに…"
+	text "ぜえぜえ<……>"
+	line "セキチク シティまで<……>"
+	cont "ぜえぜえ<……> もう すこし<……>"
 	done
 
 SwimmermTuckerBeatenText:
-	text "おぼれちゃうよ！"
+	text "お おぼれるー！"
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "かのじょとセキチクまで"
-	line "およぐことに…はあ…"
+	text "かのじょに セキチクまで"
+	line "およごうって いったんだよ<……>"
+	cont "ぜえぜえ<……>"
 	done
 
 SwimmerfDawnSeenText:
-	text "こんじょうのないよわむしは"
-	line "だいきらいよ！"
+	text "わたし だらしのない ひと"
+	line "キライよ！"
 	done
 
 SwimmerfDawnBeatenText:
-	text "およぎならきみに"
-	line "まけないぞ…"
+	text "およぎなら かてるのに<……>"
 	done
 
 SwimmerfDawnAfterBattleText:
-	text "セキチクからふたごしま"
-	line "すぐそこなのに…"
-
-	para "まったく かれしって"
-	line "なさけないわね！"
+	text "セキチクと ふたごじまの"
+	line "おうふく ぐらいで<……>"
+	cont "がんばりなさいよ！ おとこでしょ！"
 	done
 
 SwimmermJeromeSeenText:
-	text "およぐのはにがてなの。"
-	line "あさいところであそんでるわ。"
+	text "およぎ<……>？"
+	line "とくいじゃ ないよ"
+	cont "あさせで みずあび してるんだ"
 	done
 
 SwimmermJeromeBeatenText:
-	text "かてるとおもったのに。"
+	text "かてると おもったのに<……>！"
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "およぐのはにがてだけど"
-	line "うみはだいすきなの。"
+	text "およぎが にがて でも"
+	line "うみは だいすき なのさ！"
 	done
 
 Route19Fisher1Text:
-	text "すみません こうじちゅうで"
-	line "つうこうとめです。"
-
-	para "グレンしまへは"
-	line "マサラからなんかして。"
+	text "ここは こうじちゅうで すすめないよ"
+	line "グレンタウンには マサラタウンの"
+	cont "ほうから まわりみち してくれ"
 	done
 
 Route19Fisher1Text_RocksCleared:
-	text "あせだくだ。"
-	line "およぎにいこう！"
+	text "あせを いっぱい かいたから"
+	line "ひとおよぎでも するか！"
 	done
 
 Route19Fisher2Text:
-	text "いわをぜんぶどかすのに"
-	line "まだかかるなあ…"
+	text "この いわを どかすのに"
+	line "どれくらい かかるかなぁ<……>"
 	done
 
 Route19Fisher2Text_RocksCleared:
-	text "こうじがおわったぞ。"
-	line "またつりができるな。"
+	text "やっと こうじが おわったよ！"
+
+	para "これで つりに いけるって もんだ！"
 	done
 
 Route19SignText:
-	text "19ばんすいどう"
-
-	para "セキチクーふたごじま"
+	text "ここは １９ばん すいどう"
+	line "セキチクシティ <……> ふたごじま"
 	done
 
 CarefulSwimmingSignText:
-	text "ふたごしまへおよぐさいは"
-	line "ごちゅういください。"
+	text "およいで ふたごじまへ いく ひとは"
+	line "じゅうぶん ちゅういして ください！"
 
-	para "セキチクけいさつ"
+	para "<……> セキチク けいさつ より"
 	done
 
 Route19_MapEvents:

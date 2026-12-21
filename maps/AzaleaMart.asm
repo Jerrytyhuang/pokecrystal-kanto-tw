@@ -21,21 +21,20 @@ AzaleaMartBugCatcherScript:
 	jumptextfaceplayer AzaleaMartBugCatcherText
 
 AzaleaMartCooltrainerMText:
-	text "ここは スーパーボールが"
-	line "うってないから "
-	cont "モンスターボール だけか。"
-	para "ガンテツさんに"
-	line "とくせいボールを"
-	cont "つくってほしいなあ。"
+	text "うーん スーパーボール ないのか"
+	line "モンスターボールで がまん かなあ"
+
+	para "ほんとは ガンテツさんに"
+	line "ボールを つくってほしいなあ"
 	done
 
 AzaleaMartBugCatcherText:
-	text "つかまえるなら"
-	line "スーパーボール のほうが"
-	cont "いいんだけどね。"
-	para "でもたまには"
-	line "ガンテツのボールが"
-	cont "いいこともあるよ。"
+	text "スーパーボールを つかえば"
+	line "モンスターボール よりも"
+	cont "ポケモンを つかまえやすくなるよ"
+
+	para "でも ばあいに よっては"
+	line "ガンテツさんの ボールが １ばんだね"
 	done
 
 AzaleaMart_MapEvents:

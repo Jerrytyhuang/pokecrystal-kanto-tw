@@ -65,37 +65,26 @@ HallOfFame_SlowlyApproachMachine:
 	step_end
 
 HallOfFame_LanceText:
-	text "ワタル「ここへくるのは"
-	line "ひさしぶりだな。"
-	cont "そうここは。"
+	text "ワタル「<……> この へやに"
+	line "はいるのも ひさしぶり だな"
 
-	para "れきだいチャンピオンを"
-	line "えいえんにのこしつづける"
-	cont "ばしょだ。"
+	para "ここは りーグ チャンピオンの"
+	line "えいこうを たたえるため"
+	cont "はげしい たたかいを かちぬいた"
+	cont "ポケモンたちを えいえんに"
+	cont "きろくする ばしょ なんだ！"
 
-	para "そのゆうかんなポケモンも"
-	line "いっしょにきろくされる"
-	cont "のだ。"
+	para "いま ここに"
+	line "ポケモンへの やさしさと しんらい"
 
-	para "きょう ここに"
-	line "あたらしいチャンピオンが"
-	cont "たんじょうした……"
+	para "じぶんへの つよさと きびしさ"
 
-	para "すべてのポケモンに"
-	line "あいじょうとしんらいを"
-	cont "いだくトレーナー。"
+	para "だいじなものを もった あたらしい"
+	line "りーグ チャンピオンが うまれた！"
 
-	para "どりょくとけついで"
-	line "しょうりをつかみとった"
-	cont "トレーナー。"
-
-	para "すぐれたチャンピオンの"
-	line "しかくをもつあたらしい"
-	cont "しんチャンピオンだ！"
-
-	para "<PLAY_G> きみと"
-	line "なかまたちをでんどういり"
-	cont "としてきろくしよう！"
+	para "さあ <PLAY_G>！"
+	line "きみと きみの パートナーを"
+	cont "きろく しよう！"
 	done
 
 HallOfFame_MapEvents:

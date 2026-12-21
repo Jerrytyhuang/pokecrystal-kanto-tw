@@ -16,23 +16,20 @@ HouseForSaleSign:
 	jumptext HouseForSaleSignText
 
 Route5PokefanMText:
-	text "はつでんしょのもんだいが"
-	line "かいけつするまで"
-	cont "ここはつうこうとめだ。"
+	text "はつでんしょの じこが"
+	line "かいけつ するまで"
+	cont "つうこうきんし なんだって！"
 	done
 
 Route5UndergroundPathSignText:
-	text "ちかつうろ"
-
-	para "ハナダシティ ー"
-	line "クチバシティ"
+	text "ここから ちかつうろ"
+	line "ハナダシティ <……> クチバシティ"
 	done
 
 HouseForSaleSignText:
-	text "なんだろう？"
-
-	para "うりだしちゅう…"
-	line "だれもすんでいない。"
+	text "<……>かみが はって ある！"
+	cont "うりや<……>"
+	cont "だれも すんでない みたい<……>"
 	done
 
 Route5_MapEvents:

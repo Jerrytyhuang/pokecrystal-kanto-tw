@@ -104,112 +104,114 @@ RadioTower4FStudio2Sign:
 	jumptext RadioTower4FStudio2SignText
 
 RadioTower4FFisherText:
-	text "いせきでラジオきいたら"
-	line "へんなでんぱが"
-	cont "ながれてきたんだ。"
+	text "いせきに あそびに いったとき"
+	line "ラジオを きいたら"
+	cont "しらない ほうそうが きこえてきたよ"
 	done
 
 RadioTower4FDJMaryText:
-	text "クルミ：どうして？"
-	line "こんなめにあうの？？"
-	para "ニャース たすけて！"
+	text "クルミ「どうして<……>"
+	line "こんな めに あうの<……>？"
+
+	para "ニャースちゃん たすけてー！"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
-	text "クルミ：おお！"
-	line "ちいさなすくいぬし！"
-	para "おれいにこれを"
-	line "うけとってくれる？"
+	text "クルミ「あっ きみー"
+	line "あたしを たすけてくれた ひとだー"
+
+	para "じゃあ これ"
+	line "あたしの きもち！"
 	done
 
 RadioTower4FDJMaryText_GivePinkBow:
-	text "クルミ：ノーマルわざを"
-	line "つかうポケモンに"
-	cont "ぴったりよ。"
+	text "クルミ「それって"
+	line "ノーマルタイプの わざを つかう"
+	cont "ポケモンに ぴったりって かんじ！"
 	done
 
 RadioTower4FDJMaryText_After:
-	text "クルミ：オーキドの"
-	line "ポケモンこうざも"
-	cont "きいてね！"
+	text "クルミ「わたしと オーキドはかせの"
+	line "ポケモンこうざ きいてねー！"
 	done
 
 RadioTowerMeowthText:
-	text "ニャース：ニャア……"
+	text "ニャース「<……> にゃあ"
 	done
 
 GruntM10SeenText:
-	text "きょくちょうをたすける？"
-	para "むりだね オレが"
-	line "たおしてやる！"
+	text "きょくちょうを たすけだす つもりか"
+	line "それは むり ってもんだ"
+	cont "ここで おれに たおされちまうからな"
 	done
 
 GruntM10BeatenText:
-	text "うそだ！しんじられない"
+	text "オー マイガッ！"
 	done
 
 GruntM10AfterBattleText:
-	text "しんじられない！"
-	line "オレがまけるなんて！"
+	text "なんてこったい！"
+	line "おれが たおされちまう とは"
 	done
 
 Executivem2SeenText:
-	text "とまれ！オレさまこそ"
-	line "ロケットだんのとりでだ！"
-	para "いっぽもとおさん！"
+	text "まちな！ ロケットだんの"
+	line "とりで といわれた この オレだ！"
+	cont "これいじょう さきには いかせない！"
 	done
 
 Executivem2BeatenText:
-	text "とりでがおちた！"
+	text "とりでが くずれた<……>"
 	done
 
 Executivem2AfterBattleText:
-	text "みとめてやるから"
-	line "ひとつちゅうこくだ。。"
-	para "いまのうちに"
-	line "ひきかえせ。"
+	text "おまえを そんけい して"
+	line "ちゅうこく してやろう"
+
+	para "いまからでも おそくはない"
+	line "ひきかえした ほうが いいぞ<……>"
 	done
 
 GruntF4SeenText:
-	text "ポケモンがかわいいか"
-	line "だって？"
-	para "きみにかったら"
-	line "かわいいとおもって"
-	cont "あげるわ！"
+	text "ポケモンが かわいくないのか って？"
+	line "そうねえ ここで あんたの ポケモン"
+	cont "たおしたら かわいいわねえ"
 	done
 
 GruntF4BeatenText:
-	text "あーあ やくたたず！！"
+	text "もう！"
+	line "やくに たたないんだから！"
 	done
 
 GruntF4AfterBattleText:
-	text "いちばんすきなのはじぶん！"
-	line "ポケモンなんてしらん！"
+	text "あたしは あたしが かわいいの！"
+	line "ポケモンなんて どうでも いいわ！"
 	done
 
 ScientistRichSeenText:
-	text "かんぺきだ このとうで"
-	line "わたしたちのけいかくが"
-	cont "じつげんする。"
+	text "すばらしい！"
+
+	para "この ラジオとうの しせつ なら"
+	line "わたしたちの やぼうを かなえられる"
 	done
 
 ScientistRichBeatenText:
-	text "うむ……"
-	para "どんなけいかくにも"
-	line "じゃまはあるものね。"
+	text "ふむふむ"
+	line "いだいな けいかくの まえに"
+	cont "じゃまは つきものと いうわけか"
 	done
 
 ScientistRichAfterBattleText:
-	text "ロケットだんをとめられる"
-	line "とでもおもってるの？"
+	text "きみ なんかに じゃま される"
+	line "ロケットだん だと おもってるのか？"
 	done
 
 RadioTower4FProductionSignText:
-	text "4かい せいさくぶ"
+	text "４かい <……> せいさくしつ"
 	done
 
 RadioTower4FStudio2SignText:
-	text "4かい だい2スタジオ"
+	text "４かい <……> だい２スタジオ"
 	done
 
 RadioTower4F_MapEvents:

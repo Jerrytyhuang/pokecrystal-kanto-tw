@@ -46,60 +46,57 @@ OlivineLighthouse3FEther:
 	itemball ETHER
 
 BirdKeeperTheoSeenText:
-	text "なにをしにきたんだ？"
-	line "ひやかしなら"
-	cont "さっさとかえれ！"
+	text "きみは なんなんだ？"
+	line "おみまいか？ ひやかしか？"
+	cont "ひやかしなら かえってもらうよ！"
 	done
 
 BirdKeeperTheoBeatenText:
-	text "ほんとうに"
-	line "しんぱいしてるんだな……"
+	text "ほんき だね"
+	line "おみまい するんだね"
 	done
 
 BirdKeeperTheoAfterBattleText:
-	text "どうやってうえに"
-	line "いくんだろう？"
-
-	para "びょうきのポケモンを"
-	line "みまいしたいのに"
-	cont "のぼれないんだよ……"
+	text "どうやって うえに のぼるんだ？"
+	line "おみまいに いきたいのに"
+	cont "いけなくて こまってるんだよ"
 	done
 
 SailorTerrellSeenText:
-	text "ふなのりはやさしくて"
-	line "つよいんだ。"
-	cont "きみはどうだい？"
+	text "うみのおとこは つよさと やさしさ"
+	line "その ２つを かねそなえている"
+	cont "きみは どうなんだ？"
 	done
 
 SailorTerrellBeatenText:
-	text "きみもやさしくて"
-	line "つよいんだな……"
+	text "きみの たたかいかた"
+	line "つよさと やさしさが かんじられる"
 	done
 
 SailorTerrellAfterBattleText:
-	text "アサギにもどるたびに"
-	line "ジムをのぞくんだが "
+	text "アサギに もどるたび"
+	line "ポケモンジムに よってたのだが<……>"
 
-	para "いつのまにか"
-	line "リーダーのつかう"
-	cont "タイプがかわってたぜ。"
+	para "ジムりーダーの つかう ポケモンの"
+	line "タイプが いつのまにか かわってたよ"
 	done
 
 GentlemanPrestonSeenText:
-	text "せかいじゅうをたびして"
-	line "きたえている。"
-	cont "ひとしょうぶたのむ。"
+	text "わたしは せかいを たびして"
+	line "ポケモンを きたえている"
+	cont "ちょっと しょうぶ してもらいますぞ"
 	done
 
 GentlemanPrestonBeatenText:
-	text "……ふう……まだ"
-	line "しゅぎょうがたりない……"
+	text "はあ<……>"
+	line "まだまだ しゅぎょうが たりないな"
 	done
 
 GentlemanPrestonAfterBattleText:
-	text "ミカンはむかし"
-	line "イワークみたいないわ"
-	cont "タイプをつかってたんだ。"
+	text "ミカンさんは もともと"
+	line "イワークなど いわタイプの"
+	cont "ポケモンを つかう"
+	cont "ポケモントレーナー だったのだ"
 	done
 
 OlivineLighthouse3F_MapEvents:

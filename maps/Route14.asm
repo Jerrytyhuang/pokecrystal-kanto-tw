@@ -51,64 +51,54 @@ TrainerPokefanmTrevor:
 	end
 
 PokefanmCarterSeenText:
-	text "ここだけのはなしだが"
-	line "ずいぶんくろうして"
-
-	para "かわいいポケモンを"
-	line "あつめたんだぞ。"
+	text "くろうして てにいれた"
+	line "じまんの ポケモンと しょうぶだ！"
 	done
 
 PokefanmCarterBeatenText:
-	text "あわわわ！"
+	text "うわあ<……>！"
 	done
 
 PokefanmCarterAfterBattleText:
-	text "ゼニガメ ヒトカゲ"
-	line "それにフシギダネ……"
-
-	para "バランスのいい"
-	line "くみあわせだとおもうよ"
+	text "ゼニガメ ヒトカゲ フシギダネ"
+	line "この くみあわせって けっこう"
+	cont "バランス いいと おもうんだ！"
 	done
 
 BirdKeeperRoySeenText:
-	text "いとしいとりポケモンと"
-	line "いっしょにそらをとぶ"
-	cont "のがゆめなんだ。"
+	text "だいすきな とりポケモンと"
+	line "おおぞら とぶのが ボクのゆめ！"
 	done
 
 BirdKeeperRoyBeatenText:
-	text "ゆめはみられるけど"
-	line "とべやしないよ……"
+	text "ばたばたー！"
+	line "はばたいても ボクは とべない！"
 	done
 
 BirdKeeperRoyAfterBattleText:
-	text "そらをとぶをおぼえた"
-	line "ポケモンがいるのか？"
-
-	para "うらやましいな。"
+	text "きみの ポケモン"
+	line "ひでんワザの そらをとぶ って"
+	cont "もちろん おぼえてるんでしょ"
+	cont "うらやましいーなあ<……>"
 	done
 
 PokefanmTrevorSeenText:
-	text "ねえ しってる……？"
+	text "やぁ やぁ しっていますか？"
 
-	para "おもいでのばしょで"
-	line "ポケモンをそだてると"
-
-	para "もっとなかよしに"
-	line "なるらしいよ。"
+	para "ポケモンちゃんは"
+	line "おもいでの ばしょで つよくなると"
+	cont "いつもより なついて くれるんですよ"
 	done
 
 PokefanmTrevorBeatenText:
-	text "このコダックは"
-	line "どこであったかな？"
+	text "この コダックちゃんとは"
+	line "いつ どこで であったんだっけ？"
 	done
 
 PokefanmTrevorAfterBattleText:
-	text "どこでつかまえたか"
-	line "すぐわかるほうほうが"
-
-	para "あればいいのに"
-	line "なあ……"
+	text "じぶんの ポケモンちゃんと"
+	line "いつ どこで であったのか…"
+	cont "かんたんに わかれば いいのになぁ"
 	done
 
 Route14_MapEvents:

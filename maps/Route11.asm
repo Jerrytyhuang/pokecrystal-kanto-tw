@@ -64,78 +64,69 @@ Route11HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 YoungsterOwenSeenText:
-	text "しょうぶで ずるは"
-	line "ダメ だぞ！"
-
-	para "どうどうと"
-	line "しょうぶ しようぜ！"
+	text "ポケモンに ずるは なし だよ！"
+	line "せいせい どうどう やろう！"
 	done
 
 YoungsterOwenBeatenText:
-	text "あれ？ どうして"
-	line "こうなった んだ？"
+	text "ありゃ？"
+	line "こんな はずじゃ<……>"
 	done
 
 YoungsterOwenAfterBattleText:
-	text "どうどうと"
-	line "たたかった さ。"
-
-	para "くいは ないぜ！"
+	text "せいせい どうどう たたかった！"
+	line "だから ぼく こうかい しないよ！"
 	done
 
 YoungsterJasonSeenText:
-	text "たんパンで くさむらに"
-	line "はいると チクチク"
-	cont "するな。"
+	text "たんパンで くさむら あるくと"
+	line "はっぱが ちくちく くすぐったい！"
 	done
 
 YoungsterJasonBeatenText:
-	text "うわああ！"
-	line "やられた ぜ！"
+	text "うひゃーっ"
+	line "まけたーっ！"
 	done
 
 YoungsterJasonAfterBattleText:
-	text "くさむらで もっと"
-	line "つかまえて くるぞ！"
+	text "くさむらで もっと ポケモン"
+	line "つかまえようっと！"
 	done
 
 PsychicHermanSeenText:
-	text "…"
+	text "<……> <……> <……>"
 	done
 
 PsychicHermanBeatenText:
-	text "…"
+	text "<……> <……> <……>"
 	done
 
 PsychicHermanAfterBattleText:
-	text "…"
+	text "<……> <……> <……>"
 
-	para "めを とじたまま"
-	line "まけちまった…"
+	para "めを とじてる あいだに"
+	line "まけちゃった<……>"
 	done
 
 PsychicFidelSeenText:
-	text "みえた ぞ…"
-
-	para "きみの ことが"
-	line "すべて みえた…"
+	text "ボクには みえる<……>"
+	line "キミの すべてが<……>"
 	done
 
 PsychicFidelBeatenText:
-	text "ここまで つよいとは"
-	line "おもわなかった…"
+	text "キミの つよさは"
+	line "よち できなかった<……>"
 	done
 
 PsychicFidelAfterBattleText:
-	text "しんじる ちから…"
+	text "しんじる ちから<……>"
 
-	para "ポケモンをしんじるから"
-	line "こんなに つよい"
-	cont "んだな。"
+	para "ポケモンたちを しんじてるから"
+	line "キミは つよいんだね<……>"
 	done
 
 Route11SignText:
-	text "11ばん どうろ"
+	text "ここは １１ばん どうろ"
 	done
 
 Route11_MapEvents:

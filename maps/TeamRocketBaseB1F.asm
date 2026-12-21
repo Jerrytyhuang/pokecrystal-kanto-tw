@@ -629,89 +629,75 @@ SecurityCameraMovement9:
 	step_end
 
 CameraGrunt1SeenText:
-	text "おいっ！"
-	line "しんにゅうしゃだ！"
+	text "おっと！"
+	line "しんにゅうしゃ はっけん！"
 	done
 
 CameraGrunt1BeatenText:
-	text "くそっ…しくじった…"
+	text "くそう"
+	line "かえりうち か<……>"
 	done
 
 CameraGrunt2SeenText:
-	text "おれのばんだぜ！"
-	line "もうにげられないぞ！"
+	text "つぎは おれの ばん！"
+	line "にがしは しないぜ！"
 	done
 
 CameraGrunt2BeatenText:
-	text "ぞうのなかにかんしカメラが"
-	line "しかけてあるのだ。"
+	text "ポケモンの ぞうが みはっている"
 
-	para "ひみつスイッチをおさぬ"
-	line "かぎりなんどでも"
-	cont "あらわれるぞ。"
+	para "ひみつの スイッチを きらないかぎり"
+	line "おまえの まえに でてきてやる！"
 	done
 
 ScientistJedSeenText:
-	text "ここはむかし にんじゃの"
-	line "かくれがだったのだ。"
+	text "ここは もともと にんじゃやしき"
 
-	para "しんにゅうしゃをまどわすわなが"
-	line "あちこちにあるぞ。"
+	para "いろんな しかけで"
+	line "しんにゅうしゃの じゃまを する！"
 	done
 
 ScientistJedBeatenText:
-	text "わかったぞ…"
+	text "なるほどね<……>"
 	done
 
 ScientistJedAfterBattleText:
-	text "よし アジトのひみつを"
-	line "おしえてやろう。"
+	text "<……> わかった"
+	line "アジトの ひみつ おしえてやろう"
 
-	para "まえのゆかにあるのは"
-	line "ワープパネルだ。"
-
-	para "ふむといりぐちまで"
-	line "もどされてしまうぞ"
-	cont "きをつけろよ。"
+	para "このさきに あるのは ワープパネル！"
+	line "うっかり のってしまうと"
+	cont "いりぐちまで もどされるぞ！"
 	done
 
 GruntM16SeenText:
-	text "ふふっ じぶんはうんが"
-	line "いいとおもってるか？"
-
-	para "どきょうがあるならあと"
-	line "いちほすすんでみろ。"
-
-	para "ゆかにはわながびっしり"
-	line "しかけてあるからな！"
+	text "おっと それいじょう すすめるのか？"
+	line "ばくだんが しかけて あるから"
+	cont "ふむと ドカンと いくぜ！"
 	done
 
 GruntM16BeatenText:
-	text "ドガーン！"
+	text "ドカーン！！"
 	done
 
 GruntM16AfterBattleText:
-	text "どこにわながあるかは"
-	line "おれにもわからんのだ。"
-
-	para "ゆうきをだしてじぶんで"
-	line "あるいてみるんだな。"
+	text "おれだって どこが"
+	line "ばくはつ するのか おぼえてねえ"
+	cont "どきょう だして すすむしか ねえよ"
 	done
 
 TeamRocketBaseB1FSecurityCameraText:
-	text "ペルシアンのぞうだ…"
-
-	para "めがあやしく"
-	line "ひかっている。"
+	text "ぺルシアンの ポケモンぞう<……>"
+	line "なんだか めが ひかっているようだ"
 	done
 
 TeamRocketBaseB1FSecretSwitchText:
-	text "ひみつスイッチはっけん！"
-	line "おしてみよう。"
+	text "ひみつの スイッチを はっけん！"
+	line "おしてみよう！ <……>ポチッとな！"
 	done
 
 TeamRocketBaseB1FSwitchOffText:
-	text "スイッチはきってある"
+	text "スイッチは きられている<……>"
 	done
 
 TeamRocketBaseB1F_MapEvents:

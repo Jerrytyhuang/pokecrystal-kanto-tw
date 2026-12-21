@@ -54,14 +54,12 @@ MobileBattleRoomConsoleScript:
 	end
 
 MobileBattleRoom_EstablishingCommsText:
-	text "つうしんをせつぞく"
-	line "しています…"
+	text "つうしんを はじめます！"
 	done
 
 MobileBattleRoom_HealText:
-	text "たいせんのまえに"
-	line "あなたのポケモンを"
-	cont "ぜんかいふくします。"
+	text "たいせんの まえに"
+	line "ポケモンを かいふく します"
 	done
 
 MobileBattleRoom_MapEvents:

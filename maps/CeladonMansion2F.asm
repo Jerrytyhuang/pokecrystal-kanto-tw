@@ -14,31 +14,32 @@ CeladonMansion2FBookshelf:
 
 CeladonMansion2FComputerText:
 	text "<PLAYER>は"
-	line "パソコンをつけた。"
+	line "パソコンの スイッチを いれた！"
 
-	para "……"
+	para "<……> <……> <……>"
 
-	para "だれかがメールを"
-	line "かきかけている。"
+	para "でんし メールを かいてる"
+	line "とちゅう みたいだ！"
 
-	para "……カントーにも"
-	line "ぜひきてほしい。"
+	para "<……> <……> <……>"
 
-	para "すっかりようすが"
-	line "かわっておどろくぞ。"
+	para "ひさしぶりに カントーへ"
+	line "きて ください！"
 
-	para "ジョウトにはいない"
-	line "ポケモンにも"
-	cont "たくさんあえるよ。"
+	para "ずいぶん さまがわり したので"
+	line "おどろくと おもいますよ！"
 
-	para "プロデューサーへ"
+	para "ジョウトでは すがたを みせない"
+	line "ポケモンも たくさん います"
 
-	para "……"
+	para "<……> プロデューサー へ"
+
+	para "<……> <……> <……>"
 	done
 
 CeladonMansion2FMeetingRoomSignText:
-	text "ゲームフリーク"
-	line "かいぎしつ"
+	text "ゲームフりークほんかん"
+	line "おうせつ しつ"
 	done
 
 CeladonMansion2F_MapEvents:

@@ -42,16 +42,16 @@ SaffronMartYellowCooltrainerFText:
 	done
 
 SaffronMartCooltrainerMText:
-	text "シオンタウンに"
-	line "おおきなラジオとうだ！"
+	text "シオン タウンには"
+	line "おおきな ラジオとうが あるんだ"
 	done
 
 SaffronMartCooltrainerFText:
-	text "もっとつよくなりたいが"
-	line "まだまだだな……"
+	text "もっと つよく なりたいけど"
+	line "まだまだ なの<……>"
 
-	para "こんどコツを"
-	line "おしえてくれないか？"
+	para "こんど つよくなる コツを"
+	line "おしえて ほしいわね"
 	done
 
 SaffronMart_MapEvents:

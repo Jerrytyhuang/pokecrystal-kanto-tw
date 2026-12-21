@@ -10,10 +10,9 @@ Route8SaffronGateOfficerScript:
 	jumptextfaceplayer Route8SaffronGateOfficerText
 
 Route8SaffronGateOfficerText:
-	text "シオンタウンにいった"
-
-	para "ことはあるかい？"
-	line "たかいラジオとうがあるよ。"
+	text "シオン タウンには"
+	line "もう いった？"
+	cont "おおきな ラジオとうが あるよ"
 	done
 
 Route8SaffronGate_MapEvents:

@@ -79,45 +79,35 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "わしがしてんのうシバだ。"
+	text "おれは してんのうの シバ！"
 
-	para "じぶんとポケモンの"
-	line "かのうせいをしんじて"
-	cont "げんかいまできたえ"
-	cont "ぬいている。"
+	para "おれは じぶんたちが もっている"
+	line "かのうせいを しんじて"
+	cont "いつも げんかいまで きたえている"
 
-	para "そうやってわしらは"
-	line "つよくなったのだ。"
+	para "そうして つよくなった"
+	line "おれたちに かなうと おもうか？"
 
-	para "わしらのちからに"
-	line "たえられるかな？"
+	para "ほう おそれは なさそうだな"
+	line "いい かおを してる"
+	cont "それでこそ たたかうに ふさわしい"
 
-	para "む？そのめにまよいは"
-	line "ないようだな。"
-	cont "いいかくごだ。"
-	cont "たたかうにふさわしい！"
+	para "いくぞ！ <PLAYER>とやら"
+	line "おれたちの ハイパー パワー"
+	cont "うけてみるが いい！"
 
-	para "じゅんびはいいか "
-	line "<PLAYER>？"
-
-	para "あっとうてきなちからのまえに"
-	line "ひれふすがよい！"
-
-	para "ウオオオーッ！"
+	para "ウー！ ハーッ！"
 	done
 
 BrunoScript_BrunoBeatenText:
-	text "なぜだ？"
-	line "わしらがまけるとは？"
+	text "どうした ことだ！"
+	line "<……> おれたちが まけるとは！"
 	done
 
 BrunoScript_BrunoDefeatText:
-	text "まけたいじょう"
-	line "もうなんもいうしかくは"
-	cont "ない……"
-
-	para "つぎのちょうせんへ"
-	line "すすむがよい！"
+	text "まけた おれに"
+	line "なにも いう しかくは ない！"
+	cont "つぎの へやに すすむが いい！"
 	done
 
 BrunosRoom_MapEvents:

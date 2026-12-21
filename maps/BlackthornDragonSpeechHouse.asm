@@ -25,17 +25,17 @@ BlackthornDragonSpeechHouseMagazineBookshelf: ; unreferenced
 	jumpstd MagazineBookshelfScript
 
 BlackthornDragonSpeechHouseGrannyText:
-	text "ドラゴンを あやつる"
-	line "トレーナーのいちぞくが"
-	cont "フスベにすんでいます。"
+	text "この フスべシティには"
+	line "ドラゴンを じゆうに あやつれる"
+	cont "いちぞくが すんでおる"
 
-	para "そのため このまちには"
-	line "ドラゴンに まつわる"
-	cont "でんせつがおおいのです"
+	para "そのためか このまちには"
+	line "ドラゴンに まつわる でんせつが"
+	cont "たくさん のこされて おるんじゃよ"
 	done
 
 BlackthornDragonSpeechHouseDratiniText:
-	text "ミニリュウ「ミュー！"
+	text "ミニりュウ「りュー"
 	done
 
 BlackthornDragonSpeechHouse_MapEvents:

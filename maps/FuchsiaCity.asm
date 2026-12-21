@@ -51,62 +51,55 @@ FuchsiaCityFruitTree:
 	fruittree FRUITTREE_FUCHSIA_CITY
 
 FuchsiaCityYoungsterText:
-	text "いまのしてんのうには"
-	line "むかしセキチクジムの"
-	cont "リーダーだったひとよ。"
+	text "いまの してんのうの ひとりは"
+	line "セキチク ジムの"
+	cont "ジムりーダー だったんだぜ！"
 	done
 
 FuchsiaCityPokefanMText:
-	text "キョウがいってから"
-	line "むすめがジムリーダーを"
-	cont "ひきついだんだって。"
+	text "げんざいの ジムりーダーは"
+	line "してんのうに なった"
+	cont "キョウさんの むすめさんだよ！"
 	done
 
 FuchsiaCityTeacherText:
-	text "サファリゾーンが"
-	line "しまっちゃった……"
-	cont "ゆうめいだったのにね。"
+	text "サファりゾーンは おやすみちゅう"
+	line "セキチク シティの めいしょ だから"
+	cont "すこし さみしいわね<……>"
 	done
 
 FuchsiaCitySignText:
-	text "セキチクシティ"
-
-	para "みよ！これがじょうねつ"
-	line "のセキチクいろだ！"
+	text "ここは セキチク シティ"
+	line "セキチクは ピンク はなやかな いろ"
 	done
 
 FuchsiaGymSignText:
-	text "セキチクシティジム"
-	line "リーダー：アンズ"
-
-	para "どくをしこむにんじゃ"
+	text "セキチク シティ ポケモンジム"
+	line "りーダー アンズ"
+	cont "どくの ことなら なんでも ござれ"
 	done
 
 SafariZoneOfficeSignText:
-	text "おしらせがはってある…"
+	text "<……> チラシが はってある"
 
-	para "サファリゾーンは"
-	line "ただいまきゅうぎょう"
-	cont "ちゅうです。"
+	para "サファりゾーン じむきょくは"
+	line "きゅうぎょうちゅう です"
 	done
 
 WardensHomeSignText:
-	text "サファリゾーン"
-	line "えんちょうのいえ"
+	text "サファり ゾーン"
+	line "えんちょうの いえ"
 	done
 
 SafariZoneClosedSignText:
-	text "えんちょうは"
-
-	para "がいこくりょこうちゅう"
-	line "のためやすみです。"
+	text "サファりゾーンの えんちょうさんが"
+	line "とおい くにへ たびに いったので"
+	cont "おやすみ しています"
 	done
 
 NoLitteringSignText:
-	text "ゴミはすてないこと。"
-
-	para "ゴミはじぶんで"
-	line "もちかえりましょう。"
+	text "ゴミの ポイすて きんし"
+	line "ゴミは もちかえって ください"
 	done
 
 FuchsiaCity_MapEvents:

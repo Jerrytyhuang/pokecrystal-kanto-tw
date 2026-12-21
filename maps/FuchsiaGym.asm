@@ -234,135 +234,125 @@ Movement_NinjaSpin:
 	step_end
 
 JanineText_DisappointYou:
-	text "フフフフ……"
+	text "ふふふ<……>"
+	line "ざんねんだったわね<……>"
 
-	para "ざんねんだったわね……"
+	para "って いうのは ウソー！"
 
-	para "うそよーだ！"
-
-	para "わたしがほんものよ！"
-
-	para "セキチクジムの"
-	line "アンズよ！"
+	para "あたいが ホンモノ！"
+	line "セキチク ジムの アンズよ！"
 	done
 
 JanineText_ToughOne:
-	text "アンズ:おみごとね"
-	line "あなたのかちよ……"
+	text "アンズ「つよいね あんた！"
+	line "まけたよ かんぺきに<……>"
 
-	para "ピンクバッジを"
-	line "うけとりなさい！"
+	para "ほら これ もってって！"
+	line "ピンク バッジよ！"
 	done
 
 Text_ReceivedSoulBadge:
-	text "<PLAYER>は"
-	line "ピンクバッジをえた！"
+	text "<PLAYER>は アンズから"
+	line "ピンクバッジを もらった！"
 	done
 
 JanineText_ToxicSpeech:
-	text "アンズ:つよいわね！"
-	line "とくべつなプレゼントを"
-	cont "あげるわ！"
+	text "アンズ「あんた つよいね！"
+	line "とくべつに これ あげるわ！"
 
-	para "どくどくはあいてを"
-	line "どんどんおもくなる"
-	cont "もうどくじょうたいにするわざよ。"
+	para "つよい どくで"
+	line "あいての たいりょくを うばう"
+	cont "どくどく って わざよ！"
 	done
 
 JanineText_ApplyMyself:
-	text "アンズ:わたしも"
-	line "もっとしゅぎょうしなきゃ！"
+	text "アンズ「もっと しゅぎょうして"
+	line "もっと もっと つよくなるわ！"
 
-	para "おとうさまやあなたより"
-	line "つよくなってみせるわ！"
+	para "あたいの ちちうえにも"
+	line "あんたにも まけない ようにね！"
 	done
 
 LassAliceBeforeText:
-	text "フフフッ！"
-
-	para "わたしがジムリーダー"
-	line "のアンズよ！"
-
-	para "なーんてね！"
-	line "ひっかかったわね！"
+	text "ふふっ！"
+	line "わたしが りーダーの アンズ<……>"
+	cont "なーんて！"
+	cont "ひっかかったわね！"
 	done
 
 LassAliceBeatenText:
-	text "だまされたわね……"
+	text "うまく だませたのに<……>！"
 	done
 
 LassAliceAfterText:
-	text "どうやってほんものを"
-	line "みわけるのかしら？"
+	text "だれが ほんものの りーダーか"
+	line "みわけられるかしら？"
 	done
 
 LassLindaBeforeText:
 	text "だまされたわね！"
-	line "ハハハッ！"
+	line "あははははっ！"
 	done
 
 LassLindaBeatenText:
-	text "うっ……まけた……"
-	line "やるわね……"
+	text "まけた<……>！"
+	line "つよいわ このひと！"
 	done
 
 LassLindaAfterText:
-	text "どう？わたしのへんそう"
-	line "かんぺきでしょ？"
+	text "どう？"
+	line "わたしの へんそう"
+	cont "そっくり だったでしょ！"
 	done
 
 PicnickerCindyBeforeText:
-	text "わたしがアンズよ！"
-
-	para "どうしてほんものだって"
-	line "わかったのかしら？"
-
-	para "しょうぶしましょう！"
+	text "わたしが アンズ！"
+	line "よく わかったわねっ！"
+	cont "しょうぶよっ！"
 	done
 
 PicnickerCindyBeatenText:
-	text "くやしいっ！"
-	line "かちたかったのに！"
+	text "<……>くやしい！"
+	line "かちたかったわっ！"
 	done
 
 PicnickerCindyAfterText:
-	text "もうそろそろ"
-	line "つかれたころかしら。"
+	text "もう そろそろ"
+	line "つかれて きたようね！"
 	done
 
 CamperBarryBeforeText:
-	text "ワハハハハ！"
+	text "わっはっはっ！"
 
-	para "そうよ！"
-	line "わたしがアンズよ！"
+	para "そうだよ！"
+	line "ボクが アンズだよ！"
 	done
 
 CamperBarryBeatenText:
-	text "そっくりにへんそうした"
-	line "のに！くやしいわ！"
+	text "かんぺきな へんそう だったのに！"
+	line "くやしいっ！"
 	done
 
 CamperBarryAfterText:
-	text "ねえ わたしのへんそう"
-	line "かわいいでしょ？"
+	text "けっこう かわいく"
+	line "へんそう してたでしょ！"
 	done
 
 FuchsiaGymGuideText:
-	text "おーす！みらいのおうじゃ！"
+	text "おーす！"
+	line "みらいの チャンピオン！"
 
-	para "おいおい まわりを"
-	line "よくみてみろよ！"
+	para "<……>おっと！"
+	line "よく みまわして みなよ！"
+	cont "りーダーの アンズが"
+	cont "たくさん いるぜ！"
 
-	para "ここのトレーナーぜんいん"
-	line "アンズにへんそうしてる。"
-
-	para "いったいどれが"
-	line "ほんもののアンズかな？"
+	para "ほんものは だれかな！？"
 	done
 
 FuchsiaGymGuideWinText:
-	text "いいしょうぶだったぜ"
-	line "ジョウトのトレーナー"
+	text "すばらしい たたかい だったぜ"
+	line "ジョウトの トレーナー！"
 	done
 
 FuchsiaGym_MapEvents:

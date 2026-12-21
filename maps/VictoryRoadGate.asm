@@ -52,44 +52,35 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "じつりょくをみとめられた"
-	line "トレーナーしか"
-	cont "とおれないぞ。"
+	text "ここから さきは"
+	line "ほんとうに つよい"
+	cont "ポケモントレーナーだけ とおれます"
 	done
 
 VictoryRoadGateNotEnoughBadgesText:
-	text "バッジがまだ8こ"
-	line "そろっていないな。"
+	text "あなたは まだ ジョウトの バッジを"
+	line "すべて もって ませんね！"
 
-	para "すまないが"
-	line "とおせないよ。"
+	para "きまり ですから"
+	line "とおす わけには いきません！"
 	done
 
 VictoryRoadGateEightBadgesText:
-	text "おお！"
-	line "バッジが8こ！"
-
-	para "どうぞ"
-	line "とおってくれ！"
+	text "おおーッ！"
+	line "それは ジョウトの ８つの バッジ！"
+	cont "どうぞ おとおりください！"
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "このみちはシロガネやま"
-	line "へつづいている。"
-
-	para "すごくつよい"
-	line "ポケモンがいるぞ。"
+	text "このさきは<……> シロガネやま！"
+	line "こわい ほど つよい ポケモンが"
+	cont "せいそく してるぞ！"
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "ポケモンリーグへ"
-	line "いくのか？"
-
-	para "してんのうは"
-	line "おそろしくつよいぞ。"
-
-	para "まちかまえて"
-	line "いるからな！"
+	text "ポケモン りーグ ちょうせんか？"
+	line "こわい ほど つよい してんのうが"
+	cont "ちょうせんを まっているぞ！"
 	done
 
 VictoryRoadGate_MapEvents:

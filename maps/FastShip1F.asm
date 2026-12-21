@@ -206,68 +206,65 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToVermilion:
-	text "こうそくせんアクアごうは"
-	line "クチバシティにむかいる"
+	text "こうそくせん アクアごうは"
+	line "クチバシティに むかいます"
 
-	para "とうちゃくしましたら"
-	line "おしらせいたします。"
+	para "クチバの みなとに つきましたら"
+	line "ほうそうで おしらせします"
 	done
 
 FastShip1FSailor1Text_ToOlivine:
-	text "こうそくせんアクアごうは"
-	line "アサギシティにむかいる"
+	text "こうそくせん アクアごうは"
+	line "アサギシティに むかいます"
 
-	para "とうちゃくしましたら"
-	line "おしらせいたします。"
+	para "アサギの みなとに つきましたら"
+	line "ほうそうで おしらせします"
 	done
 
 FastShip1FSailor2Text_FirstTime:
-	text "こちらがキャビンです。"
+	text "きみの へやは ここだよ"
 
-	para "ポケモンがつかれたら"
-	line "ベッドでねむれば"
-	cont "げんきになりますよ。"
+	para "ポケモンたちが きずついたら"
+	line "べッドで やすむと いいよ"
+	cont "みんな げんきに なるからね"
 	done
 
 FastShip1FSailor2Text:
-	text "こちらがキャビンです。"
+	text "きみの へやは ここだよ"
 
-	para "ベッドでひとやすみすれば"
-	line "ポケモンはぜんかいふく"
-	cont "しますよ。"
+	para "べッドで やすめば"
+	line "ポケモンも げんきに なるからね"
 
-	para "めがさめるころには"
-	line "ふねがついていますよ。"
+	para "ねている あいだに"
+	line "みなとに とうちゃく するよ"
 	done
 
 FastShip1FSailor3Text:
-	text "じょうきゃくはみんな"
-	line "トレーナーばかりです。"
+	text "ふねに のってる きゃくは"
+	line "みんな トレーナー なんだ"
 
-	para "へやのなかでみんな"
-	line "うずうずしてまっている"
-	cont "よ！"
+	para "へやで たいせん あいてを"
+	line "まちかまえているよ"
 	done
 
 FastShip1FGrandpaText:
-	text "おっと ごめんよ！"
-	line "あせってたんだ！"
+	text "ごめんよ キミ！"
+	line "おじさん あわててたから<……>！"
 
-	para "まごがいないんだよ！"
-
-	para "ちいさなおんなのこさ。"
-	line "もしみかけたら"
-	cont "おしえてくれないか！"
+	para "まごむすめが いなくなってね"
+	line "さがしているんだよ！"
+	cont "ちいさい おんなのこ だよ！"
+	cont "みかけたら おしえてくれ！"
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "こうそくせんアクアごうは"
-	line "アサギシティにとうちゃく！"
+	text "こうそくせん アクアごうは"
+	line "アサギこうに とうちゃくしました！"
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "こうそくせんアクアごうは"
-	line "クチバシティにとうちゃく！"
+	text "こうそくせん アクアごうは"
+	line "クチバこうに とうちゃくしました！"
 	done
 
 FastShip1F_MapEvents:

@@ -10,25 +10,22 @@ Route7LockedDoor:
 	jumptext Route7LockedDoorText
 
 Route7UndergroundPathSignText:
-	text "チラシになにかいてある"
+	text "<……> おしらせの チラシだ！"
 
-	para "…マナーのわるい"
-	line "トレーナーが"
+	para "さいきん ちかつうろで"
+	line "マナーの わるい トレーナーたちが"
+	cont "ポケモン しょうぶを しています"
 
-	para "ちかつうろで"
-	line "しょうぶをして"
+	para "ふきん じゅうみん から"
+	line "くじょうが あったので"
+	cont "ちかつうろを へいさ しました！"
 
-	para "めいわくのため"
-	line "ちかつうろを"
-
-	para "むきげんで"
-	line "ふうさする。"
-
-	para "タマムシけいさつ"
+	para "<……> タマムシ けいさつ より"
 	done
 
 Route7LockedDoorText:
-	text "かぎがかかってる…"
+	text "カギが かかっている！"
+	line "<……>あけられない！"
 	done
 
 Route7_MapEvents:

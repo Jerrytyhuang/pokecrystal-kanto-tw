@@ -34,23 +34,21 @@ Route16GateCannotPassMovement:
 	step_end
 
 Route16GateOfficerText:
-	text "ここからさきは"
-	line "サイクリングロードだ。"
+	text "ここから サイクりング ロード"
 
-	para "ずっとくだりざかで"
-	line "きもちいいぞ。"
+	para "じてんしゃで はしると"
+	line "サイコーに きもち いい！"
 
-	para "ふねやでんしゃでは"
-	line "あじわえない"
-	cont "そうかいかんだぞ。"
+	para "りニアや ふね じゃ"
+	line "あじわえない ここちよさ だよ"
 	done
 
 Route16GateCannotPassText:
-	text "おい！まて！"
+	text "はい！ キミ！ ストップ！"
 
-	para "じてんしゃがないと"
-	line "サイクリングロードには"
-	cont "はいれないぞ。"
+	para "じてんしゃを もってない ひとは"
+	line "サイクりング ロードに"
+	cont "はいっちゃ ダメ だよ！"
 	done
 
 Route16Gate_MapEvents:

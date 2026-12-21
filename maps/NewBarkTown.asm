@@ -401,82 +401,82 @@ NewBarkTownKrisHouseDoorText:
 	done
 
 Text_GearIsImpressive:
-	text "ウツギはかせのけんきゅうじょは"
-	line "すぐきたにあるよ。"
-	para "ポケモンのしんかを"
-	line "けんきゅうしているすごい"
-	cont "はかせなんだ！"
+	text "あら かっこいい ポケギアね！"
+	line "おかあさんに かってもらったの？"
 	done
 
 Text_WaitPlayer:
-	text "まって <PLAY_G>！"
+	text "あっ！ <PLAY_G>"
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "なんをするきだい？"
+	text "ひとりで どこいくの！？"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "ポケモンももたずに"
-	line "そとにでるのはきけんよ！"
-	para "つぎのまちへいくみちの"
-	line "くさむらからは"
-	cont "やせいのポケモンが"
-	cont "とびだしてくるのよ。"
+	text "もう！ ポケモン もたずに"
+	line "どうろに いくなんて あぶないよ！"
+
+	para "となりまち までは"
+	line "やせいの ポケモンが とびだす"
+	cont "くさむら ばかり なんだから"
 	done
 
 Text_YourMonIsAdorable:
-	text "わあ！かわいい"
-	line "ポケモンね！"
-	cont "わたくしもほしいな！"
+	text "あら！ かわいい ポケモン！"
+	line "あたしも ほしいなあ"
 	done
 
 Text_TellMomIfLeaving:
-	text "やあ <PLAY_G>！"
-	line "またしゅっぱつするのかい？"
-	para "きをつけてな！"
+	text "あら <PLAY_G>"
+	line "また でかけるの？"
+
+	para "でかけるときは おかあさんに"
+	line "ちゃんと いわないと ね！"
 	done
 
 Text_CallMomOnGear:
-	text "ポケギアでウツギはかせ"
-	line "にでんわしてきんきょうを"
-	cont "おしえてあげてね。"
+	text "ポケギアが あれば"
+	line "いつでも おかあさんに"
+
+	para "げんきな こえを"
+	line "きかせて あげられるね"
 	done
 
 Text_ElmDiscoveredNewMon:
-	text "よお <PLAYER>！"
-	para "ウツギはかせがあたらしい"
-	line "ポケモンをはっけんした"
-	cont "らしいぞ。"
+	text "よっ！ <PLAYER>"
+
+	para "ウツギはかせが あたらしい"
+	line "ポケモン みつけたんだってな"
 	done
 
 NewBarkTownRivalText1:
-	text "<……>"
-	para "ここがあのゆうめいな"
-	line "ウツギポケモンけんきゅうじょ"
-	cont "なのか……"
+	text "<……> <……> <……>"
+
+	para "ここが ゆうめいな"
+	line "ウツギ ポケモン けんきゅうしょ<……>"
 	done
 
 NewBarkTownRivalText2:
-	text "……なんをみてるのさ？"
+	text "<……> なんだよ"
+	line "ひとのこと じろじろ みてんなよ"
 	done
 
 NewBarkTownSignText:
-	text "ワカバタウン"
-	para "はじまりのかぜがふく"
-	line "しずかなまち"
+	text "ここは ワカバ タウン"
+	line "はじまりを つげる かぜがふく まち"
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "<PLAYER>の いえ"
+	text "ここは <PLAYER> のいえ"
 	done
 
 NewBarkTownElmsLabSignText:
-	text "ウツギポケモンけんきゅうじょ"
+	text "ウツギ ポケモン けんきゅうしょ"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "ウツギはかせのいえ"
+	text "ここは ウツギ のいえ"
 	done
 
 NewBarkTown_MapEvents:

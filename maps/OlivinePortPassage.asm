@@ -10,9 +10,9 @@ OlivinePortPassagePokefanMScript:
 	jumptextfaceplayer OlivinePortPassagePokefanMText
 
 OlivinePortPassagePokefanMText:
-	text "こうそくせんアクアごうは"
-	line "げつようときんように"
-	cont "カントーへしゅっこうです。"
+	text "こうそくせん アクアごうは"
+	line "げつようびと きんようびに"
+	cont "カントーへ しゅっぱつ するよ！"
 	done
 
 OlivinePortPassage_MapEvents:

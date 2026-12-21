@@ -45,54 +45,44 @@ LavenderMartSignText:
 	jumpstd MartSignScript
 
 LavenderTownPokefanMText:
-	text "りっぱなたてものだろう？"
-
-	para "カントーの"
-	line "ラジオとうなんだよ。"
+	text "おおきな たてもの だろう？"
+	line "カントーの ラジオとう だよ！"
 	done
 
 LavenderTownTeacherText:
-	text "カントーにはすてきな"
-	line "ラジオばんぐみがおおいのよ"
+	text "カントーでも おもしろい"
+	line "ラジオばんぐみを やってるのよ"
 	done
 
 LavenderTownGrampsText:
-	text "なくなったポケモンの"
-	line "たましいをしのんで"
-	cont "みんなここにくるの。"
+	text "いろんな まちの ひとたちが"
+	line "おはかまいりに きてるのじゃ"
 	done
 
 LavenderTownYoungsterText:
-	text "ねむったポケモンを"
-	line "おこすには"
-
-	para "ポケモンのふえだ。"
-	line "トレーナーならじょうしきさ"
+	text "ねむってる ポケモン おこすには"
+	line "ポケモンのふえ が いちばん！"
+	cont "トレーナーの じょうしき だぜ！"
 	done
 
 LavenderTownSignText:
-	text "シオンタウン"
-
-	para "けだかきむらさきのまち"
+	text "ここは シオン タウン"
+	line "シオンは むらさき とうとい いろ"
 	done
 
 KantoRadioStationSignText:
-	text "カントーラジオきょく"
-
-	para "おきにはいりのばんぐみを"
-	line "24じかんほうそうちゅう！"
+	text "ここは カントー ラジオきょく"
+	line "ばんぐみ ほうそうちゅう！"
 	done
 
 VolunteerPokemonHouseSignText:
-	text "シオン ポケモン"
-	line "ボランティアハウス"
+	text "ここは あいの ボランティア"
+	line "ポケモン ハウス"
 	done
 
 SoulHouseSignText:
-	text "たましいのいえ"
-
-	para "ポケモンのたましいよ"
-	line "やすらかにねむれ"
+	text "ここは たましいの いえ"
+	line "ポケモン ここに ねむる"
 	done
 
 LavenderTown_MapEvents:
