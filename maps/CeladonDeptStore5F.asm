@@ -58,8 +58,7 @@ CeladonDeptStore5FTeacherText:
 	cont "ただしきらうどうぐも"
 
 	para "あるからな。"
-	line "あるからな。"
-	cont "……"
+	line "きをつけて つかえよ！"
 	done
 
 CeladonDeptStore5FDirectoryText:

@@ -197,8 +197,8 @@ MahoganyTownFisherText:
 	line "くれよな。"
 	cont "いまならきたの"
 
-	para "いかりのみずうみへ。"
-	line "いかりのみずうみへ。"
+	para "いかりのみずうみへ"
+	line "いってみるといいぞ。"
 	done
 
 MahoganyTownLassText:
