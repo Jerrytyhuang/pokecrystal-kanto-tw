@@ -341,7 +341,7 @@ BirdKeeperBryanSeenText:
 
 BirdKeeperBryanBeatenText:
 	text "おっと！はやさが"
-	line "あしりなかったな！"
+	line "たりなかったな！"
 	done
 
 BirdKeeperBryanAfterBattleText:
@@ -364,7 +364,7 @@ JugglerIrwin1SeenText:
 	done
 
 JugglerIrwin1BeatenText:
-	text "ふう！おどろきのみちから"
+	text "ふう！おどろきのみりょく"
 	line "だな！"
 	done
 
@@ -437,7 +437,7 @@ OfficerDirkPrettyToughText:
 	line "たちだなあ。"
 
 	para "それならどこへいっても"
-	line "やすこころだね。"
+	line "あんしんだね。"
 	done
 
 Route35SignText:

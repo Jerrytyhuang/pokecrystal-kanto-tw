@@ -1,10 +1,6 @@
 	db "こうら@" ; species name
 	dw 5, 115 ; height (dm), weight (hg)
 
-	db   "3おくねんまえの"
-	next "うみのそこにかくれて"
-	next "くらしていた。"
-
-	page "せなかにも"
-	next "ひかるめがついて"
-	next "いるのだ。@"
+	db   "３おくねんまえの かいていに"
+	next "みをひそめ せなかにも ついていた"
+	next "めを ひからせていた ポケモン@"

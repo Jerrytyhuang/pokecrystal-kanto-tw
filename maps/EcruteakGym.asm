@@ -206,7 +206,7 @@ MortyIntroText:
 	done
 
 MortyWinLossText:
-	text "まだあしりないのか…"
+	text "まだたりないのか…"
 
 	para "わかった このバッジ"
 	line "をきみにわたそう。"

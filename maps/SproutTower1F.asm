@@ -77,7 +77,7 @@ SproutTower1FGrannyText:
 	line "おおきなマダツボミが"
 	cont "あったそうで……"
 	para "それがここの"
-	line "ちゅうこころのはしらになった。"
+	line "ちゅうしんのはしらになった。"
 	done
 
 SproutTower1FTeacherText:

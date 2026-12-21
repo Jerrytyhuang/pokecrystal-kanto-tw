@@ -159,7 +159,7 @@ SaffronMagnetTrainStationOfficerArrivedInSaffronText:
 	done
 
 SaffronMagnetTrainStationGymGuideText:
-	text "でんきとじちからではしる"
+	text "でんきとじりょくではしる"
 	line "ちょうこうそくれっしゃが"
 	cont "リニアなんだ。"
 

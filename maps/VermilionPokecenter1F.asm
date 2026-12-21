@@ -51,7 +51,7 @@ VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
 	done
 
 VermilionPokecenter1FSailorText:
-	text "こうそくふねはいろんな"
+	text "こうそくせんはいろんな"
 	line "トレーナーとたたかえる"
 	cont "いいばしょだよ。"
 	done

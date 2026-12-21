@@ -55,8 +55,7 @@ DerekGenericText:
 	cont "@"
 	text_ram wStringBuffer4
 	text_start
-	para "が わらったんだ！"
-	line "！"
+	para "が わらったんだ！！"
 
 	para "きもちが つうじてる"
 	line "からに ちがいない！"

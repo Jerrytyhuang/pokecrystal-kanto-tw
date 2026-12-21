@@ -55,8 +55,7 @@ LavenderTownG1GhostsText:
 
 LavenderTownG1BelieversText:
 	text "ほんとかい？"
-	line "しんじるひとも いるんだな"
-	cont "……"
+	line "しんじるひとも いるんだな……"
 	done
 
 LavenderTownG1GuessNotText:
@@ -77,8 +76,7 @@ LavenderTownG1SuperNerdScriptText:
 	text "ポケモンタワーに"
 	line "ゆうれいが でたんだ。"
 	para "ロケットだんに"
-	line "やられた たましいかもな。"
-	cont "。"
+	line "やられた たましいかもな。。"
 	done
 
 LavenderTownG1SignText:
@@ -87,8 +85,7 @@ LavenderTownG1SignText:
 	done
 
 LavenderTownG1SilphScopeSignText:
-	text "しんせいひん シルフスコープ"
-	line "！"
+	text "しんせいひん シルフスコープ！"
 	para "みえない ものが"
 	line "みえるように なる！"
 	para "シルフカンパニー"

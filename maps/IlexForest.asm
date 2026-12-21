@@ -867,7 +867,7 @@ Text_KurtCaughtCelebi:
 	line "ありがとうよ！"
 	para "ほこらのでんせつは"
 	line "ほんとうだったんだな。"
-	para "さっきのひかりけいで"
+	para "さっきのこうけいで"
 	line "ひらめいたぞ。"
 	para "もっとすごいボールを"
 	line "つくれそうだ！"

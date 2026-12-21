@@ -268,1005 +268,1004 @@ Move00Description:
 	db "?@"
 
 PoundDescription:
-	db   "まえあしやしっぽで"
-	next "あいてをたたく。@"
+	db   "てや しっぽなどを つかい"
+	next "てきを はたいて こうげき@"
 
 KarateChopDescription:
-	db   "きゅうしょに"
-	next "あたりやすい。@"
+	db   "チョップで てきを こうげき"
+	next "きゅうしょに あたりやすい@"
 
 DoubleslapDescription:
-	db   "れんぞくで"
-	next "２ー５かいたたく。@"
+	db   "てきを おうふくビンタで"
+	next "２ー５かい れんぞくで こうげき@"
 
 CometPunchDescription:
-	db   "れんぞくで"
-	next "２ー５かいなぐる。@"
+	db   "てきを れんぞくで なぐりつけ"
+	next "２ー５かい れんぞくで こうげき@"
 
 MegaPunchDescription:
-	db   "ちからをこめて"
-	next "あいてをなぐる。@"
+	db   "ものすごい ちからをこめた パンチで"
+	next "てきを なぐって こうげき@"
 
 PayDayDescription:
-	db   "こばんをなげる。"
-	next "あとでひろえる。@"
+	db   "こばんをなげて てきを こうげき"
+	next "せんとうごに おかねが てにはいる@"
 
 FirePunchDescription:
-	db   "ほのおのパンチ。"
-	next "ときどきやけどにする。@"
+	db   "ほのおをこめた パンチで こうげき"
+	next "てきを やけどさせることがある@"
 
 IcePunchDescription:
-	db   "れいとうのパンチ。"
-	next "ときどきこおりにする。@"
+	db   "れいきをこめた パンチで こうげき"
+	next "てきを こおらせることがある@"
 
 ThunderpunchDescription:
-	db   "でんきのパンチ。"
-	next "ときどきまひにする。@"
+	db   "でんげきをこめた パンチで こうげき"
+	next "てきを まひさせることがある@"
 
 ScratchDescription:
-	db   "するどいツメで"
-	next "あいてをひっかく。@"
+	db   "するどいツメを つかい"
+	next "てきを ひっかいて こうげき@"
 
 VicegripDescription:
-	db   "つよいハサミで"
-	next "あいてをはさむ。@"
+	db   "おおきなハサミを つかい"
+	next "てきを はさんで こうげき@"
 
 GuillotineDescription:
-	db   "ハサミでたつ。"
-	next "いちげきひっさつ。@"
+	db   "おおきなハサミを つかって"
+	next "てきを はさみ せんとうふのうにする@"
 
 RazorWindDescription:
-	db   "１ターンめでため"
-	next "２ターンめでこうげき。@"
+	db   "１ターンめで かぜのやいばを つくり"
+	next "つぎのターンで てきを こうげき@"
 
 SwordsDanceDescription:
-	db   "たたかいのまいをおどり"
-	next "こうげきをぐーんとじょうしょう。@"
+	db   "たたかいの おどりを おどって"
+	next "こうげきを グーンとあげる@"
 
 CutDescription:
-	db   "ツメやカマで"
-	next "あいてをきりさく。@"
+	db   "するどいカマや ツメなどを つかって"
+	next "てきを きりつけて こうげき@"
 
 GustDescription:
-	db   "つよいかぜをおこして"
-	next "あいてをこうげきする。@"
+	db   "つばさで つよいかぜを おこし"
+	next "それを てきにぶつけて こうげき@"
 
 WingAttackDescription:
-	db   "つばさをひろげて"
-	next "あいてをうつ。@"
+	db   "つばさを おおきく ひろげて"
+	next "そのまま てきに たいあたりする@"
 
 WhirlwindDescription:
-	db   "あいてをふきとばし"
-	next "せんとうをおわらせる。@"
+	db   "つよいかぜで てきを ふきとばす"
+	next "ふきとばすと せんとうは おわる@"
 
 FlyDescription:
-	db   "１ターンめでとび"
-	next "２ターンめでこうげき。@"
+	db   "１ターンめで そらに とびたって"
+	next "つぎのターンで てきを こうげき@"
 
 BindDescription:
-	db   "あいてを"
-	next "２ー５かいしばる。@"
+	db   "２ー５ターンのあいだ ながいからだや"
+	next "つるを つかって てきを しめつける@"
 
 SlamDescription:
-	db   "しっぽやツルで"
-	next "たたきつける。@"
+	db   "ながいシッポや つるなどを"
+	next "てきに たたきつけて こうげき@"
 
 VineWhipDescription:
-	db   "ほそながいツルで"
-	next "あいてをむちうつ。@"
+	db   "ムチのように ほそながい つるを"
+	next "てきに たたきつけて こうげき@"
 
 StompDescription:
-	db   "ふみつけこうげき。"
-	next "ときどきひるませる。@"
+	db   "おおきなあしで ふみつけて こうげき"
+	next "てきを ひるませることがある@"
 
 DoubleKickDescription:
-	db   "りょうあしで２かい"
-	next "れんぞくでける。@"
+	db   "２ほんの あしをつかって てきを"
+	next "２かい れんぞくで こうげき@"
 
 MegaKickDescription:
-	db   "ちからをこめて"
-	next "あいてをけりつける。@"
+	db   "ものすごい ちからをこめた キックで"
+	next "てきを けっとばして こうげき@"
 
 JumpKickDescription:
-	db   "はずれるとじぶんが"
-	next "ダメージをうける。@"
+	db   "ジャンプした いきおいで キックを"
+	next "くりだす はずすと ダメージをうける@"
 
 RollingKickDescription:
-	db   "こうそくでかいてんして"
-	next "あいてをけりあげる。@"
+	db   "からだを すばやく １かいてんさせ"
+	next "そのいきおいで キックを くりだす@"
 
 SandAttackDescription:
-	db   "かおにすなをかけて"
-	next "めいちゅうをさげる。@"
+	db   "てきの かおなどに すなをかけて"
+	next "めいちゅうりつを さげさせる@"
 
 HeadbuttDescription:
-	db   "ずつきでこうげき。"
-	next "ときどきひるませる。@"
+	db   "あたまから つっこんで こうげき"
+	next "てきを ひるませることがある@"
 
 HornAttackDescription:
-	db   "するどいツノで"
-	next "あいてをつきさす。@"
+	db   "とがった ツノを つかい"
+	next "てきを つついて こうげき@"
 
 FuryAttackDescription:
-	db   "ツノやくちばしでれんぞく"
-	next "２ー５かいつく。@"
+	db   "とがった ツノなどを つかい"
+	next "２ー５かい れんぞくで こうげき@"
 
 HornDrillDescription:
-	db   "ツノでえぐる。"
-	next "いちげきひっさつ。@"
+	db   "ツノを ドりルのように かいてんさせ"
+	next "てきを つつき せんとうふのうにする@"
 
 TackleDescription:
-	db   "からだぜんからだで"
-	next "ぶつかっていく。@"
+	db   "からだぜんたいを つかって"
+	next "てきに たいあたりして こうげき@"
 
 BodySlamDescription:
-	db   "からだでのしかかる。"
-	next "ときどきまひにする。@"
+	db   "からだごと たおれこんで こうげき"
+	next "てきを まひさせることがある@"
 
 WrapDescription:
-	db   "あいてにまきつき"
-	next "２ー５かいこうげきする。@"
+	db   "２ー５ターンのあいだ ながいからだや"
+	next "つるを つかって てきを しめつける@"
 
 TakeDownDescription:
-	db   "はげしくぶつかり"
-	next "じぶんもきずつく。@"
+	db   "いきおいをつけて てきに たいあたり"
+	next "じぶんもすこし ダメージをうける@"
 
 ThrashDescription:
-	db   "２ー３かいあばれ"
-	next "あとでこんらんする。@"
+	db   "２ー３ターンのあいだ あばれつづける"
+	next "あばれたあとは こんらんしてしまう@"
 
 DoubleEdgeDescription:
-	db   "すてみのとつげき。"
-	next "じぶんもきずつく。@"
+	db   "いのちをかけて てきに たいあたり"
+	next "じぶんもすこし ダメージをうける@"
 
 TailWhipDescription:
-	db   "しっぽをふって"
-	next "ぼうぎょをさげる。@"
+	db   "てきに しっぽをふって ゆだんさせて"
+	next "ぼうぎょを さげさせる@"
 
 PoisonStingDescription:
-	db   "どくばりでさす。"
-	next "ときどきどくにする。@"
+	db   "どくのある ハりや ツノで こうげき"
+	next "てきに どくをあたえることがある@"
 
 TwineedleDescription:
-	db   "２ぽんのどくばりで"
-	next "２かいれんぞくでさす。@"
+	db   "りょうての ハりを つかって"
+	next "てきを ２かい れんぞくで こうげき@"
 
 PinMissileDescription:
-	db   "するどいはりをれんぞく"
-	next "２ー５かいとばす。@"
+	db   "するどいハりを てきに はっしゃして"
+	next "２ー５かい れんぞくで こうげき@"
 
 LeerDescription:
-	db   "するどいめつきで"
-	next "ぼうぎょをさげる。@"
+	db   "てきを にらんで おびえさせて"
+	next "ぼうぎょを さげさせる@"
 
 BiteDescription:
-	db   "はでかみつく。"
-	next "ときどきひるませる。@"
+	db   "するどい はで かみついて こうげき"
+	next "てきを ひるませることがある@"
 
 GrowlDescription:
-	db   "かわいくないて"
-	next "こうげきをさげる。@"
+	db   "かわいくないて てきを ゆだんさせて"
+	next "こうげきを さげさせる@"
 
 RoarDescription:
-	db   "ほえてやせいの"
-	next "ポケモンをおいはらう@"
+	db   "ほえて てきを にげださせる"
+	next "てきが にげると せんとうは おわる@"
 
 SingDescription:
-	db   "うたをきかせて"
-	next "あいてをねむらせる。@"
+	db   "ここちよい うたごえで"
+	next "てきを ふかいねむりへと さそう@"
 
 SupersonicDescription:
-	db   "ちょうおとなみをだして"
-	next "あいてをこんらんさせる。@"
+	db   "からだから かいおんぱを はっして"
+	next "てきを こんらんさせることがある@"
 
 SonicboomDescription:
-	db   "かならず２０の"
-	next "ダメージをあたえる。@"
+	db   "しょうげきはで てきを こうげき"
+	next "２０の きまったダメージを あたえる@"
 
 DisableDescription:
-	db   "あいてのちょくぜんの"
-	next "わざをふうじる。@"
+	db   "ちょうのうりょくで てきの うごきを"
+	next "とめて わざを １つ つかえなくする@"
 
 AcidDescription:
-	db   "ようかいえき。"
-	next "ときどきぼうぎょをさげる。@"
+	db   "つよいさんで てきの ひふを とかす"
+	next "ぼうぎょを さげることがある@"
 
 EmberDescription:
-	db   "ちいさなほのおをはく。"
-	next "ときどきやけどにする。@"
+	db   "ちいさな ほのおで こうげき"
+	next "てきを やけどさせることがある@"
 
 FlamethrowerDescription:
-	db   "はげしいほのおをはく。"
-	next "ときどきやけどにする。@"
+	db   "すごい ほのおで こうげき"
+	next "てきを やけどさせることがある@"
 
 MistDescription:
-	db   "しろいきりでのうちからを"
-	next "さげられなくする。@"
+	db   "しろいきりで からだを おおい"
+	next "のうりょくを さげられないようにする@"
 
 WaterGunDescription:
-	db   "みずのたまをうって"
-	next "あいてをこうげきする。@"
+	db   "みずを はっしゃして"
+	next "てきを こうげき@"
 
 HydroPumpDescription:
-	db   "つよいみずのながれで"
-	next "あいてをこうげきする。@"
+	db   "みずを ものすごい いきおいで"
+	next "はっしゃして てきを こうげき@"
 
 SurfDescription:
-	db   "おおきななみをおこし"
-	next "あいてをこうげきする。@"
+	db   "みずに なみを おこし それを"
+	next "ものすごい ちからで たたきつける@"
 
 IceBeamDescription:
-	db   "れいとうビーム。"
-	next "ときどきこおりにする。@"
+	db   "れいきを はっしゃして こうげき"
+	next "てきを こおらせることがある@"
 
 BlizzardDescription:
-	db   "はげしいふきゆき。"
-	next "ときどきこおりにする。@"
+	db   "ゆきを つよいかぜにのせて こうげき"
+	next "てきを こおらせることがある@"
 
 PsybeamDescription:
-	db   "きみょうな こうせん。"
-	next "ときどきこんらんさせる。@"
+	db   "ふしぎな ひかりを はっしゃする"
+	next "てきを こんらんさせることがある@"
 
 BubblebeamDescription:
-	db   "あわをふきだす。"
-	next "ときどきすばやささげ。@"
+	db   "あわを いきおいよく はっしゃする"
+	next "てきの すばやさを さげることがある@"
 
 AuroraBeamDescription:
-	db   "にじいろの こうせん。"
-	next "ときどきこうげきをさげる。@"
+	db   "にじいろの ひかりを はっしゃする"
+	next "こうげきを さげることがある@"
 
 HyperBeamDescription:
-	db   "あながちからなこうげきだが"
-	next "つぎのターンやすむ。@"
+	db   "ダメージは おおきいが つかうと"
+	next "つぎのターン うごけなくなってしまう@"
 
 PeckDescription:
-	db   "くちばしで"
-	next "あいてをつつく。@"
+	db   "くちばしなどを つかって"
+	next "てきを つついて こうげき@"
 
 DrillPeckDescription:
-	db   "からだをかいてんして"
-	next "くちばしでつきさす。@"
+	db   "くちばしを ちゅうしんに からだを"
+	next "かいてんさせて てきに とっしんする@"
 
 SubmissionDescription:
-	db   "すてみのなげわざ。"
-	next "じぶんもきずつく。@"
+	db   "じぶんごと じめんに たたきつける"
+	next "じぶんにも すこしダメージ@"
 
 LowKickDescription:
-	db   "あしもとをける。"
-	next "ときどきひるませる。@"
+	db   "タイミングよく あしを ひっかける"
+	next "てきを ひるませることがある@"
 
 CounterDescription:
-	db   "ぶつりこうげきを"
-	next "ばいにしてかえす。@"
+	db   "てきからうけた ぶつりこうげきの"
+	next "ダメージを ばいにしてかえす@"
 
 SeismicTossDescription:
-	db   "じぶんのレベルと"
-	next "おなじダメージ。@"
+	db   "いんりょくを りようして なげる"
+	next "レべルぶんの ダメージを あたえる@"
 
 StrengthDescription:
-	db   "ちからをこめて"
-	next "あいてをなぐりつける。@"
+	db   "ぜんしんに すごいちからを ためて"
+	next "てきを こうげき@"
 
 AbsorbDescription:
-	db   "たいりょくをすいとる。"
-	next "はんぶんかいふくする。@"
+	db   "てきに あたえた ダメージの"
+	next "はんぶん たいりょくを かいふくする@"
 
 MegaDrainDescription:
-	db   "たいりょくをすいとる。"
-	next "はんぶんかいふくする。@"
+	db   "てきに あたえた ダメージの"
+	next "はんぶん たいりょくを かいふくする@"
 
 LeechSeedDescription:
-	db   "タネをうえつけ"
-	next "まいターンたいりょくきゅうしゅう。@"
+	db   "てきの からだに タネをうえて"
+	next "ターンごとに たいりょくを すいとる@"
 
 GrowthDescription:
-	db   "からだをせいちょうさせて"
-	next "とっこうをあげる。@"
+	db   "いっきに からだを せいちょうさせて"
+	next "とくしゅこうげきを あげる@"
 
 RazorLeafDescription:
-	db   "はをとばす。"
-	next "きゅうしょにあたりやすい。@"
+	db   "はっぱで てきを きりつける"
+	next "きゅうしょに あたりやすい@"
 
 SolarbeamDescription:
-	db   "１ターンでひかりきゅうしゅう"
-	next "２ターンめでこうげき。@"
+	db   "１ターンめで ひかりを きゅうしゅう"
+	next "つぎのターンで てきを こうげき@"
 
 PoisonpowderDescription:
-	db   "どくのこなをまいて"
-	next "どくにする。@"
+	db   "どくそを ふくんだ こなを ふりまき"
+	next "てきに どくをあたえる@"
 
 StunSporeDescription:
-	db   "しびれこなをまき"
-	next "まひにする。@"
+	db   "しびれる こなを ふりまき"
+	next "てきを まひさせてしまう@"
 
 SleepPowderDescription:
-	db   "ねむりこなをまき"
-	next "ねむらせる。@"
+	db   "ねむくなる こなを ふりまき"
+	next "てきを ねむらせてしまう@"
 
 PetalDanceDescription:
-	db   "２ー３かいまい"
-	next "あとでこんらんする。@"
+	db   "２ー３ターンのあいだ あばれつづける"
+	next "あばれたあとは こんらんしてしまう@"
 
 StringShotDescription:
-	db   "いとをまきつけ"
-	next "すばやさをさげる。@"
+	db   "いとを てきの からだに まきつけ"
+	next "すばやさを さげさせる@"
 
 DragonRageDescription:
-	db   "かならず４０の"
-	next "ダメージをあたえる。@"
+	db   "しょうげきはで てきを こうげき"
+	next "４０の きまったダメージを あたえる@"
 
 FireSpinDescription:
-	db   "ほのおのうずのなかに"
-	next "２ー５かいとじこめる@"
+	db   "２ー５ターンのあいだ てきを"
+	next "ほのおの ちゅうしんに とじこめる@"
 
 ThundershockDescription:
-	db   "でんきショック。"
-	next "ときどきまひにする。@"
+	db   "でんげきを あびせて こうげき"
+	next "てきを まひさせることがある@"
 
 ThunderboltDescription:
-	db   "あながちからなでんげき。"
-	next "ときどきまひにする。@"
+	db   "つよいでんげきを あびせて こうげき"
+	next "てきを まひさせることがある@"
 
 ThunderWaveDescription:
-	db   "よわいでんげきで"
-	next "あいてをまひにする。@"
+	db   "よわいでんげきを てきに ぶつけて"
+	next "まひさせてしまう@"
 
 ThunderDescription:
-	db   "かみなりをおとす。"
-	next "ときどきまひにする。@"
+	db   "てきに むかって かみなりを おとす"
+	next "まひさせることがある@"
 
 RockThrowDescription:
-	db   "いわをおとして"
-	next "あいてをこうげきする。@"
+	db   "ちいさな いわを なげつけて"
+	next "てきを こうげき@"
 
 EarthquakeDescription:
-	db   "じしんをおこす。"
-	next "ひこうにはあたらぬ。@"
+	db   "じめんを ゆらして こうげき"
+	next "とんでる てきいがいに だいダメージ@"
 
 FissureDescription:
-	db   "われめにおとし"
-	next "いちげきひっさつ。@"
+	db   "じわれを おこして てきを のみこむ"
+	next "のみこまれると せんとうふのうになる@"
 
 DigDescription:
-	db   "１ターンであなほり"
-	next "２ターンめでこうげき。@"
+	db   "１ターンめで じめんに もぐり"
+	next "つぎのターンで てきを こうげき@"
 
 ToxicDescription:
-	db   "もうどくにして"
-	next "ダメージがふえる。@"
+	db   "じょじょに ダメージがふえる どくを"
+	next "てきに あたえる@"
 
 ConfusionDescription:
-	db   "ねんりき こうげき。"
-	next "ときどきこんらんさせる。@"
+	db   "ちょうのうりょくで こうげき"
+	next "てきを こんらんさせることがある@"
 
 PsychicMDescription:
-	db   "つよい ねんりき。"
-	next "ときどきとくぼうをさげる。@"
+	db   "つよいねんりきで てきを こうげき"
+	next "とくしゅぼうぎょを さげることがある@"
 
 HypnosisDescription:
-	db   "さいみんじゅつで"
-	next "あいてをねむらせる。@"
+	db   "てきに あんじを かけて"
+	next "ふかい ねむりへと さそう@"
 
 MeditateDescription:
-	db   "ちからをひきだし"
-	next "こうげきをあげる。@"
+	db   "ヨガのポーズで ねむった ちからを"
+	next "ひきだし こうげきを あげる@"
 
 AgilityDescription:
-	db   "からだをかるくして"
-	next "すばやさぐーんとじょうしょう@"
+	db   "ちからを ぬいて からだを かるくし"
+	next "すばやさを グーンとあげる@"
 
 QuickAttackDescription:
-	db   "すごいはやさで"
-	next "かならずせんせいこうげき。@"
+	db   "ものすごい はやさで うごいて "
+	next "せんせいこうげきする@"
 
 RageDescription:
-	db   "こうげきをうけると"
-	next "こうげきがあがる。@"
+	db   "こうげきされるたびに いかりで"
+	next "こうげきが あがっていく@"
 
 TeleportDescription:
-	db   "やせいポケモンから"
-	next "にげられる。@"
+	db   "ちょうのうりょくを つかって"
+	next "せんとうから だっしゅつする@"
 
 NightShadeDescription:
-	db   "じぶんのレベルと"
-	next "おなじダメージ。@"
+	db   "てきに おそろしい まぼろしを みせ"
+	next "レべルぶんの ダメージを あたえる@"
 
 MimicDescription:
-	db   "あいてがつかった"
-	next "わざをまねる。@"
+	db   "てきが つかった わざが"
+	next "そのときだけ じぶんの わざになる@"
 
 ScreechDescription:
-	db   "いやなおとで"
-	next "ぼうぎょぐーんとかこう。@"
+	db   "いやなおとを だして てきの"
+	next "ぼうぎょを ガクッとさげさせる@"
 
 DoubleTeamDescription:
-	db   "ぶんしんをつくり"
-	next "かいひりつをあげる。@"
+	db   "ぶんしんで てきを まどわせ"
+	next "かいひりつを あげる@"
 
 RecoverDescription:
-	db   "さいだいたいりょくの"
-	next "はんぶんをかいふくする。@"
+	db   "キズついた からだを たいりょくの"
+	next "はんぶんだけ かいふくする@"
 
 HardenDescription:
-	db   "からだをかたくして"
-	next "ぼうぎょをあげる。@"
+	db   "ぜんしんに ちからをこめ かたくなり"
+	next "ぼうぎょを あげる@"
 
 MinimizeDescription:
-	db   "からだをちいさくして"
-	next "かいひりつをあげる。@"
+	db   "からだを ちぢめて ちいさくなり"
+	next "かいひりつを あげる@"
 
 SmokescreenDescription:
-	db   "けむりをだして"
-	next "めいちゅうりつをさげる。@"
+	db   "けむりや スミなどで てきの"
+	next "めいちゅうりつを さげさせる@"
 
 ConfuseRayDescription:
-	db   "あやしいひかりで"
-	next "あいてをこんらんさせる。@"
+	db   "あやしいひかりで てきを"
+	next "まどわし こんらんさせてしまう@"
 
 WithdrawDescription:
-	db   "カラにこもり"
-	next "ぼうぎょをあげる。@"
+	db   "かたいからに もぐりこんで"
+	next "ぼうぎょを あげる@"
 
 DefenseCurlDescription:
-	db   "からだをまるくして"
-	next "ぼうぎょをあげる。@"
+	db   "からだを まるめて きゅうしょを"
+	next "かくし ぼうぎょを あげる@"
 
 BarrierDescription:
-	db   "バリアーをはって"
-	next "ぼうぎょぐーんとじょうしょう。@"
+	db   "めのまえに かべを つくりだし"
+	next "ぼうぎょを グーンとあげる@"
 
 LightScreenDescription:
-	db   "ひかりのカベをはり"
-	next "とくぼうをあげる。@"
+	db   "ひかりのかべを つくり とくしゅ"
+	next "こうげきの ダメージを よわめる@"
 
 HazeDescription:
-	db   "すべてののうちからの"
-	next "へんかをもどす。@"
+	db   "くろいきりに おおわれ のうりょくの"
+	next "いじょうを もとにもどす@"
 
 ReflectDescription:
-	db   "リフレクターで"
-	next "ぼうぎょをあげる。@"
+	db   "ひかりのかべを つくり ぶつり"
+	next "こうげきの ダメージを よわめる@"
 
 FocusEnergyDescription:
-	db   "きあいをためて"
-	next "きゅうしょにあたりやすい@"
+	db   "こうげきに きあいを こめて"
+	next "きゅうしょに あたりやすくする@"
 
 BideDescription:
-	db   "２ー３かいたえて"
-	next "ばいにしてかえす。@"
+	db   "２ー３ターン こうげきに たえて"
+	next "うけたダメージを ばいにしてかえす@"
 
 MetronomeDescription:
-	db   "どんなわざがでるか"
-	next "わからない。@"
+	db   "ゆびを ふって のうを しげきして"
+	next "いろんな ワザを ランダムでくりだす@"
 
 MirrorMoveDescription:
-	db   "あいてのつかったわざを"
-	next "まねしてだす。@"
+	db   "てきの わざを まねして"
+	next "おなじわざで てきを こうげき@"
 
 SelfdestructDescription:
-	db   "あながちからなこうげきだが"
-	next "じぶんがたおれる。@"
+	db   "てきに だいダメージを あたえるが"
+	next "つかうと せんとうふのうに なる@"
 
 EggBombDescription:
-	db   "タマゴをなげて"
-	next "あいてをこうげきする。@"
+	db   "タマゴを おもいっきり なげつけて"
+	next "てきを こうげき@"
 
 LickDescription:
-	db   "したでなめる。"
-	next "ときどきまひにする。@"
+	db   "ながいしたで なめまわして こうげき"
+	next "てきを まひさせることがある@"
 
 SmogDescription:
-	db   "どくガスをはく。"
-	next "ときどきどくにする。@"
+	db   "はいきガスを ふきかけて こうげき"
+	next "てきに どくをあたえることがある@"
 
 SludgeDescription:
-	db   "ヘドロをなげる。"
-	next "ときどきどくにする。@"
+	db   "へドロを なげつけて こうげき"
+	next "てきに どくをあたえることがある@"
 
 BoneClubDescription:
-	db   "ホネでなぐる。"
-	next "ときどきひるませる。@"
+	db   "てにもった ホネで てきを こうげき"
+	next "てきを ひるませることがある@"
 
 FireBlastDescription:
-	db   "おおあざのほのお。"
-	next "ときどきやけどにする。@"
+	db   "だいの もじが すべてを やきつくす"
+	next "てきを やけどさせることがある@"
 
 WaterfallDescription:
-	db   "すごいいきおいで"
-	next "あいてにぶつかる。@"
+	db   "たきを さかのぼるような いきおいで"
+	next "てきに とっしんする@"
 
 ClampDescription:
-	db   "カラであいてを"
-	next "２ー５かいはさむ。@"
+	db   "２ー５ターンのあいだ てきを"
+	next "からに はさみこんでしまう@"
 
 SwiftDescription:
-	db   "ほしをとばす。"
-	next "こうげきはかならずあたる。@"
+	db   "ぜったいに よけられない ほしがたの"
+	next "こうせんを むすうに はっしゃする@"
 
 SkullBashDescription:
-	db   "１ターンあたまをさげ"
-	next "２ターンめでこうげき。@"
+	db   "１ターンめで あたまを ひっこめて"
+	next "つぎのターンで てきを こうげき@"
 
 SpikeCannonDescription:
-	db   "トゲをれんぞく"
-	next "２ー５かいとばす。@"
+	db   "するどいハりを てきに はっしゃして"
+	next "２ー５かい れんぞくで こうげき@"
 
 ConstrictDescription:
-	db   "からみつく。"
-	next "ときどきすばやさダウン。@"
+	db   "てきに からみついて こうげきする"
+	next "てきの すばやさを さげることがある@"
 
 AmnesiaDescription:
-	db   "あたまをそらにして"
-	next "とくぼうぐーんとじょうしょう。@"
+	db   "いっしゅん なにかを わすれることで"
+	next "とくしゅぼうぎょを グーンとあげる@"
 
 KinesisDescription:
-	db   "スプーンをまげて"
-	next "めいちゅうをさげる。@"
+	db   "てきの めを スプーンに むけさせて"
+	next "めいちゅうりつを さげさせる@"
 
 SoftboiledDescription:
-	db   "さいだいたいりょくの"
-	next "はんぶんをかいふくする。@"
+	db   "キズついた からだを たいりょくの"
+	next "はんぶんだけ かいふくする@"
 
 HiJumpKickDescription:
-	db   "はずれるとじぶんが"
-	next "ダメージをうける。@"
+	db   "ジャンプした いきおいで ひざげりを"
+	next "くりだす はずすと ダメージをうける@"
 
 GlareDescription:
-	db   "へびにらみで"
-	next "あいてをまひにする。@"
+	db   "おなかの もようで てきを いかくし"
+	next "おびえさせて まひさせてしまう@"
 
 DreamEaterDescription:
-	db   "ねむっている"
-	next "あいてのゆめをたべる。@"
+	db   "ねているてきに あたえた ダメージの"
+	next "はんぶん たいりょくを かいふくする@"
 
 PoisonGasDescription:
-	db   "どくガスをかけて"
-	next "どくにする。@"
+	db   "どくガスを てきに ふきかけて"
+	next "どくをあたえる@"
 
 BarrageDescription:
-	db   "まるいたまをれんぞく"
-	next "２ー５かいなげる。@"
+	db   "まるいものを てきに なげつけて"
+	next "２ー５かい れんぞくで こうげき@"
 
 LeechLifeDescription:
-	db   "ちをすって"
-	next "はんぶんたいりょくをかいふく。@"
+	db   "てきに あたえた ダメージの"
+	next "はんぶん たいりょくを かいふくする@"
 
 LovelyKissDescription:
-	db   "こわいかおでキス。"
-	next "あいてをねむらせる。@"
+	db   "こわい かおで キスを せまる"
+	next "キスされると ねむってしまう@"
 
 SkyAttackDescription:
-	db   "１ターンめでため"
-	next "２ターンめでこうげき。@"
+	db   "１ターンめで じゃくてんを さがし"
+	next "つぎのターンで てきを こうげき@"
 
 TransformDescription:
-	db   "あいてのポケモンに"
-	next "へんしんする。@"
+	db   "てきの ポケモンと おなじ すがたに"
+	next "さいぼうを へんかさせ へんしんする@"
 
 BubbleDescription:
-	db   "あわをかける。"
-	next "ときどきすばやさダウン。@"
+	db   "あわを ふきかけて こうげき"
+	next "てきの すばやさを さげることがある@"
 
 DizzyPunchDescription:
-	db   "リズミカルにうつ"
-	next "ときどきこんらんさせる。@"
+	db   "りズミカルな パンチで こうげき"
+	next "てきを こんらんさせることがある@"
 
 SporeDescription:
-	db   "ほうしをまいて"
-	next "あいてをねむらせる。@"
+	db   "さいみんこうかのある ほうしを"
+	next "ふりまき てきを ねむらせる@"
 
 FlashDescription:
-	db   "つよいひかりで"
-	next "めいちゅうりつをさげる。@"
+	db   "つよい ひかりで めを くらませて"
+	next "てきの めいちゅうりつを さげさせる@"
 
 PsywaveDescription:
-	db   "ふしぎな なみで こうげき。"
-	next "いちからはまいかいかわる。@"
+	db   "ふしぎな ねんぱで てきを こうげき"
+	next "つかうたびに いりょくが かわる@"
 
 SplashDescription:
-	db   "はねるだけで"
-	next "なんもおこらない。@"
+	db   "はねるだけで なにもおこらない…@"
 
 AcidArmorDescription:
-	db   "からだをとかして"
-	next "ぼうぎょぐーんとじょうしょう。@"
+	db   "からだを えきじょうに へんかさせて"
+	next "ぼうぎょを グーンとあげる@"
 
 CrabhammerDescription:
-	db   "ハサミでうつ。"
-	next "きゅうしょにあたりやすい@"
+	db   "ハサミを てきに たたきつける"
+	next "きゅうしょに あたりやすい@"
 
 ExplosionDescription:
-	db   "すごいおどしちからだが"
-	next "じぶんがたおれる。@"
+	db   "てきに だいダメージを あたえるが"
+	next "つかうと せんとうふのうに なる@"
 
 FurySwipesDescription:
-	db   "ツメでれんぞく"
-	next "２ー５かいひっかく。@"
+	db   "するどいツメやカマなどで ひっかいて"
+	next "２ー５かい れんぞくで こうげき@"
 
 BonemerangDescription:
-	db   "ホネをなげて"
-	next "２かいダメージ。@"
+	db   "ホネを なげつけて いきと かえりで"
+	next "２かい れんぞくで こうげき@"
 
 RestDescription:
-	db   "２ターンねむって"
-	next "たいりょくすべてかいふく。@"
+	db   "２ターン ねむって たいりょくと"
+	next "からだのいじょうを かいふくする@"
 
 RockSlideDescription:
-	db   "いわをおとす。"
-	next "ときどきひるませる。@"
+	db   "おおきな いわを なげつける"
+	next "てきを ひるませることがある@"
 
 HyperFangDescription:
-	db   "まえばでかむ。"
-	next "ときどきひるませる。@"
+	db   "するどいまえばで てきを こうげき"
+	next "ひるませることがある@"
 
 SharpenDescription:
-	db   "からだをかくばらせて"
-	next "こうげきをあげる。@"
+	db   "ポりゴンを へらし カクカクになって"
+	next "こうげきを あげる@"
 
 ConversionDescription:
-	db   "じぶんのタイプを"
-	next "わざとおなじにする。@"
+	db   "おぼえている わざの タイプの"
+	next "どれかに じぶんの タイプを かえる@"
 
 TriAttackDescription:
-	db   "３しゅの こうせんを"
-	next "どうじにはっしゃする。@"
+	db   "３しゅるいの こうせんを"
+	next "１つにまとめて てきに はっしゃする@"
 
 SuperFangDescription:
-	db   "あいてのたいりょくを"
-	next "はんぶんにへらす。@"
+	db   "するどいまえばで こうげきして"
+	next "てきの たいりょくを はんぶんにする@"
 
 SlashDescription:
-	db   "ツメできりさく。"
-	next "きゅうしょにあたりやすい@"
+	db   "するどいカマや ツメなどで こうげき"
+	next "きゅうしょに あたりやすい@"
 
 SubstituteDescription:
-	db   "たいりょく１／４で"
-	next "みがわりをつくる。@"
+	db   "たいりょくの ４ぶんの１を つかって"
+	next "じぶんの ぶんしんをだす@"
 
 StruggleDescription:
-	db   "ピーピーがなくなると"
-	next "くりだすわざ。@"
+	db   "わざポイントがなくなると でるわざ"
+	next "じぶんもすこし ダメージをうける@"
 
 SketchDescription:
-	db   "あいてのわざを"
-	next "ずっとおぼえられる。@"
+	db   "てきが つかったわざを スケッチして"
+	next "そのわざを じぶんのものに する@"
 
 TripleKickDescription:
-	db   "３かいれんぞくでけり"
-	next "いちからがあがる。@"
+	db   "てきを ３かい れんぞくで こうげき"
+	next "あてるたびに ダメージが あがる@"
 
 ThiefDescription:
-	db   "こうげきついでに"
-	next "どうぐをぬすむ。@"
+	db   "こうげきの さいちゅうに すきをみて"
+	next "てきが もっている どうぐを ぬすむ@"
 
 SpiderWebDescription:
-	db   "いとをからませて"
-	next "にげられなくする。@"
+	db   "ネバネバとした いとを からませて"
+	next "てきを にげられなく してしまう@"
 
 MindReaderDescription:
-	db   "うごきをよみ"
-	next "つぎはかならずあたる。@"
+	db   "てきの うごきを こころで かんじて"
+	next "つぎの こうげきを かならず あてる@"
 
 NightmareDescription:
-	db   "ねむるあいてに"
-	next "まいターンダメージ。@"
+	db   "てきが ねてるあいだ たいりょくを"
+	next "まいターン ４ぶんの１ へらしていく@"
 
 FlameWheelDescription:
-	db   "ほのおをまといとつげき。"
-	next "ときどきやけどにする。@"
+	db   "ほのおを まとって とっしんする"
+	next "てきを やけどさせることがある@"
 
 SnoreDescription:
-	db   "ねているときだけ"
-	next "だせるわざ。@"
+	db   "ねているときだけ つかえる わざ"
+	next "すごいいびきで てきを こうげき@"
 
 CurseDescription:
-	db   "ゴーストタイプは"
-	next "こうかがかわる。@"
+	db   "ゴーストタイプと それいがいとでは"
+	next "わざの こうかが ちがう@"
 
 FlailDescription:
-	db   "たいりょくがすくないほど"
-	next "いちからがあがる。@"
+	db   "じぶんの たいりょくが すくないほど"
+	next "てきに おおきなダメージを あたえる@"
 
 Conversion2Description:
-	db   "たいせいのあるタイプ"
-	next "にへんかする。@"
+	db   "うけたわざの タイプを じぶんの"
+	next "ていこうりょくに かえる@"
 
 AeroblastDescription:
-	db   "きりゅうをとばす。"
-	next "きゅうしょにあたりやすい@"
+	db   "しんくうはを はっしゃして こうげき"
+	next "きゅうしょに あたりやすい@"
 
 CottonSporeDescription:
-	db   "わたほうしで"
-	next "すばやさぐーんとかこう@"
+	db   "ほうしを まとわりつかせ てきの"
+	next "すばやさを ガクッとさげさせる@"
 
 ReversalDescription:
-	db   "たいりょくがすくないほど"
-	next "いちからがあがる。@"
+	db   "じぶんの たいりょくが すくないほど"
+	next "てきに おおきなダメージを あたえる@"
 
 SpiteDescription:
-	db   "ちょくぜんのあいてのわざの"
-	next "ピーピーをへらす。@"
+	db   "あいてが だした わざを うらんで"
+	next "その わざポイントを へらしてしまう@"
 
 PowderSnowDescription:
-	db   "こなゆきをふく。"
-	next "ときどきこおりにする。@"
+	db   "ゆきを かぜにのせて こうげき"
+	next "てきを こおらせることがある@"
 
 ProtectDescription:
-	db   "こうげきをうけない。"
-	next "しっぱいもある。@"
+	db   "そのターンの こうげきを うけない"
+	next "れんぞくで だすと しっぱいしやすい@"
 
 MachPunchDescription:
-	db   "こうそくパンチ。"
-	next "かならずせんせいこうげき。@"
+	db   "ものすごいはやさで パンチをくりだし"
+	next "かならず せんせいこうげきする@"
 
 ScaryFaceDescription:
-	db   "こわいかおで"
-	next "すばやさぐーんとかこう@"
+	db   "こわいかおで てきを おびえさせて"
+	next "すばやさを ガクッとさげさせる@"
 
 FaintAttackDescription:
-	db   "そっとちかづき"
-	next "こうげきはかならずあたる。@"
+	db   "てきを ゆだんさせて ちかづき"
+	next "よけられない こうげきを くりだす@"
 
 SweetKissDescription:
-	db   "かわいいキスで"
-	next "あいてをこんらんさせる。@"
+	db   "かわいい かおで キスを せまる"
+	next "キスされると こんらんしてしまう@"
 
 BellyDrumDescription:
-	db   "たいりょくをけずって"
-	next "こうげきをさいだいにする。@"
+	db   "じぶんの たいりょくを けずって"
+	next "こうげきを さいだいまで あげる@"
 
 SludgeBombDescription:
-	db   "ヘドロをなげる。"
-	next "ときどきどくにする。@"
+	db   "へドロを なげつけて こうげき"
+	next "てきに どくをあたえることがある@"
 
 MudSlapDescription:
-	db   "かおにどろをかけ"
-	next "めいちゅうをさげる。@"
+	db   "てきの かおなどに ドロをかけて"
+	next "めいちゅうりつを さげさせる@"
 
 OctazookaDescription:
-	db   "スミをとばす。"
-	next "ときどきめいちゅうをさげる。@"
+	db   "すみの かたまりを はっしゃして"
+	next "めいちゅうりつを さげさせる@"
 
 SpikesDescription:
-	db   "まきびしをまき"
-	next "こうたいじにダメージ。@"
+	db   "てきの あしばに わなを しかけ"
+	next "こうたいした てきを こうげきする@"
 
 ZapCannonDescription:
-	db   "でんじほうをうつ。"
-	next "かならずまひにする。@"
+	db   "あたりにくいが ダメージは おおきい"
+	next "あたれば かならず まひさせる@"
 
 ForesightDescription:
-	db   "あいてのかいひりつの"
-	next "じょうしょうをむこうにする。@"
+	db   "わざが あたりにくくなった てきに"
+	next "こうげきを あてられるようになる@"
 
 DestinyBondDescription:
-	db   "じぶんがたおれると"
-	next "あいてもたおれる。@"
+	db   "このわざの あとに たおされると"
+	next "てきも せんとうふのうになる@"
 
 PerishSongDescription:
-	db   "うたをきくとおたがい"
-	next "３ターンごにひんし@"
+	db   "きいた ポケモンは ３ターンごに"
+	next "せんとうふのうに なってしまう@"
 
 IcyWindDescription:
-	db   "こごえるかぜで"
-	next "すばやさをさげる。@"
+	db   "すごい れいきで てきを こうげき"
+	next "すばやさを さげさせる@"
 
 DetectDescription:
-	db   "こうげきをうけない。"
-	next "しっぱいもある。@"
+	db   "てきの こうげきを かならずよける"
+	next "れんぞくで だすと しっぱいしやすい@"
 
 BoneRushDescription:
-	db   "ホネでれんぞく"
-	next "２ー５かいなぐる。@"
+	db   "てにもった ホネで ２ー５かい"
+	next "れんぞくで てきを こうげきする@"
 
 LockOnDescription:
-	db   "ねらいをさだめ"
-	next "つぎはかならずあたる。@"
+	db   "てきに しょうじゅんを あわせて"
+	next "つぎの こうげきを かならずあてる@"
 
 OutrageDescription:
-	db   "２ー３かいあばれ"
-	next "あとでこんらんする。@"
+	db   "２ー３ターンのあいだ あばれつづける"
+	next "あばれたあとは こんらんしてしまう@"
 
 SandstormDescription:
-	db   "すなあらしをおこし"
-	next "まいターンダメージ。@"
+	db   "すなあらしを はっせいさせて"
+	next "まいターン ダメージを あたえる@"
 
 GigaDrainDescription:
-	db   "たいりょくをすいとる。"
-	next "はんぶんかいふくする。@"
+	db   "てきに あたえた ダメージの"
+	next "はんぶん たいりょくを かいふくする@"
 
 EndureDescription:
-	db   "どんなこうげきでも"
-	next "たいりょく１はのこる。@"
+	db   "そのターンで こうげきを うけても"
+	next "かならず たいりょくが １のこる@"
 
 CharmDescription:
-	db   "あまえてあいての"
-	next "こうげきぐーんとかこう。@"
+	db   "かわいくあまえて てきを ゆだんさせ"
+	next "こうげきを ガクッとさげさせる@"
 
 RolloutDescription:
-	db   "５かいころがり"
-	next "いちからがあがる。@"
+	db   "５ターンのあいだ てきを こうげき"
+	next "あてるたびに ダメージが あがる@"
 
 FalseSwipeDescription:
-	db   "てかげんして"
-	next "たいりょくを１だけのこす。@"
+	db   "かならず たいりょくが １のこるよう"
+	next "てかげんして こうげき@"
 
 SwaggerDescription:
-	db   "あいてをこんらんさせ"
-	next "こうげきぐーんとじょうしょう。@"
+	db   "てきを おこらせて こんらんさせるが"
+	next "こうげきも グーンと あげてしまう@"
 
 MilkDrinkDescription:
-	db   "さいだいたいりょくの"
-	next "はんぶんをかいふくする。@"
+	db   "キズついた からだを たいりょくの"
+	next "はんぶんだけ かいふくする@"
 
 SparkDescription:
-	db   "でんきのからだあたり。"
-	next "ときどきまひにする。@"
+	db   "でんきを まとって とっしんする"
+	next "てきを まひさせることがある@"
 
 FuryCutterDescription:
-	db   "れんぞくであてると"
-	next "いちからがあがる。@"
+	db   "れんぞくで あてると"
+	next "いりょくが ぞうだいしていく@"
 
 SteelWingDescription:
-	db   "かたいつばさで"
-	next "あいてをこうげきする。@"
+	db   "かたいつばさを おおきく ひろげて"
+	next "そのまま てきに たいあたりする@"
 
 MeanLookDescription:
-	db   "くろいまなざしで"
-	next "にげられなくする。@"
+	db   "てきを じーっと みていると なぜか"
+	next "てきは にげられなく なってしまう@"
 
 AttractDescription:
-	db   "いせいのあいてを"
-	next "メロメロにする。@"
+	db   "オスなら メスに メスなら オスに"
+	next "わざが だしにくくなる@"
 
 SleepTalkDescription:
-	db   "ねているあいだに"
-	next "わざをランダムでだす@"
+	db   "ねているときだけ つかえる わざ"
+	next "ランダムで じぶんのわざを くりだす@"
 
 HealBellDescription:
-	db   "みかたぜんいんの"
-	next "じょうたいいじょうをなおす。@"
+	db   "ここちよい すずのねを きかせて"
+	next "すべての じょうたいを かいふくする@"
 
 ReturnDescription:
-	db   "なついているほど"
-	next "いちからがあがる。@"
+	db   "よくしてくれる トレーナーの ために"
+	next "ぜんりょくで てきを こうげき@"
 
 PresentDescription:
-	db   "ばくだんをわたす。"
-	next "ときどきかいふくさせる。@"
+	db   "てきに ばくだんを プレゼントする"
+	next "たまに かいふくしてしまうことがある@"
 
 FrustrationDescription:
-	db   "なついていない"
-	next "ほどおどしちからがあがる。@"
+	db   "むごい しうちの うさばらしに"
+	next "てきを ぜんりょくで こうげき@"
 
 SafeguardDescription:
-	db   "みかたをじょうたいいじょう"
-	next "からまもりぬく。@"
+	db   "ふしぎな ちからで まもられて"
+	next "とくしゅ じょうたいに ならなくなる@"
 
 PainSplitDescription:
-	db   "おたがいのたいりょくを"
-	next "たしてはんぶんにする。@"
+	db   "てきと じぶんの たいりょくを"
+	next "たして それを なかよく わける@"
 
 SacredFireDescription:
-	db   "せいなるほのおでこうげき。"
-	next "ときどきやけどにする。@"
+	db   "しんぴてきな ほのおで こうげき"
+	next "てきを やけどさせることがある@"
 
 MagnitudeDescription:
-	db   "じしんをおこす。"
-	next "いちからはランダム。@"
+	db   "じめんを ゆらして てきを こうげき"
+	next "ダメージは ランダムで かわる@"
 
 DynamicpunchDescription:
-	db   "ぜんちからのパンチ。"
-	next "かならずこんらんさせる。@"
+	db   "あたりにくいが ダメージは おおきい"
+	next "あたれば かならず こんらんさせる@"
 
 MegahornDescription:
-	db   "かたいツノで"
-	next "はげしくつっこむ。@"
+	db   "かたいツノを ものすごい いきおいで"
+	next "つきだして こうげき@"
 
 DragonbreathDescription:
-	db   "あながちからないきをはき"
-	next "あいてをこうげきする。@"
+	db   "くちから ものすごい いきをはいて"
+	next "てきを こうげき@"
 
 BatonPassDescription:
-	db   "のうちからへんかをのこし"
-	next "みかたとこうたいする。@"
+	db   "ついかこうかを のこしたまま"
+	next "ほかの ポケモンと いれかわる@"
 
 EncoreDescription:
-	db   "おなじわざをあいてが"
-	next "２ー６かいくりかえす。@"
+	db   "てきが さいごに つかった わざを"
+	next "２ー６ターン れんぞくで ださせる@"
 
 PursuitDescription:
-	db   "あいてがこうたいすると"
-	next "いちからがばいになる。@"
+	db   "あいてが こうかんするときに"
+	next "つかうと だいダメージを あたえる@"
 
 RapidSpinDescription:
-	db   "こうそくでかいてんして"
-	next "あいてをこうげきする。@"
+	db   "からだを はやく かいてんさせて"
+	next "てきを こうげき@"
 
 SweetScentDescription:
-	db   "あまいかおりで"
-	next "かいひりつをさげる。@"
+	db   "あまいかおりで きを そらせて"
+	next "てきの かいひりつを さげさせる@"
 
 IronTailDescription:
-	db   "はがねのおでうつ。"
-	next "ときどきぼうぎょをさげる。@"
+	db   "かたい シッポで てきを こうげき"
+	next "てきの ぼうぎょを さげることがある@"
 
 MetalClawDescription:
-	db   "はがねのツメでかく。"
-	next "ときどきこうげきをあげる。@"
+	db   "かたいツメで てきを こうげき"
+	next "こうげきが あがることがある@"
 
 VitalThrowDescription:
-	db   "こうこうになるが"
-	next "こうげきはかならずあたる。@"
+	db   "あとぜめに なるが かならず"
+	next "こうげきが あたる@"
 
 MorningSunDescription:
-	db   "たいりょくをかいふくする。"
-	next "じかんたいでりょうへんか。@"
+	db   "たいりょくを かいふくする"
+	next "じかんで かいふくりょうが かわる@"
 
 SynthesisDescription:
-	db   "たいりょくをかいふくする。"
-	next "じかんたいでりょうへんか。@"
+	db   "たいりょくを かいふくする"
+	next "じかんで かいふくりょうが かわる@"
 
 MoonlightDescription:
-	db   "たいりょくをかいふくする。"
-	next "じかんたいでりょうへんか。@"
+	db   "たいりょくを かいふくする"
+	next "じかんで かいふくりょうが かわる@"
 
 HiddenPowerDescription:
-	db   "ポケモンによって"
-	next "いちからがかわる。@"
+	db   "ポケモンによって てきに あたえる"
+	next "ダメージの りょうが へんかする@"
 
 CrossChopDescription:
-	db   "じゅうじにチョップ。"
-	next "きゅうしょにあたりやすい@"
+	db   "りょうてチョップで てきを こうげき"
+	next "きゅうしょに あたりやすい@"
 
 TwisterDescription:
-	db   "たつまきをおこし"
-	next "あいてをこうげきする。@"
+	db   "ものすごい かぜを おこして"
+	next "てきを こうげき@"
 
 RainDanceDescription:
-	db   "５ターンのあいだ"
-	next "みずのおどしちからがあがる。@"
+	db   "５ターンのあいだ みずタイプの"
+	next "わざの いりょくが あがる@"
 
 SunnyDayDescription:
-	db   "５ターンのあいだ"
-	next "ほのおのおどしちからがあがる。@"
+	db   "５ターンのあいだ ほのおタイプの"
+	next "わざの いりょくが あがる@"
 
 CrunchDescription:
-	db   "するどいはでかむ。"
-	next "ときどきとくぼうをさげる。@"
+	db   "するどい はで てきを かみくだく"
+	next "とくしゅぼうぎょを さげることがある@"
 
 MirrorCoatDescription:
-	db   "とくしゅこうげきを"
-	next "ばいにしてかえす。@"
+	db   "てきから うけた とくしゅこうげきの"
+	next "ダメージを ばいにして かえす@"
 
 PsychUpDescription:
-	db   "あいてののうちからへんかを"
-	next "じぶんにコピーする。@"
+	db   "てきに かかっている ほじょこうかを"
+	next "じぶんにも かける@"
 
 ExtremespeedDescription:
-	db   "しんそくでとつげき。"
-	next "かならずせんせいこうげき。@"
+	db   "ものすごい はやさで うごいて"
+	next "ちからづよい こうげきをする@"
 
 AncientpowerDescription:
-	db   "げんしのちから。"
-	next "ときどきぜんのうちからアップ。@"
+	db   "げんしの ちからを よびさます"
+	next "のうりょくが あがることがある@"
 
 ShadowBallDescription:
-	db   "くろいかげをなげる。"
-	next "ときどきとくぼうをさげる。@"
+	db   "くろいかたまりを なげて こうげき"
+	next "とくしゅぼうぎょを さげることがある@"
 
 FutureSightDescription:
-	db   "２ターンごに"
-	next "ダメージをあたえる。@"
+	db   "せいしんりょくを たかめて"
+	next "２ターンごに てきを こうげきする@"
 
 RockSmashDescription:
-	db   "いわをくだくこぶし。"
-	next "ときどきぼうぎょをさげる。@"
+	db   "いわを くだく いきおいで こうげき"
+	next "てきの ぼうぎょを さげることがある@"
 
 WhirlpoolDescription:
-	db   "うずのなかにあいてを"
-	next "２ー５かいとじこめる@"
+	db   "２ー５ターンのあいだ てきを"
+	next "うずの ちゅうしんに とじこめる@"
 
 BeatUpDescription:
-	db   "なかまのポケモン"
-	next "ぜんいんでこうげきする。@"
+	db   "なかまの ポケモンが"
+	next "こうげきに さんか してくれる@"

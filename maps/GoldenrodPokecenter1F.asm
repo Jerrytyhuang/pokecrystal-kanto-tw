@@ -258,7 +258,7 @@ GoldenrodPokecomCenterItsYourNewPartnerText: ; unreferenced
 GoldenrodPokecomCenterYourPartyIsFullText: ; unreferenced
 	text "あら てもちが"
 	line "いっぱいですよ。"
-	para "そらけてからまた"
+	para "あけてからまた"
 	line "きてくださいね。"
 	done
 
@@ -295,8 +295,7 @@ GoldenrodPokecomCenterContinueToHoldYourMonText: ; unreferenced
 GoldenrodPokecomCenterRecentlyLeftYourMonText: ; unreferenced
 	text "おや？まだあずけて"
 	line "まもないようです。"
-	cont "しばらくしてからどうぞ"
-	cont "。"
+	cont "しばらくしてからどうぞ。"
 	done
 
 GoldenrodPokecomCenterSaveBeforeTradeCornerText: ; unreferenced
@@ -328,7 +327,7 @@ GoldenrodPokecomCenterOddEggBriefingText: ; unreferenced
 	para "こうかんはしらないあいてと"
 	line "おこなうので "
 	cont "じかんがかかります。"
-	para "でもいまかいはとくべつに"
+	para "でもこんかいはとくべつに"
 	line "すぐおわたしできる"
 	para "ふしぎなタマゴを"
 	line "ごよういしてあります！"
@@ -407,8 +406,7 @@ GoldenrodPokecomCenterMakingPreparationsText: ; unreferenced
 
 GoldenrodPokecomCenterSaveBeforeNewsMachineText: ; unreferenced
 	text "きどうまえにレポートを"
-	line "かきます。"
-	cont "。"
+	line "かきます。。"
 	done
 
 GoldenrodPokecomCenterPerson1Text: ; unreferenced
@@ -422,16 +420,13 @@ GoldenrodPokecomCenterPerson2Text: ; unreferenced
 	text "トレードコーナーで"
 	line "めんしろいおもいつき！"
 	para "ポッポにメールをもた"
-	line "せてこうかんにだすの！"
-	cont "！"
+	line "せてこうかんにだすの！！"
 	para "みんながやれば"
 	line "いろんなひととメール"
 	cont "こうかんできるわ！"
-	para "なづけてポッポメール"
-	line "！"
+	para "なづけてポッポメール！"
 	para "はやったらともだちが"
-	line "たくさんできそう！"
-	cont "！"
+	line "たくさんできそう！！"
 	done
 
 GoldenrodPokecomCenterPerson3Text: ; unreferenced
@@ -453,8 +448,7 @@ GoldenrodPokecomCenterPerson5Text: ; unreferenced
 	text "メスのハネッコを"
 	line "もらったんだけど "
 	cont "なまえがスタンリーなの"
-	para "パパとおなじなまえだわ！"
-	line "！"
+	para "パパとおなじなまえだわ！！"
 	done
 
 GoldenrodPokecomCenterPerson6Text: ; unreferenced
@@ -473,8 +467,7 @@ GoldenrodPokecomCenterPerson7Text: ; unreferenced
 	done
 
 GoldenrodPokecomCenterPerson8Text: ; unreferenced
-	text "まだつかえないみたい。"
-	line "。"
+	text "まだつかえないみたい。。"
 	para "でもさいせんたんのばしょに"
 	line "いちはやくこられて"
 	cont "いいきぶんだわ。"
@@ -496,8 +489,7 @@ GoldenrodPokecomCenterPerson11Text: ; unreferenced
 	text "ニュースにのってゆうめい"
 	line "になったらみんなに"
 	cont "あこがれられるかなあ。"
-	para "どうやったらのれる？"
-	line "？"
+	para "どうやったらのれる？？"
 	done
 
 GoldenrodPokecenter1FGameboyKidText:
@@ -528,16 +520,14 @@ GoldenrodPokecenter1FLassText:
 	para "ないんだよね。"
 	line "タイプのあいしょうがある"
 	para "から ぜったいむてきの"
-	line "ポケモンはいないのさ"
-	cont "。"
+	line "ポケモンはいないのさ。"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseAcceptGSBallText:
 	text "<PLAYER>さんですね"
 	para "おめでとうございます"
 	para "とくべつなプレゼント "
-	line "ジーエスボールがとどいてます"
-	cont "！"
+	line "ジーエスボールがとどいてます！"
 	para "どうぞおうけとりを！"
 	done
 

@@ -144,7 +144,7 @@ TrainerPicnickerCeruleanGymG1BeatenText:
 TrainerPicnickerCeruleanGymG1AfterText:
 	text "ほかの トレーナーとも"
 	line "たたかって じぶんの"
-	cont "じつちからをしるんだな。"
+	cont "じつりょくをしるんだな。"
 	done
 
 TrainerSwimmerMCeruleanGymG1SeenText:
@@ -165,14 +165,12 @@ TrainerSwimmerMCeruleanGymG1AfterText:
 CeruleanGymG1MistyIntroText:
 	text "やあはじめてのかおね！"
 	para "あなたの ポケモンに"
-	line "たいする ポリシーは？"
-	cont "？"
+	line "たいする ポリシーは？？"
 	para "あたしの ポリシーは"
 	line "みずタイプでせめること！"
 	para "せかいの びしょうじょ"
 	line "カスミが あいてよ！"
-	para "じゅんびは いい？"
-	line "？"
+	para "じゅんびは いい？？"
 	done
 
 CeruleanGymG1MistyWinText:
@@ -204,7 +202,7 @@ CeruleanGymG1BadgeInfoText:
 CeruleanGymG1TMExplanationText:
 	text "わざマシン11にほんばれ"
 	para "ひざしを つよくして"
-	line "ほのおのおどしちからアップ！"
+	line "ほのおのいりょくアップ！"
 	done
 
 CeruleanGymG1NoRoomText:
@@ -214,8 +212,7 @@ CeruleanGymG1NoRoomText:
 
 CeruleanGymG1RematchAskText:
 	text "また あなたね！"
-	para "あたしの ポケモンも"
-	line "。"
+	para "あたしの ポケモンも。"
 	para "もういちどしょうぶする？"
 	done
 
@@ -244,8 +241,7 @@ CeruleanGymG1GuideText:
 	line "みずタイプのプロだぜ！"
 	para "くさタイプで みずを"
 	line "すいとっても いいし"
-	para "でんきでしびれさせろ！"
-	line "！"
+	para "でんきでしびれさせろ！！"
 	done
 
 CeruleanGymG1GuideWonText:

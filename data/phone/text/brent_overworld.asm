@@ -40,8 +40,7 @@ BrentNumberAcceptedText:
 BrentNumberDeclinedText:
 	text "こうかい するぞ…"
 
-	para "しらない からな。"
-	line "……"
+	para "しらない からな。……"
 	done
 
 BrentPhoneFullText:

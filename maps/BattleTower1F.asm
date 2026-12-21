@@ -372,8 +372,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	para "かくちからたくさんの"
 	line "トレーナーがあつまり"
 	cont "とくべつなバトルルームで"
-	cont "うでをきそっています。"
-	cont "。"
+	cont "うでをきそっています。。"
 
 	para "タワーのなかには"
 	line "おおくのルームがある"
@@ -393,8 +392,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	line "ちょうせんできます。"
 
 	para "ただしいちどはいった"
-	line "ルームは1か1かいです"
-	cont "。"
+	line "ルームは1か1かいです。"
 
 	para "とちゅうでやめるなら"
 	line "かならずレポートをかいて"
@@ -413,8 +411,7 @@ Text_BattleTowerIntroduction_2:
 	para "かくちからたくさんの"
 	line "トレーナーがあつまり"
 	cont "とくべつなバトルルームで"
-	cont "うでをきそっています。"
-	cont "。"
+	cont "うでをきそっています。。"
 
 	para "タワーのなかには"
 	line "おおくのルームがある"

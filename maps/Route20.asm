@@ -59,7 +59,7 @@ SwimmerfNicoleBeatenText:
 	done
 
 SwimmerfNicoleAfterBattleText:
-	text "みずえいはぜんしんの"
+	text "すいえいはぜんしんの"
 	line "うんどうになるの。"
 
 	para "からだにとてもいいわ。"
@@ -77,7 +77,7 @@ SwimmerfLoriBeatenText:
 	done
 
 SwimmerfLoriAfterBattleText:
-	text "みずじょうでのひでんわざは"
+	text "すいじょうでのひでんわざは"
 	line "なみのりだけじゃ"
 	cont "ないんだって。"
 	done

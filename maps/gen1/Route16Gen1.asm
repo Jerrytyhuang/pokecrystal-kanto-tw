@@ -132,7 +132,7 @@ TrainerRoute16G1DBeatenText:
 
 TrainerRoute16G1DAfterText:
 	text "クチバシティから"
-	line "うみがんのみちをいけば"
+	line "かいがんのみちをいけば"
 	cont "セキチクにつくぜ。"
 	done
 

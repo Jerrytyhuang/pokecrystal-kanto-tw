@@ -34,8 +34,7 @@ TullyGreetText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "おはよう！いいあさだ"
-	line "！"
+	para "おはよう！いいあさだ！"
 	done
 
 TullyGreetDayText:
@@ -54,7 +53,7 @@ TullyGreetNiteText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "いまよるはまさに"
+	para "こんやはまさに"
 	line "よづりびよりだ！"
 	done
 

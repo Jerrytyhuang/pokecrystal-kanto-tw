@@ -78,9 +78,9 @@ SSAnne2FG1WaiterScript:
 
 SSAnne2FG1WaiterScriptText:
 	text "このふねはトレーナー"
-	line "せんようのごうかきゃくふね"
+	line "せんようのごうかきゃくせん"
 	cont "なんだよ！"
-	para "よりみなとするたびに"
+	para "きこうするたびに"
 	line "トレーナーをまねいて"
 	cont "パーティーをひらくのさ！"
 	done

@@ -70,8 +70,7 @@ VermilionFanClubG1ClefairyFanScriptText:
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "パウワウが だいすき！"
-	line "！"
+	text "パウワウが だいすき！！"
 	para "だっこすると キュンと"
 	line "なくのよ！"
 	done
@@ -85,8 +84,7 @@ VermilionFanClubG1IntroText:
 	text "わしが ポケモンすき"
 	line "クラブの かいちょうじゃ！"
 	para "100ぴき いじょう"
-	line "みんな だいすきじゃ！"
-	cont "！"
+	line "みんな だいすきじゃ！！"
 	para "ポケモンには とにかく"
 	line "うるさいんじゃよ！"
 	para "それで…"
@@ -95,8 +93,7 @@ VermilionFanClubG1IntroText:
 	done
 
 VermilionFanClubG1StoryText:
-	text "よし！ よくきけよ"
-	line "！"
+	text "よし！ よくきけよ！"
 	para "わしの ギャロップは…"
 	para "かわいい… きれい…"
 	line "かしこい…"
@@ -106,8 +103,7 @@ VermilionFanClubG1StoryText:
 	cont "みりょくてき…"
 	para "やさしくて…"
 	line "だいすきじゃ！"
-	para "ねるとき だきしめると"
-	line "……"
+	para "ねるとき だきしめると……"
 	cont "あったかいんじゃ…"
 	para "…おっと！ もうこんな"
 	line "じかんか！"
@@ -125,10 +121,8 @@ VermilionFanClubG1ExplainText:
 	text "じてんしゃと こうかん"
 	line "しておいで！"
 	para "わしは オニドリルが"
-	line "そらをとんで くれる"
-	cont "！"
-	para "じてんしゃは いらんよ"
-	line "！"
+	line "そらをとんで くれる！"
+	para "じてんしゃは いらんよ！"
 	para "たのしんで くれよ！"
 	done
 
@@ -140,8 +134,7 @@ VermilionFanClubG1NoStoryText:
 
 VermilionFanClubG1FinalText:
 	text "やあ <PLAYER>！"
-	para "また はなしをききにきた？"
-	line "？"
+	para "また はなしをききにきた？？"
 	para "ちがうのか！ ざんねん"
 	done
 

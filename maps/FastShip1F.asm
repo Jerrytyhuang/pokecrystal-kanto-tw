@@ -206,7 +206,7 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToVermilion:
-	text "こうそくふねアクアごうは"
+	text "こうそくせんアクアごうは"
 	line "クチバシティにむかいる"
 
 	para "とうちゃくしましたら"
@@ -214,7 +214,7 @@ FastShip1FSailor1Text_ToVermilion:
 	done
 
 FastShip1FSailor1Text_ToOlivine:
-	text "こうそくふねアクアごうは"
+	text "こうそくせんアクアごうは"
 	line "アサギシティにむかいる"
 
 	para "とうちゃくしましたら"
@@ -261,12 +261,12 @@ FastShip1FGrandpaText:
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "こうそくふねアクアごうは"
+	text "こうそくせんアクアごうは"
 	line "アサギシティにとうちゃく！"
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "こうそくふねアクアごうは"
+	text "こうそくせんアクアごうは"
 	line "クチバシティにとうちゃく！"
 	done
 

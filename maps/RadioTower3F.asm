@@ -164,8 +164,7 @@ RadioTower3FGymGuideText_Rockets:
 	text "トレーナーにとって"
 	line "ポケモンはあいぼうだ。"
 	para "あやつろうとするなんて"
-	line "ロケットだんはひどい！"
-	cont "。"
+	line "ロケットだんはひどい！。"
 	done
 
 RadioTower3FGymGuideText:
@@ -251,8 +250,7 @@ GruntM9AfterBattleText:
 
 ScientistMarcSeenText:
 	text "しらないこどもが"
-	line "うろうろするな。だれだ"
-	cont "？"
+	line "うろうろするな。だれだ？"
 	done
 
 ScientistMarcBeatenText:

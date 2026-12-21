@@ -46,6 +46,5 @@ ChadPhoneFullText:
 
 ChadRematchText:
 	text "まってたよ！"
-	line "さあしょうぶしよう！"
-	cont "！"
+	line "さあしょうぶしよう！！"
 	done

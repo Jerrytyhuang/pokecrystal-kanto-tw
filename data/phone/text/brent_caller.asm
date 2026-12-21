@@ -36,8 +36,7 @@ BrentBattleRematchText:
 	text "どうせいつもみたいに"
 	line "ひまなんだろう？"
 
-	para "しょうぶしないか？"
-	line "？"
+	para "しょうぶしないか？？"
 
 	para "オレのレアポケモンを"
 	line "おがめるチャンスだぞ！"
@@ -78,8 +77,7 @@ BrentRoute25GossipText:
 	text "しってたか……？"
 	line "マサキはいまカントーの"
 
-	para "25ばんどうろにいるぜ"
-	line "。"
+	para "25ばんどうろにいるぜ。"
 	done
 
 BrentAbraGossipText:
@@ -115,8 +113,7 @@ BrentFlowerShopGossipText:
 	text "しってたか……？"
 	line "マサキははなやの"
 
-	para "おねえさんがすきらしい"
-	line "。"
+	para "おねえさんがすきらしい。"
 	done
 
 BrentKimonoGirlGossipText:

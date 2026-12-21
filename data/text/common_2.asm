@@ -230,8 +230,7 @@ _MysteryGiftFiveADayText::
 
 _MysteryGiftOneADayText::
 	text "ごめんね。おなじひとと"
-	line "1にち 1かいまで。"
-	cont "。"
+	line "1にち 1かいまで。。"
 	prompt
 
 _MysteryGiftSentText::
@@ -550,8 +549,7 @@ _SweetScentNothingText::
 	done
 
 _SquirtbottleNothingText::
-	text "<PLAYER>はみずをかけた"
-	line "。"
+	text "<PLAYER>はみずをかけた。"
 
 	para "しかし なにも"
 	line "おこらなかった…"
@@ -1294,15 +1292,13 @@ _TrainerRankingExplanationText:: ; unreferenced
 	line "ランキング！"
 
 	para "いま おくった きろくが"
-	line "ランクイン するかも？"
-	cont "！"
+	line "ランクイン するかも？！"
 
 	para ""
 	done
 
 _TrainerRankingNoDataText:: ; unreferenced
-	text "ランキング データが"
-	line "。"
+	text "ランキング データが。"
 
 	para "つうしん して"
 	line "しゅとくしてください。"
@@ -1319,8 +1315,7 @@ _MemoryGameDarnText::
 	done
 
 _StartMenuContestEndText::
-	text "むしとり たいかいを"
-	line "？"
+	text "むしとり たいかいを？"
 	done
 
 _ItemsTossOutHowManyText::

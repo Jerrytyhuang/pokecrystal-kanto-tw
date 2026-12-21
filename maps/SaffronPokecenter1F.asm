@@ -46,7 +46,7 @@ SaffronPokecenter1FTeacherText:
 	para "……なるほど ここ"
 	line "とあまりかわらないの"
 
-	para "それならやすこころして"
+	para "それならあんしんして"
 	line "ジョウトへたびだてるわ"
 	done
 

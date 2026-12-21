@@ -82,8 +82,7 @@ CeruleanMelanieG1Text2:
 	done
 
 CeruleanMelanieG1Text3:
-	text "フシギダネをだいじにね"
-	line "！"
+	text "フシギダネをだいじにね！"
 	done
 
 CeruleanMelanieG1Text4:
@@ -91,8 +90,7 @@ CeruleanMelanieG1Text4:
 	done
 
 CeruleanMelanieG1Text5:
-	text "あら……それはざんねんね"
-	line "……"
+	text "あら……それはざんねんね……"
 	done
 
 CeruleanMelanieG1BulbasaurText:

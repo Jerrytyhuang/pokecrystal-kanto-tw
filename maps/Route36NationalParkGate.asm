@@ -521,7 +521,7 @@ Route36NationalParkGateOfficer1AskToUseFirstMonText:
 	line "2ひきいじょうのポケモンを"
 	cont "おもちですね。"
 
-	para "さきあたまの"
+	para "せんとうの"
 	line "@"
 	text_ram wStringBuffer3
 	text "だけでさんかとなります"
@@ -554,7 +554,7 @@ Route36NationalParkGateOfficer1TakePartInFutureText:
 
 Route36NationalParkGateOfficer1FirstMonCantBattleText:
 	text "おっと……"
-	line "さきあたまのポケモンが"
+	line "せんとうのポケモンが"
 	cont "たたかえません。"
 
 	para "べつのポケモンを"
@@ -627,7 +627,7 @@ BugCatchingContestant1BStillCompetingText:
 
 BugCatchingContestant2BText:
 	text "エド:うらやましいよ"
-	line "いまかいはおまえに"
+	line "こんかいはおまえに"
 	cont "かてなかったな。"
 	done
 
@@ -657,12 +657,12 @@ BugCatchingContestant4BText:
 BugCatchingContestant4BStillCompetingText:
 	text "ウィリアム:ほしいの"
 	line "をつかまえられたから"
-	cont "まんあしさ。"
+	cont "まんぞくさ。"
 	done
 
 BugCatchingContestant5BText:
 	text "ベニー:おめでとう！"
-	line "こころからかんこころしたよ！"
+	line "こころからかんしんしたよ！"
 	done
 
 BugCatchingContestant5BStillCompetingText:
@@ -741,7 +741,7 @@ UnusedSilphScope2Text: ; unreferenced
 	line "ポケモンがいるらしい"
 
 	para "シルバースコープ2で"
-	line "せいからだがわかるって"
+	line "しょうたいがわかるって"
 	cont "きいたよ。"
 	done
 

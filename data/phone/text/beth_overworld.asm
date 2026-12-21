@@ -9,8 +9,7 @@ BethAskNumber1Text:
 
 	para "あなたみたいに"
 	line "つよいトレーナーと"
-	cont "たたかうとつよくなれる"
-	cont "。"
+	cont "たたかうとつよくなれる。"
 
 	para "ねえ どうかしら？"
 
@@ -21,8 +20,7 @@ BethAskNumber1Text:
 BethAskNumber2Text:
 	text "あなたみたいに"
 	line "つよいトレーナーと"
-	cont "たたかうとつよくなれる"
-	cont "。"
+	cont "たたかうとつよくなれる。"
 
 	para "ねえ どうかしら？"
 
@@ -31,8 +29,7 @@ BethAskNumber2Text:
 	done
 
 BethNumberAcceptedText:
-	text "またこんどしょうぶよ！"
-	line "！"
+	text "またこんどしょうぶよ！！"
 	done
 
 BethNumberDeclinedText:

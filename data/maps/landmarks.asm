@@ -201,7 +201,7 @@ Route46Name:         db "46ばんどうろ@"
 DarkCaveName:        db "くらやみのほらあな@"
 IlexForestName:      db "ウバメのもり@"
 BurnedTowerName:     db "やけたとう@"
-FastShipName:        db "こうそくふね@"
+FastShipName:        db "こうそくせん@"
 ViridianForestName:  db "トキワのもり@" ; unreferenced
 DiglettsCaveName:    db "ディグダのあな@"
 TohjoFallsName:      db "トージョウのたき@"

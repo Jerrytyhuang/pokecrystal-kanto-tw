@@ -27,8 +27,7 @@ Route40BattleTowerGateUnusedText1: ; unreferenced
 	done
 
 Route40BattleTowerGateUnusedText2: ; unreferenced
-	text "バトルタワーがひらいた！"
-	line "。"
+	text "バトルタワーがひらいた！。"
 
 	para "いどんでみたいけど"
 	line "かったときのきめぜりふ"
@@ -40,8 +39,7 @@ Route40BattleTowerGateRockerText:
 
 	para "こっそりおしえるけど"
 	line "れんしょうするととくべつな"
-	cont "けいひんがもらえるらしい"
-	cont "。"
+	cont "けいひんがもらえるらしい。"
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced

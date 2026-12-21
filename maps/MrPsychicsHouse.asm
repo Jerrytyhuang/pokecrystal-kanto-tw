@@ -62,7 +62,7 @@ MrPsychicYellowText2:
 	text "わざマシン29は"
 	line "サイコキネシス！"
 
-	para "あいてのとくしゅのうちからを"
+	para "あいてのとくしゅのうりょくを"
 	line "さげることもある。"
 	done
 

@@ -31,7 +31,7 @@ TrainerSailorKent:
 
 SailorKentSeenText:
 	text "ミカンさんここの"
-	line "ポケモンこころはいしてる。"
+	line "ポケモンしんぱいしてる。"
 
 	para "さいきんはわらうことも"
 	line "なくなっちゃった。"
@@ -64,7 +64,7 @@ LassConnie1BeatenText:
 LassConnie1AfterBattleText:
 	text "たしかにじぶんのこが"
 	line "びょうきになったら"
-	cont "だれでもこころはいするな。"
+	cont "だれでもしんぱいするな。"
 
 	para "ミカンがジムに"
 	line "もどれるよう"

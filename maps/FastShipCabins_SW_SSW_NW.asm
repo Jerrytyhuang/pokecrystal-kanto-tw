@@ -130,8 +130,7 @@ FirebreatherLyleAfterBattleText:
 
 BugCatcherKenSeenText:
 	text "おばあちゃんちで"
-	line "むしとりもするんだ。"
-	cont "！"
+	line "むしとりもするんだ。！"
 	done
 
 BugCatcherKenBeatenText:
@@ -140,8 +139,7 @@ BugCatcherKenBeatenText:
 
 BugCatcherKenAfterBattleText:
 	text "ジョウトのきには"
-	line "ポケモンがいっぱいだ"
-	cont "！"
+	line "ポケモンがいっぱいだ！"
 	done
 
 BeautyCassieSeenText:

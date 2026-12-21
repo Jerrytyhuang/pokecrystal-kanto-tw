@@ -68,14 +68,13 @@ TrainerRoute14G1ASeenText:
 
 TrainerRoute14G1ABeatenText:
 	text "まだ"
-	line "あしりないか！"
+	line "たりないか！"
 	done
 
 TrainerRoute14G1AAfterText:
 	text "ひでんマシンもってるか"
 	line "そのわざはポケモンが"
-	cont "ずっとわすれられないぞ"
-	cont "。"
+	cont "ずっとわすれられないぞ。"
 	done
 
 TrainerRoute14G1BSeenText:
@@ -109,7 +108,7 @@ TrainerRoute14G1CBeatenText:
 TrainerRoute14G1CAfterText:
 	text "おなじタイプのわざを"
 	line "おぼえさせると"
-	cont "いちからがあがるんだぜ。"
+	cont "いりょくがあがるんだぜ。"
 	done
 
 TrainerRoute14G1DSeenText:

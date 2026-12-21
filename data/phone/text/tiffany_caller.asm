@@ -39,8 +39,7 @@ TiffanyLostAMonText:
 	cont "にげだしたのよ！"
 
 	para "ピッピはちゃんと"
-	line "まもってあげたいの。"
-	cont "。"
+	line "まもってあげたいの。。"
 	done
 
 TiffanyBattleRematchText:
@@ -110,8 +109,7 @@ TiffanyHurryText:
 	line "ないのかな？"
 
 	para "あなたのピッピにも"
-	line "きっとにあうとおもう"
-	cont "。"
+	line "きっとにあうとおもう。"
 
 	para "はやくきてね"
 	line "@"

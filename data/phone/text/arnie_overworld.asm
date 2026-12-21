@@ -1,7 +1,6 @@
 ArnieAskNumber1Text:
 	text "このあたりめずらしい"
-	line "ポケモンふえたよな"
-	cont "？"
+	line "ポケモンふえたよな？"
 
 	para "ぜったいそうだとおもい"
 	line "ずっとさがしてるんだ。"

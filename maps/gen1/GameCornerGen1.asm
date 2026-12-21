@@ -282,8 +282,7 @@ GameCornerG1GymGuideText:
 	cont "あるだろう！"
 	para "タマムシのリーダーは"
 	line "エリカだ！"
-	cont "くさポケモンを つかう"
-	cont "！"
+	cont "くさポケモンを つかう！"
 	para "おっとり みえても"
 	line "ゆだんするなよ！"
 	done
@@ -358,8 +357,7 @@ GameCornerG1NoCoinCaseText:
 
 GameCornerG1RocketSeenText:
 	text "ポスターをみはってる。"
-	line "あっちへいけ！"
-	cont "！"
+	line "あっちへいけ！！"
 	done
 
 GameCornerG1RocketBeatenText:

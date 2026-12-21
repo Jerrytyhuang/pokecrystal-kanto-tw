@@ -117,7 +117,7 @@ CeladonClangText:
 
 CeladonVendingNoMoneyText:
 	text "おっと "
-	line "おきんがあしりない……"
+	line "おかねがたりない……"
 	done
 
 CeladonVendingNoSpaceText:

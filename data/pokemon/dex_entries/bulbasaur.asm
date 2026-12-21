@@ -1,10 +1,6 @@
 	db "たね@" ; species name
 	dw 7, 69 ; height (dm), weight (hg)
 
-	db   "まだおさないうちは"
-	next "せなかのタネに"
-	next "たくわえられた"
-
-	page "えいようをもらって"
-	next "すくすくと"
-	next "そだっていくのだ。@"
+	db   "うまれて しばらくの あいだ"
+	next "せなかの タネに つまった"
+	next "えいようを とって そだつ@"

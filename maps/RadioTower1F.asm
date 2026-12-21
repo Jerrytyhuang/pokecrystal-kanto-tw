@@ -229,7 +229,7 @@ RadioTower1FLuckyNumberManAskToPlayText:
 	done
 
 RadioTower1FLuckyNumberManThisWeeksIdIsText:
-	text "いましゅうのばんごうは"
+	text "こんしゅうのばんごうは"
 	line "@"
 	text_ram wStringBuffer3
 	text "。"
@@ -258,15 +258,13 @@ RadioTower1FLuckyNumberManPerfectMatchText:
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "おっ した3ケタいっち！"
-	line "！"
+	text "おっ した3ケタいっち！！"
 	para "2とうのがくしゅう"
 	line "そうちをどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "あっ した2ケタいっち！"
-	line "！"
+	text "あっ した2ケタいっち！！"
 	para "3とうのポイントアップ"
 	line "をどうぞ！"
 	done
@@ -330,8 +328,7 @@ RadioTower1FRadioCardWomanQuestion5Text:
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
-	text "ピンポーン！ぜんもんせいかい"
-	line "！"
+	text "ピンポーン！ぜんもんせいかい！"
 	para "しょうひんのラジオカードを"
 	line "どうぞ！"
 	done
@@ -349,14 +346,12 @@ RadioTower1FRadioCardWomanTuneInText:
 
 RadioTower1FRadioCardWomanWrongAnswerText:
 	text "あーっ ざんねんはずれ！"
-	line "またちょうせんしてね。"
-	cont "！"
+	line "またちょうせんしてね。！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
 	text "そうですか。きが"
-	line "むいたらまたどうぞ。"
-	cont "。"
+	line "むいたらまたどうぞ。。"
 	done
 
 RadioTower1FLassText:
@@ -376,8 +371,7 @@ GruntM3SeenText:
 	text "ラジオとうを"
 	line "のっとったぜ！"
 	para "ロケットだんのほんとうの"
-	line "おそろしさをおしえてやる"
-	cont "！"
+	line "おそろしさをおしえてやる！"
 	para "おれたちのつよさを"
 	line "おもいしらせてやる！"
 	done

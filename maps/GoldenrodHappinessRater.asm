@@ -101,8 +101,7 @@ GoldenrodHappinessRatingText_QuiteCute:
 
 GoldenrodHappinessRatingText_NotUsedToYou:
 	text "もっとやさしくして。"
-	line "まだなれてないみたい。"
-	cont "。"
+	line "まだなれてないみたい。。"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
@@ -112,8 +111,7 @@ GoldenrodHappinessRatingText_LooksMean:
 
 GoldenrodHappinessRaterPokefanMText:
 	text "しょうぶにまけてばかり"
-	line "でひんしにさせすぎた。"
-	cont "……"
+	line "でひんしにさせすぎた。……"
 	para "だからポケモンが"
 	line "なついてくれないのか"
 	cont "しら……"

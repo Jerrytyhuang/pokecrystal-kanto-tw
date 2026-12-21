@@ -169,11 +169,9 @@ JasmineCianwoodPharmacyText:
 	cont "くるしそうなんです……"
 
 	para "……タンバには"
-	line "いいくすりやがあると"
-	cont "……"
+	line "いいくすりやがあると……"
 
-	para "でもうみのむこう……"
-	line "……"
+	para "でもうみのむこう…………"
 
 	para "アカリちゃんをおいて"
 	line "いけません……"
@@ -220,8 +218,7 @@ JasmineThankYouText:
 	para "ありがとう"
 	line "ございました。"
 
-	para "……ジムにもどります。"
-	line "……"
+	para "……ジムにもどります。……"
 	done
 
 JasmineISeeText:

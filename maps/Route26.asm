@@ -307,7 +307,7 @@ CooltrainerfJoyceSeenText:
 	text "ここまできたなら"
 	line "かなりつよいんだろうな"
 	para "このしょうぶで"
-	line "ぜんちからをだすぜ！"
+	line "ぜんりょくをだすぜ！"
 	done
 
 CooltrainerfJoyceBeatenText:
@@ -348,9 +348,9 @@ CooltrainerfBethAfterText:
 PsychicRichardSeenText:
 	text "わあ バッジを"
 	line "たくさんもってるね！"
-	cont "かんこころしたわ。"
+	cont "かんしんしたわ。"
 	para "でもバッジをあつめた"
-	line "だけでまんあし"
+	line "だけでまんぞく"
 	cont "しないわよね？"
 	done
 

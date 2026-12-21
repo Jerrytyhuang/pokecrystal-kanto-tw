@@ -133,8 +133,7 @@ Route41HiddenMaxEther:
 
 SwimmermCharlieSeenText:
 	text "ここは あたたかくて"
-	line "いい きぶん だわ。"
-	cont "。"
+	line "いい きぶん だわ。。"
 
 	para "いいよ あいてに"
 	line "なって あげる！"
@@ -161,8 +160,7 @@ SwimmermGeorgeBeatenText:
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "タンバは まだとおいな"
-	line "。"
+	text "タンバは まだとおいな。"
 
 	para "アサギへ もどるのも"
 	line "たいへん だ。"
@@ -188,8 +186,7 @@ SwimmermBerkeAfterBattleText:
 	line "のこと だ…"
 
 	para "おおきな ポケモンが"
-	line "しまから とびだした。"
-	cont "。"
+	line "しまから とびだした。。"
 
 	para "ぎんいろの つばさから"
 	line "はねが おちていたぞ。"
@@ -214,8 +211,7 @@ SwimmermKirkAfterBattleText:
 
 SwimmermMathewSeenText:
 	text "うずまきじまの"
-	line "ひみつを さがしに？"
-	cont "？"
+	line "ひみつを さがしに？？"
 	done
 
 SwimmermMathewBeatenText:
@@ -259,8 +255,7 @@ SwimmerfSusieSeenText:
 	done
 
 SwimmerfSusieBeatenText:
-	text "ぼろまけ だわ。"
-	line "……"
+	text "ぼろまけ だわ。……"
 	done
 
 SwimmerfSusieAfterBattleText:
@@ -282,8 +277,7 @@ SwimmerfDeniseAfterBattleText:
 	text "ひやけは はだに"
 	line "わるい からな。"
 
-	para "でも ぬらないぞ。"
-	line "。"
+	para "でも ぬらないぞ。。"
 
 	para "うみを よごさないぞ。"
 	done

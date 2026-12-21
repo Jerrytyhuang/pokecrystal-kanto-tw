@@ -94,7 +94,7 @@ MagikarpLengthRaterText_LakeOfRageHistory:
 	line "ギャラドスがつくった"
 	cont "クレーターだったんだ"
 
-	para "そこにあめみずがたまり"
+	para "そこにあまみずがたまり"
 	line "このみずうみになったという"
 	cont "はなしだよ。"
 

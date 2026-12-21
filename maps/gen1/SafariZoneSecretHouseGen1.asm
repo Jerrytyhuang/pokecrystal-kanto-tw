@@ -37,7 +37,7 @@ SafariSecretG1WonText:
 	cont "きみだ！"
 	para "キャンペーンのしょうひんが"
 	line "だれにもわたらないかと"
-	cont "こころはいしていたんだ。"
+	cont "しんぱいしていたんだ。"
 	para "おめでとう！"
 	line "きみのかちだ！"
 	done

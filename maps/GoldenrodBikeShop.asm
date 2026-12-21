@@ -79,8 +79,7 @@ GoldenrodBikeShopClerkRefusedText:
 
 GoldenrodBikeShopJustReleasedCompactBikeText:
 	text "しんはつばい！"
-	para "おりたたみじてんしゃ"
-	line "！"
+	para "おりたたみじてんしゃ！"
 	done
 
 GoldenrodBikeShopBicycleText:

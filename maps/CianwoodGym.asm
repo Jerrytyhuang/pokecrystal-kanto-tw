@@ -163,8 +163,7 @@ ChuckIntroText1:
 	done
 
 ChuckIntroText2:
-	text "シジマ「せやあっ！」"
-	line "……"
+	text "シジマ「せやあっ！」……"
 
 	para "おおおっ！"
 	done
@@ -218,8 +217,7 @@ ChuckAfterText:
 	text "わっはっは！"
 	line "あついしょうぶだったぜ！"
 
-	para "まけはまけだ。"
-	line "！"
+	para "まけはまけだ。！"
 
 	para "きょうからおれは"
 	line "1か24じかんしゅぎょうするぞ"

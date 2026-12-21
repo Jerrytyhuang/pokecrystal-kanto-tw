@@ -36,8 +36,7 @@ JoeyLostAMonText:
 	done
 
 JoeyBattleRematchText:
-	text "こんどしょうぶしよう！"
-	line "！"
+	text "こんどしょうぶしよう！！"
 
 	para "こんどはちがうって"
 	line "やくそくするぜ！"

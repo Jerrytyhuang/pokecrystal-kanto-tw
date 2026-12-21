@@ -137,8 +137,7 @@ GoldenrodDeptStoreRoofBugCatcherText:
 	text "いつも だいじなときに"
 	line "まひや どくになる…"
 	para "なんでもなおし を"
-	line "かいきたが まだあるか"
-	cont "？"
+	line "かいきたが まだあるか？"
 	done
 
 Binoculars1Text:
@@ -162,17 +161,14 @@ Binoculars3Text:
 	text "つりびとがコイキングを"
 	line "いっぱい つったぞ…"
 	para "はねて いるぞ！"
-	para "しぶきが すごいな。"
-	line "！"
+	para "しぶきが すごいな。！"
 	done
 
 PokeDollVendingMachineText:
 	text "ぬいぐるみの"
 	line "じはんき かな？"
-	para "おかねを いれて まわす"
-	line "……"
-	para "でも もう からっぽ。"
-	line "……"
+	para "おかねを いれて まわす……"
+	para "でも もう からっぽ。……"
 	done
 
 GoldenrodDeptStoreRoof_MapEvents:

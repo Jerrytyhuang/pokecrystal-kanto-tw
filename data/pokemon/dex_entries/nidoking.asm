@@ -1,10 +1,6 @@
-	db "ドリル@" ; species name
+	db "ドりル@" ; species name
 	dw 14, 620 ; height (dm), weight (hg)
 
-	db   "ふというでとあし そして"
-	next "たくましいしっぽで"
-	next "はげしいこうげきをくりだす"
-
-	page "しきんきょりでのにくだんせんが"
-	next "もっともとくいな"
-	next "たたかいかたである。@"
+	db   "ふとい てあしと しっぽで"
+	next "がんがん せめこむ ちからじまん。"
+	next "せっきんせんを とくい とする@"

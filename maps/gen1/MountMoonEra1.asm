@@ -68,8 +68,7 @@ MtMoon1FTM12:
 
 TrainerMtMoon1FHikerSeenText:
 	text "うわっ！おどかすなよ"
-	line "なんだ こどもか"
-	cont "！"
+	line "なんだ こどもか！"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
@@ -165,8 +164,7 @@ TrainerMtMoon1FBugCatcher2AfterText:
 	done
 
 MtMoon1FZubatSignText:
-	text "きゅうけつにちゅうい！"
-	line "！"
+	text "きゅうけつにちゅうい！！"
 	done
 MountMoonEra1_MapEvents:
 	db 0, 0 ; filler

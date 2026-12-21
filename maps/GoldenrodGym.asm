@@ -186,8 +186,7 @@ WhitneyBeforeText:
 	text "やあ！わたくしはアカネ！"
 	para "みんなポケモンやってる"
 	line "からわたくしもはじめたの！"
-	para "ちょうカワイイよね！"
-	line "！"
+	para "ちょうカワイイよね！！"
 	para "わたくしとたたかうの？"
 	line "つよいんだからね！"
 	done
@@ -232,7 +231,7 @@ WhitneyPlainBadgeText:
 
 WhitneyAttractText:
 	text "それはメロメロ！"
-	line "ポケモンのみちからを"
+	line "ポケモンのみりょくを"
 	cont "ひきだすわざよ。"
 	para "わたくしみたいなびしょうじょに"
 	line "ピッタリでしょ？"
@@ -277,8 +276,7 @@ LassBridgetAfterBattleText:
 	text "アカネにかちたいのに"
 	line "…くやしいわ。"
 	para "だいじょうぶ！まけたら"
-	line "またがんばればいいの！"
-	cont "！"
+	line "またがんばればいいの！！"
 	done
 
 BridgetWhitneyCriesText:
@@ -319,8 +317,7 @@ BeautySamanthaBeatenText:
 
 BeautySamanthaAfterBattleText:
 	text "いろなタイプように"
-	line "わざをおぼえさせたの。"
-	cont "……"
+	line "わざをおぼえさせたの。……"
 	done
 
 GoldenrodGymGuideText:

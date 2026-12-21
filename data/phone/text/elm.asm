@@ -91,7 +91,7 @@ ElmPhoneDiscoveredPokerusText:
 	line "しばらくすると"
 	cont "しぜんにきえる"
 	cont "みたいだね。"
-	para "こころはいいらないよ。"
+	para "しんぱいいらないよ。"
 	line "じゃあね！"
 	cont "またな！"
 	done

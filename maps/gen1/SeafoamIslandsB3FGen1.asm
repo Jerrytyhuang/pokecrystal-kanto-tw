@@ -119,7 +119,7 @@ SeafoamB3FG1BoulderFellText:
 	done
 
 SeafoamB3FG1StaticBoulderText:
-	text "おおきないわがみずりゅうを"
+	text "おおきないわがすいりゅうを"
 	line "せきとめた。"
 	done
 SeafoamIslandsB3FGen1_MapEvents:

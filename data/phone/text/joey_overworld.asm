@@ -20,8 +20,7 @@ JoeyAskNumber2Text:
 
 JoeyNumberAcceptedText:
 	text "うずうずしたら"
-	line "でんわかけるぜ！"
-	cont "！"
+	line "でんわかけるぜ！！"
 	done
 
 JoeyNumberDeclinedText:
@@ -61,6 +60,5 @@ JoeyRematchGiftText:
 
 	para "ほら これやるぜ。"
 	line "これでつよくなれよ。"
-	cont "おれもつよくなるさ。"
-	cont "！"
+	cont "おれもつよくなるさ。！"
 	done

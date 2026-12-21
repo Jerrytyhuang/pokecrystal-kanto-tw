@@ -29,8 +29,7 @@ FuchsiaPokecenterG1RockerScriptText:
 
 FuchsiaPokecenterG1CooltrainerFScriptText:
 	text "トキワシティのにしに"
-	line "ほそいみちがあるでしょ"
-	cont "？"
+	line "ほそいみちがあるでしょ？"
 	para "そのみちのおくにあるのが"
 	line "すべてのトレーナーを"
 	cont "たばねるそしき"

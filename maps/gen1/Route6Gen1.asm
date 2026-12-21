@@ -54,8 +54,7 @@ TrainerRoute6G1CamperABeatenText:
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "こいびとに きらわれる…"
-	line "。"
+	text "こいびとに きらわれる…。"
 	done
 
 TrainerRoute6G1PicnickerASeenText:

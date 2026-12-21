@@ -21,8 +21,7 @@ CinnabarPokecenterG1CooltrainerFScriptText:
 	line " "
 	cont "ポケモンの すがたが"
 	cont "かわらないんだ。"
-	para "そだてる テクニックさ"
-	line "。"
+	para "そだてる テクニックさ。"
 	done
 
 CinnabarPokecenterG1GentlemanScriptText:
@@ -32,8 +31,7 @@ CinnabarPokecenterG1GentlemanScriptText:
 	line "はやく そだつって"
 	cont "うわさだよ。"
 	para "ためしてみる かちが"
-	line "ありそうだな。"
-	cont "。"
+	line "ありそうだな。。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

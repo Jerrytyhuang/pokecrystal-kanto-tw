@@ -165,7 +165,7 @@ ClairIntroText:
 
 	para "ジムリーダーとして"
 	line "あいてがだれだろうと"
-	cont "ぜんちからでいくわ！"
+	cont "ぜんりょくでいくわ！"
 	done
 
 ClairWinText:
@@ -256,7 +256,7 @@ BlackthornGymClairText_League:
 	line "まけたわたくしがもっと"
 	cont "くやしいんだから！"
 
-	para "ぜんちからでいきなさい。"
+	para "ぜんりょくでいきなさい。"
 	done
 
 CooltrainermPaulSeenText:
@@ -288,7 +288,7 @@ CooltrainermMikeBeatenText:
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "じぶんにあしりないものが"
+	text "じぶんにたりないものが"
 	line "わかったきがするわ。"
 
 	para "おしえてくれてかんしゃね！"

@@ -119,12 +119,11 @@ MrFujisHouseG1LittleGirlScriptText:
 	line "フジろうじんのいえよ。"
 	para "とてもやさしいほうなの！"
 	para "すてられたりおやのない"
-	line "ポケモンのおせわよ。"
-	cont "！"
+	line "ポケモンのおせわよ。！"
 	done
 
 MrFujisHouseG1PokedexText:
-	text "つきかんポケモン"
+	text "げっかんポケモン"
 	line "だいプレゼントちゅうせん！"
 	para "おうぼようしは……"
 	para "ない！"

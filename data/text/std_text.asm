@@ -44,7 +44,7 @@ PokeComNurseNiteText:
 
 NurseAskHealText:
 	text "ここでは ポケモンの"
-	line "からだちからを かいふくします。"
+	line "たいりょくを かいふくします。"
 	para "あなたの ポケモンを"
 	line "やすませますか？"
 	done
@@ -143,8 +143,7 @@ TVText:
 HomepageText:
 	text "ポケモントップ…"
 	line "ずっと こうしんされて"
-	para "いない みたいだ…"
-	line "…"
+	para "いない みたいだ……"
 	done
 
 	; not used
@@ -169,7 +168,7 @@ TrashCanText:
 	done
 
 PokecenterSignText:
-	text "ポケモンの からだちからかいふく！"
+	text "ポケモンの たいりょくかいふく！"
 	line "ポケモンセンター"
 	done
 

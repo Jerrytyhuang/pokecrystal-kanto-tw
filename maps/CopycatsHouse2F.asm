@@ -240,7 +240,7 @@ CopycatText_Worried:
 	para "ひとのやることかてに"
 	line "きめちゃダメって？"
 
-	para "でもこころはいなの…"
+	para "でもしんぱいなの…"
 	line "もしだれかにひろわれたら"
 	cont "どうしよう？"
 	done

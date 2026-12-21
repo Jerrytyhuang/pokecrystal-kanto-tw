@@ -43,8 +43,7 @@ GinaGreetDayText:
 	para "わたし @"
 	text_ram wStringBuffer3
 	text "。"
-	line "いま いいかな？"
-	cont "？"
+	line "いま いいかな？？"
 	done
 
 GinaGreetNiteText:

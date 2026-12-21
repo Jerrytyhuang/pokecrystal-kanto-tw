@@ -50,7 +50,7 @@ DarkCaveBlackthornEntrancePharmacistText1:
 
 DarkCaveBlackthornEntrancePharmacistText2:
 	text "くろいメガネはあくわざの"
-	line "いちからをあげるぞ。"
+	line "いりょくをあげるぞ。"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

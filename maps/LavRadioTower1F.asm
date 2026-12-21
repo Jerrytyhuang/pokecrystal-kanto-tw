@@ -86,7 +86,7 @@ LavRadioTower1FOfficerText:
 	line "1かいのみこうかいちゅうです。"
 
 	para "ジョウトのラジオとうが"
-	line "あくものにせんりょうされて"
+	line "わるものにせんりょうされて"
 	cont "けいびをきょうかちゅうです。"
 	done
 
@@ -105,7 +105,7 @@ LavRadioTower1FGentlemanText:
 	line "ほうそうできないんだ。"
 
 	para "このままじゃわたくしの"
-	line "つとむちからがみずのあわだ！"
+	line "どりょくがみずのあわだ！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:

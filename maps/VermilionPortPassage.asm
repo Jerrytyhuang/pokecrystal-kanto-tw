@@ -10,8 +10,8 @@ VermilionPortPassageTeacherScript:
 	jumptextfaceplayer VermilionPortPassageTeacherText
 
 VermilionPortPassageTeacherText:
-	text "こうそくふねはすいようと"
-	line "にちようにでみなとするぞ。"
+	text "こうそくせんはすいようと"
+	line "にちようにしゅっこうするぞ。"
 	done
 
 VermilionPortPassage_MapEvents:

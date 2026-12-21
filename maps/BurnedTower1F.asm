@@ -268,7 +268,7 @@ BurnedTowerEthan_BeforeText:
 	line "ぼくもしらべて"
 	cont "やけたとうにきたんだ。"
 	para "あったついでだ "
-	line "ぼくにみちからを"
+	line "ぼくにみりょくを"
 	cont "ためさせてよ！"
 	done
 
@@ -305,7 +305,7 @@ BurnedTower1FEusineIntroText:
 	line "やけたとうにいると"
 	cont "きいてきたんだ。"
 
-	para "だがいちからだどこに"
+	para "だがいったいどこに"
 	line "かくれているんだろう？"
 	done
 
@@ -314,7 +314,7 @@ BurnedTower1FEusineText:
 	line "このやけたとうに"
 	cont "いるときいたんだ。"
 
-	para "だがいちからだどこに"
+	para "だがいったいどこに"
 	line "かくれているんだろう？"
 	done
 

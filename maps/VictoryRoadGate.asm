@@ -52,7 +52,7 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "じつちからをみとめられた"
+	text "じつりょくをみとめられた"
 	line "トレーナーしか"
 	cont "とおれないぞ。"
 	done

@@ -76,15 +76,13 @@ BillsHouseG1NotAPokemonText:
 	text "やあ！ぼくは ポケモン…"
 	para "…なんて ウソさ！"
 	para "マサキだ！しんじつの"
-	line "ポケモンマニアさ！おい"
-	cont "！"
+	line "ポケモンマニアさ！おい！"
 	para "なんだよ その うたがう"
 	line "めつきは？"
 	para "ウソじゃ ないって！"
 	line "じっけんで ポケモンと"
 	cont "がったい しちまった！"
-	para "たのむ！てつだってくれ"
-	line "！"
+	para "たのむ！てつだってくれ！"
 	done
 
 BillsHouseG1GottaHelpText:

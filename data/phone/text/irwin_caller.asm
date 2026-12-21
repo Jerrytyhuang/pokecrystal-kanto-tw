@@ -36,8 +36,7 @@ IrwinJasmineReturnedGossipText:
 
 	para "<PLAY_G> ボクが"
 	line "カゼでねたら"
-	cont "おみまいにきてね！"
-	cont "！"
+	cont "おみまいにきてね！！"
 	done
 
 IrwinRocketHideoutGossipText:
@@ -93,8 +92,7 @@ IrwinEliteFourGossipText:
 
 	para "ボクがきみのおかあさん"
 	line "だったらすごく"
-	cont "じまんしちゃうよ！"
-	cont "！"
+	cont "じまんしちゃうよ！！"
 	done
 
 IrwinVermilionCityGossipText:
@@ -121,8 +119,7 @@ IrwinTrainPassGossipText:
 
 	para "でもパスがあれば"
 	line "いつでもすぐもどって"
-	cont "これるね！あんしんだよ"
-	cont "！"
+	cont "これるね！あんしんだよ！"
 
 	para "えっ？そらをとぶで"
 	line "いつでももどれるって？"
@@ -188,8 +185,7 @@ IrwinFogBadgeGossipText:
 	line "ういててゴースト"
 
 	para "だらけでさ！こわくて"
-	line "にげかえっちゃったよ！"
-	cont "……"
+	line "にげかえっちゃったよ！……"
 	done
 
 IrwinMarshBadgeGossipText:
@@ -213,8 +209,7 @@ IrwinGoodMatchText:
 	text "でんわをもらえて"
 	line "とってもうれしいよ！"
 
-	para "ボクもちょうど"
-	line "！"
+	para "ボクもちょうど！"
 
 	para "かけようとしてたんだ"
 	line "きがあうみたいだね！"
@@ -227,8 +222,7 @@ IrwinSoMuchToChatAboutText:
 
 	para "いまどこにいるんだい？"
 
-	para "バッジいくつあつめた？"
-	line "？"
+	para "バッジいくつあつめた？？"
 
 	para "おかねいくらためた？"
 

@@ -358,8 +358,7 @@ FisherEdgarAfterBattleText:
 	text "これで100しょう"
 	line "101ぱいだ。"
 
-	para "しばらくやすむよ。"
-	line "。"
+	para "しばらくやすむよ。。"
 	done
 
 BirdKeeperVance1SeenText:
@@ -368,15 +367,13 @@ BirdKeeperVance1SeenText:
 	done
 
 BirdKeeperVance1BeatenText:
-	text "ふう！やるな！"
-	line "。"
+	text "ふう！やるな！。"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
 	text "フリーザー サンダー "
 	line "ファイヤーが3びきの"
-	cont "でんせつのとりだ。"
-	cont "。"
+	cont "でんせつのとりだ。。"
 
 	para "でもほかにも"
 	line "でんせつのとりポケモン"
@@ -442,8 +439,7 @@ CooltrainermAllenBeatenText:
 
 CooltrainermAllenAfterBattleText:
 	text "わあ バッジいっぱい。"
-	line "さすがにつよいな。"
-	cont "。"
+	line "さすがにつよいな。。"
 
 	para "エンジュジムのマツバは"
 	line "まだしゅぎょうしてる"
@@ -468,12 +464,10 @@ CooltrainerfCybilBeatenText:
 
 CooltrainerfCybilAfterBattleText:
 	text "なんどもたたかって"
-	line "つよくなるんだ。"
-	cont "。"
+	line "つよくなるんだ。。"
 
 	para "おれもいくせんをこえて"
-	line "エリートになったのさ。"
-	cont "。"
+	line "エリートになったのさ。。"
 	done
 
 Route44Sign1Text:

@@ -108,7 +108,7 @@ TrainerSilphCo3FG1BBeatenText:
 
 TrainerSilphCo3FG1BAfterText:
 	text "ふん……"
-	para "ロケットだんにきょうちからすれば"
+	para "ロケットだんにきょうりょくすれば"
 	line "ポケモンのけんきゅうを"
 	cont "させてくれるって"
 	cont "いわれたのさ！"

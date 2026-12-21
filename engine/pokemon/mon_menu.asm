@@ -1232,7 +1232,7 @@ String_MoveType_Top:
 String_MoveType_Bottom:
 	db "タイプ/@"
 String_MoveAtk:
-	db "いちから/@"
+	db "いりょく/@"
 String_MoveNoPower:
 	db "---@"
 

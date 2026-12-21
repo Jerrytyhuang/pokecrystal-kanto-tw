@@ -160,7 +160,7 @@ ErikaExplainTMText:
 
 	para "あたえたダメージの"
 	line "はんぶんをすいとって"
-	cont "ポケモンのからだちからを"
+	cont "ポケモンのたいりょくを"
 	cont "かいふくするわざです。"
 
 	para "よろしければ"

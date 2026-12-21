@@ -1,10 +1,6 @@
-	db "にまいがい@" ; species name
+	db "２まいがい@" ; species name
 	dw 3, 40 ; height (dm), weight (hg)
 
-	db   "からであいてをはさむと"
-	next "じぶんのじゃくてんもさらす"
-	next "ことになるので "
-
-	page "もうにげみちのない"
-	next "さいごのてだんとして"
-	next "しかつかわない。@"
+	db   "カラで はさみこむのは"
+	next "やわらかい なかみを さらけだすので"
+	next "いちか ばちかの しゅだん なのだ@"

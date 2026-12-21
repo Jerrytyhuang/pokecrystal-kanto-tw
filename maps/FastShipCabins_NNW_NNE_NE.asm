@@ -190,8 +190,7 @@ HikerNolandBeatenText:
 
 HikerNolandAfterBattleText:
 	text "カントーにのぼりがい"
-	line "のあるやまはあるかな"
-	cont "？"
+	line "のあるやまはあるかな？"
 	done
 
 SailorStanlySeenText:
@@ -221,8 +220,7 @@ SailorStanlyAfterBattleText:
 
 GentlemanEdwardSeenText:
 	text "しまった たいせつな"
-	line "ものをなくした。"
-	cont "。"
+	line "ものをなくした。。"
 	done
 
 GentlemanEdwardBeatenText:
@@ -241,16 +239,14 @@ BurglarCoreySeenText:
 	done
 
 BurglarCoreyBeatenText:
-	text "ついてない！まけた。"
-	line "！"
+	text "ついてない！まけた。！"
 	done
 
 BurglarCoreyAfterBattleText:
 	text "ここでキレイな"
 	line "コインをひろったんだ"
 
-	para "だれかおとしたのかな"
-	line "……"
+	para "だれかおとしたのかな……"
 	done
 
 FastShipCabins_NNW_NNE_NE_MapEvents:

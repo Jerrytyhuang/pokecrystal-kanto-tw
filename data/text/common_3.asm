@@ -81,8 +81,7 @@ _MobileBattleMustPickThreeMonText::
 
 _MobileBattleMoreInfoText::
 	text "モバイル たいせんの"
-	line "せつめいをききますか？"
-	cont "？"
+	line "せつめいをききますか？？"
 	done
 
 _MobileBattleRulesText::
@@ -90,17 +89,14 @@ _MobileBattleRulesText::
 	line "3びきを えらびます。"
 
 	para "1にちに 10ぷんまで"
-	line "たいせん できます。"
-	cont "。"
+	line "たいせん できます。。"
 
 	para "じかんないにきまらぬとき"
 	line "たおれたかずが すくない"
-	cont "ほうが かち です。"
-	cont "。"
+	cont "ほうが かち です。。"
 
 	para "おなじ かずの ときは"
-	line "へった たいりょくが すくない"
-	cont "。"
+	line "へった たいりょくが すくない。"
 	done
 
 _WouldYouLikeToMobileBattleText::
@@ -256,8 +252,7 @@ _SeerSeeAllText::
 	line "なんでも しってる…"
 
 	para "きみのポケモンのことも"
-	line "もちろんおみとおしだ！"
-	cont "！"
+	line "もちろんおみとおしだ！！"
 	done
 
 _SeerCantTellAThingText::
@@ -289,8 +284,7 @@ _SeerTimeLevelText::
 	text_ram wSeerCaughtLevelString
 	text "！"
 
-	para "どうじゃ？あたりかの？"
-	line "？"
+	para "どうじゃ？あたりかの？？"
 	prompt
 
 _SeerTradeText::
@@ -314,8 +308,7 @@ _SeerTradeText::
 	prompt
 
 _SeerNoLocationText::
-	text "なんと！ おどろいた！"
-	line "！"
+	text "なんと！ おどろいた！！"
 
 	para "りゆうは わからぬが"
 	line "すごい ことじゃ！"
@@ -327,8 +320,7 @@ _SeerNoLocationText::
 	text_ram wSeerCaughtLevelString
 	text "。"
 
-	para "どうじゃ？あたりかの？"
-	line "？"
+	para "どうじゃ？あたりかの？？"
 	prompt
 
 _SeerEggText::
@@ -349,8 +341,7 @@ _SeerMoreCareText::
 	text "そうそう…"
 
 	para "もっと たいせつに"
-	line "そだててやるんじゃぞ。"
-	cont "。"
+	line "そだててやるんじゃぞ。。"
 	done
 
 _SeerMoreConfidentText::
@@ -371,8 +362,7 @@ _SeerMuchStrengthText::
 	para "@"
 	text_ram wSeerNickname
 	text "そだって"
-	line "だいぶつよくなったな。"
-	cont "。"
+	line "だいぶつよくなったな。。"
 	done
 
 _SeerMightyText::
@@ -401,8 +391,7 @@ _SeerImpressedText::
 	line "つよい @"
 	text_ram wSeerNickname
 	text_start
-	cont "ひさしぶり じゃ。"
-	cont "。"
+	cont "ひさしぶり じゃ。。"
 
 	para "だれが みても"
 	line "@"
@@ -658,8 +647,7 @@ _SlotsNotEnoughCoinsText::
 	prompt
 
 _SlotsRanOutOfCoinsText::
-	text "くそっ… コインぎれだ"
-	line "……"
+	text "くそっ… コインぎれだ……"
 	done
 
 _SlotsPlayAgainText::
@@ -680,8 +668,7 @@ _SlotsDarnText::
 _MobileStadiumEntryText::
 	text "エヌ64 ポケモンスタジアム"
 	line "きんぎんの モバイル"
-	cont "スタジアムをよみます。"
-	cont "。"
+	cont "スタジアムをよみます。。"
 
 	para "よみこみますか？"
 	done
@@ -725,8 +712,7 @@ _MobileUseTheseThreeMonText::
 	text_ram wMobileParticipant3Nickname
 	text "。"
 
-	para "この 3びきで いい？"
-	line "？"
+	para "この 3びきで いい？？"
 	done
 
 _MobileOnlyThreeMonMayEnterText::
@@ -767,8 +753,7 @@ _MobileCardFolderIntro3Text::
 _MobileCardFolderIntro4Text::
 	text "カードを まもるため "
 	line "フォルダにパスワードを"
-	cont "つけて ください。"
-	cont "。"
+	cont "つけて ください。。"
 
 	para ""
 	done
@@ -809,8 +794,7 @@ _MobileCardFolderAskDeleteOldText::
 	done
 
 _MobileCardFolderFinishRegisteringCardsText::
-	text "とうろくをおわりますか"
-	line "？"
+	text "とうろくをおわりますか？"
 	done
 
 _PhoneWrongNumberText::
@@ -1034,8 +1018,7 @@ _BuenaNoRoomText::
 	done
 
 _BuenaComeAgainText::
-	text "また おこしください！"
-	line "！"
+	text "また おこしください！！"
 	done
 
 _BTExcuseMeText::

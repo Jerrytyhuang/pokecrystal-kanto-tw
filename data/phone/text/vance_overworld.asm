@@ -25,14 +25,12 @@ VanceAskNumber2Text:
 
 VanceNumberAcceptedText:
 	text "ちょうせん するときは"
-	line "ちゃんと きてくれよ。"
-	cont "！"
+	line "ちゃんと きてくれよ。！"
 	done
 
 VanceNumberDeclinedText:
 	text "とり ポケモン つかい"
-	line "の ともだち あくくない"
-	cont "……"
+	line "の ともだち わるくない……"
 
 	para "もういちど かんがえよ"
 	done

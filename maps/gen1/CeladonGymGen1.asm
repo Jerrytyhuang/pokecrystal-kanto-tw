@@ -189,8 +189,7 @@ TrainerCeladonGymG1PicnickerBeatenText:
 	done
 
 TrainerCeladonGymG1PicnickerAfterText:
-	text "あら のぞきじゃ"
-	line "？"
+	text "あら のぞきじゃ？"
 	cont "よくのぞきがくるの！"
 	done
 
@@ -207,7 +206,7 @@ TrainerCeladonGymG1BeautyBBeatenText:
 TrainerCeladonGymG1BeautyBAfterText:
 	text "このジムは"
 	line "くさポケモンせんもんよ！"
-	para "いけはなにも"
+	para "いけばなにも"
 	line "つかってるのよ！"
 	done
 
@@ -272,8 +271,7 @@ CeladonGymG1ErikaIntroText:
 	cont "いらっしゃいませ。"
 	para "わたくしエリカ "
 	line "タマムシジムのぬしです"
-	para "いけはなをおしえていて"
-	line "。"
+	para "いけばなをおしえていて。"
 	cont "ポケモンもくさタイプ"
 	cont "ばかりですの。"
 	para "あら ごめんなさい"
@@ -308,7 +306,7 @@ CeladonGymG1BadgeInfoText:
 CeladonGymG1TMExplanationText:
 	text "わざマシン21はやつあた"
 	para "なついていないほど"
-	line "いちからがあがりますわ。"
+	line "いりょくがあがりますわ。"
 	done
 
 CeladonGymG1NoRoomText:
@@ -318,7 +316,7 @@ CeladonGymG1NoRoomText:
 
 CeladonGymG1AdviceText:
 	text "ずかんをあつめてるの？"
-	line "かんこころしますわ。"
+	line "かんしんしますわ。"
 	para "わたくしはきれいでない"
 	line "ポケモンはあつめません"
 	done

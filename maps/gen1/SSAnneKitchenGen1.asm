@@ -58,8 +58,7 @@ SSAnneKitchenG1Cook3ScriptText:
 
 SSAnneKitchenG1Cook4ScriptText:
 	text "フンフンーフンフンー"
-	para "まいにちイモのかわむきさ"
-	line "！"
+	para "まいにちイモのかわむきさ！"
 	cont "フンフン……"
 	done
 
@@ -97,7 +96,7 @@ SSAnneKitchenG1EelsText:
 SSAnneKitchenG1BeefText:
 	text "ごくじょうステーキ！"
 	para "だがぎゅうにくのざいこは"
-	line "あしりるかのう？"
+	line "たりるかのう？"
 	done
 SSAnneKitchenGen1_MapEvents:
 	db 0, 0 ; filler

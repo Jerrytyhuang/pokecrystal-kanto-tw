@@ -324,8 +324,7 @@ FisherJonahSeenText:
 	text "うみのうえなのに"
 	line "つりができない！"
 
-	para "つまらん！しょうぶだ"
-	line "！"
+	para "つまらん！しょうぶだ！"
 	done
 
 FisherJonahBeatenText:

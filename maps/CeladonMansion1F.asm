@@ -50,7 +50,7 @@ CeladonMansionManagerText:
 	line "さみしくないのよ。"
 
 	para "ニャースなんて"
-	line "おきんをひろってくるわ。"
+	line "おかねをひろってくるわ。"
 	done
 
 CeladonMansion1FMeowthText:

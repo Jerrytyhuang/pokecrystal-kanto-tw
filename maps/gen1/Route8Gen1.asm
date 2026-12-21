@@ -80,7 +80,7 @@ TrainerRoute8G1GamblerASeenText:
 
 TrainerRoute8G1GamblerABeatenText:
 	text "くそっ！"
-	line "めがあしりない！"
+	line "めがたりない！"
 	done
 
 TrainerRoute8G1GamblerAAfterText:
@@ -131,8 +131,7 @@ TrainerRoute8G1SuperNerdCBeatenText:
 
 TrainerRoute8G1SuperNerdCAfterText:
 	text "ヤマブキのゲートで"
-	line "あしとめされてるのよ。"
-	cont "。"
+	line "あしどめされてるのよ。。"
 	done
 
 TrainerRoute8G1LassBSeenText:

@@ -209,7 +209,7 @@ Route22Era1Rival2WinText:
 Route22Era1Rival2LossText:
 	text "<RIVAL>:ハハハッ！"
 	line "<PLAYER>！"
-	cont "それがぜんちからかよ？"
+	cont "それがぜんりょくかよ？"
 	cont "まだまだだな！"
 	para "もっときたえてこいよ！"
 	line "まけいぬめ！"
@@ -221,7 +221,7 @@ Route22Era1Rival2AfterText:
 	cont "いくじゅんびはばっちりだ"
 	para "<PLAYER> "
 	line "おまえはまだ"
-	cont "しゅぎょうがあしりないぜ！"
+	cont "しゅぎょうがたりないぜ！"
 	para "まあじぶんで"
 	line "わかってるよな！"
 	cont "おれはさきにいくぜ！"

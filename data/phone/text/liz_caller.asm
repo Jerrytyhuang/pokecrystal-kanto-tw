@@ -39,8 +39,7 @@ LizLostAMonText:
 	done
 
 LizBattleRematchText:
-	text "やあ！ いま ひま？"
-	line "？"
+	text "やあ！ いま ひま？？"
 
 	para "わたし ひまなの。"
 	line "よかったら しょうぶ"
@@ -77,8 +76,7 @@ LizRuinsOfAlphGossipText:
 	line "ラジオを きいてたら "
 
 	para "へん な でんぱが"
-	line "はいってきた のよ！"
-	cont "。"
+	line "はいってきた のよ！。"
 
 	para "あれ なんだったの？"
 	line "こわかった わぁ！"
@@ -88,15 +86,13 @@ LizFalknerGossipText:
 	text "きいて きいて！"
 
 	para "キキョウジムの ハヤト"
-	line "かっこいい よね？"
-	cont "？"
+	line "かっこいい よね？？"
 
 	para "でも しゅぎょうちゅうの"
 	line "おとうさんは もっと"
 	cont "かっこいい んだって。"
 
-	para "あって みたいなあ。"
-	line "！"
+	para "あって みたいなあ。！"
 	done
 
 LizEarlGossipText:
@@ -121,8 +117,7 @@ LizSurfPikachuGossipText:
 	line "ピカチュウが ないの。"
 
 	para "ともだちも もってない"
-	line "めずらしい みたい。"
-	cont "！"
+	line "めずらしい みたい。！"
 
 	para "てに いれたら"
 	line "みんなに じまんするの"
@@ -131,8 +126,7 @@ LizSurfPikachuGossipText:
 LizMooMooMilkGossipText:
 	text "きいて きいて！"
 
-	para "モーモーミルクって"
-	line "？"
+	para "モーモーミルクって？"
 
 	para "モーモーぼくじょうで"
 	line "かえる んだって。"
@@ -147,8 +141,7 @@ LizSalonGossipText:
 	text "きいて きいて！"
 
 	para "コガネに きょうだいの"
-	line "びようしつが あるの。"
-	cont "。"
+	line "びようしつが あるの。。"
 
 	para "おにいちゃんは うまい"
 	line "けど おとうとは…"
@@ -157,8 +150,7 @@ LizSalonGossipText:
 	line "のほうが うまいのよ。"
 
 	para "いつも どちらにするか"
-	line "まよっちゃう のよね。"
-	cont "……"
+	line "まよっちゃう のよね。……"
 	done
 
 LizWhitneyGossipText:
@@ -182,8 +174,7 @@ LizBugCatchingContestGossipText:
 	line "むしとりたいかいは？"
 
 	para "いちど でたけど"
-	line "キャタピーだけだった"
-	cont "。"
+	line "キャタピーだけだった。"
 
 	para "でもね きいてよ！"
 
@@ -210,11 +201,9 @@ LizBeautifulTrainerGossipText:
 LizForgotGossipText:
 	text "きいて きいて！"
 
-	para "えーっと… あれ？"
-	line "！"
+	para "えーっと… あれ？！"
 
-	para "わすれ ちゃったわ。"
-	line "！"
+	para "わすれ ちゃったわ。！"
 	done
 
 LizFawningOverMonText:
@@ -249,8 +238,7 @@ LizFawningOverMonText:
 	done
 
 LizReminderText:
-	text "いま ひまなのよ。"
-	line "！"
+	text "いま ひまなのよ。！"
 
 	para "すぐ しょうぶしよう！"
 

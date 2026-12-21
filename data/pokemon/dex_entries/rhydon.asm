@@ -1,10 +1,6 @@
-	db "ドリル@" ; species name
+	db "ドりル@" ; species name
 	dw 19, 1200 ; height (dm), weight (hg)
 
-	db   "ドリルのような"
-	next "かたいツノをかるく"
-	next "かいてんさせるだけで "
-
-	page "ダイヤモンドのげんせき"
-	next "ですらかんたんに"
-	next "くだいてしまう。@"
+	db   "ドりルになる ツノを かるくまわせば"
+	next "ダイヤモンドの げんせき だって"
+	next "かんたんに こなごなに できるのだ@"

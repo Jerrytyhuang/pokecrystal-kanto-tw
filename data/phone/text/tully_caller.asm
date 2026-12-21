@@ -20,8 +20,7 @@ TullyDefeatedMonText:
 	line "これくらいあった。"
 
 	para "まあでんわじゃ"
-	line "みえないけどな。"
-	cont "……"
+	line "みえないけどな。……"
 	done
 
 TullyLostAMonText:
@@ -35,13 +34,11 @@ TullyLostAMonText:
 	line "これくらいあった。"
 
 	para "まあでんわじゃ"
-	line "みえないけどな。"
-	cont "……"
+	line "みえないけどな。……"
 	done
 
 TullyBattleRematchText:
-	text "ひとしょうぶしようぜ。"
-	line "！"
+	text "ひとしょうぶしようぜ。！"
 
 	para "@"
 	text_ram wStringBuffer5
@@ -57,7 +54,7 @@ TullyHangUpText:
 	done
 
 TullyFoundItemText:
-	text "みずへんでいいものを"
+	text "みずべでいいものを"
 	line "みつけたぜ。"
 
 	para "やくそくどおり"

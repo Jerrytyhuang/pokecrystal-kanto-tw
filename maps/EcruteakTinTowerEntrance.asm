@@ -177,8 +177,7 @@ EcruteakTinTowerEntranceSageText_NoClearBell:
 	line "とおすことができない。"
 	cont "もどってくれ。"
 
-	para "……こころをしずめるもの…"
-	line "…"
+	para "……こころをしずめるもの……"
 
 	para "さんけんじゃさまのことばは"
 	line "いつもおくぶかい……"

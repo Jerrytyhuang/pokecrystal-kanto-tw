@@ -101,8 +101,7 @@ TrainerRoute9G1CamperBeatenText:
 	done
 
 TrainerRoute9G1CamperAfterText:
-	text "イワヤマトンネルいく？"
-	line "？"
+	text "イワヤマトンネルいく？？"
 	done
 
 TrainerRoute9G1PicnickerBSeenText:
@@ -122,8 +121,7 @@ TrainerRoute9G1PicnickerBAfterText:
 
 TrainerRoute9G1HikerASeenText:
 	text "ワハハハ！"
-	line "ちょうどヒマだったんだ"
-	cont "！"
+	line "ちょうどヒマだったんだ！"
 	done
 
 TrainerRoute9G1HikerABeatenText:
@@ -140,8 +138,7 @@ TrainerRoute9G1HikerAAfterText:
 
 TrainerRoute9G1HikerBSeenText:
 	text "ハハハ！"
-	line "タフな ボウズだな！"
-	cont "！"
+	line "タフな ボウズだな！！"
 	done
 
 TrainerRoute9G1HikerBBeatenText:
@@ -156,8 +153,7 @@ TrainerRoute9G1HikerBAfterText:
 
 TrainerRoute9G1BugCatcherASeenText:
 	text "まいにち はやおきして"
-	line "サナギからそだてたんだ！"
-	cont "！"
+	line "サナギからそだてたんだ！！"
 	done
 
 TrainerRoute9G1BugCatcherABeatenText:
@@ -168,8 +164,7 @@ TrainerRoute9G1BugCatcherABeatenText:
 
 TrainerRoute9G1BugCatcherAAfterText:
 	text "つよくなるにはむしだけ"
-	line "あつめてちゃだめだな！"
-	cont "……"
+	line "あつめてちゃだめだな！……"
 	done
 
 TrainerRoute9G1HikerCSeenText:
@@ -200,8 +195,7 @@ TrainerRoute9G1BugCatcherBBeatenText:
 
 TrainerRoute9G1BugCatcherBAfterText:
 	text "むしポケモン きらい？"
-	line "それはだいもんだいだ！"
-	cont "！"
+	line "それはだいもんだいだ！！"
 	done
 
 Route9G1SignText:

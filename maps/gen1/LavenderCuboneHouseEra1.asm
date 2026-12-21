@@ -19,15 +19,14 @@ LavenderCuboneHouseG1GirlScript:
 	jumptextfaceplayer LavenderCuboneHouseG1GirlScriptText
 
 LavenderCuboneHouseG1CuboneText:
-	text "カラカラ「グフーッ」"
-	line "！"
+	text "カラカラ「グフーッ」！"
 	done
 
 LavenderCuboneHouseG1GirlScriptText:
 	text "ひどいロケットだんめ！"
 	line "だいきらいだわ！"
 	para "かわいそうな"
-	line "カラカラのおははさんが"
+	line "カラカラのおかあさんが"
 	para "ロケットだんからにげて"
 	line "ころされたのよ！"
 	done

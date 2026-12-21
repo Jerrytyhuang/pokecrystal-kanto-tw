@@ -49,16 +49,14 @@ VermilionOldRodG1AskText:
 
 VermilionOldRodG1TakeText:
 	text "よし！ きにいったぞ！"
-	para "これで つるがよい！"
-	line "！"
+	para "これで つるがよい！！"
 	done
 
 VermilionOldRodG1WayOfLifeText:
 	text "つりとは"
 	line "いきかただ！"
 	para "うみから かわへ"
-	line "おおものをつってこい！"
-	cont "！"
+	line "おおものをつってこい！！"
 	done
 
 VermilionOldRodG1NoText:

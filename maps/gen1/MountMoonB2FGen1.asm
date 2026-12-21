@@ -225,8 +225,7 @@ MtMoonB2FBothMineText:
 	done
 
 MtMoonB2FShareText:
-	text "わかった！わけてやる"
-	line "！"
+	text "わかった！わけてやる！"
 	done
 
 MtMoonB2FEachTakeOneText:
@@ -236,8 +235,7 @@ MtMoonB2FEachTakeOneText:
 
 MtMoonB2FLabText:
 	text "とおくのグレンタウンに"
-	line "ポケモンけんきゅうじょがある"
-	cont "。"
+	line "ポケモンけんきゅうじょがある。"
 	para "そこでかせきをふくげんする"
 	line "けんきゅうをしてるんだ。"
 	done

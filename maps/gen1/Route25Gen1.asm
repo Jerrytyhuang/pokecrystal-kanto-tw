@@ -106,8 +106,7 @@ TrainerRoute25G1CooltrainerMAfterText:
 	done
 
 TrainerRoute25G1Lass1SeenText:
-	text "あたしの カレシは"
-	line "！"
+	text "あたしの カレシは！"
 	done
 
 TrainerRoute25G1Lass1BeatenText:
@@ -130,14 +129,12 @@ TrainerRoute25G1Youngster3BeatenText:
 
 TrainerRoute25G1Youngster3AfterText:
 	text "こんらんや ねむりなら"
-	line "ポケモンをいれかえろ！"
-	cont "！"
+	line "ポケモンをいれかえろ！！"
 	done
 
 TrainerRoute25G1Lass2SeenText:
 	text "ともだちが かわいい"
-	line "ポケモンをもってるの。"
-	cont "！"
+	line "ポケモンをもってるの。！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
@@ -146,14 +143,12 @@ TrainerRoute25G1Lass2BeatenText:
 
 TrainerRoute25G1Lass2AfterText:
 	text "おつきみやま から？"
-	line "ピッピわけてくれない？"
-	cont "？"
+	line "ピッピわけてくれない？？"
 	done
 
 TrainerRoute25G1Hiker1SeenText:
 	text "おつきみやま から"
-	line "おりたばかりでもへいき！"
-	cont "！"
+	line "おりたばかりでもへいき！！"
 	done
 
 TrainerRoute25G1Hiker1BeatenText:

@@ -28,10 +28,10 @@ OlivineMartCooltrainerFText:
 
 OlivineMartLassText:
 	text "このバタフリーは"
-	line "うみがいのかれしからもらっ"
+	line "かいがいのかれしからもらっ"
 
 	para "たの。"
-	line "てかみももってたのよ。"
+	line "てがみももってたのよ。"
 
 	para "なんてかいてあったか"
 	line "しりたい？"

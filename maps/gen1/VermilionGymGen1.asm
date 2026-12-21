@@ -244,8 +244,7 @@ TrainerGentlemanVermilionGymG1BeatenText:
 
 TrainerGentlemanVermilionGymG1AfterText:
 	text "ドアがあかないって？"
-	para "マチスはようこころぶかいから"
-	line "！"
+	para "マチスはようじんぶかいから！"
 	done
 
 TrainerGuitaristVermilionGymG1SeenText:
@@ -283,30 +282,26 @@ TrainerSailorVermilionGymG1AfterText:
 	done
 
 VermilionGymG1TrashText:
-	text "ちがう！ゴミだけだ。"
-	line "！"
+	text "ちがう！ゴミだけだ。！"
 	done
 
 VermilionGymG1Lock1Text:
 	text "あっ！ゴミバコのしたに"
 	line "スイッチがある！"
 	para "おしてみよう！"
-	para "１つめのロックがあいた"
-	line "！"
+	para "１つめのロックがあいた！"
 	done
 
 VermilionGymG1Lock2Text:
 	text "ゴミバコのしたに"
 	line "もう１つスイッチがある"
 	para "おしてみよう！"
-	para "２つめのロックがあいた"
-	line "！"
+	para "２つめのロックがあいた！"
 	para "とびらがひらいた！"
 	done
 
 VermilionGymG1FailText:
-	text "ちがう！ゴミだけだ。"
-	line "！"
+	text "ちがう！ゴミだけだ。！"
 	para "あれ？でんしロックが"
 	line "またかかってしまった！"
 	done
@@ -319,10 +314,8 @@ VermilionGymG1SurgeIntroText:
 	para "はっはっは！その"
 	line "ちっぽけなちからで"
 	cont "よくいどんできたな！"
-	para "ポケモンしょうぶは"
-	line "！"
-	cont "せんそうだ！みせてやる"
-	cont "！"
+	para "ポケモンしょうぶは！"
+	cont "せんそうだ！みせてやる！"
 	para "しびれてこうさんしろ！"
 	done
 
@@ -341,8 +334,7 @@ VermilionGymG1ReceivedBadgeText:
 
 VermilionGymG1BadgeInfoText:
 	text "オレンジバッジがあると"
-	line "すばやさがあがるぞ！"
-	cont "！"
+	line "すばやさがあがるぞ！！"
 	para "さらにいつでも"
 	line "そらをとぶが"
 	cont "つかえるようになるぞ！"
@@ -360,8 +352,7 @@ VermilionGymG1TMExplanationText:
 
 VermilionGymG1NoRoomText:
 	text "おいぼうず "
-	line "どうぐをせいりしてこい"
-	cont "！"
+	line "どうぐをせいりしてこい！"
 	done
 
 VermilionGymG1RematchAskText:
@@ -399,7 +390,7 @@ VermilionGymG1GuideText:
 	para "とりやみずタイプは"
 	line "あぶないぞ！"
 	cont "まひにもきをつけろ！"
-	para "マチスはようこころぶかい！"
+	para "マチスはようじんぶかい！"
 	para "しかけをといて"
 	line "あいにいけよ！"
 	done

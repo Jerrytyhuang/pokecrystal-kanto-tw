@@ -92,7 +92,7 @@ TrainerSilphCo10FG1BBeatenText:
 	done
 
 TrainerSilphCo10FG1BAfterText:
-	text "おれをたおしてまんあしか？"
+	text "おれをたおしてまんぞくか？"
 	line "さっさといえに"
 	cont "かえりやがれ！"
 	done

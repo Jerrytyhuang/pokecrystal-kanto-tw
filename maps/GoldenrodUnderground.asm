@@ -419,8 +419,7 @@ GoldenrodUndergroundHiddenAntidote:
 	hiddenitem ANTIDOTE, EVENT_GOLDENROD_UNDERGROUND_HIDDEN_ANTIDOTE
 
 SupernerdEricSeenText:
-	text "ゲームコーナーから"
-	line "……"
+	text "ゲームコーナーから……"
 	para "おいだされちまった。"
 	line "ポケモンでイカサマ…"
 	done
@@ -438,8 +437,7 @@ SupernerdTeruSeenText:
 	text "しょうぶでタイプあいしょうを"
 	line "かんがえてるかい？"
 	para "あいしょうがわかれば"
-	line "たたかいやすくなるよ！"
-	cont "。"
+	line "たたかいやすくなるよ！。"
 	done
 
 SupernerdTeruBeatenText:
@@ -453,8 +451,7 @@ SupernerdTeruAfterBattleText:
 	done
 
 PokemaniacIssacSeenText:
-	text "さんぱつしたばかりの"
-	line "！"
+	text "さんぱつしたばかりの！"
 	para "ポケモンがどれだけ"
 	line "つよいかみせてやる！"
 	done
@@ -465,8 +462,7 @@ PokemaniacIssacBeatenText:
 
 PokemaniacIssacAfterBattleText:
 	text "ポケモンをさんぱつして"
-	line "あげるとすごく"
-	cont "。"
+	line "あげるとすごく。"
 	done
 
 PokemaniacDonaldSeenText:
@@ -483,7 +479,7 @@ PokemaniacDonaldBeatenText:
 PokemaniacDonaldAfterBattleText:
 	text "ずかんをあつめてるのか？"
 	line "いいじょうほうをやろう。"
-	para "33ばんどうろのとうやまおとこ"
+	para "33ばんどうろのやまおとこ"
 	line "アンソニーはいいやつ"
 	cont "めずらしいポケモンをみたら"
 	cont "でんわでおしえてくれる。"
@@ -532,7 +528,7 @@ GoldenrodUndergroundOlderHaircutBrotherThatsAShameText:
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherYoullNeedMoreMoneyText:
-	text "おきんがあしりないよ。"
+	text "おかねがたりないよ。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
@@ -542,8 +538,7 @@ GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "ポケモンサロンへ"
-	line "！"
+	text "ポケモンサロンへ！"
 	para "さんぱつきょうだいのうち"
 	line "りょうきんがやすいほうの"
 	cont "おとうとのほうだよ。"
@@ -572,8 +567,8 @@ GoldenrodUndergroundYoungerHaircutBrotherHowDisappointingText:
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
-	text "おきんがすこし"
-	line "あしりないみたいだね。"
+	text "おかねがすこし"
+	line "たりないみたいだね。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:

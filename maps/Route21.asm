@@ -61,7 +61,7 @@ SwimmerfNikkiSeenText:
 	done
 
 SwimmerfNikkiBeatenText:
-	text "ひやけがこころはいよ…"
+	text "ひやけがしんぱいよ…"
 	done
 
 SwimmerfNikkiAfterBattleText:

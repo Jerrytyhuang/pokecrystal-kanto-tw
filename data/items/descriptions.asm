@@ -260,537 +260,498 @@ ItemDescriptions:
 	assert_table_length $ff
 
 MasterBallDesc:
-	db   "さいこうせいのうのボール。"
-	next "かならずつかまえられる。@"
+	db   "ポケモンを かならず つかまえられる"
+	next "さいこうの ボール@"
 
 UltraBallDesc:
-	db   "ポケモンがつかまえ"
-	next "やすいこうせいのうなたま。@"
+	db   "たかい かくりつで ポケモンを"
+	next "つかまえることが できる ボール@"
 
 BrightpowderDesc:
-	db   "あいてのめいちゅうを"
-	next "さげる。「もたせる」@"
+	db   "もたせると ひかりで まどわし"
+	next "あいての めいちゅうりつを さげる@"
 
 GreatBallDesc:
-	db   "そこそこつかまえ"
-	next "やすいボール。@"
+	db   "ポケモンを つかまえるための どうぐ"
+	next "モンスターボールより こうせいのう@"
 
 PokeBallDesc:
-	db   "ポケモンをつかまえる"
-	next "ためのボール。@"
+	db   "ポケモンを つかまえるための どうぐ@"
 
 TeruSama1Desc:
 	db   "?@"
 
 BicycleDesc:
-	db   "おりたたみじてんしゃ。"
-	next "はやくいどうできる。@"
+	db   "２ばいの はやさで いどうできる"
+	next "おりたたみしき じてんしゃ@"
 
 MoonStoneDesc:
-	db   "とくていのポケモンを"
-	next "しんかさせる。@"
+	db   "とくていのポケモンを しんかさせる@"
 
 AntidoteDesc:
-	db   "どくじょうたいのポケモンを"
-	next "なおす。@"
+	db   "どく じょうたいを かいふくする@"
 
 BurnHealDesc:
-	db   "やけどじょうたいのポケモン"
-	next "をなおす。@"
+	db   "やけど じょうたいを かいふくする@"
 
 IceHealDesc:
-	db   "こおりじょうたいのポケモンを"
-	next "なおす。@"
+	db   "こおり じょうたいを かいふくする@"
 
 AwakeningDesc:
-	db   "ねむっているポケモン"
-	next "をおこす。@"
+	db   "ねむり じょうたいを かいふくする@"
 
 ParlyzHealDesc:
-	db   "まひじょうたいのポケモン"
-	next "をなおす。@"
+	db   "まひ じょうたいを かいふくする@"
 
 FullRestoreDesc:
-	db   "たいりょくとじょうたいいじょうを"
-	next "ぜんかいふくする。@"
+	db   "すべての じょうたい いじょうと"
+	next "たいりょくを ぜんかいふくする@"
 
 MaxPotionDesc:
-	db   "ポケモンのたいりょくを"
-	next "ぜんかいふくする。@"
+	db   "たいりょくを ぜんかいふくする@"
 
 HyperPotionDesc:
-	db   "ポケモンのたいりょくを"
-	next "200 かいふくする。@"
+	db   "たいりょくを ２００ かいふくする@"
 
 SuperPotionDesc:
-	db   "ポケモンのたいりょくを"
-	next "50 かいふくする。@"
+	db   "たいりょくを ５０ かいふくする@"
 
 PotionDesc:
-	db   "ポケモンのたいりょくを"
-	next "20 かいふくする。@"
+	db   "たいりょくを ２０ かいふくする@"
 
 EscapeRopeDesc:
-	db   "どうくつなどから"
-	next "ぬけだせる。@"
+	db   "どうくつなどから ぬけだせる@"
 
 RepelDesc:
-	db   "100ほのあいだ"
-	next "よわいてきがでない。@"
+	db   "１００ぽのあいだ よわいポケモンと"
+	next "そうぐう しなくなる@"
 
 MaxElixerDesc:
-	db   "ポケモン1ひきのピーピー"
-	next "をすべてかいふくする。@"
+	db   "ポケモン１ぴきの すべての わざの"
+	next "ポイントを ぜんかいふく させる@"
 
 FireStoneDesc:
-	db   "とくていのポケモンを"
-	next "しんかさせる。@"
+	db   "とくていのポケモンを しんかさせる@"
 
 ThunderStoneDesc:
-	db   "とくていのポケモンを"
-	next "しんかさせる。@"
+	db   "とくていのポケモンを しんかさせる@"
 
 WaterStoneDesc:
-	db   "とくていのポケモンを"
-	next "しんかさせる。@"
+	db   "とくていのポケモンを しんかさせる@"
 
 OaksParcelDesc:
-	db   "オーキドはかせのにもつ。"
-	next "けんきゅうじょへとどけよう。"
-	next "@"
+	db   "オーキドはかせに とどける"
+	next "たいせつな おとどけもの。@"
 
 TeruSama2Desc:
 	db   "?@"
 
 HPUpDesc:
-	db   "ポケモン1ひきの"
-	next "たいりょくをたかめる。@"
+	db   "たいりょくの きそポイントを あげる@"
 
 ProteinDesc:
-	db   "ポケモン1ひきの"
-	next "こうげきをたかめる。@"
+	db   "こうげきの きそポイントを あげる@"
 
 IronDesc:
-	db   "ポケモン1ひきの"
-	next "ぼうぎょをたかめる。@"
+	db   "ぼうぎょの きそポイントを あげる@"
 
 CarbosDesc:
-	db   "ポケモン1ひきの"
-	next "すばやさをたかめる。@"
+	db   "すばやさの きそポイントを あげる@"
 
 LuckyPunchDesc:
-	db   "ラッキーのきゅうしょりつを"
-	next "たかめる。@"
+	db   "ラッキーに もたせると"
+	next "きゅうしょに あたりやすくなる@"
 
 CalciumDesc:
-	db   "ポケモン1ひきの"
-	next "とっこうをたかめる。@"
+	db   "とくしゅこうげき とくしゅぼうぎょの"
+	next "きそポイントを あげる@"
 
 RareCandyDesc:
-	db   "ポケモンのレベルを"
-	next "1つあげる。@"
+	db   "ポケモンの レべルを １ あげる@"
 
 XAccuracyDesc:
-	db   "めいちゅうりつをあげる。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "わざが あたりやすくなる@"
 
 LeafStoneDesc:
-	db   "とくていのポケモンを"
-	next "しんかさせる。@"
+	db   "とくていのポケモンを しんかさせる@"
 
 MetalPowderDesc:
-	db   "メタモンのぼうぎょアップ。"
-	next "「もたせる」@"
+	db   "メタモンに もたせると"
+	next "ぼうぎょりょくが あがる@"
 
 NuggetDesc:
-	db   "じゅんきんせい。おみせで"
-	next "たかくうれる。@"
+	db   "じゅんきん せい"
+	next "たかく うれる@"
 
 PokeDollDesc:
-	db   "やせいポケモンから"
-	next "にげられる。@"
+	db   "そうぐうした やせいのポケモンから"
+	next "かならず にげられる@"
 
 FullHealDesc:
-	db   "すべてのじょうたいいじょうを"
-	next "なおす。@"
+	db   "すべての じょうたい いじょうを"
+	next "かいふくする@"
 
 ReviveDesc:
-	db   "ひんしのたいりょくをはんぶん"
-	next "かいふくする。@"
+	db   "たいりょく はんぶんの じょうたいで"
+	next "ひんしじょうたいから かいふくする@"
 
 MaxReviveDesc:
-	db   "ひんしのたいりょくをぜんかいふく"
-	next "する。@"
+	db   "たいりょく ぜんかいの じょうたいで"
+	next "ひんしじょうたいから かいふくする@"
 
 GuardSpecDesc:
-	db   "のうりょくていかをふせぐ。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "のうりょくを さげられなくする@"
 
 SuperRepelDesc:
-	db   "200ほのあいだ"
-	next "よわいてきがでない。@"
+	db   "２００ぽのあいだ よわい ポケモンと"
+	next "そうぐう しなくなる@"
 
 MaxRepelDesc:
-	db   "250ほのあいだ"
-	next "よわいてきがでない。@"
+	db   "２５０ぽのあいだ よわい ポケモンと"
+	next "そうぐう しなくなる@"
 
 DireHitDesc:
-	db   "きゅうしょにあたりやすい。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "きゅうしょに あたりやすくなる@"
 
 TeruSama3Desc:
 	db   "?@"
 
 FreshWaterDesc:
-	db   "ポケモンのたいりょくを"
-	next "50 かいふくする。@"
+	db   "シロガネやまで とれた"
+	next "たいりょくを ５０かいふくする@"
 
 SodaPopDesc:
-	db   "ポケモンのたいりょくを"
-	next "60 かいふくする。@"
+	db   "ジュワーっと そうかい"
+	next "たいりょくを ６０かいふくする@"
 
 LemonadeDesc:
-	db   "ポケモンのたいりょくを"
-	next "80 かいふくする。@"
+	db   "とっても あまーい"
+	next "たいりょくを ８０かいふくする@"
 
 XAttackDesc:
-	db   "こうげきをあげる。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "こうげきりょくが あがる@"
 
 TeruSama4Desc:
 	db   "?@"
 
 XDefendDesc:
-	db   "ぼうぎょをあげる。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "ぼうぎょりょくが あがる@"
 
 XSpeedDesc:
-	db   "すばやさをあげる。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "すばやさが あがる@"
 
 XSpecialDesc:
-	db   "とっこうをあげる。"
-	next "「せんとうちゅうのみ」@"
+	db   "しようした せんとうちゅうだけ"
+	next "とくしゅこうげきりょくが あがる@"
 
 CoinCaseDesc:
-	db   "コインを9999まい"
-	next "までいれられる。@"
+	db   "てにいれた コインを"
+	next "９９９９まいまで もつことが できる@"
 
 ItemfinderDesc:
-	db   "ちかくのかくれた"
-	next "どうぐをさがす。@"
+	db   "みえない どうぐに はんのうして"
+	next "おとで おしえて くれる@"
 
 TeruSama5Desc:
 	db   "?@"
 
 ExpShareDesc:
-	db   "けいけんちをわける。"
-	next "「もたせる」@"
+	db   "もっているだけで けいけんちを"
+	next "わけて もらえる@"
 
 OldRodDesc:
-	db   "みずへんでポケモンを"
-	next "つれる。@"
+	db   "みずべで つかうと"
+	next "ポケモンが つれる@"
 
 GoodRodDesc:
-	db   "ポケモンをつる"
-	next "いいつりざお。@"
+	db   "ポケモンを つるための どうぐ"
+	next "すこし いい つりざお@"
 
 SilverLeafDesc:
-	db   "ふしぎな"
-	next "ぎんいろのはっぱ。@"
+	db   "ぎんいろの ふしぎな はっぱ@"
 
 SuperRodDesc:
-	db   "ポケモンをつる"
-	next "さいこうのつりざお。@"
+	db   "ポケモンを つるための どうぐ"
+	next "さいこうの つりざおとして ゆうめい@"
 
 PPUpDesc:
-	db   "わざ1つのさいだいピーピー"
-	next "をふやす。@"
+	db   "わざポイントの さいだいちが あがる@"
 
 EtherDesc:
-	db   "わざ1つのピーピーを"
-	next "ピーピー10。@"
+	db   "１つの わざの わざポイントを"
+	next "１０かいふくする@"
 
 MaxEtherDesc:
-	db   "わざ1つのピーピーを"
-	next "ぜんかいふくする。@"
+	db   "１つの わざの わざポイントを"
+	next "ぜんかいふくする@"
 
 ElixerDesc:
-	db   "ぜんわざのピーピーを"
-	next "ピーピー10。@"
+	db   "すべての わざの わざポイントを"
+	next "１０かいふくする@"
 
 RedScaleDesc:
-	db   "あかいギャラドスの"
-	next "ウロコ。@"
+	db   "いかりのみずうみに あらわれた"
+	next "あかい ギャラドスの ウロコ@"
 
 SecretPotionDesc:
-	db   "どんなポケモンも"
-	next "かんぜんになおす。@"
+	db   "どんな ポケモンも げんきになる@"
 
 SSTicketDesc:
-	db   "サントアンヌごうの"
-	next "のりふねチケット。@"
+	db   "こうそくせん アクアごうに"
+	next "のるための もの@"
 
 MysteryEggDesc:
-	db   "ポケモンじいさんの"
-	next "あずかったタマゴ。@"
+	db   "ポケモンじいさんからの あずかりもの"
+	next "なんの タマゴか わからない@"
 
 ClearBellDesc:
-	db   "やさしいおといろが"
-	next "ひびくすず。@"
+	db   "こころの やすまる おとがする@"
 
 SilverWingDesc:
-	db   "ふしぎな"
-	next "ぎんいろのはね。@"
+	db   "ぎんいろに かがやく ふしぎな はね@"
 
 MoomooMilkDesc:
-	db   "ポケモンのたいりょくを"
-	next "100 かいふくする。@"
+	db   "えいよう まんてん"
+	next "たいりょくを １００かいふくする@"
 
 QuickClawDesc:
-	db   "たまにせんせいする。"
-	next "「もたせる」@"
+	db   "もたせると たまに"
+	next "せんせいこうげきが できる@"
 
 PsnCureBerryDesc:
-	db   "じぶんでどくをなおす。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "どく じょうたいを かいふくする@"
 
 GoldLeafDesc:
-	db   "ふしぎな"
-	next "きんいろのはっぱ。@"
+	db   "きんいろの ふしぎな はっぱ@"
 
 SoftSandDesc:
-	db   "じめんわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると じめんタイプの"
+	next "わざのいりょくが あがる@"
 
 SharpBeakDesc:
-	db   "ひこうわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると ひこうタイプの"
+	next "わざのいりょくが あがる@"
 
 PrzCureBerryDesc:
-	db   "じぶんでまひをなおす。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "まひ じょうたいを かいふくする@"
 
 BurntBerryDesc:
-	db   "じぶんでこおりをなおす。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "こおり じょうたいを かいふくする@"
 
 IceBerryDesc:
-	db   "じぶんでやけどをなおす。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "やけど じょうたいを かいふくする@"
 
 PoisonBarbDesc:
-	db   "どくわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると どくタイプの"
+	next "わざのいりょくが あがる@"
 
 KingsRockDesc:
-	db   "たまにあいてをひるます。"
-	next "「もたせる」@"
+	db   "もたせると たまに"
+	next "たいせんポケモンが ひるむ@"
 
 BitterBerryDesc:
-	db   "じぶんでこんらんをなおす。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "こんらん じょうたいを かいふくする@"
 
 MintBerryDesc:
-	db   "じぶんでねむりからさめ"
-	next "る。「もたせる」@"
+	db   "もたせると じぶんで"
+	next "ねむり じょうたいを かいふくする@"
 
 RedApricornDesc:
-	db   "あかい"
-	next "ぼんぐりのじつ。@"
+	db   "あかい ぼんぐり@"
 
 TinyMushroomDesc:
-	db   "ふつうのキノコ。"
-	next "やすくうれる。@"
+	db   "ふつうの キノコ"
+	next "やすく うれる@"
 
 BigMushroomDesc:
-	db   "めずらしいキノコ。"
-	next "たかくうれる。@"
+	db   "めずらしい キノコ"
+	next "たかく うれる@"
 
 SilverPowderDesc:
-	db   "むしわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると むしタイプの"
+	next "わざのいりょくが あがる@"
 
 BluApricornDesc:
-	db   "あおい"
-	next "ぼんぐりのじつ。@"
+	db   "あおい ぼんぐり@"
 
 TeruSama6Desc:
 	db   "?@"
 
 AmuletCoinDesc:
-	db   "しょうきんが2ばいになる。"
-	next "「もたせる」@"
+	db   "もたせた ポケモンを たたかいに"
+	next "だすと もらえる おかねが ２ばい@"
 
 YlwApricornDesc:
-	db   "きいろい"
-	next "ぼんぐりのじつ。@"
+	db   "きいろの ぼんぐり@"
 
 GrnApricornDesc:
-	db   "みどりの"
-	next "ぼんぐりのじつ。@"
+	db   "みどりの ぼんぐり@"
 
 CleanseTagDesc:
-	db   "やせいポケモンと"
-	next "であいにくくなる。@"
+	db   "もたせると やせいポケモンに"
+	next "そうぐう しにくく なる@"
 
 MysticWaterDesc:
-	db   "みずわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると みずタイプの"
+	next "わざのいりょくが あがる@"
 
 TwistedSpoonDesc:
-	db   "ちょうのうちからわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると エスパータイプの"
+	next "わざのいりょくが あがる@"
 
 WhtApricornDesc:
-	db   "しろい"
-	next "ぼんぐりのじつ。@"
+	db   "しろい ぼんぐり@"
 
 BlackbeltDesc:
-	db   "かくとうわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると かくとうタイプの"
+	next "わざのいりょくが あがる@"
 
 BlkApricornDesc:
-	db   "くろい"
-	next "ぼんぐりのじつ。@"
+	db   "くろい ぼんぐり@"
 
 TeruSama7Desc:
 	db   "?@"
 
 PnkApricornDesc:
-	db   "ももいろの"
-	next "ぼんぐりのじつ。@"
+	db   "ももいろの ぼんぐり@"
 
 BlackGlassesDesc:
-	db   "あくわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると あくタイプの"
+	next "わざのいりょくが あがる@"
 
 SlowpokeTailDesc:
-	db   "とてもおいしい。"
-	next "たかくうれる。@"
+	db   "とても おいしい"
+	next "たかく うれる@"
 
 PinkBowDesc:
-	db   "ノーマルわざいちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると ノーマルタイプの"
+	next "わざのいりょくが あがる@"
 
 StickDesc:
-	db   "ふつうのネギ。"
-	next "やすくうれる。@"
+	db   "ふつうの ながねぎ"
+	next "やすく うれる@"
 
 SmokeBallDesc:
-	db   "やせいからにげられる。"
-	next "「もたせる」@"
+	db   "そうぐうした やせいのポケモンから"
+	next "かならず にげられる@"
 
 NeverMeltIceDesc:
-	db   "こおりわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると こおりタイプの"
+	next "わざのいりょくが あがる@"
 
 MagnetDesc:
-	db   "でんきわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると でんきタイプの"
+	next "わざのいりょくが あがる@"
 
 MiracleBerryDesc:
-	db   "じょうたいいじょうをなおす。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで すべての"
+	next "じょうたい いじょうを かいふくする@"
 
 PearlDesc:
-	db   "きれいなしんじゅ。"
-	next "やすくうれる。@"
+	db   "きれいな しんじゅ"
+	next "やすく うれる@"
 
 BigPearlDesc:
-	db   "おおきくてうつくしいしんじゅ。"
-	next "たかくうれる。@"
+	db   "きれいな おおつぶの しんじゅ"
+	next "たかく うれる@"
 
 EverStoneDesc:
-	db   "しんかをとめる。"
-	next "「もたせる」@"
+	db   "もたせた ポケモンが しんか"
+	next "しなくなる ふしぎな いし@"
 
 SpellTagDesc:
-	db   "ゴーストわざいちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると ゴーストタイプの"
+	next "わざのいりょくが あがる@"
 
 RageCandyBarDesc:
-	db   "ポケモンのたいりょくを"
-	next "20 かいふくする。@"
+	db   "チョウジめいぶつの まんじゅう"
+	next "たいりょくを ２０かいふくする@"
 
 GSBallDesc:
-	db   "なぞめいた"
-	next "モンスターボール。@"
+	db   "ふしぎな ふんいきの ボール@"
 
 BlueCardDesc:
-	db   "ポイントをためる"
-	next "カード。@"
+	db   "あいことば ばんぐみの"
+	next "ポイントを ためる カード@"
 
 MiracleSeedDesc:
-	db   "くさわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると くさタイプの"
+	next "わざのいりょくが あがる@"
 
 ThickClubDesc:
-	db   "なんかのほね。"
-	next "やすくうれる。@"
+	db   "なにかの ホネ"
+	next "やすく うれる@"
 
 FocusBandDesc:
-	db   "たまにたいりょく1でたえる。"
-	next "「もたせる」@"
+	db   "もっている ポケモンは"
+	next "きぜつ しない ことがある@"
 
 TeruSama8Desc:
 	db   "?@"
 
 EnergyPowderDesc:
-	db   "たいりょくを50かいふく。"
-	next "とてもにがい。@"
+	db   "たいりょくを ５０ かいふくする"
+	next "とても にがい こな@"
 
 EnergyRootDesc:
-	db   "たいりょくを200かいふく。"
-	next "とてもにがい。@"
+	db   "たいりょくを ２００ かいふくする"
+	next "とても にがい ねっこ@"
 
 HealPowderDesc:
-	db   "ぜんじょうたいいじょうをなおす。"
-	next "とてもにがい。@"
+	db   "すべての じょうたい いじょうを"
+	next "なおすが とても にがい@"
 
 RevivalHerbDesc:
-	db   "ひんしをふっかつさせる。"
-	next "とてもにがい。@"
+	db   "ひんしした ポケモンを かいふく"
+	next "させるが とても にがい@"
 
 HardStoneDesc:
-	db   "いわわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると いわタイプの"
+	next "わざのいりょくが あがる@"
 
 LuckyEggDesc:
-	db   "けいけんちをおおくうる。"
-	next "「もたせる」@"
+	db   "もっている ポケモンは けいけんちを"
+	next "すこし おおめに もらえる@"
 
 CardKeyDesc:
-	db   "ラジオとうのてつのとびらを"
-	next "あけるカギ。@"
+	db   "ラジオきょくの シャッターを"
+	next "あけることが できる@"
 
 MachinePartDesc:
-	db   "はつでんしょの"
-	next "きかいのぶひん。@"
+	db   "はつでんしょの きかいのぶひん@"
 
 EggTicketDesc:
-	db   "コガネのこうかんしょで"
-	next "つかえる。@"
+	db   "コガネシティの トレードコーナーで"
+	next "つかえる らしい@"
 
 LostItemDesc:
-	db   "モノマネむすめがなくした"
-	next "ピッピにんぎょう。@"
+	db   "モノマネむすめが なくした"
+	next "ピッピにんぎょう@"
 
 StardustDesc:
-	db   "きれいなあかいすな。"
-	next "たかくうれる。@"
+	db   "あかくて きれいな すな"
+	next "たかく うれる@"
 
 StarPieceDesc:
-	db   "あかいほうせきのかけら。"
-	next "とてもたかくうれる。@"
+	db   "あかくて きれいな ほうせきのかけら"
+	next "とても たかく うれる@"
 
 BasementKeyDesc:
-	db   "とびらをあける"
-	next "カギ。@"
+	db   "とびらを あける カギ@"
 
 PassDesc:
-	db   "リニアの"
-	next "じょうしゃパス。@"
+	db   "りニアに のることが できる@"
 
 TeruSama9Desc:
 	db   "?@"
@@ -802,16 +763,16 @@ TeruSama11Desc:
 	db   "?@"
 
 CharcoalDesc:
-	db   "ほのおわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると ほのおタイプの"
+	next "わざのいりょくが あがる@"
 
 BerryJuiceDesc:
-	db   "ポケモンのたいりょくを"
-	next "20 かいふくする。@"
+	db   "きのみから つくられた ジュース"
+	next "たいりょくを ２０かいふくする@"
 
 ScopeLensDesc:
-	db   "きゅうしょにあたりやすい。"
-	next "「もたせる」@"
+	db   "もたせると きゅうしょに"
+	next "あたりやすくなる@"
 
 TeruSama12Desc:
 	db   "?@"
@@ -820,19 +781,19 @@ TeruSama13Desc:
 	db   "?@"
 
 MetalCoatDesc:
-	db   "はがねわざのおどしちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると はがねタイプの"
+	next "わざのいりょくが あがる@"
 
 DragonFangDesc:
-	db   "ドラゴンわざいちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると ドラゴンタイプの "
+	next "わざのいりょくが あがる@"
 
 TeruSama14Desc:
 	db   "?@"
 
 LeftoversDesc:
-	db   "せんとうちゅうたいりょくかいふく。"
-	next "「もたせる」@"
+	db   "もたせると せんとうちゅう"
+	next "たいりょくが すこしずつ かいふく@"
 
 TeruSama15Desc:
 	db   "?@"
@@ -844,16 +805,16 @@ TeruSama17Desc:
 	db   "?@"
 
 MysteryBerryDesc:
-	db   "じぶんでピーピーかいふく。"
-	next "「もたせる」@"
+	db   "もたせると せんとうちゅう じぶんで"
+	next "わざポイントを かいふく する@"
 
 DragonScaleDesc:
-	db   "めずらしいドラゴン"
-	next "けいのどうぐ。@"
+	db   "ドラゴンタイプの ポケモンが"
+	next "たまに もっている ふしぎな ウロコ@"
 
 BerserkGeneDesc:
-	db   "こうげきがあがるが"
-	next "こんらんする。@"
+	db   "こうげきりょくが グーンと あがるが"
+	next "こんらん じょうたいに なってしまう@"
 
 TeruSama18Desc:
 	db   "?@"
@@ -865,136 +826,131 @@ TeruSama20Desc:
 	db   "?@"
 
 SacredAshDesc:
-	db   "てもちのひんしを"
-	next "ぜんいんふっかつさせる。@"
+	db   "ひんしした すべての ポケモンを"
+	next "せいじょうな じょうたいに する@"
 
 HeavyBallDesc:
-	db   "おもいポケモンを"
-	next "つかまえやすい。@"
+	db   "たいじゅうの おもい ポケモンを"
+	next "つかまえやすい ボール@"
 
 FlowerMailDesc:
-	db   "はながらの"
-	next "メール。「もたせる」@"
+	db   "はながらの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 LevelBallDesc:
-	db   "レベルのひくいあいてを"
-	next "つかまえやすい。@"
+	db   "じぶんの ポケモンより あいての"
+	next "レべルが ひくいほど つかまえやすい@"
 
 LureBallDesc:
-	db   "つりあげたあいてを"
-	next "つかまえやすい。@"
+	db   "つりあげた ポケモンだと"
+	next "つかまえやすくなる ボール@"
 
 FastBallDesc:
-	db   "にげあしのはやいあいてを"
-	next "つかまえやすい。@"
+	db   "にげあしの はやい ポケモンを"
+	next "つかまえやすい ボール@"
 
 TeruSama21Desc:
 	db   "?@"
 
 LightBallDesc:
-	db   "ふしぎなでんきのたま。"
-	next "「もたせる」@"
+	db   "ビりビりしている ふしぎな たま@"
 
 FriendBallDesc:
-	db   "ポケモンがなつき"
-	next "やすいボール。@"
+	db   "つかまえた ポケモンが"
+	next "よく なついて くれる@"
 
 MoonBallDesc:
-	db   "つきのいしでしんかする"
-	next "あいてにこうかてき。@"
+	db   "つきのいし で しんかする"
+	next "ポケモンを つかまえやすい@"
 
 LoveBallDesc:
-	db   "いせいのポケモンを"
-	next "つかまえやすい。@"
+	db   "じぶんの ポケモンの せいべつと"
+	next "ちがう ときは つかまえやすい@"
 
 NormalBoxDesc:
-	db   "あけてなかみを"
-	next "みてみよう。@"
+	db   "あけて みよう@"
 
 GorgeousBoxDesc:
-	db   "あけてなかみを"
-	next "みてみよう。@"
+	db   "あけて みよう@"
 
 SunStoneDesc:
-	db   "とくていのポケモンを"
-	next "しんかさせる。@"
+	db   "とくていのポケモンを しんかさせる@"
 
 PolkadotBowDesc:
-	db   "ノーマルわざいちからアップ。"
-	next "「もたせる」@"
+	db   "もたせると ノーマルタイプの"
+	next "わざのいりょくが あがる@"
 
 TeruSama22Desc:
 	db   "?@"
 
 UpGradeDesc:
-	db   "シルフしゃせいの"
-	next "ふしぎなばこ。@"
+	db   "ふしぎな はこ"
+	next "シルフ カンパニーせい@"
 
 BerryDesc:
-	db   "じぶんでたいりょく10かいふく。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "たいりょくを １０かいふくする@"
 
 GoldBerryDesc:
-	db   "じぶんでたいりょく30かいふく。"
-	next "「もたせる」@"
+	db   "もたせると じぶんで"
+	next "たいりょくを ３０かいふくする@"
 
 SquirtBottleDesc:
-	db   "きのみに みずをやる"
-	next "じょうろ。@"
+	db   "ゼニガメの かたちをした じょうろ"
+	next "くさきに みずを あげるためのどうぐ@"
 
 TeruSama23Desc:
 	db   "?@"
 
 ParkBallDesc:
-	db   "むしとりたいかいようの"
-	next "ボール。@"
+	db   "むしとりたいかいで つかわれる"
+	next "ポケモンを つかまえる ボール@"
 
 RainbowWingDesc:
-	db   "にじいろにかがやく"
-	next "ふしぎなはね。@"
+	db   "にじいろに かがやく"
+	next "しんぴてきな はね@"
 
 TeruSama24Desc:
 	db   "?@"
 
 BrickPieceDesc:
-	db   "めずらしい"
-	next "レンガのかけら。@"
+	db   "われた かわらの かけら@"
 
 SurfMailDesc:
-	db   "ラプラスがらの"
-	next "メール。「もたせる」@"
+	db   "ラプラスの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 LiteBlueMailDesc:
-	db   "ミニリュウがらの"
-	next "メール。「もたせる」@"
+	db   "ミニりュウの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 PortraitMailDesc:
-	db   "もちぬしのすがたが"
-	next "うかぶメール。@"
+	db   "もたせた ポケモンが プりントされる"
+	next "かいたメールを ポケモンに もたせる@"
 
 LovelyMailDesc:
-	db   "ハートがらの"
-	next "メール。「もたせる」@"
+	db   "ハートマークが かわいい びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 EonMailDesc:
-	db   "イーブイがらの"
-	next "メール。「もたせる」@"
+	db   "イーブイのシルエットの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 MorphMailDesc:
-	db   "メタモンがらの"
-	next "メール。「もたせる」@"
+	db   "メタモンのシルエットの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 BlueSkyMailDesc:
-	db   "そらがらの"
-	next "メール。「もたせる」@"
+	db   "きれいな あおぞらの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 MusicMailDesc:
-	db   "ネイティがらの"
-	next "メール。「もたせる」@"
+	db   "ネイティの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 MirageMailDesc:
-	db   "ミュウがらの"
-	next "メール。「もたせる」@"
+	db   "ミュウの びんせん"
+	next "かいたメールを ポケモンに もたせる@"
 
 TeruSama25Desc:
 	db   "?@"

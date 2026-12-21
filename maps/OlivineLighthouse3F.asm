@@ -53,7 +53,7 @@ BirdKeeperTheoSeenText:
 
 BirdKeeperTheoBeatenText:
 	text "ほんとうに"
-	line "こころはいしてるんだな……"
+	line "しんぱいしてるんだな……"
 	done
 
 BirdKeeperTheoAfterBattleText:

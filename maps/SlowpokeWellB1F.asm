@@ -143,8 +143,7 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "ガンテツ「お <PLAYER>"
-	line "！"
+	text "ガンテツ「お <PLAYER>！"
 	para "うえでみはりをしてた"
 	line "やつをどなりつけたんだ"
 	para "そしたらあやまって"

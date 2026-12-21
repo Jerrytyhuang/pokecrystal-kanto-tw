@@ -1,8 +1,7 @@
 ReenaAskNumber1Text:
 	text "まあまあね。まぐれ"
 	line "でもわたしにかつ"
-	cont "なんてやるじゃない"
-	cont "……"
+	cont "なんてやるじゃない……"
 
 	para "きにはいった！ばんごう"
 	line "よこしなさい！"
@@ -33,7 +32,7 @@ ReenaNumberDeclinedText:
 
 ReenaPhoneFullText:
 	text "えっ？でんわちょうに"
-	line "そらきがないの！？"
+	line "あきがないの！？"
 	done
 
 ReenaRematchText:

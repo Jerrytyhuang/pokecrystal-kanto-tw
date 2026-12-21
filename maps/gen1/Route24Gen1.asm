@@ -119,7 +119,7 @@ TrainerRoute24G1Bridge1BeatenText:
 	done
 
 TrainerRoute24G1Bridge1AfterText:
-	text "ぜんちからを だしたから"
+	text "ぜんりょくを だしたから"
 	line "くいは ないよ！"
 	done
 
@@ -133,7 +133,7 @@ TrainerRoute24G1Bridge2BeatenText:
 	done
 
 TrainerRoute24G1Bridge2AfterText:
-	text "ぜんちからを だしたから"
+	text "ぜんりょくを だしたから"
 	line "くいは ないよ！"
 	done
 
@@ -147,7 +147,7 @@ TrainerRoute24G1Bridge3BeatenText:
 	done
 
 TrainerRoute24G1Bridge3AfterText:
-	text "ぜんちからを だしたから"
+	text "ぜんりょくを だしたから"
 	line "くいは ないよ！"
 	done
 
@@ -160,7 +160,7 @@ TrainerRoute24G1Bridge4BeatenText:
 	done
 
 TrainerRoute24G1Bridge4AfterText:
-	text "ぜんちからをだしたから"
+	text "ぜんりょくをだしたから"
 	line "くいはないよ！"
 	done
 
@@ -174,7 +174,7 @@ TrainerRoute24G1Bridge5BeatenText:
 	done
 
 TrainerRoute24G1Bridge5AfterText:
-	text "ぜんちからをだしたから"
+	text "ぜんりょくをだしたから"
 	line "くいはないよ！"
 	done
 
@@ -195,8 +195,7 @@ TrainerRoute24G1GrassAfterText:
 Route24G1ContestText:
 	text "おめでとう！５にんの"
 	line "トレーナーにかちぬいた"
-	para "すごいしょうひんをやる"
-	line "！"
+	para "すごいしょうひんをやる！"
 	done
 
 Route24G1JoinRocketText:
@@ -220,8 +219,7 @@ Route24G1RocketBeatenText:
 
 Route24G1RocketAfterText:
 	text "きみのじつりょくなら"
-	line "かんぶになれるぞ！"
-	cont "！"
+	line "かんぶになれるぞ！！"
 	done
 
 Route24G1DamianOfferText:
@@ -230,8 +228,7 @@ Route24G1DamianOfferText:
 	line "ヒトカゲをにがそうと"
 	cont "おもってるんだ……"
 	para "だいじにそだてて"
-	line "くれるならあげるよ。"
-	cont "。"
+	line "くれるならあげるよ。。"
 	done
 
 Route24G1DamianTakeCareText:

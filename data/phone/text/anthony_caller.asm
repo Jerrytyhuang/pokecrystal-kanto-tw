@@ -10,8 +10,7 @@ AnthonyMonAteSomeBerriesText:
 	cont "かじって みたんだ。"
 
 	para "にんげんが たべて いいのか"
-	line "わからんがうまかったぜ"
-	cont "！"
+	line "わからんがうまかったぜ！"
 	done
 
 AnthonyDefeatedMonText:
@@ -93,8 +92,7 @@ AnthonyWasntPayingAttentionText:
 
 AnthonyReminderText:
 	text "おい！ しょうぶの"
-	line "やくそくわすれてないか"
-	cont "？"
+	line "やくそくわすれてないか？"
 
 	para "ばしょは @"
 	text_ram wStringBuffer5

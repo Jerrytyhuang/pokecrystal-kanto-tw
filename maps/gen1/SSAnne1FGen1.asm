@@ -17,8 +17,7 @@ SSAnne1FG1WaiterScriptText:
 	para "わたくしは このふねの"
 	line "ウェイターです！"
 	para "ごようめいは なんでも"
-	line "おもうしつけください。"
-	cont "！"
+	line "おもうしつけください。！"
 	para "おおっ！ くちかずの"
 	line "すくないタフガイですな！"
 	done

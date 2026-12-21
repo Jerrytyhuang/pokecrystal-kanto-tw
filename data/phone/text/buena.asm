@@ -34,8 +34,7 @@ BuenaPhoneNiteAnswerText:
 
 	para "いまおわったところ。"
 
-	para "もうクタクタだよ"
-	line "！"
+	para "もうクタクタだよ！"
 	done
 
 BuenaPhoneMorningText:
@@ -150,8 +149,7 @@ BuenaPhoneStressedFromWorkText:
 	para "え？たいじゅうは"
 	line "いくつかって？"
 
-	para "それはゼッタイ"
-	line "！"
+	para "それはゼッタイ！"
 
 	para "ひみつよ！"
 
@@ -169,8 +167,7 @@ BuenaPhoneProfessorOakText:
 	line "いっちゃった。"
 
 	para "そしたらなんと！"
-	line "あたしのばんぐみを"
-	cont "！"
+	line "あたしのばんぐみを！"
 
 	para "きいてるんだって！"
 	line "あ！オーキドはかせが"
@@ -193,8 +190,7 @@ BuenaPhoneGotAColdText:
 	para "わからないように"
 	line "ごまかさなくちゃ。"
 
-	para "のどをととのえよう。"
-	line "。"
+	para "のどをととのえよう。。"
 
 	para "それではまたラジオで"
 	line "あおいがおとどけ！"
@@ -208,8 +204,7 @@ BuenaPhoneRadioCardQuestionsText:
 	line "カードもらったでしょ？"
 
 	para "じつはそのもんだい"
-	line "あたしがだしたのよ！"
-	cont "！"
+	line "あたしがだしたのよ！！"
 
 	para "……もしかして"
 	line "かんたんだったかな？"
@@ -311,8 +306,7 @@ BuenaPhoneStarterPokemonText:
 	line "ポケモンをみたけど"
 	cont "つかまえたことないの。"
 
-	para "こんどためそうかな。"
-	line "。"
+	para "こんどためそうかな。。"
 
 	para "クルミがさいしょに"
 	line "つかまえたのが"
@@ -338,15 +332,13 @@ BuenaPhoneCompanyVacationText:
 	line "みんなでりょこうに"
 
 	para "いくんだけどばしょが"
-	line "シオンのラジオとう！"
-	cont "。"
+	line "シオンのラジオとう！。"
 
 	para "せっかくのおやすみに"
 	line "またべつのラジオとう"
 	cont "にいくなんてねえ？"
 
-	para "うみにいきたかった！"
-	line "！"
+	para "うみにいきたかった！！"
 
 	para "<PLAY_G> あたしの"
 	line "ぶんまでおもいきり"
@@ -388,8 +380,7 @@ BuenaPhoneGoingShoppingText:
 	cont "いいのになあ……"
 
 	para "<PLAY_G>もこんど"
-	line "いっしょにいこうよ！"
-	cont "！"
+	line "いっしょにいこうよ！！"
 
 	para "じゃあまたね！"
 	done
@@ -413,8 +404,7 @@ endc
 	para "え？ダメダメ "
 	line "ひみつなんだから！"
 
-	para "じぶんでさがしてね！"
-	line "！"
+	para "じぶんでさがしてね！！"
 
 	para "じゃあまたね！"
 	done
@@ -444,9 +434,7 @@ BuenaPhoneCoopedUpInRadioTowerAnswerText:
 	line "なかにいるから"
 
 	para "そとのことがよく"
-	line "わからないのよね。"
-	cont "。"
+	line "わからないのよね。。"
 
-	para "またでんわしてね！"
-	line "！"
+	para "またでんわしてね！！"
 	done

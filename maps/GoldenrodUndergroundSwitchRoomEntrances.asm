@@ -593,14 +593,14 @@ UndergroundEthanBeforeText:
 	para "きみにおいつくため"
 	line "シルバーととっくんを"
 	cont "してきたんだよ。"
-	para "いまからぜんちからの"
+	para "いまからぜんりょくの"
 	line "6ひきでちょうせんするよ！"
 	done
 
 UndergroundEthanWinText:
 	text "ヒビキ:すごいな……"
 	line "これがチャンピオンの"
-	cont "ほんとうのじつちからなのか……"
+	cont "ほんとうのじつりょくなのか……"
 	done
 
 UndergroundEthanLossText:
@@ -645,7 +645,7 @@ UndergroundRivalAfterText:
 	para "ポケモンをたいせつに"
 	line "していないって……"
 	para "あい……しんらい……"
-	para "おれにあしりないのは"
+	para "おれにたりないのは"
 	line "そんなものなのか？"
 	para "だからかてない"
 	line "っていうのか？"
@@ -661,7 +661,7 @@ UndergroundRivalAfterText:
 
 UndergroundRivalLossText:
 	text "ふん これがほんとうの"
-	line "じつちからだ じゃくむしめ。"
+	line "じつりょくだ よわむしめ。"
 	para "ロケットだんのなを"
 	line "ひろめてワタルを"
 	cont "ぶったおしてやる！"
@@ -753,8 +753,7 @@ GruntM13SeenText:
 	text "まいごかどうかは"
 	line "しらねえよ。"
 	para "ここにあらわれたなら"
-	line "ただじゃおかないぜ！"
-	cont "！"
+	line "ただじゃおかないぜ！！"
 	done
 
 GruntM13BeatenText:
@@ -764,8 +763,7 @@ GruntM13BeatenText:
 
 GruntM13AfterBattleText:
 	text "ロケットだんにさからう"
-	line "なんていいどきょうだぜ！"
-	cont "。"
+	line "なんていいどきょうだぜ！。"
 	done
 
 SwitchRoomText_Switch1:
@@ -808,8 +806,7 @@ SwitchRoomText_Switch3:
 	done
 
 SwitchRoomText_Emergency:
-	text "「きんきゅうスイッチ」だ。"
-	line "。"
+	text "「きんきゅうスイッチ」だ。。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

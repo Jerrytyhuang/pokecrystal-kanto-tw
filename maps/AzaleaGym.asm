@@ -190,7 +190,7 @@ BugsyText_FuryCutterSpeech:
 	text "わざマシン49は"
 	line "れんぞくぎりだよ。"
 	para "はずさなければ"
-	line "まいターンいちからが"
+	line "まいターンいりょくが"
 	cont "あがっていくんだ。"
 	para "たたかいがながびくほど"
 	line "つよくなるよ。"
@@ -215,7 +215,7 @@ BugCatcherBennySeenText:
 
 BugCatcherBennyBeatenText:
 	text "しんかだけじゃ"
-	line "あしりないのか！"
+	line "たりないのか！"
 	done
 
 BugCatcherBennyAfterBattleText:

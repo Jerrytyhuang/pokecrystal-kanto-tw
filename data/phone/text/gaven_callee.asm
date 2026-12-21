@@ -65,5 +65,5 @@ GavenGenericText:
 	cont "ぜっこうちょうさ。"
 
 	para "おたがいチャンピオン"
-	line "めさしてがんばろう"
+	line "めざしてがんばろう"
 	done

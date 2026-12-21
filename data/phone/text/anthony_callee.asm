@@ -13,8 +13,7 @@ AnthonyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ <PLAYER>だな"
-	line "？"
+	para "ああ <PLAYER>だな？"
 	done
 
 AnthonyAnswerPhoneNiteText:
@@ -37,8 +36,7 @@ AnthonyGreetText:
 	done
 
 AnthonyGreetDayText:
-	text "やあ <PLAYER>か"
-	line "？"
+	text "やあ <PLAYER>か？"
 
 	para "やまおとこの"
 	line "@"

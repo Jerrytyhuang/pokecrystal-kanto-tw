@@ -66,7 +66,7 @@ HurtByBurnText:
 LeechSeedSapsText:
 	text "やどりぎが"
 	line "<USER>の"
-	cont "からだちからを すう！"
+	cont "たいりょくを すう！"
 	prompt
 
 HasANightmareText:
@@ -570,7 +570,7 @@ RestedText:
 
 RegainedHealthText:
 	text "<USER>"
-	line "からだちからが かいふくした！"
+	line "たいりょくが かいふくした！"
 	prompt
 
 AttackMissedText:
@@ -696,7 +696,7 @@ AlreadyPoisonedText:
 	prompt
 
 SuckedHealthText:
-	text "からだちからを"
+	text "たいりょくを"
 	line "<TARGET>から"
 	cont "すいとった！"
 	prompt
@@ -796,7 +796,7 @@ HasSubstituteText:
 	prompt
 
 TooWeakSubText:
-	text "からだちからが あしりず"
+	text "たいりょくが たりず"
 	line "みがわりが だせない！"
 	prompt
 
@@ -851,7 +851,7 @@ TransformedTypeText:
 	prompt
 
 EliminatedStatsText:
-	text "すべての のうちからへんかが"
+	text "すべての のうりょくへんかが"
 	line "もとにもどった！"
 	prompt
 

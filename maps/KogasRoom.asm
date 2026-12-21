@@ -105,7 +105,7 @@ KogaScript_KogaBeforeText:
 
 KogaScript_KogaBeatenText:
 	text "ぬうっ！"
-	line "じつちからを"
+	line "じつりょくを"
 	cont "しょうめいしおったな！"
 	done
 

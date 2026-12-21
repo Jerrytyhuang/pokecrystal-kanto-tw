@@ -29,8 +29,7 @@ JackNumberAcceptedText:
 	done
 
 JackNumberDeclinedText:
-	text "そうか ざんねんだ。"
-	line "……"
+	text "そうか ざんねんだ。……"
 
 	para "また ほしく なったら"
 	line "こえを かけてくれよ。"
@@ -44,8 +43,7 @@ JackPhoneFullText:
 	done
 
 JackRematchText:
-	text "やあ まってた んだよ"
-	line "！"
+	text "やあ まってた んだよ！"
 
 	para "さっそく はじめよう！"
 	done

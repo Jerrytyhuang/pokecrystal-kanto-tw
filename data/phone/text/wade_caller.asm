@@ -30,8 +30,7 @@ WadeLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	cont "に にげられた んだ。"
-	cont "。"
+	cont "に にげられた んだ。。"
 
 	para "よくいる ポケモン…"
 	line "でも あとすこしで"
@@ -97,8 +96,7 @@ WadeQuickBattleText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "はやく きてくれよ！"
-	line "！"
+	para "はやく きてくれよ！！"
 	done
 
 WadeComeQuickText:
@@ -108,6 +106,5 @@ WadeComeQuickText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "はやく きてくれよ！"
-	line "！"
+	para "はやく きてくれよ！！"
 	done

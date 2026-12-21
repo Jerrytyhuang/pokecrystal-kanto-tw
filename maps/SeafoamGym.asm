@@ -89,7 +89,7 @@ ReceivedVolcanoBadgeText:
 	done
 
 BlaineAfterBattleText:
-	text "カツラ「いまかいはまけた"
+	text "カツラ「こんかいはまけた"
 	line "がつぎはまけぬぞ。」"
 
 	para "グレンジムがさいけんでき"
@@ -107,7 +107,7 @@ SeafoamGymGuideWinText:
 
 	para "…えっ？もうおわった"
 
-	para "あくいあくい！ジムがなく"
+	para "わるいわるい！ジムがなく"
 	line "なっててさがすのに"
 	cont "くろうしたぜ。"
 

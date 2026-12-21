@@ -265,8 +265,7 @@ SSAquaCantFindGranddaughterText:
 
 	para "げんきなこだし"
 	line "だれかにめいわく"
-	cont "かけていないかこころはいで"
-	cont "……"
+	cont "かけていないかしんぱいで……"
 	done
 
 SSAquaEntertainedGranddaughterText:
@@ -296,8 +295,7 @@ SSAquaGranddaughterCaptainPlayWithMeText:
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "やあ！あそんでくれる？"
-	line "？"
+	text "やあ！あそんでくれる？？"
 
 	para "……えっ！"
 
@@ -305,8 +303,7 @@ SSAquaGranddaughterHasToFindGrandpaText:
 
 	para "はやくもどらなきゃ！"
 
-	para "おじいちゃんのとこへ！"
-	line "！"
+	para "おじいちゃんのとこへ！！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
@@ -324,8 +321,7 @@ SSAquaGranddaughterWasPlayingFText:
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "たのしかったよ！"
-	line "！"
+	text "たのしかったよ！！"
 	done
 
 PokefanmColinSeenText:
@@ -338,11 +334,9 @@ PokefanmColinBeatenText:
 	done
 
 PokefanmColinAfterBattleText:
-	text "ひとりでたびかい？"
-	line "？"
+	text "ひとりでたびかい？？"
 
-	para "ママはしんぱいしない？"
-	line "？"
+	para "ママはしんぱいしない？？"
 	done
 
 TwinsMegandpeg1SeenText:
@@ -360,8 +354,7 @@ TwinsMegandpeg1AfterBattleText:
 	done
 
 TwinsMegandpeg2SeenText:
-	text "あかちゃんじゃないわ！"
-	line "！"
+	text "あかちゃんじゃないわ！！"
 
 	para "レディにたいして"
 	line "しつれいよ！"

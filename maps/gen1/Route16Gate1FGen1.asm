@@ -61,7 +61,7 @@ Route16Gate1FG1NoPedText:
 
 Route16Gate1FG1SeaText:
 	text "サイクリングロードは"
-	line "うみそいのくだりざかだよ。"
+	line "うみぞいのくだりざかだよ。"
 	cont "きもちよくはしれるぜ。"
 	done
 Route16Gate1FGen1_MapEvents:

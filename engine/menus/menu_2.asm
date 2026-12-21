@@ -104,7 +104,7 @@ DisplayMoneyAndCoinBalance:
 	ret
 
 MoneyString:
-	db "おきん@"
+	db "おかね@"
 CoinString:
 	db "コイン@"
 ShowMoney_TerminatorString:

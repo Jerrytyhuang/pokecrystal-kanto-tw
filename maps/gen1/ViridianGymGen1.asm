@@ -364,7 +364,7 @@ TrainerViridianGymG1ABeatenText:
 TrainerViridianGymG1AAfterText:
 	text "ここのリーダーに"
 	line "ついていくには"
-	cont "じつちからがいるぜ！"
+	cont "じつりょくがいるぜ！"
 	done
 
 TrainerViridianGymG1BSeenText:
@@ -395,12 +395,12 @@ TrainerViridianGymG1CBeatenText:
 
 TrainerViridianGymG1CAfterText:
 	text "ここのリーダーの"
-	line "せいからだを"
+	line "しょうたいを"
 	cont "しってるかい？"
 	done
 
 TrainerViridianGymG1DSeenText:
-	text "そらては"
+	text "からては"
 	line "ぶじゅつの"
 	cont "きわみだ！"
 	done
@@ -534,7 +534,7 @@ ViridianGymG1TMExplanationText:
 	text "わざマシン27は"
 	line "おんがえしだ！"
 	para "ポケモンがなつくほど"
-	line "いちからがあがるぞ！"
+	line "いりょくがあがるぞ！"
 	para "ずっとむかしこのジムを"
 	line "しきっていたころから"
 	cont "もっていたものだ…"
@@ -577,7 +577,7 @@ ViridianGymG1RematchWinText:
 	prompt
 
 ViridianGymG1RematchAfterText:
-	text "きみのじつちからは"
+	text "きみのじつりょくは"
 	line "わたくしもみとめざるを"
 	cont "えないようだ。"
 	done
@@ -590,7 +590,7 @@ ViridianGymG1RematchNoText:
 ViridianGymG1GuideText:
 	text "おーす！みらいのおうじゃ！"
 	para "トキワのリーダーの"
-	line "せいからだは"
+	line "しょうたいは"
 	cont "おれもしらないんだ！"
 	para "ぜんリーダーのなかで"
 	line "いちばんてごわい"

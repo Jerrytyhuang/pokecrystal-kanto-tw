@@ -254,7 +254,7 @@ MistyWinLossText:
 	text "カスミ：ほんとうに"
 	line "つよいんだね…"
 
-	para "じつちからをみとめるわ…"
+	para "じつりょくをみとめるわ…"
 
 	para "あげる これが"
 	line "ブルーバッジよ。"

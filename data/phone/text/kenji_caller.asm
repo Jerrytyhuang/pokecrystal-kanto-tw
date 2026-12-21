@@ -24,8 +24,7 @@ KenjiIllHaveTimeToChatTomorrowText:
 	text "しゅぎょうちゅうははなせない！"
 	line "わるいな！"
 
-	para "あしたならはなせるぜ"
-	line "！"
+	para "あしたならはなせるぜ！"
 
 	para "イヤッホー！"
 	done
@@ -48,8 +47,7 @@ KenjiHangUpNightText:
 	text "ひるやすみでしっかり"
 	line "やすめたぞ。"
 
-	para "またしゅぎょうにもどるか"
-	line "！"
+	para "またしゅぎょうにもどるか！"
 
 	para "オラァー！"
 	done

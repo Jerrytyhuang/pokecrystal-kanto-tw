@@ -127,8 +127,7 @@ GruntM14BeatenText:
 
 GruntM14AfterBattleText:
 	text "まけた……"
-	para "サカキさま ゆるして"
-	line "！"
+	para "サカキさま ゆるして！"
 	done
 
 GruntM15SeenText:
@@ -154,8 +153,7 @@ DirectorIntroText:
 	para "そうだ ラジオとうは"
 	line "どうなっているんだ？"
 	para "せんきょされたのか？"
-	para "さあ このカードキーを"
-	line "！"
+	para "さあ このカードキーを！"
 	done
 
 DirectorCardKeyText:

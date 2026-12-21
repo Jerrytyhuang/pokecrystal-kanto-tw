@@ -230,7 +230,7 @@ Executivef1SeenText:
 
 Executivef1BeatenText:
 	text "そんなばかな！"
-	para "あれほどぜんちからで"
+	para "あれほどぜんりょくで"
 	line "たたかったのに……"
 	done
 
@@ -239,7 +239,7 @@ Executivef1AfterBattleText:
 	para "おまえみたいなガキには"
 	line "ロケットだんのすばらし"
 	cont "さはわかるまい。"
-	para "おまえのじつちからは"
+	para "おまえのじつりょくは"
 	line "おしいものだな。"
 	done
 
@@ -254,8 +254,7 @@ RadioTower5FRocketBossBeforeText:
 	para "そうすればしゅぎょうちゅうの"
 	line "サカキさまもきっと"
 	cont "おもどりになる。"
-	para "かつてのさかえひかりをふたたび！"
-	line "。"
+	para "かつてのさかえひかりをふたたび！。"
 	para "だれにもわれわれのけいかくを"
 	line "じゃまさせはしない！"
 	done
@@ -283,8 +282,7 @@ RadioTower5FDirectorThankYouText:
 	para "きみのゆうきがぜんこくの"
 	line "ポケモンをすくった！"
 	para "つまらないものだが"
-	line "これをうけとってくれ"
-	cont "。"
+	line "これをうけとってくれ。"
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
@@ -296,8 +294,7 @@ RadioTower5FDirectorDescribeClearBellText:
 	para "こうじのときにちかから"
 	line "あのすずがしゅつどした。"
 	para "むかしのコガネには"
-	line "いろんなポケモンが"
-	cont "。"
+	line "いろんなポケモンが。"
 	para "いたそうだ……"
 	para "あのすずもエンジュの"
 	line "スズのとうとかんけいが……"

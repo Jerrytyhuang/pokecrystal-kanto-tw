@@ -65,8 +65,7 @@ BethHangUpText:
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "またこんどしょうぶよ！"
-	line "！"
+	text "またこんどしょうぶよ！！"
 	done
 
 BethReminderText:
@@ -80,6 +79,5 @@ BethReminderText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "そこでまってるわよ！"
-	line "。"
+	para "そこでまってるわよ！。"
 	done

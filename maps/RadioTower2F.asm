@@ -396,7 +396,7 @@ GruntM4AfterBattleText:
 GruntM5SeenText:
 	text "ポケモンをうばいとる"
 	line "ロケットだんだ！"
-	para "あくことはたのしいぜ！"
+	para "あくじはたのしいぜ！"
 	line "こわいか？"
 	done
 
@@ -485,14 +485,12 @@ RadioTower2FBuenaEveryoneSayPasswordText:
 
 RadioTower2FBuenaComeBackAfterListeningText:
 	text "アオイ：きいてから"
-	line "またきてね！オーケー？"
-	cont "！"
+	line "またきてね！オーケー？！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
 	text "アオイ：ごめんね…"
-	para "1か1かいだけなの。"
-	line "。"
+	para "1か1かいだけなの。。"
 	para "またあしたちょうせんしてね！"
 	done
 
@@ -519,8 +517,7 @@ RadioTower2FBuenaThanksForComingText:
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "アオイ：え？きょうは…"
-	line "？"
+	text "アオイ：え？きょうは…？"
 	para "「たすけて」だよ！"
 	done
 
@@ -533,8 +530,7 @@ RadioTower2FBuenaCardIsFullText:
 
 RadioTower2FBuenaTuneInAfterSixText:
 	text "アオイ：まいばん6じー"
-	line "0じにきいてね！"
-	cont "！"
+	line "0じにきいてね！！"
 	para "おわったらぜひ"
 	line "あそびにきてね！"
 	done
@@ -561,8 +557,7 @@ RadioTower2FBuenaOfferPhoneNumberText:
 
 RadioTower2FBuenaOfferNumberAgainText:
 	text "アオイ：<PLAY_G> "
-	line "ばんごうとうろくする？"
-	cont "？"
+	line "ばんごうとうろくする？？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
@@ -605,8 +600,7 @@ RadioTower2FSalesSignText:
 RadioTower2FOaksPKMNTalkSignText:
 	text "オーキドはかせの"
 	line "ポケモンこうざ"
-	para "おとなきラジオばんぐみ"
-	line "！"
+	para "にんきラジオばんぐみ！"
 	done
 
 RadioTower2FPokemonRadioSignText:

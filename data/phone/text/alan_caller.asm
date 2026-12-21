@@ -70,8 +70,7 @@ AlanHaventPickedUpAnythingText:
 
 AlanReminderText:
 	text "はやくしょうぶ"
-	line "しないとせんじゅつを"
-	cont "！"
+	line "しないとせんじゅつを！"
 
 	para "わすれちゃうよ！@"
 	text_ram wStringBuffer5
@@ -81,8 +80,7 @@ AlanReminderText:
 
 AlanComePickUpGiftText:
 	text "しゅくだいもあるし"
-	line "すぐにとりにきて"
-	cont "？"
+	line "すぐにとりにきて？"
 
 	para "もらえる？@"
 	text_ram wStringBuffer5

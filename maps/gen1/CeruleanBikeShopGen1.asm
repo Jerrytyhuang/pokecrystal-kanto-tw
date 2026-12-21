@@ -91,7 +91,7 @@ CeruleanBikeShopG1DoYouLikeItText:
 	done
 
 CeruleanBikeShopG1CantAffordText:
-	text "すまん！おきんがたりない"
+	text "すまん！おかねがたりない"
 	done
 
 CeruleanBikeShopG1ComeAgainText:

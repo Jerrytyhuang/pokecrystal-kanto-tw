@@ -475,8 +475,7 @@ KurtsHouseKurtMakingBallsMustWaitText:
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
-	text "ガンテツ：やあ<PLAYER>"
-	line "！"
+	text "ガンテツ：やあ<PLAYER>！"
 	para "いどでのかつやくは"
 	line "みごとだったぞ。"
 	para "きにいった！"
@@ -520,8 +519,7 @@ KurtsHouseKurtDontBotherMeText:
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "ガンテツ：お <PLAYER>"
-	line "！"
+	text "ガンテツ：お <PLAYER>！"
 	cont "ちょうどできたぞ。"
 	cont "もっていきなさい！"
 	done

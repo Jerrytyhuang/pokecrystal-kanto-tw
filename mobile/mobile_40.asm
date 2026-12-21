@@ -6004,7 +6004,7 @@ Function1029fe:
 
 String_102a26:
 	db   "ティーアールエーディーイー"
-	next "シーエーエヌシーイーエル"
+	next "キャンセル"
 	db   "@"
 
 MenuData3_102a33:
@@ -6609,7 +6609,7 @@ Function102ee7:
 
 String_102ef4:
 	db   "ティーオーオー ビーエーディー! ティーエイチイー ティーアールエーディーイー"
-	next "ダブリューエーエス シーエーエヌシーイーエルイーディー!"
+	next "キャンセル されました！"
 	db   "@"
 
 Function102f15:
@@ -6674,7 +6674,7 @@ Function102f85:
 
 String_102fb2:
 	db   "あいてがわ<GA>えらんだ "
-	next "いじょう<GA>あるようです!!"
+	next "いじょう<GA>あるようです！！"
 	db   "@"
 
 String_102fcc:
@@ -6689,7 +6689,7 @@ Function102fce:
 
 String_102fdb:
 	db   "あいてがわ<NO>せんたくに"
-	next "いじょう<GA>あるようです!!"
+	next "いじょう<GA>あるようです！！"
 	done
 
 Function102ff5:

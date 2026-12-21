@@ -40,8 +40,7 @@ DerekLostAMonText:
 	text "。"
 
 	para "でもかわいくなかった"
-	line "からほっといたよ。"
-	cont "……"
+	line "からほっといたよ。……"
 
 	para "ポケモンはかわいく"
 	line "なきゃダメだ！"
@@ -49,8 +48,7 @@ DerekLostAMonText:
 	done
 
 DerekHangUpText:
-	text "じゃあまたあとでね！"
-	line "！"
+	text "じゃあまたあとでね！！"
 	done
 
 DerekBugCatchingContestText:
@@ -65,8 +63,7 @@ DerekBugCatchingContestText:
 	done
 
 DerekFoundItemText:
-	text "きんのたまをきみに"
-	line "。"
+	text "きんのたまをきみに。"
 
 	para "あげたいんだ。"
 	line "ピカチュウのだいこうぶ"

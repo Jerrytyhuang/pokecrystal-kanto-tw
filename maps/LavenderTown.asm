@@ -73,7 +73,7 @@ LavenderTownYoungsterText:
 LavenderTownSignText:
 	text "シオンタウン"
 
-	para "きたかきむらさきのまち"
+	para "けだかきむらさきのまち"
 	done
 
 KantoRadioStationSignText:

@@ -323,8 +323,7 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "ポケモンがだいすきさ！"
-	line "！"
+	text "ポケモンがだいすきさ！！"
 
 	para "だからあつめはじめたし"
 	line "これからもずっと"
@@ -332,8 +331,7 @@ PokemaniacBenSeenText:
 	done
 
 PokemaniacBenBeatenText:
-	text "なんてことするの！"
-	line "？"
+	text "なんてことするの！？"
 	done
 
 PokemaniacBenAfterBattleText:
@@ -357,7 +355,7 @@ PokemaniacBrentBeatenText:
 PokemaniacBrentAfterBattleText:
 	text "めずらしいポケモンを"
 	line "1ひきもっていれば"
-	cont "まんあしなんだ。"
+	cont "まんぞくなんだ。"
 	done
 
 PokemaniacRonSeenText:
@@ -387,8 +385,7 @@ PokemaniacRonAfterBattleText:
 	done
 
 FisherMarvinSeenText:
-	text "さいきんスランプでさ。"
-	line "。"
+	text "さいきんスランプでさ。。"
 
 	para "つりぐがあくいの"
 	line "かなあ。"
@@ -418,8 +415,7 @@ CamperSpencerSeenText:
 	done
 
 CamperSpencerBeatenText:
-	text "まけはたのしくないよ。"
-	line "……"
+	text "まけはたのしくないよ。……"
 	done
 
 CamperSpencerAfterBattleText:

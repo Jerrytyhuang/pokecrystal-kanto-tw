@@ -21,7 +21,7 @@ LavenderPokecenterG1GentlemanScriptText:
 	done
 
 LavenderPokecenterG1LittleGirlScriptText:
-	text "カラカラのおははさんが"
+	text "カラカラのおかあさんが"
 	line "よ "
 	cont "ロケットだんからにげて"
 	cont "しんだのをみたんだ！"

@@ -137,14 +137,12 @@ GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "わたくしはここのしゃちょうです。"
-	line "。"
+	text "わたくしはここのしゃちょうです。。"
 	para "どんなポケモンよりも"
 	line "はやいれっしゃをつくる"
 	cont "のがゆめでした。"
 	para "ジョウトとカントーが"
-	line "ほんとうにちかづいた！"
-	cont "。"
+	line "ほんとうにちかづいた！。"
 	done
 
 GoldenrodMagnetTrainStation_MapEvents:

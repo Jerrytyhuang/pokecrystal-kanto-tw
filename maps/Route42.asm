@@ -244,8 +244,7 @@ FisherTullyAfterBattleText:
 
 HikerBenjaminSeenText:
 	text "そとはきもちいいな！"
-	line "じゆうってかんじだ！"
-	cont "！"
+	line "じゆうってかんじだ！！"
 	done
 
 HikerBenjaminBeatenText:

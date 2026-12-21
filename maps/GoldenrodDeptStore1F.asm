@@ -36,8 +36,7 @@ GoldenrodDeptStore1FGentlemanText:
 	text "このデパートは"
 	line "しなぞろえがすごいわ。"
 	para "ゲームコーナーでしか"
-	line "もらえないものもあるの。"
-	cont "。"
+	line "もらえないものもあるの。。"
 	done
 
 GoldenrodDeptStore1FPokefanFText:

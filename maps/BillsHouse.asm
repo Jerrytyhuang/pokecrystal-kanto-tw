@@ -287,7 +287,7 @@ BillsGrandpaOddishText:
 
 BillsGrandpaStaryuText:
 	text "からだのなかにあかいたまが"
-	line "あるうみへんのポケモンを"
+	line "あるうみべのポケモンを"
 	cont "しっておるか？"
 
 	para "ほしみたいなかたちで"

@@ -111,8 +111,7 @@ RadioTower4FFisherText:
 
 RadioTower4FDJMaryText:
 	text "クルミ：どうして？"
-	line "こんなめにあうの？"
-	cont "？"
+	line "こんなめにあうの？？"
 	para "ニャース たすけて！"
 	done
 
@@ -166,8 +165,7 @@ Executivem2BeatenText:
 
 Executivem2AfterBattleText:
 	text "みとめてやるから"
-	line "ひとつちゅうこくだ。"
-	cont "。"
+	line "ひとつちゅうこくだ。。"
 	para "いまのうちに"
 	line "ひきかえせ。"
 	done
@@ -181,8 +179,7 @@ GruntF4SeenText:
 	done
 
 GruntF4BeatenText:
-	text "あーあ やくたたず！"
-	line "！"
+	text "あーあ やくたたず！！"
 	done
 
 GruntF4AfterBattleText:

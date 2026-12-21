@@ -3,8 +3,7 @@ ToddLooksCuteLikeMeText:
 	text_ram wStringBuffer4
 	text_start
 	line "どんどんボクににて"
-	cont "かわいくなってきたよ！"
-	cont "！"
+	cont "かわいくなってきたよ！！"
 	done
 
 ToddDefeatedMonText:
@@ -79,8 +78,7 @@ ToddSavingUpForBargainSaleText:
 ToddLookingForwardToBattleText:
 	text "どこにいるんだい？"
 
-	para "はやくしょうぶしようよ"
-	line "！"
+	para "はやくしょうぶしようよ！"
 
 	para "ボク @"
 	text_ram wStringBuffer5
@@ -94,6 +92,5 @@ ToddHaveYouGoneToDepartmentStoreText:
 	cont "ボクはもうみてきたよ！"
 
 	para "おトクなものいっぱい"
-	line "だからはやくいこうよ！"
-	cont "！"
+	line "だからはやくいこうよ！！"
 	done

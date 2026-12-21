@@ -253,7 +253,7 @@ RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "きみのきょうちからのおかげで"
+	text "きみのきょうりょくのおかげで"
 	line "いせきのちょうさが"
 	cont "ずいぶんすすんだぞ。"
 
@@ -324,8 +324,7 @@ RuinsOfAlphResearchCenterComputerText_GotAllUnown:
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "まだつかえないようだ。"
-	line "……"
+	text "まだつかえないようだ。……"
 	done
 
 RuinsOfAlphResearchCenterUnownPrinterText:

@@ -133,7 +133,7 @@ SafariGateG1VipOkText:
 
 SafariGateG1NoMoneyText:
 	text "あら！"
-	line "おきんがあしりませんよ！"
+	line "おかねがたりませんよ！"
 	done
 
 SafariGateG1ComeAgainText:

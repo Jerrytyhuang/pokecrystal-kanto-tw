@@ -1,10 +1,6 @@
-	db "バリアー@" ; species name
+	db "バりアー@" ; species name
 	dw 13, 545 ; height (dm), weight (hg)
 
-	db   "ゆびさきにやどるふしぎな"
-	next "ちからでそらきをかため "
-	next "なんもないそらまに"
-
-	page "めにはみえない"
-	next "がんじょうなとうめいのかべを"
-	next "つくりだす。@"
+	db   "ゆびから でる なぞのパワーで"
+	next "まわりの くうきを かためて"
+	next "みえない かべを うみだすのだ@"

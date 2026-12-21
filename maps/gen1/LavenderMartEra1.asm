@@ -20,7 +20,7 @@ LavenderMartG1CooltrainerMScript:
 
 LavenderMartG1BaldingGuyScriptText:
 	text "たたかいのなかで"
-	line "ポケモンののうちからを"
+	line "ポケモンののうりょくを"
 	cont "あげるどうぐさがしてる。"
 	para "プラスパワーや"
 	line " "

@@ -19,7 +19,7 @@ SafariNorthRestG1ScientistScriptText:
 	line "みんなもって"
 	cont "かえっていいよ。"
 	para "ぜんぶひろおうとすると"
-	line "じかんがあしりないけどね"
+	line "じかんがたりないけどね"
 	done
 
 SafariNorthRestG1SafariZoneWorkerScriptText:

@@ -41,7 +41,7 @@ HikerJimBeatenText:
 	done
 
 HikerJimAfterBattleText:
-	text "はなふんしょうでくしゃみが"
+	text "かふんしょうでくしゃみが"
 	line "とまらないんだ！"
 	cont "ハッ…ハクション！"
 	done

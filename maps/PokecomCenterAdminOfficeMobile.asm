@@ -169,8 +169,7 @@ PokecomCenterAdminOfficeMobileComputer2Text:
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 	text "ケータイとアダプタを"
-	line "しっかりつないでね。"
-	cont "。"
+	line "しっかりつないでね。。"
 
 	para "でんぱのいいばしょで"
 	line "つかってね。"

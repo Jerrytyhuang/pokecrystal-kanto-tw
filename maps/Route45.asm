@@ -341,7 +341,7 @@ HikerMichaelSeenText:
 
 HikerMichaelBeatenText:
 	text "おれのポケモンまだ"
-	line "きあいがあしりないな！"
+	line "きあいがたりないな！"
 	done
 
 HikerMichaelAfterBattleText:
@@ -360,8 +360,7 @@ HikerParry3SeenText:
 	done
 
 HikerParry3BeatenText:
-	text "わはは！かんぱいだぜ！"
-	line "！"
+	text "わはは！かんぱいだぜ！！"
 	done
 
 HikerParryAfterBattleText:
@@ -380,8 +379,7 @@ HikerTimothySeenText:
 	para "なぜポケモンを"
 	line "そだてるのか？"
 
-	para "そこにいるからだ！"
-	line "！"
+	para "そこにいるからだ！！"
 	done
 
 HikerTimothyBeatenText:
@@ -419,7 +417,7 @@ BlackbeltKenji3BeatenText:
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "どうやらひじょうてだんが"
+	text "どうやらひじょうしゅだんが"
 	line "ひつようなようだな。"
 
 	para "もっとやまおくにこもって"
@@ -428,8 +426,7 @@ BlackbeltKenjiAfterBattleText:
 
 BlackbeltKenjiMorningText:
 	text "ちゅうはんのまえに"
-	line "もうひとがんばりだ！"
-	cont "。"
+	line "もうひとがんばりだ！。"
 	done
 
 BlackbeltKenjiNightText:
@@ -437,8 +434,7 @@ BlackbeltKenjiNightText:
 	line "やすんだから"
 	cont "ぜっこうちょうだぞ！"
 
-	para "しゅぎょうさいかいだ！"
-	line "！"
+	para "しゅぎょうさいかいだ！！"
 	done
 
 CooltrainermRyanSeenText:
@@ -447,8 +443,7 @@ CooltrainermRyanSeenText:
 	done
 
 CooltrainermRyanBeatenText:
-	text "きみはりっぱだよ！"
-	line "。"
+	text "きみはりっぱだよ！。"
 	done
 
 CooltrainermRyanAfterBattleText:
@@ -500,8 +495,7 @@ CamperQuentinBeatenText:
 	done
 
 CamperQuentinAfterBattleText:
-	text "バトルタワーいった？"
-	line "？"
+	text "バトルタワーいった？？"
 
 	para "あそこじゃまけたこと"
 	line "ないのに……"
@@ -509,7 +503,7 @@ CamperQuentinAfterBattleText:
 
 Route45SignText:
 	text "45ばんどうろ"
-	line "このさきやまどう"
+	line "このさきやまみち"
 	done
 
 Route45_MapEvents:

@@ -161,9 +161,9 @@ VermilionCityG1Gambler2ScriptText:
 
 VermilionCityG1Sailor2ScriptText:
 	text "サントアンヌごうは"
-	line "ゆうめいなごうかきゃくふねさ。"
+	line "ゆうめいなごうかきゃくせんさ。"
 	para "まいとしいちかいクチバみなとに"
-	line "よりみなとするんだ。"
+	line "きこうするんだ。"
 	done
 
 VermilionCityG1SignText:
@@ -197,15 +197,14 @@ VermilionCityG1HarborSignText:
 	done
 
 VermilionCityG1WelcomeText:
-	text "サントアンヌごうへ"
-	line "！"
+	text "サントアンヌごうへ！"
 	done
 
 VermilionCityG1FlashedTicketText:
 	text "<PLAYER>は"
 	line "チケットをみせた！"
 	para "よろしい！どうぞ"
-	line "ごじょうふねください！"
+	line "ごじょうせんください！"
 	done
 
 VermilionCityG1NoTicketText:
@@ -213,7 +212,7 @@ VermilionCityG1NoTicketText:
 	line "もっていない。"
 	para "もうしわけございません！"
 	para "チケットがないかたは"
-	line "ごじょうふねできません。"
+	line "ごじょうせんできません。"
 	done
 
 VermilionCityG1ShipSailedText:
@@ -238,8 +237,7 @@ VermilionCityG1MachopText:
 	done
 
 VermilionCityG1MachopStompText:
-	text "じめんをふみかためてる。"
-	line "。"
+	text "じめんをふみかためてる。。"
 	done
 
 VermilionCityG1JennyText:
@@ -255,8 +253,7 @@ VermilionCityG1JennyOfferText:
 	line "トレーナーなんだね！"
 	para "いたずらずきの"
 	line "ゼニガメをほごしたの"
-	para "めんどうをみてくれるかい"
-	line "？"
+	para "めんどうをみてくれるかい？"
 	done
 
 VermilionCityG1JennyTakeText:

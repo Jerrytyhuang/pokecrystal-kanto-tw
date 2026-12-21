@@ -218,7 +218,7 @@ AcademyEarlNoMoreToTeachText:
 EarlsPokemonAcademyYoungster1Text:
 	text "せんせいのノートの"
 	line "メモをとってるんだ。"
-	para "くろいたのことも"
+	para "こくばんのことも"
 	line "うつさないとな。"
 	done
 
@@ -245,7 +245,7 @@ EarlsPokemonAcademyYoungster2Text:
 	done
 
 AcademyBlackboardText:
-	text "くろいたにポケモンの"
+	text "こくばんにポケモンの"
 	line "じょうたいいじょうについて"
 	cont "かいてある。"
 	done
@@ -288,7 +288,7 @@ AcademySleepText:
 AcademyBurnText:
 	text "やけどはどんどん"
 	line "たいりょくがへる。"
-	para "こうげきちからもさがるぞ。"
+	para "こうげきりょくもさがるぞ。"
 	para "たたかいのあとも"
 	line "きえない。"
 	para "なおすには"

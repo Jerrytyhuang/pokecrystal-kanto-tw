@@ -186,8 +186,7 @@ SunnyGivesGiftText2:
 	done
 
 SunnyGaveGiftText:
-	text "ニチコ「それはね…"
-	line "……"
+	text "ニチコ「それはね………"
 
 	para "えーっと…"
 

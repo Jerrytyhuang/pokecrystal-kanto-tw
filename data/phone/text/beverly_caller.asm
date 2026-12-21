@@ -27,8 +27,7 @@ BeverlyLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text "。"
-	cont "ちょっぴりおこれたわ"
-	cont "。"
+	cont "ちょっぴりおこれたわ。"
 	done
 
 BeverlyHangUpText:
@@ -42,8 +41,7 @@ BeverlyFoundItemText:
 
 	para "よかったら"
 	line "ひとつあげるわ。"
-	cont "おはなしのおれいよ。"
-	cont "。"
+	cont "おはなしのおれいよ。。"
 
 	para "@"
 	text_ram wStringBuffer5

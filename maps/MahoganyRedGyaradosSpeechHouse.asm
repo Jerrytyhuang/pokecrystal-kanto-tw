@@ -49,7 +49,7 @@ MahoganyRedGyaradosSpeechHouseTeacherText:
 
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
 	text "ラジオからへんな"
-	line "わらいこえがきこえて…"
+	line "わらいごえがきこえて…"
 	cont "なんだかふきみだわ。"
 	done
 

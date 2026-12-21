@@ -117,7 +117,7 @@ PokemaniacLarryBeatenText:
 
 PokemaniacLarryAfterBattleText:
 	text "まいしゅうきんようびになると"
-	line "どうくつのおくからなきこえが"
+	line "どうくつのおくからなきごえが"
 	cont "きこえるんだって。"
 	done
 
@@ -151,7 +151,7 @@ FirebreatherBillBeatenText:
 
 FirebreatherBillAfterBattleText:
 	text "しゅうまつになるとどうくつの"
-	line "おくからへんななきこえが"
+	line "おくからへんななきごえが"
 	cont "きこえてくるんだ。"
 	done
 

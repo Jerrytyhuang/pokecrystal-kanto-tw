@@ -30,8 +30,7 @@ JoseLostAMonText:
 
 	para "つかまえるはずが"
 	line "おもったよりはやくにげ"
-	cont "られちゃったよ。"
-	cont "。"
+	cont "られちゃったよ。。"
 	done
 
 JoseBattleRematchText:

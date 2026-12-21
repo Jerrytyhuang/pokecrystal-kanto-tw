@@ -56,7 +56,7 @@ TrainerPokemonTower4FG1BBeatenText:
 	done
 
 TrainerPokemonTower4FG1BAfterText:
-	text "ゆうれいのせいからだが"
+	text "ゆうれいのしょうたいが"
 	line "ぜんぜん"
 	cont "わからないの。"
 	done

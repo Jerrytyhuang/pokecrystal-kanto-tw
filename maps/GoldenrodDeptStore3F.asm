@@ -31,8 +31,7 @@ GoldenrodDeptStore3FSuperNerdText:
 	text "お おれはとにかく"
 	line "せっかちなんだ！"
 	para "しょうぶではいつも"
-	line "スピーダーをつかうぜ。"
-	cont "！"
+	line "スピーダーをつかうぜ。！"
 	done
 
 GoldenrodDeptStore3FRockerText:

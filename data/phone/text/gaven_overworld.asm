@@ -45,9 +45,7 @@ GavenPhoneFullText:
 	done
 
 GavenRematchText:
-	text "やあ！まってたぜ！"
-	line "！"
+	text "やあ！まってたぜ！！"
 
-	para "こんどこそかつぞ！"
-	line "！"
+	para "こんどこそかつぞ！！"
 	done

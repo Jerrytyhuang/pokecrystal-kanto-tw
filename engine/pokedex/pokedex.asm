@@ -1175,7 +1175,7 @@ Pokedex_DrawDexEntryScreenBG:
 .Weight:
 	db "おもさ　？？．？", -1
 .MenuItems:
-	db $3b, " せつめい ありか なきこえ きろく ", -1
+	db $3b, " せつめい ありか なきごえ きろく ", -1
 
 Pokedex_DrawOptionScreenBG:
 	call Pokedex_FillBackgroundColor2

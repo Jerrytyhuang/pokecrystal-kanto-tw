@@ -76,8 +76,7 @@ MomCheckBalanceText:
 	text_ram wStringBuffer3
 	text "たまってるわよ。"
 
-	para "これからもためとく？"
-	line "？"
+	para "これからもためとく？？"
 	done
 
 MomImportantToSaveText:
@@ -98,8 +97,7 @@ MomYouveSavedText:
 	text_ram wStringBuffer3
 	text "たまってるわよ。"
 
-	para "またちょきんはじめる？"
-	line "？"
+	para "またちょきんはじめる？？"
 	done
 
 MomOKIllSaveText:

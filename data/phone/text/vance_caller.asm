@@ -24,8 +24,7 @@ VanceLostAMonText:
 	cont "@"
 	text_ram wStringBuffer4
 	text "にがしちゃったんだ。"
-	cont "そらをとぶで"
-	cont "。"
+	cont "そらをとぶで。"
 
 	para "おっかけたかったぜ…"
 	line "オレはいま"

@@ -827,7 +827,7 @@ RocketBaseB2FTransmitterText:
 	text "これがへんなでんぱを"
 	line "だしているきかいだ。"
 
-	para "ぜんちからでうごいてる！"
+	para "ぜんりょくでうごいてる！"
 	done
 
 RocketBaseB2FDeactivateTransmitterText:

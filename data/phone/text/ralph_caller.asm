@@ -43,8 +43,7 @@ RalphBattleRematchText:
 	text "ひとしょうぶしてみるか"
 	line "な？"
 
-	para "よし きまりじゃ！"
-	line "！"
+	para "よし きまりじゃ！！"
 
 	para "わかいのにはなしがわかる"
 	line "ねえ。"
@@ -60,8 +59,7 @@ RalphHangUpText:
 	done
 
 RalphItemText:
-	text "きいてくれ イタタ"
-	line "！"
+	text "きいてくれ イタタ！"
 
 	para "すまん！いま"
 	line "@"
@@ -86,8 +84,7 @@ RalphItemText:
 
 RalphNoItemText:
 	text "そうじゃな。めずら"
-	line "しいのをさがしちゅうか"
-	cont "。"
+	line "しいのをさがしちゅうか。"
 
 	para "でもさいきんつれるのは"
 	line "コイキングばかり…"
@@ -107,8 +104,7 @@ RalphReminderText:
 RalphHurryText:
 	text "おーい どうした？"
 
-	para "ハリーセンつりに"
-	line "？"
+	para "ハリーセンつりに？"
 
 	para "32ばんどうろだ。"
 	line "はやくおいで！"

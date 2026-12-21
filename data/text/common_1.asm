@@ -121,8 +121,7 @@ _PasscodeSetText::
 	text "パスワードが きまった"
 
 	para "つぎから フォルダを"
-	line "ひらくとき いれてね。"
-	cont "。"
+	line "ひらくとき いれてね。。"
 
 	para ""
 	done
@@ -209,18 +208,15 @@ _OakTimeIsItText::
 ; Mobile Adapter
 
 _ThereIsNothingConnectedText:: ; unreferenced
-	text "なにも つながってない"
-	line "。"
+	text "なにも つながってない。"
 	done
 
 _CheckCellPhoneAdapterText:: ; unreferenced
-	text "けいたいアダプタを"
-	line "。"
+	text "けいたいアダプタを。"
 	done
 
 _CheckCDMAAdapterText:: ; unreferenced
-	text "シーディーエムエーアダプタを"
-	line "。"
+	text "シーディーエムエーアダプタを。"
 	done
 
 _CheckDOCOMOPHSAdapterText:: ; unreferenced
@@ -263,8 +259,7 @@ _NothingToChooseText::
 	prompt
 
 _WhichSidePutOnText::
-	text "どちらに おきますか？"
-	line "？"
+	text "どちらに おきますか？？"
 	done
 
 _WhichSidePutAwayText::
@@ -335,8 +330,7 @@ _LookAdorableDecoText::
 
 _LookGiantDecoText::
 	text "おおきな ぬいぐるみだ！"
-	line "フワフワできもちいい！"
-	cont "。"
+	line "フワフワできもちいい！。"
 	done
 
 _MomHiHowAreYouText::
@@ -679,7 +673,7 @@ _OPT_StimulatingText::
 
 _OPT_GuardedText::
 	text_start
-	line "ようこころぶかいわね。"
+	line "ようじんぶかいわね。"
 	done
 
 _OPT_LovelyText::
@@ -1108,8 +1102,7 @@ _EnemyUsedOnText::
 	prompt
 
 _ThatCantBeUsedRightNowText:: ; unreferenced
-	text "いまは つかえない。"
-	line "。"
+	text "いまは つかえない。。"
 	prompt
 
 _ThatItemCantBePutInThePackText:: ; unreferenced
@@ -1129,8 +1122,7 @@ _RemainingTimeText:: ; unreferenced
 	done
 
 _YourMonsHPWasHealedText:: ; unreferenced
-	text "ポケモンの たいりょくかいふく！"
-	line "。"
+	text "ポケモンの たいりょくかいふく！。"
 	prompt
 
 _WarpingText:: ; unreferenced
@@ -1138,8 +1130,7 @@ _WarpingText:: ; unreferenced
 	done
 
 _ChangeWhichNumberText:: ; unreferenced
-	text "どの すうじを かえる？"
-	line "？"
+	text "どの すうじを かえる？？"
 	done
 
 _WillYouPlayWithMonText:: ; unreferenced
@@ -1239,8 +1230,7 @@ _ClosingLinkText::
 	done
 
 _ClearTimeLimitText:: ; unreferenced
-	text "じかんせいげんをけす？"
-	line "？"
+	text "じかんせいげんをけす？？"
 	done
 
 _TimeLimitWasClearedText:: ; unreferenced
@@ -1550,8 +1540,7 @@ _MomLeavingText3::
 	text "きをつけて ね。"
 
 	para "ポケモンは パートナー"
-	line "ちからを あわせてね。"
-	cont "。"
+	line "ちからを あわせてね。。"
 
 	para "さあいってらっしゃい！"
 	done
@@ -1638,8 +1627,7 @@ _DayCareManIntroText::
 
 _DayCareManIntroEggText::
 	text "そだてや じいさんじゃ"
-	line "タマゴの ことは"
-	cont "？"
+	line "タマゴの ことは？"
 
 	para "ばあさんと ふたりで"
 	line "そだてて おったらな "
@@ -1656,8 +1644,7 @@ _DayCareManIntroEggText::
 	done
 
 _DayCareLadyIntroText::
-	text "そだてや ばあさんじゃ"
-	line "。"
+	text "そだてや ばあさんじゃ。"
 
 	para "ポケモンを あずかって"
 	line "そだてて やろうか？"
@@ -1665,8 +1652,7 @@ _DayCareLadyIntroText::
 
 _DayCareLadyIntroEggText::
 	text "そだてや ばあさんじゃ"
-	line "タマゴの ことは"
-	cont "？"
+	line "タマゴの ことは？"
 
 	para "じいさんと ふたりで"
 	line "そだてて おったらな "
@@ -1821,8 +1807,7 @@ _IllKeepItThanksText::
 
 _NoRoomForEggText::
 	text "てもちがいっぱいじゃ。"
-	line "あとで きておくれ。"
-	cont "。"
+	line "あとで きておくれ。。"
 	done
 
 _WhichMonPhotoText::

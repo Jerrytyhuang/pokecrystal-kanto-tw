@@ -1,10 +1,6 @@
-	db "おおつの@" ; species name
+	db "おおツノ@" ; species name
 	dw 14, 712 ; height (dm), weight (hg)
 
-	db   "ぬけおちたツノに"
-	next "ついているまるいたまを"
-	next "こなにしてにおいを"
-
-	page "かぐと ぐっすり"
-	next "ねむることができる"
-	next "ふしぎなこうかがある。@"
+	db   "ぬけおちた ツノの ねもとの"
+	next "まるい たまを こなにして のむと"
+	next "ぐっすり ねむれる といわれる@"

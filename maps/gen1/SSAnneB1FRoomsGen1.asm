@@ -84,8 +84,7 @@ TrainerSSAnneB1FG1SailorBBeatenText:
 
 TrainerSSAnneB1FG1SailorBAfterText:
 	text "クチバの つりおやじに"
-	line "あったか？"
-	cont "？"
+	line "あったか？？"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
@@ -105,8 +104,7 @@ TrainerSSAnneB1FG1SailorCAfterText:
 
 TrainerSSAnneB1FG1SailorDSeenText:
 	text "げんきな こぞうは"
-	line "すきだぜ！"
-	cont "！"
+	line "すきだぜ！！"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:

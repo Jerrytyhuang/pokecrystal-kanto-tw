@@ -24,6 +24,5 @@ UnknownTougherThanEverText:
 	line "まえよりたくましく"
 	cont "なってきたよ。"
 
-	para "ボクよりつよいかもな。"
-	line "！"
+	para "ボクよりつよいかもな。！"
 	done

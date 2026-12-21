@@ -273,7 +273,7 @@ JanineText_ApplyMyself:
 	text "アンズ:わたしも"
 	line "もっとしゅぎょうしなきゃ！"
 
-	para "おちちさまやあなたより"
+	para "おとうさまやあなたより"
 	line "つよくなってみせるわ！"
 	done
 

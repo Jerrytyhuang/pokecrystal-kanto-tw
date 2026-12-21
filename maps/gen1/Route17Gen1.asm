@@ -198,7 +198,7 @@ TrainerRoute17G1HAfterText:
 
 TrainerRoute17G1ISeenText:
 	text "いいじてんしゃだな！"
-	line "のりこころちはどうだ？"
+	line "のりごこちはどうだ？"
 	done
 
 TrainerRoute17G1IBeatenText:
@@ -216,7 +216,7 @@ TrainerRoute17G1JSeenText:
 	done
 
 TrainerRoute17G1JBeatenText:
-	text "まんあしした"
+	text "まんぞくした"
 	line "かよ？"
 	done
 

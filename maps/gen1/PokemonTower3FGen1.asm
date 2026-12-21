@@ -38,7 +38,7 @@ TrainerPokemonTower3FG1ABeatenText:
 
 TrainerPokemonTower3FG1AAfterText:
 	text "シルバースコープなら"
-	line "ゆうれいのせいからだが"
+	line "ゆうれいのしょうたいが"
 	cont "はっきりわかるよ。"
 	done
 

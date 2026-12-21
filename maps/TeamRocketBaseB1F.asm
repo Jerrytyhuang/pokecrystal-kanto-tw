@@ -702,7 +702,7 @@ TeamRocketBaseB1FSecurityCameraText:
 	text "ペルシアンのぞうだ…"
 
 	para "めがあやしく"
-	line "ひかりっている。"
+	line "ひかっている。"
 	done
 
 TeamRocketBaseB1FSecretSwitchText:

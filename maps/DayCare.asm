@@ -74,8 +74,7 @@ DayCareBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Text_GrampsLookingForYou:
-	text "おじいさんが"
-	line "。"
+	text "おじいさんが。"
 	done
 
 Text_DayCareManTalksAboutEggTicket: ; unreferenced

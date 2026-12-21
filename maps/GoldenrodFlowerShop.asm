@@ -88,7 +88,7 @@ GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
 	cont "みたことある？"
 	para "いもうとったらきいてすぐ"
 	line "みにいっちゃって……"
-	para "こころはいだわ……あぶなく"
+	para "しんぱいだわ……あぶなく"
 	line "ないのかしら？"
 	done
 
@@ -101,7 +101,7 @@ GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
 	text "あら アカネちゃんに"
 	line "かったのね……"
-	para "それならやすこころだわ。"
+	para "それならあんしんだわ。"
 	line "ゼニガメじょうろを"
 	cont "かしてあげるね！"
 	done

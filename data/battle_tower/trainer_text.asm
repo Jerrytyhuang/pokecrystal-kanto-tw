@@ -33,7 +33,7 @@ _BTWinM2Text:
 
 _BTGreetingM3Text:
 	text "かくごしろ！"
-	line "ぜんちからでせめるぞ！"
+	line "ぜんりょくでせめるぞ！"
 	done
 
 _BTLossM3Text:
@@ -215,7 +215,7 @@ _BTGreetingM14Text:
 
 _BTLossM14Text:
 	text "そんなポケモンじゃ"
-	line "まだまだあしりないな！"
+	line "まだまだたりないな！"
 	done
 
 _BTWinM14Text:
@@ -244,17 +244,17 @@ _BTGreetingM16Text:
 	done
 
 _BTLossM16Text:
-	text "あくいな！おれのほうが"
+	text "わるいな！おれのほうが"
 	line "かちたかったんだ！"
 	done
 
 _BTWinM16Text:
 	text "わはは！おめでとう！"
-	line "ぜんちからはつくしたよ！"
+	line "ぜんりょくはつくしたよ！"
 	done
 
 _BTGreetingM17Text:
-	text "おれのポケモンわざじゅつは"
+	text "おれのポケモンぎじゅつは"
 	line "かみわざレベルだぞ！"
 	done
 
@@ -310,7 +310,7 @@ _BTGreetingM20Text:
 	done
 
 _BTLossM20Text:
-	text "あくくないね。わたくしが"
+	text "わるくないね。わたくしが"
 	line "すこしつよかっただけさ。"
 	done
 
@@ -321,7 +321,7 @@ _BTWinM20Text:
 
 _BTGreetingM21Text:
 	text "このさきどうなるか"
-	line "こころはいになってきたよ。"
+	line "しんぱいになってきたよ。"
 
 	para "わたくしのポケモンは"
 	line "つよすぎるからね。"
@@ -363,7 +363,7 @@ _BTLossM23Text:
 	done
 
 _BTWinM23Text:
-	text "まだまだみちからが"
+	text "まだまだみりょくが"
 	line "みじゅくみたいだね…"
 	done
 
@@ -419,7 +419,7 @@ _BTGreetingF2Text:
 
 _BTLossF2Text:
 	text "ほんとうにさいこうに"
-	line "みちからまとでしょ？"
+	line "みりょくてきでしょ？"
 	done
 
 _BTWinF2Text:
@@ -454,7 +454,7 @@ _BTLossF4Text:
 
 _BTWinF4Text:
 	text "わあ！これですこしは"
-	line "まんあししてくれた？"
+	line "まんぞくしてくれた？"
 	done
 
 _BTGreetingF5Text:
@@ -548,7 +548,7 @@ _BTWinF10Text:
 	done
 
 _BTGreetingF11Text:
-	text "しんめんめにしょうぶするき"
+	text "まじめにしょうぶするき"
 	line "はあるのかしら？"
 	done
 

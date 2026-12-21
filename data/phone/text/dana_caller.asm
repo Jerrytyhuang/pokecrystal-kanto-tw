@@ -24,8 +24,7 @@ DanaLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "にまたにげられたの！"
-	line "。"
+	para "にまたにげられたの！。"
 
 	para "あとすこしだったのに"
 	line "ほんのちょっとで"
@@ -70,14 +69,12 @@ DanaCanYouWaitABitLongerText:
 	line "これはじぶんのぶん"
 	cont "にしておくの。"
 
-	para "もうちょっとまってね"
-	line "？"
+	para "もうちょっとまってね？"
 	done
 
 DanaReminderText:
 	text "もしもし！しょうぶの"
-	line "やくそくわすれてない？"
-	cont "？"
+	line "やくそくわすれてない？？"
 
 	para "あたしは@"
 	text_ram wStringBuffer5

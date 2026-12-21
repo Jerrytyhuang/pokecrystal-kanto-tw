@@ -278,7 +278,7 @@ SurfGuyLikeADanceText:
 SurfGuySurfExplanationText:
 	text "それは「なみのり」。"
 
-	para "ポケモンがみずじょうを"
+	para "ポケモンがすいじょうを"
 	line "およいですすめるわざじゃ。"
 	done
 

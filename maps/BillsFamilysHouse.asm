@@ -113,8 +113,7 @@ BillTakeThisEeveeText:
 	para "タイムカプセルを"
 	line "ちょうせいしてたらきたんだ"
 	para "だれかがめんどうをみないと"
-	line "でもそとにでるのはにがて"
-	cont "。"
+	line "でもそとにでるのはにがて。"
 	para "いっしょにぼうけんして"
 	line "くれないか <PLAYER>？"
 	done
@@ -129,8 +128,7 @@ BillImCountingOnYouText:
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER>はイーブイ"
-	line "！"
+	text "<PLAYER>はイーブイ！"
 	done
 
 BillEeveeMayEvolveText:
@@ -146,8 +144,7 @@ BillPartyFullText:
 	done
 
 BillNoEeveeText:
-	text "うーん……こまったな"
-	line "……"
+	text "うーん……こまったな……"
 	done
 
 BillPopWontWorkText:
@@ -170,15 +167,14 @@ BillsMomText_BeforeEcruteak:
 BillsMomText_AfterEcruteak:
 	text "しゅじんはむかしポケモン"
 	line "マニアとよばれてたの"
-	cont "マサキはおちちさんに"
+	cont "マサキはおとうさんに"
 	cont "にたのね。"
 	done
 
 BillsYoungerSisterUsefulNumberText:
 	text "きみトレーナー？"
 	para "それならべんりな"
-	line "でんわばんごうをあげるよ！"
-	cont "。"
+	line "でんわばんごうをあげるよ！。"
 	done
 
 RecordedBillsNumberText:

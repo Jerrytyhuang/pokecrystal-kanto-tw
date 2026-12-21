@@ -142,7 +142,7 @@ MoomooWeakMooText:
 	done
 
 Route39BarnItsCryIsWeakText:
-	text "よわよわしいなきこえだ"
+	text "よわよわしいなきごえだ"
 	done
 
 MoomooHappyMooText:

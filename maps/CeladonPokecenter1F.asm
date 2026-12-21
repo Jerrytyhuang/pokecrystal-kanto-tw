@@ -101,7 +101,7 @@ EusineLeavesCeladonText:
 	line "にじいろのポケモンが"
 	cont "あらわれたらしい。"
 
-	para "からだちからもかいふくした"
+	para "たいりょくもかいふくした"
 	line "エンジュへいくよ。"
 
 	para "またあとであおう "

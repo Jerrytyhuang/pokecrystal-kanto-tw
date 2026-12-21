@@ -48,7 +48,7 @@ ErinPackFullText:
 	text "ざんねん！バッグが"
 	line "いっぱいみたい……"
 
-	para "またいまたびあげるね。"
+	para "またこんどあげるね。"
 	done
 
 ErinRematchGiftText:

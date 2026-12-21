@@ -43,8 +43,7 @@ TrainerHouse1FReceptionistText:
 	line "にゅうじょうできます。"
 
 	para "ちかでうでききのあいてと"
-	line "れんしゅうしあいができますよ"
-	cont "。"
+	line "れんしゅうしあいができますよ。"
 	done
 
 TrainerHouse1FCooltrainerMText:

@@ -269,7 +269,7 @@ SchoolboyDudleyBeatenText:
 	done
 
 SchoolboyDudleyAfterBattleText:
-	text "ぜんちからをつくした。"
+	text "ぜんりょくをつくした。"
 	line "くいはないよ。"
 	done
 
@@ -283,7 +283,7 @@ LassEllenBeatenText:
 	done
 
 LassEllenAfterBattleText:
-	text "ぜんちからをつくした。"
+	text "ぜんりょくをつくした。"
 	line "くいはないよ。"
 	done
 
@@ -297,7 +297,7 @@ SchoolboyJoeBeatenText:
 	done
 
 SchoolboyJoeAfterBattleText:
-	text "ぜんちからをつくした。"
+	text "ぜんりょくをつくした。"
 	line "くいはないよ。"
 	done
 
@@ -311,7 +311,7 @@ LassLauraBeatenText:
 	done
 
 LassLauraAfterBattleText:
-	text "ぜんちからをつくした。"
+	text "ぜんりょくをつくした。"
 	line "くいはないよ。"
 	done
 
@@ -325,7 +325,7 @@ CamperLloydBeatenText:
 	done
 
 CamperLloydAfterBattleText:
-	text "ぜんちからをつくした。"
+	text "ぜんりょくをつくした。"
 	line "くいはないよ。"
 	done
 
@@ -339,7 +339,7 @@ LassShannonBeatenText:
 	done
 
 LassShannonAfterBattleText:
-	text "ぜんちからをつくした。"
+	text "ぜんりょくをつくした。"
 	line "くいはないよ。"
 	done
 
@@ -369,7 +369,7 @@ CooltrainermKevinNuggetText:
 	done
 
 CooltrainermKevinSeenText:
-	text "きみのじつちからをみて"
+	text "きみのじつりょくをみて"
 	line "じぶんもどこまで"
 	cont "やれるかためしたい。"
 
@@ -389,7 +389,7 @@ CooltrainermKevinAfterBattleText:
 	done
 
 BillsHouseSignText:
-	text "うみへんのこや"
+	text "うみべのこや"
 	line "マサキのいえ"
 	done
 

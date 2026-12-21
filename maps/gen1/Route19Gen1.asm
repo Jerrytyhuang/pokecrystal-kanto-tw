@@ -78,7 +78,7 @@ TrainerRoute19G1AAfterText:
 
 TrainerRoute19G1BSeenText:
 	text "まてよ！"
-	line "こころぞうまひ"
+	line "しんぞうまひ"
 	cont "おこしちまうぞ！"
 	done
 
@@ -109,7 +109,7 @@ TrainerRoute19G1CAfterText:
 	done
 
 TrainerRoute19G1DSeenText:
-	text "みずたいらせんのむこうには"
+	text "すいへいせんのむこうには"
 	line "なんがあるのかな？"
 	done
 
@@ -170,7 +170,7 @@ TrainerRoute19G1GAfterText:
 	done
 
 TrainerRoute19G1HSeenText:
-	text "みずえいはさいこう！"
+	text "すいえいはさいこう！"
 	line "ひやけはさいあく！"
 	done
 

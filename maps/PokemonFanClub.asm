@@ -185,7 +185,7 @@ PokemonFanClubReceptionistText:
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
 	text "ピッピがゆびをふるで"
-	line "ゆびをゆらすしくさが"
+	line "ゆびをゆらすしぐさが"
 	cont "ちょうかわいいの！"
 	done
 
@@ -204,7 +204,7 @@ PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
 
 	para "いつかほんもののピッピと"
 	line "ともだちになるから"
-	cont "こころはいしないで！"
+	cont "しんぱいしないで！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:

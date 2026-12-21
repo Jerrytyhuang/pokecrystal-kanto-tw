@@ -291,7 +291,7 @@ SaffronGymG1SabrinaIntroText:
 	text "あなたが くることは"
 	line "まえからわかってたわ！"
 	para "わたくしはちいさいころから"
-	line "ちょうのうちからがあったの。"
+	line "ちょうのうりょくがあったの。"
 	para "はじめに おぼえたのは"
 	line "ねんりきで スプーンを"
 	cont "まげる ことだったわ。"
@@ -304,7 +304,7 @@ SaffronGymG1SabrinaIntroText:
 SaffronGymG1SabrinaWinText:
 	text "おどろいたわ！"
 	line "でも まけは まけね。"
-	para "つとむちからがあしりなかった"
+	para "どりょくがたりなかった"
 	line "と みとめるわ！"
 	para "ゴールドバッジ を"
 	line "てにいれた わよ！"
@@ -350,7 +350,7 @@ SaffronGymG1NoRoomText:
 
 SaffronGymG1AfterText:
 	text "だれに でも"
-	line "ちょうのうちからはあるわ。"
+	line "ちょうのうりょくはあるわ。"
 	para "ただ みんな"
 	line "きづいて いない"
 	cont "だけ なのよ！"
@@ -382,7 +382,7 @@ SaffronGymG1GuideText:
 	text "ようみらいのチャンピオン"
 	para "ナツメの ポケモンは"
 	line "ちからじゃ なく"
-	cont "ちょうのうちからだぜ！"
+	cont "ちょうのうりょくだぜ！"
 	para "かくとう ポケモンは"
 	line "エスパーが にがてだ！"
 	para "パンチを だすまえに"

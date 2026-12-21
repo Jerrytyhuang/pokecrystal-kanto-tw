@@ -1,10 +1,6 @@
-	db "1ぽんヅノ@" ; species name
+	db "１ぽんヅノ@" ; species name
 	dw 15, 540 ; height (dm), weight (hg)
 
-	db   "じまんのかいりきで"
-	next "たいじゅうの"
-	next "100ばいのおもさも"
-
-	page "らくらくと"
-	next "もちあげて"
-	next "なげとばしてしまう。@"
+	db   "ものすごい かいりきの もちぬし。"
+	next "じぶんの たいじゅうの １００ばいの"
+	next "おもさでも らくに ぶんなげる@"

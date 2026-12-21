@@ -109,7 +109,7 @@ GoldenrodClangText:
 	done
 
 GoldenrodVendingNoMoneyText:
-	text "おきんがあしりないや。"
+	text "おかねがたりないや。"
 	done
 
 GoldenrodVendingNoSpaceText:

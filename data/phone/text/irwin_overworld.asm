@@ -41,6 +41,5 @@ IrwinPhoneFullText:
 	text "でんわちょうがもう"
 	line "いっぱいみたいだ……"
 
-	para "にんきものなんだね！"
-	line "……"
+	para "にんきものなんだね！……"
 	done

@@ -44,7 +44,7 @@ Route22GateG1PushBackMovement:
 
 
 Route22GateG1NoBadgeText:
-	text "ほんとうのじつちからをもつ"
+	text "ほんとうのじつりょくをもつ"
 	line "トレーナーだけが"
 	cont "ここをとおれるのだ。"
 	para "まだグレーバッジを"

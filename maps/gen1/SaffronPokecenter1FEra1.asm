@@ -24,7 +24,7 @@ SaffronPokecenterG1BeautyScriptText:
 SaffronPokecenterG1GentlemanScriptText:
 	text "シルフカンパニーは"
 	line "とてもゆうめいだけど……"
-	para "めたつかいしゃだから"
+	para "めだつかいしゃだから"
 	line "ねらわれるきけんも"
 	cont "おおきいんだろうね。"
 	done

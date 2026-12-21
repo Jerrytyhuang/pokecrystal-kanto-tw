@@ -181,8 +181,7 @@ CeruleanCityG1SuperNerd2ScriptText:
 	done
 
 CeruleanCityG1OfficerScriptText:
-	text "ここの ひとが"
-	line "。"
+	text "ここの ひとが。"
 	para "ロケットだんの"
 	line "しわざだ！"
 	para "けいさつでも"
@@ -213,8 +212,7 @@ CeruleanCityG1SignText:
 CeruleanCityG1TrainerTipsText:
 	text "トレーナーの ヒント"
 	para "しんかの とちゅうで"
-	line "ビーボタンで キャンセル！"
-	cont "。"
+	line "ビーボタンで キャンセル！。"
 	done
 
 CeruleanCityG1BikeShopSignText:
@@ -238,8 +236,7 @@ CeruleanCityG1RivalBeforeText:
 	line "つよくて かしこい"
 	cont "ポケモンが たくさん！"
 	para "どんな ポケモンか"
-	line "みせてみろよ <PLAYER>"
-	cont "！"
+	line "みせてみろよ <PLAYER>！"
 	done
 
 CeruleanCityG1RivalWinText:
@@ -312,8 +309,7 @@ CeruleanCityG1ElectrodeText2:
 	done
 
 CeruleanCityG1ElectrodeText3:
-	text "マルマイン スピード！"
-	line "！"
+	text "マルマイン スピード！！"
 	para "ちがう！ そうじゃない"
 	para "そだてるのは むずかしい"
 	para "いうことを きくかは"

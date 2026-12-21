@@ -154,7 +154,7 @@ HikerTimBeatenText:
 
 HikerTimAfterBattleText:
 	text "しょうぶでだいじなのは"
-	line "しゅうちゅうちからだね。"
+	line "しゅうちゅうりょくだね。"
 	done
 
 HikerSidneySeenText:

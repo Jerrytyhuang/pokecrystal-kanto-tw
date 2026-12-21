@@ -3,8 +3,7 @@ ErinMonIsMuchStrongerText:
 	text "の @"
 	text_ram wStringBuffer4
 	text_start
-	line "つよく なったよ！"
-	cont "！"
+	line "つよく なったよ！！"
 	done
 
 ErinDefeatedMonText:
@@ -55,8 +54,7 @@ ErinWorkingHardText:
 
 ErinComeBattleText:
 	text "あっ <PLAY_G>！"
-	line "エリンと しょうぶよ！"
-	cont "！"
+	line "エリンと しょうぶよ！！"
 
 	para "ばしょは @"
 	text_ram wStringBuffer5

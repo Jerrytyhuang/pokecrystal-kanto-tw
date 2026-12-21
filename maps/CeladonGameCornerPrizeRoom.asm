@@ -210,7 +210,7 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 CeladonGameCornerPrizeRoomGentlemanText:
 	text "ポリゴンがほしいのに"
 	line "コインがあと100まい"
-	cont "あしりないんだ……"
+	cont "たりないんだ……"
 	done
 
 CeladonGameCornerPrizeRoomPharmacistText:
@@ -224,7 +224,7 @@ else
 	para "れいせいにならないと…"
 
 	para "あつくなったら"
-	line "おきんをぜんぶ"
+	line "おかねをぜんぶ"
 	cont "スッちまう……"
 	done
 endc
@@ -253,7 +253,7 @@ CeladonPrizeRoom_HereYouGoText:
 
 CeladonPrizeRoom_NotEnoughCoinsText:
 	text "コインが"
-	line "あしりませんよ。"
+	line "たりませんよ。"
 	done
 
 CeladonPrizeRoom_NotEnoughRoomText:

@@ -134,7 +134,7 @@ PewterGymG1BrockIntroText:
 	line "みんな いわタイプだ！"
 	para "それでも いどむのか？"
 	line "いいぜ！ きみの"
-	cont "じつちからを みせてみろ！"
+	cont "じつりょくを みせてみろ！"
 	done
 
 PewterGymG1BrockWinText:
@@ -213,7 +213,7 @@ PewterGymG1RematchAfterText:
 PewterGymG1CamperSeenText:
 	text "まてよ こぞう！"
 	para "タケシに いどむには"
-	line "なんひかりねんも はやいぜ！"
+	line "なんこうねんも はやいぜ！"
 	done
 
 PewterGymG1CamperBeatenText:

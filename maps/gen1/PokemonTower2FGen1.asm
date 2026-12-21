@@ -130,10 +130,10 @@ PokemonTower2FG1RivalDexText:
 
 PokemonTower2FG1ChannelerScriptText:
 	text "わしらにもあの"
-	line "ばけてるゆうれいのせいからだが"
+	line "ばけてるゆうれいのしょうたいが"
 	cont "わからんのだ！"
 	para "シルフスコープが"
-	line "あればせいからだが"
+	line "あればしょうたいが"
 	cont "みえるかもしれん。"
 	done
 PokemonTower2FGen1_MapEvents:

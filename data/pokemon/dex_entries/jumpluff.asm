@@ -1,10 +1,6 @@
 	db "わたくさ@" ; species name
 	dw 8, 30 ; height (dm), weight (hg)
 
-	db   "どんなにはげしい"
-	next "かぜのなかでも"
-	next "わたげをじゆうに"
-
-	page "あやつって"
-	next "せかいじゅうの"
-	next "すきなところへいく。@"
+	db   "どんな かぜに あおられても"
+	next "わたげを じざいに あやつって"
+	next "せかいの すきなところへ いける@"

@@ -81,7 +81,7 @@ PokemonTower6FG1BeGoneText:
 
 PokemonTower6FG1ScopeText:
 	text "シルフスコープが"
-	line "ゆうれいのせいからだを"
+	line "ゆうれいのしょうたいを"
 	cont "みぬいた！"
 	para "それは カラカラの"
 	line "おかあさんの"
@@ -89,7 +89,7 @@ PokemonTower6FG1ScopeText:
 	done
 
 PokemonTower6FG1NoScopeText:
-	text "ゆうれいのせいからだが"
+	text "ゆうれいのしょうたいが"
 	line "みえない……"
 	para "こわくて"
 	line "すすめない！"

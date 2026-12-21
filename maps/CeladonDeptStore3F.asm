@@ -50,8 +50,7 @@ CeladonDeptStore3FDirectory:
 CeladonDeptStore3FYoungsterText:
 	text "このわざマシンを"
 	line "どのポケモンにつかうか"
-	cont "まよっちゃうな……"
-	cont "…"
+	cont "まよっちゃうな………"
 	done
 
 CeladonDeptStore3FGameboyKid1Text:
@@ -67,8 +66,7 @@ CeladonDeptStore3FGameboyKid2Text:
 
 	para "スロットがへたで"
 	line "なかなかコインが"
-	cont "たまらなかったんだ。"
-	cont "……"
+	cont "たまらなかったんだ。……"
 
 	para "……あれっ？"
 

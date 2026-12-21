@@ -146,8 +146,7 @@ GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
 	text "よく なついて ますね。"
 	para "なかよしな ふたりに"
-	line "ぴったりなわざマシンよ"
-	cont "！"
+	line "ぴったりなわざマシンよ！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
@@ -164,8 +163,7 @@ GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
 	text "きっと ぴったりな"
-	line "わざマシンがあるわよ。"
-	cont "。"
+	line "わざマシンがあるわよ。。"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:

@@ -141,8 +141,8 @@ SSAnne2FG1LittleBoyScriptText:
 	done
 
 SSAnne2FG1BrunetteScriptText:
-	text "ふねちょうさん"
-	line "かおいろがあくくて"
+	text "せんちょうさん"
+	line "かおいろがわるくて"
 	cont "くるしそうだよ！"
 	done
 

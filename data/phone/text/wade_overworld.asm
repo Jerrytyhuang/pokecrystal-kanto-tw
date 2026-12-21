@@ -6,8 +6,7 @@ WadeAskNumber1Text:
 	line "をさがしてるんだ。"
 
 	para "くさむらをあるいてると"
-	line "よくきのみが"
-	cont "。"
+	line "よくきのみが。"
 
 	para "よかったらわけて"
 	line "あげる。ばんごうを"
@@ -16,8 +15,7 @@ WadeAskNumber1Text:
 
 WadeAskNumber2Text:
 	text "くさむらをあるいてると"
-	line "よくきのみが"
-	cont "。"
+	line "よくきのみが。"
 
 	para "よかったらわけて"
 	line "あげる。ばんごうを"

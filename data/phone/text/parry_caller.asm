@@ -13,8 +13,7 @@ ParryDefeatedMonText:
 	text "！"
 
 	para "まあいいんだけど "
-	line "つかまえたかったなあ。"
-	cont "……"
+	line "つかまえたかったなあ。……"
 	done
 
 ParryLostAMonText:

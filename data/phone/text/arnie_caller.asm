@@ -71,8 +71,7 @@ ArnieHaventSeenRareMonText:
 	done
 
 ArnieReminderText:
-	text "ねえいまどこにいる"
-	line "？"
+	text "ねえいまどこにいる？"
 
 	para "しょうぶしよう！ぼくは"
 	line "@"
@@ -87,6 +86,5 @@ ArnieHurryText:
 	para "はやくないと"
 	line "ヤンヤンマのがすよ。"
 
-	para "35ばんどうろへ！"
-	line "！"
+	para "35ばんどうろへ！！"
 	done

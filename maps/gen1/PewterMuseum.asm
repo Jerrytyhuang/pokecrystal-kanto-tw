@@ -108,7 +108,7 @@ PewterMuseum1FThankYouText:
 	done
 
 PewterMuseum1FNoMoneyText:
-	text "おきんがあしりませんよ。"
+	text "おかねがたりませんよ。"
 	done
 
 PewterMuseum1FComeAgainText:

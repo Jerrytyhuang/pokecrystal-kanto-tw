@@ -13,8 +13,7 @@ WiltonAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "ああ <PLAY_G>だな"
-	line "？"
+	para "ああ <PLAY_G>だな？"
 	done
 
 WiltonAnswerPhoneNiteText:
@@ -48,8 +47,7 @@ WiltonGreetNiteText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "おそくにすまないな。"
-	line "。"
+	para "おそくにすまないな。。"
 	done
 
 WiltonGenericText:
@@ -59,6 +57,5 @@ WiltonGenericText:
 	para "わしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "はかなりおおきく"
-	cont "。"
+	line "はかなりおおきく。"
 	done

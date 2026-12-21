@@ -196,11 +196,10 @@ SailorEugeneBeatenText:
 	done
 
 SailorEugeneAfterBattleText:
-	text "おれのポケモンはうみがいで"
-	line "つかまえてそだてたんだ。"
-	cont "。"
+	text "おれのポケモンはかいがいで"
+	line "つかまえてそだてたんだ。。"
 
-	para "ながいふねたびの"
+	para "ながいふなたびの"
 	line "いいあいぼうさ。"
 	done
 
@@ -249,7 +248,7 @@ PokefanMDerekPikachuIsItText:
 
 PsychicNormanSeenText:
 	text "きみのポケモンの"
-	line "じつちからを"
+	line "じつりょくを"
 	cont "みせてもらおうか。"
 	done
 
@@ -279,8 +278,7 @@ PokefanfJaimeSeenText:
 	done
 
 PokefanfJaimeBeatenText:
-	text "あら ざんねんだわ。"
-	line "……"
+	text "あら ざんねんだわ。……"
 	done
 
 PokefanfJaimeAfterBattleText:
@@ -319,8 +317,7 @@ Route39TrainerTipsText:
 	cont "くるぞ。"
 
 	para "きによってちがうしゅるいの"
-	line "ポケモンがでるから"
-	cont "。"
+	line "ポケモンがでるから。"
 
 	para "きになるきはどんどん"
 	line "ずつきしよう！"

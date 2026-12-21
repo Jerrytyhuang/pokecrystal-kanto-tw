@@ -28,12 +28,11 @@ BeverlyNumberAcceptedText:
 	line "がほしいのよ。"
 
 	para "でもかわいいブルーが"
-	line "いるからまんあしね。"
+	line "いるからまんぞくね。"
 	done
 
 BeverlyNumberDeclinedText:
-	text "まあ…ざんねん。"
-	line "……"
+	text "まあ…ざんねん。……"
 
 	para "バイバイ マリル…"
 	done

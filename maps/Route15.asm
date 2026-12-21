@@ -123,7 +123,7 @@ SchoolboyKippBeatenText:
 	done
 
 SchoolboyKippAfterBattleText:
-	text "ママがこころはいするから"
+	text "ママがしんぱいするから"
 	line "よくでんわするの。"
 	done
 
@@ -143,7 +143,7 @@ SchoolboyTommyAfterBattleText:
 
 SchoolboyJohnnySeenText:
 	text "シオンのラジオきょくへ"
-	line "とおあしにいくんだ。"
+	line "えんそくにいくんだ。"
 	done
 
 SchoolboyJohnnyBeatenText:
@@ -157,7 +157,7 @@ SchoolboyJohnnyAfterBattleText:
 
 SchoolboyBillySeenText:
 	text "いちばんすきなじゅぎょうは"
-	line "からだいくなんだ！"
+	line "たいいくなんだ！"
 	done
 
 SchoolboyBillyBeatenText:

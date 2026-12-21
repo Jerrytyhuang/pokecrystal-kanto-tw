@@ -23,7 +23,7 @@ ElmsWifeText:
 	text "あら <PLAY_G>！"
 	line "しゅじんはいつも"
 	cont "いそがしそうで"
-	cont "こころはいなのよ。"
+	cont "しんぱいなのよ。"
 	para "けんきゅうにむちゅうになると"
 	line "しょくじもわすれちゃう"
 	cont "んだから。"
@@ -31,7 +31,7 @@ ElmsWifeText:
 
 ElmsSonText:
 	text "おおきくなったら"
-	line "パパのおてつたいする！"
+	line "パパのおてつだいする！"
 	para "すごいポケモンはかせに"
 	line "なるんだ！"
 	done

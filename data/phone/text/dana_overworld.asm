@@ -32,8 +32,7 @@ DanaNumberDeclinedText:
 	text "あれ なにも"
 	line "いらないの？"
 
-	para "ただなのに。"
-	line "……"
+	para "ただなのに。……"
 	done
 
 DanaPhoneFullText:
@@ -42,8 +41,7 @@ DanaPhoneFullText:
 	done
 
 DanaRematchText:
-	text "おそいじゃない！"
-	line "！"
+	text "おそいじゃない！！"
 
 	para "はやくしょうぶしたくて"
 	line "うずうずしてたのよ！"

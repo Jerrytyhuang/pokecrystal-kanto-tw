@@ -46,8 +46,7 @@ Route15Gate2FG1BinocularsText:
 
 Route15Gate2FG1AideAskText:
 	text "やあ！ おぼえてる？"
-	line "オーキドはかせの"
-	cont "。"
+	line "オーキドはかせの。"
 	para "ポケモンを 50しゅるい"
 	line "つかまえていたら"
 	para "いい どうぐを"

@@ -82,7 +82,7 @@ LeaderBlueBeforeText:
 
 	para "あくくおもうなよ "
 
-	para "じつちからがあるか"
+	para "じつりょくがあるか"
 	line "しょうぶでたしかめて"
 	cont "やるぜ！"
 
@@ -141,7 +141,7 @@ ViridianGymGuideText:
 
 	para "てつよいあいてだぞ。"
 
-	para "ぜんちからで"
+	para "ぜんりょくで"
 	line "いどんでこい！"
 	done
 

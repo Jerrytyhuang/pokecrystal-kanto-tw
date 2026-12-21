@@ -43,8 +43,7 @@ CeladonDeptStore2FPokefanMText:
 	line "いわれたんだ。"
 
 	para "ここはべんりなどうぐが"
-	line "たくさんあるね。"
-	cont "。"
+	line "たくさんあるね。。"
 	done
 
 CeladonDeptStore2FYoungsterText:

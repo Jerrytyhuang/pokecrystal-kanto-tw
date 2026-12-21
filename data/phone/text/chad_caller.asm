@@ -22,8 +22,7 @@ ChadDefeatedMonText:
 
 	para "まいにちちゃんとべんきょう"
 	line "してるからとうぜんの"
-	cont "けっかだね！"
-	cont "。"
+	cont "けっかだね！。"
 	done
 
 ChadLostAMonText:
@@ -73,8 +72,7 @@ ChadDaisyGossipText:
 
 	para "かのじょがそばにいると"
 	line "どんなポケモンも"
-	cont "おとなしくなるって"
-	cont "。"
+	cont "おとなしくなるって。"
 	done
 
 ChadProfElmGossipText:
@@ -82,8 +80,7 @@ ChadProfElmGossipText:
 	line "はなしをしてるよ。"
 
 	para "むかしオーキドはかせの"
-	line "すけてだったんだって"
-	cont "！"
+	line "すけてだったんだって！"
 
 	para "すごいよね！ぼくも"
 	line "うらやましいな！"
@@ -94,7 +91,7 @@ ChadProfOaksDreamGossipText:
 	line "かんぺきなずかんを"
 	cont "つくることなんだ。"
 
-	para "てつたえるきみが"
+	para "てつだえるきみが"
 	line "うらやましいよ……"
 	done
 

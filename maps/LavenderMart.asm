@@ -31,7 +31,7 @@ LavenderMartPokefanMText:
 
 LavenderMartRockerText:
 	text "ジョウトのヒワダに"
-	line "ボールをてつくりする"
+	line "ボールをてづくりする"
 	cont "しょくにんがいるらしいよ。"
 
 	para "いくつかほしいなあ！"

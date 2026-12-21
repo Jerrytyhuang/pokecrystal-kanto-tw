@@ -258,7 +258,7 @@ ClairText_WhatsTheMatterDragonDen:
 	line "まけたあたしがもっと"
 	cont "くやしいじゃない！"
 
-	para "ぜんちからでいきなさい。"
+	para "ぜんりょくでいきなさい。"
 	done
 
 DragonShrineSignpostText:

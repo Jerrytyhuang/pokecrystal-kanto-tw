@@ -41,8 +41,7 @@ GoldenrodDeptStore4FCooltrainerMText:
 	text "オレはつよいポケモンが"
 	line "だいすきなんだ。"
 	para "タウリンをのませて"
-	line "こうげきをきたえるぜ！"
-	cont "。"
+	line "こうげきをきたえるぜ！。"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
@@ -55,8 +54,7 @@ GoldenrodDeptStore4FGameboyKidText:
 	line "しんかするポケモンもいる"
 	para "ゴーリキー ユンゲラー"
 	line "ゴースト ゴローン。"
-	cont "それくらいはしってるぜ"
-	cont "。"
+	cont "それくらいはしってるぜ。"
 	para "ほかにもいるらしいぞ。"
 	done
 

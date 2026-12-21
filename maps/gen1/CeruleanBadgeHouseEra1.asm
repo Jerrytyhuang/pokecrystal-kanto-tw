@@ -33,8 +33,7 @@ CeruleanBadgeHouseG1IntroText:
 
 CeruleanBadgeHouseG1BoulderText:
 	text "グレーバッジ：みんなの"
-	line "こうげきが すこし"
-	cont "。"
+	line "こうげきが すこし。"
 	para "フラッシュも いつでも"
 	line "つかえるようになるぞ。"
 	done

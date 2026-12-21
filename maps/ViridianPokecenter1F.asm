@@ -42,7 +42,7 @@ ViridianPokecenter1FBugCatcherScript:
 
 ViridianPokecenter1FCooltrainerMText:
 	text "トキワのジムリーダー"
-	line "いちからだどこへいったんだ"
+	line "いったいどこへいったんだ"
 
 	para "ちょうせんしたかったのにな"
 	done

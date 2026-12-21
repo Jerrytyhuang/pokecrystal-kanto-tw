@@ -35,8 +35,7 @@ CeladonDeptStore4FElevatorButton:
 
 CeladonDeptStore4FSuperNerdText:
 	text "なみのりメールを"
-	line "かのじょにかうんだ。"
-	cont "。"
+	line "かのじょにかうんだ。。"
 	done
 
 CeladonDeptStore4FYoungsterText:

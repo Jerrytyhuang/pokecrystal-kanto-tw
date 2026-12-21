@@ -50,8 +50,7 @@ CeruleanTrashedHouseG1StoleText:
 CeruleanTrashedHouseG1LostText:
 	text "なくしたものはしかたない"
 	para "わざマシン なしで"
-	line "ディグダにおぼえさせるよ"
-	cont "！"
+	line "ディグダにおぼえさせるよ！"
 	done
 CeruleanTrashedHouseGen1_MapEvents:
 	db 0, 0 ; filler

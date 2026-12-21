@@ -92,16 +92,14 @@ TrainerSSAnne1FG1YoungsterBeatenText:
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "ともだちに ならない？"
-	line "？"
+	text "ともだちに ならない？？"
 	para "それでポケモンこうかん"
 	line "できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
 	text "せかいじゅうから"
-	line "あつめたポケモンだぞ！"
-	cont "！"
+	line "あつめたポケモンだぞ！！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
