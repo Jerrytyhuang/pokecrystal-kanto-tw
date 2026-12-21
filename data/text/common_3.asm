@@ -469,9 +469,8 @@ _SeerImpressedText::
 	done
 
 _CongratulationsYourPokemonText::
-	text "おめでとう！"
-	line "きみの"
-	cont "@"
+	text "おめでとう！ きみの"
+	line "@"
 	text_ram wStringBuffer2
 	text_end
 
@@ -1272,11 +1271,10 @@ _BallSoCloseText::
 	prompt
 
 Text_BallCaught::
-	text "やったー！"
-	line "つかまえた"
-	cont "@"
+	text "やったー！ @"
 	text_ram wEnemyMonNickname
-	text "！@"
+	text "を"
+	line "つかまえた！@"
 	sound_caught_mon
 	text_end
 	text_end ; unreferenced
@@ -1297,8 +1295,7 @@ _BallSentToPCText::
 _NewDexDataText::
 	text_ram wEnemyMonNickname
 	text "の データが"
-	line "ずかんに"
-	cont "とうろく された！@"
+	line "ずかんに とうろく！@"
 	sound_slot_machine_start
 	text_promptbutton
 	text_end
@@ -1348,8 +1345,7 @@ _FluteWakeUpText::
 
 Text_PlayedPokeFlute::
 	text "<PLAYER>は"
-	line "ポケモンのふえを"
-	cont "ふく@"
+	line "ポケモンのふえを ふいた！@"
 	text_promptbutton
 	text_end
 	text_end ; unreferenced

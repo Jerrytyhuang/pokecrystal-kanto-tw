@@ -32,7 +32,14 @@ PokemonCenterPC:
 	ld a, [wMenuSelection]
 	ld hl, .Jumptable
 	call MenuJumptable
-	jr nc, .loop
+	jr c, .shutdown
+	; Kanto TW: the text of the PC just closed ("寶可夢保管系統已啟動") is still in
+	; the text box; the menu's glyphs reuse its ring slots, so it turned into other
+	; characters. Clear it (vanilla shows the stale text there).
+	hlcoord TEXTBOX_INNERX, TEXTBOX_INNERY
+	lb bc, TEXTBOX_INNERH, TEXTBOX_INNERW
+	call ClearBox
+	jr .loop
 
 .shutdown
 	call PC_PlayShutdownSound
@@ -61,11 +68,11 @@ PokemonCenterPC:
 	dw HallOfFamePC, .String_HallOfFame
 	dw TurnOffPC,    .String_TurnOff
 
-.String_PlayersPC:  db "<PLAYER>'s PC@"
-.String_BillsPC:    db "BILL's PC@"
-.String_OaksPC:     db "PROF.OAK's PC@"
-.String_HallOfFame: db "HALL OF FAME@"
-.String_TurnOff:    db "TURN OFF@"
+.String_PlayersPC:  db "<PLAYER>のPC@"
+.String_BillsPC:    db "マサキのPC@"
+.String_OaksPC:     db "オーキドのPC@"
+.String_HallOfFame: db "でんどういり@"
+.String_TurnOff:    db "スイッチきる@"
 
 .WhichPC:
 ; entries correspond to PCPC_* constants
@@ -142,7 +149,13 @@ PC_CheckPartyForPokemon:
 BillsPC:
 	call PC_PlayChoosePCSound
 	ld hl, PokecenterBillsPCText
-	call PC_DisplayText
+	call MenuTextbox
+	; Kanto TW: ExitMenu re-draws the glyphs of the text box under this one
+	; (「要連線到誰的電腦？」) into ring slots the LCD still showed as
+	; 「寶可夢保管系統已啟動」: wrong characters for ~10 frames until Bill's PC
+	; cleared the screen. Fade to white first, as Bill's PC does a moment later.
+	call ClearBGPalettes
+	call ExitMenu
 	farcall _BillsPC
 	and a
 	ret
@@ -281,13 +294,13 @@ PlayersPCMenuData:
 	dw PlayerLogOffMenu,       .LogOff
 	dw PlayerLogOffMenu,       .TurnOff
 
-.WithdrawItem: db "WITHDRAW ITEM@"
-.DepositItem:  db "DEPOSIT ITEM@"
-.TossItem:     db "TOSS ITEM@"
-.MailBox:      db "MAIL BOX@"
-.Decoration:   db "DECORATION@"
-.TurnOff:      db "TURN OFF@"
-.LogOff:       db "LOG OFF@"
+.WithdrawItem: db "ひきだす@"
+.DepositItem:  db "あずける@"
+.TossItem:     db "すてる@"
+.MailBox:      db "メール箱@"
+.Decoration:   db "もようがえ@"
+.TurnOff:      db "スイッチきる@"
+.LogOff:       db "ログオフ@"
 
 .WhichPC:
 ; entries correspond to PLAYERSPC_* constants

@@ -106,7 +106,7 @@ NameRival:
 	ret
 
 .DefaultName:
-	db "BLUE@"
+	db "グリーン@"
 
 NameRater:
 	farcall _NameRater

@@ -25,17 +25,17 @@ RepelWoreOffScript::
 	text_end
 
 .UseAnotherRepelText:
-	text "Use another"
+	text "もういちど"
 	line "@"
 	text_ram wStringBuffer1
-	text "?"
+	text "を使う？"
 	done
 
 .UsedAnotherRepelText:
-	text "<PLAYER> used"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer1
-	text "!"
+	text "を使った！"
 	done
 
 CheckRemainingRepel:
@@ -130,9 +130,9 @@ SafariBallsOutScript::
 	end
 
 .BallsOutText:
-	text "PA: Ding-dong!"
-	line "You are out of"
-	cont "SAFARI BALLS!"
+	text "ピンポーン！"
+	line "サファリボールが"
+	cont "なくなりました！"
 	done
 
 SafariTimeUpScript::
@@ -147,8 +147,8 @@ SafariTimeUpScript::
 	end
 
 .TimeUpText:
-	text "PA: Ding-dong!"
-	line "Time's up!"
-	cont "Your SAFARI GAME"
-	cont "is over!"
+	text "ピンポーン！"
+	line "時間切れです！"
+	cont "サファリゲームを"
+	cont "しゅうりょうします！"
 	done

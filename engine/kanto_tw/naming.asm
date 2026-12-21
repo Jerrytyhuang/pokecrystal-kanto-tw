@@ -48,6 +48,9 @@ TW_DrawNamingKeyboard::
 	dec b
 	jr nz, .row
 
+	hlcoord 1, 14
+	lb bc, 2, 18
+	call ClearBox
 	hlcoord 2, 14
 	ld de, .Page
 	call PlaceString

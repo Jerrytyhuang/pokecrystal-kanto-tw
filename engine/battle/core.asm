@@ -3095,7 +3095,7 @@ MonFaintedAnimation:
 	ret
 
 .Spaces:
-	db " @"
+	db "       @"
 
 SlideBattlePicOut:
 	ldh [hMapObjectIndex], a
@@ -3581,6 +3581,7 @@ ShowSetEnemyMonAndSendOutAnimation:
 	ld [wMonType], a
 	predef CopyMonToTempMon
 	call GetEnemyMonFrontpic
+	farcall TW_PicFramesKeep ; Kanto TW: the pic animates below
 
 	xor a
 	ld [wBattleAfterAnim], a
@@ -3618,6 +3619,7 @@ ShowSetEnemyMonAndSendOutAnimation:
 	call PlayStereoCry
 
 .skip_cry
+	farcall TW_PicFramesEnd
 	call UpdateEnemyHUD
 	ld a, $1
 	ldh [hBGMapMode], a
@@ -4680,8 +4682,7 @@ CheckDanger:
 PrintPlayerHUD:
 	ld de, wBattleMonNickname
 	hlcoord 10, 7
-	call Battle_DummyFunction
-	call PlaceString
+	call HUDPlaceName
 
 	push bc
 
@@ -4719,11 +4720,45 @@ PrintPlayerHUD:
 	ld a, '♀'
 
 .got_gender_char
-	hlcoord 17, 8
-	ld [hl], a
-	hlcoord 14, 8
+	; Kanto TW: names of 4 glyphs are squeezed to 6 tiles (cols 10-15), so
+	; the level and the gender mark move one column right; a 5-glyph name
+	; (cols 10-17) leaves room for the level digits only.
 	push af ; back up gender
+	ld de, wBattleMonNickname
+	callfar TW_CountName
+	pop bc ; b = gender
+	ld a, e
+	cp 5
+	jr nc, .long_name
+	cp 4
+	jr z, .four_glyphs
+	hlcoord 18, 8
+	ld [hl], b
+	hlcoord 15, 8
+	jr .got_level_pos
+.four_glyphs
+	hlcoord 19, 8
+	ld [hl], b
+	hlcoord 16, 8
+	jr .got_level_pos
+.long_name
+	ld b, ' ' ; no gender mark
+	hlcoord 18, 8
+.got_level_pos
+	push bc ; back up gender
 	push hl
+	; Kanto TW: a status glyph (毒 etc.) is two tile rows tall. On the level row
+	; its lower half fell on the HP bar row and the bar overwrote it (looked like
+	; 丰). The status replaces the level, so draw it on the name's text row,
+	; right of the name: a 1-3 glyph name is not squeezed (2 tiles a glyph, its
+	; last glyph reaches col 15), so col 16 like a 4-glyph name; 5 glyphs: col 18.
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
+	ld a, l
+	cp LOW(wTilemap + 7 * SCREEN_WIDTH + 15)
+	jr nz, .status_pos
+	inc hl
+.status_pos
 	ld de, wBattleMonStatus
 	predef PlaceNonFaintStatus
 	pop hl
@@ -4737,7 +4772,29 @@ PrintPlayerHUD:
 .copy_level
 	ld a, [wBattleMonLevel]
 	ld [wTempMonLevel], a
-	jp PrintLevel
+	ld de, wBattleMonNickname
+	push hl
+	push af
+	callfar TW_CountName
+	pop af
+	pop hl
+	ld a, e
+	cp 5
+	jp c, PrintLevel
+	; 5+ glyphs: digits only, right-aligned at the box edge
+	ld a, [wTempMonLevel]
+	inc hl ; undo the genderless step back
+	ld c, 2
+	cp 100
+	jp c, Print8BitNumLeftAlign
+	dec hl
+	inc c
+	jp Print8BitNumLeftAlign
+
+HUDPlaceName:
+; hl = tile, de = name: squeezed if 4+ glyphs
+	place_string_sq
+	ret
 
 UpdateEnemyHUD::
 	push hl
@@ -4766,8 +4823,7 @@ DrawEnemyHUD:
 	call GetBaseData
 	ld de, wEnemyMonNickname
 	hlcoord 1, 0
-	call Battle_DummyFunction
-	call PlaceString
+	call HUDPlaceName
 	ld h, b
 	ld l, c
 	dec hl
@@ -4795,12 +4851,29 @@ DrawEnemyHUD:
 	ld a, '♀'
 
 .got_gender
-	hlcoord 9, 1
-	ld [hl], a
-
-	hlcoord 6, 1
+	; Kanto TW: a 4-glyph name is squeezed to 6 tiles (cols 1-6), same as
+	; 3 glyphs; a 5-glyph name (cols 1-8) pushes the level right and drops
+	; the gender mark.
 	push af
+	ld de, wEnemyMonNickname
+	callfar TW_CountName
+	pop bc ; b = gender
+	ld a, e
+	cp 5
+	jr c, .normal_pos
+	ld b, '♂' ; (not drawn; just keeps the level where it is)
+	hlcoord 9, 1
+	jr .got_pos
+.normal_pos
+	hlcoord 10, 1
+	ld [hl], b
+	hlcoord 7, 1
+.got_pos
+	push bc
 	push hl
+	; Kanto TW: status glyph on the name's text row (see PrintPlayerHUD)
+	ld bc, -SCREEN_WIDTH
+	add hl, bc
 	ld de, wEnemyMonStatus
 	predef PlaceNonFaintStatus
 	pop hl
@@ -5432,35 +5505,36 @@ MoveSelectionScreen:
 	xor a
 	ldh [hBGMapMode], a
 
-	hlcoord 4, 17 - NUM_MOVES - 1
-	ld b, 4
+	; TW: 12px glyphs need two tile rows per move
+	hlcoord 4, 8
+	ld b, 8
 	ld c, 14
 	ld a, [wMoveSelectionMenuType]
 	cp $2
 	jr nz, .got_dims
-	hlcoord 4, 17 - NUM_MOVES - 1 - 4
-	ld b, 4
+	hlcoord 4, 4
+	ld b, 8
 	ld c, 14
 .got_dims
 	call Textbox
 
-	hlcoord 6, 17 - NUM_MOVES
+	hlcoord 6, 9
 	ld a, [wMoveSelectionMenuType]
 	cp $2
 	jr nz, .got_start_coord
-	hlcoord 6, 17 - NUM_MOVES - 4
+	hlcoord 6, 5
 .got_start_coord
-	ld a, SCREEN_WIDTH
+	ld a, 2 * SCREEN_WIDTH
 	ld [wListMovesLineSpacing], a
 	predef ListMoves
 
 	ld b, 5
 	ld a, [wMoveSelectionMenuType]
 	cp $2
-	ld a, 17 - NUM_MOVES
+	ld a, 9
 	jr nz, .got_default_coord
 	ld b, 5
-	ld a, 17 - NUM_MOVES - 4
+	ld a, 5
 
 .got_default_coord
 	ld [w2DMenuCursorInitY], a
@@ -5501,7 +5575,7 @@ MoveSelectionScreen:
 	ld [w2DMenuFlags1], a
 	xor a
 	ld [w2DMenuFlags2], a
-	ld a, $10
+	ld a, $20 ; two rows per move
 	ld [w2DMenuCursorOffsets], a
 .menu_loop
 	ld a, [wMoveSelectionMenuType]
@@ -5519,8 +5593,8 @@ MoveSelectionScreen:
 	ld a, [wSwappingMove]
 	and a
 	jr z, .interpret_joypad
-	hlcoord 5, 13
-	ld bc, SCREEN_WIDTH
+	hlcoord 5, 9
+	ld bc, 2 * SCREEN_WIDTH
 	dec a
 	call AddNTimes
 	ld [hl], '▷'
@@ -5718,9 +5792,10 @@ MoveInfoBox:
 	xor a
 	ldh [hBGMapMode], a
 
-	hlcoord 0, 8
-	ld b, 3
-	ld c, 9
+	; TW: drawn top-right (over the enemy pic) with 2-row line spacing
+	hlcoord 10, 1
+	ld b, 5
+	ld c, 8
 	call Textbox
 	call MobileTextBorder
 
@@ -5735,7 +5810,7 @@ MoveInfoBox:
 	cp b
 	jr nz, .not_disabled
 
-	hlcoord 1, 10
+	hlcoord 11, 4
 	ld de, .Disabled
 	call PlaceString
 	jr .done
@@ -5769,17 +5844,17 @@ MoveInfoBox:
 	ld [wStringBuffer1], a
 	call .PrintPP
 
-	hlcoord 1, 9
+	hlcoord 11, 2
 	ld de, .Type
 	call PlaceString
 
-	hlcoord 7, 11
+	hlcoord 15, 6
 	ld [hl], '/'
 
 	callfar UpdateMoveData
 	ld a, [wPlayerMoveStruct + MOVE_ANIM]
 	ld b, a
-	hlcoord 2, 10
+	hlcoord 12, 4
 	predef PrintMoveType
 
 .done
@@ -5791,11 +5866,11 @@ MoveInfoBox:
 	db "タイプ/@"
 
 .PrintPP:
-	hlcoord 5, 11
+	hlcoord 13, 6
 	ld a, [wLinkMode] ; What's the point of this check?
 	cp LINK_MOBILE
 	jr c, .ok
-	hlcoord 5, 11
+	hlcoord 13, 6
 .ok
 	push hl
 	ld de, wStringBuffer1
@@ -7380,8 +7455,8 @@ GiveExperiencePoints:
 	ld b, 10
 	ld c, 9
 	call Textbox
-	hlcoord 11, 1
-	ld bc, 4
+	hlcoord 10, 1 ; Kanto TW: labels 10-13, 3 big digits 15-18 (they took 14-17,
+	ld bc, 6      ; over the label's 2nd glyph)
 	predef PrintTempMonStats
 	ld c, 30
 	call DelayFrames
@@ -8093,6 +8168,7 @@ DropEnemySub:
 	ld de, vTiles2
 	predef GetAnimatedFrontpic
 	; Kanto TW: no animation follows here (callers that animate keep the frames)
+	farcall TW_PicFramesEnd
 	pop af
 	ld [wCurPartySpecies], a
 	ret
@@ -8130,6 +8206,7 @@ CallDoBattle: ; unreferenced
 	ret
 
 BattleIntro:
+	call TWEnableAltRing
 	farcall StubbedTrainerRankings_Battles ; mobile
 	call LoadTrainerOrWildMonPic
 	xor a
@@ -8679,11 +8756,11 @@ ReadAndPrintLinkBattleRecord:
 	ret
 
 .Scores:
-	db " 0 0 0@"
+	db "   0    0    0@"
 
 .Format:
-	db " --- <LF>"
-	db " - - -@"
+	db "  ---  <LF>"
+	db "         -    -    -@"
 .Record:
 	db "<PLAYER>の 成績@"
 .Result:
@@ -9208,6 +9285,7 @@ BattleStartMessage:
 	call PlayStereoCry
 
 .skip_cry
+	farcall TW_PicFramesEnd ; Kanto TW: the wild mon's intro animation is over
 	ld a, [wBattleType]
 	cp BATTLETYPE_FISH
 	jr nz, .NotFishing

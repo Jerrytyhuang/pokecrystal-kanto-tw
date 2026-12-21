@@ -340,6 +340,7 @@ INCLUDE "data/items/bargain_shop.asm"
 BuyMenu:
 	call FadeToMenu
 	farcall BlankScreen
+	farcall TW_EnableLowRing ; item list + prices + text overflow the 24-slot ring (Cinnabar mart)
 	xor a
 	ld [wMenuScrollPositionBackup], a
 	ld a, 1
@@ -824,9 +825,9 @@ MenuHeader_BuySell:
 .MenuData
 	db STATICMENU_CURSOR ; strings
 	db 3 ; items
-	db "かいにきた@"
-	db "うりにきた@"
-	db "なんでもない@"
+	db "かう@"
+	db "うる@"
+	db "やめる@"
 
 MartThanksText:
 	text_far _MartThanksText

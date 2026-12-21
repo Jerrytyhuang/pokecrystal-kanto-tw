@@ -71,7 +71,7 @@ GiftSpearowName:
 	db "ケーイーエヌワイエー@"
 
 GiftSpearowOTName:
-	db "アールエーエヌディーワイ@"
+	db "ヒキャク@"
 
 	db 0 ; unused
 

@@ -396,7 +396,7 @@ TMHM_DisplayPocketItems:
 	ld bc, 3
 	add hl, bc
 	push hl
-	call PlaceString ; Kanto TW: 5-glyph move names are squeezed
+	place_string_sq ; Kanto TW: 5-glyph move names are squeezed
 	pop hl
 	pop bc
 	ld a, c
@@ -463,7 +463,7 @@ PlaceMoveNameAfterTMHMName: ; unreferenced
 	ret
 
 TMHM_CancelString:
-	db "やめる@"
+	db "取消@"
 
 TMHM_ReadAtC:
 ; Input: c = 1-based TM/HM number, hl = &wTMsHMs[c-1] when c < NUM_TMS+NUM_HMS

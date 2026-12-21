@@ -78,10 +78,10 @@ TW_GhostTurn::
 	ret
 
 TWGhostName:
-	dname "GHOST", MON_NAME_LENGTH
+	dname "ゆうれい", MON_NAME_LENGTH
 
 TWGhostCantBeIDdText:
-	text "だめだ！ただしからだを"
+	text "だめだ！しょうたいを"
 	line "みやぶれない！"
 	prompt
 

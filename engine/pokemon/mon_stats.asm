@@ -91,8 +91,7 @@ PrintTempMonStats:
 	pop hl
 	pop bc
 	add hl, bc
-	ld bc, SCREEN_WIDTH
-	add hl, bc
+	dec hl ; 3 big digits = 2 cells, ending where the 8 px digits did
 	ld de, wTempMonAttack
 	lb bc, 2, 3
 	call .PrintStat
@@ -103,22 +102,22 @@ PrintTempMonStats:
 	ld de, wTempMonSpclDef
 	call .PrintStat
 	ld de, wTempMonSpeed
-	jp PrintNum
+	jp PrintNumBig
 
 .PrintStat:
 	push hl
-	call PrintNum
+	call PrintNumBig
 	pop hl
 	ld de, SCREEN_WIDTH * 2
 	add hl, de
 	ret
 
 .StatNames:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPCL.ATK"
-	next "SPCL.DEF"
-	next "SPEED"
+	db   "こうげき"
+	next "ぼうぎょ"
+	next "とくこう"
+	next "とくぼう"
+	next "すばやさ"
 	next "@"
 
 GetGender:
@@ -258,7 +257,6 @@ ListMovePP:
 	pop hl
 	inc hl
 	inc hl
-	inc hl
 	ld d, h
 	ld e, l
 	ld hl, wTempMonMoves
@@ -387,14 +385,12 @@ FntString:
 	db "ひんし@"
 
 CopyStatusString:
-	ld a, [de]
-	inc de
-	ld [hli], a
-	ld a, [de]
-	inc de
-	ld [hli], a
-	ld a, [de]
-	ld [hl], a
+; Kanto TW: status names are CJK glyphs, so go through PlaceString
+	push hl
+	push bc
+	call PlaceString
+	pop bc
+	pop hl
 	ret
 
 PlaceNonFaintStatus:
@@ -425,11 +421,11 @@ PlaceNonFaintStatus:
 	pop de
 	ret
 
-SlpString: db "SLP@"
-PsnString: db "PSN@"
-BrnString: db "BRN@"
-FrzString: db "FRZ@"
-ParString: db "PAR@"
+SlpString: db "ね@"
+PsnString: db "毒@"
+BrnString: db "焼@"
+FrzString: db "氷@"
+ParString: db "ま@"
 
 ListMoves:
 ; List moves at hl, spaced every [wListMovesLineSpacing] tiles.
@@ -450,7 +446,7 @@ ListMoves:
 	ld de, wStringBuffer1
 	pop hl
 	push bc
-	call PlaceString
+	place_string_sq
 	pop bc
 	ld a, b
 	ld [wNumMoves], a

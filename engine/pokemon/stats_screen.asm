@@ -1096,7 +1096,7 @@ EggCloseString:
 	next "もうすぐうまれそう。@"
 
 EggMoreTimeString:
-	db   "なんがはいってる？"
+	db   "なにがはいってる？"
 	next "すこし時間がかかる。"
 
 EggALotMoreTimeString:

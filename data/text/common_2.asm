@@ -137,9 +137,8 @@ _GoForItMonText::
 	text_end
 
 _YourFoesWeakGetmMonText::
-	text "相手が よわってる"
-	line "！"
-	cont "チャンスだ！ @"
+	text "相手が よわってる！"
+	line "チャンスだ！ @"
 	text_end
 
 _BattleMonNicknameText::
@@ -154,8 +153,7 @@ _BattleMonNickCommaText::
 
 _ThatsEnoughComeBackText::
 	text_start
-	line "もう いい！"
-	cont "もどれ！@"
+	line "もう いい！ もどれ！@"
 	text_end
 
 _OKComeBackText::
@@ -165,8 +163,7 @@ _OKComeBackText::
 
 _GoodComeBackText::
 	text_start
-	line "よくやった！"
-	cont "もどれ！@"
+	line "よくやった！ もどれ！@"
 	text_end
 
 _ComeBackText::

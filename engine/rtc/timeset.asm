@@ -666,7 +666,7 @@ MrChrono: ; unreferenced
 
 .NowOnDebug:
 	text_start
-	para "エヌオーダブリュー オーエヌ ディーイービーユージー…"
+	para "デバッグモード…"
 	prompt
 
 .PrintTime:

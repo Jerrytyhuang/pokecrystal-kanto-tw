@@ -13,6 +13,7 @@
 	const PACKSTATE_QUITRUNSCRIPT      ; 10
 
 Pack:
+	call TWEnableAltRing
 	ld hl, wOptions
 	set NO_TEXT_SCROLL, [hl]
 	call InitPackBuffers
@@ -625,6 +626,7 @@ QuitItemSubmenu:
 	ret
 
 BattlePack:
+	call TWEnableAltRing
 	ld hl, wOptions
 	set NO_TEXT_SCROLL, [hl]
 	call InitPackBuffers
@@ -929,6 +931,7 @@ DepositSellInitPackBuffers:
 	ret
 
 DepositSellPack:
+	call TWEnableAltRing
 .loop
 	call .RunJumptable
 	call DepositSellTutorial_InterpretJoypad
@@ -1066,6 +1069,7 @@ DepositSellTutorial_InterpretJoypad:
 	ret
 
 TutorialPack:
+	call TWEnableAltRing
 	call DepositSellInitPackBuffers
 	ld a, [wInputType]
 	or a
@@ -1383,38 +1387,34 @@ PlacePackGFX:
 	ret
 
 DrawPocketName:
-	ld a, [wCurPocket]
-	; * 15
-	ld d, a
-	swap a
-	sub d
-	ld d, 0
-	ld e, a
-	ld hl, .tilemap
-	add hl, de
-	ld d, h
-	ld e, l
 	hlcoord 0, 7
-	ld c, 3
-.row
-	ld b, 5
-.col
-	ld a, [de]
-	inc de
-	ld [hli], a
-	dec b
-	jr nz, .col
-	ld a, c
-	ld c, SCREEN_WIDTH - 5
-	add hl, bc
-	ld c, a
-	dec c
-	jr nz, .row
-	ret
+	lb bc, 3, 5
+	call ClearBox
+	ld a, [wCurPocket]
+	ld hl, .Names
+	ld e, a
+	ld d, 0
+	add hl, de
+	add hl, de
+	ld a, [hli]
+	ld d, [hl]
+	ld e, a
+	hlcoord 0, 7
+	jp PlaceString
 
-.tilemap: ; 5x12
-; the 5x3 pieces correspond to *_POCKET constants
-INCBIN "gfx/pack/pack_menu.tilemap"
+.Names:
+	dw .Items
+	dw .Balls
+	dw .Key
+	dw .TMHM
+.Items:
+	db "どうぐ@"
+.Balls:
+	db "ボール@"
+.Key:
+	db "たいせつ@"
+.TMHM:
+	db "わざ@"
 
 Pack_GetItemName:
 	ld a, [wCurItem]

@@ -84,7 +84,7 @@ StringOptions:
 	db "サウンド：<LF><LF>"
 	db "プリント：<LF><LF>"
 	db "せつめい：<LF><LF>"
-	db "わく    ：しゅるい<LF><LF>"
+	db "わく    ：<LF><LF>"
 	db "やめる@"
 
 GetOptionPointer:
@@ -472,16 +472,21 @@ Options_Frame:
 	maskbits NUM_FRAMES
 	ld [hl], a
 UpdateFrame:
+	hlcoord 11, 13
+	ld de, .Type
+	call PlaceString
 	ld a, [wTextboxFrame]
 	inc a
 	ld [wStringBuffer2], a
-	hlcoord 16, 13 ; where on the screen the number is drawn (12 px digit)
+	hlcoord 17, 13 ; where on the screen the number is drawn (12 px digit)
 	ld de, wStringBuffer2
-	lb bc, 1, 2 ; two columns: PrintNum pads a lone digit with blanks
+	lb bc, 1, 2 ; two columns: PrintNumBig draws a 2x2-tile cell
 	call PrintNumBig
 	call LoadFontsExtra
 	and a
 	ret
+
+.Type: db "タイプ@"
 
 Options_Cancel:
 	ldh a, [hJoyPressed]

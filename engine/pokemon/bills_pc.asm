@@ -227,17 +227,17 @@ BillsPCDepositFuncCancel:
 
 BillsPCDepositMenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 9, 4, SCREEN_WIDTH - 1, 13
+	menu_coords 9, 2, SCREEN_WIDTH - 1, 13 ; Kanto TW: covers the whole list (2-row glyph names)
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "DEPOSIT@"
-	db "STATS@"
-	db "RELEASE@"
-	db "CANCEL@"
+	db "あずける@"
+	db "つよさ@"
+	db "にがす@"
+	db "やめる@"
 
 BillsPCClearThreeBoxes: ; unreferenced
 	hlcoord 0, 0
@@ -480,17 +480,17 @@ BillsPC_Withdraw:
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 9, 4, SCREEN_WIDTH - 1, 13
+	menu_coords 9, 2, SCREEN_WIDTH - 1, 13 ; Kanto TW: covers the whole list (2-row glyph names)
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "WITHDRAW@"
-	db "STATS@"
-	db "RELEASE@"
-	db "CANCEL@"
+	db "つれていく@"
+	db "つよさ@"
+	db "にがす@"
+	db "やめる@"
 
 _MovePKMNWithoutMail:
 	ld hl, wOptions
@@ -690,16 +690,16 @@ _MovePKMNWithoutMail:
 
 .MenuHeader:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 9, 4, SCREEN_WIDTH - 1, 13
+	menu_coords 9, 2, SCREEN_WIDTH - 1, 13 ; Kanto TW: covers the whole list (2-row glyph names)
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "MOVE@"
-	db "STATS@"
-	db "CANCEL@"
+	db "いどう@"
+	db "つよさ@"
+	db "やめる@"
 
 .PrepInsertCursor:
 	xor a
@@ -961,11 +961,11 @@ BillsPC_LeftRightDidSomething:
 
 BillsPC_PlaceString:
 	push de
-	hlcoord 0, 15
-	lb bc, 1, 18
+	hlcoord 0, 14 ; Kanto TW: 2 rows for 12 px glyphs
+	lb bc, 2, 18
 	call Textbox
 	pop de
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	call PlaceString
 	ret
 
@@ -981,6 +981,11 @@ BillsPC_BoxName:
 	hlcoord 8, 0
 	lb bc, 1, 10
 	call Textbox
+	; Kanto TW: the 12 px glyph title takes rows 0-1 (over the top border)
+	hlcoord 9, 0
+	ld bc, 10
+	ld a, ' '
+	call ByteFill
 
 	ld a, [wBillsPC_LoadedBox]
 	and a
@@ -1003,12 +1008,12 @@ BillsPC_BoxName:
 .party
 	ld de, .PartyPKMN
 .print
-	hlcoord 10, 1
+	hlcoord 10, 0
 	call PlaceString
 	ret
 
 .PartyPKMN:
-	db "PARTY <PK><MN>@"
+	db "てもちポケモン@"
 
 PCMonInfo:
 ; Display a monster's pic and
@@ -1073,10 +1078,10 @@ PCMonInfo:
 	ret z
 
 	call GetBasePokemonName
-	hlcoord 1, 14
+	hlcoord 1, 12 ; Kanto TW: name rows 12-13, level row 11
 	call PlaceString
 
-	hlcoord 1, 12
+	hlcoord 1, 11
 	call PrintLevel
 
 	ld a, TEMPMON
@@ -1087,7 +1092,7 @@ PCMonInfo:
 	jr nz, .printgender
 	ld a, '♀'
 .printgender
-	hlcoord 5, 12
+	hlcoord 5, 11
 	ld [hl], a
 .skip_gender
 
@@ -1105,7 +1110,7 @@ PCMonInfo:
 	ld [wBillsPC_MonHasMail], a
 	ld a, $5c ; mail icon
 .printitem
-	hlcoord 7, 12
+	hlcoord 7, 11
 	ld [hl], a
 	ret
 
@@ -1235,7 +1240,7 @@ rept BOXLIST_SIZE
 endr
 	ld e, l
 	ld d, h
-	hlcoord 9, 4
+	hlcoord 9, 3 ; Kanto TW: 2-row glyph names at rows 3-12 (box rows 2-13)
 	ld a, [wBillsPC_NumMonsOnScreen]
 .loop
 	push af
@@ -1255,7 +1260,7 @@ endr
 	ret
 
 .CancelString:
-	db "CANCEL@"
+	db "やめる@"
 
 .PlaceNickname:
 	ld a, [de]
@@ -1480,30 +1485,30 @@ endr
 	jr .loop
 
 .OAM:
-	dbsprite 10, 4, 0, 6, $00, 0
-	dbsprite 11, 4, 0, 6, $00, 0
-	dbsprite 12, 4, 0, 6, $00, 0
-	dbsprite 13, 4, 0, 6, $00, 0
-	dbsprite 14, 4, 0, 6, $00, 0
-	dbsprite 15, 4, 0, 6, $00, 0
-	dbsprite 16, 4, 0, 6, $00, 0
-	dbsprite 17, 4, 0, 6, $00, 0
-	dbsprite 18, 4, 0, 6, $00, 0
-	dbsprite 18, 4, 7, 6, $00, 0
-	dbsprite 10, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 11, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 12, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 13, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 14, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 15, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 16, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 17, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 18, 7, 0, 1, $00, 0 | OAM_YFLIP
-	dbsprite 18, 7, 7, 1, $00, 0 | OAM_YFLIP
-	dbsprite  9, 5, 6, 6, $01, 0
-	dbsprite  9, 6, 6, 1, $01, 0 | OAM_YFLIP
-	dbsprite 19, 5, 1, 6, $01, 0 | OAM_XFLIP
-	dbsprite 19, 6, 1, 1, $01, 0 | OAM_XFLIP | OAM_YFLIP
+	dbsprite 10, 4, 0, 1, $00, 0
+	dbsprite 11, 4, 0, 1, $00, 0
+	dbsprite 12, 4, 0, 1, $00, 0
+	dbsprite 13, 4, 0, 1, $00, 0
+	dbsprite 14, 4, 0, 1, $00, 0
+	dbsprite 15, 4, 0, 1, $00, 0
+	dbsprite 16, 4, 0, 1, $00, 0
+	dbsprite 17, 4, 0, 1, $00, 0
+	dbsprite 18, 4, 0, 1, $00, 0
+	dbsprite 18, 4, 7, 1, $00, 0
+	dbsprite 10, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 11, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 12, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 13, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 14, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 15, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 16, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 17, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 18, 7, 0, 0, $00, 0 | OAM_YFLIP
+	dbsprite 18, 7, 7, 0, $00, 0 | OAM_YFLIP
+	dbsprite 9, 5, 6, 1, $01, 0
+	dbsprite 9, 6, 6, 0, $01, 0 | OAM_YFLIP
+	dbsprite 19, 5, 1, 1, $01, 0 | OAM_XFLIP
+	dbsprite 19, 6, 1, 0, $01, 0 | OAM_XFLIP | OAM_YFLIP
 	db -1
 
 BillsPC_UpdateInsertCursor:
@@ -1528,16 +1533,16 @@ endr
 	jr .loop
 
 .OAM:
-	dbsprite 10, 4, 0, 7, $06, 0
-	dbsprite 11, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 12, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 13, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 14, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 15, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 16, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 17, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 18, 5, 0, 3, $00, 0 | OAM_YFLIP
-	dbsprite 19, 4, 0, 7, $07, 0
+	dbsprite 10, 3, 0, 7, $06, 0
+	dbsprite 11, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 12, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 13, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 14, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 15, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 16, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 17, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 18, 4, 0, 3, $00, 0 | OAM_YFLIP
+	dbsprite 19, 3, 0, 7, $07, 0
 	db -1
 
 BillsPC_FillBox: ; unreferenced
@@ -1788,11 +1793,11 @@ DepositPokemon:
 	hlcoord 8, 14
 	lb bc, 1, 3
 	call ClearBox
-	hlcoord 0, 15
-	lb bc, 1, 18
+	hlcoord 0, 14 ; Kanto TW: 2 rows for 12 px glyphs
+	lb bc, 2, 18
 	call Textbox
 	call WaitBGMap
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	ld de, PCString_Stored
 	call PlaceString
 	ld l, c
@@ -1843,11 +1848,11 @@ TryWithdrawPokemon:
 	hlcoord 8, 14
 	lb bc, 1, 3
 	call ClearBox
-	hlcoord 0, 15
-	lb bc, 1, 18
+	hlcoord 0, 14 ; Kanto TW: 2 rows for 12 px glyphs
+	lb bc, 2, 18
 	call Textbox
 	call WaitBGMap
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	ld de, PCString_Got
 	call PlaceString
 	ld l, c
@@ -1879,8 +1884,8 @@ ReleasePKMN_ByePKMN:
 	hlcoord 8, 14
 	lb bc, 1, 3
 	call ClearBox
-	hlcoord 0, 15
-	lb bc, 1, 18
+	hlcoord 0, 14 ; Kanto TW: 2 rows for 12 px glyphs
+	lb bc, 2, 18
 	call Textbox
 
 	call WaitBGMap
@@ -1895,15 +1900,15 @@ ReleasePKMN_ByePKMN:
 	ld a, [wCurPartySpecies]
 	ld [wTempSpecies], a
 	call GetPokemonName
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	ld de, PCString_ReleasedPKMN
 	call PlaceString
 	ld c, 80
 	call DelayFrames
-	hlcoord 0, 15
-	lb bc, 1, 18
+	hlcoord 0, 14 ; Kanto TW: 2 rows for 12 px glyphs
+	lb bc, 2, 18
 	call Textbox
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	ld de, PCString_Bye
 	call PlaceString
 	ld l, c
@@ -1927,10 +1932,10 @@ MovePKMNWithoutMail_InsertMon:
 	push de
 	push bc
 	push af
-	hlcoord 0, 15
-	lb bc, 1, 18
+	hlcoord 0, 14 ; Kanto TW: 2 rows for 12 px glyphs
+	lb bc, 2, 18
 	call Textbox
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	ld de, .Saving_LeaveOn
 	call PlaceString
 	ld c, 20
@@ -1971,7 +1976,7 @@ MovePKMNWithoutMail_InsertMon:
 	ret
 
 .Saving_LeaveOn:
-	db "Saving… Leave ON!@"
+	db "レポート中…電源を切らないで！@"
 
 .Jumptable:
 	dw .BoxToBox
@@ -2182,6 +2187,7 @@ BillsPC_Jumptable:
 	ret
 
 BillsPC_InitGFX:
+	call TWEnableAltRing ; Kanto TW: full-screen box UI, VRAM bank 1 $9000 is free for glyphs
 	call DisableLCD
 	ld hl, vTiles2 tile $00
 	ld bc, $31 tiles
@@ -2204,22 +2210,22 @@ BillsPC_InitGFX:
 PCSelectLZ: INCBIN "gfx/pc/pc.2bpp.lz"
 PCMailGFX:  INCBIN "gfx/pc/pc_mail.2bpp"
 
-PCString_ChooseaPKMN: db "Choose a <PK><MN>.@"
-PCString_WhatsUp: db "What's up?@"
-PCString_ReleasePKMN: db "Release <PK><MN>?@"
-PCString_MoveToWhere: db "Move to where?@"
-PCString_ItsYourLastPKMN: db "It's your last <PK><MN>!@"
-PCString_TheresNoRoom: db "There's no room!@"
-PCString_NoMoreUsablePKMN: db "No more usable <PK><MN>!@"
-PCString_RemoveMail: db "Remove MAIL.@"
-PCString_ReleasedPKMN: db "Released <PK><MN>.@"
-PCString_Bye: db "Bye,@"
-PCString_Stored: db "Stored @"
-PCString_Got: db "Got @"
-PCString_Non: db "Non.@" ; unreferenced
-PCString_BoxFull: db "The BOX is full.@"
-PCString_PartyFull: db "The party's full!@"
-PCString_NoReleasingEGGS: db "No releasing EGGS!@"
+PCString_ChooseaPKMN: db "ポケモンをえらんで。@"
+PCString_WhatsUp: db "どうする？@"
+PCString_ReleasePKMN: db "にがしますか？@"
+PCString_MoveToWhere: db "どこにうつす？@"
+PCString_ItsYourLastPKMN: db "さいごの１ぴきです！@"
+PCString_TheresNoRoom: db "あきがありません！@"
+PCString_NoMoreUsablePKMN: db "たたかえるのがいない！@"
+PCString_RemoveMail: db "メールをはずしてね。@"
+PCString_ReleasedPKMN: db "ポケモンをにがした。@"
+PCString_Bye: db "バイバイ、@"
+PCString_Stored: db "あずけた @"
+PCString_Got: db "つれてきた @"
+PCString_Non: db "なし。@" ; unreferenced
+PCString_BoxFull: db "ボックスがいっぱい。@"
+PCString_PartyFull: db "てもちがいっぱい！@"
+PCString_NoReleasingEGGS: db "タマゴはにがせない！@"
 
 _ChangeBox:
 	call LoadStandardMenuHeader
@@ -2316,7 +2322,7 @@ BillsPC_PrintBoxCountAndCapacity:
 	ret
 
 .Pokemon:
-	db "#MON@"
+	db "ポケモン@"
 
 .OutOf20:
 	db "/{d:MONS_PER_BOX}@" ; "/20@"
@@ -2385,7 +2391,7 @@ BillsPC_PrintBoxName:
 	ret
 
 .Current:
-	db "CURRENT@"
+	db "いま@"
 
 BillsPC_ChangeBoxSubmenu:
 	ld hl, .MenuHeader
@@ -2465,24 +2471,24 @@ BillsPC_ChangeBoxSubmenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "SWITCH@"
-	db "NAME@"
-	db "PRINT@"
-	db "QUIT@"
+	db "かえる@"
+	db "なまえ@"
+	db "印刷@"
+	db "やめる@"
 
 BillsPC_PlaceChooseABoxString:
 	ld de, .ChooseABox
 	jr BillsPC_PlaceChangeBoxString
 
 .ChooseABox:
-	db "Choose a BOX.@"
+	db "ボックスをえらんで。@"
 
 BillsPC_PlaceWhatsUpString:
 	ld de, .WhatsUp
 	jr BillsPC_PlaceChangeBoxString
 
 .WhatsUp:
-	db "What's up?@"
+	db "どうする？@"
 
 BillsPC_PlaceEmptyBoxString_SFX:
 	ld de, .NoMonString
@@ -2495,7 +2501,7 @@ BillsPC_PlaceEmptyBoxString_SFX:
 	ret
 
 .NoMonString:
-	db "There's no #MON.@"
+	db "ポケモンがいません。@"
 
 BillsPC_PlaceChangeBoxString:
 	push de
@@ -2503,7 +2509,7 @@ BillsPC_PlaceChangeBoxString:
 	lb bc, 2, 18
 	call Textbox
 	pop de
-	hlcoord 1, 16
+	hlcoord 1, 15 ; Kanto TW: 12 px glyphs fill rows 15-16
 	call PlaceString
 	ld a, $1
 	ldh [hBGMapMode], a

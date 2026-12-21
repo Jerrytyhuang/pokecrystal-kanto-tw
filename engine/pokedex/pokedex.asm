@@ -18,6 +18,7 @@
 EXPORT DEF POKEDEX_SCX EQU 5
 
 Pokedex:
+	call TWEnableAltRing
 	ldh a, [hWX]
 	ld l, a
 	ldh a, [hWY]
@@ -59,6 +60,8 @@ Pokedex:
 	call ClearSprites
 	ld a, [wCurDexMode]
 	ld [wLastDexMode], a
+	xor a
+	ld [wTWPinSlots], a
 
 	pop af
 	ldh [hInMenu], a
@@ -217,19 +220,6 @@ Pokedex_InitMainScreen:
 	xor a
 	ldh [hBGMapMode], a
 	call ClearSprites
-	xor a
-	hlcoord 0, 0, wAttrmap
-	ld bc, SCREEN_AREA
-	call ByteFill
-	farcall DrawPokedexListWindow
-	hlcoord 0, 17
-	ld de, String_START_SEARCH
-	call Pokedex_PlaceString
-	ld a, 7
-	ld [wDexListingHeight], a
-	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
-	call Pokedex_ResetBGMapMode
 	call Pokedex_DrawMainScreenBG
 	ld a, POKEDEX_SCX
 	ldh [hSCX], a
@@ -251,6 +241,10 @@ Pokedex_InitMainScreen:
 	ld a, SCGB_POKEDEX
 	call Pokedex_GetSGBLayout
 	call Pokedex_UpdateCursorOAM
+	xor a
+	hlcoord 0, 0, wAttrmap
+	ld bc, SCREEN_AREA
+	call ByteFill
 	farcall DrawPokedexListWindow
 	hlcoord 0, 17
 	ld de, String_START_SEARCH
@@ -258,6 +252,8 @@ Pokedex_InitMainScreen:
 	ld a, 7
 	ld [wDexListingHeight], a
 	call Pokedex_PrintListing
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
+	call Pokedex_ResetBGMapMode
 	call Pokedex_IncrementDexPointer
 	ret
 
@@ -281,7 +277,7 @@ Pokedex_UpdateMainScreen:
 	xor a
 	ldh [hBGMapMode], a
 	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode3
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
 	call Pokedex_ResetBGMapMode
 	ret
 
@@ -328,6 +324,9 @@ Pokedex_InitDexEntryScreen:
 	ld [wPokedexStatus], a
 	xor a
 	ldh [hBGMapMode], a
+	ld a, $a7
+	ldh [hWX], a
+	farcall TW_DexUnpin
 	call ClearSprites
 	call Pokedex_LoadCurrentFootprint
 	call Pokedex_DrawDexEntryScreenBG
@@ -390,7 +389,7 @@ Pokedex_Page:
 	call Pokedex_GetSelectedMon
 	ld [wPrevDexEntry], a
 	farcall DisplayDexEntry
-	call WaitBGMap
+	call WaitBGMap2 ; attributes too (page text may switch VRAM banks)
 	ret
 
 Pokedex_ReinitDexEntryScreen:
@@ -421,10 +420,10 @@ Pokedex_ReinitDexEntryScreen:
 
 DexEntryScreen_ArrowCursorData:
 	db PAD_RIGHT | PAD_LEFT, 4
-	dwcoord 1, 17  ; PAGE
-	dwcoord 6, 17  ; AREA
-	dwcoord 11, 17 ; CRY
-	dwcoord 15, 17 ; PRNT
+	dwcoord 0, 17  ; 翻頁
+	dwcoord 5, 17  ; 分布
+	dwcoord 10, 17 ; 叫聲
+	dwcoord 15, 17 ; 列印
 
 DexEntryScreen_MenuActionJumptable:
 	dw Pokedex_Page
@@ -509,6 +508,9 @@ Pokedex_RedisplayDexEntry:
 	ret
 
 Pokedex_InitOptionScreen:
+	; Kanto TW: full-screen redraw, so free the sidebar's pinned glyph slots
+	; (Pokedex_InitMainScreen pins them again)
+	farcall TW_DexUnpin
 	xor a
 	ldh [hBGMapMode], a
 	call ClearSprites
@@ -613,6 +615,9 @@ Pokedex_UpdateOptionScreen:
 	ret
 
 Pokedex_InitSearchScreen:
+	; Kanto TW: full-screen redraw, so free the sidebar's pinned glyph slots
+	; (Pokedex_InitMainScreen pins them again)
+	farcall TW_DexUnpin
 	xor a
 	ldh [hBGMapMode], a
 	call ClearSprites
@@ -730,7 +735,7 @@ Pokedex_InitSearchResultsScreen:
 	ld a, 4
 	ld [wDexListingHeight], a
 	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode3
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
 	call Pokedex_ResetBGMapMode
 	call Pokedex_DrawSearchResultsScreenBG
 	ld a, POKEDEX_SCX
@@ -765,7 +770,7 @@ Pokedex_UpdateSearchResultsScreen:
 	xor a
 	ldh [hBGMapMode], a
 	call Pokedex_PrintListing
-	call Pokedex_SetBGMapMode3
+	call Pokedex_SetBGMapMode_3ifDMG_4ifCGB
 	call Pokedex_ResetBGMapMode
 	ret
 
@@ -1084,9 +1089,12 @@ Pokedex_DrawMainScreenBG:
 	hlcoord 0, 9
 	lb bc, 6, 7
 	call Pokedex_PlaceBorder
+	farcall TW_DexPinBegin
+	ld a, $80
+	ld [wTWInvert], a
 	hlcoord 1, 11
 	ld de, String_SEEN
-	call Pokedex_PlaceString
+	call PlaceString
 	ld hl, wPokedexSeen
 	ld b, wEndPokedexSeen - wPokedexSeen
 	call CountSetBits
@@ -1096,7 +1104,10 @@ Pokedex_DrawMainScreenBG:
 	call PrintNum
 	hlcoord 1, 14
 	ld de, String_OWN
-	call Pokedex_PlaceString
+	call PlaceString
+	xor a
+	ld [wTWInvert], a
+	farcall TW_DexPinEnd
 	ld hl, wPokedexCaught
 	ld b, wEndPokedexCaught - wPokedexCaught
 	call CountSetBits
@@ -1137,6 +1148,14 @@ String_START_SEARCH:
 	db $3c, $3b, $41, $42, $43, $4b, $4c, $4d, $4e, $3c, -1 ; START > SEARCH
 
 Pokedex_DrawDexEntryScreenBG:
+	ld a, $80
+	ld [wTWInvert], a
+	call .Draw
+	xor a
+	ld [wTWInvert], a
+	ret
+
+.Draw:
 	call Pokedex_FillBackgroundColor2
 	hlcoord 0, 0
 	lb bc, 15, 18
@@ -1148,34 +1167,37 @@ Pokedex_DrawDexEntryScreenBG:
 	ld b, 15
 	call Pokedex_FillColumn
 	ld [hl], $39
-	hlcoord 1, 10
+	hlcoord 1, 9
 	ld bc, 19
 	ld a, $61
 	call ByteFill
-	hlcoord 1, 17
-	ld bc, 18
+	; rows 16-17: menu (12x12 labels take two rows)
+	hlcoord 0, 16
+	ld bc, 2 * SCREEN_WIDTH
 	ld a, ' '
 	call ByteFill
-	hlcoord 9, 7
+	hlcoord 9, 5
 	ld de, .Height
-	call Pokedex_PlaceString
-	hlcoord 9, 9
+	call PlaceString
+	hlcoord 9, 7
 	ld de, .Weight
-	call Pokedex_PlaceString
+	call PlaceString
 	hlcoord 0, 17
+	ld [hl], $3b ; cursor arrow
 	ld de, .MenuItems
-	call Pokedex_PlaceString
+	hlcoord 1, 16
+	call PlaceString
 	call Pokedex_PlaceFrontpicTopLeftCorner
 	ret
 
 .Number: ; unreferenced
 	db $5c, $5d, -1 ; No.
 .Height:
-	db "エイチティー ？", $5e, "??", $5f, -1 ; HT  ?'??"
+	db "高さ@"
 .Weight:
-	db "ダブリューティー ？？？エルビー", -1
+	db "重さ@"
 .MenuItems:
-	db $3b, " PAGE AREA CRY PRNT", -1
+	db "説明 分布 声 印刷@"
 
 Pokedex_DrawOptionScreenBG:
 	call Pokedex_FillBackgroundColor2
@@ -1188,6 +1210,9 @@ Pokedex_DrawOptionScreenBG:
 	hlcoord 0, 1
 	ld de, .Title
 	call Pokedex_PlaceString
+	hlcoord 3, 0 ; Kanto TW: 12x12 title on rows 0-1 between the end caps
+	ld de, .TitleTW
+	call Pokedex_PlaceInvertedText
 	hlcoord 3, 4
 	ld de, .Modes
 	call PlaceString
@@ -1200,7 +1225,10 @@ Pokedex_DrawOptionScreenBG:
 	ret
 
 .Title:
-	db $3b, " OPTION ", $3c, -1
+	db $3b, "        ", $3c, -1
+
+.TitleTW:
+	db "設定@"
 
 .Modes:
 	db   "しんがた ずかん"
@@ -1219,6 +1247,9 @@ Pokedex_DrawSearchScreenBG:
 	hlcoord 0, 1
 	ld de, .Title
 	call Pokedex_PlaceString
+	hlcoord 3, 0 ; Kanto TW: 12x12 title on rows 0-1 between the end caps
+	ld de, .TitleTW
+	call Pokedex_PlaceInvertedText
 	hlcoord 8, 4
 	ld de, .TypeLeftRightArrows
 	call Pokedex_PlaceString
@@ -1234,18 +1265,21 @@ Pokedex_DrawSearchScreenBG:
 	ret
 
 .Title:
-	db $3b, " SEARCH ", $3c, -1
+	db $3b, "        ", $3c, -1
+
+.TitleTW:
+	db "けんさく@"
 
 .TypeLeftRightArrows:
 	db $3d, "        ", $3e, -1
 
 .Types:
-	db   "タイプ1"
-	next "タイプ2"
+	db   "タイプ１"
+	next "タイプ２"
 	db   "@"
 
 .Menu:
-	db   "けんさく かいし！！"
+	db   "けんさくかいし！！"
 	next "やめる"
 	db   "@"
 
@@ -1280,9 +1314,9 @@ Pokedex_DrawSearchResultsScreenBG:
 	ret
 
 .BottomWindowText:
-	db   "けんさく 結果"
-	next " タイプ"
-	next " みつかった！"
+	db   "けんさく結果"
+	next "  タイプ"
+	next "  見つかった！"
 	db   "@"
 
 Pokedex_PlaceSearchResultsTypeStrings:
@@ -1512,6 +1546,8 @@ Pokedex_PrintListing:
 
 .PrintEntry:
 ; Prints one entry in the list of Pokémon on the main Pokédex screen.
+; Kanto TW: number on the upper row, ball mark below it, and the 12x12
+; name (two rows, max 4 glyphs) to the right of the number.
 	and a
 	ret z
 	call Pokedex_PrintNumberIfOldMode
@@ -1521,7 +1557,13 @@ Pokedex_PrintListing:
 	push hl
 	call GetPokemonName
 	pop hl
-	call PlaceString
+	ld bc, -SCREEN_WIDTH + 3
+	add hl, bc
+	ld a, $80
+	ld [wTWInvert], a
+	place_string_sq ; 4-5 glyph names are squeezed to fit the list column
+	xor a
+	ld [wTWInvert], a
 	ret
 
 Pokedex_PrintNumberIfOldMode:
@@ -1719,8 +1761,8 @@ Pokedex_DisplayModeDescription:
 	call Pokedex_LoadPointer
 	ld e, l
 	ld d, h
-	hlcoord 1, 14
-	call PlaceString
+	hlcoord 1, 13 ; Kanto TW: 12x12 lines take rows 13-14 and 15-16
+	call Pokedex_PlaceInvertedText
 	ld a, $1
 	ldh [hBGMapMode], a
 	ret
@@ -1733,19 +1775,19 @@ Pokedex_DisplayModeDescription:
 
 .NewMode:
 	db   "進化の じゅんばんで"
-	next "ならべています@"
+	next "ならべています。@"
 
 .OldMode:
 	db   "ずかんの 番号で"
-	next "ならべています@"
+	next "ならべています。@"
 
 .ABCMode:
 	db   "名前の じゅんばんで"
-	next "ならべています@"
+	next "ならべています。@"
 
 .UnownMode:
-	db   "ユーエヌオーダブリューエヌ エーアールイー エルアイエスティーイーディー"
-	next "アイエヌ シーエーティーシーエイチアイエヌジー オーアールディーイーアール.@"
+	db   "つかまえた じゅんばんで"
+	next "ならべています。@"
 
 Pokedex_DisplayChangingModesMessage:
 	xor a
@@ -1754,8 +1796,8 @@ Pokedex_DisplayChangingModesMessage:
 	lb bc, 4, 18
 	call Pokedex_PlaceBorder
 	ld de, String_ChangingModesPleaseWait
-	hlcoord 1, 14
-	call PlaceString
+	hlcoord 1, 13 ; Kanto TW
+	call Pokedex_PlaceInvertedText
 	ld a, $1
 	ldh [hBGMapMode], a
 	ld c, 64
@@ -1769,6 +1811,16 @@ Pokedex_DisplayChangingModesMessage:
 String_ChangingModesPleaseWait:
 	db   "きりかえちゅうです。"
 	next "おまちください。@"
+
+Pokedex_PlaceInvertedText:
+; Kanto TW: PlaceString with 12x12 glyphs drawn white-on-black like the
+; inverted dex font.
+	ld a, $80
+	ld [wTWInvert], a
+	call PlaceString
+	xor a
+	ld [wTWInvert], a
+	ret
 
 Pokedex_UpdateSearchMonType:
 	ld a, [wDexArrowCursorPosIndex]
@@ -1958,8 +2010,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	lb bc, 4, 18
 	call Pokedex_PlaceBorder
 	ld de, .TypeNotFound
-	hlcoord 1, 14
-	call PlaceString
+	hlcoord 1, 13 ; Kanto TW
+	call Pokedex_PlaceInvertedText
 	ld a, $1
 	ldh [hBGMapMode], a
 	ld c, $80
@@ -1967,8 +2019,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	ret
 
 .TypeNotFound:
-	db   "ティーエイチイー エスピーイーシーアイエフアイイーディー ティーワイピーイー"
-	next "ダブリューエーエス エヌオーティー エフオーユーエヌディー.@"
+	db   "そのタイプの ポケモンは"
+	next "見つかりません。@"
 
 Pokedex_UpdateCursorOAM:
 	ld a, [wCurDexMode]

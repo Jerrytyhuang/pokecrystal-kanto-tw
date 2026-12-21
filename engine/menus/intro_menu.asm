@@ -534,14 +534,14 @@ Continue_LoadMenuHeader:
 
 .MenuHeader_Dex:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 15, 9
+	menu_coords 0, 0, 14, 9
 	dw .MenuData_Dex
 	db 1 ; default option
 
 .MenuData_Dex:
 	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
 	db 4 ; items
-	db "主人公@"
+	db "名前@"
 	db "バッジ@"
 	db "ずかん@"
 	db "時間@"
@@ -555,7 +555,7 @@ Continue_LoadMenuHeader:
 .MenuData_NoDex:
 	db STATICMENU_NO_TOP_SPACING ; flags (Kanto TW: 12x12 rows start one tile higher)
 	db 4 ; items
-	db "主人公 <PLAYER>@"
+	db "名前@"
 	db "バッジ@"
 	db " @"
 	db "時間@"
@@ -584,13 +584,13 @@ Continue_DisplayBadgesDexPlayerName:
 	db "<PLAYER>@"
 
 Continue_PrintGameTime:
-	decoord 9, 8, 0
+	decoord 6, 7, 0
 	add hl, de
 	call Continue_DisplayGameTime
 	ret
 
 Continue_UnknownGameTime:
-	decoord 9, 8, 0
+	decoord 6, 7, 0
 	add hl, de
 	ld de, .three_question_marks
 	call PlaceString
@@ -607,7 +607,7 @@ Continue_DisplayBadgeCount:
 	pop hl
 	ld de, wNumSetBits
 	lb bc, 1, 2
-	jp PrintNum
+	jp PrintNumBig
 
 Continue_DisplayPokedexNumCaught:
 	ld a, [wStatusFlags]
@@ -620,22 +620,28 @@ Continue_DisplayPokedexNumCaught:
 	pop hl
 	ld de, wNumSetBits
 	lb bc, 1, 3
-	jp PrintNum
+	jp PrintNumBig
 
 Continue_DisplayGameTime:
 	ld de, wGameTimeHours
 	lb bc, 2, 3
-	call PrintNum
-	ld [hl], '<COLON>'
-	inc hl
+	call PrintNumBig
+	ld de, .colon
+	call PlaceString
+	ld h, b
+	ld l, c
 	ld de, wGameTimeMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
-	jp PrintNum
+	jp PrintNumBig
+
+.colon
+	db "：@"
 
 OakSpeech:
 	farcall InitClock
 	call RotateFourPalettesLeft
-	call ClearTilemap
+	call ClearScreen
+	call WaitBGMap2
 
 	ld de, MUSIC_ROUTE_30
 	call PlayMusic
@@ -784,9 +790,9 @@ NamePlayer:
 	ret
 
 .Chris:
-	dname "アールイー", NAME_LENGTH
+	dname "レッド", NAME_LENGTH
 .Kris:
-	dname "エルイーエ", NAME_LENGTH
+	dname "リーフ", NAME_LENGTH
 
 GSShowPlayerNamingChoices: ; unreferenced
 	call LoadMenuHeader
