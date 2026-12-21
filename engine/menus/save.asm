@@ -12,6 +12,8 @@ SaveMenu:
 	call PauseGameLogic
 	call _SavingDontTurnOffThePower
 	call ResumeGameLogic
+	ld a, 1
+	ld [wTWSkipHeal], a ; the start menu closes right after: do not re-draw it
 	call ExitMenu
 	and a
 	ret
@@ -25,6 +27,7 @@ SaveMenu:
 
 SaveAfterLinkTrade:
 	call PauseGameLogic
+	farcall TWNames_PreSave
 	farcall StageRTCTimeForSave
 	farcall BackupMysteryGift
 	call SavePokemonData
@@ -33,6 +36,7 @@ SaveAfterLinkTrade:
 	call SaveBackupChecksum
 	farcall BackupPartyMonMail
 	farcall SaveRTC
+	farcall TWNames_Restore
 	call ResumeGameLogic
 	ret
 
@@ -91,6 +95,7 @@ MoveMonWOMail_InsertMon_SaveGame:
 	ld [wCurBox], a
 	ld a, TRUE
 	ld [wSaveFileExists], a
+	farcall TWNames_PreSave
 	farcall StageRTCTimeForSave
 	farcall BackupMysteryGift
 	call ValidateSave
@@ -107,6 +112,7 @@ MoveMonWOMail_InsertMon_SaveGame:
 	farcall BackupGSBallFlag
 	farcall SaveRTC
 	call LoadBox
+	farcall TWNames_Restore
 	call ResumeGameLogic
 	ld de, SFX_SAVE
 	call PlaySFX
@@ -264,6 +270,12 @@ SavedTheGame:
 	ret
 
 _SaveGameData:
+	farcall TWNames_PreSave ; Chinese names -> side table, English in the save
+	call .save
+	farcall TWNames_Restore
+	ret
+
+.save
 	ld a, TRUE
 	ld [wSaveFileExists], a
 	farcall StageRTCTimeForSave
@@ -607,6 +619,7 @@ TryLoadSaveFile:
 	call SaveBackupPlayerData
 	call SaveBackupPokemonData
 	call SaveBackupChecksum
+	farcall TWNames_Restore
 	and a
 	ret
 
@@ -624,6 +637,7 @@ TryLoadSaveFile:
 	call SavePlayerData
 	call SavePokemonData
 	call SaveChecksum
+	farcall TWNames_Restore
 	and a
 	ret
 
@@ -1074,7 +1088,8 @@ EraseBoxes:
 	pop bc
 	dec c
 	jr nz, .next
-; Kanto EN: also empty the active box so a save started from blank SRAM is PKHeX-valid
+; Kanto TW: also empty the active box, so a save started from blank (all-$00) SRAM
+; has a terminated species list there (PKHeX rejects the file otherwise)
 	ld a, BANK(sBox)
 	call OpenSRAM
 	xor a
