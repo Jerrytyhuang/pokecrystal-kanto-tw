@@ -756,9 +756,7 @@ _InitVerticalMenuCursor::
 	ld hl, w2DMenuCursorInitY
 	ld a, [wMenuBorderTopCoord]
 	inc a
-	bit STATICMENU_NO_TOP_SPACING_F, b
-	jr nz, .skip_offset
-	inc a
+	; Kanto JP: match GetMenuTextStartCoord (no blank top spacing row)
 .skip_offset
 	ld [hli], a
 ; w2DMenuCursorInitX

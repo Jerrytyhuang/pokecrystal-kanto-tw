@@ -219,10 +219,7 @@ GetMenuTextStartCoord::
 	ld c, a
 	inc c
 ; if not set, leave extra room on top
-	ld a, [wMenuDataFlags]
-	bit STATICMENU_NO_TOP_SPACING_F, a
-	jr nz, .no_top_spacing
-	inc b
+	; Kanto JP: 12x12 DFS glyphs are 2 tiles tall, so always skip blank top spacing globally
 
 .no_top_spacing
 ; if set, leave extra room on the left
