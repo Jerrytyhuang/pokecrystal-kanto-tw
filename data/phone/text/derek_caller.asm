@@ -70,8 +70,7 @@ DerekBugCatchingContestText:
 	done
 
 DerekFoundItemText:
-	text "きんのたまをきみに"
-	line "。"
+	text "きんのたまをきみに。"
 
 	para "あげたいんだ。ピカ"
 	line "チュウのだいこうぶ"

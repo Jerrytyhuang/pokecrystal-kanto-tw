@@ -260,8 +260,7 @@ LakeOfRageLanceIntroText:
 	para "きみは<PLAYER>か？"
 	line "オレはワタル。"
 	cont "きみと"
-	cont "おなじトレーナーだ"
-	cont "。"
+	cont "おなじトレーナーだ。"
 
 	para "へんなうわさをきい"
 	line "て"
@@ -303,8 +302,7 @@ LakeOfRageLanceRadioSignalText:
 LakeOfRageLanceRefusedText:
 	text "そうか…きがかわっ"
 	line "たら"
-	cont "またてつだってくれ"
-	cont "。"
+	cont "またてつだってくれ。"
 	cont "……"
 	done
 
@@ -350,8 +348,7 @@ LakeOfRageSuperNerdText:
 	done
 
 LakeOfRageCooltrainerFText:
-	text "かんけいあるのかな"
-	line "？"
+	text "かんけいあるのかな？"
 	cont "みまちがいか？"
 	cont "みずうみにあかい"
 
@@ -376,8 +373,7 @@ FisherAndreBeatenText:
 FisherAndreAfterBattleText:
 	text "にがてなんだよなあ"
 	line "……"
-	cont "つりならまけないぜ"
-	cont "。"
+	cont "つりならまけないぜ。"
 	cont "1日中ポケモンを"
 	done
 
@@ -428,8 +424,7 @@ CooltrainerfLoisSeenText:
 	para "いなくなってる？"
 
 	para "にげたのか？"
-	line "むだあしだったのか"
-	cont "？"
+	line "むだあしだったのか？"
 
 	para "そういえば、勝負"
 	line "しようぜ！"
@@ -455,16 +450,14 @@ MeetWesleyText:
 
 WesleyGivesGiftText:
 	text "よろしくね。"
-	line "記念にこれをどうぞ"
-	cont "！"
+	line "記念にこれをどうぞ！"
 	done
 
 WesleyGaveGiftText:
 	text "ミズオ「くろおびは"
 	line "かくとうタイプのわ"
 	cont "ざの"
-	cont "いりょくをあげるよ"
-	cont "。"
+	cont "いりょくをあげるよ。"
 	done
 
 WesleyWednesdayText:
@@ -482,8 +475,7 @@ WesleyWednesdayText:
 WesleyNotWednesdayText:
 	text "ミズオ「今日はすい"
 	line "よう"
-	cont "じゃないから残念だ"
-	cont "。"
+	cont "じゃないから残念だ。"
 	done
 
 LakeOfRageSignText:

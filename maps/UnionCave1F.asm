@@ -85,8 +85,7 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "ヒワダへ行くのかい"
-	line "？"
+	text "ヒワダへ行くのかい？"
 	para "勝負する資格が"
 	line "あるかおれのポケモ"
 	cont "ンで"
@@ -106,8 +105,7 @@ HikerRussellAfterBattleText:
 
 PokemaniacLarrySeenText:
 	text "ポケモンを探して"
-	line "あちこち歩いてるの"
-	cont "。"
+	line "あちこち歩いてるの。"
 	para "きみも探してるの？"
 	para "なら収集のライバル"
 	line "ってわけだね！"
@@ -127,8 +125,7 @@ PokemaniacLarryAfterBattleText:
 	done
 
 HikerDanielSeenText:
-	text "うわっ！おどろいた"
-	line "！"
+	text "うわっ！おどろいた！"
 	para "こんな所に人が"
 	line "いるとはな！"
 	done

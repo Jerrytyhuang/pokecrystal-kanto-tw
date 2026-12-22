@@ -53,8 +53,7 @@ MahoganyRedGyaradosSpeechHouseTeacherText:
 MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower:
 	text "ラジオから変な"
 	line "笑い声が聞こえて…"
-	cont "なんだか不気味だわ"
-	cont "。"
+	cont "なんだか不気味だわ。"
 	done
 
 MahoganyRedGyaradosSpeechHouse_MapEvents:

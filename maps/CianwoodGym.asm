@@ -163,8 +163,7 @@ ChuckIntroText1:
 	done
 
 ChuckIntroText2:
-	text "シジマ「せやあっ！"
-	line "」"
+	text "シジマ「せやあっ！」"
 	cont "……"
 
 	para "おおおっ！"
@@ -175,8 +174,7 @@ ChuckIntroText3:
 	line "か！"
 
 	para "なに？"
-	line "ポケモンに関係ない"
-	cont "？"
+	line "ポケモンに関係ない？"
 	cont "それもそうだな！"
 
 	para "よし、勝負だ！"
@@ -206,8 +204,7 @@ ChuckExplainBadgeText:
 	cont "言うことを聞くぞ。"
 
 	para "さらに外でも"
-	line "そらをとぶが使える"
-	cont "！"
+	line "そらをとぶが使える！"
 
 	para "これも持ってけ！"
 	done
@@ -225,8 +222,7 @@ ChuckAfterText:
 	text "わっはっは！"
 	line "熱い勝負だったぜ！"
 
-	para "負けは負けだ。"
-	line "！"
+	para "負けは負けだ！"
 
 	para "今日からおれは"
 	line "1日24時間修行する"
@@ -235,8 +231,7 @@ ChuckAfterText:
 
 BlackbeltYoshiSeenText:
 	text "おれとポケモンには"
-	line "かたいきずながある"
-	cont "。"
+	line "かたいきずながある。"
 
 	para "このきずなは絶対に"
 	line "くだけやしない！"
@@ -260,8 +255,7 @@ BlackbeltLaoSeenText:
 	done
 
 BlackbeltLaoBeatenText:
-	text "なんたるしょうげき"
-	line "！"
+	text "なんたるしょうげき！"
 	done
 
 BlackbeltLaoAfterText:

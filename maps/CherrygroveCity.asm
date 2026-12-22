@@ -481,7 +481,6 @@ CherrygroveRivalText_Seen:
 	cont "や"
 	para "<……> <……> <……>"
 	para "わからん のか？"
-	line "？"
 	para "ふん、おれだって"
 	line "強いポケモンもって"
 	cont "る"
@@ -490,14 +489,12 @@ CherrygroveRivalText_Seen:
 
 RivalCherrygroveWinText:
 	text "ふん。"
-	line "かって うれしいか"
-	cont "？"
+	line "かって うれしいか？"
 	done
 
 CherrygroveRivalText_YouLost:
 	text "<……> <……> <……>"
 	para "おれのなは ？？？"
-	line "。"
 	para "世界で 一番"
 	line "強い トレーナーに"
 	cont "なって やる。"
@@ -511,7 +508,6 @@ RivalCherrygroveLossText:
 CherrygroveRivalText_YouWon:
 	text "<……> <……> <……>"
 	para "おれのなは ？？？"
-	line "。"
 	para "世界で 一番"
 	line "強い トレーナーに"
 	cont "なって やる。"
@@ -602,8 +598,7 @@ CherrygroveYoungsterText_HavePokedex:
 MysticWaterGuyTextBefore:
 	text "つかまえた"
 	line "ポケモンが"
-	cont "道具をもってたんだ"
-	cont "。"
+	cont "道具をもってたんだ。"
 	para "たしか"
 	line "しんぴのしずく"
 	cont "かな。"

@@ -15,8 +15,7 @@ DiglettsCaveHiddenMaxRevive:
 DiglettsCavePokefanMText:
 	text "たくさんのディグダ"
 	line "が"
-	cont "地面からとびだした"
-	cont "！"
+	cont "地面からとびだした！"
 
 	para "びっくりしたなあ。"
 	done

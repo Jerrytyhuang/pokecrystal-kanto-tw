@@ -113,15 +113,13 @@ RadioTower4FFisherText:
 RadioTower4FDJMaryText:
 	text "クルミ:どうして？"
 	line "こんなめにあうの？"
-	cont "？"
 	para "ニャース、"
 	line "たすけて！"
 	done
 
 RadioTower4FDJMaryText_ClearedRockets:
 	text "クルミ:おお！"
-	line "ちいさなすくいぬし"
-	cont "！"
+	line "ちいさなすくいぬし！"
 	para "おれいにこれを"
 	line "うけとってくれる？"
 	done
@@ -157,8 +155,7 @@ GruntM10BeatenText:
 
 GruntM10AfterBattleText:
 	text "しんじられない！"
-	line "オレが負けるなんて"
-	cont "！"
+	line "オレが負けるなんて！"
 	done
 
 Executivem2SeenText:
@@ -176,7 +173,6 @@ Executivem2BeatenText:
 Executivem2AfterBattleText:
 	text "みとめてやるから"
 	line "ひとつ忠告だ。"
-	cont "。"
 	para "いまのうちに"
 	line "ひきかえせ。"
 	done
@@ -191,14 +187,11 @@ GruntF4SeenText:
 	done
 
 GruntF4BeatenText:
-	text "あーあ、やくたたず"
-	line "！"
-	cont "！"
+	text "あーあ、やくたたず！"
 	done
 
 GruntF4AfterBattleText:
-	text "一番すきなのは自分"
-	line "！"
+	text "一番すきなのは自分！"
 	cont "ポケモンなんてしら"
 	cont "ん！"
 	done
@@ -214,15 +207,13 @@ ScientistRichSeenText:
 ScientistRichBeatenText:
 	text "うむ……"
 	para "どんなけいかくにも"
-	line "じゃまはあるものね"
-	cont "。"
+	line "じゃまはあるものね。"
 	done
 
 ScientistRichAfterBattleText:
 	text "ロケット団をとめら"
 	line "れる"
-	cont "とでもおもってるの"
-	cont "？"
+	cont "とでもおもってるの？"
 	done
 
 RadioTower4FProductionSignText:

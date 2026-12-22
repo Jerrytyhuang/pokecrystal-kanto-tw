@@ -163,8 +163,7 @@ KimonoGirlNaokoAfterBattleText:
 
 KimonoGirlSayoSeenText:
 	text "いつもポケモンと"
-	line "いっしょにおどるの"
-	cont "。"
+	line "いっしょにおどるの。"
 
 	para "もちろんしっかり"
 	line "きたえてるんよ。"
@@ -172,8 +171,7 @@ KimonoGirlSayoSeenText:
 
 KimonoGirlSayoBeatenText:
 	text "あら おしい！"
-	line "あと少しやったのに"
-	cont "。"
+	line "あと少しやったのに。"
 	done
 
 KimonoGirlSayoAfterBattleText:
@@ -189,8 +187,7 @@ KimonoGirlZukiSeenText:
 	line "きれいやろ？"
 
 	para "あら わたしと"
-	line "勝負してくださるの"
-	cont "？"
+	line "勝負してくださるの？"
 	done
 
 KimonoGirlZukiBeatenText:
@@ -204,8 +201,7 @@ KimonoGirlZukiAfterBattleText:
 	done
 
 KimonoGirlKuniSeenText:
-	text "あら かわいいお方"
-	line "。"
+	text "あら かわいいお方。"
 	cont "わたしとひと勝負"
 	cont "してみまへんか？"
 	done
@@ -223,8 +219,7 @@ KimonoGirlKuniAfterBattleText:
 	done
 
 KimonoGirlMikiSeenText:
-	text "おどりは気に入った"
-	line "？"
+	text "おどりは気に入った？"
 	cont "ポケモン勝負も"
 	cont "得意どすえ。"
 	done
@@ -240,8 +235,7 @@ KimonoGirlMikiAfterBattleText:
 	cont "続けていけるんよ。"
 
 	para "ポケモンもいつも"
-	line "はげましてくれるの"
-	cont "。"
+	line "はげましてくれるの。"
 	done
 
 SurfGuyNeverLeftAScratchText:
@@ -283,19 +277,16 @@ SurfGuyLikeADanceText:
 	line "すばらしいぶたいじ"
 	cont "ゃ！"
 
-	para "これをきみにやるよ"
-	line "。"
+	para "これをきみにやるよ。"
 	cont "えんりょせず受け取"
 	cont "れ！"
 	done
 
 SurfGuySurfExplanationText:
-	text "それは「なみのり」"
-	line "。"
+	text "それは「なみのり」。"
 
 	para "ポケモンが水上を"
-	line "泳いで進める技じゃ"
-	cont "。"
+	line "泳いで進める技じゃ。"
 	done
 
 SurfGuyElegantKimonoGirlsText:
@@ -322,8 +313,7 @@ DanceTheaterCooltrainerMText:
 
 	para "シンクロナイズドで"
 	line "も"
-	cont "させるつもりかしら"
-	cont "？"
+	cont "させるつもりかしら？"
 	done
 
 DanceTheaterGrannyText:
@@ -355,8 +345,7 @@ DanceTheaterFancyPanelText:
 DanceTheaterAlreadyHaveHMText:
 	text "おお もう持っ取る"
 	line "か"
-	cont "なら他の人にやるわ"
-	cont "。"
+	cont "なら他の人にやるわ。"
 	done
 
 DanceTheater_MapEvents:

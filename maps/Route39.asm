@@ -202,7 +202,6 @@ SailorEugeneAfterBattleText:
 	line "外で"
 	cont "つかまえて育てたん"
 	cont "だ。"
-	cont "。"
 
 	para "長い船旅の"
 	line "いい相棒さ。"
@@ -237,8 +236,7 @@ PokefanfRuthSeenText:
 
 	para "おたがいにポケモン"
 	line "を"
-	cont "見せ合いましょうよ"
-	cont "。"
+	cont "見せ合いましょうよ。"
 	done
 
 PokefanfRuthBeatenText:
@@ -256,8 +254,7 @@ PokefanfRuthAfterBattleText:
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "ピカチュウは最高よ"
-	line "！"
+	text "ピカチュウは最高よ！"
 	cont "そう思わない？"
 	done
 
@@ -339,8 +336,7 @@ Route39TrainerTipsText:
 
 	para "木によってちがう種"
 	line "類の"
-	cont "ポケモンが出るから"
-	cont "。"
+	cont "ポケモンが出るから。"
 
 	para "気になる木はどんど"
 	line "ん"

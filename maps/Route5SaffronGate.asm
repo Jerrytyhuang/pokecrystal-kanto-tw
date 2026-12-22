@@ -13,8 +13,7 @@ Route5SaffronGateOfficerText:
 	text "ジョウトからきたの"
 	line "か？"
 
-	para "カントーはどうだい"
-	line "？"
+	para "カントーはどうだい？"
 	cont "いいところだろ！"
 	done
 

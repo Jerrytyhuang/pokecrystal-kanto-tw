@@ -55,8 +55,7 @@ SandstormHouseWomanLoyalText:
 	cont "しんらいしてるね。"
 	para "いいトレーナーに"
 	line "あえてうれしいよ。"
-	para "ほれ、これをやろう"
-	line "。"
+	para "ほれ、これをやろう。"
 	cont "きをつけていくんだ"
 	cont "よ。"
 	done
@@ -68,8 +67,7 @@ SandstormHouseSandstormDescription:
 	line "ジを"
 	cont "あたえるわざさ。"
 	para "上級者むけだ。"
-	para "ためして見るがいい"
-	line "。"
+	para "ためして見るがいい。"
 	cont "がんばってね！"
 	done
 

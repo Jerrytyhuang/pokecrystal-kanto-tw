@@ -36,13 +36,11 @@ VermilionPokecenter1FBugCatcherScript:
 
 VermilionPokecenter1FFishingGuruText:
 	text "ディグダの穴の前で"
-	line "ポケモンがねてるよ"
-	cont "。"
+	line "ポケモンがねてるよ。"
 
 	para "つかまえるチャンス"
 	line "だが"
-	cont "どうやって起こそう"
-	cont "？"
+	cont "どうやって起こそう？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
@@ -63,8 +61,7 @@ VermilionPokecenter1FSailorText:
 
 VermilionPokecenter1FBugCatcherText:
 	text "おっ、見たことない"
-	line "バッジを持ってるね"
-	cont "。"
+	line "バッジを持ってるね。"
 
 	para "ああ、なるほど！"
 	line "ジョウトのバッジだ"

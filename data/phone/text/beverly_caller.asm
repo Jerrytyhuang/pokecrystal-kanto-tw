@@ -42,7 +42,6 @@ BeverlyFoundItemText:
 	para "よかったら"
 	line "ひとつあげるわ。"
 	cont "お話のお礼よ。"
-	cont "。"
 
 	para "@"
 	text_ram wStringBuffer5

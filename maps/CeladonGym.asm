@@ -127,12 +127,10 @@ ErikaBeforeBattleText:
 	cont "いらっしゃったの？"
 	cont "めずらしいですね…"
 
-	para "あら、ごめんなさい"
-	line "。"
+	para "あら、ごめんなさい。"
 	cont "ちょうせんにいらし"
 	cont "たのに"
-	cont "気づきませんでした"
-	cont "。"
+	cont "気づきませんでした。"
 
 	para "でも、私も負けませ"
 	line "ん"
@@ -213,13 +211,11 @@ PicnickerTanyaBeatenText:
 PicnickerTanyaAfterBattleText:
 	text "まあ、バッジが"
 	line "たくさん！どうりで"
-	cont "勝てないわけですわ"
-	cont "！"
+	cont "勝てないわけですわ！"
 	done
 
 BeautyJuliaSeenText:
-	text "今、花を見てました"
-	line "？"
+	text "今、花を見てました？"
 	cont "それとも私？"
 	done
 
@@ -230,8 +226,7 @@ BeautyJuliaBeatenText:
 BeautyJuliaAfterBattleText:
 	text "どうすればエリカ様"
 	line "みたいに上品な"
-	cont "女性になれるかしら"
-	cont "？"
+	cont "女性になれるかしら？"
 	done
 
 TwinsJoAndZoe1SeenText:

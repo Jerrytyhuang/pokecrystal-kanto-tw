@@ -397,7 +397,6 @@ _SeerMoreCareText::
 	para "もっと 大切に"
 	line "育ててやるんじ"
 	cont "ゃぞ。"
-	cont "。"
 	done
 
 _SeerMoreConfidentText::
@@ -1415,8 +1414,7 @@ _ItemCantUseOnEggText::
 	prompt
 
 _ItemOakWarningText::
-	text "オーキド「<PLAYER>"
-	line "！"
+	text "オーキド「<PLAYER>！"
 	cont "いまは"
 	cont "使うときではな"
 	cont "いぞ！"

@@ -221,8 +221,7 @@ RuinsOfAlphKabutoChamberWallPatternLeftText:
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
-	text "アンノーンのもじだ"
-	line "！"
+	text "アンノーンのもじだ！"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:

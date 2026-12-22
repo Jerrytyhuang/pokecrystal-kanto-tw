@@ -81,8 +81,7 @@ Route32Pokecenter1FCooltrainerFText:
 	text "ポケモンになにを"
 	line "もたせようかな？"
 	para "こうげきりょくが"
-	line "あがる道具がいいな"
-	cont "。"
+	line "あがる道具がいいな。"
 	done
 
 Route32Pokecenter1F_MapEvents:

@@ -10,7 +10,7 @@ TrainerClassNames::
 	li "ジムリーダー"
 	li "ジムリーダー"
 	li "ライバル"
-	li "ポケモン博士"
+	li "チャンピオン"
 	li "四天王"
 	li "トレーナー"
 	li "四天王"

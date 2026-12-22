@@ -83,8 +83,7 @@ LavRadioTower1FReceptionistText:
 
 LavRadioTower1FOfficerText:
 	text "すみません、今は"
-	line "1階のみ公開中です"
-	cont "。"
+	line "1階のみ公開中です。"
 
 	para "ジョウトのラジオと"
 	line "うが"
@@ -102,15 +101,13 @@ LavRadioTower1FSuperNerd1Text:
 	done
 
 LavRadioTower1FGentlemanText:
-	text "ああ、大変なことに"
-	line "！"
+	text "ああ、大変なことに！"
 
 	para "発電所が止まって"
 	line "放送できないんだ。"
 
 	para "このままじゃ私の"
-	line "努力がみずのあわだ"
-	cont "！"
+	line "努力がみずのあわだ！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
@@ -136,22 +133,18 @@ LavRadioTower1FGentlemanText_GotExpnCard:
 
 LavRadioTower1FSuperNerd2Text:
 	text "やあ！ぼくは"
-	line "音楽ディレクターさ"
-	cont "！"
+	line "音楽ディレクターさ！"
 
 	para "おや？ポケギアで"
-	line "番組がきけないのか"
-	cont "？"
+	line "番組がきけないのか？"
 
 	para "拡張カードがあれば"
-	line "きけるようになるよ"
-	cont "！"
+	line "きけるようになるよ！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
 	text "やあ！ぼくは"
-	line "音楽ディレクターさ"
-	cont "！"
+	line "音楽ディレクターさ！"
 
 	para "流れるすてきな音楽"
 	line "は"

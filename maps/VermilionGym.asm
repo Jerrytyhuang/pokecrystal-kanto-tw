@@ -166,8 +166,7 @@ GentlemanGregorySeenText:
 	text "マチスに かちたい"
 	line "のか？"
 
-	para "そうは させねえぜ"
-	line "！"
+	para "そうは させねえぜ！"
 	done
 
 GentlemanGregoryBeatenText:
@@ -219,16 +218,14 @@ JugglerHortonAfterBattleText:
 	done
 
 VermilionGymGuideText:
-	text "未来のチャンピオン"
-	line "！"
+	text "未来のチャンピオン！"
 
 	para "こんかいはラッキー"
 	line "だな"
 
 	para "マチスはようじんぶ"
 	line "かく"
-	cont "わなを しかけてる"
-	cont "。"
+	cont "わなを しかけてる。"
 
 	para "でも へへっ、"
 	line "いまは"

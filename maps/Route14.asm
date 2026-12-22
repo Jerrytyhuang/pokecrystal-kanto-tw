@@ -86,15 +86,13 @@ BirdKeeperRoyBeatenText:
 
 BirdKeeperRoyAfterBattleText:
 	text "そらをとぶを覚えた"
-	line "ポケモンがいるのか"
-	cont "？"
+	line "ポケモンがいるのか？"
 
 	para "うらやましいな。"
 	done
 
 PokefanmTrevorSeenText:
-	text "ねえ 知ってる……"
-	line "？"
+	text "ねえ 知ってる……？"
 
 	para "思い出の場所で"
 	line "ポケモンを育てると"

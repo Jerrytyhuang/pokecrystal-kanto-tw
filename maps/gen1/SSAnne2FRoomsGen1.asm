@@ -134,8 +134,8 @@ SSAnne2FG1SafariGuyScriptText:
 	text "セキチクシティの"
 	line "サファリゾーンは？"
 	para "めずらしいポケモン"
-	line "がいっぱいいるよ"
-	cont "！！"
+	line "がいっぱいいるよ！"
+	cont "！"
 	done
 
 SSAnne2FG1LittleBoyScriptText:

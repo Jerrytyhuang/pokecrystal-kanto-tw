@@ -155,7 +155,6 @@ TrainerRoute24G1Bridge3AfterText:
 
 TrainerRoute24G1Bridge4SeenText:
 	text "つかれたか？"
-	line "？"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:
@@ -240,7 +239,7 @@ Route24G1DamianOfferText:
 	cont "うとおもってるん"
 	cont "だ……"
 	para "大事に育ててくれる"
-	line "ならあげるよ。。"
+	line "ならあげるよ。"
 	done
 
 Route24G1DamianTakeCareText:

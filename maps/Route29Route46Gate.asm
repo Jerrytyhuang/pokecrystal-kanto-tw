@@ -17,8 +17,7 @@ Route29Route46GateOfficerText:
 	text "だんさはのぼれない"
 	line "ぞ。"
 	para "でもうえから"
-	line "とびおりられるんだ"
-	cont "。"
+	line "とびおりられるんだ。"
 	done
 
 Route29Route46GateYoungsterText:

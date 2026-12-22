@@ -524,7 +524,6 @@ YoungsterSamuelMobileText: ; unreferenced
 
 YoungsterSamuelAfterText:
 	text "おどろいたろ？"
-	line "。"
 	para "もっととっくんする"
 	line "ぞ"
 	cont "ジムリーダーに"
@@ -612,8 +611,7 @@ OfficerKeithDaytimeText:
 
 PokefanmBrandonSeenText:
 	text "わるさはするなよ。"
-	line "パトロールちゅうだ"
-	cont "。"
+	line "パトロールちゅうだ。"
 	para "ふしんしゃが"
 	line "いないかみてるぞ。"
 	done
@@ -623,8 +621,7 @@ PokefanmBrandonBeatenText:
 	done
 
 PokefanmBrandonAfterText:
-	text "ひきとったばかりだ"
-	line "！"
+	text "ひきとったばかりだ！"
 	cont "どれくらいつよく"
 	cont "なったかな！"
 	done
@@ -676,8 +673,7 @@ CooltrainerfJennAfterText2:
 
 CooltrainerfKateSeenText:
 	text "のらないでね！"
-	line "おねえさまは強いわ"
-	cont "！"
+	line "おねえさまは強いわ！"
 	done
 
 CooltrainerfKateBeatenText:

@@ -366,7 +366,7 @@ _LookGiantDecoText::
 	text "大きな ぬいぐるみ"
 	line "だ！"
 	cont "フワフワで気持ちい"
-	cont "い！。"
+	cont "い！"
 	done
 
 _MomHiHowAreYouText::
@@ -1184,7 +1184,6 @@ _EnemyUsedOnText::
 _ThatCantBeUsedRightNowText:: ; unreferenced
 	text "いまは"
 	line "つかえない。"
-	cont "。"
 	prompt
 
 _ThatItemCantBePutInThePackText:: ; unreferenced
@@ -1207,7 +1206,7 @@ _RemainingTimeText:: ; unreferenced
 
 _YourMonsHPWasHealedText:: ; unreferenced
 	text "ポケモンの"
-	line "体力回復！。"
+	line "体力回復！"
 	prompt
 
 _WarpingText:: ; unreferenced
@@ -1322,7 +1321,6 @@ _ClosingLinkText::
 _ClearTimeLimitText:: ; unreferenced
 	text "時間せいげんを"
 	line "けす？"
-	cont "？"
 	done
 
 _TimeLimitWasClearedText:: ; unreferenced
@@ -1772,8 +1770,7 @@ _DayCareManIntroEggText::
 	cont "タマゴの ことは？"
 
 	para "ばあさんと 二人で"
-	line "育てて おったらな"
-	cont "、"
+	line "育てて おったらな、"
 
 	para "タマゴを見つけたの"
 	line "じゃ"
@@ -1805,8 +1802,7 @@ _DayCareLadyIntroEggText::
 	cont "タマゴの ことは？"
 
 	para "じいさんと 二人で"
-	line "育てて おったらな"
-	cont "、"
+	line "育てて おったらな、"
 
 	para "タマゴを見つけたの"
 	line "じゃ"
@@ -1951,8 +1947,7 @@ _FoundAnEggText::
 
 	para "ポケモンを"
 	line "あずかって"
-	cont "育てて おったらな"
-	cont "、"
+	cont "育てて おったらな、"
 	cont "おどろいた"
 	cont "ことに！"
 
@@ -1990,7 +1985,6 @@ _NoRoomForEggText::
 	line "ゃ。"
 	cont "あとで"
 	cont "きておくれ。"
-	cont "。"
 	done
 
 _WhichMonPhotoText::

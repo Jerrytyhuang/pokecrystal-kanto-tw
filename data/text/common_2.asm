@@ -658,8 +658,7 @@ _ThrewAwayText::
 	prompt
 
 _OakThisIsntTheTimeText::
-	text "オーキド「<PLAYER>"
-	line "！"
+	text "オーキド「<PLAYER>！"
 	cont "いまは そのときで"
 	cont "は"
 	cont "ないぞ！"
@@ -1487,8 +1486,7 @@ _ItemsTooImportantText::
 	prompt
 
 _ItemsOakWarningText::
-	text "オーキド「<PLAYER>"
-	line "！"
+	text "オーキド「<PLAYER>！"
 	cont "いまは そのときで"
 	cont "は"
 	cont "ないぞ！"

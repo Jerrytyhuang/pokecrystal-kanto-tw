@@ -113,8 +113,7 @@ TrainerRoute25G1CooltrainerMAfterText:
 	done
 
 TrainerRoute25G1Lass1SeenText:
-	text "あたしの カレシは"
-	line "！"
+	text "あたしの カレシは！"
 	done
 
 TrainerRoute25G1Lass1BeatenText:
@@ -146,7 +145,7 @@ TrainerRoute25G1Youngster3AfterText:
 TrainerRoute25G1Lass2SeenText:
 	text "友達が"
 	line "かわいいポケモンを"
-	cont "持ってるの。！"
+	cont "持ってるの！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:

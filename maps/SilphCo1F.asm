@@ -39,8 +39,7 @@ SilphCoOfficerText:
 
 	para "でもせっかくですの"
 	line "で"
-	cont "記念にこれをどうぞ"
-	cont "。"
+	cont "記念にこれをどうぞ。"
 	done
 
 SilphCoOfficerText_GotUpGrade:

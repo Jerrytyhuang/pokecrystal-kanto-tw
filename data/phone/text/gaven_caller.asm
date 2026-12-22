@@ -37,7 +37,7 @@ GavenLostAMonText:
 	text "。"
 
 	para "にがしちゃったん"
-	line "だ。。"
+	line "だ。"
 
 	para "いっぽまちがえると"
 	line "ぜんぶパーだ……きみ"

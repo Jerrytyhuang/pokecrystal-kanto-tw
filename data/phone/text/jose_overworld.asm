@@ -20,7 +20,6 @@ JoseAskNumber2Text:
 	text "きみも好きか？"
 	line "カモネギがまた"
 	cont "ひろったらやるよ。"
-	cont "。"
 
 	para "番号教えて"
 	line "電話するから。"

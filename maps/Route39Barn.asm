@@ -150,7 +150,6 @@ Route39BarnItsCryIsWeakText:
 
 MoomooHappyMooText:
 	text "ミルタンク:モー！"
-	line "！"
 	done
 
 Route39BarnAskGiveBerryText:

@@ -71,14 +71,12 @@ LeaderBlueBeforeText:
 	cont "が"
 
 	para "今は戦う準備が"
-	line "バッチリできてるぜ"
-	cont "！"
+	line "バッチリできてるぜ！"
 
 	para "……"
 
 	para "ジョウトのジムを"
-	line "全部せいはしたって"
-	cont "？"
+	line "全部せいはしたって？"
 
 	para "ふん！ジョウトの"
 	line "ジムもたいした"
@@ -95,8 +93,7 @@ LeaderBlueBeforeText:
 	done
 
 LeaderBlueWinText:
-	text "グリーン:なんだと"
-	line "？"
+	text "グリーン:なんだと？"
 
 	para "このおれが"
 	line "負けるなんて…"
@@ -110,8 +107,7 @@ LeaderBlueWinText:
 
 Text_ReceivedEarthBadge:
 	text "<PLAYER>は"
-	line "グリーンバッジ入手"
-	cont "！"
+	line "グリーンバッジ入手！"
 	done
 
 LeaderBlueAfterText:
@@ -123,8 +119,7 @@ LeaderBlueAfterText:
 	cont "トレーナーだな。"
 
 	para "だがいつか必ず"
-	line "お前をたおしてやる"
-	cont "！"
+	line "お前をたおしてやる！"
 
 	para "忘れるなよ！"
 	done
@@ -135,8 +130,7 @@ LeaderBlueEpilogueText:
 	para "おれがたおすまで"
 	line "他のやつに負けんじ"
 	cont "ゃ"
-	cont "ねえぞ！わかったな"
-	cont "？"
+	cont "ねえぞ！わかったな？"
 	done
 
 ViridianGymGuideText:

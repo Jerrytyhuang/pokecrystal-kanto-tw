@@ -77,16 +77,14 @@ CeladonCityHiddenPpUp:
 
 CeladonCityFisherText:
 	text "このニョロボンは"
-	line "あたしのあいぼうよ"
-	cont "。"
+	line "あたしのあいぼうよ。"
 
 	para "カエルのポケモンに"
 	line "進化するのかな？"
 	done
 
 CeladonCityPoliwrathText:
-	text "ニョロボン:グワッ"
-	line "！"
+	text "ニョロボン:グワッ！"
 	done
 
 CeladonCityTeacher1Text:
@@ -112,8 +110,7 @@ CeladonCityGramps1Text:
 
 	para "いえのまえのいけも"
 	line "いまはベトベターが"
-	cont "いっぱいすんでるの"
-	cont "。"
+	cont "いっぱいすんでるの。"
 
 	para "どこからきたのかし"
 	line "ら？"
@@ -127,13 +124,11 @@ CeladonCityGramps2Text:
 	done
 
 CeladonCityYoungster1Text:
-	text "秘密をおしえようか"
-	line "？"
+	text "秘密をおしえようか？"
 
 	para "タマムシマンション"
 	line "には"
-	cont "うらぐちがあるのよ"
-	cont "。"
+	cont "うらぐちがあるのよ。"
 	done
 
 CeladonCityYoungster2Text:
@@ -163,8 +158,7 @@ CeladonCityTeacher2Text:
 CeladonCityLassText_Mobile: ; unreferenced
 	text "たかいビルにかこま"
 	line "れる"
-	cont "かんじがすきなんだ"
-	cont "！"
+	cont "かんじがすきなんだ！"
 
 	para "コガネのセンターが"
 	line "すごくおおきくなっ"
@@ -179,8 +173,7 @@ CeladonCityLassText_Mobile: ; unreferenced
 
 CeladonCityLassText:
 	text "地面をみて歩くと"
-	line "めがまわっちゃうよ"
-	cont "。"
+	line "めがまわっちゃうよ。"
 	done
 
 CeladonCitySignText:

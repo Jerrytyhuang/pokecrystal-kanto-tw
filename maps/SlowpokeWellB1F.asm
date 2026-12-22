@@ -144,8 +144,7 @@ KurtSlowpokeWellVictoryMovementData:
 
 SlowpokeWellB1FKurtText:
 	text "ガンテツ「お、"
-	line "<PLAYER>"
-	cont "！"
+	line "<PLAYER>！"
 	para "うえでみはりをして"
 	line "た"
 	cont "やつをどなりつけた"
@@ -179,15 +178,13 @@ KurtLeaveSlowpokeWellText:
 	done
 
 GruntM29SeenText:
-	text "さあ、そとへでよう"
-	line "。"
+	text "さあ、そとへでよう。"
 	cont "くそっ！うえで"
 	para "みはりをしてたら、"
 	line "じじいにどなられて"
 	para "おどろいたんだ。"
 	line "そのひょうしに"
-	para "ここへおちちまった"
-	line "。"
+	para "ここへおちちまった。"
 	cont "おまえにあたって"
 	done
 
@@ -197,14 +194,11 @@ GruntM29BeatenText:
 	done
 
 GruntM29AfterBattleText:
-	text "今日はついてないぜ"
-	line "！"
+	text "今日はついてないぜ！"
 	cont "そうさ、オレたちが"
 	cont "ヤドンのしっぽを"
-	para "きってうってるんだ"
-	line "。"
-	cont "ぜんぶかねのためさ"
-	cont "。"
+	para "きってうってるんだ。"
+	cont "ぜんぶかねのためさ。"
 	para "そうさ！オレたちは"
 	line "ロケットだん！"
 	para "かねのためなら"
@@ -219,8 +213,7 @@ GruntM1SeenText:
 	done
 
 GruntM1BeatenText:
-	text "今日はゆるしてやる"
-	line "、"
+	text "今日はゆるしてやる、"
 	cont "おぼえてろよ！"
 	done
 
@@ -241,8 +234,7 @@ GruntM2SeenText:
 	para "おまえのいうことを"
 	line "きいたらロケットだ"
 	cont "んの"
-	cont "名前にキズがつくぜ"
-	cont "！"
+	cont "名前にキズがつくぜ！"
 	done
 
 GruntM2BeatenText:
@@ -259,8 +251,7 @@ GruntM2AfterBattleText:
 	done
 
 GruntF1SeenText:
-	text "しっぽを取るなだと"
-	line "？"
+	text "しっぽを取るなだと？"
 	para "だったらオレたちを"
 	line "ぜんいんたおしてみ"
 	cont "ろ！"

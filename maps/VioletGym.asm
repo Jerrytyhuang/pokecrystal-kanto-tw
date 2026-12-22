@@ -112,8 +112,7 @@ VioletGymStatue:
 
 FalknerIntroText:
 	text "キキョウジムの"
-	line "リーダーのハヤトだ"
-	cont "！"
+	line "リーダーのハヤトだ！"
 	para "でんげきでとりのは"
 	line "ねを"
 	cont "おれるなどと"
@@ -174,12 +173,10 @@ FalknerFightDoneText:
 	text "このさきのまちにも"
 	line "ジムはある。"
 	para "そこでうでを"
-	line "ためして見るがいい"
-	cont "。"
+	line "ためして見るがいい。"
 	para "おれももっと"
 	line "しゅぎょうして"
-	cont "最強のとりつかいだ"
-	cont "！"
+	cont "最強のとりつかいだ！"
 	done
 
 BirdKeeperRodSeenText:
@@ -188,8 +185,7 @@ BirdKeeperRodSeenText:
 	para "みんな毎日"
 	line "とりマスターをめざ"
 	cont "して"
-	cont "しゅぎょうしている"
-	cont "。"
+	cont "しゅぎょうしている。"
 	para "いくぞ！"
 	done
 

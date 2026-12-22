@@ -202,8 +202,7 @@ VermilionCityG1HarborSignText:
 	done
 
 VermilionCityG1WelcomeText:
-	text "サントアンヌ号へ"
-	line "！"
+	text "サントアンヌ号へ！"
 	done
 
 VermilionCityG1FlashedTicketText:
@@ -246,7 +245,7 @@ VermilionCityG1MachopText:
 
 VermilionCityG1MachopStompText:
 	text "地面をふみかためて"
-	line "る。。"
+	line "る。"
 	done
 
 VermilionCityG1JennyText:
@@ -257,8 +256,8 @@ VermilionCityG1JennyText:
 	done
 
 VermilionCityG1JennyOfferText:
-	text "オレンジバッジを"
-	line "！？"
+	text "オレンジバッジを！"
+	line "？"
 	para "きみはすごいトレー"
 	line "ナーなんだね！"
 	para "いたずら好きのゼニ"

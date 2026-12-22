@@ -235,8 +235,7 @@ MortyText_FogBadgeSpeech:
 	para "なみのりを覚えた子"
 	line "は"
 	cont "外でも自由に"
-	cont "使えるようになるぞ"
-	cont "。"
+	cont "使えるようになるぞ。"
 
 	para "これもあげよう。"
 	done
@@ -259,8 +258,7 @@ MortyFightDoneText:
 	cont "る"
 
 	para "ぼくよりもずっと"
-	line "多くを見てきたんだ"
-	cont "。"
+	line "多くを見てきたんだ。"
 
 	para "正直うらやましいよ"
 	line "…"
@@ -276,26 +274,22 @@ SageJeffreySeenText:
 
 	para "また春が来た。"
 	line "ずっとずっと"
-	cont "いっしょにいるのさ"
-	cont "。"
+	cont "いっしょにいるのさ。"
 	done
 
 SageJeffreyBeatenText:
-	text "勝ちも負けも知った"
-	line "。"
+	text "勝ちも負けも知った。"
 	done
 
 SageJeffreyAfterBattleText:
 	text "ポケモンはどこから"
-	line "やって来るんだろう"
-	cont "？"
+	line "やって来るんだろう？"
 	done
 
 SagePingSeenText:
 	text "ぼくたちのポケモン"
 	line "に"
-	cont "傷をつけられるかな"
-	cont "？"
+	cont "傷をつけられるかな？"
 	done
 
 SagePingBeatenText:
@@ -323,8 +317,7 @@ MediumMarthaBeatenText:
 MediumMarthaAfterBattleText:
 	text "一番勝ちたいと願う"
 	line "者"
-	cont "が勝利をつかむのよ"
-	cont "！"
+	cont "が勝利をつかむのよ！"
 	done
 
 MediumGraceSeenText:
@@ -342,16 +335,14 @@ MediumGraceBeatenText:
 MediumGraceAfterBattleText:
 	text "いいわ、見えないゆ"
 	line "かの"
-	cont "秘密を教えてあげる"
-	cont "。"
+	cont "秘密を教えてあげる。"
 
 	para "道は目の前よ！"
 	done
 
 EcruteakGymGuideText:
 	text "ここのトレーナーは"
-	line "秘密を持っているわ"
-	cont "。"
+	line "秘密を持っているわ。"
 
 	para "勝てばエンジュの"
 	line "秘密を教えてくれる"
@@ -371,8 +362,7 @@ EcruteakGymClosedText:
 	text "リーダーのマツバは"
 	line "今留守にしてます。"
 
-	para "すみませんが帰って"
-	line "。"
+	para "すみませんが帰って。"
 
 	para "ふふふふっ。"
 	done

@@ -42,7 +42,6 @@ TiffanyLostAMonText:
 
 	para "ピッピはちゃんと"
 	line "守ってあげたいの。"
-	cont "。"
 	done
 
 TiffanyBattleRematchText:

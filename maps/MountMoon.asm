@@ -158,8 +158,7 @@ MountMoonEthanTextLoss:
 
 MountMoonEthanTextAfter:
 	text "ヒビキ「ポケモンと"
-	line "つよくなるのはいい"
-	cont "。"
+	line "つよくなるのはいい。"
 	para "つぎはセキエイこう"
 	line "げ"
 	cont "んで勝負しよう！"
@@ -197,15 +196,12 @@ MountMoonRivalTextAfter:
 	line "しょうりだ。"
 	cont "まけた。"
 
-	para "だが終わりじゃない"
-	line "！"
+	para "だが終わりじゃない！"
 	cont "この仲間がいれば"
-	cont "もっとつよくなれる"
-	cont "。"
+	cont "もっとつよくなれる。"
 
 	para "いつかぜったいに"
-	line "おまえにかってやる"
-	cont "！"
+	line "おまえにかってやる！"
 	done
 
 MountMoonRivalTextLoss:

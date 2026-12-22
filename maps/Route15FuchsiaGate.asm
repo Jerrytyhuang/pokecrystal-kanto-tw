@@ -11,8 +11,7 @@ Route15FuchsiaGateOfficerScript:
 
 Route15FuchsiaGateOfficerText:
 	text "ポケモンずかんを"
-	line "つくっているのかい"
-	cont "？"
+	line "つくっているのかい？"
 
 	para "すごいなあ。"
 	line "あきらめずがんばれ"

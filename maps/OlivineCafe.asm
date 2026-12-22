@@ -41,8 +41,7 @@ OlivineCafeSailorScript:
 OlivineCafeStrengthSailorText:
 	text "ハッ！おまえのポケ"
 	line "モン"
-	cont "ちょっとひょろいな"
-	cont "！"
+	cont "ちょっとひょろいな！"
 
 	para "それじゃあおおきな"
 	line "いわ"
@@ -84,10 +83,8 @@ OlivineCafeSailorText:
 	done
 
 OlivineCafeAlreadyHaveHMText:
-	text "もうもっているのか"
-	line "？"
-	cont "じゃあべつのやつに"
-	cont "。"
+	text "もうもっているのか？"
+	cont "じゃあべつのやつに。"
 	done
 
 OlivineCafe_MapEvents:

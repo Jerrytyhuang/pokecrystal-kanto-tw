@@ -43,8 +43,7 @@ LavenderPokecenter1FGentlemanText:
 
 LavenderPokecenter1FTeacherText:
 	text "ポケモンのふえの"
-	line "ばんぐみがあるんだ"
-	cont "。"
+	line "ばんぐみがあるんだ。"
 
 	para "聞くにはラジオの"
 	line "かくちょうカードが"
@@ -64,8 +63,7 @@ LavenderPokecenter1FYoungsterText:
 LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
 	text "ラジオきょくちょう"
 	line "が"
-	cont "うれしそうだったわ"
-	cont "。"
+	cont "うれしそうだったわ。"
 
 	para "発電所がうごいて"
 	line "ばんぐみがさいかい"

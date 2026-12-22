@@ -415,14 +415,12 @@ DragonShrineElderGreetingText:
 
 DragonShrineQuestion1Text:
 	text "おまえにとって"
-	line "ポケモンとはなんだ"
-	cont "？"
+	line "ポケモンとはなんだ？"
 	done
 
 DragonShrineQuestion2Text:
 	text "勝負にかつのに"
-	line "たすけになるものは"
-	cont "？"
+	line "たすけになるものは？"
 	done
 
 DragonShrineQuestion3Text:
@@ -484,8 +482,7 @@ DragonShrineElderScoldsClairText:
 
 DragonShrineComeAgainText:
 	text "またきたければ"
-	line "いつでもくるがよい"
-	cont "。"
+	line "いつでもくるがよい。"
 	done
 
 DragonShrineTakeThisDratiniText:
@@ -585,8 +582,7 @@ DragonShrineClairYouPassedText:
 	para "聞くまでも"
 	line "なかったわね。"
 
-	para "だめだったんでしょ"
-	line "？"
+	para "だめだったんでしょ？"
 
 	para "<……><……><……><……>"
 	line "<……><……>"

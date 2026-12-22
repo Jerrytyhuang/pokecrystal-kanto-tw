@@ -106,8 +106,7 @@ ManiaText_AskLookAfterShuckle:
 	line "いで"
 	cont "目つきの悪いちょう"
 	cont "はつの"
-	cont "男がおしいったんだ"
-	cont "。"
+	cont "男がおしいったんだ。"
 
 	para "こわくて大事な"
 	line "ポケモンをわたした"
@@ -126,14 +125,12 @@ ManiaText_AskLookAfterShuckle:
 ManiaText_TakeCareOfShuckle:
 	text "ああ、ありがとう！"
 
-	para "大事にしてあげてね"
-	line "！"
+	para "大事にしてあげてね！"
 	done
 
 ManiaText_GotShuckle:
 	text "<PLAYER>は"
-	line "ポケモンを預かった"
-	cont "。"
+	line "ポケモンを預かった。"
 	done
 
 ManiaText_PartyFull:
@@ -143,14 +140,12 @@ ManiaText_PartyFull:
 
 ManiaText_IfHeComesBack:
 	text "ああ…また来たら"
-	line "どうすればいいんだ"
-	cont "？"
+	line "どうすればいいんだ？"
 	done
 
 ManiaText_CanIHaveMyMonBack:
 	text "やあ！ぼくの"
-	line "ポケモンは元気かい"
-	cont "？"
+	line "ポケモンは元気かい？"
 
 	para "もう安全そうだし"
 	line "返してくれるかい？"
@@ -163,8 +158,7 @@ ManiaText_ThankYou:
 ManiaText_ShuckleNotThere:
 	text "あれ？ぼくのポケモ"
 	line "ン"
-	cont "持ってないみたいだ"
-	cont "。"
+	cont "持ってないみたいだ。"
 	done
 
 ManiaText_ShuckleLikesYou:
@@ -176,8 +170,7 @@ ManiaText_ShuckleLikesYou:
 	line "きみにあげるよ。"
 
 	para "でも絶対に"
-	line "大切にしてあげてね"
-	cont "！"
+	line "大切にしてあげてね！"
 	done
 
 ManiaText_SameAsBeingRobbed:

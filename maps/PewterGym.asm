@@ -78,8 +78,7 @@ BrockIntroText:
 	line "ジョウト"
 	cont "からの ちょうせん"
 	cont "しゃ"
-	cont "とは めずらしいな"
-	cont "。"
+	cont "とは めずらしいな。"
 
 	para "おれはニビジムリー"
 	line "ダー"
@@ -94,8 +93,7 @@ BrockIntroText:
 
 	para "かんたんにはダメー"
 	line "ジを"
-	cont "あたえ られないぜ"
-	cont "！"
+	cont "あたえ られないぜ！"
 
 	para "かかって こい！"
 	done
@@ -176,10 +174,8 @@ CamperJerryAfterBattleText:
 	done
 
 PewterGymGuideText:
-	text "未来のチャンピオン"
-	line "！"
-	cont "いい ちょうしだぜ"
-	cont "！"
+	text "未来のチャンピオン！"
+	cont "いい ちょうしだぜ！"
 
 	para "カントーのジムリー"
 	line "ダー"
@@ -193,8 +189,7 @@ PewterGymGuideText:
 	done
 
 PewterGymGuideWinText:
-	text "未来のチャンピオン"
-	line "！"
+	text "未来のチャンピオン！"
 	cont "ここは らくらく"
 	cont "とっぱ だな。"
 

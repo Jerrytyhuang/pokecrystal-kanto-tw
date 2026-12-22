@@ -98,8 +98,7 @@ AnthonyWasntPayingAttentionText:
 
 AnthonyReminderText:
 	text "おい！ 勝負の"
-	line "約束わすれてないか"
-	cont "？"
+	line "約束わすれてないか？"
 
 	para "場所は @"
 	text_ram wStringBuffer5

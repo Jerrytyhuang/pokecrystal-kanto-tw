@@ -42,8 +42,7 @@ GinaBattleRematchText:
 	line "まってる ね。"
 
 	para "…こんどは すこし"
-	line "てかげん してね。"
-	cont "？"
+	line "てかげん してね？"
 	done
 
 GinaHangUpText:
@@ -90,7 +89,6 @@ GinaReminderText:
 	text "あっ <PLAY_G>！"
 	line "約束の 勝負"
 	cont "いつ くるの？"
-	cont "？"
 
 	para "場所は"
 	line "@"

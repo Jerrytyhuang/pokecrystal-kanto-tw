@@ -221,19 +221,15 @@ FakeDirectorTextAfter:
 	cont "た"
 	para "地下通路の一番おく"
 	line "にあるぜ。"
-	para "そこまで行けるかな"
-	line "？"
-	cont "ま、無理だろうがな"
-	cont "。"
+	para "そこまで行けるかな？"
+	cont "ま、無理だろうがな。"
 	done
 
 Executivef1SeenText:
 	text "チョウジのアジトで"
-	line "戦ったの覚えてるか"
-	cont "？"
+	line "戦ったの覚えてるか？"
 	para "あのときは負けたが"
-	line "今度は絶対に負けぬ"
-	cont "！"
+	line "今度は絶対に負けぬ！"
 	done
 
 Executivef1BeatenText:
@@ -267,13 +263,10 @@ RadioTower5FRocketBossBeforeText:
 	para "そうすれば修行中の"
 	line "サカキ様もきっと"
 	cont "おもどりになる。"
-	para "かつての栄光を再び"
-	line "！"
-	cont "。"
+	para "かつての栄光を再び！"
 	para "だれにもわれわれの"
 	line "計画を"
-	cont "じゃまさせはしない"
-	cont "！"
+	cont "じゃまさせはしない！"
 	done
 
 RadioTower5FRocketBossWinText:
@@ -290,8 +283,7 @@ RadioTower5FRocketBossAfterText:
 	para "かつてサカキ様が"
 	line "されたように今日こ"
 	cont "こ"
-	cont "で解散を宣言しよう"
-	cont "。"
+	cont "で解散を宣言しよう。"
 	para "さらばだ。"
 	done
 
@@ -302,8 +294,7 @@ RadioTower5FDirectorThankYouText:
 	line "ポケモンを救った！"
 	para "つまらないものだが"
 	line "これを受け取ってく"
-	cont "れ"
-	cont "。"
+	cont "れ。"
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
@@ -317,11 +308,9 @@ RadioTower5FDirectorDescribeClearBellText:
 	cont "建てたのさ。"
 	para "工事のときに地下か"
 	line "ら"
-	cont "あのすずが出土した"
-	cont "。"
+	cont "あのすずが出土した。"
 	para "昔のコガネには"
-	line "いろんなポケモンが"
-	cont "。"
+	line "いろんなポケモンが。"
 	para "いたそうだ……"
 	para "あのすずもエンジュ"
 	line "の"
@@ -353,14 +342,13 @@ RadioTower5FDirectorText:
 	cont "のさ。"
 	para "みんなに番組を好き"
 	line "に"
-	cont "なってもらいたいね"
-	cont "。"
+	cont "なってもらいたいね。"
 	done
 
 BenText:
 	text "ベン「ぼくの音楽、"
-	line "聞いてくれてるかい"
-	cont "？」"
+	line "聞いてくれてるかい？"
+	cont "」"
 	done
 
 RadioTower5FDirectorsOfficeSignText:

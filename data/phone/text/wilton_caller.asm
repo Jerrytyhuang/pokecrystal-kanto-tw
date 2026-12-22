@@ -40,7 +40,6 @@ WiltonBattleRematchText:
 
 	para "ひまつぶし に"
 	line "勝負 しようぜ！"
-	cont "。"
 	done
 
 WiltonHangUpText:
@@ -64,7 +63,7 @@ WiltonHaventFoundAnythingText:
 	cont "こんどな。"
 
 	para "あせっては"
-	line "だめだぞ。。"
+	line "だめだぞ。"
 	done
 
 WiltonNotBitingText:

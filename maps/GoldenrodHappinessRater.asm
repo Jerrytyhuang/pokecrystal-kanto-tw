@@ -74,16 +74,14 @@ GoldenrodHappinessRaterTeacherText:
 	line "していればきっと"
 	cont "あいじょうをかえす"
 	cont "わ。"
-	para "ん？ちょっとみせて"
-	line "。"
+	para "ん？ちょっとみせて。"
 	cont "@"
 	text_ram wStringBuffer3
 	text "……"
 	done
 
 GoldenrodHappinessRatingText_LovesYouALot:
-	text "すごくしあわせそう"
-	line "！"
+	text "すごくしあわせそう！"
 	cont "だいすきみたいね！"
 	done
 
@@ -105,11 +103,9 @@ GoldenrodHappinessRatingText_QuiteCute:
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "もっとやさしくして"
-	line "。"
+	text "もっとやさしくして。"
 	cont "まだなれてないみた"
 	cont "い。"
-	cont "。"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:
@@ -132,8 +128,7 @@ GoldenrodHappinessRaterPokefanMText:
 GoldenrodHappinessRaterTwinText:
 	text "道具を使うと"
 	line "ポケモンがいつも"
-	cont "すごくよろこぶのよ"
-	cont "！"
+	cont "すごくよろこぶのよ！"
 	done
 
 GoldenrodHappinessRater_MapEvents:

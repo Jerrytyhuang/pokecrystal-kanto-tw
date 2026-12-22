@@ -80,7 +80,7 @@ GoldenrodVendingMachine:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
 	db "おいしいみず {d:GOLDENRODDEPTSTORE6F_FRESH_WATER_PRICE}円@"
-	db "エスオーディーエー ピーオーピー 円{d:GOLDENRODDEPTSTORE6F_SODA_POP_PRICE}@"
+	db "サイコソーダ {d:GOLDENRODDEPTSTORE6F_SODA_POP_PRICE}円@"
 	db "ミックスオレ {d:GOLDENRODDEPTSTORE6F_LEMONADE_PRICE}円@"
 	db "やめる@"
 
@@ -102,8 +102,7 @@ GoldenrodVendingText:
 	done
 
 GoldenrodClangText:
-	text "ガタン！出てきたぞ"
-	line "！"
+	text "ガタン！出てきたぞ！"
 	cont "@"
 	text_ram wStringBuffer3
 	text "！"
@@ -114,8 +113,7 @@ GoldenrodVendingNoMoneyText:
 	done
 
 GoldenrodVendingNoSpaceText:
-	text "バッグがいっぱいだ"
-	line "。"
+	text "バッグがいっぱいだ。"
 	done
 
 GoldenrodDeptStore6FLassText:

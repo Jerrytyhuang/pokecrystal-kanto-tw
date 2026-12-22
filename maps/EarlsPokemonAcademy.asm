@@ -167,8 +167,7 @@ AcademyEarlIntroText:
 	para "アナタをもっとよい"
 	line "トレーナーに"
 	cont "教える、ワタシ！"
-	para "なに知りたいアナタ"
-	line "？"
+	para "なに知りたいアナタ？"
 	cont "かちたいと"
 	cont "おもってる？"
 	done
@@ -178,8 +177,7 @@ AcademyEarlTeachHowToWinText:
 	line "教える、ワタシ！"
 	para "戦うとき、"
 	line "リストの一番上の"
-	cont "ポケモンが先に出る"
-	cont "！"
+	cont "ポケモンが先に出る！"
 	para "順番を変えると"
 	line "らくに勝てる、"
 	cont "かも！"
@@ -219,8 +217,7 @@ AcademyEarlNoMoreToTeachText:
 
 EarlsPokemonAcademyYoungster1Text:
 	text "先生のノートの"
-	line "メモをとってるんだ"
-	cont "。"
+	line "メモをとってるんだ。"
 	para "黒板のことも"
 	line "写さないとな。"
 	done
@@ -272,13 +269,10 @@ AcademyPoisonText:
 AcademyParalysisText:
 	text "まひは素早さが下が"
 	line "り"
-	cont "動けないこともある"
-	cont "。"
-	para "戦いの後も消えない"
-	line "。"
+	cont "動けないこともある。"
+	para "戦いの後も消えない。"
 	cont "治すには"
-	cont "まひなおしを使おう"
-	cont "。"
+	cont "まひなおしを使おう。"
 	done
 
 AcademySleepText:
@@ -338,16 +332,14 @@ AcademyNotebookText2:
 	para "こんらんすると"
 	line "自分をこうげきする"
 	para "こともある。"
-	line "戦いから出ると治る"
-	cont "。"
+	line "戦いから出ると治る。"
 	para "続きを読む？"
 	done
 
 AcademyNotebookText3:
 	text "ポケモンをつかまえ"
 	line "戦わせる人が"
-	cont "ポケモントレーナー"
-	cont "。"
+	cont "ポケモントレーナー。"
 	para "ジムに行って"
 	line "他のトレーナーを"
 	cont "たおすべき。"

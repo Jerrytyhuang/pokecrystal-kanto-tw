@@ -74,8 +74,7 @@ DayCareBookshelf:
 	jumpstd DifficultBookshelfScript
 
 Text_GrampsLookingForYou:
-	text "おじいさんが"
-	line "。"
+	text "おじいさんが。"
 	done
 
 Text_DayCareManTalksAboutEggTicket: ; unreferenced
@@ -92,8 +91,7 @@ Text_DayCareManTalksAboutEggTicket: ; unreferenced
 	line "じゃ"
 	cont "わしらは育て屋じゃ"
 	cont "から"
-	cont "おまえさんにやるよ"
-	cont "！"
+	cont "おまえさんにやるよ！"
 	done
 
 DayCareManText_GiveOddEgg:
@@ -111,8 +109,7 @@ DayCareManText_GiveOddEgg:
 	line "このタマゴを"
 	cont "うけとって見るか？"
 	para "よし、きまりじゃ！"
-	line "このタマゴをやるよ"
-	cont "！"
+	line "このタマゴをやるよ！"
 	done
 
 DayCareText_ComeAgain: ; unreferenced
@@ -134,15 +131,13 @@ DayCareText_DescribeOddEgg:
 	line "は"
 	cont "いらないといったん"
 	cont "で"
-	cont "もっていたんじゃよ"
-	cont "。"
+	cont "もっていたんじゃよ。"
 	done
 
 DayCareText_PartyFull:
 	text "これいじょうポケモ"
 	line "ンを"
-	cont "もてないようじゃな"
-	cont "。"
+	cont "もてないようじゃな。"
 	done
 
 DayCare_MapEvents:

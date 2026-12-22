@@ -40,8 +40,7 @@ TullyLostAMonText:
 	done
 
 TullyBattleRematchText:
-	text "ひと勝負しようぜ。"
-	line "！"
+	text "ひと勝負しようぜ！"
 
 	para "@"
 	text_ram wStringBuffer5

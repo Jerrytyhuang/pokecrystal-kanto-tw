@@ -33,7 +33,7 @@ CinnabarPokecenterG1GentlemanScriptText:
 	cont "よ。"
 	para "ためして見る"
 	line "かちがありそうだ"
-	cont "な。。"
+	cont "な。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

@@ -149,8 +149,7 @@ GoldenrodDeptStoreRoofBugCatcherText:
 	cont "…"
 	para "なんでもなおし を"
 	line "かいきたが"
-	cont "まだあるか"
-	cont "？"
+	cont "まだあるか？"
 	done
 
 Binoculars1Text:
@@ -181,8 +180,7 @@ Binoculars3Text:
 	cont "つったぞ…"
 	para "はねて いるぞ！"
 	para "しぶきが"
-	line "すごいな。"
-	cont "！"
+	line "すごいな！"
 	done
 
 PokeDollVendingMachineText:

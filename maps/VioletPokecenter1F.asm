@@ -112,8 +112,7 @@ VioletPokecenterElmsAideFavorText:
 	para "もうひとつおねがい"
 	line "があるそうです。"
 	para "このタマゴをもって"
-	line "いってくれませんか"
-	cont "？"
+	line "いってくれませんか？"
 	done
 
 VioletPokecenterElmsAideGiveEggText:
@@ -139,8 +138,7 @@ VioletCityElmsAideFullPartyText:
 	cont "ね"
 	cont "ここであけてくれる"
 	cont "の"
-	para "をまっていますから"
-	line "。"
+	para "をまっていますから。"
 	cont "で、でも……"
 	cont "ウツギ博士がたのむ"
 	done
@@ -184,12 +182,10 @@ VioletPokecenter1FGameboyKidText:
 VioletPokecenter1FGentlemanText:
 	text "で悪いことを"
 	line "していたらしい。"
-	cont "でもせいぎがかった"
-	cont "。"
+	cont "でもせいぎがかった。"
 	cont "一人のしょうねんが"
 	para "たおしたんだって。"
-	line "ポケモンはかしこい"
-	cont "。"
+	line "ポケモンはかしこい。"
 	cont "そんけいできない"
 	done
 
@@ -199,8 +195,7 @@ VioletPokecenter1FYoungsterText:
 	cont "ジムバッジがないと"
 	cont "いうことを"
 	para "きかないぞ。"
-	line "ちゃんとあつめよう"
-	cont "。"
+	line "ちゃんとあつめよう。"
 	cont "がんばれよ！"
 	done
 

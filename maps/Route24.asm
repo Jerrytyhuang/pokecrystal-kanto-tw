@@ -39,8 +39,7 @@ Route24RocketSeenText:
 	line "ロケット団員だぜ！"
 
 	para "外国から来た"
-	line "世界一のトレーナー"
-	cont "！"
+	line "世界一のトレーナー！"
 
 	para "発電所を止めれば"
 	line "ここは大混乱だ！"
@@ -61,8 +60,7 @@ Route24RocketBeatenText:
 	done
 
 Route24RocketAfterBattleText:
-	text "よし秘密を教えよう"
-	line "。"
+	text "よし秘密を教えよう。"
 
 	para "発電機の部品は"
 	line "ハナダジムにかくし"
@@ -85,8 +83,7 @@ Route24RocketDisappearsText:
 	line "もう解散したのか？"
 
 	para "うわ！これからオレ"
-	line "どうすればいいんだ"
-	cont "？"
+	line "どうすればいいんだ？"
 	done
 
 Route24_MapEvents:

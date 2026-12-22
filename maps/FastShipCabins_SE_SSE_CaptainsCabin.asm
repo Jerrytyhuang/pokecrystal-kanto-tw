@@ -275,8 +275,7 @@ SSAquaCantFindGranddaughterText:
 SSAquaEntertainedGranddaughterText:
 	text "<PLAY_G>だね？"
 	line "まごのあそび相手を"
-	cont "してくれたそうだね"
-	cont "。"
+	cont "してくれたそうだね。"
 
 	para "ありがとう！"
 	done
@@ -302,20 +301,16 @@ SSAquaGranddaughterCaptainPlayWithMeText:
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "やあ！遊んでくれる"
-	line "？"
-	cont "？"
+	text "やあ！遊んでくれる？"
 
 	para "……えっ！"
 
 	para "じいちゃんが心配？"
 
-	para "はやくもどらなきゃ"
-	line "！"
+	para "はやくもどらなきゃ！"
 
 	para "おじいちゃんのとこ"
 	line "へ！"
-	cont "！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
@@ -338,7 +333,6 @@ SSAquaGranddaughterWasPlayingFText:
 
 SSAquaGranddaughterHadFunText:
 	text "たのしかったよ！"
-	line "！"
 	done
 
 PokefanmColinSeenText:
@@ -352,10 +346,8 @@ PokefanmColinBeatenText:
 
 PokefanmColinAfterBattleText:
 	text "一人でたびかい？"
-	line "？"
 
 	para "ママは心配しない？"
-	line "？"
 	done
 
 TwinsMegandpeg1SeenText:
@@ -369,14 +361,12 @@ TwinsMegandpeg1BeatenText:
 
 TwinsMegandpeg1AfterBattleText:
 	text "女の子にあかちゃん"
-	line "なんてしつれいだぞ"
-	cont "！"
+	line "なんてしつれいだぞ！"
 	done
 
 TwinsMegandpeg2SeenText:
 	text "あかちゃんじゃない"
 	line "わ！"
-	cont "！"
 
 	para "レディにたいして"
 	line "しつれいよ！"
@@ -398,8 +388,7 @@ PsychicRodneySeenText:
 	done
 
 PsychicRodneyBeatenText:
-	text "……きこえてきたぞ"
-	line "！"
+	text "……きこえてきたぞ！"
 	done
 
 PsychicRodneyAfterBattleText:
@@ -410,14 +399,12 @@ PsychicRodneyAfterBattleText:
 
 PokefanmJeremySeenText:
 	text "どう？わたしの"
-	line "ポケモンきれいよね"
-	cont "？"
+	line "ポケモンきれいよね？"
 	done
 
 PokefanmJeremyBeatenText:
 	text "ああっ！うつくしい"
-	line "わたしのポケモンが"
-	cont "！"
+	line "わたしのポケモンが！"
 	done
 
 PokefanmJeremyAfterBattleText:
@@ -440,8 +427,7 @@ PokefanfGeorgiaBeatenText:
 PokefanfGeorgiaAfterBattleText:
 	text "そうだ！そだてやに"
 	line "あずけたポケモンを"
-	cont "むかえにいかなきゃ"
-	cont "！"
+	cont "むかえにいかなきゃ！"
 	done
 
 SupernerdShawnSeenText:
@@ -450,8 +436,7 @@ SupernerdShawnSeenText:
 	done
 
 SupernerdShawnBeatenText:
-	text "まって！やめてくれ"
-	line "！"
+	text "まって！やめてくれ！"
 	cont "たのむよ！"
 	done
 

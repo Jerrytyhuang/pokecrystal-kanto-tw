@@ -29,13 +29,12 @@ OlivineHouseBetaTeacherText:
 	line "き"
 	cont "エンジュの薬屋さん"
 	cont "が"
-	cont "薬を作ってくれたの"
-	cont "。"
+	cont "薬を作ってくれたの。"
 	done
 
 OlivineHouseBetaRhydonText:
-	text "サイドン「グオオッ"
-	line "！」"
+	text "サイドン「グオオッ！"
+	line "」"
 	done
 
 OlivineHouseBeta_MapEvents:

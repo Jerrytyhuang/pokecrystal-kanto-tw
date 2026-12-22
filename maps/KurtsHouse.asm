@@ -464,8 +464,7 @@ KurtsHouseKurtMakingBallsMustWaitText:
 	cont "使うわるもの"
 	cont "のあつまりじゃ。"
 	para "3ねんまえに"
-	line "解散したはずなのに"
-	cont "。"
+	line "解散したはずなのに。"
 	para "やつらはいどのなか"
 	line "で"
 	cont "ヤドンのしっぽをき"
@@ -477,14 +476,12 @@ KurtsHouseKurtMakingBallsMustWaitText:
 	para "がんばれよ、"
 	line "ヤドン！"
 	cont "ガンテツじいさんが"
-	cont "いまたすけにいくぞ"
-	cont "！"
+	cont "いまたすけにいくぞ！"
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
 	text "ガンテツ:やあ"
-	line "<PLAYER>"
-	cont "！"
+	line "<PLAYER>！"
 	para "いどでのかつやくは"
 	line "みごとだったぞ。"
 	para "きにいった！"
@@ -499,8 +496,7 @@ KurtsHouseKurtHonoredToMakeBallsText:
 KurtsHouseKurtBallsFromApricornsText:
 	text "ガンテツ:ぼんぐり"
 	line "から"
-	cont "ボールを作るんじゃ"
-	cont "。"
+	cont "ボールを作るんじゃ。"
 	para "きからぼんぐりをと"
 	line "って"
 	cont "もってきたら"
@@ -520,8 +516,7 @@ KurtsHouseKurtItWillTakeADayText:
 	text "ガンテツ:1こ作るの"
 	line "に"
 	cont "1にちかかる。"
-	cont "またあとできなさい"
-	cont "。"
+	cont "またあとできなさい。"
 	done
 
 KurtsHouseKurtThatsALetdownText:
@@ -537,8 +532,7 @@ KurtsHouseKurtDontBotherMeText:
 
 KurtsHouseKurtJustFinishedYourBallText:
 	text "ガンテツ:お、"
-	line "<PLAYER>"
-	cont "！"
+	line "<PLAYER>！"
 	cont "ちょうどできたぞ。"
 	cont "もっていきなさい！"
 	done
@@ -547,8 +541,7 @@ KurtsHouseKurtTurnedOutGreatText:
 	text "ガンテツ:いい出来"
 	line "だ。"
 	para "これでポケモンを"
-	line "つかまえてみなさい"
-	cont "。"
+	line "つかまえてみなさい。"
 	done
 
 KurtsHouseKurtGranddaughterHelpingWorkFasterText:
@@ -582,8 +575,7 @@ KurtsHouseKurtThisBallStartedToShakeText:
 	text "<PLAYER>！"
 	para "しらべておったら"
 	line "このボールが"
-	cont "うごきだしたんじゃ"
-	cont "。"
+	cont "うごきだしたんじゃ。"
 	para "なかになにか"
 	line "はいっておる！"
 	done
@@ -613,22 +605,19 @@ KurtsGranddaughterDadText:
 	line "ボールを研究中。"
 	para "おじいちゃんと"
 	line "ヤドンといっしょに"
-	cont "おるすばんしてるの"
-	cont "。"
+	cont "おるすばんしてるの。"
 	done
 
 KurtsGranddaughterHelpText:
 	text "おじいちゃんの"
-	line "おてつだいできるの"
-	cont "！"
+	line "おてつだいできるの！"
 	para "いいボールを"
 	line "つくってあげるから"
 	cont "まっててね！"
 	done
 
 KurtsGranddaughterFunText:
-	text "ボールづくり楽しい"
-	line "！"
+	text "ボールづくり楽しい！"
 	done
 
 KurtsGranddaughterGSBallText:

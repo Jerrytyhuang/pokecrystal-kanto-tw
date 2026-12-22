@@ -33,8 +33,7 @@ OlivineMartLassText:
 	cont "らっ"
 
 	para "たの。"
-	line "手紙も持ってたのよ"
-	cont "。"
+	line "手紙も持ってたのよ。"
 
 	para "何て書いてあったか"
 	line "知りたい？"

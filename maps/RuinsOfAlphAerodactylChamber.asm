@@ -137,8 +137,7 @@ RuinsOfAlphAerodactylChamberDescriptionText:
 	text "ノコギリのようなき"
 	line "ばで"
 	cont "えものをおそう"
-	cont "古代のとりポケモン"
-	cont "。"
+	cont "古代のとりポケモン。"
 	done
 
 RuinsOfAlphAerodactylChamber_MapEvents:

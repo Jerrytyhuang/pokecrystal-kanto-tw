@@ -103,7 +103,7 @@ MoveTutorScript:
 	db 4 ; items
 	db "かえんほうしゃ@"
 	db "１０まんボルト@"
-	db "アイシーイー ビーイーエーエム@"
+	db "れいとうビーム@"
 	db "やめる@"
 
 .Refused:
@@ -299,16 +299,14 @@ GoldenrodCityCooltrainerF1Text:
 	line "と、"
 	cont "ロケットだんのコス"
 	cont "プレ"
-	cont "かな？おもしろいね"
-	cont "！"
+	cont "かな？おもしろいね！"
 	done
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
 	text "あのくろいふくのひ"
 	line "と、"
 	cont "本当にロケットだん"
-	cont "なんて信じられない"
-	cont "！"
+	cont "なんて信じられない！"
 	done
 
 GoldenrodCityCooltrainerF2Text:
@@ -328,8 +326,7 @@ GoldenrodCityCooltrainerF2Text:
 GoldenrodCityCooltrainerF2Text_GotRadioCard:
 	text "おっ！もうポケギア"
 	line "に"
-	cont "ラジオがついてるね"
-	cont "！"
+	cont "ラジオがついてるね！"
 	done
 
 GoldenrodCityYoungster2Text:
@@ -345,8 +342,7 @@ GoldenrodCityLassText:
 	cont "ポケモンの名前を"
 	cont "うらなったり、"
 	cont "かえて"
-	cont "くれたりするんだよ"
-	cont "。"
+	cont "くれたりするんだよ。"
 	done
 
 GoldenrodCityGrampsText:
@@ -363,8 +359,7 @@ GoldenrodCityRocketScoutText1:
 	done
 
 GoldenrodCityRocketScoutText2:
-	text "ガキ、なにみてんだ"
-	line "？"
+	text "ガキ、なにみてんだ？"
 	cont "あっちいけ！"
 	done
 
@@ -376,8 +371,7 @@ GoldenrodCityRocket1Text:
 GoldenrodCityRocket2Text:
 	text "ラジオとうのっとり"
 	line "は…"
-	para "なに？おまえには"
-	line "！"
+	para "なに？おまえには！"
 	done
 
 GoldenrodCityRocket3Text:
@@ -397,8 +391,7 @@ GoldenrodCityRocket4Text:
 GoldenrodCityRocket5Text:
 	text "おいガキ！ここは"
 	line "おまえのくる場所じ"
-	cont "ゃ"
-	cont "！"
+	cont "ゃ！"
 	done
 
 GoldenrodCityRocket6Text:
@@ -417,8 +410,7 @@ GoldenrodCityRadioTowerSignText:
 	done
 
 GoldenrodDeptStoreSignText:
-	text "コガネのラジオとう"
-	line "！"
+	text "コガネのラジオとう！"
 	para "ポケモングッズなら"
 	done
 
@@ -479,8 +471,7 @@ GoldenrodCityMoveTutorAskTeachAMoveText:
 	line "ポケモンにすごいわ"
 	cont "ざを"
 	cont "教えてあげようか？"
-	para "技を教えてほしいか"
-	line "？"
+	para "技を教えてほしいか？"
 	done
 
 GoldenrodCityMoveTutorAsk4000CoinsOkayText:
@@ -495,8 +486,7 @@ GoldenrodCityMoveTutorAwwButTheyreAmazingText:
 
 GoldenrodCityMoveTutorWhichMoveShouldITeachText:
 	text "わっはっは！"
-	line "効果いはさせないよ"
-	cont "！"
+	line "効果いはさせないよ！"
 	para "どのわざにする？"
 	done
 
@@ -512,7 +502,6 @@ GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
 	text "このわざのすごさが"
 	line "わかればきみも"
 	cont "いちにんまえだぜ！"
-	cont "。"
 	done
 
 GoldenrodCityMoveTutorFarewellKidText:

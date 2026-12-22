@@ -50,8 +50,7 @@ CeruleanTradeSpeechHouseRhydonText:
 	done
 
 CeruleanTradeSpeechHouseZubatText:
-	text "ズバット:ズバズバ"
-	line "！"
+	text "ズバット:ズバズバ！"
 	done
 
 CeruleanTradeSpeechHouse_MapEvents:

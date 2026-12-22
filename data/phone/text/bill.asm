@@ -4,7 +4,7 @@ BillPhoneMornGreetingText:
 
 	para "こちらはポケモンあ"
 	line "ずかりシステムで"
-	cont "す！。"
+	cont "す！"
 	done
 
 BillPhoneDayGreetingText:
@@ -12,7 +12,7 @@ BillPhoneDayGreetingText:
 
 	para "こちらはポケモンあ"
 	line "ずかりシステムで"
-	cont "す！。"
+	cont "す！"
 	done
 
 BillPhoneNiteGreetingText:
@@ -20,7 +20,7 @@ BillPhoneNiteGreetingText:
 
 	para "こちらはポケモンあ"
 	line "ずかりシステムで"
-	cont "す！。"
+	cont "す！"
 	done
 
 BillPhoneGenericText:

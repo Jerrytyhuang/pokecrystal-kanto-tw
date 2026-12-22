@@ -61,8 +61,7 @@ FuchsiaCityPokefanMText:
 	text "キョウがいってから"
 	line "むすめがジムリーダ"
 	cont "ーを"
-	cont "ひきついだんだって"
-	cont "。"
+	cont "ひきついだんだって。"
 	done
 
 FuchsiaCityTeacherText:
@@ -111,12 +110,10 @@ SafariZoneClosedSignText:
 	done
 
 NoLitteringSignText:
-	text "ゴミはすてないこと"
-	line "。"
+	text "ゴミはすてないこと。"
 
 	para "ゴミは自分で"
-	line "もちかえりましょう"
-	cont "。"
+	line "もちかえりましょう。"
 	done
 
 FuchsiaCity_MapEvents:

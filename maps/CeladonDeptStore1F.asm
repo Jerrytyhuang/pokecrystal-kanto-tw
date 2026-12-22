@@ -39,8 +39,7 @@ CeladonDeptStore1FGentlemanText:
 	cont "おなじチェーンよ。"
 
 	para "おなじじきに"
-	line "りニューアルしたの"
-	cont "。"
+	line "りニューアルしたの。"
 	done
 
 CeladonDeptStore1FTeacherText:

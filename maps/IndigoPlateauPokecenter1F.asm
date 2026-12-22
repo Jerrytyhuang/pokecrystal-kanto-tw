@@ -286,14 +286,12 @@ PlateauEthanText1:
 
 PlateauEthanWinText:
 	text "ヒビキ「うーん……"
-	line "やっぱりかてないか"
-	cont "！"
+	line "やっぱりかてないか！"
 	done
 
 PlateauEthanLoseText:
 	text "ヒビキ「やったぜ！"
-	line "オレのポケモン最高"
-	cont "！"
+	line "オレのポケモン最高！"
 	done
 
 PlateauEthanText2:
@@ -310,16 +308,14 @@ PlateauRivalText1:
 
 	para "今からポケモンリー"
 	line "グに"
-	cont "ちょうせんするのか"
-	cont "？"
+	cont "ちょうせんするのか？"
 
 	para "そうはさせないぜ。"
 	line "とめてやるぜ。"
 
 	para "きたえあげた"
 	line "オレのポケモンで"
-	cont "こてんぱんにするぜ"
-	cont "。"
+	cont "こてんぱんにするぜ。"
 
 	para "<PLAYER>！"
 	line "勝負だ！"
@@ -357,8 +353,7 @@ PlateauRivalLoseText:
 
 TeleportGuyText1:
 	text "おっ！四天王に"
-	line "ちょうせんするのか"
-	cont "？"
+	line "ちょうせんするのか？"
 	cont "準備はいいのか？"
 
 	para "もっときたえたいな"
@@ -372,8 +367,7 @@ TeleportGuyText1:
 	line "いえまでおくってや"
 	cont "る。"
 
-	para "いまから変えるかい"
-	line "？"
+	para "いまから変えるかい？"
 	done
 
 TeleportGuyYesText:

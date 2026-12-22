@@ -324,8 +324,7 @@ FisherWilton1SeenText:
 	cont "にげちゃったじゃな"
 	cont "いか"
 
-	para "どうしてくれるんだ"
-	line "？"
+	para "どうしてくれるんだ？"
 	done
 
 FisherWilton1BeatenText:
@@ -340,8 +339,7 @@ FisherWiltonHugePoliwagText:
 
 	para "5メートルはあった"
 	line "って"
-	cont "ぜったいいいれるぞ"
-	cont "！"
+	cont "ぜったいいいれるぞ！"
 	done
 
 FisherEdgarSeenText:
@@ -349,8 +347,7 @@ FisherEdgarSeenText:
 	line "つりつづけるぞ。"
 
 	para "たおれるまで"
-	line "たたかいつづけるぞ"
-	cont "。"
+	line "たたかいつづけるぞ。"
 
 	para "それがぼくらの"
 	line "きずななんだ。"
@@ -366,7 +363,6 @@ FisherEdgarAfterBattleText:
 	line "101ぱいだ。"
 
 	para "しばらくやすむよ。"
-	line "。"
 	done
 
 BirdKeeperVance1SeenText:
@@ -376,7 +372,6 @@ BirdKeeperVance1SeenText:
 
 BirdKeeperVance1BeatenText:
 	text "ふう！やるな！"
-	line "。"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
@@ -385,7 +380,6 @@ BirdKeeperVanceLegendaryBirdsText:
 	cont "ファイヤーが3びき"
 	cont "の"
 	cont "伝説のとりだ。"
-	cont "。"
 
 	para "でもほかにも"
 	line "伝説のとりポケモン"
@@ -446,8 +440,7 @@ PokemaniacZachAfterBattleText:
 CooltrainermAllenSeenText:
 	text "みればわかる、"
 	line "きみは"
-	cont "すごいトレーナーだ"
-	cont "。"
+	cont "すごいトレーナーだ。"
 
 	para "ぼくもそこそこだか"
 	line "ら"
@@ -464,7 +457,6 @@ CooltrainermAllenAfterBattleText:
 	text "わあ、バッジいっぱ"
 	line "い。"
 	cont "さすがに強いな。"
-	cont "。"
 
 	para "エンジュジムのマツ"
 	line "バは"
@@ -493,13 +485,11 @@ CooltrainerfCybilBeatenText:
 CooltrainerfCybilAfterBattleText:
 	text "なんども戦って"
 	line "つよくなるんだ。"
-	cont "。"
 
 	para "おれもいくせんをこ"
 	line "えて"
 	cont "エリートになったの"
 	cont "さ。"
-	cont "。"
 	done
 
 Route44Sign1Text:

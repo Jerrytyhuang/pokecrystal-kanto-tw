@@ -322,8 +322,7 @@ HikerErikSeenText:
 	done
 
 HikerErikBeatenText:
-	text "おっ、おれの負けだ"
-	line "！"
+	text "おっ、おれの負けだ！"
 	done
 
 HikerErikAfterBattleText:
@@ -365,7 +364,6 @@ HikerParry3SeenText:
 
 HikerParry3BeatenText:
 	text "わはは！完敗だぜ！"
-	line "！"
 	done
 
 HikerParryAfterBattleText:
@@ -385,7 +383,6 @@ HikerTimothySeenText:
 	line "育てるのか？"
 
 	para "そこにいる体！"
-	line "！"
 	done
 
 HikerTimothyBeatenText:
@@ -436,7 +433,6 @@ BlackbeltKenjiAfterBattleText:
 BlackbeltKenjiMorningText:
 	text "昼飯の前に"
 	line "もう人がんばりだ！"
-	cont "。"
 	done
 
 BlackbeltKenjiNightText:
@@ -445,7 +441,6 @@ BlackbeltKenjiNightText:
 	cont "絶好調だぞ！"
 
 	para "修行再開だ！"
-	line "！"
 	done
 
 CooltrainermRyanSeenText:
@@ -456,7 +451,6 @@ CooltrainermRyanSeenText:
 
 CooltrainermRyanBeatenText:
 	text "きみは立派だよ！"
-	line "。"
 	done
 
 CooltrainermRyanAfterBattleText:
@@ -480,8 +474,7 @@ CooltrainerfKellySeenText:
 	done
 
 CooltrainerfKellyBeatenText:
-	text "よし、おれの負けだ"
-	line "。"
+	text "よし、おれの負けだ。"
 	done
 
 CooltrainerfKellyAfterBattleText:
@@ -489,8 +482,7 @@ CooltrainerfKellyAfterBattleText:
 	line "好きじゃないんだ。"
 
 	para "勝ちたいけど"
-	line "傷つけたくないのさ"
-	cont "。"
+	line "傷つけたくないのさ。"
 	done
 
 Route45DummyText:
@@ -514,9 +506,7 @@ CamperQuentinBeatenText:
 	done
 
 CamperQuentinAfterBattleText:
-	text "バトルタワー行った"
-	line "？"
-	cont "？"
+	text "バトルタワー行った？"
 
 	para "あそこじゃ負けたこ"
 	line "と"

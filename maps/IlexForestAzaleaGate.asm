@@ -22,8 +22,7 @@ IlexForestAzaleaGateOfficerText:
 
 IlexForestAzaleaGateGrannyText:
 	text "このもりには"
-	line "かみさまがいるんだ"
-	cont "。"
+	line "かみさまがいるんだ。"
 	para "いたずらしちゃダメ"
 	line "だぞ"
 	done

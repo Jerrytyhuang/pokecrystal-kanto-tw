@@ -283,8 +283,7 @@ CatchingTutorialDeclinedText:
 CatchingTutorialRepeatText:
 	text "え？ つかまえかた"
 	line "を"
-	cont "みせて ほしいのか"
-	cont "？"
+	cont "みせて ほしいのか？"
 	done
 
 Route29YoungsterText:
@@ -293,8 +292,7 @@ Route29YoungsterText:
 	cont "元気か？"
 	para "よわって いるなら"
 	line "むりをして"
-	cont "草むらへはいるなよ"
-	cont "。"
+	cont "草むらへはいるなよ。"
 	done
 
 Route29TeacherText:
@@ -354,8 +352,7 @@ TuscanyGaveGiftText:
 	text "ヒコ「かわいい"
 	line "だろう？"
 	para "ノーマル タイプの"
-	line "わざが つよくなる"
-	cont "。"
+	line "わざが つよくなる。"
 	para "きっと やくだつと"
 	line "おもう よ。"
 	done
@@ -373,8 +370,7 @@ TuscanyTuesdayText:
 
 TuscanyNotTuesdayText:
 	text "ヒコ「今日は"
-	line "火曜日 じゃないね"
-	cont "。"
+	line "火曜日 じゃないね。"
 	cont "ざんねん…"
 	done
 

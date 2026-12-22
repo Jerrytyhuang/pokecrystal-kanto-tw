@@ -222,8 +222,7 @@ PowerPlantOfficer1AThiefBrokeInText:
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
 	text "ハナダシティから"
-	line "れんらくがはいった"
-	cont "。"
+	line "れんらくがはいった。"
 
 	para "あやしいやつがこの"
 	line "へん"
@@ -245,8 +244,7 @@ PowerPlantOfficer1HaveToBeefUpSecurityText:
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
 	text "はつ電気の大事な"
-	line "ぶひんがぬすまれた"
-	cont "。"
+	line "ぶひんがぬすまれた。"
 
 	para "あれがないと新しい"
 	line "はつ電気がうごかな"
@@ -261,8 +259,7 @@ PowerPlantGymGuide1GeneratorUpAndRunningText:
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
 	text "ここは昔"
-	line "すてられていたんだ"
-	cont "。"
+	line "すてられていたんだ。"
 
 	para "リニアをうごかすた"
 	line "め"
@@ -272,8 +269,7 @@ PowerPlantGymGuide2PowerPlantUpAndRunningText:
 	done
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "またうごきだしたぞ"
-	line "！"
+	text "またうごきだしたぞ！"
 	done
 
 PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
@@ -341,19 +337,15 @@ PowerPlantManagerThatsThePartText:
 	line "そう"
 
 	para "それがぬすまれた"
-	line "はつ電気のぶひんだ"
-	cont "！"
-	cont "みつけてくれたのか"
-	cont "！"
+	line "はつ電気のぶひんだ！"
+	cont "みつけてくれたのか！"
 	done
 
 PowerPlantManagerTakeThisTMText:
-	text "わはは！ありがとう"
-	line "！"
+	text "わはは！ありがとう！"
 
 	para "おれいにこの"
-	line "わざマシンをやろう"
-	cont "！"
+	line "わざマシンをやろう！"
 	done
 
 PowerPlantManagerTM07IsZapCannonText:

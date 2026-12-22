@@ -39,8 +39,7 @@ Route2NuggetHouseFisherText:
 	done
 
 Route2NuggetHouseFisherText_GotNugget:
-	text "それはきんのたまだ"
-	line "。"
+	text "それはきんのたまだ。"
 
 	para "りっぱな言葉は"
 	line "あげられないけど"

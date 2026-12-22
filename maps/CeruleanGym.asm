@@ -235,8 +235,7 @@ CeruleanGymNote1Text:
 
 CeruleanGymNote2Text:
 	text "カスミがいないので"
-	line "私たちも出かけます"
-	cont "。"
+	line "私たちも出かけます。"
 	cont "ジムトレーナー一同"
 	done
 
@@ -331,8 +330,7 @@ SwimmermParkerBeatenText:
 
 SwimmermParkerAfterBattleText:
 	text "ここ数年でカスミは"
-	line "すごく強くなったわ"
-	cont "。"
+	line "すごく強くなったわ。"
 
 	para "油断すると"
 	line "負けちゃうわよ！"

@@ -24,8 +24,7 @@ KenjiIllHaveTimeToChatTomorrowText:
 	text "修行中は話せない！"
 	line "悪いな！"
 
-	para "明日なら話せるぜ"
-	line "！"
+	para "明日なら話せるぜ！"
 
 	para "イヤッホー！"
 	done
@@ -48,8 +47,7 @@ KenjiHangUpNightText:
 	text "昼休みでしっかり"
 	line "休めたぞ。"
 
-	para "また修行にもどるか"
-	line "！"
+	para "また修行にもどるか！"
 
 	para "オラァー！"
 	done

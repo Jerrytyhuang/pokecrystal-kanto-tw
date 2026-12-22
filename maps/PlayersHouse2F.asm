@@ -100,8 +100,7 @@ PlayersRadioText1:
 	done
 
 PlayersRadioText2:
-	text "ポケモンチャンネル"
-	line "！"
+	text "ポケモンチャンネル！"
 	done
 
 PlayersRadioText3:

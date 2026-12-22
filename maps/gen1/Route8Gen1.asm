@@ -133,7 +133,7 @@ TrainerRoute8G1SuperNerdCBeatenText:
 TrainerRoute8G1SuperNerdCAfterText:
 	text "ヤマブキのゲートで"
 	line "足止めされてるの"
-	cont "よ。。"
+	cont "よ。"
 	done
 
 TrainerRoute8G1LassBSeenText:

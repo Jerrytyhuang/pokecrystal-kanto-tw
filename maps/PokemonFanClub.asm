@@ -124,13 +124,11 @@ PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
 	cont "会長じゃ！"
 
 	para "150ひき以上"
-	line "育てたことがあるぞ"
-	cont "。"
+	line "育てたことがあるぞ。"
 
 	para "ポケモンには"
 	line "うるさいぞ！"
-	cont "ポケモンが大好きだ"
-	cont "。"
+	cont "ポケモンが大好きだ。"
 
 	para "わしのポケモンじま"
 	line "んを"
@@ -230,21 +228,18 @@ PokemonFanClubPlayerReceivedDollText:
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
 	text "見ててね、"
 	line "必ず本物の"
-	cont "ピッピと友達になる"
-	cont "！"
+	cont "ピッピと友達になる！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "荷物がいっぱいだよ"
-	line "。"
+	text "荷物がいっぱいだよ。"
 	done
 
 PokemonFanClubTeacherText:
 	text "見て、かわいい"
 	line "ベイリーフよ！"
 
-	para "頭の葉っぱかわいい"
-	line "！"
+	para "頭の葉っぱかわいい！"
 	done
 
 PokemonFanClubClefairyDollText:

@@ -157,8 +157,7 @@ TwinsAnnandanne2AfterBattleText:
 PsychicGregSeenText:
 	text "ポケモンは"
 	line "ねむると"
-	cont "なにも できないぞ"
-	cont "。"
+	cont "なにも できないぞ。"
 
 	para "その こわさを"
 	line "みせて やる！"

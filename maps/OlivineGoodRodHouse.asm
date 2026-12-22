@@ -55,8 +55,7 @@ OfferGoodRodText:
 GiveGoodRodText:
 	text "ガハハハ！"
 	line "また新しい"
-	cont "つり仲間ができたぞ"
-	cont "！"
+	cont "つり仲間ができたぞ！"
 	done
 
 GaveGoodRodText:
@@ -69,8 +68,7 @@ GaveGoodRodText:
 
 DontWantGoodRodText:
 	text "な、なんだと？"
-	line "つりがきらいだと！"
-	cont "？"
+	line "つりがきらいだと！？"
 	cont "信じられんわい！"
 	done
 

@@ -163,8 +163,7 @@ BugCatchingContestant7AText:
 	line "モン"
 	cont "だいすき なの。"
 
-	para "きみも すきだよね"
-	line "。"
+	para "きみも すきだよね。"
 	done
 
 BugCatchingContestant8AText:
@@ -200,8 +199,7 @@ NationalParkBugContestRelaxationSquareText:
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "なにが かいてある"
-	line "？"
+	text "なにが かいてある？"
 
 	para "勝負は 草むらで"
 	line "おこなって"

@@ -79,8 +79,7 @@ BikerDwayneSeenText:
 	text "カントーポケモン"
 	line "れんごうだ！"
 
-	para "ひきつぶしてやるぜ"
-	line "！"
+	para "ひきつぶしてやるぜ！"
 	done
 
 BikerDwayneBeatenText:
@@ -114,8 +113,7 @@ BikerZekeSeenText:
 	done
 
 BikerZekeBeatenText:
-	text "うわっ！すみません"
-	line "！"
+	text "うわっ！すみません！"
 	done
 
 BikerZekeAfterBattleText:
@@ -146,8 +144,7 @@ SupernerdTomSeenText:
 	done
 
 SupernerdTomBeatenText:
-	text "ずいぶんあつめたな"
-	line "。"
+	text "ずいぶんあつめたな。"
 	cont "やっぱり強いか…"
 	done
 

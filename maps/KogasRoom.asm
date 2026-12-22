@@ -81,8 +81,7 @@ KogasRoom_EnterMovement:
 KogaScript_KogaBeforeText:
 	text "フォッフォッフォ！"
 
-	para "わしが四天王キョウ"
-	line "。"
+	para "わしが四天王キョウ。"
 
 	para "やみにひそむ"
 	line "しのびの者じゃ！"

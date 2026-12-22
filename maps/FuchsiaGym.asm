@@ -256,8 +256,7 @@ JanineText_ToughOne:
 
 Text_ReceivedSoulBadge:
 	text "<PLAYER>は"
-	line "ピンクバッジを得た"
-	cont "！"
+	line "ピンクバッジを得た！"
 	done
 
 JanineText_ToxicSpeech:
@@ -273,12 +272,10 @@ JanineText_ToxicSpeech:
 
 JanineText_ApplyMyself:
 	text "アンズ:わたしも"
-	line "もっと修行しなきゃ"
-	cont "！"
+	line "もっと修行しなきゃ！"
 
 	para "お父様やあなたより"
-	line "強くなってみせるわ"
-	cont "！"
+	line "強くなってみせるわ！"
 	done
 
 LassAliceBeforeText:
@@ -332,8 +329,7 @@ PicnickerCindyBeatenText:
 
 PicnickerCindyAfterText:
 	text "もうそろそろ"
-	line "つかれたころかしら"
-	cont "。"
+	line "つかれたころかしら。"
 	done
 
 CamperBarryBeforeText:
@@ -354,16 +350,14 @@ CamperBarryAfterText:
 	done
 
 FuchsiaGymGuideText:
-	text "おーす！未来の王者"
-	line "！"
+	text "おーす！未来の王者！"
 
 	para "おいおい まわりを"
 	line "よく見てみろよ！"
 
 	para "ここのトレーナー全"
 	line "員"
-	cont "アンズに変装してる"
-	cont "。"
+	cont "アンズに変装してる。"
 
 	para "いったいどれが"
 	line "本物のアンズかな？"

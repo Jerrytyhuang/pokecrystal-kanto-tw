@@ -96,15 +96,14 @@ TrainerSSAnne1FG1YoungsterBeatenText:
 
 TrainerSSAnne1FG1YoungsterAfterText:
 	text "友達に ならない？"
-	line "？"
 	para "それでポケモン交換"
 	line "できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
 	text "世界じゅうからあつ"
-	line "めたポケモンだぞ"
-	cont "！！"
+	line "めたポケモンだぞ！"
+	cont "！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:

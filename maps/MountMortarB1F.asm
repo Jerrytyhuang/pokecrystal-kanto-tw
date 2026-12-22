@@ -80,8 +80,7 @@ MountMortarB1FKiyoIntroText:
 
 	para "このくらやみのなか"
 	line "で"
-	cont "しゅぎょうしている"
-	cont "！"
+	cont "しゅぎょうしている！"
 
 	para "そこのおまえ！"
 	line "わしと勝負せよ！"
@@ -114,14 +113,12 @@ MountMortarB1FTyrogueRewardText:
 
 MountMortarB1FReceiveMonText:
 	text "<PLAYER>は"
-	line "バルキーをもらった"
-	cont "！"
+	line "バルキーをもらった！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
 	text "バルキーはかくとう"
-	line "タイプのポケモンだ"
-	cont "。"
+	line "タイプのポケモンだ。"
 
 	para "もっと強いポケモン"
 	line "に"

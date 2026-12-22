@@ -19,7 +19,7 @@ SSAnne1FG1WaiterScriptText:
 	cont "ターです！"
 	para "ごようめいは"
 	line "なんでもおもうしつ"
-	cont "けください。！"
+	cont "けください！"
 	para "おおっ！"
 	line "くちかずの少ないタ"
 	cont "フガイですな！"

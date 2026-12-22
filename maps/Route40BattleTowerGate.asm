@@ -30,13 +30,11 @@ Route40BattleTowerGateUnusedText1: ; unreferenced
 Route40BattleTowerGateUnusedText2: ; unreferenced
 	text "バトルタワーが開い"
 	line "た！"
-	cont "。"
 
 	para "いどんでみたいけど"
 	line "勝ったときのキメ台"
 	cont "詞"
-	cont "まだうかばないんだ"
-	cont "。"
+	cont "まだうかばないんだ。"
 	done
 
 Route40BattleTowerGateRockerText:
@@ -45,8 +43,7 @@ Route40BattleTowerGateRockerText:
 	para "こっそり教えるけど"
 	line "連勝すると特別な"
 	cont "景品がもらえるらし"
-	cont "い"
-	cont "。"
+	cont "い。"
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced

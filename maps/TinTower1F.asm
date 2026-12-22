@@ -308,8 +308,7 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "ミナキ:すばらしい"
-	line "！"
+	text "ミナキ:すばらしい！"
 	cont "さいこうだ！"
 
 	para "こんなすごい勝負は"
@@ -403,13 +402,11 @@ TinTower1FSage3Text:
 TinTower1FSage4Text1:
 	text "ホウオウがこのスズ"
 	line "の"
-	cont "とうにおりたったぞ"
-	cont "！"
+	cont "とうにおりたったぞ！"
 	done
 
 TinTower1FSage5Text1:
-	text "これがおまえを守る"
-	line "。"
+	text "これがおまえを守る。"
 	cont "うけとれ。"
 	done
 
@@ -452,8 +449,7 @@ TinTower1FSage4Text2:
 	para "とうをうったいかず"
 	line "ち。"
 
-	para "とうをやいたほのお"
-	line "。"
+	para "とうをやいたほのお。"
 
 	para "ひをけしたあめ……"
 	done

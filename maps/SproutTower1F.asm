@@ -63,8 +63,7 @@ SageChowAfterBattleText:
 SproutTower1FSage1Text:
 	text "最上階までたどり"
 	line "ついた者だけが"
-	cont "ひでんマシンを得る"
-	cont "。"
+	cont "ひでんマシンを得る。"
 	done
 
 SproutTower1FSage2Text:

@@ -112,8 +112,7 @@ Route34IlexForestGateTeacher_ForestIsRestless:
 	done
 
 Route34IlexForestGateButterfreeText:
-	text "バタフリー:フゥッ"
-	line "！"
+	text "バタフリー:フゥッ！"
 	done
 
 Route34IlexForestGateLassText:

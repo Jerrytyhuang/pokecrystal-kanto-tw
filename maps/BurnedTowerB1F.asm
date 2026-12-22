@@ -199,8 +199,7 @@ BurnedTowerB1FEusineText:
 
 	para "スイクンが目の前を"
 	line "しっぷうのように"
-	cont "はしりぬけていった"
-	cont "！"
+	cont "はしりぬけていった！"
 
 	para "10年も追い続けた"
 	line "スイクンをとうとう"
@@ -219,8 +218,7 @@ BurnedTowerB1FEusineText:
 	cont "試すらしい。"
 
 	para "わたしはスイクンの"
-	line "あとを追って見るよ"
-	cont "。"
+	line "あとを追って見るよ。"
 
 	para "<PLAYER> また"
 	line "いつか会おう！"

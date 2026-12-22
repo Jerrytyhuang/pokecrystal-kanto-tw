@@ -37,8 +37,7 @@ BuenaPhoneNiteAnswerText:
 	para "いまおわったとこ"
 	line "ろ。"
 
-	para "もうクタクタだよ"
-	line "！"
+	para "もうクタクタだよ！"
 	done
 
 BuenaPhoneMorningText:
@@ -160,8 +159,7 @@ BuenaPhoneStressedFromWorkText:
 	para "え？たいじゅうは"
 	line "いく使って？"
 
-	para "それはゼッタイ"
-	line "！"
+	para "それはゼッタイ！"
 
 	para "秘密よ！"
 
@@ -181,8 +179,7 @@ BuenaPhoneProfessorOakText:
 	line "にいっちゃった。"
 
 	para "そしたらなんと！"
-	line "あたしのばんぐみを"
-	cont "！"
+	line "あたしのばんぐみを！"
 
 	para "きいてるんだって！"
 	line "あ！オーキド博士が"
@@ -206,7 +203,7 @@ BuenaPhoneGotAColdText:
 	line "ごまかさなくちゃ。"
 
 	para "のどをととのえよ"
-	line "う。。"
+	line "う。"
 
 	para "それではまたラジオ"
 	line "であおいがおとど"
@@ -329,7 +326,7 @@ BuenaPhoneStarterPokemonText:
 	cont "の。"
 
 	para "こんどためそうか"
-	line "な。。"
+	line "な。"
 
 	para "クルミが最初に"
 	line "つかまえたのが"
@@ -356,7 +353,7 @@ BuenaPhoneCompanyVacationText:
 
 	para "いくんだけど場所が"
 	line "シオンのラジオと"
-	cont "う！。"
+	cont "う！"
 
 	para "せっかくのおやすみ"
 	line "にまたべつのラジオ"
@@ -435,7 +432,6 @@ endc
 	line "秘密なんだから！"
 
 	para "自分で探してね！"
-	line "！"
 
 	para "じゃあまたね！"
 	done
@@ -467,8 +463,6 @@ BuenaPhoneCoopedUpInRadioTowerAnswerText:
 
 	para "そとのことがよく"
 	line "わからないのよね。"
-	cont "。"
 
 	para "また電話してね！"
-	line "！"
 	done

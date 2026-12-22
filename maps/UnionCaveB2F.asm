@@ -91,13 +91,11 @@ CooltrainermNickAfterBattleText:
 	line "スタイルはあざやか"
 	cont "で"
 	cont "カラフルだ。"
-	para "もっとつよくなるぞ"
-	line "！"
+	para "もっとつよくなるぞ！"
 	done
 
 CooltrainerfGwenSeenText:
-	text "しゅぎょうちゅうだ"
-	line "。"
+	text "しゅぎょうちゅうだ。"
 	cont "勝負するか？"
 	done
 
@@ -122,8 +120,7 @@ CooltrainerfEmmaSeenText:
 CooltrainerfEmmaBeatenText:
 	text "それよりかわいいこ"
 	line "を"
-	cont "なでていたいのにな"
-	cont "！"
+	cont "なでていたいのにな！"
 	done
 
 CooltrainerfEmmaAfterBattleText:

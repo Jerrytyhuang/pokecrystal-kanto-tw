@@ -355,8 +355,7 @@ CooltrainermBlakeAfterBattleText:
 	cont "しんじつがみえる！"
 	para "へへ、ごめん。"
 	line "かっこいいことを"
-	cont "いいたかっただけさ"
-	cont "。"
+	cont "いいたかっただけさ。"
 	done
 
 CooltrainermBrianSeenText:

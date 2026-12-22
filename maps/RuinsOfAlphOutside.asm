@@ -151,15 +151,13 @@ RuinsOfAlphOutsideScientistText:
 	text "ん？ それは"
 	line "ポケモンずかん"
 	cont "か？"
-	cont "みせて くれないか"
-	cont "？"
+	cont "みせて くれないか？"
 
 	para "いろんな"
 	line "ポケモンが"
 	cont "いるんだ なあ。"
 
-	para "ん？ これはなんだ"
-	line "？"
+	para "ん？ これはなんだ？"
 
 	para "この ポケモンは"
 	line "なんだ？"
@@ -169,13 +167,11 @@ RuinsOfAlphOutsideScientistText:
 
 	para "もし 本当に"
 	line "ポケモン なら"
-	cont "もっと いるはずだ"
-	cont "。"
+	cont "もっと いるはずだ。"
 
 	para "ずかんを"
 	line "バージョン"
-	cont "アップ してやろう"
-	cont "。"
+	cont "アップ してやろう。"
 	cont "ついて こい。"
 	done
 

@@ -29,12 +29,10 @@ EcruteakLugiaSpeechHouseGrampsText:
 	cont "ゃ。"
 
 	para "あれはいったい"
-	line "なんだったのかのう"
-	cont "？"
+	line "なんだったのかのう？"
 
 	para "とりのようでもあり"
-	line "りゅうのようだった"
-	cont "。"
+	line "りゅうのようだった。"
 	done
 
 EcruteakLugiaSpeechHouseYoungsterText:
@@ -43,8 +41,7 @@ EcruteakLugiaSpeechHouseYoungsterText:
 	cont "本当にいるのかな？"
 
 	para "もしいるとしたら"
-	line "すごく強いだろうな"
-	cont "。"
+	line "すごく強いだろうな。"
 	done
 
 EcruteakLugiaSpeechHouse_MapEvents:

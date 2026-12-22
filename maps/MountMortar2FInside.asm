@@ -55,8 +55,7 @@ SupernerdHughBeatenText:
 
 SupernerdHughAfterBattleText:
 	text "スリバチやまを"
-	line "しらべているんだが"
-	cont "。"
+	line "しらべているんだが。"
 
 	para "かいりきのヤドンを"
 	line "つれたトレーナーを"

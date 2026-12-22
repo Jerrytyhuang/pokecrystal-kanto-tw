@@ -167,8 +167,7 @@ HikerAnthony2AfterText:
 HikerAnthonyDunsparceText:
 	text "おっ、ノコッチ"
 	line "つかまえたかい？"
-	para "ぼくもつかまえたよ"
-	line "。"
+	para "ぼくもつかまえたよ。"
 	para "あかるいところで"
 	line "よく見ると"
 	cont "へんなかおだぞ！"

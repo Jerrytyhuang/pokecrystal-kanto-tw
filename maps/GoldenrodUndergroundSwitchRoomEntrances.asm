@@ -609,13 +609,11 @@ UndergroundEthanWinText:
 
 UndergroundEthanLossText:
 	text "ヒビキ:やったぞ！"
-	line "ついに追いついたよ"
-	cont "！"
+	line "ついに追いついたよ！"
 	done
 
 UndergroundEthanAfterText:
-	text "ヒビキ:さすがだな"
-	line "！"
+	text "ヒビキ:さすがだな！"
 	cont "ロケット団のことは"
 	cont "きみに任せるよ！"
 	done
@@ -689,8 +687,7 @@ GoldenrodUndergroundSwitchRoomEntrances_TeacherText:
 	text "下に店がいくつか"
 	line "あるけどな……"
 	para "トレーナーも多い。"
-	para "もう降りたくないよ"
-	line "。"
+	para "もう降りたくないよ。"
 	done
 
 GruntM11SeenText:
@@ -755,8 +752,7 @@ BurglarDuncanAfterBattleText:
 BurglarEddieSeenText:
 	text "ここは工事がとちゅ"
 	line "うで"
-	cont "ほったらかしなんだ"
-	cont "。"
+	cont "ほったらかしなんだ。"
 	para "お宝が残ってないか"
 	line "探してるのさ。"
 	done
@@ -775,9 +771,7 @@ GruntM13SeenText:
 	text "迷子かどうかは"
 	line "知らねえよ。"
 	para "ここに現れたなら"
-	line "ただじゃおかないぜ"
-	cont "！"
-	cont "！"
+	line "ただじゃおかないぜ！"
 	done
 
 GruntM13BeatenText:
@@ -787,9 +781,7 @@ GruntM13BeatenText:
 
 GruntM13AfterBattleText:
 	text "ロケット団に逆らう"
-	line "なんていい度胸だぜ"
-	cont "！"
-	cont "。"
+	line "なんていい度胸だぜ！"
 	done
 
 SwitchRoomText_Switch1:
@@ -838,7 +830,6 @@ SwitchRoomText_Switch3:
 SwitchRoomText_Emergency:
 	text "「きんきゅうスイッ"
 	line "チ」だ。"
-	cont "。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

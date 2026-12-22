@@ -41,23 +41,20 @@ CherrygroveMartYoungsterScript:
 	jumptextfaceplayer CherrygroveMartYoungsterText
 
 CherrygroveMartCooltrainerMText:
-	text "ボールがうりきれだ"
-	line "！"
+	text "ボールがうりきれだ！"
 	para "いつになったら"
 	line "にゅうかするんだろ"
 	cont "う？"
 	done
 
 CherrygroveMartCooltrainerMText_PokeBallsInStock:
-	text "ボールがはいったぞ"
-	line "！"
+	text "ボールがはいったぞ！"
 	cont "これでポケモンが"
 	cont "つかまえられるな！"
 	done
 
 CherrygroveMartYoungsterText:
-	text "草むらをあるいたら"
-	line "、"
+	text "草むらをあるいたら、"
 	cont "むしポケモンにどく"
 	cont "を"
 	cont "うけちゃったんだ！"
@@ -66,8 +63,7 @@ CherrygroveMartYoungsterText:
 	cont "ぼくのポケモンが"
 	cont "たおれちゃったよ。"
 	para "どくけしはいつも"
-	line "もっておくべきだね"
-	cont "。"
+	line "もっておくべきだね。"
 	done
 
 CherrygroveMart_MapEvents:

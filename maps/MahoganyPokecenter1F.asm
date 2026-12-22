@@ -23,8 +23,7 @@ MahoganyPokecenter1FCooltrainerFScript:
 
 MahoganyPokecenter1FPokefanMText:
 	text "どうしたんだ？"
-	line "ロケット団がまたか"
-	cont "？"
+	line "ロケット団がまたか？"
 
 	para "いかりのみずうみで"
 	line "くろいふくのおとこ"

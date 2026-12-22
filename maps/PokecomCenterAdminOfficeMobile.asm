@@ -129,8 +129,7 @@ PokecomCenterAdminOfficeMobileScientist3Text:
 	text "むせん通信の"
 	line "しんぽのおかげで"
 	cont "こんなに大きな"
-	cont "しせつができたんだ"
-	cont "。"
+	cont "しせつができたんだ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text:
@@ -172,9 +171,7 @@ PokecomCenterAdminOfficeMobileComputer2Text:
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 	text "ケータイとアダプタ"
 	line "を"
-	cont "しっかりつないでね"
-	cont "。"
-	cont "。"
+	cont "しっかりつないでね。"
 
 	para "でんぱのいい場所で"
 	line "使ってね。"
@@ -186,8 +183,7 @@ PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
 	text "こみあっているとき"
 	line "は"
-	cont "つながりにくいかも"
-	cont "。"
+	cont "つながりにくいかも。"
 
 	para "少しおいてかけなお"
 	line "して"

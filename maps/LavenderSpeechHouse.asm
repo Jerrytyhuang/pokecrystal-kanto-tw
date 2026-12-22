@@ -15,12 +15,10 @@ LavenderSpeechHouseBookshelf:
 LavenderSpeechHousePokefanFText:
 	text "シオンタウンはやま"
 	line "の"
-	cont "ふもとの静かなまち"
-	cont "。"
+	cont "ふもとの静かなまち。"
 
 	para "ラジオとうができて"
-	line "すこしにぎやかだよ"
-	cont "。"
+	line "すこしにぎやかだよ。"
 	done
 
 LavenderSpeechHouse_MapEvents:

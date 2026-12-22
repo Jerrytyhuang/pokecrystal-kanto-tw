@@ -52,8 +52,7 @@ ViridianPokecenter1FCooltrainerMText:
 
 ViridianPokecenter1FCooltrainerMText_BlueReturned:
 	text "トキワジムには他の"
-	line "トレーナーがいない"
-	cont "。"
+	line "トレーナーがいない。"
 
 	para "部下は置かず独りで"
 	line "勝つのがリーダーの"

@@ -194,8 +194,7 @@ MediumRebeccaBeatenText:
 
 MediumRebeccaAfterBattleText:
 	text "その力のみなもとは"
-	line "いったいなんなんだ"
-	cont "？"
+	line "いったいなんなんだ？"
 	done
 
 PsychicFranklinSeenText:
@@ -215,8 +214,7 @@ PsychicFranklinAfterBattleText:
 
 MediumDorisSeenText:
 	text "フフフフ……"
-	line "ぜんぶおみとおしよ"
-	cont "。"
+	line "ぜんぶおみとおしよ。"
 
 	para "心がみえるの！"
 	done

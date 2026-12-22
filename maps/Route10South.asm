@@ -55,8 +55,7 @@ PokefanmRobertSeenText:
 	done
 
 PokefanmRobertBeatenText:
-	text "ぼくの負けみたいだ"
-	line "。"
+	text "ぼくの負けみたいだ。"
 	done
 
 PokefanmRobertAfterBattleText:

@@ -250,8 +250,7 @@ VermilionPortAskTicketText:
 	done
 
 VermilionPortComeAgainText:
-	text "またおまちしてます"
-	line "！"
+	text "またおまちしてます！"
 	done
 
 VermilionPortSSTicketText:
@@ -285,8 +284,7 @@ VermilionPortSailSundayText:
 	done
 
 VermilionPortSuperNerdText:
-	text "ジョウトからきたの"
-	line "？"
+	text "ジョウトからきたの？"
 
 	para "めずらしいポケモン"
 	line "が"

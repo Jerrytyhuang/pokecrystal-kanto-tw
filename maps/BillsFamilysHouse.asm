@@ -110,16 +110,14 @@ BillTakeThisEeveeText:
 	text "マサキ:やあ"
 	line "<PLAYER>"
 	cont "このイーブイを"
-	cont "もらってくれないか"
-	cont "。"
+	cont "もらってくれないか。"
 	para "タイムカプセルを"
 	line "調整してたら来たん"
 	cont "だ"
 	para "だれかがめんどうを"
 	line "みないと"
 	cont "でも外に出るのはに"
-	cont "がて"
-	cont "。"
+	cont "がて。"
 	para "いっしょにぼうけん"
 	line "して"
 	cont "くれないか"
@@ -131,15 +129,12 @@ BillImCountingOnYouText:
 	line "くれると思ったよ！"
 	para "やったね！やっぱり"
 	line "きみでよかったよ！"
-	para "それじゃあよろしく"
-	line "！"
-	cont "大切にしてやってな"
-	cont "！"
+	para "それじゃあよろしく！"
+	cont "大切にしてやってな！"
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER>はイーブイ"
-	line "！"
+	text "<PLAYER>はイーブイ！"
 	done
 
 BillEeveeMayEvolveText:
@@ -153,8 +148,7 @@ BillEeveeMayEvolveText:
 BillPartyFullText:
 	text "あっ 待ってくれ。"
 	line "手持ちのポケモンが"
-	cont "いっぱいみたいだぞ"
-	cont "。"
+	cont "いっぱいみたいだぞ。"
 	done
 
 BillNoEeveeText:
@@ -169,8 +163,7 @@ BillPopWontWorkText:
 	done
 
 BillsMomText_BeforeEcruteak:
-	text "あら ポケモン集め"
-	line "？"
+	text "あら ポケモン集め？"
 	cont "息子のマサキなら"
 	cont "その専門家なのよ。"
 	para "さっきエンジュシテ"
@@ -195,9 +188,7 @@ BillsMomText_AfterEcruteak:
 BillsYoungerSisterUsefulNumberText:
 	text "きみトレーナー？"
 	para "それなら便利な"
-	line "電話番号をあげるよ"
-	cont "！"
-	cont "。"
+	line "電話番号をあげるよ！"
 	done
 
 RecordedBillsNumberText:
@@ -221,8 +212,7 @@ BillsYoungerSisterPhoneFullText:
 BillsYoungerSisterStorageSystemText:
 	text "兄のマサキは"
 	line "パソコンのあずかり"
-	cont "システムを作ったよ"
-	cont "！"
+	cont "システムを作ったよ！"
 	done
 
 BillsFamilysHouse_MapEvents:

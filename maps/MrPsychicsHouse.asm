@@ -73,8 +73,7 @@ MrPsychicText2:
 	line "サイコキネシス！"
 
 	para "相手の特防を"
-	line "下げることもあるぞ"
-	cont "。"
+	line "下げることもあるぞ。"
 	done
 
 MrPsychicsHouse_MapEvents:

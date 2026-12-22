@@ -56,8 +56,7 @@ ReenaBattleRematchText:
 	text_ram wStringBuffer5
 	text "！"
 
-	para "またせないでよ！"
-	line "？"
+	para "またせないでよ！？"
 	done
 
 ReenaHangUpText:

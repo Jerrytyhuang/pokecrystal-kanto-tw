@@ -156,8 +156,7 @@ CeladonGameCornerReceptionistText:
 
 CeladonGameCornerPokefanMText:
 	text "ここのスロットは"
-	line "すべてさいしんがた"
-	cont "。"
+	line "すべてさいしんがた。"
 	done
 
 CeladonGameCornerTeacherText:
@@ -166,8 +165,7 @@ if DEF(_CRYSTAL_AU)
 	line "とてもいいわね。"
 	done
 else
-	text "このだいにきめたぞ"
-	line "。"
+	text "このだいにきめたぞ。"
 
 	para "昨日はぜんぶすった"
 	line "今日はでるはずだ。"
@@ -239,8 +237,7 @@ if DEF(_CRYSTAL_AU)
 else
 	text "おっと、コインケー"
 	line "スが"
-	cont "いっぱいだぞぼうず"
-	cont "。"
+	cont "いっぱいだぞぼうず。"
 
 	para "そっちもツイてる"
 	line "みたいだな！"
@@ -248,8 +245,7 @@ else
 endc
 
 CeladonGymGuideText:
-	text "やあ！チャンピオン"
-	line "！"
+	text "やあ！チャンピオン！"
 
 	para "きみも"
 if DEF(_CRYSTAL_AU)
@@ -307,8 +303,7 @@ CeladonGameCornerSodaCanText:
 	line "…"
 
 	para "だれかのもかな……"
-	line "なんだ、からっぽだ"
-	cont "！"
+	line "なんだ、からっぽだ！"
 	done
 
 CeladonGameCorner_MapEvents:

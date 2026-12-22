@@ -851,8 +851,7 @@ YourFriendIsNotReadyText:
 
 Text_MustSaveGame:
 	text "通信のまえに"
-	line "レポートをかきます"
-	cont "。"
+	line "レポートをかきます。"
 	done
 
 Text_PleaseWait:
@@ -902,8 +901,7 @@ Text_PleaseEnter: ; unreferenced
 
 Text_RejectNewMon:
 	text "すみませんーー"
-	line "つれてはいれません"
-	cont "。"
+	line "つれてはいれません。"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
@@ -922,8 +920,7 @@ Text_RejectMonWithNewMove:
 
 Text_RejectMonWithMail:
 	text "メールをもった"
-	line "ポケモンはダメです"
-	cont "。"
+	line "ポケモンはダメです。"
 	cont "@"
 	text_ram wStringBuffer1
 	text "。"
@@ -948,8 +945,7 @@ Text_BattleRoomClosed:
 
 Text_MysteryGiftDeliveryGuy_Intro:
 	text "こんにちは！きみが"
-	line "<PLAYER>さんですね"
-	cont "？"
+	line "<PLAYER>さんですね？"
 
 	para "こちらをおわたしす"
 	line "る"
@@ -964,8 +960,7 @@ Text_MysteryGiftDeliveryGuy_HereYouGo:
 
 Text_MysteryGiftDeliveryGuy_Outro:
 	text "またのごりようを"
-	line "おまちしております"
-	cont "。"
+	line "おまちしております。"
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
@@ -974,8 +969,7 @@ Text_MysteryGiftDeliveryGuy_NoRoom:
 	cont "ね。"
 
 	para "かくちのセンターで"
-	line "うけとってください"
-	cont "。"
+	line "うけとってください。"
 	done
 
 Text_MysteryGiftDeliveryGuy_SaidNo:
@@ -1005,8 +999,7 @@ Text_BrokeStadiumRules:
 	cont "ポケモンをごようい"
 
 	para "ください。"
-	line "タマゴはのぞきます"
-	cont "。"
+	line "タマゴはのぞきます。"
 
 	para "6ひきはすべて"
 	line "べつべつの種類で"
@@ -1015,8 +1008,7 @@ Text_BrokeStadiumRules:
 	line "もたせられません。"
 
 	para "準備ができたら"
-	line "またおこしください"
-	cont "。"
+	line "またおこしください。"
 	done
 
 Pokecenter2F_MapEvents:

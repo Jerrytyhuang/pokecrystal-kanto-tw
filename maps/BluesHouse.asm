@@ -95,16 +95,13 @@ DaisyHelloText:
 
 DaisyOfferGroomingText:
 	text "ナナミ「ちょうど"
-	line "いいところにきたわ"
-	cont "！"
-	para "いまお茶をいれるの"
-	line "。"
+	line "いいところにきたわ！"
+	para "いまお茶をいれるの。"
 
 	para "いっしょにどう？"
 
 	para "あら、ポケモンが"
-	line "すこしよごれてるわ"
-	cont "。"
+	line "すこしよごれてるわ。"
 
 	para "1ぴきブラッシング"
 	line "してあげようか？"
@@ -155,8 +152,7 @@ DaisyRefusedText:
 
 DaisyCantGroomEggText:
 	text "ナナミ「ごめんね、"
-	line "タマゴはできないの"
-	cont "。"
+	line "タマゴはできないの。"
 	done
 
 BluesHouse_MapEvents:

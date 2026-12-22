@@ -288,9 +288,9 @@ MtMoonB2FBratBeatUsText:
 	done
 
 MtMoonB2FBlastOffText:
-	text "またやな感じーっ"
-	line "！！「ブッ飛んだ"
-	cont "！」"
+	text "またやな感じーっ！"
+	line "！「ブッ飛んだ！"
+	cont "」"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

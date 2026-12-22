@@ -187,14 +187,12 @@ MahoganyMart1FBlackBeltText_LanceEntered:
 	done
 
 MahoganyMart1FLanceDragoniteHyperBeamText:
-	text "ワタル「カイリュー"
-	line "、"
+	text "ワタル「カイリュー、"
 	cont "はかいこうせん。"
 	done
 
 MahoganyMart1FLanceRadioText:
-	text "すこしおそかったな"
-	line "。"
+	text "すこしおそかったな。"
 	cont "<PLAY_G>。"
 
 	para "やっぱりあの"
@@ -211,8 +209,7 @@ MahoganyMart1FLanceSplitUpText:
 	line "てわけしてしらべよ"
 	cont "う"
 
-	para "おれはさきにいくぞ"
-	line "。"
+	para "おれはさきにいくぞ。"
 	done
 
 MahoganyMart1F_MapEvents:

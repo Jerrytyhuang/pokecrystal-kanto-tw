@@ -244,8 +244,7 @@ VermilionGymSignText:
 	text "クチバシティジム"
 	line "リーダー:マチス"
 
-	para "イナズマアメリカン"
-	line "！"
+	para "イナズマアメリカン！"
 	done
 
 PokemonFanClubSignText:

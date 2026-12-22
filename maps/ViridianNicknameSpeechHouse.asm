@@ -49,8 +49,7 @@ ViridianNicknameSpeechHouseLassText:
 	done
 
 SpearyText:
-	text "オニ:チュチュチュ"
-	line "！"
+	text "オニ:チュチュチュ！"
 	done
 
 RatteyText:

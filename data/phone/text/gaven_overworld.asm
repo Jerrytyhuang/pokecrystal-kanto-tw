@@ -48,8 +48,6 @@ GavenPhoneFullText:
 
 GavenRematchText:
 	text "やあ！まってたぜ！"
-	line "！"
 
 	para "こんどこそ勝つぞ！"
-	line "！"
 	done

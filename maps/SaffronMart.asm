@@ -40,8 +40,7 @@ SaffronMartYellowSuperNerdText:
 SaffronMartYellowCooltrainerFText:
 	text "元気のかたまりは"
 	line "たかいけどひんしの"
-	cont "ポケモンをふっ勝つ"
-	cont "！"
+	cont "ポケモンをふっ勝つ！"
 	done
 
 SaffronMartCooltrainerMText:

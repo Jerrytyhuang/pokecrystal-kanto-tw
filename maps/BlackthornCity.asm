@@ -168,8 +168,7 @@ Text_ClairIsIn:
 	done
 
 Text_ClairIsBeaten:
-	text "イブキに勝つたのか"
-	line "？"
+	text "イブキに勝つたのか？"
 
 	para "そりゃすごい！"
 
@@ -182,8 +181,7 @@ Text_ClairIsBeaten:
 BlackthornGrampsRefusesEntryText:
 	text "だめだ。えらばれた"
 	line "ものしかここでは"
-	cont "しゅぎょうできない"
-	cont "。"
+	cont "しゅぎょうできない。"
 	done
 
 BlackthornGrampsGrantsEntryText:
@@ -219,8 +217,7 @@ BlackthornCooltrainerF1Text:
 BlackthornYoungsterText:
 	text "ドラゴンつかいはみ"
 	line "んな"
-	cont "フスベしゅっしんだ"
-	cont "。"
+	cont "フスベしゅっしんだ。"
 	done
 
 MeetSantosText:
@@ -269,8 +266,7 @@ BlackthornCooltrainerF2Text:
 	line "からきたの？"
 
 	para "すごく強い"
-	line "トレーナーなんだね"
-	cont "！"
+	line "トレーナーなんだね！"
 	done
 
 BlackthornCitySignText:
@@ -298,8 +294,7 @@ DragonDensSignText:
 	done
 
 BlackthornCityTrainerTipsText:
-	text "おとくなけいじばん"
-	line "！"
+	text "おとくなけいじばん！"
 
 	para "ポケモンにきせきの"
 	line "みを"

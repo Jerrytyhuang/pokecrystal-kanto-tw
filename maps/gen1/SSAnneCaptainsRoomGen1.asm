@@ -43,8 +43,8 @@ SSAnneCaptainG1TrashText:
 	done
 
 SSAnneCaptainG1BookText:
-	text "「ふなよいなおし"
-	line "」……せんちょうがよ"
+	text "「ふなよいなおし」"
+	line "……せんちょうがよ"
 	cont "んでる！"
 	done
 

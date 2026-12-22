@@ -81,8 +81,7 @@ CeladonMansionRoofHousePharmacistStoryText:
 
 	para "まるで自転車に"
 	line "のろいがかかって"
-	cont "ひきずりこまれそう"
-	cont "！"
+	cont "ひきずりこまれそう！"
 
 	para "……"
 
@@ -93,8 +92,7 @@ CeladonMansionRoofHousePharmacistStoryText:
 	para "実はサイクリング道"
 	line "のさかみちをのぼっ"
 	cont "て"
-	cont "いただけだったんだ"
-	cont "！"
+	cont "いただけだったんだ！"
 
 	para "……"
 	line "ドンドコ、"
@@ -112,8 +110,7 @@ CeladonMansionRoofHousePharmacistCurseText:
 	para "相手の体力を少しず"
 	line "つ"
 	cont "けずっていく"
-	cont "おそろしいわざだぞ"
-	cont "。"
+	cont "おそろしいわざだぞ。"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

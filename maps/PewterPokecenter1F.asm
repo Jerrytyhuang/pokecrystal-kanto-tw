@@ -38,8 +38,7 @@ Chris:
 PewterPokecenter1FTeacherText:
 	text "……そうなんだ、"
 	line "グレンとうのジムも"
-	cont "なくなったんだって"
-	cont "。"
+	cont "なくなったんだって。"
 
 	para "本当におどろいた。"
 

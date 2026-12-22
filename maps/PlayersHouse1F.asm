@@ -104,7 +104,7 @@ MeetMomTalkedScript:
 	sjump MeetMomScript
 
 PokegearName:
-	db "#ジーイーエーアール@"
+	db "ポケギア@"
 
 PlayersHouse1FReceiveItemStd:
 	jumpstd ReceiveItemScript
@@ -240,8 +240,7 @@ MomGivesPokegearText:
 	para "あら、曜日がまだ"
 	line "設定されてないわ"
 
-	para "わすれずにいれてね"
-	line "！"
+	para "わすれずにいれてね！"
 	done
 
 IsItDSTText:
@@ -256,8 +255,7 @@ ComeHomeForDSTText:
 	line "いってね。"
 
 	para "そうそう、電話の"
-	line "つかいかたはわかる"
-	cont "？"
+	line "つかいかたはわかる？"
 	done
 
 KnowTheInstructionsText:
@@ -278,8 +276,7 @@ InstructionsNextText:
 	line "保存されるわ。"
 
 	para "かけたい人を"
-	line "えらぶだけでいいの"
-	cont "。"
+	line "えらぶだけでいいの。"
 
 	para "べんりねえ！"
 	done
@@ -293,8 +290,7 @@ HurryUpElmIsWaitingText:
 
 SoWhatWasProfElmsErrandText:
 	text "そう、ウツギ博士の"
-	line "たのみってそのこと"
-	cont "？"
+	line "たのみってそのこと？"
 
 	para "……"
 
@@ -337,8 +333,7 @@ NeighborText:
 	line "ウツギ博士のじょし"
 	cont "ゅ"
 
-	para "になりたいんだって"
-	line "。"
+	para "になりたいんだって。"
 	cont "ポケモンが本当に"
 
 	para "すきなのねえ！"
@@ -353,8 +348,7 @@ PlayersHouse1FStoveText:
 
 PlayersHouse1FSinkText:
 	text "ながしはピカピカ。"
-	line "きれいにしているわ"
-	cont "。"
+	line "きれいにしているわ。"
 	done
 
 PlayersHouse1FFridgeText:

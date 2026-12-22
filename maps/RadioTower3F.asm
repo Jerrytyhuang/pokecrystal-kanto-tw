@@ -169,7 +169,6 @@ RadioTower3FGymGuideText_Rockets:
 	line "んて"
 	cont "ロケットだんはひど"
 	cont "い！"
-	cont "。"
 	done
 
 RadioTower3FGymGuideText:
@@ -189,8 +188,7 @@ RadioTower3FCooltrainerFPleaseSaveDirectorText:
 	line "かた"
 	cont "をしってる。"
 	cont "5階だ。"
-	para "たすけてあげてくれ"
-	line "！"
+	para "たすけてあげてくれ！"
 	done
 
 RadioTower3FCooltrainerFIsDirectorSafeText:
@@ -223,8 +221,7 @@ GruntM7SeenText:
 	line "らう"
 	cont "やつはぜんぶつぶせ"
 	cont "って"
-	cont "めいれいされてんだ"
-	cont "！"
+	cont "めいれいされてんだ！"
 	done
 
 GruntM7BeatenText:
@@ -256,8 +253,7 @@ GruntM8AfterBattleText:
 	done
 
 GruntM9SeenText:
-	text "シャッターが相手る"
-	line "？"
+	text "シャッターが相手る？"
 	cont "まさかおまえのしわ"
 	cont "ざ"
 	cont "なのか？"
@@ -277,13 +273,11 @@ GruntM9AfterBattleText:
 ScientistMarcSeenText:
 	text "しらない子供が"
 	line "うろうろするな。"
-	cont "だれだ"
-	cont "？"
+	cont "だれだ？"
 	done
 
 ScientistMarcBeatenText:
-	text "ちっ！あまくみたぜ"
-	line "！"
+	text "ちっ！あまくみたぜ！"
 	done
 
 ScientistMarcAfterBattleText:

@@ -207,8 +207,7 @@ Text_HereTeacherIAm:
 VioletCityLassText:
 	text "マダツボミのとうに"
 	line "は"
-	cont "ゴーストがでるって"
-	cont "。"
+	cont "ゴーストがでるって。"
 	para "ノーマルタイプのわ"
 	line "ざは"
 	cont "ゴーストには"
@@ -227,8 +226,7 @@ VioletCitySuperNerdText:
 VioletCityGrampsText:
 	text "キキョウジムの"
 	line "ハヤトは"
-	cont "すごいトレーナーさ"
-	cont "！"
+	cont "すごいトレーナーさ！"
 	para "お父さんのジムを"
 	line "ひきついで"
 	cont "がんばってるんだ。"

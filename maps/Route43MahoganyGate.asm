@@ -25,8 +25,7 @@ Route43MahoganyGateOfficer:
 Route43MahoganyGateOfficerText:
 	text "最近ここを通る人は"
 	line "みんないかりの湖へ"
-	cont "向かう人ばかりだよ"
-	cont "。"
+	cont "向かう人ばかりだよ。"
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:

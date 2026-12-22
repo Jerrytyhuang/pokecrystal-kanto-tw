@@ -158,15 +158,12 @@ SwimmerfDawnAfterBattleText:
 	done
 
 SwimmermJeromeSeenText:
-	text "泳ぐのはにがてなの"
-	line "。"
-	cont "浅い所で遊んでるわ"
-	cont "。"
+	text "泳ぐのはにがてなの。"
+	cont "浅い所で遊んでるわ。"
 	done
 
 SwimmermJeromeBeatenText:
-	text "勝てると思ったのに"
-	line "。"
+	text "勝てると思ったのに。"
 	done
 
 SwimmermJeromeAfterBattleText:
@@ -181,8 +178,7 @@ Route19Fisher1Text:
 	cont "通行止めです。"
 
 	para "グレン島へは"
-	line "マサラから南下して"
-	cont "。"
+	line "マサラから南下して。"
 	done
 
 Route19Fisher1Text_RocksCleared:
@@ -197,8 +193,7 @@ Route19Fisher2Text:
 
 Route19Fisher2Text_RocksCleared:
 	text "工事が終わったぞ。"
-	line "またつりができるな"
-	cont "。"
+	line "またつりができるな。"
 	done
 
 Route19SignText:

@@ -275,14 +275,12 @@ BurnedTowerEthan_BeforeText:
 
 BurnedTowerEthan_WinText:
 	text "ヒビキ:うわあ…"
-	line "進化しても勝てない"
-	cont "！"
+	line "進化しても勝てない！"
 	done
 
 BurnedTowerEthan_LossText:
 	text "ヒビキ:やったあ！"
-	line "ぼくも強くなったね"
-	cont "！"
+	line "ぼくも強くなったね！"
 	done
 
 BurnedTowerEthan_AfterText:

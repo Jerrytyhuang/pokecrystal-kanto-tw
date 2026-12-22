@@ -68,7 +68,6 @@ BethHangUpText:
 
 BethLetsBattleAgainSometimeText:
 	text "またこんど勝負よ！"
-	line "！"
 	done
 
 BethReminderText:
@@ -83,5 +82,5 @@ BethReminderText:
 	text "。"
 
 	para "そこでまってるわ"
-	line "よ！。"
+	line "よ！"
 	done

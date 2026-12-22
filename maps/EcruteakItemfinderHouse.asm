@@ -57,8 +57,7 @@ ItemFinderHouseRadio:
 
 EcruteakItemfinderAdventureText:
 	text "おお ポケモンと"
-	line "ぼうけん中なのかい"
-	cont "？"
+	line "ぼうけん中なのかい？"
 
 	para "ぼうけんといったら"
 	line "宝探しは欠かせない"
@@ -85,8 +84,7 @@ ItemfinderExplanationText:
 	para "ダウジングマシンな"
 	line "ら"
 	cont "近くの地面に道具が"
-	cont "あるか調べられるぞ"
-	cont "。"
+	cont "あるか調べられるぞ。"
 
 	para "ただ正確な場所まで"
 	line "教えてはくれないか"
@@ -113,13 +111,11 @@ EcruteakHistoryBookText:
 
 EcruteakTwoTowersText:
 	text "昔 エンジュには"
-	line "2つのとうがあった"
-	cont "。"
+	line "2つのとうがあった。"
 
 	para "それぞれのとうに強"
 	line "い"
-	cont "とりポケモンがいた"
-	cont "。"
+	cont "とりポケモンがいた。"
 
 	para "だが片方のとうが"
 	line "火事で焼けてしまっ"

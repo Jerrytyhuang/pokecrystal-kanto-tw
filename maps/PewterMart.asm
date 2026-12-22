@@ -41,8 +41,7 @@ PewterMartSuperNerdText:
 
 	para "いかりのみずうみの"
 	line "コイキングは"
-	cont "とくべつなんだって"
-	cont "。"
+	cont "とくべつなんだって。"
 	done
 
 PewterMart_MapEvents:

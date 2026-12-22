@@ -135,7 +135,6 @@ SwimmermCharlieSeenText:
 	text "ここは あたたかく"
 	line "て"
 	cont "いい きぶん だわ。"
-	cont "。"
 
 	para "いいよ、相手に"
 	line "なって あげる！"
@@ -167,8 +166,7 @@ SwimmermGeorgeBeatenText:
 
 SwimmermGeorgeAfterBattleText:
 	text "タンバは"
-	line "まだとおいな"
-	cont "。"
+	line "まだとおいな。"
 
 	para "アサギへ"
 	line "もどるのも"
@@ -199,7 +197,6 @@ SwimmermBerkeAfterBattleText:
 	line "ポケモンが"
 	cont "しまから"
 	cont "とびだした。"
-	cont "。"
 
 	para "ぎんいろの"
 	line "つばさから"
@@ -228,7 +225,6 @@ SwimmermKirkAfterBattleText:
 SwimmermMathewSeenText:
 	text "うずまきじまの"
 	line "秘密を さがしに？"
-	cont "？"
 	done
 
 SwimmermMathewBeatenText:
@@ -285,8 +281,7 @@ SwimmerfSusieBeatenText:
 SwimmerfSusieAfterBattleText:
 	text "昔 ラプラスに"
 	line "のった 男の子の"
-	cont "うたが あったよね"
-	cont "。"
+	cont "うたが あったよね。"
 	done
 
 SwimmerfDeniseSeenText:
@@ -303,7 +298,6 @@ SwimmerfDeniseAfterBattleText:
 	line "悪い からな。"
 
 	para "でも ぬらないぞ。"
-	line "。"
 
 	para "うみを よごさない"
 	line "ぞ。"

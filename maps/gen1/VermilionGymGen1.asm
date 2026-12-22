@@ -231,8 +231,7 @@ VermilionGymG1GuideScript:
 
 
 TrainerGentlemanVermilionGymG1SeenText:
-	text "ぐんたいにいたころ"
-	line "、"
+	text "ぐんたいにいたころ、"
 	cont "マチスはきびしい"
 	cont "じょうしだった！"
 	done
@@ -287,7 +286,7 @@ TrainerSailorVermilionGymG1AfterText:
 
 VermilionGymG1TrashText:
 	text "ちがう！ゴミだけ"
-	line "だ。！"
+	line "だ！"
 	done
 
 VermilionGymG1Lock1Text:
@@ -311,7 +310,7 @@ VermilionGymG1Lock2Text:
 
 VermilionGymG1FailText:
 	text "ちがう！ゴミだけ"
-	line "だ。！"
+	line "だ！"
 	para "あれ？でんしロック"
 	line "がまたかかってし"
 	cont "まった！"

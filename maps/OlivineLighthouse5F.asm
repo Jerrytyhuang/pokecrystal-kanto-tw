@@ -48,8 +48,7 @@ SailorErnestSeenText:
 	text "ミカンと勝負"
 	line "したかったんだけど"
 
-	para "いまはムリみたいだ"
-	line "。"
+	para "いまはムリみたいだ。"
 	cont "きみが相手する？"
 	done
 
@@ -82,8 +81,7 @@ BirdKeeperDenisBeatenText:
 
 BirdKeeperDenisAfterBattleText:
 	text "タンバシティで"
-	line "そらをとぶを覚えた"
-	cont "。"
+	line "そらをとぶを覚えた。"
 
 	para "まけたしうみをこえ"
 	line "て"

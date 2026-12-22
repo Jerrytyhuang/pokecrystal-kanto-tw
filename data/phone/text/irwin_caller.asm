@@ -40,7 +40,6 @@ IrwinJasmineReturnedGossipText:
 	para "<PLAY_G>、ボクが"
 	line "カゼでねたら"
 	cont "おみまいにきてね！"
-	cont "！"
 	done
 
 IrwinRocketHideoutGossipText:
@@ -230,8 +229,7 @@ IrwinGoodMatchText:
 	text "電話をもらえてとっ"
 	line "てもうれしいよ！"
 
-	para "ボクもちょうど"
-	line "！"
+	para "ボクもちょうど！"
 
 	para "かけようとしてたん"
 	line "だきがあうみたいだ"

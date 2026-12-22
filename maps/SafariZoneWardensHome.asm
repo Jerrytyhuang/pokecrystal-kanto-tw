@@ -43,8 +43,7 @@ WardensGranddaughterText1:
 
 	para "そのまま"
 	line "サファリを"
-	cont "しめて しまったの"
-	cont "。"
+	cont "しめて しまったの。"
 	done
 
 WardensGranddaughterText2:

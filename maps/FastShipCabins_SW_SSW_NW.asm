@@ -131,9 +131,7 @@ FirebreatherLyleAfterBattleText:
 
 BugCatcherKenSeenText:
 	text "おばあちゃんちで"
-	line "むしとりもするんだ"
-	cont "。"
-	cont "！"
+	line "むしとりもするんだ！"
 	done
 
 BugCatcherKenBeatenText:
@@ -143,8 +141,7 @@ BugCatcherKenBeatenText:
 BugCatcherKenAfterBattleText:
 	text "ジョウトのきには"
 	line "ポケモンがいっぱい"
-	cont "だ"
-	cont "！"
+	cont "だ！"
 	done
 
 BeautyCassieSeenText:
@@ -161,8 +158,7 @@ BeautyCassieAfterBattleText:
 	line "ふねが一番だわ。"
 
 	para "でもこうそくせんは"
-	line "はやすぎてかなしむ"
-	cont "。"
+	line "はやすぎてかなしむ。"
 	done
 
 GuitaristClydeSeenText:
@@ -174,12 +170,10 @@ GuitaristClydeSeenText:
 
 GuitaristClydeBeatenText:
 	text "うたうんだ！"
-	line "！"
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "うわ！うらがえった"
-	line "。"
+	text "うわ！うらがえった。"
 	cont "バトルタワーで"
 
 	para "デビューしたかった"
@@ -196,8 +190,7 @@ GuitaristClydeAfterBattleText:
 	done
 
 FastShipBedText1:
-	text "ナンバーなんだっけ"
-	line "？"
+	text "ナンバーなんだっけ？"
 	cont "いいベッドだな！"
 	done
 
@@ -213,8 +206,7 @@ FastShipArrivedOlivineText:
 	done
 
 FastShipArrivedVermilionText:
-	text "アサギにつきました"
-	line "。"
+	text "アサギにつきました。"
 	cont "こうそくせんアクア"
 	cont "は"
 	done

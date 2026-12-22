@@ -26,5 +26,5 @@ UnknownTougherThanEverText:
 	cont "なってきたよ。"
 
 	para "ボクより強いかも"
-	line "な。！"
+	line "な！"
 	done

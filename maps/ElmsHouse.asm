@@ -31,23 +31,20 @@ ElmsWifeText:
 
 ElmsSonText:
 	text "大きくなったら"
-	line "パパのお手伝いする"
-	cont "！"
+	line "パパのお手伝いする！"
 	para "すごいポケモン博士"
 	line "に"
 	cont "なるんだ！"
 	done
 
 ElmsHouseLabFoodText: ; unreferenced
-	text "食べ物が置いてある"
-	line "。"
+	text "食べ物が置いてある。"
 	cont "研究所の備品"
 	cont "みたいだ。"
 	done
 
 ElmsHousePokemonFoodText: ; unreferenced
-	text "食べ物が置いてある"
-	line "。"
+	text "食べ物が置いてある。"
 	cont "ポケモンのエサ"
 	cont "みたいだ。"
 	done

@@ -100,8 +100,7 @@ VermilionFanClubG1IntroText:
 	done
 
 VermilionFanClubG1StoryText:
-	text "よし！ よくきけよ"
-	line "！"
+	text "よし！ よくきけよ！"
 	para "わしの"
 	line "ギャロップは…"
 	para "かわいい…"
@@ -135,8 +134,7 @@ VermilionFanClubG1ExplainText:
 	para "わしは"
 	line "オニドリルがそらを"
 	cont "とんで くれる！"
-	para "自転車は いらんよ"
-	line "！"
+	para "自転車は いらんよ！"
 	para "たのしんで"
 	line "くれよ！"
 	done

@@ -183,8 +183,7 @@ CeruleanCityG1SuperNerd2ScriptText:
 	done
 
 CeruleanCityG1OfficerScriptText:
-	text "ここの 人が"
-	line "。"
+	text "ここの 人が。"
 	para "ロケットだんの"
 	line "しわざだ！"
 	para "けいさつでもてが"
@@ -219,8 +218,8 @@ CeruleanCityG1TrainerTipsText:
 	line "ヒント"
 	para "進化の"
 	line "とちゅうでビーボタ"
-	cont "ンで キャンセル"
-	cont "！。"
+	cont "ンで キャンセル！"
+	cont "。"
 	done
 
 CeruleanCityG1BikeShopSignText:

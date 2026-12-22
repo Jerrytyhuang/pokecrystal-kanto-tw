@@ -83,8 +83,7 @@ PokefanmAlexSeenText:
 	done
 
 PokefanmAlexBeatenText:
-	text "おうけをわらうのか"
-	line "！"
+	text "おうけをわらうのか！"
 	done
 
 PokefanmAlexAfterBattleText:
@@ -128,8 +127,7 @@ BirdKeeperPerryAfterBattleText:
 BirdKeeperBretSeenText:
 	text "ぼくのポケモンみて"
 	line "よ！"
-	cont "このつやとはねをさ"
-	cont "。"
+	cont "このつやとはねをさ。"
 	done
 
 BirdKeeperBretBeatenText:

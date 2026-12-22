@@ -126,8 +126,7 @@ SaffronCityLass1Text_ReturnedMachinePart:
 	done
 
 SaffronCityPokefanMText:
-	text "ジョウトからきたの"
-	line "？"
+	text "ジョウトからきたの？"
 
 	para "リニアがうごけば"
 	line "すぐにかえれるのに"
@@ -135,8 +134,7 @@ SaffronCityPokefanMText:
 	done
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "ジョウトからきたの"
-	line "？"
+	text "ジョウトからきたの？"
 
 	para "リニアにのれば"
 	line "すぐにかえれるね。"
@@ -159,8 +157,7 @@ SaffronCityCooltrainerFText:
 	text "ここがポケモングッ"
 	line "ズで"
 	cont "ゆうめいな"
-	cont "シルフカンパニーだ"
-	cont "。"
+	cont "シルフカンパニーだ。"
 
 	para "昔ロケットだんが"
 	line "のっとろうとした"
@@ -190,8 +187,7 @@ SaffronCityFisherText_ReturnedMachinePart:
 	done
 
 SaffronCityYoungster1Text:
-	text "ふあ、ごちそうさま"
-	line "！"
+	text "ふあ、ごちそうさま！"
 	cont "はじめてのろじうら"
 	cont "は"
 	done
@@ -207,8 +203,7 @@ SaffronCityYoungster2Text:
 	done
 
 SaffronCityLass2Text:
-	text "あつまっているんだ"
-	line "。"
+	text "あつまっているんだ。"
 	cont "わたしたちのまちが"
 
 	para "ラジオにでたんだ。"

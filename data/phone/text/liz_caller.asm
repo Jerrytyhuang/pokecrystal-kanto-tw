@@ -47,7 +47,6 @@ LizLostAMonText:
 
 LizBattleRematchText:
 	text "やあ！ いま ひま？"
-	line "？"
 
 	para "わたし ひまなの。"
 	line "よかったら 勝負"
@@ -89,7 +88,7 @@ LizRuinsOfAlphGossipText:
 
 	para "へん な"
 	line "でんぱがはいってき"
-	cont "た のよ！。"
+	cont "た のよ！"
 
 	para "あれ なんだった"
 	line "の？こわかった"
@@ -109,7 +108,7 @@ LizFalknerGossipText:
 	cont "んだって。"
 
 	para "あって"
-	line "みたいなあ。！"
+	line "みたいなあ！"
 	done
 
 LizEarlGossipText:
@@ -138,7 +137,7 @@ LizSurfPikachuGossipText:
 
 	para "友達も"
 	line "もってないめずらし"
-	cont "い みたい。！"
+	cont "い みたい！"
 
 	para "てに いれたらみん"
 	line "なに じまんするの"
@@ -147,8 +146,7 @@ LizSurfPikachuGossipText:
 LizMooMooMilkGossipText:
 	text "きいて、きいて！"
 
-	para "モーモーミルクって"
-	line "？"
+	para "モーモーミルクって？"
 
 	para "モーモーぼくじょう"
 	line "で変える"
@@ -166,7 +164,7 @@ LizSalonGossipText:
 
 	para "コガネに"
 	line "今日だいのびようし"
-	cont "つが あるの。。"
+	cont "つが あるの。"
 
 	para "おにいちゃんは"
 	line "うまいけど"
@@ -233,11 +231,10 @@ LizBeautifulTrainerGossipText:
 LizForgotGossipText:
 	text "きいて、きいて！"
 
-	para "えーっと… あれ？"
-	line "！"
+	para "えーっと… あれ？！"
 
 	para "わすれ"
-	line "ちゃったわ。！"
+	line "ちゃったわ！"
 	done
 
 LizFawningOverMonText:
@@ -274,8 +271,7 @@ LizFawningOverMonText:
 	done
 
 LizReminderText:
-	text "いま ひまなのよ。"
-	line "！"
+	text "いま ひまなのよ！"
 
 	para "すぐ 勝負しよう！"
 

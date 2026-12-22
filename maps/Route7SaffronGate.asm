@@ -33,8 +33,7 @@ Route7SaffronGuardPowerPlantText:
 
 Route7SaffronGuardSeriousText:
 	text "けいびの仕事は"
-	line "まじめにやってるぞ"
-	cont "。"
+	line "まじめにやってるぞ。"
 
 	para "おっ！ずかんがある"
 	line "な。"

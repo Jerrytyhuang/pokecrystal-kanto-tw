@@ -147,8 +147,7 @@ WiseTriosRoomSage2Text:
 	cont "きいたことがない。"
 
 	para "だれかがわざと"
-	line "あけたにちがいない"
-	cont "。"
+	line "あけたにちがいない。"
 	done
 
 WiseTriosRoomSage3BlocksExitText:
@@ -190,8 +189,7 @@ SageGakuSeenText:
 	done
 
 SageGakuBeatenText:
-	text "おもったより強いか"
-	line "？"
+	text "おもったより強いか？"
 	cont "そうかもしれぬ……"
 	done
 
@@ -215,8 +213,7 @@ SageMasaSeenText:
 	cont "よいものか？"
 
 	para "おまえのしかくを"
-	line "たしかめねばならぬ"
-	cont "。"
+	line "たしかめねばならぬ。"
 	done
 
 SageMasaBeatenText:
@@ -258,8 +255,7 @@ SageMasaAfterBattleText:
 
 	para "とつぜんのおおあめ"
 	line "で"
-	cont "ようやくひがきえた"
-	cont "。"
+	cont "ようやくひがきえた。"
 
 	para "それがやけたとうの"
 	line "はじまりじゃ。"
@@ -293,8 +289,7 @@ SageKojiAfterBattleSpeechText:
 	cont "とおすのじゃ。"
 
 	para "すすむがよい。"
-	line "スズのとうへはいれ"
-	cont "。"
+	line "スズのとうへはいれ。"
 
 	para "スイクンがそこで"
 	line "おまえをためすだろ"

@@ -214,8 +214,7 @@ MrPokemonIntroText5:
 	text "わたしのよそうが"
 	line "あたっていれば"
 	cont "ウツギ博士なら"
-	cont "きっとわかるはずさ"
-	cont "。"
+	cont "きっとわかるはずさ。"
 	done
 
 MrPokemonsHouse_MrPokemonHealText:
@@ -223,8 +222,7 @@ MrPokemonsHouse_MrPokemonHealText:
 	line "へ"
 	cont "もどるのかい？"
 	para "ポケモンをすこし"
-	line "やすませていってね"
-	cont "。"
+	line "やすませていってね。"
 	done
 
 MrPokemonText_ImDependingOnYou:
@@ -240,16 +238,13 @@ MrPokemonText_AlwaysNewDiscoveries:
 MrPokemonsHouse_OakText1:
 	text "オーキド:ほう！"
 	line "<PLAY_G>！"
-	cont "ジョウトにきたのか"
-	cont "！"
+	cont "ジョウトにきたのか！"
 	para "ふるくからの友達の"
 	line "ポケモンじいさんに"
 	para "あいにきてな。"
 	line "ウツギのおつかいと"
-	cont "きいてまっていたよ"
-	cont "。"
-	para "おっ！これはなんだ"
-	line "？"
+	cont "きいてまっていたよ。"
+	para "おっ！これはなんだ？"
 	cont "めずらしいポケモン"
 	cont "だ！"
 	para "みせておくれ……"
@@ -304,8 +299,7 @@ MrPokemonsHouse_OakText2:
 	done
 
 MrPokemonText_GimmeTheScale:
-	text "おっ？そのウロコは"
-	line "！"
+	text "おっ？そのウロコは！"
 	cont "それはなんだい？"
 	cont "あかいギャラドス？"
 	para "めずらしい！"
@@ -332,10 +326,8 @@ MrPokemonsHouse_ForeignMagazinesText:
 	done
 
 MrPokemonsHouse_BrokenComputerText:
-	text "おおきなパソコンだ"
-	line "。"
-	cont "ん……こわれている"
-	cont "。"
+	text "おおきなパソコンだ。"
+	cont "ん……こわれている。"
 	done
 
 MrPokemonsHouse_StrangeCoinsText:

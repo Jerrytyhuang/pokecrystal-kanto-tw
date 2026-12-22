@@ -87,8 +87,7 @@ ToddSavingUpForBargainSaleText:
 ToddLookingForwardToBattleText:
 	text "どこにいるんだい？"
 
-	para "はやく勝負しようよ"
-	line "！"
+	para "はやく勝負しようよ！"
 
 	para "ボク、@"
 	text_ram wStringBuffer5

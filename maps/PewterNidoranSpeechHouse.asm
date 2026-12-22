@@ -24,8 +24,7 @@ PewterNidoranSpeechHouseSuperNerdText:
 	done
 
 PewterNidoranText:
-	text "ニドラン:ガウガウ"
-	line "！"
+	text "ニドラン:ガウガウ！"
 	done
 
 PewterNidoranSpeechHouse_MapEvents:

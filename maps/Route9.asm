@@ -116,8 +116,7 @@ PicnickerHeidiAfterBattleText:
 	done
 
 CamperSidSeenText:
-	text "おい！ポイ捨て禁止"
-	line "！"
+	text "おい！ポイ捨て禁止！"
 	done
 
 CamperSidBeatenText:
@@ -141,8 +140,7 @@ PicnickerEdnaBeatenText:
 
 PicnickerEdnaAfterBattleText:
 	text "節電も大事だけど"
-	line "自然を守るのも大事"
-	cont "。"
+	line "自然を守るのも大事。"
 	done
 
 HikerTimSeenText:
@@ -162,8 +160,7 @@ HikerTimAfterBattleText:
 	done
 
 HikerSidneySeenText:
-	text "秘密を教えてあげる"
-	line "。"
+	text "秘密を教えてあげる。"
 	cont "でも先に勝負ね！"
 	done
 

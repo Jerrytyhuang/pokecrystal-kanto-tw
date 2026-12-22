@@ -187,9 +187,7 @@ WhitneyBeforeText:
 	para "みんなポケモンやっ"
 	line "てる"
 	cont "から私も始めたの！"
-	para "ちょうカワイイよね"
-	line "！"
-	cont "！"
+	para "ちょうカワイイよね！"
 	para "私と戦うの？"
 	line "強いんだからね！"
 	done
@@ -214,21 +212,18 @@ WhitneyWhatDoYouWantText:
 	para "え？なに？"
 	line "バッジのこと？"
 	para "あ、忘れてた。"
-	line "レギュラーバッジよ"
-	cont "。"
+	line "レギュラーバッジよ。"
 	done
 
 PlayerReceivedPlainBadgeText:
 	text "<PLAYER>は"
-	line "バッジを受け取った"
-	cont "！"
+	line "バッジを受け取った！"
 	done
 
 WhitneyPlainBadgeText:
 	text "バッジがあれば"
 	line "せんとうの外でも"
-	cont "かいりきが使えるよ"
-	cont "。"
+	cont "かいりきが使えるよ。"
 	para "それに素早さも"
 	line "アップするよ！"
 	para "そうだ、これも"
@@ -288,7 +283,6 @@ LassBridgetAfterBattleText:
 	line "負けたら"
 	cont "またがんばればいい"
 	cont "の！"
-	cont "！"
 	done
 
 BridgetWhitneyCriesText:
@@ -320,8 +314,7 @@ BeautyVictoriaAfterBattleText:
 
 BeautySamanthaSeenText:
 	text "本気を出さないと"
-	line "こてんぱんにするわ"
-	cont "！"
+	line "こてんぱんにするわ！"
 	done
 
 BeautySamanthaBeatenText:

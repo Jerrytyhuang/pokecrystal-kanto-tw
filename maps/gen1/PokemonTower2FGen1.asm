@@ -95,8 +95,8 @@ PokemonTower2FG1RivalText:
 	line "死んでないだろ！"
 	para "ま、気絶させるくら"
 	line "いはしてやれるけど"
-	cont "な！いくぞ、相棒"
-	cont "！」"
+	cont "な！いくぞ、相棒！"
+	cont "」"
 	done
 
 PokemonTower2FG1RivalWinText:
@@ -111,8 +111,8 @@ PokemonTower2FG1RivalLossText:
 	line "弱っちいポケモン"
 	cont "見せてみろよ！"
 	para "もっときたえてから"
-	line "出直してこいよな"
-	cont "！」"
+	line "出直してこいよな！"
+	cont "」"
 	prompt
 
 PokemonTower2FG1RivalDexText:

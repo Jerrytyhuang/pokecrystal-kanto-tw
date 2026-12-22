@@ -117,8 +117,7 @@ EcruteakPokecenter1F_BillText2:
 	cont "交換できるんだ。"
 
 	para "でもかこになかった"
-	line "ものは送れないんだ"
-	cont "。"
+	line "ものは送れないんだ。"
 	cont "きをつけてね。"
 
 	para "むりに送ってしまう"
@@ -168,8 +167,7 @@ EcruteakPokecenter1FPokefanMTextMobile:
 
 	para "トレーナーがあつま"
 	line "る"
-	cont "場所があるらしいぞ"
-	cont "。"
+	cont "場所があるらしいぞ。"
 
 	para "どこかって？"
 
@@ -182,8 +180,7 @@ EcruteakPokecenter1FPokefanMTextMobile:
 EcruteakPokecenter1FCooltrainerFText:
 	text "リーダーのマツバっ"
 	line "て"
-	cont "すっごくクールよね"
-	cont "！"
+	cont "すっごくクールよね！"
 
 	para "つれてるポケモンも"
 	line "とってもすごいわ。"

@@ -73,8 +73,7 @@ ArnieHaventSeenRareMonText:
 	done
 
 ArnieReminderText:
-	text "ねえ今どこにいる"
-	line "？"
+	text "ねえ今どこにいる？"
 
 	para "勝負しよう！ぼくは"
 	line "@"
@@ -91,5 +90,4 @@ ArnieHurryText:
 	line "ンマのがすよ。"
 
 	para "35ばん道路へ！"
-	line "！"
 	done

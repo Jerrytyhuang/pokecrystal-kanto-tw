@@ -177,7 +177,6 @@ CeruleanGymG1MistyIntroText:
 	line "びしょうじょカスミ"
 	cont "が 相手よ！"
 	para "準備は いい？"
-	line "？"
 	done
 
 CeruleanGymG1MistyWinText:

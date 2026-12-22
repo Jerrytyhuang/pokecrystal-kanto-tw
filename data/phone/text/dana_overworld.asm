@@ -44,7 +44,6 @@ DanaPhoneFullText:
 
 DanaRematchText:
 	text "おそいじゃない！"
-	line "！"
 
 	para "はやく勝負したくて"
 	line "うずうずしてたの"

@@ -246,7 +246,6 @@ FisherTullyAfterBattleText:
 HikerBenjaminSeenText:
 	text "外は気持ちいいな！"
 	line "自由って感じだ！"
-	cont "！"
 	done
 
 HikerBenjaminBeatenText:

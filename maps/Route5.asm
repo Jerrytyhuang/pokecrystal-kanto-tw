@@ -32,8 +32,7 @@ HouseForSaleSignText:
 	text "なんだろう？"
 
 	para "売り出し中…"
-	line "だれも住んでいない"
-	cont "。"
+	line "だれも住んでいない。"
 	done
 
 Route5_MapEvents:

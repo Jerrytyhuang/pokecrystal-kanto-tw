@@ -172,8 +172,7 @@ OlivineCityRivalText:
 
 	para "ビビるな、"
 	line "おまえなど"
-	cont "相手にするきもない"
-	cont "。"
+	cont "相手にするきもない。"
 
 	para "弱いといえばここの"
 	line "ジムリーダーはいま"
@@ -192,16 +191,14 @@ OlivineCityRivalText:
 
 	para "たたかえないポケモ"
 	line "ンに"
-	cont "かちなんてないんだ"
-	cont "！"
+	cont "かちなんてないんだ！"
 
 	para "おまえもとうだいで"
 	line "きたえてきたらどう"
 	cont "だ？"
 
 	para "すこしはまともに"
-	line "なるかもしれないぞ"
-	cont "！"
+	line "なるかもしれないぞ！"
 	done
 
 OlivineCitySailor1Text:
@@ -221,8 +218,7 @@ OlivineCitySailor1Text:
 OlivineCityStandingYoungsterPokegearText:
 	text "それって……"
 	line "ポケギアじゃない？"
-	cont "わあ、かっこいいな"
-	cont "！"
+	cont "わあ、かっこいいな！"
 	done
 
 OlivineCityStandingYoungsterPokedexText:
@@ -239,8 +235,7 @@ OlivineCitySailor2Text:
 	line "は"
 	cont "みとれちゃうよな！"
 
-	para "いっしょにうたおう"
-	line "！"
+	para "いっしょにうたおう！"
 	cont "ヨーホー！"
 	cont "なみをこえ…"
 	done

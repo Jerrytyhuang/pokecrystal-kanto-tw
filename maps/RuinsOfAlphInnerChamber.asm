@@ -63,8 +63,7 @@ RuinsOfAlphInnerChamberGrampsText:
 	line "おうさまのおはかだ"
 	cont "った"
 
-	para "ことがおおいんだよ"
-	line "。"
+	para "ことがおおいんだよ。"
 	cont "ピラミッドみたいに"
 	cont "ね。"
 	done

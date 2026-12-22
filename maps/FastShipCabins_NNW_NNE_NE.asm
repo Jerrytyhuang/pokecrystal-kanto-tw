@@ -133,8 +133,7 @@ FastShipLazySailorLeavesMovement2:
 
 CooltrainermSeanSeenText:
 	text "カントーで"
-	line "じつりょくをためす"
-	cont "。"
+	line "じつりょくをためす。"
 	done
 
 CooltrainermSeanBeatenText:
@@ -145,15 +144,13 @@ CooltrainermSeanAfterBattleText:
 	text "ジョウトのトレーナ"
 	line "ー"
 	cont "もカントーのジムに"
-	cont "ちょうせんできるぞ"
-	cont "。"
+	cont "ちょうせんできるぞ。"
 	done
 
 CooltrainerfCarolSeenText:
 	text "チャンピオンめざし"
 	line "て"
-	cont "しゅぎょうちゅうだ"
-	cont "！"
+	cont "しゅぎょうちゅうだ！"
 	done
 
 CooltrainerfCarolBeatenText:
@@ -180,8 +177,7 @@ PokemaniacEthanBeatenText:
 
 PokemaniacEthanAfterBattleText:
 	text "アオイもいいけど"
-	line "やっぱりクルミよね"
-	cont "！"
+	line "やっぱりクルミよね！"
 
 	para "ジョウトのラジオも"
 	line "きいてみたいなあ！"
@@ -200,16 +196,14 @@ HikerNolandAfterBattleText:
 	text "カントーにのぼりが"
 	line "い"
 	cont "のあるやまはあるか"
-	cont "な"
-	cont "？"
+	cont "な？"
 	done
 
 SailorStanlySeenText:
 	text "ああ、ふなのりだ"
 	line "とも。"
 
-	para "サボってなんかない"
-	line "！"
+	para "サボってなんかない！"
 
 	para "このへやが"
 	line "相手宝"
@@ -233,7 +227,6 @@ SailorStanlyAfterBattleText:
 GentlemanEdwardSeenText:
 	text "しまった、大切な"
 	line "ものをなくした。"
-	cont "。"
 	done
 
 GentlemanEdwardBeatenText:
@@ -254,8 +247,7 @@ BurglarCoreySeenText:
 
 BurglarCoreyBeatenText:
 	text "ついてない！"
-	line "まけた。"
-	cont "！"
+	line "まけた！"
 	done
 
 BurglarCoreyAfterBattleText:

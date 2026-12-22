@@ -322,16 +322,14 @@ CooltrainerfJoyceAfterBattleText:
 	text "8人のジムリーダー"
 	line "を"
 	cont "たおして"
-	cont "自信があったんだが"
-	cont "。"
+	cont "自信があったんだが。"
 	para "次はもっと"
 	line "がんばらなきゃな。"
 	done
 
 CooltrainerfBeth1SeenText:
 	text "シルバーっていう"
-	line "トレーナーに負けた"
-	cont "。"
+	line "トレーナーに負けた。"
 	para "たしかに強い"
 	line "だけど……"
 	para "勝つためなら手段を"
@@ -354,8 +352,7 @@ CooltrainerfBethAfterText:
 
 PsychicRichardSeenText:
 	text "わあ バッジを"
-	line "たくさん持ってるね"
-	cont "！"
+	line "たくさん持ってるね！"
 	cont "感心したわ。"
 	para "でもバッジを集めた"
 	line "だけで満足"

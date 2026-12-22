@@ -556,8 +556,7 @@ Route36NationalParkGatePlayersMonLeftWithHelperText:
 Route36NationalParkGateOfficer1ChooseMonAndComeBackText:
 	text "参加するポケモンを"
 	line "選んでから"
-	cont "またおこしください"
-	cont "。"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1TakePartInFutureText:
@@ -572,8 +571,7 @@ Route36NationalParkGateOfficer1FirstMonCantBattleText:
 
 	para "別のポケモンを"
 	line "選んでから"
-	cont "またおこしください"
-	cont "。"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1MakeRoomText:
@@ -586,8 +584,7 @@ Route36NationalParkGateOfficer1MakeRoomText:
 	cont "もあずかれません。"
 
 	para "空きを作ってから"
-	line "またおこしください"
-	cont "。"
+	line "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1EggAsFirstMonText:
@@ -596,8 +593,7 @@ Route36NationalParkGateOfficer1EggAsFirstMonText:
 
 	para "別のポケモンを"
 	line "選んでから"
-	cont "またおこしください"
-	cont "。"
+	cont "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1WantToFinishText:
@@ -686,8 +682,7 @@ BugCatchingContestant4BStillCompetingText:
 	done
 
 BugCatchingContestant5BText:
-	text "ベニー:おめでとう"
-	line "！"
+	text "ベニー:おめでとう！"
 	cont "心から感心したよ！"
 	done
 
@@ -695,8 +690,7 @@ BugCatchingContestant5BStillCompetingText:
 	text "ベニー:昔ストライ"
 	line "ク"
 	cont "をつかまえたけど"
-	cont "優勝できなかったよ"
-	cont "。"
+	cont "優勝できなかったよ。"
 	done
 
 BugCatchingContestant6BText:
@@ -710,13 +704,11 @@ BugCatchingContestant6BStillCompetingText:
 	text "バリー:レベルが高"
 	line "い"
 	cont "むしポケモンの方が"
-	cont "勝ちやすいみたいだ"
-	cont "。"
+	cont "勝ちやすいみたいだ。"
 
 	para "でもしんさはほかに"
 	line "も"
-	cont "見るところがあるね"
-	cont "。"
+	cont "見るところがあるね。"
 	done
 
 BugCatchingContestant7BText:
@@ -725,14 +717,12 @@ BugCatchingContestant7BText:
 	cont "すごいわね！"
 
 	para "いっしょにむし"
-	line "ポケモンを探さない"
-	cont "？"
+	line "ポケモンを探さない？"
 	done
 
 BugCatchingContestant7BStillCompetingText:
 	text "シンディ:わたし"
-	line "むしポケモン大好き"
-	cont "！"
+	line "むしポケモン大好き！"
 	done
 
 BugCatchingContestant8BText:
@@ -772,8 +762,7 @@ BugCatchingContestant10BStillCompetingText:
 	text "キップ:研究したけ"
 	line "ど"
 	cont "それだけでは"
-	cont "勝てないみたいだね"
-	cont "。"
+	cont "勝てないみたいだね。"
 	done
 
 UnusedSilphScope2Text: ; unreferenced
@@ -798,8 +787,7 @@ UnusedBugCatchingContestExplanationText:
 
 	para "参加すれば賞品も"
 	line "あり最後の1ひきも"
-	cont "お持ち帰りできます"
-	cont "。"
+	cont "お持ち帰りできます。"
 	done
 
 Route36NationalParkGateOfficer1WellHoldPrizeText:
@@ -807,12 +795,10 @@ Route36NationalParkGateOfficer1WellHoldPrizeText:
 	line "いっぱいですね。"
 
 	para "賞品は今日じゅうに"
-	line "お受け取りください"
-	cont "。"
+	line "お受け取りください。"
 
 	para "空きを作ってから"
-	line "またおこしください"
-	cont "。"
+	line "またおこしください。"
 	done
 
 Route36NationalParkGateOfficer1HeresThePrizeText:

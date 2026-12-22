@@ -222,8 +222,7 @@ RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
 	text "アンノーンを全部"
 	line "つかまえたのか？"
 
-	para "すごいいぎょうだぞ"
-	line "！"
+	para "すごいいぎょうだぞ！"
 
 	para "このプリンターで"
 	line "アンノーンを印刷"
@@ -252,8 +251,7 @@ RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
 	text "いせきにポケモンが"
 	line "現れたって？"
 
-	para "おどろくべき発見だ"
-	line "！"
+	para "おどろくべき発見だ！"
 
 	para "さっそく調査して"
 	line "みなくては。"
@@ -311,8 +309,7 @@ RuinsOfAlphResearchCenterUnusedText2: ; unreferenced
 
 	para "あのなぞの模様は"
 	line "ポケモンセンターが"
-	cont "建ったころに現れた"
-	cont "。"
+	cont "建ったころに現れた。"
 
 	para "つまり電波が関係"
 	line "しているはずだ……"
@@ -341,8 +338,7 @@ RuinsOfAlphResearchCenterComputerText_GotAllUnown:
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "まだ使えないようだ"
-	line "。"
+	text "まだ使えないようだ。"
 	cont "……"
 	done
 

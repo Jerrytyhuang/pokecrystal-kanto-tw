@@ -121,8 +121,7 @@ ViridianCityCoffeeGrampsQuestionText:
 	para "目がさえてるぞ！"
 
 	para "話し相手が欲しい"
-	line "お前でがまんしよう"
-	cont "！"
+	line "お前でがまんしよう！"
 
 	para "こう見えてわしは"
 	line "昔ポケモンつかまえ"
@@ -148,14 +147,12 @@ ViridianCityCoffeeGrampsDoubtedText:
 
 ViridianCityGrampsNearGymText:
 	text "このジムは最近"
-	line "リーダーが決まった"
-	cont "。"
+	line "リーダーが決まった。"
 
 	para "マサラの若者が"
 	line "リーダーになったが"
 
-	para "よく留守にしてるよ"
-	line "。"
+	para "よく留守にしてるよ。"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
@@ -172,8 +169,7 @@ ViridianCityDreamEaterFisherText:
 	line "ねてたみたいだ。"
 
 	para "…スリープにゆめを"
-	line "食われるゆめを見た"
-	cont "。"
+	line "食われるゆめを見た。"
 	cont "みょうだなあ。"
 
 	para "おや？"

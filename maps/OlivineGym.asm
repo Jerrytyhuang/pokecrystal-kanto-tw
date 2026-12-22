@@ -113,15 +113,13 @@ Jasmine_SteelTypeIntro:
 	line "新しいタイプです"
 
 	para "……あの……"
-	line "はじめていいですか"
-	cont "？"
+	line "はじめていいですか？"
 	done
 
 Jasmine_BetterTrainer:
 	text "……つよさも"
 	line "やさしさも"
-	cont "あなたのほうがうえ"
-	cont "。"
+	cont "あなたのほうがうえ。"
 
 	para "リーグのきまりなの"
 	line "で"

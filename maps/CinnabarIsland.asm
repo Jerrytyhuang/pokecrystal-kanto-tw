@@ -56,8 +56,7 @@ CinnabarIslandBlueText:
 	cont "じゃまされたがな…"
 	cont "…"
 
-	para "それで なんの用だ"
-	line "？"
+	para "それで なんの用だ？"
 	cont "戦いたいのか？"
 
 	para "……認めたくないが"
@@ -91,19 +90,16 @@ CinnabarIslandBlueText:
 	line "戦いたくもなる。"
 
 	para "勝負したいなら"
-	line "トキワのジムに来い"
-	cont "。"
+	line "トキワのジムに来い。"
 
-	para "そのとき相手するぜ"
-	line "。"
+	para "そのとき相手するぜ。"
 	done
 
 CinnabarIslandGymSignText:
 	text "はり紙がある……"
 
 	para "グレンジムは"
-	line "フタゴ島へ移転した"
-	cont "。"
+	line "フタゴ島へ移転した。"
 
 	para "カツラより"
 	done

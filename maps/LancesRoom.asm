@@ -223,8 +223,7 @@ LanceBattleIntroText:
 	cont "どちらが強いか"
 
 	para "勝負で"
-	line "きめようではないか"
-	cont "。"
+	line "きめようではないか。"
 	cont "さい今日トレーナー"
 
 	para "そしてポケモンリー"
@@ -245,8 +244,7 @@ LanceBattleWinText:
 	cont "まけてくやしいとは"
 
 	para "おもわない。"
-	line "むしろ、うれしいぞ"
-	cont "。"
+	line "むしろ、うれしいぞ。"
 	cont "新しい王者の"
 	done
 

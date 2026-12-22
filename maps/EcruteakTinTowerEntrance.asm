@@ -152,8 +152,7 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 EcruteakTinTowerEntranceSageText:
 	text "エンジュバッジを"
 	line "持たない者は"
-	cont "スズのとうに入れぬ"
-	cont "。"
+	cont "スズのとうに入れぬ。"
 
 	para "すまないが"
 	line "引き取ってくれ。"
@@ -162,8 +161,7 @@ EcruteakTinTowerEntranceSageText:
 EcruteakTinTowerEntranceSageText_GotFogBadge:
 	text "エンジュバッジを"
 	line "持たない者は"
-	cont "スズのとうに入れぬ"
-	cont "。"
+	cont "スズのとうに入れぬ。"
 
 	para "あっ！"
 
@@ -176,8 +174,7 @@ EcruteakTinTowerEntranceSageText_NoClearBell:
 	line "起きたのだ。"
 
 	para "申し訳ないが今は"
-	line "通すことができない"
-	cont "。"
+	line "通すことができない。"
 	cont "もどってくれ。"
 
 	para "……心をしずめるも"
@@ -195,8 +192,7 @@ EcruteakTinTowerEntranceSageText_HearsClearBell:
 	line "起きたのだ。"
 
 	para "申し訳ないが今は"
-	line "通すことができない"
-	cont "。"
+	line "通すことができない。"
 	cont "もどってくれ。"
 
 	para "…………"
@@ -253,8 +249,7 @@ EcruteakTinTowerEntranceWanderingSageText:
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "スズのとうがゆれた"
-	line "！"
+	text "スズのとうがゆれた！"
 
 	para "あのポケモンが"
 	line "もどってきたのだ！"
@@ -271,8 +266,7 @@ EcruteakTinTowerEntranceGrampsText:
 	cont "り"
 	cont "二度と"
 
-	para "もどらなかったのだ"
-	line "。"
+	para "もどらなかったのだ。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:

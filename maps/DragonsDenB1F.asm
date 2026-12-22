@@ -243,22 +243,19 @@ ClairText_NoRoom:
 	done
 
 ClairText_WhatsTheMatterDragonDen:
-	text "イブキ:どうしたの"
-	line "？"
+	text "イブキ:どうしたの？"
 	cont "ポケモンリーグには"
 	cont "いかないの？"
 
 	para "いきかたしってる？"
 
-	para "まずワカバタウンへ"
-	line "。"
+	para "まずワカバタウンへ。"
 
 	para "ひがしへなみのりす"
 	line "れば"
 	cont "ポケモンリーグよ。"
 
-	para "けわしいみちのりよ"
-	line "。"
+	para "けわしいみちのりよ。"
 
 	para "ポケモンリーグでは"
 	line "まけちゃだめよ！"
@@ -329,8 +326,7 @@ CooltrainermDarinAfterBattleText:
 	done
 
 CooltrainerfCaraSeenText:
-	text "くるべきではないぞ"
-	line "！"
+	text "くるべきではないぞ！"
 	done
 
 CooltrainerfCaraBeatenText:
@@ -341,8 +337,7 @@ CooltrainerfCaraAfterBattleText:
 	text "もうすぐちょうろう"
 	line "から"
 	cont "ドラゴンポケモンの"
-	cont "きょかをもらうんだ"
-	cont "。"
+	cont "きょかをもらうんだ。"
 
 	para "そしたらぼくも"
 	line "立派なトレーナーと"
@@ -380,8 +375,7 @@ TwinsLeaandpia2AfterBattleText:
 	done
 
 Text_FoundDragonFang:
-	text "<PLAYER>は見つけた"
-	line "！"
+	text "<PLAYER>は見つけた！"
 	cont "@"
 	text_ram wStringBuffer3
 	text "！"

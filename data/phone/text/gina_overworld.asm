@@ -60,5 +60,5 @@ GinaPackFullText:
 	cont "だね。"
 
 	para "あずかって"
-	line "おくね。。"
+	line "おくね。"
 	done

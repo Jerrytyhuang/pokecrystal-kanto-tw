@@ -279,8 +279,7 @@ CamperIvanSeenText:
 	line "座"
 	cont "を聞いてるんだ。"
 
-	para "強くなった気分だぜ"
-	line "。"
+	para "強くなった気分だぜ。"
 	done
 
 CamperIvanBeatenText:
@@ -314,20 +313,17 @@ CamperElliotAfterBattleText:
 
 PicnickerBrookeSeenText:
 	text "かれ氏弱すぎて"
-	line "たよりにならないの"
-	cont "。"
+	line "たよりにならないの。"
 	done
 
 PicnickerBrookeBeatenText:
-	text "わあ！あなた強いね"
-	line "！"
+	text "わあ！あなた強いね！"
 	done
 
 PicnickerBrookeAfterBattleText:
 	text "かれ氏よりポケモン"
 	line "の"
-	cont "方がたよりになるわ"
-	cont "。"
+	cont "方がたよりになるわ。"
 	done
 
 PicnickerKimSeenText:
@@ -359,8 +355,7 @@ BirdKeeperBryanBeatenText:
 
 BirdKeeperBryanAfterBattleText:
 	text "すぐににげ出す"
-	line "ポケモンもいるんだ"
-	cont "。"
+	line "ポケモンもいるんだ。"
 
 	para "ガンテツさんの"
 	line "スピードボールを使"
@@ -399,14 +394,12 @@ JugglerIrwinAfterBattleText:
 BugCatcherArnieSeenText:
 	text "むしポケモンがいれ"
 	line "ば"
-	cont "どこへだって行くぜ"
-	cont "！"
+	cont "どこへだって行くぜ！"
 	cont "おっす！"
 	done
 
 BugCatcherArnieBeatenText:
-	text "あれ？なんで負けた"
-	line "？"
+	text "あれ？なんで負けた？"
 	done
 
 BugCatcherArnieAfterBattleText:
@@ -438,8 +431,7 @@ FirebreatherWaltBeatenText:
 FirebreatherWaltAfterBattleText:
 	text "ラジオのマーチは"
 	line "野生ポケモンを"
-	cont "引き寄せるんだって"
-	cont "。"
+	cont "引き寄せるんだって。"
 	done
 
 OfficerDirkSeenText:

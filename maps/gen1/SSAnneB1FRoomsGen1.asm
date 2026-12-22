@@ -109,7 +109,6 @@ TrainerSSAnneB1FG1SailorCAfterText:
 TrainerSSAnneB1FG1SailorDSeenText:
 	text "元気な こぞうは"
 	line "すきだぜ！"
-	cont "！"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:

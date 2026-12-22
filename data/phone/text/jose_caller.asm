@@ -32,7 +32,6 @@ JoseLostAMonText:
 	para "つかまえるはずが"
 	line "思ったより速くにげ"
 	cont "られちゃったよ。"
-	cont "。"
 	done
 
 JoseBattleRematchText:

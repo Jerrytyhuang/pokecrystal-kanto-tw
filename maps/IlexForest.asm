@@ -783,8 +783,7 @@ Text_Kwaaaa:
 	done
 
 Text_CharcoalMasterIntro:
-	text "あ！うちのカモネギ"
-	line "！"
+	text "あ！うちのカモネギ！"
 	para "きみが見つけて"
 	line "くれたのかい？"
 	cont "助かったよ！"
@@ -819,8 +818,7 @@ Text_HeadbuttIntro:
 	para "ずつきで木を"
 	line "ゆらしてるんだ。"
 	para "面白いぞ。"
-	line "きみもやってみろよ"
-	cont "！"
+	line "きみもやってみろよ！"
 	done
 
 Text_HeadbuttOutro:
@@ -870,8 +868,7 @@ Text_InsertGSBall:
 	done
 
 Text_KurtCaughtCelebi:
-	text "ふう、すごかったな"
-	line "！"
+	text "ふう、すごかったな！"
 	para "<PLAYER>、"
 	line "ありがとうよ！"
 	para "ほこらの伝説は"
@@ -886,8 +883,7 @@ Text_KurtCaughtCelebi:
 
 BugCatcherWayneSeenText:
 	text "そっと近づくなよ！"
-	line "おどろくじゃないか"
-	cont "！"
+	line "おどろくじゃないか！"
 	para "ポケモンが"
 	line "にげちまったぞ！"
 	done

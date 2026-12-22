@@ -44,7 +44,6 @@ GinaGreetDayText:
 	text_ram wStringBuffer3
 	text "。"
 	line "いま いいかな？"
-	cont "？"
 	done
 
 GinaGreetNiteText:

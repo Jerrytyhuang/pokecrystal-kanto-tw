@@ -59,7 +59,6 @@ DerekGenericText:
 	text_ram wStringBuffer4
 	text_start
 	para "が わらったんだ！"
-	line "！"
 
 	para "気持ちが"
 	line "つうじてるからに"

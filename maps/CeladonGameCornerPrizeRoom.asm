@@ -250,8 +250,7 @@ CeladonPrizeRoom_ConfirmPurchaseText:
 	done
 
 CeladonPrizeRoom_HereYouGoText:
-	text "どうぞお受け取りを"
-	line "！"
+	text "どうぞお受け取りを！"
 	done
 
 CeladonPrizeRoom_NotEnoughCoinsText:
@@ -266,8 +265,7 @@ CeladonPrizeRoom_NotEnoughRoomText:
 
 CeladonPrizeRoom_ComeAgainText:
 	text "コインを集めて"
-	line "また来てくださいね"
-	cont "！"
+	line "また来てくださいね！"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:

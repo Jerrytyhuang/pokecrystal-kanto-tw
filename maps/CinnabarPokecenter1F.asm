@@ -28,8 +28,7 @@ CinnabarPokecenter1FCooltrainerFText:
 
 CinnabarPokecenter1FFisherText:
 	text "火山がふんかして"
-	line "もう1年たつんだね"
-	cont "。"
+	line "もう1年たつんだね。"
 	done
 
 CinnabarPokecenter1F_MapEvents:

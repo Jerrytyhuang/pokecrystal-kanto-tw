@@ -566,8 +566,7 @@ RocketBaseBossFThrashText:
 	line "うろつかれては"
 
 	para "ロケット団の"
-	line "プライドにか変わる"
-	cont "。"
+	line "プライドにか変わる。"
 
 	para "どんなにつよくても"
 	line "二人相手では"
@@ -597,8 +596,7 @@ RocketBaseBossDontMeddleText:
 
 	para "ロケット団にてむか"
 	line "う"
-	cont "こわさをみせてやる"
-	cont "！"
+	cont "こわさをみせてやる！"
 	done
 
 RocketBaseBossWinText:
@@ -697,14 +695,12 @@ RocketBaseLanceElectrodeDoneText:
 	cont "とまったな。"
 
 	para "いかりのみずうみも"
-	line "もとにもどるはずだ"
-	cont "。"
+	line "もとにもどるはずだ。"
 
 	para "きみはえいゆうだ！"
 	line "すべてのポケモンか"
 	cont "ら"
-	cont "れいをいわせてくれ"
-	cont "。"
+	cont "れいをいわせてくれ。"
 
 	para "そうだ、これを"
 	line "もっていってくれ。"
@@ -723,8 +719,7 @@ RocketBaseLanceWhirlpoolText:
 	line "おぼえさせれば"
 	cont "うずもわたれるぞ。"
 
-	para "ただしおぼえておけ"
-	line "。"
+	para "ただしおぼえておけ。"
 
 	para "チョウジジムのバッ"
 	line "ジが"
@@ -752,8 +747,7 @@ RocketBaseLanceMonMasterText:
 
 	para "ゆめをおわないな。"
 
-	para "またあうひをまつぞ"
-	line "。"
+	para "またあうひをまつぞ。"
 	done
 
 LanceHealsText1:
@@ -776,14 +770,12 @@ LanceHealsText2:
 	done
 
 GruntM17SeenText:
-	text "とびらがあかないか"
-	line "？"
+	text "とびらがあかないか？"
 
 	para "とうぜんだ。"
 	line "ロケット団しかしら"
 	cont "ない"
-	cont "パスワードが必要だ"
-	cont "。"
+	cont "パスワードが必要だ。"
 	done
 
 GruntM17BeatenText:
@@ -793,8 +785,7 @@ GruntM17BeatenText:
 GruntM17AfterBattleText:
 	text "ふん、したっぱだし"
 
-	para "パスワードはしらん"
-	line "。"
+	para "パスワードはしらん。"
 	cont "ざんねんだったな。"
 	done
 
@@ -813,8 +804,7 @@ GruntM18BeatenText:
 
 GruntM18AfterBattleText:
 	text "まえのにんむでも"
-	line "ガキにやられたんだ"
-	cont "。"
+	line "ガキにやられたんだ。"
 
 	para "ポケモンをつかまえ"
 	line "て"
@@ -849,8 +839,7 @@ RocketBaseDoorNoPasswordText:
 	text "とびらはしまってい"
 	line "る…"
 
-	para "パスワードが必要だ"
-	line "。"
+	para "パスワードが必要だ。"
 	done
 
 RocketBaseDoorKnowPasswordText:
@@ -867,8 +856,7 @@ RocketBaseDoorKnowPasswordText:
 RocketBaseB2FTransmitterText:
 	text "これがへんなでんぱ"
 	line "を"
-	cont "だしているきかいだ"
-	cont "。"
+	cont "だしているきかいだ。"
 
 	para "全力でうごいてる！"
 	done

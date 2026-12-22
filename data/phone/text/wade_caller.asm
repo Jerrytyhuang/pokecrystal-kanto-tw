@@ -34,7 +34,7 @@ WadeLostAMonText:
 	text_ram wStringBuffer4
 	text_start
 	cont "に にげられた"
-	cont "んだ。。"
+	cont "んだ。"
 
 	para "よくいる"
 	line "ポケモン…でも"

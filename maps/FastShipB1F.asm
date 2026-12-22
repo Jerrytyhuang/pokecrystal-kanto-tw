@@ -229,8 +229,7 @@ FastShipB1FOnDutySailorText:
 	cont "だ"
 
 	para "さがしにいきたいが"
-	line "みはりちゅうなんだ"
-	cont "。"
+	line "みはりちゅうなんだ。"
 	done
 
 FastShipB1FOnDutySailorRefusedText:
@@ -260,8 +259,7 @@ FastShipB1FOnDutySailorDirectionsText:
 	line "う"
 
 	para "おくのかいだんから"
-	line "せんちょうしつだぞ"
-	cont "。"
+	line "せんちょうしつだぞ。"
 	done
 
 SailorJeffSeenText:
@@ -333,8 +331,7 @@ FisherJonahSeenText:
 	text "うみのうえなのに"
 	line "つりができない！"
 
-	para "つまらん！勝負だ"
-	line "！"
+	para "つまらん！勝負だ！"
 	done
 
 FisherJonahBeatenText:
@@ -416,8 +413,7 @@ SchoolboyNateBeatenText:
 SchoolboyNateAfterBattleText:
 	text "ラジオを聞くとへん"
 	line "な"
-	cont "でんぱがきこえるぞ"
-	cont "。"
+	cont "でんぱがきこえるぞ。"
 	cont "アルフのいせきに"
 	done
 

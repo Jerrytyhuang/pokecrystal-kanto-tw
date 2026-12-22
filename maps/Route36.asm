@@ -434,15 +434,13 @@ SudowoodoAttackedText:
 	done
 
 FloriaText1:
-	text "おそいかかってきた"
-	line "！"
+	text "おそいかかってきた！"
 	para "はなやのミキよ！"
 	para "きいて、きいて！"
 	line "うごく木にみずを"
 	cont "かけたら、"
 	cont "とびはねたの"
-	para "きっとポケモンだわ"
-	line "。"
+	para "きっとポケモンだわ。"
 	cont "みずをかけたら"
 	para "おどろいてしょうた"
 	line "いを"
@@ -480,8 +478,7 @@ RockSmashGuyText1:
 RockSmashGuyText2:
 	text "かたづけたのか？"
 	line "すごいな！"
-	para "これ、きみにやるよ"
-	line "。"
+	para "これ、きみにやるよ。"
 	cont "これ、やるよ。"
 	done
 
@@ -491,12 +488,10 @@ Text_ReceivedTM08: ; unreferenced
 	done
 
 RockSmashGuyText3:
-	text "それはいわくだきだ"
-	line "。"
+	text "それはいわくだきだ。"
 	para "よくねらえば"
 	line "いちげきでいわを"
-	cont "くだくことができる"
-	cont "。"
+	cont "くだくことができる。"
 	para "いわがじゃましてい"
 	line "たら"
 	cont "どんどんくだいて"
@@ -520,8 +515,7 @@ Route36LassText:
 	cont "コガネシティに"
 	cont "いけないんだよね。"
 	para "かいものに"
-	line "いけないじゃないか"
-	cont "。"
+	line "いけないじゃないか。"
 	para "なんとかならないか"
 	line "な。"
 	done
@@ -569,15 +563,13 @@ SchoolboyAlanBooksText:
 	done
 
 MeetArthurText:
-	text "モクオ「きみはだれ"
-	line "？"
+	text "モクオ「きみはだれ？"
 	para "ボクはもく曜日の"
 	line "モクオだよ。"
 	done
 
 ArthurGivesGiftText:
-	text "はい、これあげるよ"
-	line "。"
+	text "はい、これあげるよ。"
 	done
 
 ArthurGaveGiftText:

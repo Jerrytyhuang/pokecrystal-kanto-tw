@@ -346,14 +346,12 @@ NationalParkTeacher1Text_GotQuickClaw:
 NationalParkYoungster1Text:
 	text "ずかんからプリント"
 	line "した"
-	cont "シールで遊んでるの"
-	cont "。"
+	cont "シールで遊んでるの。"
 	done
 
 NationalParkYoungster2Text:
 	text "勝ったら相手の"
-	line "シールがもらえるよ"
-	cont "。"
+	line "シールがもらえるよ。"
 	done
 
 NationalParkTeacher2Text:
@@ -367,14 +365,12 @@ NationalParkTeacher2Text:
 	done
 
 NationalParkPersianText:
-	text "ペルシアン:シャア"
-	line "！"
+	text "ペルシアン:シャア！"
 	done
 
 NationalParkGameboyKidText:
 	text "ポケモンずかんを"
-	line "プリントしてるとこ"
-	cont "。"
+	line "プリントしてるとこ。"
 
 	para "メールやボックスも"
 	line "プリントできるよ。"
@@ -382,8 +378,7 @@ NationalParkGameboyKidText:
 
 SchoolboyJack1SeenText:
 	text "ポケモンの世界は"
-	line "とってもおくぶかい"
-	cont "。"
+	line "とってもおくぶかい。"
 
 	para "まだわからないこと"
 	line "も"
@@ -405,8 +400,7 @@ SchoolboyJackTradeMonText:
 
 	para "わざマシンはぜんぶ"
 	line "で"
-	cont "{d:NUM_TMS}種ある"
-	cont "。"
+	cont "{d:NUM_TMS}種ある。"
 
 	para "交換したポケモン"
 	line "は"
@@ -462,8 +456,7 @@ PokefanFBeverlyMarillFriendText:
 	text "友達がマリルを"
 	line "飼ってるの！"
 
-	para "すごくかわいいのよ"
-	line "。"
+	para "すごくかわいいのよ。"
 
 	para "ああ わたしも"
 	line "マリルほしいな……"
@@ -505,8 +498,7 @@ NationalParkTrainerTipsText:
 	text "おとくなけいじ板"
 
 	para "メールを開いて"
-	line "スタートでプリント"
-	cont "。"
+	line "スタートでプリント。"
 	done
 
 NationalPark_MapEvents:

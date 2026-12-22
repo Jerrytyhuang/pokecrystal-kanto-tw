@@ -25,8 +25,7 @@ CeladonMansion2FComputerText:
 	line "ぜひ来てほしい。"
 
 	para "すっかり様子が"
-	line "変わっておどろくぞ"
-	cont "。"
+	line "変わっておどろくぞ。"
 
 	para "ジョウトにはいない"
 	line "ポケモンにも"

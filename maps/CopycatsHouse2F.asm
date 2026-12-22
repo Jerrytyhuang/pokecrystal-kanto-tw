@@ -203,16 +203,14 @@ CopycatText_Male_1:
 	line "ポケモン好きかい？"
 
 	para "<PLAYER>:いや、"
-	line "ぼくが聞いたんだよ"
-	cont "。"
+	line "ぼくが聞いたんだよ。"
 
 	para "<PLAYER>:えっ？"
 	line "変な人だなあ！"
 	done
 
 CopycatText_QuickMimicking:
-	text "モノマネむすめ:ん"
-	line "？"
+	text "モノマネむすめ:ん？"
 	cont "真似をやめろって？"
 
 	para "でもこれが一番の"
@@ -287,8 +285,7 @@ CopycatText_Male_3:
 
 	para "<PLAYER>:真似まで"
 	line "するなんて"
-	cont "そんなに楽しいかい"
-	cont "？"
+	cont "そんなに楽しいかい？"
 	done
 
 CopycatText_ItsAScream:
@@ -299,12 +296,10 @@ CopycatText_ItsAScream:
 
 CopycatText_Female_1:
 	text "<PLAYER>:やあ！"
-	line "ポケモン好きでしょ"
-	cont "。"
+	line "ポケモン好きでしょ。"
 
 	para "<PLAYER>:いや、"
-	line "ぼくが聞いたんだよ"
-	cont "。"
+	line "ぼくが聞いたんだよ。"
 
 	para "<PLAYER>:えっ？"
 	line "変な人だなあ！"
@@ -337,13 +332,11 @@ CopycatText_Female_3:
 
 	para "<PLAYER>:言葉や"
 	line "動きを真似するの"
-	cont "そんなに面白いかい"
-	cont "？"
+	cont "そんなに面白いかい？"
 	done
 
 CopycatsDodrioText1:
-	text "ドードリオ:ドード"
-	line "！"
+	text "ドードリオ:ドード！"
 	done
 
 CopycatsDodrioText2:
@@ -354,8 +347,7 @@ CopycatsDodrioText2:
 	done
 
 CopycatsHouse2FDollText:
-	text "めずらしいポケモン"
-	line "！"
+	text "めずらしいポケモン！"
 	cont "……あれ？"
 
 	para "ただの人形か…"

@@ -12,8 +12,7 @@ CeruleanGymBadgeSpeechHousePokefanMScript:
 CeruleanGymBadgeSpeechHousePokefanMText:
 	text "カントーのジムバッ"
 	line "ジ"
-	cont "を集めているのかい"
-	cont "？"
+	cont "を集めているのかい？"
 	done
 
 CeruleanGymBadgeSpeechHouse_MapEvents:

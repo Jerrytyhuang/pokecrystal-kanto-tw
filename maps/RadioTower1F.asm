@@ -224,8 +224,7 @@ RadioTower1FReceptionistNoToursText:
 RadioTower1FLuckyNumberManAskToPlayText:
 	text "こんにちは"
 	line "ラッキー"
-	cont "ナンバーショーです"
-	cont "！"
+	cont "ナンバーショーです！"
 	para "ポケモンのアイディ"
 	line "ー番号を"
 	cont "確認しますか？"
@@ -265,17 +264,13 @@ RadioTower1FLuckyNumberManPerfectMatchText:
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "おっ 下3ケタいっち"
-	line "！"
-	cont "！"
+	text "おっ 下3ケタいっち！"
 	para "2等のがくしゅう"
 	line "そうちをどうぞ！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "あっ 下2ケタいっち"
-	line "！"
-	cont "！"
+	text "あっ 下2ケタいっち！"
 	para "3等のポイントアッ"
 	line "プ"
 	cont "をどうぞ！"
@@ -292,8 +287,7 @@ RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
 	text "バッグがいっぱいで"
 	line "受け取れませんよ。"
 	para "空きを作ってから"
-	line "また来てくださいね"
-	cont "。"
+	line "また来てくださいね。"
 	done
 
 RadioTower1FRadioCardWomanOfferQuizText:
@@ -304,10 +298,8 @@ RadioTower1FRadioCardWomanOfferQuizText:
 	cont "い！"
 	para "ポケギアにさせば"
 	line "いつでもどこでも"
-	cont "ラジオがきけますよ"
-	cont "！"
-	para "ちょうせんしますか"
-	line "？"
+	cont "ラジオがきけますよ！"
+	para "ちょうせんしますか？"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
@@ -350,8 +342,7 @@ RadioTower1FRadioCardWomanQuestion5Text:
 
 RadioTower1FRadioCardWomanYouWinText:
 	text "ピンポーン！"
-	line "全問正解"
-	cont "！"
+	line "全問正解！"
 	para "賞品のラジオカード"
 	line "を"
 	cont "どうぞ！"
@@ -360,8 +351,7 @@ RadioTower1FRadioCardWomanYouWinText:
 RadioTower1FPokegearIsARadioText:
 	text "<PLAYER>のポケギア"
 	line "がラジオとして"
-	cont "使えるようになった"
-	cont "！"
+	cont "使えるようになった！"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:
@@ -371,18 +361,14 @@ RadioTower1FRadioCardWomanTuneInText:
 	done
 
 RadioTower1FRadioCardWomanWrongAnswerText:
-	text "あーっ 残念はずれ"
-	line "！"
+	text "あーっ 残念はずれ！"
 	cont "またちょうせんして"
-	cont "ね。"
-	cont "！"
+	cont "ね！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
 	text "そうですか。気が"
-	line "向いたらまたどうぞ"
-	cont "。"
-	cont "。"
+	line "向いたらまたどうぞ。"
 	done
 
 RadioTower1FLassText:
@@ -394,8 +380,7 @@ RadioTower1FLassText:
 
 RadioTower1FYoungsterText:
 	text "ポケモン講座の"
-	line "クルミちゃん大好き"
-	cont "！"
+	line "クルミちゃん大好き！"
 	para "まだ声しかきいたこ"
 	line "と"
 	cont "ないんだけどね。"
@@ -406,8 +391,7 @@ GruntM3SeenText:
 	line "乗っ取ったぜ！"
 	para "ロケット団の本当の"
 	line "おそろしさを教えて"
-	cont "やる"
-	cont "！"
+	cont "やる！"
 	para "おれたちの強さを"
 	line "思い知らせてやる！"
 	done
@@ -418,8 +402,7 @@ GruntM3BeatenText:
 	done
 
 GruntM3AfterBattleText:
-	text "計画がじゃまされる"
-	line "。"
+	text "計画がじゃまされる。"
 	cont "ほかのやつらに"
 	cont "知らせないと……"
 	done
@@ -433,8 +416,7 @@ RadioTower1FDirectoryText:
 	done
 
 RadioTower1FLuckyChannelSignText:
-	text "ラッキーチャンネル"
-	line "！"
+	text "ラッキーチャンネル！"
 	para "アイディー番号で賞"
 	line "品を"
 	cont "当てよう！"

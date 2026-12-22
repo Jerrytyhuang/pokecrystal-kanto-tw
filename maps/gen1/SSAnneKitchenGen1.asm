@@ -60,8 +60,7 @@ SSAnneKitchenG1Cook3ScriptText:
 SSAnneKitchenG1Cook4ScriptText:
 	text "フンフンーフンフ"
 	line "ンー"
-	para "毎日イモの皮むきさ"
-	line "！"
+	para "毎日イモの皮むきさ！"
 	cont "フンフン……"
 	done
 

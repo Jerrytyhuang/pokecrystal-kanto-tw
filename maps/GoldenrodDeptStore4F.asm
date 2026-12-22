@@ -44,7 +44,6 @@ GoldenrodDeptStore4FCooltrainerMText:
 	para "タウリンをのませて"
 	line "こうげきをきたえる"
 	cont "ぜ！"
-	cont "。"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
@@ -62,8 +61,7 @@ GoldenrodDeptStore4FGameboyKidText:
 	cont "ゴースト、"
 	cont "ゴローン。"
 	cont "それくらいはしって"
-	cont "るぜ"
-	cont "。"
+	cont "るぜ。"
 	para "ほかにもいるらしい"
 	line "ぞ。"
 	done

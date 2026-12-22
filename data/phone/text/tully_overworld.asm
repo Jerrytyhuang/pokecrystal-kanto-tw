@@ -33,8 +33,7 @@ TullyNumberDeclinedText:
 	done
 
 TullyPhoneFullText:
-	text "電話ちょうが"
-	line "。"
+	text "電話ちょうが。"
 
 	para "いっぱい"
 	line "だね。あけて"
@@ -47,7 +46,6 @@ TullyRematchText:
 	cont "じゃない んだぜ。"
 
 	para "おどろく なよ！"
-	line "！"
 	done
 
 TullyGiftText:
@@ -62,5 +60,5 @@ TullyPackFullText:
 	line "いっぱいか？"
 
 	para "あとで"
-	line "とりにきてな。。"
+	line "とりにきてな。"
 	done

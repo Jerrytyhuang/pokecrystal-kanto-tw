@@ -44,7 +44,6 @@ CeladonDeptStore2FPokefanMText:
 
 	para "ここは便利な道具が"
 	line "たくさんあるね。"
-	cont "。"
 	done
 
 CeladonDeptStore2FYoungsterText:

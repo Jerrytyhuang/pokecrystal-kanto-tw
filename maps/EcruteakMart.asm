@@ -22,12 +22,10 @@ EcruteakMartGrannyScript:
 
 EcruteakMartSuperNerdText:
 	text "おれのイーブイは"
-	line "エーフィに進化した"
-	cont "。"
+	line "エーフィに進化した。"
 
 	para "でも友達のは"
-	line "ブラッキーになった"
-	cont "。"
+	line "ブラッキーになった。"
 
 	para "同じように育てた"
 	line "はずなのになあ……"

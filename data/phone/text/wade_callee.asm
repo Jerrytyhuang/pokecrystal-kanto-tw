@@ -37,8 +37,7 @@ WadeGreetText:
 	done
 
 WadeGreetDayText:
-	text "<PLAY_G>こんにちは"
-	line "！"
+	text "<PLAY_G>こんにちは！"
 
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3
@@ -60,8 +59,7 @@ WadeGenericText:
 	line "元気にしてる？"
 
 	para "ぼくのポケモンは"
-	line "元気すぎてこまるよ"
-	cont "。"
+	line "元気すぎてこまるよ。"
 
 	para "なかでも@"
 	text_ram wStringBuffer4

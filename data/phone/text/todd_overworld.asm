@@ -39,7 +39,7 @@ ToddNumberDeclinedText:
 
 ToddPhoneFullText:
 	text "電話ちょうがいっぱ"
-	line "い みたいだね。。"
+	line "い みたいだね。"
 	done
 
 ToddRematchText:

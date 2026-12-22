@@ -43,8 +43,7 @@ CelebrityHouseBookshelf:
 
 CelebrityText1:
 	text "あらあら、"
-	line "みつかっちゃったわ"
-	cont "。"
+	line "みつかっちゃったわ。"
 
 	para "あたしのことはだれ"
 	line "にも"

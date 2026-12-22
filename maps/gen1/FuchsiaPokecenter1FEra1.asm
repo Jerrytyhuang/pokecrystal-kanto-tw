@@ -29,8 +29,7 @@ FuchsiaPokecenterG1RockerScriptText:
 
 FuchsiaPokecenterG1CooltrainerFScriptText:
 	text "トキワシティの西に"
-	line "細い道があるでしょ"
-	cont "？"
+	line "細い道があるでしょ？"
 	para "その道のおくにある"
 	line "のがすべてのトレー"
 	cont "ナーを束ねる組織"

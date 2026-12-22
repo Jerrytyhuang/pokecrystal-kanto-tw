@@ -238,12 +238,10 @@ Route25MistyLeavesMovement:
 Route25MistyDateText:
 	text "カスミ:あっ！"
 	line "なんで"
-	cont "じゃましにくるのよ"
-	cont "！"
+	cont "じゃましにくるのよ！"
 
 	para "こういう人のこと"
-	line "何ていうか知ってる"
-	cont "？"
+	line "何ていうか知ってる？"
 
 	para "じゃまもの！そう"
 	line "あんたよ！"
@@ -264,11 +262,9 @@ Route25MistyDateText:
 
 SchoolboyDudleySeenText:
 	text "6人のトレーナーに"
-	line "勝ったらごうか賞品"
-	cont "！"
+	line "勝ったらごうか賞品！"
 
-	para "ちょうせんするかい"
-	line "？"
+	para "ちょうせんするかい？"
 	done
 
 SchoolboyDudleyBeatenText:
@@ -353,12 +349,10 @@ LassShannonAfterBattleText:
 SupernerdPatSeenText:
 	text "フフフフ……"
 
-	para "あの6人とは無関係"
-	line "。"
+	para "あの6人とは無関係。"
 
 	para "つかれてるところを"
-	line "ねらってやったのさ"
-	cont "！"
+	line "ねらってやったのさ！"
 	done
 
 SupernerdPatBeatenText:
@@ -375,8 +369,7 @@ SupernerdPatAfterBattleText:
 
 CooltrainermKevinNuggetText:
 	text "1人多く戦ったのに"
-	line "それでも勝つとはね"
-	cont "。"
+	line "それでも勝つとはね。"
 
 	para "約束の賞品だよ！"
 	done
@@ -398,8 +391,7 @@ CooltrainermKevinAfterBattleText:
 	text "いい勝負だったよ！"
 
 	para "きみとポケモンは"
-	line "本当にすばらしいな"
-	cont "！"
+	line "本当にすばらしいな！"
 	done
 
 BillsHouseSignText:

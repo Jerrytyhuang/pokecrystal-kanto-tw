@@ -371,16 +371,14 @@ RadioTowerJigglypuffText:
 
 RadioTower2FBlackBelt1Text:
 	text "すみません、関係者"
-	line "以外は立入禁止です"
-	cont "。"
+	line "以外は立入禁止です。"
 	para "前はちがったのに…"
 	line "局長の様子が"
 	cont "おかしいんです…"
 	done
 
 RadioTower2FBlackBelt2Text:
-	text "ご自由に見学どうぞ"
-	line "！"
+	text "ご自由に見学どうぞ！"
 	para "局長も元のように"
 	line "優しくなりました。"
 	done
@@ -393,8 +391,7 @@ GruntM4SeenText:
 	done
 
 GruntM4BeatenText:
-	text "うわ！調子に乗るな"
-	line "！"
+	text "うわ！調子に乗るな！"
 	done
 
 GruntM4AfterBattleText:
@@ -423,8 +420,7 @@ GruntM5AfterBattleText:
 	done
 
 GruntM6SeenText:
-	text "おいおいじゃまだぜ"
-	line "！"
+	text "おいおいじゃまだぜ！"
 	done
 
 GruntM6BeatenText:
@@ -436,8 +432,7 @@ GruntM6AfterBattleText:
 	line "ょう"
 	cont "している。"
 	para "大きな計画がある"
-	line "みたいだけど何かな"
-	cont "？"
+	line "みたいだけど何かな？"
 	done
 
 GruntF2SeenText:
@@ -463,12 +458,10 @@ RadioTower2FBuenaShowIntroductionText:
 	text "アオイ:やあアオイ"
 	line "よ"
 	para "「あい言葉」という"
-	line "ラジオ番組知ってる"
-	cont "？"
+	line "ラジオ番組知ってる？"
 	para "番組で言った言葉を"
 	line "教えてくれたら"
-	cont "ポイントをあげるの"
-	cont "。"
+	cont "ポイントをあげるの。"
 	para "ポイントを集めたら"
 	line "あそこのお姉さんと"
 	cont "景品に交換できる"
@@ -508,22 +501,19 @@ RadioTower2FBuenaEveryoneSayPasswordText:
 RadioTower2FBuenaComeBackAfterListeningText:
 	text "アオイ:きいてから"
 	line "また来てね！"
-	cont "オーケー？"
-	cont "！"
+	cont "オーケー？！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
 	text "アオイ:ごめんね…"
 	para "1日1回だけなの。"
-	line "。"
 	para "また明日ちょうせん"
 	line "してね！"
 	done
 
 RadioTower2FBuenaCorrectAnswerText:
 	text "アオイ:正解！"
-	para "本当にきいてるのね"
-	line "！"
+	para "本当にきいてるのね！"
 	cont "うれしいわ！"
 	para "1点ゲット！"
 	line "おめでとう"
@@ -546,8 +536,7 @@ RadioTower2FBuenaThanksForComingText:
 
 RadioTower2FBuenaPasswordIsHelpText:
 	text "アオイ:え？"
-	line "今日は…"
-	cont "？"
+	line "今日は…？"
 	para "「たすけて」だよ！"
 	done
 
@@ -561,7 +550,6 @@ RadioTower2FBuenaCardIsFullText:
 RadioTower2FBuenaTuneInAfterSixText:
 	text "アオイ:毎晩6じー"
 	line "0じにきいてね！"
-	cont "！"
 	para "終わったらぜひ"
 	line "遊びに来てね！"
 	done
@@ -582,8 +570,7 @@ RadioTower2FBuenaOfferPhoneNumberText:
 	line "んだけど…"
 	para "<PLAY_G>はよく"
 	line "来てくれるから"
-	cont "特別サービスするよ"
-	cont "！"
+	cont "特別サービスするよ！"
 	para "電話番号を"
 	line "交換しない？"
 	done
@@ -591,7 +578,6 @@ RadioTower2FBuenaOfferPhoneNumberText:
 RadioTower2FBuenaOfferNumberAgainText:
 	text "アオイ:<PLAY_G>、"
 	line "番号登録する？"
-	cont "？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
@@ -635,8 +621,7 @@ RadioTower2FSalesSignText:
 RadioTower2FOaksPKMNTalkSignText:
 	text "オーキド博士の"
 	line "ポケモン講座"
-	para "大人気ラジオ番組"
-	line "！"
+	para "大人気ラジオ番組！"
 	done
 
 RadioTower2FPokemonRadioSignText:

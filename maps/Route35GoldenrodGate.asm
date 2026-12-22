@@ -68,7 +68,7 @@ GiftSpearowMail:
 	next "べつのみちへ つうじる@"
 
 GiftSpearowName:
-	db "ケーイーエヌワイエー@"
+	db "ひきゃく@"
 
 GiftSpearowOTName:
 	db "ヒキャク@"
@@ -161,8 +161,7 @@ Route35GoldenrodGateRandyMyPalWasSnoozingRightText:
 
 Route35GoldenrodGatePokefanFText:
 	text "さきに へんな きが"
-	line "じゃま してるんだ"
-	cont "。"
+	line "じゃま してるんだ。"
 	para "はなしかけると"
 	line "くねくね"
 	cont "うごくぞ。"

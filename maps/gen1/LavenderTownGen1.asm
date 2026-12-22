@@ -82,7 +82,7 @@ LavenderTownG1SuperNerdScriptText:
 	cont "でたんだ。"
 	para "ロケットだんにやら"
 	line "れた たましいかも"
-	cont "な。。"
+	cont "な。"
 	done
 
 LavenderTownG1SignText:

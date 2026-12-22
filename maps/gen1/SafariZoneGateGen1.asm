@@ -103,10 +103,9 @@ SafariGateG1SafariZoneWorker2ScriptText:
 	para "それぞれの"
 	line "エリアにちがうポケ"
 	cont "モンがいる。"
-	para "ふつうは 円500"
-	line "で500ぽ"
-	cont "まで。ブイアイピー"
-	cont "は円5000 で"
+	para "ふつうは 500円で"
+	line "500ぽ まで。"
+	cont "VIPは 5000円で"
 	cont "むせいげん！"
 	done
 
@@ -116,13 +115,11 @@ SafariGateG1WelcomeText:
 	done
 
 SafariGateG1JoinText:
-	text "ふつう円500 500ぽ"
-	line "までサファリ球30こ"
-	cont "付！"
-	para "ブイアイピー円5000"
+	text "ふつう500円 500ぽ"
+	line "サファリボール 30こ！"
+	para "VIP 5000円"
 	line "歩数無制限！自分の"
-	cont "ボールも"
-	cont "オーケー！"
+	cont "ボールも OK！"
 	para "どちらに"
 	line "しますか？"
 	done
@@ -135,11 +132,9 @@ SafariGateG1NormalOkText:
 	done
 
 SafariGateG1VipOkText:
-	text "ブイアイピーお買い"
-	line "上げ感謝！ほすうむ"
-	cont "せいげん"
-	cont "でたっぷりつかまえ"
-	cont "てね！"
+	text "VIP お買い上げ感謝！"
+	line "ほすう むせいげんで"
+	cont "たっぷり つかまえてね！"
 	done
 
 SafariGateG1NoMoneyText:

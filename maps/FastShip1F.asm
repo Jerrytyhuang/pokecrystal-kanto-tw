@@ -212,8 +212,7 @@ FastShip1FSailor1Text_ToVermilion:
 
 	para "とうちゃくしました"
 	line "ら"
-	cont "おしらせいたします"
-	cont "。"
+	cont "おしらせいたします。"
 	done
 
 FastShip1FSailor1Text_ToOlivine:
@@ -223,8 +222,7 @@ FastShip1FSailor1Text_ToOlivine:
 
 	para "とうちゃくしました"
 	line "ら"
-	cont "おしらせいたします"
-	cont "。"
+	cont "おしらせいたします。"
 	done
 
 FastShip1FSailor2Text_FirstTime:
@@ -267,8 +265,7 @@ FastShip1FGrandpaText:
 	text "おっと、ごめんよ！"
 	line "あせってたんだ！"
 
-	para "まごがいないんだよ"
-	line "！"
+	para "まごがいないんだよ！"
 
 	para "ちいさな女の子さ。"
 	line "もしみかけたら"

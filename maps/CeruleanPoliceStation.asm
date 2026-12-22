@@ -38,8 +38,7 @@ CeruleanPoliceStationPokefanFText:
 	done
 
 CeruleanDiglettText:
-	text "ディグダ:グダグダ"
-	line "。"
+	text "ディグダ:グダグダ。"
 	done
 
 CeruleanPoliceStation_MapEvents:

@@ -19,7 +19,6 @@ WiltonAskNumber2Text:
 WiltonNumberAcceptedText:
 	text "いいのがつれたら"
 	line "しらせるからな。"
-	cont "。"
 	done
 
 WiltonNumberDeclinedText:
@@ -47,6 +46,5 @@ WiltonGiftText:
 WiltonPackFullText:
 	text "バッグいっぱいか？"
 
-	para "またあとであげるよ"
-	line "。"
+	para "またあとであげるよ。"
 	done

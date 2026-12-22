@@ -313,8 +313,7 @@ AzaleaTownRivalBeforeText:
 	para "本当か？"
 	line "なんだと？"
 	cont "たおした？"
-	cont "ハッ！ウソをつくな"
-	cont "。"
+	cont "ハッ！ウソをつくな。"
 	para "ほんきでいってるの"
 	line "か？"
 	cont "ならおまえの"
@@ -348,8 +347,7 @@ AzaleaTownRivalAfterText:
 	para "どいつもこいつも"
 	para "じゃまだ、どけ！"
 	line "おまえみたいな"
-	cont "弱いやつはじゃまだ"
-	cont "。"
+	cont "弱いやつはじゃまだ。"
 	done
 
 AzaleaTownRivalLossText:
@@ -378,13 +376,11 @@ AzaleaTownEthanWinText:
 
 AzaleaTownEthanLossText:
 	text "ヒビキ:やったあ！"
-	line "とっくんのせいかだ"
-	cont "！"
+	line "とっくんのせいかだ！"
 	done
 
 AzaleaTownEthanAfterText:
-	text "ヒビキ:さすがだな"
-	line "、"
+	text "ヒビキ:さすがだな、"
 	cont "チャンピオンには"
 	para "まだかなわないや。"
 	line "もっときたえてくる"
@@ -473,8 +469,7 @@ AzaleaTownKurtText3:
 	text "ウバメのもりが"
 	line "どうしてさわがしい"
 	cont "のか"
-	cont "みてきてくれないか"
-	cont "？"
+	cont "みてきてくれないか？"
 	done
 
 AzaleaTownSignText:

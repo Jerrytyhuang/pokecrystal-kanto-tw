@@ -56,8 +56,7 @@ DarkCaveBlackthornEntrancePharmacistText1:
 DarkCaveBlackthornEntrancePharmacistText2:
 	text "くろいメガネは悪技"
 	line "の"
-	cont "いりょくを上げるぞ"
-	cont "。"
+	cont "いりょくを上げるぞ。"
 	done
 
 DarkCaveBlackthornEntrance_MapEvents:

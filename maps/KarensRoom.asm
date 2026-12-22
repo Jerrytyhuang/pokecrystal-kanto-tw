@@ -87,8 +87,7 @@ KarenScript_KarenBeforeText:
 
 	para "あたしはあくタイプ"
 	line "の"
-	cont "ポケモンがすきなの"
-	cont "。"
+	cont "ポケモンがすきなの。"
 
 	para "野生てきでタフな"
 	line "ところがステキだし"
@@ -125,8 +124,7 @@ KarenScript_KarenDefeatText:
 
 	para "あたし、あなたの"
 	line "やりかたがすきよ。"
-	cont "大事なことがわかる"
-	cont "。"
+	cont "大事なことがわかる。"
 
 	para "さあ、チャンピオン"
 	line "が"

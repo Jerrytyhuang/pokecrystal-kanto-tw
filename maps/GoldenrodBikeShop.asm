@@ -48,8 +48,7 @@ GoldenrodBikeShopBicycle:
 GoldenrodBikeShopClerkIntroText:
 	text "……はあ……みせを"
 	line "ひらいたのに自転車"
-	cont "がぜんぜんうれない"
-	cont "。"
+	cont "がぜんぜんうれない。"
 	cont "なんでかなあ？"
 	para "ぼくのかわりにのっ"
 	line "て"
@@ -73,8 +72,7 @@ GoldenrodBikeShopClerkFirstRateBikesText:
 	text "ぼくの自転車は"
 	line "さいこうだぞ！"
 	cont "どこでも"
-	cont "のっていけるからね"
-	cont "。"
+	cont "のっていけるからね。"
 	done
 
 GoldenrodBikeShopClerkRefusedText:
@@ -85,8 +83,7 @@ GoldenrodBikeShopClerkRefusedText:
 
 GoldenrodBikeShopJustReleasedCompactBikeText:
 	text "しんはつばい！"
-	para "おりたたみ自転車"
-	line "！"
+	para "おりたたみ自転車！"
 	done
 
 GoldenrodBikeShopBicycleText:

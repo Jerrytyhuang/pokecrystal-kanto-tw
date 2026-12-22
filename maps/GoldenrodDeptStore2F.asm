@@ -55,18 +55,15 @@ GoldenrodDeptStore2FUnusedText2: ; unreferenced
 
 GoldenrodDeptStore2FYoungsterText:
 	text "ちょうは10けん"
-	line "しかはいらないんだ"
-	cont "。"
+	line "しかはいらないんだ。"
 	para "だれの番号を"
-	line "のこすかまようなあ"
-	cont "。"
+	line "のこすかまようなあ。"
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:
 	text "ゲームコーナーで"
 	line "ケーシィをもらって"
-	cont "いいあいぼうなんだ"
-	cont "！"
+	cont "いいあいぼうなんだ！"
 	done
 
 GoldenrodDeptStore2FGentlemanText:
@@ -76,8 +73,7 @@ GoldenrodDeptStore2FGentlemanText:
 	cont "と"
 	cont "おもうよ。"
 	para "ほかのまちとは"
-	line "しなぞろえがちがう"
-	cont "。"
+	line "しなぞろえがちがう。"
 	done
 
 GoldenrodDeptStore2FDirectoryText:

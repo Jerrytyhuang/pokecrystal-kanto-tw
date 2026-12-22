@@ -455,8 +455,7 @@ GruntF5AfterBattleText:
 GruntM28SeenText:
 	text "ヒヒヒ！"
 
-	para "おれに いどむのか"
-	line "？"
+	para "おれに いどむのか？"
 
 	para "ハハッ！"
 	line "ムチャだが"

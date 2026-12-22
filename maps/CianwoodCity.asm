@@ -206,8 +206,7 @@ ChucksWifeEasierToFlyText:
 ChucksWifeBeatChuckText:
 	text "でもこのまちの"
 	line "ジムバッジがないと"
-	cont "つかいこなせないの"
-	cont "。"
+	cont "つかいこなせないの。"
 
 	para "ここのリーダーに"
 	line "かったらまた"
@@ -243,8 +242,7 @@ ChucksWifeChubbyText:
 	cont "ね。"
 
 	para "ちょうど最近"
-	line "ふとりぎみだったし"
-	cont "。"
+	line "ふとりぎみだったし。"
 	done
 
 CianwoodCityYoungsterText:
@@ -258,8 +256,7 @@ CianwoodCityPokefanMText:
 	line "くだけるらしいぞ。"
 
 	para "なかになにか"
-	line "かくれているかもな"
-	cont "。"
+	line "かくれているかもな。"
 
 	para "ポケモンに"
 	line "「いわくだき」で"
@@ -287,8 +284,7 @@ EusineSuicuneText:
 	text "ミナキ:よお、"
 	line "<PLAYER>。"
 
-	para "いまのスイクンだろ"
-	line "？"
+	para "いまのスイクンだろ？"
 
 	para "いっしゅんだったけ"
 	line "ど"
@@ -297,8 +293,7 @@ EusineSuicuneText:
 	para "スイクンのすがたが"
 	line "みえたんだ。"
 
-	para "うつくしくけだかい"
-	line "。"
+	para "うつくしくけだかい。"
 
 	para "まちや道路を"
 	line "かけぬけるはやさは"
@@ -315,8 +310,7 @@ EusineSuicuneText:
 
 	para "きみと勝負して"
 	line "スイクンに"
-	cont "みとめさせてみせる"
-	cont "！"
+	cont "みとめさせてみせる！"
 
 	para "さあ、<PLAYER>。"
 	line "いまここで勝負だ！"
@@ -385,8 +379,7 @@ CianwoodPokeSeerSignText:
 	done
 
 CianwoodAlreadyHaveHMText:
-	text "お、もうもってるか"
-	line "。"
+	text "お、もうもってるか。"
 	cont "なら他のひとにやる"
 	cont "よ。"
 	done

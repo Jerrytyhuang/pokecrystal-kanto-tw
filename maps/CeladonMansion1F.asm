@@ -51,8 +51,7 @@ CeladonMansionManagerText:
 	line "さみしくないのよ。"
 
 	para "ニャースなんて"
-	line "お金を拾ってくるわ"
-	cont "。"
+	line "お金を拾ってくるわ。"
 	done
 
 CeladonMansion1FMeowthText:

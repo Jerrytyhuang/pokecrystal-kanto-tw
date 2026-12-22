@@ -25,7 +25,7 @@ DanaLostAMonText:
 	text_ram wStringBuffer4
 	text_start
 	para "にまたにげられた"
-	line "の！。"
+	line "の！"
 
 	para "あとすこしだったの"
 	line "にほんのちょっとで"
@@ -80,7 +80,6 @@ DanaCanYouWaitABitLongerText:
 DanaReminderText:
 	text "もしもし！勝負の"
 	line "約束わすれてない？"
-	cont "？"
 
 	para "あたしは@"
 	text_ram wStringBuffer5

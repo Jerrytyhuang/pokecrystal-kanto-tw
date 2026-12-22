@@ -33,12 +33,10 @@ Route6SaffronGuardWelcomeText:
 
 	para "……と言いたいとこ"
 	line "ろ"
-	cont "だが今運休中なんだ"
-	cont "。"
+	cont "だが今運休中なんだ。"
 
 	para "発電所のトラブルで"
-	line "電気が来てなくてね"
-	cont "。"
+	line "電気が来てなくてね。"
 	done
 
 Route6SaffronGuardMagnetTrainText:

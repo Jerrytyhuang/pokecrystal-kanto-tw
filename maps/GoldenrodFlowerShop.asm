@@ -94,11 +94,9 @@ GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "じょうろ借りたいの"
-	line "？"
+	text "じょうろ借りたいの？"
 	cont "危ないことには"
-	cont "使ってほしくないな"
-	cont "。"
+	cont "使ってほしくないな。"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
@@ -141,8 +139,7 @@ GoldenrodFlowerShopFloriaYouBeatWhitneyText:
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
 	text "あれ本当に"
-	line "ポケモンだったんだ"
-	cont "！"
+	line "ポケモンだったんだ！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

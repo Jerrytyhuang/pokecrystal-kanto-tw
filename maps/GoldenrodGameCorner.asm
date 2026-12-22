@@ -348,8 +348,7 @@ GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "これ以上もてないわ"
-	line "。"
+	text "これ以上もてないわ。"
 	cont "もてないようです。"
 	done
 
@@ -373,8 +372,7 @@ if DEF(_CRYSTAL_AU)
 	done
 else
 	text "このスロットで"
-	line "ずっと遊んでるんだ"
-	cont "。"
+	line "ずっと遊んでるんだ。"
 
 	para "ほかのよりあたりや"
 	line "すい"
@@ -405,8 +403,7 @@ if DEF(_CRYSTAL_AU)
 	cont "わからないよ。"
 	done
 else
-	text "人生はギャンブルだ"
-	line "。"
+	text "人生はギャンブルだ。"
 	cont "たおれるまでカード"
 	cont "を"
 	cont "めくりつづけるぜ！"
@@ -427,8 +424,7 @@ else
 	cont "けいさんしやすいん"
 	cont "だ。"
 
-	para "配当は少ないけどな"
-	line "。"
+	para "配当は少ないけどな。"
 	done
 endc
 
@@ -443,8 +439,7 @@ GoldenrodGameCornerGentlemanText:
 	line "おぼえさせたんだ。"
 	para "コインためるのは大"
 	line "変"
-	cont "だがかいがあったぜ"
-	cont "！"
+	cont "だがかいがあったぜ！"
 	done
 
 GoldenrodGameCornerPokefanM2Text:
@@ -473,8 +468,7 @@ MoveTutorInsideText:
 GoldenrodGameCornerLeftTheirDrinkText:
 	text "飲みかけのジュース"
 	line "だ。"
-	cont "あまいにおいがする"
-	cont "。"
+	cont "あまいにおいがする。"
 	done
 
 GoldenrodGameCorner_MapEvents:

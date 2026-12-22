@@ -46,8 +46,7 @@ TrainerHouse1FReceptionistText:
 	para "地下でうでききの相"
 	line "手と"
 	cont "練習試合ができます"
-	cont "よ"
-	cont "。"
+	cont "よ。"
 	done
 
 TrainerHouse1FCooltrainerMText:
@@ -88,14 +87,12 @@ TrainerHouse1FYoungsterText:
 TrainerHouse1FGentlemanText:
 	text "ふう……バトルの"
 	line "合間にちょっと"
-	cont "きゅうけい中なんだ"
-	cont "。"
+	cont "きゅうけい中なんだ。"
 	done
 
 TrainerHouseSign1Text:
 	text "地下のバトル場で"
-	line "練習試合ができるぞ"
-	cont "。"
+	line "練習試合ができるぞ。"
 
 	para "うでに自信のある者"
 	line "は"

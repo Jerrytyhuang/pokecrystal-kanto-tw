@@ -162,8 +162,7 @@ BugsyText_ResearchIncomplete:
 	text "わあ、すごい！"
 	line "ポケモン博士だね！"
 	para "ぼくの研究も"
-	line "まだとちゅうだった"
-	cont "。"
+	line "まだとちゅうだった。"
 	para "わかった、負けだ。"
 	line "これを受け取って。"
 	done
@@ -183,8 +182,7 @@ BugsyText_HiveBadgeSpeech:
 	line "言うことを聞くよ。"
 	para "いあいぎりを"
 	line "せんとうの外でも"
-	cont "使えるようになるよ"
-	cont "。"
+	cont "使えるようになるよ。"
 	para "ほら、これも"
 	line "あげるよ。"
 	done
@@ -198,8 +196,7 @@ BugsyText_FuryCutterSpeech:
 	para "戦いが長引くほど"
 	line "強くなるよ。"
 	para "すごいでしょ？"
-	line "ぼくが見つけたんだ"
-	cont "！"
+	line "ぼくが見つけたんだ！"
 	done
 
 BugsyText_BugMonsAreDeep:
@@ -224,8 +221,7 @@ BugCatcherBennyBeatenText:
 
 BugCatcherBennyAfterBattleText:
 	text "進化すれば"
-	line "ポケモンは強くなる"
-	cont "。"
+	line "ポケモンは強くなる。"
 	cont "本当だよ！"
 	done
 
@@ -243,8 +239,7 @@ BugCatcherAlBeatenText:
 BugCatcherAlAfterBattleText:
 	text "むしポケモンは"
 	line "カッコいいのに"
-	cont "女の子には不人気さ"
-	cont "。"
+	cont "女の子には不人気さ。"
 	para "なんでかなあ…"
 	done
 
@@ -267,8 +262,7 @@ BugCatcherJoshAfterBattleText:
 
 TwinsAmyandmay1SeenText:
 	text "アヤ:やあ！"
-	line "リーダーにいどむの"
-	cont "？"
+	line "リーダーにいどむの？"
 	cont "だめだよ！"
 	done
 
@@ -302,8 +296,7 @@ TwinsAmyandmay2AfterBattleText:
 	done
 
 AzaleaGymGuideText:
-	text "よう、ちょうせん者"
-	line "！"
+	text "よう、ちょうせん者！"
 	para "ツクシは若いが"
 	line "むしポケモンの"
 	cont "知識は本物だぜ。"

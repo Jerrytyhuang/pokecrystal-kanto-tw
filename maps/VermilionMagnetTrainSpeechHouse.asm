@@ -22,8 +22,7 @@ VermilionMagnetTrainSpeechHousePokefanFText:
 
 	para "ジョウトのコガネま"
 	line "で"
-	cont "通っている列車だよ"
-	cont "。"
+	cont "通っている列車だよ。"
 	done
 
 VermilionMagnetTrainSpeechHouseYoungsterText:

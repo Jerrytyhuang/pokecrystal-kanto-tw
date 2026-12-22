@@ -39,7 +39,6 @@ JoeyLostAMonText:
 
 JoeyBattleRematchText:
 	text "こんど勝負しよう！"
-	line "！"
 
 	para "こんどはちがうって"
 	line "約束するぜ！"

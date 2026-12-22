@@ -38,8 +38,7 @@ Route19FuchsiaGateOfficerText:
 Route19FuchsiaGateOfficerText_RocksCleared:
 	text "今回のふんかでけが"
 	line "人は"
-	cont "いなかったそうだよ"
-	cont "。"
+	cont "いなかったそうだよ。"
 
 	para "本当によかったな！"
 	done

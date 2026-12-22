@@ -70,8 +70,7 @@ CeladonDeptStore3FGameboyKid2Text:
 
 	para "スロットがへたで"
 	line "なかなかコインが"
-	cont "たまらなかったんだ"
-	cont "。"
+	cont "たまらなかったんだ。"
 	cont "……"
 
 	para "……あれっ？"

@@ -116,8 +116,7 @@ GoldenrodMagnetTrainStationOfficerTheTrainHasntComeInText:
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
 	text "ヤマブキゆきのリニ"
 	line "アが"
-	cont "まもなく発車します"
-	cont "。"
+	cont "まもなく発車します。"
 	cont "のりますか？"
 	done
 
@@ -141,14 +140,11 @@ GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:
 
 GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
 	text "コガネシティです。"
-	line "またおこしください"
-	cont "！"
+	line "またおこしください！"
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "私はここの社長です"
-	line "。"
-	cont "。"
+	text "私はここの社長です。"
 	para "どんなポケモンより"
 	line "も"
 	cont "速いれっしゃを作る"
@@ -156,7 +152,6 @@ GoldenrodMagnetTrainStationGentlemanText:
 	para "ジョウトとカントー"
 	line "が"
 	cont "本当にちかづいた！"
-	cont "。"
 	done
 
 GoldenrodMagnetTrainStation_MapEvents:

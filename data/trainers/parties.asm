@@ -352,6 +352,14 @@ Rival1Group:
 	; era1-gen end
 
 PokemonProfGroup:
+	; OAK (1) — Mt. Silver Summit final boss (restored Gen 1 unused Prof. Oak battle, Venusaur starter)
+	db "ユキナリ@", TRAINERTYPE_MOVES
+	db 80, TAUROS,     HYPER_BEAM, EARTHQUAKE, BODY_SLAM, REST
+	db 81, EXEGGUTOR,  PSYCHIC_M, GIGA_DRAIN, SLEEP_POWDER, LEECH_SEED
+	db 82, ARCANINE,   FLAMETHROWER, EXTREMESPEED, CRUNCH, SUNNY_DAY
+	db 83, GYARADOS,   HYDRO_PUMP, HYPER_BEAM, BLIZZARD, RAIN_DANCE
+	db 85, VENUSAUR,   SOLARBEAM, GIGA_DRAIN, SLUDGE_BOMB, SYNTHESIS
+	db -1 ; end
 
 WillGroup:
 	; WILL (1)

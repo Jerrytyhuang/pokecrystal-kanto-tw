@@ -107,8 +107,8 @@ PewterCityG1CooltrainerMText:
 	line "みたいな連中だが、"
 	para "ニビジムのタケシは"
 	line "かなり本気の男だ"
-	cont "ぜ！「ほんとだぞ"
-	cont "！」"
+	cont "ぜ！「ほんとだぞ！"
+	cont "」"
 	done
 
 PewterCityG1DidYouCheckMuseumText:

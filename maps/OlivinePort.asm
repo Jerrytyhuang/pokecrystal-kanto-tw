@@ -316,8 +316,7 @@ OlivinePortFlashTicketText:
 	text "<PLAYER>は"
 	line "チケットをみせた。"
 
-	para "かくにんできました"
-	line "。"
+	para "かくにんできました。"
 	cont "ありがとうございま"
 	cont "す！"
 	done
@@ -327,8 +326,7 @@ OlivinePortNoTicketText:
 	line "を"
 	cont "みせようとした……"
 
-	para "しかしもっていない"
-	line "！"
+	para "しかしもっていない！"
 
 	para "すみません！"
 	line "チケットが"
@@ -351,8 +349,7 @@ OlivinePortFishingGuru1Text:
 	cont "よくつれるんだよ。"
 
 	para "ほかの場所だと"
-	line "めずらしいんだって"
-	cont "。"
+	line "めずらしいんだって。"
 	done
 
 OlivinePortFishingGuru2Text:

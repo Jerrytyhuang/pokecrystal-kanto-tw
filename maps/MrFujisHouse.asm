@@ -70,8 +70,7 @@ MrFujisPsyduckText:
 	done
 
 MrFujisNidorinoText:
-	text "ニドリーノ「グオッ"
-	line "！"
+	text "ニドリーノ「グオッ！"
 	done
 
 MrFujisPidgeyText:

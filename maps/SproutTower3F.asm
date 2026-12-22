@@ -324,8 +324,7 @@ SproutTower3FStatueText:
 	done
 
 SproutTowerAlreadyHaveHMText:
-	text "もう もってるのか"
-	line "？"
+	text "もう もってるのか？"
 	cont "べつの ひとへ"
 	cont "やろう。"
 	done

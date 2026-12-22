@@ -323,9 +323,7 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "ポケモンが大好きさ"
-	line "！"
-	cont "！"
+	text "ポケモンが大好きさ！"
 
 	para "だから集め始めたし"
 	line "これからもずっと"
@@ -333,14 +331,12 @@ PokemaniacBenSeenText:
 	done
 
 PokemaniacBenBeatenText:
-	text "なんてことするの！"
-	line "？"
+	text "なんてことするの！？"
 	done
 
 PokemaniacBenAfterBattleText:
 	text "ポケモンのほかに"
-	line "好きなものがあるか"
-	cont "？"
+	line "好きなものがあるか？"
 
 	para "ラジオのクルミさ。"
 	line "きっとかわいいぞ！"
@@ -395,7 +391,6 @@ PokemaniacRonAfterBattleText:
 
 FisherMarvinSeenText:
 	text "最近スランプでさ。"
-	line "。"
 
 	para "つりぐが悪いの"
 	line "かなあ。"
@@ -424,20 +419,17 @@ CamperSpencerSeenText:
 	text "ポケモンとできるこ"
 	line "と"
 	cont "ってたくさんあって"
-	cont "すっごく楽しいよね"
-	cont "！"
+	cont "すっごく楽しいよね！"
 	done
 
 CamperSpencerBeatenText:
-	text "負けは楽しくないよ"
-	line "。"
+	text "負けは楽しくないよ。"
 	cont "……"
 	done
 
 CamperSpencerAfterBattleText:
 	text "いかりの湖で"
-	line "何が起きたんだろう"
-	cont "？"
+	line "何が起きたんだろう？"
 
 	para "キャンプに行く"
 	line "予定だったのに。"
@@ -491,8 +483,7 @@ Route43TrainerTipsText:
 
 	para "相性が悪いと"
 	line "レベルが高くても"
-	cont "負けることがあるぞ"
-	cont "。"
+	cont "負けることがあるぞ。"
 
 	para "どのタイプが有利か"
 	line "不利かしっかり"

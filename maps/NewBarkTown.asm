@@ -385,8 +385,7 @@ NewBarkTownWelcomeText:
 	line "よ。"
 	cont "オーキド博士から"
 	cont "れんらくをもらって"
-	cont "ずっと待っていたよ"
-	cont "。"
+	cont "ずっと待っていたよ。"
 	para "さあ、まずはぼくの"
 	line "研究所へ入ろう！"
 	done
@@ -398,8 +397,7 @@ NewBarkTownJohtoCardText:
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "かぎがかかっている"
-	line "。"
+	text "かぎがかかっている。"
 	para "クリスは旅に"
 	line "出ているみたいだ。"
 	done
@@ -423,13 +421,11 @@ Text_WhatDoYouThinkYoureDoing:
 
 Text_ItsDangerousToGoAlone:
 	text "ポケモンも持たずに"
-	line "外に出るのは危険よ"
-	cont "！"
+	line "外に出るのは危険よ！"
 	para "次の街へ行く道の"
 	line "草むらからは"
 	cont "野生のポケモンが"
-	cont "飛び出してくるのよ"
-	cont "。"
+	cont "飛び出してくるのよ。"
 	done
 
 Text_YourMonIsAdorable:
@@ -440,8 +436,7 @@ Text_YourMonIsAdorable:
 
 Text_TellMomIfLeaving:
 	text "やあ、<PLAY_G>！"
-	line "また出発するのかい"
-	cont "？"
+	line "また出発するのかい？"
 	para "気をつけてな！"
 	done
 
@@ -469,8 +464,7 @@ NewBarkTownRivalText1:
 	done
 
 NewBarkTownRivalText2:
-	text "……何を見てるのさ"
-	line "？"
+	text "……何を見てるのさ？"
 	done
 
 NewBarkTownSignText:

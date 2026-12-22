@@ -82,8 +82,7 @@ PewterCityBugCatcherText:
 	cont "だ"
 
 	para "でもまいばん"
-	line "でるわけじゃないよ"
-	cont "。"
+	line "でるわけじゃないよ。"
 	done
 
 PewterCityGrampsText:
@@ -92,8 +91,7 @@ PewterCityGrampsText:
 
 	para "なつかしいなあ。"
 	line "わしもわかいころ"
-	cont "ジョウトへいったよ"
-	cont "。"
+	cont "ジョウトへいったよ。"
 
 	para "わかいころのわしを"
 	line "おもいだすよ。"
@@ -108,8 +106,7 @@ PewterCityGrampsText_GotSilverWing:
 	line "て"
 	cont "新しい友達に"
 
-	para "であうのがたびだね"
-	line "。"
+	para "であうのがたびだね。"
 	done
 
 PewterCitySignText:

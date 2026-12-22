@@ -53,7 +53,6 @@ ParryPackFullText:
 	line "みえるぞ！"
 
 	para "いまはもてないな。"
-	line "。"
 	done
 
 ParryRematchGiftText:

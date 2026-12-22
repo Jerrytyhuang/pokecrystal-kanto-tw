@@ -39,8 +39,7 @@ AzaleaPokecenter1FUnusedText: ; unreferenced
 	cont "に"
 	cont "あずけるしくみを"
 	cont "つくったのは"
-	para "マサキさんってひと"
-	line "。"
+	para "マサキさんってひと。"
 	cont "マサキのパソコンは"
 	cont "1つのボックスに"
 	done

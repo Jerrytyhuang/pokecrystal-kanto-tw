@@ -129,8 +129,7 @@ GruntM14BeatenText:
 GruntM14AfterBattleText:
 	text "まけた……"
 	para "サカキさま、"
-	line "ゆるして"
-	cont "！"
+	line "ゆるして！"
 	done
 
 GruntM15SeenText:
@@ -159,13 +158,10 @@ DirectorIntroText:
 	para "ありがとう！"
 	para "そうだ、ラジオとう"
 	line "は"
-	cont "どうなっているんだ"
-	cont "？"
-	para "せんきょされたのか"
-	line "？"
+	cont "どうなっているんだ？"
+	para "せんきょされたのか？"
 	para "さあ、このカードキ"
-	line "ーを"
-	cont "！"
+	line "ーを！"
 	done
 
 DirectorCardKeyText:
@@ -188,8 +184,7 @@ DirectorAfterText:
 	line "けだ。"
 	para "ラジオとうとぜんこ"
 	line "くの"
-	cont "ポケモンをすくって"
-	cont "！"
+	cont "ポケモンをすくって！"
 	done
 
 GoldenrodUndergroundWarehouse_MapEvents:

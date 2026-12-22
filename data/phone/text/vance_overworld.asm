@@ -28,7 +28,7 @@ VanceAskNumber2Text:
 VanceNumberAcceptedText:
 	text "ちょうせん"
 	line "するときはちゃんと"
-	cont "きてくれよ。！"
+	cont "きてくれよ！"
 	done
 
 VanceNumberDeclinedText:

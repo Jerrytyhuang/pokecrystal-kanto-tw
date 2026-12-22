@@ -61,8 +61,7 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "カツラ「ウオーッ！"
-	line "」"
+	text "カツラ「ウオーッ！」"
 
 	para "グレンのジムは"
 	line "ふんかで焼失したわ"
@@ -77,25 +76,20 @@ BlaineIntroText:
 
 	para "はっ！やけどなおし"
 	line "を"
-	cont "用意しておくんだな"
-	cont "！"
+	cont "用意しておくんだな！"
 	done
 
 BlaineWinLossText:
-	text "カツラ「お見事じゃ"
-	line "。"
-	cont "もえつきたわい……"
-	cont "」"
+	text "カツラ「お見事じゃ。"
+	cont "もえつきたわい……」"
 
-	para "クリムゾンバッジだ"
-	line "！"
+	para "クリムゾンバッジだ！"
 	done
 
 ReceivedVolcanoBadgeText:
 	text "<PLAYER>はクリムゾ"
 	line "ン"
-	cont "バッジを手に入れた"
-	cont "！"
+	cont "バッジを手に入れた！"
 	done
 
 BlaineAfterBattleText:
@@ -105,8 +99,7 @@ BlaineAfterBattleText:
 
 	para "グレンジムが再建で"
 	line "き"
-	cont "たらまた勝負しよう"
-	cont "！"
+	cont "たらまた勝負しよう！"
 	done
 
 BlaineFightDoneText:
@@ -134,11 +127,9 @@ SeafoamGymGuideWinText:
 
 SeafoamGymGuideWinText2:
 	text "リーダーがいれば"
-	line "どこでもジムなのさ"
-	cont "。"
+	line "どこでもジムなのさ。"
 
-	para "建物など要らぬわい"
-	line "。"
+	para "建物など要らぬわい。"
 	done
 
 SeafoamGym_MapEvents:

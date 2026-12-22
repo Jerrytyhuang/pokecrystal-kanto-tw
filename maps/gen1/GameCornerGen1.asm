@@ -369,8 +369,8 @@ GameCornerG1NoCoinCaseText:
 
 GameCornerG1RocketSeenText:
 	text "ポスターを見張って"
-	line "る。あっちへいけ"
-	cont "！！"
+	line "る。あっちへいけ！"
+	cont "！"
 	done
 
 GameCornerG1RocketBeatenText:

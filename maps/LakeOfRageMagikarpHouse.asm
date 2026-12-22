@@ -132,10 +132,8 @@ MagikarpLengthRaterText_WorldsLargestMagikarp:
 	cont "見る夢がかなうかも"
 	cont "しれないな！"
 
-	para "つりざおを持ってる"
-	line "？"
-	cont "ぜひ手伝ってくれよ"
-	cont "。"
+	para "つりざおを持ってる？"
+	cont "ぜひ手伝ってくれよ。"
 	done
 
 MagikarpLengthRaterText_YouHaveAMagikarp:
@@ -155,8 +153,7 @@ MagikarpLengthRaterText_Memento:
 	done
 
 MagikarpLengthRaterText_Bonus:
-	text "記録が何より大切さ"
-	line "。"
+	text "記録が何より大切さ。"
 
 	para "これはおまけの"
 	line "ごほうびだよ！"

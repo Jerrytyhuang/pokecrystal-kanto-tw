@@ -354,8 +354,7 @@ SchoolboyChadSoManyTestsText:
 	cont "ないんだ。"
 
 	para "だから遊ぶときは"
-	line "しゅうちゅうするぞ"
-	cont "。"
+	line "しゅうちゅうするぞ。"
 	done
 
 LassDana1SeenText:
@@ -425,8 +424,7 @@ SailorHarryAfterBattleText:
 
 BeautyOliviaSeenText:
 	text "毎日モーモー"
-	line "ミルクをのんでるの"
-	cont "。"
+	line "ミルクをのんでるの。"
 	done
 
 BeautyOliviaBeatenText:
@@ -461,7 +459,6 @@ Route38TrainerTipsText:
 	para "ポケモンがおどろい"
 	line "て"
 	cont "進化をやめるぞ。"
-	cont "。"
 
 	para "おぼえておこう。"
 	line "さあ、すすもう！"

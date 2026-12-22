@@ -38,7 +38,6 @@ BrentBattleRematchText:
 	line "にひまなんだろう？"
 
 	para "勝負しないか？"
-	line "？"
 
 	para "オレのレアポケモン"
 	line "をおがめるチャンス"
@@ -80,8 +79,7 @@ BrentRoute25GossipText:
 	text "しってたか……？マサ"
 	line "キはいまカントーの"
 
-	para "25ばん道路にいるぜ"
-	line "。"
+	para "25ばん道路にいるぜ。"
 	done
 
 BrentAbraGossipText:

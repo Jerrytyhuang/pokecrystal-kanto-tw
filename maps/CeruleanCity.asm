@@ -173,8 +173,7 @@ CeruleanCitySuperNerdText:
 	done
 
 CeruleanCitySlowbroText:
-	text "ヤドラン:ヤドーン"
-	line "？"
+	text "ヤドラン:ヤドーン？"
 	done
 
 CeruleanCityCooltrainerFText1:
@@ -208,8 +207,7 @@ CeruleanCityYoungsterText1:
 	text "昔ここにどうくつが"
 	line "あって"
 	cont "ものすごく強い"
-	cont "ポケモンがいたんだ"
-	cont "。"
+	cont "ポケモンがいたんだ。"
 	done
 
 CeruleanCityYoungsterText2:

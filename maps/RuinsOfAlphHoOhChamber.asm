@@ -115,8 +115,7 @@ RuinsOfAlphHoOhChamberWallPatternLeftText:
 	done
 
 RuinsOfAlphHoOhChamberUnownText: ; unreferenced
-	text "アンノーンのもじだ"
-	line "！"
+	text "アンノーンのもじだ！"
 	done
 
 RuinsOfAlphHoOhChamberWallPatternRightText:
@@ -126,8 +125,7 @@ RuinsOfAlphHoOhChamberWallPatternRightText:
 	done
 
 RuinsOfAlphHoOhChamberWallHoleText:
-	text "かべに大きなあなが"
-	line "！"
+	text "かべに大きなあなが！"
 	done
 
 RuinsOfAlphHoOhChamberAncientReplicaText:

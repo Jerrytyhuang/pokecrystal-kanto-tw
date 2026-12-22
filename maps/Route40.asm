@@ -211,8 +211,7 @@ SwimmerfElaineBeatenText:
 
 SwimmerfElaineAfterBattleText:
 	text "この勝負はまけた！"
-	line "およぎならきみより"
-	cont "！"
+	line "およぎならきみより！"
 	done
 
 SwimmerfPaulaSeenText:
@@ -228,8 +227,7 @@ SwimmerfPaulaBeatenText:
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "おっと、めがまわる"
-	line "！"
+	text "おっと、めがまわる！"
 	cont "こうしてうみにうか"
 	cont "べば"
 	cont "なみがわたしを"
@@ -254,8 +252,7 @@ Route40PokefanMText_Mobile:
 	text "なんだろうあそこ？"
 	line "みろよ！しんけんな"
 	cont "トレーナーがぞくぞ"
-	cont "く"
-	cont "。"
+	cont "く。"
 
 	para "はいっていくぜ。"
 	line "どうしたんだ？"
@@ -265,8 +262,7 @@ Route40Lass2Text:
 	text "なにかあったのか？"
 	line "ふねでアサギシティ"
 	cont "へ"
-	cont "かんこうにきたんだ"
-	cont "。"
+	cont "かんこうにきたんだ。"
 
 	para "みなとまちのふんい"
 	line "きは"
@@ -275,8 +271,7 @@ Route40Lass2Text:
 	done
 
 Route40StandingYoungsterText:
-	text "バトルタワーには"
-	line "？"
+	text "バトルタワーには？"
 
 	para "もういったのかい？"
 	line "きっとすごいトレー"
@@ -291,8 +286,7 @@ Route40StandingYoungsterText:
 	done
 
 MeetMonicaText:
-	text "きっとやれるはずさ"
-	line "。"
+	text "きっとやれるはずさ。"
 	cont "ツキコ「はじめまし"
 	cont "て。"
 
@@ -310,8 +304,7 @@ MonicaGaveGiftText:
 	line "ツキコ「この道具は"
 	cont "飛行タイプのわざの"
 
-	para "いりょくをあげるわ"
-	line "。"
+	para "いりょくをあげるわ。"
 	cont "とりポケモンに"
 	done
 

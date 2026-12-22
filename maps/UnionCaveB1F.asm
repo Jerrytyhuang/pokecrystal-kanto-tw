@@ -99,8 +99,7 @@ HikerLeonardAfterBattleText:
 	para "よかったら"
 	line "すんでいいぞ。"
 	para "場所は"
-	line "たっぷりあるからな"
-	cont "。"
+	line "たっぷりあるからな。"
 	done
 
 PokemaniacAndrewSeenText:
@@ -114,11 +113,9 @@ PokemaniacAndrewBeatenText:
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "ぼくとポケモンだけ"
-	line "。"
+	text "ぼくとポケモンだけ。"
 	cont "それだけで"
-	cont "しあわせすぎるんだ"
-	cont "。"
+	cont "しあわせすぎるんだ。"
 	done
 
 PokemaniacCalvinSeenText:
@@ -135,8 +132,7 @@ PokemaniacCalvinBeatenText:
 
 PokemaniacCalvinAfterBattleText:
 	text "研究のせいかを"
-	line "はっぴょうしなきゃ"
-	cont "。"
+	line "はっぴょうしなきゃ。"
 	para "ウツギ博士みたいに"
 	line "ゆうめいになれるか"
 	cont "も。"

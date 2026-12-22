@@ -111,8 +111,7 @@ PalletTownOakCaughtText:
 	cont "ゃ。"
 
 	para "モンスターボールで"
-	line "つかまえておいたぞ"
-	cont "。"
+	line "つかまえておいたぞ。"
 	done
 
 PalletTownOakComeWithMeText:
@@ -124,21 +123,18 @@ PalletTownOakComeWithMeText:
 	line "自分のポケモンがい"
 	cont "る。"
 
-	para "そうだ！ついてこい"
-	line "！"
+	para "そうだ！ついてこい！"
 	done
 
 PalletTownTeacherText:
-	text "わたしも育ててるわ"
-	line "。"
+	text "わたしも育ててるわ。"
 
 	para "つよくなれば"
 	line "守ってくれるわ。"
 	done
 
 PalletTownFisherText:
-	text "科学の力ってすげー"
-	line "！"
+	text "科学の力ってすげー！"
 
 	para "パソコンに道具や"
 	line "ポケモンを預けられ"

@@ -47,8 +47,7 @@ Route10Pokecenter1FGymGuideText:
 
 	para "何かぬすまれたみた"
 	line "いで"
-	cont "取り返したいらしい"
-	cont "。"
+	cont "取り返したいらしい。"
 	done
 
 Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
@@ -62,11 +61,9 @@ Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
 
 Route10Pokecenter1FCooltrainerFText:
 	text "外に出ると大きな"
-	line "建物の屋根が見える"
-	cont "。"
+	line "建物の屋根が見える。"
 
-	para "そこが無人発電所だ"
-	line "。"
+	para "そこが無人発電所だ。"
 	done
 
 Route10Pokecenter1F_MapEvents:

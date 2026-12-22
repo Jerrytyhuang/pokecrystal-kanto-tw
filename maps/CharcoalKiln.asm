@@ -97,8 +97,7 @@ CharcoalKilnBossText2:
 	cont "かえって"
 	cont "こないんだ。"
 	para "あの なまけものめ"
-	line "どこへ いったんだ"
-	cont "？"
+	line "どこへ いったんだ？"
 	done
 
 CharcoalKilnBossText3:

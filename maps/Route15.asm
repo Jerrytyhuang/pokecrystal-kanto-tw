@@ -94,8 +94,7 @@ TeacherColetteBeatenText:
 
 TeacherColetteAfterBattleText:
 	text "先生になる前は"
-	line "よく忘れ物をしたわ"
-	cont "。"
+	line "よく忘れ物をしたわ。"
 	done
 
 TeacherHillarySeenText:
@@ -170,8 +169,7 @@ SchoolboyBillyBeatenText:
 
 SchoolboyBillyAfterBattleText:
 	text "学校でポケモンを"
-	line "教えるなら一番だな"
-	cont "！"
+	line "教えるなら一番だな！"
 	done
 
 Route15SignText:

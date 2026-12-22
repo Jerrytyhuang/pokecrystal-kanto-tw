@@ -53,5 +53,5 @@ RalphGenericText:
 	text "ポケモンは"
 	line "元気か？ちゃんと"
 	cont "かわいがってやるん"
-	cont "だ ぞ。！"
+	cont "だ ぞ！"
 	done

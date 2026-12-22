@@ -79,8 +79,7 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "わしが四天王シバだ"
-	line "。"
+	text "わしが四天王シバだ。"
 
 	para "自分とポケモンの"
 	line "可能性を信じて"
@@ -110,8 +109,7 @@ BrunoScript_BrunoBeforeText:
 
 BrunoScript_BrunoBeatenText:
 	text "なぜだ？"
-	line "わしらが負けるとは"
-	cont "？"
+	line "わしらが負けるとは？"
 	done
 
 BrunoScript_BrunoDefeatText:

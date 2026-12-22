@@ -37,8 +37,7 @@ JackGreetText:
 	done
 
 JackGreetDayText:
-	text "<PLAY_G>こんにちは"
-	line "！"
+	text "<PLAY_G>こんにちは！"
 
 	para "ぼくだよ、@"
 	text_ram wStringBuffer3

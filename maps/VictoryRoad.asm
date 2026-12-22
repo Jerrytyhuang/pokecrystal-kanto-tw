@@ -248,8 +248,7 @@ VictoryRoadEthanAfterText:
 	text "ヒビキ「12ひきもの"
 	line "せいえいをたおすと"
 	cont "は"
-	cont "さすが<PLAYER>だな"
-	cont "！"
+	cont "さすが<PLAYER>だな！"
 	para "セキエイこうげんは"
 	line "もうすぐだ、"
 	cont "がんばれ！"
@@ -260,8 +259,7 @@ VictoryRoadRivalBeforeText:
 
 	para "……ポケモンリーグ"
 	line "に"
-	cont "ちょうせんするきか"
-	cont "？"
+	cont "ちょうせんするきか？"
 
 	para "……わらわせるな。"
 

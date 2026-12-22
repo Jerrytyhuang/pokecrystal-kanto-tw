@@ -17,8 +17,7 @@ Route36RuinsOfAlphGateOfficerText:
 	text "案内せきをだれが"
 	line "なんのためにつくっ"
 	cont "た"
-	cont "のかきにならないか"
-	cont "？"
+	cont "のかきにならないか？"
 	done
 
 Route36RuinsOfAlphGateGrampsText:

@@ -68,8 +68,7 @@ CopycatsHouse1FPokefanFText_ReturnedMachinePart:
 	done
 
 CopycatsHouse1FBlisseyText:
-	text "ハピナス:ハピナー"
-	line "！"
+	text "ハピナス:ハピナー！"
 	done
 
 CopycatsHouse1F_MapEvents:

@@ -343,8 +343,7 @@ OaksLabOakAfterGiveText:
 	done
 
 OaksLabRivalWantsOneText:
-	text "？？？「じいちゃん"
-	line "！"
+	text "？？？「じいちゃん！"
 	cont "まちくたびれた"
 	cont "ぞ！"
 
@@ -373,8 +372,7 @@ OaksLabOakRivalNamedText:
 	done
 
 OaksLabRivalTakesEeveeText:
-	text "<RIVAL>「やったぜ"
-	line "！"
+	text "<RIVAL>「やったぜ！"
 	cont "イーブイ"
 	cont "もらうぞ！"
 
@@ -503,8 +501,7 @@ OaksLabGiveBallsText:
 	line "わけて やろう。"
 
 	para "野生の ポケモンに"
-	line "なげて つかまえろ"
-	cont "。"
+	line "なげて つかまえろ。"
 	done
 
 OaksLabAfterBallsText:
@@ -523,8 +520,7 @@ OaksLabOakCallsPlayerText:
 	done
 
 OaksLabOakChampionText:
-	text "オーキド「<PLAYER>"
-	line "、"
+	text "オーキド「<PLAYER>、"
 	cont "でんどういり"
 	cont "おめでとう！"
 
@@ -549,8 +545,7 @@ OaksLabOakChampionText:
 
 OaksLabOakWaterfallText:
 	text "たきのぼり じゃ。"
-	line "たきを のぼれるぞ"
-	cont "。"
+	line "たきを のぼれるぞ。"
 
 	para "22ばん道路の"
 	line "うけつけから"
@@ -580,13 +575,11 @@ OaksLabOakGoToJohtoText:
 	done
 
 OaksLabOakCheckDexText:
-	text "オーキド「そうじゃ"
-	line "、"
+	text "オーキド「そうじゃ、"
 	cont "ずかんの ぐあいは"
 	cont "どうじゃ？"
 
-	para "みせて くれるかな"
-	line "？"
+	para "みせて くれるかな？"
 	done
 
 OaksLabOakAfterDexText:

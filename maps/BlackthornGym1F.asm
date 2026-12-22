@@ -180,8 +180,7 @@ ClairText_GoToDragonsDen:
 
 	para "負けたとはいえ、"
 	line "ポケモンリーグに"
-	cont "いどむ資格はないわ"
-	cont "。"
+	cont "いどむ資格はないわ。"
 
 	para "そう、りゅうつかい"
 	line "の"
@@ -202,8 +201,7 @@ ClairText_GoToDragonsDen:
 	cont "あなたを認めて"
 
 	para "このジムバッジに"
-	line "ふさわしいと認める"
-	cont "！"
+	line "ふさわしいと認める！"
 	done
 
 ClairText_TooMuchToExpect:
@@ -222,8 +220,7 @@ BlackthornGymClairText_YouKeptMeWaiting:
 
 BlackthornGymText_ReceivedTM24:
 	text "<PLAYER>は"
-	line "わざマシン24を得た"
-	cont "！"
+	line "わざマシン24を得た！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
@@ -251,8 +248,7 @@ BlackthornGymClairText_League:
 	cont "しょ？"
 
 	para "場所を知らない"
-	line "わけじゃないわよね"
-	cont "？"
+	line "わけじゃないわよね？"
 
 	para "ここからまず"
 	line "ワカバタウンへもど"
@@ -304,11 +300,9 @@ CooltrainermMikeBeatenText:
 CooltrainermMikeAfterBattleText:
 	text "自分に足りないもの"
 	line "が"
-	cont "分かった気がするわ"
-	cont "。"
+	cont "分かった気がするわ。"
 
-	para "教えてくれて感謝ね"
-	line "！"
+	para "教えてくれて感謝ね！"
 	done
 
 CooltrainerfLolaSeenText:
@@ -319,8 +313,7 @@ CooltrainerfLolaSeenText:
 	line "満ちあふれている。"
 
 	para "本気でいどまないと"
-	line "勝つことはできぬぞ"
-	cont "。"
+	line "勝つことはできぬぞ。"
 	done
 
 CooltrainerfLolaBeatenText:
@@ -342,8 +335,7 @@ BlackthornGymGuideText:
 
 	para "イブキが使うのは"
 	line "神秘的で神聖な"
-	cont "ドラゴンポケモンだ"
-	cont "。"
+	cont "ドラゴンポケモンだ。"
 
 	para "ダメージをあたえる"
 	line "のも"

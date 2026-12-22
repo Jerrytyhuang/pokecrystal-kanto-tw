@@ -560,8 +560,7 @@ Route32CooltrainerMText_UnusedSproutTower:
 	para "キキョウシティにき"
 	line "たら"
 	cont "みんなそこで"
-	cont "しゅぎょうするんだ"
-	cont "。"
+	cont "しゅぎょうするんだ。"
 	para "トレーナーのきほん"
 	line "だ。"
 	cont "マダツボミのとうへ"
@@ -583,8 +582,7 @@ Route32CooltrainerMText_HaveThisSeed:
 	para "しっかりきたえた"
 	line "みたいだな。"
 	para "ジムのしゅぎょうが"
-	line "やくだったんだろう"
-	cont "。"
+	line "やくだったんだろう。"
 	para "これをやろう、"
 	line "キキョウの記念だ。"
 	para "くさタイプのわざが"
@@ -633,8 +631,7 @@ FisherJustinAfterText:
 	text "れいせい、"
 	line "ちんちゃく…"
 	cont "つりとポケモンの"
-	cont "しんずいはおなじだ"
-	cont "。"
+	cont "しんずいはおなじだ。"
 	done
 
 FisherRalph1SeenText:
@@ -696,8 +693,7 @@ Route32UnusedFisher2SeenText: ; unreferenced
 
 Route32UnusedFisher2BeatenText: ; unreferenced
 	text "うむ。"
-	line "こんかいはふうんか"
-	cont "。"
+	line "こんかいはふうんか。"
 	done
 
 Route32UnusedFisher2AfterText: ; unreferenced
@@ -709,8 +705,7 @@ Route32UnusedFisher2AfterText: ; unreferenced
 
 FisherHenrySeenText:
 	text "ぼくのポケモン？"
-	line "いまつったばかりさ"
-	cont "！"
+	line "いまつったばかりさ！"
 	done
 
 FisherHenryBeatenText:
@@ -737,8 +732,7 @@ YoungsterAlbertBeatenText:
 
 YoungsterAlbertAfterText:
 	text "すきなポケモンで"
-	line "さい今日になるんだ"
-	cont "。"
+	line "さい今日になるんだ。"
 	para "みんなが使ってる"
 	line "強いだけのやつは"
 	cont "つかわないぞ。"
@@ -788,8 +782,7 @@ PicnickerLiz1SeenText:
 	para "え？勝負？"
 	line "電話ちゅうなのよ。"
 	para "まあいいわ。"
-	line "てみじかにしてよね"
-	cont "。"
+	line "てみじかにしてよね。"
 	done
 
 PicnickerLiz1BeatenText:
@@ -805,10 +798,8 @@ PicnickerLiz1AfterText:
 
 BirdKeeperPeterSeenText:
 	text "そのバッジ！"
-	line "キキョウのものだな"
-	cont "！"
-	para "ハヤトにかてたのか"
-	line "？"
+	line "キキョウのものだな！"
+	para "ハヤトにかてたのか？"
 	done
 
 BirdKeeperPeterBeatenText:
@@ -857,8 +848,7 @@ MeetFriedaText:
 	done
 
 FriedaGivesGiftText:
-	text "どくバリをあげるね"
-	line "！"
+	text "どくバリをあげるね！"
 	done
 
 FriedaGaveGiftText:
@@ -885,8 +875,7 @@ FriedaFridayText:
 
 FriedaNotFridayText:
 	text "カネコ:今日って"
-	line "きん曜日じゃないの"
-	cont "？"
+	line "きん曜日じゃないの？"
 	para "きん曜日じゃないと"
 	line "たいくつだわ！"
 	done

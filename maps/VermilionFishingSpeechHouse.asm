@@ -39,8 +39,7 @@ FishingDudesHousePhotoText:
 	text "つりをしている人の"
 	line "写真だ……"
 
-	para "たのしそうにみえる"
-	line "。"
+	para "たのしそうにみえる。"
 	done
 
 VermilionFishingSpeechHouse_MapEvents:

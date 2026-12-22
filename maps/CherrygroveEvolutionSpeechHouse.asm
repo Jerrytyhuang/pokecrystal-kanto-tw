@@ -27,16 +27,13 @@ CherrygroveEvolutionSpeechHouseBookshelf:
 CherrygroveEvolutionSpeechHouseYoungsterText:
 	text "ポケモンは戦って"
 	line "けいけんをつむと"
-	cont "すがたを変えるんだ"
-	cont "。"
+	cont "すがたを変えるんだ。"
 	done
 
 CherrygroveEvolutionSpeechHouseLassText:
-	text "ポケモンが変えるの"
-	line "？"
+	text "ポケモンが変えるの？"
 	para "もし本当なら"
-	line "びっくりしちゃうわ"
-	cont "！"
+	line "びっくりしちゃうわ！"
 	done
 
 CherrygroveEvolutionSpeechHouse_MapEvents:

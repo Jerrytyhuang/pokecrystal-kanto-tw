@@ -48,8 +48,7 @@ LavenderTownPokefanMText:
 	text "立派な建物だろう？"
 
 	para "カントーの"
-	line "ラジオとうなんだよ"
-	cont "。"
+	line "ラジオとうなんだよ。"
 	done
 
 LavenderTownTeacherText:
@@ -63,8 +62,7 @@ LavenderTownGrampsText:
 	text "亡くなったポケモン"
 	line "の"
 	cont "たましいをしのんで"
-	cont "みんなここに来るの"
-	cont "。"
+	cont "みんなここに来るの。"
 	done
 
 LavenderTownYoungsterText:

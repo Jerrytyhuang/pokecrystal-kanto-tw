@@ -40,13 +40,11 @@ GoldenrodDeptStore1FGentlemanText:
 	line "か"
 	cont "もらえない物もある"
 	cont "の。"
-	cont "。"
 	done
 
 GoldenrodDeptStore1FPokefanFText:
 	text "今日もはりきって"
-	line "おかいものするわよ"
-	cont "！"
+	line "おかいものするわよ！"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:

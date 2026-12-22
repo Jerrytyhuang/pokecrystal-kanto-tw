@@ -106,8 +106,7 @@ FarmerMText_SickCow:
 	para "きのみをたくさん"
 	line "あげればまたいっぱ"
 	cont "いの"
-	cont "ミルクをだすはずさ"
-	cont "。"
+	cont "ミルクをだすはずさ。"
 	done
 
 FarmerMText_BuyMilk:
@@ -115,8 +114,7 @@ FarmerMText_BuyMilk:
 	line "いっぽんどうだい？"
 
 	para "わしじまんの"
-	line "かんばんミルクだよ"
-	cont "。"
+	line "かんばんミルクだよ。"
 
 	para "ポケモンにのませれ"
 	line "ば"
@@ -133,14 +131,12 @@ FarmerMText_GotMilk:
 
 FarmerMText_NoMoney:
 	text "悪いが"
-	line "おかねがたりないぞ"
-	cont "！"
+	line "おかねがたりないぞ！"
 	done
 
 FarmerMText_NoRoom:
 	text "持ち物が"
-	line "いっぱいみたいだね"
-	cont "。"
+	line "いっぱいみたいだね。"
 	done
 
 FarmerMText_NoSale:
@@ -178,8 +174,7 @@ FarmerFText_HealedMiltank:
 
 Text_ReceivedTM13: ; unreferenced
 	text "<PLAYER>は"
-	line "わざマシン13をえた"
-	cont "！"
+	line "わざマシン13をえた！"
 	done
 
 FarmerFText_SnoreSpeech:

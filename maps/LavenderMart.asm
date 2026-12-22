@@ -35,11 +35,9 @@ LavenderMartPokefanMText:
 LavenderMartRockerText:
 	text "ジョウトのヒワダに"
 	line "ボールを手作りする"
-	cont "職人がいるらしいよ"
-	cont "。"
+	cont "職人がいるらしいよ。"
 
-	para "いくつか欲しいなあ"
-	line "！"
+	para "いくつか欲しいなあ！"
 	done
 
 LavenderMart_MapEvents:

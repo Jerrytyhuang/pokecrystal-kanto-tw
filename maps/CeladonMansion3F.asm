@@ -159,8 +159,7 @@ GameFreakCharacterDesignerText:
 	text "ふたごちゃんって"
 	line "かわいいよね？"
 
-	para "ミカンもかわいいな"
-	line "。"
+	para "ミカンもかわいいな。"
 
 	para "ああ、だいすきだ！"
 	done

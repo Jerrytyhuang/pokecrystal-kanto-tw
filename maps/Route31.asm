@@ -318,8 +318,7 @@ Text_Route31SleepyMan:
 Text_Route31SleepyManGotMail:
 	text "ん？"
 	line "なんだ？"
-	para "ぼくへのメールかい"
-	line "？"
+	para "ぼくへのメールかい？"
 	cont "<PLAYER>はメールを"
 	done
 
@@ -360,8 +359,7 @@ Text_Route31DescribeNightmare:
 	done
 
 Text_Route31WrongMail:
-	text "ぼくあてじゃないよ"
-	line "。"
+	text "ぼくあてじゃないよ。"
 	cont "このポケモンになに"
 	cont "か"
 	done
@@ -391,8 +389,7 @@ Route31YoungsterText:
 	cont "よく育てて"
 	para "ハヤトにいどむぞ。"
 	line "キキョウシティの"
-	para "ジムリーダーなんだ"
-	line "。"
+	para "ジムリーダーなんだ。"
 	cont "31ばん道路"
 	done
 

@@ -46,8 +46,7 @@ OlivineLighthouse3FEther:
 	itemball ETHER
 
 BirdKeeperTheoSeenText:
-	text "なにをしにきたんだ"
-	line "？"
+	text "なにをしにきたんだ？"
 	cont "ひやかしなら"
 	cont "さっさとかえれ！"
 	done
@@ -84,8 +83,7 @@ SailorTerrellBeatenText:
 SailorTerrellAfterBattleText:
 	text "アサギにもどるたび"
 	line "に"
-	cont "ジムをのぞくんだが"
-	cont "、"
+	cont "ジムをのぞくんだが、"
 
 	para "いつのまにか"
 	line "リーダーの使う"

@@ -32,10 +32,8 @@ RedsHouse2FN64Text:
 	line "スーファミであそん"
 	cont "だ！"
 
-	para "そろそろでかけよう"
-	line "。"
-	cont "遊んでるひまはない"
-	cont "！"
+	para "そろそろでかけよう。"
+	cont "遊んでるひまはない！"
 	done
 
 RedsHouse2FPCText:

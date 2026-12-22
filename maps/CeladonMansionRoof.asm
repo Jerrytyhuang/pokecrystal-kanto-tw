@@ -27,8 +27,7 @@ CeladonMansionRoofGraffitiText:
 	line "…"
 
 	para "<PLAYER>は"
-	line "ヒゲをかきくわえた"
-	cont "！"
+	line "ヒゲをかきくわえた！"
 	done
 
 CeladonMansionRoof_MapEvents:

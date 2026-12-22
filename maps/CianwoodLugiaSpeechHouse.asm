@@ -30,8 +30,7 @@ CianwoodLugiaSpeechHouseTeacherText:
 
 	para "あのしまには伝説の"
 	line "うみの生き物が"
-	cont "ひそんでるらしいぜ"
-	cont "。"
+	cont "ひそんでるらしいぜ。"
 	done
 
 CianwoodLugiaSpeechHouseLassText:

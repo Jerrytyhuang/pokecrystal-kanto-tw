@@ -122,7 +122,7 @@ MrFujisHouseG1LittleGirlScriptText:
 	line "の！"
 	para "捨てられたり親のな"
 	line "いポケモンのお世話"
-	cont "よ。！"
+	cont "よ！"
 	done
 
 MrFujisHouseG1PokedexText:

@@ -421,8 +421,7 @@ GoldenrodUndergroundHiddenAntidote:
 SupernerdEricSeenText:
 	text "ゲームコーナーから"
 	line "……"
-	para "追い出されちまった"
-	line "。"
+	para "追い出されちまった。"
 	cont "ポケモンでイカサマ"
 	cont "…"
 	done
@@ -442,7 +441,6 @@ SupernerdTeruSeenText:
 	line "考えてるかい？"
 	para "相性がわかれば"
 	line "戦いやすくなるよ！"
-	cont "。"
 	done
 
 SupernerdTeruBeatenText:
@@ -458,8 +456,7 @@ SupernerdTeruAfterBattleText:
 
 PokemaniacIssacSeenText:
 	text "さんぱつしたばかり"
-	line "の"
-	cont "！"
+	line "の！"
 	para "ポケモンがどれだけ"
 	line "強いか見せてやる！"
 	done
@@ -471,8 +468,7 @@ PokemaniacIssacBeatenText:
 PokemaniacIssacAfterBattleText:
 	text "ポケモンをさんぱつ"
 	line "して"
-	cont "あげるとすごく"
-	cont "。"
+	cont "あげるとすごく。"
 	done
 
 PokemaniacDonaldSeenText:
@@ -496,8 +492,7 @@ PokemaniacDonaldAfterBattleText:
 	cont "つ"
 	cont "めずらしいポケモン"
 	cont "を見たら"
-	cont "電話で教えてくれる"
-	cont "。"
+	cont "電話で教えてくれる。"
 	done
 
 GoldenrodUndergroundTheDoorsLockedText:
@@ -557,8 +552,7 @@ GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "ポケモンサロンへ"
-	line "！"
+	text "ポケモンサロンへ！"
 	para "さんぱつ兄弟のうち"
 	line "料金が安い方の"
 	cont "弟の方だよ。"
@@ -569,8 +563,7 @@ GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
 
 GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
 	text "どのポケモンを"
-	line "カッコよくしようか"
-	cont "？"
+	line "カッコよくしようか？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
@@ -589,8 +582,7 @@ GoldenrodUndergroundYoungerHaircutBrotherHowDisappointingText:
 
 GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
 	text "お金が少し"
-	line "足りないみたいだね"
-	cont "。"
+	line "足りないみたいだね。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:

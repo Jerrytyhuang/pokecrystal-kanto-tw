@@ -80,8 +80,7 @@ AlanReminderText:
 
 AlanComePickUpGiftText:
 	text "しゅくだいもあるし"
-	line "すぐにとりにきて"
-	cont "？"
+	line "すぐにとりにきて？"
 
 	para "もらえる？@"
 	text_ram wStringBuffer5

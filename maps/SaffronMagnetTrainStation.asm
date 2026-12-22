@@ -131,8 +131,7 @@ SaffronMagnetTrainStationOfficerTrainIsntOperatingText:
 
 SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
 	text "コガネシティ行きが"
-	line "間もなく発車します"
-	cont "。"
+	line "間もなく発車します。"
 
 	para "ご乗車ですか？"
 	done
@@ -141,8 +140,7 @@ SaffronMagnetTrainStationOfficerRightThisWayText:
 	text "リニアパスを"
 	line "拝見いたします。"
 
-	para "どうぞお進み下さい"
-	line "。"
+	para "どうぞお進み下さい。"
 	done
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
@@ -179,13 +177,11 @@ SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart:
 
 SaffronMagnetTrainStationTeacherText:
 	text "駅ができる前、"
-	line "あそこに家があった"
-	cont "。"
+	line "あそこに家があった。"
 
 	para "モノマネむすめとい"
 	line "う"
-	cont "女の子が住んでいた"
-	cont "。"
+	cont "女の子が住んでいた。"
 	done
 
 SaffronMagnetTrainStationLassText:
@@ -193,8 +189,7 @@ SaffronMagnetTrainStationLassText:
 	line "私は持ってるよ！"
 
 	para "ヤマブキの人は"
-	line "みんな持ってるんだ"
-	cont "。"
+	line "みんな持ってるんだ。"
 	done
 
 SaffronMagnetTrainStation_MapEvents:

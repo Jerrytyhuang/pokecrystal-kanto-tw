@@ -62,8 +62,7 @@ TohjoFallsCaveGiovanniIntroText:
 
 TohjoFallsCaveGiovanniAcceptText:
 	text "いいだろう！"
-	line "じつりょくをみせろ"
-	cont "！"
+	line "じつりょくをみせろ！"
 	done
 
 TohjoFallsCaveGiovanniWinText:

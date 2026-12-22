@@ -155,8 +155,7 @@ GoldenrodPokecomCenterWelcomeToTradeCornerText: ; unreferenced
 	line "トレードコーナーで"
 	cont "す"
 	para "遠くの人とポケモン"
-	line "を交換できますよ"
-	cont "。"
+	line "を交換できますよ。"
 	done
 
 GoldenrodPokecomCenterWeMustHoldYourMonText: ; unreferenced
@@ -207,16 +206,14 @@ GoldenrodPokecomCenterYourMonHasBeenReceivedText: ; unreferenced
 	para "相手が見つかるまで"
 	line "少し時間がかかりま"
 	cont "す"
-	cont "またおこしください"
-	cont "。"
+	cont "またおこしください。"
 	done
 
 GoldenrodPokecomCenterYouHaveOnlyOneMonText: ; unreferenced
 	text "おや？手持ちが"
 	line "1ひきだけですよ。"
 	para "もう少し連れて"
-	line "また来てくださいね"
-	cont "。"
+	line "また来てくださいね。"
 	done
 
 GoldenrodPokecomCenterWeHopeToSeeYouAgainText: ; unreferenced
@@ -236,16 +233,14 @@ GoldenrodPokecomCenterCantAcceptLastMonText: ; unreferenced
 GoldenrodPokecomCenterCantAcceptEggText: ; unreferenced
 	text "すみません、"
 	line "タマゴは"
-	cont "お預かりできません"
-	cont "。"
+	cont "お預かりできません。"
 	done
 
 GoldenrodPokecomCenterCantAcceptAbnormalMonText: ; unreferenced
 	text "おや？このポケモン"
 	line "は"
 	cont "少し異常があるため"
-	cont "お預かりできません"
-	cont "。"
+	cont "お預かりできません。"
 	done
 
 GoldenrodPokecomCenterAlreadyHoldingMonText: ; unreferenced
@@ -270,8 +265,7 @@ GoldenrodPokecomCenterTradePartnerHasBeenFoundText: ; unreferenced
 
 GoldenrodPokecomCenterItsYourNewPartnerText: ; unreferenced
 	text "新しい仲間です。"
-	para "可愛がってあげてね"
-	line "！"
+	para "可愛がってあげてね！"
 	para "またどうぞ！"
 	done
 
@@ -300,8 +294,7 @@ GoldenrodPokecomCenterYourMonIsLonelyText: ; unreferenced
 	line "手が"
 	cont "現れませんでした。"
 	para "長く預かっていて"
-	line "さびしそうでしたよ"
-	cont "。"
+	line "さびしそうでしたよ。"
 	para "いったんお返し"
 	line "しますね。"
 	done
@@ -319,15 +312,13 @@ GoldenrodPokecomCenterRecentlyLeftYourMonText: ; unreferenced
 	text "おや？まだ預けて"
 	line "間もないようです。"
 	cont "しばらくしてからど"
-	cont "うぞ"
-	cont "。"
+	cont "うぞ。"
 	done
 
 GoldenrodPokecomCenterSaveBeforeTradeCornerText: ; unreferenced
 	text "通信センター接続前"
 	line "に"
-	cont "レポートを書きます"
-	cont "。"
+	cont "レポートを書きます。"
 	cont "よろしいですか？"
 	done
 
@@ -343,8 +334,7 @@ GoldenrodPokecomCenterTradeCanceledText: ; unreferenced
 
 GoldenrodPokecomCenterEggTicketText: ; unreferenced
 	text "あっ！"
-	para "タマゴけんをお持ち"
-	line "！"
+	para "タマゴけんをお持ち！"
 	para "特別なポケモンと"
 	line "交換できる特別な"
 	cont "チケットですよ！"
@@ -359,10 +349,8 @@ GoldenrodPokecomCenterOddEggBriefingText: ; unreferenced
 	para "でも今回は特別に"
 	line "すぐおわたしできる"
 	para "不思議なタマゴを"
-	line "ご用意してあります"
-	cont "！"
-	cont "今すぐわたせますよ"
-	cont "！"
+	line "ご用意してあります！"
+	cont "今すぐわたせますよ！"
 	para "おくの部屋から選ん"
 	line "で"
 	cont "ください。タマゴが"
@@ -376,18 +364,15 @@ GoldenrodPokecomCenterPleaseWaitAMomentText: ; unreferenced
 
 GoldenrodPokecomCenterHereIsYourOddEggText: ; unreferenced
 	text "お待たせしました！"
-	line "不思議なタマゴです"
-	cont "！"
-	para "どうぞお受け取りを"
-	line "！"
+	line "不思議なタマゴです！"
+	para "どうぞお受け取りを！"
 	para "愛情たっぷりに"
 	line "育ててくださいね。"
 	done
 
 GoldenrodPokecomCenterNoEggTicketServiceText: ; unreferenced
 	text "申し訳ありません。"
-	line "ただいま準備中です"
-	cont "。"
+	line "ただいま準備中です。"
 	done
 
 GoldenrodPokecomCenterNewsMachineText: ; unreferenced
@@ -403,8 +388,7 @@ GoldenrodPokecomCenterNewsMachineExplanationText: ; unreferenced
 	text "ポケモンニュースは"
 	line "トレーナーのレポー"
 	cont "ト"
-	cont "から集めたニュース"
-	cont "。"
+	cont "から集めたニュース。"
 	para "よみこむとあなたの"
 	line "データも送信される"
 	cont "ことがあります。"
@@ -439,21 +423,17 @@ GoldenrodPokecomCenterNoOldNewsText: ; unreferenced
 GoldenrodPokecomCenterCorruptedNewsDataText: ; unreferenced
 	text "データがこわれてい"
 	line "ます"
-	cont "再取得してください"
-	cont "。"
+	cont "再取得してください。"
 	done
 
 GoldenrodPokecomCenterMakingPreparationsText: ; unreferenced
-	text "ただいま準備中です"
-	line "。"
-	cont "またおこしください"
-	cont "。"
+	text "ただいま準備中です。"
+	cont "またおこしください。"
 	done
 
 GoldenrodPokecomCenterSaveBeforeNewsMachineText: ; unreferenced
 	text "起動前にレポートを"
 	line "書きます。"
-	cont "。"
 	done
 
 GoldenrodPokecomCenterPerson1Text: ; unreferenced
@@ -468,18 +448,14 @@ GoldenrodPokecomCenterPerson2Text: ; unreferenced
 	line "面白い思いつき！"
 	para "ポッポにメールを持"
 	line "た"
-	cont "せて交換に出すの"
-	cont "！"
-	cont "！"
+	cont "せて交換に出すの！"
 	para "みんながやれば"
 	line "いろんな人とメール"
 	cont "交換できるわ！"
 	para "名付けてポッポメー"
-	line "ル"
-	cont "！"
+	line "ル！"
 	para "流行ったら友達が"
 	line "たくさんできそう！"
-	cont "！"
 	done
 
 GoldenrodPokecomCenterPerson3Text: ; unreferenced
@@ -504,17 +480,14 @@ GoldenrodPokecomCenterPerson5Text: ; unreferenced
 	line "もらったんだけど、"
 	cont "名前がスタンリーな"
 	cont "の"
-	para "パパと同じ名前だわ"
-	line "！"
-	cont "！"
+	para "パパと同じ名前だわ！"
 	done
 
 GoldenrodPokecomCenterPerson6Text: ; unreferenced
 	text "ニュースマシンって"
 	line "何"
 	para "ラジオよりも広い"
-	line "ニュースがとどくの"
-	cont "？"
+	line "ニュースがとどくの？"
 	done
 
 GoldenrodPokecomCenterPerson7Text: ; unreferenced
@@ -527,9 +500,7 @@ GoldenrodPokecomCenterPerson7Text: ; unreferenced
 	done
 
 GoldenrodPokecomCenterPerson8Text: ; unreferenced
-	text "まだ使えないみたい"
-	line "。"
-	cont "。"
+	text "まだ使えないみたい。"
 	para "でも最せんたんの場"
 	line "所に"
 	cont "いち早く来られて"
@@ -540,8 +511,7 @@ GoldenrodPokecomCenterPerson9Text: ; unreferenced
 	text "友達がこの前ニュー"
 	line "ス"
 	cont "にのったの！"
-	cont "すごくびっくりした"
-	cont "！"
+	cont "すごくびっくりした！"
 	done
 
 GoldenrodPokecomCenterPerson10Text: ; unreferenced
@@ -557,9 +527,7 @@ GoldenrodPokecomCenterPerson11Text: ; unreferenced
 	cont "になったらみんなに"
 	cont "あこがれられるかな"
 	cont "あ。"
-	para "どうやったらのれる"
-	line "？"
-	cont "？"
+	para "どうやったらのれる？"
 	done
 
 GoldenrodPokecenter1FGameboyKidText:
@@ -567,8 +535,7 @@ GoldenrodPokecenter1FGameboyKidText:
 	line "通信対戦できるぞ。"
 	para "戦績がかべに出るか"
 	line "ら"
-	cont "絶対負けられないぞ"
-	cont "。"
+	cont "絶対負けられないぞ。"
 	done
 
 GoldenrodPokecomCenterPerson12Text: ; unreferenced
@@ -593,8 +560,7 @@ GoldenrodPokecenter1FLassText:
 	line "タイプの相性がある"
 	para "から、絶対無敵の"
 	line "ポケモンはいないの"
-	cont "さ"
-	cont "。"
+	cont "さ。"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseAcceptGSBallText:
@@ -603,15 +569,12 @@ GoldenrodPokeCenter1FLinkReceptionistPleaseAcceptGSBallText:
 	line "す"
 	para "特別なプレゼント、"
 	line "ジーエスボールが届"
-	cont "いてます"
-	cont "！"
-	para "どうぞお受け取りを"
-	line "！"
+	cont "いてます！"
+	para "どうぞお受け取りを！"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseDoComeAgainText:
-	text "またおこしください"
-	line "！"
+	text "またおこしください！"
 	done
 
 GoldenrodPokecomCenterSignText: ; unreferenced
@@ -638,8 +601,7 @@ GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
 	para "むすめがずっと欲し"
 	line "がって"
 	cont "るの。分けてくれな"
-	cont "い"
-	cont "？"
+	cont "い？"
 	done
 
 GoldenrodPokecenter1FAskGiveAwayAnEonMailText:
@@ -661,14 +623,12 @@ GoldenrodPokecenter1FPokefanFDaughterWillBeDelightedText:
 	done
 
 GoldenrodPokecenter1FPokefanFTooBadText:
-	text "あら、持ってないの"
-	line "？"
+	text "あら、持ってないの？"
 	cont "残念だわ。"
 	done
 
 GoldenrodPokecenter1FPokefanFAnotherTimeThenText:
-	text "そう……また今度ね"
-	line "。"
+	text "そう……また今度ね。"
 	cont "バイバイ！"
 	done
 

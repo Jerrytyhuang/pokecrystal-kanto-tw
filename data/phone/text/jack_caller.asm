@@ -16,7 +16,6 @@ JackDefeatedMonText:
 
 	para "じょうほう 交換の"
 	line "せいか が でたね。"
-	cont "。"
 	done
 
 JackLostAMonText:
@@ -83,7 +82,7 @@ JackStompTriviaText:
 	para "相手が「ちいさくな"
 	line "る」したら「ふみつ"
 	cont "け」のいりょくが"
-	cont "あがるよ。。"
+	cont "あがるよ。"
 	done
 
 JackGustTriviaText:

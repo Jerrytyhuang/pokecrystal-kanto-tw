@@ -75,8 +75,7 @@ BikerRileyBeatenText:
 	done
 
 BikerRileyAfterBattleText:
-	text "ちょうしにのるなよ"
-	line "、"
+	text "ちょうしにのるなよ、"
 	cont "ジョウトのこぞう！"
 	done
 

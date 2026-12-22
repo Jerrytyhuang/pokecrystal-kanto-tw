@@ -640,8 +640,7 @@ CameraGrunt1BeatenText:
 
 CameraGrunt2SeenText:
 	text "おれの番だぜ！"
-	line "もうにげられないぞ"
-	cont "！"
+	line "もうにげられないぞ！"
 	done
 
 CameraGrunt2BeatenText:
@@ -658,8 +657,7 @@ CameraGrunt2BeatenText:
 ScientistJedSeenText:
 	text "ここは昔、"
 	line "にんじゃの"
-	cont "かくれがだったのだ"
-	cont "。"
+	cont "かくれがだったのだ。"
 
 	para "しんにゅう者をまど"
 	line "わすわなが"
@@ -692,8 +690,7 @@ GruntM16SeenText:
 
 	para "ゆかにはわながびっ"
 	line "しり"
-	cont "しかけてあるからな"
-	cont "！"
+	cont "しかけてあるからな！"
 	done
 
 GruntM16BeatenText:

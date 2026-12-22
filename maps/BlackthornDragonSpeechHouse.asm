@@ -40,8 +40,7 @@ BlackthornDragonSpeechHouseGrannyText:
 	done
 
 BlackthornDragonSpeechHouseDratiniText:
-	text "ミニリュウ「ミュー"
-	line "！"
+	text "ミニリュウ「ミュー！"
 	done
 
 BlackthornDragonSpeechHouse_MapEvents:

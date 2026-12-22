@@ -172,7 +172,6 @@ TrainerMtMoon1FBugCatcher2AfterText:
 
 MtMoon1FZubatSignText:
 	text "きゅうけつに注意！"
-	line "！"
 	done
 MountMoonEra1_MapEvents:
 	db 0, 0 ; filler

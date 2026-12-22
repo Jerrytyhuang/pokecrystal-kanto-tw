@@ -23,8 +23,7 @@ AzaleaMartBugCatcherScript:
 AzaleaMartCooltrainerMText:
 	text "ここはスーパー球が"
 	line "売ってないから、"
-	cont "モンスター球だけか"
-	cont "。"
+	cont "モンスター球だけか。"
 	para "ガンテツさんに"
 	line "特製ボールを"
 	cont "作ってほしいなあ。"

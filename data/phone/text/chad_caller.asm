@@ -24,7 +24,6 @@ ChadDefeatedMonText:
 	para "毎日ちゃんと勉強"
 	line "してるから当然の"
 	cont "結果だね！"
-	cont "。"
 	done
 
 ChadLostAMonText:
@@ -83,8 +82,7 @@ ChadProfElmGossipText:
 	line "話をしてるよ。"
 
 	para "昔オーキド博士の"
-	line "助手だったんだって"
-	cont "！"
+	line "助手だったんだって！"
 
 	para "すごいよね！ぼくも"
 	line "うらやましいな！"

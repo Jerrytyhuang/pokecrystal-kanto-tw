@@ -149,8 +149,7 @@ GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
 	line "ますね。"
 	para "なかよしな 二人に"
 	line "ぴったりなわざマシ"
-	cont "ンよ"
-	cont "！"
+	cont "ンよ！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
@@ -172,7 +171,6 @@ GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
 	text "きっと ぴったりな"
 	line "わざマシンがあるわ"
 	cont "よ。"
-	cont "。"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
@@ -204,8 +202,7 @@ GoldenrodDeptStore5FLassText:
 GoldenrodDeptStore5FPokefanMText:
 	text "交換したポケモン"
 	line "の"
-	cont "名前はかえられない"
-	cont "。"
+	cont "名前はかえられない。"
 	para "まえの トレーナー"
 	line "の"
 	cont "おもいがこもってる"

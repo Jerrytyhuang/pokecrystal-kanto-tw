@@ -52,8 +52,7 @@ BattleTowerOutsideYoungsterText:
 	line "大きいなあ！"
 
 	para "きっとたくさんの"
-	line "ポケモンがいるよね"
-	cont "！"
+	line "ポケモンがいるよね！"
 	done
 
 BattleTowerOutsideBeautyText_NotYetOpen: ; unreferenced
@@ -90,8 +89,7 @@ BattleTowerOutsideSailorText:
 	para "勝つまでは絶対に"
 	line "やめられないぞ！"
 
-	para "全勝して優勝するぞ"
-	line "！"
+	para "全勝して優勝するぞ！"
 	cont "絶対に勝つんだ！"
 	done
 
@@ -114,8 +112,7 @@ BattleTowerOutsideText_DoorsClosed: ; unreferenced
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced
-	text "とびらが開いている"
-	line "！"
+	text "とびらが開いている！"
 	done
 
 BattleTowerOutside_MapEvents:
