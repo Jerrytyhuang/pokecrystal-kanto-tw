@@ -85,8 +85,7 @@
 
 | Release | 內含補丁 | 適用基準 ROM | 說明 |
 | :--- | :--- | :--- | :--- |
-| **[`v2026.12.22-jp`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v2026.12.22-jp)** | `pokecrystal-kanto-jp-from-jp-v10.zip`<br>`pokecrystal-kanto-jp-kana-from-jp-v10.zip` | **日版水晶 v1.0（`BXTJ`）**<br>`SHA-1: 95127b901bbce2407daf43cce9f45d4c27ef635d` | 最新日文漢字版（`kanto-jp`）與日文純假名版（`kanto-jp-kana`），各含雙向驗證通過的 `.bps` 與 `.ips` |
-| **[`v1.0-m7.4-multilang`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v1.0-m7.4-multilang)** | 繁中／英文／日文三版本補丁包 | **美版水晶 v1.0 / v1.1**<br>v1.0: `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`<br>v1.1: `f2f52230b536214ef7c9924f483392993e226cfb` | 適用官方美版水晶 ROM 的多語言補丁集合（亦包含於各分支 `patches/` 目錄） |
+| **[`v2026.12.22-all`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v2026.12.22-all)**（最新） | [`pokecrystal-kanto-tw-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-tw-v2026.12.22.zip)<br>[`pokecrystal-kanto-en-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-en-v2026.12.22.zip)<br>[`pokecrystal-kanto-jp-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-jp-v2026.12.22.zip)<br>[`pokecrystal-kanto-jp-kana-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-jp-kana-v2026.12.22.zip) | **繁中／英文**：美版水晶 v1.1 / v1.0<br>**日文漢字／純假名**：日版 `BXTJ` / 美版 v1.1<br>v1.1: `f2f52230b536214ef7c9924f483392993e226cfb`<br>v1.0: `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`<br>`BXTJ`: `95127b901bbce2407daf43cce9f45d4c27ef635d` | 3+1 全語言最新整合包（共 16 份 `.bps`／`.ips`），全部通過 100% 位元精確雙向還原驗證 |
 
 ```sh
 python3 tools-tw/apply_patch.py 你的基準水晶ROM.gbc 補丁檔案.bps 輸出.gbc
