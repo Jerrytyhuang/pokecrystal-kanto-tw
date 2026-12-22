@@ -20,6 +20,13 @@ OakSummitBoss:
 	reloadmapafterbattle
 	special FadeOutMusic
 	opentext
+	checkevent EVENT_GOT_HOENN_TICKET_FROM_OAK
+	iftrue .AfterTicket
+	writetext OakSummitGiveTicketText
+	promptbutton
+	verbosegiveitem HOENN_TICKET
+	setevent EVENT_GOT_HOENN_TICKET_FROM_OAK
+.AfterTicket:
 	writetext OakSummitLeavesText
 	waitbutton
 	closetext
@@ -51,6 +58,16 @@ OakSummitWinLossText:
 	text "おお<……> みごとじゃ！"
 	line "きみと ポケモンの きずな"
 	cont "たしかに みとどけたぞ！"
+	done
+
+OakSummitGiveTicketText:
+	text "みごとじゃ <PLAY_G>！"
+	line "その じつりょくを たたえて"
+	cont "これを きみに さずけよう。"
+
+	para "はるか みなみに ある"
+	line "ホウエンちほうへ わたる"
+	cont "ふねの チケットじゃ！"
 	done
 
 OakSummitLeavesText:
