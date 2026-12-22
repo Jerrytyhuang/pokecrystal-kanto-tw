@@ -142,7 +142,8 @@ DEF ITEM_19 EQU OAKS_PARCEL
 	const BASEMENT_KEY ; 85
 	const PASS         ; 86
 	const ITEM_87      ; 87
-	const ITEM_88      ; 88
+	const HOENN_TICKET ; 88
+DEF ITEM_88 EQU HOENN_TICKET
 	const ITEM_89      ; 89
 	const CHARCOAL     ; 8a
 	const BERRY_JUICE  ; 8b

@@ -136,7 +136,7 @@ ItemDescriptions:
 	dw BasementKeyDesc
 	dw PassDesc
 	dw TeruSama9Desc
-	dw TeruSama10Desc
+	dw HoennTicketDesc
 	dw TeruSama11Desc
 	dw CharcoalDesc
 	dw BerryJuiceDesc
@@ -786,8 +786,9 @@ PassDesc:
 TeruSama9Desc:
 	db   "?@"
 
-TeruSama10Desc:
-	db   "?@"
+HoennTicketDesc:
+	db   "A ticket for a"
+	next "ship to HOENN.@"
 
 TeruSama11Desc:
 	db   "?@"

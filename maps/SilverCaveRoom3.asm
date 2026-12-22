@@ -1,31 +1,38 @@
 	object_const_def
-	const SILVERCAVEROOM3_RED
+	const SILVERCAVEROOM3_OAK
 
 SilverCaveRoom3_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
 
-Red:
+OakSummitBoss:
 	special FadeOutMusic
 	faceplayer
 	opentext
-	writetext RedSeenText
+	writetext OakSummitSeenText
 	waitbutton
 	closetext
-	winlosstext RedWinLossText, RedWinLossText
-	loadtrainer RED, RED1
+	winlosstext OakSummitWinLossText, OakSummitWinLossText
+	loadtrainer POKEMON_PROF, OAK1
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
 	special FadeOutMusic
 	opentext
-	writetext RedLeavesText
+	checkevent EVENT_GOT_HOENN_TICKET_FROM_OAK
+	iftrue .AfterTicket
+	writetext OakSummitGiveTicketText
+	promptbutton
+	verbosegiveitem HOENN_TICKET
+	setevent EVENT_GOT_HOENN_TICKET_FROM_OAK
+.AfterTicket:
+	writetext OakSummitLeavesText
 	waitbutton
 	closetext
 	special FadeOutToBlack
 	special ReloadSpritesNoPalettes
-	disappear SILVERCAVEROOM3_RED
+	disappear SILVERCAVEROOM3_OAK
 	pause 15
 	special FadeInFromBlack
 	pause 30
@@ -34,18 +41,49 @@ Red:
 	credits
 	end
 
-RedSeenText:
-	text "<……>"
-	line "<……>"
+OakSummitSeenText:
+	text "Oh, <PLAY_G>!"
+	line "You've finally"
+	cont "made it here!"
+
+	para "You've conquered"
+	line "both KANTO and"
+	cont "JOHTO. Now let me"
+	cont "show you my best!"
+
+	para "I, YUKINARI OAK,"
+	line "once known as the"
+	cont "#MON CHAMPION,"
+	cont "will face you!"
 	done
 
-RedWinLossText:
-	text "…"
+OakSummitWinLossText:
+	text "Oh... Splendid!"
+	line "I have truly seen"
+	cont "your true bond!"
 	done
 
-RedLeavesText:
-	text "<……>"
-	line "<……>"
+OakSummitGiveTicketText:
+	text "Well done,"
+	line "<PLAY_G>!"
+
+	para "In honor of your"
+	line "strength, I give"
+	cont "you this gift."
+
+	para "It's a ticket for"
+	line "a ship bound for"
+	cont "the HOENN region!"
+	done
+
+OakSummitLeavesText:
+	text "Thank you,"
+	line "<PLAY_G>."
+	cont "That fired me up!"
+
+	para "Keep traveling"
+	line "with your #MON"
+	cont "and aim higher!"
 	done
 
 SilverCaveRoom3_MapEvents:
@@ -59,4 +97,4 @@ SilverCaveRoom3_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  9, 10, SPRITE_RED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Red, EVENT_RED_IN_MT_SILVER
+	object_event  9, 10, SPRITE_OAK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, OakSummitBoss, EVENT_RED_IN_MT_SILVER
