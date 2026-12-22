@@ -1,6 +1,6 @@
 # ポケットモンスター クリスタル・カントーへん（4 ブランチ たげんご プロジェクト）
 
-**げんご きりかえ（README）：** [繁體中文](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-tw) | [English](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-en) | [日本語（漢字）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp) | **にほんご（かな・いまここ）**
+**げんご きりかえ（README）：** [繁體中文](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.md) | [English](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.en.md) | [日本語（漢字）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.ja.md) | **にほんご（かな・いまここ）**
 
 [pret/pokecrystal](https://github.com/pret/pokecrystal)（ゲームボーイカラー エンジン）を ベースに つくった **ひえいり ファン かくちょう ROM ハック** です。ひょうじゅん **2 MB（MBC3＋RTC）** カセット 1 ぽんに **3 しゅうめ までの ながい ぼうけん** を ぜんぶ しゅうろく！ 1 しゅうめは ピカチュウと いっしょに マサラタウン（『ピカチュウばん』）から たびだち、2 しゅうめで ジョウトちほう（『クリスタルばん』）、3 しゅうめで きんぎん じだいの カントーへ。そして シロガネやまの てっぺんで さいしゅうボス **チャンピオン・ユキナリ** に いどめます。
 
