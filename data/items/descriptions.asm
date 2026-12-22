@@ -265,7 +265,7 @@ MasterBallDesc:
 
 UltraBallDesc:
 	db   "ポケモンがつかまえ"
-	next "やすい高性能な球。@"
+	next "やすい高性能ボール。@"
 
 BrightpowderDesc:
 	db   "相手の命中を下げ"
