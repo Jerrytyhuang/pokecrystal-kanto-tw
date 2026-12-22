@@ -1,6 +1,6 @@
 # ポケットモンスター クリスタル・カントー編（多言語 4 ブランチプロジェクト）
 
-**言語切替（README）：** [繁體中文](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-tw) | [English](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-en) | **日本語（漢字・現在）** | [にほんご（かな）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp-kana)
+**言語切替（README）：** [繁體中文](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.md) | [English](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.en.md) | **日本語（漢字・現在）** | [にほんご（かな）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.ja-kana.md)
 
 [pret/pokecrystal](https://github.com/pret/pokecrystal)（第 2 世代ゲームボーイカラーエンジン）をベースに制作した**非営利ファン拡張 ROM ハック**です。標準 **2 MB（MBC3＋RTC）** カートリッジ 1 本に**3 周目構成の壮大な物語**を収録——1 周目はピカチュウを連れた初代カントー（『ピカチュウ版』準拠）から始まり、2 周目でジョウト地方（『クリスタル版』本編）、3 周目で金銀時代のカントー地方へ進み、シロガネ山頂で最終ボス**チャンピオン・ユキナリ（大木雪成）**に挑みます。
 
