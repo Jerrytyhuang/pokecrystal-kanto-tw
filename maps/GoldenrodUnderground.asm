@@ -419,28 +419,30 @@ GoldenrodUndergroundHiddenAntidote:
 	hiddenitem ANTIDOTE, EVENT_GOLDENROD_UNDERGROUND_HIDDEN_ANTIDOTE
 
 SupernerdEricSeenText:
-	text "ゲームコーナーから"
-	line "……"
-	para "追い出されちまった。"
-	cont "ポケモンでイカサマ"
-	cont "…"
+	text "ゲームコーナーか"
+	line "ら<……>"
+	para "おいだされち"
+	line "ま<KOUGEKI>。<POKEMON>で"
+	cont "イカサマ…"
 	done
 
 SupernerdEricBeatenText:
-	text "……うっ……"
+	text "<……>うっ<……>"
 	done
 
 SupernerdEricAfterBattleText:
 	text "やっぱりまじめに"
-	line "遊ばなきゃだめだな"
-	cont "…"
+	line "あそばなきゃだめ"
+	cont "だな…"
 	done
 
 SupernerdTeruSeenText:
-	text "勝負でタイプ相性を"
-	line "考えてるかい？"
-	para "相性がわかれば"
-	line "戦いやすくなるよ！"
+	text "勝負でタイプあい"
+	line "しょうを考えてる"
+	cont "かい？"
+	para "あいしょうがわか"
+	line "ればた高いやすくな"
+	cont "るよ！"
 	done
 
 SupernerdTeruBeatenText:
@@ -448,16 +450,16 @@ SupernerdTeruBeatenText:
 	done
 
 SupernerdTeruAfterBattleText:
-	text "相性はわかってるけ"
-	line "ど"
-	cont "ひとつのタイプしか"
-	cont "使わないんだよね。"
+	text "あいしょうは"
+	line "わか<TM>るけどひと"
+	cont "つのタイプしかつか"
+	cont "わないんだよね。"
 	done
 
 PokemaniacIssacSeenText:
-	text "さんぱつしたばかり"
-	line "の！"
-	para "ポケモンがどれだけ"
+	text "さんぱつしたばか"
+	line "りの！"
+	para "<POKEMON>がどれだけ"
 	line "強いか見せてやる！"
 	done
 
@@ -466,16 +468,15 @@ PokemaniacIssacBeatenText:
 	done
 
 PokemaniacIssacAfterBattleText:
-	text "ポケモンをさんぱつ"
-	line "して"
-	cont "あげるとすごく。"
+	text "<POKEMON>をさん"
+	line "ぱつしてあげると"
+	cont "すごく。"
 	done
 
 PokemaniacDonaldSeenText:
-	text "めずらしいポケモン"
-	line "を"
-	cont "持ってるみたいだな"
-	cont "見せてくれよ！"
+	text "めずらしい<POKEMON>"
+	line "を持<TM>るみたいだ"
+	cont "な見せてくれよ！"
 	done
 
 PokemaniacDonaldBeatenText:
@@ -484,111 +485,112 @@ PokemaniacDonaldBeatenText:
 	done
 
 PokemaniacDonaldAfterBattleText:
-	text "ずかんを集めてるの"
-	line "か？"
-	cont "いい情報をやろう。"
-	para "33番道路の登山男"
-	line "アンソニーはいいや"
-	cont "つ"
-	cont "めずらしいポケモン"
-	cont "を見たら"
-	cont "電話で教えてくれる。"
+	text "ずかんをあつめてる"
+	line "のか？い以上ほうを"
+	cont "やろう。"
+	para "33<ROUTE>のやまおと"
+	line "こアンソニーは"
+	cont "いいやつめずらしい"
+	cont "<POKEMON>をみたらで"
+	cont "んわで教えてく"
+	cont "れる。"
 	done
 
 GoldenrodUndergroundTheDoorsLockedText:
-	text "かぎがかかってる…"
-	line "…"
+	text "かぎがかか<TM>"
+	line "る<……>"
 	done
 
 GoldenrodUndergroundTheDoorIsOpenText:
-	text "とびらが開いた。"
+	text "とびらがひらいた。"
 	done
 
 GoldenrodUndergroundBasementKeyOpenedDoorText:
-	text "地下のかぎで"
-	line "とびらを開けた。"
+	text "ちかのかぎでと"
+	line "びらをあけた。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOfferHaircutText:
 	text "いらっしゃいませ！"
-	para "ここはポケモンサロ"
-	line "ン"
-	para "さんぱつ兄弟のうち"
-	line "うでのいい兄の方だ"
-	cont "よ。"
-	para "500円でポケモンを"
-	line "きれいに整えるよ"
-	cont "やって見るかい？"
+	para "<KOKO_WA>"
+	line "<POKEMON>サロン"
+	para "さんぱつ兄弟の"
+	line "うちうでのいいあに"
+	cont "のほうだよ。"
+	para "500円で<POKEMON>を"
+	line "きれいにととのえる"
+	cont "よや<TM>みるかい？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAskWhichMonText:
-	text "どのポケモンを"
-	line "整えようか？"
+	text "どの<POKEMON>をとと"
+	line "のえようか？"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherWatchItBecomeBeautifulText:
 	text "よし！きれいに"
-	line "仕上げてやるぞ！"
+	line "しあげてやるぞ！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherAllDoneText:
-	text "よし 完成だ！"
+	text "よし完成だ！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherThatsAShameText:
-	text "そうかい？"
-	line "そりゃ残念だな！"
+	text "そうかい？そりゃ"
+	line "残念だな！"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherYoullNeedMoreMoneyText:
-	text "お金が足りないよ。"
+	text "おかねがたりな"
+	line "いよ。"
 	done
 
 GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
-	text "1日に1ひきだけなん"
-	line "だ。"
-	cont "今日はもう"
-	cont "店じまいだよ。"
+	text "1かに1ひきだけ"
+	line "なんだ。今日はも"
+	cont "うみせじまいだよ。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "ポケモンサロンへ！"
-	para "さんぱつ兄弟のうち"
-	line "料金が安い方の"
-	cont "弟の方だよ。"
-	para "300円でポケモンを"
+	text "<POKEMON>サロンへ！"
+	para "さんぱつ兄弟の"
+	line "うちりょうきんが"
+	cont "安いほうのおとうと"
+	cont "のほうだよ。"
+	para "300円で<POKEMON>を"
 	line "カッコよくするよ！"
 	cont "どうだい？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAskWhichMonText:
-	text "どのポケモンを"
-	line "カッコよくしようか？"
+	text "どの<POKEMON>を"
+	line "カッコよくしよ"
+	cont "うか？"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherIllMakeItLookCoolText:
 	text "よし！ビシッと"
-	line "決めてやるぞ！"
+	line "きめてやるぞ！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherAllDoneText:
-	text "ほら 完成だ！"
+	text "ほら完成だ！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherHowDisappointingText:
-	text "いいのかい？"
-	line "そりゃ残念だな！"
+	text "いいのかい？そりゃ"
+	line "残念だな！"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherShortOnFundsText:
-	text "お金が少し"
-	line "足りないみたいだね。"
+	text "おかねがすこしたり"
+	line "ないみたいだね。"
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOneHaircutADayText:
-	text "1日に1ひきだけなん"
-	line "だ。"
-	cont "ごめんよ 今日は"
+	text "1かに1ひきだけなん"
+	line "だ。ごめんよ今日は"
 	cont "もう終わりだ。"
 	done
 
@@ -596,30 +598,31 @@ HaircutBrosText_SlightlyHappier:
 	text_ram wStringBuffer3
 	text_start
 	line "ちょっとうれしそう"
-	cont "に"
-	cont "している。"
+	line "にし<WATASHI>。"
 	done
 
 HaircutBrosText_Happier:
 	text_ram wStringBuffer3
 	text_start
-	line "うれしそうにしてい"
-	cont "る"
+	line "うれしそうに"
+	line "し<WATASHI>"
 	done
 
 HaircutBrosText_MuchHappier:
 	text_ram wStringBuffer3
 	text_start
-	line "すごく喜んでいる！"
+	line "すごくよろこんで"
+	line "いる！"
 	done
 
 GoldenrodUndergroundWeAreNotOpenTodayText:
-	text "今日はお休みだよ。"
+	text "今日はおやすみ"
+	line "だよ。"
 	done
 
 GoldenrodUndergroundNoEntryText:
-	text "この先 立ち入り禁"
-	line "止"
+	text "このさきたちいり"
+	line "きんし"
 	done
 
 GoldenrodUnderground_MapEvents:

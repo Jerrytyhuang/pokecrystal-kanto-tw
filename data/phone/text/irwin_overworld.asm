@@ -1,50 +1,50 @@
 IrwinAskNumber1Text:
-	text "きみはいままででさ"
-	line "い今日のトレーナー"
+	text "きみはいままでで"
+	line "最強の<TRAINER>"
 
-	para "えっ？ヤドンをみん"
-	line "なすくったってきみ"
-	cont "かい？そうだったの"
-	cont "か！"
+	para "えっ？ヤドンを"
+	line "みんなすく<KOUGEKI><TM>"
+	cont "きみかい？"
+	cont "そうだ<KOUGEKI>のか！"
 
-	para "どおりでかてないわ"
-	line "けだ"
+	para "どおりでかてない"
+	line "わけだ"
 
-	para "ねえ！電話番号"
-	line "教えてくれよ！"
+	para "ねえ！電話番号教え"
+	line "てくれよ！"
 
-	para "これからのきみのか"
-	line "つやくをしりたいん"
-	cont "だ"
+	para "これからのきみの"
+	line "かつやくをしりた"
+	cont "いんだ"
 	done
 
 IrwinAskNumber2Text:
-	text "電話番号を"
-	line "教えてくれるかい？"
+	text "電話番号を教えてく"
+	line "れるかい？"
 	done
 
 IrwinNumberAcceptedText:
 	text "わあ！ありがとう！"
 	line "これでようじが"
 
-	para "あってもなくてもい"
+	para "あ<TM>もなくてもい"
 	line "つでもはなせるね！"
 	done
 
 IrwinNumberDeclinedText:
-	text "あ、でも……ぼくはへ"
-	line "んなひとじゃない"
-	cont "よ！"
+	text "あでも<……>ぼくは"
+	line "へんなひとじゃな"
+	cont "いよ！"
 
-	para "きみといろいろ"
-	line "おしゃべりがしたい"
-	cont "だけなんだよ！"
+	para "きみといろいろお"
+	line "しゃべりがしたいだ"
+	cont "けなんだよ！"
 	done
 
 IrwinPhoneFullText:
-	text "電話ちょうがもう"
-	line "いっぱいみたいだ……"
+	text "電話帳がもういっぱ"
+	line "いみたいだ<……>"
 
 	para "にんきものなんだ"
-	line "ね！……"
+	line "ね！<……>"
 	done

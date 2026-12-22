@@ -19,16 +19,15 @@ CinnabarPokecenter1FFisherScript:
 
 CinnabarPokecenter1FCooltrainerFText:
 	text "グレンジムのカツラ"
-	line "は"
-	cont "フタゴ島のどうくつ"
-	cont "に"
-	cont "一人で住んでるらし"
-	cont "い"
+	line "はフタゴしまのどう"
+	cont "くつに一人ですんで"
+	cont "るらしい"
 	done
 
 CinnabarPokecenter1FFisherText:
-	text "火山がふんかして"
-	line "もう1年たつんだね。"
+	text "ひやまがふんか"
+	line "してもう1ねんたつ"
+	cont "んだね。"
 	done
 
 CinnabarPokecenter1F_MapEvents:

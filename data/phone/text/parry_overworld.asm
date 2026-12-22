@@ -1,70 +1,67 @@
 ParryAskNumber1Text:
-	text "うわ、すごいこうげ"
-	line "きだったな！ぜひま"
-	cont "たあいたいものだ！"
+	text "うわすごいこうげき"
+	line "だ<KOUGEKI>な！ぜひまた"
+	cont "あいたいものだ！"
 
-	para "番号を教えて"
-	line "くれないか？"
+	para "番号を教えてくれな"
+	line "いか？"
 	done
 
 ParryAskNumber2Text:
-	text "おれの番号を"
-	line "とうろくしてこんど"
-	cont "また勝負するか？"
+	text "おれの番号をとう"
+	line "ろくしてこんどまた"
+	cont "勝負するか？"
 	done
 
 ParryNumberAcceptedText:
-	text "たたかいたくなった"
-	line "ら電話するぜ！"
+	text "た高いたくな<KOUGEKI>ら"
+	line "でんわするぜ！"
 	done
 
 ParryNumberDeclinedText:
-	text "ダメか？かまわん"
-	line "よ。"
+	text "ダメか？かまわ"
+	line "んよ。"
 
-	para "ハッキリことわられ"
-	line "るとせいせいする"
-	cont "な！"
+	para "ハッキリことわら"
+	line "れるとせいせいす"
+	cont "るな！"
 
-	para "たたかいたくなった"
-	line "らいつでもここにい"
-	cont "るぞ。"
+	para "た高いたくな<KOUGEKI>"
+	line "らいつでもここに"
+	cont "いるぞ。"
 	done
 
 ParryPhoneFullText:
-	text "おや？電話ちょうに"
-	line "あきがないみたいだ"
-	cont "な。はいりきらない"
-	cont "ぞ。"
+	text "おや？電話帳にあき"
+	line "がないみたいだな。"
+	cont "はいりきらないぞ。"
 	done
 
 ParryRematchText:
-	text "おっ、ぼうずがき"
-	line "た！いくぜ！"
+	text "おっぼうずがきた！"
+	line "いくぜ！"
 
 	para "おれのかんがえない"
-	line "ぜんりょくアタック"
-	cont "をうけるかくごはあ"
-	cont "るか？"
+	line "全力アタックをうけ"
+	cont "るかくごはあるか？"
 	done
 
 ParryPackFullText:
 	text "持ち物がいっぱいに"
 	line "みえるぞ！"
 
-	para "いまはもてないな。"
+	para "今はもてないな。"
 	done
 
 ParryRematchGiftText:
-	text "うむ、やはりおまえ"
-	line "はひとあじちがう"
-	cont "な。"
+	text "うむやはりおまえは"
+	line "ひとあじちがうな。"
 
-	para "もっとわかいう力"
-	line "ポケモンをはじめて"
-	cont "いればなあ……"
+	para "もっとわかいうちか"
+	line "ら<POKEMON>をはじめ"
+	cont "ていればなあ<……>"
 
-	para "おれのぶんまで"
-	line "がんばってくれよ。"
+	para "おれのぶんまでが"
+	line "んば<TM>くれよ。"
 	cont "これをうけとれ！"
 	done

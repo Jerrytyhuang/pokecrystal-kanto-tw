@@ -41,29 +41,31 @@ CherrygroveMartYoungsterScript:
 	jumptextfaceplayer CherrygroveMartYoungsterText
 
 CherrygroveMartCooltrainerMText:
-	text "ボールがうりきれだ！"
-	para "いつになったら"
+	text "モンスターボール"
+	line "うりきれだ<TM>！"
+	cont "次にかえるのは"
+	cont "いつかなあ"
+	para "いつにな<KOUGEKI>ら"
 	line "にゅうかするんだろ"
 	cont "う？"
 	done
 
 CherrygroveMartCooltrainerMText_PokeBallsInStock:
-	text "ボールがはいったぞ！"
-	cont "これでポケモンが"
-	cont "つかまえられるな！"
+	text "モンスターボールが"
+	line "かえる！これで"
+	cont "<POKEMON>つかまえま"
+	cont "くりだね"
 	done
 
 CherrygroveMartYoungsterText:
-	text "草むらをあるいたら、"
-	cont "むしポケモンにどく"
-	cont "を"
-	cont "うけちゃったんだ！"
-	para "そのままあるいてた"
-	line "ら"
-	cont "ぼくのポケモンが"
-	cont "たおれちゃったよ。"
-	para "どくけしはいつも"
-	line "もっておくべきだね。"
+	text "草むら歩いてた"
+	line "らむし<POKEMON>に"
+	cont "どくくら<KOUGEKI>！"
+	para "しかもそのまま"
+	line "歩いてたら<POKEMON>"
+	cont "たおれた！"
+	para "どくけしは持<TM>た"
+	line "ほうがいいよ"
 	done
 
 CherrygroveMart_MapEvents:

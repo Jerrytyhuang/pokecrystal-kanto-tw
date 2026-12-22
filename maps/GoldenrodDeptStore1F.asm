@@ -28,36 +28,49 @@ GoldenrodDeptStore1FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore1FReceptionistText:
-	text "コガネデパートへ"
-	line "ようこそ！"
+	text "いらっしゃいませ！"
+	line "コガネひゃっか"
+	cont "てんです"
 	done
 
 GoldenrodDeptStore1FGentlemanText:
-	text "このデパートは"
-	line "しなぞろえがすごい"
-	cont "わ。"
-	para "ゲームコーナーでし"
-	line "か"
-	cont "もらえない物もある"
-	cont "の。"
+	text "コガネのひゃっか"
+	line "てんにはいろんなも"
+	cont "のがそろっとる"
+	para "でもねこのまちの"
+	line "ゲームコーナーの"
+	cont "けいひんでないと"
+	cont "てにはいらないもの"
+	cont "もあるんだよ"
 	done
 
 GoldenrodDeptStore1FPokefanFText:
-	text "今日もはりきって"
-	line "おかいものするわよ！"
+	text "さあ今日もたく"
+	line "さんおかいもの"
+	cont "するわよ！"
 	done
 
 GoldenrodDeptStore1FBugCatcherText:
-	text "お母さん、"
-	line "バーゲンが"
-	cont "じょうずでいつもや"
-	cont "すく"
-	cont "かっているんだよ。"
+	text "お母さんはかいもの"
+	line "じょうず"
 	done
 
 GoldenrodDeptStore1FDirectoryText:
-	text "1階 サービス案内"
-	para "2かい トレーナーズ"
+	text "1かい<……>"
+	line "サービスカウンター"
+	cont "2かい<……>"
+	cont "<TRAINER>"
+	cont "ズマーケット"
+	cont "3かい<……>"
+	cont "バトルコレクション"
+	cont "4かい<……>"
+	cont "メディシンボックス"
+	cont "5かい<……>わざ"
+	cont "マシンコーナー6か"
+	cont "い<……>いこいのひ"
+	cont "ろばおくじょう<……>"
+	cont "てんぼうだい"
+	para "2かい <TRAINER>ズ"
 	para "3階 バトルグッズ"
 	para "4かい くすりうりば"
 	para "5かい わざマシン"

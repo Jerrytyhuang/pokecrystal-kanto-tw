@@ -58,9 +58,9 @@ Route8G1UndergroundSign:
 	jumptext Route8G1UndergroundSignText
 
 TrainerRoute8G1SuperNerdASeenText:
-	text "きみのポケモン"
-	line "強そうだけど"
-	cont "化学はどうかな？"
+	text "きみの<POKEMON>つよ"
+	line "そうだけどかがくは"
+	cont "どうかな？"
 	done
 
 TrainerRoute8G1SuperNerdABeatenText:
@@ -69,76 +69,80 @@ TrainerRoute8G1SuperNerdABeatenText:
 	done
 
 TrainerRoute8G1SuperNerdAAfterText:
-	text "バトルより勉強のほ"
-	line "うが得意さ！"
+	text "バトルより勉強の"
+	line "ほうがとくいさ！"
 	done
 
 TrainerRoute8G1GamblerASeenText:
-	text "よし！"
-	line "サイコロ勝負だ！"
+	text "よし！サイコロ"
+	line "勝負だ！"
 	done
 
 TrainerRoute8G1GamblerABeatenText:
-	text "くそっ！"
-	line "目が足りない！"
+	text "くそっ！めがたり"
+	line "ない！"
 	done
 
 TrainerRoute8G1GamblerAAfterText:
-	text "今日は運の女神がほ"
-	line "ほえんでくれない！"
+	text "今日はうんのめが"
+	line "みがほほえんで"
+	cont "くれない！"
 	done
 
 TrainerRoute8G1SuperNerdBSeenText:
-	text "勝つためには"
-	line "作戦が必要なの！"
+	text "勝つためにはさくせ"
+	line "んが必要なの！"
 	done
 
 TrainerRoute8G1SuperNerdBBeatenText:
-	text "論理的"
-	line "じゃないわ！"
+	text "ろんりてきじゃな"
+	line "いわ！"
 	done
 
 TrainerRoute8G1SuperNerdBAfterText:
-	text "まずベトベターで……"
-	line "それから……つぎは…"
+	text "まずベトベター"
+	line "で<……>それから<……>"
+	cont "つぎは…"
 	done
 
 TrainerRoute8G1LassASeenText:
-	text "ニドランが大好きで"
-	line "集めてるんだ！"
+	text "ニドランがだいすき"
+	line "であつめてるんだ！"
 	done
 
 TrainerRoute8G1LassABeatenText:
-	text "なんで？"
-	line "なんでだよー？"
+	text "なんで？なんで"
+	line "だよー？"
 	done
 
 TrainerRoute8G1LassAAfterText:
-	text "ポケモンって大きく"
-	line "なると可愛くない！"
-	para "進化しないでほし"
-	line "い！"
+	text "<POKEMON><TM>"
+	line "大きくなるとか"
+	cont "わいくない！"
+	para "進化しないで"
+	line "ほしい！"
 	done
 
 TrainerRoute8G1SuperNerdCSeenText:
-	text "学校も楽しいけどポ"
-	line "ケモンも楽しいよ。"
+	text "がっこうも楽し"
+	line "いけど<POKEMON>も"
+	cont "楽しいよ。"
 	done
 
 TrainerRoute8G1SuperNerdCBeatenText:
-	text "やっぱり勉強に"
-	line "集中しようかな。"
+	text "やっぱり勉強にしゅ"
+	line "宇宙しようかな。"
 	done
 
 TrainerRoute8G1SuperNerdCAfterText:
 	text "ヤマブキのゲートで"
-	line "足止めされてるの"
-	cont "よ。"
+	line "あしどめされてる"
+	cont "のよ。"
 	done
 
 TrainerRoute8G1LassBSeenText:
 	text "ニャースかわいいよ"
-	line "ニャー、ニャー！"
+	line "ニャーニャー！"
 	done
 
 TrainerRoute8G1LassBBeatenText:
@@ -151,19 +155,20 @@ TrainerRoute8G1LassBAfterText:
 	done
 
 TrainerRoute8G1LassCSeenText:
-	text "こうして立ってると"
-	line "ちょっとマヌケよ"
-	cont "ね！"
+	text "こうしてた<TM>ると"
+	line "ちょっとマヌケ"
+	cont "よね！"
 	done
 
 TrainerRoute8G1LassCBeatenText:
-	text "もう なんてこと"
+	text "もうなんてこと"
 	line "してくれたの！"
 	done
 
 TrainerRoute8G1LassCAfterText:
-	text "ヤマブキの警備員"
-	line "通してくれないの。"
+	text "ヤマブキのけいび"
+	line "いんとおしてくれな"
+	cont "いの。"
 	para "いじわるね！"
 	done
 
@@ -173,30 +178,31 @@ TrainerRoute8G1GamblerBSeenText:
 	done
 
 TrainerRoute8G1GamblerBBeatenText:
-	text "大当たりを"
-	line "のがしたぜ！"
+	text "おおあたりをのが"
+	line "したぜ！"
 	done
 
 TrainerRoute8G1GamblerBAfterText:
-	text "博打とポケモンは"
+	text "ばくちと<POKEMON>は"
 	line "ピーナッツみたいに"
 	para "やめられないぜ！"
 	done
 
 TrainerRoute8G1LassDSeenText:
 	text "まるくてフワフワの"
-	line "ポケモンなあに？"
+	line "<POKEMON>なあに？"
 	done
 
 TrainerRoute8G1LassDBeatenText:
 	text "やめて！"
-	para "わたしのピッピに"
-	line "乱暴しないで！"
+	para "私のピッピにらんぼ"
+	line "うしないで！"
 	done
 
 TrainerRoute8G1LassDAfterText:
-	text "ピッピは月の石で"
-	line "進化するらしいわ。"
+	text "ピッピはつきの"
+	line "いしでしんかするら"
+	cont "しいわ。"
 	done
 
 Route8G1UndergroundSignText:

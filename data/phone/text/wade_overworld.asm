@@ -1,58 +1,58 @@
 WadeAskNumber1Text:
 	text "きみすごいな！"
-	line "きにいったよ！"
+	line "きにい<KOUGEKI>よ！"
 
-	para "毎日ここでポケモン"
+	para "毎日ここで<POKEMON>"
 	line "を探してるんだ。"
 
-	para "草むらをあるいてる"
-	line "とよくきのみが。"
+	para "草むらを歩いてると"
+	line "よくきのみが。"
 
-	para "よかったらわけて"
-	line "あげる。番号を"
+	para "よか<KOUGEKI>らわけ"
+	line "てあげる。番号を"
 	cont "教えてくれる？"
 	done
 
 WadeAskNumber2Text:
-	text "草むらをあるいてる"
-	line "とよくきのみが。"
+	text "草むらを歩いてると"
+	line "よくきのみが。"
 
-	para "よかったらわけて"
-	line "あげる。番号を"
+	para "よか<KOUGEKI>らわけ"
+	line "てあげる。番号を"
 	cont "教えてくれる？"
 	done
 
 WadeNumberAcceptedText:
-	text "いいものをみつけ"
-	line "たらすぐに電話"
-	cont "するからね。"
+	text "いいものを見つけた"
+	line "らすぐにでんわする"
+	cont "からね。"
 	done
 
 WadeNumberDeclinedText:
 	text "そうか。またほしく"
-	line "なったらえんりょ"
-	cont "なく言ってね。"
+	line "な<KOUGEKI>らえんりょな"
+	cont "くい<TM>ね。"
 	done
 
 WadePhoneFullText:
-	text "電話帳にこれいじ"
-	line "ょうはいらない"
-	cont "みたいだね。"
+	text "電話帳にこれ以上は"
+	line "いらないみたい"
+	cont "だね。"
 	done
 
 WadeRematchText:
-	text "待ってたよ！"
+	text "ま<TM>たよ！"
 	line "勝負しようぜ！"
 	done
 
 WadeGiftText:
-	text "会えてよかった！"
-	line "これが見つけたやつ"
-	cont "きみにあげるよ！"
+	text "あえてよか<KOUGEKI>！"
+	line "これが見つけたや"
+	cont "つきみにあげるよ！"
 	done
 
 WadePackFullText:
-	text "あら、バッグが"
-	line "いっぱいだね。"
-	cont "またあとできてね。"
+	text "あらバッグがいっぱ"
+	line "いだね。またあとで"
+	cont "きてね。"
 	done

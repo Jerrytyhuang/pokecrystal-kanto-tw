@@ -2,41 +2,37 @@ TullyMonHasGrownText:
 	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "また大きくなった。"
+	line "また大きくな<KOUGEKI>。"
 
-	para "最初はこんなに"
-	line "小さかったのに、今"
-	cont "ではでかいんだぜ。"
+	para "最初はこんなにちい"
+	line "さか<KOUGEKI>のに今では"
+	cont "でかいんだぜ。"
 	done
 
 TullyDefeatedMonText:
 	text "そういや野生のを"
-	line "たおしたぞ。"
-	cont "@"
+	line "たおしたぞ。@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "そいつがでかくて、"
-	line "これくらいあった。"
+	para "そいつがでかくてこ"
+	line "れ暗いあ<KOUGEKI>。"
 
-	para "まあ電話じゃ"
-	line "みえないけどな。"
-	cont "……"
+	para "まあでんわじゃみえ"
+	line "ないけどな。<……>"
 	done
 
 TullyLostAMonText:
-	text "そういや野生の"
-	line "@"
+	text "そういや野生の@"
 	text_ram wStringBuffer4
 	text_start
 	cont "をのがしたぞ。"
 
-	para "そいつがでかくて、"
-	line "これくらいあった。"
+	para "そいつがでかくてこ"
+	line "れ暗いあ<KOUGEKI>。"
 
-	para "まあ電話じゃ"
-	line "みえないけどな。"
-	cont "……"
+	para "まあでんわじゃみえ"
+	line "ないけどな。<……>"
 	done
 
 TullyBattleRematchText:
@@ -47,53 +43,52 @@ TullyBattleRematchText:
 	text_start
 	line "でつりしてる。"
 
-	para "ひまなら"
-	line "寄っていけよ。"
+	para "ひまならよ<TM>い"
+	line "けよ。"
 	done
 
 TullyHangUpText:
-	text "よし、またな。"
+	text "よしまたな。"
 	done
 
 TullyFoundItemText:
-	text "水辺でいいものを"
+	text "みずべでいいものを"
 	line "見つけたぜ。"
 
-	para "約束どおり"
-	line "きみにやるよ。"
+	para "約束どおりきみにや"
+	line "るよ。"
 
 	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "で待ってるぜ。"
+	line "でま<TM>るぜ。"
 	done
 
 TullyNoItemText:
-	text "いいもの見つけた"
-	line "かだって？"
+	text "いいもの見つけたか"
+	line "だ<TM>？"
 
-	para "まだだ。つりと同じ"
-	line "で気長に待てよ。"
+	para "まだだ。つりと"
+	line "おなじできながに"
+	cont "まてよ。"
 	done
 
 TullyForwardText:
-	text "はい、タリーだよ。"
+	text "はいタリーだよ。"
 
 	para "<PLAY_G>？なんだ"
-	line "まよったのか？"
+	line "まよ<KOUGEKI>のか？"
 
-	para "勝負の場所は"
-	line "@"
+	para "勝負の場所は@"
 	text_ram wStringBuffer5
 	text "だぞ。"
 	done
 
 TullyHurryText:
-	text "いいものを"
-	line "用意してるぜ。"
+	text "いいものをようい"
+	line "してるぜ。"
 
-	para "はやくおいで"
-	line "@"
+	para "はやくおいで@"
 	text_ram wStringBuffer5
 	text "へな。"
 	done

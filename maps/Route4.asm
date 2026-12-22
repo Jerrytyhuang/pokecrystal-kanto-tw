@@ -52,63 +52,68 @@ Route4HiddenUltraBall:
 	hiddenitem ULTRA_BALL, EVENT_ROUTE_4_HIDDEN_ULTRA_BALL
 
 BirdKeeperHankSeenText:
-	text "そだてちゅうなんだ。"
-	cont "勝負しないか？"
+	text "今<POKEMON>育てて"
+	line "るんだ勝負の相手を"
+	cont "してくれよ！"
 	done
 
 BirdKeeperHankBeatenText:
-	text "ぐっ！まけた…"
+	text "あれまけ"
+	line "ちゃ<KOUGEKI>か…"
 	done
 
 BirdKeeperHankAfterBattleText:
-	text "そだてたいポケモン"
-	line "が"
-	cont "いるなら"
+	text "育てたい<POKEMON>が"
+	line "いるときは最初にだ"
+	cont "してすぐひっこめる"
 
-	para "せんとうにだして"
-	line "すぐひっこめるんだ。"
+	para "これがコツだね"
 
 	para "それがコツだぞ。"
 	done
 
 PicnickerHopeSeenText:
-	text "かてるよかんが"
-	line "するわ。"
+	text "なんとなくかてそう"
+	line "なかんじ！あたしと"
+	cont "対戦しましょ！"
 
 	para "あたるかどうか"
 	line "みててね！"
 	done
 
 PicnickerHopeBeatenText:
-	text "ああ、つよすぎだわ。"
+	text "強いわやっぱ<……>！"
 	done
 
 PicnickerHopeAfterBattleText:
 	text "おつきみやまに"
-	line "ピッピがいるって。"
+	line "ピッピがすがたを"
+	cont "見せる<TM>きいた"
+	cont "けどどこにいるのか"
+	cont "しら？"
 
-	para "でもいったいどこに"
+	para "でもい<KOUGEKI>いどこに"
 	line "いるのかな？"
 	done
 
 PicnickerSharonSeenText:
-	text "うーん…"
-	line "ぼくは…"
+	text "あのう<……>私<……>"
 	done
 
 PicnickerSharonBeatenText:
-	text "…"
+	text "<……><……><……>"
 	done
 
 PicnickerSharonAfterBattleText:
-	text "…もっとしゅぎょう"
-	line "してくるよ…"
+	text "<……><……><……>"
 	done
 
 MtMoonSquareSignText:
-	text "おつきみやまひろば"
+	text "おつきみやまひ"
+	line "ろば<……>階段をの"
+	cont "ぼ<TM>すぐ！"
 
-	para "かいだんをのぼった"
+	para "かいだんをのぼ<KOUGEKI>"
 	line "さきにある。"
 	done
 

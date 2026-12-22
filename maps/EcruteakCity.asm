@@ -89,180 +89,159 @@ EcruteakCityHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_ECRUTEAK_CITY_HIDDEN_HYPER_POTION
 
 UnusedMissingDaughterText: ; unreferenced
-	text "どうしよう、"
-	line "どうしよう"
+	text "どうしようどう"
+	line "しよう"
 
-	para "むすめがいなくなっ"
-	line "た。"
+	para "むすめがいなく"
+	line "な<KOUGEKI>。"
 
-	para "まさか…"
-	line "やけたとうへ"
-	cont "いって ないよな？"
+	para "まさか…やけたとう"
+	line "へい<TM>ないよな？"
 
-	para "あそこにはちかづく"
-	line "なと"
-	cont "いって おいたのに"
-	cont "…"
+	para "あそこにはちか"
+	line "づくなとい<TM>おい"
+	cont "たのに…"
 
-	para "人が きえたって"
-	line "うわさが"
-	cont "あるんだ…"
+	para "人がきえた<TM>うわ"
+	line "さがあるんだ…"
 
-	para "どうすれば"
-	line "いいんだ？"
+	para "どうすればいい"
+	line "んだ？"
 	done
 
 EcruteakCityGramps1Text:
-	text "エンジュには 昔"
-	line "ふたつのとうがあっ"
-	cont "た:"
+	text "エンジュには昔ふた"
+	line "つのとうがあ<KOUGEKI>："
 
-	para "ひがしと にしに"
-	line "1ぽんずつ"
-	cont "たってた。"
+	para "東と西に1ぽんずつ"
+	line "た<TM>た。"
 	done
 
 EcruteakCityGramps2Text:
-	text "おや、ぼうや。"
-	line "まいこさんの"
-	cont "まねして"
-	cont "おどれる ように？"
+	text "おやぼうや。まいこ"
+	line "さんのまねしておど"
+	cont "れるように？"
 
-	para "おどりばへ いくと"
-	line "へんな おじいさん"
-	cont "が"
+	para "おどりばへいくとへ"
+	line "んなおじいさんが"
 
-	para "いいものを"
-	line "くれるって"
-	cont "うわさ だよ。"
+	para "いいものをくれ"
+	line "る<TM>うわさだよ。"
 	done
 
 EcruteakCityLass1Text:
-	text "これから"
-	line "おどりばで"
-	cont "練習 なの。"
-	cont "いっしょに くる？"
+	text "これからおどりばで"
+	line "練習なの。いっしょ"
+	cont "にくる？"
 	done
 
 EcruteakCityLass2Text:
-	text "昔 ここに あった"
-	line "とうの ことだけど"
-	cont "…"
+	text "昔ここにあ<KOUGEKI>と"
+	line "うのことだけど…"
 
-	para "おばあちゃんのはな"
-	line "しで"
-	cont "もっとたかかったそ"
-	cont "うよ"
+	para "おばあちゃんのは"
+	line "なしでもっとたか"
+	cont "か<KOUGEKI>そうよ"
 	done
 
 EcruteakCityLass2Text_ReleasedBeasts:
-	text "3びきの おおきな"
-	line "ポケモンが"
-	cont "べつべつの"
-	cont "ほうこうへはしった"
-	cont "ぞ。"
+	text "3びきの大きな"
+	line "<POKEMON>がべつべ"
+	cont "つのほうこうへは"
+	cont "知<KOUGEKI>ぞ。"
 
-	para "なにもの"
-	line "だったんだ？"
+	para "なにものだ<KOUGEKI>"
+	line "んだ？"
 	done
 
 EcruteakCityFisherText:
-	text "アサギの"
-	line "とうだいの"
-	cont "うわさを"
-	cont "きいたよ。"
+	text "アサギのとうだいの"
+	line "うわさをきいたよ。"
 
-	para "あかりを てらす"
-	line "ポケモンが"
-	cont "びょうきで"
-	cont "たいへん"
-	cont "らしいな。"
+	para "あかりをてらす"
+	line "<POKEMON>がびょうき"
+	cont "で大変らしいな。"
 	done
 
 EcruteakCityFisherText_JasmineReturned:
-	text "アサギの"
-	line "とうだいの"
-	cont "ポケモンがなおった"
-	cont "ぞ。"
+	text "アサギのとうだ"
+	line "いの<POKEMON>が"
+	cont "なお<KOUGEKI>ぞ。"
 
-	para "また ふねが 安心し"
-	line "て よるも"
-	cont "すすめるな。"
+	para "また船が安心して"
+	line "夜もすすめるな。"
 	done
 
 EcruteakCityYoungsterText:
 	text "いかりのみずうみで"
-	line "ポケモンがあばれて"
-	cont "る。"
+	line "<POKEMON>があばれ"
+	cont "てる。"
 
-	para "みて みたいなあ。"
+	para "見てみたいなあ。"
 	done
 
 EcruteakCityGramps3Text:
-	text "とおい 昔…"
+	text "遠い昔…"
 
-	para "この とうが かじで"
-	line "もえて、なもない"
-	cont "3びき"
+	para "このとうがかじでも"
+	line "えてなもない3びき"
 
-	para "のポケモンが"
-	line "死んだ。"
+	para "の<POKEMON>が"
+	line "しんだ。"
 
-	para "そこへ にじいろの"
-	line "ポケモンが"
-	cont "おりてきて"
+	para "そこへにじいろの"
+	line "<POKEMON>がおり"
+	cont "てきて"
 
 	para "いきかえらせた…"
 
 	para "エンジュジムの"
-	line "リーダーに"
-	cont "つたわる"
-	cont "伝説 だ。"
+	line "リーダーにつたわる"
+	cont "伝説だ。"
 
 	para "わしか？"
 
-	para "わしも 昔は"
-	line "トレーナーじゃ。"
+	para "わしも昔は"
+	line "<TRAINER>じゃ。"
 	cont "ホホホ"
 	done
 
 EcruteakCitySignText:
-	text "エンジュシティ"
-	line "れきしの ある まち"
+	text "エンジュシティれき"
+	line "しのあるまち"
 
-	para "かこと いまが"
-	line "であう まち"
+	para "かこと今がで"
+	line "あうまち"
 	done
 
 TinTowerSignText:
 	text "スズのとう"
 
-	para "伝説の ポケモンが"
-	line "すむと いわれる。"
+	para "伝説の<POKEMON>が"
+	line "すむといわれる。"
 	done
 
 EcruteakGymSignText:
-	text "エンジュシティ"
-	line "ポケモンジム"
-	cont "リーダー:マツバ"
+	text "エンジュシティポケ"
+	line "モンジムリーダー："
+	cont "マツバ"
 
-	para "せんりがんを 持つ"
-	line "しゅぎょうそう"
+	para "せんりがんをもつ"
+	line "修行そう"
 	done
 
 EcruteakDanceTheaterSignText:
-	text "エンジュ おどりば"
+	text "エンジュおどりば"
 	done
 
 BurnedTowerSignText:
 	text "やけたとう"
 
-	para "なぞの かじで"
-	line "やけて しまった。"
+	para "なぞのかじでや"
+	line "けてしま<KOUGEKI>。"
 
-	para "あぶない ので"
-	line "なかへ はいらない"
-	cont "で。"
+	para "あぶないのでなかへ"
+	line "はいらないで。"
 	done
 
 EcruteakCity_MapEvents:

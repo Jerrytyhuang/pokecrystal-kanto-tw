@@ -17,25 +17,30 @@ SafariOfficeG1SafariZoneWorker3Script:
 SafariOfficeG1SafariZoneWorker1ScriptText:
 	text "えんちょうのあだな"
 	line "はヤドンなんだ。"
-	para "ヤドンみたいにぼん"
-	line "やりしたかおをして"
-	cont "るからさ！"
+	para "ヤドンみたいに"
+	line "ぼんやりしたかおを"
+	cont "してるからさ！"
 	done
 
 SafariOfficeG1SafariZoneWorker2ScriptText:
-	text "ヤドンえんちょうは"
-	line "ポケモンにくわしい"
-	cont "んだぜつめつした"
+	text "ヤドンえんちょ"
+	line "うは<POKEMON>に"
+	cont "くわしいんだ。"
+	cont "ぜつめつしためず"
+	cont "らしいカセキまで"
+	cont "持<TM>るらしいぞ！"
 	para "めずらしいカセキま"
-	line "でもってるらしい"
+	line "でも<TM>るらしい"
 	cont "ぞ！えんちょうはき"
 	cont "たけど"
 	done
 
 SafariOfficeG1SafariZoneWorker3ScriptText:
-	text "なにをいってるか"
-	line "わからなかったよ。"
-	cont "はなしかたが"
+	text "えんちょうはきたけ"
+	line "どなにをい<TM>るか"
+	cont "わからなか<KOUGEKI>。は"
+	cont "なしかたがちょっと"
+	cont "へんなんだ！"
 	para "ちょっとへんなんだ"
 	line "な！本当に。"
 	done

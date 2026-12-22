@@ -61,8 +61,8 @@ Route20G1SeafoamIslandsSign:
 	jumptext Route20G1SeafoamIslandsSignText
 
 TrainerRoute20G1ASeenText:
-	text "ここの みずは"
-	line "あさいんだよ。"
+	text "ここの水はあさいん"
+	line "だよ。"
 	done
 
 TrainerRoute20G1ABeatenText:
@@ -70,15 +70,13 @@ TrainerRoute20G1ABeatenText:
 	done
 
 TrainerRoute20G1AAfterText:
-	text "あたしも"
-	line "ポケモンにのって"
-	cont "みたいな。"
+	text "あたしも<POKEMON>に"
+	line "の<TM>みたいな。"
 	done
 
 TrainerRoute20G1BSeenText:
 	text "ふたごじまはしずか"
-	line "なバカンスに"
-	cont "さいこう！"
+	line "なバカンスに最高！"
 	done
 
 TrainerRoute20G1BBeatenText:
@@ -86,16 +84,14 @@ TrainerRoute20G1BBeatenText:
 	done
 
 TrainerRoute20G1BAfterText:
-	text "この しまの"
-	line "したにはおおきな"
-	cont "どうくつがあるんだ"
-	cont "よ。"
+	text "このしまの下には"
+	line "大きなどうくつが"
+	cont "あるんだよ。"
 	done
 
 TrainerRoute20G1CSeenText:
-	text "さかなと"
-	line "いっしょにぷかぷか"
-	cont "うかぶのすき"
+	text "魚といっしょにぷか"
+	line "ぷかうかぶのすき"
 	done
 
 TrainerRoute20G1CBeatenText:
@@ -103,29 +99,28 @@ TrainerRoute20G1CBeatenText:
 	done
 
 TrainerRoute20G1CAfterText:
-	text "いっしょに"
-	line "うかばないかい？"
+	text "いっしょにうか"
+	line "ばないかい？"
 	done
 
 TrainerRoute20G1DSeenText:
-	text "きみも"
-	line "バカンスかい？"
+	text "きみもバカンス"
+	line "かい？"
 	done
 
 TrainerRoute20G1DBeatenText:
-	text "ようしゃ"
-	line "ないんだな！"
+	text "ようしゃないん"
+	line "だな！"
 	done
 
 TrainerRoute20G1DAfterText:
-	text "ふたごじまは"
-	line "昔ひとつの"
-	cont "しまだった！"
+	text "ふたごじまは昔ひと"
+	line "つのしまだ<KOUGEKI>！"
 	done
 
 TrainerRoute20G1ESeenText:
-	text "オレの きたえた"
-	line "体を みろ！"
+	text "オレのきたえたか"
+	line "らだをみろ！"
 	done
 
 TrainerRoute20G1EBeatenText:
@@ -133,94 +128,87 @@ TrainerRoute20G1EBeatenText:
 	done
 
 TrainerRoute20G1EAfterText:
-	text "自分 じゃなくポケ"
-	line "モンを"
-	cont "きたえるべきだった"
-	cont "ぜ！"
+	text "自分じゃなく"
+	line "<POKEMON>をきたえる"
+	cont "べきだ<KOUGEKI>ぜ！"
 	done
 
 TrainerRoute20G1FSeenText:
-	text "なんで ポケモンに"
-	line "のってるんだ？"
+	text "なんで<POKEMON>に"
+	line "の<TM>るんだ？"
 	cont "およげないのか？"
 	done
 
 TrainerRoute20G1FBeatenText:
 	text "うわっ！ぎょらいに"
-	line "あたった！"
+	line "あた<KOUGEKI>！"
 	done
 
 TrainerRoute20G1FAfterText:
-	text "ポケモンに のるの"
+	text "<POKEMON>にのるの"
 	line "たのしそうだな！"
 	done
 
 TrainerRoute20G1GSeenText:
-	text "とりポケモンに"
-	line "のってここまできた"
-	cont "のよ！"
+	text "とり<POKEMON>に"
+	line "の<TM>ここまで"
+	cont "きたのよ！"
 	done
 
 TrainerRoute20G1GBeatenText:
-	text "ああっ"
-	line "だめっ！"
+	text "ああっだめっ！"
 	done
 
 TrainerRoute20G1GAfterText:
-	text "この こじゃ"
-	line "そらをとぶで"
-	cont "かえれないよ！"
+	text "このこじゃそらをと"
+	line "ぶでかえれないよ！"
 	done
 
 TrainerRoute20G1HSeenText:
-	text "かれしに"
-	line "おおきなしんじゅを"
-	cont "もらったの！"
+	text "かれしに大きなしん"
+	line "じゅをもら<KOUGEKI>の！"
 	done
 
 TrainerRoute20G1HBeatenText:
-	text "しんじゅに"
-	line "さわらないで！"
+	text "しんじゅにさわらな"
+	line "いで！"
 	done
 
 TrainerRoute20G1HAfterText:
 	text "しんじゅを"
-	line "パルシェンにいれた"
-	cont "ら おおきくなるの"
+	line "パルシェンにいれ"
+	cont "たら大きくなるの"
 	cont "かな？"
 	done
 
 TrainerRoute20G1ISeenText:
 	text "グレンタウンから"
-	line "およいできたんだ！"
+	line "泳いできたんだ！"
 	done
 
 TrainerRoute20G1IBeatenText:
-	text "ああっ"
-	line "がっかりだ！"
+	text "ああっがっかりだ！"
 	done
 
 TrainerRoute20G1IAfterText:
-	text "グレンに ある"
-	line "やしきいまは"
-	cont "ポケモンがすみつい"
-	cont "てるらしい！"
+	text "グレンにあるやしき"
+	line "いまは<POKEMON>がす"
+	cont "みついてるらしい！"
 	done
 
 TrainerRoute20G1JSeenText:
-	text "にしの"
-	line "グレンタウンにポケ"
-	cont "モン研究じょが"
+	text "西のグレンタウンに"
+	line "<POKEMON>研究所が"
 	cont "あるよ。"
 	done
 
 TrainerRoute20G1JBeatenText:
-	text "ちょっと まて！"
+	text "ちょっとまて！"
 	done
 
 TrainerRoute20G1JAfterText:
-	text "グレンは かざんが"
-	line "ある しまなんだ！"
+	text "グレンはかざんが"
+	line "あるしまなんだ！"
 	done
 
 Route20G1SeafoamIslandsSignText:

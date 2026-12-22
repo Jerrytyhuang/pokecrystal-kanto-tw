@@ -61,75 +61,90 @@ SeafoamGymGuideScript:
 	end
 
 BlaineIntroText:
-	text "カツラ「ウオーッ！」"
+	text "カツラ「うおおー"
+	line "いっ！"
 
-	para "グレンのジムは"
-	line "ふんかで焼失したわ"
-	cont "い。"
+	para "グレンにあ<KOUGEKI>わし"
+	line "のジムがきえてなく"
+	cont "な<KOUGEKI>！"
 
-	para "だが今はこのどうく"
-	line "つで"
-	cont "ジムを再開し取る。"
+	para "ほのお<POKEMON>を"
+	line "あやつるわしの"
+	cont "ジムがかざんにやか"
+	cont "れてしま<KOUGEKI>！"
 
-	para "わしに勝てたなら"
-	line "バッジをやろう！"
+	para "うおおーいっ！"
 
-	para "はっ！やけどなおし"
-	line "を"
-	cont "用意しておくんだな！"
+	para "だがわしはこの"
+	line "どうくつでりーダー"
+	cont "のつとめをはたして"
+	cont "いる！"
 	done
 
 BlaineWinLossText:
-	text "カツラ「お見事じゃ。"
-	cont "もえつきたわい……」"
+	text "カツラ「み<……>"
+	line "みごと！わしはも"
+	cont "えつきた<……>！"
 
-	para "クリムゾンバッジだ！"
+	para "クりムゾンバッジを"
+	line "うけと<TM>くれ！"
 	done
 
 ReceivedVolcanoBadgeText:
-	text "<PLAYER>はクリムゾ"
-	line "ン"
-	cont "バッジを手に入れた！"
+	text "<PLAYER>は"
+	line "カツラからクり"
+	cont "ムゾンバッジをも"
+	cont "ら<KOUGEKI>！"
 	done
 
 BlaineAfterBattleText:
-	text "カツラ「今回は負け"
-	line "た"
-	cont "が次は負けぬぞ。」"
+	text "カツラ「今回は"
+	line "わしのまけだが"
+	cont "グレンジムをつくり"
+	cont "なおしてつぎこそは"
+	cont "勝つ！いつかまたた"
+	cont "たかおう！"
 
 	para "グレンジムが再建で"
-	line "き"
-	cont "たらまた勝負しよう！"
+	line "きたらまた勝負し"
+	cont "よう！"
 	done
 
 BlaineFightDoneText:
-	text "カツラ「わしのほの"
-	line "おは"
-	cont "もっと強くなるぞ。"
-	cont "覚えておれよ！」"
+	text "カツラ「わしの"
+	line "ほのお<POKEMON>を"
+	cont "パワーアップさせ"
+	cont "るぞ！"
 	done
 
 SeafoamGymGuideWinText:
-	text "よっ！"
+	text "おーす！"
 
-	para "…えっ？もう終わっ"
-	line "た"
+	para "<……>あれ？"
+	line "おわっちゃ<KOUGEKI>みた"
+	cont "いだなあ"
 
-	para "悪ぃ悪ぃ！"
-	line "ジムがなく"
-	cont "なってて探すのに"
-	cont "苦労したぜ。"
+	para "スマンスマン！"
+	line "グレンにジムがな"
+	cont "く<TM>さあ探したよ"
+	cont "オレっち！"
 
-	para "ま、おれの助言なし"
-	line "でも"
-	cont "お前は十分強いな！"
+	para "まあオレの"
+	line "アドバイスなくても"
+	cont "あんたつよそうだか"
+	cont "らねえーかてる<TM>"
+	cont "しんじてたよ！"
 	done
 
 SeafoamGymGuideWinText2:
-	text "リーダーがいれば"
-	line "どこでもジムなのさ。"
+	text "ジムりーダーが"
+	line "いればそこが"
+	cont "<POKEMON>ジム！"
+	cont "たてものなんかか"
+	cont "んけいないさ"
 
-	para "建物など要らぬわい。"
+	para "建物など要らぬ"
+	line "わい。"
 	done
 
 SeafoamGym_MapEvents:

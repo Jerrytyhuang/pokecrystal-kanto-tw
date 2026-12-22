@@ -27,37 +27,38 @@ CeruleanTrashedHouseG1HoleSign:
 	jumptext CeruleanTrashedHouseG1HoleSignText
 
 CeruleanTrashedHouseG1GirlScriptText:
-	text "ロケット団は穴を"
-	line "ほって悪いことをす"
-	cont "る気だ！"
+	text "<ROCKET>はあなを"
+	line "ほ<TM>あくいことを"
+	cont "するきだ！"
 	done
 
 CeruleanTrashedHouseG1HoleSignText:
-	text "ロケット団がにげ道"
-	line "をのこして"
-	cont "いったぞ！"
+	text "<ROCKET>がに"
+	line "げみちをのこして"
+	cont "い<KOUGEKI>ぞ！"
 	done
 
 CeruleanTrashedHouseG1StoleText:
-	text "にくらしいロケット"
-	line "団！"
-	para "ここを"
-	line "こんなふうにしち"
-	cont "ゃって！"
-	para "あなをほるわざマシ"
-	line "ンをぬすんで"
-	cont "いったんだ！ポケモ"
-	cont "ンに覚えさせる"
-	para "のに大金がかかった"
-	line "のに まったく！"
+	text "にくらしい"
+	line "<ROCKET>！"
+	para "ここをこんなふうに"
+	line "しちゃ<TM>！"
+	para "あなをほるわざ"
+	line "マシンをぬすんで"
+	cont "い<KOUGEKI>んだ！"
+	cont "<POKEMON>におぼえ"
+	cont "させる"
+	para "のにだいきんが"
+	line "かか<KOUGEKI>のに"
+	cont "ま<KOUGEKI>く！"
 	done
 
 CeruleanTrashedHouseG1LostText:
-	text "失くした物は仕方な"
-	line "い"
-	para "わざマシン"
-	line "なしでディグダに覚"
-	cont "えさせるよ！"
+	text "なくしたものはしか"
+	line "たない"
+	para "わざマシンなしで"
+	line "ディグダにおぼえさ"
+	cont "せるよ！"
 	done
 CeruleanTrashedHouseGen1_MapEvents:
 	db 0, 0 ; filler

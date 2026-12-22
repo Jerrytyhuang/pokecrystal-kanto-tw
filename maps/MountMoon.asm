@@ -137,82 +137,88 @@ MountMoonRivalMovementAfter:
 	step_end
 
 MountMoonEthanTextBefore:
-	text "ヒビキ「<PLAYER>！"
-	line "ひさしぶりだね！"
+	text "ヒビキ"
+	line "「<PLAYER>！"
+	cont "ひさしぶりだね！"
 	para "おつきみやまに"
 	line "きたんだしきたえた"
 	cont "チームで勝負だ！"
 	done
 
 MountMoonEthanTextWin:
-	text "ヒビキ「ふう……"
-	line "あとすこしだったの"
-	cont "に"
+	text "ヒビキ「ふう<……>あ"
+	line "とすこしだ<KOUGEKI>のに"
 	done
 
 MountMoonEthanTextLoss:
-	text "ヒビキ「やったー！"
-	line "ぼくもせいちょうし"
-	cont "た"
+	text "ヒビキ「や<KOUGEKI>ー！"
+	line "ぼくも成長した"
 	done
 
 MountMoonEthanTextAfter:
-	text "ヒビキ「ポケモンと"
-	line "つよくなるのはいい。"
-	para "つぎはセキエイこう"
-	line "げ"
-	cont "んで勝負しよう！"
+	text "ヒビキ「<POKEMON>と"
+	line "強くなるのはいい。"
+	para "次はセキエイこうげ"
+	line "んで勝負しよう！"
 	done
 
 MountMoonRivalTextBefore:
-	text "<……> <……> <……>"
+	text "<……><……><……>"
 
-	para "ひさしぶりだな、"
-	line "<PLAYER>。"
+	para "ひさしぶりだな"
+	line "<PLAYER>"
 
-	para "…まけてからずっと"
-	line "自分にたりないもの"
-	cont "を"
-	cont "かんがえていた…"
+	para "<……>オレはおまえに"
+	line "負けてから自分にな"
+	cont "にがたりないのかこ"
+	cont "いつらといっしょに"
+	cont "ずっと考えてた<……>"
 
-	para "やっと答えが出た。"
-	line "みせてやろう！"
+	para "そしてみつけだした"
+	line "こたえ<PLAYER>！"
+	cont "おまえに見せて"
+	cont "やるよ"
 	done
 
 MountMoonRivalTextWin:
-	text "<……> <……> <……>"
+	text "<……><……><……>"
 
-	para "さいこうにそだてた"
-	line "つもりだったのに…"
+	para "こいつらのもてるち"
+	line "からさいだいげんに"
+	cont "だせるよう育てたつ"
+	cont "もりなのに<……>"
 
-	para "…まだたりないのか"
-	line "…"
+	para "<……>まだたりな"
+	line "いのか"
 	done
 
 MountMoonRivalTextAfter:
-	text "<……> <……> <……>"
+	text "<……><……><……>"
 
-	para "…どうどうとした"
-	line "しょうりだ。"
-	cont "まけた。"
+	para "<……>たしかにオレの"
+	line "まけだ"
 
-	para "だが終わりじゃない！"
-	cont "この仲間がいれば"
-	cont "もっとつよくなれる。"
+	para "それはみとめるよ"
+	line "だけどこれで終わり"
+	cont "じゃない"
 
-	para "いつかぜったいに"
-	line "おまえにかってやる！"
+	para "いつか最強の"
+	line "<POKEMON><TRAINER>"
+	cont "にな<TM>見せる"
 	done
 
 MountMoonRivalTextLoss:
-	text "<……> <……> <……>"
+	text "<……><……><……>"
 
-	para "かりはかえしたぞ。"
+	para "これでかりはか"
+	line "えした"
 
-	para "仲間といっしょに"
-	line "チャンピオンをたお"
-	cont "し"
-	cont "世界さい今日だ！"
+	para "<……>あとはこい"
+	line "つらといっしょに"
+	cont "チャンピオンをた"
+	cont "おしてせかい最強の"
+	cont "<POKEMON><TRAINER>"
+	cont "になるぜ"
 	done
 
 MountMoon_MapEvents:

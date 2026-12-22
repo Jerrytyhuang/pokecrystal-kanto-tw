@@ -191,37 +191,39 @@ BurnedTowerB1FEusineMovement1:
 	step_end
 
 BurnedTowerB1FEusineText:
-	text "ミナキ:わたしも"
-	line "穴からおりてきた…"
-	cont "…"
+	text "ミナキ「私もあなを"
+	line "ほ<TM>おりてきた"
+	cont "ら<……>…"
 
-	para "おどろいたぞ！"
+	para "おどろいたぜ！"
 
-	para "スイクンが目の前を"
-	line "しっぷうのように"
-	cont "はしりぬけていった！"
+	para "めのまえをもの"
+	line "すごいいきおいで"
+	cont "スイクンがかけて"
+	cont "い<KOUGEKI>"
 
-	para "10年も追い続けた"
-	line "スイクンをとうとう"
-	cont "この目で見たぞ。"
+	para "スイクンをおいかけ"
+	line "て10ねんようやくで"
+	cont "あうことができた"
 
-	para "胸がいっぱいだ！"
+	para "かんどうだぜ！"
 
-	para "<PLAYER> みんな"
-	line "きみのおかげだ！"
+	para "これも<PLAYER>の"
+	line "おかげだありが"
+	cont "とう！"
 
-	para "ありがとう！"
+	para "エンジュにつたわる"
+	line "伝説の<POKEMON>は"
+	cont "みとめた人をちか"
+	cont "づけてためす"
 
-	para "エンジュの伝説の"
-	line "ポケモンは選ばれた"
-	cont "人間を近づけて"
-	cont "試すらしい。"
+	para "そうきいたことが"
+	line "あるぜ"
 
-	para "わたしはスイクンの"
-	line "あとを追って見るよ。"
+	para "私はスイクンをおう"
 
-	para "<PLAYER> また"
-	line "いつか会おう！"
+	para "では<PLAYER>また"
+	line "あおう！さらばだ！"
 
 	para "では さらばだ！"
 	done

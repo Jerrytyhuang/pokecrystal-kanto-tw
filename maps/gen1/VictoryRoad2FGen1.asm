@@ -145,8 +145,8 @@ VR2FG1MoltresText:
 
 TrainerVR2FG1ASeenText:
 	text "チャンピオンロード"
-	line "はトレーナーの最後"
-	cont "の しれんだ！"
+	line "は<TRAINER>の"
+	cont "最後のしれんだ！"
 	done
 
 TrainerVR2FG1ABeatenText:
@@ -154,76 +154,69 @@ TrainerVR2FG1ABeatenText:
 	done
 
 TrainerVR2FG1AAfterText:
-	text "ゆきづまったら"
-	line "近くの 大きな岩を"
-	cont "おして みろよ！"
+	text "ゆきづま<KOUGEKI>ら"
+	line "近くの大きないわを"
+	cont "おしてみろよ！"
 	done
 
 TrainerVR2FG1BSeenText:
-	text "ふむ、四天王に"
-	line "いどむ きか？"
+	text "ふむ四天王にいどむ"
+	line "きか？"
 	done
 
 TrainerVR2FG1BBeatenText:
-	text "やられた"
-	line "よ！"
+	text "やられたよ！"
 	done
 
 TrainerVR2FG1BAfterText:
 	text "<RIVAL>もここを"
-	line "とおったぞ！"
+	line "とお<KOUGEKI>ぞ！"
 	done
 
 TrainerVR2FG1CSeenText:
-	text "さあ こい！"
-	line "ビシッと"
-	cont "きたえて やる！"
+	text "さあこい！ビシッと"
+	line "きたえてやる！"
 	done
 
 TrainerVR2FG1CBeatenText:
-	text "やられ"
-	line "ちまった！"
+	text "やられちま<KOUGEKI>！"
 	done
 
 TrainerVR2FG1CAfterText:
 	text "チャンピオンロード"
-	line "を歩く"
-	cont "しかくがあるな！"
+	line "を歩くしかくが"
+	cont "あるな！"
 	done
 
 TrainerVR2FG1DSeenText:
-	text "ここを"
-	line "ぬけられれば四天王"
-	cont "にあえるぞ！"
+	text "ここをぬけられれば"
+	line "四天王にあえるぞ！"
 	done
 
 TrainerVR2FG1DBeatenText:
-	text "いやあっ！"
-	line "しんじられない！"
+	text "いやあっ！しんじら"
+	line "れない！"
 	done
 
 TrainerVR2FG1DAfterText:
-	text "ポケモンの"
-	line "ちしきならきみにも"
-	cont "まけないぞ！"
+	text "<POKEMON>のちしき"
+	line "ならきみにもまけな"
+	cont "いぞ！"
 	done
 
 TrainerVR2FG1ESeenText:
 	text "チャンピオンロード"
-	line "はきびしかったか"
-	cont "い？"
+	line "はきびしかっ高い？"
 	done
 
 TrainerVR2FG1EBeatenText:
-	text "よく"
-	line "やったな！"
+	text "よくや<KOUGEKI>な！"
 	done
 
 TrainerVR2FG1EAfterText:
-	text "おおくの"
-	line "トレーナーがここで"
-	cont "あきらめていった"
-	cont "よ。"
+	text "おおくの<TRAINER>"
+	line "がここであきらめて"
+	cont "い<KOUGEKI>よ。"
 	done
 VictoryRoad2FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -224,87 +224,99 @@ Route42SuicuneMovement:
 	step_end
 
 FisherTullySeenText:
-	text "つりあげた"
-	line "ポケモンの強さを"
-	cont "見せてやろう！"
+	text "わしがつりあげた"
+	line "<POKEMON>その強さ"
+	cont "見せてやるぞ！"
 	done
 
 FisherTullyBeatenText:
-	text "なんだって？"
-	line "おかしいなあ。"
+	text "おろ？おかしいなあ"
 	done
 
 FisherTullyAfterBattleText:
-	text "自分でつった"
-	line "ポケモンで王者にな"
-	cont "る"
+	text "ほっほっほつりあげ"
+	line "た<POKEMON>で最強の"
+	cont "<TRAINER>をめざ"
+	cont "す！これぞつりびと"
+	cont "のだいごみ"
 
 	para "それがつりの"
 	line "だいご味だぜ！"
 	done
 
 HikerBenjaminSeenText:
-	text "外は気持ちいいな！"
-	line "自由って感じだ！"
+	text "やはり空の下はい"
+	line "いなあ！気持ちまで"
+	cont "大きくなるわい！"
 	done
 
 HikerBenjaminBeatenText:
-	text "ガハハハハ！"
+	text "がっはっは！"
 	done
 
 HikerBenjaminAfterBattleText:
-	text "広い空を見上げれば"
-	line "勝負に負けても"
-	cont "ちっぽけな事さ！"
+	text "空の大きさにくらべ"
+	line "りゃ負けたのなんて"
+	cont "小さい小さい！"
 	done
 
 PokemaniacShaneSeenText:
 	text "おい！"
 
-	para "ここはオレの秘密"
-	line "基地だ！出ていけ！"
+	para "ここらは秘密の"
+	line "あなばなんだよそも"
+	cont "のがあらさないで"
+	cont "くれよ！"
 	done
 
 PokemaniacShaneBeatenText:
-	text "つきのいしを先に"
-	line "使っておけば…"
+	text "ああつきのいしを"
+	line "つかっとけばよ"
+	cont "か<KOUGEKI>かなあ"
 	done
 
 PokemaniacShaneAfterBattleText:
-	text "ポケモンずかんを"
-	line "集めているのかい？"
+	text "へえ<POKEMON>ずか"
+	line "ん作<TM>るの？"
+	cont "じゃあめずらしい"
+	cont "<POKEMON>とかいろい"
+	cont "ろ知<TM>るんだ？"
 
-	para "すごいな、"
-	line "めずらしい"
-	cont "ポケモンにも"
-	cont "会ったんだろうな！"
+	para "ねえぼくにもずか"
+	line "ん見せてよ"
 
 	para "見せてくれよ。"
 	line "たのむよ？"
 	done
 
 Route42Sign1Text:
-	text "42ばん道路"
+	text "<KOKO_WA>42ばん道路"
+	line "エンジュシティ<……>"
+	cont "チョウジタウン"
 
 	para "エンジューチョウジ"
 	done
 
 MtMortarSign1Text:
-	text "スリバチやま"
+	text "スりバチやまなかは"
+	line "おおたきのどうくつ"
 
 	para "中にたきのどうくつ"
 	line "あり"
 	done
 
 MtMortarSign2Text:
-	text "スリバチやま"
+	text "スりバチやまなかは"
+	line "おおたきのどうくつ"
 
 	para "中にたきのどうくつ"
 	line "あり"
 	done
 
 Route42Sign2Text:
-	text "42ばん道路"
+	text "<KOKO_WA>42ばん道路"
+	line "エンジュシティ<……>"
+	cont "チョウジタウン"
 
 	para "エンジューチョウジ"
 	done

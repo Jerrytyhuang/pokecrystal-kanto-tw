@@ -85,95 +85,107 @@ Route15PPUp:
 	itemball PP_UP
 
 TeacherColetteSeenText:
-	text "忘れ物はない？"
+	text "わすれものはないか"
+	line "しら？"
 	done
 
 TeacherColetteBeatenText:
-	text "きゃっ！"
+	text "きゃーっ！"
 	done
 
 TeacherColetteAfterBattleText:
-	text "先生になる前は"
-	line "よく忘れ物をしたわ。"
+	text "先生も子供の"
+	line "ころよくわすれもの"
+	cont "しちゃ<KOUGEKI>わ"
 	done
 
 TeacherHillarySeenText:
-	text "いい天気の日は"
-	line "子供たちも外で"
-	cont "遊びたいわよね。"
+	text "お天気のいいひは"
+	line "きょうしつで勉強す"
+	cont "るよりこうていでう"
+	cont "んどうしたいわね！"
 	done
 
 TeacherHillaryBeatenText:
-	text "負けるつもりないの"
-	line "に…"
+	text "まけちゃ<KOUGEKI><……>"
 	done
 
 TeacherHillaryAfterBattleText:
-	text "勉強も大事だけど"
-	line "運動も同じくらい大"
-	cont "事"
+	text "勉強はだいじだけ"
+	line "どうんどうも大切な"
+	cont "のよ！"
 	done
 
 SchoolboyKippSeenText:
-	text "待って、先にママに"
-	line "電話しないと。"
+	text "ちょっとま<TM>お"
+	line "母さんに電話す"
+	cont "るから"
 	done
 
 SchoolboyKippBeatenText:
-	text "ごめんね、ママ！"
-	line "負けちゃった！"
+	text "ごめんねお母さん！"
+	line "ボクまけちゃ<KOUGEKI>！"
 	done
 
 SchoolboyKippAfterBattleText:
-	text "ママが心配するから"
-	line "よく電話するの。"
+	text "すごく心配するか"
+	line "らねよくお母さんに"
+	cont "電話するよ"
 	done
 
 SchoolboyTommySeenText:
-	text "勝負しよう！"
-	line "負けないぞ！"
+	text "対戦しようよ！"
+	line "ぼくまけないよ！"
 	done
 
 SchoolboyTommyBeatenText:
-	text "宿題忘れた！"
+	text "じゅくのしゅくだい"
+	line "忘れてたー！"
 	done
 
 SchoolboyTommyAfterBattleText:
-	text "サヨナラ！外国語の"
-	line "授業で習ったんだ。"
+	text "ハウドゥー"
+	line "ユードゥー！昨日な"
+	cont "ら<KOUGEKI>ばっかり！"
 	done
 
 SchoolboyJohnnySeenText:
-	text "シオンのラジオ局へ"
-	line "遠足に行くんだ。"
+	text "シオンタウンの"
+	line "ラジオとうにしゃか"
+	cont "いかけんがくに"
+	cont "いくんだ！"
 	done
 
 SchoolboyJohnnyBeatenText:
-	text "強すぎるよ！"
+	text "すごく強いなあ！"
 	done
 
 SchoolboyJohnnyAfterBattleText:
-	text "あるきつかれたよ、"
-	line "ちょっと休みたい。"
+	text "歩くのつか"
+	line "れちゃ<KOUGEKI><……>"
+	cont "やすみたいよ"
 	done
 
 SchoolboyBillySeenText:
-	text "一番好きな授業は"
-	line "体育なんだ！"
+	text "ボクのとくいかも"
+	line "くはたいいくだよ！"
 	done
 
 SchoolboyBillyBeatenText:
-	text "うそだろ！"
-	line "どうして負けた？"
+	text "やべーっ！"
+	line "負けたーっ！"
 	done
 
 SchoolboyBillyAfterBattleText:
-	text "学校でポケモンを"
-	line "教えるなら一番だな！"
+	text "じゅぎょうに"
+	line "<POKEMON>があ<KOUGEKI>ら"
+	cont "ボクが一番なのに！"
 	done
 
 Route15SignText:
-	text "15ばん道路"
+	text "<KOKO_WA>15ばん道路"
+	line "セキチクシティ<……>"
+	cont "シオンタウン"
 
 	para "セキチクーシオン"
 	done

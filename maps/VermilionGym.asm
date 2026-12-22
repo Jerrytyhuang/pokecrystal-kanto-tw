@@ -103,20 +103,24 @@ VermilionGymStatue:
 	jumpstd GymStatue2Script
 
 LtSurgeIntroText:
-	text "マチス「ヘイ！"
-	line "ベイビー！"
+	text "マチス「へーイ！"
+	line "プアりトルキッド！"
 
-	para "おれに いどむとは"
-	line "いい ど今日じゃ"
-	cont "ねえか！"
+	para "ミーにた高いを"
+	line "いどむなんてユーは"
+	cont "みのほどしらず！"
+	cont "ミーのエレクト"
+	cont "りック<POKEMON>"
+	cont "ナンバーワンねー！"
 
-	para "電気 ポケモンなら"
-	line "おれが ナンバー1"
-	cont "だ！"
+	para "せんじょうじゃ"
+	line "負けたことアり"
+	cont "マセーン！！"
 
-	para "せんじょうでも"
-	line "まけたこと"
-	cont "ねえぜ！"
+	para "ユーもてきの"
+	line "ソルジャーみたくび"
+	cont "りびりシビレさせて"
+	cont "あげるよ！"
 
 	para "てきと おなじに"
 	line "シビれさせて"
@@ -124,108 +128,111 @@ LtSurgeIntroText:
 	done
 
 LtSurgeWinLossText:
-	text "マチス「うおーー！"
-	line "強いじゃ ねえか！"
+	text "マチス「オーノー！"
+	line "ユーはストロング！"
 
-	para "よし！ オレンジバ"
-	line "ッジ"
-	cont "おまえの ものだ！"
+	para "オッケー！"
+	line "オレンジバッジや"
+	cont "るヨ！"
 	done
 
 ReceivedThunderBadgeText:
-	text "<PLAYER>は"
-	line "オレンジバッジジー"
-	cont "イーティー！"
+	text "<PLAYER>はマチス"
+	line "からオレンジバッジ"
+	cont "をもら<KOUGEKI>！"
 	done
 
 LtSurgeThunderBadgeText:
-	text "マチス「オレンジバ"
-	line "ッジ"
-	cont "は ポケモンの"
-	cont "すばやさが"
-	cont "あがるぞ。"
+	text "マチス"
+	line "「オレンジバッジ"
+	cont "持<TM>ると"
+	cont "ユーの<POKEMON>ス"
+	cont "ピードアップ！"
 
-	para "おれに かったあか"
-	line "しだ"
-	cont "ほこりを もって"
-	cont "もってろよ！"
+	para "ミーにか<KOUGEKI>あか"
+	line "しネー！大切する"
+	cont "グッド！"
 	done
 
 LtSurgeFightDoneText:
-	text "マチス「ヘイ、"
-	line "ぼうず！"
-	cont "がんばってる か？"
+	text "マチス「へイ！"
+	line "ユー！がんば<TM>"
+	cont "ますかー？"
 
-	para "おれたちも"
-	line "まだまだ"
-	cont "たたかい"
-	cont "つづけるぜ！"
+	para "ミーと<POKEMON>もが"
+	line "んば<TM>マース！"
 	done
 
 GentlemanGregorySeenText:
-	text "マチスに かちたい"
-	line "のか？"
+	text "マチスしょうさを"
+	line "たおしにきたのか！"
+	cont "そうはさせないっ！"
 
-	para "そうは させねえぜ！"
+	para "そうはさせねえぜ！"
 	done
 
 GentlemanGregoryBeatenText:
-	text "たいちょう、"
-	line "すみません！"
+	text "申し訳ありません！"
+	line "マチスしょうさ！"
 	done
 
 GentlemanGregoryAfterBattleText:
-	text "ぐんたいに"
-	line "いたころ"
-	cont "マチスに"
-	cont "たすけられた"
+	text "ぐんたいにいたこ"
+	line "ろだ<……>私はマチス"
+	cont "しょうさにいのちを"
+	cont "すくわれた<……>！"
 	done
 
 GuitaristVincentSeenText:
-	text "マチスは おれの"
-	line "電気 ポケモンの"
-	cont "力を みとめたんだ"
+	text "電気つかいのうで"
+	line "をマチスさんにみと"
+	cont "められた！オレにか"
+	cont "てるかな！？"
 
 	para "おれに かてると"
-	line "おもってる のか？"
+	line "おも<TM>る のか？"
 	done
 
 GuitaristVincentBeatenText:
-	text "うおお、しびれる"
-	line "勝負 だったぜ！"
+	text "ひゅー！しびれた！"
 	done
 
 GuitaristVincentAfterBattleText:
-	text "ジムの しかけが"
-	line "うごいてたら、もう"
-	cont "丸やき だったぜ…"
+	text "ジムのしかけが"
+	line "うごいてればおま"
+	cont "えなんかたおせたの"
+	cont "に<……>！"
 	done
 
 JugglerHortonSeenText:
-	text "たおして やる！"
-	line "しびれさせて"
-	cont "やるぜ！"
+	text "おまえはオレがたお"
+	line "す！かくごしろっ！"
 	done
 
 JugglerHortonBeatenText:
-	text "うわぁぁ！"
-	line "ぼろまけ だ…"
+	text "ぐはあっ！強いっ！"
 	done
 
 JugglerHortonAfterBattleText:
-	text "ゆだん するなよ…"
-	line "マチスは 強いぜ。"
+	text "オレにか<KOUGEKI>か"
+	line "ら<TM>安心するな"
+	cont "よ<……>マチスしょう"
+	cont "さは強いぜ<……>"
 	done
 
 VermilionGymGuideText:
-	text "未来のチャンピオン！"
+	text "おーす！みらいの"
+	line "チャンピオン！あん"
+	cont "たラッキーだよ！"
 
-	para "こんかいはラッキー"
-	line "だな"
+	para "いつもマチスはよう"
+	line "じんぶかくトラップ"
+	cont "をしかけてるけどい"
+	cont "まはさいわいこしょ"
+	cont "宇宙！"
 
-	para "マチスはようじんぶ"
-	line "かく"
-	cont "わなを しかけてる。"
+	para "心おきなくマチスと"
+	line "戦<TM>くれ！"
 
 	para "でも へへっ、"
 	line "いまは"
@@ -236,15 +243,16 @@ VermilionGymGuideText:
 	done
 
 VermilionGymGuideWinText:
-	text "ふう！ あつい"
-	line "勝負 だったな！"
+	text "エキサイティング"
+	line "なしあいだ！"
+	cont "きんちょうしたぜ！"
 
 	para "ドキドキ したぜ。"
 	done
 
 VermilionGymTrashCanText:
-	text "ちがう！ ただの"
-	line "ゴミ だけだ。"
+	text "ガサゴソ<……>！"
+	line "中はゴミばっかり！"
 	done
 
 VermilionGym_MapEvents:

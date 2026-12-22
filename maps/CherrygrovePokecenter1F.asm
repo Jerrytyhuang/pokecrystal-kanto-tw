@@ -36,30 +36,31 @@ CherrygrovePokecenter1FTeacherScript:
 
 CherrygrovePokecenter1FFisherText:
 	text "すごいよな。"
-	line "ポケモンをいくらで"
-	cont "も"
-	cont "あずけられるのに"
+	line "<POKEMON>をいくらで"
+	cont "もあずけられるのに"
 	cont "タダなんだぜ。"
 	done
 
 CherrygrovePokecenter1FGentlemanText:
-	text "あのパソコンは"
-	line "どのトレーナーでも"
-	cont "ただでつ変えるのよ。"
+	text "あの<PC>はどの"
+	line "<TRAINER>でもただ"
+	cont "でつかえるのよ。"
 	done
 
 CherrygrovePokecenter1FTeacherText:
 	text "2かいの通信"
-	line "センターができたの。"
-	para "でもまだ"
-	line "準備ちゅうよ。"
+	line "センターがで"
+	cont "きたの。"
+	para "でもまだ準備ちゅ"
+	line "うよ。"
 	done
 
 CherrygrovePokecenter1FTeacherText_CommCenterOpen:
 	text "2かいの通信"
-	line "センターができたの。"
-	para "さっそく交換"
-	line "してきたわ！"
+	line "センターがで"
+	cont "きたの。"
+	para "さっそく交換してき"
+	line "たわ！"
 	done
 
 CherrygrovePokecenter1F_MapEvents:

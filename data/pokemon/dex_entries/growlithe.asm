@@ -2,7 +2,7 @@
 	dw 7, 190 ; height (dm), weight (hg)
 
 	db   "かなりひろいなわば"
-	next "りをもっている。し"
+	next "りをもっ<WATASHI>。し"
 	next "らないにおいがする"
 
 	page "とおおごえでほえた"

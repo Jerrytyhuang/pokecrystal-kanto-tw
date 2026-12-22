@@ -157,68 +157,65 @@ FuchsiaGymG1GymGuideScript:
 
 
 TrainerFuchsiaGymG1BSeenText:
-	text "ポケモン勝負は"
-	line "力だけじゃない！"
+	text "<POKEMON>勝負はちか"
+	line "らだけじゃない！"
 	para "せんりゃくだ！"
-	para "力まかせを"
-	line "うわまわる戦法だ！"
+	para "ちからまかせをうわ"
+	line "まわるせんぽうだ！"
 	done
 
 TrainerFuchsiaGymG1BBeatenText:
-	text "なに？"
-	line "すごいな！"
+	text "なに？すごいな！"
 	done
 
 TrainerFuchsiaGymG1BAfterText:
-	text "力もちで"
-	line "頭もよいのか？"
-	cont "いいせんりゃくだ！"
+	text "力もちで頭もよいの"
+	line "か？いいせんりゃ"
+	cont "くだ！"
 	done
 
 TrainerFuchsiaGymG1CSeenText:
-	text "にんじゃになりたく"
-	line "てこのジムにはいっ"
-	cont "たんだ！"
+	text "にんじゃになり"
+	line "たくてこのジムに"
+	cont "入<KOUGEKI>んだ！"
 	done
 
 TrainerFuchsiaGymG1CBeatenText:
-	text "やられた"
-	line "ー！"
+	text "やられたー！"
 	done
 
 TrainerFuchsiaGymG1CAfterText:
 	text "これからもキョウ"
-	line "せんせいのもとで"
-	cont "しゅぎょうするぞ！"
+	line "先生のもとで修行す"
+	cont "るぞ！"
 	done
 
 TrainerFuchsiaGymG1DSeenText:
 	text "ぼくのとくしゅな"
-	line "ワザを"
-	cont "やぶれるかな！"
+	line "ワザをやぶれる"
+	cont "かな！"
 	done
 
 TrainerFuchsiaGymG1DBeatenText:
-	text "だまされた"
-	line "ー！"
+	text "だまされたー！"
 	done
 
 TrainerFuchsiaGymG1DAfterText:
 	text "どくやねむりのワザ"
-	line "がすきさ。たたかい"
-	cont "がおわっても効果が"
+	line "がすきさ。た高いが"
+	cont "おわ<TM>もこうかが"
 	cont "のこるからな"
 	done
 
 TrainerFuchsiaGymG1ESeenText:
 	text "とまれ！"
 	para "みえないカベに"
-	line "こまっただろう？"
+	line "こま<KOUGEKI>だろう？"
 	done
 
 TrainerFuchsiaGymG1EBeatenText:
-	text "わあ！"
-	line "やぶられたか！"
+	text "わあ！やぶられ"
+	line "たか！"
 	done
 
 TrainerFuchsiaGymG1EAfterText:
@@ -229,11 +226,11 @@ TrainerFuchsiaGymG1EAfterText:
 	done
 
 TrainerFuchsiaGymG1FSeenText:
-	text "おれもキョウせんせ"
-	line "いからにんじゅつを"
+	text "おれもキョウ先生か"
+	line "らにんじゅつを"
 	cont "まなんでいる！"
 	para "昔からにんじゃはど"
-	line "うぶつをつかった！"
+	line "うぶつをつか<KOUGEKI>！"
 	done
 
 TrainerFuchsiaGymG1FBeatenText:
@@ -241,129 +238,126 @@ TrainerFuchsiaGymG1FBeatenText:
 	done
 
 TrainerFuchsiaGymG1FAfterText:
-	text "まだまだ"
-	line "勉強ぶそくだ！"
+	text "まだまだ勉強ぶそ"
+	line "くだ！"
 	done
 
 TrainerFuchsiaGymG1GSeenText:
-	text "キョウせんせいは"
-	line "にんじゃのかけい！"
+	text "キョウ先生はに"
+	line "んじゃのかけい！"
 	para "きみのせんぞは"
 	line "どんなひとだい？"
 	done
 
 TrainerFuchsiaGymG1GBeatenText:
-	text "ボールを"
-	line "おとしたぞ！"
+	text "ボールをおと"
+	line "したぞ！"
 	done
 
 TrainerFuchsiaGymG1GAfterText:
-	text "光あるところに"
-	line "かげがある！"
-	para "光とかげ！"
-	line "どっちをえらぶ？"
+	text "光あるところにか"
+	line "げがある！"
+	para "光とかげ！どっちを"
+	line "えらぶ？"
 	done
 
 FuchsiaGymG1KogaIntroText:
-	text "キョウ「わっはっ"
-	line "は！"
-	para "おまえのようなガキ"
-	line "がこのおれにいどむ"
-	cont "とはな！"
-	para "よかろう、にんじゃ"
-	line "の本当の今日ふをみ"
-	cont "せてやろう！"
-	para "どくやねむりのワザ"
-	line "のおそろしさをあじ"
-	cont "わうがいい！"
+	text "キョウ「わっ"
+	line "はっは！"
+	para "おまえのような"
+	line "ガキがこのおれに"
+	cont "いどむとはな！"
+	para "よかろうにんじゃの"
+	line "本当のきょうふを"
+	cont "見せてやろう！"
+	para "どくやねむりの"
+	line "ワザのおそろしさを"
+	cont "あじわうがいい！"
 	done
 
 FuchsiaGymG1KogaWinText:
-	text "ふむ！"
-	line "じつりょくを"
-	cont "みとめよう！"
-	para "もってゆけ！"
+	text "ふむ！実力をみと"
+	line "めよう！"
+	para "持<TM>ゆけ！"
 	line "ピンクバッジだ！"
 	prompt
 
 FuchsiaGymG1ReceivedBadgeText:
-	text "<PLAYER>はピンク"
-	line "バッジをえた！"
+	text "<PLAYER>は"
+	line "ピンクバッジを"
+	cont "えた！"
 	done
 
 FuchsiaGymG1BadgeInfoText:
-	text "ピンクバッジがあれ"
-	line "ばポケモンのぼう"
-	cont "ぎょがアップする"
-	cont "ぞ！"
-	para "さらに外でもなみの"
-	line "りがつ変える！"
+	text "ピンクバッジが"
+	line "あれば<POKEMON>の"
+	cont "ぼうぎょがアップ"
+	cont "するぞ！"
+	para "さらにそとでもなみ"
+	line "のりがつかえる！"
 	done
 
 FuchsiaGymG1TakeThisText:
-	text "ああ！"
-	line "これももってゆけ！"
+	text "ああ！これも持<TM>"
+	line "ゆけ！"
 	done
 
 FuchsiaGymG1TMExplanationText:
 	text "わざマシン06は"
 	line "どくどくだ！"
-	para "400ねんいじょう"
-	line "つたわる"
-	cont "ひでんのワザだ！"
+	para "400ねん以上つたわ"
+	line "るひでんのワザだ！"
 	done
 
 FuchsiaGymG1NoRoomText:
-	text "こぞう、"
-	line "持ち物を"
-	cont "せいりしてこい！"
+	text "こぞう持ち物を"
+	line "せいりしてこい！"
 	done
 
 FuchsiaGymG1AfterText:
 	text "どくどくをうけると"
-	line "戦うたびに"
-	cont "くるしくなるぞ！"
-	para "てきもおそれる"
-	line "にちがいない！"
+	line "戦うたびにくるしく"
+	cont "なるぞ！"
+	para "てきもおそれるに"
+	line "ちがいない！"
 	done
 
 FuchsiaGymG1RematchAskText:
-	text "キョウ「わっはっ"
-	line "は！"
+	text "キョウ「わっ"
+	line "はっは！"
 	para "またにんじゅつを"
 	line "あじわいたいか？"
 	done
 
 FuchsiaGymG1RematchAcceptText:
-	text "よかろう！"
-	line "かかってこい！"
+	text "よかろう！かか<TM>"
+	line "こい！"
 	done
 
 FuchsiaGymG1RematchWinText:
-	text "ふむ！またつよく"
-	line "なったな！"
+	text "ふむ！また強く"
+	line "な<KOUGEKI>な！"
 	prompt
 
 FuchsiaGymG1RematchAfterText:
-	text "光あるところに"
-	line "かげがある……"
-	cont "きみは光なのだな"
+	text "光あるところにか"
+	line "げがある<……>きみは"
+	cont "光なのだな"
 	done
 
 FuchsiaGymG1GuideText:
-	text "よう！みらいの王"
-	line "者！"
+	text "よう！みらいの"
+	line "おうじゃ！"
 	para "セキチクジムは"
 	line "みえないカベだらけ"
-	para "キョウはちかくにみ"
-	line "えるがじゃまされる"
+	para "キョウは近くにみえ"
+	line "るがじゃまされる"
 	para "カベのすきまを"
-	line "探して"
-	cont "すすめ！"
+	line "探してすすめ！"
 	done
 
 FuchsiaGymG1GuideWonText:
-	text "いまもにんじゃが"
+	text "今もにんじゃが"
 	line "こんなにこわいとは"
 	cont "おどろきだな！"
 	done

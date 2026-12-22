@@ -68,17 +68,17 @@ MtMoon1FTM12:
 
 TrainerMtMoon1FHikerSeenText:
 	text "うわっ！おどかすな"
-	line "よなんだ、子供か！"
+	line "よなんだ子供か！"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
-	text "うわっ！またおどろ"
-	line "いた"
+	text "うわっ！またおど"
+	line "ろいた"
 	done
 
 TrainerMtMoon1FHikerAfterText:
-	text "子供はここは"
-	line "だめだぞ！"
+	text "子供は<KOKO_WA>だめ"
+	line "だぞ！"
 	done
 
 TrainerMtMoon1FYoungsterSeenText:
@@ -86,27 +86,27 @@ TrainerMtMoon1FYoungsterSeenText:
 	done
 
 TrainerMtMoon1FYoungsterBeatenText:
-	text "まけてくやしい！"
+	text "負けてくやしい！"
 	done
 
 TrainerMtMoon1FYoungsterAfterText:
 	text "女の子にいいとこ"
-	line "みせたいんだ。"
+	line "見せたいんだ。"
 	done
 
 TrainerMtMoon1FLass1SeenText:
-	text "うわ！おもったより"
-	line "ひろいんだな！"
+	text "うわ！思<KOUGEKI>より"
+	line "広いんだな！"
 	done
 
 TrainerMtMoon1FLass1BeatenText:
-	text "ああ！まけちゃっ"
-	line "た！"
+	text "ああ！まけ"
+	line "ちゃ<KOUGEKI>！"
 	done
 
 TrainerMtMoon1FLass1AfterText:
-	text "どうやってでるん"
-	line "だ？"
+	text "どうや<TM>で"
+	line "るんだ？"
 	done
 
 TrainerMtMoon1FSuperNerdSeenText:
@@ -115,32 +115,34 @@ TrainerMtMoon1FSuperNerdSeenText:
 	done
 
 TrainerMtMoon1FSuperNerdBeatenText:
-	text "ぼくのポケモンじゃ"
+	text "ぼくの<POKEMON>じゃ"
+	line "だめか！"
 	done
 
 TrainerMtMoon1FSuperNerdAfterText:
-	text "もっと強いのを"
-	line "さがさないと。"
+	text "もっと強いのをさが"
+	line "さないと。"
 	done
 
 TrainerMtMoon1FLass2SeenText:
-	text "なに？友達を"
-	line "まってるだけだよ。"
+	text "なに？友達をま<TM>"
+	line "るだけだよ。"
 	done
 
 TrainerMtMoon1FLass2BeatenText:
-	text "まけちゃったの？"
+	text "まけちゃ<KOUGEKI>の？"
 	done
 
 TrainerMtMoon1FLass2AfterText:
-	text "ここにめずらしいカ"
-	line "セキがあるらしい。"
+	text "ここにめずらしい"
+	line "カセキがあるら"
+	cont "しい。"
 	done
 
 TrainerMtMoon1FBugCatcher1SeenText:
-	text "どうくつにあやしい"
-	line "おとこがいる。きみ"
-	cont "は？"
+	text "どうくつにあや"
+	line "しいおとこがいる。"
+	cont "きみは？"
 	done
 
 TrainerMtMoon1FBugCatcher1BeatenText:
@@ -149,29 +151,29 @@ TrainerMtMoon1FBugCatcher1BeatenText:
 
 TrainerMtMoon1FBugCatcher1AfterText:
 	text "みたぞ！きっとあい"
-	line "つらロケットだん"
-	cont "だ！"
+	line "つら<ROCKET>だ！"
 	done
 
 TrainerMtMoon1FBugCatcher2SeenText:
-	text "このどうくつをぬけ"
-	line "るとハナダシティ"
-	cont "だ！"
+	text "このどうくつを"
+	line "ぬけると"
+	cont "ハナダシティだ！"
 	done
 
 TrainerMtMoon1FBugCatcher2BeatenText:
-	text "まけたよ。"
+	text "負けたよ。"
 	done
 
 TrainerMtMoon1FBugCatcher2AfterText:
-	text "ズバットはやっかい"
-	line "だ！でも1ぴきつか"
-	cont "まえるとやくにたつ"
-	cont "ぞ。"
+	text "ズバットはやっか"
+	line "いだ！でも1ぴきつ"
+	cont "かまえるとやくに"
+	cont "たつぞ。"
 	done
 
 MtMoon1FZubatSignText:
-	text "きゅうけつに注意！"
+	text "きゅうけつに"
+	line "注意！！"
 	done
 MountMoonEra1_MapEvents:
 	db 0, 0 ; filler

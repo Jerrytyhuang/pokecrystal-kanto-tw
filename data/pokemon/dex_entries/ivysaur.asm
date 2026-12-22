@@ -2,9 +2,9 @@
 	dw 10, 130 ; height (dm), weight (hg)
 
 	db   "せなかのつぼみは"
-	next "えいようをすって"
+	next "えいようをす<TM>"
 	next "おおきくなる。"
 
 	page "もうすぐさきそうな"
 	next "ときにはいいにおい"
-	next "がただよってくる。@"
+	next "がただよ<TM>くる。@"

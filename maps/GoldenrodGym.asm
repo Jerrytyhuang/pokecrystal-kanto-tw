@@ -183,166 +183,197 @@ BridgetWalksAwayMovement:
 	step_end
 
 WhitneyBeforeText:
-	text "やあ！私はアカネ！"
-	para "みんなポケモンやっ"
-	line "てる"
-	cont "から私も始めたの！"
-	para "ちょうカワイイよね！"
+	text "はーい！うちが"
+	line "アカネちゃーん！！"
+	para "みんな<POKEMON>"
+	line "や<TM>るやんうちも"
+	cont "始めたらもーめっ"
+	cont "ちゃかわいーて！"
+	para "えーちょうせんする"
+	line "の？ゆうとくけどう"
+	cont "ちめっちゃ強いで！"
 	para "私と戦うの？"
 	line "強いんだからね！"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "うっ…"
-	para "…うわーん！"
-	line "ひどーい！"
-	para "本気出すなんて"
-	line "いじわるっ！"
+	text "うう<……>"
+	para "<……>うわーん！！ひ"
+	line "どいよひどいよ！！"
+	para "むきになんないで"
+	line "よ！！もお子供なん"
+	cont "やから<……>"
 	done
 
 WhitneyYouMeanieText:
-	text "うわーん！"
-	para "うわーん！"
-	para "…ぐすん…"
-	line "ひどいよぉ！"
+	text "わーん！！"
+	para "わーん！！"
+	para "<……>ぐっすんひっ"
+	line "ぐ<……>ひどいよ"
+	cont "お！！"
 	done
 
 WhitneyWhatDoYouWantText:
-	text "…ぐすん…"
-	para "え？なに？"
-	line "バッジのこと？"
-	para "あ、忘れてた。"
-	line "レギュラーバッジよ。"
+	text "<……>ぐすん"
+	para "なに？まだなんかあ"
+	line "るの？ああバッジ？"
+	para "ごめん忘れてたは"
+	line "いレギュラーバッジ"
+	cont "これがほしいん"
+	cont "でしょ！"
 	done
 
 PlayerReceivedPlainBadgeText:
 	text "<PLAYER>は"
-	line "バッジを受け取った！"
+	line "アカネから"
+	cont "レギュラーバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 WhitneyPlainBadgeText:
-	text "バッジがあれば"
-	line "せんとうの外でも"
-	cont "かいりきが使えるよ。"
-	para "それに素早さも"
-	line "アップするよ！"
+	text "レギュラーバッジを"
+	line "持<TM>ると戦<TM>"
+	cont "ないときでもか"
+	cont "いりきのわざがつか"
+	cont "えるし<POKEMON>の"
+	cont "素早さもあがるんよ"
+	para "あとはこれも"
+	line "あげる！"
 	para "そうだ、これも"
 	line "あげるね！"
 	done
 
 WhitneyAttractText:
-	text "それはメロメロ！"
-	line "ポケモンのみりょく"
-	cont "を"
-	cont "引き出す技よ。"
+	text "なかみはメロメロ"
+	line "ゆーて<POKEMON>の"
+	cont "みりょくをさいだ"
+	cont "いげんに使うわざや"
+	cont "ねんかわいーうちに"
+	cont "ぴ<KOUGEKI>しやろ？"
 	para "私みたいな美少女に"
 	line "ピッタリでしょ？"
 	done
 
 WhitneyGoodCryText:
-	text "ああー泣いたら"
-	line "スッキリした！"
-	para "また遊びに来てね！"
-	line "バイバイ！"
+	text "ふう！ないたらすっ"
+	line "きりしちゃ<KOUGEKI>！"
+	para "ほなまたあそびに"
+	line "おいでーな！"
+	cont "バイバイ！"
 	done
 
 LassCarrieSeenText:
-	text "かわいいからって"
-	line "油断しないで！"
-	cont "強いんだから！"
+	text "あたしの<POKEMON>か"
+	line "わいいから<TM>ゆだ"
+	cont "んしてるといたいめ"
+	cont "みるわよ！"
 	done
 
 LassCarrieBeatenText:
-	text "くやしい…弱いって"
-	line "思ってたのに…"
+	text "やっちゃ<KOUGEKI><……>"
+	line "あたしがゆだんし"
+	cont "ちゃ<KOUGEKI>みたい"
 	done
 
 LassCarrieAfterBattleText:
-	text "私のポケモンも私を"
-	line "かわいいって思うか"
-	cont "な"
+	text "<POKEMON>のほうは"
+	line "あたしのことか"
+	cont "わいい<TM>思<TM>く"
+	cont "れてるのかな？"
 	done
 
 LassBridgetSeenText:
-	text "強いポケモンより"
-	line "かわいいポケモンが"
-	cont "好き！"
-	para "でもうちの子は"
-	line "かわいくて強いよ！"
+	text "強い<POKEMON>よりか"
+	line "わいい<POKEMON>が"
+	cont "すきー！"
+	para "でもあたしが持<TM>"
+	line "るのは強くてか"
+	cont "わいい<POKEMON>よ！"
 	done
 
 LassBridgetBeatenText:
-	text "いや、いやいや！"
+	text "あーんダメダメー！"
 	done
 
 LassBridgetAfterBattleText:
-	text "アカネに勝ちたいの"
-	line "に"
-	cont "…くやしいわ。"
-	para "大事ょうぶ！"
-	line "負けたら"
-	cont "またがんばればいい"
-	cont "の！"
+	text "アカネちゃんにか"
+	line "てるようがんば<TM>"
+	cont "るのにまだまだなの"
+	cont "かななーんかおちこ"
+	cont "んじゃう<……>"
+	para "なーんてね負けたら"
+	line "次がんばればいい"
+	cont "のよ！"
 	done
 
 BridgetWhitneyCriesText:
-	text "アカネを泣かせちゃ"
-	line "ったわね。"
-	para "大事ょうぶ、"
-	line "すぐ泣き"
-	cont "やむわ。負けると"
-	cont "いつも泣くの。"
+	text "あーあアカネちゃん"
+	line "なかしちゃ<KOUGEKI>のね"
+	para "だいじょうぶ！"
+	line "しばらくしたらなき"
+	cont "やむから負けるとい"
+	cont "つもないちゃうのよ"
 	done
 
 BeautyVictoriaSeenText:
 	text "あらかわいい"
-	line "トレーナーね！"
-	para "気に入ったけど"
+	line "<TRAINER>ね！"
+	cont "おねーさんきにいっ"
+	cont "ちゃ<KOUGEKI>！でもてか"
+	cont "げんはしないわよ！"
+	para "気に入<KOUGEKI>けど"
 	line "手加減しないわよ！"
 	done
 
 BeautyVictoriaBeatenText:
-	text "あれ、もう"
-	line "終わっちゃった？"
+	text "えーと<……>あらお"
+	line "わ<TM>る？"
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "私に勝つなんて"
-	line "本当に強いわね！"
-	cont "がんばってね！"
+	text "おねーさんをまかす"
+	line "なんてすごいすごー"
+	cont "い！そのちょうしで"
+	cont "がんば<TM>ね"
 	done
 
 BeautySamanthaSeenText:
-	text "本気を出さないと"
-	line "こてんぱんにするわ！"
+	text "ほんきでこないと"
+	line "きつーいのおみまい"
+	cont "しちゃうわよ！"
 	done
 
 BeautySamanthaBeatenText:
-	text "うそ！あ、ニャース"
-	line "ごめんね！"
+	text "いやーん！！"
+	line "ごめんね私の"
+	cont "ニャースちゃん"
 	done
 
 BeautySamanthaAfterBattleText:
-	text "いろいろなタイプ用"
-	line "に"
-	cont "技を覚えさせたの。"
-	cont "……"
+	text "どんなタイプの"
+	line "<POKEMON>もこうげき"
+	cont "できるようにわざを"
+	cont "教えたんだけどな"
 	done
 
 GoldenrodGymGuideText:
-	text "よう未来の王者！"
-	para "このジムは全員"
-	line "ノーマルタイプの"
-	cont "使い手だぜ。"
-	para "かくとうタイプが"
-	line "オススメだぜ。"
+	text "おーす！みらいの"
+	line "チャンピオン！"
+	para "このジムは"
+	line "ノーマルタ"
+	cont "イプ<POKEMON>のつか"
+	cont "いてがあつま<TM>"
+	cont "いる！"
+	para "たたかわせるならか"
+	line "くとうタイプの"
+	cont "<POKEMON>がおすすめ"
+	cont "だな！"
 	done
 
 GoldenrodGymGuideWinText:
-	text "勝ったのか！"
-	line "すごい！"
-	cont "オレはお姉さん達を"
-	cont "ながめてたぜ。"
+	text "か<KOUGEKI>か？それはよ"
+	line "か<KOUGEKI>！おれは女の"
+	cont "子にみとれていたよ"
 	done
 
 GoldenrodGym_MapEvents:

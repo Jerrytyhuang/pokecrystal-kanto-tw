@@ -382,244 +382,255 @@ CherrygroveCity_EthanExits:
 	step_end
 
 GuideGentIntroText:
-	text "きみ、しんじんの"
-	line "トレーナー だな？"
-	cont "みれば わかるぞ！"
-	para "大事ょうぶ！"
-	line "だれだって 最初は"
-	cont "しんじん なのだ！"
-	para "よかったら、"
-	line "わしが いろいろ"
-	cont "教えて やろう。"
+	text "おまえさんしんまい"
+	line "<TRAINER>だろ？"
+	cont "ずぼしじゃな！"
+	para "よいよいだれだ<TM>"
+	line "はじめてはある"
+	para "よければわしが"
+	line "いろいろと教えてや"
+	cont "ろうかの？"
 	done
 
 GuideGentTourText1:
-	text "よし、それでは"
-	line "ついて おいで！"
+	text "よしばっちり案内す"
+	line "るぞ！"
 	done
 
 GuideGentPokecenterText:
-	text "ポケモンセンター"
-	line "だ。"
-	cont "すぐに ポケモンを"
-	cont "なおして"
-	cont "くれるぞ。"
-	para "よく 使うから"
-	line "おぼえて おくと"
-	cont "べんり じゃ。"
+	text "<KOKO_WA>"
+	line "<POKEMON>センター！"
+	cont "きずついた<POKEMON>"
+	cont "をあずけるとあっと"
+	cont "いうまになおしてく"
+	cont "れる！"
+	para "これからさきなんか"
+	line "いもせわになるじゃ"
+	cont "ろう覚えておいたほ"
+	cont "うがええぞ！"
 	done
 
 GuideGentMartText:
-	text "ここは"
-	line "フレンドリィショッ"
-	cont "プ。"
+	text "<KOKO_WA>フレンド"
+	line "りィショップ！"
+	cont "<POKEMON>をつか"
+	cont "まえるボールとか"
+	cont "いろんなグッズが"
+	cont "う<TM>るぞ！"
 	para "モンスターボールや"
 	line "べんりな 道具を"
-	cont "うって いる"
+	cont "う<TM> いる"
 	cont "おみせ だよ。"
 	done
 
 GuideGentRoute30Text:
-	text "この さきは"
-	line "30ばん 道路だ。"
-	para "トレーナーたちが"
+	text "このさきは30ばん"
+	line "道路！みんなじまん"
+	cont "の<POKEMON>をたたか"
+	cont "わせ<WATASHI>ぞ！"
+	para "<TRAINER>たちが"
 	line "じまんの"
-	cont "ポケモンで"
+	cont "<POKEMON>で"
 	cont "勝負 してくるぞ。"
 	done
 
 GuideGentSeaText:
-	text "みれば わかるとお"
-	line "り"
-	cont "ここは うみだ。"
-	para "みずの なかにしか"
-	line "いないポケモンもい"
-	cont "る。"
+	text "<KOKO_WA>ごらんのと"
+	line "おり海！"
+	para "水の中にしかいない"
+	line "<POKEMON>もいるん"
+	cont "じゃ！"
 	done
 
 GuideGentGiftText:
-	text "ここが…"
-	para "わしの いえだ！"
-	line "つきあってありがと"
-	cont "う。"
-	para "おれいを"
-	line "あげよう。"
+	text "<KOKO_WA><……>"
+	para "わしのいえじゃつ"
+	line "きあ<TM>くれてあり"
+	cont "がとよ"
+	para "こいつはおれいじゃ"
 	done
 
 GotMapCardText:
-	text "<PLAYER>の ポケギ"
-	line "アに"
-	cont "マップカードが"
-	cont "はいった！"
+	text "<PLAYER>の"
+	line "<POKEMON>ギアで"
+	cont "マップがみられるよ"
+	cont "うにな<KOUGEKI>！"
 	done
 
 GuideGentPokegearText:
-	text "ポケギアは"
-	line "カードが"
-	cont "ふえるほど"
-	cont "べんりに なるぞ。"
-	para "よい たびを！"
+	text "<POKEMON>ギアは"
+	line "便利カードをと"
+	cont "りつけるとどんどん"
+	cont "便利になるのじゃ！"
+	para "それじゃがんばるん"
+	line "じゃぞ！"
 	done
 
 GuideGentNoText:
-	text "おお…"
-	line "しゅみ なんだがな"
-	cont "…"
-	para "まあ きたくなった"
+	text "そうか<……>わしの"
+	line "たのしみなんじゃ"
+	cont "が<……>まあええきが"
+	cont "むいたらおいで"
+	para "まあ きたくな<KOUGEKI>"
 	line "ら"
 	cont "いつでも"
 	cont "きてくれ。"
 	done
 
 CherrygroveRivalText_Seen:
-	text "<……> <……> <……>"
-	para "研究所で"
-	line "ポケモン"
-	cont "もらったのか"
-	para "もったいない。"
-	line "おまえみたいな弱い"
-	cont "や"
-	para "<……> <……> <……>"
-	para "わからん のか？"
-	para "ふん、おれだって"
-	line "強いポケモンもって"
+	text "<……><……><……>"
+	para "おまえ研究しょで"
+	line "<POKEMON>もら<TM>"
+	cont "たな弱いくせに"
+	cont "持<KOUGEKI>いないぜ"
+	para "<……><……><……>"
+	para "なんだよなに"
+	line "いわれてるのかわか"
+	cont "らないのか"
+	para "<……>だ<KOUGEKI>らしか"
+	line "たないオレもいい"
+	cont "<POKEMON>持<TM>るか"
+	cont "らなどういうことか"
+	cont "教えてやるよ"
+	para "ふん、おれだ<TM>"
+	line "強い<POKEMON>も<TM>"
 	cont "る"
 	para "みせて やるよ！"
 	done
 
 RivalCherrygroveWinText:
-	text "ふん。"
-	line "かって うれしいか？"
+	text "<……>フン！かててう"
+	line "れしいか？"
 	done
 
 CherrygroveRivalText_YouLost:
-	text "<……> <……> <……>"
-	para "おれのなは ？？？"
-	para "世界で 一番"
-	line "強い トレーナーに"
-	cont "なって やる。"
+	text "<……><……><……>"
+	para "オレの名前は？？？"
+	para "世界で一番強い"
+	line "<POKEMON><TRAINER>"
+	cont "になるおとこさ"
 	done
 
 RivalCherrygroveLossText:
-	text "ふん。"
-	line "時間の むだだ。"
+	text "<……>フン！時間の"
+	line "むだだ<KOUGEKI>か"
 	done
 
 CherrygroveRivalText_YouWon:
-	text "<……> <……> <……>"
-	para "おれのなは ？？？"
-	para "世界で 一番"
-	line "強い トレーナーに"
-	cont "なって やる。"
+	text "<……><……><……>"
+	para "オレの名前は？？？"
+	para "世界で一番強い"
+	line "<POKEMON><TRAINER>"
+	cont "になるおとこさ"
 	done
 
 CherrygroveEthanBeforeText:
-	text "ヒビキ「<PLAYER>！"
-	line "さっきの ひと"
-	cont "だれ？"
-	para "でも ここに"
-	line "いるなら"
-	cont "ついでに ぼくとも"
-	cont "勝負 しようよ！"
+	text "ヒビキ"
+	line "「<PLAYER>！"
+	cont "さっきの人だれ？"
+	para "でもここにいるな"
+	line "らついでにぼくとも"
+	cont "勝負しようよ！"
 	done
 
 CherrygroveEthanWinText:
-	text "ヒビキ「2れんせん"
-	line "でも"
-	cont "やっぱり"
+	text "ヒビキ「2れんせ"
+	line "んでもやっぱり"
 	cont "強いなぁ…"
 	done
 
 CherrygroveEthanLossText:
-	text "ヒビキ「やった！"
-	line "リズムを"
-	cont "つかんだよ！"
+	text "ヒビキ「や<KOUGEKI>！"
+	line "リズムをつか"
+	cont "んだよ！"
 	done
 
 CherrygroveEthanAfterWinText:
 	text "ヒビキ「さすがだ！"
 	line "ピカチュウも新しい"
-	cont "仲間も てごわいな"
-	cont "…"
-	para "ぼくも きたえるか"
-	line "ら"
-	cont "つぎに あうときは"
-	cont "もっと つよくなる"
-	cont "よ！"
+	cont "仲間もてごわいな…"
+	para "ぼくもきたえるか"
+	line "らつぎにあうときは"
+	cont "もっと強くなるよ！"
 	done
 
 CherrygroveEthanAfterLossText:
-	text "ヒビキ「へへ、"
-	line "さっきの"
-	cont "あとで ずるいかも"
-	cont "しれないけどかちは"
-	cont "かち"
-	para "おたがい"
-	line "つよくなって"
-	cont "また 勝負 しよう！"
+	text "ヒビキ「へへさっ"
+	line "きのあとでずるいか"
+	cont "もしれないけどか"
+	cont "ちはかち"
+	para "おたがい強くな<TM>"
+	line "また勝負しよう！"
 	done
 
 CherrygroveTeacherText_NoMapCard:
-	text "ポケモンセンターの"
-	line "となりの"
-	cont "おじいさんに"
-	cont "はなした かい？"
-	para "ポケギアに"
-	line "ジョウトの"
-	cont "マップを いれて"
-	cont "くれる よ。"
+	text "<POKEMON>センターの"
+	line "そばにいるおじいさ"
+	cont "んのはなしきいた？"
+	para "あなたの持<TM>る"
+	line "ポケギアで"
+	cont "ジョウトちほうの"
+	cont "タウンマップがみ"
+	cont "られるようにしても"
+	cont "らえるわ"
 	done
 
 CherrygroveTeacherText_HaveMapCard:
-	text "ポケモンといっしょ"
-	line "なら"
-	cont "どこでも"
-	cont "楽しいよ。"
+	text "<POKEMON>といっしょ"
+	line "ならどこにいくのも"
+	cont "楽しいわよね"
 	done
 
 CherrygroveYoungsterText_NoPokedex:
-	text "ポケモンじいさんの"
-	line "いえ"
-	cont "は もっと"
-	cont "さきだよ。"
+	text "<POKEMON>じいさんの"
+	line "いえここからけっこ"
+	cont "うさきだよ"
 	done
 
 CherrygroveYoungsterText_HavePokedex:
-	text "みちの トレーナー"
-	line "と"
-	cont "勝負 したんだ。"
-	para "ぼくの ポケモン"
-	line "ボロボロに"
-	cont "まけたよ！"
-	para "ポケモンセンターへ"
+	text "道路にた<TM>る"
+	line "<TRAINER>とゆうか"
+	cont "んに戦<KOUGEKI>んだけ"
+	cont "ど<……>"
+	para "ぼくの<POKEMON>"
+	line "負けてボロボロに"
+	cont "なっちゃ<KOUGEKI><……>"
+	cont "<POKEMON>センターに"
+	cont "いかないと<……>"
+	para "<POKEMON>センターへ"
 	line "いかなきゃ なあ。"
 	done
 
 MysticWaterGuyTextBefore:
-	text "つかまえた"
-	line "ポケモンが"
-	cont "道具をもってたんだ。"
-	para "たしか"
-	line "しんぴのしずく"
-	cont "かな。"
+	text "このまえつ<KOUGEKI>"
+	line "<POKEMON>が道具を"
+	cont "持<TM>たよ"
+	para "しんぴのしずく<TM>"
+	line "いうらしいけどわし"
+	cont "<POKEMON>つるだけだ"
+	cont "からよか<KOUGEKI>らきみ"
+	cont "持<TM>いきなよ"
 	para "ぼくは つかわない"
 	line "けど"
 	cont "きみ いる？"
 	done
 
 MysticWaterGuyTextAfter:
-	text "じゃ つりを"
-	line "つづける よ。"
+	text "さてとんじゃつりを"
+	line "つづけるか"
 	done
 
 CherrygroveCitySignText:
-	text "ヨシノシティ"
+	text "<KOKO_WA>ヨシノシティ"
+	line "かわいい花のか"
+	cont "おるまち"
 	para "かわいく かおる"
 	line "はなの まち"
 	done
 
 GuideGentsHouseSignText:
-	text "案内じいさんのいえ"
+	text "<KOKO_WA>案内じいさん"
+	line "のいえ"
 	done
 
 CherrygroveCity_MapEvents:

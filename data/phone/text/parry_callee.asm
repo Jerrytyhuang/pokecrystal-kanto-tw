@@ -1,70 +1,63 @@
 ParryAnswerPhoneText:
-	text "おう！ おう！ わし"
-	line "@"
+	text "おう！おう！わし@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "なんだ <PLAY_G>"
+	para "なんだ<PLAY_G>"
 	line "かあ！"
 	done
 
 ParryAnswerPhoneDayText:
-	text "おう！ おう！ わし"
-	line "@"
+	text "おう！おう！わし@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "なんだ <PLAY_G>"
+	para "なんだ<PLAY_G>"
 	line "かあ！"
 	done
 
 ParryAnswerPhoneNiteText:
-	text "おう！ おう！ わし"
-	line "@"
+	text "おう！おう！わし@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "なんだ <PLAY_G>"
+	para "なんだ<PLAY_G>"
 	line "かあ！"
 	done
 
 ParryGreetText:
-	text "<PLAY_G>、"
-	line "@"
+	text "<PLAY_G>@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "あさごはん"
-	line "くったか？？"
+	para "あさごはんく<KOUGEKI>"
+	line "か？？"
 	done
 
 ParryGreetDayText:
-	text "<PLAY_G>、"
-	line "@"
+	text "<PLAY_G>@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "ひるごはん"
-	line "くったか？？"
+	para "ひるごはんく<KOUGEKI>"
+	line "か？？"
 	done
 
 ParryGreetNiteText:
-	text "<PLAY_G>、"
-	line "@"
+	text "<PLAY_G>@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "ばんごはん"
-	line "くったか？？"
+	para "ばんごはんく<KOUGEKI>"
+	line "か？？"
 	done
 
 ParryGenericText:
-	text "ポケモンは"
-	line "元気か？"
+	text "<POKEMON>は元気か？"
 
-	para "わしと @"
+	para "わしと@"
 	text_ram wStringBuffer4
 	text_start
-	line "は 元気 いっぱい"
-	cont "だぞ！ ハハハ！"
+	line "は元気いっぱいだ"
+	line "ぞ！ハハハ！"
 	done

@@ -85,7 +85,11 @@ UnionCave1FUnusedSign: ; unreferenced
 	jumptext UnionCave1FUnusedSignText
 
 HikerRussellSeenText:
-	text "ヒワダへ行くのかい？"
+	text "ヒワダタウンに"
+	line "むかうのか？"
+	cont "ここをぬけられるか"
+	cont "わしの<POKEMON>で"
+	cont "ためしてやろう！"
 	para "勝負する資格が"
 	line "あるかおれのポケモ"
 	cont "ンで"
@@ -93,96 +97,101 @@ HikerRussellSeenText:
 	done
 
 HikerRussellBeatenText:
-	text "お、お、おおっ！"
+	text "ありゃりゃ<……>"
 	done
 
 HikerRussellAfterBattleText:
-	text "よし！決めたぞ。"
-	para "ポケモンが強くなる"
-	line "までおれは絶対に"
-	cont "ここを出ないぞ！"
+	text "おーしっ！"
+	line "きめたっ！"
+	para "わしの<POKEMON>が"
+	line "強くなるまでここか"
+	cont "らでないっ！"
 	done
 
 PokemaniacLarrySeenText:
-	text "ポケモンを探して"
-	line "あちこち歩いてるの。"
-	para "きみも探してるの？"
+	text "<POKEMON>探してに"
+	line "し東きみも<POKEMON>"
+	cont "さがしにきたの？"
+	para "じゃあぼくの"
+	line "コレクションのきょ"
+	cont "うそう相手だな！"
 	para "なら収集のライバル"
-	line "ってわけだね！"
+	line "<TM>わけだね！"
 	done
 
 PokemaniacLarryBeatenText:
-	text "ううっ……"
-	line "かわいいポケモンが"
-	cont "…"
+	text "ああぼくの<POKEMON>"
+	line "ちゃん<……>"
 	done
 
 PokemaniacLarryAfterBattleText:
-	text "毎週金曜日になると"
-	line "どうくつのおくから"
-	cont "鳴き声が"
-	cont "聞こえるんだって。"
+	text "金曜日になるたびに"
+	line "どうくつのおくか"
+	cont "ら<POKEMON>のなきご"
+	cont "えがきこえるんだ"
 	done
 
 HikerDanielSeenText:
-	text "うわっ！おどろいた！"
+	text "おっとびっくりどっ"
+	line "きりこんなところに"
+	cont "人がいるなんて！"
 	para "こんな所に人が"
 	line "いるとはな！"
 	done
 
 HikerDanielBeatenText:
-	text "うわっ！ざんぱいだ"
-	line "ぜ！"
+	text "おっとびっくりどっ"
+	line "きりこんなに強いひ"
+	cont "とがいるなんて！"
 	done
 
 HikerDanielAfterBattleText:
-	text "おいしいシッポを"
-	line "だまされて買ったん"
-	cont "だ。"
-	para "あのポケモンが"
+	text "だまされたのか"
+	line "うっかりヤドンの"
+	cont "シッポか<TM>し"
+	cont "ま<KOUGEKI>よなーんか"
+	cont "ヤドンかわいそうだ"
+	para "あの<POKEMON>が"
 	line "かわいそうだよ。"
 	done
 
 FirebreatherBillSeenText:
 	text "ズバットのちょうお"
-	line "ん"
-	cont "ぱでおれのポケモン"
-	cont "が"
-	cont "混乱しっぱなしだ。"
+	line "んぱでこんらんさせ"
+	cont "られてばかりなんだ"
+	cont "か頭にきたぞ！"
 	para "ムカつくぜ！"
 	done
 
 FirebreatherBillBeatenText:
-	text "おれのほのおが消え"
-	line "た！"
+	text "もえつきた"
 	done
 
 FirebreatherBillAfterBattleText:
-	text "週末になるとどうく"
-	line "つの"
-	cont "おくから変な鳴き声"
-	cont "が"
-	cont "聞こえてくるんだ。"
+	text "しゅうまつになると"
+	line "どうくつのおくから"
+	cont "不思議ななきごえが"
+	cont "きこえるぞ"
 	done
 
 FirebreatherRaySeenText:
-	text "明かりがあれば"
-	line "どうくつもこわくな"
-	cont "い。"
-	para "強ければポケモンも"
+	text "あかるければどう"
+	line "くつこわくないつ"
+	cont "よければ<POKEMON>"
+	cont "こわくない"
+	para "強ければ<POKEMON>も"
 	line "こわくないんだ。"
 	done
 
 FirebreatherRayBeatenText:
-	text "フラッシュ！"
+	text "ふらーっしゅ！！"
 	done
 
 FirebreatherRayAfterBattleText:
-	text "このどうくつを照ら"
-	line "すのは"
-	cont "おれのポケモンがは"
-	cont "く"
-	cont "ほのおなんだぜ。"
+	text "おれの<POKEMON>が"
+	line "ほのおでてらしてる"
+	cont "からこのどうくつは"
+	cont "明るいんだぞ！"
 	done
 
 UnionCave1FUnusedSignText:

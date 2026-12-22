@@ -35,13 +35,15 @@ TrainerHouseIllegibleBook:
 	jumptext TrainerHouseIllegibleText
 
 TrainerHouse1FReceptionistText:
-	text "トレーナーハウスへ"
-	line "ようこそ！トキワで"
-	cont "一番人気のしせつで"
-	cont "す。"
+	text "<KOKO_WA>"
+	line "<TRAINER>ハウ"
+	cont "ストキワシティの"
+	cont "しんめいしょ！"
+	cont "<TRAINER>のしゃこ"
+	cont "うのばです！"
 
-	para "トレーナーの方のみ"
-	line "入場できます。"
+	para "ちかの練習じょうで"
+	line "対戦もできますよ！"
 
 	para "地下でうでききの相"
 	line "手と"
@@ -50,49 +52,53 @@ TrainerHouse1FReceptionistText:
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "トキワはセキエイ高"
-	line "原"
-	cont "に一番近い街です。"
+	text "トキワはセキエイ"
+	line "こうげんに"
+	cont "一番近いまち"
 
-	para "多くのトレーナーが"
-	line "高原へ行く前にここ"
-	cont "を"
-	cont "通るため、"
-	cont "このしせつが"
-	cont "建てられました。"
+	para "セキエイこうげんを"
+	line "めざす<TRAINER>が"
+	cont "たくさんたちよるか"
+	cont "らこのしせつがで"
+	cont "きたのさ"
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "地下で練習試合が"
-	line "行われているのよ。"
+	text "ちかのへやで練習じ"
+	line "あいをしてるの"
 
-	para "ジョウトのトレーナ"
-	line "ー"
-	cont "がどれほど強いか"
-	cont "見てみたいわね。"
+	para "ジョウトの"
+	line "<TRAINER>の実力見"
+	cont "せてほしいわ！"
 	done
 
 TrainerHouse1FYoungsterText:
-	text "いろんな場所を旅し"
-	line "て"
-	cont "戦わないと王者には"
-	cont "なれないのかも"
-	cont "しれないな。"
+	text "いろんな町へ"
+	line "い<TM>いろんなひと"
+	cont "とたたかわないと"
+	cont "チャンピオンに"
+	cont "なれないかなあ"
 
-	para "マサラ出身の王者は"
-	line "カントー中の街を"
-	cont "回ったそうだよ。"
+	para "マサラの"
+	line "チャンピオンも"
+	cont "カントー全部の町を"
+	cont "たびしてあるいたん"
+	cont "だ<TM>！"
 	done
 
 TrainerHouse1FGentlemanText:
-	text "ふう……バトルの"
-	line "合間にちょっと"
-	cont "きゅうけい中なんだ。"
+	text "ふー<……><POKEMON>"
+	line "勝負につかれたか"
+	cont "らひとやすみ<……>"
 	done
 
 TrainerHouseSign1Text:
-	text "地下のバトル場で"
-	line "練習試合ができるぞ。"
+	text "ちかトレーニング"
+	line "じょう練習じあいを"
+	cont "かいさい！うで"
+	cont "じまんの<TRAINER>"
+	cont "はふる<TM>ごさんか"
+	cont "ください！"
 
 	para "うでに自信のある者"
 	line "は"
@@ -100,22 +106,25 @@ TrainerHouseSign1Text:
 	done
 
 TrainerHouseSign2Text:
-	text "練習試合にルールは"
-	line "一切なし。"
+	text "ルールきせいは"
+	line "ありません！道路で"
+	cont "のフりーバトルと"
+	cont "おなじです！"
 
 	para "野生の戦いのごとく"
 	line "何でもありだぜ！"
 	done
 
 TrainerHouseIllegibleText:
-	text "……なんだこれ？"
-	line "戦術メモかな？"
+	text "<……>なになに対戦こ"
+	line "うりゃくメモ<……>？"
 
-	para "イワークがはった"
-	line "みたいな字だな……"
+	para "イワークがあるいた"
+	line "あとみたいなもじで"
+	cont "よめない<……>！"
 
 	para "さっぱり読めや"
-	line "しないな……"
+	line "しないな<……>"
 	done
 
 TrainerHouse1F_MapEvents:

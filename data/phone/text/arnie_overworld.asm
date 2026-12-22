@@ -1,33 +1,33 @@
 ArnieAskNumber1Text:
-	text "このあたりめずらし"
-	line "いポケモンふえたよ"
-	cont "な？"
+	text "このあたりめずら"
+	line "しい<POKEMON>ふえた"
+	cont "よな？"
 
-	para "ぜったいそうだとお"
-	line "もいずっと探してる"
+	para "絶対そうだとおも"
+	line "いずっと探してる"
 	cont "んだ。"
 
 	para "見つけたらみんなに"
-	line "教えてあげたくて"
-	cont "たまらないんだ。"
+	line "教えてあげたくてた"
+	cont "まらないんだ。"
 
 	para "そうだ！きみの"
 	line "番号を教えてよ。"
 	done
 
 ArnieAskNumber2Text:
-	text "めずらしいポケモン"
+	text "めずらしい<POKEMON>"
 	line "を見つけたらしらせ"
 	cont "たい。"
 
-	para "番号を教えて"
-	line "くれないか！"
+	para "番号を教えてくれな"
+	line "いか！"
 	done
 
 ArnieNumberAcceptedText:
-	text "すごいポケモンを"
+	text "すごい<POKEMON>を"
 	line "見つけたらかならず"
-	cont "電話するからね！"
+	cont "でんわするからね！"
 	done
 
 ArnieNumberDeclinedText:
@@ -36,18 +36,18 @@ ArnieNumberDeclinedText:
 	done
 
 ArniePhoneFullText:
-	text "番号をとうろくする"
-	line "あきがないみたい"
-	cont "だ。"
+	text "番号をとうろくす"
+	line "るあきがないみた"
+	cont "いだ。"
 
 	para "あきができたらとう"
 	line "ろくしてくれよな！"
 	done
 
 ArnieRematchText:
-	text "こんどはぼくのかち"
-	line "だ！"
+	text "こんどはぼくのか"
+	line "ちだ！"
 
 	para "すっかりうまれか"
-	line "わったからね！"
+	line "わ<KOUGEKI>からね！"
 	done

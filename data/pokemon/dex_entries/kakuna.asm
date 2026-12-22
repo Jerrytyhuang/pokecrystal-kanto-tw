@@ -7,4 +7,4 @@
 
 	page "によりかかって進化"
 	next "のときをじっとまっ"
-	next "ている。@"
+	next "<WATASHI>。@"

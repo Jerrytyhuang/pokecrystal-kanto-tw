@@ -11,7 +11,7 @@ Route7G1UndergroundSign:
 	jumptext Route7G1UndergroundSignText
 
 Route7G1UndergroundSignText:
-	text "ちかつうろ"
+	text "地下通路"
 	line "タマムシーシオン"
 	done
 Route7Gen1_MapEvents:

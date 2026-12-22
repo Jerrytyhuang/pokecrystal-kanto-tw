@@ -1,44 +1,40 @@
 JoseMonsStickHasADeliciousAromaText:
-	text "なあ聞いてくれよ。"
-	line "@"
+	text "なあきいてくれよ。@"
 	text_ram wStringBuffer4
-	text "の持つク"
-	cont "キ"
+	text "のもつクキ"
 
 	para "すごくいいにおいが"
 	line "するんだぜ。"
 
-	para "かいでるだけで"
-	line "腹がへってくるよ！"
+	para "かいでるだけでは"
+	line "らがへ<TM>くるよ！"
 	done
 
 JoseDefeatedMonText:
-	text "さっきカモネギが"
-	line "@"
+	text "さっきカモネギが@"
 	text_ram wStringBuffer4
 	text "。"
 
 	para "クキをふりまわす"
-	line "すがたを見せて"
-	cont "やりたかったぜ！"
+	line "すがたを見せてや"
+	cont "りたか<KOUGEKI>ぜ！"
 	done
 
 JoseLostAMonText:
-	text "野生のを見つけた。"
-	line "@"
+	text "野生のを見つけた。@"
 	text_ram wStringBuffer4
-	text "……"
+	text "<……>"
 
 	para "つかまえるはずが"
-	line "思ったより速くにげ"
-	cont "られちゃったよ。"
+	line "思<KOUGEKI>よりはやくに"
+	cont "げられちゃ<KOUGEKI>よ。"
 	done
 
 JoseBattleRematchText:
 	text "また勝負しないか？"
 
 	para "なんだかカモネギが"
-	line "やる気まんまんで"
+	line "やるきまんまんで"
 	cont "うずうずしてる。"
 
 	para "@"
@@ -54,32 +50,32 @@ JoseHangUpText:
 
 JoseFoundItemText:
 	text "カモネギがきれいな"
-	line "ものをくわえて"
-	cont "きたんだよ。"
+	line "ものをくわえてきた"
+	cont "んだよ。"
 
-	para "約束どおり"
-	line "きみにやるぜ。"
+	para "約束どおりきみにや"
+	line "るぜ。"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "まで"
-	line "とりにきてくれよ。"
+	text "までとりにきてく"
+	line "れよ。"
 	done
 
 JoseHaventGottenItemYetText:
-	text "約束したやつ"
-	line "まだないんだ。"
+	text "約束したやつまだな"
+	line "いんだ。"
 
-	para "手に入れたらすぐ"
-	line "電話するから"
-	cont "ちょっと待ってな。"
+	para "手に入れたらすぐで"
+	line "んわするから"
+	cont "ちょっとま<TM>な。"
 	done
 
 JoseReminderText:
-	text "<PLAY_G>、はやく"
-	line "きてくれないか？"
+	text "<PLAY_G>はや"
+	line "くきてくれないか？"
 
-	para "カモネギが待ちくた"
+	para "カモネギがまちくた"
 	line "びれてるんだ。"
 
 	para "はやくこないとおれ"
@@ -89,17 +85,17 @@ JoseReminderText:
 	text_ram wStringBuffer5
 	text "！"
 
-	para "たのむ、はやく！"
+	para "たのむはやく！"
 	done
 
 JoseComePickUpText:
 	text "どうしたんだよ？"
 
-	para "このプレゼント"
-	line "いらないのか？"
+	para "このプレゼントいら"
+	line "ないのか？"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "まで"
-	line "とりにきてくれよ。"
+	text "までとりにきてく"
+	line "れよ。"
 	done

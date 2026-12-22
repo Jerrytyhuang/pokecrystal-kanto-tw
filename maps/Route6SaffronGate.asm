@@ -27,21 +27,27 @@ Route6SaffronGuardScript:
 	end
 
 Route6SaffronGuardWelcomeText:
-	text "リニアの街ヤマブキ"
-	line "へ"
+	text "りニアモーターカー"
+	line "のまち"
+	cont "ヤマブキシティへ"
 	cont "ようこそ！"
 
-	para "……と言いたいとこ"
-	line "ろ"
-	cont "だが今運休中なんだ。"
+	para "<……>といいたいけど"
+	line "発電所でじこが"
+	cont "あ<KOUGEKI>らしくで"
+	cont "んきがおくられて"
+	cont "こないからりニアが"
+	cont "うごいていないんだ"
 
 	para "発電所のトラブルで"
-	line "電気が来てなくてね。"
+	line "電気が来てなく"
+	cont "てね。"
 	done
 
 Route6SaffronGuardMagnetTrainText:
-	text "リニアはヤマブキの"
-	line "一番の名物さ。"
+	text "ヤマブキでゆうめい"
+	line "なものはやっぱりり"
+	cont "ニアだね！"
 	done
 
 Route6SaffronGate_MapEvents:

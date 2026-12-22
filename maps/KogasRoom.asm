@@ -79,27 +79,28 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "フォッフォッフォ！"
+	text "<……>ファファファ！"
 
-	para "わしが四天王キョウ。"
+	para "せっしゃは四天王の"
+	line "キョウ！今にいきる"
+	cont "しのびよ！"
 
-	para "やみにひそむ"
-	line "しのびの者じゃ！"
+	para "せっしゃのた高いか"
+	line "たひとすじなわでは"
+	cont "いかんぞ！"
 
-	para "こうみょうなにんじ"
-	line "ゅつで"
-	cont "混乱させ"
-	cont "うちたおしてくれよ"
-	cont "う！"
+	para "まどわしねむらせど"
+	line "くをくらわせる<……>"
 
-	para "混乱、ねむり、"
-	line "もうどく……"
+	para "まさにへんげんじざ"
+	line "いあやしのわざよ！"
 
-	para "わしのおそろしい技"
-	line "を"
-	cont "受けて見るがよい！"
+	para "<……>ファファファ！"
 
-	para "フォッフォッフォ！"
+	para "力だけではおよば"
+	line "ない<POKEMON>のお"
+	cont "くぶかさたっぷりと"
+	cont "あじわうがよい！"
 
 	para "戦いは力任せ"
 	line "だけではない。"
@@ -107,22 +108,21 @@ KogaScript_KogaBeforeText:
 	done
 
 KogaScript_KogaBeatenText:
-	text "ぬうっ！"
-	line "実力を"
-	cont "証明しおったな！"
+	text "おお！おぬしや"
+	line "りおるな！"
 	done
 
 KogaScript_KogaDefeatText:
-	text "持てる力は"
-	line "すべて出し切った。"
+	text "もてるすべてを"
+	line "だしつくした"
 
-	para "だがおよばなんだ。"
-	line "もっと修行を"
-	cont "積まねばならぬ。"
+	para "それでかなわぬなら"
+	line "さらにしょうじんす"
+	cont "るだけよ"
 
-	para "次の部屋へ行き"
-	line "さらなる試練を"
-	cont "受けるがよい！"
+	para "おぬし！次のへ"
+	line "やにすすみ自分の"
+	cont "実力ためすがよい！"
 	done
 
 KogasRoom_MapEvents:

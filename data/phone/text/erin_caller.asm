@@ -1,45 +1,44 @@
 ErinMonIsMuchStrongerText:
 	text_ram wStringBuffer3
-	text "の @"
+	text "の@"
 	text_ram wStringBuffer4
 	text_start
-	line "つよく なったよ！"
+	line "強くな<KOUGEKI>よ！！"
 	done
 
 ErinDefeatedMonText:
-	text "それにね、それに"
-	line "ね…さっき"
-	cont "たおしたの@"
+	text "それにねそれにね…"
+	line "さっきたおしたの@"
 	text_ram wStringBuffer4
 	text "！"
 
-	para "ちゃんと 育てて"
-	line "いるんだ から！"
+	para "ちゃんと育て<WATASHI>"
+	line "んだから！"
 	done
 
 ErinLostAMonText:
-	text "でもね、でもね…"
+	text "でもねでもね…"
 
-	para "野生の @"
+	para "野生の@"
 	text_ram wStringBuffer4
 	text_start
-	line "に また"
-	cont "にげられたの。"
+	line "にまたにげられ"
+	line "たの。"
 
-	para "ずるい よね！"
+	para "ずるいよね！"
 	done
 
 ErinBattleRematchText:
 	text "エリンよ。もういち"
-	line "ど勝負 しない？"
+	line "ど勝負しない？"
 
-	para "こんどは"
-	line "まけないよ！"
+	para "こんどはまけな"
+	line "いよ！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってる ね！"
+	line "ま<TM>るね！"
 	done
 
 ErinHangUpText:
@@ -48,18 +47,17 @@ ErinHangUpText:
 
 ErinWorkingHardText:
 	text "いっしょうけんめい"
-	line "育てて いるの！"
+	line "育て<WATASHI>の！"
 
-	para "また 勝負"
-	line "してね！"
+	para "また勝負してね！"
 	done
 
 ErinComeBattleText:
-	text "あっ <PLAY_G>！"
-	line "エリンと 勝負よ！"
+	text "あっ<PLAY_G>！"
+	line "エリンと勝負よ！！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってる ね！"
+	line "ま<TM>るね！"
 	done

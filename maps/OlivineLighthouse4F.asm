@@ -30,46 +30,53 @@ TrainerSailorKent:
 	end
 
 SailorKentSeenText:
-	text "ミカンさんここの"
-	line "ポケモン心配してる。"
+	text "ミカンちゃん<……>"
+	line "<POKEMON>が心配な"
+	cont "んだろなクスりとも"
+	cont "わらわないんだ"
 
 	para "最近は笑うことも"
-	line "なくなっちゃった。"
+	line "なくなっちゃ<KOUGEKI>。"
 	done
 
 SailorKentBeatenText:
-	text "私も笑えないよ…"
+	text "おれもわらえな"
+	line "い<……>"
 	done
 
 SailorKentAfterBattleText:
-	text "病気といえば、"
-	line "タンバシティに"
-	cont "いい薬局があるらし"
-	cont "い"
+	text "くすり<……>そうだ！"
+	line "タンバにはうで"
+	cont "のいいくすりやが"
+	cont "いる<TM>はなしだ！"
 	done
 
 LassConnie1SeenText:
-	text "ミカンはこの町の"
-	line "ジムリーダーだ。"
+	text "ミカンちゃんこの"
+	line "まちのジムりーダー"
+	cont "なのに<……>"
 
-	para "ジムへつれもどしに"
-	line "来たんだよ。"
+	para "あたしつれも"
+	line "どすつもりなの"
+	cont "だれにもじゃまは"
+	cont "させないわよ！"
 
-	para "じゃまはさせないぜ！"
+	para "じゃまはさせな"
+	line "いぜ！"
 	done
 
 LassConnie1BeatenText:
-	text "うわっ！ポケモンが！"
+	text "ああ私の<POKEMON>！"
 	done
 
 LassConnie1AfterBattleText:
-	text "確かに自分の子が"
-	line "病気になったら"
-	cont "だれでも心配するな。"
+	text "そうねだれだ<TM>"
+	line "<POKEMON>きずついた"
+	cont "ら心配するわよね"
 
-	para "ミカンがジムに"
-	line "もどれるよう"
-	cont "いのっておくよ。"
+	para "ミカンちゃんが"
+	line "ジムにもどれるよう"
+	cont "私おいのりするわ"
 	done
 
 OlivineLighthouse4F_MapEvents:

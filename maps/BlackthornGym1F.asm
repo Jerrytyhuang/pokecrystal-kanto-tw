@@ -148,20 +148,24 @@ BlackthornGymStatue:
 	jumpstd GymStatue2Script
 
 ClairIntroText:
-	text "私がイブキよ。"
+	text "私はイブキ！"
 
-	para "世界最強の"
-	line "ドラゴン使いね。"
+	para "世界で一番の"
+	line "ドラゴンつかいよ"
 
-	para "ポケモンリーグの"
-	line "四天王とも"
-	cont "ごかくに戦えるわ。"
+	para "実力も<POKEMON>"
+	line "りーグ四天王に"
+	cont "だ<TM>負けてなんか"
+	cont "ないわよ！どうそれ"
+	cont "でも戦うの？"
 
-	para "それでも私に"
-	line "ちょうせんする気？"
+	para "<……>そうわか<KOUGEKI>"
+	line "わじゃはじめ"
+	cont "ましょう！"
 
-	para "……いいでしょう。"
-	line "来なさい！"
+	para "私もジムりーダーと"
+	line "して全力で相手して"
+	cont "あげる！"
 
 	para "ジムリーダーとして"
 	line "相手がだれだろうと"
@@ -169,190 +173,219 @@ ClairIntroText:
 	done
 
 ClairWinText:
-	text "私が負けたの？"
+	text "この私が負けるなん"
+	line "て<……>"
 
-	para "信じられない。"
-	line "何かの間ちがいよ…"
+	para "しんじられないなに"
+	line "かの町がいよ<……>"
 	done
 
 ClairText_GoToDragonsDen:
-	text "まだ認めないわよ。"
+	text "私はみとめないわ"
 
-	para "負けたとはいえ、"
-	line "ポケモンリーグに"
-	cont "いどむ資格はないわ。"
+	para "負けていうのも"
+	line "なんだけどあなたの"
+	cont "かんがえかたじゃ"
+	cont "<POKEMON>りーグに"
+	cont "ちょうせんなんて"
+	cont "むりよ"
 
-	para "そう、りゅうつかい"
-	line "の"
-	cont "試練を受けなさい。"
+	para "<……>そうだわ！"
 
-	para "このジムの裏にある"
-	line "りゅうの穴へ行くの"
-	cont "よ。"
+	para "この<POKEMON>ジムの"
+	line "うらにりゅうのあ"
+	cont "なとよばれる場所が"
+	cont "あるの"
 
-	para "そこの真ん中に"
-	line "小さなほこらがある"
-	cont "わ。"
-	cont "そこへ行きなさい。"
+	para "ちゅうおうにほこ"
+	line "らがあるからそこへ"
+	cont "いきなさい"
 
-	para "気をゆるめてないっ"
-	line "て"
-	cont "証明できたら、"
-	cont "あなたを認めて"
+	para "もしそこであなたが"
+	line "あまいかんがえをか"
+	cont "えられたなら"
 
-	para "このジムバッジに"
-	line "ふさわしいと認める！"
+	para "ジムバッジを"
+	line "わたすにふさわしい"
+	cont "<TRAINER>としてみ"
+	cont "とめてあげるわ！"
 	done
 
 ClairText_TooMuchToExpect:
 	text "どうしたの？"
 
-	para "あなたには少し"
-	line "難しかったかしら？"
+	para "やっぱりあなたじゃ"
+	line "むりかしら？"
 	done
 
 BlackthornGymClairText_YouKeptMeWaiting:
-	text "待たせたわね！"
+	text "おそいわよ！さっさ"
+	line "とうけとりなさい！"
 
-	para "ほら！受け取りなさ"
-	line "い"
+	para "ほら！受け取り"
+	line "なさい"
 	done
 
 BlackthornGymText_ReceivedTM24:
-	text "<PLAYER>は"
-	line "わざマシン24を得た！"
+	text "<PLAYER>はイブキ"
+	line "からわざマシン24を"
+	cont "もら<KOUGEKI>！"
 	done
 
 BlackthornGymClairText_DescribeTM24:
-	text "中身は"
-	line "りゅうのいぶきよ。"
+	text "中に入っ<WATASHI>のは"
+	line "りゅうのいぶき"
 
-	para "べ、別に私の息とは"
-	line "関係ないんだから！"
+	para "<……>べつにシャレ"
+	line "じゃないわよいら"
+	cont "ないならむりして"
+	cont "持<TM>いかなくても"
+	cont "いいのよ"
 
-	para "いらないなら"
-	line "持たなくてもいいの"
-	cont "よ"
+	para "いらないなら持たな"
+	line "くてもいいのよ"
 	done
 
 BlackthornGymClairText_BagFull:
-	text "なんだ、バッグが"
-	line "いっぱいなの？"
+	text "なによ！せいりされ"
+	line "てないじゃないの！"
 	done
 
 BlackthornGymClairText_League:
 	text "どうしたの？"
+	line "<POKEMON>りーグに"
+	cont "むかうんでしょう？"
 
-	para "ポケモンリーグに"
-	line "ちょうせんするんで"
-	cont "しょ？"
+	para "場所は知<TM>るの？"
 
-	para "場所を知らない"
-	line "わけじゃないわよね？"
+	para "ここからだと"
+	line "そうね…まずは"
+	cont "ワカバタウンに"
+	cont "いくといいわ"
 
-	para "ここからまず"
-	line "ワカバタウンへもど"
-	cont "って"
+	para "そこからなみのりで"
+	line "ずっと東にすすんで"
+	cont "いけば<POKEMON>"
+	cont "りーグにとうちゃ"
+	cont "くするわでも厳しい"
+	cont "道のりになるわよ"
 
-	para "東へなみのりしなさ"
-	line "い"
-	cont "険しい道よ。"
+	para "それと…<POKEMON>"
+	line "りーグでも負ける"
+	cont "ことはゆるさないか"
+	cont "らね！"
 
-	para "ポケモンリーグで"
-	line "負けないでよね！"
+	para "そうでないと負けた"
+	line "私がみじめになる"
+	cont "でしょ！"
 
-	para "負けるくらいなら"
-	line "負けた私がもっと"
-	cont "くやしいんだから！"
+	para "…がんばりなさい"
 
 	para "全力でいきなさい。"
 	done
 
 CooltrainermPaulSeenText:
-	text "ドラゴンと戦うのは"
-	line "初めてかしら？"
+	text "はじめて戦う"
+	line "ドラゴンつかいの"
+	cont "強さおもいしるが"
+	cont "いい！"
 
 	para "どれほど強いか"
 	line "見せてあげるわ！"
 	done
 
 CooltrainermPaulBeatenText:
-	text "私のドラゴンが"
-	line "負けたの？"
+	text "ボクのドラゴンが"
+	line "負けるなんて！"
 	done
 
 CooltrainermPaulAfterBattleText:
-	text "ワタル様がまた"
-	line "あなたに会いたいっ"
-	cont "て"
-	cont "ありえないわ！"
+	text "えっ！ワタルさまに"
+	line "またあおう<TM>"
+	cont "いわれたのかい？"
+	cont "まさか…そんなは"
+	cont "ずないよ！"
 	done
 
 CooltrainermMikeSeenText:
-	text "私が負ける確率？"
-	line "1%もないわね！"
+	text "ぼくが負けるようそ"
+	line "なんて1パーセント"
+	cont "もないね！"
 	done
 
 CooltrainermMikeBeatenText:
-	text "おかしいわ。"
+	text "おかしいなあ"
 	done
 
 CooltrainermMikeAfterBattleText:
-	text "自分に足りないもの"
-	line "が"
-	cont "分かった気がするわ。"
+	text "自分のみじゅくさを"
+	line "おもい知<KOUGEKI>それを"
+	cont "教えてくれたきみに"
+	cont "かんしゃするぜ！"
 
-	para "教えてくれて感謝ね！"
+	para "教えてくれて"
+	line "感謝ね！"
 	done
 
 CooltrainerfLolaSeenText:
-	text "ドラゴンは神聖な"
-	line "ポケモンなのだ。"
+	text "ドラゴンはせいなる"
+	line "生き物せいめいりょ"
+	cont "くあふれた<POKEMON>"
+	cont "ほんきでこないと"
+	cont "たおせないわよ！"
 
 	para "生命のエネルギーに"
-	line "満ちあふれている。"
+	line "満ちあふれ<WATASHI>。"
 
 	para "本気でいどまないと"
-	line "勝つことはできぬぞ。"
+	line "勝つことはで"
+	cont "きぬぞ。"
 	done
 
 CooltrainerfLolaBeatenText:
-	text "よくやった！"
+	text "なかなかやる"
+	line "じゃない"
 	done
 
 CooltrainerfLolaAfterBattleText:
-	text "ドラゴンポケモンは"
-	line "ドラゴン技がにがて"
-	cont "だ。"
+	text "そうねドラゴンが"
+	line "にがてなのは"
+	cont "ドラゴンタイプの"
+	cont "わざなの"
 	done
 
 BlackthornGymGuideText:
-	text "よう！未来の王者！"
+	text "おーす！みらいの"
+	line "チャンピオン！"
 
-	para "長い旅もようやく"
-	line "ゴールが見えたな！"
-	cont "任せとけ！"
+	para "ようやくここまで"
+	line "きたなもうひと"
+	cont "いきだ！おれも"
+	cont "協力するぜ！"
 
-	para "イブキが使うのは"
-	line "神秘的で神聖な"
-	cont "ドラゴンポケモンだ。"
+	para "イブキが使う"
+	line "<POKEMON>は伝説の"
+	cont "生き物せいなる"
+	cont "ドラゴン<POKEMON>！"
 
-	para "ダメージをあたえる"
-	line "のも"
-	cont "一苦労だぞ。"
+	para "ちょっとやそっと"
+	line "じゃダメージを"
+	cont "あたえられない！"
 
-	para "でも知ってるか？"
-	line "氷タイプの技が"
-	cont "弱点だそうだな。"
+	para "<……>だがなこおり"
+	line "タイプのわざに"
+	cont "は弱い<TM>はなし"
+	cont "だぜ！"
 	done
 
 BlackthornGymGuideWinText:
-	text "イブキに勝つとは"
-	line "さすがだな！"
+	text "イブキにかつなんて"
+	line "たいしたもんだぜ！"
 
-	para "あとはポケモンリー"
-	line "グ"
-	cont "にいどむだけだ。"
+	para "あとは<POKEMON>"
+	line "りーグにちょ"
+	cont "うせん！めざせ"
+	cont "チャンピオン！だな"
 
 	para "チャンピオンまで"
 	line "あと一歩だぞ！"

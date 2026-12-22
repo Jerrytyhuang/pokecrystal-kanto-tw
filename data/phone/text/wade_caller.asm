@@ -1,60 +1,53 @@
 WadeAreYourMonGrowingText:
-	text "きみの"
-	line "ポケモンそだって"
-	cont "いるかい？"
+	text "きみの<POKEMON>そ"
+	line "だっ<WATASHI>かい？"
 
-	para "ぼくの ポケモンは"
-	line "ぐんぐん そだって"
-	cont "たいへん だよ！"
+	para "ぼくの<POKEMON>は"
+	line "ぐんぐんそだ<TM>"
+	cont "大変だよ！"
 
-	para "とくに @"
+	para "とくに@"
 	text_ram wStringBuffer4
 	text_start
-	line "は のびるのが"
-	cont "はやくつよく"
-	cont "なりそうだよ。"
+	line "はのびるのがはやく"
+	line "強くなりそうだよ。"
 	done
 
 WadeDefeatedMonText:
-	text "さっき いちげきで"
-	line "野生の"
-	cont "@"
+	text "さっきいちげきで"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "たおした"
-	line "けどちょっと"
-	cont "かわいそうだった"
-	cont "なあ。"
+	para "たおしたけど"
+	line "ちょっとかわいそう"
+	cont "だ<KOUGEKI>なあ。"
 	done
 
 WadeLostAMonText:
-	text "さっき 野生の"
-	line "@"
+	text "さっき野生の@"
 	text_ram wStringBuffer4
 	text_start
-	cont "に にげられた"
-	cont "んだ。"
+	cont "ににげられたんだ。"
 
-	para "よくいる"
-	line "ポケモン…でも"
-	cont "あとすこしでつかま"
-	cont "え られたのにくや"
-	cont "しい なあ。"
+	para "よくいる<POKEMON>…"
+	line "でもあとすこしで"
+	cont "つかまえられたのに"
+	cont "くやしいなあ。"
 	done
 
 WadeBattleRematchText:
-	text "ポケモン 勝負"
-	line "しない かい？"
+	text "<POKEMON>勝負しない"
+	line "かい？"
 
-	para "こんどは まえと"
-	line "ちがう からね！"
+	para "こんどはまえとちが"
+	line "うからね！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってる から"
-	cont "こえを かけてね。"
+	line "ま<TM>るからこえを"
+	line "かけてね。"
 	done
 
 WadeHangUpText:
@@ -62,60 +55,56 @@ WadeHangUpText:
 	done
 
 WadeBugCatchingContestText:
-	text "今日 自然こうえん"
-	line "むしとりたいかい"
-	cont "だよ"
+	text "今日自然公園むしと"
+	line "り大会だよ"
 
-	para "<PLAY_G> は"
-	line "でる のかい？"
+	para "<PLAY_G>はでるの"
+	line "かい？"
 
-	para "ぼくも"
-	line "でようかまよって"
-	cont "いるんだ。"
+	para "ぼくもでようか"
+	line "まよっ<WATASHI>んだ。"
 	done
 
 WadeFoundItemText:
-	text "きのみを"
-	line "ひろったよ。よかっ"
-	cont "たら わけてあげる"
-	cont "よ。"
+	text "きのみをひろ<KOUGEKI>"
+	line "よ。よか<KOUGEKI>らわけ"
+	cont "てあげるよ。"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってる ね。"
+	line "ま<TM>るね。"
 	done
 
 WadeNoBerriesText:
-	text "あれ？"
-	line "きのみかい？"
+	text "あれ？きのみかい？"
 
-	para "ごめんね、まだひ"
-	line "ろって ないんだ。"
+	para "ごめんねまだひ"
+	line "ろ<TM>ないんだ。"
 
-	para "ひろったら 電話"
-	line "するから もう少し"
-	cont "まってて ね。"
+	para "ひろ<KOUGEKI>ら電話す"
+	line "るからもうすこし"
+	cont "ま<TM>てね。"
 	done
 
 WadeQuickBattleText:
-	text "はやく 勝負しよ！"
+	text "はやく勝負しよ！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "はやく"
-	line "きてくれよ！！"
+	para "はやくきてくれ"
+	line "よ！！"
 	done
 
 WadeComeQuickText:
-	text "まだ つかないの？"
+	text "まだつかないの？"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "はやく"
-	line "きてくれよ！！"
+	para "はやくきてくれ"
+	line "よ！！"
 	done

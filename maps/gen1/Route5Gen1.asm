@@ -12,8 +12,8 @@ Route5G1UndergroundSign:
 	jumptext Route5G1UndergroundSignText
 
 Route5G1UndergroundSignText:
-	text "ちかつうろ"
-	line "ハナダ - クチバ"
+	text "地下通路ハナダ-"
+	line "クチバ"
 	done
 Route5Gen1_MapEvents:
 	db 0, 0 ; filler

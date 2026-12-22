@@ -10,17 +10,22 @@ Route7LockedDoor:
 	jumptext Route7LockedDoorText
 
 Route7UndergroundPathSignText:
-	text "チラシになにかいて"
-	line "ある"
+	text "<……>おしらせの"
+	line "チラシだ！"
 
-	para "…マナーの悪い"
-	line "トレーナーが"
+	para "最近地下通路で"
+	line "マナーの悪い"
+	cont "<TRAINER>たちが"
+	cont "<POKEMON>勝負を"
+	cont "しています"
 
-	para "ちかつうろで"
-	line "勝負をして"
+	para "ふきんじゅうみんか"
+	line "らくじょうがあ<KOUGEKI>"
+	cont "ので地下通路をへ"
+	cont "いさしました！"
 
-	para "めいわくのため"
-	line "ちかつうろを"
+	para "<……>タマムシけいさ"
+	line "つより"
 
 	para "むきげんで"
 	line "ふうさする。"
@@ -29,7 +34,9 @@ Route7UndergroundPathSignText:
 	done
 
 Route7LockedDoorText:
-	text "かぎがかかってる…"
+	text "カギがかか<TM>い"
+	line "る！<……>あけられ"
+	cont "ない！"
 	done
 
 Route7_MapEvents:

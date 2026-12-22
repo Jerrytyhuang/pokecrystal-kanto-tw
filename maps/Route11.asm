@@ -64,81 +64,82 @@ Route11HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 YoungsterOwenSeenText:
-	text "勝負で ずるは"
-	line "ダメ だぞ！"
+	text "<POKEMON>にずるは"
+	line "なしだよ！せいせい"
+	cont "どうどうやろう！"
 
 	para "どうどうと"
 	line "勝負 しようぜ！"
 	done
 
 YoungsterOwenBeatenText:
-	text "あれ？ どうして"
-	line "こうなった んだ？"
+	text "ありゃ？こんなは"
+	line "ずじゃ<……>"
 	done
 
 YoungsterOwenAfterBattleText:
-	text "どうどうと"
-	line "たたかった さ。"
+	text "せいせいどうどう"
+	line "戦<KOUGEKI>！だからぼく"
+	cont "こうかいしないよ！"
 
 	para "くいは ないぜ！"
 	done
 
 YoungsterJasonSeenText:
-	text "たんパンで"
-	line "草むらに"
-	cont "はいると チクチク"
-	cont "するな。"
+	text "たんパンで草むら"
+	line "歩くとはっぱがちく"
+	cont "ちくくすぐ<KOUGEKI>い！"
 	done
 
 YoungsterJasonBeatenText:
-	text "うわああ！"
-	line "やられた ぜ！"
+	text "うひゃーっ負け"
+	line "たーっ！"
 	done
 
 YoungsterJasonAfterBattleText:
-	text "草むらで もっと"
-	line "つかまえて"
-	cont "くるぞ！"
+	text "草むらでもっと"
+	line "<POKEMON>つかまえよ"
+	cont "うっと！"
 	done
 
 PsychicHermanSeenText:
-	text "…"
+	text "<……><……><……>"
 	done
 
 PsychicHermanBeatenText:
-	text "…"
+	text "<……><……><……>"
 	done
 
 PsychicHermanAfterBattleText:
-	text "…"
+	text "<……><……><……>"
 
-	para "めを とじたまま"
-	line "まけちまった…"
+	para "めをとじてるあいだ"
+	line "にまけちゃ<KOUGEKI><……>"
 	done
 
 PsychicFidelSeenText:
-	text "みえた ぞ…"
+	text "ボクにはみえる<……>"
+	line "キミのすべてが<……>"
 
 	para "きみの ことが"
 	line "すべて みえた…"
 	done
 
 PsychicFidelBeatenText:
-	text "ここまで 強いとは"
-	line "おもわなかった…"
+	text "キミの強さはよちで"
+	line "きなか<KOUGEKI><……>"
 	done
 
 PsychicFidelAfterBattleText:
-	text "しんじる 力…"
+	text "しんじる力<……>"
 
-	para "ポケモンをしんじる"
-	line "から"
-	cont "こんなに 強い"
-	cont "んだな。"
+	para "<POKEMON>たちをし"
+	line "んじてるからキミは"
+	cont "強いんだね<……>"
 	done
 
 Route11SignText:
-	text "11ばん 道路"
+	text "<KOKO_WA>11ばん道路"
 	done
 
 Route11_MapEvents:

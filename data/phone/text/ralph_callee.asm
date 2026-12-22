@@ -2,56 +2,52 @@ RalphAnswerPhoneText:
 	text "もしもし"
 	line "<PLAY_G>か"
 
-	para "電話で"
-	line "名前をいうのは"
-	cont "えらいな。いいこ"
-	cont "だぞ。"
+	para "電話で名前を"
+	line "いうのはえらいな。"
+	cont "いいこだぞ。"
 	done
 
 RalphAnswerPhoneDayText:
 	text "もしもし"
 	line "<PLAY_G>か"
 
-	para "電話で"
-	line "名前をいうのは"
-	cont "えらいな。いいこ"
-	cont "だぞ。"
+	para "電話で名前を"
+	line "いうのはえらいな。"
+	cont "いいこだぞ。"
 	done
 
 RalphAnswerPhoneNiteText:
 	text "もしもし"
 	line "<PLAY_G>か"
 
-	para "電話で"
-	line "名前をいうのは"
-	cont "えらいな。いいこ"
-	cont "だぞ。"
+	para "電話で名前を"
+	line "いうのはえらいな。"
+	cont "いいこだぞ。"
 	done
 
 RalphGreetText:
-	text "やあ @"
+	text "やあ@"
 	text_ram wStringBuffer3
 	text_start
-	line "おじさん だよ。"
+	line "おじさんだよ。"
 	done
 
 RalphGreetDayText:
-	text "やあ @"
+	text "やあ@"
 	text_ram wStringBuffer3
 	text_start
-	line "おじさん だよ。"
+	line "おじさんだよ。"
 	done
 
 RalphGreetNiteText:
-	text "やあ @"
+	text "やあ@"
 	text_ram wStringBuffer3
 	text_start
-	line "おじさん だよ。"
+	line "おじさんだよ。"
 	done
 
 RalphGenericText:
-	text "ポケモンは"
-	line "元気か？ちゃんと"
-	cont "かわいがってやるん"
-	cont "だ ぞ！"
+	text "<POKEMON>は元気か？"
+	line "ちゃんとかわい"
+	cont "が<TM>やるんだぞ！"
 	done

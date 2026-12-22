@@ -107,107 +107,125 @@ CarefulSwimmingSign:
 	jumptext CarefulSwimmingSignText
 
 SwimmermHaroldSeenText:
-	text "夜の海で泳いだこと"
-	line "あるかい？"
+	text "くらくな<TM>から"
+	line "うみでおよいだこと"
+	cont "ある？"
 	done
 
 SwimmermHaroldBeatenText:
-	text "ぶくぶく…"
+	text "ざっぷーんっ！"
 	done
 
 SwimmermHaroldAfterBattleText:
-	text "夜の海は真っ暗で"
-	line "すいこまれそうで"
-	cont "こわいんだ。"
+	text "夜になると海がまっ"
+	line "くろですいこまれそ"
+	cont "うなきぶんになるよ"
 	done
 
 SwimmermTuckerSeenText:
-	text "はあ、はあ…"
-	line "もう…少しで…"
-	cont "セキチクなのに…"
+	text "ぜえぜえ<……>"
+	line "セキチクシティま"
+	cont "で<……>ぜえぜえ<……>"
+	cont "もうすこし<……>"
 	done
 
 SwimmermTuckerBeatenText:
-	text "おぼれちゃうよ！"
+	text "おおぼれるー！"
 	done
 
 SwimmermTuckerAfterBattleText:
-	text "かのじょとセキチク"
-	line "まで"
-	cont "泳ぐことに…はあ…"
+	text "かのじょにセキチク"
+	line "までおよごう<TM>"
+	cont "い<KOUGEKI>んだよ<……>"
+	cont "ぜえぜえ<……>"
 	done
 
 SwimmerfDawnSeenText:
-	text "根性のない弱虫は"
-	line "だいきらいよ！"
+	text "私だらしのないひと"
+	line "キライよ！"
 	done
 
 SwimmerfDawnBeatenText:
-	text "泳ぎならきみに"
-	line "負けないぞ…"
+	text "およぎならかてるの"
+	line "に<……>"
 	done
 
 SwimmerfDawnAfterBattleText:
-	text "セキチクからふたご"
-	line "島"
-	cont "すぐそこなのに…"
+	text "セキチクと"
+	line "ふたごじまのおう"
+	cont "ふくぐらいで<……>"
+	cont "がんばりなさいよ！"
+	cont "おとこでしょ！"
 
-	para "まったく、"
-	line "かれ氏って"
+	para "ま<KOUGEKI>く、"
+	line "かれ氏<TM>"
 	cont "情けないわね！"
 	done
 
 SwimmermJeromeSeenText:
-	text "泳ぐのはにがてなの。"
-	cont "浅い所で遊んでるわ。"
+	text "およぎ<……>？とくい"
+	line "じゃないよあさせで"
+	cont "みずあびしてるんだ"
 	done
 
 SwimmermJeromeBeatenText:
-	text "勝てると思ったのに。"
+	text "かてると思<KOUGEKI>の"
+	line "に<……>！"
 	done
 
 SwimmermJeromeAfterBattleText:
-	text "泳ぐのはにがてだけ"
-	line "ど"
-	cont "海は大好きなの。"
+	text "およぎがにがてで"
+	line "もうみはだいすきな"
+	cont "のさ！"
 	done
 
 Route19Fisher1Text:
-	text "すみません、"
-	line "工事中で"
-	cont "通行止めです。"
+	text "<KOKO_WA>こうじちゅ"
+	line "うですすめないよ"
+	cont "グレンタウンに"
+	cont "はマサラタウンの"
+	cont "ほうからまわりみち"
+	cont "してくれ"
 
-	para "グレン島へは"
-	line "マサラから南下して。"
+	para "グレン島へはマサラ"
+	line "から南下して。"
 	done
 
 Route19Fisher1Text_RocksCleared:
-	text "あせだくだ。"
-	line "泳ぎに行こう！"
+	text "あせをいっぱいかい"
+	line "たからひとおよぎで"
+	cont "もするか！"
 	done
 
 Route19Fisher2Text:
-	text "岩を全部どかすのに"
-	line "まだかかるなあ…"
+	text "このいわをどかすの"
+	line "にどれ暗いかかるか"
+	cont "なぁ<……>"
 	done
 
 Route19Fisher2Text_RocksCleared:
-	text "工事が終わったぞ。"
-	line "またつりができるな。"
+	text "やっとこうじが"
+	line "終わ<KOUGEKI>よ！"
 	done
 
 Route19SignText:
-	text "19ばんすいどう"
+	text "<KOKO_WA>19"
+	line "ばんすいどう"
+	cont "セキチクシティ<……>"
+	cont "ふたごじま"
 
 	para "セキチクーふたごじ"
 	line "ま"
 	done
 
 CarefulSwimmingSignText:
-	text "ふたご島へ泳ぐ際は"
-	line "ご注意ください。"
+	text "泳いでふたご"
+	line "じまへいく人は"
+	cont "十分注意してくだ"
+	cont "さい！"
 
-	para "セキチク警察"
+	para "<……>セキチクけいさ"
+	line "つより"
 	done
 
 Route19_MapEvents:

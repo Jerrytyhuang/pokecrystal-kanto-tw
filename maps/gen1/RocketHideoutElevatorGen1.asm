@@ -36,9 +36,8 @@ HideoutElevatorFloors:
 
 
 HideoutElevatorNeedKeyText:
-	text "カギが"
-	line "ないとうごかない"
-	cont "みたいだ。"
+	text "カギがないとうごか"
+	line "ないみたいだ。"
 	done
 RocketHideoutElevatorGen1_MapEvents:
 	db 0, 0 ; filler

@@ -23,13 +23,13 @@ Route2G1HPUp:
 	itemball HP_UP
 
 Route2G1SignText:
-	text "2番道路"
-	para "トキワシティ ー"
+	text "2<ROUTE>"
+	para "トキワシティー"
 	line "ニビシティ"
 	done
 
 Route2G1DiglettsCaveSignText:
-	text "ディグダの穴"
+	text "ディグダのあな"
 	done
 
 Route2Gen1_MapEvents:

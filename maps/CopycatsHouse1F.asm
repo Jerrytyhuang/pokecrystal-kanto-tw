@@ -36,39 +36,40 @@ CopycatsHouse1FBlisseyScript:
 	end
 
 CopycatsHouse1FPokefanMText:
-	text "むすめは人のマネを"
-	line "する"
-	cont "のが大好きなのよ。"
+	text "<……>こま<KOUGEKI>こと"
+	line "にむすめはひとの"
+	cont "まねがすきでな！"
 
-	para "あまりに上手だから"
-	line "ご近所さんからは"
-	cont "モノマネむすめとよ"
-	cont "ばれる"
+	para "しょっちゅう人をか"
+	line "らかうのできんじょ"
+	cont "じゃモノマネむすめ"
+	cont "とよばれとる！"
 	done
 
 CopycatsHouse1FPokefanFText:
-	text "あの子ったら"
-	line "マイペースすぎて…"
-	cont "…"
+	text "たくのむすめは"
+	line "ほんとわがままにそ"
+	cont "だ<TM><……>お友達も"
+	cont "あまりおりませんの"
 
 	para "友達がほとんど"
 	line "いないのよね。"
 	done
 
 CopycatsHouse1FPokefanFText_ReturnedMachinePart:
-	text "3年前に男の子から"
-	line "もらったピッピ人形"
-	cont "を"
-	cont "なくしちゃったの。"
+	text "3ねんまえ男の子に"
+	line "もら<KOUGEKI>ピッピに"
+	cont "んぎょうをなく"
+	cont "してから"
 
-	para "それからは"
-	line "モノマネのうでが"
-	cont "ますます上がったわ"
-	cont "…"
+	para "ますますものまねに"
+	line "みがきがかか<TM>し"
+	cont "ま<TM><……>"
 	done
 
 CopycatsHouse1FBlisseyText:
-	text "ハピナス:ハピナー！"
+	text "ハピナス「はっ"
+	line "ぴーっ！"
 	done
 
 CopycatsHouse1F_MapEvents:

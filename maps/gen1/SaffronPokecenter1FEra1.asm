@@ -16,16 +16,17 @@ SaffronPokecenterG1GentlemanScript:
 	jumptextfaceplayer SaffronPokecenterG1GentlemanScriptText
 
 SaffronPokecenterG1BeautyScriptText:
-	text "ポケモンの種類で"
+	text "<POKEMON>の種類で"
 	line "成長のスピードも"
 	cont "ちがうみたいだね。"
 	done
 
 SaffronPokecenterG1GentlemanScriptText:
 	text "シルフカンパニーは"
-	line "とても有名だけど……"
-	para "目立つ会社だから"
-	line "ねらわれる危険も"
+	line "とてもゆうめいだけ"
+	cont "ど<……>"
+	para "めだつかいしゃだか"
+	line "らねらわれる危険も"
 	cont "大きいんだろうね。"
 	done
 SaffronPokecenter1FEra1_MapEvents:

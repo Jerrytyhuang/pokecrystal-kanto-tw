@@ -4,45 +4,43 @@ DanaTakingPhotosText:
 	text_start
 	line "ますますきれい！"
 
-	para "写真をいっぱい"
-	line "とっちゃった！"
+	para "写真をいっぱいとっ"
+	line "ちゃ<KOUGEKI>！"
 	done
 
 DanaDefeatedMonText:
-	text "いっしゅんでたおし"
-	line "た野生の@"
+	text "いっしゅんでたお"
+	line "した野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "まえに教えてくれた"
-	line "アドバイスのおかげ"
-	cont "だとおもうの。"
+	para "前に教えてくれた"
+	line "アドバイスのおか"
+	cont "げだと思うの。"
 	done
 
 DanaLostAMonText:
-	text "ねえきいて！野生の"
-	line "@"
+	text "ねえきいて！野生の@"
 	text_ram wStringBuffer4
 	text_start
-	para "にまたにげられた"
-	line "の！"
+	para "にまたにげられ"
+	line "たの！"
 
-	para "あとすこしだったの"
-	line "にほんのちょっとで"
-	cont "つかまえられたの"
-	cont "に…"
+	para "あとすこしだ<KOUGEKI>の"
+	line "にほんのちょっと"
+	cont "でつかまえられた"
+	cont "のに…"
 	done
 
 DanaBattleRematchText:
-	text "いまね、"
-	line "@"
+	text "いまね@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "ちかくにいたら"
-	line "勝負しようよ！"
+	para "近くにいたら勝負し"
+	line "ようよ！"
 
-	para "まってるからね！"
+	para "ま<TM>るからね！"
 	done
 
 DanaHangUpText:
@@ -51,51 +49,50 @@ DanaHangUpText:
 
 DanaFoundItemText:
 	text "ねえねえ！すてきな"
-	line "プレゼントもらっ"
-	cont "た！"
+	line "プレゼントも"
+	cont "ら<KOUGEKI>！"
 
-	para "約束どおり"
-	line "これをあげるね！"
+	para "約束どおりこれを"
+	line "あげるね！"
 
 	para "きっときにいるは"
-	line "ず。はやくとりにき"
-	cont "て！@"
+	line "ず。はやくとりに"
+	cont "きて！@"
 	text_ram wStringBuffer5
-	text "でまって"
-	cont "る！"
+	text "でま<TM>る！"
 	done
 
 DanaCanYouWaitABitLongerText:
-	text "あ！プレゼント"
-	line "ほしいんでしょ？"
+	text "あ！プレゼントほし"
+	line "いんでしょ？"
 
-	para "ひとつもらったけど"
-	line "これは自分のぶん"
-	cont "にしておくの。"
+	para "ひとつもら<KOUGEKI>けど"
+	line "これは自分のぶんに"
+	cont "しておくの。"
 
-	para "もうちょっとまって"
-	line "ね？"
+	para "もうちょっと"
+	line "ま<TM>ね？"
 	done
 
 DanaReminderText:
 	text "もしもし！勝負の"
-	line "約束わすれてない？"
+	line "約束忘れてない？？"
 
 	para "あたしは@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるからね！"
+	line "でま<TM>るからね！"
 	done
 
 DanaComePickUpText:
 	text "もしもし？"
 
-	para "はやくとりにこない"
-	line "とほかのひとにあげ"
-	cont "ちゃうからね。"
+	para "はやくとりにこな"
+	line "いとほかのひとに"
+	cont "あげちゃうからね。"
 
 	para "あたしは@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるからね！"
+	line "でま<TM>るからね！"
 	done

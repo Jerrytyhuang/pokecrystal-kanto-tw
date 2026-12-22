@@ -225,147 +225,155 @@ Route35NationalParkGatePlayerEnterParkMovement:
 Route35NationalParkGateOfficer1AskToParticipateText:
 	text "今日は@"
 	text_ram wStringBuffer3
-	text "。"
-	line "むしとりたいかいの"
-	cont "ひです。"
+	text "。むしとり大会の"
+	line "ひです。"
 
-	para "ルールは かんたん。"
-	line "1ぴきだけ もって"
+	para "ルールは簡単。"
+	line "1ぴきだけ持<TM>"
 
-	para "むしポケモンを つかみ"
-	line "てんすうを きそいます。"
+	para "むし<POKEMON>を"
+	line "つかみてんすうを"
+	cont "きそいます"
 
 	para "さんかしますか？"
 	done
 
 Route35NationalParkGateOfficer1GiveParkBallsText:
-	text "たいかいせんようの"
-	line "コンペボールを どうぞ！"
+	text "大会せんようの"
+	line "コンペボールを"
+	cont "どうぞ"
 	done
 
 Route35NationalParkGatePlayerReceivedParkBallsText:
-	text "<PLAYER>は ボールを"
-	line "{d:BUG_CONTEST_BALLS}こ もらった！"
+	text "<PLAYER>はボール"
+	line "を{d:BUG_CONTEST_BALLS}こもら<KOUGEKI>！"
 	done
 
 Route35NationalParkGateOfficer1ExplainsRulesText:
-	text "一番強い むしを"
-	line "つかまえた人が かち！"
+	text "一番強いむしをつか"
+	line "まえたひとがかち"
 
 	para "せいげん時間は"
 	line "{d:BUG_CONTEST_MINUTES}ぷんです。"
 
-	para "ボールが なくなると"
+	para "ボールがなくなると"
 	line "しゅうりょうです。"
 
-	para "最後に つかまえた"
-	line "ポケモンは もてます。"
+	para "最後につかまえた"
+	line "<POKEMON>はも"
+	cont "てます。"
 
-	para "強い むしポケモンを"
+	para "強いむし<POKEMON>を"
 	line "つかまえてね！"
 	done
 
 Route35NationalParkGateOfficer1AskToUseFirstMonText:
-	text "おっと……"
-	line "2ひき いじょう"
-	cont "もっているね。"
+	text "おっと<……>2ひき"
+	line "以上持っ<WATASHI>ね。"
 
-	para "せんとうの"
-	line "@"
+	para "せんとうの@"
 	text_ram wStringBuffer3
-	text " 1ぴきだけ"
-	cont "つれていけます。"
-	cont "それで いいですか？"
+	text "1ぴきだけつれて"
+	line "いけます。それで"
+	cont "いいですか？"
 	done
 
 Route35NationalParkGateOfficer1WellHoldYourMonText:
-	text "はい ほかのポケモンは"
-	line "おあずかり します。"
+	text "はいほかの<POKEMON>"
+	line "はおあずかりし"
+	cont "ます。"
 	done
 
 Route35NationalParkGatePlayersMonLeftWithHelperText:
-	text "<PLAYER>は ポケモンを"
-	line "あずけた。"
+	text "<PLAYER>は"
+	line "<POKEMON>をあず"
+	cont "けた。"
 	done
 
 Route35NationalParkGateOfficer1ChooseMonAndComeBackText:
-	text "さんかする ポケモンを"
-	line "えらんで またきてね。"
+	text "さんかする<POKEMON>"
+	line "をえらんでからまた"
+	cont "きてね。"
 	done
 
 Route35NationalParkGateOfficer1TakePartInFutureText:
-	text "はい またの ごさんかを"
-	line "おまち しています。"
+	text "はいまたのごさんか"
+	line "をおまちしてい"
+	cont "ます。"
 	done
 
 Route35NationalParkGateOfficer1FirstMonCantBattleText:
-	text "おっと……"
-	line "せんとうの ポケモンが"
-	cont "たたかえません。"
-	cont "かえてから またきてね。"
+	text "おっと<……>せんとう"
+	line "の<POKEMON>がたたか"
+	cont "えません。かえてか"
+	cont "らまたきてね。"
 	done
 
 Route35NationalParkGateOfficer1MakeRoomText:
-	text "おっと……"
-	line "てもちも ボックスも"
-	cont "いっぱいです。"
+	text "おっと<……>てもちも"
+	line "ボックスもいっぱい"
+	cont "です。"
 
-	para "それでは むしポケモンが"
-	line "もてません。"
+	para "それではむし"
+	line "<POKEMON>がもてませ"
+	cont "ん。あきを作<TM>か"
+	cont "らまたきてね。"
 
-	para "あきを つくってから"
-	line "また きてね。"
+	para "あきをつく<TM>か"
+	line "らまたきてね。"
 	done
 
 Route35NationalParkGateOfficer1EggAsFirstMonText:
-	text "おっと……"
-	line "せんとうは タマゴです。"
-	cont "かえてから またきてね。"
+	text "おっと<……>せんとう"
+	line "はタマゴです。かえ"
+	cont "てからまたきてね。"
 	done
 
 Route35NationalParkGateOfficer1WantToFinishText:
-	text "のこり時間は @"
+	text "のこり時間は@"
 	text_ram wStringBuffer3
-	text "ぷんです。"
-	line "いま やめますか？"
+	text "ぷんです。今や"
+	line "めますか？"
 	done
 
 Route35NationalParkGateOfficer1WaitAtNorthGateText:
-	text "では きたのゲートで"
-	line "結果を まってね。"
+	text "ではきたのゲートで"
+	line "結果をま<TM>ね。"
 	done
 
 Route35NationalParkGateOfficer1OkGoFinishText:
-	text "では こうえんで"
-	line "つづけて ください。"
+	text "ではこうえんで"
+	line "つづけてください。"
 	done
 
 Route35NationalParkGateOfficer1ContestIsOverText:
-	text "今日の たいかいは"
-	line "終わりました。"
-	cont "また さんかしてね。"
+	text "今日の大会は終わり"
+	line "ました。またさんか"
+	cont "してね。"
 	done
 
 Route35NationalParkGateOfficer1WeHoldContestsText:
-	text "こうえんで ていきてきに"
-	line "たいかいを ひらきます。"
-	cont "ぜひ さんかしてね。"
+	text "こうえんでていき"
+	line "てきに大会をひら"
+	cont "きます。ぜひさんか"
+	cont "してね。"
 	done
 
 Route35NationalParkGateYoungsterText:
-	text "つぎの たいかいは"
-	line "いつかな？"
+	text "次の大会はいつ"
+	line "かな？"
 	done
 
 BugCatchingContestExplanationText:
-	text "むしとりたいかいは"
-	line "火曜日 木曜日 土曜日に"
-	cont "ひらきます。"
+	text "むしとり大会は"
+	line "火曜日木曜日土曜日"
+	cont "にひらきます。"
 
-	para "さんかするだけで"
-	line "しょうひんが あるし"
-	cont "おわったら つかまえた"
-	cont "むしを もって帰れるよ！"
+	para "さんかするだけ"
+	line "でしょうひんが"
+	cont "あるし終わ<KOUGEKI>ら"
+	cont "つかまえたむしを"
+	cont "持<TM>かえれるよ！"
 	done
 
 Route35NationalParkGate_MapEvents:

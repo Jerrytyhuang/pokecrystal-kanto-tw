@@ -114,63 +114,79 @@ ViridianCityMartSign:
 	jumpstd MartSignScript
 
 ViridianCityCoffeeGrampsQuestionText:
-	text "やあ若いの！"
-	line "コーヒーを2ばい飲"
-	cont "んで"
+	text "ういーっ！ひっ"
+	line "く<……>まちやがれ！"
+	cont "わしのはなしを"
+	cont "きけ！"
 
-	para "目がさえてるぞ！"
+	para "こうみえても昔は"
+	line "<POKEMON>をつかまえ"
+	cont "るのがうまか<KOUGEKI>ん"
+	cont "じゃ！"
 
-	para "話し相手が欲しい"
-	line "お前でがまんしよう！"
+	para "しんじてくれる"
+	line "かの？"
 
 	para "こう見えてわしは"
-	line "昔ポケモンつかまえ"
+	line "昔<POKEMON>つかまえ"
 	cont "の"
-	cont "名人だったのだ。"
+	cont "名人だ<KOUGEKI>のだ。"
 
 	para "信じるかね？"
 	done
 
 ViridianCityCoffeeGrampsBelievedText:
-	text "よしよし。そうさ、"
-	line "わしは昔"
+	text "そうじゃろそうじゃ"
+	line "ろうんうん"
 	para "ただ者ではないぞ！"
 	done
 
 ViridianCityCoffeeGrampsDoubtedText:
-	text "何だとこぞう！"
+	text "なにをこわっぱが！"
 
-	para "もう少し若けりゃ"
-	line "痛い目をみせて"
-	cont "やるのに。ふん！"
+	para "わしがもうすこしわ"
+	line "かけりゃおてほんを"
+	cont "見せてや<KOUGEKI>のにな"
 	done
 
 ViridianCityGrampsNearGymText:
-	text "このジムは最近"
-	line "リーダーが決まった。"
+	text "最近までこのジムに"
+	line "はりーダーがいな"
+	cont "か<KOUGEKI>のじゃ"
 
-	para "マサラの若者が"
-	line "リーダーになったが"
+	para "最近マサラのわか"
+	line "ものがりーダーに"
+	cont "な<KOUGEKI>そうじゃ"
+	cont "が<……>はて今るす"
+	cont "じゃの"
 
-	para "よく留守にしてるよ。"
+	para "よく留守にして"
+	line "るよ。"
 	done
 
 ViridianCityGrampsNearGymBlueReturnedText:
-	text "いどむつもりかね？"
+	text "りーダーと戦うの"
+	line "かい？がんばりな"
+	cont "さいよ"
 
 	para "幸運をいのるよ。"
 	line "必要だろうからな。"
 	done
 
 ViridianCityDreamEaterFisherText:
-	text "ふわあ…"
+	text "ふあー！ひなたぼっ"
+	line "こしててねむ<TM>し"
+	cont "ま<KOUGEKI>！"
 
-	para "日の当たる所で"
-	line "ねてたみたいだ。"
+	para "<……>へんな夢を"
+	line "みたスりープが夢を"
+	cont "く<TM>いた！<……>"
+	cont "およ？ぼくいつの"
+	cont "まにわざマシン"
+	cont "持<TM>るけど？"
 
-	para "…スリープにゆめを"
-	line "食われるゆめを見た。"
-	cont "みょうだなあ。"
+	para "うーんきみが悪い！"
+	line "これきみにあげる！"
 
 	para "おや？"
 	line "これは何だ？"
@@ -183,52 +199,63 @@ ViridianCityDreamEaterFisherText:
 	done
 
 ViridianCityDreamEaterFisherGotDreamEaterText:
-	text "わざマシン42は"
-	line "ゆめくい……"
+	text "わざマシン42のなか"
+	line "みは<……>ゆめくいだ"
+	cont "よ<……><……>ぐー<……>"
 
-	para "……ぐう……"
+	para "<……>ぐう<……>"
 	done
 
 ViridianCityYoungsterText:
-	text "トキワの森には"
-	line "いろいろ落ちてるら"
-	cont "しい。"
+	text "トキワのもりに"
+	line "はみえない道具が"
+	cont "いっぱいおちてい"
+	cont "る<TM>はなしだよ！"
 	done
 
 ViridianCitySignText:
-	text "トキワシティ"
+	text "<KOKO_WA>"
+	line "トキワシティトキワ"
+	cont "はみどりえいえん"
+	cont "のいろ"
 
 	para "緑が永遠に続く楽園"
 	done
 
 ViridianGymSignText:
-	text "トキワポケモンジム"
-	line "リーダー:……"
+	text "トキワシティ"
+	line "<POKEMON>ジム"
+	cont "りーダー<……>あとは"
+	cont "もじがよめない！"
 
 	para "この先の文字が"
-	line "読めない……"
+	line "読めない<……>"
 	done
 
 ViridianCityWelcomeSignText:
-	text "ようこそトキワへ"
+	text "セキエイこうげん"
+	line "入口のまち"
+	cont "トキワシティへ"
+	cont "ようこそ！"
 
 	para "セキエイ高原へ"
 	line "続くげんかん口"
 	done
 
 TrainerHouseSignText:
-	text "トレーナーハウス"
+	text "<TRAINER>ハウスつ"
+	line "わもののつどう場所"
 
-	para "一流トレーナーの"
+	para "一流<TRAINER>の"
 	line "対戦クラブ"
 	done
 
 ViridianCityNorthBlockedText:
-	text "おじいさんが技を"
-	line "使っている…まだ"
+	text "おじいさんがわざを"
+	line "つかっ<WATASHI>…まだ"
 
-	para "北からは"
-	line "出られない。"
+	para "きたからはでられ"
+	line "ない。"
 	done
 
 ViridianCity_MapEvents:

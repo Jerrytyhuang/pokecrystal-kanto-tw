@@ -38,7 +38,7 @@ Lugia:
 	end
 
 LugiaText:
-	text "ギャアアーッ！"
+	text "ギャーアアス！！"
 	done
 
 WhirlIslandLugiaChamber_MapEvents:

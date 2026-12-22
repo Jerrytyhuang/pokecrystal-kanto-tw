@@ -1,71 +1,67 @@
 AlanAskNumber1Text:
-	text "たまに教科書をよむ"
-	line "のもためになる"
-	cont "もんだね。"
+	text "たまにきょうかしょ"
+	line "をよむのもために"
+	cont "なるもんだね。"
 
 	para "あるきながらよんで"
-	line "ると下ばかり"
-	cont "見るから、"
+	line "るとしたばかりみ"
+	cont "るから"
 
-	para "おちている"
-	line "道具に気づき"
-	cont "やすいんだ。"
+	para "おち<WATASHI>道具に"
+	line "きづき安いんだ。"
 
-	para "こんど何かひろった"
-	line "らきみに"
+	para "こんどなんか"
+	line "ひろ<KOUGEKI>らきみに"
 	cont "あげるよ。"
 
-	para "電話番号"
-	line "教えて くれない？"
+	para "電話番号教えてくれ"
+	line "ない？"
 	done
 
 AlanAskNumber2Text:
-	text "なにか ひろったら"
-	line "きみに あげるよ。"
+	text "なにかひろ<KOUGEKI>らき"
+	line "みにあげるよ。"
 
-	para "だから 電話番号"
-	line "教えて くれない？"
+	para "だから電話番号教え"
+	line "てくれない？"
 	done
 
 AlanNumberAcceptedText:
-	text "ひろったら"
-	line "すぐ電話"
-	cont "するから、まかせて"
-	cont "おいてよ！"
+	text "ひろ<KOUGEKI>らすぐで"
+	line "んわするからまか"
+	cont "せておいてよ！"
 	done
 
 AlanNumberDeclinedText:
-	text "あっそ…"
-	line "勉強の息ぬきに電話"
-	cont "しようとおもったの"
-	cont "に…"
+	text "あっそ…勉強の"
+	line "いきぬきにでんわし"
+	cont "ようと思<KOUGEKI>のに…"
 	done
 
 AlanPhoneFullText:
-	text "電話がいっぱいだよ"
-	line "とうろく"
-	cont "できないよ。"
+	text "電話がいっぱい"
+	line "だよとうろくで"
+	cont "きないよ。"
 	done
 
 AlanRematchText:
-	text "まってた んだよ！"
+	text "ま<TM>たんだよ！"
 
-	para "今日は 準備"
-	line "ばっちり なんだ！"
+	para "今日は準備ばっちり"
+	line "なんだ！"
 	done
 
 AlanGiftText:
-	text "これ、これ！あげる"
-	line "よ！ ジャーン！"
+	text "これこれ！あげる"
+	line "よ！ジャーン！"
 	done
 
 AlanPackFullText:
 	text "おっと！"
 
-	para "道具が いっぱい"
-	line "みたい だね！"
+	para "道具がいっぱいみた"
+	line "いだね！"
 
-	para "あずかって"
-	line "おくからまた"
-	cont "きてね。"
+	para "あずか<TM>おくか"
+	line "らまたきてね。"
 	done

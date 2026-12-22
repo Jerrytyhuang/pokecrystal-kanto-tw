@@ -36,84 +36,79 @@ CianwoodPokecenter1FSuperNerdScript:
 	jumptextfaceplayer CianwoodPokecenter1FSuperNerdText
 
 CianwoodPokecenter1FLassText:
-	text "ポケモンじまんの"
-	line "マニアにはあったか"
-	cont "い？"
+	text "<POKEMON>じまんの"
+	line "マニアにはあっ"
+	cont "高い？"
 
-	para "めずらしいポケモン"
-	line "を"
-	cont "いつもみんなに"
-	cont "みせびらかしてるぜ。"
+	para "めずらしい<POKEMON>"
+	line "をいつもみんなにみ"
+	cont "せびらかしてるぜ。"
 	done
 
 CianwoodGymGuideText:
-	text "ここのジムトレーナ"
-	line "ーは"
-	cont "みんなムキムキだぜ。"
+	text "ここの"
+	line "ジム<TRAINER>はみ"
+	cont "んなムキムキだぜ。"
 
-	para "ぼくがはいったら"
-	line "ねらわれちゃうかも"
+	para "ぼくが入<KOUGEKI>らね"
+	line "らわれちゃうかも"
 	cont "しれないなあ。"
 
-	para "アドバイスをしてや"
-	line "る。"
-	cont "ここのジムリーダー"
-	cont "は"
-	cont "かくとうタイプつか"
-	cont "い。"
+	para "アドバイスを"
+	line "してやる。ここの"
+	cont "ジムリーダーはかく"
+	cont "とうタイプつかい。"
 
 	para "エスパータイプで"
 	line "ほんろうするのが"
 
-	para "一番効果てきだ。"
-	line "力まかせにくるまえ"
+	para "一番こうかてきだ。"
+	line "ちからまかせに車え"
 
 	para "にかたづけよう。"
-	line "ジムのおおきないわ"
-	cont "は"
+	line "ジムの大きないわは"
 
-	para "じゅんばんに"
-	line "おさないとリーダー"
-	cont "の"
-	cont "まえにすすめないぞ。"
+	para "じゅんばんにおさな"
+	line "いとリーダーのまえ"
+	cont "にすすめないぞ。"
 
-	para "つまったらいったん"
-	line "そとにでてやりなお"
-	cont "せ。"
+	para "つま<KOUGEKI>らい<KOUGEKI>"
+	line "んそとにでてや"
+	cont "りなおせ。"
 	done
 
 CianwoodGymGuideWinText:
-	text "<PLAYER>！かったね！"
-	cont "かおをみればすぐに"
-	cont "わかるよ！"
+	text "<PLAYER>！か<KOUGEKI>"
+	line "ね！かおをみればす"
+	cont "ぐにわかるよ！"
 	done
 
 CianwoodPokecenter1FUnusedText1: ; unreferenced
 	text "友達にじまんの"
-	line "ポケモンをみせたく"
+	line "<POKEMON>を見せたく"
 	cont "ならない？"
 
-	para "そだてたポケモンを"
-	line "キキョウの友達に"
-	cont "みせてあげたいんだ。"
+	para "育てた<POKEMON>を"
+	line "キキョウの友達に見"
+	cont "せてあげたいんだ。"
 	done
 
 CianwoodPokecenter1FUnusedText2: ; unreferenced
 	text "キキョウの友達と"
 	line "通信対戦してる"
 
-	para "いまは5しょう7はい。"
-	cont "もっとがんばらなき"
-	cont "ゃ！"
+	para "今は5しょう7はい。"
+	line "もっとがんばらな"
+	cont "きゃ！"
 	done
 
 CianwoodPokecenter1FSuperNerdText:
-	text "そだてたポケモンを"
-	line "みせるのがだいすき！"
+	text "育てた<POKEMON>を見"
+	line "せるのがだいすき！"
 	cont "きみもそうだろ？"
 
 	para "もっと勝負して"
-	line "ぼくのポケモンを"
+	line "ぼくの<POKEMON>を"
 	cont "みせびらかすぞ！"
 	done
 

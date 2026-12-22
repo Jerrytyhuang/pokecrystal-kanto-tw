@@ -19,22 +19,21 @@ LavenderMartG1CooltrainerMScript:
 	jumptextfaceplayer LavenderMartG1CooltrainerMScriptText
 
 LavenderMartG1BaldingGuyScriptText:
-	text "たたかいの中でポケ"
-	line "モンの能力を上げる"
-	cont "道具探してる。"
-	para "プラスパワーや、デ"
-	line "ィフェンダとスピー"
-	cont "ダ、スペシャルアッ"
-	cont "プだ。"
-	para "どこで 変えるか"
-	line "しってるかい？"
+	text "た高いのなかで"
+	line "<POKEMON>の能力をあ"
+	cont "げる道具探してる。"
+	para "プラスパワーや"
+	line "ディフェンダと"
+	cont "スピーダスペ"
+	cont "シャルアップだ。"
+	para "どこでかえるか"
+	line "知<TM>るかい？"
 	done
 
 LavenderMartG1CooltrainerMScriptText:
-	text "元気のかけらはひん"
-	line "しの ポケモンを"
-	cont "ふっ勝つ"
-	cont "させるんだ！"
+	text "元気のかけらは"
+	line "ひんしの<POKEMON>を"
+	cont "復活させるんだ！"
 	done
 LavenderMartEra1_MapEvents:
 	db 0, 0 ; filler

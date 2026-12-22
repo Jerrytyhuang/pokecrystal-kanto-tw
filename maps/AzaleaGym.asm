@@ -148,175 +148,206 @@ AzaleaGymStatue:
 	jumpstd GymStatue2Script
 
 BugsyText_INeverLose:
-	text "ぼくはツクシ！"
-	line "むしポケモンなら"
-	cont "まけないよ。"
-	para "研究して"
-	line "むしポケモンの"
-	cont "けんいになるんだ！"
-	para "研究の"
-	line "成果を見せるよ。"
+	text "ぼくツクシ！"
+	line "むし<POKEMON>の"
+	cont "ことならだれにも"
+	cont "まけないよ！"
+	para "なんた<TM>しょう"
+	line "らいはむし<POKEMON>"
+	cont "研究でえらい博士に"
+	cont "なるんだから！"
+	para "というわけでぼくの"
+	line "研究のせいか見せて"
+	cont "あげるよ"
 	done
 
 BugsyText_ResearchIncomplete:
-	text "わあ、すごい！"
-	line "ポケモン博士だね！"
-	para "ぼくの研究も"
-	line "まだとちゅうだった。"
-	para "わかった、負けだ。"
-	line "これを受け取って。"
+	text "うわすごい！"
+	line "きみ<POKEMON>に"
+	cont "くわしいんだね！"
+	para "あーあぼくの研究も"
+	line "まだまだだ！"
+	para "うん！わか<KOUGEKI>よ"
+	line "このバッジを持<TM>"
+	cont "い<TM>よ！"
 	done
 
 Text_ReceivedHiveBadge:
 	text "<PLAYER>は"
-	line "インセクトバッジ入"
-	cont "手"
+	line "ツクシから"
+	cont "インセクトバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 BugsyText_HiveBadgeSpeech:
 	text "インセクトバッジの"
-	line "効果を知ってる？"
-	para "レベル30以下の"
-	line "ポケモンが"
-	para "交換したものも"
-	line "言うことを聞くよ。"
-	para "いあいぎりを"
-	line "せんとうの外でも"
-	cont "使えるようになるよ。"
+	line "こうかは知<TM>る？"
+	para "インセクトバッジを"
+	line "ねつけてるとひとか"
+	cont "らもら<KOUGEKI><POKEMON>"
+	cont "でもレべル30までの"
+	cont "<POKEMON>がすなおに"
+	cont "なるよ！"
+	para "あとねいあいぎりを"
+	line "覚えた<POKEMON>は"
+	cont "戦<TM>いないときで"
+	cont "もそのわざをつか"
+	cont "えるんだよ！"
+	para "それとこれを持<TM>"
+	line "い<TM>！"
 	para "ほら、これも"
 	line "あげるよ。"
 	done
 
 BugsyText_FuryCutterSpeech:
-	text "わざマシン49は"
-	line "れんぞくぎりだよ。"
-	para "はずさなければ"
-	line "毎ターンいりょくが"
-	cont "上がっていくんだ。"
-	para "戦いが長引くほど"
-	line "強くなるよ。"
-	para "すごいでしょ？"
-	line "ぼくが見つけたんだ！"
+	text "わざマシン49のなか"
+	line "みはれんぞくぎり"
+	cont "だよ！"
+	para "こうげきがはずれな"
+	line "いかぎりいりょくが"
+	cont "どんどんあがる！"
+	para "た高いがなが"
+	line "くなるほどゆうりに"
+	cont "なるんだ！"
+	para "どうすごい"
+	line "でしょ！？ぼくの"
+	cont "発見なんだよ"
 	done
 
 BugsyText_BugMonsAreDeep:
-	text "むしポケモンは"
-	line "おくふかくて、まだ"
-	cont "なぞがいっぱいさ。"
-	para "好きなポケモンを"
-	line "よく研究してね。"
+	text "むし<POKEMON>はお"
+	line "くがふかいんだまだ"
+	cont "まだ研究することが"
+	cont "いっぱいあるんだよ"
+	para "きみもすきな"
+	line "<POKEMON>て<TM>い"
+	cont "てきにしらべたら"
+	cont "どう？"
 	done
 
 BugCatcherBennySeenText:
-	text "むしポケモンは"
-	line "早く進化するから"
+	text "むし<POKEMON>は"
+	line "進化が早い！わか"
+	cont "る？それだけはや"
+	cont "く強くなる<TM>こと"
+	cont "だよ！"
 	para "強くなるのも"
 	line "すごく早いよ。"
 	done
 
 BugCatcherBennyBeatenText:
-	text "進化だけじゃ"
-	line "足りないのか！"
+	text "しんかさせただけ"
+	line "じゃだめかあ"
 	done
 
 BugCatcherBennyAfterBattleText:
-	text "進化すれば"
-	line "ポケモンは強くなる。"
-	cont "本当だよ！"
+	text "<POKEMON>がしんかす"
+	line "るとパワーアップす"
+	cont "るのはほんとだよ！"
 	done
 
 BugCatcherAlSeenText:
-	text "むしポケモンは"
-	line "カッコよくて強い！"
+	text "かっこよくて強いむ"
+	line "し<POKEMON>のみりょ"
+	cont "く教えてやるぜ！"
 	para "証明してみせる！"
 	done
 
 BugCatcherAlBeatenText:
-	text "きみの強さが"
-	line "証明されたね…"
+	text "きみの強さをおしえ"
+	line "られたぜ！"
 	done
 
 BugCatcherAlAfterBattleText:
-	text "むしポケモンは"
-	line "カッコいいのに"
-	cont "女の子には不人気さ。"
+	text "こんなにかっこい"
+	line "いのにむし<POKEMON>"
+	cont "きらい<TM>いう女の"
+	cont "子けっこういるんだ"
+	cont "よどうしてだかわか"
+	cont "んないや"
 	para "なんでかなあ…"
 	done
 
 BugCatcherJoshSeenText:
-	text "ヤドンを助けたのは"
-	line "きみ？わあ、"
-	cont "すごいんだね！"
-	para "でもぼくの"
-	line "ポケモンも強いよ！"
+	text "ヤドンをたすけた"
+	line "んだ<TM>？なかなか"
+	cont "やるな"
+	para "でもおれの<POKEMON>"
+	line "もそだ<TM>るからか"
+	cont "なり強いぜ！"
 	done
 
 BugCatcherJoshBeatenText:
-	text "うううっ！"
+	text "ぐぐぐ<……>"
 	done
 
 BugCatcherJoshAfterBattleText:
-	text "もっといい技を"
-	line "覚えさせないと…"
+	text "もっと強いわざを"
+	line "おしえないとか"
+	cont "てないのかなあ"
 	done
 
 TwinsAmyandmay1SeenText:
-	text "アヤ:やあ！"
-	line "リーダーにいどむの？"
-	cont "だめだよ！"
+	text "クミ「えーりーダー"
+	line "にちょうせんです"
+	cont "かー？そんなの"
+	cont "むりむりですー"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "アヤとミチ:"
-	line "二人とも負けちゃっ"
-	cont "た"
+	text "クミとルミ「あらあ"
+	line "らですー"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "アヤ:ほんとに"
-	line "強いんだね！"
+	text "クミ「すごいですー"
+	line "強いですー"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "ミチ:リーダーに？"
-	line "先に私たちをたおし"
-	cont "て！"
+	text "ルミ「えーりーダー"
+	line "にちょうせんです"
+	cont "かー？じゃあさっそ"
+	cont "く戦うですー"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "アヤとミチ:"
-	line "二人とも負けちゃっ"
-	cont "た"
+	text "クミとルミ「あらあ"
+	line "らですー"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "ミチ:私たちの"
-	line "むしポケモンが！"
-	cont "残念だわ。"
+	text "ルミ「むし<POKEMON>"
+	line "さんまけちゃ<KOUGEKI>"
+	cont "残念ですー"
 	done
 
 AzaleaGymGuideText:
-	text "よう、ちょうせん者！"
-	para "ツクシは若いが"
-	line "むしポケモンの"
-	cont "知識は本物だぜ。"
-	para "オレの助言なしじゃ"
-	line "苦戦するかもな。"
-	para "そうだな…"
-	line "むしはほのおに弱い"
-	cont "ぞ。"
-	para "飛行タイプの技も"
-	line "効果ばつぐんだぜ。"
+	text "オッスチャ"
+	line "レンジャー！"
+	para "ツクシはまだお"
+	line "さないけれどむし"
+	cont "<POKEMON>のちしき"
+	cont "なら大人にだ<TM>"
+	cont "負けてない！"
+	para "アドバイスが"
+	line "ないとつらいだろ？"
+	cont "よーしまかせとけ！"
+	para "そうだな！むし"
+	line "<POKEMON>はほのおが"
+	cont "きらいだ！"
+	para "あとひこうタイプの"
+	line "わざもこうかばつぐ"
+	cont "んだな！"
 	done
 
 AzaleaGymGuideWinText:
-	text "いい戦いだった！"
-	line "若いトレーナー"
-	cont "同士のすばらしい"
-	cont "勝負だったぜ。"
-	para "きみたちみたいな"
-	line "人がいるなら"
-	cont "未来は明るいぜ！"
+	text "やるじゃないか！"
+	line "わかい<TRAINER>"
+	cont "どうしの激しい"
+	cont "バトル<……>"
+	para "<POKEMON>世界の"
+	line "みらいは明るいな！"
 	done
 
 AzaleaGym_MapEvents:

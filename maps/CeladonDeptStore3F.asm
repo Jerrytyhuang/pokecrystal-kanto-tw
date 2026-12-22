@@ -48,50 +48,49 @@ CeladonDeptStore3FDirectory:
 	jumptext CeladonDeptStore3FDirectoryText
 
 CeladonDeptStore3FYoungsterText:
-	text "このわざマシンを"
-	line "どのポケモンに使う"
-	cont "か"
-	cont "まよっちゃうな……"
-	cont "…"
+	text "どの<POKEMON>に"
+	line "わざマシンを"
+	cont "つかおうか<……>"
+	cont "うーまようなー"
 	done
 
 CeladonDeptStore3FGameboyKid1Text:
-	text "しまった！"
-	line "アップグレ"
-	cont "をはずさないまま"
-	cont "交換にだして"
-	cont "しまったよ！"
+	text "あれ！"
+	line "アップグレードを"
+	cont "もたせたまま交換に"
+	cont "だしちゃ<KOUGEKI>！"
 	done
 
 CeladonDeptStore3FGameboyKid2Text:
-	text "やった！ついに"
-	line "ポリゴンを手に入れ"
-	cont "た！"
+	text "や<KOUGEKI>ー！とうと"
+	line "うポりゴンがも"
+	cont "らえる！"
 
-	para "スロットがへたで"
-	line "なかなかコインが"
-	cont "たまらなかったんだ。"
-	cont "……"
+	para "ぼくスロットがへタ"
+	line "だからコインがたま"
+	cont "らなか<KOUGEKI>んだ<……>"
 
-	para "……あれっ？"
+	para "<……>あー？"
 
-	para "もらったポリゴンが"
-	line "べつのポケモンに"
-	cont "なっちゃった！"
+	para "てんそうされてきた"
+	line "ポりゴンがべつの"
+	cont "<POKEMON>に！？"
 	done
 
 CeladonDeptStore3FSuperNerdText:
-	text "わざマシンうりばに"
-	line "は"
-	cont "めずらしいわざも"
-	cont "うってるよ。"
+	text "わざマシン·"
+	line "ショップにはめず"
+	cont "らしいわざマシンが"
+	cont "う<TM>るよ"
 	done
 
 CeladonDeptStore3FDirectoryText:
-	text "3かい わざマシン"
-	line " コーナー"
+	text "3かい<……>わざ"
+	line "マシン·ショップ"
+	cont "あなたの<POKEMON>を"
+	cont "強くする！"
 
-	para "ポケモンをもっと"
+	para "<POKEMON>をもっと"
 	line "つよくしよう！"
 	done
 

@@ -83,63 +83,64 @@ FlowerShopRadio: ; unreferenced
 	jumpstd Radio2Script
 
 GoldenrodFlowerShopTeacherMySisterWentToSeeWigglyTreeRoute36Text:
-	text "36番道路の"
-	line "うごく不思議な木を"
-	cont "見たことある？"
-	para "妹ったら聞いてすぐ"
-	line "見に行っちゃって…"
-	cont "…"
-	para "心配だわ……危なく"
+	text "36<ROUTE>にはえたう"
+	line "ごくき<TM>みたこと"
+	cont "ある？"
+	para "私のいもうとが"
+	line "おもしろが<TM>みに"
+	cont "いっちゃ<KOUGEKI>の…"
+	cont "あぶなくないのか"
+	cont "しら心配だわ…"
+	para "心配だわ<……>危なく"
 	line "ないのかしら？"
 	done
 
 GoldenrodFlowerShopTeacherAskWantToBorrowWaterBottleText:
-	text "じょうろ借りたいの？"
-	cont "危ないことには"
-	cont "使ってほしくないな。"
+	text "キミもじょうろを"
+	line "かりたいの？"
+	cont "あぶないことかんが"
+	cont "えちゃダメよ"
 	done
 
 GoldenrodFlowerShopTeacherHeresTheSquirtbottleText:
-	text "あら アカネちゃん"
-	line "に"
-	cont "勝ったのね……"
-	para "それなら安心だわ。"
-	line "ゼニガメじょうろを"
-	cont "貸してあげるね！"
+	text "あらあなたアカネ"
+	line "ちゃんより強いん"
+	cont "だ<……>"
+	para "それならだいじょ"
+	line "うぶねこのゼニガメ"
+	cont "じょうろをあげるわ"
 	done
 
 GoldenrodFlowerShopTeacherDontDoAnythingDangerousText:
-	text "危ないことは"
-	line "しないでね！"
+	text "あまりあぶないこと"
+	line "をしちゃダメよ"
 	done
 
 GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText:
-	text "ラララ ララララ。"
-	line "お水たくさん飲んで"
-	cont "ね"
-	cont "かわいいお花たち！"
+	text "ラララララララ"
+	line "たーっぷりおみずを"
+	cont "あげるわよ"
 	done
 
 GoldenrodFlowerShopFloriaWonderIfSisWillLendWaterBottleText:
-	text "お姉ちゃんに木のこ"
-	line "と"
-	cont "話したら危ないって"
-	cont "言われたの。"
-	para "アカネちゃんに勝て"
-	line "ば"
-	cont "じょうろを貸して"
-	cont "くれるかな……"
+	text "うちのおねえちゃ"
+	line "んにうごくきのは"
+	cont "なしをしたらあぶ"
+	cont "ないからやめなさい"
+	cont "だ<TM>！"
+	para "アカネちゃんにかて"
+	line "たらじょうろかして"
+	cont "くれるかなぁ<……>"
 	done
 
 GoldenrodFlowerShopFloriaYouBeatWhitneyText:
-	text "えっ アカネちゃん"
-	line "に"
-	cont "勝ったの？すごい！"
+	text "アカネちゃんにか"
+	line "つなんてすごいね"
 	done
 
 GoldenrodFlowerShopFloriaItReallyWasAMonText:
-	text "あれ本当に"
-	line "ポケモンだったんだ！"
+	text "やっぱり<POKEMON>"
+	line "だ<KOUGEKI>のね！"
 	done
 
 GoldenrodFlowerShop_MapEvents:

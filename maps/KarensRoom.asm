@@ -79,56 +79,54 @@ KarensRoom_EnterMovement:
 	step_end
 
 KarenScript_KarenBeforeText:
-	text "あたしは四天王の"
+	text "あたくし四天王の"
+	line "カりン！"
 
-	para "カリン。"
-	line "<PLAYER>ね？"
-	cont "おもしろいこね。"
+	para "あなたが<PLAYER>"
+	line "ねふうんなかなか"
+	cont "おもしろそうね"
 
-	para "あたしはあくタイプ"
-	line "の"
-	cont "ポケモンがすきなの。"
+	para "あたくしがあいして"
+	line "るのはあくタイプの"
+	cont "<POKEMON>！"
 
-	para "野生てきでタフな"
-	line "ところがステキだし"
-	cont "なにより強いのよ。"
-	cont "……うふふ。"
+	para "ワイルドでタフなか"
+	line "んじすてきでしょ？"
+	cont "それにとー<TM>も"
+	cont "強いのよ"
 
-	para "そのこたちに"
-	line "かてるかしら？"
-	cont "たのしませてよね。"
+	para "あなた相手になるの"
+	line "かしら？がんば<TM>"
+	cont "あたくしをたのし"
+	cont "ませてほしいものね"
 
-	para "始めるわよ。"
+	para "じゃはじめましょ！"
 	done
 
 KarenScript_KarenBeatenText:
-	text "あら、すごいじゃな"
-	line "い。"
-	cont "そういうトレーナー"
-	cont "すきよ。"
+	text "フウンやるじゃない"
+	line "そーゆーのすてきよ"
 	done
 
 KarenScript_KarenDefeatText:
-	text "強いポケモン。"
+	text "強い<POKEMON>"
 
-	para "弱いポケモン。"
+	para "弱い<POKEMON>"
 
-	para "そんなの人の"
-	line "かって。"
+	para "そんなの人のか<TM>"
 
 	para "本当に強い"
-	line "トレーナーなら"
-	cont "すきなポケモンで"
-	cont "かてるようにがんば"
-	cont "る。"
+	line "<TRAINER>ならすき"
+	cont "な<POKEMON>でかてる"
+	cont "ようにがんばるべき"
 
-	para "あたし、あなたの"
-	line "やりかたがすきよ。"
-	cont "大事なことがわかる。"
+	para "いいわよあなただ"
+	line "いじなことわか<TM>"
+	cont "るわね"
 
-	para "さあ、チャンピオン"
-	line "が"
-	cont "まっているわ。"
+	para "さきにすすみなさい"
+	line "チャンピオンが"
+	cont "あなたをま<TM>るわ"
 	done
 
 KarensRoom_MapEvents:

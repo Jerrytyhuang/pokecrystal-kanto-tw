@@ -39,23 +39,22 @@ MrPsychicsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MrPsychicText1:
-	text "……"
+	text "<……><……><……>"
 
-	para "……"
+	para "<……><……><……>"
 
-	para "……"
+	para "<……><……><……>"
 
-	para "……わかったぞ！"
+	para "<……><……>わか<KOUGEKI>！"
 
-	para "きみが欲しいのはこ"
-	line "れだ"
+	para "これがほしいのか！"
 	done
 
 MrPsychicYellowText1:
-	text "……待て！"
-	line "何も言うな！"
+	text "<……>まて！なんも"
+	line "ゆうな！"
 
-	para "きみが欲しいのは"
+	para "きみがほしいのは"
 	line "これだろう！"
 	done
 
@@ -63,17 +62,20 @@ MrPsychicYellowText2:
 	text "わざマシン29は"
 	line "サイコキネシス！"
 
-	para "相手のとくしゅ能力"
-	line "を"
-	cont "下げることもある。"
+	para "相手のとくしゅ"
+	line "能力をさげることも"
+	cont "ある。"
 	done
 
 MrPsychicText2:
-	text "わざマシン29は"
-	line "サイコキネシス！"
+	text "<……>わか<TM>るな？"
+	line "わざマシン29は"
+	cont "サイコキネシス"
 
-	para "相手の特防を"
-	line "下げることもあるぞ。"
+	para "<……>うまくいけば"
+	line "相手のとくしゅ"
+	cont "能力をさげられるか"
+	cont "もしれない！"
 	done
 
 MrPsychicsHouse_MapEvents:

@@ -48,118 +48,119 @@ RockTunnel1FG1Sign:
 
 TrainerRockTunnel1FG1HikerASeenText:
 	text "このトンネルは"
-	line "長いぜ、ぼうず！"
+	line "長いぜぼうず！"
 	done
 
 TrainerRockTunnel1FG1HikerABeatenText:
-	text "うおっ！"
-	line "お前の勝ちだ！"
+	text "うおっ！おまえのか"
+	line "ちだ！"
 	done
 
 TrainerRockTunnel1FG1HikerAAfterText:
-	text "イワークに気をつけ"
-	line "ろぎゅっとしめつく"
-	cont "ぞ！"
+	text "イワークにきを"
+	line "つけろぎゅっと"
+	cont "しめつくぞ！"
 	done
 
 TrainerRockTunnel1FG1HikerBSeenText:
-	text "うーん、なんだか"
-	line "迷ったみたいだ……"
+	text "うーんなんだかま"
+	line "よ<KOUGEKI>みたいだ<……>"
 	done
 
 TrainerRockTunnel1FG1HikerBBeatenText:
 	text "かんべんしてくれ！"
-	line "何やってんだおれ"
+	line "なんや<TM>んだおれ"
 	cont "は？出口はどこだ？"
 	done
 
 TrainerRockTunnel1FG1HikerBAfterText:
-	text "12番道路のねむった"
-	line "ポケモンのせいで"
-	cont "こっちに回るハメ"
-	cont "に！"
+	text "12<ROUTE>のねむ<KOUGEKI>"
+	line "<POKEMON>のせいで"
+	cont "こっちにまわる"
+	cont "ハメに！"
 	done
 
 TrainerRockTunnel1FG1HikerCSeenText:
-	text "よそ者はおれ様に"
-	line "敬意をはらえよな！"
+	text "よそものはおれ"
+	line "さまにけいいをは"
+	cont "らえよな！"
 	done
 
 TrainerRockTunnel1FG1HikerCBeatenText:
-	text "降参だ！"
+	text "こうさんだ！"
 	done
 
 TrainerRockTunnel1FG1HikerCAfterText:
-	text "お前のうでなら"
-	line "登山もいけるぜ！"
+	text "おまえのうでならと"
+	line "うやまもいけるぜ！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacSeenText:
-	text "ポケモン勝負！"
-	line "よーい、スタート！"
+	text "<POKEMON>勝負！"
+	line "よーいスタート！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacBeatenText:
-	text "ゲーム"
-	line "オーバー！"
+	text "ゲームオーバー！"
 	done
 
 TrainerRockTunnel1FG1PokemaniacAfterText:
-	text "まあいい、ズバット"
-	line "でもつかまえて帰"
-	cont "ろ！"
+	text "まあいいズバットで"
+	line "もつかまえてか"
+	cont "えろ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerASeenText:
-	text "きゃっ！暗いからっ"
-	line "て変なことしないで"
-	cont "よ！"
+	text "きゃっ！暗いか"
+	line "ら<TM>へんなこと"
+	cont "しないでよ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerABeatenText:
-	text "暗すぎ"
-	line "るんだもん！"
+	text "暮らすぎるんだ"
+	line "もん！"
 	done
 
 TrainerRockTunnel1FG1PicnickerAAfterText:
-	text "このトンネルの中で"
-	line "ワンリキーを見た"
-	cont "の！"
+	text "このトンネルの"
+	line "なかでワンリキーを"
+	cont "みたの！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBSeenText:
-	text "ポケモンのためにこ"
-	line "んな遠くまで来たの"
+	text "<POKEMON>のためにこ"
+	line "んな遠くまできたの"
 	done
 
 TrainerRockTunnel1FG1PicnickerBBeatenText:
-	text "私のポケモンが"
-	line "みんなたおれたわ！"
+	text "わたくしの<POKEMON>"
+	line "がみんなたおれ"
+	cont "たわ！"
 	done
 
 TrainerRockTunnel1FG1PicnickerBAfterText:
-	text "優しくて無害そうに"
-	line "見えたのにね！"
+	text "やさしくてむがいそ"
+	line "うにみえたのにね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCSeenText:
-	text "ポケモン持ってるの"
+	text "<POKEMON>持<TM>るの"
 	line "ね勝負しましょう！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCBeatenText:
-	text "あなた"
-	line "ようしゃないわね！"
+	text "あなたようしゃない"
+	line "わね！"
 	done
 
 TrainerRockTunnel1FG1PicnickerCAfterText:
-	text "ふう！全身あせだく"
-	line "になっちゃった"
+	text "ふう！ぜんしんあせ"
+	line "だくになっちゃ<KOUGEKI>"
 	done
 
 RockTunnel1FG1SignText:
-	text "イワヤマトンネル"
-	line "ハナダーシオン"
+	text "イワヤマトンネ"
+	line "ルハナダーシオン"
 	done
 RockTunnel1FGen1_MapEvents:
 	db 0, 0 ; filler

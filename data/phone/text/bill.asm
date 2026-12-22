@@ -1,96 +1,94 @@
 BillPhoneMornGreetingText:
-	text "おはようございま"
-	line "す！"
+	text "おはようござい"
+	line "ます！"
 
-	para "こちらはポケモンあ"
-	line "ずかりシステムで"
-	cont "す！"
+	para "こちらは<POKEMON>"
+	line "あずかりシステム"
+	cont "です！"
 	done
 
 BillPhoneDayGreetingText:
 	text "こんにちは！"
 
-	para "こちらはポケモンあ"
-	line "ずかりシステムで"
-	cont "す！"
+	para "こちらは<POKEMON>"
+	line "あずかりシステム"
+	cont "です！"
 	done
 
 BillPhoneNiteGreetingText:
 	text "こんばんは！"
 
-	para "こちらはポケモンあ"
-	line "ずかりシステムで"
-	cont "す！"
+	para "こちらは<POKEMON>"
+	line "あずかりシステム"
+	cont "です！"
 	done
 
 BillPhoneGenericText:
-	text "どちらさまで"
-	line "しょうか？"
+	text "どちらさまでしょ"
+	line "うか？"
 
 	para "<PLAY_G>ですか？"
-	line "しょうしょうおまち"
-	cont "を…"
+	line "しょうしょうおま"
+	cont "ちを…"
 
-	para "<……>"
-	line "<……>"
+	para "<……><……>"
 	done
 
 BillPhoneNotFullText:
 	text "おまたせしました！"
 
-	para "<PLAY_G>のボックス"
-	line "はあと@"
+	para "<PLAY_G>の"
+	line "ボックスはあと@"
 	text_ram wStringBuffer3
-	text "ひきのポ"
-	cont "ケモンが入ります"
-	cont "よ。"
+	text "ひきの<POKEMON>がは"
+	line "いりますよ。"
 
-	para "じゃんじゃんつかま"
-	line "えてくださいね！"
+	para "じゃんじゃんつか"
+	line "まえてくださいね！"
 	done
 
 BillPhoneNearlyFullText:
 	text "おまたせしました！"
 
-	para "<PLAY_G>のボックス"
-	line "はあと@"
+	para "<PLAY_G>の"
+	line "ボックスはあと@"
 	text_ram wStringBuffer3
-	text "ひきしか"
-	cont "入りませんよ。"
+	text "ひきしかはいりませ"
+	line "んよ。"
 
 	para "そろそろボックスを"
-	line "かえたほうがいい"
-	cont "よ。"
+	line "かえたほうが"
+	cont "いいよ。"
 	done
 
 BillPhoneFullText:
 	text "おまたせしました！"
 
-	para "<PLAY_G>のボックス"
-	line "はいっぱいです！"
+	para "<PLAY_G>の"
+	line "ボックスはいっぱい"
+	cont "です！"
 
-	para "もっとつかまえるな"
-	line "らボックスをかえて"
-	cont "くださいね。"
+	para "もっとつかまえる"
+	line "ならボックスをか"
+	cont "えてくださいね。"
 	done
 
 BillPhoneNewlyFullText:
-	text "やあ、<PLAY_G>か？"
-	line "オレだ、マサキだ"
-	cont "よ！"
+	text "やあ<PLAY_G>か？"
+	line "オレだマサキだよ！"
 
 	para "いつもシステムを"
 	line "いつもサンキュ！"
 
-	para "さっきおくったやつ"
-	line "でボックスがいっぱ"
-	cont "いになっちまった"
-	cont "ぞ。"
+	para "さっきおく<KOUGEKI>や"
+	line "つでボックスが"
+	cont "いっぱいになっち"
+	cont "ま<KOUGEKI>ぞ。"
 
-	para "もっとつかまえるな"
-	line "らボックスをかえて"
-	cont "からにしてくれよ"
-	cont "な。"
+	para "もっとつかまえる"
+	line "ならボックスをか"
+	cont "えてからにしてくれ"
+	cont "よな。"
 
-	para "じゃあ、またな！"
+	para "じゃあまたな！"
 	done

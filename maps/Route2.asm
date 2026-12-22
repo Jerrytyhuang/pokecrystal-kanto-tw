@@ -86,52 +86,52 @@ Route2HiddenRevive:
 	hiddenitem REVIVE, EVENT_ROUTE_2_HIDDEN_REVIVE
 
 BugCatcherRobSeenText:
-	text "むしポケモン"
-	line "強いぞ"
-	cont "負ける かくご"
-	cont "しろ！"
+	text "ボクのむし"
+	line "<POKEMON>強いぜ！"
+	cont "かくごしろ！"
 	done
 
 BugCatcherRobBeatenText:
-	text "まけた ぜ…"
+	text "やられたー！"
 	done
 
 BugCatcherRobAfterBattleText:
-	text "もっと 強い"
-	line "むしを 探すぞ！"
+	text "もっと強いむし"
+	line "<POKEMON>さが"
+	cont "そーっと！"
 	done
 
 BugCatcherEdSeenText:
-	text "たんパンで"
-	line "草むらに"
-	cont "はいると"
-	cont "キズだらけ"
-	cont "に なるかな？"
+	text "はんズボンで草むら"
+	line "に入るとくさであし"
+	cont "をき<KOUGEKI>りしない？"
 	done
 
 BugCatcherEdBeatenText:
-	text "いたた、いたた！"
+	text "いたたたたた<……>！"
 	done
 
 BugCatcherEdAfterBattleText:
-	text "おふろの ときに"
-	line "しみる んだよな。"
+	text "おフロに入るとしみ"
+	line "るんだよねすごく！"
 	done
 
 BugCatcherDougSeenText:
-	text "なんで 女の子は"
-	line "むしが きらいなん"
-	cont "だ？"
+	text "女の子<TM>どうして"
+	line "むし<POKEMON>きらい"
+	cont "かなあ？"
 	done
 
 BugCatcherDougBeatenText:
-	text "ダメ だぁ！"
+	text "だめだ！"
 	done
 
 BugCatcherDougAfterBattleText:
-	text "むしのおなか"
-	line "おすと"
-	cont "ぷにぷに して"
+	text "むし<POKEMON>の"
+	line "おなかをつまんだと"
+	cont "きのぷにぷに下か"
+	cont "んしょく！アレが"
+	cont "いいのにっ！"
 
 	para "ぬいぐるみ"
 	line "みたいだ。"
@@ -141,14 +141,17 @@ BugCatcherDougAfterBattleText:
 	done
 
 Route2SignText:
-	text "2ばん 道路"
+	text "<KOKO_WA>2ばん道路"
+	line "トキワシティ<……>"
+	cont "ニビシティ"
 
 	para "トキワシティ ー"
 	line "ニビシティ"
 	done
 
 Route2DiglettsCaveSignText:
-	text "ディグダのあな"
+	text "<KOKO_WA>ディグダ"
+	line "のあな"
 	done
 
 Route2_MapEvents:

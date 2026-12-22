@@ -1,46 +1,42 @@
 BeverlyAnswerPhoneText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ！おはよう、"
+	para "ああ！おはよう"
 	line "<PLAYER>。"
 	done
 
 BeverlyAnswerPhoneDayText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ！こんにちは、"
+	para "ああ！こんにちは"
 	line "<PLAYER>。"
 	done
 
 BeverlyAnswerPhoneNiteText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ！こんばんは、"
+	para "ああ！こんばんは"
 	line "<PLAYER>。"
 	done
 
 BeverlyGreetText:
 	text "こんにちは"
-	line "<PLAYER>。おはよ"
-	cont "う。"
+	line "<PLAYER>。おは"
+	cont "よう。"
 
 	para "あたし@"
 	text_ram wStringBuffer3
-	text "。"
-	line "まだねてるの？"
+	text "。まだねてるの？"
 	done
 
 BeverlyGreetDayText:
-	text "やあ、<PLAYER>。"
+	text "やあ<PLAYER>。"
 	line "あたし@"
 	text_ram wStringBuffer3
 	text "。"
@@ -49,21 +45,21 @@ BeverlyGreetDayText:
 	done
 
 BeverlyGreetNiteText:
-	text "やあ、<PLAYER>。"
+	text "やあ<PLAYER>。"
 	line "あたし@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "まだおきてるの？"
+	para "まだ起きてるの？"
 	done
 
 BeverlyGenericText:
-	text "あなたのポケモンは"
+	text "あなたの<POKEMON>は"
 	line "元気にしてる？"
 
 	para "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "とっても元気でたく"
-	cont "さん食べてるわ。"
+	line "と<TM>も元気でたく"
+	line "さん食べてるわ。"
 	done

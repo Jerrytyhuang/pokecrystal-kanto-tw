@@ -1,64 +1,60 @@
 BrentAskNumber1Text:
-	text "ところで きみも"
-	line "マニア なんだろ…"
+	text "ところできみも"
+	line "マニアなんだろ…"
 
-	para "わかるよ、そう"
-	line "きみは マニアだ。"
+	para "わかるよそうきみは"
+	line "マニアだ。"
 
-	para "だが まだ ちしきが"
+	para "だがまだちしきが"
 	line "あさいな！"
 
-	para "マサキを"
-	line "しってるか？すごい"
-	cont "マニアであこがれ"
-	cont "なんだ。"
+	para "マサキを知<TM>る"
+	line "か？すごいマニアで"
+	cont "あこがれなんだ。"
 
-	para "マサキの ことを"
-	line "教えて やるから、"
+	para "マサキのことを"
+	line "教えてやるから"
 
-	para "電話番号を"
-	line "教えて くれよ。"
+	para "電話番号を教えてく"
+	line "れよ。"
 	done
 
 BrentAskNumber2Text:
-	text "マサキの ことを"
-	line "教えて やるから、"
+	text "マサキのことを"
+	line "教えてやるから"
 
-	para "電話番号を"
-	line "教えて くれよ。"
+	para "電話番号を教えてく"
+	line "れよ。"
 	done
 
 BrentNumberAcceptedText:
-	text "マサキ… まさに"
-	line "かみさま だな！"
+	text "マサキ…まさにか"
+	line "みさまだな！"
 
-	para "いつか あんな"
-	line "マニアに なるのが…"
+	para "いつかあんなマニア"
+	line "になるのが…"
 
-	para "ぼくの ゆめさ。"
+	para "ぼくのゆめさ。"
 	done
 
 BrentNumberDeclinedText:
-	text "効果い するぞ…"
+	text "こうかいするぞ…"
 
-	para "しらない からな。"
-	line "……"
+	para "知らないから"
+	line "な。<……>"
 	done
 
 BrentPhoneFullText:
-	text "おや？"
-	line "電話ちょうがいっぱ"
-	cont "いだ。"
+	text "おや？電話帳が"
+	line "いっぱいだ。"
 
-	para "マニアなら"
-	line "ちゃんとせいり"
-	cont "しろよ！"
+	para "マニアならちゃんと"
+	line "せいりしろよ！"
 	done
 
 BrentRematchText:
-	text "まって いたぞ。"
+	text "ま<TM>いたぞ。"
 
-	para "みせて"
-	line "やるよ、ぼくの"
-	cont "ポケモンをな！"
+	para "見せてやるよぼくの"
+	line "<POKEMON>をな！"
 	done

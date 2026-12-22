@@ -72,33 +72,35 @@ Route6GateG1TryDrinkScript:
 Route6GateG1ParchedText:
 	text "やあボウズ！のどが"
 	line "カラカラだよ！"
-	para "……えっ？その飲み物"
-	line "くれるのか？うわあ"
-	cont "ありがとう！"
+	para "<……>えっ？そのの"
+	line "みものくれるのか？"
+	cont "うわあありがとう！"
 	done
 
 Route6GateG1GoThroughText:
-	text "……ゴクッ、ゴクッ…"
-	para "……ゴクン……"
+	text "<……>ゴクッゴクッ…"
+	para "<……>ゴクン<……>"
 	para "ヤマブキシティへ"
-	line "いきたいなら……"
-	para "……通っていいぞ。"
-	line "ほかの警備員にも"
-	cont "わけてやるよ！"
+	line "いきたいなら<……>"
+	para "<……>かよ<TM>いい"
+	line "ぞ。ほかのけいび"
+	cont "いんにもわけてや"
+	cont "るよ！"
 	done
 
 Route6GateG1ThanksText:
-	text "やあ 冷たい飲み物"
+	text "やあ冷たいのみもの"
 	line "ありがとうな！"
 	done
 
 Route6GateG1ThirstyText:
-	text "警備中なんだ。"
-	para "でものどがかわく"
-	line "ぜ！"
-	para "おい ちょっと待て"
-	line "この先は"
-	cont "通行止めだ。"
+	text "けいびちゅうな"
+	line "んだ。"
+	para "でものどがか"
+	line "わくぜ！"
+	para "おいちょっとまてこ"
+	line "のさきはつうこうと"
+	cont "めだ。"
 	done
 Route6SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

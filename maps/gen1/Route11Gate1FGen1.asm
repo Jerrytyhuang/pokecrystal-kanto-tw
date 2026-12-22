@@ -11,14 +11,15 @@ Route11Gate1FG1GuardScript:
 	jumptextfaceplayer Route11Gate1FG1GuardScriptText
 
 Route11Gate1FG1GuardScriptText:
-	text "たくさんつかまえる"
-	line "と、名前つけが大変"
-	cont "だろ？"
-	para "シオンタウンにニッ"
-	line "クネームを評価する"
-	cont "人がいるぞ。"
-	para "名前を変えてもらう"
-	line "こともできる！"
+	text "たくさんつかまえ"
+	line "るとなまえつけが"
+	cont "大変だろ？"
+	para "シオンタウンに"
+	line "ニックネームを"
+	cont "ひょうかするひとが"
+	cont "いるぞ。"
+	para "名前をかえても"
+	line "らうこともできる！"
 	done
 Route11Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

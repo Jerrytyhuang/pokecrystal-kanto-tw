@@ -1,10 +1,10 @@
 	db "かえん@" ; species name
 	dw 11, 190 ; height (dm), weight (hg)
 
-	db   "たたかいできぶんが"
-	next "たかぶるとく力はげ"
-	next "しいしゃくねつのほ"
+	db   "戦いで気分がたかぶ"
+	next "ると口からはげしい"
+	next "しゃくねつのほのお"
 
-	page "のおをはきだしてあ"
-	next "たりをやきつくして"
-	next "しまう。@"
+	page "をはきだしてあたり"
+	next "をやきつくしてしま"
+	next "う。@"

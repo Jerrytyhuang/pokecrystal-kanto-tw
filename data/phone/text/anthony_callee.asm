@@ -1,68 +1,63 @@
 AnthonyAnswerPhoneText:
-	text "おお、やまおとこの"
-	line "@"
+	text "おおやまおとこの@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ、<PLAYER>か！"
+	para "ああ<PLAYER>か！"
 	done
 
 AnthonyAnswerPhoneDayText:
-	text "おお、やまおとこの"
-	line "@"
+	text "おおやまおとこの@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ、<PLAYER>だな？"
+	para "ああ<PLAYER>"
+	line "だな？"
 	done
 
 AnthonyAnswerPhoneNiteText:
-	text "おお、やまおとこの"
-	line "@"
+	text "おおやまおとこの@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "ああ、<PLAYER>"
-	line "だろう？"
+	para "ああ<PLAYER>だ"
+	line "ろう？"
 	done
 
 AnthonyGreetText:
-	text "よお、<PLAYER>か？"
+	text "よお<PLAYER>か？"
 
-	para "やまおとこの"
-	line "@"
+	para "やまおとこの@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AnthonyGreetDayText:
-	text "やあ、<PLAYER>か？"
+	text "やあ<PLAYER>か？"
 
-	para "やまおとこの"
-	line "@"
+	para "やまおとこの@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AnthonyGreetNiteText:
-	text "<PLAYER>、まだ"
-	line "ねてないのか？"
+	text "<PLAYER>まだねて"
+	line "ないのか？"
 
-	para "やまおとこの"
-	line "@"
+	para "やまおとこの@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AnthonyGenericText:
-	text "ポケモンたちは"
+	text "<POKEMON>たちは"
 	line "元気にしてるか？"
 
 	para "わしと@"
 	text_ram wStringBuffer4
 	text_start
-	line "元気があまって"
+	line "元気があま<TM>"
 
-	para "毎日やまにのぼって"
+	para "毎日やまにのぼ<TM>"
 	line "いるぞ！"
 	done

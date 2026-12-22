@@ -76,71 +76,72 @@ CharcoalKilnRadio:
 	jumpstd Radio2Script
 
 CharcoalKilnBossText1:
-	text "まちの ヤドンが"
-	line "みんな いなくなっ"
-	cont "た。"
-	para "もりの かみさまが"
-	line "おこって"
-	cont "いるのかも"
-	cont "しれない なあ…"
-	para "悪い よかんだ。"
-	line "いえの なかに"
-	cont "いたほうが"
-	cont "いいぞ。"
+	text "町からヤドンが"
+	line "いなくな<KOUGEKI>"
+	para "うーん森のかみさ"
+	line "まがおいかりなの"
+	cont "か<……>？"
+	para "なんにしろよくね"
+	line "えしらせかもなこ"
+	cont "んなときはじっと"
+	cont "してるにかぎる"
 	done
 
 CharcoalKilnBossText2:
-	text "ヤドンがもどってき"
-	line "た…"
-	para "でも でしが まだ"
-	line "ウバメのもり から"
-	cont "かえって"
-	cont "こないんだ。"
-	para "あの なまけものめ"
-	line "どこへ いったんだ？"
+	text "ヤドンはもど<TM>き"
+	line "たが<……>"
+	para "こんどはみならいの"
+	line "やつウバメのも"
+	cont "りからかえ<TM>こ"
+	cont "ねえいつまで遊んで"
+	cont "んだか<……>"
+	para "<KOUGEKI>く！しょうが"
+	line "ねえやつだ！"
 	done
 
 CharcoalKilnBossText3:
-	text "ロケットだんをおい"
-	line "はら"
-	cont "った うえに、"
-	cont "一人で"
-	cont "ウバメのもり へ？"
-	para "ど今日が あるな！"
-	line "きにいった ぞ。"
-	cont "わしらと"
-	cont "いっしょに"
-	cont "しゅぎょう"
-	cont "するか。"
+	text "<ROCKET>をおいは"
+	line "らいウバメのもりも"
+	cont "おそれずに入る"
+	para "おまえさんの度胸き"
+	line "にい<KOUGEKI>！どうだ！"
+	cont "わしらといっしょに"
+	cont "修行しないか？"
 	done
 
 CharcoalKilnApprenticeText1:
-	text "ヤドンは どこへ"
-	line "いった んだろう？"
+	text "どうしてヤドンいな"
+	line "くな<KOUGEKI>んだどこか"
+	cont "あそびにい<TM>るの"
+	cont "かな？"
 	para "どこかで 遊んで"
 	line "いるの かな？"
 	done
 
 CharcoalKilnApprenticeText2:
-	text "すまない、"
-	line "おれいを"
-	cont "わすれてた。"
-	para "わしのやいたもくた"
-	line "ん。"
-	para "ほのおポケモンに"
+	text "そういやきみに"
+	line "おれいをしてな"
+	cont "か<KOUGEKI>っけ"
+	para "これおれがやいた"
+	line "スミなんだほのお"
+	cont "タイプの<POKEMON>に"
+	cont "もたせるとよろこぶ"
+	cont "と思うよ！"
+	para "ほのお<POKEMON>に"
 	line "もたせると"
 	cont "よろこぶ ぞ。"
 	done
 
 CharcoalKilnApprenticeText3:
-	text "ヤドンが もどり、"
-	line "カモネギも"
-	cont "みつかった な。"
+	text "ヤドンももど<TM>"
+	line "きたしカモネギも"
+	cont "みつか<KOUGEKI>きみか"
+	cont "なりかっこいいね！"
 	para "きみは すごいよ！"
 	done
 
 FarfetchdText:
-	text "カモネギ「ガーッ！"
+	text "カモネギ「くわー"
 	done
 
 CharcoalKiln_MapEvents:

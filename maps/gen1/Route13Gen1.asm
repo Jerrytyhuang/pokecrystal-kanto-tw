@@ -65,149 +65,140 @@ Route13G1Sign:
 	jumptext Route13G1SignText
 
 TrainerRoute13G1ASeenText:
-	text "オレの"
-	line "とりポケモンがたた"
-	cont "かいたがってるぜ！"
+	text "オレのとり<POKEMON>"
+	line "がた高いたが<TM>"
+	cont "るぜ！"
 	done
 
 TrainerRoute13G1ABeatenText:
-	text "オレの"
-	line "とりチームがまけた"
-	cont "のか？"
+	text "オレのとりチームが"
+	line "負けたのか？"
 	done
 
 TrainerRoute13G1AAfterText:
-	text "ポケモンたちはまけ"
-	line "てもなんだかうれし"
-	cont "そうだな。"
+	text "<POKEMON>たちは"
+	line "負けてもなんだか"
+	cont "うれしそうだな。"
 	done
 
 TrainerRoute13G1BSeenText:
-	text "子供の わりに"
-	line "強いって"
-	cont "いわれるの！"
+	text "子供のわりに"
+	line "強い<TM>いわれ"
+	cont "るの！"
 	done
 
 TrainerRoute13G1BBeatenText:
-	text "ああっ！"
-	line "まけちゃった！"
+	text "ああっ！まけ"
+	line "ちゃ<KOUGEKI>！"
 	done
 
 TrainerRoute13G1BAfterText:
-	text "いい トレーナーに"
-	line "なりたいの。"
-	cont "もっと練習するわ。"
+	text "いい<TRAINER>に"
+	line "なりたいの。もっと"
+	cont "練習するわ。"
 	done
 
 TrainerRoute13G1CSeenText:
-	text "わあ！ その バッジ"
-	line "カッコいいわね！"
+	text "わあ！その"
+	line "バッジカッコいい"
+	cont "わね！"
 	done
 
 TrainerRoute13G1CBeatenText:
-	text "まだ"
-	line "たりない！"
+	text "まだたりない！"
 	done
 
 TrainerRoute13G1CAfterText:
-	text "その バッジはジム"
-	line "リーダーからもらっ"
-	cont "たね。しってる！"
+	text "そのバッジは"
+	line "ジムリーダーか"
+	cont "らもら<KOUGEKI>ね。"
+	cont "知<TM>る！"
 	done
 
 TrainerRoute13G1DSeenText:
-	text "かわいい"
-	line "ポケモンがあなたと"
-	cont "なかよくなりたそ"
-	cont "う。"
+	text "かわいい<POKEMON>が"
+	line "あなたとなかよくな"
+	cont "りたそう。"
 	done
 
 TrainerRoute13G1DBeatenText:
-	text "わあ！"
-	line "あなたのかちね！"
+	text "わあ！あなたのか"
+	line "ちね！"
 	done
 
 TrainerRoute13G1DAfterText:
-	text "戦うほどポケモンは"
-	line "つよく"
-	cont "なるのよ！"
+	text "戦うほど<POKEMON>は"
+	line "強くなるのよ！"
 	done
 
 TrainerRoute13G1ESeenText:
-	text "まえに"
-	line "どうくつでインドメ"
-	cont "タシン拾った。"
+	text "前にどうくつで"
+	line "インドメタシンひ"
+	cont "ろ<KOUGEKI>。"
 	done
 
 TrainerRoute13G1EBeatenText:
-	text "失敗"
-	line "しちゃった！"
+	text "失敗しちゃ<KOUGEKI>！"
 	done
 
 TrainerRoute13G1EAfterText:
-	text "インドメタシンはポ"
-	line "ケモンの"
-	cont "すばやさをあげてく"
-	cont "れるわ。"
+	text "インドメタシンは"
+	line "<POKEMON>の素早さを"
+	cont "あげてくれるわ。"
 	done
 
 TrainerRoute13G1FSeenText:
-	text "かぜが オレの"
-	line "ほうにふいてるぜ！"
+	text "風がオレのほうに"
+	line "ふいてるぜ！"
 	done
 
 TrainerRoute13G1FBeatenText:
-	text "かぜむきが"
-	line "かわった！"
+	text "かぜむきがか"
+	line "わ<KOUGEKI>！"
 	done
 
 TrainerRoute13G1FAfterText:
-	text "まけたぜ。"
-	line "そらをとぶで"
-	cont "いえに かえろう。"
+	text "負けたぜ。空をとぶ"
+	line "でいえにかえろう。"
 	done
 
 TrainerRoute13G1GSeenText:
-	text "いいわよ、"
-	line "遊んであげる！"
+	text "いいわよ遊んで"
+	line "あげる！"
 	done
 
 TrainerRoute13G1GBeatenText:
-	text "まあ！"
-	line "らんぼうね！"
+	text "まあ！らんぼうね！"
 	done
 
 TrainerRoute13G1GAfterText:
-	text "オスと"
-	line "メスではどっちの"
-	cont "ポケモンが強いのか"
-	cont "しら？"
+	text "オスとメスでは"
+	line "どっちの<POKEMON>が"
+	cont "強いのかしら？"
 	done
 
 TrainerRoute13G1HSeenText:
-	text "わたしと ポケモン"
-	line "しない？"
+	text "私と<POKEMON>し"
+	line "ない？"
 	done
 
 TrainerRoute13G1HBeatenText:
-	text "もう"
-	line "終わりなの？"
+	text "もう終わりなの？"
 	done
 
 TrainerRoute13G1HAfterText:
-	text "ポケモンのことはよ"
-	line "くしらないの。かっ"
-	cont "こいいのが すき！"
+	text "<POKEMON>のことはよ"
+	line "く知らないの。かっ"
+	cont "こいいのがすき！"
 	done
 
 TrainerRoute13G1ISeenText:
-	text "なにを"
-	line "みてんだよ？"
+	text "なにをみてんだよ？"
 	done
 
 TrainerRoute13G1IBeatenText:
-	text "ちくしょう！"
-	line "ギアが はずれた！"
+	text "ちくしょう！ギアが"
+	line "はずれた！"
 	done
 
 TrainerRoute13G1IAfterText:
@@ -215,42 +206,39 @@ TrainerRoute13G1IAfterText:
 	done
 
 TrainerRoute13G1JSeenText:
-	text "いつも"
-	line "とりポケモンを使っ"
-	cont "てるぜ！"
+	text "いつもとり<POKEMON>"
+	line "をつか<TM>るぜ！"
 	done
 
 TrainerRoute13G1JBeatenText:
-	text "力が"
-	line "つきた！"
+	text "力がつきた！"
 	done
 
 TrainerRoute13G1JAfterText:
-	text "ポッポや ピジョン"
-	line "みたいに そらを"
-	cont "とびたいなあ……"
+	text "ポッポやピジョン"
+	line "みたいに空をと"
+	cont "びたいなあ<……>"
 	done
 
 Route13G1TrainerTips1Text:
-	text "おとくな"
-	line "けいじばん！"
-	para "あの はしらの"
-	line "ひだりを みろ！"
+	text "おとくなけいじ"
+	line "ばん！"
+	para "あのはしらの左を"
+	line "みろ！"
 	done
 
 Route13G1TrainerTips2Text:
-	text "おとくな"
-	line "けいじばん！"
-	para "道具の"
-	line "がめんでセレクトボ"
-	cont "タンをおすとならび"
-	cont "かえができるぞ！"
+	text "おとくなけいじ"
+	line "ばん！"
+	para "道具のがめんで"
+	line "セレクトボタンを"
+	cont "おすとならびかえが"
+	cont "できるぞ！"
 	done
 
 Route13G1SignText:
-	text "13ばん道路"
-	line "きた"
-	cont "サイレンスブリッジ"
+	text "13<ROUTE>きた"
+	line "サイレンスブリッジ"
 	done
 Route13Gen1_MapEvents:
 	db 0, 0 ; filler

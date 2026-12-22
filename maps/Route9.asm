@@ -85,97 +85,116 @@ Route9HiddenEther:
 
 CamperDeanSeenText:
 	text "イワヤマトンネルを"
-	line "探検しにきたのさ。"
+	line "探検しにきたのさ！"
 	done
 
 CamperDeanBeatenText:
-	text "わあ！あぶない！"
+	text "ややばい！"
 	done
 
 CamperDeanAfterBattleText:
-	text "トンネルに入る前に"
-	line "ケガしちゃったよ。"
+	text "トンネル入るまえに"
+	line "<POKEMON>キズ"
+	cont "ついちゃ<KOUGEKI>"
+	cont "<POKEMON>センター"
+	cont "いこうっと！"
 
 	para "いそいでセンターに"
 	line "連れていこう。"
 	done
 
 PicnickerHeidiSeenText:
-	text "ピクニックしたこと"
-	line "は"
-	cont "ある？楽しいよ！"
+	text "あなたピクニック"
+	line "したことある？"
+	cont "と<TM>も面白い"
+	cont "のよ！"
 	done
 
 PicnickerHeidiBeatenText:
-	text "おおおっ！"
+	text "いやーん！"
 	done
 
 PicnickerHeidiAfterBattleText:
-	text "おかしをたくさん"
-	line "焼いてわけたの。"
+	text "たくさんおかしを"
+	line "作<TM>みんなで"
+	cont "食べるの！おいしい"
+	cont "わよ！"
 	done
 
 CamperSidSeenText:
-	text "おい！ポイ捨て禁止！"
+	text "おいおまえ！"
+	line "タバコのポイすてき"
+	cont "んしだよ！"
 	done
 
 CamperSidBeatenText:
-	text "注意しただけだぞ…"
+	text "注意しただけなの"
+	line "に<……>"
 	done
 
 CamperSidAfterBattleText:
-	text "ごめん かんちがい"
-	line "だ。"
-	cont "捨ててなかったね。"
+	text "タバコなんてす<TM>"
+	line "ないねボクのみまち"
+	cont "がえだ<KOUGEKI>"
 	done
 
 PicnickerEdnaSeenText:
-	text "みんなでゴミは"
-	line "持ち帰ろうな。"
+	text "ゴミはきちんと"
+	line "自分でもちかえら"
+	cont "なくちゃいけない"
+	cont "のよ！"
 	done
 
 PicnickerEdnaBeatenText:
-	text "あっ…負けた…"
+	text "ああ<……>まけ"
+	line "ちゃ<KOUGEKI><……>"
 	done
 
 PicnickerEdnaAfterBattleText:
-	text "節電も大事だけど"
-	line "自然を守るのも大事。"
+	text "電気も大切だけど"
+	line "自然も大切にしてね"
 	done
 
 HikerTimSeenText:
-	text "シロガネ山こえてー"
+	text "やーまーはしろーが"
+	line "ねー<……>"
 
-	para "シロガネ山って"
-	line "ジョウトだっけ？"
+	para "シロガネ<TM>山が"
+	line "ジョウトにある"
+	cont "でしょ？"
 	done
 
 HikerTimBeatenText:
-	text "歌に夢中で……"
+	text "うたにむちゅうで"
+	line "<POKEMON>おろそ"
+	cont "か<……>"
 	done
 
 HikerTimAfterBattleText:
-	text "勝負で大事なのは"
-	line "集中力だね。"
+	text "た高いはしゅ"
+	line "宇宙りょく！"
 	done
 
 HikerSidneySeenText:
-	text "秘密を教えてあげる。"
-	cont "でも先に勝負ね！"
+	text "ヒミツを教えてあ"
+	line "げよう！でもその"
+	cont "まえに<POKEMON>だ！"
 	done
 
 HikerSidneyBeatenText:
-	text "あらら しまった！"
-	line "負けちゃった……"
+	text "くそ！負けたか！"
 	done
 
 HikerSidneyAfterBattleText:
-	text "発電所はあの小川の"
-	line "むこうにあるわよ。"
+	text "ほそいかわをわた"
+	line "ると大きな発電所が"
+	cont "あるぜ"
 	done
 
 Route9SignText:
-	text "9番道路"
+	text "<KOKO_WA>9ばん"
+	line "道路ハナダ<……>"
+	cont "イワヤマトンネル"
 
 	para "ハナダーイワヤマ"
 	done

@@ -14,32 +14,36 @@ CeladonMansion2FBookshelf:
 
 CeladonMansion2FComputerText:
 	text "<PLAYER>は"
-	line "パソコンをつけた。"
+	line "<PC>のスイッチ"
+	cont "をいれた！"
 
-	para "……"
+	para "<……><……><……>"
 
-	para "だれかがメールを"
-	line "書きかけている。"
+	para "でんしメールをか"
+	line "いてるとちゅうみた"
+	cont "いだ！"
 
-	para "……カントーにも"
-	line "ぜひ来てほしい。"
+	para "<……><……><……>"
 
-	para "すっかり様子が"
-	line "変わっておどろくぞ。"
+	para "ひさしぶりに"
+	line "カントーへきてくだ"
+	cont "さい！"
 
-	para "ジョウトにはいない"
-	line "ポケモンにも"
-	cont "たくさん会えるよ。"
+	para "ずいぶんさまがわり"
+	line "下のでおどろくと"
+	cont "おもいますよ！"
 
-	para "プロデューサーへ"
+	para "ジョウトではすがた"
+	line "をみせない<POKEMON>"
+	cont "もたくさんいます"
 
-	para "……"
+	para "<……>"
+	line "プロデューサーへ"
 	done
 
 CeladonMansion2FMeetingRoomSignText:
-	text "ゲーム エフアール"
-	line "イーエーケー"
-	cont "会議室"
+	text "ゲームフりークほん"
+	line "かんおうせつしつ"
 	done
 
 CeladonMansion2F_MapEvents:

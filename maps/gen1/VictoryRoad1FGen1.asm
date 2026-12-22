@@ -68,35 +68,34 @@ VR1FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerVR1FG1ASeenText:
-	text "おれの 相手に"
-	line "ふさわしいか"
-	cont "ためしてやる！"
+	text "おれの相手にふさ"
+	line "わしいかためして"
+	cont "やる！"
 	done
 
 TrainerVR1FG1ABeatenText:
-	text "まけ"
-	line "たぞ！"
+	text "負けたぞ！"
 	done
 
 TrainerVR1FG1AAfterText:
-	text "だれにも まけたく"
-	line "ないんだよ！"
+	text "だれにも負けたくな"
+	line "いんだよ！"
 	done
 
 TrainerVR1FG1BSeenText:
 	text "つよそうだな！"
-	line "どれほどの ものか"
-	cont "みせてくれ！"
+	line "どれほどのものか"
+	cont "見せてくれ！"
 	done
 
 TrainerVR1FG1BBeatenText:
-	text "あと すこし"
-	line "だったのに……"
+	text "あとすこしだ<KOUGEKI>の"
+	line "に<……>"
 	done
 
 TrainerVR1FG1BAfterText:
-	text "まいったよ、"
-	line "きみは 強いな！"
+	text "まい<KOUGEKI>よきみは"
+	line "強いな！"
 	done
 VictoryRoad1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -213,154 +213,169 @@ PowerPlantOfficer1ReturnToPostMovement:
 	step_end
 
 PowerPlantOfficer1AThiefBrokeInText:
-	text "発電所にどろぼう"
+	text "発電所にドロボーが"
+	line "入るなんてぜんだい"
+	cont "みもんだよ<……>"
 
-	para "……よのなかもわる"
+	para "<……>よのなかもわる"
 	line "く"
-	cont "なったものだ。"
+	cont "な<KOUGEKI>ものだ。"
 	done
 
 PowerPlantOfficer1CeruleanShadyCharacterText:
-	text "ハナダシティから"
-	line "れんらくがはいった。"
+	text "ハナダシティか"
+	line "られんらくがあり"
+	cont "ました！"
 
-	para "あやしいやつがこの"
-	line "へん"
-	cont "をうろついてるらし"
-	cont "い。"
+	para "あやしいおとこが"
+	line "まちなかをウロウロ"
+	cont "し<WATASHI>とのこと"
+	cont "です！"
 	done
 
 PowerPlantOfficer1CouldIAskForYourCooperationText:
-	text "ちょうさに今日りょ"
-	line "く"
-	cont "してくれないか？"
+	text "よか<KOUGEKI>らきみも"
+	line "協力してくれな"
+	cont "いか？"
 	done
 
 PowerPlantOfficer1HaveToBeefUpSecurityText:
-	text "ここのけいびを"
-	line "もっとかためなきゃ"
-	cont "な。"
+	text "これからはけいびを"
+	line "きょうかしないと！"
 	done
 
 PowerPlantGymGuide1SomeoneStoleAPartText:
-	text "はつ電気の大事な"
-	line "ぶひんがぬすまれた。"
+	text "発電機のぶひんが"
+	line "なにものかにぬすま"
+	cont "れた！"
 
-	para "あれがないと新しい"
-	line "はつ電気がうごかな"
-	cont "い"
+	para "ぶひんがないとしん"
+	line "がたの発電機をうご"
+	cont "かせないんだよ！"
 	done
 
 PowerPlantGymGuide1GeneratorUpAndRunningText:
-	text "はつ電気はちょうし"
-	line "バッチリ！"
-	cont "じゅうぶんだ"
+	text "毎日たくさんの"
+	line "電気をつくれるよう"
+	cont "にな<KOUGEKI>よ！"
 	done
 
 PowerPlantGymGuide2PowerPlantUpAndRunningText:
-	text "ここは昔"
-	line "すてられていたんだ。"
+	text "<KOKO_WA>かつてむじん"
+	line "の発電所だ<KOUGEKI>んだ"
 
-	para "リニアをうごかすた"
-	line "め"
-	cont "もういちどつ変える"
-	cont "よう"
-	cont "にしたのさ。"
+	para "でもり"
+	line "ニアモーターカーの"
+	cont "でんりょくを作る"
+	cont "ためにさいけんされ"
+	cont "たのさ"
 	done
 
 PowerPlantGymGuide2GeneratorIsRunningAgainText:
-	text "またうごきだしたぞ！"
+	text "ぶじに発電機がうご"
+	line "くようにな<KOUGEKI>よ！"
 	done
 
 PowerPlantOfficer2ManagerHasBeenSadAndFuriousText:
-	text "しょちょうはこのお"
-	line "くに"
-	cont "いるよ。"
+	text "このさきははつで"
+	line "んしつしょちょうが"
+	cont "いるけどきかいを"
+	cont "こわされておこ<KOUGEKI>"
+	cont "りかなしんだり<……>"
 
 	para "はつ電気をこわされ"
 	line "て"
 	cont "しょちょうは悲しい"
 	cont "し"
-	cont "おこっているんだ…"
+	cont "おこっ<WATASHI>んだ…"
 	cont "…"
 	done
 
 PowerPlantOfficer2ManagerHasBeenCheerfulText:
-	text "はつ電気がなおって"
-	line "しょちょうもごきげ"
-	cont "んさ"
+	text "きかいがなお<TM>"
+	line "しょちょうも"
+	cont "ゴキゲンだ！"
 	done
 
 PowerPlantGymGuide4MagnetTrainConsumesElectricityText:
-	text "リニアにはものすご"
-	line "い"
-	cont "電気がいるんだ。"
+	text "りニアはたくさん"
+	line "電気をつかうのりも"
+	cont "のだからね"
 
-	para "はつ電気がとまって"
-	line "いるとうごけないん"
-	cont "だ"
+	para "しんがた発電機が"
+	line "うごかないとりニア"
+	cont "はとま<KOUGEKI>ままだよ"
 	done
 
 PowerPlantGymGuide4WeCanGetMagnetTrainRunningText:
-	text "やった！リニアが"
-	line "またうごくようにな"
-	cont "った"
+	text "これでやっとりニア"
+	line "をうごかすことがで"
+	cont "きる！"
 	done
 
 PowerPlantManagerWhoWouldRuinMyGeneratorText:
-	text "しょちょう:ぷんす"
-	line "か！"
+	text "しょちょう「ゆゆゆ"
+	line "るせーん！"
 
-	para "大事なはつ電気を"
-	line "こわしたのはどいつ"
-	cont "だ！"
+	para "私が長い時間かけた"
+	line "発電機をこわすな"
+	cont "んて！"
 
-	para "つかまえたらおれの"
-	line "でんじほうをくらわ"
-	cont "せて"
-	cont "やるからな！"
+	para "とっつかまえた"
+	line "らひっさつので"
+	cont "んじほうでおしおき"
+	cont "だー！！"
 	done
 
 PowerPlantManagerIWontForgiveCulpritText:
-	text "しょちょう:ゆるさ"
-	line "ん！"
+	text "しょちょう「私はゆ"
+	line "るさんぞ！はんにん"
+	cont "がないてあやま<TM>"
+	cont "もな！ぐふっぐふっ"
+	cont "ぐふふっ<……>！"
 
 	para "なきながらあやまっ"
 	line "ても"
-	cont "なぐってやるぞ！"
+	cont "なぐ<TM>やるぞ！"
 
 	para "ガハハハハッ！"
 	done
 
 PowerPlantManagerThatsThePartText:
-	text "しょちょう:おっ！"
-	line "そう"
+	text "しょちょう「おおお"
+	line "おおっ！！"
 
-	para "それがぬすまれた"
-	line "はつ電気のぶひんだ！"
-	cont "みつけてくれたのか！"
+	para "それは私のかわいい"
+	line "発電機のぶひんじゃ"
+	cont "ないか！キミが見つ"
+	cont "けてくれたのか！"
 	done
 
 PowerPlantManagerTakeThisTMText:
-	text "わはは！ありがとう！"
+	text "キミ！！ありが"
+	line "とう！かんしゃの"
+	cont "しるしにこのわざ"
+	cont "マシンをあげよう！"
 
-	para "おれいにこの"
-	line "わざマシンをやろう！"
+	para "おれいにこのわざ"
+	line "マシンをやろう！"
 	done
 
 PowerPlantManagerTM07IsZapCannonText:
-	text "しょちょう:わざマ"
-	line "シン"
-	cont "07はでんじほうだ。"
+	text "しょちょう「わざ"
+	line "マシン07は私のひっ"
+	cont "さつでんじほう！"
+	cont "協力なわざだよ！"
 
-	para "あたりにくいけど"
-	line "いりょくはバツグン"
-	cont "だ！"
+	para "ちょっとあたりに"
+	line "くいけど<……>いりょ"
+	cont "くは大きいのだ！"
 	done
 
 PowerPlantManagerMyBelovedGeneratorText:
-	text "しょちょう:わしの"
-	line "はつ電気よ！"
+	text "しょちょう「私の"
+	line "発電機！どんどん"
+	cont "電気を作るのだ！"
 
 	para "これからもがんばれ"
 	line "よ！"

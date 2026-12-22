@@ -2,7 +2,7 @@
 	dw 3, 40 ; height (dm), weight (hg)
 
 	db   "べつのメタモンに"
-	next "であってしまうと"
+	next "であ<TM>しまうと"
 	next "そっくりそのまま"
 
 	page "へんしんしようと"

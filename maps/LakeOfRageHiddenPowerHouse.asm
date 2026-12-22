@@ -31,39 +31,34 @@ HiddenPowerHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 HiddenPowerGuyText1:
-	text "…よく こんな"
-	line "とおくまで"
-	cont "きたな…"
+	text "…よくこんな遠くま"
+	line "できたな…"
 
-	para "ここで めいそうし"
-	line "あらたな 力が"
-	cont "めざめた のじゃ。"
+	para "ここでめいそうしあ"
+	line "らたな力がめざめた"
+	cont "のじゃ。"
 
-	para "きみの ポケモンに"
-	line "も"
-	cont "わけて やろう。"
-	cont "うけとれ、"
-	cont "わかものよ。"
+	para "きみの<POKEMON>にも"
+	line "わけてやろう。うけ"
+	cont "とれわかものよ。"
 	done
 
 HiddenPowerGuyText2:
-	text "みたか？ それが"
-	line "めざめるパワー"
-	cont "じゃ！"
+	text "みたか？それがめざ"
+	line "めるパワーじゃ！"
 
-	para "ポケモンの ひめた"
-	line "力を ひきだして"
-	cont "こうげき するぞ。"
+	para "<POKEMON>のひめたち"
+	line "からをひきだしてこ"
+	cont "うげきするぞ。"
 
-	para "タイプや"
-	line "いりょくは"
-	cont "ポケモンごとに"
-	cont "変わるのじゃ。"
+	para "タイプやいりょくは"
+	line "<POKEMON>ごとにか"
+	cont "わるのじゃ。"
 	done
 
 HiddenPowerGuyText3:
-	text "めいそう"
-	line "ちゅうじゃ…"
+	text "めいそうちゅう"
+	line "じゃ…"
 	done
 
 LakeOfRageHiddenPowerHouse_MapEvents:

@@ -33,42 +33,50 @@ Route10Sign:
 	jumptext Route10SignText
 
 HikerJimSeenText:
-	text "ハッハッハ！"
+	text "はーっはっはっはっ"
+	line "はっ！"
 	done
 
 HikerJimBeatenText:
-	text "ハッ…ハクション！"
+	text "はーっはっはっ"
+	line "はっ！ひーっひっ"
+	cont "ひっひっ！わらい"
+	cont "キノコを食べてし"
+	cont "ま<KOUGEKI>！"
 	done
 
 HikerJimAfterBattleText:
-	text "花粉しょうでくしゃ"
-	line "みが"
-	cont "止まらないんだ！"
-	cont "ハッ…ハクション！"
+	text "ひーっひっひっひっ"
+	line "ひっ！<……>はひぃは"
+	cont "ひぃい<……>"
 	done
 
 PokefanmRobertSeenText:
-	text "きみもポケモン"
-	line "好きだろ？"
+	text "おたく<POKEMON>"
+	line "すきでしょ？わしも"
+	cont "だいすきなんだ！"
 
 	para "ぼくもさ！"
 	done
 
 PokefanmRobertBeatenText:
-	text "ぼくの負けみたいだ。"
+	text "これはいわゆるわし"
+	line "のまけみたいなー！"
 	done
 
 PokefanmRobertAfterBattleText:
-	text "ぼくのポケモンに"
-	line "なんてことするんだ"
-	cont "…"
+	text "大事な<POKEMON>ちゃ"
+	line "んを<……>きみのこと"
+	cont "わすれないよ<……>"
 
 	para "絶対に忘れない"
 	line "からな…"
 	done
 
 Route10SignText:
-	text "10ばん道路"
+	text "<KOKO_WA>10ばん道路"
+	line "ハナダシティ<……>"
+	cont "シオンタウン"
 
 	para "ハナダシティ ー"
 	line "シオンタウン"

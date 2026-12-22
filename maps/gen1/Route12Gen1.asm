@@ -83,42 +83,39 @@ Route12G1SnorlaxScript:
 
 
 TrainerRoute12G1ASeenText:
-	text "やった！"
-	line "かかったぞ！"
+	text "や<KOUGEKI>！か"
+	line "か<KOUGEKI>ぞ！"
 	done
 
 TrainerRoute12G1ABeatenText:
-	text "ちっ！"
-	line "こざかなか！"
+	text "ちっ！こざかなか！"
 	done
 
 TrainerRoute12G1AAfterText:
-	text "まってくれ！"
-	line "つりいとが"
-	cont "ひっかかった！"
+	text "ま<TM>くれ！つりい"
+	line "とがひっかか<KOUGEKI>！"
 	done
 
 TrainerRoute12G1BSeenText:
 	text "がまんだぞ！"
-	line "つりは まつことが"
-	cont "大事なんだ！"
+	line "つりはまつことが"
+	cont "だいじなんだ！"
 	done
 
 TrainerRoute12G1BBeatenText:
-	text "にがし"
-	line "ちまった！"
+	text "にがしちま<KOUGEKI>！"
 	done
 
 TrainerRoute12G1BAfterText:
-	text "いい つりざおがあ"
-	line "ればもっと"
-	cont "いいポケモンがつれ"
-	cont "るのになあ！"
+	text "いいつりざおが"
+	line "あればもっといい"
+	cont "<POKEMON>がつれるの"
+	cont "になあ！"
 	done
 
 TrainerRoute12G1CSeenText:
-	text "つきのいしは"
-	line "見つけたかい？"
+	text "つきのいしは見つけ"
+	line "たかい？"
 	done
 
 TrainerRoute12G1CBeatenText:
@@ -127,40 +124,39 @@ TrainerRoute12G1CBeatenText:
 
 TrainerRoute12G1CAfterText:
 	text "つきのいしで"
-	line "ポケモンを 進化"
-	cont "させられたのに！"
+	line "<POKEMON>を進化させ"
+	cont "られたのに！"
 	done
 
 TrainerRoute12G1DSeenText:
-	text "電気は オレの"
-	line "とくいぶんやだ！"
+	text "電気はオレのと"
+	line "くいぶんやだ！"
 	done
 
 TrainerRoute12G1DBeatenText:
-	text "ていでん した！"
+	text "ていでん下！"
 	done
 
 TrainerRoute12G1DAfterText:
-	text "水は電気をとおす！"
-	line "うみの"
-	cont "ポケモンには電気わ"
-	cont "ざを つかえ！"
+	text "水はでんきをと"
+	line "おす！海の<POKEMON>"
+	cont "にはでんきわざを"
+	cont "つかえ！"
 	done
 
 TrainerRoute12G1ESeenText:
-	text "つりびと"
-	line "対ポケモン少年！"
+	text "つりびとたい"
+	line "<POKEMON>少年！"
 	done
 
 TrainerRoute12G1EBeatenText:
-	text "つよ"
-	line "すぎる！"
+	text "つよすぎる！"
 	done
 
 TrainerRoute12G1EAfterText:
-	text "ポケモンは"
-	line "まけたけどつりなら"
-	cont "まけないぞ！"
+	text "<POKEMON>は負けた"
+	line "けどつりならまけな"
+	cont "いぞ！"
 	done
 
 TrainerRoute12G1FSeenText:
@@ -169,72 +165,71 @@ TrainerRoute12G1FSeenText:
 	done
 
 TrainerRoute12G1FBeatenText:
-	text "なかなか"
-	line "たいへんだな……"
+	text "なかなか大変だ"
+	line "な<……>"
 	done
 
 TrainerRoute12G1FAfterText:
-	text "いいさ、かちまけは"
-	line "もうきにして"
-	cont "ないんだ。"
+	text "いいさかちまけは"
+	line "もうきにしてない"
+	cont "んだ。"
 	done
 
 TrainerRoute12G1GSeenText:
-	text "なにが つれるかは"
+	text "なにがつれるかは"
 	line "わからないんだぞ！"
 	done
 
 TrainerRoute12G1GBeatenText:
-	text "にげら"
-	line "れた！"
+	text "にげられた！"
 	done
 
 TrainerRoute12G1GAfterText:
-	text "コイキングばかり"
-	line "つれるんだけど"
+	text "コイキングばか"
+	line "りつれるんだけど"
 	cont "弱いんだよな！"
 	done
 
 Route12G1SignText:
-	text "12ばん道路"
-	line "きた シオンタウン"
+	text "12<ROUTE>きた"
+	line "シオンタウン"
 	done
 
 Route12G1SportFishingSignText:
-	text "スポーツフィッシン"
-	line "グ"
+	text "スポーツフィッ"
+	line "シング"
 	done
 
 Route12G1SnorlaxText:
-	text "ねている"
-	line "ポケモンがみちを"
-	cont "ふさいでいる！"
+	text "ね<WATASHI><POKEMON>が"
+	line "みちをふさいで"
+	cont "いる！"
 	done
 
 Route12G1FluteAskText:
-	text "ポケモンのふえをふ"
-	line "く？"
+	text "<POKEMON>のふえを"
+	line "ふく？"
 	done
 
 Route12G1FlutePlayText:
-	text "<PLAYER>はポケモン"
-	line "の笛をふいた！"
+	text "<PLAYER>は"
+	line "<POKEMON>のふえを"
+	cont "ふいた！"
 	done
 
 Route12G1WokeUpText:
-	text "カビゴンが目を覚ま"
-	line "した"
-	para "ねおきが"
-	line "わるくておそいか"
-	cont "かって きた！"
+	text "カビゴンがめを"
+	line "さました"
+	para "ねおきが悪くておそ"
+	line "いかか<TM>きた！"
 	done
 
 Route12G1CalmedText:
-	text "カビゴンは"
-	line "大人しくなった！"
+	text "カビゴンは大人しく"
+	line "な<KOUGEKI>！"
 	para "おおあくびを"
-	line "して山へかえって"
-	cont "いった！"
+	line "してやまへかえ<TM>"
+	cont "い<KOUGEKI>！"
 	done
 Route12Gen1_MapEvents:
 	db 0, 0 ; filler

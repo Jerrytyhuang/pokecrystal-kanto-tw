@@ -6,5 +6,5 @@
 	next "1ひきごとにちがう"
 
 	page "。それは生まれたと"
-	next "きから決まっている"
-	next "といわれている。@"
+	next "きから決まっ<WATASHI>"
+	next "といわれ<WATASHI>。@"

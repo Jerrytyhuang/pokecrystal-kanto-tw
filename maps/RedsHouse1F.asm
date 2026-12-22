@@ -34,29 +34,29 @@ RedsHouse1FBookshelf:
 	jumpstd PictureBookshelfScript
 
 RedsMomBeforeText:
-	text "ママ:そうそう。"
-	line "テレビでも言ってた"
-	cont "けど"
+	text "ママ：そうそう。"
+	line "テレビでもい<TM>"
+	cont "たけど"
 	para "男の子はいつか"
-	line "旅に出るのよ。"
+	line "たびにでるのよ。"
 
-	para "となりのオーキド博"
-	line "士が"
-	cont "探していたわよ。"
+	para "となりのオーキド"
+	line "博士が探していた"
+	cont "わよ。"
 	done
 
 RedsMomAfterText:
-	text "ママ:<PLAYER>、"
-	line "がんばるのよ。"
+	text "ママ：<PLAYER>が"
+	line "んばるのよ。"
 
 	para "ピカチュウも"
 	line "元気いっぱいね！"
 	done
 
 RedsHouse1FTVText:
-	text "ジョウトでは見れな"
-	line "い"
-	cont "番組があるけど…"
+	text "ジョウトではみたこ"
+	line "とないばんぐみをほ"
+	cont "うそうしてる<……>！"
 
 	para "出かける方が先ね！"
 	done

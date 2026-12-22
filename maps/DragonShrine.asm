@@ -392,20 +392,27 @@ DragonShrineClairWalkOutMovement:
 	step_end
 
 DragonShrineElderGreetingText:
-	text "うむ…よくここへ"
-	line "まいったな。"
+	text "ふむ…よくきたのう"
 
-	para "理由はいわずとも"
-	line "わかっておる。"
+	para "なーに心配するで"
+	line "ないなにもいわなく"
+	cont "てもわか<TM>おる！"
+	cont "イブキのやつにいわ"
+	cont "れてこのほこらまで"
+	cont "きたのじゃろう？"
 
-	para "イブキにたのまれて"
-	line "きたのであろう？"
+	para "あのむすめにも"
+	line "こま<KOUGEKI>ものじゃ…"
 
-	para "あのこもこまった"
-	line "むすめじゃ…"
+	para "まぁ…おぬしに"
+	line "は申し訳ないが"
+	cont "すこしばかりためさ"
+	cont "せてもらうぞなーに"
+	cont "わしのしつもんに"
+	cont "すこしこたえても"
+	cont "らうだけじゃよ"
 
-	para "すまぬがテストを"
-	line "させてもらうぞ。"
+	para "ではいくぞ…"
 
 	para "いくつか質問に"
 	line "答えるだけでよい。"
@@ -414,85 +421,108 @@ DragonShrineElderGreetingText:
 	done
 
 DragonShrineQuestion1Text:
-	text "おまえにとって"
-	line "ポケモンとはなんだ？"
+	text "おぬしにと<TM>"
+	line "<POKEMON>とはどの"
+	cont "ようなそんざいなの"
+	cont "かな？"
 	done
 
 DragonShrineQuestion2Text:
-	text "勝負にかつのに"
-	line "たすけになるものは？"
+	text "<POKEMON>勝負で勝つ"
+	line "ために必要なことと"
+	cont "はなにかな？"
 	done
 
 DragonShrineQuestion3Text:
-	text "どんなトレーナーと"
-	line "たたかいたいか？"
+	text "どんな"
+	line "<POKEMON><TRAINER>"
+	cont "と戦<TM>みたいと"
+	cont "思う？"
 	done
 
 DragonShrineQuestion4Text:
-	text "ポケモンそだてで"
-	line "一番大切なことは？"
+	text "<POKEMON>を育てるの"
+	line "に一番大事なことは"
+	cont "なんじゃ？"
 	done
 
 DragonShrineQuestion5Text:
-	text "強いポケモン"
-	line "弱いポケモン。"
+	text "強い<POKEMON>と弱い"
+	line "<POKEMON>どっちの"
+	cont "ほうがだいじなのか"
+	cont "のう？"
 
 	para "どちらが大事じゃ？"
 	done
 
 DragonShrinePassedTestText:
-	text "うむ…わかったぞ…"
+	text "ふむなるほど…"
 
-	para "おまえはポケモンを"
-	line "大切にしておる。"
+	para "おぬしは<POKEMON>を"
+	line "とてもだいじに"
+	cont "思っ<WATASHI>よう"
+	cont "じゃな…"
 
-	para "みごとじゃ。"
+	para "かんしんかんしん"
+	line "その心が大切なの"
+	cont "じゃ！"
 
-	para "そのしんねんこそ"
-	line "一番大事なのだ！"
+	para "<PLAYER>よいまの"
+	line "気持ちを忘れるで"
+	cont "ないぞその気持ちを"
+	cont "わすれなければ"
+	cont "<POKEMON>りーグに"
+	cont "い<TM>も十分つうよ"
+	cont "うするじゃろう！"
 
 	para "<PLAYER>よ、"
 	line "それを忘れるな。"
 
-	para "ポケモンリーグでも"
+	para "<POKEMON>リーグでも"
 	line "かならず力になる。"
 	done
 
 DragonShrineMustIInformLanceText:
-	text "イブキ！"
+	text "こりゃイブキ！"
 
-	para "このこはうでも心も"
-	line "りっぱなものじゃ！"
+	para "このものわざも心も"
+	line "みごとなものじゃか"
+	cont "んねんしてさっさと"
+	cont "ライジングバッジを"
+	cont "わたさんか！"
 
-	para "まけをみとめて"
-	line "ライジングバッジわ"
-	cont "たせ！"
+	para "さもないと…"
+	line "このことをワタルに"
+	cont "いいつけるぞ！"
 
 	para "…それともワタルに"
-	line "いってお効果の？"
+	line "い<TM>お効果の？"
 	done
 
 DragonShrineElderScoldsClairText:
-	text "イブキ…"
+	text "イブキよ…"
 
-	para "自分にたりなくて"
-	line "このこにあるものを"
-	cont "よくかんがえよ。"
+	para "おまえになくてこの"
+	line "ものにあるもの…"
+	cont "よく考えることじゃ"
 	done
 
 DragonShrineComeAgainText:
-	text "またきたければ"
-	line "いつでもくるがよい。"
+	text "きがむいたらまたく"
+	line "るがよい"
 	done
 
 DragonShrineTakeThisDratiniText:
-	text "うむ…よくここへ"
-	line "まいったな。"
+	text "ふむ…よくきたのう"
 
-	para "ちょうどよかった。"
+	para "ちょうどよか<KOUGEKI>お"
+	line "ぬしにわたすものが"
+	cont "あるのじゃ！"
 
-	para "おまえにあたえたい"
-	line "ものがあるのだ。"
+	para "わしにみとめられ"
+	line "たあかしとしてこの"
+	cont "ミニりュウつれてゆ"
+	cont "くがよい！"
 
 	para "このミニリュウを"
 	line "みとめたあかしとし"
@@ -501,88 +531,95 @@ DragonShrineTakeThisDratiniText:
 	done
 
 DragonShrinePlayerReceivedDratiniText:
-	text "<PLAYER>は"
-	line "ミニリュウをもらっ"
-	cont "た！"
+	text "<PLAYER>はちょう"
+	line "ろうからミニりュウ"
+	cont "をもら<KOUGEKI>！"
 	done
 
 DragonShrinePartyFullText:
-	text "む？てもちが"
-	line "いっぱいのようじゃ"
-	cont "な。"
+	text "なんじゃ？<POKEMON>"
+	line "がいっぱいのよう"
+	cont "じゃぞ"
 	done
 
 DragonShrineSymbolicDragonText:
-	text "ドラゴンポケモンは"
-	line "わがいちぞくのほこ"
-	cont "り。"
+	text "ドラゴン<POKEMON>は"
+	line "われらいちぞくの"
+	cont "しょうちょう！"
 
-	para "おまえならまかせら"
-	line "れる"
-	cont "とわかったぞ。"
+	para "おぬしにならまか"
+	line "せられる"
 	done
 
 DragonShrineClairsGrandfatherText:
-	text "イブキもおまえから"
-	line "いいことを学んだよ"
-	cont "う。"
+	text "おぬしとのであいで"
+	line "イブキはなにかを"
+	cont "かんじと<KOUGEKI>よう"
+	cont "じゃ…"
 
-	para "そふとして"
-	line "れいをいうぞ。"
+	para "そふとしてかんしゃ"
+	line "するぞ"
 	done
 
 DragonShrineRivalIsInTrainingText:
-	text "おまえとおなじ年ご"
-	line "ろの"
-	cont "しょうねんもきてい"
-	cont "る。"
+	text "今おぬしとおなじと"
+	line "しごろの少年が"
+	cont "修行にきておる"
 
-	para "昔のイブキに"
-	line "そっくりで"
-	cont "少し心配じゃ…"
+	para "昔のイブキにに"
+	line "ていてちょっと"
+	cont "心配じゃのう…"
 	done
 
 DragonShrineWrongAnswerText1:
-	text "ん？よくきこえん"
-	line "かったな…"
+	text "はぁ？よくきこえな"
+	line "か<KOUGEKI>のう<……>"
 	done
 
 DragonShrineWrongAnswerText2:
-	text "いまなんといった？"
+	text "なんとい<KOUGEKI>ん"
+	line "じゃ？"
 	done
 
 DragonShrineRightAnswerText:
-	text "おお、なるほど…"
+	text "ふむなるほど…"
 	done
 
 DragonShrineElder2Text:
-	text "ちょうろうさまに"
-	line "ここまで認められた"
-	cont "のは"
-	cont "ひさしぶりじゃ。"
+	text "ちょうろうさまにみ"
+	line "とめられたものをみ"
+	cont "るのはワタルさまい"
+	cont "らいひさしぶりじゃ"
 
 	para "ワタルさまいらい"
 	line "だろうな。"
 	done
 
 DragonShrineElder3Text:
-	text "わかいワタルさまを"
-	line "しっておるか？"
+	text "ワタルさまを知<TM>"
+	line "いるのか？"
 
-	para "ちょうろうの若いこ"
-	line "ろに"
-	cont "そっくりなのだ。"
+	para "ワタルさまはわか"
+	line "いころのちょうろう"
+	cont "さまにそっくりじゃ"
+	cont "ちはあらそえないも"
+	cont "のじゃのう…"
 
 	para "ちはあらそえぬな。"
 	done
 
 DragonShrineClairYouPassedText:
-	text "どうだった？"
+	text "結果はどうかしら？"
 
-	para "聞くまでも"
-	line "なかったわね。"
+	para "きくまでもないと思"
+	line "うけど…あなたでは"
+	cont "むりだ<KOUGEKI>でしょう"
+	cont "？<……><……><……><……>"
+	cont "<……><……><……>え！ご"
+	cont "うかく？"
 
-	para "だめだったんでしょ？"
+	para "だめだ<KOUGEKI>ん"
+	line "でしょ？"
 
 	para "<……><……><……><……>"
 	line "<……><……>"
@@ -591,24 +628,30 @@ DragonShrineClairYouPassedText:
 	done
 
 DragonShrineClairThatCantBeText:
-	text "うそよ！"
+	text "そんな！"
 	done
 
 DragonShrineClairYoureLyingText:
-	text "うそをつかないで！"
+	text "うそでしょ！わっ"
+	line "私だ<TM>まだみと"
+	cont "めてもら<TM>ない"
+	cont "のに！"
 
-	para "あたしだってまだ"
+	para "あたしだ<TM>まだ"
 	line "みとめられてないの"
 	cont "に！"
 	done
 
 DragonShrineIUnderstandText:
-	text "わ、わかったわよ…"
+	text "わっわかり"
+	line "ましたわ…"
 	done
 
 DragonShrineHereRisingBadgeText:
-	text "ほら、これが"
-	line "ライジングバッジ…"
+	text "さあこれが"
+	line "ライジングバッジ"
+	cont "よ…さっさとうけと"
+	cont "りなさい！"
 
 	para "はやくうけとりなさ"
 	line "い！"
@@ -616,26 +659,30 @@ DragonShrineHereRisingBadgeText:
 
 DragonShrinePlayerReceivedRisingBadgeText:
 	text "<PLAYER>は"
-	line "ライジングバッジか"
-	cont "くとく！"
+	line "イブキから"
+	cont "ライジングバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 DragonShrineRisingBadgeExplanationText:
-	text "ライジングバッジあ"
-	line "れば"
-	cont "ポケモンがたきのぼ"
-	cont "りを"
-	cont "つ変えるようになる"
-	cont "わ。"
+	text "ライジングバッジを"
+	line "持<TM>いればど"
+	cont "んなたきでもの"
+	cont "ぼることができる…"
+	cont "そしてすべての"
+	cont "<POKEMON>があなたを"
+	cont "<TRAINER>としてみ"
+	cont "とめどんなめいれい"
+	cont "にも下がうわ…"
 
 	para "それにすべての"
-	line "ポケモンがあなたの"
+	line "<POKEMON>があなたの"
 	cont "いうことを聞くわ。"
 	done
 
 DragonShrineSpeechlessText:
-	text "<……><……><……><……>"
-	line "<……><……>"
+	text "<……><……><……><……>…"
+	line "<……>…"
 	done
 
 DragonShrine_MapEvents:

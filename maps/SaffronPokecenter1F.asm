@@ -41,60 +41,55 @@ SaffronPokecenter1FYoungsterScript:
 
 SaffronPokecenter1FTeacherText:
 	text "ジョウトのセンター"
-	line "は"
-	cont "どんな感じなのかし"
-	cont "ら"
+	line "はどんなかんじなの"
+	cont "かしら"
 
-	para "……なるほど、ここ"
-	line "とあまり変わらない"
-	cont "の"
+	para "<……>なるほどここと"
+	line "あまりかわらないの"
 
 	para "それなら安心して"
-	line "ジョウトへ旅立てる"
-	cont "わ"
+	line "ジョウトへたびだ"
+	cont "てるわ"
 	done
 
 SaffronPokecenter1FTeacherMobileText:
 	text "ジョウトのセンター"
-	line "は"
-	cont "どんな感じなのかし"
-	cont "ら"
+	line "はどんなかんじなの"
+	cont "かしら"
 
-	para "……へえ、"
-	line "遠くの人と"
-	cont "通信できるんだ！"
+	para "<……>へえ遠くのひと"
+	line "と通信できるんだ！"
 
 	para "ジョウトの友達に"
-	line "マリルをたのもうか"
-	cont "な！"
+	line "マリルをたのも"
+	cont "うかな！"
 	done
 
 SaffronPokecenter1FFisherText:
-	text "さっきイワヤマを通"
-	line "っ"
-	cont "たら発電所の方で"
-	cont "何かさわぎがあった"
-	cont "よ。"
+	text "さっきイワヤマをと"
+	line "お<KOUGEKI>ら発電所のほ"
+	cont "うでなんかさわぎが"
+	cont "あ<KOUGEKI>よ。"
 	done
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
-	text "どうくつはくずれや"
-	line "すいのさ"
+	text "どうくつはくずれ"
+	line "安いのさ"
 
-	para "ここ数年でハナダの"
-	line "どうくつみたいに消"
-	cont "えた"
-	cont "場所もあるからな。"
+	para "ここすうねんで"
+	line "ハナダのどうくつみ"
+	cont "たいにきえた場所も"
+	cont "あるからな。"
 
-	para "プロの登山家には"
-	line "常識だぜ。"
+	para "プロのとうやまかに"
+	line "はじょうしきだぜ。"
 	done
 
 SaffronPokecenter1FYoungsterText:
-	text "シルフ本社とリニア"
-	line "駅"
-	cont "はヤマブキの"
-	cont "見どころだぞ。"
+	text "シルフほんしゃと"
+	line "リニアえきは"
+	cont "ヤマブキのみどころ"
+	cont "だぞ。"
 	done
 
 SaffronPokecenter1F_MapEvents:

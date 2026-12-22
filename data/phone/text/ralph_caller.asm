@@ -3,15 +3,14 @@ RalphNeglectingKidsText:
 	text_ram wStringBuffer4
 	text_start
 	line "といるほうが自分の"
-	cont "むすこより長いな。"
+	line "むすこより長いな。"
 
 	para "なんだかちょっぴり"
 	line "さびしいもんじゃ。"
 	done
 
 RalphDefeatedMonText:
-	text "さっき野生のを"
-	line "@"
+	text "さっき野生のを@"
 	text_ram wStringBuffer4
 	text "。"
 
@@ -20,33 +19,31 @@ RalphDefeatedMonText:
 	cont "わらわれたよ。"
 
 	para "だんだんナマイキに"
-	line "なってきたなあ……"
+	line "な<TM>きたなあ<……>"
 	done
 
 RalphLostAMonText:
-	text "昨日むすこの前で"
-	line "野生のを"
-	cont "@"
+	text "きのうむすこの"
+	line "まえで野生のを@"
 	text_ram wStringBuffer4
-	text "のがした"
-	cont "んじゃ。"
+	text "のがしたんじゃ。"
 
 	para "おちこんでいたら"
 	line "ボールをいくつか"
 	cont "わけてくれてな。"
 
-	para "ハハ、一日じゅう"
-	line "うれしかったよ！"
+	para "ハハいちにちじゅう"
+	line "うれしか<KOUGEKI>よ！"
 	done
 
 RalphBattleRematchText:
-	text "ひと勝負して見るか"
-	line "な？"
+	text "ひと勝負してみる"
+	line "かな？"
 
-	para "よし、きまりじゃ！"
+	para "よしきまりじゃ！！"
 
-	para "若いのに話がわかる"
-	line "ねえ。"
+	para "わかいのにはなしが"
+	line "わかるねえ。"
 
 	para "場所は@"
 	text_ram wStringBuffer5
@@ -54,58 +51,56 @@ RalphBattleRematchText:
 	done
 
 RalphHangUpText:
-	text "たまにはママにも"
-	line "電話してやれよ！"
+	text "たまにはママにもで"
+	line "んわしてやれよ！"
 	done
 
 RalphItemText:
-	text "聞いてくれ、イタタ！"
+	text "聞いてくれイタタ！"
 
-	para "すまん！いま"
-	line "@"
+	para "すまん！いま@"
 	text_ram wStringBuffer5
 	text "ここ"
 
 	para "の@"
 	text_ram wStringBuffer4
-	text "が"
-	line "よくつれておる！"
+	text "がよくつれておる！"
 
-	para "痛ッ！さされた！"
+	para "つうッ！さされた！"
 	line "もう大変じゃ！"
 
-	para "いやあ、元気いい"
-	line "もんじゃのう！"
+	para "いやあ元気いいも"
+	line "んじゃのう！"
 
-	para "<PLAY_G>、これは"
-	line "めったにないぞ。"
-	cont "さおを持っておいで"
+	para "<PLAY_G>これは"
+	line "め<KOUGEKI>にないぞ。"
+	cont "さおを持<TM>おいで"
 	done
 
 RalphNoItemText:
-	text "そうじゃな。めずら"
-	line "しいのをさがし中か。"
+	text "そうじゃな。"
+	line "めずらしいのをさが"
+	cont "しちゅうか。"
 
 	para "でも最近つれるのは"
 	line "コイキングばかり…"
 	done
 
 RalphReminderText:
-	text "いまどこにおる？"
-	line "@"
+	text "いまどこにおる？@"
 	text_ram wStringBuffer5
 	text_start
-	cont "で待っておるぞ。"
+	cont "でま<TM>おるぞ。"
 
-	para "年よりをあまり"
-	line "待たせるでないぞ！"
+	para "としよりをあまりま"
+	line "たせるでないぞ！"
 	done
 
 RalphHurryText:
-	text "おーい、どうした？"
+	text "おーいどうした？"
 
 	para "ハリーセンつりに？"
 
-	para "32ばん道路だ。"
-	line "はやくおいで！"
+	para "32<ROUTE>だ。はや"
+	line "くおいで！"
 	done

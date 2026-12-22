@@ -1,71 +1,68 @@
 GavenAnswerPhoneText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	line "おはよう！"
 	done
 
 GavenAnswerPhoneDayText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	done
 
 GavenAnswerPhoneNiteText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	line "こんばんは！"
 	done
 
 GavenGreetText:
-	text "<PLAY_G>、おはよう"
+	text "<PLAY_G>おはよう"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気にしてるかい？"
+	text "。元気にしてる"
+	line "かい？"
 	done
 
 GavenGreetDayText:
-	text "やあ、<PLAY_G>！"
+	text "やあ<PLAY_G>！"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気にしてるかい？"
+	text "。元気にしてる"
+	line "かい？"
 	done
 
 GavenGreetNiteText:
-	text "<PLAY_G>、こんばん"
-	line "は"
+	text "<PLAY_G>こん"
+	line "ばんは"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気にしてるかい？"
+	text "。元気にしてる"
+	line "かい？"
 	done
 
 GavenGenericText:
-	text "ポケモンたちは"
+	text "<POKEMON>たちは"
 	line "元気にしてるかい？"
 
 	para "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "はいつもどおり"
-	cont "絶好調さ。"
+	line "はいつもどおりぜっ"
+	line "こうちょうさ。"
 
-	para "おたがいチャンピオ"
-	line "ン目指してがんばろ"
-	cont "う"
+	para "おたがい"
+	line "チャンピオンめざ"
+	cont "してがんばろう"
 	done

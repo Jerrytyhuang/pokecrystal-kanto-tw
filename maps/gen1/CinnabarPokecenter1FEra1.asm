@@ -16,24 +16,23 @@ CinnabarPokecenterG1GentlemanScript:
 	jumptextfaceplayer CinnabarPokecenterG1GentlemanScriptText
 
 CinnabarPokecenterG1CooltrainerFScriptText:
-	text "進化キャンセルって"
-	para "しってる？、ポケモ"
-	line "ンの すがたがかわ"
-	cont "らないんだ。"
+	text "しんか"
+	line "キャンセル<TM>"
+	para "知<TM>る？"
+	line "<POKEMON>のすがたが"
+	cont "かわらないんだ。"
 	para "育てる"
 	line "テクニックさ。"
 	done
 
 CinnabarPokecenterG1GentlemanScriptText:
-	text "きみは"
-	line "友達が いるかい？"
-	para "交換した"
-	line "ポケモンははやく"
-	cont "そだつってうわさだ"
-	cont "よ。"
-	para "ためして見る"
-	line "かちがありそうだ"
-	cont "な。"
+	text "きみは友達がいる"
+	line "かい？"
+	para "交換した<POKEMON>は"
+	line "はやくそだつ<TM>う"
+	cont "わさだよ。"
+	para "ためしてみるかちが"
+	line "ありそうだな。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

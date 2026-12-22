@@ -1,20 +1,18 @@
 BikeShopPhoneCallerText:
-	text "やあ <PLAY_G>！"
-	line "うちの 自転車が"
+	text "やあ<PLAY_G>！"
+	line "うちの自転車が"
 
-	para "バカ売れ"
-	line "なんだよ！すごい"
-	cont "よ！"
+	para "バカうれなんだよ！"
+	line "すごいよ！"
 
-	para "きみが うちの"
-	line "自転車で あちこち"
+	para "きみがうちの"
+	line "自転車であちこち"
 
-	para "せんでん"
-	line "してくれたおかげ"
-	cont "だよ。"
+	para "せんでんしてくれた"
+	line "おかげだよ。"
 
-	para "おれいに その"
+	para "おれいにその"
 	line "自転車をあげるよ。"
 
-	para "ありがとう な！"
+	para "ありがとうな！"
 	done

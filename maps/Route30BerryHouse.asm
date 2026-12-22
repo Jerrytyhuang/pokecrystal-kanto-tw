@@ -27,20 +27,20 @@ Route30BerryHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 Route30BerrySpeechHouseMonEatBerriesText:
-	text "しってるかい？"
-	line "ポケモンはきのみを"
+	text "知<TM>るかい？"
+	line "<POKEMON>はきのみを"
 	para "食べるんだよ。"
-	line "ボクのポケモンも"
+	line "ボクの<POKEMON>も"
 	cont "きのみを食べて"
-	para "元気になったんだ。"
+	para "元気にな<KOUGEKI>んだ。"
 	done
 
 Route30BerrySpeechHouseCheckTreesText:
-	text "はい、きみにも1こ！"
-	cont "きのみを木から"
-	cont "探して見るといいよ。"
-	cont "ぽろっとおちてくる"
-	cont "よ。"
+	text "はいきみにも1こ！"
+	line "きのみをきか"
+	cont "ら探してみると"
+	cont "いいよ。ぽろっと"
+	cont "おちてくるよ。"
 	done
 
 Route30BerryHouse_MapEvents:

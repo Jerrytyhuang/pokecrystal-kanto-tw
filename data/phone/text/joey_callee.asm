@@ -1,71 +1,68 @@
 JoeyAnswerPhoneText:
-	text "やあ、@"
+	text "やあ@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "あ、<PLAYER>か？"
+	para "あ<PLAYER>か？"
 	line "元気にしてるか？"
 	done
 
 JoeyAnswerPhoneDayText:
-	text "やあ、@"
+	text "やあ@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "あ、<PLAYER>か？"
+	para "あ<PLAYER>か？"
 	line "元気にしてるか？"
 	done
 
 JoeyAnswerPhoneNiteText:
-	text "やあ、@"
+	text "やあ@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "あ、<PLAYER>か？"
+	para "あ<PLAYER>か？"
 	line "元気にしてるか？"
 	done
 
 JoeyGreetText:
-	text "よお、<PLAYER>！"
+	text "よお<PLAYER>！"
 	line "元気か？"
 
-	para "おれだよ、@"
+	para "おれだよ@"
 	text_ram wStringBuffer3
-	text "、"
-	line "いまひまか？"
+	text "いまひまか？"
 	done
 
 JoeyGreetDayText:
-	text "よお、<PLAYER>！"
+	text "よお<PLAYER>！"
 	line "どうしてる？"
 
-	para "おれだよ、@"
+	para "おれだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "いまひまか？"
+	text "。いまひまか？"
 	done
 
 JoeyGreetNiteText:
-	text "よお、<PLAYER>！"
+	text "よお<PLAYER>！"
 	line "元気か？"
 
-	para "おれだよ、@"
+	para "おれだよ@"
 	text_ram wStringBuffer3
-	text "、"
-	line "いまひまか？"
+	text "いまひまか？"
 	done
 
 JoeyGenericText:
-	text "おまえのポケモンは"
+	text "おまえの<POKEMON>は"
 	line "元気にしてるか？"
 
 	para "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "いつもどおりやるき"
-	cont "まんまんだぜ。"
+	line "いつもどおりや"
+	line "るきまんまんだぜ。"
 
-	para "ただ一人のあいぼう"
-	line "だからいっしょに"
-	cont "つよくなるんだ！"
+	para "ただ一人のあいぼ"
+	line "うだからいっしょに"
+	cont "強くなるんだ！"
 	done

@@ -39,45 +39,41 @@ Route12SuperRodG1FishingGuruScript:
 
 
 Route12SuperRodG1AskText:
-	text "オレは"
-	line "つりめいじんのおと"
-	cont "うと だ！"
-	para "つりが だいすき"
-	line "なんだぜ！"
-	para "きみも つりは"
+	text "オレはつりめいじん"
+	line "のおとうとだ！"
+	para "つりがだいすきなん"
+	line "だぜ！"
+	para "きみもつりは"
 	line "すきか？"
 	done
 
 Route12SuperRodG1YesText:
 	text "いいぞ！きみのその"
-	line "かんじ すきだぜ！"
-	para "これで"
-	line "つってこいよわかも"
-	cont "の！"
+	line "かんじすきだぜ！"
+	para "これでつ<TM>こいよ"
+	line "わかもの！"
 	done
 
 Route12SuperRodG1WayOfLifeText:
-	text "つりとは"
-	line "いきかた なんだ！"
-	para "うみから かわまで"
-	line "大物をつりあげろ！"
+	text "つりとはいきか"
+	line "たなんだ！"
+	para "海からかわまでおお"
+	line "ものをつりあげろ！"
 	done
 
 Route12SuperRodG1NoText:
-	text "はあ…"
-	line "本当に"
-	cont "ざんねん だ…"
+	text "はあ…本当に"
+	line "残念だ…"
 	done
 
 Route12SuperRodG1AfterText:
-	text "やあ <PLAYER>！"
-	para "どこでも"
-	line "みずべならすごいつ"
-	cont "りざおが使える"
-	para "いろんな"
-	line "ポケモンがつれるん"
-	cont "だぜ！やってみろ"
-	cont "よ！"
+	text "やあ<PLAYER>！"
+	para "どこでもみずべな"
+	line "らすごいつりざおが"
+	cont "つかえる"
+	para "いろんな<POKEMON>が"
+	line "つれるんだぜ！"
+	cont "や<TM>みろよ！"
 	done
 Route12SuperRodHouseEra1_MapEvents:
 	db 0, 0 ; filler

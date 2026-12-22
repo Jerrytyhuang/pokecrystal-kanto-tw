@@ -76,47 +76,44 @@ PokemonMansion2FG1Redraw:
 
 TrainerPokemonMansion2FG1ASeenText:
 	text "でられない！この"
-	line "ふるい"
-	cont "やしきはまるで"
+	line "古いやしきはまるで"
 	cont "めいろだ！"
 	done
 
 TrainerPokemonMansion2FG1ABeatenText:
-	text "そんなあ！"
-	line "オレの お宝が！"
+	text "そんなあ！オレの"
+	line "お宝が！"
 	done
 
 TrainerPokemonMansion2FG1AAfterText:
-	text "スイッチで ドアが"
-	line "あいたり とじたり"
-	cont "するんだぜ！"
+	text "スイッチでドアが"
+	line "あいたりとじたりす"
+	cont "るんだぜ！"
 	done
 
 PokemonMansion2FG1Diary1ScriptText:
-	text "にっき:7がつ"
-	line "5かみなみアメリカ"
-	cont "ギアナ"
-	para "ジャングルの"
-	line "おくちで新しい"
-	cont "ポケモンを発見"
-	cont "した。"
+	text "にっき：7がつ5か"
+	line "南アメリカギアナ"
+	para "ジャングルのおくち"
+	line "で新しい<POKEMON>を"
+	cont "発見下。"
 	done
 
 PokemonMansion2FG1Diary2ScriptText:
-	text "にっき:7がつ"
-	line "10かあたらしく"
-	cont "見つけたポケモンに"
-	cont "ミュウとなづけた。"
+	text "にっき：7がつ10か"
+	line "新しく見つけた"
+	cont "<POKEMON>にミュウと"
+	cont "なづけた。"
 	done
 
 PokemonMansion2FG1SwitchText:
-	text "秘密の スイッチ！"
-	para "おして みますか？"
+	text "秘密のスイッチ！"
+	para "おしてみますか？"
 	done
 
 PokemonMansion2FG1SwitchPressedText:
-	text "おさずに"
-	line "いられるか！"
+	text "おさずにいられ"
+	line "るか！"
 	done
 
 PokemonMansion2FG1SwitchNotPressedText:

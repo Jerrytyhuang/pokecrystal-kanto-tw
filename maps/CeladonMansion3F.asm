@@ -82,32 +82,35 @@ CeladonMansion3FReferenceMaterial:
 	jumptext CeladonMansion3FReferenceMaterialText
 
 GameFreakGameDesignerText:
-	text "そうか！"
+	text "そーですかー！"
 
-	para "ぼくはゲームデザイ"
-	line "ナー"
+	para "ぼくは"
+	line "ゲームデザイナー"
 
-	para "ずかんを完成"
-	line "させるのはたいへん"
-	cont "だが"
-	cont "あきらめないでね！"
+	para "<POKEMON>ずかん全部"
+	line "あつめるの大変だけ"
+	cont "どがんば<TM>！"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "うわあ！すごい！"
-	line "ずかん完成だな！"
+	text "わあすごい！とうと"
+	line "う<POKEMON>ずかん"
+	cont "全部のぺージをか"
+	cont "きこんだね！"
 
 	para "おめでとう！"
 	done
 
 GameFreakGameDesignerPauseForDiplomaText:
-	text "……"
+	text "<……>"
 	done
 
 GameFreakGameDesignerAfterDiplomaText:
 	text "グラフィッカーが"
-	line "ひょうしょうじょう"
-	cont "を"
+	line "ひょう少女うをプり"
+	cont "ントしてくれるよ！"
+	cont "みんなに見せてあ"
+	cont "げて！"
 
 	para "いんさつしてくれる"
 	line "よ。"
@@ -116,18 +119,22 @@ GameFreakGameDesignerAfterDiplomaText:
 	done
 
 GameFreakGraphicArtistText:
-	text "ぼくはグラフィッカ"
-	line "ー。"
+	text "おれ"
+	line "グラフィッカー！"
+	cont "おまえをかいたの"
+	cont "おれさ！"
 
 	para "きみをかいたのさ！"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "ぼくはグラフィッカ"
-	line "ー。"
+	text "おれ"
+	line "グラフィッカー！"
 
-	para "おお、ずかんを"
-	line "完成させたのかい？"
+	para "おっずかん完成した"
+	line "んだ！記念にひょう"
+	cont "少女うをプりント"
+	cont "してあげようか？"
 
 	para "ひょうしょうじょう"
 	line "を"
@@ -135,58 +142,57 @@ GameFreakGraphicArtistPrintDiplomaText:
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "いんさつしたいとき"
-	line "は"
-	cont "いつでもいってね。"
+	text "プりントしたく"
+	line "な<KOUGEKI>らこえをか"
+	cont "けてね！"
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "ちょっとぐあいがわ"
-	line "るく"
-	cont "ちゅうしになっちゃ"
-	cont "った"
+	text "なんとなくちょうし"
+	line "が悪いねプりントは"
+	cont "ちゅうしするよ！"
 	done
 
 GameFreakProgrammerText:
-	text "ぼくかい？ぼくは"
-	line "プログラマーさ。"
+	text "おれさま？"
+	line "プログラマーだ！"
+	cont "スロットやれよ！"
 
 	para "スロットマシンで"
 	line "遊んでみてよ！"
 	done
 
 GameFreakCharacterDesignerText:
-	text "ふたごちゃんって"
-	line "かわいいよね？"
+	text "ふたごちゃんか"
+	line "わいいでしょ！"
 
-	para "ミカンもかわいいな。"
+	para "ミカンちゃんも"
+	line "くー！"
 
-	para "ああ、だいすきだ！"
+	para "たまらんー！"
 	done
 
 CeladonMansion3FDevRoomSignText:
-	text "ゲーム エフアール"
-	line "イーエーケー"
-	cont "かいはつしつ"
+	text "ゲームフりークか"
+	line "いはつしつ"
 	done
 
 CeladonMansion3FDrawingText:
-	text "きれいにえがかれた"
-	line "女の子のえだ。"
+	text "きれいなえがか"
+	line "いてある<……>みりょ"
+	cont "くてきな女の子だ！"
 	done
 
 CeladonMansion3FGameProgramText:
 	text "ゲームのプログラム"
-	line "だ。"
-	cont "いじるとバグが"
-	cont "でちゃうかも！"
+	line "だ！これかえたら"
+	cont "バグるかも！"
 	done
 
 CeladonMansion3FReferenceMaterialText:
 	text "いろんなしりょうが"
-	line "ぎっしりつまって"
-	cont "ピッピのにんぎょう"
-	cont "も。"
+	line "いっぱい<……>ピッピ"
+	cont "にんぎょうだ！"
 	done
 
 CeladonMansion3F_MapEvents:

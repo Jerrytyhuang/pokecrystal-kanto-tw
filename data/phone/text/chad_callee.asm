@@ -1,76 +1,70 @@
 ChadAnswerPhoneText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	line "おはよう！"
 	done
 
 ChadAnswerPhoneDayText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	line "こんにちは！"
 	done
 
 ChadAnswerPhoneNiteText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	line "こんばんは！"
 	done
 
 ChadGreetText:
-	text "やあ、<PLAY_G>！"
+	text "やあ<PLAY_G>！"
 	line "おはよう！"
 
-	para "ボク、@"
+	para "ボク@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気だった？"
+	text "。元気だ<KOUGEKI>？"
 	done
 
 ChadGreetDayText:
-	text "やあ、<PLAY_G>！"
+	text "やあ<PLAY_G>！"
 	line "こんにちは！"
 
-	para "ボク、@"
+	para "ボク@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気だった？"
+	text "。元気だ<KOUGEKI>？"
 	done
 
 ChadGreetNiteText:
-	text "やあ、<PLAY_G>！"
+	text "やあ<PLAY_G>！"
 	line "こんばんは！"
 
-	para "ボク、@"
+	para "ボク@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気だった？"
+	text "。元気だ<KOUGEKI>？"
 	done
 
 ChadGenericText:
-	text "きみのポケモンたち"
+	text "きみの<POKEMON>たち"
 	line "は元気かい？"
 
-	para "オーキド博士のしり"
-	line "あいだもん、元気に"
-	cont "きまってるね！"
+	para "オーキド博士のし"
+	line "りあいだもん元気に"
+	cont "きま<TM>るね！"
 
-	para "ボクのポケモンも"
-	line "とっても元気だよ。"
+	para "ボクの<POKEMON>も"
+	line "と<TM>も元気だよ。"
 
 	para "なんせボクのゆめは"
-	line "ポケモン博士だから"
-	cont "とうぜんといえば"
-	cont "とうぜんだけどね。"
+	line "<POKEMON>博士だから"
+	cont "とうぜんといえばと"
+	cont "うぜんだけどね。"
 	done

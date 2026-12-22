@@ -1,53 +1,52 @@
 DanaAskNumber1Text:
-	text "あなたのポケモンっ"
-	line "て強いのね！"
+	text "あなたの"
+	line "<POKEMON><TM>強い"
+	cont "のね！"
 
-	para "勝負のあとに男の子"
-	line "が道具をくれるから"
-	cont "あまるのよ。"
+	para "勝負のあとに男の"
+	line "子が道具をくれるか"
+	cont "らあまるのよ。"
 
-	para "こんどわけてあげる"
-	line "わ。電話番号を教え"
-	cont "てくれる？"
+	para "こんどわけてあげ"
+	line "るわ。電話番号を"
+	cont "教えてくれる？"
 	done
 
 DanaAskNumber2Text:
-	text "もらったプレゼント"
-	line "をわけてあげるか"
-	cont "ら。"
+	text "もら<KOUGEKI>プレゼント"
+	line "をわけてあげる"
+	cont "から。"
 
-	para "電話番号"
-	line "教えてよ。"
+	para "電話番号教えてよ。"
 	done
 
 DanaNumberAcceptedText:
-	text "こんど男の子に"
-	line "なにかもらったら"
-	cont "わけてあげるわ！"
+	text "こんど男の子になに"
+	line "かもら<KOUGEKI>らわけて"
+	cont "あげるわ！"
 
-	para "あたしってちょっと"
+	para "あた知<TM>ちょっと"
 	line "悪いこかしら？"
 	done
 
 DanaNumberDeclinedText:
-	text "あれ、なにも"
-	line "いらないの？"
+	text "あれなにもいらな"
+	line "いの？"
 
-	para "ただなのに。"
-	line "……"
+	para "ただなのに。<……>"
 	done
 
 DanaPhoneFullText:
-	text "電話ちょうが"
-	line "いっぱいじゃない！"
+	text "電話帳がいっぱい"
+	line "じゃない！"
 	done
 
 DanaRematchText:
-	text "おそいじゃない！"
+	text "おそいじゃない！！"
 
-	para "はやく勝負したくて"
-	line "うずうずしてたの"
-	cont "よ！"
+	para "はやく勝負したく"
+	line "てうずうずしてた"
+	cont "のよ！"
 	done
 
 DanaGiftText:
@@ -55,15 +54,15 @@ DanaGiftText:
 	line "もらいにきたの？"
 
 	para "きっとよろこぶと"
-	line "おもうわ！"
+	line "思うわ！"
 	done
 
 DanaPackFullText:
-	text "持ち物がいっぱい"
-	line "よ。どこに入れる"
-	cont "の？"
+	text "持ち物がいっぱ"
+	line "いよ。どこにいれ"
+	cont "るの？"
 
-	para "あずかっておくから"
-	line "あとでとりにきて"
-	cont "ね！"
+	para "あずか<TM>おくか"
+	line "らあとでとりに"
+	cont "きてね！"
 	done

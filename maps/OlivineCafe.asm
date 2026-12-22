@@ -39,23 +39,24 @@ OlivineCafeSailorScript:
 	jumptextfaceplayer OlivineCafeSailorText
 
 OlivineCafeStrengthSailorText:
-	text "ハッ！おまえのポケ"
-	line "モン"
-	cont "ちょっとひょろいな！"
+	text "なんだあ？ずいぶ"
+	line "んとひよわそうな"
+	cont "<POKEMON>だな"
 
-	para "それじゃあおおきな"
-	line "いわ"
-	cont "はおせないぞ。"
+	para "そんなんじゃあ"
+	line "大きないわもおせな"
+	cont "いだろう"
 
-	para "ほれ、これを使って"
-	line "かいりきをおぼえさ"
-	cont "せろ"
+	para "こいつをつか<TM>か"
+	line "いりきのわざを"
+	cont "教えてやれ！"
 	done
 
 OlivineCafeStrengthSailorText_GotStrength:
-	text "うみのうえでは"
-	line "たよれるのは自分の"
-	cont "体だけだ！"
+	text "海の上でたよれるの"
+	line "はおのれのにくたい"
+	cont "のみ！ちからづよさ"
+	cont "がじまんなんだ！"
 
 	para "じまんはこの"
 	line "きたえたきんにくだ"
@@ -63,28 +64,29 @@ OlivineCafeStrengthSailorText_GotStrength:
 	done
 
 OlivineCafeFishingGuruText:
-	text "ここのメニューは"
-	line "たくましいふなのり"
-	cont "の"
-	cont "ボリュームりょうり"
-	cont "だ！"
+	text "このアサギしょくど"
+	line "うにはちからじまん"
+	cont "の海のおとこがまん"
+	cont "ぞくするメニューが"
+	cont "いっぱい！"
 	done
 
 OlivineCafeSailorText:
-	text "このまちにもどると"
-	line "かならずアサギカフ"
-	cont "ェに"
-	cont "たちよるんだ。"
+	text "このまちにくると"
+	line "かならずこの"
+	cont "アサギしょくどうに"
+	cont "くるんだ"
 
-	para "ここのりょうりをく"
-	line "うと"
-	cont "力がわいて"
-	cont "とまらないぜ！"
+	para "ここのメシはどれを"
+	line "く<TM>もちからが"
+	cont "つくんだからや"
+	cont "められん！"
 	done
 
 OlivineCafeAlreadyHaveHMText:
-	text "もうもっているのか？"
-	cont "じゃあべつのやつに。"
+	text "もう持っ<WATASHI>の"
+	line "か？じゃあべつのや"
+	cont "つに。"
 	done
 
 OlivineCafe_MapEvents:

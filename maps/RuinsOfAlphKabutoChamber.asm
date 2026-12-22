@@ -146,47 +146,44 @@ RuinsOfAlphKabutoChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphKabutoChamberReceptionistText:
-	text "このせきしつへよう"
-	line "こそ"
+	text "このせきしつへ"
+	line "ようこそ"
 
-	para "こだいの人がかいた"
-	line "ポケモンのえの"
-	cont "スライドパネルがあ"
-	cont "る。"
+	para "こだいのひとがか"
+	line "いた<POKEMON>のえの"
+	cont "スライドパネルが"
+	cont "ある。"
 
 	para "パネルをうごかして"
 	line "えを完成させろ。"
 
-	para "みぎがわにポケモン"
-	line "の"
-	cont "説明がかいてある。"
+	para "右がわに<POKEMON>の"
+	line "説明がかいてある。"
 
-	para "おくの研究いんが"
-	line "あたらしくみつかっ"
-	cont "た"
-	cont "もようをしらべてる"
-	cont "よ。"
+	para "おくの研究員が新し"
+	line "くみつか<KOUGEKI>もよう"
+	cont "をしらべてるよ。"
 	done
 
 RuinsOfAlphKabutoChamberScientistCrypticText:
-	text "最近かべにへんな"
-	line "もようがうかんだん"
-	cont "だ。"
+	text "最近かべにへ"
+	line "んなもようがうか"
+	cont "んだんだ。"
 
 	para "すこしまえまでは"
-	line "なにもなかったのに"
-	cont "……"
+	line "なにもなか<KOUGEKI>の"
+	cont "に<……>"
 
-	para "きみもかべをみてご"
-	line "らん"
+	para "きみもかべをみて"
+	line "ごらん"
 	done
 
 RuinsOfAlphKabutoChamberScientistHoleText:
-	text "あっ！またおおきな"
-	line "あなが相手いる！"
+	text "あっ！また大きなあ"
+	line "なが開い<WATASHI>！"
 
-	para "人がとおれるくらい"
-	line "おおきなあなだぞ！"
+	para "人がとおれる暗い"
+	line "大きなあなだぞ！"
 	done
 
 RuinsOfAlphKabutoChamberScientistTremorText:
@@ -194,58 +191,54 @@ RuinsOfAlphKabutoChamberScientistTremorText:
 	line "びっくりしたな！"
 
 	para "でももっときになる"
-	line "のは"
-	cont "このかべだ……"
+	line "のはこのかべだ<……>"
 	done
 
 RuinsOfAlphKabutoChamberUnusedText: ; unreferenced
-	text "かべのもようが"
-	line "もじにみえるんだ！"
+	text "かべのもようがも"
+	line "じにみえるんだ！"
 
 	para "あのスライドパネル"
-	line "も"
-	cont "なにかのあいずらし"
-	cont "い。"
+	line "もなにかのあいずら"
+	cont "しい。"
 
-	para "なにかのポケモンが"
-	line "あらわれるとおもう"
-	cont "が"
-	cont "まだよくわからない"
-	cont "……"
+	para "なにかの<POKEMON>が"
+	line "あらわれると思うが"
+	cont "まだよくわからな"
+	cont "い<……>"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternLeftText:
-	text "かべに不思議な"
-	line "模様がうかんでいる"
-	cont "…"
+	text "かべに不思議なもよ"
+	line "うがうかんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberUnownText: ; unreferenced
-	text "アンノーンのもじだ！"
+	text "アンノーンのも"
+	line "じだ！"
 	done
 
 RuinsOfAlphKabutoChamberWallPatternRightText:
-	text "かべに不思議な"
-	line "模様がうかんでいる"
-	cont "…"
+	text "かべに不思議なもよ"
+	line "うがうかんでいる…"
 	done
 
 RuinsOfAlphKabutoChamberWallHoleText:
-	text "かべにおおきな"
-	line "あなが相手いる！"
+	text "かべに大きなあなが"
+	line "開い<WATASHI>！"
 	done
 
 RuinsOfAlphKabutoChamberAncientReplicaText:
-	text "こだいポケモンの"
-	line "もけいだ。"
+	text "こだい<POKEMON>のも"
+	line "けいだ。"
 	done
 
 RuinsOfAlphKabutoChamberDescriptionText:
-	text "うみのそこにひそむ"
-	line "ポケモン。"
+	text "海のそこにひそむ"
+	line "<POKEMON>。"
 
 	para "せなかのめでいつも"
-	line "まわりをみている。"
+	line "まわりをみ<WATASHI>。"
 	done
 
 RuinsOfAlphKabutoChamber_MapEvents:

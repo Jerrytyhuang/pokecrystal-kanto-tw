@@ -10,11 +10,12 @@ VermilionDiglettsCaveSpeechHouseGentlemanScript:
 	jumptextfaceplayer VermilionDiglettsCaveSpeechHouseGentlemanText
 
 VermilionDiglettsCaveSpeechHouseGentlemanText:
-	text "ディグダが何年も"
-	line "かけてほった穴だ。"
+	text "ディグダがなんね"
+	line "んもかけてほ<KOUGEKI>あ"
+	cont "なだ。"
 
-	para "遠くの街まで続いて"
-	line "いるそうだよ。"
+	para "遠くのまちまでつづ"
+	line "い<WATASHI>そうだよ。"
 	done
 
 VermilionDiglettsCaveSpeechHouse_MapEvents:

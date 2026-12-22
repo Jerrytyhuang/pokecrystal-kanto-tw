@@ -77,12 +77,11 @@ Route16G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute16G1ASeenText:
-	text "なんの用だよ？"
+	text "なんのようだよ？"
 	done
 
 TrainerRoute16G1ABeatenText:
-	text "笑う"
-	line "んじゃねえ！"
+	text "わらうんじゃねえ！"
 	done
 
 TrainerRoute16G1AAfterText:
@@ -97,23 +96,22 @@ TrainerRoute16G1BSeenText:
 	done
 
 TrainerRoute16G1BBeatenText:
-	text "やられた"
-	line "ぜ！"
+	text "やられたぜ！"
 	done
 
 TrainerRoute16G1BAfterText:
-	text "ちぇっ、おまえの自"
-	line "転車なんかいらね！"
+	text "ちぇっおまえの"
+	line "自転車なんか"
+	cont "いらね！"
 	done
 
 TrainerRoute16G1CSeenText:
-	text "出てこいよ"
-	line "ちびネズミ！"
+	text "でてこいよちび"
+	line "ネズミ！"
 	done
 
 TrainerRoute16G1CBeatenText:
-	text "この"
-	line "ちびネズミめ！"
+	text "このちびネズミめ！"
 	done
 
 TrainerRoute16G1CAfterText:
@@ -122,8 +120,8 @@ TrainerRoute16G1CAfterText:
 	done
 
 TrainerRoute16G1DSeenText:
-	text "おい、いま"
-	line "ぶつかったぞ！"
+	text "おいいまぶつ"
+	line "か<KOUGEKI>ぞ！"
 	done
 
 TrainerRoute16G1DBeatenText:
@@ -131,80 +129,81 @@ TrainerRoute16G1DBeatenText:
 	done
 
 TrainerRoute16G1DAfterText:
-	text "クチバシティから"
-	line "海岸の道を行けば"
-	cont "セキチクにつくぜ。"
+	text "クチバシティか"
+	line "らかいがんのみちを"
+	cont "いけばセキチクに"
+	cont "つくぜ。"
 	done
 
 TrainerRoute16G1ESeenText:
-	text "腹が減って"
-	line "きげんが悪いんだ！"
+	text "はらがへ<TM>きげん"
+	line "があくいんだ！"
 	done
 
 TrainerRoute16G1EBeatenText:
-	text "最悪だ"
-	line "最悪だ！"
+	text "さいあくださいあ"
+	line "くだ！"
 	done
 
 TrainerRoute16G1EAfterText:
-	text "おれは今日ぼうな"
-	line "ポケモンが好きだ！"
+	text "おれはきょうぼうな"
+	line "<POKEMON>がすきだ！"
 	cont "相手をきりさくぜ！"
 	done
 
 TrainerRoute16G1FSeenText:
-	text "いいぜ、相手にな"
-	line "る！"
+	text "いいぜ相手になる！"
 	done
 
 TrainerRoute16G1FBeatenText:
-	text "おれを"
-	line "いからすなよ！"
+	text "おれをいからす"
+	line "なよ！"
 	done
 
 TrainerRoute16G1FAfterText:
-	text "おれの今日あくなポ"
-	line "ケモンでみんなをお"
-	cont "どろかすのが好き"
-	cont "だ！"
+	text "おれのきょうあくな"
+	line "<POKEMON>でみんなを"
+	cont "おどろかすのが"
+	cont "すきだ！"
 	done
 
 Route16G1CyclingRoadSignText:
-	text "下り坂を楽しめ！"
-	line "サイクリングロード"
+	text "くだりざか"
+	line "をたのしめ！"
+	cont "サイクリングロード"
 	done
 
 Route16G1SignText:
-	text "16番道路"
+	text "16<ROUTE>"
 	line "タマムシーセキチク"
 	done
 
 Route16G1SnorlaxText:
-	text "ねむっているポケモ"
-	line "ンが道をふさいでい"
-	cont "る！"
+	text "ねむっ<WATASHI>"
+	line "<POKEMON>がみちを"
+	cont "ふさいでいる！"
 	done
 
 Route16G1FluteAskText:
-	text "ポケモンのふえふ"
-	line "く？"
+	text "<POKEMON>のふえ"
+	line "ふく？"
 	done
 
 Route16G1FlutePlayText:
-	text "<PLAYER>は"
-	line "ふえをふいた！"
+	text "<PLAYER>はふえを"
+	line "ふいた！"
 	done
 
 Route16G1WokeUpText:
 	text "カビゴンが起きた！"
-	para "おこっておそいか"
-	line "かってきた！"
+	para "おこ<TM>おそいか"
+	line "か<TM>きた！"
 	done
 
 Route16G1CalmedText:
-	text "カビゴンは大きな"
-	line "あくびをして"
-	cont "山へ帰っていった！"
+	text "カビゴンは大きなあ"
+	line "くびをしてやまへか"
+	cont "え<TM>い<KOUGEKI>！"
 	done
 Route16Gen1_MapEvents:
 	db 0, 0 ; filler

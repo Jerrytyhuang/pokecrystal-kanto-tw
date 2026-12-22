@@ -1,64 +1,61 @@
 TullyAskNumber1Text:
-	text "やあ、きみもさい今"
-	line "日 めざすか？おれ"
-	cont "と おなじだな！仲"
-	cont "間 だぜ！"
+	text "やあきみも最強めざ"
+	line "すか？おれとおなじ"
+	cont "だな！仲間だぜ！"
 
-	para "みずべで 道具を"
-	line "ひろったら わけて"
-	cont "やるぜ。"
+	para "みずべで道具を"
+	line "ひろ<KOUGEKI>らわけてや"
+	cont "るぜ。"
 
-	para "電話番号"
-	line "教えて くれよ。"
+	para "電話番号教えてく"
+	line "れよ。"
 	done
 
 TullyAskNumber2Text:
-	text "みずべで 道具を"
-	line "ひろったら わけて"
-	cont "やるぜ。"
+	text "みずべで道具を"
+	line "ひろ<KOUGEKI>らわけてや"
+	cont "るぜ。"
 
-	para "電話番号"
-	line "教えて くれよ。"
+	para "電話番号教えてく"
+	line "れよ。"
 	done
 
 TullyNumberAcceptedText:
-	text "いいもの"
-	line "ひろったら電話"
-	cont "するよ。"
+	text "いいものひろ<KOUGEKI>ら"
+	line "でんわするよ。"
 	done
 
 TullyNumberDeclinedText:
-	text "そうかい？ じゃあ"
-	line "自分で 使うぜ。"
+	text "そうかい？じゃあ"
+	line "自分で使うぜ。"
 	done
 
 TullyPhoneFullText:
-	text "電話ちょうが。"
+	text "電話帳が。"
 
-	para "いっぱい"
-	line "だね。あけて"
-	cont "きてくれよ。"
+	para "いっぱいだね。"
+	line "あけてきてくれよ。"
 	done
 
 TullyRematchText:
-	text "まえに あったとき"
-	line "から つり ばかり"
-	cont "じゃない んだぜ。"
+	text "前にあ<KOUGEKI>ときか"
+	line "らつりばかりじゃな"
+	cont "いんだぜ。"
 
-	para "おどろく なよ！"
+	para "おどろくなよ！！"
 	done
 
 TullyGiftText:
-	text "おっ きたな！"
+	text "おっきたな！"
 
-	para "約束どおり"
-	line "これ やるぜ！"
+	para "約束どおりこれや"
+	line "るぜ！"
 	done
 
 TullyPackFullText:
-	text "リュック"
-	line "いっぱいか？"
+	text "リュックいっぱ"
+	line "いか？"
 
-	para "あとで"
-	line "とりにきてな。"
+	para "あとでとりに"
+	line "きてな。"
 	done

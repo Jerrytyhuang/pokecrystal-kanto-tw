@@ -1,48 +1,49 @@
 BethAskNumber1Text:
-	text "負けるのひさしぶ"
-	line "り…"
+	text "負けるのひさし"
+	line "ぶり…"
 
-	para "あなたとっても"
+	para "あなたと<TM>も"
 	line "強いのね。"
 
-	para "こんどぜったいに"
-	line "また勝負しましょ。"
+	para "こんど絶対にまた"
+	line "勝負しましょ。"
 
-	para "あなたみたいに"
-	line "強いトレーナーと"
-	cont "戦うとつよくなれる。"
+	para "あなたみたいに強い"
+	line "<TRAINER>と戦うと"
+	cont "強くなれる。"
 
-	para "ねえ、どうかしら？"
+	para "ねえどうかしら？"
 
-	para "電話番号を"
-	line "教えてくれない？"
+	para "電話番号を教えてく"
+	line "れない？"
 	done
 
 BethAskNumber2Text:
-	text "あなたみたいに"
-	line "強いトレーナーと"
-	cont "戦うとつよくなれる。"
+	text "あなたみたいに強い"
+	line "<TRAINER>と戦うと"
+	cont "強くなれる。"
 
-	para "ねえ、どうかしら？"
+	para "ねえどうかしら？"
 
-	para "電話番号を"
-	line "教えてくれない？"
+	para "電話番号を教えてく"
+	line "れない？"
 	done
 
 BethNumberAcceptedText:
-	text "またこんど勝負よ！"
+	text "またこんど"
+	line "勝負よ！！"
 	done
 
 BethNumberDeclinedText:
-	text "ざんねんだわ……"
+	text "残念だわ<……>"
 
-	para "きがかわったら"
-	line "また教えてね。"
+	para "きがかわ<KOUGEKI>らまた"
+	line "教えてね。"
 	done
 
 BethPhoneFullText:
-	text "あら、電話ちょうが"
-	line "いっぱいのようね。"
+	text "あら電話帳がいっぱ"
+	line "いのようね。"
 	done
 
 BethRematchText:

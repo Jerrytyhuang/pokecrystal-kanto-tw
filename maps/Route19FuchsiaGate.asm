@@ -23,24 +23,26 @@ Route19FuchsiaGateOfficerScript:
 	end
 
 Route19FuchsiaGateOfficerText:
-	text "グレン島の火山が"
-	line "ふんかしたんだ。"
+	text "グレンのふんかで"
+	line "19ばんすいどうの"
+	cont "道がいわでとおれな"
+	cont "くな<TM>るよ"
 
-	para "ふんしゅつした岩で"
-	line "19番"
-	cont "水道が通行止めに"
-	cont "なっているよ。"
+	para "グレンタウンの"
+	line "人たち<TM>だいじょ"
+	cont "うぶかなぁ？"
 
 	para "グレンの人たちは"
-	line "無事かなあ……"
+	line "無事かなあ<……>"
 	done
 
 Route19FuchsiaGateOfficerText_RocksCleared:
-	text "今回のふんかでけが"
-	line "人は"
-	cont "いなかったそうだよ。"
+	text "グレンタウンの"
+	line "人<TM>みんなぶじ"
+	cont "だ<KOUGEKI>みたいだねよ"
+	cont "か<KOUGEKI>よか<KOUGEKI>"
 
-	para "本当によかったな！"
+	para "本当によか<KOUGEKI>な！"
 	done
 
 Route19FuchsiaGate_MapEvents:

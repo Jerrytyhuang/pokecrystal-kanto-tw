@@ -23,15 +23,15 @@ Route43MahoganyGateOfficer:
 	end
 
 Route43MahoganyGateOfficerText:
-	text "最近ここを通る人は"
-	line "みんないかりの湖へ"
-	cont "向かう人ばかりだよ。"
+	text "最近いかりのみず"
+	line "うみにいく人ばか"
+	cont "りだよ"
 	done
 
 Route43MahoganyGateOfficerRocketsClearedText:
-	text "最近いかりの湖へ行"
-	line "く人"
-	cont "も減ってきたなあ。"
+	text "最近いかりのみず"
+	line "うみにだれもいか"
+	cont "ないよ"
 	done
 
 Route43MahoganyGate_MapEvents:

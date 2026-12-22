@@ -35,55 +35,81 @@ Route24RocketScript:
 	end
 
 Route24RocketSeenText:
-	text "おいこぞう！オレは"
-	line "ロケット団員だぜ！"
+	text "へーイキッド！"
+	line "私<ROCKET>"
+	cont "メンバーね！"
 
-	para "外国から来た"
-	line "世界一のトレーナー！"
+	para "いこくの"
+	line "カントりーから"
+	cont "カミングナンバー"
+	cont "ワン<TRAINER>よ！"
 
-	para "発電所を止めれば"
-	line "ここは大混乱だ！"
+	para "私一人で"
+	line "シンキングストッ"
+	cont "プザエネルギーで"
+	cont "ピープルおどろきも"
+	cont "ものき！パニックに"
+	cont "なるね！"
 
-	para "秘密は教えんぞ！"
-	line "だがオレに勝ったら"
-	cont "教えてやろう！"
+	para "マイオぺ"
+	line "レーションユーに教"
+	cont "えるできませーん！"
 
-	para "いくぞ、こぞう！"
+	para "しかーし！私に"
+	line "ウインできたなら"
+	cont "私おとこらしく"
+	cont "シークレットユーに"
+	cont "おしえまーす！"
 	done
 
 Route24RocketBeatenText:
-	text "うわ！まさか、"
-	line "信じられない！"
+	text "オーノー！"
+	line "キャントビりーブ！"
 
-	para "お前強いな！まるで"
-	line "歯が立たないぜ！"
+	para "ユーはブルー"
+	line "べりーストロ"
+	cont "べりー！<……>ソー"
+	cont "りーミステイク！"
+	cont "ユーはべ"
+	cont "りーストロング！"
+	cont "はがたちませーん！"
 	done
 
 Route24RocketAfterBattleText:
-	text "よし秘密を教えよう。"
+	text "わかりました<……>"
+	line "マイシークレット"
+	cont "おしえまーす"
 
-	para "発電機の部品は"
-	line "ハナダジムにかくし"
-	cont "た。"
+	para "マシンのぶひ"
+	line "んぬすんでか"
+	cont "くしたインザジム"
+	cont "オブハナダ！"
 
-	para "プールにほうりこん"
-	line "だ。"
-	cont "真ん中を探しな。"
+	para "水のなか"
+	line "ルックフォーすれば"
+	cont "ユーはきっと"
+	cont "見つけるでしょう"
+	cont "ジャストセンター"
+	cont "あたりでーす！"
 
-	para "だが忘れるなよ！"
-	line "ジョウトの仲間が"
-	cont "必ずふくしゅうする"
-	cont "ぜ！"
+	para "しかーし！ドントフ"
+	line "ォーゲット！"
 	done
 
 Route24RocketDisappearsText:
-	text "…"
+	text "<……><……><……><……>…"
+	line "<……>…フォワット？"
+	cont "<ROCKET>ブローク"
+	cont "ン？きえてなくなっ"
+	cont "たですかー？"
 
-	para "え？ロケット団は"
-	line "もう解散したのか？"
+	para "オー！ノー！"
+	line "私これからどーすれ"
+	cont "ばいいですかー！？"
 
-	para "うわ！これからオレ"
-	line "どうすればいいんだ？"
+	para "うわ！これから"
+	line "オレどうすればいい"
+	cont "んだ？"
 	done
 
 Route24_MapEvents:

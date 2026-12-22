@@ -25,7 +25,7 @@ RuinsOfAlphOmanyteItemRoomAncientReplica:
 	jumptext RuinsOfAlphOmanyteItemRoomAncientReplicaText
 
 RuinsOfAlphOmanyteItemRoomAncientReplicaText:
-	text "古代ポケモンの"
+	text "こだい<POKEMON>の"
 	line "レプリカだ。"
 	done
 

@@ -178,92 +178,103 @@ VioletCitySpinningEarl_MovementData:
 	step_end
 
 Text_EarlAsksIfYouBeatFalkner:
-	text "ハロー！"
-	line "トレーナーですか？"
+	text "はーいあなた"
+	line "<TRAINER>ですね"
+	cont "ジムりーダーにはか"
+	cont "てましたかあ？"
 	para "ジムリーダーにかっ"
 	line "て"
 	cont "きましたか？"
 	done
 
 Text_VeryNiceIndeed:
-	text "オーララ！"
-	line "とってもナイスです"
-	cont "ね！"
+	text "それはすーごいです"
+	line "ねー！"
 	done
 
 Text_FollowEarl:
-	text "そうですか？"
-	line "なら勉強ですね！"
-	cont "ついてきなさい！"
+	text "そーですかーそれで"
+	line "はべんきょーする"
+	cont "ですよではついてく"
+	cont "るですよー"
 	done
 
 Text_HereTeacherIAm:
-	text "ここ、せんせいは"
-	line "わたしです。"
-	cont "ここで勉強する"
-	cont "とてもいいですよ！"
+	text "ワタシここのせん"
+	line "せー！"
 	done
 
 VioletCityLassText:
-	text "マダツボミのとうに"
-	line "は"
-	cont "ゴーストがでるって。"
-	para "ノーマルタイプのわ"
-	line "ざは"
-	cont "ゴーストには"
-	cont "きかないらしいよ。"
+	text "マダツボミのとう"
+	line "夜になるとおばけが"
+	cont "でる<TM>うわさよ"
+	para "でね<POKEMON>を"
+	line "たたかわせても"
+	cont "ノーマルタイプのわ"
+	cont "ざじゃぜんぜんきか"
+	cont "なか<KOUGEKI>んです<TM>"
 	done
 
 VioletCitySuperNerdText:
-	text "やあ、ポケモンの"
-	line "トレーナーかい？"
-	para "ここのジムリーダー"
-	line "に"
-	cont "かてれば"
-	cont "いちにんまえだよ！"
+	text "おっ"
+	line "<POKEMON><TRAINER>"
+	cont "か？"
+	para "このまちのジム"
+	line "りーダーにかてたら"
+	cont "<TRAINER>としても"
+	cont "いちにんまえだろ"
+	cont "うなあ"
 	done
 
 VioletCityGrampsText:
-	text "キキョウジムの"
-	line "ハヤトは"
-	cont "すごいトレーナーさ！"
-	para "お父さんのジムを"
-	line "ひきついで"
-	cont "がんばってるんだ。"
+	text "キキョウポ"
+	line "ケモンジムの"
+	cont "ハヤトはすごうでの"
+	cont "<TRAINER>！"
+	para "ちちおやのあとを"
+	line "うけてりっぱにジム"
+	cont "をまもっとるぞ！"
 	done
 
 VioletCityYoungsterText:
-	text "むこうでうごく木を"
-	line "みたんだよ！"
-	para "さわったら"
-	line "くねくねおどりだし"
-	cont "た！"
-	cont "かっこいいな！"
+	text "このさきでうごくき"
+	line "みた！"
+	para "さわるとふらふらお"
+	line "どりだすんだすんご"
+	cont "い面白いぜ"
 	done
 
 VioletCitySignText:
-	text "キキョウシティ"
+	text "<KOKO_WA>"
+	line "キキョウシティ"
+	cont "なつかしいかおりの"
+	cont "するまち"
 	para "なつかしい"
 	line "かおりのまち"
 	done
 
 VioletGymSignText:
-	text "キキョウ"
-	line "ポケモンジム"
-	cont "リーダー ハヤト"
+	text "キキョウシティ"
+	line "<POKEMON>ジム"
+	cont "りーダーハヤトか"
+	cont "れいなるひこう"
+	cont "<POKEMON>つかい！"
 	para "かれいな飛行ポケモ"
 	line "ン"
 	cont "のつかいて！"
 	done
 
 SproutTowerSignText:
-	text "マダツボミのとう"
-	para "ポケモンのみちをし"
+	text "<KOKO_WA>マダツボミの"
+	line "とう<POKEMON>の"
+	cont "修行をなされよ"
+	para "<POKEMON>のみちをし"
 	line "る"
 	done
 
 EarlsPokemonAcademySignText:
-	text "ポケモンがっこう"
+	text "ジョバンニ先生の"
+	line "<POKEMON>じゅく"
 	done
 
 VioletCity_MapEvents:

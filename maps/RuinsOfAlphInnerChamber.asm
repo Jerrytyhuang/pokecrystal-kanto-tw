@@ -40,36 +40,35 @@ RuinsOfAlphInnerChamberStatue:
 	jumptext RuinsOfAlphInnerChamberStatueText
 
 RuinsOfAlphStrangePresenceText:
-	text "なんだか不思議な"
-	line "けはいがする……"
+	text "なんだか不思議なけ"
+	line "はいがする<……>"
 	done
 
 RuinsOfAlphInnerChamberFisherText:
-	text "ひろいへやだけど、"
-	line "なんにもないなあ。"
+	text "広いへやだけどなん"
+	line "にもないなあ。"
 	done
 
 RuinsOfAlphInnerChamberTeacherText:
 	text "しんぴてきなくうか"
-	line "ん"
-	cont "だよな。"
+	line "んだよな。"
 
-	para "よのなかとはちがう"
-	line "かんじがするぜ。"
+	para "よのなかとはちが"
+	line "うかんじがするぜ。"
 	done
 
 RuinsOfAlphInnerChamberGrampsText:
-	text "こだいのたてものは"
-	line "おうさまのおはかだ"
-	cont "った"
+	text "こだいのたてもの"
+	line "はおうさまのおはか"
+	cont "だ<KOUGEKI>"
 
-	para "ことがおおいんだよ。"
-	cont "ピラミッドみたいに"
-	cont "ね。"
+	para "ことがおおいんだ"
+	line "よ。ピラミッドみた"
+	cont "いにね。"
 	done
 
 RuinsOfAlphInnerChamberStatueText:
-	text "こだいポケモンの"
+	text "こだい<POKEMON>の"
 	line "レプリカだ。"
 	done
 

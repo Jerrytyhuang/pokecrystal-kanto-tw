@@ -42,46 +42,47 @@ TrainerFisherArnold:
 	end
 
 SwimmermSethSeenText:
-	text "陸が見えたぞ！"
-	line "あと少しだ！"
+	text "がんばれ！りくちが"
+	line "みえてきた！"
 	done
 
 SwimmermSethBeatenText:
-	text "ぶくぶく…"
+	text "ざっぱーん！"
 	done
 
 SwimmermSethAfterBattleText:
-	text "グレンの火山に"
-	line "生意気なやつがいた。"
+	text "グレンタウンのふん"
+	line "かこうにかっこつけ"
+	cont "たヤツ一人いたな"
 	done
 
 SwimmerfNikkiSeenText:
-	text "私が勝ったら"
-	line "日焼け止めぬってね！"
+	text "あら！あなた"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "日焼けが心配よ…"
+	text "ひやけがきになる"
+	line "わ<……>"
 	done
 
 SwimmerfNikkiAfterBattleText:
-	text "日に焼けてシミに"
-	line "ならないようにしな"
-	cont "きゃ"
+	text "シミソバカスが"
+	line "心配なとしごろな"
+	cont "のよ私"
 	done
 
 FisherArnoldSeenText:
-	text "つりにあき宝"
-	line "勝負しようぜ！"
+	text "つりもあきた！"
+	line "よし！勝負だ！"
 	done
 
 FisherArnoldBeatenText:
-	text "完敗だ…"
+	text "ざんぱいだ<……>"
 	done
 
 FisherArnoldAfterBattleText:
-	text "大人しくつりに"
-	line "もどるよ…"
+	text "大人しくつりを"
+	line "してるよ<……>"
 	done
 
 Route21_MapEvents:

@@ -16,25 +16,27 @@ FuchsiaPokecenterG1CooltrainerFScript:
 	jumptextfaceplayer FuchsiaPokecenterG1CooltrainerFScriptText
 
 FuchsiaPokecenterG1RockerScriptText:
-	text "ポケモンは"
-	line "1ひきだけ育てても"
-	cont "強いトレーナーには"
+	text "<POKEMON>は1ひき"
+	line "だけ育てても強い"
+	cont "<TRAINER>には"
 	para "なれないよ。"
-	para "何ひきかのポケモン"
-	line "をどうじに育てて"
-	para "バランスよく"
-	line "強くするのは"
-	cont "大変だけどね。"
+	para "なんひきかの"
+	line "<POKEMON>をどうじに"
+	cont "育てて"
+	para "バランスよく強く"
+	line "するのは大変だけ"
+	cont "どね。"
 	done
 
 FuchsiaPokecenterG1CooltrainerFScriptText:
-	text "トキワシティの西に"
-	line "細い道があるでしょ？"
-	para "その道のおくにある"
-	line "のがすべてのトレー"
-	cont "ナーを束ねる組織"
-	cont "ーーポケモンリーグ"
-	cont "だよ！"
+	text "トキワシティのに"
+	line "しにほそいみちが"
+	cont "あるでしょ？"
+	para "そのみちのおくにあ"
+	line "るのがすべてのトレ"
+	cont "ーナーをたばねるそ"
+	cont "しきーー<POKEMON>リ"
+	cont "ーグだよ！"
 	done
 FuchsiaPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

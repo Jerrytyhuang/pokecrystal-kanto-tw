@@ -25,37 +25,49 @@ CeladonDeptStore1FElevatorButton:
 
 CeladonDeptStore1FReceptionistText:
 	text "いらっしゃいませ！"
-	line "タマムシデパートで"
-	cont "す"
+	line "タマムシデパートに"
+	cont "ようこそ！"
 
-	para "フロアガイドは"
-	line "カベにはってありま"
-	cont "す"
+	para "かくフロアの案内は"
+	line "みぎのボードを"
+	cont "ごらんください"
 	done
 
 CeladonDeptStore1FGentlemanText:
-	text "このデパートは"
-	line "コガネシティの店と"
-	cont "おなじチェーンよ。"
+	text "しまいてんのコガネ"
+	line "ひゃっかてんにあわ"
+	cont "せてこのデパートも"
+	cont "かいそう下らしいよ"
 
-	para "おなじじきに"
-	line "りニューアルしたの。"
+	para "おなじじきにり"
+	line "ニューアルしたの。"
 	done
 
 CeladonDeptStore1FTeacherText:
-	text "はじめてきたんだ。"
-	line "ここへね。"
+	text "はじめてきたけ"
+	line "ど<……>すごく大きく"
+	cont "てまよっちゃいそう"
+	cont "だわ！"
 
-	para "ひろいなあ……"
+	para "ひろいなあ<……>"
 
 	para "まよいそうで"
 	line "こわいな。"
 	done
 
 CeladonDeptStore1FDirectoryText:
-	text "1階 サービス"
+	text "1かい<……>サービス"
+	line "·カウンター2か"
+	cont "い<……><TRAINER>ズ"
+	cont "·ショップ3か"
+	cont "い<……>わざマシン·"
+	cont "ショップ4かい<……>"
+	cont "ワイズマン·ギフト"
+	cont "5かい<……>ドラッグ"
+	cont "·ストア6かい<……>"
+	cont "いこいのひろば"
 
-	para "2階 トレーナー"
+	para "2階 <TRAINER>"
 
 	para "3階 わざマシン"
 	line " コーナー"

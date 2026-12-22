@@ -1,51 +1,51 @@
 AnthonyAskNumber1Text:
-	text "ところでオレ山おと"
-	line "こ。山やどうくつに"
-	cont "よくいくんだ。"
+	text "ところでオレやまお"
+	line "とこ。やまやどうく"
+	cont "つによくいくんだ。"
 
-	para "たまにめずらしいポ"
-	line "ケモンをみかける"
-	cont "よ。"
+	para "たまにめずらしい"
+	line "<POKEMON>をみか"
+	cont "けるよ。"
 
-	para "こんど見つけたら"
-	line "電話で教えて"
-	cont "あげよう。"
+	para "こんど見つけたらで"
+	line "んわで教えてあげ"
+	cont "よう。"
 
-	para "電話番号"
-	line "交換しないか？"
+	para "電話番号交換しな"
+	line "いか？"
 	done
 
 AnthonyAskNumber2Text:
-	text "めずらしいポケモン"
-	line "見つけたら電話する"
-	cont "よ"
+	text "めずらしい<POKEMON>"
+	line "見つけたらでんわ"
+	cont "するよ"
 
-	para "電話番号"
-	line "交換しないか？"
+	para "電話番号交換しな"
+	line "いか？"
 	done
 
 AnthonyNumberAcceptedText:
-	text "まっててくれよ。め"
-	line "ずらしいポケモンを"
-	cont "みつけてやるから"
-	cont "な！"
+	text "ま<TM>てくれよ。"
+	line "めずらしい<POKEMON>"
+	cont "を見つけてやるか"
+	cont "らな！"
 	done
 
 AnthonyNumberDeclinedText:
-	text "つれないなあ。まあ"
-	line "山にのぼるとする"
-	cont "か……"
+	text "つれないなあ。"
+	line "まあやまにのぼると"
+	cont "するか<……>"
 	done
 
 AnthonyPhoneFullText:
-	text "電話ちょうがいっぱ"
-	line "いでとうろくできな"
-	cont "いみたいだぞ。"
+	text "電話帳がいっぱいで"
+	line "とうろくできないみ"
+	cont "たいだぞ。"
 	done
 
 AnthonyRematchText:
-	text "よし、きまりだ！"
+	text "よしきまりだ！"
 
-	para "オレもポケモンもた"
+	para "オレも<POKEMON>もた"
 	line "のしみにしてるぜ！"
 	done

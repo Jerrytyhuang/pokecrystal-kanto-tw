@@ -1,10 +1,10 @@
-	db "人がた@" ; species name
+	db "ひとがた@" ; species name
 	dw 14, 406 ; height (dm), weight (hg)
 
 	db   "いくつかのなきごえ"
-	next "パターンをもってい"
+	next "パターンをも<TM>い"
 	next "る。それぞれのなき"
 
 	page "ごえにいみがこめら"
-	next "れているらしいの"
+	next "れ<WATASHI>らしいの"
 	next "だ。@"

@@ -68,13 +68,13 @@ CeruleanMelanieG1SandshrewScript:
 
 
 CeruleanMelanieG1Text1:
-	text "けがをしたポケモン"
-	line "を保護しているの。"
+	text "けがをした<POKEMON>"
+	line "をほごし<WATASHI>の。"
 	para "このフシギダネも"
-	line "元気になったわ。"
-	para "あとは優しいトレー"
-	line "ナーに育ててほしい"
-	cont "の。"
+	line "元気にな<KOUGEKI>わ。"
+	para "あとは優しい"
+	line "<TRAINER>に育てて"
+	cont "ほしいの。"
 	done
 
 CeruleanMelanieG1Text2:
@@ -83,18 +83,18 @@ CeruleanMelanieG1Text2:
 	done
 
 CeruleanMelanieG1Text3:
-	text "フシギダネを大事に"
-	line "ね！"
+	text "フシギダネをだいじ"
+	line "にね！"
 	done
 
 CeruleanMelanieG1Text4:
-	text "フシギダネ元気か"
-	line "な？"
+	text "フシギダネ"
+	line "元気かな？"
 	done
 
 CeruleanMelanieG1Text5:
-	text "あら……それは残念ね"
-	line "……"
+	text "あら<……>それは"
+	line "残念ね<……>"
 	done
 
 CeruleanMelanieG1BulbasaurText:
@@ -103,8 +103,8 @@ CeruleanMelanieG1BulbasaurText:
 	done
 
 CeruleanMelanieG1OddishText:
-	text "ナゾノクサ「ゾノ"
-	line "ー」"
+	text "ナゾノクサ"
+	line "「ゾノー」"
 	done
 
 CeruleanMelanieG1SandshrewText:

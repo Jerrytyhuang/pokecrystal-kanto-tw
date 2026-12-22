@@ -1,33 +1,33 @@
 TiffanyAskNumber1Text:
-	text "やあ！ピッピって"
-	line "好き？"
+	text "やあ！ピッピ<TM>"
+	line "すき？"
 
-	para "とってもかわいい"
-	line "わよね？"
+	para "と<TM>もかわいいわ"
+	line "よね？"
 
-	para "きっとなかよく"
-	line "なれると思うわ！"
+	para "きっとなかよくなれ"
+	line "ると思うわ！"
 
-	para "電話番号を"
-	line "教えて！ピッピの"
-	cont "お話ししましょう！"
+	para "電話番号を教えて！"
+	line "ピッピのおはなしし"
+	cont "ましょう！"
 	done
 
 TiffanyAskNumber2Text:
-	text "電話番号を"
-	line "教えて！ピッピの"
-	cont "お話ししましょう！"
+	text "電話番号を教えて！"
+	line "ピッピのおはなしし"
+	cont "ましょう！"
 	done
 
 TiffanyNumberAcceptedText:
-	text "わたしのピッピとっ"
-	line "てもかわいいでしょ"
+	text "私のピッピと<TM>も"
+	line "かわいいでしょ"
 	done
 
 TiffanyNumberDeclinedText:
 	text "あ…そう。話したく"
-	line "なったらまた"
-	cont "声をかけてね。"
+	line "な<KOUGEKI>らまたこえを"
+	cont "かけてね。"
 	done
 
 TiffanyPhoneFullText:
@@ -38,18 +38,18 @@ TiffanyPhoneFullText:
 TiffanyRematchText:
 	text "きてくれたのね！"
 
-	para "ピッピ、がんばって"
+	para "ピッピがんば<TM>"
 	done
 
 TiffanyGiftText:
-	text "時間かかったね。"
-	line "これを見て！"
+	text "時間かか<KOUGEKI>ね。"
+	line "これをみて！"
 
 	para "かわいいでしょ？"
 	line "ピンクのリボンよ。"
 	done
 
 TiffanyPackFullText:
-	text "あらら、バッグが"
+	text "あららバッグが"
 	line "いっぱいみたいね。"
 	done

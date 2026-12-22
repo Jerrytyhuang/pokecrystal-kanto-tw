@@ -44,44 +44,42 @@ Route32Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route32Pokecenter1FCooltrainerFText
 
 Route32Pokecenter1FFishingGuruText_Question:
-	text "ここはいい"
-	line "つりスポットだぞ。"
-	para "つってる人を"
+	text "<KOKO_WA>いいつり"
+	line "スポットだぞ。"
+	para "つ<TM>るひとを"
 	line "みただろ？きみは？"
-	para "つりざおを"
-	line "やろうか？"
+	para "つりざおをや"
+	line "ろうか？"
 	done
 
 Route32Pokecenter1FFishingGuruText_Yes:
-	text "へへっ、"
-	line "きいてうれしいぜ。"
-	para "これできみも"
-	line "つりびとだ！"
+	text "へへっきいてうれし"
+	line "いぜ。"
+	para "これできみもつりび"
+	line "とだ！"
 	done
 
 Route32Pokecenter1FFishingGuruText_GiveOldRod:
 	text "つりは最高だ！"
-	para "みずさえあれば"
-	line "うみでも"
-	cont "かわでもさおを"
+	para "みずさえあればうみ"
+	line "でもかわでもさおを"
 	cont "だしてみよう。"
 	done
 
 Route32Pokecenter1FFishingGuruText_No:
-	text "おお。"
-	line "ざんねんだ……"
+	text "おお。残念だ<……>"
 	done
 
 Route32Pokecenter1FFishingGuruText_After:
-	text "よお、こぞう。"
+	text "よおこぞう。"
 	line "つれてるかい？"
 	done
 
 Route32Pokecenter1FCooltrainerFText:
-	text "ポケモンになにを"
-	line "もたせようかな？"
-	para "こうげきりょくが"
-	line "あがる道具がいいな。"
+	text "<POKEMON>になにをも"
+	line "たせようかな？"
+	para "こうげきりょくがあ"
+	line "がる道具がいいな。"
 	done
 
 Route32Pokecenter1F_MapEvents:

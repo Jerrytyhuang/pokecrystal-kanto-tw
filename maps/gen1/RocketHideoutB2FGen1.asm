@@ -552,21 +552,21 @@ HideoutB2FSpinMove36:
 	step_end
 
 TrainerHideoutB2FRocketSeenText:
-	text "ボスが言うにはシル"
-	line "フスコープがあれば"
-	cont "ゆうれいが見えるそ"
-	cont "うだ！"
+	text "ボスがゆうには"
+	line "シルフスコープが"
+	cont "あればゆうれいが"
+	cont "みえるそうだ！"
 	done
 
 TrainerHideoutB2FRocketBeatenText:
-	text "降参だ！"
+	text "こうさんだ！"
 	done
 
 TrainerHideoutB2FRocketAfterText:
-	text "アジトは地下4階ま"
-	line "であるんだぜ。ボス"
-	cont "の所までたどり着け"
-	cont "るかな？"
+	text "アジトはちか4か"
+	line "いまであるんだぜ。"
+	cont "ボスのところまで"
+	cont "たどりつけるかな？"
 	done
 RocketHideoutB2FGen1_MapEvents:
 	db 0, 0 ; filler

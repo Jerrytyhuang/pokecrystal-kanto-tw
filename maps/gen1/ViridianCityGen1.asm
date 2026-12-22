@@ -98,100 +98,102 @@ ViridianCityG1TrainerTips2:
 ViridianCityG1Youngster1Text:
 	text "こしのベルトに"
 	line "モンスターボール！"
-	para "きみもポケモンを"
-	line "もってるんだな！"
+	cont "きみも<POKEMON>を"
+	cont "持<TM>るんだな！"
+	para "いつでもどこでも"
+	line "いっしょにいられる"
+	cont "のはいいことだな！"
 	para "いつでもどこでも"
 	line "いっしょにいられる"
 	cont "のは"
 	done
 
 ViridianCityG1GymClosedText:
-	text "いいことだな！"
-	line "このジムはずっと"
-	para "しまっているんだ。"
+	text "このジムはずっと"
+	line "しま<TM>るんだ。"
+	cont "リーダーはだれなん"
+	cont "だろうね？"
+	para "しまっ<WATASHI>んだ。"
 	line "リーダーはだれ"
 	done
 
 ViridianCityG1LeaderReturnedText:
-	text "なんだろうね？トキ"
-	line "ワジムのリーダーが"
+	text "トキワジムの"
+	line "リーダーがもど<TM>"
+	cont "きたぞ！"
 	done
 
 ViridianCityG1CaterpillarQuestionText:
-	text "もどってきたぞ！2"
-	line "種類のむしのちがい"
-	cont "をしりたいかい？"
+	text "2種類のむしのちが"
+	line "いをしり大会？"
 	done
 
 ViridianCityG1OkThenText:
-	text "そうか、ならいい"
-	line "よ！"
+	text "そうかならいいよ！"
 	done
 
 ViridianCityG1CaterpillarAnswerText:
 	text "キャタピーはどくな"
-	line "し、ビードルはどく"
-	cont "もちだ。"
-	para "どくばりに"
-	line "きをつけろよ！"
+	line "しビードルはどくも"
+	cont "ちだ。"
+	para "どくばりにきを"
+	line "つけろよ！"
 	done
 
 ViridianCityG1GirlCoffeeText:
-	text "ちょっとおじいちゃ"
-	line "ん！そんなにおこら"
-	cont "ないでよ！"
-	para "あさのコーヒーをま"
-	line "だのんでないのよ。"
+	text "ちょっとおじい"
+	line "ちゃん！そんなに"
+	cont "おこらないでよ！"
+	para "朝のコーヒーをまだ"
+	line "のんでないのよ。"
 	done
 
 ViridianCityG1GirlForestText:
-	text "ニビシティにかいも"
-	line "のにいくときはいつ"
-	cont "も"
+	text "ニビシティにか"
+	line "いものにいくときは"
+	cont "いつも"
 	para "トキワのもりを"
-	line "とおるのよ。"
+	line "通るのよ。"
 	done
 
 ViridianCityG1PrivatePropertyText:
-	text "ここはとおれない"
-	line "ぞ！"
+	text "<KOKO_WA>通れないぞ！"
 	para "しゆうちだ！"
 	done
 
 ViridianCityG1HadMyCoffeeText:
-	text "ああ、コーヒーをの"
-	line "んですっきりした"
-	cont "よ！"
-	para "とおっていいぞ！"
+	text "ああコーヒーをのん"
+	line "ですっきりしたよ！"
+	para "通<TM>いいぞ！"
 	line "さっきはごめんな。"
-	para "ずかんをもってるの"
+	para "ずかんを持<TM>るの"
 	line "か。たくさんつかま"
 	cont "えてうめるんだぞ！"
 	done
 
 ViridianCityG1GymLockedText:
 	text "ジムのとびらはかぎ"
-	line "がかかっている……"
+	line "がかかっ<WATASHI><……>"
 	done
 
 ViridianCityG1TrainerTips1Text:
 	text "おとくなけいじばん"
 	para "たくさんつかまえて"
-	line "コレクションしよ"
-	cont "う！"
-	para "おおいほどたたかい"
-	line "がらくになる！"
+	line "コレクションし"
+	cont "よう！"
+	para "おおいほどた高いが"
+	line "らくになる！"
 	done
 
 ViridianCityG1TrainerTips2Text:
 	text "おとくなけいじばん"
-	para "ポケモンのワザは"
-	line "ピーピーできまって"
-	cont "いる。制限があるん"
-	cont "だ。"
-	para "ピーピーを回復する"
-	line "にはセンターで"
-	cont "やすませよう！"
+	para "<POKEMON>のワザは"
+	line "ピーピーできま<TM>"
+	cont "いる。せいげんが"
+	cont "あるんだ。"
+	para "ピーピーを回復す"
+	line "るにはセンターでや"
+	cont "すませよう！"
 	done
 
 ViridianCityGen1_MapEvents:

@@ -308,186 +308,201 @@ TinTower1FSage3EntersMovement:
 	step_end
 
 TinTower1FEusineSuicuneText:
-	text "ミナキ:すばらしい！"
-	cont "さいこうだ！"
+	text "ミナキ「すごい！"
+	line "すごすぎる！"
 
-	para "こんなすごい勝負は"
-	line "はじめてみた。"
+	para "こんな素晴らしいた"
+	line "高いをみたのはは"
+	cont "じめてだかんげき"
+	cont "したよ"
 
-	para "むねがアツくなる"
-	line "たたかいだったよ。"
+	para "スイクンもすご"
+	line "か<KOUGEKI>が<PLAYER>"
+	cont "もすごか<KOUGEKI>ぜ！"
 
-	para "スイクンもすごいけ"
-	line "ど"
-	cont "<PLAYER>、きみは"
-	cont "もっとすごい！"
+	para "不思議な力をも"
+	line "つスイクンはに"
+	cont "じいろの<POKEMON>を"
+	cont "よびよせるらしいぜ"
 
-	para "スイクンの不思議な"
-	line "力がにじいろの"
-	cont "ポケモンをよぶとい"
-	cont "う。"
+	para "今回のことでいつの"
+	line "ひかその<POKEMON>が"
+	cont "すがたを見せるかも"
+	cont "しれない"
 
-	para "もしかしたら"
-	line "今日のことで"
-	cont "あらわれるかもな。"
+	para "私も伝説についてい"
+	line "ろいろとしらべてみ"
+	cont "るつもりだ"
 
-	para "もっとふかく伝説を"
-	line "しらべて見るよ。"
+	para "素晴らしいた高いを"
+	line "見せてくれたきみに"
+	cont "かんしゃするぜ"
 
-	para "いい勝負を"
-	line "みせてくれてありが"
-	cont "とう"
+	para "じゃあな"
+	line "<PLAYER>！"
 
-	para "またな、<PLAYER>！"
+	para "またな、"
+	line "<PLAYER>！"
 	done
 
 TinTower1FSage1Text:
-	text "伝説によると……"
+	text "伝説では…"
 
-	para "人とポケモンの"
-	line "心がかよいあうとき"
+	para "ひとと<POKEMON>が"
+	line "心をかよわせるとき"
+	cont "にじいろの<POKEMON>"
+	cont "がまいおりる"
 
-	para "にじいろのポケモン"
-	line "が"
-	cont "まいおりるという…"
-	cont "…"
+	para "というが…"
 
-	para "伝説のポケモンが"
-	line "ぼくら人をためして"
-	cont "いるのかな？"
+	para "伝説の<POKEMON>た"
+	line "ちがひとをためして"
+	cont "いる！"
 	done
 
 TinTower1FSage2Text:
-	text "かねのとうがもえた"
-	line "とき"
-	cont "なもない3びきの"
-	cont "ポケモンがしんだ。"
+	text "かねのとうがや"
+	line "けたときなもない"
+	cont "<POKEMON>たちが"
+	cont "3たいいきたえたら"
+	cont "しいのです悲しいこ"
+	cont "とです"
 
-	para "悲しいことじゃ。"
+	para "ですが…"
 
-	para "しかし……"
+	para "そこににじいろの"
+	line "<POKEMON>"
 
-	para "にじいろのポケモン"
-	line "……"
+	para "すなわち…"
 
-	para "つまり……"
+	para "ホウオウさまがそ"
+	line "らよりあらわれ3た"
+	cont "いの<POKEMON>たちを"
+	cont "よみがえらせました"
 
-	para "ホウオウがまいおり"
-	line "て"
-	cont "3びきのポケモンに"
-	cont "いのちをさずけた。"
+	para "それが…"
 
-	para "それが……"
+	para "スイクンエン"
+	line "テイライコウさまな"
+	cont "のです"
 
-	para "スイクン、"
-	line "エンテイ、"
+	para "そういうはなしを"
+	line "きいております"
 
 	para "ライコウなのじゃ。"
 	done
 
 TinTower1FSage3Text:
-	text "2つのとうは人と"
-	line "ポケモンのゆうじょ"
-	cont "うと"
-	cont "希望をはぐくむため"
-	cont "たてられたという。"
+	text "2つのとうは"
+	line "<POKEMON>と人の"
+	cont "ゆうじょうと希望を"
+	cont "ねが<TM>つくられた"
+	cont "そうじゃ"
 
-	para "700ねんまえのはな"
-	line "し"
-	cont "だがそのおもいはい"
-	cont "まも"
-	cont "かわっておらん。"
+	para "もう700ねんも"
+	line "まえのことじゃが"
+	cont "大切なことじゃ"
 	done
 
 TinTower1FSage4Text1:
-	text "ホウオウがこのスズ"
-	line "の"
-	cont "とうにおりたったぞ！"
+	text "このスズのとうに"
+	line "ホウオウさまが"
+	cont "まいおりたらしい"
 	done
 
 TinTower1FSage5Text1:
-	text "これがおまえを守る。"
-	cont "うけとれ。"
+	text "あなたのみを守るこ"
+	line "れをおもちくだされ"
 	done
 
 TinTower1FSage5Text2:
-	text "さあ、いけ。"
+	text "さあすすみなさい"
 	done
 
 TinTower1FSage6Text1:
-	text "おまえはためされて"
-	line "いるのだ。"
+	text "やはりきみは"
+	line "ためされ<WATASHI>の"
+	cont "じゃろうまよいを"
+	cont "けしてすすむのじゃ"
 
 	para "まよいをすてて"
 	line "まえにすすめ。"
 	done
 
 TinTower1FEusineHoOhText:
-	text "やっぱりな。"
+	text "やっぱり<PLAYER>"
+	line "がにじいろの"
+	cont "<POKEMON>にあえた"
+	cont "んだね"
 
-	para "<PLAYER>ならきっと"
-	line "にじいろのポケモン"
-	cont "に"
-	cont "あえるとおもってた"
-	cont "よ。"
+	para "私がおもいえが"
+	line "いたとおりだ<KOUGEKI>"
 
-	para "すべてぼくの"
-	line "おもったとおりだ。"
+	para "私の研究もすてたも"
+	line "んじゃないな"
 
-	para "研究のせいかも"
-	line "なかなかだろ。"
+	para "もっともっと"
+	line "<POKEMON>のことを"
+	cont "勉強してりっぱな"
+	cont "マニアになるぜ！"
 
-	para "これからもポケモン"
+	para "これからも<POKEMON>"
 	line "を"
 	cont "おいかけるぞ！"
 	done
 
 TinTower1FSage4Text2:
-	text "伝説のポケモンは"
-	line "3つの力をあらわす"
+	text "伝説の<POKEMON>たち"
+	line "にはとうにおちたか"
+	cont "みなり"
 
-	para "とうをうったいかず"
-	line "ち。"
+	para "とうをやきつくした"
+	line "ほのお"
 
-	para "とうをやいたほのお。"
+	para "とうのほのおを"
+	line "けしたあめ"
 
-	para "ひをけしたあめ……"
+	para "この3つの力がや"
+	line "どっ<WATASHI>といわれ"
+	cont "<WATASHI>"
 	done
 
 TinTower1FSage5Text3:
-	text "伝説のポケモンが"
-	line "あらわれたとき……"
+	text "伝説の<POKEMON>が"
+	line "たんじょうしたと"
+	cont "きのことです"
 
-	para "みた人はみんな"
-	line "おそれおののいた。"
+	para "それを見ていた人た"
+	line "ちはかれらをおそれ"
 
-	para "さらに……"
+	para "そして<……>"
 
-	para "むだとはしらずに"
-	line "こうげきしたものも"
-	cont "いた"
+	para "むりなこうげきを"
+	line "するものまであらわ"
+	cont "れたそうです"
 
-	para "伝説のポケモンは"
-	line "それをしってひとび"
-	cont "とを"
-	cont "はなれていった。"
+	para "自分たちの力を"
+	line "知<TM>いた伝説の"
+	cont "<POKEMON>たちは"
 	done
 
 TinTower1FSage6Text2:
-	text "スイクンとホウオウ"
-	line "は"
-	cont "とくにしたしいと"
-	cont "いわれている。"
+	text "伝説の<POKEMON>の"
+	line "中でもスイクン"
+	cont "さまはもっとも"
+	cont "ホウオウさまに"
+	cont "近いそんざいと"
+	cont "いわれておるのじゃ"
 
-	para "アンノーンとも"
-	line "かんけいがあるらし"
-	cont "い。"
+	para "そしてまた"
+	line "アンノーンという"
+	cont "<POKEMON>ともなにか"
+	cont "つながりがあるらし"
+	cont "いときいておる"
 
-	para "アンノーンとスイク"
-	line "ンは"
-	cont "きっと不思議な"
-	cont "きずなでむすばれて"
-	cont "る。"
+	para "アンノーンという"
+	line "<POKEMON>もスイクン"
+	cont "さまもともに"
 	done
 
 TinTower1F_MapEvents:

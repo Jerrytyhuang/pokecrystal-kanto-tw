@@ -132,78 +132,89 @@ FastShipLazySailorLeavesMovement2:
 	step_end
 
 CooltrainermSeanSeenText:
-	text "カントーで"
-	line "じつりょくをためす。"
+	text "カントーへい<TM>"
+	line "うでだめしをするん"
+	cont "だよ！"
 	done
 
 CooltrainermSeanBeatenText:
-	text "くやしいなあ！"
+	text "かちたか<KOUGEKI><……>！"
 	done
 
 CooltrainermSeanAfterBattleText:
-	text "ジョウトのトレーナ"
-	line "ー"
-	cont "もカントーのジムに"
-	cont "ちょうせんできるぞ。"
+	text "ジョウトの"
+	line "<TRAINER>でも"
+	cont "カントーのジム"
+	cont "りーダーと戦うこと"
+	cont "ができるのさ！"
 	done
 
 CooltrainerfCarolSeenText:
-	text "チャンピオンめざし"
-	line "て"
-	cont "しゅぎょうちゅうだ！"
+	text "あたしも"
+	line "チャンピオンを"
+	cont "めざしてがんば<TM>"
+	cont "るの！"
 	done
 
 CooltrainerfCarolBeatenText:
-	text "いったいなにが"
-	line "ちがうんだろう？"
+	text "あたしとあなたなに"
+	line "がちがうの<……>！？"
 	done
 
 CooltrainerfCarolAfterBattleText:
-	text "いつかぜったいに"
-	line "かってみせるぞ！"
+	text "いつかきっとあなた"
+	line "にか<TM>見せるわ！"
 	done
 
 PokemaniacEthanSeenText:
-	text "アオイちゃんって"
-	line "しってる？"
-	cont "カントーの"
-	cont "にんきディージェイ"
-	cont "なのよ。"
+	text "カントーのにんき"
+	line "ディージェイりりス"
+	cont "ちゃんを知<TM>る？"
 	done
 
 PokemaniacEthanBeatenText:
-	text "きゃあああ！"
+	text "うぎゃーっ！"
 	done
 
 PokemaniacEthanAfterBattleText:
-	text "アオイもいいけど"
-	line "やっぱりクルミよね！"
+	text "りりスちゃんも"
+	line "いいけどクルミ"
+	cont "ちゃんサイコー！"
+	cont "ジョウトのラジオを"
+	cont "ききたい！"
 
 	para "ジョウトのラジオも"
 	line "きいてみたいなあ！"
 	done
 
 HikerNolandSeenText:
-	text "一人かい？"
-	line "勝負しようぜ！"
+	text "キミは一人か！？"
+	line "じゃあ<POKEMON>"
+	cont "勝負だ！"
 	done
 
 HikerNolandBeatenText:
-	text "手ごわすぎるぞ！"
+	text "つよすぎーっ！"
 	done
 
 HikerNolandAfterBattleText:
-	text "カントーにのぼりが"
-	line "い"
-	cont "のあるやまはあるか"
-	cont "な？"
+	text "私をまんぞくさせ"
+	line "るようなけわしい"
+	cont "山がカントーにも"
+	cont "あるんだろうか？"
 	done
 
 SailorStanlySeenText:
-	text "ああ、ふなのりだ"
-	line "とも。"
+	text "いかにもオレは"
+	line "ふなのりだ！しか"
+	cont "しサボ<TM>いたわ"
+	cont "けじゃない！だれも"
+	cont "いないへやだ<KOUGEKI>か"
+	cont "らちょっとひるね"
+	cont "してただけだ<……>！"
 
-	para "サボってなんかない！"
+	para "ええい！<POKEMON>"
+	line "勝負だ！"
 
 	para "このへやが"
 	line "相手宝"
@@ -214,50 +225,53 @@ SailorStanlySeenText:
 	done
 
 SailorStanlyBeatenText:
-	text "ごめんなさい！"
-	line "ぼくがわるかった！"
+	text "すまん！オレが"
+	line "わるか<KOUGEKI>！"
 	done
 
 SailorStanlyAfterBattleText:
-	text "ふなのりは毎日"
-	line "体力勝負で"
-	cont "つかれるんだ！"
+	text "ふなのりはちから"
+	line "仕事ほんとにつか"
+	cont "れるんだよ<……>"
 	done
 
 GentlemanEdwardSeenText:
-	text "しまった、大切な"
-	line "ものをなくした。"
+	text "うーむこま<KOUGEKI>だい"
+	line "じなものをなくして"
+	cont "しま<KOUGEKI>"
 	done
 
 GentlemanEdwardBeatenText:
-	text "……みつからない…"
-	line "…"
+	text "み<……>みつからな"
+	line "い<……>！"
 	done
 
 GentlemanEdwardAfterBattleText:
-	text "もうあきらめた。"
-	line "さがさなくていい、"
-	cont "わすれてくれ！"
+	text "しょうがない"
+	line "あきらめるか"
+	cont "あーキミキミ！さが"
+	cont "さなくていいからね"
+	cont "忘れてくれたまえ！"
 	done
 
 BurglarCoreySeenText:
-	text "ヤッホー！"
-	line "もうけたぜ！"
+	text "いえーいっ！"
+	line "ラッキー！"
 	done
 
 BurglarCoreyBeatenText:
-	text "ついてない！"
-	line "まけた！"
+	text "負けたのは"
+	line "アンラッキー！"
 	done
 
 BurglarCoreyAfterBattleText:
-	text "ここでキレイな"
-	line "コインをひろったん"
-	cont "だ"
+	text "キレイなコインを"
+	line "へやでひろっ"
+	cont "ちゃ<KOUGEKI>よ"
 
-	para "だれかおとしたのか"
-	line "な"
-	cont "……"
+	para "前にこのへやをつ"
+	line "か<TM>たきゃくがお"
+	cont "としたのかな<……>？"
 	done
 
 FastShipCabins_NNW_NNE_NE_MapEvents:

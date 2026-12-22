@@ -44,19 +44,20 @@ Route22GateG1PushBackMovement:
 
 
 Route22GateG1NoBadgeText:
-	text "本当の実力を持つ"
-	line "トレーナーだけが"
-	cont "ここを通れるのだ。"
+	text "本当の実力をもつ"
+	line "<TRAINER>だけがこ"
+	cont "こをとおれるのだ。"
 	para "まだグレーバッジを"
-	line "持っておらぬな！"
-	para "決まりは決まりだ通"
-	line "すわけにはいかぬ。"
+	line "持<TM>おらぬな！"
+	para "きまりはきまりだと"
+	line "おすわけには"
+	cont "いかぬ。"
 	done
 
 Route22GateG1GoAheadText:
 	text "おおっ！"
 	line "グレーバッジだな！"
-	cont "さあ通ってよし！"
+	cont "さあかよ<TM>よし！"
 	done
 Route22GateGen1_MapEvents:
 	db 0, 0 ; filler

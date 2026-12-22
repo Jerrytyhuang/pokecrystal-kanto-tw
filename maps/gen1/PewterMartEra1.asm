@@ -20,17 +20,16 @@ PewterMartG1SuperNerdScript:
 
 PewterMartG1YoungsterScriptText:
 	text "あやしいおじさんに"
-	line "変なさかなポケモン"
-	cont "をかわされたんだ！"
-	para "ものすごくよわくて"
+	line "へんな魚<POKEMON>を"
+	cont "かわされたんだ！"
+	para "ものすごく弱くて"
 	line "500円もしたのに！"
 	done
 
 PewterMartG1SuperNerdScriptText:
 	text "いっしょうけんめい"
-	line "そだてれば、よわく"
-	cont "てもいいことがある"
-	cont "さ！"
+	line "そだてれば弱くても"
+	cont "いいことがあるさ！"
 	done
 PewterMartEra1_MapEvents:
 	db 0, 0 ; filler

@@ -1,65 +1,59 @@
 ArnieAnswerPhoneText:
-	text "もしもし、こちら"
-	line "@"
+	text "もしもしこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "……あれ、<PLAY_G>？"
-	line "よお！"
+	para "<……>あれ"
+	line "<PLAY_G>？よお！"
 	done
 
 ArnieAnswerPhoneDayText:
-	text "もしもし、こちら"
-	line "@"
+	text "もしもしこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "……あれ、<PLAY_G>？"
-	line "よお！"
+	para "<……>あれ"
+	line "<PLAY_G>？よお！"
 	done
 
 ArnieAnswerPhoneNiteText:
-	text "もしもし、こちら"
-	line "@"
+	text "もしもしこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "……あれ、<PLAY_G>？"
-	line "よお！"
+	para "<……>あれ"
+	line "<PLAY_G>？よお！"
 	done
 
 ArnieGreetText:
-	text "もしもし？"
-	line "オレだ、@"
+	text "もしもし？オレだ@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>、なにして"
-	line "るんだ？"
+	para "<PLAY_G>なに"
+	line "してるんだ？"
 	done
 
 ArnieGreetDayText:
-	text "もしもし？"
-	line "オレだ、@"
+	text "もしもし？オレだ@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>、いま"
-	line "どこにいるんだ？"
+	para "<PLAY_G>いまどこ"
+	line "にいるんだ？"
 	done
 
 ArnieGreetNiteText:
-	text "もしもし？"
-	line "オレだ、@"
+	text "もしもし？オレだ@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>、まだ"
-	line "おきてるか？"
+	para "<PLAY_G>まだ"
+	line "起きてるか？"
 	done
 
 ArnieGenericText:
-	text "きみのポケモンきっ"
-	line "とつよくなっただろ"
-	cont "うな。"
+	text "きみの<POKEMON>"
+	line "きっと強くな<KOUGEKI>だ"
+	cont "ろうな。"
 	done

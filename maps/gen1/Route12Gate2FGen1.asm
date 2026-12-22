@@ -32,30 +32,30 @@ Route12Gate2FG1BrunetteGirlScript:
 
 Route12Gate2FG1LeftBinocularsText:
 	text "望遠鏡をのぞいた。"
-	para "男がつりをしてい"
-	line "る！"
+	para "おとこがつりを"
+	line "し<WATASHI>！"
 	done
 
 Route12Gate2FG1RightBinocularsText:
 	text "望遠鏡をのぞいた。"
-	para "ポケモンタワーだ！"
+	para "<POKEMON>タワーだ！"
 	done
 
 Route12Gate2FG1GirlText:
-	text "わたしのポケモンの"
-	line "お墓がタワーにあ"
-	cont "る。"
+	text "私の<POKEMON>のおは"
+	line "かがタワーにある。"
 	para "このわざマシンを"
-	line "あげよう。もう"
-	cont "使わないからね……"
+	line "あげよう。もうつか"
+	cont "わないからね<……>"
 	done
 
 Route12Gate2FG1SwiftText:
-	text "わざマシン39はス"
-	line "ピードスターだよ。"
-	para "命中率が高くて"
-	line "負けられない勝負で"
-	cont "とても役立つよ。"
+	text "わざマシン39は"
+	line "スピードスター"
+	cont "だよ。"
+	para "命中りつがたかくて"
+	line "まけられない勝負で"
+	cont "とてもやくだつよ。"
 	done
 Route12Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

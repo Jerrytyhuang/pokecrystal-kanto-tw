@@ -239,218 +239,246 @@ SSAquaGrandpaApproachesPlayerMovement:
 	step_end
 
 SSAquaCaptainExhaustingText:
-	text "ふう！きてくれて"
-	line "ありがとうよ。"
+	text "いやーたす"
+	line "か<KOUGEKI>よ！"
 
-	para "あのこに"
-	line "つかれたよ。"
+	para "あの女の子のあそび"
+	line "相手をするのにつか"
+	cont "れてこま<TM>いたと"
+	cont "ころなんだ"
 	done
 
 SSAquaCaptainHowDoYouLikeText:
-	text "アクアごうの"
-	line "のりごこちはどうだ"
-	cont "い？"
+	text "わがアクアごうの"
+	line "のりごこちはどう"
+	cont "だい！？海のうえを"
+	cont "すべるように"
 
-	para "なみのうえをすべる"
-	line "ようだろう！"
+	para "走<TM>いくだろう！"
 	done
 
 SSAquaCantFindGranddaughterText:
-	text "ああ、こんにちは…"
-	line "…"
+	text "やあキミかあ<……>"
+	line "まごがみつからない"
+	cont "んだよ<……>"
 
-	para "まだまごむすめが"
-	line "みつからないんだ。"
+	para "船のどこかにいるな"
+	line "らそんなに心配じゃ"
+	cont "ないが元気のいい"
+	cont "女の子だからだれか"
+	cont "にめいわくをか"
+	cont "け<WATASHI>かもそう"
+	cont "思うと心配だ<……>"
 
 	para "ふねの中にいれば"
-	line "いいんだが……"
+	line "いいんだが<……>"
 
 	para "元気なこだし"
 	line "だれかにめいわく"
 	cont "かけていないか心配"
 	cont "で"
-	cont "……"
+	cont "<……>"
 	done
 
 SSAquaEntertainedGranddaughterText:
-	text "<PLAY_G>だね？"
-	line "まごのあそび相手を"
-	cont "してくれたそうだね。"
+	text "ええと<PLAY_G>"
+	line "だ<KOUGEKI>かねまごと"
+	cont "遊んでくれたそう"
+	cont "だねありがとう！"
+	cont "私からもおれいを"
+	cont "いわせてくれ"
 
 	para "ありがとう！"
 	done
 
 SSAquaGrandpaHaveThisText:
-	text "そうだ！おれいに"
-	line "これをうけとってく"
-	cont "れ！"
+	text "そうだ！もしよ"
+	line "か<KOUGEKI>らこれをも"
+	cont "ら<TM>くれないか！"
 	done
 
 SSAquaGrandpaTravellingText:
-	text "世界じゅうを"
-	line "たびしているんだ。"
+	text "私たちは世界じゅう"
+	line "をたびしてまわ<TM>"
+	cont "いるんだよ"
 	done
 
 SSAquaGranddaughterCaptainPlayWithMeText:
-	text "せんちょう、"
-	line "遊んで！"
-	cont "ねえ、いいでしょ？"
+	text "船長さんあたしと"
+	line "遊んでー！"
 
-	para "つまんないよ！"
-	line "もっとあそびたい！"
+	para "つまんなーい！"
+	line "もっとあそびたい"
+	cont "よー！"
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "やあ！遊んでくれる？"
+	text "ねえねえあたしと"
+	line "遊んでくれる？<……>"
+	cont "えっ！おじいちゃん"
+	cont "が心配してる？じゃ"
+	cont "ああたしかえる！"
+	cont "おじいちゃんとこか"
+	cont "える！"
 
-	para "……えっ！"
+	para "<……>えっ！"
 
 	para "じいちゃんが心配？"
 
-	para "はやくもどらなきゃ！"
+	para "はやくもどらな"
+	line "きゃ！"
 
 	para "おじいちゃんのとこ"
 	line "へ！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
-	text "おじいちゃん、"
-	line "ここよ！"
-	cont "せんちょうとお兄ち"
-	cont "ゃん"
-	cont "と遊んでいた"
-	cont "の！"
+	text "おじいちゃんただい"
+	line "まー！船長さんとー"
+	cont "おにいちゃんとー"
+	cont "遊んでたのー！"
 	done
 
 SSAquaGranddaughterWasPlayingFText:
-	text "おじいちゃん、"
-	line "ここよ！"
-	cont "せんちょうとお姉ち"
-	cont "ゃん"
-	cont "と遊んでいた"
-	cont "の！"
+	text "おじいちゃんただい"
+	line "まー！船長さんとー"
+	cont "おねえちゃんとーお"
+	cont "はなししてたのー！"
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "たのしかったよ！"
+	text "みんなとあそべ"
+	line "てすっごくたの"
+	cont "しか<KOUGEKI>！"
 	done
 
 PokefanmColinSeenText:
-	text "おおい、こぞう！"
-	line "勝負するか？"
+	text "おじさんと勝負し"
+	line "よう！"
 	done
 
 PokefanmColinBeatenText:
-	text "強いな！"
+	text "強いなあ！"
 	done
 
 PokefanmColinAfterBattleText:
-	text "一人でたびかい？"
+	text "きみは一人たびか"
+	line "い？お母さん"
+	cont "心配してない？"
 
 	para "ママは心配しない？"
 	done
 
 TwinsMegandpeg1SeenText:
-	text "あかちゃんあつかい"
-	line "するなよ！"
+	text "ちびっこだと思<TM>"
+	line "るですか？そんなこ"
+	cont "とないんだからあ"
 	done
 
 TwinsMegandpeg1BeatenText:
-	text "ああん、まけた！"
+	text "あらまけちゃ<KOUGEKI>！"
 	done
 
 TwinsMegandpeg1AfterBattleText:
-	text "女の子にあかちゃん"
-	line "なんてしつれいだぞ！"
+	text "ちびっこ<TM>よびか"
+	line "た子供にたいしてし"
+	cont "つれいだもん！"
 	done
 
 TwinsMegandpeg2SeenText:
-	text "あかちゃんじゃない"
-	line "わ！"
+	text "あたしたちちびっ"
+	line "こじゃないですう"
+	cont "そんなのレディに"
+	cont "しつれいですう"
 
 	para "レディにたいして"
 	line "しつれいよ！"
 	done
 
 TwinsMegandpeg2BeatenText:
-	text "ああん、まけた！"
+	text "あらまけちゃ<KOUGEKI>！"
 	done
 
 TwinsMegandpeg2AfterBattleText:
-	text "子供でも大人より"
-	line "かしこいこともね！"
+	text "絶対子供のほうが"
+	line "かしこいときが"
+	cont "あるんだもん！"
 	done
 
 PsychicRodneySeenText:
-	text "しっ！ラジオでんぱ"
-	line "を"
-	cont "頭がうけとってる！"
+	text "むむ！ボクの"
+	line "ずのうがでんぱを"
+	cont "キャッチした！"
 	done
 
 PsychicRodneyBeatenText:
-	text "……きこえてきたぞ！"
+	text "<……>なにかきこ"
+	line "える！"
 	done
 
 PsychicRodneyAfterBattleText:
-	text "なるほど、ふねでも"
+	text "そうか高速船の中は"
 	line "ジョウトのラジオが"
-	cont "きけるんだな。"
+	cont "きけるんだ！"
 	done
 
 PokefanmJeremySeenText:
-	text "どう？わたしの"
-	line "ポケモンきれいよね？"
+	text "どう？わがはいの"
+	line "<POKEMON>と<TM>も"
+	cont "キレイだろう？"
 	done
 
 PokefanmJeremyBeatenText:
-	text "ああっ！うつくしい"
-	line "わたしのポケモンが！"
+	text "ああ<……>！せっか"
+	line "くキレイに下のに！"
 	done
 
 PokefanmJeremyAfterBattleText:
-	text "けづやサロンで"
-	line "きれいにしてあげ"
-	cont "なくちゃ！"
+	text "<POKEMON>びようし"
+	line "つでまたキレイに"
+	cont "してもらおう！"
 	done
 
 PokefanfGeorgiaSeenText:
-	text "デパートでかいもの"
-	line "してから……"
+	text "ひゃっかてんで"
+	line "おかいもの！それか"
+	cont "らね<……>"
 	done
 
 PokefanfGeorgiaBeatenText:
-	text "あれ、なんだったっ"
-	line "け？"
-	cont "わすれちゃったわ。"
+	text "なんだ<KOUGEKI>か"
+	line "しら<……>？"
 	done
 
 PokefanfGeorgiaAfterBattleText:
-	text "そうだ！そだてやに"
-	line "あずけたポケモンを"
-	cont "むかえにいかなきゃ！"
+	text "そうそうそだてや"
+	line "さんにあずけた"
+	cont "<POKEMON>ひきとりに"
+	cont "いかなくちゃ！"
 	done
 
 SupernerdShawnSeenText:
-	text "どんなボールを"
-	line "もってるのかな？"
+	text "キミモンス"
+	line "ターボールをなん"
+	cont "種類持<TM>る？"
 	done
 
 SupernerdShawnBeatenText:
-	text "まって！やめてくれ！"
-	cont "たのむよ！"
+	text "いやちょっとキミや"
+	line "めてっ！"
 	done
 
 SupernerdShawnAfterBattleText:
-	text "場所にあわせて"
-	line "てきとうなボールを"
-	cont "つかいわけるといい"
-	cont "よ。"
+	text "ボールはじょう"
+	line "きょうによ<TM>つか"
+	cont "いわけたほうが"
+	cont "いいですよ"
 	done
 
 SSAquaHasArrivedVermilionText:
-	text "アクアごうは"
-	line "クチバシティについ"
-	cont "た！"
+	text "高速船アクアごうは"
+	line "クチバこうにと"
+	cont "うちゃくしました！"
 	done
 
 FastShipCabins_SE_SSE_CaptainsCabin_MapEvents:

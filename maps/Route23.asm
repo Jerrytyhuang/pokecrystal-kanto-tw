@@ -12,13 +12,16 @@ IndigoPlateauSign:
 	jumptext IndigoPlateauSignText
 
 IndigoPlateauSignText:
-	text "セキエイこうげん"
+	text "<KOKO_WA>セキエイこ"
+	line "うげん"
 
-	para "トレーナー たちの"
-	line "さいしゅうもくひょ"
-	cont "う！"
+	para "<POKEMON><TRAINER>"
+	line "のちょうてん！"
+	cont "<POKEMON>の最高きか"
+	cont "ん<POKEMON>りーグ"
+	cont "ほんぶ"
 
-	para "ポケモンリーグ"
+	para "<POKEMON>リーグ"
 	line "ほんぶ"
 	done
 

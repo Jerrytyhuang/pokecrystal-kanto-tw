@@ -211,36 +211,36 @@ MomWalksBackMovement:
 	step_end
 
 ElmsLookingForYouText:
-	text "あら、<PLAYER>！"
+	text "あら<PLAYER>！"
 	line "大人りのウツギ博士"
 
 	para "がよんでいたわよ。"
 
-	para "なにかたのみたい"
-	line "ことがあるみたい。"
+	para "なにかたのみたいこ"
+	line "とがあるみたい。"
 
 	para "そう！忘れるとこ！"
 	line "あなたのポケギア"
 
-	para "しゅうりから"
-	line "もどってきたわよ。"
+	para "しゅうりからも"
+	line "ど<TM>きたわよ。"
 
-	para "はい、どうぞ！"
+	para "はいどうぞ！"
 	done
 
 MomGivesPokegearText:
-	text "ポケモンギア、"
-	line "略してポケギア。"
+	text "<POKEMON>ギアりゃく"
+	line "してポケギア。"
 
-	para "りっぱなトレーナー"
-	line "に"
-	cont "なるにはひっすの"
+	para "りっぱな<TRAINER>"
+	line "になるにはひっすの"
 	cont "道具よね。"
 
-	para "あら、曜日がまだ"
+	para "あら曜日がまだ"
 	line "設定されてないわ"
 
-	para "わすれずにいれてね！"
+	para "わすれずにいれ"
+	line "てね！"
 	done
 
 IsItDSTText:
@@ -248,65 +248,68 @@ IsItDSTText:
 	done
 
 ComeHomeForDSTText:
-	text "サマータイムの時計"
-	line "をかえたかったら"
+	text "サマータイムの"
+	line "時計をかえた"
+	cont "か<KOUGEKI>ら"
 
 	para "いつでもお母さんに"
-	line "いってね。"
+	line "い<TM>ね。"
 
-	para "そうそう、電話の"
-	line "つかいかたはわかる？"
+	para "そうそう電話のつか"
+	line "いかたはわかる？"
 	done
 
 KnowTheInstructionsText:
 	text "ポケギアをひらいて"
-	line "電話のアイコンを"
+	line "でんわのアイコンを"
 	cont "えらぶのよね？"
 	done
 
 DontKnowTheInstructionsText:
-	text "説明しょを見るわ"
+	text "説明しょをみるわ"
 
-	para "ポケギアをひらいて"
-	line "電話のアイコンね。"
+	para "ポケギアを"
+	line "ひらいてでんわの"
+	cont "アイコンね。"
 	done
 
 InstructionsNextText:
 	text "番号はメモリに"
 	line "保存されるわ。"
 
-	para "かけたい人を"
-	line "えらぶだけでいいの。"
+	para "かけたいひとをえら"
+	line "ぶだけでいいの。"
 
-	para "べんりねえ！"
+	para "便利ねえ！"
 	done
 
 HurryUpElmIsWaitingText:
-	text "ウツギ博士がまって"
-	line "る"
+	text "ウツギ博士が"
+	line "ま<TM>る"
 
-	para "いってらっしゃい！"
+	para "い<TM>らっしゃい！"
 	done
 
 SoWhatWasProfElmsErrandText:
-	text "そう、ウツギ博士の"
-	line "たのみってそのこと？"
+	text "そうウツギ博士のた"
+	line "のみ<TM>そのこと？"
 
-	para "……"
+	para "<……>"
 
-	para "たいへんそうねえ。"
+	para "大変そうねえ。"
 
-	para "でもたよられるなん"
-	line "て"
-	cont "ほこらしいことよ。"
-	cont "<PLAYER>、がんばれ"
+	para "でもたよられるな"
+	line "んてほこらしいこと"
+	cont "よ。<PLAYER>が"
+	cont "んばれ"
 	done
 
 ImBehindYouText:
 	text "お母さんはいつでも"
 
-	para "おうえんしてるわ！"
-	line "おはよう<PLAY_G>！"
+	para "おうえんして"
+	line "るわ！おはよう"
+	cont "<PLAY_G>！"
 	done
 
 NeighborMornIntroText:
@@ -325,16 +328,17 @@ NeighborDayIntroText:
 NeighborNiteIntroText:
 	text "あそびにきたわよ！"
 
-	para "<PLAY_G>、きいた？"
+	para "<PLAY_G>きいた？"
 	done
 
 NeighborText:
 	text "うちのむすめが"
-	line "ウツギ博士のじょし"
-	cont "ゅ"
+	line "ウツギ博士の"
+	cont "じょしゅ"
 
-	para "になりたいんだって。"
-	cont "ポケモンが本当に"
+	para "になりたいん"
+	line "だ<TM>。<POKEMON>が"
+	cont "本当に"
 
 	para "すきなのねえ！"
 	line "お母さんのとくい"
@@ -348,25 +352,25 @@ PlayersHouse1FStoveText:
 
 PlayersHouse1FSinkText:
 	text "ながしはピカピカ。"
-	line "きれいにしているわ。"
+	line "きれいにしてい"
+	cont "るわ。"
 	done
 
 PlayersHouse1FFridgeText:
-	text "れいぞうこをのぞい"
-	line "た"
+	text "れいぞうこをの"
+	line "ぞいた"
 
 	para "おいしいみずと"
 	line "フルーツオレだ！"
 	done
 
 PlayersHouse1FTVText:
-	text "テレビでえいが:"
+	text "テレビでえいが："
 	line "ほしぞらのした"
 
-	para "2にんのしょうねん"
-	line "が"
+	para "2にんの少年が"
 
-	para "ぼうけんへ……"
+	para "ぼうけんへ<……>"
 	done
 
 PlayersHouse1F_MapEvents:

@@ -116,106 +116,114 @@ NationalParkBugContestHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 BugCatchingContestant1AText:
-	text "タケオ「優勝は"
-	line "ぼくのもの！"
-	cont "じゃますな"
+	text "ミキヤス「優勝は"
+	line "このボク！じゃます"
+	cont "るなよな！"
 	done
 
 BugCatchingContestant2AText:
-	text "エド「パラセクトの"
-	line "キノコのほうしで"
-	cont "ねむらせる ぞ。"
+	text "ヨウジ「オレの"
+	line "パラセクトキノコの"
+	cont "ほうしつか<TM>で"
+	cont "てきた<POKEMON>を"
+	cont "ねむらせるぜ"
 	done
 
 BugCatchingContestant3AText:
-	text "ニック「すばやい"
-	line "勝負ようのポケモン"
-	cont "育てて るんだ。"
+	text "ケン「大会のために"
+	line "すばやい<POKEMON>"
+	cont "育ててる！"
 	done
 
 BugCatchingContestant4AText:
-	text "ウィル「かちまけは"
-	line "きに しないんだ。"
+	text "アキヒト「優勝は"
+	line "いいからめずらしい"
+	cont "<POKEMON>さが"
+	cont "しとるよ"
 
 	para "めずらしい"
-	line "ポケモンを"
+	line "<POKEMON>を"
 	cont "探してる だけさ。"
 	done
 
 BugCatchingContestant5AText:
-	text "ベニー「シーッ！"
-	line "ストライクがにげる"
-	cont "ぞ。"
+	text "サダオ「<……>"
+	line "しーストライクがに"
+	cont "げるだろあとでな"
 
 	para "あとで はなそう。"
 	done
 
 BugCatchingContestant6AText:
-	text "バリー「体力けずっ"
-	line "てから"
-	cont "ボールを"
-	cont "なげるのが"
-	cont "コツ だぞ。"
+	text "ユウイチ「むし"
+	line "<POKEMON>をつか"
+	cont "まえるときもよわ"
+	cont "らせてからボールを"
+	cont "なげるのが大事だね"
 	done
 
 BugCatchingContestant7AText:
-	text "シンディ「むしポケ"
-	line "モン"
-	cont "だいすき なの。"
+	text "サトミ「なあに？"
+	line "女の子がむし"
+	cont "<POKEMON>あつめるの"
+	cont "おかしい？"
 
-	para "きみも すきだよね。"
+	para "きみもすきだよね。"
 	done
 
 BugCatchingContestant8AText:
-	text "ジョシュ「あかちゃ"
-	line "んの"
-	cont "ころから"
-	cont "むしポケモン"
-	cont "あつめて るんだ。"
+	text "トモミチ「うまれ"
+	line "てからずっとむし"
+	cont "<POKEMON>だけつか"
+	cont "まえてる！そんなぼ"
+	cont "くが負けるわけない"
+	cont "だろ！"
 
-	para "ぜったい"
+	para "ぜ<KOUGEKI>い"
 	line "まけないぞ！"
 	done
 
 BugCatchingContestant9AText:
-	text "サム「しゃべってる"
-	line "なら"
-	cont "はやく むしポケモ"
-	cont "ンを"
-	cont "さがそう よ。"
+	text "コウタ「話して"
+	line "るひまがあ<KOUGEKI>ら"
+	cont "<POKEMON>探したら？"
 	done
 
 BugCatchingContestant10AText:
-	text "チップ「むしポケモ"
-	line "ンの"
-	cont "研究 したんだ。"
+	text "トモユキ「むし"
+	line "<POKEMON>のことたく"
+	cont "さん勉強下からねか"
+	cont "ならず優勝するよ！"
 
-	para "ぜったい 勝つぞ。"
+	para "ぜ<KOUGEKI>い 勝つぞ。"
 	done
 
 NationalParkBugContestRelaxationSquareText:
-	text "自然こうえん"
-	line "きゅうけい ひろば"
+	text "いこいのひろば"
+	line "自然こうえん"
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "なにが かいてある？"
+	text "チラシがは<TM>"
+	line "ある！"
 
-	para "勝負は 草むらで"
-	line "おこなって"
-	cont "ください。"
+	para "<POKEMON>勝負は"
+	line "草むらだけでおねが"
+	cont "いします"
 
-	para "自然こうえん"
-	line "事務所"
+	para "<……>自然こうえんか"
+	line "んりじむしょよ"
+	cont "り<……>"
 	done
 
 NationalParkBugContestTrainerTipsText:
-	text "トレーナー"
-	line "豆知識！"
+	text "おとくなけいじ"
+	line "ばん！"
 
-	para "メールを ひらいて"
-	line "スタートで"
-	cont "いんさつ！"
+	para "メールのがめんで"
+	line "スタートボタンを"
+	cont "プッシュ！メールを"
+	cont "プりントできます！"
 	done
 
 NationalParkBugContest_MapEvents:

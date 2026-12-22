@@ -22,44 +22,46 @@ SoulHouseGrannyScript:
 	jumptextfaceplayer SoulHouseGrannyText
 
 MrFujiText:
-	text "フジ「よくきたな。"
+	text "フジ「やあよく"
+	line "きたね"
 
-	para "うむ……きみは"
-	line "ポケモンにやさしい"
-	cont "な。"
+	para "ふむふむ<……>"
+	line "きみは<POKEMON>を"
+	cont "だいじに育て<WATASHI>"
+	cont "ようじゃね"
 
-	para "ポケモンをあいする"
-	line "ひと"
-	cont "がここへきて"
-	cont "はかまいりをするん"
-	cont "だ。"
+	para "<KOKO_WA><POKEMON>を"
+	line "あいする人があつま"
+	cont "る場所"
 
-	para "たましいに"
-	line "いのりをささげてく"
-	cont "れ。"
+	para "どうかきみも"
+	line "いの<TM>くれんか"
+	cont "<POKEMON>たちは"
+	cont "よろこぶじゃろう"
 	done
 
 SoulHouseTeacherText:
-	text "ここにはほかにも"
-	line "ポケモンのぼちがあ"
-	cont "る。"
+	text "<POKEMON>のおはかは"
+	line "これだけじゃないみ"
+	cont "たいよ"
 
-	para "フジろうじんしか"
-	line "はいれないへやも"
+	para "フジろうじんしかは"
+	line "いれないへやにたく"
+	cont "さんあるらしいわ"
 	done
 
 SoulHouseLassText:
-	text "たくさんあるんだ。"
-	line "お母さんといっしょ"
-	cont "に"
+	text "お母さんといっしょ"
+	line "におはかまいりに"
+	cont "きたの<……>"
 	done
 
 SoulHouseGrannyText:
-	text "おはかまいりにきた"
-	line "の…"
-	cont "いっしょにくらした"
+	text "いっしょに暮らして"
+	line "た<POKEMON>はまごみ"
+	cont "たいなもんじゃ<……>"
 
-	para "ポケモンたち……"
+	para "<POKEMON>たち<……>"
 	line "まごのように大事に"
 	done
 

@@ -52,32 +52,32 @@ FuchsiaCityG1PokeCenterSign:
 	jumpstd PokecenterSignScript
 
 FuchsiaCityG1Youngster1ScriptText:
-	text "サファリゲームやっ"
-	line "た？そこでしかでな"
-	cont "いポケモンも"
+	text "サファリゲーム"
+	line "や<KOUGEKI>？そこでしか"
+	cont "でない<POKEMON>も"
 	cont "いるよ。"
 	done
 
 FuchsiaCityG1GamblerScriptText:
-	text "サファリゾーンの前"
-	line "に動物園があるん"
-	cont "だ。"
-	para "そのうらでポケモン"
+	text "サファリゾーンのま"
+	line "えにどうぶつえんが"
+	cont "あるんだ。"
+	para "そのうらで<POKEMON>"
 	line "をつかまえる"
 	cont "ゲームさ。"
 	done
 
 FuchsiaCityG1ErikScriptText:
-	text "マコト:サラはどこ"
-	line "だ？ここで"
-	cont "まつって約束"
-	cont "したのにな。"
+	text "マコト：サラはどこ"
+	line "だ？ここでまつ<TM>"
+	cont "約束下のにな。"
 	done
 
 FuchsiaCityG1Youngster2ScriptText:
-	text "あの なかのモンス"
-	line "ターボールは実はポ"
-	cont "ケモンなんだよ。"
+	text "あの中の"
+	line "モンスターボールは"
+	cont "じつは<POKEMON>なん"
+	cont "だよ。"
 	done
 
 FuchsiaCityG1PokemonScriptText:
@@ -85,72 +85,71 @@ FuchsiaCityG1PokemonScriptText:
 	done
 
 FuchsiaCityG1SignText:
-	text "セキチクシティみ"
-	line "よ！これが"
-	cont "ピンクいろ！"
+	text "セキチクシティ"
+	line "みよ！これがピンク"
+	cont "いろ！"
 	done
 
 FuchsiaCityG1SafariGameSignText:
-	text "サファリゲームポケ"
-	line "モンとりほうだい！"
+	text "サファリゲー"
+	line "ム<POKEMON>とりほう"
+	cont "だい！"
 	done
 
 FuchsiaCityG1WardensHomeSignText:
-	text "サファリゾーン"
-	line "えんちょうの いえ"
+	text "サファリゾーンえん"
+	line "ちょうのいえ"
 	done
 
 FuchsiaCityG1SafariZoneSignText:
-	text "ポケモンの"
-	line "らくえんサファリ"
-	cont "ゾーン"
+	text "<POKEMON>のらくえん"
+	line "サファリゾーン"
 	done
 
 FuchsiaCityG1GymSignText:
 	text "セキチクシティ"
-	line "ジムリーダー:キョ"
-	cont "ウ"
-	para "どくのにんじゃマス"
-	line "ター！"
+	line "ジムリーダー："
+	cont "キョウ"
+	para "どくのにんじゃ"
+	line "マスター！"
 	done
 
 FuchsiaCityG1ChanseySignText:
-	text "名前:ラッキー"
+	text "なまえ：ラッキー"
 	para "つかまえられるかは"
 	line "うんしだいだ。"
 	done
 
 FuchsiaCityG1VoltorbSignText:
-	text "名前:ビリリダマ"
-	para "まるでモンスター"
-	line "ボールそっくりだ。"
+	text "なまえ：ビリリダマ"
+	para "まるで"
+	line "モンスターボール"
+	cont "そっくりだ。"
 	done
 
 FuchsiaCityG1KangaskhanSignText:
-	text "名前:ガルーラ"
-	para "おなかの ふくろで"
-	line "子供を 育てる"
-	cont "お母さん"
-	cont "ポケモン。"
+	text "なまえ：ガルーラ"
+	para "おなかのふくろで"
+	line "子供を育てるお"
+	cont "母さん<POKEMON>。"
 	done
 
 FuchsiaCityG1SlowpokeSignText:
-	text "名前:ヤドン"
-	para "のんびり やさん"
-	line "やさしいぞ。"
+	text "なまえ：ヤドン"
+	para "のんびりやさん"
+	line "優しいぞ。"
 	done
 
 FuchsiaCityG1LaprasSignText:
-	text "名前:ラプラス"
-	para "うみの"
-	line "おうじゃともよばれ"
-	cont "ている。"
+	text "なまえ：ラプラス"
+	para "海のおうじゃとも"
+	line "よばれ<WATASHI>。"
 	done
 
 FuchsiaCityG1FossilSignText:
-	text "名前:オムナイト"
-	para "かせきからふっ勝つ"
-	line "したポケモン。"
+	text "なまえ：オムナイト"
+	para "かせきから復活した"
+	line "<POKEMON>。"
 	done
 FuchsiaCityGen1_MapEvents:
 	db 0, 0 ; filler

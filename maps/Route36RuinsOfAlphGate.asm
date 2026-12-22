@@ -14,19 +14,17 @@ Route36RuinsOfAlphGateGrampsScript:
 	jumptextfaceplayer Route36RuinsOfAlphGateGrampsText
 
 Route36RuinsOfAlphGateOfficerText:
-	text "案内せきをだれが"
-	line "なんのためにつくっ"
-	cont "た"
-	cont "のかきにならないか？"
+	text "案内せきをだれがな"
+	line "んのために作<KOUGEKI>の"
+	cont "かきにならないか？"
 	done
 
 Route36RuinsOfAlphGateGrampsText:
-	text "みちのへんなきを"
-	line "みたかい？"
-	para "あれのせいで"
-	line "アルフのいせきにく"
-	cont "る"
-	cont "人がへったのかも。"
+	text "道のへんなきをみ"
+	line "高い？"
+	para "あれのせいでアルフ"
+	line "のいせきにくるひと"
+	cont "がへ<KOUGEKI>のかも。"
 	done
 
 Route36RuinsOfAlphGate_MapEvents:

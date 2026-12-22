@@ -15,27 +15,29 @@ SafariNorthRestG1GentlemanScript:
 	jumptextfaceplayer SafariNorthRestG1GentlemanScriptText
 
 SafariNorthRestG1ScientistScriptText:
-	text "落ちてる道具は"
-	line "みんな持って"
-	cont "帰っていいよ。"
-	para "全部拾おうとすると"
-	line "時間が足りないけど"
-	cont "ね"
+	text "おちてる道具は"
+	line "みんな持<TM>か"
+	cont "え<TM>いいよ。"
+	para "全部ひろおうと"
+	line "すると時間がたりな"
+	cont "いけどね"
 	done
 
 SafariNorthRestG1SafariZoneWorkerScriptText:
 	text "サファリゾーンの"
 	line "一番おくへいきな。"
-	cont "賞品がもらえるぜ！"
+	cont "しょうひんがも"
+	cont "らえるぜ！"
 	done
 
 SafariNorthRestG1GentlemanScriptText:
 	text "ぼくのイーブイは"
-	line "ブースターになった"
-	cont "よ"
+	line "ブースターに"
+	cont "な<KOUGEKI>よ"
 	para "でも友達のイーブイ"
-	line "はシャワーズだっ"
-	cont "た！なんでかな？"
+	line "はシャワーズ"
+	cont "だ<KOUGEKI>！なんで"
+	cont "かな？"
 	done
 SafariZoneNorthRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

@@ -70,49 +70,46 @@ PokemonTower7FG1FujiScript:
 
 
 PokemonTower7FG1StopText:
-	text "そこを どけ！"
+	text "そこをどけ！"
 	done
 
 PokemonTower7FG1GrampaText:
-	text "この じいさんが"
-	line "もんくを いうから"
-	cont "おしおきして"
-	cont "やってるのさ。"
+	text "このじいさんがも"
+	line "んくをいうからお"
+	cont "しおきしてや<TM>る"
+	cont "のさ。"
 	para "おりこうさんなら"
-	line "さっさと きえろ！"
+	line "さっさときえろ！"
 	cont "さもないと勝負だ！"
 	done
 
 PokemonTower7FG1RegretText:
-	text "効果い"
-	line "するぜ！"
+	text "こうかいするぜ！"
 	prompt
 
 PokemonTower7FG1BlastOffText:
-	text "ロケット団は また"
-	line "空にとんでったー！"
+	text "<ROCKET>はまたそ"
+	line "らにとんで<KOUGEKI>ー！"
 	done
 
 PokemonTower7FG1FujiText:
-	text "フジろうじん:お"
-	line "や？助けにきてくれ"
-	cont "たのか？"
+	text "フジろうじん："
+	line "おや？たすけに"
+	cont "きてくれたのか？"
 	para "ありがとう。だが"
-	line "わしは 自分で"
-	cont "ここへ きたのだ。"
+	line "わしは自分でここへ"
+	cont "きたのだ。"
 	para "カラカラのお母さん"
-	line "のたましいを"
-	cont "しずめにきたのだ"
-	cont "よ。"
-	para "ガラガラの"
-	line "たましいはもう"
-	cont "あのよへいったじゃ"
-	cont "ろう。"
-	para "心配 かけて"
-	line "すまなかったのう！"
-	para "このとうのふもとに"
-	line "あるわしの"
-	cont "いえにきておくれ。"
+	line "のたましいをしずめ"
+	cont "にきたのだよ。"
+	para "ガラガラのたまし"
+	line "いはもうあのよへ"
+	cont "い<KOUGEKI>じゃろう。"
+	para "心配かけてすまな"
+	line "か<KOUGEKI>のう！"
+	para "このとうのふもと"
+	line "にあるわしの家に"
+	cont "きておくれ。"
 	done
 PokemonTower7FGen1_MapEvents:
 	db 0, 0 ; filler

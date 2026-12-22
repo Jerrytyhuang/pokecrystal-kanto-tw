@@ -629,52 +629,52 @@ SecurityCameraMovement9:
 	step_end
 
 CameraGrunt1SeenText:
-	text "おいっ！"
-	line "しんにゅう者だ！"
+	text "おっと！しんにゅう"
+	line "しゃ発見！"
 	done
 
 CameraGrunt1BeatenText:
-	text "くそっ…しくじった"
-	line "…"
+	text "くそうかえりうち"
+	line "か<……>"
 	done
 
 CameraGrunt2SeenText:
-	text "おれの番だぜ！"
-	line "もうにげられないぞ！"
+	text "次はおれのばん！"
+	line "にがしはしないぜ！"
 	done
 
 CameraGrunt2BeatenText:
-	text "像の中にかんしカメ"
-	line "ラが"
-	cont "しかけてあるのだ。"
+	text "<POKEMON>のぞうが"
+	line "みはっ<WATASHI>"
 
-	para "秘密スイッチをおさ"
-	line "ぬ"
-	cont "限り何度でも"
-	cont "現れるぞ。"
+	para "秘密のスイッチを"
+	line "きらないかぎりお"
+	cont "まえの前にでてきて"
+	cont "やる！"
 	done
 
 ScientistJedSeenText:
-	text "ここは昔、"
-	line "にんじゃの"
-	cont "かくれがだったのだ。"
+	text "<KOKO_WA>もともとに"
+	line "んじゃやしき"
 
-	para "しんにゅう者をまど"
-	line "わすわなが"
-	cont "あちこちにあるぞ。"
+	para "いろんなしかけ"
+	line "でしんにゅうしゃの"
+	cont "じゃまをする！"
 	done
 
 ScientistJedBeatenText:
-	text "分かったぞ…"
+	text "なるほどね<……>"
 	done
 
 ScientistJedAfterBattleText:
-	text "よし、アジトの秘密"
-	line "を"
-	cont "教えてやろう。"
+	text "<……>わか<KOUGEKI>アジト"
+	line "の秘密教えてやろう"
 
-	para "前のゆかにあるのは"
-	line "ワープパネルだ。"
+	para "このさきにあるの"
+	line "はワープパネル！"
+	cont "うっかりの<TM>し"
+	cont "まうと入口までも"
+	cont "どされるぞ！"
 
 	para "ふむと入り口まで"
 	line "もどされてしまうぞ"
@@ -682,46 +682,54 @@ ScientistJedAfterBattleText:
 	done
 
 GruntM16SeenText:
-	text "ふふっ、自分は運が"
-	line "いいと思ってるか？"
+	text "おっとそれ以上す"
+	line "すめるのか？"
+	cont "ばくだんがしか"
+	cont "けてあるからふむと"
+	cont "ドカンといくぜ！"
 
 	para "度胸があるならあと"
 	line "一歩進んでみろ。"
 
 	para "ゆかにはわながびっ"
-	line "しり"
-	cont "しかけてあるからな！"
+	line "しりしかけてあるか"
+	cont "らな！"
 	done
 
 GruntM16BeatenText:
-	text "ドガーン！"
+	text "ドカーン！！"
 	done
 
 GruntM16AfterBattleText:
-	text "どこにわながあるか"
-	line "は"
-	cont "おれにも分からんの"
-	cont "だ。"
+	text "おれだ<TM>どこが"
+	line "ばくはつするのか覚"
+	cont "えてねえ度胸だして"
+	cont "すすむしかねえよ"
 
 	para "勇気を出して自分で"
 	line "歩いて見るんだな。"
 	done
 
 TeamRocketBaseB1FSecurityCameraText:
-	text "ペルシアンの像だ…"
+	text "ぺルシアンの"
+	line "<POKEMON>ぞう<……>"
+	cont "なんだかめが"
+	cont "ひかっ<WATASHI>ようだ"
 
 	para "目があやしく"
-	line "光っている。"
+	line "光っ<WATASHI>。"
 	done
 
 TeamRocketBaseB1FSecretSwitchText:
-	text "秘密スイッチ発見！"
-	line "おしてみよう。"
+	text "秘密のスイッチを"
+	line "発見！おしてみ"
+	cont "よう！<……>ポチッ"
+	cont "とな！"
 	done
 
 TeamRocketBaseB1FSwitchOffText:
-	text "スイッチは切ってあ"
-	line "る"
+	text "スイッチはきられて"
+	line "いる<……>"
 	done
 
 TeamRocketBaseB1F_MapEvents:

@@ -103,14 +103,14 @@ TrainerSilphCo2FG1ASeenText:
 
 TrainerSilphCo2FG1ABeatenText:
 	text "どうしてぼくが"
-	line "ロケットだんって"
-	cont "わかったんだ？"
+	line "<ROCKET><TM>わ"
+	cont "か<KOUGEKI>んだ？"
 	done
 
 TrainerSilphCo2FG1AAfterText:
-	text "シルフとロケットだ"
-	line "んりょうほうではた"
-	cont "らいているんだぜ！"
+	text "シルフとロケット"
+	line "団りょうほうではた"
+	cont "らい<WATASHI>んだぜ！"
 	done
 
 TrainerSilphCo2FG1BSeenText:
@@ -119,18 +119,17 @@ TrainerSilphCo2FG1BSeenText:
 	done
 
 TrainerSilphCo2FG1BBeatenText:
-	text "なかなか"
-	line "やるな。"
+	text "なかなかやるな。"
 	done
 
 TrainerSilphCo2FG1BAfterText:
-	text "ここのめいろが"
-	line "とけるかな？"
+	text "ここのめいろがと"
+	line "けるかな？"
 	done
 
 TrainerSilphCo2FG1CSeenText:
-	text "子供は"
-	line "はいっちゃだめだ！"
+	text "子供ははいっちゃだ"
+	line "めだ！"
 	done
 
 TrainerSilphCo2FG1CBeatenText:
@@ -140,52 +139,50 @@ TrainerSilphCo2FG1CBeatenText:
 TrainerSilphCo2FG1CAfterText:
 	text "ひしがたのゆかは"
 	line "ワープパネルだ！"
-	para "ハイテクの"
-	line "いどうそうち"
-	cont "なんだぜ！"
+	para "ハイテクのいどうそ"
+	line "うちなんだぜ！"
 	done
 
 TrainerSilphCo2FG1DSeenText:
-	text "おいガキ！"
-	line "ここでなにを"
-	cont "してるんだ？"
+	text "おいガキ！ここで"
+	line "なにをしてるんだ？"
 	done
 
 TrainerSilphCo2FG1DBeatenText:
-	text "やっちまった！"
+	text "やっちま<KOUGEKI>！"
 	done
 
 TrainerSilphCo2FG1DAfterText:
 	text "シルフカンパニーは"
-	line "ロケットだんに"
-	cont "のっとられるのだ！"
+	line "<ROCKET>にのっと"
+	cont "られるのだ！"
 	done
 
 SilphCo2FG1WorkerFGiveText:
-	text "ひいっ！"
-	line "ぶたないで！"
-	para "こ、これを"
-	line "あげるからさ！"
+	text "ひいっ！ぶたな"
+	line "いで！"
+	para "ここれをあげるか"
+	line "らさ！"
 	done
 
 SilphCo2FG1WorkerFTMText:
 	text "わざマシン36は"
 	line "ヘドロばくだんだ！"
 	para "どくのヘドロで"
-	line "相手をこうげきし"
-	cont "ときどきどくに"
+	line "相手をこうげきしと"
+	cont "きどきどくに"
 	cont "するぞ！"
 	done
 
 SilphCo2FG1CardKeyText:
 	text "ピンポーン！"
-	para "カードキーで"
-	line "ドアがあいた！"
+	para "カードキーでドアが"
+	line "あいた！"
 	done
 
 SilphCo2FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーがいる！"
+	text "くそっ！カードキー"
+	line "がいる！"
 	done
 SilphCo2FGen1_MapEvents:
 	db 0, 0 ; filler

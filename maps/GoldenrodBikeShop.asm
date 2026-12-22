@@ -46,21 +46,21 @@ GoldenrodBikeShopBicycle:
 	jumptext GoldenrodBikeShopBicycleText
 
 GoldenrodBikeShopClerkIntroText:
-	text "……はあ……みせを"
-	line "ひらいたのに自転車"
-	cont "がぜんぜんうれない。"
-	cont "なんでかなあ？"
-	para "ぼくのかわりにのっ"
-	line "て"
-	cont "せんでんしてくれな"
-	cont "い？"
+	text "<……>はあ<……>"
+	line "みせをひらいたの"
+	cont "に自転車がぜんぜん"
+	cont "うれない。なんでか"
+	cont "なあ？"
+	para "ぼくのかわりに"
+	line "の<TM>せんでんして"
+	cont "くれない？"
 	done
 
 GoldenrodBikeShopClerkAgreedText:
-	text "本当かい？やった！"
-	para "名前と番号を"
-	line "教えてくれたら"
-	cont "自転車をかしてやる"
+	text "本当かい？や<KOUGEKI>！"
+	para "なまえと番号を教え"
+	line "てくれたら自転車を"
+	cont "かしてやる"
 	done
 
 BorrowedABicycleText:
@@ -70,15 +70,15 @@ BorrowedABicycleText:
 
 GoldenrodBikeShopClerkFirstRateBikesText:
 	text "ぼくの自転車は"
-	line "さいこうだぞ！"
-	cont "どこでも"
-	cont "のっていけるからね。"
+	line "最高だぞ！どこで"
+	cont "もの<TM>いけるか"
+	cont "らね。"
 	done
 
 GoldenrodBikeShopClerkRefusedText:
-	text "……はあ……"
-	line "やさしい"
-	cont "人はいないのか……"
+	text "<……>はあ<……>優し"
+	line "いひとはいないの"
+	cont "か<……>"
 	done
 
 GoldenrodBikeShopJustReleasedCompactBikeText:

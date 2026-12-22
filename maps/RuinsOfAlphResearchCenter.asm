@@ -191,174 +191,183 @@ RuinsOfAlphResearchCenterLeavesPlayerMovement:
 RuinsOfAlphResearchCenterModifiedDexText:
 	text "完成したぞ！"
 
-	para "きみのずかんを"
-	line "改造してやったぞ。"
+	para "きみのずかんをかい"
+	line "ぞうしてや<KOUGEKI>ぞ。"
 
-	para "アンノーンのデータ"
-	line "を"
-	cont "記録するオプション"
-	cont "をつけたのだ。"
+	para "アンノーンの"
+	line "データを記録する"
+	cont "オプションをつけた"
+	cont "のだ。"
 
-	para "つかまえた順番に"
-	line "記録されていくぞ。"
+	para "つかまえたじゅん"
+	line "ばんに記録されてい"
+	cont "くぞ。"
 	done
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>のずかんが"
-	line "バージョンアップし"
-	cont "た"
+	text "<PLAYER>のずかん"
+	line "がバージョンアップ"
+	cont "した"
 	done
 
 RuinsOfAlphResearchCenterScientist3Text:
-	text "つかまえたアンノー"
-	line "ンが"
-	cont "記録されていく。"
+	text "つかまえた"
+	line "アンノーンが記録さ"
+	cont "れていく。"
 
-	para "全部で何種類いるか"
-	line "調べてみよう。"
+	para "全部でなん種類いる"
+	line "かしらべてみよう。"
 	done
 
 RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
-	text "アンノーンを全部"
-	line "つかまえたのか？"
+	text "アンノーンを全部つ"
+	line "かまえたのか？"
 
-	para "すごいいぎょうだぞ！"
+	para "すごいいぎょう"
+	line "だぞ！"
 
 	para "このプリンターで"
-	line "アンノーンを印刷"
-	cont "できるようにした。"
+	line "アンノーンをいん"
+	cont "さつできるように"
+	cont "した。"
 
-	para "いつでも使っていい"
-	line "ぞ"
+	para "いつでもつか<TM>"
+	line "いいぞ"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text:
 	text "このいせきはおよそ"
-	line "1500年前のものだ。"
+	line "1500ねんまえのも"
+	cont "のだ。"
 
-	para "だれが何のために"
-	line "建てたのかは今も"
+	para "だれがなんのために"
+	line "たてたのかはいまも"
 	cont "なぞのままだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotUnownDex:
-	text "いせきに何種類の"
-	line "ポケモンがいるのか"
-	cont "な"
+	text "いせきになん種類の"
+	line "<POKEMON>がいる"
+	cont "のかな"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
-	text "いせきにポケモンが"
-	line "現れたって？"
+	text "いせきに<POKEMON>が"
+	line "あらわれた<TM>？"
 
-	para "おどろくべき発見だ！"
+	para "おどろくべき"
+	line "発見だ！"
 
-	para "さっそく調査して"
-	line "みなくては。"
+	para "さっそくちょうさ"
+	line "してみなくては。"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "きみの協力のおかげ"
-	line "で"
-	cont "いせきの調査が"
-	cont "ずいぶん進んだぞ。"
+	text "きみの協力のおか"
+	line "げでいせきのちょう"
+	cont "さがずいぶんすすん"
+	cont "だぞ。"
 
-	para "ここはポケモンの"
-	line "住処として作られた"
-	cont "らしいのだ。"
+	para "<KOKO_WA><POKEMON>の"
+	line "すみかとしてつくら"
+	cont "れたらしいのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text:
 	text "いせきのかべには"
-	line "きみょうな模様があ"
-	cont "る。"
+	line "きみょうなもようが"
+	cont "ある。"
 
 	para "きっとこれがなぞを"
-	line "解く"
-	cont "かぎなのだ。"
+	line "とくかぎなのだ。"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
-	text "いせきで見た不思議"
-	line "な"
-	cont "ポケモンか？"
+	text "いせきで"
+	line "みた不思議な"
+	cont "<POKEMON>か？"
 
-	para "かべの模様にそっく"
-	line "りな"
-	cont "姿をしてるのだ。"
+	para "かべのもように"
+	line "そっくりなすがたを"
+	cont "してるのだ。"
 
-	para "うーむ……"
+	para "うーむ<……>"
 
 	para "だとするとたくさん"
-	line "種類がいそうだな…"
-	cont "…"
+	line "種類がいそうだ"
+	cont "な<……>"
 	done
 
 RuinsOfAlphResearchCenterUnusedText1: ; unreferenced
-	text "何かがいせきに"
-	line "なぞの模様を現せた"
-	cont "と考えているのだ。"
+	text "なんかがいせきに"
+	line "なぞのもようを"
+	cont "あらわせたと考えて"
+	cont "いるのだ。"
 
-	para "今それを重点的に"
-	line "研究している。"
+	para "いまそれをじゅう"
+	line "てんてきに研究して"
+	cont "いる。"
 	done
 
 RuinsOfAlphResearchCenterUnusedText2: ; unreferenced
-	text "私の研究によると…"
-	line "…"
+	text "わたくしの研究に"
+	line "よると<……>"
 
-	para "あのなぞの模様は"
-	line "ポケモンセンターが"
-	cont "建ったころに現れた。"
+	para "あのなぞのもようは"
+	line "<POKEMON>センターが"
+	cont "た<KOUGEKI>ころにあらわ"
+	cont "れた。"
 
-	para "つまり電波が関係"
-	line "しているはずだ……"
+	para "つまりでんぱがか"
+	line "んけいし<WATASHI>は"
+	cont "ずだ<……>"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_GotAllUnown:
-	text "なぜ今になって"
-	line "古代の模様が？"
+	text "なぜいまにな<TM>こ"
+	line "だいのもようが？"
 
-	para "なぞは深まるばかり"
-	line "だ…"
+	para "なぞはふかまるばか"
+	line "りだ…"
 	done
 
 RuinsOfAlphResearchCenterComputerText:
 	text "アルフのいせき"
 
-	para "調査10年目"
+	para "ちょうさ10ねんめ"
 	done
 
 RuinsOfAlphResearchCenterComputerText_GotAllUnown:
-	text "なぞのポケモン"
-	line "名:アンノーン"
+	text "なぞの<POKEMON>め"
+	line "い：アンノーン"
 
-	para "全{d:NUM_UNOWN}種"
-	line "を確認。"
+	para "ぜん{d:NUM_UNOWN}しゅをか"
+	line "くにん。"
 	done
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "まだ使えないようだ。"
-	cont "……"
+	text "まだつかえないよう"
+	line "だ。<……>"
 	done
 
 RuinsOfAlphResearchCenterUnownPrinterText:
-	text "アンノーンを印刷可"
-	line "能"
+	text "アンノーンをいんさ"
+	line "つかのう"
 	done
 
 RuinsOfAlphResearchCenterProfSilktreePhotoText:
-	text "研究所創設者"
-	line "ウツギの恩師の写真"
-	cont "だ"
+	text "研究所そうせつしゃ"
+	line "ウツギのおんしの"
+	cont "写真だ"
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:
-	text "学術書がたくさんあ"
-	line "る"
+	text "がくじゅつしょが"
+	line "たくさんある"
 
-	para "古代のいせき……"
-	line "古代人のなぞ……"
+	para "こだいのいせき<……>"
+	line "こだいにんの"
+	cont "なぞ<……>"
 	done
 
 RuinsOfAlphResearchCenter_MapEvents:

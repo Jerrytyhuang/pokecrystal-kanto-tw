@@ -94,12 +94,12 @@ SeafoamB2FG1StaticBoulderScript:
 
 
 SeafoamB2FG1BoulderFellText:
-	text "いわが あなに"
+	text "いわがあなに"
 	line "おちた！"
 	done
 
 SeafoamB2FG1StaticBoulderText:
-	text "いわが ながれを"
+	text "いわがながれを"
 	line "せきとめた！"
 	done
 SeafoamIslandsB2FGen1_MapEvents:

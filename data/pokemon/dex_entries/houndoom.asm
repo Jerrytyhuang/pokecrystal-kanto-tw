@@ -1,10 +1,10 @@
 	db "ダーク@" ; species name
 	dw 14, 350 ; height (dm), weight (hg)
 
-	db   "く力はきだす"
-	next "はなをつくにおいの"
-	next "はげしいほのおは"
+	db "口からはきだすはな"
+	next "をつくにおいのはげ"
+	next "しいほのおは"
 
 	page "たいないのどくそが"
-	next "もえあがって"
+	next "もえあが<TM>"
 	next "できたものなのだ。@"

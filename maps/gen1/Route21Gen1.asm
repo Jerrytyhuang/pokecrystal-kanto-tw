@@ -54,9 +54,8 @@ TrainerRoute21G1I:
 	jumptextfaceplayer TrainerRoute21G1IAfterText
 
 TrainerRoute21G1ASeenText:
-	text "さかなが"
-	line "つれたか"
-	cont "しりたいのか？"
+	text "魚がつれたかしりた"
+	line "いのか？"
 	done
 
 TrainerRoute21G1ABeatenText:
@@ -64,29 +63,28 @@ TrainerRoute21G1ABeatenText:
 	done
 
 TrainerRoute21G1AAfterText:
-	text "いいものが"
-	line "さっぱり つれん！"
+	text "いいものがさっぱり"
+	line "つれん！"
 	done
 
 TrainerRoute21G1BSeenText:
-	text "たいりょう だぞ！"
-	line "勝負 するか？"
+	text "たいりょうだぞ！"
+	line "勝負するか？"
 	done
 
 TrainerRoute21G1BBeatenText:
-	text "まったく"
+	text "ま<KOUGEKI>く"
 	line "コイキングめ！"
 	done
 
 TrainerRoute21G1BAfterText:
-	text "コイキング しか"
+	text "コイキングしか"
 	line "つれないよ！"
 	done
 
 TrainerRoute21G1CSeenText:
-	text "うみは 心も"
-	line "体も あらって"
-	cont "くれるんだ！"
+	text "海は心もからだもあ"
+	line "ら<TM>くれるんだ！"
 	done
 
 TrainerRoute21G1CBeatenText:
@@ -94,31 +92,29 @@ TrainerRoute21G1CBeatenText:
 	done
 
 TrainerRoute21G1CAfterText:
-	text "やまも"
-	line "すきなんだ！"
+	text "山もすきなんだ！"
 	done
 
 TrainerRoute21G1DSeenText:
-	text "およいでるだけで"
-	line "なにが 悪い？"
+	text "泳いでるだけでなに"
+	line "が悪い？"
 	done
 
 TrainerRoute21G1DBeatenText:
-	text "ひ今日な"
-	line "ふいうちだ！"
+	text "ひきょうなふいう"
+	line "ちだ！"
 	done
 
 TrainerRoute21G1DAfterText:
-	text "トゲの"
-	line "うきわにでもみえる"
-	cont "のか？あっち"
-	cont "いけ！"
+	text "トゲのうきわに"
+	line "でもみえるのか？"
+	cont "あっちいけ！"
 	done
 
 TrainerRoute21G1ESeenText:
-	text "オレの ポケモンは"
-	line "みんな うみで"
-	cont "つかまえたんだ！"
+	text "オレの<POKEMON>は"
+	line "みんな海でつか"
+	cont "まえたんだ！"
 	done
 
 TrainerRoute21G1EBeatenText:
@@ -127,73 +123,68 @@ TrainerRoute21G1EBeatenText:
 	done
 
 TrainerRoute21G1EAfterText:
-	text "その ポケモンどこ"
-	line "で つかまえた？"
+	text "その<POKEMON>どこで"
+	line "つかまえた？"
 	done
 
 TrainerRoute21G1FSeenText:
-	text "トライアスロンにさ"
-	line "んかちゅう だぜ！"
+	text "トライアスロンに"
+	line "さんかちゅうだぜ！"
 	done
 
 TrainerRoute21G1FBeatenText:
-	text "ゼェ…"
-	line "ゼェ… ハァ…"
+	text "ゼェ…ゼェ…ハァ…"
 	done
 
 TrainerRoute21G1FAfterText:
-	text "もう つかれたよ！"
-	line "でも 自転車と"
-	cont "マラソンが"
-	cont "のこってるんだ！"
+	text "もうつかれたよ！で"
+	line "も自転車とマラソン"
+	cont "がのこ<TM>るんだ！"
 	done
 
 TrainerRoute21G1GSeenText:
-	text "ああっ"
-	line "たいようと海風が"
-	cont "気持ちいい！"
+	text "ああっ太陽とうみか"
+	line "ぜが気持ちいい！"
 	done
 
 TrainerRoute21G1GBeatenText:
-	text "わっ！"
-	line "まけた！"
+	text "わっ！負けた！"
 	done
 
 TrainerRoute21G1GAfterText:
-	text "ひやけで"
-	line "まっくろだ！"
+	text "ひやけでまっく"
+	line "ろだ！"
 	done
 
 TrainerRoute21G1HSeenText:
-	text "おい さかなが"
-	line "にげるだろう！"
+	text "おい魚がにげるだ"
+	line "ろう！"
 	done
 
 TrainerRoute21G1HBeatenText:
-	text "すまん！わざとじゃ"
-	line "ないんだ！"
+	text "すまん！わざと"
+	line "じゃないんだ！"
 	done
 
 TrainerRoute21G1HAfterText:
-	text "ぜんぜん"
-	line "つれなくてイライラ"
-	cont "してたんだ。"
+	text "ぜんぜんつれなくて"
+	line "イライラしてた"
+	cont "んだ。"
 	done
 
 TrainerRoute21G1ISeenText:
-	text "つれるまで"
-	line "つきあってくれよ！"
+	text "つれるまでつき"
+	line "あ<TM>くれよ！"
 	done
 
 TrainerRoute21G1IBeatenText:
 	text "いいひまつぶしに"
-	line "なった。"
+	line "な<KOUGEKI>。"
 	done
 
 TrainerRoute21G1IAfterText:
-	text "おおっ"
-	line "まて！きたぞ！"
-	cont "やったあ！"
+	text "おおっまて！"
+	line "きたぞ！や<KOUGEKI>あ！"
 	done
 Route21Gen1_MapEvents:
 	db 0, 0 ; filler

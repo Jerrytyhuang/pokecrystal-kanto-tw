@@ -14,16 +14,15 @@ BillsOlderSistersHouseYoungsterScript:
 	jumptextfaceplayer BillsOlderSistersHouseYoungsterText
 
 BillsOlderSisterText:
-	text "おじいちゃんは今"
-	line "兄マサキの家にいる"
-	cont "わ"
+	text "おじいちゃんは"
+	line "いまあにマサキの"
+	cont "いえにいるわ"
 	done
 
 BillsOlderSistersHouseYoungsterText:
 	text "サイクリングロード"
-	line "で"
-	cont "のろまなポケモン見"
-	cont "た"
+	line "でのろまな"
+	cont "<POKEMON>みた"
 	done
 
 BillsOlderSistersHouse_MapEvents:

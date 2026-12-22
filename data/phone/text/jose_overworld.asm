@@ -2,38 +2,39 @@ JoseAskNumber1Text:
 	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "きれいなもの見ると"
-	cont "ひろってくるんだ。"
+	line "きれいなものみると"
+	line "ひろ<TM>くるんだ。"
 
-	para "きみも好きか？"
-	line "またひろってきたら"
+	para "きみもすきか？"
+	line "またひろ<TM>きたら"
 	cont "わけてやるよ。"
 
-	para "番号教えて"
-	line "電話するから。"
+	para "番号教えてでんわす"
+	line "るから。"
 
-	para "まあ期待しすぎるな"
-	line "よな！"
+	para "まあきたいしすぎる"
+	line "なよな！"
 	done
 
 JoseAskNumber2Text:
-	text "きみも好きか？"
-	line "カモネギがまた"
-	cont "ひろったらやるよ。"
+	text "きみもすきか？"
+	line "カモネギがまたひ"
+	cont "ろ<KOUGEKI>らやるよ。"
 
-	para "番号教えて"
-	line "電話するから。"
+	para "番号教えてでんわす"
+	line "るから。"
 	done
 
 JoseNumberAcceptedText:
-	text "いいもの手に入れば"
-	line "すぐ電話するぜ。"
+	text "いいものてには"
+	line "いればすぐでんわす"
+	cont "るぜ。"
 	done
 
 JoseNumberDeclinedText:
-	text "ほんとか？気が変わ"
-	line "ったらまた声かけて"
-	cont "くれよな。"
+	text "ほんとか？きがへん"
+	line "わ<KOUGEKI>らまたこえか"
+	cont "けてくれよな。"
 	done
 
 JosePhoneFullText:
@@ -44,13 +45,13 @@ JosePhoneFullText:
 JoseRematchText:
 	text "グワッ！グワワッ！"
 
-	para "待たせてくれたな！"
-	line "いけ、カモネギ！"
+	para "またせてくれたな！"
+	line "いけカモネギ！"
 	done
 
 JoseGiftText:
-	text "待たせてくれたな！"
-	line "ほら、これだぜ！"
+	text "またせてくれたな！"
+	line "ほらこれだぜ！"
 
 	para "どうだい？けっこう"
 	line "きれいだろう？"

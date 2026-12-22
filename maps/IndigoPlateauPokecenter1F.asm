@@ -262,124 +262,121 @@ PlateauRivalLeavesMovement:
 	step_end
 
 IndigoPlateauPokecenter1FCooltrainerMText:
-	text "ポケモンリーグでは"
-	line "四天王が"
-	cont "まちうけている。"
+	text "<POKEMON>リーグでは"
+	line "四天王がまちうけて"
+	cont "いる。"
 
-	para "ぜんいんに"
-	line "かたなくてはならな"
-	cont "い。"
+	para "ぜんいんにかたなく"
+	line "てはならない。"
 
-	para "まけたら"
-	line "最初からやりなおし"
-	cont "だ！"
+	para "負けたら最初からや"
+	line "りなおしだ！"
 	done
 
 PlateauEthanText1:
-	text "ヒビキ「<PLAYER>！"
-	line "セキエイこうげんで"
-	cont "またあったな！"
-	para "四天王にいどむ前に"
-	line "オレとひと勝負"
-	cont "しようぜ！"
+	text "ヒビキ"
+	line "「<PLAYER>！"
+	cont "セキエイこうげんで"
+	cont "またあ<KOUGEKI>な！"
+	para "四天王にいどむ"
+	line "まえにオレとひと"
+	cont "勝負しようぜ！"
 	done
 
 PlateauEthanWinText:
-	text "ヒビキ「うーん……"
-	line "やっぱりかてないか！"
+	text "ヒビキ「うーん<……>"
+	line "やっぱりかてな"
+	cont "いか！"
 	done
 
 PlateauEthanLoseText:
-	text "ヒビキ「やったぜ！"
-	line "オレのポケモン最高！"
+	text "ヒビキ「や<KOUGEKI>ぜ！"
+	line "オレの<POKEMON>"
+	cont "最高！"
 	done
 
 PlateauEthanText2:
-	text "ヒビキ「ふう、"
-	line "楽しい"
-	cont "勝負だったぜ！"
-	para "四天王相手に"
-	line "おおあばれしてこい"
-	cont "よ！"
+	text "ヒビキ「ふう楽しい"
+	line "勝負だ<KOUGEKI>ぜ！"
+	para "四天王相手におおあ"
+	line "ばれしてこいよ！"
 	done
 
 PlateauRivalText1:
 	text "まてよ。"
 
-	para "今からポケモンリー"
-	line "グに"
-	cont "ちょうせんするのか？"
+	para "今から"
+	line "<POKEMON>リーグに"
+	cont "ちょうせんする"
+	cont "のか？"
 
 	para "そうはさせないぜ。"
 	line "とめてやるぜ。"
 
-	para "きたえあげた"
-	line "オレのポケモンで"
-	cont "こてんぱんにするぜ。"
+	para "きたえあげたオレの"
+	line "<POKEMON>でこてんぱ"
+	cont "んにするぜ。"
 
 	para "<PLAYER>！"
 	line "勝負だ！"
 	done
 
 PlateauRivalWinText:
-	text "……"
+	text "<……>"
 
 	para "…くそっ…"
 	line "負けたか…"
 	done
 
 PlateauRivalText2:
-	text "……ちくしょう……"
-	line "まだかてないのか…"
-	cont "…"
+	text "<……>ちくしょう<……>"
+	line "まだかてないの"
+	cont "か<……>"
 
-	para "オレ……もっと"
-	line "ポケモンのことを"
-	cont "かんがえないと……"
+	para "オレ<……>もっと"
+	line "<POKEMON>のことをか"
+	cont "んがえないと<……>"
 
 	para "ふん！負けるなよ！"
 	done
 
 PlateauRivalLoseText:
-	text "……"
+	text "<……>"
 
-	para "ふう……"
-	line "仲間といっしょなら"
+	para "ふう<……>仲間と"
+	line "いっしょなら"
 
-	para "きっと"
-	line "チャンピオンになれ"
-	cont "るぜ"
+	para "きっとチャンピオン"
+	line "になれるぜ"
 	done
 
 TeleportGuyText1:
-	text "おっ！四天王に"
-	line "ちょうせんするのか？"
+	text "おっ！四天王にちょ"
+	line "うせんするのか？"
 	cont "準備はいいのか？"
 
-	para "もっときたえたいな"
-	line "ら"
-	cont "いいことがあるぜ。"
+	para "もっときたえた"
+	line "いならいいことが"
+	cont "あるぜ。"
 
 	para "オレのケーシィが"
 	line "てつだうぞ。"
 
-	para "テレポートで"
-	line "いえまでおくってや"
-	cont "る。"
+	para "テレポートでいえま"
+	line "でおく<TM>やる。"
 
-	para "いまから変えるかい？"
+	para "今からかえるかい？"
 	done
 
 TeleportGuyYesText:
-	text "よしよし。"
-	line "いえのことを"
-	cont "おもいうかべろよ…"
-	cont "…"
+	text "よしよし。家の"
+	line "ことをおもいうか"
+	cont "べろよ<……>"
 	done
 
 TeleportGuyNoText:
-	text "よしよし。"
-	line "がんばってこいよ！"
+	text "よしよし。が"
+	line "んば<TM>こいよ！"
 	done
 
 AbraText:

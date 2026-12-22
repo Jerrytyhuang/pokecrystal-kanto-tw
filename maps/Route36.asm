@@ -415,33 +415,41 @@ Route36SuicuneMovement:
 	step_end
 
 UseSquirtbottleText:
-	text "へんな木がある。"
+	text "へんなきがある。"
 	line "ゼニガメじょうろを"
-	cont "使ってみますか？"
+	cont "つか<TM>みますか？"
 	done
 
 UsedSquirtbottleText:
 	text "<PLAYER>は"
 	line "ゼニガメじょうろを"
+	cont "つか<KOUGEKI>！"
 	done
 
 SudowoodoAttackedText:
-	text "つかった。"
-	line "へんな木は"
+	text "へんなきはじょう"
+	line "ろをいやが<KOUGEKI>！"
+	cont "へんなきがおそいか"
+	cont "か<TM>きた！"
 	para "じょうろをいやがっ"
 	line "た！"
 	cont "へんな木が"
 	done
 
 FloriaText1:
-	text "おそいかかってきた！"
-	para "はなやのミキよ！"
-	para "きいて、きいて！"
-	line "うごく木にみずを"
-	cont "かけたら、"
-	cont "とびはねたの"
-	para "きっとポケモンだわ。"
-	cont "みずをかけたら"
+	text "はなやのミキよ！"
+	line "聞いて聞いて！"
+	para "うごくきに水をかけ"
+	line "たらとびはねたの！"
+	cont "きっと<POKEMON>よ。"
+	para "水をかけたらおど"
+	line "ろいてしょうたいを"
+	cont "あらわすわよ！"
+	cont "そうだ！おねえちゃ"
+	cont "んにじょうろをか"
+	cont "りてくるわ！"
+	para "きっと<POKEMON>だ"
+	line "わ。みずをかけたら"
 	para "おどろいてしょうた"
 	line "いを"
 	cont "あらわすわよ！"
@@ -453,79 +461,76 @@ FloriaText1:
 	done
 
 FloriaText2:
-	text "おねえちゃんにはな"
-	line "した"
-	cont "らあぶないっていう"
-	cont "の。"
-	cont "アカネにかてば"
-	para "じょうろをかしてく"
-	line "れる"
-	cont "かしら……"
-	cont "うひょー！"
+	text "あのきのことおねえ"
+	line "ちゃんに話したらあ"
+	cont "ぶない<TM>いうの。"
+	para "アカネにかてばじょ"
+	line "うろをかしてくれる"
+	cont "かしら<……>"
 	done
 
 RockSmashGuyText1:
-	text "オレのせいけんづき"
-	line "で"
-	para "あの木をへしおって"
-	line "やろうとおもったん"
-	cont "だ。"
-	cont "でもダメだった！"
-	para "オレって弱いなあ！"
+	text "うひょー！オレの"
+	line "せいけんづきであの"
+	cont "きをへしお<TM>や"
+	cont "ろうと思<KOUGEKI>んだ。"
+	para "でもダメだ<KOUGEKI>！"
+	line "オレ<TM>弱いなあ！"
+	para "オレ<TM>弱いなあ！"
 	line "あのじゃまな木を"
 	done
 
 RockSmashGuyText2:
-	text "かたづけたのか？"
-	line "すごいな！"
-	para "これ、きみにやるよ。"
-	cont "これ、やるよ。"
+	text "あのじゃまなきを"
+	line "かたづけたのか？"
+	cont "すごいな！これきみ"
+	cont "にやるよ。"
+	para "これ、きみにやる"
+	line "よ。これ、やるよ。"
 	done
 
 Text_ReceivedTM08: ; unreferenced
-	text "<PLAYER>は"
-	line "もらった。"
+	text "<PLAYER>はも"
+	line "ら<KOUGEKI>。"
 	done
 
 RockSmashGuyText3:
-	text "それはいわくだきだ。"
-	para "よくねらえば"
-	line "いちげきでいわを"
-	cont "くだくことができる。"
+	text "それはいわくだ"
+	line "きだ。"
+	para "よくねらえばいちげ"
+	line "きでいわをくだくこ"
+	cont "とができる。"
 	para "いわがじゃましてい"
-	line "たら"
-	cont "どんどんくだいて"
-	cont "すすむといいぞ！"
+	line "たらどんどんくだい"
+	cont "てすすむといいぞ！"
 	done
 
 UnusedOddTreeText: ; unreferenced
-	text "へんなくさがじゃま"
-	line "して"
-	cont "コガネシティに"
-	cont "いけないのよね。"
-	para "あたらしくできた"
-	line "おおきなセンターを"
-	cont "みにいきたかったの"
-	cont "に…"
+	text "へんなくさがじゃ"
+	line "ましてコガネシティ"
+	cont "にいけないのよね。"
+	para "新しくできた大きな"
+	line "センターをみに"
+	cont "いきたか<KOUGEKI>のに…"
 	done
 
 Route36LassText:
-	text "へんなくさがじゃま"
-	line "して"
-	cont "コガネシティに"
-	cont "いけないんだよね。"
-	para "かいものに"
-	line "いけないじゃないか。"
-	para "なんとかならないか"
-	line "な。"
+	text "へんなくさがじゃ"
+	line "ましてコガネシティ"
+	cont "にいけないんだ"
+	cont "よね。"
+	para "かいものにいけない"
+	line "じゃないか。"
+	para "なんとかならない"
+	line "かな。"
 	done
 
 Route36LassText_ClearedSudowoodo:
-	text "あのへんな木が"
-	line "きえちゃったよ。"
-	para "えっ！あの木は"
-	line "ポケモンだったのか"
-	cont "い？"
+	text "あのへんなきが"
+	line "きえちゃ<KOUGEKI>よ。"
+	para "えっ！あのきは"
+	line "<POKEMON>だ<KOUGEKI>の"
+	cont "かい？"
 	done
 
 PsychicMarkSeenText:
@@ -539,92 +544,89 @@ PsychicMarkBeatenText:
 PsychicMarkAfterBattleText:
 	text "相手のかんがえが"
 	line "わかればもっと"
-	cont "つよくなれるのに。"
+	cont "強くなれるのに。"
 	done
 
 SchoolboyAlan1SeenText:
 	text "勉強のおかげで"
-	line "どんなポケモンにも"
+	line "どんな<POKEMON>にも"
 	cont "たいおうできるぞ！"
 	done
 
 SchoolboyAlan1BeatenText:
-	text "おっと！"
-	line "けいさんちがいか？"
+	text "おっと！けいさんち"
+	line "がいか？"
 	done
 
 SchoolboyAlanBooksText:
-	text "くそっ。"
-	line "毎日5時間も"
-	cont "勉強してるのに。"
-	para "勉強はほんを"
-	line "よむだけじゃないん"
-	cont "だな"
+	text "くそっ。毎日5"
+	line "時間も勉強してる"
+	cont "のに。"
+	para "勉強はほんをよむだ"
+	line "けじゃないんだな"
 	done
 
 MeetArthurText:
-	text "モクオ「きみはだれ？"
-	para "ボクはもく曜日の"
+	text "モクオ「きみは"
+	line "だれ？"
+	para "ボクは木曜日の"
 	line "モクオだよ。"
 	done
 
 ArthurGivesGiftText:
-	text "はい、これあげるよ。"
+	text "はいこれあげるよ。"
 	done
 
 ArthurGaveGiftText:
-	text "モクオ「いわタイプ"
-	line "の"
-	cont "わざを使うポケモン"
-	cont "に"
-	cont "もたせてごらん。"
+	text "モクオ「いわ"
+	line "タイプのわざを"
+	cont "つかう<POKEMON>にも"
+	cont "たせてごらん。"
 	para "いわタイプのこうげ"
-	line "きが"
-	cont "つよくなるよ。"
+	line "きが強くなるよ。"
 	done
 
 ArthurThursdayText:
 	text "モクオ「ボクは"
-	line "もく曜日のモクオ。"
-	para "7にん今日だいの"
-	line "じなんなんだよ。"
+	line "木曜日のモクオ。"
+	para "7にん兄弟のじなん"
+	line "なんだよ。"
 	done
 
 ArthurNotThursdayText:
 	text "モクオ「今日は"
-	line "もく曜日じゃない。"
-	cont "ざんねんだなあ。"
+	line "木曜日じゃない。"
+	cont "残念だなあ。"
 	done
 
 Route36SignText:
-	text "36ばん道路"
+	text "36<ROUTE>"
 	done
 
 RuinsOfAlphNorthSignText:
-	text "アルフのいせき"
-	line "きたがわ いりぐち"
+	text "アルフのいせききた"
+	line "がわ入口"
 	done
 
 Route36TrainerTips1Text:
 	text "おとくなけいじばん"
 	para "おなじ種類の"
-	line "ポケモンでも、"
-	cont "能力はちがう。"
-	para "最初はにている"
-	line "かもしれない。"
-	para "でもそだつにつれて"
-	line "だんだんとさが"
+	line "<POKEMON>でも能力は"
+	cont "ちがう。"
+	para "最初はに<WATASHI>かも"
+	line "しれない。"
+	para "でもそだつにつれ"
+	line "てだんだんとさが"
 	cont "ついてくるのだ。"
 	done
 
 Route36TrainerTips2Text:
 	text "おとくなけいじばん"
-	para "あなをほるをつかえ"
-	line "ば"
-	cont "いつでもいりぐちに"
+	para "あなをほるをつか"
+	line "えばいつでも入口に"
 	cont "もどれる。"
 	para "どうくつなどの"
-	line "探検にべんりだ。"
+	line "探検に便利だ。"
 	done
 
 Route36_MapEvents:

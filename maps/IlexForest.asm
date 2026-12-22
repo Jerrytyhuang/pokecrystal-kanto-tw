@@ -751,155 +751,173 @@ IlexForestPlayerStepsDownMovement:
 	step_end
 
 IlexForestApprenticeIntroText:
-	text "ああ、まずいな…"
-	line "親方におこられ"
-	cont "ちゃうよ…"
-	para "炭焼き用の木を切る"
-	line "カモネギが"
-	cont "にげたんだ。"
-	para "ウバメの森じゃ"
-	line "探せないよ。"
+	text "どうしよう！おやか"
+	line "たにおこられる！"
+	para "スミのざいりょ"
+	line "うになるきを"
+	cont "きるカモネギが"
+	cont "ゆくえふめいに"
+	cont "なっちゃ<KOUGEKI>！"
+	para "くらくて広いウバメ"
+	line "のもりに一人じゃこ"
+	cont "わくてすすめないよ"
 	para "広くて暗くて"
 	line "こわいし…"
 	done
 
 IlexForestApprenticeAfterText:
-	text "わあ！"
-	line "本当にありがとう！"
-	para "ぼくバッジがないか"
-	line "ら"
-	cont "親方のポケモンは"
-	cont "言うこと聞かないん"
-	cont "だ"
+	text "きみありがとな！"
+	para "おれバッジ持<TM>"
+	line "ないからおやかたの"
+	cont "<POKEMON>おれのいう"
+	cont "こときかないんだよ"
 	done
 
 Text_ItsTheMissingPokemon:
-	text "いなくなった"
-	line "ポケモンだ！"
+	text "まいごの"
+	line "<POKEMON>だ！"
 	done
 
 Text_Kwaaaa:
-	text "カモネギ:ガアッ！"
+	text "カモネギ「くわー"
 	done
 
 Text_CharcoalMasterIntro:
-	text "あ！うちのカモネギ！"
-	para "きみが見つけて"
-	line "くれたのかい？"
-	cont "助かったよ！"
-	para "こいつがいないと"
-	line "炭焼きの木が"
-	cont "切れないんだ。"
+	text "おお！カモネギ！"
+	line "あんたが見つけてく"
+	cont "れたか！"
+	para "きをきるこいつが"
+	line "いないとオレたち"
+	cont "スミがつくれねえ！"
 	para "ありがとうよ！"
+	line "れいをしないと"
+	cont "いけねえな<……>"
+	para "そうだ！こいつを"
+	line "持<TM>きな！"
 	para "何かお礼を…"
 	para "そうだ！"
 	line "これをやるよ。"
 	done
 
 Text_CharcoalMasterOutro:
-	text "いあいぎりの"
-	line "ひでんマシンだ。"
-	cont "覚えさせれば"
-	cont "細い木を切れるぞ。"
-	para "もちろんヒワダの"
-	line "バッジが必要だ"
-	cont "けどな。"
+	text "そいつはひでんいあ"
+	line "いぎり！！<POKEMON>"
+	cont "におぼえさせてほそ"
+	cont "いきをきるんだ！"
+	para "もっともヒワダの"
+	line "ジムバッジを"
+	cont "持<TM>ないとつか"
+	cont "えないけどな"
 	done
 
 Text_CharcoalMasterTalkAfter:
-	text "ぼくの炭焼きの"
-	line "弟子になるかい？"
+	text "オレのところで"
+	line "修行するか？10ねん"
+	cont "でいちにんまえだ！"
 	para "10年で一人前に"
 	line "なれるぞ！"
 	done
 
 Text_HeadbuttIntro:
-	text "何してるかって？"
-	para "ずつきで木を"
-	line "ゆらしてるんだ。"
-	para "面白いぞ。"
-	line "きみもやってみろよ！"
+	text "なにしてるか<TM>？"
+	para "ずつきできをゆら"
+	line "してんだよ面白いか"
+	cont "らおまえさんも"
+	cont "や<TM>みるぜよ！"
+	para "面白いぞ。きみも"
+	line "や<TM>みろよ！"
 	done
 
 Text_HeadbuttOutro:
-	text "ずつきでゆらすと"
-	para "たまにねている"
-	line "ポケモンが落ちるん"
+	text "きをずつきでゆら"
+	line "すとだなたまーに"
+	cont "ね<WATASHI><POKEMON>が"
+	cont "おちてくるぜよ"
+	para "たまにね<WATASHI>"
+	line "<POKEMON>が落ちるん"
 	cont "だ"
 	done
 
 Text_IlexForestLass:
-	text "森の守り神に"
-	line "何かあったのかな？"
+	text "森のかみさまになに"
+	line "かあ<KOUGEKI>のかしら…"
 	done
 
 IlexForestSignpostText:
-	text "ウバメの森の木は"
-	line "しげりすぎて"
-	cont "空が見えない。"
-	para "落とし物には"
-	line "気をつけて。"
+	text "このウバメのも"
+	line "りはきがうっそうと"
+	cont "おいしげりそらも"
+	cont "みえないほどです"
+	para "うすぐらいのであし"
+	line "もとのおとしものに"
+	cont "注意してください"
 	done
 
 Text_IlexForestShrine:
-	text "ウバメの森のほこら"
-	line "…"
+	text "ウバメのもりのほこ"
+	line "ら<……>もりのかみさ"
+	cont "まをまつ<TM>ある"
 	para "森の守り神を"
-	line "まつっているんだ…"
+	line "まつっ<WATASHI>んだ…"
 	done
 
 Text_ShrineCelebiEvent:
-	text "ウバメの森のほこら"
-	line "…"
-	para "森の守り神を"
-	line "まつっているんだ…"
-	para "おや？何だろう？"
-	para "穴が開いてる。"
-	line "ジーエスボールが"
-	cont "入りそうだ。"
+	text "ウバメのもりのほこ"
+	line "ら<……>もりのかみさ"
+	cont "まをまつ<TM>ある"
+	para "あれ？"
+	para "ジーエスボールが"
+	line "おけるようなあなが"
+	cont "開い<WATASHI>！"
+	para "おいてみますか？"
 	para "ジーエスボールを"
 	line "入れますか？"
 	done
 
 Text_InsertGSBall:
 	text "<PLAYER>は"
-	line "ジーエスボールを入"
-	cont "れた。"
+	line "ジーエスボールを"
+	cont "ほこらにおいた！"
 	done
 
 Text_KurtCaughtCelebi:
-	text "ふう、すごかったな！"
-	para "<PLAYER>、"
-	line "ありがとうよ！"
-	para "ほこらの伝説は"
-	line "本当だったんだな。"
-	para "さっきの光景で"
-	line "ひらめいたぞ。"
-	para "もっとすごいボール"
-	line "を"
-	cont "作れそうだ！"
+	text "いやーすごか<KOUGEKI>！"
+	para "<PLAYER>！"
+	line "素晴らしいものをみ"
+	cont "させてもら<KOUGEKI>わい"
+	para "あのほこらに"
+	line "まつわるはなしは"
+	cont "本当だ<KOUGEKI>んじゃな"
+	para "さあいいものみたら"
+	line "ボールがつくりたく"
+	cont "な<KOUGEKI>わい"
+	para "かえるぞ！"
 	para "じゃあな！"
 	done
 
 BugCatcherWayneSeenText:
-	text "そっと近づくなよ！"
-	line "おどろくじゃないか！"
-	para "ポケモンが"
-	line "にげちまったぞ！"
+	text "きゅうにはなしかけ"
+	line "ないでよ！<POKEMON>"
+	cont "がにげちゃ<KOUGEKI>じゃ"
+	cont "ないか！"
+	para "<POKEMON>が"
+	line "にげちま<KOUGEKI>ぞ！"
 	done
 
 BugCatcherWayneBeatenText:
-	text "あんなポケモン"
-	line "見たことないぜ…"
+	text "はじめてみる"
+	line "<POKEMON>だ<KOUGEKI>"
+	cont "のに…"
 	done
 
 BugCatcherWayneAfterBattleText:
-	text "ずつきをしたら"
-	line "見たこともない"
-	cont "ポケモンが木から"
-	cont "落ちてきたんだ。"
-	para "別の場所でも"
-	line "試してみよう。"
+	text "このきにずつきを"
+	line "したらはじめてみる"
+	cont "<POKEMON>がおち"
+	cont "てきた"
+	para "もっといろんな"
+	line "場所できにずつき"
+	cont "してみようかな…"
 	done
 
 IlexForest_MapEvents:
@@ -934,7 +952,7 @@ IlexForest_MapEvents:
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
 
 IlexForestAlreadyHaveHMText:
-	text "もう持ってるのか？"
-	line "じゃあ別の人にやる"
-	cont "よ"
+	text "もう持<TM>るのか？"
+	line "じゃあべつのひとに"
+	cont "やるよ"
 	done

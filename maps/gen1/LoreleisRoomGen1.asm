@@ -75,40 +75,40 @@ E4G1StepUpMovement:
 
 LoreleiG1IntroText:
 	text "ようこそ"
-	line "ポケモンリーグへ！"
-	para "わたしは四天王の"
+	line "<POKEMON>リーグへ！"
+	para "私は四天王の"
 	line "カンナよ！"
-	para "氷タイプのポケモン"
-	line "ならわたしは負けな"
-	cont "いわ！"
-	para "氷の技は"
-	line "強力なのよ！"
-	para "あなたのポケモンも"
-	line "こおってしまえば"
-	cont "あとはわたしの"
-	cont "思いのままよ！"
-	para "ふふふっ！"
-	line "準備はいいかしら？"
+	para "こおりタイプの"
+	line "<POKEMON>なら私は"
+	cont "まけないわ！"
+	para "こおりのわざはあな"
+	line "がちからなのよ！"
+	para "あなたの<POKEMON>も"
+	line "こお<TM>しまえば"
+	cont "あとは私のおもいの"
+	cont "ままよ！"
+	para "ふふふっ！準備は"
+	line "いいかしら？"
 	done
 
 LoreleiG1WinText:
-	text "よくも"
-	line "やってくれたわね！"
+	text "よくもや<TM>くれた"
+	line "わね！"
 	prompt
 
 LoreleiG1AfterText:
-	text "思ったより"
-	line "手ごわいようね！"
-	cont "さあ進みなさい！"
-	para "でもポケモンリーグ"
+	text "思<KOUGEKI>よりてごわい"
+	line "ようね！さあすすみ"
+	cont "なさい！"
+	para "でも<POKEMON>リーグ"
 	line "の本当のおそろしさ"
-	cont "はこれから味わうこ"
-	cont "とになるわよ！"
+	cont "はこれからあじわう"
+	cont "ことになるわよ！"
 	done
 
 E4G1DontRunAwayText:
-	text "だれかの声:"
-	line "にげるな！"
+	text "だれかのこえ:に"
+	line "げるな！"
 	done
 LoreleisRoomGen1_MapEvents:
 	db 0, 0 ; filler

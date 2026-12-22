@@ -142,9 +142,8 @@ SilphCo9FG1Door4Script:
 
 
 TrainerSilphCo9FG1ASeenText:
-	text "きみのポケモン"
-	line "なついているな"
-	cont "ボウズ！"
+	text "きみの<POKEMON>なつ"
+	line "い<WATASHI>なボウズ！"
 	done
 
 TrainerSilphCo9FG1ABeatenText:
@@ -152,49 +151,49 @@ TrainerSilphCo9FG1ABeatenText:
 	done
 
 TrainerSilphCo9FG1AAfterText:
-	text "おれもきみくらいの"
-	line "ころからトレーナー"
-	cont "になっていれば……"
+	text "おれもきみ暗いの"
+	line "ころから<TRAINER>"
+	cont "にな<TM>いれば<……>"
 	done
 
 TrainerSilphCo9FG1BSeenText:
-	text "おまえのポケモン"
-	line "弱点があるぞ！"
-	cont "そこをてってい的に"
-	cont "ついてやる！"
+	text "おまえの<POKEMON>"
+	line "じゃくてんがある"
+	cont "ぞ！そこをて<TM>い"
+	cont "てきについてやる！"
 	done
 
 TrainerSilphCo9FG1BBeatenText:
-	text "やられ"
-	line "ちまった！"
+	text "やられちま<KOUGEKI>！"
 	done
 
 TrainerSilphCo9FG1BAfterText:
-	text "弱点をつくのは"
-	line "大事だぞ！"
-	cont "タイプを考えろよ！"
+	text "じゃくてんをつくの"
+	line "はだいじだぞ！"
+	cont "タイプをかんが"
+	cont "えろよ！"
 	done
 
 TrainerSilphCo9FG1CSeenText:
-	text "おれはロケット"
-	line "4兄弟の一人だ！"
+	text "おれはロケット4"
+	line "兄弟の一人だ！"
 	done
 
 TrainerSilphCo9FG1CBeatenText:
-	text "うわっ！"
-	line "兄弟よ 負けたぞ！"
+	text "うわっ！兄弟よ"
+	line "負けたぞ！"
 	done
 
 TrainerSilphCo9FG1CAfterText:
 	text "兄弟たちがあだを"
-	line "とってくれるぞ！"
+	line "と<TM>くれるぞ！"
 	done
 
 SilphCo9FG1NurseTiredText:
-	text "なんだかつかれてる"
-	line "みたいね！すこしお"
-	cont "ひるねしていくとい"
-	cont "いわ！"
+	text "なんだかつか"
+	line "れてるみたいね！"
+	cont "すこしおひるねして"
+	cont "いくといいわ！"
 	done
 
 SilphCo9FG1NurseDontGiveUpText:
@@ -202,14 +201,13 @@ SilphCo9FG1NurseDontGiveUpText:
 	done
 
 SilphCo9FG1NurseThanksText:
-	text "本当に"
-	line "ありがとう！"
+	text "本当にありがとう！"
 	done
 
 SilphCo9FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキーで"
-	line "ドアが開いた！"
+	para "カードキーでドアが"
+	line "ひらいた！"
 	done
 
 SilphCo9FG1NeedCardKeyText:

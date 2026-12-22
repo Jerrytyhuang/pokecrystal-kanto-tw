@@ -1,4 +1,4 @@
-	db "変える@" ; species name
+	db "かえる@" ; species name
 	dw 11, 339 ; height (dm), weight (hg)
 
 	db   "のどを大きくふくら"
@@ -7,4 +7,4 @@
 
 	page "ニョロモやニョロゾ"
 	next "たちがつぎつぎと周"
-	next "りに集まってくる。@"
+	next "りに集ま<TM>くる。@"

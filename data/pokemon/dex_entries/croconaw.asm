@@ -2,7 +2,7 @@
 	dw 11, 250 ; height (dm), weight (hg)
 
 	db   "キバのさきがうしろ"
-	next "にむかってはえてい"
+	next "にむか<TM>はえてい"
 	next "る。いちどかみつか"
 
 	page "れたらえものはもう"

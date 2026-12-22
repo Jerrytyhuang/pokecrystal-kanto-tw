@@ -14,17 +14,16 @@ SilverCavePokecenter1FGrannyScript:
 	jumptextfaceplayer SilverCavePokecenter1FGrannyText
 
 SilverCavePokecenter1FGrannyText:
-	text "強さを求める者は"
-	line "危険と知りつつも"
-	cont "シロガネ山へいどむ"
-	cont "……"
+	text "強さをもとめるもの"
+	line "は危険としりつつも"
+	cont "シロガネやまへ"
+	cont "いどむ<……>"
 
-	para "しんらいするポケモ"
-	line "ンと"
-	cont "いっしょならどこへ"
-	cont "でも"
-	cont "行ける気がする"
-	cont "のだろうな……"
+	para "しんらいする"
+	line "<POKEMON>といっ"
+	cont "しょならどこへで"
+	cont "もいけるきがするの"
+	cont "だろうな<……>"
 	done
 
 SilverCavePokecenter1F_MapEvents:

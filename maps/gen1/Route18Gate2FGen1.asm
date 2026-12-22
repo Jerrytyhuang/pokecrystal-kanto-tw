@@ -16,23 +16,21 @@ Route18Gate2FG1RightBinoculars:
 
 Route18Gate2FG1CookScriptText:
 	text "サイクリングロード"
-	line "であぶない"
-	cont "はしりかたをする人"
-	cont "が いるわね。"
+	line "であぶないはしりか"
+	cont "たをするひとが"
+	cont "いるわね。"
 	done
 
 Route18Gate2FG1LeftBinocularsText:
-	text "望遠鏡を"
-	line "のぞいた。"
-	para "マサラタウンは"
-	line "にしに ある！"
+	text "望遠鏡をのぞいた。"
+	para "マサラタウンはに"
+	line "しにある！"
 	done
 
 Route18Gate2FG1RightBinocularsText:
-	text "望遠鏡を"
-	line "のぞいた。"
-	para "だれかが"
-	line "およいでいる！"
+	text "望遠鏡をのぞいた。"
+	para "だれかが泳いで"
+	line "いる！"
 	done
 Route18Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

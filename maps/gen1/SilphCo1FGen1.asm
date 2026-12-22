@@ -12,8 +12,8 @@ SilphCo1FG1LinkReceptionistScript:
 
 SilphCo1FG1LinkReceptionistScriptText:
 	text "いらっしゃいませ！"
-	para "社長は11階の"
-	line "会議室にいます！"
+	para "社長は11かいのか"
+	line "いぎしつにいます！"
 	done
 SilphCo1FGen1_MapEvents:
 	db 0, 0 ; filler

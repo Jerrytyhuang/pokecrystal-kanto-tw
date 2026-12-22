@@ -1,14 +1,14 @@
 AlanAnswerPhoneText:
-	text "はい、@"
+	text "はい@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "<PLAY_G>？"
-	line "おはよう！"
+	para "<PLAY_G>？おは"
+	line "よう！"
 	done
 
 AlanAnswerPhoneDayText:
-	text "はい、@"
+	text "はい@"
 	text_ram wStringBuffer3
 	text "！"
 
@@ -16,7 +16,7 @@ AlanAnswerPhoneDayText:
 	done
 
 AlanAnswerPhoneNiteText:
-	text "はい、@"
+	text "はい@"
 	text_ram wStringBuffer3
 	text "！"
 
@@ -25,33 +25,30 @@ AlanAnswerPhoneNiteText:
 	done
 
 AlanGreetText:
-	text "もしもし、ぼく"
-	line "@"
+	text "もしもしぼく@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AlanGreetDayText:
-	text "もしもし、ぼく"
-	line "@"
+	text "もしもしぼく@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AlanGreetNiteText:
-	text "もしもし、ぼく"
-	line "@"
+	text "もしもしぼく@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 AlanGenericText:
-	text "<PLAY_G>、"
-	line "ポケモン元気？"
+	text "<PLAY_G><POKEMON>"
+	line "元気？"
 
-	para "本に書いてたよ。"
-	line "ポケモンは"
+	para "ほんにかいてたよ。"
+	line "<POKEMON>は"
 
-	para "愛をこめて"
-	line "育ててあげよう。"
+	para "あいをこめて育てて"
+	line "あげよう。"
 	done

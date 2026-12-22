@@ -30,21 +30,21 @@ Route2NuggetHouseBookshelf: ; unreferenced
 Route2NuggetHouseFisherText:
 	text "やあ！よくきたね！"
 
-	para "ひさしぶりにあった"
+	para "ひさしぶりにあ<KOUGEKI>"
 	line "おきゃくさんだよ。"
 
 	para "うれしいなあ！"
-	line "おくりものを"
-	cont "させてくれよ。"
+	line "おくりものをさせて"
+	cont "くれよ。"
 	done
 
 Route2NuggetHouseFisherText_GotNugget:
-	text "それはきんのたまだ。"
+	text "それはきんの"
+	line "たまだ。"
 
-	para "りっぱな言葉は"
-	line "あげられないけど"
-	cont "それをうけとってく"
-	cont "れ！"
+	para "りっぱな言葉はあげ"
+	line "られないけどそれを"
+	cont "うけと<TM>くれ！"
 	done
 
 Route2NuggetHouse_MapEvents:

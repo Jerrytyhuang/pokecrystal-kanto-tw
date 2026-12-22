@@ -84,7 +84,7 @@ StringOptions:
 	db "サウンド：<LF><LF>"
 	db "プリント：<LF><LF>"
 	db "せつめい：<LF><LF>"
-	db "わく    ：<LF><LF>"
+	db "わく　　：<LF><LF>"
 	db "やめる@"
 
 GetOptionPointer:

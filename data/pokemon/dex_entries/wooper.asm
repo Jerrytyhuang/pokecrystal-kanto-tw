@@ -2,7 +2,7 @@
 	dw 4, 85 ; height (dm), weight (hg)
 
 	db   "全身をとうめいなね"
-	next "んまくがおおってい"
+	next "んまくがおお<TM>い"
 	next "る。もし素手でうっ"
 
 	page "かりさわってしまう"

@@ -4,68 +4,67 @@ BeverlyMadeMonEvenCuterText:
 	text_start
 	line "をおめかししたら"
 
-	para "前よりもっと"
-	line "可愛くなったの！"
+	para "まえよりもっとか"
+	line "わいくな<KOUGEKI>の！"
 	done
 
 BeverlyDefeatedMonText:
 	text "このまえ野生の"
-	line "ブルーを見たの。"
+	line "ブルーをみたの。"
 
-	para "やっぱりうちの子の"
-	line "ほうがずっと"
-	cont "かわいいわね！"
+	para "やっぱりうちの"
+	line "このほうがずっとか"
+	cont "わいいわね！"
 	done
 
 BeverlyLostAMonText:
 	text "こないだ野生の"
-	line "マリルを見た…"
-	cont "とばかり"
-	cont "思ってたら。"
+	line "マリルをみた…と"
+	cont "ばかり思<TM>たら。"
 
-	para "よく見たら"
-	line "@"
+	para "よくみたら@"
 	text_ram wStringBuffer4
-	text "。ちょっ"
-	cont "ぴりおこれたわ。"
+	text "。ちょっぴりおこれ"
+	line "たわ。"
 	done
 
 BeverlyHangUpText:
-	text "また電話するわね。"
-	line "楽しみにしてて。"
+	text "またでんわする"
+	line "わね。たのしみに"
+	cont "してて。"
 	done
 
 BeverlyFoundItemText:
-	text "主人がきんのたまを"
-	line "もらったの。"
+	text "しゅじんがきんの"
+	line "たまをもら<KOUGEKI>の。"
 
-	para "よかったら"
-	line "ひとつあげるわ。"
-	cont "お話のお礼よ。"
+	para "よか<KOUGEKI>らひと"
+	line "つあげるわ。おは"
+	cont "なしのおれいよ。"
 
 	para "@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "ひまなときに"
-	line "とりにきてね。"
+	para "ひまなときにとりに"
+	line "きてね。"
 	done
 
 BeverlyLetsChatAboutMonAgainText:
-	text "あなたのポケモン"
+	text "あなたの<POKEMON>"
 	line "元気にしてる？"
 
-	para "またポケモンの"
-	line "お話しましょうね。"
+	para "また<POKEMON>のおは"
+	line "なしましょうね。"
 	done
 
 BeverlyComePickUpText:
 	text "え？きんのたま？"
 	line "そうそう。"
 
-	para "急がなくていいの。"
-	line "@"
+	para "いそがなくてい"
+	line "いの。@"
 	text_ram wStringBuffer5
 	text_start
-	cont "で待ってるわね。"
+	cont "でま<TM>るわね。"
 	done

@@ -49,133 +49,126 @@ TrainerRockTunnelB1FG1PokemaniacC:
 	jumptextfaceplayer TrainerRockTunnelB1FG1PokemaniacCAfterText
 
 TrainerRockTunnelB1FG1PicnickerASeenText:
-	text "やまおとこは"
-	line "えだをめじるしにの"
-	cont "こすんだ。"
+	text "やまおとこはえだを"
+	line "めじるしにのこす"
+	cont "んだ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerABeatenText:
-	text "おおっ！ぜんりょく"
-	line "をだしたぞ！"
+	text "おおっ！全力を"
+	line "だしたぞ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerAAfterText:
-	text "いえに"
-	line "かえりたい！"
+	text "家にかえりたい！"
 	done
 
 TrainerRockTunnelB1FG1HikerASeenText:
-	text "ハハハ！オレの力に"
-	line "かてるかな？"
+	text "ハハハ！オレのちか"
+	line "らにかてるかな？"
 	done
 
 TrainerRockTunnelB1FG1HikerABeatenText:
-	text "うわあ！"
-	line "力まけした！"
+	text "うわあ！ちからまけ"
+	line "した！"
 	done
 
 TrainerRockTunnelB1FG1HikerAAfterText:
-	text "力わざがすきなんだ"
-	line "考えるのはにがて"
-	cont "だ！"
+	text "ちからわざがすきな"
+	line "んだ考えるのはにが"
+	cont "てだ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacASeenText:
-	text "ポケモンずかんもっ"
-	line "てる？ぼくも"
+	text "<POKEMON>ずかん"
+	line "持<TM>る？ぼくも"
 	cont "ほしいなあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacABeatenText:
-	text "くっそー！"
-	line "うらやましい！"
+	text "くっそー！うらや"
+	line "ましい！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacAAfterText:
 	text "ずかんが完成したら"
-	line "ぼくにも くれる？"
+	line "ぼくにもくれる？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBSeenText:
-	text "コスプレイヤーって"
-	line "しってるかい？"
+	text "コスプレイヤー<TM>"
+	line "知<TM>るかい？"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBBeatenText:
-	text "まあ"
-	line "そんなもんさ。"
+	text "まあそんなもんさ。"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacBAfterText:
-	text "コスプレの人はポケ"
-	line "モンのかっこうで遊"
-	cont "ぶんだ"
+	text "コスプレのひとは"
+	line "<POKEMON>のかっこう"
+	cont "で遊ぶんだ"
 	done
 
 TrainerRockTunnelB1FG1HikerBSeenText:
-	text "ぼくのポケモンのわ"
-	line "ざでなかせて"
-	cont "やるぞ！"
+	text "ぼくの<POKEMON>の"
+	line "わざでなかせてや"
+	cont "るぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerBBeatenText:
-	text "まいった！きみのう"
-	line "でまえが上だ"
+	text "まい<KOUGEKI>！きみの"
+	line "うでまえがうえだ"
 	done
 
 TrainerRockTunnelB1FG1HikerBAfterText:
-	text "やまには"
-	line "いわタイプのポケモ"
-	cont "ンがよくいるぞ。"
+	text "山にはいわタイプの"
+	line "<POKEMON>がよくい"
+	cont "るぞ。"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBSeenText:
-	text "あまりここはこない"
-	line "が勝負"
-	cont "してやるよ！"
+	text "あまり<KOKO_WA>こない"
+	line "が勝負してやるよ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBBeatenText:
-	text "おおっ！"
-	line "まけたぞ！"
+	text "おおっ！負けたぞ！"
 	done
 
 TrainerRockTunnelB1FG1PicnickerBAfterText:
-	text "小さいポケモンがす"
-	line "き！、大きいのはこ"
-	cont "わいもん！"
+	text "小さい<POKEMON>が"
+	line "すき！大きいのは"
+	cont "こわいもん！"
 	done
 
 TrainerRockTunnelB1FG1HikerCSeenText:
-	text "とっておきの"
-	line "わざでかかってこい"
-	cont "よ！"
+	text "と<TM>おきのわざで"
+	line "かか<TM>こいよ！"
 	done
 
 TrainerRockTunnelB1FG1HikerCBeatenText:
-	text "ぜんりょく"
-	line "だしたぞ！"
+	text "全力だしたぞ！"
 	done
 
 TrainerRockTunnelB1FG1HikerCAfterText:
-	text "おまえに"
-	line "かてるようにきたえ"
-	cont "直すぜ、ボウズ！"
+	text "おまえにかてるよ"
+	line "うにきたえなおすぜ"
+	cont "ボウズ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCSeenText:
-	text "いえでは"
-	line "いつもポケモンをえ"
-	cont "がいてるんだ"
+	text "家ではいつも"
+	line "<POKEMON>をえが"
+	cont "いてるんだ"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCBeatenText:
-	text "ふう！"
-	line "つかれたあ！"
+	text "ふう！つかれたあ！"
 	done
 
 TrainerRockTunnelB1FG1PokemaniacCAfterText:
-	text "ぼくは えかきだ。"
+	text "ぼくはえかきだ。"
 	line "せんしじゃないよ。"
 	done
 RockTunnelB1FGen1_MapEvents:

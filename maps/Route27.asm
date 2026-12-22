@@ -327,136 +327,143 @@ Route27FisherStepLeftOnceMovement:
 	step_end
 
 Route27FisherHeyText:
-	text "おーい！"
+	text "おいっ！"
 	done
 
 Route27FisherText:
-	text "カントーのほうから"
-	line "きたんだろう？"
-	para "にしへずっと"
-	line "なみのりしていけば"
-	cont "ワカバタウンだぜ。"
-	para "そこがジョウトの"
-	line "いりぐちだよ。"
+	text "きみは今！"
+	para "カントーちほうへ"
+	line "のだいいっぽを"
+	cont "ふみだした！"
+	para "なんだ<KOUGEKI>ら"
+	line "タウンマップでか"
+	cont "くにんしてごらん！"
 	done
 
 CooltrainermBlakeSeenText:
-	text "つよそうだな。"
-	line "勝負しようぜ！"
+	text "なかなかつよそうだ"
+	line "なひとつおてあわせ"
+	cont "ねがおうか！"
 	done
 
 CooltrainermBlakeBeatenText:
-	text "うわあっ！"
+	text "<……>！"
 	done
 
 CooltrainermBlakeAfterBattleText:
-	text "このきびしいたびを"
-	line "のりこえたとき"
-	cont "しんじつがみえる！"
-	para "へへ、ごめん。"
-	line "かっこいいことを"
-	cont "いいたかっただけさ。"
+	text "この長い道のりこえ"
+	line "たとききっとなにか"
+	cont "がわかるはず"
+	para "ごめんなんと"
+	line "なくかっこいいこと"
+	cont "い<TM>みただけ"
 	done
 
 CooltrainermBrianSeenText:
-	text "おや？"
-	line "きみ強いだろう？"
+	text "むむきさまで"
+	line "きるな！"
 	done
 
 CooltrainermBrianBeatenText:
-	text "やっぱりな！"
+	text "思<KOUGEKI>とおりだ！"
 	done
 
 CooltrainermBrianAfterBattleText:
-	text "いいトレーナーは"
-	line "いいトレーナーが"
-	cont "わかるものさ。"
+	text "強い<TRAINER>に"
+	line "は強い<TRAINER>が"
+	cont "わかるのだよ！"
 	done
 
 CooltrainerfReenaSeenText:
 	text "このあたりの"
-	line "野生ポケモンを"
-	cont "あまく見るなよ。"
+	line "<POKEMON>野生とはい"
+	cont "えあなどれないわ！"
 	done
 
 CooltrainerfReenaBeatenText:
-	text "おっと！"
-	line "つよすぎるわ！"
+	text "ああ強い！"
 	done
 
 CooltrainerfReenaAfterBattleText:
-	text "まだ子供だけど"
-	line "ゆだんできない"
-	cont "相手ね。"
+	text "あなたも子供と"
+	line "はいえあなどれな"
+	cont "か<KOUGEKI>ようね！"
 	done
 
 CooltrainerfMeganSeenText:
-	text "ここへくる人は"
-	line "すくないんだ。"
+	text "あらめずらしいひと"
+	line "が通るなんてむしゃ"
+	cont "修行のとちゅう？"
 	para "一人でしゅぎょう"
 	line "してるのかい？"
 	done
 
 CooltrainerfMeganBeatenText:
-	text "おやまあ！"
-	line "本当に強いな！"
+	text "えー強いんだ"
 	done
 
 CooltrainerfMeganAfterBattleText:
-	text "ポケモンの進化まえ"
-	line "と"
-	cont "進化ごのちがいを"
-	cont "しらべてるんだ。"
-	para "進化すればたしかに"
-	line "つよくなる。"
+	text "しんかさせたり"
+	line "させなか<KOUGEKI>りで"
+	cont "<POKEMON>のとくちょ"
+	cont "うをみきわめようと"
+	cont "してるの"
+	para "しんかさせると"
+	line "強くなるけどわざを"
+	cont "覚えるのはおそくな"
+	cont "るわね"
 	para "だけどわざを覚える"
 	line "のがおそくなる"
 	cont "こともあるんだよ。"
 	done
 
 PsychicGilbertSeenText:
-	text "なにもいうな！"
-	para "きみの考えを"
-	line "あててみせよう。"
-	para "うーん……"
-	para "わかったぞ！"
-	line "ポケモンリーグに"
+	text "きみのかんがえあて"
+	line "てみせよう"
+	para "<……>んんん"
+	para "わか<KOUGEKI>！<POKEMON>"
+	line "りーグちょうせん"
+	cont "だろ！"
+	para "わか<KOUGEKI>ぞ！"
+	line "<POKEMON>リーグに"
 	cont "ちょうせんするんだ"
 	cont "ろ！"
 	done
 
 PsychicGilbertBeatenText:
-	text "すごいな！"
+	text "<……>強い！"
 	done
 
 PsychicGilbertAfterBattleText:
-	text "きみのじつりょくな"
-	line "ら"
-	cont "リーグでもきっと"
-	cont "かつやくできるぜ。"
+	text "きみの強さなら"
+	line "<POKEMON>りーグでも"
+	cont "やれそうだそんなよ"
+	cont "かんがするんだ"
 	para "オレのかんが"
-	line "そういっているよ。"
+	line "そういっ<WATASHI>よ。"
 	done
 
 BirdKeeperJose2SeenText:
-	text "ピヨ！ピヨ！"
-	line "ピヨピヨピヨ！"
+	text "ピーッピューッ"
+	line "ピヒイィ！"
 	done
 
 BirdKeeperJose2BeatenText:
-	text "ピヨ！"
+	text "ピィーッ！"
 	done
 
 BirdKeeperJose2AfterBattleText:
-	text "オレたちとりつかい"
-	line "は"
-	cont "なきまねでポケモン"
-	cont "に"
-	cont "しじをだすんだ。"
+	text "おれたちとりつか"
+	line "いはくちぶえで"
+	cont "<POKEMON>のなきごえ"
+	cont "をまねしてめいれい"
+	cont "するんだ"
 	done
 
 TohjoFallsSignText:
-	text "トージョウのたき"
+	text "<KOKO_WA>トージョウの"
+	line "たきカントーと"
+	cont "ジョウトのさかいめ"
 	para "カントーとジョウト"
 	line "を"
 	cont "つなぐ場所"

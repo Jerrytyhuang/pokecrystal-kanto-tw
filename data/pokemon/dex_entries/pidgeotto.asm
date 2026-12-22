@@ -7,4 +7,4 @@
 
 	page "心で地面にいるえも"
 	next "のの動きを探し続け"
-	next "ている。@"
+	next "<WATASHI>。@"

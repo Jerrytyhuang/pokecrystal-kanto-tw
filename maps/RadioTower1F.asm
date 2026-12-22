@@ -211,215 +211,246 @@ RadioTower1FLuckyNumberManReturnToPlayerMovement:
 	step_end
 
 RadioTower1FReceptionistWelcomeText:
-	text "いらっしゃいませ！"
+	text "ようこそ！"
 	done
 
 RadioTower1FReceptionistNoToursText:
-	text "もうしわけありませ"
-	line "ん"
-	cont "今日は見学できませ"
-	cont "ん"
+	text "<……>ようこそ申し"
+	line "訳ありませんが"
+	cont "いまはけんがくで"
+	cont "きないんです"
 	done
 
 RadioTower1FLuckyNumberManAskToPlayText:
-	text "こんにちは"
-	line "ラッキー"
-	cont "ナンバーショーです！"
-	para "ポケモンのアイディ"
-	line "ー番号を"
-	cont "確認しますか？"
+	text "はいこちらひきか"
+	line "えじょです"
+	para "あなたの<POKEMON>の"
+	line "アイディナンバーで"
+	cont "うんがよければしょ"
+	cont "うひんゲット！"
 	para "見事あたれば"
 	line "賞品をプレゼント！"
 	done
 
 RadioTower1FLuckyNumberManThisWeeksIdIsText:
-	text "今週の番号は"
-	line "@"
+	text "こんしゅうの番号は@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 RadioTower1FLuckyNumberManCheckIfMatchText:
-	text "あたっているか"
-	line "調べてみましょう！"
+	text "それではさっそく"
+	line "チェックしてみ"
+	cont "ましょう"
 	done
 
 RadioTower1FLuckyNumberManDotDotDotText:
-	text "<……>"
-	line "<……>"
+	text "<……><……><……><……>…"
+	line "<……><……><……><……>…"
+	cont "<……>"
 	done
 
 RadioTower1FLuckyNumberManComeAgainText:
-	text "また来週"
-	line "ちょうせんしてくだ"
-	cont "さいね！"
+	text "次のはっぴょうを"
+	line "おたのしみにおまち"
+	cont "ください"
 	done
 
 RadioTower1FLuckyNumberManPerfectMatchText:
-	text "わあ！5ケタ"
-	line "すべていっちです！"
-	para "特賞が出ました！"
+	text "ななんと5ケタ"
+	line "あ<TM>ます！1と"
+	cont "う！1とうです！"
+	para "1とうしょうひんは"
+	line "マスターボール"
+	cont "です！"
 	para "マスターボールどう"
 	line "ぞ"
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "おっ 下3ケタいっち！"
-	para "2等のがくしゅう"
-	line "そうちをどうぞ！"
+	text "なんとしも3ケタ"
+	line "あ<TM>ます！2と"
+	cont "うです！"
+	para "2とうしょうひんは"
+	line "がくしゅうそうち"
+	cont "です！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "あっ 下2ケタいっち！"
-	para "3等のポイントアッ"
-	line "プ"
-	cont "をどうぞ！"
+	text "しも2ケタあ<TM>"
+	line "ました！3とうが"
+	cont "あたりました！"
+	para "3とうしょうひんは"
+	line "ポイントアップ"
+	cont "です！"
 	done
 
 RadioTower1FLuckyNumberManNoneOfYourIDNumbersMatchText:
-	text "残念ですがいっちし"
-	line "た"
-	cont "アイディーはありま"
-	cont "せんでした"
+	text "残念ながらすべては"
+	line "ずれでした"
 	done
 
 RadioTower1FLuckyNumberManNoRoomForYourPrizeText:
-	text "バッグがいっぱいで"
-	line "受け取れませんよ。"
-	para "空きを作ってから"
-	line "また来てくださいね。"
+	text "にもつがいっぱいの"
+	line "ようですねにもつを"
+	cont "へらしてはやめに"
+	cont "おこしください"
+	para "空きを作<TM>からま"
+	line "た来てくださいね。"
 	done
 
 RadioTower1FRadioCardWomanOfferQuizText:
-	text "ただいま特別クイズ"
-	line "をかいさい中です！"
-	para "5問続けて正解で"
-	line "ラジオカードしんて"
-	cont "い！"
+	text "ただいまキャン"
+	line "ぺーンちゅう！"
+	para "クイズに5もんつづ"
+	line "けてせいかいすると"
+	cont "ラジオカードを"
+	cont "プレゼント！"
 	para "ポケギアにさせば"
 	line "いつでもどこでも"
-	cont "ラジオがきけますよ！"
-	para "ちょうせんしますか？"
+	cont "ラジオがきけます"
+	cont "クイズにちょうせん"
+	cont "しますか？"
+	para "ちょうせんし"
+	line "ますか？"
 	done
 
 RadioTower1FRadioCardWomanQuestion1Text:
-	text "第1問:"
-	para "朝にしか出てこない"
-	line "ポケモンはいる？"
+	text "ではだい1もん！"
+	para "朝しかでない"
+	line "<POKEMON>っ<WATASHI>？"
 	done
 
 RadioTower1FRadioCardWomanQuestion2Text:
-	text "正解！第2問:"
-	para "これは本当？"
+	text "せいかいですじゃあ"
+	line "だい2もん！"
+	para "きのみ<TM>おみせで"
+	line "かえない？"
 	para "「ショップではきの"
 	line "み"
 	cont "は買えない。」"
 	done
 
 RadioTower1FRadioCardWomanQuestion3Text:
-	text "大正解！第3問:"
-	para "ひでんマシン01は"
-	line "フラッシュである？"
+	text "せいかいですつづい"
+	line "てだい3もん！"
+	para "ひでんマシン01の"
+	line "わざはいあいぬき？"
 	done
 
 RadioTower1FRadioCardWomanQuestion4Text:
-	text "いい調子！第4問:"
-	line "どうぞ！"
-	para "キキョウジムの"
-	line "とり使いリーダーの"
+	text "またまたせいかいで"
+	line "はだい4もん！"
+	para "キキョウシティの"
+	line "<POKEMON>ジムと"
+	cont "り<POKEMON>をあや"
+	cont "つるりーダーの"
 	cont "名前はハヤト？"
 	done
 
 RadioTower1FRadioCardWomanQuestion5Text:
-	text "すごい！また正解！"
-	line "最後の問題です:"
-	para "コガネゲームコーナ"
-	line "ー"
-	cont "のスロットのえがら"
-	cont "に"
-	cont "ヒトカゲはある？"
+	text "すごーい！いよいよ"
+	line "最後の問題よ"
+	para "コガネシティの"
+	line "ゲームコー"
+	cont "ナースロットに"
+	cont "ヒトカゲのえはつか"
+	cont "われ<WATASHI>？"
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
-	text "ピンポーン！"
-	line "全問正解！"
+	text "ぜんもんせいか"
+	line "いおめでとうござい"
+	cont "ます！しょうひんの"
+	cont "ラジオカードです！"
 	para "賞品のラジオカード"
 	line "を"
 	cont "どうぞ！"
 	done
 
 RadioTower1FPokegearIsARadioText:
-	text "<PLAYER>のポケギア"
-	line "がラジオとして"
-	cont "使えるようになった！"
+	text "<PLAYER>の"
+	line "<POKEMON>ギアで"
+	cont "ラジオがきけるよう"
+	cont "にな<KOUGEKI>！"
 	done
 
 RadioTower1FRadioCardWomanTuneInText:
-	text "これからもラジオを"
-	line "よろしくおねがいし"
-	cont "ます"
+	text "私たちのばんぐみ"
+	line "いつでも聞いてたの"
+	cont "しんでね！"
 	done
 
 RadioTower1FRadioCardWomanWrongAnswerText:
-	text "あーっ 残念はずれ！"
-	cont "またちょうせんして"
-	cont "ね！"
+	text "あらあら町がっちゃ"
+	line "いましたね残念ま"
+	cont "たのちょうせんを"
+	cont "どうぞ！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
-	text "そうですか。気が"
-	line "向いたらまたどうぞ。"
+	text "そうですかきが"
+	line "むいたらいらしてく"
+	cont "ださいね"
 	done
 
 RadioTower1FLassText:
-	text "マイクっていいディ"
-	line "ージェイね"
-	cont "あまい声でうっとり"
-	cont "しちゃうわ！"
+	text "ディージェイと"
+	line "い<KOUGEKI>らセージよ"
+	cont "ね！あのあまいこえ"
+	cont "とい<KOUGEKI>ら<……>"
 	done
 
 RadioTower1FYoungsterText:
-	text "ポケモン講座の"
-	line "クルミちゃん大好き！"
-	para "まだ声しかきいたこ"
-	line "と"
-	cont "ないんだけどね。"
+	text "ぼくは<POKEMON>こう"
+	line "ざのクルミちゃんが"
+	cont "すきだな！"
+	para "<……>声しか知らな"
+	line "いけど"
 	done
 
 GruntM3SeenText:
-	text "ラジオとうを"
-	line "乗っ取ったぜ！"
-	para "ロケット団の本当の"
-	line "おそろしさを教えて"
+	text "ついにラジオと"
+	line "うをのっと<KOUGEKI>！"
+	cont "<ROCKET>のおそ"
+	cont "ろしさをぜんこくに"
+	cont "しらせてやるのだ！"
+	para "まずはおまえに"
+	line "おれたちのおそろし"
+	cont "さをおもいしらせて"
 	cont "やる！"
 	para "おれたちの強さを"
 	line "思い知らせてやる！"
 	done
 
 GruntM3BeatenText:
-	text "強いな！おまえには"
-	line "注意しないとな……"
+	text "ここいつは強い<……>"
+	line "よ宇宙いだな"
 	done
 
 GruntM3AfterBattleText:
-	text "計画がじゃまされる。"
-	cont "ほかのやつらに"
-	cont "知らせないと……"
+	text "おまえつよすぎる"
 	done
 
 RadioTower1FDirectoryText:
-	text "1階 うけつけ"
-	line "2階 はんばいぶ"
+	text "1かい<……>うけつけ"
+	line "2かい<……>えいぎょ"
+	cont "うぶ3かい<……>そう"
+	cont "むぶ4かい<……>せい"
+	cont "さくしつ5かい<……>"
+	cont "きょくちょうしつ"
 	para "3階 じんじぶ"
 	line "4階 せいさくぶ"
 	para "5階 きょくちょう室"
 	done
 
 RadioTower1FLuckyChannelSignText:
-	text "ラッキーチャンネル！"
-	para "アイディー番号で賞"
-	line "品を"
-	cont "当てよう！"
+	text "ラッキーチャンネル"
+	line "！あなたの<POKEMON>"
+	cont "なんばん？"
+	para "<POKEMON>交換して"
+	line "いろんな番号あつめ"
+	cont "よう！"
 	para "どんどん交換して"
 	line "いろんなアイディー"
 	cont "番号を"

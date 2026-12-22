@@ -1,63 +1,61 @@
 WiltonAnswerPhoneText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、<PLAY_G>か。"
+	para "ああ<PLAY_G>か。"
 	done
 
 WiltonAnswerPhoneDayText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、<PLAY_G>だな？"
+	para "ああ<PLAY_G>"
+	line "だな？"
 	done
 
 WiltonAnswerPhoneNiteText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、これは"
-	line "<PLAY_G>ではない"
-	cont "か。"
+	para "ああこれは"
+	line "<PLAY_G>では"
+	cont "ないか。"
 	done
 
 WiltonGreetText:
-	text "ああ、@"
+	text "ああ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
 	para "いまよろしいかな？"
 	done
 
 WiltonGreetDayText:
-	text "ああ、@"
+	text "ああ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "いまはなせるかな？"
+	para "今はなせるかな？"
 	done
 
 WiltonGreetNiteText:
-	text "ああ、@"
+	text "ああ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "おそくにすまない"
-	line "な。"
+	para "おそくにすまな"
+	line "いな。"
 	done
 
 WiltonGenericText:
-	text "きみのポケモンはす"
-	line "こしそだったかな？"
+	text "きみの<POKEMON>はす"
+	line "こしそだ<KOUGEKI>かな？"
 
 	para "わしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "はかなりおおきく。"
+	line "はかなり大きく。"
 	done

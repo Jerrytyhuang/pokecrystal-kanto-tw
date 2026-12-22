@@ -20,15 +20,15 @@ FuchsiaMartG1CooltrainerFScript:
 
 FuchsiaMartG1MiddleAgedManScriptText:
 	text "サファリゾーンの"
-	line "ハタはもってるか？"
+	line "ハタは持<TM>るか？"
 	para "カードや"
 	line "カレンダーは？"
 	done
 
 FuchsiaMartG1CooltrainerFScriptText:
-	text "スピーダーはためし"
-	line "たか？せんとうです"
-	cont "ばやさがあがるぞ！"
+	text "スピーダーはため"
+	line "したか？せんとうで"
+	cont "素早さがあがるぞ！"
 	done
 FuchsiaMartEra1_MapEvents:
 	db 0, 0 ; filler

@@ -17,31 +17,32 @@ LugiaSpeechHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakLugiaSpeechHouseGrampsText:
-	text "わしがわかかったこ"
-	line "ろの"
-	cont "できごとじゃ。"
+	text "わしが小さいころの"
+	line "はなし"
 
-	para "そらがまっくらにな"
-	line "り"
-	cont "大きなとりポケモン"
-	cont "が"
-	cont "太陽をかくしたのじ"
-	cont "ゃ。"
+	para "空がとつぜんまっく"
+	line "らにな<KOUGEKI>と思<KOUGEKI>"
+	cont "らおっきな<POKEMON>"
+	cont "がとんでい<KOUGEKI>"
 
-	para "あれはいったい"
-	line "なんだったのかのう？"
+	para "あのりゅうの"
+	line "ようなとりのような"
+	cont "<POKEMON>はなん"
+	cont "じゃ<KOUGEKI>のかのう？"
 
-	para "とりのようでもあり"
-	line "りゅうのようだった。"
+	para "とりのようでも"
+	line "ありりゅうのよう"
+	cont "だ<KOUGEKI>。"
 	done
 
 EcruteakLugiaSpeechHouseYoungsterText:
-	text "そんなおおきなポケ"
-	line "モン"
-	cont "本当にいるのかな？"
+	text "そんなでっかい"
+	line "<POKEMON>本当にいる"
+	cont "のかな？いたらすっ"
+	cont "げーつよそうだけど"
 
-	para "もしいるとしたら"
-	line "すごく強いだろうな。"
+	para "もしいるとしたらす"
+	line "ごく強いだろうな。"
 	done
 
 EcruteakLugiaSpeechHouse_MapEvents:

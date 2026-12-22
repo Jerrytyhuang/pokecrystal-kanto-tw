@@ -98,104 +98,102 @@ EcruteakPokecenter1FPlayerMovement1:
 	step_end
 
 EcruteakPokecenter1F_BillText1:
-	text "やあ、ぼくマサキ。"
+	text "やあぼくマサキ。"
 	line "きみはだれ？"
 
-	para "うん、<PLAYER>か。"
-	line "ちょうどよかった！"
+	para "うん<PLAYER>か。"
+	line "ちょうどよか<KOUGEKI>！"
 	done
 
 EcruteakPokecenter1F_BillText2:
 	text "タイムカプセルの"
-	line "調整がおわったよ。"
+	line "ちょうせいが"
+	cont "終わ<KOUGEKI>よ。"
 
-	para "ポケモン交換は"
-	line "しってるよね？"
+	para "<POKEMON>交換走<TM>"
+	line "るよね？"
 
-	para "タイムカプセルなら"
-	line "かこの世界と"
+	para "タイムカプセル"
+	line "ならかこのせかいと"
 	cont "交換できるんだ。"
 
-	para "でもかこになかった"
-	line "ものは送れないんだ。"
-	cont "きをつけてね。"
+	para "でもかこになか<KOUGEKI>"
+	line "ものはおくれないん"
+	cont "だ。きをつけてね。"
 
-	para "むりに送ってしまう"
-	line "と"
-	cont "かこのパソコンが"
-	cont "こわれてしまうから"
-	cont "ね。"
+	para "むりにおく<TM>しま"
+	line "うとかこの<PC>"
+	cont "がこわれてしまうか"
+	cont "らね。"
 
 	para "だからかこにないも"
-	line "のは"
-	cont "はずしておいてね。"
+	line "のははずしておい"
+	cont "てね。"
 
 	para "つまり新しく見つけ"
-	line "た"
-	cont "ポケモンやわざは"
+	line "た<POKEMON>やわざは"
 	cont "タイムカプセルには"
 	cont "いれられないんだ。"
 
 	para "心配しないで。"
-	line "調整はおわったよ。"
+	line "ちょうせいは"
+	cont "終わ<KOUGEKI>よ。"
 
 	para "明日からかくちの"
-	line "ポケモンセンターで"
-	cont "つ変えるようになる"
-	cont "よ。"
+	line "<POKEMON>センターで"
+	cont "つかえるように"
+	cont "なるよ。"
 
-	para "コガネのかぞくのも"
-	line "とへ"
-	cont "いそいでかえらなき"
-	cont "ゃ。"
+	para "コガネの家族の"
+	line "もとへいそいでか"
+	cont "えらなきゃ。"
 
 	para "じゃあまたね！"
 	done
 
 EcruteakPokecenter1FPokefanMText:
 	text "まいこはんのまいは"
-	line "とってもステキよ。"
+	line "と<TM>もステキよ。"
 
-	para "ポケモンにしじをだ"
-	line "す"
-	cont "すがたとそっくり！"
+	para "<POKEMON>にしじを"
+	line "だすすがたとそっ"
+	cont "くり！"
 	done
 
 EcruteakPokecenter1FPokefanMTextMobile:
-	text "もっといろんな人と"
-	line "たたかいたいだろ？"
+	text "もっといろんなひと"
+	line "とた高いたいだろ？"
 
-	para "トレーナーがあつま"
-	line "る"
-	cont "場所があるらしいぞ。"
+	para "<TRAINER>が"
+	line "あつまる場所が"
+	cont "あるらしいぞ。"
 
-	para "どこかって？"
+	para "どこか<TM>？"
 
-	para "アサギからもうすこ"
-	line "し"
-	cont "さきへいったところ"
-	cont "だ。"
+	para "アサギからもうす"
+	line "こしさきへい<KOUGEKI>と"
+	cont "ころだ。"
 	done
 
 EcruteakPokecenter1FCooltrainerFText:
-	text "リーダーのマツバっ"
-	line "て"
-	cont "すっごくクールよね！"
+	text "リーダーの"
+	line "マツバ<TM>すっごく"
+	cont "クールよね！"
 
-	para "つれてるポケモンも"
-	line "とってもすごいわ。"
+	para "つれてる<POKEMON>も"
+	line "と<TM>もすごいわ。"
 	done
 
 EcruteakPokecenter1FGymGuideText:
-	text "いかりのみずうみ…"
-	line "…"
+	text "いかりのみずう"
+	line "み<……>"
 
 	para "とつぜんあらわれた"
-	line "ギャラドスのむれ…"
-	cont "…"
+	line "ギャラドスの"
+	cont "むれ<……>"
 
 	para "これはいんぼうだ！"
-	line "まちがいないぞ！"
+	line "町がいないぞ！"
 	done
 
 EcruteakPokecenter1F_MapEvents:

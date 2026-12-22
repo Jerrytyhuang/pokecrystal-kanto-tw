@@ -150,123 +150,120 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 	step_end
 
 EcruteakTinTowerEntranceSageText:
-	text "エンジュバッジを"
-	line "持たない者は"
-	cont "スズのとうに入れぬ。"
+	text "エンジュバッジをも"
+	line "たないものはスズの"
+	cont "とうにいれぬ。"
 
-	para "すまないが"
-	line "引き取ってくれ。"
+	para "すまないがひき"
+	line "と<TM>くれ。"
 	done
 
 EcruteakTinTowerEntranceSageText_GotFogBadge:
-	text "エンジュバッジを"
-	line "持たない者は"
-	cont "スズのとうに入れぬ。"
+	text "エンジュバッジをも"
+	line "たないものはスズの"
+	cont "とうにいれぬ。"
 
 	para "あっ！"
 
 	para "それはエンジュの"
-	line "バッジ！お通りを。"
+	line "バッジ！おと"
+	cont "おりを。"
 	done
 
 EcruteakTinTowerEntranceSageText_NoClearBell:
-	text "重大な異変が"
-	line "起きたのだ。"
+	text "じゅうだいないへ"
+	line "んが起きたのだ。"
 
-	para "申し訳ないが今は"
-	line "通すことができない。"
-	cont "もどってくれ。"
+	para "申し訳ないがいまは"
+	line "とおすことができな"
+	cont "い。もど<TM>くれ。"
 
-	para "……心をしずめるも"
-	line "の…"
-	cont "…"
+	para "<……>心をしずめるも"
+	line "の<……>"
 
-	para "三けんじゃ様の言葉"
-	line "は"
-	cont "いつもおくぶかい…"
-	cont "…"
+	para "さんけんじゃさまの"
+	line "言葉はいつもおくぶ"
+	cont "かい<……>"
 	done
 
 EcruteakTinTowerEntranceSageText_HearsClearBell:
-	text "重大な異変が"
-	line "起きたのだ。"
+	text "じゅうだいないへ"
+	line "んが起きたのだ。"
 
-	para "申し訳ないが今は"
-	line "通すことができない。"
-	cont "もどってくれ。"
+	para "申し訳ないがいまは"
+	line "とおすことができな"
+	cont "い。もど<TM>くれ。"
 
-	para "…………"
+	para "<……><……>"
 
 	para "あっ！"
 
 	para "このとうめいなすず"
-	line "の"
-	cont "音色は……！"
+	line "のおといろは<……>！"
 
 	para "なんと美しい！"
 
-	para "これほどすんだ"
-	line "音色は初めてだ！"
+	para "これほどすんだおと"
+	line "いろははじめてだ！"
 
-	para "このすずは持つ者の"
-	line "心を映し出す。"
+	para "このすずはもつもの"
+	line "の心をうつしだす。"
 
-	para "きみなら……"
+	para "きみなら<……>"
 
 	para "スズのとうに入る"
-	line "資格があるかもしれ"
-	cont "ぬ"
+	line "しかくがあるかも"
+	cont "しれぬ"
 
-	para "お通りください。"
+	para "おとおりください。"
 	done
 
 EcruteakTinTowerEntranceSageText_PleaseDoGoOn:
-	text "どうぞお通りを。"
+	text "どうぞおとおりを。"
 	done
 
 EcruteakTinTowerEntranceSageText_HeardClearBell:
-	text "このすずは持つ者の"
-	line "心を映し出す。"
+	text "このすずはもつもの"
+	line "の心をうつしだす。"
 
-	para "きみなら……"
+	para "きみなら<……>"
 
 	para "スズのとうに入る"
-	line "資格があるかもしれ"
-	cont "ぬ"
+	line "しかくがあるかも"
+	cont "しれぬ"
 
-	para "お通りください。"
+	para "おとおりください。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "この先のスズのとう"
-	line "は"
-	cont "神聖で美しい"
-	cont "九重のとうだ。"
+	text "このさきのスズの"
+	line "とうはしんせいで"
+	cont "美しいくじゅうのと"
+	cont "うだ。"
 
-	para "見上げるだけで"
-	line "心が安らぐと"
-	cont "言われている。"
+	para "みあげるだけで心が"
+	line "やすらぐといわれて"
+	cont "いる。"
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotClearBell:
-	text "スズのとうがゆれた！"
+	text "スズのとうが"
+	line "ゆれた！"
 
-	para "あのポケモンが"
-	line "もどってきたのだ！"
+	para "あの<POKEMON>がも"
+	line "ど<TM>きたのだ！"
 	done
 
 EcruteakTinTowerEntranceGrampsText:
-	text "二つのとう……"
-	line "二ひきのポケモン…"
-	cont "…"
+	text "ふたつのとう<……>に"
+	line "ひきの<POKEMON><……>"
 
-	para "だが一つのとうが焼"
-	line "け"
-	cont "二ひきは共に飛び去"
-	cont "り"
-	cont "二度と"
+	para "だがひとつのとうが"
+	line "やけにひきはともに"
+	cont "とびさりにどと"
 
-	para "もどらなかったのだ。"
+	para "もどらなか<KOUGEKI>"
+	line "のだ。"
 	done
 
 EcruteakTinTowerEntrance_MapEvents:

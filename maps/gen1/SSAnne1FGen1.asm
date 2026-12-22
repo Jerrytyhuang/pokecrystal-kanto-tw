@@ -14,24 +14,22 @@ SSAnne1FG1SailorScript:
 
 SSAnne1FG1WaiterScriptText:
 	text "こんにちは！"
-	para "わたくしは"
-	line "このふねのウェイ"
-	cont "ターです！"
-	para "ごようめいは"
-	line "なんでもおもうしつ"
-	cont "けください！"
-	para "おおっ！"
-	line "くちかずの少ないタ"
-	cont "フガイですな！"
+	para "わたくしはこのふね"
+	line "のウェイターです！"
+	para "ごようめいはなんで"
+	line "も思うしつけくだ"
+	cont "さい！"
+	para "おおっ！くちかずの"
+	line "すくないタフガイ"
+	cont "ですな！"
 	done
 
 SSAnne1FG1SailorScriptText:
-	text "お客さまはたいく"
-	line "つ！"
-	para "ひまな"
-	line "おきゃくさまに勝負"
-	cont "をいどまれるかもで"
-	cont "す"
+	text "おきゃくさまは"
+	line "たいくつ！"
+	para "ひまなおきゃくさま"
+	line "に勝負をいどまれる"
+	cont "かもです"
 	done
 SSAnne1FGen1_MapEvents:
 	db 0, 0 ; filler

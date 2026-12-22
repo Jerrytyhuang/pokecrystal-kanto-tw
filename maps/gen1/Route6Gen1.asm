@@ -43,106 +43,104 @@ Route6G1UndergroundSign:
 	jumptext Route6G1UndergroundSignText
 
 TrainerRoute6G1CamperASeenText:
-	text "あいの ために"
-	line "やってる んだ！"
-	cont "ほっといて くれ！"
+	text "あいのために"
+	line "や<TM>るんだ！"
+	cont "ほっといてくれ！"
 	done
 
 TrainerRoute6G1CamperABeatenText:
-	text "そんな"
-	line "ばかな…"
+	text "そんなばかな…"
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "こいびとに"
-	line "きらわれる…。"
+	text "こいびとにきらわれ"
+	line "る…。"
 	done
 
 TrainerRoute6G1PicnickerASeenText:
-	text "愛の特訓中だ！"
-	line "じゃま するなよ！"
+	text "あいの特訓ちゅ"
+	line "うだ！じゃまする"
+	cont "なよ！"
 	done
 
 TrainerRoute6G1PicnickerABeatenText:
-	text "こんなこと今日か"
-	line "しょに ないぞ…"
+	text "こんなこときょうか"
+	line "しょにないぞ…"
 	done
 
 TrainerRoute6G1PicnickerAAfterText:
-	text "わかった"
-	line "ポケモンはけいさん"
-	cont "だけ じゃだめ"
-	cont "なんだな。"
+	text "わか<KOUGEKI><POKEMON>は"
+	line "けいさんだけじゃだ"
+	cont "めなんだな。"
 	done
 
 TrainerRoute6G1BugCatcherASeenText:
-	text "ここは虫が少ない"
-	line "な。"
+	text "<KOKO_WA>むしがすくな"
+	line "いな。"
 	done
 
 TrainerRoute6G1BugCatcherABeatenText:
-	text "うそだ！"
-	line "じょうだん だろ！"
+	text "うそだ！じょうだん"
+	line "だろ！"
 	done
 
 TrainerRoute6G1BugCatcherAAfterText:
-	text "むしが"
-	line "すきだからトキワの"
-	cont "森へ帰ろう。"
+	text "むしがすきだから"
+	line "トキワのもりへか"
+	cont "えろう。"
 	done
 
 TrainerRoute6G1CamperBSeenText:
-	text "え？はなしかけた"
-	line "の？"
+	text "え？はなしか"
+	line "けたの？"
 	done
 
 TrainerRoute6G1CamperBBeatenText:
-	text "オレから"
-	line "しかけて ないぜ！"
+	text "オレからしかけてな"
+	line "いぜ！"
 	done
 
 TrainerRoute6G1CamperBAfterText:
-	text "安全のため"
-	line "もっとポケモンを"
-	cont "持っておこう"
+	text "安全のためもっと"
+	line "<POKEMON>を持<TM>"
+	cont "おこう"
 	done
 
 TrainerRoute6G1PicnickerBSeenText:
-	text "オレか？よし"
-	line "遊んで やるよ！"
+	text "オレか？よし遊んで"
+	line "やるよ！"
 	done
 
 TrainerRoute6G1PicnickerBBeatenText:
-	text "やっぱりうまく"
-	line "いかないや！"
+	text "やっぱりうまくいか"
+	line "ないや！"
 	done
 
 TrainerRoute6G1PicnickerBAfterText:
-	text "おれも強くなりた"
-	line "い！ヒケツは"
+	text "おれも強くなり"
+	line "たい！ヒケツは"
 	cont "なんだ？"
 	done
 
 TrainerRoute6G1BugCatcherBSeenText:
-	text "みかけない"
-	line "かおだな！強いの"
-	cont "か？"
+	text "みかけないかおだ"
+	line "な！強いのか？"
 	done
 
 TrainerRoute6G1BugCatcherBBeatenText:
-	text "おまえ"
-	line "ほんとに 強いな！"
+	text "おまえほんとに"
+	line "強いな！"
 	done
 
 TrainerRoute6G1BugCatcherBAfterText:
-	text "おれのポケモンが弱"
-	line "い？それともおれが"
-	cont "ヘタか？"
+	text "おれの<POKEMON>が"
+	line "弱い？それとも"
+	cont "おれがヘタか？"
 	done
 
 Route6G1UndergroundSignText:
-	text "ちかつうろ"
-	line "ハナダ - クチバ"
+	text "地下通路ハナダ-"
+	line "クチバ"
 	done
 Route6Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -1,45 +1,42 @@
 LizAskNumber1Text:
-	text "おや？ かんこうの"
-	line "たび なの？"
-	cont "すてき ですね！"
+	text "おや？かんこうの"
+	line "たびなの？すてき"
+	cont "ですね！"
 
-	para "友達に なりましょ"
-	line "電話番号を"
-	cont "教えて くれる？"
+	para "友達になりましょ"
+	line "電話番号を教えてく"
+	cont "れる？"
 
-	para "たびの"
-	line "おはなしをきかせて"
-	cont "ほしいの！"
+	para "たびのおはなしを"
+	line "きかせてほしいの！"
 	done
 
 LizAskNumber2Text:
-	text "友達に なりましょ"
-	line "電話番号を"
-	cont "教えて くれる？"
+	text "友達になりましょ"
+	line "電話番号を教えてく"
+	cont "れる？"
 
-	para "たびの"
-	line "おはなしをきかせて"
-	cont "ほしいの！"
+	para "たびのおはなしを"
+	line "きかせてほしいの！"
 	done
 
 LizNumberAcceptedText:
-	text "おもしろい"
-	line "はなしをきいたら"
-	cont "電話するからね。"
+	text "面白いはなしを"
+	line "きいたら電話するか"
+	cont "らね。"
 	done
 
 LizNumberDeclinedText:
-	text "あら… 友達になって"
+	text "あら…友達にな<TM>"
 	line "くれないの？"
 	done
 
 LizPhoneFullText:
-	text "まって！"
-	line "電話ちょうが"
-	cont "いっぱい だよ！"
+	text "ま<TM>！電話帳が"
+	line "いっぱいだよ！"
 	done
 
 LizRematchText:
-	text "おそい わよ！さあ"
-	line "はじめましょ！"
+	text "おそいわよ！さあは"
+	line "じめましょ！"
 	done

@@ -59,23 +59,22 @@ FuchsiaPokecenter1FJanineImpersonatorSpinMovement:
 	step_end
 
 FuchsiaPokecenter1FCooltrainerMText:
-	text "おっ、そのずかん"
+	text "おっそのずかん"
 	line "新しいタイプだな。"
 
-	para "オーキド博士に"
-	line "もらったのかい？"
+	para "オーキド博士にも"
+	line "ら<KOUGEKI>のかい？"
 	done
 
 FuchsiaPokecenter1FCooltrainerFText:
-	text "ジムにいったら"
-	line "同じ顔の女の子が"
+	text "ジムにい<KOUGEKI>らお"
+	line "なじかおの女の子が"
 	cont "いっぱいいたわ。"
 	done
 
 FuchsiaPokecenter1FJanineImpersonatorText1:
-	text "あたしアンズ！"
-	line "変身！"
-	cont "ぐるぐる……"
+	text "あたしアンズ！へん"
+	line "しん！ぐるぐる<……>"
 	cont "ドロン！"
 	done
 

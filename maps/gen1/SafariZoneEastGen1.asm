@@ -31,16 +31,14 @@ SafariEastG1RestHouseSignText:
 	done
 
 SafariEastG1TrainerTipsText:
-	text "トレーナーの"
-	line "ヒント"
-	para "園内の"
-	line "道具はひろった"
-	cont "もんがちだ！"
+	text "<TRAINER>のヒント"
+	para "えんないの道具はひ"
+	line "ろ<KOUGEKI>もんがちだ！"
 	done
 
 SafariEastG1SignText:
-	text "ちゅうおう エリア"
-	line "きた:だい2エリア"
+	text "ちゅうおうエリア"
+	line "きた：だい2エリア"
 	done
 SafariZoneEastGen1_MapEvents:
 	db 0, 0 ; filler

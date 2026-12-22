@@ -237,34 +237,36 @@ Route25MistyLeavesMovement:
 
 Route25MistyDateText:
 	text "カスミ:あっ！"
-	line "なんで"
-	cont "じゃましにくるのよ！"
+	line "なんでじゃましに"
+	cont "くるのよ！"
 
-	para "こういう人のこと"
-	line "何ていうか知ってる？"
+	para "こういうひとの"
+	line "ことなんていうか"
+	cont "知<TM>る？"
 
-	para "じゃまもの！そう"
-	line "あんたよ！"
+	para "じゃまもの！"
+	line "そうあんたよ！"
 
 	para "…"
 
-	para "…えっ？そのバッジ"
-	line "…"
-	cont "ジョウトのバッジ？"
+	para "…えっ？その"
+	line "バッジ…ジョウトの"
+	cont "バッジ？"
 
-	para "8つも集めたなら"
-	line "かなり強そうね。"
+	para "8つもあつめたなら"
+	line "かなりつよそうね。"
 
-	para "よし ハナダジムに"
-	line "来なさい。"
-	cont "待ってるわ"
+	para "よしハナダジムにき"
+	line "なさい。ま<TM>るわ"
 	done
 
 SchoolboyDudleySeenText:
-	text "6人のトレーナーに"
-	line "勝ったらごうか賞品！"
+	text "6にんの<TRAINER>"
+	line "にか<KOUGEKI>らごうか"
+	cont "しょうひん！"
 
-	para "ちょうせんするかい？"
+	para "ちょうせんする"
+	line "かい？"
 	done
 
 SchoolboyDudleyBeatenText:
@@ -277,8 +279,8 @@ SchoolboyDudleyAfterBattleText:
 	done
 
 LassEllenSeenText:
-	text "ぼくが2人目だ。"
-	line "本気でいくぞ！"
+	text "ぼくが2にんめだ。"
+	line "ほんきでいくぞ！"
 	done
 
 LassEllenBeatenText:
@@ -291,12 +293,12 @@ LassEllenAfterBattleText:
 	done
 
 SchoolboyJoeSeenText:
-	text "おれが3人目だ！"
+	text "おれが3にんめだ！"
 	line "あまくないぜ。"
 	done
 
 SchoolboyJoeBeatenText:
-	text "痛っ！やられた！"
+	text "つうっ！やられた！"
 	done
 
 SchoolboyJoeAfterBattleText:
@@ -305,12 +307,12 @@ SchoolboyJoeAfterBattleText:
 	done
 
 LassLauraSeenText:
-	text "わたしが4人目よ！"
+	text "私が4にんめよ！"
 	line "つかれたかしら？"
 	done
 
 LassLauraBeatenText:
-	text "わたしも負け……"
+	text "私もまけ<……>"
 	done
 
 LassLauraAfterBattleText:
@@ -319,12 +321,12 @@ LassLauraAfterBattleText:
 	done
 
 CamperLloydSeenText:
-	text "よし！5人目だ！"
-	line "おれが勝ってやる！"
+	text "よし！5にんめだ！"
+	line "おれがか<TM>やる！"
 	done
 
 CamperLloydBeatenText:
-	text "うわ！強え！"
+	text "うわ！つええ！"
 	done
 
 CamperLloydAfterBattleText:
@@ -334,7 +336,7 @@ CamperLloydAfterBattleText:
 
 LassShannonSeenText:
 	text "おれが最後だが"
-	line "手ごわいぜ！"
+	line "てごわいぜ！"
 	done
 
 LassShannonBeatenText:
@@ -347,60 +349,64 @@ LassShannonAfterBattleText:
 	done
 
 SupernerdPatSeenText:
-	text "フフフフ……"
+	text "フフフフ<……>"
 
-	para "あの6人とは無関係。"
+	para "あの6にんとはむか"
+	line "んけい。"
 
 	para "つかれてるところを"
-	line "ねらってやったのさ！"
+	line "ねら<TM>や<KOUGEKI>"
+	cont "のさ！"
 	done
 
 SupernerdPatBeatenText:
-	text "ぜんぜんつかれてな"
-	line "い？"
+	text "ぜんぜんつかれて"
+	line "ない？"
 	done
 
 SupernerdPatAfterBattleText:
-	text "ごめんなさい……"
-	line "もう"
-	cont "だまし討ちしないわ"
-	cont "…"
+	text "ごめんなさい<……>"
+	line "もうだましうちしな"
+	cont "いわ…"
 	done
 
 CooltrainermKevinNuggetText:
-	text "1人多く戦ったのに"
-	line "それでも勝つとはね。"
+	text "1にんおおく戦<KOUGEKI>"
+	line "のにそれでもかつと"
+	cont "はね。"
 
-	para "約束の賞品だよ！"
+	para "約束のしょうひん"
+	line "だよ！"
 	done
 
 CooltrainermKevinSeenText:
-	text "きみの実力を見て"
-	line "自分もどこまで"
-	cont "やれるか試したい。"
+	text "きみの実力をみて"
+	line "自分もどこまでや"
+	cont "れるかためしたい。"
 
 	para "ひと勝負たのむ！"
 	done
 
 CooltrainermKevinBeatenText:
 	text "こんなすごい勝負は"
-	line "はじめてだった！"
+	line "はじめてだ<KOUGEKI>！"
 	done
 
 CooltrainermKevinAfterBattleText:
-	text "いい勝負だったよ！"
+	text "いい勝負だ<KOUGEKI>よ！"
 
-	para "きみとポケモンは"
-	line "本当にすばらしいな！"
+	para "きみと<POKEMON>は"
+	line "本当に素晴らし"
+	cont "いな！"
 	done
 
 BillsHouseSignText:
-	text "海辺の小屋"
-	line "マサキの家"
+	text "うみべのこやマサキ"
+	line "のいえ"
 	done
 
 UnusedBillsHouseSignText: ; unreferenced
-	text "マサキの家"
+	text "マサキのいえ"
 	done
 
 Route25_MapEvents:

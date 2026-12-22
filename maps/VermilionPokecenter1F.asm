@@ -35,37 +35,38 @@ VermilionPokecenter1FBugCatcherScript:
 	jumptextfaceplayer VermilionPokecenter1FBugCatcherText
 
 VermilionPokecenter1FFishingGuruText:
-	text "ディグダの穴の前で"
-	line "ポケモンがねてるよ。"
+	text "ディグダのあなの"
+	line "まえで<POKEMON>が"
+	cont "ねてるよ。"
 
 	para "つかまえるチャンス"
-	line "だが"
-	cont "どうやって起こそう？"
+	line "だがどうや<TM>おこ"
+	cont "そう？"
 	done
 
 VermilionPokecenter1FFishingGuruText_FoughtSnorlax:
-	text "前ディグダの穴の前"
-	line "に"
-	cont "ねてるポケモンがい"
-	cont "た"
+	text "まえディグダの"
+	line "あなのまえにねてる"
+	cont "<POKEMON>がいた"
 
-	para "もういなくなった"
-	line "みたいだね。"
+	para "もういなくな<KOUGEKI>み"
+	line "たいだね。"
 	done
 
 VermilionPokecenter1FSailorText:
 	text "高速船はいろんな"
-	line "トレーナーと戦える"
-	cont "いい場所だよ。"
+	line "<TRAINER>とたたか"
+	cont "えるいい場所だよ。"
 	done
 
 VermilionPokecenter1FBugCatcherText:
-	text "おっ、見たことない"
-	line "バッジを持ってるね。"
+	text "おっみたことない"
+	line "バッジを持<TM>"
+	cont "るね。"
 
-	para "ああ、なるほど！"
-	line "ジョウトのバッジだ"
-	cont "ね"
+	para "ああなるほど！"
+	line "ジョウトの"
+	cont "バッジだね"
 	done
 
 VermilionPokecenter1F_MapEvents:

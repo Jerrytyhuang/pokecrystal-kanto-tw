@@ -108,87 +108,88 @@ BillsHouseRadio:
 
 BillTakeThisEeveeText:
 	text "マサキ:やあ"
-	line "<PLAYER>"
-	cont "このイーブイを"
-	cont "もらってくれないか。"
+	line "<PLAYER>この"
+	cont "イーブイをもら<TM>"
+	cont "くれないか。"
 	para "タイムカプセルを"
-	line "調整してたら来たん"
-	cont "だ"
+	line "ちょうせいしてたら"
+	cont "きたんだ"
 	para "だれかがめんどうを"
-	line "みないと"
-	cont "でも外に出るのはに"
-	cont "がて。"
-	para "いっしょにぼうけん"
-	line "して"
-	cont "くれないか"
+	line "みないとでもそとに"
+	cont "でるのはにがて。"
+	para "いっしょにぼうけ"
+	line "んしてくれないか"
 	cont "<PLAYER>？"
 	done
 
 BillImCountingOnYouText:
-	text "マサキ:引き受けて"
-	line "くれると思ったよ！"
-	para "やったね！やっぱり"
-	line "きみでよかったよ！"
-	para "それじゃあよろしく！"
-	cont "大切にしてやってな！"
+	text "マサキ:ひきうけて"
+	line "くれると思<KOUGEKI>よ！"
+	para "や<KOUGEKI>ね！やっぱり"
+	line "きみでよか<KOUGEKI>よ！"
+	para "それじゃあよろ"
+	line "しく！大切にして"
+	cont "や<TM>な！"
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER>はイーブイ！"
+	text "<PLAYER>は"
+	line "イーブイ！"
 	done
 
 BillEeveeMayEvolveText:
-	text "マサキ:ウツギ博士"
-	line "が"
-	cont "イーブイには新しい"
-	cont "進化があると言って"
-	cont "た"
+	text "マサキ:ウツギ"
+	line "博士がイーブイに"
+	cont "は新しいしんかが"
+	cont "あるとい<TM>た"
 	done
 
 BillPartyFullText:
-	text "あっ 待ってくれ。"
-	line "手持ちのポケモンが"
-	cont "いっぱいみたいだぞ。"
+	text "あっま<TM>くれ。"
+	line "てもちの<POKEMON>が"
+	cont "いっぱいみたい"
+	cont "だぞ。"
 	done
 
 BillNoEeveeText:
-	text "うーん……困ったな"
-	line "……"
+	text "うーん<……>こま<KOUGEKI>"
+	line "な<……>"
 	done
 
 BillPopWontWorkText:
-	text "マサキ:うちの親父"
-	line "働かないで遊んで"
-	cont "ばかりで困るよ……"
+	text "マサキ:うちのおや"
+	line "じはたらかないで"
+	cont "遊んでばかりで"
+	cont "こまるよ<……>"
 	done
 
 BillsMomText_BeforeEcruteak:
-	text "あら ポケモン集め？"
-	cont "息子のマサキなら"
-	cont "その専門家なのよ。"
-	para "さっきエンジュシテ"
-	line "ィ"
-	cont "のセンターに呼ばれ"
-	cont "た"
-	para "主人はだれにも呼ば"
-	line "れ"
-	cont "ないのにゲームコー"
-	cont "ナ"
-	cont "ーへ行ったわ……"
+	text "あら<POKEMON>あつ"
+	line "め？むすこのマサキ"
+	cont "ならそのせんもんか"
+	cont "なのよ。"
+	para "さっき"
+	line "エンジュシティの"
+	cont "センターによばれた"
+	para "しゅじんはだれに"
+	line "もよばれないのに"
+	cont "ゲームコーナーへ"
+	cont "い<KOUGEKI>わ<……>"
 	done
 
 BillsMomText_AfterEcruteak:
-	text "主人は昔ポケモン"
-	line "マニアと呼ばれてた"
-	cont "の"
-	cont "マサキはお父さんに"
-	cont "似たのね。"
+	text "しゅじんは昔"
+	line "<POKEMON>マニアと"
+	cont "よばれてたのマサキ"
+	cont "はお父さんにに"
+	cont "たのね。"
 	done
 
 BillsYoungerSisterUsefulNumberText:
-	text "きみトレーナー？"
+	text "きみ<TRAINER>？"
 	para "それなら便利な"
-	line "電話番号をあげるよ！"
+	line "電話番号をあげ"
+	cont "るよ！"
 	done
 
 RecordedBillsNumberText:
@@ -197,22 +198,22 @@ RecordedBillsNumberText:
 	done
 
 BillsYoungerSisterRefusedNumberText:
-	text "兄はポケモンの"
-	line "パソコンシステムを"
-	cont "作ったの。番号を"
-	cont "教えたかったのに…"
-	cont "…"
+	text "あには<POKEMON>の"
+	line "<PC>システムを"
+	cont "作<KOUGEKI>の。番号を教"
+	cont "えたか<KOUGEKI>のに<……>"
 	done
 
 BillsYoungerSisterPhoneFullText:
-	text "電話ちょうが"
-	line "いっぱいだよ。"
+	text "電話帳がいっぱい"
+	line "だよ。"
 	done
 
 BillsYoungerSisterStorageSystemText:
-	text "兄のマサキは"
-	line "パソコンのあずかり"
-	cont "システムを作ったよ！"
+	text "あにのマサキは"
+	line "<PC>のあずか"
+	cont "りシステムを"
+	cont "作<KOUGEKI>よ！"
 	done
 
 BillsFamilysHouse_MapEvents:

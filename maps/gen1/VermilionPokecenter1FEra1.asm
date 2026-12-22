@@ -17,18 +17,18 @@ VermilionPokecenterG1SailorScript:
 
 VermilionPokecenterG1FishingGuruScriptText:
 	text "おなじレベルでも"
-	line "ポケモンの能力は"
-	cont "ちがってくるぞ。"
-	para "トレーナーがそだて"
-	line "たポケモンは野生よ"
+	line "<POKEMON>の能力は"
+	cont "ちが<TM>くるぞ。"
+	para "<TRAINER>が育てた"
+	line "<POKEMON>は野生よ"
 	cont "り強い"
 	done
 
 VermilionPokecenterG1SailorScriptText:
-	text "どくになっちゃっ"
-	line "た！"
-	para "あるいてたらたおれ"
-	line "た！"
+	text "どくになっ"
+	line "ちゃ<KOUGEKI>！"
+	para "歩いてたらたお"
+	line "れた！"
 	done
 VermilionPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

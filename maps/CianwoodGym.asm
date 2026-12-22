@@ -148,81 +148,91 @@ CianwoodGymMovement_ChuckChucksBoulder:
 	step_end
 
 ChuckIntroText1:
-	text "わっはっは！"
+	text "おっしゃ！ここまで"
+	line "きたかーっ！いっと"
+	cont "くがわしは強いぞ！"
 
-	para "よくここまで"
-	line "たどり着いたな！"
+	para "きたえた<POKEMON>は"
+	line "いわをくだきホネを"
+	cont "もこなみじんに"
+	cont "する！"
 
-	para "先に言っておくが"
-	line "おれは強いぞ！"
+	para "ちょっとみておれ"
 
-	para "おれのポケモンは"
+	para "おれの<POKEMON>は"
 	line "岩をもくだくぜ！"
 
 	para "見ていろよ！"
 	done
 
 ChuckIntroText2:
-	text "シジマ「せやあっ！」"
-	cont "……"
+	text "シジマ「う"
+	line "うー<……><……><……>"
 
-	para "おおおっ！"
+	para "どりゃああ！！"
 	done
 
 ChuckIntroText3:
-	text "どうだ！おどろいた"
-	line "か！"
+	text "どうだ！おじけづい"
+	line "たろ！"
 
-	para "なに？"
-	line "ポケモンに関係ない？"
-	cont "それもそうだな！"
+	para "なに<POKEMON>と"
+	line "はかんけいない？"
+	cont "それもそうだ！では"
+	cont "勝負といくかあ！"
 
 	para "よし、勝負だ！"
 	done
 
 ChuckLossText:
-	text "え？なんだって？"
-	line "おれが負けた？"
+	text "おりょ？わしが"
+	line "負けるとは<……>"
 
-	para "やるじゃないか！"
-	line "お前はショックバッ"
-	cont "ジ"
-	cont "にふさわしいぞ！"
+	para "こりゃまい<KOUGEKI>！"
+	line "よーしっ！この"
+	cont "ショックバッジはお"
+	cont "まえにふさわしい！"
 	done
 
 GetStormBadgeText:
-	text "<PLAYER>は"
-	line "ショックバッジを得"
-	cont "た"
+	text "<PLAYER>はシジマ"
+	line "からショックバッジ"
+	cont "をもら<KOUGEKI>！"
 	done
 
 ChuckExplainBadgeText:
-	text "ショックバッジで"
-	line "交換したポケモン"
-	cont "も"
-	cont "レベル70まで"
-	cont "言うことを聞くぞ。"
+	text "ショックバッジが"
+	line "あればひとからも"
+	cont "ら<KOUGEKI><POKEMON>で"
+	cont "もレべル70までなら"
+	cont "言うことを聞く"
 
-	para "さらに外でも"
-	line "そらをとぶが使える！"
+	para "<POKEMON>のわざで"
+	line "空をとべる！"
 
-	para "これも持ってけ！"
+	para "うむっついでだこい"
+	line "つも持<TM>け！"
 	done
 
 ChuckExplainTMText:
-	text "中身は"
-	line "ばくれつパンチだ。"
+	text "わざマシン01の"
+	line "なかみはばくれつ"
+	cont "パンチ！！"
 
-	para "当たりにくいが"
-	line "当たれば相手を"
-	cont "混乱させられるぞ！"
+	para "あたるかどうかいち"
+	line "かばちかだがあたれ"
+	cont "ば絶対にこんらんさ"
+	cont "せるほどのいちげき"
+	cont "をおみまいするぞ！"
 	done
 
 ChuckAfterText:
-	text "わっはっは！"
-	line "熱い勝負だったぜ！"
+	text "わはは！わしたの"
+	line "しか<KOUGEKI>よ！"
 
-	para "負けは負けだ！"
+	para "でもまけはまけだか"
+	line "らなああしたか"
+	cont "ら24時間特訓だ！"
 
 	para "今日からおれは"
 	line "1日24時間修行する"
@@ -230,69 +240,72 @@ ChuckAfterText:
 	done
 
 BlackbeltYoshiSeenText:
-	text "おれとポケモンには"
-	line "かたいきずながある。"
+	text "わしと<POKEMON>は"
+	line "あついゆうじょうで"
+	cont "むすばれとる！"
+	cont "だれにもやぶること"
+	cont "はできんぞ！"
 
 	para "このきずなは絶対に"
 	line "くだけやしない！"
 	done
 
 BlackbeltYoshiBeatenText:
-	text "信じられん！"
+	text "ほんとかー！？"
 	done
 
 BlackbeltYoshiAfterText:
-	text "お前とポケモンにも"
-	line "強いきずながあるよ"
-	cont "う"
-	cont "だな！"
+	text "おまえと<POKEMON>も"
+	line "なかなか強いむすび"
+	cont "つきのようだな！"
 	done
 
 BlackbeltLaoSeenText:
-	text "おれたちかくとう家"
-	line "に"
-	cont "おそれるものなし！"
+	text "おれたちかくと"
+	line "うかにこわいもの"
+	cont "なんてないぞ！"
 	done
 
 BlackbeltLaoBeatenText:
-	text "なんたるしょうげき！"
+	text "ががーん！"
 	done
 
 BlackbeltLaoAfterText:
-	text "かくとうタイプは"
-	line "エスパーがにがてだ"
-	cont "……"
+	text "かくとう<POKEMON>は"
+	line "ちょう能力がこわい"
+	cont "んだよな"
 	done
 
 BlackbeltNobSeenText:
-	text "問答無用。"
-	line "こぶしで語り合おう"
-	cont "ぜ！"
+	text "はだかいっかん！"
+	line "言葉はいらないこぶ"
+	cont "しでかたろう！"
 	done
 
 BlackbeltNobBeatenText:
-	text "……"
+	text "<……><……><……>"
 	done
 
 BlackbeltNobAfterText:
-	text "負けた！"
-	line "文句なしだ！"
+	text "負けたら話すことは"
+	line "ない！"
 	done
 
 BlackbeltLungSeenText:
-	text "おれのてっけんが"
-	line "お前をふんさいする"
-	cont "ぜ！"
+	text "うなるこぶしでおま"
+	line "えの<POKEMON>をこな"
+	cont "ごなにしてやろう！"
 	done
 
 BlackbeltLungBeatenText:
-	text "逆にくだかれた！"
+	text "ここなごなだ<……>"
 	done
 
 BlackbeltLungAfterText:
-	text "ポケモンも負けた…"
-	line "おれのプライドも"
-	cont "こなごなだ……"
+	text "じまんの<POKEMON>が"
+	line "負けるなんて"
+	cont "プライドこなごなだ"
+	cont "な<……>"
 	done
 
 CianwoodGym_MapEvents:

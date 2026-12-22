@@ -10,11 +10,12 @@ Route5SaffronGateOfficerScript:
 	jumptextfaceplayer Route5SaffronGateOfficerText
 
 Route5SaffronGateOfficerText:
-	text "ジョウトからきたの"
-	line "か？"
+	text "ジョウトからきた"
+	line "のか？"
 
-	para "カントーはどうだい？"
-	cont "いいところだろ！"
+	para "カントーは"
+	line "どうだい？いいと"
+	cont "ころだろ！"
 	done
 
 Route5SaffronGate_MapEvents:

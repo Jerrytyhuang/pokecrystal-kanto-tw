@@ -93,69 +93,75 @@ PokeDollVendingMachine:
 	jumptext PokeDollVendingMachineText
 
 GoldenrodDeptStoreRoofPokefanFText:
-	text "ふう、つかれた。"
-	para "ときどき"
-	line "おくじょうで"
-	cont "やすんで いるの。"
+	text "ふう！つかれた！"
+	para "たまにショッピング"
+	line "のいきぬきにおく"
+	cont "じょうにあが<TM>く"
+	cont "るのよ"
 	done
 
 GoldenrodDeptStoreRoofFisherText:
-	text "え？ 大人だって"
-	line "すきでも"
-	cont "いいでしょ？"
-	para "ぬいぐるみ ぜんぶ"
-	line "あつめるんだ"
-	cont "から！"
+	text "なに？べつに大人が"
+	line "むちゅうにな<TM>も"
+	cont "いいでしょ！"
+	para "おれは毎日か"
+	line "よ<TM>にんぎょう"
+	cont "全部あつめるぞー！"
 	done
 
 GoldenrodDeptStoreRoofTwinText:
-	text "ときどき ここで"
-	line "とくばいをするんだ"
-	cont "よ。"
+	text "たまにこの場所でや"
+	line "すうりしてるときが"
+	cont "あるよ"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdOhWowText:
-	text "うわぁ、すごい！"
+	text "おおっすげー！"
 	done
 
 GoldenrodDeptStoreRoofSuperNerdQuitBotheringMeText:
-	text "じゃま しないで"
-	line "くれるかな？"
+	text "ちょっとじゃましな"
+	line "いでよ！"
 	done
 
 GoldenrodDeptStoreRoofPokefanMText:
-	text "ほしいものが"
-	line "あるけど"
-	cont "おかねが"
-	cont "たりない…"
-	para "きのみを うって"
-	line "おかねに"
-	cont "しようかな…"
+	text "どうしてもほしいも"
+	line "んがあるがこづか"
+	cont "いがたりない…"
+	para "ひたすらためたきの"
+	line "みをう<TM>しまおう"
+	cont "かな…"
 	done
 
 GoldenrodDeptStoreRoofTeacherText:
-	text "もう どれも"
-	line "やすくて"
-	cont "びっくり！"
+	text "あれもこれも"
+	line "安いわ！もうかいも"
+	cont "のしすぎちゃ<TM>"
+	cont "りュックがぎゅう"
+	cont "ぎゅうよ"
 	para "かいすぎて"
 	line "リュックが"
 	cont "いっぱい だよ！"
 	done
 
 GoldenrodDeptStoreRoofBugCatcherText:
-	text "いつも 大事なとき"
-	line "に"
-	cont "まひや どくになる"
-	cont "…"
+	text "ボクの<POKEMON>"
+	line "いざ<TM>ときにす"
+	cont "ぐまひしたりどくに"
+	cont "やられちゃうからな"
+	cont "んでもなおしかいに"
+	cont "きたんだけどまだの"
+	cont "こっ<WATASHI>かな…"
 	para "なんでもなおし を"
 	line "かいきたが"
 	cont "まだあるか？"
 	done
 
 Binoculars1Text:
-	text "ぼうえん今日 で"
-	line "とおくまで"
-	cont "みえるぞ。"
+	text "望遠鏡で遠くがみえ"
+	line "る！自分のうちもみ"
+	cont "えそう！あのみどり"
+	cont "のやねのいえかな？"
 	para "いえが みえるかも"
 	line "…"
 	cont "あの みどりの"
@@ -164,34 +170,41 @@ Binoculars1Text:
 	done
 
 Binoculars2Text:
-	text "おい！ トレーナー"
-	line "が"
-	cont "勝負 してるぞ！"
-	para "はっぱカッターを"
-	line "だした ぞ！"
+	text "あっ！だれかと"
+	line "だれかが道路で"
+	cont "勝負してる！"
+	para "<POKEMON>が"
+	line "はっぱをいっぱいと"
+	cont "ばしてる！みてたら"
+	cont "勝負したくな<TM>"
+	cont "きた！"
 	para "みてたら 勝負"
-	line "したく なったよ！"
+	line "したく な<KOUGEKI>よ！"
 	done
 
 Binoculars3Text:
-	text "つりびとがコイキン"
-	line "グを"
-	cont "いっぱい"
-	cont "つったぞ…"
-	para "はねて いるぞ！"
+	text "おじさんがつぎつ"
+	line "ぎとつりあげたたい"
+	cont "りょうのコイキング"
+	cont "がいっせいには"
+	cont "ねてる…"
+	para "すごいみずしぶ"
+	line "きだ！"
 	para "しぶきが"
 	line "すごいな！"
 	done
 
 PokeDollVendingMachineText:
-	text "ぬいぐるみの"
-	line "じはんき かな？"
-	para "おかねを いれて"
-	line "まわす"
-	cont "……"
+	text "おかねをいれて"
+	line "ハンドルをまわすと"
+	cont "小さい<POKEMON>にん"
+	cont "ぎょうがでてくるは"
+	cont "んばいきだ！"
+	para "でもほとんどか"
+	line "らっぽ…"
 	para "でも もう"
 	line "からっぽ。"
-	cont "……"
+	cont "<……>"
 	done
 
 GoldenrodDeptStoreRoof_MapEvents:

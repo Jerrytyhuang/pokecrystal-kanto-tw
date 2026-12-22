@@ -58,120 +58,112 @@ SSAnneB1FG1MaxPotion:
 	itemball MAX_POTION
 
 TrainerSSAnneB1FG1SailorASeenText:
-	text "ふなのりと"
-	line "けんかのはなしを"
-	cont "しってるか！"
+	text "ふなのりとけんか"
+	line "のはなしを知<TM>"
+	cont "るか！"
 	done
 
 TrainerSSAnneB1FG1SailorABeatenText:
 	text "そのとおりだ！"
-	line "いい勝負 だぞ！"
+	line "いい勝負だぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorAAfterText:
-	text "はは！ ふなのりに"
+	text "はは！ふなのりに"
 	line "なりたいか？"
 	done
 
 TrainerSSAnneB1FG1SailorBSeenText:
-	text "ふなのりの"
-	line "プライドにかけて"
-	cont "まけんぞ！"
+	text "ふなのりのプライド"
+	line "にかけてまけんぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorBBeatenText:
-	text "きみの とうしに"
+	text "きみのとうしに"
 	line "しずめられたよ！"
 	done
 
 TrainerSSAnneB1FG1SailorBAfterText:
-	text "クチバの"
-	line "つりおやじにあった"
-	cont "か？？"
+	text "クチバのつりおや"
+	line "じにあ<KOUGEKI>か？？"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
-	text "ふなのりだってポケ"
-	line "モンを もってるぞ"
+	text "ふなのりだ<TM>"
+	line "<POKEMON>を"
+	cont "持<TM>るぞ"
 	done
 
 TrainerSSAnneB1FG1SailorCBeatenText:
-	text "なるほど、"
-	line "なかなか やるな。"
+	text "なるほどなかなかや"
+	line "るな。"
 	done
 
 TrainerSSAnneB1FG1SailorCAfterText:
-	text "オレたちの"
-	line "ポケモンはみんな"
-	cont "うみで つったぞ"
+	text "オレたちの<POKEMON>"
+	line "はみんな海で"
+	cont "つ<KOUGEKI>ぞ"
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
-	text "元気な こぞうは"
-	line "すきだぜ！"
+	text "元気なこぞうは"
+	line "すきだぜ！！"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:
-	text "あっ！"
-	line "まけたあ！"
+	text "あっ！負けたあ！"
 	done
 
 TrainerSSAnneB1FG1SailorDAfterText:
-	text "うみの"
-	line "ポケモンはふかいと"
-	cont "ころに"
-	cont "いる。つりざおが"
-	cont "いるぞ！"
+	text "海の<POKEMON>はふか"
+	line "いところにいる。"
+	cont "つりざおがいるぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorESeenText:
-	text "まけたら ふねから"
-	line "ほうりだすぞ！"
+	text "負けたら船からほう"
+	line "りだすぞ！"
 	done
 
 TrainerSSAnneB1FG1SailorEBeatenText:
-	text "あっ！"
-	line "こぞうに まけた！"
+	text "あっ！こぞうに"
+	line "負けた！"
 	done
 
 TrainerSSAnneB1FG1SailorEAfterText:
-	text "クラゲが"
-	line "ときどきふねに"
-	cont "ながれてくる。"
+	text "クラゲがときどきふ"
+	line "ねにながれてくる。"
 	done
 
 TrainerSSAnneB1FG1FisherSeenText:
-	text "やあ たびのひと！"
-	line "はなしを"
-	cont "しようよ！"
-	para "オレの"
-	line "ポケモンはみんな"
-	cont "うみの こだ！"
+	text "やあたびのひと！"
+	line "はなしをしようよ！"
+	para "オレの<POKEMON>は"
+	line "みんな海のこだ！"
 	done
 
 TrainerSSAnneB1FG1FisherBeatenText:
-	text "くそっ！"
-	line "にがしちまった！"
+	text "くそっ！にがしち"
+	line "ま<KOUGEKI>！"
 	done
 
 TrainerSSAnneB1FG1FisherAfterText:
-	text "助手に"
-	line "してやろうとおもっ"
-	cont "ていたのに！"
+	text "じょてにしてやろう"
+	line "と思<TM>いたのに！"
 	done
 
 SSAnneB1FG1SuperNerdScriptText:
 	text "あいぼうの"
 	line "ゴーリキー力が"
 	cont "強いんだ！"
-	para "かいりきで"
-	line "おおきないわも"
-	cont "おせるぞ！"
+	para "かいりきで大きない"
+	line "わもおせるぞ！"
 	done
 
 SSAnneB1FG1MachokeText:
-	text "ゴーリキー「グオ"
-	line "ッ！ググオッ！"
+	text "ゴーリキー"
+	line "「グオッ！"
+	cont "ググオッ！"
 	done
 SSAnneB1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

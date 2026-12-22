@@ -2,7 +2,7 @@
 	dw 9, 100 ; height (dm), weight (hg)
 
 	db   "よわくてなさけない"
-	next "ポケモン。"
+	next "<POKEMON>。"
 	next "かわのながれが"
 
 	page "すこしはやくなると"

@@ -72,63 +72,61 @@ CeladonEusine:
 
 CeladonPokecenter1FCooltrainerFText:
 	text "エリカはくさタイプ"
-	line "の"
-	cont "マスターだよ。"
+	line "のマスターだよ。"
 
-	para "ゆだんしていると"
+	para "ゆだんし<WATASHI>と"
 	line "ひどいめにあうぞ。"
 	done
 
 CeladonPokecenter1FPharmacistText:
-	text "ロケット団のアジト"
-	line "は"
-	cont "コーナーのちかだ。"
+	text "<ROCKET>の"
+	line "アジトはコーナーの"
+	cont "ちかだ。"
 
-	para "おっと、それは"
-	line "3ねんまえの話だっ"
-	cont "た。"
+	para "おっとそれは"
+	line "3ねんまえのは"
+	cont "なしだ<KOUGEKI>。"
 	done
 
 CeladonEusineText1:
-	text "ミナキ:やあ！"
+	text "ミナキ：やあ！"
 
-	para "ひさしぶりにこ今日"
-	line "へ"
-	cont "もどってきたのさ。"
+	para "ひさしぶりにこきょ"
+	line "うへもど<TM>きた"
+	cont "のさ。"
 	done
 
 EusineLeavesCeladonText:
-	text "<PLAYER>、"
-	line "きいたかい？"
+	text "<PLAYER>きい"
+	line "高い？"
 
-	para "スズのとうに"
-	line "にじいろのポケモン"
-	cont "が"
+	para "スズのとうにに"
+	line "じいろの<POKEMON>が"
 	cont "あらわれたらしい。"
 
 	para "体力も回復した"
 	line "エンジュへいくよ。"
 
-	para "またあとであおう、"
+	para "またあとであおう"
 	line "<PLAYER>！"
 	done
 
 NoBeastsText:
-	text "ああ、そうそう、"
+	text "ああそうそう"
 	line "<PLAYER>."
 
 	para "伝説のライコウと"
-	line "エンテイはもう"
-	cont "つかまえたかい？"
+	line "エンテイはもうつか"
+	cont "まえ高い？"
 
 	para "<……><……><……>"
 
-	para "そうか……"
+	para "そうか<……>"
 
 	para "どちらか1ぴきでも"
 	line "つかまえたら教えて"
 
-	para "たのむよ、"
+	para "たのむよ"
 	line "<PLAYER>！"
 	done
 

@@ -40,72 +40,97 @@ CinnabarIslandBlueTeleport:
 	step_end
 
 CinnabarIslandBlueText:
-	text "なんだ おまえは？"
+	text "だれだおまえ？ポケ"
+	line "モン<TRAINER><TM>"
+	cont "ことはみればすぐに"
+	cont "わかるけどな<……>"
 
-	para "ふん 見ればわかる"
-	line "トレーナーだな……"
+	para "オレの名前は"
+	line "グりーン！"
+	cont "チャンピオンに"
+	cont "な<KOUGEKI>おとこさ！"
+	cont "まあすこしだけ"
+	cont "だ<KOUGEKI>けどな<……>"
+	cont "レッドのヤローに"
+	cont "ジャマされちま<KOUGEKI>"
+	cont "からな<……>！"
 
-	para "おれはグリーンだ。"
+	para "ところでおまえなに"
+	line "かようか？オレと"
+	cont "た高いたいのか？"
 
-	para "ほんの少しだが"
-	line "チャンピオンだった"
-	cont "…"
+	para "<……>わりぃがいま"
+	line "戦うきぶんじゃ"
+	cont "ねーんだ"
 
-	para "おせっかいなレッド"
-	line "に"
-	cont "じゃまされたがな…"
-	cont "…"
+	para "みろよこのありさ"
+	line "ま<……>"
 
-	para "それで なんの用だ？"
-	cont "戦いたいのか？"
+	para "かざんがちょっとふ"
+	line "んかしたらまちひと"
+	cont "つなくなっちま<KOUGEKI>"
 
-	para "……認めたくないが"
-	line "いまはそんな気分じ"
-	cont "ゃ"
+	para "<POKEMON>勝負で"
+	line "か<KOUGEKI>負けたい<TM>"
+	cont "も自然のみぶるい"
+	cont "ひとつでオレたちは"
+	cont "まけちまうんだ<……>"
 
-	para "まわりを見てみろ…"
-	line "…"
+	para "<……><……><……><……>…"
+	line "<……>…まあいいやオ"
+	cont "レは<TRAINER>だか"
+	cont "らな強いヤツがいた"
+	cont "らた高いたくなるん"
+	cont "だけどな"
 
-	para "火山がふんかして"
-	line "街がひとつ丸ごと"
-	cont "消えてしまった。"
+	para "おまえオレとた高い"
+	line "たければトキワの"
+	cont "ジムにこいよそのと"
+	cont "き相手してやるぜ"
 
-	para "ポケモン勝負で"
-	line "勝った負けたと言っ"
+	para "<POKEMON>勝負で"
+	line "勝<KOUGEKI>負けたと言っ"
 	cont "ても"
 
 	para "自然がおこれば"
 	line "いっしゅんで全部消"
 	cont "える。"
 
-	para "……"
+	para "<……>"
 
-	para "そういうことだ……"
+	para "そういうことだ<……>"
 
-	para "でも おれだって"
-	line "トレーナーのはしく"
+	para "でも おれだ<TM>"
+	line "<TRAINER>のはしく"
 	cont "れ。"
 
 	para "強い相手を見れば"
 	line "戦いたくもなる。"
 
 	para "勝負したいなら"
-	line "トキワのジムに来い。"
+	line "トキワのジムに"
+	cont "来い。"
 
-	para "そのとき相手するぜ。"
+	para "そのとき相手す"
+	line "るぜ。"
 	done
 
 CinnabarIslandGymSignText:
-	text "はり紙がある……"
+	text "<……>はりがみが"
+	line "は<TM>ある！"
 
-	para "グレンジムは"
-	line "フタゴ島へ移転した。"
+	para "グレンタウンのジム"
+	line "はふたごじまにうつ"
+	cont "りました<……>カツラ"
 
 	para "カツラより"
 	done
 
 CinnabarIslandSignText:
-	text "グレン島"
+	text "<KOKO_WA>"
+	line "グレンタウングレン"
+	cont "のあかはじょうねつ"
+	cont "のいろ"
 
 	para "燃え上がる情熱の"
 	line "ほのおの島"

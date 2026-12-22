@@ -10,8 +10,10 @@ Route42EcruteakGateOfficerScript:
 	jumptextfaceplayer Route42EcruteakGateOfficerText
 
 Route42EcruteakGateOfficerText:
-	text "スリバチ山の中は"
-	line "迷路みたいだぞ。"
+	text "スりバチやまの"
+	line "中はてんねんのめ"
+	cont "いろまよわないよう"
+	cont "注意しなよ"
 
 	para "迷子にならないよう"
 	line "気をつけてな。"

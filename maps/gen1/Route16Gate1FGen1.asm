@@ -44,26 +44,27 @@ Route16Gate1FG1PushMovement:
 
 
 Route16Gate1FG1GamblerScriptText:
-	text "どうやって入った"
+	text "どうや<TM>入<KOUGEKI>"
 	line "の？がんばるわね！"
 	done
 
 Route16Gate1FG1WaitText:
-	text "すみません！ちょっ"
-	line "と待ってください"
+	text "すみません！"
+	line "ちょっとま<TM>く"
+	cont "ださい"
 	done
 
 Route16Gate1FG1NoPedText:
 	text "サイクリングロード"
-	line "は歩行者の通行は禁"
-	cont "止です！"
+	line "はほこうしゃのつう"
+	cont "こうはきんしです！"
 	done
 
 Route16Gate1FG1SeaText:
 	text "サイクリングロード"
-	line "は海沿いの下り坂だ"
-	cont "よ。気持ちよく走れ"
-	cont "るぜ。"
+	line "はうみぞいのくだり"
+	cont "ざかだよ。気持ちよ"
+	cont "くはしれるぜ。"
 	done
 Route16Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

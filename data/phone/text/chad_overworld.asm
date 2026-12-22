@@ -1,50 +1,50 @@
 ChadAskNumber1Text:
-	text "え？それってずか"
+	text "え？それ<TM>ずか"
 	line "ん？オーキド博士に"
-	cont "会ったのかい？"
+	cont "あ<KOUGEKI>のかい？"
 
-	para "えっ！会ったの？"
+	para "えっ！あ<KOUGEKI>の？"
 	line "すごいなあ！"
 
-	para "ぼくの夢は博士の"
-	line "ようなポケモン"
+	para "ぼくのゆめは博士の"
+	line "ような<POKEMON>"
 	cont "研究者になること。"
 
-	para "電話番号を"
-	line "教えてくれる？"
+	para "電話番号を教えてく"
+	line "れる？"
 
-	para "オーキド博士の話"
-	line "たくさんできたら"
-	cont "うれしいな！"
+	para "オーキド博士の"
+	line "話したくさんで"
+	cont "きたらうれしいな！"
 	done
 
 ChadAskNumber2Text:
-	text "電話番号を"
-	line "教えてくれる？"
+	text "電話番号を教えてく"
+	line "れる？"
 
-	para "オーキド博士の話"
-	line "たくさんできたら"
-	cont "うれしいな！"
+	para "オーキド博士の"
+	line "話したくさんで"
+	cont "きたらうれしいな！"
 	done
 
 ChadNumberAcceptedText:
-	text "ラジオの講座は"
-	line "いつも聞いてるん"
-	cont "だよね？"
+	text "ラジオのこうざは"
+	line "いつもきいてるんだ"
+	cont "よね？"
 	done
 
 ChadNumberDeclinedText:
-	text "ああ…ぼくも一度"
+	text "ああ…ぼくもいちど"
 	line "オーキド博士に"
-	cont "会いたいなあ……"
+	cont "あいたいなあ<……>"
 	done
 
 ChadPhoneFullText:
-	text "電話帳がもう"
-	line "いっぱいだよ！"
+	text "電話帳がもういっぱ"
+	line "いだよ！"
 	done
 
 ChadRematchText:
-	text "待ってたよ！"
-	line "さあ勝負しよう！"
+	text "ま<TM>たよ！さあ"
+	line "勝負しよう！！"
 	done

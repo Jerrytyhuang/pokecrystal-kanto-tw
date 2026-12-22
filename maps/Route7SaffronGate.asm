@@ -23,21 +23,23 @@ Route7SaffronGuardScript:
 	end
 
 Route7SaffronGuardPowerPlantText:
-	text "発電所のじけん"
-	line "きいたか？"
+	text "発電所でじこが"
+	line "あ<KOUGEKI>みたいだね"
 
-	para "ひがしにあるシオン"
-	line "の"
-	cont "ちかくさ。"
+	para "発電所ははんたいが"
+	line "わシオンのほうに"
+	cont "あるよ"
 	done
 
 Route7SaffronGuardSeriousText:
-	text "けいびの仕事は"
-	line "まじめにやってるぞ。"
+	text "私はまじめなけいび"
+	line "いんそれは<POKEMON>"
+	cont "ずかんだね！"
+	cont "通<TM>よしっ！"
 
 	para "おっ！ずかんがある"
 	line "な。"
-	cont "よし、とおっていい"
+	cont "よし、とお<TM>いい"
 	cont "ぞ。"
 	done
 

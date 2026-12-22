@@ -9,61 +9,55 @@
 ; The last text is associated with a second NPC, probably a Butterfree.
 
 UnusedSweetHoneyText: ; unreferenced
-	text "うちの ポケモンは"
-	line "あまいミツ集めが"
-	cont "得意"
+	text "うちの<POKEMON>は"
+	line "あまいミツあつめが"
+	cont "とくい"
 
-	para "少し わけてあげる"
-	line "よ"
+	para "すこしわけてあ"
+	line "げるよ"
 	done
 
 UnusedSweetHoneyBagFullText: ; unreferenced
-	text "あまいミツを"
-	line "あげたい"
-	cont "けど リュックが"
-	cont "いっぱい"
-	cont "みたいだね"
+	text "あまいミツをあげ"
+	line "たいけどリュックが"
+	cont "いっぱいみたいだね"
 	done
 
 UnusedSweetHoneyGiveText: ; unreferenced
-	text "ほら どうぞ！"
-	line "この あまいミツを"
-	cont "使って みてね！"
+	text "ほらどうぞ！"
+	line "このあまいミツを"
+	cont "つか<TM>見てね！"
 	done
 
 UnusedGotSweetHoneyText: ; unreferenced
-	text "<PLAYER>は"
-	line "あまいミツを"
-	cont "もらった"
+	text "<PLAYER>はあまい"
+	line "ミツをもら<KOUGEKI>"
 	done
 
 UnusedSweetHoneyAfterText1: ; unreferenced
-	text "弟は いつも"
-	line "あまいミツを"
-	cont "持って"
-	cont "どこかへ 行くの"
+	text "おとうとはいつも"
+	line "あまいミツを持<TM>"
+	cont "どこかへいくの"
 
-	para "いったい なにを"
-	line "しているのかしら？"
+	para "い<KOUGEKI>いなにを"
+	line "し<WATASHI>のかしら？"
 	done
 
 UnusedSweetHoneyAfterText2: ; unreferenced
-	text "あまいミツを 木に"
-	line "ぬって みたかい？"
+	text "あまいミツをきに"
+	line "ぬ<TM>み高い？"
 
-	para "なにか おもしろい"
-	line "こと"
-	cont "あったかい？"
+	para "なにか面白いこと"
+	line "あっ高い？"
 	done
 
 UnusedSweetHoneyAfterText3: ; unreferenced
-	text "あまいミツを 木に"
-	line "ぬって みたかい？"
+	text "あまいミツをきに"
+	line "ぬ<TM>み高い？"
 
-	para "1日くらい 待つと"
-	line "ポケモンが"
-	cont "寄ってくる"
-	cont "みたいだよ"
+	para "1か暗いまつと"
+	line "<POKEMON>がよ<TM>く"
+	cont "るみたいだよ"
 	done
 
 UnusedSweetHoneyButterfreeText: ; unreferenced

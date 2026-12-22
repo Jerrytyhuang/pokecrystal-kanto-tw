@@ -1,57 +1,53 @@
 ArnieMonIsSoCuteText:
-	text "ぼくはいつも"
-	line "@"
+	text "ぼくはいつも@"
 	text_ram wStringBuffer4
-	text "といっ"
-	cont "しょさ！"
+	text "といっしょさ！"
 
 	para "すごくかわいいん"
-	line "だ。大好きだよ！"
+	line "だ。だいすきだよ！"
 	done
 
 ArnieDefeatedMonText:
-	text "そういえば初めて"
-	line "@"
+	text "そういえばはじめて@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "意外とラクに"
-	line "勝てたんだよね。"
+	para "いがいとラクにか"
+	line "てたんだよね。"
 	done
 
 ArnieLostAMonText:
-	text "ちょっと聞くけど"
-	line "@"
+	text "ちょっときくけど@"
 	text_ram wStringBuffer4
-	text "持って"
-	cont "る？"
+	text "持<TM>る？"
 
-	para "全然つかまらない。"
-	line "弱点はいったい"
-	cont "なんだろうね？"
+	para "ぜんぜんつかまら"
+	line "ない。じゃくてん"
+	cont "入<KOUGEKI>いなんだろ"
+	cont "うね？"
 	done
 
 ArnieBattleRematchText:
-	text "ねえ、ポケモン"
-	line "勝負しようよ！"
+	text "ねえ<POKEMON>勝負し"
+	line "ようよ！"
 
-	para "勝負でもむしとり"
-	line "大会でもきみに"
-	cont "負けないからね！"
+	para "勝負でもむしと"
+	line "り大会でもきみに"
+	cont "まけないからね！"
 
 	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "で待ってるよ！"
+	line "でま<TM>るよ！"
 	done
 
 ArnieHangUpText:
-	text "また話そうね！"
+	text "またはなそうね！"
 	done
 
 ArnieSwarmText:
-	text "よかった！"
-	line "やっとつながった。"
+	text "よか<KOUGEKI>！やっと"
+	line "つなが<KOUGEKI>。"
 
 	para "たくさんの@"
 	text_ram wStringBuffer4
@@ -61,33 +57,33 @@ ArnieSwarmText:
 	text_start
 	cont "の近くにいたよ！"
 
-	para "見においでよ！"
+	para "みにおいでよ！"
 	done
 
 ArnieHaventSeenRareMonText:
-	text "最近レアなの"
-	line "見かけないんだ…"
+	text "最近レアなのみか"
+	line "けないんだ…"
 
 	para "でもきっとどこかに"
 	line "いるはずだよ！"
 	done
 
 ArnieReminderText:
-	text "ねえ今どこにいる？"
+	text "ねえいまどこに"
+	line "いる？"
 
-	para "勝負しよう！ぼくは"
-	line "@"
+	para "勝負しよう！ぼくは@"
 	text_ram wStringBuffer5
-	text "で待って"
-	cont "るよ！"
+	text "でま<TM>るよ！"
 	done
 
 ArnieHurryText:
-	text "もしもし？"
-	line "こないのかい？"
+	text "もしもし？こないの"
+	line "かい？"
 
-	para "はやくないとヤンヤ"
-	line "ンマのがすよ。"
+	para "はやくないと"
+	line "ヤンヤンマのが"
+	cont "すよ。"
 
-	para "35ばん道路へ！"
+	para "35<ROUTE>へ！！"
 	done

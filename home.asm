@@ -75,3 +75,13 @@ TWAtomicBGTransfer::
 	pop de
 	pop hl
 	ret
+
+SECTION "JP Text Dict Strings", ROM0
+
+TrainerCharText::  db "トレーナー@"
+PCCharText::       db "パソコン@"
+RocketCharText::   db "ロケット団@"
+PlacePOKeText::    db "ポケモン@"
+PlaceJPRouteText:: db "番道路@"
+PlaceWatashiText:: db "ている@"
+PlaceKokoWaText::  db "ここは@"

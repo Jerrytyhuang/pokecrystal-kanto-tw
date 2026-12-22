@@ -210,131 +210,148 @@ BurnedTower1FEusineMovement:
 	step_end
 
 BurnedTowerRival_BeforeText:
-	text "…………"
+	text "<……><……><……>"
 
-	para "…ふん、お前か。"
+	para "<……>なんだおまえか"
 
-	para "伝説のポケモンが"
-	line "いると聞いて"
-	cont "来てみたんだ。"
+	para "ここにねむると"
+	line "いわれる伝説の"
+	cont "<POKEMON>をさがしに"
+	cont "わざわざきたがそん"
+	cont "な<POKEMON>どこにも"
+	cont "いない！"
 
-	para "なのに何もない！"
+	para "せっかくオレが"
+	line "こんなところまで"
+	cont "きてや<KOUGEKI>のに"
+	cont "ふざけやが<TM>！"
 
-	para "こんなボロい所に"
-	line "わざわざ来たのに"
-	cont "むだあしだったぜ！"
+	para "おまえのせいだぞ！"
 
 	para "全部お前のせいだ！"
 	done
 
 BurnedTowerRival_WinText:
-	text "…ふん！"
+	text "<……>ふん！"
 
-	para "弱いやつとの戦いは"
-	line "きらいなんだ。"
+	para "これだから弱いや"
+	line "つと戦うのイヤなん"
+	cont "だついあそびすぎて"
+	cont "しまう"
 
 	para "やりがいが"
 	line "まるでないしな。"
 	done
 
 BurnedTowerRival_AfterText1:
-	text "…まあいい。"
+	text "<……>まあいいさ"
 
-	para "どうせ出会っても"
-	line "お前には伝説を"
-	cont "つかまえられない。"
+	para "おまえなんかに"
+	line "伝説の<POKEMON>つか"
+	cont "まえられるわけ"
+	cont "ないさ"
 	done
 
 BurnedTowerRival_LossText:
-	text "…ふん！"
+	text "<……>フン！"
 
-	para "弱いやつとの戦いは"
-	line "きらいなんだ。"
+	para "これだから弱いや"
+	line "つと戦うのイヤなん"
+	cont "だ時間のむだでしか"
+	cont "ないぜ"
 
 	para "時間のむだだな。"
 	done
 
 BurnedTowerRival_AfterText2:
-	text "ふん！"
+	text "ふん"
 
-	para "穴に落ちるなんて"
-	line "バカなやつだな！"
+	para "なにあななんかにお"
+	line "ちてんだドジなヤツ"
 
-	para "いい気味だぜ！"
+	para "ざまあみろ！"
 	done
 
 BurnedTowerEthan_BeforeText:
-	text "ヒビキ:<PLAYER>！"
-	line "ぼくも調べて"
-	cont "焼けたとうに来たん"
-	cont "だ。"
-	para "会ったついでだ、"
-	line "ぼくに実力を"
-	cont "試させてよ！"
+	text "ヒビキ："
+	line "<PLAYER>！ぼくも"
+	cont "しらべてやけたと"
+	cont "うにきたんだ。"
+	para "あ<KOUGEKI>ついで"
+	line "だぼくにみりょくを"
+	cont "ためさせてよ！"
 	done
 
 BurnedTowerEthan_WinText:
-	text "ヒビキ:うわあ…"
-	line "進化しても勝てない！"
+	text "ヒビキ：うわあ…"
+	line "進化してもか"
+	cont "てない！"
 	done
 
 BurnedTowerEthan_LossText:
-	text "ヒビキ:やったあ！"
-	line "ぼくも強くなったね！"
+	text "ヒビキ：や<KOUGEKI>あ！"
+	line "ぼくも強く"
+	cont "な<KOUGEKI>ね！"
 	done
 
 BurnedTowerEthan_AfterText:
-	text "ヒビキ:きみと戦う"
-	line "と"
-	cont "いつも燃えるよ！"
-	para "あっ、待ってーー"
-	line "足元がゆれてない？"
+	text "ヒビキ：きみと戦う"
+	line "といつももえるよ！"
+	para "あっま<TM>ーーあし"
+	line "もとがゆれてない？"
 	done
 
 BurnedTower1FEusineIntroText:
-	text "ミナキ:ぼくは"
-	line "ミナキという者だ。"
+	text "ミナキ「私は"
+	line "スイクンという"
+	cont "<POKEMON>を探してた"
+	cont "びをし<WATASHI>ミナキ"
+	cont "というものだ"
 
-	para "スイクンという"
-	line "ポケモンを追ってい"
-	cont "る"
+	para "きみは…"
 
-	para "きみは……？"
+	para "<PLAYER>というの"
+	line "かよろしく！"
 
-	para "<PLAYER>か！"
-	line "よろしくな！"
+	para "このやけたとうに"
+	line "スイクンがいると"
+	cont "いうはなしをきいて"
+	cont "や<TM>きたが<……>"
 
-	para "スイクンがこの"
-	line "焼けたとうにいると"
-	cont "聞いて来たんだ。"
+	para "い<KOUGEKI>いどこに"
+	line "いるのやら…"
 
-	para "だが一体どこに"
-	line "かくれているんだろ"
-	cont "う？"
+	para "だが一体どこにかく"
+	line "れ<WATASHI>んだろう？"
 	done
 
 BurnedTower1FEusineText:
-	text "ミナキ:スイクンが"
-	line "この焼けたとうに"
-	cont "いると聞いたんだ。"
+	text "ミナキ「このやけ"
+	line "たとうにスイクンが"
+	cont "いるというはなしを"
+	cont "きいてや<TM>きた"
+	cont "が<……>"
 
-	para "だが一体どこに"
-	line "かくれているんだろ"
-	cont "う？"
+	para "い<KOUGEKI>いどこに"
+	line "いるのやら…"
 	done
 
 BurnedTower1FMortyText:
-	text "マツバ:エンジュの"
-	line "リーダーとして"
-	cont "伝説を研究してる。"
+	text "マツバ「エンジュの"
+	line "ジムりーダーは"
+	cont "伝説の<POKEMON>と"
+	cont "いわれ<WATASHI>"
 
-	para "スイクン、エンテイ"
-	line "ライコウの伝説だ。"
+	para "スイクンエン"
+	line "テイライコウに"
+	cont "ついていろいろと"
+	cont "勉強しなければなら"
+	cont "ないんだ"
 
-	para "ミナキが来たので"
-	line "いっしょにこのとう"
-	cont "を"
-	cont "調べてるんだよ。"
+	para "ミナキくんがきて"
+	line "いるのでいっしょに"
+	cont "このとうをしらべよ"
+	cont "うと思<TM>ね"
 	done
 
 BurnedTower1F_MapEvents:

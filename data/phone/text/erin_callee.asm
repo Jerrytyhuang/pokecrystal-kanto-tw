@@ -1,69 +1,61 @@
 ErinAnswerPhoneText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "あ、やあ<PLAY_G>！"
+	para "あやあ<PLAY_G>！"
 	line "おはよう！"
 	done
 
 ErinAnswerPhoneDayText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "あ、やあ<PLAY_G>！"
+	para "あやあ<PLAY_G>！"
 	line "やっほー！"
 	done
 
 ErinAnswerPhoneNiteText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "あ、やあ<PLAY_G>！"
+	para "あやあ<PLAY_G>！"
 	done
 
 ErinGreetText:
 	text "<PLAY_G>！"
 
-	para "あたし、@"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "！"
-	line "おはよう！"
+	text "！おはよう！"
 	done
 
 ErinGreetDayText:
 	text "<PLAY_G>！"
 
-	para "あたし、@"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "！"
-	line "がんばってる？"
+	text "！がんば<TM>る？"
 	done
 
 ErinGreetNiteText:
 	text "<PLAY_G>！"
 
-	para "あたし、@"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "！"
-	line "まだおきてる？"
+	text "！まだ起きてる？"
 	done
 
 ErinGenericText:
-	text "ポケモンしっかり"
+	text "<POKEMON>しっかり"
 	line "育ててる？"
 
-	para "ねえ、@"
+	para "ねえ@"
 	text_ram wStringBuffer3
-	text "の"
-	line "@"
+	text "の@"
 	text_ram wStringBuffer4
-	text "ちょうし"
-	cont "がとってもいいの"
-	cont "よ！"
+	text "ちょうしがと<TM>も"
+	line "いいのよ！"
 	done

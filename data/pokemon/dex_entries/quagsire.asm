@@ -3,8 +3,8 @@
 
 	db   "全身はツルツルした"
 	next "ねんえきでおおわれ"
-	next "ている。泳ぐときに"
+	next "<WATASHI>。泳ぐときに"
 
 	page "川底に頭をぶつけて"
-	next "もまったく気にして"
+	next "もま<KOUGEKI>く気にして"
 	next "いない。@"

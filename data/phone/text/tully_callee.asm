@@ -1,66 +1,61 @@
 TullyAnswerPhoneText:
-	text "もしもし、おれ"
-	line "@"
+	text "もしもしおれ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、おはよう、"
+	para "ああおはよう"
 	line "<PLAY_G>。"
 	done
 
 TullyAnswerPhoneDayText:
-	text "もしもし、おれ"
-	line "@"
+	text "もしもしおれ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "この声は……"
+	para "このこえは<……>"
 	line "<PLAY_G>だよな？"
 	done
 
 TullyAnswerPhoneNiteText:
-	text "もしもし、おれ"
-	line "@"
+	text "もしもしおれ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
 	para "きっと<PLAY_G>"
 	line "だよな！"
 	done
 
 TullyGreetText:
-	text "もしもし！"
-	line "おれだ、@"
+	text "もしもし！おれだ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "おはよう！いい朝だ！"
+	para "おはよう！いいあ"
+	line "さだ！"
 	done
 
 TullyGreetDayText:
-	text "もしもし！"
-	line "おれだ、@"
+	text "もしもし！おれだ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "今日はまさに"
-	line "つりびよりだぜ！"
+	para "今日はまさにつりび"
+	line "よりだぜ！"
 	done
 
 TullyGreetNiteText:
-	text "もしもし！"
-	line "おれだ、@"
+	text "もしもし！おれだ@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "今夜はまさに"
+	para "こんやはまさに"
 	line "よづりびよりだ！"
 	done
 
 TullyGenericText:
-	text "旅のほうは"
-	line "どうだい？"
+	text "たびのほうはどう"
+	line "だい？"
 
-	para "おれのつりは"
-	line "たいりょうだぜ！"
+	para "おれのつりはたい"
+	line "りょうだぜ！"
 	done

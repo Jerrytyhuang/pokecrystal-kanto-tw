@@ -106,117 +106,114 @@ PokecomCenterAdminOfficeMobileComputer3:
 
 PokecomCenterAdminOfficeMobileScientist1Text:
 	text "ポケセンとモバイル"
-	line "は"
-	cont "とおくのひとや"
-	cont "しらない人とも"
+	line "は遠くのひとや"
+	cont "知らないひととも"
 
-	para "交換や対戦が"
-	line "できるように"
-	cont "つくられたんだ。"
+	para "交換や対戦がで"
+	line "きるようにつくられ"
+	cont "たんだ。"
 	done
 
 PokecomCenterAdminOfficeMobileScientist2Text:
 	text "はじめてケータイで"
-	line "つないだとき"
-	cont "かんどうしたかい？"
+	line "つないだときか"
+	cont "んどうし高い？"
 
-	para "初めてつないだとき"
-	line "うれしくて"
-	cont "ふるえちゃったよ！"
+	para "はじめてつないだと"
+	line "きうれしくてふるえ"
+	cont "ちゃ<KOUGEKI>よ！"
 	done
 
 PokecomCenterAdminOfficeMobileScientist3Text:
-	text "むせん通信の"
-	line "しんぽのおかげで"
-	cont "こんなに大きな"
-	cont "しせつができたんだ。"
+	text "むせん通信のしんぽ"
+	line "のおかげでこんなに"
+	cont "大きなしせつがで"
+	cont "きたんだ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text:
 	text "モバイルアダプタを"
-	line "使うときの"
-	cont "注意がいっぱい……"
+	line "つかうときの注意が"
+	cont "いっぱい<……>"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_PokeComClub:
-	text "ポケモンセンターの"
-	line "2かいには"
-	cont "クラブがあるよ。"
+	text "<POKEMON>センターの"
+	line "2かいにはクラブが"
+	cont "あるよ。"
 
 	para "そこでは"
 	line "モバイルアダプタで"
-	cont "とおくの友達と"
-	cont "あそべるんだ。"
+	cont "遠くの友達とあそべ"
+	cont "るんだ。"
 
 	para "相手とおなじ"
 	line "種類のアダプタが"
-	cont "ひつようだぞ。"
+	cont "必要だぞ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer1Text_MobileCenter:
 	text "トレードコーナーや"
-	line "ポケモンニュースは"
-	cont "モバイルに電話だ。"
+	line "<POKEMON>ニュースは"
+	cont "モバイルにで"
+	cont "んわだ。"
 
-	para "つなぐまえに"
-	line "とうろくをすませて"
-	cont "おくんだよ。"
+	para "つなぐまえにと"
+	line "うろくをすませてお"
+	cont "くんだよ。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text:
-	text "電話せつぞくの"
+	text "でんわせつぞくの"
 	line "注意がかいてある…"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 	text "ケータイとアダプタ"
-	line "を"
-	cont "しっかりつないでね。"
+	line "をしっかりつない"
+	cont "でね。"
 
 	para "でんぱのいい場所で"
-	line "使ってね。"
+	line "つか<TM>ね。"
 
-	para "通信中に"
-	line "きらないでね。"
+	para "通信ちゅうにきらな"
+	line "いでね。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
-	text "こみあっているとき"
-	line "は"
-	cont "つながりにくいかも。"
+	text "こみあっ<WATASHI>と"
+	line "きはつながりに"
+	cont "くいかも。"
 
-	para "少しおいてかけなお"
-	line "して"
+	para "すこしおいてか"
+	line "けなおして"
 
-	para "つながらないときは"
-	line "サポートへ"
-	cont "おといあわせいただ"
-	cont "くか"
+	para "つながらないと"
+	line "きはサポートへおと"
+	cont "いあわせいただくか"
 	cont "説明しょをみてね。"
 	done
 
 PokecomCenterAdminOfficeMobileComputer3Text:
-	text "かんりしつに"
-	line "メールがきている。"
-	cont "なかにかいてあるの"
-	cont "は…"
+	text "かんりしつにメール"
+	line "がき<WATASHI>。中にか"
+	cont "いてあるのは…"
 
-	para "<……> <……> <……>"
+	para "<……><……><……>"
 
 	para "ポケセンのスタッフ"
-	line "みなさんへ……"
+	line "みなさんへ<……>"
 
 	para "むせんでぜんこくの"
-	line "トレーナーが"
-	cont "つながりました。"
+	line "<TRAINER>がつなが"
+	cont "りました。"
 
-	para "これからもがんばり"
-	line "世界じゅうのみんな"
-	cont "が"
-	cont "つながるひを"
+	para "これからもがんば"
+	line "りせかいじゅうのみ"
+	cont "んながつながるひを"
 	cont "めざしましょう！"
 
-	para "<……> <……> <……>"
+	para "<……><……><……>"
 	done
 
 PokecomCenterAdminOfficeMobile_MapEvents:

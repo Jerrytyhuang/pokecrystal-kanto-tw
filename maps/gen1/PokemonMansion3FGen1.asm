@@ -87,9 +87,8 @@ PokemonMansion3FG1HoleTo2FScript:
 
 
 TrainerPokemonMansion3FG1ASeenText:
-	text "ここは"
-	line "めちゃくちゃひろい"
-	cont "なあ！"
+	text "<KOKO_WA>めちゃくちゃ"
+	line "広いなあ！"
 	done
 
 TrainerPokemonMansion3FG1ABeatenText:
@@ -97,49 +96,46 @@ TrainerPokemonMansion3FG1ABeatenText:
 	done
 
 TrainerPokemonMansion3FG1AAfterText:
-	text "あいぼうは どこへ"
-	line "いったんだろうな。"
+	text "あいぼうはどこへ"
+	line "い<KOUGEKI>んだろうな。"
 	done
 
 TrainerPokemonMansion3FG1BSeenText:
-	text "せんせいは"
-	line "昔ここに"
-	cont "すんでたのさ。"
+	text "先生は昔ここに"
+	line "すんでたのさ。"
 	done
 
 TrainerPokemonMansion3FG1BBeatenText:
-	text "ふう！"
-	line "強いなあ！"
+	text "ふう！強いなあ！"
 	done
 
 TrainerPokemonMansion3FG1BAfterText:
-	text "出られなくなったの"
-	line "か？あそこからとび"
-	cont "おりて みなよ！"
+	text "でられなくな<KOUGEKI>の"
+	line "か？あそこからと"
+	cont "びおりてみなよ！"
 	done
 
 PokemonMansion3FG1DiaryScriptText:
-	text "にっき:2がつ6か"
-	line "ミュウが 子供を"
+	text "にっき：2がつ6か"
+	line "ミュウが子供を"
 	cont "うんだ。"
-	para "その新しい命を"
-	line "ミュウツーと"
+	para "その新しいいの"
+	line "ちをミュウツーと"
 	cont "なづけた。"
 	done
 
 PokemonMansion3FG1SwitchText:
-	text "秘密の スイッチ！"
+	text "秘密のスイッチ！"
 	para "おしてみますか？"
 	done
 
 PokemonMansion3FG1SwitchPressedText:
-	text "おさずに"
-	line "いられるか！"
+	text "おさずにいられ"
+	line "るか！"
 	done
 
 PokemonMansion3FG1SwitchNotPressedText:
-	text "やっぱり"
-	line "やめよう！"
+	text "やっぱりやめよう！"
 	done
 PokemonMansion3FGen1_MapEvents:
 	db 0, 0 ; filler

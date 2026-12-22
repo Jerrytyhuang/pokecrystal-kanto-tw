@@ -374,116 +374,122 @@ NewBarkTown_RivalReturnsToTheShadowsMovement:
 	step_end
 
 NewBarkTownWelcomeText:
-	text "ウツギ「おお！"
-	line "きみが"
-	cont "カントーから来た"
-	cont "トレーナーだね？」"
+	text "ウツギ「おお！きみ"
+	line "がカントーからきた"
+	cont "<TRAINER>だね？」"
 	para "おめでとう！"
-	line "ジョウト地方への"
-	cont "第一歩だね！"
+	line "ジョウトちほうへの"
+	cont "だいいちほだね！"
 	para "ぼくがウツギ博士だ"
-	line "よ。"
-	cont "オーキド博士から"
-	cont "れんらくをもらって"
-	cont "ずっと待っていたよ。"
-	para "さあ、まずはぼくの"
-	line "研究所へ入ろう！"
+	line "よ。オーキド博士か"
+	cont "られんらくをも"
+	cont "ら<TM>ずっとま<TM>"
+	cont "いたよ。"
+	para "さあまずはぼくの"
+	line "研究所へはいろう！"
 	done
 
 NewBarkTownJohtoCardText:
-	text "<PLAYER>のカードが"
-	line "ジョウト仕様に"
-	cont "きりかわった！"
+	text "<PLAYER>のカード"
+	line "がジョウトしように"
+	cont "きりかわ<KOUGEKI>！"
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "かぎがかかっている。"
-	para "クリスは旅に"
-	line "出ているみたいだ。"
+	text "かぎがかか<TM>"
+	line "いる。"
+	para "クリスはたびにで"
+	line "<WATASHI>みたいだ。"
 	done
 
 Text_GearIsImpressive:
-	text "ウツギ博士の研究所"
-	line "は"
-	cont "すぐ北にあるよ。"
-	para "ポケモンの進化を"
-	line "研究しているすごい"
+	text "あらかっこいい"
+	line "ポケギアね！"
+	cont "お母さんにか<TM>も"
+	cont "ら<KOUGEKI>の？"
+	para "<POKEMON>の進化を"
+	line "研究し<WATASHI>すごい"
 	cont "博士なんだ！"
 	done
 
 Text_WaitPlayer:
-	text "待って、<PLAY_G>！"
+	text "あっ！<PLAY_G>"
 	done
 
 Text_WhatDoYouThinkYoureDoing:
-	text "何をする気だい？"
+	text "一人でどこいく"
+	line "の！？"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "ポケモンも持たずに"
-	line "外に出るのは危険よ！"
-	para "次の街へ行く道の"
-	line "草むらからは"
-	cont "野生のポケモンが"
-	cont "飛び出してくるのよ。"
+	text "もう！<POKEMON>も"
+	line "たずに道路にいくな"
+	cont "んてあぶないよ！"
+	para "となりまちまでは"
+	line "野生の<POKEMON>が"
+	cont "とびだす草むらばか"
+	cont "りなんだから"
 	done
 
 Text_YourMonIsAdorable:
-	text "わあ！かわいい"
-	line "ポケモンね！"
-	cont "私も欲しいな！"
+	text "あら！かわいい"
+	line "<POKEMON>！あたしも"
+	cont "ほしいなあ"
 	done
 
 Text_TellMomIfLeaving:
-	text "やあ、<PLAY_G>！"
-	line "また出発するのかい？"
-	para "気をつけてな！"
+	text "あら<PLAY_G>また"
+	line "でかけるの？"
+	para "でかけるときはお"
+	line "母さんにちゃんと"
+	cont "いわないとね！"
 	done
 
 Text_CallMomOnGear:
-	text "ポケギアでウツギ博"
-	line "士"
-	cont "に電話してきん今日"
-	cont "を"
-	cont "教えてあげてね。"
+	text "ポケギアがあればい"
+	line "つでもお母さんに"
 	done
 
 Text_ElmDiscoveredNewMon:
-	text "よお、<PLAYER>！"
+	text "よっ！<PLAYER>"
 	para "ウツギ博士が新しい"
-	line "ポケモンを発見した"
-	cont "らしいぞ。"
+	line "<POKEMON>見つけたん"
+	cont "だ<TM>な"
 	done
 
 NewBarkTownRivalText1:
-	text "<……>"
-	para "ここがあの有名な"
-	line "ウツギポケモン研究"
-	cont "所"
-	cont "なのか……"
+	text "<……><……><……>"
+	para "ここがゆうめいな"
+	line "ウツギ<POKEMON>"
+	cont "研究しょ<……>"
 	done
 
 NewBarkTownRivalText2:
-	text "……何を見てるのさ？"
+	text "<……>なんだよひと"
+	line "のことじろじろみて"
+	cont "んなよ"
 	done
 
 NewBarkTownSignText:
-	text "ワカバタウン"
+	text "<KOKO_WA>ワカバタウン"
+	line "はじまりをつげる"
+	cont "風がふくまち"
 	para "始まりの風がふく"
 	line "静かな町"
 	done
 
 NewBarkTownPlayersHouseSignText:
-	text "クリスの家"
+	text "<KOKO_WA><PLAYER>"
+	line "のいえ"
 	done
 
 NewBarkTownElmsLabSignText:
-	text "ウツギポケモン研究"
-	line "所"
+	text "ウツギ<POKEMON>"
+	line "研究しょ"
 	done
 
 NewBarkTownElmsHouseSignText:
-	text "ウツギ博士の家"
+	text "<KOKO_WA>ウツギのいえ"
 	done
 
 NewBarkTown_MapEvents:

@@ -1,38 +1,34 @@
 TiffanyAnswerPhoneText:
-	text "もしもし？"
-	line "@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>。"
+	para "あ<PLAY_G>。"
 	line "おはよう。"
 	done
 
 TiffanyAnswerPhoneDayText:
-	text "もしもし？"
-	line "@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>。"
+	para "あ<PLAY_G>。"
 	line "こんにちは。"
 	done
 
 TiffanyAnswerPhoneNiteText:
-	text "もしもし？"
-	line "@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>、"
-	line "こんばんは。"
+	para "あ<PLAY_G>こんば"
+	line "んは。"
 	done
 
 TiffanyGreetText:
 	text "<PLAY_G>？"
 
-	para "おはよう、わたし"
-	line "@"
+	para "おはよう私@"
 	text_ram wStringBuffer3
 	text "。"
 	done
@@ -40,8 +36,7 @@ TiffanyGreetText:
 TiffanyGreetDayText:
 	text "<PLAY_G>？"
 
-	para "やあ、わたし"
-	line "@"
+	para "やあ私@"
 	text_ram wStringBuffer3
 	text "。"
 	done
@@ -49,26 +44,25 @@ TiffanyGreetDayText:
 TiffanyGreetNiteText:
 	text "<PLAY_G>？"
 
-	para "こんばんは、わたし"
-	line "@"
+	para "こんばんは私@"
 	text_ram wStringBuffer3
 	text "。"
 	done
 
 TiffanyGenericText:
-	text "ポケモンたちは"
+	text "<POKEMON>たちは"
 	line "元気にしてる？"
 
 	para "毎日ちゃんと"
 	line "センターへつれて"
-	cont "いってあげてね。"
+	cont "い<TM>あげてね。"
 	cont "ムリさせないで。"
 
-	para "わたしの@"
+	para "私の@"
 	text_ram wStringBuffer4
 	text_start
-	line "が可愛くて元気"
-	cont "なのは、毎日"
-	cont "センターへいってる"
-	cont "からなのよ。"
+	line "がかわいくて元気な"
+	line "のは毎日センターへ"
+	cont "い<TM>るからな"
+	cont "のよ。"
 	done

@@ -80,56 +80,57 @@ SilphCo3FG1Door2Script:
 
 
 TrainerSilphCo3FG1ASeenText:
-	text "じゃまをするな、"
+	text "じゃまをするな"
 	line "ガキめ！"
 	done
 
 TrainerSilphCo3FG1ABeatenText:
-	text "参った"
-	line "ぜ！"
+	text "まい<KOUGEKI>ぜ！"
 	done
 
 TrainerSilphCo3FG1AAfterText:
 	text "ヒントをやろうか？"
-	line "カードキーがあれば"
-	cont "とびらが開くんだ！"
+	line "カードキーが"
+	cont "あればとびらが"
+	cont "ひらくんだ！"
 	done
 
 TrainerSilphCo3FG1BSeenText:
-	text "シルフ社よりも"
-	line "ロケット団の方が"
-	cont "好きなんだ！"
+	text "シルフしゃよりも"
+	line "<ROCKET>のほうが"
+	cont "すきなんだ！"
 	done
 
 TrainerSilphCo3FG1BBeatenText:
-	text "本当におれを"
-	line "たおしちまった！"
+	text "本当におれをたおし"
+	line "ちま<KOUGEKI>！"
 	done
 
 TrainerSilphCo3FG1BAfterText:
-	text "ふん……"
-	para "ロケット団に協力す"
-	line "ればポケモンの研究"
-	cont "をさせてくれるって"
-	cont "言われたのさ！"
+	text "ふん<……>"
+	para "<ROCKET>に"
+	line "協力すれば<POKEMON>"
+	cont "の研究をさせてく"
+	cont "れる<TM>いわれた"
+	cont "のさ！"
 	done
 
 SilphCo3FG1SilphWorkerMScriptText:
-	text "わたしはシルフ社の"
-	line "社員です。どうすれ"
-	cont "ばいいんだ？"
+	text "私はシルフしゃの"
+	line "しゃいんです。どう"
+	cont "すればいいんだ？"
 	done
 
 SilphCo3FG1SilphWorkerMScriptAfterText:
 	text "<PLAYER>！"
-	line "きみとポケモンに"
-	cont "助けられたよ！"
+	line "きみと<POKEMON>に"
+	cont "たすけられたよ！"
 	done
 
 SilphCo3FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキーで"
-	line "とびらが開いた！"
+	para "カードキーでと"
+	line "びらがひらいた！"
 	done
 
 SilphCo3FG1NeedCardKeyText:

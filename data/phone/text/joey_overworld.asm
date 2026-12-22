@@ -1,64 +1,65 @@
 JoeyAskNumber1Text:
-	text "なあ、電話番号"
-	line "教えてくれよ！"
+	text "なあ電話番号教えて"
+	line "くれよ！"
 
-	para "勝負したくなったら"
-	line "電話するからさ。"
+	para "勝負したくな<KOUGEKI>ら"
+	line "でんわするからさ。"
 
-	para "おれも新人だからお"
-	line "たがいはげみになる"
+	para "おれもしんじんだか"
+	line "らおたがいはげみ"
+	cont "になる"
 	done
 
 JoeyAskNumber2Text:
-	text "電話番号"
-	line "教えてくれるか？"
+	text "電話番号教えてくれ"
+	line "るか？"
 
-	para "負けっぱなしはイヤ"
-	line "だ！ぜったいまた"
+	para "まけっぱなしは"
+	line "イヤだ！絶対また"
 	cont "勝負しようぜ！"
 	done
 
 JoeyNumberAcceptedText:
-	text "うずうずしたら"
-	line "電話かけるぜ！"
+	text "うずうずしたらで"
+	line "んわかけるぜ！！"
 	done
 
 JoeyNumberDeclinedText:
-	text "まあ、いいか……"
+	text "まあいいか<……>"
 
-	para "でも次はぜったいに"
-	line "負けないからな！"
+	para "でもつぎは絶対に"
+	line "まけないからな！"
 	done
 
 JoeyPhoneFullText:
-	text "えっ、なんだって？"
+	text "えっなんだ<TM>？"
 	line "電話帳いっぱいだ"
 	done
 
 JoeyRematchText:
-	text "待ってたぜ！"
-	line "今すぐ勝負だ！"
+	text "ま<TM>たぜ！今すぐ"
+	line "勝負だ！"
 	done
 
 JoeyPackFullText:
-	text "おっと待てよ！"
+	text "おっとまてよ！"
 	line "バッグがいっぱいだ"
 
-	para "しょうがないな、"
-	line "また今度やるぜ。"
+	para "しょうがないなまた"
+	line "いまたびやるぜ。"
 	done
 
 JoeyRematchGiftText:
-	text "また負けたか……"
+	text "また負けたか<……>"
 
-	para "まちがいねえ、お前"
-	line "すごく強いぜ。"
+	para "町がいねえおまえす"
+	line "ごく強いぜ。"
 
-	para "何度も負けてたら"
-	line "だんだんすっきり"
+	para "なんども負けてた"
+	line "らだんだんすっきり"
 	cont "してきたよ！"
 
-	para "ほら、これやるぜ。"
+	para "ほらこれやるぜ。"
 	line "これで強くなれよ。"
 	cont "おれも強くなるさ！"
 	done

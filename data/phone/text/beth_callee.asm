@@ -1,48 +1,44 @@
 BethAnswerPhoneText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あら、<PLAY_G>。"
+	para "あら<PLAY_G>。"
 	line "おはよう。"
 
 	para ""
 	done
 
 BethAnswerPhoneDayText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あら、やあ"
+	para "あらやあ"
 	line "<PLAY_G>。"
 	done
 
 BethAnswerPhoneNiteText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あら、<PLAY_G>。"
+	para "あら<PLAY_G>。"
 	line "こんばんは。"
 	done
 
 BethGreetText:
-	text "おはよう、"
+	text "おはよう"
 	line "<PLAY_G>！"
 
-	para "あたし、@"
+	para "あたし@"
 	text_ram wStringBuffer3
-	text "。"
-	line "まだねむいの？"
+	text "。まだねむいの？"
 	done
 
 BethGreetDayText:
-	text "<PLAY_G>、やあ！"
-	line "あたし、@"
+	text "<PLAY_G>やあ！"
+	line "あたし@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -50,24 +46,27 @@ BethGreetDayText:
 	done
 
 BethGreetNiteText:
-	text "やあ、<PLAY_G>。"
+	text "やあ<PLAY_G>。"
 	line "こんばんは。"
 
-	para "あたし、@"
+	para "あたし@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "まだおきてるかし"
-	line "ら。"
+	para "まだ起きてるか"
+	line "しら。"
 	done
 
 BethGenericText:
-	text "あなたポケモンセン"
-	line "ターよくいくほう？"
+	text "あなた"
+	line "<POKEMON>センター"
+	cont "よくいくほう？"
 
-	para "あたしは毎日よ。ポ"
-	line "ケモンのけんこうを"
+	para "あたしは毎日よ。"
+	line "<POKEMON>のけん"
+	cont "こうを"
 
-	para "きづかうのがトレー"
-	line "ナーのきほんよ。"
+	para "きづかうのが"
+	line "<TRAINER>のきほ"
+	cont "んよ。"
 	done

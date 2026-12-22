@@ -6,5 +6,5 @@
 	next "気までゆらゆらゆれ"
 
 	page "出したら全力で戦う"
-	next "準備が整った合図"
+	next "準備が整<KOUGEKI>合図"
 	next "だ。@"

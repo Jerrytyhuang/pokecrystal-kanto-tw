@@ -33,38 +33,42 @@ Route18Sign:
 	jumptext Route18SignText
 
 BirdKeeperBorisSeenText:
-	text "ポケモンを探すなら"
-	line "草むらをあるこうね"
+	text "<POKEMON>さがしの"
+	line "コツは草むら見つけ"
+	cont "たらまず入<TM>みる"
+	cont "ことだね！"
 	done
 
 BirdKeeperBorisBeatenText:
-	text "あららっ！"
+	text "ひー！"
 	done
 
 BirdKeeperBorisAfterBattleText:
-	text "強いから勝負が"
-	line "楽しいんだろうね。"
+	text "きみぐらいつよけ"
+	line "れば対戦するのも"
+	cont "楽しいでしょ"
 	done
 
 BirdKeeperBobSeenText:
-	text "サイクリングロード"
-	line "は"
-	cont "タマムシへのちかみ"
-	cont "ち。"
+	text "サイクりングロード"
+	line "がタマムシへのちか"
+	cont "みちだよね！"
 	done
 
 BirdKeeperBobBeatenText:
-	text "……ふうっ！"
+	text "<……><……>ふう！"
 	done
 
 BirdKeeperBobAfterBattleText:
-	text "自転車がないと"
-	line "このちかみちは"
-	cont "とおれないんだよ。"
+	text "自転車持<TM>ないか"
+	line "らちかみちつか"
+	cont "えないんだけどね"
 	done
 
 Route18SignText:
-	text "18ばん道路"
+	text "<KOKO_WA>18ばん道路"
+	line "タマムシシティ<……>"
+	cont "セキチクシティ"
 
 	para "タマムシシティ ー"
 	line "セキチクシティ"

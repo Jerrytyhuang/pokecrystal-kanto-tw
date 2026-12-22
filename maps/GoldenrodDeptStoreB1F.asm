@@ -74,29 +74,34 @@ GoldenrodDeptStoreB1FUltraBall:
 	itemball ULTRA_BALL
 
 GoldenrodDeptStoreB1FBlackBelt1Text:
-	text "おいガキ！"
-	line "じゃまだぞ！"
-	para "おれたちは裏で働く"
-	line "のがポリシーなんだ！"
+	text "こらこら仕事のじゃ"
+	line "まするなよだれも"
+	cont "みてないときには"
+	cont "たらくそれがオレ"
+	cont "たちのポりシー！"
+	para "おれたちは裏で"
+	line "働くのがポリシー"
+	cont "なんだ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt2Text:
-	text "見られてると"
-	line "やる気がなくなるぜ。"
+	text "人にみられてちゃに"
+	line "もつをはこぶ"
+	cont "元気なくなるぜあっ"
+	cont "ちい<KOUGEKI>い<KOUGEKI>！"
 	para "さっさと帰れ！"
 	done
 
 GoldenrodDeptStoreB1FBlackBelt3Text:
-	text "おっはー！"
-	line "おっはー！"
-	para "落ちてる物はゴミだ。"
-	cont "欲しけりゃ持って"
-	cont "いけよ！"
+	text "エッホエッホ"
+	para "おちてるのはがらく"
+	line "たばかりほしけりゃ"
+	cont "持<TM>いきな！"
 	done
 
 GoldenrodDeptStoreB1FMachokeText:
-	text "ゴーリキー「ゴーリ！"
-	line "」"
+	text "ゴーりキー「ごごご"
+	line "おお！"
 	done
 
 GoldenrodDeptStoreB1F_MapEvents:

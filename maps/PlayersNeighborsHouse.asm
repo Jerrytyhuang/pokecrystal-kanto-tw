@@ -45,54 +45,48 @@ PlayersNeighborsHouseRadioScript:
 	end
 
 PlayersNeighborsDaughterText:
-	text "ピカチュウって"
-	line "進化するポケモンな"
-	cont "の"
-	para "ウツギ博士の発見"
-	line "には おどろいたわ。"
-	para "進化の 研究で"
-	line "ゆうめい なのよ。"
+	text "ピカチュウ<TM>しん"
+	line "かする<POKEMON>なの"
+	para "ウツギ博士の発見に"
+	line "はおどろいたわ。"
+	para "進化の研究でゆうめ"
+	line "いなのよ。"
 	para "…はぁ…"
-	para "わたしも博士みたい"
-	line "な"
-	cont "研究しゃに"
-	cont "なりたい なぁ…"
+	para "私も博士みたいな"
+	line "研究者になりたい"
+	cont "なぁ…"
 	done
 
 PlayersNeighborText:
-	text "むすめがウツギ博士"
-	line "の"
-	cont "じょしゅになりたい"
-	cont "って"
-	para "本当に ポケモンが"
-	line "すき なのよ！"
-	para "まあ、"
-	line "わたしも"
-	cont "すきだけど！"
+	text "むすめがウツギ"
+	line "博士のじょしゅに"
+	cont "なりたい<TM>"
+	para "本当に<POKEMON>が"
+	line "すきなのよ！"
+	para "まあ私もすきだ"
+	line "けど！"
 	done
 
 PlayerNeighborRadioText1:
 	text "オーキド博士の"
-	line "ポケモン こうざ！"
-	cont "また つぎも"
-	cont "きいてね！"
+	line "<POKEMON>こうざ！"
+	cont "また次も聞いてね！"
 	done
 
 PlayerNeighborRadioText2:
-	text "ポケモン"
-	line "チャンネル！"
+	text "<POKEMON>チャンネル"
+	line "！"
 	done
 
 PlayerNeighborRadioText3:
-	text "相手は ディージェ"
-	line "イクルミ"
+	text "相手は"
+	line "ディージェイクルミ"
 	cont "でした！"
 	done
 
 PlayerNeighborRadioText4:
-	text "ポケモン！"
-	line "ポケモン"
-	cont "チャンネル…"
+	text "<POKEMON>！<POKEMON>"
+	line "チャンネル…"
 	done
 
 PlayersNeighborsHouse_MapEvents:

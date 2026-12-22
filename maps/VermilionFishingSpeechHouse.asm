@@ -16,30 +16,29 @@ FishingDudesHouseBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 FishingDudeText:
-	text "オレはつり今日だい"
-	line "の"
+	text "オレはつり兄弟の"
 
 	para "一番うえのあにさ。"
 	line "いかりのみずうみの"
 
-	para "つりめいじんにあっ"
-	line "たか"
-	cont "世界いちおおきな"
+	para "つりめいじんに"
+	line "あ<KOUGEKI>かせかいいち"
+	cont "大きな"
 
-	para "コイキングを見るの"
-	line "が"
-	cont "かれのゆめなんだ。"
+	para "コイキングをみるの"
+	line "がかれのゆめな"
+	cont "んだ。"
 
-	para "つりあげたら"
-	line "みせてあげるといい"
-	cont "ぞ。"
+	para "つりあげたら見せて"
+	line "あげるといいぞ。"
 	done
 
 FishingDudesHousePhotoText:
-	text "つりをしている人の"
-	line "写真だ……"
+	text "つりをし<WATASHI>ひと"
+	line "の写真だ<……>"
 
-	para "たのしそうにみえる。"
+	para "たのしそうに"
+	line "みえる。"
 	done
 
 VermilionFishingSpeechHouse_MapEvents:

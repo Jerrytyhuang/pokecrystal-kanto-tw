@@ -12,8 +12,8 @@ UndergroundPathRoute8G1GirlScript:
 
 UndergroundPathRoute8G1GirlScriptText:
 	text "タマムシのデパート"
-	line "は品ぞろえがすごい"
-	cont "よ！"
+	line "はしなぞろえが"
+	cont "すごいよ！"
 	done
 UndergroundPathRoute8Gen1_MapEvents:
 	db 0, 0 ; filler

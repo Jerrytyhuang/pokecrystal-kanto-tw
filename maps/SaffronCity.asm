@@ -106,19 +106,22 @@ SaffronCityMartSign:
 	jumpstd MartSignScript
 
 SaffronCityLass1Text:
-	text "ここにものまねが"
-	line "とくいな女の子が"
-	cont "すんでいるのよ。"
+	text "<KOKO_WA>モノマネが"
+	line "じょうずな女の子の"
+	cont "おうちなの"
 
-	para "はなしかけた人の"
-	line "まねをするから"
-	cont "ちょっとこんらんす"
-	cont "るわ"
+	para "人のマネしてしゃ"
+	line "べるからはなしを"
+	cont "するとこんらんし"
+	cont "ちゃうわ"
 	done
 
 SaffronCityLass1Text_ReturnedMachinePart:
-	text "ものまねむすめ、"
-	line "かなしそうなの。"
+	text "モノマネじょうずの"
+	line "女の子大切に"
+	cont "していたピッピに"
+	cont "んぎょうをなくして"
+	cont "こま<TM>いたわ"
 
 	para "お気に入りのピッピ"
 	line "にんぎょうをなくし"
@@ -126,111 +129,117 @@ SaffronCityLass1Text_ReturnedMachinePart:
 	done
 
 SaffronCityPokefanMText:
-	text "ジョウトからきたの？"
+	text "ジョウトからきたの"
+	line "かい？"
 
-	para "リニアがうごけば"
-	line "すぐにかえれるのに"
-	cont "ね。"
+	para "りニアがうごけば"
+	line "すぐジョウトにか"
+	cont "えれるのにね！"
 	done
 
 SaffronCityPokefanMText_ReturnedMachinePart:
-	text "ジョウトからきたの？"
+	text "ジョウトからきたの"
+	line "かい？"
 
-	para "リニアにのれば"
-	line "すぐにかえれるね。"
+	para "りニアにのれば"
+	line "あっというまに"
+	cont "ジョウトへかえれ"
+	cont "るね！"
 	done
 
 SaffronCityCooltrainerMText:
-	text "勝負したくて"
-	line "ジムにいったのに…"
-	cont "…"
+	text "さあジム<TRAINER>"
+	line "と戦うぞ！<TM>ジム"
+	cont "に入<KOUGEKI>ら<……>"
 
-	para "となりのつかわれて"
-	line "いないふるいジムに"
-	cont "まちがえてはいった"
-	cont "の。"
+	para "今はや<TM>いないと"
+	line "なりのジムには"
+	cont "いっちゃ<KOUGEKI><……>"
+	cont "ちょっとはずか"
+	cont "しか<KOUGEKI>よ<……>"
 
-	para "はずかしかったわ。"
+	para "はずかしか<KOUGEKI>わ。"
 	done
 
 SaffronCityCooltrainerFText:
-	text "ここがポケモングッ"
-	line "ズで"
+	text "<KOKO_WA>"
+	line "<POKEMON>グッズで"
 	cont "ゆうめいな"
-	cont "シルフカンパニーだ。"
+	cont "シルフカンパニー！"
 
-	para "昔ロケットだんが"
-	line "のっとろうとした"
-	cont "かいしゃだよ。"
+	para "だから昔ロケット"
+	line "団にねらわれたの"
 	done
 
 SaffronCityFisherText:
-	text "もぐ…もぐ…"
+	text "もぐもぐ<……>"
 
-	para "発電所でなにか"
-	line "たいへんなことがあ"
-	cont "った"
+	para "発電所タイへンらし"
+	line "いねえもぐもぐ<……>"
 
 	para "もぐ…もぐ…"
 	done
 
 SaffronCityFisherText_ReturnedMachinePart:
-	text "らしいよ。もぐ…"
-	line "もぐ…"
+	text "もぐもぐ<……>"
 
-	para "もぐ…もぐ…"
-	line "発電所でまえに"
+	para "発電所タイへン"
+	line "だ<KOUGEKI>らしいねえー"
+	cont "もぐもぐ<……>おなか"
+	cont "いっぱい<……>！"
 
-	para "大事けんがあったん"
+	para "大事けんがあ<KOUGEKI>ん"
 	line "だ"
 	cont "もぐ…もぐ…"
 	done
 
 SaffronCityYoungster1Text:
-	text "ふあ、ごちそうさま！"
-	cont "はじめてのろじうら"
-	cont "は"
+	text "はじめて入るろじ"
+	line "うら<TM>ちょっと"
+	cont "ワクワクするよね！"
 	done
 
 SaffronCityYoungster2Text:
-	text "なんだかどきどきす"
-	line "るわ"
+	text "<TRAINER>が"
+	line "たくさんあつまる"
+	cont "<TRAINER>ハウスっ"
+	cont "てたてものが"
 	cont "トキワシティに"
-
-	para "トレーナーハウスが"
-	line "ある"
-	cont "かく力トレーナーが"
+	cont "あるんだ<TM>！"
 	done
 
 SaffronCityLass2Text:
-	text "あつまっているんだ。"
-	cont "わたしたちのまちが"
+	text "ラジオばんぐみで"
+	line "この町がしょうか"
+	cont "いされたのよ！"
 
-	para "ラジオにでたんだ。"
-	line "ほめられるとうれし"
-	cont "い"
-	cont "けどちょっとてれる"
-	cont "ね。"
+	para "すんでる町をほめ"
+	line "られる<TM>ちょっと"
+	cont "くすぐ<KOUGEKI>いね！"
 	done
 
 SaffronCitySignText:
-	text "ヤマブキシティ"
+	text "<KOKO_WA>ヤマブキシ"
+	line "ティヤマブキきんい"
+	cont "ろかがやきのいろ"
 
 	para "こんじきにかがやく"
 	line "しょうぎょうのまち"
 	done
 
 SaffronGymSignText:
-	text "ヤマブキ"
-	line "ポケモンジム"
-	cont "リーダー ナツメ"
+	text "ヤマブキシティ"
+	line "<POKEMON>ジム"
+	cont "りーダーナツメ"
+	cont "エスパーレディ"
 
 	para "エスパーマスター！"
 	done
 
 FightingDojoSignText:
-	text "ようこそ！"
-	line "かくとうどうじょう"
+	text "どなたでもどー"
+	line "じょーかくとうどう"
+	cont "じょう！"
 	done
 
 SilphCoSignText:
@@ -239,13 +248,13 @@ SilphCoSignText:
 	done
 
 MrPsychicsHouseSignText:
-	text "エスパーおやじのい"
-	line "え"
+	text "エスパーおや"
+	line "じのいえ"
 	done
 
 SaffronCityMagnetTrainStationSignText:
-	text "ヤマブキシティ"
-	line "リニアえき"
+	text "<KOKO_WA>ヤマブキり"
+	line "ニアのえき"
 	done
 
 SaffronCity_MapEvents:

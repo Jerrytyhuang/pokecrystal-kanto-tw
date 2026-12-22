@@ -1,70 +1,68 @@
 WadeAnswerPhoneText:
-	text "もしもし？"
-	line "@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>！"
+	para "あ<PLAY_G>！"
 	line "おはよう！"
 	done
 
 WadeAnswerPhoneDayText:
-	text "もしもし？"
-	line "@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>！"
+	para "あ<PLAY_G>！"
 	done
 
 WadeAnswerPhoneNiteText:
-	text "もしもし？"
-	line "@"
+	text "もしもし？@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>！"
+	para "あ<PLAY_G>！"
 	line "こんばんは！"
 	done
 
 WadeGreetText:
-	text "<PLAY_G>おはよう！"
+	text "<PLAY_G>おは"
+	line "よう！"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "いい天気だよね？"
+	text "。いい天気だよね？"
 	done
 
 WadeGreetDayText:
-	text "<PLAY_G>こんにちは！"
+	text "<PLAY_G>こんに"
+	line "ちは！"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "いい天気だよね？"
+	text "。いい天気だよね？"
 	done
 
 WadeGreetNiteText:
-	text "こんばんは<PLAY_G>"
+	text "こんばんは"
+	line "<PLAY_G>"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "まだおきてる？"
+	text "。まだ起きてる？"
 	done
 
 WadeGenericText:
-	text "きみのポケモンは"
+	text "きみの<POKEMON>は"
 	line "元気にしてる？"
 
-	para "ぼくのポケモンは"
-	line "元気すぎてこまるよ。"
+	para "ぼくの<POKEMON>は"
+	line "元気すぎてこま"
+	cont "るよ。"
 
-	para "なかでも@"
+	para "中でも@"
 	text_ram wStringBuffer4
 	text_start
-	line "が一番たいへんで"
-	cont "遊ぶだけでぼくが"
+	line "が一番大変で"
+	line "遊ぶだけでぼくが"
 	cont "くたくたになるよ。"
 	done

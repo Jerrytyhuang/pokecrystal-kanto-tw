@@ -234,11 +234,15 @@ Movement_NinjaSpin:
 	step_end
 
 JanineText_DisappointYou:
-	text "フフフフ……"
+	text "ふふふ<……>"
+	line "残念だ<KOUGEKI>わね<……>"
 
-	para "残念だったわね……"
+	para "<TM>いうのは"
+	line "ウソー！"
 
-	para "うそよーだ！"
+	para "あたいがホンモノ！"
+	line "セキチクジムの"
+	cont "アンズよ！"
 
 	para "わたしが本物よ！"
 
@@ -247,126 +251,143 @@ JanineText_DisappointYou:
 	done
 
 JanineText_ToughOne:
-	text "アンズ:お見事ね"
-	line "あなたの勝ちよ……"
+	text "アンズ「強いねあ"
+	line "んた！負けたよか"
+	cont "んぺきに<……>"
 
-	para "ピンクバッジを"
-	line "受け取りなさい！"
+	para "ほらこれ"
+	line "持<TM><TM>！"
+	cont "ピンクバッジよ！"
 	done
 
 Text_ReceivedSoulBadge:
-	text "<PLAYER>は"
-	line "ピンクバッジを得た！"
+	text "<PLAYER>はアンズ"
+	line "からピンクバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 JanineText_ToxicSpeech:
-	text "アンズ:強いわね！"
-	line "特別なプレゼントを"
-	cont "あげるわ！"
+	text "アンズ「あんた"
+	line "強いね！特別に"
+	cont "これあげるわ！"
 
-	para "どくどくは相手を"
-	line "どんどん重くなる"
-	cont "もうどく状態にする"
-	cont "技よ。"
+	para "強いどくで相手の"
+	line "体力をうばうどくど"
+	cont "く<TM>わざよ！"
 	done
 
 JanineText_ApplyMyself:
-	text "アンズ:わたしも"
-	line "もっと修行しなきゃ！"
+	text "アンズ「もっと"
+	line "修行してもっと"
+	cont "もっと強くなるわ！"
 
-	para "お父様やあなたより"
-	line "強くなってみせるわ！"
+	para "あたいのちちうえに"
+	line "もあんたにもまけな"
+	cont "いようにね！"
 	done
 
 LassAliceBeforeText:
-	text "フフフッ！"
+	text "ふふっ！"
+	line "私がりーダーの"
+	cont "アンズ<……>"
+	cont "なーんて！ひっか"
+	cont "か<KOUGEKI>わね！"
 
 	para "わたしがジムリーダ"
 	line "ー"
 	cont "のアンズよ！"
 
 	para "なーんてね！"
-	line "ひっかかったわね！"
+	line "ひっかか<KOUGEKI>わね！"
 	done
 
 LassAliceBeatenText:
-	text "だまされたわね……"
+	text "うまくだませたの"
+	line "に<……>！"
 	done
 
 LassAliceAfterText:
-	text "どうやって本物を"
-	line "見分けるのかしら？"
+	text "だれがほんものの"
+	line "りーダーかみわけら"
+	cont "れるかしら？"
 	done
 
 LassLindaBeforeText:
 	text "だまされたわね！"
-	line "ハハハッ！"
+	line "あははははっ！"
 	done
 
 LassLindaBeatenText:
-	text "うっ……負けた……"
-	line "やるわね……"
+	text "負けた<……>！"
+	line "強いわこのひと！"
 	done
 
 LassLindaAfterText:
-	text "どう？わたしの変装"
-	line "かんぺきでしょ？"
+	text "どう？私のへんそ"
+	line "うそっくりだ<KOUGEKI>"
+	cont "でしょ！"
 	done
 
 PicnickerCindyBeforeText:
-	text "わたしがアンズよ！"
+	text "私がアンズ！よく"
+	line "わか<KOUGEKI>わねっ！"
+	cont "勝負よっ！"
 
-	para "どうして本物だって"
-	line "わかったのかしら？"
+	para "どうして本物だ<TM>"
+	line "わか<KOUGEKI>のかしら？"
 
 	para "勝負しましょう！"
 	done
 
 PicnickerCindyBeatenText:
-	text "くやしいっ！"
-	line "勝ちたかったのに！"
+	text "<……>くやしい！"
+	line "かちたか<KOUGEKI>わっ！"
 	done
 
 PicnickerCindyAfterText:
-	text "もうそろそろ"
-	line "つかれたころかしら。"
+	text "もうそろそろつか"
+	line "れてきたようね！"
 	done
 
 CamperBarryBeforeText:
-	text "ワハハハハ！"
+	text "わっはっはっ！"
 
-	para "そうよ！"
-	line "わたしがアンズよ！"
+	para "そうだよ！ボクが"
+	line "アンズだよ！"
 	done
 
 CamperBarryBeatenText:
-	text "そっくりに変装した"
-	line "のに！くやしいわ！"
+	text "かんぺきなへ"
+	line "んそうだ<KOUGEKI>のに！"
+	cont "くやしいっ！"
 	done
 
 CamperBarryAfterText:
-	text "ねえ わたしの変装"
-	line "かわいいでしょ？"
+	text "けっこうかわいくへ"
+	line "んそうしてた"
+	cont "でしょ！"
 	done
 
 FuchsiaGymGuideText:
-	text "おーす！未来の王者！"
+	text "おーす！みらいの"
+	line "チャンピオン！"
 
-	para "おいおい まわりを"
-	line "よく見てみろよ！"
+	para "<……>おっと！よく"
+	line "みまわしてみなよ！"
+	cont "りーダーのアンズが"
+	cont "たくさんいるぜ！"
 
-	para "ここのトレーナー全"
-	line "員"
-	cont "アンズに変装してる。"
+	para "ほんものはだれか"
+	line "な！？"
 
-	para "いったいどれが"
+	para "い<KOUGEKI>いどれが"
 	line "本物のアンズかな？"
 	done
 
 FuchsiaGymGuideWinText:
-	text "いい勝負だったぜ"
-	line "ジョウトのトレーナ"
-	cont "ー"
+	text "素晴らしいた高い"
+	line "だ<KOUGEKI>ぜジョウトの"
+	cont "<TRAINER>！"
 	done
 
 FuchsiaGym_MapEvents:

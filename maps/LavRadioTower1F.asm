@@ -77,86 +77,109 @@ LavRadioTower1FReferenceLibrary: ; unreferenced
 
 LavRadioTower1FReceptionistText:
 	text "ようこそ！"
-	line "この階は自由に見学"
-	cont "を"
 	done
 
 LavRadioTower1FOfficerText:
-	text "すみません、今は"
-	line "1階のみ公開中です。"
+	text "けんがくは1かい"
+	line "フロアだけです"
 
 	para "ジョウトのラジオと"
-	line "うが"
-	cont "悪者にせんりょうさ"
-	cont "れて"
-	cont "警備を強化中です。"
+	line "うがあくにんに"
+	cont "せんりょうされたの"
+	cont "でけいびをきょうか"
+	cont "下のです！"
 	done
 
 LavRadioTower1FSuperNerd1Text:
-	text "ここで多くの人が"
-	line "働いています。"
+	text "たくさんの人が"
+	line "ラジオとうではたら"
+	cont "いてるんだ<TM>！"
 
-	para "いい番組を作ろうと"
-	line "がんばってますよ。"
+	para "面白いばんぐみを"
+	line "作るためにみんなが"
+	cont "んば<TM>るんだね！"
 	done
 
 LavRadioTower1FGentlemanText:
-	text "ああ、大変なことに！"
+	text "ああエライこっ"
+	line "ちゃー！"
 
-	para "発電所が止まって"
-	line "放送できないんだ。"
+	para "発電所がうごかない"
+	line "とラジオほうそうも"
+	cont "できなくなる！"
 
-	para "このままじゃ私の"
-	line "努力がみずのあわだ！"
+	para "せっかくラジオを"
+	line "始めたのにほうそ"
+	cont "うできなくな<KOUGEKI>ら"
+	cont "ワシゃあはめつじゃ"
+	cont "あー！"
 	done
 
 LavRadioTower1FGentlemanText_ReturnedMachinePart:
-	text "あ！発電所を直した"
-	line "発電所を直した"
-	cont "<PLAY_G>だね！"
+	text "おお！キミが発電所"
+	line "じけんをかいけつ"
+	cont "した<PLAY_G>か！"
 
-	para "おかげでクビになら"
-	line "ず"
-	cont "に済んだ！"
-	cont "大恩人だ！"
+	para "キミのおかげで"
+	line "ワシゃあクビにな"
+	cont "らずにすんだわい！"
+	cont "ほんとにたすか<KOUGEKI>"
+	cont "よっ！"
 
-	para "お礼にこれを"
-	line "受け取ってくれ。"
+	para "ワシの気持ちだ！"
+	line "これをうけと<TM>く"
+	cont "れたまえ！"
 	done
 
 LavRadioTower1FGentlemanText_GotExpnCard:
-	text "これでカントーの"
-	line "番組もきけるぞ。"
+	text "それがあれば新しい"
+	line "ラジオばんぐみをき"
+	cont "くことができるよう"
+	cont "になるぞ！がっはっ"
+	cont "はっはっはっはっ！"
 
 	para "ガハハハハ！"
 	done
 
 LavRadioTower1FSuperNerd2Text:
-	text "やあ！ぼくは"
-	line "音楽ディレクターさ！"
+	text "はあーい！ボクは"
+	line "音楽ばんぐみの"
+	cont "スーパーディ"
+	cont "レクター！"
 
-	para "おや？ポケギアで"
-	line "番組がきけないのか？"
+	para "<……>おやキミの"
+	line "ポケギアじゃ"
+	cont "残念だけどボクのば"
+	cont "んぐみをじゅしんで"
+	cont "きないね！"
 
-	para "拡張カードがあれば"
-	line "きけるようになるよ！"
+	para "グレードアップした"
+	line "ラジオカードをつ"
+	cont "ければきけるように"
+	cont "なるよ！"
 	done
 
 LavRadioTower1FSuperNerd2Text_GotExpnCard:
-	text "やあ！ぼくは"
-	line "音楽ディレクターさ！"
+	text "はあーい！ボクは"
+	line "音楽ばんぐみの"
+	cont "スーパーディ"
+	cont "レクター！"
 
-	para "流れるすてきな音楽"
-	line "は"
-	cont "ぼくの担当なのさ！"
+	para "美しいメロディを"
+	line "ながしてるのよ！"
+	cont "ヨロシクねっ！"
 
 	para "ラジオをつけて"
 	line "楽しんでね！"
 	done
 
 LavRadioTower1FDirectoryText:
-	text "1階:受付"
-	line "2階:営業部"
+	text "1かい<……>うけつけ"
+	line "2かい<……>えいぎょ"
+	cont "うぶ3かい<……>そう"
+	cont "むぶ4かい<……>せい"
+	cont "さくしつ5かい<……>"
+	cont "きょくちょうしつ"
 
 	para "3階:総務部"
 	line "4階:制作部"
@@ -165,19 +188,22 @@ LavRadioTower1FDirectoryText:
 	done
 
 LavRadioTower1FPokeFluteSignText:
-	text "20シーエイチ:ポケ"
-	line "モン"
-	cont "の笛の優しい音色"
+	text "きよらかなふえの"
+	line "ねいろで<POKEMON>"
+	cont "もうきうき！"
+	cont "チャンネル20！"
 
-	para "ポケモンも元気に！"
+	para "<POKEMON>も元気に！"
 	done
 
 LavRadioTower1FReferenceLibraryText:
-	text "たなにたくさんの"
+	text "<POKEMON>の"
 	line "シーディーとビデオ"
-	cont "がある。"
+	cont "がたくさんならんで"
+	cont "る！ばんぐみの"
+	cont "しりょうかな？"
 
-	para "ここは資料室"
+	para "<KOKO_WA>資料室"
 	line "みたいだ。"
 	done
 

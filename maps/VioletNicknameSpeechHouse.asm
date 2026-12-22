@@ -24,20 +24,23 @@ VioletNicknameSpeechHouseBirdScript:
 	end
 
 VioletNicknameSpeechHouseTeacherText:
-	text "すきなたべものの"
-	line "名前をつけるのよ。"
-	para "あ、ポケモンの"
-	line "ニックネームの"
-	cont "はなしよ。"
+	text "すきなたべもの"
+	line "の名前をつけてい"
+	cont "るのよ"
+	para "ウチのむすめが"
+	line "つけてる<POKEMON>の"
+	cont "ニックネームの"
+	cont "ことよ"
 	done
 
 VioletNicknameSpeechHouseLassText:
-	text "わたしのポッポは"
-	line "「いちご」なの！"
+	text "あたしの"
+	line "ポッポイチゴちゃ"
+	cont "ん<TM>なまえなの！"
 	done
 
 VioletNicknameSpeechHouseBirdText:
-	text "いちご「ピピッ！"
+	text "イチゴ「ぽっぽー！"
 	done
 
 VioletNicknameSpeechHouse_MapEvents:

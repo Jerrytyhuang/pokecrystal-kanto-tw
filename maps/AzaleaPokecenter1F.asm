@@ -26,42 +26,41 @@ AzaleaPokecenter1FPokefanFScript:
 	jumptextfaceplayer AzaleaPokecenter1FPokefanFText
 
 AzaleaPokecenter1FGentlemanText:
-	text "ポケモンに"
-	line "ひでんワザを"
-	para "おぼえさせてる？"
-	line "ひんしの"
-	cont "ポケモンでも"
+	text "<POKEMON>にひでん"
+	line "ワザをおぼえさせ"
+	cont "てる？"
+	para "ひんしの<POKEMON>で"
+	line "もつかえるんだぞ。"
 	done
 
 AzaleaPokecenter1FUnusedText: ; unreferenced
-	text "つ変えるんだぞ。"
-	line "ポケモンをパソコン"
-	cont "に"
-	cont "あずけるしくみを"
-	cont "つくったのは"
-	para "マサキさんってひと。"
-	cont "マサキのパソコンは"
-	cont "1つのボックスに"
+	text "<POKEMON>を<PC>"
+	line "にあずけるしくみを"
+	cont "作<KOUGEKI>のはマサキ"
+	cont "さん。"
+	para "マサキの<PC>は"
+	line "1つのボックスに20"
+	cont "ぴきあずけられる。"
 	done
 
 AzaleaPokecenter1FFishingGuruText:
-	text "20ぴきあずけられる"
-	line "マサキのパソコンは"
-	cont "1つのボックスに"
+	text "マサキの<PC>は"
+	line "1つのボックスに20"
+	cont "ぴきあずけられる。"
 	done
 
 AzaleaPokecenter1FPokefanFText:
-	text "20ぴきあずけられる"
-	para "ぼんぐりは"
-	line "知っているかい？"
-	cont "わってなかをくりぬ"
-	cont "き"
-	para "とくべつなしかけを"
-	line "つけると"
-	para "ポケモンがつかまる"
+	text "ぼんぐりは知<TM>い"
+	line "るかい？"
+	para "わ<TM>中をくりぬき"
+	line "特別なしかけを"
+	cont "つけると"
+	para "<POKEMON>がつかまる"
 	line "ボールになるんだ。"
-	cont "ボールができるまえ"
-	cont "は"
+	para "ボールができるまえ"
+	line "はみんなぼんぐりを"
+	cont "つか<TM>いたん"
+	cont "だよ。"
 	done
 
 AzaleaPokecenter1F_MapEvents:

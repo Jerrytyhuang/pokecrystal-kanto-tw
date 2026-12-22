@@ -1,69 +1,63 @@
 ParryNothingCanMatchText:
-	text "いまやなににもまけ"
-	line "ないオレの@"
+	text "いまやなににも"
+	line "まけないオレの@"
 	text_ram wStringBuffer4
-	text "いない"
-	cont "ぜ。"
+	text "いないぜ。"
 	done
 
 ParryDefeatedMonText:
-	text "そうそう、野生の"
-	line "たおしたんだぜ。"
-	cont "@"
+	text "そうそう野生の"
+	line "たおしたんだぜ。@"
 	text_ram wStringBuffer4
 	text "！"
 
-	para "まあいいんだけど、"
-	line "つかまえたかったな"
-	cont "あ。……"
+	para "まあいいんだけど"
+	line "つかまえたか<KOUGEKI>な"
+	cont "あ。<……>"
 	done
 
 ParryLostAMonText:
-	text "それに昨日もさ、"
-	line "野生の"
-	cont "@"
+	text "それにきのうもさ"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
 	para "つかまえるかたおす"
-	line "かまよってたらさ、"
+	line "かまよ<TM>たらさ"
 
-	para "よこからべつのやつ"
-	line "がつかまえちまっ"
-	cont "た！ったくもう！"
+	para "よこからべつの"
+	line "やつがつかまえ"
+	cont "ちま<KOUGEKI>！<KOUGEKI>く"
+	cont "もう！"
 	done
 
 ParryBattleRematchText:
 	text "いまオレと勝負した"
-	line "いとおもってるだろ"
-	cont "あたったか？"
+	line "いと思<TM>るだろあ"
+	cont "た<KOUGEKI>か？"
 
-	para "よし！それじゃあ"
-	line "@"
+	para "よし！それじゃあ@"
 	text_ram wStringBuffer5
-	text "であおう"
-	cont "ぜ！"
+	text "であおうぜ！"
 	done
 
 ParryHangUpText:
-	text "じゃあ、ひまなとき"
-	line "にまた電話してくれ"
-	cont "よ！"
+	text "じゃあひまなときに"
+	line "またでんわしてく"
+	cont "れよ！"
 	done
 
 ParryBattleWithMeText:
 	text "またこんど勝負しよ"
-	line "うぜ、いいだろ？"
+	line "うぜいいだろ？"
 	done
 
 ParryHaventYouGottenToText:
-	text "まだ"
-	line "@"
+	text "まだ@"
 	text_ram wStringBuffer5
-	text "につかな"
-	cont "いのか？"
+	text "につかないのか？"
 
 	para "ここでまつのは"
-	line "わるくないけど、"
-	cont "はやく勝負したいぜ"
+	line "悪くないけどはや"
+	cont "く勝負したいぜ"
 	done

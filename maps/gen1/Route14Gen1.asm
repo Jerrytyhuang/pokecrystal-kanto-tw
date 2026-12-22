@@ -61,122 +61,118 @@ Route14G1Sign:
 	jumptext Route14G1SignText
 
 TrainerRoute14G1ASeenText:
-	text "わざマシンを使って"
-	line "いい技を"
-	cont "覚えさせるんだ！"
+	text "わざマシンを"
+	line "つか<TM>いいわざを"
+	cont "おぼえさせるんだ！"
 	done
 
 TrainerRoute14G1ABeatenText:
-	text "まだ"
-	line "足りないか！"
+	text "まだたりないか！"
 	done
 
 TrainerRoute14G1AAfterText:
-	text "ひでんマシン持って"
-	line "るかその技はポケモ"
-	cont "ンがずっと忘れられ"
-	cont "ないぞ。"
+	text "ひでんマシン持<TM>"
+	line "るかそのわざは"
+	cont "<POKEMON>がずっと"
+	cont "わすれられないぞ。"
 	done
 
 TrainerRoute14G1BSeenText:
-	text "おれのとりポケモン"
-	line "は戦いの準備ばんた"
-	cont "んだぜ。"
+	text "おれのとり<POKEMON>"
+	line "はた高いの準備ばん"
+	cont "たんだぜ。"
 	done
 
 TrainerRoute14G1BBeatenText:
-	text "まだ準備"
-	line "不足だった！"
+	text "まだ準備ふあし"
+	line "だ<KOUGEKI>！"
 	done
 
 TrainerRoute14G1BAfterText:
-	text "もっと強い技を"
-	line "覚えさせないとね。"
+	text "もっと強いわざをお"
+	line "ぼえさせないとね。"
 	done
 
 TrainerRoute14G1CSeenText:
-	text "タマムシでわざマシ"
-	line "ンが売ってるぜ！で"
-	cont "もひでんマシンは"
-	cont "めったに手に入らね"
-	cont "え"
+	text "タマムシでわざ"
+	line "マシンがう<TM>"
+	cont "るぜ！でもひでん"
+	cont "マシンはめ<KOUGEKI>に"
+	cont "てにはいらねえ"
 	done
 
 TrainerRoute14G1CBeatenText:
-	text "あっ、"
-	line "ついてねえな！"
+	text "あっついてねえな！"
 	done
 
 TrainerRoute14G1CAfterText:
-	text "同じタイプの技を覚"
-	line "えさせるといりょく"
-	cont "が上がるんだぜ。"
+	text "おなじタイプの"
+	line "わざをおぼえさせ"
+	cont "るといりょくがあが"
+	cont "るんだぜ。"
 	done
 
 TrainerRoute14G1DSeenText:
-	text "とりポケモンに"
-	line "そらをとぶを"
-	cont "覚えさせてるかい？"
+	text "とり<POKEMON>に"
+	line "そらをとぶをおぼえ"
+	cont "させてるかい？"
 	done
 
 TrainerRoute14G1DBeatenText:
-	text "うち"
-	line "落とされた！"
+	text "うちおとされた！"
 	done
 
 TrainerRoute14G1DAfterText:
-	text "とりポケモンは"
+	text "とり<POKEMON>は"
 	line "おれのこいびとさ！"
 	done
 
 TrainerRoute14G1ESeenText:
-	text "伝説のポケモンのう"
-	line "わさを聞いたことが"
-	cont "あるかい？"
+	text "伝説の<POKEMON>の"
+	line "うわさをきいたこと"
+	cont "があるかい？"
 	done
 
 TrainerRoute14G1EBeatenText:
-	text "なんで？"
-	line "なんで負けたんだ？"
+	text "なんで？なんで"
+	line "負けたんだ？"
 	done
 
 TrainerRoute14G1EAfterText:
-	text "伝説の3ひきはどれ"
-	line "もすごいとりポケモ"
-	cont "ンなんだ。"
+	text "伝説の3ひきは"
+	line "どれもすごいとり"
+	cont "<POKEMON>なんだ。"
 	done
 
 TrainerRoute14G1FSeenText:
-	text "興味はないけどな、"
-	line "まあいいさ！"
-	cont "やってやろうぜ！"
+	text "興味はないけどなま"
+	line "あいいさ！や<TM>や"
+	cont "ろうぜ！"
 	done
 
 TrainerRoute14G1FBeatenText:
-	text "やっぱり"
-	line "そうか！"
+	text "やっぱりそうか！"
 	done
 
 TrainerRoute14G1FAfterText:
-	text "勝ちも負けも"
-	line "長い目で見れば"
-	cont "どうでもいいのさ！"
+	text "かちもまけも長い"
+	line "めでみればどうでも"
+	cont "いいのさ！"
 	done
 
 TrainerRoute14G1GSeenText:
-	text "急げ急げ。"
-	line "いけいけ"
-	cont "どんどん！"
+	text "いそげいそげ。"
+	line "いけいけどんどん！"
 	done
 
 TrainerRoute14G1GBeatenText:
-	text "あっ！負けた！あっ"
-	line "ち行け！"
+	text "あっ！負けた！"
+	line "あっちいけ！"
 	done
 
 TrainerRoute14G1GAfterText:
 	text "なんだなんだ？"
-	line "何の用だ？"
+	line "なんのようだ？"
 	done
 
 TrainerRoute14G1HSeenText:
@@ -186,19 +182,20 @@ TrainerRoute14G1HSeenText:
 	done
 
 TrainerRoute14G1HBeatenText:
-	text "なんだと？"
-	line "お前か！？"
+	text "なんだと？おまえ"
+	line "か！？"
 	done
 
 TrainerRoute14G1HAfterText:
-	text "ポケモン育てるのも"
-	line "大変だよな、兄弟。"
+	text "<POKEMON>育てるのも"
+	line "大変だよな兄弟。"
 	done
 
 TrainerRoute14G1ISeenText:
-	text "ここは道が広いから"
-	line "バイクを走らせるの"
-	cont "に最高なんだぜ！"
+	text "<KOKO_WA>みちが"
+	line "広いからバイクを"
+	cont "はしらせるのに"
+	cont "最高なんだぜ！"
 	done
 
 TrainerRoute14G1IBeatenText:
@@ -206,31 +203,31 @@ TrainerRoute14G1IBeatenText:
 	done
 
 TrainerRoute14G1IAfterText:
-	text "ポケモンをこんなに"
+	text "<POKEMON>をこんなに"
 	line "強く育てるとは"
 	cont "クールだぜ！"
-	para "力こそ正義！"
-	line "お前も分かるだろ！"
+	para "ちからこそまさよ"
+	line "し！おまえもわか"
+	cont "るだろ！"
 	done
 
 TrainerRoute14G1JSeenText:
-	text "ポケモン勝負か？"
+	text "<POKEMON>勝負か？"
 	line "クール！やろうぜ！"
 	done
 
 TrainerRoute14G1JBeatenText:
-	text "ふき飛"
-	line "ばされた！"
+	text "ふきひばされた！"
 	done
 
 TrainerRoute14G1JAfterText:
-	text "1対1ならどっちが勝"
-	line "つか分かる"
+	text "1たい1ならどっちが"
+	line "かつかわかる"
 	done
 
 Route14G1SignText:
-	text "14番道路"
-	line "西はセキチクシティ"
+	text "14<ROUTE>にしは"
+	line "セキチクシティ"
 	done
 Route14Gen1_MapEvents:
 	db 0, 0 ; filler

@@ -71,33 +71,35 @@ MrFujisHouseG1Pokedex:
 	jumptext MrFujisHouseG1PokedexText
 
 MrFujisHouseG1FujiQuestText:
-	text "フジ老人:"
+	text "フジろうじん:"
 	line "<PLAYER>。"
-	para "ポケモンへの愛がな"
-	line "ければずかんを完成"
-	cont "させるのも難しい"
-	cont "じゃろう。"
-	para "これがきっと"
-	line "役に立つはずじゃ。"
+	para "<POKEMON>へのあいが"
+	line "なければずかんを"
+	cont "完成させるのも"
+	cont "難しいじゃろう。"
+	para "これがきっとやくに"
+	line "たつはずじゃ。"
 	done
 
 MrFujisHouseG1FluteText:
-	text "ポケモンのふえを聞"
-	line "けばねむったポケモ"
-	cont "ンが目を覚ます"
-	para "ねむっているポケモ"
-	line "ンすべてに効くぞ。"
+	text "<POKEMON>のふえを"
+	line "きけばねむ<KOUGEKI>"
+	cont "<POKEMON>がめを"
+	cont "さます"
+	para "ねむっ<WATASHI>"
+	line "<POKEMON>すべてに"
+	cont "きくぞ。"
 	done
 
 MrFujisHouseG1NoRoomText:
-	text "持ち物が"
-	line "いっぱいじゃな！"
+	text "持ち物がいっぱい"
+	line "じゃな！"
 	done
 
 MrFujisHouseG1HelpedText:
-	text "フジ老人:"
-	line "わしのふえは"
-	cont "役に立っ取るかな？"
+	text "フジろうじん:"
+	line "わしのふえはやくに"
+	cont "たっとるかな？"
 	done
 
 MrFujisHouseG1PsyduckText:
@@ -105,32 +107,33 @@ MrFujisHouseG1PsyduckText:
 	done
 
 MrFujisHouseG1NidorinoText:
-	text "ニドリーノ:ガオ"
-	line "ー！"
+	text "ニドリーノ:"
+	line "ガオー！"
 	done
 
 MrFujisHouseG1SuperNerdScriptText:
-	text "おかしいわねフジさ"
-	line "ん留守みたい。どこ"
-	cont "へ行ったのかしら"
+	text "おかしいわねフジ"
+	line "さんるすみたい。ど"
+	cont "こへい<KOUGEKI>のかしら"
 	done
 
 MrFujisHouseG1LittleGirlScriptText:
-	text "ここは本当に"
-	line "フジ老人の家よ。"
-	para "とても優しい方な"
-	line "の！"
-	para "捨てられたり親のな"
-	line "いポケモンのお世話"
-	cont "よ！"
+	text "<KOKO_WA>本当にフジ"
+	line "ろうじんのいえよ。"
+	para "とても優しいほう"
+	line "なの！"
+	para "すてられたりおや"
+	line "のない<POKEMON>の"
+	cont "おせわよ！"
 	done
 
 MrFujisHouseG1PokedexText:
-	text "月刊ポケモン大プレ"
-	line "ゼントちゅうせん！"
-	para "おうぼ用紙は……"
-	para "ない！"
-	line "切り取られている！"
+	text "げっかん<POKEMON>"
+	line "だいプレゼントちゅ"
+	cont "うせん！"
+	para "おうぼようしは<……>"
+	para "ない！きりとられて"
+	line "いる！"
 	done
 MrFujisHouseEra1_MapEvents:
 	db 0, 0 ; filler

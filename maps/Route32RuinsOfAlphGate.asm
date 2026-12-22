@@ -18,26 +18,23 @@ Route32RuinsOfAlphGateYoungsterScript:
 	jumptextfaceplayer Route32RuinsOfAlphGateYoungsterText
 
 Route32RuinsOfAlphGateOfficerText:
-	text "アルフの いせき"
-	para "みて さわれる"
-	line "かんこう"
-	cont "スポット。"
-	para "よって いってね！"
+	text "アルフのいせき"
+	para "見てさわれるか"
+	line "んこうスポット。"
+	para "よ<TM>い<TM>ね！"
 	done
 
 Route32RuinsOfAlphGatePokefanMText:
-	text "いせき 研究？"
-	para "みらいの"
-	line "かがくしゃ"
-	cont "みたい だね。"
+	text "いせき研究？"
+	para "みらいのかがくしゃ"
+	line "みたいだね。"
 	done
 
 Route32RuinsOfAlphGateYoungsterText:
-	text "せきばんに"
-	line "えがある。"
-	para "うごかして"
-	line "みたけど"
-	cont "なんだろう な。"
+	text "せきばんにえが"
+	line "ある。"
+	para "うごかしてみたけど"
+	line "なんだろうな。"
 	done
 
 Route32RuinsOfAlphGate_MapEvents:

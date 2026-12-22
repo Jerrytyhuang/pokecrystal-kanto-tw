@@ -3,80 +3,77 @@ JoeyMonLookingSharperText:
 	text_ram wStringBuffer4
 	text_start
 	line "まえよりずっと"
-	cont "かっこいいんだぜ！"
+	line "かっこいいんだぜ！"
 
-	para "きみのてもちにもこ"
-	line "いつよりクールなポ"
-	cont "ケモンはいないだ"
-	cont "ろ！"
+	para "きみのてもちにも"
+	line "こいつよりクールな"
+	cont "<POKEMON>はいない"
+	cont "だろ！"
 	done
 
 JoeyDefeatedMonText:
 	text "そういえばこのまえ"
-	line "野生の"
-	cont "@"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "よゆうだったよ。"
-	line "ま、オレたちこんな"
-	cont "に強いしな！"
+	para "よゆうだ<KOUGEKI>よ。"
+	line "まオレたちこんなに"
+	cont "強いしな！"
 	done
 
 JoeyLostAMonText:
-	text "そういえば野生の"
-	line "@"
+	text "そういえば野生の@"
 	text_ram wStringBuffer4
-	text "をみた"
-	cont "ぞ！"
+	text "をみたぞ！"
 
-	para "つかまえようかとお"
-	line "もったけどやっぱり"
+	para "つかまえようかと"
+	line "思<KOUGEKI>けどやっぱり"
 
-	para "こいつをきわめる"
-	line "ことにしたんだ！"
+	para "こいつをきわめるこ"
+	line "とにしたんだ！"
 	done
 
 JoeyBattleRematchText:
-	text "こんど勝負しよう！"
+	text "こんど勝負しよ"
+	line "う！！"
 
-	para "こんどはちがうって"
+	para "こんどはちがう<TM>"
 	line "約束するぜ！"
 
-	para "オレ、@"
+	para "オレ@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるからな。"
+	line "でま<TM>るからな。"
 
-	para "ついたらこえかけて"
-	line "くれ"
+	para "ついたらこえか"
+	line "けてくれ"
 	done
 
 JoeyHangUpText:
-	text "よし、じゃあな！"
+	text "よしじゃあな！"
 	done
 
 JoeyDevisingStrategiesText:
-	text "いま"
-	line "@"
+	text "いま@"
 	text_ram wStringBuffer4
-	text "のわざを"
-	cont "研究してるんだ。"
+	text "のわざを研究してる"
+	line "んだ。"
 
-	para "いいのがおもいつい"
-	line "たらまた勝負しよう"
-	cont "ぜ！"
+	para "いいのがおも"
+	line "いついたらまた"
+	cont "勝負しようぜ！"
 	done
 
 JoeyReminderText:
-	text "<PLAYER>、おそい"
-	line "ぞ！なにしてるん"
-	cont "だ！"
+	text "<PLAYER>おそ"
+	line "いぞ！なにしてる"
+	cont "んだ！"
 
 	para "はやく勝負しにこい"
 
-	para "オレ、@"
+	para "オレ@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるからな！"
+	line "でま<TM>るからな！"
 	done

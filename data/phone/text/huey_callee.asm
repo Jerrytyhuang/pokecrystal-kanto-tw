@@ -1,6 +1,5 @@
 HueyAnswerPhoneText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -9,8 +8,7 @@ HueyAnswerPhoneText:
 	done
 
 HueyAnswerPhoneDayText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -19,8 +17,7 @@ HueyAnswerPhoneDayText:
 	done
 
 HueyAnswerPhoneNiteText:
-	text "もしもし、"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -29,31 +26,31 @@ HueyAnswerPhoneNiteText:
 	done
 
 HueyGreetText:
-	text "よお、<PLAYER>！"
-	line "おきてるか？"
+	text "よお<PLAYER>！"
+	line "起きてるか？"
 
-	para "オレだ、@"
+	para "オレだ@"
 	text_ram wStringBuffer3
-	text "！"
-	line "ちょうしはどうだ？"
+	text "！ちょうしは"
+	line "どうだ？"
 	done
 
 HueyGreetDayText:
-	text "よお、<PLAYER>！"
+	text "よお<PLAYER>！"
 	line "いまひまか？"
 
-	para "オレだ、@"
+	para "オレだ@"
 	text_ram wStringBuffer3
-	text "！"
-	line "ちょうしはどうだ？"
+	text "！ちょうしは"
+	line "どうだ？"
 	done
 
 HueyGreetNiteText:
-	text "よお、<PLAYER>！"
+	text "よお<PLAYER>！"
 	line "もうねたか？"
 
-	para "オレだ、@"
+	para "オレだ@"
 	text_ram wStringBuffer3
-	text "！"
-	line "ちょうしはどうだ？"
+	text "！ちょうしは"
+	line "どうだ？"
 	done

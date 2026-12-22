@@ -48,21 +48,20 @@ Route10G1PokecenterSign:
 	jumpstd PokecenterSignScript
 
 TrainerRoute10G1PokemaniacASeenText:
-	text "わあ きみもポケモ"
-	line "ンマニア"
-	cont "かい？ずかんを見る"
+	text "わあきみも"
+	line "<POKEMON>マニアか"
+	cont "い？ずかんをみる"
 	cont "かい？"
 	done
 
 TrainerRoute10G1PokemaniacABeatenText:
-	text "ふん。おこってなん"
+	text "ふん。おこ<TM>なん"
 	line "かいないさ！"
 	done
 
 TrainerRoute10G1PokemaniacAAfterText:
-	text "うちには"
-	line "もっとめずらしいポ"
-	cont "ケモンが！"
+	text "うちにはもっとめず"
+	line "らしい<POKEMON>が！"
 	done
 
 TrainerRoute10G1HikerASeenText:
@@ -70,89 +69,83 @@ TrainerRoute10G1HikerASeenText:
 	done
 
 TrainerRoute10G1HikerABeatenText:
-	text "ハッハッハ！笑って"
-	line "るんじゃない！かふ"
-	cont "んしょう"
-	cont "なんだ！ハッ"
-	cont "ハクション！"
+	text "ハッハッハ！"
+	line "わら<TM>るん"
+	cont "じゃない！か"
+	cont "ふんしょうなんだ！"
+	cont "ハッハクション！"
 	done
 
 TrainerRoute10G1HikerAAfterText:
-	text "ハッ ハクション！"
+	text "ハッハクション！"
 	line "ハクション！"
 	cont "ずずっ！"
 	done
 
 TrainerRoute10G1PokemaniacBSeenText:
-	text "やあ ぼうやぼくの"
-	line "ポケモン見るかい？"
+	text "やあぼうやぼくの"
+	line "<POKEMON>みるかい？"
 	done
 
 TrainerRoute10G1PokemaniacBBeatenText:
 	text "うそだ！ぼくの"
-	line "ポケモンが！"
+	line "<POKEMON>が！"
 	done
 
 TrainerRoute10G1PokemaniacBAfterText:
-	text "ぼくに"
-	line "かっ宝きみなんか"
-	cont "きらいだ！"
+	text "ぼくにか<KOUGEKI>からき"
+	line "みなんかきらいだ！"
 	done
 
 TrainerRoute10G1PicnickerASeenText:
-	text "ジムに"
-	line "なんどもちょうせん"
-	cont "したけどいつも負け"
-	cont "ちゃうんだ。"
+	text "ジムになんどもちょ"
+	line "うせんしたけどいつ"
+	cont "もまけちゃうんだ。"
 	done
 
 TrainerRoute10G1PicnickerABeatenText:
-	text "あちゃあ！"
-	line "また しくじった！"
+	text "あちゃあ！またしく"
+	line "じ<KOUGEKI>！"
 	done
 
 TrainerRoute10G1PicnickerAAfterText:
-	text "ポケモンマニア"
-	line "たちがこの辺をうろ"
-	cont "ついてる"
+	text "<POKEMON>マニア"
+	line "たちがこのへんを"
+	cont "うろついてる"
 	done
 
 TrainerRoute10G1HikerBSeenText:
-	text "ああ！やまの"
-	line "くうきはうまいな"
-	cont "あ！"
+	text "ああ！山のくうきは"
+	line "うまいなあ！"
 	done
 
 TrainerRoute10G1HikerBBeatenText:
-	text "頭が"
-	line "スッキリ したよ！"
+	text "頭がスッキリ"
+	line "したよ！"
 	done
 
 TrainerRoute10G1HikerBAfterText:
-	text "やまの"
-	line "くうきをすいすぎた"
-	cont "みたいでおなかが"
-	cont "いっぱいだ！"
+	text "山のくうきをすいす"
+	line "ぎたみたいでおなか"
+	cont "がいっぱいだ！"
 	done
 
 TrainerRoute10G1PicnickerBSeenText:
-	text "とざんは"
-	line "きついぜちょっとめ"
-	cont "まいがする。"
+	text "とざんはきついぜ"
+	line "ちょっとめまいが"
+	cont "する。"
 	done
 
 TrainerRoute10G1PicnickerBBeatenText:
-	text "もう"
-	line "むりだあ！"
+	text "もうむりだあ！"
 	done
 
 TrainerRoute10G1PicnickerBAfterText:
-	text "ここの"
-	line "ポケモンはみんな"
-	cont "まるっこいな！ピン"
-	cont "クで はながらの、"
-	cont "ポケモンもいるはず"
-	cont "だ！"
+	text "ここの<POKEMON>はみ"
+	line "んなまるっこいな！"
+	cont "ピンクで花がらの"
+	cont "<POKEMON>もいるは"
+	cont "ずだ！"
 	done
 
 Route10G1RockTunnelSignText:

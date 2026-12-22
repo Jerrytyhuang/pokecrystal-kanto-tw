@@ -95,48 +95,46 @@ FarmhouseBookshelf:
 
 FarmerMText_SickCow:
 	text "うちのミルタンクが"
-	line "ミルクをださないん"
-	cont "だ。"
+	line "ミルクをださない"
+	cont "んだ。"
 
-	para "ここのミルクは"
-	line "すごくゆうめいで"
-	cont "みんなほしがるのに"
-	cont "な。"
+	para "ここのミルクはすご"
+	line "くゆうめいでみんな"
+	cont "ほしがるのにな。"
 
 	para "きのみをたくさん"
 	line "あげればまたいっぱ"
-	cont "いの"
-	cont "ミルクをだすはずさ。"
+	cont "いのミルクをだすは"
+	cont "ずさ。"
 	done
 
 FarmerMText_BuyMilk:
 	text "モーモーミルクを"
 	line "いっぽんどうだい？"
 
-	para "わしじまんの"
-	line "かんばんミルクだよ。"
+	para "わしじまんのか"
+	line "んばんミルクだよ。"
 
-	para "ポケモンにのませれ"
-	line "ば"
-	cont "体力が回復する！"
+	para "<POKEMON>にのませれ"
+	line "ば体力が回復する！"
 
-	para "いっぽんたったの"
-	line "円{d:ROUTE39FARMHOUSE_MILK_PRICE}だよ。"
+	para "いっぽんた<KOUGEKI>の"
+	line "{d:ROUTE39FARMHOUSE_MILK_PRICE}円だよ。"
 	done
 
 FarmerMText_GotMilk:
-	text "はいよ！"
-	line "おいしくのんでね！"
+	text "はいよ！おいしくの"
+	line "んでね！"
 	done
 
 FarmerMText_NoMoney:
-	text "悪いが"
-	line "おかねがたりないぞ！"
+	text "悪いがおかねが"
+	line "たりないぞ！"
 	done
 
 FarmerMText_NoRoom:
-	text "持ち物が"
-	line "いっぱいみたいだね。"
+	text "持ち物がいっぱいみ"
+	line "たいだね。"
 	done
 
 FarmerMText_NoSale:
@@ -146,47 +144,44 @@ FarmerMText_NoSale:
 
 FarmerMText_Milking:
 	text "ミルクしぼりに"
-	line "い効果な。"
+	line "いこうかな。"
 	done
 
 FarmerFText_InTrouble:
 	text "ここのミルクは"
-	line "カントーにもだして"
-	cont "る。"
+	line "カントーにも"
+	cont "だしてる。"
 
 	para "ミルタンクがださな"
-	line "いと"
-	cont "こまってしまう"
+	line "いとこま<TM>しまう"
 	cont "んだよなあ。"
 	done
 
 FarmerFText_HealedMiltank:
-	text "ミルタンクをなおし"
-	line "て"
-	cont "くれたな！"
-	cont "またミルクが"
-	cont "とれるようになった"
-	cont "よ。"
+	text "ミルタンクを"
+	line "なおしてくれたな！"
+	cont "またミルクがとれる"
+	cont "ようにな<KOUGEKI>よ。"
 
 	para "おれいにこれを"
-	line "うけとっておくれ。"
+	line "うけと<TM>おくれ。"
 	done
 
 Text_ReceivedTM13: ; unreferenced
-	text "<PLAYER>は"
-	line "わざマシン13をえた！"
+	text "<PLAYER>はわざ"
+	line "マシン13をえた！"
 	done
 
 FarmerFText_SnoreSpeech:
-	text "なかみは"
-	line "いびきだよ。"
+	text "なかみはいびき"
+	line "だよ。"
 
-	para "ねむっているときに"
-	line "つ変えるめずらしい"
+	para "ねむっ<WATASHI>ときに"
+	line "つかえるめずらしい"
 	cont "わざなんだ。"
 
-	para "うまくいかして"
-	line "使ってみなよ。"
+	para "うまくいかしてつ"
+	line "か<TM>みなよ。"
 	done
 
 Route39Farmhouse_MapEvents:

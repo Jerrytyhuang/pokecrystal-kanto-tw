@@ -321,8 +321,8 @@ GoldenrodGameCornerCardFlipMachineScript:
 
 GoldenrodGameCornerPrizeVendorIntroText:
 	text "いらっしゃいませ！"
-	para "こちらでコインを"
-	line "景品と交換します"
+	para "こちらでコインをけ"
+	line "いひんと交換します"
 	done
 
 GoldenrodGameCornerPrizeVendorWhichPrizeText:
@@ -333,36 +333,35 @@ GoldenrodGameCornerPrizeVendorWhichPrizeText:
 GoldenrodGameCornerPrizeVendorConfirmPrizeText:
 	text "@"
 	text_ram wStringBuffer3
-	text "でいいで"
-	line "すか？"
+	text "でいいですか？"
 	done
 
 GoldenrodGameCornerPrizeVendorHereYouGoText:
-	text "はい、どうぞ！"
+	text "はいどうぞ！"
 	done
 
 GoldenrodGameCornerPrizeVendorNeedMoreCoinsText:
 	text "すみません！"
-	line "コインが"
-	cont "たりないようです。"
+	line "コインがたりないよ"
+	cont "うです。"
 	done
 
 GoldenrodGameCornerPrizeVendorNoMoreRoomText:
-	text "これ以上もてないわ。"
-	cont "もてないようです。"
+	text "これ以上もてない"
+	line "わ。もてないよう"
+	cont "です。"
 	done
 
 GoldenrodGameCornerPrizeVendorQuitText:
-	text "では、またコインを"
-	line "ためてきてください"
-	cont "ね！"
+	text "ではまたコインを"
+	line "ためてきてくださ"
+	cont "いね！"
 	done
 
 GoldenrodGameCornerPrizeVendorNoCoinCaseText:
 	text "おや？コインケース"
-	line "を"
-	cont "おもちでないようで"
-	cont "す。"
+	line "をおもちでないよう"
+	cont "です。"
 	done
 
 GoldenrodGameCornerPharmacistText:
@@ -372,11 +371,12 @@ if DEF(_CRYSTAL_AU)
 	done
 else
 	text "このスロットで"
-	line "ずっと遊んでるんだ。"
+	line "ずっと遊んで"
+	cont "るんだ。"
 
-	para "ほかのよりあたりや"
-	line "すい"
-	cont "きがするんだよね。"
+	para "ほかのよりあたり"
+	line "安いきがするんだ"
+	cont "よね。"
 	done
 endc
 
@@ -388,30 +388,28 @@ if DEF(_CRYSTAL_AU)
 	done
 else
 	text "この新しいスロット"
-	line "が"
-	cont "だいすきなの！"
+	line "がだいすきなの！"
 
-	para "タマムシのより"
-	line "やりがいがあるわ。"
+	para "タマムシのよりや"
+	line "りがいがあるわ。"
 	done
 endc
 
 GoldenrodGameCornerCooltrainerMText:
 if DEF(_CRYSTAL_AU)
-	text "ここではなにがおき"
-	line "るか"
-	cont "わからないよ。"
+	text "ここではなにが起き"
+	line "るかわからないよ。"
 	done
 else
-	text "人生はギャンブルだ。"
-	cont "たおれるまでカード"
-	cont "を"
+	text "じんせいは"
+	line "ギャンブルだ。た"
+	cont "おれるまでカードを"
 	cont "めくりつづけるぜ！"
 	done
 endc
 
 GoldenrodGameCornerPokefanFText:
-	text "カードめくり……"
+	text "カードめくり<……>"
 
 if DEF(_CRYSTAL_AU)
 	para "ほかのだいとは"
@@ -419,56 +417,55 @@ if DEF(_CRYSTAL_AU)
 	done
 else
 	para "スロットよりこっち"
-	line "の"
-	cont "ほうがかくりつを"
-	cont "けいさんしやすいん"
-	cont "だ。"
+	line "のほうがかくりつを"
+	cont "けいさんし安い"
+	cont "んだ。"
 
-	para "配当は少ないけどな。"
+	para "はいとうはすくない"
+	line "けどな。"
 	done
 endc
 
 GoldenrodGameCornerCooltrainerFText:
-	text "勝つまではぜったい"
-	line "に"
-	cont "あきらめないぞ！"
+	text "勝つまでは絶対に"
+	line "あきらめないぞ！"
 	done
 
 GoldenrodGameCornerGentlemanText:
-	text "ポケモンにふぶきを"
+	text "<POKEMON>にふぶきを"
 	line "おぼえさせたんだ。"
-	para "コインためるのは大"
-	line "変"
-	cont "だがかいがあったぜ！"
+	para "コインためるの"
+	line "は大変だがかいが"
+	cont "あ<KOUGEKI>ぜ！"
 	done
 
 GoldenrodGameCornerPokefanM2Text:
 if DEF(_CRYSTAL_AU)
 	text "コインケース？"
-	line "ちかつうろにすてた"
-	cont "よ。"
+	line "地下通路にすて"
+	cont "たよ。"
 	done
 else
-	text "スロットでもまけて"
+	text "スロットでも負けて"
 	line "カードめくりでも"
-	cont "ぜんぶすってね……"
+	cont "全部す<TM>ね<……>"
 
-	para "くやしくてちかつう"
-	line "ろに"
-	cont "すてちまったんだ。"
+	para "くやしくて"
+	line "地下通路にすてち"
+	cont "ま<KOUGEKI>んだ。"
 	done
 endc
 
 MoveTutorInsideText:
 	text "わっはっは！"
-	line "コインが"
-	cont "ザクザクたまるぜ！"
+	line "コインがザクザク"
+	cont "たまるぜ！"
 	done
 
 GoldenrodGameCornerLeftTheirDrinkText:
-	text "飲みかけのジュース"
-	line "だ。"
-	cont "あまいにおいがする。"
+	text "のみかけのジュース"
+	line "だ。あまいにおいが"
+	cont "する。"
 	done
 
 GoldenrodGameCorner_MapEvents:

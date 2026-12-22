@@ -506,220 +506,252 @@ Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
 	step_end
 
 YoungsterSamuelSeenText:
-	text "ここはぼくの"
-	line "とっくんじょうだ！"
+	text "このあたりはおれの"
+	line "練習場所なんだ！"
 	done
 
 YoungsterSamuelBeatenText:
-	text "とおりすがりに"
-	line "負けるなんて！"
+	text "とおりすがりのや"
+	line "つに負けた！"
 	done
 
 YoungsterSamuelMobileText: ; unreferenced
 	text "コガネシティへ"
-	para "いったかい？"
-	line "ポケモンセンターが"
+	line "いっ高い？"
+	cont "<POKEMON>センターが"
+	cont "すごくごうかで"
+	cont "おどろいたろ？"
+	para "い<KOUGEKI>かい？"
+	line "<POKEMON>センターが"
 	cont "すごくごうかで"
 	done
 
 YoungsterSamuelAfterText:
-	text "おどろいたろ？"
+	text "きみもうコガネ"
+	line "にい<KOUGEKI>？"
+	cont "<POKEMON>センターが"
+	cont "かわ<TM>てびっくり"
+	cont "しただろ？"
 	para "もっととっくんする"
 	line "ぞ"
 	cont "ジムリーダーに"
 	done
 
 YoungsterIanSeenText:
-	text "なりたいからね。"
-	line "クラスで一番"
+	text "ぼくクラスで"
+	line "一番<POKEMON>強いん"
+	cont "だよ！"
 	done
 
 YoungsterIanBeatenText:
-	text "ポケモンが強いんだ"
-	line "まさか！もっと強い"
+	text "トホホ<……>うえには"
+	line "上がいるのか<……>"
 	done
 
 YoungsterIanAfterText:
-	text "トレーナーがいると"
-	line "は"
-	cont "これからもがんばっ"
-	cont "て"
+	text "クラスでじまんする"
+	line "ためいろいろどりょ"
+	cont "くしてるんだ"
 	done
 
 CamperTodd1SeenText:
-	text "クラスの人気者に"
-	line "なるんだ！"
-	cont "そだてかたにはじし"
-	cont "ん"
+	text "<POKEMON>育てるのじ"
+	line "しんあるよちょっと"
+	cont "勝負しようよ！"
 	done
 
 CamperTodd1BeatenText:
-	text "があるんだ。"
-	line "みていくかい？"
+	text "そだてかた町が"
+	line "えたかな？"
 	done
 
 CamperTodd1AfterText:
-	text "そだてかたが"
-	line "まちがっていたのか"
-	cont "な"
-	cont "そだてやにあずけた"
-	cont "り"
+	text "うーん…そだてや"
+	line "さんにあずけようか"
+	cont "な？道具をつか"
+	cont "おうかな？"
 	done
 
 CamperToddSaleText:
-	text "道具をつかったり"
-	para "してみようかな……"
+	text "空の下でかいもの！"
+	line "おくじょうはきぶん"
+	cont "いいよねー"
+	para "してみようかな<……>"
 	line "あおぞらのしたで"
 	done
 
 PicnickerGina1SeenText:
-	text "おかいもの！"
+	text "あなた"
+	line "<POKEMON><TRAINER>"
+	cont "なの？じゃ"
+	cont "練習相手に"
+	cont "な<TM>よ！"
 	para "おくじょうのふんい"
 	line "き"
 	done
 
 PicnickerGina1BeatenText:
-	text "さいこうね。"
-	line "トレーナーさんね？"
+	text "だめ！ぜんぜんか"
+	line "てないわ！"
 	done
 
 PicnickerGina1AfterText:
-	text "練習しようよ！"
-	line "やっぱり"
+	text "あなたじゃつよす"
+	line "ぎて練習にならな"
+	cont "いわ！"
 	done
 
 OfficerKeithSeenText:
-	text "かてないわ……"
-	line "つよすぎて練習"
+	text "きみきみそこでなに"
+	line "してるのかね？"
 	done
 
 OfficerKeithWinText:
-	text "にならないわよ。"
-	line "だれだ？"
+	text "強いおこさまだね！"
 	done
 
 OfficerKeithAfterText:
-	text "なにしてるんだ？"
-	line "子供にしては"
-	cont "なかなかやるな。"
+	text "みまわり以上なし！"
+	line "きみもきをつける"
+	cont "んだよ"
 	done
 
 OfficerKeithDaytimeText:
-	text "今日はいじょうなし"
-	line "いいこにして"
+	text "あやしいにんげんが"
+	line "いないかみまわ<TM>"
+	cont "いるのです"
 	done
 
 PokefanmBrandonSeenText:
-	text "わるさはするなよ。"
-	line "パトロールちゅうだ。"
+	text "そだてやさんか"
+	line "らひきと<KOUGEKI>ばか"
+	cont "りの<POKEMON>どれ"
+	cont "だけ強くな<KOUGEKI>か"
+	cont "みるぞ！"
 	para "ふしんしゃが"
 	line "いないかみてるぞ。"
 	done
 
 PokefanmBrandonBeatenText:
-	text "そだてやから"
+	text "なんでそーなる"
+	line "の！？"
 	done
 
 PokefanmBrandonAfterText:
-	text "ひきとったばかりだ！"
-	cont "どれくらいつよく"
-	cont "なったかな！"
+	text "<POKEMON>いつのまに"
+	line "か知らないわざを"
+	cont "覚えてたからわしが"
+	cont "とまど<TM>しま<KOUGEKI>"
 	done
 
 CooltrainerfIreneSeenText:
-	text "どうしてこうなる？"
-	line "しらないワザを"
+	text "マりサ「きゃっ！"
+	line "知らないこがきた"
+	cont "わっ！"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "おぼえてて"
-	line "おどろいたよ！"
+	text "マりサ「いやーん"
+	line "強いわ！"
 	done
 
 CooltrainerfIreneAfterText1:
-	text "エリン「きゃあ！"
-	line "みつかっちゃった！"
+	text "マりサ「マりアお"
+	line "姉さんにしかえし"
+	cont "してもらうからっ！"
 	done
 
 CooltrainerfIreneAfterText2:
-	text "エリン「うう…"
-	line "つよすぎるよー！"
+	text "マりサ「きれいな"
+	line "すなはまでしょ？"
+	cont "私たちのヒミツの"
+	cont "場所なの！"
 	para "エリン「おねえちゃ"
 	line "ん"
 	cont "がかたきを取るわ！"
 	done
 
 CooltrainerfJennSeenText:
-	text "エリン「このはまべ"
-	line "すてきでしょ？"
+	text "マりカ「よくも"
+	line "や<KOUGEKI>わね！マり"
+	cont "サのかたきっ！"
 	done
 
 CooltrainerfJennBeatenText:
-	text "わたしたちの秘密の"
-	line "場所なの！"
+	text "マりカ「ごめん"
+	line "なさいマりサ！"
+	cont "ねえさん！"
 	done
 
 CooltrainerfJennAfterText1:
-	text "ジェーン「エリンを"
-	line "いじめてにげる気！"
-	cont "ジェーン「ごめんね"
+	text "マりカ「ゆだんしな"
+	line "いことね！マりアね"
+	cont "えさんは強いわよ！"
 	done
 
 CooltrainerfJennAfterText2:
-	text "エリン！まけたわ！"
-	line "ジェーン「ちょうし"
-	cont "に"
+	text "マりカ「おひさまの"
+	line "光はからだをじょう"
+	cont "ぶにするのよ！"
 	done
 
 CooltrainerfKateSeenText:
-	text "のらないでね！"
-	line "おねえさまは強いわ！"
+	text "マりア「いもうとた"
+	line "ちをずいぶんかわい"
+	cont "が<TM>くれたわね！"
 	done
 
 CooltrainerfKateBeatenText:
-	text "ジェーン「おひさま"
-	line "あびると元気になる"
+	text "マりア「私が負ける"
+	line "なんてっ！"
 	done
 
 CooltrainerfKateOfferSoftSandText:
-	text "ケイト「いもうとた"
-	line "ち"
-	cont "になにしたのよ！"
-	para "ケイト「まさか！"
-	line "負けるなんて……"
+	text "マりア「強いのね"
+	line "負けたわかんぺき"
+	cont "に<……>"
+	para "これをあげるわ！"
 	done
 
 CooltrainerfKateAfterText:
-	text "ケイト「強いわね。"
-	line "かなわないわ。"
-	para "これをあげる。"
-	line "うけとるしかくあり"
-	cont "よ"
-	cont "ケイト「いきなり"
+	text "マりア「ごめんなさ"
+	line "いいきなりた高いを"
+	cont "いどんで"
+	para "だれもこないと"
+	line "思<TM>たからすこし"
+	cont "びっくり下の"
 	done
 
 Route34IlexForestSignText:
-	text "勝負してごめんね"
+	text "ゲートをぬけると"
+	line "ウバメのもり"
 	done
 
 Route34SignText:
-	text "ここまでくる人が"
+	text "<KOKO_WA>34ばん道路"
+	line "コガネシティ<……>"
+	cont "ヒワダタウンと"
+	cont "ちゅうウバメのもり"
 	para "いるとはおもわなく"
 	line "て"
 	para "おどろいたわ。"
 	done
 
 Route34TrainerTipsText:
-	text "このさき"
-	line "ウバメのもり"
-	para "34ばん道路"
-	line "コガネーヒワダ"
-	para "ウバメのもりけいゆ"
-	line "おとくなけいじばん"
+	text "おとくなけいじ"
+	line "ばん！"
+	para "みのなるきは1に"
+	line "ちたつと新しいきの"
+	cont "みをつけます"
+	para "どこになにがなるか"
+	line "覚えておいてまたき"
+	cont "ましょう！"
 	done
 
 DayCareSignText:
-	text "きのみのきは毎日"
+	text "<KOKO_WA>そだてや"
+	line "あなたの<POKEMON>"
+	cont "そだてます"
 	para "新しいみをつける"
 	line "どのきになにがなる"
 	cont "か"

@@ -104,9 +104,8 @@ PokemonMansionB1FG1Redraw:
 
 
 TrainerPokemonMansionB1FG1ASeenText:
-	text "しまった。"
-	line "ここは"
-	cont "どこなんだ？"
+	text "しま<KOUGEKI>。<KOKO_WA>"
+	line "どこなんだ？"
 	done
 
 TrainerPokemonMansionB1FG1ABeatenText:
@@ -119,53 +118,51 @@ TrainerPokemonMansionB1FG1AAfterText:
 	done
 
 TrainerPokemonMansionB1FG1BSeenText:
-	text "研究には"
-	line "いい場所だな。"
+	text "研究にはいい"
+	line "場所だな。"
 	done
 
 TrainerPokemonMansionB1FG1BBeatenText:
-	text "それは"
-	line "なんだよ？"
+	text "それはなんだよ？"
 	done
 
 TrainerPokemonMansionB1FG1BAfterText:
 	text "ここがすきさ！"
-	line "研究に"
-	cont "ぴったりだ！"
+	line "研究にぴ<KOUGEKI>りだ！"
 	done
 
 PokemonMansionB1FG1DiaryScriptText:
-	text "にっき:9がつ1にち"
-	line "ミュウツーの力は"
-	cont "つよすぎる。"
-	para "今日ぼうな"
-	line "ほんのうを"
-	cont "おさえきれない……"
+	text "にっき：9がつ1に"
+	line "ちミュウツーのちか"
+	cont "らはつよすぎる。"
+	para "きょうぼうなほんの"
+	line "うをおさえきれな"
+	cont "い<……>"
 	done
 
 PokemonMansionB1FG1FoundKeyText:
-	text "<PLAYER>は秘密のカ"
-	line "ギを見つけた"
+	text "<PLAYER>は秘密の"
+	line "カギを見つけた"
 	done
 
 PokemonMansionB1FG1KeyInfoText:
-	text "<PLAYER>は大切なも"
-	line "のにしまった。"
+	text "<PLAYER>は大切な"
+	line "ものにしま<KOUGEKI>。"
 	done
 
 PokemonMansionB1FG1SwitchText:
 	text "秘密のスイッチだ！"
-	para "おして見るか？"
+	para "おしてみるか？"
 	done
 
 PokemonMansionB1FG1SwitchPressedText:
-	text "おさないわけがな"
-	line "い！"
+	text "おさないわけが"
+	line "ない！"
 	done
 
 PokemonMansionB1FG1SwitchNotPressedText:
-	text "やっぱりやめておこ"
-	line "う"
+	text "やっぱりやめて"
+	line "おこう"
 	done
 PokemonMansionB1FGen1_MapEvents:
 	db 0, 0 ; filler

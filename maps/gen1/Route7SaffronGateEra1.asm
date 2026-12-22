@@ -69,13 +69,11 @@ Route7GateG1TryDrinkScript:
 
 
 Route7GateG1ParchedText:
-	text "いやあ"
-	line "子供！のどが"
-	cont "かわいたよ！"
-	para "……"
-	line "え？ こののみもの"
-	cont "くれるのかい？"
-	cont "わあ ありがとう！"
+	text "いやあ子供！のどが"
+	line "かわいたよ！"
+	para "<……>え？こののみも"
+	line "のくれるのかい？"
+	cont "わあありがとう！"
 	done
 
 Route7GateG1GoThroughText:
@@ -83,26 +81,23 @@ Route7GateG1GoThroughText:
 	para "…ぷはぁっ…"
 	para "ヤマブキシティに"
 	line "いきたいなら…"
-	para "…とおって"
-	line "いいよ。ほかの"
-	cont "けいびいんにもわけ"
-	cont "て あげるよ！"
+	para "…通<TM>いいよ。"
+	line "ほかのけいびいんに"
+	cont "もわけてあげるよ！"
 	done
 
 Route7GateG1ThanksText:
-	text "やあ！"
-	line "つめたいのみもの"
-	cont "ありがとう！"
+	text "やあ！冷たいのみも"
+	line "のありがとう！"
 	done
 
 Route7GateG1ThirstyText:
-	text "みはりちゅう"
-	line "なんだ。"
-	para "でも のどかわいた"
-	line "よ！"
-	para "おい、まて！"
-	line "このさきは"
-	cont "とおれないぞ。"
+	text "みはりちゅうな"
+	line "んだ。"
+	para "でものどかわい"
+	line "たよ！"
+	para "おいまて！この"
+	line "さきは通れないぞ。"
 	done
 Route7SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

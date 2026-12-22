@@ -45,57 +45,69 @@ LavenderMartSignText:
 	jumpstd MartSignScript
 
 LavenderTownPokefanMText:
-	text "立派な建物だろう？"
+	text "大きなたてもの"
+	line "だろう？カントーの"
+	cont "ラジオとうだよ！"
 
-	para "カントーの"
-	line "ラジオとうなんだよ。"
+	para "カントーのラジオと"
+	line "うなんだよ。"
 	done
 
 LavenderTownTeacherText:
-	text "カントーにはすてき"
-	line "な"
-	cont "ラジオ番組が多いの"
-	cont "よ"
+	text "カントーでも面白い"
+	line "ラジオばんぐみを"
+	cont "や<TM>るのよ"
 	done
 
 LavenderTownGrampsText:
-	text "亡くなったポケモン"
-	line "の"
-	cont "たましいをしのんで"
-	cont "みんなここに来るの。"
+	text "いろんな町の人た"
+	line "ちがおはかまいりに"
+	cont "きてるのじゃ"
 	done
 
 LavenderTownYoungsterText:
-	text "ねむったポケモンを"
-	line "起こすには"
+	text "ねむ<TM>る<POKEMON>"
+	line "おこすには<POKEMON>"
+	cont "のふえが一番！"
+	cont "<TRAINER>のじょう"
+	cont "しきだぜ！"
 
-	para "ポケモンのふえだ。"
-	line "トレーナーなら常識"
+	para "<POKEMON>のふえだ。"
+	line "<TRAINER>なら常識"
 	cont "さ"
 	done
 
 LavenderTownSignText:
-	text "シオンタウン"
+	text "<KOKO_WA>"
+	line "シオンタウンシオン"
+	cont "はむらさきとうと"
+	cont "いいろ"
 
 	para "気高きむらさきの街"
 	done
 
 KantoRadioStationSignText:
-	text "カントーラジオ局"
+	text "<KOKO_WA>"
+	line "カントーラジオきょ"
+	cont "くばんぐみほうそ"
+	cont "宇宙！"
 
 	para "お気に入りの番組を"
 	line "24時間放送中！"
 	done
 
 VolunteerPokemonHouseSignText:
-	text "シオン ポケモン"
-	line "ボランティアハウス"
+	text "<KOKO_WA>あいの"
+	line "ボランティア"
+	cont "<POKEMON>ハウス"
 	done
 
 SoulHouseSignText:
-	text "たましいの家"
+	text "<KOKO_WA>たましいの"
+	line "いえ<POKEMON>ここに"
+	cont "ねむる"
 
-	para "ポケモンのたましい"
+	para "<POKEMON>のたましい"
 	line "よ"
 	cont "安らかにねむれ"
 	done

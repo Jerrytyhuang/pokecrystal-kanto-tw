@@ -92,108 +92,112 @@ PewterCityG1Sign:
 	jumptext PewterCityG1SignText
 
 PewterCityG1CooltrainerFText:
-	text "ピッピは月から来た"
-	line "といううわさがある"
-	cont "の！"
-	para "月の石がお月見山に"
-	line "落ちてから"
-	cont "現れたそうよ。"
+	text "ピッピはつきから"
+	line "きたといううわさが"
+	cont "あるの！"
+	para "つきのいしがおつき"
+	line "みやまにおちてから"
+	cont "あらわれたそうよ。"
 	done
 
 PewterCityG1CooltrainerMText:
-	text "ここには本気のト"
-	line "レーナーは少ないぜ"
-	para "みんな虫とり少年"
-	line "みたいな連中だが、"
+	text "ここにはほんきの"
+	line "<TRAINER>はすく"
+	cont "ないぜ"
+	para "みんなむしとり"
+	line "少年みたいなれん"
+	cont "ちゅうだが"
 	para "ニビジムのタケシは"
-	line "かなり本気の男だ"
-	cont "ぜ！「ほんとだぞ！"
-	cont "」"
+	line "かなりほんきのおと"
+	cont "こだぜ！「ほんと"
+	cont "だぞ！」"
 	done
 
 PewterCityG1DidYouCheckMuseumText:
-	text "博物館には"
-	line "もう行ったかい？"
+	text "博物館にはもういっ"
+	line "高い？"
 	done
 
 PewterCityG1FossilsAmazingText:
-	text "お月見山の化石は"
-	line "すごいだろう？"
+	text "おつきみやまのかせ"
+	line "きはすごいだろう？"
 	done
 
 PewterCityG1YouHaveToGoText:
-	text "本当かい？ぜひ行っ"
-	line "て見るといい"
+	text "本当かい？ぜひ"
+	line "い<TM>みるといい"
 	para "すぐそこにあるぜ！"
-	line "入館料はかかるけど"
-	cont "見る価値はあるさ！"
+	line "にゅうかんりょうは"
+	cont "かかるけどみるか"
+	cont "ちはあるさ！"
 	done
 
 PewterCityG1WhatAmIDoingText:
-	text "しーっ！"
-	line "何をしているか"
-	cont "分かるかい？"
+	text "しーっ！なんをして"
+	line "いるかわかるかい？"
 	done
 
 PewterCityG1ThatsRightText:
-	text "そうさ！大変な作業"
-	line "なんだぜ！"
+	text "そうさ！大変なさ"
+	line "ぎょうなんだぜ！"
 	done
 
 PewterCityG1SprayingRepelText:
 	text "むしよけスプレーで"
-	line "庭にポケモンが来な"
-	cont "いようにしてるの"
+	line "にわに<POKEMON>がこ"
+	cont "ないようにしてるの"
 	done
 
 PewterCityG1YoungsterFollowMeText:
-	text "きみトレーナーか"
-	line "い？"
-	para "タケシが新しいちょ"
-	line "うせん者を待ってる"
-	cont "ぞ！"
+	text "きみ<TRAINER>"
+	line "かい？"
+	para "タケシが新しい"
+	line "ちょうせんしゃを"
+	cont "ま<TM>るぞ！"
 	para "まずジムにちょうせ"
 	line "んしてみなよ！"
 	done
 
 PewterCityG1YoungsterTakeOnText:
-	text "うでに自信があれば"
-	line "次のジムへちょうせ"
-	cont "んするといいさ！"
+	text "うでにじしんが"
+	line "あればつぎのジムへ"
+	cont "ちょうせんすると"
+	cont "いいさ！"
 	done
 
 PewterCityG1TrainerTipsText:
-	text "トレーナーへの助言"
-	para "ほんの少しだけでも"
-	line "勝負に出ればそのポ"
-	cont "ケモンも経験値をも"
-	cont "らえるぞ！"
+	text "<TRAINER>への"
+	line "じょげん"
+	para "ほんのすこしだけで"
+	line "も勝負にでればその"
+	cont "<POKEMON>も経験値を"
+	cont "もらえるぞ！"
 	done
 
 PewterCityG1PoliceNoticeText:
 	text "注意！"
-	para "お月見山で化石をぬ"
-	line "すむどろぼうが出"
-	cont "た！"
-	para "情報があればニビ警"
-	line "察へれんらくを！"
+	para "おつきみやまでか"
+	line "せきをぬすむどろぼ"
+	cont "うがでた！"
+	para "じょうほうがあれば"
+	line "ニビけいさつへ"
+	cont "れんらくを！"
 	done
 
 PewterCityG1MuseumSignText:
-	text "ニビ科学博物館"
+	text "ニビかがく博物館"
 	done
 
 PewterCityG1GymSignText:
-	text "ニビシティ"
-	line "ポケモンジム"
-	cont "リーダー タケシ"
-	para "かたい意思のポケモ"
-	line "ントレーナー！"
+	text "ニビシティ<POKEMON>"
+	line "ジムリーダータケシ"
+	para "かたいいしのポケモ"
+	line "ン<TRAINER>！"
 	done
 
 PewterCityG1SignText:
-	text "ニビシティ"
-	line "灰色い石の街"
+	text "ニビシティはいいろ"
+	line "いいしのまち"
 	done
 
 PewterCityGen1_MapEvents:

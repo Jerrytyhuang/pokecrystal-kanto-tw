@@ -1,169 +1,151 @@
 NurseMornText:
-	text "おはよう"
-	line "ございます！"
-	cont "ポケモンセンターへ"
+	text "おはようご"
+	line "ざいます！"
+	cont "<POKEMON>センターへ"
 	cont "ようこそ！"
 	done
 
 NurseDayText:
 	text "こんにちは！"
-	line "ポケモンセンターへ"
+	line "<POKEMON>センターへ"
 	cont "ようこそ！"
 	done
 
 NurseNiteText:
 	text "こんばんは！"
 	line "こんなにおそくに。"
-	para "ポケモンセンターへ"
+	para "<POKEMON>センターへ"
 	line "ようこそ！"
 	done
 
 PokeComNurseMornText:
-	text "おはよう"
-	line "ございます！"
-	para "ここは ポケモン"
-	line "コミュニケーション"
-	para "センター、"
-	line "略して ポケコムで"
-	cont "す！"
+	text "おはようござい"
+	line "ます！"
+	para "<KOKO_WA>"
+	line "<POKEMON>コミュ"
+	cont "ニケーション"
+	para "センターりゃくして"
+	line "ポケコムです！"
 	done
 
 PokeComNurseDayText:
 	text "こんにちは！"
-	para "ここは ポケモン"
-	line "コミュニケーション"
-	para "センター、"
-	line "略して ポケコムで"
-	cont "す！"
+	para "<KOKO_WA>"
+	line "<POKEMON>コミュ"
+	cont "ニケーション"
+	para "センターりゃくして"
+	line "ポケコムです！"
 	done
 
 PokeComNurseNiteText:
 	text "こんなにおそくに"
 	line "おつかれさまです。"
-	para "ここは ポケモン"
-	line "コミュニケーション"
-	para "センター、"
-	line "略して ポケコムで"
-	cont "す！"
+	para "<KOKO_WA>"
+	line "<POKEMON>コミュ"
+	cont "ニケーション"
+	para "センターりゃくして"
+	line "ポケコムです！"
 	done
 
 NurseAskHealText:
-	text "ここでは"
-	line "ポケモンの"
-	cont "体力を"
-	cont "回復します。"
-	para "あなたの"
-	line "ポケモンを"
-	cont "休ませますか？"
+	text "ここでは<POKEMON>の"
+	line "体力を回復します。"
+	para "あなたの<POKEMON>を"
+	line "やすませますか？"
 	done
 
 NurseTakePokemonText:
-	text "それでは"
-	line "おあずかり"
-	cont "しますね。"
+	text "それではおあずか"
+	line "りしますね。"
 	done
 
 NurseReturnPokemonText:
-	text "おまたせ"
-	line "しました！"
-	para "おあずかり した"
-	line "ポケモンは"
+	text "おまたせしました！"
+	para "おあずかりした"
+	line "<POKEMON>は"
 	cont "元気です。"
 	done
 
 NurseGoodbyeText:
-	text "また おこしくださ"
-	line "い！"
+	text "またおこしくだ"
+	line "さい！"
 	done
 
 	; not used
-	text "また おこしくださ"
-	line "い！"
+	text "またおこしくだ"
+	line "さい！"
 	done
 
 NursePokerusText:
-	text "あなたの"
-	line "ポケモンに"
-	cont "ちいさな 生き物が"
-	para "くっついて"
-	line "います。"
-	para "ポケモンは"
-	line "元気なので"
-	cont "大事ょうぶ"
-	cont "ですが、"
-	para "ここでは"
-	line "くわしいことが"
-	cont "わかりません…"
+	text "あなたの<POKEMON>に"
+	line "小さな生き物が"
+	para "くっついています。"
+	para "<POKEMON>は元気なの"
+	line "でだいじょうぶ"
+	cont "ですが"
+	para "ここではくわしいこ"
+	line "とがわかりません…"
 	cont "ごめんなさい。"
 	done
 
 PokeComNursePokerusText:
-	text "あなたの"
-	line "ポケモンに"
-	cont "ちいさな 生き物が"
-	para "くっついて"
-	line "います。"
-	para "ポケモンは"
-	line "元気なので"
-	cont "大事ょうぶ"
-	cont "ですが、"
-	para "くわしいことは"
-	line "わかりません。"
+	text "あなたの<POKEMON>に"
+	line "小さな生き物が"
+	para "くっついています。"
+	para "<POKEMON>は元気なの"
+	line "でだいじょうぶ"
+	cont "ですが"
+	para "くわしいことはわか"
+	line "りません。"
 	done
 
 DifficultBookshelfText:
-	text "むずかしそうな"
-	line "本が"
-	cont "ぎっしり"
-	cont "ならんでる。"
+	text "むずかしそうなほ"
+	line "んがぎっしりならん"
+	cont "でる。"
 	done
 
 PictureBookshelfText:
-	text "ポケモンの 絵本が"
-	line "いっぱい ある！"
+	text "<POKEMON>のえほんが"
+	line "いっぱいある！"
 	done
 
 MagazineBookshelfText:
-	text "ポケモン ざっし…"
-	line "ポケモン・ファン、"
-	para "ポケモン"
-	line "ハンドブック"
-	cont "ポケモン グラフ…"
+	text "<POKEMON>ざっし…"
+	line "<POKEMON>・ファン"
+	para "<POKEMON>ハンドブッ"
+	line "ク<POKEMON>グラフ…"
 	done
 
 TeamRocketOathText:
-	text "ロケットだん の"
-	line "おきて"
-	para "ポケモンを"
-	line "うばって"
-	cont "かねもうけ！"
-	para "ポケモンを 使って"
+	text "<ROCKET>の起きて"
+	para "<POKEMON>をうば<TM>"
 	line "かねもうけ！"
-	para "すべての"
-	line "ポケモンは"
-	cont "ロケットだん の"
-	cont "ために ある！"
+	para "<POKEMON>をつか<TM>"
+	line "かねもうけ！"
+	para "すべての<POKEMON>は"
+	line "<ROCKET>のために"
+	cont "ある！"
 	done
 
 IncenseBurnerText:
 	text "なんだろう？"
-	para "おこう だ！"
+	para "おこうだ！"
 	done
 
 MerchandiseShelfText:
-	text "ポケモン グッズが"
+	text "<POKEMON>グッズが"
 	line "いっぱい！"
 	done
 
 LookTownMapText:
-	text "タウンマップ だ。"
+	text "タウンマップだ。"
 	done
 
 WindowText:
-	text "自分が"
-	line "うつってる！"
-	cont "なかなか"
-	cont "いい感じ！"
+	text "自分がうつ<TM>る！"
+	line "なかなかいいか"
+	cont "んじ！"
 	done
 
 TVText:
@@ -171,125 +153,113 @@ TVText:
 	done
 
 HomepageText:
-	text "ポケモントップ…"
-	line "ずっと こうしんさ"
-	cont "れて"
-	para "いない みたいだ…"
+	text "<POKEMON>トップ…"
+	line "ずっとこうしん"
+	cont "されて"
+	para "いないみたいだ<……>"
 	done
 
 	; not used
-	text "ポケモン ラジオ！"
-	para "いますぐ 電話して"
-	line "リクエスト"
-	cont "しよう！"
+	text "<POKEMON>ラジオ！"
+	para "今すぐ電話して"
+	line "リクエストしよう！"
 	done
 
 TrashCanText:
-	text "なかは からっぽ…"
-	line "なかった…"
+	text "中はからっぽ…"
+	line "なか<KOUGEKI>…"
 	done
 
 	; not used
-	text "ポケモンなら"
-	line "おせる かも。"
+	text "<POKEMON>ならおせる"
+	line "かも。"
 	done
 
 	; not used
-	text "ポケモンなら"
-	line "くだく かも。"
+	text "<POKEMON>ならくだく"
+	line "かも。"
 	done
 
 PokecenterSignText:
-	text "ポケモンの"
+	text "<POKEMON>の"
 	line "体力回復！"
-	cont "ポケモンセンター"
+	cont "<POKEMON>センター"
 	done
 
 MartSignText:
-	text "ポケモンの"
-	line "道具なら"
-	cont "なんでも そろう！"
-	para "フレンドリィショッ"
-	line "プ"
+	text "<POKEMON>の道具なら"
+	line "なんでもそろう！"
+	para "フレンドリィ"
+	line "ショップ"
 	done
 
 ContestResults_ReadyToJudgeText:
-	text "それでは みんなの"
-	line "つかまえた"
-	cont "ポケモンを"
-	cont "しんさ します。"
-	para "<……>"
-	line "<……>"
-	para "受賞者が"
+	text "それではみんなの"
+	line "つかまえた<POKEMON>"
+	cont "をしんさします。"
+	para "<……><……>"
+	para "じゅしょうしゃが"
 	line "きまりました！"
-	para "準備は いいか？"
+	para "準備はいいか？"
 	done
 
 ContestResults_PlayerWonAPrizeText:
-	text "第@"
+	text "だい@"
 	text_ram wStringBuffer3
-	text "位の"
-	line "<PLAYER>、"
-	cont "しょうひん @"
+	text "暗いの<PLAYER>"
+	line "しょうひん@"
 	text_ram wStringBuffer4
 	text "！"
 	done
 
 ReceivedItemText:
-	text "<PLAYER>は"
-	line "@"
+	text "<PLAYER>は@"
 	text_ram wStringBuffer4
-	text "を"
-	cont "もらった！"
+	text "。"
 	done
 
 ContestResults_JoinUsNextTimeText:
-	text "つぎの 大会にも"
-	line "さんか"
-	cont "してくれよ！"
+	text "次の大会にもさんか"
+	line "してくれよ！"
 	done
 
 ContestResults_ConsolationPrizeText:
-	text "そのほかの"
-	line "みんなには"
-	cont "きのみを 参加賞に"
+	text "そのほかのみん"
+	line "なにはきのみを"
+	cont "さんかしょうに"
 	cont "プレゼント！"
 	done
 
 ContestResults_DidNotWinText:
-	text "つぎは"
-	line "がんばれよ！"
-	cont "がんばって！"
+	text "次はがんばれよ！"
+	line "がんば<TM>！"
 	done
 
 ContestResults_ReturnPartyText:
-	text "あずかった"
-	line "ポケモンを"
-	cont "かえすよ。"
-	para "うけとって くれ！"
+	text "あずか<KOUGEKI><POKEMON>"
+	line "をかえすよ。"
+	para "うけと<TM>くれ！"
 	done
 
 ContestResults_PartyFullText:
 	text "てもちがいっぱいな"
-	line "ので"
-	cont "ポケモンは"
-	para "マサキの"
-	line "パソコンに"
-	cont "てんそう したよ。"
+	line "ので<POKEMON>は"
+	para "マサキの<PC>に"
+	line "てんそうしたよ。"
 	done
 
 GymStatue_CityGymText:
 	text_ram wStringBuffer3
 	text_start
-	line "ポケモン ジム"
+	line "<POKEMON>ジム"
 	done
 
 GymStatue_WinningTrainersText:
-	text "リーダー:@"
+	text "リーダー：@"
 	text_ram wStringBuffer4
 	text_start
 	para "かちぬいた"
-	line "トレーナー:"
+	line "<TRAINER>："
 	cont "<PLAYER>"
 	done
 
@@ -299,89 +269,81 @@ CoinVendor_WelcomeText:
 	done
 
 CoinVendor_NoCoinCaseText:
-	text "コインを"
-	line "かいますか？"
-	para "おや、コインケース"
-	line "を"
-	cont "もって"
-	cont "いませんね。"
+	text "コインをかい"
+	line "ますか？"
+	para "おやコインケースを"
+	line "持<TM>いませんね。"
 	done
 
 CoinVendor_IntroText:
-	text "コインを"
-	line "かいますか？"
-	para "1000えんで"
-	line "50まい です。"
-	cont "かいますか？"
+	text "コインをかい"
+	line "ますか？"
+	para "1000えんで50まい"
+	line "です。かいますか？"
 	done
 
 CoinVendor_Buy50CoinsText:
 	text "ありがとう！"
-	line "50まい どうぞ！"
+	line "50まいどうぞ！"
 	done
 
 CoinVendor_Buy500CoinsText:
 	text "ありがとう！"
-	line "500まい どうぞ！"
+	line "500まいどうぞ！"
 	done
 
 CoinVendor_NotEnoughMoneyText:
-	text "おかねが"
-	line "たりません。"
+	text "おかねがたり"
+	line "ません。"
 	done
 
 CoinVendor_CoinCaseFullText:
-	text "おや！ コインケー"
-	line "スが"
-	cont "いっぱい ですよ。"
+	text "おや！コインケース"
+	line "がいっぱいですよ。"
 	done
 
 CoinVendor_CancelText:
 	text "かわないのですか？"
-	line "また おこしくださ"
-	cont "い！"
+	line "またおこしくだ"
+	cont "さい！"
 	done
 
 BugContestPrizeNoRoomText:
-	text "おや？ リュックが"
-	line "いっぱい だね。"
-	para "今日は あずかって"
-	line "おくから、あとで"
-	cont "とりに きてね。"
+	text "おや？リュックが"
+	line "いっぱいだね。"
+	para "今日はあずか<TM>お"
+	line "くからあとでとりに"
+	cont "きてね。"
 	done
 
 HappinessText3:
-	text "わあ！ ポケモンと"
-	line "とっても なかよし"
-	cont "なんだね！"
+	text "わあ！<POKEMON>と"
+	line "と<TM>もなかよしな"
+	cont "んだね！"
 	done
 
 HappinessText2:
-	text "いっしょに いれば"
-	line "もっと なかよく"
-	cont "なれるよ。"
+	text "いっしょにいれば"
+	line "もっとなかよくなれ"
+	cont "るよ。"
 	done
 
 HappinessText1:
-	text "まだ なついて"
-	line "いないみたい。"
-	para "やさしく しないと"
+	text "まだなついていない"
+	line "みたい。"
+	para "やさしくしないと"
 	line "すねちゃうよ。"
 	done
 
 RegisteredNumber1Text:
-	text "<PLAYER>は"
-	line "@"
+	text "<PLAYER>は@"
 	text_ram wStringBuffer3
-	text "を とう"
-	cont "ろくした。"
+	text "をとうろくした。"
 	done
 
 RegisteredNumber2Text:
-	text "<PLAYER>は"
-	line "@"
+	text "<PLAYER>は@"
 	text_ram wStringBuffer3
-	text "を とう"
-	cont "ろくした。"
+	text "をとうろくした。"
 	done
 

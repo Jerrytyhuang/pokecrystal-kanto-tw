@@ -2,7 +2,7 @@
 	dw 11, 648 ; height (dm), weight (hg)
 
 	db   "けわしいがけのうえ"
-	next "にすをつくっている"
+	next "にすをつくっ<WATASHI>"
 	next "。そらをかっくうし"
 
 	page "たあとは地面をぴょ"

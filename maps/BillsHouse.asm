@@ -210,125 +210,145 @@ BillsGrandpa:
 	end
 
 BillsGrandpaIntroText:
-	text "ん？マサキを知って"
-	line "る"
-	cont "わたしの孫じゃよ。"
+	text "おや？あんたマサキ"
+	line "のことをしっと"
+	cont "るのかね？マサキは"
+	cont "わしのまごじゃ！"
 
-	para "いまジョウトで"
-	line "パソコンの仕事じゃ。"
-	cont "わしが留守番し取る。"
+	para "ジョウトで"
+	line "<PC><……>なんと"
+	cont "かの仕事をし<WATASHI>"
+	cont "のでなわしがるすば"
+	cont "んし<WATASHI>のじゃ！"
 	done
 
 BillsGrandpaAskToSeeMonText:
-	text "もしそのポケモンを"
-	line "持ってたらわしに"
-	cont "見せてくれんか？"
+	text "その<POKEMON>を"
+	line "持<TM>いたらぜひ"
+	cont "見せてほしいの"
+	cont "じゃが<……>"
 	done
 
 BillsGrandpaExcitedToSeeText:
-	text "見せてくれるのか？"
-	line "親切な子じゃのう！"
+	text "おお見せてくれ"
+	line "るか！ありがたい"
+	cont "のう！"
 	done
 
 BillsGrandpaYouDontHaveItTextText:
-	text "持っておらんのか？"
-	line "そりゃ残念じゃ……"
+	text "持<TM>いないの"
+	line "かい？残念じゃの"
+	cont "う<……>"
 	done
 
 BillsGrandpaShownPokemonText:
-	text "おお これが"
-	line "@"
+	text "おおこれが@"
 	text_ram wStringBuffer3
 	text "？"
 
-	para "かわいいのう！"
-	line "見せてくれて感謝！"
+	para "かわいいのう！見せ"
+	line "てくれてかんしゃ！"
 	done
 
 BillsGrandpaTokenOfAppreciationText:
 	text "ありがとう！"
 
-	para "お礼にこれを"
-	line "受け取ってくれ。"
+	para "おれいにこれを"
+	line "あげよう！"
 	done
 
 BillsGrandpaComeAgainText:
-	text "また遊びにきてくれ。"
+	text "またあそびにおいで"
 	done
 
 BillsGrandpaShownAllThePokemonText:
-	text "たくさんのかわいい"
-	line "ポケモンを見せて"
-	cont "くれてありがとう。"
+	text "かわいい<POKEMON>を"
+	line "たくさん見せても"
+	cont "ら<KOUGEKI>ねありが"
+	cont "とう！"
 
-	para "今日は楽しかった。"
-	line "長生きはするものじ"
-	cont "ゃ"
+	para "すごくたのしか<KOUGEKI>"
+	line "よ！いやあ長いきは"
+	cont "するもんじゃ！"
 	done
 
 BillsGrandpaWrongPokemonText:
-	text "ん？"
+	text "うーむ<……>"
 
-	para "うわさに聞いたのと"
-	line "ちがうみたいじゃな。"
+	para "はなしにきいた"
+	line "<POKEMON>はそれで"
+	cont "はないみたいじゃの"
+	cont "う<……>"
 	done
 
 BillsGrandpaLickitungText:
-	text "孫のマサキから"
-	line "ベロの長いポケモン"
-	cont "が"
-	cont "いると聞いたぞ。"
+	text "まごのマサキが"
+	line "い<TM>いたがながー"
+	cont "い下でぺろり！"
+	cont "となめる<POKEMON>が"
+	cont "いるそうじゃの"
 	done
 
 BillsGrandpaOddishText:
-	text "まるくて緑色の"
-	line "ポケモンがいると"
-	cont "孫から聞いたぞ"
+	text "そうそうまごに"
+	line "きいたんじゃが"
+	cont "まるくてみどりい"
+	cont "ろで頭にはっぱがは"
+	cont "え<WATASHI><POKEMON>が"
+	cont "いるそうじゃの"
 
 	para "頭に葉っぱがある。"
 	done
 
 BillsGrandpaStaryuText:
-	text "体の中に赤い玉が"
-	line "ある海辺のポケモン"
-	cont "を"
-	cont "知っておるか？"
+	text "体にあかいたまの"
+	line "あるうみの<POKEMON>"
+	cont "がいるじゃろ？"
+	cont "ほしのかたちを"
+	cont "したやつじゃ"
 
-	para "星みたいな形で"
-	line "夜に出るらしい"
-	cont "ポケモンじゃ。"
+	para "夜になるとあらわれ"
+	line "るそうじゃがわしゃ"
+	cont "あ見てみたいのー！"
 
-	para "一度見てみたいのう。"
+	para "一度見てみたい"
+	line "のう。"
 	done
 
 BillsGrandpaGrowlitheText:
-	text "トレーナーに忠実な"
-	line "ポケモンがいると"
-	cont "マサキが言ってたぞ。"
+	text "おやの<TRAINER>に"
+	line "ちゅうじつでほえ"
+	cont "ることがとくいな"
+	cont "<POKEMON>がいると"
+	cont "マサキにきいたぞ"
 
 	para "ほえるのが"
 	line "得意らしいのう。"
 	done
 
 BillsGrandpaVulpixText:
-	text "しっぽが6本もある"
-	line "かわいいポケモンが"
-	cont "いるらしいぞ。"
+	text "6ぽんのしっぽを"
+	line "持<KOUGEKI>キュートな"
+	cont "<POKEMON>がいるそ"
+	cont "うじゃ"
 
-	para "そんなかわいい子を"
-	line "いだいてみたいのう。"
+	para "わしもいちどその"
+	line "<POKEMON>をだきしめ"
+	cont "てみたいものじゃー"
 	done
 
 BillsGrandpaPichuText:
-	text "すごく人気の"
-	line "あの"
-	cont "ポケモン知ってるか？"
+	text "だいにんきの"
+	line "<POKEMON>がいるじゃ"
+	cont "ろう！"
 
-	para "黄色い体で"
-	line "赤いほっぺの子じゃ。"
+	para "ほれ！きいろい体で"
+	line "あかいほっぺたの"
+	cont "<POKEMON>じゃ！"
 
-	para "進化する前の姿を"
-	line "見てみたいのう。"
+	para "それが進化する前の"
+	line "すがたいちど見てみ"
+	cont "たいものじゃー！"
 	done
 
 BillsHouse_MapEvents:

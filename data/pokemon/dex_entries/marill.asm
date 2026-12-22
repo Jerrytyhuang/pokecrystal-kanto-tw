@@ -2,7 +2,7 @@
 	dw 4, 85 ; height (dm), weight (hg)
 
 	db   "みずをはじくたいも"
-	next "うをしている。みず"
+	next "うをし<WATASHI>。みず"
 	next "のなかでおもいきり"
 
 	page "遊んでも体はいつも"

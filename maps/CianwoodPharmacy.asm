@@ -39,31 +39,39 @@ CianwoodPharmacyBookshelf:
 	jumpstd DifficultBookshelfScript
 
 PharmacistGiveSecretpotionText:
-	text "きみのポケモンは"
-	line "みんな元気そうじゃ。"
+	text "きみの<POKEMON>そ"
+	line "ないじゅうしょうと"
+	cont "はおもえんがなに"
+	cont "ごとかこまっとるの"
+	cont "かね？"
 
-	para "何か困ったことでも"
-	line "あるのかね？"
+	para "<……><……><……>"
 
-	para "……"
+	para "ふーむとうだいの"
+	line "<POKEMON>がな"
 
-	para "灯台のポケモンが"
-	line "病気になったのか？"
+	para "わか<KOUGEKI>！それな"
+	line "らこのくすりやな"
+	cont "持<TM>いきよし"
 
-	para "わかったぞ！"
+	para "わか<KOUGEKI>ぞ！"
 
 	para "これならきっと"
 	line "役に立つじゃろう。"
 	done
 
 ReceivedSecretpotionText:
-	text "<PLAYER>は"
-	line "秘伝の薬をもらった！"
+	text "<PLAYER>はひで"
+	line "んのくすりをあず"
+	cont "か<KOUGEKI>！"
 	done
 
 PharmacistDescribeSecretpotionText:
-	text "わしの秘伝の薬は"
-	line "効き目が強すぎる。"
+	text "わしのひでんの"
+	line "くすりはききめつ"
+	cont "よすぎるからなよ"
+	cont "ほどのことでないと"
+	cont "あげないのや"
 
 	para "いざというときにし"
 	line "か"

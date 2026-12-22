@@ -132,20 +132,20 @@ CeruleanGymG1GuideScript:
 
 
 TrainerPicnickerCeruleanGymG1SeenText:
-	text "おまえなんか オレ"
+	text "おまえなんかオレ"
 	line "一人で十分だ！"
-	para "カスミは後回しだ！"
+	para "カスミはあとまわ"
+	line "しだ！"
 	done
 
 TrainerPicnickerCeruleanGymG1BeatenText:
-	text "やられちまったぜ！"
+	text "やられちま<KOUGEKI>ぜ！"
 	done
 
 TrainerPicnickerCeruleanGymG1AfterText:
-	text "ほかの"
-	line "トレーナーとも戦っ"
-	cont "て 自分の実力を知"
-	cont "るんだな。"
+	text "ほかの<TRAINER>と"
+	line "も戦<TM>自分の"
+	cont "実力をしるんだな。"
 	done
 
 TrainerSwimmerMCeruleanGymG1SeenText:
@@ -154,123 +154,123 @@ TrainerSwimmerMCeruleanGymG1SeenText:
 	done
 
 TrainerSwimmerMCeruleanGymG1BeatenText:
-	text "そんな ばかな！"
+	text "そんなばかな！"
 	done
 
 TrainerSwimmerMCeruleanGymG1AfterText:
-	text "カスミは"
-	line "もっとつよく"
-	para "なるのよ！お前なん"
-	line "かに負けるはず"
-	cont "ないわ！"
+	text "カスミはもっと強く"
+	para "なるのよ！おまえ"
+	line "なんかに負けるは"
+	cont "ずないわ！"
 	done
 
 CeruleanGymG1MistyIntroText:
-	text "やあ初めての顔ね！"
-	para "あなたの"
-	line "ポケモンにたいする"
-	cont "ポリシーは？？"
-	para "あたしの"
-	line "ポリシーは水タイプ"
-	cont "でせめること！"
-	para "世界の"
-	line "びしょうじょカスミ"
-	cont "が 相手よ！"
-	para "準備は いい？"
+	text "やあはじめてのか"
+	line "おね！"
+	para "あなたの<POKEMON>に"
+	line "たいするポリシー"
+	cont "は？？"
+	para "あたしのポリシーは"
+	line "みずタイプでせめる"
+	cont "こと！"
+	para "世界のび少女カスミ"
+	line "が相手よ！"
+	para "準備はいい？？"
 	done
 
 CeruleanGymG1MistyWinText:
-	text "まけちゃった"
-	line "なんて！"
-	para "わかったわ！"
-	para "ブルーバッジをあげ"
-	line "る。かたせた"
+	text "まけちゃ<KOUGEKI>な"
+	line "んて！"
+	para "わか<KOUGEKI>わ！"
+	para "ブルーバッジを"
+	line "あげる。かたせた"
 	cont "しょうこよ！"
 	prompt
 
 CeruleanGymG1ReceivedBadgeText:
 	text "<PLAYER>は"
-	line "ブルーバッジ入手！"
+	line "ブルーバッジい"
+	cont "るて！"
 	done
 
 CeruleanGymG1BadgeInfoText:
 	text "ブルーバッジで"
 	line "レベル30までの"
-	cont "ポケモンがいうこと"
-	cont "を 聞くわ！"
-	para "交換したポケモンも"
-	line "おなじ なのよ！"
-	para "それに"
-	line "いあいぎりもいつで"
-	cont "も つ変えるわ！"
-	para "いあいぎりで細い木"
-	line "をきって"
-	cont "すすめるの！"
-	para "あたしの"
-	line "おきにいりのわざマ"
-	cont "シンもあげるわ！"
+	cont "<POKEMON>がいうこと"
+	cont "をきくわ！"
+	para "交換した<POKEMON>も"
+	line "おなじなのよ！"
+	para "それにいあいぎりも"
+	line "いつでもつか"
+	cont "えるわ！"
+	para "いあいぎりでほそ"
+	line "いきをき<TM>すすめ"
+	cont "るの！"
+	para "あたしのおきに"
+	line "いりのわざマシンも"
+	cont "あげるわ！"
 	done
 
 CeruleanGymG1TMExplanationText:
-	text "わざマシン11にほん"
-	line "ばれ"
-	para "ひざしを"
-	line "つよくしてほのおの"
-	cont "いりょくアップ！"
+	text "わざマシン11に"
+	line "ほんばれ"
+	para "ひざしを強くして"
+	line "ほのおのいりょく"
+	cont "アップ！"
 	done
 
 CeruleanGymG1NoRoomText:
-	text "荷物を整理してから"
-	line "きたほうが"
+	text "にもつをせいり"
+	line "してからきたほうが"
 	cont "いいわよ！"
 	done
 
 CeruleanGymG1RematchAskText:
-	text "また あなたね！"
+	text "またあなたね！"
 	para "あたしの"
-	line "ポケモンも。"
-	para "もう一度勝負する？"
+	line "<POKEMON>も。"
+	para "もういちど"
+	line "勝負する？"
 	done
 
 CeruleanGymG1RematchAcceptText:
 	text "よし！こんどはてか"
-	line "げん しないわよ！"
+	line "げんしないわよ！"
 	done
 
 CeruleanGymG1RematchWinText:
-	text "やっぱり"
-	line "強いわね！"
+	text "やっぱり強いわね！"
 	prompt
 
 CeruleanGymG1RematchAfterText:
-	text "いい勝負だったわ！"
-	line "またちょうせんして"
-	cont "ね！"
+	text "いい勝負だ<KOUGEKI>わ！"
+	line "またちょうせん"
+	cont "してね！"
 	done
 
 CeruleanGymG1RematchDeclineText:
-	text "また こんどね！"
+	text "またこんどね！"
 	done
 
 CeruleanGymG1GuideText:
-	text "よう未来のチャンピ"
-	line "オン"
-	para "助言してやるぜ！"
-	para "リーダーの"
-	line "カスミは水タイプの"
-	cont "プロだぜ！"
-	para "くさタイプで"
-	line "みずをすいとっても"
-	cont "いいし"
+	text "ようみらいの"
+	line "チャンピオン"
+	para "じょげんしてや"
+	line "るぜ！"
+	para "リーダーのカスミは"
+	line "みずタイプのプロ"
+	cont "だぜ！"
+	para "くさタイプで水を"
+	line "すいと<TM>もいいし"
 	para "電気でしびれさせ"
 	line "ろ！！"
 	done
 
 CeruleanGymG1GuideWonText:
-	text "カスミに勝ったんだ"
-	line "な！言った通りだ"
-	cont "ろ！"
-	para "オレと おまえは"
+	text "カスミにか<KOUGEKI>"
+	line "んだな！い<KOUGEKI>と"
+	cont "おりだろ！"
+	para "オレとおまえは"
 	line "最高のコンビだぜ！"
 	done
 CeruleanGymGen1_MapEvents:

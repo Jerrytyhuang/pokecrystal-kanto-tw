@@ -2,9 +2,9 @@
 	dw 11, 346 ; height (dm), weight (hg)
 
 	db   "えいようまんてんの"
-	next "たまごをほしがって"
+	next "たまごをほしが<TM>"
 	next "ひとびとが探すがと"
 
 	page "てもめずらしいので"
-	next "めったにみつからな"
-	next "いポケモンなのだ。@"
+	next "め<KOUGEKI>にみつからな"
+	next "い<POKEMON>なのだ。@"

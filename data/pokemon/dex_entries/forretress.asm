@@ -2,7 +2,7 @@
 	dw 12, 1258 ; height (dm), weight (hg)
 
 	db   "ふといきのみきに"
-	next "くっついている。"
+	next "くっつい<WATASHI>。"
 	next "まわりのけはいを"
 
 	page "かんじるとカラの"

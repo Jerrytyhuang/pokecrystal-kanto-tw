@@ -119,151 +119,174 @@ PokemonFanClubBraggingSign:
 	jumptext PokemonFanClubBraggingSignText
 
 PokemonFanClubChairmanDidYouVisitToHearAboutMyMonText:
-	text "わしはファンクラブ"
-	line "の"
-	cont "会長じゃ！"
+	text "<POKEMON>だいすき"
+	line "クラブの会長は"
+	cont "わしじゃ！"
 
-	para "150ひき以上"
-	line "育てたことがあるぞ。"
+	para "育てた<POKEMON>は"
+	line "150ぴきをこえ"
+	cont "とる！"
 
-	para "ポケモンには"
-	line "うるさいぞ！"
-	cont "ポケモンが大好きだ。"
+	para "<POKEMON>にかんして"
+	line "はホントうるさい"
+	cont "ですぞ！"
 
-	para "わしのポケモンじま"
-	line "んを"
-	cont "聞きに来たのか？"
-	cont "そうなのか？"
+	para "きみはわしの"
+	line "<POKEMON>じまんを"
+	cont "ききにきたのかね？"
 	done
 
 PokemonFanClubChairmanRapidashText:
-	text "よし！よく聞け！"
+	text "そうか！ではさっそ"
+	line "く始めるか！"
 
-	para "一番好きなギャロッ"
-	line "プ"
-	cont "かわいくてかしこく"
-	cont "て…"
-	cont "最高にカッコいい！"
+	para "あのな<……>わしの"
+	line "おきにいりの"
+	cont "ギャロップが"
+	cont "な<……><……>"
 
-	para "ねるときいだくと暖"
-	line "かく"
-	cont "気持ちよくて…"
-	cont "もうかんぺきじゃ！"
+	para "<……>でな<……>"
+	line "が<……><……><……>かわ"
+	cont "いくてな<……>たまら"
+	cont "ん<……>くう<……><……>"
+	cont "さらに<……>もう<……>"
+	cont "すごすぎ<……><……>"
+	cont "で<……><……>そう思う"
+	cont "か<……><……>はー！"
 
-	para "おお、こんな時間！"
-	line "話しすぎたな！"
+	para "<……><……>だきし"
+	line "めて<……>ねると"
+	cont "きも<……>おフロの"
+	cont "ときも<……><……>じゃ"
+	cont "ろ<……><……><……><……>"
+	cont "すばらし<……>！<……>"
+	cont "うつく"
+	cont "し<……><……><……>"
+	cont "ありゃ！もうこんな"
+	cont "時間か！ちょっと"
+	cont "しゃべりすぎた"
+	cont "わい！"
 	done
 
 PokemonFanClubChairmanIWantYouToHaveThisText:
-	text "聞いてくれたお礼に"
-	line "これをやるぞ！"
+	text "わしの<POKEMON>"
+	line "じまんを大人しくき"
+	cont "いてたおれいに<……>"
+	cont "これは気持ちじゃ！"
 	done
 
 PokemonFanClubChairmanItsARareCandyText:
-	text "ポケモンが強くなる"
-	line "不思議なアメじゃ。"
+	text "<POKEMON>が強くなる"
+	line "不思議なアメじゃ！"
 
-	para "わしは戦って育てる"
-	line "派"
-	cont "だからやるぞ。"
+	para "いっしょに戦<TM>"
+	line "強くなるほうが"
+	cont "わしはすきなのでな"
 	done
 
 PokemonFanClubChairmanMoreTalesToTellText:
-	text "やあ、<PLAY_G>！"
+	text "やーやー"
+	line "<PLAY_G>！"
 
-	para "またわしの話を"
-	line "聞きに来たのか？"
+	para "またわしの<POKEMON>"
+	line "じまんをききに"
+	cont "きたのかね！"
 
-	para "ちがうのか？"
-	line "まだまだ"
-	cont "話はあるのになあ…"
+	para "<……>え？ちがう？な"
+	line "んじゃ<……>つまらん"
 	done
 
 PokemonFanClubChairmanHowDisappointingText:
-	text "残念じゃ…"
+	text "なんじゃつまら"
+	line "ん<……>きくきに"
+	cont "な<KOUGEKI>らきてく"
+	cont "れい！"
 
-	para "聞きたくなったら来"
+	para "聞きたくな<KOUGEKI>ら来"
 	line "い"
 	done
 
 PokemonFanClubReceptionistText:
-	text "会長のポケモン話は"
-	line "止まらないのよ…"
+	text "うちの会長は"
+	line "ホント<POKEMON>に"
+	cont "うるさいの！"
 	done
 
 PokemonFanClubClefairyGuyClefairyIsSoAdorableText:
-	text "ピッピがゆびをふる"
-	line "で"
-	cont "指をゆらす仕草が"
-	cont "ちょうかわいいの！"
+	text "ゆびをふ<TM>るし"
+	line "ぐさとい<KOUGEKI>ら<……>"
+	cont "むふー！ピッピたま"
+	cont "らーん！"
 	done
 
 PokemonFanClubClefairyGuyMakingDoWithADollIFoundText:
-	text "ピッピが好きだけど"
-	line "つかまえられないか"
-	cont "ら"
-	cont "拾った人形をいだい"
-	cont "てる"
+	text "ピッピがだいすきだ"
+	line "けどどうしてもつか"
+	cont "まえられなくて"
 	done
 
 PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
-	text "あら、無くした子が"
-	line "悲しんでるのね…"
+	text "そうかこのに"
+	line "んぎょうをおとした"
+	cont "女の子がかなしんで"
+	cont "いるんだ<……>"
 
-	para "わかったわ、これを"
-	line "返してあげてね。"
+	para "わか<KOUGEKI>よ！ピッピ"
+	line "にんぎょうをそのこ"
+	cont "にかえしてあげて！"
 
-	para "いつか本物のピッピ"
-	line "と"
-	cont "友達になるから"
-	cont "心配しないで！"
+	para "ぼくは自分の力で"
+	line "ピッピと友達に"
+	cont "なるよ！"
 	done
 
 PokemonFanClubPlayerReceivedDollText:
 	text "<PLAYER>は"
-	line "ピッピ人形を受け取"
-	cont "る"
+	line "ピッピにんぎょうを"
+	cont "あずか<KOUGEKI>！"
 	done
 
 PokemonFanClubClefairyGuyGoingToGetARealClefairyText:
-	text "見ててね、"
-	line "必ず本物の"
-	cont "ピッピと友達になる！"
+	text "ほんもののピッピと"
+	line "絶対に友達に"
+	cont "なるぞ！"
 	done
 
 PokemonFanClubClefairyGuyPackIsJammedFullText:
-	text "荷物がいっぱいだよ。"
+	text "きみのりュック"
+	line "いっぱいだよ！"
 	done
 
 PokemonFanClubTeacherText:
-	text "見て、かわいい"
-	line "ベイリーフよ！"
+	text "見て見て！私のべ"
+	line "イりーフ！"
 
-	para "頭の葉っぱかわいい！"
+	para "頭のはっぱがすっご"
+	line "くキュート！"
 	done
 
 PokemonFanClubClefairyDollText:
-	text "ピッピだ！…あれ？"
+	text "ピッピだ！<……>？"
 
-	para "そうか、人形だね。"
+	para "なんだピッピに"
+	line "んぎょうだ！"
 	done
 
 PokemonFanClubBayleefText:
-	text "ベイリーフ:リリー"
-	line "フ！"
+	text "べイりーフ「り"
+	line "りーふ！"
 	done
 
 PokemonFanClubListenSignText:
-	text "人の話はれいぎ正し"
-	line "く"
-	cont "聞きましょうね。"
+	text "かいぬしのじまんば"
+	line "なしにはしずかにみ"
+	cont "みをかたむけよう！"
 	done
 
 PokemonFanClubBraggingSignText:
-	text "だれかがじまんした"
-	line "ら"
-	cont "じまんし返せばいい"
-	cont "の！"
+	text "人のじまんばなしは"
+	line "10ばいにしてか"
+	cont "えそう！"
 	done
 
 PokemonFanClub_MapEvents:

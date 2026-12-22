@@ -143,21 +143,24 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "ガンテツ「お、"
-	line "<PLAYER>！"
-	para "うえでみはりをして"
-	line "た"
-	cont "やつをどなりつけた"
-	cont "んだ"
-	para "そしたらあやまって"
-	line "いどにおちてな。"
-	para "こしをうって"
-	line "うごけないんだよ。"
-	para "くそっ！体が"
-	line "うごけばオレの"
-	cont "ポケモンでおしおき"
-	cont "してやるところだが"
-	cont "……"
+	text "ガンテツ「おう"
+	line "<PLAYER>か"
+	para "上でみは<TM>たや"
+	line "つはおおごえでしか"
+	cont "りとばしたらに"
+	cont "げよ<KOUGEKI>がな<……>"
+	para "わしいどからおちて"
+	line "しもてこしをう<TM>"
+	cont "うごけんのじゃ"
+	para "くそう<……>元気な"
+	line "らわしの<POKEMON>が"
+	cont "ちょちょいとこらし"
+	cont "めたのに<……>"
+	para "まあええ"
+	line "<PLAYER>！わしの"
+	cont "かわりに<TRAINER>"
+	cont "だましいを見せるの"
+	cont "じゃ！"
 	para "しかたない。"
 	para "<PLAYER>、"
 	line "オレのかわりに"
@@ -166,39 +169,50 @@ SlowpokeWellB1FKurtText:
 	done
 
 KurtLeaveSlowpokeWellText:
-	text "ガンテツ「よくやっ"
-	line "た。"
-	cont "<PLAYER>！"
-	para "ガンテツ「よくやっ"
-	line "た。"
+	text "ガンテツ"
+	line "「<PLAYER>よう"
+	cont "や<KOUGEKI>なロケット"
+	cont "団のやつらにげてい"
+	cont "きお<KOUGEKI>わい"
+	para "こしのぐあいもよく"
+	line "な<KOUGEKI>しわしらもか"
+	cont "えるとしようぞ"
 	para "ロケットだんはにげ"
 	line "た。"
-	cont "こしもおさまってき"
+	cont "こしもおさま<TM>き"
 	cont "た。"
 	done
 
 GruntM29SeenText:
-	text "さあ、そとへでよう。"
-	cont "くそっ！うえで"
-	para "みはりをしてたら、"
-	line "じじいにどなられて"
-	para "おどろいたんだ。"
-	line "そのひょうしに"
-	para "ここへおちちまった。"
-	cont "おまえにあたって"
+	text "ちくしょう上で"
+	line "みは<TM>いたのに"
+	cont "なんだあのじいさん"
+	para "いきなりおおごえだ"
+	line "すからおどろいてい"
+	cont "どにおちてしま<KOUGEKI>"
+	para "ええいうさばらしに"
+	line "おまえをいじめると"
+	cont "するか！"
+	para "ここへおちち"
+	line "ま<KOUGEKI>。おまえに"
+	cont "あた<TM>"
 	done
 
 GruntM29BeatenText:
-	text "きをはらしてやる！"
-	line "ああっ！"
+	text "あーもーぜんぜんだ"
+	line "めだめだ！"
 	done
 
 GruntM29AfterBattleText:
-	text "今日はついてないぜ！"
-	cont "そうさ、オレたちが"
-	cont "ヤドンのしっぽを"
-	para "きってうってるんだ。"
-	cont "ぜんぶかねのためさ。"
+	text "そうだよおれたちが"
+	line "ヤドンのシッポを"
+	cont "き<TM>はう<TM>いた"
+	cont "んだよ"
+	para "それもこれもかねも"
+	line "うけのためさそうか"
+	cont "ねのためならな"
+	cont "んだ<TM>するのが"
+	cont "<ROCKET>！"
 	para "そうさ！オレたちは"
 	line "ロケットだん！"
 	para "かねのためなら"
@@ -206,90 +220,92 @@ GruntM29AfterBattleText:
 	done
 
 GruntM1SeenText:
-	text "なんだと？"
-	para "オレたちの仕事を"
-	line "じゃまするなら"
-	cont "ようしゃしないぞ！"
+	text "なんだ？"
+	para "おれたちの仕事じゃ"
+	line "まするならようしゃ"
+	cont "はしないぞ！"
 	done
 
 GruntM1BeatenText:
-	text "今日はゆるしてやる、"
-	cont "おぼえてろよ！"
+	text "くっ！なかなかや"
+	line "るなだがつぎからは"
+	cont "そうはいかないぜ"
 	done
 
 TrainerGruntM1WhenTalkText:
-	text "3ねんまえに"
-	line "かいさんしたさ。"
-	para "でもオレたちはかげ"
-	line "で"
-	cont "ずっと勝つどうして"
-	cont "る。"
-	para "これからどうなるか"
-	line "みていろよ！"
+	text "たしかにわれら"
+	line "<ROCKET>は3ねん"
+	cont "まえにかいさんした"
+	para "だがなこうしてちか"
+	line "にもぐり活動を"
+	cont "つづけていたのだ"
+	para "これからなにが"
+	line "起きるかたのしみに"
+	cont "してるがいいぜ！"
 	done
 
 GruntM2SeenText:
-	text "おいしいしっぽを"
-	line "取るなだって？"
-	para "おまえのいうことを"
-	line "きいたらロケットだ"
-	cont "んの"
-	cont "名前にキズがつくぜ！"
+	text "シッポをとるのをや"
+	line "めろ<TM>？"
+	para "人にいわれてやめ"
+	line "てたら<ROCKET>の"
+	cont "ながすたるぜ！"
 	done
 
 GruntM2BeatenText:
-	text "つ……つよすぎる…"
-	line "…"
+	text "つつよすぎる<……>"
 	done
 
 GruntM2AfterBattleText:
-	text "かねがいるから"
-	line "しっぽをうってるけ"
-	cont "ど…"
-	para "したっぱは"
-	line "つらいよなあ！"
+	text "かねもうけとはいえ"
+	line "ヤドンのシッポを"
+	cont "うるなんて<……>"
+	para "したっぱはつらい"
+	line "ぜ<……>"
 	done
 
 GruntF1SeenText:
-	text "しっぽを取るなだと？"
-	para "だったらオレたちを"
-	line "ぜんいんたおしてみ"
-	cont "ろ！"
+	text "シッポをとるのをや"
+	line "めろ<TM>？"
+	para "じゃあ私たちぜん"
+	line "いんをたおしてご"
+	cont "らん！"
 	done
 
 GruntF1BeatenText:
-	text "このクソガキめ！"
+	text "まあこにくたらしい"
 	done
 
 GruntF1AfterBattleText:
-	text "ヤドンのしっぽは"
-	line "またすぐにはえてく"
-	cont "る！"
-	para "うってなにが"
+	text "ヤドンのシッポ"
+	line "なんてすぐには"
+	cont "えてくるじゃない"
+	cont "それをう<TM>なにが"
+	cont "悪いのよ！"
+	para "う<TM>なにが"
 	line "悪いんだ？"
 	done
 
 SlowpokeWellB1FSlowpokeWithMailText:
-	text "しっぽをきられた"
-	line "ヤドンがいる……"
-	para "あれ？メールをもっ"
-	line "てる"
-	cont "よんでみますか？"
+	text "ヤドンだ<……>シッポ"
+	line "をきられ<WATASHI><……>"
+	para "おやメールを持<TM>"
+	line "いるよんでみる？"
 	done
 
 SlowpokeWellB1FSlowpokeMailText:
-	text "<PLAYER>はよんだ。"
-	para "おりこうにして、"
-	line "おじいちゃんとヤド"
-	cont "ンと"
-	cont "るすばんしてるんだ"
-	cont "よ。"
+	text "<PLAYER>はメール"
+	line "をよんでみた！"
+	para "おじいさんと"
+	line "ヤドンとなかよく"
+	cont "おるすばんしてねお"
+	cont "父さんより"
 	para "パパより"
 	done
 
 SlowpokeWellB1FTaillessSlowpokeText:
-	text "しっぽをきられた"
-	line "ヤドンがいる……"
+	text "ヤドンだ<……>シッポ"
+	line "をきられ<WATASHI><……>"
 	done
 
 SlowpokeWellB1F_MapEvents:

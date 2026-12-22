@@ -76,90 +76,105 @@ Route8FruitTree:
 	fruittree FRUITTREE_ROUTE_8
 
 BikerDwayneSeenText:
-	text "カントーポケモン"
-	line "れんごうだ！"
+	text "オレら"
+	line "<TRAINER>グループ"
+	cont "（カントー<POKEMON>"
+	cont "れんごう）！おまえ"
+	cont "なんかこうだ！"
 
-	para "ひきつぶしてやるぜ！"
+	para "ひきつぶしてや"
+	line "るぜ！"
 	done
 
 BikerDwayneBeatenText:
-	text "ご、ごめんなさい！"
+	text "ごごめんなさーい！"
 	done
 
 BikerDwayneAfterBattleText:
-	text "カントーれんごうは"
-	line "ふめつだぞ！"
+	text "（カントー<POKEMON>"
+	line "れんごう）はえいえ"
+	cont "んにふめつだっ！"
 	done
 
 BikerHarrisSeenText:
-	text "けいさつがち勝つう"
-	line "ろ"
-	cont "ふうさしやがった！"
+	text "オレたちのなわばり"
+	line "地下通路をへ"
+	cont "いさしやが<KOUGEKI>！"
+	cont "むかつくーっ！"
 	done
 
 BikerHarrisBeatenText:
-	text "ゆるしてくれ！"
+	text "ゆゆるしてくだ"
+	line "さーい！"
 	done
 
 BikerHarrisAfterBattleText:
-	text "ジョウトのがきに"
-	line "負けるとは…"
+	text "ジョウトのヤツに負"
+	line "けてしま<KOUGEKI><……>！"
 	done
 
 BikerZekeSeenText:
-	text "カントーポケモン"
-	line "れんごう！"
-	cont "最高だぜ！"
+	text "（カントー<POKEMON>"
+	line "れんごう）"
+	cont "ヨロシクっ！"
 	done
 
 BikerZekeBeatenText:
-	text "うわっ！すみません！"
+	text "すすみませーん！"
 	done
 
 BikerZekeAfterBattleText:
-	text "これからはめいわく"
-	line "を"
-	cont "かけないようにする"
-	cont "…"
+	text "これからはあまり"
+	line "ひとにめいわくを"
+	cont "かけないように"
+	cont "します<……>ハイ"
 	done
 
 SupernerdSamSeenText:
-	text "リニアはどうやって"
-	line "は知っているんだ？"
+	text "りニアの"
+	line "メカニズム<TM>どう"
+	cont "な<TM>るのかなー？"
 	done
 
 SupernerdSamBeatenText:
-	text "リニアをちょっと"
-	line "みたかっただけだよ"
-	cont "…"
+	text "りニアをひと"
+	line "めだけでもみた"
+	cont "か<KOUGEKI><……><……>"
 	done
 
 SupernerdSamAfterBattleText:
-	text "じしゃくの力は"
+	text "じしゃくのちか"
+	line "ら<TM>すげー！"
 	done
 
 SupernerdTomSeenText:
-	text "すごいな！"
-	line "ふん…バッジを"
+	text "ほぅ…きみは"
+	line "ジムバッジをたく"
+	cont "さん持っ<WATASHI>よ"
+	cont "うだね"
 	done
 
 SupernerdTomBeatenText:
-	text "ずいぶんあつめたな。"
-	cont "やっぱり強いか…"
+	text "思<KOUGEKI>とおりだ…"
+	line "強い！"
 	done
 
 SupernerdTomAfterBattleText:
-	text "ジムバッジがあると"
-	line "勝負でゆうりだな"
+	text "ジムバッジを"
+	line "持っ<WATASHI>と対戦が"
+	cont "ゆうりになるんだよ"
 	done
 
 Route8LockedDoorText:
-	text "かぎがかかってる…"
+	text "カギがかか<TM>い"
+	line "る！<……>あけられ"
+	cont "ない！"
 	done
 
 Route8UndergroundPathSignText:
-	text "チラシはやぶれて"
-	line "よめない…"
+	text "<……>チラシがは"
+	line "がされてるよめな"
+	cont "い<……>！"
 	done
 
 Route8_MapEvents:

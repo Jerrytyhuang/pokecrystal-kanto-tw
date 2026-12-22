@@ -37,30 +37,30 @@ FuchsiaGoodRodG1FishingGuruScript:
 
 
 FuchsiaGoodRodG1AskText:
-	text "わしはつり名人の"
-	line "兄何時ゃ！"
-	para "つりがもう大ー好き"
-	line "でのう！"
-	para "きみはつりずきか"
-	line "い？"
+	text "わしはつりめいじん"
+	line "のあになんじゃ！"
+	para "つりがもうだいー"
+	line "すきでのう！"
+	para "きみはつりずき"
+	line "かい？"
 	done
 
 FuchsiaGoodRodG1YesText:
-	text "よしよし！気が合い"
-	line "そうじゃのう！"
-	para "これを持っていけ、"
-	line "若者よ！"
+	text "よしよし！きが"
+	line "あいそうじゃのう！"
+	para "これを持<TM>いけわ"
+	line "かものよ！"
 	done
 
 FuchsiaGoodRodG1NoText:
-	text "おお……"
-	line "それはちょっと"
-	cont "がっかりじゃのう……"
+	text "おお<……>それは"
+	line "ちょっとがっか"
+	cont "りじゃのう<……>"
 	done
 
 FuchsiaGoodRodG1AfterText:
-	text "やあ、<PLAYER>！"
-	para "つれ取るかい？"
+	text "やあ<PLAYER>！"
+	para "つれとるかい？"
 	done
 FuchsiaGoodRodHouseGen1_MapEvents:
 	db 0, 0 ; filler

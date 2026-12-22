@@ -19,33 +19,33 @@ CinnabarLabG1TestingRoomSign:
 	jumptext CinnabarLabG1TestingRoomSignText
 
 CinnabarLabG1FishingGuruScriptText:
-	text "ここでは"
-	line "ポケモンをくわしく"
-	cont "研究しています。"
-	para "めずらしい"
-	line "ポケモンをしらべて"
-	cont "ほしいとよく"
-	cont "もってきますよ。"
+	text "ここでは<POKEMON>を"
+	line "くわしく研究してい"
+	cont "ます。"
+	para "めずらしい<POKEMON>"
+	line "をしらべてほしいと"
+	cont "よく持<TM>き"
+	cont "ますよ。"
 	done
 
 CinnabarLabG1PhotoText:
-	text "研究所を作った"
-	line "フジ博士の写真だ！"
+	text "研究所を作<KOUGEKI>フジ"
+	line "博士の写真だ！"
 	done
 
 CinnabarLabG1MeetingRoomSignText:
-	text "ポケモン研究所"
-	line "かいぎしつ"
+	text "<POKEMON>研究所か"
+	line "いぎしつ"
 	done
 
 CinnabarLabG1RAndDSignText:
-	text "ポケモン研究所"
-	line "かいはつしつ"
+	text "<POKEMON>研究所か"
+	line "いはつしつ"
 	done
 
 CinnabarLabG1TestingRoomSignText:
-	text "ポケモン研究所"
-	line "じっけんしつ"
+	text "<POKEMON>"
+	line "研究所実験しつ"
 	done
 CinnabarLabGen1_MapEvents:
 	db 0, 0 ; filler

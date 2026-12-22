@@ -33,29 +33,26 @@ HouseForSaleBookshelf:
 Route5CleanseTagHouseGrannyText1:
 	text "イヤアアア！"
 
-	para "よくない かげが"
-	line "きみに とりついて"
-	cont "おるぞ。"
+	para "よくないかげが"
+	line "きみにとりついてお"
+	cont "るぞ。"
 
-	para "これで おはらいし"
-	line "ろ！"
+	para "これでおはらい"
+	line "しろ！"
 	done
 
 Route5CleanseTagHouseGrannyText2:
-	text "あぶない"
-	line "ところだった"
-	cont "でも もう"
-	cont "まもられて"
-	cont "いるぞ。"
+	text "あぶないところ"
+	line "だ<KOUGEKI>でももうまも"
+	cont "られ<WATASHI>ぞ。"
 	done
 
 Route5CleanseTagHouseTeacherText:
 	text "おばあちゃんは"
-	line "あくりょう"
-	cont "ばらいが"
+	line "あくりょうばらいが"
 
-	para "びっくりさせてごめ"
-	line "ん。"
+	para "びっくりさせてご"
+	line "めん。"
 	done
 
 Route5CleanseTagHouse_MapEvents:

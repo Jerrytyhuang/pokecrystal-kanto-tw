@@ -49,67 +49,59 @@ LavenderTownG1MartSign:
 	jumpstd MartSignScript
 
 LavenderTownG1GhostsText:
-	text "ゆうれいを"
-	line "しんじるかい？"
+	text "ゆうれいをしんじる"
+	line "かい？"
 	done
 
 LavenderTownG1BelieversText:
-	text "ほんとかい？信じる"
-	line "人も いるんだな……"
+	text "ほんとかい？"
+	line "しんじるひとも"
+	cont "いるんだな<……>"
 	done
 
 LavenderTownG1GuessNotText:
-	text "ははは"
-	line "そうだよな。"
-	para "きみの かたの"
-	line "うえのしろい"
-	cont "ては…きっと"
-	cont "何かの見間ちがい"
+	text "はははそうだよな。"
+	para "きみのかたの上の"
+	line "しろいては…きっと"
+	cont "なんかのみまちがい"
 	done
 
 LavenderTownG1CooltrainerMScriptText:
-	text "ここは"
-	line "ポケモンのはかばと"
-	cont "いわれてる。"
-	para "ポケモンタワーでく"
-	line "ようを"
-	cont "してるんだ。"
+	text "<KOKO_WA><POKEMON>のは"
+	line "かばといわれてる。"
+	para "<POKEMON>タワーでく"
+	line "ようをしてるんだ。"
 	done
 
 LavenderTownG1SuperNerdScriptText:
-	text "ポケモンタワーにゆ"
-	line "うれいが"
-	cont "でたんだ。"
-	para "ロケットだんにやら"
-	line "れた たましいかも"
-	cont "な。"
+	text "<POKEMON>タワーにゆ"
+	line "うれいがでたんだ。"
+	para "<ROCKET>にやられ"
+	line "たたましいかもな。"
 	done
 
 LavenderTownG1SignText:
-	text "シオンタウン気高い"
-	line "むらさきの町"
+	text "シオンタウンけだか"
+	line "いむらさきのまち"
 	done
 
 LavenderTownG1SilphScopeSignText:
-	text "新製品"
+	text "しんせいひん"
 	line "シルフスコープ！"
-	para "みえない"
-	line "ものがみえるように"
-	cont "なる！"
+	para "みえないものが"
+	line "みえるようになる！"
 	para "シルフカンパニー"
 	done
 
 LavenderTownG1VolunteerHouseSignText:
-	text "シオン"
-	line "ポケモンボランティ"
-	cont "ア ハウス"
+	text "シオン<POKEMON>ボ"
+	line "ランティアハウス"
 	done
 
 LavenderTownG1TowerSignText:
-	text "ポケモンの"
-	line "たましいやすらかに"
-	cont "ねむれポケモンタ"
-	cont "ワー"
+	text "<POKEMON>のたまし"
+	line "いやすらかにねむれ"
+	cont "<POKEMON>タワー"
 	done
 LavenderTownGen1_MapEvents:
 	db 0, 0 ; filler

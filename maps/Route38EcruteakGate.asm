@@ -10,13 +10,16 @@ Route38EcruteakGateOfficerScript:
 	jumptextfaceplayer Route38EcruteakGateOfficerText
 
 Route38EcruteakGateOfficerText:
-	text "どこからきたって？"
-	line "ワカバタウンかい？"
+	text "きみはどこからきた"
+	line "んだい？"
 
-	para "ウツギ博士のいる"
+	para "えっ"
+	line "ワカバタウン！？"
 
-	para "まちだよな？"
-	line "ずいぶんとおくから"
+	para "ああウツギ博士が"
+	line "いらっしゃる"
+	cont "町でしょずいぶんと"
+	cont "遠くからきたんだね"
 
 	para "ここまで"
 	line "きたんだなあ。"

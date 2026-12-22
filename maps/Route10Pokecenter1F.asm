@@ -35,35 +35,38 @@ Route10Pokecenter1FCooltrainerFScript:
 	jumptextfaceplayer Route10Pokecenter1FCooltrainerFText
 
 Route10Pokecenter1FGentlemanText:
-	text "どうくつの横に"
-	line "ポケモンセンター？"
+	text "どうくつのよこに"
+	line "<POKEMON>センター？"
 
 	para "すごく便利だね！"
 	done
 
 Route10Pokecenter1FGymGuideText:
-	text "発電所の所長が"
-	line "強い人を探してる。"
+	text "発電所のしょちょ"
+	line "うが強いひとを"
+	cont "探してる。"
 
-	para "何かぬすまれたみた"
-	line "いで"
-	cont "取り返したいらしい。"
+	para "なんかぬすまれ"
+	line "たみたいでとりか"
+	cont "えしたいらしい。"
 	done
 
 Route10Pokecenter1FGymGuideText_ReturnedMachinePart:
-	text "ロケット団がジョウ"
-	line "ト"
-	cont "で復活したがすぐ"
-	cont "解散したらしい。"
+	text "<ROCKET>が"
+	line "ジョウトで復活した"
+	cont "がすぐかいさんした"
+	cont "らしい。"
 
-	para "知らなかったよ。"
+	para "しらなか<KOUGEKI>よ。"
 	done
 
 Route10Pokecenter1FCooltrainerFText:
-	text "外に出ると大きな"
-	line "建物の屋根が見える。"
+	text "外にでると大きな"
+	line "たてもののやねが"
+	cont "みえる。"
 
-	para "そこが無人発電所だ。"
+	para "そこがむじん"
+	line "発電所だ。"
 	done
 
 Route10Pokecenter1F_MapEvents:

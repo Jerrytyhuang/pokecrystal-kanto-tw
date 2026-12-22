@@ -24,8 +24,8 @@ IcePathB2FMahoganySideHiddenCarbos:
 	hiddenitem CARBOS, EVENT_ICE_PATH_B2F_MAHOGANY_SIDE_HIDDEN_CARBOS
 
 IcePathB2FMahoganySideBoulderText:
-	text "氷に固まってて"
-	line "全く動かない。"
+	text "こおりにめりこんで"
+	line "ておせそうにない…"
 	done
 
 IcePathB2FMahoganySide_MapEvents:

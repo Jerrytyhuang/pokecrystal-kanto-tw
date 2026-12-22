@@ -809,8 +809,8 @@ Text_TradeReceptionistMobile:
 	done
 
 Text_ThisWayToMobileRoom: ; unreferenced
-	text "モバイルルームはこ"
-	line "ちら"
+	text "モバイルルームは"
+	line "こちら"
 	done
 
 Text_BattleReceptionistIntro:
@@ -837,7 +837,7 @@ Text_TimeCapsuleReceptionistIntro:
 	text "タイムカプセルへ"
 	line "ようこそ。"
 
-	para "かこの世界と"
+	para "かこのせかいと"
 	line "交換ができます。"
 
 	para "じくうをこえた"
@@ -851,7 +851,8 @@ YourFriendIsNotReadyText:
 
 Text_MustSaveGame:
 	text "通信のまえに"
-	line "レポートをかきます。"
+	line "レポートをか"
+	cont "きます。"
 	done
 
 Text_PleaseWait:
@@ -859,13 +860,12 @@ Text_PleaseWait:
 	done
 
 Text_LinkTimedOut:
-	text "時間がたちすぎたた"
-	line "め"
-	cont "せつぞくがきれまし"
-	cont "た。"
+	text "時間がたちすぎ"
+	line "たためせつぞくが"
+	cont "きれました。"
 
 	para "お友達とれんらくを"
-	line "とってください。"
+	line "と<TM>ください。"
 	prompt
 
 Text_PleaseComeAgain:
@@ -877,8 +877,8 @@ Text_PleaseComeInDuplicate: ; unreferenced
 	prompt
 
 Text_TemporaryStagingInLinkRoom: ; unreferenced
-	text "さきにルームへ"
-	line "おはいりください。"
+	text "さきにルームへおは"
+	line "いりください。"
 	done
 
 Text_CantLinkToThePast:
@@ -888,7 +888,7 @@ Text_CantLinkToThePast:
 
 Text_IncompatibleRooms:
 	text "おたがいのルームが"
-	line "あっていません。"
+	line "あ<TM>いません。"
 	prompt
 
 Text_PleaseComeIn:
@@ -900,115 +900,116 @@ Text_PleaseEnter: ; unreferenced
 	prompt
 
 Text_RejectNewMon:
-	text "すみませんーー"
-	line "つれてはいれません。"
-	cont "@"
+	text "すみませんーーつれ"
+	line "てはいれません。@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_RejectMonWithNewMove:
-	text "わすれてきてくださ"
-	line "い"
-	cont "@"
+	text "忘れてきてください@"
 	text_ram wStringBuffer2
-	text "を覚えた"
-	cont "@"
+	text "を覚えた@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_RejectMonWithMail:
-	text "メールをもった"
-	line "ポケモンはダメです。"
-	cont "@"
+	text "メールを持<KOUGEKI>"
+	line "<POKEMON>はダメ"
+	cont "です。@"
 	text_ram wStringBuffer1
 	text "。"
 	prompt
 
 Text_TimeCapsuleClosed:
-	text "調整中のタイムカプ"
-	line "セル"
-	cont "ただいま調整中"
+	text "ちょうせいちゅうの"
+	line "タイムカプセル"
+	cont "ただいまちょうせい"
+	cont "ちゅう"
 	done
 
 Text_TradeRoomClosed:
-	text "調整中の交換マシ"
-	line "ン"
-	cont "ただいま調整中"
+	text "ちょうせいちゅうの"
+	line "交換マシンただいま"
+	cont "ちょうせいちゅう"
 	done
 
 Text_BattleRoomClosed:
-	text "調整中の対戦マシン"
-	line "ただいま調整中"
+	text "ちょうせいちゅうの"
+	line "対戦マシンただいま"
+	cont "ちょうせいちゅう"
 	done
 
 Text_MysteryGiftDeliveryGuy_Intro:
-	text "こんにちは！きみが"
-	line "<PLAYER>さんですね？"
+	text "こんにちは！"
+	line "きみが<PLAYER>"
+	cont "さんですね？"
 
-	para "こちらをおわたしす"
-	line "る"
-	cont "ようにたのまれてい"
-	cont "る。"
+	para "こちらをお私する"
+	line "ようにたのまれて"
+	cont "いる。"
 	done
 
 Text_MysteryGiftDeliveryGuy_HereYouGo:
-	text "どうぞうけとって下"
-	line "さい"
+	text "どうぞうけと<TM>く"
+	line "ださい"
 	done
 
 Text_MysteryGiftDeliveryGuy_Outro:
-	text "またのごりようを"
-	line "おまちしております。"
+	text "またのごりようをお"
+	line "まちしております。"
 	done
 
 Text_MysteryGiftDeliveryGuy_NoRoom:
-	text "あ、持ち物が"
-	line "いっぱいのようです"
-	cont "ね。"
+	text "あ持ち物がいっぱい"
+	line "のようですね。"
 
 	para "かくちのセンターで"
-	line "うけとってください。"
+	line "うけと<TM>くだ"
+	cont "さい。"
 	done
 
 Text_MysteryGiftDeliveryGuy_SaidNo:
 	text "いらないのですか？"
-	line "へんですね……"
+	line "へんですね<……>"
 	done
 
 Text_OhPleaseWait:
-	text "あ、しょうしょう"
+	text "あしょうしょうおま"
+	line "ちください。"
 	done
 
 Text_ChangeTheLook:
-	text "おまちください。"
-	line "すこしみた目を"
+	text "すこしみためをか"
+	line "えますね<……>"
 	done
 
 Text_LikeTheLook:
-	text "かえますね……"
-	line "こんなかんじで"
+	text "こんなかんじでいか"
+	line "がでしょうか？"
 	done
 
 Text_BrokeStadiumRules:
-	text "いかがでしょうか？"
+	text "申し訳ありません！"
+	line "<POKEMON>をごようい"
+	cont "ください。タマゴは"
+	cont "のぞきます。"
 
-	para "もうしわけありませ"
-	line "ん！"
-	cont "ポケモンをごようい"
+	para "6ひきはすべてべつ"
+	line "べつの種類で"
 
-	para "ください。"
-	line "タマゴはのぞきます。"
+	para "おなじ道具はも"
+	line "たせられません。"
 
-	para "6ひきはすべて"
-	line "べつべつの種類で"
+	para "準備ができたらまた"
+	line "おこしください。"
 
 	para "おなじ道具は"
 	line "もたせられません。"
 
-	para "準備ができたら"
-	line "またおこしください。"
+	para "準備ができたらまた"
+	line "おこしください。"
 	done
 
 Pokecenter2F_MapEvents:

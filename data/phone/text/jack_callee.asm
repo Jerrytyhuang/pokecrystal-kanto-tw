@@ -1,69 +1,67 @@
 JackAnswerPhoneText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "おはよう、"
+	para "おはよう"
 	line "<PLAY_G>！"
 	done
 
 JackAnswerPhoneDayText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "<PLAY_G>、最近"
-	line "元気にしてる？"
+	para "<PLAY_G>"
+	line "最近元気にしてる？"
 	done
 
 JackAnswerPhoneNiteText:
-	text "はい、こちら"
-	line "@"
+	text "はいこちら@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "こんばんは<PLAY_G>"
+	para "こんばんは"
+	line "<PLAY_G>"
 	done
 
 JackGreetText:
-	text "<PLAY_G>おはよう！"
+	text "<PLAY_G>おは"
+	line "よう！"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "元気にしてるかい？"
+	text "。元気にしてる"
+	line "かい？"
 	done
 
 JackGreetDayText:
-	text "<PLAY_G>こんにちは！"
+	text "<PLAY_G>こんに"
+	line "ちは！"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "いい天気だよね？"
+	text "。いい天気だよね？"
 	done
 
 JackGreetNiteText:
-	text "<PLAY_G>こんばんは"
+	text "<PLAY_G>こん"
+	line "ばんは"
 
-	para "ぼくだよ、@"
+	para "ぼくだよ@"
 	text_ram wStringBuffer3
-	text "。"
-	line "いまひまかい？"
+	text "。いまひまかい？"
 	done
 
 JackGenericText:
-	text "きみのポケモンは"
+	text "きみの<POKEMON>は"
 	line "元気にしてるかい？"
 
 	para "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "こうきしんがつよく"
-	cont "て"
+	line "こうきしんが強くて"
 
-	para "こまってるよ。ぼく"
-	line "ににたのかなあ……"
+	para "こま<TM>るよ。ぼく"
+	line "ににたのかなあ<……>"
 	done

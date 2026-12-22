@@ -11,10 +11,9 @@ UndergroundPathRoute7G1ManScript:
 	jumptextfaceplayer UndergroundPathRoute7G1ManScriptText
 
 UndergroundPathRoute7G1ManScriptText:
-	text "タマムシの近くにね"
-	line "むたい"
-	cont "ポケモンがでたらし"
-	cont "いよ。"
+	text "タマムシの近くに"
+	line "ねむたい<POKEMON>が"
+	cont "でたらしいよ。"
 	done
 UndergroundPathRoute7Gen1_MapEvents:
 	db 0, 0 ; filler

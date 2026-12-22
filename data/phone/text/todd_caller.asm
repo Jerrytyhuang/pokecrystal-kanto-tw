@@ -2,20 +2,17 @@ ToddLooksCuteLikeMeText:
 	text "ボクの@"
 	text_ram wStringBuffer4
 	text_start
-	line "どんどんボクににて"
-	cont "かわいくなってきた"
-	cont "よ！！"
+	line "どんどんボクにに"
+	line "てかわいくな<TM>き"
+	cont "たよ！！"
 	done
 
 ToddDefeatedMonText:
-	text "それとね、しって"
-	line "る？"
+	text "それとね知<TM>る？"
 
-	para "いまではもう"
-	line "よゆうで@"
+	para "今ではもうよゆうで@"
 	text_ram wStringBuffer4
-	text "に勝てる"
-	cont "よ。"
+	text "にかてるよ。"
 
 	para "そろそろコガネジム"
 	line "にちょうせんしよう"
@@ -23,30 +20,30 @@ ToddDefeatedMonText:
 	done
 
 ToddLostAMonText:
-	text "それとね、しって"
-	line "る？さっきあともう"
-	cont "すこしでかてそう"
-	cont "だった@"
+	text "それとね知<TM>る？"
+	line "さっきあともうすこ"
+	cont "しでかてそうだ<KOUGEKI>@"
 	text_ram wStringBuffer4
 	text "のに。"
 
 	para "まだまだレベルが"
-	line "たりないみたい……"
+	line "たりないみたい<……>"
 	done
 
 ToddBattleRematchText:
 	text "きみはいまきっと"
-	line "ずっとつよくなって"
-	cont "るね"
+	line "ずっと強く"
+	cont "な<TM>るね"
 
-	para "勝負でその力をみせ"
-	line "てくれないかい？た"
-	cont "のしみにしてるよ！"
+	para "勝負でそのちからを"
+	line "見せてくれないか"
+	cont "い？たのしみに"
+	cont "してるよ！"
 
-	para "ボク、@"
+	para "ボク@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるよ。"
+	line "でま<TM>るよ。"
 	done
 
 ToddHangUpText:
@@ -54,54 +51,55 @@ ToddHangUpText:
 	done
 
 ToddDepartmentStoreBargainSaleText:
-	text "ついにやってきた！"
-	line "みんなのイベント"
-	cont "だ！"
+	text "ついにや<TM>"
+	line "きた！みんなの"
+	cont "イベントだ！"
 
 	para "コガネデパートの"
-	line "バーゲンが始まる"
-	cont "よ！"
+	line "バーゲンが始ま"
+	cont "るよ！"
 
-	para "やすい！お得！"
-	line "コガネシティの"
-	cont "おおチャンスだ！"
+	para "安い！おとく！"
+	line "コガネシティのおお"
+	cont "チャンスだ！"
 
 	para "あれ？おみせのひと"
-	line "みたいだったかい？"
+	line "みたいだっ高い？"
 
-	para "まあ、まねしてみた"
-	line "んだけどね……"
+	para "まあまねしてみたん"
+	line "だけどね<……>"
 
-	para "とにかくぜったいに"
-	line "いってみたほうがい"
-	cont "いよ"
+	para "とにかく絶対に"
+	line "い<TM>みたほうが"
+	cont "いいよ"
 	done
 
 ToddSavingUpForBargainSaleText:
-	text "つぎのバーゲンにむ"
-	line "けてちょきんしてる"
-	cont "んだ。つぎはいつか"
+	text "次のバーゲンに"
+	line "むけてちょきんして"
+	cont "るんだ。次はいつか"
 	cont "なあ？"
 	done
 
 ToddLookingForwardToBattleText:
 	text "どこにいるんだい？"
 
-	para "はやく勝負しようよ！"
+	para "はやく勝負しよ"
+	line "うよ！"
 
-	para "ボク、@"
+	para "ボク@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるよ。"
+	line "でま<TM>るよ。"
 	done
 
 ToddHaveYouGoneToDepartmentStoreText:
 	text "まだコガネデパート"
-	line "へいってないのか"
+	line "へい<TM>ないのか"
 	cont "い？ボクはもうみて"
 	cont "きたよ！"
 
-	para "おトクなものいっぱ"
-	line "いだからはやくいこ"
-	cont "うよ！！"
+	para "おトクなもの"
+	line "いっぱいだからはや"
+	cont "くいこうよ！！"
 	done

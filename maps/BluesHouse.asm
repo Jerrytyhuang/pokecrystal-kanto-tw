@@ -72,8 +72,8 @@ DaisyScript:
 	end
 
 DaisyHelloEra1Text:
-	text "ナナミ「ポケモンも"
-	line "いきているのよ！"
+	text "ナナミ「<POKEMON>も"
+	line "いき<WATASHI>のよ！"
 
 	para "つかれたときは"
 	line "ちゃんとやすませて"
@@ -87,21 +87,21 @@ DaisyHelloText:
 	para "ジムリーダーなの。"
 
 	para "でもよくでかけるか"
-	line "ら"
-	cont "トレーナーのみんな"
-	cont "が"
-	para "こまってるみたい。"
+	line "ら<TRAINER>の"
+	cont "みんなが"
+	para "こま<TM>るみたい。"
 	done
 
 DaisyOfferGroomingText:
-	text "ナナミ「ちょうど"
-	line "いいところにきたわ！"
-	para "いまお茶をいれるの。"
+	text "ナナミ「ちょうどい"
+	line "いところにきたわ！"
+	para "いまおちゃをいれ"
+	line "るの。"
 
 	para "いっしょにどう？"
 
-	para "あら、ポケモンが"
-	line "すこしよごれてるわ。"
+	para "あら<POKEMON>がすこ"
+	line "しよごれてるわ。"
 
 	para "1ぴきブラッシング"
 	line "してあげようか？"
@@ -113,46 +113,45 @@ DaisyWhichMonText:
 	done
 
 DaisyAlrightText:
-	text "ナナミ「よし、"
-	line "すぐにきれいにする"
-	cont "わ"
+	text "ナナミ「よしすぐに"
+	line "きれいにするわ"
 	done
 
 GroomedMonLooksContentText:
 	text_ram wStringBuffer3
-	text "とっても"
-	line "気持ちよさそう。"
+	text "と<TM>も気持ちよさ"
+	line "そう。"
 	done
 
 DaisyAllDoneText:
-	text "ナナミ「はい、"
-	line "できあがり！"
+	text "ナナミ「はいで"
+	line "きあがり！"
 
-	para "みてみて、"
-	line "きれいになったでし"
-	cont "ょ"
+	para "見てみてきれいに"
+	line "な<KOUGEKI>でしょ"
 
-	para "とってもかわいい"
-	line "ポケモンね。"
+	para "と<TM>もかわいい"
+	line "<POKEMON>ね。"
 	done
 
 DaisyAlreadyGroomedText:
-	text "ナナミ「毎日"
-	line "この時間にお茶なの"
+	text "ナナミ「毎日この"
+	line "時間におちゃなの"
 
 	para "いっしょにどうぞ。"
 	done
 
 DaisyRefusedText:
 	text "ナナミ「しないの？"
-	line "じゃあお茶に"
+	line "じゃあおちゃに"
 
 	para "しましょう。"
 	done
 
 DaisyCantGroomEggText:
-	text "ナナミ「ごめんね、"
-	line "タマゴはできないの。"
+	text "ナナミ「ごめんね"
+	line "タマゴはできな"
+	cont "いの。"
 	done
 
 BluesHouse_MapEvents:

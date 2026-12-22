@@ -2,7 +2,7 @@
 	dw 14, 712 ; height (dm), weight (hg)
 
 	db   "ぬけおちたツノにつ"
-	next "いている丸い玉を粉"
+	next "い<WATASHI>丸い玉を粉"
 	next "にしてにおいをかぐ"
 
 	page "と、ぐっすりねむる"

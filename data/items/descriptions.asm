@@ -264,8 +264,8 @@ MasterBallDesc:
 	next "必ずとれる。@"
 
 UltraBallDesc:
-	db   "ポケモンがつかまえ"
-	next "やすい高性能ボール。@"
+	db   "とてもつかまえやす"
+	next "い高性能ボール。@"
 
 BrightpowderDesc:
 	db   "相手の命中を下げ"
@@ -320,15 +320,15 @@ MaxPotionDesc:
 
 HyperPotionDesc:
 	db   "ポケモンの体力を"
-	next "体力200。@"
+	next "200回復する。@"
 
 SuperPotionDesc:
 	db   "ポケモンの体力を"
-	next "体力50。@"
+	next "50回復する。@"
 
 PotionDesc:
 	db   "ポケモンの体力を"
-	next "体力20。@"
+	next "20回復する。@"
 
 EscapeRopeDesc:
 	db   "どうくつなどから"
@@ -339,7 +339,7 @@ RepelDesc:
 	next "弱い敵が出ない。@"
 
 MaxElixerDesc:
-	db   "1ひきのピーピーを"
+	db   "1ひきのPPを"
 	next "すべて回復する。@"
 
 FireStoneDesc:
@@ -414,12 +414,12 @@ FullHealDesc:
 	next "治す。@"
 
 ReviveDesc:
-	db   "ひんしの体力を半分"
-	next "回復する。@"
+	db   "ひんしの体力を"
+	next "半分回復する。@"
 
 MaxReviveDesc:
-	db   "ひんしの体力を全回"
-	next "復する。@"
+	db   "ひんしの体力を"
+	next "全回復する。@"
 
 GuardSpecDesc:
 	db   "能力低下を防ぐ。"
@@ -435,22 +435,22 @@ MaxRepelDesc:
 
 DireHitDesc:
 	db   "急所に当たりやすい"
-	next "。「せんとう中のみ@"
+	next "「せんとう中のみ」@"
 
 TeruSama3Desc:
 	db   "？@"
 
 FreshWaterDesc:
 	db   "ポケモンの体力を"
-	next "体力50。@"
+	next "50回復する。@"
 
 SodaPopDesc:
 	db   "ポケモンの体力を"
-	next "体力60。@"
+	next "60回復する。@"
 
 LemonadeDesc:
 	db   "ポケモンの体力を"
-	next "体力80。@"
+	next "80回復する。@"
 
 XAttackDesc:
 	db   "こうげきを上げる。"
@@ -503,20 +503,20 @@ SuperRodDesc:
 	next "最高のつりざお。@"
 
 PPUpDesc:
-	db   "技1つの最大ピーピ"
-	next "ーを増やす。@"
+	db   "技1つの最大PPを"
+	next "増やす。@"
 
 EtherDesc:
-	db   "技1つのピーピーを"
-	next "ピーピー10。@"
+	db   "技1つのPPを"
+	next "10回復する。@"
 
 MaxEtherDesc:
-	db   "技1つのピーピーを"
+	db   "技1つのPPを"
 	next "全回復する。@"
 
 ElixerDesc:
-	db   "全技のピーピーを"
-	next "ピーピー10。@"
+	db   "全技のPPを"
+	next "10回復する。@"
 
 RedScaleDesc:
 	db   "赤いギャラドスの"
@@ -544,7 +544,7 @@ SilverWingDesc:
 
 MoomooMilkDesc:
 	db   "ポケモンの体力を"
-	next "体力100。@"
+	next "100回復する。@"
 
 QuickClawDesc:
 	db   "たまに先制する。"
@@ -710,7 +710,7 @@ SpellTagDesc:
 
 RageCandyBarDesc:
 	db   "ポケモンの体力を"
-	next "体力20。@"
+	next "20回復する。@"
 
 GSBallDesc:
 	db   "なぞめいた"
@@ -795,8 +795,8 @@ TeruSama9Desc:
 	db   "？@"
 
 HoennTicketDesc:
-	db   "ホウエン地方へ 行く 船に"
-	next "乗るための チケット。@"
+	db   "ホウエン地方へ行く"
+	next "船に乗るチケット。@"
 
 TeruSama11Desc:
 	db   "？@"
@@ -807,7 +807,7 @@ CharcoalDesc:
 
 BerryJuiceDesc:
 	db   "ポケモンの体力を"
-	next "体力20。@"
+	next "20回復する。@"
 
 ScopeLensDesc:
 	db   "急所に当たりやす"

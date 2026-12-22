@@ -1,53 +1,57 @@
 KenjiHangUpText:
-	text "とにかくまた話そう"
-	line "な！"
+	text "とにかくまたは"
+	line "なそうな！"
 	done
 
 KenjiRemainDedicatedText:
-	text "まだ旅してるのか？"
+	text "まだたびしてる"
+	line "のか？"
 
-	para "おれは今も修行に"
+	para "おれはいまも修行に"
 	line "うちこんでるぜ。"
 
 	para "おおおおおっー！"
 	done
 
 KenjiCallMeBackAnotherTimeText:
-	text "いま修行中なんだ。"
-	line "すまないが別の日に"
-	cont "かけなおしてくれ。"
+	text "いま修行ちゅうな"
+	line "んだ。すまないが"
+	cont "べつのひにかけなお"
+	cont "してくれ。"
 
 	para "おおおおおっー！"
 	done
 
 KenjiIllHaveTimeToChatTomorrowText:
-	text "修行中は話せない！"
-	line "悪いな！"
+	text "修行ちゅうはは"
+	line "なせない！悪いな！"
 
-	para "明日なら話せるぜ！"
+	para "あしたならはなせ"
+	line "るぜ！"
 
 	para "イヤッホー！"
 	done
 
 KenjiHangUpMorningText:
 	text "昼に休むつもりだ。"
-	line "そのとき顔を見せて"
-	cont "くれ！ウリャー！"
+	line "そのときかおを見せ"
+	cont "てくれ！ウリャー！"
 	done
 
 KenjiTakingABreakText:
-	text "いま45ばん道路"
-	line "でひと休み中だぞ！"
+	text "いま45<ROUTE>でひと"
+	line "やすみちゅうだぞ！"
 
-	para "よかったらついでに"
-	line "寄っていかないか？"
+	para "よか<KOUGEKI>らついでに"
+	line "よ<TM>いかないか？"
 	done
 
 KenjiHangUpNightText:
-	text "昼休みでしっかり"
-	line "休めたぞ。"
+	text "ひるやすみでしっか"
+	line "りやすめたぞ。"
 
-	para "また修行にもどるか！"
+	para "また修行にも"
+	line "どるか！"
 
 	para "オラァー！"
 	done

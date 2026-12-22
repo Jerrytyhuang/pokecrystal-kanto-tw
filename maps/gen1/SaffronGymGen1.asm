@@ -163,131 +163,118 @@ SaffronGymG1GymGuideScript:
 
 
 TrainerSaffronGymG1BSeenText:
-	text "ナツメは"
-	line "オレよりとしした"
-	cont "だがそんけい"
-	cont "している！"
+	text "ナツメはオレよりと"
+	line "ししただがそんけい"
+	cont "し<WATASHI>！"
 	done
 
 TrainerSaffronGymG1BBeatenText:
-	text "まだ"
-	line "たりないか！"
+	text "まだたりないか！"
 	done
 
 TrainerSaffronGymG1BAfterText:
-	text "力が おなじなら"
-	line "いしの 強いほうが"
-	cont "勝つ んだ！"
-	para "ナツメに"
-	line "かちたいならしょう"
-	cont "りにしゅうちゅう"
-	cont "しろ！"
+	text "力がおなじならい"
+	line "しの強いほうがか"
+	cont "つんだ！"
+	para "ナツメにかちたい"
+	line "ならしょうりにしゅ"
+	cont "宇宙しろ！"
 	done
 
 TrainerSaffronGymG1CSeenText:
-	text "みえない 力が"
-	line "こわいか？"
+	text "みえない力がこわ"
+	line "いか？"
 	done
 
 TrainerSaffronGymG1CBeatenText:
-	text "まったく"
-	line "よそうがい だ！"
+	text "ま<KOUGEKI>くよそうが"
+	line "いだ！"
 	done
 
 TrainerSaffronGymG1CAfterText:
-	text "エスパー"
-	line "ポケモンはむし"
-	cont "だけ がにがて！"
+	text "エスパー<POKEMON>は"
+	line "むしだけがにがて！"
 	done
 
 TrainerSaffronGymG1DSeenText:
-	text "ポケモンはトレー"
-	line "ナーににてくる"
-	cont "ものだ。"
-	para "おまえの"
-	line "ポケモンもきっと強"
-	cont "いんだろう！"
+	text "<POKEMON>は"
+	line "<TRAINER>にに"
+	cont "てくるものだ。"
+	para "おまえの<POKEMON>も"
+	line "きっと強いんだ"
+	cont "ろう！"
 	done
 
 TrainerSaffronGymG1DBeatenText:
-	text "やっぱり"
-	line "な！"
+	text "やっぱりな！"
 	done
 
 TrainerSaffronGymG1DAfterText:
-	text "ポケモンに"
-	line "もっといいわざをお"
-	cont "ぼえさせ"
-	cont "なくちゃ！"
+	text "<POKEMON>にもっと"
+	line "いいわざをおぼえさ"
+	cont "せなくちゃ！"
 	done
 
 TrainerSaffronGymG1ESeenText:
-	text "力だけ"
-	line "ではだめだって分か"
-	cont "るだろ！"
+	text "ちからだけではだめ"
+	line "だ<TM>わかるだろ！"
 	done
 
 TrainerSaffronGymG1EBeatenText:
-	text "しんじ"
-	line "られない！"
+	text "しんじられない！"
 	done
 
 TrainerSaffronGymG1EAfterText:
-	text "ナツメは"
-	line "となりのカラテだい"
-	cont "おう をあっさりた"
-	cont "おしたんだ！"
+	text "ナツメはとなりの"
+	line "カラテだいおうを"
+	cont "あっさりたおした"
+	cont "んだ！"
 	done
 
 TrainerSaffronGymG1FSeenText:
-	text "おまえと オレの"
-	line "ポケモンで"
-	cont "勝負 しようぜ！"
+	text "おまえとオレの"
+	line "<POKEMON>で勝負しよ"
+	cont "うぜ！"
 	done
 
 TrainerSaffronGymG1FBeatenText:
-	text "やっぱり"
-	line "まけたか！"
+	text "やっぱり負けたか！"
 	done
 
 TrainerSaffronGymG1FAfterText:
-	text "こうなる と"
-	line "おもって いたよ。"
+	text "こうなると思<TM>い"
+	line "たよ。"
 	done
 
 TrainerSaffronGymG1GSeenText:
-	text "ナツメは"
-	line "わかいけどわしらの"
-	cont "ジムのリーダー"
-	cont "何時ゃ！"
-	para "そう かんたんには"
-	line "あわせ られんぞ！"
+	text "ナツメはわかいけ"
+	line "どわしらのジムの"
+	cont "リーダーなんじゃ！"
+	para "そう簡単にはあわせ"
+	line "られんぞ！"
 	done
 
 TrainerSaffronGymG1GBeatenText:
-	text "しゅうちゅうりょく"
-	line "がきれて"
-	cont "しまった！"
+	text "しゅ宇宙りょくが"
+	line "きれてしま<KOUGEKI>！"
 	done
 
 TrainerSaffronGymG1GAfterText:
-	text "ヤマブキシティ"
-	line "にはジムが 2つ"
-	cont "あった。"
-	para "となりの"
-	line "どうじょうはわしら"
-	cont "に まけてジムの"
-	cont "しかくをうしなった"
-	cont "のさ！"
+	text "ヤマブキシティには"
+	line "ジムが2つあ<KOUGEKI>。"
+	para "となりのどうじょ"
+	line "うはわしらに負けて"
+	cont "ジムのしかくを"
+	cont "うしな<KOUGEKI>のさ！"
 	done
 
 TrainerSaffronGymG1HSeenText:
 	text "ヤマブキジムは"
-	line "ちょう能力 で"
-	cont "ゆうめい だ！"
-	para "ナツメに会いたいん"
-	line "だろわかって"
-	cont "いるぞ！"
+	line "ちょう能力でゆうめ"
+	cont "いだ！"
+	para "ナツメにあいたい"
+	line "んだろわか<TM>い"
+	cont "るぞ！"
 	done
 
 TrainerSaffronGymG1HBeatenText:
@@ -296,135 +283,125 @@ TrainerSaffronGymG1HBeatenText:
 
 TrainerSaffronGymG1HAfterText:
 	text "そうよ！テレパシー"
-	line "であなたの"
-	cont "心をよんだ の！"
+	line "であなたの心を"
+	cont "よんだの！"
 	done
 
 SaffronGymG1SabrinaIntroText:
-	text "あなたが"
-	line "くることは前から分"
-	cont "かってたわ！"
-	para "私は小さいころから"
-	line "ちょう能力があった"
-	cont "の。"
-	para "はじめに"
-	line "覚えたのはねんりき"
-	cont "で スプーンをまげ"
-	cont "る ことだったわ。"
-	para "戦うのは好きじゃな"
-	line "い。でも"
-	cont "のぞむならあたしの"
-	cont "力をみせて"
-	cont "あげる！"
+	text "あなたがくること"
+	line "はまえからわか<TM>"
+	cont "たわ！"
+	para "わたくしは小さいこ"
+	line "ろからちょう能力が"
+	cont "あ<KOUGEKI>の。"
+	para "はじめに覚えたのは"
+	line "ねんりきでスプーン"
+	cont "をまげること"
+	cont "だ<KOUGEKI>わ。"
+	para "戦うのはすきじゃ"
+	line "ない。でものぞむ"
+	cont "ならあたしの力を"
+	cont "見せてあげる！"
 	done
 
 SaffronGymG1SabrinaWinText:
-	text "おどろいたわ！でも"
-	line "まけは まけね。"
-	para "努力が足りなかった"
-	line "と みとめるわ！"
-	para "ゴールドバッジ を"
-	line "てにいれた わよ！"
+	text "おどろいたわ！"
+	line "でもまけはまけね。"
+	para "どりょくがたり"
+	line "なか<KOUGEKI>とみと"
+	cont "めるわ！"
+	para "ゴールドバッジを"
+	line "手に入れたわよ！"
 	prompt
 
 SaffronGymG1ReceivedBadgeText:
-	text "<PLAYER>はゴールド"
-	line "バッジ入手！"
+	text "<PLAYER>は"
+	line "ゴールドバッジい"
+	cont "るて！"
 	done
 
 SaffronGymG1BadgeInfoText:
-	text "ゴールドバッジがあ"
-	line "ればレベル70"
-	cont "いかのポケモンが"
-	cont "いうことを聞くよう"
-	cont "に なるわ！"
-	para "それより"
-	line "強いとてにおえなく"
-	cont "なってたたかいで言"
-	cont "うことを聞かない"
-	cont "わ！"
-	para "あまり"
-	line "つよくしすぎない"
-	cont "ようにね！"
+	text "ゴールドバッジが"
+	line "あればレベル70いか"
+	cont "の<POKEMON>が言う"
+	cont "ことを聞くように"
+	cont "なるわ！"
+	para "それより強いとてに"
+	line "おえなくな<TM>た"
+	cont "高いで言うことを"
+	cont "きかないわ！"
+	para "あまり強くしすぎな"
+	line "いようにね！"
 	done
 
 SaffronGymG1TakeThisText:
-	text "ちょっと まって"
-	line "この わざマシンも"
-	cont "もっていって！"
+	text "ちょっとま<TM>この"
+	line "わざマシンも持<TM>"
+	cont "い<TM>！"
 	done
 
 SaffronGymG1TMExplanationText:
-	text "わざマシン46 は"
-	line "どろぼう よ！"
-	para "こうげき"
-	line "しながら相手の"
-	cont "持ち物をうばうこと"
-	cont "が あるわ！"
+	text "わざマシン46は"
+	line "どろぼうよ！"
+	para "こうげきしながら"
+	line "相手の持ち物をうば"
+	cont "うことがあるわ！"
 	done
 
 SaffronGymG1NoRoomText:
 	text "持ち物がほかの"
-	line "道具でいっぱい"
-	cont "みたいね！"
+	line "道具でいっぱいみた"
+	cont "いね！"
 	done
 
 SaffronGymG1AfterText:
-	text "だれに"
-	line "でもちょう能力はあ"
-	cont "るわ。"
-	para "ただ みんな"
-	line "きづいて いない"
-	cont "だけ なのよ！"
+	text "だれにでもちょう"
+	line "能力はあるわ。"
+	para "ただみんなきづいて"
+	line "いないだけなのよ！"
 	done
 
 SaffronGymG1RematchAskText:
-	text "ナツメ:この ときを"
-	line "よち していたわ。"
-	para "もういちど"
-	line "あたしと勝負"
-	cont "する？"
+	text "ナツメ：このときを"
+	line "よちしていたわ。"
+	para "もういちどあたしと"
+	line "勝負する？"
 	done
 
 SaffronGymG1RematchAcceptText:
-	text "それじゃあ"
-	line "あなたのみらいを"
-	cont "みせてね。"
+	text "それじゃああなたの"
+	line "みらいを見せてね。"
 	done
 
 SaffronGymG1RematchWinText:
-	text "あなたの"
-	line "力はよちを"
-	cont "こえていたわ…"
+	text "あなたの力はよちを"
+	line "こえていたわ…"
 	prompt
 
 SaffronGymG1RematchAfterText:
-	text "あなたの"
-	line "みらいはかがやいて"
-	cont "いるわね。"
+	text "あなたのみらいはか"
+	line "がやい<WATASHI>わね。"
 	done
 
 SaffronGymG1GuideText:
-	text "よう未来のチャンピ"
-	line "オン"
-	para "ナツメの"
-	line "ポケモンは力じゃ"
-	cont "なくちょう能力だ"
-	cont "ぜ！"
-	para "かくとう"
-	line "ポケモンはエスパー"
-	cont "が にがてだ！"
-	para "パンチを"
-	line "だすまえにやられち"
-	cont "まう ぞ！きをつけ"
-	cont "ろよ！"
+	text "ようみらいの"
+	line "チャンピオン"
+	para "ナツメの<POKEMON>は"
+	line "ちからじゃなくちょ"
+	cont "う能力だぜ！"
+	para "かくとう<POKEMON>は"
+	line "エスパーがにが"
+	cont "てだ！"
+	para "パンチをだすまえに"
+	line "やられちまうぞ！"
+	cont "きをつけろよ！"
 	done
 
 SaffronGymG1GuideWonText:
-	text "ちょう能力 か…"
-	para "オレにも あれば"
-	line "スロットで"
-	cont "おおもうけ だな！"
+	text "ちょう能力か…"
+	para "オレにもあれば"
+	line "スロットでお思うけ"
+	cont "だな！"
 	done
 SaffronGymGen1_MapEvents:
 	db 0, 0 ; filler

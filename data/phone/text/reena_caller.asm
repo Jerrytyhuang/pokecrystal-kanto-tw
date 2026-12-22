@@ -1,58 +1,49 @@
 ReenaMonsIsAPerfectMatchText:
 	text "きいてちょうだい…"
 
-	para "あたしの"
-	line "@"
+	para "あたしの@"
 	text_ram wStringBuffer4
-	text "おぼえて"
-	cont "る？"
+	text "覚えてる？"
 
-	para "そう、あの"
-	line "ステキな"
-	cont "@"
+	para "そうあのステキな@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "あたしとおにあいだ"
-	line "わ！いいとおもわな"
-	cont "い？"
+	para "あたしとおにあい"
+	line "だわ！いいとおも"
+	cont "わない？"
 	done
 
 ReenaDefeatedMonText:
-	text "野生の"
-	line "@"
+	text "野生の@"
 	text_ram wStringBuffer4
-	text "あったこ"
-	cont "とある？"
+	text "あ<KOUGEKI>ことある？"
 
-	para "聞くまでもないわ！"
+	para "きくまでもないわ！"
 
 	para "@"
 	text_ram wStringBuffer4
-	text "なんど"
-	line "たおしたことか"
-	cont "わからないわよ！"
+	text "なんどたおしたこと"
+	line "かわからないわよ！"
 	done
 
 ReenaLostAMonText:
-	text "野生のポケモンを"
-	line "にがしたことある？"
+	text "野生の<POKEMON>をに"
+	line "がしたことある？"
 
-	para "聞くまでもないわ！"
+	para "きくまでもないわ！"
 
-	para "つかまえられない"
-	line "なんてありえない…"
-	cont "@"
+	para "つかまえられないな"
+	line "んてありえない…@"
 	text_ram wStringBuffer4
-	text "……あ、い"
-	cont "まのはなしよ！"
+	text "<……>あ今のは"
+	line "なしよ！"
 	done
 
 ReenaBattleRematchText:
 	text "勝負してあげるわ！"
 
-	para "場所は"
-	line "@"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "！"
 
@@ -60,25 +51,24 @@ ReenaBattleRematchText:
 	done
 
 ReenaHangUpText:
-	text "もうさがって"
-	line "いいわよ。"
+	text "もうさが<TM>いい"
+	line "わよ。"
 	done
 
 ReenaForwardText:
-	text "たまたま1かいかっ"
-	line "たくらいでうかれる"
-	cont "な…"
+	text "たまたま1か"
+	line "いか<KOUGEKI>暗いでうか"
+	cont "れるな…"
 
 	para "ただのまぐれよ！"
 	done
 
 ReenaHurryText:
-	text "なにグズグズしてる"
-	line "の？"
+	text "なにグズグズして"
+	line "るの？"
 
-	para "場所は"
-	line "@"
+	para "場所は@"
 	text_ram wStringBuffer5
-	text "よ！にげ"
-	cont "るきじゃないでしょ"
+	text "よ！にげるきじゃな"
+	line "いでしょ"
 	done

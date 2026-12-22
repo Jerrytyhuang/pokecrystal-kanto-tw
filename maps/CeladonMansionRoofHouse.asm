@@ -34,67 +34,76 @@ CeladonMansionRoofHousePharmacistScript:
 	end
 
 CeladonMansionRoofHousePharmacistIntroText:
-	text "こわいはなしを"
-	line "してあげようか……"
+	text "私がと<TM>おきの"
+	line "こわーいはなしを"
+	cont "きかせよう<……>"
 	done
 
 CeladonMansionRoofHousePharmacistNotNightText:
-	text "でもそとがあかるい"
-	line "と"
-	cont "あんまりこわくない"
-	cont "な。"
-	cont "日がしずんだあとに"
+	text "<……>おっと！"
+	line "明るいときに話して"
+	cont "もぜんぜんおも"
+	cont "しろくないね！"
 
-	para "またきてくれよな！"
-	line "昔昔、"
+	para "太陽がしずんだらき"
+	line "てよ！"
 	done
 
 CeladonMansionRoofHousePharmacistStoryText:
 	text "ある男の子が"
-	line "新しい自転車を"
+	line "しんぴんの自転車を"
+	cont "か<TM>もら<KOUGEKI><……>"
 
-	para "もらったんだ……"
-	line "男の子はおおよろこ"
-	cont "びで"
+	para "男の子はうれしく"
+	line "てさっそく自転車で"
+	cont "あそびにい<KOUGEKI><……>"
 
-	para "すぐにそとへ"
-	line "のりだした……"
+	para "きがついたらひが"
+	line "しずんでいたあた"
+	cont "りはまっくらやみの"
+	cont "なか<……>うれしく"
+	cont "てきづかなか<KOUGEKI>の"
+	cont "だ<……>"
 
-	para "む中でこいでいるう"
-	line "ち"
-	cont "日がしずんだことに"
-	cont "も"
-	cont "きづかなかった……"
+	para "とつぜん自転車の"
+	line "スピードががくんと"
+	cont "おそくな<KOUGEKI>！"
+	cont "ぺダルがおも"
+	cont "くな<KOUGEKI>！こぐの"
+	cont "をやめると自転車は"
+	cont "ずるずると後ろへ"
+	cont "さが<TM>いく！"
 
-	para "まっくらなよるみち"
-	line "を"
-	cont "かえっていると"
-	cont "きゅうにおもくなっ"
-	cont "た！"
+	para "のろいの自転車が"
+	line "男の子をじごくへ"
+	cont "つれていくかの"
+	cont "ように<……>"
 
-	para "ペダルがすごく"
-	line "おもくてこげない！"
+	para "<……><……><……>"
 
-	para "足を止めたとたん、"
-	line "自転車がうしろに"
-	cont "さがりはじめた！"
+	para "<……><……><……>"
 
-	para "まるで自転車に"
-	line "のろいがかかって"
-	cont "ひきずりこまれそう！"
+	para "ぎゃーーーーーっ！"
+	line "！"
 
-	para "……"
+	para "そこはサイクり"
+	line "ングロードのの"
+	cont "ぼりざかだ<KOUGEKI>！"
 
-	para "……"
+	para "<……><……><……>"
+	line "おあとがよろしいよ"
+	cont "うで<……>"
 
-	para "ぎゃああああっ！"
+	para "はなしを聞いてくれ"
+	line "たきみにははいこれ"
+	cont "わざマシン03！"
 
-	para "実はサイクリング道"
-	line "のさかみちをのぼっ"
-	cont "て"
-	cont "いただけだったんだ！"
+	para "実はサイクリング"
+	line "道のさかみちを"
+	cont "のぼ<TM>いただけ"
+	cont "だ<KOUGEKI>んだ！"
 
-	para "……"
+	para "<……>"
 	line "ドンドコ、"
 	cont "ドンドコ！"
 
@@ -104,13 +113,15 @@ CeladonMansionRoofHousePharmacistStoryText:
 	done
 
 CeladonMansionRoofHousePharmacistCurseText:
-	text "わざマシン03は"
-	line "「のろい」だ。"
+	text "わざマシン03はの"
+	line "ろい！相手の体力を"
+	cont "じわじわけず<TM>"
+	cont "いくおそろしいわざ"
+	cont "だよ！"
 
 	para "相手の体力を少しず"
-	line "つ"
-	cont "けずっていく"
-	cont "おそろしいわざだぞ。"
+	line "つけず<TM>いくおそ"
+	cont "ろしいわざだぞ。"
 	done
 
 CeladonMansionRoofHouse_MapEvents:

@@ -193,11 +193,10 @@ Rocket2Script_LetsYouPassNorth:
 	step_end
 
 RocketText_TollFee:
-	text "止まれ、"
-	line "こぞう！"
+	text "とまれこぞう！"
 
-	para "ここを通るなら"
-	line "円{d:ROUTE43GATE_TOLL}だぜ。"
+	para "ここを通るなら{d:ROUTE43GATE_TOLL}"
+	line "円だぜ。"
 	done
 
 RocketText_ThankYou:
@@ -205,39 +204,41 @@ RocketText_ThankYou:
 	done
 
 RocketText_AllYouGot:
-	text "なら持ってる金を"
+	text "なら持<TM>るきんを"
 	line "全部よこしな。"
 	done
 
 RocketText_MakingABundle:
-	text "へへへ、"
-	line "おおもうけだぜ。"
+	text "へへへお思うけ"
+	line "だぜ。"
 
-	para "みんないかりの湖を"
-	line "見に行こうと"
+	para "みんないかりのみず"
+	line "うみをみにいこうと"
 	cont "してるからな。"
 	done
 
 OfficerText_FoundTM:
-	text "黒服の連中に"
-	line "追い出されたんだ。"
+	text "くろふくのれんちゅ"
+	line "うにおいだされた"
+	cont "んだ。"
 
-	para "これは連中が"
-	line "残していった物だ。"
+	para "これはれんちゅうが"
+	line "のこしてい<KOUGEKI>も"
+	cont "のだ。"
 
-	para "気味が悪いから"
-	line "持っていって"
-	cont "くれないかい？"
+	para "きみがあくいから"
+	line "持<TM>い<TM>くれな"
+	cont "いかい？"
 	done
 
 Text_ReceivedTM30: ; unreferenced
-	text "<PLAYER>は"
-	line "わざマシン30入手！"
+	text "<PLAYER>はわざ"
+	line "マシン30いりて！"
 	done
 
 OfficerText_AvoidGrass:
-	text "この道なら草むらを"
-	line "さけられるぞ。"
+	text "このみちなら草むら"
+	line "をさけられるぞ。"
 	done
 
 Route43Gate_MapEvents:

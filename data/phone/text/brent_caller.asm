@@ -1,33 +1,32 @@
 BrentRareTradeText:
 	text "そういえばこのまえ"
-	line "交換でめずらしいポ"
-	cont "ケモンもらったん"
-	cont "だ。"
+	line "交換でめずらしい"
+	cont "<POKEMON>もら<KOUGEKI>"
+	cont "んだ。"
 
 	para "なにかしりたいか？"
 
-	para "へへ、秘密だよ！"
+	para "へへ秘密だよ！"
 	done
 
 BrentDefeatedMonText:
 	text "そういえばさっき"
-	line "野生の"
-	cont "@"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
 	para "レアじゃないからつ"
-	line "かまえなかったぜ。"
+	line "かまえなか<KOUGEKI>ぜ。"
 	done
 
 BrentLostAMonText:
 	text "そういえば1時間ま"
-	line "えにレアなポケモン"
+	line "えにレアな<POKEMON>"
 	cont "をみかけたんだ。"
 
 	para "はじめてみたのに"
-	line "ボールをもって"
-	cont "なかったんだよ……"
+	line "ボールを持<TM>な"
+	cont "か<KOUGEKI>んだよ<……>"
 
 	para "マサキにわらわれ"
 	line "ちゃうかなあ。"
@@ -37,14 +36,13 @@ BrentBattleRematchText:
 	text "どうせいつもみたい"
 	line "にひまなんだろう？"
 
-	para "勝負しないか？"
+	para "勝負しないか？？"
 
-	para "オレのレアポケモン"
+	para "オレのレア<POKEMON>"
 	line "をおがめるチャンス"
 	cont "だぞ！おトクだぜ！"
 
-	para "場所はいつもの"
-	line "そこ、@"
+	para "場所はいつものそこ@"
 	text_ram wStringBuffer5
 	text "。"
 	done
@@ -54,97 +52,103 @@ BrentHangUpText:
 	done
 
 BrentFatherGossipText:
-	text "しってたか……？マサ"
-	line "キのとうちゃんも"
+	text "知<TM>たか<……>？"
+	line "マサキのとう"
+	cont "ちゃんも"
 
-	para "すごいポケモンマニ"
-	line "アらしいぜ。"
+	para "すごい"
+	line "<POKEMON>マニアらし"
+	cont "いぜ。"
 	done
 
 BrentGrandpaGossipText:
-	text "しってたか……？マサ"
-	line "キのじいちゃんは"
+	text "知<TM>たか<……>？"
+	line "マサキのじい"
+	cont "ちゃんは"
 
-	para "マニアじゃないらし"
-	line "いぜ"
+	para "マニアじゃないら"
+	line "しいぜ"
 	done
 
 BrentGoldenrodGossipText:
-	text "しってたか……？マサ"
-	line "キはもともとコガネ"
-	cont "しゅっしんだぜ。"
+	text "知<TM>たか<……>？"
+	line "マサキはもともと"
+	cont "コガネしゅっしん"
+	cont "だぜ。"
 	done
 
 BrentRoute25GossipText:
-	text "しってたか……？マサ"
-	line "キはいまカントーの"
+	text "知<TM>たか<……>？"
+	line "マサキはいま"
+	cont "カントーの"
 
-	para "25ばん道路にいるぜ。"
+	para "25<ROUTE>にいるぜ。"
 	done
 
 BrentAbraGossipText:
-	text "しってたか……？"
+	text "知<TM>たか<……>？"
 	line "マサキが最初に"
 
-	para "つかまえたのはケー"
-	line "シィらしいぜ。"
+	para "つかまえたのは"
+	line "ケーシィらしいぜ。"
 	done
 
 BrentSisterGossipText:
-	text "しってたか……？"
+	text "知<TM>たか<……>？"
 	line "マサキのいもうとは"
 
-	para "ウインクがにがてら"
-	line "しい"
+	para "ウインクがにが"
+	line "てらしい"
 	done
 
 BrentMilkGossipText:
-	text "しってたか……？マサ"
-	line "キはぎゅうにゅうが"
+	text "知<TM>たか<……>？"
+	line "マサキはぎゅう"
+	cont "にゅうが"
 
-	para "だいっきらいらしい"
-	line "ぜ。"
+	para "だいっきらいらし"
+	line "いぜ。"
 	done
 
 BrentBattlingGossipText:
-	text "しってたか……？"
+	text "知<TM>たか<……>？"
 	line "マサキは勝負が"
 
 	para "にがてらしいぜ。"
 	done
 
 BrentFlowerShopGossipText:
-	text "しってたか……？"
+	text "知<TM>たか<……>？"
 	line "マサキははなやの"
 
-	para "お姉さんがすきらし"
-	line "い。"
+	para "お姉さんがすきら"
+	line "しい。"
 	done
 
 BrentKimonoGirlGossipText:
-	text "しってたか……？マサ"
-	line "キのかあちゃんは"
+	text "知<TM>たか<……>？"
+	line "マサキのかあ"
+	cont "ちゃんは"
 
-	para "昔まいこはんだって"
+	para "昔まいこはんだ<TM>"
 	done
 
 BrentSorryImTooBusyText:
 	text "マサキのウワサを"
 	line "ききたいのか？"
 
-	para "わりい、いまは"
-	line "いそがしいんだ。"
+	para "わりい今はいそが"
+	line "しいんだ。"
 
-	para "またひまなときに"
-	line "電話するよ。"
+	para "またひまなときにで"
+	line "んわするよ。"
 	done
 
 BrentReminderText:
-	text "オレのレアポケモン"
+	text "オレのレア<POKEMON>"
 	line "をみたいんだろう？"
 
-	para "はやく"
-	line "@"
+	para "はやく@"
 	text_ram wStringBuffer5
 	text "こいよ。"
 	done

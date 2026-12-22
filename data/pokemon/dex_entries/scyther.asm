@@ -7,4 +7,4 @@
 
 	page "手が理解する前に、"
 	next "すでにたおしてしま"
-	next "っている。@"
+	next "っ<WATASHI>。@"

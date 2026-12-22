@@ -24,24 +24,22 @@ BlackthornPokecenter1FCooltrainerMScript:
 BlackthornPokecenter1FGentlemanText:
 	text "セキエイこうげんの"
 	line "おくふかくに"
-	cont "ポケモンリーグがあ"
-	cont "る"
+	cont "<POKEMON>リーグ"
+	cont "がある"
 
-	para "ぜんこくのつわもの"
-	line "が"
-	cont "あつまっているって"
-	cont "うわさだぞ。"
+	para "ぜんこくのつわも"
+	line "のがあつま<TM>い"
+	cont "る<TM>うわさだぞ。"
 	done
 
 BlackthornPokecenter1FTwinText:
-	text "どうしても"
-	line "おぼえさせたいワザ"
-	cont "が"
-	cont "あってさ。"
+	text "どうしてもおぼ"
+	line "えさせたいワザが"
+	cont "あ<TM>さ。"
 
-	para "わすれオヤジに"
-	line "ひでんワザを"
-	cont "わすれさせたんだ。"
+	para "わすれオヤジにひで"
+	line "んワザをわすれさせ"
+	cont "たんだ。"
 	done
 
 BlackthornPokecenter1F_MapEvents:

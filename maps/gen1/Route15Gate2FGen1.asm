@@ -39,42 +39,39 @@ Route15Gate2FG1OaksAideScript:
 
 
 Route15Gate2FG1BinocularsText:
-	text "望遠鏡を"
-	line "のぞいた。"
-	para "ちいさな しまが"
+	text "望遠鏡をのぞいた。"
+	para "小さなしまが"
 	line "みえる！"
 	done
 
 Route15Gate2FG1AideAskText:
-	text "やあ！"
-	line "おぼえてる？オーキ"
-	cont "ド博士の。"
-	para "ポケモンを 50種類"
-	line "つかまえていたら"
-	para "いい 道具を"
-	line "あげるよ。"
+	text "やあ！覚えてる？"
+	line "オーキド博士の。"
+	para "<POKEMON>を50種類つ"
+	line "かまえていたら"
+	para "いい道具をあげ"
+	line "るよ。"
 	done
 
 Route15Gate2FG1AideGiveText:
 	text "すごいな！"
-	line "50種類 いじょう"
-	cont "つかまえたんだね！"
-	cont "これを あげるよ！"
+	line "50種類以上つか"
+	cont "まえたんだね！"
+	cont "これをあげるよ！"
 	done
 
 Route15Gate2FG1AideNotEnoughText:
-	text "まだ 50種類 いか…"
-	line "つかまえたら"
-	cont "また きてくれよ！"
+	text "まだ50種類いか…"
+	line "つかまえたらまたき"
+	cont "てくれよ！"
 	done
 
 Route15Gate2FG1AideExpText:
 	text "がくしゅうそうちは"
-	line "もたせた"
-	cont "ポケモンにも経験値"
-	cont "が 入るぞ！"
-	para "たたかわなくても"
-	line "もらえるんだ。"
+	line "もたせた<POKEMON>に"
+	cont "も経験値が入るぞ！"
+	para "たたかわなくてもも"
+	line "らえるんだ。"
 	done
 Route15Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

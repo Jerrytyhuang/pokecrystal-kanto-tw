@@ -75,36 +75,36 @@ PokemonTower6FG1XAccuracy:
 	itemball X_ACCURACY
 
 PokemonTower6FG1BeGoneText:
-	text "たちされ……"
-	line "しんにゅうしゃ……"
+	text "たちされ<……>"
+	line "しんにゅうしゃ<……>"
 	done
 
 PokemonTower6FG1ScopeText:
 	text "シルフスコープが"
-	line "ゆうれいの正体を"
-	cont "みぬいた！"
-	para "それは カラカラの"
-	line "お母さんの"
-	cont "たましいだった！"
+	line "ゆうれいのしょうた"
+	cont "いをみぬいた！"
+	para "それはカラカラの"
+	line "お母さんのたましい"
+	cont "だ<KOUGEKI>！"
 	done
 
 PokemonTower6FG1NoScopeText:
-	text "ゆうれいの正体が"
-	line "みえない……"
-	para "こわくて"
-	line "すすめない！"
+	text "ゆうれいのしょうた"
+	line "いがみえない<……>"
+	para "こわくてすすめ"
+	line "ない！"
 	done
 
 PokemonTower6FG1CalmedText:
 	text "お母さんのたましい"
-	line "はしずまった。"
-	para "そして あのよへ"
-	line "たびだった！"
+	line "はしずま<KOUGEKI>。"
+	para "そしてあのよへ"
+	line "たびだ<KOUGEKI>！"
 	done
 
 TrainerPokemonTower6FG1ASeenText:
-	text "ち……を……"
-	line "くれ……"
+	text "ち<……>を<……>"
+	line "くれ<……>"
 	done
 
 TrainerPokemonTower6FG1ABeatenText:
@@ -112,18 +112,18 @@ TrainerPokemonTower6FG1ABeatenText:
 	done
 
 TrainerPokemonTower6FG1AAfterText:
-	text "体が だるくて"
-	line "めまいが するわ……"
+	text "体がだるくてめまい"
+	line "がするわ<……>"
 	done
 
 TrainerPokemonTower6FG1BSeenText:
-	text "ううう……"
+	text "ううう<……>"
 	line "ぎゃああ！"
 	done
 
 TrainerPokemonTower6FG1BBeatenText:
-	text "なにかが"
-	line "おちてきた！"
+	text "なにかがおちて"
+	line "きた！"
 	done
 
 TrainerPokemonTower6FG1BAfterText:
@@ -132,7 +132,7 @@ TrainerPokemonTower6FG1BAfterText:
 	done
 
 TrainerPokemonTower6FG1CSeenText:
-	text "キーッ！ キーッ！"
+	text "キーッ！キーッ！"
 	line "キヒヒヒヒ！！"
 	done
 
@@ -141,8 +141,8 @@ TrainerPokemonTower6FG1CBeatenText:
 	done
 
 TrainerPokemonTower6FG1CAfterText:
-	text "ここで なにが"
-	line "おきたの？"
+	text "ここでなにが起き"
+	line "たの？"
 	done
 PokemonTower6FGen1_MapEvents:
 	db 0, 0 ; filler

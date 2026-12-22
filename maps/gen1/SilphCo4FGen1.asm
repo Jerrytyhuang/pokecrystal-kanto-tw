@@ -91,9 +91,9 @@ SilphCo4FG1Door2Script:
 
 
 TrainerSilphCo4FG1ASeenText:
-	text "ロケットだんが"
+	text "<ROCKET>が"
 	line "シルフカンパニーを"
-	cont "のっとったぞ！"
+	cont "のっと<KOUGEKI>ぞ！"
 	done
 
 TrainerSilphCo4FG1ABeatenText:
@@ -101,29 +101,28 @@ TrainerSilphCo4FG1ABeatenText:
 	done
 
 TrainerSilphCo4FG1AAfterText:
-	text "ふははは！"
-	line "ボスはずっとここを"
-	cont "ねらっていたんだ！"
+	text "ふははは！ボスは"
+	line "ずっとここを"
+	cont "ねら<TM>いたんだ！"
 	done
 
 TrainerSilphCo4FG1BSeenText:
-	text "ぼくのポケモンは"
-	line "ちゅうじつなへいた"
-	cont "いだ"
+	text "ぼくの<POKEMON>は"
+	line "ちゅうじつなへ"
+	cont "いたいだ"
 	done
 
 TrainerSilphCo4FG1BBeatenText:
-	text "くそっ！"
-	line "やくにたたない"
-	cont "ポケモンめ！"
+	text "くそっ！やくにたた"
+	line "ない<POKEMON>め！"
 	done
 
 TrainerSilphCo4FG1BAfterText:
-	text "ドアはでんしロック"
-	line "だ！カードキーがな"
-	cont "いとあけられない"
-	cont "ぞ！しんにゅうしゃ"
-	cont "だ！"
+	text "ドアはでんし"
+	line "ロックだ！"
+	cont "カードキーがないと"
+	cont "あけられないぞ！"
+	cont "しんにゅうしゃだ！"
 	done
 
 TrainerSilphCo4FG1CSeenText:
@@ -131,37 +130,34 @@ TrainerSilphCo4FG1CSeenText:
 	done
 
 TrainerSilphCo4FG1CBeatenText:
-	text "おまえ"
-	line "だれだ？"
+	text "おまえだれだ？"
 	done
 
 TrainerSilphCo4FG1CAfterText:
-	text "11かいの"
-	line "ボスに"
-	cont "ほうこくしないと！"
+	text "11かいのボスに"
+	line "ほうこくしないと！"
 	done
 
 SilphCo4FG1SilphWorkerMScriptText:
-	text "しーっ！"
-	line "かくれているのが"
-	cont "わからないのか？"
+	text "しーっ！かくれて"
+	line "いるのがわからない"
+	cont "のか？"
 	done
 
 SilphCo4FG1SilphWorkerMScriptAfterText:
-	text "あれ？ロケットだん"
-	line "はいなくなったの"
-	cont "か？"
+	text "あれ？<ROCKET>は"
+	line "いなくな<KOUGEKI>のか？"
 	done
 
 SilphCo4FG1CardKeyText:
 	text "ピンポーン！"
-	para "カードキーで"
-	line "ドアがあいた！"
+	para "カードキーでドアが"
+	line "あいた！"
 	done
 
 SilphCo4FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーがいる！"
+	text "くそっ！カードキー"
+	line "がいる！"
 	done
 SilphCo4FGen1_MapEvents:
 	db 0, 0 ; filler

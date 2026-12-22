@@ -20,10 +20,10 @@ SafariCenterG1RestHouseSignText:
 	done
 
 SafariCenterG1TrainerTipsSignText:
-	text "おとくな"
-	line "けいじばん！"
+	text "おとくなけいじ"
+	line "ばん！"
 	para "きゅうけいじょで"
-	line "ひといき つこう！"
+	line "ひといきつこう！"
 	done
 SafariZoneCenterGen1_MapEvents:
 	db 0, 0 ; filler

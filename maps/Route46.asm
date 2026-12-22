@@ -175,63 +175,73 @@ Route46FruitTree2:
 	fruittree FRUITTREE_ROUTE_46_2
 
 HikerBaileySeenText:
-	text "よし！"
-	line "山のポケモンの"
-	cont "力をみせてやる！"
+	text "おーしっ！山の"
+	line "<POKEMON>のパワフル"
+	cont "さ教えてやろう！"
 	done
 
 HikerBaileyBeatenText:
-	text "まいった！"
-	line "きみの力を"
-	cont "みとめるぜ！"
+	text "まい<KOUGEKI>！おまえの"
+	line "強さを知<KOUGEKI>！"
 	done
 
 HikerBaileyAfterBattleText:
-	text "おしまいだ。"
-	line "きにしないぜ。"
-	cont "やまおとことは"
-	cont "そういうものさ。"
+	text "終わ<KOUGEKI>ことはきに"
+	line "しない！それがや"
+	cont "まおとこの心いき！"
 	done
 
 CamperTedSeenText:
-	text "あたしもポケモンを"
-	line "育てているの！"
+	text "ぼくも<POKEMON>"
+	line "育ててるよちょっと"
+	cont "相手してよ！"
 	para "勝負してくれる？"
 	done
 
 CamperTedBeatenText:
-	text "なっ……？"
+	text "あり？"
 	done
 
 CamperTedAfterBattleText:
-	text "がんばったけど"
-	line "あとすこしだった。"
-	para "いいわけはしないわ。"
-	cont "あたしのまけよ。"
+	text "べストをつくしてか"
+	line "てなか<KOUGEKI>らす"
+	cont "なおにまけをみと"
+	cont "めるよ！"
+	para "いいわけはしな"
+	line "いわ。あたしの"
+	cont "まけよ。"
 	done
 
 PicnickerErin1SeenText:
-	text "あたしもポケモンを"
-	line "育てているの！"
+	text "あたしも<POKEMON>"
+	line "育ててるよ相手して"
+	cont "くれるよね！"
 	para "勝負してくれる？"
 	done
 
 PicnickerErin1BeatenText:
-	text "あーっ、くやしい！"
+	text "ああんくやしいー！"
 	done
 
 PicnickerErinAfterBattleText:
-	text "いろんなジムを"
-	line "まわったけど"
-	cont "コガネジムが一番。"
+	text "いろんな"
+	line "<POKEMON>ジムま"
+	cont "わ<KOUGEKI>けどコガネの"
+	cont "ジムが一番すきー！"
+	cont "おはながいっぱいで"
+	cont "きれいだもん"
 	para "きれいなはなが"
 	line "いっぱいなの！"
 	done
 
 PicnickerErin2BeatenText:
-	text "うう……"
-	line "いつもまけちゃう！"
-	para "もっとがんばるわ！"
+	text "あーあもう負けて"
+	line "ばっかりーもっとが"
+	cont "んばらないとな！"
+	para "でもなんどもお"
+	line "相手ありがと！この"
+	cont "あいだのプレゼント"
+	cont "だよ！"
 	para "とにかくなんども"
 	line "勝負してくれて"
 	cont "ありがとう。"
@@ -240,7 +250,9 @@ PicnickerErin2BeatenText:
 	done
 
 Route46SignText:
-	text "46ばん道路"
+	text "<KOKO_WA>46ばん"
+	line "道路このさき"
+	cont "マウンテンロード"
 	para "このさき やまみち"
 	done
 

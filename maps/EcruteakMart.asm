@@ -21,22 +21,25 @@ EcruteakMartGrannyScript:
 	jumptextfaceplayer EcruteakMartGrannyText
 
 EcruteakMartSuperNerdText:
-	text "おれのイーブイは"
-	line "エーフィに進化した。"
+	text "ぼくの"
+	line "イーブイエーフィに"
+	cont "しんかしたよ"
 
-	para "でも友達のは"
-	line "ブラッキーになった。"
+	para "でも友達のイーブイ"
+	line "はブラッキーに"
+	cont "しんかしたよ"
 
-	para "同じように育てた"
-	line "はずなのになあ……"
-	cont "不思議だなあ……"
+	para "なにがちが<KOUGEKI>んだ"
+	line "ろな二人ともずっと"
+	cont "イーブイのまま"
+	cont "育てていたのに<……>"
 	done
 
 EcruteakMartGrannyText:
-	text "元気のかけらがあれ"
-	line "ば"
-	cont "ひんしのポケモンも"
-	cont "すぐ元気だぞ。"
+	text "元気のかけらを"
+	line "つか<TM>あげると"
+	cont "ひんしの<POKEMON>も"
+	cont "とびおきますよ"
 	done
 
 EcruteakMart_MapEvents:

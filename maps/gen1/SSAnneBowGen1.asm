@@ -25,54 +25,53 @@ SSAnneBowG1CooltrainerMScript:
 	jumptextfaceplayer SSAnneBowG1CooltrainerMScriptText
 
 TrainerSSAnneBowG1SailorASeenText:
-	text "やあ、あいぼう！"
+	text "やああいぼう！"
 	para "ふなのりダンスを"
 	line "おどろうぜ！"
 	done
 
 TrainerSSAnneBowG1SailorABeatenText:
-	text "すごいな"
-	line "おまえ！"
+	text "すごいなおまえ！"
 	done
 
 TrainerSSAnneBowG1SailorAAfterText:
-	text "ポケモンはぜんぶで"
+	text "<POKEMON>は全部で"
 	line "なん種類かな？"
 	done
 
 TrainerSSAnneBowG1SailorBSeenText:
-	text "おい！"
-	line "ふなよいか？"
+	text "おい！ふなよいか？"
 	done
 
 TrainerSSAnneBowG1SailorBBeatenText:
-	text "ちょっとゆだん"
-	line "しただけだ！"
+	text "ちょっとゆだんした"
+	line "だけだ！"
 	done
 
 TrainerSSAnneBowG1SailorBAfterText:
-	text "とうさんはポケモン"
+	text "とうさんは<POKEMON>"
 	line "は100種類だと。"
-	cont "もっといそうだけど"
-	cont "な。"
+	cont "もっといそうだけ"
+	cont "どな。"
 	done
 
 SSAnneBowG1SuperNerdScriptText:
 	text "パーティは終わり"
-	line "だ。このふねももう"
-	cont "すぐしゅっこうする"
-	cont "よ。"
+	line "だ。このふねもも"
+	cont "うすぐしゅっこうす"
+	cont "るよ。"
 	done
 
 SSAnneBowG1Sailor1ScriptText:
 	text "かんぱんそうじは"
-	line "たいへんなんだ！"
+	line "大変なんだ！"
 	done
 
 SSAnneBowG1CooltrainerMScriptText:
-	text "うう……気持ち悪い。"
-	para "そとでかぜにあたっ"
-	line "てる"
+	text "うう<……>気持ち"
+	line "悪い。"
+	para "外でかぜにあ"
+	line "た<TM>る"
 	done
 SSAnneBowGen1_MapEvents:
 	db 0, 0 ; filler

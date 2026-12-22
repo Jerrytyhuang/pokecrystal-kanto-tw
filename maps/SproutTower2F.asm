@@ -37,43 +37,49 @@ SproutTower2FXAccuracy:
 	itemball X_ACCURACY
 
 SageNicoSeenText:
-	text "どんなにはげしく"
-	line "戦っても"
-	cont "このとうは"
-	cont "びくともしない。"
+	text "われわれがおおあば"
+	line "れしてもこのとうは"
+	cont "びくともしません！"
 	done
 
 SageNicoBeatenText:
-	text "がんばったが"
-	line "まけてしまった。"
+	text "あばれたわりには"
+	line "よわか<KOUGEKI><……>！"
 	done
 
 SageNicoAfterBattleText:
-	text "しなやかなはしらが"
-	line "このとうをまもり"
-	cont "じしんにも強い。"
+	text "大きなじしんでも"
+	line "ゆれるはしらのおか"
+	cont "げでたおれないの"
+	cont "です<……>！"
 	done
 
 SageEdmondSeenText:
-	text "……かぜになびく"
-	line "このはのように……"
+	text "風にゆれてい"
+	line "るはっぱのよう"
+	cont "に<……>！"
 	done
 
 SageEdmondBeatenText:
-	text "おお、弱いな！"
+	text "なんじゃくも"
+	line "のーっ！"
 	done
 
 SageEdmondAfterBattleText:
-	text "マダツボミの"
-	line "しなやかなうごきを"
-	cont "まねてみたが……"
+	text "マダツボミのしなや"
+	line "かなうごきをた"
+	cont "高いにとりいれたの"
+	cont "ですが<……>修行が"
+	cont "たりぬようです"
 	para "まだまだしゅぎょう"
 	line "が"
 	cont "たりないな。"
 	done
 
 SproutTower2FStatueText:
-	text "ポケモンのぞう……"
+	text "<POKEMON>がまつら"
+	line "れ<WATASHI><……>どこか"
+	cont "こうごうしいかんじ"
 	para "おごそかだ。"
 	done
 

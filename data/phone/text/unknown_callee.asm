@@ -1,20 +1,19 @@
 UnknownGenericText:
-	text "きみのポケモンたち"
+	text "きみの<POKEMON>たち"
 	line "は元気かい？"
 
-	para "ボクのポケモンは"
-	line "ちょっと元気すぎる"
-	cont "よ"
+	para "ボクの<POKEMON>は"
+	line "ちょっと元気す"
+	cont "ぎるよ"
 
-	para "とくに"
-	line "@"
+	para "とくに@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "はトレーナーを"
-	line "見るたび勝負したが"
+	para "は<TRAINER>を"
+	line "みるたび勝負したが"
 
-	para "ってこまるんだ。"
+	para "<TM>こまるんだ。"
 	line "つかれちゃうよ！"
 	done
 
@@ -23,8 +22,8 @@ UnknownTougherThanEverText:
 	text_ram wStringBuffer4
 	text_start
 	line "まえよりたくましく"
-	cont "なってきたよ。"
+	line "な<TM>きたよ。"
 
-	para "ボクより強いかも"
-	line "な！"
+	para "ボクより強いか"
+	line "もな！"
 	done

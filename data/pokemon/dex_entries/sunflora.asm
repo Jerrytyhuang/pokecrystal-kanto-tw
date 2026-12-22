@@ -2,7 +2,7 @@
 	dw 8, 85 ; height (dm), weight (hg)
 
 	db   "気温がだんだん"
-	next "暖かくなってくる"
+	next "暖かくな<TM>くる"
 	next "季節になると、"
 
 	page "顔の周りの花びらが"

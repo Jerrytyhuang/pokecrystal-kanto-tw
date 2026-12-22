@@ -14,7 +14,7 @@ Route5UndergroundPathEntranceTeacherText:
 	line "れきしのあるまちが"
 
 	para "おおいらしい。"
-	line "いってみたいなあ！"
+	line "い<TM>みたいなあ！"
 	done
 
 Route5UndergroundPathEntrance_MapEvents:

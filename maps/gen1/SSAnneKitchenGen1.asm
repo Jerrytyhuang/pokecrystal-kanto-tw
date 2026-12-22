@@ -41,65 +41,72 @@ SSAnneKitchenG1Cook6Script:
 	jumptextfaceplayer SSAnneKitchenG1Cook6ScriptText
 
 SSAnneKitchenG1Cook1ScriptText:
-	text "おい、ぼうず！"
-	line "今いそがしいんだ！"
+	text "おいぼうず！いま"
+	line "いそがしいんだ！"
 	cont "じゃまするなよ！"
 	done
 
 SSAnneKitchenG1Cook2ScriptText:
-	text "ゴミ箱の中に変な"
-	line "ボールを見つけた"
-	cont "ぜ。"
+	text "ごみばこのなか"
+	line "にへんなボールを"
+	cont "見つけたぜ。"
 	done
 
 SSAnneKitchenG1Cook3ScriptText:
-	text "いそがしくて目が"
-	line "回りそうだ！"
+	text "いそがしくてめが"
+	line "まわりそうだ！"
 	done
 
 SSAnneKitchenG1Cook4ScriptText:
-	text "フンフンーフンフ"
-	line "ンー"
-	para "毎日イモの皮むきさ！"
-	cont "フンフン……"
+	text "フンフンー"
+	line "フンフンー"
+	para "毎日イモのかわむき"
+	line "さ！フンフン<……>"
 	done
 
 SSAnneKitchenG1Cook5ScriptText:
-	text "カビゴンを知ってる"
-	line "か？"
-	para "一日中食べてはねる"
-	line "だけなんだぜ！"
+	text "カビゴンを知<TM>"
+	line "るか？"
+	para "いちにちちゅう"
+	line "食べてはねるだけな"
+	cont "んだぜ！"
 	done
 
 SSAnneKitchenG1Cook6ScriptText:
-	text "グスン……グスン……"
-	para "毎日タマネギばかり"
-	line "切らされてるんだ……"
-	cont "グスン……"
+	text "グスン<……>"
+	line "グスン<……>"
+	para "毎日タマネギばか"
+	line "りきらされてるん"
+	cont "だ<……>グスン<……>"
 	done
 
 SSAnneKitchenG1ChefText:
-	text "コホン！私がここの"
-	line "シェフなのだ！"
-	para "今日のメインは……"
+	text "コホン！わたくしが"
+	line "ここのシェフな"
+	cont "のだ！"
+	para "今日のメインは<……>"
 	done
 
 SSAnneKitchenG1SalmonText:
 	text "サーモンサラダ！"
-	para "また魚かと客が文句"
-	line "を言いそうだな！"
+	para "また魚かときゃくが"
+	line "もんくをいいそう"
+	cont "だな！"
 	done
 
 SSAnneKitchenG1EelsText:
 	text "うなぎのかばやき！"
-	para "客が暴動を起こすか"
-	line "もしれんぞ。"
+	para "きゃくがぼうどうを"
+	line "おこすかもしれ"
+	cont "んぞ。"
 	done
 
 SSAnneKitchenG1BeefText:
-	text "極上ステーキ！"
-	para "だが牛肉の在庫は"
-	line "足りるかのう？"
+	text "ごくじょう"
+	line "ステーキ！"
+	para "だがぎゅうにくの"
+	line "ざいこはたりるか"
+	cont "のう？"
 	done
 SSAnneKitchenGen1_MapEvents:
 	db 0, 0 ; filler

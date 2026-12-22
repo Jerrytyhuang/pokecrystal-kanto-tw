@@ -2,8 +2,8 @@
 	dw 3, 60 ; height (dm), weight (hg)
 
 	db   "体のさゆうのユニッ"
-	next "ト体す電気によって"
-	next "ぜんしんが今日りょ"
+	next "トから出す電気によ"
+	next "<TM>ぜんしんがきょ"
 
-	page "くなじしゃくになる"
-	next "のだ。@"
+	page "うりょくなじしゃく"
+	next "になるのだ。@"

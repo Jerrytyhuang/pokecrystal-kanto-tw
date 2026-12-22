@@ -205,99 +205,105 @@ LancesRoomMovementData_MaryRunsBackAndForth:
 	step_end
 
 LanceBattleIntroText:
-	text "ワタル「まって"
-	line "まってたぞ。"
+	text "ワタル「ま<TM>い"
+	line "たよ！"
 
 	para "<PLAY_G>！"
 
-	para "いたぞ。"
-	line "きみのじつりょくな"
-	cont "ら"
+	para "きみの実力ならいず"
+	line "れここまでくること"
+	cont "はわか<TM>いた"
 
-	para "かならずここへくる"
-	line "と"
-	cont "しんじていた。"
+	para "なにもいうことは"
+	line "ない！"
 
-	para "いまさら"
-	line "言葉はいらぬ。"
-	cont "どちらが強いか"
+	para "ただどちらが強いか"
+	line "戦<TM>きめるだけ！"
 
-	para "勝負で"
-	line "きめようではないか。"
-	cont "さい今日トレーナー"
+	para "最強の"
+	line "<TRAINER>として"
+	cont "りーグチャンピオン"
+	cont "として"
 
-	para "そしてポケモンリー"
-	line "グ"
-	cont "チャンピオンとして"
-	cont "…"
+	para "ドラゴンつかいの"
+	line "ワタルいざまいる！"
 	done
 
 LanceBattleWinText:
-	text "ドラゴンつかいのワ"
-	line "タル"
+	text "<……>終わ<KOUGEKI>"
 
-	para "いどみをうけよう！"
-	line "……おわったな。"
+	para "だけど不思議なきぶ"
+	line "んだよ"
 
-	para "だが不思議な"
-	line "気持ちだ。"
-	cont "まけてくやしいとは"
+	para "きっと負けたくや"
+	line "しさよりいい"
+	cont "チャンピオンのた"
+	cont "んじょうにたちあえ"
+	cont "たよろこびのほうが"
+	cont "大きいからかな"
 
-	para "おもわない。"
-	line "むしろ、うれしいぞ。"
+	para "おもわない。むし"
+	line "ろ、うれしいぞ。"
 	cont "新しい王者の"
 	done
 
 LanceBattleAfterText:
-	text "たんじょうにたちあ"
-	line "え"
+	text "<……>ふう"
 
-	para "てよかった！"
-	line "……ふう。"
+	para "強くな<KOUGEKI>ね"
+	line "<PLAY_G>本当に"
+	cont "強くな<KOUGEKI>よ"
 
-	para "本当につよく"
-	line "なったな<PLAY_G>。"
-	cont "きみのつよくまっす"
-	cont "ぐ"
+	para "<TRAINER>のきみが"
+	line "ただしくて強い心を"
+	cont "もてば<POKEMON>もそ"
+	cont "れにこたえてくれる"
 
-	para "な心にポケモンが"
-	line "答えたんだ。"
-	cont "これからもポケモン"
-	cont "と"
+	para "そうして<TRAINER>"
+	line "も<POKEMON>もどんど"
+	cont "ん強くな<TM>いくん"
+	cont "だ<……>"
 	done
 
 LancesRoomMaryOhNoOakText:
-	text "いっしょに"
-	line "つよくなっていけ。"
+	text "クルミ「あーお"
+	line "わっちゃ<KOUGEKI>あ！"
+	cont "もー博士がおそいか"
+	cont "らですよう！"
 
 	para "クルミ「ああっ！"
-	line "おわっちゃった！"
+	line "おわっちゃ<KOUGEKI>！"
 	done
 
 LancesRoomOakCongratulationsText:
-	text "オーキド博士が歩く"
-	line "<PLAY_G>！"
+	text "オーキド「おお"
+	line "<PLAY_G>！ひさ"
+	cont "しぶりじゃのういや"
+	cont "ありっぱにな<KOUGEKI>"
 
-	para "のがおそいからよ…"
-	line "…"
+	para "<POKEMON>りーグせい"
+	line "は本当にすごいこと"
+	cont "じゃ！"
 
-	para "オーキド「おお、"
-	line "ひさしぶりじゃな。"
+	para "きみが<POKEMON>への"
+	line "しんらいとあ以上を"
+	cont "わすれずにこつこつ"
+	cont "とや<TM>きた結果が"
+	cont "みの<KOUGEKI>のじゃよ"
 
-	para "ますますりっぱに"
-	line "なったのう。"
+	para "いやあ<POKEMON>たち"
+	line "もえらいぞ<POKEMON>"
+	cont "も<TRAINER>のこと"
+	cont "しんじ<WATASHI>からが"
+	cont "んばれるのじゃ！"
 
-	para "リーグせいは"
-	line "みごとじゃぞ！"
-	cont "ポケモンへのどりょ"
-	cont "く"
-	cont "しんらいとあいじょ"
-	cont "う"
+	para "<PLAY_G>本当に"
+	line "おめでとう！"
 
 	para "があればこそじゃ。"
-	line "ポケモンたちも"
+	line "<POKEMON>たちも"
 
-	para "よくがんばった。"
+	para "よくがんば<KOUGEKI>。"
 	line "きみをしんじ宝"
 	cont "こそじゃぞ。"
 
@@ -306,23 +312,24 @@ LancesRoomOakCongratulationsText:
 	done
 
 LancesRoomMaryInterviewText:
-	text "クルミ「さあ、"
-	line "しんチャンピオンに"
-	cont "インタビューよ！"
+	text "クルミ「じゃー新し"
+	line "いチャンピオンの"
+	cont "インタビューですう"
 	done
 
 LancesRoomNoisyText:
-	text "ワタル「すこし"
-	line "にぎやかだな……"
+	text "ワタル「<……>"
+	line "なんだかさわがしく"
+	cont "な<TM>きたな<……>"
 
-	para "<PLAY_G>、すこし"
-	line "きてくれるか？"
+	para "<PLAY_G>"
+	line "ちょっと！"
 	done
 
 LancesRoomMaryNoInterviewText:
-	text "クルミ「ちょっと！"
-	line "まだインタビューが"
-	cont "おわってないわよ！"
+	text "クルミ"
+	line "「あーインタビュー"
+	cont "まだですようー"
 	done
 
 LancesRoom_MapEvents:

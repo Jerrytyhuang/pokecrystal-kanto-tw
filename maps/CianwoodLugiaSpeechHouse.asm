@@ -21,38 +21,42 @@ CianwoodLugiaSpeechHouseBookshelf:
 	jumpstd PictureBookshelfScript
 
 CianwoodLugiaSpeechHouseTeacherText:
-	text "アサギシティから"
-	line "きたのかい？"
+	text "アサギからきたの？"
+	line "とちゅう4つのしま"
+	cont "があ<KOUGEKI>でしょなか"
+	cont "に海のかみさまが"
+	cont "いるそうよ"
 
-	para "とちゅうにあった"
+	para "とちゅうにあ<KOUGEKI>"
 	line "4つのしまをおぼえ"
 	cont "てる"
 
 	para "あのしまには伝説の"
-	line "うみの生き物が"
-	cont "ひそんでるらしいぜ。"
+	line "うみの生き物がひそ"
+	cont "んでるらしいぜ。"
 	done
 
 CianwoodLugiaSpeechHouseLassText:
-	text "ぎんいろのはねが"
-	line "ないとあうことが"
-	cont "できないらしい。"
+	text "ぎんいろのはねを"
+	line "持っ<WATASHI>とあえ"
+	cont "る<TM>いいつたえき"
+	cont "いたわ"
 
-	para "はねにはその生き物"
-	line "とおなじにおいが"
-	cont "ついているんだろう"
-	cont "な。"
+	para "きっと自分とおなじ"
+	line "かおりがするからね"
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
 	text "しまのまわりのうず"
-	line "は"
-	cont "その生き物が"
-	cont "おこしてるらしい。"
+	line "はうみのかみさまが"
+	cont "つくりだしてる<TM>"
+	cont "いいつたえきいたこ"
+	cont "とあるよ"
 
-	para "うずをこえるには"
-	line "とくべつなわざが"
-	cont "ひつようかもな。"
+	para "特別なわざでも"
+	line "覚えてないとさきに"
+	cont "すすめないんじゃな"
+	cont "いかなぁ"
 	done
 
 CianwoodLugiaSpeechHouse_MapEvents:

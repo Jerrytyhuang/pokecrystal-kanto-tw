@@ -32,25 +32,22 @@ CeruleanTradeSpeechHouseZubatScript:
 	end
 
 CeruleanTradeSpeechHouseGrannyText:
-	text "しゅじんは交換し"
-	line "た"
-	cont "ポケモンと毎日"
-	cont "たのしく暮らしてる"
-	cont "わ。"
+	text "うちのじいさま"
 	done
 
 CeruleanTradeSpeechHouseGrampsText:
-	text "ああ……しあわせだ"
-	line "……"
+	text "あー<……>わしゃー"
+	line "しあわせじゃー"
 	done
 
 CeruleanTradeSpeechHouseRhydonText:
-	text "ガルーラ:ガルル…"
-	line "…"
+	text "ガルーラ「が"
+	line "るがる！"
 	done
 
 CeruleanTradeSpeechHouseZubatText:
-	text "ズバット:ズバズバ！"
+	text "ズバット「すばす"
+	line "ばー！"
 	done
 
 CeruleanTradeSpeechHouse_MapEvents:

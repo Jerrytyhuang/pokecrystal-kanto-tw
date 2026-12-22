@@ -112,77 +112,91 @@ FastShipCabinsNorthwestCabinTrashcan:
 	jumpstd TrashCanScript
 
 FirebreatherLyleSeenText:
-	text "カントーでひふきの"
-	line "ショーをやるんだ！"
+	text "カントーへ"
+	line "い<TM>ほのおの"
+	cont "パフォーマンスを"
+	cont "ひろうするのだ！"
 	done
 
 FirebreatherLyleBeatenText:
-	text "しゅ……ひが小さい"
+	text "ぶすぶす<……>ほの"
+	line "おが小さい<……>"
 	done
 
 FirebreatherLyleAfterBattleText:
-	text "うみの上だとほのお"
-	line "は"
-	cont "弱いのかな。"
+	text "やっぱり海のうえ"
+	line "じゃほのおは弱いの"
+	cont "か<……>"
 
 	para "かんけいない？"
-	line "ほんとか？"
+	line "そうなの？"
 	done
 
 BugCatcherKenSeenText:
-	text "おばあちゃんちで"
-	line "むしとりもするんだ！"
+	text "おばあちゃんちに"
+	line "い<TM>むしとりする"
+	cont "んだ！"
 	done
 
 BugCatcherKenBeatenText:
-	text "わあ、強いね！"
+	text "うひゃー！強いね！"
 	done
 
 BugCatcherKenAfterBattleText:
 	text "ジョウトのきには"
-	line "ポケモンがいっぱい"
-	cont "だ！"
+	line "たくさん<POKEMON>が"
+	cont "いるんだよ！"
 	done
 
 BeautyCassieSeenText:
-	text "なやみを忘れたい。"
-	line "勝負しよう！"
+	text "<POKEMON>勝負でか"
+	line "なしみをまぎらわ"
+	cont "すのよつきあ<TM>も"
+	cont "らうわ！"
 	done
 
 BeautyCassieBeatenText:
-	text "心が泣いてる……"
+	text "私の心がないて"
+	line "る<……>"
 	done
 
 BeautyCassieAfterBattleText:
-	text "しつれんのたびには"
-	line "ふねが一番だわ。"
+	text "しつれんのかなしみ"
+	line "をいやすにはふなた"
+	cont "びが一番だけど<……>"
 
-	para "でもこうそくせんは"
-	line "はやすぎてかなしむ。"
+	para "高速船じゃはや"
+	line "すぎてじょうちょが"
+	cont "ないわね"
 	done
 
 GuitaristClydeSeenText:
-	text "ヒマがないわ。"
-	line "コガネのラジオきょ"
-	cont "く"
-	cont "でじさくのうたを"
+	text "コガネのラジオきょ"
+	line "くへうたをうりこみ"
+	cont "にいくのだ！"
 	done
 
 GuitaristClydeBeatenText:
-	text "うたうんだ！"
+	text "ぎゅいいいんっ！"
 	done
 
 GuitaristClydeAfterBattleMobileText:
-	text "うわ！うらがえった。"
-	cont "バトルタワーで"
+	text "ついでに"
+	line "バトルタワーでもか"
+	cont "るくデビューしよう"
+	cont "と思<TM>たのに…"
 
-	para "デビューしたかった"
-	line "…"
-	cont "クチバにもどって"
+	para "このままクチバにも"
+	line "ど<TM>きたえなおし"
+	cont "かな…"
 	done
 
 GuitaristClydeAfterBattleText:
-	text "きたえなおすか……"
+	text "ラジオきょくと"
+	line "いえばこんしゅうの"
+	cont "ラッキーチャンネル"
+	cont "あたり番号はなんば"
+	cont "んかな<……>"
 
 	para "ラジオといえば、"
 	line "こんしゅうのラッキ"
@@ -190,25 +204,26 @@ GuitaristClydeAfterBattleText:
 	done
 
 FastShipBedText1:
-	text "ナンバーなんだっけ？"
-	cont "いいベッドだな！"
+	text "ふかふかのべッド"
+	line "だ！ゆっくりやすも"
+	cont "う<……>"
 	done
 
 FastShipBedText2:
-	text "ちょっとねよう……"
-	line "ああ、元気いっぱい"
+	text "すっかり元気に"
+	line "な<KOUGEKI>！"
 	done
 
 FastShipArrivedOlivineText:
-	text "になったぞ！"
-	line "こうそくせんアクア"
-	cont "は"
+	text "高速船アクアごうは"
+	line "アサギこうにと"
+	cont "うちゃくしました！"
 	done
 
 FastShipArrivedVermilionText:
-	text "アサギにつきました。"
-	cont "こうそくせんアクア"
-	cont "は"
+	text "高速船アクアごうは"
+	line "クチバこうにと"
+	cont "うちゃくしました！"
 	done
 
 FastShipCabins_SW_SSW_NW_MapEvents:

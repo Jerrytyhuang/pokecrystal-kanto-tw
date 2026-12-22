@@ -178,191 +178,208 @@ EcruteakGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "よくここへ来たな。"
+	text "よくきたね"
 
 	para "エンジュでは昔から"
-	line "ポケモンを敬ってき"
-	cont "た"
+	line "<POKEMON>をかみさま"
+	cont "としてまつ<TM>いた"
 
-	para "にじいろのポケモン"
-	line "が"
-	cont "真に強いトレーナー"
-	cont "の"
-	cont "前にまいおりるとい"
-	cont "う"
-	cont "伝説がある。"
+	para "そしてしんの実力を"
+	line "もつ<TRAINER>の"
+	cont "前ににじいろの"
+	cont "<POKEMON>がまいおり"
+	cont "る<……>そうつたえら"
+	cont "れ<WATASHI>"
 
-	para "ぼくはその伝説を信"
-	line "じ、"
-	cont "ここでずっと"
-	cont "修行してきた。"
+	para "ぼくはそのいいつ"
+	line "たえをしんじうま"
+	cont "れたときからずっと"
+	cont "ここで秘密の修行を"
+	cont "し<WATASHI>"
 
-	para "おかげで他の人には"
-	line "見えないものが見え"
-	cont "る"
+	para "そのおかげでほか"
+	line "の人にはみえないも"
+	cont "のもみえるように"
+	cont "な<KOUGEKI>"
 
-	para "あと少し…"
+	para "もうすこし<……>"
 
-	para "あと少し強くなれば"
-	line "にじいろのポケモン"
-	cont "と出会"
-	cont "う未来が見えるはず"
-	cont "だ"
+	para "もうすこしでに"
+	line "じいろの<POKEMON>に"
+	cont "あえるそんなみらい"
+	cont "がみえそうなんだ"
 
-	para "きみはぼくをそこへ"
-	line "導く存在だ！"
+	para "そのための修行き"
+	line "みにも協力しても"
+	cont "らうよ"
 	done
 
 MortyWinLossText:
-	text "まだ足りないのか…"
+	text "まだたりないのか"
 
-	para "分かった、"
-	line "このバッジ"
-	cont "をきみにわたそう。"
+	para "わか<KOUGEKI>このバッジ"
+	line "はきみのものだよ！"
 	done
 
 Text_ReceivedFogBadge:
 	text "<PLAYER>は"
-	line "ファントムバッジ得"
-	cont "た"
+	line "マツバから"
+	cont "ファントムバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 MortyText_FogBadgeSpeech:
-	text "ファントムバッジで"
-	line "レベル50までの子が"
-	cont "言うことを聞く。"
+	text "ファントムバッジを"
+	line "持っ<WATASHI>とレべ"
+	cont "ル50までの<POKEMON>"
+	cont "ならどんな<POKEMON>"
+	cont "もきみに下がう"
 
-	para "なみのりを覚えた子"
-	line "は"
-	cont "外でも自由に"
-	cont "使えるようになるぞ。"
+	para "あとなみのりと"
+	line "いうわざがつか"
+	cont "えるようになる"
 
-	para "これもあげよう。"
+	para "それからこれも"
+	line "ゆずろう"
 	done
 
 MortyText_ShadowBallSpeech:
-	text "シャドーボールだ。"
-	line "ダメージをあたえつ"
-	cont "つ"
-	cont "特防を下げられる。"
+	text "なかみは"
+	line "シャドーボール"
 
-	para "気に入ったら使って"
-	line "ね"
+	para "ただこうげきする"
+	line "だけでなくまれに"
+	cont "とくしゅぼうぎょも"
+	cont "さげる"
 	done
 
 MortyFightDoneText:
-	text "なるほどね…"
+	text "そうか"
 
-	para "きみの旅はもう"
-	line "遠い場所まで行って"
-	cont "る"
+	para "きみはいろんなと"
+	line "ころをぼうけんし"
+	cont "ぼくの知らないも"
+	cont "のをいろいろと"
+	cont "みてきたんだね<……>"
 
-	para "ぼくよりもずっと"
-	line "多くを見てきたんだ。"
+	para "それもうらや"
+	line "ましいな"
 
 	para "正直うらやましいよ"
 	line "…"
 	done
 
 SageJeffreySeenText:
-	text "ポケモンといっしょ"
-	line "に"
-	cont "春を過ごした。"
+	text "<POKEMON>といっしょ"
+	line "にはるをすごしな"
+	cont "つからあきそしてふ"
+	cont "ゆするとまたはるが"
+	cont "きて<……>"
 
-	para "夏も、秋も、"
-	line "冬も……"
+	para "そうして私たちは"
+	line "ずっと<POKEMON>と"
+	cont "暮らしてきたのです"
 
 	para "また春が来た。"
-	line "ずっとずっと"
-	cont "いっしょにいるのさ。"
+	line "ずっとずっといっ"
+	cont "しょにいるのさ。"
 	done
 
 SageJeffreyBeatenText:
-	text "勝ちも負けも知った。"
+	text "かちもまけもいっぱ"
+	line "いありましたよ"
 	done
 
 SageJeffreyAfterBattleText:
-	text "ポケモンはどこから"
-	line "やって来るんだろう？"
+	text "<POKEMON>はどこか"
+	line "らきたのかのう"
 	done
 
 SagePingSeenText:
-	text "ぼくたちのポケモン"
-	line "に"
-	cont "傷をつけられるかな？"
+	text "私たちの<POKEMON>に"
+	line "ダメージをあたえら"
+	cont "れるか？"
 	done
 
 SagePingBeatenText:
-	text "ああっ！お見事だ！"
+	text "おおなかなか！"
 	done
 
 SagePingAfterBattleText:
-	text "ここはゴーストタイ"
-	line "プ"
-	cont "専門のジムだ。"
+	text "私たちがくりだす"
+	line "<POKEMON>は"
+	cont "ゴーストタイプ"
+	cont "ばかり"
 
-	para "ノーマルのこうげき"
-	line "は"
-	cont "当たらないぞ！"
+	para "ノーマルタイプのこ"
+	line "うげきじゃダメージ"
+	cont "をあたえられない！"
 	done
 
 MediumMarthaSeenText:
-	text "勝つのは私よ！"
+	text "かっかーつっ！！"
 	done
 
 MediumMarthaBeatenText:
-	text "ま、ま、負けたわ！"
+	text "まっ負けたー！"
 	done
 
 MediumMarthaAfterBattleText:
-	text "一番勝ちたいと願う"
-	line "者"
-	cont "が勝利をつかむのよ！"
+	text "最後はかちたいと"
+	line "いう気持ちの強いほ"
+	cont "うが勝つ！"
 	done
 
 MediumGraceSeenText:
-	text "見えないゆかに"
-	line "困ってるのかしら？"
+	text "みえないゆかにと"
+	line "まど<TM>おるな私に"
+	cont "かてたらいいことを"
+	cont "教えてやるぞよ！"
 
 	para "ヒントが欲しいなら"
-	line "私に勝ってごらん！"
+	line "私に勝<TM>ごらん！"
 	done
 
 MediumGraceBeatenText:
-	text "な、なんだって？"
+	text "なななんとっ！"
 	done
 
 MediumGraceAfterBattleText:
-	text "いいわ、見えないゆ"
-	line "かの"
-	cont "秘密を教えてあげる。"
+	text "よかろうみえないゆ"
+	line "かのなぞおしえよう"
 
-	para "道は目の前よ！"
+	para "私たちのめのまえそ"
+	line "こに道はある！"
 	done
 
 EcruteakGymGuideText:
-	text "ここのトレーナーは"
-	line "秘密を持っているわ。"
+	text "ここの<TRAINER>"
+	line "たちは秘密のもく"
+	cont "てきがあ<TM>修行を"
+	cont "つづけ<WATASHI>という"
 
-	para "勝てばエンジュの"
-	line "秘密を教えてくれる"
-	cont "かもしれないわよ。"
+	para "かてばエンジュの"
+	line "秘密についてなに"
+	cont "か教えてもらえる"
+	cont "かもな"
 	done
 
 EcruteakGymGuideWinText:
-	text "ふう、<PLAYER>。"
-	line "すごかったぞ！"
+	text "ふはー<PLAYER>"
+	line "よくかてたな！"
 
-	para "おれはこわくてすみ"
-	line "っこで"
-	cont "ふるえてたぜ！"
+	para "おれなんかこわく"
+	line "てすみっこでふるえ"
+	cont "てたぜ"
 	done
 
 EcruteakGymClosedText:
-	text "リーダーのマツバは"
-	line "今留守にしてます。"
+	text "今りーダーのマツバ"
+	line "はおらんすまんが"
+	cont "ひきと<TM>もらお"
+	cont "うかの"
 
-	para "すみませんが帰って。"
+	para "ほっほっほっほ"
 
 	para "ふふふふっ。"
 	done

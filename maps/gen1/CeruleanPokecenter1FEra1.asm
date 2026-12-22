@@ -16,19 +16,19 @@ CeruleanPokecenterG1GentlemanScript:
 	jumptextfaceplayer CeruleanPokecenterG1GentlemanScriptText
 
 CeruleanPokecenterG1SuperNerdScriptText:
-	text "マサキってやつな！"
-	para "めずらしいポケモン"
+	text "マサキ<TM>やつな！"
+	para "めずらしい<POKEMON>"
 	line "のためならなんでも"
 	cont "するらしい！"
 	done
 
 CeruleanPokecenterG1GentlemanScriptText:
-	text "マサキを知ってる？"
-	para "ポケモンマニアさ！"
+	text "マサキを知<TM>る？"
+	para "<POKEMON>マニアさ！"
 	para "みんなマサキを"
 	line "ねたんでるのよね。"
-	para "ポケモンをじまんし"
-	line "たいでしょ？"
+	para "<POKEMON>をじまん"
+	line "したいでしょ？"
 	done
 CeruleanPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

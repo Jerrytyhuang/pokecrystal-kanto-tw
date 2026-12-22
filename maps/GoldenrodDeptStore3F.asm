@@ -28,25 +28,31 @@ GoldenrodDeptStore3FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore3FSuperNerdText:
-	text "お、おれはとにかく"
-	line "せっかちなんだ！"
+	text "おおれせせっか"
+	line "ちだからポ<POKEMON>"
+	cont "勝負のときも"
+	cont "スピーダーつか<TM>"
+	cont "ポ<POKEMON>の素早さ"
+	cont "あげてる！"
 	para "勝負ではいつも"
-	line "スピーダーを使うぜ！"
+	line "スピーダーを"
+	cont "使うぜ！"
 	done
 
 GoldenrodDeptStore3FRockerText:
-	text "なあ！スペシャルア"
-	line "ップ"
-	cont "って使ってるかい？"
-	para "あれはいいぞ！"
-	line "とくこう"
-	cont "がグーンとあがるん"
-	cont "だ！"
+	text "おう戦うとき"
+	line "<POKEMON>にスぺ"
+	cont "シャルアップは"
+	cont "つか<TM>るか？"
+	para "とくしゅ能力が"
+	line "あが<TM>ばっちりい"
+	cont "いかんじだぜ！"
 	done
 
 GoldenrodDeptStore3FDirectoryText:
-	text "しょうりをめざすき"
-	line "みに"
+	text "勝負に勝つために"
+	line "3かい<……>"
+	cont "バトルコレクション"
 	para "3階 バトルフロア"
 	done
 

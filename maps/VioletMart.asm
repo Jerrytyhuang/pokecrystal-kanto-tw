@@ -21,20 +21,24 @@ VioletMartCooltrainerMScript:
 	jumptextfaceplayer VioletMartCooltrainerMText
 
 VioletMartGrannyText:
-	text "つかまえた"
-	line "ばかりの"
-	cont "ポケモンは弱いかも。"
-	para "でも いつかは"
-	line "つよく なるよ。"
-	para "あいを もって"
-	line "育てて あげようね。"
+	text "つかまえたばかり"
+	line "じゃ弱い<POKEMON>で"
+	cont "もそだてりゃいつか"
+	cont "は強くなりますよ"
+	para "だいじなのは"
+	line "<POKEMON>へのあ"
+	cont "以上だとおもいます"
+	para "あいをも<TM>育てて"
+	line "あげようね。"
 	done
 
 VioletMartCooltrainerMText:
-	text "ポケモンは"
-	line "キズぐすり"
-	cont "や どくけしを"
-	cont "もてる んだ。"
+	text "<POKEMON>も道具も"
+	line "てるけどキズぐす"
+	cont "りとかどくけしとか"
+	cont "ひとが作<KOUGEKI>道具は"
+	cont "つかいかたがわか"
+	cont "らんようだな"
 	para "でも にんげんの"
 	line "道具は つかいかた"
 	cont "が"

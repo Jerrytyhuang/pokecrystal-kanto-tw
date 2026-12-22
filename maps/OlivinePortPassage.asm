@@ -10,10 +10,10 @@ OlivinePortPassagePokefanMScript:
 	jumptextfaceplayer OlivinePortPassagePokefanMText
 
 OlivinePortPassagePokefanMText:
-	text "高速船アクア号は"
-	line "げつようときんよう"
-	cont "に"
-	cont "カントーへ出航です。"
+	text "高速船アクアごうは"
+	line "月曜日と金曜日に"
+	cont "カントーへしゅっぱ"
+	cont "つするよ！"
 	done
 
 OlivinePortPassage_MapEvents:

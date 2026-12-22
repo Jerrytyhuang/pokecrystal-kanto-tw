@@ -24,25 +24,24 @@ Route4Era1MtMoonSign:
 	jumptext Route4Era1MtMoonSignText
 
 R4LassSeenText:
-	text "キノコ ポケモンを"
-	line "とりに きたんだ！"
+	text "キノコ<POKEMON>をと"
+	line "りにきたんだ！"
 	done
 
 R4LassBeatenText:
-	text "ああ！かわいいキノ"
-	line "コ ポケモンが！"
+	text "ああ！かわいい"
+	line "キノコ<POKEMON>が！"
 	done
 
 R4LassAfterText:
-	text "ここには"
-	line "もうキノコは"
-	cont "ないかなとりつくし"
-	cont "た かも。"
+	text "ここにはもう"
+	line "キノコはないかなと"
+	cont "りつくしたかも。"
 	done
 
 Route4Era1MtMoonSignText:
 	text "おつきみやま"
-	line "トンネル いりぐち"
+	line "トンネル入口"
 	done
 
 Route4Era1_MapEvents:

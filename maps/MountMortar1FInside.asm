@@ -65,52 +65,48 @@ MountMortar1FInsideHiddenMaxRepel:
 	hiddenitem MAX_REPEL, EVENT_MOUNT_MORTAR_1F_INSIDE_HIDDEN_MAX_REPEL
 
 PokemaniacMillerSeenText:
-	text "こんどこそ"
-	line "ぜったい"
-	cont "まけない ぞ！"
+	text "こんどはまけない"
+	line "ぞー！"
 	done
 
 PokemaniacMillerBeatenText:
-	text "こんな 子供に"
-	line "負ける なんて…"
+	text "こんな子供にも"
+	line "負けるなんて…"
 	done
 
 PokemaniacMillerAfterBattleText:
-	text "こないだ"
-	line "カラテおうに"
-	cont "勝負 いどまれたが"
-	cont "むちゃくちゃつよか"
-	cont "った"
+	text "このまえからてか"
+	line "のおっさんに勝負を"
+	cont "いどまれたんだけど"
 
-	para "ぼこぼこに"
-	line "やられた ぜ。"
+	para "メチャクチャ強くて"
+	line "ボロボロにされ"
+	cont "ちゃ<KOUGEKI>よ…"
 
-	para "しゅぎょう"
-	line "するって"
-	cont "おくへ いったけど"
-	cont "どうしてる かな？"
+	para "修行する<TM>おくに"
+	line "入<TM>い<KOUGEKI>けど"
+	cont "元気かな？"
 	done
 
 SupernerdMarkusSeenText:
-	text "おーい！ カズ！"
+	text "おーい！"
+	line "タカフミー！"
 	done
 
 SupernerdMarkusBeatenText:
-	text "ひとちがい"
-	line "だった…"
+	text "ありゃひとちがい…"
 	done
 
 SupernerdMarkusAfterBattleText:
-	text "スリバチやま"
-	line "にきたら"
-	cont "あいぼうと"
-	cont "はぐれた…"
+	text "すりばちやまをちょ"
+	line "うさするためにきた"
+	cont "んだけど仲間とはぐ"
+	cont "れちゃ<KOUGEKI>んだよ…"
 
-	para "たきのぼりの"
-	line "シードラ"
-	cont "つれた トレーナー"
-	cont "を"
-	cont "みなかった か？"
+	para "たきのぼりをつか"
+	line "うシードラを使<TM>"
+	cont "くる<TRAINER>に"
+	cont "あわなか<KOUGEKI>？"
 	done
 
 MountMortar1FInside_MapEvents:

@@ -78,9 +78,9 @@ PokemonMansion1FG1Redraw:
 
 
 TrainerPokemonMansion1FG1ASeenText:
-	text "だれだ？"
-	line "ここにはだれも"
-	cont "いないはずだぞ。"
+	text "だれだ？ここに"
+	line "はだれもいないは"
+	cont "ずだぞ。"
 	done
 
 TrainerPokemonMansion1FG1ABeatenText:
@@ -88,23 +88,23 @@ TrainerPokemonMansion1FG1ABeatenText:
 	done
 
 TrainerPokemonMansion1FG1AAfterText:
-	text "カギ？"
-	line "なんのことやら。"
+	text "カギ？なんのこと"
+	line "やら。"
 	done
 
 PokemonMansion1FG1SwitchText:
 	text "秘密のスイッチだ！"
-	para "おして見るか？"
+	para "おしてみるか？"
 	done
 
 PokemonMansion1FG1SwitchPressedText:
-	text "おさないわけがな"
-	line "い！"
+	text "おさないわけが"
+	line "ない！"
 	done
 
 PokemonMansion1FG1SwitchNotPressedText:
-	text "やっぱりやめておこ"
-	line "う"
+	text "やっぱりやめて"
+	line "おこう"
 	done
 PokemonMansion1FGen1_MapEvents:
 	db 0, 0 ; filler

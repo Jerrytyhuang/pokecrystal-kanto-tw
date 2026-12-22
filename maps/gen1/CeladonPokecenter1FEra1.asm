@@ -16,20 +16,21 @@ CeladonPokecenterG1BeautyScript:
 	jumptextfaceplayer CeladonPokecenterG1BeautyScriptText
 
 CeladonPokecenterG1GentlemanScriptText:
-	text "ポケモンのふえがね"
-	line "むっているポケモン"
-	cont "を起こせるのは、"
-	para "人間には聞こえない"
-	line "特別な音色を"
-	cont "出しているからさ。"
+	text "<POKEMON>のふえがね"
+	line "むっ<WATASHI><POKEMON>"
+	cont "をおこせるのは"
+	para "にんげんにはきこ"
+	line "えない特別なおと"
+	cont "いろをだし<WATASHI>か"
+	cont "らさ。"
 	done
 
 CeladonPokecenterG1BeautyScriptText:
-	text "セキチクシティから"
-	line "来たんだが、"
+	text "セキチクシティか"
+	line "らきたんだが"
 	para "サイクリングロード"
-	line "の上り坂はつかれた"
-	cont "ぜ！"
+	line "ののぼりざかはつか"
+	cont "れたぜ！"
 	done
 CeladonPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

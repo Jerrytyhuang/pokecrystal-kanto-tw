@@ -76,8 +76,8 @@ SaffronCityG1ObjectsCallback:
 	endcallback
 
 SaffronCityG1Rocket1ScriptText:
-	text "なんだと？"
-	line "あっちいけ！"
+	text "なんだと？あっち"
+	line "いけ！"
 	done
 
 SaffronCityG1Rocket2ScriptText:
@@ -90,55 +90,56 @@ SaffronCityG1Rocket3ScriptText:
 	done
 
 SaffronCityG1Rocket4ScriptText:
-	text "ヤマブキシティはロ"
-	line "ケットだんのもの"
-	cont "だ！"
+	text "ヤマブキシティは"
+	line "<ROCKET>のも"
+	cont "のだ！"
 	done
 
 SaffronCityG1Rocket5ScriptText:
 	text "悪いことをしてると"
-	line "いきているってかん"
-	cont "じさ"
+	line "いき<WATASHI><TM>か"
+	cont "んじさ"
 	done
 
 SaffronCityG1Rocket6ScriptText:
-	text "いてっ！まえをみて"
-	line "あるけよ！"
+	text "いてっ！前をみてあ"
+	line "るけよ！"
 	done
 
 SaffronCityG1Rocket7ScriptText:
-	text "シルフをてにいれれ"
-	line "ば世界じゅうのポケ"
-	cont "モンをあやつれるん"
-	cont "だ！一人だけでロ"
-	cont "ケット"
+	text "シルフをてにいれ"
+	line "ればせかいじゅうの"
+	cont "<POKEMON>をあや"
+	cont "つれるんだ！"
 	done
 
 SaffronCityG1ScientistScriptText:
-	text "だんをおいはらった"
-	line "の？すごすぎるわ！"
-	cont "やった！ロケットだ"
-	cont "んが"
+	text "一人だけでロケット"
+	line "団をおいはら<KOUGEKI>"
+	cont "の？すごすぎるわ！"
 	done
 
 SaffronCityG1SilphWorkerMScriptText:
-	text "いなくなった！これ"
-	line "でまた安心してでか"
-	cont "けられるわ！みんな"
-	cont "ヤマブキシティに"
+	text "や<KOUGEKI>！ロケット"
+	line "団がにげたぞ！"
+	cont "これでまた安心して"
+	cont "でかけられるわ！"
 	done
 
 SaffronCityG1SilphWorkerFScriptText:
-	text "もどってくるだろう"
-	line "な。シルフのニュー"
-	cont "スをみてピジョット"
-	cont "でとんできた"
+	text "これでみんな"
+	line "ヤマブキシティに"
+	cont "もど<TM>くるだろ"
+	cont "うな。"
 	done
 
 SaffronCityG1GentlemanScriptText:
-	text "もうおわったのか？"
-	line "しゅざいのタイミン"
-	cont "グをのがしたよ。"
+	text "シルフのニュースを"
+	line "みてピジョットで"
+	cont "とんできたのにもう"
+	cont "終わ<KOUGEKI>のか？しゅ"
+	cont "ざいのタイミングを"
+	cont "のがした。"
 	para "ピジョット「ピピ"
 	line "ーー！ロケットだん"
 	cont "のボスがのがした"
@@ -146,26 +147,26 @@ SaffronCityG1GentlemanScriptText:
 	done
 
 SaffronCityG1PidgeotScriptText:
-	text "ピジョット「ピピ"
-	line "ーー！"
+	text "ピジョット"
+	line "「ピピーー！"
 	done
 
 SaffronCityG1RockerScriptText:
-	text "ロケットだんのボス"
-	line "がシルフのビルから"
-	cont "にげていくのをみた"
-	cont "ぞ。"
+	text "<ROCKET>のボスが"
+	line "シルフのビルか"
+	cont "らにげていくのを"
+	cont "みたぞ。"
 	done
 
 SaffronCityG1Rocket8ScriptText:
 	text "けいびちゅうだ。"
-	para "あやしい子供は"
-	line "とおせないぞ！"
+	para "あやしい子供はと"
+	line "おせないぞ！"
 	done
 
 SaffronCityG1SignText:
-	text "ヤマブキシティ"
-	line "かがやくきんいろの"
+	text "ヤマブキシティか"
+	line "がやくきんいろの"
 	cont "しょうぎょうのまち"
 	done
 
@@ -174,9 +175,10 @@ SaffronCityG1FightingDojoSignText:
 	done
 
 SaffronCityG1GymSignText:
-	text "ヤマブキシティジム"
-	line "リーダー:ナツメ"
-	para "エスパーポケモンの"
+	text "ヤマブキシティ"
+	line "ジムリーダー："
+	cont "ナツメ"
+	para "エスパー<POKEMON>の"
 	line "たつじん！"
 	done
 
@@ -184,18 +186,18 @@ SaffronCityG1TrainerTips1Text:
 	text "おとくなけいじばん"
 	para "なんでもなおしは"
 	line "ねむりややけどなど"
-	cont "ぜんぶなおせる。"
-	para "すこしたかいけど"
-	line "べんりだぞ。"
+	cont "全部なおせる。"
+	para "すこし高いけど"
+	line "便利だぞ。"
 	done
 
 SaffronCityG1TrainerTips2Text:
 	text "おとくなけいじばん"
 	para "スーパーボールは"
-	line "つかまえやすいぞ。"
+	line "つかまえ安いぞ。"
 	para "つかまえにくい"
-	line "ポケモンに"
-	cont "使ってみよう。"
+	line "<POKEMON>につか<TM>"
+	cont "みよう。"
 	done
 
 SaffronCityG1SilphCoSignText:
@@ -204,15 +206,15 @@ SaffronCityG1SilphCoSignText:
 	done
 
 SaffronCityG1MrPsychicsHouseSignText:
-	text "エスパーおやじの"
-	line "いえ"
+	text "エスパーおや"
+	line "じのいえ"
 	done
 
 SaffronCityG1SilphCoLatestProductSignText:
 	text "シルフカンパニーの"
 	line "さいしんせいひん！"
-	para "はつばいびは"
-	line "みてい……"
+	para "はつばいびはみて"
+	line "い<……>"
 	done
 SaffronCityGen1_MapEvents:
 	db 0, 0 ; filler

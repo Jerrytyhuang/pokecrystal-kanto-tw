@@ -36,28 +36,32 @@ CeladonDeptStore2FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore2FPokefanMText:
-	text "最近トレーナーに"
-	line "なったばかりでね。"
+	text "このとしにな<TM>"
+	line "むすこにえいきょう"
+	cont "されて<TRAINER>に"
+	cont "な<KOUGEKI>んだが<……>"
 
-	para "息子にやってみろと"
-	line "言われたんだ。"
+	para "便利な道具がいっぱ"
+	line "いそろ<TM>るのー"
 
-	para "ここは便利な道具が"
+	para "<KOKO_WA>便利な道具が"
 	line "たくさんあるね。"
 	done
 
 CeladonDeptStore2FYoungsterText:
-	text "パパは道具の名前や"
-	line "使い方を覚えるので"
-	cont "もうヘトヘトだよ…"
-	cont "…"
+	text "お父さんなかなか"
+	line "道具のなまえやつか"
+	cont "いかたを覚えてくれ"
+	cont "ないんだよなー"
 	done
 
 CeladonDeptStore2FDirectoryText:
-	text "トレーナーのための"
-	line "厳選グッズ！"
+	text "<TRAINER>グッズが"
+	line "いっぱい！2か"
+	cont "い<……><TRAINER>ズ"
+	cont "·ショップ"
 
-	para "2階 トレーナーズ"
+	para "2階 <TRAINER>ズ"
 	done
 
 CeladonDeptStore2F_MapEvents:

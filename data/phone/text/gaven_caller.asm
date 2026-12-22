@@ -2,27 +2,25 @@ GavenMonGreaterThanImaginedText:
 	text "おれの@"
 	text_ram wStringBuffer4
 	text_start
-	line "おもっていたよりも"
-	cont "ずっとすごいんだ。"
+	line "思<TM>いたよりも"
+	line "ずっとすごいんだ。"
 
-	para "あれいじょうのすば"
-	line "らしいポケモンは@"
+	para "あれ以上の素晴らし"
+	line "い<POKEMON>は@"
 	text_ram wStringBuffer4
-	text "いないか"
-	cont "もな。"
+	text "いないかもな。"
 	done
 
 GavenDefeatedMonText:
 	text "そういえばせんじつ"
-	line "やっとのことで"
-	cont "@"
+	line "やっとのことで@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "をたおしたんだ。あ"
-	line "んな強い@"
+	para "をたおしたんだ。"
+	line "あんな強い@"
 	text_ram wStringBuffer4
-	text "……"
+	text "<……>"
 
 	para "はじめてみたよ。み"
 	line "のがせないやつだ。"
@@ -31,16 +29,15 @@ GavenDefeatedMonText:
 
 GavenLostAMonText:
 	text "それにこのまえ"
-	line "野生のやつを"
-	cont "@"
+	line "野生のやつを@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "にがしちゃったん"
-	line "だ。"
+	para "にがしちゃ<KOUGEKI>"
+	line "んだ。"
 
 	para "いっぽまちがえると"
-	line "ぜんぶパーだ……きみ"
+	line "全部パーだ<……>きみ"
 	cont "もきをつけろよ。"
 	done
 
@@ -50,27 +47,25 @@ GavenBattleRematchText:
 	para "おれは@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるよ。"
+	line "でま<TM>るよ。"
 
-	para "ちかくにきたら"
-	line "こえをかけてくれ。"
+	para "近くにきたらこえを"
+	line "かけてくれ。"
 	done
 
 GavenHangUpText:
-	text "よし、またあとで"
-	line "な！"
+	text "よしまたあとでな！"
 	done
 
 GavenHangUpNotThursdayText:
-	text "どうやってきみに勝"
-	line "つかかんがえてる"
-	cont "よ。"
+	text "どうや<TM>きみにか"
+	line "つか考えてるよ。"
 	done
 
 GavenReminderText:
-	text "<PLAY_G>、どうし"
-	line "た？まだこないの"
-	cont "か？"
+	text "<PLAY_G>どう"
+	line "した？まだこない"
+	cont "のか？"
 
 	para "おれは@"
 	text_ram wStringBuffer5

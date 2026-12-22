@@ -57,74 +57,80 @@ Route3MtMoonSquareSign:
 	jumptext Route3MtMoonSquareSignText
 
 FirebreatherOtisSeenText:
-	text "ああ！相変わらず"
-	line "いい天気だね。"
+	text "あー！今日もいい"
+	line "天気だーっ！"
 	done
 
 FirebreatherOtisBeatenText:
-	text "晴れなのに"
-	line "びしょぬれだよ…"
+	text "天気ははれでも"
+	line "オレの心は雨<……>"
 	done
 
 FirebreatherOtisAfterBattleText:
-	text "雨の日は"
-	line "火が点き"
-	cont "にくいんだ…"
+	text "雨ふるとひがつきに"
+	line "くいんだよねボッ！"
 	done
 
 YoungsterWarrenSeenText:
-	text "うーん…どうしよう"
-	line "分からないよ…"
+	text "うーん<……>どうしよ"
+	line "うかなあ<……>"
 	done
 
 YoungsterWarrenBeatenText:
-	text "負けると思ったよ…"
+	text "やっぱり負けた<……>"
 	done
 
 YoungsterWarrenAfterBattleText:
-	text "強そうだな。"
+	text "きみつよそうだか"
+	line "ら戦うのこわか<KOUGEKI>"
+	cont "んだぼく<……>"
 
 	para "戦うのは"
 	line "やめておくよ…"
 	done
 
 YoungsterJimmySeenText:
-	text "風のように"
-	line "速く走るぜ！"
+	text "ぼくは風のこ"
+	line "元気なこ！"
 	done
 
 YoungsterJimmyBeatenText:
-	text "ふきとばされた！"
+	text "ぴゅー！"
 	done
 
 YoungsterJimmyAfterBattleText:
-	text "一年中"
-	line "短パンさ。"
+	text "いちねんじゅうたん"
+	line "パン！これがおいら"
+	cont "のポりシーさ！"
 
 	para "これがオレの"
 	line "ポリシーだ。"
 	done
 
 FirebreatherBurtSeenText:
-	text "寄ってらっしゃい"
-	line "見てらっしゃい！"
+	text "よ<TM>らっしゃいみ"
+	line "てらっしゃい！"
 	done
 
 FirebreatherBurtBeatenText:
-	text "あつっ！"
+	text "アチーッ！"
 	done
 
 FirebreatherBurtAfterBattleText:
-	text "カントー一の"
-	line "火ふき男"
-	cont "それがオレだ。"
+	text "カントー一番の"
+	line "ひふきげいにんと"
+	cont "はおれのこと！<……>"
+	cont "<POKEMON>勝負は"
+	cont "負けたけど"
 
-	para "トレーナーでは"
+	para "<TRAINER>では"
 	line "一番じゃないけど…"
 	done
 
 Route3MtMoonSquareSignText:
-	text "おつきみやま広場"
+	text "おつきみやまひ"
+	line "ろば<……>階段をの"
+	cont "ぼ<TM>すぐ！"
 
 	para "階段を上るだけ"
 	line "だぞ。"

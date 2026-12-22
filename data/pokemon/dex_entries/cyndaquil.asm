@@ -1,7 +1,7 @@
 	db "ひねずみ@" ; species name
 	dw 5, 79 ; height (dm), weight (hg)
 
-	db   "おこったときにはせ"
+	db   "おこ<KOUGEKI>ときにはせ"
 	next "なかからふきだすほ"
 	next "のおがもっともはげ"
 

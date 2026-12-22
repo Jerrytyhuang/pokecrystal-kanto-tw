@@ -31,15 +31,19 @@ SlowpokeWellB2FTMRainDance:
 	itemball TM_RAIN_DANCE
 
 SlowpokeWellB2FGymGuideText:
-	text "ヤドンが 進化する"
-	line "ところを"
-	cont "まって いるんだ。"
-	para "みて いたら"
-	line "きづいた"
-	cont "ことがある。"
-	para "おうじゃのしるし"
-	line "を"
-	cont "もった ヤドンは"
+	text "ぼくはここでヤドン"
+	line "が進化するしゅんか"
+	cont "んをまっ<WATASHI>"
+	cont "んだよ"
+	para "かんさつしててわ"
+	line "か<KOUGEKI>のはおうじゃ"
+	cont "のしるしを持<TM>る"
+	cont "ヤドンはどうして"
+	cont "だかシェルダーに"
+	cont "よくかみつかれる"
+	para "そうだきみにも"
+	line "おうじゃのしるしわ"
+	cont "けてあげよう！"
 	para "よく シェルダーに"
 	line "かまれる んだ。"
 	para "はい、おうじゃのし"
@@ -48,8 +52,9 @@ SlowpokeWellB2FGymGuideText:
 	done
 
 SlowpokeWellB2FGymGuideText_GotKingsRock:
-	text "ヤドンの"
-	line "まねをする。"
+	text "ヤドンをまねして"
+	line "きながにしんかする"
+	cont "しゅんかんをまつよ"
 	para "進化する まで"
 	line "じっと まつぞ。"
 	done

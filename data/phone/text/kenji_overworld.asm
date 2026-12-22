@@ -1,65 +1,64 @@
 KenjiAskNumber1Text:
 	text "さっきの勝負は"
-	line "みごとだったぞ！"
+	line "みごとだ<KOUGEKI>ぞ！"
 
 	para "おまえのことを"
 	line "忘れたくない！"
 
-	para "電話番号でも"
-	line "交換するか？"
+	para "電話番号でも交換す"
+	line "るか？"
 
-	para "しゅぎょうちゅうだ"
-	line "からたくさんはなせ"
-	cont "ないが…"
+	para "修行ちゅうだか"
+	line "らたくさんはなせな"
+	cont "いが…"
 	done
 
 KenjiAskNumber2Text:
-	text "しゅぎょうでいそが"
-	line "しいがおれの番号を"
-	cont "おぼえておくか？"
+	text "修行でいそがしいが"
+	line "おれの番号を覚えて"
+	cont "おくか？"
 	done
 
 KenjiNumberAcceptedText:
-	text "もっとしゅぎょうし"
-	line "てさい今日のからて"
-	cont "おうをめざすぞ！"
+	text "もっと修行して"
+	line "最強のからておうを"
+	cont "めざすぞ！"
 	done
 
 KenjiNumberDeclinedText:
-	text "きがかわったらまた"
-	line "おれのところに"
+	text "きがかわ<KOUGEKI>らま"
+	line "たおれのところに"
 	cont "こえをかけろよ。"
 	done
 
 KenjiPhoneFullText:
-	text "電話ちょうがいっぱ"
-	line "いみたいだな。"
+	text "電話帳がいっぱいみ"
+	line "たいだな。"
 
 	para "またあとできな！"
 	done
 
 KenjiGiftText:
-	text "<PLAYER>、おれいを"
-	line "いいたかったんだ！"
+	text "<PLAYER>おれいを"
+	line "いいたか<KOUGEKI>んだ！"
 
 	para "ずっと一人きりで"
-	line "しゅぎょうしてい"
-	cont "た……"
+	line "修行していた<……>"
 
-	para "わざわざ電話を"
-	line "くれて本当に"
-	cont "うれしかったぞ……"
+	para "わざわざでんわを"
+	line "くれて本当にうれし"
+	cont "か<KOUGEKI>ぞ<……>"
 
-	para "これをうけとってく"
-	line "れ！"
+	para "これをうけと<TM>"
+	line "くれ！"
 	done
 
 KenjiPackFullText:
 	text "おまえの持ち物が"
-	line "いっぱいみたいだ"
-	cont "な！"
+	line "いっぱいみたい"
+	cont "だな！"
 
-	para "あけてくるまでは"
-	line "おれがあずかって"
-	cont "おいてやるぞ！"
+	para "あけて車ではおれが"
+	line "あずか<TM>おいてや"
+	cont "るぞ！"
 	done

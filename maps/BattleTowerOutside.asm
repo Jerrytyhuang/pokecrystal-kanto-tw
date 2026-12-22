@@ -31,66 +31,68 @@ BattleTowerOutsideSign:
 	jumptext BattleTowerOutsideSignText
 
 BattleTowerOutsideYoungsterText_NotYetOpen: ; unreferenced
-	text "わあ バトルタワー"
-	line "すごい高いねえ！"
-	cont "首がいたくなるよ。"
+	text "わあバトルタワー"
+	line "すごい高いねえ！く"
+	cont "びがいたくなるよ。"
 	done
 
 BattleTowerOutsideYoungsterText_Mobile: ; unreferenced
-	text "わあ バトルタワー"
+	text "わあバトルタワー"
 	line "大きいなあ！"
 
 	para "あそこにたくさん"
-	line "トレーナーが集まっ"
-	cont "て"
-	cont "いろんなポケモンも"
-	cont "いるんだろうね。"
+	line "<TRAINER>が"
+	cont "あつま<TM>いろんな"
+	cont "<POKEMON>もいるんだ"
+	cont "ろうね。"
 	done
 
 BattleTowerOutsideYoungsterText:
-	text "わあ バトルタワー"
+	text "わあバトルタワー"
 	line "大きいなあ！"
 
 	para "きっとたくさんの"
-	line "ポケモンがいるよね！"
+	line "<POKEMON>がいる"
+	cont "よね！"
 	done
 
 BattleTowerOutsideBeautyText_NotYetOpen: ; unreferenced
-	text "ここっていったい"
-	line "何をする場所なの？"
+	text "ここ<TM>い<KOUGEKI>いな"
+	line "んをする場所なの？"
 
-	para "名前からすると"
-	line "ポケモン勝負をする"
+	para "なまえからすると"
+	line "<POKEMON>勝負をする"
 	cont "場所っぽいよね。"
 	done
 
 BattleTowerOutsideBeautyText:
-	text "出られるポケモンは"
+	text "でられる<POKEMON>は"
 	line "3ひきだけなんだ。"
 
-	para "どの3ひきを"
-	line "勝負に出すか"
-	cont "なやんじゃうな……"
+	para "どの3ひきを勝負に"
+	line "だすかなやんじゃう"
+	cont "な<……>"
 	done
 
 BattleTowerOutsideSailorText_Mobile: ; unreferenced
-	text "ふふふ……"
-	line "仕事をさぼって"
-	cont "来ちゃったよ。"
+	text "ふふふ<……>"
+	line "仕事をさぼ<TM>き"
+	cont "ちゃ<KOUGEKI>よ。"
 
 	para "リーダーになるまで"
 	line "あきらめないぞ！"
 	done
 
 BattleTowerOutsideSailorText:
-	text "ふふふ、仕事を"
-	line "ぬけだしてきたよ。"
+	text "ふふふ仕事をぬけだ"
+	line "してきたよ。"
 
-	para "勝つまでは絶対に"
-	line "やめられないぞ！"
+	para "勝つまでは絶対にや"
+	line "められないぞ！"
 
-	para "全勝して優勝するぞ！"
-	cont "絶対に勝つんだ！"
+	para "ぜんしょうして"
+	line "優勝するぞ！絶対に"
+	cont "かつんだ！"
 	done
 
 BattleTowerOutsideSignText_NotYetOpen: ; unreferenced
@@ -100,19 +102,19 @@ BattleTowerOutsideSignText_NotYetOpen: ; unreferenced
 BattleTowerOutsideSignText:
 	text "バトルタワー"
 
-	para "最強のトレーナー"
-	line "ちょうせんを待つ！"
+	para "最強の<TRAINER>"
+	line "ちょうせんをまつ！"
 	done
 
 BattleTowerOutsideText_DoorsClosed: ; unreferenced
-	text "バトルタワーのとび"
-	line "らは"
-	cont "かたく閉ざされてる"
-	cont "…"
+	text "バトルタワーの"
+	line "とびらはかたくと"
+	cont "ざされてる…"
 	done
 
 BattleTowerOutsideText_DoorsOpen: ; unreferenced
-	text "とびらが開いている！"
+	text "とびらがひらいて"
+	line "いる！"
 	done
 
 BattleTowerOutside_MapEvents:

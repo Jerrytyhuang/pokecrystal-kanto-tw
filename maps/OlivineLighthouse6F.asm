@@ -160,104 +160,110 @@ OlivineLighthouseJasmineLeavesRightMovement:
 	step_end
 
 JasmineCianwoodPharmacyText:
-	text "ミカン:……"
-	line "このこは"
-	cont "よるのうみを"
-	cont "てらしてきました。"
+	text "ミカン「<……>"
+	line "この<POKEMON>いつも"
+	cont "うみをてらしてくれ"
+	cont "てたの"
 
-	para "……でもとつぜん"
-	line "びょうきに……"
-	cont "くるしそうなんです"
-	cont "……"
+	para "<……>でもいきなり"
+	line "ぐ<KOUGEKI>りしていきも"
+	cont "たえだえ<……>"
 
-	para "……タンバには"
-	line "いいくすりやがある"
-	cont "と"
-	cont "……"
+	para "<……>海の向こう"
+	line "タンバにはすごいく"
+	cont "すりやさんがいるそ"
+	cont "うですけど<……>"
 
-	para "でもうみのむこう…"
-	line "…"
-	cont "……"
+	para "私アカりちゃんのそ"
+	line "ばをはなれるわけに"
+	cont "はいかないし<……>"
 
 	para "アカリちゃんをおい"
 	line "て"
-	cont "いけません……"
+	cont "いけません<……>"
 	done
 
 JasmineGetSomeMedicineText:
-	text "……くすりをとって"
-	line "きて"
-	cont "くれませんか？"
-	cont "おねがいします……"
+	text "<……>ああのうおねが"
+	line "いです私のかわりに"
+	cont "くすりをもら<TM>"
+	cont "きていただけませ"
+	cont "んか？"
 	done
 
 JasmineCureAmphyText:
-	text "ミカン:……"
-	line "そのくすり"
-	cont "ききますか？"
+	text "ミカン「<……>そのく"
+	line "すりでアカりちゃん"
+	cont "なおせるのですか？"
 	done
 
 PlayerHandedSecretpotionText:
 	text "<PLAYER>は"
-	line "ひでんのくすりわた"
-	cont "した。"
+	line "ミカンにひでんの"
+	cont "くすりを私た"
 	done
 
 JasmineDontBeOffendedText:
-	text "ミカン:……あの、"
-	line "きにしないで……"
+	text "ミカン「<……>ああの"
+	line "きを悪くしないで"
+	cont "くださいね"
 
-	para "……わたしからでな"
-	line "いと"
-	cont "くすりをのんで"
-	cont "くれないんです……"
+	para "<……>アカりちゃん"
+	line "私いがいの人か"
+	cont "らものをうけと"
+	cont "らないから"
 	done
 
 JasmineAmphyHowAreYouFeelingText:
-	text "ミカン:……"
+	text "ミカン"
+	line "「<……><……><……>"
 
-	para "アカリちゃん、"
-	line "どうですか？"
+	para "アカりちゃんぐあい"
+	line "はどう？"
 	done
 
 JasmineThankYouText:
-	text "ミカン:……"
-	line "よかった、"
-	cont "安心しました……"
+	text "ミカン「<……>"
+	line "ああよか<KOUGEKI>ほんと"
+	cont "によか<KOUGEKI>です"
 
-	para "本当に……"
+	para "ありがとうござい"
+	line "ますあなたのおか"
+	cont "げです"
 
-	para "ありがとう"
-	line "ございました。"
+	para "<……>では私ジムにも"
+	line "どります"
 
-	para "……ジムにもどりま"
+	para "<……>ジムにもどりま"
 	line "す。"
-	cont "……"
+	cont "<……>"
 	done
 
 JasmineISeeText:
-	text "ミカン:……"
+	text "ミカン「<……>"
 	line "そうですか"
 	done
 
 JasmineAmphyHangOnText:
-	text "……がんばって！"
+	text "<……>アカりちゃんが"
+	line "んば<TM>！"
 	done
 
 AmphyPalPalooText:
-	text "アカリ:……"
-	line "……デン……"
-	cont "デンリュ…"
+	text "アカりちゃん"
+	line "「<……><……><……><……>"
+	cont "ぱ<……>ぱるう"
 	done
 
 AmphyBreathingLaboredText:
 	text "いきをするのも"
-	line "くるしそうだ……"
+	line "くるしそう"
 	done
 
 AmphyPaluPaluluText:
-	text "アカリ:デンリュ！"
-	line "デンリュリュー！"
+	text "アカりちゃん"
+	line "「パルッ！"
+	cont "パルルッ！"
 	done
 
 OlivineLighthouse6F_MapEvents:

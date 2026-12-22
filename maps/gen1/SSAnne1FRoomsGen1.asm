@@ -52,109 +52,105 @@ SSAnne1FG1TM08:
 	itemball TM_CONFUSION
 
 TrainerSSAnne1FG1GentlemanASeenText:
-	text "わしはいつも一人"
-	line "旅！"
-	para "ポケモンだけが"
+	text "わしはいつも"
+	line "一人たび！"
+	para "<POKEMON>だけが"
 	line "わしの友達じゃ！"
 	done
 
 TrainerSSAnne1FG1GentlemanABeatenText:
-	text "おおっ、"
-	line "わしの 友達が……"
+	text "おおっわしの"
+	line "友達が<……>"
 	done
 
 TrainerSSAnne1FG1GentlemanAAfterText:
-	text "友達は大事にせよ！"
+	text "友達はだいじに"
+	line "せよ！"
 	done
 
 TrainerSSAnne1FG1GentlemanBSeenText:
-	text "こぞう！かってに"
-	line "はいるな！"
+	text "こぞう！か<TM>に"
+	line "入るな！"
 	done
 
 TrainerSSAnne1FG1GentlemanBBeatenText:
 	text "ふんっ！しつけが"
-	line "なってない子だ"
+	line "な<TM>ないこだ"
 	done
 
 TrainerSSAnne1FG1GentlemanBAfterText:
-	text "一人に"
-	line "してほしい！でてい"
-	cont "け！"
+	text "一人にしてほしい！"
+	line "でていけ！"
 	done
 
 TrainerSSAnne1FG1YoungsterSeenText:
-	text "ポケモンが"
-	line "だいすき！あなた"
-	cont "は？"
+	text "<POKEMON>がだいす"
+	line "き！あなたは？"
 	done
 
 TrainerSSAnne1FG1YoungsterBeatenText:
-	text "わあ！"
-	line "すっごいのね！"
+	text "わあ！すっごい"
+	line "のね！"
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "友達に ならない？"
-	para "それでポケモン交換"
-	line "できるわよ！"
+	text "友達にならない？？"
+	para "それで<POKEMON>"
+	line "交換できるわよ！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
-	text "世界じゅうからあつ"
-	line "めたポケモンだぞ！"
-	cont "！"
+	text "世界じゅうか"
+	line "らあつめた<POKEMON>"
+	cont "だぞ！！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:
-	text "うそだろ！"
-	line "世界を まわって"
-	cont "あつめたんだぞ！"
+	text "うそだろ！世界を"
+	line "まわ<TM>あつめたん"
+	cont "だぞ！"
 	done
 
 TrainerSSAnne1FG1LassAfterText:
-	text "世界をしるポケモン"
+	text "世界をしる<POKEMON>"
 	line "をきずつけたな！"
-	para "ポケモンセンターで"
-	line "なおしてやって"
+	para "<POKEMON>センターで"
+	line "なおしてや<TM>"
 	cont "くれ！"
 	done
 
 SSAnne1FG1Girl1ScriptText:
-	text "ウェイターさん、チ"
-	line "ェリーパイをひと"
-	cont "つ！"
+	text "ウェイターさん"
+	line "チェリーパイを"
+	cont "ひとつ！"
 	done
 
 SSAnne1FG1ManScriptText:
-	text "ふねの"
-	line "たびはゆうがでいい"
-	cont "ですわね！"
+	text "船のたびはゆうがで"
+	line "いいですわね！"
 	done
 
 SSAnne1FG1LittleGirlScriptText:
-	text "どこへ"
-	line "いくにもプクリンと"
-	cont "いっしょよ！"
+	text "どこへいくにも"
+	line "プクリンといっ"
+	cont "しょよ！"
 	done
 
 SSAnne1FG1Girl2ScriptText:
-	text "ふねで"
-	line "世界をたびして"
-	cont "いるのよ。"
+	text "船で世界をたびして"
+	line "いるのよ。"
 	done
 
 SSAnne1FG1AgentScriptText:
-	text "しっ！"
-	line "わたくしはこくさい"
-	cont "けいさつ だ！"
-	para "ロケット団を"
-	line "おうて いるのだ！"
+	text "しっ！わたくしはこ"
+	line "くさいけいさつだ！"
+	para "<ROCKET>をおうて"
+	line "いるのだ！"
 	done
 
 SSAnne1FG1WigglytuffText:
-	text "プクリン:プップ"
-	line "プルーッ！"
+	text "プクリン："
+	line "プッププルーッ！"
 	done
 SSAnne1FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

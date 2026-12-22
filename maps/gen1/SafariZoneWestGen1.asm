@@ -39,13 +39,13 @@ SafariWestG1Sign:
 	jumptext SafariWestG1SignText
 
 SafariWestG1FoundTeethText:
-	text "<PLAYER>はきんのい"
-	line "ればを見つけた"
+	text "<PLAYER>はきんの"
+	line "いればを見つけた"
 	done
 
 SafariWestG1TeethInfoText:
-	text "<PLAYER>はきんのい"
-	line "ればをしまった。"
+	text "<PLAYER>はきんの"
+	line "いればをしま<KOUGEKI>。"
 	done
 
 SafariWestG1RestHouseSignText:
@@ -54,20 +54,20 @@ SafariWestG1RestHouseSignText:
 
 SafariWestG1FindWardensTeethSignText:
 	text "探しています"
-	para "えんちょうのなくし"
-	line "たきんのいれば。"
+	para "えんちょうのなく"
+	line "したきんのいれば。"
 	para "えんちょうより"
 	done
 
 SafariWestG1TrainerTipsText:
 	text "おとくなけいじばん"
-	para "秘密のハウスは"
-	line "このちかくだ！"
+	para "秘密のハウスはこの"
+	line "近くだ！"
 	done
 
 SafariWestG1SignText:
-	text "エリア3"
-	line "ひがし:ちゅうおう"
+	text "エリア3東：ちゅ"
+	line "うおう"
 	done
 SafariZoneWestGen1_MapEvents:
 	db 0, 0 ; filler

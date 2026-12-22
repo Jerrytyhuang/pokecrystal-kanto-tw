@@ -181,48 +181,52 @@ Route39HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
 Route39MiltankText:
-	text "ミルタンク「モーモ"
-	line "ー」"
+	text "ミルタンク"
+	line "「ンモー！"
 	done
 
 SailorEugeneSeenText:
-	text "アサギにもどったば"
-	line "かり"
+	text "ひさしぶりにアサギ"
+	line "にもど<TM>きたどれ"
+	cont "<POKEMON>たたか"
+	cont "わせてみるか！"
 
-	para "ポケモン勝負は"
+	para "<POKEMON>勝負は"
 	line "いかがかな？"
 	done
 
 SailorEugeneBeatenText:
-	text "うわあああっ！"
+	text "がーん！"
 	done
 
 SailorEugeneAfterBattleText:
-	text "おれのポケモンは海"
-	line "外で"
-	cont "つかまえて育てたん"
-	cont "だ。"
+	text "おれの<POKEMON>がい"
+	line "こくでつかまえ育て"
+	cont "たんだ長いふなたび"
+	cont "のあいぼうだよ！"
 
 	para "長い船旅の"
 	line "いい相棒さ。"
 	done
 
 PokefanmDerekSeenText:
-	text "じまんのピカチュウ"
-	line "を"
-	cont "見せびらかすチャン"
-	cont "ス"
+	text "私のピカチュウちゃ"
+	line "んじまんしちゃおう"
+	cont "かな！"
 	done
 
 PokefanmDerekBeatenText:
-	text "まだピカチュウを"
-	line "見せてもないのに…"
-	cont "…"
+	text "ピカチュウちゃんを"
+	line "じまんするひまが"
+	cont "なか<KOUGEKI>…"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "じまん話は聞かない"
-	line "わ！"
+	text "人のじまんばなしは"
+	line "きかないぞ！"
+	cont "だ<TM>それが"
+	cont "だいすきクラブの"
+	cont "きまりごと！"
 
 	para "他人のじまんを聞か"
 	line "ない"
@@ -231,22 +235,25 @@ PokefanMDerekText_NotBragging:
 	done
 
 PokefanfRuthSeenText:
-	text "なんてかわいい"
-	line "ポケモンなの。"
+	text "あなたかわいい"
+	line "<POKEMON>みせっこし"
+	cont "ませんこと？"
 
-	para "おたがいにポケモン"
-	line "を"
-	cont "見せ合いましょうよ。"
+	para "おたがいに<POKEMON>"
+	line "を見せ合いましょ"
+	cont "うよ。"
 	done
 
 PokefanfRuthBeatenText:
-	text "負けてもいいの。"
+	text "負けた<TM>いい"
+	line "ですわ"
 	done
 
 PokefanfRuthAfterBattleText:
-	text "ベイビィポケモンっ"
-	line "て"
-	cont "知ってる？"
+	text "あなた<POKEMON>の"
+	line "あかちゃん<TM>ごぞ"
+	cont "んじ？きっととても"
+	cont "かわいいですのよ"
 
 	para "きっとちょうかわい"
 	line "い"
@@ -254,89 +261,95 @@ PokefanfRuthAfterBattleText:
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "ピカチュウは最高よ！"
-	cont "そう思わない？"
+	text "やっぱりピカチュウ"
+	line "でしょう！キミも"
+	cont "そうだとおもいませ"
+	cont "んか？"
 	done
 
 PsychicNormanSeenText:
-	text "きみのポケモンの"
-	line "実力を"
-	cont "見せてもらおうか。"
+	text "きみの<POKEMON>ど"
+	line "んなことができるか"
+	cont "見せてくれ！"
 	done
 
 PsychicNormanBeatenText:
-	text "ほう、いい素質を"
-	line "持っているな。"
+	text "いいねえきみの"
+	line "<POKEMON>いいかの"
+	cont "うせいを持<TM>るよ"
 	done
 
 PsychicNormanAfterBattleText:
-	text "ポケモンにはそれぞ"
-	line "れ"
-	cont "ちがう才能があるだ"
-	cont "ろう"
+	text "<POKEMON>いろんな"
+	line "能力持<TM>るだろ"
 
-	para "人間も同じだ。"
-	line "だれにだって自分の"
-	cont "可能性があるのさ。"
+	para "それとおなじで人も"
+	line "いろんなかのうせい"
+	cont "を持<TM>るのさ"
 	done
 
 PokefanfJaimeHopeItGetsDarkText:
-	text "ふふふ……早く夜に"
-	line "ならないかしら。"
+	text "うふふっはやく夜に"
+	line "ならないかしら"
 	done
 
 PokefanfJaimeSeenText:
-	text "ちょうどいいわ。"
+	text "ちょうどよか<KOUGEKI>"
+	line "<POKEMON>勝負し"
+	cont "ましょう"
 
 	para "勝負しましょう。"
 	done
 
 PokefanfJaimeBeatenText:
-	text "あら、残念だわ。"
-	line "……"
+	text "あら残念だわ…"
 	done
 
 PokefanfJaimeAfterBattleText:
-	text "ある夜この39番道路"
-	line "で"
-	cont "ニャースと出会った"
-	cont "の"
-	cont "よ。"
+	text "このニャースちゃん"
+	line "とは夜にこの39ばん"
+	cont "道路でであ<KOUGEKI>の"
 
-	para "理由は分からないけ"
-	line "ど"
-	cont "ここで特訓するのが"
-	cont "好きみたいでね。"
+	para "だからなのかは"
+	line "わからないけど…"
+	cont "よるにこの場所で"
+	cont "強くなるとと<TM>も"
+	cont "きげんがよく<TM>"
 
-	para "ここできたえると"
-	line "よそよりも私に"
-	cont "なつきやすいみたい"
-	cont "なのよね。"
+	para "ほかの場所で"
+	line "強くなるよりも"
+	cont "たくさんなついてく"
+	cont "れるみたいなの"
 	done
 
 Route39SignText:
-	text "39番道路"
+	text "<KOKO_WA>39ばん道路"
+	line "アサギシティ<……>"
+	cont "エンジュシティ"
 
 	para "アサギ ー エンジュ"
 	done
 
 MoomooFarmSignText:
-	text "モーモー牧場"
+	text "モーモーぼくじょ"
+	line "ううまいしぼりたて"
+	cont "ミルクをどうぞ！"
 
 	para "しんせんでおいしい"
 	line "ミルクをどうぞ"
 	done
 
 Route39TrainerTipsText:
-	text "トレーナーへの助言"
+	text "おとくなけいじ"
+	line "ばん！"
 
-	para "木にずつきすると"
-	line "ポケモンが落ちて"
-	cont "くるぞ。"
+	para "ずつきできをゆら"
+	line "したときおちてくる"
+	cont "<POKEMON>はきに"
+	cont "よ<TM>いろいろです"
 
-	para "木によってちがう種"
-	line "類の"
-	cont "ポケモンが出るから。"
+	para "いろんなきにずつき"
+	line "をしよう！"
 
 	para "気になる木はどんど"
 	line "ん"

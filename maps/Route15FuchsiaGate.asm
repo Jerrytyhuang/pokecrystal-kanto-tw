@@ -10,8 +10,10 @@ Route15FuchsiaGateOfficerScript:
 	jumptextfaceplayer Route15FuchsiaGateOfficerText
 
 Route15FuchsiaGateOfficerText:
-	text "ポケモンずかんを"
-	line "つくっているのかい？"
+	text "<POKEMON>ずかん"
+	line "完成をめざして"
+	cont "るらしいね！"
+	cont "がんばれよ！"
 
 	para "すごいなあ。"
 	line "あきらめずがんばれ"

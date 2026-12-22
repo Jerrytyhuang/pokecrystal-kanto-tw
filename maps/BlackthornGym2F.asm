@@ -80,9 +80,9 @@ TrainerCooltrainerfFran:
 
 CooltrainermCodySeenText:
 	text "みんながみんな"
-	line "ドラゴンポケモンを"
-	cont "使ってるわけじゃな"
-	cont "い"
+	line "ドラゴン<POKEMON>を"
+	cont "つか<TM>るわけ"
+	cont "じゃない"
 	done
 
 CooltrainermCodyBeatenText:
@@ -91,38 +91,38 @@ CooltrainermCodyBeatenText:
 	done
 
 CooltrainermCodyAfterBattleText:
-	text "りゅうつかい一族の"
-	line "者は"
-	cont "長老に認められて"
+	text "りゅうつかいいちぞ"
+	line "くのものはちょうろ"
+	cont "うにみとめられて"
 
-	para "初めてドラゴンを"
-	line "あ使うことが"
-	cont "許されるのだ。"
+	para "はじめてドラゴンを"
+	line "あつかうことが"
+	cont "ゆるされるのだ。"
 	done
 
 CooltrainerfFranSeenText:
-	text "無名のトレーナーを"
-	line "ここへ通すわけには"
-	cont "いかないわ！"
+	text "むめいの<TRAINER>"
+	line "をここへとおすわけ"
+	cont "にはいかないわ！"
 
-	para "イブキ様がきっと"
+	para "イブキさまがきっと"
 	line "げきどされるもの！"
 	done
 
 CooltrainerfFranBeatenText:
-	text "あうっ……"
+	text "あうっ<……>"
 	line "負けたわ…"
 	done
 
 CooltrainerfFranAfterBattleText:
-	text "まずい……"
-	line "イブキ様に"
-	cont "おこられちゃうわ…"
-	cont "…"
+	text "まずい<……>イブキ"
+	line "さまにおこられちゃ"
+	cont "うわ<……>"
 	done
 
 BlackthornGym2FBoulderFellText:
-	text "岩が下に落ちた！"
+	text "いわがしたに"
+	line "おちた！"
 	done
 
 BlackthornGym2F_MapEvents:

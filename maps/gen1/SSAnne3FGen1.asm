@@ -11,10 +11,12 @@ SSAnne3FG1SailorScript:
 	jumptextfaceplayer SSAnne3FG1SailorScriptText
 
 SSAnne3FG1SailorScriptText:
-	text "うちらの船長は"
-	line "けんの達人なんだ！"
-	para "ポケモンにいあいぎ"
-	line "りも教えられるぜ！"
+	text "うちらのふねちょう"
+	line "はけんのたつじんな"
+	cont "んだ！"
+	para "<POKEMON>にいあい"
+	line "ぎりもおしえられ"
+	cont "るぜ！"
 	done
 SSAnne3FGen1_MapEvents:
 	db 0, 0 ; filler

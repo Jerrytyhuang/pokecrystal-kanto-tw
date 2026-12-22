@@ -2,7 +2,7 @@
 	dw 6, 50 ; height (dm), weight (hg)
 
 	db   "もりのかみさまとあ"
-	next "がめられるポケモン"
+	next "がめられる<POKEMON>"
 	next "。うつくしいもりが"
 
 	page "あるところにセレビ"

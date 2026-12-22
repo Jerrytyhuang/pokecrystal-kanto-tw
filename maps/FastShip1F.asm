@@ -206,66 +206,67 @@ FastShip1F_PlayerLeavesShipRightMovement:
 	step_end
 
 FastShip1FSailor1Text_ToVermilion:
-	text "高速船アクア号は"
+	text "高速船アクアごうは"
 	line "クチバシティにむか"
-	cont "いる"
+	cont "います"
 
-	para "とうちゃくしました"
-	line "ら"
-	cont "おしらせいたします。"
+	para "クチバの港につき"
+	line "ましたらほうそうで"
+	cont "おしらせします"
 	done
 
 FastShip1FSailor1Text_ToOlivine:
-	text "高速船アクア号は"
+	text "高速船アクアごうは"
 	line "アサギシティにむか"
-	cont "いる"
+	cont "います"
 
-	para "とうちゃくしました"
-	line "ら"
-	cont "おしらせいたします。"
+	para "アサギの港につき"
+	line "ましたらほうそうで"
+	cont "おしらせします"
 	done
 
 FastShip1FSailor2Text_FirstTime:
-	text "こちらがキャビンで"
-	line "す。"
+	text "きみのへやは"
+	line "ここだよ"
 
-	para "ポケモンがつかれた"
-	line "ら"
-	cont "ベッドでねむれば"
-	cont "元気になりますよ。"
+	para "<POKEMON>たちがき"
+	line "ずついたらべッドで"
+	cont "休むといいよみんな"
+	cont "元気になるからね"
 	done
 
 FastShip1FSailor2Text:
-	text "こちらがキャビンで"
-	line "す。"
+	text "きみのへやは"
+	line "ここだよ"
 
-	para "ベッドで一休みすれ"
-	line "ば"
-	cont "ポケモンはぜん回復"
-	cont "しますよ。"
+	para "べッドでやすめば"
+	line "<POKEMON>も元気に"
+	cont "なるからね"
 
-	para "目がさめるころには"
-	line "ふねがついています"
-	cont "よ。"
+	para "ね<WATASHI>あいだに"
+	line "港にとうちゃく"
+	cont "するよ"
 	done
 
 FastShip1FSailor3Text:
-	text "じょうきゃくはみん"
-	line "な"
-	cont "トレーナーばかりで"
-	cont "す。"
+	text "船にの<TM>るきゃく"
+	line "はみんな<TRAINER>"
+	cont "なんだ"
 
-	para "へやの中でみんな"
-	line "うずうずしてまって"
-	cont "いる"
-	cont "よ！"
+	para "へやで対戦相手を"
+	line "まちかまえ<WATASHI>よ"
 	done
 
 FastShip1FGrandpaText:
-	text "おっと、ごめんよ！"
-	line "あせってたんだ！"
+	text "ごめんよキミ！"
+	line "おじさんあわててた"
+	cont "から<……>！"
 
-	para "まごがいないんだよ！"
+	para "まごむすめがいなく"
+	line "な<TM>ね探し<WATASHI>"
+	cont "んだよ！小さい女の"
+	cont "子だよ！みかけたら"
+	cont "教えてくれ！"
 
 	para "ちいさな女の子さ。"
 	line "もしみかけたら"
@@ -273,15 +274,15 @@ FastShip1FGrandpaText:
 	done
 
 FastShip1FSailor1Text_InOlivine:
-	text "高速船アクア号は"
-	line "アサギシティにとう"
-	cont "ちゃく！"
+	text "高速船アクアごうは"
+	line "アサギこうにと"
+	cont "うちゃくしました！"
 	done
 
 FastShip1FSailor1Text_InVermilion:
-	text "高速船アクア号は"
-	line "クチバシティにとう"
-	cont "ちゃく！"
+	text "高速船アクアごうは"
+	line "クチバこうにと"
+	cont "うちゃくしました！"
 	done
 
 FastShip1F_MapEvents:

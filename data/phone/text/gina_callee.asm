@@ -1,67 +1,60 @@
 GinaAnswerPhoneText:
-	text "もしもし？ わたし"
-	line "@"
+	text "もしもし？私@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "あっ <PLAY_G>！"
+	para "あっ<PLAY_G>！"
 	line "おはよう！"
 	done
 
 GinaAnswerPhoneDayText:
-	text "もしもし？ わたし"
-	line "@"
+	text "もしもし？私@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "あっ <PLAY_G>！"
-	line "元気 してる？"
+	para "あっ<PLAY_G>！"
+	line "元気してる？"
 	done
 
 GinaAnswerPhoneNiteText:
-	text "もしもし？ わたし"
-	line "@"
+	text "もしもし？私@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "あっ <PLAY_G>！"
+	para "あっ<PLAY_G>！"
 	line "こんばんは！"
 	done
 
 GinaGreetText:
 	text "<PLAY_G>かな？"
 
-	para "わたし @"
+	para "私@"
 	text_ram wStringBuffer3
-	text "。"
-	line "おはよう！"
+	text "。おはよう！"
 	done
 
 GinaGreetDayText:
 	text "<PLAY_G>かな？"
 
-	para "わたし @"
+	para "私@"
 	text_ram wStringBuffer3
-	text "。"
-	line "いま いいかな？"
+	text "。今いいかな？？"
 	done
 
 GinaGreetNiteText:
 	text "<PLAY_G>かな？"
 
-	para "わたし @"
+	para "私@"
 	text_ram wStringBuffer3
-	text "。おしゃ"
-	line "べり できる？"
+	text "。おしゃべりで"
+	line "きる？"
 	done
 
 GinaGenericText:
-	text "きみの ポケモン"
-	line "まだ 強いの？"
+	text "きみの<POKEMON>まだ"
+	line "強いの？"
 
-	para "わたしは 毎日"
-	line "@"
+	para "私は毎日@"
 	text_ram wStringBuffer4
-	text "ととっく"
-	cont "ん ちゅうよ。"
+	text "と特訓ちゅうよ。"
 	done

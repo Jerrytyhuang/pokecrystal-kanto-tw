@@ -318,353 +318,326 @@ OaksLabRivalReturnsToTableMovement:
 	step_end
 
 OaksLabOakThisIsTheOneText:
-	text "オーキド「さあ、"
+	text "オーキド「さあ"
 	line "<PLAYER>。"
-	para "これが さっきの"
-	line "ピカチュウ だ。"
+	para "これがさっきの"
+	line "ピカチュウだ。"
 	done
 
 OaksLabOakTakePikachuText:
-	text "オーキド「もってい"
-	line "け、"
-	cont "きみの ものだ！"
+	text "オーキド「持<TM>い"
+	line "けきみのものだ！"
 	done
 
 OaksLabOakAfterGiveText:
 	text "オーキド「野生の"
-	line "ポケモンが"
-	cont "でたら、"
-	para "きみの ポケモンで"
-	line "たた変える ぞ！"
+	line "<POKEMON>がでたら"
+	para "きみの<POKEMON>で"
+	line "たたかえるぞ！"
 
-	para "そして つぎの"
-	line "まちへ"
-	cont "すすむ のだ。"
+	para "そして次の町へ"
+	line "すすむのだ。"
 	done
 
 OaksLabRivalWantsOneText:
-	text "？？？「じいちゃん！"
-	cont "まちくたびれた"
-	cont "ぞ！"
+	text "？？？「じいちゃ"
+	line "ん！まちくたびれ"
+	cont "たぞ！"
 
-	para "おれにも"
-	line "ポケモンを"
-	cont "くれよ！"
+	para "おれにも<POKEMON>を"
+	line "くれよ！"
 	done
 
 OaksLabOakWhoIsHeText:
-	text "オーキド「おお、"
-	line "これは"
-	cont "わしの まごじゃ。"
+	text "オーキド「おおこれ"
+	line "はわしのまごじゃ。"
 
-	para "名前は なんといっ"
-	line "た"
-	cont "かな？"
+	para "名前はなんとい<KOUGEKI>"
+	line "かな？"
 	done
 
 OaksLabOakRivalNamedText:
-	text "オーキド「そうだ、"
-	line "<RIVAL> だ！"
+	text "オーキド「そうだ"
+	line "<RIVAL>だ！"
 
-	para "この イーブイは"
-	line "<RIVAL> に"
-	cont "やろう。"
+	para "このイーブイは"
+	line "<RIVAL>にや"
+	cont "ろう。"
 	done
 
 OaksLabRivalTakesEeveeText:
-	text "<RIVAL>「やったぜ！"
-	cont "イーブイ"
-	cont "もらうぞ！"
+	text "<RIVAL>「や<KOUGEKI>"
+	line "ぜ！イーブイも"
+	cont "らうぞ！"
 
-	para "<PLAYER>、"
-	line "じゃまするな よ！"
+	para "<PLAYER>じゃます"
+	line "るなよ！"
 	done
 
 OaksLabRivalChallengeText:
-	text "<RIVAL>「まてよ、"
+	text "<RIVAL>「まてよ"
 	line "<PLAYER>！"
 
-	para "どっちの"
-	line "ポケモンが"
-	cont "強いか"
-	cont "くらべて"
-	cont "みようぜ！"
+	para "どっちの<POKEMON>が"
+	line "強いかくらべてみよ"
+	cont "うぜ！"
 	done
 
 OaksLabRivalWinText:
 	text "なんだと！？"
-	line "イーブイが"
-	cont "まけた？"
+	line "イーブイが負けた？"
 	done
 
 OaksLabRivalLossText:
-	text "ハハッ！"
-	line "イーブイの"
-	cont "ほうが強い"
+	text "ハハッ！イーブイの"
+	line "ほうが強い"
 	done
 
 OaksLabRivalAfterWinText:
-	text "<RIVAL>「くそっ！"
+	text "<RIVAL>「く"
+	line "そっ！"
 
-	para "たくさん 戦って"
-	line "もっと つよく"
-	cont "してやる ぜ！"
+	para "たくさん戦<TM>"
+	line "もっと強くしてや"
+	cont "るぜ！"
 
-	para "<PLAYER> じいちゃ"
-	line "ん！"
-	cont "またな！"
+	para "<PLAYER>じいちゃ"
+	line "ん！またな！"
 	done
 
 OaksLabRivalAfterLossText:
-	text "<RIVAL>「どうだ！"
-	line "おれの ポケモンの"
-	cont "ほうが 強いだろ！"
+	text "<RIVAL>「どう"
+	line "だ！おれの<POKEMON>"
+	cont "のほうが強いだろ！"
 
-	para "たくさん 戦って"
-	line "もっと つよくする"
-	cont "ぜ！"
+	para "たくさん戦<TM>"
+	line "もっと強くするぜ！"
 
-	para "<PLAYER> じいちゃ"
-	line "ん！"
-	cont "またな！"
+	para "<PLAYER>じいちゃ"
+	line "ん！またな！"
 	done
 
 OaksLabOakGoToViridianText:
-	text "オーキド「きたのト"
-	line "キワ"
-	cont "へ いって"
-	cont "見るのだ。"
+	text "オーキド「きたの"
+	line "トキワへい<TM>みる"
+	cont "のだ。"
 	done
 
 OaksLabOakBeforeStarterText:
 	text "オーキド「草むらは"
-	line "あぶない ぞ。"
+	line "あぶないぞ。"
 
-	para "あとで はなしが"
-	line "ある のだ。"
+	para "あとではなしが"
+	line "あるのだ。"
 	done
 
 OaksLabDeliverParcelText1:
-	text "オーキド「おお、"
+	text "オーキド「おお"
 	line "<PLAYER>！"
 
-	para "わしの あいぼうも"
-	line "きみが すき"
-	cont "みたいだ。"
+	para "わしのあいぼうもき"
+	line "みがすきみたいだ。"
 
-	para "トレーナーのさいの"
-	line "うが"
-	cont "ある ぞ！"
+	para "<TRAINER>のさいの"
+	line "うがあるぞ！"
 
-	para "なに？ わしに"
-	line "わたすもの が"
-	cont "ある？"
+	para "なに？わしにわたす"
+	line "ものがある？"
 
-	para "<PLAYER>はおとどけ"
-	line "ものをオーキドに"
-	cont "わたした"
+	para "<PLAYER>はおとど"
+	line "けをオーキドに私た"
 	done
 
 OaksLabDeliverParcelText2:
-	text "おお！ たのんでお"
-	line "いた"
-	cont "とくせい"
+	text "おお！たのんで"
+	line "おいたとくせい"
 	cont "ボールだ！"
 	para "ありがとう"
 	line "<PLAYER>！"
 	done
 
 OaksLabGivePokedexText:
-	text "そうだ、ひとつ"
-	line "たのみが ある。"
+	text "そうだひとつたの"
+	line "みがある。"
 
-	para "これがポケモンずか"
-	line "ん。"
-	cont "見つけた"
-	cont "ポケモンや"
-	para "つかまえた"
-	line "ポケモンが"
-	cont "記録 される。"
+	para "これが<POKEMON>ずか"
+	line "ん。見つけた"
+	cont "<POKEMON>や"
+	para "つかまえた<POKEMON>"
+	line "が記録される。"
 
-	para "この み完成の"
-	line "ずかんを完成させて"
+	para "このみ完成のずか"
+	line "んを完成させて"
 	done
 
 OaksLabGotPokedexText:
-	text "<PLAYER>は"
-	line "ずかんを"
-	cont "もらった！"
+	text "<PLAYER>はずか"
+	line "んをもら<KOUGEKI>！"
 	done
 
 OaksLabGiveBallsText:
 	text "オーキド「ボールも"
-	line "わけて やろう。"
+	line "わけてやろう。"
 
-	para "野生の ポケモンに"
-	line "なげて つかまえろ。"
+	para "野生の<POKEMON>に"
+	line "なげてつかまえろ。"
 	done
 
 OaksLabAfterBallsText:
-	text "オーキド「ゆけ、"
+	text "オーキド「ゆけ"
 	line "<PLAYER>！"
 
-	para "すごい ぼうけんに"
-	line "なる はずだ！"
+	para "すごいぼうけんに"
+	line "なるはずだ！"
 	done
 
 OaksLabOakCallsPlayerText:
-	text "オーキド「おお、"
+	text "オーキド「おお"
 	line "<PLAYER>！"
-	cont "ちょうど"
-	cont "よかった！"
+	cont "ちょうどよか<KOUGEKI>！"
 	done
 
 OaksLabOakChampionText:
-	text "オーキド「<PLAYER>、"
-	cont "でんどういり"
-	cont "おめでとう！"
+	text "オーキド"
+	line "「<PLAYER>でんど"
+	cont "ういりおめでとう！"
 
-	para "きみと ピカチュウ"
-	line "は"
-	cont "本当に すごいぞ！"
+	para "きみとピカチュウは"
+	line "本当にすごいぞ！"
 
-	para "わしの でしの"
-	line "ウツギ博士がジョウ"
-	cont "ト"
-	cont "の ワカバに いる。"
+	para "わしのでしのウツギ"
+	line "博士がジョウトの"
+	cont "ワカバにいる。"
 
-	para "ジョウトにはカント"
-	line "ーに"
-	cont "いない ポケモンが"
-	cont "たくさん いるぞ！"
+	para "ジョウトには"
+	line "カントーにいない"
+	cont "<POKEMON>がたくさん"
+	cont "いるぞ！"
 
-	para "ジョウトへいってみ"
-	line "ろ！"
-	cont "これを やろう！"
+	para "ジョウトへい<TM>み"
+	line "ろ！これをやろう！"
 	done
 
 OaksLabOakWaterfallText:
-	text "たきのぼり じゃ。"
-	line "たきを のぼれるぞ。"
+	text "たきのぼりじゃ。"
+	line "たきをのぼれるぞ。"
 
-	para "22ばん道路の"
-	line "うけつけから"
-	cont "みなみへ"
-	cont "むかうと、"
+	para "22<ROUTE>のうけつけ"
+	line "から南へむかうと"
 
-	para "トージョウのたき"
-	line "を"
-	cont "こえて ジョウトの"
-	cont "ワカバタウン"
-	cont "じゃ！"
+	para "トージョウのたきを"
+	line "こえてジョウトの"
+	cont "ワカバタウンじゃ！"
 
-	para "ウツギにも"
-	line "はなして"
-	cont "おいて やろう！"
+	para "ウツギにも話してお"
+	line "いてやろう！"
 	done
 
 OaksLabOakGoToJohtoText:
 	text "オーキド「22ばんか"
-	line "ら"
-	cont "みなみへ すすめば"
-	cont "ジョウト じゃ！"
+	line "ら南へすすめば"
+	cont "ジョウトじゃ！"
 
-	para "ウツギ博士が"
-	line "ワカバで"
-	cont "まってるぞ！"
+	para "ウツギ博士がワカバ"
+	line "でま<TM>るぞ！"
 	done
 
 OaksLabOakCheckDexText:
-	text "オーキド「そうじゃ、"
-	cont "ずかんの ぐあいは"
+	text "オーキド「そうじゃ"
+	line "ずかんのぐあいは"
 	cont "どうじゃ？"
 
-	para "みせて くれるかな？"
+	para "見せてくれるかな？"
 	done
 
 OaksLabOakAfterDexText:
 	text "オーキド「野生の"
-	line "ポケモンが"
-	cont "でたら、"
-	para "きみの ポケモンで"
-	line "たた変える ぞ！"
+	line "<POKEMON>がでたら"
+	para "きみの<POKEMON>で"
+	line "たたかえるぞ！"
 
-	para "ずかんの こと、"
-	line "たのんだ ぞ。"
+	para "ずかんのことたの"
+	line "んだぞ。"
 	done
 
 OaksLabRivalWaitingText:
-	text "<RIVAL>「おい、"
+	text "<RIVAL>「おい"
 	line "<PLAYER>！"
-	para "じいちゃん"
-	line "まだかよ！"
+	para "じいちゃんまだ"
+	line "かよ！"
 	done
 
 OaksLabRivalAfterText:
-	text "<RIVAL>:"
-	line "おれの ポケモンの"
-	cont "ほうが つよそうだ"
-	cont "ぜ！"
+	text "<RIVAL>：おれの"
+	line "<POKEMON>のほうが"
+	cont "つよそうだぜ！"
 	done
 
 OaksAssistant1Text:
-	text "博士の ラジオは"
-	line "ここでは"
-	cont "きけません。"
+	text "博士の<POKEMON>こう"
+	line "ざカントーではほう"
+	cont "そうしてませんきき"
+	cont "たいのに残念です"
 
-	para "ききたかった"
+	para "ききたか<KOUGEKI>"
 	line "のになあ"
 	cont "ざんねん。"
 	done
 
 OaksAssistant2Text:
-	text "ずかんの"
-	line "しりょうが"
-	cont "あつまって、"
+	text "<PLAY_G>がずかん"
+	line "を作<TM>くれてるの"
+	cont "で博士の研究がはか"
+	cont "ど<TM>ますよ！"
 	para "博士の 研究が"
-	line "はかどって"
+	line "はかど<TM>"
 	cont "います。"
 	done
 
 OaksAssistant3Text:
-	text "ないしょ だけど、"
-	line "オーキド博士の"
-	para "ラジオは じつは"
-	line "なまほうそうじゃな"
-	cont "い。"
+	text "<……>ここだけのは"
+	line "なしですよ！"
+	para "オーキド博士の"
+	line "<POKEMON>こうざは"
+	cont "なまほうそうじゃな"
+	cont "いのです！"
 	done
 
 OaksLabPoster1Text:
-	text "スタートボタンで"
-	line "メニューが"
-	cont "ひらくぞ。"
+	text "スタートボタンを"
+	line "プシュ！おすと"
+	cont "メニューがひら"
+	cont "くなり"
 	done
 
 OaksLabPoster2Text:
-	text "なかにレポートがあ"
-	line "る。"
+	text "セーブするには"
+	line "<POKEMON>レポート"
+	cont "こまめにかくと"
+	cont "いいなり"
 
 	para "こまめに かいて"
 	line "おこう な。"
 	done
 
 OaksLabTrashcanText:
-	text "なにも ない…"
+	text "中はからっぽ<……>"
 	done
 
 OaksLabPCText:
-	text "パソコンに"
-	line "メールが"
-	cont "とどいて いる。"
+	text "<PC>をみると"
+	line "なんとでんしメール"
+	cont "がきていた！"
 
-	para "……"
+	para "<……><……><……>"
 
-	para "オーキド博士、"
-	line "研究は順調か？"
+	para "オーキド博士の"
+	line "研究はすすんで"
+	cont "いますか？"
 
-	para "こちらもがんばって"
-	line "る。"
-	cont "ナナミ"
+	para "私のほうは<……>"
+	line "がんばっ<WATASHI>さい"
+	cont "ちゅうです！"
 	done
 
 OaksLab_MapEvents:

@@ -133,9 +133,8 @@ Script_ChallengeCanceled: ; unreferenced
 	end
 
 Text_ReturnedAfterSave_Mobile: ; unreferenced
-	text "レポートに"
-	line "かきこんで"
-	cont "もどります。"
+	text "レポートにかきこん"
+	line "でもどります。"
 	done
 
 BattleTowerBattleRoom_MapEvents:

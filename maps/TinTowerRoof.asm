@@ -39,7 +39,7 @@ TinTowerHoOh:
 	end
 
 HoOhText:
-	text "ギャオオーーッ！"
+	text "ショオーッ！！"
 	done
 
 TinTowerRoof_MapEvents:

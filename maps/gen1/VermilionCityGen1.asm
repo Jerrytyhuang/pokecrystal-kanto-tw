@@ -146,55 +146,57 @@ VermilionCityG1HarborSign:
 
 
 VermilionCityG1BeautyScriptText:
-	text "ここはかん今日おせ"
-	line "んに気をつけてる"
-	cont "の！"
-	para "ベトベターは毒のお"
-	line "でいで増えるそう"
-	cont "よ！"
+	text "<KOKO_WA>かんきょう"
+	line "おせんにきをつけて"
+	cont "るの！"
+	para "ベトベターはどくの"
+	line "おでいでふえるそ"
+	cont "うよ！"
 	done
 
 VermilionCityG1Gambler2ScriptText:
-	text "この土地に家を建て"
-	line "る予定なんだ。"
-	para "ポケモンが地面を"
+	text "このとちにいえをた"
+	line "てるよていなんだ。"
+	para "<POKEMON>が地面を"
 	line "ふみかためてるよ。"
 	done
 
 VermilionCityG1Sailor2ScriptText:
-	text "サントアンヌ号は有"
-	line "名なごうか客船さ。"
-	para "毎年一回クチバ港に"
-	line "寄港するんだ。"
+	text "サントアンヌごうは"
+	line "ゆうめいなごうか"
+	cont "きゃくせんさ。"
+	para "まいとしい近い"
+	line "クチバ港にきこうす"
+	cont "るんだ。"
 	done
 
 VermilionCityG1SignText:
-	text "クチバシティ"
-	line "夕焼けの港町"
+	text "クチバシティゆうや"
+	line "けの港まち"
 	done
 
 VermilionCityG1NoticeSignText:
 	text "注意！"
-	para "12番道路はねむった"
-	line "ポケモンに道を"
+	para "12<ROUTE>はねむ<KOUGEKI>"
+	line "<POKEMON>にみちを"
 	cont "ふさがれています。"
 	para "イワヤマトンネルか"
-	line "らシオンへうかい"
-	cont "を。"
-	para "クチバ警察署"
+	line "らシオンへうか"
+	cont "いを。"
+	para "クチバけいさつしょ"
 	done
 
 VermilionCityG1FanClubSignText:
-	text "ポケモン大好きクラ"
-	line "ブファンみんな大か"
-	cont "んげい！"
+	text "<POKEMON>だいすき"
+	line "クラブファンみんな"
+	cont "だいかんげい！"
 	done
 
 VermilionCityG1GymSignText:
-	text "クチバポケモンジム"
-	line "リーダー マチス"
-	para "いなずまアメリカ"
-	line "ン！"
+	text "クチバ<POKEMON>ジ"
+	line "ムリーダーマチス"
+	para "いなずま"
+	line "アメリカン！"
 	done
 
 VermilionCityG1HarborSignText:
@@ -202,67 +204,76 @@ VermilionCityG1HarborSignText:
 	done
 
 VermilionCityG1WelcomeText:
-	text "サントアンヌ号へ！"
+	text "サントアンヌご"
+	line "うへ！"
 	done
 
 VermilionCityG1FlashedTicketText:
 	text "<PLAYER>は"
 	line "チケットを見せた！"
 	para "よろしい！どうぞ"
-	line "ご乗船ください！"
+	line "ごじょうせんくだ"
+	cont "さい！"
 	done
 
 VermilionCityG1NoTicketText:
-	text "<PLAYER>はチケット"
-	line "を持っていない。"
-	para "申し訳ございませ"
-	line "ん！"
-	para "チケットがない方は"
-	line "ご乗船できません。"
+	text "<PLAYER>は"
+	line "チケットを持<TM>い"
+	cont "ない。"
+	para "申し訳ござい"
+	line "ません！"
+	para "チケットがないか"
+	line "たはごじょうせんで"
+	cont "きません。"
 	done
 
 VermilionCityG1ShipSailedText:
-	text "船は出港しました。"
+	text "船はで港しました。"
 	done
 
 VermilionCityG1Gambler1Text:
-	text "港に停まっていたサ"
-	line "ントアンヌ号見た？"
+	text "港にとま<TM>いた"
+	line "サントアンヌごう"
+	cont "みた？"
 	done
 
 VermilionCityG1Gambler1LeftText:
-	text "サントアンヌ号はも"
-	line "う出港しちゃった"
-	cont "よ！"
-	para "もどってくるのは来"
-	line "年だろうね。"
+	text "サントアンヌ"
+	line "ごうはもうで港し"
+	cont "ちゃ<KOUGEKI>よ！"
+	para "もど<TM>くるのは"
+	line "らいねんだろうね。"
 	done
 
 VermilionCityG1MachopText:
-	text "ワンリキー「グオ"
-	line "ッ！ググオーッ！」"
+	text "ワンリキー"
+	line "「グオッ！"
+	cont "ググオーッ！」"
 	done
 
 VermilionCityG1MachopStompText:
-	text "地面をふみかためて"
-	line "る。"
+	text "地面をふみかため"
+	line "てる。"
 	done
 
 VermilionCityG1JennyText:
-	text "いたずら好きのゼニ"
-	line "ガメを保護したの"
-	para "いいトレーナーに"
+	text "いたずらずきの"
+	line "ゼニガメをほご"
+	cont "したの"
+	para "いい<TRAINER>に"
 	line "しつけてほしいの。"
 	done
 
 VermilionCityG1JennyOfferText:
-	text "オレンジバッジを！"
-	line "？"
-	para "きみはすごいトレー"
-	line "ナーなんだね！"
-	para "いたずら好きのゼニ"
-	line "ガメを保護したの"
-	para "めんどうを見てくれ"
+	text "オレンジバッジ"
+	line "を！？"
+	para "きみはすごい"
+	line "<TRAINER>なん"
+	cont "だね！"
+	para "いたずらずきの"
+	line "ゼニガメをほご"
+	cont "したの"
+	para "めんどうをみてくれ"
 	line "るかい？"
 	done
 
@@ -272,8 +283,9 @@ VermilionCityG1JennyTakeText:
 	done
 
 VermilionCityG1JennyNoText:
-	text "うーん、困ったな……"
-	line "どうしようか？"
+	text "うーんこま<KOUGEKI>"
+	line "な<……>どうしよ"
+	cont "うか？"
 	done
 
 VermilionCityG1JennyHowText:

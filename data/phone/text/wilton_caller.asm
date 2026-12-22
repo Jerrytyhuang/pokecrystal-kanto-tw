@@ -1,96 +1,90 @@
 WiltonMonHasGrownText:
-	text "わしの @"
+	text "わしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "よく そだったぞ！"
+	line "よくそだ<KOUGEKI>ぞ！"
 
-	para "つりの うでも"
-	line "あがった ぞ！"
+	para "つりのうでも"
+	line "あが<KOUGEKI>ぞ！"
 	done
 
 WiltonDefeatedMonText:
-	text "野生の"
-	line "@"
+	text "野生の@"
 	text_ram wStringBuffer4
-	text "……"
+	text "<……>"
 
-	para "たおしたが、やはり"
-	line "勝負 より"
-	cont "つりの ほうが"
-	cont "楽しい なあ。"
+	para "たおしたがやは"
+	line "り勝負よりつりの"
+	cont "ほうが楽しいなあ。"
 	done
 
 WiltonLostAMonText:
-	text "さっき"
-	line "あとすこしで野生の@"
+	text "さっきあとすこしで"
+	line "野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "つりあげ"
-	line "られたのに！おおき"
-	cont "かったんだぞ。"
+	para "つりあげられたの"
+	line "に！おおきか<KOUGEKI>ん"
+	cont "だぞ。"
 	done
 
 WiltonBattleRematchText:
-	text "いま @"
+	text "今@"
 	text_ram wStringBuffer5
 	text_start
-	line "で つってる が、"
-	cont "ぜんぜん つれん！"
+	line "でつ<TM>るがぜんぜ"
+	line "んつれん！"
 
-	para "ひまつぶし に"
-	line "勝負 しようぜ！"
+	para "ひまつぶしに勝負し"
+	line "ようぜ！"
 	done
 
 WiltonHangUpText:
-	text "よし、またな。"
+	text "よしまたな。"
 	done
 
 WiltonFoundItemText:
-	text "つりを してたら"
-	line "道具が つれたぞ。"
+	text "つりをしてたら"
+	line "道具がつれたぞ。"
 
 	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "に とりに こいよ。"
+	line "にとりにこいよ。"
 	done
 
 WiltonHaventFoundAnythingText:
-	text "いや、まだ"
-	line "なんにもつれて"
-	cont "ないよ。また"
-	cont "こんどな。"
+	text "いやまだなんに"
+	line "もつれてないよ。"
+	cont "またこんどな。"
 
-	para "あせっては"
-	line "だめだぞ。"
+	para "あせ<TM>はだめ"
+	line "だぞ。"
 	done
 
 WiltonNotBitingText:
-	text "ふう…"
-	line "@"
+	text "ふう…@"
 	text_ram wStringBuffer5
-	text "ここは"
+	text "<KOKO_WA>"
 
-	para "まえほど つれない"
+	para "まえほどつれない"
 	line "なあ…"
 
-	para "ぜひ 勝負"
-	line "して くれよ！"
+	para "ぜひ勝負してく"
+	line "れよ！"
 	done
 
 WiltonWantThisText:
-	text "道具は"
-	line "いらんのか？ないの"
-	cont "か？"
+	text "道具はいらんのか？"
+	line "ないのか？"
 
-	para "え？ 場所が"
-	line "わからん のか？"
+	para "え？場所がわか"
+	line "らんのか？"
 
 	para "@"
 	text_ram wStringBuffer5
-	text "……チョウ"
-	line "ジから"
-	cont "フスベへむかえば"
-	cont "つくぞ！"
+	text "<……>チョウジか"
+	line "らフスベへむか"
+	cont "えばつくぞ！"
 	done

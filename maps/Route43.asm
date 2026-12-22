@@ -323,77 +323,84 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "ポケモンが大好きさ！"
+	text "ぼくは<POKEMON>が"
+	line "だいすきだ！"
 
-	para "だから集め始めたし"
-	line "これからもずっと"
-	cont "集め続けるんだ！"
+	para "だからずっと"
+	line "ずーっと<POKEMON>と"
+	cont "いっしょにいる"
+	cont "のだ！"
 	done
 
 PokemaniacBenBeatenText:
-	text "なんてことするの！？"
+	text "なんてことを！"
 	done
 
 PokemaniacBenAfterBattleText:
-	text "ポケモンのほかに"
-	line "好きなものがあるか？"
+	text "<POKEMON>のほかに"
+	line "すきなもの？"
 
-	para "ラジオのクルミさ。"
-	line "きっとかわいいぞ！"
+	para "<……>ラジオのクルミ"
+	line "ちゃんきっとか"
+	cont "わいいよ"
 	done
 
 PokemaniacBrentSeenText:
-	text "おっ めずらしいポ"
-	line "ケモン"
-	cont "持ってないかい？"
+	text "おたくなにかめずら"
+	line "しい<POKEMON>持<TM>"
+	cont "ない？"
 	done
 
 PokemaniacBrentBeatenText:
-	text "ああ かわいそうな"
-	line "ポケモンたち！"
+	text "ぼくの<POKEMON>"
+	line "ちゃーん！"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "めずらしいポケモン"
-	line "を"
-	cont "1ひき持っていれば"
-	cont "満足なんだ。"
+	text "ぼくならめずらしい"
+	line "<POKEMON>持<TM>い"
+	cont "るだけでしあわせ"
+	cont "だなあ"
 	done
 
 PokemaniacRonSeenText:
-	text "ねえ聞いてよ！"
+	text "聞いてくれよ！"
 
-	para "<RIVAL>ってやつが"
-	line "ぼくのポケモンを"
-	cont "バカにしたんだ！"
+	para "<RIVAL><TM>や"
+	line "つがぼくの大事な"
+	cont "<POKEMON>をバカに"
+	cont "したんだよ！"
 
-	para "くそっ！"
-	line "じまんのポケモンな"
-	cont "のに"
+	para "ちくしょーぼくの"
+	line "<POKEMON>すごいん"
+	cont "だぞ！"
 	done
 
 PokemaniacRonBeatenText:
-	text "おれのニドキング"
-	line "いい動きだろ！"
+	text "どうぼくの"
+	line "ニドキングけっこう"
+	cont "やるだろ？"
 	done
 
 PokemaniacRonAfterBattleText:
-	text "人それぞれ好きな"
-	line "ポケモンがちがうの"
-	cont "は"
-	cont "当たり前さ。"
+	text "どーゆー<POKEMON>が"
+	line "すきなんてひと"
+	cont "それぞれでいーと"
+	cont "思うんだ"
 
-	para "一番強い子だけを"
-	line "持っていればいいわ"
-	cont "け"
-	cont "じゃないんだよ。"
+	para "つよーい<POKEMON>"
+	line "だけが<POKEMON><TM>"
+	cont "わけじゃないからね"
 	done
 
 FisherMarvinSeenText:
-	text "最近スランプでさ。"
+	text "最近スランプなん"
+	line "だよなつか<TM>る"
+	cont "道具が悪いのか"
 
-	para "つりぐが悪いの"
-	line "かなあ。"
+	para "まあいいきぶんを"
+	line "かえよう<POKEMON>"
+	cont "勝負だ！"
 
 	para "ひと勝負して"
 	line "気分てんかんしよう"
@@ -401,93 +408,105 @@ FisherMarvinSeenText:
 	done
 
 FisherMarvinBeatenText:
-	text "負けたけど"
-	line "気分が晴れたよ。"
+	text "負けたがいいきぶん"
+	line "てんかんにな<KOUGEKI>よ"
 	done
 
 FisherMarvinAfterBattleText:
-	text "鋼のルアーボール"
-	line "はつったポケモンを"
-	cont "つかまえるのに最適"
-	cont "だ。"
+	text "ふむう<……>"
+	line "やはりつりあげた"
+	cont "<POKEMON>つかまえる"
+	cont "ならガンテツさんの"
+	cont "ルアーボールだな！"
 
 	para "ハイパーボールより"
-	line "ずっと効くぞ。"
+	line "もだんぜんつかまえ"
+	cont "安いわい！"
 	done
 
 CamperSpencerSeenText:
-	text "ポケモンとできるこ"
-	line "と"
-	cont "ってたくさんあって"
-	cont "すっごく楽しいよね！"
+	text "<POKEMON>といっしょ"
+	line "にいるといろんなこ"
+	cont "とできて楽しいよ！"
 	done
 
 CamperSpencerBeatenText:
-	text "負けは楽しくないよ。"
-	cont "……"
+	text "負けると楽しく"
+	line "ないね"
 	done
 
 CamperSpencerAfterBattleText:
-	text "いかりの湖で"
-	line "何が起きたんだろう？"
+	text "いかりのみずうみで"
+	line "なにがあるの？"
+	cont "ぼくたちキャンプ"
+	cont "するつもりだけど"
 
 	para "キャンプに行く"
-	line "予定だったのに。"
+	line "予定だ<KOUGEKI>のに。"
 	done
 
 PicnickerTiffanySeenText:
-	text "きみもいかりの湖へ"
-	line "行くのかい？"
+	text "きみもいかりの"
+	line "みずうみにいくの？"
+	cont "そのまえにちょっと"
+	cont "あそぼうよ！"
 
 	para "その前に遊ぼうぜ！"
 	done
 
 PicnickerTiffanyBeatenText:
-	text "あっ 遊びすぎた！"
+	text "あそびすぎちゃ<KOUGEKI>"
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "ポケモンと"
-	line "ピクニック中なの。"
+	text "<POKEMON>といっしょ"
+	line "にピクニックきみも"
+	cont "いっしょにどう？"
 
 	para "いっしょにする？"
 	done
 
 PicnickerTiffanyClefairyText:
-	text "わたしのピッピって"
-	line "世界で一番"
-	cont "かわいいでしょ？"
+	text "ねぇ私のピッピ"
+	line "ちゃんすっごくか"
+	cont "わいいでしょ？"
 	done
 
 Route43Sign1Text:
-	text "43番道路"
+	text "<KOKO_WA>43ばん道路い"
+	line "かりのみずうみ<……>"
+	cont "チョウジタウン"
 
 	para "いかりの湖ーチョウ"
 	line "ジ"
 	done
 
 Route43Sign2Text:
-	text "43番道路"
+	text "<KOKO_WA>43ばん道路い"
+	line "かりのみずうみ<……>"
+	cont "チョウジタウン"
 
 	para "いかりの湖ーチョウ"
 	line "ジ"
 	done
 
 Route43TrainerTipsText:
-	text "おとくなけいじ板"
+	text "おとくなけいじ"
+	line "ばん！"
 
-	para "すべてのポケモンに"
-	line "は"
-	cont "タイプによる"
-	cont "有利不利がある。"
+	para "<POKEMON>にはタイプ"
+	line "のあいしょうが"
+	cont "あります"
 
-	para "相性が悪いと"
-	line "レベルが高くても"
-	cont "負けることがあるぞ。"
+	para "レべルがたかくても"
+	line "それだけでかてるわ"
+	cont "けではありません"
 
-	para "どのタイプが有利か"
-	line "不利かしっかり"
-	cont "覚えておこう。"
+	para "自分の<POKEMON>の"
+	line "タイプはなにがと"
+	cont "くいでなにがにが"
+	cont "てかはあくしておき"
+	cont "ましょう"
 	done
 
 Route43_MapEvents:

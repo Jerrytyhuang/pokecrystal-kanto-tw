@@ -73,14 +73,17 @@ MountMortarB1FHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_MOUNT_MORTAR_B1F_HIDDEN_MAX_REVIVE
 
 MountMortarB1FKiyoIntroText:
-	text "おおっ！"
+	text "オスッ！わしが"
+	line "カラテだいおうで"
+	cont "ある！"
 
-	para "わしはカラテだいお"
-	line "う！"
+	para "暗いほらあなで"
+	line "一人修行をするおと"
+	cont "こだ！"
 
-	para "このくらやみのなか"
-	line "で"
-	cont "しゅぎょうしている！"
+	para "おい！おぬし！"
+	line "わしとたたかえっ！"
+	cont "トオりャー！"
 
 	para "そこのおまえ！"
 	line "わしと勝負せよ！"
@@ -89,52 +92,55 @@ MountMortarB1FKiyoIntroText:
 	done
 
 MountMortarB1FKiyoWinText:
-	text "ぬわあああっ！"
-	line "まけたーっ！"
+	text "ウオりャ！だー！"
+	line "やられたあー！"
 	done
 
 MountMortarB1FTyrogueRewardText:
-	text "ま、まけてしまった"
-	line "……"
+	text "むむ<……>むねんっ！"
+	line "まだ修行がたりぬ"
+	cont "か<……>！"
 
-	para "まだまだしゅぎょう"
-	line "が"
-	cont "たりぬということか"
-	cont "……"
+	para "くやしいがまけはま"
+	line "け！いさぎよくみと"
+	cont "めるぞ！"
 
-	para "だがまけはまけだ、"
-	line "いさぎよくみとめよ"
-	cont "う。"
+	para "おぬし！か<KOUGEKI>あか"
+	line "しとしてわしの"
+	cont "大事なかくとう"
+	cont "<POKEMON>をわたす！"
 
-	para "かったあかしに"
+	para "か<KOUGEKI>あかしに"
 	line "めずらしいかくとう"
-	cont "ポケモンをやろう。"
+	cont "<POKEMON>をやろう。"
 	done
 
 MountMortarB1FReceiveMonText:
 	text "<PLAYER>は"
-	line "バルキーをもらった！"
+	line "カラテだいおうか"
+	cont "らバルキーをも"
+	cont "ら<KOUGEKI>！"
 	done
 
 MountMortarB1FKiyoGotTyrogueText:
-	text "バルキーはかくとう"
-	line "タイプのポケモンだ。"
+	text "バルキーはかくと"
+	line "うタイプ！"
 
-	para "もっと強いポケモン"
-	line "に"
-	cont "進化するぞ。"
+	para "育てるとつよーい"
+	line "<POKEMON>にしんか"
+	cont "するらしいのだ！"
 
-	para "これからもがんばっ"
-	line "て。"
-	cont "わしもきたえなおす"
-	cont "ぞ。"
+	para "おぬしもがんば"
+	line "れっ！わしも修行を"
+	cont "つづけるのだ！"
+	cont "ウオッスッ！"
 
 	para "さらばじゃ！"
 	done
 
 MountMortarB1FKiyoFullPartyText:
-	text "てもちのポケモンが"
-	line "いっぱいじゃ！"
+	text "ウスッ！いっぱいで"
+	line "もてないぞ！"
 	done
 
 MountMortarB1F_MapEvents:

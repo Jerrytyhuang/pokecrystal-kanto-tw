@@ -1,71 +1,68 @@
 BrentAnswerPhoneText:
 	text "もしもし？@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、<PLAYER>か。"
+	para "ああ<PLAYER>か。"
 	line "なにかようかい？"
 	done
 
 BrentAnswerPhoneDayText:
 	text "もしもし？@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、<PLAYER>か。"
+	para "ああ<PLAYER>か。"
 	line "なにかようかい？"
 	done
 
 BrentAnswerPhoneNiteText:
 	text "もしもし？@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ、<PLAYER>か。"
+	para "ああ<PLAYER>か。"
 	line "なにかようかい？"
 	done
 
 BrentGreetText:
-	text "やあ、<PLAYER>"
+	text "やあ<PLAYER>"
 	line "元気かい？"
 
-	para "おれだよ、"
-	line "@"
+	para "おれだよ@"
 	text_ram wStringBuffer3
 	text "だよ。"
 	done
 
 BrentGreetDayText:
-	text "やあ、<PLAYER>"
+	text "やあ<PLAYER>"
 	line "元気かい？"
 
-	para "おれだよ、"
-	line "@"
+	para "おれだよ@"
 	text_ram wStringBuffer3
 	text "だよ。"
 	done
 
 BrentGreetNiteText:
-	text "やあ、<PLAYER>"
+	text "やあ<PLAYER>"
 	line "元気かい？"
 
-	para "おれだよ、"
-	line "@"
+	para "おれだよ@"
 	text_ram wStringBuffer3
 	text "だよ。"
 	done
 
 BrentGenericText:
 	text "そういえばせんじつ"
-	line "ポケモンセンターか"
-	cont "らでてきたのみた"
-	cont "ぞ。"
+	line "<POKEMON>センターか"
+	cont "らでてきたの"
+	cont "みたぞ。"
 
-	para "よく回復させている"
+	para "よく回復させ<WATASHI>"
 	line "んだな。かんしんす"
 	cont "るよ。"
 
-	para "ふふん、おれの@"
+	para "ふふんおれの@"
 	text_ram wStringBuffer4
 	text_start
 	line "タフだからほとんど"

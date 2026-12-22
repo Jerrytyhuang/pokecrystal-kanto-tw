@@ -145,33 +145,31 @@ RocketHideoutB4FIron:
 	itemball IRON
 
 HideoutB4FNotAnotherStepText:
-	text "こぞう、"
-	line "これいじょう"
-	cont "すすむんじゃない！"
+	text "こぞうこれ以上すす"
+	line "むんじゃない！"
 	done
 
 HideoutB4FPaybackText:
-	text "おつきみやまで"
-	line "はじをかかせたな！"
-	para "こぞう、"
-	line "しかえしの"
-	cont "時間だ！"
+	text "おつきみやまでは"
+	line "じをかかせたな！"
+	para "こぞうしかえしの"
+	line "時間だ！"
 	done
 
 HideoutB4FDreadfulTwerpText:
-	text "なんて"
-	line "おそろしいガキだ！"
+	text "なんておそろしい"
+	line "ガキだ！"
 	prompt
 
 HideoutB4FBlastOffText:
-	text "ロケットだん、また"
-	line "とばされるー！"
+	text "<ROCKET>またと"
+	line "ばされるー！"
 	done
 
 HideoutB4FGiovanniImpressedText:
 	text "ふむ！ここまで"
-	line "くるとは"
-	cont "たいしたものだ！"
+	line "くるとはたいしたも"
+	cont "のだ！"
 	done
 
 HideoutB4FGiovanniCannotBeText:
@@ -180,47 +178,51 @@ HideoutB4FGiovanniCannotBeText:
 	prompt
 
 HideoutB4FGiovanniMeetAgainText:
-	text "ポケモンを大切に育"
-	line "てているようだな。"
+	text "<POKEMON>を大切に"
+	line "育て<WATASHI>よう"
+	cont "だな。"
 	para "おまえのようなガキ"
-	line "にはわたしのねらい"
-	cont "は一生わからないだ"
-	cont "ろう。"
-	para "こんかいはひきさ"
-	line "がってやろう！"
+	line "には私のねらいは"
+	cont "いっしょうわか"
+	cont "らないだろう。"
+	para "今回はひきさが<TM>"
+	line "やろう！"
 	para "またあえることをた"
-	line "のしみにしている…"
+	line "のしみにし<WATASHI>…"
 	done
 
 HideoutB4FRocketSeenText:
 	text "エレベーターうごか"
 	line "ん？カギはだれが"
-	cont "もってる？"
+	cont "持<TM>る？"
 	done
 
 HideoutB4FRocketBeatenText:
-	text "しまった！"
+	text "しま<KOUGEKI>！"
 	prompt
 
 HideoutB4FRocketAfterText:
-	text "しまった！エレベー"
-	line "ターのカギをおとし"
-	cont "てしまった！"
+	text "しま<KOUGEKI>！"
+	line "エレベーターの"
+	cont "カギをおとしてし"
+	cont "ま<KOUGEKI>！"
 	done
 
 HideoutB4FFoundScopeText:
-	text "<PLAYER>はスコープ"
-	line "を見つけた！"
+	text "<PLAYER>は"
+	line "スコープを見つ"
+	cont "けた！"
 	done
 
 HideoutB4FFoundLiftKeyText:
-	text "<PLAYER>はエレベー"
-	line "ターのカギだ！"
+	text "<PLAYER>は"
+	line "エレベーターの"
+	cont "カギだ！"
 	done
 
 HideoutB4FPutAwayKeyText:
-	text "<PLAYER>は大切なも"
-	line "のにしまった。"
+	text "<PLAYER>は大切な"
+	line "ものにしま<KOUGEKI>。"
 	done
 RocketHideoutB4FGen1_MapEvents:
 	db 0, 0 ; filler

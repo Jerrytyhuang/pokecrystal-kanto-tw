@@ -189,38 +189,37 @@ HideoutB3FSpinMove12:
 	step_end
 
 TrainerHideoutB3FRocket1SeenText:
-	text "ロケットだんの"
-	line "じゃまをするな！"
+	text "<ROCKET>のじゃま"
+	line "をするな！"
 	done
 
 TrainerHideoutB3FRocket1BeatenText:
-	text "ぐっ！"
-	line "やられた！"
+	text "ぐっ！やられた！"
 	done
 
 TrainerHideoutB3FRocket1AfterText:
-	text "シルフスコープ？ボ"
-	line "スがぬすんだきかい"
-	cont "だ。このへんのどこ"
-	cont "かにあるはず。"
+	text "シルフスコープ？"
+	line "ボスがぬすんだきか"
+	cont "いだ。このへんの"
+	cont "どこかにあるはず。"
 	done
 
 TrainerHideoutB3FRocket2SeenText:
-	text "うえの階からきみが"
-	line "くるってれんらく"
-	cont "だ！"
+	text "上のきざはしか"
+	line "らきみがくる<TM>れ"
+	cont "んらくだ！"
 	done
 
 TrainerHideoutB3FRocket2BeatenText:
-	text "なんだと？まけた？"
+	text "なんだと？負けた？"
 	line "そんなばかな！"
 	done
 
 TrainerHideoutB3FRocket2AfterText:
-	text "すきにすすめばい"
-	line "い！だがエレベー"
-	cont "ターにはカギがひつ"
-	cont "ようだぞ！"
+	text "すきにすすめ"
+	line "ばいい！だが"
+	cont "エレベーターには"
+	cont "カギが必要だぞ！"
 	done
 RocketHideoutB3FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -13,14 +13,18 @@ GuideGentsHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 GuideGentsHouseGuideGentText:
-	text "わしが若いころは"
-	line "なかなかうでの立つ"
-	cont "トレーナーじゃった！"
-	para "ひとこと助言じゃ:"
-	line "たくさんつかまえる"
-	cont "こと"
-	para "そしてどの子も"
-	line "可愛がることじゃ！"
+	text "わしもわか"
+	line "いころはばりば"
+	cont "りの<TRAINER>"
+	cont "じゃ<KOUGEKI>！"
+	para "そんなわしか"
+	line "らアドバイス！"
+	cont "<POKEMON>はいっぱい"
+	cont "つかまえろ！"
+	para "そしてやさしさを"
+	line "持<TM><POKEMON>に"
+	cont "せっしてやるの"
+	cont "じゃ！"
 	done
 
 GuideGentsHouse_MapEvents:

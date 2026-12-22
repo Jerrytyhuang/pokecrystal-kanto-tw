@@ -111,26 +111,25 @@ CeladonGymStatue:
 	jumpstd GymStatue2Script
 
 ErikaBeforeBattleText:
-	text "エリカ:こんにちは"
-	line "…"
-	cont "いいお天気ですね、"
+	text "エりカ「は"
+	line "あーい<……>よいお"
+	cont "天気ですね<……>つい"
+	cont "ウトウトねむ<TM>し"
+	cont "まいそうだわ<……>"
 
-	para "気持ちよくて…"
-	line "ねむくなりますね…"
+	para "わたくし"
+	line "タマムシジムのエり"
+	cont "カともうします"
 
-	para "私はエリカ、"
-	line "タマムシジムの"
-	cont "リーダーです。"
+	para "<……><……>まあ！"
+	line "ジョウトからは"
+	cont "るばると"
 
-	para "…あら？ジョウトか"
-	line "ら"
-	cont "いらっしゃったの？"
-	cont "めずらしいですね…"
+	para "<……>えっしあいのも"
+	line "うしこみですの？"
 
-	para "あら、ごめんなさい。"
-	cont "ちょうせんにいらし"
-	cont "たのに"
-	cont "気づきませんでした。"
+	para "そんな<……>わたくし"
+	line "まけませんわよ"
 
 	para "でも、私も負けませ"
 	line "ん"
@@ -138,124 +137,146 @@ ErikaBeforeBattleText:
 	done
 
 ErikaBeatenText:
-	text "エリカ:あらあ！"
-	line "負けましたわ…"
+	text "エりカ「<……>！"
+	line "まいりましたわ"
 
-	para "本当に強いですね…"
+	para "お強いですのね<……>"
 
-	para "レインボーバッジを"
-	line "差し上げますね…"
+	para "この"
+	line "レインボーバッジ"
+	cont "さしあげますわ"
 	done
 
 PlayerReceivedRainbowBadgeText:
 	text "<PLAYER>は"
-	line "レインボーバッジ入"
-	cont "手"
+	line "レインボーバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 ErikaExplainTMText:
-	text "エリカ:楽しい"
-	line "試合でしたわ。"
+	text "エりカ「素晴らし"
+	line "いしあいでしたわ"
+	cont "わたくしかんどう"
+	cont "いたしましたこの"
+	cont "わざマシンをさしあ"
+	cont "げますわ"
 
-	para "私もしげきを受けま"
-	line "した"
-	cont "このわざマシンを"
-	cont "どうぞ。"
+	para "ギガドレインと"
+	line "い<TM>あたえた"
+	cont "ダメージのは"
+	cont "んぶんが<POKEMON>の"
+	cont "えいようになる"
+	cont "素晴らしいわざです"
 
-	para "ギガドレインです。"
+	para "よろしか<KOUGEKI>らおつ"
+	line "かいにな<TM>"
 
 	para "あたえたダメージの"
-	line "半分を吸い取って"
-	cont "ポケモンの体力を"
+	line "半分を吸い取<TM>"
+	cont "<POKEMON>の体力を"
 	cont "回復する技です。"
 
 	para "よろしければ"
-	line "使ってくださいね…"
+	line "使<TM>くださいね…"
 	done
 
 ErikaAfterBattleText:
-	text "エリカ:負けるのは"
-	line "くやしいですね…"
+	text "エりカ「負けると"
+	line "いうのはくやしいも"
+	cont "のですね<……>"
 
-	para "でもこんなに強い"
-	line "トレーナーがいると"
+	para "しかし強いかたがい"
+	line "らっしゃることはは"
+	cont "げみにもなりますわ"
 
 	para "私も強くなろうと"
 	line "思えますわ…"
 	done
 
 LassMichelleSeenText:
-	text "女の子だけのジムは"
-	line "めずらしいですか？"
+	text "あらなにかしら？"
+	line "女の子ばかりの"
+	cont "ジムがそんなに"
+	cont "めずらしい？"
 	done
 
 LassMichelleBeatenText:
-	text "もう、いやだわ！"
+	text "ああんくやしい！"
 	done
 
 LassMichelleAfterBattleText:
-	text "ちょっと油断"
-	line "しただけですわ！"
+	text "ちょっとゆだんした"
+	line "だけよ！"
 	done
 
 PicnickerTanyaSeenText:
-	text "あら、勝負ですか？"
-	line "ちょっとこわいけど"
-	cont "いいですよ！"
+	text "えーっ<POKEMON>"
+	line "勝負なの？どきどき"
+	cont "するけどや<TM>みよ"
+	cont "うかな"
 	done
 
 PicnickerTanyaBeatenText:
-	text "あら、もう終わり？"
+	text "えーっウソでしょー"
 	done
 
 PicnickerTanyaAfterBattleText:
-	text "まあ、バッジが"
-	line "たくさん！どうりで"
-	cont "勝てないわけですわ！"
+	text "えーっそんなに"
+	line "バッジ持<TM>るの"
+	cont "だ<KOUGEKI>らかてな"
+	cont "いよお"
 	done
 
 BeautyJuliaSeenText:
-	text "今、花を見てました？"
-	cont "それとも私？"
+	text "あら？おはなと"
+	line "私どっちにみと"
+	cont "れたの？"
 	done
 
 BeautyJuliaBeatenText:
-	text "もう、いやだわ！"
+	text "やあねえもう！"
 	done
 
 BeautyJuliaAfterBattleText:
-	text "どうすればエリカ様"
-	line "みたいに上品な"
-	cont "女性になれるかしら？"
+	text "どうしたらエりカ"
+	line "さんみたいにおしと"
+	cont "やかになれるのか"
+	cont "しら？"
 	done
 
 TwinsJoAndZoe1SeenText:
-	text "エリカ様に習った"
-	line "ポケモンの技を"
+	text "エりカおねえちゃ"
+	line "んにおそわ<KOUGEKI>"
+	cont "<POKEMON>のわざ"
+	cont "見せるでしゅ！"
 	done
 
 TwinsJoAndZoe1BeatenText:
-	text "ああ…負けたわ…"
+	text "まけち<KOUGEKI>"
+	line "でしゅ<……>"
 	done
 
 TwinsJoAndZoe1AfterBattleText:
-	text "エリカ様があだを"
-	line "討ってくださるわ！"
+	text "エりカおねえちゃ"
+	line "んにしかえししても"
+	cont "らうでしゅ！"
 	done
 
 TwinsJoAndZoe2SeenText:
-	text "私たちはエリカ様を"
-	line "お守りしますの！"
+	text "エりカおねえちゃ"
+	line "んはわたちたちが"
+	cont "守るでしゅ！"
 	done
 
 TwinsJoAndZoe2BeatenText:
-	text "勝てませんでした…"
+	text "かてなか<KOUGEKI>"
+	line "でしゅ<……>"
 	done
 
 TwinsJoAndZoe2AfterBattleText:
-	text "エリカ様は私たちよ"
-	line "り"
-	cont "ずっとお強いのよ！"
+	text "エりカおねえちゃ"
+	line "んはもっと強い"
+	cont "でしゅ！"
 	done
 
 CeladonGym_MapEvents:

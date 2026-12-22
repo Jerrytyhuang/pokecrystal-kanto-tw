@@ -42,35 +42,30 @@ CelebrityHouseBookshelf:
 	jumpstd MagazineBookshelfScript
 
 CelebrityText1:
-	text "あらあら、"
-	line "みつかっちゃったわ。"
+	text "あらあらみつかっ"
+	line "ちゃ<KOUGEKI>わ。"
 
 	para "あたしのことはだれ"
-	line "にも"
-	cont "いわないでね。"
+	line "にもいわないでね。"
 
 	para "ないしょにしてくれ"
-	line "る"
-	cont "おれいにこれあげる"
-	cont "から"
-	cont "いいかしら？"
+	line "るおれいにこれあげ"
+	cont "るからいいかしら？"
 	done
 
 CelebrityText2:
-	text "スターもたいへんな"
-	line "の。"
+	text "スターも大変なの。"
 
-	para "どこにいっても"
-	line "みんなおいかけてく"
-	cont "る。"
+	para "どこにい<TM>もみん"
+	line "なおいかけてくる。"
 
 	para "ちょっとしずかに"
-	line "一人でいたいの……"
+	line "一人でいたいの<……>"
 	done
 
 CelebritysFearowText:
-	text "オニドリル:フィー"
-	line "ロ！"
+	text "オニドリル："
+	line "フィーロ！"
 	done
 
 Route28SteelWingHouse_MapEvents:

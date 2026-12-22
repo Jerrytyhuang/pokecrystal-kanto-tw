@@ -65,92 +65,84 @@ VermilionFanClubG1ReceptionistScript:
 
 
 VermilionFanClubG1ClefairyFanScriptText:
-	text "ピッピの"
-	line "しっぽってかわいく"
-	cont "ない？"
+	text "ピッピのしっぽ<TM>"
+	line "かわいくない？"
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "パウワウが"
-	line "だいすき！！"
-	para "だっこすると"
-	line "キュンとなくのよ！"
+	text "パウワウがだいす"
+	line "き！！"
+	para "だっこするとキュン"
+	line "となくのよ！"
 	done
 
 VermilionFanClubG1ReceptionistScriptText:
-	text "会長は"
-	line "ポケモンのはなしが"
-	cont "だいすきなの"
+	text "会長は<POKEMON>のは"
+	line "なしがだいすきなの"
 	done
 
 VermilionFanClubG1IntroText:
-	text "わしが"
-	line "ポケモン好きクラブ"
-	cont "の 会長じゃ！"
-	para "100ぴき"
-	line "いじょうみんな"
-	cont "だいすきじゃ！！"
-	para "ポケモンには"
-	line "とにかくうるさいん"
+	text "わしが<POKEMON>すき"
+	line "クラブの会長じゃ！"
+	para "100ぴき以上みんな"
+	line "だいすきじゃ！！"
+	para "<POKEMON>にはと"
+	line "にかくうるさいん"
 	cont "じゃよ！"
 	para "それで…"
-	para "わしの じまんの"
-	line "はなしききたいの"
-	cont "か？"
+	para "わしのじまんのは"
+	line "なしききたいのか？"
 	done
 
 VermilionFanClubG1StoryText:
-	text "よし！ よくきけよ！"
+	text "よし！よくきけよ！"
 	para "わしの"
 	line "ギャロップは…"
-	para "かわいい…"
-	line "きれい…かしこい…し"
-	cont "かも… すごいんだ…"
-	para "そうおもうだろ？…"
-	line "いやあ… ほんと…"
+	para "かわいい…きれい…"
+	line "かしこい…しかも…"
+	cont "すごいんだ…"
+	para "そう思うだろ？…"
+	line "いやあ…ほんと…"
 	cont "みりょくてき…"
 	para "やさしくて…"
 	line "だいすきじゃ！"
-	para "ねるとき"
-	line "だきしめると……あっ"
-	cont "たかいんじゃ…"
-	para "…おっと！"
-	line "もうこんな時間か！"
-	cont "ながばなし"
-	cont "だったな！"
-	para "聞いてくれて"
-	line "感謝！これを"
+	para "ねるときだきしめ"
+	line "ると<……>あっ高いん"
+	cont "じゃ…"
+	para "…おっと！もうこ"
+	line "んな時間か！なが"
+	cont "ばなしだ<KOUGEKI>な！"
+	para "聞いてくれてか"
+	line "んしゃ！これを"
 	cont "あげよう！"
 	done
 
 VermilionFanClubG1VoucherText:
-	text "<PLAYER>はひきかえ"
-	line "けん 入手！"
+	text "<PLAYER>はひきか"
+	line "えけんいるて！"
 	done
 
 VermilionFanClubG1ExplainText:
-	text "自転車と 交換"
-	line "しておいで！"
-	para "わしは"
-	line "オニドリルがそらを"
-	cont "とんで くれる！"
-	para "自転車は いらんよ！"
-	para "たのしんで"
-	line "くれよ！"
+	text "自転車と交換してお"
+	line "いで！"
+	para "わしはオニドリルが"
+	line "そらをとんで"
+	cont "くれる！"
+	para "自転車はいらんよ！"
+	para "たのしんでくれよ！"
 	done
 
 VermilionFanClubG1NoStoryText:
 	text "そうか。"
-	para "ききたくなったら"
-	line "また くるが よい！"
+	para "ききたくな<KOUGEKI>らま"
+	line "たくるがよい！"
 	done
 
 VermilionFanClubG1FinalText:
-	text "やあ <PLAYER>！"
-	para "また 話を聞きにき"
-	line "た？？"
-	para "ちがうのか！"
-	line "ざんねん"
+	text "やあ<PLAYER>！"
+	para "またはなしをききに"
+	line "きた？？"
+	para "ちがうのか！残念"
 	done
 
 VermilionFanClubG1ClefairyText:
@@ -158,8 +150,8 @@ VermilionFanClubG1ClefairyText:
 	done
 
 VermilionFanClubG1SeelText:
-	text "パウワウ「キュウ"
-	line "ー！"
+	text "パウワウ"
+	line "「キュウー！"
 	done
 VermilionFanClubEra1_MapEvents:
 	db 0, 0 ; filler

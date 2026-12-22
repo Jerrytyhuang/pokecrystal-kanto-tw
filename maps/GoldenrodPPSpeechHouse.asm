@@ -23,24 +23,22 @@ GoldenrodPPSpeechHouseRadio:
 	jumpstd Radio2Script
 
 GoldenrodPPSpeechHouseFisherText:
-	text "勝負のときに"
-	line "ポケモンがわざを"
-	cont "だせなくなったんだ。"
-	para "どうやらわざのピー"
-	line "ピーが"
-	cont "ぜんぶなくなった"
-	cont "らしいんだ！"
+	text "このまえ戦<TM>ると"
+	line "き<POKEMON>わざを"
+	cont "だせなくな<KOUGEKI>"
+	para "パワーポイントが"
+	line "ゼロにな<TM>たんだ"
 	done
 
 GoldenrodPPSpeechHouseLassText:
-	text "体力があっても"
-	line "わざがだせないこと"
-	cont "も"
-	cont "あるんだね。"
-	para "そんなときはセンタ"
-	line "ーか"
-	cont "道具で回復"
-	cont "すればいいんだよ。"
+	text "<POKEMON>が"
+	line "元気いっぱいでもわ"
+	cont "ざをつかえないこと"
+	cont "もあるわ！"
+	para "そんなときは"
+	line "<POKEMON>センターか"
+	cont "道具でなおしてあげ"
+	cont "なきゃ！"
 	done
 
 GoldenrodPPSpeechHouse_MapEvents:

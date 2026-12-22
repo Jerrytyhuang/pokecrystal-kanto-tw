@@ -59,5 +59,5 @@ CeruleanCaveB1FGen1_MapEvents:
 	object_event  0,  0, SPRITE_PIKACHU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, FollowerPikachuScript, EVENT_HIDE_FOLLOWER_PIKACHU
 
 CCB1FG1MewtwoText:
-	text "ミュー……！"
+	text "ミュー<……>！"
 	done

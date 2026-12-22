@@ -76,104 +76,103 @@ CeladonCityHiddenPpUp:
 	hiddenitem PP_UP, EVENT_CELADON_CITY_HIDDEN_PP_UP
 
 CeladonCityFisherText:
-	text "このニョロボンは"
-	line "あたしのあいぼうよ。"
+	text "このニョロボンはあ"
+	line "たしのあいぼうよ。"
 
-	para "カエルのポケモンに"
-	line "進化するのかな？"
+	para "カエルの<POKEMON>に"
+	line "しんかするのかな？"
 	done
 
 CeladonCityPoliwrathText:
-	text "ニョロボン:グワッ！"
+	text "ニョロボン："
+	line "グワッ！"
 	done
 
 CeladonCityTeacher1Text:
 if DEF(_CRYSTAL_AU)
-	text "スロットで"
-	line "まけちゃったわ。"
+	text "スロットでまけ"
+	line "ちゃ<KOUGEKI>わ。"
 	done
 else
-	text "またまけちゃった…"
-	line "…"
+	text "またまけ"
+	line "ちゃ<KOUGEKI><……>"
 
-	para "いまどきはあたした"
-	line "ち"
-	cont "女の子もスロットを"
+	para "いまどきはあた"
+	line "したち女の子も"
+	cont "スロットを"
 
 	para "たのしむのよ。"
 	done
 endc
 
 CeladonCityGramps1Text:
-	text "最近ベトベターが"
-	line "でてくるのよね。"
+	text "最近ベトベターがで"
+	line "てくるのよね。"
 
-	para "いえのまえのいけも"
+	para "家のまえのいけも"
 	line "いまはベトベターが"
-	cont "いっぱいすんでるの。"
+	cont "いっぱいすんで"
+	cont "るの。"
 
-	para "どこからきたのかし"
-	line "ら？"
-	cont "問題だわ……"
+	para "どこからきたのか"
+	line "しら？問題だわ<……>"
 	done
 
 CeladonCityGramps2Text:
 	text "フフフ！このジムは"
-	line "ステキよ！女の子"
-	cont "しかはいれないの！"
+	line "ステキよ！女の子し"
+	cont "かはいれないの！"
 	done
 
 CeladonCityYoungster1Text:
-	text "秘密をおしえようか？"
+	text "秘密をおしえよ"
+	line "うか？"
 
 	para "タマムシマンション"
-	line "には"
-	cont "うらぐちがあるのよ。"
+	line "にはうらぐちが"
+	cont "あるのよ。"
 	done
 
 CeladonCityYoungster2Text:
-	text "レストランで"
-	line "おおぐいたいかいを"
+	text "レストランでおおぐ"
+	line "い大会を"
 
-	para "やってるの。"
-	line "みている"
-	cont "だけでおなかが"
-	cont "いっぱいになるわ…"
-	cont "…"
+	para "や<TM>るの。"
+	line "見<WATASHI>だけで"
+	cont "おなかがいっぱいに"
+	cont "なるわ<……>"
 	done
 
 CeladonCityTeacher2Text:
 	text "タマムシデパートは"
-	line "一番おおきくて"
-	cont "しなぞろえもさいこ"
-	cont "う。"
+	line "一番大きくてしなぞ"
+	cont "ろえも最高。"
 
 	para "ここにないものは"
 	line "どこにもないわよ。"
 
-	para "あら……まるで"
+	para "あら<……>まるで"
 	line "てんいんみたいね。"
 	done
 
 CeladonCityLassText_Mobile: ; unreferenced
-	text "たかいビルにかこま"
-	line "れる"
-	cont "かんじがすきなんだ！"
+	text "高いビルにか"
+	line "こまれるかんじが"
+	cont "すきなんだ！"
 
 	para "コガネのセンターが"
-	line "すごくおおきくなっ"
-	cont "た"
-	cont "って本当？"
+	line "すごく大きく"
+	cont "な<KOUGEKI><TM>本当？"
 
 	para "すごいなあ！"
-	line "カントーにもそんな"
-	cont "のができるといいな"
-	cont "……"
+	line "カントーにも"
+	cont "そんなのができると"
+	cont "いいな<……>"
 	done
 
 CeladonCityLassText:
-	text "地面をみて歩くと"
-	line "めがまわっちゃうよ。"
+	text "地面をみて歩くとめ"
+	line "がまわっちゃうよ。"
 	done
 
 CeladonCitySignText:
@@ -184,17 +183,17 @@ CeladonCitySignText:
 	done
 
 CeladonGymSignText:
-	text "タマムシシティジム"
-	line "リーダー:エリカ"
+	text "タマムシシティ"
+	line "ジムリーダー："
+	cont "エリカ"
 
 	para "自然をあいするひめ"
 	done
 
 CeladonCityDeptStoreSignText:
 	text "なにかさがしものな"
-	line "ら"
-	cont "タマムシデパートへ"
-	cont "どうぞ！"
+	line "らタマムシデパート"
+	cont "へどうぞ！"
 	done
 
 CeladonCityMansionSignText:
@@ -213,7 +212,7 @@ else
 endc
 
 CeladonCityTrainerTipsText:
-	text "トレーナーのチエ！"
+	text "<TRAINER>のチエ！"
 
 	para "エフェクトガードで"
 	line "能力がさがらない"

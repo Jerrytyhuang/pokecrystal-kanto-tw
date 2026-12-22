@@ -36,30 +36,31 @@ Chris:
 	end
 
 PewterPokecenter1FTeacherText:
-	text "……そうなんだ、"
-	line "グレンとうのジムも"
-	cont "なくなったんだって。"
+	text "<……>そうなんだ"
+	line "グレンとうの"
+	cont "ジムもなくな<KOUGEKI>ん"
+	cont "だ<TM>。"
 
 	para "本当におどろいた。"
 
-	para "……ん？電話中だ、"
-	line "あっちへいけよ！"
+	para "<……>ん？でんわ"
+	line "ちゅうだあっちへ"
+	cont "いけよ！"
 	done
 
 PewterJigglypuffText:
-	text "プリン:プー"
-	line "ププー！"
+	text "プリン："
+	line "プーププー！"
 	done
 
 PewterPokecenter1FBugCatcherText:
-	text "プリンのうたを聞く"
-	line "と"
-	cont "ほとんどのポケモン"
-	cont "が"
-	cont "ねむくなるんだ。"
+	text "プリンのうたを"
+	line "きくとほとんどの"
+	cont "<POKEMON>がねむくな"
+	cont "るんだ。"
 
-	para "ねている間だけ"
-	line "つ変えるわざも"
+	para "ね<WATASHI>あいだだ"
+	line "けつかえるわざも"
 	cont "あるらしいよ。"
 	done
 

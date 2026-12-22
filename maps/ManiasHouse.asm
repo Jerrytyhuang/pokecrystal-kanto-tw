@@ -100,55 +100,62 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 	jumpstd PictureBookshelfScript
 
 ManiaText_AskLookAfterShuckle:
-	text "こ、こわかったよ！"
+	text "ななんてことだ<……>"
 
-	para "きみくらいのねんれ"
-	line "いで"
-	cont "目つきの悪いちょう"
-	cont "はつの"
-	cont "男がおしいったんだ。"
+	para "きみとおなじ暗いの"
+	line "としごろでめつきが"
+	cont "するどくてかみの"
+	cont "けながくてなんだか"
+	cont "こわそうな少年に"
+	cont "だいじな<POKEMON>を"
+	cont "とられたよ！"
 
-	para "こわくて大事な"
-	line "ポケモンをわたした"
-	cont "よ！"
+	para "てもとに1ぴきの"
+	line "こっ<WATASHI>けどまた"
+	cont "おそわれたらどうし"
+	cont "よう<……>"
 
-	para "もう1ひき残ってる"
-	line "けど"
-	cont "また来られたら"
-	cont "どうしよう？"
+	para "きみつよそうだな"
+	line "しばらく<POKEMON>"
+	cont "あずか<TM>よ！"
 
 	para "きみ、強そうだから"
-	line "この子を預かって"
+	line "この子を預か<TM>"
 	cont "くれないかい？"
 	done
 
 ManiaText_TakeCareOfShuckle:
-	text "ああ、ありがとう！"
+	text "じゃじゃあたのむ！"
+	line "大事にしてや<TM>"
+	cont "くれよ"
 
-	para "大事にしてあげてね！"
+	para "大事にしてあげ"
+	line "てね！"
 	done
 
 ManiaText_GotShuckle:
-	text "<PLAYER>は"
-	line "ポケモンを預かった。"
+	text "<PLAYER>はマニア"
+	line "から<POKEMON>を"
+	cont "あずか<KOUGEKI>！"
 	done
 
 ManiaText_PartyFull:
-	text "手持ちのポケモンが"
-	line "いっぱいみたいだ。"
+	text "<POKEMON>いっぱ"
+	line "いだよ"
 	done
 
 ManiaText_IfHeComesBack:
-	text "ああ…また来たら"
-	line "どうすればいいんだ？"
+	text "そそんなあまたおそ"
+	line "われたらどうしよう"
 	done
 
 ManiaText_CanIHaveMyMonBack:
-	text "やあ！ぼくの"
-	line "ポケモンは元気かい？"
+	text "ぼくの<POKEMON>"
+	line "元気？"
 
-	para "もう安全そうだし"
-	line "返してくれるかい？"
+	para "もうおそわれそうに"
+	line "ないし<POKEMON>か"
+	cont "えしてほしいんだ"
 	done
 
 ManiaText_ThankYou:
@@ -156,42 +163,42 @@ ManiaText_ThankYou:
 	done
 
 ManiaText_ShuckleNotThere:
-	text "あれ？ぼくのポケモ"
-	line "ン"
-	cont "持ってないみたいだ。"
+	text "ぼくの<POKEMON>いな"
+	line "いじゃん"
 	done
 
 ManiaText_ShuckleLikesYou:
-	text "すっかりきみに"
-	line "なついてるみたいだ"
-	cont "ね。"
+	text "ぼくの<POKEMON>"
+	line "きみになつい"
+	cont "ちゃ<TM>るな"
 
-	para "よし、この子は"
-	line "きみにあげるよ。"
+	para "わか<KOUGEKI>！<POKEMON>"
+	line "はゆずる！そのかわ"
+	cont "り大事にしてくれよ"
 
-	para "でも絶対に"
-	line "大切にしてあげてね！"
+	para "でも絶対に大切に"
+	line "してあげてね！"
 	done
 
 ManiaText_SameAsBeingRobbed:
-	text "だめだよ、そんな…"
-	line "うばわれたのと"
-	cont "同じじゃないか。"
+	text "そそんなあだ<KOUGEKI>"
+	line "らおそわれたのと"
+	cont "おなじだ"
 	done
 
 ManiaText_HappinessSpeech:
-	text "優しい飼い主と"
-	line "いっしょならポケモ"
-	cont "ンも"
-	cont "幸せなんだよ。"
+	text "<POKEMON>にと<TM>し"
+	line "あわせなのはだいじ"
+	cont "にしてくれるひとと"
+	cont "いっしょにいること"
+	cont "じゃないかな"
 	done
 
 ManiaText_ShuckleIsYourLastMon:
-	text "ぼくが返してもらう"
-	line "と"
-	cont "きみは何で戦うんだ"
-	cont "い？"
-	cont "困るだろう？"
+	text "ぼくがかえしても"
+	line "らうときみは"
+	cont "なんで戦うんだい？"
+	cont "こまるだろう？"
 	done
 
 ManiasHouse_MapEvents:

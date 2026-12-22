@@ -1,41 +1,42 @@
 BeverlyAskNumber1Text:
-	text "マリルってとっても"
+	text "マリル<TM>と<TM>も"
 	line "かわいいわね"
 
-	para "あなたもポケモンが"
-	line "大好きなのね！"
+	para "あなたも<POKEMON>が"
+	line "だいすきなのね！"
 
-	para "電話番号を"
-	line "教えてくれる？"
+	para "電話番号を教えてく"
+	line "れる？"
 
-	para "お話できたら"
+	para "おはなしできたら"
 	line "きっと楽しいわ！"
 	done
 
 BeverlyAskNumber2Text:
-	text "マリルってとっても"
+	text "マリル<TM>と<TM>も"
 	line "かわいいわね"
 
-	para "お話できたら"
+	para "おはなしできたら"
 	line "きっと楽しいわ。"
 
-	para "電話番号"
-	line "教えてくれる？"
+	para "電話番号教えてく"
+	line "れる？"
 	done
 
 BeverlyNumberAcceptedText:
-	text "正直わたしもマリル"
-	line "がほしいのよ。"
+	text "しょうじき私も"
+	line "マリルがほしい"
+	cont "のよ。"
 
 	para "でもかわいいブルー"
-	line "がいるから満足ね。"
+	line "がいるからまんぞ"
+	cont "くね。"
 	done
 
 BeverlyNumberDeclinedText:
-	text "まあ…ざんねん。"
-	line "……"
+	text "まあ…残念。<……>"
 
-	para "バイバイ、マリル…"
+	para "バイバイマリル…"
 	done
 
 BeverlyPhoneFullText:
@@ -44,16 +45,16 @@ BeverlyPhoneFullText:
 	done
 
 BeverlyGiftText:
-	text "あら、<PLAYER>！"
-	line "待ってたのよ。"
+	text "あら<PLAYER>！"
+	line "ま<TM>たのよ。"
 
-	para "ちょっとしたお礼を"
-	line "あげるわね。"
+	para "ちょっとしたおれい"
+	line "をあげるわね。"
 	done
 
 BeverlyPackFullText:
 	text "あら？バッグが"
 	line "いっぱいみたいね。"
 
-	para "また後できてね。"
+	para "またあとできてね。"
 	done

@@ -34,19 +34,23 @@ CeladonDeptStore4FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore4FSuperNerdText:
-	text "なみのりメールを"
-	line "かのじょに買うんだ。"
+	text "かのじょにメールを"
+	line "かくんでなみの"
+	cont "りメールをかいに"
+	cont "きたんだ！"
 	done
 
 CeladonDeptStore4FYoungsterText:
-	text "ラブリーメールは"
-	line "ここでしか買えない"
-	cont "よ"
+	text "ラブりーメールは"
+	line "ここでしかかえない"
+	cont "んだぜ！"
 	done
 
 CeladonDeptStore4FDirectoryText:
-	text "プレゼントで"
-	line "気持ちを伝えよう！"
+	text "4かい<……>"
+	line "まごころおくろう！"
+	cont "ワイズマン·"
+	cont "ギフトショップ！"
 
 	para "4階 ワイズギフト"
 	done

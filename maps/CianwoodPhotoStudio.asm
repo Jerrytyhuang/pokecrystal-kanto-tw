@@ -26,21 +26,22 @@ CianwoodPhotoStudioFishingGuruScript:
 	end
 
 CianwoodPhotoStudioFishingGuruText_Question:
-	text "いいポケモンを"
-	line "連れてるねえ。"
+	text "いい<POKEMON>を"
+	line "つれてるねえ。"
 
-	para "記念に写真を"
-	line "とってみないかい？"
+	para "記念に写真をと<TM>"
+	line "みないかい？"
 	done
 
 CianwoodPhotoStudioFishingGuruText_Yes:
-	text "よし！笑ってチーズ！"
+	text "よし！わら<TM>"
+	line "チーズ！"
 	done
 
 CianwoodPhotoStudioFishingGuruText_No:
-	text "あら、残念だわ。"
-	line "いい思い出になると"
-	cont "思ったんだけど……"
+	text "あら残念だわ。い"
+	line "いおもいでになると"
+	cont "思<KOUGEKI>んだけど<……>"
 	done
 
 CianwoodPhotoStudio_MapEvents:

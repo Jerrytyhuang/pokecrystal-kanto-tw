@@ -19,15 +19,16 @@ CinnabarMartG1ScientistScript:
 	jumptextfaceplayer CinnabarMartG1ScientistScriptText
 
 CinnabarMartG1SilphWorkerFScriptText:
-	text "プラスパワーはうっ"
-	line "ていないのかな？勝"
-	cont "負で 便利だよ！"
+	text "プラスパワーは"
+	line "う<TM>いないの"
+	cont "かな？勝負で"
+	cont "便利だよ！"
 	done
 
 CinnabarMartG1ScientistScriptText:
-	text "道具は"
-	line "おおめに持ってて"
-	cont "損はないぞ！"
+	text "道具はおおめに"
+	line "持<TM>てそんは"
+	cont "ないぞ！"
 	done
 CinnabarMartGen1_MapEvents:
 	db 0, 0 ; filler

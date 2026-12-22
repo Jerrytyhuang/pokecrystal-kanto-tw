@@ -66,76 +66,91 @@ UnionCaveB1FBoulder:
 	jumpstd StrengthBoulderScript
 
 HikerPhillipSeenText:
-	text "ひさしぶりに"
-	line "人をみたぞ。"
+	text "ああひさしぶりに"
+	line "人をみた<……>"
+	cont "じゃあさっそく"
+	cont "<POKEMON>だな！"
 	para "はずかしがらず"
 	line "勝負しよう！"
 	done
 
 HikerPhillipBeatenText:
-	text "ううっ……"
+	text "ぐう<……>"
 	done
 
 HikerPhillipAfterBattleText:
-	text "もうずっとまえから"
-	line "まよってるんだ……"
-	para "ここはいいけど"
-	line "おなかがすいたよ！"
+	text "ずーっとまよ<TM>"
+	line "て<……>"
+	para "ここからでられな"
+	line "いのはかまわんがは"
+	cont "らへ<KOUGEKI>なあもう"
 	done
 
 HikerLeonardSeenText:
-	text "おや！"
-	line "おきゃくさんだ！"
+	text "おおひさしぶりの"
+	line "おきゃくだな！"
 	done
 
 HikerLeonardBeatenText:
-	text "ワハハ！"
-	line "元気がいいな！"
+	text "わはははー元気な"
+	line "子供だ！"
 	done
 
 HikerLeonardAfterBattleText:
-	text "この下にすんでるん"
-	line "だ。"
-	para "よかったら"
+	text "おれここで暮ら"
+	line "してる！きみもきに"
+	cont "い<KOUGEKI>らすんでい"
+	cont "いぞ場所はいっぱい"
+	cont "相手るしな"
+	para "よか<KOUGEKI>ら"
 	line "すんでいいぞ。"
-	para "場所は"
-	line "たっぷりあるからな。"
+	para "場所はたっぷりある"
+	line "からな。"
 	done
 
 PokemaniacAndrewSeenText:
-	text "だれだ？"
-	para "ぼくとポケモンの"
+	text "だれ？ぼくと"
+	line "<POKEMON>しかいない"
+	cont "世界をじゃましない"
+	cont "でよ！"
+	para "ぼくと<POKEMON>の"
 	line "じゃまをするな！"
 	done
 
 PokemaniacAndrewBeatenText:
-	text "あ、あっちいけ！"
+	text "うう<……>あっち"
+	line "いけ！"
 	done
 
 PokemaniacAndrewAfterBattleText:
-	text "ぼくとポケモンだけ。"
-	cont "それだけで"
-	cont "しあわせすぎるんだ。"
+	text "ぼくと<POKEMON>ばか"
+	line "り<……>ああぼか"
+	cont "あしあわせだなあ"
 	done
 
 PokemaniacCalvinSeenText:
-	text "ポケモンの研究に"
-	line "ここへきたんだ。"
-	para "じっせんで"
-	line "せいかをみせるぞ！"
+	text "<POKEMON>のことし"
+	line "らべるためこんなと"
+	cont "ころまでや<TM>き"
+	cont "ましたあ"
+	para "ぼくのちょうさ"
+	line "結果じっせんで"
+	cont "教えてあげよう！"
 	done
 
 PokemaniacCalvinBeatenText:
-	text "ぎゃくにみせつけ"
-	line "られたな！"
+	text "ぼくがおしえら"
+	line "れたあ"
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "研究のせいかを"
-	line "はっぴょうしなきゃ。"
-	para "ウツギ博士みたいに"
-	line "ゆうめいになれるか"
-	cont "も。"
+	text "そろそろちょう"
+	line "さしたことまと"
+	cont "めてはっぴょうしよ"
+	cont "うかな"
+	para "そうすりゃウツギ"
+	line "博士みたいにゆうめ"
+	cont "いになれるかも"
 	done
 
 UnionCaveB1F_MapEvents:

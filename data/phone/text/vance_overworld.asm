@@ -1,71 +1,66 @@
 VanceAskNumber1Text:
-	text "きみ、本当に"
-	line "強い んだな。"
+	text "きみ本当に強いん"
+	line "だな。"
 
-	para "でも このまま"
-	line "おわらせ たくない…"
+	para "でもこのままおわら"
+	line "せたくない…"
 
-	para "そうだ！"
-	line "番号教えて"
-	cont "くれないか？"
+	para "そうだ！番号教えて"
+	line "くれないか？"
 
-	para "こんど また"
-	line "勝負 しようぜ！"
+	para "こんどまた勝負しよ"
+	line "うぜ！"
 	done
 
 VanceAskNumber2Text:
-	text "強い トレーナーと"
-	line "たくさん"
-	cont "たたかいたい"
+	text "強い<TRAINER>と"
+	line "たくさんた高いたい"
 
-	para "電話番号教えて"
-	line "くれないか？"
+	para "電話番号教えてくれ"
+	line "ないか？"
 
-	para "こんど また"
-	line "勝負 しようぜ！"
+	para "こんどまた勝負しよ"
+	line "うぜ！"
 	done
 
 VanceNumberAcceptedText:
-	text "ちょうせん"
-	line "するときはちゃんと"
-	cont "きてくれよ！"
+	text "ちょうせんすると"
+	line "きはちゃんときてく"
+	cont "れよ！"
 	done
 
 VanceNumberDeclinedText:
-	text "とり ポケモン"
-	line "つかいの 友達"
-	cont "悪くない……"
+	text "とり<POKEMON>つかい"
+	line "の友達悪くない<……>"
 
-	para "もういちど"
-	line "かんがえよ"
+	para "もういちどか"
+	line "んがえよ"
 	done
 
 VancePhoneFullText:
-	text "電話ちょうが"
-	line "いっぱいだ。ひとつ"
-	cont "けして くれよ！"
+	text "電話帳がいっぱい"
+	line "だ。ひとつけしてく"
+	cont "れよ！"
 	done
 
 VanceRematchText:
-	text "よく きたな！こん"
-	line "どは まけないぞ！"
+	text "よくきたな！こんど"
+	line "はまけないぞ！"
 	done
 
 VancePackFullText:
-	text "ざんねん、リュック"
-	line "がいっぱいだ。また"
-	cont "こんど わたすよ！"
+	text "残念リュックが"
+	line "いっぱいだ。またこ"
+	cont "んどわたすよ！"
 	done
 
 VanceRematchGiftText:
-	text "本当に"
-	line "強い んだな！"
+	text "本当に強いんだな！"
 
-	para "なんども"
-	line "相手してくれて"
-	cont "ありがとう勉強に"
-	cont "なった。"
+	para "なんども相手して"
+	line "くれてありがとう"
+	cont "勉強にな<KOUGEKI>。"
 
-	para "そうだ！ これは"
-	line "おれい だ！"
+	para "そうだ！これは"
+	line "おれいだ！"
 	done

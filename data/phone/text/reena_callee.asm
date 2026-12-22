@@ -1,71 +1,67 @@
 ReenaAnswerPhoneText:
-	text "もしもし"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ <PLAYER>。"
-	line "なにか よう？"
+	para "ああ<PLAYER>。"
+	line "なにかよう？"
 	done
 
 ReenaAnswerPhoneDayText:
-	text "もしもし"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ <PLAYER>。"
-	line "なにか よう？"
+	para "ああ<PLAYER>。"
+	line "なにかよう？"
 	done
 
 ReenaAnswerPhoneNiteText:
-	text "もしもし"
-	line "@"
+	text "もしもし@"
 	text_ram wStringBuffer3
-	text "……"
+	text "<……>"
 
-	para "ああ <PLAYER>。"
-	line "なにか よう？"
+	para "ああ<PLAYER>。"
+	line "なにかよう？"
 	done
 
 ReenaGreetText:
-	text "おそい わよ！"
-	line "はやく でてよね！"
+	text "おそいわよ！はや"
+	line "くでてよね！"
 
-	para "わたし @"
+	para "私@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ReenaGreetDayText:
-	text "おそい わよ！"
-	line "はやく でてよね！"
+	text "おそいわよ！はや"
+	line "くでてよね！"
 
-	para "わたし @"
+	para "私@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ReenaGreetNiteText:
-	text "おそい わよ！"
-	line "はやく でてよね！"
+	text "おそいわよ！はや"
+	line "くでてよね！"
 
-	para "わたし @"
+	para "私@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 ReenaGenericText:
-	text "ねえ、きみのポケモ"
-	line "ン元気 してる？"
+	text "ねえきみの<POKEMON>"
+	line "元気してる？"
 
-	para "え？ ぜっこうちょ"
+	para "え？ぜっこうちょ"
 	line "う？ふーん…"
 
-	para "なに？ わたしの"
-	line "ポケモンの こと？"
+	para "なに？私の<POKEMON>"
+	line "のこと？"
 
-	para "あたりまえ"
-	line "でしょ！かんぺき"
-	cont "よ！"
+	para "あたりまえでしょ！"
+	line "かんぺきよ！"
 	done

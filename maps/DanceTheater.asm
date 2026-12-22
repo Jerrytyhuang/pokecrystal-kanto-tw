@@ -145,207 +145,212 @@ DanceTheaterFancyPanel:
 	jumptext DanceTheaterFancyPanelText
 
 KimonoGirlNaokoSeenText:
-	text "かわいいポケモンど"
-	line "すな"
-	cont "勝負でその姿を"
-	cont "見せておくれやす？"
+	text "かわいい<POKEMON>"
+	line "どすな勝負でその"
+	cont "すがたを見せておく"
+	cont "れやす？"
 	done
 
 KimonoGirlNaokoBeatenText:
-	text "まあ お強いのね。"
+	text "まあお強いのね。"
 	done
 
 KimonoGirlNaokoAfterBattleText:
 	text "楽しい勝負どした。"
-	line "またお会いできたら"
+	line "またおあいできたら"
 	cont "うれしいわ。"
 	done
 
 KimonoGirlSayoSeenText:
-	text "いつもポケモンと"
-	line "いっしょにおどるの。"
+	text "いつも<POKEMON>と"
+	line "いっしょにおど"
+	cont "るの。"
 
-	para "もちろんしっかり"
-	line "きたえてるんよ。"
+	para "もちろんしっか"
+	line "りきたえてるんよ。"
 	done
 
 KimonoGirlSayoBeatenText:
-	text "あら おしい！"
-	line "あと少しやったのに。"
+	text "あらおしい！あと"
+	line "すこしや<KOUGEKI>のに。"
 	done
 
 KimonoGirlSayoAfterBattleText:
-	text "おどりも"
-	line "ポケモン勝負も"
+	text "おどりも<POKEMON>"
+	line "勝負も"
 
-	para "リズム感がとっても"
-	line "大切どすえ。"
+	para "リズムかんがと<TM>"
+	line "も大切どすえ。"
 	done
 
 KimonoGirlZukiSeenText:
-	text "わたしのかんざし"
-	line "きれいやろ？"
+	text "私のかんざしきれい"
+	line "やろ？"
 
-	para "あら わたしと"
-	line "勝負してくださるの？"
+	para "あら私と勝負してく"
+	line "ださるの？"
 	done
 
 KimonoGirlZukiBeatenText:
-	text "戦えるポケモンが"
-	line "もうおりまへん……"
+	text "たたかえる<POKEMON>"
+	line "がもうおりまへ"
+	cont "ん<……>"
 	done
 
 KimonoGirlZukiAfterBattleText:
-	text "毎月かんざしの花を"
-	line "かえているんよ。"
+	text "まいつきかんざしの"
+	line "はなをかえ<WATASHI>"
+	cont "んよ。"
 	done
 
 KimonoGirlKuniSeenText:
-	text "あら かわいいお方。"
-	cont "わたしとひと勝負"
-	cont "してみまへんか？"
+	text "あらかわいいおか"
+	line "た。私とひと"
+	cont "勝負してみまへ"
+	cont "んか？"
 	done
 
 KimonoGirlKuniBeatenText:
-	text "見た目よりずっと"
+	text "みためよりずっと"
 	line "お強いのね。"
 	done
 
 KimonoGirlKuniAfterBattleText:
-	text "毎日練習して"
-	line "強いと思ってたけど"
+	text "毎日練習して強いと"
+	line "思<TM>たけど"
 
 	para "まだまだどすな。"
 	done
 
 KimonoGirlMikiSeenText:
-	text "おどりは気に入った？"
-	cont "ポケモン勝負も"
-	cont "得意どすえ。"
+	text "おどりはきに"
+	line "入<KOUGEKI>？<POKEMON>"
+	cont "勝負もとくいど"
+	cont "すえ。"
 	done
 
 KimonoGirlMikiBeatenText:
-	text "まあ 勝負でも"
-	line "お強いのどすな！"
+	text "まあ勝負でもお"
+	line "強いのどすな！"
 	done
 
 KimonoGirlMikiAfterBattleText:
-	text "おどりを見てくれる"
-	line "お客さんがいるから"
-	cont "続けていけるんよ。"
+	text "おどりをみてくれ"
+	line "るおきゃくさんが"
+	cont "いるからつづけてい"
+	cont "けるんよ。"
 
-	para "ポケモンもいつも"
-	line "はげましてくれるの。"
+	para "<POKEMON>もいつもは"
+	line "げましてくれるの。"
 	done
 
 SurfGuyNeverLeftAScratchText:
-	text "まいこさんはおどり"
-	line "だけ"
-	cont "やなくポケモン勝負"
+	text "まいこさんは"
+	line "おどりだけやなく"
+	cont "<POKEMON>勝負"
 
 	para "もすごいんよ。"
 
-	para "毎回いどんでるのに"
-	line "まったく歯が"
-	cont "たたへんのや……"
+	para "まいかいいどんで"
+	line "るのにま<KOUGEKI>くはが"
+	cont "たたへんのや<……>"
 	done
 
 SurfGuyLadGiftText:
-	text "ボウズ！まいこさん"
-	line "を"
-	cont "全員やっつけたら"
+	text "ボウズ！まいこさ"
+	line "んをぜんいんやっつ"
+	cont "けたら"
 
-	para "わしから"
-	line "プレゼントやるぞ。"
+	para "わしからプレゼント"
+	line "やるぞ。"
 	done
 
 SurfGuyLassieGiftText:
 	text "おじょうちゃん！"
-	line "まいこを"
-	cont "全員やっつけたら"
+	line "まいこをぜんいん"
+	cont "やっつけたら"
 
-	para "わしから"
-	line "プレゼントやるぞ。"
+	para "わしからプレゼント"
+	line "やるぞ。"
 	done
 
 SurfGuyLikeADanceText:
-	text "さっきの戦い方は"
-	line "まるでおどりのよう"
-	cont "だ！"
+	text "さっきのた高いか"
+	line "たはまるでおどりの"
+	cont "ようだ！"
 
-	para "めったに見られん"
-	line "すばらしいぶたいじ"
-	cont "ゃ！"
+	para "め<KOUGEKI>にみられん"
+	line "素晴らしいぶたい"
+	cont "じゃ！"
 
-	para "これをきみにやるよ。"
-	cont "えんりょせず受け取"
-	cont "れ！"
+	para "これをきみにや"
+	line "るよ。えんりょせず"
+	cont "うけとれ！"
 	done
 
 SurfGuySurfExplanationText:
-	text "それは「なみのり」。"
+	text "それは「なみの"
+	line "り」。"
 
-	para "ポケモンが水上を"
-	line "泳いで進める技じゃ。"
+	para "<POKEMON>がす以上を"
+	line "泳いですすめるわざ"
+	cont "じゃ。"
 	done
 
 SurfGuyElegantKimonoGirlsText:
-	text "わたしのポケモンも"
-	line "まいこさんみたいに"
-	cont "ゆうがだといいな…"
-	cont "…"
+	text "私の<POKEMON>もまい"
+	line "こさんみたいにゆう"
+	cont "がだといいな<……>"
 	done
 
 RhydonText:
-	text "サイドン:ゴォーン"
-	line "ゴォオオオン！"
+	text "サイドン:"
+	line "ゴォーンゴォ"
+	cont "オオオン！"
 	done
 
 DanceTheaterCooltrainerMText:
-	text "あのだんなさんいつ"
-	line "も"
-	cont "サイドンを連れてる"
-	cont "の"
+	text "あのだんなさん"
+	line "いつもサイドンを"
+	cont "つれてるの"
 
 	para "なみのりもおどりも"
-	line "できるポケモンが"
-	cont "ほしいんだって。"
+	line "できる<POKEMON>が"
+	cont "ほしいんだ<TM>。"
 
 	para "シンクロナイズドで"
-	line "も"
-	cont "させるつもりかしら？"
+	line "もさせるつもりか"
+	cont "しら？"
 	done
 
 DanceTheaterGrannyText:
-	text "まいこさんって本当"
-	line "に"
-	cont "きれいよね……"
+	text "まいこさん<TM>"
+	line "本当にきれいよ"
+	cont "ね<……>"
 
 	para "でもすごく厳しい"
-	line "けいこをしてる"
-	cont "らしいわ。"
+	line "けいこをしてるらし"
+	cont "いわ。"
 
-	para "いろんなれいぎ作法"
-	line "も"
-	cont "身につけてぶたいに"
-	cont "立つの"
+	para "いろんなれいぎさほ"
+	line "うもみにつけてぶた"
+	cont "いにたつの"
 
-	para "心から好きなら"
-	line "なんでもできるもの"
-	cont "なのよね。"
+	para "心からすきならなん"
+	line "でもできるものなの"
+	cont "よね。"
 	done
 
 DanceTheaterFancyPanelText:
-	text "花の絵がきれいに"
+	text "花のえがきれいに"
 	line "えがかれたはなやか"
-	cont "な"
-	cont "びょうぶだ。"
+	cont "なびょうぶだ。"
 	done
 
 DanceTheaterAlreadyHaveHMText:
-	text "おお もう持っ取る"
-	line "か"
-	cont "なら他の人にやるわ。"
+	text "おおもうもっとるか"
+	line "ならほかのひとにや"
+	cont "るわ。"
 	done
 
 DanceTheater_MapEvents:

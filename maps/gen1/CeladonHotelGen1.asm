@@ -15,22 +15,22 @@ CeladonHotelSuperNerdScript:
 	jumptextfaceplayer CeladonHotelSuperNerdScriptText
 
 CeladonHotelGrannyScriptText:
-	text "ポケモン？いや、"
-	line "ここは人がとまる"
+	text "<POKEMON>？いや"
+	line "<KOKO_WA>ひとがとまる"
 	cont "ホテルだよ。"
-	para "もう満室だ。"
+	para "もうまんしつだ。"
 	done
 
 CeladonHotelBeautyScriptText:
-	text "弟と"
-	line "かれしといっしょに"
+	text "おとうととか"
+	line "れしといっしょに"
 	cont "旅行なの。"
 	para "タマムシシティは"
 	line "すてきなまちね！"
 	done
 
 CeladonHotelSuperNerdScriptText:
-	text "どうして弟を"
+	text "どうしておとうとを"
 	line "つれてきたのかな？"
 	done
 CeladonHotelGen1_MapEvents:

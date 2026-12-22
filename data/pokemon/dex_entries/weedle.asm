@@ -7,4 +7,4 @@
 
 	page "ノで敵をいかくしな"
 	next "がら自分の身を守っ"
-	next "ている。@"
+	next "<WATASHI>。@"

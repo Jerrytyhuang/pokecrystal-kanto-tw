@@ -88,56 +88,60 @@ PokemonTower2FG1ChannelerScript:
 	jumptextfaceplayer PokemonTower2FG1ChannelerScriptText
 
 PokemonTower2FG1RivalText:
-	text "<RIVAL>「おい、"
-	line "<PLAYER>！ここで何"
-	cont "してるんだ？"
-	para "お前のポケモンまだ"
-	line "死んでないだろ！"
-	para "ま、気絶させるくら"
-	line "いはしてやれるけど"
-	cont "な！いくぞ、相棒！"
-	cont "」"
+	text "<RIVAL>「おい"
+	line "<PLAYER>！ここで"
+	cont "なんしてるんだ？"
+	para "おまえの<POKEMON>ま"
+	line "だしんでないだろ！"
+	para "まきぜつさせる"
+	line "暗いはしてや"
+	cont "れるけどな！"
+	cont "いくぞあいぼう！」"
 	done
 
 PokemonTower2FG1RivalWinText:
-	text "なんだと？"
-	line "このやろう！"
-	para "おれは手加減して"
-	line "やっただけだぞ！"
+	text "なんだと？このや"
+	line "ろう！"
+	para "おれはてかげんして"
+	line "や<KOUGEKI>だけだぞ！"
 	prompt
 
 PokemonTower2FG1RivalLossText:
-	text "<RIVAL>「お前の"
-	line "弱っちいポケモン"
-	cont "見せてみろよ！"
-	para "もっときたえてから"
-	line "出直してこいよな！"
-	cont "」"
+	text "<RIVAL>「お"
+	line "まえのよわっちい"
+	cont "<POKEMON>見せてみ"
+	cont "ろよ！"
+	para "もっときたえてか"
+	line "らでなおしてこいよ"
+	cont "な！」"
 	prompt
 
 PokemonTower2FG1RivalDexText:
-	text "ずかんの調子は"
-	line "どうだ、相棒？"
-	para "おれはさっきカラカ"
-	line "ラをつかまえたぜ"
+	text "ずかんのちょうしは"
+	line "どうだあいぼう？"
+	para "おれはさっき"
+	line "カラカラをつか"
+	cont "まえたぜ"
 	para "でも大人のガラガラ"
-	line "は見つからなくて"
-	cont "さ！"
-	para "もう一ひきもいない"
-	line "んじゃないか？じゃ"
-	cont "あなおれは行くぜ！"
-	para "まだまだやる事が"
+	line "はみつからなく"
+	cont "てさ！"
+	para "もういちひきもい"
+	line "ないんじゃないか？"
+	cont "じゃあなおれは"
+	cont "いくぜ！"
+	para "まだまだやることが"
 	line "たくさんあるんだ！"
 	para "あばよ！"
 	done
 
 PokemonTower2FG1ChannelerScriptText:
-	text "わしらにもあの化け"
-	line "てるゆうれいの正体"
-	cont "が分からんのだ！"
+	text "わしらにもあの"
+	line "ばけてるゆうれいの"
+	cont "しょうたいがわか"
+	cont "らんのだ！"
 	para "シルフスコープが"
-	line "あれば正体が"
-	cont "見えるかもしれん。"
+	line "あれ場所うたいが"
+	cont "みえるかもしれん。"
 	done
 PokemonTower2FGen1_MapEvents:
 	db 0, 0 ; filler

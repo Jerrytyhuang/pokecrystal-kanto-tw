@@ -74,99 +74,105 @@ PewterGymStatue:
 	jumpstd GymStatue2Script
 
 BrockIntroText:
-	text "タケシ「おお、"
-	line "ジョウト"
-	cont "からの ちょうせん"
-	cont "しゃ"
-	cont "とは めずらしいな。"
+	text "タケシ「ジョウトか"
+	line "らちょうせんとは"
+	cont "めずらしい！"
 
-	para "おれはニビジムリー"
-	line "ダー"
-	cont "タケシ だ。"
+	para "おれは"
+	line "ニビ<POKEMON>ジム"
+	cont "りーダーのタケシ！"
+	cont "いわタイプの"
+	cont "エキスパートさ！"
 
-	para "いわ タイプの"
-	line "エキスパート だ。"
+	para "ちょっとやそっとの"
+	line "こうげきじゃおれの"
+	cont "<POKEMON>たちは"
+	cont "へいきいたくもか"
+	cont "ゆくもないぜ！"
 
-	para "おれの ポケモンの"
-	line "まもりは"
-	cont "かたいぞ。"
+	para "かか<TM>こい！"
 
-	para "かんたんにはダメー"
-	line "ジを"
-	cont "あたえ られないぜ！"
+	para "かんたんには"
+	line "ダメージをあたえら"
+	cont "れないぜ！"
 
-	para "かかって こい！"
+	para "かか<TM> こい！"
 	done
 
 BrockWinLossText:
-	text "タケシ「いわのよう"
-	line "な"
-	cont "まもりを とっぱ"
-	cont "されるとは…"
+	text "タケシ「<……>"
+	line "まもりをうわまわる"
+	cont "きょうれつなこうげ"
+	cont "き<……>おれのよそう"
+	cont "以上だ<……>！"
 
-	para "おもった"
-	line "いじょうの"
-	cont "つよさ だぜ…"
+	para "さあこのバッジを"
+	line "持<TM>い<TM>くれ！"
 
 	para "この バッジを"
 	line "うけとれ！"
 	done
 
 ReceivedBoulderBadgeText:
-	text "<PLAYER>は"
-	line "グレーバッジをもら"
-	cont "った"
+	text "<PLAYER>はタケシ"
+	line "からグレーバッジを"
+	cont "もら<KOUGEKI>！"
 	done
 
 BrockBoulderBadgeText:
-	text "タケシ「<PLAY_G>、"
-	line "ありがとう。"
+	text "タケシ「ありがと"
+	line "う<PLAY_G>！いい"
+	cont "しあいができた！"
 
-	para "くやしい けど"
-	line "楽しい勝負だった"
+	para "ぼくのグレーバッジ"
+	line "できみの<POKEMON>は"
+	cont "さらに強くなるよ"
+	cont "ちょっとくやしいけ"
+	cont "どね！"
 
 	para "その グレーバッジ"
 	line "で"
-	cont "きみの ポケモンが"
+	cont "きみの <POKEMON>が"
 	cont "もっと つよくなる"
 	cont "ぞ。"
 	done
 
 BrockFightDoneText:
-	text "タケシ「世界はひろ"
-	line "く"
-	cont "きみみたいな 強い"
-	cont "トレーナーがいるん"
-	cont "だな"
+	text "タケシ「よのなかは"
+	line "広いな<……>こんなに"
+	cont "強い<TRAINER>が"
+	cont "まだまだたくさんい"
+	cont "るんだ"
 
-	para "みてろよ！"
-	line "おれも もっと"
-	cont "つよく なるぞ！"
+	para "おれももっともっと"
+	line "強い<TRAINER>に"
+	cont "なるよ！"
 	done
 
 CamperJerrySeenText:
-	text "この ジムの"
-	line "トレーナー"
-	cont "は いわタイプを"
-	cont "使って くる。"
+	text "<KOKO_WA>いわ"
+	line "<POKEMON>をあつかう"
+	cont "<TRAINER>のジム！"
 
-	para "いわタイプは"
-	line "まもりが"
-	cont "とても たかい。"
+	para "いわタイプはぼう"
+	line "ぎょりょくが高いか"
+	cont "らな！"
 
-	para "ながびく かも"
-	line "しれないが、準備は"
-	cont "いいか？"
+	para "た高いがながびく"
+	line "ぜ！かくごしろよ！"
 	done
 
 CamperJerryBeatenText:
-	text "ぜったい この勝負"
-	line "かって みせる…"
+	text "た高いはかたなく"
+	line "ちゃ<……>"
 	done
 
 CamperJerryAfterBattleText:
-	text "おい！ ジョウトの"
-	line "トレーナー！"
+	text "タケシさんは"
+	line "強いぜ！ゆだん"
+	cont "するといたいめに"
+	cont "あうぜジョウトの"
+	cont "<TRAINER>！"
 
 	para "タケシは 強いぞ。"
 	line "なめて かかると"
@@ -174,24 +180,26 @@ CamperJerryAfterBattleText:
 	done
 
 PewterGymGuideText:
-	text "未来のチャンピオン！"
-	cont "いい ちょうしだぜ！"
+	text "おーすみらいの"
+	line "チャンピオン！"
+	cont "ちょうしよさそうだ"
+	cont "なあ！"
 
-	para "カントーのジムリー"
-	line "ダー"
-	cont "に いどんでる"
-	cont "のか？"
+	para "カントーのジム"
+	line "りーダーと戦<TM>る"
+	cont "かい？"
 
-	para "ジョウトと"
-	line "おなじで"
-	cont "みんな つよくて"
-	cont "ねっしん だぜ。"
+	para "ジョウトにまけず"
+	line "おとらずてごわい"
+	cont "ヤツらだぜ！"
 	done
 
 PewterGymGuideWinText:
-	text "未来のチャンピオン！"
-	cont "ここは らくらく"
-	cont "とっぱ だな。"
+	text "さすがみらいの"
+	line "チャンピオン！"
+	cont "あぶなげないた高い"
+	cont "だ<KOUGEKI>ぜ！かんどう"
+	cont "したよいやホント！"
 
 	para "みごとな"
 	line "たたかいぶり"

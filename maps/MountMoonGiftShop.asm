@@ -20,9 +20,9 @@ MountMoonGiftShopLassScript:
 	jumptextfaceplayer MountMoonGiftShopLassText
 
 MountMoonGiftShopLassText:
-	text "お日様がしずんだら"
-	line "ピッピが遊びに来る"
-	cont "の"
+	text "おひさまがしずむと"
+	line "ピッピがあそびに"
+	cont "くるそうよ！"
 	done
 
 MountMoonGiftShop_MapEvents:

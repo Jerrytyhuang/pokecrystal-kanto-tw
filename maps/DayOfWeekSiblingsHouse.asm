@@ -21,40 +21,39 @@ DayOfWeekSiblingsHousePokedexScript:
 	end
 
 DayOfWeekSiblingsHousePokedexText1:
-	text "何か文字が"
-	line "書いてある。"
-	para "読んで見る？"
+	text "なんかもじがか"
+	line "いてある。"
+	para "よんでみる？"
 	done
 
 DayOfWeekSiblingsHousePokedexText2:
-	text "弟・妹たちへ"
-	para "わたしたちは"
-	line "トレーナーの役に立"
-	cont "つ"
-	cont "のがほこりです。"
-	para "話しかけられたら"
+	text "おとうと・いもうと"
+	line "たちへ"
+	para "私たちは<TRAINER>"
+	line "のやくにたつのが"
+	cont "ほこりです。"
+	para "はなしかけられたら"
 	line "便利な道具を"
-	cont "あげてね。"
-	cont "みんなの姉より"
+	cont "あげてね。みんなの"
+	cont "あねより"
 	para "ゲツヨより"
-	para "続きを読む？"
+	para "つづきをよむ？"
 	done
 
 DayOfWeekSiblingsHousePokedexText3:
-	text "月曜 ゲツヨ"
-	line "40番道路"
-	para "火曜 ヒコ"
-	line "29番道路"
-	para "水曜 ミズオ"
-	line "いかりの湖"
-	para "木曜 モクコ"
-	line "36番道路"
-	para "金曜 カネオ"
-	line "32番道路"
-	para "土曜 ツチオ"
-	line "フスベシティ"
-	para "日曜 ニチオ"
-	line "37番道路"
+	text "げつようゲツヨ40"
+	line "<ROUTE>"
+	para "かようヒコ29<ROUTE>"
+	para "すいようミズオいか"
+	line "りのみずうみ"
+	para "もくようモクコ36"
+	line "<ROUTE>"
+	para "きんようカネオ32"
+	line "<ROUTE>"
+	para "どよう"
+	line "ツチオフスベシティ"
+	para "にちようニチオ37"
+	line "<ROUTE>"
 	done
 
 DayOfWeekSiblingsHouse_MapEvents:

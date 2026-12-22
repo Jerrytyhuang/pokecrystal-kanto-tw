@@ -1,57 +1,52 @@
 JackAskNumber1Text:
-	text "きみの"
-	line "ちしきはすごいな！"
-	cont "すきだよ！"
+	text "きみのちしきはすご"
+	line "いな！すきだよ！"
 
-	para "勝負の コツを"
-	line "交換 しないかい？"
+	para "勝負のコツを交換し"
+	line "ないかい？"
 
-	para "いい じょうほうを"
-	line "きいたら"
-	cont "電話するよ"
+	para "いいじょうほうを"
+	line "きいたら電話するよ"
 
-	para "電話番号を教えて"
-	line "くれるかい？"
+	para "電話番号を教えてく"
+	line "れるかい？"
 	done
 
 JackAskNumber2Text:
-	text "勝負の コツを"
-	line "交換 しないかい？"
+	text "勝負のコツを交換し"
+	line "ないかい？"
 
-	para "いい じょうほうを"
-	line "きいたら"
-	cont "電話するよ"
+	para "いいじょうほうを"
+	line "きいたら電話するよ"
 
-	para "電話番号を教えて"
-	line "くれるかい？"
+	para "電話番号を教えてく"
+	line "れるかい？"
 	done
 
 JackNumberAcceptedText:
-	text "いいこと きいたら"
-	line "すぐ 電話 するよ！"
+	text "いいこときいたらす"
+	line "ぐ電話するよ！"
 	done
 
 JackNumberDeclinedText:
-	text "そうか、ざんねん"
-	line "だ。……"
+	text "そうか残念だ。<……>"
 
-	para "また ほしく"
-	line "なったらこえを"
-	cont "かけてくれよ。いつ"
-	cont "でも いいぜ！"
+	para "またほしくな<KOUGEKI>"
+	line "らこえをかけて"
+	cont "くれよ。いつでも"
+	cont "いいぜ！"
 	done
 
 JackPhoneFullText:
-	text "あれ？"
-	line "電話ちょうがいっぱ"
-	cont "いで とうろくでき"
-	cont "ないよ。"
+	text "あれ？電話帳が"
+	line "いっぱいでとうろく"
+	cont "できないよ。"
 	done
 
 JackRematchText:
-	text "やあ、まってた"
-	line "んだよ！"
+	text "やあま<TM>たん"
+	line "だよ！"
 
-	para "さっそく"
-	line "はじめよう！"
+	para "さっそくはじめ"
+	line "よう！"
 	done

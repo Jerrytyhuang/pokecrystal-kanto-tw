@@ -56,110 +56,113 @@ SSAnne2FG1RareCandy:
 	itemball RARE_CANDY
 
 TrainerSSAnne2FG1GentlemanASeenText:
-	text "若者と戦うと若返る"
-	line "気がするのさ。"
+	text "わかものと戦うと"
+	line "わかがえるきが"
+	cont "するのさ。"
 	done
 
 TrainerSSAnne2FG1GentlemanABeatenText:
-	text "いい勝負だった！"
-	line "ああ なんだか"
-	cont "若返った気分じゃ！"
+	text "いい勝負だ<KOUGEKI>！"
+	line "ああなんだかわかが"
+	cont "え<KOUGEKI>きぶんじゃ！"
 	done
 
 TrainerSSAnne2FG1GentlemanAAfterText:
-	text "15年前なら"
-	line "わしの勝ちじゃな！"
+	text "15ねんまえならわし"
+	line "のかちじゃな！"
 	done
 
 TrainerSSAnne2FG1FisherSeenText:
-	text "わしのつったものを"
+	text "わしのつ<KOUGEKI>ものを"
 	line "見せてやろう！"
 	done
 
 TrainerSSAnne2FG1FisherBeatenText:
-	text "出しづくし"
-	line "ちまった！"
+	text "だしづくしち"
+	line "ま<KOUGEKI>！"
 	done
 
 TrainerSSAnne2FG1FisherAfterText:
 	text "パーティー？"
-	para "船のパーティーは"
-	line "もう終わったぞ。"
+	para "船のパーティーはも"
+	line "う終わ<KOUGEKI>ぞ。"
 	done
 
 TrainerSSAnne2FG1GentlemanBSeenText:
-	text "強いポケモンと"
-	line "めずらしいポケモン"
+	text "強い<POKEMON>と"
+	line "めずらしい<POKEMON>"
 	done
 
 TrainerSSAnne2FG1GentlemanBBeatenText:
-	text "きみに敬意を"
-	line "表さねばならんな！"
+	text "きみにけいいをあら"
+	line "わさねばならんな！"
 	done
 
 TrainerSSAnne2FG1GentlemanBAfterText:
-	text "私は強くてめずらし"
-	line "いポケモンが好みな"
-	cont "のだ"
+	text "わたくしは強くてめ"
+	line "ずらしい<POKEMON>が"
+	cont "このみなのだ"
 	done
 
 TrainerSSAnne2FG1LassSeenText:
-	text "パーティーで"
-	line "見かけなかったね。"
+	text "パーティーでみか"
+	line "けなか<KOUGEKI>ね。"
 	done
 
 TrainerSSAnne2FG1LassBeatenText:
-	text "もっと気楽に"
+	text "もっときらくに"
 	line "いこうよ！"
 	done
 
 TrainerSSAnne2FG1LassAfterText:
-	text "あら 強いポケモン"
+	text "あら強い<POKEMON>"
 	line "ばかりですてきね！"
 	done
 
 SSAnne2FG1GentlemanFerryScriptText:
-	text "人を乗せて水の上を"
-	line "わたるポケモンを"
-	cont "見たことがあるよ！"
+	text "人をのせてみずの"
+	line "うえをわたる"
+	cont "<POKEMON>をみたこと"
+	cont "があるよ！"
 	done
 
 SSAnne2FG1GrampsScriptText:
-	text "ポケモンはいあいぎ"
-	line "りで木を切れるん"
-	cont "だ。"
+	text "<POKEMON>はいあい"
+	line "ぎりできをきれる"
+	cont "んだ。"
 	done
 
 SSAnne2FG1SafariGuyScriptText:
 	text "セキチクシティの"
 	line "サファリゾーンは？"
-	para "めずらしいポケモン"
-	line "がいっぱいいるよ！"
-	cont "！"
+	para "めずらしい<POKEMON>"
+	line "がいっぱいいる"
+	cont "よ！！"
 	done
 
 SSAnne2FG1LittleBoyScriptText:
-	text "パパも私もサファリ"
-	line "ゾーン大好きよ！"
+	text "パパもわたくしも"
+	line "サファリゾーンだい"
+	cont "すきよ！"
 	done
 
 SSAnne2FG1BrunetteScriptText:
-	text "船長さん"
-	line "顔色が悪くて"
-	cont "苦しそうだよ！"
+	text "船長さんかおいろが"
+	line "悪くてくるしそう"
+	cont "だよ！"
 	done
 
 SSAnne2FG1BeautyScriptText:
-	text "ふなよいする人も"
-	line "多いんだってさ！"
+	text "ふねよいするひとも"
+	line "おおいんだ<TM>さ！"
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "いろんな場所を旅し"
-	line "て、こんなにねむる"
-	cont "ポケモン見たことな"
-	cont "いよ！"
-	para "こんな感じかな！"
+	text "いろんな場所をたび"
+	line "してこんなにねむる"
+	cont "<POKEMON>みたこと"
+	cont "ないよ！"
+	para "こんなかんじかな！"
 	done
 SSAnne2FRoomsGen1_MapEvents:
 	db 0, 0 ; filler

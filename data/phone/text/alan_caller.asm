@@ -2,7 +2,7 @@ AlanGettingStrongerText:
 	text "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "つよくなったんだ"
+	line "強くな<KOUGEKI>んだ"
 
 	para "すべてぼくのけいさ"
 	line "んどおりさ！"
@@ -17,27 +17,26 @@ AlanDefeatedMonText:
 	text "。"
 
 	para "よしゅうしておいて"
-	line "よかったよ！"
+	line "よか<KOUGEKI>よ！"
 	done
 
 AlanLostAMonText:
-	text "そういえば昨日"
+	text "そういえばきのう"
 	line "野生の@"
 	text_ram wStringBuffer4
 	text_start
-	cont "ににげられちゃった"
+	cont "ににげられちゃ<KOUGEKI>"
 
 	para "これはけいさんちが"
-	line "いだったよ……"
+	line "いだ<KOUGEKI>よ<……>"
 	done
 
 AlanBattleRematchText:
-	text "あれからたくさんほ"
-	line "んをよんでじつりょ"
-	cont "くもあがったんだ！"
+	text "あれからたくさん"
+	line "ほんをよんで実力も"
+	cont "あが<KOUGEKI>んだ！"
 
-	para "いまぼくは"
-	line "@"
+	para "いまぼくは@"
 	text_ram wStringBuffer5
 	text "。"
 
@@ -50,11 +49,11 @@ AlanHangUpText:
 	done
 
 AlanFoundItemText:
-	text "へへへ、すてきなも"
-	line "のをひろったんだ！"
+	text "へへへすてきなもの"
+	line "をひろ<KOUGEKI>んだ！"
 
 	para "きみにあげるよ！"
-	line "よかったら@"
+	line "よか<KOUGEKI>ら@"
 	text_ram wStringBuffer5
 	text_start
 	cont "までとりにこない？"
@@ -64,8 +63,8 @@ AlanHaventPickedUpAnythingText:
 	text "まだなにもひろえて"
 	line "ないんだよね。"
 
-	para "見つけたらまた"
-	line "電話するよ。"
+	para "見つけたらまたで"
+	line "んわするよ。"
 	done
 
 AlanReminderText:
@@ -75,7 +74,7 @@ AlanReminderText:
 	para "わすれちゃうよ！@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるからね！"
+	line "でま<TM>るからね！"
 	done
 
 AlanComePickUpGiftText:
@@ -85,5 +84,5 @@ AlanComePickUpGiftText:
 	para "もらえる？@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるからね！"
+	line "でま<TM>るからね！"
 	done

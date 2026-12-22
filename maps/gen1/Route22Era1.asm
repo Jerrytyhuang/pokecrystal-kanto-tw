@@ -146,89 +146,94 @@ VictoryRoadEntranceSignEra1:
 
 
 Route22Era1LeagueSignText:
-	text "ポケモンリーグ"
-	line "ゲート"
+	text "<POKEMON>リー"
+	line "グゲート"
 	done
 
 Route22Era1RivalBeforeText:
 	text "<RIVAL>:おう！"
 	line "<PLAYER>！"
-	para "ポケモンリーグか？"
+	para "<POKEMON>リーグか？"
 	para "やめとけ！バッジも"
-	line "持ってないんだろ！"
-	para "警備員が"
-	line "通してくれないぜ！"
-	para "ところでポケモン少"
-	line "しは強くなったか？"
+	line "持<TM>ないんだろ！"
+	para "けいびいんがと"
+	line "おしてくれないぜ！"
+	para "ところで<POKEMON>"
+	line "すこしは強く"
+	cont "な<KOUGEKI>か？"
 	done
 
 Route22Era1RivalWinText:
-	text "ちっ！運が"
-	line "よかっただけだぜ！"
+	text "ちっ！うんが"
+	line "よか<KOUGEKI>だけだぜ！"
 	prompt
 
 Route22Era1RivalLossText:
-	text "<RIVAL>:なんだ"
-	line "よ？"
+	text "<RIVAL>:なん"
+	line "だよ？"
 	para "なんで2ひきも"
-	line "持ってるのかって？"
-	para "おまえもつかまえろ"
-	line "よ！"
+	line "持<TM>るのか<TM>？"
+	para "おまえもつかまえ"
+	line "ろよ！"
 	prompt
 
 Route22Era1RivalAfterText:
-	text "ポケモンリーグは強"
-	line "敵ばかりらしいぜ！"
-	para "勝ち方をちゃんと"
-	line "考えないとな！"
-	para "おまえもダラダラし"
-	line "てないで早くいけ！"
+	text "<POKEMON>リーグは"
+	line "きょうてきばか"
+	cont "りらしいぜ！"
+	para "かちかたをちゃんと"
+	line "かんがえないとな！"
+	para "おまえもダラダラ"
+	line "してないではや"
+	cont "くいけ！"
 	done
 
 Route22Era1Rival2BeforeText:
-	text "<RIVAL>:なにっ？"
-	line "<PLAYER>！こんなと"
-	cont "ころで会うとは思わ"
-	cont "なかった"
-	para "ポケモンリーグに"
+	text "<RIVAL>:な"
+	line "にっ？<PLAYER>！"
+	cont "こんなところであう"
+	cont "とはおもわなか<KOUGEKI>"
+	para "<POKEMON>リーグに"
 	line "ちょうせんするつも"
 	cont "りか？"
-	para "バッジを全部"
-	line "集めたのかよ？"
+	para "バッジを全部あ"
+	line "つめたのかよ？"
 	cont "やるじゃねえか！"
 	para "よし！じゃあ"
-	line "<PLAYER>をポケモン"
-	cont "リーグ前のうでだめ"
-	cont "しにしてやる！"
+	line "<PLAYER>を"
+	cont "<POKEMON>リーグ"
+	cont "まえのうでだめしに"
+	cont "してやる！"
 	para "いくぜ！"
 	done
 
 Route22Era1Rival2WinText:
 	text "なにっ！？"
-	para "いまのは"
-	line "うっかりだぜ！"
+	para "今のはうっか"
+	line "りだぜ！"
 	prompt
 
 Route22Era1Rival2LossText:
-	text "<RIVAL>:ハハハ"
-	line "ッ！<PLAYER>！それ"
-	cont "が全力かよ？まだま"
-	cont "だだな！"
+	text "<RIVAL>:"
+	line "ハハハッ！"
+	cont "<PLAYER>！"
+	cont "それが全力かよ？"
+	cont "まだまだだな！"
 	para "もっときたえてこい"
-	line "よ！負け犬め！"
+	line "よ！まけいぬめ！"
 	prompt
 
 Route22Era1Rival2AfterText:
-	text "いい準備運動だった"
-	line "ぜポケモンリーグへ"
-	cont "いく準備はばっちり"
-	cont "だ"
-	para "<PLAYER>、"
-	line "おまえはまだ"
-	cont "修行が足りないぜ！"
-	para "まあ自分で"
-	line "わかってるよな！"
-	cont "おれは先に行くぜ！"
+	text "いい準備うん"
+	line "どうだ<KOUGEKI>ぜ"
+	cont "<POKEMON>リーグへい"
+	cont "く準備はばっちりだ"
+	para "<PLAYER>おまえは"
+	line "まだ修行がたりな"
+	cont "いぜ！"
+	para "まあ自分でわか<TM>"
+	line "るよな！おれは"
+	cont "さきにいくぜ！"
 	cont "じゃあな！"
 	done
 Route22Era1_MapEvents:

@@ -1,80 +1,74 @@
 VanceAnswerPhoneText:
-	text "もしもし？"
-	line "オレだ、@"
+	text "もしもし？オレだ@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "おはよう、"
+	para "おはよう"
 	line "<PLAY_G>！"
 
-	para "とりポケモンは"
-	line "育てているか？"
+	para "とり<POKEMON>は"
+	line "育て<WATASHI>か？"
 	done
 
 VanceAnswerPhoneDayText:
-	text "もしもし？"
-	line "オレだ、@"
+	text "もしもし？オレだ@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 
-	para "きみのとりポケモン"
+	para "きみのとり<POKEMON>"
 	line "はおおぞらをとんで"
 	cont "るか？"
 	done
 
 VanceAnswerPhoneNiteText:
-	text "もしもし？"
-	line "オレだ、@"
+	text "もしもし？オレだ@"
 	text_ram wStringBuffer3
 	text "！"
 
-	para "こんばんは、"
-	line "<PLAY_G>！とりポケ"
-	cont "モンをかつやくさせ"
-	cont "てるか？"
+	para "こんばんは"
+	line "<PLAY_G>！とり"
+	cont "<POKEMON>をかつや"
+	cont "くさせてるか？"
 	done
 
 VanceGreetText:
-	text "おはよう、"
+	text "おはよう"
 	line "<PLAY_G>！"
 
-	para "オレだ、@"
+	para "オレだ@"
 	text_ram wStringBuffer3
-	text "！"
-	line "おはよう！"
+	text "！おはよう！"
 	done
 
 VanceGreetDayText:
-	text "やあ、<PLAY_G>！"
+	text "やあ<PLAY_G>！"
 
-	para "オレだ、@"
+	para "オレだ@"
 	text_ram wStringBuffer3
-	text "！"
-	line "おぼえてるか？"
+	text "！覚えてるか？"
 	done
 
 VanceGreetNiteText:
-	text "こんばんは、"
+	text "こんばんは"
 	line "<PLAY_G>！"
 
-	para "オレだ、@"
+	para "オレだ@"
 	text_ram wStringBuffer3
-	text "！"
-	line "いまひまか？"
+	text "！いまひまか？"
 	done
 
 VanceGenericText:
-	text "きみもポケモンも"
+	text "きみも<POKEMON>も"
 	line "元気か？"
 
 	para "オレの@"
 	text_ram wStringBuffer4
 	text_start
-	line "伝説のとりポケモン"
+	line "伝説のとり<POKEMON>"
 
-	para "ともわたりあえるほ"
-	line "どつよくなったきが"
+	para "ともわたりあえる"
+	line "ほど強くな<KOUGEKI>きが"
 	cont "するぜ"
 	done

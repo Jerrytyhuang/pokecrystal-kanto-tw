@@ -86,72 +86,72 @@ CinnabarLabFossilRoomG1Scientist2Script:
 
 CinnabarLabFossilRoomG1HiyaText:
 	text "やあやあ！"
-	para "わしはえらい"
-	line "博士じゃ！"
+	para "わしはえらい博士"
+	line "じゃ！"
 	para "ここでめずらしい"
-	line "ポケモンの化石を"
-	cont "研究し取る！"
-	para "きみ！化石を"
-	line "持っておらんか？"
+	line "<POKEMON>のかせきを"
+	cont "研究しとる！"
+	para "きみ！かせきを"
+	line "持<TM>おらんか？"
 	done
 
 CinnabarLabFossilRoomG1NoFossilText:
-	text "ないのか！"
-	line "そりゃ残念じゃ！"
+	text "ないのか！そりゃ"
+	line "残念じゃ！"
 	done
 
 CinnabarLabFossilRoomG1HelixText:
-	text "おお！それは"
-	line "カイの化石じゃ！"
-	para "ぜつめつしたポケモ"
-	line "ン オムナイトの化"
-	cont "石じゃぞ！"
+	text "おお！それはカイの"
+	line "かせきじゃ！"
+	para "ぜつめつした"
+	line "<POKEMON>オムナイト"
+	cont "のかせきじゃぞ！"
 	para "わしの復活マシンで"
-	line "そのポケモンを"
-	cont "生き返らせるぞ！"
+	line "その<POKEMON>を"
+	cont "いきかえらせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1DomeText:
-	text "おお！それは"
-	line "こうらの化石じゃ！"
+	text "おお！それはこうら"
+	line "のかせきじゃ！"
 	para "ぜつめつした"
-	line "ポケモン カブトの"
-	cont "化石じゃぞ！"
+	line "<POKEMON>カブトのか"
+	cont "せきじゃぞ！"
 	para "わしの復活マシンで"
-	line "そのポケモンを"
-	cont "生き返らせるぞ！"
+	line "その<POKEMON>を"
+	cont "いきかえらせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1AmberText:
-	text "おお！それは"
-	line "秘密のコハクじゃ！"
+	text "おお！それは秘密の"
+	line "コハクじゃ！"
 	para "ぜつめつした"
-	line "ポケモン プテラの"
-	cont "化石じゃぞ！"
+	line "<POKEMON>プテラのか"
+	cont "せきじゃぞ！"
 	para "わしの復活マシンで"
-	line "そのポケモンを"
-	cont "生き返らせるぞ！"
+	line "その<POKEMON>を"
+	cont "いきかえらせるぞ！"
 	done
 
 CinnabarLabFossilRoomG1BackToLifeText:
-	text "きみの化石が"
+	text "きみのかせきが"
 	line "復活したぞ！"
 	done
 
 CinnabarLabFossilRoomG1FullText:
-	text "手持ちのポケモンが"
+	text "てもちの<POKEMON>が"
 	line "いっぱいじゃ！"
 	done
 
 CinnabarLabFossilRoomG1ComeAgainText:
-	text "ほれ！"
-	line "またくるんじゃぞ！"
+	text "ほれ！またくるん"
+	line "じゃぞ！"
 	done
 
 CinnabarLabFossilRoomG1Scientist2Text:
-	text "ポケモンの化石を"
+	text "<POKEMON>のかせきを"
 	line "復活させるマシンを"
-	cont "研究し取るのじゃ！"
+	cont "研究しとるのじゃ！"
 	done
 CinnabarLabFossilRoomGen1_MapEvents:
 	db 0, 0 ; filler

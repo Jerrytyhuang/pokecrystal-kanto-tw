@@ -60,67 +60,65 @@ SilphCo8FG1Door1Script:
 
 
 TrainerSilphCo8FG1ASeenText:
-	text "おまえもここ"
-	line "までだな！"
+	text "おまえもここまで"
+	line "だな！"
 	done
 
 TrainerSilphCo8FG1ABeatenText:
-	text "根性が"
-	line "足りねえ！"
+	text "こんじょうがあしり"
+	line "ねえ！"
 	done
 
 TrainerSilphCo8FG1AAfterText:
-	text "引き返さねえなら"
-	line "おうえんを"
-	cont "呼ぶぞ！"
+	text "ひきかえさねえなら"
+	line "おうえんをよぶぞ！"
 	done
 
 TrainerSilphCo8FG1BSeenText:
-	text "おれたちのじゃま"
-	line "しやがって！"
+	text "おれたちのじゃまし"
+	line "やが<TM>！"
 	done
 
 TrainerSilphCo8FG1BBeatenText:
-	text "えっ？"
-	line "負けたのか？"
+	text "えっ？負けたのか？"
 	done
 
 TrainerSilphCo8FG1BAfterText:
 	text "シルフビルの"
-	line "迷路はどうだ？"
-	cont "おもしろいだろ？"
+	line "めいろはどうだ？"
+	cont "面白いだろ？"
 	done
 
 TrainerSilphCo8FG1CSeenText:
-	text "おれはロケット"
-	line "4兄弟の一人だ！"
+	text "おれはロケット4"
+	line "兄弟の一人だ！"
 	done
 
 TrainerSilphCo8FG1CBeatenText:
-	text "ううっ！"
-	line "兄弟たちよ！"
+	text "ううっ！兄弟た"
+	line "ちよ！"
 	done
 
 TrainerSilphCo8FG1CAfterText:
-	text "あとはほかの"
-	line "兄弟に任せたぜ！"
+	text "あとはほかの兄弟に"
+	line "まかせたぜ！"
 	done
 
 SilphCo8FG1SilphWorkerMScriptText:
 	text "シルフカンパニーは"
-	line "もうおしまい"
-	cont "なのかしら……"
+	line "もうおしまいなのか"
+	cont "しら<……>"
 	done
 
 SilphCo8FG1SilphWorkerMScriptAfterText:
-	text "助けてくれて"
-	line "ありがとう！"
+	text "たすけてくれてあり"
+	line "がとう！"
 	done
 
 SilphCo8FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキーで"
-	line "ドアが開いた！"
+	para "カードキーでドアが"
+	line "ひらいた！"
 	done
 
 SilphCo8FG1NeedCardKeyText:

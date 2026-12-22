@@ -1,29 +1,24 @@
 DerekCheekPinchingText:
-	text "きいてくれ。ぼくの"
-	line "@"
+	text "聞いてくれ。ぼくの@"
 	text_ram wStringBuffer4
 	text_start
 	para "のほっぺをつねると"
-	line "うれしそうにわらう"
-	cont "んだ"
+	line "うれしそうにわら"
+	cont "うんだ"
 
 	para "でもほかのひとには"
-	line "ぜったいわらわな"
-	cont "い。"
+	line "絶対わらわない。"
 
-	para "ぼくはとくべつなん"
-	line "だ。"
+	para "ぼくは特別なんだ。"
 	done
 
 DerekDefeatedMonText:
 	text "そういえばこのまえ"
-	line "ピカチュウが野生の"
-	cont "@"
+	line "ピカチュウが野生の@"
 	text_ram wStringBuffer4
 	text "！"
 
-	para "をたおしたんだ！"
-	line "@"
+	para "をたおしたんだ！@"
 	text_ram wStringBuffer4
 	text "だぞ！"
 
@@ -31,21 +26,22 @@ DerekDefeatedMonText:
 	line "か？ねえ？"
 
 	para "ぼくのピカチュウは"
-	line "さいこうだ！世界い"
-	cont "ちなんだ！"
+	line "最高だ！世界いちな"
+	cont "んだ！"
 	done
 
 DerekLostAMonText:
-	text "さっき野生のポケモ"
-	line "ンをみかけた。@"
+	text "さっき野生の"
+	line "<POKEMON>をみか"
+	cont "けた。@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "でもかわいくなかっ"
-	line "たからほっといた"
-	cont "よ。……"
+	para "でもかわいくな"
+	line "か<KOUGEKI>からほっと"
+	cont "いたよ。<……>"
 
-	para "ポケモンはかわいく"
+	para "<POKEMON>はかわいく"
 	line "なきゃダメだ！ごう"
 	cont "かくできないね。"
 	done
@@ -56,24 +52,25 @@ DerekHangUpText:
 	done
 
 DerekBugCatchingContestText:
-	text "おぼえてる？今日は"
-	line "むしとりたいかいだ"
-	cont "よ。"
+	text "覚えてる？今日は"
+	line "むしとり大会だよ。"
 
-	para "きみもでるんだろ"
-	line "う？"
+	para "きみもでるんだ"
+	line "ろう？"
 
 	para "ぼくもピカチュウを"
-	line "つれていってかわい"
-	cont "さをじまんするん"
-	cont "だ。"
+	line "つれてい<TM>か"
+	cont "わいさをじまんする"
+	cont "んだ。"
 	done
 
 DerekFoundItemText:
-	text "きんのたまをきみに。"
+	text "きんのたまを"
+	line "きみに。"
 
-	para "あげたいんだ。ピカ"
-	line "チュウのだいこうぶ"
+	para "あげたいんだ。"
+	line "ピカチュウのだい"
+	cont "こうぶ"
 
 	para "つなんだよ。きみの"
 	line "ピカチュウにも"
@@ -83,10 +80,10 @@ DerekLetsGetTogetherText:
 	text "きっときにいるよ！"
 	line "元気かい？"
 
-	para "こんどあつまってお"
+	para "こんどあつま<TM>お"
 	line "たがいのピカチュウ"
-	cont "をじまんしあおう"
-	cont "よ！"
+	cont "をじまんしあお"
+	cont "うよ！"
 	done
 
 DerekComePickUpText:
@@ -95,8 +92,8 @@ DerekComePickUpText:
 	para "ぼくは@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるよ。"
+	line "でま<TM>るよ。"
 
-	para "いつでもとりにきて"
-	line "いいからね。"
+	para "いつでもとりに"
+	line "きていいからね。"
 	done

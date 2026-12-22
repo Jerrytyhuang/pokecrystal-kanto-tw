@@ -71,82 +71,91 @@ Route12HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_12_HIDDEN_ELIXER
 
 FisherMartinSeenText:
-	text "つりも ポケモンも"
-	line "にんたいが"
-	cont "大事だ。"
+	text "つりはにんたい"
+	line "<POKEMON>もに"
+	cont "んたい！"
 	done
 
 FisherMartinBeatenText:
-	text "うわぁぁ！"
+	text "にんにん！"
 	done
 
 FisherMartinAfterBattleText:
-	text "きが みじかくて"
-	line "つりに むかないな"
-	cont "…"
+	text "たんきなボクには"
+	line "つりはむいてないの"
+	cont "かも<……>"
 	done
 
 FisherStephenSeenText:
-	text "ラジオを"
-	line "ききながら"
-	cont "つるのは"
-	cont "さいこうだ。"
+	text "つりしながら"
+	line "ラジオにみみをか"
+	cont "たむけるしあわせ！"
 	done
 
 FisherStephenBeatenText:
-	text "ラジオの せいで"
-	line "きが ちったよ！"
+	text "ラジオききながら"
+	line "だ<KOUGEKI>から<……>だか"
+	cont "ら負けたんだよ！"
 	done
 
 FisherStephenAfterBattleText:
-	text "カントーの"
-	line "ラジオは"
-	cont "ばんぐみがゆたかだ"
-	cont "ろ。"
+	text "カントーのラジオ"
+	line "ほうそうきいたこと"
+	cont "ある？いろんなばん"
+	cont "ぐみや<TM>るよ"
 	done
 
 FisherBarneySeenText:
-	text "せいかつで 一番"
-	line "大事な ものは？"
+	text "にちじょうの生活で"
+	line "大切なものなー"
+	cont "んだ？"
 	done
 
 FisherBarneyBeatenText:
-	text "答えは すぐだ！"
+	text "こたえはこのあと"
+	line "すぐ！"
 	done
 
 FisherBarneyAfterBattleText:
-	text "やっぱり 電気が"
-	line "一番 大事だな。"
+	text "ボクはやっぱりで"
+	line "んきだと思うんだ"
 
-	para "発電所がとまると"
-	line "みんな おおさわぎ"
-	cont "だ。"
+	para "じゃなか<KOUGEKI>ら"
+	line "発電所がうごか"
+	cont "ない暗いであんなに"
+	cont "みんながあわてたり"
+	cont "しないよ"
 	done
 
 FisherKyleSeenText:
-	text "おぼえて いるか？"
+	text "きみは覚え<WATASHI>"
+	line "か<……>！？"
 	done
 
 FisherKyleBeatenText:
-	text "本当におぼえてる？"
+	text "覚えてるのかー！？"
 	done
 
 FisherKyleAfterBattleText:
-	text "さおに ひきが くる"
-	line "あの しゅんかん…"
+	text "<POKEMON>がつれると"
+	line "きのあのさおをつた"
+	cont "わるてごたえ！つり"
+	cont "のだいごみだよね！"
 
 	para "つりびと に は"
 	line "たまらない ぜ！"
 	done
 
 Route12SignText:
-	text "12ばん 道路"
+	text "<KOKO_WA>12ばん道路き"
+	line "た<……>シオンタウン"
 
 	para "きた シオンタウン"
 	done
 
 FishingSpotSignText:
-	text "つり スポット"
+	text "<KOKO_WA>つりの"
+	line "めいしょ"
 	done
 
 Route12_MapEvents:

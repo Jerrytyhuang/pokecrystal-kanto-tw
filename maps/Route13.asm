@@ -78,105 +78,115 @@ Route13HiddenCalcium:
 	hiddenitem CALCIUM, EVENT_ROUTE_13_HIDDEN_CALCIUM
 
 PokefanmAlexSeenText:
-	text "けだかいポケモンの"
-	line "まえにひざまずけ！"
+	text "わがはいのいげん"
+	line "たっぷりの<POKEMON>"
+	cont "たちにひれふすが"
+	cont "よい！"
 	done
 
 PokefanmAlexBeatenText:
-	text "おうけをわらうのか！"
+	text "むっむねん<……>"
 	done
 
 PokefanmAlexAfterBattleText:
-	text "いつかおうさまに"
-	line "なりたいとおもわな"
-	cont "い？"
+	text "おとことしてうまれ"
+	line "たからにはおうさま"
+	cont "にな<TM>みたいだろ"
 	done
 
 PokefanmJoshuaSeenText:
-	text "うふふ！かわいい"
-	line "ピカチュウぐんだん"
-	cont "と？"
+	text "うふふふふっ！"
+	line "ピカチュウたちと"
+	cont "勝負しない？"
 	done
 
 PokefanmJoshuaBeatenText:
-	text "ピ、ピカチュウ！"
+	text "ピッピカチュウ"
+	line "がっ！"
 	done
 
 PokefanmJoshuaAfterBattleText:
-	text "いろいろもってるけ"
-	line "ど"
-	cont "ピカチュウが一番！"
+	text "キミはたくさん"
+	line "<POKEMON>を持<TM>"
+	cont "いるみたいだけど"
+	cont "やっぱりピカチュウ"
+	cont "が最高！"
 	done
 
 BirdKeeperPerrySeenText:
-	text "すばやさはとりポケ"
-	line "モン"
-	cont "の一番のとくちょう"
+	text "すばやいうごきが"
+	line "とり<POKEMON>のと"
+	cont "くちょうさ！"
 	done
 
 BirdKeeperPerryBeatenText:
-	text "スピードでまけた…"
-	line "…"
+	text "素早さで負けて"
+	line "いる！？このオレ"
+	cont "がっ！？"
 	done
 
 BirdKeeperPerryAfterBattleText:
-	text "きみのポケモン"
-	line "よくそだってるね。"
+	text "すばらしくきたえ"
+	line "られてるねキミの"
+	cont "<POKEMON>たちは！"
 	done
 
 BirdKeeperBretSeenText:
-	text "ぼくのポケモンみて"
-	line "よ！"
-	cont "このつやとはねをさ。"
+	text "みろよボクの"
+	line "<POKEMON>！"
+	cont "素晴らしいいろと"
+	cont "ツヤだろう！"
 	done
 
 BirdKeeperBretBeatenText:
-	text "くそっ！まだたりな"
-	line "い！"
+	text "くそーっ！かなわな"
+	line "いのかっ！"
 	done
 
 BirdKeeperBretAfterBattleText:
-	text "ていれをしてあげる"
-	line "と"
-	cont "ポケモンはよろこぶ"
-	cont "よ。"
+	text "ていれをしてキレイ"
+	line "にすると<POKEMON>も"
+	cont "よろこぶよね！"
 	done
 
 HikerKennySeenText:
-	text "イワヤマトンネルで"
-	line "イワークをつかまえ"
-	cont "るぞ"
+	text "イワヤマトンネルへ"
+	line "いこうかなイワーク"
+	cont "をつかまえにね！"
 	done
 
 HikerKennyBeatenText:
-	text "まけちゃった……"
+	text "負けたっ！"
 	done
 
 HikerKennyAfterBattleText:
-	text "ちけいはかわらない"
-	line "よう"
-	cont "にみえてすこしずつ"
-	cont "かわっていくのさ。"
+	text "自然のちけい<TM>"
+	line "いつもおなじみたい"
+	cont "だけど"
 	done
 
 Route13TrainerTipsText:
-	text "おとくなじょうほう"
+	text "<……>おとくなけいじ"
+	line "ばん！"
 
-	para "ほら！このはしらの"
-	line "ひだりがわをみて！"
+	para "そこそこ！くいをは"
+	line "さんで左がわ"
 	done
 
 Route13SignText:
-	text "13ばん道路"
+	text "<KOKO_WA>13ばん道路き"
+	line "た<……>サイレンズブ"
+	cont "りッジ"
 
 	para "きた ちんもくのは"
 	line "し"
 	done
 
 Route13DirectionsSignText:
-	text "きた シオンタウン"
-	line "にし セキチクシテ"
-	cont "ィ"
+	text "きた<……>"
+	line "シオンタウン"
+	cont "にし<……>"
+	cont "セキチクシティ"
 	done
 
 Route13_MapEvents:

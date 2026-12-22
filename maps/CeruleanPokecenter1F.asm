@@ -23,12 +23,12 @@ CeruleanPokecenter1FGymGuideScript:
 	jumptextfaceplayer CeruleanPokecenter1FGymGuideText
 
 CeruleanPokecenter1FSuperNerdText:
-	text "戦うならやっぱり"
-	line "ずっとそだてた"
-	cont "ポケモンがいいな。"
+	text "戦うならやっぱ"
+	line "りずっと育てた"
+	cont "<POKEMON>がいいな。"
 
-	para "つかまえたてより"
-	line "すこしよわくてもね。"
+	para "つかまえたてよりす"
+	line "こし弱くてもね。"
 	done
 
 CeruleanPokecenter1FSuperNerdText_Mobile:
@@ -42,11 +42,12 @@ CeruleanPokecenter1FSuperNerdText_Mobile:
 
 CeruleanPokecenter1FGymGuideText:
 	text "リニアは500キロも"
-	line "スピードがでるから"
-	cont "あっというまに"
+	line "スピードがでるか"
+	cont "らあっというまに"
 
-	para "ジョウトにいけるぞ！"
-	cont "べんりになったよな！"
+	para "ジョウトにいける"
+	line "ぞ！便利にな<KOUGEKI>"
+	cont "よな！"
 	done
 
 CeruleanPokecenter1F_MapEvents:

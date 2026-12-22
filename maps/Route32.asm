@@ -546,81 +546,77 @@ Route32CooltrainerMText_WhatsTheHurry:
 
 Route32CooltrainerMText_AideIsWaiting:
 	text "<PLAYER>だな？"
-	para "メガネをかけた人が"
-	line "探していたぞ。"
+	para "メガネをかけたひと"
+	line "が探していたぞ。"
 	para "自分でみにいけ。"
-	line "ポケモンセンターで"
-	cont "まっているぞ。"
+	line "<POKEMON>センターで"
+	cont "まっ<WATASHI>ぞ。"
 	done
 
 Route32CooltrainerMText_UnusedSproutTower:
 	text "マダツボミのとうに"
-	line "は"
-	cont "いったのか？"
-	para "キキョウシティにき"
-	line "たら"
-	cont "みんなそこで"
-	cont "しゅぎょうするんだ。"
-	para "トレーナーのきほん"
-	line "だ。"
-	cont "マダツボミのとうへ"
-	cont "いくといいぞ！"
+	line "入<KOUGEKI>のか？"
+	para "キキョウシティに"
+	line "きたらみんなそこで"
+	cont "修行するんだ。"
+	para "<TRAINER>のきほん"
+	line "だ。マダツボミのと"
+	cont "うへいくといいぞ！"
 	done
 
 Route32CooltrainerMText_VioletGym:
-	text "ポケモンジムには"
-	line "いったのか？"
-	para "おまえとポケモンの"
-	line "力をためすところだ"
-	para "トレーナーの"
-	line "とうりゅうもんさ！"
+	text "<POKEMON>ジムに"
+	line "入<KOUGEKI>のか？"
+	para "おまえと<POKEMON>の"
+	line "ちからをためすと"
+	cont "ころだ"
+	para "<TRAINER>のと"
+	line "うりゅうもんさ！"
 	done
 
 Route32CooltrainerMText_HaveThisSeed:
-	text "いいポケモンだな。"
+	text "いい<POKEMON>だな。"
 	line "キキョウのあたりで"
-	para "しっかりきたえた"
-	line "みたいだな。"
-	para "ジムのしゅぎょうが"
-	line "やくだったんだろう。"
-	para "これをやろう、"
+	para "しっかりきたえたみ"
+	line "たいだな。"
+	para "ジムの修行がや"
+	line "くだ<KOUGEKI>んだろう。"
+	para "これをやろう"
 	line "キキョウの記念だ。"
 	para "くさタイプのわざが"
-	line "つよくなるぞ。"
+	line "強くなるぞ。"
 	done
 
 Route32CooltrainerMText_ExperiencesShouldBeUseful:
-	text "キキョウでのけいけ"
-	line "んは"
-	cont "これからのたびの"
-	cont "やくにたつだろう。"
+	text "キキョウでの"
+	line "けいけんはこれか"
+	cont "らのたびのやくに"
+	cont "たつだろう。"
 	done
 
 Text_MillionDollarSlowpokeTail:
 	text "おいしくてえいよう"
-	line "な"
-	cont "ヤドンのシッポは"
+	line "なヤドンのシッポは"
 	cont "いかがかな？"
-	para "いまだけなんと"
+	para "今だけなんと"
 	line "1000000えんだ！"
 	para "ほしいだろう？"
 	done
 
 Text_ThoughtKidsWereLoaded:
-	text "ちっ！いまのガキは"
-	line "かねもちだとおもっ"
-	cont "たが"
+	text "ちっ！今のガキはか"
+	line "ねもちだと思<KOUGEKI>が"
 	done
 
 Text_RefusedToBuySlowpokeTail:
-	text "いらないって？"
+	text "いらない<TM>？"
 	line "ならあっちへいけ。"
-	cont "しっ、しっ！"
+	cont "しっしっ！"
 	done
 
 FisherJustinSeenText:
 	text "うわあっ！"
-	para "さかながにげたぞ！"
+	para "魚がにげたぞ！"
 	done
 
 FisherJustinBeatenText:
@@ -628,84 +624,80 @@ FisherJustinBeatenText:
 	done
 
 FisherJustinAfterText:
-	text "れいせい、"
-	line "ちんちゃく…"
-	cont "つりとポケモンの"
-	cont "しんずいはおなじだ。"
+	text "れいせいちんちゃ"
+	line "く…つりと<POKEMON>"
+	cont "のしんずいはおな"
+	cont "じだ。"
 	done
 
 FisherRalph1SeenText:
-	text "つりもポケモンも"
-	line "どっちもとくいなん"
-	cont "だ。"
-	para "子供には"
-	line "まけないぞ！"
+	text "つりも<POKEMON>も"
+	line "どっちもとくいな"
+	cont "んだ。"
+	para "子供にはまけな"
+	line "いぞ！"
 	done
 
 FisherRalph1BeatenText:
-	text "ちっ！"
-	line "あせりすぎたか……"
+	text "ちっ！あせりすぎた"
+	line "か<……>"
 	done
 
 FisherRalphAfterText:
 	text "つりはいっしょうの"
 	line "じょうねつだ。"
-	para "ポケモンはいっしょ"
-	line "うの"
-	cont "友達だ！"
+	para "<POKEMON>はいっしょ"
+	line "うの友達だ！"
 	done
 
 FisherRalphSwarmText:
-	text "いち、に、さん……"
+	text "いちにさん<……>"
 	line "わはははは！"
 	cont "だいりょうだ！"
 	cont "もうまんぞくだ！"
-	para "ぼうず、"
-	line "すきなだけつって"
-	cont "いいぞ！"
+	para "ぼうずすきなだけ"
+	line "つ<TM>いいぞ！"
 	done
 
 Route32UnusedFisher1SeenText: ; unreferenced
-	text "おなじポケモンばっ"
-	line "かり"
-	cont "つれるんだよな……"
-	para "勝負をしたら"
-	line "うんが変わるかも。"
+	text "おなじ<POKEMON>ばっ"
+	line "かりつれるんだよ"
+	cont "な<……>"
+	para "勝負をしたらうんが"
+	line "かわるかも。"
 	done
 
 Route32UnusedFisher1BeatenText: ; unreferenced
-	text "最近ぜんぜん"
-	line "ダメだなあ……"
+	text "最近ぜんぜんダメ"
+	line "だなあ<……>"
 	done
 
 Route32UnusedFisher1AfterText: ; unreferenced
-	text "なんでとなりの人は"
-	line "いつもいいポケモン"
-	cont "を"
-	cont "つれるんだろう？"
+	text "なんでとなりの"
+	line "ひとはいつもいい"
+	cont "<POKEMON>をつれるん"
+	cont "だろう？"
 	done
 
 Route32UnusedFisher2SeenText: ; unreferenced
-	text "おう、今日は"
-	line "ツイてるぞ。"
-	cont "ぼうず、勝負だ！"
+	text "おう今日はツイてる"
+	line "ぞ。ぼうず勝負だ！"
 	done
 
 Route32UnusedFisher2BeatenText: ; unreferenced
-	text "うむ。"
-	line "こんかいはふうんか。"
+	text "うむ。今回はふう"
+	line "んか。"
 	done
 
 Route32UnusedFisher2AfterText: ; unreferenced
-	text "いいポケモンをつる"
-	line "には"
-	cont "いいつりざおが"
-	cont "ひつようなんだ。"
+	text "いい<POKEMON>をつる"
+	line "にはいいつりざおが"
+	cont "必要なんだ。"
 	done
 
 FisherHenrySeenText:
-	text "ぼくのポケモン？"
-	line "いまつったばかりさ！"
+	text "ぼくの<POKEMON>？い"
+	line "まつ<KOUGEKI>ばかりさ！"
 	done
 
 FisherHenryBeatenText:
@@ -713,17 +705,16 @@ FisherHenryBeatenText:
 	done
 
 FisherHenryAfterText:
-	text "つったばかりの"
-	line "ポケモンは"
-	cont "ちゃんとそだてたや"
-	cont "つに"
-	cont "かなわないんだね。"
+	text "つ<KOUGEKI>ばかりの"
+	line "<POKEMON>はちゃんと"
+	cont "育てたやつにか"
+	cont "なわないんだね。"
 	done
 
 YoungsterAlbertSeenText:
 	text "みないかおだね。"
 	para "自分のこと強いと"
-	line "おもってるのか？"
+	line "思<TM>るのか？"
 	done
 
 YoungsterAlbertBeatenText:
@@ -731,168 +722,164 @@ YoungsterAlbertBeatenText:
 	done
 
 YoungsterAlbertAfterText:
-	text "すきなポケモンで"
-	line "さい今日になるんだ。"
-	para "みんなが使ってる"
+	text "すきな<POKEMON>で"
+	line "最強になるんだ。"
+	para "みんながつか<TM>る"
 	line "強いだけのやつは"
 	cont "つかわないぞ。"
 	done
 
 YoungsterGordonSeenText:
 	text "草むらですごい"
-	line "ポケモンを見つけた"
+	line "<POKEMON>を見つけた"
 	cont "んだ！"
-	para "ぜったいかてると"
-	line "おもうんだ！"
+	para "絶対かてると思う"
+	line "んだ！"
 	done
 
 YoungsterGordonBeatenText:
-	text "くそっ。"
-	line "かてるとおもったの"
-	cont "に。"
+	text "くそっ。かてると"
+	line "思<KOUGEKI>のに。"
 	done
 
 YoungsterGordonAfterText:
 	text "草むらはくっつくも"
-	line "の"
-	cont "がいっぱい"
-	cont "なんだよね。"
+	line "のがいっぱいなんだ"
+	cont "よね。"
 	done
 
 CamperRolandSeenText:
-	text "そのめつき……"
-	line "おもしろいな。"
+	text "そのめつき<……>"
+	line "面白いな。"
 	done
 
 CamperRolandBeatenText:
-	text "うーん……"
-	line "がっかりだ。"
+	text "うーん<……>がっか"
+	line "りだ。"
 	done
 
 CamperRolandAfterText:
 	text "勝負したくないなら"
-	line "めをあわせない"
-	cont "ことだね。"
+	line "めをあわせないこと"
+	cont "だね。"
 	done
 
 PicnickerLiz1SeenText:
-	text "うんうん。"
-	line "そうそう、"
-	cont "それできいた？……"
-	para "え？勝負？"
-	line "電話ちゅうなのよ。"
-	para "まあいいわ。"
-	line "てみじかにしてよね。"
+	text "うんうん。そうそう"
+	line "それできいた？<……>"
+	para "え？勝負？でんわ"
+	line "ちゅうなのよ。"
+	para "まあいいわ。てみじ"
+	line "かにしてよね。"
 	done
 
 PicnickerLiz1BeatenText:
-	text "もうっ！"
-	line "うっぷんばらしを"
-	cont "しなきゃ！"
+	text "もうっ！うっぷんば"
+	line "らしをしなきゃ！"
 	done
 
 PicnickerLiz1AfterText:
-	text "たのしくおしゃべり"
+	text "楽しくおしゃべり"
 	line "してたのに。"
 	done
 
 BirdKeeperPeterSeenText:
 	text "そのバッジ！"
-	line "キキョウのものだな！"
-	para "ハヤトにかてたのか？"
+	line "キキョウのもの"
+	cont "だな！"
+	para "ハヤトにかてた"
+	line "のか？"
 	done
 
 BirdKeeperPeterBeatenText:
 	text "自分のじゃくてんが"
-	line "わかったぞ。"
+	line "わか<KOUGEKI>ぞ。"
 	done
 
 BirdKeeperPeterAfterText:
-	text "キキョウジムでもっ"
-	line "と"
-	cont "きたえなおすよ。"
+	text "キキョウジムで"
+	line "もっときたえなお"
+	cont "すよ。"
 	done
 
 Route32UnusedText: ; unreferenced
 	text "つりびとのじゃまを"
-	line "して"
-	cont "おこられちゃった"
-	cont "んだよ……"
+	line "しておこられ"
+	cont "ちゃ<KOUGEKI>んだよ<……>"
 	done
 
 Text_RoarIntro:
-	text "ガオーッ！"
-	line "おれがほえるとみん"
-	cont "な"
-	cont "にげていくんだ！"
-	para "でもおまえは"
-	line "よってきた！"
-	para "うれしいぞ！"
-	line "これをやるよ！"
+	text "ガオーッ！おれが"
+	line "ほえるとみんなに"
+	cont "げていくんだ！"
+	para "でもおまえはよ<TM>"
+	line "きた！"
+	para "うれしいぞ！これを"
+	line "やるよ！"
 	done
 
 Text_RoarOutro:
-	text "ガオーッ！"
-	line "これがほえるだ！"
+	text "ガオーッ！これが"
+	line "ほえるだ！"
 	para "いいほえかたなら"
-	line "ポケモンだって"
-	cont "にげていくぞ！"
+	line "<POKEMON>だ<TM>に"
+	cont "げていくぞ！"
 	done
 
 MeetFriedaText:
-	text "カネコ:イェーイ！"
-	line "今日はきん曜日！"
-	para "あたしはきん曜日の"
+	text "カネコ：イェーイ！"
+	line "今日は金曜日！"
+	para "あたしは金曜日の"
 	line "カネコよ！"
 	para "よろしくね！"
 	done
 
 FriedaGivesGiftText:
-	text "どくバリをあげるね！"
+	text "どくバリをあげ"
+	line "るね！"
 	done
 
 FriedaGaveGiftText:
-	text "カネコ:どくタイプ"
-	line "の"
-	cont "わざを使うポケモン"
-	cont "に"
-	cont "もたせてね。"
+	text "カネコ：どく"
+	line "タイプのわざを"
+	cont "つかう<POKEMON>にも"
+	cont "たせてね。"
 	para "おおっ！"
 	para "すごいわよ！"
 	para "どくタイプのわざが"
-	line "びっくりするくらい"
-	cont "つよくなるの！"
+	line "びっくりする暗い"
+	cont "強くなるの！"
 	done
 
 FriedaFridayText:
-	text "カネコ:やっほー！"
+	text "カネコ：やっほー！"
 	line "なん曜日がすき？"
-	para "あたしはきん曜日！"
-	line "ぜったいに！"
-	para "ステキだと"
-	line "おもわない？"
+	para "あたしは金曜日！"
+	line "絶対に！"
+	para "ステキだとおも"
+	line "わない？"
 	done
 
 FriedaNotFridayText:
-	text "カネコ:今日って"
-	line "きん曜日じゃないの？"
-	para "きん曜日じゃないと"
+	text "カネコ：きょう<TM>"
+	line "金曜日じゃないの？"
+	para "金曜日じゃないと"
 	line "たいくつだわ！"
 	done
 
 Route32SignText:
-	text "32ばん道路"
+	text "32<ROUTE>"
 	para "キキョウーヒワダ"
 	done
 
 Route32RuinsSignText:
 	text "アルフのいせき"
-	line "ひがしぐち"
+	line "東ぐち"
 	done
 
 Route32UnionCaveSignText:
-	text "このさきつながりの"
-	line "どう"
+	text "このさきつなが"
+	line "りのどう"
 	done
 
 Route32_MapEvents:

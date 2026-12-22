@@ -129,131 +129,123 @@ SilphCo11FG1Door1Script:
 
 
 SilphCo11FG1BeautyScriptText:
-	text "ひしょ:みんなを"
-	line "たすけて くれて"
-	cont "ありがとう！"
-	para "あなたの 勇気に"
-	line "かんどう したわ。"
+	text "ひしょ：みんなをた"
+	line "すけてくれてありが"
+	cont "とう！"
+	para "あなたの勇気にか"
+	line "んどうしたわ。"
 	done
 
 TrainerSilphCo11FG1BSeenText:
 	text "とまれ！ボスと"
-	line "約束 はあるか？"
+	line "約束はあるか？"
 	done
 
 TrainerSilphCo11FG1BBeatenText:
-	text "ぎゃあ！"
-	line "やられた！"
+	text "ぎゃあ！やられた！"
 	done
 
 TrainerSilphCo11FG1BAfterText:
-	text "きを つけろよボス"
-	line "は強いポケモンがす"
-	cont "き なんだ！"
+	text "きをつけろよボスは"
+	line "強い<POKEMON>が"
+	cont "すきなんだ！"
 	done
 
 SilphCo11FG1PresidentText:
-	text "しゃちょう:シルフ"
-	line "を救ってくれて感謝"
-	cont "する！"
-	para "危機を救われた事"
-	line "わしは いっしょう"
+	text "社長：シルフを"
+	line "すく<TM>くれてか"
+	cont "んしゃする！"
+	para "ききをすくわれたこ"
+	line "とわしはいっしょう"
 	cont "わすれんぞ！"
 	para "ぜひともおれいを"
 	line "させてくれ！"
-	para "わしは"
-	line "かねもちだ！なんで"
-	cont "も やれるぞ！さあ"
-	cont "これだ！"
-	para "これで どうじゃ？"
-	line "うけとって くれ！"
+	para "わしはかねもちだ！"
+	line "なんでもやれるぞ！"
+	cont "さあこれだ！"
+	para "これでどうじゃ？"
+	line "うけと<TM>くれ！"
 	done
 
 SilphCo11FG1MasterBallText:
-	text "しゃちょう:それは"
-	line "どこにも"
-	cont "うっていないしろも"
-	cont "の じゃ！"
-	para "秘密に"
-	line "かいはつしたマス"
-	cont "ターボール試作品！"
-	para "どんな"
-	line "ポケモンでも必ずつ"
-	cont "かまえられる！"
-	para "使う ときはこっそ"
-	line "り つかえよ。"
+	text "社長：それはどこに"
+	line "もう<TM>いないしろ"
+	cont "ものじゃ！"
+	para "秘密にかいはつした"
+	line "マスターボールしさ"
+	cont "くひん！"
+	para "どんな<POKEMON>で"
+	line "もかならずつか"
+	cont "まえられる！"
+	para "使うときはこっそり"
+	line "つかえよ。"
 	done
 
 SilphCo11FG1JJText1:
-	text "そこで とまれ"
-	line "こぞう！"
+	text "そこでとまれこ"
+	line "ぞう！"
 	done
 
 SilphCo11FG1JJText2:
-	text "わしらの"
-	line "ボスはいま"
-	cont "かいぎちゅうだ！"
-	para "じゃまを"
-	line "しないほうが"
-	cont "みのためだぞ！"
+	text "わしらのボスはいま"
+	line "かいぎちゅうだ！"
+	para "じゃまをしないほう"
+	line "がみのためだぞ！"
 	done
 
 SilphCo11FG1JJText3:
-	text "また"
-	line "こうなったか…"
+	text "またこうな<KOUGEKI>か…"
 	prompt
 
 SilphCo11FG1JJText4:
-	text "ロケット団は"
-	line "光の はやさで"
-	cont "とびさった！"
+	text "<ROCKET>は光のは"
+	line "やさでとびさ<KOUGEKI>！"
 	para "やなかんじ…"
 	done
 
 SilphCo11FG1GiovanniText:
-	text "おお <PLAYER>！"
-	line "また あったな！"
-	para "いま しゃちょうと"
-	line "大事な"
-	cont "しょうだんのさい"
-	cont "ちゅう なんだ。"
-	para "大人の じじょうに"
-	line "子供は でるな…"
+	text "おお<PLAYER>！"
+	line "またあ<KOUGEKI>な！"
+	para "今社長とだいじ"
+	line "なしょうだんの"
+	cont "さいちゅうなんだ。"
+	para "大人のじじょうに"
+	line "子供はでるな…"
 	para "さもなくばいたいめ"
-	line "を 見るぞ！"
+	line "をみるぞ！"
 	done
 
 SilphCo11FG1GiovanniWinText:
-	text "ぐわっ！また"
-	line "まけたのか！？"
+	text "ぐわっ！また負けた"
+	line "のか！？"
 	prompt
 
 SilphCo11FG1GiovanniAfterText:
-	text "くそっ！シルフの"
-	line "けいかくをだいなし"
-	cont "に しおって！"
-	para "だが ロケット団は"
-	line "けっして"
-	cont "ほろびんぞ！"
-	para "<PLAYER>！すべての"
-	line "ポケモンはロケット"
-	cont "団の ためにあるこ"
-	cont "とを忘れるな！"
-	para "ここは"
-	line "ひきあげるがかなら"
-	cont "ず もどってくる"
-	cont "ぞ！"
+	text "くそっ！シルフのけ"
+	line "いかくをだいなしに"
+	cont "しお<TM>！"
+	para "だが<ROCKET>は"
+	line "けっしてほろび"
+	cont "んぞ！"
+	para "<PLAYER>！"
+	line "すべての<POKEMON>は"
+	cont "<ROCKET>の"
+	cont "ためにあることを"
+	cont "忘れるな！"
+	para "<KOKO_WA>ひきあげるが"
+	line "かならずもど<TM>く"
+	cont "るぞ！"
 	done
 
 SilphCo11FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキー で"
-	line "ドアが あいた！"
+	para "カードキーでドアが"
+	line "あいた！"
 	done
 
 SilphCo11FG1NeedCardKeyText:
 	text "だめだ！カードキー"
-	line "が いるぞ！"
+	line "がいるぞ！"
 	done
 SilphCo11FGen1_MapEvents:
 	db 0, 0 ; filler

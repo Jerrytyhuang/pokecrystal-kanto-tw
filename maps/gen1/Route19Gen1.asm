@@ -61,56 +61,53 @@ Route19G1Sign:
 	jumptext Route19G1SignText
 
 TrainerRoute19G1ASeenText:
-	text "泳ぐ前に"
-	line "準備運動だ！"
+	text "泳ぐまえに準備うん"
+	line "どうだ！"
 	done
 
 TrainerRoute19G1ABeatenText:
-	text "準備運動"
-	line "よし！"
+	text "準備うんどうよし！"
 	done
 
 TrainerRoute19G1AAfterText:
 	text "ありがとうよ！"
 	line "これでいつでも"
-	cont "泳げるぜ！"
+	cont "およげるぜ！"
 	done
 
 TrainerRoute19G1BSeenText:
-	text "待てよ！"
-	line "心臓まひ"
-	cont "起こしちまうぞ！"
+	text "まてよ！しんぞうま"
+	line "ひおこしちまうぞ！"
 	done
 
 TrainerRoute19G1BBeatenText:
-	text "ひゃあ！"
-	line "つめたい！"
+	text "ひゃあ！冷たい！"
 	done
 
 TrainerRoute19G1BAfterText:
-	text "メノクラゲに"
-	line "気をつけな！"
+	text "メノクラゲにきを"
+	line "つけな！"
 	done
 
 TrainerRoute19G1CSeenText:
-	text "泳ぐの大好きさ！"
+	text "泳ぐのだいすきさ！"
 	line "きみは？"
 	done
 
 TrainerRoute19G1CBeatenText:
-	text "腹打ち"
-	line "しちまった！"
+	text "はらうちしち"
+	line "ま<KOUGEKI>！"
 	done
 
 TrainerRoute19G1CAfterText:
-	text "泳ぎなら"
-	line "ポケモンにも"
-	cont "負けないぜ！"
+	text "およぎなら<POKEMON>"
+	line "にもまけないぜ！"
 	done
 
 TrainerRoute19G1DSeenText:
-	text "水平線の向こうには"
-	line "何があるのかな？"
+	text "すいへいせんの"
+	line "向こうにはなんが"
+	cont "あるのかな？"
 	done
 
 TrainerRoute19G1DBeatenText:
@@ -118,14 +115,14 @@ TrainerRoute19G1DBeatenText:
 	done
 
 TrainerRoute19G1DAfterText:
-	text "小さな島が"
-	line "いくつか見えたよ！"
+	text "小さなしまがいくつ"
+	line "かみえたよ！"
 	done
 
 TrainerRoute19G1ESeenText:
-	text "もぐってポケモンを"
+	text "もぐ<TM><POKEMON>を"
 	line "つかまえようとした"
-	cont "けどダメだったよ！"
+	cont "けどダメだ<KOUGEKI>よ！"
 	done
 
 TrainerRoute19G1EBeatenText:
@@ -133,18 +130,17 @@ TrainerRoute19G1EBeatenText:
 	done
 
 TrainerRoute19G1EAfterText:
-	text "海のポケモンはつり"
+	text "海の<POKEMON>はつり"
 	line "でねらうんだな！"
 	done
 
 TrainerRoute19G1FSeenText:
-	text "海をながめて"
-	line "全部忘れたいんだ！"
+	text "海をながめて全部忘"
+	line "れたいんだ！"
 	done
 
 TrainerRoute19G1FBeatenText:
-	text "うっ！"
-	line "トラウマだ！"
+	text "うっ！トラウマだ！"
 	done
 
 TrainerRoute19G1FAfterText:
@@ -153,25 +149,24 @@ TrainerRoute19G1FAfterText:
 	done
 
 TrainerRoute19G1GSeenText:
-	text "乗ってるポケモンか"
-	line "わいいね！勝ったら"
+	text "の<TM>る<POKEMON>か"
+	line "わいいね！か<KOUGEKI>ら"
 	cont "ちょうだい？"
 	done
 
 TrainerRoute19G1GBeatenText:
-	text "あっ！"
-	line "負けちゃった！"
+	text "あっ！まけ"
+	line "ちゃ<KOUGEKI>！"
 	done
 
 TrainerRoute19G1GAfterText:
-	text "フタゴ島までは"
-	line "まだまだ"
-	cont "遠いよ。"
+	text "フタゴしままでは"
+	line "まだまだ遠いよ。"
 	done
 
 TrainerRoute19G1HSeenText:
-	text "水泳は最高！"
-	line "日焼けは最悪！"
+	text "すいえいは最高！"
+	line "ひやけはさいあく！"
 	done
 
 TrainerRoute19G1HBeatenText:
@@ -179,46 +174,46 @@ TrainerRoute19G1HBeatenText:
 	done
 
 TrainerRoute19G1HAfterText:
-	text "わたしのカレったら"
-	line "フタゴ島まで泳いで"
-	cont "いくんだって。"
+	text "私のカレ<KOUGEKI>ら"
+	line "フタゴしままで泳い"
+	cont "でいくんだ<TM>。"
 	done
 
 TrainerRoute19G1ISeenText:
-	text "このあたりは"
-	line "危ないぞ！"
+	text "このあたりはあぶな"
+	line "いぞ！"
 	done
 
 TrainerRoute19G1IBeatenText:
-	text "おおっ！"
-	line "あぶねえ！"
+	text "おおっ！あぶねえ！"
 	done
 
 TrainerRoute19G1IAfterText:
-	text "足がつった！"
-	line "ごぼっ、ごぼっ……"
+	text "あしがつ<KOUGEKI>！"
+	line "ごぼっごぼっ<……>"
 	done
 
 TrainerRoute19G1JSeenText:
-	text "ここまで泳いだけど"
-	line "もうつかれたよ。"
+	text "ここまでおよいだけ"
+	line "どもうつかれたよ。"
 	done
 
 TrainerRoute19G1JBeatenText:
-	text "もう"
-	line "くたくただよ……"
+	text "もうくたくただ"
+	line "よ<……>"
 	done
 
 TrainerRoute19G1JAfterText:
 	text "ラプラスは大きいか"
-	line "ら背中に乗ってもぬ"
-	cont "れないんだろうね。"
+	line "らせなかにの<TM>も"
+	cont "ぬれないんだろ"
+	cont "うね。"
 	done
 
 Route19G1SignText:
-	text "19番水道"
-	line "セキチクシティ"
-	cont "フタゴ島"
+	text "19ばんすいどう"
+	line "セキチクシ"
+	cont "ティフタゴしま"
 	done
 Route19Gen1_MapEvents:
 	db 0, 0 ; filler

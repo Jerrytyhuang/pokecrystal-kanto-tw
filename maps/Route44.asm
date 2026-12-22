@@ -319,186 +319,192 @@ Route44HiddenElixer:
 	hiddenitem ELIXER, EVENT_ROUTE_44_HIDDEN_ELIXER
 
 FisherWilton1SeenText:
-	text "あっ！ぼくのニョロ"
-	line "モが"
-	cont "にげちゃったじゃな"
-	cont "いか"
+	text "ああ！きみのせいで"
+	line "ニョロモがにげた"
+	cont "じゃないか！どう"
+	cont "してくれるのかね！"
 
-	para "どうしてくれるんだ？"
+	para "どうしてくれる"
+	line "んだ？"
 	done
 
 FisherWilton1BeatenText:
-	text "まあ、いいか。"
+	text "もういいよ"
 	done
 
 FisherWiltonHugePoliwagText:
-	text "いまにげたニョロモ"
-	line "……"
-	cont "ものすごく"
-	cont "おおきかったんだ。"
+	text "にげたニョロモ<……>"
+	line "あれはでかか<KOUGEKI>"
+	cont "5メートル暗い"
+	cont "あ<KOUGEKI>ね！"
 
-	para "5メートルはあった"
-	line "って"
-	cont "ぜったいいいれるぞ！"
+	para "5メートルは"
+	line "あ<KOUGEKI><TM>ぜ<KOUGEKI>い"
+	cont "いいれるぞ！"
 	done
 
 FisherEdgarSeenText:
-	text "つれなくなるまで"
-	line "つりつづけるぞ。"
+	text "つ<TM>つ<TM>つりま"
+	line "くりか<TM>か<TM>か"
+	cont "ちまくる！それが"
+	cont "わしと<POKEMON>のか"
+	cont "んけい"
 
-	para "たおれるまで"
-	line "たたかいつづけるぞ。"
+	para "たおれるまでたたか"
+	line "いつづけるぞ。"
 
 	para "それがぼくらの"
 	line "きずななんだ。"
 	done
 
 FisherEdgarBeatenText:
-	text "うーん……"
-	line "おかしいなあ。"
+	text "<……>んーなんだかな"
 	done
 
 FisherEdgarAfterBattleText:
 	text "これで100しょう"
-	line "101ぱいだ。"
+	line "101ぱい"
 
-	para "しばらくやすむよ。"
+	para "まけこしだ<……>しば"
+	line "らく勝負はやめよう"
 	done
 
 BirdKeeperVance1SeenText:
-	text "伝説のとりポケモン"
-	line "をしってるか？"
+	text "伝説のとり<POKEMON>"
+	line "についてなにか"
+	cont "知<TM>るかい？"
 	done
 
 BirdKeeperVance1BeatenText:
-	text "ふう！やるな！"
+	text "ひゅーやるなあ"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
-	text "フリーザー、"
-	line "サンダー、"
-	cont "ファイヤーが3びき"
-	cont "の"
-	cont "伝説のとりだ。"
+	text "伝説のとり"
+	line "<POKEMON>は3種類い"
+	cont "てファイヤー"
+	cont "サンダーフ"
+	cont "りーザー<TM>い"
+	cont "うんだ"
 
-	para "でもほかにも"
-	line "伝説のとりポケモン"
-	cont "がいるらしいぞ。"
+	para "でもほかにも伝説の"
+	line "とり<POKEMON>いるら"
+	cont "しいんだよ"
 	done
 
 BirdKeeperVance2BeatenText:
-	text "どうしてきみに"
-	line "かてないんだろう？"
+	text "どうしてきみには"
+	line "こうかてないんだろ"
+	cont "うなあ…"
 
-	para "そうだ、これをあげ"
-	line "る。"
-	cont "まえにわたせなかっ"
-	cont "た"
-	cont "プレゼントだよ。"
+	para "おっとそうだこない"
+	line "だあげられなか<KOUGEKI>"
+	cont "これあげる！"
 	done
 
 PsychicPhilSeenText:
-	text "ぜったいかつぞ！"
+	text "勝つぞ！絶対に"
+	line "勝つぞ！"
 	done
 
 PsychicPhilBeatenText:
-	text "あ……このまけかた"
-	line "は"
-	cont "ショックだ……"
+	text "<……>がーんショック"
+	line "大きいよ！"
 	done
 
 PsychicPhilAfterBattleText:
-	text "勝つとしんじること"
-	line "が"
-	cont "大切なのよ。"
+	text "なにかをやるとき"
+	line "強く思うこと<TM>"
+	cont "大事だ！"
 	done
 
 PokemaniacZachSeenText:
-	text "めずらしいポケモン"
-	line "の"
-	cont "ためならなんでも"
-	cont "するわよ！"
+	text "めずらしい<POKEMON>"
+	line "はどんなこと"
+	cont "した<TM>ほしい"
+	cont "よー！"
 	done
 
 PokemaniacZachBeatenText:
-	text "あら、あなたのポケ"
-	line "モン"
-	cont "ステキね。"
+	text "あーきみの<POKEMON>"
+	line "いいなあ！"
 	done
 
 PokemaniacZachAfterBattleText:
-	text "ふだんとちがういろ"
-	line "の"
-	cont "ポケモンってとって"
-	cont "も"
-	cont "かちがあるのよ。"
+	text "おなじ<POKEMON>で"
+	line "もいろがちがうとか"
+	cont "ちがあがるよ！えっ"
+	cont "そんなことない？"
 
-	para "え？ちがうって"
+	para "え？ちがう<TM>"
 	line "いうの？"
 	done
 
 CooltrainermAllenSeenText:
-	text "みればわかる、"
-	line "きみは"
-	cont "すごいトレーナーだ。"
+	text "そのつらがまえみの"
+	line "こなしなかなかで"
+	cont "きる<TM>かんじだ！"
 
-	para "ぼくもそこそこだか"
-	line "ら"
-	cont "わかるのさ。きみも"
-	cont "たつじんだね。"
+	para "ぼくも<POKEMON>強い"
+	line "からねみただけで"
+	cont "実力がわかる！"
 	done
 
 CooltrainermAllenBeatenText:
-	text "ちっ！かんぜんに"
-	line "まけたよ。"
+	text "<……>！かんぜんに"
+	line "ぼくのまけだよ"
 	done
 
 CooltrainermAllenAfterBattleText:
-	text "わあ、バッジいっぱ"
-	line "い。"
-	cont "さすがに強いな。"
+	text "そんなにバッジを"
+	line "持っ<WATASHI>のか！"
+	cont "どうりで強いわけ"
+	cont "だよ！"
 
-	para "エンジュジムのマツ"
-	line "バは"
-	cont "まだしゅぎょうして"
-	cont "る"
-	cont "のかなあ？"
+	para "そういえば"
+	line "エンジュジムの"
+	cont "マツバいまも"
+	cont "修行し<WATASHI>のか"
+	cont "なあいつにはくるし"
+	cont "められたよ"
 
 	para "昔コテンパンに"
 	line "やられたんだ。"
 	done
 
 CooltrainerfCybilSeenText:
-	text "つよそうだな。"
+	text "あなたつよそう"
+	line "ね<……>"
 
-	para "すぐれたトレーナー"
-	line "は"
-	cont "ほんのうで強い相手"
-	cont "を探すものだ。"
+	para "強い相手をもとめ"
+	line "るのは<TRAINER>の"
+	cont "ほんのうよ！"
 	done
 
 CooltrainerfCybilBeatenText:
-	text "ダメだ！ぜんぜん"
-	line "たりない。"
+	text "ああだめだめ"
 	done
 
 CooltrainerfCybilAfterBattleText:
-	text "なんども戦って"
-	line "つよくなるんだ。"
+	text "いろんなた高いを"
+	line "けいけんしてみんな"
+	cont "強くな<TM>いくのよ"
 
-	para "おれもいくせんをこ"
-	line "えて"
-	cont "エリートになったの"
-	cont "さ。"
+	para "エりート<TRAINER>"
+	line "になるまであたしも"
+	cont "たくさん戦<KOUGEKI>わ"
 	done
 
 Route44Sign1Text:
-	text "44ばん道路"
-	line "氷のぬけみち"
+	text "<KOKO_WA>44ばん道路こ"
+	line "のさきこおりの"
+	cont "ぬけみち"
 	done
 
 Route44Sign2Text:
-	text "44ばん道路"
+	text "<KOKO_WA>44ばん道路"
+	line "チョウジタウン<……>"
+	cont "フスべシティ"
 
 	para "チョウジ ー フスベ"
 	done

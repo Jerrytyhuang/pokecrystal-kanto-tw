@@ -1,108 +1,99 @@
 GinaGettingInSyncWithMonText:
-	text "わたしと @"
+	text "私と@"
 	text_ram wStringBuffer4
 	text_start
-	line "の いきが"
-	cont "ぴったりあうように"
-	cont "なったの。"
+	line "のいきがぴ<KOUGEKI>りあ"
+	line "うようにな<KOUGEKI>の。"
 	done
 
 GinaDefeatedMonText:
-	text "野生の"
-	line "@"
+	text "野生の@"
 	text_ram wStringBuffer4
-	text "と"
-	cont "戦って かったよ！"
+	text "と戦<TM>か<KOUGEKI>よ！"
 
-	para "だんだん"
-	line "ちょうしがでてきた"
-	cont "みたい！"
+	para "だんだんちょうしが"
+	line "でてきたみたい！"
 	done
 
 GinaLostAMonText:
-	text "でもね、きいて？"
+	text "でもね聞いて？"
 
-	para "まだ"
-	line "@"
+	para "まだ@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "つかまえ"
-	line "られないの…くやし"
-	cont "い なぁ…"
+	para "つかまえられない"
+	line "の…くやしいなぁ…"
 	done
 
 GinaBattleRematchText:
-	text "こんど また"
-	line "練習 しようよ？"
+	text "こんどまた練習しよ"
+	line "うよ？"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってる ね。"
+	line "ま<TM>るね。"
 
-	para "…こんどは すこし"
-	line "てかげん してね？"
+	para "…こんどはすこして"
+	line "かげんしてね？"
 	done
 
 GinaHangUpText:
-	text "バイバイ！"
-	line "またね！"
+	text "バイバイ！またね！"
 	done
 
 GinaRocketTakeoverRumorText:
-	text "ロケットだん の"
-	line "こときいた？"
+	text "<ROCKET>のこと"
+	line "きいた？"
 
-	para "コガネの"
-	line "ラジオとうがのっと"
-	cont "られた のよ。"
+	para "コガネのラジオと"
+	line "うがのっとられた"
+	cont "のよ。"
 
-	para "なかの ひとたち"
-	line "大事ょうぶ かな？"
+	para "中の人たちだいじょ"
+	line "うぶかな？"
 	done
 
 GinaFoundItemText:
-	text "今日ね、すごいもの"
-	line "をひろった のよ。"
+	text "きょうねすごいもの"
+	line "をひろ<KOUGEKI>のよ。"
 
-	para "あげたくて"
-	line "電話 したの！"
+	para "あげたくてでんわ"
+	line "下の！"
 
-	para "とりに くるよね？"
+	para "とりにくるよね？"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 	done
 
 GinaHaventFoundAnythingYetText:
-	text "ごめんね、まだなに"
-	line "もひろってないの…"
+	text "ごめんねまだなにも"
+	line "ひろ<TM>ないの…"
 
-	para "見つけたら"
-	line "ぜったいあげる"
-	cont "からね！"
+	para "見つけたら絶対あげ"
+	line "るからね！"
 	done
 
 GinaReminderText:
-	text "あっ <PLAY_G>！"
-	line "約束の 勝負"
-	cont "いつ くるの？"
+	text "あっ<PLAY_G>！"
+	line "約束の勝負いつくる"
+	cont "の？？"
 
-	para "場所は"
-	line "@"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "よ！"
 	done
 
 GinaComePickUpText:
-	text "プレゼントあげたく"
-	line "てもう"
-	cont "まちきれないよ！は"
-	cont "やくとりにきて！"
+	text "プレゼントあげた"
+	line "くてもうまちきれな"
+	cont "いよ！はやくとりに"
+	cont "きて！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "よ！"
 	done

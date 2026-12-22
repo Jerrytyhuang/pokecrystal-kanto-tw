@@ -98,67 +98,78 @@ PalletTownOakWaitText:
 	done
 
 PalletTownOakCloseText:
-	text "オーキド「危なかっ"
-	line "た！"
+	text "オーキド「あぶな"
+	line "か<KOUGEKI>！"
 
 	para "草むらには野生の"
-	line "ポケモンがいるぞ！"
+	line "<POKEMON>がいるぞ！"
 	done
 
 PalletTownOakCaughtText:
-	text "オーキド「ふう……"
-	line "今のはピカチュウじ"
-	cont "ゃ。"
+	text "オーキド「ふう<……>"
+	line "いまのはピカチュウ"
+	cont "じゃ。"
 
 	para "モンスターボールで"
-	line "つかまえておいたぞ。"
+	line "つかまえておい"
+	cont "たぞ。"
 	done
 
 PalletTownOakComeWithMeText:
 	text "オーキド「草むらで"
-	line "は"
-	cont "とびだしてくるぞ。"
+	line "はとびだしてく"
+	cont "るぞ。"
 
 	para "みを守るためにも"
-	line "自分のポケモンがい"
-	cont "る。"
+	line "自分の<POKEMON>が"
+	cont "いる。"
 
-	para "そうだ！ついてこい！"
+	para "そうだ！ついて"
+	line "こい！"
 	done
 
 PalletTownTeacherText:
-	text "わたしも育ててるわ。"
+	text "私も<POKEMON>を"
+	line "育ててるの！"
+	cont "いまじゃガードマン"
+	cont "のかわりよ！"
 
 	para "つよくなれば"
-	line "守ってくれるわ。"
+	line "守<TM>くれるわ。"
 	done
 
 PalletTownFisherText:
-	text "科学の力ってすげー！"
+	text "かがくのちから<TM>"
+	line "すげー！"
 
-	para "パソコンに道具や"
-	line "ポケモンを預けられ"
-	cont "る。"
+	para "今の<PC>通信は"
+	line "じだいをこえて"
+	cont "<POKEMON>のやりと"
+	cont "りができるんだと"
 	para "んだぜ。"
 	done
 
 PalletTownSignText:
-	text "マサラタウン"
-	line "マサラはまっしろ"
+	text "<KOKO_WA>"
+	line "マサラタウンマサラ"
+	cont "はまっしろけが"
+	cont "れなきいろ"
 	para "はじまりのいろ！"
 	done
 
 RedsHouseSignText:
-	text "<PLAYER>のいえ"
+	text "<KOKO_WA>レッドのいえ"
 	done
 
 OaksLabSignText:
-	text "オーキドポケモン研"
-	line "究"
+	text "<KOKO_WA>オーキド"
+	line "博士の<POKEMON>"
+	cont "研究所"
 	done
 
 BluesHouseSignText:
-	text "<RIVAL>のいえ"
+	text "<KOKO_WA>グりーン"
+	line "のいえ"
 	done
 
 PalletTown_MapEvents:

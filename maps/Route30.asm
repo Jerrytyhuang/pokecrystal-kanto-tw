@@ -267,129 +267,143 @@ Route30_MikeysRattataAttacksMovement:
 	step_end
 
 Text_UseTackle:
-	text "いけ！コラッタ！"
-	para "たいあたり！"
+	text "いけっコラッタ！"
+	para "たいあたりっ！！"
 	done
 
 Text_ThisIsABigBattle:
-	text "なんだよ？"
-	line "大事な勝負"
-	cont "なんだから"
-	cont "じゃまするなよ！"
+	text "なんだよ？大事な"
+	line "勝負なんだ！向こう"
+	cont "にい<TM>てよ！"
 	done
 
 YoungsterJoey1SeenText:
-	text "さっきまけ宝"
-	line "もっとポケモン"
-	cont "あつめたいんだ。"
-	para "おっ、よわそうだな！"
-	cont "よし、"
-	cont "勝負だ！"
+	text "さっき負けてくや"
+	line "しいから<POKEMON>"
+	cont "探してるんだよ"
+	para "でもおまえよわそ"
+	line "うだな<……>よしっ！"
+	cont "勝負しようぜ！"
 	done
 
 YoungsterJoey1BeatenText:
-	text "ああっ！またまけた！"
-	cont "くそっ！"
+	text "ああまた負けた…！"
+	line "くやしいー！"
 	done
 
 YoungsterJoey1AfterText:
-	text "ポケモンがおおいほ"
-	line "うが"
-	cont "強いのかな？"
-	para "いや！どうあっても"
-	line "このこといっしょに"
-	cont "がんばるぞ！"
+	text "やっぱもっと"
+	line "<POKEMON>持<TM>"
+	cont "ないと勝負のとき"
+	cont "厳しいのか？"
+	para "…いや！こうな<KOUGEKI>"
+	line "らオレはいじで"
+	cont "もこいつだけで"
+	cont "強くな<TM>やるぜ！"
 	done
 
 YoungsterMikeySeenText:
-	text "きみも"
-	line "トレーナーだろ？"
+	text "おまえ"
+	line "<POKEMON><TRAINER>"
+	cont "だろ？だ<KOUGEKI>ら"
+	cont "<POKEMON>勝負だぜ！"
 	para "なら勝負するぞ！"
 	done
 
 YoungsterMikeyBeatenText:
-	text "おかしいな。"
-	line "ずっとかってたのに。"
+	text "おかしいな？"
+	line "さっきはか<KOUGEKI>のに"
 	done
 
 YoungsterMikeyAfterText:
-	text "強いトレーナーに"
-	line "なるのはむずかしい"
-	cont "な。"
-	para "もっといろんな人と"
-	line "戦うぞ。"
+	text "<POKEMON>の道はなが"
+	line "くけわしいんだな"
+	cont "あ<……>"
+	para "よーし！いろんな"
+	line "<TRAINER>と"
+	cont "勝負してきたえてく"
+	cont "るぜ！"
 	done
 
 BugCatcherDonSeenText:
-	text "むしはいないけど"
-	line "トレーナーを"
-	cont "見つけたぞ！"
+	text "むし<POKEMON>のか"
+	line "わりに<TRAINER>"
+	cont "発見！"
 	done
 
 BugCatcherDonBeatenText:
-	text "あああ！"
-	line "つよすぎる！"
+	text "あう強いなー！"
 	done
 
 BugCatcherDonAfterText:
-	text "ポケモンつかまえて"
-	line "たら"
-	cont "ボールが"
-	cont "なくなっちゃった。"
-	para "もっとかえばよかっ"
-	line "た…"
+	text "<POKEMON>つか"
+	line "まえてたら"
+	cont "モンスターボール"
+	cont "なくな<TM><……>"
+	para "もっとたくさん"
+	line "か<TM>おけばよ"
+	cont "か<KOUGEKI>よ"
 	done
 
 Route30YoungsterText_DirectionsToMrPokemonsHouse:
-	text "ポケモンじいさんの"
-	line "家？"
-	cont "もうすこしさきだよ。"
+	text "<POKEMON>じいさんの"
+	line "家？もうすこしさ"
+	cont "きだよ"
 	done
 
 Route30YoungsterText_EveryoneIsBattling:
-	text "みんなたのしそうに"
-	line "勝負してる！"
+	text "みんな<POKEMON>"
+	line "勝負をたのしんで"
+	cont "いるよ！よか<KOUGEKI>ら"
 	cont "きみもどう？"
 	done
 
 Route30CooltrainerFText:
-	text "ぼくはちがうよ。"
-	para "でもトレーナーと"
-	line "めがあったら"
-	cont "勝負なんだって。"
+	text "私<TRAINER>じゃな"
+	line "いわよ"
+	para "でも<TRAINER>ど"
+	line "うししせんがあうの"
+	cont "は勝負しよう<TM>"
+	cont "サインなのよね"
 	done
 
 Route30SignText:
-	text "30ばん道路"
+	text "<KOKO_WA>30ばん道路"
+	line "キキョウシティ<……>"
+	cont "ヨシノシティ"
 	para "キキョウーヨシノ"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "ポケモンじいさんの"
-	line "いえ"
-	cont "このさき！"
+	text "ここをまっすぐ！"
+	line "<POKEMON>じいさん"
+	cont "のいえ"
 	done
 
 MrPokemonsHouseSignText:
-	text "ポケモンじいさんの"
-	line "いえ"
+	text "<POKEMON>じいさん"
+	line "のいえ"
 	done
 
 Route30TrainerTipsText:
-	text "トレーナーのヒント"
-	para "人のポケモンは"
-	line "ぬすんではいけない！"
-	para "ボールは野生の"
-	line "ポケモンになげよう！"
+	text "おとくなけいじ"
+	line "ばん！"
+	para "人の<POKEMON>と<KOUGEKI>"
+	line "らどろぼう！"
+	para "モンスターボールは"
+	line "野生の<POKEMON>に"
+	cont "だけなげつけよう！"
 	done
 
 YoungsterJoeyText_GiveHPUpAfterBattle:
-	text "またまけた……"
-	line "強いな！"
-	para "そうだ、これ"
-	line "わたすのわすれてた。"
-	para "これでポケモンを"
-	line "つよくしてね！"
+	text "またまけちま<KOUGEKI>"
+	line "か…おまえほんとー"
+	cont "に強いな！"
+	para "そうだ！わたすの忘"
+	line "れるところだ<KOUGEKI>！"
+	para "これでもっと強くな"
+	line "れよなおれももっと"
+	cont "強くなるからさ！"
 	para "ぼくももっと"
 	line "つよくなるよ。"
 	done

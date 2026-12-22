@@ -115,67 +115,68 @@ Route37HiddenEther:
 	hiddenitem ETHER, EVENT_ROUTE_37_HIDDEN_ETHER
 
 TwinsAnnandanne1SeenText:
-	text "アン「アンと"
-	line "わたしは"
-	cont "いき ぴったり"
-	cont "なの！"
+	text "マナ「カナと"
+	line "二人力あわせてが"
+	cont "んばるです！"
 	done
 
 TwinsAnnandanne1BeatenText:
-	text "二人「うーん…"
-	line "ちょっと"
-	cont "強いわね。"
+	text "マナとカナ「む"
+	line "うちょっとつよす"
+	cont "ぎです"
 	done
 
 TwinsAnnandanne1AfterBattleText:
-	text "アン「いもうとの"
-	line "こともポケモンのこ"
-	cont "とも"
-	cont "ぜんぶ わかるの。"
+	text "マナ「おねえちゃん"
+	line "と<POKEMON>の考えて"
+	cont "ることわかるですの"
 	done
 
 TwinsAnnandanne2SeenText:
-	text "アニ「アンと"
-	line "わたしは"
-	cont "いき ぴったり"
-	cont "なの！"
+	text "カナ「マナと"
+	line "二人力あわせてが"
+	cont "んばるです！"
 	done
 
 TwinsAnnandanne2BeatenText:
-	text "二人「うーん…"
-	line "ちょっと"
-	cont "強いわね。"
+	text "マナとカナ「む"
+	line "うちょっとつよす"
+	cont "ぎです"
 	done
 
 TwinsAnnandanne2AfterBattleText:
-	text "アニ「わたしたちと"
-	line "ポケモンの"
-	cont "気持ちは"
-	cont "ひとつ なの。"
+	text "カナ「あたしたち"
+	line "二人と<POKEMON>は"
+	cont "おなじ気持ちなの"
 	done
 
 PsychicGregSeenText:
-	text "ポケモンは"
-	line "ねむると"
-	cont "なにも できないぞ。"
+	text "<POKEMON>ねむら"
+	line "されるとなにも"
+	cont "できなくなるその"
+	cont "こわさ教えてやる！"
 
 	para "その こわさを"
 	line "みせて やる！"
 	done
 
 PsychicGregBeatenText:
-	text "まけた。悲しい"
-	line "な…"
+	text "負けた<……>かなり"
+	line "悲しいなあ"
 	done
 
 PsychicGregAfterBattleText:
-	text "ねむり や まひは"
-	line "勝負の いい"
-	cont "テクニック だぞ。"
+	text "ねむらせたりま"
+	line "ひさせたり相手の"
+	cont "じゆうをうばうの"
+	cont "はじゅうような"
+	cont "テクニックだね"
 	done
 
 MeetSunnyText:
-	text "ニチコ「やあ！"
+	text "ニチオ「ぼくねー"
+	line "日曜日のニチオ"
+	cont "だよ！"
 
 	para "にち曜日の"
 	line "ニチコ だよ。"
@@ -184,59 +185,69 @@ MeetSunnyText:
 	done
 
 SunnyGivesGiftText1:
-	text "きみに あったら"
-	line "これを わたせって"
-	cont "いわれた んだ！"
+	text "おにいちゃんに"
+	line "あ<KOUGEKI>らねこれわ"
+	cont "たせ<TM>いわれて"
+	cont "んの！"
 	done
 
 SunnyGivesGiftText2:
-	text "きみに あったら"
-	line "これを わたせって"
-	cont "いわれた んだ！"
+	text "おねえちゃんに"
+	line "あ<KOUGEKI>らねこれわ"
+	cont "たせ<TM>いわれて"
+	cont "んの！"
 	done
 
 SunnyGaveGiftText:
-	text "ニチコ「それはね…"
-	line "……"
+	text "ニチオ「それはねー"
 
-	para "えーっと…"
+	para "えっとねー"
 
-	para "…なんだったっけ…"
+	para "<……>なんだ<KOUGEKI>か"
+	line "なあ？"
 
-	para "……"
+	para "<……><……><……>"
 
-	para "あっ！ おもいだし"
-	line "た！"
+	para "あ！おもいだ"
+	line "したあ！"
 
-	para "電気 タイプの"
-	line "ポケモンに"
-	cont "もたせて。"
+	para "電気タイプのわざを"
+	line "覚えた<POKEMON>に"
+	cont "もたせるとわざの"
+	cont "いりょくが強く"
+	cont "なる<TM>！ツキコ"
+	cont "おねえちゃんが"
+	cont "い<TM>たよ！"
 
 	para "ツキコねえちゃんが"
 	line "電気 わざが"
-	cont "つよくなる って！"
+	cont "つよくなる <TM>！"
 	done
 
 SunnySundayText:
-	text "ニチコ「今日だいは"
-	line "ツキコ、ヒコ、"
-	cont "ミズオ、モクオ、"
-	cont "カネオ、そして"
-	cont "ドヨウ だ。"
+	text "ニチオ「ツキコ"
+	line "おねえちゃん"
+	cont "とーヒコおねえちゃ"
+	cont "んとーミズオおに"
+	cont "いちゃんとーモクオ"
+	cont "おにいちゃん"
+	cont "とーカネコおねえ"
+	cont "ちゃんとーツチオ"
+	cont "おにいちゃん！"
 
-	para "みんな わたしより"
-	line "おっきい んだよ！"
+	para "ぼくすえっこな"
+	line "んだ！"
 	done
 
 SunnyNotSundayText:
-	text "ニチコ「今日は"
-	line "にち曜日"
-	cont "じゃない？"
-	cont "あれ… 忘れた！"
+	text "ニチオ「今日は"
+	line "日曜日じゃない"
+	cont "のー？えっとねー"
+	cont "わすれちゃ<KOUGEKI>！"
 	done
 
 Route37SignText:
-	text "37ばん 道路"
+	text "<KOKO_WA>37ばん道路"
 	done
 
 Route37_MapEvents:

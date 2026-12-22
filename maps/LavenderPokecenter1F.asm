@@ -37,37 +37,36 @@ LavenderPokecenter1FYoungsterScript:
 LavenderPokecenter1FGentlemanText:
 	text "シオンのきたには"
 	line "イワヤマトンネルが"
-	cont "あり"
-	cont "発電所へつづくぞ。"
+	cont "あり発電所へつづ"
+	cont "くぞ。"
 	done
 
 LavenderPokecenter1FTeacherText:
-	text "ポケモンのふえの"
-	line "ばんぐみがあるんだ。"
+	text "<POKEMON>のふえのば"
+	line "んぐみがあるんだ。"
 
-	para "聞くにはラジオの"
-	line "かくちょうカードが"
-	cont "ね。"
+	para "きくにはラジオの"
+	line "かくちょうカード"
+	cont "がね。"
 	done
 
 LavenderPokecenter1FYoungsterText:
 	text "発電所がとまると"
-	line "リニアもうごかない"
-	cont "……"
+	line "リニアもうごか"
+	cont "ない<……>"
 
-	para "ラジオきょくも"
-	line "ほうそうできない…"
-	cont "…"
+	para "ラジオきょくもほう"
+	line "そうできない<……>"
 	done
 
 LavenderPokecenter1FYoungsterText_ReturnedMachinePart:
-	text "ラジオきょくちょう"
-	line "が"
-	cont "うれしそうだったわ。"
+	text "ラジオきょくちょ"
+	line "うがうれしそう"
+	cont "だ<KOUGEKI>わ。"
 
-	para "発電所がうごいて"
-	line "ばんぐみがさいかい"
-	cont "できたんだって！"
+	para "発電所がうごいてば"
+	line "んぐみがさいかいで"
+	cont "きたんだ<TM>！"
 	done
 
 LavenderPokecenter1F_MapEvents:

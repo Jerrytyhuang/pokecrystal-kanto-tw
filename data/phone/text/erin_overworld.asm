@@ -1,14 +1,14 @@
 ErinAskNumber1Text:
-	text "負けちゃうなんて"
-	line "くやしいなあ。"
+	text "まけちゃうなんてく"
+	line "やしいなあ。"
 
-	para "もっともっと"
-	line "きたえないとね……"
+	para "もっともっときたえ"
+	line "ないとね<……>"
 
 	para "番号教えるね。"
-	line "エリンよ、忘れずに"
+	line "エリンよわすれずに"
 
-	para "ねえ、またわたしと"
+	para "ねえまた私と"
 	line "勝負してくれる？"
 	done
 
@@ -16,47 +16,48 @@ ErinAskNumber2Text:
 	text "またあなたと"
 	line "勝負したいの。"
 
-	para "電話番号"
-	line "交換しない？"
+	para "電話番号交換し"
+	line "ない？"
 	done
 
 ErinNumberAcceptedText:
-	text "勝負したくなったら"
-	line "忘れずに電話"
-	cont "するからね！"
+	text "勝負したくな<KOUGEKI>"
+	line "らわすれずにで"
+	cont "んわするからね！"
 	done
 
 ErinNumberDeclinedText:
-	text "ああん…ざんねん。"
-	line "勝負したくなったら"
+	text "ああん…残念。"
+	line "勝負したくな<KOUGEKI>ら"
 
 	para "いつでもエリンに"
-	line "会いにきてね！"
+	line "あいにきてね！"
 	done
 
 ErinPhoneFullText:
-	text "あーあ、電話帳が"
+	text "あーあ電話帳が"
 	line "いっぱいみたいね。"
 	done
 
 ErinRematchText:
-	text "やった！待ってたよ"
+	text "や<KOUGEKI>！ま<TM>たよ"
 	line "さあはじめよう！"
 	done
 
 ErinPackFullText:
-	text "ざんねん！バッグが"
-	line "いっぱいみたい……"
+	text "残念！バッグが"
+	line "いっぱいみたい<……>"
 
-	para "また今度あげるね。"
+	para "またこんどあげ"
+	line "るね。"
 	done
 
 ErinRematchGiftText:
 	text "あー…また負けた！"
 
-	para "これで何度目かしら"
-	line "もう……"
+	para "これでなんどめか"
+	line "しらもう<……>"
 
-	para "わざわざありがとう"
-	line "これ、あげるわね！"
+	para "わざわざありがと"
+	line "うこれあげるわね！"
 	done

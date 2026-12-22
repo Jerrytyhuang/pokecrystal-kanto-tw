@@ -149,43 +149,43 @@ CeladonGameCornerUnusedMovementData: ; unreferenced
 CeladonGameCornerReceptionistText:
 	text "いらっしゃいませ！"
 
-	para "となりの買うんたー"
-	line "で"
-	cont "けいひんと交換。"
+	para "となりのかうんたー"
+	line "でけいひんと交換。"
 	done
 
 CeladonGameCornerPokefanMText:
-	text "ここのスロットは"
-	line "すべてさいしんがた。"
+	text "ここのスロットはす"
+	line "べてさいしんがた。"
 	done
 
 CeladonGameCornerTeacherText:
 if DEF(_CRYSTAL_AU)
-	text "そとの天気は"
-	line "とてもいいわね。"
+	text "外の天気はとても"
+	line "いいわね。"
 	done
 else
-	text "このだいにきめたぞ。"
+	text "このだいにきめ"
+	line "たぞ。"
 
-	para "昨日はぜんぶすった"
-	line "今日はでるはずだ。"
+	para "昨日は全部す<KOUGEKI>"
+	line "きょうはでるは"
+	cont "ずだ。"
 	done
 endc
 
 CeladonGameCornerFishingGuruText:
 if DEF(_CRYSTAL_AU)
-	text "ほかのだいとちがい"
-	line "は"
-	cont "わからないけど……"
+	text "ほかのだいとちが"
+	line "いはわからないけ"
+	cont "ど<……>"
 	done
 else
-	text "このスロットは"
-	line "おおあたりしそう…"
-	cont "…"
+	text "このスロットはおお"
+	line "あたりしそう<……>"
 
-	para "だいによってでやす"
-	line "さが"
-	cont "ちがうらしいわよ。"
+	para "だいによ<TM>でや"
+	line "すさがちがうらしい"
+	cont "わよ。"
 	done
 endc
 
@@ -196,34 +196,34 @@ if DEF(_CRYSTAL_AU)
 	para "なんだ？このだいが"
 	line "やりたいのか？"
 
-	para "ほら、コインを"
-	line "わけてやるよ。"
+	para "ほらコインをわけて"
+	line "やるよ。"
 	done
 else
 	text "ガハハハッ！"
 
-	para "コインがとまらない"
-	line "ぜ！"
+	para "コインがとまらな"
+	line "いぜ！"
 
-	para "ん？ぼうずも"
-	line "やりたいのか？"
+	para "ん？ぼうずもや"
+	line "りたいのか？"
 
-	para "ラッキーをわけてや"
-	line "る！"
+	para "ラッキーをわけて"
+	line "やる！"
 	done
 endc
 
 CeladonGameCornerFisherText2:
 	text "ガハハハッ！"
 
-	para "ひとにしんせつにす"
-	line "ると"
-	cont "気持ちがいいなあ！"
+	para "人にしんせつに"
+	line "すると気持ちが"
+	cont "いいなあ！"
 	done
 
 CeladonGameCornerFisherNoCoinCaseText:
-	text "コインケースがない"
-	line "ぞ。"
+	text "コインケースが"
+	line "ないぞ。"
 
 	para "それじゃあコインを"
 	line "あげられないな。"
@@ -235,17 +235,18 @@ if DEF(_CRYSTAL_AU)
 	line "いっぱいだぜ。"
 	done
 else
-	text "おっと、コインケー"
-	line "スが"
-	cont "いっぱいだぞぼうず。"
+	text "おっとコインケース"
+	line "がいっぱいだぞぼ"
+	cont "うず。"
 
-	para "そっちもツイてる"
-	line "みたいだな！"
+	para "そっちもツイてるみ"
+	line "たいだな！"
 	done
 endc
 
 CeladonGymGuideText:
-	text "やあ！チャンピオン！"
+	text "やあ！"
+	line "チャンピオン！"
 
 	para "きみも"
 if DEF(_CRYSTAL_AU)
@@ -254,32 +255,32 @@ else
 	line "スロットをね。"
 endc
 
-	para "けいひんのポケモン"
-	line "を"
-	cont "もらいたいんだけど"
+	para "けいひんの<POKEMON>"
+	line "をもらいたいん"
+	cont "だけど"
 
-	para "まだコインが"
-	line "たりないんだ……"
+	para "まだコインがたりな"
+	line "いんだ<……>"
 	done
 
 CeladonGameCornerGrampsText:
 if DEF(_CRYSTAL_AU)
-	text "どのラインも"
-	line "かわらないのかな？"
+	text "どのラインもか"
+	line "わらないのかな？"
 	done
 else
-	text "うーん……"
-	line "ピカチュウが"
-	cont "でやすそうだけど"
-	cont "どうしようかな？"
+	text "うーん<……>"
+	line "ピカチュウがでや"
+	cont "すそうだけどどうし"
+	cont "ようかな？"
 	done
 endc
 
 CeladonGameCornerPoster1Text:
 	text "おっ！"
 
-	para "ポスターのしたは…"
-	line "…"
+	para "ポスターのした"
+	line "は<……>"
 
 	para "なにもない！"
 	done
@@ -287,23 +288,23 @@ CeladonGameCornerPoster1Text:
 CeladonGameCornerPoster2Text:
 	text "おっ！"
 
-	para "ポスターのしたは…"
-	line "…"
+	para "ポスターのした"
+	line "は<……>"
 
 	para "なにもない！"
 	done
 
 CeladonGameCornerLighterText:
-	text "ライターがおちてい"
-	line "る。"
+	text "ライターがおちて"
+	line "いる。"
 	done
 
 CeladonGameCornerSodaCanText:
-	text "ジュースのかんだ…"
-	line "…"
+	text "ジュースのか"
+	line "んだ<……>"
 
-	para "だれかのもかな……"
-	line "なんだ、からっぽだ！"
+	para "だれかのもかな<……>"
+	line "なんだからっぽだ！"
 	done
 
 CeladonGameCorner_MapEvents:

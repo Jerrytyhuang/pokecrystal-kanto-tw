@@ -45,47 +45,52 @@ OlivineLighthouse5FHiddenHyperPotion:
 	hiddenitem HYPER_POTION, EVENT_OLIVINE_LIGHTHOUSE_5F_HIDDEN_HYPER_POTION
 
 SailorErnestSeenText:
-	text "ミカンと勝負"
-	line "したかったんだけど"
+	text "ミカンさんと"
+	line "勝負したか<KOUGEKI>が"
+	cont "それどころじゃな"
+	cont "いようだかわりに"
+	cont "相手してくれんかね"
 
-	para "いまはムリみたいだ。"
-	cont "きみが相手する？"
+	para "いまはムリみ"
+	line "たいだ。きみが"
+	cont "相手する？"
 	done
 
 SailorErnestBeatenText:
-	text "う、うわあ！"
-	line "つよすぎるよ！"
+	text "おおおお！なんと"
+	line "いう強さだ！"
 	done
 
 SailorErnestAfterBattleText:
-	text "ジムリーダーは"
-	line "強いだけじゃない。"
+	text "強いだけがジム"
+	line "りーダーじゃないや"
+	cont "さしさも必要<TM>こ"
+	cont "とだな"
 
 	para "やさしい心も"
-	line "もっているんだな。"
+	line "もっ<WATASHI>んだな。"
 	done
 
 BirdKeeperDenisSeenText:
-	text "ここはけっこうたか"
-	line "い。"
-	cont "ぼくのとりポケモン"
-	cont "の"
-	cont "ちょうしもさいこう"
-	cont "だ！"
+	text "空が近いからなぼく"
+	line "のとりポケぜっこう"
+	cont "ちょう！"
 	done
 
 BirdKeeperDenisBeatenText:
-	text "あちゃ……"
-	line "ついらく……"
+	text "ありゃりゃいきなり"
+	line "ぜっふちょう<……>"
 	done
 
 BirdKeeperDenisAfterBattleText:
-	text "タンバシティで"
-	line "そらをとぶを覚えた。"
+	text "ぼくの"
+	line "<POKEMON>タンバで"
+	cont "そらをとぶわざを"
+	cont "覚えたよ"
 
-	para "まけたしうみをこえ"
-	line "て"
-	cont "かえろうかな……"
+	para "さてとまけちゃ<KOUGEKI>"
+	line "しうみをこえてどこ"
+	cont "かにいこうかな"
 	done
 
 OlivineLighthouse5F_MapEvents:

@@ -126,149 +126,139 @@ PewterGymG1GuideScript:
 	end
 
 PewterGymG1BrockIntroText:
-	text "オレは"
-	line "タケシ！ニビジムの"
+	text "オレはタケシ！"
+	line "ニビジムの"
 	cont "リーダー！"
-	para "かたい まもりと"
-	line "根性を 信じてる！"
-	para "だから オレの"
-	line "ポケモンみんな"
-	cont "いわタイプだ！"
-	para "それでも"
-	line "いどむのか？いい"
-	cont "ぜ！ きみの実力を"
-	cont "見せてみろ！"
+	para "かたいまもりと"
+	line "こんじょうをしんじ"
+	cont "てる！"
+	para "だからオレの"
+	line "<POKEMON>みんないわ"
+	cont "タイプだ！"
+	para "それでもいどむの"
+	line "か？いいぜ！きみの"
+	cont "実力を見せてみろ！"
 	done
 
 PewterGymG1BrockWinText:
-	text "みくびっていたよ。"
+	text "みくび<TM>いたよ。"
 	done
 
 PewterGymG1ReceivedBadgeText:
-	text "しょうりの あかし"
+	text "しょうりのあかし"
 	line "グレーバッジだ！"
-	para "<PLAYER>はグレー"
-	line "バッジを 入手！"
+	para "<PLAYER>は"
+	line "グレーバッジを"
+	cont "いるて！"
 	done
 
 PewterGymG1BadgeInfoText:
 	text "それは"
-	line "ポケモンリーグこう"
-	cont "しきの バッジだ！"
-	para "持つ トレーナーの"
-	line "ポケモンは"
-	cont "つよく なるんだ！"
+	line "<POKEMON>リーグこう"
+	cont "しきのバッジだ！"
+	para "もつ<TRAINER>の"
+	line "<POKEMON>は強くなる"
+	cont "んだ！"
 	done
 
 PewterGymG1TakeThisText:
-	text "まってくれ！これも"
-	line "もっていけ！"
+	text "ま<TM>くれ！これも"
+	line "持<TM>いけ！"
 	done
 
 PewterGymG1TMExplanationText:
-	text "わざマシンの"
-	line "なかにわざが"
-	cont "はいっていてポケモ"
-	cont "ンに 覚えさせる"
+	text "わざマシンの中に"
+	line "わざが入<TM>いて"
+	cont "<POKEMON>におぼえ"
+	cont "させる"
 	para "わざマシン34は"
-	line "いばる だ！"
-	para "相手を"
-	line "混乱させるかわりに"
-	cont "こうげきがあがって"
+	line "いばるだ！"
+	para "相手をこんらん"
+	line "させるかわりに"
+	cont "こうげきがあが<TM>"
 	cont "しまうぞ！"
 	done
 
 PewterGymG1NoRoomText:
-	text "にもつが"
-	line "いっぱいでもてない"
-	cont "ぞ！"
+	text "にもつがいっぱいで"
+	line "もてないぞ！"
 	done
 
 PewterGymG1BrockAdviceText:
-	text "世界には"
-	line "いろんなトレーナー"
-	cont "が いる！"
-	para "勝負が"
-	line "すきなひとペットに"
-	cont "するひと。"
+	text "世界にはいろんな"
+	line "<TRAINER>がいる！"
+	para "勝負がすきなひと"
+	line "ペットにするひと。"
 	para "オレは"
-	line "ポケモンブリーダー"
-	cont "を 目指す。"
-	para "ほん気で"
-	line "きたえるならハナダ"
-	cont "シティの"
+	line "<POKEMON>ブリーダー"
+	cont "をめさす。"
+	para "ほんげできたえる"
+	line "ならハナダシティの"
 	cont "ジムでうでだめしを"
 	cont "しろよ！"
 	done
 
 PewterGymG1RematchAskText:
-	text "おお きみか！"
-	para "オレの ポケモンも"
-	line "つよく なったぜ。"
-	para "もういちど"
-	line "やるか？"
+	text "おおきみか！"
+	para "オレの<POKEMON>も"
+	line "強くな<KOUGEKI>ぜ。"
+	para "もういちどやるか？"
 	done
 
 PewterGymG1RematchAcceptText:
-	text "よし！ こんどは"
+	text "よし！こんどは"
 	line "まけないぜ！"
 	done
 
 PewterGymG1RematchWinText:
-	text "やっぱり 強いな！"
+	text "やっぱり強いな！"
 	done
 
 PewterGymG1RematchAfterText:
-	text "いい 勝負だった！"
-	line "いつでも また"
-	cont "こいよ！"
+	text "いい勝負だ<KOUGEKI>！い"
+	line "つでもまたこいよ！"
 	done
 
 PewterGymG1CamperSeenText:
-	text "まてよ こぞう！"
-	para "タケシに"
-	line "いどむには何光年も"
+	text "まてよこぞう！"
+	para "タケシにいどむに"
+	line "はなんこうねんも"
 	cont "早いぜ！"
 	done
 
 PewterGymG1CamperBeatenText:
 	text "ちくしょう！"
-	para "こうねんは"
-	line "時間じゃなくって"
-	cont "きょりだぞ！"
+	para "こうねんは時間じゃ"
+	line "なく<TM>きょり"
+	cont "だぞ！"
 	done
 
 PewterGymG1CamperAfterText:
-	text "強いけど"
-	line "タケシにはかなわな"
-	cont "いぜ！"
+	text "強いけどタケシには"
+	line "かなわないぜ！"
 	done
 
 PewterGymG1GuideText:
-	text "おっ！"
-	line "チャンピオンになれ"
-	cont "る そしつがあると"
-	cont "みたぞ！"
-	para "オレは"
-	line "トレーナーじゃない"
-	cont "けど かちかたを教"
-	cont "えて やろう！"
-	para "最初に"
-	line "でるのはてもちの"
-	cont "一番うえの"
-	cont "ポケモンだ！"
-	para "じゅんばんを"
-	line "かえれば勝負が"
-	cont "ぐっとらくに"
-	cont "なるぞ！"
-	para "電気わざは"
-	line "タケシの地面タイプ"
-	cont "にはきかないぞ！"
+	text "おっ！チャンピオン"
+	line "になれるそしつが"
+	cont "あるとみたぞ！"
+	para "オレは<TRAINER>"
+	line "じゃないけどかちか"
+	cont "たを教えてやろう！"
+	para "最初にでるのは"
+	line "てもちの一番うえの"
+	cont "<POKEMON>だ！"
+	para "じゅんばんをかえれ"
+	line "場所うぶがぐっと"
+	cont "らくになるぞ！"
+	para "でんきわざはタケシ"
+	line "の地面タイプには"
+	cont "きかないぞ！"
 	done
 
 PewterGymG1GuideWonText:
-	text "やっぱり"
-	line "そうだ！きみは"
+	text "やっぱりそ"
+	line "うだ！きみは"
 	cont "チャンピオンだ！"
 	done
 

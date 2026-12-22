@@ -1,15 +1,13 @@
 ToddAnswerPhoneText:
-	text "もしもし？ぼく"
-	line "@"
+	text "もしもし？ぼく@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "やあ、<PLAY_G>！"
+	para "やあ<PLAY_G>！"
 	done
 
 ToddAnswerPhoneDayText:
-	text "もしもし？ぼく"
-	line "@"
+	text "もしもし？ぼく@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -18,17 +16,15 @@ ToddAnswerPhoneDayText:
 	done
 
 ToddAnswerPhoneNiteText:
-	text "もしもし？ぼく"
-	line "@"
+	text "もしもし？ぼく@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>！"
+	para "あ<PLAY_G>！"
 	done
 
 ToddGreetText:
-	text "もしもし、ぼく"
-	line "@"
+	text "もしもしぼく@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -36,32 +32,30 @@ ToddGreetText:
 	done
 
 ToddGreetDayText:
-	text "もしもし、ぼく"
-	line "@"
+	text "もしもしぼく@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>、いま"
-	line "なにしてるんだい？"
+	para "<PLAY_G>いまなに"
+	line "してるんだい？"
 	done
 
 ToddGreetNiteText:
-	text "もしもし、ぼく"
-	line "@"
+	text "もしもしぼく@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "<PLAY_G>、おそくに"
+	para "<PLAY_G>おそくに"
 	line "ごめんね。"
 	done
 
 ToddGenericText:
-	text "ポケモンどうやって"
+	text "<POKEMON>どうや<TM>"
 	line "育ててるんだい？"
 
 	para "ぼくはそだてやに"
-	line "あずけたり、道具を"
+	line "あずけたり道具を"
 
-	para "使ったりいろいろ"
+	para "つか<KOUGEKI>りいろいろ"
 	line "ためしてるよ。"
 	done

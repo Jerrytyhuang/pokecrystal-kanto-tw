@@ -2,7 +2,7 @@
 	dw 9, 195 ; height (dm), weight (hg)
 
 	db   "自分にさいみんをか"
-	next "けねているあいだで"
+	next "けね<WATASHI>あいだで"
 	next "も危険をさっちする"
 
 	page "とすぐにテレポート"

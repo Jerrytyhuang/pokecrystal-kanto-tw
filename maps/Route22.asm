@@ -7,7 +7,9 @@ VictoryRoadEntranceSign:
 	jumptext VictoryRoadEntranceSignText
 
 VictoryRoadEntranceSignText:
-	text "ポケモンリーグ"
+	text "<KOKO_WA><POKEMON>"
+	line "りーグチャン"
+	cont "ピオンロード入口"
 
 	para "チャンピオンロード"
 	line "いりぐち"

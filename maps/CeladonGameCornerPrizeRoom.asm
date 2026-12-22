@@ -208,10 +208,10 @@ CeladonGameCornerPrizeRoomPokemonVendor:
 	db "やめる@"
 
 CeladonGameCornerPrizeRoomGentlemanText:
-	text "ポリゴンが欲しいの"
-	line "に"
-	cont "コインがあと100枚"
-	cont "足りないんだ……"
+	text "ポリゴンがほしいの"
+	line "にコインがあと"
+	cont "100まいたりないん"
+	cont "だ<……>"
 	done
 
 CeladonGameCornerPrizeRoomPharmacistText:
@@ -220,22 +220,23 @@ if DEF(_CRYSTAL_AU)
 	line "ないんだ。"
 	done
 else
-	text "ふう……"
+	text "ふう<……>"
 
-	para "冷静にならないと…"
+	para "れいせいにならな"
+	line "いと…"
 
-	para "熱くなったら"
-	line "お金を全部"
-	cont "スッちまう……"
+	para "あつくな<KOUGEKI>らおか"
+	line "ねを全部スッちま"
+	cont "う<……>"
 	done
 endc
 
 CeladonPrizeRoom_PrizeVendorIntroText:
 	text "いらっしゃいませ！"
 
-	para "コインをすてきな景"
-	line "品と"
-	cont "交換できますよ！"
+	para "コインをすてきな"
+	line "けいひんと交換で"
+	cont "きますよ！"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:
@@ -243,35 +244,34 @@ CeladonPrizeRoom_AskWhichPrizeText:
 	done
 
 CeladonPrizeRoom_ConfirmPurchaseText:
-	text "お選びなのは"
-	line "@"
+	text "おえらびなのは@"
 	text_ram wStringBuffer3
 	text "ですか？"
 	done
 
 CeladonPrizeRoom_HereYouGoText:
-	text "どうぞお受け取りを！"
+	text "どうぞおうけと"
+	line "りを！"
 	done
 
 CeladonPrizeRoom_NotEnoughCoinsText:
-	text "コインが"
-	line "足りませんよ。"
+	text "コインがたりませ"
+	line "んよ。"
 	done
 
 CeladonPrizeRoom_NotEnoughRoomText:
-	text "もう持ちきれない"
-	line "みたいですよ。"
+	text "もうもちきれないみ"
+	line "たいですよ。"
 	done
 
 CeladonPrizeRoom_ComeAgainText:
-	text "コインを集めて"
-	line "また来てくださいね！"
+	text "コインをあつめてま"
+	line "たきてくださいね！"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:
 	text "あら？コインケース"
-	line "が"
-	cont "ないようですよ。"
+	line "がないようですよ。"
 	done
 
 CeladonGameCornerPrizeRoom_MapEvents:

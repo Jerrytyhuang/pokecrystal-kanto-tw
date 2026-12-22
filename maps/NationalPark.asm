@@ -306,111 +306,125 @@ NationalParkHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 NationalParkLassText:
-	text "ほら！わたしの"
-	line "カバンを見てよ！"
+	text "見て見て！私の"
+	line "バッグ！"
 
-	para "ずかんのお気に入り"
-	line "を"
-	cont "プリントして"
-	cont "はってるの。"
+	para "だいすきな<POKEMON>"
+	line "のずかんをプりント"
+	cont "しては<TM>るの！"
 	done
 
 NationalParkPokefanFText:
-	text "むすめからもらった"
-	line "メールだよ。読むと"
-	cont "元気がでるんだ。"
+	text "この小さなか"
+	line "みはねむすめにも"
+	cont "ら<KOUGEKI>メールなの"
+	cont "うれしいわ"
 	done
 
 NationalParkTeacher1Text:
-	text "みんなよく聞いて！"
+	text "はいちゅうもーく！"
 
-	para "……おっと つい"
-	line "先生のくせが"
-	cont "出てしまうわね。"
+	para "<……>あらいけない"
+	line "きょうししてるクセ"
+	cont "がでちゃ<KOUGEKI>"
 
-	para "あなたもポケモン"
-	line "トレーナーよね。"
+	para "あなた"
+	line "<POKEMON><TRAINER>"
+	cont "ね"
 
-	para "がんばっているから"
-	line "これをあげるわ。"
+	para "いっしょうけんめ"
+	line "いがんば<TM>るみ"
+	cont "たいだからこれを"
+	cont "あげるわ！"
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "ポケモンにその"
-	line "せんせいのツメを"
+	text "その先生のツメは"
+	line "<POKEMON>にもたせ"
+	cont "るとたまに先生こ"
+	cont "うげきをするように"
+	cont "なるのよ！"
 
 	para "持たせてみて。"
 	line "先制できるかも。"
 	done
 
 NationalParkYoungster1Text:
-	text "ずかんからプリント"
-	line "した"
-	cont "シールで遊んでるの。"
+	text "プりントした"
+	line "<POKEMON>ずか"
+	cont "んで友達と遊んで"
+	cont "るんだ！"
 	done
 
 NationalParkYoungster2Text:
-	text "勝ったら相手の"
-	line "シールがもらえるよ。"
+	text "かてば相手のずか"
+	line "んシールをもらえる"
+	cont "のさ！"
 	done
 
 NationalParkTeacher2Text:
-	text "公園のお散歩は好き"
-	line "だけど草むらには"
-	cont "入らないようにして"
-	cont "る"
+	text "いつもこうえんを"
+	line "さんぽしてるの"
+	cont "くさの中にはは"
+	cont "いらないけどね"
 
-	para "トレーナーにすぐ"
-	line "見つかるからね……"
+	para "だ<TM>"
+	line "<POKEMON><TRAINER>"
+	cont "が勝負をしかけてく"
+	cont "るからよ！"
 	done
 
 NationalParkPersianText:
-	text "ペルシアン:シャア！"
+	text "ぺルシアン"
+	line "「フフシャーッ！"
 	done
 
 NationalParkGameboyKidText:
-	text "ポケモンずかんを"
-	line "プリントしてるとこ。"
+	text "<POKEMON>ずかんを"
+	line "プりンタでプりント"
+	cont "してるんだ！"
 
-	para "メールやボックスも"
-	line "プリントできるよ。"
+	para "メールや<PC>の"
+	line "ボックスもプりント"
+	cont "できるんだよ！"
 	done
 
 SchoolboyJack1SeenText:
-	text "ポケモンの世界は"
-	line "とってもおくぶかい。"
+	text "<POKEMON>はおくが"
+	line "ふかいまだまだ知ら"
+	cont "ないことがいっぱい"
 
-	para "まだわからないこと"
-	line "も"
-	cont "たくさんある。"
+	para "でもねぼくのちしき"
+	line "はきみよりたくさん"
+	cont "あるよ！"
 
 	para "でもきみよりは"
 	line "くわしいはずさ！"
 	done
 
 SchoolboyJack1BeatenText:
-	text "な、な、なんだと？"
+	text "むむむ？"
 	done
 
 SchoolboyJackTradeMonText:
-	text "まだまだ学ぶことが"
-	line "たくさんあるね。"
+	text "まだまだまなぶこと"
+	line "がたくさんあるね。"
 
-	para "たとえば……"
+	para "たとえば<……>"
 
-	para "わざマシンはぜんぶ"
-	line "で"
-	cont "{d:NUM_TMS}種ある。"
+	para "わざマシンは全部で"
+	line "{d:NUM_TMS}種類ある。"
 
-	para "交換したポケモン"
-	line "は"
-	cont "育ちが早いんだよ。"
+	para "交換した<POKEMON>は"
+	line "そだちが早いん"
+	cont "だよ。"
 	done
 
 PokefanfBeverly1SeenText:
-	text "わたしのポケモン"
-	line "すごくかわいいでし"
-	cont "ょ。"
+	text "あたしの<POKEMON>か"
+	line "わいいんですの"
+	cont "よちょっとじまんさ"
+	cont "せていただくわ"
 
 	para "どれだけじまんの子"
 	line "か"
@@ -420,85 +434,96 @@ PokefanfBeverly1SeenText:
 	done
 
 PokefanfBeverly1BeatenText:
-	text "じまん勝負なら"
-	line "負けないけど……"
+	text "勝負じゃかないませ"
+	line "んわじまんならまけ"
+	cont "ませんのに…"
 	done
 
 PokefanBeverlyCuteMonText:
-	text "きみのポケモンも"
-	line "なかなかかわいいわ"
-	cont "ね。"
+	text "あなたの<POKEMON>"
+	line "ちゃんもと<TM>も"
+	cont "キュートだとおも"
+	cont "いますわ"
 	done
 
 PokefanmWilliamSeenText:
-	text "たとえ好かれなくて"
-	line "も"
-	cont "わたしたちは"
-	cont "愛し続けるの。"
+	text "ひたすらに<POKEMON>"
+	line "をかわいがる！き"
+	cont "らわれてもかわいが"
+	cont "る！それがだいすき"
+	cont "クラブのきまり！"
 
-	para "それがポケモンファ"
+	para "それが<POKEMON>ファ"
 	line "ン"
-	cont "ってものさ。"
+	cont "<TM>ものさ。"
 	done
 
 PokefanmWilliamBeatenText:
-	text "わ、わたしのポケモ"
-	line "ン"
+	text "ポ<POKEMON>ちゃん！"
 	done
 
 PokefanmWilliamAfterBattleText:
-	text "勝負は負けたけど"
-	line "可愛さなら"
-	cont "わたしの勝ちよ！"
+	text "勝負には負けたけ"
+	line "どわしの<POKEMON>の"
+	cont "ほうがラブりーだか"
+	cont "らわしのかち！"
 	done
 
 PokefanFBeverlyMarillFriendText:
-	text "友達がマリルを"
-	line "飼ってるの！"
+	text "お友達マりル持<TM>"
+	line "ますの！マりル<TM>"
+	cont "かわいいですわよね"
 
-	para "すごくかわいいのよ。"
+	para "いいわねマりル私も"
+	line "ほしいですわ…"
 
 	para "ああ わたしも"
-	line "マリルほしいな……"
+	line "マリルほしいな<……>"
 	done
 
 LassKriseSeenText:
-	text "なあに？どうして"
-	line "じっと見てるの？"
+	text "なあに？人のか"
+	line "おじろじろみて"
 
-	para "あ 勝負したいの？"
+	para "えっ勝負なの"
 	done
 
 LassKriseBeatenText:
-	text "……むむっ……"
+	text "<……>うーん"
 	done
 
 LassKriseAfterBattleText:
-	text "かわいいから見てる"
-	line "のか"
-	cont "と思っちゃった！"
+	text "あたしがかわいいか"
+	line "らじっとみてるのか"
+	cont "とおもっちゃ<KOUGEKI>！"
 	done
 
 NationalParkRelaxationSquareText:
-	text "いこいの広場"
-	line "自然公園"
+	text "いこいのひろば"
+	line "自然こうえん"
 	done
 
 NationalParkBattleNoticeText:
-	text "なんて書いて"
-	line "あるのかな？"
+	text "チラシがは<TM>"
+	line "ある！"
 
-	para "ポケモン勝負は"
-	line "草むらの中で。"
+	para "<POKEMON>勝負は"
+	line "草むらだけでおねが"
+	cont "いします"
 
-	para "自然公園管理室"
+	para "<……>自然こうえんか"
+	line "んりじむしょよ"
+	cont "り<……>"
 	done
 
 NationalParkTrainerTipsText:
-	text "おとくなけいじ板"
+	text "おとくなけいじ"
+	line "ばん！"
 
-	para "メールを開いて"
-	line "スタートでプリント。"
+	para "メールのがめんで"
+	line "スタートボタンを"
+	cont "プッシュ！メールを"
+	cont "プりントできます！"
 	done
 
 NationalPark_MapEvents:

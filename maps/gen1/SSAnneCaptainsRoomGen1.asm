@@ -39,52 +39,51 @@ SSAnneCaptainG1Book:
 
 SSAnneCaptainG1TrashText:
 	text "うわ！みなければよ"
-	line "かった！"
+	line "か<KOUGEKI>！"
 	done
 
 SSAnneCaptainG1BookText:
-	text "「ふなよいなおし」"
-	line "……せんちょうがよ"
-	cont "んでる！"
+	text "「ふなよいなお"
+	line "し」<……>船長が"
+	cont "よんでる！"
 	done
 
 SSAnneCaptainG1SickText:
-	text "せんちょう「うう……"
-	line "くるしい……"
-	cont "ぐえ……ふなよいだ……"
-	para "<PLAYER>はせんちょ"
-	line "うのせなかをさすっ"
-	cont "た！"
-	para "さすり……"
-	line "さすり……"
+	text "船長「うう<……>く"
+	line "るしい<……>ぐえ<……>"
+	cont "ふなよいだ<……>"
+	para "<PLAYER>は船長の"
+	line "せなかをさす<KOUGEKI>！"
+	para "さすり<……>"
+	line "さすり<……>"
 	done
 
 SSAnneCaptainG1BetterText:
-	text "せんちょう「ふう！"
-	line "ありがとう！だいぶ"
-	cont "らくになったよ！"
+	text "船長「ふう！ありが"
+	line "とう！だいぶらくに"
+	cont "な<KOUGEKI>よ！"
 	para "ぼくのいあいぎりを"
-	line "みてみたいかい？"
-	para "元気だったら、みせ"
-	line "てあげたんだが……"
-	para "そうだ！"
-	line "これをあげよう！"
-	para "ポケモンにおぼえさ"
+	line "みてみ大会？"
+	para "元気だ<KOUGEKI>ら見せて"
+	line "あげたんだが<……>"
+	para "そうだ！これを"
+	line "あげよう！"
+	para "<POKEMON>におぼえさ"
 	line "せばいつでもいあい"
 	cont "ぎりがみられるよ！"
 	done
 
 SSAnneCaptainG1NotSickText:
-	text "せんちょう「ふう！"
-	para "ふなよいもなおった"
-	line "し、しゅっこうの時"
-	cont "間だ。"
+	text "船長「ふう！"
+	para "ふなよいもなお<KOUGEKI>"
+	line "ししゅっこうの"
+	cont "時間だ。"
 	done
 
 SSAnneCaptainG1NoRoomText:
-	text "おっと！道具がいっ"
-	line "ぱいでもてないみた"
-	cont "いだぞ！"
+	text "おっと！道具が"
+	line "いっぱいでもてない"
+	cont "みたいだぞ！"
 	done
 SSAnneCaptainsRoomGen1_MapEvents:
 	db 0, 0 ; filler

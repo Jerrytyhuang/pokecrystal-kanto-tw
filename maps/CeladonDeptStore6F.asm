@@ -102,8 +102,9 @@ CeladonDeptStore6FElevatorButton: ; unreferenced
 	jumpstd ElevatorButtonScript
 
 CeladonVendingText:
-	text "自動はんばい機だ！"
-	line "何を買おうかな。"
+	text "じどうはんばいき"
+	line "だ！ほしいのみもの"
+	cont "は<……><……>"
 	done
 
 CeladonClangText:
@@ -112,38 +113,40 @@ CeladonClangText:
 	para "@"
 	text_ram wStringBuffer3
 	text_start
-	line "が出てきた。"
+	line "がでてきた。"
 	done
 
 CeladonVendingNoMoneyText:
-	text "おっと、"
-	line "お金が足りない……"
+	text "おかねがたりな"
+	line "いぞ！"
 	done
 
 CeladonVendingNoSpaceText:
-	text "これ以上"
-	line "持てないぞ……"
+	text "これ以上もてない！"
 	done
 
 CeladonDeptStore6FSuperNerdText:
-	text "ルーレット付きの"
-	line "自動はんばい機か…"
-	cont "…"
+	text "あたりクジつきのじ"
+	line "どうはんばいき<……>"
+	cont "最近みかけないね"
 
-	para "最近はめったに"
+	para "最近はめ<KOUGEKI>に"
 	line "見ないわね。"
 	done
 
 CeladonDeptStore6FYoungsterText:
-	text "えー！ここはゲーム"
-	line "できないんだ！"
+	text "ねーねー！"
+	line "ここゲームがない"
+	cont "よーボクゲームで"
+	cont "あそびたいよー"
 
-	para "遊びたかったのに…"
+	para "遊びたか<KOUGEKI>のに…"
 	done
 
 CeladonDeptStore6FDirectoryText:
-	text "6階 屋上広場"
-	line "自動はんばい機"
+	text "6かい<……>いこいの"
+	line "ひろば<……>じどうは"
+	cont "んばいき"
 	done
 
 CeladonDeptStore6F_MapEvents:

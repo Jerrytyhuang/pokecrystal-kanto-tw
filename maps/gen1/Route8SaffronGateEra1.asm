@@ -69,35 +69,34 @@ Route8GateG1TryDrinkScript:
 
 
 Route8GateG1ParchedText:
-	text "ああ、ぼうず！"
-	line "のどがカラカラだ！"
-	para "……えっ？そののみも"
-	line "のをくれるのか？あ"
-	cont "りがとうよ！"
+	text "ああぼうず！のどが"
+	line "カラカラだ！"
+	para "<……>えっ？そののみ"
+	line "ものをくれるのか？"
+	cont "ありがとうよ！"
 	done
 
 Route8GateG1GoThroughText:
-	text "……ゴクゴク……"
-	para "……ぷはー……"
+	text "<……>ゴクゴク<……>"
+	para "<……>ぷはー<……>"
 	para "ヤマブキシティに"
-	line "いきたいのか……"
-	para "……とおっていいぞ。"
+	line "いきたいのか<……>"
+	para "<……>通<TM>いいぞ。"
 	line "ほかのけいびいんに"
 	cont "もわけてやるよ！"
 	done
 
 Route8GateG1ThanksText:
-	text "おう、つめたいのみ"
-	line "ものありがとうな！"
+	text "おう冷たいのみもの"
+	line "ありがとうな！"
 	done
 
 Route8GateG1ThirstyText:
-	text "けいびちゅうなん"
-	line "だ。"
+	text "けいびちゅうな"
+	line "んだ。"
 	para "のどがかわいたぜ！"
-	para "おい、まて、"
-	line "このみちは"
-	cont "つうこうどめだ。"
+	para "おいまてこのみちは"
+	line "つうこうどめだ。"
 	done
 Route8SaffronGateEra1_MapEvents:
 	db 0, 0 ; filler

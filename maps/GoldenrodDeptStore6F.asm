@@ -97,48 +97,51 @@ GoldenrodDeptStore6FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodVendingText:
-	text "自動はんばい機だ！"
-	line "メニューがある。"
+	text "じどうはんばいき"
+	line "だ！ほしいのみもの"
+	cont "は<……><……>"
 	done
 
 GoldenrodClangText:
-	text "ガタン！出てきたぞ！"
-	cont "@"
+	text "ガタン！でてき"
+	line "たぞ！@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 GoldenrodVendingNoMoneyText:
-	text "お金が足りないや。"
+	text "おかねがたりな"
+	line "いぞ！"
 	done
 
 GoldenrodVendingNoSpaceText:
-	text "バッグがいっぱいだ。"
+	text "これ以上もてない！"
 	done
 
 GoldenrodDeptStore6FLassText:
-	text "ラッキーチャンネル"
-	line "は"
-	cont "聞いてるかい？"
-	para "当てたいなら"
-	line "いろんな人と交換"
-	cont "して"
-	cont "いろんなアイディー"
-	cont "を"
-	cont "集めるんだぞ！"
+	text "ねえあなたラジオの"
+	line "ラッキーチャンネル"
+	cont "きいてる？"
+	para "あれ<TM>いろん"
+	line "なひとと<POKEMON>"
+	cont "交換していろんな"
+	cont "アイディあつめ"
+	cont "たほうがあたりや"
+	cont "すくなるのよね"
 	done
 
 GoldenrodDeptStore6FSuperNerdText:
-	text "買い物につかれたら"
-	line "じはん機のジュース"
-	cont "さ。"
-	cont "ポケモンもきっと"
-	cont "喜ぶぞ。"
+	text "つかれたときは"
+	line "じどうはんばいきの"
+	cont "のみものが1ばん！"
+	cont "<POKEMON>ものみもの"
+	cont "だいすきなんだ"
 	done
 
 GoldenrodDeptStore6FDirectoryText:
-	text "一休みしよう！"
-	line "6階 きゅうけい広場"
+	text "おかいものにつか"
+	line "れたら6かい<……>"
+	cont "いこいのひろば"
 	para "自動はんばい機コー"
 	line "ナー"
 	done

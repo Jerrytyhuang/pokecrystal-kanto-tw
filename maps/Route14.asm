@@ -51,21 +51,24 @@ TrainerPokefanmTrevor:
 	end
 
 PokefanmCarterSeenText:
-	text "ここだけの話だが"
-	line "ずいぶん苦労して"
+	text "くろうして手に"
+	line "入れたじまんの"
+	cont "<POKEMON>と勝負だ！"
 
-	para "かわいいポケモンを"
+	para "かわいい<POKEMON>を"
 	line "集めたんだぞ。"
 	done
 
 PokefanmCarterBeatenText:
-	text "あわわわ！"
+	text "うわあ<……>！"
 	done
 
 PokefanmCarterAfterBattleText:
-	text "ゼニガメ ヒトカゲ"
-	line "それにフシギダネ…"
-	cont "…"
+	text "ゼニガメヒト"
+	line "カゲフシギダネこの"
+	cont "くみあわせ<TM>けっ"
+	cont "こうバランスいいと"
+	cont "思うんだ！"
 
 	para "バランスのいい"
 	line "組み合わせだと思う"
@@ -73,45 +76,57 @@ PokefanmCarterAfterBattleText:
 	done
 
 BirdKeeperRoySeenText:
-	text "愛しいとりポケモン"
-	line "と"
-	cont "いっしょに空を飛ぶ"
-	cont "のが夢なんだ。"
+	text "だいすきなとり"
+	line "<POKEMON>とおおぞ"
+	cont "らとぶのがボクの"
+	cont "ゆめ！"
 	done
 
 BirdKeeperRoyBeatenText:
-	text "夢は見られるけど"
-	line "飛べやしないよ……"
+	text "ばたばたー！"
+	line "はばたいてもボクは"
+	cont "とべない！"
 	done
 
 BirdKeeperRoyAfterBattleText:
-	text "そらをとぶを覚えた"
-	line "ポケモンがいるのか？"
+	text "きみの<POKEMON>ひで"
+	line "んワザの空をと"
+	cont "ぶ<TM>もちろん覚え"
+	cont "てるんでしょうらや"
+	cont "ましいーなあ<……>"
 
 	para "うらやましいな。"
 	done
 
 PokefanmTrevorSeenText:
-	text "ねえ 知ってる……？"
+	text "やぁやぁ知<TM>い"
+	line "ますか？"
 
-	para "思い出の場所で"
-	line "ポケモンを育てると"
+	para "<POKEMON>ちゃんは"
+	line "おもいでの場所で"
+	cont "強くなるといつも"
+	cont "よりなついてくれる"
+	cont "んですよ"
 
 	para "もっと仲良しに"
 	line "なるらしいよ。"
 	done
 
 PokefanmTrevorBeatenText:
-	text "このコダックは"
-	line "どこで会ったかな？"
+	text "このコダックちゃ"
+	line "んとはいつどこでで"
+	cont "あ<KOUGEKI>んだっけ？"
 	done
 
 PokefanmTrevorAfterBattleText:
-	text "どこでつかまえたか"
-	line "すぐわかる方法が"
+	text "自分の<POKEMON>ちゃ"
+	line "んといつどこでで"
+	cont "あ<KOUGEKI>のか…簡単に"
+	cont "わかればいいの"
+	cont "になぁ"
 
 	para "あればいいのに"
-	line "なあ……"
+	line "なあ<……>"
 	done
 
 Route14_MapEvents:

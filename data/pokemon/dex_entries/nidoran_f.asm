@@ -6,5 +6,5 @@
 	next "におそわれたときは"
 
 	page "頭にある小さな毒の"
-	next "ツノを使って身を守"
-	next "っている。@"
+	next "ツノを使<TM>身を守"
+	next "っ<WATASHI>。@"

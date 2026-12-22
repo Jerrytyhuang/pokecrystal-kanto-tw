@@ -77,23 +77,22 @@ Route17G1AlwaysOnBikeCallback:
 	endcallback
 
 TrainerRoute17G1ASeenText:
-	text "子どもと戦っても"
-	line "金にならねえぜ！"
+	text "子供と戦<TM>も"
+	line "きんにならねえぜ！"
 	done
 
 TrainerRoute17G1ABeatenText:
-	text "燃え"
-	line "つきたぜ！"
+	text "もえつきたぜ！"
 	done
 
 TrainerRoute17G1AAfterText:
 	text "サイクリングロード"
 	line "にいいもんがたくさ"
-	cont "ん落ちてるぜ！"
+	cont "んおちてるぜ！"
 	done
 
 TrainerRoute17G1BSeenText:
-	text "なんの用だ"
+	text "なんのようだ"
 	line "ボウズ？"
 	done
 
@@ -102,8 +101,8 @@ TrainerRoute17G1BBeatenText:
 	done
 
 TrainerRoute17G1BAfterText:
-	text "おれの腹でふっ飛ば"
-	line "してやるぜ！"
+	text "おれのはらでふっと"
+	line "ばしてやるぜ！"
 	done
 
 TrainerRoute17G1CSeenText:
@@ -112,79 +111,81 @@ TrainerRoute17G1CSeenText:
 	done
 
 TrainerRoute17G1CBeatenText:
-	text "クラッシュ"
-	line "大ばくはつ！"
+	text "クラッシュだいばく"
+	line "はつ！"
 	done
 
 TrainerRoute17G1CAfterText:
-	text "坂道を"
-	line "ぶっ飛ばすぜ！"
+	text "さかみちをぶっと"
+	line "ばすぜ！"
 	done
 
 TrainerRoute17G1DSeenText:
-	text "おれたち暴走族！"
-	line "公道の星だ！"
+	text "おれたちぼうそう"
+	line "ぞく！こうどうの"
+	cont "ほしだ！"
 	done
 
 TrainerRoute17G1DBeatenText:
-	text "けむりが出てるぜ！"
+	text "けむりがでてるぜ！"
 	done
 
 TrainerRoute17G1DAfterText:
-	text "スリルを"
-	line "探してるのか？"
+	text "スリルを探してる"
+	line "のか？"
 	done
 
 TrainerRoute17G1ESeenText:
-	text "ビリリダマで"
-	line "しびれさせてやる！"
+	text "ビリリダマでしびれ"
+	line "させてやる！"
 	done
 
 TrainerRoute17G1EBeatenText:
-	text "アースされ"
-	line "ちまった！"
+	text "アースされち"
+	line "ま<KOUGEKI>！"
 	done
 
 TrainerRoute17G1EAfterText:
-	text "おれのビリリダマ"
-	line "はいきょの発電所で"
+	text "おれのビリリダマは"
+	line "いきょの発電所で"
 	cont "つかまえたんだぜ。"
 	done
 
 TrainerRoute17G1FSeenText:
-	text "おれのポケモン"
+	text "おれの<POKEMON>"
 	line "進化しねえんだ！"
 	cont "なんでだ？"
 	done
 
 TrainerRoute17G1FBeatenText:
-	text "くそっ"
-	line "おまえな！"
+	text "くそっおまえな！"
 	done
 
 TrainerRoute17G1FAfterText:
-	text "進化の石を使わない"
-	line "と進化しないポケモ"
-	cont "ンもいるかも。"
+	text "進化のいしをつか"
+	line "わないとしんか"
+	cont "しない<POKEMON>も"
+	cont "いるかも。"
 	done
 
 TrainerRoute17G1GSeenText:
-	text "ちょっと"
-	line "運動しなきゃな！"
+	text "ちょっとうんどうし"
+	line "なきゃな！"
 	done
 
 TrainerRoute17G1GBeatenText:
-	text "ふうっ！"
-	line "いいあ世界たぜ！"
+	text "ふうっ！いいあせか"
+	line "いたぜ！"
 	done
 
 TrainerRoute17G1GAfterText:
-	text "だいぶ"
-	line "やせたはずだぜ！"
+	text "だいぶやせたは"
+	line "ずだぜ！"
 	done
 
 TrainerRoute17G1HSeenText:
-	text "反逆者になれ！"
+	text "はんぎゃくしゃに"
+	line "なれ！"
 	done
 
 TrainerRoute17G1HBeatenText:
@@ -192,13 +193,14 @@ TrainerRoute17G1HBeatenText:
 	done
 
 TrainerRoute17G1HAfterText:
-	text "信念のためにいつで"
-	line "も戦えるように"
+	text "しんねんのために"
+	line "いつでもたたか"
+	cont "えるように"
 	done
 
 TrainerRoute17G1ISeenText:
-	text "いい自転車だな！"
-	line "乗り心地はどうだ？"
+	text "いい自転車だな！の"
+	line "りごこちはどうだ？"
 	done
 
 TrainerRoute17G1IBeatenText:
@@ -206,8 +208,9 @@ TrainerRoute17G1IBeatenText:
 	done
 
 TrainerRoute17G1IAfterText:
-	text "坂道だとハンドルが"
-	line "むずかしいぜ！"
+	text "さかみちだと"
+	line "ハンドルが難し"
+	cont "いぜ！"
 	done
 
 TrainerRoute17G1JSeenText:
@@ -216,52 +219,53 @@ TrainerRoute17G1JSeenText:
 	done
 
 TrainerRoute17G1JBeatenText:
-	text "満足した"
-	line "かよ？"
+	text "まんぞくしたかよ？"
 	done
 
 TrainerRoute17G1JAfterText:
-	text "ひとねむり"
-	line "するか……"
+	text "ひとねむりする"
+	line "か<……>"
 	done
 
 Route17G1NoticeSign1Text:
-	text "お知らせ！"
-	para "道に落ちている"
+	text "おしらせ！"
+	para "道におち<WATASHI>"
 	line "道具に注意！"
 	done
 
 Route17G1TrainerTips1Text:
-	text "おとくなけいじ板"
-	para "ポケモンは1ひきず"
+	text "おとくなけいじばん"
+	para "<POKEMON>は1ひきず"
 	line "つこせいがちがう。"
 	para "タイプとレベルが"
-	line "同じでも強さの"
-	cont "のび方はちがうぞ。"
+	line "おなじでも強さのの"
+	cont "びかたはちがうぞ。"
 	done
 
 Route17G1TrainerTips2Text:
-	text "おとくなけいじ板"
-	para "坂道でエーボタンか"
-	line "ビーボタンをおすと"
-	cont "止まることができ"
-	cont "る。"
+	text "おとくなけいじばん"
+	para "さかみちで"
+	line "エーボタンか"
+	cont "ビーボタンをおすと"
+	cont "とまることがで"
+	cont "きる。"
 	done
 
 Route17G1SignText:
-	text "17番道路"
+	text "17<ROUTE>"
 	line "タマムシーセキチク"
 	done
 
 Route17G1NoticeSign2Text:
-	text "お知らせ！"
-	para "勝負を投げるな"
-	line "ボールを投げろ！"
+	text "おしらせ！"
+	para "勝負をなげるな"
+	line "ボールをなげろ！"
 	done
 
 Route17G1CyclingRoadEndsSignText:
 	text "サイクリングロード"
-	line "下り坂ここまで！"
+	line "くだりざかここ"
+	cont "まで！"
 	done
 Route17Gen1_MapEvents:
 	db 0, 0 ; filler

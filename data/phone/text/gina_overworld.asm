@@ -1,64 +1,62 @@
 GinaAskNumber1Text:
-	text "強い トレーナーを"
-	line "見ると おうえん"
-	cont "したく なるの。"
+	text "強い<TRAINER>を"
+	line "みるとおうえんした"
+	cont "くなるの。"
 
-	para "さんぽの ときに"
-	line "道具を ひろうの。"
+	para "さんぽのときに"
+	line "道具をひろうの。"
 
-	para "なにか ひろったら"
-	line "きみに あげるよ！"
+	para "なにかひろ<KOUGEKI>らき"
+	line "みにあげるよ！"
 
-	para "電話番号を"
-	line "教えて くれる？"
+	para "電話番号を教えてく"
+	line "れる？"
 
-	para "ひろったら すぐに"
-	line "電話 するから。"
+	para "ひろ<KOUGEKI>らすぐにで"
+	line "んわするから。"
 	done
 
 GinaAskNumber2Text:
-	text "道具を ひろったら"
-	line "きみに あげるよ！"
+	text "道具をひろ<KOUGEKI>らき"
+	line "みにあげるよ！"
 
-	para "電話番号を"
-	line "教えて くれる？"
+	para "電話番号を教えてく"
+	line "れる？"
 	done
 
 GinaNumberAcceptedText:
-	text "ひろったら すぐに"
-	line "電話 するから！"
+	text "ひろ<KOUGEKI>らすぐにで"
+	line "んわするから！"
 	done
 
 GinaNumberDeclinedText:
-	text "そう？ いいよ、"
-	line "ずっと おうえん"
-	cont "してる からね！"
+	text "そう？いいよずっと"
+	line "おうえんしてるか"
+	cont "らね！"
 	done
 
 GinaPhoneFullText:
-	text "でも 電話ちょうが"
-	line "いっぱい だよ！"
+	text "でも電話帳がいっぱ"
+	line "いだよ！"
 	done
 
 GinaRematchText:
-	text "まってた よ！"
+	text "ま<TM>たよ！"
 
-	para "前より うまく"
-	line "なったんだ から！"
+	para "まえよりうまく"
+	line "な<KOUGEKI>んだから！"
 	done
 
 GinaGiftText:
-	text "やっと きたね！"
+	text "やっときたね！"
 
-	para "きっと よろこぶと"
-	line "おもう よ。"
+	para "きっとよろこぶと"
+	line "思うよ。"
 	done
 
 GinaPackFullText:
-	text "リュックが"
-	line "いっぱいみたい"
-	cont "だね。"
+	text "リュックがいっぱい"
+	line "みたいだね。"
 
-	para "あずかって"
-	line "おくね。"
+	para "あずか<TM>おくね。"
 	done

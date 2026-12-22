@@ -33,9 +33,9 @@ Route18G1NoDownhillCallback:
 	endcallback
 
 TrainerRoute18G1ASeenText:
-	text "草むらはぜんぶしら"
-	line "べて新しいポケモン"
-	cont "を探すんだ。"
+	text "草むらは全部しらべ"
+	line "て新しい<POKEMON>を"
+	cont "探すんだ。"
 	done
 
 TrainerRoute18G1ABeatenText:
@@ -43,30 +43,27 @@ TrainerRoute18G1ABeatenText:
 	done
 
 TrainerRoute18G1AAfterText:
-	text "自転車が"
-	line "ほしいな！"
+	text "自転車がほしいな！"
 	done
 
 TrainerRoute18G1BSeenText:
-	text "クルックー！"
-	line "とりのまね"
-	cont "うまいだろ？"
+	text "クルックー！とりの"
+	line "まねうまいだろ？"
 	done
 
 TrainerRoute18G1BBeatenText:
-	text "うるさかった"
-	line "かな！"
+	text "うるさか<KOUGEKI>かな！"
 	done
 
 TrainerRoute18G1BAfterText:
 	text "しゅうまつはうみの"
-	line "ポケモンも"
-	cont "あつめてるんだ！"
+	line "<POKEMON>もあつめて"
+	cont "るんだ！"
 	done
 
 TrainerRoute18G1CSeenText:
-	text "ここはぼくの場所"
-	line "だ！でてけ！"
+	text "<KOKO_WA>ぼくの"
+	line "場所だ！でてけ！"
 	done
 
 TrainerRoute18G1CBeatenText:
@@ -74,20 +71,21 @@ TrainerRoute18G1CBeatenText:
 	done
 
 TrainerRoute18G1CAfterText:
-	text "ここはぼくのお気に"
-	line "いりのポケモン"
-	cont "ポイントなんだ！"
+	text "<KOKO_WA>ぼくの"
+	line "おきにいりの"
+	cont "<POKEMON>ポイント"
+	cont "なんだ！"
 	done
 
 Route18G1SignText:
-	text "18ばん道路"
+	text "18<ROUTE>"
 	line "タマムシーセキチク"
 	done
 
 Route18G1CyclingRoadSignText:
 	text "サイクリングロード"
-	line "ほこうしゃは"
-	cont "つうこうきんし！"
+	line "ほこうしゃはつうこ"
+	cont "うきんし！"
 	done
 Route18Gen1_MapEvents:
 	db 0, 0 ; filler

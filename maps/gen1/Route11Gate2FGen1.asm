@@ -43,63 +43,56 @@ Route11Gate2FG1OaksAideScript:
 
 
 Route11Gate2FG1YoungsterScriptText:
-	text "ポケモン 交換の"
-	line "相手を 探してるの"
-	para "でも 今日は だれも"
+	text "<POKEMON>交換の"
+	line "相手を探してるの"
+	para "でも今日はだれも"
 	line "いなさそうね。"
 	done
 
 Route11Gate2FG1LeftBinocularsText:
-	text "望遠鏡を"
-	line "のぞいた。"
-	para "おおきな"
-	line "ポケモンがみちで"
-	cont "ねている！"
+	text "望遠鏡をのぞいた。"
+	para "大きな<POKEMON>が"
+	line "みちでね<WATASHI>！"
 	done
 
 Route11Gate2FG1RightBinocularsText:
-	text "望遠鏡を"
-	line "のぞいた。"
-	para "ハナダから"
-	line "シオンへはイワヤマ"
-	cont "トンネルをとおるし"
-	cont "かない。"
+	text "望遠鏡をのぞいた。"
+	para "ハナダからシオンへ"
+	line "はイワヤマトンネル"
+	cont "を通るしかない。"
 	done
 
 Route11Gate2FG1AideAskText:
-	text "やあ！"
-	line "おぼえてる？オーキ"
-	cont "ド博士の。"
-	para "ポケモンを 30種類"
-	line "つかまえていたら"
-	para "いい 道具を"
-	line "あげるよ。"
+	text "やあ！覚えてる？"
+	line "オーキド博士の。"
+	para "<POKEMON>を30種類つ"
+	line "かまえていたら"
+	para "いい道具をあげ"
+	line "るよ。"
 	done
 
 Route11Gate2FG1AideGiveText:
 	text "すごいな！"
-	line "30種類 いじょう"
-	cont "つかまえたんだね！"
-	cont "これを あげるよ！"
+	line "30種類以上つか"
+	cont "まえたんだね！"
+	cont "これをあげるよ！"
 	done
 
 Route11Gate2FG1AideNotEnoughText:
-	text "まだ 30種類 いか…"
-	line "つかまえたら"
-	cont "また きてくれよ！"
+	text "まだ30種類いか…"
+	line "つかまえたらまたき"
+	cont "てくれよ！"
 	done
 
 Route11Gate2FG1AideItemfinderText:
-	text "みえない"
-	line "道具が落ちてること"
-	cont "も ある。"
+	text "みえない道具がおち"
+	line "てることもある。"
 	para "ダウジングマシンは"
-	line "近くに"
-	cont "反応するよ。"
-	para "場所までは"
-	line "わからない自分で"
-	cont "探してみてくれよ"
-	cont "な！"
+	line "近くにはんのうす"
+	cont "るよ。"
+	para "場所まではわか"
+	line "らない自分で探して"
+	cont "みてくれよな！"
 	done
 Route11Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

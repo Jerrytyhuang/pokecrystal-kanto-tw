@@ -275,91 +275,102 @@ Route35FruitTree:
 	fruittree FRUITTREE_ROUTE_35
 
 CamperIvanSeenText:
-	text "ラジオのポケモン講"
-	line "座"
-	cont "を聞いてるんだ。"
+	text "ラジオでいろいろ"
+	line "<POKEMON>のじょう"
+	cont "ほうあつめてるか"
+	cont "らねけっこう強いと"
+	cont "思うよ"
 
-	para "強くなった気分だぜ。"
+	para "強くな<KOUGEKI>"
+	line "気分だぜ。"
 	done
 
 CamperIvanBeatenText:
-	text "参りました！"
+	text "まい<KOUGEKI>！"
 	done
 
 CamperIvanAfterBattleText:
-	text "ラジオの音楽で野生"
-	line "の"
-	cont "ポケモンの気分が"
-	cont "変わるんだってさ。"
+	text "ラジオばんぐみの"
+	line "音楽で野生の"
+	cont "<POKEMON>元気に"
+	cont "な<KOUGEKI>り大人し"
+	cont "くな<KOUGEKI>りするん"
+	cont "だよ！"
 	done
 
 CamperElliotSeenText:
-	text "かのじょの前でカッ"
-	line "コいい"
-	cont "ところを見せるぞ！"
+	text "よーし！かのじょに"
+	line "いいところみせよう"
+	cont "かな！"
 	done
 
 CamperElliotBeatenText:
-	text "一回くらい勝たせて"
-	line "くれてもいいのに…"
-	cont "…"
+	text "きみ<……>負けてくれ"
+	line "よ<……>"
 	done
 
 CamperElliotAfterBattleText:
-	text "かのじょの前ではじ"
-	line "を"
-	cont "かいてしまった……"
+	text "かのじょにかっこ"
+	line "悪いところみられ"
+	cont "ちゃ<KOUGEKI>なあ<……>"
 	done
 
 PicnickerBrookeSeenText:
-	text "かれ氏弱すぎて"
-	line "たよりにならないの。"
+	text "あたしのかれ"
+	line "弱くてたよりに"
+	cont "ならないの<……>"
 	done
 
 PicnickerBrookeBeatenText:
-	text "わあ！あなた強いね！"
+	text "あら強いんだ！"
 	done
 
 PicnickerBrookeAfterBattleText:
-	text "かれ氏よりポケモン"
-	line "の"
-	cont "方がたよりになるわ。"
+	text "かれより<POKEMON>の"
+	line "ほうがたよりになる"
+	cont "のもこまりものね"
 	done
 
 PicnickerKimSeenText:
-	text "あなたもジムに行く"
-	line "の"
-	cont "私もよ！"
+	text "あなた<POKEMON>ジム"
+	line "にい<TM>るの？"
+	cont "あたしもそうなのよ"
 	done
 
 PicnickerKimBeatenText:
-	text "ああ、勝てないわ…"
-	line "…"
+	text "うーんかてないわ"
 	done
 
 PicnickerKimAfterBattleText:
-	text "ジムバッジってきれ"
-	line "い。"
-	cont "集めてるのよ。"
+	text "ジムでもらえる"
+	line "バッジきれいだか"
+	cont "らあつめてるのよ"
 	done
 
 BirdKeeperBryanSeenText:
-	text "きみはどのボールを"
-	line "使ってるんだい？"
+	text "きみ<POKEMON>つか"
+	line "まえるときどんな"
+	cont "ボールつか<TM>る？"
 	done
 
 BirdKeeperBryanBeatenText:
-	text "おっと！速さが"
-	line "足りなかったな！"
+	text "ひゃあ素早さが"
+	line "たりてないかあ"
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "すぐににげ出す"
-	line "ポケモンもいるんだ。"
+	text "すぐにげる<POKEMON>"
+	line "いるだろ？そんなと"
+	cont "きやくにたつの"
+	cont "はガンテツさんの"
+	cont "スピードボール！"
 
-	para "ガンテツさんの"
-	line "スピードボールを使"
-	cont "う"
+	para "おれしろいぼんぐり"
+	line "見つけてはガンテツ"
+	cont "さんのところに"
+	cont "持<TM><TM>とくせい"
+	cont "ボールにしても"
+	cont "ら<TM>んだ"
 
 	para "といいぞ。"
 	line "しろぼんぐ"
@@ -367,93 +378,98 @@ BirdKeeperBryanAfterBattleText:
 	cont "も"
 
 	para "特製ボールを"
-	line "作ってくれるんだ。"
+	line "作<TM>くれるんだ。"
 	done
 
 JugglerIrwin1SeenText:
-	text "おれのかれいなボー"
-	line "ル投げ"
-	cont "を見せてやるよ！"
+	text "みよ！このかれいな"
+	line "ボールさばき！"
 	done
 
 JugglerIrwin1BeatenText:
-	text "ふう！おどろきの実"
-	line "力"
-	cont "だな！"
+	text "ひゅーしびれた"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "じまんのポケモンで"
-	line "おどろかせようと思"
-	cont "ったのに"
+	text "じまんの<POKEMON>"
+	line "でしびれさせようと"
+	cont "思<TM>いたのに"
+	cont "きみの強さにしびれ"
+	cont "たよ<……>！"
 
 	para "逆にきみの強さに"
 	line "おどろかされたよ！"
 	done
 
 BugCatcherArnieSeenText:
-	text "むしポケモンがいれ"
-	line "ば"
-	cont "どこへだって行くぜ！"
-	cont "おっす！"
+	text "むし<POKEMON>が"
+	line "いるならどんなと"
+	cont "ころにだ<TM>いくよ"
 	done
 
 BugCatcherArnieBeatenText:
-	text "あれ？なんで負けた？"
+	text "あっれー？負けるは"
+	line "ずないんだけどなー"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "おれのコンパンで"
-	line "虫取り大会に"
-	cont "優勝したんだぞ！"
+	text "おれの大事な"
+	line "コンパンこうえんの"
+	cont "むしとり大会で"
+	cont "優勝したときの"
+	cont "<POKEMON>だぜ"
 	done
 
 BugCatcherArnieYanmaText:
-	text "わあ……あそこに"
-	line "ヤンヤンマがいっぱ"
-	cont "い"
+	text "すごい…こんなに"
+	line "いっぱいの"
+	cont "ヤンヤンマがいるな"
+	cont "んて！"
 
-	para "びっくりして動けな"
-	line "く"
-	cont "なっちゃったよ。"
+	para "かんどうしちゃ<TM>"
+	line "うごけないよ！"
 	done
 
 FirebreatherWaltSeenText:
-	text "火ふきの芸を"
-	line "練習してるんだ！"
+	text "こんなところでひを"
+	line "ふく練習っ！"
 	done
 
 FirebreatherWaltBeatenText:
-	text "あちち！鼻先が"
-	line "こげそうだったぜ！"
+	text "あちちちはなのさ"
+	line "きっぽこげちゃ<KOUGEKI>"
 	done
 
 FirebreatherWaltAfterBattleText:
-	text "ラジオのマーチは"
-	line "野生ポケモンを"
-	cont "引き寄せるんだって。"
+	text "ラジオで"
+	line "<POKEMON>マーチ"
+	cont "きいてるといつも"
+	cont "より<POKEMON>がと"
+	cont "びだすぞ！"
 	done
 
 OfficerDirkSeenText:
-	text "夜は危険がいっぱい"
-	line "だ"
+	text "夜は危険がいっぱ"
+	line "いだ！"
 	done
 
 OfficerDirkBeatenText:
-	text "おやまあ！"
+	text "おっとっと"
 	done
 
 OfficerDirkAfterBattleText:
-	text "夜には夜の"
-	line "楽しさがあるさ。"
+	text "夜は夜で楽しいんだ"
+	line "よねじゃあんまりむ"
+	cont "りしないでね"
 
 	para "でも無理するんじゃ"
 	line "ないぞ？"
 	done
 
 OfficerDirkPrettyToughText:
-	text "たのもしいポケモン"
-	line "たちだなあ。"
+	text "つよそうな<POKEMON>"
+	line "だそれならどこへ"
+	cont "い<TM>も安心だ"
 
 	para "それならどこへ行っ"
 	line "ても"
@@ -461,7 +477,7 @@ OfficerDirkPrettyToughText:
 	done
 
 Route35SignText:
-	text "35番道路"
+	text "<KOKO_WA>35ばん道路"
 	done
 
 Route35_MapEvents:

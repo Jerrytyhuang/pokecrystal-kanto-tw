@@ -52,39 +52,50 @@ VictoryRoadGateStepDownMovement:
 	step_end
 
 VictoryRoadGateOfficerText:
-	text "実力をみとめられた"
-	line "トレーナーしか"
-	cont "とおれないぞ。"
+	text "ここからさきは"
+	line "本当に強い"
+	cont "<POKEMON><TRAINER>"
+	cont "だけとおれます"
 	done
 
 VictoryRoadGateNotEnoughBadgesText:
-	text "バッジがまだ8こ"
-	line "そろっていないな。"
+	text "あなたはまだ"
+	line "ジョウトのバッジを"
+	cont "すべて持<TM>ませ"
+	cont "んね！"
 
-	para "すまないが"
-	line "とおせないよ。"
+	para "きまりですからと"
+	line "おすわけにはいき"
+	cont "ません！"
 	done
 
 VictoryRoadGateEightBadgesText:
-	text "おお！"
-	line "バッジが8こ！"
+	text "おおーッ！それは"
+	line "ジョウトの8つの"
+	cont "バッジ！どうぞおと"
+	cont "おりください！"
 
 	para "どうぞ"
-	line "とおってくれ！"
+	line "とお<TM>くれ！"
 	done
 
 VictoryRoadGateLeftBlackBeltText:
-	text "このみちはシロガネ"
-	line "やま"
-	cont "へつづいている。"
+	text "このさきは<……>"
+	line "シロガネやま！"
+	cont "こわいほど強い"
+	cont "<POKEMON>がせいそく"
+	cont "してるぞ！"
 
 	para "すごく強い"
-	line "ポケモンがいるぞ。"
+	line "<POKEMON>がいるぞ。"
 	done
 
 VictoryRoadGateRightBlackBeltText:
-	text "ポケモンリーグへ"
-	line "いくのか？"
+	text "<POKEMON>りーグ"
+	line "ちょうせんか？"
+	cont "こわいほど強い"
+	cont "四天王がちょうせん"
+	cont "をまっ<WATASHI>ぞ！"
 
 	para "四天王は"
 	line "おそろしく強いぞ。"

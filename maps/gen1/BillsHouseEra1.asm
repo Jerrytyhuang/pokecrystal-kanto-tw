@@ -74,63 +74,58 @@ BillsHouseG1BillScript:
 
 BillsHouseG1NotAPokemonText:
 	text "やあ！ぼくは"
-	line "ポケモン…"
-	para "…なんて ウソさ！"
-	para "マサキだ！しんじつ"
-	line "のポケモンマニア"
+	line "<POKEMON>…"
+	para "…なんてウソさ！"
+	para "マサキだ！しんじ"
+	line "つの<POKEMON>マニア"
 	cont "さ！おい！"
-	para "なんだよ その"
-	line "うたがうめつきは？"
-	para "ウソじゃ"
-	line "ないって！じっけん"
-	cont "で ポケモンとがっ"
-	cont "たい しちまった！"
-	para "たのむ！てつだって"
+	para "なんだよそのうたが"
+	line "うめつきは？"
+	para "ウソじゃない<TM>！"
+	line "実験で<POKEMON>と"
+	cont "が<KOUGEKI>いしち"
+	cont "ま<KOUGEKI>！"
+	para "たのむ！てつだ<TM>"
 	line "くれ！"
 	done
 
 BillsHouseG1GottaHelpText:
-	text "いやだと！？たのむ"
-	line "よ！こまってる"
-	cont "ぼくをたすけて"
-	cont "くれよな！"
-	para "なあ あいぼう？た"
-	line "のむよ！いいだろ？"
+	text "いやだと！？"
+	line "たのむよ！"
+	cont "こま<TM>るぼくを"
+	cont "たすけてくれよな！"
+	para "なああいぼう？たの"
+	line "むよ！いいだろ？"
 	cont "よし！"
 	done
 
 BillsHouseG1UseSeparatorText:
-	text "ぼくが"
-	line "てんそうきにはいっ"
-	cont "たら パソコンでさ"
-	cont "いぼうぶんり"
+	text "ぼくがてんそうきに"
+	line "入<KOUGEKI>ら<PC>で"
+	cont "さいぼうぶんり"
 	cont "して！"
 	done
 
 BillsHouseG1RunSeparatorText:
 	text "<PLAYER>は"
-	line "パソコンでさいぼう"
-	cont "ぶんり した！"
+	line "<PC>でさいぼう"
+	cont "ぶんり下！"
 	done
 
 BillsHouseG1PCText:
 	text "マサキの"
-	line "パソコンだ。"
+	line "<PC>だ。"
 	done
 
 BillsHouseG1ThankYouText:
-	text "マサキ:やったー！"
-	para "ありがとう"
-	line "あいぼう！おれい"
-	cont "するぜ！"
-	para "ぼくの"
-	line "ポケモンコレクショ"
-	cont "ンを みに？"
-	para "ちがうのか…ざんね"
-	line "ん。"
-	para "おれい を"
-	line "しないと…そうだ"
-	cont "これ やるよ。"
+	text "マサキ：や<KOUGEKI>ー！"
+	para "ありがとうあいぼ"
+	line "う！おれいするぜ！"
+	para "ぼくの<POKEMON>コ"
+	line "レクションをみに？"
+	para "ちがうのか…残念。"
+	para "おれいをしないと…"
+	line "そうだこれやるよ。"
 	done
 
 BillsHouseG1NoRoomText:
@@ -139,18 +134,18 @@ BillsHouseG1NoRoomText:
 	done
 
 BillsHouseG1GoInsteadText:
-	text "ごうかきゃくせん"
-	line "のサントアンヌ号だ"
-	cont "よ。"
+	text "ごうかきゃくせんの"
+	line "サントアンヌごう"
+	cont "だよ。"
 	para "じょうきゃくは"
-	line "みんなトレーナー"
+	line "みんな<TRAINER>"
 	cont "なんだ！"
 	para "パーティーに"
-	line "よばれたけど"
-	cont "かしこまったのはに"
-	cont "がて なんだよね。"
-	para "代わりに行ってきて"
-	line "よ！"
+	line "よばれたけどか"
+	cont "しこま<KOUGEKI>のはにが"
+	cont "てなんだよね。"
+	para "かわりにい<TM>き"
+	line "てよ！"
 	done
 BillsHouseEra1_MapEvents:
 	db 0, 0 ; filler

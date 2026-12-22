@@ -1,60 +1,56 @@
 ToddAskNumber1Text:
-	text "ここから"
-	line "コガネひゃっかてん"
-	cont "みえるよ"
+	text "ここからコガネ"
+	line "ひゃっかてんみ"
+	cont "えるよ"
 
 	para "たまにおくじょうで"
-	line "とくばい"
-	cont "するんだよ。"
+	line "とくばいするん"
+	cont "だよ。"
 
-	para "電話番号を"
-	line "教えて くれる？"
+	para "電話番号を教えてく"
+	line "れる？"
 
-	para "とくばいが"
-	line "あったら電話"
-	cont "するからさ。"
+	para "とくばいがあ<KOUGEKI>ら"
+	line "でんわするからさ。"
 	done
 
 ToddAskNumber2Text:
-	text "番号を きいたら"
-	line "とくばいの ときに"
-	cont "電話 するよ。"
+	text "番号をきいたらと"
+	line "くばいのときにで"
+	cont "んわするよ。"
 	done
 
 ToddNumberAcceptedText:
-	text "毎日 コガネひゃっ"
-	line "かてん みてるから"
-	cont "まかせておいて"
-	cont "よ！"
+	text "毎日コガネひゃっか"
+	line "てんみてるからまか"
+	cont "せておいてよ！"
 	done
 
 ToddNumberDeclinedText:
-	text "まあ… さいふが"
-	line "さみしく なったら"
-	cont "メモ しといてね。"
+	text "まあ…さいふが"
+	line "さみしくな<KOUGEKI>ら"
+	cont "メモしといてね。"
 
-	para "とくばいの ときに"
-	line "電話 するからね。"
+	para "とくばいのときにで"
+	line "んわするからね。"
 	done
 
 ToddPhoneFullText:
-	text "電話ちょうがいっぱ"
-	line "い みたいだね。"
+	text "電話帳がいっぱいみ"
+	line "たいだね。"
 	done
 
 ToddRematchText:
-	text "まってた"
-	line "よ！育てる"
-	cont "ためにかいもの も"
-	cont "へらしていたんだ"
-	cont "から！"
+	text "ま<TM>たよ！"
+	line "育てるためにかいも"
+	cont "のもへらしていたん"
+	cont "だから！"
 	done
 
 ToddSaleText: ; unreferenced
 ; This is a duplicate of CamperToddSaleText in maps/Route34.asm.
-	text "あおぞらの したで"
+	text "あおぞらの下で"
 
-	para "おくじょうの"
-	line "かいものさいこう"
-	cont "だよね。"
+	para "おくじょうのかいも"
+	line "の最高だよね。"
 	done

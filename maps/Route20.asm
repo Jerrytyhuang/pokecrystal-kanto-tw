@@ -50,60 +50,65 @@ CinnabarGymSign:
 	jumptext CinnabarGymSignText
 
 SwimmerfNicoleSeenText:
-	text "水の中だと体が"
-	line "軽く感じるわ。"
+	text "水の中に入るとか"
+	line "らだがかるくな<KOUGEKI>"
+	cont "きがするわ"
 	done
 
 SwimmerfNicoleBeatenText:
-	text "あっ しまった！"
+	text "いやーん！"
 	done
 
 SwimmerfNicoleAfterBattleText:
-	text "水泳は全身の"
-	line "運動になるの。"
+	text "すいえいはぜん"
+	line "しんをつかうから"
+	cont "と<TM>もけんこうに"
+	cont "いいのよ！"
 
 	para "体にとてもいいわ。"
 	done
 
 SwimmerfLoriSeenText:
-	text "バッジをたくさん"
-	line "持ってるのね！"
+	text "すごいバッジの"
+	line "かずね！勝負し"
+	cont "ましょう！"
 
 	para "ひと勝負しましょ！"
 	done
 
 SwimmerfLoriBeatenText:
-	text "うそでしょ！"
+	text "やだー！"
 	done
 
 SwimmerfLoriAfterBattleText:
-	text "水上でのひでん技は"
-	line "なみのりだけじゃ"
-	cont "ないんだって。"
+	text "水で使うひでんわざ"
+	line "はなみのりだけじゃ"
+	cont "ないのよね"
 	done
 
 SwimmermCameronSeenText:
-	text "ジョウトまで泳ぐの"
-	line "は"
-	cont "やっぱりムリかな。"
+	text "このままジョウト"
+	line "まで泳ぐことは"
+	cont "ムりだろうなあ"
 	done
 
 SwimmermCameronBeatenText:
-	text "あらら！"
+	text "うひーっ！"
 	done
 
 SwimmermCameronAfterBattleText:
-	text "海だけじゃなくて"
-	line "池や川でも"
-	cont "泳げるのよ。"
+	text "海のほかにもいけや"
+	line "かわ<TM>あちこちに"
+	cont "あるよなあ<……>"
 	done
 
 CinnabarGymSignText:
-	text "この看板になんて"
-	line "書いてあるのかな？"
+	text "<……>はりがみが"
+	line "は<TM>ある！"
 
-	para "グレンジム"
-	line "リーダー:カツラ"
+	para "グレンタウンの"
+	line "ジムはここ！"
+	cont "ジムりーダーカツラ"
 	done
 
 Route20_MapEvents:

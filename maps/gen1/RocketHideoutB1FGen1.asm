@@ -58,25 +58,23 @@ RocketHideoutB1FHyperPotion:
 	itemball HYPER_POTION
 
 TrainerHideoutB1FRocket1SeenText:
-	text "なんだ"
-	line "きみは？どうやって"
-	cont "ここに"
-	cont "はいったんだ？"
+	text "なんだきみは？"
+	line "どうや<TM>ここに"
+	cont "入<KOUGEKI>んだ？"
 	done
 
 TrainerHideoutB1FRocket1BeatenText:
-	text "いたい！"
-	line "まけたあ！"
+	text "いたい！負けたあ！"
 	done
 
 TrainerHideoutB1FRocket1AfterText:
-	text "ロケットだんを"
-	line "なめるなよ！"
+	text "<ROCKET>をなめる"
+	line "なよ！"
 	done
 
 TrainerHideoutB1FRocket2SeenText:
-	text "アジトに"
-	line "しのびこんだのか？"
+	text "アジトにしのびこん"
+	line "だのか？"
 	done
 
 TrainerHideoutB1FRocket2BeatenText:
@@ -84,8 +82,8 @@ TrainerHideoutB1FRocket2BeatenText:
 	done
 
 TrainerHideoutB1FRocket2AfterText:
-	text "こぞう、ここからに"
-	line "がしは しないぞ！"
+	text "こぞうここからにが"
+	line "しはしないぞ！"
 	done
 
 TrainerHideoutB1FRocket3SeenText:
@@ -93,34 +91,33 @@ TrainerHideoutB1FRocket3SeenText:
 	done
 
 TrainerHideoutB1FRocket3BeatenText:
-	text "もう ダメだあ！"
+	text "もうダメだあ！"
 	done
 
 TrainerHideoutB1FRocket3AfterText:
-	text "シルフスコープ？ど"
-	line "こに あるかなんて"
+	text "シルフスコープ？"
+	line "どこにあるかなんて"
 	cont "しるかよ！"
 	done
 
 TrainerHideoutB1FRocket4SeenText:
-	text "ここに なにしに"
+	text "ここになにしに"
 	line "きたんだ？"
 	done
 
 TrainerHideoutB1FRocket4BeatenText:
-	text "これじゃ ダメだ！"
+	text "これじゃダメだ！"
 	done
 
 TrainerHideoutB1FRocket4AfterText:
-	text "わかった、話すよ！"
-	line "エレベーターに"
-	cont "のればボスに"
-	cont "あえるぞ！"
+	text "わか<KOUGEKI>話すよ！"
+	line "エレベーターにのれ"
+	cont "ばボスにあえるぞ！"
 	done
 
 TrainerHideoutB1FRocket5SeenText:
-	text "ちびネズミめ"
-	line "まよったのか？"
+	text "ちびネズミめま"
+	line "よ<KOUGEKI>のか？"
 	done
 
 TrainerHideoutB1FRocket5BeatenText:
@@ -128,9 +125,9 @@ TrainerHideoutB1FRocket5BeatenText:
 	prompt
 
 TrainerHideoutB1FRocket5AfterText:
-	text "しまった、勝負で"
-	line "とびらが"
-	cont "あいちゃったぞ！"
+	text "しま<KOUGEKI>勝負で"
+	line "とびらがあい"
+	cont "ちゃ<KOUGEKI>ぞ！"
 	done
 RocketHideoutB1FGen1_MapEvents:
 	db 0, 0 ; filler

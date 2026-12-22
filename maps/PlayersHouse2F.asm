@@ -94,13 +94,14 @@ PlayersHousePCScript:
 
 PlayersRadioText1:
 	text "オーキド博士の"
-	line "ポケモンこうざ！"
-	cont "じかいもおたのしみ"
-	cont "に！"
+	line "<POKEMON>こうざ！"
+	cont "じかいもおたの"
+	cont "しみに！"
 	done
 
 PlayersRadioText2:
-	text "ポケモンチャンネル！"
+	text "<POKEMON>チャンネル"
+	line "！"
 	done
 
 PlayersRadioText3:
@@ -110,9 +111,8 @@ PlayersRadioText3:
 	done
 
 PlayersRadioText4:
-	text "ポケモン！"
-	line "ポケモンチャンネル"
-	cont "……"
+	text "<POKEMON>！<POKEMON>"
+	line "チャンネル<……>"
 	done
 
 PlayersHouse2F_MapEvents:

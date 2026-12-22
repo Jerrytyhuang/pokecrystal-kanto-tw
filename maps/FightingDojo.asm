@@ -20,24 +20,21 @@ FightingDojoFocusBand:
 	itemball FOCUS_BAND
 
 FightingDojoBlackBeltText:
-	text "やあ！"
+	text "オッス！"
 
-	para "どうじょうの"
-	line "しはん"
-	cont "カラテおうは いま"
-	cont "ジョウトでしゅぎょ"
-	cont "う中"
+	para "かくとうどうじょ"
+	line "うのしはんカラテ"
+	cont "だいおうは修行の"
+	cont "ためジョウトのどう"
+	cont "くつにいるッス！"
 	done
 
 FightingDojoSign1Text:
-	text "おこなった ことが"
-	line "そのまま"
-	cont "変えるぞ！"
+	text "いんがおうほう"
 	done
 
 FightingDojoSign2Text:
-	text "あちこちにてきがい"
-	line "る！"
+	text "しめんそか"
 	done
 
 FightingDojo_MapEvents:

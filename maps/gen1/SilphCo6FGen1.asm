@@ -98,27 +98,26 @@ SilphCo6FG1Door1Script:
 
 
 TrainerSilphCo6FG1ASeenText:
-	text "おれはロケット四兄"
-	line "弟の一人だ！"
+	text "おれはロケットよん"
+	line "兄弟の一人だ！"
 	done
 
 TrainerSilphCo6FG1ABeatenText:
-	text "エンスト"
-	line "したぜ！"
+	text "エンストしたぜ！"
 	done
 
 TrainerSilphCo6FG1AAfterText:
-	text "かまわん！兄貴たち"
-	line "がきっとあだを取っ"
-	cont "てくれる！"
+	text "かまわん！あにき"
+	line "たちがきっとあだを"
+	cont "と<TM>くれる！"
 	done
 
 TrainerSilphCo6FG1BSeenText:
 	text "あのにくたらしい"
 	line "社長め！"
-	para "おれをチクシ支店へ"
-	line "飛ばそうとしたん"
-	cont "だ！"
+	para "おれをチクシして"
+	line "んへとばそうと"
+	cont "したんだ！"
 	done
 
 TrainerSilphCo6FG1BBeatenText:
@@ -126,86 +125,90 @@ TrainerSilphCo6FG1BBeatenText:
 	done
 
 TrainerSilphCo6FG1BAfterText:
-	text "チクシ支店だって？"
-	line "ロシアの何もない"
-	cont "ど田舎だぜ！"
+	text "チクシしてん"
+	line "だ<TM>？ロシアの"
+	cont "なんもないどいなか"
+	cont "だぜ！"
 	done
 
 TrainerSilphCo6FG1CSeenText:
-	text "ロケット団を"
-	line "裏切る気か？"
+	text "<ROCKET>をうらぎ"
+	line "るきか？"
 	done
 
 TrainerSilphCo6FG1CBeatenText:
-	text "この"
-	line "裏切り者！"
+	text "このうらぎりもの！"
 	done
 
 TrainerSilphCo6FG1CAfterText:
-	text "正義の味方に立つな"
-	line "ら悪にとっては裏切"
-	cont "り者なのさ！"
+	text "せいぎのみかたに"
+	line "たつならあくに"
+	cont "と<TM>はうらぎりも"
+	cont "のなのさ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptText:
-	text "ロケット団がおしい"
-	line "りこのビルをせん"
+	text "<ROCKET>がおし"
+	line "いりこのビルをせん"
 	cont "りょうしたんだ！"
 	done
 
 SilphCo6FG1SilphWorkerM1ScriptAfterText:
-	text "よし、"
-	line "仕事にもどるぞ！"
+	text "よし仕事にも"
+	line "どるぞ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptText:
-	text "ああっ、大変だ。"
-	line "助けてくれ！"
+	text "ああっ大変だ。"
+	line "たすけてくれ！"
 	done
 
 SilphCo6FG1SilphWorkerM2ScriptAfterText:
-	text "わたし達こんやくし"
-	line "たの！うふふっ！"
+	text "私たちこんやくした"
+	line "の！うふふっ！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptText:
-	text "かれを見てよ！ほん"
+	text "かれをみてよ！ほん"
 	line "とにこわがりなの！"
 	done
 
 SilphCo6FG1SilphWorkerF1ScriptAfterText:
-	text "かわいそうだから"
-	line "私がおよめさんに"
-	cont "なってあげるの！"
+	text "かわいそうだからわ"
+	line "たくしがおよめさん"
+	cont "にな<TM>あげるの！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptText:
-	text "ロケット団はポケモ"
-	line "ンで世界せいふくを"
-	cont "たくらんでるんだ！"
+	text "<ROCKET>は"
+	line "<POKEMON>でせかいせ"
+	cont "いふくをたくらんで"
+	cont "るんだ！"
 	done
 
 SilphCo6FG1SilphWorkerF2ScriptAfterText:
-	text "きみのおかげでロ"
-	line "ケット団がにげたよ"
+	text "きみのおかげで"
+	line "<ROCKET>がに"
+	cont "げたよ"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptText:
 	text "やつらのねらいは"
-	line "きっとシルフ社のポ"
-	cont "ケモン製品だな。"
+	line "きっとシルフしゃの"
+	cont "<POKEMON>せいひん"
+	cont "だな。"
 	done
 
 SilphCo6FG1SilphWorkerM3ScriptAfterText:
-	text "大人になったら"
-	line "シルフ社で"
-	cont "働かないかい？"
+	text "大人にな<KOUGEKI>ら"
+	line "シルフしゃでは"
+	cont "たらかないかい？"
 	done
 
 SilphCo6FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキーで"
-	line "とびらが開いた！"
+	para "カードキーでと"
+	line "びらがひらいた！"
 	done
 
 SilphCo6FG1NeedCardKeyText:

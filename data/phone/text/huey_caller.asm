@@ -1,16 +1,16 @@
 HueyBattleRematchText:
-	text "おい、勝負を"
-	line "もうしこむぜ！"
+	text "おい勝負をもうしこ"
+	line "むぜ！"
 
-	para "こんどはまえみたい"
-	line "にはいかないから"
-	cont "な！"
+	para "こんどはまえみた"
+	line "いにはいかないか"
+	cont "らな！"
 
-	para "オレ、@"
+	para "オレ@"
 	text_ram wStringBuffer5
 	text_start
-	line "でまってるぞ！"
-	cont "すっとんでこいよ！"
+	line "でま<TM>るぞ！"
+	line "すっとんでこいよ！"
 	done
 
 HueyHangUpText:
@@ -18,22 +18,22 @@ HueyHangUpText:
 	done
 
 HueyWeHaveToBattleAgainSometimeText:
-	text "またこんど勝負"
-	line "しようぜ。"
+	text "またこんど勝負しよ"
+	line "うぜ。"
 
-	para "きみに勝つまで"
+	para "きみにかつまで"
 	line "なんどでもいどんで"
 	cont "やるからな！"
 	done
 
 HueyReminderText:
-	text "おい、勝負の"
-	line "約束わすれてないな"
+	text "おい勝負の約束忘れ"
+	line "てないな"
 
 	para "@"
 	text_ram wStringBuffer5
 	text "！"
 
 	para "はやくこいよ！"
-	line "まってるぜ！"
+	line "ま<TM>るぜ！"
 	done

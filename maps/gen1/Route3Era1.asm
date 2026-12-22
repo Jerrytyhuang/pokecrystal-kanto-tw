@@ -78,42 +78,38 @@ Route3Era1Sign:
 	jumptext Route3Era1SignText
 
 Route3Era1SuperNerdText:
-	text "ふぅ… ちょっと"
-	line "やすませてくれ…"
-	cont "はぁ…"
+	text "ふう…ちょっとやす"
+	line "ませてくれ…はぁ…"
 
-	para "ハナダからのトンネ"
-	line "ルはほんとに"
+	para "ハナダからの"
+	line "トンネルはほんとに"
 	cont "つかれたよ！"
 	done
 
 Route3Era1SignText:
-	text "3ばん道路このさき"
-	line "おつきみやま"
+	text "3<ROUTE>このさきお"
+	line "つきみやま"
 	done
 
 R3BugCatcher1SeenText:
-	text "やあ！"
-	line "トキワのもりであっ"
-	cont "たよな！"
+	text "やあ！トキワのも"
+	line "りであ<KOUGEKI>よな！"
 	done
 
 R3BugCatcher1BeatenText:
-	text "また まけて"
-	line "しまった！"
+	text "また負けてし"
+	line "ま<KOUGEKI>！"
 	done
 
 R3BugCatcher1AfterText:
-	text "もりには"
-	line "いないポケモンもた"
-	cont "くさん"
+	text "森にはいない"
+	line "<POKEMON>もたくさん"
 	cont "いるんだぜ！"
 	done
 
 R3Youngster1SeenText:
-	text "やあ！"
-	line "たんパンがうごきや"
-	cont "すくて すきさ"
+	text "やあ！たんパンがう"
+	line "ごきやすくてすきさ"
 	done
 
 R3Youngster1BeatenText:
@@ -121,16 +117,15 @@ R3Youngster1BeatenText:
 	done
 
 R3Youngster1AfterText:
-	text "パソコンに"
-	line "ポケモンをあずけて"
-	cont "るかい？1つの"
-	cont "ボックスに20ぴき"
-	cont "はいるんだぜ"
+	text "<PC>に<POKEMON>"
+	line "をあずけてるかい？"
+	cont "1つのボックスに"
+	cont "20ぴき入るんだぜ"
 	done
 
 R3Lass1SeenText:
-	text "いま あたしを"
-	line "みたでしょ？"
+	text "今あたしをみた"
+	line "でしょ？"
 	done
 
 R3Lass1BeatenText:
@@ -138,83 +133,79 @@ R3Lass1BeatenText:
 	done
 
 R3Lass1AfterText:
-	text "勝負が いやなら"
-	line "じっと みつめちゃ"
+	text "勝負がいやなら"
+	line "じっとみつめちゃ"
 	cont "ダメよ！"
 	done
 
 R3BugCatcher2SeenText:
-	text "トレーナーかい？"
-	line "勝負 しようぜ！"
+	text "<TRAINER>かい？"
+	line "勝負しようぜ！"
 	done
 
 R3BugCatcher2BeatenText:
-	text "新しい"
-	line "ポケモンがいれば"
-	cont "かてたのにな！"
+	text "新しい<POKEMON>がい"
+	line "ればかてたのにな！"
 	done
 
 R3BugCatcher2AfterText:
-	text "パソコンの"
-	line "ボックスがいっぱい"
-	cont "に なったらかえれ"
-	cont "ば いいのさ！"
+	text "<PC>のボックス"
+	line "がいっぱいに"
+	cont "な<KOUGEKI>らかえればい"
+	cont "いのさ！"
 	done
 
 R3Lass2SeenText:
-	text "いまの めせん、"
-	line "きに なったわ！"
+	text "今のめせんきに"
+	line "な<KOUGEKI>わ！"
 	done
 
 R3Lass2BeatenText:
-	text "もうすこし"
-	line "やさしくしてよ！"
+	text "もうすこしやさしく"
+	line "してよ！"
 	done
 
 R3Lass2AfterText:
-	text "たたかいたくないな"
-	line "らみつからないよう"
-	cont "にするのね！"
+	text "た高いたくないなら"
+	line "みつからないように"
+	cont "するのね！"
 	done
 
 R3Youngster2SeenText:
-	text "あれっ！"
-	line "きみはたんパンじゃ"
-	cont "ないのか！"
+	text "あれっ！きみはたん"
+	line "パンじゃないのか！"
 	done
 
 R3Youngster2BeatenText:
-	text "まけた！"
-	line "まけた！ まけた！"
+	text "負けた！負けた！"
+	line "負けた！"
 	done
 
 R3Youngster2AfterText:
-	text "オレは"
-	line "いちねんじゅうふゆ"
-	cont "でも たんパンなん"
-	cont "だぜ！"
+	text "オレはいちねんじゅ"
+	line "うふゆでもたんパン"
+	cont "なんだぜ！"
 	done
 
 R3BugCatcher3SeenText:
-	text "新しい ポケモンと"
-	line "勝負 しようぜ！"
+	text "新しい<POKEMON>と"
+	line "勝負しようぜ！"
 	done
 
 R3BugCatcher3BeatenText:
-	text "ぼろぼろに"
-	line "やられちまった！"
+	text "ぼろぼろにやられち"
+	line "ま<KOUGEKI>！"
 	done
 
 R3BugCatcher3AfterText:
-	text "そだてた"
-	line "ポケモンは野生より"
-	cont "つよく"
-	cont "なるんだぜ！"
+	text "育てた<POKEMON>は"
+	line "野生より強くなるん"
+	cont "だぜ！"
 	done
 
 R3Lass3SeenText:
-	text "きゃっ！ いま"
-	line "あたったでしょ？"
+	text "きゃっ！いまあ"
+	line "た<KOUGEKI>でしょ？"
 	done
 
 R3Lass3BeatenText:
@@ -222,8 +213,8 @@ R3Lass3BeatenText:
 	done
 
 R3Lass3AfterText:
-	text "4ばん道路はおつき"
-	line "みやまの ふもと"
+	text "4<ROUTE>はおつきみ"
+	line "やまのふもと"
 	done
 
 Route3Era1_MapEvents:

@@ -109,33 +109,34 @@ RuinsOfAlphOmanyteChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphOmanyteChamberWallPatternLeftText:
-	text "かべに不思議な"
-	line "模様がうかんだ…"
+	text "かべに不思議なも"
+	line "ようがうかんだ…"
 	done
 
 RuinsOfAlphOmanyteChamberUnownText: ; unreferenced
-	text "アンノーン文字だ！"
+	text "アンノーンもじだ！"
 	done
 
 RuinsOfAlphOmanyteChamberWallPatternRightText:
-	text "かべに不思議な"
-	line "模様がうかんだ…"
+	text "かべに不思議なも"
+	line "ようがうかんだ…"
 	done
 
 RuinsOfAlphOmanyteChamberWallHoleText:
-	text "かべに大きな穴が！"
+	text "かべに大きなあ"
+	line "なが！"
 	done
 
 RuinsOfAlphOmanyteChamberAncientReplicaText:
-	text "古代ポケモンの"
+	text "こだい<POKEMON>の"
 	line "レプリカだ。"
 	done
 
 RuinsOfAlphOmanyteChamberDescriptionText:
-	text "10本のしょくしゅを"
-	line "くねらせて海を"
-	cont "ただよっていたポケ"
-	cont "モン。"
+	text "10ぽんのふれてを"
+	line "くねらせてうみを"
+	cont "ただよ<TM>いた"
+	cont "<POKEMON>。"
 	done
 
 RuinsOfAlphOmanyteChamber_MapEvents:

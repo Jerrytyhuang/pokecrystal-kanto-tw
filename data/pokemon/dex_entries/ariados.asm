@@ -1,7 +1,7 @@
 	db "あしなが@" ; species name
 	dw 11, 335 ; height (dm), weight (hg)
 
-	db   "きまった場所に"
+	db   "きま<KOUGEKI>場所に"
 	next "すを作ることはなく"
 	next "よるになると"
 

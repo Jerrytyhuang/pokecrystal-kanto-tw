@@ -140,97 +140,106 @@ MahoganyTownRageCandyBarMerchantReturnsMovement:
 	step_end
 
 RageCandyBarMerchantTryOneText:
-	text "やあ、ぼうず！"
+	text "やあぼうず！"
 
-	para "チョウジは"
-	line "はじめてかい？"
+	para "チョウジははじめて"
+	line "かい？"
 
 	para "それならめいぶつの"
 	line "いかりまんじゅうを"
 	cont "食べてみなよ！"
 
-	para "いまならたったの"
-	line "円{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}だ！買うかい？"
+	para "いまならた<KOUGEKI>の"
+	line "{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}円だ！かうかい？"
 	done
 
 RageCandyBarMerchantSavorItText:
-	text "よし！じっくりあじ"
-	line "わえ"
+	text "おうじっくりあじわ"
+	line "いな！"
 	done
 
 RageCandyBarMerchantNotEnoughMoneyText:
-	text "おかねがたりないぞ。"
+	text "おかねがたりないよ"
 	done
 
 RageCandyBarMerchantRefusedText:
-	text "そうか、ざんねんだ。"
+	text "あっそう<……>"
 	done
 
 RageCandyBarMerchantNoRoomText:
-	text "道具がいっぱいで"
-	line "もてないぞ。"
+	text "それ以上もてないよ"
 	done
 
 RageCandyBarMerchantSoldOutText:
 	text "いかりまんじゅうは"
-	line "うりきれだよ。"
+	line "うりきれあとか"
+	cont "たづけをしてるんだ"
+	cont "さあじゃましないで"
+	cont "おくれ"
 
 	para "かたづけちゅうだ、"
-	line "じゃまするなぼうず。"
+	line "じゃまするなぼ"
+	cont "うず。"
 	done
 
 MahoganyTownGrampsText:
-	text "あばれてるギャラド"
-	line "ス"
-	cont "をみにいくのかい？"
-	cont "コイキングがいかり"
-	cont "の"
+	text "おまえさんも"
+	line "みずうみにい<TM>"
+	cont "ギャラドスのおどり"
+	cont "をみるのかね"
 	done
 
 MahoganyTownGrampsText_ClearedRocketHideout:
-	text "みずうみにもどった"
-	line "ぞ"
-	cont "つりびとには"
+	text "いかりのみずうみ"
+	line "じゃがなコイキング"
+	cont "がもど<TM>きたら"
+	cont "しいの"
 
-	para "いいニュースだな。"
-	line "せっかくきたんだか"
-	cont "ら"
+	para "これでみずうみの"
+	line "ほとりのつりびとも"
+	cont "よろこんでるじゃろ"
 	done
 
 MahoganyTownFisherText:
-	text "かんこうしていって"
-	line "くれよな。"
-	cont "いまならきたの"
+	text "ほらほらせっかく"
+	line "きたんだゆっくりか"
+	cont "んこうしなよ"
 
-	para "いかりのみずうみへ。"
-	cont "いかりのみずうみへ。"
+	para "今きたにあるいか"
+	line "りのみずうみがみも"
+	cont "のだぜ"
 	done
 
 MahoganyTownLassText:
-	text "おばあちゃんの店に"
-	line "も"
-	cont "よってみな！"
-	cont "ほかでは"
-	cont "かえないものが"
-	cont "うってるぞ。"
+	text "おばあちゃんのおみ"
+	line "せによ<TM><TM>ここ"
+	cont "でしかかえないもの"
+	cont "もあるのよ"
 	done
 
 MahoganyTownSignText:
-	text "チョウジタウン"
+	text "<KOKO_WA>"
+	line "チョウジタウン"
+	cont "ようこそにんじゃの"
+	cont "さとへ"
 
 	para "ようこそ"
 	line "にんじゃのさとへ"
 	done
 
 MahoganyTownRagecandybarSignText:
-	text "チョウジにきたら"
-	line "いかりまんじゅうを"
-	cont "忘れるなよ！"
+	text "チョウジタウンに"
+	line "きたならめいぶつ"
+	cont "（いかりまんじゅ"
+	cont "う）！！"
 	done
 
 MahoganyGymSignText:
-	text "チョウジタウンジム"
-	line "リーダー:ヤナギ"
+	text "チョウジタウ"
+	line "ン<POKEMON>ジム"
+	cont "りーダーヤナギ"
+	cont "ふゆのきびしさを"
+	cont "教えるもの"
 
 	para "ふゆのきびしさを"
 	line "教えるひと"

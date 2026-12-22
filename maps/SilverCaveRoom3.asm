@@ -42,40 +42,51 @@ OakSummitBoss:
 	end
 
 OakSummitSeenText:
-	text "おお <PLAY_G>！"
-	line "ついに ここまで 来たか！"
+	text "おお<PLAY_G>！"
+	line "ついにここまで"
+	cont "きたか！"
 
-	para "カントーと ジョウトを"
-	line "乗りこえた きみに"
-	cont "わしの 本気を 見せよう。"
+	para "カントーとジョウト"
+	line "のすべてをのりこ"
+	cont "えたきみにわしの"
+	cont "ほんきをみせよう。"
 
-	para "昔 ポケモンチャンピオン"
-	line "と呼ばれた オーキド"
-	cont "ユキナリが 相手じゃ！"
+	para "昔<POKEMON>チャ"
+	line "ンピオンとよばれた"
+	cont "オーキドユキナリが"
+	cont "最後の相手じゃ！"
 	done
 
 OakSummitWinLossText:
-	text "おお<……> 見事じゃ！"
-	line "きみと ポケモンのきずな"
-	cont "確かに 見届けたぞ！"
+	text "おお<……>"
+	line "みごとじゃ！"
+	cont "きみと<POKEMON>の"
+	cont "きずなたしかにみと"
+	cont "どけたぞ！"
 	done
 
 OakSummitGiveTicketText:
-	text "見事じゃ <PLAY_G>！"
-	line "その 実力を たたえて"
-	cont "これを きみに 授けよう。"
+	text "みごとじゃ"
+	line "<PLAY_G>！"
+	cont "その実力をたた"
+	cont "えてこれをきみに"
+	cont "さずけよう。"
 
-	para "はるか 南に ある"
-	line "ホウエン地方へ わたる"
-	cont "船の チケットじゃ！"
+	para "はるか南にある"
+	line "ホウエンちほうへ"
+	cont "わたるふねの"
+	cont "チケットじゃ！"
 	done
 
 OakSummitLeavesText:
-	text "ありがとう <PLAY_G>。"
-	line "わしも 胸が熱いぞ。"
+	text "ありがとう"
+	line "<PLAY_G>。"
+	cont "わしもむねがあつく"
+	cont "な<KOUGEKI>ぞ。"
 
-	para "これからも ポケモンと"
-	line "すばらしい 旅を続けよ！"
+	para "これからも<POKEMON>"
+	line "たちと素晴らしいた"
+	cont "びをつづけなさい！"
 	done
 
 SilverCaveRoom3_MapEvents:

@@ -265,134 +265,155 @@ Route26MaxElixer:
 	itemball MAX_ELIXER
 
 CooltrainermJakeSeenText:
-	text "ポケモンリーグ前の"
-	line "最後の仕上げだぜ。"
+	text "<POKEMON>りーグ"
+	line "ちょうせんのため"
+	cont "最後のちょうせいを"
+	cont "してるんだ"
 	done
 
 CooltrainermJakeBeatenText:
-	text "しくじった！"
+	text "ししくじ<KOUGEKI>！"
 	done
 
 CooltrainermJakeAfterBattleText:
-	text "リーグで勝つのは"
-	line "そう簡単じゃない。"
-	para "もっときたえないと"
-	line "な。"
+	text "もっと<POKEMON>きた"
+	line "えないとかちぬくの"
+	cont "はきびしそうだ"
+	para "今までのジム"
+	line "りーダーよりはるか"
+	cont "に強いときくからな"
+	cont "<POKEMON>りーグに"
+	cont "いる四天王は！"
 	para "リーグの四天王は"
 	line "ジムリーダーよりも"
 	cont "強いらしいぞ。"
 	done
 
 CooltrainermGaven3SeenText:
-	text "厳しい勝負をして"
-	line "人は強くなるんだ。"
+	text "厳しいた高いをつ"
+	line "づけて本当の強さが"
+	cont "みにつく！"
 	done
 
 CooltrainermGaven3BeatenText:
-	text "ガアッ！"
-	line "人生は勝負より"
-	cont "もっと厳しいぜ！"
+	text "じんせい<TM>もっと"
+	line "厳しい！"
 	done
 
 CooltrainermGavenAfterText:
-	text "ポケモンリーグへ"
-	line "行くには"
+	text "<POKEMON>りーグ"
+	line "にいくには"
 	cont "チャンピオンロード"
-	cont "だ"
-	para "だがそこは"
-	line "とてもけわしい道。"
-	para "めったに人が"
+	cont "をこえないと<……>"
+	para "でも"
+	line "チャンピオンロード"
+	cont "だれもいないほど"
+	cont "厳しいんだ"
+	para "め<KOUGEKI>に人が"
 	line "通らないぞ！"
 	done
 
 CooltrainerfJoyceSeenText:
-	text "ここまで来たなら"
-	line "かなり強いんだろう"
-	cont "な"
-	para "この勝負で"
-	line "全力を出すぜ！"
+	text "ここにいる<TM>こと"
+	line "はそれなりの"
+	cont "実力しゃ！"
+	para "私も全力でお相手す"
+	line "るわ！"
 	done
 
 CooltrainerfJoyceBeatenText:
-	text "まさか！"
-	line "信じられない！"
+	text "うそ！しんじら"
+	line "れない"
 	done
 
 CooltrainerfJoyceAfterBattleText:
-	text "8人のジムリーダー"
-	line "を"
-	cont "たおして"
-	cont "自信があったんだが。"
-	para "次はもっと"
-	line "がんばらなきゃな。"
+	text "8にんのジム"
+	line "りーダーにか<TM>じ"
+	cont "しんあ<KOUGEKI>のに<……>"
+	para "もっとがんばらなく"
+	line "ちゃ！"
 	done
 
 CooltrainerfBeth1SeenText:
-	text "シルバーっていう"
-	line "トレーナーに負けた。"
-	para "たしかに強い"
-	line "だけど……"
+	text "<RIVAL><TM>いう"
+	line "<TRAINER>に負けた"
+	cont "の<……>"
+	para "すごくつよか<KOUGEKI>"
+	line "けど絶対にか"
+	cont "たなきゃ<TM>か"
+	cont "んじで<POKEMON>か"
+	cont "わいそうだ<KOUGEKI>よ"
 	para "勝つためなら手段を"
 	line "選ばないみたいだっ"
 	cont "た"
-	para "あの子のポケモンが"
+	para "あの子の<POKEMON>が"
 	line "かわいそうだわ。"
 	done
 
 CooltrainerfBeth1BeatenText:
-	text "ポケモンは戦いの"
-	line "道具じゃない。"
+	text "やっぱり<POKEMON>は"
+	line "た高いの道具じゃな"
+	cont "いのよね"
 	done
 
 CooltrainerfBethAfterText:
-	text "ポケモンは"
-	line "かけがえのない"
-	cont "一生の相棒だ。"
+	text "<POKEMON>はいっ"
+	line "しょういっしょの"
+	cont "だいじなパートナー"
+	cont "なんだから"
 	done
 
 PsychicRichardSeenText:
-	text "わあ バッジを"
-	line "たくさん持ってるね！"
-	cont "感心したわ。"
-	para "でもバッジを集めた"
-	line "だけで満足"
-	cont "しないわよね？"
+	text "そのバッジのかずた"
+	line "いしたもんだぜ！"
+	para "でもバッジを"
+	line "あつめただけで"
+	cont "まんぞくしてるん"
+	cont "じゃないだろうな"
 	done
 
 PsychicRichardBeatenText:
-	text "いい勝負だったわ！"
+	text "いいファイト"
+	line "だ<KOUGEKI>ぜ！"
 	done
 
 PsychicRichardAfterBattleText:
-	text "人もポケモンも"
-	line "経験で成長するわ。"
-	para "なまけててんぐに"
-	line "ならないでね。"
+	text "あらゆることを"
+	line "けいけんしてひと"
+	cont "も<POKEMON>も"
+	cont "そだ<TM>いく"
+	para "きみこれからも"
+	line "ゆだんせずにが"
+	cont "んばるんだぜ！"
 	done
 
 FisherScottSeenText:
-	text "今日は調子が"
-	line "ばつぐんなんだ！"
+	text "今日はぜっこう"
+	line "ちょう！いまなら"
+	cont "<POKEMON>りーグの"
+	cont "チャンピオンに"
+	cont "だ<TM>かてそうだ！"
 	para "チャンピオンにだっ"
 	line "て"
 	cont "勝てそうだよ！"
 	done
 
 FisherScottBeatenText:
-	text "だめだ！"
-	line "いまのはナシだ！"
+	text "あらら勝負は"
+	line "ダメかあ"
 	done
 
 FisherScottAfterBattleText:
-	text "つりと同じで"
-	line "ポケモン勝負も"
-	cont "あきらめたら終わり"
-	cont "だ"
+	text "つりも<POKEMON>も"
+	line "あきらめたらそこで"
+	cont "終わりだな"
 	done
 
 Route26SignText:
-	text "26番道路"
-	para "ポケモンリーグ"
+	text "<KOKO_WA>26ばん道路"
+	line "<POKEMON>りーグうけ"
+	cont "つけゲート"
+	para "<POKEMON>リーグ"
 	line "うけつけゲート"
 	done
 

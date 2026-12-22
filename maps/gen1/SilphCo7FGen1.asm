@@ -230,225 +230,210 @@ SilphCo7FG1Door3Script:
 
 TrainerSilphCo7FG1ASeenText:
 	text "ははは！ちびネズミ"
-	line "の においがした"
-	cont "ぜ！"
+	line "のにおいがしたぜ！"
 	done
 
 TrainerSilphCo7FG1ABeatenText:
-	text "ねんねの"
-	line "時間だ！"
+	text "ねんねの時間だ！"
 	done
 
 TrainerSilphCo7FG1AAfterText:
-	text "うろうろ してても"
-	line "ボスには"
-	cont "あえないぜ！"
+	text "うろうろしてても"
+	line "ボスにはあえな"
+	cont "いぜ！"
 	done
 
 TrainerSilphCo7FG1BSeenText:
 	text "へへっ！"
-	para "シルフの"
-	line "しゃいんだとおもっ"
-	cont "たのかい？"
+	para "シルフのしゃいんだ"
+	line "と思<KOUGEKI>のかい？"
 	done
 
 TrainerSilphCo7FG1BBeatenText:
-	text "やられ"
-	line "ちまった！"
+	text "やられちま<KOUGEKI>！"
 	done
 
 TrainerSilphCo7FG1BAfterText:
-	text "小さいのに"
-	line "すごい"
-	cont "トレーナーだな！"
+	text "小さいのにすごい"
+	line "<TRAINER>だな！"
 	done
 
 TrainerSilphCo7FG1CSeenText:
-	text "ロケットよん今日だ"
-	line "いの 一人だぜ！"
+	text "ロケットよん兄弟の"
+	line "一人だぜ！"
 	done
 
 TrainerSilphCo7FG1CBeatenText:
-	text "うわっ！今日だい、"
-	line "まけたぞ！"
+	text "うわっ！兄弟負け"
+	line "たぞ！"
 	done
 
 TrainerSilphCo7FG1CAfterText:
 	text "かまわないさ。"
-	line "今日だいが オレの"
-	cont "かたきを うつぜ！"
+	line "兄弟がオレのか"
+	cont "たきをうつぜ！"
 	done
 
 TrainerSilphCo7FG1DSeenText:
-	text "子供の"
-	line "しんにゅう者とはお"
-	cont "まえの ことか！"
+	text "子供のしんにゅう"
+	line "しゃとはおまえの"
+	cont "ことか！"
 	done
 
 TrainerSilphCo7FG1DBeatenText:
-	text "わかったよ！"
-	line "まけたよ！"
+	text "わか<KOUGEKI>よ！"
+	line "負けたよ！"
 	done
 
 TrainerSilphCo7FG1DAfterText:
-	text "ボスが おこる"
-	line "まえに"
-	cont "いえに かえりな！"
+	text "ボスがおこるまえに"
+	line "いえにかえりな！"
 	done
 
 SilphCo7FG1LaprasOfferText:
-	text "おおっ！"
-	line "ロケットだんじゃな"
-	cont "いんだな！たすけに"
-	cont "きたのかい？ありが"
-	cont "とう！"
-	para "おれいに この"
-	line "ポケモンを"
-	cont "あげよう。"
+	text "おおっ！ロケット"
+	line "団じゃないんだな！"
+	cont "たすけにきたのか"
+	cont "い？ありがとう！"
+	para "おれいにこの"
+	line "<POKEMON>をあげ"
+	cont "よう。"
 	done
 
 SilphCo7FG1GotLaprasText:
-	text "<PLAYER>はラプラス"
-	line "を もらった！"
+	text "<PLAYER>は"
+	line "ラプラスをも"
+	cont "ら<KOUGEKI>！"
 	done
 
 SilphCo7FG1LaprasInfoText:
-	text "ラプラスだよ。とて"
-	line "も かしこいんだ。"
+	text "ラプラスだよ。と"
+	line "てもかしこいんだ。"
 	para "研究しつで育てて"
-	line "いたけどきみの"
-	cont "ところにいったほう"
-	cont "が いい！"
-	para "きみなら"
-	line "いいトレーナーにな"
-	cont "れると おもうよ！"
-	para "およぎが"
-	line "とくいでみずの"
-	cont "うえをはこんで"
+	line "いたけどきみのと"
+	cont "ころにい<KOUGEKI>ほうが"
+	cont "いい！"
+	para "きみならいい"
+	line "<TRAINER>になれる"
+	cont "と思うよ！"
+	para "およぎがとくいで"
+	line "みずの上をはこんで"
 	cont "くれるぞ！"
 	done
 
 SilphCo7FG1PartyFullText:
-	text "てもちが いっぱい"
-	line "みたいだね。"
+	text "てもちがいっぱいみ"
+	line "たいだね。"
 	done
 
 SilphCo7FG1BossWentUpText:
-	text "ロケットだんの"
+	text "<ROCKET>の"
 	line "ボスがかいぎしつへ"
-	cont "いった！しゃちょう"
-	cont "はぶじ だろうか？"
+	cont "い<KOUGEKI>！社長は"
+	cont "ぶじだろうか？"
 	done
 
 SilphCo7FG1SavedText:
-	text "たすかったよ！"
+	text "たすか<KOUGEKI>よ！"
 	line "ありがとう！"
 	done
 
 SilphCo7FG1RivalText:
-	text "<RIVAL>「ははは！"
-	line "ここで まってたら"
-	cont "きみが くると"
-	cont "おもったぜ！"
-	para "ロケットだんに"
-	line "てこずったか？"
-	cont "おそかったな！"
-	cont "まあ いいけどさ！"
-	para "ヤマブキで"
-	line "見かけてつよく"
-	cont "なったかためして"
-	cont "やるよ！"
+	text "<RIVAL>「はは"
+	line "は！ここでま<TM>"
+	cont "たらきみがくると"
+	cont "思<KOUGEKI>ぜ！"
+	para "<ROCKET>に"
+	line "てこず<KOUGEKI>か？"
+	cont "おそか<KOUGEKI>な！"
+	cont "まあいいけどさ！"
+	para "ヤマブキでみか"
+	line "けて強くな<KOUGEKI>か"
+	cont "ためしてやるよ！"
 	done
 
 SilphCo7FG1RivalWinText:
 	text "なるほどな！"
-	para "ロケットだんの"
-	line "ボスにいどむ"
-	cont "準備はできてるって"
-	cont "わけか！"
+	para "<ROCKET>のボスに"
+	line "いどむ準備はで"
+	cont "きてる<TM>わけか！"
 	prompt
 
 SilphCo7FG1RivalLossText:
 	text "<RIVAL>「なんて"
-	line "いったら"
-	cont "いいかな？"
-	para "オレたちの"
-	line "レベルじゃまだ"
-	cont "速いってことさ！"
+	line "い<KOUGEKI>らいいかな？"
+	para "オレたちのレベル"
+	line "じゃまだ早い<TM>こ"
+	cont "とさ！"
 	prompt
 
 SilphCo7FG1RivalAfterText:
 	text "じゃあな"
 	line "<PLAYER>！"
-	para "オレは うえへ"
-	line "すすむぜ！"
-	para "ずかんを みてると"
-	line "強い ポケモンや"
-	cont "進化の しかたが"
-	cont "わかって くるよ！"
-	para "ポケモンリーグで"
-	line "四天王を"
-	cont "けちらして"
+	para "オレは上へすす"
+	line "むぜ！"
+	para "ずかんをみてると"
+	line "強い<POKEMON>や"
+	cont "しんかのしかたが"
+	cont "わか<TM>くるよ！"
+	para "<POKEMON>リーグで"
+	line "四天王をけちらして"
 	cont "やるぜ！"
-	para "世界で 一番"
-	line "強い トレーナーに"
-	cont "なるんだ！"
-	para "<PLAYER>、"
-	line "がんばれよ！"
-	cont "あせるなよ！"
+	para "世界で一番強い"
+	line "<TRAINER>になる"
+	cont "んだ！"
+	para "<PLAYER>がんば"
+	line "れよ！あせるなよ！"
 	cont "じゃーな！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptText:
-	text "ロケットだんはどん"
-	line "な ポケモンもつか"
-	cont "まえる"
-	cont "ボールをねらってる"
-	cont "んだ！"
+	text "<ROCKET>はどんな"
+	line "<POKEMON>もつか"
+	cont "まえるボールを"
+	cont "ねら<TM>るんだ！"
 	done
 
 SilphCo7FG1SilphWorkerM2ScriptAfterText:
-	text "ロケットだんの"
-	line "せいでマスターボー"
-	cont "ルのけいかくは"
-	cont "ちゅうしよ"
+	text "<ROCKET>のせいで"
+	line "マスターボールのけ"
+	cont "いかくはちゅうしよ"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptText:
-	text "シルフや"
-	line "ポケモンがロケット"
-	cont "だんにのっとられた"
-	cont "らたいへんだ！"
+	text "シルフや<POKEMON>が"
+	line "<ROCKET>にのっと"
+	cont "られたら大変だ！"
 	done
 
 SilphCo7FG1SilphWorkerM3ScriptAfterText:
-	text "1人で ロケット団を"
-	line "おいだしたって"
+	text "1にんでロケット"
+	line "団をおいだした<TM>"
 	cont "ほんとかい？"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptText:
-	text "あっ！"
-	line "ここはあぶないぞ！"
-	cont "たすけに"
-	cont "きたの？むりしちゃ"
-	cont "ダメだ！"
+	text "あっ！<KOKO_WA>"
+	line "あぶないぞ！"
+	cont "たすけにきたの？"
+	cont "むりしちゃダメだ！"
 	done
 
 SilphCo7FG1SilphWorkerM4ScriptAfterText:
-	text "もう 安全だ！"
-	line "ありがとう！"
+	text "もう安全だ！ありが"
+	line "とう！"
 	done
 
 SilphCo7FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキーで"
-	line "とびらが あいた！"
+	para "カードキーでと"
+	line "びらがあいた！"
 	done
 
 SilphCo7FG1NeedCardKeyText:
-	text "ちくしょう！カード"
-	line "キーが いるぞ！"
+	text "ちくしょう！"
+	line "カードキーが"
+	cont "いるぞ！"
 	done
 SilphCo7FGen1_MapEvents:
 	db 0, 0 ; filler

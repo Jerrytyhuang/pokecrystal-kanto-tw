@@ -126,10 +126,9 @@ ClefairyFleeMovement:
 	step_end
 
 DontLitterSignText:
-	text "おつきみやま"
-	line "ひろば"
-	cont "ゴミを すてないで"
-	cont "ね"
+	text "おつきみやまひろ"
+	line "ば<……>ゴミのなげす"
+	cont "てはやめましょう！"
 	done
 
 MountMoonSquare_MapEvents:

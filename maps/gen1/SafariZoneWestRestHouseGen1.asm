@@ -15,27 +15,24 @@ SafariWestRestG1SilphWorkerFScript:
 	jumptextfaceplayer SafariWestRestG1SilphWorkerFScriptText
 
 SafariWestRestG1ScientistScriptText:
-	text "サファリゲーム"
-	line "でいしを"
-	cont "なげるとにげるかも"
-	cont "しれないが"
-	para "つかまえ やすく"
-	line "なるんだぜ。"
+	text "サファリゲームで"
+	line "いしをなげるとに"
+	cont "げるかもしれないが"
+	para "つかまえやすくなる"
+	line "んだぜ。"
 	done
 
 SafariWestRestG1CooltrainerMScriptText:
-	text "エサを"
-	line "まけばポケモンがつ"
-	cont "かまえ"
-	cont "やすくなる。"
+	text "エサをまけば"
+	line "<POKEMON>がつか"
+	cont "まえやすくなる。"
 	done
 
 SafariWestRestG1SilphWorkerFScriptText:
-	text "たくさん"
-	line "あるいたけどほし"
-	cont "かった"
-	cont "ポケモンにあえな"
-	cont "かった よ。"
+	text "たくさんあるい"
+	line "たけどほしか<KOUGEKI>"
+	cont "<POKEMON>にあえな"
+	cont "か<KOUGEKI>よ。"
 	done
 SafariZoneWestRestHouseGen1_MapEvents:
 	db 0, 0 ; filler

@@ -54,14 +54,12 @@ MobileBattleRoomConsoleScript:
 	end
 
 MobileBattleRoom_EstablishingCommsText:
-	text "通信を接続"
-	line "しています…"
+	text "通信をはじめます！"
 	done
 
 MobileBattleRoom_HealText:
-	text "対戦の前に"
-	line "あなたのポケモンを"
-	cont "全回復します。"
+	text "対戦の前に<POKEMON>"
+	line "を回復します"
 	done
 
 MobileBattleRoom_MapEvents:

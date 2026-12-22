@@ -148,57 +148,56 @@ TrainerCeladonGymG1CooltrainerF:
 
 TrainerCeladonGymG1LassASeenText:
 	text "おい！"
-	para "ここは立入禁止よ！"
+	para "<KOKO_WA>たちいりきん"
+	line "しよ！"
 	done
 
 TrainerCeladonGymG1LassABeatenText:
-	text "なんて"
-	line "失礼なの！"
+	text "なんてしつれい"
+	line "なの！"
 	done
 
 TrainerCeladonGymG1LassAAfterText:
-	text "ふんっ！エリカ様が"
-	line "きっとこらしめてく"
-	cont "れるわ！"
+	text "ふんっ！エリカさま"
+	line "がきっとこらしめて"
+	cont "くれるわ！"
 	done
 
 TrainerCeladonGymG1BeautyASeenText:
-	text "たいくつしてたの"
-	line "よ。"
+	text "たいくつしてた"
+	line "のよ。"
 	done
 
 TrainerCeladonGymG1BeautyABeatenText:
-	text "あっ、私の"
+	text "あっわたくしの"
 	line "メイクがっ！"
 	done
 
 TrainerCeladonGymG1BeautyAAfterText:
-	text "くさポケモンは"
+	text "くさ<POKEMON>は"
 	line "みずに強いのよ！"
-	para "いわや地面の"
-	line "相手にも有利だわ！"
+	para "いわや地面の相手に"
+	line "もゆうりだわ！"
 	done
 
 TrainerCeladonGymG1PicnickerSeenText:
-	text "あんた、もしかして"
-	line "例ののぞきま？"
+	text "あんたもしかしてれ"
+	line "いののぞきま？"
 	done
 
 TrainerCeladonGymG1PicnickerBeatenText:
-	text "びっくり"
-	line "したわ！"
+	text "びっくりしたわ！"
 	done
 
 TrainerCeladonGymG1PicnickerAfterText:
-	text "あら、のぞきじゃ？"
-	line "よくのぞきが来る"
-	cont "の！"
+	text "あらのぞきじゃ？よ"
+	line "くのぞきがくるの！"
 	done
 
 TrainerCeladonGymG1BeautyBSeenText:
-	text "私のくさポケモンを"
-	line "見てよ！"
-	para "育てやすいのよ！"
+	text "わたくしのくさ"
+	line "<POKEMON>をみてよ！"
+	para "そだて安いのよ！"
 	done
 
 TrainerCeladonGymG1BeautyBBeatenText:
@@ -206,156 +205,159 @@ TrainerCeladonGymG1BeautyBBeatenText:
 	done
 
 TrainerCeladonGymG1BeautyBAfterText:
-	text "このジムはくさポケ"
-	line "モン専門よ！"
-	para "生け花にも"
-	line "使ってるのよ！"
+	text "このジムはくさ"
+	line "<POKEMON>せんも"
+	cont "んよ！"
+	para "いけばなにも"
+	line "つか<TM>るのよ！"
 	done
 
 TrainerCeladonGymG1LassBSeenText:
 	text "むしやほのおの"
-	line "ポケモンはここに"
-	cont "もちこみ禁止よ！"
+	line "<POKEMON>はここにも"
+	cont "ちこみきんしよ！"
 	done
 
 TrainerCeladonGymG1LassBBeatenText:
-	text "あっ！"
-	line "あなた！"
+	text "あっ！あなた！"
 	done
 
 TrainerCeladonGymG1LassBAfterText:
-	text "リーダーのエリカ様"
-	line "は静かだけどとって"
-	cont "も強いわよ！"
+	text "リーダーのエリカ"
+	line "さまはしずかだけど"
+	cont "と<TM>も強いわよ！"
 	done
 
 TrainerCeladonGymG1BeautyCSeenText:
 	text "はじめまして。"
-	line "私のしゅみは"
-	cont "ポケモン育成なの。"
+	line "わたくしのしゅみは"
+	cont "<POKEMON>いくせい"
+	cont "なの。"
 	done
 
 TrainerCeladonGymG1BeautyCBeatenText:
-	text "まあ！"
-	line "お見事ね！"
+	text "まあ！おみごとね！"
 	done
 
 TrainerCeladonGymG1BeautyCAfterText:
-	text "もうすぐお見合いな"
-	line "のおぎょうぎよくし"
-	cont "ないといけないわ"
-	cont "ね。"
+	text "もうすぐおみあい"
+	line "なのおぎょうぎよ"
+	cont "くしないといけない"
+	cont "わね。"
 	done
 
 TrainerCeladonGymG1CooltrainerFSeenText:
 	text "タマムシジムへ"
 	line "ようこそ！"
 	para "女の子のパワーを"
-	line "あまく見ないでよ！"
+	line "あまくみないでよ！"
 	done
 
 TrainerCeladonGymG1CooltrainerFBeatenText:
-	text "きゃっ！"
-	line "負けたわ！"
+	text "きゃっ！負けたわ！"
 	done
 
 TrainerCeladonGymG1CooltrainerFAfterText:
-	text "今日は一番強い子を"
-	line "連れてこなかった"
-	cont "の！"
+	text "今日は一番強い"
+	line "こをつれてこな"
+	cont "か<KOUGEKI>の！"
 	para "次は覚えてなさい！"
 	done
 
 CeladonGymG1ErikaIntroText:
 	text "こんにちは。いいお"
-	line "天気で気持ちいいで"
-	cont "すわね。"
-	para "……あら……うとうとし"
-	line "てました。いらっ"
-	cont "しゃいませ。"
-	para "わたくしエリカ、タ"
-	line "マムシジムの主です"
-	para "生け花を教えてい"
-	line "て。ポケモンもくさ"
-	cont "タイプばかりです"
-	cont "の。"
-	para "あら、ごめんなさい"
-	line "ちょうせんしに来た"
-	cont "とは知りませんでし"
-	cont "た。"
-	para "よろしいですわ、で"
-	line "も負けませんことよ"
+	line "天気で気持ちいい"
+	cont "ですわね。"
+	para "<……>あら<……>うと"
+	line "うとしてました。"
+	cont "いらっしゃいませ。"
+	para "わたくし"
+	line "エリカタマムシジム"
+	cont "のぬしです"
+	para "いけばなを教えて"
+	line "いて。<POKEMON>も"
+	cont "くさタイプばか"
+	cont "りですの。"
+	para "あらごめんなさ"
+	line "いちょうせんしに"
+	cont "きたとはしりません"
+	cont "でした。"
+	para "よろしいですわでも"
+	line "まけませんことよ"
 	done
 
 CeladonGymG1ErikaWinText:
-	text "まあ！"
-	line "参りましたわ。"
-	para "本当にお強いです"
-	line "ね。"
+	text "まあ！まいり"
+	line "ましたわ。"
+	para "本当にお強い"
+	line "ですね。"
 	para "レインボーバッジを"
-	line "差し上げますわ。"
+	line "さしあげますわ。"
 	prompt
 
 CeladonGymG1ReceivedBadgeText:
-	text "<PLAYER>はレイン"
-	line "ボーバッジ得た"
+	text "<PLAYER>は"
+	line "レインボーバッジ"
+	cont "えた"
 	done
 
 CeladonGymG1BadgeInfoText:
 	text "レインボーバッジで"
-	line "レベル50までの子が"
-	cont "言うことを聞きま"
-	cont "す。"
-	para "かいりきも外で使え"
-	line "るようになります"
+	line "レベル50までの"
+	cont "こがいうことを"
+	cont "ききます。"
+	para "かいりきもがいで"
+	line "つかえるように"
+	cont "なります"
 	para "こちらもどうぞ。"
 	done
 
 CeladonGymG1TMExplanationText:
-	text "わざマシン21はやつ"
-	line "あた"
-	para "なついていないほど"
-	line "いりょくが上がりま"
-	cont "すわ。"
+	text "わざマシン21はや"
+	line "つあた"
+	para "なついていないほ"
+	line "どいりょくがあが"
+	cont "りますわ。"
 	done
 
 CeladonGymG1NoRoomText:
-	text "持ち物を少し整理し"
-	line "てくださいまし"
+	text "持ち物をすこしせい"
+	line "りしてくださいまし"
 	done
 
 CeladonGymG1AdviceText:
-	text "図かんを集めてる"
-	line "の？感心しますわ。"
+	text "ずかんをあつめて"
+	line "るの？かんしんし"
+	cont "ますわ。"
 	para "わたくしはきれいで"
-	line "ないポケモンは集め"
-	cont "ません"
+	line "ない<POKEMON>は"
+	cont "あつめません"
 	done
 
 CeladonGymG1RematchAskText:
-	text "あら、またお会いし"
-	line "ま"
-	para "わたくしのポケモン"
-	line "も強くなりました"
-	cont "わ。"
-	para "もう一度勝負しま"
-	line "す？"
+	text "あらまたおあいしま"
+	para "わたくしの"
+	line "<POKEMON>も強くなり"
+	cont "ましたわ。"
+	para "もういちど勝負し"
+	line "ます？"
 	done
 
 CeladonGymG1RematchAcceptText:
-	text "それでは、"
-	line "お願いしますわ。"
+	text "それではおねが"
+	line "いしますわ。"
 	done
 
 CeladonGymG1RematchWinText:
-	text "やはりお強いです"
-	line "ね。"
+	text "やはりお強い"
+	line "ですね。"
 	prompt
 
 CeladonGymG1RematchAfterText:
-	text "あなたとの勝負は楽"
-	line "しかったですわ。ま"
-	cont "たいらしてください"
+	text "あなたとの勝負はた"
+	line "のしか<KOUGEKI>ですわ。"
+	cont "またいらしてく"
+	cont "ださい"
 	done
 CeladonGymGen1_MapEvents:
 	db 0, 0 ; filler

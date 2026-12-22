@@ -113,77 +113,70 @@ VR3FG1TMExplosion:
 	itemball TM_STEEL_WING ; Gen 1 TM47 (Explosion) -> Crystal TM47 by number
 
 VR3FG1BoulderFellText:
-	text "いわが あなに"
+	text "いわがあなに"
 	line "おちた！"
 	done
 
 TrainerVR3FG1ASeenText:
-	text "てんさい"
-	line "しょうねんのうわさ"
-	cont "をきいたぞ！"
+	text "てんさい少年の"
+	line "うわさをきいたぞ！"
 	done
 
 TrainerVR3FG1ABeatenText:
 	text "うわさは"
-	line "本当 だったな！"
+	line "本当だ<KOUGEKI>な！"
 	done
 
 TrainerVR3FG1AAfterText:
-	text "ロケット団の"
-	line "サカキをたおしたっ"
-	cont "て？"
+	text "<ROCKET>のサカキ"
+	line "をたおした<TM>？"
 	done
 
 TrainerVR3FG1BSeenText:
-	text "きみの"
-	line "じつりょくをぼくが"
-	cont "ためしてやる！"
+	text "きみの実力をぼくが"
+	line "ためしてやる！"
 	done
 
 TrainerVR3FG1BBeatenText:
-	text "くや"
-	line "しい！"
+	text "くやしい！"
 	done
 
 TrainerVR3FG1BAfterText:
-	text "ぼくの"
-	line "じつりょくを思い知"
-	cont "らされたよ！"
+	text "ぼくの実力をおも"
+	line "いしらされたよ！"
 	done
 
 TrainerVR3FG1CSeenText:
-	text "えらばれた"
-	line "ものだけがここをと"
+	text "えらばれたもの"
+	line "だけがここをと"
 	cont "おれるのさ！"
 	done
 
 TrainerVR3FG1CBeatenText:
-	text "しんじ"
-	line "られない！"
+	text "しんじられない！"
 	done
 
 TrainerVR3FG1CAfterText:
-	text "ここの"
-	line "トレーナーはみんな"
-	cont "ポケモンリーグへい"
-	cont "く！きをつけろ！"
+	text "ここの<TRAINER>"
+	line "はみんな"
+	cont "<POKEMON>リーグへ"
+	cont "いく！きをつけろ！"
 	done
 
 TrainerVR3FG1DSeenText:
-	text "トレーナーは 強い"
-	line "相手を もとめて"
-	cont "いきるのさ！"
+	text "<TRAINER>は強い"
+	line "相手をもとめていき"
+	cont "るのさ！"
 	done
 
 TrainerVR3FG1DBeatenText:
-	text "おおっ！"
-	line "強いな！"
+	text "おおっ！強いな！"
 	done
 
 TrainerVR3FG1DAfterText:
-	text "きびしい"
-	line "たたかいをのりこえ"
-	cont "てつよくなるのさ！"
+	text "厳しいた高いをの"
+	line "りこえて強くなる"
+	cont "のさ！"
 	done
 VictoryRoad3FGen1_MapEvents:
 	db 0, 0 ; filler

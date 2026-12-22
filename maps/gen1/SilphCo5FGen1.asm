@@ -125,7 +125,7 @@ SilphCo5FG1Door3Script:
 
 TrainerSilphCo5FG1ASeenText:
 	text "子供がここを"
-	line "うろついていると"
+	line "うろつい<WATASHI>と"
 	cont "きいたぞ。"
 	done
 
@@ -134,112 +134,113 @@ TrainerSilphCo5FG1ABeatenText:
 	done
 
 TrainerSilphCo5FG1AAfterText:
-	text "ロケットだんにさか"
+	text "<ROCKET>にさか"
 	line "らうなんてかしこく"
-	cont "ないな！このフロア"
-	cont "では"
+	cont "ないな！"
 	done
 
 TrainerSilphCo5FG1BSeenText:
-	text "モンスターボールを"
-	line "研究しているぞ！"
-	cont "くそっ！"
+	text "このフロアでは"
+	line "モンスターボールを"
+	cont "研究し<WATASHI>ぞ！"
 	done
 
 TrainerSilphCo5FG1BBeatenText:
-	text "むかつくな！"
-	line "どんなポケモンも"
+	text "くそっ！むか"
+	line "つくな！"
 	done
 
 TrainerSilphCo5FG1BAfterText:
-	text "つかまるさい今日の"
-	line "ボールを開発中だ！"
-	cont "なに？ここに"
+	text "どんな<POKEMON>も"
+	line "つかまる最強の"
+	cont "ボールをかいは"
+	cont "つちゅうだ！"
 	done
 
 TrainerSilphCo5FG1CSeenText:
-	text "子供がいるはず"
-	line "ないんだぞ！"
-	cont "なんて"
+	text "なに？ここに子供が"
+	line "いるはずないん"
+	cont "だぞ！"
 	done
 
 TrainerSilphCo5FG1CBeatenText:
-	text "ことだ！"
-	line "まだ5かいだぞ。"
+	text "なんてことだ！"
 	done
 
 TrainerSilphCo5FG1CAfterText:
-	text "ボスのところまでは"
-	line "まだまだとおいぞ！"
-	cont "ロケットだんに"
+	text "まだ5かいだぞ。"
+	line "ボスのところまでは"
+	cont "まだまだ遠いぞ！"
 	done
 
 TrainerSilphCo5FG1DSeenText:
-	text "けいいをはらえ！"
-	line "ゴホッ……"
+	text "<ROCKET>にけいい"
+	line "をはらえ！"
 	done
 
 TrainerSilphCo5FG1DBeatenText:
-	text "ゴホッ……"
-	line "そういえば。"
+	text "ゴホッ<……>"
+	line "ゴホッ<……>"
 	done
 
 TrainerSilphCo5FG1DAfterText:
-	text "ドガースは進化する"
-	line "と"
+	text "そういえばドガース"
+	line "は進化すると"
+	cont "マタドガスに"
+	cont "なるぞ！"
 	para "マタドガスになる"
-	line "ぞ！ポケモンレポー"
+	line "ぞ！<POKEMON>レポー"
 	cont "トだ！"
 	done
 
 SilphCo5FG1PokemonReport1ScriptText:
-	text "ポケモン"
-	line "レポートだ！"
-	para "ポケモン研究じょが"
+	text "<POKEMON>レポート"
+	line "だ！"
+	para "<POKEMON>研究所が"
 	line "つくりだした最初の"
-	cont "バーチャルポケモン"
+	cont "バーチャル<POKEMON>"
 	cont "それがポリゴンだ。"
 	done
 
 SilphCo5FG1PokemonReport2ScriptText:
-	text "ポケモン"
-	line "レポートだ！"
-	para "160しゅいじょうの"
-	line "ワザがこれまでにか"
-	cont "くにんされている。"
+	text "<POKEMON>レポート"
+	line "だ！"
+	para "160しゅ以上のワザ"
+	line "がこれまでにかくに"
+	cont "んされ<WATASHI>。"
 	done
 
 SilphCo5FG1PokemonReport3ScriptText:
-	text "ポケモン"
-	line "レポートだ！"
-	para "4しゅのポケモンは"
+	text "<POKEMON>レポート"
+	line "だ！"
+	para "4しゅの<POKEMON>は"
 	line "通信交換でしか"
-	cont "進化しない。"
+	cont "しんかしない。"
 	done
 
 SilphCo5FG1SilphWorkerMScriptText:
-	text "しんにゅうしゃのせ"
-	line "いでロケットだんが"
-	cont "おおさわぎだ。きみ"
-	cont "のことかい？"
+	text "しんにゅうしゃの"
+	line "せいで<ROCKET>が"
+	cont "おおさわぎだ。"
+	cont "きみのことかい？"
 	done
 
 SilphCo5FG1SilphWorkerMScriptAfterText:
-	text "ロケットだんがにげ"
-	line "た！きみはぼくらの"
-	cont "ヒーローだ！ありが"
-	cont "とう"
+	text "<ROCKET>がに"
+	line "げた！きみはぼく"
+	cont "らのヒーローだ！"
+	cont "ありがとう"
 	done
 
 SilphCo5FG1CardKeyText:
 	text "ピンポーン！"
-	para "カードキーで"
-	line "ドアがあいた！"
+	para "カードキーでドアが"
+	line "あいた！"
 	done
 
 SilphCo5FG1NeedCardKeyText:
-	text "くそっ！"
-	line "カードキーがいる！"
+	text "くそっ！カードキー"
+	line "がいる！"
 	done
 SilphCo5FGen1_MapEvents:
 	db 0, 0 ; filler

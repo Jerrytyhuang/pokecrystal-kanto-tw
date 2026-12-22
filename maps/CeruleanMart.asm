@@ -21,19 +21,23 @@ CeruleanMart_CooltrainerF:
 	jumptextfaceplayer CeruleanMart_CooltrainerFText
 
 CeruleanMart_CooltrainerMText:
-	text "ハナダみさきには"
-	line "トレーナーがいっぱ"
-	cont "い。"
+	text "ハナダのみさきに"
+	line "いくとちゅうにた"
+	cont "くさん<TRAINER>が"
+	cont "いるんだ"
 
-	para "みんなうでだめしを"
-	line "したいんだろうね。"
+	para "とおりかか<KOUGEKI>"
+	line "<TRAINER>の実力を"
+	cont "ためし<WATASHI>のさ"
 	done
 
 CeruleanMart_CooltrainerFText:
-	text "このまちでやつらに"
-	line "かてるのはカスミく"
-	cont "らい"
-	cont "だろうね。"
+	text "ハナダのみさきにい"
+	line "る<TRAINER>たちに"
+	cont "かてる人<TM>このま"
+	cont "ちじゃジムりーダー"
+	cont "のカスミちゃん"
+	cont "暗いね！"
 	done
 
 CeruleanMart_MapEvents:

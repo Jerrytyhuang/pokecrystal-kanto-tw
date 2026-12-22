@@ -1,59 +1,59 @@
 DerekAskNumber1Text:
 	text "わあ！ピカチュウ"
-	line "だ！ふわふわでやわ"
-	cont "らかくてかわいいな"
-	cont "あ！"
+	line "だ！ふわふわでや"
+	cont "わらかくてかわいい"
+	cont "なあ！"
 
 	para "友達になろうよ！"
 	line "ピカチュウすきに"
 	cont "悪いやつはいない！"
 
-	para "ピカチュウのはなし"
-	line "しようよ！"
+	para "ピカチュウのは"
+	line "なししようよ！"
 
-	para "電話番号"
-	line "教えてくれない？"
+	para "電話番号教えてくれ"
+	line "ない？"
 	done
 
 DerekAskNumber2Text:
-	text "ピカチュウのはなし"
-	line "しようよ！"
+	text "ピカチュウのは"
+	line "なししようよ！"
 
-	para "電話番号"
-	line "教えてくれない？"
+	para "電話番号教えてくれ"
+	line "ない？"
 	done
 
 DerekNumberAcceptedText:
-	text "ピカチュウさいこ"
-	line "う！なにかあったら"
-	cont "電話するからね。"
+	text "ピカチュウ最高！"
+	line "なにかあ<KOUGEKI>らで"
+	cont "んわするからね。"
 	done
 
 DerekNumberDeclinedText:
-	text "きみ……"
+	text "きみ<……>"
 
 	para "まさかピカチュウが"
-	line "きらいなのか……"
+	line "きらいなのか<……>"
 	done
 
 DerekPhoneFullText:
-	text "ちょっと！電話ちょ"
-	line "うがいっぱいだぞ！"
+	text "ちょっと！電話帳が"
+	line "いっぱいだぞ！"
 	done
 
 DerekGiftText:
 	text "探してたんだ！ほ"
-	line "ら、これをみてく"
-	cont "れ！これなんだ！"
+	line "らこれをみてくれ！"
+	cont "これなんだ！"
 
 	para "きみのピカチュウも"
 	line "きっとよろこぶと"
-	cont "おもうよ！"
+	cont "思うよ！"
 	done
 
 DerekPackFullText:
-	text "おっといっぱいだ"
-	line "ね。あとでかならず"
-	cont "とりにきてくれよ"
-	cont "な。"
+	text "おっといっぱい"
+	line "だね。あとでか"
+	cont "ならずとりにきてく"
+	cont "れよな。"
 	done

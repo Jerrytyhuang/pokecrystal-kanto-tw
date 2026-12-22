@@ -321,142 +321,156 @@ Route38FruitTree:
 	fruittree FRUITTREE_ROUTE_38
 
 BirdKeeperTobySeenText:
-	text "たかくそらへとべ、"
-	line "ぼくのとりポケモン"
-	cont "たちよ！"
+	text "大きくはばたけぼく"
+	line "のとり<POKEMON>！"
 	done
 
 BirdKeeperTobyBeatenText:
-	text "そのままそらへ"
-	line "とんでいきたいよ。"
+	text "このままとり"
+	line "<POKEMON>にの<TM>ど"
+	cont "こかにいきたいきぶ"
+	cont "んだよ"
 	done
 
 BirdKeeperTobyAfterBattleText:
-	text "タンバでしゅぎょう"
-	line "してそらをとぶを"
-	cont "おぼえさせるんだ。"
+	text "<POKEMON>に空をと"
+	line "ぶわざおぼえさせる"
+	cont "ためタンバシティに"
+	cont "修行へいくつも"
+	cont "りなんだ！"
 	done
 
 SchoolboyChad1SeenText:
-	text "今日まなんだことを"
-	line "ためさせてくれ。"
+	text "さっそく"
+	line "今日勉強したこと"
+	cont "ためさせてもらお"
+	cont "うかな"
 	done
 
 SchoolboyChad1BeatenText:
-	text "まだ勉強ぶそく"
-	line "だったようだ。"
+	text "あれ？おかしいなま"
+	line "だまだ勉強たりない"
+	cont "のか？"
 	done
 
 SchoolboyChadSoManyTestsText:
-	text "テストがおおすぎて"
-	line "ポケモンをやるひま"
-	cont "が"
-	cont "ないんだ。"
+	text "いつもはテストばか"
+	line "りであんまり"
+	cont "<POKEMON>してな"
+	cont "いんだ"
 
-	para "だから遊ぶときは"
-	line "しゅうちゅうするぞ。"
+	para "だから<POKEMON>でき"
+	line "るときはすごくしゅ"
+	cont "宇宙するよ！"
 	done
 
 LassDana1SeenText:
-	text "そだてかたが"
-	line "うまそうだな。"
+	text "キミ<POKEMON>つよそ"
+	line "うじゃん！"
 
-	para "よければアドバイス"
-	line "を"
-	cont "くれないか？"
+	para "強いんだ<KOUGEKI>ら"
+	line "いろいろコツを"
+	cont "教えてよ！"
 	done
 
 LassDana1BeatenText:
-	text "なるほど、そういう"
-	line "たたかいかたもある"
-	cont "か"
+	text "なるほどねーそー"
+	line "ゆーた高いかたあ"
+	cont "るんだ"
 	done
 
 LassDanaMoomooMilkText:
-	text "いいじょうほうを"
-	line "教えてあげるわ！"
+	text "あたしもいいこと"
+	line "教えてあげる"
 
-	para "モーモーぼくじょう"
-	line "の"
-	cont "ミルクはおいしいの"
-	cont "よ"
+	para "モーモーぼくじょ"
+	line "うのミルクおいし"
+	cont "い<TM>ひょうばんな"
+	cont "んだよ"
 	done
 
 BeautyValerieSeenText:
-	text "あら、かわいい"
-	line "トレーナーさんね！"
+	text "はあーんかわいい"
+	line "<TRAINER>さん"
 
-	para "ポケモンをみせて"
-	line "もらえるかしら？"
+	para "どんな<POKEMON>"
+	line "持<TM>るか見せてく"
+	cont "ださらない？"
 	done
 
 BeautyValerieBeatenText:
-	text "あなたのポケモンに"
-	line "あえてうれしかった"
-	cont "わ"
+	text "いろんな<POKEMON>"
+	line "みられてしあわせー"
 	done
 
 BeautyValerieAfterBattleText:
-	text "ポケモンを見ると"
-	line "気持ちがおちつくの"
-	cont "よ"
-	cont "かいがいにもいった"
-	cont "し"
+	text "<POKEMON>みてると"
+	line "なごむ<TM>いうか"
+	cont "心がおちつくのよね"
 	done
 
 SailorHarrySeenText:
-	text "いろんなポケモンに"
-	line "くわしいんだぞ！"
-	cont "きみのつよさは"
+	text "おれはがいこくを"
+	line "まわ<TM>いろんな"
+	cont "<POKEMON>知<TM>"
+	cont "るぞ！"
 	done
 
 SailorHarryBeatenText:
-	text "世界クラスだな！"
-	line "世界じゅうの人が"
+	text "その強さまさに"
+	line "ワールドクラス！"
 	done
 
 SailorHarryAfterBattleText:
-	text "ポケモンとたのしく"
-	line "暮らしているんだ。"
-	cont "わたしたちきれいで"
-	cont "すてきでしょ？"
+	text "いろんなくに"
+	line "でいろんな人が"
+	cont "<POKEMON>となかよく"
+	cont "暮らしてるよ"
 	done
 
 BeautyOliviaSeenText:
-	text "毎日モーモー"
-	line "ミルクをのんでるの。"
+	text "ねぇ私も<POKEMON>も"
+	line "と<TM>もキレイだと"
+	cont "おもわない？"
 	done
 
 BeautyOliviaBeatenText:
-	text "びようにもけんこう"
-	line "に"
-	cont "もいいんだけど"
+	text "びようのために毎日"
+	line "モーモーミルクをの"
+	cont "んでるのよ"
 	done
 
 BeautyOliviaAfterBattleText:
-	text "1ぽんずつしか"
-	line "うってくれないのよ"
-	cont "ね"
+	text "モーモーミルクは"
+	line "びようとけんこうに"
+	cont "いいけれど"
 
-	para "38ばん道路"
-	line "アサギーエンジュ"
+	para "一人1ぽんずつしか"
+	line "う<TM>もらえないの"
+	cont "がなんてんよねぇ"
 	done
 
 Route38SignText:
-	text "おとくなけいじばん"
+	text "<KOKO_WA>38ばん道路"
+	line "アサギシティ<……>"
+	cont "エンジュシティ"
 
-	para "ポケモンが進化"
+	para "<POKEMON>が進化"
 	done
 
 Route38TrainerTipsText:
-	text "しそうになったら"
+	text "おとくなけいじ"
+	line "ばん！"
 
-	para "とめられるぞ。"
-	line "進化のとちゅうに"
-	cont "ビーボタンをおすん"
-	cont "だ。"
+	para "<POKEMON>がしんか"
+	line "しそうなとき"
+	cont "ビーボタンをおすと"
+	cont "びっくりして進化を"
+	cont "やめますこれを"
+	cont "しんかキャンセルと"
+	cont "いいます"
 
-	para "ポケモンがおどろい"
+	para "<POKEMON>がおどろい"
 	line "て"
 	cont "進化をやめるぞ。"
 

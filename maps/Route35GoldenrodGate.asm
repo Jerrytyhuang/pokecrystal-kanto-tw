@@ -64,8 +64,8 @@ RandyScript:
 
 GiftSpearowMail:
 	db FLOWER_MAIL
-	db   "くらやみのほらあな は"
-	next "べつのみちへ つうじる@"
+	db   "暗やみのほらあなは"
+	next "べつの道へつうじる@"
 
 GiftSpearowName:
 	db "ひきゃく@"
@@ -95,95 +95,82 @@ Route35GoldenrodGateFisherScript:
 	jumptextfaceplayer Route35GoldenrodGateFisherText
 
 Route35GoldenrodGateRandyAskTakeThisMonToMyFriendText:
-	text "おっと ぼうず！"
-	line "たのまれてくれない"
-	cont "か？"
-	para "メールを もった"
-	line "ポケモンを 友達に"
-	cont "とどけて"
-	cont "ほしいんだ。"
-	para "31ばん道路"
-	line "にいる。"
+	text "おっとぼうず！たの"
+	line "まれてくれないか？"
+	para "メールを持<KOUGEKI>"
+	line "<POKEMON>を友達にと"
+	cont "どけてほしいんだ。"
+	para "31<ROUTE>にいる。"
 	done
 
 Route35GoldenrodGateRandyThanksText:
-	text "やってくれるか！"
-	line "たすかる よ！"
-	para "ふとって て"
-	line "いつも ねむそうな"
-	cont "おじさん だから"
-	cont "すぐ わかるぞ！"
+	text "や<TM>くれるか！"
+	line "たすかるよ！"
+	para "ふと<TM>ていつもね"
+	line "むそうなおじさんだ"
+	cont "からすぐわかるぞ！"
 	done
 
 Route35GoldenrodGatePlayerReceivedAMonWithMailText:
-	text "<PLAYER>は メール"
-	line "つき"
-	cont "ポケモンをうけとっ"
-	cont "た。"
+	text "<PLAYER>はメール"
+	line "つき<POKEMON>を"
+	cont "うけと<KOUGEKI>。"
 	done
 
 Route35GoldenrodGateRandyWeirdTreeBlockingRoadText:
-	text "よんでも いいけど"
-	line "なくすなよ！"
-	cont "場所は"
-	cont "31ばん 道路 だ！"
-	para "さきに へんなきが"
-	line "あったけど"
-	cont "どいた かな？"
+	text "よんでもいいけど"
+	line "なくすなよ！場所は"
+	cont "31ばん道路だ！"
+	para "さきにへんなきが"
+	line "あ<KOUGEKI>けどどいた"
+	cont "かな？"
 	done
 
 Route35GoldenrodGateRandyCantCarryAnotherMonText:
-	text "これいじょう"
-	line "もてない"
-	cont "みたいだな…"
+	text "これ以上もてないみ"
+	line "たいだな…"
 	done
 
 Route35GoldenrodGateRandyOhNeverMindThenText:
-	text "そうか…しかたない"
-	line "な…"
+	text "そうか…しかたな"
+	line "いな…"
 	done
 
 Route35GoldenrodGateRandySomethingForYourTroubleText:
 	text "ありがとう！"
-	line "とどけて"
-	cont "くれたな！"
-	para "おれいに これを"
-	line "やる よ！"
+	line "とどけてくれたな！"
+	para "おれいにこれをや"
+	line "るよ！"
 	done
 
 Route35GoldenrodGateRandyMyPalWasSnoozingRightText:
-	text "やっぱり"
-	line "ねむそうに"
-	cont "してただろ？"
-	cont "ヘヘッ"
-	cont "あたり だったな！"
+	text "やっぱりねむそうに"
+	line "してただろ？ヘヘッ"
+	cont "あたりだ<KOUGEKI>な！"
 	done
 
 Route35GoldenrodGatePokefanFText:
-	text "さきに へんな きが"
-	line "じゃま してるんだ。"
+	text "さきにへんなきが"
+	line "じゃましてるんだ。"
 	para "はなしかけると"
-	line "くねくね"
-	cont "うごくぞ。"
-	para "ゼニガメじょうろ"
-	line "で"
-	cont "みずを かけたら"
-	cont "いきなり あばれ"
-	cont "だした らしい。"
+	line "くねくねうごくぞ。"
+	para "ゼニガメじょうろで"
+	line "みずをかけたらいき"
+	cont "なりあばれだしたら"
+	cont "しい。"
 	done
 
 Route35GoldenrodGatePokefanFText_FoughtSudowoodo:
-	text "ラジオの"
-	line "こもりうたが"
-	cont "すき なんだ。"
+	text "ラジオのこもりうた"
+	line "がすきなんだ。"
 	done
 
 Route35GoldenrodGateFisherText:
-	text "世界に なん種類"
-	line "ポケモンがいるのか"
-	cont "な。"
-	para "3ねんまえは"
-	line "150種類 だった。"
+	text "世界になん種類"
+	line "<POKEMON>がいるの"
+	cont "かな。"
+	para "3ねんまえは150"
+	line "種類だ<KOUGEKI>。"
 	done
 
 Route35GoldenrodGate_MapEvents:

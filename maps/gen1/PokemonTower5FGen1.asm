@@ -55,27 +55,25 @@ PokemonTower5FG1Nugget:
 	itemball NUGGET
 
 PokemonTower5FG1PurifiedText:
-	text "きよめられた"
-	line "まもりのくうきに"
-	cont "つつまれた！"
+	text "きよめられたまも"
+	line "りのくうきにつつま"
+	cont "れた！"
 	para "<PLAYER>の"
-	line "ポケモンはすっかり"
-	cont "元気になった！"
+	line "<POKEMON>はすっか"
+	cont "り元気にな<KOUGEKI>！"
 	done
 
 PokemonTower5FG1ChannelerScriptText:
-	text "子供よ"
-	line "こっちへ！しろいま"
-	cont "ほうで"
-	cont "ここをふういん"
-	cont "したのじゃ！"
-	para "ここで やすんで"
-	line "いきなさい！"
+	text "子供よこっちへ！し"
+	line "ろいまほうでここを"
+	cont "ふういん下のじゃ！"
+	para "ここで休んでいきな"
+	line "さい！"
 	done
 
 TrainerPokemonTower5FG1ASeenText:
-	text "おまえの…たましい…"
-	line "よこせ…"
+	text "おまえの…たまし"
+	line "い…よこせ…"
 	done
 
 TrainerPokemonTower5FG1ABeatenText:
@@ -83,18 +81,18 @@ TrainerPokemonTower5FG1ABeatenText:
 	done
 
 TrainerPokemonTower5FG1AAfterText:
-	text "いま とりつかれて"
-	line "おったようじゃ！"
+	text "今とりつかれて"
+	line "お<KOUGEKI>ようじゃ！"
 	done
 
 TrainerPokemonTower5FG1BSeenText:
-	text "おまえも…わしらの…"
-	line "仲間に…なれ…"
+	text "おまえも…わしら"
+	line "の…仲間に…なれ…"
 	done
 
 TrainerPokemonTower5FG1BBeatenText:
-	text "なんという"
-	line "あくむ じゃ！"
+	text "なんというあくむ"
+	line "じゃ！"
 	done
 
 TrainerPokemonTower5FG1BAfterText:
@@ -110,13 +108,12 @@ TrainerPokemonTower5FG1CBeatenText:
 	done
 
 TrainerPokemonTower5FG1CAfterText:
-	text "しょうきに"
-	line "もどった！"
+	text "しょうきにも"
+	line "ど<KOUGEKI>！"
 	done
 
 TrainerPokemonTower5FG1DSeenText:
-	text "うぐ…"
-	line "うふ…"
+	text "うぐ…うふ…"
 	done
 
 TrainerPokemonTower5FG1DBeatenText:
@@ -124,9 +121,9 @@ TrainerPokemonTower5FG1DBeatenText:
 	done
 
 TrainerPokemonTower5FG1DAfterText:
-	text "長く修行しても"
-	line "あくりょうに"
-	cont "とりつかれた！"
+	text "ながく修行しても"
+	line "あくりょうにと"
+	cont "りつかれた！"
 	done
 PokemonTower5FGen1_MapEvents:
 	db 0, 0 ; filler

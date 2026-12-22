@@ -79,43 +79,49 @@ BrunosRoom_EnterMovement:
 	step_end
 
 BrunoScript_BrunoBeforeText:
-	text "わしが四天王シバだ。"
+	text "おれは四天王の"
+	line "シバ！"
 
-	para "自分とポケモンの"
-	line "可能性を信じて"
-	cont "限界まできたえ"
-	cont "ぬいている。"
+	para "おれは自分たちが"
+	line "持っ<WATASHI>かの"
+	cont "うせいをしんじて"
+	cont "いつもげんかいまで"
+	cont "きたえ<WATASHI>"
 
-	para "そうやってわしらは"
-	line "強くなったのだ。"
+	para "そうして強くな<KOUGEKI>"
+	line "おれたちにかなうと"
+	cont "思うか？"
 
-	para "わしらの力に"
-	line "たえられるかな？"
+	para "ほうおそれはなさ"
+	line "そうだないいかおを"
+	cont "してるそれでこそ"
+	cont "戦うにふさわしい"
 
-	para "む？その目に迷いは"
-	line "ないようだな。"
-	cont "いいかくごだ。"
-	cont "戦うにふさわしい！"
+	para "いくぞ！<PLAYER>"
+	line "とやらおれたちの"
+	cont "ハイパーパワーうけ"
+	cont "てみるがいい！"
 
-	para "準備はいいか、"
-	line "<PLAYER>？"
+	para "ウー！ハーッ！"
 
-	para "あっとう的な力の前"
-	line "に"
-	cont "ひれふすがよい！"
+	para "あっとう的な力の"
+	line "前にひれふすが"
+	cont "よい！"
 
 	para "ウオオオーッ！"
 	done
 
 BrunoScript_BrunoBeatenText:
-	text "なぜだ？"
-	line "わしらが負けるとは？"
+	text "どうしたこと"
+	line "だ！<……>おれたちが"
+	cont "負けるとは！"
 	done
 
 BrunoScript_BrunoDefeatText:
-	text "負けた以上"
-	line "もう何も言う資格は"
-	cont "ない……"
+	text "負けたおれになにも"
+	line "いうしかくはない！"
+	cont "次のへやにすすむが"
+	cont "いい！"
 
 	para "次のちょうせんへ"
 	line "進むがよい！"

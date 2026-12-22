@@ -93,100 +93,105 @@ OlivineGymStatue:
 	jumpstd GymStatue2Script
 
 Jasmine_SteelTypeIntro:
-	text "……とうだいでは"
-	line "ありがとう……"
+	text "<……>とうだいでは"
+	line "ありがとう<……>"
 
-	para "でもここはジムだか"
-	line "ら"
-	cont "あらためてじこしょ"
-	cont "う"
-	cont "かいしますね。"
+	para "でも<KOKO_WA>ジムだか"
+	line "らあらためてじ"
+	cont "こしょうかいし"
+	cont "ますね。"
 
-	para "ジムリーダーのミカ"
-	line "ン"
-	cont "鋼タイプです。"
+	para "ジムリーダーの"
+	line "ミカンはがねタイプ"
+	cont "です。"
 
-	para "……鋼タイプって"
-	line "しってますか？"
+	para "<……>はがね"
+	line "タイプ<TM>知<TM>"
+	cont "ますか？"
 
-	para "最近みつかった"
+	para "最近みつか<KOUGEKI>"
 	line "新しいタイプです"
 
-	para "……あの……"
-	line "はじめていいですか？"
+	para "<……>あの<……>は"
+	line "じめていいですか？"
 	done
 
 Jasmine_BetterTrainer:
-	text "……つよさも"
-	line "やさしさも"
-	cont "あなたのほうがうえ。"
+	text "<……>強さもやさし"
+	line "さもあなたのほうが"
+	cont "うえ。"
 
 	para "リーグのきまりなの"
-	line "で"
-	cont "このバッジを"
-	cont "おわたしします。"
+	line "でこのバッジをお"
+	cont "私します。"
 	done
 
 Text_ReceivedMineralBadge:
 	text "<PLAYER>は"
-	line "スチールバッジをえ"
-	cont "た"
+	line "スチールバッジ"
+	cont "をえた"
 	done
 
 Jasmine_BadgeSpeech:
 	text "スチールバッジで"
-	line "ポケモンのぼうぎょ"
-	cont "が"
+	line "<POKEMON>のぼうぎょ"
+	cont "があがります。"
 
-	para "あがります。"
-	line "……あの……"
+	para "<……>あの<……>これも"
+	line "うけと<TM><……>"
 	done
 
 Text_ReceivedTM09: ; unreferenced
-	text "これもうけとって…"
-	line "…"
-	cont "<PLAYER>は"
+	text "<PLAYER>は"
+	line "わざマシン23をも"
+	cont "ら<KOUGEKI>！"
 	done
 
 Jasmine_IronTailSpeech:
-	text "わざマシン09をえた"
-	line "……そのマシンで"
-	cont "アイアンテールを"
+	text "<……>そのマシンで"
+	line "アイアンテールを"
+	cont "おぼえられます。"
 	done
 
 Jasmine_GoodLuck:
-	text "おぼえられます。"
-	line "あの……うまくいえ"
-	cont "ず"
-	cont "ごめんなさい……"
+	text "あの<……>うまくいえ"
+	line "ずごめんなさい<……>"
+	cont "がんば<TM>ね<……>"
 	done
 
 OlivineGymGuideText:
-	text "がんばってね……"
-	line "ミカンはあたらしく"
+	text "ミカンは新しく"
+	line "みつか<KOUGEKI>はが"
+	cont "ねタイプをつか"
+	cont "いこなすんだ。"
 
-	para "みつかった鋼を"
-	line "つかいこなす。"
+	para "じつはぼくもまだよ"
+	line "く知らないんだ。"
 	done
 
 OlivineGymGuideWinText:
-	text "じつはぼくもまだ"
+	text "素晴らしい！はが"
+	line "ねタイプ<……>みちの"
+	cont "タイプとのせっきん"
+	cont "勝負だ<KOUGEKI>な！"
 
 	para "よくしらないんだ。"
 
 	para "すばらしい！"
-	line "鋼タイプ……"
+	line "鋼タイプ<……>"
 	cont "みちのタイプとの"
 	done
 
 OlivineGymGuidePreText:
-	text "せっきん勝負"
-	line "だったな！"
-
-	para "リーダーのミカンは"
+	text "リーダーのミカンは"
 	line "いまとうだいだよ。"
 
-	para "びょうきのポケモン"
+	para "びょうきの<POKEMON>"
+	line "をかんびょうしてる"
+	cont "んだ。強くて優しい"
+	cont "人だよ。"
+
+	para "びょうきの<POKEMON>"
 	line "を"
 	cont "かんびょうしてるん"
 	cont "だ"

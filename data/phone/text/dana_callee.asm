@@ -1,22 +1,22 @@
 DanaAnswerPhoneText:
-	text "はーい、@"
+	text "はーい@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "あ、<PLAY_G>だ！"
+	para "あ<PLAY_G>だ！"
 	done
 
 DanaAnswerPhoneDayText:
-	text "はーい、@"
+	text "はーい@"
 	text_ram wStringBuffer3
 	text "。"
 
-	para "わかった！きっと"
+	para "わか<KOUGEKI>！きっと"
 	line "<PLAY_G>！"
 	done
 
 DanaAnswerPhoneNiteText:
-	text "はーい、@"
+	text "はーい@"
 	text_ram wStringBuffer3
 	text "。"
 
@@ -25,28 +25,25 @@ DanaAnswerPhoneNiteText:
 	done
 
 DanaGreetText:
-	text "えっ、<PLAY_G>？"
+	text "えっ<PLAY_G>？"
 
-	para "あたし！あたしよ、"
-	line "@"
+	para "あたし！あたしよ@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 DanaGreetDayText:
-	text "えっ、<PLAY_G>？"
+	text "えっ<PLAY_G>？"
 
-	para "あたし！あたしよ、"
-	line "@"
+	para "あたし！あたしよ@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 DanaGreetNiteText:
-	text "えっ、<PLAY_G>？"
+	text "えっ<PLAY_G>？"
 
-	para "あたし！あたしよ、"
-	line "@"
+	para "あたし！あたしよ@"
 	text_ram wStringBuffer3
 	text "！"
 	done
@@ -56,8 +53,8 @@ DanaGenericText:
 	text_ram wStringBuffer4
 	text_start
 	line "元気すぎてこわい"
-	cont "くらいなのよ。"
+	line "暗いなのよ。"
 
-	para "きみのポケモンは"
+	para "きみの<POKEMON>は"
 	line "元気にしてる？"
 	done

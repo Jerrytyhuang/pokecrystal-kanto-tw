@@ -107,69 +107,68 @@ Route24G1TM45:
 
 
 TrainerRoute24G1Bridge1SeenText:
-	text "ここはおおきな橋"
+	text "<KOKO_WA>大きなはし"
 	line "だ！ぼくたち5にん"
 	cont "にかてばすごいしょ"
 	cont "うひんをあげるぜ！"
 	para "じしんはあるか？"
-	line "おお！すごいな！"
 	done
 
 TrainerRoute24G1Bridge1BeatenText:
-	text "全力をだし宝"
+	text "おお！すごいな！"
 	done
 
 TrainerRoute24G1Bridge1AfterText:
-	text "くいはないよ！"
-	line "ぼくが2ばんめだ！"
+	text "全力をだしたか"
+	line "らくいはないよ！"
 	done
 
 TrainerRoute24G1Bridge2SeenText:
-	text "ほんきでいくぞ！"
-	line "負けるなんて？"
+	text "ぼくが2ばんめだ！"
+	line "ほんきでいくぞ！"
 	done
 
 TrainerRoute24G1Bridge2BeatenText:
-	text "全力をだし宝"
+	text "負けるなんて<……>！"
 	done
 
 TrainerRoute24G1Bridge2AfterText:
-	text "くいはないよ！"
-	line "3ばんめだ！"
+	text "全力をだしたか"
+	line "らくいはないよ！"
 	done
 
 TrainerRoute24G1Bridge3SeenText:
-	text "かんたんにはまけん"
-	line "ぞ！いてて！やられ"
-	cont "た！"
+	text "3ばんめだ！簡単に"
+	line "はまけんぞ！"
 	done
 
 TrainerRoute24G1Bridge3BeatenText:
-	text "全力をだし宝"
+	text "いてて！やられた！"
 	done
 
 TrainerRoute24G1Bridge3AfterText:
-	text "くいはないよ！"
-	line "4ばんめだ！"
+	text "全力をだしたか"
+	line "らくいはないよ！"
 	done
 
 TrainerRoute24G1Bridge4SeenText:
-	text "つかれたか？"
+	text "4ばんめだ！つか"
+	line "れたか？"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:
-	text "ぼくもまけた！"
+	text "ぼくも負けた！"
 	done
 
 TrainerRoute24G1Bridge4AfterText:
-	text "全力をだし宝"
-	line "くいはないよ！"
+	text "全力をだしたか"
+	line "らくいはないよ！"
 	done
 
 TrainerRoute24G1Bridge5SeenText:
 	text "よし！5ばんめだ！"
-	line "たたきのめしてや"
-	cont "る！"
+	line "たたきのめして"
+	cont "やる！"
 	done
 
 TrainerRoute24G1Bridge5BeatenText:
@@ -177,13 +176,13 @@ TrainerRoute24G1Bridge5BeatenText:
 	done
 
 TrainerRoute24G1Bridge5AfterText:
-	text "全力をだし宝"
-	line "くいはないよ！"
+	text "全力をだしたか"
+	line "らくいはないよ！"
 	done
 
 TrainerRoute24G1GrassSeenText:
-	text "草むらから"
-	line "みてたぞ！"
+	text "草むらからみて"
+	line "たぞ！"
 	done
 
 TrainerRoute24G1GrassBeatenText:
@@ -191,34 +190,34 @@ TrainerRoute24G1GrassBeatenText:
 	done
 
 TrainerRoute24G1GrassAfterText:
-	text "橋のひとたちがこわ"
+	text "はしの人たちがこわ"
 	line "くてかくれてたんだ"
 	done
 
 Route24G1ContestText:
-	text "おめでとう！5にん"
-	line "のトレーナーにかち"
-	cont "ぬいた"
+	text "おめでとう！5に"
+	line "んの<TRAINER>にか"
+	cont "ちぬいた"
 	para "すごいしょうひんを"
 	line "やる！"
 	done
 
 Route24G1JoinRocketText:
-	text "ところでロケットだ"
-	line "んにはいらないか？"
-	para "ポケモンで悪いこと"
-	line "をするしゅうだん"
-	cont "だ！"
+	text "ところでロケット"
+	line "団にはいらないか？"
+	para "<POKEMON>で悪いこと"
+	line "をするしゅうだ"
+	cont "んだ！"
 	para "はいらないか？"
 	para "本当にいいのか？"
-	para "さあ、はいれよ！"
-	para "はいれっていってる"
-	line "だろ"
-	para "そうか、ならちょっ"
-	line "とせっとくするしか"
+	para "さあはいれよ！"
+	para "はいれ<TM>い<TM>"
+	line "るだろ"
+	para "そうかならちょっと"
+	line "せっとくするしか"
 	cont "ないな"
-	para "ことわれないじょう"
-	line "けんだぞ！"
+	para "ことわれな以上けん"
+	line "だぞ！"
 	done
 
 Route24G1RocketBeatenText:
@@ -226,18 +225,17 @@ Route24G1RocketBeatenText:
 	prompt
 
 Route24G1RocketAfterText:
-	text "きみのじつりょくな"
-	line "らかんぶになれる"
-	cont "ぞ！！"
+	text "きみの実力ならか"
+	line "んぶになれるぞ！！"
 	done
 
 Route24G1DamianOfferText:
-	text "育てるのがへたなん"
-	line "だ"
-	para "ちゃんとせわができ"
-	line "ずヒトカゲをにがそ"
-	cont "うとおもってるん"
-	cont "だ……"
+	text "育てるのがへ"
+	line "たなんだ"
+	para "ちゃんとせわがで"
+	line "きずヒトカゲをに"
+	cont "がそうと思<TM>るん"
+	cont "だ<……>"
 	para "大事に育ててくれる"
 	line "ならあげるよ。"
 	done
@@ -253,8 +251,8 @@ Route24G1DamianReleaseText:
 	done
 
 Route24G1DamianHowsItText:
-	text "ヒトカゲは元気か"
-	line "い？"
+	text "ヒトカゲは"
+	line "元気かい？"
 	done
 Route24Gen1_MapEvents:
 	db 0, 0 ; filler

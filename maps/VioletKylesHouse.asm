@@ -19,13 +19,12 @@ Kyle:
 	end
 
 VioletKylesHousePokefanMText:
-	text "交換でもらった"
-	line "ポケモンはよくそだ"
-	cont "つ。"
+	text "交換でもら<KOUGEKI>"
+	line "<POKEMON>はよくそ"
+	cont "だつ。"
 	para "でもあうバッジが"
-	line "ないと"
-	cont "いうこときかないか"
-	cont "も。"
+	line "ないということきか"
+	cont "ないかも。"
 	done
 
 VioletKylesHouse_MapEvents:

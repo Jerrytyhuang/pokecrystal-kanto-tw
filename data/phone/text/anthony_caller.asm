@@ -1,123 +1,111 @@
 AnthonyMonAteSomeBerriesText:
-	text "こないだ"
-	line "@"
+	text "こないだ@"
 	text_ram wStringBuffer4
-	text "が きの"
-	cont "みを食べて"
-	cont "いたんだ。"
+	text "がきのみを食べてい"
+	line "たんだ。"
 
 	para "おいしそうに食べる"
-	line "からおれも"
-	cont "ひとくちかじって"
-	cont "みたんだ。"
+	line "からおれもひとくち"
+	cont "かじ<TM>みたんだ。"
 
-	para "人間が 食べて"
+	para "にんげんが食べて"
 	line "いいのかわからんが"
-	cont "うまかったぜ！"
+	cont "うまか<KOUGEKI>ぜ！"
 	done
 
 AnthonyDefeatedMonText:
-	text "最近 よく"
-	line "野生の @"
+	text "最近よく野生の@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "にあうが"
-	line "楽勝だぜ。へっちゃ"
+	para "にあうがらくしょ"
+	line "うだぜ。へっちゃ"
 	cont "らさ。"
 	done
 
 AnthonyLostAMonText:
-	text "こないだ"
-	line "野生の @"
+	text "こないだ野生の@"
 	text_ram wStringBuffer4
 	text_start
-	cont "勝負 してたら…"
+	cont "勝負してたら…"
 
 	para "とおりのお姉さんに"
-	line "みとれて"
-	cont "いたらにげられ"
-	cont "ちまったよ。"
+	line "みとれていたらに"
+	cont "げられちま<KOUGEKI>よ。"
 
 	para "おれみたいになるな"
-	line "よ。しゅうちゅう"
-	cont "しないとだめだぜ！"
+	line "よ。しゅ宇宙しない"
+	cont "とだめだぜ！"
 	done
 
 AnthonyBattleRematchText:
-	text "よし、いまから"
-	line "勝負 しようぜ！"
+	text "よし今から勝負しよ"
+	line "うぜ！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "ひまなら すぐ"
-	line "きてくれよな！"
+	para "ひまならすぐきてく"
+	line "れよな！"
 	done
 
 AnthonyHangUpText:
-	text "じゃあな！"
-	line "元気で やれよ！"
+	text "じゃあな！元気でや"
+	line "れよ！"
 	done
 
 AnthonySwarmText:
 	text "<PLAYER>！"
 	line "すごいぞ！"
 
-	para "昨日"
-	line "@"
+	para "きのう@"
 	text_ram wStringBuffer5
-	text "に"
-	cont "のぼって いたら、"
+	text "にのぼ<TM>いたら"
 
-	para "おおぜいの"
-	line "@"
+	para "おおぜいの@"
 	text_ram wStringBuffer4
-	text "！"
-	cont "を 見つけたんだ！"
+	text "！を見つけたんだ！"
 
-	para "どうやら @"
+	para "どうやら@"
 	text_ram wStringBuffer4
 	text_start
-	line "は おくびょうで、"
+	line "はおくびょうで"
 
-	para "強い ポケモンの"
-	line "いる 場所には"
-	cont "いない らしいぜ。"
+	para "強い<POKEMON>のいる"
+	line "場所にはいないらし"
+	cont "いぜ。"
 	done
 
 AnthonyWasntPayingAttentionText:
-	text "めずらしいポケモン"
-	line "か？"
+	text "めずらしい"
+	line "<POKEMON>か？"
 
-	para "悪いな！"
-	line "のぼるのにむちゅう"
-	cont "でみてなかったよ。"
+	para "悪いな！のぼるの"
+	line "にむちゅうでみてな"
+	cont "か<KOUGEKI>よ。"
 	done
 
 AnthonyReminderText:
-	text "おい！ 勝負の"
-	line "約束わすれてないか？"
+	text "おい！勝負の約束忘"
+	line "れてないか？"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
-	text "！"
-	line "まってるからな！"
+	text "！ま<TM>るからな！"
 	done
 
 AnthonyHurryText:
-	text "えっ？ ノコッチの"
-	line "いる 場所か？"
+	text "えっ？ノコッチの"
+	line "いる場所か？"
 
-	para "くらやみのほらあな"
-	line "だ！"
+	para "くらやみのほらあ"
+	line "なだ！"
 
-	para "まえにも"
-	line "いったが、強い"
-	cont "ポケモンが"
+	para "前にもい<KOUGEKI>が強い"
+	line "<POKEMON>が"
 
-	para "いる ところにはノ"
-	line "コッチは"
-	cont "でないぞ。"
+	para "いるところに"
+	line "はノコッチはで"
+	cont "ないぞ。"
 	done

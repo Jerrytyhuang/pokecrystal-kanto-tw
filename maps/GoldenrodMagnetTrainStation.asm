@@ -104,54 +104,53 @@ GoldenrodMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 GoldenrodMagnetTrainStationOfficerTheTrainHasntComeInText:
-	text "まだ電車がこない…"
-	line "…"
-	para "おきゃくさんをせお"
-	line "って"
-	cont "はしってい効果な！"
-	para "…なんてじょうだん"
-	line "さ。"
+	text "電車がこない！"
+	para "こうなりゃかわりに"
+	line "私がおきゃくさんを"
+	cont "せお<TM><……>"
+	para "そりゃむりか"
 	done
 
 GoldenrodMagnetTrainStationOfficerAreYouComingAboardText:
-	text "ヤマブキゆきのリニ"
-	line "アが"
-	cont "まもなく発車します。"
-	cont "のりますか？"
+	text "ヤマブキいきまも"
+	line "なくしゅっぱつ"
+	cont "ですおのりになられ"
+	cont "ますか？"
 	done
 
 GoldenrodMagnetTrainStationOfficerRightThisWayText:
-	text "リニアパスを"
-	line "はいけんします。"
-	para "はい、どうぞこちら"
-	line "へ。"
+	text "じょうしゃけんをか"
+	line "くにんします！"
+	para "はい！こちらに"
+	line "どうぞ！"
 	done
 
 GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText:
-	text "ざんねんですがパス"
-	line "を"
-	cont "お持ちでないようで"
-	cont "す。"
+	text "あっとおきゃくさ"
+	line "んじょうしゃけんを"
+	cont "おもちでないですね"
 	done
 
 GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "またのごりようを！"
+	text "またのごりようを"
+	line "よろしくおねが"
+	cont "いしまーす！"
 	done
 
 GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
-	text "コガネシティです。"
-	line "またおこしください！"
+	text "おつかれさまでした"
+	line "コガネとうちゃ"
+	cont "くです"
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "私はここの社長です。"
-	para "どんなポケモンより"
-	line "も"
-	cont "速いれっしゃを作る"
-	cont "のがゆめでした。"
-	para "ジョウトとカントー"
-	line "が"
-	cont "本当にちかづいた！"
+	text "わしが社長！"
+	para "<POKEMON>よりも早い"
+	line "てつどう！それが"
+	cont "夢だ<KOUGEKI>んだ！"
+	para "これでジョウトと"
+	line "カントーがぐぐー"
+	cont "んと近くな<KOUGEKI>よ！"
 	done
 
 GoldenrodMagnetTrainStation_MapEvents:

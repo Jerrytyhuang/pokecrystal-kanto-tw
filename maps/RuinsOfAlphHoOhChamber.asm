@@ -109,34 +109,34 @@ RuinsOfAlphHoOhChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphHoOhChamberWallPatternLeftText:
-	text "かべに不思議な"
-	line "もようがうかんだ…"
-	cont "…"
+	text "かべに不思議なも"
+	line "ようがうかんだ<……>"
 	done
 
 RuinsOfAlphHoOhChamberUnownText: ; unreferenced
-	text "アンノーンのもじだ！"
+	text "アンノーンのも"
+	line "じだ！"
 	done
 
 RuinsOfAlphHoOhChamberWallPatternRightText:
-	text "かべに不思議な"
-	line "もようがうかんだ…"
-	cont "…"
+	text "かべに不思議なも"
+	line "ようがうかんだ<……>"
 	done
 
 RuinsOfAlphHoOhChamberWallHoleText:
-	text "かべに大きなあなが！"
+	text "かべに大きなあ"
+	line "なが！"
 	done
 
 RuinsOfAlphHoOhChamberAncientReplicaText:
-	text "こだいポケモンの"
+	text "こだい<POKEMON>の"
 	line "レプリカだ。"
 	done
 
 RuinsOfAlphHoOhChamberDescriptionText:
 	text "にじいろのはねで"
-	line "そらをゆうがにとぶ"
-	cont "ポケモン。"
+	line "そらをゆうがにと"
+	cont "ぶ<POKEMON>。"
 	done
 
 RuinsOfAlphHoOhChamber_MapEvents:

@@ -152,55 +152,47 @@ TrainerSailorHuey:
 	end
 
 SailorHueySeenText:
-	text "うみの おとこは"
-	line "いつも"
-	cont "あつい 勝負を"
-	cont "もとめて いるぜ！"
+	text "海のおとこはいつも"
+	line "あつい勝負をもと"
+	cont "め<WATASHI>ぜ！"
 	done
 
 SailorHueyBeatenText:
-	text "うわぁ！"
-	line "まけた ぜ！"
+	text "うわぁ！負けたぜ！"
 	done
 
 SailorHueyUnusedText: ; unreferenced
-	text "すごい 力だ！"
-	line "おれと いっしょに"
+	text "すごいちからだ！"
+	line "おれといっしょに"
 
-	para "効果い しないか？"
+	para "こうかいしないか？"
 	done
 
 GentlemanAlfredSeenText:
-	text "ん？ ここは"
-	line "あそびば"
-	cont "じゃない ぞ。"
+	text "ん？<KOKO_WA>あそびば"
+	line "じゃないぞ。"
 	done
 
 GentlemanAlfredBeatenText:
-	text "あっ！ ほんき"
-	line "みたい だね。"
+	text "あっ！ほんきみたい"
+	line "だね。"
 	done
 
 GentlemanAlfredAfterBattleText:
-	text "うえに とうだいを"
-	line "てらすポケモンがい"
-	cont "る。"
+	text "上にとうだいをてら"
+	line "す<POKEMON>がいる。"
 
-	para "びょうき"
-	line "らしくて、"
-	cont "ふつうの"
-	cont "くすりじゃ"
-	cont "なおらない"
-	cont "らしい。"
+	para "びょうきらしくてふ"
+	line "つうのくすりじゃな"
+	cont "おらないらしい。"
 	done
 
 SailorHueyGiveProteinText:
-	text "おや！ やっぱり"
-	line "すごい ね！"
+	text "おや！やっぱりすご"
+	line "いね！"
 
-	para "そうだ、まえにいっ"
-	line "てた"
-	cont "くすり だぞ。"
+	para "そうだ前にい<TM>た"
+	line "くすりだぞ。"
 	done
 
 OlivineLighthouse2F_MapEvents:

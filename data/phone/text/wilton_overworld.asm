@@ -1,50 +1,52 @@
 WiltonAskNumber1Text:
-	text "うむ、なかなか"
-	line "楽しい勝負だった"
+	text "うむなかなか楽しい"
+	line "勝負だ<KOUGEKI>"
 
-	para "つりをしてるとたま"
-	line "に道具をつるんだ"
-	cont "よ。"
+	para "つりをしてると"
+	line "たまに道具をつるん"
+	cont "だよ。"
 
-	para "いるかい？電話"
-	line "番号教えて。"
+	para "いるかい？"
+	line "電話番号教えて。"
 	done
 
 WiltonAskNumber2Text:
 	text "つれたらあげるよ。"
-	line "電話番号を"
-	cont "教えてくれ。"
+	line "電話番号を教えて"
+	cont "くれ。"
 	done
 
 WiltonNumberAcceptedText:
-	text "いいのがつれたら"
-	line "しらせるからな。"
+	text "いいのがつれたらし"
+	line "らせるからな。"
 	done
 
 WiltonNumberDeclinedText:
-	text "そうか。気がかわっ"
-	line "たらまたおいで。"
+	text "そうか。きがか"
+	line "わ<KOUGEKI>らまたお"
+	cont "いで。"
 	done
 
 WiltonPhoneFullText:
-	text "これいじょうは"
-	line "とうろくできないぞ"
+	text "これ以上はとうろく"
+	line "できないぞ"
 	done
 
 WiltonRematchText:
-	text "しまった！ニョロモ"
-	line "にげられちまった！"
+	text "しま<KOUGEKI>！ニョロモ"
+	line "にげられちま<KOUGEKI>！"
 	done
 
 WiltonGiftText:
-	text "お、きたな。"
+	text "おきたな。"
 
-	para "ほら、さっきつれた"
-	line "やつ、やるよ。"
+	para "ほらさっきつれたや"
+	line "つやるよ。"
 	done
 
 WiltonPackFullText:
 	text "バッグいっぱいか？"
 
-	para "またあとであげるよ。"
+	para "またあとであげ"
+	line "るよ。"
 	done

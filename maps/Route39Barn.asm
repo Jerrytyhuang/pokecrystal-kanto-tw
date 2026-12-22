@@ -126,67 +126,69 @@ MoomooScript:
 	end
 
 Route39BarnTwinMoomooIsSickText:
-	text "モーモーが病気なの"
-	line "…"
+	text "モーモー元気がない"
+	line "の<……>たくさんきの"
+	cont "みをあげないと<……>"
 
 	para "きのみをたくさん"
-	line "食べさせないと……"
+	line "食べさせないと<……>"
 	done
 
 Route39BarnTwinWereFeedingMoomooText:
-	text "モーモーにエサを"
-	line "あげているの！"
+	text "モーモーにえさを"
+	line "あげてるの！"
 	done
 
 MoomooWeakMooText:
-	text "ミルタンク:……"
-	line "モオ…"
+	text "ミルタンク「<……>"
+	line "ンモ"
 	done
 
 Route39BarnItsCryIsWeakText:
-	text "よわよわしい鳴き声"
-	line "だ"
+	text "なきごえに元気が"
+	line "ない<……>"
 	done
 
 MoomooHappyMooText:
-	text "ミルタンク:モー！"
+	text "ミルタンク"
+	line "「ンモー！"
 	done
 
 Route39BarnAskGiveBerryText:
-	text "ミルタンクにきのみ"
-	line "を"
-	cont "あげますか？"
+	text "ミルタンクにきの"
+	line "みをあげますか？"
 	done
 
 Route39BarnGaveBerryText:
-	text "<PLAYER>はきのみ"
-	line "をあげた。"
+	text "<PLAYER>はきの"
+	line "みをあげた！"
 	done
 
 Route39BarnLittleHealthierText:
-	text "ミルタンクは少し"
-	line "元気になった！"
+	text "ミルタンクはちょっ"
+	line "ぴり元気にな<KOUGEKI>！"
 	done
 
 Route39BarnQuiteHealthyText:
 	text "ミルタンクはかなり"
-	line "元気になった！"
+	line "元気にな<KOUGEKI>！"
 	done
 
 Route39BarnTotallyHealthyText:
-	text "ミルタンクはすっか"
-	line "り"
-	cont "元気になった！"
+	text "ミルタンクはと<TM>"
+	line "も元気にな<KOUGEKI>！"
 	done
 
 Route39BarnNoBerriesText:
-	text "<PLAYER>はきのみ"
-	line "を持っていない……"
+	text "<PLAYER>はきの"
+	line "みを持<TM>いない"
 	done
 
 Route39BarnRefusedBerryText:
-	text "<PLAYER>はきのみ"
-	line "をあげなかった。"
+	text "<PLAYER>はきの"
+	line "みをあげなか<KOUGEKI>"
+	cont "ミルタンクは悲しい"
+	cont "めをしてる<……>"
 
 	para "ミルタンクは"
 	line "悲しそうだ。"

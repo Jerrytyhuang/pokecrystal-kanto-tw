@@ -104,99 +104,98 @@ MovementData_AideFinishesLeavingPokecenter:
 	step_end
 
 VioletPokecenterElmsAideFavorText:
-	text "<PLAY_G>、"
-	line "ひさしぶりです。"
-	para "ウツギ博士にたのま"
-	line "れ"
-	cont "てきました。"
-	para "もうひとつおねがい"
-	line "があるそうです。"
-	para "このタマゴをもって"
-	line "いってくれませんか？"
+	text "<PLAY_G>ひさしぶ"
+	line "りです。"
+	para "ウツギ博士にたの"
+	line "まれてきました。"
+	para "もうひとつおねが"
+	line "いがあるそうです。"
+	para "このタマゴを"
+	line "持<TM>い<TM>くれ"
+	cont "ませんか？"
 	done
 
 VioletPokecenterElmsAideGiveEggText:
-	text "ポケモンはタマゴで"
-	line "そだってから"
-	cont "変えるらしいです。"
-	para "元気なポケモンと"
+	text "<POKEMON>はタマゴで"
+	line "そだ<TM>からか"
+	cont "えるらしいです。"
+	para "元気な<POKEMON>と"
 	line "いっしょにいること"
-	cont "が"
-	cont "大事だそうで。"
-	para "<PLAY_G>、"
-	line "たよれるのは"
-	cont "きみだけです。"
-	para "かえったらウツギ博"
-	line "士"
-	cont "に電話してね！"
-	cont "おっと、"
+	cont "がだいじだそうで。"
+	para "<PLAY_G>たよれる"
+	line "のはきみだけです。"
+	para "かえ<KOUGEKI>らウツギ"
+	line "博士にでんわ"
+	cont "してね！"
 	done
 
 VioletCityElmsAideFullPartyText:
-	text "もうこれいじょう"
-	line "もてないみたいです"
-	cont "ね"
-	cont "ここであけてくれる"
-	cont "の"
-	para "をまっていますから。"
-	cont "で、でも……"
+	text "おっともうこれ"
+	line "以上もてないみた"
+	cont "いですね。ここで"
+	cont "あけてくれるのを"
+	cont "ま<TM>いますから。"
+	para "をま<TM>いますか"
+	line "ら。で、でも<……>"
 	cont "ウツギ博士がたのむ"
 	done
 
 VioletPokecenterElmsAideRefuseText:
-	text "のはきみだけで……"
-	line "このタマゴを"
-	cont "もっていきますか？"
+	text "ででも<……>ウツギ"
+	line "博士がたのむのは"
+	cont "きみだけで<……>"
 	done
 
 VioletPokecenterElmsAideAskEggText:
-	text "<PLAY_G>、"
-	line "とおくの友達と"
-	cont "通信対戦"
+	text "<PLAY_G>この"
+	line "タマゴを持<TM>いき"
+	cont "ますか？"
 	done
 
 VioletPokecenterFarawayLinkText: ; unreferenced
-	text "できたらいいのにと"
-	line "おもっていたんだ。"
-	cont "いまタンバの友達"
-	cont "と対戦したよ。"
+	text "遠くの友達と"
+	line "通信対戦できたらい"
+	cont "いのにと思<TM>いた"
+	cont "んだ。"
 	done
 
 VioletPokecenterMobileAdapterText: ; unreferenced
 	text "モバイルアダプタが"
-	line "あればとおくの"
+	line "あれば遠くの友達と"
+	cont "もつながるんだね。"
 	para "友達とも"
 	line "つながるんだね。"
-	cont "パソコンのあずかり"
+	cont "<PC>のあずかり"
 	cont "システムは"
 	done
 
 VioletPokecenter1FGameboyKidText:
-	text "マサキって人が"
-	line "つくったんだって。"
-	cont "ちょっとまえに"
-	cont "ロケット団がカント"
-	cont "ー"
+	text "<PC>のあずか"
+	line "りシステムは"
+	cont "マサキ<TM>ひとが"
+	cont "作<KOUGEKI>んだ<TM>。"
 	done
 
 VioletPokecenter1FGentlemanText:
-	text "で悪いことを"
-	line "していたらしい。"
-	cont "でもせいぎがかった。"
-	cont "一人のしょうねんが"
-	para "たおしたんだって。"
-	line "ポケモンはかしこい。"
-	cont "そんけいできない"
+	text "ちょっとまえに"
+	line "<ROCKET>が"
+	cont "カントーで悪いこと"
+	cont "をしていたらしい。"
+	para "でもせいぎが"
+	line "か<KOUGEKI>。一人の"
+	cont "少年がたおしたん"
+	cont "だ<TM>。"
 	done
 
 VioletPokecenter1FYoungsterText:
-	text "トレーナーには"
-	line "したがわないんだ。"
-	cont "ジムバッジがないと"
-	cont "いうことを"
-	para "きかないぞ。"
-	line "ちゃんとあつめよう。"
-	cont "がんばれよ！"
+	text "<POKEMON>はかしこ"
+	line "い。そんけいでき"
+	cont "ない<TRAINER>には"
+	cont "したがわないんだ。"
+	para "ジムバッジがないと"
+	line "いうことをきか"
+	cont "ないぞ。ちゃんと"
+	cont "あつめよう。"
 	done
 
 VioletPokecenter1F_MapEvents:

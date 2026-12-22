@@ -313,209 +313,231 @@ Route45HiddenPpUp:
 	hiddenitem PP_UP, EVENT_ROUTE_45_HIDDEN_PP_UP
 
 HikerErikSeenText:
-	text "いつでも万全の"
-	line "準備をしておけよ！"
+	text "そなえあればうれ"
+	line "いなし！<POKEMON>"
+	cont "きたえてるか見せて"
+	cont "みろ！"
 
-	para "ちゃんとポケモンを"
-	line "きたえているか"
+	para "ちゃんと<POKEMON>を"
+	line "きたえ<WATASHI>か"
 	cont "見てやろう！"
 	done
 
 HikerErikBeatenText:
-	text "おっ、おれの負けだ！"
+	text "おうっ負けた"
 	done
 
 HikerErikAfterBattleText:
-	text "フスベの氷のぬけみ"
-	line "ちで"
-	cont "もう一回修行し直し"
-	cont "てくるぜ。"
+	text "フスべのこおりのぬ"
+	line "けみちにもど<TM>き"
+	cont "たえなおすとするか"
 	done
 
 HikerMichaelSeenText:
-	text "よう！気合入ってる"
-	line "な"
-	cont "でも知ってるか？"
+	text "おう！元気そうだ"
+	line "なだが元気ならおじ"
+	cont "さんだ<TM>負けてな"
+	cont "いぞ！"
 
 	para "気合ならおれが"
 	line "一番だぜ！"
 	done
 
 HikerMichaelBeatenText:
-	text "おれのポケモンまだ"
-	line "気合が足りないな！"
+	text "おじさんは負けて"
+	line "ないが<POKEMON>の"
+	cont "元気がなか<KOUGEKI>な"
 	done
 
 HikerMichaelAfterBattleText:
-	text "マックスアップって"
-	line "うまいよなあ！"
+	text "おじさんの"
+	line "だいこうぶつは"
+	cont "マックスアップ！"
 
-	para "ついポケモンの分ま"
-	line "で"
-	cont "飲んじまうんだ！"
+	para "おいしいからついつ"
+	line "い<POKEMON>のぶんも"
+	cont "のんじゃうんだ"
 
 	para "たまらんぜ！"
 	done
 
 HikerParry3SeenText:
-	text "おれのポケモンは"
-	line "パワー満タンだぜ！"
+	text "わしの<POKEMON>は"
+	line "ちからじまんだぞ！"
 	done
 
 HikerParry3BeatenText:
-	text "わはは！完敗だぜ！"
+	text "わっはっはおじさん"
+	line "のまけだ！"
 	done
 
 HikerParryAfterBattleText:
-	text "頭を使うのは"
-	line "にがてなんだよな。"
+	text "考えるのにがてで"
+	line "なとにかくがんが"
+	cont "んせめるんだよ"
 
 	para "だから力で"
 	line "おしとおるのさ！"
 	done
 
 HikerTimothySeenText:
-	text "なぜ山に登るのか？"
+	text "どうして山にの"
+	line "ぼるのか<……>そこに"
+	cont "山があるからだ"
 
-	para "そこに山がある体"
+	para "どうして<POKEMON>"
+	line "するのかそりゃ"
+	cont "<POKEMON>がいるか"
+	cont "らだ！"
 
-	para "なぜポケモンを"
+	para "なぜ<POKEMON>を"
 	line "育てるのか？"
 
 	para "そこにいる体！"
 	done
 
 HikerTimothyBeatenText:
-	text "敗北も……"
-	line "そこにあるのか！"
+	text "そこにまけが"
+	line "あ<KOUGEKI>ー！"
 	done
 
 HikerTimothyAfterBattleText:
-	text "人生最高の出来事は"
-	line "ポケモンに出会えた"
-	cont "ことだな。"
+	text "じんせいの一番の"
+	line "よろこびそりゃ"
+	cont "<POKEMON>とであえた"
+	cont "ことだ！"
 	done
 
 HikerParryGivesIronText:
-	text "どうやってもきみに"
-	line "勝てないなあ！"
+	text "いやいやほんとにか"
+	line "なわんな！そのちょ"
+	cont "うしでがんばれよ！"
 
-	para "その調子だぞ！"
+	para "このあいだのわす"
+	line "れものきょうこそも"
+	cont "ら<TM>くれ！"
 
 	para "そうだ、これを持っ"
 	line "て"
 	cont "いきな。前にわたせ"
 	cont "な"
-	cont "かったお礼だ。"
+	cont "か<KOUGEKI>お礼だ。"
 	done
 
 BlackbeltKenji3SeenText:
-	text "ここでずっと独りで"
-	line "修行してきたんだ。"
+	text "ここで一人修行を"
+	line "していた<……>"
 
-	para "その成果を"
-	line "見せてやろう！"
+	para "そのせいか見せてや"
+	line "ろう！"
 	done
 
 BlackbeltKenji3BeatenText:
-	text "うわあああっ！"
+	text "どっひゃーっ！"
 	done
 
 BlackbeltKenjiAfterBattleText:
-	text "どうやら非常手段が"
-	line "必要なようだな。"
+	text "まゆげをそ<TM>や"
+	line "まごもりでもせねば"
+	cont "ならぬか<……>"
 
 	para "もっとやまおくにこ"
-	line "もって"
+	line "も<TM>"
 	cont "修行してくるぞ。"
 	done
 
 BlackbeltKenjiMorningText:
-	text "昼飯の前に"
-	line "もう人がんばりだ！"
+	text "昼のきゅうけい"
+	line "時間までもうすこし"
+	cont "修行だ！"
 	done
 
 BlackbeltKenjiNightText:
-	text "昼休みにたっぷり"
-	line "休んだから"
-	cont "絶好調だぞ！"
+	text "ひるまたっぷりやす"
+	line "んだから体力回復！"
 
-	para "修行再開だ！"
+	para "また修行を始める"
+	line "ぞー！"
 	done
 
 CooltrainermRyanSeenText:
-	text "ポケモン育成につい"
-	line "て"
-	cont "どう考えている？"
+	text "きみはどんなか"
+	line "んがえで<POKEMON>を"
+	cont "育て<WATASHI>んだい？"
 	done
 
 CooltrainermRyanBeatenText:
-	text "きみは立派だよ！"
+	text "さすがだね"
 	done
 
 CooltrainermRyanAfterBattleText:
-	text "大切に育てているの"
-	line "が"
-	cont "よく分かるよ。"
+	text "大事に<POKEMON>育て"
+	line "てるね"
 
-	para "そのきずながいざと"
-	line "いう"
-	cont "ときにきみを救って"
-	cont "くれるだろう。"
+	para "そういうきずな<TM>"
+	line "いざというとき"
+	cont "大事になるよ！"
 	done
 
 CooltrainerfKellySeenText:
-	text "きみの戦術は"
-	line "どんなものかな？"
+	text "<POKEMON>で戦うと"
+	line "きあなたなにか"
+	cont "考えてる？"
 
-	para "ただ強い技をうつの"
-	line "は"
-	cont "おろかなことだぜ。"
+	para "むやみに強いわざを"
+	line "めいれいするだけ"
+	cont "じゃダメなのよ"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "よし、おれの負けだ。"
+	text "<……>私のまけね"
 	done
 
 CooltrainerfKellyAfterBattleText:
-	text "強すぎる技は"
-	line "好きじゃないんだ。"
+	text "そうねあまりつよ"
+	line "すぎるわざはこの"
+	cont "みじゃないわ"
 
-	para "勝ちたいけど"
-	line "傷つけたくないのさ。"
+	para "勝負はかちたいけど"
+	line "べつに<POKEMON>きず"
+	cont "つけたいわけじゃな"
+	cont "いもの"
 	done
 
 Route45DummyText:
-	text "私すっごく強いんだ"
-	line "から！"
+	text "ボクはすごく"
+	line "強いよ！"
 
-	para "どれくらい強いか"
-	line "証明できる場所は"
-	cont "ないかしら？"
+	para "どこかでボクの"
+	line "強さためせると"
+	cont "ころないかなあ…"
 	done
 
 CamperQuentinSeenText:
-	text "私すっごく強いんだ"
-	line "から！"
+	text "ボクはすごく"
+	line "強いよ！"
 	done
 
 CamperQuentinBeatenText:
-	text "バトルタワーじゃ"
-	line "強かったのになあ…"
-	cont "…"
+	text "バトルタワーでは"
+	line "すごくつよか<KOUGEKI>ん"
+	cont "だけどな…"
 	done
 
 CamperQuentinAfterBattleText:
-	text "バトルタワー行った？"
+	text "バトルタワーには"
+	line "い<KOUGEKI>？あそこなら"
+	cont "絶対まけないのに…"
 
 	para "あそこじゃ負けたこ"
 	line "と"
-	cont "ないのに……"
+	cont "ないのに<……>"
 	done
 
 Route45SignText:
-	text "45番道路"
-	line "この先山道"
+	text "<KOKO_WA>45ばん"
+	line "道路このさき"
+	cont "マウンテンロード"
 	done
 
 Route45_MapEvents:

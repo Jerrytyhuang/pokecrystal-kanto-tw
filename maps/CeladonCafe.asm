@@ -117,105 +117,102 @@ CeladonCafeTrashcan:
 	jumpstd TrashCanScript
 
 ChefText_Eatathon:
-	text "いらっしゃいませ！"
+	text "らっしゃい！"
 
-	para "いまおおぐいたいか"
-	line "いを"
-	cont "ひらいて"
-	cont "おります。"
+	para "おおぐいコンテスト"
+	line "のさいちゅうなん"
+	cont "だ！悪いね！"
 
-	para "すみませんがちゅう"
-	line "もん"
-	cont "は うけつけて"
-	cont "いません"
+	para "すみませんが"
+	line "ちゅうもんは "
+	cont "うけつけていません"
 	done
 
 Fisher1Text_Snarfle:
-	text "…ズズッ、"
-	line "モグモグ…"
+	text "もぐもぐ<……>！"
 	done
 
 Fisher1Text_Concentration:
-	text "はなしかけないで！"
+	text "はなしかけないで"
+	line "くれ！きがちっちゃ"
+	cont "うよ！"
 
 	para "しゅうちゅうが"
 	line "きれる だろ！"
 	done
 
 Fisher2Text_GulpChew:
-	text "…ゴクン…"
-	line "モグモグ…"
+	text "むしゃむしゃ<……>！"
 	done
 
 Fisher2Text_Quantity:
-	text "しつ より"
-	line "りょう だよな！"
+	text "ゴハンはあじよりも"
+	line "りょう！まんぷくに"
+	cont "なればまんぞく！"
 
 	para "まんぷくが 一番！"
 	done
 
 Fisher3Text_MunchMunch:
-	text "ポリポリ、"
-	line "ポリポリ…"
+	text "がつがつ<……>！"
 	done
 
 Fisher3Text_GoldenrodIsBest:
-	text "ここも おいしいけ"
-	line "ど"
-	cont "コガネの"
-	cont "りょうりが"
-	cont "世界いち だね。"
+	text "ここもおいしいけ"
+	line "どやっぱたべものは"
+	cont "コガネが一番だな！"
 	done
 
 TeacherText_CrunchCrunch:
-	text "ポリポリ…"
-	line "ポリポリ…"
+	text "ばりばり<……>！"
 	done
 
 TeacherText_NoCoinCase:
-	text "ここではコインケー"
-	line "スは"
-	cont "もらえない ぞ。"
+	text "このおみせに"
+	line "コインケースをく"
+	cont "れる人はいないわよ"
+	cont "ジョウトで探して"
+	cont "見てよ"
 
 	para "ジョウトを 探して"
 	line "見るんだ な。"
 	done
 
 TeacherText_KeepEating:
-	text "ポリポリ…"
-	line "ポリポリ…"
+	text "ばりばり<……>！"
 
-	para "まだまだたべられる"
-	line "ぞ！"
+	para "まだまだたべられ"
+	line "るわ！"
 	done
 
 TeacherText_MoreChef:
-	text "マスター、"
-	line "おかわり！"
+	text "おかわり！"
+	line "マスター！"
 	done
 
 EatathonContestPosterText:
 	text "おおぐい"
-	line "たいかい！"
-	cont "時間 むせいげん！"
+	line "コンテスト！時間む"
+	cont "せいげん！終わりの"
+	cont "ないバトル！"
+	cont "1ばんのひとはタダ"
+	cont "になります！"
 
 	para "終わりのないたたか"
-	line "い！"
-	cont "一番 たべた人は"
-	cont "ぜんぶ ただ！"
+	line "い！一番 たべた"
+	cont "人はぜんぶ ただ！"
 	done
 
 FoundLeftoversText:
-	text "<PLAYER>は"
-	line "@"
+	text "<PLAYER>は@"
 	text_ram wStringBuffer3
-	text "！"
+	text "を見つけた！"
 	done
 
 NoRoomForLeftoversText:
-	text "しかし <PLAYER>は"
-	line "これいじょうもてな"
-	cont "い…"
+	text "しかし<PLAYER>は"
+	line "これ以上道具をも"
+	cont "てない！"
 	done
 
 CeladonCafe_MapEvents:

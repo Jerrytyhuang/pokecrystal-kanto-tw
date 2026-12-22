@@ -64,21 +64,20 @@ SilphCo10FG1Door1Script:
 
 
 TrainerSilphCo10FG1ASeenText:
-	text "10階へようこそ！"
-	line "ここまで来るとは"
-	cont "遊んでくれて"
-	cont "うれしいぜ！"
+	text "10かいへようこそ！"
+	line "ここまでくるとは"
+	cont "遊んでくれてうれし"
+	cont "いぜ！"
 	done
 
 TrainerSilphCo10FG1ABeatenText:
-	text "おどろ"
-	line "いたぜ！"
+	text "おどろいたぜ！"
 	done
 
 TrainerSilphCo10FG1AAfterText:
-	text "残念だったな、"
-	line "会議室はもう一つ"
-	cont "上の階だぜ！"
+	text "残念だ<KOUGEKI>なかいぎ"
+	line "しつはもうひとつう"
+	cont "えのきざはしだぜ！"
 	done
 
 TrainerSilphCo10FG1BSeenText:
@@ -92,9 +91,9 @@ TrainerSilphCo10FG1BBeatenText:
 	done
 
 TrainerSilphCo10FG1BAfterText:
-	text "おれをたおして満足"
-	line "か？さっさと家に帰"
-	cont "りやがれ！"
+	text "おれをたおしてまん"
+	line "ぞくか？さっさとい"
+	cont "えにかえりやがれ！"
 	done
 
 SilphCo10FG1SilphWorkerFScriptText:
@@ -103,14 +102,14 @@ SilphCo10FG1SilphWorkerFScriptText:
 	done
 
 SilphCo10FG1SilphWorkerFScriptAfterText:
-	text "泣いてたことはない"
+	text "ないてたことはない"
 	line "しょにしてくれよ！"
 	done
 
 SilphCo10FG1CardKeyText:
 	text "ビンゴ！"
-	para "カードキーで"
-	line "とびらが開いた！"
+	para "カードキーでと"
+	line "びらがひらいた！"
 	done
 
 SilphCo10FG1NeedCardKeyText:

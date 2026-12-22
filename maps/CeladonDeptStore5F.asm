@@ -40,31 +40,35 @@ CeladonDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 CeladonDeptStore5FGentlemanText:
-	text "能力をあげる"
-	line "道具がほしいけど"
-	cont "おかねがたりない…"
-	cont "…"
+	text "<POKEMON>の能力をあ"
+	line "げる道具をかいたい"
+	cont "のだが<……>むむ<……>"
+	cont "おかねがたりない！"
 	done
 
 CeladonDeptStore5FSailorText:
-	text "ピーピーをふやす"
-	line "ポイントアップが"
-	cont "ほしいけど"
-	cont "うってない……"
+	text "わざポイントの"
+	line "さいだいちをふや"
+	cont "すポイントアップが"
+	cont "ほしいんだけどみ"
+	cont "せではう<TM>いない"
+	cont "道具なんだ<TM>！"
 	done
 
 CeladonDeptStore5FTeacherText:
-	text "ポケモンに道具を"
-	line "使うとよろこぶぞ。"
-	cont "ただしきらう道具も"
+	text "道具を使<TM>あげ"
+	line "ると<POKEMON>はよろ"
+	cont "こぶのよ！いやがる"
+	cont "道具もあるけど<……>"
 
 	para "あるからな。"
 	line "あるからな。"
-	cont "……"
+	cont "<……>"
 	done
 
 CeladonDeptStore5FDirectoryText:
-	text "5階 ドラッグストア"
+	text "5かい<……>ドラッグ"
+	line "·ストア"
 	done
 
 CeladonDeptStore5F_MapEvents:

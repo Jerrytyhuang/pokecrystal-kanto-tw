@@ -149,43 +149,51 @@ Route33FruitTree:
 	fruittree FRUITTREE_ROUTE_33
 
 HikerAnthony2SeenText:
-	text "トンネルぬけたけど"
-	line "まだまだ元気"
-	cont "いっぱいだぞ。"
+	text "どうくつぬけたばか"
+	line "りだがまだまだ"
+	cont "元気だぞー！"
 	done
 
 HikerAnthony2BeatenText:
-	text "わあ！"
-	line "もっと元気だな！"
+	text "おおっ！おまえの"
+	line "ほうが元気だな！"
 	done
 
 HikerAnthony2AfterText:
-	text "やまおとこは"
-	line "山が一番元気だ。"
+	text "やまおとこは山に"
+	line "いれば元気100ば"
+	cont "い<TM>なもんだ！"
 	done
 
 HikerAnthonyDunsparceText:
-	text "おっ、ノコッチ"
-	line "つかまえたかい？"
-	para "ぼくもつかまえたよ。"
+	text "ノコッチつかまえて"
+	line "きたか？"
+	para "わしもつかまえた"
+	line "けど明るいところで"
+	cont "みると面白いか"
+	cont "おしてるなあ！"
 	para "あかるいところで"
 	line "よく見ると"
 	cont "へんなかおだぞ！"
 	done
 
 Route33LassText:
-	text "ふう、ふう……"
-	para "ようやくどうくつを"
-	line "ぬけられたよ。"
-	para "おもってたより"
-	line "おおきかったな。"
+	text "はあはあ…やっと"
+	line "どうくつをぬけたわ"
+	para "思<KOUGEKI>より中が"
+	line "ずっと広いんだも"
+	cont "の全部みてまわれな"
+	cont "いうちにつかれてで"
+	cont "てきちゃ<KOUGEKI>"
+	para "おも<TM>たより"
+	line "おおきか<KOUGEKI>な。"
 	para "つかれてぜんぶ"
 	line "しらべられずに"
-	cont "でちゃったよ。"
+	cont "でちゃ<KOUGEKI>よ。"
 	done
 
 Route33SignText:
-	text "33ばん道路"
+	text "<KOKO_WA>33ばん道路"
 	done
 
 Route33_MapEvents:

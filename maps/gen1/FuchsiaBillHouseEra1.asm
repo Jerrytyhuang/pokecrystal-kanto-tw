@@ -15,28 +15,31 @@ FuchsiaBillHouseG1YoungsterScript:
 	jumptextfaceplayer FuchsiaBillHouseG1YoungsterScriptText
 
 FuchsiaBillHouseG1MiddleAgedWomanScriptText:
-	text "サファリの園長は"
-	line "お年寄りだけど"
-	cont "とっても元気だよ！"
-	para "もっとも歯は全部"
-	line "入れ歯なんだがね。"
+	text "サファリのえん"
+	line "ちょうはおとしよ"
+	cont "りだけどと<TM>も"
+	cont "元気だよ！"
+	para "もっともはは全部い"
+	line "ればなんだがね。"
 	done
 
 FuchsiaBillHouseG1BillsGrandpaScriptText:
-	text "え？マサキに"
-	line "会ったのかい？"
-	para "あいつはわしの孫"
-	line "さ！"
-	para "昔からいろんなもの"
-	line "を集めるのが好きで"
-	cont "困ったもんじゃ！"
+	text "え？マサキにあ<KOUGEKI>"
+	line "のかい？"
+	para "あいつはわしの"
+	line "まごさ！"
+	para "昔からいろんなも"
+	line "のをあつめるのが"
+	cont "すきでこま<KOUGEKI>も"
+	cont "んじゃ！"
 	done
 
 FuchsiaBillHouseG1YoungsterScriptText:
-	text "マサキは自分のポケ"
-	line "モンデータをパソコ"
-	cont "ンにため取る！"
-	para "見せてくれたかい？"
+	text "マサキは自分の"
+	line "<POKEMON>データを"
+	cont "<PC>にため"
+	cont "とる！"
+	para "見せてくれ高い？"
 	done
 FuchsiaBillHouseEra1_MapEvents:
 	db 0, 0 ; filler

@@ -177,24 +177,25 @@ MtMoonB2FTM01:
 
 
 TrainerMtMoonB2FRocket1SeenText:
-	text "おれたちロケット団"
-	line "はポケモンマフィア"
+	text "おれたち"
+	line "<ROCKET>は"
+	cont "<POKEMON>マフィア"
 	cont "だ！"
 	done
 
 TrainerMtMoonB2FRocket1BeatenText:
-	text "しくじった！"
+	text "しくじ<KOUGEKI>！"
 	done
 
 TrainerMtMoonB2FRocket1AfterText:
 	text "くそっ！仲間が"
-	line "だまってねえぞ！"
+	line "だま<TM>ねえぞ！"
 	done
 
 TrainerMtMoonB2FRocket2SeenText:
-	text "おれたちはデカい仕"
-	line "事中だ！ガキは消え"
-	cont "ろ！"
+	text "おれたちはデカい"
+	line "仕事なかだ！ガキは"
+	cont "きえろ！"
 	done
 
 TrainerMtMoonB2FRocket2BeatenText:
@@ -202,13 +203,14 @@ TrainerMtMoonB2FRocket2BeatenText:
 	done
 
 TrainerMtMoonB2FRocket2AfterText:
-	text "化石を見つけたらよ"
-	line "こしてとっとと消え"
+	text "かせきを見つけた"
+	line "らよこしてとっと"
+	cont "ときえ"
 	done
 
 TrainerMtMoonB2FRocket3SeenText:
 	text "ガキは大人の仕事に"
-	line "首をつっこむな！"
+	line "くびをつっこむな！"
 	done
 
 TrainerMtMoonB2FRocket3BeatenText:
@@ -216,35 +218,35 @@ TrainerMtMoonB2FRocket3BeatenText:
 	done
 
 TrainerMtMoonB2FRocket3AfterText:
-	text "人間が生まれる前か"
-	line "らポケモンはここに"
-	cont "いた"
+	text "にんげんがうまれる"
+	line "まえから<POKEMON>は"
+	cont "ここにいた"
 	done
 
 MtMoonB2FBothMineText:
-	text "おい、待てよ！"
-	para "この化石はおれが先"
-	line "に見つけた！どっち"
-	cont "もおれ"
+	text "おいまてよ！"
+	para "このかせきはおれが"
+	line "さきに見つけた！"
+	cont "どっちもおれ"
 	done
 
 MtMoonB2FShareText:
-	text "分かった！分けてや"
-	line "る！"
+	text "わか<KOUGEKI>！わけて"
+	line "やる！"
 	done
 
 MtMoonB2FEachTakeOneText:
-	text "一つずつな！欲張る"
-	line "なよ！"
+	text "ひとつずつな！"
+	line "よくばるなよ！"
 	done
 
 MtMoonB2FLabText:
 	text "遠くのグレンタウン"
-	line "にポケモン研究所が"
+	line "に<POKEMON>研究所が"
 	cont "ある。"
-	para "そこで化石を復元す"
-	line "る研究をしてるん"
-	cont "だ。"
+	para "そこでかせきを"
+	line "ふくげんする研究を"
+	cont "してるんだ。"
 	done
 
 MtMoonB2FThisIsMineText:
@@ -253,44 +255,46 @@ MtMoonB2FThisIsMineText:
 	done
 
 MtMoonB2FWantDomeText:
-	text "こうらの化石にす"
-	line "る？"
+	text "こうらのかせきに"
+	line "する？"
 	done
 
 MtMoonB2FWantHelixText:
-	text "かいの化石にする？"
+	text "かいのかせきに"
+	line "する？"
 	done
 
 MtMoonB2FGotDomeText:
-	text "<PLAYER>はこうらの"
-	line "化石を手に入"
+	text "<PLAYER>はこうら"
+	line "のかせきをてにいり"
 	done
 
 MtMoonB2FGotHelixText:
-	text "<PLAYER>は"
-	line "かいの化石を手に入"
+	text "<PLAYER>はかいの"
+	line "かせきをてにいり"
 	done
 
 MtMoonB2FStopRightThereText:
-	text "待ちやがれ！"
+	text "まちやがれ！"
 	done
 
 MtMoonB2FFossilIsRocketsText:
-	text "その化石はロケット"
-	line "団のものだ！"
-	para "大人しくわたすか、"
-	line "勝負するか選べ！"
+	text "そのかせきは"
+	line "<ROCKET>のも"
+	cont "のだ！"
+	para "大人しくわたすか"
+	line "勝負するかえらべ！"
 	done
 
 MtMoonB2FBratBeatUsText:
-	text "ガキに負けるなん"
-	line "て？"
+	text "ガキに負けるな"
+	line "んて？"
 	done
 
 MtMoonB2FBlastOffText:
-	text "またやな感じーっ！"
-	line "！「ブッ飛んだ！"
-	cont "」"
+	text "またやなかん"
+	line "じーっ！！「ブッと"
+	cont "んだ！」"
 	done
 MountMoonB2FGen1_MapEvents:
 	db 0, 0 ; filler

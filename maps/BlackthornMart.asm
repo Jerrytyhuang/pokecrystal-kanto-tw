@@ -21,24 +21,27 @@ BlackthornMartBlackBeltScript:
 	jumptextfaceplayer BlackthornMartBlackBeltText
 
 BlackthornMartCooltrainerMText:
-	text "元気のかたまりは"
-	line "ショップにはないけ"
-	cont "ど"
-	cont "ひんしのポケモンを"
-	cont "ぜん回復するぞ。"
+	text "フレンド"
+	line "りィショップでか"
+	cont "えないけど元気のか"
+	cont "たまりをあたえると"
+	cont "ひんしの<POKEMON>も"
+	cont "復活だ！"
 
-	para "ただしワザの"
-	line "ピーピーは回復"
-	cont "できないからな。"
+	para "ただし"
+	line "パワーポイントは"
+	cont "回復しないからよ"
+	cont "宇宙い！"
 	done
 
 BlackthornMartBlackBeltText:
 	text "ゴールドスプレーは"
-	line "弱いポケモンが"
+	line "弱い<POKEMON>を"
+	cont "よせつけない"
 
-	para "よってくるのをふせ"
-	line "ぐ"
-	cont "一番ながく聞くぞ"
+	para "かずあるスプレーの"
+	line "中で一番ながも"
+	cont "ちするんだ！"
 	done
 
 BlackthornMart_MapEvents:

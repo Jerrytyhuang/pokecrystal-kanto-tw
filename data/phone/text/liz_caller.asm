@@ -1,282 +1,253 @@
 LizMonAlwaysWantsToNuzzleText:
-	text "ああ、きいてよ。ほ"
-	line "んと なんだから。"
+	text "ああ聞いてよ。"
+	line "ほんとなんだから。"
 
-	para "わたしの @"
+	para "私の@"
 	text_ram wStringBuffer4
 	text_start
-	line "すごく"
-	cont "かわいいの！"
+	line "すごくかわいいの！"
 
-	para "いつも"
-	line "ほっぺをすりすり"
-	cont "してくるの！"
+	para "いつもほっぺをすり"
+	line "すりしてくるの！"
 	done
 
 LizDefeatedMonText:
-	text "それにね、えーっ"
-	line "と…"
+	text "それにねえーっと…"
 
-	para "さっき いちげきで"
-	line "野生の"
-	cont "@"
+	para "さっきいちげきで"
+	line "野生の@"
 	text_ram wStringBuffer4
-	text "たおした"
-	cont "んだから。"
+	text "たおしたんだから。"
 
-	para "ちょっと"
-	line "かわいそうだった"
-	cont "けどね。"
+	para "ちょっとかわいそう"
+	line "だ<KOUGEKI>けどね。"
 	done
 
 LizLostAMonText:
-	text "それにね、えーっ"
-	line "と…"
+	text "それにねえーっと…"
 
-	para "さっき きれいな"
-	line "ポケモンを"
-	cont "@"
+	para "さっききれいな"
+	line "<POKEMON>を@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "みたのに"
-	line "電話中でにげられ"
-	cont "ちゃった。もう"
-	cont "くやしいっ！"
+	para "みたのにで"
+	line "んわちゅうでに"
+	cont "げられちゃ<KOUGEKI>。"
+	cont "もうくやしいっ！"
 	done
 
 LizBattleRematchText:
-	text "やあ！ いま ひま？"
+	text "やあ！今ひま？？"
 
-	para "わたし ひまなの。"
-	line "よかったら 勝負"
-	cont "しない？"
+	para "私ひまなの。"
+	line "よか<KOUGEKI>ら勝負し"
+	cont "ない？"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってるね。"
+	line "ま<TM>るね。"
 
-	para "ついたら"
-	line "よんでね！"
+	para "ついたらよんでね！"
 	done
 
 LizWrongNumberText:
-	text "もしもし タニア？"
-	line "ユウコ だけど。"
+	text "もしもしタニア？"
+	line "ユウコだけど。"
 
-	para "元気？"
-	line "わたしはひま"
-	cont "すぎて たいへん！"
+	para "元気？私はひますぎ"
+	line "て大変！"
 
-	para "あれ… まちがえた？"
-	line "あっ ごめんなさ"
-	cont "い！"
+	para "あれ…町がえた？"
+	line "あっごめんなさい！"
 	done
 
 LizHangUpText:
-	text "また あとで"
-	line "かけるね！"
+	text "またあとでか"
+	line "けるね！"
 	done
 
 LizRuinsOfAlphGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "アルフの"
-	line "いせきでラジオを"
-	cont "きいてたら、"
+	para "アルフのいせきで"
+	line "ラジオをきいてたら"
 
-	para "へん な"
-	line "でんぱがはいってき"
-	cont "た のよ！"
+	para "へんなでんぱが"
+	line "入<TM>きたのよ！"
 
-	para "あれ なんだった"
-	line "の？こわかった"
-	cont "わぁ！"
+	para "あれなんだ<KOUGEKI>の？"
+	line "こわか<KOUGEKI>わぁ！"
 	done
 
 LizFalknerGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
 	para "キキョウジムの"
-	line "ハヤトかっこいい"
-	cont "よね？？"
+	line "ハヤトかっこいいよ"
+	cont "ね？？"
 
-	para "でも しゅぎょう中"
-	line "のお父さんは"
-	cont "もっとかっこいい"
-	cont "んだって。"
+	para "でも修行ちゅうのお"
+	line "父さんはもっとかっ"
+	cont "こいいんだ<TM>。"
 
-	para "あって"
-	line "みたいなあ！"
+	para "あ<TM>みたいなあ！"
 	done
 
 LizEarlGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "キキョウの"
-	line "じゅくのハジメ"
-	cont "せんせいをしって"
-	cont "る？"
+	para "キキョウのじゅくの"
+	line "ハジメ先生を"
+	cont "知<TM>る？"
 
-	para "はしりながら"
-	line "くるくるまわって"
-	cont "いたの。おかしかっ"
-	cont "た わ！"
+	para "はしりながらくる"
+	line "車わ<TM>いたの。"
+	cont "おかしか<KOUGEKI>わ！"
 	done
 
 LizSurfPikachuGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "ポケモンの"
-	line "ぬいぐるみあつめて"
-	cont "いるの。"
+	para "<POKEMON>のぬいぐる"
+	line "みあつめ<WATASHI>の。"
 
-	para "でも なみのりピカ"
-	line "チュウが ないの。"
+	para "でもなみのり"
+	line "ピカチュウが"
+	cont "ないの。"
 
-	para "友達も"
-	line "もってないめずらし"
-	cont "い みたい！"
+	para "友達も持<TM>ないめ"
+	line "ずらしいみたい！"
 
-	para "てに いれたらみん"
-	line "なに じまんするの"
+	para "てにいれたらみんな"
+	line "にじまんするの"
 	done
 
 LizMooMooMilkGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "モーモーミルクって？"
+	para "モーモーミルク<TM>"
+	line "？"
 
 	para "モーモーぼくじょう"
-	line "で変える"
-	cont "んだって。"
+	line "でかえるんだ<TM>。"
 
-	para "けんこうに"
-	line "いいしびようにも"
-	cont "いいのよ。飲んで"
-	cont "みたいなあ。おいし"
-	cont "い だろうな！"
+	para "けんこうにいいしび"
+	line "ようにもいいのよ。"
+	cont "のんでみたいなあ。"
+	cont "おいしいだろうな！"
 	done
 
 LizSalonGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "コガネに"
-	line "今日だいのびようし"
-	cont "つが あるの。"
+	para "コガネに兄弟のびよ"
+	line "うしつがあるの。"
 
-	para "おにいちゃんは"
-	line "うまいけど"
-	cont "おとうとは…"
+	para "おにいちゃんはうま"
+	line "いけどおとうとは…"
 
-	para "でも たまに"
-	line "おとうとのほうが"
-	cont "うまいのよ。"
+	para "でもたまにおと"
+	line "うとのほうがうまい"
+	cont "のよ。"
 
-	para "いつも"
-	line "どちらにするかま"
-	cont "よっちゃう"
-	cont "のよね。……"
+	para "いつもどちらにす"
+	line "るかまよっちゃうの"
+	cont "よね。<……>"
 	done
 
 LizWhitneyGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
 	para "コガネジムの"
-	line "アカネ、はじめた"
-	cont "ばかりなんだって！"
+	line "アカネ始めたばか"
+	cont "りなんだ<TM>！"
 
-	para "なのに"
-	line "もうジムリーダー"
-	cont "なんて！"
+	para "なのにもう"
+	line "ジムリーダーな"
+	cont "んて！"
 
-	para "きっと さいのう"
-	line "あるんだ ろうね。"
+	para "きっとさいのうある"
+	line "んだろうね。"
 	done
 
 LizBugCatchingContestGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "自然こうえんのむし"
-	line "とりたいかいは？"
+	para "自然公園のむしと"
+	line "り大会は？"
 
-	para "いちど"
-	line "でたけどキャタピー"
-	cont "だけだった。"
+	para "いちどでたけど"
+	line "キャタピーだけ"
+	cont "だ<KOUGEKI>。"
 
-	para "でもね、きいてよ！"
+	para "でもね聞いてよ！"
 
-	para "その キャタピーで"
-	line "優勝 したのよ！"
-	cont "すごく ない？"
+	para "そのキャタピーで"
+	line "優勝下のよ！"
+	cont "すごくない？"
 	done
 
 LizBeautifulTrainerGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "とっても きれいな"
-	line "@"
+	para "と<TM>もきれいな@"
 	text_ram wStringBuffer4
 	text "！"
 
-	para "みたの。わたしもあ"
-	line "んなふうに"
-	cont "きれいな@"
+	para "みたの。私もあんな"
+	line "ふうにきれいな@"
 	text_ram wStringBuffer4
-	text "に なり"
-	cont "たいな。"
+	text "になりたいな。"
 	done
 
 LizForgotGossipText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "えーっと… あれ？！"
+	para "えーっと…あれ？！"
 
-	para "わすれ"
-	line "ちゃったわ！"
+	para "わすれちゃ<KOUGEKI>わ！"
 	done
 
 LizFawningOverMonText:
-	text "きいて、きいて！"
+	text "聞いて聞いて！"
 
-	para "わたしの @"
+	para "私の@"
 	text_ram wStringBuffer4
-	text "……"
-	line "…とっても きれい…"
+	text "<……>…と<TM>も"
+	line "きれい…"
 
-	para "それで… うふふ…"
-	line "すごく すてきなの…"
+	para "それで…うふふ…"
+	line "すごくすてきなの…"
 
-	para "ほんとに… キャア！"
-	line "また… かわいい…"
+	para "ほんとに…キャア！"
+	line "また…かわいい…"
 
-	para "もう キュンキュン…"
-	line "たまらない わぁ！"
+	para "もうキュンキュン…"
+	line "たまらないわぁ！"
 
-	para "…だっこして ねる…"
-	line "そう… きれい…"
+	para "…だっこしてねる…"
+	line "そう…きれい…"
 
-	para "はぁ… すてき…"
+	para "はぁ…すてき…"
 	line "かわいい…"
 
-	para "…あら！"
-	line "もうこんな時間！"
-	cont "ながばなしね"
+	para "…あら！もうこんな"
+	line "時間！ながばなしね"
 
-	para "おしゃべり に"
-	line "つきあわせて"
-	cont "ごめんね！おはなし"
-	cont "だいすき！"
+	para "おしゃべりにつき"
+	line "あわせてごめんね！"
+	cont "おはなしだいすき！"
 	done
 
 LizReminderText:
-	text "いま ひまなのよ！"
+	text "今ひまなのよ！"
 
-	para "すぐ 勝負しよう！"
+	para "すぐ勝負しよう！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text_start
-	line "まってる ね！"
+	line "ま<TM>るね！"
 	done

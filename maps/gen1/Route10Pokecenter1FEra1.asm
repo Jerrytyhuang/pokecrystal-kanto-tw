@@ -16,15 +16,15 @@ Route10PokecenterG1FisherScript:
 	jumptextfaceplayer Route10PokecenterG1FisherScriptText
 
 Route10PokecenterG1GentlemanScriptText:
-	text "ポケモンのタイプで"
-	line "強いタイプと"
-	cont "弱いタイプが"
-	cont "決まるんだよ！"
+	text "<POKEMON>のタイプで"
+	line "強いタイプと弱い"
+	cont "タイプがきまるん"
+	cont "だよ！"
 	done
 
 Route10PokecenterG1FisherScriptText:
 	text "いらないきんのたま"
-	line "5000円で売ったよ！"
+	line "5000円でう<KOUGEKI>よ！"
 	done
 Route10Pokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

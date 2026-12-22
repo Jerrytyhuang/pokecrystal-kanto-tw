@@ -23,22 +23,20 @@ Route16Gate2FG1LittleBoyScriptText:
 	done
 
 Route16Gate2FG1LittleGirlScriptText:
-	text "いっしょに"
-	line "自転車のるの！"
+	text "いっしょに自転車の"
+	line "るの！"
 	done
 
 Route16Gate2FG1LeftBinocularsText:
-	text "ぼうえん今日をみ"
-	line "た。"
-	para "タマムシデパート"
-	line "がみえる！"
+	text "望遠鏡をみた。"
+	para "タマムシデパートが"
+	line "みえる！"
 	done
 
 Route16Gate2FG1RightBinocularsText:
-	text "ぼうえん今日をみ"
-	line "た。"
-	para "ながいうみの"
-	line "みちがある！"
+	text "望遠鏡をみた。"
+	para "長いうみのみちが"
+	line "ある！"
 	done
 Route16Gate2FGen1_MapEvents:
 	db 0, 0 ; filler

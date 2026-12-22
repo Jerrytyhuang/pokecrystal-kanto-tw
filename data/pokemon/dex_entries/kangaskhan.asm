@@ -2,9 +2,9 @@
 	dw 22, 800 ; height (dm), weight (hg)
 
 	db   "おなかのふくろにい"
-	next "る子供をねているあ"
+	next "る子供をね<WATASHI>あ"
 	next "いだにつぶさないよ"
 
 	page "うにするためいつも"
-	next "たったままねむって"
+	next "た<KOUGEKI>ままねむ<TM>"
 	next "いるのだ。@"

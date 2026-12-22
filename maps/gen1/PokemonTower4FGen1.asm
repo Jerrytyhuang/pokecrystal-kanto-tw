@@ -36,45 +36,43 @@ TrainerPokemonTower4FG1ASeenText:
 	done
 
 TrainerPokemonTower4FG1ABeatenText:
-	text "ゆうれいは"
-	line "どこにいるの？"
+	text "ゆうれいはどこに"
+	line "いるの？"
 	done
 
 TrainerPokemonTower4FG1AAfterText:
-	text "きっと ゆめを"
-	line "みてるのね……"
+	text "きっと夢をみてるの"
+	line "ね<……>"
 	done
 
 TrainerPokemonTower4FG1BSeenText:
-	text "いっしょに"
-	line "のろわれなさい！"
-	cont "ぎゃああ！"
+	text "いっしょにのろわれ"
+	line "なさい！ぎゃああ！"
 	done
 
 TrainerPokemonTower4FG1BBeatenText:
-	text "なんですって！"
+	text "なんです<TM>！"
 	done
 
 TrainerPokemonTower4FG1BAfterText:
-	text "ゆうれいの正体が"
-	line "ぜんぜん"
-	cont "わからないの。"
+	text "ゆうれいのしょう"
+	line "たいがぜんぜんわか"
+	cont "らないの。"
 	done
 
 TrainerPokemonTower4FG1CSeenText:
-	text "うふふ……"
-	line "ぶたないでえ！"
+	text "うふふ<……>ぶたない"
+	line "でえ！"
 	done
 
 TrainerPokemonTower4FG1CBeatenText:
-	text "えっ？"
-	line "だれ？ なに？"
+	text "えっ？だれ？なに？"
 	done
 
 TrainerPokemonTower4FG1CAfterText:
-	text "なくなった"
-	line "ポケモンのやすらか"
-	cont "なねむりを……"
+	text "なくな<KOUGEKI><POKEMON>"
+	line "のやすらかなねむり"
+	cont "を<……>"
 	done
 PokemonTower4FGen1_MapEvents:
 	db 0, 0 ; filler

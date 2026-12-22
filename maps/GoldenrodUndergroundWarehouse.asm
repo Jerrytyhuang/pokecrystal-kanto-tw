@@ -96,22 +96,21 @@ GoldenrodUndergroundWarehouseUltraBall:
 	itemball ULTRA_BALL
 
 GruntM24SeenText:
-	text "よくここへ"
-	line "こられたな？"
-	para "しかたない、"
-	line "かたづけるか。"
+	text "よくここへこられ"
+	line "たな？"
+	para "しかたないかたづけ"
+	line "るか。"
 	done
 
 GruntM24BeatenText:
-	text "やられちまった……"
+	text "やられちま<KOUGEKI><……>"
 	done
 
 GruntM24AfterBattleText:
-	text "サカキさまのきかん"
-	line "を"
-	cont "まちつづけるのが"
-	cont "ロケット団だ。"
-	para "なにがあっても"
+	text "サカキさまのきか"
+	line "んをまちつづけるの"
+	cont "が<ROCKET>だ。"
+	para "なにがあ<TM>も"
 	line "あきらめないぞ。"
 	done
 
@@ -127,64 +126,62 @@ GruntM14BeatenText:
 	done
 
 GruntM14AfterBattleText:
-	text "まけた……"
-	para "サカキさま、"
-	line "ゆるして！"
+	text "負けた<……>"
+	para "サカキさまゆる"
+	line "して！"
 	done
 
 GruntM15SeenText:
-	text "ヘヘヘ！おぼえてる"
-	line "ぜ！"
+	text "ヘヘヘ！覚えて"
+	line "るぜ！"
 	para "アジトでひどいめに"
 	line "あわせてくれたな！"
 	done
 
 GruntM15BeatenText:
-	text "ヘヘヘ！なんだ"
-	line "そのていどか？"
+	text "ヘヘヘ！なんだその"
+	line "ていどか？"
 	done
 
 GruntM15AfterBattleText:
-	text "ヘヘヘ！いい勝負"
-	line "だったな！"
+	text "ヘヘヘ！いい"
+	line "勝負だ<KOUGEKI>な！"
 	cont "わすれんぞ！"
 	done
 
 DirectorIntroText:
-	text "きょくちょう:だれ"
-	line "だ？"
-	cont "助けにきてくれたの"
-	cont "か？"
+	text "きょくちょう："
+	line "だれだ？たすけに"
+	cont "きてくれたのか？"
 	para "ありがとう！"
-	para "そうだ、ラジオとう"
-	line "は"
-	cont "どうなっているんだ？"
-	para "せんきょされたのか？"
-	para "さあ、このカードキ"
-	line "ーを！"
+	para "そうだラジオと"
+	line "うはどうなっ<WATASHI>"
+	cont "んだ？"
+	para "せんきょされた"
+	line "のか？"
+	para "さあこの"
+	line "カードキーを！"
 	done
 
 DirectorCardKeyText:
-	text "きょくちょう:これ"
-	line "で"
-	cont "3階のとびらがひら"
-	cont "く。"
+	text "きょくちょう：これ"
+	line "で3かいのとびらが"
+	cont "ひらく。"
 	done
 
 DirectorAfterText:
 	text "どうかたのんだぞ。"
-	para "電波とうをうばわれ"
-	line "たら"
-	cont "なにがおこるか"
-	cont "わからない！"
+	para "でんぱとうをうばわ"
+	line "れたらなにがおこる"
+	cont "かわからない！"
 	para "とくしゅなでんぱで"
-	line "ポケモンをあやつる"
-	cont "かも"
+	line "<POKEMON>をあや"
+	cont "つるかも"
 	para "たのめるのはきみだ"
 	line "けだ。"
-	para "ラジオとうとぜんこ"
-	line "くの"
-	cont "ポケモンをすくって！"
+	para "ラジオとうとぜん"
+	line "こくの<POKEMON>を"
+	cont "すく<TM>！"
 	done
 
 GoldenrodUndergroundWarehouse_MapEvents:

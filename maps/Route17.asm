@@ -66,69 +66,71 @@ Route17HiddenMaxElixer:
 	hiddenitem MAX_ELIXER, EVENT_ROUTE_17_HIDDEN_MAX_ELIXER
 
 BikerRileySeenText:
-	text "おい！ジョウトから"
-	line "きたんだろ？"
+	text "おまえ！ジョウトか"
+	line "らきたな！"
 	done
 
 BikerRileyBeatenText:
-	text "うわ、強いな！"
+	text "つええ<……>！"
 	done
 
 BikerRileyAfterBattleText:
-	text "ちょうしにのるなよ、"
-	cont "ジョウトのこぞう！"
+	text "ジョウトのヤツに"
+	line "なめられてたまる"
+	cont "かー！"
 	done
 
 BikerJoelSeenText:
-	text "いい自転車に"
-	line "のってるな！"
+	text "ようよう！かっ"
+	line "こいい自転車じゃ"
+	cont "ねーか！"
 	done
 
 BikerJoelBeatenText:
-	text "見た目だけじゃ"
-	line "なかったか…"
+	text "かっこだけじゃな"
+	line "い<……>！"
 	done
 
 BikerJoelAfterBattleText:
-	text "かっこいいけど"
-	line "弱いと"
-	cont "かっこ悪いな。"
+	text "かっこつけてても"
+	line "弱くちゃかっこ"
+	cont "悪いよなあ<……>"
+	cont "オレもがんばろう！"
 
 	para "もっときたえなきゃ"
 	line "…"
 	done
 
 BikerGlennSeenText:
-	text "おい！スピード勝負"
-	line "して見るか？"
+	text "オレさまとスピード"
+	line "勝負や<TM>みる"
+	cont "かい？"
 	done
 
 BikerGlennBeatenText:
-	text "なんだその"
-	line "かそくりょくは！"
+	text "素晴らしいきゃく"
+	line "りょく<……>"
 	done
 
 BikerGlennAfterBattleText:
-	text "ロードでりょうてを"
-	line "はなしてのるのが"
-	cont "クールなのさ！"
+	text "サイクりングロード"
+	line "はてばなしうんてん"
+	cont "がいい気持ち"
 	done
 
 BikerCharlesSeenText:
-	text "おれたちはおそれし"
-	line "らず"
-	cont "ロードのほしさ！"
+	text "オレたちゃいのちし"
+	line "らずのはしりやさ！"
 	done
 
 BikerCharlesBeatenText:
-	text "あわわ！しょうとつ"
-	line "して"
-	cont "もえてきた！"
+	text "ばりばりーんっ！"
 	done
 
 BikerCharlesAfterBattleText:
-	text "むちゃなうんてんは"
-	line "あぶないぞ！"
+	text "むぼうなうんてんじ"
+	line "このもとみんなきを"
+	cont "つけようぜ<……>！"
 	done
 
 Route17_MapEvents:

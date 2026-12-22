@@ -1,48 +1,44 @@
 JackIntelligenceKeepsRisingText:
-	text "ぼくの @"
+	text "ぼくの@"
 	text_ram wStringBuffer4
 	text_start
-	line "かしこく"
-	cont "なって、きみの"
-	cont "ポケモンより頭"
-	cont "いいかも！"
+	line "かしこくな<TM>き"
+	line "みの<POKEMON>より"
+	cont "頭いいかも！"
 	done
 
 JackDefeatedMonText:
-	text "こないだ かるく"
-	line "たおしたよ @"
+	text "こないだかるくたお"
+	line "したよ@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "じょうほう 交換の"
-	line "せいか が でたね。"
+	para "じょうほう交換の"
+	line "せいかがでたね。"
 	done
 
 JackLostAMonText:
-	text "きいてくれ。あとも"
-	line "うすこしで"
-	cont "つかまえ@"
+	text "聞いてくれ。あとも"
+	line "うすこしでつかまえ@"
 	text_ram wStringBuffer4
-	text "られた"
-	cont "んだ。"
+	text "られたんだ。"
 
-	para "もっと"
-	line "しらべてたらぜった"
-	cont "い つかまえられた"
+	para "もっとしらべてたら"
+	line "絶対つかまえられた"
 	cont "のに…"
 	done
 
 JackBattleRematchText:
-	text "勝負 しようよ。"
-	line "頭を つかった"
-	cont "勝負 を みせるよ"
+	text "勝負しようよ。"
+	line "頭をつか<KOUGEKI>勝負を"
+	cont "見せるよ"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 
-	para "ちかくに きたら"
-	line "こえを かけてね。"
+	para "近くにきたらこえを"
+	line "かけてね。"
 	done
 
 JackHangUpText:
@@ -50,129 +46,123 @@ JackHangUpText:
 	done
 
 JackThunderTriviaText:
-	text "しって いるかい？"
+	text "知っ<WATASHI>かい？"
 
-	para "あめの"
-	line "ときは、「かみな"
-	cont "り」がかならず"
+	para "雨のときは「か"
+	line "みなり」がかならず"
 	cont "あたるんだ。"
 	done
 
 JackRolloutTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "「まるくなる」のあ"
-	line "と「ころがる」をす"
-	cont "るといりょくが"
+	para "「まるくなる」"
+	line "のあと「ころがる」"
+	cont "をするといりょくが"
 	cont "あがるよ。"
 	done
 
 JackSolarbeamTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "ひざしが"
-	line "強いと「ソーラー"
-	cont "ビーム」がためずに"
-	cont "だせるんだよ。"
+	para "ひざしが強いと"
+	line "「ソーラービーム」"
+	cont "がためずにだせるん"
+	cont "だよ。"
 	done
 
 JackStompTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "相手が「ちいさくな"
-	line "る」したら「ふみつ"
-	cont "け」のいりょくが"
+	para "相手が「小さくな"
+	line "る」したら「ふみ"
+	cont "つけ」のいりょくが"
 	cont "あがるよ。"
 	done
 
 JackGustTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "相手が「そらをと"
-	line "ぶ」のとき「かぜお"
-	cont "こし」のいりょくが"
+	para "相手が「空をとぶ」"
+	line "のとき「かぜおこ"
+	cont "し」のいりょくが"
 	cont "あがるよ。"
 	done
 
 JackTwisterTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "相手が「そらをと"
-	line "ぶ」のとき「たつま"
-	cont "き」のいりょくが"
-	cont "あがるよ。"
+	para "相手が「空をとぶ」"
+	line "のとき「たつまき」"
+	cont "のいりょくがあが"
+	cont "るよ。"
 	done
 
 JackEarthquakeTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "相手が「あなをほ"
-	line "る」のとき「じし"
-	cont "ん」のいりょくが"
+	para "相手が「あなを"
+	line "ほる」のとき「じ"
+	cont "しん」のいりょくが"
 	cont "あがるよ。"
 	done
 
 JackMagnitudeTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "相手が「あなをほ"
-	line "る」時「マグニチ"
-	cont "ュード」のの"
-	cont "いりょく あがるよ"
+	para "相手が「あなを"
+	line "ほる」とき"
+	cont "「マグニチュード」"
+	cont "ののいりょくあ"
+	cont "がるよ"
 	done
 
 JackSandstormTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "いわ・地面・鋼タイ"
-	line "プは「すなあらし」"
-	cont "のダメージ"
+	para "いわ・地面・はが"
+	line "ねタイプは「すな"
+	cont "あらし」のダメージ"
 	cont "うけないよ。"
 	done
 
 JackSunnyDayTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "ひざしが"
-	line "強いとみず"
-	cont "タイプの"
-	cont "わざがよわく"
-	cont "なるんだよ。"
+	para "ひざしが強いと"
+	line "みずタイプのわざが"
+	cont "弱くなるんだよ。"
 	done
 
 JackRainDanceTriviaText:
-	text "しって いるかい…？"
+	text "知っ<WATASHI>かい…？"
 
-	para "あめの"
-	line "ときはほのお"
-	cont "タイプの"
-	cont "わざがよわく"
-	cont "なるんだよ。"
+	para "雨のときはほの"
+	line "おタイプのわざが"
+	cont "弱くなるんだよ。"
 	done
 
 JackHeardSomeGreatTipsText:
-	text "友達から"
-	line "すごいワザを"
-	cont "きいたんだ。"
+	text "友達からすごいワザ"
+	line "をきいたんだ。"
 
-	para "あとで"
-	line "教えてくれる"
+	para "あとで教えてくれる"
 
-	para "わかったら すぐに"
-	line "電話で 教えるよ。"
-	cont "まってて ね。"
+	para "わか<KOUGEKI>らすぐに"
+	line "でんわで教えるよ。"
+	cont "ま<TM>てね。"
 	done
 
 JackReminderText:
-	text "やあ <PLAY_G>！"
+	text "やあ<PLAY_G>！"
 
-	para "約束を おぼえて"
-	line "いるかい？"
+	para "約束を覚え<WATASHI>"
+	line "かい？"
 
-	para "はやく 勝負"
-	line "しようよ！"
+	para "はやく勝負しよ"
+	line "うよ！"
 
-	para "場所は @"
+	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 	done

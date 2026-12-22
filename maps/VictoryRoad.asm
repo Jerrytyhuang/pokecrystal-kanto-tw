@@ -221,109 +221,104 @@ VictoryRoadRivalBattleExitMovement2:
 	step_end
 
 VictoryRoadEthanBeforeText:
-	text "ヒビキ「<PLAYER>！"
-	line "リーグのまえに"
-	cont "もうひとつかんもん"
-	cont "だ！"
+	text "ヒビキ"
+	line "「<PLAYER>！"
+	cont "リーグのまえにもう"
+	cont "ひとつかんもんだ！"
 	para "シルバーとおなじで"
 	line "きみをこえるために"
 	cont "きたえてきたんだ。"
-	para "ぜんりょくの6ひき"
-	line "で"
-	cont "相手をしてやるぜ！"
+	para "全力の6ひきで"
+	line "相手をしてやるぜ！"
 	done
 
 VictoryRoadEthanDefeatText:
-	text "ヒビキ「やっぱり…"
-	line "…"
-	cont "かてないか！"
+	text "ヒビキ「やっぱ"
+	line "り<……>かてないか！"
 	done
 
 VictoryRoadEthanVictoryText:
-	text "ヒビキ「やったぜ！"
-	line "ついにかったぞ！"
+	text "ヒビキ「や<KOUGEKI>ぜ！"
+	line "ついにか<KOUGEKI>ぞ！"
 	done
 
 VictoryRoadEthanAfterText:
 	text "ヒビキ「12ひきもの"
 	line "せいえいをたおすと"
-	cont "は"
-	cont "さすが<PLAYER>だな！"
+	cont "はさすが<PLAYER>"
+	cont "だな！"
 	para "セキエイこうげんは"
-	line "もうすぐだ、"
-	cont "がんばれ！"
+	line "もうすぐだが"
+	cont "んばれ！"
 	done
 
 VictoryRoadRivalBeforeText:
-	text "まちやがれ。"
+	text "まてよ"
 
-	para "……ポケモンリーグ"
-	line "に"
-	cont "ちょうせんするきか？"
+	para "<……>今から<POKEMON>"
+	line "りーグちょうせ"
+	cont "んか？"
 
-	para "……わらわせるな。"
+	para "<……>ふざけるなよ"
+	line "オレよりも弱い"
+	cont "くせに"
 
-	para "おまえはオレより弱"
-	line "い"
+	para "今までのオレと"
+	line "思うなよ！"
 
-	para "まえのオレとは"
-	line "ちがうんだ。"
+	para "最高最強の<POKEMON>"
+	line "を手に入れた！"
+	cont "オレにはだれもか"
+	cont "てないぜ！"
 
-	para "いまはさい今日の"
-	line "ポケモンをつれてい"
-	cont "る。"
-	cont "オレはむてきだ！"
+	para "<PLAYER>！オレと"
+	line "勝負しろ！"
 
 	para "<PLAYER>！"
 	line "勝負しろ！"
 	done
 
 VictoryRoadRivalDefeatText:
-	text "……負けるなんて…"
-	line "…"
+	text "<……>かてなか<KOUGEKI>"
 
-	para "ぜんりょくを"
-	line "だしたのに……"
+	para "全力で戦<KOUGEKI>の"
+	line "に<……>"
 
-	para "おまえにあって"
-	line "オレにないもの……"
+	para "おまえが持<TM>いて"
+	line "オレにないもの<……>"
 
-	para "あのドラゴンつかい"
-	line "が"
-	cont "いっていたことが"
-	cont "すこしわかってきた"
-	cont "……"
+	para "あのドラゴンつか"
+	line "いにいわれたことな"
+	cont "んとなくわか<KOUGEKI>か"
+	cont "もな<……>"
 	done
 
 VictoryRoadRivalAfterText:
-	text "……さい今日になる"
-	line "というもくひょうは"
-	cont "あきらめない……"
+	text "<……><……><……>"
 
-	para "なぜまけたのかを"
-	line "みつけだして"
-	cont "もっとつよくなる…"
-	cont "…"
+	para "オレは最強の"
+	line "<TRAINER>をあきら"
+	cont "めたわけじゃない"
 
-	para "そしたらまた"
-	line "勝負をいどむ。"
+	para "今のオレがかてない"
+	line "理由きっとみつけだ"
+	cont "して強くなるそして"
+	cont "おまえにいどむ"
 
-	para "ぜんりょくでおまえ"
-	line "を"
-	cont "たおしてみせる。"
+	para "そのときはもてるち"
+	line "からすべてだしてま"
+	cont "かしてやるさ"
 
-	para "……ふん！それまで"
-	line "しっかりきたえてお"
-	cont "けよ"
+	para "<……>フン！せいぜい"
+	line "がんばるがいいさ"
 	done
 
 VictoryRoadRivalVictoryText:
-	text "……ふん！"
+	text "<……>フン！"
 
-	para "けっきょく本当の"
-	line "つよさにかてるもの"
-	cont "は"
-	cont "ないんだ。"
+	para "やっぱりだいじなの"
+	line "は強さほかには"
+	cont "なんにもいらないさ"
 
 	para "ほかにはなにも"
 	line "いらない。"

@@ -27,29 +27,30 @@ PokemonTower3FG1EscapeRope:
 	itemball ESCAPE_ROPE
 
 TrainerPokemonTower3FG1ASeenText:
-	text "うう……あわ……"
-	line "ふふ……ぐあ……"
+	text "うう<……>あわ<……>"
+	line "ふふ<……>ぐあ<……>"
 	done
 
 TrainerPokemonTower3FG1ABeatenText:
-	text "わっ！"
-	line "助かったわ！"
+	text "わっ！たす"
+	line "か<KOUGEKI>わ！"
 	done
 
 TrainerPokemonTower3FG1AAfterText:
 	text "シルバースコープな"
-	line "らゆうれいの正体が"
-	cont "はっきりわかるよ。"
+	line "らゆうれいのしょう"
+	cont "たいがはっきりわか"
+	cont "るよ。"
 	done
 
 TrainerPokemonTower3FG1BSeenText:
-	text "ひひひっ……"
+	text "ひひひっ<……>"
 	line "ぐわああ！"
 	done
 
 TrainerPokemonTower3FG1BBeatenText:
-	text "ん？"
-	line "私なにしてたの？"
+	text "ん？わたくしなに"
+	line "してたの？"
 	done
 
 TrainerPokemonTower3FG1BAfterText:
@@ -58,18 +59,18 @@ TrainerPokemonTower3FG1BAfterText:
 	done
 
 TrainerPokemonTower3FG1CSeenText:
-	text "退散せよ！"
-	line "あくりょうめ！"
+	text "たいさんせよ！"
+	line "あくれいめ！"
 	done
 
 TrainerPokemonTower3FG1CBeatenText:
-	text "ふうっ！あくりょう"
-	line "は去ったわ！"
+	text "ふうっ！あくれいは"
+	line "さ<KOUGEKI>わ！"
 	done
 
 TrainerPokemonTower3FG1CAfterText:
-	text "友達もみんな"
-	line "とりつかれてるの！"
+	text "友達もみんなと"
+	line "りつかれてるの！"
 	done
 PokemonTower3FGen1_MapEvents:
 	db 0, 0 ; filler

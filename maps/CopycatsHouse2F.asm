@@ -199,49 +199,59 @@ CopycatSpinAroundMovementData:
 	step_end
 
 CopycatText_Male_1:
-	text "<PLAYER>:やあ！"
-	line "ポケモン好きかい？"
+	text "<PLAYER>「やあ！"
+	line "こんにちは！きみ"
+	cont "<POKEMON>すきかい？"
 
-	para "<PLAYER>:いや、"
-	line "ぼくが聞いたんだよ。"
+	para "<PLAYER>「ぼく"
+	line "じゃなく<TM>きみに"
+	cont "きいてるんだけど"
 
-	para "<PLAYER>:えっ？"
-	line "変な人だなあ！"
+	para "<PLAYER>「<……>"
+	line "えーなんだよ！"
+	cont "へンなやつだなあ！"
 	done
 
 CopycatText_QuickMimicking:
-	text "モノマネむすめ:ん？"
-	cont "真似をやめろって？"
+	text "モノマネむすめ"
+	line "「<……>なに？人の"
+	cont "マネすんな<TM>？"
 
-	para "でもこれが一番の"
-	line "しゅみなんだもん！"
+	para "だ<TM>あたしもの"
+	line "まねしゅみなんだ"
+	cont "もん！"
 	done
 
 CopycatText_Male_2:
-	text "<PLAYER>:やあ！"
-	line "ピッピ人形を"
-	cont "無くしたんだって？"
+	text "<PLAYER>「やあ！"
+	line "こんにちは！"
+	cont "ピッピにんぎょうを"
+	cont "なくしてこま<TM>る"
+	cont "みたいだね！"
 
-	para "<PLAYER>:見つけた"
-	line "ら"
-	cont "リニアパスを"
-	cont "くれるの？"
+	para "<PLAYER>「見つ"
+	line "けてあげたらてい"
+	cont "危険をもらえるの？"
 
-	para "<PLAYER>:探して"
-	line "きてあげるよ。"
+	para "<PLAYER>「じゃ"
+	line "あぼくが探してあげ"
+	cont "よう！"
 
-	para "クチバへ行ったとき"
-	line "に"
-	cont "無くしたと"
-	cont "思うのかい？"
+	para "クチバシティに"
+	line "い<KOUGEKI>ときおと"
+	cont "したかもしれないん"
+	cont "だね！"
 	done
 
 CopycatText_Worried:
-	text "モノマネむすめ:え"
-	line "っ？"
+	text "モノマネむすめ"
+	line "「<……>なに？か<TM>"
+	cont "にきめるな<TM>？"
 
-	para "人のやること勝手に"
-	line "決めちゃダメって？"
+	para "だ<TM>こま<TM>る"
+	line "んだもん<……>だれか"
+	cont "にひろわれたのか"
+	cont "な<……>？"
 
 	para "でも心配なの…"
 	line "もしだれかに拾われ"
@@ -250,10 +260,12 @@ CopycatText_Worried:
 	done
 
 CopycatText_GiveDoll:
-	text "モノマネむすめ:や"
-	line "った！"
-	cont "これこそ私の"
-	cont "ピッピ人形よ！"
+	text "モノマネむすめ"
+	line "「わあー！私の"
+	cont "ピッピにんぎょう！"
+	cont "ほらみぎあしのつ"
+	cont "けねのキズ！これが"
+	cont "しょうこなの！"
 
 	para "右足のぬいめが"
 	line "その確かな"
@@ -261,94 +273,107 @@ CopycatText_GiveDoll:
 	done
 
 CopycatText_GivePass:
-	text "約束通りこの"
-	line "リニアパスを"
-	cont "あなたにあげるわ！"
+	text "約束どおりはいこ"
+	line "れ！りニアのてい"
+	cont "危険よ！"
 	done
 
 CopycatText_ExplainPass:
-	text "モノマネむすめ:そ"
-	line "れが"
-	cont "リニアパスよ。"
+	text "モノマネむすめ「り"
+	line "ニアにのるときつか"
+	cont "うてい危険なの！"
 
-	para "昔、駅を作るのに"
-	line "前の家をこわしたと"
-	cont "き"
-	cont "もらったんだ。"
+	para "前にすんでいた家が"
+	line "りニアのえきに"
+	cont "なるときてつどうが"
+	cont "いしゃの人がくれた"
+	cont "ものなのよ"
 	done
 
 CopycatText_Male_3:
-	text "<PLAYER>:やあ！"
-	line "パスありがとう！"
+	text "<PLAYER>「やあ！"
+	line "さっきはりニアの"
+	cont "てい危険ありがと！"
 
-	para "<PLAYER>:なに？"
+	para "<PLAYER>「<……>"
+	line "なーに？"
 
-	para "<PLAYER>:真似まで"
-	line "するなんて"
-	cont "そんなに楽しいかい？"
+	para "<PLAYER>「ぼくの"
+	line "まねしてそんなに"
+	cont "楽しいかい？"
 	done
 
 CopycatText_ItsAScream:
-	text "モノマネむすめ:当"
-	line "然よ！"
-	cont "すごく楽しいわ！"
+	text "モノマネむすめ「う"
+	line "ん<……>！と<TM>も"
+	cont "楽しいー！"
 	done
 
 CopycatText_Female_1:
-	text "<PLAYER>:やあ！"
-	line "ポケモン好きでしょ。"
+	text "<PLAYER>「こんに"
+	line "ちは！<POKEMON>すき"
+	cont "なんです<TM>？"
 
-	para "<PLAYER>:いや、"
-	line "ぼくが聞いたんだよ。"
+	para "<PLAYER>「私じゃ"
+	line "なく<TM>あなたに"
+	cont "きいてるんだけど"
 
-	para "<PLAYER>:えっ？"
-	line "変な人だなあ！"
+	para "<PLAYER>「<……>"
+	line "もーなによ！へンな"
+	cont "女の子ね！"
 	done
 
 CopycatText_Female_2:
-	text "<PLAYER>:やあ！"
-	line "ピッピ人形を本当に"
-	cont "無くしたのかい？"
+	text "<PLAYER>「ねえね"
+	line "え！ピッピにんぎょ"
+	cont "うなくした<TM>ほ"
+	cont "んと？"
 
-	para "<PLAYER>:見つけた"
-	line "ら"
-	cont "本当にパスを"
-	cont "くれるのかい？"
+	para "<PLAYER>「見つ"
+	line "けてあげたらてい"
+	cont "危険をもらえるの？"
 
-	para "<PLAYER>:よし、"
-	line "探してあげるよ！"
+	para "<PLAYER>「じゃあ"
+	line "私が探してきてあ"
+	cont "げる！"
 
-	para "クチバへ行ったとき"
-	line "に"
-	cont "無くしたと"
-	cont "思うのかい？"
+	para "クチバシティに"
+	line "い<KOUGEKI>ときおとした"
+	cont "かもしれないのね？"
 	done
 
 CopycatText_Female_3:
-	text "<PLAYER>:パスを"
-	line "ありがとう！"
+	text "<PLAYER>「さっ"
+	line "きはりニアのてい"
+	cont "危険ありがと！"
 
-	para "<PLAYER>:…なに？"
+	para "<PLAYER>「<……>"
+	line "なーに？"
 
-	para "<PLAYER>:言葉や"
-	line "動きを真似するの"
-	cont "そんなに面白いかい？"
+	para "<PLAYER>「私の"
+	line "まねするのそんなに"
+	cont "楽しい？"
 	done
 
 CopycatsDodrioText1:
-	text "ドードリオ:ドード！"
+	text "ドードりオ"
+	line "「ギーギーッ！"
 	done
 
 CopycatsDodrioText2:
-	text "鏡よ鏡、"
-	line "この世で一番"
+	text "<……>カガミヨカガミ"
+	line "！セカイデイチバン"
+	cont "キレイナオンナノコ"
+	cont "ハダーレ？"
 
 	para "美しいのはだれ？"
 	done
 
 CopycatsHouse2FDollText:
-	text "めずらしいポケモン！"
-	cont "……あれ？"
+	text "これはめずらしい"
+	line "<POKEMON>！？<……>"
+	cont "あれ？ぬいぐるみ"
+	cont "だ<KOUGEKI>"
 
 	para "ただの人形か…"
 	done

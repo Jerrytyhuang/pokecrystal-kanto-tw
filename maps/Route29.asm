@@ -247,141 +247,125 @@ DudeMovementData2b:
 	step_end
 
 CatchingTutorialBoxFullText:
-	text "ポケモンは"
-	line "草むらに"
-	cont "かくれて いるぞ。"
-	para "いつ とびだすか"
-	line "わからない"
-	cont "からな…"
+	text "<POKEMON>は草むらに"
+	line "かくれ<WATASHI>ぞ。"
+	para "いつとびだすかわか"
+	line "らないからな…"
 	done
 
 CatchingTutorialIntroText:
-	text "なんどか みたぞ。"
-	para "なんびき"
-	line "つかまえた？"
-	cont "まだ なら"
+	text "なんどかみたぞ。"
+	para "なんびきつかまえ"
+	line "た？まだなら"
 	para "つかまえかたを"
-	line "みせて やろうか？"
+	line "見せてやろうか？"
 	cont "どうだい？"
 	done
 
 CatchingTutorialDebriefText:
-	text "こうして"
-	line "つかまえる。"
-	para "さきに 体力を"
-	line "へらすと"
-	cont "つかまえ やすく"
-	cont "なる ぞ。"
+	text "こうしてつか"
+	line "まえる。"
+	para "さきに体力をへ"
+	line "らすとつかまえや"
+	cont "すくなるぞ。"
 	done
 
 CatchingTutorialDeclinedText:
-	text "そうか、わかった。"
-	para "たくさん あるいて"
-	line "探して みろよ。"
+	text "そうかわか<KOUGEKI>。"
+	para "たくさん歩いて"
+	line "探してみろよ。"
 	done
 
 CatchingTutorialRepeatText:
-	text "え？ つかまえかた"
-	line "を"
-	cont "みせて ほしいのか？"
+	text "え？つかまえかたを"
+	line "見せてほしいのか？"
 	done
 
 Route29YoungsterText:
-	text "よっ。"
-	line "ポケモンは"
-	cont "元気か？"
-	para "よわって いるなら"
-	line "むりをして"
-	cont "草むらへはいるなよ。"
+	text "よっ。<POKEMON>は"
+	line "元気か？"
+	para "よわっ<WATASHI>なら"
+	line "むりをして草むらへ"
+	cont "入るなよ。"
 	done
 
 Route29TeacherText:
-	text "あのがけ"
-	line "みえるか？"
-	cont "とびおりるのは"
-	cont "こわい よな。"
-	para "でも 草むらを"
-	line "とおらずに"
-	cont "ワカバへ"
-	cont "いける ぞ。"
+	text "あのがけみえるか？"
+	line "とびおりるのは"
+	cont "こわいよな。"
+	para "でも草むらをと"
+	line "おらずにワカバへ"
+	cont "いけるぞ。"
 	done
 
 Route29FisherText:
-	text "ちょっと"
-	line "きゅうけい"
-	cont "するから レポート"
-	cont "かいて おいたぞ。"
+	text "ちょっときゅうけい"
+	line "するからレポートか"
+	cont "いておいたぞ。"
 	done
 
 Route29CooltrainerMText_WaitingForDay: ; unreferenced
-	text "ひるまに しか"
-	line "でない ポケモンを"
-	cont "まって いるんだ。"
+	text "ひるまにしかでない"
+	line "<POKEMON>をま<TM>い"
+	cont "るんだ。"
 	done
 
 Route29CooltrainerMText_WaitingForNight:
-	text "よるに しか"
-	line "でない ポケモンを"
-	cont "まって いるんだ。"
+	text "夜にしかでない"
+	line "<POKEMON>をま<TM>い"
+	cont "るんだ。"
 	done
 
 Route29CooltrainerMText_WaitingForMorning:
-	text "あさに しか"
-	line "でない ポケモンを"
-	cont "まって いるんだ。"
+	text "朝にしかでない"
+	line "<POKEMON>をま<TM>い"
+	cont "るんだ。"
 	done
 
 MeetTuscanyText:
 	text "ヒコ「はじめまして"
-	line "かな？"
-	cont "ぼくです。"
-	para "しょうかい"
-	line "します。"
-	cont "ぼくは"
-	para "か曜日の"
-	line "ヒコ です。"
+	line "かな？ぼくです。"
+	para "しょうかいします。"
+	line "ぼくは"
+	para "火曜日のヒコです。"
 	done
 
 TuscanyGivesGiftText:
-	text "あった 記念に"
-	line "ピンクのリボン"
-	cont "どうぞ。"
+	text "あ<KOUGEKI>記念にピンク"
+	line "のリボンどうぞ。"
 	done
 
 TuscanyGaveGiftText:
-	text "ヒコ「かわいい"
-	line "だろう？"
-	para "ノーマル タイプの"
-	line "わざが つよくなる。"
-	para "きっと やくだつと"
-	line "おもう よ。"
+	text "ヒコ「かわいいだ"
+	line "ろう？"
+	para "ノーマルタイプの"
+	line "わざが強くなる。"
+	para "きっとやくだつと"
+	line "思うよ。"
 	done
 
 TuscanyTuesdayText:
 	text "ヒコ「おねえちゃん"
-	line "の"
-	cont "ツキコに あった？"
+	line "のツキコにあ<KOUGEKI>？"
 	para "おとうとの"
 	line "ミズオは？"
-	para "ぼくは 7にん今日だ"
-	line "い"
-	cont "の 2ばんめ さ。"
+	para "ぼくは7にん兄弟の"
+	line "2ばんめさ。"
 	done
 
 TuscanyNotTuesdayText:
-	text "ヒコ「今日は"
-	line "火曜日 じゃないね。"
-	cont "ざんねん…"
+	text "ヒコ「今日は火曜日"
+	line "じゃないね。残念…"
 	done
 
 Route29Sign1Text:
-	text "29ばん 道路"
-	para "ヨシノ ー ワカバ"
+	text "29ばん道路"
+	para "ヨシノーワカバ"
 	done
 
 Route29Sign2Text:
-	text "29ばん 道路"
-	para "ヨシノ ー ワカバ"
+	text "29ばん道路"
+	para "ヨシノーワカバ"
 	done
 
 Route29_MapEvents:

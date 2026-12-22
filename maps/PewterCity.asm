@@ -67,85 +67,93 @@ PewterCityFruitTree2:
 	fruittree FRUITTREE_PEWTER_CITY_2
 
 PewterCityCooltrainerFText:
-	text "ニビジムにはもう"
-	line "いったのかい？"
+	text "ニビのジムには"
+	line "い<KOUGEKI>？"
 
-	para "リーダーはいわタイ"
-	line "プの"
-	cont "使い手だよ。"
+	para "いわタイプの"
+	line "<POKEMON>をつか"
+	cont "うジムりーダーが"
+	cont "いるわよ！"
 	done
 
 PewterCityBugCatcherText:
-	text "よるになるとピッピ"
-	line "が"
-	cont "おつきみ山で遊ぶん"
-	cont "だ"
+	text "夜になるとおつき"
+	line "みやまにピッピが"
+	cont "や<TM>くるらしいよ"
 
-	para "でもまいばん"
-	line "でるわけじゃないよ。"
+	para "毎日じゃないみたい"
+	line "だけど"
 	done
 
 PewterCityGrampsText:
-	text "おお、ジョウトから"
-	line "とおくきたのかい？"
+	text "ほう！ジョウトから"
+	line "はるばるきたのか！"
 
-	para "なつかしいなあ。"
-	line "わしもわかいころ"
-	cont "ジョウトへいったよ。"
+	para "うむなつか"
+	line "しいのわしもわか"
+	cont "いころジョウトで"
+	cont "<TRAINER>修行を"
+	cont "してたのだ"
 
-	para "わかいころのわしを"
-	line "おもいだすよ。"
+	para "きみにはしたしみが"
+	line "わくよジョウトで"
+	cont "見つけたこのは"
+	cont "ねきみにおゆずりし"
+	cont "ようぞ！"
 
 	para "ほれ、昔ジョウトで"
 	line "見つけたものじゃ。"
-	cont "もっていきなさい。"
+	cont "も<TM>いきなさい。"
 	done
 
 PewterCityGrampsText_GotSilverWing:
-	text "しらないまちへいっ"
-	line "て"
-	cont "新しい友達に"
+	text "いろんなところへ"
+	line "いきいろんな発見を"
+	cont "するそれがたびの"
+	cont "だいごみなんだ"
 
-	para "であうのがたびだね。"
+	para "であうのがたび"
+	line "だね。"
 	done
 
 PewterCitySignText:
-	text "ニビシティ"
-	line "いしのように灰色の"
-	cont "まち"
+	text "<KOKO_WA>"
+	line "ニビシティニビはは"
+	cont "いいろいしのいろ"
 	done
 
 PewterGymSignText:
-	text "ニビシティポケモン"
-	line "ジム"
-	cont "リーダー:タケシ"
+	text "ニビシティ"
+	line "<POKEMON>ジム"
+	cont "りーダータケシ"
+	cont "強くてかたいいしの"
+	cont "おとこ"
 
 	para "いしのようにかたい"
-	line "トレーナー"
+	line "<TRAINER>"
 	done
 
 PewterMuseumSignText:
-	text "お知らせがはってあ"
-	line "る…"
+	text "<……>チラシがは<TM>"
+	line "ある！"
 
-	para "ニビかがく博物館"
-	line "ただいまこうじ中の"
-	cont "ため"
-	cont "おやすみです……"
+	para "ニビかがく博物館は"
+	line "かいそうこうじの"
+	cont "ためへいさちゅう"
 	done
 
 PewterCityMtMoonGiftShopSignText:
-	text "お知らせがはってあ"
-	line "る…"
+	text "<……>チラシがは<TM>"
+	line "ある！"
 
-	para "おつきみやまみやげ"
-	line "店"
-	cont "オープンしました！"
+	para "おつきみやまみや"
+	line "げものやがオープン"
+	cont "しました！"
 	done
 
 PewterCityWelcomeSignText:
-	text "ようこそニビシティ"
-	line "へ！"
+	text "ようこそ"
+	line "ニビシティへ！"
 	done
 
 PewterCity_MapEvents:

@@ -99,8 +99,8 @@ SeafoamB1FG1BoulderFellText:
 	done
 
 SeafoamB1FG1StaticBoulderText:
-	text "いわがみずのながれ"
-	line "をとめている。"
+	text "いわがみずのなが"
+	line "れをとめ<WATASHI>。"
 	done
 SeafoamIslandsB1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -39,49 +39,51 @@ CeladonDinerTrashcanScript:
 
 CeladonDinerCookScriptText:
 	text "やあ！"
-	para "いまは"
-	line "きゅうけい中だよ。"
+	para "今はきゅうけいちゅ"
+	line "うだよ。"
 	done
 
 CeladonDinerWomanScriptText:
-	text "わたしのポケモン"
-	line "弱くてさ"
-	cont "よく薬局へいくよ。"
+	text "私の<POKEMON>弱くて"
+	line "さよくやっきょくへ"
+	cont "いくよ。"
 	done
 
 CeladonDinerManScriptText:
-	text "シーッ！ゲームコー"
-	line "ナーの下に地下室が"
+	text "シーッ！"
+	line "ゲームコーナーの"
+	cont "したにちかしつが"
 	cont "あるんだ。"
 	done
 
 CeladonDinerFisherScriptText:
 	text "モグモグ…"
-	para "あのテーブルの人ス"
-	line "ロットで全部すった"
-	cont "らしいよ。"
+	para "あのテーブルの"
+	line "ひとスロットで"
+	cont "全部す<KOUGEKI>らし"
+	cont "いよ。"
 	done
 
 CeladonDinerBustedText:
-	text "笑えよ！笑え！"
-	para "もう一文なし"
-	line "になっちまった！"
-	para "スロットはもう"
-	line "こりごりだ！"
-	cont "まじめに生きるぞ！"
-	para "これをやろう！もう"
-	line "いらないからな！"
+	text "わらえよ！わらえ！"
+	para "もうひともんなしに"
+	line "なっちま<KOUGEKI>！"
+	para "スロットはも"
+	line "うこりごりだ！"
+	cont "まじめにいきるぞ！"
+	para "これをやろう！も"
+	line "ういらないからな！"
 	done
 
 CeladonDinerWinItBackText:
-	text "いつか元手を"
-	line "取り返せると"
-	cont "思っていたんだが…"
+	text "いつかもとてをと"
+	line "りかえせると思<TM>"
+	cont "いたんだが…"
 	done
 
 CeladonDinerTrashcanScriptText:
-	text "なにも"
-	line "はいっていない……"
+	text "なにも入<TM>いな"
+	line "い<……>"
 	done
 CeladonCafeEra1_MapEvents:
 	db 0, 0 ; filler

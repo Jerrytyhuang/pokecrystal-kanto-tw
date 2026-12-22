@@ -56,94 +56,103 @@ ItemFinderHouseRadio:
 	jumpstd Radio2Script
 
 EcruteakItemfinderAdventureText:
-	text "おお ポケモンと"
-	line "ぼうけん中なのかい？"
+	text "ほう！<POKEMON>と"
+	line "いっしょに探検の"
+	cont "たびをし<WATASHI>のか"
 
-	para "ぼうけんといったら"
-	line "宝探しは欠かせない"
-	cont "よ"
+	para "探検といえば"
+	line "宝探し！そう思う"
+	cont "だろ？"
 
 	para "そう思うだろ？"
 	done
 
 EcruteakItemfinderTrueSpiritText:
-	text "よし！ぼうけんの"
-	line "だいご味を知ってる"
-	cont "な。"
+	text "おお！おと"
+	line "このロマンが"
+	cont "わか<TM>るな"
 
-	para "気に入った！これを"
-	line "きみにあげよう。"
+	para "きにい<KOUGEKI>！これを"
+	line "持<TM>いきな！"
 	done
 
 ItemfinderExplanationText:
-	text "世の中には目に見え"
-	line "ん"
-	cont "道具がたくさん"
-	cont "地面に落ちている。"
+	text "みえなくても"
+	line "あちこちに道具が"
+	cont "おち<WATASHI>"
 
-	para "ダウジングマシンな"
-	line "ら"
-	cont "近くの地面に道具が"
-	cont "あるか調べられるぞ。"
+	para "ダウジングマシンを"
+	line "使うときみの近くに"
+	cont "道具がおち<WATASHI>か"
+	cont "どうかしらべること"
+	cont "ができる"
 
-	para "ただ正確な場所まで"
-	line "教えてはくれないか"
-	cont "ら"
-	cont "自分で探してね。"
+	para "ただしどこにおち"
+	line "<WATASHI>かまではわか"
+	cont "らないから自分で"
+	cont "さがせよ"
 
-	para "そうそう"
-	line "エンジュの"
-	cont "焼けたとうにも道具"
-	cont "が"
-	cont "あるらしいよ。"
+	para "そうだ！エンジュの"
+	line "やけたとうにも"
+	cont "たからがあるという"
+	cont "ウワサだな"
 	done
 
 EcruteakItemfinderToEachHisOwnText:
-	text "ふむ……人それぞれ"
-	line "しかたないね……"
+	text "<……>そうかまあ"
+	line "人それぞれだ"
 	done
 
 EcruteakHistoryBookText:
-	text "「エンジュの歴史」"
+	text "エンジュのれき"
+	line "し<……>"
 
-	para "読んで見るかい？"
+	para "よんでみますか？"
 	done
 
 EcruteakTwoTowersText:
-	text "昔 エンジュには"
-	line "2つのとうがあった。"
+	text "エンジュには2つの"
+	line "とうがありそれぞれ"
+	cont "<POKEMON>がまいおり"
+	cont "る場所でした"
 
-	para "それぞれのとうに強"
-	line "い"
-	cont "とりポケモンがいた。"
+	para "ですがとうがもえて"
+	line "いらい<POKEMON>をみ"
+	cont "かけなくな<KOUGEKI><……>"
+	cont "そうつたえられて"
+	cont "います"
 
-	para "だが片方のとうが"
-	line "火事で焼けてしまっ"
-	cont "た"
+	para "つづきをよみ"
+	line "ますか？"
 
 	para "それ以来 2ひきの"
-	line "ポケモンは姿を"
-	cont "見せなくなった……"
+	line "<POKEMON>は姿を"
+	cont "見せなくな<KOUGEKI><……>"
 
 	para "続きを読むかい？"
 	done
 
 EcruteakThreeMonText:
-	text "エンジュには街を"
-	line "かけめぐる3ひきの"
-	cont "ポケモンもいた。"
+	text "またエンジュには"
+	line "まちのまわりをか"
+	cont "けめぐる<POKEMON>"
+	cont "たちがいました"
 
-	para "水とかみなりとほの"
-	line "おから"
-	cont "生まれたと伝わる。"
+	para "それぞれかみなりほ"
+	line "のお水のうまれかわ"
+	cont "りといわれてました"
 
-	para "だが強すぎる力を"
-	line "おさえきれず"
-	cont "苦しんでいた。"
+	para "ですが自分たちの"
+	line "つよすぎる力をも"
+	cont "てあましあちこちの"
+	cont "草むらをかぜの"
+	cont "ようにかけぬけてい"
+	cont "た<……>そうつたえら"
+	cont "れています"
 
 	para "そして3ひきは"
 	line "風のように遠くの"
-	cont "草原へ走り去った。"
+	cont "草原へ走り去<KOUGEKI>。"
 	done
 
 EcruteakItemfinderHouse_MapEvents:

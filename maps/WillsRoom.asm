@@ -79,27 +79,22 @@ WillsRoom_EnterMovement:
 	step_end
 
 WillScript_WillBeforeText:
-	text "ポケモンリーグへ"
-	line "ようこそ！"
-	cont "<PLAYER>。"
+	text "ようこそ<POKEMON>"
+	line "りーグへ！"
 
-	para "しょうかい"
-	line "しよう。"
-	cont "四天王のイツキだ。"
+	para "ボクの名前はイツキ"
 
-	para "世界中で"
-	line "しゅぎょう"
-	cont "して エスパータイ"
-	cont "プを"
-	cont "きたえあげた"
-	cont "のだ。"
+	para "世界をたびしてまわ"
+	line "りエスパー<POKEMON>"
+	cont "の修行にあけくれた"
 
-	para "みとめられて"
-	line "とうとう"
-	cont "四天王に なった。"
+	para "そしてようやく"
+	line "四天王の一人に"
+	cont "な<KOUGEKI>んだ"
 
-	para "もっと つよくなる"
-	line "ぞ！"
+	para "ボクはもっと強くな"
+	line "る！ここで負けるわ"
+	cont "けにはいかない！"
 
 	para "負ける ことなど"
 	line "かんがえて"
@@ -107,21 +102,21 @@ WillScript_WillBeforeText:
 	done
 
 WillScript_WillBeatenText:
-	text "し… しんじられな"
-	line "い"
-	cont "負ける なんて…"
+	text "<……>まい<KOUGEKI>よ"
 	done
 
 WillScript_WillDefeatText:
-	text "まけても 自分の"
-	line "みちは かえない。"
-	cont "すすむ のみだ。"
+	text "負けたからとい<TM>"
+	line "ボクのやることはか"
+	cont "わらない<TRAINER>"
+	cont "のちょうてんに"
+	cont "たつためた高いつづ"
+	cont "けるだけ"
 
-	para "たたかい つづけて"
-	line "すべての"
-	cont "トレーナーの"
-	cont "ちょうてんに"
-	cont "たつぞ！"
+	para "きみは次にすすんで"
+	line "本当の四天王の"
+	cont "こわさたしかめるが"
+	cont "いい！"
 
 	para "ゆけ <PLAYER>、"
 	line "四天王の 力を"

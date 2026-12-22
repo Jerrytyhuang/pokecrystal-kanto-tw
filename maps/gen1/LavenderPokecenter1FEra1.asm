@@ -16,16 +16,16 @@ LavenderPokecenterG1LittleGirlScript:
 	jumptextfaceplayer LavenderPokecenterG1LittleGirlScriptText
 
 LavenderPokecenterG1GentlemanScriptText:
-	text "ロケット団は金のた"
-	line "めなら何でもするん"
-	cont "だ！"
+	text "<ROCKET>はきんの"
+	line "ためならなんでも"
+	cont "するんだ！"
 	done
 
 LavenderPokecenterG1LittleGirlScriptText:
-	text "カラカラのお母さん"
-	line "がよ、ロケット団か"
-	cont "らにげて死んだのを"
-	cont "見たんだ！"
+	text "カラカラのお母さ"
+	line "んがよ<ROCKET>か"
+	cont "らにげてしんだのを"
+	cont "みたんだ！"
 	done
 LavenderPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

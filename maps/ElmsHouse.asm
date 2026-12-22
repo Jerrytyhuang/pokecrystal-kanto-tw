@@ -20,49 +20,48 @@ ElmsHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 ElmsWifeText:
-	text "あら、<PLAY_G>！"
-	line "主人はいつも"
+	text "あら<PLAY_G>！"
+	line "しゅじんはいつも"
 	cont "いそがしそうで"
 	cont "心配なのよ。"
-	para "研究に夢中になると"
-	line "食事も忘れちゃう"
-	cont "んだから。"
+	para "研究にむちゅうにな"
+	line "るとしょくじもわす"
+	cont "れちゃうんだから。"
 	done
 
 ElmsSonText:
-	text "大きくなったら"
-	line "パパのお手伝いする！"
-	para "すごいポケモン博士"
-	line "に"
-	cont "なるんだ！"
+	text "大きくな<KOUGEKI>らパパ"
+	line "のおてつだいする！"
+	para "すごい<POKEMON>"
+	line "博士になるんだ！"
 	done
 
 ElmsHouseLabFoodText: ; unreferenced
-	text "食べ物が置いてある。"
-	cont "研究所の備品"
-	cont "みたいだ。"
+	text "たべものがおい"
+	line "てある。研究所の"
+	cont "びひんみたいだ。"
 	done
 
 ElmsHousePokemonFoodText: ; unreferenced
-	text "食べ物が置いてある。"
-	cont "ポケモンのエサ"
-	cont "みたいだ。"
+	text "たべものがおいて"
+	line "ある。<POKEMON>の"
+	cont "エサみたいだ。"
 	done
 
 ElmsHousePCText:
-	text "ポケモン。"
-	line "どこから来たのか？"
-	para "どこへ行くのか？"
-	para "なぜ生まれたしゅん"
-	line "かんを"
-	cont "だれも見たことがな"
-	cont "い？"
-	para "知りたい！"
-	line "人生をかけて"
+	text "<POKEMON>。どこか"
+	line "らきたのか？"
+	para "どこへいくのか？"
+	para "なぜうまれたしゅ"
+	line "んかんをだれも"
+	cont "みたことがない？"
+	para "しりたい！"
+	line "じんせいをかけて"
 	cont "研究するのだ！"
-	para "……"
-	para "ウツギ博士の論文の"
-	line "一部みたいだ。"
+	para "<……>"
+	para "ウツギ博士のろん"
+	line "ぶんのいちぶみた"
+	cont "いだ。"
 	done
 
 ElmsHouse_MapEvents:

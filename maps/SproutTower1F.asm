@@ -41,53 +41,63 @@ SproutTower1FStatue:
 	jumptext SproutTower1FStatueText
 
 SageChowSeenText:
-	text "わしらはこのとうを"
-	line "守っておる。"
-	para "すべてのポケモンに"
-	line "感謝をささげる"
-	cont "場所なのじゃ。"
+	text "私たちがこのと"
+	line "うをおまもりしてい"
+	cont "るのは"
+	para "<POKEMON>へのか"
+	line "んしゃの気持ちをつ"
+	cont "ねにわすれぬように"
+	cont "するため！"
 	done
 
 SageChowBeatenText:
-	text "あ、ありがとう！"
+	text "あありがとー！"
 	done
 
 SageChowAfterBattleText:
-	text "すべての命は"
-	line "たがいに支えあって"
-	cont "生きておる。"
-	para "いつも感謝の心を"
-	line "忘れてはならぬ。"
+	text "すべてのいのちた"
+	line "すけあいいきてゆ"
+	cont "く<……>"
+	para "かんしゃの気持ちを"
+	line "忘れてはいけません"
 	done
 
 SproutTower1FSage1Text:
-	text "最上階までたどり"
-	line "ついた者だけが"
-	cont "ひでんマシンを得る。"
+	text "一番上までの"
+	line "ぼれたものだけが"
+	cont "ひでんのわざをも"
+	cont "らえるのです"
 	done
 
 SproutTower1FSage2Text:
-	text "マダツボミのとうは"
-	line "昔修行のために"
-	cont "建てられたのじゃ。"
+	text "ここマダツボミのと"
+	line "うは<POKEMON>修行の"
+	cont "ため昔たてられ"
+	cont "ました"
 	done
 
 SproutTower1FGrannyText:
-	text "30メートルをこえる"
-	line "大きなマダツボミが"
-	cont "あったそうで……"
-	para "それがここの"
-	line "中心の柱になった。"
+	text "30メートルものきょ"
+	line "だいなマダツボミ"
+	para "その体がとうの"
+	line "ちゅうしんのは"
+	cont "しらにな<KOUGEKI>と"
+	cont "いわれてるんじゃ"
 	done
 
 SproutTower1FTeacherText:
-	text "柱がゆれてるだろ？"
+	text "はしらがびみょうに"
+	line "ゆれてるでしょうえ"
+	cont "でおぼうさんたちが"
+	cont "修行をし<WATASHI>のね"
 	para "上の階でだれかが"
 	line "修行してるのさ。"
 	done
 
 SproutTower1FStatueText:
-	text "ポケモンの石像……"
+	text "<POKEMON>がまつら"
+	line "れ<WATASHI><……>どこか"
+	cont "こうごうしいかんじ"
 	para "とても立派だなあ。"
 	done
 

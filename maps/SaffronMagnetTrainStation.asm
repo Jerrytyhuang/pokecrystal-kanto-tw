@@ -125,44 +125,51 @@ SaffronMagnetTrainStationPlayerLeaveTrainAndEnterStationMovement:
 	step_end
 
 SaffronMagnetTrainStationOfficerTrainIsntOperatingText:
-	text "申し訳ありません、"
-	line "現在運休中です。"
+	text "申し訳ありません"
+	line "げんざいうんきゅ"
+	cont "宇宙です。"
 	done
 
 SaffronMagnetTrainStationOfficerAreYouComingOnBoardText:
-	text "コガネシティ行きが"
-	line "間もなく発車します。"
+	text "コガネシティいきが"
+	line "まもなくはっしゃし"
+	cont "ます。"
 
-	para "ご乗車ですか？"
+	para "ごじょうしゃ"
+	line "ですか？"
 	done
 
 SaffronMagnetTrainStationOfficerRightThisWayText:
-	text "リニアパスを"
-	line "拝見いたします。"
+	text "リニアパスをは"
+	line "いけんいたします。"
 
-	para "どうぞお進み下さい。"
+	para "どうぞおすすみくだ"
+	line "さい。"
 	done
 
 SaffronMagnetTrainStationOfficerYouDontHaveAPassText:
-	text "リニアパスをお持ち"
+	text "リニアパスをおもち"
 	line "ではないようです。"
 	done
 
 SaffronMagnetTrainStationOfficerHopeToSeeYouAgainText:
-	text "またご利用下さい。"
+	text "またごりようくだ"
+	line "さい。"
 	done
 
 SaffronMagnetTrainStationOfficerArrivedInSaffronText:
 	text "ヤマブキとうちゃく"
 	line "です。"
 
-	para "またご利用下さい。"
+	para "またごりようくだ"
+	line "さい。"
 	done
 
 SaffronMagnetTrainStationGymGuideText:
-	text "電気と磁力で走る"
-	line "ちょう高速列車が"
-	cont "リニアなんだ。"
+	text "でんきとじりょくで"
+	line "走るちょうこうそ"
+	cont "くれっしゃがリニア"
+	cont "なんだ。"
 
 	para "電気がないとね…"
 	done
@@ -171,25 +178,26 @@ SaffronMagnetTrainStationGymGuideText_ReturnedMachinePart:
 	text "ふう…"
 
 	para "カントーとジョウト"
-	line "を"
-	cont "何往復したかな？"
+	line "をなんおうふくした"
+	cont "かな？"
 	done
 
 SaffronMagnetTrainStationTeacherText:
-	text "駅ができる前、"
-	line "あそこに家があった。"
+	text "えきができるま"
+	line "えあそこにいえが"
+	cont "あ<KOUGEKI>。"
 
-	para "モノマネむすめとい"
-	line "う"
-	cont "女の子が住んでいた。"
+	para "モノマネむすめと"
+	line "いう女の子がすんで"
+	cont "いた。"
 	done
 
 SaffronMagnetTrainStationLassText:
-	text "パス持ってる？"
-	line "私は持ってるよ！"
+	text "パス持<TM>る？わた"
+	line "くしは持<TM>るよ！"
 
-	para "ヤマブキの人は"
-	line "みんな持ってるんだ。"
+	para "ヤマブキのひとはみ"
+	line "んな持<TM>るんだ。"
 	done
 
 SaffronMagnetTrainStation_MapEvents:

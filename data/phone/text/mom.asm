@@ -1,83 +1,74 @@
 MomPhoneGreetingText:
 	text "もしもし？"
 
-	para "あら、<PLAYER>！た"
+	para "あら<PLAYER>！た"
 	line "びはじゅんちょう？"
 	done
 
 MomPhoneLandmarkText:
-	text "あら、いま"
-	line "@"
+	text "あらいま@"
 	text_ram wStringBuffer3
-	text "にいるの"
-	cont "ね……"
+	text "にいるのね<……>"
 
-	para "そこって"
-	line "@"
+	para "そこ<TM>@"
 	text_ram wStringBuffer4
 	text_start
 	para "があるところよね？"
-	line "みに行ってきた？"
+	line "みにい<TM>きた？"
 	done
 
 MomPhoneGenericAreaText:
-	text "本当に"
-	line "@"
+	text "本当に@"
 	text_ram wStringBuffer3
 	text "？"
 
-	para "お母さんいったこと"
+	para "お母さんい<KOUGEKI>こと"
 	line "ないわ。たのしそう"
-	cont "ね！、<PLAYER>。"
+	cont "ね！<PLAYER>。"
 	done
 
 MomPhoneNewBarkText:
-	text "えっ、いま"
-	line "@"
+	text "えっいま@"
 	text_ram wStringBuffer3
 	text "？"
 
 	para "ひまなときはかおを"
-	line "みせにかえってきて"
-	cont "ね！"
+	line "みせにかえ<TM>き"
+	cont "てね！"
 	done
 
 MomPhoneCherrygroveText:
-	text "いま"
-	line "@"
+	text "いま@"
 	text_ram wStringBuffer3
 	text "なの？"
 
-	para "よっていったら"
-	line "どうかしら？"
+	para "よ<TM>い<KOUGEKI>らどう"
+	line "かしら？"
 	done
 
 MomOtherAreaText:
-	text "わあ、いま"
-	line "@"
+	text "わあいま@"
 	text_ram wStringBuffer3
 	text "なの？"
 
-	para "ポケモン勝負"
-	line "がんばってね！"
+	para "<POKEMON>勝負が"
+	line "んば<TM>ね！"
 	done
 
 MomDeterminedText:
-	text "たいへんそうね。"
+	text "大変そうね。"
 
-	para "でも、<PLAYER>は"
+	para "でも<PLAYER>は"
 	line "しっかりしてるから"
 
-	para "きっと大事ょうぶ"
+	para "きっとだいじょうぶ"
 	line "よね？"
 	done
 
 MomCheckBalanceText:
-	text "そういえばいま"
-	line "円@"
+	text "そういえばいま円@"
 	text_ram wStringBuffer3
-	text "たまって"
-	cont "るわよ。"
+	text "たま<TM>るわよ。"
 
 	para "これからもためと"
 	line "く？？"
@@ -89,81 +80,78 @@ MomImportantToSaveText:
 	done
 
 MomYoureNotSavingText:
-	text "あら、<PLAYER>、い"
-	line "まちょきんしてない"
-	cont "の"
+	text "あら<PLAYER>いま"
+	line "ちょきんしてないの"
 
 	para "。ちょきん始める？"
 	done
 
 MomYouveSavedText:
-	text "そういえばすでに"
-	line "円@"
+	text "そういえばすでに円@"
 	text_ram wStringBuffer3
-	text "たまって"
-	cont "るわよ。"
+	text "たま<TM>るわよ。"
 
 	para "またちょきん始め"
 	line "る？？"
 	done
 
 MomOKIllSaveText:
-	text "はい、ちょきん"
-	line "しておくわね。"
+	text "はいちょきんしてお"
+	line "くわね。"
 	done
 
 MomPhoneWontSaveMoneyText:
-	text "はい、じゃあとめて"
-	line "おくわね。"
+	text "はいじゃあとめてお"
+	line "くわね。"
 	done
 
 MomPhoneHangUpText:
-	text "<PLAYER>、がんばっ"
-	line "てお母さんはいつで"
-	cont "もおうえんしてるわ"
-	cont "よ！"
+	text "<PLAYER>が"
+	line "んば<TM>お母さんは"
+	cont "いつでもおうえん"
+	cont "してるわよ！"
 	done
 
 MomPhoneNoPokemonText:
 	text "もしもし？"
 
-	para "あら、<PLAYER>！ウ"
-	line "ツギ博士がまってる"
-	cont "んじゃないの？"
+	para "あら<PLAYER>！"
+	line "ウツギ博士がま<TM>"
+	cont "るんじゃないの？"
 	done
 
 MomPhoneNoPokedexText:
 	text "もしもし？"
 
-	para "あら、<PLAYER>！"
+	para "あら<PLAYER>！"
 	line "ウツギ博士のようじ"
 
 	para "大事なこと？"
-	line "ちゃんとやってね！"
+	line "ちゃんとや<TM>ね！"
 	done
 
 MomPhoneNoGymQuestText:
 	text "もしもし？"
 
-	para "やあ、<PLAYER>！"
-	line "おわったらかえって"
+	para "やあ<PLAYER>！"
+	line "終わ<KOUGEKI>らかえ<TM>"
 	cont "きてね。"
 	done
 
 MomPhoneLectureText:
 	text "もしもし？"
 
-	para "……<PLAYER>なの？"
-	line "ウツギ博士から"
+	para "<……><PLAYER>な"
+	line "の？ウツギ博士から"
 
-	para "ながいたびにでるっ"
-	line "てきいたわよ。"
+	para "長いたびにでる<TM>"
+	line "きいたわよ。"
 
-	para "いくまえにひとこと"
-	line "いってほしかった"
-	cont "わ…"
+	para "いくまえにひと"
+	line "ことい<TM>ほし"
+	cont "か<KOUGEKI>わ…"
 
 	para "おかねはどうする？"
-	line "ちょきんしてお効"
-	cont "果？"
+	line "ちょきんしておこ"
+	cont "うか？"
 	done

@@ -21,24 +21,26 @@ OlivineMartLassScript:
 	jumptextfaceplayer OlivineMartLassText
 
 OlivineMartCooltrainerFText:
-	text "海をわたる技を覚え"
-	line "た"
-	cont "ポケモンはもう"
-	cont "持っているかい？"
+	text "あなたの<POKEMON>"
+	line "ひとをのせて海を"
+	cont "すすむわざはもう"
+	cont "覚えてるのかしら？"
 	done
 
 OlivineMartLassText:
-	text "このバタフリーは"
-	line "海外のかれ氏からも"
-	cont "らっ"
+	text "がいこくにいるか"
+	line "れからもら<KOUGEKI>"
+	cont "バタフりーメール"
+	cont "持<TM>たの！"
 
-	para "たの。"
-	line "手紙も持ってたのよ。"
+	para "なんてかかれてたか"
+	line "しりたい？えーと"
+	cont "ね<……>"
 
-	para "何て書いてあったか"
-	line "知りたい？"
+	para "やっぱりひ·み"
+	line "·つ！"
 
-	para "うーん……ダメ！"
+	para "うーん<……>ダメ！"
 	line "ヒミツよ！"
 	done
 

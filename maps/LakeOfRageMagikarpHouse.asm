@@ -90,70 +90,74 @@ MagikarpHouseBookshelf:
 	jumpstd DifficultBookshelfScript
 
 MagikarpLengthRaterText_LakeOfRageHistory:
-	text "いかりの湖は暴れた"
-	line "ギャラドスが作った"
-	cont "クレーターだったん"
-	cont "だ"
+	text "いかりのみずうみは"
+	line "あばれたギャラドス"
+	cont "が作<KOUGEKI>クレーター"
+	cont "だ<KOUGEKI>んだ"
 
-	para "そこに雨水がたまり"
-	line "この湖になったとい"
-	cont "う"
-	cont "話だよ。"
+	para "そこにあまみずが"
+	line "たまりこのみずう"
+	cont "みにな<KOUGEKI>というは"
+	cont "なしだよ。"
 
-	para "おじいさんのさらに"
-	line "おじいさんから"
-	cont "伝わっている話さ。"
+	para "おじいさんの"
+	line "さらにおじいさんか"
+	cont "らつたわっ<WATASHI>は"
+	cont "なしさ。"
 
-	para "昔は元気なコイキン"
-	line "グ"
-	cont "がよくつれたのに"
-	cont "なあ……"
+	para "昔は元気な"
+	line "コイキングがよくつ"
+	cont "れたのになあ<……>"
 
-	para "今どうなってるのか"
-	line "さっぱり分からない"
-	cont "よ"
+	para "いまどうな<TM>るの"
+	line "かさっぱりわか"
+	cont "らないよ"
 	done
 
 MagikarpLengthRaterText_MenInBlack:
-	text "黒い服の連中が"
-	line "来てから湖の様子が"
+	text "くろいふくのれん"
+	line "ちゅうがきてから"
+	cont "みずうみのようすが"
 	cont "おかしいんだ。"
 	done
 
 MagikarpLengthRaterText_WorldsLargestMagikarp:
-	text "いかりの湖がやっと"
-	line "静かになったよ。"
+	text "いかりのみずうみが"
+	line "やっとしずかに"
+	cont "な<KOUGEKI>よ。"
 
-	para "コイキングたちも"
-	line "もどってきたしね。"
+	para "コイキングたちもも"
+	line "ど<TM>きたしね。"
 
-	para "世界一のコイキング"
-	line "を"
-	cont "見る夢がかなうかも"
+	para "世界いちの"
+	line "コイキングをみる"
+	cont "ゆめがかなうかも"
 	cont "しれないな！"
 
-	para "つりざおを持ってる？"
-	cont "ぜひ手伝ってくれよ。"
+	para "つりざおを持<TM>"
+	line "る？ぜひてつた<TM>"
+	cont "くれよ。"
 	done
 
 MagikarpLengthRaterText_YouHaveAMagikarp:
-	text "おっ、コイキングを"
-	line "持ってるね！"
-	cont "測らせてくれよ。"
+	text "おっコイキングを"
+	line "持<TM>るね！はか"
+	cont "らせてくれよ。"
 	done
 
 MagikarpLengthRaterText_Memento:
 	text "うわっ！すごい"
 	line "コイキングだ！"
 
-	para "まいったよ！"
+	para "まい<KOUGEKI>よ！"
 
-	para "記念にこれを"
-	line "あげよう！"
+	para "記念にこれをあげ"
+	line "よう！"
 	done
 
 MagikarpLengthRaterText_Bonus:
-	text "記録が何より大切さ。"
+	text "記録がなんより"
+	line "大切さ。"
 
 	para "これはおまけの"
 	line "ごほうびだよ！"
@@ -163,32 +167,30 @@ MagikarpLengthRaterText_TooShort:
 	text "うわっ！すごい"
 	line "コイキングだ！"
 
-	para "……と言いたいとこ"
-	line "ろ"
-	cont "だが、もっと大きい"
-	cont "のを見たことがある"
-	cont "よ"
+	para "<……>といいたいと"
+	line "ころだがもっと"
+	cont "大きいのをみたこと"
+	cont "があるよ"
 	done
 
 MagikarpLengthRaterText_NotMagikarp:
 	text "なんだ？そいつは"
-	line "コイキングじゃない"
-	cont "ぞ"
+	line "コイキングじゃ"
+	cont "ないぞ"
 	done
 
 MagikarpLengthRaterText_Refused:
-	text "そうか……まだ"
-	line "見せられるサイズは"
+	text "そうか<……>まだみ"
+	line "せられるサイズは"
 	cont "つれてないんだね。"
 	done
 
 LakeOfRageMagikarpHouseUnusedRecordText:
-	text "現在の記録"
+	text "げんざいの記録"
 
 	para "@"
 	text_ram wStringBuffer4
-	text "つった"
-	line "@"
+	text "つ<KOUGEKI>@"
 	text_ram wStringBuffer3
 	text_end
 

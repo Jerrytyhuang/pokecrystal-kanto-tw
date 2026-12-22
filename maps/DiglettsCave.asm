@@ -13,9 +13,11 @@ DiglettsCaveHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_DIGLETTS_CAVE_HIDDEN_MAX_REVIVE
 
 DiglettsCavePokefanMText:
-	text "たくさんのディグダ"
-	line "が"
-	cont "地面からとびだした！"
+	text "つちのなかから"
+	line "ディグダがたくさ"
+	cont "んとびだしてきた！"
+	cont "あーびっくり"
+	cont "したー！"
 
 	para "びっくりしたなあ。"
 	done

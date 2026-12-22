@@ -25,16 +25,16 @@ OlivineHouseBetaBookshelf2:
 	jumpstd MagazineBookshelfScript
 
 OlivineHouseBetaTeacherText:
-	text "ポケモンが病気のと"
-	line "き"
-	cont "エンジュの薬屋さん"
-	cont "が"
-	cont "薬を作ってくれたの。"
+	text "あたしの<POKEMON>が"
+	line "びょうきにな<KOUGEKI>と"
+	cont "きはエンジュのクス"
+	cont "りやさんにクスりを"
+	cont "作<TM>もら<KOUGEKI>の"
 	done
 
 OlivineHouseBetaRhydonText:
-	text "サイドン「グオオッ！"
-	line "」"
+	text "サイドン「ぐごー"
+	line "おお！"
 	done
 
 OlivineHouseBeta_MapEvents:

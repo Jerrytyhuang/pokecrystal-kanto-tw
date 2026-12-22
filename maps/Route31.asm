@@ -275,131 +275,151 @@ Route31PokeBall:
 	itemball POKE_BALL
 
 Route31CooltrainerMText:
-	text "くらやみのほらあな"
-	line "…"
+	text "くらやみのほらあ"
+	line "な<……><POKEMON>が"
+	cont "あたりをあか"
+	cont "るくするわざをつか"
+	cont "えたらなあなかを"
+	cont "しらべてやるのに"
 	para "なかをてらせる"
-	line "ポケモンがいれば"
+	line "<POKEMON>がいれば"
 	cont "探検したいな。"
 	done
 
 BugCatcherWade1SeenText:
-	text "たくさんポケモンを"
-	line "つかまえたぞ。"
-	cont "勝負しよう！"
+	text "いっぱい<POKEMON>"
+	line "つかまえたちょっと"
+	cont "勝負してくれよ！"
 	done
 
 BugCatcherWade1BeatenText:
-	text "うわああああ……"
+	text "なんだかなー"
 	done
 
 BugCatcherWade1AfterText:
-	text "6ぴきもっていても"
-	line "まだつかまえられる"
-	cont "ぞ"
-	cont "つかまえたら"
+	text "6ぴき持<TM>ると"
+	line "きに<POKEMON>つか"
+	cont "まえると<PC>"
+	cont "通信でじどうてきに"
+	cont "ボックスにおくられ"
+	cont "るんだ！"
 	para "じどうでボックスへ"
 	line "おくらられるんだ。"
-	cont "……ぐうぐう……"
+	cont "<……>ぐうぐう<……>"
 	done
 
 Text_Route31SleepyMan:
-	text "ん？"
-	line "ポケモンを探して"
-	para "あるきすぎたんだ。"
-	line "あしがいたいし"
-	para "ねむいし……"
-	line "野生のポケモンなら"
+	text "うーん"
+	line "ムニャムニャ<……>"
+	para "<POKEMON>さがしで"
+	line "あるきすぎたあしは"
+	cont "いたいしねむたい"
+	cont "し<……>"
+	para "ぼくが野生の"
+	line "<POKEMON>だ<KOUGEKI>"
+	cont "らつかまり安い"
+	cont "状態だ<……>ぐー<……>"
+	cont "スヤスヤ<……>"
 	para "かんたんにつかまり"
-	line "そう……"
-	cont "……ぐう……"
-	para "……ぐう……"
+	line "そう<……>"
+	cont "<……>ぐう<……>"
+	para "<……>ぐう<……>"
 	done
 
 Text_Route31SleepyManGotMail:
-	text "ん？"
-	line "なんだ？"
-	para "ぼくへのメールかい？"
-	cont "<PLAYER>はメールを"
+	text "ぐー<……>"
+	line "ムニャムニャ<……>"
+	para "え？なに？ぼくに"
+	line "メールを持<TM>き"
+	cont "たの？"
 	done
 
 Text_Route31HandOverMailMon:
-	text "もったポケモンを"
-	line "わたした。"
-	cont "どれどれ……"
+	text "<PLAYER>はメール"
+	line "を持<KOUGEKI><POKEMON>を"
+	cont "私た！"
 	done
 
 Text_Route31ReadingMail:
-	text "…くらやみのほらあ"
-	line "な"
-	para "べつのみちへつづく"
-	line "…"
-	cont "いいことを"
-	para "しったよ。"
-	line "とどけてくれて"
-	para "ありがとう。"
-	line "友達もいいやつで"
-	para "きみもすてきだな！"
-	line "なにかおれいを"
-	para "したいな！"
-	line "そうだ！"
+	text "なになに<……>"
+	para "（くらやみのほらあ"
+	line "なからはべつの道に"
+	cont "つづい<WATASHI>よ）"
+	cont "だ<TM>"
+	para "わざわざありが"
+	line "とう！"
+	para "友達もしんせつだ"
+	line "けどキミもしんせつ"
+	cont "だな！"
+	para "人のしんせつに"
+	line "ふれてボクもなにか"
+	cont "したくな<KOUGEKI>よ！"
+	para "そうだ！これを"
+	line "あげるよ！"
 	para "これをあげよう！"
 	line "わざマシン50は"
 	done
 
 Text_Route31DescribeNightmare:
-	text "あくむだよ。"
-	line "ねている相手の"
-	para "体力をけずる"
-	line "こわいワザさ。"
-	cont "うう……"
-	para "こわいな……"
-	line "あくむなんて"
+	text "わざマシン50は"
+	line "あくむ"
+	para "ねむっ<WATASHI>相手の"
+	line "体力じわじわへ"
+	cont "らすおそろしいわざ"
+	para "うーぶるぶる<……>"
+	line "こわい夢はみたくな"
+	cont "いよ<……>"
 	para "みたくないよ。"
 	line "このメールは"
 	done
 
 Text_Route31WrongMail:
-	text "ぼくあてじゃないよ。"
-	cont "このポケモンになに"
-	cont "か"
+	text "これボクあての"
+	line "メールじゃないよ"
 	done
 
 Text_Route31MissingMail:
-	text "とくべつなことが？"
-	line "メールをもって"
+	text "その<POKEMON>が"
+	line "どうかしたの？"
+	cont "メール持<TM>ないよ"
 	para "ないみたいだよ。"
 	line "なに？"
 	done
 
 Text_Route31DeclinedToHandOverMail:
-	text "なにもいらないの？"
-	line "このポケモンを"
+	text "なに？なんでも"
+	line "ないの？"
 	done
 
 Text_Route31CantTakeLastMon:
-	text "もらっちゃったら"
-	line "なにで戦うんだ？"
-	cont "くらやみのほらあな"
-	cont "で"
+	text "ボクがその<POKEMON>"
+	line "をうけとるとキミは"
+	cont "たたかえなくなっ"
+	cont "ちゃうね！"
 	done
 
 Route31YoungsterText:
-	text "いいポケモンを"
-	line "見つけたんだ。"
-	cont "よく育てて"
-	para "ハヤトにいどむぞ。"
-	line "キキョウシティの"
-	para "ジムリーダーなんだ。"
-	cont "31ばん道路"
+	text "くらやみのほらあな"
+	line "でいい<POKEMON>つか"
+	cont "まえた！"
+	para "こいつをきたえて"
+	line "キキョウのジム"
+	cont "りーダーハヤトに"
+	cont "勝負をいどむぜ！"
+	para "ジムリーダーなん"
+	line "だ。31ばん道路"
 	done
 
 Route31SignText:
-	text "キキョウーヨシノ"
+	text "<KOKO_WA>31ばん道路"
+	line "キキョウシティ<……>"
+	cont "ヨシノシティ"
 	para "くらやみのほらあな"
 	done
 
 DarkCaveSignText:
-	text "くらやみのほらあな"
+	text "<KOKO_WA>くらやみの"
+	line "ほらあな"
 	done
 
 Route31_MapEvents:

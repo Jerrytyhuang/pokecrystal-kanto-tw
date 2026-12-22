@@ -166,115 +166,113 @@ OlivineCityPlayerStepsAsideBottomMovement:
 	step_end
 
 OlivineCityRivalText:
-	text "……"
+	text "<……>"
 
 	para "またおまえか？"
 
-	para "ビビるな、"
-	line "おまえなど"
-	cont "相手にするきもない。"
+	para "ビビるなおまえなど"
+	line "相手にするきも"
+	cont "ない。"
 
 	para "弱いといえばここの"
 	line "ジムリーダーはいま"
 	cont "ここにはいないぞ。"
 
 	para "とうだいでびょうき"
-	line "の"
-	cont "ポケモンをかいほう"
-	cont "しているらしい。"
+	line "の<POKEMON>をかいほ"
+	cont "うし<WATASHI>らしい。"
 
 	para "フン！くだらない！"
-	line "びょうきのポケモン"
-	cont "は"
-	cont "にがしてしまえばい"
-	cont "い！"
+	line "びょうきの<POKEMON>"
+	cont "はにがしてしまえば"
+	cont "いい！"
 
-	para "たたかえないポケモ"
-	line "ンに"
-	cont "かちなんてないんだ！"
+	para "たたかえない"
+	line "<POKEMON>にかちなん"
+	cont "てないんだ！"
 
 	para "おまえもとうだいで"
-	line "きたえてきたらどう"
-	cont "だ？"
+	line "きたえてきたらど"
+	cont "うだ？"
 
-	para "すこしはまともに"
-	line "なるかもしれないぞ！"
+	para "すこしはまともにな"
+	line "るかもしれないぞ！"
 	done
 
 OlivineCitySailor1Text:
-	text "よるのくらいみちも"
+	text "夜の暗いみちも"
 	line "あぶないけれど"
 
-	para "まっくらなよるのう"
-	line "みは"
-	cont "もっと危険なのよ！"
+	para "まっくらなよるの"
+	line "うみはもっと危険な"
+	cont "のよ！"
 
 	para "とうだいの光が"
 	line "みちをしめさないと"
-	cont "ふねはぜんぜん"
-	cont "すすめないのよ。"
+	cont "ふねはぜんぜんすす"
+	cont "めないのよ。"
 	done
 
 OlivineCityStandingYoungsterPokegearText:
-	text "それって……"
+	text "それ<TM><……>"
 	line "ポケギアじゃない？"
-	cont "わあ、かっこいいな！"
+	cont "わあかっこいいな！"
 	done
 
 OlivineCityStandingYoungsterPokedexText:
-	text "うわあ、ずかんを"
-	line "もってるんだね！"
+	text "うわあずかんを"
+	line "持<TM>るんだね！"
 
 	para "すごいなあ！"
 	done
 
 OlivineCitySailor2Text:
-	text "うみはいいなあ！"
+	text "海はいいなあ！"
 
-	para "うみにしずむゆうひ"
-	line "は"
-	cont "みとれちゃうよな！"
+	para "海にしずむゆうひは"
+	line "みとれちゃうよな！"
 
-	para "いっしょにうたおう！"
-	cont "ヨーホー！"
+	para "いっしょにうた"
+	line "おう！ヨーホー！"
 	cont "なみをこえ…"
 	done
 
 OlivineCitySignText:
 	text "アサギシティ"
 
-	para "がいこくに一番"
-	line "ちかいみなとまち"
+	para "がいこくに一番近い"
+	line "港まち"
 	done
 
 OlivineCityPortSignText:
 	text "アサギこう"
-	line "こうそくせんのりば"
+	line "高速船のりば"
 	done
 
 OlivineGymSignText:
-	text "アサギシティジム"
-	line "リーダー:ミカン"
+	text "アサギシティ"
+	line "ジムリーダー："
+	cont "ミカン"
 
-	para "てっぺきのガードガ"
-	line "ール"
+	para "てっぺきの"
+	line "ガードガール"
 	done
 
 OlivineLighthouseSignText:
-	text "アサギのとうだい"
-	line "かがやくとうだい"
+	text "アサギのとうだいか"
+	line "がやくとうだい"
 	done
 
 OlivineCityBattleTowerSignText:
-	text "このさきバトルタワ"
-	line "ー"
+	text "このさき"
+	line "バトルタワー"
 	cont "オープンちゅう！"
 	done
 
 OlivineCityBattleTowerSignText_NotYetOpen: ; unreferenced
 ; originally shown when the Battle Tower was closed
-	text "このさきバトルタワ"
-	line "ー"
+	text "このさき"
+	line "バトルタワー"
 	done
 
 OlivineCity_MapEvents:

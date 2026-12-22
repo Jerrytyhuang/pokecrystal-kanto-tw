@@ -148,136 +148,121 @@ RuinsOfAlphOutsidePlayerEnterLabMovement:
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "ん？ それは"
-	line "ポケモンずかん"
-	cont "か？"
-	cont "みせて くれないか？"
+	text "ん？それは"
+	line "<POKEMON>ずかんか？"
+	cont "見せてくれないか？"
 
-	para "いろんな"
-	line "ポケモンが"
-	cont "いるんだ なあ。"
+	para "いろんな<POKEMON>が"
+	line "いるんだなあ。"
 
-	para "ん？ これはなんだ？"
+	para "ん？これはなんだ？"
 
-	para "この ポケモンは"
+	para "この<POKEMON>は"
 	line "なんだ？"
 
-	para "いせきの かべの"
-	line "もじに にてるぞ。"
+	para "いせきのかべのも"
+	line "じににてるぞ。"
 
-	para "もし 本当に"
-	line "ポケモン なら"
-	cont "もっと いるはずだ。"
+	para "もし本当に<POKEMON>"
+	line "ならもっといるは"
+	cont "ずだ。"
 
 	para "ずかんを"
-	line "バージョン"
-	cont "アップ してやろう。"
-	cont "ついて こい。"
+	line "バージョンアップ"
+	cont "してやろう。"
+	cont "ついてこい。"
 	done
 
 SuperNerdStanSeenText:
-	text "なんだ？"
-	line "研究 ちゅうだ"
-	cont "じゃま するな！"
+	text "なんだ？研究ちゅう"
+	line "だじゃまするな！"
 	done
 
 SuperNerdStanBeatenText:
-	text "すまない…"
-	line "すすま なくて"
-	cont "イライラ"
-	cont "してたんだ。"
+	text "すまない…すすまな"
+	line "くてイライラしてた"
+	cont "んだ。"
 	done
 
 SuperNerdStanAfterBattleText:
-	text "この いせきは"
-	line "1500ねんまえ"
-	cont "らしい。"
+	text "このいせきは1500"
+	line "ねんまえらしい。"
 
-	para "だれが つくったか"
-	line "わからない。"
+	para "だれが作<KOUGEKI>かわか"
+	line "らない。"
 
-	para "ポケモンの"
-	line "せきぞうの"
-	cont "いみも まったく"
-	cont "わからない んだ。"
+	para "<POKEMON>のせきぞう"
+	line "のいみもま<KOUGEKI>くわ"
+	cont "からないんだ。"
 
-	para "すべてが なぞ だ…"
+	para "すべてがなぞだ…"
 	done
 
 PsychicNathanSeenText:
-	text "うーん… 不思議な"
-	line "場所 だ。"
+	text "うーん…不思議な"
+	line "場所だ。"
 	done
 
 PsychicNathanBeatenText:
-	text "……"
+	text "<……>"
 	done
 
 PsychicNathanAfterBattleText:
-	text "ここで かんがえる"
-	line "のが"
-	cont "すき なんだ。"
+	text "ここで考えるのが"
+	line "すきなんだ。"
 	done
 
 RuinsOfAlphOutsideMysteryChamberSignText:
-	text "なぞの せきばんし"
-	line "つ"
+	text "なぞのせきばんしつ"
 	done
 
 RuinsOfAlphSignText:
-	text "アルフの いせき"
-	line "ようこそ"
+	text "アルフのいせきよ"
+	line "うこそ"
 	done
 
 RuinsOfAlphResearchCenterSignText:
-	text "アルフの いせき"
-	line "研究所"
+	text "アルフのいせ"
+	line "危険きゅうじょ"
 
-	para "アルフの いせきの"
-	line "けんい が"
-	cont "そろってる"
+	para "アルフのいせきの"
+	line "けんいがそろ<TM>る"
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "いせきを"
-	line "しらべてたら"
-	cont "なんだか へんな"
-	cont "けはいが"
-	cont "したんだ。"
+	text "いせきをしらべてた"
+	line "らなんだかへんなけ"
+	cont "はいがしたんだ。"
 
-	para "みんな こわくなっ"
-	line "て"
-	cont "にげて きたよ。"
+	para "みんなこわくな<TM>"
+	line "にげてきたよ。"
 
-	para "きみも きをつけて"
-	line "ね。"
+	para "きみもきをつけ"
+	line "てね。"
 	done
 
 RuinsOfAlphOutsideFisherText2:
-	text "おおきな 秘密が"
-	line "かくれて いるぞ！"
+	text "大きな秘密がか"
+	line "くれ<WATASHI>ぞ！"
 
-	para "…たぶん な…"
+	para "…たぶんな…"
 	done
 
 RuinsOfAlphOutsideYoungster1Text:
-	text "アンノーンは"
-	line "たくさん"
-	cont "種類が あるから"
-	cont "あんごうに"
-	cont "使うぞ。"
+	text "アンノーンはたくさ"
+	line "ん種類があるからあ"
+	cont "んごうに使うぞ。"
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "エー……エイチ……"
-	line "イー……"
-	cont "エー… ディー…"
-	cont "うーん…"
+	text "エー<……>エイチ<……>"
+	line "イー<……>エー…"
+	cont "ディー…うーん…"
 
 	para "なんだ？"
 
-	para "この あんごうを"
-	line "といて るんだ！"
+	para "このあんごうをと"
+	line "いてるんだ！"
 	done
 
 RuinsOfAlphOutside_MapEvents:

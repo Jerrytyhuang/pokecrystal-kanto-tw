@@ -132,41 +132,41 @@ Route41HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 SwimmermCharlieSeenText:
-	text "ここは あたたかく"
-	line "て"
-	cont "いい きぶん だわ。"
+	text "ここいらの海は"
+	line "暖かいからだも"
+	cont "ほぐれていいか"
+	cont "んじだちょっと"
+	cont "相手してやろう！"
 
 	para "いいよ、相手に"
-	line "なって あげる！"
+	line "な<TM> あげる！"
 	done
 
 SwimmermCharlieBeatenText:
-	text "うわ！ ゆびが"
-	line "ふやけ ちゃった！"
+	text "ふふやけた<……>"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "うみに うかんでる"
-	line "と"
-	cont "リラックスするでし"
-	cont "ょ？"
+	text "こうや<TM>うかんで"
+	line "るとここちいいよな"
 	done
 
 SwimmermGeorgeSeenText:
-	text "つかれ ちゃった。"
-	line "かったら"
-	cont "ポケモンに"
-	cont "のせて もらおうか"
-	cont "な。"
+	text "ちょっとつかれて"
+	line "きたぼくがか<KOUGEKI>ら"
+	cont "きみの<POKEMON>をか"
+	cont "してくれない？"
 	done
 
 SwimmermGeorgeBeatenText:
-	text "ふう、ふう…"
+	text "はあはあ"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "タンバは"
-	line "まだとおいな。"
+	text "タンバまで遠いなあ"
+	line "アサギにもどるのも"
+	cont "つらそうだしどうし"
+	cont "ようかな？"
 
 	para "アサギへ"
 	line "もどるのも"
@@ -176,27 +176,29 @@ SwimmermGeorgeAfterBattleText:
 	done
 
 SwimmermBerkeSeenText:
-	text "うずまきに"
-	line "かこまれた"
-	cont "しまが みえるか？"
+	text "うずでかこまれたし"
+	line "ま秘密があるとおも"
+	cont "わんか？"
 
 	para "きっと なにか"
 	line "秘密が あるぞ！"
 	done
 
 SwimmermBerkeBeatenText:
-	text "つよさの 秘密は"
-	line "いったい なんだ？"
+	text "きみの強さきっと"
+	line "秘密があるー！"
 	done
 
 SwimmermBerkeAfterBattleText:
-	text "あらしの よる…"
-	line "のこと だ…"
+	text "あらしの夜のは"
+	line "なしだ"
 
-	para "おおきな"
-	line "ポケモンが"
-	cont "しまから"
-	cont "とびだした。"
+	para "うずまきじまから"
+	line "大きな<POKEMON>が"
+	cont "ぎんいろのはねを"
+	cont "ちらしながらとんで"
+	cont "い<KOUGEKI>のみたこと"
+	cont "あるよ"
 
 	para "ぎんいろの"
 	line "つばさから"
@@ -205,107 +207,111 @@ SwimmermBerkeAfterBattleText:
 	done
 
 SwimmermKirkSeenText:
-	text "ここは なみが"
-	line "たかい。"
+	text "この海はなみがは"
+	line "げしくて泳いでても"
+	cont "つかれちゃうよ"
 
 	para "泳ぐと すぐ"
 	line "つかれる ぞ。"
 	done
 
 SwimmermKirkBeatenText:
-	text "つかれ はてた！"
+	text "ばばてた"
 	done
 
 SwimmermKirkAfterBattleText:
-	text "ながれが つよくて"
-	line "あの しまには"
-	cont "およげ ないぞ。"
+	text "しおのながれにじゃ"
+	line "まされてあのしまに"
+	cont "たどりつけないんだ"
 	done
 
 SwimmermMathewSeenText:
-	text "うずまきじまの"
-	line "秘密を さがしに？"
+	text "きみもうずまきじ"
+	line "まの秘密をさぐりに"
+	cont "きたのか？"
 	done
 
 SwimmermMathewBeatenText:
-	text "おお、スタミナが"
-	line "すごい な！"
+	text "ううてごわい"
 	done
 
 SwimmermMathewAfterBattleText:
 	text "うずまきじまの"
-	line "秘密 だけど…"
+	line "秘密<……>とりあえず"
+	cont "中はまっくらだ！"
 
 	para "なかは まっくら"
 	line "ぞ！"
 	done
 
 SwimmerfKayleeSeenText:
-	text "うずまきじまへ"
-	line "むかって"
-	cont "いるんだ。"
+	text "友達といっしょに"
+	line "うずまきじまを"
+	cont "探検するの！"
 
 	para "友達と 探検"
 	line "するんだよ。"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "そうやって 戦う"
-	line "のか？"
+	text "ふーんそうなんだ"
 	done
 
 SwimmerfKayleeAfterBattleText:
 	text "うずまきじまの"
-	line "おくに"
-	cont "おおきな"
-	cont "ポケモンが"
-	cont "いる らしいよ。"
+	line "ちかにはおっきな"
+	cont "<POKEMON>がいる"
+	cont "らしいけどどんな"
+	cont "<POKEMON>かしら？"
 
-	para "どんな ポケモンか"
+	para "どんな <POKEMON>か"
 	line "きに なるなあ。"
 	done
 
 SwimmerfSusieSeenText:
-	text "ポケモンに"
-	line "のるすがた"
-	cont "とっても"
-	cont "エレガント"
-	cont "ね。"
+	text "あら？<POKEMON>に"
+	line "の<TM>なんだか"
+	cont "ゆうがですわね"
 	done
 
 SwimmerfSusieBeatenText:
-	text "ぼろまけ だわ。"
-	line "……"
+	text "がっかりですわ"
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "昔 ラプラスに"
-	line "のった 男の子の"
-	cont "うたが あったよね。"
+	text "ラプラスにの<KOUGEKI>"
+	line "少年そんなうたな"
+	cont "か<KOUGEKI>かしら？"
 	done
 
 SwimmerfDeniseSeenText:
-	text "いい 天気で"
-	line "ぼーっと するぜ！"
+	text "いい天気なの"
+	line "よね<……>うっと"
+	cont "りしちゃう"
 	done
 
 SwimmerfDeniseBeatenText:
-	text "おおおお！"
+	text "やーん"
 	done
 
 SwimmerfDeniseAfterBattleText:
-	text "ひやけは はだに"
-	line "悪い からな。"
+	text "ひやけはおはだの"
+	line "てんてき"
 
-	para "でも ぬらないぞ。"
+	para "だから<TM>クりーム"
+	line "はぬ<TM>ないわうみ"
+	cont "がよごれちゃうもの"
 
 	para "うみを よごさない"
 	line "ぞ。"
 	done
 
 SwimmerfKaraSeenText:
-	text "つかれたら うみに"
-	line "うかんで やすめ。"
+	text "およぎながら休むと"
+	line "きはたちおよぎを"
+	cont "すればいいの"
+	cont "よつかれもとれて"
+	cont "元気いっぱい！"
 
 	para "いきを ととのえて"
 	line "体力を 回復"
@@ -313,32 +319,34 @@ SwimmerfKaraSeenText:
 	done
 
 SwimmerfKaraBeatenText:
-	text "おっ！ 体力が"
-	line "おれより あるな。"
+	text "もう！あなたのほう"
+	line "が元気いっぱいね！"
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "しまの おくから"
-	line "なきごえが"
-	cont "きこえたぞ"
+	text "そういえばしまの"
+	line "おくからなにかの"
+	cont "なきごえがきこえて"
+	cont "きたわ"
 	done
 
 SwimmerfWendySeenText:
-	text "よるになるとヒトデ"
-	line "マン"
-	cont "が かいめんちかく"
-	cont "に"
-	cont "あつまる んだ。"
+	text "夜になるとね"
+	line "ヒトデマンが"
+	cont "すいめん近くに"
+	cont "あつま<TM>くるのよ"
 	done
 
 SwimmerfWendyBeatenText:
-	text "あらまぁ…"
+	text "<……>あらあら"
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "ヒトデマンの"
-	line "むれが"
-	cont "ひかる ようすは、"
+	text "あつま<KOUGEKI>"
+	line "ヒトデマンいっ"
+	cont "せいに光だすの！"
+	cont "こわい暗いにきれい"
+	cont "だ<KOUGEKI>わ！"
 
 	para "こわい くらい"
 	line "きれい なのよ。"

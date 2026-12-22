@@ -139,78 +139,76 @@ GoldenrodDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
-	text "こんにちは。あら、"
-	line "その"
-	cont "ポケモン…"
+	text "いらっしゃいませ！"
 	done
 
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
-	text "よく なついて"
-	line "ますね。"
+	text "と<TM>もなついて"
+	line "るわねあなたたちの"
+	cont "コンビネーション"
+	cont "ならこのわざつか"
+	cont "いこなせそうね"
 	para "なかよしな 二人に"
-	line "ぴったりなわざマシ"
+	line "ぴ<KOUGEKI>りなわざマシ"
 	cont "ンよ！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
-	text "かわいい わね！"
-	para "いい わざマシンを"
-	line "おぼえさせてあげて"
-	cont "ね。"
+	text "かわいいわね！"
+	para "わざマシン使<TM>"
+	line "いいわざ教えてあげ"
+	cont "てね！"
 	done
 
 GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
-	text "ちょっと"
-	line "こわいかな…"
-	cont "この わざマシンな"
-	cont "んて"
-	cont "どう？"
+	text "なんだかめつきが"
+	line "悪いわねそんな"
+	cont "<POKEMON>にはこの"
+	cont "わざマシンどうか"
+	cont "しら？"
 	done
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
-	text "きっと ぴったりな"
-	line "わざマシンがあるわ"
-	cont "よ。"
+	text "きっとあなたの"
+	line "<POKEMON>にぴ<KOUGEKI>"
+	cont "りのわざマシンが"
+	cont "あるはずよ"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
-	text "不思議な"
-	line "おくりもの！"
-	para "ピッとする だけで"
-	line "プレゼントがもらえ"
-	cont "るよ"
+	text "不思議なおくりもの"
+	para "ピッ！"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
 	text "不思議なおくりもの"
-	line "は"
-	cont "ゲームボーイカラー"
-	cont "で"
-	cont "つかえます。"
 	done
 
 GoldenrodDeptStore5FLassText:
-	text "にち曜日 に"
-	line "お姉さんがポケモン"
-	cont "を"
-	cont "みに くるのよ。"
+	text "日曜日にくるおねー"
+	line "さん<POKEMON>のよう"
+	cont "すをみてわざマシン"
+	cont "をくれたりするのよ"
 	para "わざマシンもくれる"
 	line "こと"
 	cont "が あるのよ！"
 	done
 
 GoldenrodDeptStore5FPokefanMText:
-	text "交換したポケモン"
-	line "の"
-	cont "名前はかえられない。"
-	para "まえの トレーナー"
-	line "の"
-	cont "おもいがこもってる"
-	cont "の。"
+	text "ひとからもら<KOUGEKI>"
+	line "<POKEMON>はなまえを"
+	cont "かえることはで"
+	cont "きないよ"
+	para "名前をつけた人の"
+	line "気持ちがこめられて"
+	cont "いるからね"
 	done
 
 GoldenrodDeptStore5FDirectoryText:
-	text "きみの ポケモンを"
+	text "あなたごの"
+	line "みの<POKEMON>に"
+	cont "5かい<……>わざ"
+	cont "マシンコーナー"
 	para "5かい わざマシン"
 	line "コーナー"
 	done

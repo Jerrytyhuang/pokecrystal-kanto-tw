@@ -86,88 +86,89 @@ ViridianForestLeavingSign:
 	jumptext VFLeavingSignText
 
 VFYoungster1Text:
-	text "友だちとみんなで"
-	line "来たんだ！"
+	text "友達とみんなで"
+	line "きたんだ！"
 	para "みんなここで"
 	line "勝負してるんだぜ！"
 	done
 
 VFBugCatcher1SeenText:
-	text "おい！ポケモンだ！"
-	line "よし！"
-	cont "勝負しようぜ！"
+	text "おい！<POKEMON>だ！"
+	line "よし！勝負しよ"
+	cont "うぜ！"
 	done
 
 VFBugCatcher1BeatenText:
-	text "うそだろ！キャタ"
-	line "ピーじゃ無理だ"
+	text "うそだろ！"
+	line "キャタピーじゃ"
+	cont "むりだ"
 	done
 
 VFBugCatcher1AfterText:
-	text "しーっ！虫がにげて"
-	line "しまうだろ！"
+	text "しーっ！むしがに"
+	line "げてしまうだろ！"
 	done
 
 VFBugCatcher2SeenText:
-	text "よーし！トレーナー"
-	line "はサボってちゃダメ"
+	text "よーし！<TRAINER>"
+	line "はサボ<TM>ちゃダメ"
 	cont "なんだぜ！"
 	done
 
 VFBugCatcher2BeatenText:
-	text "あれ？ポケモンが"
+	text "あれ？<POKEMON>が"
 	line "みんなたおれたぞ！"
 	done
 
 VFBugCatcher2AfterText:
-	text "くそっ！もっと強い"
-	line "ポケモンつかまえ"
-	cont "よ！"
+	text "くそっ！もっと"
+	line "強い<POKEMON>つか"
+	cont "まえよ！"
 	done
 
 VFBugCatcher3SeenText:
-	text "おい、ちょっと待"
-	line "て！何を急いでるん"
-	cont "だ？"
+	text "おいちょっとまて！"
+	line "なんをいそいで"
+	cont "るんだ？"
 	done
 
 VFBugCatcher3BeatenText:
-	text "参ったぜ！"
-	line "お前強いんだな！"
+	text "まい<KOUGEKI>ぜ！おまえ"
+	line "強いんだな！"
 	done
 
 VFBugCatcher3AfterText:
-	text "地面に道具が落ちて"
+	text "地面に道具がおちて"
 	line "いることもあるぜ！"
-	para "おれも落とした物を"
-	line "探してるんだ！"
+	para "おれもおとしたもの"
+	line "を探してるんだ！"
 	done
 
 VFLassSeenText:
-	text "やあ、きみピカチュ"
-	line "ウ持ってる？"
+	text "やあきみピカチュウ"
+	line "持<TM>る？"
 	done
 
 VFLassBeatenText:
-	text "うそだろ、"
-	line "本当にいるのか？"
+	text "うそだろ本当に"
+	line "いるのか？"
 	done
 
 VFLassAfterText:
-	text "ずっと探してるけど"
-	line "ここではピカチュウ"
-	cont "が見つからないん"
-	cont "だ！"
+	text "ずっと探して"
+	line "るけどここでは"
+	cont "ピカチュウがみつか"
+	cont "らないんだ！"
 	done
 
 VFBugCatcher4SeenText:
-	text "最強を目指すんだ！"
-	line "絶対に負けないぜ！"
+	text "最強をめさすんだ！"
+	line "絶対にまけないぜ！"
 	done
 
 VFBugCatcher4BeatenText:
-	text "あんなにがんばった"
-	line "のに"
+	text "あんなにがん"
+	line "ば<KOUGEKI>のに"
 	done
 
 VFBugCatcher4AfterText:
@@ -178,53 +179,59 @@ VFBugCatcher4AfterText:
 	done
 
 VFYoungster2Text:
-	text "ボールがなくなって"
-	line "ポケモンがつかまえ"
-	cont "られないんだ！"
-	para "多めに持ってくる方"
-	line "がいいぞ！"
+	text "ボールがなくな<TM>"
+	line "<POKEMON>がつか"
+	cont "まえられないんだ！"
+	para "おおめに持<TM>くる"
+	line "かたがいいぞ！"
 	done
 
 VFTrainerTips1Text:
-	text "トレーナーへの助言"
+	text "<TRAINER>への"
+	line "じょげん"
 	para "勝負したくないなら"
 	line "草むらをさけろ！"
 	done
 
 VFAntidoteSignText:
-	text "毒になったら"
-	line "どくけしを使おう！"
-	para "フレンドリィショッ"
-	line "プで売っているぞ！"
+	text "どくにな<KOUGEKI>らどく"
+	line "けしをつかおう！"
+	para "フレンドリィ"
+	line "ショップでう<TM>い"
+	cont "るぞ！"
 	done
 
 VFTrainerTips2Text:
-	text "トレーナーへの助言"
-	para "パソコンからオーキ"
-	line "ド博士にれんらくす"
-	cont "るとずかんを評価し"
-	cont "てもらえるぞ！"
+	text "<TRAINER>への"
+	line "じょげん"
+	para "<PC>から"
+	line "オーキド博士に"
+	cont "れんらくするとずか"
+	cont "んをひょうかしても"
+	cont "らえるぞ！"
 	done
 
 VFTrainerTips3Text:
-	text "トレーナーへの助言"
-	para "人のポケモンをう"
-	line "ばってはいけない！"
-	para "野生のポケモンだけ"
+	text "<TRAINER>への"
+	line "じょげん"
+	para "人の<POKEMON>をう"
+	line "ば<TM>はいけない！"
+	para "野生の<POKEMON>だけ"
 	line "をつかまえよう！"
 	done
 
 VFTrainerTips4Text:
-	text "トレーナーへの助言"
-	para "つかまえる前にまず"
-	line "弱らせよう！"
-	para "元気なままだとにげ"
-	line "ることもあるぞ！"
+	text "<TRAINER>への"
+	line "じょげん"
+	para "つかまえるまえに"
+	line "まずよわらせよう！"
+	para "元気なままだとに"
+	line "げることもあるぞ！"
 	done
 
 VFLeavingSignText:
-	text "トキワの森出口"
-	para "この先ニビシティ"
+	text "トキワのもり出口"
+	para "このさきニビシティ"
 	done
 
 ViridianForest_MapEvents:

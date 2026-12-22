@@ -1,55 +1,50 @@
 ChadObservingWildText:
-	text "最近、野生の"
-	line "@"
+	text "最近野生の@"
 	text_ram wStringBuffer4
-	text "を観察"
-	cont "中。"
+	text "をかんさつちゅう。"
 
-	para "観察してると"
-	line "いろんなことが"
-	cont "わかるんだよ。"
+	para "かんさつしてると"
+	line "いろんなことがわか"
+	cont "るんだよ。"
 
-	para "オーキド博士みたい"
-	line "な研究者に早く"
-	cont "なりたいな。"
+	para "オーキド博士みた"
+	line "いな研究者にはや"
+	cont "くなりたいな。"
 	done
 
 ChadDefeatedMonText:
-	text "そうそう、こないだ"
-	line "野生のをたおした"
-	cont "よ。@"
+	text "そうそうこないだ"
+	line "野生のをたお"
+	cont "したよ。@"
 	text_ram wStringBuffer4
 	text "。"
 
-	para "毎日ちゃんと勉強"
-	line "してるから当然の"
-	cont "結果だね！"
+	para "毎日ちゃんと"
+	line "勉強してるからと"
+	cont "うぜんの結果だね！"
 	done
 
 ChadLostAMonText:
-	text "あとちょっとで"
-	line "つかまえられたのに"
-	cont "@"
+	text "あとちょっとでつか"
+	line "まえられたのに@"
 	text_ram wStringBuffer4
-	text "、"
-	cont "にげられちゃった。"
+	text "にげられちゃ<KOUGEKI>。"
 
-	para "よく観察したい"
-	line "@"
+	para "よくかんさつしたい@"
 	text_ram wStringBuffer4
-	text "だったの"
-	cont "にくやしいなあ……"
+	text "だ<KOUGEKI>のにくや"
+	line "しいなあ<……>"
 	done
 
 ChadBattleRematchText:
 	text "勝負しない？たまに"
-	line "戦わないとうでがな"
-	cont "まるからね。"
+	line "たたかわないとうで"
+	cont "がなまるからね。"
 
 	para "@"
 	text_ram wStringBuffer5
 	text_start
-	line "で待ってるよ！"
+	line "でま<TM>るよ！"
 	done
 
 ChadHangUpText:
@@ -57,140 +52,150 @@ ChadHangUpText:
 	done
 
 ChadBlueGossipText:
-	text "グリーン知ってる？"
+	text "グリーン知<TM>る？"
 
-	para "オーキド博士の孫で"
-	line "ポケモンリーグの"
-	cont "元チャンピオンさ！"
+	para "オーキド"
+	line "博士のまごで"
+	cont "<POKEMON>リーグのも"
+	cont "とチャンピオンさ！"
 
 	para "すごく強い"
-	line "トレーナーなんだ！"
+	line "<TRAINER>なんだ！"
 	done
 
 ChadDaisyGossipText:
-	text "オーキド博士には"
-	line "ナナミって孫がいる"
+	text "オーキド博士に"
+	line "はナナミ<TM>まご"
+	cont "がいる"
 
-	para "かのじょがそばにい"
-	line "るとどんなポケモン"
-	cont "も大人しくなるっ"
-	cont "て。"
+	para "かのじょがそばに"
+	line "いるとどんな"
+	cont "<POKEMON>も大人しく"
+	cont "なる<TM>。"
 	done
 
 ChadProfElmGossipText:
 	text "みんなウツギ博士の"
-	line "話をしてるよ。"
+	line "はなしをしてるよ。"
 
 	para "昔オーキド博士の"
-	line "助手だったんだって！"
+	line "すけてだ<KOUGEKI>ん"
+	cont "だ<TM>！"
 
 	para "すごいよね！ぼくも"
 	line "うらやましいな！"
 	done
 
 ChadProfOaksDreamGossipText:
-	text "オーキド博士の夢は"
-	line "かんぺきなずかんを"
-	cont "作ることなんだ。"
+	text "オーキド博士のゆめ"
+	line "はかんぺきなずかん"
+	cont "を作ることなんだ。"
 
-	para "手伝えるきみが"
-	line "うらやましいよ……"
+	para "てつだえるきみが"
+	line "うらやましいよ<……>"
 	done
 
 ChadKurtGossipText:
-	text "ボール職人の"
-	line "ガンテツ知ってる？"
+	text "ボールしょくにんの"
+	line "ガンテツ知<TM>る？"
 
-	para "オーキド博士とは"
-	line "昔からの親友さ。"
+	para "オーキド博士と"
+	line "は昔からのしんゆ"
+	cont "うさ。"
 
-	para "すごい人同士は"
+	para "すごいひとどうしは"
 	line "ひかれあうのかな！"
 	done
 
 ChadLeagueGossipText:
-	text "ポケモンリーグは"
-	line "チャンピオン目指す"
-	cont "人が集まる場所さ。"
+	text "<POKEMON>リーグは"
+	line "チャンピオンめさ"
+	cont "すひとがあつまる"
+	cont "場所さ。"
 
 	para "オーキド博士も"
-	line "リーグ本部の"
-	cont "相談役なんだって。"
+	line "リーグほんぶの"
+	cont "そうだんやくなん"
+	cont "だ<TM>。"
 
-	para "本当にえらい人"
+	para "本当にえらいひと"
 	line "だよね。"
 	done
 
 ChadPokemonTalkGossipText:
 	text "オーキド博士の"
-	line "ポケモン講座って"
-	cont "ラジオ人気だよね。"
+	line "<POKEMON>こうざ<TM>"
+	cont "ラジオにんきだ"
+	cont "よね。"
 
-	para "最初はことわる"
-	line "つもりだったらしい"
-	cont "んだけどね。"
+	para "最初はことわるつも"
+	line "りだ<KOUGEKI>らしいんだ"
+	cont "けどね。"
 
 	para "クルミのねばりで"
-	line "実現したんだって。"
+	line "じつげんしたん"
+	cont "だ<TM>。"
 
-	para "クルミには本当に"
-	line "感謝しないとね！"
+	para "クルミには本当にか"
+	line "んしゃしないとね！"
 	done
 
 ChadProfOakTrainerGossipText:
 	text "オーキド博士も昔は"
-	line "トレーナーだった。"
+	line "<TRAINER>だ<KOUGEKI>。"
 
 	para "でも勝負より"
-	line "ポケモンそのものに"
-	cont "興味を持った。"
+	line "<POKEMON>そのものに"
+	cont "興味を持<KOUGEKI>。"
 
-	para "それでトレーナーを"
+	para "それで<TRAINER>を"
 	line "やめて研究者に"
-	cont "なったんだって。"
+	cont "な<KOUGEKI>んだ<TM>。"
 	done
 
 ChadDaisyTeaGossipText:
-	text "オーキド博士には"
-	line "ナナミって孫がいる"
+	text "オーキド博士に"
+	line "はナナミ<TM>まご"
+	cont "がいる"
 
-	para "毎日午後三じに"
-	line "お茶を飲むらしい。"
-	cont "一時間ほどね。"
+	para "毎日ごごさんじにお"
+	line "ちゃをのむらしい。"
+	cont "いち時間ほどね。"
 
 	para "ぼくもいっしょにお"
-	line "茶して博士の話を聞"
-	cont "きたいなあ。"
+	line "ちゃして博士のはな"
+	cont "しをききたいなあ。"
 	done
 
 ChadProfOakTravelingGossipText:
-	text "オーキド博士は昔"
-	line "世界中を旅して"
-	cont "回ったんだって。"
+	text "オーキド博士は"
+	line "昔せかいちゅうを"
+	cont "たびしてまわ<KOUGEKI>ん"
+	cont "だ<TM>。"
 
-	para "旅のあいだに"
-	line "たくさんの知識を"
-	cont "身につけたんだね。"
+	para "たびのあいだに"
+	line "たくさんのちしきを"
+	cont "みにつけたんだね。"
 
-	para "いいな……ぼくも"
-	line "旅して見聞を"
-	cont "広めたいなあ……"
+	para "いいな<……>ぼくも"
+	line "たびしてけんぶんを"
+	cont "ひろめたいなあ<……>"
 	done
 
 ChadGoingToStudyHardText:
 	text "もっと勉強して"
 	line "オーキド博士の"
-	cont "助手になるんだ！"
+	cont "じょてになるんだ！"
 	done
 
 ChadReminderText:
-	text "勝負の約束"
-	line "おぼえてるかい？"
+	text "勝負の約束覚えてる"
+	line "かい？"
 
 	para "場所は@"
 	text_ram wStringBuffer5
 	text "。"
 
 	para "はやくおいでよ。"
-	line "待ってるからね。"
+	line "ま<TM>るからね。"
 	done

@@ -40,45 +40,44 @@ GoldenrodDeptStore2FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodDeptStore2FUnusedText1: ; unreferenced
-	text "ポケモンにもたせる"
+	text "<POKEMON>にもたせる"
 	line "道具をうるんだ。"
-	para "おまけだから"
-	line "もたせてみてね。"
+	para "おまけだからも"
+	line "たせてみてね。"
 	done
 
 GoldenrodDeptStore2FUnusedText2: ; unreferenced
 	text "道具をもたせると"
-	line "新しいせんじゅつ"
-	cont "がうまれそうだね。"
-	cont "ポケギアの電話"
+	line "新しいせんじゅつが"
+	cont "うまれそうだね。"
+	cont "ポケギアのでんわ"
 	done
 
 GoldenrodDeptStore2FYoungsterText:
-	text "ちょうは10けん"
-	line "しかはいらないんだ。"
-	para "だれの番号を"
-	line "のこすかまようなあ。"
+	text "ちょうは10けんしか"
+	line "はいらないんだ。"
+	para "だれの番号をの"
+	line "こすかまようなあ。"
 	done
 
 GoldenrodDeptStore2FCooltrainerFText:
 	text "ゲームコーナーで"
-	line "ケーシィをもらって"
-	cont "いいあいぼうなんだ！"
+	line "ケーシィをも"
+	cont "ら<TM>いいあいぼう"
+	cont "なんだ！"
 	done
 
 GoldenrodDeptStore2FGentlemanText:
-	text "このデパートを見る"
-	line "と"
-	cont "コガネはおおまちだ"
-	cont "と"
-	cont "おもうよ。"
-	para "ほかのまちとは"
-	line "しなぞろえがちがう。"
+	text "このデパートを"
+	line "みるとコガネはおお"
+	cont "まちだと思うよ。"
+	para "ほかのまちとはしな"
+	line "ぞろえがちがう。"
 	done
 
 GoldenrodDeptStore2FDirectoryText:
 	text "たびのとも"
-	para "2階 トレーナーズ"
+	para "2エフ<TRAINER>ズ"
 	done
 
 GoldenrodDeptStore2F_MapEvents:

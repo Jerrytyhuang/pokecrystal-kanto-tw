@@ -25,7 +25,7 @@ RuinsOfAlphAerodactylItemRoomAncientReplica:
 	jumptext RuinsOfAlphAerodactylItemRoomAncientReplicaText
 
 RuinsOfAlphAerodactylItemRoomAncientReplicaText:
-	text "こだいポケモンの"
+	text "こだい<POKEMON>の"
 	line "レプリカだ。"
 	done
 

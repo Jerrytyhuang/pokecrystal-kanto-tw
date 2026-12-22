@@ -321,7 +321,7 @@ RazorWindDescription:
 
 SwordsDanceDescription:
 	db   "戦いのまいをおどり"
-	next "こうげきを大きくア@"
+	next "こうげき大きくUP@"
 
 CutDescription:
 	db   "ツメやカマで"
@@ -396,8 +396,8 @@ HornDrillDescription:
 	next "いちげきひっさつ。@"
 
 TackleDescription:
-	db   "体全体で"
-	next "ぶ使っていく。@"
+	db   "体全体で相手に"
+	next "ぶつかっていく。@"
 
 BodySlamDescription:
 	db   "体でのしかかる。と"
@@ -468,16 +468,16 @@ DisableDescription:
 	next "技をふうじる。@"
 
 AcidDescription:
-	db   "ようかいえき。とき"
-	next "ど希望ぎょを下げる@"
+	db   "ようかいえき。まれ"
+	next "にぼうぎょを下げる@"
 
 EmberDescription:
-	db   "小さなほのおをは"
-	next "く。まれにやけどに@"
+	db   "小さなほのおをはく"
+	next "まれにやけどにする@"
 
 FlamethrowerDescription:
-	db   "激しいほのおをは"
-	next "く。まれにやけどに@"
+	db   "激しいほのおをはく"
+	next "まれにやけどにする@"
 
 MistDescription:
 	db   "白いきりで能力を"
@@ -512,8 +512,8 @@ BubblebeamDescription:
 	next "きどき素早さ下げ。@"
 
 AuroraBeamDescription:
-	db   "にじいろの光線。ま"
-	next "れにこうげきを下げ@"
+	db   "にじいろの光線。"
+	next "まれにこうげき下げ@"
 
 HyperBeamDescription:
 	db   "強力なこうげきだが"
@@ -628,8 +628,8 @@ FissureDescription:
 	next "いちげきひっさつ。@"
 
 DigDescription:
-	db   "1ターンであなほり2"
-	next "ターン目でこうげき@"
+	db   "1ターンあなほり次"
+	next "ターンでこうげき。@"
 
 ToxicDescription:
 	db   "もうどくにして"
@@ -712,8 +712,8 @@ DefenseCurlDescription:
 	next "ぼうぎょを上げる。@"
 
 BarrierDescription:
-	db   "バリアーをはってぼ"
-	next "うぎょ大きくアップ@"
+	db   "バリアーをはって"
+	next "ぼうぎょ大きくUP@"
 
 LightScreenDescription:
 	db   "光のカベをはり"
@@ -861,7 +861,7 @@ FlashDescription:
 
 PsywaveDescription:
 	db   "念力の波でこうげき"
-	next "。いりょくは毎回変@"
+	next "いりょくは毎回変化@"
 
 SplashDescription:
 	db   "はねるだけで"
@@ -924,8 +924,8 @@ SubstituteDescription:
 	next "みがわりを作る。@"
 
 StruggleDescription:
-	db   "ピーピーがなくなる"
-	next "とくり出す技。@"
+	db   "PPがなくなると"
+	next "自動で出る技。@"
 
 SketchDescription:
 	db   "相手の技を"
@@ -952,8 +952,8 @@ NightmareDescription:
 	next "毎ターンダメージ。@"
 
 FlameWheelDescription:
-	db   "ほのおをまといとつ"
-	next "げき。まれにやけど@"
+	db   "ほのおでとつげき。"
+	next "まれにやけどにする@"
 
 SnoreDescription:
 	db   "ねているときだけ"
@@ -984,8 +984,8 @@ ReversalDescription:
 	next "いりょくが上がる。@"
 
 SpiteDescription:
-	db   "直前の相手の技の"
-	next "ピーピーを減らす。@"
+	db   "相手の技のPPを"
+	next "減らす。@"
 
 PowderSnowDescription:
 	db   "こなゆきをふく。"
@@ -1148,8 +1148,8 @@ PainSplitDescription:
 	next "たして半分にする。@"
 
 SacredFireDescription:
-	db   "聖なるほのおでこう"
-	next "げき。まれにやけど@"
+	db   "聖なるほのおの技。"
+	next "まれにやけどにする@"
 
 MagnitudeDescription:
 	db   "じしんをおこす。い"
@@ -1188,12 +1188,12 @@ SweetScentDescription:
 	next "かいひ率を下げる。@"
 
 IronTailDescription:
-	db   "鋼のおで打つ。とき"
-	next "ど希望ぎょを下げる@"
+	db   "鋼のおで打つ。まれ"
+	next "にぼうぎょを下げる@"
 
 MetalClawDescription:
-	db   "鋼のツメでかく。ま"
-	next "れにこうげきを上げ@"
+	db   "鋼のツメでかく。"
+	next "まれにこうげき上げ@"
 
 VitalThrowDescription:
 	db   "こうこうになるがこ"
@@ -1245,7 +1245,7 @@ PsychUpDescription:
 
 ExtremespeedDescription:
 	db   "しんそくでとつげき"
-	next "。必ず先制こうげき@"
+	next "必ず先制こうげき。@"
 
 AncientpowerDescription:
 	db   "原始の力。ときどき"
@@ -1261,7 +1261,7 @@ FutureSightDescription:
 
 RockSmashDescription:
 	db   "岩をくだくこぶし。"
-	next "ときど希望ぎょを下@"
+	next "たまにぼうぎょ下げ@"
 
 WhirlpoolDescription:
 	db   "うずの中に相手を"

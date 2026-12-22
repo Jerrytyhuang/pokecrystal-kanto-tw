@@ -72,13 +72,13 @@ Seafoam1FG1StaticBoulderScript:
 
 
 Seafoam1FG1BoulderFellText:
-	text "いわが あなに"
+	text "いわがあなに"
 	line "おちた！"
 	done
 
 Seafoam1FG1StaticBoulderText:
-	text "いわが みずの"
-	line "ながれを とめた。"
+	text "いわが水のながれを"
+	line "とめた。"
 	done
 SeafoamIslands1FGen1_MapEvents:
 	db 0, 0 ; filler

@@ -10,9 +10,9 @@ CeruleanGymBadgeSpeechHousePokefanMScript:
 	jumptextfaceplayer CeruleanGymBadgeSpeechHousePokefanMText
 
 CeruleanGymBadgeSpeechHousePokefanMText:
-	text "カントーのジムバッ"
-	line "ジ"
-	cont "を集めているのかい？"
+	text "カントーの"
+	line "ジムバッジあつめ"
+	cont "てる？"
 	done
 
 CeruleanGymBadgeSpeechHouse_MapEvents:

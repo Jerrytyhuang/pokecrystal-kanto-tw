@@ -35,19 +35,20 @@ Route17Route18GateCannotPassMovement:
 
 Route17Route18GateOfficerText:
 	text "サイクリングロード"
-	line "さかのぼり ぐち"
+	line "さかのぼりぐち"
 	done
 
 Route17Route18GateCannotPassText:
-	text "まって！ 自転車"
-	line "もって ないのか？"
+	text "ま<TM>！"
+	line "自転車持<TM>ない"
+	cont "のか？"
 
-	para "さきは サイクリン"
-	line "グ"
-	cont "ロード だぞ。"
+	para "さきは"
+	line "サイクリングロード"
+	cont "だぞ。"
 
-	para "自転車が ないと"
-	line "とおれない ぞ。"
+	para "自転車がないと"
+	line "通れないぞ。"
 	done
 
 Route17Route18Gate_MapEvents:

@@ -1,4 +1,4 @@
-	db "今日あく@" ; species name
+	db "きょうあく@" ; species name
 	dw 65, 2350 ; height (dm), weight (hg)
 
 	db   "あらそいがおこるた"

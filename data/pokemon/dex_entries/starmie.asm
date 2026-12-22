@@ -6,5 +6,5 @@
 	next "はるか宇宙へ向けて"
 
 	page "不思議な電波を"
-	next "絶えず発信している"
-	next "といわれている。@"
+	next "絶えず発信し<WATASHI>"
+	next "といわれ<WATASHI>。@"

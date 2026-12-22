@@ -2,72 +2,66 @@ TiffanyMonIsAdorableText:
 	text "あたしの@"
 	text_ram wStringBuffer4
 	text_start
-	line "とってもかわいいっ"
-	cont "ておもわない？"
+	line "と<TM>もかわい"
+	line "い<TM>おもわない？"
 
 	para "いっしょにねてる"
-	line "の。ふわふわあった"
-	cont "かいの！"
+	line "の。ふわふわあっ"
+	cont "高いの！"
 	done
 
 TiffanyDefeatedMonText:
-	text "ねえねえ、さっき"
-	line "野生の"
-	cont "@"
+	text "ねえねえさっき"
+	line "野生の@"
 	text_ram wStringBuffer4
-	text "……"
+	text "<……>"
 
 	para "にピッピがやられそ"
-	line "うになったのよ！"
+	line "うにな<KOUGEKI>のよ！"
 
 	para "ひどくない？"
 
-	para "あのいやな"
-	line "@"
+	para "あのいやな@"
 	text_ram wStringBuffer4
-	text "だいきら"
-	cont "い！"
+	text "だいきらい！"
 	done
 
 TiffanyLostAMonText:
-	text "ねえねえ、さっき"
-	line "野生の"
-	cont "@"
+	text "ねえねえさっき"
+	line "野生の@"
 	text_ram wStringBuffer4
-	text "……"
+	text "<……>"
 
-	para "にあってピッピが"
-	line "おびえ宝いそいで"
+	para "にあ<TM>ピッピがお"
+	line "びえたからいそいで"
 	cont "にげだしたのよ！"
 
 	para "ピッピはちゃんと"
-	line "守ってあげたいの。"
+	line "守<TM>あげたいの。"
 	done
 
 TiffanyBattleRematchText:
-	text "びっくりするかもだ"
-	line "けど勝負してみな"
+	text "びっくりするかも"
+	line "だけど勝負してみな"
 	cont "い？どうかな？"
 
-	para "ピッピといっしょに"
-	line "@"
+	para "ピッピといっしょに@"
 	text_ram wStringBuffer5
-	text "でまって"
-	cont "る。"
+	text "でま<TM>る。"
 	done
 
 TiffanyItsAwfulText:
 	text_ram wStringBuffer4
 	text "！"
 
-	para "たいへん！ピッピが"
-	line "もう……"
+	para "大変！ピッピがも"
+	line "う<……>"
 
-	para "えっ？<PLAY_G>な"
-	line "の？"
+	para "えっ？<PLAY_G>"
+	line "なの？"
 
-	para "あ、ごめんね！"
-	line "あわてちゃって……"
+	para "あごめんね！"
+	line "あわてちゃ<TM><……>"
 	cont "またね！バイバイ！"
 	done
 
@@ -78,10 +72,10 @@ TiffanyHangUpText:
 TiffanyFoundItemText:
 	text "コガネひゃっかてん"
 	line "でピンクのリボンを"
-	cont "かったんだ。"
+	cont "か<KOUGEKI>んだ。"
 
-	para "かいすぎちゃっ宝"
-	line "ひとつあげるね！"
+	para "かいすぎちゃ<KOUGEKI>か"
+	line "らひとつあげるね！"
 
 	para "@"
 	text_ram wStringBuffer5
@@ -90,34 +84,32 @@ TiffanyFoundItemText:
 	done
 
 TiffanyNoItemText:
-	text "ピッピをおめかし"
-	line "するのがだいすき！"
+	text "ピッピをおめかしす"
+	line "るのがだいすき！"
 	done
 
 TiffanyAsleepText:
-	text "どうしたの？こられ"
-	line "ないのかな？"
+	text "どうしたの？"
+	line "こられないのかな？"
 
-	para "ピッピねちゃって"
-	line "おこせるかどうか"
-	cont "わからないの……"
+	para "ピッピねちゃ<TM>お"
+	line "こせるかどうかわか"
+	cont "らないの<……>"
 
-	para "はやくきてね"
-	line "@"
+	para "はやくきてね@"
 	text_ram wStringBuffer5
 	text "でね！"
 	done
 
 TiffanyHurryText:
-	text "どうしたの？こられ"
-	line "ないのかな？"
+	text "どうしたの？"
+	line "こられないのかな？"
 
-	para "あなたのピッピにも"
-	line "きっとにあうとおも"
-	cont "う。"
+	para "あなたのピッピに"
+	line "もきっとにあうと"
+	cont "思う。"
 
-	para "はやくきてね"
-	line "@"
+	para "はやくきてね@"
 	text_ram wStringBuffer5
 	text "でね！"
 	done

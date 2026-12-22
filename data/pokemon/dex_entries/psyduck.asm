@@ -1,7 +1,7 @@
 	db "あひる@" ; species name
 	dw 8, 196 ; height (dm), weight (hg)
 
-	db   "いつもねむっている"
+	db   "いつもねむっ<WATASHI>"
 	next "脳のさいぼうがたま"
 	next "たま目覚めたときに"
 

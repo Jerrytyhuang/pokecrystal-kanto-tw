@@ -11,12 +11,18 @@ Route2GateScientistScript:
 	jumptextfaceplayer Route2GateScientistText
 
 Route2GateScientistText:
-	text "きみは<PLAYER>か？"
+	text "あなたが"
+	line "<PLAY_G>？"
 
-	para "オーキド博士の"
-	line "助手だよ。"
+	para "オーキド博士のじょ"
+	line "しゅをし<WATASHI>も"
+	cont "のです"
 
-	para "ここに来るとはね。"
+	para "もうここまで"
+	line "きていたんですね！"
+	cont "オーキド博士の"
+	cont "研究所はこの近くの"
+	cont "マサラタウンですよ"
 
 	para "博士の研究所は"
 	line "すぐ近くの"

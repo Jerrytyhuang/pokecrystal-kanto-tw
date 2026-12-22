@@ -62,27 +62,32 @@ ViridianGymStatue:
 	jumpstd GymStatue2Script
 
 LeaderBlueBeforeText:
-	text "グリーン:よう！"
-	line "ついにここまで来た"
-	cont "か"
+	text "グりーン「よお"
+	line "きたな"
 
-	para "グレン島では"
-	line "気乗りがしなかった"
-	cont "が"
+	para "グレンじゃちょっと"
+	line "ナーバスにな<KOUGEKI>け"
+	cont "どいまはむしょうに"
+	cont "た高いたいきぶん"
+	cont "だぜ！"
 
-	para "今は戦う準備が"
-	line "バッチリできてるぜ！"
+	para "<……><……><……>"
 
-	para "……"
+	para "おまえがジョウトの"
+	line "ジムを全部せいは"
+	cont "した<TM>？"
 
-	para "ジョウトのジムを"
-	line "全部せいはしたって？"
+	para "ジョウトのレべルが"
+	line "ひくいんじゃねえ"
+	cont "のか？"
 
-	para "ふん！ジョウトの"
-	line "ジムもたいした"
-	cont "ことないな。"
+	para "まあいいさたたかえ"
+	line "ばわかることだおま"
+	cont "えの実力がホンモノ"
+	cont "かどうかはな！"
 
-	para "悪く思うなよ、"
+	para "いくぜ！ジョウトの"
+	line "チャンピオン！"
 
 	para "実力があるか"
 	line "勝負で確かめて"
@@ -93,56 +98,65 @@ LeaderBlueBeforeText:
 	done
 
 LeaderBlueWinText:
-	text "グリーン:なんだと？"
+	text "グりーン「バカ"
+	line "なっ！"
 
-	para "このおれが"
-	line "負けるなんて…"
+	para "オレがこんなヤツに"
+	line "負けるなんてっ！！"
 
-	para "……"
+	para "<……><……><……><……>"
+	line "ちっしょうがねえ"
+	cont "ほらグりーンバッジ"
+	cont "だおまえにやるよ！"
 
 	para "ちっ、仕方ない…"
-	line "持ってけーー"
+	line "持<TM>けーー"
 	cont "グリーンバッジだ。"
 	done
 
 Text_ReceivedEarthBadge:
 	text "<PLAYER>は"
-	line "グリーンバッジ入手！"
+	line "グりーンからグ"
+	cont "りーンバッジをも"
+	cont "ら<KOUGEKI>！"
 	done
 
 LeaderBlueAfterText:
-	text "グリーン:……"
+	text "グりーン"
+	line "「<……><……><……>"
 
-	para "おれのみこみちがい"
-	line "だ。"
-	cont "確かにうでのある"
-	cont "トレーナーだな。"
+	para "オレが町が<TM>た"
+	line "よおまえはほんもの"
+	cont "だよ強い<TRAINER>"
+	cont "だ！すなおにみと"
+	cont "めるぜ！"
 
-	para "だがいつか必ず"
-	line "お前をたおしてやる！"
+	para "だがな！忘れるな！"
 
-	para "忘れるなよ！"
+	para "いつかオレがおまえ"
+	line "をたおすからなっ！"
 	done
 
 LeaderBlueEpilogueText:
-	text "グリーン:いいか。"
+	text "グりーン「いいか！"
 
-	para "おれがたおすまで"
-	line "他のやつに負けんじ"
-	cont "ゃ"
-	cont "ねえぞ！わかったな？"
+	para "オレがたおすまで負"
+	line "けるんじゃねーぞ！"
 	done
 
 ViridianGymGuideText:
-	text "よう未来の王者！"
+	text "おーす！みらいの"
+	line "チャンピオン！ちょ"
+	cont "うしはどうだい？こ"
+	cont "うちょうそうだな！"
 
-	para "調子はどうだ？"
-	line "絶好調みたいだな。"
+	para "3ねんまえ"
+	line "チャンピオンと"
+	cont "戦<KOUGEKI>おとこがこの"
+	cont "ジムのりーダーだ"
 
-	para "ここのリーダーは"
-	line "3年前王者と"
-	cont "激戦をくりひろげた"
-	cont "男だ"
+	para "てごわいぜ！"
+	line "がんばれよ！"
 
 	para "手強い相手だぞ。"
 
@@ -151,11 +165,14 @@ ViridianGymGuideText:
 	done
 
 ViridianGymGuideWinText:
-	text "すごいな、お前…"
+	text "さすが強いねっ！"
+	line "オレなみだがでてき"
+	cont "たよかんどうてきな"
+	cont "勝負だ<KOUGEKI>ぜ！"
 
 	para "なみだが出そうなほ"
 	line "ど"
-	cont "熱い勝負だったぜ。"
+	cont "熱い勝負だ<KOUGEKI>ぜ。"
 	cont "感動したぞ。"
 	done
 

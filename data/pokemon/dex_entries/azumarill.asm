@@ -1,10 +1,10 @@
 	db "みずうさぎ@" ; species name
 	dw 8, 285 ; height (dm), weight (hg)
 
-	db   "おなかのあわのよう"
+	db "おなかのあわのよう"
 	next "なまるいもようはみ"
-	next "ずのなかでの勝つど"
+	next "ずのなかでの活動"
 
 	page "うするときすがたを"
 	next "かくすのにやくだっ"
-	next "ている。@"
+	next "<WATASHI>。@"

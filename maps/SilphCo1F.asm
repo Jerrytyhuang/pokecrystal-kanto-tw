@@ -29,22 +29,27 @@ SilphCoOfficerScript:
 
 SilphCoReceptionistText:
 	text "いらっしゃいませ！"
-	line "シルフカンパニー本"
-	cont "社"
+	line "シルフカンパニー"
+	cont "ほんしゃビルで"
+	cont "ございます！"
 	done
 
 SilphCoOfficerText:
-	text "上の階は関係者以外"
-	line "立ち入り禁止です。"
+	text "2かいより上には"
+	line "しゃいんしかは"
+	cont "いれないよ"
 
-	para "でもせっかくですの"
-	line "で"
-	cont "記念にこれをどうぞ。"
+	para "でも遠いところか"
+	line "らはるばるや<TM>"
+	cont "きたキミにはこれを"
+	cont "あげよう！"
 	done
 
 SilphCoOfficerText_GotUpGrade:
 	text "シルフカンパニーの"
-	line "最新商品です。"
+	line "しんせいひんなん"
+	cont "だ！まだどこにも"
+	cont "う<TM>ないよ！"
 
 	para "まだお店には"
 	line "並んでいませんよ。"

@@ -20,40 +20,39 @@ Route40BattleTowerGateTwinScript:
 
 Route40BattleTowerGateUnusedText1: ; unreferenced
 	text "きみもバトルタワー"
-	line "を"
-	cont "見に来たのかい？"
+	line "をみにきたのかい？"
 
-	para "今はまだ"
-	line "入れないみたいだ。"
+	para "今はまだいれないみ"
+	line "たいだ。"
 	done
 
 Route40BattleTowerGateUnusedText2: ; unreferenced
-	text "バトルタワーが開い"
-	line "た！"
+	text "バトルタワーが"
+	line "ひらいた！"
 
-	para "いどんでみたいけど"
-	line "勝ったときのキメ台"
-	cont "詞"
-	cont "まだうかばないんだ。"
+	para "いどんでみたい"
+	line "けどか<KOUGEKI>ときの"
+	cont "きめぜりふまだうか"
+	cont "ばないんだ。"
 	done
 
 Route40BattleTowerGateRockerText:
 	text "バトルタワーへ？"
 
-	para "こっそり教えるけど"
-	line "連勝すると特別な"
-	cont "景品がもらえるらし"
-	cont "い。"
+	para "こっそり教えるけ"
+	line "どれんしょうすると"
+	cont "特別なけいひんがも"
+	cont "らえるらしい。"
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced
 	text "タワーにいどむため"
-	line "ポケモンを"
-	cont "きたえているんだ。"
+	line "<POKEMON>をきたえて"
+	cont "いるんだ。"
 	done
 
 Route40BattleTowerGateTwinText:
-	text "出したいポケモンの"
+	text "だしたい<POKEMON>の"
 	line "レベルがみんな"
 	cont "バラバラなんだ。"
 

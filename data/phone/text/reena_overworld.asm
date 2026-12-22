@@ -1,39 +1,39 @@
 ReenaAskNumber1Text:
 	text "まあまあね。まぐれ"
-	line "でもわたしに勝つ"
-	cont "なんてやるじゃない"
-	cont "……"
+	line "でも私にかつなんて"
+	cont "やるじゃない<……>"
 
-	para "気に入った！番号"
-	line "よこしなさい！"
+	para "きに入<KOUGEKI>！"
+	line "番号よこしなさい！"
 
-	para "特別に練習"
-	line "相手にしてあげる"
+	para "特別に練習相手に"
+	line "してあげる"
 	done
 
 ReenaAskNumber2Text:
-	text "電話番号を"
-	line "よこしなさい！"
+	text "電話番号をよこしな"
+	line "さい！"
 
-	para "わたしの練習"
-	line "相手なのよ！"
+	para "私の練習相手な"
+	line "のよ！"
 	done
 
 ReenaNumberAcceptedText:
-	text "勝っ宝って"
-	line "調子にのらないで！"
+	text "か<KOUGEKI>から<TM>ちょ"
+	line "うしにのらないで！"
 
 	para "あれはまぐれよ！"
 	done
 
 ReenaNumberDeclinedText:
-	text "信じられない！あと"
-	line "で効果いするわよ"
+	text "しんじられない！"
+	line "あとでこうかいす"
+	cont "るわよ"
 	done
 
 ReenaPhoneFullText:
 	text "えっ？電話帳に"
-	line "空きがないの！？"
+	line "あきがないの！？"
 	done
 
 ReenaRematchText:

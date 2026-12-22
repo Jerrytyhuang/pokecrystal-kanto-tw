@@ -98,19 +98,19 @@ PewterMuseum1FAmber:
 	jumptext PewterMuseum1FAmberTakenText
 
 PewterMuseum1FTicketText:
-	text "子どもは50円です。"
-	para "見学しますか？"
+	text "子供は50円です。"
+	para "けんがくしますか？"
 	done
 
 PewterMuseum1FThankYouText:
-	text "はい50円ですね！あ"
-	line "りがとうございま"
-	cont "す！"
+	text "はい50円ですね！"
+	line "ありがとうござい"
+	cont "ます！"
 	done
 
 PewterMuseum1FNoMoneyText:
-	text "お金が足りません"
-	line "よ。"
+	text "おかねがたりませ"
+	line "んよ。"
 	done
 
 PewterMuseum1FComeAgainText:
@@ -118,77 +118,81 @@ PewterMuseum1FComeAgainText:
 	done
 
 PewterMuseum1FBackWayText:
-	text "裏口からこっそり"
-	line "入っちゃダメだよ！"
+	text "うらぐちからこっ"
+	line "そりはいっちゃダメ"
+	cont "だよ！"
 	para "まあいいか！"
-	line "コハクって"
-	cont "知ってるかな？"
-	para "木の樹液が化石に"
-	line "なったものさ。"
+	line "コハク<TM>知<TM>る"
+	cont "かな？"
+	para "きのじゅえきがかせ"
+	line "きにな<KOUGEKI>ものさ。"
 	para "どこかの研究所で"
-	line "コハクから古代の"
-	cont "ポケモンを復活する"
+	line "コハクからこだいの"
+	cont "<POKEMON>を復活する"
 	done
 
 PewterMuseum1FTakeYourTimeText:
-	text "ゆっくり見ていっ"
-	line "て！"
+	text "ゆっくりみて"
+	line "い<TM>！"
 	done
 
 PewterMuseum1FGentlemanText:
-	text "立派な"
-	line "化石だなあ！"
+	text "りっぱなかせきだ"
+	line "なあ！"
 	done
 
 PewterMuseum1FAmberScientistText:
-	text "シーッ！このコハク"
-	line "ポケモンのディーエ"
-	cont "ヌエーが入ってると"
-	cont "思うんだ！"
-	para "でもどうりょうはだ"
-	line "れも相手にしないん"
-	cont "だ……"
-	para "よし！これを持って"
+	text "シーッ！この"
+	line "コハク<POKEMON>の"
+	cont "ディーエヌエーが"
+	cont "入<TM>ると思う"
+	cont "んだ！"
+	para "でもどうりょうは"
+	line "だれも相手にしない"
+	cont "んだ<……>"
+	para "よし！これを持<TM>"
 	line "いきな！"
-	para "ポケモン研究所へ"
-	line "持って調べてくれ！"
+	para "<POKEMON>研究所へ"
+	line "持<TM>しらべて"
+	cont "くれ！"
 	done
 
 PewterMuseum1FGotOldAmberText:
-	text "<PLAYER>は"
-	line "秘密のコハクを得た"
+	text "<PLAYER>は秘密の"
+	line "コハクをえた"
 	done
 
 PewterMuseum1FAmberScientistAfterText:
-	text "シーッ！コハクのこ"
-	line "とないしょだぞ！"
+	text "シーッ！コハクの"
+	line "ことないしょだぞ！"
 	done
 
 PewterMuseum1FScientist3Text:
-	text "当館じまんの貴重な"
-	line "古代ポケモン化石が"
+	text "とうかんじまんの"
+	line "きちょうなこだい"
+	cont "<POKEMON>かせきが"
 	cont "2つあります！"
 	done
 
 PewterMuseum1FFossil1Text:
-	text "プテラの化石"
-	para "古代のポケモン"
+	text "プテラのかせき"
+	para "こだいの<POKEMON>"
 	done
 
 PewterMuseum1FFossil2Text:
-	text "カブトの化石"
-	para "古代のポケモン"
+	text "カブトのかせき"
+	para "こだいの<POKEMON>"
 	done
 
 PewterMuseum1FAmberText:
-	text "コハクはすきとおっ"
-	line "て金色にかがやいて"
-	cont "いる！"
+	text "コハクはすき通<TM>"
+	line "きんいろにかがや"
+	cont "い<WATASHI>！"
 	done
 
 PewterMuseum1FAmberTakenText:
-	text "秘密のコハクは"
-	line "もう手に入れた。"
+	text "秘密のコハクはも"
+	line "う手に入れた。"
 	done
 
 PewterMuseum1F_MapEvents:
@@ -251,34 +255,37 @@ PewterMuseum2FMoonStoneSign:
 	jumptext PewterMuseum2FMoonStoneText
 
 PewterMuseum2FYoungsterText:
-	text "月の石？"
-	para "それがどうした"
-	line "っていうんだ？"
+	text "つきのいし？"
+	para "それがどうした<TM>"
+	line "いうんだ？"
 	done
 
 PewterMuseum2FGrampsText:
-	text "人類がはじめて月に"
-	line "降り立った日"
-	para "わたしはわざわざカ"
-	line "ラーテレビを買った"
+	text "じんるいがはじめて"
+	line "つきにおりた<KOUGEKI>ひ"
+	para "私はわざわざ"
+	line "カラーテレビを"
+	cont "か<KOUGEKI>"
 	done
 
 PewterMuseum2FScientistText:
-	text "ただいま宇宙展を"
-	line "かいさい中だよ。"
+	text "ただいま宇宙てんを"
+	line "かいさいちゅう"
+	cont "だよ。"
 	done
 
 PewterMuseum2FTeacherText:
 	text "ピカチュウほしい！"
 	line "かわいいもん！"
-	para "パパにお願いしてつ"
-	line "かまえてもらうの！"
+	para "パパにおねが"
+	line "いしてつかまえても"
+	cont "らうの！"
 	done
 
 PewterMuseum2FPokefanMText:
-	text "わかった、そのうち"
-	line "ピカチュウを"
-	cont "つかまえてやるよ！"
+	text "わか<KOUGEKI>そのうち"
+	line "ピカチュウをつか"
+	cont "まえてやるよ！"
 	done
 
 PewterMuseum2FShuttleText:
@@ -286,9 +293,9 @@ PewterMuseum2FShuttleText:
 	done
 
 PewterMuseum2FMoonStoneText:
-	text "お月見山に落ちた"
-	line "いんせき。"
-	para "「月の石？」"
+	text "おつきみやまに"
+	line "おちたいんせき。"
+	para "「つきのいし？」"
 	done
 
 PewterMuseum2F_MapEvents:

@@ -11,11 +11,10 @@ Route15Gate1FG1GuardScript:
 	jumptextfaceplayer Route15Gate1FG1GuardScriptText
 
 Route15Gate1FG1GuardScriptText:
-	text "ずかんを"
-	line "つくってるの？"
-	para "オーキド博士の"
-	line "助手がここに"
-	cont "きたよ。"
+	text "ずかんを作<TM>"
+	line "るの？"
+	para "オーキド博士のじょ"
+	line "てがここにきたよ。"
 	done
 Route15Gate1FGen1_MapEvents:
 	db 0, 0 ; filler

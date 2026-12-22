@@ -243,188 +243,179 @@ LakeOfRageLanceTeleportIntoSkyMovement:
 	step_end
 
 LakeOfRageLanceForcedToEvolveText:
-	text "この湖はギャラドス"
-	line "ばかりだ……"
+	text "このみずうみは"
+	line "ギャラドスばか"
+	cont "りだ<……>"
 
 	para "コイキングがむりや"
-	line "り"
-	cont "進化させられたのか"
-	cont "……"
+	line "りしんかさせられた"
+	cont "のか<……>"
 	done
 
 LakeOfRageLanceIntroText:
-	text "きみもうわさをきい"
-	line "て"
-	cont "ここにきたのかい？"
+	text "きみもうわさを"
+	line "きいてここにきたの"
+	cont "かい？"
 
-	para "きみは<PLAYER>か？"
-	line "オレはワタル。"
-	cont "きみと"
-	cont "おなじトレーナーだ。"
+	para "きみは<PLAYER>"
+	line "か？オレはワタル。"
+	cont "きみとおなじ"
+	cont "<TRAINER>だ。"
 
-	para "へんなうわさをきい"
-	line "て"
-	cont "しらべにきたんだ…"
-	cont "…"
+	para "へんなうわさを"
+	line "きいてしらべに"
+	cont "きたんだ<……>"
 
-	para "さっきのたたかい、"
-	line "みさせてもらったよ"
+	para "さっきのた高いみ"
+	line "させてもら<KOUGEKI>よ"
 	cont "<PLAY_G>"
 
 	para "きみはかなりのうで"
-	line "の"
-	cont "トレーナーだと"
+	line "の<TRAINER>だと"
 	cont "みうけた。"
 
-	para "よかったらちょうさ"
-	line "を"
-	cont "てつだってくれない"
-	cont "か？"
+	para "よか<KOUGEKI>らちょうさ"
+	line "をてつだ<TM>くれな"
+	cont "いか？"
 	done
 
 LakeOfRageLanceRadioSignalText:
-	text "ワタル「よし、感謝"
+	text "ワタル「よしか"
+	line "んしゃ"
 
 	para "どうやらコイキング"
-	line "が"
-	cont "無理やり進化してい"
-	cont "る。"
+	line "がむりやりしんか"
+	cont "し<WATASHI>。"
 
-	para "チョウジタウンから"
-	line "の"
-	cont "あやしい電波が原因"
-	cont "だ。"
+	para "チョウジタウンか"
+	line "らのあやしいで"
+	cont "んぱがげんいんだ。"
 
-	para "チョウジで待つぞ。"
+	para "チョウジでまつぞ。"
 	line "<PLAY_G>。"
 	done
 
 LakeOfRageLanceRefusedText:
-	text "そうか…きがかわっ"
-	line "たら"
-	cont "またてつだってくれ。"
-	cont "……"
+	text "そうか<……>きがか"
+	line "わ<KOUGEKI>らまたてつ"
+	cont "だ<TM>くれ。"
 	done
 
 LakeOfRageLanceAskHelpText:
-	text "よお。"
-	line "ワタル「ん？"
-	cont "てつだって"
+	text "ワタル「ん？てつ"
+	line "だ<TM>くれるきに"
+	cont "なっ高い？"
 	done
 
 LakeOfRageGyaradosCryText:
-	text "くれる気になったか"
-	line "い？"
+	text "ギャラドス"
+	line "「ギャオース！"
 	done
 
 LakeOfRageGotRedScaleText:
-	text "<PLAYER>は"
-	line "赤いウロコを手に入"
-	cont "れた"
+	text "<PLAYER>はあか"
+	line "いウロコを手に"
+	cont "入れた！"
 	done
 
 LakeOfRageGrampsText:
-	text "ギャラドスがおこっ"
-	line "てる！"
+	text "ギャラドスが"
+	line "おこ<TM>る！ふきつ"
+	cont "なまえぶれだ！"
 
 	para "ふきつな前ぶれだ！"
 	done
 
 LakeOfRageGrampsText_ClearedRocketHideout:
-	text "ふきつ名前ぶれだ！"
-	line "ははっ！コイキング"
-	cont "が"
+	text "ははっ！コイキング"
+	line "がつれ始めたぞ！"
 	done
 
 LakeOfRageSuperNerdText:
-	text "つれはじめたぞ！"
-	line "あばれたギャラドス"
-	cont "が"
-	cont "つくったみずうみだ"
-	cont "と"
+	text "あばれたギャラドス"
+	line "が作<KOUGEKI>みずうみ"
+	cont "だときいたことが"
+	cont "ある。"
 
-	para "きいたことがある。"
-	line "こんかいのことと"
+	para "今回のこととか"
+	line "んけいあるのかな？"
 	done
 
 LakeOfRageCooltrainerFText:
-	text "かんけいあるのかな？"
-	cont "みまちがいか？"
-	cont "みずうみにあかい"
+	text "みまちがいか？"
+	line "みずうみにあか"
+	cont "いギャラドスが"
+	cont "いたぞ<……>"
 
-	para "ギャラドスがいたぞ"
-	line "……"
-	cont "ふつうギャラドスは"
+	para "ふつうギャラドスは"
+	line "あおいんじゃない"
+	cont "のか？"
 	done
 
 FisherAndreSeenText:
-	text "あおいんじゃないの"
-	line "か？"
-	cont "つりたてのポケモン"
-	cont "で"
+	text "つりたての<POKEMON>"
+	line "で勝負だ！"
 	done
 
 FisherAndreBeatenText:
-	text "勝負だ！"
-	line "つりはじょうずだが"
-	cont "ポケモン勝負は"
+	text "つりはじょうずだが"
+	line "<POKEMON>勝負はにが"
+	cont "てなんだよなあ<……>"
 	done
 
 FisherAndreAfterBattleText:
-	text "にがてなんだよなあ"
-	line "……"
-	cont "つりならまけないぜ。"
-	cont "1日中ポケモンを"
+	text "つりならまけない"
+	line "ぜ。1にちじゅう"
+	cont "<POKEMON>をつ<TM>る"
+	cont "からな。"
 	done
 
 FisherRaymondSeenText:
-	text "つってるからな。"
-	line "なんどつっても"
-	cont "おなじポケモンばか"
-	cont "り"
+	text "なんどつ<TM>も"
+	line "おなじ<POKEMON>ばか"
+	cont "りつれるんだ<……>"
 	done
 
 FisherRaymondBeatenText:
-	text "つれるんだ……"
+	text "いとがからまっち"
+	line "ま<KOUGEKI>！"
 	done
 
 FisherRaymondAfterBattleText:
-	text "糸がからまっちまっ"
-	line "た！"
-	cont "なんでいいポケモン"
-	cont "が"
+	text "なんでいい<POKEMON>"
+	line "がつれないんだ？"
 	done
 
 CooltrainermAaronSeenText:
-	text "つれないんだ？"
-	line "トレーナーと目が合"
-	cont "えば"
-	cont "勝負しなくては"
+	text "<TRAINER>とめがあ"
+	line "え場所うぶしなくて"
+	cont "はならない。それが"
+	cont "うんめいなのだ！"
 
 	para "ならない。"
 	done
 
 CooltrainermAaronBeatenText:
-	text "それがうんめいなの"
-	line "だ！"
-	cont "ふう……"
+	text "ふう<……>いい"
+	line "勝負だ<KOUGEKI>。"
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "いい勝負だった。"
-	line "ポケモンもトレーナ"
-	cont "ーも"
-	cont "たたかいをとおして"
+	text "<POKEMON>も"
+	line "<TRAINER>もた"
+	cont "高いをとおして"
+	cont "強くなるのだ。"
 	done
 
 CooltrainerfLoisSeenText:
-	text "つよくなるのだ。"
-	line "あかいギャラドスが"
+	text "あかいギャラドスが"
+	line "いなくな<TM>る？"
 
-	para "いなくなってる？"
+	para "にげたのか？むだあ"
+	line "しだ<KOUGEKI>のか？"
 
-	para "にげたのか？"
-	line "むだあしだったのか？"
+	para "そういえば勝負しよ"
+	line "うぜ！"
 
 	para "そういえば、勝負"
 	line "しようぜ！"
@@ -435,53 +426,52 @@ CooltrainerfLoisBeatenText:
 	done
 
 CooltrainerfLoisAfterBattleText:
-	text "そういえば昔"
-	line "ピンクのバタフリー"
-	cont "を"
+	text "そういえば昔ピンク"
+	line "のバタフリーを"
 	cont "みたことがあるぞ。"
 	done
 
 MeetWesleyText:
 	text "ミズオ「やあ！"
 
-	para "今日はすい曜日。"
-	line "水曜のミズオだよ！"
+	para "今日は水曜日。すい"
+	line "ようのミズオだよ！"
 	done
 
 WesleyGivesGiftText:
-	text "よろしくね。"
-	line "記念にこれをどうぞ！"
+	text "よろしくね。記念に"
+	line "これをどうぞ！"
 	done
 
 WesleyGaveGiftText:
 	text "ミズオ「くろおびは"
-	line "かくとうタイプのわ"
-	cont "ざの"
-	cont "いりょくをあげるよ。"
+	line "かくとうタイプの"
+	cont "わざのいりょくを"
+	cont "あげるよ。"
 	done
 
 WesleyWednesdayText:
-	text "ミズオ「ボクを見つ"
-	line "けた"
-	cont "なんて、もしかして"
+	text "ミズオ「ボクを"
+	line "見つけたなんても"
+	cont "しかして"
 
-	para "ほかの今日だいにも"
-	line "あったのかな。"
+	para "ほかの兄弟にも"
+	line "あ<KOUGEKI>のかな。"
 
-	para "それともぐうぜんか"
-	line "な？"
+	para "それともぐうぜん"
+	line "かな？"
 	done
 
 WesleyNotWednesdayText:
-	text "ミズオ「今日はすい"
-	line "よう"
-	cont "じゃないから残念だ。"
+	text "ミズオ「今日は"
+	line "すいようじゃないか"
+	cont "ら残念だ。"
 	done
 
 LakeOfRageSignText:
-	text "いかりのみずうみ"
-	line "べつめいギャラドス"
-	cont "こ。"
+	text "いかりのみず"
+	line "うみべつめい"
+	cont "ギャラドスこ。"
 	done
 
 FishingGurusHouseSignText:

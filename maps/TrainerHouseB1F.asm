@@ -111,16 +111,16 @@ Movement_TrainerHouseTurnBack:
 
 TrainerHouseB1FIntroText:
 	text "ようこそ"
-	line "トレーニング場へ。"
+	line "トレーニングじょ"
+	cont "うへ。"
 
-	para "1日に1回トレーナー"
-	line "と"
-	cont "勝負できます。"
+	para "1かに1かい"
+	line "<TRAINER>と勝負で"
+	cont "きます。"
 	done
 
 TrainerHouseB1FYourOpponentIsText:
-	text "今日の相手は"
-	line "@"
+	text "今日の相手は@"
 	text_ram wStringBuffer3
 	text "。"
 	done
@@ -133,34 +133,36 @@ TrainerHouseB1FAskWantToBattleText:
 TrainerHouseB1FGoRightInText:
 	text "どうぞおくへ"
 
-	para "お進みください。"
-	line "すぐ始められます。"
+	para "おすすみください。"
+	line "すぐはじめられ"
+	cont "ます。"
 	done
 
 TrainerHouseB1FPleaseComeAgainText:
 	text "申し訳ありません。"
-	line "勝負する方のみ"
-	cont "ご案内できます。"
+	line "勝負するほうのみご"
+	cont "案内できます。"
 	done
 
 TrainerHouseB1FSecondChallengeDeniedText:
 	text "申し訳ありません。"
 	line "今日のちょうせんは"
-	cont "もうしゅうりょうし"
-	cont "ています。"
+	cont "もうしゅうりょう"
+	cont "しています。"
 
-	para "ご利用は1日1回まで"
-	line "となっております。"
+	para "ごりようは1か1か"
+	line "いまでとな<TM>おり"
+	cont "ます。"
 	done
 
 TrainerHouseB1FCalBeatenText:
-	text "負けた……"
-	line "くそっ……"
+	text "負けた<……>"
+	line "くそっ<……>"
 	done
 
 TrainerHouseB1FCalBeforeText:
-	text "はるばる遠くから"
-	line "戦いにきたんだぞ。"
+	text "はるばる遠くからた"
+	line "高いにきたんだぞ。"
 	done
 
 TrainerHouseB1F_MapEvents:

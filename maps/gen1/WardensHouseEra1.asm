@@ -44,40 +44,39 @@ WardensHouseG1WardenScript:
 
 
 WardensHouseG1DisplayText:
-	text "ポケモンの 写真と"
-	line "かせきが ある。"
+	text "<POKEMON>の写真とか"
+	line "せきがある。"
 	done
 
 WardensHouseG1MumbleText:
-	text "えんちょう:ヒッ"
-	line "ホッヘヒホッ！"
-	para "ハッハヒイ"
-	line "ハハヒホ。"
-	cont "ヘヒホッイ！"
+	text "えんちょう："
+	line "ヒッホッヘヒホッ！"
+	para "ハッハヒイハハヒホ"
+	line "。ヘヒホッイ！"
 	done
 
 WardensHouseG1GaveTeethText:
-	text "<PLAYER>は金の入れ"
-	line "歯をえんちょうにわ"
-	cont "たした！"
-	para "えんちょうは"
-	line "いればをはめた！"
+	text "<PLAYER>はきんの"
+	line "いればをえんちょう"
+	cont "に私た！"
+	para "えんちょうはいれば"
+	line "をはめた！"
 	done
 
 WardensHouseG1ThanksText:
-	text "えんちょう:ありが"
-	line "とうボウズ！"
-	cont "だれにも言葉が通じ"
-	cont "なくてな！"
-	para "これをおれいにやろ"
-	line "う！"
+	text "えんちょう：ありが"
+	line "とうボウズ！だれに"
+	cont "も言葉がつうじなく"
+	cont "てな！"
+	para "これをおれいにや"
+	line "ろう！"
 	done
 
 WardensHouseG1StrengthText:
-	text "えんちょう:ひでん0"
-	line "4は かいりきだ！"
-	para "おおきな いわも"
-	line "うごかせるぞ！"
+	text "えんちょう：ひで"
+	line "ん04はかいりきだ！"
+	para "大きないわもうごか"
+	line "せるぞ！"
 	done
 WardensHouseEra1_MapEvents:
 	db 0, 0 ; filler

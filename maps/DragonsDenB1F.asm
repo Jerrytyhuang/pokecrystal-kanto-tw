@@ -204,65 +204,62 @@ MovementDragonsDen_ClairWalksAway:
 	step_end
 
 ClairText_Wait:
-	text "まって！"
+	text "ま<TM>！"
 	done
 
 ClairText_GiveDragonbreathDragonDen:
-	text "イブキ:さっきごめ"
-	line "ん。"
+	text "イブキ：さっきご"
+	line "めん。"
 
 	para "おわびにこれを"
 	line "あげるわ。"
 	done
 
 Text_ReceivedTM24:
-	text "<PLAYER>は"
-	line "わざマシン24をもら"
-	cont "った"
+	text "<PLAYER>はわざ"
+	line "マシン24をもら<KOUGEKI>"
 	done
 
 ClairText_DescribeDragonbreathDragonDen:
 	text "りゅうのいぶきよ。"
 
-	para "べつにあたしの息が"
-	line "くさいわけじゃない"
-	cont "わ！"
+	para "べつにあたしの"
+	line "いきがくさいわけ"
+	cont "じゃないわ！"
 
-	para "いらないなら"
-	line "もらわなくてもいい"
-	cont "わ。"
+	para "いらないならもらわ"
+	line "なくてもいいわ。"
 	done
 
 ClairText_NoRoom:
 	text "あれ？バッグが"
 	line "いっぱいのようね。"
 
-	para "ジムにもどってるか"
-	line "ら"
-	cont "せいりしてきて。"
+	para "ジムにもど<TM>るか"
+	line "らせいりしてきて。"
 	done
 
 ClairText_WhatsTheMatterDragonDen:
-	text "イブキ:どうしたの？"
-	cont "ポケモンリーグには"
-	cont "いかないの？"
+	text "イブキ：どうした"
+	line "の？<POKEMON>リーグ"
+	cont "にはいかないの？"
 
-	para "いきかたしってる？"
+	para "いきかた知<TM>る？"
 
-	para "まずワカバタウンへ。"
+	para "まず"
+	line "ワカバタウンへ。"
 
-	para "ひがしへなみのりす"
-	line "れば"
-	cont "ポケモンリーグよ。"
+	para "東へなみのりすれば"
+	line "<POKEMON>リーグよ。"
 
-	para "けわしいみちのりよ。"
+	para "けわしいみちの"
+	line "りよ。"
 
-	para "ポケモンリーグでは"
+	para "<POKEMON>リーグでは"
 	line "まけちゃだめよ！"
 
-	para "あなたがまけたら"
-	line "まけたあたしがもっ"
-	cont "と"
+	para "あなたが負けたら負"
+	line "けたあたしがもっと"
 	cont "くやしいじゃない！"
 
 	para "全力でいきなさい。"
@@ -271,82 +268,80 @@ ClairText_WhatsTheMatterDragonDen:
 DragonShrineSignpostText:
 	text "りゅうのほこら"
 
-	para "このあなにすむとい"
-	line "う"
-	cont "伝説のドラゴンを"
-	cont "まつっている。"
+	para "このあなにすむと"
+	line "いう伝説のドラゴン"
+	cont "をまつっ<WATASHI>。"
 	done
 
 RivalText_Training1:
-	text "……"
-	line "なに？<PLAYER>？"
+	text "<……>なに？"
+	line "<PLAYER>？"
 
-	para "……いや、いまは"
-	line "勝負しない……"
+	para "<……>いや今は勝負し"
+	line "ない<……>"
 
 	para "まだおまえにかてる"
 	line "準備ができてない。"
 
-	para "むりに戦わせるわけ"
-	line "には"
-	cont "いかないんだ。"
+	para "むりにたたか"
+	line "わせるわけにはいか"
+	cont "ないんだ。"
 
-	para "最強のトレーナーに"
-	line "は"
-	cont "自分をりっする"
-	cont "ことがひつようだ…"
-	cont "…"
+	para "最強の<TRAINER>に"
+	line "は自分をりっするこ"
+	cont "とが必要だ<……>"
 	done
 
 RivalText_Training2:
-	text "……"
+	text "<……>"
 
-	para "ふう……"
+	para "ふう<……>"
 
-	para "じゃまするな……"
+	para "じゃまするな<……>"
 	done
 
 CooltrainermDarinSeenText:
-	text "かってにここに"
-	line "はいりこむとはな！"
+	text "か<TM>にここには"
+	line "いりこむとはな！"
 	done
 
 CooltrainermDarinBeatenText:
-	text "つ、強い！"
+	text "つ強い！"
 	done
 
 CooltrainermDarinAfterBattleText:
 	text "このさきのほこらに"
-	line "わがいちぞくの"
-	cont "ちょうろうがおられ"
-	cont "る。"
+	line "わがいちぞくのちょ"
+	cont "うろうがおられる。"
 
-	para "だれでもはいれる"
-	line "ところではないぞ！"
+	para "だれでもはいれると"
+	line "ころではないぞ！"
 	done
 
 CooltrainerfCaraSeenText:
-	text "くるべきではないぞ！"
+	text "くるべきでは"
+	line "ないぞ！"
 	done
 
 CooltrainerfCaraBeatenText:
-	text "わあ、まけた！"
+	text "わあ負けた！"
 	done
 
 CooltrainerfCaraAfterBattleText:
-	text "もうすぐちょうろう"
-	line "から"
-	cont "ドラゴンポケモンの"
-	cont "きょかをもらうんだ。"
+	text "もうすぐちょ"
+	line "うろうから"
+	cont "ドラゴン<POKEMON>の"
+	cont "きょかをもらう"
+	cont "んだ。"
 
 	para "そしたらぼくも"
-	line "立派なトレーナーと"
-	cont "して"
-	cont "みとめられるさ。"
+	line "りっぱな<TRAINER>"
+	cont "としてみとめられ"
+	cont "るさ。"
 	done
 
 TwinsLeaandpia1SeenText:
-	text "しらない人が"
+	text "知らないひとが"
 	line "きたわよ。"
 	done
 
@@ -356,7 +351,7 @@ TwinsLeaandpia1BeatenText:
 
 TwinsLeaandpia1AfterBattleText:
 	text "まるでワタルさまと"
-	line "戦ってるみたい。"
+	line "戦<TM>るみたい。"
 	done
 
 TwinsLeaandpia2SeenText:
@@ -375,16 +370,16 @@ TwinsLeaandpia2AfterBattleText:
 	done
 
 Text_FoundDragonFang:
-	text "<PLAYER>は見つけた！"
-	cont "@"
+	text "<PLAYER>は見つ"
+	line "けた！@"
 	text_ram wStringBuffer3
 	text "！"
 	done
 
 Text_NoRoomForDragonFang:
-	text "でも<PLAYER>のバッ"
-	line "グは"
-	cont "いっぱいだった。"
+	text "でも<PLAYER>の"
+	line "バッグはいっぱい"
+	cont "だ<KOUGEKI>。"
 	done
 
 DragonsDenB1F_MapEvents:
