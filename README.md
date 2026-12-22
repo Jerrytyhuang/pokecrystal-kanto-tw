@@ -1,6 +1,6 @@
 # 寶可夢水晶版・關都編年史（多語系四分支專案）
 
-**語言切換（README）：** **繁體中文（目前）** | [English](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-en) | [日本語（漢字）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp) | [にほんご（かな）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp-kana)
+**語言切換（README）：** **繁體中文（目前）** | [English](README.en.md) | [日本語（漢字）](README.ja.md) | [にほんご（かな）](README.ja-kana.md)
 
 在 [pret/pokecrystal](https://github.com/pret/pokecrystal)（第二世代金銀水晶引擎）上打造的**非商業同人擴充改編**：一張標準 **2 MB MBC3＋即時時鐘（RTC）** 卡帶完整收錄**三週目跨世代冒險**——從《寶可夢 黃》初代關都真新鎮展開旅程、無縫銜接《寶可夢 水晶》城都二週目與金銀時期關都三週目，並在白銀山頂迎戰最終頭目**冠軍・大木雪成（Champion Yukinari Oak）**。
 
