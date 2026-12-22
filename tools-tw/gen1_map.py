@@ -307,8 +307,20 @@ def main():
                 clone_idx[key] = 0x80 + len(clones[ts])
                 clones[ts].append((0, [None] * 4))
             blk = bytearray(clone_idx[key] if b == 0 else b for b in blk)
+        if label == "SaffronGymGen1":
+            # Kanto TW: every warp pad is a teleporter that must work from any
+            # direction. STAIRCASE/LADDER clones and directional carpets made some
+            # pads fail (or auto-step on arrival), so use one WARP_PANEL clone $94
+            # (facility clone appended after $93) for pads; the exit keeps $83.
+            blk = bytearray(0x94 if x in (0x84, 0x85, 0x86, 0x87) else x for x in blk)
         (ROOT / "maps/gen1" / f"{label}.blk").write_bytes(bytes(blk))
         plans[g1] = (label, w, h, warps, bgs, objs)
+    fac = clones.get("facility", [])
+    while len(fac) < 0x94 - 0x80:
+        fac.append((0, [None] * 4))
+    if len(fac) == 0x94 - 0x80:
+        fac.append((0x2f, [None, None, None, "WARP_PANEL"]))
+    clones["facility"] = fac
     for ts in T.TILESETS:
         T.build(ts, clones.get(ts, []))
     sk = ROOT / "tools-tw/gen1_skeletons"

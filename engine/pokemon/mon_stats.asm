@@ -381,14 +381,20 @@ PlaceStatusString:
 	and a
 	ret
 
-FntString:
+FntString::
 	db "ひんし@"
 
 CopyStatusString:
-; Kanto TW: status names are CJK glyphs, so go through PlaceString
+; Kanto JP: status names are drawn as an 8px two-character pair in one cell
 	push hl
 	push bc
-	call PlaceString
+	push de
+	ld a, l
+	ld [wTWDestHL], a
+	ld a, h
+	ld [wTWDestHL + 1], a
+	callfar TW_PlaceStatusPair
+	pop de
 	pop bc
 	pop hl
 	ret
@@ -421,11 +427,11 @@ PlaceNonFaintStatus:
 	pop de
 	ret
 
-SlpString: db "ね@"
-PsnString: db "毒@"
-BrnString: db "焼@"
-FrzString: db "氷@"
-ParString: db "ま@"
+SlpString:: db "ね@"
+PsnString:: db "毒@"
+BrnString:: db "焼@"
+FrzString:: db "氷@"
+ParString:: db "ま@"
 
 ListMoves:
 ; List moves at hl, spaced every [wListMovesLineSpacing] tiles.
