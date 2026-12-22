@@ -378,8 +378,8 @@ NewBarkTownWelcomeText:
 	line "be the trainer"
 	cont "from KANTO!"
 	para "Congratulations!"
-	line "You've taken your"
-	cont "first step in JOHTO!"
+	line "Your first step"
+	cont "into JOHTO!"
 	para "I'm PROF.ELM. OAK"
 	line "told me all about"
 	cont "you. I've been"
@@ -395,7 +395,7 @@ NewBarkTownJohtoCardText:
 	done
 
 NewBarkTownKrisHouseDoorText:
-	text "The door is locked."
+	text "It's locked."
 	para "KRIS seems to be"
 	line "away on a journey."
 	done

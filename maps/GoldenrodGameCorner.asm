@@ -380,7 +380,8 @@ endc
 GoldenrodGameCornerPokefanM1Text:
 if DEF(_CRYSTAL_AU)
 	text "These machines"
-	line "differ from CELADON!"
+	line "differ from"
+	cont "CELADON!"
 	done
 else
 	text "I love this new"
@@ -432,7 +433,8 @@ GoldenrodGameCornerGentlemanText:
 GoldenrodGameCornerPokefanM2Text:
 if DEF(_CRYSTAL_AU)
 	text "COIN CASE? I threw"
-	line "it away underground."
+	line "it away down"
+	cont "underground."
 	done
 else
 	text "I couldn't win at"

@@ -379,7 +379,7 @@ OaksLabRivalChallengeText:
 	done
 
 OaksLabRivalWinText:
-	text "WHAT? Unbelievable!"
+	text "WHAT? No way!"
 	line "My EEVEE lost?"
 	done
 
@@ -399,7 +399,7 @@ OaksLabRivalAfterWinText:
 
 OaksLabRivalAfterLossText:
 	text "<RIVAL>: See? My"
-	line "#MON is tougher!"
+	line "#MON is tough!"
 	para "I'll make it fight"
 	line "to toughen it up!"
 	para "<PLAYER>! Gramps!"
@@ -513,15 +513,16 @@ OaksLabOakGoToJohtoText:
 	text "OAK: Go south from"
 	line "ROUTE 22 GATE to"
 	cont "reach JOHTO!"
-	para "PROF.ELM is waiting"
-	line "in NEW BARK TOWN!"
+	para "PROF.ELM waits in"
+	line "NEW BARK TOWN!"
 	done
 
 OaksLabOakCheckDexText:
 	text "OAK: By the way,"
-	line "how is your #DEX"
+	line "how's your #DEX"
 	cont "coming along?"
-	para "Let me take a look!"
+	para "Let me have a"
+	line "look!"
 	done
 
 OaksLabOakAfterDexText:
@@ -530,13 +531,13 @@ OaksLabOakAfterDexText:
 	para "your #MON can"
 	line "fight it!"
 	para "I'm counting on"
-	line "you for the #DEX."
+	line "you, <PLAYER>."
 	done
 
 OaksLabRivalWaitingText:
 	text "<RIVAL>: Yo,"
 	line "<PLAYER>!"
-	para "Gramps isn't around!"
+	para "Gramps isn't here!"
 	done
 
 OaksLabRivalAfterText:

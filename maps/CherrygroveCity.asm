@@ -554,7 +554,7 @@ CherrygroveEthanAfterWinText:
 	line "a CHAMPION! Your"
 	cont "team is tough..."
 	para "I'll keep training"
-	line "and be way stronger"
+	line "and get stronger"
 	cont "next time!"
 	done
 

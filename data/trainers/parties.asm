@@ -353,7 +353,7 @@ Rival1Group:
 
 PokemonProfGroup:
 	; OAK (1) — Mt. Silver Summit final boss (restored Gen 1 unused Prof. Oak battle, Venusaur starter)
-	db "OAK@", TRAINERTYPE_MOVES
+	db "YUKINARI@", TRAINERTYPE_MOVES
 	db 80, TAUROS,     HYPER_BEAM, EARTHQUAKE, BODY_SLAM, REST
 	db 81, EXEGGUTOR,  PSYCHIC_M, GIGA_DRAIN, SLEEP_POWDER, LEECH_SEED
 	db 82, ARCANINE,   FLAMETHROWER, EXTREMESPEED, CRUNCH, SUNNY_DAY

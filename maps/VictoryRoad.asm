@@ -228,7 +228,7 @@ VictoryRoadEthanBeforeText:
 	line "trained hard to"
 	cont "surpass you."
 	para "Let my full team"
-	line "test your strength!"
+	line "test your power!"
 	done
 
 VictoryRoadEthanDefeatText:
@@ -238,13 +238,13 @@ VictoryRoadEthanDefeatText:
 
 VictoryRoadEthanVictoryText:
 	text "ETHAN: Awesome!"
-	line "I finally beat you!"
+	line "I beat you!"
 	done
 
 VictoryRoadEthanAfterText:
 	text "ETHAN: Twelve top"
-	line "#MON in a row"
-	cont "and you still stand!"
+	line "#MON in a row,"
+	cont "and you still win!"
 	para "INDIGO PLATEAU is"
 	line "just ahead. Go!"
 	done

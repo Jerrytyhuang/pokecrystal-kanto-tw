@@ -281,7 +281,7 @@ PlateauEthanText1:
 	cont "INDIGO PLATEAU!"
 	para "Before you face"
 	line "the ELITE FOUR,"
-	cont "battle me once more!"
+	cont "battle me again!"
 	done
 
 PlateauEthanWinText:

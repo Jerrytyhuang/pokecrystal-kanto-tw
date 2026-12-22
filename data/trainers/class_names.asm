@@ -10,7 +10,7 @@ TrainerClassNames::
 	li "LEADER"
 	li "LEADER"
 	li "RIVAL"
-	li "#MON CHAMP"
+	li "CHAMPION"
 	li "ELITE FOUR"
 	li "<PKMN> TRAINER"
 	li "ELITE FOUR"

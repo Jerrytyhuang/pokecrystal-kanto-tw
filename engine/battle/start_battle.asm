@@ -116,12 +116,19 @@ PlayBattleMusic:
 	ld de, MUSIC_RIVAL_BATTLE
 	ld a, [wOtherTrainerClass]
 	cp RIVAL1
-	jr z, .done
+	jr z, .rival1
 	cp RIVAL2
 	jr nz, .othertrainer
 
 	ld a, [wOtherTrainerID]
 	cp RIVAL2_2_CHIKORITA ; Rival in Indigo Plateau
+	jr c, .done
+	ld de, MUSIC_CHAMPION_BATTLE
+	jr .done
+
+.rival1
+	ld a, [wOtherTrainerID]
+	cp RIVAL1_CHAMPION_G1J ; Round 1 Champion Blue (G1J / G1F / G1V)
 	jr c, .done
 	ld de, MUSIC_CHAMPION_BATTLE
 	jr .done

@@ -589,23 +589,23 @@ UndergroundRivalRetreatMovement2:
 UndergroundEthanBeforeText:
 	text "ETHAN: <PLAYER>!"
 	line "I followed TEAM"
-	cont "ROCKET's trail here."
-	para "SILVER and I have"
-	line "both trained hard"
-	cont "to catch up to you."
+	cont "ROCKET here."
+	para "SILVER and I both"
+	line "trained hard to"
+	cont "catch up to you."
 	para "Take on my full"
 	line "team of six!"
 	done
 
 UndergroundEthanWinText:
-	text "ETHAN: So strong..."
+	text "ETHAN: So strong…"
 	line "Is this the KANTO"
 	cont "CHAMPION's power?"
 	done
 
 UndergroundEthanLossText:
 	text "ETHAN: I did it!"
-	line "I finally caught up!"
+	line "I caught up!"
 	done
 
 UndergroundEthanAfterText:

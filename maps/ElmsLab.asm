@@ -402,7 +402,7 @@ EthanLabIntroText:
 	line "I'm here!"
 	para "Oh! Are you"
 	line "<PLAY_G>, the"
-	cont "trainer from KANTO?"
+	cont "KANTO trainer?"
 	para "I'm ETHAN! I came"
 	line "for my first"
 	cont "#MON too!"

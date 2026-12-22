@@ -100,7 +100,8 @@ Route1OakCaughtText:
 
 Route1OakComeWithMeText:
 	text "OAK: Wild #MON"
-	line "can jump out anytime."
+	line "can jump out at"
+	cont "any time."
 	para "You need your own"
 	line "#MON for your"
 	cont "protection."

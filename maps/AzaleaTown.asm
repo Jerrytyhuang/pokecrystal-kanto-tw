@@ -375,8 +375,8 @@ AzaleaTownEthanBeforeText:
 	para "I caught a WOOPER"
 	line "on ROUTE 32 and"
 	cont "hatched the EGG!"
-	para "Right after that"
-	line "fight--here I come!"
+	para "Right after that,"
+	line "here I come!"
 	done
 
 AzaleaTownEthanWinText:
@@ -386,7 +386,8 @@ AzaleaTownEthanWinText:
 
 AzaleaTownEthanLossText:
 	text "ETHAN: Awesome!"
-	line "My training worked!"
+	line "My training paid"
+	cont "off!"
 	done
 
 AzaleaTownEthanAfterText:

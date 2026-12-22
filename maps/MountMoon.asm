@@ -155,8 +155,9 @@ MountMoonEthanTextLoss:
 	done
 
 MountMoonEthanTextAfter:
-	text "ETHAN: Growing with"
-	line "my team feels great."
+	text "ETHAN: Growing"
+	line "with my team feels"
+	cont "great."
 	para "Let's settle it at"
 	line "INDIGO PLATEAU!"
 	done

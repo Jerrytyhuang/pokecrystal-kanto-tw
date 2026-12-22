@@ -56,8 +56,8 @@ TohjoFallsCaveGiovanniIntroText:
 	done
 
 TohjoFallsCaveGiovanniAcceptText:
-	text "Very well!"
-	line "Show me your power!"
+	text "Very well! Show"
+	line "me your power!"
 	done
 
 TohjoFallsCaveGiovanniWinText:
@@ -68,9 +68,9 @@ TohjoFallsCaveGiovanniWinText:
 
 TohjoFallsCaveGiovanniAfterText:
 	text "As long as this"
-	line "radio keeps calling,"
+	line "radio calls out,"
 	para "I will wait here"
-	line "for your challenge."
+	line "for you."
 	done
 
 TohjoFallsCaveGiovanniDeclineText:
