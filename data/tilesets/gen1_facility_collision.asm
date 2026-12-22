@@ -147,3 +147,4 @@
 	tilecoll FLOOR, FLOOR, WARP_CARPET_DOWN, WARP_CARPET_DOWN ; 91
 	tilecoll WALL, WALL, STAIRCASE, FLOOR ; 92
 	tilecoll WALL, WALL, STAIRCASE, FLOOR ; 93
+	tilecoll FLOOR, FLOOR, FLOOR, WARP_PANEL ; 94 ; Kanto TW: Saffron Gym warp pad (any direction)

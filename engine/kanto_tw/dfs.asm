@@ -3447,4 +3447,99 @@ TW_DigitChars:
 	ld [wTWHandled], a
 	ret
 
+
+TW_PlaceStatusPair::
+; Kanto TW: status labels are two-character words (麻痺, 中毒, 灼傷, 冰凍,
+; 睡眠, 瀕死). One 12x12 glyph per character does not fit the party menu's
+; status slot (cols 11-12, left of the HP digits) or the battle HUD, so draw
+; both characters as 8px glyphs side by side in one 16x16 cell.
+; de = status string (one of the *String labels in engine/pokemon/mon_stats.asm)
+; wTWDestHL = destination tile.
+	ld hl, .Table
+.loop
+	ld a, [hli]
+	ld c, a
+	ld a, [hli]
+	ld b, a
+	or c
+	jr z, .fallback
+	ld a, c
+	cp e
+	jr nz, .next
+	ld a, b
+	cp d
+	jr z, .found
+.next
+	inc hl
+	inc hl
+	inc hl
+	jr .loop
+.found
+	ld a, [hli]
+	ld c, a
+	ld a, [hli]
+	ld b, a
+	ld a, [hl]
+	ld [wTWGlyphKey], a
+	ld a, $60
+	ld [wTWGlyphKey + 1], a
+	ld l, c
+	ld h, b
+	ld de, wTWGlyphBuf
+	ld bc, TW_GLYPH_SIZE
+	call CopyBytes
+	ld hl, wTWGlyphBuf
+	jp TW_BlitGlyph
+.fallback
+	ld a, [wTWDestHL]
+	ld l, a
+	ld a, [wTWDestHL + 1]
+	ld h, a
+	jp PlaceString
+
+.Table:
+	dw FntString, .Fnt
+	db $f1
+	dw SlpString, .Slp
+	db $f2
+	dw PsnString, .Psn
+	db $f3
+	dw BrnString, .Brn
+	db $f4
+	dw FrzString, .Frz
+	db $f5
+	dw ParString, .Par
+	db $f6
+	dw 0
+
+.Fnt: ; 瀕死
+	db $00, $00, $00, $00, $00, $00, $ae, $fe
+	db $34, $48, $ae, $6a, $7a, $ac, $ae, $68
+	db $90, $4a, $ea, $8e, $00, $00, $00, $00
+
+.Slp: ; 睡眠
+	db $00, $00, $00, $00, $00, $00, $ee, $fe
+	db $a4, $b2, $fe, $fe, $ac, $b4, $fe, $fe
+	db $a4, $b4, $ee, $fa, $00, $00, $00, $00
+
+.Psn: ; 中毒
+	db $00, $00, $00, $00, $00, $00, $10, $10
+	db $fe, $7c, $92, $10, $92, $fe, $fe, $54
+	db $10, $fe, $10, $7c, $00, $00, $00, $00
+
+.Brn: ; 灼傷
+	db $00, $00, $00, $00, $00, $00, $50, $30
+	db $5e, $5e, $e2, $f4, $d2, $5c, $4a, $5e
+	db $62, $6a, $86, $56, $00, $00, $00, $00
+
+.Frz: ; 冰凍
+	db $00, $00, $00, $00, $00, $00, $88, $88
+	db $0a, $3e, $3c, $1c, $18, $1c, $ac, $88
+	db $8a, $9c, $98, $aa, $00, $00, $00, $00
+
+.Par: ; 麻痺
+	db $00, $00, $00, $00, $00, $00, $08, $08
+	db $7e, $7e, $54, $da, $7e, $5e, $54, $cc
+	db $7e, $5e, $94, $84, $00, $00, $00, $00
+
 INCLUDE "data/kanto_tw/latin_half.asm"
