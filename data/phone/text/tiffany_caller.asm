@@ -7,7 +7,7 @@ TiffanyMonIsAdorableText:
 
 	para "いっしょにねてる"
 	line "の。ふわふわあっ"
-	cont "高いの！"
+	cont "たかいの！"
 	done
 
 TiffanyDefeatedMonText:

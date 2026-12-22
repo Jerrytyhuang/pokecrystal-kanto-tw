@@ -377,7 +377,7 @@ CeruleanGymGuideText:
 
 CeruleanGymGuideWinText:
 	text "さすがに強いな！い"
-	line "いた高いだ<KOUGEKI>ぜ！"
+	line "い戦いだ<KOUGEKI>ぜ！"
 
 	para "相変わらず最高の"
 	line "バトルだ<KOUGEKI>な！"

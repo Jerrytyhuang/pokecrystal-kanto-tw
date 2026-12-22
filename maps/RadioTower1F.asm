@@ -382,10 +382,10 @@ RadioTower1FRadioCardWomanTuneInText:
 	done
 
 RadioTower1FRadioCardWomanWrongAnswerText:
-	text "あらあら町がっちゃ"
-	line "いましたね残念ま"
-	cont "たのちょうせんを"
-	cont "どうぞ！"
+	text "あらあらまちがっち"
+	line "ゃいましたね残念ま"
+	cont "たのちょうせんをど"
+	cont "うぞ！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:

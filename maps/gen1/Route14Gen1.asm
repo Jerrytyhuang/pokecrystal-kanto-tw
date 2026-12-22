@@ -79,7 +79,7 @@ TrainerRoute14G1AAfterText:
 
 TrainerRoute14G1BSeenText:
 	text "おれのとり<POKEMON>"
-	line "はた高いの準備ばん"
+	line "は戦いの準備ばん"
 	cont "たんだぜ。"
 	done
 

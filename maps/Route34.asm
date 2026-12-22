@@ -517,7 +517,7 @@ YoungsterSamuelBeatenText:
 
 YoungsterSamuelMobileText: ; unreferenced
 	text "コガネシティへ"
-	line "いっ高い？"
+	line "いったかい？"
 	cont "<POKEMON>センターが"
 	cont "すごくごうかで"
 	cont "おどろいたろ？"
@@ -561,7 +561,7 @@ CamperTodd1SeenText:
 	done
 
 CamperTodd1BeatenText:
-	text "そだてかた町が"
+	text "そだてかたまちが"
 	line "えたかな？"
 	done
 
@@ -715,7 +715,7 @@ CooltrainerfKateOfferSoftSandText:
 
 CooltrainerfKateAfterText:
 	text "マりア「ごめんなさ"
-	line "いいきなりた高いを"
+	line "いいきなり戦いを"
 	cont "いどんで"
 	para "だれもこないと"
 	line "思<TM>たからすこし"

@@ -375,7 +375,7 @@ else
 	cont "るんだ。"
 
 	para "ほかのよりあたり"
-	line "安いきがするんだ"
+	line "やすいきがするんだ"
 	cont "よね。"
 	done
 endc
@@ -418,7 +418,7 @@ if DEF(_CRYSTAL_AU)
 else
 	para "スロットよりこっち"
 	line "のほうがかくりつを"
-	cont "けいさんし安い"
+	cont "けいさんしやすい"
 	cont "んだ。"
 
 	para "はいとうはすくない"

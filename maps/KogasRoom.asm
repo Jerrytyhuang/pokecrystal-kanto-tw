@@ -85,7 +85,7 @@ KogaScript_KogaBeforeText:
 	line "キョウ！今にいきる"
 	cont "しのびよ！"
 
-	para "せっしゃのた高いか"
+	para "せっしゃの戦いか"
 	line "たひとすじなわでは"
 	cont "いかんぞ！"
 

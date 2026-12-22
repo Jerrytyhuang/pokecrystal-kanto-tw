@@ -173,8 +173,8 @@ PryceText_Intro:
 	done
 
 PryceText_Impressed:
-	text "うんうんみごとなた"
-	line "高いっぷり"
+	text "うんうんみごとな戦"
+	line "いっぷり"
 
 	para "その強い気持ちがあ"
 	line "ればなにがあ<TM>も"

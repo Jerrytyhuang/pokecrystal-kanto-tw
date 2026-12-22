@@ -182,7 +182,7 @@ RuinsOfAlphKabutoChamberScientistHoleText:
 	text "あっ！また大きなあ"
 	line "なが開い<WATASHI>！"
 
-	para "人がとおれる暗い"
+	para "人がとおれるくらい"
 	line "大きなあなだぞ！"
 	done
 

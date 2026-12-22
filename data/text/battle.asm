@@ -721,7 +721,7 @@ WontDropAnymoreText:
 	prompt
 
 FledFromBattleText::
-	text "<USER>た高いを"
+	text "<USER>戦いを"
 	line "やめた！"
 	prompt
 

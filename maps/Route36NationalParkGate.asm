@@ -647,8 +647,8 @@ BugCatchingContestant2BText:
 
 BugCatchingContestant2BStillCompetingText:
 	text "エド:大きいほうが"
-	line "やっぱりかち安いの"
-	cont "かなあ？"
+	line "やっぱりかちやすい"
+	cont "のかなあ？"
 	done
 
 BugCatchingContestant3BText:
@@ -697,9 +697,9 @@ BugCatchingContestant6BText:
 	done
 
 BugCatchingContestant6BStillCompetingText:
-	text "バリー:レベルが"
-	line "高いむし<POKEMON>の"
-	cont "ほうがかち安いみた"
+	text "バリー:レベルが高"
+	line "いむし<POKEMON>のほ"
+	cont "うがかちやすいみた"
 	cont "いだ。"
 
 	para "でもしんさはほか"

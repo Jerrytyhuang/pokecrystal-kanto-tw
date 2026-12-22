@@ -206,7 +206,7 @@ BugsyText_FuryCutterSpeech:
 	para "こうげきがはずれな"
 	line "いかぎりいりょくが"
 	cont "どんどんあがる！"
-	para "た高いがなが"
+	para "戦いがなが"
 	line "くなるほどゆうりに"
 	cont "なるんだ！"
 	para "どうすごい"

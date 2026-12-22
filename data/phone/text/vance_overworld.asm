@@ -14,7 +14,7 @@ VanceAskNumber1Text:
 
 VanceAskNumber2Text:
 	text "強い<TRAINER>と"
-	line "たくさんた高いたい"
+	line "たくさん戦いたい"
 
 	para "電話番号教えてくれ"
 	line "ないか？"

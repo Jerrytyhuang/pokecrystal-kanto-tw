@@ -375,7 +375,7 @@ LassDana1SeenText:
 
 LassDana1BeatenText:
 	text "なるほどねーそー"
-	line "ゆーた高いかたあ"
+	line "ゆー戦いかたあ"
 	cont "るんだ"
 	done
 

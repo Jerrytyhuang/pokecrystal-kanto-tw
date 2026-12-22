@@ -32,7 +32,9 @@ MonSubmenu:
 	ld b, a
 	ld a, [wMenuBorderBottomCoord]
 	sub b
-	inc a
+	jr nc, .top_ok
+	xor a
+.top_ok
 	ld [wMenuBorderTopCoord], a
 	call MenuBox
 	ret

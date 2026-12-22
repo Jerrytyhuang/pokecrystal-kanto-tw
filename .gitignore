@@ -4,6 +4,7 @@
 # compiled graphics
 *.1bpp
 *.2bpp
+!gfx/kanto_tw/yellow_title/*.2bpp
 *.lz
 *.gbcpal
 *.dimensions

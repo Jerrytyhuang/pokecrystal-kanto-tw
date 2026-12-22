@@ -275,7 +275,7 @@ SurfGuyLassieGiftText:
 	done
 
 SurfGuyLikeADanceText:
-	text "さっきのた高いか"
+	text "さっきの戦いか"
 	line "たはまるでおどりの"
 	cont "ようだ！"
 

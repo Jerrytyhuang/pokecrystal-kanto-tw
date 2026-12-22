@@ -19,7 +19,7 @@ LavenderMartG1CooltrainerMScript:
 	jumptextfaceplayer LavenderMartG1CooltrainerMScriptText
 
 LavenderMartG1BaldingGuyScriptText:
-	text "た高いのなかで"
+	text "戦いのなかで"
 	line "<POKEMON>の能力をあ"
 	cont "げる道具探してる。"
 	para "プラスパワーや"

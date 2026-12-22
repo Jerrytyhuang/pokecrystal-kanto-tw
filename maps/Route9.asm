@@ -171,8 +171,7 @@ HikerTimBeatenText:
 	done
 
 HikerTimAfterBattleText:
-	text "た高いはしゅ"
-	line "宇宙りょく！"
+	text "戦いは集中力！"
 	done
 
 HikerSidneySeenText:

@@ -158,12 +158,12 @@ CamperJerrySeenText:
 	line "ぎょりょくが高いか"
 	cont "らな！"
 
-	para "た高いがながびく"
+	para "戦いがながびく"
 	line "ぜ！かくごしろよ！"
 	done
 
 CamperJerryBeatenText:
-	text "た高いはかたなく"
+	text "戦いはかたなく"
 	line "ちゃ<……>"
 	done
 
@@ -197,7 +197,7 @@ PewterGymGuideText:
 PewterGymGuideWinText:
 	text "さすがみらいの"
 	line "チャンピオン！"
-	cont "あぶなげないた高い"
+	cont "あぶなげない戦い"
 	cont "だ<KOUGEKI>ぜ！かんどう"
 	cont "したよいやホント！"
 

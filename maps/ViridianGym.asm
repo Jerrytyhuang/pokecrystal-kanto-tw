@@ -68,7 +68,7 @@ LeaderBlueBeforeText:
 	para "グレンじゃちょっと"
 	line "ナーバスにな<KOUGEKI>け"
 	cont "どいまはむしょうに"
-	cont "た高いたいきぶん"
+	cont "戦いたいきぶん"
 	cont "だぜ！"
 
 	para "<……><……><……>"
@@ -125,7 +125,7 @@ LeaderBlueAfterText:
 	text "グりーン"
 	line "「<……><……><……>"
 
-	para "オレが町が<TM>た"
+	para "オレがまちが<TM>た"
 	line "よおまえはほんもの"
 	cont "だよ強い<TRAINER>"
 	cont "だ！すなおにみと"

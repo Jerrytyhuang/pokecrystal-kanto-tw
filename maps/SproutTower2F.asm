@@ -67,8 +67,8 @@ SageEdmondBeatenText:
 
 SageEdmondAfterBattleText:
 	text "マダツボミのしなや"
-	line "かなうごきをた"
-	cont "高いにとりいれたの"
+	line "かなうごきを戦"
+	cont "いにとりいれたの"
 	cont "ですが<……>修行が"
 	cont "たりぬようです"
 	para "まだまだしゅぎょう"

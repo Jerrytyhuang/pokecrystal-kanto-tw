@@ -55,7 +55,7 @@ PokecomCenterAdminOfficeMobileComputer1:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "<POKEMON> 通信 クラブ@" ; # COM CLUB
+	db "<POKEMON>通信クラブ@" ; # COM CLUB
 	db "モバイルセンター@" ; MOBILE CENTER
 	db "やめる@" ; QUIT
 
@@ -97,8 +97,8 @@ PokecomCenterAdminOfficeMobileComputer2:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "電話<WO>使うとき@" ; Use phone
-	db "電話<GA>つながらないとき@" ; Don't use phone
+	db "電話を使うとき@" ; Use phone
+	db "電話がつながらない@" ; Don't use phone
 	db "やめる@" ; QUIT
 
 PokecomCenterAdminOfficeMobileComputer3:
@@ -117,7 +117,7 @@ PokecomCenterAdminOfficeMobileScientist1Text:
 PokecomCenterAdminOfficeMobileScientist2Text:
 	text "はじめてケータイで"
 	line "つないだときか"
-	cont "んどうし高い？"
+	cont "んどうしたかい？"
 
 	para "はじめてつないだと"
 	line "きうれしくてふるえ"

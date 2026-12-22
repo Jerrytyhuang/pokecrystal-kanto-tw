@@ -89,7 +89,8 @@ TrainerRoute15G1BSeenText:
 	done
 
 TrainerRoute15G1BBeatenText:
-	text "いいえ町がえたわ！"
+	text "いいえまちがえたわ"
+	line "！"
 	done
 
 TrainerRoute15G1BAfterText:

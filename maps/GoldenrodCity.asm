@@ -378,7 +378,7 @@ GoldenrodCityRocket3Text:
 GoldenrodCityRocket4Text:
 	text "もうすぐオレたちの"
 	line "ゆめがかなう<……>"
-	cont "長いた高いだ<KOUGEKI>"
+	cont "長い戦いだ<KOUGEKI>"
 	cont "ぜ<……>"
 	para "ゆめがかなう<……>"
 	line "長い戦いだ<KOUGEKI>ぜ…"

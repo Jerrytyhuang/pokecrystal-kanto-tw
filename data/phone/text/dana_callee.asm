@@ -53,7 +53,7 @@ DanaGenericText:
 	text_ram wStringBuffer4
 	text_start
 	line "元気すぎてこわい"
-	line "暗いなのよ。"
+	line "くらいなのよ。"
 
 	para "きみの<POKEMON>は"
 	line "元気にしてる？"

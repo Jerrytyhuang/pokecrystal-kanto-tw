@@ -342,11 +342,10 @@ SwimmerfWendyBeatenText:
 	done
 
 SwimmerfWendyAfterBattleText:
-	text "あつま<KOUGEKI>"
-	line "ヒトデマンいっ"
-	cont "せいに光だすの！"
-	cont "こわい暗いにきれい"
-	cont "だ<KOUGEKI>わ！"
+	text "あつま<KOUGEKI>ヒトデマ"
+	line "ンいっせいに光だす"
+	cont "の！こわいくらいに"
+	cont "きれいだ<KOUGEKI>わ！"
 
 	para "こわい くらい"
 	line "きれい なのよ。"

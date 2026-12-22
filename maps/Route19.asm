@@ -199,8 +199,8 @@ Route19Fisher1Text_RocksCleared:
 
 Route19Fisher2Text:
 	text "このいわをどかすの"
-	line "にどれ暗いかかるか"
-	cont "なぁ<……>"
+	line "にどれくらいかかる"
+	cont "かなぁ<……>"
 	done
 
 Route19Fisher2Text_RocksCleared:

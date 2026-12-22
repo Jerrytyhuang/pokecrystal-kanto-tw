@@ -57,7 +57,7 @@ CinnabarIslandBlueText:
 
 	para "ところでおまえなに"
 	line "かようか？オレと"
-	cont "た高いたいのか？"
+	cont "戦いたいのか？"
 
 	para "<……>わりぃがいま"
 	line "戦うきぶんじゃ"
@@ -80,10 +80,10 @@ CinnabarIslandBlueText:
 	line "<……>…まあいいやオ"
 	cont "レは<TRAINER>だか"
 	cont "らな強いヤツがいた"
-	cont "らた高いたくなるん"
+	cont "ら戦いたくなるん"
 	cont "だけどな"
 
-	para "おまえオレとた高い"
+	para "おまえオレと戦い"
 	line "たければトキワの"
 	cont "ジムにこいよそのと"
 	cont "き相手してやるぜ"

@@ -151,7 +151,7 @@ TrainerSilphCo9FG1ABeatenText:
 	done
 
 TrainerSilphCo9FG1AAfterText:
-	text "おれもきみ暗いの"
+	text "おれもきみくらいの"
 	line "ころから<TRAINER>"
 	cont "にな<TM>いれば<……>"
 	done

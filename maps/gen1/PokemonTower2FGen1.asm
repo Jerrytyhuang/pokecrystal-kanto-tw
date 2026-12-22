@@ -94,7 +94,7 @@ PokemonTower2FG1RivalText:
 	para "おまえの<POKEMON>ま"
 	line "だしんでないだろ！"
 	para "まきぜつさせる"
-	line "暗いはしてや"
+	line "くらいはしてや"
 	cont "れるけどな！"
 	cont "いくぞあいぼう！」"
 	done

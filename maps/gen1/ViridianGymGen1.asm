@@ -496,8 +496,8 @@ ViridianGymG1GiovanniIntroText:
 	done
 
 ViridianGymG1GiovanniWinText:
-	text "ハッ！すさまじいた"
-	line "高いだ<KOUGEKI>な！"
+	text "ハッ！すさまじい戦"
+	line "いだ<KOUGEKI>な！"
 	para "きみのかちだ！"
 	line "そのあかしに"
 	cont "グリーンバッジだ！"

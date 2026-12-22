@@ -79,7 +79,7 @@ SailorTerrellSeenText:
 	done
 
 SailorTerrellBeatenText:
-	text "きみのた高いかた"
+	text "きみの戦いかた"
 	line "強さとやさしさがか"
 	cont "んじられる"
 	done

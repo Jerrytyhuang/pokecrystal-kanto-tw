@@ -98,7 +98,7 @@ CeladonEusineText1:
 
 EusineLeavesCeladonText:
 	text "<PLAYER>きい"
-	line "高い？"
+	line "たかい？"
 
 	para "スズのとうにに"
 	line "じいろの<POKEMON>が"
@@ -117,7 +117,7 @@ NoBeastsText:
 
 	para "伝説のライコウと"
 	line "エンテイはもうつか"
-	cont "まえ高い？"
+	cont "まえたかい？"
 
 	para "<……><……><……>"
 

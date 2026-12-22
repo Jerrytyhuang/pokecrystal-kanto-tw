@@ -496,7 +496,7 @@ Text_CongratulationsYouveBeatenAllTheTrainers:
 	line "しました！"
 
 	para "ごうかけいひんを"
-	line "お私します！"
+	line "おわたしします！"
 
 	para ""
 	done
@@ -576,7 +576,7 @@ Text_ReadBattleTowerRules:
 
 Text_BattleTowerRules:
 	text "3ひきの<POKEMON>を"
-	line "えらんでた高い"
+	line "えらんで戦い"
 	cont "ます。"
 
 	para "3ひきはべつべつの"

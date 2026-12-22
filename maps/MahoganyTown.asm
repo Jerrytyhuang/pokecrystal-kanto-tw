@@ -149,8 +149,9 @@ RageCandyBarMerchantTryOneText:
 	line "いかりまんじゅうを"
 	cont "食べてみなよ！"
 
-	para "いまならた<KOUGEKI>の"
-	line "{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}円だ！かうかい？"
+	para "いまならたったの"
+	line "{d:MAHOGANYTOWN_RAGECANDYBAR_PRICE}円だ！"
+	cont "かうかい？"
 	done
 
 RageCandyBarMerchantSavorItText:

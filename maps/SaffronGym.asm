@@ -124,7 +124,7 @@ SabrinaIntroText:
 	line "ズバり私のもつ"
 	cont "バッジ！"
 
-	para "私た高いはすき"
+	para "私戦いはすき"
 	line "じゃないけど<……>"
 	cont "バッジをふさわしい"
 	cont "相手にわたすことが"
@@ -289,7 +289,7 @@ SaffronGymGuideText:
 	done
 
 SaffronGymGuideWinText:
-	text "素晴らしいた高い"
+	text "素晴らしい戦い"
 	line "だ<KOUGEKI>ぜ！"
 	done
 

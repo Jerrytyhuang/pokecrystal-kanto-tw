@@ -79,7 +79,7 @@ AgathaG1IntroText:
 	line "じゃ！"
 	para "<PLAYER>！"
 	line "本当の<TRAINER>の"
-	cont "た高いというものを"
+	cont "戦いというものを"
 	cont "見せてやろう！"
 	done
 

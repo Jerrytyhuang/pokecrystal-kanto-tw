@@ -8,6 +8,6 @@ UpdateItemDescription:
 	ld a, [wMenuSelection]
 	cp -1
 	ret z
-	decoord 1, 14
+	decoord 1, 13
 	farcall PrintItemDescription
 	ret

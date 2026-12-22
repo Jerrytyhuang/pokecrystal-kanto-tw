@@ -115,7 +115,7 @@ PewterCityG1CooltrainerMText:
 
 PewterCityG1DidYouCheckMuseumText:
 	text "博物館にはもういっ"
-	line "高い？"
+	line "たかい？"
 	done
 
 PewterCityG1FossilsAmazingText:

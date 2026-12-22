@@ -1277,9 +1277,9 @@ ElmStudyingEggText:
 	done
 
 ElmAideHasEggText:
-	text "ウツギ"
-	line "「<PLAY_G>？じょ"
-	cont "しゅにはあえ高い？"
+	text "ウツギ「<PLAY_G>？"
+	line "じょしゅには"
+	cont "あえたかい？"
 	para "タマゴを持<TM>"
 	line "キキョウの"
 	cont "<POKEMON>センターに"

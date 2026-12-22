@@ -202,7 +202,7 @@ TrainerFuchsiaGymG1DBeatenText:
 
 TrainerFuchsiaGymG1DAfterText:
 	text "どくやねむりのワザ"
-	line "がすきさ。た高いが"
+	line "がすきさ。戦いが"
 	cont "おわ<TM>もこうかが"
 	cont "のこるからな"
 	done

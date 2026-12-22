@@ -45,17 +45,17 @@ UnusedSweetHoneyAfterText1: ; unreferenced
 
 UnusedSweetHoneyAfterText2: ; unreferenced
 	text "あまいミツをきに"
-	line "ぬ<TM>み高い？"
+	line "ぬ<TM>みたかい？"
 
 	para "なにか面白いこと"
-	line "あっ高い？"
+	line "あったかい？"
 	done
 
 UnusedSweetHoneyAfterText3: ; unreferenced
 	text "あまいミツをきに"
-	line "ぬ<TM>み高い？"
+	line "ぬ<TM>みたかい？"
 
-	para "1か暗いまつと"
+	para "1かくらいまつと"
 	line "<POKEMON>がよ<TM>く"
 	cont "るみたいだよ"
 	done

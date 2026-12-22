@@ -8,7 +8,7 @@ AlanAskNumber1Text:
 	cont "るから"
 
 	para "おち<WATASHI>道具に"
-	line "きづき安いんだ。"
+	line "きづきやすいんだ。"
 
 	para "こんどなんか"
 	line "ひろ<KOUGEKI>らきみに"

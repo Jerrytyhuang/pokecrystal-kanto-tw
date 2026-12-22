@@ -165,7 +165,7 @@ VermilionCityG1Sailor2ScriptText:
 	text "サントアンヌごうは"
 	line "ゆうめいなごうか"
 	cont "きゃくせんさ。"
-	para "まいとしい近い"
+	para "まいとしいちかい"
 	line "クチバ港にきこうす"
 	cont "るんだ。"
 	done

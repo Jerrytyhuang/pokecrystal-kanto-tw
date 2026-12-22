@@ -946,8 +946,8 @@ Text_MysteryGiftDeliveryGuy_Intro:
 	line "きみが<PLAYER>"
 	cont "さんですね？"
 
-	para "こちらをお私する"
-	line "ようにたのまれて"
+	para "こちらをおわたしす"
+	line "るようにたのまれて"
 	cont "いる。"
 	done
 

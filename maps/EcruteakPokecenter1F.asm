@@ -162,7 +162,7 @@ EcruteakPokecenter1FPokefanMText:
 
 EcruteakPokecenter1FPokefanMTextMobile:
 	text "もっといろんなひと"
-	line "とた高いたいだろ？"
+	line "と戦いたいだろ？"
 
 	para "<TRAINER>が"
 	line "あつまる場所が"
@@ -193,7 +193,7 @@ EcruteakPokecenter1FGymGuideText:
 	cont "むれ<……>"
 
 	para "これはいんぼうだ！"
-	line "町がいないぞ！"
+	line "まちがいないぞ！"
 	done
 
 EcruteakPokecenter1F_MapEvents:

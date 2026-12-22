@@ -6,7 +6,7 @@ BethExhilaratingRideText:
 	para "@"
 	text_ram wStringBuffer4
 	text "走るのがと<TM>も"
-	line "早いの。"
+	line "速いの。"
 
 	para "せなかにの<TM>ぜん"
 	line "そくりょくで走ると"

@@ -67,7 +67,7 @@ SeafoamB4FG1BouldersSignText:
 
 SeafoamB4FG1DangerSignText:
 	text "危険！ながれが"
-	line "早いぞ！"
+	line "速いぞ！"
 	done
 SeafoamIslandsB4FGen1_MapEvents:
 	db 0, 0 ; filler

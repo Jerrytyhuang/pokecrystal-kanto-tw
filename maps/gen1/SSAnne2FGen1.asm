@@ -98,7 +98,7 @@ SSAnne2FG1RivalText:
 	line "しょうたいされた"
 	cont "のか？"
 	para "ずかんのほうはどれ"
-	line "暗いすすんだ？"
+	line "くらいすすんだ？"
 	para "おれはもう40しゅ"
 	line "だぜ！"
 	para "いろんな場所に"

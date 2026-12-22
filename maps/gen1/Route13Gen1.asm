@@ -66,7 +66,7 @@ Route13G1Sign:
 
 TrainerRoute13G1ASeenText:
 	text "オレのとり<POKEMON>"
-	line "がた高いたが<TM>"
+	line "が戦いたが<TM>"
 	cont "るぜ！"
 	done
 

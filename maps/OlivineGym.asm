@@ -123,7 +123,7 @@ Jasmine_BetterTrainer:
 
 	para "リーグのきまりなの"
 	line "でこのバッジをお"
-	cont "私します。"
+	cont "わたしします。"
 	done
 
 Text_ReceivedMineralBadge:

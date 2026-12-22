@@ -847,7 +847,7 @@ FriedaGaveGiftText:
 	para "おおっ！"
 	para "すごいわよ！"
 	para "どくタイプのわざが"
-	line "びっくりする暗い"
+	line "びっくりするくらい"
 	cont "強くなるの！"
 	done
 

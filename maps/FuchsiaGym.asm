@@ -385,7 +385,7 @@ FuchsiaGymGuideText:
 	done
 
 FuchsiaGymGuideWinText:
-	text "素晴らしいた高い"
+	text "素晴らしい戦い"
 	line "だ<KOUGEKI>ぜジョウトの"
 	cont "<TRAINER>！"
 	done

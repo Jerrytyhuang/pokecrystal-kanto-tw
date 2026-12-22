@@ -206,7 +206,7 @@ ContestResults_ReadyToJudgeText:
 ContestResults_PlayerWonAPrizeText:
 	text "だい@"
 	text_ram wStringBuffer3
-	text "暗いの<PLAYER>"
+	text "くらいの<PLAYER>"
 	line "しょうひん@"
 	text_ram wStringBuffer4
 	text "！"

@@ -52,8 +52,8 @@ JoeyPackFullText:
 JoeyRematchGiftText:
 	text "また負けたか<……>"
 
-	para "町がいねえおまえす"
-	line "ごく強いぜ。"
+	para "まちがいねえおまえ"
+	line "すごく強いぜ。"
 
 	para "なんども負けてた"
 	line "らだんだんすっきり"

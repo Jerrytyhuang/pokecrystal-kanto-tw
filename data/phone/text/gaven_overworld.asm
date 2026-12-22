@@ -10,8 +10,8 @@ GavenAskNumber1Text:
 	text_ram wStringBuffer4
 	text_start
 	line "と仲間を回復させ"
-	line "たらもういちどた"
-	cont "高いたいんだ。"
+	line "たらもういちど戦"
+	cont "いたいんだ。"
 	done
 
 GavenAskNumber2Text:
@@ -22,8 +22,8 @@ GavenAskNumber2Text:
 	text_ram wStringBuffer4
 	text_start
 	line "と仲間を回復させ"
-	line "たらもういちどた"
-	cont "高いたいんだ。"
+	line "たらもういちど戦"
+	cont "いたいんだ。"
 	done
 
 GavenNumberAcceptedText:

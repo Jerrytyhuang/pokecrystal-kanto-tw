@@ -420,7 +420,7 @@ BuenaPhoneFavoriteSlotMachineAnswerText:
 	cont "さしぶりなのよね。"
 
 if DEF(_CRYSTAL_AU)
-	para "あたり安いだいも"
+	para "あたりやすいだいも"
 	line "あるんだ<TM>。"
 else
 	para "じつはおきにいりの"

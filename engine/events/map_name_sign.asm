@@ -105,10 +105,22 @@ PlaceMapNameSign::
 	cp 60
 	ret z
 	cp 59
-	jr nz, .already_initialized
+	jr nz, .not_init
+	call LoadMapNameSignGFX
 	call InitMapNameFrame
 	call PlaceMapNameCenterAlign
 	farcall HDMATransfer_OnlyTopFourRows
+	jr .already_initialized
+.not_init
+	cp 1
+	jr nz, .already_initialized
+	ld a, $90
+	ldh [rWY], a
+	ldh [hWY], a
+	xor a
+	ldh [hLCDCPointer], a
+	call LoadFontsExtra
+	ret
 .already_initialized
 	ld a, $80
 	ld a, $70
@@ -149,7 +161,7 @@ PlaceMapNameCenterAlign:
 	srl a
 	ld b, 0
 	ld c, a
-	hlcoord 0, 2
+	hlcoord 0, 1
 	add hl, bc
 	ld de, wStringBuffer1
 	call PlaceString

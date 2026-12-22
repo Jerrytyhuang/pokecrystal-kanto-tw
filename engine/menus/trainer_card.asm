@@ -115,6 +115,7 @@ TrainerCard_Page1_LoadGFX:
 	lb bc, BANK(CardStatusGFX), 86
 	call Request2bpp
 	call TrainerCard_Page1_PrintDexCaught_GameTime
+	call WaitBGMap
 	call TrainerCard_IncrementJumptable
 	ret
 
@@ -282,7 +283,7 @@ TrainerCard_PrintTopHalfOfCard:
 	call PrintNum
 	hlcoord 6, 5
 	ld de, wMoney
-	lb bc, 3, 7
+	lb bc, 3, 6
 	call PrintNumBig
 	ld de, .YuanString
 	call PlaceString
@@ -355,7 +356,7 @@ TrainerCard_Page1_PrintDexCaught_GameTime:
 
 .Dex_PlayTime:
 	db   "ずかん"
-	next "時間@"
+	next "プレイ時間@"
 
 .Unused: ; unreferenced
 	db "@"
@@ -504,9 +505,9 @@ TrainerCard_Page2_3_PlaceLeadersFaces:
 	ret
 
 TrainerCard_Page1_PrintGameTime:
-	hlcoord 10, 12
+	hlcoord 12, 12
 	ld de, wGameTimeHours
-	lb bc, 2, 4
+	lb bc, 2, 3
 	call PrintNumBig
 	inc hl ; the blinking colon tile
 	ld de, wGameTimeMinutes
@@ -515,7 +516,7 @@ TrainerCard_Page1_PrintGameTime:
 	ldh a, [hVBlankCounter]
 	and $1f
 	ret nz
-	hlcoord 14, 12
+	hlcoord 15, 12
 	ld a, [hl]
 	xor ' ' ^ $2e ; alternate between space and small colon ($2e) tiles
 	ld [hl], a

@@ -194,7 +194,7 @@ SaffronCityG1TrainerTips1Text:
 SaffronCityG1TrainerTips2Text:
 	text "おとくなけいじばん"
 	para "スーパーボールは"
-	line "つかまえ安いぞ。"
+	line "つかまえやすいぞ。"
 	para "つかまえにくい"
 	line "<POKEMON>につか<TM>"
 	cont "みよう。"

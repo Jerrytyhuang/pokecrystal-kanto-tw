@@ -250,7 +250,7 @@ Route31MailRecipientScript:
 	end
 
 ReceivedSpearowMailText:
-	db   "くらやみのほらあなは"
+	db   "くらやみのほらあな"
 	next "べつのみちへつづく@"
 
 Route31YoungsterScript:
@@ -317,7 +317,7 @@ Text_Route31SleepyMan:
 	cont "し<……>"
 	para "ぼくが野生の"
 	line "<POKEMON>だ<KOUGEKI>"
-	cont "らつかまり安い"
+	cont "らつかまりやすい"
 	cont "状態だ<……>ぐー<……>"
 	cont "スヤスヤ<……>"
 	para "かんたんにつかまり"

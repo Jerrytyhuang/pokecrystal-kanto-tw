@@ -181,7 +181,7 @@ ViridianCityG1TrainerTips1Text:
 	para "たくさんつかまえて"
 	line "コレクションし"
 	cont "よう！"
-	para "おおいほどた高いが"
+	para "おおいほど戦いが"
 	line "らくになる！"
 	done
 

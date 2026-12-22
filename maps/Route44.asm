@@ -335,7 +335,7 @@ FisherWilton1BeatenText:
 FisherWiltonHugePoliwagText:
 	text "にげたニョロモ<……>"
 	line "あれはでかか<KOUGEKI>"
-	cont "5メートル暗い"
+	cont "5メートルくらい"
 	cont "あ<KOUGEKI>ね！"
 
 	para "5メートルは"
@@ -486,7 +486,7 @@ CooltrainerfCybilBeatenText:
 	done
 
 CooltrainerfCybilAfterBattleText:
-	text "いろんなた高いを"
+	text "いろんな戦いを"
 	line "けいけんしてみんな"
 	cont "強くな<TM>いくのよ"
 

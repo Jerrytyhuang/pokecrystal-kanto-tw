@@ -26,7 +26,7 @@ ParseMailLanguage:
 	ret
 
 ; The regular font.
-StandardEnglishFont:
+StandardEnglishFont::
 INCBIN "gfx/font/english.1bpp"
 
 ; An extended font.

@@ -161,8 +161,8 @@ TrainerHouseB1FCalBeatenText:
 	done
 
 TrainerHouseB1FCalBeforeText:
-	text "はるばる遠くからた"
-	line "高いにきたんだぞ。"
+	text "はるばる遠くから戦"
+	line "いにきたんだぞ。"
 	done
 
 TrainerHouseB1F_MapEvents:

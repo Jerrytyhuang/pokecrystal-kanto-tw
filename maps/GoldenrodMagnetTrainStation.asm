@@ -145,7 +145,7 @@ GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
 
 GoldenrodMagnetTrainStationGentlemanText:
 	text "わしが社長！"
-	para "<POKEMON>よりも早い"
+	para "<POKEMON>よりも速い"
 	line "てつどう！それが"
 	cont "夢だ<KOUGEKI>んだ！"
 	para "これでジョウトと"

@@ -16,7 +16,7 @@ TullyDefeatedMonText:
 	text "。"
 
 	para "そいつがでかくてこ"
-	line "れ暗いあ<KOUGEKI>。"
+	line "れくらいあ<KOUGEKI>。"
 
 	para "まあでんわじゃみえ"
 	line "ないけどな。<……>"
@@ -29,7 +29,7 @@ TullyLostAMonText:
 	cont "をのがしたぞ。"
 
 	para "そいつがでかくてこ"
-	line "れ暗いあ<KOUGEKI>。"
+	line "れくらいあ<KOUGEKI>。"
 
 	para "まあでんわじゃみえ"
 	line "ないけどな。<……>"

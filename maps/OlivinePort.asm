@@ -360,7 +360,7 @@ OlivinePortFishingGuru2Text:
 	line "なんぼん持<TM>る？"
 
 	para "つりざおの種類に"
-	line "よ<TM>つり安い"
+	line "よ<TM>つりやすい"
 	cont "<POKEMON>がかわる"
 	cont "んだ！"
 	done

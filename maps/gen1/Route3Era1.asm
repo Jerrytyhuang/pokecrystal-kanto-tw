@@ -166,7 +166,7 @@ R3Lass2BeatenText:
 	done
 
 R3Lass2AfterText:
-	text "た高いたくないなら"
+	text "戦いたくないなら"
 	line "みつからないように"
 	cont "するのね！"
 	done

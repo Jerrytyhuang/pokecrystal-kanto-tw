@@ -64,7 +64,7 @@ ToddDepartmentStoreBargainSaleText:
 	cont "チャンスだ！"
 
 	para "あれ？おみせのひと"
-	line "みたいだっ高い？"
+	line "みたいだったかい？"
 
 	para "まあまねしてみたん"
 	line "だけどね<……>"

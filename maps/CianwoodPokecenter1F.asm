@@ -38,7 +38,7 @@ CianwoodPokecenter1FSuperNerdScript:
 CianwoodPokecenter1FLassText:
 	text "<POKEMON>じまんの"
 	line "マニアにはあっ"
-	cont "高い？"
+	cont "たかい？"
 
 	para "めずらしい<POKEMON>"
 	line "をいつもみんなにみ"

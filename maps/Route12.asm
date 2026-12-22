@@ -120,11 +120,11 @@ FisherBarneyAfterBattleText:
 	text "ボクはやっぱりで"
 	line "んきだと思うんだ"
 
-	para "じゃなか<KOUGEKI>ら"
-	line "発電所がうごか"
-	cont "ない暗いであんなに"
-	cont "みんながあわてたり"
-	cont "しないよ"
+	para "じゃなか<KOUGEKI>ら発電"
+	line "所がうごかないくら"
+	cont "いであんなにみんな"
+	cont "があわてたりしない"
+	cont "よ"
 	done
 
 FisherKyleSeenText:

@@ -21,7 +21,7 @@ Route36RuinsOfAlphGateOfficerText:
 
 Route36RuinsOfAlphGateGrampsText:
 	text "道のへんなきをみ"
-	line "高い？"
+	line "たかい？"
 	para "あれのせいでアルフ"
 	line "のいせきにくるひと"
 	cont "がへ<KOUGEKI>のかも。"

@@ -74,7 +74,7 @@ SaffronPokecenter1FFisherText:
 
 SaffronPokecenter1FFisherReturnedMachinePartText:
 	text "どうくつはくずれ"
-	line "安いのさ"
+	line "やすいのさ"
 
 	para "ここすうねんで"
 	line "ハナダのどうくつみ"

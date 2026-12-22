@@ -441,7 +441,7 @@ SupernerdTeruSeenText:
 	line "しょうを考えてる"
 	cont "かい？"
 	para "あいしょうがわか"
-	line "ればた高いやすくな"
+	line "れば戦いやすくな"
 	cont "るよ！"
 	done
 

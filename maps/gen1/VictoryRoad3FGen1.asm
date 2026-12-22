@@ -174,7 +174,7 @@ TrainerVR3FG1DBeatenText:
 	done
 
 TrainerVR3FG1DAfterText:
-	text "厳しいた高いをの"
+	text "厳しい戦いをの"
 	line "りこえて強くなる"
 	cont "のさ！"
 	done

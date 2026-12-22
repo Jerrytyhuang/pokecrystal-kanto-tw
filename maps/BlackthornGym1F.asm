@@ -177,7 +177,7 @@ ClairWinText:
 	line "て<……>"
 
 	para "しんじられないなに"
-	line "かの町がいよ<……>"
+	line "かのまちがいよ<……>"
 	done
 
 ClairText_GoToDragonsDen:

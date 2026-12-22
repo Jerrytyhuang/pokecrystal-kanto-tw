@@ -263,7 +263,7 @@ TMHM_ShowTMMoveDescription:
 	predef GetTMHMMove
 	ld a, [wTempTMHM]
 	ld [wCurSpecies], a
-	hlcoord 1, 14
+	hlcoord 1, 13
 	call PrintMoveDescription
 	jp TMHM_JoypadLoop
 

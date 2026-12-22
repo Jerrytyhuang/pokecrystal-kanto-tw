@@ -250,7 +250,8 @@ SantosGaveGiftText:
 
 	para "ゴーストタイプのわ"
 	line "ざが強くなるキミが"
-	cont "おどろく暗いね<……>"
+	cont "おどろくくらいね"
+	cont "<……>"
 
 	para "なんだか"
 	line "ぶきみだよね<……>"

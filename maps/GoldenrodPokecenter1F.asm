@@ -348,7 +348,7 @@ GoldenrodPokecomCenterOddEggBriefingText: ; unreferenced
 	line "相手とおこなうので"
 	cont "時間がかかります。"
 	para "でも今回は特別に"
-	line "すぐお私できる"
+	line "すぐおわたしできる"
 	para "不思議なタマゴを"
 	line "ごよういしてあり"
 	cont "ます！今すぐわたせ"

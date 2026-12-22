@@ -14,7 +14,7 @@ ParryAskNumber2Text:
 	done
 
 ParryNumberAcceptedText:
-	text "た高いたくな<KOUGEKI>ら"
+	text "戦いたくな<KOUGEKI>ら"
 	line "でんわするぜ！"
 	done
 
@@ -26,7 +26,7 @@ ParryNumberDeclinedText:
 	line "れるとせいせいす"
 	cont "るな！"
 
-	para "た高いたくな<KOUGEKI>"
+	para "戦いたくな<KOUGEKI>"
 	line "らいつでもここに"
 	cont "いるぞ。"
 	done

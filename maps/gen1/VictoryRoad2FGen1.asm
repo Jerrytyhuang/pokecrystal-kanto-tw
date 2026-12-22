@@ -206,7 +206,8 @@ TrainerVR2FG1DAfterText:
 
 TrainerVR2FG1ESeenText:
 	text "チャンピオンロード"
-	line "はきびしかっ高い？"
+	line "はきびしかったかい"
+	cont "？"
 	done
 
 TrainerVR2FG1EBeatenText:

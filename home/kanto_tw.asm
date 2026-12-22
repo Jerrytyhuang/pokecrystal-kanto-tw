@@ -1,5 +1,10 @@
 ; ROM0 stub: copy CJK bytes before the farcall switches banks.
 TW_CheckCJK::
+	push af
+	ldh a, [hVBlank]
+	cp VBLANK_CREDITS
+	jr z, .credits_bypass
+	pop af
 	cp $60
 	jr c, .try
 	cp '0' ; digit characters ($f6-$ff) also go to the far routine
@@ -9,6 +14,10 @@ TW_CheckCJK::
 	cp $ba
 	jr c, .try
 .none
+	and a
+	ret
+.credits_bypass
+	pop af
 	and a
 	ret
 .try

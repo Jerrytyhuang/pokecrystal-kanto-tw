@@ -51,6 +51,12 @@ Credits::
 	lb bc, BANK(TheEndGFX), 16
 	call Request2bpp
 
+	; Load full 8x8 ASCII Font into vTiles1 ($80-$FF) so Credits renders cleanly without DFS
+	ld de, StandardEnglishFont
+	ld hl, vTiles1
+	lb bc, BANK(StandardEnglishFont), 128
+	call Request1bpp
+
 	ld a, $ff
 	ld [wCreditsBorderFrame], a
 	xor a
@@ -106,6 +112,7 @@ Credits::
 	ldh [hBGMapAddress], a
 	pop af
 	ldh [hVBlank], a
+	call LoadStandardFont
 	pop af
 	ldh [rWBK], a
 	ret
@@ -441,13 +448,79 @@ ConstructCreditsTilemap:
 	ld a, $1
 	call ByteFill
 
-	call WaitBGMap2
 	xor a
 	ldh [hBGMapMode], a
 	ldh [hBGMapAddress], a
 	hlcoord 0, 0
 	call .InitTopPortion
 	call WaitBGMap2
+	; Fill off-screen columns 20..31 of rows 4 and 17 in $9800 (tiles + CGB attrs)
+	; because TWAtomicBGTransfer ignores hBGMapAddress=$0C.
+	call .FillOffscreenBorder
+	ret
+
+.FillOffscreenBorder:
+	xor a
+	ldh [hBGMapMode], a
+	call DelayFrame
+	di
+	; Tiles (VRAM bank 0)
+	xor a
+	ldh [rVBK], a
+	ld hl, $9800 + 4 * BG_MAP_WIDTH + SCREEN_WIDTH
+	ld a, $24
+	call .Write12BorderTiles
+	ld hl, $9800 + 17 * BG_MAP_WIDTH + SCREEN_WIDTH
+	ld a, $20
+	call .Write12BorderTiles
+	; Attributes (VRAM bank 1, palette 1)
+	ldh a, [hCGB]
+	and a
+	jr z, .done_offscreen
+	ld a, 1
+	ldh [rVBK], a
+	ld hl, $9800 + 4 * BG_MAP_WIDTH + SCREEN_WIDTH
+	call .Write12Attrs
+	ld hl, $9800 + 17 * BG_MAP_WIDTH + SCREEN_WIDTH
+	call .Write12Attrs
+	xor a
+	ldh [rVBK], a
+.done_offscreen
+	ei
+	ret
+
+.Write12BorderTiles:
+	ld c, 3
+.tile_loop
+	push af
+	ld b, 4
+.tile_inner
+	push af
+.wait_vram_t
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .wait_vram_t
+	pop af
+	ld [hli], a
+	inc a
+	dec b
+	jr nz, .tile_inner
+	pop af
+	dec c
+	jr nz, .tile_loop
+	ret
+
+.Write12Attrs:
+	ld c, 12
+.attr_loop
+.wait_vram_a
+	ldh a, [rSTAT]
+	and STAT_BUSY
+	jr nz, .wait_vram_a
+	ld a, $01
+	ld [hli], a
+	dec c
+	jr nz, .attr_loop
 	ret
 
 .InitTopPortion:

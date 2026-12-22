@@ -77,8 +77,8 @@ _LinkAskTradeForText::
 
 _MobileBattleMustPickThreeMonText::
 	text "モバイル対戦では"
-	line "3びきえらんでた"
-	cont "高います。"
+	line "3びきえらんで戦"
+	cont "います。"
 
 	para "これでいいですか？"
 	done

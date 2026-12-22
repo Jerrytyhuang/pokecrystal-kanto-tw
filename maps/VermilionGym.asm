@@ -106,7 +106,7 @@ LtSurgeIntroText:
 	text "マチス「へーイ！"
 	line "プアりトルキッド！"
 
-	para "ミーにた高いを"
+	para "ミーに戦いを"
 	line "いどむなんてユーは"
 	cont "みのほどしらず！"
 	cont "ミーのエレクト"

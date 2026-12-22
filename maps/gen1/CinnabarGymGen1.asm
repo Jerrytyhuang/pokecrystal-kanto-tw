@@ -657,7 +657,7 @@ CinnabarGymG1Quiz6Script:
 
 TrainerCinnabarGymG1BSeenText:
 	text "<POKEMON>のほのおが"
-	line "どれ暗いあついか"
+	line "どれくらいあついか"
 	cont "知<TM>るかい？"
 	done
 

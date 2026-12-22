@@ -110,7 +110,7 @@ WillScript_WillDefeatText:
 	line "ボクのやることはか"
 	cont "わらない<TRAINER>"
 	cont "のちょうてんに"
-	cont "たつためた高いつづ"
+	cont "たつため戦いつづ"
 	cont "けるだけ"
 
 	para "きみは次にすすんで"

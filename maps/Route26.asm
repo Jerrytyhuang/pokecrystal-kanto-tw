@@ -290,7 +290,7 @@ CooltrainermJakeAfterBattleText:
 	done
 
 CooltrainermGaven3SeenText:
-	text "厳しいた高いをつ"
+	text "厳しい戦いをつ"
 	line "づけて本当の強さが"
 	cont "みにつく！"
 	done
@@ -352,7 +352,7 @@ CooltrainerfBeth1SeenText:
 
 CooltrainerfBeth1BeatenText:
 	text "やっぱり<POKEMON>は"
-	line "た高いの道具じゃな"
+	line "戦いの道具じゃな"
 	cont "いのよね"
 	done
 

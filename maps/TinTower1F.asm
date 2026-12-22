@@ -311,8 +311,8 @@ TinTower1FEusineSuicuneText:
 	text "ミナキ「すごい！"
 	line "すごすぎる！"
 
-	para "こんな素晴らしいた"
-	line "高いをみたのはは"
+	para "こんな素晴らしい戦"
+	line "いをみたのはは"
 	cont "じめてだかんげき"
 	cont "したよ"
 
@@ -334,7 +334,7 @@ TinTower1FEusineSuicuneText:
 	line "ろいろとしらべてみ"
 	cont "るつもりだ"
 
-	para "素晴らしいた高いを"
+	para "素晴らしい戦いを"
 	line "見せてくれたきみに"
 	cont "かんしゃするぜ"
 

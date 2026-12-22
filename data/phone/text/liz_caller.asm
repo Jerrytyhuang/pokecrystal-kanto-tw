@@ -59,7 +59,7 @@ LizWrongNumberText:
 	para "元気？私はひますぎ"
 	line "て大変！"
 
-	para "あれ…町がえた？"
+	para "あれ…まちがえた？"
 	line "あっごめんなさい！"
 	done
 

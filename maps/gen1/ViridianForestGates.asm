@@ -81,7 +81,7 @@ VFNorthGateSuperNerdText:
 
 VFNorthGateGrampsText:
 	text "みちばたの小さなき"
-	line "にきづい高い？"
+	line "にきづいたかい？"
 	para "特別なわざをつか"
 	line "えばきりたおすこと"
 	cont "ができるんだぜ。"

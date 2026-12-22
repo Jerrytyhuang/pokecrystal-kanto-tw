@@ -49,7 +49,7 @@ SupernerdHughSeenText:
 	done
 
 SupernerdHughBeatenText:
-	text "ゴメン町がえた…"
+	text "ゴメンまちがえた…"
 	done
 
 SupernerdHughAfterBattleText:

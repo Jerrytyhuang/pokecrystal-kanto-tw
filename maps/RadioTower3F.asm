@@ -157,9 +157,9 @@ RadioTower3FPokemonMusicSign:
 RadioTower3FSuperNerdText:
 	text "今までにみつか<KOUGEKI>"
 	line "<POKEMON>のなきごえ"
-	cont "は全部そろえ<WATASHI>"
-	cont "よ！200種類暗いあ"
-	cont "るね！"
+	cont "は全部そろえ<WATASHI>よ！"
+	cont "200種類くらいある"
+	cont "ね！"
 	done
 
 RadioTower3FGymGuideText_Rockets:

@@ -8,7 +8,7 @@ IrwinHangUpText:
 
 IrwinRocketTakeoverRumorText:
 	text "<PLAY_G>きい"
-	line "高い？本当かい？"
+	line "たかい？本当かい？"
 
 	para "コガネのラジオと"
 	line "うを<ROCKET>が"
@@ -252,7 +252,7 @@ IrwinSoMuchToChatAboutText:
 	para "お母さんは元気？"
 
 	para "<POKEMON>たくさんつ"
-	line "かまえ高い？"
+	line "かまえたかい？"
 
 	para "明日ははれるかな？"
 

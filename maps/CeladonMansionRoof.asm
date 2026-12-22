@@ -18,7 +18,8 @@ CeladonMansionRoofFisherText:
 
 	para "こんなに高いところ"
 	line "すきなのはおれとけ"
-	cont "むり暗いだろうな！"
+	cont "むりくらいだろうな"
+	cont "！"
 	done
 
 CeladonMansionRoofGraffitiText:

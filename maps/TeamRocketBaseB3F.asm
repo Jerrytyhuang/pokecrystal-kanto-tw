@@ -514,9 +514,9 @@ ScientistRossAfterBattleText:
 	text "<POKEMON>をくるわせ"
 	line "るでんぱ<……>"
 
-	para "実験は成功私も"
-	line "しゅっせ町がいなし"
-	cont "負けた暗いどうでも"
+	para "実験は成功私もしゅ"
+	line "っせまちがいなし負"
+	cont "けたくらいどうでも"
 	cont "いいか"
 
 	para "しゅっせ"

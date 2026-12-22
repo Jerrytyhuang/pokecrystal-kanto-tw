@@ -234,7 +234,7 @@ EarlsPokemonAcademyGameboyKid2Text:
 
 EarlsPokemonAcademyYoungster2Text:
 	text "きのみをもたせると"
-	line "た高いのさいちゅ"
+	line "戦いのさいちゅ"
 	cont "うに自分で回復す"
 	cont "るよ。"
 	para "ほかにもいろも"
@@ -257,7 +257,7 @@ AcademyPoisonText:
 	text "どく状態だと"
 	line "どんどん体力が"
 	cont "へ<TM>いく。"
-	para "た高いのあともき"
+	para "戦いのあともき"
 	line "えないし歩くたびに"
 	cont "体力がへる。"
 	para "なおすにはどくけし"
@@ -268,7 +268,7 @@ AcademyParalysisText:
 	text "まひは素早さがさが"
 	line "りうごけないことも"
 	cont "ある。"
-	para "た高いのあとも"
+	para "戦いのあとも"
 	line "きえない。なおすに"
 	cont "はまひなおしをつか"
 	cont "おう。"
@@ -278,7 +278,7 @@ AcademySleepText:
 	text "ねむっ<WATASHI>と"
 	line "<POKEMON>はうごけ"
 	cont "ない。"
-	para "た高いのあとも"
+	para "戦いのあとも"
 	line "起きたりしない。"
 	cont "ねむけざましで"
 	para "おこそう。すぐに"
@@ -290,7 +290,7 @@ AcademyBurnText:
 	line "体力がへる。"
 	para "こうげきりょくも"
 	line "さがるぞ。"
-	para "た高いのあとも"
+	para "戦いのあとも"
 	line "きえない。"
 	para "なおすにはやけどな"
 	line "おしだ。"
@@ -299,7 +299,7 @@ AcademyBurnText:
 AcademyFreezeText:
 	text "こおり状態になると"
 	line "なんもできない。"
-	para "た高いのあとも"
+	para "戦いのあとも"
 	line "こお<KOUGEKI>ままだ。"
 	para "こおりなおしでとか"
 	line "そう。"
@@ -322,7 +322,7 @@ AcademyNotebookText1:
 	cont "せる。"
 	para "どくややけどな"
 	line "らもっとつかまえ"
-	cont "安い。"
+	cont "やすい。"
 	para "つづきをよむ？"
 	done
 
@@ -331,7 +331,7 @@ AcademyNotebookText2:
 	line "るわざもある。"
 	para "こんらんすると"
 	line "自分をこうげきする"
-	para "こともある。た高い"
+	para "こともある。戦い"
 	line "からでるとなおる。"
 	para "つづきをよむ？"
 	done

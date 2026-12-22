@@ -56,9 +56,9 @@ ReenaHangUpText:
 	done
 
 ReenaForwardText:
-	text "たまたま1か"
-	line "いか<KOUGEKI>暗いでうか"
-	cont "れるな…"
+	text "たまたま1かいか"
+	line "<KOUGEKI>くらいでうかれ"
+	cont "るな…"
 
 	para "ただのまぐれよ！"
 	done

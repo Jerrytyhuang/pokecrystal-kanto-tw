@@ -266,7 +266,7 @@ LakeOfRageLanceIntroText:
 	line "きいてしらべに"
 	cont "きたんだ<……>"
 
-	para "さっきのた高いみ"
+	para "さっきの戦いみ"
 	line "させてもら<KOUGEKI>よ"
 	cont "<PLAY_G>"
 
@@ -304,7 +304,7 @@ LakeOfRageLanceRefusedText:
 LakeOfRageLanceAskHelpText:
 	text "ワタル「ん？てつ"
 	line "だ<TM>くれるきに"
-	cont "なっ高い？"
+	cont "なったかい？"
 	done
 
 LakeOfRageGyaradosCryText:
@@ -402,8 +402,8 @@ CooltrainermAaronBeatenText:
 
 CooltrainermAaronAfterBattleText:
 	text "<POKEMON>も"
-	line "<TRAINER>もた"
-	cont "高いをとおして"
+	line "<TRAINER>も戦"
+	cont "いをとおして"
 	cont "強くなるのだ。"
 	done
 

@@ -102,13 +102,13 @@ ManiasHouseUnusedBookshelf: ; unreferenced
 ManiaText_AskLookAfterShuckle:
 	text "ななんてことだ<……>"
 
-	para "きみとおなじ暗いの"
-	line "としごろでめつきが"
-	cont "するどくてかみの"
+	para "きみとおなじくらい"
+	line "のとしごろでめつき"
+	cont "がするどくてかみの"
 	cont "けながくてなんだか"
-	cont "こわそうな少年に"
-	cont "だいじな<POKEMON>を"
-	cont "とられたよ！"
+	cont "こわそうな少年にだ"
+	cont "いじな<POKEMON>をと"
+	cont "られたよ！"
 
 	para "てもとに1ぴきの"
 	line "こっ<WATASHI>けどまた"

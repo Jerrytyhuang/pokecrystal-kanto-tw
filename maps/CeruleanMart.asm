@@ -37,7 +37,7 @@ CeruleanMart_CooltrainerFText:
 	cont "かてる人<TM>このま"
 	cont "ちじゃジムりーダー"
 	cont "のカスミちゃん"
-	cont "暗いね！"
+	cont "くらいね！"
 	done
 
 CeruleanMart_MapEvents:

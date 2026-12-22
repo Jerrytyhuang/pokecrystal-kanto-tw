@@ -421,7 +421,7 @@ FisherMarvinAfterBattleText:
 
 	para "ハイパーボールより"
 	line "もだんぜんつかまえ"
-	cont "安いわい！"
+	cont "やすいわい！"
 	done
 
 CamperSpencerSeenText:

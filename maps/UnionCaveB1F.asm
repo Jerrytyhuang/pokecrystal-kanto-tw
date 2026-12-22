@@ -101,7 +101,7 @@ HikerLeonardAfterBattleText:
 	line "してる！きみもきに"
 	cont "い<KOUGEKI>らすんでい"
 	cont "いぞ場所はいっぱい"
-	cont "相手るしな"
+	cont "あいてるしな"
 	para "よか<KOUGEKI>ら"
 	line "すんでいいぞ。"
 	para "場所はたっぷりある"
