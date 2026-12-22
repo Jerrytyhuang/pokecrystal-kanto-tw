@@ -1,6 +1,6 @@
 # Pokémon Crystal: Kanto Chronicles (4-Branch Multi-Language Project)
 
-**Language (README):** [繁體中文](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-tw) | **English (current)** | [日本語（漢字）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp) | [にほんご（かな）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/tree/kanto-jp-kana)
+**Language (README):** [繁體中文](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.md) | **English (current)** | [日本語（漢字）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.ja.md) | [にほんご（かな）](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/blob/kanto-tw/README.ja-kana.md)
 
 A non-commercial fan expansion built on [pret/pokecrystal](https://github.com/pret/pokecrystal) (Generation II Game Boy Color engine) that packs **three full chronological eras** onto a single standard **2 MB MBC3 + RTC** cartridge: begin in Gen 1 Pallet Town (*Pokémon Yellow* era) with a following Pikachu, seamlessly transition into *Pokémon Crystal*'s Johto campaign in Round 2, revisit GSC-era Kanto in Round 3, and challenge **Champion Yukinari Oak** at the summit of Mt. Silver.
 
