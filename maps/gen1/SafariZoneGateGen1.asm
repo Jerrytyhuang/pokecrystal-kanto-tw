@@ -69,8 +69,8 @@ SafariGateG1MenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "ふつう 円500@"
-	db "ブイアイピー 円5000@"
+	db "ふつう 500円@"
+	db "VIP 5000円@"
 	db "やめる@"
 
 SafariGateG1BlockScript:

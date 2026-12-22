@@ -1917,7 +1917,7 @@ _BackAlreadyText::
 
 	para "ひきとるなら"
 	line "りょうきんは"
-	cont "円100じゃ"
+	cont "100円じゃ"
 	done
 
 _HaveNoRoomText::
