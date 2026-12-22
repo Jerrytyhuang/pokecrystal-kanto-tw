@@ -230,8 +230,7 @@ _MysteryGiftFiveADayText::
 
 _MysteryGiftOneADayText::
 	text "抱歉，每人每天"
-	line "只能交換一次禮物"
-	cont "。"
+	line "只能交換一次禮物。"
 	prompt
 
 _MysteryGiftSentText::
@@ -550,8 +549,7 @@ _SweetScentNothingText::
 	done
 
 _SquirtbottleNothingText::
-	text "<PLAYER>灑了些水"
-	line "。"
+	text "<PLAYER>灑了些水。"
 
 	para "但是什麼事也沒有"
 	line "發生……"
@@ -1294,15 +1292,13 @@ _TrainerRankingExplanationText:: ; unreferenced
 	line "排行榜！"
 
 	para "您剛傳送的紀錄"
-	line "或許能榜上有名喔"
-	cont "！"
+	line "或許能榜上有名喔！"
 
 	para ""
 	done
 
 _TrainerRankingNoDataText:: ; unreferenced
-	text "目前沒有排行資料"
-	line "。"
+	text "目前沒有排行資料。"
 
 	para "請連線取得排行"
 	line "資料。"
@@ -1319,8 +1315,7 @@ _MemoryGameDarnText::
 	done
 
 _StartMenuContestEndText::
-	text "要結束捕蟲大賽嗎"
-	line "？"
+	text "要結束捕蟲大賽嗎？"
 	done
 
 _ItemsTossOutHowManyText::

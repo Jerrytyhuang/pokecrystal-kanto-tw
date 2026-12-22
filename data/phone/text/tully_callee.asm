@@ -34,8 +34,7 @@ TullyGreetText:
 	text_ram wStringBuffer3
 	text "……"
 
-	para "早安！天氣真棒呢"
-	line "！"
+	para "早安！天氣真棒呢！"
 	done
 
 TullyGreetDayText:

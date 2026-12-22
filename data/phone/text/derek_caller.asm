@@ -27,8 +27,8 @@ DerekDefeatedMonText:
 	para "你不覺得太驚人了"
 	line "嗎？"
 
-	para "我的皮卡丘超棒的"
-	line "！我的皮卡丘天下"
+	para "我的皮卡丘超棒的！"
+	line "我的皮卡丘天下"
 	cont "第一！"
 	done
 
@@ -49,8 +49,7 @@ DerekLostAMonText:
 	done
 
 DerekHangUpText:
-	text "好啦，下次再聊喔"
-	line "！"
+	text "好啦，下次再聊喔！"
 	done
 
 DerekBugCatchingContestText:
@@ -65,8 +64,7 @@ DerekBugCatchingContestText:
 	done
 
 DerekFoundItemText:
-	text "我想送你一顆金珠"
-	line "。"
+	text "我想送你一顆金珠。"
 
 	para "我的皮卡丘超愛這"
 	line "個的。"
@@ -79,8 +77,8 @@ DerekLetsGetTogetherText:
 	text "你的皮卡丘最近好"
 	line "嗎？"
 
-	para "我們找時間聚一聚"
-	line "，互相炫耀彼此的"
+	para "我們找時間聚一聚，"
+	line "互相炫耀彼此的"
 	cont "皮卡丘吧！"
 	done
 

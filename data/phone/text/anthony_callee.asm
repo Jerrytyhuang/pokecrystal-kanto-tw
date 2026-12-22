@@ -13,8 +13,7 @@ AnthonyAnswerPhoneDayText:
 	text_ram wStringBuffer3
 	text "。"
 
-	para "啊，是<PLAYER>吧"
-	line "？"
+	para "啊，是<PLAYER>吧？"
 	done
 
 AnthonyAnswerPhoneNiteText:
@@ -37,8 +36,7 @@ AnthonyGreetText:
 	done
 
 AnthonyGreetDayText:
-	text "嗨，是<PLAYER>嗎"
-	line "？"
+	text "嗨，是<PLAYER>嗎？"
 
 	para "我是登山男"
 	line "@"

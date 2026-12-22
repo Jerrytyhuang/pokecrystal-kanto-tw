@@ -27,8 +27,7 @@ BeverlyLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text "。"
-	cont "害我有點小生氣呢"
-	cont "。"
+	cont "害我有點小生氣呢。"
 	done
 
 BeverlyHangUpText:
@@ -42,8 +41,7 @@ BeverlyFoundItemText:
 
 	para "如果你願意的話，"
 	line "我想送你一顆，謝"
-	cont "謝你一直陪我聊天"
-	cont "。"
+	cont "謝你一直陪我聊天。"
 
 	para "我會在@"
 	text_ram wStringBuffer5

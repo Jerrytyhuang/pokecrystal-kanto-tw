@@ -17,8 +17,7 @@ WiltonAskNumber2Text:
 
 WiltonNumberAcceptedText:
 	text "如果釣到什麼好東"
-	line "西，我一定通知你"
-	cont "。"
+	line "西，我一定通知你。"
 	done
 
 WiltonNumberDeclinedText:
@@ -46,6 +45,5 @@ WiltonGiftText:
 WiltonPackFullText:
 	text "你的包包滿了嗎？"
 
-	para "那我晚點再給你吧"
-	line "。"
+	para "那我晚點再給你吧。"
 	done

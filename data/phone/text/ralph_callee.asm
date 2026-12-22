@@ -46,6 +46,5 @@ RalphGreetNiteText:
 RalphGenericText:
 	text "你有好好照顧你的"
 	line "寶可夢嗎？一定要"
-	cont "善待自己的夥伴喔"
-	cont "！"
+	cont "善待自己的夥伴喔！"
 	done

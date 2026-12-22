@@ -36,8 +36,7 @@ JoeyLostAMonText:
 	done
 
 JoeyBattleRematchText:
-	text "我們約出來對戰吧"
-	line "！"
+	text "我們約出來對戰吧！"
 
 	para "我保證這次會不一"
 	line "樣！"
@@ -58,8 +57,8 @@ JoeyDevisingStrategiesText:
 	text "我正在研究"
 	line "@"
 	text_ram wStringBuffer4
-	text "的招式"
-	cont "，想一些新戰術。"
+	text "的招式，"
+	cont "想一些新戰術。"
 
 	para "等我想出好點子，"
 	line "我們再來對戰吧！"

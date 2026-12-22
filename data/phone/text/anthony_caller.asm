@@ -93,8 +93,7 @@ AnthonyWasntPayingAttentionText:
 
 AnthonyReminderText:
 	text "喂！你不會忘記我"
-	line "們約好要對戰了吧"
-	cont "？"
+	line "們約好要對戰了吧？"
 
 	para "就在@"
 	text_ram wStringBuffer5

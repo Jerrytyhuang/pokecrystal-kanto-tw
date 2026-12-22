@@ -9,8 +9,7 @@ BethAskNumber1Text:
 
 	para "藉由挑戰像你這樣"
 	line "強大的訓練家，我"
-	cont "覺得自己也能變強"
-	cont "。"
+	cont "覺得自己也能變強。"
 
 	para "所以怎麼樣？"
 
@@ -21,8 +20,7 @@ BethAskNumber1Text:
 BethAskNumber2Text:
 	text "藉由挑戰像你這樣"
 	line "強大的訓練家，我"
-	cont "覺得自己也能變強"
-	cont "。"
+	cont "覺得自己也能變強。"
 
 	para "所以怎麼樣？"
 
@@ -31,8 +29,7 @@ BethAskNumber2Text:
 	done
 
 BethNumberAcceptedText:
-	text "改天再一起對戰吧"
-	line "！"
+	text "改天再一起對戰吧！"
 	done
 
 BethNumberDeclinedText:

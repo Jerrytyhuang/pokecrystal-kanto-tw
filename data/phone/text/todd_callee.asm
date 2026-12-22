@@ -59,8 +59,8 @@ ToddGenericText:
 	text "你都是怎麼培育寶"
 	line "可夢的呀？"
 
-	para "我什麼方法都試過"
-	line "，像是寄放在培育"
+	para "我什麼方法都試過，"
+	line "像是寄放在培育"
 
 	para "屋，還有用道具強"
 	line "化牠們之類的。"

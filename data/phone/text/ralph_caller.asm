@@ -33,7 +33,7 @@ RalphLostAMonText:
 
 	para "我原本正沮喪著，"
 	line "結果他竟然分了我"
-	cont "幾顆精靈球。"
+	cont "幾顆寶貝球。"
 
 	para "哈哈，害我開心了"
 	line "一整天呢！"
@@ -43,8 +43,7 @@ RalphBattleRematchText:
 	text "要不要跟我對戰一"
 	line "場呢？"
 
-	para "太好了，你答應了"
-	line "！"
+	para "太好了，你答應了！"
 
 	para "年紀輕輕還真好說"
 	line "話呢。"
@@ -60,8 +59,7 @@ RalphHangUpText:
 	done
 
 RalphItemText:
-	text "聽我說，我…好痛"
-	line "！"
+	text "聽我說，我…好痛！"
 
 	para "呃，抱歉！現在"
 	line "@"
@@ -86,8 +84,7 @@ RalphItemText:
 
 RalphNoItemText:
 	text "對，我知道。你在"
-	line "找稀有的寶可夢吧"
-	cont "。"
+	line "找稀有的寶可夢吧。"
 
 	para "不過我最近釣到的"
 	line "全都是鯉魚王……"
@@ -107,8 +104,7 @@ RalphReminderText:
 RalphHurryText:
 	text "嘿，你怎麼搞的？"
 
-	para "不來釣千針魚了嗎"
-	line "？"
+	para "不來釣千針魚了嗎？"
 
 	para "我在32號道路，快"
 	line "點過來吧！"

@@ -2,9 +2,8 @@ ToddLooksCuteLikeMeText:
 	text "我的@"
 	text_ram wStringBuffer4
 	text_start
-	line "長得越來越像我了"
-	cont "，也越來越可愛了"
-	cont "！"
+	line "長得越來越像我了，"
+	cont "也越來越可愛了！"
 	done
 
 ToddDefeatedMonText:
@@ -79,8 +78,7 @@ ToddSavingUpForBargainSaleText:
 ToddLookingForwardToBattleText:
 	text "你在哪裡呀？"
 
-	para "我們快點來對戰吧"
-	line "！"
+	para "我們快點來對戰吧！"
 
 	para "我會在@"
 	text_ram wStringBuffer5
@@ -94,6 +92,5 @@ ToddHaveYouGoneToDepartmentStoreText:
 	cont "去偵查過了喔！"
 
 	para "有好多超划算的商"
-	line "品，你趕快過去吧"
-	cont "！"
+	line "品，你趕快過去吧！"
 	done

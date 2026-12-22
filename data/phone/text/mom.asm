@@ -26,8 +26,8 @@ MomPhoneGenericAreaText:
 	text "？"
 
 	para "媽媽從來沒去過那"
-	line "裡呢。聽起來真棒"
-	cont "，<PLAYER>。"
+	line "裡呢。聽起來真棒，"
+	cont "<PLAYER>。"
 	done
 
 MomPhoneNewBarkText:
@@ -76,8 +76,7 @@ MomCheckBalanceText:
 	text_ram wStringBuffer3
 	text "喔。"
 
-	para "要繼續幫你存錢嗎"
-	line "？"
+	para "要繼續幫你存錢嗎？"
 	done
 
 MomImportantToSaveText:
@@ -98,8 +97,7 @@ MomYouveSavedText:
 	text_ram wStringBuffer3
 	text "喔。"
 
-	para "要重新開始存錢嗎"
-	line "？"
+	para "要重新開始存錢嗎？"
 	done
 
 MomOKIllSaveText:
@@ -113,8 +111,8 @@ MomPhoneWontSaveMoneyText:
 	done
 
 MomPhoneHangUpText:
-	text "<PLAYER>，加油喔"
-	line "！媽媽會一直替你"
+	text "<PLAYER>，加油喔！"
+	line "媽媽會一直替你"
 	cont "打氣的！"
 	done
 

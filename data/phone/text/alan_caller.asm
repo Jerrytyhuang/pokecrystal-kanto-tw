@@ -69,9 +69,8 @@ AlanHaventPickedUpAnythingText:
 	done
 
 AlanReminderText:
-	text "再不快點對戰的話"
-	line "，我要忘記戰術了"
-	cont "！"
+	text "再不快點對戰的話，"
+	line "我要忘記戰術了！"
 
 	para "我在@"
 	text_ram wStringBuffer5
@@ -81,8 +80,7 @@ AlanReminderText:
 
 AlanComePickUpGiftText:
 	text "我還得寫作業，你"
-	line "能馬上來拿禮物嗎"
-	cont "？"
+	line "能馬上來拿禮物嗎？"
 
 	para "我在@"
 	text_ram wStringBuffer5

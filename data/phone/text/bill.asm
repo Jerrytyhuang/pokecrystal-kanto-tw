@@ -2,24 +2,21 @@ BillPhoneMornGreetingText:
 	text "早安！"
 
 	para "這裡是寶可夢寄放"
-	line "系統管理服務中心"
-	cont "。"
+	line "系統管理服務中心。"
 	done
 
 BillPhoneDayGreetingText:
 	text "你好！"
 
 	para "這裡是寶可夢寄放"
-	line "系統管理服務中心"
-	cont "。"
+	line "系統管理服務中心。"
 	done
 
 BillPhoneNiteGreetingText:
 	text "晚安！"
 
 	para "這裡是寶可夢寄放"
-	line "系統管理服務中心"
-	cont "。"
+	line "系統管理服務中心。"
 	done
 
 BillPhoneGenericText:

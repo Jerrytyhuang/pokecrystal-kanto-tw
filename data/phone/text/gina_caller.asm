@@ -39,8 +39,7 @@ GinaBattleRematchText:
 	line "等你喔。"
 
 	para "……下次能不能對"
-	line "我手下留情一點呢"
-	cont "？"
+	line "我手下留情一點呢？"
 	done
 
 GinaHangUpText:
@@ -83,8 +82,7 @@ GinaHaventFoundAnythingYetText:
 GinaReminderText:
 	text "啊，<PLAY_G>！"
 	line "我們約好的對戰，"
-	cont "你什麼時候會來呢"
-	cont "？"
+	cont "你什麼時候會來呢？"
 
 	para "別忘了，在"
 	line "@"
@@ -93,8 +91,8 @@ GinaReminderText:
 	done
 
 GinaComePickUpText:
-	text "為了把禮物送給你"
-	line "，我等得都有點心"
+	text "為了把禮物送給你，"
+	line "我等得都有點心"
 	cont "急了呢！"
 
 	para "快來@"

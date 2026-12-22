@@ -3,8 +3,7 @@ ErinMonIsMuchStrongerText:
 	text "的@"
 	text_ram wStringBuffer4
 	text_start
-	line "比以前強上許多囉"
-	cont "！"
+	line "比以前強上許多囉！"
 	done
 
 ErinDefeatedMonText:
@@ -55,8 +54,7 @@ ErinWorkingHardText:
 
 ErinComeBattleText:
 	text "啊，<PLAY_G>！"
-	line "快來跟艾琳對戰吧"
-	cont "！"
+	line "快來跟艾琳對戰吧！"
 
 	para "我會在@"
 	text_ram wStringBuffer5

@@ -42,8 +42,7 @@ DanaPhoneFullText:
 	done
 
 DanaRematchText:
-	text "你真的遲到好久喔"
-	line "！"
+	text "你真的遲到好久喔！"
 
 	para "我早就迫不及待要"
 	line "開打了！"

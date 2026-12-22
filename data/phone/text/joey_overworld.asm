@@ -13,15 +13,14 @@ JoeyAskNumber2Text:
 	text "可以給我你的電話"
 	line "號碼嗎？"
 
-	para "我不想一直輸給你"
-	line "！我們一定要再戰"
+	para "我不想一直輸給你！"
+	line "我們一定要再戰"
 	cont "一場，好嗎？"
 	done
 
 JoeyNumberAcceptedText:
 	text "只要手癢想對戰，"
-	line "我就會打電話給你"
-	cont "！"
+	line "我就會打電話給你！"
 	done
 
 JoeyNumberDeclinedText:
@@ -55,12 +54,11 @@ JoeyRematchGiftText:
 	para "毫無疑問——你真"
 	line "的很強。"
 
-	para "被你打敗這麼多次"
-	line "，現在反而覺得很"
+	para "被你打敗這麼多次，"
+	line "現在反而覺得很"
 	cont "痛快呢！"
 
 	para "來，這個拿去吧。"
 	line "用它變得更強，這"
-	cont "樣我也會跟著變強"
-	cont "！"
+	cont "樣我也會跟著變強！"
 	done

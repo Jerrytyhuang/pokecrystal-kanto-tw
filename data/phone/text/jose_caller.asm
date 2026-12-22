@@ -18,8 +18,8 @@ JoseDefeatedMonText:
 	text "。"
 
 	para "你真該看看大蔥鴨"
-	line "揮舞那根蔥的樣子"
-	cont "，帥呆了！"
+	line "揮舞那根蔥的樣子，"
+	cont "帥呆了！"
 	done
 
 JoseLostAMonText:
@@ -30,8 +30,7 @@ JoseLostAMonText:
 
 	para "我原本想抓牠，但"
 	line "牠逃得比我想像中"
-	cont "還快，真有點失望"
-	cont "。"
+	cont "還快，真有點失望。"
 	done
 
 JoseBattleRematchText:
@@ -62,8 +61,8 @@ JoseFoundItemText:
 
 	para "來@"
 	text_ram wStringBuffer5
-	text "找我"
-	line "，我就交給你喔。"
+	text "找我，"
+	line "我就交給你喔。"
 	done
 
 JoseHaventGottenItemYetText:
@@ -100,6 +99,6 @@ JoseComePickUpText:
 
 	para "來@"
 	text_ram wStringBuffer5
-	text "找我"
-	line "，我就交給你喔。"
+	text "找我，"
+	line "我就交給你喔。"
 	done

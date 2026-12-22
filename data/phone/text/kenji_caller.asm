@@ -24,8 +24,7 @@ KenjiIllHaveTimeToChatTomorrowText:
 	text "抱歉，我修行時沒"
 	line "辦法聊天！"
 
-	para "明天就有時間聊了"
-	line "！"
+	para "明天就有時間聊了！"
 
 	para "咿哈——！"
 	done
@@ -48,8 +47,7 @@ KenjiHangUpNightText:
 	text "午休時充分休息過"
 	line "了。"
 
-	para "現在該繼續修行了"
-	line "！"
+	para "現在該繼續修行了！"
 
 	para "喔呀啊——！"
 	done

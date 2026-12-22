@@ -42,8 +42,8 @@ TiffanyRematchText:
 	done
 
 TiffanyGiftText:
-	text "你花了好多時間呢"
-	line "。看這個！"
+	text "你花了好多時間呢。"
+	line "看這個！"
 
 	para "是不是很可愛？這"
 	line "是粉紅緞帶喔。"

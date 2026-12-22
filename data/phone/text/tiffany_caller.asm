@@ -39,13 +39,12 @@ TiffanyLostAMonText:
 	cont "的速度逃跑了！"
 
 	para "我就是忍不住想好"
-	line "好保護我的皮皮嘛"
-	cont "。"
+	line "好保護我的皮皮嘛。"
 	done
 
 TiffanyBattleRematchText:
-	text "雖然可能會嚇到你"
-	line "，但要不要來對戰"
+	text "雖然可能會嚇到你，"
+	line "但要不要來對戰"
 	cont "呢？"
 
 	para "我會和皮皮在"
@@ -64,8 +63,8 @@ TiffanyItsAwfulText:
 	para "咦？是<PLAY_G>？"
 
 	para "啊，抱歉！我太慌"
-	line "張了……我得掛了"
-	cont "！掰掰！"
+	line "張了……我得掛了！"
+	cont "掰掰！"
 	done
 
 TiffanyHangUpText:
@@ -110,8 +109,7 @@ TiffanyHurryText:
 	line "過來嗎？"
 
 	para "我想這個戴在你皮"
-	line "皮身上一定很適合"
-	cont "。"
+	line "皮身上一定很適合。"
 
 	para "請快點來"
 	line "@"

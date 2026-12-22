@@ -36,8 +36,7 @@ GavenLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "結果讓牠給溜走了"
-	line "。"
+	para "結果讓牠給溜走了。"
 
 	para "一步走錯就滿盤皆"
 	line "輸……你也要多加"

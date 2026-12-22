@@ -46,8 +46,8 @@ _ClockHasResetText::
 	done
 
 _LinkTimeoutText::
-	text "已經過了太長時間"
-	line "，請再試一次。"
+	text "已經過了太長時間，"
+	line "請再試一次。"
 	prompt
 
 _LinkTradeCantBattleText::
@@ -82,8 +82,7 @@ _MobileBattleMustPickThreeMonText::
 
 _MobileBattleMoreInfoText::
 	text "要聽取更多關於"
-	line "行動對戰的說明嗎"
-	cont "？"
+	line "行動對戰的說明嗎？"
 	done
 
 _MobileBattleRulesText::
@@ -91,17 +90,14 @@ _MobileBattleRulesText::
 	line "三隻寶可夢。"
 
 	para "每位連線玩家每天"
-	line "最多可對戰十分鐘"
-	cont "。"
+	line "最多可對戰十分鐘。"
 
 	para "若在時限內未能分"
 	line "出勝負，倒下較少"
-	cont "寶可夢的一方獲勝"
-	cont "。"
+	cont "寶可夢的一方獲勝。"
 
 	para "若平手，則損失"
-	line "HP較少的一方獲勝"
-	cont "。"
+	line "HP較少的一方獲勝。"
 	done
 
 _WouldYouLikeToMobileBattleText::
@@ -257,8 +253,7 @@ _SeerSeeAllText::
 	line "我無所不知……"
 
 	para "你的寶可夢的事，"
-	line "我當然也一清二楚"
-	cont "！"
+	line "我當然也一清二楚！"
 	done
 
 _SeerCantTellAThingText::
@@ -290,8 +285,7 @@ _SeerTimeLevelText::
 	text_ram wSeerCaughtLevelString
 	text "！"
 
-	para "我是不是很神準啊"
-	line "？"
+	para "我是不是很神準啊？"
 	prompt
 
 _SeerTradeText::
@@ -315,8 +309,7 @@ _SeerTradeText::
 	prompt
 
 _SeerNoLocationText::
-	text "什麼！？太驚人了"
-	line "！"
+	text "什麼！？太驚人了！"
 
 	para "雖然不明白原因，"
 	line "但真是太神奇了！"
@@ -328,8 +321,7 @@ _SeerNoLocationText::
 	text_ram wSeerCaughtLevelString
 	text "。"
 
-	para "我是不是很神準啊"
-	line "？"
+	para "我是不是很神準啊？"
 	prompt
 
 _SeerEggText::
@@ -350,8 +342,7 @@ _SeerMoreCareText::
 	text "順帶一提……"
 
 	para "多用點心照顧你的"
-	line "寶可夢會比較好喔"
-	cont "。"
+	line "寶可夢會比較好喔。"
 	done
 
 _SeerMoreConfidentText::
@@ -371,9 +362,8 @@ _SeerMuchStrengthText::
 
 	para "@"
 	text_ram wSeerNickname
-	text "成長了"
-	line "，變得強壯許多呢"
-	cont "。"
+	text "成長了，"
+	line "變得強壯許多呢。"
 	done
 
 _SeerMightyText::
@@ -402,8 +392,7 @@ _SeerImpressedText::
 	line "像這隻@"
 	text_ram wSeerNickname
 	text_start
-	cont "這麼強的寶可夢了"
-	cont "。"
+	cont "這麼強的寶可夢了。"
 
 	para "相信無論誰看到"
 	line "@"
@@ -681,8 +670,7 @@ _SlotsDarnText::
 _MobileStadiumEntryText::
 	text "這裡可讀取N64"
 	line "寶可夢競技場金銀"
-	cont "的行動競技場資料"
-	cont "。"
+	cont "的行動競技場資料。"
 
 	para "要讀取資料嗎？"
 	done
@@ -726,8 +714,7 @@ _MobileUseTheseThreeMonText::
 	text_ram wMobileParticipant3Nickname
 	text "。"
 
-	para "要派這三隻出場嗎"
-	line "？"
+	para "要派這三隻出場嗎？"
 	done
 
 _MobileOnlyThreeMonMayEnterText::
@@ -739,8 +726,8 @@ _MobileCardFolderIntro1Text::
 	text "卡片夾可收納自己"
 	line "和朋友的卡片。"
 
-	para "卡片上記錄了姓名"
-	line "、電話號碼與個人"
+	para "卡片上記錄了姓名、"
+	line "電話號碼與個人"
 	cont "資料等資訊。"
 
 	para ""
@@ -757,8 +744,8 @@ _MobileCardFolderIntro2Text::
 	done
 
 _MobileCardFolderIntro3Text::
-	text "擁有朋友的卡片後"
-	line "，便能在寶可夢"
+	text "擁有朋友的卡片後，"
+	line "便能在寶可夢"
 	cont "中心二樓用手機"
 	cont "撥打電話給對方。"
 
@@ -768,8 +755,7 @@ _MobileCardFolderIntro3Text::
 _MobileCardFolderIntro4Text::
 	text "為了妥善保管您"
 	line "收集的卡片，必須"
-	cont "為卡片夾設定密碼"
-	cont "。"
+	cont "為卡片夾設定密碼。"
 
 	para ""
 	done
@@ -810,8 +796,7 @@ _MobileCardFolderAskDeleteOldText::
 	done
 
 _MobileCardFolderFinishRegisteringCardsText::
-	text "要結束卡片登錄嗎"
-	line "？"
+	text "要結束卡片登錄嗎？"
 	done
 
 _PhoneWrongNumberText::
@@ -1035,8 +1020,7 @@ _BuenaNoRoomText::
 	done
 
 _BuenaComeAgainText::
-	text "喔，歡迎下次再來"
-	line "！"
+	text "喔，歡迎下次再來！"
 	done
 
 _BTExcuseMeText::

@@ -69,6 +69,6 @@ BrentGenericText:
 	text_start
 	line "超耐打，根本不用"
 
-	para "常跑寶可夢中心呢"
-	line "。嘿嘿！"
+	para "常跑寶可夢中心呢。"
+	line "嘿嘿！"
 	done

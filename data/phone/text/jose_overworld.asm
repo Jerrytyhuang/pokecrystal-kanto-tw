@@ -6,8 +6,8 @@ JoseAskNumber1Text:
 	cont "就會飛去撿回來。"
 
 	para "你喜歡漂亮的東西"
-	line "嗎？如果牠又撿到"
-	cont "，我可以分給你。"
+	line "嗎？如果牠又撿到，"
+	cont "我可以分給你。"
 
 	para "你的電話號碼是多"
 	line "少？我再打給你。"
@@ -19,8 +19,7 @@ JoseAskNumber1Text:
 JoseAskNumber2Text:
 	text "你喜歡漂亮的東西"
 	line "嗎？如果大蔥鴨又"
-	cont "撿到，我可以分你"
-	cont "。"
+	cont "撿到，我可以分你。"
 
 	para "你的電話號碼是多"
 	line "少？我再打給你。"

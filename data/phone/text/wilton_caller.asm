@@ -38,9 +38,8 @@ WiltonBattleRematchText:
 	line "釣魚，但今天都沒"
 	cont "魚上鉤。"
 
-	para "過來跟我對戰一場"
-	line "，幫我打發時間吧"
-	cont "。"
+	para "過來跟我對戰一場，"
+	line "幫我打發時間吧。"
 	done
 
 WiltonHangUpText:
@@ -62,8 +61,7 @@ WiltonHaventFoundAnythingText:
 	line "什麼值得你跑一趟"
 	cont "的東西。"
 
-	para "凡事都要有耐心啊"
-	line "。"
+	para "凡事都要有耐心啊。"
 	done
 
 WiltonNotBitingText:

@@ -2,8 +2,8 @@ BrentAskNumber1Text:
 	text "話說回來，你也是"
 	line "個怪獸狂吧……"
 
-	para "我看得出來，沒錯"
-	line "，你就是。"
+	para "我看得出來，沒錯，"
+	line "你就是。"
 
 	para "不過你的知識還太"
 	line "淺薄了！"

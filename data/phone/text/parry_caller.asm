@@ -59,7 +59,7 @@ ParryHaventYouGottenToText:
 	text_ram wStringBuffer5
 	text "嗎？"
 
-	para "在這裡等也不錯啦"
-	line "，但我好想快點對"
+	para "在這裡等也不錯啦，"
+	line "但我好想快點對"
 	cont "戰喔！"
 	done

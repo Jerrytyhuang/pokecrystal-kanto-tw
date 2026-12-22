@@ -6,8 +6,7 @@ WadeAskNumber1Text:
 	line "找寶可夢。"
 
 	para "在草叢裡走的時候"
-	line "常會撿到各種樹果"
-	cont "。"
+	line "常會撿到各種樹果。"
 
 	para "如果你要的話，我"
 	line "可以分你一些。能"
@@ -16,8 +15,7 @@ WadeAskNumber1Text:
 
 WadeAskNumber2Text:
 	text "在草叢裡走的時候"
-	line "常會撿到各種樹果"
-	cont "。"
+	line "常會撿到各種樹果。"
 
 	para "如果你要的話，我"
 	line "可以分你一些。能"
@@ -48,9 +46,9 @@ WadeRematchText:
 	done
 
 WadeGiftText:
-	text "見到你真好！你看"
-	line "，這就是我撿到的"
-	cont "，送給你！"
+	text "見到你真好！你看，"
+	line "這就是我撿到的，"
+	cont "送給你！"
 	done
 
 WadePackFullText:

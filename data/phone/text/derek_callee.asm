@@ -55,8 +55,7 @@ DerekGenericText:
 	cont "@"
 	text_ram wStringBuffer4
 	text_start
-	para "看著我露出笑容了"
-	line "！"
+	para "看著我露出笑容了！"
 
 	para "這一定是因為我們"
 	line "心靈相通的關係！"

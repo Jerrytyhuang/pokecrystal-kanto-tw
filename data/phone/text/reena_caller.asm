@@ -53,8 +53,7 @@ ReenaBattleRematchText:
 	text_ram wStringBuffer5
 	text "！"
 
-	para "別讓我久等！懂嗎"
-	line "？"
+	para "別讓我久等！懂嗎？"
 	done
 
 ReenaHangUpText:

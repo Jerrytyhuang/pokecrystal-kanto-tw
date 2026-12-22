@@ -24,6 +24,5 @@ UnknownTougherThanEverText:
 	line "看起來比以前更強"
 	cont "壯了。"
 
-	para "感覺比我還要壯呢"
-	line "！"
+	para "感覺比我還要壯呢！"
 	done

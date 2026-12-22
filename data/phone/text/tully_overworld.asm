@@ -32,8 +32,7 @@ TullyNumberDeclinedText:
 	done
 
 TullyPhoneFullText:
-	text "你的電話簿滿了呢"
-	line "。"
+	text "你的電話簿滿了呢。"
 
 	para "清出空位後再回來"
 	line "找我吧。"
@@ -44,8 +43,7 @@ TullyRematchText:
 	line "我可不只是在釣魚"
 	cont "而已喔。"
 
-	para "準備好大吃一驚吧"
-	line "！"
+	para "準備好大吃一驚吧！"
 	done
 
 TullyGiftText:
@@ -58,6 +56,5 @@ TullyGiftText:
 TullyPackFullText:
 	text "你的包包滿了嗎？"
 
-	para "晚點再來拿就好啦"
-	line "。"
+	para "晚點再來拿就好啦。"
 	done

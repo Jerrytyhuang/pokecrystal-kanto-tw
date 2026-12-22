@@ -44,8 +44,7 @@ JackPhoneFullText:
 	done
 
 JackRematchText:
-	text "嗨，我等你很久了"
-	line "！"
+	text "嗨，我等你很久了！"
 
 	para "我們馬上開始吧！"
 	done

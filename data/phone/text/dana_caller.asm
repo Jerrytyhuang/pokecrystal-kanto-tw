@@ -24,8 +24,7 @@ DanaLostAMonText:
 	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "又從我手裡逃走了"
-	line "。"
+	para "又從我手裡逃走了。"
 
 	para "就差一點點！真的"
 	line "只差那麼一點點，"
@@ -38,8 +37,8 @@ DanaBattleRematchText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "如果你在附近的話"
-	line "，來對戰吧！"
+	para "如果你在附近的話，"
+	line "來對戰吧！"
 
 	para "我等你喔！"
 	done
@@ -70,14 +69,12 @@ DanaCanYouWaitABitLongerText:
 	line "但這個我想自己留"
 	cont "著。"
 
-	para "你能再多等一下嗎"
-	line "？"
+	para "你能再多等一下嗎？"
 	done
 
 DanaReminderText:
 	text "嗨！你不會忘記答"
-	line "應要跟我對戰了吧"
-	cont "？"
+	line "應要跟我對戰了吧？"
 
 	para "我在@"
 	text_ram wStringBuffer5

@@ -43,8 +43,7 @@ GinaGreetDayText:
 	para "我是@"
 	text_ram wStringBuffer3
 	text "。"
-	line "現在方便講電話嗎"
-	cont "？"
+	line "現在方便講電話嗎？"
 	done
 
 GinaGreetNiteText:

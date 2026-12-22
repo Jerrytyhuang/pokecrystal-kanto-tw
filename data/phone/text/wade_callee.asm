@@ -37,8 +37,7 @@ WadeGreetText:
 	done
 
 WadeGreetDayText:
-	text "<PLAY_G>，你好呀"
-	line "！"
+	text "<PLAY_G>，你好呀！"
 
 	para "是我，@"
 	text_ram wStringBuffer3
@@ -60,8 +59,7 @@ WadeGenericText:
 	line "嗎？"
 
 	para "我的寶可夢精力過"
-	line "剩，讓我好傷腦筋"
-	cont "。"
+	line "剩，讓我好傷腦筋。"
 
 	para "其中@"
 	text_ram wStringBuffer4

@@ -23,8 +23,8 @@ BuenaPhoneMidnightAnswerText:
 	para "如果想聊天的話，"
 	line "請先收聽廣播的"
 
-	para "「葵妍的暗號秀」"
-	line "，午夜過後再打給"
+	para "「葵妍的暗號秀」，"
+	line "午夜過後再打給"
 	cont "我吧！"
 	done
 
@@ -34,8 +34,7 @@ BuenaPhoneNiteAnswerText:
 
 	para "我剛剛才下班呢。"
 
-	para "老實說，我累壞了"
-	line "！"
+	para "老實說，我累壞了！"
 	done
 
 BuenaPhoneMorningText:
@@ -150,15 +149,14 @@ BuenaPhoneStressedFromWorkText:
 	para "咦？問體重是多少"
 	line "嗎？"
 
-	para "這可是絕對機密喔"
-	line "！"
+	para "這可是絕對機密喔！"
 
 	para "胡桃的體重是……"
 
 	para "呀啊！胡、胡桃！"
 
-	para "呃、那個……抱歉"
-	line "，你打錯電話了！"
+	para "呃、那個……抱歉，"
+	line "你打錯電話了！"
 	done
 
 BuenaPhoneProfessorOakText:
@@ -169,8 +167,7 @@ BuenaPhoneProfessorOakText:
 	line "介紹了。"
 
 	para "你猜怎麼著——他"
-	line "也有聽我的節目喔"
-	cont "！"
+	line "也有聽我的節目喔！"
 
 	para "啊！大木博士又走"
 	line "過來了！"
@@ -193,8 +190,7 @@ BuenaPhoneGotAColdText:
 	para "飾好，不能讓聽眾"
 	line "聽出來。"
 
-	para "我現在清一下嗓子"
-	line "。"
+	para "我現在清一下嗓子。"
 
 	para "空中再相會囉，以"
 	line "上是葵妍！"
@@ -208,8 +204,7 @@ BuenaPhoneRadioCardQuestionsText:
 	line "吧？"
 
 	para "你猜怎麼著？那些"
-	line "題目都是我出的喔"
-	cont "！"
+	line "題目都是我出的喔！"
 
 	para "……對你來說是不"
 	line "是太簡單了？"
@@ -282,8 +277,8 @@ BuenaPhoneWhenDoYouRelaxText:
 	para "錄音室裡悠閒地喝"
 	line "一杯熱茶的時候。"
 
-	para "那種感覺太舒服了"
-	line "，會讓人漸漸想睡"
+	para "那種感覺太舒服了，"
+	line "會讓人漸漸想睡"
 	cont "覺呢……"
 
 	para "<……> <……> <……>"
@@ -311,8 +306,7 @@ BuenaPhoneStarterPokemonText:
 	line "可夢，但自己還沒"
 	cont "收服過呢。"
 
-	para "改天我也該試試看"
-	line "。"
+	para "改天我也該試試看。"
 
 	para "你知道胡桃第一隻"
 	line "收服的寶可夢是催"
@@ -338,15 +332,13 @@ BuenaPhoneCompanyVacationText:
 	line "塔全員要一起去員"
 
 	para "工旅遊，地點竟然"
-	line "是紫苑鎮的廣播塔"
-	cont "。"
+	line "是紫苑鎮的廣播塔。"
 
 	para "好不容易放假，竟"
 	line "然要浪費在去另一"
 	cont "座廣播塔？"
 
-	para "我寧願去海邊玩啊"
-	line "！"
+	para "我寧願去海邊玩啊！"
 
 	para "<PLAY_G>，希望你"
 	line "在旅途中連我的份"
@@ -388,8 +380,7 @@ BuenaPhoneGoingShoppingText:
 	cont "就好了……"
 
 	para "<PLAY_G>，說不定"
-	line "我們也能約一起呢"
-	cont "！"
+	line "我們也能約一起呢！"
 
 	para "回頭見囉！"
 	done
@@ -413,8 +404,7 @@ endc
 	para "咦？不行不行，那"
 	line "是我的秘密！"
 
-	para "你自己去找找看吧"
-	line "！"
+	para "你自己去找找看吧！"
 
 	para "回頭見囉！"
 	done
@@ -443,10 +433,8 @@ BuenaPhoneCoopedUpInRadioTowerAnswerText:
 	para "像我這樣整天關在"
 	line "廣播塔裡，都快跟"
 
-	para "外面的世界脫節了"
-	line "。有時候真無聊呢"
-	cont "。"
+	para "外面的世界脫節了。"
+	line "有時候真無聊呢。"
 
-	para "請記得再打給我喔"
-	line "！"
+	para "請記得再打給我喔！"
 	done

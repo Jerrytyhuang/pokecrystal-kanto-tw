@@ -44,8 +44,8 @@ BeverlyPhoneFullText:
 	done
 
 BeverlyGiftText:
-	text "啊？是<PLAYER>嗎"
-	line "？我在這裡等你呢"
+	text "啊？是<PLAYER>嗎？"
+	line "我在這裡等你呢"
 
 	para "。我帶了一點小禮"
 	line "物給你。"

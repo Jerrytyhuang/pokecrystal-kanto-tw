@@ -34,13 +34,12 @@ LizLostAMonText:
 	text "。"
 
 	para "但因為我剛好在講"
-	line "電話，讓牠逃掉了"
-	cont "，氣死我們了！"
+	line "電話，讓牠逃掉了，"
+	cont "氣死我們了！"
 	done
 
 LizBattleRematchText:
-	text "嗨！你現在有空嗎"
-	line "？"
+	text "嗨！你現在有空嗎？"
 
 	para "我時間多的是。如"
 	line "果你有空，要不要"
@@ -77,8 +76,7 @@ LizRuinsOfAlphGossipText:
 	line "廣播的時候，正常"
 
 	para "節目突然被一段奇"
-	line "怪的電波蓋過去了"
-	cont "。"
+	line "怪的電波蓋過去了。"
 
 	para "那到底是什麼呢？"
 	line "真是太詭異了！"
@@ -88,15 +86,13 @@ LizFalknerGossipText:
 	text "聽我說、聽我說！"
 
 	para "你不覺得桔梗道館"
-	line "的阿速又酷又帥嗎"
-	cont "？"
+	line "的阿速又酷又帥嗎？"
 
 	para "但聽說他在外面修"
 	line "行的爸爸比阿速還"
 	cont "要酷、還要帥呢。"
 
-	para "真希望能見他一面"
-	line "！"
+	para "真希望能見他一面！"
 	done
 
 LizEarlGossipText:
@@ -121,8 +117,7 @@ LizSurfPikachuGossipText:
 	line "到衝浪皮卡丘玩偶"
 
 	para "。我的朋友也都沒"
-	line "有，一定超稀有的"
-	cont "！"
+	line "有，一定超稀有的！"
 
 	para "有的話肯定能好好"
 	line "炫耀一番呢。"
@@ -131,8 +126,7 @@ LizSurfPikachuGossipText:
 LizMooMooMilkGossipText:
 	text "聽我說、聽我說！"
 
-	para "你知道哞哞鮮奶嗎"
-	line "？"
+	para "你知道哞哞鮮奶嗎？"
 
 	para "在哞哞牧場就能買"
 	line "到喔。"
@@ -147,8 +141,7 @@ LizSalonGossipText:
 	text "聽我說、聽我說！"
 
 	para "滿金市有間兩兄弟"
-	line "開的寶可夢理髮廳"
-	cont "。"
+	line "開的寶可夢理髮廳。"
 
 	para "哥哥的手藝很棒，"
 	line "弟弟就不太行。"
@@ -182,8 +175,7 @@ LizBugCatchingContestGossipText:
 	line "園的捕蟲大賽嗎？"
 
 	para "我參加過一次，但"
-	line "只抓到一隻綠毛蟲"
-	cont "。"
+	line "只抓到一隻綠毛蟲。"
 
 	para "不過你猜怎麼著！"
 
@@ -210,11 +202,9 @@ LizBeautifulTrainerGossipText:
 LizForgotGossipText:
 	text "聽我說、聽我說！"
 
-	para "呃……嗯……哎呀"
-	line "！"
+	para "呃……嗯……哎呀！"
 
-	para "我忘記要說什麼了"
-	line "！"
+	para "我忘記要說什麼了！"
 	done
 
 LizFawningOverMonText:
@@ -240,8 +230,8 @@ LizFawningOverMonText:
 	para "唉……好棒……真"
 	line "可愛……"
 
-	para "…哎呀！看看時間"
-	line "！我聊太久了！"
+	para "…哎呀！看看時間！"
+	line "我聊太久了！"
 
 	para "抱歉耽誤你這麼多"
 	line "時間！我最愛聊天"
@@ -249,8 +239,7 @@ LizFawningOverMonText:
 	done
 
 LizReminderText:
-	text "我現在閒得發慌呢"
-	line "！"
+	text "我現在閒得發慌呢！"
 
 	para "馬上來對戰吧！"
 

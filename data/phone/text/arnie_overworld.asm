@@ -1,7 +1,6 @@
 ArnieAskNumber1Text:
 	text "你不覺得這附近稀"
-	line "有寶可夢變多了嗎"
-	cont "？"
+	line "有寶可夢變多了嗎？"
 
 	para "我非常確定有，所"
 	line "以我一直在找。"

@@ -22,8 +22,7 @@ ChadDefeatedMonText:
 
 	para "嗯，以我每天這麼"
 	line "努力讀書來說，這"
-	cont "也是必然的結果啦"
-	cont "。"
+	cont "也是必然的結果啦。"
 	done
 
 ChadLostAMonText:
@@ -37,8 +36,8 @@ ChadLostAMonText:
 	para "我一直很想好好觀"
 	line "察@"
 	text_ram wStringBuffer4
-	text "的說"
-	cont "。可惡……"
+	text "的說。"
+	cont "可惡……"
 	done
 
 ChadBattleRematchText:
@@ -73,8 +72,7 @@ ChadDaisyGossipText:
 
 	para "只要有她在身邊，"
 	line "再兇猛的寶可夢都"
-	cont "會立刻平靜下來呢"
-	cont "。"
+	cont "會立刻平靜下來呢。"
 	done
 
 ChadProfElmGossipText:
@@ -82,8 +80,7 @@ ChadProfElmGossipText:
 	line "博士呢。"
 
 	para "他以前竟然是偉大"
-	line "的大木博士的助手"
-	cont "！"
+	line "的大木博士的助手！"
 
 	para "這也太酷了吧！我"
 	line "好羨慕他！"
@@ -99,7 +96,7 @@ ChadProfOaksDreamGossipText:
 	done
 
 ChadKurtGossipText:
-	text "你知道做精靈球的"
+	text "你知道做寶貝球的"
 	line "鋼鐵嗎？"
 
 	para "他和大木博士可是"
@@ -179,8 +176,8 @@ ChadProfOakTravelingGossipText:
 	done
 
 ChadGoingToStudyHardText:
-	text "我要更加努力讀書"
-	line "，讓大木博士收我"
+	text "我要更加努力讀書，"
+	line "讓大木博士收我"
 	cont "當助手！"
 	done
 

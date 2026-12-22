@@ -13,8 +13,8 @@ ToddAskNumber1Text:
 	done
 
 ToddAskNumber2Text:
-	text "只要給我電話號碼"
-	line "，有特賣時我就會"
+	text "只要給我電話號碼，"
+	line "有特賣時我就會"
 	cont "打給你喔。"
 	done
 
@@ -36,8 +36,7 @@ ToddNumberDeclinedText:
 
 ToddPhoneFullText:
 	text "你的電話簿容量不"
-	line "夠存更多號碼了呢"
-	cont "。"
+	line "夠存更多號碼了呢。"
 	done
 
 ToddRematchText:

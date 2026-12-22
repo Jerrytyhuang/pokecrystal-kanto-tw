@@ -14,8 +14,7 @@ JackDefeatedMonText:
 	text "。"
 
 	para "看來跟你交流對戰"
-	line "訣竅開始見效了呢"
-	cont "。"
+	line "訣竅開始見效了呢。"
 	done
 
 JackLostAMonText:
@@ -77,23 +76,22 @@ JackStompTriviaText:
 
 	para "如果對手使用了「"
 	line "變小」，你的「踩"
-	cont "踏」威力會變強喔"
-	cont "。"
+	cont "踏」威力會變強喔。"
 	done
 
 JackGustTriviaText:
 	text "你知道嗎……？"
 
-	para "對手在「飛翔」時"
-	line "，你的「起風」威"
+	para "對手在「飛翔」時，"
+	line "你的「起風」威"
 	cont "力會大幅提升喔。"
 	done
 
 JackTwisterTriviaText:
 	text "你知道嗎……？"
 
-	para "對手在「飛翔」時"
-	line "，你的「龍捲風」"
+	para "對手在「飛翔」時，"
+	line "你的「龍捲風」"
 	cont "威力會變強喔。"
 	done
 
@@ -118,8 +116,7 @@ JackSandstormTriviaText:
 
 	para "岩石、地面和鋼屬"
 	line "性的寶可夢不會受"
-	cont "到「沙暴」傷害喔"
-	cont "。"
+	cont "到「沙暴」傷害喔。"
 	done
 
 JackSunnyDayTriviaText:

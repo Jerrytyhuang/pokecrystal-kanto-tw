@@ -30,8 +30,7 @@ WadeLostAMonText:
 	line "生的@"
 	text_ram wStringBuffer4
 	text_start
-	cont "在最後關頭溜掉了"
-	cont "。"
+	cont "在最後關頭溜掉了。"
 
 	para "雖然是很常見的寶"
 	line "可夢……但差一點"
@@ -69,8 +68,8 @@ WadeBugCatchingContestText:
 	done
 
 WadeFoundItemText:
-	text "我撿到了各種樹果"
-	line "。如果你要的話，"
+	text "我撿到了各種樹果。"
+	line "如果你要的話，"
 	cont "我分你一些吧。"
 
 	para "我會在@"
@@ -85,8 +84,8 @@ WadeNoBerriesText:
 	para "抱歉，我還沒撿到"
 	line "呢。"
 
-	para "一撿到我就打給你"
-	line "，再稍微等一下好"
+	para "一撿到我就打給你，"
+	line "再稍微等一下好"
 	cont "嗎？"
 	done
 
@@ -97,8 +96,7 @@ WadeQuickBattleText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "拜託你盡快過來吧"
-	line "！"
+	para "拜託你盡快過來吧！"
 	done
 
 WadeComeQuickText:
@@ -108,6 +106,5 @@ WadeComeQuickText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "拜託你盡快過來吧"
-	line "！"
+	para "拜託你盡快過來吧！"
 	done

@@ -14,8 +14,8 @@ VanceDefeatedMonText:
 	text_ram wStringBuffer4
 	text "了！"
 
-	para "……咦？你也是嗎"
-	line "？那真是太棒了！"
+	para "……咦？你也是嗎？"
+	line "那真是太棒了！"
 	done
 
 VanceLostAMonText:
@@ -24,8 +24,7 @@ VanceLostAMonText:
 	cont "@"
 	text_ram wStringBuffer4
 	text "差點"
-	cont "被我們抓到卻溜了"
-	cont "。"
+	cont "被我們抓到卻溜了。"
 
 	para "我真想用「飛翔」"
 	line "追上去……"

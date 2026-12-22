@@ -24,9 +24,8 @@ VanceAskNumber2Text:
 	done
 
 VanceNumberAcceptedText:
-	text "等我向你下戰帖時"
-	line "，別忘了來找我喔"
-	cont "！"
+	text "等我向你下戰帖時，"
+	line "別忘了來找我喔！"
 	done
 
 VanceNumberDeclinedText:

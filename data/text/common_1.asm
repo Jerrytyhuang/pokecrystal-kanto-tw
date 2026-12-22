@@ -120,9 +120,8 @@ _PasscodesNotSameText::
 _PasscodeSetText::
 	text "密碼設定完成了。"
 
-	para "下次開啟卡片夾時"
-	line "，請輸入這組數字"
-	cont "。"
+	para "下次開啟卡片夾時，"
+	line "請輸入這組數字。"
 
 	para ""
 	done
@@ -209,18 +208,15 @@ _OakTimeIsItText::
 ; Mobile Adapter
 
 _ThereIsNothingConnectedText:: ; unreferenced
-	text "沒有連接任何裝置"
-	line "。"
+	text "沒有連接任何裝置。"
 	done
 
 _CheckCellPhoneAdapterText:: ; unreferenced
-	text "請檢查手機適配器"
-	line "。"
+	text "請檢查手機適配器。"
 	done
 
 _CheckCDMAAdapterText:: ; unreferenced
-	text "請檢查CDMA適配器"
-	line "。"
+	text "請檢查CDMA適配器。"
 	done
 
 _CheckDOCOMOPHSAdapterText:: ; unreferenced
@@ -263,8 +259,7 @@ _NothingToChooseText::
 	prompt
 
 _WhichSidePutOnText::
-	text "要擺放在哪一邊呢"
-	line "？"
+	text "要擺放在哪一邊呢？"
 	done
 
 _WhichSidePutAwayText::
@@ -335,8 +330,7 @@ _LookAdorableDecoText::
 
 _LookGiantDecoText::
 	text "好大的玩偶！毛茸"
-	line "茸的抱起來好舒服"
-	cont "。"
+	line "茸的抱起來好舒服。"
 	done
 
 _MomHiHowAreYouText::
@@ -365,8 +359,8 @@ _MomFoundADollText::
 	prompt
 
 _MomItsInYourRoomText::
-	text "已經放在你房間了"
-	line "，你一定會喜歡！"
+	text "已經放在你房間了，"
+	line "你一定會喜歡！"
 	done
 
 _MonWasSentToText::
@@ -1108,8 +1102,7 @@ _EnemyUsedOnText::
 	prompt
 
 _ThatCantBeUsedRightNowText:: ; unreferenced
-	text "現在不能使用這個"
-	line "。"
+	text "現在不能使用這個。"
 	prompt
 
 _ThatItemCantBePutInThePackText:: ; unreferenced
@@ -1129,8 +1122,7 @@ _RemainingTimeText:: ; unreferenced
 	done
 
 _YourMonsHPWasHealedText:: ; unreferenced
-	text "寶可夢的HP恢復了"
-	line "。"
+	text "寶可夢的HP恢復了。"
 	prompt
 
 _WarpingText:: ; unreferenced
@@ -1138,8 +1130,7 @@ _WarpingText:: ; unreferenced
 	done
 
 _ChangeWhichNumberText:: ; unreferenced
-	text "要更改哪一個數字"
-	line "？"
+	text "要更改哪一個數字？"
 	done
 
 _WillYouPlayWithMonText:: ; unreferenced
@@ -1239,8 +1230,7 @@ _ClosingLinkText::
 	done
 
 _ClearTimeLimitText:: ; unreferenced
-	text "要清除時間限制嗎"
-	line "？"
+	text "要清除時間限制嗎？"
 	done
 
 _TimeLimitWasClearedText:: ; unreferenced
@@ -1549,9 +1539,8 @@ _MomLeavingText2::
 _MomLeavingText3::
 	text "路上要小心喔。"
 
-	para "寶可夢是你的夥伴"
-	line "，要同心協力才行"
-	cont "。"
+	para "寶可夢是你的夥伴，"
+	line "要同心協力才行。"
 
 	para "好了，出發吧！"
 	done
@@ -1631,15 +1620,14 @@ _DaycareDummyText::
 	done
 
 _DayCareManIntroText::
-	text "我是培育屋老爺爺"
-	line "。要讓我幫你培育"
+	text "我是培育屋老爺爺。"
+	line "要讓我幫你培育"
 	cont "寶可夢嗎？"
 	done
 
 _DayCareManIntroEggText::
-	text "我是培育屋老爺爺"
-	line "。你知道蛋的事嗎"
-	cont "？"
+	text "我是培育屋老爺爺。"
+	line "你知道蛋的事嗎？"
 
 	para "我原本正和老伴"
 	line "一起培育寶可夢，"
@@ -1656,17 +1644,15 @@ _DayCareManIntroEggText::
 	done
 
 _DayCareLadyIntroText::
-	text "我是培育屋老奶奶"
-	line "。"
+	text "我是培育屋老奶奶。"
 
 	para "要讓我幫你培育"
 	line "寶可夢嗎？"
 	done
 
 _DayCareLadyIntroEggText::
-	text "我是培育屋老奶奶"
-	line "。你知道蛋的事嗎"
-	cont "？"
+	text "我是培育屋老奶奶。"
+	line "你知道蛋的事嗎？"
 
 	para "我和老伴原本正在"
 	line "培育寶可夢，"
@@ -1719,8 +1705,8 @@ _ComeBackLaterText::
 	done
 
 _AreWeGeniusesText::
-	text "我們簡直是天才吧"
-	line "？要看看你的"
+	text "我們簡直是天才吧？"
+	line "要看看你的"
 	cont "@"
 	text_ram wStringBuffer1
 	text "嗎？"
@@ -1737,8 +1723,8 @@ _YourMonHasGrownText::
 	text_decimal wStringBuffer2 + 1, 1, 3
 	text "級。"
 
-	para "如果要接回寶可夢"
-	line "，費用是¥@"
+	para "如果要接回寶可夢，"
+	line "費用是¥@"
 	text_decimal wStringBuffer2 + 2, 3, 4
 	text "。"
 	done
@@ -1765,8 +1751,8 @@ _BackAlreadyText::
 	para "還需要多待在我們"
 	line "這裡一段時間呢。"
 
-	para "如果要接回寶可夢"
-	line "，費用是¥100。"
+	para "如果要接回寶可夢，"
+	line "費用是¥100。"
 	done
 
 _HaveNoRoomText::
@@ -1821,8 +1807,7 @@ _IllKeepItThanksText::
 
 _NoRoomForEggText::
 	text "你的同行隊伍已經"
-	line "滿了，晚點再來吧"
-	cont "。"
+	line "滿了，晚點再來吧。"
 	done
 
 _WhichMonPhotoText::

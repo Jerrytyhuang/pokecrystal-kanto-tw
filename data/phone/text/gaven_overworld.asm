@@ -45,9 +45,7 @@ GavenPhoneFullText:
 	done
 
 GavenRematchText:
-	text "嗨！我等你很久了"
-	line "！"
+	text "嗨！我等你很久了！"
 
-	para "這一次我一定要贏"
-	line "！"
+	para "這一次我一定要贏！"
 	done

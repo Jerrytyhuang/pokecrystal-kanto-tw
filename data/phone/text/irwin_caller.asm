@@ -36,8 +36,7 @@ IrwinJasmineReturnedGossipText:
 
 	para "<PLAY_G>，等我感"
 	line "冒臥床的時候，真"
-	cont "希望你也來探望我"
-	cont "！"
+	cont "希望你也來探望我！"
 	done
 
 IrwinRocketHideoutGossipText:
@@ -93,8 +92,7 @@ IrwinEliteFourGossipText:
 
 	para "嘿，這麼說吧，如"
 	line "果我是你媽媽，我"
-	cont "一定也會超驕傲的"
-	cont "！"
+	cont "一定也會超驕傲的！"
 	done
 
 IrwinVermilionCityGossipText:
@@ -114,15 +112,14 @@ IrwinTrainPassGossipText:
 	para "你拿到了磁浮列車"
 	line "定期票！"
 
-	para "看到你搭船離開時"
-	line "，我還難過了好一"
+	para "看到你搭船離開時，"
+	line "我還難過了好一"
 	cont "陣子，以為很久見"
 	cont "不到你了。"
 
 	para "不過有了定期票，"
 	line "隨時都能咻一下回"
-	cont "來！真是太安心了"
-	cont "！"
+	cont "來！真是太安心了！"
 
 	para "什麼？你隨時都能"
 	line "用「飛翔」回來？"
@@ -181,8 +178,8 @@ IrwinFogBadgeGossipText:
 	line "思議了！"
 
 	para "其實我當時有去道"
-	line "館門口替你加油喔"
-	cont "，你知道嗎？"
+	line "館門口替你加油喔，"
+	cont "你知道嗎？"
 
 	para "但大家都在半空中"
 	line "飄來飄去，到處都"
@@ -213,8 +210,7 @@ IrwinGoodMatchText:
 	text "你打電話來我真的"
 	line "好開心！"
 
-	para "我也正想打給你呢"
-	line "！"
+	para "我也正想打給你呢！"
 
 	para "看來我們真的很投"
 	line "緣喔！"
@@ -227,8 +223,7 @@ IrwinSoMuchToChatAboutText:
 
 	para "你現在在哪裡？"
 
-	para "你拿到幾個徽章了"
-	line "？"
+	para "你拿到幾個徽章了？"
 
 	para "你存了多少錢？"
 

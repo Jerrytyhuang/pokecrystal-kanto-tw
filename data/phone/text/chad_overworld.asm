@@ -46,6 +46,5 @@ ChadPhoneFullText:
 
 ChadRematchText:
 	text "我等你很久了！"
-	line "現在就開始對戰吧"
-	cont "！"
+	line "現在就開始對戰吧！"
 	done

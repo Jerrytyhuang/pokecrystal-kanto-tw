@@ -34,8 +34,7 @@ ParryGreetText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "你有好好吃早餐嗎"
-	line "？"
+	para "你有好好吃早餐嗎？"
 	done
 
 ParryGreetDayText:
@@ -44,8 +43,7 @@ ParryGreetDayText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "你有好好吃午餐嗎"
-	line "？"
+	para "你有好好吃午餐嗎？"
 	done
 
 ParryGreetNiteText:
@@ -54,8 +52,7 @@ ParryGreetNiteText:
 	text_ram wStringBuffer3
 	text "！"
 
-	para "你有好好吃晚餐嗎"
-	line "？"
+	para "你有好好吃晚餐嗎？"
 	done
 
 ParryGenericText:
@@ -65,6 +62,6 @@ ParryGenericText:
 	para "我和@"
 	text_ram wStringBuffer4
 	text_start
-	line "都超級精力充沛喔"
-	cont "！哈哈哈！"
+	line "都超級精力充沛喔！"
+	cont "哈哈哈！"
 	done

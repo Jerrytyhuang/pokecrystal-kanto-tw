@@ -20,8 +20,7 @@ HueyAskNumber2Text:
 	done
 
 HueyNumberAcceptedText:
-	text "嘿，下次再對戰吧"
-	line "！"
+	text "嘿，下次再對戰吧！"
 	done
 
 HueyNumberDeclinedText:
@@ -41,8 +40,7 @@ HueyRematchText:
 
 HueyPackFullText:
 	text "喔……你的包包滿"
-	line "了，晚點再給你吧"
-	cont "。"
+	line "了，晚點再給你吧。"
 	done
 
 HueyRematchGiftText:
@@ -51,8 +49,7 @@ HueyRematchGiftText:
 
 	para "<PLAYER>，我跟你"
 	line "打了一次又一次，"
-	cont "卻連一次都沒贏過"
-	cont "。"
+	cont "卻連一次都沒贏過。"
 
 	para "我買了一堆道具想"
 	line "強化寶可夢，但還"
@@ -63,7 +60,7 @@ HueyRematchGiftText:
 
 	para "一定是這樣沒錯…"
 
-	para "拿去吧，<PLAYER>"
-	line "。我已經不需要這"
+	para "拿去吧，<PLAYER>。"
+	line "我已經不需要這"
 	cont "個了……"
 	done

@@ -40,8 +40,8 @@ ErinPhoneFullText:
 	done
 
 ErinRematchText:
-	text "耶！我等你很久了"
-	line "！現在就開始吧！"
+	text "耶！我等你很久了！"
+	line "現在就開始吧！"
 	done
 
 ErinPackFullText:

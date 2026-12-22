@@ -58,6 +58,5 @@ GinaPackFullText:
 	text "你的包包看起來完"
 	line "全滿了呢。"
 
-	para "那我先幫你保管吧"
-	line "。"
+	para "那我先幫你保管吧。"
 	done

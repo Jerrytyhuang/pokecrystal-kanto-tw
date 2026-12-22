@@ -24,8 +24,8 @@ ArnieLostAMonText:
 	text_ram wStringBuffer4
 	text "嗎？"
 
-	para "我怎麼抓都抓不到"
-	line "。牠的弱點到底是"
+	para "我怎麼抓都抓不到。"
+	line "牠的弱點到底是"
 	cont "什麼呢？"
 	done
 
@@ -71,8 +71,7 @@ ArnieHaventSeenRareMonText:
 	done
 
 ArnieReminderText:
-	text "嘿，你現在在哪裡"
-	line "？"
+	text "嘿，你現在在哪裡？"
 
 	para "來對戰吧！我會在"
 	line "@"
@@ -87,6 +86,5 @@ ArnieHurryText:
 	para "再不來就要錯過蜻"
 	line "蜻蜓了喔！"
 
-	para "快點來35號道路吧"
-	line "！"
+	para "快點來35號道路吧！"
 	done

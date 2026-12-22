@@ -24,8 +24,8 @@ ParryNumberDeclinedText:
 	para "乾脆拒絕反而讓人"
 	line "痛快！"
 
-	para "等你想再戰的時候"
-	line "，我隨時都在這。"
+	para "等你想再戰的時候，"
+	line "我隨時都在這。"
 	done
 
 ParryPhoneFullText:
@@ -47,8 +47,7 @@ ParryPackFullText:
 	text "你的包包看起來塞"
 	line "得滿滿的！"
 
-	para "現在拿不下這個呢"
-	line "。"
+	para "現在拿不下這個呢。"
 	done
 
 ParryRematchGiftText:

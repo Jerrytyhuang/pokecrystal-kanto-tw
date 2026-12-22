@@ -65,7 +65,7 @@ JoeyGenericText:
 	line "跟平常一樣鬥志高"
 	cont "昂喔。"
 
-	para "牠是我唯一的夥伴"
-	line "，我要跟牠一起成"
+	para "牠是我唯一的夥伴，"
+	line "我要跟牠一起成"
 	cont "為厲害的訓練家！"
 	done

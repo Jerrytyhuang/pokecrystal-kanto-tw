@@ -26,7 +26,7 @@ BrentLostAMonText:
 
 	para "那是我第一次親眼"
 	line "見到，但我身上沒"
-	cont "帶精靈球……"
+	cont "帶寶貝球……"
 
 	para "正輝會不會笑我犯"
 	line "這種錯呢？"
@@ -36,8 +36,7 @@ BrentBattleRematchText:
 	text "你跟平常一樣很閒"
 	line "吧？"
 
-	para "想不想來對戰一場"
-	line "？"
+	para "想不想來對戰一場？"
 
 	para "這是見識我稀有寶"
 	line "可夢的大好機會，"
@@ -78,8 +77,7 @@ BrentRoute25GossipText:
 	text "你知道嗎……？"
 	line "正輝現在好像住在"
 
-	para "關都的25號道路喔"
-	line "。"
+	para "關都的25號道路喔。"
 	done
 
 BrentAbraGossipText:
@@ -115,8 +113,7 @@ BrentFlowerShopGossipText:
 	text "你知道嗎……？"
 	line "正輝似乎很喜歡花"
 
-	para "店的那位大姊姊喔"
-	line "。"
+	para "店的那位大姊姊喔。"
 	done
 
 BrentKimonoGirlGossipText:

@@ -37,8 +37,8 @@ BethLostAMonText:
 	text_ram wStringBuffer4
 	text "。"
 
-	para "我想收服牠的時候"
-	line "，才發現精靈球全"
+	para "我想收服牠的時候，"
+	line "才發現寶貝球全"
 	cont "部用光了。"
 
 	para "平常不檢查道具的"
@@ -65,8 +65,7 @@ BethHangUpText:
 	done
 
 BethLetsBattleAgainSometimeText:
-	text "改天再一起對戰吧"
-	line "！"
+	text "改天再一起對戰吧！"
 	done
 
 BethReminderText:
@@ -80,6 +79,5 @@ BethReminderText:
 	text_ram wStringBuffer5
 	text "。"
 
-	para "我就在那裡等你喔"
-	line "。"
+	para "我就在那裡等你喔。"
 	done
