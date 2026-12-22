@@ -90,9 +90,9 @@ CeladonDeptStore6FVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "おいしいみず 円200@"
-	db "サイコソーダ 円300@"
-	db "ミックスオレ 円350@"
+	db "おいしいみず 200円@"
+	db "サイコソーダ 300円@"
+	db "ミックスオレ 350円@"
 	db "やめる@"
 
 CeladonDeptStore6FDirectory:

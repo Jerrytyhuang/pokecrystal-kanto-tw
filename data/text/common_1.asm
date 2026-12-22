@@ -1752,7 +1752,7 @@ _BackAlreadyText::
 	line "あずかりたいところじゃ"
 
 	para "ひきとるなら"
-	line "りょうきんは 円100じゃ"
+	line "りょうきんは 100円じゃ"
 	done
 
 _HaveNoRoomText::
