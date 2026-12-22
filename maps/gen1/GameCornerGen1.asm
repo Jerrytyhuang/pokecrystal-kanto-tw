@@ -282,8 +282,7 @@ GameCornerG1GymGuideText:
 	cont "要做吧！"
 	para "玉虹道館的館主"
 	line "是莉佳！"
-	cont "她使用草屬性寶可夢"
-	cont "！"
+	cont "她使用草屬性寶可夢！"
 	para "她看起來很溫柔，"
 	line "可別被騙了！"
 	done
@@ -358,8 +357,7 @@ GameCornerG1NoCoinCaseText:
 
 GameCornerG1RocketSeenText:
 	text "我在看守這張海報！"
-	line "快滾，不然有你好看"
-	cont "！"
+	line "快滾，不然有你好看！"
 	done
 
 GameCornerG1RocketBeatenText:

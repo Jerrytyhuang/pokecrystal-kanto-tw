@@ -104,7 +104,7 @@ MeetMomTalkedScript:
 	sjump MeetMomScript
 
 PokegearName:
-	db "#GEAR@"
+	db "寶可夢齒輪@"
 
 PlayersHouse1FReceiveItemStd:
 	jumpstd ReceiveItemScript

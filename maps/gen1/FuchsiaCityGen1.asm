@@ -72,7 +72,7 @@ FuchsiaCityG1ErikScriptText:
 
 FuchsiaCityG1Youngster2ScriptText:
 	text "那裡面的"
-	line "精靈球，"
+	line "寶貝球，"
 	cont "其實是寶可夢喔。"
 	done
 
@@ -116,7 +116,7 @@ FuchsiaCityG1ChanseySignText:
 FuchsiaCityG1VoltorbSignText:
 	text "名稱：霹靂電球"
 	para "簡直就是"
-	line "精靈球的翻版。"
+	line "寶貝球的翻版。"
 	done
 
 FuchsiaCityG1KangaskhanSignText:

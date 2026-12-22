@@ -50,8 +50,7 @@ CeruleanTrashedHouseG1StoleText:
 CeruleanTrashedHouseG1LostText:
 	text "失去的東西就算了！"
 	para "我決定不用招式學習"
-	line "器，自己教地鼠挖洞"
-	cont "！"
+	line "器，自己教地鼠挖洞！"
 	done
 CeruleanTrashedHouseGen1_MapEvents:
 	db 0, 0 ; filler

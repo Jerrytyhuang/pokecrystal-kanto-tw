@@ -231,8 +231,7 @@ VermilionGymG1GuideScript:
 
 
 TrainerGentlemanVermilionGymG1SeenText:
-	text "我在軍中服役的時候"
-	line "，"
+	text "我在軍中服役的時候，"
 	cont "馬志士是我嚴格的長"
 	cont "官！"
 	done
@@ -244,8 +243,7 @@ TrainerGentlemanVermilionGymG1BeatenText:
 
 TrainerGentlemanVermilionGymG1AfterText:
 	text "門打不開？"
-	para "馬志士一向都很謹慎"
-	line "！"
+	para "馬志士一向都很謹慎！"
 	done
 
 TrainerGuitaristVermilionGymG1SeenText:
@@ -283,30 +281,26 @@ TrainerSailorVermilionGymG1AfterText:
 	done
 
 VermilionGymG1TrashText:
-	text "不行！裡面只有垃圾"
-	line "！"
+	text "不行！裡面只有垃圾！"
 	done
 
 VermilionGymG1Lock1Text:
 	text "咦！垃圾桶底下"
 	line "有個開關！"
 	para "按下去吧！"
-	para "第1道電子鎖打開了"
-	line "！"
+	para "第1道電子鎖打開了！"
 	done
 
 VermilionGymG1Lock2Text:
 	text "垃圾桶底下"
 	line "還有一個開關！"
 	para "按下去吧！"
-	para "第2道電子鎖打開了"
-	line "！"
+	para "第2道電子鎖打開了！"
 	para "機關門打開了！"
 	done
 
 VermilionGymG1FailText:
-	text "不行！裡面只有垃圾"
-	line "！"
+	text "不行！裡面只有垃圾！"
 	para "咦？電子鎖"
 	line "重新鎖上了！"
 	done
@@ -319,10 +313,8 @@ VermilionGymG1SurgeIntroText:
 	para "哈哈哈！憑你那點"
 	line "微不足道的力量，"
 	cont "膽子倒是不小嘛！"
-	para "寶可夢對戰就是戰爭"
-	line "！"
-	cont "讓我教教你，老百姓"
-	cont "！"
+	para "寶可夢對戰就是戰爭！"
+	cont "讓我教教你，老百姓！"
 	para "我要把你電到投降！"
 	done
 
@@ -341,8 +333,7 @@ VermilionGymG1ReceivedBadgeText:
 
 VermilionGymG1BadgeInfoText:
 	text "有了橘色徽章，"
-	line "寶可夢的速度會提升"
-	cont "！"
+	line "寶可夢的速度會提升！"
 	para "而且你的寶可夢隨時"
 	line "都能"
 	cont "使用飛翔了，小鬼！"
@@ -360,8 +351,7 @@ VermilionGymG1TMExplanationText:
 
 VermilionGymG1NoRoomText:
 	text "喂，小鬼，"
-	line "把你的包包整理一下"
-	cont "！"
+	line "把你的包包整理一下！"
 	done
 
 VermilionGymG1RematchAskText:

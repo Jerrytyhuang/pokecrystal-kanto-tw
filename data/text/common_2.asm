@@ -1169,7 +1169,7 @@ _OakRating01::
 _OakRating02::
 	text "很好！看來你"
 	line "已經懂得怎麼用"
-	cont "精靈球了。"
+	cont "寶貝球了。"
 	done
 
 _OakRating03::

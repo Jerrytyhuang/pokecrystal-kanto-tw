@@ -412,7 +412,7 @@ GuideGentMartText:
 	line "寶可夢友好商店。"
 	para "這裡有賣捕捉"
 	line "野生寶可夢用的"
-	cont "精靈球和其他"
+	cont "寶貝球和其他"
 	cont "有用的道具。"
 	done
 
@@ -465,8 +465,7 @@ CherrygroveRivalText_Seen:
 	para "真浪費。"
 	line "給你這種弱者。"
 	para "<……> <……> <……>"
-	para "聽不懂我在說什麼嗎"
-	line "？"
+	para "聽不懂我在說什麼嗎？"
 	para "哼，我也有"
 	line "很強的寶可夢。"
 	para "就讓你見識一下！"

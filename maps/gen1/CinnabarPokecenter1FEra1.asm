@@ -17,12 +17,10 @@ CinnabarPokecenterG1GentlemanScript:
 
 CinnabarPokecenterG1CooltrainerFScriptText:
 	text "你用過取消進化嗎？"
-	para "在進化的途中取消掉"
-	line "，"
+	para "在進化的途中取消掉，"
 	cont "這樣寶可夢的外形"
 	cont "就不會變化。"
-	para "這可是培育的技術哦"
-	line "。"
+	para "這可是培育的技術哦。"
 	done
 
 CinnabarPokecenterG1GentlemanScriptText:
@@ -32,8 +30,7 @@ CinnabarPokecenterG1GentlemanScriptText:
 	line "得到的寶可夢"
 	cont "可以快速成長。"
 	para "我覺得這個聽上去"
-	line "還挺值得嘗試一下的"
-	cont "。"
+	line "還挺值得嘗試一下的。"
 	done
 CinnabarPokecenter1FEra1_MapEvents:
 	db 0, 0 ; filler

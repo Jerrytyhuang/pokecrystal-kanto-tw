@@ -332,8 +332,8 @@ HikerErikAfterBattleText:
 	done
 
 HikerMichaelSeenText:
-	text "喲！你很有衝勁嘛"
-	line "！不過你知道嗎？"
+	text "喲！你很有衝勁嘛！"
+	line "不過你知道嗎？"
 
 	para "論衝勁的話，我"
 	line "可是第一名喔！"
@@ -360,8 +360,7 @@ HikerParry3SeenText:
 	done
 
 HikerParry3BeatenText:
-	text "哇哈哈！我慘敗了"
-	line "！"
+	text "哇哈哈！我慘敗了！"
 	done
 
 HikerParryAfterBattleText:
@@ -380,8 +379,7 @@ HikerTimothySeenText:
 	para "為什麼我要培育"
 	line "寶可夢？"
 
-	para "因為牠們就在那裡"
-	line "！"
+	para "因為牠們就在那裡！"
 	done
 
 HikerTimothyBeatenText:
@@ -428,8 +426,7 @@ BlackbeltKenjiAfterBattleText:
 
 BlackbeltKenjiMorningText:
 	text "吃午餐休息之前，"
-	line "我還要再多練一下"
-	cont "。"
+	line "我還要再多練一下。"
 	done
 
 BlackbeltKenjiNightText:
@@ -437,8 +434,7 @@ BlackbeltKenjiNightText:
 	line "休息過了，現在"
 	cont "精力充沛！"
 
-	para "我們要繼續修行了"
-	line "！"
+	para "我們要繼續修行了！"
 	done
 
 CooltrainermRyanSeenText:
@@ -447,8 +443,7 @@ CooltrainermRyanSeenText:
 	done
 
 CooltrainermRyanBeatenText:
-	text "你贏得了我的敬意"
-	line "。"
+	text "你贏得了我的敬意。"
 	done
 
 CooltrainermRyanAfterBattleText:
@@ -500,8 +495,7 @@ CamperQuentinBeatenText:
 	done
 
 CamperQuentinAfterBattleText:
-	text "你去過對戰塔了嗎"
-	line "？"
+	text "你去過對戰塔了嗎？"
 
 	para "我在那裡從來沒"
 	line "輸過，可是……"

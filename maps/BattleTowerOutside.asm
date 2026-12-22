@@ -88,8 +88,8 @@ BattleTowerOutsideSailorText:
 	para "在贏得勝利之前，"
 	line "我絕不罷休！"
 
-	para "我一定要全勝奪冠"
-	line "！非贏不可！"
+	para "我一定要全勝奪冠！"
+	line "非贏不可！"
 	done
 
 BattleTowerOutsideSignText_NotYetOpen: ; unreferenced

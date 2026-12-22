@@ -475,8 +475,7 @@ KurtsHouseKurtMakingBallsMustWaitText:
 	done
 
 KurtsHouseKurtHonoredToMakeBallsText:
-	text "鋼鐵：嗨，<PLAYER>"
-	line "！"
+	text "鋼鐵：嗨，<PLAYER>！"
 	para "你在井裡的表現"
 	line "真像個英雄。"
 	para "我欣賞你！"
@@ -520,8 +519,7 @@ KurtsHouseKurtDontBotherMeText:
 	done
 
 KurtsHouseKurtJustFinishedYourBallText:
-	text "鋼鐵：啊，<PLAYER>"
-	line "！"
+	text "鋼鐵：啊，<PLAYER>！"
 	cont "你的球剛做好。"
 	cont "拿去吧！"
 	done

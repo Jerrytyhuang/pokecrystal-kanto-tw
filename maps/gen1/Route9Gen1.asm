@@ -101,8 +101,7 @@ TrainerRoute9G1CamperBeatenText:
 	done
 
 TrainerRoute9G1CamperAfterText:
-	text "你也要去岩山隧道嗎"
-	line "？"
+	text "你也要去岩山隧道嗎？"
 	done
 
 TrainerRoute9G1PicnickerBSeenText:
@@ -122,8 +121,7 @@ TrainerRoute9G1PicnickerBAfterText:
 
 TrainerRoute9G1HikerASeenText:
 	text "哇哈哈！"
-	line "太好了！我正無聊呢"
-	cont "！"
+	line "太好了！我正無聊呢！"
 	done
 
 TrainerRoute9G1HikerABeatenText:
@@ -140,8 +138,7 @@ TrainerRoute9G1HikerAAfterText:
 
 TrainerRoute9G1HikerBSeenText:
 	text "哈哈哈！"
-	line "你這小鬼挺強悍的嘛"
-	cont "！"
+	line "你這小鬼挺強悍的嘛！"
 	done
 
 TrainerRoute9G1HikerBBeatenText:
@@ -156,8 +153,7 @@ TrainerRoute9G1HikerBAfterText:
 
 TrainerRoute9G1BugCatcherASeenText:
 	text "我每天早起，"
-	line "從蛹開始培育寶可夢"
-	cont "！"
+	line "從蛹開始培育寶可夢！"
 	done
 
 TrainerRoute9G1BugCatcherABeatenText:
@@ -200,8 +196,7 @@ TrainerRoute9G1BugCatcherBBeatenText:
 
 TrainerRoute9G1BugCatcherBAfterText:
 	text "你不喜歡蟲寶可夢？"
-	line "那可真是蟲蟲危機啊"
-	cont "！"
+	line "那可真是蟲蟲危機啊！"
 	done
 
 Route9G1SignText:

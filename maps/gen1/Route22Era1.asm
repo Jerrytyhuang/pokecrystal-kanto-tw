@@ -179,8 +179,8 @@ Route22Era1RivalAfterText:
 	line "多厲害的訓練家！"
 	para "我得想想怎麼打贏他"
 	line "們才行！"
-	para "你也別再拖拖拉拉了"
-	line "，快點出發吧！"
+	para "你也別再拖拖拉拉了，"
+	line "快點出發吧！"
 	done
 
 Route22Era1Rival2BeforeText:

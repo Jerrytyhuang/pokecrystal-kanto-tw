@@ -348,8 +348,8 @@ SchoolboyChad1BeatenText:
 	done
 
 SchoolboyChadSoManyTestsText:
-	text "我的考試多得要命"
-	line "，沒什麼時間玩"
+	text "我的考試多得要命，"
+	line "沒什麼時間玩"
 	cont "寶可夢。"
 
 	para "所以能玩的時候，"
@@ -446,8 +446,7 @@ Route38TrainerTipsText:
 	cont "阻止牠進化。"
 
 	para "只要在進化過程中"
-	line "按下B鍵就可以了"
-	cont "。"
+	line "按下B鍵就可以了。"
 
 	para "寶可夢會嚇一跳，"
 	line "進而停止進化。"

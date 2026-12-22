@@ -32,7 +32,7 @@ LavenderMartPokefanMText:
 LavenderMartRockerText:
 	text "聽說城都的檜皮鎮"
 	line "有位能手工製作"
-	cont "精靈球的工匠。"
+	cont "寶貝球的工匠。"
 
 	para "真希望能拿到幾顆！"
 	done

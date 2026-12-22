@@ -753,8 +753,7 @@ GruntM13SeenText:
 	text "我不管你是不是迷路"
 	line "了。"
 	para "既然出現在這裡，就"
-	line "只能當我們的祭品了"
-	cont "！"
+	line "只能當我們的祭品了！"
 	done
 
 GruntM13BeatenText:
@@ -764,8 +763,7 @@ GruntM13BeatenText:
 
 GruntM13AfterBattleText:
 	text "敢跟火箭隊作對，你"
-	line "的膽子還真是不小啊"
-	cont "。"
+	line "的膽子還真是不小啊。"
 	done
 
 SwitchRoomText_Switch1:
@@ -785,8 +783,8 @@ GruntF3BeatenText:
 	done
 
 GruntF3AfterBattleText:
-	text "愛去哪就去哪！滾吧"
-	line "！我才不管呢！"
+	text "愛去哪就去哪！滾吧！"
+	line "我才不管呢！"
 	done
 
 SwitchRoomText_OffTurnOn:
@@ -808,8 +806,7 @@ SwitchRoomText_Switch3:
 	done
 
 SwitchRoomText_Emergency:
-	text "上面寫著「緊急開關」"
-	line "。"
+	text "上面寫著「緊急開關」。"
 	done
 
 GoldenrodUndergroundSwitchRoomEntrances_MapEvents:

@@ -19,8 +19,7 @@ LavenderCuboneHouseG1GirlScript:
 	jumptextfaceplayer LavenderCuboneHouseG1GirlScriptText
 
 LavenderCuboneHouseG1CuboneText:
-	text "卡拉卡拉：咖嚕咕～"
-	line "！"
+	text "卡拉卡拉：咖嚕咕～！"
 	done
 
 LavenderCuboneHouseG1GirlScriptText:

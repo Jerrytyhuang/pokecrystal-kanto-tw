@@ -115,7 +115,7 @@ SafariGateG1JoinText:
 	text "正常¥500限500步"
 	line "送30顆狩獵球！"
 	para "VIP¥5000無限步數"
-	line "且可用自己精靈球！"
+	line "且可用自己寶貝球！"
 	para "要選哪一種？"
 	done
 

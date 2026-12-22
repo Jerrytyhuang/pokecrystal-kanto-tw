@@ -17,8 +17,7 @@ SSAnne1FG1WaiterScriptText:
 	para "我是這艘船上的服務"
 	line "生！"
 	para "您有什麼需要，"
-	line "我都很樂意為您服務"
-	cont "！"
+	line "我都很樂意為您服務！"
 	para "啊！原來是個"
 	line "沉默寡言的硬漢！"
 	done

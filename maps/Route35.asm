@@ -336,7 +336,7 @@ PicnickerKimAfterBattleText:
 
 BirdKeeperBryanSeenText:
 	text "你都用哪一種"
-	line "精靈球呢？"
+	line "寶貝球呢？"
 	done
 
 BirdKeeperBryanBeatenText:
@@ -355,7 +355,7 @@ BirdKeeperBryanAfterBattleText:
 	line "我都會拿給鋼鐵。"
 
 	para "他會幫我做成"
-	line "特製的精靈球。"
+	line "特製的寶貝球。"
 	done
 
 JugglerIrwin1SeenText:

@@ -307,7 +307,7 @@ AcademyFreezeText:
 AcademyNotebookText:
 	text "這是這個孩子"
 	line "的筆記本……"
-	para "用精靈球"
+	para "用寶貝球"
 	line "捕捉寶可夢。"
 	para "隊伍裡最多"
 	line "可以有六隻。"
@@ -315,7 +315,7 @@ AcademyNotebookText:
 	done
 
 AcademyNotebookText1:
-	text "丟精靈球之前，"
+	text "丟寶貝球之前，"
 	line "先削弱目標。"
 	para "中毒或灼傷的"
 	line "寶可夢"

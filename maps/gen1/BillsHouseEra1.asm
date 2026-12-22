@@ -76,28 +76,26 @@ BillsHouseG1NotAPokemonText:
 	text "嗨！我是寶可夢……"
 	para "……才怪！"
 	para "叫我正輝！我是如假"
-	line "包換的寶可夢狂！喂"
-	cont "！"
+	line "包換的寶可夢狂！喂！"
 	para "幹嘛用那種懷疑的眼"
 	line "神看我？"
 	para "我沒騙你，我的實驗"
 	line "失敗，跟寶可夢合體"
 	cont "了！"
-	para "怎麼樣？幫我一下吧"
-	line "！"
+	para "怎麼樣？幫我一下吧！"
 	done
 
 BillsHouseG1GottaHelpText:
 	text "不要！？拜託啦，幫"
 	line "幫我這個大麻煩的人"
 	cont "嘛！"
-	para "你說呢，老兄？拜託"
-	line "？好嗎？好！"
+	para "你說呢，老兄？拜託？"
+	line "好嗎？好！"
 	done
 
 BillsHouseG1UseSeparatorText:
-	text "等我進到傳送裝置裡"
-	line "，你就去我的電腦，"
+	text "等我進到傳送裝置裡，"
+	line "你就去我的電腦，"
 	cont "執行細胞分離系統！"
 	done
 

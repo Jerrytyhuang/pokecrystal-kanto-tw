@@ -218,8 +218,7 @@ ChuckAfterText:
 	text "哇哈哈哈！跟你"
 	line "對戰真是痛快！"
 
-	para "不過輸了就是輸了"
-	line "！"
+	para "不過輸了就是輸了！"
 
 	para "從今天起，我要"
 	line "一天修行24小時！"

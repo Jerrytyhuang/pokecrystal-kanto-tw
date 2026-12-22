@@ -358,8 +358,7 @@ FisherEdgarAfterBattleText:
 	text "這樣就100勝"
 	line "101敗了。"
 
-	para "我暫時先不對戰了"
-	line "。"
+	para "我暫時先不對戰了。"
 	done
 
 BirdKeeperVance1SeenText:
@@ -368,15 +367,13 @@ BirdKeeperVance1SeenText:
 	done
 
 BirdKeeperVance1BeatenText:
-	text "呼！你真有兩下子"
-	line "。"
+	text "呼！你真有兩下子。"
 	done
 
 BirdKeeperVanceLegendaryBirdsText:
 	text "急凍鳥、閃電鳥和"
 	line "火焰鳥就是三隻"
-	cont "傳說中的鳥寶可夢"
-	cont "。"
+	cont "傳說中的鳥寶可夢。"
 
 	para "不過聽說還有其他"
 	line "傳說中的鳥寶可夢"
@@ -430,8 +427,8 @@ CooltrainermAllenSeenText:
 	text "光看就知道你是個"
 	line "厲害的訓練家。"
 
-	para "我也很擅長寶可夢"
-	line "，一眼就能看出你"
+	para "我也很擅長寶可夢，"
+	line "一眼就能看出你"
 	cont "也是高手。"
 	done
 
@@ -442,8 +439,7 @@ CooltrainermAllenBeatenText:
 
 CooltrainermAllenAfterBattleText:
 	text "哇，你有好多徽章"
-	line "啊。難怪你這麼強"
-	cont "。"
+	line "啊。難怪你這麼強。"
 
 	para "不知道圓朱道館的"
 	line "松葉是不是還在"
@@ -468,12 +464,10 @@ CooltrainerfCybilBeatenText:
 
 CooltrainerfCybilAfterBattleText:
 	text "我們都是透過累積"
-	line "無數對戰才變強的"
-	cont "。"
+	line "無數對戰才變強的。"
 
 	para "我也是身經百戰，"
-	line "才成為今日的菁英"
-	cont "。"
+	line "才成為今日的菁英。"
 	done
 
 Route44Sign1Text:

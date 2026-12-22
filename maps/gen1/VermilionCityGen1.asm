@@ -197,8 +197,7 @@ VermilionCityG1HarborSignText:
 	done
 
 VermilionCityG1WelcomeText:
-	text "歡迎搭乘聖特安努號"
-	line "！"
+	text "歡迎搭乘聖特安努號！"
 	done
 
 VermilionCityG1FlashedTicketText:
@@ -238,8 +237,7 @@ VermilionCityG1MachopText:
 	done
 
 VermilionCityG1MachopStompText:
-	text "腕力正在把地面踩平"
-	line "。"
+	text "腕力正在把地面踩平。"
 	done
 
 VermilionCityG1JennyText:
@@ -255,8 +253,7 @@ VermilionCityG1JennyOfferText:
 	line "訓練家！"
 	para "我剛抓到一隻老是在"
 	line "搗蛋的傑尼龜。"
-	para "你願意好好照顧牠嗎"
-	line "？"
+	para "你願意好好照顧牠嗎？"
 	done
 
 VermilionCityG1JennyTakeText:

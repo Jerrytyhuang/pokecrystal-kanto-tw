@@ -77,8 +77,7 @@ LavenderTownG1SuperNerdScriptText:
 	text "寶可夢塔裡"
 	line "出現了幽靈。"
 	para "我想那是被火箭隊"
-	line "殺害的寶可夢的靈魂"
-	cont "。"
+	line "殺害的寶可夢的靈魂。"
 	done
 
 LavenderTownG1SignText:
@@ -87,8 +86,7 @@ LavenderTownG1SignText:
 	done
 
 LavenderTownG1SilphScopeSignText:
-	text "新產品西爾佛檢視鏡"
-	line "！"
+	text "新產品西爾佛檢視鏡！"
 	para "讓看不見的東西"
 	line "現出原形！"
 	para "西爾佛公司"

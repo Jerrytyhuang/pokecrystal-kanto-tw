@@ -255,7 +255,7 @@ Route17G1SignText:
 Route17G1NoticeSign2Text:
 	text "是告示！"
 	para "別丟掉比賽，"
-	line "丟精靈球吧！"
+	line "丟寶貝球吧！"
 	done
 
 Route17G1CyclingRoadEndsSignText:

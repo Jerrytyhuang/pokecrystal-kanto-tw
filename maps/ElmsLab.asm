@@ -1050,7 +1050,7 @@ ElmText_MissionFromMrPokemon:
 
 ElmText_ChooseAPokemon:
 	text "我想請你從這些"
-	line "精靈球裡的寶可夢"
+	line "寶貝球裡的寶可夢"
 	cont "之中選一隻來培育。"
 	para "你會成為那隻"
 	line "寶可夢的第一個"
@@ -1142,8 +1142,7 @@ GotElmsNumberText:
 
 ElmDescribesMrPokemonText:
 	text "寶可夢爺爺到處跑，"
-	line "找到很多稀奇的東西"
-	cont "。"
+	line "找到很多稀奇的東西。"
 	para "可惜那些東西"
 	line "只是稀奇，"
 	cont "不太有用……"
@@ -1305,8 +1304,7 @@ AideText_AfterTheft:
 	done
 
 ElmGiveMasterBallText1:
-	text "空木：嗨，<PLAY_G>"
-	line "！"
+	text "空木：嗨，<PLAY_G>！"
 	cont "多虧了你，我的"
 	cont "研究進行得很順利！"
 	para "這個送你，"
@@ -1395,7 +1393,7 @@ AideText_ExplainBalls:
 	text "要增加圖鑑的資料，"
 	line "就得捕捉寶可夢。"
 	para "對野生寶可夢"
-	line "丟精靈球"
+	line "丟寶貝球"
 	cont "就能抓到牠們。"
 	done
 

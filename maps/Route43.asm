@@ -323,17 +323,15 @@ Route43MaxEther:
 	itemball MAX_ETHER
 
 PokemaniacBenSeenText:
-	text "我最喜歡寶可夢了"
-	line "！"
+	text "我最喜歡寶可夢了！"
 
-	para "這就是我開始收集"
-	line "、也會一直收集"
+	para "這就是我開始收集、"
+	line "也會一直收集"
 	cont "寶可夢的原因！"
 	done
 
 PokemaniacBenBeatenText:
-	text "你怎麼能這樣對我"
-	line "？"
+	text "你怎麼能這樣對我？"
 	done
 
 PokemaniacBenAfterBattleText:
@@ -387,8 +385,7 @@ PokemaniacRonAfterBattleText:
 	done
 
 FisherMarvinSeenText:
-	text "我最近陷入低潮了"
-	line "。"
+	text "我最近陷入低潮了。"
 
 	para "也許是釣具的問題"
 	line "吧。"

@@ -92,16 +92,14 @@ TrainerSSAnne1FG1YoungsterBeatenText:
 	done
 
 TrainerSSAnne1FG1YoungsterAfterText:
-	text "我們當朋友吧，好嗎"
-	line "？"
+	text "我們當朋友吧，好嗎？"
 	para "這樣就能交換寶可夢"
 	line "了！"
 	done
 
 TrainerSSAnne1FG1LassSeenText:
 	text "這些寶可夢是我"
-	line "從世界各地收集來的"
-	cont "！"
+	line "從世界各地收集來的！"
 	done
 
 TrainerSSAnne1FG1LassBeatenText:

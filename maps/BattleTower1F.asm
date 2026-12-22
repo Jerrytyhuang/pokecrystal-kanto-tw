@@ -372,8 +372,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	para "來自各地的無數"
 	line "寶可夢訓練家齊聚"
 	cont "於此，在特製的"
-	cont "對戰室中展開對決"
-	cont "。"
+	cont "對戰室中展開對決。"
 
 	para "對戰塔內設有多間"
 	line "對戰室。"
@@ -393,8 +392,7 @@ Text_BattleTowerIntroduction_1: ; unreferenced
 	line "挑戰五間對戰室。"
 
 	para "不過同一間對戰室"
-	line "每天只能挑戰一次"
-	cont "。"
+	line "每天只能挑戰一次。"
 
 	para "若想中斷挑戰，"
 	line "請務必先記錄。"
@@ -413,8 +411,7 @@ Text_BattleTowerIntroduction_2:
 	para "來自各地的無數"
 	line "寶可夢訓練家齊聚"
 	cont "於此，在特製的"
-	cont "對戰室中展開對決"
-	cont "。"
+	cont "對戰室中展開對決。"
 
 	para "對戰塔內設有多間"
 	line "對戰室。"
@@ -694,8 +691,7 @@ Text_BattleTowerGranny:
 
 Text_BattleTowerBugCatcher:
 	text "我想試試看只靠蟲"
-	line "寶可夢能走到多遠"
-	cont "。"
+	line "寶可夢能走到多遠。"
 
 	para "千萬別遇上火屬性"
 	line "寶可夢啊……"

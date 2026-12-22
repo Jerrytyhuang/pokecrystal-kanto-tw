@@ -130,8 +130,7 @@ FirebreatherLyleAfterBattleText:
 
 BugCatcherKenSeenText:
 	text "我去找奶奶玩，"
-	line "順便抓些蟲寶可夢"
-	cont "！"
+	line "順便抓些蟲寶可夢！"
 	done
 
 BugCatcherKenBeatenText:
@@ -140,8 +139,7 @@ BugCatcherKenBeatenText:
 
 BugCatcherKenAfterBattleText:
 	text "在城都的樹上可以"
-	line "找到很多寶可夢喔"
-	cont "！"
+	line "找到很多寶可夢喔！"
 	done
 
 BeautyCassieSeenText:
@@ -158,8 +156,7 @@ BeautyCassieAfterBattleText:
 	line "療癒失戀的傷痛。"
 
 	para "只是高速船太快了"
-	line "根本來不及悲傷呢"
-	cont "。"
+	line "根本來不及悲傷呢。"
 	done
 
 GuitaristClydeSeenText:
@@ -169,8 +166,7 @@ GuitaristClydeSeenText:
 	done
 
 GuitaristClydeBeatenText:
-	text "嗚哇！整個破音了"
-	line "！"
+	text "嗚哇！整個破音了！"
 	done
 
 GuitaristClydeAfterBattleMobileText:

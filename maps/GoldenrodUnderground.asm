@@ -438,8 +438,7 @@ SupernerdTeruSeenText:
 	text "你對戰時會考慮屬性"
 	line "相剋嗎？"
 	para "只要懂屬性優勢，對"
-	line "戰就能打得更順手喔"
-	cont "。"
+	line "戰就能打得更順手喔。"
 	done
 
 SupernerdTeruBeatenText:
@@ -447,14 +446,13 @@ SupernerdTeruBeatenText:
 	done
 
 SupernerdTeruAfterBattleText:
-	text "我也很懂屬性相剋啊"
-	line "，不過我只用單一屬"
+	text "我也很懂屬性相剋啊，"
+	line "不過我只用單一屬"
 	cont "性的寶可夢就是了。"
 	done
 
 PokemaniacIssacSeenText:
-	text "我的寶可夢剛剪完毛"
-	line "！"
+	text "我的寶可夢剛剪完毛！"
 	para "讓你見識一下牠有多"
 	line "強！"
 	done
@@ -465,8 +463,7 @@ PokemaniacIssacBeatenText:
 
 PokemaniacIssacAfterBattleText:
 	text "幫寶可夢剪毛美容的"
-	line "話，牠會更喜歡你喔"
-	cont "。"
+	line "話，牠會更喜歡你喔。"
 	done
 
 PokemaniacDonaldSeenText:
@@ -542,8 +539,7 @@ GoldenrodUndergroundOlderHaircutBrotherOneHaircutADayText:
 	done
 
 GoldenrodUndergroundYoungerHaircutBrotherOfferHaircutText:
-	text "歡迎來到寶可夢沙龍"
-	line "！"
+	text "歡迎來到寶可夢沙龍！"
 	para "我們剪毛兄弟裡，我"
 	line "是收費比較便宜的弟"
 	cont "弟。"

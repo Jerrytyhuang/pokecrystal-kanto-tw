@@ -41,20 +41,19 @@ CherrygroveMartYoungsterScript:
 	jumptextfaceplayer CherrygroveMartYoungsterText
 
 CherrygroveMartCooltrainerMText:
-	text "精靈球賣完了！"
+	text "寶貝球賣完了！"
 	para "什麼時候才會"
 	line "再進貨啊？"
 	done
 
 CherrygroveMartCooltrainerMText_PokeBallsInStock:
-	text "精靈球進貨了！"
+	text "寶貝球進貨了！"
 	line "這下我可以"
 	cont "抓寶可夢了！"
 	done
 
 CherrygroveMartYoungsterText:
-	text "我在草叢裡走的時候"
-	line "，"
+	text "我在草叢裡走的時候，"
 	cont "蟲寶可夢讓我的"
 	cont "寶可夢中毒了！"
 	para "我繼續往前走，"

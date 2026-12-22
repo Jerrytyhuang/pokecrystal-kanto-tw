@@ -184,10 +184,9 @@ BridgetWalksAwayMovement:
 
 WhitneyBeforeText:
 	text "嗨！我是小茜！"
-	para "看大家都在玩寶可夢"
-	line "，我也跟著迷上了！"
-	para "寶可夢真的超可愛的"
-	line "！"
+	para "看大家都在玩寶可夢，"
+	line "我也跟著迷上了！"
+	para "寶可夢真的超可愛的！"
 	para "你要跟我對戰嗎？先"
 	line "說好，我很強的喔！"
 	done
@@ -277,8 +276,7 @@ LassBridgetAfterBattleText:
 	text "我一直想打贏小茜，"
 	line "可是……好沮喪喔。"
 	para "沒關係！輸了的話，"
-	line "下次再更努力就好了"
-	cont "！"
+	line "下次再更努力就好了！"
 	done
 
 BridgetWhitneyCriesText:
@@ -318,8 +316,8 @@ BeautySamanthaBeatenText:
 	done
 
 BeautySamanthaAfterBattleText:
-	text "我為了應付各種屬性"
-	line "，教了喵喵好多招式"
+	text "我為了應付各種屬性，"
+	line "教了喵喵好多招式"
 	cont "……"
 	done
 

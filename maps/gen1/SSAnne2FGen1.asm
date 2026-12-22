@@ -108,8 +108,7 @@ SSAnne2FG1RivalWinText:
 	prompt
 
 SSAnne2FG1RivalLossText:
-	text "<PLAYER>！你怎麼了"
-	line "，"
+	text "<PLAYER>！你怎麼了，"
 	cont "暈船了嗎？"
 	para "給我振作一點啊！"
 	prompt

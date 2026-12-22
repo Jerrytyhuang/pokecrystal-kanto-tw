@@ -197,8 +197,7 @@ SailorEugeneBeatenText:
 
 SailorEugeneAfterBattleText:
 	text "我的寶可夢都是在"
-	line "海外收服並培育的"
-	cont "。"
+	line "海外收服並培育的。"
 
 	para "牠們是我漫長航程"
 	line "上的好夥伴。"
@@ -319,8 +318,7 @@ Route39TrainerTipsText:
 	cont "下來。"
 
 	para "不同的樹會掉出"
-	line "不同種類的寶可夢"
-	cont "。"
+	line "不同種類的寶可夢。"
 
 	para "看到樹就試著使出"
 	line "頭錘看看吧！"

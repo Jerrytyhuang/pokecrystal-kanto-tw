@@ -207,8 +207,7 @@ SwimmerfElaineBeatenText:
 
 SwimmerfElaineAfterBattleText:
 	text "說到游泳，我可比"
-	line "你厲害多了，沒錯"
-	cont "！"
+	line "你厲害多了，沒錯！"
 	done
 
 SwimmerfPaulaSeenText:
@@ -224,14 +223,14 @@ SwimmerfPaulaBeatenText:
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "像這樣漂在海面上"
-	line "，海浪就會帶著我"
+	text "像這樣漂在海面上，"
+	line "海浪就會帶著我"
 	cont "前進喔。"
 	done
 
 Route40Lass1Text:
-	text "雖然從這裡看不見"
-	line "，但海的對岸就是"
+	text "雖然從這裡看不見，"
+	line "但海的對岸就是"
 	cont "湛藍市喔。"
 	done
 
@@ -245,8 +244,7 @@ Route40PokefanMText:
 Route40PokefanMText_Mobile:
 	text "嗯！你看那些神情"
 	line "認真的訓練家，正"
-	cont "源源不絕地走進去"
-	cont "。"
+	cont "源源不絕地走進去。"
 
 	para "怎麼了？發生什麼"
 	line "事了？"
@@ -263,8 +261,7 @@ Route40Lass2Text:
 	done
 
 Route40StandingYoungsterText:
-	text "你去過對戰塔了嗎"
-	line "？"
+	text "你去過對戰塔了嗎？"
 
 	para "我想那裡已經聚集"
 	line "了許多厲害的訓練"

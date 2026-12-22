@@ -11,8 +11,7 @@ Route11Gate1FG1GuardScript:
 	jumptextfaceplayer Route11Gate1FG1GuardScriptText
 
 Route11Gate1FG1GuardScriptText:
-	text "抓了很多寶可夢以後"
-	line "，"
+	text "抓了很多寶可夢以後，"
 	cont "想名字很傷腦筋吧？"
 	para "紫苑鎮有個人"
 	line "會幫寶可夢的"

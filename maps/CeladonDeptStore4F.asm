@@ -35,8 +35,7 @@ CeladonDeptStore4FElevatorButton:
 
 CeladonDeptStore4FSuperNerdText:
 	text "我是來買衝浪郵"
-	line "件寄給女朋友的"
-	cont "。"
+	line "件寄給女朋友的。"
 	done
 
 CeladonDeptStore4FYoungsterText:

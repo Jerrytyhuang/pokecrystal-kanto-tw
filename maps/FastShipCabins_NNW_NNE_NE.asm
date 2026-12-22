@@ -190,8 +190,7 @@ HikerNolandBeatenText:
 
 HikerNolandAfterBattleText:
 	text "不知道關都有沒有"
-	line "值得一爬的高山呢"
-	cont "？"
+	line "值得一爬的高山呢？"
 	done
 
 SailorStanlySeenText:
@@ -221,8 +220,7 @@ SailorStanlyAfterBattleText:
 
 GentlemanEdwardSeenText:
 	text "糟了，我弄丟了"
-	line "一樣很重要的東西"
-	cont "。"
+	line "一樣很重要的東西。"
 	done
 
 GentlemanEdwardBeatenText:
@@ -241,8 +239,7 @@ BurglarCoreySeenText:
 	done
 
 BurglarCoreyBeatenText:
-	text "真倒楣！竟然輸了"
-	line "！"
+	text "真倒楣！竟然輸了！"
 	done
 
 BurglarCoreyAfterBattleText:

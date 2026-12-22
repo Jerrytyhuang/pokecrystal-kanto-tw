@@ -36,15 +36,14 @@ TrainerHouseIllegibleBook:
 
 TrainerHouse1FReceptionistText:
 	text "歡迎來到訓練家"
-	line "之屋，常磐市最新"
-	cont "、最熱門的地方。"
+	line "之屋，常磐市最新、"
+	cont "最熱門的地方。"
 
 	para "這裡僅對訓練家"
 	line "開放。"
 
 	para "您可以在樓下與"
-	line "頂尖好手切磋對戰"
-	cont "。"
+	line "頂尖好手切磋對戰。"
 	done
 
 TrainerHouse1FCooltrainerMText:

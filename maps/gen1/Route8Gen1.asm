@@ -131,8 +131,7 @@ TrainerRoute8G1SuperNerdCBeatenText:
 
 TrainerRoute8G1SuperNerdCAfterText:
 	text "因為金黃市的閘門，"
-	line "我們都被困在這裡了"
-	cont "。"
+	line "我們都被困在這裡了。"
 	done
 
 TrainerRoute8G1LassBSeenText:

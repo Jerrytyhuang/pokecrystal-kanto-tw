@@ -367,8 +367,8 @@ RadioTowerJigglypuffText:
 RadioTower2FBlackBelt1Text:
 	text "抱歉，非相關人員禁"
 	line "止進入。"
-	para "以前明明不是這樣的"
-	line "，局長好像有點不對"
+	para "以前明明不是這樣的，"
+	line "局長好像有點不對"
 	cont "勁……"
 	done
 
@@ -485,14 +485,12 @@ RadioTower2FBuenaEveryoneSayPasswordText:
 
 RadioTower2FBuenaComeBackAfterListeningText:
 	text "葵：聽完我的節目再"
-	line "回來喔，OK？待會見"
-	cont "！"
+	line "回來喔，OK？待會見！"
 	done
 
 RadioTower2FBuenaAlreadyPlayedText:
 	text "葵：抱歉……"
-	para "每天只有一次機會喔"
-	line "。"
+	para "每天只有一次機會喔。"
 	para "明天再來挑戰吧！"
 	done
 
@@ -519,8 +517,7 @@ RadioTower2FBuenaThanksForComingText:
 	done
 
 RadioTower2FBuenaPasswordIsHelpText:
-	text "葵：咦？今天的暗號"
-	line "？"
+	text "葵：咦？今天的暗號？"
 	para "當然是「救命」啊！"
 	done
 
@@ -533,8 +530,7 @@ RadioTower2FBuenaCardIsFullText:
 
 RadioTower2FBuenaTuneInAfterSixText:
 	text "葵：每晚六點到十二"
-	line "點記得收聽「暗號」喔"
-	cont "！"
+	line "點記得收聽「暗號」喔！"
 	para "聽完節目就順道來找"
 	line "我玩吧！"
 	done
@@ -561,8 +557,7 @@ RadioTower2FBuenaOfferPhoneNumberText:
 
 RadioTower2FBuenaOfferNumberAgainText:
 	text "葵：<PLAY_G>，你要"
-	line "登錄我的電話號碼嗎"
-	cont "？"
+	line "登錄我的電話號碼嗎？"
 	done
 
 RadioTower2FRegisteredBuenasNumberText:
@@ -605,8 +600,7 @@ RadioTower2FSalesSignText:
 RadioTower2FOaksPKMNTalkSignText:
 	text "大木博士的寶可夢講"
 	line "座"
-	para "廣播界最熱門的節目"
-	line "！"
+	para "廣播界最熱門的節目！"
 	done
 
 RadioTower2FPokemonRadioSignText:

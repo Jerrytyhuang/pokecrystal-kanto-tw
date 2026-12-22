@@ -58,8 +58,7 @@ SSAnneKitchenG1Cook3ScriptText:
 
 SSAnneKitchenG1Cook4ScriptText:
 	text "哼哼哼～哼哼～"
-	para "我每天都在削馬鈴薯"
-	line "！"
+	para "我每天都在削馬鈴薯！"
 	cont "哼哼……"
 	done
 

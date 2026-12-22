@@ -244,8 +244,7 @@ FisherTullyAfterBattleText:
 
 HikerBenjaminSeenText:
 	text "啊，在戶外真是"
-	line "舒服！感覺好自由"
-	cont "！"
+	line "舒服！感覺好自由！"
 	done
 
 HikerBenjaminBeatenText:

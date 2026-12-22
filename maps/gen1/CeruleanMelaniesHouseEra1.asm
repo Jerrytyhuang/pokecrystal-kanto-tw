@@ -82,8 +82,7 @@ CeruleanMelanieG1Text2:
 	done
 
 CeruleanMelanieG1Text3:
-	text "請好好照顧妙蛙種子"
-	line "！"
+	text "請好好照顧妙蛙種子！"
 	done
 
 CeruleanMelanieG1Text4:

@@ -152,8 +152,7 @@ SSAnne2FG1BeautyScriptText:
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "我旅行了這麼多地方"
-	line "，"
+	text "我旅行了這麼多地方，"
 	cont "從沒見過睡成這樣的"
 	cont "寶可夢！"
 	para "大概就像這樣！"

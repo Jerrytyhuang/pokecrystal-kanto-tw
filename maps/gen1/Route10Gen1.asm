@@ -140,8 +140,7 @@ TrainerRoute10G1PicnickerBBeatenText:
 TrainerRoute10G1PicnickerBAfterText:
 	text "這裡的寶可夢都好圓"
 	line "滾滾！"
-	cont "應該會有一隻粉紅色"
-	cont "、"
+	cont "應該會有一隻粉紅色、"
 	cont "帶著花紋的才對！"
 	done
 

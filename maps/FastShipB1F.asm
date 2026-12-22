@@ -324,8 +324,7 @@ FisherJonahSeenText:
 	text "明明都在海上了，"
 	line "卻不能釣魚！"
 
-	para "真無聊！來對戰吧"
-	line "！"
+	para "真無聊！來對戰吧！"
 	done
 
 FisherJonahBeatenText:

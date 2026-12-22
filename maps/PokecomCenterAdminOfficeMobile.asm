@@ -55,9 +55,9 @@ PokecomCenterAdminOfficeMobileComputer1:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "<POKEMON>　つうしん　クラブ@" ; # COM CLUB
-	db "モバイルセンター@" ; MOBILE CENTER
-	db "やめる@" ; QUIT
+	db "寶可夢通訊俱樂部@" ; # COM CLUB
+	db "行動中心@" ; MOBILE CENTER
+	db "取消@" ; QUIT
 
 PokecomCenterAdminOfficeMobileComputer2:
 	opentext
@@ -97,9 +97,9 @@ PokecomCenterAdminOfficeMobileComputer2:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "でんわ<WO>つかうとき@" ; Use phone
-	db "でんわ<GA>つながらないとき@" ; Don't use phone
-	db "やめる@" ; QUIT
+	db "使用電話時@" ; Use phone
+	db "電話打不通時@" ; Don't use phone
+	db "取消@" ; QUIT
 
 PokecomCenterAdminOfficeMobileComputer3:
 	jumptext PokecomCenterAdminOfficeMobileComputer3Text
@@ -157,8 +157,8 @@ PokecomCenterAdminOfficeMobileComputer1Text_MobileCenter:
 	line "閱讀寶可夢新聞，"
 	cont "需致電行動中心。"
 
-	para "連線至行動中心前"
-	line "，必須先完成註冊"
+	para "連線至行動中心前，"
+	line "必須先完成註冊"
 	cont "手續。"
 	done
 
@@ -169,8 +169,7 @@ PokecomCenterAdminOfficeMobileComputer2Text:
 
 PokecomCenterAdminOfficeMobileComputer2Text_UsePhone:
 	text "請確認手機與行動"
-	line "適配器已妥善連接"
-	cont "。"
+	line "適配器已妥善連接。"
 
 	para "請確認無線電話的"
 	line "訊號強度良好。"
@@ -186,8 +185,8 @@ PokecomCenterAdminOfficeMobileComputer2Text_DontUsePhone:
 	para "屆時請稍後再撥。"
 
 	para "若無法登入或不明"
-	line "白錯誤訊息的含義"
-	cont "，請洽詢客服中心"
+	line "白錯誤訊息的含義，"
+	cont "請洽詢客服中心"
 	cont "或參閱說明書。"
 	done
 

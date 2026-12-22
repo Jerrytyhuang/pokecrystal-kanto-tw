@@ -133,8 +133,7 @@ Route41HiddenMaxEther:
 
 SwimmermCharlieSeenText:
 	text "這裡的水好溫暖，"
-	line "身體都放鬆下來了"
-	cont "。"
+	line "身體都放鬆下來了。"
 
 	para "好啊，我來當你的"
 	line "對手！"
@@ -161,8 +160,7 @@ SwimmermGeorgeBeatenText:
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "去湛藍市還好遠啊"
-	line "。"
+	text "去湛藍市還好遠啊。"
 
 	para "但游回淺蔥市也"
 	line "不容易。"
@@ -188,8 +186,7 @@ SwimmermBerkeAfterBattleText:
 	line "的夜晚……"
 
 	para "我看見一隻巨大的"
-	line "寶可夢從島嶼飛出"
-	cont "。"
+	line "寶可夢從島嶼飛出。"
 
 	para "牠那銀色的翅膀"
 	line "一路飄落著羽毛。"
@@ -214,8 +211,7 @@ SwimmermKirkAfterBattleText:
 
 SwimmermMathewSeenText:
 	text "你也是來尋找"
-	line "漩渦列島秘密的嗎"
-	cont "？"
+	line "漩渦列島秘密的嗎？"
 	done
 
 SwimmermMathewBeatenText:
@@ -282,8 +278,7 @@ SwimmerfDeniseAfterBattleText:
 	text "曬傷對皮膚最不好"
 	line "了。"
 
-	para "但我不會擦防曬乳"
-	line "。"
+	para "但我不會擦防曬乳。"
 
 	para "我不想汙染海洋。"
 	done

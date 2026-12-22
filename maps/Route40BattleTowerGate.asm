@@ -27,8 +27,7 @@ Route40BattleTowerGateUnusedText1: ; unreferenced
 	done
 
 Route40BattleTowerGateUnusedText2: ; unreferenced
-	text "對戰塔已經開放了"
-	line "。"
+	text "對戰塔已經開放了。"
 
 	para "我也很想去挑戰，"
 	line "可是還沒想好獲勝"
@@ -40,8 +39,7 @@ Route40BattleTowerGateRockerText:
 
 	para "偷偷告訴你，如果"
 	line "連贏很多場，就能"
-	cont "獲得特別的獎品喔"
-	cont "。"
+	cont "獲得特別的獎品喔。"
 	done
 
 Route40BattleTowerGateUnusedText3: ; unreferenced

@@ -33,8 +33,7 @@ CeruleanBadgeHouseG1IntroText:
 
 CeruleanBadgeHouseG1BoulderText:
 	text "灰色徽章：能稍微提"
-	line "升所有寶可夢的攻擊"
-	cont "。"
+	line "升所有寶可夢的攻擊。"
 	para "還能在任何時候使用"
 	line "閃光。"
 	done

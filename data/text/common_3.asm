@@ -1289,7 +1289,7 @@ _ItemWontHaveEffectText::
 
 _BallBlockedText::
 	text "訓練家擋下了"
-	line "精靈球！"
+	line "寶貝球！"
 	prompt
 
 _BallDontBeAThiefText::

@@ -146,8 +146,7 @@ GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText:
 GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText:
 	text "牠非常親近您呢。"
 	para "這個招式一定非常適"
-	line "合感情這麼好的你們"
-	cont "！"
+	line "合感情這麼好的你們！"
 	done
 
 GoldenrodDeptStore5FReceptionistItsAdorableText:
@@ -164,8 +163,7 @@ GoldenrodDeptStore5FReceptionistItLooksEvilHowAboutThisTMText:
 
 GoldenrodDeptStore5FReceptionistThereAreTMsPerfectForMonText:
 	text "這裡一定有最適合您"
-	line "寶可夢的招式學習器"
-	cont "。"
+	line "寶可夢的招式學習器。"
 	done
 
 GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
@@ -176,8 +174,8 @@ GoldenrodDeptStore5FCarrieMysteryGiftExplanationText:
 
 GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText:
 	text "「神秘禮物」功能需要"
-	line "使用 Game Boy Colo"
-	cont "r 主機。"
+	line "使用 Game Boy"
+	cont "Color 主機。"
 	done
 
 GoldenrodDeptStore5FLassText:

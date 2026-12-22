@@ -198,13 +198,13 @@ FakeDirectorTextBefore1:
 FakeDirectorTextBefore2:
 	text "你是這麼以為的嗎？"
 	para "錯了！我是冒牌貨！"
-	para "我假扮成真正的局長"
-	line "，就是為了準備佔領"
+	para "我假扮成真正的局長，"
+	line "就是為了準備佔領"
 	cont "行動。"
 	para "想知道我們把真正的"
 	line "局長藏在哪裡嗎？"
-	para "好啊，我可以告訴你"
-	line "，只要你打贏我！"
+	para "好啊，我可以告訴你，"
+	line "只要你打贏我！"
 	done
 
 FakeDirectorWinText:
@@ -230,8 +230,8 @@ Executivef1SeenText:
 
 Executivef1BeatenText:
 	text "怎麼會這樣！"
-	para "我明明這麼拚命戰鬥"
-	line "，還是輸了……"
+	para "我明明這麼拚命戰鬥，"
+	line "還是輸了……"
 	done
 
 Executivef1AfterBattleText:
@@ -254,8 +254,7 @@ RadioTower5FRocketBossBeforeText:
 	para "這麼一來，正在獨自"
 	line "修行的坂木老大就會"
 	cont "回來了。"
-	para "我們要奪回昔日榮耀"
-	line "。"
+	para "我們要奪回昔日榮耀。"
 	para "絕不允許任何人妨礙"
 	line "我們的計畫！"
 	done
@@ -283,8 +282,7 @@ RadioTower5FDirectorThankYouText:
 	para "你勇敢的行動拯救了"
 	line "全國的寶可夢！"
 	para "雖然不是什麼貴重的"
-	line "東西，請收下這個吧"
-	cont "。"
+	line "東西，請收下這個吧。"
 	done
 
 RadioTower5FDirectorDescribeClearBellText:
@@ -296,8 +294,7 @@ RadioTower5FDirectorDescribeClearBellText:
 	para "施工的時候我們從地"
 	line "底挖出了那個鈴鐺。"
 	para "聽說過去滿金市裡住"
-	line "著各式各樣的寶可夢"
-	cont "。"
+	line "著各式各樣的寶可夢。"
 	para "說不定……"
 	para "那個鈴鐺和圓朱市的"
 	line "鈴鐺塔有什麼關聯……"

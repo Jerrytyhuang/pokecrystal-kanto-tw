@@ -523,8 +523,7 @@ YoungsterSamuelMobileText: ; unreferenced
 	done
 
 YoungsterSamuelAfterText:
-	text "我要更努力特訓才行"
-	line "。"
+	text "我要更努力特訓才行。"
 	para "畢竟我的目標是成為"
 	line "道館館主。"
 	done
@@ -648,8 +647,8 @@ CooltrainerfJennSeenText:
 	done
 
 CooltrainerfJennBeatenText:
-	text "小珍：對不起，艾琳"
-	line "！姐姐對不起！"
+	text "小珍：對不起，艾琳！"
+	line "姐姐對不起！"
 	done
 
 CooltrainerfJennAfterText1:

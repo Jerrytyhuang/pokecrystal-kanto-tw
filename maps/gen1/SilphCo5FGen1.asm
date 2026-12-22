@@ -141,7 +141,7 @@ TrainerSilphCo5FG1AAfterText:
 
 TrainerSilphCo5FG1BSeenText:
 	text "我們在這層樓"
-	line "研究精靈球"
+	line "研究寶貝球"
 	cont "的技術！"
 	done
 
@@ -153,7 +153,7 @@ TrainerSilphCo5FG1BBeatenText:
 TrainerSilphCo5FG1BAfterText:
 	text "我們在研發"
 	line "什麼都抓得到的"
-	cont "終極精靈球！"
+	cont "終極寶貝球！"
 	done
 
 TrainerSilphCo5FG1CSeenText:

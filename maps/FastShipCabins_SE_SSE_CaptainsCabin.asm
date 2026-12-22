@@ -296,8 +296,7 @@ SSAquaGranddaughterCaptainPlayWithMeText:
 	done
 
 SSAquaGranddaughterHasToFindGrandpaText:
-	text "嗨！你要陪我玩嗎"
-	line "？"
+	text "嗨！你要陪我玩嗎？"
 
 	para "……咦！"
 
@@ -305,8 +304,7 @@ SSAquaGranddaughterHasToFindGrandpaText:
 
 	para "我得趕快回去！"
 
-	para "我要趕快去找爺爺"
-	line "！"
+	para "我要趕快去找爺爺！"
 	done
 
 SSAquaGranddaughterWasPlayingMText:
@@ -324,8 +322,7 @@ SSAquaGranddaughterWasPlayingFText:
 	done
 
 SSAquaGranddaughterHadFunText:
-	text "剛剛玩得好開心喔"
-	line "！"
+	text "剛剛玩得好開心喔！"
 	done
 
 PokefanmColinSeenText:
@@ -338,11 +335,9 @@ PokefanmColinBeatenText:
 	done
 
 PokefanmColinAfterBattleText:
-	text "你一個人在旅行嗎"
-	line "？"
+	text "你一個人在旅行嗎？"
 
-	para "你媽媽不會擔心嗎"
-	line "？"
+	para "你媽媽不會擔心嗎？"
 	done
 
 TwinsMegandpeg1SeenText:
@@ -360,8 +355,7 @@ TwinsMegandpeg1AfterBattleText:
 	done
 
 TwinsMegandpeg2SeenText:
-	text "人家才不是小寶寶"
-	line "！"
+	text "人家才不是小寶寶！"
 
 	para "這樣對淑女說話"
 	line "太失禮了！"
@@ -425,7 +419,7 @@ PokefanfGeorgiaAfterBattleText:
 
 SupernerdShawnSeenText:
 	text "你身上都帶了哪些"
-	line "精靈球呢？"
+	line "寶貝球呢？"
 	done
 
 SupernerdShawnBeatenText:
@@ -436,7 +430,7 @@ SupernerdShawnBeatenText:
 SupernerdShawnAfterBattleText:
 	text "應該要依照不同"
 	line "情況，使用合適的"
-	cont "精靈球喔。"
+	cont "寶貝球喔。"
 	done
 
 SSAquaHasArrivedVermilionText:

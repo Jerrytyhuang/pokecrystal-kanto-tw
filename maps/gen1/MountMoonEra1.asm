@@ -68,8 +68,7 @@ MtMoon1FTM12:
 
 TrainerMtMoon1FHikerSeenText:
 	text "哇！嚇我一跳！什麼"
-	line "嘛，原來只是個小孩"
-	cont "！"
+	line "嘛，原來只是個小孩！"
 	done
 
 TrainerMtMoon1FHikerBeatenText:
@@ -136,8 +135,8 @@ TrainerMtMoon1FLass2AfterText:
 	done
 
 TrainerMtMoon1FBugCatcher1SeenText:
-	text "洞窟裡有可疑的男人"
-	line "。你呢？"
+	text "洞窟裡有可疑的男人。"
+	line "你呢？"
 	done
 
 TrainerMtMoon1FBugCatcher1BeatenText:
@@ -165,8 +164,7 @@ TrainerMtMoon1FBugCatcher2AfterText:
 	done
 
 MtMoon1FZubatSignText:
-	text "注意！超音蝠會吸血"
-	line "！"
+	text "注意！超音蝠會吸血！"
 	done
 MountMoonEra1_MapEvents:
 	db 0, 0 ; filler

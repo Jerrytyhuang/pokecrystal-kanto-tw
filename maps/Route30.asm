@@ -331,7 +331,7 @@ BugCatcherDonBeatenText:
 
 BugCatcherDonAfterText:
 	text "我抓寶可夢的時候"
-	line "把精靈球"
+	line "把寶貝球"
 	cont "用完了。"
 	para "應該多買一些的……"
 	done
@@ -372,7 +372,7 @@ Route30TrainerTipsText:
 	text "訓練家小建議"
 	para "不可以偷別人的"
 	line "寶可夢！"
-	para "精靈球只能丟向"
+	para "寶貝球只能丟向"
 	line "野生寶可夢！"
 	done
 

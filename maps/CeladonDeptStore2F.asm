@@ -43,8 +43,7 @@ CeladonDeptStore2FPokefanMText:
 	line "試看的。"
 
 	para "這裡方便的道具"
-	line "種類真是豐富呢"
-	cont "。"
+	line "種類真是豐富呢。"
 	done
 
 CeladonDeptStore2FYoungsterText:

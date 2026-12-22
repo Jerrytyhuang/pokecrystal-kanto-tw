@@ -260,12 +260,12 @@ ItemDescriptions:
 	assert_table_length $ff
 
 MasterBallDesc:
-	db   "最好的精靈球。"
+	db   "最好的寶貝球。"
 	next "一定能捕捉成功。@"
 
 UltraBallDesc:
 	db   "捕捉成功率"
-	next "很高的精靈球。@"
+	next "很高的寶貝球。@"
 
 BrightpowderDesc:
 	db   "降低對手命中率。"
@@ -273,7 +273,7 @@ BrightpowderDesc:
 
 GreatBallDesc:
 	db   "捕捉成功率"
-	next "不錯的精靈球。@"
+	next "不錯的寶貝球。@"
 
 PokeBallDesc:
 	db   "用來捕捉"
@@ -715,7 +715,7 @@ RageCandyBarDesc:
 
 GSBallDesc:
 	db   "神秘的"
-	next "精靈球。@"
+	next "寶貝球。@"
 
 BlueCardDesc:
 	db   "用來累積點數的"
@@ -948,7 +948,7 @@ TeruSama23Desc:
 
 ParkBallDesc:
 	db   "捕蟲大會用的"
-	next "精靈球。@"
+	next "寶貝球。@"
 
 RainbowWingDesc:
 	db   "彩虹色的"

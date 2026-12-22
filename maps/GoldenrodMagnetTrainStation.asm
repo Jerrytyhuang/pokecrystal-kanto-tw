@@ -137,14 +137,12 @@ GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText:
 	done
 
 GoldenrodMagnetTrainStationGentlemanText:
-	text "我是這家公司的社長"
-	line "。"
+	text "我是這家公司的社長。"
 	para "我的夢想就是打造一"
 	line "輛比任何寶可夢都要"
 	cont "快的列車。"
 	para "這下城都和關都之間"
-	line "的距離真的拉近了呢"
-	cont "。"
+	line "的距離真的拉近了呢。"
 	done
 
 GoldenrodMagnetTrainStation_MapEvents:
