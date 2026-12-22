@@ -1,5 +1,5 @@
 ; Route 10, Gen 1 layout (round 1): the whole route (Pokémon Center, both Rock Tunnel
-; entrances) as a variant of ROUTE_10_NORTH. The Power Plant door has no warp yet.
+; entrances) as a variant of ROUTE_10_NORTH. Power Plant door warps to POWER_PLANT (warp 2 matches PowerPlant exit).
 	object_const_def
 
 Route10Gen1_MapScripts:
@@ -26,6 +26,7 @@ Route10Gen1_MapEvents:
 
 	def_warp_events
 	warp_event 11, 19, ROUTE_10_POKECENTER_1F, 1
+	warp_event  6, 39, POWER_PLANT, 1
 	warp_event  8, 17, ROCK_TUNNEL_1F, 1
 	warp_event  8, 53, ROCK_TUNNEL_1F, 3
 

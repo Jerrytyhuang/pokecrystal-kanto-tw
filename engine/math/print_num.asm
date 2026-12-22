@@ -11,18 +11,6 @@ _PrintNum::
 
 	push bc
 
-	bit PRINTNUM_MONEY_F, b
-	jr z, .main
-	bit PRINTNUM_LEADINGZEROS_F, b
-	jr nz, .moneyflag
-	bit PRINTNUM_LEFTALIGN_F, b
-	jr z, .main
-
-.moneyflag ; 101xxxxx or 011xxxxx
-	ld a, '¥'
-	ld [hli], a
-	res PRINTNUM_MONEY_F, b ; 100xxxxx or 010xxxxx
-
 .main
 	xor a
 	ldh [hPrintNumBuffer + 0], a
@@ -170,28 +158,20 @@ _PrintNum::
 
 .money_leading_zero
 	call .AdvancePointer
-	call .PrintYen
 	ld a, '0'
 	add b
 	ld [hli], a
+	bit PRINTNUM_MONEY_F, d
+	jr z, .no_yen
+	ld a, '¥'
+	ld [hli], a
+.no_yen
 
 	pop de
 	pop bc
 	ret
 
 .PrintYen:
-	push af
-	ldh a, [hPrintNumBuffer + 0]
-	and a
-	jr nz, .stop
-	bit PRINTNUM_MONEY_F, d
-	jr z, .stop
-	ld a, '¥'
-	ld [hli], a
-	res PRINTNUM_MONEY_F, d
-
-.stop
-	pop af
 	ret
 
 .PrintDigit:
@@ -259,14 +239,6 @@ _PrintNum::
 	ldh a, [hPrintNumBuffer + 0]
 	or c
 	jr z, .PrintLeadingZero
-	ldh a, [hPrintNumBuffer + 0]
-	and a
-	jr nz, .done
-	bit PRINTNUM_MONEY_F, d
-	jr z, .done
-	ld a, '¥'
-	ld [hli], a
-	res PRINTNUM_MONEY_F, d
 .done
 	ld a, '0'
 	add c

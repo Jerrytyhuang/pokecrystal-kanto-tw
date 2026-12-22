@@ -114,8 +114,9 @@ SafariGateG1WelcomeText:
 SafariGateG1JoinText:
 	text "ふつう 500円 500ぽ まで"
 	line "サファリボール 30こ つき！"
-	para "VIP 5000円 ほすう むせいげん！"
-	line "じぶんの ボールも OK！"
+	para "VIP 5000円"
+	line "ほすう むせいげん！"
+	cont "じぶんの ボールも OK！"
 	para "どちらに しますか？"
 	done
 
