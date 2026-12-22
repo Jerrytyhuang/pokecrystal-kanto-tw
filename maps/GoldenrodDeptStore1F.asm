@@ -36,7 +36,8 @@ GoldenrodDeptStore1FGentlemanText:
 	text "這家百貨公司的商品"
 	line "種類真齊全。"
 	para "不過有些東西只有遊"
-	line "戲城的獎品才換得到。"
+	line "戲城的獎品才換得"
+	cont "到。"
 	done
 
 GoldenrodDeptStore1FPokefanFText:

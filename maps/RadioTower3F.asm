@@ -164,7 +164,8 @@ RadioTower3FGymGuideText_Rockets:
 	text "對訓練家來說，寶可"
 	line "夢是最心愛的夥伴。"
 	para "火箭隊竟然想控制寶"
-	line "可夢，真是太過分了。"
+	line "可夢，真是太過分"
+	cont "了。"
 	done
 
 RadioTower3FGymGuideText:
@@ -203,9 +204,10 @@ RadioTower3FCooltrainerFYouWereMarvelousText:
 	done
 
 GruntM7SeenText:
-	text "我接到了嚴格的命令，"
-	line "要徹底擊潰任何敢"
-	cont "挑戰火箭隊的傢伙！"
+	text "我接到了嚴格的命"
+	line "令，要徹底擊潰任何"
+	cont "敢挑戰火箭隊的傢"
+	cont "伙！"
 	done
 
 GruntM7BeatenText:
@@ -244,13 +246,14 @@ GruntM9BeatenText:
 
 GruntM9AfterBattleText:
 	text "什麼？！你連地下通"
-	line "道裡的弟兄都打贏了？"
-	cont "怎麼可能？"
+	line "道裡的弟兄都打贏"
+	cont "了？怎麼可能？"
 	done
 
 ScientistMarcSeenText:
 	text "一個不認識的小鬼在"
-	line "這裡晃什麼？你是誰？"
+	line "這裡晃什麼？你是"
+	cont "誰？"
 	done
 
 ScientistMarcBeatenText:
@@ -279,7 +282,7 @@ RadioTower3FPersonnelSignText:
 
 RadioTower3FPokemonMusicSignText:
 	text "寶可夢音樂"
-	para "主持人 DJ阿Ben"
+	para "主持人 DJ阿班"
 	done
 
 RadioTower3F_MapEvents:

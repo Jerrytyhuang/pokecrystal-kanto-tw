@@ -24,7 +24,8 @@ CeruleanPokecenterG1SuperNerdScriptText:
 
 CeruleanPokecenterG1GentlemanScriptText:
 	text "你聽說過正輝嗎？"
-	para "大家都叫他寶可夢狂！"
+	para "大家都叫他寶可夢"
+	line "狂！"
 	para "不過我覺得大家只是"
 	line "在嫉妒他。"
 	para "誰不想炫耀自己的寶"

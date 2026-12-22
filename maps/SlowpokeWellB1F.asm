@@ -143,7 +143,8 @@ KurtSlowpokeWellVictoryMovementData:
 	step_end
 
 SlowpokeWellB1FKurtText:
-	text "鋼鐵：嘿，<PLAYER>！"
+	text "鋼鐵：嘿，"
+	line "<PLAYER>！"
 	para "上面站崗的傢伙"
 	line "被我一吼就跑了。"
 	para "可是我卻一個"

@@ -107,13 +107,15 @@ BillsHouseRadio:
 	jumpstd Radio2Script
 
 BillTakeThisEeveeText:
-	text "正輝：嗨，<PLAYER>！"
-	line "幫我個忙，收下這"
-	cont "隻伊布吧。"
+	text "正輝：嗨，"
+	line "<PLAYER>！幫我個"
+	cont "忙，收下這隻伊布"
+	cont "吧。"
 	para "這是我調整時空膠囊"
 	line "時跑過來的。"
-	para "總得有人好好照顧牠，"
-	line "但我不太喜歡出門。"
+	para "總得有人好好照顧"
+	line "牠，但我不太喜歡出"
+	cont "門。"
 	para "可以拜託你陪牠一起"
 	line "冒險嗎，<PLAYER>？"
 	done
@@ -128,7 +130,8 @@ BillImCountingOnYouText:
 	done
 
 ReceivedEeveeText:
-	text "<PLAYER>收下了伊布！"
+	text "<PLAYER>收下了伊"
+	line "布！"
 	done
 
 BillEeveeMayEvolveText:
@@ -175,7 +178,8 @@ BillsMomText_AfterEcruteak:
 BillsYoungerSisterUsefulNumberText:
 	text "你是訓練家嗎？"
 	para "我這裡有一個很好用"
-	line "的電話號碼要給你喔。"
+	line "的電話號碼要給你"
+	cont "喔。"
 	done
 
 RecordedBillsNumberText:

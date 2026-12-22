@@ -79,7 +79,8 @@ GoldenrodBikeShopClerkRefusedText:
 
 GoldenrodBikeShopJustReleasedCompactBikeText:
 	text "全新發售！"
-	para "頂級輕巧折疊自行車！"
+	para "頂級輕巧折疊自行"
+	line "車！"
 	done
 
 GoldenrodBikeShopBicycleText:

@@ -116,7 +116,14 @@ PlayBattleMusic:
 	ld de, MUSIC_RIVAL_BATTLE
 	ld a, [wOtherTrainerClass]
 	cp RIVAL1
-	jr z, .done
+	jr nz, .not_rival1
+	ld a, [wOtherTrainerID]
+	cp RIVAL1_CHAMPION_G1J ; Round 1 Champion Blue
+	jr c, .done
+	ld de, MUSIC_CHAMPION_BATTLE
+	jr .done
+
+.not_rival1
 	cp RIVAL2
 	jr nz, .othertrainer
 

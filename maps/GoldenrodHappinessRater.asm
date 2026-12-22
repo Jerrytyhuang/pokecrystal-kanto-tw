@@ -100,8 +100,9 @@ GoldenrodHappinessRatingText_QuiteCute:
 	done
 
 GoldenrodHappinessRatingText_NotUsedToYou:
-	text "你要對牠更好一點喔，"
-	line "牠還不太習慣你呢。"
+	text "你要對牠更好一點"
+	line "喔，牠還不太習慣你"
+	cont "呢。"
 	done
 
 GoldenrodHappinessRatingText_LooksMean:

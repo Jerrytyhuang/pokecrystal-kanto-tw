@@ -10,7 +10,7 @@ TrainerClassNames::
 	li "道館館主"
 	li "道館館主"
 	li "勁敵"
-	li "寶可夢冠軍"
+	li "冠軍"
 	li "四天王"
 	li "訓練家"
 	li "四天王"

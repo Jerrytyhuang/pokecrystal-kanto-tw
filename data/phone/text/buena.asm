@@ -86,7 +86,7 @@ BuenaPhoneRocketText:
 
 BuenaPhoneWentOutWithBenText:
 	text "前幾天，我跟DJ"
-	line "阿Ben一起去吃飯"
+	line "阿班一起去吃飯"
 	cont "了！是不是很棒？"
 
 	para "而且他還稱讚我節"
@@ -350,19 +350,19 @@ BuenaPhoneCompanyVacationText:
 BuenaPhoneBenAndFernText:
 	text "你知道嗎……？"
 
-	para "阿Ben和阿綠經常"
+	para "阿班和阿綠經常"
 	line "在電話裡聊好幾個"
 
 	para "小時，討論星期幾"
 	line "該放什麼寶可夢音"
 	cont "樂。"
 
-	para "有一次，阿Ben還"
+	para "有一次，阿班還"
 	line "莫名其妙被阿綠的"
 	cont "饒舌風格傳染了。"
 
 	para "害我們忍受了好一"
-	line "陣子阿Ben在那邊"
+	line "陣子阿班在那邊"
 
 	para "唸著奇怪又冷場的"
 	line "押韻台詞呢。"

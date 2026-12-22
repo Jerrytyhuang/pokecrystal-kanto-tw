@@ -28,8 +28,8 @@ FuchsiaPokecenterG1RockerScriptText:
 	done
 
 FuchsiaPokecenterG1CooltrainerFScriptText:
-	text "常青市的西邊"
-	line "有一條狹窄的小路吧？"
+	text "常青市的西邊有一條"
+	line "狹窄的小路吧？"
 	para "在那條路深處的就是"
 	line "統籌所有"
 	cont "寶可夢訓練家的組織"

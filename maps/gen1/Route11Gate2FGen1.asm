@@ -63,8 +63,8 @@ Route11Gate2FG1RightBinocularsText:
 	done
 
 Route11Gate2FG1AideAskText:
-	text "嗨！還記得我嗎？"
-	line "我是大木博士的助手。"
+	text "嗨！還記得我嗎？我"
+	line "是大木博士的助手。"
 	para "如果你已經抓到"
 	line "30種寶可夢，"
 	para "我就把一樣道具"

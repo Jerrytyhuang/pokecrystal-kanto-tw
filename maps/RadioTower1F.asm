@@ -258,13 +258,15 @@ RadioTower1FLuckyNumberManPerfectMatchText:
 	done
 
 RadioTower1FLuckyNumberManOkayMatchText:
-	text "嘿！你對中了末三碼！"
+	text "嘿！你對中了末三"
+	line "碼！"
 	para "恭喜獲得二等獎，學"
 	line "習裝置！"
 	done
 
 RadioTower1FLuckyNumberManWeakMatchText:
-	text "喔，你對中了末兩碼！"
+	text "喔，你對中了末兩"
+	line "碼！"
 	para "恭喜獲得三等獎，PP"
 	line "提升劑！"
 	done
@@ -328,7 +330,8 @@ RadioTower1FRadioCardWomanQuestion5Text:
 	done
 
 RadioTower1FRadioCardWomanYouWinText:
-	text "賓果！全對！恭喜你！"
+	text "賓果！全對！恭喜"
+	line "你！"
 	para "這是你的獎品，廣播"
 	line "卡！"
 	done
@@ -346,16 +349,18 @@ RadioTower1FRadioCardWomanTuneInText:
 
 RadioTower1FRadioCardWomanWrongAnswerText:
 	text "哎呀，真可惜，答錯"
-	line "了。請再挑戰一次吧！"
+	line "了。請再挑戰一次"
+	cont "吧！"
 	done
 
 RadioTower1FRadioCardWomanNotTakingQuizText:
 	text "喔，這樣啊。改變心"
-	line "意的話隨時來找我喔。"
+	line "意的話隨時來找我"
+	cont "喔。"
 	done
 
 RadioTower1FLassText:
-	text "阿Ben是個超棒的DJ，"
+	text "阿班是個超棒的DJ，"
 	line "他甜美的聲音聽得"
 	cont "我都快融化了！"
 	done
@@ -371,7 +376,8 @@ GruntM3SeenText:
 	text "我們終於佔領廣播塔"
 	line "了！"
 	para "現在大家都要見識到"
-	line "火箭隊真正的恐怖了！"
+	line "火箭隊真正的恐怖"
+	cont "了！"
 	para "讓你看看我們有多可"
 	line "怕！"
 	done

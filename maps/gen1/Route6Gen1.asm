@@ -54,7 +54,8 @@ TrainerRoute6G1CamperABeatenText:
 	done
 
 TrainerRoute6G1CamperAAfterText:
-	text "我的愛人會嫌棄我的。"
+	text "我的愛人會嫌棄我"
+	line "的。"
 	done
 
 TrainerRoute6G1PicnickerASeenText:

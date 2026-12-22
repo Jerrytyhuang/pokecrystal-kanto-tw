@@ -294,9 +294,9 @@ GoldenrodCityYoungster1Text:
 	done
 
 GoldenrodCityCooltrainerF1Text:
-	text "那個穿黑衣服的傢伙，"
-	line "是在cosplay火箭"
-	cont "隊嗎？真滑稽！"
+	text "那個穿黑衣服的傢伙"
+	line "是在扮成火箭隊嗎？"
+	cont "真滑稽！"
 	done
 
 GoldenrodCityCooltrainerF1Text_ClearedRadioTower:
@@ -310,9 +310,9 @@ GoldenrodCityCooltrainerF2Text:
 	line "裡的地標。"
 	para "他們現在正在舉辦宣"
 	line "傳活動。"
-	para "只要帶寶可裝置過去，"
-	line "他們就會幫你加裝"
-	cont "廣播功能喔！"
+	para "只要帶寶可裝置過"
+	line "去，他們就會幫你加"
+	cont "裝廣播功能喔！"
 	done
 
 GoldenrodCityCooltrainerF2Text_GotRadioCard:
@@ -355,7 +355,8 @@ GoldenrodCityRocket1Text:
 
 GoldenrodCityRocket2Text:
 	text "佔領廣播塔……"
-	para "什麼？這不關你的事！"
+	para "什麼？這不關你的"
+	line "事！"
 	done
 
 GoldenrodCityRocket3Text:
@@ -372,7 +373,8 @@ GoldenrodCityRocket4Text:
 
 GoldenrodCityRocket5Text:
 	text "喂，小鬼！這裡不是"
-	line "你該來的地方！滾吧！"
+	line "你該來的地方！滾"
+	cont "吧！"
 	done
 
 GoldenrodCityRocket6Text:
@@ -389,7 +391,8 @@ GoldenrodCityRadioTowerSignText:
 	done
 
 GoldenrodDeptStoreSignText:
-	text "寶可夢商品應有盡有！"
+	text "寶可夢商品應有盡"
+	line "有！"
 	para "滿金百貨公司"
 	done
 
@@ -469,12 +472,13 @@ GoldenrodCityMoveTutorHmTooBadText:
 GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
 	text "只要你懂這些招式厲"
 	line "害的地方，就代表你"
-	cont "是個合格的訓練家了。"
+	cont "是個合格的訓練家"
+	cont "了。"
 	done
 
 GoldenrodCityMoveTutorFarewellKidText:
-	text "哇哈哈！後會有期了，"
-	line "小鬼！"
+	text "哇哈哈！後會有期"
+	line "了，小鬼！"
 	done
 
 GoldenrodCityMoveTutorBButText:

@@ -127,7 +127,8 @@ GruntM14BeatenText:
 
 GruntM14AfterBattleText:
 	text "我輸了……"
-	para "坂木老大，請原諒我！"
+	para "坂木老大，請原諒"
+	line "我！"
 	done
 
 GruntM15SeenText:
@@ -142,8 +143,8 @@ GruntM15BeatenText:
 	done
 
 GruntM15AfterBattleText:
-	text "嘿嘿嘿！打得真痛快！"
-	line "我會記住你的！"
+	text "嘿嘿嘿！打得真痛"
+	line "快！我會記住你的！"
 	done
 
 DirectorIntroText:
@@ -153,7 +154,8 @@ DirectorIntroText:
 	para "對了，廣播塔！廣播"
 	line "塔現在怎麼樣了？"
 	para "被火箭隊佔領了嗎？"
-	para "來，拿著這張鑰匙卡！"
+	para "來，拿著這張鑰匙"
+	line "卡！"
 	done
 
 DirectorCardKeyText:

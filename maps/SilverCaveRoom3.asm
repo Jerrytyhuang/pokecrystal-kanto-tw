@@ -45,13 +45,13 @@ OakSummitSeenText:
 	text "哦，<PLAY_G>！"
 	line "你終於來到這裡了！"
 
-	para "跨越關都與城都的你，"
-	line "就讓老夫展現"
-	cont "真正的實力吧。"
+	para "跨越關都與城都的"
+	line "你，就讓老夫展現真"
+	cont "正的實力吧。"
 
-	para "過去曾被稱為寶可夢冠軍，"
-	line "大木雪成，就是你"
-	cont "最後的對手！"
+	para "過去曾被稱為寶可夢"
+	line "冠軍，大木雪成，就"
+	cont "是你最後的對手！"
 	done
 
 OakSummitWinLossText:
@@ -61,20 +61,24 @@ OakSummitWinLossText:
 	done
 
 OakSummitGiveTicketText:
-	text "太出色了，<PLAY_G>！"
-	line "為了讚揚你的實力，"
-	cont "這個就贈送給你吧。"
+	text "太出色了，"
+	line "<PLAY_G>！為了讚揚"
+	cont "你的實力，這個就贈"
+	cont "送給你吧。"
 
 	para "這是前往遙遠南方的"
-	line "豐緣地區所用的船票！"
+	line "豐緣地區所用的船"
+	cont "票！"
 	done
 
 OakSummitLeavesText:
 	text "謝謝你，<PLAY_G>！"
-	line "老夫也感到熱血沸騰呢。"
+	line "老夫也感到熱血沸騰"
+	cont "呢。"
 
 	para "今後也要和寶可夢們"
-	line "繼續展開精彩的冒險！"
+	line "繼續展開精彩的冒"
+	cont "險！"
 	done
 
 SilverCaveRoom3_MapEvents:

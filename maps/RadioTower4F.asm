@@ -111,7 +111,8 @@ RadioTower4FFisherText:
 
 RadioTower4FDJMaryText:
 	text "胡桃：為什麼？為什"
-	line "麼我得遭受這種對待？"
+	line "麼我得遭受這種對"
+	cont "待？"
 	para "喵喵，救救我！"
 	done
 
@@ -165,7 +166,8 @@ Executivem2BeatenText:
 
 Executivem2AfterBattleText:
 	text "你贏得了我的敬意，"
-	line "所以我給你一個忠告。"
+	line "所以我給你一個忠"
+	cont "告。"
 	para "現在還不算太遲，趁"
 	line "早回頭吧。"
 	done
@@ -179,12 +181,13 @@ GruntF4SeenText:
 	done
 
 GruntF4BeatenText:
-	text "哎呀，真是太沒用了！"
+	text "哎呀，真是太沒用"
+	line "了！"
 	done
 
 GruntF4AfterBattleText:
-	text "我最愛漂亮的自己了！"
-	line "誰管寶可夢啊？"
+	text "我最愛漂亮的自己"
+	line "了！誰管寶可夢啊？"
 	done
 
 ScientistRichSeenText:

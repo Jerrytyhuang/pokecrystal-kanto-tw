@@ -51,6 +51,10 @@ Credits::
 	lb bc, BANK(TheEndGFX), 16
 	call Request2bpp
 
+	; Kanto TW: Credits strings are 100% English 8x8; load full standard 1bpp Font
+	; into vTiles1 ($80-$FF) so 12x12 DFS dynamic tiles cannot collide or wrap.
+	call Credits_LoadFont
+
 	ld a, $ff
 	ld [wCreditsBorderFrame], a
 	xor a
@@ -108,6 +112,7 @@ Credits::
 	ldh [hVBlank], a
 	pop af
 	ldh [rWBK], a
+	call LoadStandardFont
 	ret
 
 Credits_HandleAButton:
@@ -310,7 +315,7 @@ ParseCredits:
 	call .get
 	ld bc, SCREEN_WIDTH * 2
 	call AddNTimes
-	call PlaceString
+	call Credits_PlaceString
 	jr .loop
 
 .theend
@@ -441,13 +446,26 @@ ConstructCreditsTilemap:
 	ld a, $1
 	call ByteFill
 
-	call WaitBGMap2
+	call .WaitBGMap2Cpu
 	xor a
 	ldh [hBGMapMode], a
 	ldh [hBGMapAddress], a
 	hlcoord 0, 0
 	call .InitTopPortion
-	call WaitBGMap2
+	call .WaitBGMap2Cpu
+	ret
+
+.WaitBGMap2Cpu:
+; Kanto TW: bypass TW_VBlankGDMA (which copies 32-col rows and wipes cols 20-31
+; of the scrolling border rows 4 and 17 that were written via hBGMapAddress=$980C).
+	ld a, 2
+	ldh [hBGMapMode], a
+	ld c, 4
+	call DelayFrames
+	ld a, 1
+	ldh [hBGMapMode], a
+	ld c, 4
+	call DelayFrames
 	ret
 
 .InitTopPortion:
@@ -614,3 +632,52 @@ CreditsIgglybuffGFX: INCBIN "gfx/credits/igglybuff.2bpp"
 
 INCLUDE "data/credits_script.asm"
 INCLUDE "data/credits_strings.asm"
+
+Credits_LoadFont:
+	ld de, Font
+	ld hl, vTiles1
+	lb bc, BANK(Font), 128
+	ldh a, [rLCDC]
+	bit B_LCDC_ENABLE, a
+	jp z, Copy1bpp
+	jp Get1bppViaHDMA
+
+Credits_PlaceString:
+; Direct 8x8 string placer for Credits (bypasses 12x12 DFS TW_CheckCJK).
+; Handles "@", "<NEXT>" ($4e), and "<POKEMON>" ($54).
+	push hl
+.loop
+	ld a, [de]
+	inc de
+	cp "@"
+	jr z, .done
+	cp "<NEXT>"
+	jr z, .next_line
+	cp "<POKEMON>"
+	jr z, .pokemon
+	ld [hli], a
+	jr .loop
+.next_line
+	pop hl
+	ld bc, SCREEN_WIDTH * 2
+	add hl, bc
+	push hl
+	jr .loop
+.pokemon
+	push de
+	ld de, .PokemonStr
+.pk_loop
+	ld a, [de]
+	inc de
+	cp "@"
+	jr z, .pk_done
+	ld [hli], a
+	jr .pk_loop
+.pk_done
+	pop de
+	jr .loop
+.done
+	pop hl
+	ret
+.PokemonStr:
+	db "POKéMON@"

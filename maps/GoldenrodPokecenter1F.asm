@@ -217,9 +217,9 @@ GoldenrodPokecomCenterCommunicationErrorText: ; unreferenced
 	done
 
 GoldenrodPokecomCenterCantAcceptLastMonText: ; unreferenced
-	text "如果收下這隻寶可夢，"
-	line "您就沒有寶可夢可"
-	cont "以對戰了喔？"
+	text "如果收下這隻寶可"
+	line "夢，您就沒有寶可夢"
+	cont "可以對戰了喔？"
 	done
 
 GoldenrodPokecomCenterCantAcceptEggText: ; unreferenced
@@ -240,8 +240,8 @@ GoldenrodPokecomCenterAlreadyHoldingMonText: ; unreferenced
 	done
 
 GoldenrodPokecomCenterCheckingTheRoomsText: ; unreferenced
-	text "正在確認交換室狀況，"
-	line "請稍候。"
+	text "正在確認交換室狀"
+	line "況，請稍候。"
 	done
 
 GoldenrodPokecomCenterTradePartnerHasBeenFoundText: ; unreferenced
@@ -295,7 +295,8 @@ GoldenrodPokecomCenterContinueToHoldYourMonText: ; unreferenced
 GoldenrodPokecomCenterRecentlyLeftYourMonText: ; unreferenced
 	text "哎呀？您才剛把寶可"
 	line "夢寄放在這裡不久，"
-	cont "請過一段時間再來吧。"
+	cont "請過一段時間再來"
+	cont "吧。"
 	done
 
 GoldenrodPokecomCenterSaveBeforeTradeCornerText: ; unreferenced
@@ -406,7 +407,8 @@ GoldenrodPokecomCenterMakingPreparationsText: ; unreferenced
 
 GoldenrodPokecomCenterSaveBeforeNewsMachineText: ; unreferenced
 	text "啟動新聞機前，會先"
-	line "記錄目前的冒險進度。"
+	line "記錄目前的冒險進"
+	cont "度。"
 	done
 
 GoldenrodPokecomCenterPerson1Text: ; unreferenced
@@ -420,13 +422,16 @@ GoldenrodPokecomCenterPerson2Text: ; unreferenced
 	text "我想到一個在交換處"
 	line "超好玩的點子！"
 	para "讓波波帶著郵件，然"
-	line "後放上去跟別人交換！"
+	line "後放上去跟別人交"
+	cont "換！"
 	para "如果大家都這麼做，"
 	line "就能和各種人交換郵"
 	cont "件了！"
-	para "我稱之為「波波郵件」！"
+	para "我稱之為「波波郵件」"
+	line "！"
 	para "要是流行起來，我就"
-	line "能交到好多新朋友了！"
+	line "能交到好多新朋友"
+	cont "了！"
 	done
 
 GoldenrodPokecomCenterPerson3Text: ; unreferenced
@@ -448,7 +453,8 @@ GoldenrodPokecomCenterPerson5Text: ; unreferenced
 	text "我收到了一隻母的毽"
 	line "子草，可是牠的名字"
 	cont "叫史丹利！"
-	para "那是我爸爸的名字耶！"
+	para "那是我爸爸的名字"
+	line "耶！"
 	done
 
 GoldenrodPokecomCenterPerson6Text: ; unreferenced
@@ -467,7 +473,8 @@ GoldenrodPokecomCenterPerson7Text: ; unreferenced
 	done
 
 GoldenrodPokecomCenterPerson8Text: ; unreferenced
-	text "這裡的機器還不能用。"
+	text "這裡的機器還不能"
+	line "用。"
 	para "不過能比別人早一步"
 	line "來這麼時髦的地方也"
 	cont "不錯啦。"
@@ -489,7 +496,8 @@ GoldenrodPokecomCenterPerson11Text: ; unreferenced
 	text "要是我上了新聞變成"
 	line "名人，大家一定會超"
 	cont "崇拜我的。"
-	para "要怎樣才能上新聞呢？"
+	para "要怎樣才能上新聞"
+	line "呢？"
 	done
 
 GoldenrodPokecenter1FGameboyKidText:
@@ -520,14 +528,16 @@ GoldenrodPokecenter1FLassText:
 	para "畢竟還是有屬性相剋"
 	line "的問題嘛。"
 	para "我覺得沒有任何一隻"
-	line "寶可夢是絕對無敵的。"
+	line "寶可夢是絕對無敵"
+	cont "的。"
 	done
 
 GoldenrodPokeCenter1FLinkReceptionistPleaseAcceptGSBallText:
 	text "請問是<PLAYER>嗎？"
 	para "恭喜您！"
 	para "這是一份特別贈禮，"
-	line "專程為您寄來的GS球！"
+	line "專程為您寄來的GS"
+	cont "球！"
 	para "請收下吧！"
 	done
 
@@ -554,7 +564,8 @@ GoldenrodPokecenter1FPokefanFDoYouHaveEonMailText:
 	para "哦！你剛好有叫做伊"
 	line "布郵件的東西嗎？"
 	para "我女兒一直很想要一"
-	line "張，可以分我一張嗎？"
+	line "張，可以分我一張"
+	cont "嗎？"
 	done
 
 GoldenrodPokecenter1FAskGiveAwayAnEonMailText:

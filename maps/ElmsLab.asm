@@ -1142,7 +1142,8 @@ GotElmsNumberText:
 
 ElmDescribesMrPokemonText:
 	text "寶可夢爺爺到處跑，"
-	line "找到很多稀奇的東西。"
+	line "找到很多稀奇的東"
+	cont "西。"
 	para "可惜那些東西"
 	line "只是稀奇，"
 	cont "不太有用……"
@@ -1304,9 +1305,10 @@ AideText_AfterTheft:
 	done
 
 ElmGiveMasterBallText1:
-	text "空木：嗨，<PLAY_G>！"
-	cont "多虧了你，我的"
-	cont "研究進行得很順利！"
+	text "空木：嗨，"
+	line "<PLAY_G>！多虧了"
+	cont "你，我的研究進行得"
+	cont "很順利！"
 	para "這個送你，"
 	line "當作我的謝禮。"
 	done

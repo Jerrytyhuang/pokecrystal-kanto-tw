@@ -83,8 +83,8 @@ TrainerSSAnneB1FG1SailorBBeatenText:
 	done
 
 TrainerSSAnneB1FG1SailorBAfterText:
-	text "你見過"
-	line "枯葉市的釣魚大師嗎？"
+	text "你見過枯葉市的釣魚"
+	line "大師嗎？"
 	done
 
 TrainerSSAnneB1FG1SailorCSeenText:
@@ -103,8 +103,8 @@ TrainerSSAnneB1FG1SailorCAfterText:
 	done
 
 TrainerSSAnneB1FG1SailorDSeenText:
-	text "我就喜歡"
-	line "你這種有活力的小鬼！"
+	text "我就喜歡你這種有活"
+	line "力的小鬼！"
 	done
 
 TrainerSSAnneB1FG1SailorDBeatenText:

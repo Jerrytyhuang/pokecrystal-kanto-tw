@@ -181,7 +181,8 @@ CeruleanCityG1SuperNerd2ScriptText:
 	done
 
 CeruleanCityG1OfficerScriptText:
-	text "這裡的居民被搶劫了。"
+	text "這裡的居民被搶劫"
+	line "了。"
 	para "我們確信是火箭隊幹"
 	line "的好事。"
 	para "就連我們警察也拿火"
@@ -212,7 +213,8 @@ CeruleanCityG1SignText:
 CeruleanCityG1TrainerTipsText:
 	text "訓練家小提示"
 	para "在進化的時候按下B"
-	line "鈕，就可以取消進化。"
+	line "鈕，就可以取消進"
+	cont "化。"
 	done
 
 CeruleanCityG1BikeShopSignText:
@@ -236,7 +238,8 @@ CeruleanCityG1RivalBeforeText:
 	line "抓到了一大堆又強又"
 	cont "聰明的寶可夢！"
 	para "來，讓我看看你抓了"
-	line "些什麼吧，<PLAYER>！"
+	line "些什麼吧，"
+	cont "<PLAYER>！"
 	done
 
 CeruleanCityG1RivalWinText:
@@ -271,8 +274,8 @@ CeruleanCityG1RocketText:
 	text "喂！不准進來！這裡"
 	line "又不是你家的院子！"
 	cont "咦？我嗎？"
-	para "我只是個無辜的路人！"
-	line "你不相信我嗎？"
+	para "我只是個無辜的路"
+	line "人！你不相信我嗎？"
 	done
 
 CeruleanCityG1RocketGiveUpText:
@@ -309,7 +312,8 @@ CeruleanCityG1ElectrodeText2:
 	done
 
 CeruleanCityG1ElectrodeText3:
-	text "頑皮雷彈，高速星星！"
+	text "頑皮雷彈，高速星"
+	line "星！"
 	para "不對！不是那樣！"
 	para "訓練寶可夢真難！"
 	para "寶可夢聽不聽話，要"

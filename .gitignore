@@ -40,3 +40,4 @@ gfx/pokemon/*/frames.asm
 poc/review/_debug/
 *.ram
 *.pcm
+!gfx/kanto_tw/yellow_title/*.2bpp

@@ -49,14 +49,16 @@ VermilionOldRodG1AskText:
 
 VermilionOldRodG1TakeText:
 	text "太好了！我欣賞你！"
-	para "拿去釣魚吧，年輕人！"
+	para "拿去釣魚吧，年輕"
+	line "人！"
 	done
 
 VermilionOldRodG1WayOfLifeText:
 	text "釣魚就是一種生活態"
 	line "度！"
 	para "從大海到河川，出去"
-	line "釣條大魚吧，年輕人！"
+	line "釣條大魚吧，年輕"
+	cont "人！"
 	done
 
 VermilionOldRodG1NoText:

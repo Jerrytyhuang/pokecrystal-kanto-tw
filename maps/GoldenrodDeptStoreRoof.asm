@@ -136,8 +136,9 @@ GoldenrodDeptStoreRoofTeacherText:
 GoldenrodDeptStoreRoofBugCatcherText:
 	text "我的寶可夢總是在關"
 	line "鍵時刻麻痺或中毒……"
-	para "所以我來買點萬靈藥，"
-	line "不知道還有沒有剩？"
+	para "所以我來買點萬靈"
+	line "藥，不知道還有沒有"
+	cont "剩？"
 	done
 
 Binoculars1Text:
@@ -161,7 +162,8 @@ Binoculars3Text:
 	text "有個釣客釣到了好多"
 	line "鯉魚王……"
 	para "牠們正在一起躍起！"
-	para "看那水花四濺的樣子！"
+	para "看那水花四濺的樣"
+	line "子！"
 	done
 
 PokeDollVendingMachineText:

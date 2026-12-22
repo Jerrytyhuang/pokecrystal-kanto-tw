@@ -70,9 +70,9 @@ TrainerRoute25G1Youngster1BeatenText:
 	done
 
 TrainerRoute25G1Youngster1AfterText:
-	text "每種寶可夢都有弱點。"
-	line "最好培育各種不同"
-	cont "的寶可夢。"
+	text "每種寶可夢都有弱"
+	line "點。最好培育各種不"
+	cont "同的寶可夢。"
 	done
 
 TrainerRoute25G1Youngster2SeenText:
@@ -106,7 +106,8 @@ TrainerRoute25G1CooltrainerMAfterText:
 	done
 
 TrainerRoute25G1Lass1SeenText:
-	text "嗨！我男朋友很酷喔！"
+	text "嗨！我男朋友很酷"
+	line "喔！"
 	done
 
 TrainerRoute25G1Lass1BeatenText:
@@ -129,12 +130,14 @@ TrainerRoute25G1Youngster3BeatenText:
 
 TrainerRoute25G1Youngster3AfterText:
 	text "寶可夢混亂或睡著的"
-	line "時候，就把牠換下來！"
+	line "時候，就把牠換下"
+	cont "來！"
 	done
 
 TrainerRoute25G1Lass2SeenText:
 	text "我朋友有一隻很可愛"
-	line "的寶可夢。好羨慕喔！"
+	line "的寶可夢。好羨慕"
+	cont "喔！"
 	done
 
 TrainerRoute25G1Lass2BeatenText:
@@ -143,12 +146,14 @@ TrainerRoute25G1Lass2BeatenText:
 
 TrainerRoute25G1Lass2AfterText:
 	text "你是從月見山來的？"
-	line "可以給我一隻皮皮嗎？"
+	line "可以給我一隻皮皮"
+	cont "嗎？"
 	done
 
 TrainerRoute25G1Hiker1SeenText:
 	text "我剛從月見山下來，"
-	line "不過我已經準備好了！"
+	line "不過我已經準備好"
+	cont "了！"
 	done
 
 TrainerRoute25G1Hiker1BeatenText:

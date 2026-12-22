@@ -153,7 +153,8 @@ TrainerRoute24G1Bridge3AfterText:
 	done
 
 TrainerRoute24G1Bridge4SeenText:
-	text "我是第4個！累了嗎？"
+	text "我是第4個！累了"
+	line "嗎？"
 	done
 
 TrainerRoute24G1Bridge4BeatenText:
@@ -196,7 +197,8 @@ TrainerRoute24G1GrassAfterText:
 Route24G1ContestText:
 	text "恭喜你！你打贏了我"
 	line "們5個比賽訓練家！"
-	para "你贏得了超棒的獎品！"
+	para "你贏得了超棒的獎"
+	line "品！"
 	done
 
 Route24G1JoinRocketText:
@@ -220,7 +222,8 @@ Route24G1RocketBeatenText:
 
 Route24G1RocketAfterText:
 	text "以你的實力，在火箭"
-	line "隊一定能當上大幹部！"
+	line "隊一定能當上大幹"
+	cont "部！"
 	done
 
 Route24G1DamianOfferText:
@@ -229,7 +232,8 @@ Route24G1DamianOfferText:
 	line "龍，因為我沒能好好"
 	cont "照顧牠……"
 	para "如果你答應會好好照"
-	line "顧牠，牠就是你的了。"
+	line "顧牠，牠就是你的"
+	cont "了。"
 	done
 
 Route24G1DamianTakeCareText:

@@ -118,8 +118,8 @@ MrFujisHouseG1LittleGirlScriptText:
 	text "這裡真的是"
 	line "富士老人的家。"
 	para "他人真的很好！"
-	para "他會照顧被拋棄的"
-	line "和失去父母的寶可夢！"
+	para "他會照顧被拋棄的和"
+	line "失去父母的寶可夢！"
 	done
 
 MrFujisHouseG1PokedexText:

@@ -16,8 +16,8 @@ SSAnne1FG1WaiterScriptText:
 	text "日安！"
 	para "我是這艘船上的服務"
 	line "生！"
-	para "您有什麼需要，"
-	line "我都很樂意為您服務！"
+	para "您有什麼需要，我都"
+	line "很樂意為您服務！"
 	para "啊！原來是個"
 	line "沉默寡言的硬漢！"
 	done

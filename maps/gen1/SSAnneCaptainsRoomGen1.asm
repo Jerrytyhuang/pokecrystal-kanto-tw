@@ -63,8 +63,9 @@ SSAnneCaptainG1BetterText:
 	cont "我舒服多了！"
 	para "你想看看我的"
 	line "居合斬技巧嗎？"
-	para "要不是我身體不舒服，"
-	cont "就能表演給你看了……"
+	para "要不是我身體不舒"
+	line "服，就能表演給你看"
+	cont "了……"
 	para "有了！"
 	line "這個給你吧！"
 	para "教給你的寶可夢，"
@@ -74,8 +75,9 @@ SSAnneCaptainG1BetterText:
 
 SSAnneCaptainG1NotSickText:
 	text "船長：呼！"
-	para "既然我已經不暈船了，"
-	cont "看來也該出航了。"
+	para "既然我已經不暈船"
+	line "了，看來也該出航"
+	cont "了。"
 	done
 
 SSAnneCaptainG1NoRoomText:

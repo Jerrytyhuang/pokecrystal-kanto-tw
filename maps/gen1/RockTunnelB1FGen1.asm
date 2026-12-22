@@ -133,8 +133,9 @@ TrainerRockTunnelB1FG1PicnickerBBeatenText:
 	done
 
 TrainerRockTunnelB1FG1PicnickerBAfterText:
-	text "我喜歡小隻的寶可夢，"
-	cont "大隻的太可怕了！"
+	text "我喜歡小隻的寶可"
+	line "夢，大隻的太可怕"
+	cont "了！"
 	done
 
 TrainerRockTunnelB1FG1HikerCSeenText:

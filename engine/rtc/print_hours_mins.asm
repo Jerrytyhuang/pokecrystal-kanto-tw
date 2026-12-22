@@ -40,7 +40,7 @@ PrintHoursMins:
 	ld [hl], ' '
 	lb bc, 1, 2
 	call PrintNum
-	ld [hl], ':'
+	ld [hl], '<COLON>'
 	inc hl
 	ld d, h
 	ld e, l

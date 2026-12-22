@@ -165,12 +165,14 @@ TrainerSwimmerMCeruleanGymG1AfterText:
 CeruleanGymG1MistyIntroText:
 	text "嗨，你是新面孔吧！"
 	para "你對寶可夢有什麼方"
-	line "針？你的作風是什麼？"
+	line "針？你的作風是什"
+	cont "麼？"
 	para "我的方針就是用水屬"
 	line "性寶可夢全力進攻！"
 	para "世界知名的美少女小"
 	line "霞，就是你的對手！"
-	para "準備好了嗎，小可愛？"
+	para "準備好了嗎，小可"
+	line "愛？"
 	done
 
 CeruleanGymG1MistyWinText:
@@ -193,8 +195,8 @@ CeruleanGymG1BadgeInfoText:
 	line "也一樣！"
 	para "而且，現在你隨時都"
 	line "能使用居合斬了！"
-	para "居合斬可以砍掉小樹，"
-	line "開出新的道路！"
+	para "居合斬可以砍掉小"
+	line "樹，開出新的道路！"
 	para "我最喜歡的招式學習"
 	line "器也送給你吧！"
 	done
@@ -212,7 +214,8 @@ CeruleanGymG1NoRoomText:
 
 CeruleanGymG1RematchAskText:
 	text "又是你啊！"
-	para "我的寶可夢也變強了。"
+	para "我的寶可夢也變強"
+	line "了。"
 	para "要再比一場嗎？"
 	done
 
@@ -241,7 +244,8 @@ CeruleanGymG1GuideText:
 	line "性寶可夢的高手！"
 	para "你可以用草屬性寶可"
 	line "夢吸乾牠們的水！"
-	para "或是用電擊電暈牠們！"
+	para "或是用電擊電暈牠"
+	line "們！"
 	done
 
 CeruleanGymG1GuideWonText:

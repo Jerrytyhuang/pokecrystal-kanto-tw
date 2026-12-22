@@ -22,9 +22,10 @@ LavenderMartG1BaldingGuyScriptText:
 	text "我在找能在對戰中"
 	line "提升寶可夢能力的道"
 	cont "具。"
-	para "攻擊強化、防禦強化、"
-	cont "速度強化和特攻強化，"
-	cont "就是我要找的東西。"
+	para "攻擊強化、防禦強"
+	line "化、速度強化和特攻"
+	cont "強化，就是我要找的"
+	cont "東西。"
 	para "你知道哪裡"
 	line "買得到嗎？"
 	done

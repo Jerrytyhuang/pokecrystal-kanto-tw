@@ -31,7 +31,8 @@ GoldenrodDeptStore3FSuperNerdText:
 	text "我、我、我這個人超"
 	line "沒耐心的！"
 	para "對戰時我都會用速度"
-	line "強化來讓寶可夢加速！"
+	line "強化來讓寶可夢加"
+	cont "速！"
 	done
 
 GoldenrodDeptStore3FRockerText:

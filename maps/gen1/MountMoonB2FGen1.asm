@@ -225,7 +225,8 @@ MtMoonB2FBothMineText:
 	done
 
 MtMoonB2FShareText:
-	text "好啦！我分你就是了！"
+	text "好啦！我分你就是"
+	line "了！"
 	done
 
 MtMoonB2FEachTakeOneText:
@@ -235,7 +236,8 @@ MtMoonB2FEachTakeOneText:
 
 MtMoonB2FLabText:
 	text "在很遠的紅蓮島上，"
-	line "有一間寶可夢研究所。"
+	line "有一間寶可夢研究"
+	cont "所。"
 	para "他們在研究讓化石復"
 	line "活的方法。"
 	done

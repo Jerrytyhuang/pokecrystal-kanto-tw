@@ -53,8 +53,8 @@ CherrygroveMartCooltrainerMText_PokeBallsInStock:
 	done
 
 CherrygroveMartYoungsterText:
-	text "我在草叢裡走的時候，"
-	cont "蟲寶可夢讓我的"
+	text "我在草叢裡走的時"
+	line "候，蟲寶可夢讓我的"
 	cont "寶可夢中毒了！"
 	para "我繼續往前走，"
 	line "結果我的寶可夢"

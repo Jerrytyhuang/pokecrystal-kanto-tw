@@ -189,8 +189,9 @@ TrainerCeladonGymG1PicnickerBeatenText:
 	done
 
 TrainerCeladonGymG1PicnickerAfterText:
-	text "喔，你不是來偷看的？"
-	cont "這裡常有人來偷看！"
+	text "喔，你不是來偷看"
+	line "的？這裡常有人來偷"
+	cont "看！"
 	done
 
 TrainerCeladonGymG1BeautyBSeenText:
@@ -271,8 +272,8 @@ CeladonGymG1ErikaIntroText:
 	cont "歡迎光臨。"
 	para "我叫莉佳，"
 	line "是玉虹道館的館主。"
-	para "我在教授插花的藝術。"
-	cont "我的寶可夢都是"
+	para "我在教授插花的藝"
+	line "術。我的寶可夢都是"
 	cont "草屬性的。"
 	para "啊，抱歉，"
 	line "我不知道你是想"

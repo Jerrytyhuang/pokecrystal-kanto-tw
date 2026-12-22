@@ -152,9 +152,9 @@ SSAnne2FG1BeautyScriptText:
 	done
 
 SSAnne2FG1SnorlaxGuyText:
-	text "我旅行了這麼多地方，"
-	cont "從沒見過睡成這樣的"
-	cont "寶可夢！"
+	text "我旅行了這麼多地"
+	line "方，從沒見過睡成這"
+	cont "樣的寶可夢！"
 	para "大概就像這樣！"
 	done
 SSAnne2FRoomsGen1_MapEvents:

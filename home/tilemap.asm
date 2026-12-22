@@ -26,6 +26,9 @@ WaitBGMap2::
 	ldh a, [hCGB]
 	and a
 	jr z, .bg0
+	ldh a, [hBGMapAddress]
+	and $0f
+	jr nz, .unaligned
 .attrs
 ; Kanto TW: each cell's attribute and tile id go out together (sending all the
 ; attributes first showed the new text palette over the old tiles: a blue flash)
@@ -37,6 +40,11 @@ WaitBGMap2::
 	ldh [hBGMapMode], a
 	ret
 
+.unaligned
+	ld a, 2
+	ldh [hBGMapMode], a
+	ld c, 4
+	call DelayFrames
 .bg0
 	ld a, 1
 	ldh [hBGMapMode], a

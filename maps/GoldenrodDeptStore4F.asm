@@ -41,7 +41,8 @@ GoldenrodDeptStore4FCooltrainerMText:
 	text "嘿，我最喜歡強大的"
 	line "寶可夢了。"
 	para "我都會餵牠們喝攻擊"
-	line "增強劑來提升攻擊力。"
+	line "增強劑來提升攻擊"
+	cont "力。"
 	done
 
 GoldenrodDeptStore4FBugCatcherText:
@@ -53,8 +54,9 @@ GoldenrodDeptStore4FGameboyKidText:
 	text "有些寶可夢必須透過"
 	line "連線交換才會進化。"
 	para "我知道的有四種：豪"
-	line "力、勇基拉、鬼斯通，"
-	cont "還有……嗯，隆隆石。"
+	line "力、勇基拉、鬼斯"
+	cont "通，還有……嗯，隆隆"
+	cont "石。"
 	para "聽說還有其他的呢。"
 	done
 

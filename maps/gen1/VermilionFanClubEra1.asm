@@ -70,7 +70,8 @@ VermilionFanClubG1ClefairyFanScriptText:
 	done
 
 VermilionFanClubG1SeelFanScriptText:
-	text "我最愛我的小海獅了！"
+	text "我最愛我的小海獅"
+	line "了！"
 	para "抱牠的時候，牠會吱"
 	line "吱叫喔！"
 	done
@@ -84,7 +85,8 @@ VermilionFanClubG1IntroText:
 	text "我是寶可夢愛好者俱"
 	line "樂部的會長！"
 	para "我有超過100隻寶可"
-	line "夢，每一隻我都很愛！"
+	line "夢，每一隻我都很"
+	cont "愛！"
 	para "說到寶可夢，我可是"
 	line "很講究的！"
 	para "所以……"
@@ -93,7 +95,8 @@ VermilionFanClubG1IntroText:
 	done
 
 VermilionFanClubG1StoryText:
-	text "很好！那你仔細聽著！"
+	text "很好！那你仔細聽"
+	line "著！"
 	para "我最喜歡的烈焰馬……"
 	para "牠……可愛……漂亮……聰"
 	line "明……"
@@ -122,8 +125,10 @@ VermilionFanClubG1ExplainText:
 	text "拿它去換一輛自行車"
 	line "吧！"
 	para "別擔心，我的大嘴雀"
-	line "會用飛翔帶我到處去！"
-	para "所以我用不著自行車！"
+	line "會用飛翔帶我到處"
+	cont "去！"
+	para "所以我用不著自行"
+	line "車！"
 	para "希望你喜歡騎車！"
 	done
 
@@ -135,7 +140,8 @@ VermilionFanClubG1NoStoryText:
 
 VermilionFanClubG1FinalText:
 	text "你好啊，<PLAYER>！"
-	para "又來找我聊寶可夢嗎？"
+	para "又來找我聊寶可夢"
+	line "嗎？"
 	para "不是？真可惜！"
 	done
 

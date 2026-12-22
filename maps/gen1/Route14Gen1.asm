@@ -72,9 +72,9 @@ TrainerRoute14G1ABeatenText:
 	done
 
 TrainerRoute14G1AAfterText:
-	text "你有秘傳學習器"
-	line "吧？寶可夢"
-	cont "永遠忘不了那些招式。"
+	text "你有秘傳學習器吧？"
+	line "寶可夢永遠忘不了那"
+	cont "些招式。"
 	done
 
 TrainerRoute14G1BSeenText:
