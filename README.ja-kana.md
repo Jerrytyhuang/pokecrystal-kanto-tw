@@ -75,8 +75,7 @@
 
 | Release | なかみ | たいおう ベース ROM | せつめい |
 | :--- | :--- | :--- | :--- |
-| **[`v2026.12.22-jp`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v2026.12.22-jp)** | `pokecrystal-kanto-jp-kana-from-jp-v10.zip`<br>`pokecrystal-kanto-jp-from-jp-v10.zip` | **にほんばん クリスタル v1.0（`BXTJ`）**<br>`SHA-1: 95127b901bbce2407daf43cce9f45d4c27ef635d` | さいしん `kanto-jp-kana`（かなばん）＆`kanto-jp`（かんじばん）、けんしょうずみ `.bps`＋`.ips` つき |
-| **[`v1.0-m7.4-multilang`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v1.0-m7.4-multilang)** | はんたいじ／えいご／にほんご パッチパック | **ほくべいばん クリスタル v1.0 / v1.1**<br>v1.0: `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`<br>v1.1: `f2f52230b536214ef7c9924f483392993e226cfb` | ほくべいばん ROM むけの たげんご パッチセット |
+| **[`v2026.12.22-all`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v2026.12.22-all)**（さいしん） | [`pokecrystal-kanto-tw-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-tw-v2026.12.22.zip)<br>[`pokecrystal-kanto-en-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-en-v2026.12.22.zip)<br>[`pokecrystal-kanto-jp-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-jp-v2026.12.22.zip)<br>[`pokecrystal-kanto-jp-kana-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-jp-kana-v2026.12.22.zip) | **はんたいじ／えいご**：ほくべいばん v1.1 / v1.0<br>**かんじ／かな**：にほんばん `BXTJ` / ほくべいばん v1.1<br>v1.1: `f2f52230b536214ef7c9924f483392993e226cfb`<br>v1.0: `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`<br>`BXTJ`: `95127b901bbce2407daf43cce9f45d4c27ef635d` | ぜん 4 げんご さいしん パック（16 こ `.bps`／`.ips`）、100% けんしょうずみ |
 
 [Floating IPS (Flips)](https://github.com/Alcaro/Flips) または どうこん スクリプトで あてて ください：
 

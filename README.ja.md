@@ -77,8 +77,7 @@
 
 | Release | 収録パッチ | 対応ベース ROM | 備考 |
 | :--- | :--- | :--- | :--- |
-| **[`v2026.12.22-jp`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v2026.12.22-jp)** | `pokecrystal-kanto-jp-from-jp-v10.zip`<br>`pokecrystal-kanto-jp-kana-from-jp-v10.zip` | **日本版クリスタル v1.0（`BXTJ`）**<br>`SHA-1: 95127b901bbce2407daf43cce9f45d4c27ef635d` | 最新 `kanto-jp`（漢字版）＆`kanto-jp-kana`（純かな版）、検証済み `.bps`＋`.ips` 同梱 |
-| **[`v1.0-m7.4-multilang`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v1.0-m7.4-multilang)** | 繁中／英語／日本語マルチランゲージパック | **北米版クリスタル v1.0 / v1.1**<br>v1.0: `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`<br>v1.1: `f2f52230b536214ef7c9924f483392993e226cfb` | 北米版 ROM 向けの多言語パッチセット |
+| **[`v2026.12.22-all`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/tag/v2026.12.22-all)**（最新） | [`pokecrystal-kanto-tw-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-tw-v2026.12.22.zip)<br>[`pokecrystal-kanto-en-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-en-v2026.12.22.zip)<br>[`pokecrystal-kanto-jp-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-jp-v2026.12.22.zip)<br>[`pokecrystal-kanto-jp-kana-v2026.12.22.zip`](https://github.com/Jerrytyhuang/pokecrystal-kanto-tw/releases/download/v2026.12.22-all/pokecrystal-kanto-jp-kana-v2026.12.22.zip) | **繁中／英語**：北米版クリスタル v1.1 / v1.0<br>**日文漢字／純かな**：日本版 `BXTJ` / 北米版 v1.1<br>v1.1: `f2f52230b536214ef7c9924f483392993e226cfb`<br>v1.0: `f4cd194bdee0d04ca4eac29e09b8e4e9d818c133`<br>`BXTJ`: `95127b901bbce2407daf43cce9f45d4c27ef635d` | 全 4 言語の最新統合リリース（全 16 個の `.bps`／`.ips` パッチ）、100% 往復検証済み |
 
 [Floating IPS (Flips)](https://github.com/Alcaro/Flips) または同梱スクリプトで適用します：
 
